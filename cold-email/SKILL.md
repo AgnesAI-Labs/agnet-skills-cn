@@ -13,6 +13,7 @@ description_zh: >-
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+sort: 2
 examples_zh:
   - 根据这份产品介绍，帮我写一封发给跨境电商采购负责人的开发信
   - 客户已读不回，帮我写一封跟进邮件

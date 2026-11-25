@@ -134,7 +134,7 @@
     ],
     "description_zh": "搜索 B 站视频、字幕、弹幕与评论，把视频内容变成可用素材",
     "installation_notes_zh": "使用 npx 安装。无需配置；账号相关功能可用扫码登录工具完成。",
-    "sort": 1
+    "sort": 4
   },
   {
     "id": "blender-mcp",
@@ -301,7 +301,8 @@
     "category_name_zh": "办公效率",
     "environmentVariables": [],
     "description_zh": "由 9 个不同人格组成的 LLM 议会辩论，辅助决策",
-    "installation_notes_zh": "需要先安装 uv（https://github.com/astral-sh/uv）。通过 uvx 从 GitHub 安装。"
+    "installation_notes_zh": "需要先安装 uv（https://github.com/astral-sh/uv）。通过 uvx 从 GitHub 安装。",
+    "sort": 1
   },
   {
     "id": "datahub-mcp",
@@ -457,7 +458,7 @@
     "environmentVariables": [],
     "description_zh": "读写 Excel 工作簿：文本、公式与新建工作表",
     "installation_notes_zh": "使用 npx 安装。直接读写 xlsx 文件；实时编辑仅支持 Windows。",
-    "sort": 2
+    "sort": 4
   },
   {
     "id": "fetch",
@@ -468,12 +469,16 @@
     "installation_notes": "Install using uvx package manager. Note: Some sites may block access via robots.txt.",
     "is_builtin": false,
     "endorsed": true,
-    "category": "professional",
-    "category_name": "Professional Domains",
-    "category_name_zh": "专业领域",
+    "category": "business",
+    "category_name": "Business Operations",
+    "category_name_zh": "商业运营",
     "environmentVariables": [],
     "description_zh": "网页内容抓取与处理能力",
-    "installation_notes_zh": "使用 uvx 包管理器安装。注意：部分网站可能通过 robots.txt 阻止访问。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。注意：部分网站可能通过 robots.txt 阻止访问。",
+    "sort": 1,
+    "recommend_cards": [
+      "plugin-business"
+    ]
   },
   {
     "id": "figma",
@@ -560,7 +565,8 @@
     "category_name_zh": "办公效率",
     "environmentVariables": [],
     "description_zh": "为你的工作流添加人工审批",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "sort": 2
   },
   {
     "id": "knowledge_graph_memory",
@@ -872,7 +878,7 @@
     ],
     "description_zh": "创建与编辑 PowerPoint 演示文稿，内置 73 个编辑工具",
     "installation_notes_zh": "使用 npx 安装。工具读写的 pptx 文件位于 PPTX_TOOLS_ROOT，默认是工作目录。",
-    "sort": 2
+    "sort": 5
   },
   {
     "id": "prompts-chat-mcp",
@@ -883,9 +889,9 @@
     "installation_notes": "Install using npx package manager.",
     "is_builtin": false,
     "endorsed": false,
-    "category": "professional",
-    "category_name": "Professional Domains",
-    "category_name_zh": "专业领域",
+    "category": "content",
+    "category_name": "Content Creation",
+    "category_name_zh": "内容创作",
     "environmentVariables": [
       {
         "name": "PROMPTS_API_KEY",
@@ -895,7 +901,11 @@
       }
     ],
     "description_zh": "在 AI 助手中直接访问数千个 AI 提示词",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "sort": 3,
+    "recommend_cards": [
+      "plugin-content"
+    ]
   },
   {
     "id": "reddit-mcp",
@@ -1028,7 +1038,7 @@
     "environmentVariables": [],
     "description_zh": "A 股、港股、美股的实时行情、K 线与基本面数据",
     "installation_notes_zh": "使用 npx 安装。无需 API 密钥或额外配置。",
-    "sort": 1
+    "sort": 3
   },
   {
     "id": "summon",
@@ -1170,12 +1180,17 @@
     "installation_notes": "Install using uvx package manager.",
     "is_builtin": false,
     "endorsed": false,
-    "category": "professional",
-    "category_name": "Professional Domains",
-    "category_name_zh": "专业领域",
+    "category": "business",
+    "category_name": "Business Operations",
+    "category_name_zh": "商业运营",
     "environmentVariables": [],
     "description_zh": "YouTube 视频字幕提取",
-    "installation_notes_zh": "使用 uvx 包管理器安装。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。",
+    "sort": 2,
+    "recommend_cards": [
+      "plugin-business",
+      "plugin-content"
+    ]
   },
   {
     "id": "scholar-sidekick",

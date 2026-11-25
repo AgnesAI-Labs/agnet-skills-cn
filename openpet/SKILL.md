@@ -13,6 +13,7 @@ description_zh: >-
 category: fun
 category_name: Fun
 category_name_zh: 趣味
+sort: 2
 examples_zh:
   - 领养一只叫团子的宠物，喂它一下
   - 看看团子现在什么状态

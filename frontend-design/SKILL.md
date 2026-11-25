@@ -11,6 +11,7 @@ description_zh: >-
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+sort: 1
 examples_zh:
   - 帮我设计一个登录页
   - 这个页面的视觉不太行，重新设计一下

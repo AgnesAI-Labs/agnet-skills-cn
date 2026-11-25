@@ -15,6 +15,7 @@ description_zh: >-
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+sort: 2
 examples_zh:
   - 帮我优化一下这个网页
   - 给这个后台定一套配色和字体

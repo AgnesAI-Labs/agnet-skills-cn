@@ -14,6 +14,7 @@ description_zh: >-
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+sort: 1
 examples_zh:
   - 帮我做一份关于大模型辅助代码审查的研究现状综述
   - 梳理这个领域现在的研究现状

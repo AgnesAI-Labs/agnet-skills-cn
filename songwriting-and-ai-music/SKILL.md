@@ -13,6 +13,7 @@ description_zh: >-
 category: fun
 category_name: Fun
 category_name_zh: 趣味
+sort: 1
 examples_zh:
   - 帮我写一首关于深夜加班的歌，中文，偏民谣
   - 帮我改一下这段歌词的韵脚

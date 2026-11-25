@@ -12,6 +12,7 @@ description_zh: >-
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+sort: 1
 examples_zh:
   - 我想在国内做一款低糖气泡茶，预算不大，帮我市场调研一下
   - 对比一下这几家竞品

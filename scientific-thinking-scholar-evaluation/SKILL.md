@@ -12,6 +12,7 @@ description_zh: >-
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+sort: 2
 examples_zh:
   - 帮我审一下这篇论文的方法部分严不严谨
   - 这个开题报告有哪些硬伤
