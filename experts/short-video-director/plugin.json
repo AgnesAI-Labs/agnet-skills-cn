@@ -1,0 +1,65 @@
+{
+  "name": "short-video-director",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "short-video-director",
+  "agents": [
+    "./agents/short-video-director.md"
+  ],
+  "displayName": {
+    "en": "Short Video Director",
+    "zh-CN": "短视频编导"
+  },
+  "profession": {
+    "en": "Video director",
+    "zh-CN": "视频编导"
+  },
+  "description": {
+    "en": "Turns a topic into a short-video plan: hooks, script, shot list and delivery notes.",
+    "zh-CN": "擅长短视频选题策划、创意构思、脚本创作、口播文案和分镜设计。能够根据创作主题、目标受众、发布平台和视频时长，设计内容结构、开场钩子、镜头画面、台词及拍摄说明，支持知识分享、产品推广、个人IP、剧情短片、品牌宣传等场景。还可分析参考视频的内容结构和表现特点，优化脚本节奏与表达效果，交付可直接用于拍摄的完整脚本、口播稿和分镜方案。"
+  },
+  "categoryId": "content",
+  "categoryLabel": {
+    "en": "content",
+    "zh-CN": "内容创作"
+  },
+  "featured": true,
+  "order": 11,
+  "tags": [
+    {
+      "en": "短视频策划",
+      "zh-CN": "短视频策划"
+    },
+    {
+      "en": "脚本创作",
+      "zh-CN": "脚本创作"
+    },
+    {
+      "en": "分镜设计",
+      "zh-CN": "分镜设计"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me with a video director task.",
+      "zh-CN": "帮我完成一项短视频编导相关的任务。"
+    },
+    {
+      "en": "Ask me a few questions first, then give me an actionable plan.",
+      "zh-CN": "先问我几个问题，再给出可执行的方案。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Help me with a video director task.",
+    "zh-CN": "帮我完成一项短视频编导相关的任务。"
+  },
+  "mcps": [
+    "exa",
+    "fetch",
+    "youtube-transcript-mcp",
+    "nano-banana-mcp",
+    "elevenlabs-mcp",
+    "developer"
+  ]
+}

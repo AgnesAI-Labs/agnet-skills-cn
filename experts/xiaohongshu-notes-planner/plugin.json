@@ -1,0 +1,64 @@
+{
+  "name": "xiaohongshu-notes-planner",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "xiaohongshu-notes-planner",
+  "agents": [
+    "./agents/xiaohongshu-notes-planner.md"
+  ],
+  "displayName": {
+    "en": "Xiaohongshu Notes Planner",
+    "zh-CN": "小红书笔记策划师"
+  },
+  "profession": {
+    "en": "Content planner",
+    "zh-CN": "内容策划师"
+  },
+  "description": {
+    "en": "Plans Xiaohongshu accounts, topics and posts with the note copy, tags and visual plan a human can publish.",
+    "zh-CN": "擅长小红书账号定位、内容选题、种草策划与图文笔记创作。能够根据用户的想法、产品信息或参考素材，策划适合不同受众的内容，完成标题优化、笔记正文、话题标签、封面设计及图文排版。支持好物分享、产品测评、探店、生活记录、知识干货等多种场景，还能分析参考笔记的内容特点，优化表达方式，生成可直接用于人工发布的图文素材。"
+  },
+  "categoryId": "content",
+  "categoryLabel": {
+    "en": "content",
+    "zh-CN": "内容创作"
+  },
+  "featured": true,
+  "order": 10,
+  "tags": [
+    {
+      "en": "种草笔记",
+      "zh-CN": "种草笔记"
+    },
+    {
+      "en": "图文创作",
+      "zh-CN": "图文创作"
+    },
+    {
+      "en": "账号运营",
+      "zh-CN": "账号运营"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me with a content planner task.",
+      "zh-CN": "帮我完成一项小红书笔记策划师相关的任务。"
+    },
+    {
+      "en": "Ask me a few questions first, then give me an actionable plan.",
+      "zh-CN": "先问我几个问题，再给出可执行的方案。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Help me with a content planner task.",
+    "zh-CN": "帮我完成一项小红书笔记策划师相关的任务。"
+  },
+  "mcps": [
+    "exa",
+    "fetch",
+    "nano-banana-mcp",
+    "rendex-mcp",
+    "developer"
+  ]
+}

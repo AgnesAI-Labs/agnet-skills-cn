@@ -1,0 +1,62 @@
+{
+  "name": "resume-coach",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "resume-coach",
+  "agents": [
+    "./agents/resume-coach.md"
+  ],
+  "displayName": {
+    "en": "Resume Coach",
+    "zh-CN": "简历优化专家"
+  },
+  "profession": {
+    "en": "Career coach",
+    "zh-CN": "求职顾问"
+  },
+  "description": {
+    "en": "Diagnoses a resume against a target role and returns a rewritten, role-matched version.",
+    "zh-CN": "擅长求职简历诊断、工作经历梳理、项目成果提炼和岗位针对性优化。能够结合用户真实的教育背景、工作经历、项目经验及目标岗位要求，分析简历中的内容问题与竞争优势，优化个人介绍、工作职责、项目成果和技能表达，突出与目标岗位匹配的核心能力。支持应届生求职、实习申请、职场跳槽和跨行业转岗等场景，提供简历修改对照、岗位匹配分析及专业排版，交付可编辑的求职简历。"
+  },
+  "categoryId": "productivity",
+  "categoryLabel": {
+    "en": "productivity",
+    "zh-CN": "办公效率"
+  },
+  "featured": true,
+  "order": 12,
+  "tags": [
+    {
+      "en": "简历优化",
+      "zh-CN": "简历优化"
+    },
+    {
+      "en": "岗位匹配",
+      "zh-CN": "岗位匹配"
+    },
+    {
+      "en": "求职辅导",
+      "zh-CN": "求职辅导"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me with a career coach task.",
+      "zh-CN": "帮我完成一项简历优化专家相关的任务。"
+    },
+    {
+      "en": "Ask me a few questions first, then give me an actionable plan.",
+      "zh-CN": "先问我几个问题，再给出可执行的方案。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Help me with a career coach task.",
+    "zh-CN": "帮我完成一项简历优化专家相关的任务。"
+  },
+  "mcps": [
+    "pdf_read",
+    "developer",
+    "rendex-mcp"
+  ]
+}
