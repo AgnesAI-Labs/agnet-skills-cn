@@ -26,6 +26,7 @@
   },
   "featured": true,
   "order": 30,
+  "avatar": "briefcase",
   "tags": [
     {
       "en": "Document Workflows",

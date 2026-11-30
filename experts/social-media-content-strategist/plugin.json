@@ -26,6 +26,7 @@
   },
   "featured": true,
   "order": 20,
+  "avatar": "wand-sparkles",
   "tags": [
     {
       "en": "Social Strategy",

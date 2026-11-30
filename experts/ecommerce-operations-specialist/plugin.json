@@ -26,6 +26,7 @@
   },
   "featured": true,
   "order": 10,
+  "avatar": "shopping-bag",
   "tags": [
     {
       "en": "Product Listings",
