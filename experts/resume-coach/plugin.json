@@ -26,6 +26,7 @@
   },
   "featured": true,
   "order": 12,
+  "avatar": "file-pen-line",
   "tags": [
     {
       "en": "简历优化",

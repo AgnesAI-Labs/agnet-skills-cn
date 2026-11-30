@@ -26,6 +26,7 @@
   },
   "featured": true,
   "order": 10,
+  "avatar": "notebook",
   "tags": [
     {
       "en": "种草笔记",
