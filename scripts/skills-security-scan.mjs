@@ -29,7 +29,7 @@ const { skills: skillsArg, report: reportArg, sarif: sarifArg, repoRoot: repoRoo
 const REPO_ROOT = repoRootArg ? path.resolve(repoRootArg) : process.cwd();
 const SKILLS_ROOT = REPO_ROOT;
 
-const IGNORE_DIRS_AT_ROOT = new Set([".git", ".github", "scripts", "node_modules", "suites", "dist"]);
+const IGNORE_DIRS_AT_ROOT = new Set([".git", ".github", "scripts", "node_modules", "suites", "experts", "dist"]);
 
 const REPORT_PATH =
   process.env.SKILLS_SECURITY_REPORT || path.join(REPO_ROOT, "scripts", "skills-security-report.json");

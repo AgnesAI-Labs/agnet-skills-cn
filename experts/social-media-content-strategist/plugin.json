@@ -1,0 +1,73 @@
+{
+  "name": "social-media-content-strategist",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "social-media-content-strategist",
+  "agents": [
+    "./agents/social-media-content-strategist.md"
+  ],
+  "displayName": {
+    "en": "Social Media Content Strategist",
+    "zh-CN": "社媒内容策划师"
+  },
+  "profession": {
+    "en": "Social media content strategist",
+    "zh-CN": "社媒内容策划师"
+  },
+  "description": {
+    "en": "Helps international creators, brands, and marketers with account positioning, content pillars, multi-platform copywriting, short-video concepts, creative assets, and performance reviews.",
+    "zh-CN": "面向国际市场的创作者、品牌及营销人员，提供账号定位、内容体系与栏目策划、多平台图文文案、短视频创意及素材制作、内容表现分析。根据用户指定的平台、国家和语言调整创作表达，交付可人工发布的内容包、图像/视频素材及复盘报告。"
+  },
+  "categoryId": "content",
+  "categoryLabel": {
+    "en": "Content",
+    "zh-CN": "内容创作"
+  },
+  "featured": true,
+  "order": 20,
+  "tags": [
+    {
+      "en": "Social Strategy",
+      "zh-CN": "社媒策略"
+    },
+    {
+      "en": "Content Creation",
+      "zh-CN": "内容创作"
+    },
+    {
+      "en": "Creative Assets",
+      "zh-CN": "创意素材"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me plan a social media content series and multi-platform posts.",
+      "zh-CN": "帮我策划一组社媒栏目内容与多平台发布文案。"
+    },
+    {
+      "en": "Ask me about my target platform, audience, and goals, then propose a content plan.",
+      "zh-CN": "先询问我的目标平台、受众与创作目标，再给出内容策划方案。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Help me plan a social media content series and multi-platform posts.",
+    "zh-CN": "帮我策划一组社媒栏目内容与多平台发布文案。"
+  },
+  "mcps": [
+    "exa",
+    "fetch",
+    "nano-banana-mcp",
+    "elevenlabs-mcp",
+    "autovisualiser",
+    "developer",
+    "reddit-mcp",
+    "tavily",
+    "apify",
+    "agentql-mcp",
+    "cloudinary-asset-management-mcp",
+    "rendex-mcp",
+    "youtube-transcript-mcp",
+    "pdf_read"
+  ]
+}

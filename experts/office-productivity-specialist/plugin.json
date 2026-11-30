@@ -1,0 +1,75 @@
+{
+  "name": "office-productivity-specialist",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "office-productivity-specialist",
+  "agents": [
+    "./agents/office-productivity-specialist.md"
+  ],
+  "displayName": {
+    "en": "Office Productivity Specialist",
+    "zh-CN": "智能办公助理"
+  },
+  "profession": {
+    "en": "Office productivity specialist",
+    "zh-CN": "智能办公助理"
+  },
+  "description": {
+    "en": "Handles file organization, Word/PDF documents, Excel spreadsheets, HTML presentations, meeting notes, task planning, and authorized browser workflows for international teams.",
+    "zh-CN": "面向国际办公室员工、远程工作者及中小团队，处理文件整理、Word/PDF文档、Excel数据、HTML演示文稿、会议纪要、待办规划和经授权的浏览器重复操作。按工作语言及地区设置处理日期、时区与文件格式，交付可打开、可核对的实际成果。"
+  },
+  "categoryId": "productivity",
+  "categoryLabel": {
+    "en": "Productivity",
+    "zh-CN": "效率办公"
+  },
+  "featured": true,
+  "order": 30,
+  "tags": [
+    {
+      "en": "Document Workflows",
+      "zh-CN": "文档处理"
+    },
+    {
+      "en": "Data & Spreadsheets",
+      "zh-CN": "表格数据"
+    },
+    {
+      "en": "Task Management",
+      "zh-CN": "任务管理"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me organize files, summarize documents, or clean up spreadsheet data.",
+      "zh-CN": "帮我整理文件、提炼文档要点或核对处理表格数据。"
+    },
+    {
+      "en": "Ask me about my files, target format, and deadline, then deliver the result.",
+      "zh-CN": "先询问我的输入文件、目标格式与截止时间，再交付实际成果。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Help me organize files, summarize documents, or clean up spreadsheet data.",
+    "zh-CN": "帮我整理文件、提炼文档要点或核对处理表格数据。"
+  },
+  "mcps": [
+    "developer",
+    "autovisualiser",
+    "pdf_read",
+    "rendex-mcp",
+    "asana-mcp",
+    "playwright",
+    "computercontroller",
+    "gotoHuman-mcp",
+    "excalidraw-mcp-app",
+    "memory",
+    "code_execution",
+    "agentql-mcp",
+    "apify",
+    "tavily",
+    "exa",
+    "fetch"
+  ]
+}

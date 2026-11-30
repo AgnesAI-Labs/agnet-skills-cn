@@ -279,7 +279,7 @@ function readFileSample(absPath, sizeBytes) {
 
 // mcp 是插件数据目录（mcp/servers.json），不是技能目录；
 // 与 .github/workflows/validate-skills.yml 里 changed-dirs 的忽略规则保持一致
-const IGNORE_DIRS_AT_ROOT = new Set([".git", ".github", "scripts", "node_modules", "mcp", "suites", "dist"]);
+const IGNORE_DIRS_AT_ROOT = new Set([".git", ".github", "scripts", "node_modules", "mcp", "suites", "experts", "dist"]);
 
 // 当前正在校验的技能目录，由主循环设置，用于把结论归到 findings 的 skill 字段
 let currentSkill = null;

@@ -1,0 +1,73 @@
+{
+  "name": "ecommerce-operations-specialist",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "ecommerce-operations-specialist",
+  "agents": [
+    "./agents/ecommerce-operations-specialist.md"
+  ],
+  "displayName": {
+    "en": "E-commerce Operations Specialist",
+    "zh-CN": "电商运营专家"
+  },
+  "profession": {
+    "en": "E-commerce operations specialist",
+    "zh-CN": "电商运营专家"
+  },
+  "description": {
+    "en": "Supports international SMB sellers and brands with product positioning, competitor research, listing copy, visual assets, promotion profit calculations, and sales performance reviews.",
+    "zh-CN": "面向国际市场的中小卖家与品牌，支持商品定位、竞品研究、Listing文案及视觉素材制作、基础促销利润测算和经营数据复盘。根据目标市场调整语言、币种与单位，交付可用于人工上架和运营的商品资料、图片与分析文件。"
+  },
+  "categoryId": "operations",
+  "categoryLabel": {
+    "en": "Operations",
+    "zh-CN": "电商运营"
+  },
+  "featured": true,
+  "order": 10,
+  "tags": [
+    {
+      "en": "Product Listings",
+      "zh-CN": "商品上架"
+    },
+    {
+      "en": "Product Visuals",
+      "zh-CN": "商品视觉"
+    },
+    {
+      "en": "Sales Insights",
+      "zh-CN": "销售复盘"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me prepare a product listing and visual plan for an international marketplace.",
+      "zh-CN": "帮我准备一份面向国际电商平台的商品上架 Listing 与视觉方案。"
+    },
+    {
+      "en": "Ask me about my product, target market, and goals, then give me an actionable plan.",
+      "zh-CN": "先询问我的商品、目标市场与运营目标，再给出可执行的方案。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Help me prepare a product listing and visual plan for an international marketplace.",
+    "zh-CN": "帮我准备一份面向国际电商平台的商品上架 Listing 与视觉方案。"
+  },
+  "mcps": [
+    "exa",
+    "fetch",
+    "nano-banana-mcp",
+    "developer",
+    "autovisualiser",
+    "tavily",
+    "reddit-mcp",
+    "agentql-mcp",
+    "apify",
+    "pdf_read",
+    "cloudinary-asset-management-mcp",
+    "rendex-mcp",
+    "square-mcp",
+    "playwright"
+  ]
+}
