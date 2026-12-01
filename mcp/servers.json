@@ -134,7 +134,10 @@
     ],
     "description_zh": "搜索 B 站视频、字幕、弹幕与评论，把视频内容变成可用素材",
     "installation_notes_zh": "使用 npx 安装。无需配置；账号相关功能可用扫码登录工具完成。",
-    "sort": 4
+    "sort": 1,
+    "recommend_cards": [
+      "plugin-content"
+    ]
   },
   {
     "id": "blender-mcp",
@@ -1188,8 +1191,7 @@
     "installation_notes_zh": "使用 uvx 包管理器安装。",
     "sort": 2,
     "recommend_cards": [
-      "plugin-business",
-      "plugin-content"
+      "plugin-business"
     ]
   },
   {
