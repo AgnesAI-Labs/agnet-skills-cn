@@ -25,6 +25,7 @@ examples:
   - Make this draft read more smoothly
   - Review the wording here
 author: corey
+license: MIT
 version: '1.0'
 tags:
   - writing
