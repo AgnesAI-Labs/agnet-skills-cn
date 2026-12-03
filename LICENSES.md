@@ -142,6 +142,7 @@ License: MIT, Copyright (c) 2025 Corey Haines.
 | Skill | Upstream revision |
 | --- | --- |
 | cold-email | not recorded |
+| copy-editing | [12188f1e3d3d8538fd32a96c925a8f6d7641827e](https://github.com/coreyhaines31/marketingskills/tree/12188f1e3d3d8538fd32a96c925a8f6d7641827e/skills/copy-editing) (2.1.0; localized frontmatter) |
 
 ### openclaw/openclaw
 
@@ -252,7 +253,6 @@ until the copyright holder is identified.
 | Skill | Author field | Status |
 | --- | --- | --- |
 | agnes-blog-post | angiejones | no public source located |
-| copy-editing | corey | no public source located |
 | resume-screening | malan | no public source located |
 
 ## First-party skills
