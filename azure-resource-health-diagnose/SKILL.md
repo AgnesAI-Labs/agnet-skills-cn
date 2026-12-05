@@ -20,7 +20,6 @@ tags:
   - health
   - diagnose
   - data
-source_url: "https://github.com/github/awesome-copilot/tree/248b8a4c2574212218cf6b219c9d8c6eca1eefca/skills/azure-resource-health-diagnose"
 license: MIT
 ---
 

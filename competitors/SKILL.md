@@ -18,7 +18,6 @@ tags:
   - competitors
   - business
   - coreyhaines31
-source_url: "https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/competitors"
 license: MIT
 ---
 

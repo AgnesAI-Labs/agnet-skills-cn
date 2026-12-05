@@ -20,7 +20,6 @@ tags:
   - irql
   - graph
   - development
-source_url: "https://github.com/microsoft/skills/tree/47eb3888eb42aef074fcb617931bf6e5934e45d9/.github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql-graph"
 license: MIT
 ---
 

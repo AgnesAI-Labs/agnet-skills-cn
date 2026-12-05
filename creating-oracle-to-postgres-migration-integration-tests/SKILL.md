@@ -20,7 +20,6 @@ tags:
   - to
   - postgres
   - migration
-source_url: "https://github.com/github/awesome-copilot/tree/248b8a4c2574212218cf6b219c9d8c6eca1eefca/skills/creating-oracle-to-postgres-migration-integration-tests"
 license: MIT
 ---
 

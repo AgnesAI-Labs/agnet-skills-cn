@@ -20,7 +20,6 @@ tags:
   - impact
   - development
   - openclaw
-source_url: "https://github.com/openclaw/openclaw/tree/1ffe80364b43173ea063d06a6c01a797251c15f9/.agents/skills/plugin-sdk-impact"
 license: MIT
 ---
 

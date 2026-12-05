@@ -20,7 +20,6 @@ tags:
   - py
   - development
   - microsoft
-source_url: "https://github.com/microsoft/skills/tree/47eb3888eb42aef074fcb617931bf6e5934e45d9/.github/plugins/azure-sdk-python/skills/fastapi-router-py"
 license: MIT
 ---
 

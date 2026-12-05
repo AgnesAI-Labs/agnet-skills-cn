@@ -20,7 +20,6 @@ tags:
   - to
   - postgres
   - data
-source_url: "https://github.com/github/awesome-copilot/tree/248b8a4c2574212218cf6b219c9d8c6eca1eefca/skills/migrating-oracle-to-postgres-data-access-code"
 license: MIT
 ---
 

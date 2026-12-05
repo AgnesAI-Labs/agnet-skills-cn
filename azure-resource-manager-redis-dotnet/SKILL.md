@@ -20,7 +20,6 @@ tags:
   - manager
   - redis
   - dotnet
-source_url: "https://github.com/microsoft/skills/tree/47eb3888eb42aef074fcb617931bf6e5934e45d9/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-redis-dotnet"
 license: MIT
 ---
 

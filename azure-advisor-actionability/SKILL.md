@@ -20,7 +20,6 @@ tags:
   - actionability
   - development
   - microsoft
-source_url: "https://github.com/microsoft/skills/tree/47eb3888eb42aef074fcb617931bf6e5934e45d9/.github/plugins/azure-advisor/skills/azure-advisor-actionability"
 license: MIT
 ---
 

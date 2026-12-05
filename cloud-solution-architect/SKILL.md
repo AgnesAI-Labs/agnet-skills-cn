@@ -20,7 +20,6 @@ tags:
   - architect
   - creative
   - microsoft
-source_url: "https://github.com/microsoft/skills/tree/47eb3888eb42aef074fcb617931bf6e5934e45d9/.github/skills/cloud-solution-architect"
 license: MIT
 ---
 

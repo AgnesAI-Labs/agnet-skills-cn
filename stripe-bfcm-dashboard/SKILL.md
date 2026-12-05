@@ -19,7 +19,6 @@ tags:
   - bfcm
   - dashboard
   - business
-source_url: "https://github.com/stripe/ai/tree/01bd54e0b118857b88bc6815c636f9e2198d3a06/providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard"
 license: MIT
 ---
 

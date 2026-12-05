@@ -20,7 +20,6 @@ tags:
   - to
   - rtl
   - development
-source_url: "https://github.com/github/awesome-copilot/tree/248b8a4c2574212218cf6b219c9d8c6eca1eefca/skills/react18-enzyme-to-rtl"
 license: MIT
 ---
 

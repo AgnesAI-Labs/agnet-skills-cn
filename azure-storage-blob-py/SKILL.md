@@ -22,7 +22,6 @@ tags:
   - blob
   - py
   - development
-source_url: "https://github.com/microsoft/skills/tree/47eb3888eb42aef074fcb617931bf6e5934e45d9/.github/plugins/azure-sdk-python/skills/azure-storage-blob-py"
 license: MIT
 ---
 

@@ -19,7 +19,6 @@ tags:
   - native
   - ui
   - creative
-source_url: "https://github.com/expo/skills/tree/a857fb5364531d58c6e702b3398acfbf40bbaf4b/plugins/expo/skills/expo-native-ui"
 license: MIT
 ---
 

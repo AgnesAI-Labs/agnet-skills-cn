@@ -20,7 +20,6 @@ tags:
   - direction
   - creative
   - affaan-m
-source_url: "https://github.com/affaan-m/everything-claude-code/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/docs/ja-JP/skills/frontend-design-direction"
 license: MIT
 ---
 
