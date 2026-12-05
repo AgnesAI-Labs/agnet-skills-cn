@@ -23,7 +23,7 @@ installation_notes: >-
   This skill installs directly from the Skills Marketplace in Agnes Code Desktop with no additional dependencies.
 installation_notes_zh: >-
   该技能从 Agnes Code 桌面端技能市场直接安装，无额外依赖。
-license: Complete terms in LICENSE
+license: MIT
 ---
 
 # 电商视觉策划与执行

@@ -1,0 +1,93 @@
+---
+name: add-model-provider
+name_zh: "添加模型供应商"
+description: Add and live-prove a model provider with non-interactive config one-liners, without exposing credentials.
+description_zh: "用非交互式配置一行命令接入并现场验证新的模型供应商，凭据只通过 SecretRef 引用、不暴露明文。在给 OpenClaw 等配置添加新模型渠道时使用。"
+category: data
+category_name: Data Analysis
+category_name_zh: 数据分析
+examples:
+  - "Add a new model provider to the config"
+  - "Wire up OpenAI as a provider"
+examples_zh:
+  - "给配置添加一个新的模型供应商"
+  - "把 OpenAI 接入为模型供应商"
+author: OpenClaw
+version: 1.0.0
+tags:
+  - add
+  - model
+  - provider
+  - data
+  - openclaw
+source_url: "https://github.com/openclaw/openclaw/tree/1ffe80364b43173ea063d06a6c01a797251c15f9/custodian-skills/add-model-provider"
+license: MIT
+---
+
+# Add a model provider
+
+Never print or persist secret values; credentials enter config only as SecretRefs (env or file source). Never hand-edit config files on disk — every mutation goes through `openclaw config` so it is validated and audited. Every run ends with the observable Prove result or an exact explanation of why it could not be proven.
+
+In-session `config_set`/`config_set_ref` tool actions are policy-blocked for `models.*` and `secrets.*`; use the trusted shell (`exec`) for the commands below. `set_default_model` is the one in-session action allowed to change the default route — it live-tests before saving.
+
+## Gather
+
+```
+openclaw config get models --json          # "Config path not found" is normal before first setup
+openclaw models list --agent <agentId>     # --agent is required in multi-agent rosters
+openclaw models auth list --agent <agentId>
+openclaw config schema --json | jq '.properties.models'   # confirm exact provider paths before writing
+openclaw plugins list   # OpenAI routes need the codex harness plugin; enable/install NOW, not mid-proof
+```
+
+If the harness plugin for the target provider is missing or disabled, remediate here (`openclaw plugins enable codex` or `openclaw plugins install @openclaw/codex`) so the Prove step does not stall on it later; plugin enable is picked up by gateway hot-reload.
+
+Decide the auth contract: API-key providers take a SecretRef on `models.providers.<id>.apiKey`; subscription/OAuth providers (ChatGPT/Codex, Claude subscriptions) use `openclaw models auth login --provider <id>` instead and must not be given an API key path.
+
+## Mutate
+
+API-key example (OpenAI), key staged by the operator in a `0600` file — validate first with `--dry-run`, then write:
+
+```
+openclaw config set secrets.providers.openai_key_file --provider-source file --provider-path /path/to/openai.key --provider-mode singleValue --dry-run
+openclaw config set secrets.providers.openai_key_file --provider-source file --provider-path /path/to/openai.key --provider-mode singleValue
+openclaw config set models.providers.openai.apiKey --ref-provider openai_key_file --ref-source file --ref-id value
+```
+
+Env-var alternative when the gateway process env carries the key:
+
+```
+openclaw config set models.providers.openai.apiKey --ref-provider default --ref-source env --ref-id OPENAI_API_KEY
+```
+
+To change a default model, use the in-session `set_default_model` action (with `agentId` for a non-default agent); it live-tests the route before saving. Do not change defaults with raw config writes.
+
+## Repair
+
+```
+openclaw doctor --lint
+```
+
+`doctor --lint` can exit `1` for findings: read the report and continue the remaining checks. Ordinary `doctor` and `doctor --non-interactive` can write config/state; do not use them for diagnosis before approval. If a repair is needed, get explicit approval, run `openclaw doctor --fix --non-interactive`, then re-run the Gather reads.
+
+## Prove
+
+Test the configured agent and route. Set `MODEL_REF` to the exact `<provider>/<model>` from that agent’s model list:
+
+```
+openclaw agent --agent <agentId> --model "$MODEL_REF" -m "Reply with exactly: PROVIDER-PROOF-OK"
+```
+
+Single-agent installs can use the lighter completion test instead — it has no `--agent` flag and fails with "no explicit owner" on multi-agent rosters, so do not retry it there:
+
+```
+openclaw infer model run --gateway --model "$MODEL_REF" --prompt "Reply with exactly: PROVIDER-PROOF-OK"
+```
+
+Verify the reply and effective provider/model; a fallback route does not prove the requested provider. Record wall time. If its runtime is unavailable, report the blocker and return to Gather before any authorized remediation.
+
+## Report
+
+State the provider added, the SecretRef path written (never the value), the test result with model id and latency, and whether the default model changed. If the test failed, report the exact error and the next command to try.
+
+Further reference: https://docs.openclaw.ai/providers/models and https://docs.openclaw.ai/providers/openai
