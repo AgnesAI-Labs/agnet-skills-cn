@@ -624,42 +624,6 @@
     "installation_notes_zh": "使用 uvx 包管理器安装。注意：这是只读 MCP 服务端，用于发现并操作远程/本地系统。"
   },
   {
-    "id": "mbot-mcp",
-    "name": "MBot",
-    "description": "Control a MakeBlock mbot2 rover through MQTT (requires local setup)",
-    "command": "/path/to/java -jar /path/to/mbotmcp-0.0.1-SNAPSHOT.jar",
-    "link": "https://github.com/deemkeen/mbotmcp",
-    "installation_notes": "This is a local extension. You must first download the JAR file from the repository, install Java, and update the placeholder paths before running the 'agnes session' command.",
-    "is_builtin": false,
-    "endorsed": false,
-    "category": "professional",
-    "category_name": "Professional Domains",
-    "category_name_zh": "专业领域",
-    "show_install_link": false,
-    "environmentVariables": [
-      {
-        "name": "MQTT_SERVER_URI",
-        "description": "MQTT server URI (example: tcp://1.2.3.4:1883)",
-        "required": true,
-        "description_zh": "MQTT 服务端 URI（例如 tcp://1.2.3.4:1883）"
-      },
-      {
-        "name": "MQTT_USERNAME",
-        "description": "MQTT username (empty string if no auth required)",
-        "required": true,
-        "description_zh": "MQTT 用户名（无需认证时留空）"
-      },
-      {
-        "name": "MQTT_PASSWORD",
-        "description": "MQTT password (empty string if no auth required)",
-        "required": true,
-        "description_zh": "MQTT 密码（无需认证时留空）"
-      }
-    ],
-    "description_zh": "通过 MQTT 控制 MakeBlock mbot2 小车（需本地设置）",
-    "installation_notes_zh": "这是本地扩展。必须先下载仓库中的 JAR 文件、安装 Java，并在运行 \"agnes session\" 命令前更新占位路径。"
-  },
-  {
     "id": "memory",
     "name": "Memory",
     "description": "Built-in memory system for persistent context and information storage",
