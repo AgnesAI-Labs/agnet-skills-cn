@@ -22,7 +22,6 @@ tags:
   - thinking
 argument-hint: '[character] [name-or-slug]'
 user-invocable: true
-allowed-tools: 'Read, Write, Edit, Bash'
 ---
 
 > **Language / 语言**: This skill supports both English and Chinese. Detect the user's language from their first message and respond in the same language throughout. Below are instructions in both languages — follow the one matching the user's language.

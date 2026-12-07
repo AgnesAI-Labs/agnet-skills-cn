@@ -1,0 +1,71 @@
+---
+name: model-usage
+name_zh: "模型用量统计"
+description: Summarize CodexBar local cost logs by model for Codex or Claude, including current or full breakdowns.
+description_zh: "从 CodexBar 本地成本日志按模型汇总 Codex 或 Claude 的用量花费，支持当前模型或全量明细。想查模型花了多少钱时使用。"
+category: data
+category_name: Data Analysis
+category_name_zh: 数据分析
+examples:
+  - "How much did Claude cost this week?"
+  - "Break down usage by model"
+examples_zh:
+  - "这周 Claude 花了多少钱？"
+  - "按模型拆分一下用量"
+author: OpenClaw
+version: 1.0.0
+tags:
+  - model
+  - usage
+  - data
+  - openclaw
+license: MIT
+---
+
+# Model usage
+
+## Overview
+
+Get per-model usage cost from CodexBar's local cost logs. Supports "current model" (most recent daily entry) or "all models" summaries for Codex or Claude.
+
+CodexBar ships CLI builds for macOS and Linux. When `codexbar` is on `PATH`, the skill reads local usage directly; the bundled Python summarizer also accepts exported CodexBar JSON through `--input` anywhere Python is available.
+
+## Quick start
+
+1. Fetch cost JSON via CodexBar CLI or pass a JSON file.
+2. Use the bundled script to summarize by model.
+
+```bash
+python {baseDir}/scripts/model_usage.py --provider codex --mode current
+python {baseDir}/scripts/model_usage.py --provider codex --mode all
+python {baseDir}/scripts/model_usage.py --provider claude --mode all --format json --pretty
+```
+
+## Current model logic
+
+- Reads daily rows newest first until one identifies a model.
+- Picks the model with the highest cost in that row.
+- Falls back to the last entry in `modelsUsed` when breakdowns are missing.
+- Override with `--mode current --model <name>` for a specific model; `--mode all` reports all models.
+
+## Inputs
+
+- Default: runs `codexbar cost --format json --provider <codex|claude>`.
+- macOS and Linux: use the bundled Homebrew formula installer above for live local usage reads. Linux users can also use CodexBar's [AUR package](https://aur.archlinux.org/packages/codexbar-cli) or [official release tarballs](https://github.com/steipete/CodexBar/releases).
+- Other platforms: use `--input` with exported CodexBar JSON.
+- File or stdin:
+
+```bash
+codexbar cost --provider codex --format json > /tmp/cost.json
+python {baseDir}/scripts/model_usage.py --input /tmp/cost.json --mode all
+cat /tmp/cost.json | python {baseDir}/scripts/model_usage.py --input - --mode current
+```
+
+## Output
+
+- Text (default) or JSON (`--format json --pretty`).
+- Values are cost-only per model; tokens are not split by model in CodexBar output.
+
+## References
+
+- Read `references/codexbar-cli.md` for CLI flags and cost JSON fields.
