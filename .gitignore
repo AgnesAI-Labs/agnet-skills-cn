@@ -62,6 +62,8 @@ debug_*.txt
 
 # Benchmark paths
 benchmark-*
+!benchmark-and-mms-planner/
+!benchmark-and-mms-planner/**
 benchconf.json
 scripts/fake.sh
 do_not_version/
