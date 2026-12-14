@@ -1,3 +1,4 @@
+---
 name: avoid-ai-writing
 name_zh: 英文去AI化写作审校
 description: >-
