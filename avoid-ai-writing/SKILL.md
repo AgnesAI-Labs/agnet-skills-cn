@@ -1,4 +1,3 @@
----
 name: avoid-ai-writing
 name_zh: 英文去AI化写作审校
 description: >-
@@ -50,6 +49,17 @@ For crossovers and multiverse fiction, identify each world/timeline and each cou
 
 ### Knowledge and disclosure check
 After drafting, scan dialogue and narration for disclosures. Ask: Could this speaker know this now? Did the character actually say it, or is narration leaking author/project context? Is a listener’s conclusion stronger than evidence permits? Keep unconscious, weak, frightened, or language-limited characters to what they could plausibly communicate. When a term is ambiguous, let listeners record a tentative interpretation, not treat it as confirmation.
+
+### Fiction meta-layer boundaries (author-supplied)
+When a project supplies a meta-layer taxonomy, treat it as a story-knowledge/security compartment scheme and an author-layer concept—not as a set of reality absolutes, automatic world physics, or facts characters inherit. Preserve the project's labels and uncertainty; do not add canon or examples beyond what the author supplied.
+
+Use the supplied four layers in bottom-to-top order:
+- **L0:** audience and director are the same lowest layer. A protagonist who retains memories can perceive them as baseline; ordinary in-story actors cannot.
+- **L1:** source fiction / canon script.
+- **Root 1:** blurry “real Earth” echoes (for example, main real Earth, dimensional foil/smokescreen, Deadpool/narrator, transcendent reinforcements, as the supplied document says). This material is absolutely not leakable into any in-world character or into reader hints.
+- **Root:** actual real world + author identity + actual real-world Earth. This is the highest and most strictly sealed layer. Never give it to any in-world character, including the protagonist. Reveal it to readers only minimally at the ending if necessary.
+
+Keep in-world character knowledge causal: a character knows something only through their layer access or a story-established witness, message, signal, record, or briefing. Do not voice the author's clarification or meta taxonomy through a character unless the author explicitly establishes that the character knows it. Do not infer extra access, permeability, or cross-layer rules from the layer names themselves.
 
 ## Recursive / self-referential prose ban for fiction
 A recursive loop is not limited to one catchphrase. Reject prose that keeps wrapping a clause in a new abstract label or negation instead of advancing the scene—for example, “the walking was the whole of the sentence, the sentence was the whole of the while, and the while was not going to be over,” or repeated “not-X is the whole of Y” chains.
