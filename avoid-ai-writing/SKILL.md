@@ -4,7 +4,7 @@ name_zh: 英文去AI化写作审校
 description: >-
   Audit and rewrite English prose that reads as AI-generated. Use when asked to remove AI-isms, clean up AI writing, scan for recursive/repetitive prose, revise fiction style, or check story continuity. For fiction, always verify project timeline, canon/source hierarchy, locations, and character knowledge before drafting or editing. Supports rewrite, detect-only, and named-file edit modes.
 author: Conor Bronsdon (upstream); Agnes adaptation
-version: "3.38.0-agnes-continuity"
+version: "3.38.0-celestrail-continuity.1"
 license: MIT
 ---
 
