@@ -1,5 +1,5 @@
 ---
-name: 3d-architecture-exhibit-builder
+name: architecture-exhibit-builder-3d
 name_zh: 3D 建筑数字展品生成
 description: Generate high-quality, interactive 3D architecture digital exhibits from a single sentence or short prompt, and build both the HTML prototype and AGH plugin end-to-end by default. Supports HTML-only, Prompt-only, preview-then-plugin, and direct HTML-to-AGH migration modes.
 description_zh: 从一句话或短提示词生成高质量、可交互的 3D 建筑数字展品，并默认一体化完成 HTML 与 AGH 插件。独立分析任意建筑的形态、结构、构件、材料、空间和环境，选择合适的模型来源和建模方式，重点保证建筑细节、材质、光影、展陈设计与连续导览；HTML 通过质量检查后再迁移 AGH。只有用户明确要求先看 HTML 时才暂停等待确认。支持 HTML-only、Prompt-only 和已有 HTML 直接迁移模式。
