@@ -1,0 +1,70 @@
+{
+  "name": "<your-plugin-id>",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24.10"
+  },
+  "exports": "./src/index.ts",
+  "files": [
+    "src",
+    "client",
+    "skills",
+    "mcp.json"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:<your-plugin-id>/main",
+        "inject": [
+          "tools",
+          "services"
+        ],
+        "capabilities": {
+          "ui": true,
+          "store": true
+        }
+      }
+    ],
+    "clientDescriptors": [
+      {
+        "rowId": "ext:<your-plugin-id>/main",
+        "path": "./client/agnes.client.json"
+      }
+    ],
+    "metadata": {
+      "displayName": "<插件名>",
+      "summary": "<一句话用途>",
+      "description": "<完整描述>",
+      "locales": {
+        "zh-CN": {
+          "displayName": "<插件名>",
+          "summary": "<一句话>",
+          "description": "<描述>"
+        },
+        "en": {
+          "displayName": "<Name>",
+          "summary": "<Summary>",
+          "description": "<Description>"
+        }
+      }
+    },
+    "provides": [
+      "ui"
+    ],
+    "hostProvidedExternals": {
+      "@agnes/plugin-runtime": "0.0.0",
+      "@agnes/extension-api": "^5.0.0",
+      "@sinclair/typebox": "0.34.33"
+    }
+  },
+  "peerDependencies": {
+    "react": "18.3.1"
+  }
+}

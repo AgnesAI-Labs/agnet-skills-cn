@@ -1,0 +1,70 @@
+{
+  "name": "muta-millennium",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24.10"
+  },
+  "exports": "./src/index.ts",
+  "files": [
+    "src",
+    "client",
+    "skills",
+    "mcp.json"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:muta-millennium/main",
+        "inject": [
+          "tools",
+          "services"
+        ],
+        "capabilities": {
+          "ui": true,
+          "store": true
+        }
+      }
+    ],
+    "clientDescriptors": [
+      {
+        "rowId": "ext:muta-millennium/main",
+        "path": "./client/agnes.client.json"
+      }
+    ],
+    "metadata": {
+      "displayName": "木塔千年",
+      "summary": "应县木塔交互式 3D 数字展品：七个结构板块的连续空间动态展示。",
+      "description": "高品质交互式 3D 建筑数字展品。基于已确认的 v0.5 HTML 原型完整迁移：保留复杂建筑建模、空间解构、动态渲染及全部交互功能，完整保留完整形制、明五暗四、内部剖看、双槽柱网、斗拱铺作、瓦作屋檐、榫卯营造七个展示板块，WebGL 渲染并内置 Canvas 备用渲染。模型、材质、配色、光影、动画与交互逻辑与原型一致。",
+      "locales": {
+        "zh-CN": {
+          "displayName": "木塔千年",
+          "summary": "应县木塔交互式 3D 数字展品：七个结构板块的连续空间动态展示。",
+          "description": "高品质交互式 3D 建筑数字展品。完整迁移已确认的 v0.5 HTML 原型，保留全部建模细节、动态展示逻辑与交互功能。"
+        },
+        "en": {
+          "displayName": "Timber Millennium",
+          "summary": "Interactive 3D digital exhibit of the Yingxian Wooden Pagoda.",
+          "description": "High-quality interactive 3D architectural exhibit, fully migrated from the confirmed v0.5 HTML prototype with all model detail, spatial animation and interactions preserved."
+        }
+      }
+    },
+    "provides": [
+      "ui"
+    ],
+    "hostProvidedExternals": {
+      "@agnes/plugin-runtime": "0.0.0",
+      "@agnes/extension-api": "^5.0.0",
+      "@sinclair/typebox": "0.34.33"
+    }
+  },
+  "peerDependencies": {
+    "react": "18.3.1"
+  }
+}

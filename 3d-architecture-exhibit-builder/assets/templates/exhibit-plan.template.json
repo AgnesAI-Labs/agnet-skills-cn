@@ -1,0 +1,158 @@
+{
+  "project": {
+    "name": "建筑数字展品名称",
+    "building": "建筑正式名称",
+    "period_or_version": "建筑年代、历史版本或现状版本",
+    "building_type": "",
+    "delivery": "html+agh",
+    "language": "zh-CN"
+  },
+  "truth_policy": {
+    "verified": [],
+    "reconstructed": [],
+    "illustrative": [],
+    "planned": []
+  },
+  "model": {
+    "hero_components": [
+      "待填写：建筑主体"
+    ],
+    "detail_focus": [
+      "待填写：重点细节一",
+      "待填写：重点细节二"
+    ],
+    "interactive_parts": [],
+    "simplified_areas": [],
+    "renderer": "",
+    "strategy": "",
+    "asset_plan": "说明是否使用现成模型；记录来源、许可、格式和质量检查。",
+    "geometry_plan": "说明主体和重点构件采用的曲线/曲面/参数化几何或现成模型方案。",
+    "quality_budget": {
+      "hero": "high",
+      "detail": "high",
+      "environment": "medium"
+    }
+  },
+  "scene": {
+    "visual_direction": "从建筑本身推导的视觉风格",
+    "palette": [],
+    "materials": [],
+    "lighting_scenes": [],
+    "exhibit_narrative": "用一句话说明用户将如何理解这座建筑",
+    "layout_concept": "说明主构图、模型位置和信息区如何安排，以及为什么适合本建筑",
+    "navigation_pattern": "说明章节、空间路线或构件导航如何组织",
+    "graphic_language": "说明字体、标注、图形、图标和装饰语言",
+    "signature_features": [
+      "建筑辨识特征一",
+      "建筑辨识特征二",
+      "建筑辨识特征三"
+    ],
+    "differentiators": [
+      "相对通用布局的设计差异一",
+      "设计差异二",
+      "设计差异三"
+    ],
+    "avoid_patterns": [
+      "本项目不采用的通用设计套路"
+    ],
+    "material_strategy": "说明核心材料如何通过 PBR、程序化纹理或合规纹理体现真实质感。",
+    "lighting_strategy": "说明主光方向、室内外层次、阴影和环境反射如何服务建筑展示。"
+  },
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "title": "章节名称",
+      "goal": "本章要让用户理解什么",
+      "camera_target": "镜头从哪里移动到哪里",
+      "model_state": "本章模型显示、隐藏、高亮或拆解状态",
+      "interaction": "本章用户可以进行的真实操作",
+      "start_pose": "起始镜头位置和观察目标",
+      "end_pose": "最终镜头位置和观察目标",
+      "camera_motion": "本章镜头运动方式",
+      "focus_object": "本章重点观察的构件",
+      "hold_reason": "说明为什么需要停留以及用户应观察什么",
+      "transition": "说明如何自然衔接下一章"
+    }
+  ],
+  "interactions": {
+    "basic": [
+      "rotate",
+      "zoom",
+      "pan",
+      "reset"
+    ],
+    "special": []
+  },
+  "performance": {
+    "quality_modes": [
+      "balanced",
+      "performance"
+    ],
+    "pixel_ratio_cap": 1.5,
+    "notes": "性能控制和降级方案"
+  },
+  "sources": [
+    {
+      "title": "来源名称",
+      "url": "https://example.com",
+      "supports": "该来源支持的具体事实"
+    }
+  ],
+  "tour": {
+    "enabled": true,
+    "narrative": "说明导览从整体到重点再回到整体的叙事主线。",
+    "timing_policy": "每段按镜头运动距离、讲解内容和观察需要确定时长，不统一等时长切换。",
+    "camera_language": "说明推进、环绕、仰视、穿行、停留等镜头语言。",
+    "manual_takeover": "用户操作时如何暂停或接管导览。",
+    "resume_policy": "用户恢复导览时如何从当前状态自然衔接。"
+  },
+  "quality": {
+    "target_level": "exhibition",
+    "must_pass": [
+      "hero_model",
+      "signature_details",
+      "materials_lighting",
+      "exhibition_layout",
+      "guided_tour",
+      "runtime"
+    ],
+    "visual_review_views": [
+      "overall",
+      "representative_elevation",
+      "hero_detail",
+      "materials_lighting",
+      "key_interaction",
+      "guided_tour"
+    ]
+  },
+  "architecture_analysis": {
+    "form": "",
+    "structure": "",
+    "signature_components": "",
+    "materials": "",
+    "space": "",
+    "context": "",
+    "feature_decisions": [
+      {
+        "feature": "",
+        "decision": ""
+      },
+      {
+        "feature": "",
+        "decision": ""
+      },
+      {
+        "feature": "",
+        "decision": ""
+      }
+    ]
+  },
+  "migration_plan": {
+    "status": "not_checked",
+    "renderer_runtime": "",
+    "asset_delivery": "",
+    "host_constraints": "",
+    "fallback": "",
+    "resource_manifest_required": false
+  }
+}
