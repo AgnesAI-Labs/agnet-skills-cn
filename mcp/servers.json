@@ -258,22 +258,6 @@
     "installation_notes_zh": "这是 agnes 内置扩展，无需安装。"
   },
   {
-    "id": "container-use",
-    "name": "Container Use",
-    "description": "Integrate container workflows with agnes using the Container-Use MCP",
-    "command": "npx -y mcp-remote https://container-use.com/mcp",
-    "link": "https://container-use.com",
-    "installation_notes": "Requires Node.js and Docker.",
-    "is_builtin": false,
-    "endorsed": true,
-    "category": "development",
-    "category_name": "Developer Tools",
-    "category_name_zh": "开发工具",
-    "environmentVariables": [],
-    "description_zh": "通过 Container-Use MCP 将容器工作流集成到 agnes",
-    "installation_notes_zh": "需要 Node.js 与 Docker。"
-  },
-  {
     "id": "context7",
     "name": "Context7",
     "description": "Use up-to-date code and docs",
