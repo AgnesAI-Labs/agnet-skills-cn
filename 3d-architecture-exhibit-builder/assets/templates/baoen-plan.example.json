@@ -1,0 +1,235 @@
+{
+  "project": {
+    "name": "大报恩寺琉璃塔",
+    "building": "南京大报恩寺明代琉璃塔",
+    "period_or_version": "明代历史建筑形制；与现代遗址保护建筑区分",
+    "building_type": "masonry_historic",
+    "delivery": "html+agh",
+    "language": "zh-CN"
+  },
+  "truth_policy": {
+    "verified": [
+      "以明代大报恩寺琉璃塔为展示对象，不混淆现代大报恩塔",
+      "主体结构按砖石体系处理，不套用应县木塔的木构承重体系"
+    ],
+    "reconstructed": [
+      "根据历史图像、考古研究和公开数字复原资料表现塔身细节"
+    ],
+    "illustrative": [
+      "缺乏直接证据的内部楼层、工艺步骤和受力关系以教学示意呈现"
+    ],
+    "planned": []
+  },
+  "model": {
+    "hero_components": [
+      "八角形塔身和逐层收分",
+      "白瓷贴面与彩色琉璃塔檐",
+      "塔基、塔刹和主要楼层"
+    ],
+    "detail_focus": [
+      "琉璃瓦和檐部构件",
+      "琉璃拱门和装饰构件",
+      "砖石主体与外部装饰的关系"
+    ],
+    "interactive_parts": [
+      "楼层分离",
+      "局部剖切",
+      "琉璃构件抽取、放大和复原"
+    ],
+    "simplified_areas": [
+      "非核心历史环境意象"
+    ],
+    "renderer": "threejs",
+    "strategy": "hybrid",
+    "asset_plan": "先核对是否有授权允许且质量足够的明代琉璃塔数字复原模型；若无可用资源，主体按研究资料程序化建模，琉璃构件和环境单独补充。",
+    "geometry_plan": "八角塔身按逐层收分建模；塔檐、斗拱式装饰、栏杆、塔刹和琉璃构件分组建模；重复瓦件采用实例化，重点构件保留独立 ID。",
+    "quality_budget": {
+      "hero": "high",
+      "detail": "high",
+      "environment": "medium"
+    }
+  },
+  "scene": {
+    "visual_direction": "东方数字博物馆展陈；突出白瓷和五彩琉璃，不做后台看板",
+    "palette": [
+      "墨黑",
+      "深青",
+      "暖金",
+      "象牙白",
+      "琉璃青绿"
+    ],
+    "materials": [
+      "白瓷",
+      "彩色琉璃",
+      "砖石",
+      "金属"
+    ],
+    "lighting_scenes": [
+      "日景",
+      "黄昏",
+      "夜景"
+    ],
+    "exhibit_narrative": "从整塔仰视进入九层结构，再近看琉璃构件与装饰工艺，最后回到完整塔身。",
+    "layout_concept": "以塔身的纵向比例作为主构图，三维模型占据主要画面；楼层探索沿塔身组织，构件说明在选中后出现，不固定采用左侧目录、右侧信息卡和底部章节条。",
+    "navigation_pattern": "以七个主题章节组织主线，进入楼层和构件时显示对应的局部导航；支持从局部一键返回整塔。",
+    "graphic_language": "克制的博物馆展签、细线构件标注、题签式章节标题和少量琉璃纹样；不使用通用科技仪表盘装饰。",
+    "signature_features": [
+      "九层八面、逐层收分的垂直塔身",
+      "白瓷塔身与五彩琉璃檐口的材料对比",
+      "琉璃拱门、塔檐和装饰构件的精细造型"
+    ],
+    "differentiators": [
+      "用纵向塔身构图和楼层探索组织页面，而不是默认横向 HUD 布局",
+      "用构件展品式近距离观察突出琉璃工艺",
+      "用楼层分离、外饰剥离和构件复原作为主要交互"
+    ],
+    "avoid_patterns": [
+      "现代机场式 HUD 和科技蓝透明卡片",
+      "固定左侧章节栏、右侧信息卡、底部章节条的通用组合",
+      "无关的霓虹、粒子和复杂控制面板"
+    ],
+    "material_strategy": "砖石主体使用有细微颗粒和色差的粗糙材质；白瓷表现温润釉面；彩色琉璃表现不同釉色、反射和边缘厚度，不用纯色面片代替。",
+    "lighting_strategy": "以柔和主光表现塔身层级，控制琉璃高光不过曝；环境光用于保留阴影细节，夜景仅在有展示价值时加入。"
+  },
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "title": "天下第一塔",
+      "goal": "认识整体形制和历史定位",
+      "camera_target": "由远景进入低角度整体仰视，再环绕塔身",
+      "model_state": "完整建筑展示",
+      "interaction": "自由旋转、缩放和复位",
+      "start_pose": "由远景进入低角度整体仰视，再环绕塔身的起始位置",
+      "end_pose": "由远景进入低角度整体仰视，再环绕塔身的最终观察位置",
+      "camera_motion": "远景缓慢推进并低角度仰视",
+      "focus_object": "整塔轮廓和塔刹",
+      "hold_reason": "让用户先建立整体形制印象",
+      "transition": "缓慢靠近塔身中段"
+    },
+    {
+      "id": "chapter-02",
+      "title": "九重之境",
+      "goal": "理解楼层关系和逐层收分",
+      "camera_target": "镜头移动至塔身中段并展示垂直结构",
+      "model_state": "楼层逐层分离",
+      "interaction": "选择楼层并恢复整体",
+      "start_pose": "镜头移动至塔身中段并展示垂直结构的起始位置",
+      "end_pose": "镜头移动至塔身中段并展示垂直结构的最终观察位置",
+      "camera_motion": "沿塔身垂直上移并轻微环绕",
+      "focus_object": "逐层塔身和檐口",
+      "hold_reason": "留出时间观察楼层比例和收分关系",
+      "transition": "从塔身中段过渡到剖切观察点"
+    },
+    {
+      "id": "chapter-03",
+      "title": "砖石营造",
+      "goal": "理解砖石主体与外部装饰的关系",
+      "camera_target": "从整体转向局部剖切视角",
+      "model_state": "局部剖切和结构高亮",
+      "interaction": "调整剖切范围",
+      "start_pose": "从整体转向局部剖切视角的起始位置",
+      "end_pose": "从整体转向局部剖切视角的最终观察位置",
+      "camera_motion": "平滑靠近塔身剖切位置",
+      "focus_object": "砖石主体与外部装饰层",
+      "hold_reason": "让用户理解内外结构关系",
+      "transition": "从剖切位置移动至檐部细节"
+    },
+    {
+      "id": "chapter-04",
+      "title": "琉璃之艺",
+      "goal": "观察琉璃构件的材质和组合方式",
+      "camera_target": "定位塔檐和代表性琉璃构件",
+      "model_state": "构件抽取、放大和分层展示",
+      "interaction": "旋转构件、切换材质视图和复原",
+      "start_pose": "定位塔檐和代表性琉璃构件的起始位置",
+      "end_pose": "定位塔檐和代表性琉璃构件的最终观察位置",
+      "camera_motion": "推进到代表性琉璃构件并缓慢环绕",
+      "focus_object": "琉璃瓦、琉璃拱门和装饰件",
+      "hold_reason": "让用户观察釉面和构件组合细节",
+      "transition": "结束后恢复完整塔身并回到整体视角"
+    }
+  ],
+  "interactions": {
+    "basic": [
+      "rotate",
+      "zoom",
+      "pan",
+      "reset",
+      "tour",
+      "manual"
+    ],
+    "special": [
+      "floor-separation",
+      "section-cut",
+      "component-extract",
+      "component-restore",
+      "day-night"
+    ]
+  },
+  "performance": {
+    "quality_modes": [
+      "balanced",
+      "performance"
+    ],
+    "pixel_ratio_cap": 1.5,
+    "notes": "重复构件批量处理；远景简化；重点琉璃构件保留独立交互能力"
+  },
+  "sources": [],
+  "tour": {
+    "enabled": true,
+    "narrative": "先建立整塔印象，再理解楼层和砖石主体，最后近看琉璃工艺并回到完整塔身。",
+    "timing_policy": "各章根据镜头路径和讲解长度分别设定时长；整体镜头停留较长，局部构件展示留出观察时间，不按固定间隔轮播。",
+    "camera_language": "以低角度仰视、沿塔身上移、局部推进和构件近景为主。",
+    "manual_takeover": "用户拖动、缩放或选择构件时暂停自动导览并允许自由探索。",
+    "resume_policy": "继续时从当前相机和模型状态平滑过渡到当前章节目标，不跳回章节起点。"
+  },
+  "quality": {
+    "target_level": "exhibition",
+    "must_pass": [
+      "hero_model",
+      "signature_details",
+      "materials_lighting",
+      "exhibition_layout",
+      "guided_tour",
+      "runtime"
+    ],
+    "visual_review_views": [
+      "overall",
+      "representative_elevation",
+      "hero_detail",
+      "materials_lighting",
+      "key_interaction",
+      "guided_tour"
+    ]
+  },
+  "architecture_analysis": {
+    "form": "九层八角形、逐层收分的细长塔身；具体尺寸须依据可靠资料。",
+    "structure": "以研究复原的砖石主体为承重概念，檐口装饰另行建模。",
+    "signature_components": "区分琉璃檐口、拱门、白瓷贴面和塔刹；雕饰的复原程度按资料标注。",
+    "materials": "白瓷、彩色琉璃与砖石的受光差异需要不同粗糙度、色差和釉面反射。",
+    "space": "外部垂直层级与主体/装饰层之间关系，内部有不确定之处以示意呈现。",
+    "context": "历史形制与现代遗址区分，环境作为尺度与历史语境的辅助。",
+    "feature_decisions": [
+      {
+        "feature": "逐层收分的八角塔身",
+        "decision": "参数化生成各层轮廓和独立层级，支持分层观察。"
+      },
+      {
+        "feature": "琉璃檐口和拱门",
+        "decision": "重点装饰采用分组精细几何、釉面材质和局部近景。"
+      },
+      {
+        "feature": "砖石主体与外层装饰",
+        "decision": "设置可复原的剖切，说明结构关系及复原不确定性。"
+      }
+    ]
+  },
+  "migration_plan": {
+    "status": "provisional",
+    "renderer_runtime": "Three.js 固定版本，AGH 目标独立声明资源并验证实际加载。",
+    "asset_delivery": "优先本地模型、贴图与加载器；采用工作区 pack/tgz，若资产不满足授权则使用程序化方案。",
+    "host_constraints": "本示例尚未核实当前 AGH CLI、宿主资源限制、动态加载及 CSP。",
+    "fallback": "保留 HTML 及必要资源，宿主无法验证时不称装机通过；不通过简化主体解决宿主不兼容。",
+    "resource_manifest_required": true
+  }
+}

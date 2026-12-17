@@ -1,0 +1,16 @@
+.sr-root{width:100%;height:100%;min-height:0;overflow:auto;position:relative;font-family:system-ui,sans-serif}
+.sr-root .app{padding:20px}
+.sr-root header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sr-root h1{font-size:20px}
+
+.sr-mount{width:100%;height:100%;min-height:0;min-width:0}
+/* OPTIONAL: only for verified full-bleed workbenches. Replace your-plugin with a unique prefix;
+   enable matching mount/unmount class in index.js. Do not scope wrapper rule under .sr-root.
+.home-page.home-page-plugin.your-plugin-full-bleed{width:100%;max-width:none;margin-inline:0;padding-inline:0}
+   OPTIONAL fixed-bar layout: adapt actual DOM; not for ordinary scrolling panels.
+.home-page.home-page-plugin.your-plugin-full-bleed{height:100%;min-height:0;box-sizing:border-box;padding-block-end:0}
+.sr-root{height:100%;min-height:0;overflow:hidden}
+.sr-root .app{height:100%;min-height:0;display:flex;flex-direction:column}
+.sr-root .content{flex:1;min-height:0;min-width:0;display:flex}
+.sr-root .main{flex:1;min-height:0;min-width:0;overflow-y:auto}
+*/
