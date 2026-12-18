@@ -1,7 +1,6 @@
 {
   "README.md": "2a47fdea9c441ea7fd46b903803af0542c2e447ab2605b87ef102be0336bb4ae",
   "tsconfig.json": "646747a465c22db7ae1fc6f1b6237793b6b1019b259d2f6b196b4e00e4ed44a5",
-  ".gitignore": "790e3169bc19b046fe55ba1da6d13b976c28363c8c00462a2195fe5faf260910",
   "package.json": "a8e998234610293d9af75d5f5ce64edd616f3ed47f9e1026eb5ad43d7982b284",
   "client/muta.css": "976f754c8cc20a9c5ae2875d2fb79a7f96aa7ab1b43e5b2e7cb84eac72055840",
   "client/agnes.client.json": "9b84d06f13eeec0f3e234762ff2d0e4ec266da8377e75593766a3c2d6fe3c7bd",
