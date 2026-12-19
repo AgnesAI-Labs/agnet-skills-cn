@@ -1,4 +1,7 @@
-# agh-plugin-builder v0.3.1
+# agh-plugin-builder v0.3.2
+
+v0.3.2 仅修正 LICENSE 中 Apache 附录的版权占位符（改为 `Copyright 2026 Agnes AI`），不改变 Skill 行为与用法。
+
 独立 Skill 包。导入前确认目标 AGH 的 Skill 安装格式、资源大小及分发审核要求。入口 SKILL.md；按类型读取 references，脚本与骨架复制到工作区。未在此环境运行 AGH 完整链路。
 
 试用：将我提供的 HTML 原型完整制作成 AGH 插件，保留布局、功能、交互。

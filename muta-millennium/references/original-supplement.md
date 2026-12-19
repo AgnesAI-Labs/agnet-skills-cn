@@ -33,7 +33,7 @@ muta-millennium@1.0.0
 
 ### 关键数值（复现质量基准）
 
-tgz 229,572B；index bundle 82,486B；CSS 390 条规则；34 个 id；JS 50 处 id 引用；6 处 CSS id 选择器（含 #mt-view 铺满 = 事故一修复点）。
+历史安装包实测 229,572B（已不再随 Skill 分发）；index bundle 82,486B；CSS 390 条规则；34 个 id；JS 50 处 id 引用；6 处 CSS id 选择器（含 #mt-view 铺满 = 事故一修复点）。
 
 ## B2. 可直接复用的案例资源（内置资产 vs 触发生成）
 
@@ -44,7 +44,6 @@ tgz 229,572B；index bundle 82,486B；CSS 390 条规则；34 个 id；JS 50 处 
 | `plugin-source/**`（完整工程） | 修复验收版 12 文件 | 视觉/模型/动画/交互真值；默认复现直接用它 |
 | `muta-v0.5.html` | 原始 HTML 原型（含 base64 three.js） | 提取流水输入 + 设计基准；个人化修改时才重走 |
 | `extract/` 四段产物 | style/body/app/three 提取物 | 流水输出真值参照（回归样本） |
-| `muta-millennium-1.0.0.tar.gz` | 安装包样例 | tgz 路径回归基准；sha256 b7034fa9…
 | 验收截图 7 张 | 修复前后帧、实机运行、对话框 | 教学样例 + 视觉对照参考 |
 | 第一阶段复盘 + 资料包 A/B 文档 | 经验文档 | Skill 主体参考 |
 
@@ -68,7 +67,7 @@ tgz 229,572B；index bundle 82,486B；CSS 390 条规则；34 个 id；JS 50 处 
 1. **直接使用内置源码，不重新生成 HTML**（原型已在包内，生成即浪费）；
 2. 仅需动态调整两件事：① tgz 输出路径（用户工作区）② 若用户要求独立身份，替换包名/版本（默认建议保持 muta-millennium@1.0.0 名义重建自己的安装包，或询问）；
 3. 流程：复制 plugin-source →（可选改包名/版本）→ check-references（应 0 违规）→ `agh plugins pack` → 新 tgz → 宿主 UI「从来源安装」→ 三重证据 → 用户目视。预计 5-6 步，无任何代码生成。
-4. 历史安装包仅供回归参照，不直接用于正式安装。生成的应是用户自己的插件——若用户要求独立包名/更新通道，必须改 package.json 名字后重 pack（重新打包后的新 hash 名册/更新走用户自己的版本链，不依赖原制作环境）。
+4. 历史安装包不随 Skill 分发，不直接用于正式安装。生成的应是用户自己的插件——若用户要求独立包名/更新通道，必须改 package.json 名字后重 pack（重新打包后的新 hash 名册/更新走用户自己的版本链，不依赖原制作环境）。
 
 ### B3.2 个性化修改路径（用户改文案/配色/章节）
 
@@ -120,7 +119,7 @@ plugin-source 局部修改（body.js 文案、muta.css 变量、exhibit.js 章�
 
 ### 分发清单
 
-packB 携带：plugin-source（12 文件）、v0.5 原型、extract 四段、tgz 样例、验收截图、LICENSES.md、两份复盘文档。不含：node_modules、临时验证产物（/tmp）、本机 daemon 数据。
+packB 携带：plugin-source（12 文件）、v0.5 原型、extract 四段、验收截图、LICENSES.md、两份复盘文档。不含：node_modules、临时验证产物（/tmp）、本机 daemon 数据。
 
 ---
 
@@ -131,7 +130,6 @@ packB 携带：plugin-source（12 文件）、v0.5 原型、extract 四段、tgz
 | `plugin-source/**` | 修复验收版完整工程（结构/模型/动画真值） |
 | `prototype/muta-v0.5.html` | 原始 HTML 原型 |
 | `prototype-extract/**` | 四段提取产物（流水输出真值参照） |
-| `assets/regression/build/muta-millennium-1.0.0.tar.gz` | 安装包样例（回归基准） |
 | `verification/*.png` | 修复前后验收截图（教学样例） |
 | `LICENSES.md` | 许可证说明 |
 | `AGH插件制作复盘-木塔千年.md` | 第一阶段复盘全文 |
