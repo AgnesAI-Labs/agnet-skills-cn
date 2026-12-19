@@ -1,0 +1,310 @@
+---
+name: "telnyx-account-notifications-python"
+description: >-
+  Configure notification channels and settings for account alerts and events. This skill provides Python SDK examples.
+author: "telnyx"
+version: "1.0.0"
+license: MIT
+category: development
+category_name: Developer Tools
+category_name_zh: 开发工具
+tags:
+  - telnyx
+  - account
+  - notifications
+  - python
+examples:
+  - Use telnyx account notifications python for this task
+  - Help me apply telnyx account notifications python to my current project
+name_zh: "Telnyx 账户通知 Python"
+description_zh: >-
+  Telnyx 账户通知 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+examples_zh:
+  - 使用Telnyx 账户通知 Python处理此任务
+  - 帮我将Telnyx 账户通知 Python应用到当前项目中
+---
+
+<!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->
+
+# Telnyx Account Notifications - Python
+
+## Installation
+
+```bash
+pip install telnyx
+```
+
+## Setup
+
+```python
+import os
+from telnyx import Telnyx
+
+client = Telnyx(
+    api_key=os.environ.get("TELNYX_API_KEY"),  # This is the default and can be omitted
+    public_key=os.environ.get("TELNYX_PUBLIC_KEY"),  # Required for client.webhooks.unwrap() (webhook verification)
+)
+```
+
+All examples below assume `client` is already initialized as shown above.
+
+## Error Handling
+
+All API calls can fail with network errors, rate limits (429), validation errors (422),
+or authentication errors (401). Always handle errors in production code:
+
+```python
+import telnyx
+
+try:
+    result = client.messages.send(to="+13125550001", from_="+13125550002", text="Hello")
+except telnyx.APIConnectionError:
+    print("Network error — check connectivity and retry")
+    raise
+except telnyx.RateLimitError:
+    # 429: rate limited — wait, then retry the request (bounded exponential backoff)
+    import time
+    time.sleep(1)  # Check Retry-After header for actual delay
+    # ...retry the call here (give up after a few attempts); otherwise re-raise:
+    raise
+except telnyx.APIStatusError as e:
+    print(f"API error {e.status_code}: {e.message}")
+    if e.status_code == 422:
+        print("Validation error — check required fields and formats")
+    raise  # A failed request must never look like success to the caller
+```
+
+Common error codes: `401` invalid API key, `403` insufficient permissions,
+`404` resource not found, `422` validation error (check field formats),
+`429` rate limited (retry with exponential backoff).
+
+## Important Notes
+
+- **Pagination:** List methods return an auto-paginating iterator. Use `for item in page_result:` to iterate through all pages automatically.
+
+## List notification channels
+
+Returns a paginated list of your notification channels, the destinations that receive notifications.
+
+`GET /notification_channels`
+
+```python
+page = client.notification_channels.list()
+page = page.data[0]
+print(page.id)
+```
+
+Returns: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+## Create a notification channel
+
+Creates a new notification channel defining where notifications are delivered, and returns the created channel.
+
+`POST /notification_channels`
+
+Optional: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+```python
+notification_channel = client.notification_channels.create(
+    channel_type_id="webhook",
+    channel_destination="https://example.com/webhooks",
+)
+print(notification_channel.data)
+```
+
+Returns: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+## Get a notification channel
+
+Returns the details of a single notification channel by its identifier.
+
+`GET /notification_channels/{id}`
+
+```python
+notification_channel = client.notification_channels.retrieve(
+    "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+)
+print(notification_channel.data)
+```
+
+Returns: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+## Delete a notification channel
+
+Deletes the specified notification channel so notifications are no longer delivered to it.
+
+`DELETE /notification_channels/{id}`
+
+```python
+notification_channel = client.notification_channels.delete(
+    "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+)
+print(notification_channel.data)
+```
+
+Returns: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+## List all Notifications Events Conditions
+
+Returns a list of your notifications events conditions.
+
+`GET /notification_event_conditions`
+
+```python
+page = client.notification_event_conditions.list()
+page = page.data[0]
+print(page.id)
+```
+
+Returns: `allow_multiple_channels` (boolean), `associated_record_type` (enum: account, phone_number), `asynchronous` (boolean), `created_at` (date-time), `description` (string), `enabled` (boolean), `id` (string), `name` (string), `notification_event_id` (string), `parameters` (array[object]), `supported_channels` (array[string]), `updated_at` (date-time)
+
+## List all Notifications Events
+
+Returns a list of your notifications events.
+
+`GET /notification_events`
+
+```python
+page = client.notification_events.list()
+page = page.data[0]
+print(page.id)
+```
+
+Returns: `created_at` (date-time), `enabled` (boolean), `id` (string), `name` (string), `notification_category` (string), `updated_at` (date-time)
+
+## List all Notifications Profiles
+
+Returns a list of your notifications profiles.
+
+`GET /notification_profiles`
+
+```python
+page = client.notification_profiles.list()
+page = page.data[0]
+print(page.id)
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## Create a notification profile
+
+Creates a new notification profile, a named grouping used to organize notification settings, and returns it.
+
+`POST /notification_profiles`
+
+Optional: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+```python
+notification_profile = client.notification_profiles.create(
+    name="My Notification Profile",
+)
+print(notification_profile.data)
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## Get a notification profile
+
+Returns the details of a single notification profile by its identifier.
+
+`GET /notification_profiles/{id}`
+
+```python
+notification_profile = client.notification_profiles.retrieve(
+    "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+)
+print(notification_profile.data)
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## Update a notification profile
+
+Updates the specified notification profile and returns the updated profile.
+
+`PATCH /notification_profiles/{id}`
+
+Optional: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+```python
+notification_profile = client.notification_profiles.update(
+    notification_profile_id="182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+)
+print(notification_profile.data)
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## Delete a notification profile
+
+Deletes the specified notification profile from your account.
+
+`DELETE /notification_profiles/{id}`
+
+```python
+notification_profile = client.notification_profiles.delete(
+    "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+)
+print(notification_profile.data)
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## List notification settings
+
+Returns a paginated list of your notification settings, which map notification event types to profiles and channels.
+
+`GET /notification_settings`
+
+```python
+page = client.notification_settings.list()
+page = page.data[0]
+print(page.id)
+```
+
+Returns: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
+
+## Add a Notification Setting
+
+Adds a notification setting that enables delivery of a notification event type to a notification profile.
+
+`POST /notification_settings`
+
+Optional: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
+
+```python
+notification_setting = client.notification_settings.create()
+print(notification_setting.data)
+```
+
+Returns: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
+
+## Get a notification setting
+
+Returns the details of a single notification setting by its identifier.
+
+`GET /notification_settings/{id}`
+
+```python
+notification_setting = client.notification_settings.retrieve(
+    "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+)
+print(notification_setting.data)
+```
+
+Returns: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
+
+## Delete a notification setting
+
+Deletes the specified notification setting, disabling that notification delivery.
+
+`DELETE /notification_settings/{id}`
+
+```python
+notification_setting = client.notification_settings.delete(
+    "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+)
+print(notification_setting.data)
+```
+
+Returns: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)

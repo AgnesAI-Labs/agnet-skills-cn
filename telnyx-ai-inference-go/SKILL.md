@@ -1,0 +1,862 @@
+---
+name: "telnyx-ai-inference-go"
+description: >-
+  Access Telnyx LLM inference APIs, embeddings, and AI analytics for call insights and summaries. This skill provides Go SDK examples.
+author: "telnyx"
+version: "1.0.0"
+license: MIT
+category: development
+category_name: Developer Tools
+category_name_zh: 开发工具
+tags:
+  - telnyx
+  - ai
+  - inference
+  - go
+examples:
+  - Use telnyx ai inference go for this task
+  - Help me apply telnyx ai inference go to my current project
+name_zh: "Telnyx AI 推理 Go"
+description_zh: >-
+  Telnyx AI 推理 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+examples_zh:
+  - 使用Telnyx AI 推理 Go处理此任务
+  - 帮我将Telnyx AI 推理 Go应用到当前项目中
+---
+
+<!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->
+
+# Telnyx Ai Inference - Go
+
+## Installation
+
+```bash
+go get github.com/team-telnyx/telnyx-go
+```
+
+## Setup
+
+```go
+import (
+  "context"
+  "fmt"
+  "os"
+
+  "github.com/team-telnyx/telnyx-go"
+  "github.com/team-telnyx/telnyx-go/option"
+)
+
+client := telnyx.NewClient(
+  option.WithAPIKey(os.Getenv("TELNYX_API_KEY")),
+  option.WithPublicKey(os.Getenv("TELNYX_PUBLIC_KEY")), // Required for client.Webhooks.Unwrap (webhook verification)
+)
+```
+
+All examples below assume `client` is already initialized as shown above.
+
+## Error Handling
+
+All API calls can fail with network errors, rate limits (429), validation errors (422),
+or authentication errors (401). Always handle errors in production code:
+
+```go
+import "errors"
+
+result, err := client.Messages.Send(ctx, params)
+if err != nil {
+  var apiErr *telnyx.Error
+  if errors.As(err, &apiErr) {
+    switch apiErr.StatusCode {
+    case 422:
+      fmt.Println("Validation error — check required fields and formats")
+    case 429:
+      // Rate limited — wait, then retry the request (bounded exponential backoff)
+      fmt.Println("Rate limited, retrying...")
+    default:
+      fmt.Printf("API error %d: %s\n", apiErr.StatusCode, apiErr.Error())
+    }
+  } else {
+    fmt.Println("Network error — check connectivity and retry")
+  }
+  return err // Propagate: a failed request must never look like success to the caller
+}
+```
+
+Common error codes: `401` invalid API key, `403` insufficient permissions,
+`404` resource not found, `422` validation error (check field formats),
+`429` rate limited (retry with exponential backoff).
+
+## Important Notes
+
+- **Pagination:** Use `ListAutoPaging()` for automatic iteration: `iter := client.Resource.ListAutoPaging(ctx, params); for iter.Next() { item := iter.Current() }`.
+
+## Transcribe speech to text
+
+Transcribe speech to text. This endpoint is consistent with the [OpenAI Transcription API](https://platform.openai.com/docs/api-reference/audio/createTranscription) and may be used with the OpenAI JS or Python SDK.
+
+`POST /ai/audio/transcriptions`
+
+```go
+	response, err := client.AI.Audio.Transcribe(context.Background(), telnyx.AIAudioTranscribeParams{
+		Model: telnyx.AIAudioTranscribeParamsModelDistilWhisperDistilLargeV2,
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Text)
+```
+
+Returns: `duration` (number), `segments` (array[object]), `text` (string), `words` (array[object])
+
+## List conversations
+
+Retrieve a list of all AI conversations configured by the user. Supports [PostgREST-style query parameters](https://postgrest.org/en/stable/api.html#horizontal-filtering-rows) for filtering. Examples are included for the standard metadata fields, but you can filter on any field in the metadata JSON object.
+
+`GET /ai/conversations`
+
+```go
+	conversations, err := client.AI.Conversations.List(context.Background(), telnyx.AIConversationListParams{})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", conversations.Data)
+```
+
+Returns: `created_at` (date-time), `id` (uuid), `last_message_at` (date-time), `metadata` (object), `name` (string)
+
+## Create a conversation
+
+Creates a new AI conversation, the container for messages exchanged with an assistant, and returns the created conversation.
+
+`POST /ai/conversations`
+
+Optional: `metadata` (object), `name` (string)
+
+```go
+	conversation, err := client.AI.Conversations.New(context.Background(), telnyx.AIConversationNewParams{})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", conversation.ID)
+```
+
+Returns: `created_at` (date-time), `id` (uuid), `last_message_at` (date-time), `metadata` (object), `name` (string)
+
+## Aggregate Conversation Insights
+
+Aggregate conversation insights by specified fields
+
+`GET /ai/conversations/conversation-insights/aggregates`
+
+```go
+	response, err := client.AI.Conversations.ConversationInsights.GetAggregates(context.Background())
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Data)
+```
+
+Returns: `record_count` (integer)
+
+## Get Insight Template Groups
+
+Returns a paginated list of your insight template groups. Groups organize related insight templates that are applied together when analyzing conversations.
+
+`GET /ai/conversations/insight-groups`
+
+```go
+	page, err := client.AI.Conversations.InsightGroups.GetInsightGroups(context.Background(), telnyx.AIConversationInsightGroupGetInsightGroupsParams{})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", page)
+```
+
+Returns: `created_at` (date-time), `description` (string), `id` (uuid), `insights` (array[object]), `name` (string), `webhook` (string)
+
+## Create Insight Template Group
+
+Creates a new insight template group for organizing related insight templates, and returns the created group.
+
+`POST /ai/conversations/insight-groups` — Required: `name`
+
+Optional: `description` (string), `webhook` (string)
+
+```go
+	insightTemplateGroupDetail, err := client.AI.Conversations.InsightGroups.InsightGroups(context.Background(), telnyx.AIConversationInsightGroupInsightGroupsParams{
+		Name: "my-resource",
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", insightTemplateGroupDetail.Data)
+```
+
+Returns: `created_at` (date-time), `description` (string), `id` (uuid), `insights` (array[object]), `name` (string), `webhook` (string)
+
+## Get Insight Template Group
+
+Returns the details of a single insight template group, including the insight templates assigned to it.
+
+`GET /ai/conversations/insight-groups/{group_id}`
+
+```go
+	insightTemplateGroupDetail, err := client.AI.Conversations.InsightGroups.Get(context.Background(), "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", insightTemplateGroupDetail.Data)
+```
+
+Returns: `created_at` (date-time), `description` (string), `id` (uuid), `insights` (array[object]), `name` (string), `webhook` (string)
+
+## Update Insight Template Group
+
+Updates the specified insight template group and returns the updated group.
+
+`PUT /ai/conversations/insight-groups/{group_id}`
+
+Optional: `description` (string), `name` (string), `webhook` (string)
+
+```go
+	insightTemplateGroupDetail, err := client.AI.Conversations.InsightGroups.Update(
+		context.Background(),
+		"182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+		telnyx.AIConversationInsightGroupUpdateParams{},
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", insightTemplateGroupDetail.Data)
+```
+
+Returns: `created_at` (date-time), `description` (string), `id` (uuid), `insights` (array[object]), `name` (string), `webhook` (string)
+
+## Delete Insight Template Group
+
+Permanently deletes the specified insight template group by its ID.
+
+`DELETE /ai/conversations/insight-groups/{group_id}`
+
+```go
+	err := client.AI.Conversations.InsightGroups.Delete(context.Background(), "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e")
+	if err != nil {
+		log.Fatal(err)
+	}
+```
+
+## Assign Insight Template To Group
+
+Assigns the specified insight template to the specified insight template group.
+
+`POST /ai/conversations/insight-groups/{group_id}/insights/{insight_id}/assign`
+
+```go
+	err := client.AI.Conversations.InsightGroups.Insights.Assign(
+		context.Background(),
+		"182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+		telnyx.AIConversationInsightGroupInsightAssignParams{
+			GroupID: "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+		},
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+```
+
+## Unassign Insight Template From Group
+
+Removes the specified insight template from the specified group. The insight template itself is not deleted.
+
+`DELETE /ai/conversations/insight-groups/{group_id}/insights/{insight_id}/unassign`
+
+```go
+	err := client.AI.Conversations.InsightGroups.Insights.DeleteUnassign(
+		context.Background(),
+		"182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+		telnyx.AIConversationInsightGroupInsightDeleteUnassignParams{
+			GroupID: "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+		},
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+```
+
+## Get Insight Templates
+
+Returns a paginated list of your insight templates. Insight templates define analyses that run over AI conversations to extract structured findings.
+
+`GET /ai/conversations/insights`
+
+```go
+	page, err := client.AI.Conversations.Insights.List(context.Background(), telnyx.AIConversationInsightListParams{})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", page)
+```
+
+Returns: `created_at` (date-time), `id` (uuid), `insight_type` (enum: custom, default), `instructions` (string), `json_schema` (object), `name` (string), `webhook` (string)
+
+## Create Insight Template
+
+Creates a new insight template defining an analysis to run over conversations, and returns the created template.
+
+`POST /ai/conversations/insights` — Required: `instructions`, `name`
+
+Optional: `json_schema` (object), `webhook` (string)
+
+```go
+	insightTemplateDetail, err := client.AI.Conversations.Insights.New(context.Background(), telnyx.AIConversationInsightNewParams{
+		Instructions: "You are a helpful assistant.",
+		Name: "my-resource",
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", insightTemplateDetail.Data)
+```
+
+Returns: `created_at` (date-time), `id` (uuid), `insight_type` (enum: custom, default), `instructions` (string), `json_schema` (object), `name` (string), `webhook` (string)
+
+## Get Insight Template
+
+Returns the details of a single insight template by its ID, including its configuration.
+
+`GET /ai/conversations/insights/{insight_id}`
+
+```go
+	insightTemplateDetail, err := client.AI.Conversations.Insights.Get(context.Background(), "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", insightTemplateDetail.Data)
+```
+
+Returns: `created_at` (date-time), `id` (uuid), `insight_type` (enum: custom, default), `instructions` (string), `json_schema` (object), `name` (string), `webhook` (string)
+
+## Update Insight Template
+
+Updates the specified insight template and returns the updated template.
+
+`PUT /ai/conversations/insights/{insight_id}`
+
+Optional: `instructions` (string), `json_schema` (object), `name` (string), `webhook` (string)
+
+```go
+	insightTemplateDetail, err := client.AI.Conversations.Insights.Update(
+		context.Background(),
+		"182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+		telnyx.AIConversationInsightUpdateParams{},
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", insightTemplateDetail.Data)
+```
+
+Returns: `created_at` (date-time), `id` (uuid), `insight_type` (enum: custom, default), `instructions` (string), `json_schema` (object), `name` (string), `webhook` (string)
+
+## Delete Insight Template
+
+Permanently deletes the specified insight template by its ID.
+
+`DELETE /ai/conversations/insights/{insight_id}`
+
+```go
+	err := client.AI.Conversations.Insights.Delete(context.Background(), "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e")
+	if err != nil {
+		log.Fatal(err)
+	}
+```
+
+## List conversation quality records
+
+List per-call quality records of AI Assistant voice calls, newest call first, filtered by assistant, assistant version and the time the call ended. See [Call quality signals](https://developers.telnyx.com/docs/inference/ai-insights/call-quality) for definitions.
+
+`GET /ai/conversations/quality`
+
+```go
+	quality, err := client.AI.Conversations.Quality.List(context.Background())
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", quality.Data)
+```
+
+Returns: `assistant_id` (string), `assistant_turn_count` (integer), `assistant_version_id` (string | null), `conversation_id` (uuid), `duration_ms` (integer), `end_reason` (enum: user_hangup, assistant_hangup, transfer, error, timeout, other), `ended_at` (date-time), `error_count` (integer), `llm_failure` (boolean), `loop_detected` (boolean), `max_repeated_replies` (integer), `response_latency_p50_ms` (integer | null), `response_latency_p95_ms` (integer | null), `silence_timeout_count` (integer), `started_at` (date-time), `stt_failure` (boolean), `task_success` (boolean | null), `time_to_first_speech_ms` (integer | null), `tts_failure` (boolean), `user_turn_count` (integer)
+
+## Get a conversation
+
+Retrieve a specific AI conversation by its ID.
+
+`GET /ai/conversations/{conversation_id}`
+
+```go
+	conversation, err := client.AI.Conversations.Get(context.Background(), "conversation_id")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", conversation.Data)
+```
+
+Returns: `created_at` (date-time), `id` (uuid), `last_message_at` (date-time), `metadata` (object), `name` (string)
+
+## Update conversation metadata
+
+Update metadata for a specific conversation.
+
+`PUT /ai/conversations/{conversation_id}`
+
+Optional: `metadata` (object)
+
+```go
+	conversation, err := client.AI.Conversations.Update(
+		context.Background(),
+		"conversation_id",
+		telnyx.AIConversationUpdateParams{},
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", conversation.Data)
+```
+
+Returns: `created_at` (date-time), `id` (uuid), `last_message_at` (date-time), `metadata` (object), `name` (string)
+
+## Delete a conversation
+
+Delete a specific conversation by its ID. Permanently deletes the conversation and its associated data: the conversation's messages, its insight generation results, any conversation memories, and its webhook request logs. Recordings are not deleted — recordings are managed separately through the /v2/recordings endpoints. This action cannot be undone.
+
+`DELETE /ai/conversations/{conversation_id}`
+
+```go
+	err := client.AI.Conversations.Delete(context.Background(), "conversation_id")
+	if err != nil {
+		log.Fatal(err)
+	}
+```
+
+## Get insights for a conversation
+
+Retrieve insights for a specific conversation
+
+`GET /ai/conversations/{conversation_id}/conversations-insights`
+
+```go
+	response, err := client.AI.Conversations.GetConversationsInsights(context.Background(), "conversation_id")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Data)
+```
+
+Returns: `conversation_insights` (array[object]), `created_at` (date-time), `id` (string), `status` (enum: pending, in_progress, completed, failed)
+
+## Delete a conversation's insight generation results
+
+Delete one insight generation request for a conversation. Generation results are stored per conversation and per insight template; deleting a request permanently removes the stored result but does not stop insight generation from running again. To remove every insight result for the conversation, delete the conversation itself.
+
+`DELETE /ai/conversations/{conversation_id}/conversations-insights/{insight_id}`
+
+```go
+	err := client.AI.Conversations.DeleteDelete(
+		context.Background(),
+		"conversation_id",
+		"insight_id",
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+```
+
+## Create Message
+
+Add a new message to the conversation. Used to insert a new messages to a conversation manually ( without using chat endpoint )
+
+`POST /ai/conversations/{conversation_id}/message` — Required: `role`
+
+Optional: `content` (string), `metadata` (object), `name` (string), `sent_at` (date-time), `tool_call_id` (string), `tool_calls` (array[object]), `tool_choice` (object)
+
+```go
+	err := client.AI.Conversations.AddMessage(
+		context.Background(),
+		"182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
+		telnyx.AIConversationAddMessageParams{
+			Role: "user",
+		},
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+```
+
+## Get conversation messages
+
+Retrieve messages for a specific conversation, including tool calls made by the assistant.
+
+`GET /ai/conversations/{conversation_id}/messages`
+
+```go
+	page, err := client.AI.Conversations.Messages.List(
+		context.Background(),
+		"conversation_id",
+		telnyx.AIConversationMessageListParams{},
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", page)
+```
+
+Returns: `created_at` (date-time), `metadata` (object), `role` (enum: user, assistant, tool), `sent_at` (date-time), `text` (string), `tool_calls` (array[object])
+
+## Get a conversation's quality record
+
+Retrieve the per-call quality record of an AI Assistant voice call. See [Call quality signals](https://developers.telnyx.com/docs/inference/ai-insights/call-quality) for definitions.
+
+`GET /ai/conversations/{conversation_id}/quality`
+
+```go
+	response, err := client.AI.Conversations.Quality.Get(
+		context.Background(),
+		"conversation_id",
+	)
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Data)
+```
+
+Returns: `assistant_id` (string), `assistant_turn_count` (integer), `assistant_version_id` (string | null), `conversation_id` (uuid), `duration_ms` (integer), `end_reason` (enum: user_hangup, assistant_hangup, transfer, error, timeout, other), `ended_at` (date-time), `error_count` (integer), `llm_failure` (boolean), `loop_detected` (boolean), `max_repeated_replies` (integer), `response_latency_p50_ms` (integer | null), `response_latency_p95_ms` (integer | null), `silence_timeout_count` (integer), `started_at` (date-time), `stt_failure` (boolean), `task_success` (boolean | null), `time_to_first_speech_ms` (integer | null), `tts_failure` (boolean), `user_turn_count` (integer)
+
+## Get Tasks by Status
+
+Retrieve tasks for the user that are either `queued`, `processing`, `failed`, `success` or `partial_success` based on the query string. Defaults to `queued` and `processing`.
+
+`GET /ai/embeddings`
+
+```go
+	embeddings, err := client.AI.Embeddings.List(context.Background(), telnyx.AIEmbeddingListParams{})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", embeddings.Data)
+```
+
+Returns: `bucket` (string), `created_at` (date-time), `finished_at` (date-time), `status` (enum: queued, processing, success, failure, partial_success), `task_id` (string), `task_name` (string), `user_id` (string)
+
+## Embed documents
+
+Perform embedding on a Telnyx Storage Bucket using an embedding model. The current supported file types are:
+- PDF
+- HTML
+- txt/unstructured text files
+- json
+- csv
+- audio / video (mp3, mp4, mpeg, mpga, m4a, wav, or webm ) - Max of 100mb file size. Any files not matching the above types will be attempted to be embedded as unstructured text.
+
+`POST /ai/embeddings` — Required: `bucket_name`
+
+Optional: `document_chunk_overlap_size` (integer), `document_chunk_size` (integer), `embedding_model` (object), `loader` (object)
+
+```go
+	embeddingResponse, err := client.AI.Embeddings.New(context.Background(), telnyx.AIEmbeddingNewParams{
+		BucketName: "my-bucket",
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", embeddingResponse.Data)
+```
+
+Returns: `created_at` (string), `finished_at` (string | null), `status` (string), `task_id` (uuid), `task_name` (string), `user_id` (uuid)
+
+## List embedded buckets
+
+Returns the list of storage buckets that have been embedded for your account, for use with similarity search.
+
+`GET /ai/embeddings/buckets`
+
+```go
+	buckets, err := client.AI.Embeddings.Buckets.List(context.Background())
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", buckets.Data)
+```
+
+Returns: `buckets` (array[string])
+
+## Get file-level embedding statuses for a bucket
+
+Get all embedded files for a given user bucket, including their processing status.
+
+`GET /ai/embeddings/buckets/{bucket_name}`
+
+```go
+	bucket, err := client.AI.Embeddings.Buckets.Get(context.Background(), "bucket_name")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", bucket.Data)
+```
+
+Returns: `created_at` (date-time), `error_reason` (string), `filename` (string), `last_embedded_at` (date-time), `status` (string), `updated_at` (date-time)
+
+## Disable AI for an Embedded Bucket
+
+Deletes an entire bucket's embeddings and disables the bucket for AI-use, returning it to normal storage pricing.
+
+`DELETE /ai/embeddings/buckets/{bucket_name}`
+
+```go
+	err := client.AI.Embeddings.Buckets.Delete(context.Background(), "bucket_name")
+	if err != nil {
+		log.Fatal(err)
+	}
+```
+
+## Search for documents
+
+Perform a similarity search on a Telnyx Storage Bucket, returning the most similar `num_docs` document chunks to the query. Currently the only available distance metric is cosine similarity which will return a `distance` between 0 and 1. The lower the distance, the more similar the returned document chunks are to the query.
+
+`POST /ai/embeddings/similarity-search` — Required: `bucket_name`, `query`
+
+Optional: `num_of_docs` (integer)
+
+```go
+	response, err := client.AI.Embeddings.SimilaritySearch(context.Background(), telnyx.AIEmbeddingSimilaritySearchParams{
+		BucketName: "my-bucket",
+		Query: "What is Telnyx?",
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Data)
+```
+
+Returns: `distance` (number), `document_chunk` (string), `metadata` (object)
+
+## Embed URL content
+
+Embed website content from a specified URL, including child pages up to 5 levels deep within the same domain. The process crawls and loads content from the main URL and its linked pages into a Telnyx Cloud Storage bucket.
+
+`POST /ai/embeddings/url` — Required: `url`, `bucket_name`
+
+```go
+	embeddingResponse, err := client.AI.Embeddings.URL(context.Background(), telnyx.AIEmbeddingURLParams{
+		BucketName: "my-bucket",
+		URL: "https://example.com/resource",
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", embeddingResponse.Data)
+```
+
+Returns: `created_at` (string), `finished_at` (string | null), `status` (string), `task_id` (uuid), `task_name` (string), `user_id` (uuid)
+
+## Get an embedding task's status
+
+Check the status of a current embedding task. Will be one of the following:
+- `queued` - Task is waiting to be picked up by a worker
+- `processing` - The embedding task is running
+- `success` - Task completed successfully and the bucket is embedded
+- `failure` - Task failed and no files were embedded successfully
+- `partial_success` - Some files were embedded successfully, but at least one failed
+
+`GET /ai/embeddings/{task_id}`
+
+```go
+	embedding, err := client.AI.Embeddings.Get(context.Background(), "task_id")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", embedding.Data)
+```
+
+Returns: `created_at` (string), `finished_at` (string), `status` (enum: queued, processing, success, failure, partial_success), `task_id` (uuid), `task_name` (string)
+
+## Create embeddings
+
+Creates an embedding vector representing the input text. This endpoint is compatible with the [OpenAI Embeddings API](https://platform.openai.com/docs/api-reference/embeddings) and may be used with the OpenAI JS or Python SDK by setting the base URL to `https://api.telnyx.com/v2/ai/openai`.
+
+`POST /ai/openai/embeddings` — Required: `input`, `model`
+
+Optional: `dimensions` (integer), `encoding_format` (enum: float, base64), `user` (string)
+
+```go
+	response, err := client.AI.OpenAI.Embeddings.NewEmbeddings(context.Background(), telnyx.AIOpenAIEmbeddingNewEmbeddingsParams{
+		Input: telnyx.AIOpenAIEmbeddingNewEmbeddingsParamsInputUnion{
+			OfString: telnyx.String("The quick brown fox jumps over the lazy dog"),
+		},
+		Model: "thenlper/gte-large",
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Data)
+```
+
+Returns: `data` (array[object]), `model` (string), `object` (string), `usage` (object)
+
+## List embedding models
+
+Returns a list of available embedding models. This endpoint is compatible with the OpenAI Models API format.
+
+`GET /ai/openai/embeddings/models`
+
+```go
+	response, err := client.AI.OpenAI.Embeddings.ListEmbeddingModels(context.Background())
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Data)
+```
+
+Returns: `created` (integer), `id` (string), `object` (string), `owned_by` (string)
+
+## Summarize file content
+
+Generate a summary of a file's contents. Supports the following text formats: 
+- PDF, HTML, txt, json, csv
+
+ Supports the following media formats (billed for both the transcription and summary): 
+- flac, mp3, mp4, mpeg, mpga, m4a, ogg, wav, or webm
+- Up to 100 MB
+
+`POST /ai/summarize` — Required: `bucket`, `filename`
+
+Optional: `system_prompt` (string)
+
+```go
+	response, err := client.AI.Summarize(context.Background(), telnyx.AISummarizeParams{
+		Bucket: "my-bucket",
+		Filename: "data.csv",
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Data)
+```
+
+Returns: `summary` (string)
+
+## Get all Speech to Text batch report requests
+
+Retrieves all Speech to Text batch report requests for the authenticated user
+
+`GET /legacy/reporting/batch_detail_records/speech_to_text`
+
+```go
+	speechToTexts, err := client.Legacy.Reporting.BatchDetailRecords.SpeechToText.List(context.Background())
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", speechToTexts.Data)
+```
+
+Returns: `created_at` (date-time), `download_link` (string), `end_date` (date-time), `id` (string), `record_type` (string), `start_date` (date-time), `status` (enum: PENDING, COMPLETE, FAILED, EXPIRED)
+
+## Create a new Speech to Text batch report request
+
+Creates a new Speech to Text batch report request with the specified filters
+
+`POST /legacy/reporting/batch_detail_records/speech_to_text` — Required: `start_date`, `end_date`
+
+```go
+	speechToText, err := client.Legacy.Reporting.BatchDetailRecords.SpeechToText.New(context.Background(), telnyx.LegacyReportingBatchDetailRecordSpeechToTextNewParams{
+		EndDate:   time.Now(),
+		StartDate: time.Now(),
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", speechToText.Data)
+```
+
+Returns: `created_at` (date-time), `download_link` (string), `end_date` (date-time), `id` (string), `record_type` (string), `start_date` (date-time), `status` (enum: PENDING, COMPLETE, FAILED, EXPIRED)
+
+## Get a specific Speech to Text batch report request
+
+Retrieves a specific Speech to Text batch report request by ID
+
+`GET /legacy/reporting/batch_detail_records/speech_to_text/{id}`
+
+```go
+	speechToText, err := client.Legacy.Reporting.BatchDetailRecords.SpeechToText.Get(context.Background(), "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", speechToText.Data)
+```
+
+Returns: `created_at` (date-time), `download_link` (string), `end_date` (date-time), `id` (string), `record_type` (string), `start_date` (date-time), `status` (enum: PENDING, COMPLETE, FAILED, EXPIRED)
+
+## Delete a Speech to Text batch report request
+
+Deletes a specific Speech to Text batch report request by ID
+
+`DELETE /legacy/reporting/batch_detail_records/speech_to_text/{id}`
+
+```go
+	speechToText, err := client.Legacy.Reporting.BatchDetailRecords.SpeechToText.Delete(context.Background(), "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", speechToText.Data)
+```
+
+Returns: `created_at` (date-time), `download_link` (string), `end_date` (date-time), `id` (string), `record_type` (string), `start_date` (date-time), `status` (enum: PENDING, COMPLETE, FAILED, EXPIRED)
+
+## Get speech to text usage report
+
+Generate and fetch speech to text usage report synchronously. This endpoint will both generate and fetch the speech to text report over a specified time period.
+
+`GET /legacy/reporting/usage_reports/speech_to_text`
+
+```go
+	response, err := client.Legacy.Reporting.UsageReports.GetSpeechToText(context.Background(), telnyx.LegacyReportingUsageReportGetSpeechToTextParams{})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Data)
+```
+
+Returns: `data` (object)
+
+## Generate speech from text
+
+Generate synthesized speech audio from text input. Returns audio in the requested format (binary audio stream, base64-encoded JSON, or an audio URL for later retrieval). Authentication is provided via the standard `Authorization: Bearer ` header.
+
+`POST /text-to-speech/speech`
+
+Optional: `aws` (object), `azure` (object), `disable_cache` (boolean), `elevenlabs` (object), `humain` (object), `language` (string), `minimax` (object), `output_type` (enum: binary_output, base64_output), `provider` (enum: aws, telnyx, azure, elevenlabs, minimax, resemble, xai, humain, soniox), `resemble` (object), `soniox` (object), `telnyx` (object), `text` (string), `text_type` (enum: text, ssml), `voice` (string), `voice_settings` (object), `xai` (object)
+
+```go
+	response, err := client.TextToSpeech.Generate(context.Background(), telnyx.TextToSpeechGenerateParams{})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Base64Audio)
+```
+
+Returns: `base64_audio` (string)
+
+## List available voices
+
+Retrieve a list of available voices from one or all TTS providers. When `provider` is specified, returns voices for that provider only. Otherwise, returns voices from all providers.
+
+`GET /text-to-speech/voices`
+
+```go
+	response, err := client.TextToSpeech.ListVoices(context.Background(), telnyx.TextToSpeechListVoicesParams{})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("%+v\n", response.Voices)
+```
+
+Returns: `voices` (array[object])

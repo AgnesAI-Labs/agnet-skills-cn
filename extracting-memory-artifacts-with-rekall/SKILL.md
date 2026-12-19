@@ -1,0 +1,85 @@
+---
+name: "extracting-memory-artifacts-with-rekall"
+description: >-
+  'Uses Rekall memory forensics framework to analyze memory dumps for process hollowing, injected code via VAD anomalies, hidden processes, and rootkit detection. Applies plugins like pslist, psscan, vadinfo, malfind, and dlllist to extract forensic artifacts from Windows memory images. Use during incident response memory analysis. '
+author: "mahipal"
+version: "1.0"
+license: Apache-2.0
+category: professional
+category_name: Professional Domains
+category_name_zh: 专业领域
+tags:
+  - memory
+  - artifacts
+  - rekall
+examples:
+  - Use extracting memory artifacts with rekall for this task
+  - Help me apply extracting memory artifacts with rekall to my current project
+name_zh: "提取内存制品 Rekall"
+description_zh: >-
+  提取内存制品 Rekall：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+examples_zh:
+  - 使用提取内存制品 Rekall处理此任务
+  - 帮我将提取内存制品 Rekall应用到当前项目中
+---
+
+# Extracting Memory Artifacts with Rekall
+
+
+## When to Use
+
+- When performing authorized security testing that involves extracting memory artifacts with rekall
+- When analyzing malware samples or attack artifacts in a controlled environment
+- When conducting red team exercises or penetration testing engagements
+- When building detection capabilities based on offensive technique understanding
+
+## Prerequisites
+
+- Familiarity with security operations concepts and tools
+- Access to a test or lab environment for safe execution
+- Python 3.8+ with required dependencies installed
+- Appropriate authorization for any testing activities
+
+## Instructions
+
+Use Rekall to analyze memory dumps for signs of compromise including process
+injection, hidden processes, and suspicious network connections.
+
+```python
+from rekall import session
+from rekall import plugins
+
+# Create a Rekall session with a memory image
+s = session.Session(
+    filename="/path/to/memory.raw",
+    autodetect=["rsds"],
+    profile_path=["https://github.com/google/rekall-profiles/raw/master"]
+)
+
+# List processes
+for proc in s.plugins.pslist():
+    print(proc)
+
+# Detect injected code
+for result in s.plugins.malfind():
+    print(result)
+```
+
+Key analysis steps:
+1. Load memory image and auto-detect profile
+2. Run pslist and psscan to find hidden processes
+3. Use malfind to detect injected/hollowed code in process VADs
+4. Examine network connections with netscan
+5. Extract suspicious DLLs and drivers with dlllist/modules
+
+## Examples
+
+```python
+from rekall import session
+s = session.Session(filename="memory.raw")
+# Compare pslist vs psscan for hidden processes
+pslist_pids = set(p.pid for p in s.plugins.pslist())
+psscan_pids = set(p.pid for p in s.plugins.psscan())
+hidden = psscan_pids - pslist_pids
+print(f"Hidden PIDs: {hidden}")
+```

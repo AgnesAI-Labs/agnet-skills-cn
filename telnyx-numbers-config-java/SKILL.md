@@ -1,0 +1,537 @@
+---
+name: "telnyx-numbers-config-java"
+description: >-
+  Configure phone number settings including caller ID, call forwarding, messaging enablement, and connection assignments. This skill provides Java SDK examples.
+author: "telnyx"
+version: "1.0.0"
+license: MIT
+category: development
+category_name: Developer Tools
+category_name_zh: 开发工具
+tags:
+  - telnyx
+  - numbers
+  - config
+  - java
+examples:
+  - Use telnyx numbers config java for this task
+  - Help me apply telnyx numbers config java to my current project
+name_zh: "Telnyx 号码配置 Java"
+description_zh: >-
+  Telnyx 号码配置 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+examples_zh:
+  - 使用Telnyx 号码配置 Java处理此任务
+  - 帮我将Telnyx 号码配置 Java应用到当前项目中
+---
+
+<!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->
+
+# Telnyx Numbers Config - Java
+
+## Installation
+
+```text
+<!-- Maven -->
+<dependency>
+    <groupId>com.telnyx.sdk</groupId>
+    <artifactId>telnyx</artifactId>
+    <version>6.99.0</version>
+</dependency>
+
+// Gradle
+implementation("com.telnyx.sdk:telnyx:6.99.0")
+```
+
+## Setup
+
+```java
+import com.telnyx.sdk.client.TelnyxClient;
+import com.telnyx.sdk.client.okhttp.TelnyxOkHttpClient;
+
+// fromEnv() reads TELNYX_API_KEY and TELNYX_PUBLIC_KEY (the public key is required for
+// client.webhooks().unwrap() — webhook verification)
+TelnyxClient client = TelnyxOkHttpClient.fromEnv();
+```
+
+All examples below assume `client` is already initialized as shown above.
+
+## Error Handling
+
+All API calls can fail with network errors, rate limits (429), validation errors (422),
+or authentication errors (401). Always handle errors in production code:
+
+```java
+import com.telnyx.sdk.errors.TelnyxServiceException;
+
+try {
+    var result = client.messages().send(params);
+} catch (TelnyxServiceException e) {
+    System.err.println("API error " + e.statusCode() + ": " + e.getMessage());
+    if (e.statusCode() == 422) {
+        System.err.println("Validation error — check required fields and formats");
+    } else if (e.statusCode() == 429) {
+        // Rate limited — wait, then retry the request (bounded exponential backoff)
+        Thread.sleep(1000);
+        // ...retry the call here (give up after a few attempts)
+    }
+    throw e; // Re-throw: a failed request must never look like success to the caller
+}
+```
+
+Common error codes: `401` invalid API key, `403` insufficient permissions,
+`404` resource not found, `422` validation error (check field formats),
+`429` rate limited (retry with exponential backoff).
+
+## Important Notes
+
+- **Phone numbers** must be in E.164 format (e.g., `+13125550001`). Include the `+` prefix and country code. No spaces, dashes, or parentheses.
+- **Pagination:** List methods return a page. Use `.autoPager()` for automatic iteration: `for (var item : page.autoPager()) { ... }`. For manual control, use `.hasNextPage()` and `.nextPage()`.
+
+## Bulk update phone number profiles
+
+Starts a bulk update of messaging-profile assignments for the supplied phone numbers. The response identifies the order used to monitor processing.
+
+`POST /messaging_numbers_bulk_updates` — Required: `messaging_profile_id`, `numbers`
+
+Optional: `assign_only` (boolean)
+
+```java
+import com.telnyx.sdk.models.messagingnumbersbulkupdates.MessagingNumbersBulkUpdateCreateParams;
+import com.telnyx.sdk.models.messagingnumbersbulkupdates.MessagingNumbersBulkUpdateCreateResponse;
+import java.util.List;
+
+MessagingNumbersBulkUpdateCreateParams params = MessagingNumbersBulkUpdateCreateParams.builder()
+    .messagingProfileId("00000000-0000-0000-0000-000000000000")
+    .numbers(List.of(
+      "+18880000000",
+      "+18880000001",
+      "+18880000002"
+    ))
+    .build();
+MessagingNumbersBulkUpdateCreateResponse messagingNumbersBulkUpdate = client.messagingNumbersBulkUpdates().create(params);
+```
+
+Returns: `failed` (array[string]), `order_id` (uuid), `pending` (array[string]), `record_type` (enum: messaging_numbers_bulk_update), `success` (array[string])
+
+## Retrieve bulk update status
+
+Returns processing status and results for a bulk messaging-settings update order.
+
+`GET /messaging_numbers_bulk_updates/{order_id}`
+
+```java
+import com.telnyx.sdk.models.messagingnumbersbulkupdates.MessagingNumbersBulkUpdateRetrieveParams;
+import com.telnyx.sdk.models.messagingnumbersbulkupdates.MessagingNumbersBulkUpdateRetrieveResponse;
+
+MessagingNumbersBulkUpdateRetrieveResponse messagingNumbersBulkUpdate = client.messagingNumbersBulkUpdates().retrieve("550e8400-e29b-41d4-a716-446655440000");
+```
+
+Returns: `failed` (array[string]), `order_id` (uuid), `pending` (array[string]), `record_type` (enum: messaging_numbers_bulk_update), `success` (array[string])
+
+## List Mobile Phone Numbers
+
+Retrieve a paginated list of mobile phone numbers on your account.
+
+`GET /mobile_phone_numbers`
+
+```java
+var page = client.mobilePhoneNumbers().list();
+```
+
+Returns: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `cnam_listing` (object), `connection_id` (string | null), `connection_name` (string | null), `connection_type` (string | null), `country_iso_alpha2` (string), `created_at` (date-time), `customer_reference` (string | null), `id` (string), `inbound` (object), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `mobile_voice_enabled` (boolean), `noise_suppression` (enum: inbound, outbound, both, disabled), `outbound` (object), `phone_number` (string), `record_type` (string), `sim_card_id` (uuid), `status` (string), `tags` (array[string]), `updated_at` (date-time)
+
+## List mobile phone numbers with messaging settings
+
+Returns mobile phone numbers with their current messaging configuration.
+
+`GET /mobile_phone_numbers/messaging`
+
+```java
+import com.telnyx.sdk.models.mobilephonenumbers.messaging.MessagingListPage;
+import com.telnyx.sdk.models.mobilephonenumbers.messaging.MessagingListParams;
+
+MessagingListPage page = client.mobilePhoneNumbers().messaging().list();
+```
+
+Returns: `country_code` (string), `created_at` (date-time), `features` (object), `id` (string), `messaging_product` (string), `messaging_profile_id` (string | null), `organization_id` (string), `phone_number` (string), `record_type` (enum: messaging_phone_number, messaging_settings), `tags` (array[string]), `traffic_type` (string), `type` (enum: longcode), `updated_at` (date-time)
+
+## Retrieve a Mobile Phone Number
+
+Retrieve the details of a specific mobile phone number.
+
+`GET /mobile_phone_numbers/{id}`
+
+```java
+var response = client.mobilePhoneNumbers().retrieve("550e8400-e29b-41d4-a716-446655440000");
+```
+
+Returns: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `cnam_listing` (object), `connection_id` (string | null), `connection_name` (string | null), `connection_type` (string | null), `country_iso_alpha2` (string), `created_at` (date-time), `customer_reference` (string | null), `id` (string), `inbound` (object), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `mobile_voice_enabled` (boolean), `noise_suppression` (enum: inbound, outbound, both, disabled), `outbound` (object), `phone_number` (string), `record_type` (string), `sim_card_id` (uuid), `status` (string), `tags` (array[string]), `updated_at` (date-time)
+
+## Update a Mobile Phone Number
+
+Update the settings of a specific mobile phone number.
+
+`PATCH /mobile_phone_numbers/{id}`
+
+Optional: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `cnam_listing` (object), `connection_id` (string | null), `customer_reference` (string | null), `hd_voice_enabled` (boolean), `inbound` (object), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `noise_suppression` (boolean), `outbound` (object), `tags` (array[string])
+
+```java
+import com.telnyx.sdk.models.mobilePhoneNumbers.MobilePhoneNumberUpdateParams;
+
+MobilePhoneNumberUpdateParams params = MobilePhoneNumberUpdateParams.builder()
+    .customerReference("customer_reference")
+    .build();
+var response = client.mobilePhoneNumbers().update("id", params);
+```
+
+Returns: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `cnam_listing` (object), `connection_id` (string | null), `connection_name` (string | null), `connection_type` (string | null), `country_iso_alpha2` (string), `created_at` (date-time), `customer_reference` (string | null), `id` (string), `inbound` (object), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `mobile_voice_enabled` (boolean), `noise_suppression` (enum: inbound, outbound, both, disabled), `outbound` (object), `phone_number` (string), `record_type` (string), `sim_card_id` (uuid), `status` (string), `tags` (array[string]), `updated_at` (date-time)
+
+## Retrieve a mobile phone number with messaging settings
+
+Returns the messaging configuration for the specified mobile phone number.
+
+`GET /mobile_phone_numbers/{id}/messaging`
+
+```java
+import com.telnyx.sdk.models.mobilephonenumbers.messaging.MessagingRetrieveParams;
+import com.telnyx.sdk.models.mobilephonenumbers.messaging.MessagingRetrieveResponse;
+
+MessagingRetrieveResponse messaging = client.mobilePhoneNumbers().messaging().retrieve("550e8400-e29b-41d4-a716-446655440000");
+```
+
+Returns: `country_code` (string), `created_at` (date-time), `features` (object), `id` (string), `messaging_product` (string), `messaging_profile_id` (string | null), `organization_id` (string), `phone_number` (string), `record_type` (enum: messaging_phone_number, messaging_settings), `tags` (array[string]), `traffic_type` (string), `type` (enum: longcode), `updated_at` (date-time)
+
+## List phone numbers
+
+Returns phone numbers associated with the account. Results support pagination, sorting, and filters for number attributes, status, source, connections, billing groups, emergency addresses, tags, and customer references.
+
+`GET /phone_numbers`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberListPage;
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberListParams;
+
+PhoneNumberListPage page = client.phoneNumbers().list();
+```
+
+Returns: `activated_at` (object), `billing_group_id` (string | null), `call_forwarding_enabled` (boolean), `call_recording_enabled` (boolean), `caller_id_name_enabled` (boolean), `cnam_listing_enabled` (boolean), `connection_id` (string | null), `connection_name` (string | null), `country_iso_alpha2` (string), `created_at` (date-time), `customer_reference` (string | null), `deletion_lock_enabled` (boolean), `emergency_address_id` (string | null), `emergency_enabled` (boolean), `emergency_status` (enum: active, deprovisioning, disabled, provisioning, provisioning-failed), `external_pin` (string | null), `hd_voice_enabled` (boolean), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `messaging_campaign_id` (string | null), `messaging_profile_id` (string | null), `messaging_profile_name` (string | null), `phone_number` (string), `phone_number_type` (enum: local, toll_free, mobile, national, shared_cost, landline, tollfree, shortcode, longcode), `purchased_at` (string), `record_type` (string), `source_type` (object), `status` (enum: purchase-pending, purchase-failed, port-pending, port-failed, active, deleted, emergency-only, ported-out, port-out-pending, requirement-info-pending, requirement-info-under-review, requirement-info-exception, provision-pending), `t38_fax_gateway_enabled` (boolean), `tags` (array[string]), `updated_at` (string)
+
+## Verify ownership of phone numbers
+
+Verifies ownership of the provided phone numbers and returns a mapping of numbers to their IDs, plus a list of numbers not found in the account.
+
+`POST /phone_numbers/actions/verify_ownership` — Required: `phone_numbers`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.actions.ActionVerifyOwnershipParams;
+import com.telnyx.sdk.models.phonenumbers.actions.ActionVerifyOwnershipResponse;
+
+ActionVerifyOwnershipParams params = ActionVerifyOwnershipParams.builder()
+    .addPhoneNumber("+15551234567")
+    .build();
+ActionVerifyOwnershipResponse response = client.phoneNumbers().actions().verifyOwnership(params);
+```
+
+Returns: `found` (array[object]), `not_found` (array[string]), `record_type` (string)
+
+## Lists the phone numbers jobs
+
+Returns background jobs that operate on phone numbers. Filter by job type, target phone numbers, job status, or creation-time customer reference, and sort by creation time. Multiple phone-number or status values use OR semantics within that filter; different filter categories use AND semantics.
+
+`GET /phone_numbers/jobs`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.jobs.JobListPage;
+import com.telnyx.sdk.models.phonenumbers.jobs.JobListParams;
+
+JobListPage page = client.phoneNumbers().jobs().list();
+```
+
+Returns: `created_at` (string), `etc` (date-time), `failed_operations` (array[object]), `id` (uuid), `parameters` (object), `pending_operations` (array[object]), `phone_numbers` (array[object]), `record_type` (string), `status` (enum: pending, in_progress, completed, failed, expired), `successful_operations` (array[object]), `type` (enum: update_emergency_settings, delete_phone_numbers, update_phone_numbers), `updated_at` (string)
+
+## Delete a batch of numbers
+
+Creates a new background job to delete a batch of numbers. At most one thousand numbers can be updated per API call.
+
+`POST /phone_numbers/jobs/delete_phone_numbers` — Required: `phone_numbers`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.jobs.JobDeleteBatchParams;
+import com.telnyx.sdk.models.phonenumbers.jobs.JobDeleteBatchResponse;
+import java.util.List;
+
+JobDeleteBatchParams params = JobDeleteBatchParams.builder()
+    .phoneNumbers(List.of(
+      "+19705555098",
+      "+19715555098",
+      "32873127836"
+    ))
+    .build();
+JobDeleteBatchResponse response = client.phoneNumbers().jobs().deleteBatch(params);
+```
+
+Returns: `created_at` (string), `etc` (date-time), `failed_operations` (array[object]), `id` (uuid), `parameters` (object), `pending_operations` (array[object]), `phone_numbers` (array[object]), `record_type` (string), `status` (enum: pending, in_progress, completed, failed, expired), `successful_operations` (array[object]), `type` (enum: update_emergency_settings, delete_phone_numbers, update_phone_numbers), `updated_at` (string)
+
+## Update the emergency settings from a batch of numbers
+
+Creates a background job to update the emergency settings of a collection of phone numbers. At most one thousand numbers can be updated per API call.
+
+`POST /phone_numbers/jobs/update_emergency_settings` — Required: `emergency_enabled`, `phone_numbers`
+
+Optional: `emergency_address_id` (string | null)
+
+```java
+import com.telnyx.sdk.models.phonenumbers.jobs.JobUpdateEmergencySettingsBatchParams;
+import com.telnyx.sdk.models.phonenumbers.jobs.JobUpdateEmergencySettingsBatchResponse;
+import java.util.List;
+
+JobUpdateEmergencySettingsBatchParams params = JobUpdateEmergencySettingsBatchParams.builder()
+    .emergencyEnabled(true)
+    .phoneNumbers(List.of(
+      "+19705555098",
+      "+19715555098",
+      "32873127836"
+    ))
+    .build();
+JobUpdateEmergencySettingsBatchResponse response = client.phoneNumbers().jobs().updateEmergencySettingsBatch(params);
+```
+
+Returns: `created_at` (string), `etc` (date-time), `failed_operations` (array[object]), `id` (uuid), `parameters` (object), `pending_operations` (array[object]), `phone_numbers` (array[object]), `record_type` (string), `status` (enum: pending, in_progress, completed, failed, expired), `successful_operations` (array[object]), `type` (enum: update_emergency_settings, delete_phone_numbers, update_phone_numbers), `updated_at` (string)
+
+## Update a batch of numbers
+
+Creates a new background job to update a batch of numbers. At most one thousand numbers can be updated per API call. At least one of the updateable fields must be submitted.
+
+`POST /phone_numbers/jobs/update_phone_numbers` — Required: `phone_numbers`
+
+Optional: `billing_group_id` (string), `connection_id` (string), `customer_reference` (string), `deletion_lock_enabled` (boolean), `external_pin` (string), `hd_voice_enabled` (boolean), `tags` (array[string]), `voice` (object)
+
+```java
+import com.telnyx.sdk.models.phonenumbers.jobs.JobUpdateBatchParams;
+import com.telnyx.sdk.models.phonenumbers.jobs.JobUpdateBatchResponse;
+
+JobUpdateBatchParams params = JobUpdateBatchParams.builder()
+    .addPhoneNumber("1583466971586889004")
+    .addPhoneNumber("+13127367254")
+    .build();
+JobUpdateBatchResponse response = client.phoneNumbers().jobs().updateBatch(params);
+```
+
+Returns: `created_at` (string), `etc` (date-time), `failed_operations` (array[object]), `id` (uuid), `parameters` (object), `pending_operations` (array[object]), `phone_numbers` (array[object]), `record_type` (string), `status` (enum: pending, in_progress, completed, failed, expired), `successful_operations` (array[object]), `type` (enum: update_emergency_settings, delete_phone_numbers, update_phone_numbers), `updated_at` (string)
+
+## Retrieve a phone numbers job
+
+Returns the status and details of the phone-number background job identified by `id`.
+
+`GET /phone_numbers/jobs/{id}`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.jobs.JobRetrieveParams;
+import com.telnyx.sdk.models.phonenumbers.jobs.JobRetrieveResponse;
+
+JobRetrieveResponse job = client.phoneNumbers().jobs().retrieve("550e8400-e29b-41d4-a716-446655440000");
+```
+
+Returns: `created_at` (string), `etc` (date-time), `failed_operations` (array[object]), `id` (uuid), `parameters` (object), `pending_operations` (array[object]), `phone_numbers` (array[object]), `record_type` (string), `status` (enum: pending, in_progress, completed, failed, expired), `successful_operations` (array[object]), `type` (enum: update_emergency_settings, delete_phone_numbers, update_phone_numbers), `updated_at` (string)
+
+## List phone numbers with messaging settings
+
+Returns phone numbers with their current messaging product and messaging-profile assignments.
+
+`GET /phone_numbers/messaging`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.messaging.MessagingListPage;
+import com.telnyx.sdk.models.phonenumbers.messaging.MessagingListParams;
+
+MessagingListPage page = client.phoneNumbers().messaging().list();
+```
+
+Returns: `country_code` (string), `created_at` (date-time), `eligible_messaging_products` (array[string]), `features` (object), `health` (object), `id` (string), `messaging_product` (string), `messaging_profile_id` (string | null), `organization_id` (string), `phone_number` (string), `record_type` (enum: messaging_phone_number, messaging_settings), `tags` (array[string]), `test_mode` (boolean), `traffic_type` (string), `type` (enum: long-code, toll-free, short-code, longcode, tollfree, shortcode), `updated_at` (date-time)
+
+## Slim List phone numbers
+
+List phone numbers, This endpoint is a lighter version of the /phone_numbers endpoint having higher performance and rate limit.
+
+`GET /phone_numbers/slim`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberSlimListPage;
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberSlimListParams;
+
+PhoneNumberSlimListPage page = client.phoneNumbers().slimList();
+```
+
+Returns: `activated_at` (object), `billing_group_id` (string), `call_forwarding_enabled` (boolean), `call_recording_enabled` (boolean), `caller_id_name_enabled` (boolean), `cnam_listing_enabled` (boolean), `connection_id` (string), `country_iso_alpha2` (string), `created_at` (string), `customer_reference` (string), `emergency_address_id` (string), `emergency_enabled` (boolean), `emergency_status` (enum: active, deprovisioning, disabled, provisioning, provisioning-failed), `external_pin` (string), `hd_voice_enabled` (boolean), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `phone_number` (string), `phone_number_type` (enum: local, toll_free, mobile, national, shared_cost, landline, tollfree, shortcode, longcode), `purchased_at` (string), `record_type` (string), `status` (enum: purchase-pending, purchase-failed, port-pending, port-failed, active, deleted, emergency-only, ported-out, port-out-pending, requirement-info-pending, requirement-info-under-review, requirement-info-exception, provision-pending), `t38_fax_gateway_enabled` (boolean), `updated_at` (string)
+
+## List phone numbers with voice settings
+
+Returns account phone numbers together with their voice settings. Results support pagination, sorting, and filters for number, connection name, customer reference, and voice usage payment method.
+
+`GET /phone_numbers/voice`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.voice.VoiceListPage;
+import com.telnyx.sdk.models.phonenumbers.voice.VoiceListParams;
+
+VoiceListPage page = client.phoneNumbers().voice().list();
+```
+
+Returns: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `caller_id_name_lookup_tier` (enum: standard, enhanced), `cnam_listing` (object), `connection_id` (string), `customer_reference` (string), `emergency` (object), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `media_features` (object), `phone_number` (string), `record_type` (string), `tech_prefix_enabled` (boolean), `translated_number` (string), `usage_payment_method` (enum: pay-per-minute, channel)
+
+## Retrieve a phone number
+
+Returns the detailed configuration and current state of the phone number identified by `id`. ### Get this number's emergency address
+
+If `emergency_address_id` is set, use it with `GET /v2/addresses/{emergency_address_id}` to retrieve the address. The response also includes `emergency_enabled` and `emergency_status`.
+
+`GET /phone_numbers/{id}`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberRetrieveParams;
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberRetrieveResponse;
+
+PhoneNumberRetrieveResponse phoneNumber = client.phoneNumbers().retrieve("1293384261075731499");
+```
+
+Returns: `activated_at` (object), `billing_group_id` (string | null), `call_forwarding_enabled` (boolean), `call_recording_enabled` (boolean), `caller_id_name_enabled` (boolean), `cnam_listing_enabled` (boolean), `connection_id` (string | null), `connection_name` (string | null), `country_iso_alpha2` (string), `created_at` (date-time), `customer_reference` (string | null), `deletion_lock_enabled` (boolean), `emergency_address_id` (string | null), `emergency_enabled` (boolean), `emergency_status` (enum: active, deprovisioning, disabled, provisioning, provisioning-failed), `external_pin` (string | null), `hd_voice_enabled` (boolean), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `messaging_campaign_id` (string | null), `messaging_profile_id` (string | null), `messaging_profile_name` (string | null), `phone_number` (string), `phone_number_type` (enum: local, toll_free, mobile, national, shared_cost, landline, tollfree, shortcode, longcode), `purchased_at` (string), `record_type` (string), `source_type` (object), `status` (enum: purchase-pending, purchase-failed, port-pending, port-failed, active, deleted, emergency-only, ported-out, port-out-pending, requirement-info-pending, requirement-info-under-review, requirement-info-exception, provision-pending), `t38_fax_gateway_enabled` (boolean), `tags` (array[string]), `updated_at` (string)
+
+## Update a phone number
+
+Updates the configurable settings of the specified phone number. The response contains the complete updated phone-number representation.
+
+`PATCH /phone_numbers/{id}`
+
+Optional: `billing_group_id` (string), `connection_id` (string), `customer_reference` (string), `deletion_lock_enabled` (boolean), `external_pin` (string), `hd_voice_enabled` (boolean), `id` (string), `noise_suppression` (enum: inbound, outbound, both, disabled), `tags` (array[string])
+
+```java
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberUpdateParams;
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberUpdateResponse;
+
+PhoneNumberUpdateResponse phoneNumber = client.phoneNumbers().update("1293384261075731499");
+```
+
+Returns: `activated_at` (object), `billing_group_id` (string | null), `call_forwarding_enabled` (boolean), `call_recording_enabled` (boolean), `caller_id_name_enabled` (boolean), `cnam_listing_enabled` (boolean), `connection_id` (string | null), `connection_name` (string | null), `country_iso_alpha2` (string), `created_at` (date-time), `customer_reference` (string | null), `deletion_lock_enabled` (boolean), `emergency_address_id` (string | null), `emergency_enabled` (boolean), `emergency_status` (enum: active, deprovisioning, disabled, provisioning, provisioning-failed), `external_pin` (string | null), `hd_voice_enabled` (boolean), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `messaging_campaign_id` (string | null), `messaging_profile_id` (string | null), `messaging_profile_name` (string | null), `phone_number` (string), `phone_number_type` (enum: local, toll_free, mobile, national, shared_cost, landline, tollfree, shortcode, longcode), `purchased_at` (string), `record_type` (string), `source_type` (object), `status` (enum: purchase-pending, purchase-failed, port-pending, port-failed, active, deleted, emergency-only, ported-out, port-out-pending, requirement-info-pending, requirement-info-under-review, requirement-info-exception, provision-pending), `t38_fax_gateway_enabled` (boolean), `tags` (array[string]), `updated_at` (string)
+
+## Delete a phone number
+
+Deletes the specified phone number from the account. The response contains the phone number's final deleted representation.
+
+`DELETE /phone_numbers/{id}`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberDeleteParams;
+import com.telnyx.sdk.models.phonenumbers.PhoneNumberDeleteResponse;
+
+PhoneNumberDeleteResponse phoneNumber = client.phoneNumbers().delete("1293384261075731499");
+```
+
+Returns: `activated_at` (object), `billing_group_id` (string), `call_forwarding_enabled` (boolean), `call_recording_enabled` (boolean), `caller_id_name_enabled` (boolean), `cnam_listing_enabled` (boolean), `connection_id` (string), `connection_name` (string), `created_at` (string), `customer_reference` (string), `deletion_lock_enabled` (boolean), `emergency_address_id` (string), `emergency_enabled` (boolean), `external_pin` (string), `hd_voice_enabled` (boolean), `id` (string), `messaging_profile_id` (string), `messaging_profile_name` (string), `phone_number` (string), `phone_number_type` (enum: local, toll_free, mobile, national, shared_cost, landline), `purchased_at` (string), `record_type` (string), `status` (enum: purchase-pending, purchase-failed, port-pending, port-failed, active, deleted, emergency-only, ported-out, port-out-pending), `t38_fax_gateway_enabled` (boolean), `tags` (array[string]), `updated_at` (string)
+
+## Change the bundle status for a phone number (set to being in a bundle or remove from a bundle)
+
+Adds the specified phone number to a bundle or removes it from a bundle according to the requested status change. The response contains the phone number with its updated bundle state.
+
+`PATCH /phone_numbers/{id}/actions/bundle_status_change` — Required: `bundle_id`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.actions.ActionChangeBundleStatusParams;
+import com.telnyx.sdk.models.phonenumbers.actions.ActionChangeBundleStatusResponse;
+
+ActionChangeBundleStatusParams params = ActionChangeBundleStatusParams.builder()
+    .id("1293384261075731499")
+    .bundleId("5194d8fc-87e6-4188-baa9-1c434bbe861b")
+    .build();
+ActionChangeBundleStatusResponse response = client.phoneNumbers().actions().changeBundleStatus(params);
+```
+
+Returns: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `caller_id_name_lookup_tier` (enum: standard, enhanced), `cnam_listing` (object), `connection_id` (string), `customer_reference` (string), `emergency` (object), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `media_features` (object), `phone_number` (string), `record_type` (string), `tech_prefix_enabled` (boolean), `translated_number` (string), `usage_payment_method` (enum: pay-per-minute, channel)
+
+## Enable emergency for a phone number
+
+Associates emergency-service settings with the specified phone number. The operation returns the updated phone-number configuration when completed immediately or an accepted state when processing continues asynchronously.
+
+`POST /phone_numbers/{id}/actions/enable_emergency` — Required: `emergency_enabled`, `emergency_address_id`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.actions.ActionEnableEmergencyParams;
+import com.telnyx.sdk.models.phonenumbers.actions.ActionEnableEmergencyResponse;
+
+ActionEnableEmergencyParams params = ActionEnableEmergencyParams.builder()
+    .id("1293384261075731499")
+    .emergencyAddressId("53829456729313")
+    .emergencyEnabled(true)
+    .build();
+ActionEnableEmergencyResponse response = client.phoneNumbers().actions().enableEmergency(params);
+```
+
+Returns: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `caller_id_name_lookup_tier` (enum: standard, enhanced), `cnam_listing` (object), `connection_id` (string), `customer_reference` (string), `emergency` (object), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `media_features` (object), `phone_number` (string), `record_type` (string), `tech_prefix_enabled` (boolean), `translated_number` (string), `usage_payment_method` (enum: pay-per-minute, channel)
+
+## Retrieve a phone number with messaging settings
+
+Returns the messaging product and messaging-profile assignment for the specified phone number.
+
+`GET /phone_numbers/{id}/messaging`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.messaging.MessagingRetrieveParams;
+import com.telnyx.sdk.models.phonenumbers.messaging.MessagingRetrieveResponse;
+
+MessagingRetrieveResponse messaging = client.phoneNumbers().messaging().retrieve("550e8400-e29b-41d4-a716-446655440000");
+```
+
+Returns: `country_code` (string), `created_at` (date-time), `eligible_messaging_products` (array[string]), `features` (object), `health` (object), `id` (string), `messaging_product` (string), `messaging_profile_id` (string | null), `organization_id` (string), `phone_number` (string), `record_type` (enum: messaging_phone_number, messaging_settings), `tags` (array[string]), `test_mode` (boolean), `traffic_type` (string), `type` (enum: long-code, toll-free, short-code, longcode, tollfree, shortcode), `updated_at` (date-time)
+
+## Update the messaging profile and/or messaging product of a phone number
+
+Updates the messaging product, messaging profile, or both for the specified phone number.
+
+`PATCH /phone_numbers/{id}/messaging`
+
+Optional: `messaging_product` (string), `messaging_profile_id` (string), `tags` (array[string]), `test_mode` (boolean)
+
+```java
+import com.telnyx.sdk.models.phonenumbers.messaging.MessagingUpdateParams;
+import com.telnyx.sdk.models.phonenumbers.messaging.MessagingUpdateResponse;
+
+MessagingUpdateResponse messaging = client.phoneNumbers().messaging().update("550e8400-e29b-41d4-a716-446655440000");
+```
+
+Returns: `country_code` (string), `created_at` (date-time), `eligible_messaging_products` (array[string]), `features` (object), `health` (object), `id` (string), `messaging_product` (string), `messaging_profile_id` (string | null), `organization_id` (string), `phone_number` (string), `record_type` (enum: messaging_phone_number, messaging_settings), `tags` (array[string]), `test_mode` (boolean), `traffic_type` (string), `type` (enum: long-code, toll-free, short-code, longcode, tollfree, shortcode), `updated_at` (date-time)
+
+## Retrieve a phone number with voice settings
+
+Returns the specified phone number together with its current voice configuration.
+
+`GET /phone_numbers/{id}/voice`
+
+```java
+import com.telnyx.sdk.models.phonenumbers.voice.VoiceRetrieveParams;
+import com.telnyx.sdk.models.phonenumbers.voice.VoiceRetrieveResponse;
+
+VoiceRetrieveResponse voice = client.phoneNumbers().voice().retrieve("1293384261075731499");
+```
+
+Returns: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `caller_id_name_lookup_tier` (enum: standard, enhanced), `cnam_listing` (object), `connection_id` (string), `customer_reference` (string), `emergency` (object), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `media_features` (object), `phone_number` (string), `record_type` (string), `tech_prefix_enabled` (boolean), `translated_number` (string), `usage_payment_method` (enum: pay-per-minute, channel)
+
+## Update a phone number with voice settings
+
+Updates the voice configuration for the specified phone number. The response contains the phone number with its updated voice settings.
+
+`PATCH /phone_numbers/{id}/voice`
+
+Optional: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `caller_id_name_lookup_tier` (enum: standard, enhanced), `cnam_listing` (object), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `media_features` (object), `tech_prefix_enabled` (boolean), `translated_number` (string), `usage_payment_method` (enum: pay-per-minute, channel)
+
+```java
+import com.telnyx.sdk.models.phonenumbers.voice.UpdateVoiceSettings;
+import com.telnyx.sdk.models.phonenumbers.voice.VoiceUpdateParams;
+import com.telnyx.sdk.models.phonenumbers.voice.VoiceUpdateResponse;
+
+VoiceUpdateParams params = VoiceUpdateParams.builder()
+    .id("1293384261075731499")
+    .updateVoiceSettings(UpdateVoiceSettings.builder().build())
+    .build();
+VoiceUpdateResponse voice = client.phoneNumbers().voice().update(params);
+```
+
+Returns: `call_forwarding` (object), `call_recording` (object), `caller_id_name_enabled` (boolean), `caller_id_name_lookup_tier` (enum: standard, enhanced), `cnam_listing` (object), `connection_id` (string), `customer_reference` (string), `emergency` (object), `id` (string), `inbound_call_screening` (enum: disabled, reject_calls, flag_calls), `media_features` (object), `phone_number` (string), `record_type` (string), `tech_prefix_enabled` (boolean), `translated_number` (string), `usage_payment_method` (enum: pay-per-minute, channel)

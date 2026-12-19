@@ -1,0 +1,136 @@
+---
+name: "sci-submission"
+description: >-
+  Use as the final preflight before submitting to Science (AAAS) — a complete checklist across significance, format, figures, statistics, data availability, references, and required submission files, so nothing that triggers an editorial bounce is left unresolved. Bundles ready-to-fill templates.
+author: "brycewang-stanford"
+version: "1.0.0"
+license: MIT
+category: education
+category_name: Education & Research
+category_name_zh: 教育科研
+tags:
+  - sci
+  - submission
+examples:
+  - Use sci submission for this task
+  - Help me apply sci submission to my current project
+name_zh: "SCI 投稿"
+description_zh: >-
+  SCI 投稿：面向Science的学术投稿与评审技能，围绕SCI 投稿提供可执行的操作步骤、写作规范与检查要点。
+examples_zh:
+  - 使用SCI 投稿处理此任务
+  - 帮我将SCI 投稿应用到当前项目中
+---
+
+# Submission Preflight (sci-submission)
+
+## When to trigger
+
+- The manuscript is "done" and you're about to upload.
+- You want a single gate that confirms every other sci-* skill's output landed.
+- A revision is going back and you need to confirm nothing regressed.
+
+## Master preflight checklist
+
+### Significance & framing
+- [ ] Clears the broad-significance / general-interest bar (`sci-fit` rung ≥ 3).
+- [ ] One-sentence advance present and demonstrated (not asserted).
+- [ ] Title is declarative, specific, ≤96 characters including spaces (official maximum; shorter is better).
+
+### Format & length
+- [ ] Format chosen (Research Article standard ≤3,000 w / 3–5 items / ~50 refs, or extended online format ≤6,000 w / ≤6 items / ≤100 refs, justified in the cover letter).
+- [ ] Main-text word count within budget; Materials and Methods in Supplementary Materials.
+- [ ] Results ordered by argument, claim-first paragraphs.
+
+### Abstract & summary
+- [ ] One-sentence summary ≤ ~125 characters, not a title paraphrase.
+- [ ] Abstract ≤ ~125 words, no subheadings/citations, ≥1 quantified result.
+
+### Figures & display items
+- [ ] Within item budget; sized to 5.5/12/18 cm; fonts ≥ 6 pt.
+- [ ] Data shown (points + n); error bars defined; scale bars present.
+- [ ] Colorblind-safe; uncropped key blots + source data retained.
+
+### Statistics & reproducibility
+- [ ] Each claim: effect size + CI + n + test + assumptions.
+- [ ] Biological vs technical replication clear; sample-size rationale stated.
+- [ ] Randomization/blinding reported or justified; multiplicity controlled.
+- [ ] Analysis code public + archived (DOI).
+
+### Data, materials, ethics
+- [ ] Data deposited with accession numbers/DOIs (no "on request" for primary data).
+- [ ] Data-availability statement drafted and compliant.
+- [ ] Materials/reagent sharing plan; ethics approvals (IRB/IACUC/permits) as needed.
+
+### References
+- [ ] Science numbered style, ordered by appearance, one continuous list (incl. SM).
+- [ ] Full author lists; journal abbreviations; all in-text numbers resolve.
+
+### Required files & metadata
+- [ ] Main text (with title, one-sentence summary, abstract, refs).
+- [ ] Figures at required resolution + figure legends.
+- [ ] Supplementary Materials (Materials and Methods, supp figs/tables, captions).
+- [ ] Cover letter (significance-forward).
+- [ ] Author list, affiliations, ORCIDs, corresponding author.
+- [ ] Author contributions (CRediT), competing interests, funding.
+- [ ] Suggested/opposed reviewers (if used).
+
+## Final integrity sweep
+
+- [ ] No over-claiming beyond the evidence (re-read the abstract and last paragraph).
+- [ ] Every figure's n, error bar, and test are defined in its legend.
+- [ ] All accession numbers/DOIs are live and correct.
+- [ ] Manuscript is anonymized only if double-blind is requested (Science is typically single-blind — confirm).
+
+## Templates
+
+- `templates/checklist.md` — copyable preflight checklist.
+- `templates/cover_letter_template.md` — significance-forward cover letter scaffold.
+
+
+## Submission pass for Science
+
+Use this as a second-pass capability check. First lock the broad discovery claim, decisive evidence, uncertainty/limitations, and why the result belongs in a general-science weekly; then test whether the manuscript addresses general-science reviewers and editors who ask whether the result changes a broad field, is technically decisive, and can be understood outside the subdiscipline.
+
+- **Primary move:** Verify article type, file package, length/display limits, reporting statements, data/code, ethics, competing interests, and current official instructions.
+- **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
+- **Neighbor test:** compare against Nature for similar broad-scope novelty, PNAS for academy-wide breadth, specialist journals when the claim is field-internal; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Verification floor:** before submission-ready advice, re-open `resources/official-source-map.md` for volatile rules and name the one unresolved fact that could change the recommendation.
+
+## Output format
+
+```
+【Blocking gaps】 [...]  (must fix before upload)
+【Warnings】 [...]       (should fix)
+【Files ready】 main / figures+legends / SM / cover letter / metadata
+【Verdict】 GO / NO-GO + the top 3 fixes
+【Next】 submit | sci-rebuttal (after decision)
+```
+
+## Automated preflight (run this first)
+
+Before working through this checklist by hand, run the repository's deterministic preflight
+on the actual file (`.tex`, `.md`, `.docx` or `.pdf`):
+
+```bash
+python3 tools/preflight.py paper.pdf --venue science-skills   # from a clone of the AJS repository
+```
+
+It reports, with a location for each finding:
+
+- this venue's machine-readable limits, review mode and required statements, when the venue has a
+  rules block (`--list-venues`);
+- citations ↔ references;
+- table and figure numbering, cross-references and standard-error notes;
+- abstract numbers traced to the tables;
+- placeholders and tracked changes.
+
+With the Research Toolkit pack installed, `rt-submission-readiness` runs the same check as stage 0
+of the full pre-submission pipeline (scorecard → referee panel → polish → cover letter). Anything
+it lists as *not checked* still needs the manual items below.
+
+## Anti-patterns
+
+- **Do not** upload before accession numbers/DOIs exist.
+- **Do not** skip the integrity sweep — over-claiming is a top rejection reason post-review.
+- **Do not** rely on memory; run the checklist top to bottom.

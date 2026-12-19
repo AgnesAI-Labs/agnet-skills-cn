@@ -1,0 +1,296 @@
+---
+name: "telnyx-account-notifications-curl"
+description: >-
+  Configure notification channels and settings for account alerts and events. This skill provides REST API (curl) examples.
+author: "telnyx"
+version: "1.0.0"
+license: MIT
+category: development
+category_name: Developer Tools
+category_name_zh: 开发工具
+tags:
+  - telnyx
+  - account
+  - notifications
+  - curl
+examples:
+  - Use telnyx account notifications curl for this task
+  - Help me apply telnyx account notifications curl to my current project
+name_zh: "Telnyx 账户通知 cURL"
+description_zh: >-
+  Telnyx 账户通知 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+examples_zh:
+  - 使用Telnyx 账户通知 cURL处理此任务
+  - 帮我将Telnyx 账户通知 cURL应用到当前项目中
+---
+
+<!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->
+
+# Telnyx Account Notifications - curl
+
+## Installation
+
+```text
+# curl is pre-installed on macOS, Linux, and Windows 10+
+```
+
+## Setup
+
+```bash
+export TELNYX_API_KEY="YOUR_API_KEY_HERE"
+```
+
+All examples below use `$TELNYX_API_KEY` for authentication.
+
+## Error Handling
+
+All API calls can fail with network errors, rate limits (429), validation errors (422),
+or authentication errors (401). Always handle errors in production code:
+
+```bash
+# Check HTTP status code in response
+response=$(curl -s -w "\n%{http_code}" \
+  -X POST "https://api.telnyx.com/v2/messages" \
+  -H "Authorization: Bearer $TELNYX_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"to": "+13125550001", "from": "+13125550002", "text": "Hello"}')
+
+http_code=$(echo "$response" | tail -1)
+body=$(echo "$response" | sed '$d')
+
+case $http_code in
+  2*) echo "Success: $body" ;;
+  422) echo "Validation error — check required fields and formats" ;;
+  429) echo "Rate limited — retry after delay"; sleep 1 ;;
+  401) echo "Authentication failed — check TELNYX_API_KEY" ;;
+  *)   echo "Error $http_code: $body" ;;
+esac
+```
+
+Common error codes: `401` invalid API key, `403` insufficient permissions,
+`404` resource not found, `422` validation error (check field formats),
+`429` rate limited (retry with exponential backoff).
+
+## Important Notes
+
+- **Pagination:** List endpoints return paginated results. Use `page[number]` and `page[size]` query parameters to navigate pages. Check `meta.total_pages` in the response.
+
+## List notification channels
+
+Returns a paginated list of your notification channels, the destinations that receive notifications.
+
+`GET /notification_channels`
+
+```bash
+curl -H "Authorization: Bearer $TELNYX_API_KEY" "https://api.telnyx.com/v2/notification_channels"
+```
+
+Returns: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+## Create a notification channel
+
+Creates a new notification channel defining where notifications are delivered, and returns the created channel.
+
+`POST /notification_channels`
+
+Optional: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+```bash
+curl \
+  -X POST \
+  -H "Authorization: Bearer $TELNYX_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+      "channel_type_id": "webhook",
+      "channel_destination": "https://example.com/webhooks"
+  }' \
+  "https://api.telnyx.com/v2/notification_channels"
+```
+
+Returns: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+## Get a notification channel
+
+Returns the details of a single notification channel by its identifier.
+
+`GET /notification_channels/{id}`
+
+```bash
+curl -H "Authorization: Bearer $TELNYX_API_KEY" "https://api.telnyx.com/v2/notification_channels/550e8400-e29b-41d4-a716-446655440000"
+```
+
+Returns: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+## Delete a notification channel
+
+Deletes the specified notification channel so notifications are no longer delivered to it.
+
+`DELETE /notification_channels/{id}`
+
+```bash
+curl \
+  -X DELETE \
+  -H "Authorization: Bearer $TELNYX_API_KEY" \
+  "https://api.telnyx.com/v2/notification_channels/550e8400-e29b-41d4-a716-446655440000"
+```
+
+Returns: `channel_destination` (string), `channel_type_id` (enum: sms, voice, email, webhook), `created_at` (date-time), `id` (string), `notification_profile_id` (string), `updated_at` (date-time)
+
+## List all Notifications Events Conditions
+
+Returns a list of your notifications events conditions.
+
+`GET /notification_event_conditions`
+
+```bash
+curl -H "Authorization: Bearer $TELNYX_API_KEY" "https://api.telnyx.com/v2/notification_event_conditions"
+```
+
+Returns: `allow_multiple_channels` (boolean), `associated_record_type` (enum: account, phone_number), `asynchronous` (boolean), `created_at` (date-time), `description` (string), `enabled` (boolean), `id` (string), `name` (string), `notification_event_id` (string), `parameters` (array[object]), `supported_channels` (array[string]), `updated_at` (date-time)
+
+## List all Notifications Events
+
+Returns a list of your notifications events.
+
+`GET /notification_events`
+
+```bash
+curl -H "Authorization: Bearer $TELNYX_API_KEY" "https://api.telnyx.com/v2/notification_events"
+```
+
+Returns: `created_at` (date-time), `enabled` (boolean), `id` (string), `name` (string), `notification_category` (string), `updated_at` (date-time)
+
+## List all Notifications Profiles
+
+Returns a list of your notifications profiles.
+
+`GET /notification_profiles`
+
+```bash
+curl -H "Authorization: Bearer $TELNYX_API_KEY" "https://api.telnyx.com/v2/notification_profiles"
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## Create a notification profile
+
+Creates a new notification profile, a named grouping used to organize notification settings, and returns it.
+
+`POST /notification_profiles`
+
+Optional: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+```bash
+curl \
+  -X POST \
+  -H "Authorization: Bearer $TELNYX_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+      "name": "My Notification Profile"
+  }' \
+  "https://api.telnyx.com/v2/notification_profiles"
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## Get a notification profile
+
+Returns the details of a single notification profile by its identifier.
+
+`GET /notification_profiles/{id}`
+
+```bash
+curl -H "Authorization: Bearer $TELNYX_API_KEY" "https://api.telnyx.com/v2/notification_profiles/550e8400-e29b-41d4-a716-446655440000"
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## Update a notification profile
+
+Updates the specified notification profile and returns the updated profile.
+
+`PATCH /notification_profiles/{id}`
+
+Optional: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+```bash
+curl \
+  -X PATCH \
+  -H "Authorization: Bearer $TELNYX_API_KEY" \
+  -H "Content-Type: application/json" \
+  "https://api.telnyx.com/v2/notification_profiles/550e8400-e29b-41d4-a716-446655440000"
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## Delete a notification profile
+
+Deletes the specified notification profile from your account.
+
+`DELETE /notification_profiles/{id}`
+
+```bash
+curl \
+  -X DELETE \
+  -H "Authorization: Bearer $TELNYX_API_KEY" \
+  "https://api.telnyx.com/v2/notification_profiles/550e8400-e29b-41d4-a716-446655440000"
+```
+
+Returns: `created_at` (date-time), `id` (string), `name` (string), `updated_at` (date-time)
+
+## List notification settings
+
+Returns a paginated list of your notification settings, which map notification event types to profiles and channels.
+
+`GET /notification_settings`
+
+```bash
+curl -H "Authorization: Bearer $TELNYX_API_KEY" "https://api.telnyx.com/v2/notification_settings"
+```
+
+Returns: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
+
+## Add a Notification Setting
+
+Adds a notification setting that enables delivery of a notification event type to a notification profile.
+
+`POST /notification_settings`
+
+Optional: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
+
+```bash
+curl \
+  -X POST \
+  -H "Authorization: Bearer $TELNYX_API_KEY" \
+  -H "Content-Type: application/json" \
+  "https://api.telnyx.com/v2/notification_settings"
+```
+
+Returns: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
+
+## Get a notification setting
+
+Returns the details of a single notification setting by its identifier.
+
+`GET /notification_settings/{id}`
+
+```bash
+curl -H "Authorization: Bearer $TELNYX_API_KEY" "https://api.telnyx.com/v2/notification_settings/550e8400-e29b-41d4-a716-446655440000"
+```
+
+Returns: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
+
+## Delete a notification setting
+
+Deletes the specified notification setting, disabling that notification delivery.
+
+`DELETE /notification_settings/{id}`
+
+```bash
+curl \
+  -X DELETE \
+  -H "Authorization: Bearer $TELNYX_API_KEY" \
+  "https://api.telnyx.com/v2/notification_settings/550e8400-e29b-41d4-a716-446655440000"
+```
+
+Returns: `associated_record_type` (string), `associated_record_type_value` (string), `created_at` (date-time), `id` (string), `notification_channel_id` (string), `notification_event_condition_id` (string), `notification_profile_id` (string), `parameters` (array[object]), `status` (enum: enabled, enable-received, enable-pending, enable-submitted, delete-received, delete-pending, delete-submitted, deleted), `updated_at` (date-time)
