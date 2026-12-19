@@ -8,8 +8,6 @@ description: >-
 author: Orchestra Research
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/07-safety-alignment/prompt-guard
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析

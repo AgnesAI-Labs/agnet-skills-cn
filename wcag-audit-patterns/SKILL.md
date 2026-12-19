@@ -8,8 +8,6 @@ description: >-
 author: wshobson
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/accessibility-compliance/skills/wcag-audit-patterns
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

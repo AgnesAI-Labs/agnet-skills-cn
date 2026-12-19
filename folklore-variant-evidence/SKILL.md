@@ -12,8 +12,6 @@ description: >-
 author: K-Dense-AI
 version: '1.2'
 license: MIT
-source_url: >-
-  https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/folklore-variant-evidence
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析

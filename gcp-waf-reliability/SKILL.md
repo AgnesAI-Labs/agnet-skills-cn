@@ -14,8 +14,6 @@ description: >-
 author: google-cloud
 version: 1.1.0
 license: Apache-2.0
-source_url: >-
-  https://github.com/TerminalSkills/skills/tree/42289059901710441bfa8081c08c3a9f36b93f9c/skills/gcp-waf-reliability
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具

@@ -11,8 +11,6 @@ description: >-
 author: wshobson
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/incident-response/skills/incident-runbook-templates
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具

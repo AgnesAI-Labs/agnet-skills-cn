@@ -14,8 +14,6 @@ description: >-
 author: K-Dense-AI
 version: '1.3'
 license: MIT
-source_url: >-
-  https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/iso-standards-readiness
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研

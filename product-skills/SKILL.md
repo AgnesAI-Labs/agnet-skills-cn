@@ -8,8 +8,6 @@ description: >-
 author: Alireza Rezvani
 version: 2.11.1
 license: MIT
-source_url: >-
-  https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/skills/product-skills
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

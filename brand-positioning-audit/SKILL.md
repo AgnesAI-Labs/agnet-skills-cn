@@ -8,8 +8,6 @@ description: >-
 author: '@BrianRWagner'
 version: 3.0.0
 license: MIT
-source_url: >-
-  https://github.com/BrianRWagner/ai-marketing-skills/tree/4925f84454348cb756d979d30239b0db967d239c/brand-positioning-audit
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营

@@ -8,8 +8,6 @@ description: >-
 author: wshobson
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/backend-development/skills/temporal-python-testing
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率

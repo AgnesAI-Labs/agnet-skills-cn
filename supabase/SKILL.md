@@ -15,8 +15,6 @@ description: >-
 author: supabase
 version: 0.1.2
 license: MIT
-source_url: >-
-  https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域

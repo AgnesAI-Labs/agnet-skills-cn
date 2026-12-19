@@ -16,8 +16,6 @@ description: >-
 author: AvdLee
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/AvdLee/SwiftUI-Agent-Skill/tree/62bd760f005093d1e2e4de5db156e456a5f96400/skills/swiftui-expert-skill
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

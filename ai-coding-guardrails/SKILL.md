@@ -10,8 +10,6 @@ description: >-
 author: OneWave-AI
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/ai-coding-guardrails
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作

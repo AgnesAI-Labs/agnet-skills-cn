@@ -12,8 +12,6 @@ description: >-
 author: Microsoft
 version: 1.0.1
 license: MIT
-source_url: >-
-  https://github.com/microsoft/azure-skills/tree/6ba8673946c3571c5b0dcf51fe0422cc26d2ada6/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/customize
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作

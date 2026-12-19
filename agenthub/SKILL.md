@@ -8,8 +8,6 @@ description: >-
 author: Alireza Rezvani
 version: 2.1.2
 license: MIT
-source_url: >-
-  https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/agenthub/skills/agenthub
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研

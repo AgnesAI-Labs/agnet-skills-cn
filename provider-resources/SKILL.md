@@ -12,8 +12,6 @@ description: >-
 author: HashiCorp
 version: 0.0.1
 license: MPL-2.0
-source_url: >-
-  https://github.com/hashicorp/agent-skills/tree/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/provider-resources
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

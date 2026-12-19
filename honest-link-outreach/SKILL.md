@@ -10,8 +10,6 @@ description: >-
 author: illyism
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/Illyism/seo-skills/tree/8611e46c9252823953d743c0ba5dc55e9d8c4649/seo/honest-link-outreach
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营

@@ -15,8 +15,6 @@ description: >-
 author: supabase
 version: 1.1.1
 license: MIT
-source_url: >-
-  https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

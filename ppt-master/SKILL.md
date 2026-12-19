@@ -11,8 +11,6 @@ description: >-
 author: terminal-skills
 version: 1.0.0
 license: Apache-2.0
-source_url: >-
-  https://github.com/TerminalSkills/skills/tree/42289059901710441bfa8081c08c3a9f36b93f9c/skills/ppt-master
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作

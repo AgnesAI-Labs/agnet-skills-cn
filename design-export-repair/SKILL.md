@@ -17,8 +17,6 @@ description: >-
 author: OneWave-AI
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/design-export-repair
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

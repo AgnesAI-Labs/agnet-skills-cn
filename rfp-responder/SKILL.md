@@ -8,8 +8,6 @@ description: >-
 author: claude-code-skills
 version: 2.8.0
 license: MIT
-source_url: >-
-  https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/commercial/skills/rfp-responder
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域

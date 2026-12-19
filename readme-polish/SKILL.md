@@ -10,8 +10,6 @@ description: >-
 author: zhengqiuyang
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/readme-polish
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

@@ -12,8 +12,6 @@ description: >-
 author: Microsoft
 version: 0.0.0-placeholder
 license: MIT
-source_url: >-
-  https://github.com/microsoft/azure-skills/tree/6ba8673946c3571c5b0dcf51fe0422cc26d2ada6/.github/plugins/azure-skills/skills/microsoft-foundry/finetuning
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析

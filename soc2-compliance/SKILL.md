@@ -7,8 +7,6 @@ description: >-
 author: alirezarezvani
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/skills/soc2-compliance
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营

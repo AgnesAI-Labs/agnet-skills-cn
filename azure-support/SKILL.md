@@ -11,8 +11,6 @@ description: >-
 author: Microsoft
 version: 1.0.3
 license: MIT
-source_url: >-
-  https://github.com/microsoft/azure-skills/tree/6ba8673946c3571c5b0dcf51fe0422cc26d2ada6/.github/plugins/azure-support/skills/azure-support
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域

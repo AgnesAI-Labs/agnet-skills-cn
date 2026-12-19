@@ -9,8 +9,6 @@ description: >-
 author: zenlee123
 version: 1.1.0
 license: Apache-2.0
-source_url: >-
-  https://github.com/TerminalSkills/skills/tree/42289059901710441bfa8081c08c3a9f36b93f9c/skills/routerbase-gateway
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

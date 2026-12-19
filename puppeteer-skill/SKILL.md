@@ -7,8 +7,6 @@ description: >-
 author: TestMu AI
 version: '1.0'
 license: MIT
-source_url: >-
-  https://github.com/LambdaTest/agent-skills/tree/255b20e66d02f44c40c832b7712272ce76b9fd81/puppeteer-skill
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率

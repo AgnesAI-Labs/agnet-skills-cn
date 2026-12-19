@@ -14,8 +14,6 @@ description: >-
 author: HeshamFS
 version: 1.2.3
 license: Apache-2.0
-source_url: >-
-  https://github.com/HeshamFS/materials-simulation-skills/tree/07f2909b0198b57e9a58855975850d66511c10a5/skills/simulation-workflow/parameter-optimization
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析

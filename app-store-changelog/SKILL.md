@@ -12,8 +12,6 @@ description: >-
 author: terminal-skills
 version: 2.0.0
 license: Apache-2.0
-source_url: >-
-  https://github.com/TerminalSkills/skills/tree/42289059901710441bfa8081c08c3a9f36b93f9c/skills/app-store-changelog
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率

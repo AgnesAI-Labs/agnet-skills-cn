@@ -7,8 +7,6 @@ description: >-
 author: Alireza Rezvani
 version: 2.10.3
 license: MIT
-source_url: >-
-  https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/markdown-html/skills/md-slides
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率

@@ -8,8 +8,6 @@ description: >-
 author: CloudAI-X
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-asset-pipeline
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

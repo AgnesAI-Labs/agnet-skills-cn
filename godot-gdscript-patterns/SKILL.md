@@ -7,8 +7,6 @@ description: >-
 author: wshobson
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/game-development/skills/godot-gdscript-patterns
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研

@@ -9,8 +9,6 @@ description: >-
 author: Orchestra Research
 version: 1.0.0
 license: MIT
-source_url: >-
-  https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/11-evaluation/lm-evaluation-harness
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研

@@ -13,8 +13,6 @@ description: >-
 author: HeshamFS
 version: 1.2.2
 license: Apache-2.0
-source_url: >-
-  https://github.com/HeshamFS/materials-simulation-skills/tree/07f2909b0198b57e9a58855975850d66511c10a5/skills/core-numerical/mesh-generation
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研

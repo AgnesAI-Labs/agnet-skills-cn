@@ -7,8 +7,6 @@ description: >-
 author: Alireza Rezvani
 version: 1.1.0
 license: MIT
-source_url: >-
-  https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/product-team/apple-hig-expert/skills/apple-hig-expert
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意

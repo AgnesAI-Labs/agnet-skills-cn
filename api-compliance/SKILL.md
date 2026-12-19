@@ -14,8 +14,6 @@ description: >-
 author: TestMu AI
 version: '1.0'
 license: MIT
-source_url: >-
-  https://github.com/LambdaTest/agent-skills/tree/255b20e66d02f44c40c832b7712272ce76b9fd81/api-skill/api-compliance
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
