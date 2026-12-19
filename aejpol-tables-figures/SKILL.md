@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejpol tables figures for this task
   - Help me apply aejpol tables figures to my current project
-name_zh: "Aejpol 表格与图表"
-description_zh: >-
-  Aejpol 表格与图表：面向AEJ Economic Policy的学术投稿与评审技能，围绕Aejpol 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 经济政策图表制作"
+description_zh: "为《美国经济杂志：经济政策》（AEJ: Economic Policy）设计符合 AEA 版式的图表：不使用显著性星号、提供可独立阅读的核心政策结果表，并用带不确定性的图展示政策效应大小。适合图表过密或政策信息不突出时使用。"
 examples_zh:
-  - 使用Aejpol 表格与图表处理此任务
-  - 帮我将Aejpol 表格与图表应用到当前项目中
+  - "帮我把 AEJ Policy 的主表改成一个读者一眼能带走政策结论的展示"
+  - "要不要去掉这堆星号，改成置信区间来画政策效应？"
 ---
 
 # Tables & Figures — Exhibits that Carry the Policy Message (aejpol-tables-figures)

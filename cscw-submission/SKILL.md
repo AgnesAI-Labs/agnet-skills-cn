@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cscw submission for this task
   - Help me apply cscw submission to my current project
-name_zh: "CSCW 投稿"
-description_zh: >-
-  CSCW 投稿：面向CSCW的学术投稿与评审技能，围绕CSCW 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 投稿检查"
+description_zh: "CSCW 投稿前的完整预检：先确认当前通道（2027 年经滚动 PACM HCI/CSCW，符合范围的 ToCHI 录用也可参会展示），再核对单栏 ACM 模板、约 5,000–12,000 词的字数审查带、作者与社区标识匿名化、伦理声明和桌拒风险。"
 examples_zh:
-  - 使用CSCW 投稿处理此任务
-  - 帮我将CSCW 投稿应用到当前项目中
+  - "明天要投 CSCW，帮我按 2027 滚动投稿通道检查稿件格式和匿名化"
+  - "我的 CSCW 稿件 13,000 词了，投稿前要不要压缩？帮我做退稿风险排查"
 ---
 
 # CSCW Submission

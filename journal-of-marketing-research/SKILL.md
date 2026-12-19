@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of marketing research for this task
   - Help me apply journal of marketing research to my current project
-name_zh: "期刊营销研究"
-description_zh: >-
-  期刊营销研究：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊营销研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JMR 营销研究期刊匹配"
+description_zh: "评估营销学稿件是否适合 AMA 旗下 Journal of Marketing Research，该刊兼收定量建模、测量与行为实验，对研究方法要求极高，帮助判断研究设计是否过关、实质洞见是否成立，并提示写作规范与投稿前复核。"
 examples_zh:
-  - 使用期刊营销研究处理此任务
-  - 帮我将期刊营销研究应用到当前项目中
+  - "这篇营销实验设计稿能过 Journal of Marketing Research 的方法门槛吗？"
+  - "投 JMR 前检查研究设计和测量是否达到该刊要求"
 ---
 
 # Journal of Marketing Research (journal-of-marketing-research)

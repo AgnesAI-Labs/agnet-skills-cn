@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jop research design for this task
   - Help me apply jop research design to my current project
-name_zh: "JOP 研究设计"
-description_zh: >-
-  JOP 研究设计：面向Journal of Politics的学术投稿与评审技能，围绕JOP 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治学杂志研究设计"
+description_zh: "为《政治学杂志》（JOP）稿件加固研究设计：定量工作的因果识别、实验与调查实验设计、形式模型与实证的衔接，或定性研究的案例选择与过程追踪，同时考虑可复现核查要求。"
 examples_zh:
-  - 使用JOP 研究设计处理此任务
-  - 帮我将JOP 研究设计应用到当前项目中
+  - "审稿人质疑我的 JOP 论文因果识别，帮我加固 DID 和稳健性设计"
+  - "我的 JOP 研究是定性案例，帮我论证案例选择与过程追踪能撑住因果推断"
 ---
 
 # Research Design (jop-research-design)

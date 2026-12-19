@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conext review process for this task
   - Help me apply conext review process to my current project
-name_zh: "Conext 审稿流程"
-description_zh: >-
-  Conext 审稿流程：面向CoNEXT的学术投稿与评审技能，围绕Conext 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 审稿流程"
+description_zh: "解释 ACM CoNEXT 的评审机制：双匿名评审、带在线讨论与 TPC 会议的两轮评审、Accept/Reject/one-shot major revision 决定类别、原审稿人复读的期刊式修改重投与 shepherd，以及 CoNEXT 双周期与 SIGCOMM/NSDI 的差异。"
 examples_zh:
-  - 使用Conext 审稿流程处理此任务
-  - 帮我将Conext 审稿流程应用到当前项目中
+  - "CoNEXT 的 major revision 和会议里常见的拒稿有什么区别？"
+  - "帮我分析 CoNEXT 决定信里 Accept 和 one-shot major revision 各自意味着什么"
 ---
 
 # CoNEXT Review Process

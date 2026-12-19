@@ -14,12 +14,11 @@ tags:
 examples:
   - Use monitoring darkweb sources for this task
   - Help me apply monitoring darkweb sources to my current project
-name_zh: "监控 Darkweb Sources"
-description_zh: >-
-  监控 Darkweb Sources：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "暗网来源威胁监控"
+description_zh: "持续监控暗网论坛、交易市场、paste 站点和勒索泄露站点中对组织域名、高管、产品品牌和泄露凭据的提及，为数据泄露调查和事件响应提供早期预警，需在隔离环境并通过 Recorded Future 等商业服务开展。"
 examples_zh:
-  - 使用监控 Darkweb Sources处理此任务
-  - 帮我将监控 Darkweb Sources应用到当前项目中
+  - "监控我们公司域名和高管姓名在暗网论坛及勒索泄露站点的提及情况"
+  - "在 Recorded Future 里配置暗网监控关键词并评估一条泄露凭据的真实性"
 ---
 # Monitoring Dark Web Sources
 

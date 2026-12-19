@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cpa heterogeneity for this task
   - Help me apply cpa heterogeneity to my current project
-name_zh: "CPA Heterogeneity 技能"
-description_zh: >-
-  CPA Heterogeneity 技能：面向Chinese Public Administration的学术投稿与评审技能，围绕CPA Heterogeneity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理异质性分析"
+description_zh: "为《中国行政管理》稿件设计或撰写异质性与条件性分析，按行政层级、地区治理情境、政府间结构、部门属性、政策时间窗等维度做理论引导的切分，并遵守组间差异显著性的检验纪律。"
 examples_zh:
-  - 使用CPA Heterogeneity 技能处理此任务
-  - 帮我将CPA Heterogeneity 技能应用到当前项目中
+  - "审稿人要求补异质性分析，按《中国行政管理》期待该切哪些维度？"
+  - "帮我设计省、市、县三级差异化分析并检验组间系数差异"
 ---
 
 # 异质性与条件性（cpa-heterogeneity）

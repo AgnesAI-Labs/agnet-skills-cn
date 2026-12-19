@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conference on learning theory for this task
   - Help me apply conference on learning theory to my current project
-name_zh: "会议学习理论"
-description_zh: >-
-  会议学习理论：面向计算机科学会议的学术投稿与评审技能，围绕会议学习理论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLT 学习理论会议匹配"
+description_zh: "判断形式化学习理论、统计学习、在线学习、bandit、优化理论与下界论文是否适合投 Conference on Learning Theory（COLT），偏好定理优先、结果锋利或提出新证明技术的工作；涵盖会议契合、证据要求、投稿周期与桌拒风险。"
 examples_zh:
-  - 使用会议学习理论处理此任务
-  - 帮我将会议学习理论应用到当前项目中
+  - "我关于在线 bandit 新下界的论文适合投 COLT 吗？"
+  - "按 COLT 的定理优先风格帮我重写摘要和贡献陈述"
 ---
 
 # Conference on Learning Theory (COLT)

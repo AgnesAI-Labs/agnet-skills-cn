@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing prefetch files for execution history for this task
   - Help me apply analyzing prefetch files for execution history to my current project
-name_zh: "分析 Prefetch 文件执行历史"
-description_zh: >-
-  分析 Prefetch 文件执行历史：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows Prefetch 执行痕迹分析"
+description_zh: "用 PECmd、WinPrefetchView 或 python-prefetch 解析 Windows Prefetch 文件（版本 17、23、26、30），获取程序运行次数、执行时间和关联文件与 DLL；适用于构建程序执行时间线、确认可疑二进制是否运行过。"
 examples_zh:
-  - 使用分析 Prefetch 文件执行历史处理此任务
-  - 帮我将分析 Prefetch 文件执行历史应用到当前项目中
+  - "解析这块镜像里的 Prefetch 文件，看看这个可疑程序运行过几次、什么时候运行的"
+  - "用 PECmd 生成程序执行时间线，确认勒索加密开始前执行了哪些程序"
 ---
 
 # Analyzing Prefetch Files for Execution History

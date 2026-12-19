@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sosp submission for this task
   - Help me apply sosp submission to my current project
-name_zh: "SOSP 投稿"
-description_zh: >-
-  SOSP 投稿：面向SOSP的学术投稿与评审技能，围绕SOSP 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 投稿检查"
+description_zh: "审计 SOSP 的 HotCRP 投稿准备：核对摘要注册与全文截止时间、12 页技术正文上限（参考文献不计）、7×9 英寸双栏格式、双盲规则与论文编号替换、程序主席核查下的利益冲突申报，以及桌拒风险分诊。"
 examples_zh:
-  - 使用SOSP 投稿处理此任务
-  - 帮我将SOSP 投稿应用到当前项目中
+  - "SOSP 投稿前帮我核对 12 页限制、双栏格式和双盲替换"
+  - "帮我按 SOSP 的 HotCRP 要求做一遍提交前检查"
 ---
 
 # SOSP Submission

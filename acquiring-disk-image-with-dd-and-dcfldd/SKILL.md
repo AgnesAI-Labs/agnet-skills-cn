@@ -17,12 +17,11 @@ tags:
 examples:
   - Use acquiring disk image with dd and dcfldd for this task
   - Help me apply acquiring disk image with dd and dcfldd to my current project
-name_zh: "Acquiring 磁盘镜像 DD Dcfldd"
-description_zh: >-
-  Acquiring 磁盘镜像 DD Dcfldd：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "dd 与 dcfldd 磁盘取证镜像"
+description_zh: "在 Linux 取证工作站上用 dd 或 dcfldd 制作逐位、证据完整性可靠的磁盘镜像，并在采集过程中同步计算 MD5/SHA 哈希完成校验；适用于对可疑硬盘、U 盘或存储卡取证，事件响应中保全易失证据，以及为司法程序制备经验证副本。"
 examples_zh:
-  - 使用Acquiring 磁盘镜像 DD Dcfldd处理此任务
-  - 帮我将Acquiring 磁盘镜像 DD Dcfldd应用到当前项目中
+  - "给这块嫌疑硬盘做一份取证级 dd 镜像，采集时同步算好 SHA-256"
+  - "用 dcfldd 对 U 盘做镜像并保留哈希校验日志"
 ---
 
 # Acquiring Disk Image with dd and dcfldd

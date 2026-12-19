@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeea replication package for this task
   - Help me apply jeea replication package to my current project
-name_zh: "JEEA 复现包"
-description_zh: >-
-  JEEA 复现包：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志复现包"
+description_zh: "按 JEEA 采用的数据与代码可用性标准（DCAS）整理数据和代码复现包及 README，涵盖数据文档、计算步骤和可一键复现的脚本，以通过数据编辑在录用前的核验。"
 examples_zh:
-  - 使用JEEA 复现包处理此任务
-  - 帮我将JEEA 复现包应用到当前项目中
+  - "把 JEEA 论文的数据和代码整理成能通过数据编辑核验的复现包"
+  - "这篇论文的复现包 README 该怎么写才能满足 JEEA 的 DCAS 要求"
 ---
 
 # Replication Package (jeea-replication-package)

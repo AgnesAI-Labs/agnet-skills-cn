@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing serverless function security review for this task
   - Help me apply performing serverless function security review to my current project
-name_zh: "执行无服务器函数安全评审"
-description_zh: >-
-  执行无服务器函数安全评审：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "无服务器函数安全审查"
+description_zh: "审查 AWS Lambda、Azure Functions 和 GCP Cloud Functions 的安全配置，识别过宽的执行角色、不安全的环境变量、注入漏洞和缺失的运行时防护，评估函数被攻陷后的影响范围。"
 examples_zh:
-  - 使用执行无服务器函数安全评审处理此任务
-  - 帮我将执行无服务器函数安全评审应用到当前项目中
+  - "审查我们的 Lambda 函数，找出权限过大的执行角色和不安全的环境变量"
+  - "评估一个被攻陷的 Cloud Function 执行角色能造成多大影响"
 ---
 
 # Performing Serverless Function Security Review

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wsdm workflow for this task
   - Help me apply wsdm workflow to my current project
-name_zh: "WSDM 工作流程"
-description_zh: >-
-  WSDM 工作流程：面向WSDM的学术投稿与评审技能，围绕WSDM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WSDM 会议项目流程"
+description_zh: "围绕 WSDM 一年一次八月截止、次年二月开会的节奏倒排投稿日历：九月短文后备、demo、WSDM Cup 和博士论坛等入口，以及与兄弟会议截止日期的协调。"
 examples_zh:
-  - 使用WSDM 工作流程处理此任务
-  - 帮我将WSDM 工作流程应用到当前项目中
+  - "帮我按 WSDM 八月截止倒排明年的投稿时间线"
+  - "错过了今年 WSDM 的截止，短文或 demo 还有哪些入口可以试"
 ---
 
 # WSDM Workflow

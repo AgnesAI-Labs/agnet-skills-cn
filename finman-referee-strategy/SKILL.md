@@ -15,12 +15,11 @@ tags:
 examples:
   - Use finman referee strategy for this task
   - Help me apply finman referee strategy to my current project
-name_zh: "Finman 审稿策略"
-description_zh: >-
-  Finman 审稿策略：面向Financial Management的学术投稿与评审技能，围绕Finman 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理审稿人策略"
+description_zh: "投稿前从应用金融审稿人视角对 Financial Management 稿件做红队预演，预判关于增量贡献、专而窄、严谨但无趣及识别弱点等质疑，并据此调整正文与投稿信以主动化解。"
 examples_zh:
-  - 使用Finman 审稿策略处理此任务
-  - 帮我将Finman 审稿策略应用到当前项目中
+  - "投 Financial Management 前帮我模拟审稿人可能挑的毛病"
+  - "担心审稿人说这篇只是专门领域小论文，怎么在投稿信里提前回应？"
 ---
 
 # Referee Strategy (finman-referee-strategy)

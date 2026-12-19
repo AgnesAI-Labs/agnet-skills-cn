@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing threat intelligence lifecycle management for this task
   - Help me apply implementing threat intelligence lifecycle management to my current project
-name_zh: "实施威胁情报生命周期管理"
-description_zh: >-
-  实施威胁情报生命周期管理：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁情报生命周期管理"
+description_zh: "按方向、收集、处理、分析、分发、反馈六个阶段搭建完整的网络威胁情报（CTI）项目，包括定义情报需求、建设收集管道、标准化数据、运营指标和分发反馈闭环。"
 examples_zh:
-  - 使用实施威胁情报生命周期管理处理此任务
-  - 帮我将实施威胁情报生命周期管理应用到当前项目中
+  - "帮我们从零搭建一个六阶段的 CTI 流程，先定出本季度的情报需求"
+  - "设计一套威胁情报从收集到分发的流水线，并定义处理去重和反馈指标"
 ---
 # Implementing Threat Intelligence Lifecycle Management
 

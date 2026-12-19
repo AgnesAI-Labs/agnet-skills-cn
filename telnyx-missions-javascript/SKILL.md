@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx missions javascript for this task
   - Help me apply telnyx missions javascript to my current project
-name_zh: "Telnyx 任务 JavaScript"
-description_zh: >-
-  Telnyx 任务 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx Missions 自动化任务（JavaScript）"
+description_zh: "使用 Telnyx JavaScript SDK 创建和管理 Telnyx Missions 自动化工作流、任务及子资源，用于 AI 驱动的电信运营场景，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
-  - 使用Telnyx 任务 JavaScript处理此任务
-  - 帮我将Telnyx 任务 JavaScript应用到当前项目中
+  - "用 JavaScript SDK 创建一个 Telnyx Missions 自动化工作流并列出它的任务"
+  - "用 JavaScript SDK，查看某个 Mission 的待执行任务并更新其子资源状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molcell framing for this task
   - Help me apply molcell framing to my current project
-name_zh: "Molcell 定位"
-description_zh: >-
-  Molcell 定位：面向Molecular CELL的学术投稿与评审技能，围绕Molcell 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》机制叙事"
+description_zh: "把一组各自正确的实验串成 Molecular Cell 需要的单一机制故事：按分子问题→所证明的机制→生理后果的主线组织全文，避免写成 ChIP-seq、晶体学、敲除依次罗列的技术流水账。"
 examples_zh:
-  - 使用Molcell 定位处理此任务
-  - 帮我将Molcell 定位应用到当前项目中
+  - "我的实验都很扎实但读起来像技术清单，帮我按 Molecular Cell 的单一机制主线重写故事线"
+  - "帮我把这篇论文的引言收束到一个分子问题和它所证明的唯一机制上"
 ---
 
 # Single-Mechanism Framing (molcell-framing)

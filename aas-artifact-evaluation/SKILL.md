@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aas artifact evaluation for this task
   - Help me apply aas artifact evaluation to my current project
-name_zh: "AAS 制品评估"
-description_zh: >-
-  AAS 制品评估：面向ACTA Automatica Sinica的学术投稿与评审技能，围绕AAS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自动化学报代码与数据可用性"
+description_zh: "讲清《自动化学报》在代码与数据可用性上的现状——以同行评议为主，是否设独立制品评审徽章暂无公开说明、需核实；并指导如何主动提供匿名可复现的代码数据、组织控制仿真与实物实验制品，以增强双盲外审中的可信度。"
 examples_zh:
-  - 使用AAS 制品评估处理此任务
-  - 帮我将AAS 制品评估应用到当前项目中
+  - "《自动化学报》投稿要求交代码和数据吗，有没有 artifact badge？"
+  - "帮我整理一份能配合双盲匿名的控制仿真代码和实验制品包"
 ---
 
 # 《自动化学报》代码与数据可用性

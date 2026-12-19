@@ -16,11 +16,10 @@ examples:
   - Use pmla topic selection for this task
   - Help me apply pmla topic selection to my current project
 name_zh: "PMLA 选题定位"
-description_zh: >-
-  PMLA 选题定位：面向PMLA的学术投稿与评审技能，围绕PMLA 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断文学或语言研究项目是否适合投 PMLA 以及应瞄准哪个栏目：该刊是学科通识旗舰，标准是对广大语言文学学者和教师的吸引力，而非狭窄的专家新颖性。"
 examples_zh:
-  - 使用PMLA 选题定位处理此任务
-  - 帮我将PMLA 选题定位应用到当前项目中
+  - "我这个维多利亚时期小说研究适合投 PMLA 吗"
+  - "帮我评估这个选题对 PMLA 的广大会员是否有足够吸引力，而不是只对子领域重要"
 ---
 
 # Topic Selection & Fit (pmla-topic-selection)

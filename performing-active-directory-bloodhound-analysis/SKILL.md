@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing active directory bloodhound analysis for this task
   - Help me apply performing active directory bloodhound analysis to my current project
-name_zh: "执行活动目录 BloodHound 分析"
-description_zh: >-
-  执行活动目录 BloodHound 分析：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "BloodHound 域内提权链分析"
+description_zh: "用 BloodHound 和 SharpHound（或 AzureHound）枚举 Active Directory 的对象关系，基于组成员、ACL 滥用和信任链绘制从普通域用户到 Domain Admin 的攻击路径，用于 AD 红队侦察和可被利用配置审计。"
 examples_zh:
-  - 使用执行活动目录 BloodHound 分析处理此任务
-  - 帮我将执行活动目录 BloodHound 分析应用到当前项目中
+  - "用 SharpHound 采集域数据后导入 BloodHound，找从普通域用户到 Domain Admin 的路径"
+  - "审计我们 AD 里哪些 ACL 和组嵌套能被利用来做权限提升"
 ---
 
 # Performing Active Directory BloodHound Analysis

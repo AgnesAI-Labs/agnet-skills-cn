@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icse workflow for this task
   - Help me apply icse workflow to my current project
-name_zh: "ICSE 工作流程"
-description_zh: >-
-  ICSE 工作流程：面向ICSE的学术投稿与评审技能，围绕ICSE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSE 项目流程"
+description_zh: "端到端规划 ICSE 研究主轨的投稿节奏：从 6 月摘要截止、9 月作者回复、10 月录用决定、11 月修改冲刺到产物评估、最终版和次年春季会议，并给出被拒后的改投时间线。"
 examples_zh:
-  - 使用ICSE 工作流程处理此任务
-  - 帮我将ICSE 工作流程应用到当前项目中
+  - "以 ICSE 2028 为目标倒排这个项目的完整时间表"
+  - "ICSE 被拒了，帮我重新规划改投的时间和准备工作"
 ---
 
 # ICSE Workflow

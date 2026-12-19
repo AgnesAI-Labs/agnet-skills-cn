@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai assistants ruby for this task
   - Help me apply telnyx ai assistants ruby to my current project
-name_zh: "Telnyx AI 助手 Ruby"
-description_zh: >-
-  Telnyx AI 助手 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 语音助手配置（Ruby）"
+description_zh: "在 Ruby 里通过 Telnyx SDK 管理 AI 语音助手的指令、知识库和工具集成配置。"
 examples_zh:
-  - 使用Telnyx AI 助手 Ruby处理此任务
-  - 帮我将Telnyx AI 助手 Ruby应用到当前项目中
+  - "用 Ruby SDK 更新 Telnyx AI 助手的声音和指令"
+  - "用 Ruby 查看 AI 助手配置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

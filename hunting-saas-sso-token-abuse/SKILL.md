@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hunting saas sso token abuse for this task
   - Help me apply hunting saas sso token abuse to my current project
-name_zh: "排查 SAAS SSO 令牌滥用"
-description_zh: >-
-  排查 SAAS SSO 令牌滥用：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SaaS SSO 令牌滥用狩猎"
+description_zh: "关联 Microsoft Entra ID SigninLogs 的 SessionId/UniqueTokenIdentifier 与 Okta System Log 的 sso/session 事件，狩猎窃取会话与 OAuth/PRT 令牌重放（T1550.001），识别不可能旅行、刷新令牌复用和异常 ASN 的令牌使用。"
 examples_zh:
-  - 使用排查 SAAS SSO 令牌滥用处理此任务
-  - 帮我将排查 SAAS SSO 令牌滥用应用到当前项目中
+  - "关联 Entra ID 登录日志和 Okta 系统日志，找同一 SessionId 在不同国家复用的情况"
+  - "排查 MFA 绕过事件，看看有没有被盗 cookie 或 PRT 令牌从异常 ASN 重放登录"
 ---
 # Hunting SaaS SSO Token Abuse
 

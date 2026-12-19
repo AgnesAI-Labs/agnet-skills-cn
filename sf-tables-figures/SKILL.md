@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sf tables figures for this task
   - Help me apply sf tables figures to my current project
-name_zh: "SF 表格与图表"
-description_zh: >-
-  SF 表格与图表：面向Social Forces的学术投稿与评审技能，围绕SF 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》图表制作"
+description_zh: "为《社会力量》稿件设计并精简表格与图形，在最多10个表格和图形面板、补充材料10页上限的硬约束下刻意取舍与合并展示内容。"
 examples_zh:
-  - 使用SF 表格与图表处理此任务
-  - 帮我将SF 表格与图表应用到当前项目中
+  - "我有8张表和6张图，按 Social Forces 的10面板上限怎么合并？"
+  - "帮我精简《社会力量》论文的图表，让每个 exhibit 都服务核心论证"
 ---
 
 # Tables & Figures (sf-tables-figures)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use naacl author response for this task
   - Help me apply naacl author response to my current project
-name_zh: "NAACL 作者回复"
-description_zh: >-
-  NAACL 作者回复：面向NAACL的学术投稿与评审技能，围绕NAACL 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NAACL 审稿回复"
+description_zh: "在 ARR 响应窗口内为投 NAACL 的论文写作者答复：按下游代价给审稿意见排序，优先回应可靠性与覆盖范围质疑并给出可指认的证据，留下编辑能直接引用的回复句，保护后续承诺阶段的评分记录。"
 examples_zh:
-  - 使用NAACL 作者回复处理此任务
-  - 帮我将NAACL 作者回复应用到当前项目中
+  - "NAACL 的 ARR 作者答复窗口很短，哪些审稿意见应该优先回复？"
+  - "审稿人质疑我的评估有漏洞，帮我写一段能被编辑直接引用的回复"
 ---
 
 # NAACL Author Response

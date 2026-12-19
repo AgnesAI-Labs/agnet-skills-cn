@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jleo theory model for this task
   - Help me apply jleo theory model to my current project
-name_zh: "JLEO 理论模型"
-description_zh: >-
-  JLEO 理论模型：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志理论模型"
+description_zh: "构建或打磨 JLEO 形式模型：交易成本、不完全契约与产权、委托代理或政治代理模型，把制度直觉形式化为可检验预测，并说明模型相对直觉新增了什么。"
 examples_zh:
-  - 使用JLEO 理论模型处理此任务
-  - 帮我将JLEO 理论模型应用到当前项目中
+  - "帮我给这个制度论证搭一个 JLEO 的不完全契约模型并推导可检验预测"
+  - "审稿人问模型除了直觉还增加了什么，帮我收紧 JLEO 理论模型的假设和比较静态"
 ---
 
 # Theory & Model Craft (jleo-theory-model)

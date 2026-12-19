@@ -15,12 +15,11 @@ tags:
 examples:
   - Use corl artifact evaluation for this task
   - Help me apply corl artifact evaluation to my current project
-name_zh: "CORL 制品评估"
-description_zh: >-
-  CORL 制品评估：面向CoRL的学术投稿与评审技能，围绕CORL 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 产物评估"
+description_zh: "把 CoRL 论文的代码、训练配置、示教数据集、策略 checkpoint、仿真环境和基准定义打包成匿名评审期证据以及录用后的公开发布，并说明该会议并无正式的 artifact 徽章评审赛道。"
 examples_zh:
-  - 使用CORL 制品评估处理此任务
-  - 帮我将CORL 制品评估应用到当前项目中
+  - "帮我把 CoRL 论文的训练代码和数据整理成匿名补充材料"
+  - "CoRL 没有 artifact 徽章，我该怎么准备录用后的公开代码发布？"
 ---
 
 # CoRL Artifact Evaluation

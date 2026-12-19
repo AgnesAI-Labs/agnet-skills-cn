@@ -15,12 +15,11 @@ tags:
 examples:
   - Use gec topic selection for this task
   - Help me apply gec topic selection to my current project
-name_zh: "GEC 选题定位"
-description_zh: >-
-  GEC 选题定位：面向Global Environmental Change的学术投稿与评审技能，围绕GEC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球环境变化选题定位"
+description_zh: "判断环境变化课题是否适合 Global Environmental Change 并确定框架，该刊刊发全球环境变化的人类与政策维度研究，要求显著的社会科学成分、社会意义和政策相关性，而不只是环境本身的结果。"
 examples_zh:
-  - 使用GEC 选题定位处理此任务
-  - 帮我将GEC 选题定位应用到当前项目中
+  - "我的气候变化适应研究适合投 GEC 吗，社会科学分量够不够？"
+  - "帮我判断这个环境治理题目在 Global Environmental Change 能不能立住"
 ---
 
 # Topic Selection & Fit (gec-topic-selection)

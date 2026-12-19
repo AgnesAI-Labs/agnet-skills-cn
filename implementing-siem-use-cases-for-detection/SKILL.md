@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing siem use cases for detection for this task
   - Help me apply implementing siem use cases for detection to my current project
-name_zh: "实施 SIEM USE CASES 检测"
-description_zh: >-
-  实施 SIEM USE CASES 检测：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SIEM 检测用例库建设"
+description_zh: "在 Splunk、Elastic 和 Microsoft Sentinel 上按 MITRE ATT&CK 技术设计关联规则、阈值告警和行为分析，覆盖检测用例的缺口评估、设计、测试与部署，帮助 SOC 扩展检测覆盖并建立正式用例管理流程。"
 examples_zh:
-  - 使用实施 SIEM USE CASES 检测处理此任务
-  - 帮我将实施 SIEM USE CASES 检测应用到当前项目中
+  - "用 ATT&CK Navigator 盘点我们 SIEM 现有规则的覆盖缺口并补齐检测用例"
+  - "按正式流程为我们的 Splunk ES 设计并测试一套新的检测用例"
 ---
 # Implementing SIEM Use Cases for Detection
 

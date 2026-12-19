@@ -14,12 +14,11 @@ tags:
 examples:
   - Use crim submission for this task
   - Help me apply crim submission to my current project
-name_zh: "CRIM 投稿"
-description_zh: >-
-  CRIM 投稿：面向Criminology的学术投稿与评审技能，围绕CRIM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "犯罪学投稿检查"
+description_zh: "通过 ASC/Wiley 官方投稿系统提交 Criminology 前的最终预检：匿名正文加单独标题页、APA 格式、无偏见语言、双匿名、单投承诺、Wiley ACT 的 ORCID/OA/预印本字段与最新字数摘要上限。"
 examples_zh:
-  - 使用CRIM 投稿处理此任务
-  - 帮我将CRIM 投稿应用到当前项目中
+  - "明天要投 Criminology，帮我做投稿前最后一遍检查"
+  - "帮我核对 Criminology 的匿名标题页、APA 格式和 ORCID 信息"
 ---
 
 # Submission Preflight (crim-submission)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use artbull workflow for this task
   - Help me apply artbull workflow to my current project
-name_zh: "Artbull 工作流程"
-description_zh: >-
-  Artbull 工作流程：面向THE ART Bulletin的学术投稿与评审技能，围绕Artbull 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "艺术通报投稿流程"
+description_zh: "《艺术通报》艺术史稿件的总入口，根据所处阶段把用户导向对应子技能，并特别提醒图像版权与高清图工作量大、必须在早期启动。"
 examples_zh:
-  - 使用Artbull 工作流程处理此任务
-  - 帮我将Artbull 工作流程应用到当前项目中
+  - "刚开始写艺术通报文章，不知道先用哪个技能，图像版权什么时候开始办？"
+  - "艺术通报稿子写到一半，下一步该用学术史定位还是结构安排的技能？"
 ---
 
 # Art Bulletin Workflow Router (artbull-workflow)

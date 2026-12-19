@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of public economics for this task
   - Help me apply journal of public economics to my current project
-name_zh: "期刊公共经济"
-description_zh: >-
-  期刊公共经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊公共经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPubE 公共经济学期刊匹配"
+description_zh: "评估税收、公共品、社会保险、再分配与政治经济稿件是否适合 Journal of Public Economics，要求把可信识别或公共财政模型与政府政策及福利问题相连，帮助提炼机制与福利含义并做投稿前自查。"
 examples_zh:
-  - 使用期刊公共经济处理此任务
-  - 帮我将期刊公共经济应用到当前项目中
+  - "这篇税收抵免对劳动供给的稿子适合投 Journal of Public Economics 吗？"
+  - "投 JPubE 前检查福利含义和机制提炼是否到位"
 ---
 
 # Journal of Public Economics (journal-of-public-economics)

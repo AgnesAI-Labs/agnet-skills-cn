@@ -15,12 +15,11 @@ tags:
 examples:
   - Use stoc camera ready for this task
   - Help me apply stoc camera ready to my current project
-name_zh: "STOC 终稿准备"
-description_zh: >-
-  STOC 终稿准备：面向STOC的学术投稿与评审技能，围绕STOC 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "STOC 最终版准备"
+description_zh: "把 STOC（ACM 计算理论研讨会）的录用论文转成可出版版本：按 ACM 论文集格式排版、去除匿名、填写版权表，在最终版截止前把含全部证明的全文公开到 arXiv 或 ECCC，并准备 TheoryFest 报告。"
 examples_zh:
-  - 使用STOC 终稿准备处理此任务
-  - 帮我将STOC 终稿准备应用到当前项目中
+  - "STOC 录用了，帮我把 ACM 论文集版本、去匿名和版权表这些定稿事项理清楚"
+  - "STOC 最终版要求把完整证明放到 arXiv，我的 arXiv 版本该怎么整理"
 ---
 
 # STOC Camera-Ready

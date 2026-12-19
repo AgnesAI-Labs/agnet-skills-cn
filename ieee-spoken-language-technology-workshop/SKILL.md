@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee spoken language technology workshop for this task
   - Help me apply ieee spoken language technology workshop to my current project
-name_zh: "IEEE Spoken 语言技术 Workshop"
-description_zh: >-
-  IEEE Spoken 语言技术 Workshop：面向计算机科学会议的学术投稿与评审技能，围绕IEEE Spoken 语言技术 Workshop提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SLT 投稿适配"
+description_zh: "判断口语技术论文是否适合投 IEEE 口语语言技术研讨会（SLT），涵盖口语理解、对话、语音翻译、语音合成和音频语言系统，要求建模选择与语音交互或部署场景紧密结合。"
 examples_zh:
-  - 使用IEEE Spoken 语言技术 Workshop处理此任务
-  - 帮我将IEEE Spoken 语言技术 Workshop应用到当前项目中
+  - "我的对话语音模型论文投 SLT 合适吗？"
+  - "按 SLT 的偏好检查这篇语音翻译论文的建模和部署分析"
 ---
 
 # IEEE Spoken Language Technology Workshop (SLT)

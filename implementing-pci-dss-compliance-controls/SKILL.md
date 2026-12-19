@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing pci dss compliance controls for this task
   - Help me apply implementing pci dss compliance controls to my current project
-name_zh: "实施 PCI DSS 合规控制"
-description_zh: >-
-  实施 PCI DSS 合规控制：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "PCI DSS 合规控制"
+description_zh: "按 PCI DSS 4.0.1 的 6 个控制目标下 12 项要求，为存储、处理或传输持卡人数据的组织搭建合规控制，涵盖定制化验证方法、增强认证以及 2025 年 3 月起强制实施的 51 项新增要求。"
 examples_zh:
-  - 使用实施 PCI DSS 合规控制处理此任务
-  - 帮我将实施 PCI DSS 合规控制应用到当前项目中
+  - "帮我们圈定持卡人数据环境范围，并对照 PCI DSS 4.0.1 的 12 项要求列出控制差距"
+  - "PCI DSS 4.0.1 新增的 51 条要求里，哪些会影响我们的 Web 支付页面？"
 ---
 # Implementing PCI DSS Compliance Controls
 

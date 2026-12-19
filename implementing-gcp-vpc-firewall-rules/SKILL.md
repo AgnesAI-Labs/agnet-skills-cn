@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing gcp vpc firewall rules for this task
   - Help me apply implementing gcp vpc firewall rules to my current project
-name_zh: "实施 GCP VPC 防火墙规则"
-description_zh: >-
-  实施 GCP VPC 防火墙规则：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GCP VPC 防火墙规则"
+description_zh: "用 gcloud 实施和审计 GCP VPC 防火墙规则：找出过于宽松的规则，创建严格的入站和出站规则以及分层防火墙策略，并用 VPC Flow Logs 验证规则是否真正生效。"
 examples_zh:
-  - 使用实施 GCP VPC 防火墙规则处理此任务
-  - 帮我将实施 GCP VPC 防火墙规则应用到当前项目中
+  - "审计我们所有 VPC 里允许 0.0.0.0/0 入站的防火墙规则并给出收紧建议"
+  - "给新项目创建只放行内网和负载均衡流量的 GCP 防火墙规则"
 ---
 
 # Implementing GCP VPC Firewall Rules

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asr topic selection for this task
   - Help me apply asr topic selection to my current project
-name_zh: "ASR 选题定位"
-description_zh: >-
-  ASR 选题定位：面向American Sociological Review的学术投稿与评审技能，围绕ASR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论选题定位"
+description_zh: "评估一个社会学项目是否适合 American Sociological Review，并判断应写成完整 Article 还是 Comment/Reply；ASR 作为综合旗舰刊重视跨子领域的广泛意义与理论回报。"
 examples_zh:
-  - 使用ASR 选题定位处理此任务
-  - 帮我将ASR 选题定位应用到当前项目中
+  - "我这个社会学选题投 ASR 够不够格，该写 Article 还是 Comment？"
+  - "帮我把一个子领域课题重新框定为 ASR 关心的广泛意义问题"
 ---
 
 # Topic Selection & Fit (asr-topic-selection)

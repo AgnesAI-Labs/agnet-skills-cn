@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aistats review process for this task
   - Help me apply aistats review process to my current project
-name_zh: "Aistats 审稿流程"
-description_zh: >-
-  Aistats 审稿流程：面向AISTATS的学术投稿与评审技能，围绕Aistats 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 审稿流程"
+description_zh: "解释 AISTATS 同行评审与 OpenReview 流程：评审公开、作者与审稿人讨论、审稿志愿者要求与保密义务、决策标准、领域主席元评审动态、以统计学者为主的审稿人池以及 PMLR 论文集结果。"
 examples_zh:
-  - 使用Aistats 审稿流程处理此任务
-  - 帮我将Aistats 审稿流程应用到当前项目中
+  - "AISTATS 的审稿和讨论是怎么安排的？审稿意见什么时候公开？"
+  - "AISTATS 审稿人为什么要我担任 reciprocal reviewer，不履行会怎样？"
 ---
 
 # AISTATS Review Process

@@ -18,12 +18,11 @@ tags:
 examples:
   - Use acm sigsoft international symposium on software testing and analysis for this task
   - Help me apply acm sigsoft international symposium on software testing and analysis to my current project
-name_zh: "ACM Sigsoft 国际研讨会软件测试分析"
-description_zh: >-
-  ACM Sigsoft 国际研讨会软件测试分析：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigsoft 国际研讨会软件测试分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGSOFT ISSTA 会议匹配"
+description_zh: "面向软件测试与分析领域的 ACM SIGSOFT ISSTA，判断测试、分析、模糊测试、验证、调试与程序修复等稿件是否契合，强调清晰的故障模型和强基准或真实项目证据，并给出投稿与回复策略。"
 examples_zh:
-  - 使用ACM Sigsoft 国际研讨会软件测试分析处理此任务
-  - 帮我将ACM Sigsoft 国际研讨会软件测试分析应用到当前项目中
+  - "我的模糊测试论文适合投 ISSTA 吗？"
+  - "按 ISSTA 的标准帮我看下这篇修复论文的证据够不够"
 ---
 
 # ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)

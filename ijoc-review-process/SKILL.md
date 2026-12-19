@@ -16,11 +16,10 @@ examples:
   - Use ijoc review process for this task
   - Help me apply ijoc review process to my current project
 name_zh: "IJOC 审稿流程"
-description_zh: >-
-  IJOC 审稿流程：面向INFORMS Journal on Computing的学术投稿与评审技能，围绕IJOC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 INFORMS Journal on Computing（IJOC）的审稿周期和关卡：领域编辑直接拒稿门槛、不公开的副编辑、单盲评审、决定类型，以及在首轮不顺时是否该考虑 Operations Research、Management Science 等兄弟期刊。"
 examples_zh:
-  - 使用IJOC 审稿流程处理此任务
-  - 帮我将IJOC 审稿流程应用到当前项目中
+  - "投稿前想了解 IJOC 的领域编辑 desk reject 门槛和评审时间线"
+  - "IJOC 首轮被拒后，该转投 Management Science 还是 MPC？"
 ---
 
 # Review Process (ijoc-review-process)

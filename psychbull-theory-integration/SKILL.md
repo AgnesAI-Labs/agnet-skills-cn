@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychbull theory integration for this task
   - Help me apply psychbull theory integration to my current project
-name_zh: "Psychbull 理论集成"
-description_zh: >-
-  Psychbull 理论集成：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull 理论集成提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报理论整合"
+description_zh: "把《心理学公报》（Psychological Bulletin）的综合结果转化为真正的理论贡献：调和相互矛盾的发现、构建或修正理论模型、明确适用范围并提出研究议程；该刊看重对既有文献的评价与整合，而非单纯罗列效应量。技能构建理论贡献，不运行分析。"
 examples_zh:
-  - 使用Psychbull 理论集成处理此任务
-  - 帮我将Psychbull 理论集成应用到当前项目中
+  - "我的元分析结果出来了，帮我从中提炼一个理论模型并说明适用范围"
+  - "帮我调和这篇 Psychological Bulletin 综述里互相矛盾的结论，并提出后续研究议程"
 ---
 
 # Theory Integration (psychbull-theory-integration)

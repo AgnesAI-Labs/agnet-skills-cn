@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jqte tables figures for this task
   - Help me apply jqte tables figures to my current project
-name_zh: "JQTE 表格与图表"
-description_zh: >-
-  JQTE 表格与图表：面向Journal of Quantitative and Technological Economics的学术投稿与评审技能，围绕JQTE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究图表制作"
+description_zh: "定稿《数量经济技术经济研究》的表格与图：测度、预测、分解结果要给出量级、单位、份额、排名或趋势等量化解读，而不只是显著性星号，每张图表还需注明数据来源与测算方法。估计和敏感性都确定后使用。"
 examples_zh:
-  - 使用JQTE 表格与图表处理此任务
-  - 帮我将JQTE 表格与图表应用到当前项目中
+  - "我的表里只有系数和星号，帮我补上经济量级和量的解读"
+  - "帮我在每张测度图上标注数据来源、测算方法和单位"
 ---
 
 # 表格与图（jqte-tables-figures）

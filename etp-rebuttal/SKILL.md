@@ -14,12 +14,11 @@ tags:
 examples:
   - Use etp rebuttal for this task
   - Help me apply etp rebuttal to my current project
-name_zh: "ETP 审稿回复"
-description_zh: >-
-  ETP 审稿回复：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践审稿回复"
+description_zh: "撰写 ETP 的 R&R 逐条回复信，在发展与双匿名评审文化下回应审稿人分歧，重新巩固论文的理论与实践双重贡献，并让编辑和审稿人都容易核验修改内容。"
 examples_zh:
-  - 使用ETP 审稿回复处理此任务
-  - 帮我将ETP 审稿回复应用到当前项目中
+  - "收到 ETP 的大修，两位审稿人意见冲突，回复信怎么处理？"
+  - "审稿人质疑实践贡献不够，回复和修改稿该怎么呼应？"
 ---
 
 # Rebuttal Strategy (etp-rebuttal)

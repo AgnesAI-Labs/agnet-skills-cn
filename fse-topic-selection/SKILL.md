@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fse topic selection for this task
   - Help me apply fse topic selection to my current project
-name_zh: "FSE 选题定位"
-description_zh: >-
-  FSE 选题定位：面向FSE的学术投稿与评审技能，围绕FSE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 选题定位"
+description_zh: "判断软件工程课题该投 ESEC/FSE 还是 ICSE、ASE、ISSTA、MSR、ICSME 或 EMSE、TSE、TOSEM 等期刊，并从贡献形态、证据成熟度和 PACMSE 期刊定位区分 FSE 与 ICSE。"
 examples_zh:
-  - 使用FSE 选题定位处理此任务
-  - 帮我将FSE 选题定位应用到当前项目中
+  - "我这个软件工程实证研究适合投 FSE 还是 ICSE？"
+  - "帮我判断这个程序分析工具论文在 ESEC/FSE 算不算在范围内"
 ---
 
 # FSE Topic Selection

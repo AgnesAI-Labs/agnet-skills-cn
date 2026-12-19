@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eursr transparency and data for this task
   - Help me apply eursr transparency and data to my current project
-name_zh: "EURSR 透明度与数据"
-description_zh: >-
-  EURSR 透明度与数据：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 透明度与数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论数据透明与共享"
+description_zh: "准备 ESR 稿件的数据可用性声明与复现包：每篇稿件都必须有数据可用性声明，2025 年 1 月 1 日起统计或计算方法的研究需在条件录用时存缴复现包，定性研究可豁免。"
 examples_zh:
-  - 使用EURSR 透明度与数据处理此任务
-  - 帮我将EURSR 透明度与数据应用到当前项目中
+  - "ESR 要求提交复现包，我的 Stata 代码和说明文档该怎么整理？"
+  - "定性研究在 ESR 能豁免复现包吗，数据可用性声明要怎么写？"
 ---
 
 # Transparency & Data (eursr-transparency-and-data)

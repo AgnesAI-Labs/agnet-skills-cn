@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecai experiments for this task
   - Help me apply ecai experiments to my current project
-name_zh: "ECAI 实验"
-description_zh: >-
-  ECAI 实验：面向ECAI的学术投稿与评审技能，围绕ECAI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECAI 实验设计"
+description_zh: "设计和审查 ECAI 论文的证据：按理论/KR、规划与搜索、机器学习、多智能体或应用等不同主张形态选择证明或实验，确保基线公平、随机种子与方差报告、消融诚实且结果可溯源，并全部装进 7 页正文。"
 examples_zh:
-  - 使用ECAI 实验处理此任务
-  - 帮我将ECAI 实验应用到当前项目中
+  - "帮我审查这篇 ECAI 投稿的实验：证明和实验部分跟论文主张匹配吗？"
+  - "我的 ECAI 论文只有 7 页，实验部分该保留哪些基线、随机种子和消融？"
 ---
 
 # ECAI Experiments

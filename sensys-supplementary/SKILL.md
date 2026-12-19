@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sensys supplementary for this task
   - Help me apply sensys supplementary to my current project
-name_zh: "Sensys 补充材料"
-description_zh: >-
-  Sensys 补充材料：面向SenSys的学术投稿与评审技能，围绕Sensys 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 补充材料"
+description_zh: "划分 SenSys 论文正文、不限页数参考文献与附录、HotCRP 字段的各自内容，把完整协议、额外图表和推导移入附录，保持匿名产物链接，并把审稿回复排除在正文之外。"
 examples_zh:
-  - 使用Sensys 补充材料处理此任务
-  - 帮我将Sensys 补充材料应用到当前项目中
+  - "我的 SenSys 论文协议和图放正文还是附录？帮我划分"
+  - "检查 SenSys 补充材料里的匿名产物链接会不会泄露身份"
 ---
 
 # SenSys Supplementary Material

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use orgsci workflow for this task
   - Help me apply orgsci workflow to my current project
-name_zh: "Orgsci 工作流程"
-description_zh: >-
-  Orgsci 工作流程：面向Organization Science的学术投稿与评审技能，围绕Orgsci 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织科学项目流程"
+description_zh: "投 Organization Science 时的流程路由器：根据当前阶段判断该调用哪个 orgsci 子技能，并从选题、理论构建、研究设计、分析到审稿回复给出顺序。它不替代各专项技能，适合不知道该先改理论还是先补分析、或刚收到修改决定时理清下一步。"
 examples_zh:
-  - 使用Orgsci 工作流程处理此任务
-  - 帮我将Orgsci 工作流程应用到当前项目中
+  - "我的 Organization Science 稿子被说理论单薄，接下来该用哪个子技能？"
+  - "帮我排一下 Organization Science 从选题到 R&R 回复的完整流程"
 ---
 
 # Organization Science Workflow (orgsci-workflow)

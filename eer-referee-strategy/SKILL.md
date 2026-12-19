@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eer referee strategy for this task
   - Help me apply eer referee strategy to my current project
-name_zh: "EER 审稿策略"
-description_zh: >-
-  EER 审稿策略：面向European Economic Review的学术投稿与评审技能，围绕EER 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论审稿人策略"
+description_zh: "在投稿前预判 European Economic Review 单匿名审稿人会提出的质疑并提前化解：分析编辑桌拒风险和可能的审稿人构成，把预计的攻击点转化为论文中的防御段落；不负责写回复信。"
 examples_zh:
-  - 使用EER 审稿策略处理此任务
-  - 帮我将EER 审稿策略应用到当前项目中
+  - "帮我站在 EER 审稿人的角度，预演他们会攻击我论文的哪些点并写进正文预防"
+  - "这篇 European Economic Review 稿件快到编辑桌拒边缘了，帮我看看新颖性和契合度够不够"
 ---
 
 # Referee Strategy (eer-referee-strategy)

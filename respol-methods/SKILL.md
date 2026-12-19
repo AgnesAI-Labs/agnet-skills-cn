@@ -14,12 +14,11 @@ tags:
 examples:
   - Use respol methods for this task
   - Help me apply respol methods to my current project
-name_zh: "Respol 方法"
-description_zh: >-
-  Respol 方法：面向Research Policy的学术投稿与评审技能，围绕Respol 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策研究设计"
+description_zh: "当 Research Policy（RP）稿件的设计、识别或测量成为瓶颈时，帮助选择并辩护合适的方法：专利与文献计量、因果政策评估、问卷调查、案例研究或混合方法，并要求概念构念可被检验。只确定研究设计，不执行估计或编码。"
 examples_zh:
-  - 使用Respol 方法处理此任务
-  - 帮我将Respol 方法应用到当前项目中
+  - "这篇 Research Policy 政策评估只有前后对比，帮我设计一个可信的识别方法"
+  - "专利数据到底能不能代表创新？帮我辩护测量构念并选合适的方法"
 ---
 
 # Methods (respol-methods)

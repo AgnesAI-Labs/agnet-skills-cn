@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jae theory development for this task
   - Help me apply jae theory development to my current project
-name_zh: "JAE 理论发展"
-description_zh: >-
-  JAE 理论发展：面向Journal of Accounting and Economics的学术投稿与评审技能，围绕JAE 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计与经济学杂志》理论构建"
+description_zh: "为《会计与经济学杂志》（JAE）稿件构建经济学论证与可检验预测，用代理理论、信息经济学、契约或披露理论为假设奠基，让论文用经济学解释会计现象而不只是报告相关关系。"
 examples_zh:
-  - 使用JAE 理论发展处理此任务
-  - 帮我将JAE 理论发展应用到当前项目中
+  - "审稿人问我 JAE 论文的经济机制是什么，帮我用代理和披露理论重写假设推导"
+  - "我的 JAE 回归只有相关性，帮我补上信息经济学机制并推出有方向的预测"
 ---
 
 # Theory Development for JAE (jae-theory-development)

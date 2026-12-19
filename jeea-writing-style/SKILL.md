@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeea writing style for this task
   - Help me apply jeea writing style to my current project
-name_zh: "JEEA 写作风格"
-description_zh: >-
-  JEEA 写作风格：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志写作风格"
+description_zh: "修改 JEEA 稿件的摘要、引言与行文，让问题和结论在首页就能被非本领域经济学家读懂：先给主结果及单位与标准误或置信集，摘要简短且结论先行，避免以估计方法或模型求解开场。"
 examples_zh:
-  - 使用JEEA 写作风格处理此任务
-  - 帮我将JEEA 写作风格应用到当前项目中
+  - "我的 JEEA 引言一上来就讲工具变量，帮我改成面向广泛读者的写法"
+  - "帮我把 JEEA 稿件的摘要改写成结论先行、简短有力的版本"
 ---
 
 # Writing Style (jeea-writing-style)

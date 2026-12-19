@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uai workflow for this task
   - Help me apply uai workflow to my current project
-name_zh: "UAI 工作流程"
-description_zh: >-
-  UAI 工作流程：面向UAI的学术投稿与评审技能，围绕UAI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "UAI 项目流程"
+description_zh: "把整个 UAI 投稿周期当作一个倒排项目来管理：从匹配度确认、冬季截稿、春季审稿与作者答复、六月出结果、七月 PMLR 最终版到八月会议，并为匿名、证据和打包任务指定负责人。"
 examples_zh:
-  - 使用UAI 工作流程处理此任务
-  - 帮我将UAI 工作流程应用到当前项目中
+  - "帮我从 UAI 的二月截稿倒排一份到八月开会的完整项目日程"
+  - "我们要投 UAI，帮我分配匿名检查、实验证据和材料打包的负责人和时间点"
 ---
 
 # UAI Workflow

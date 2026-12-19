@@ -15,11 +15,10 @@ examples:
   - Use neurips supplementary for this task
   - Help me apply neurips supplementary to my current project
 name_zh: "NeurIPS 补充材料"
-description_zh: >-
-  NeurIPS 补充材料：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 NeurIPS 稿件的各部分该放哪里：正文、参考文献、文字附录、必填 Paper Checklist、独立的代码数据 ZIP，还是外部公开产物；同时确保所有补充组件都符合双盲匿名。帮助避免把核心贡献藏进附录，也避免正文塞满本该外放的材料。"
 examples_zh:
-  - 使用NeurIPS 补充材料处理此任务
-  - 帮我将NeurIPS 补充材料应用到当前项目中
+  - "这些额外消融实验应该放 NeurIPS 正文还是附录？"
+  - "帮我规划 NeurIPS 的补充材料，同时保证所有附件都不泄露身份"
 ---
 
 # NeurIPS Supplementary

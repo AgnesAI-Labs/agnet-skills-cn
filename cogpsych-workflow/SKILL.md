@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cogpsych workflow for this task
   - Help me apply cogpsych workflow to my current project
-name_zh: "Cogpsych 工作流程"
-description_zh: >-
-  Cogpsych 工作流程：面向Cognitive Psychology的学术投稿与评审技能，围绕Cogpsych 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知心理学项目流程"
+description_zh: "Cognitive Psychology 投稿流程路由：按多实验实证、实验加模型、以建模为主、理论综述等贡献类型和所处阶段，把作者导向对应的 cogpsych-* 子技能，并提醒该刊长篇模型驱动风格与代码透明要求。"
 examples_zh:
-  - 使用Cogpsych 工作流程处理此任务
-  - 帮我将Cogpsych 工作流程应用到当前项目中
+  - "刚开始写一篇投 Cognitive Psychology 的稿子，帮我判断贡献类型和下一步技能"
+  - "收到 Cognitive Psychology 的决定信了，帮我按流程规划修回路径"
 ---
 
 # Cognitive Psychology Workflow Router (cogpsych-workflow)

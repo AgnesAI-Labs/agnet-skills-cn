@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jama reporting standards for this task
   - Help me apply jama reporting standards to my current project
-name_zh: "JAMA Reporting 标准"
-description_zh: >-
-  JAMA Reporting 标准：面向JAMA的学术投稿与评审技能，围绕JAMA Reporting 标准提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 报告规范"
+description_zh: "根据研究设计为 JAMA 稿件选择并填写 EQUATOR 网络报告清单与流程图，覆盖 CONSORT、STROBE、PRISMA、STARD 等指南；不负责研究设计或统计。"
 examples_zh:
-  - 使用JAMA Reporting 标准处理此任务
-  - 帮我将JAMA Reporting 标准应用到当前项目中
+  - "我的 JAMA 随机试验该用 CONSORT 还是 STROBE，帮我选清单并填好"
+  - "帮我按 PRISMA 准备 JAMA 系统综述的报告清单和研究筛选流程图"
 ---
 
 # Reporting Standards (jama-reporting-standards)

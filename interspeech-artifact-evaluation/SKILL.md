@@ -15,12 +15,11 @@ tags:
 examples:
   - Use interspeech artifact evaluation for this task
   - Help me apply interspeech artifact evaluation to my current project
-name_zh: "Interspeech 制品评估"
-description_zh: >-
-  Interspeech 制品评估：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 产物评估"
+description_zh: "为 INTERSPEECH 论文打包代码、模型和音频产物：评审期提供匿名演示页与样例音频，最终版公开释放，分发检查点与训练配方，并处理语音数据许可、说话人同意以及合成与克隆系统的伦理问题。"
 examples_zh:
-  - 使用Interspeech 制品评估处理此任务
-  - 帮我将Interspeech 制品评估应用到当前项目中
+  - "我的 INTERSPEECH 语音合成论文要准备匿名 demo 页和样例音频，怎么打包？"
+  - "INTERSPEECH 录用后要公开模型和音频数据，授权和说话人同意要注意什么？"
 ---
 
 # INTERSPEECH Artifact Evaluation

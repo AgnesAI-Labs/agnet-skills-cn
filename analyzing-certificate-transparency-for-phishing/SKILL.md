@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing certificate transparency for phishing for this task
   - Help me apply analyzing certificate transparency for phishing to my current project
-name_zh: "分析证书透明度钓鱼"
-description_zh: >-
-  分析证书透明度钓鱼：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CT 日志钓鱼域名检测"
+description_zh: "结合 crt.sh 与 Certstream 监测证书透明度日志，及时发现仿冒品牌证书的钓鱼域名、针对自有域名的未授权证书签发以及证书类攻击基础设施，并可用于搭建自动化告警流程。"
 examples_zh:
-  - 使用分析证书透明度钓鱼处理此任务
-  - 帮我将分析证书透明度钓鱼应用到当前项目中
+  - "持续监控 CT 日志，有仿冒我们公司品牌的新证书就告警"
+  - "用 crt.sh 查一下最近有哪些和 ourbrand.com 相似的钓鱼域名签了证书"
 ---
 # Analyzing Certificate Transparency for Phishing
 

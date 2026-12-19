@@ -15,12 +15,11 @@ tags:
 examples:
   - Use misq contribution framing for this task
   - Help me apply misq contribution framing to my current project
-name_zh: "MISQ 贡献定位"
-description_zh: >-
-  MISQ 贡献定位：面向MIS Quarterly的学术投稿与评审技能，围绕MISQ 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MISQ 贡献凝练"
+description_zh: "把已有结果或构建好的系统提炼成明确的 IS 贡献：写清论文产出了什么新知识（行为机制、设计原则、经济效应或组织洞察）、对 IS 理论与实践为何重要、如何撑起 55–65 页的篇幅，并适配行为、设计科学、经济学和组织研究各自的贡献语言。"
 examples_zh:
-  - 使用MISQ 贡献定位处理此任务
-  - 帮我将MISQ 贡献定位应用到当前项目中
+  - "审稿人说我的贡献是 incremental，帮我按 MISQ 的标准重写贡献陈述"
+  - "我的系统做完了，帮我把设计原则和理论贡献写成 MISQ 能接受的 contribution"
 ---
 
 # Contribution Framing (misq-contribution-framing)

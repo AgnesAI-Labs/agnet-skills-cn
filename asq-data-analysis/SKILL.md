@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asq data analysis for this task
   - Help me apply asq data analysis to my current project
-name_zh: "ASQ 数据分析"
-description_zh: >-
-  ASQ 数据分析：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊数据分析"
+description_zh: "针对 Administrative Science Quarterly 稿件的分析与证据呈现，覆盖定性编码到理论构建（一阶编码、二阶主题、聚合维度）以及定量估计与稳健性检验，确保从数据到理论的链条透明可查。"
 examples_zh:
-  - 使用ASQ 数据分析处理此任务
-  - 帮我将ASQ 数据分析应用到当前项目中
+  - "我的 ASQ 定性论文编码过程没写清楚，帮我补全数据到理论的结构"
+  - "ASQ 审稿人要稳健性检验，定量分析该补哪些替代解释？"
 ---
 
 # Data Analysis & Evidence (asq-data-analysis)

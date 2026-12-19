@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting process hollowing technique for this task
   - Help me apply detecting process hollowing technique to my current project
-name_zh: "检测流程 Hollowing Technique"
-description_zh: >-
-  检测流程 Hollowing Technique：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "进程镂空检测"
+description_zh: "结合 EDR 遥测、Volatility malfind、pe-sieve、Hollows Hunter 和 Sysmon 事件 ID 25，分析内存映射段、镂空进程指标和父子进程异常，检测通过 NtUnmapViewOfSection 注入代码的进程镂空（T1055.012）。"
 examples_zh:
-  - 使用检测流程 Hollowing Technique处理此任务
-  - 帮我将检测流程 Hollowing Technique应用到当前项目中
+  - "svchost.exe 看起来正常但行为可疑，用 pe-sieve 和 malfind 查是否被进程镂空"
+  - "分析 Sysmon 事件 ID 25 进程内存变化，识别被注入代码的进程"
 ---
 
 # Detecting Process Hollowing Technique

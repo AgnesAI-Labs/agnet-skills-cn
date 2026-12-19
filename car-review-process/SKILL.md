@@ -15,12 +15,11 @@ tags:
 examples:
   - Use car review process for this task
   - Help me apply car review process to my current project
-name_zh: "CAR 审稿流程"
-description_zh: >-
-  CAR 审稿流程：面向Contemporary Accounting Research的学术投稿与评审技能，围绕CAR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究审稿流程"
+description_zh: "解释 Contemporary Accounting Research 的双盲双审稿人流程、责任编辑与主编在录用中的角色、审稿人生成式 AI 使用规则以及正式申诉机制，帮助预判决定信号和申诉可行性。"
 examples_zh:
-  - 使用CAR 审稿流程处理此任务
-  - 帮我将CAR 审稿流程应用到当前项目中
+  - "CAR 的审稿流程里谁最终决定录用，责任编辑和主编各管什么？"
+  - "我收到 CAR 拒稿，值不值得走正式申诉流程？"
 ---
 
 # Review Process (car-review-process)

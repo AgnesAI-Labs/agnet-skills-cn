@@ -13,12 +13,11 @@ tags:
 examples:
   - Use brain for this task
   - Help me apply brain to my current project
-name_zh: "BRAIN 技能"
-description_zh: >-
-  BRAIN 技能：面向临床医学期刊的学术投稿与评审技能，围绕BRAIN 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "脑期刊匹配"
+description_zh: "评估临床神经病学或转化神经科学稿件是否契合 Guarantors of Brain 与牛津大学出版社的 Brain，强调机制深度与临床相关性并重，同时核对报告指南、注册要求和桌拒风险。"
 examples_zh:
-  - 使用BRAIN 技能处理此任务
-  - 帮我将BRAIN 技能应用到当前项目中
+  - "我这个神经退行性疾病研究适不适合投 Brain？"
+  - "帮我检查 Brain 稿件的报告指南、注册和格式是否符合要求"
 ---
 
 # Brain (brain)

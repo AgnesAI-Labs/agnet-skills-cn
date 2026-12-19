@@ -15,11 +15,10 @@ examples:
   - Use aaai reproducibility for this task
   - Help me apply aaai reproducibility to my current project
 name_zh: "AAAI 可复现性"
-description_zh: >-
-  AAAI 可复现性：面向AAAI的学术投稿与评审技能，围绕AAAI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 AAAI 论文的可复现性清单与证据链条：随机种子和超参数报告、算力与成本披露、数据许可与访问、代码数据 ZIP 准备，以及把每项主张映射到提交证据的对照表，应对第一阶段评审的严谨性检查。"
 examples_zh:
-  - 使用AAAI 可复现性处理此任务
-  - 帮我将AAAI 可复现性应用到当前项目中
+  - "帮我逐项填好 AAAI 可复现性清单，并检查和正文有没有矛盾"
+  - "审稿人可能质疑我只跑了一个随机种子，怎么在清单和实验里补强？"
 ---
 
 # AAAI Reproducibility

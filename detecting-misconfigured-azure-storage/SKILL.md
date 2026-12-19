@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting misconfigured azure storage for this task
   - Help me apply detecting misconfigured azure storage to my current project
-name_zh: "检测 Misconfigured Azure 存储"
-description_zh: >-
-  检测 Misconfigured Azure 存储：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Azure 存储错误配置审计"
+description_zh: "使用 Azure CLI、PowerShell 和 Microsoft Defender for Storage，审计存储账户的公开 Blob 容器、加密缺失、过于宽松的 SAS 令牌、日志未开启和网络访问违规，适合跨订阅存储安全审计与合规基线核查。"
 examples_zh:
-  - 使用检测 Misconfigured Azure 存储处理此任务
-  - 帮我将检测 Misconfigured Azure 存储应用到当前项目中
+  - "用 Azure CLI 检查所有存储账户有没有公开 Blob 容器或禁用日志"
+  - "收到 Defender for Storage 匿名访问告警，帮我判断这个存储账户哪里配置错了"
 ---
 
 # Detecting Misconfigured Azure Storage

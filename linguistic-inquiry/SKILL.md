@@ -14,12 +14,11 @@ tags:
 examples:
   - Use linguistic inquiry for this task
   - Help me apply linguistic inquiry to my current project
-name_zh: "Linguistic Inquiry 技能"
-description_zh: >-
-  Linguistic Inquiry 技能：面向英文人文期刊的学术投稿与评审技能，围绕Linguistic Inquiry 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "语言学探究选刊定位"
+description_zh: "评估生成语言学稿件是否适合 MIT Press 的 Linguistic Inquiry，考察其在生成句法及接口领域的定位、形式分析门槛、短札（squib）格式、体例、标注与双盲规范以及桌拒情形。"
 examples_zh:
-  - 使用Linguistic Inquiry 技能处理此任务
-  - 帮我将Linguistic Inquiry 技能应用到当前项目中
+  - "我这个句法移位分析能投 Linguistic Inquiry 吗"
+  - "帮我判断这篇短札够不够 Linguistic Inquiry 的 squib 要求"
 ---
 
 # Linguistic Inquiry (linguistic-inquiry)

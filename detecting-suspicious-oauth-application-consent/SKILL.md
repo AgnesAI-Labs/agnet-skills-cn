@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting suspicious oauth application consent for this task
   - Help me apply detecting suspicious oauth application consent to my current project
-name_zh: "检测可疑 OAuth 应用 Consent"
-description_zh: >-
-  检测可疑 OAuth 应用 Consent：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "可疑 OAuth 应用授权检测"
+description_zh: "使用 Microsoft Graph API、审计日志和权限分析，检测 Azure AD/Entra ID 中高风险的 OAuth 应用同意授权，识别非法的 consent grant 攻击。"
 examples_zh:
-  - 使用检测可疑 OAuth 应用 Consent处理此任务
-  - 帮我将检测可疑 OAuth 应用 Consent应用到当前项目中
+  - "查审计日志里有哪些用户给陌生 OAuth 应用授予了高权限"
+  - "分析 Graph API 的授权记录，找出可疑的非法同意授权攻击"
 ---
 
 # Detecting Suspicious OAuth Application Consent

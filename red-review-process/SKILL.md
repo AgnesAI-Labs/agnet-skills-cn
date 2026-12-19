@@ -15,12 +15,11 @@ tags:
 examples:
   - Use red review process for this task
   - Help me apply red review process to my current project
-name_zh: "红队审稿流程"
-description_zh: >-
-  红队审稿流程：面向Review of Economic Dynamics的学术投稿与评审技能，围绕红队审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RED 经济动态评论审稿流程"
+description_zh: "说明《经济动态评论》（RED）的编辑流程与时间预期：先经编辑初筛判断是否适合本刊，再进入单匿名（非双盲）审稿且至少两位审稿人，RED 以快速审稿为导向但并不承诺固定决定日期。适合投稿前后设定预期，不替代投稿前检查。"
 examples_zh:
-  - 使用红队审稿流程处理此任务
-  - 帮我将红队审稿流程应用到当前项目中
+  - "RED 是不是双盲审稿？先帮我理解它的编辑初筛和审稿周期"
+  - "投稿 RED 后决定一般多久出来？如果被拒该怎么看原因？"
 ---
 
 # Review Process at RED (red-review-process)

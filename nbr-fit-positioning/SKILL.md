@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nbr fit positioning for this task
   - Help me apply nbr fit positioning to my current project
-name_zh: "NBR 契合度定位"
-description_zh: >-
-  NBR 契合度定位：面向Nankai Business Review的学术投稿与评审技能，围绕NBR 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论对口判断与改投"
+description_zh: "在投入修改前判断稿件是否对口《南开管理评论》，并指出改投去向：数理模型与运筹转《管理科学学报》，宏观政策评估转《管理世界》或《中国工业经济》，资本市场治理转《会计研究》或《金融研究》。"
 examples_zh:
-  - 使用NBR 契合度定位处理此任务
-  - 帮我将NBR 契合度定位应用到当前项目中
+  - "我这篇做数理优化的稿子适合投《南开管理评论》吗，还是该改投？"
+  - "对照改投表看看，这篇公司治理实证该投《南开管理评论》还是会计金融刊"
 ---
 
 # 对口判断与改投（nbr-fit-positioning）

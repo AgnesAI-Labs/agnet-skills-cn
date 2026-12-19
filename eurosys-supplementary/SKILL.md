@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eurosys supplementary for this task
   - Help me apply eurosys supplementary to my current project
-name_zh: "Eurosys 补充材料"
-description_zh: >-
-  Eurosys 补充材料：面向EuroSys的学术投稿与评审技能，围绕Eurosys 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 补充材料"
+description_zh: "决定 EuroSys 论文 12 页技术内容之外放什么：免费参考文献页、当轮是否允许附录或补充上传、从投稿中链接的匿名代码仓库和扩展技术报告，同时确保决定性的证据仍留在正文。"
 examples_zh:
-  - 使用Eurosys 补充材料处理此任务
-  - 帮我将Eurosys 补充材料应用到当前项目中
+  - "EuroSys 论文 12 页装不下证明了，能放补充材料吗？"
+  - "EuroSys 附录和代码仓库链接该怎么安排才不违反双盲？"
 ---
 
 # EuroSys Supplementary

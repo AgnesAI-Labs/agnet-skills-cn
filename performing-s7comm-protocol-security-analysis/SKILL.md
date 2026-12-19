@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing s7comm protocol security analysis for this task
   - Help me apply performing s7comm protocol security analysis to my current project
-name_zh: "执行 S7comm 协议安全分析"
-description_zh: >-
-  执行 S7comm 协议安全分析：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "S7comm 协议安全分析"
+description_zh: "分析西门子 SIMATIC S7 系列 PLC 使用的 S7comm 和 S7CommPlus 协议，识别重放攻击、完整性绕过、未授权 CPU 停机命令和程序下载篡改等漏洞，并构建检测规则。"
 examples_zh:
-  - 使用执行 S7comm 协议安全分析处理此任务
-  - 帮我将执行 S7comm 协议安全分析应用到当前项目中
+  - "分析 SIMATIC S7-1500 的 S7CommPlus 完整性机制，评估能不能被绕过"
+  - "为 S7comm 重放和未授权停机攻击写检测规则"
 ---
 
 # Performing S7comm Protocol Security Analysis

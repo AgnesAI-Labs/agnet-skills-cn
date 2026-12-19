@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobisys related work for this task
   - Help me apply mobisys related work to my current project
-name_zh: "Mobisys 相关工作"
-description_zh: >-
-  Mobisys 相关工作：面向MobiSys的学术投稿与评审技能，围绕Mobisys 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 相关工作"
+description_zh: "把 MobiSys 投稿在移动系统文献中定位：覆盖卸载、端侧机器学习、移动操作系统与运行时、感知服务和能耗各条脉络，处理同时期工作，核实所引“MobiSys 论文”确实发表在本会议而非 MobiCom、SenSys 或 OSDI，并在单盲评审下透明自引。"
 examples_zh:
-  - 使用Mobisys 相关工作处理此任务
-  - 帮我将Mobisys 相关工作应用到当前项目中
+  - "帮我检查 MobiSys 的 related work 是否漏掉端侧推理或卸载方向的近邻系统"
+  - "我引用的几篇 MobiSys 论文其实是 MobiCom 的，帮我核对并改过来"
 ---
 
 # MobiSys Related Work

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icde author response for this task
   - Help me apply icde author response to my current project
-name_zh: "ICDE 作者回复"
-description_zh: >-
-  ICDE 作者回复：面向ICDE的学术投稿与评审技能，围绕ICDE 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDE 审稿回复"
+description_zh: "处理 IEEE ICDE 审稿后的作者回应：ICDE 2027 只有审稿回复后直接录用或拒稿，2026 届则设有四周的 revise-and-resubmit，需要针对系统审稿人对基线与开销的质疑逐条作答，与领域主席协调并判断修订期内能完成哪些修改。"
 examples_zh:
-  - 使用ICDE 作者回复处理此任务
-  - 帮我将ICDE 作者回复应用到当前项目中
+  - "ICDE 审稿人说我的基线没调优，rebuttal 里该怎么回应性能对比"
+  - "ICDE 给了 major revision，帮我规划四周内要补哪些实验和怎么写回复信"
 ---
 
 # ICDE Author Response

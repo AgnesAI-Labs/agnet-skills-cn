@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aeja referee strategy for this task
   - Help me apply aeja referee strategy to my current project
-name_zh: "AEJA 审稿策略"
-description_zh: >-
-  AEJA 审稿策略：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学审稿人策略"
+description_zh: "在投稿前预判 AEJ: Applied 资深审稿人会提出的质疑：提前想好哪些稳健性检查现在做、哪些留作储备，并理解该刊的匿名化评审改革与流程如何影响策略。"
 examples_zh:
-  - 使用AEJA 审稿策略处理此任务
-  - 帮我将AEJA 审稿策略应用到当前项目中
+  - "投稿 AEJ Applied 前，帮我列出成熟审稿人可能挑出的三个设计漏洞"
+  - "哪些稳健性检验该现在做，哪些留到 R&R 再补更划算？"
 ---
 
 # Referee Strategy (aeja-referee-strategy)

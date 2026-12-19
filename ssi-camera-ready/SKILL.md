@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ssi camera ready for this task
   - Help me apply ssi camera ready to my current project
-name_zh: "SSI 终稿准备"
-description_zh: >-
-  SSI 终稿准备：面向Scientia Sinica Informationis的学术投稿与评审技能，围绕SSI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科学信息科学定稿校样"
+description_zh: "《中国科学：信息科学》（SSI）录用后的定稿与清样校对：在只改错不改科学内容的前提下完成一校二校，核对中英文摘要、作者单位与基金信息、参考文献、图表、版权协议、版面费、DOI 与卷期，确保见刊前零遗留错误。"
 examples_zh:
-  - 使用SSI 终稿准备处理此任务
-  - 帮我将SSI 终稿准备应用到当前项目中
+  - "文章被《中国科学：信息科学》录用了，帮我对照清样做定稿校对清单"
+  - "SSI 的校样回来了，帮我核对作者信息、基金、参考文献和图表的清样级错误"
 ---
 
 # 《中国科学：信息科学》录用后定稿与校样（Camera-Ready）

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing envelope encryption with aws kms for this task
   - Help me apply implementing envelope encryption with aws kms to my current project
-name_zh: "实施 Envelope 加密 AWS KMS"
-description_zh: >-
-  实施 Envelope 加密 AWS KMS：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS KMS 信封加密"
+description_zh: "在 AWS 上用信封加密处理大体积或海量数据：本地用数据加密密钥（DEK）加密数据，再由 KMS 管理的密钥加密密钥（KEK）保护 DEK，涵盖加解密流程、KMS 密钥类型选择和验证标准，减少直接调用 KMS 的次数。"
 examples_zh:
-  - 使用实施 Envelope 加密 AWS KMS处理此任务
-  - 帮我将实施 Envelope 加密 AWS KMS应用到当前项目中
+  - "用 AWS KMS 做信封加密，本地生成 DEK 加密大文件，再用 KMS 保护 DEK"
+  - "比较一下 KMS 对称密钥和非对称密钥做信封加密的适用场景与调用成本"
 ---
 # Implementing Envelope Encryption with AWS KMS
 

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing network access control with cisco ise for this task
   - Help me apply implementing network access control with cisco ise to my current project
-name_zh: "实施网络访问控制 CISCO ISE"
-description_zh: >-
-  实施网络访问控制 CISCO ISE：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cisco ISE 网络准入控制"
+description_zh: "部署 Cisco Identity Services Engine 作为 RADIUS 策略服务器，实现有线无线 802.1X 认证、MAC 认证旁路、终端态势评估、动态 VLAN、可下载 ACL 和 TrustSec 安全组标签，并集成 Active Directory。"
 examples_zh:
-  - 使用实施网络访问控制 CISCO ISE处理此任务
-  - 帮我将实施网络访问控制 CISCO ISE应用到当前项目中
+  - "用 Cisco ISE 配 802.1X 加 MAB，让不能装认证客户端的打印机走旁路"
+  - "基于 TrustSec 安全组标签做访问控制替代传统 VLAN，在 ISE 里怎么配？"
 ---
 
 # Implementing Network Access Control with Cisco ISE

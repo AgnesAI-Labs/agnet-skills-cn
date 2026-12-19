@@ -15,11 +15,10 @@ examples:
   - Use icalp supplementary for this task
   - Help me apply icalp supplementary to my current project
 name_zh: "ICALP 补充材料"
-description_zh: >-
-  ICALP 补充材料：面向ICALP的学术投稿与评审技能，围绕ICALP 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 ICALP 理论论文划分标题页后前十页（每位审稿人必读）与其余无页数限制的完整版内容（委员会酌情阅读），决定哪些证明必须前置、哪些可以后置且确实可找到，并保持与轻量双盲审稿一致。"
 examples_zh:
-  - 使用ICALP 补充材料处理此任务
-  - 帮我将ICALP 补充材料应用到当前项目中
+  - "ICALP 投稿没有页数上限，帮我把必须放前十页的定理和可后置的证明分开"
+  - "审稿人只读前十页，我的关键引理该放哪里才能在 ICALP 初筛时被看到？"
 ---
 
 # ICALP Supplementary (the body / appendix / full-version split)

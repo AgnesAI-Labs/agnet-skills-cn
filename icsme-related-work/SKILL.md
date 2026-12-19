@@ -16,11 +16,10 @@ examples:
   - Use icsme related work for this task
   - Help me apply icsme related work to my current project
 name_zh: "ICSME 相关工作"
-description_zh: >-
-  ICSME 相关工作：面向ICSME的学术投稿与评审技能，围绕ICSME 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 ICSME 稿件放到软件维护与演化文献脉络中定位，覆盖 ICSME、SANER、MSR、ICPC、SCAM、ICSE/FSE 和 TSE、EMSE 期刊，要求写出对最接近工作的差异而非罗列引用，并处理自我引用匿名与重复研究、早期版本的资格问题。"
 examples_zh:
-  - 使用ICSME 相关工作处理此任务
-  - 帮我将ICSME 相关工作应用到当前项目中
+  - "帮我重写 ICSME 相关工作，讲清和最近三篇维护性研究到底差在哪"
+  - "我的工作算重复已有研究吗？帮我判断是否符合 ICSME 的早期版本和重复研究规则"
 ---
 
 # ICSME Related Work

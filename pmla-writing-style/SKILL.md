@@ -15,11 +15,10 @@ examples:
   - Use pmla writing style for this task
   - Help me apply pmla writing style to my current project
 name_zh: "PMLA 写作风格"
-description_zh: >-
-  PMLA 写作风格：面向PMLA的学术投稿与评审技能，围绕PMLA 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 PMLA 论文打磨行文：服务期刊要求的简洁易读风格，让复杂论证能被本专业之外的文学学者读懂，避免堆砌行话，同时不替代结构安排和引用格式处理。"
 examples_zh:
-  - 使用PMLA 写作风格处理此任务
-  - 帮我将PMLA 写作风格应用到当前项目中
+  - "帮我按 PMLA 的要求润色文章，让非本专业的文学学者也能读懂"
+  - "审稿人说我的 PMLA 论文行话太多，帮我把语言改得更清晰简洁"
 ---
 
 # Writing Style (pmla-writing-style)

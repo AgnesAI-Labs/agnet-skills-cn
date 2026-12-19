@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eurosys related work for this task
   - Help me apply eurosys related work to my current project
-name_zh: "Eurosys 相关工作"
-description_zh: >-
-  Eurosys 相关工作：面向EuroSys的学术投稿与评审技能，围绕Eurosys 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 相关工作"
+description_zh: "把 EuroSys 投稿放进系统领域文献版图：对照 SOSP/OSDI/NSDI/ATC/ASPLOS 及 EuroSys 历年论文，处理同期 arXiv 与 workshop 版本及双盲规则，并声明与早期投稿的重叠。"
 examples_zh:
-  - 使用Eurosys 相关工作处理此任务
-  - 帮我将Eurosys 相关工作应用到当前项目中
+  - "帮我检查 EuroSys 论文相关工作的覆盖有没有漏掉关键系统论文"
+  - "我的工作有 arXiv 预印本，EuroSys 双盲该怎么处理？"
 ---
 
 # EuroSys Related Work

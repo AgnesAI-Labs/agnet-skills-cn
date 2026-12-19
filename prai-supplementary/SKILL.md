@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prai supplementary for this task
   - Help me apply prai supplementary to my current project
-name_zh: "PRAI 补充材料"
-description_zh: >-
-  PRAI 补充材料：面向Pattern Recognition and Artificial Intelligence的学术投稿与评审技能，围绕PRAI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "模式识别与人工智能补充材料"
+description_zh: "为《模式识别与人工智能》（PR&AI）长文划分正文与附录、补充材料或多媒体附件：按「决定性」原则把支撑核心主张的内容留在正文，把证明细节、额外实验、超参表和更多可视化移入附录，并让外审不看附录也能判断贡献，同时注意附件匿名。适用于 18000~44000 字体例下的信息密度编排，本刊附件政策以官网为准。"
 examples_zh:
-  - 使用PRAI 补充材料处理此任务
-  - 帮我将PRAI 补充材料应用到当前项目中
+  - "我的 PR&AI 稿件超过四万字了，帮我决定哪些实验和推导可以挪到附录"
+  - "模式识别论文要提交演示视频和数据样例，帮我整理补充材料并做匿名处理"
 ---
 
 # 《模式识别与人工智能》正文与补充材料编排

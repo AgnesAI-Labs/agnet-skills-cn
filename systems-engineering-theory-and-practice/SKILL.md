@@ -16,12 +16,11 @@ tags:
 examples:
   - Use systems engineering theory and practice for this task
   - Help me apply systems engineering theory and practice to my current project
-name_zh: "系统工程理论与实践"
-description_zh: >-
-  系统工程理论与实践：面向中文社会科学期刊的学术投稿与评审技能，围绕系统工程理论与实践提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "系统工程理论与实践期刊匹配"
+description_zh: "判断系统建模、优化、复杂系统与决策支持类稿件是否适合投《系统工程理论与实践》：考察模型或算法贡献与实践验证、摘要与引用体例、审稿周期及该刊与管理科学 A 级期刊的要求，并提示高频拒稿风险。"
 examples_zh:
-  - 使用系统工程理论与实践处理此任务
-  - 帮我将系统工程理论与实践应用到当前项目中
+  - "这篇用优化模型做应急调度的论文投《系统工程理论与实践》合适吗"
+  - "按《系统工程理论与实践》的要求帮我检查摘要格式、引用体例和模型贡献"
 ---
 
 # 《系统工程理论与实践》投稿（systems-engineering-theory-and-practice）

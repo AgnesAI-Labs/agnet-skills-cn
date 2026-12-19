@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecai author response for this task
   - Help me apply ecai author response to my current project
-name_zh: "ECAI 作者回复"
-description_zh: >-
-  ECAI 作者回复：面向ECAI的学术投稿与评审技能，围绕ECAI 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECAI 审稿回复"
+description_zh: "撰写 ECAI 唯一的双盲作者答复（rebuttal）：在 7–10 天的严格篇幅限制内纠正审稿人的事实误读、补充其要求的证据，并让领域主席有理由支持论文，因为之后没有修改轮次。"
 examples_zh:
-  - 使用ECAI 作者回复处理此任务
-  - 帮我将ECAI 作者回复应用到当前项目中
+  - "ECAI 的审稿意见回来了，帮我写一份一页以内的 author response 回应关键质疑"
+  - "审稿人误读了我的实验设置，ECAI rebuttal 里该怎么纠正并补上缺失的那个数字？"
 ---
 
 # ECAI Author Response

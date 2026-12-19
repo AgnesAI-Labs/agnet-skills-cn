@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobicom topic selection for this task
   - Help me apply mobicom topic selection to my current project
-name_zh: "Mobicom 选题定位"
-description_zh: >-
-  Mobicom 选题定位：面向MobiCom的学术投稿与评审技能，围绕Mobicom 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 选题定位"
+description_zh: "判断项目是否适合投 MobiCom：核心贡献必须是 SIGMOBILE 旗舰看重的移动计算或无线网络机制（协议、PHY-MAC、路由调度、RF 感知或移动网络测量），并把平台、传感、网络、安全或普适计算方向的不合适稿件分流到 MobiSys、SenSys、SIGCOMM/NSDI、WiSec 或 IMWUT。"
 examples_zh:
-  - 使用Mobicom 选题定位处理此任务
-  - 帮我将Mobicom 选题定位应用到当前项目中
+  - "我这篇无线感知的论文该投 MobiCom 还是 SenSys？帮我看核心贡献属于哪个方向"
+  - "帮我判断这个项目是不是真正的 wireless networking 机制，适不适合 MobiCom"
 ---
 
 # MobiCom Topic Selection

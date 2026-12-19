@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmic literature positioning for this task
   - Help me apply aejmic literature positioning to my current project
-name_zh: "Aejmic 文献定位"
-description_zh: >-
-  Aejmic 文献定位：面向AEJ Microeconomics的学术投稿与评审技能，围绕Aejmic 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学文献定位"
+description_zh: "当 AEJ: Micro 稿件的贡献模糊或被夸大时，帮助以定理为基准对照最接近的已有结果，精准说明本文放宽、推广、刻画或推翻了什么，而不是泛泛地说贡献于某文献。"
 examples_zh:
-  - 使用Aejmic 文献定位处理此任务
-  - 帮我将Aejmic 文献定位应用到当前项目中
+  - "我的摘要只说贡献于某文献，帮我改成相对最接近定理的精确增量"
+  - "审稿人会问这和那篇经典结果有什么不同，怎么在引言里说清？"
 ---
 
 # Literature Positioning (aejmic-literature-positioning)

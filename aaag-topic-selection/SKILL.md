@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aaag topic selection for this task
   - Help me apply aaag topic selection to my current project
-name_zh: "AAAG 选题定位"
-description_zh: >-
-  AAAG 选题定位：面向Annals of the American Association of Geographers的学术投稿与评审技能，围绕AAAG 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国地理学家协会会刊选题定位"
+description_zh: "判断一个选题是否适合投《美国地理学家协会会刊》以及应瞄准四个领域中的哪一个：检验地理学属性是否构成问题核心，并评估结果对邻近子领域读者的意义。适合选题初期或判断稿件更适合专业期刊时使用。"
 examples_zh:
-  - 使用AAAG 选题定位处理此任务
-  - 帮我将AAAG 选题定位应用到当前项目中
+  - "帮我判断这个研究适不适合投 Annals，还是更适合专业地理期刊"
+  - "我该把稿子归到 Geographic Methods 还是 General Geography？"
 ---
 
 # Topic Selection & Area Fit (aaag-topic-selection)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hrm literature positioning for this task
   - Help me apply hrm literature positioning to my current project
-name_zh: "HRM 文献定位"
-description_zh: >-
-  HRM 文献定位：面向Human Resource Management的学术投稿与评审技能，围绕HRM 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理文献定位"
+description_zh: "帮助 Human Resource Management 稿件找准学术对话并区分易混淆的相近期刊（HRMJ、Personnel Psychology、JAP、AMJ），把文献综述从百科全书式罗列改成能建立研究空缺的论证；不负责凝练贡献句。"
 examples_zh:
-  - 使用HRM 文献定位处理此任务
-  - 帮我将HRM 文献定位应用到当前项目中
+  - "我的 HRM 引言像在读文献综述大全，帮我改成能立住研究空缺的对话式综述"
+  - "审稿人说这篇稿子像 Personnel Psychology 的微观研究，帮我论证它为什么属于 Human Resource Management"
 ---
 
 # Literature Positioning (hrm-literature-positioning)

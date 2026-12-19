@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account notifications python for this task
   - Help me apply telnyx account notifications python to my current project
-name_zh: "Telnyx 账户通知 Python"
-description_zh: >-
-  Telnyx 账户通知 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户通知设置（Python）"
+description_zh: "使用 Telnyx Python SDK 维护账户通知渠道与提醒设置，让余额、用量等事件触发通知。"
 examples_zh:
-  - 使用Telnyx 账户通知 Python处理此任务
-  - 帮我将Telnyx 账户通知 Python应用到当前项目中
+  - "用 Python SDK 创建 Telnyx 账户通知渠道并设置接收事件"
+  - "用 Python 更新账户的余额不足提醒"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cogpsych data analysis for this task
   - Help me apply cogpsych data analysis to my current project
-name_zh: "Cogpsych 数据分析"
-description_zh: >-
-  Cogpsych 数据分析：面向Cognitive Psychology的学术投稿与评审技能，围绕Cogpsych 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知心理学数据分析"
+description_zh: "指导 Cognitive Psychology 稿件的分析和建模：以 AIC/BIC/贝叶斯因子做模型拟合比较、参数与模型可恢复性检验、混合模型或分层贝叶斯估计，并报告带不确定性的效应量，保证结果可由共享代码重新生成。"
 examples_zh:
-  - 使用Cogpsych 数据分析处理此任务
-  - 帮我将Cogpsych 数据分析应用到当前项目中
+  - "帮我用 AIC/BIC 和贝叶斯因子比较我的两个认知模型，并做参数恢复检验"
+  - "审稿人要求补分层贝叶斯分析和效应量置信区间，帮我设计分析方案"
 ---
 
 # Data Analysis & Model Fitting (cogpsych-data-analysis)

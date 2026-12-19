@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building incident timeline with timesketch for this task
   - Help me apply building incident timeline with timesketch to my current project
-name_zh: "构建事件 Timeline Timesketch"
-description_zh: >-
-  构建事件 Timeline Timesketch：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Timesketch 事件时间线"
+description_zh: "用 Timesketch 摄入并归一化多源事件数据（含 Plaso 输出），构建可协作的取证时间线，支持多名分析师共同打标签、批注、搜索并还原攻击链。"
 examples_zh:
-  - 使用构建事件 Timeline Timesketch处理此任务
-  - 帮我将构建事件 Timeline Timesketch应用到当前项目中
+  - "把这批 Plaso 导出和云端日志导入 Timesketch，重建这次入侵的时间线"
+  - "几个分析师一起在 Timesketch 的 sketch 里标注可疑登录和横向移动事件"
 ---
 
 # Building Incident Timeline with Timesketch

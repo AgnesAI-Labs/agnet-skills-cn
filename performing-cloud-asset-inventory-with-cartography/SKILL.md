@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing cloud asset inventory with cartography for this task
   - Help me apply performing cloud asset inventory with cartography to my current project
-name_zh: "执行云资产 Inventory Cartography"
-description_zh: >-
-  执行云资产 Inventory Cartography：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cartography 云资产图谱盘点"
+description_zh: "运行 Cartography 把 AWS、GCP 或 Azure 资源同步到 Neo4j 图数据库，映射 IAM 权限链、网络路径和跨账号信任等关系，用于构建云资产清单、查询攻击路径和生成多云安全报告。"
 examples_zh:
-  - 使用执行云资产 Inventory Cartography处理此任务
-  - 帮我将执行云资产 Inventory Cartography应用到当前项目中
+  - "用 Cartography 把我们 AWS 和 GCP 的资源同步到 Neo4j 并查询跨账号信任关系"
+  - "在 Neo4j 里写 Cypher 查询分析哪些 IAM 角色能到达敏感 S3 桶"
 ---
 
 # Performing Cloud Asset Inventory with Cartography

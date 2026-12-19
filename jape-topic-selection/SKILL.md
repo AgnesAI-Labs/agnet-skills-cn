@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jape topic selection for this task
   - Help me apply jape topic selection to my current project
-name_zh: "JAPE 选题定位"
-description_zh: >-
-  JAPE 选题定位：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》选题定位"
+description_zh: "判断研究项目是否适合《应用计量经济学杂志》（Journal of Applied Econometrics）：该刊只收应用而非纯理论、基于真实数据且可复现的计量研究，并区分常规研究论文与复现论文两类通道。"
 examples_zh:
-  - 使用JAPE 选题定位处理此任务
-  - 帮我将JAPE 选题定位应用到当前项目中
+  - "我这个计量方法应用题目够不够应用，适合投 Journal of Applied Econometrics 吗"
+  - "帮我判断这篇论文该走 Journal of Applied Econometrics 的常规研究论文还是复现论文"
 ---
 
 # Topic Selection for JAE (jape-topic-selection)

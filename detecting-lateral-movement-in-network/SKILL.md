@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting lateral movement in network for this task
   - Help me apply detecting lateral movement in network to my current project
-name_zh: "检测横向移动网络"
-description_zh: >-
-  检测横向移动网络：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络横向移动检测"
+description_zh: "分析认证日志、网络流、SMB 流量和 RDP 会话，结合 Zeek、Velociraptor 和 SIEM 关联规则，识别攻击者在内网主机之间移动的横向移动行为。"
 examples_zh:
-  - 使用检测横向移动网络处理此任务
-  - 帮我将检测横向移动网络应用到当前项目中
+  - "结合 Zeek 流日志和 Windows 登录日志，找出攻击者在内网横向移动的路径"
+  - "用 Velociraptor 收集 SMB 和 RDP 会话数据排查跳板活动"
 ---
 # Detecting Lateral Movement in Network
 

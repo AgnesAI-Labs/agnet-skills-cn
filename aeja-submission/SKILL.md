@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeja submission for this task
   - Help me apply aeja submission to my current project
-name_zh: "AEJA 投稿"
-description_zh: >-
-  AEJA 投稿：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学投稿检查"
+description_zh: "通过 AEA ScholarOne 系统提交 AEJ: Applied 稿件前的最终预检：作者匿名稿与标题页、JEL 代码、投稿与发表费用、格式、披露声明以及 AEA 数据政策准备情况。"
 examples_zh:
-  - 使用AEJA 投稿处理此任务
-  - 帮我将AEJA 投稿应用到当前项目中
+  - "明天要提交 AEJ Applied 了，帮我检查匿名稿、标题页和 JEL 代码"
+  - "AEA 投稿系统要交哪些文件、费用和声明？"
 ---
 
 # Submission Preflight (aeja-submission)

@@ -15,11 +15,10 @@ examples:
   - Use jpam rebuttal for this task
   - Help me apply jpam rebuttal to my current project
 name_zh: "JPAM 审稿回复"
-description_zh: >-
-  JPAM 审稿回复：面向Journal of Policy Analysis and Management的学术投稿与评审技能，围绕JPAM 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "收到 JPAM 的修改再投决定后，起草回应跨学科审稿人的回复信与修改计划，既要满足识别审稿人与政策审稿人的不同要求，又要守住可信核心并让编辑相信修改方向一致。"
 examples_zh:
-  - 使用JPAM 审稿回复处理此任务
-  - 帮我将JPAM 审稿回复应用到当前项目中
+  - "收到 JPAM 的大修决定，帮我起草给识别审稿人和政策审稿人的回复信"
+  - "两个 JPAM 审稿人意见相反，帮我协调并规划修改"
 ---
 
 # R&R Rebuttal (jpam-rebuttal)

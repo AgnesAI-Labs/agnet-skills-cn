@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfqa data analysis for this task
   - Help me apply jfqa data analysis to my current project
-name_zh: "JFQA 数据分析"
-description_zh: >-
-  JFQA 数据分析：面向Journal of Financial and Quantitative Analysis的学术投稿与评审技能，围绕JFQA 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFQA 金融与定量分析杂志数据分析"
+description_zh: "执行并记录《金融与定量分析杂志》（JFQA）实证金融论文的分析：CRSP、Compustat、TAQ、IBES 数据构建、缩尾、固定效应、聚类与 Newey-West 标准误、稳健性和异质性，确保结果能从存档代码复现。"
 examples_zh:
-  - 使用JFQA 数据分析处理此任务
-  - 帮我将JFQA 数据分析应用到当前项目中
+  - "帮我梳理 JFQA 实证稿的样本筛选和缩尾规则，并写清标准误聚类层次"
+  - "要用 CRSP 和 Compustat 合并数据，帮我列一份可复现的数据构建文档"
 ---
 
 # JFQA Data Analysis (jfqa-data-analysis)

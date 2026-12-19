@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aerj research design for this task
   - Help me apply aerj research design to my current project
-name_zh: "AERJ 研究设计"
-description_zh: >-
-  AERJ 研究设计：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志研究设计"
+description_zh: "为《美国教育研究杂志》（AERJ）的定量（多层、IRT、准实验、RCT）、质性（个案、民族志、访谈）或混合方法研究辩护设计，按各方法论传统与 AERA 报告标准检验抽样、测量、因果主张和可信度。"
 examples_zh:
-  - 使用AERJ 研究设计处理此任务
-  - 帮我将AERJ 研究设计应用到当前项目中
+  - "审稿人质疑我的准实验因果推断，按 AERJ 标准该怎么回应？"
+  - "质性研究里怎样说明个案选择和可信度才符合 AERJ 的评审口味？"
 ---
 
 # Research Design (aerj-research-design)

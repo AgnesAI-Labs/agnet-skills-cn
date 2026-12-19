@@ -16,12 +16,11 @@ tags:
 examples:
   - Use international symposium on robotics research for this task
   - Help me apply international symposium on robotics research to my current project
-name_zh: "国际研讨会机器人研究"
-description_zh: >-
-  国际研讨会机器人研究：面向计算机科学会议的学术投稿与评审技能，围绕国际研讨会机器人研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISRR 机器人研究会议匹配"
+description_zh: "判断机器人研究、基础机器人算法、具身智能与新兴方向论文是否适合投 ISRR：要求研讨会级别的深度和清晰的研究议程价值，并提供投稿周期检查、rebuttal 条件和桌拒风险提示。"
 examples_zh:
-  - 使用国际研讨会机器人研究处理此任务
-  - 帮我将国际研讨会机器人研究应用到当前项目中
+  - "我的具身智能算法论文适合投 ISRR 吗？"
+  - "帮我按 ISRR 的偏好评估这篇基础机器人算法工作的研究深度"
 ---
 
 # International Symposium on Robotics Research (ISRR)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing usb device control policy for this task
   - Help me apply implementing usb device control policy to my current project
-name_zh: "实施 USB 设备控制政策"
-description_zh: >-
-  实施 USB 设备控制政策：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "USB 设备控制策略"
+description_zh: "通过组策略、Microsoft Intune 或 CrowdStrike、Defender for Endpoint 等 EDR 设备控制模块实施 USB 外设管控，盘点现有 USB 使用、建立授权设备白名单，阻止数据经可移动介质外泄或引入恶意软件。"
 examples_zh:
-  - 使用实施 USB 设备控制政策处理此任务
-  - 帮我将实施 USB 设备控制政策应用到当前项目中
+  - "用 Intune 给公司终端配置 USB 白名单策略，只允许授权存储设备"
+  - "帮我查一下域内终端都在用哪些 USB 存储设备，并生成 GPO 管控规则"
 ---
 # Implementing USB Device Control Policy
 

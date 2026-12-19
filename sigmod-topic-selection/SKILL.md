@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmod topic selection for this task
   - Help me apply sigmod topic selection to my current project
-name_zh: "SIGMOD 选题定位"
-description_zh: >-
-  SIGMOD 选题定位：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 选题定位"
+description_zh: "判断项目是否适合 SIGMOD 研究轨道，与 PVLDB 滚动模式、ICDE、PODS、KDD、CIDR、TODS 比较，评估工业轨道，并检验贡献是否真正属于数据管理而非只是涉及数据的应用。"
 examples_zh:
-  - 使用SIGMOD 选题定位处理此任务
-  - 帮我将SIGMOD 选题定位应用到当前项目中
+  - "这个数据库应用项目适合投 SIGMOD 研究轨道还是工业轨道？"
+  - "帮我比较 SIGMOD 和 PVLDB 的截稿模式再决定投哪"
 ---
 
 # SIGMOD Topic Selection

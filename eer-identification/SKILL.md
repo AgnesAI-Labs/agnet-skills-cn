@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eer identification for this task
   - Help me apply eer identification to my current project
-name_zh: "EER 识别"
-description_zh: >-
-  EER 识别：面向European Economic Review的学术投稿与评审技能，围绕EER 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论识别策略"
+description_zh: "当因果识别是 European Economic Review 稿件的瓶颈时，针对 DiD/事件研究、IV、RDD 或实验设计，按 EER 面向一般读者的可信度标准做压力测试，检查现代估计量与诚实推断；不构建理论模型或稳健性组合。"
 examples_zh:
-  - 使用EER 识别处理此任务
-  - 帮我将EER 识别应用到当前项目中
+  - "帮我按 EER 的标准审查这篇交叠 DID 的识别策略，看估计量会不会被挑"
+  - "我的 IV 排他性约束总被质疑，帮我从 European Economic Review 审稿人角度做压力测试"
 ---
 
 # Identification Strategy (eer-identification)

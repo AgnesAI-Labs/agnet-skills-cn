@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wacv submission for this task
   - Help me apply wacv submission to my current project
-name_zh: "WACV 投稿"
-description_zh: >-
-  WACV 投稿：面向WACV的学术投稿与评审技能，围绕WACV 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WACV 投稿检查"
+description_zh: "在 OpenReview 轮次截稿前审计 WACV 投稿：选择第一轮还是第二轮、Applications 或 Algorithms 赛道字段、含图共 8 页的限制、双盲匿名与 OpenReview 资料要求、匿名补充材料、重复投稿检查和桌拒风险排查。"
 examples_zh:
-  - 使用WACV 投稿处理此任务
-  - 帮我将WACV 投稿应用到当前项目中
+  - "WACV 截稿前帮我核对 OpenReview 轮次、赛道选择和 8 页含图限制"
+  - "WACV 的双盲投稿对 OpenReview profile 和匿名补充材料有什么要求？"
 ---
 
 # WACV Submission

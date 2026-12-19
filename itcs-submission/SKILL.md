@@ -14,12 +14,11 @@ tags:
 examples:
   - Use itcs submission for this task
   - Help me apply itcs submission to my current project
-name_zh: "ITCS 投稿"
-description_zh: >-
-  ITCS 投稿：面向ITCS的学术投稿与评审技能，围绕ITCS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ITCS 投稿检查"
+description_zh: "核查 ITCS 的 HotCRP 投稿准备：9 月上旬先摘要后全文的截止、单栏不小于 11 磅且无硬性页数上限、前 10 页的亮点窗口、所有核心主张的完整证明、轻量双盲清理，以及已发表工作的归档检查。"
 examples_zh:
-  - 使用ITCS 投稿处理此任务
-  - 帮我将ITCS 投稿应用到当前项目中
+  - "帮我对 ITCS 投稿做提交前检查，重点看双盲和完整证明有没有齐"
+  - "ITCS 没有页数上限，那前 10 页应该怎么安排才让新颖性被看到？"
 ---
 
 # ITCS Submission

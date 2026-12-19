@@ -16,12 +16,11 @@ tags:
 examples:
   - Use ectheory replication and data policy for this task
   - Help me apply ectheory replication and data policy to my current project
-name_zh: "Ectheory 复现与数据政策"
-description_zh: >-
-  Ectheory 复现与数据政策：面向Econometric Theory的学术投稿与评审技能，围绕Ectheory 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论数据政策"
+description_zh: "处理 Econometric Theory 论文的可复现性与补充材料：该刊没有数据存档但要求提供复现网址或公共仓库、编辑部可将其作为发表条件，溢出 50 页的证明和推导则放进经审稿的在线补充材料。"
 examples_zh:
-  - 使用Ectheory 复现与数据政策处理此任务
-  - 帮我将Ectheory 复现与数据政策应用到当前项目中
+  - "我的 Econometric Theory 论文证明太长超过 50 页了，帮我规划哪些推导放在线补充材料"
+  - "ET 要求提供复现网址，帮我整理蒙特卡洛代码和补充材料文件以符合它的发表条件"
 ---
 
 # Reproducibility & Supplementary Material (ectheory-replication-and-data-policy)

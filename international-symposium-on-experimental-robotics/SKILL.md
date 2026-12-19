@@ -16,12 +16,11 @@ tags:
 examples:
   - Use international symposium on experimental robotics for this task
   - Help me apply international symposium on experimental robotics to my current project
-name_zh: "国际研讨会 Experimental 机器人"
-description_zh: >-
-  国际研讨会 Experimental 机器人：面向计算机科学会议的学术投稿与评审技能，围绕国际研讨会 Experimental 机器人提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISER 实验机器人会议匹配"
+description_zh: "判断实验机器人、野外机器人、操作、导航、具身学习与真实世界验证论文是否适合投 ISER：贡献必须落在实验证据与真实性能上，并给出投稿周期检查、审稿回复准备和桌拒风险。"
 examples_zh:
-  - 使用国际研讨会 Experimental 机器人处理此任务
-  - 帮我将国际研讨会 Experimental 机器人应用到当前项目中
+  - "我的机械臂操作实验论文适合投 ISER 吗？"
+  - "帮我按 ISER 的标准检查这篇野外机器人导航工作的真实世界验证"
 ---
 
 # International Symposium on Experimental Robotics (ISER)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use colm submission for this task
   - Help me apply colm submission to my current project
-name_zh: "COLM 投稿"
-description_zh: >-
-  COLM 投稿：面向COLM的学术投稿与评审技能，围绕COLM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLM 投稿检查"
+description_zh: "COLM 投稿的 OpenReview 准备与审计：3 月底摘要和全文截止、严格 9 页正文、禁止致谢和身份链接的双盲规则、Code of Ethics 确认、LLM 使用披露、互审提名及上传前风险分诊。"
 examples_zh:
-  - 使用COLM 投稿处理此任务
-  - 帮我将COLM 投稿应用到当前项目中
+  - "帮我审计 COLM 投稿：9 页正文、双盲匿名和 LLM 使用披露是否合规"
+  - "COLM 摘要和全文截止隔一周，帮我列上传前 OpenReview 资料和互审提名清单"
 ---
 
 # COLM Submission

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use epsl revision and rebuttal for this task
   - Help me apply epsl revision and rebuttal to my current project
-name_zh: "EPSL 修订与回复"
-description_zh: >-
-  EPSL 修订与回复：面向Earth and Planetary Science Letters的学术投稿与评审技能，围绕EPSL 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球与行星科学快报审稿回复"
+description_zh: "回应 Earth and Planetary Science Letters 的修改决定：面对常来自两个不同子领域的审稿人，用新证据和补充材料满足每位专家的要求，同时把正文控制在 Letters 篇幅内，并起草给学科编辑的修改说明；不编造新结果。"
 examples_zh:
-  - 使用EPSL 修订与回复处理此任务
-  - 帮我将EPSL 修订与回复应用到当前项目中
+  - "EPSL 给了大修，两个审稿人来自不同子领域，帮我规划怎么在正文和补充材料里分别回应"
+  - "审稿人要求加数据但 Earth and Planetary Science Letters 篇幅不能涨，帮我写回复信和修改说明"
 ---
 
 # Revision & Rebuttal (epsl-revision-and-rebuttal)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rss experiments for this task
   - Help me apply rss experiments to my current project
-name_zh: "RSS 实验"
-description_zh: >-
-  RSS 实验：面向RSS的学术投稿与评审技能，围绕RSS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RSS 实验设计"
+description_zh: "为 RSS（Robotics: Science and Systems）论文设计或审计实验：从论文主张推导假设驱动的机器人实验、各条件试验数与消融方案、仿真与实机证据划分，以及支撑科学结论的失败归因。"
 examples_zh:
-  - 使用RSS 实验处理此任务
-  - 帮我将RSS 实验应用到当前项目中
+  - "帮我按 RSS 的科学主张要求设计机器人消融实验"
+  - "审稿人说我的 RSS 实验像演示视频不像验证主张，帮我重审实验设计"
 ---
 
 # RSS Experiments

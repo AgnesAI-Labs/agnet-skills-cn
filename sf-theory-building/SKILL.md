@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sf theory building for this task
   - Help me apply sf theory building to my current project
-name_zh: "SF 理论构建"
-description_zh: >-
-  SF 理论构建：面向Social Forces的学术投稿与评审技能，围绕SF 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》理论构建"
+description_zh: "帮助把《社会力量》稿件的理论论证构建成可迁移、面向广泛读者的贡献，适用于量化、人口、比较历史、民族志、网络与计算等多种研究路径。"
 examples_zh:
-  - 使用SF 理论构建处理此任务
-  - 帮我将SF 理论构建应用到当前项目中
+  - "审稿人说我的 Social Forces 稿件只有发现没有理论，帮我搭建理论论证"
+  - "把这篇计算社会学论文的理论部分改写成可迁移的贡献"
 ---
 
 # Theory & Argument Building (sf-theory-building)

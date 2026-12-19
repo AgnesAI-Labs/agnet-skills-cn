@@ -18,12 +18,11 @@ tags:
 examples:
   - Use international symposium on distributed autonomous robotic systems for this task
   - Help me apply international symposium on distributed autonomous robotic systems to my current project
-name_zh: "国际研讨会分布式 Autonomous Robotic 系统"
-description_zh: >-
-  国际研讨会分布式 Autonomous Robotic 系统：面向计算机科学会议的学术投稿与评审技能，围绕国际研讨会分布式 Autonomous Robotic 系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "DARS 分布式自主机器人会议匹配"
+description_zh: "判断分布式机器人、多机器人协调、群体机器人、去中心化控制与自主性论文是否适合投 DARS：看重可扩展的协调证据和清晰的自主性假设，并提示投稿周期、rebuttal 空间和直接拒稿风险。"
 examples_zh:
-  - 使用国际研讨会分布式 Autonomous Robotic 系统处理此任务
-  - 帮我将国际研讨会分布式 Autonomous Robotic 系统应用到当前项目中
+  - "我的群体机器人协调论文适合投 DARS 吗？"
+  - "帮我按 DARS 的标准评估这篇多机器人去中心化控制工作的可扩展性证据"
 ---
 
 # International Symposium on Distributed Autonomous Robotic Systems (DARS)

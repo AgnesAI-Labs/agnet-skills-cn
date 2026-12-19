@@ -15,11 +15,10 @@ examples:
   - Use icde reproducibility for this task
   - Help me apply icde reproducibility to my current project
 name_zh: "ICDE 可复现性"
-description_zh: >-
-  ICDE 可复现性：面向ICDE的学术投稿与评审技能，围绕ICDE 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 IEEE ICDE 数据工程论文的可复现证据：固定硬件、存储设备、软件版本、数据集与工作负载生成器、随机种子和方差协议，保证基线调优公平，把图表追溯到原始日志，并打包成 ICDE 会评分的补充材料。"
 examples_zh:
-  - 使用ICDE 可复现性处理此任务
-  - 帮我将ICDE 可复现性应用到当前项目中
+  - "ICDE 审稿人问到我的环境配置，帮我把 CPU、NVMe、内核和数据库版本整理清楚"
+  - "帮我把论文里的性能图追溯到实验日志，做成可复现的补充材料"
 ---
 
 # ICDE Reproducibility

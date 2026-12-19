@@ -19,12 +19,11 @@ tags:
 examples:
   - Use ieee acm international conference on automated software engineering for this task
   - Help me apply ieee acm international conference on automated software engineering to my current project
-name_zh: "IEEE ACM 国际会议自动化软件工程"
-description_zh: >-
-  IEEE ACM 国际会议自动化软件工程：面向计算机科学会议的学术投稿与评审技能，围绕IEEE ACM 国际会议自动化软件工程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASE 投稿适配"
+description_zh: "判断软件工程论文是否适合投 IEEE/ACM 自动化软件工程会议（ASE），涵盖程序分析、测试、修复、合成与 AI 辅助开发，并给出贡献框架、证据门槛、投稿周期核查、审稿回复策略和直接拒稿风险。"
 examples_zh:
-  - 使用IEEE ACM 国际会议自动化软件工程处理此任务
-  - 帮我将IEEE ACM 国际会议自动化软件工程应用到当前项目中
+  - "我的程序修复论文适合投 ASE 吗？帮我评估一下匹配度"
+  - "按 ASE 的证据标准看看这篇测试合成论文还缺什么实验"
 ---
 
 # IEEE/ACM International Conference on Automated Software Engineering (ASE)

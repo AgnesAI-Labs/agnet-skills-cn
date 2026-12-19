@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hrm methods for this task
   - Help me apply hrm methods to my current project
-name_zh: "HRM 方法"
-description_zh: >-
-  HRM 方法：面向Human Resource Management的学术投稿与评审技能，围绕HRM 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理研究设计"
+description_zh: "为 Human Resource Management 稿件设计研究方案：把多层结构、多来源多时点时序、构念效度和共同方法偏差防御匹配到理论主张上，适用于审稿人质疑设计无法检验假设或内生的情形；不做估计分析。"
 examples_zh:
-  - 使用HRM 方法处理此任务
-  - 帮我将HRM 方法应用到当前项目中
+  - "我的 HRM 研究预测变量和结果都是同一时点自评，帮我设计多时点数据收集方案"
+  - "审稿人说 HPWS 采用是内生的，这篇 Human Resource Management 稿子的识别设计该怎么改？"
 ---
 
 # Research Design & Methods (hrm-methods)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use assessing vector and embedding weaknesses for this task
   - Help me apply assessing vector and embedding weaknesses to my current project
-name_zh: "评估 Vector Embedding Weaknesses"
-description_zh: >-
-  评估 Vector Embedding Weaknesses：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "RAG 向量与嵌入漏洞评估"
+description_zh: "按 OWASP LLM08:2025 评估 RAG 管线的向量与嵌入层安全：对 Pinecone、Qdrant、Weaviate、Chroma、pgvector、FAISS 等向量库测试嵌入反演、跨租户数据泄漏和数据投毒；适用于授权审计检索层隔离性。"
 examples_zh:
-  - 使用评估 Vector Embedding Weaknesses处理此任务
-  - 帮我将评估 Vector Embedding Weaknesses应用到当前项目中
+  - "对我们自建的 Qdrant RAG 做一次嵌入反演测试，看能不能还原原文"
+  - "审计这个多租户向量库有没有跨租户检索泄漏和数据投毒风险"
 ---
 # Assessing Vector and Embedding Weaknesses
 

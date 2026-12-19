@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wber robustness for this task
   - Help me apply wber robustness to my current project
-name_zh: "WBER 稳健性"
-description_zh: >-
-  WBER 稳健性：面向World BANK Economic Review的学术投稿与评审技能，围绕WBER 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界银行经济评论稳健性检验"
+description_zh: "当 WBER 稿件的主结果可能随设定、样本、测量或推断方式变化时，按威胁类型组织稳健性检验计划而不是堆附录：围绕识别威胁和发展中国家数据特有的数据质量风险安排检查，不代跑计量估计。"
 examples_zh:
-  - 使用WBER 稳健性处理此任务
-  - 帮我将WBER 稳健性应用到当前项目中
+  - "帮我按识别威胁给 WBER 论文设计一套有逻辑的稳健性检验，而不是堆附录清单"
+  - "主结果在换样本后变了，该补哪些稳健性检验才能回应审稿人？"
 ---
 
 # Robustness Strategy (wber-robustness)

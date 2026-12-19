@@ -14,12 +14,11 @@ tags:
 examples:
   - Use revacc submission for this task
   - Help me apply revacc submission to my current project
-name_zh: "Revacc 投稿"
-description_zh: >-
-  Revacc 投稿：面向Review of Accounting Studies的学术投稿与评审技能，围绕Revacc 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAST 会计研究评论投稿检查"
+description_zh: "在投稿《会计研究评论》（RAST）前通过 Editorial Manager 做检查：完成双盲匿名、在 7 天内缴纳 500 美元投稿费（直接拒稿会扣除 75 美元手续费后退还），核对文件完整性与格式，并比较走常规期刊通道还是 RAST Conference 通道。"
 examples_zh:
-  - 使用Revacc 投稿处理此任务
-  - 帮我将Revacc 投稿应用到当前项目中
+  - "准备在 Editorial Manager 投 RAST，帮我检查双盲匿名和 500 美元投稿费的时间"
+  - "RAST 投稿费和文件完整性有哪些硬性要求？帮我做最终预检"
 ---
 
 # Submission Preflight (revacc-submission)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rt execution bridge for this task
   - Help me apply rt execution bridge to my current project
-name_zh: "RT 执行 Bridge"
-description_zh: >-
-  RT 执行 Bridge：面向Research Toolkit的学术投稿与评审技能，围绕RT 执行 Bridge提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实证分析执行桥接"
+description_zh: "把「该用异质性稳健 DID、弱工具变量稳健置信区间或多重检验校正」的建议真正跑出来：把实证设计映射到本环境的 StatsPAI / Stata MCP 工具，返回拟合并审计后的估计结果。"
 examples_zh:
-  - 使用RT 执行 Bridge处理此任务
-  - 帮我将RT 执行 Bridge应用到当前项目中
+  - "帮我把这个 DID 设计用 StatsPAI 跑出来，并检查交错处理的稳健估计"
+  - "我不想只看建议，帮我把弱工具变量稳健置信区间实际执行出来"
 ---
 
 # Execution Bridge (rt-execution-bridge)

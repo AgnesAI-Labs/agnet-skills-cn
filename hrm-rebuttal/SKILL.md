@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hrm rebuttal for this task
   - Help me apply hrm rebuttal to my current project
-name_zh: "HRM 审稿回复"
-description_zh: >-
-  HRM 审稿回复：面向Human Resource Management的学术投稿与评审技能，围绕HRM 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理审稿回复"
+description_zh: "在修订完 Human Resource Management 稿件后起草给主编和审稿人的逐条回复信，应对该刊发展性、多轮双盲评审文化下的意见分歧；只整理修订说明与回复，不解读决定信。"
 examples_zh:
-  - 使用HRM 审稿回复处理此任务
-  - 帮我将HRM 审稿回复应用到当前项目中
+  - "Human Resource Management 给了 R&R，两位审稿人要求相反，帮我给 action editor 写平衡的逐条回复"
+  - "我已经改完 HRM 稿件，帮我把修改对照写成一封回应审稿人和编辑的 response letter"
 ---
 
 # R&R Response & Rebuttal (hrm-rebuttal)

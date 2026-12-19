@@ -14,12 +14,11 @@ tags:
 examples:
   - Use msom submission for this task
   - Help me apply msom submission to my current project
-name_zh: "MSOM 投稿"
-description_zh: >-
-  MSOM 投稿：面向Manufacturing and Service Operations Management的学术投稿与评审技能，围绕MSOM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MSOM 投稿检查"
+description_zh: "MSOM 通过 ScholarOne 投稿前的预检：双匿名匿名化、官方模板下 32 页排版上限、结构式摘要、作者自选 Department 及两位偏好 Department Editor、数据与代码披露，核对是否具备提交条件。"
 examples_zh:
-  - 使用MSOM 投稿处理此任务
-  - 帮我将MSOM 投稿应用到当前项目中
+  - "这周要交 MSOM 了，帮我确认排版在官方模板下不超过 32 页并完成双匿名"
+  - "MSOM 投稿要选 Department 和两位 preferred Department Editors，帮我拟一份选择"
 ---
 
 # Pre-Submission Preflight (msom-submission)

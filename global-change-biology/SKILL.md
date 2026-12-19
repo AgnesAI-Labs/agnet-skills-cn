@@ -15,12 +15,11 @@ tags:
 examples:
   - Use global change biology for this task
   - Help me apply global change biology to my current project
-name_zh: "Global 变化生物"
-description_zh: >-
-  Global 变化生物：面向农业与环境期刊的学术投稿与评审技能，围绕Global 变化生物提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球变化生物学期刊匹配"
+description_zh: "判断生物学或生态学稿件是否适合投《Global Change Biology》：该刊要求有明确的全球变化驱动因子（气候变暖、CO2 升高、降水变化、氮沉降、土地利用变化）并与分子到生态系统尺度的机制证据结合，梳理选题契合度、改写框架、写作体例和初审拒稿风险。"
 examples_zh:
-  - 使用Global 变化生物处理此任务
-  - 帮我将Global 变化生物应用到当前项目中
+  - "我这篇研究氮沉降对森林土壤微生物影响的稿子，投 Global Change Biology 够不够匹配？"
+  - "编辑觉得我的稿子缺少全球变化驱动框架，帮我按 GCB 的定位改写引言和摘要"
 ---
 
 # Global Change Biology (global-change-biology)

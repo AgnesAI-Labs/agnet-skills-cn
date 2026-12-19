@@ -16,11 +16,10 @@ examples:
   - Use icse review process for this task
   - Help me apply icse review process to my current project
 name_zh: "ICSE 审稿流程"
-description_zh: >-
-  ICSE 审稿流程：面向ICSE的学术投稿与评审技能，围绕ICSE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解读 ICSE 研究赛道的评审机制：双匿名程序委员会评审、五项评分标准、提前拒稿、互惠审稿、Accept/Major Revision/Reject 三类决定、修订与最终决定时间线，以及近期录用统计对投稿策略的启示。"
 examples_zh:
-  - 使用ICSE 审稿流程处理此任务
-  - 帮我将ICSE 审稿流程应用到当前项目中
+  - "ICSE 的 Major Revision 和拒稿有什么区别？被给 Major 之后录用概率大吗"
+  - "ICSE 的审稿标准有五项，我的论文在 rigour 上怎么加强"
 ---
 
 # ICSE Review Process

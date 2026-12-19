@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iclr artifact evaluation for this task
   - Help me apply iclr artifact evaluation to my current project
-name_zh: "ICLR 制品评估"
-description_zh: >-
-  ICLR 制品评估：面向ICLR的学术投稿与评审技能，围绕ICLR 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICLR 产物评估"
+description_zh: "打包 ICLR 论文的代码、数据、检查点、演示和日志：给出匿名链接和 OpenReview 讨论期私下分享方式，为每张核心图表提供最小复现路径，并在录用后把匿名补充材料转为长期可用的公开发布。"
 examples_zh:
-  - 使用ICLR 制品评估处理此任务
-  - 帮我将ICLR 制品评估应用到当前项目中
+  - "审稿人问我某个表格的复现路径，帮我把命令、配置、种子和预期输出整理出来"
+  - "ICLR 录用后怎么把匿名的代码和数据转成公开可引用的发布版本？"
 ---
 
 # ICLR Artifact Evaluation

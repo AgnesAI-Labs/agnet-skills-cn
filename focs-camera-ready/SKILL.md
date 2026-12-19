@@ -15,12 +15,11 @@ tags:
 examples:
   - Use focs camera ready for this task
   - Help me apply focs camera ready to my current project
-name_zh: "FOCS 终稿准备"
-description_zh: >-
-  FOCS 终稿准备：面向FOCS的学术投稿与评审技能，围绕FOCS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FOCS 最终版准备"
+description_zh: "把 FOCS 录用转化为两类交付物：符合 IEEE 规格并完成版权与去匿名的会议论文集版本，以及 CFP 要求的带完整证明的公开 arXiv 或 ECCC 完整版，同时安排纽约报告和奖项资格相关事项。"
 examples_zh:
-  - 使用FOCS 终稿准备处理此任务
-  - 帮我将FOCS 终稿准备应用到当前项目中
+  - "FOCS 录用了，帮我梳理 IEEE 论文集版本和 arXiv 完整版分别要做什么"
+  - "FOCS camera-ready 截止前帮我检查版权表、去匿名和公开版本链接"
 ---
 
 # FOCS Camera-Ready

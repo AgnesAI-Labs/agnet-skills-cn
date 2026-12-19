@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mathfin literature positioning for this task
   - Help me apply mathfin literature positioning to my current project
-name_zh: "Mathfin 文献定位"
-description_zh: >-
-  Mathfin 文献定位：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融文献定位"
+description_zh: "把数理金融稿件定位到随机分析、定价与控制研究前沿，在定理层面说明本文精化、推广或替代了哪条已有结果，而不是泛泛综述主题，以便向熟悉测度论概率的读者交代方法论创新。"
 examples_zh:
-  - 使用Mathfin 文献定位处理此任务
-  - 帮我将Mathfin 文献定位应用到当前项目中
+  - "帮我找出我的定理是在哪条已有结果上做了推广并写进引言"
+  - "审稿人说这个结果在更弱假设下已知，帮我核对并重写文献定位"
 ---
 
 # Literature Positioning (mathfin-literature-positioning)

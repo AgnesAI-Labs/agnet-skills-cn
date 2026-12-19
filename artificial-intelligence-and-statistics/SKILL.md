@@ -15,12 +15,11 @@ tags:
 examples:
   - Use artificial intelligence and statistics for this task
   - Help me apply artificial intelligence and statistics to my current project
-name_zh: "人工智能统计"
-description_zh: >-
-  人工智能统计：面向计算机科学会议的学术投稿与评审技能，围绕人工智能统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 人工智能与统计会议匹配"
+description_zh: "判断统计机器学习、概率建模、因果与统计推断或理论支撑方法的研究是否适合投 AISTATS：该会偏好统计学根基扎实、在推断或不确定性上优于纯系统新颖性的工作，并覆盖投稿周期核对、审稿回复策略和初审拒稿风险。"
 examples_zh:
-  - 使用人工智能统计处理此任务
-  - 帮我将人工智能统计应用到当前项目中
+  - "我的贝叶斯推断论文投 AISTATS 还是 ICML 更合适？"
+  - "帮我判断这篇因果推断方法稿子是否符合 AISTATS 的统计学贡献标准"
 ---
 
 # International Conference on Artificial Intelligence and Statistics (AISTATS)

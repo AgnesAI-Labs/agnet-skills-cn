@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cpa submission for this task
   - Help me apply cpa submission to my current project
-name_zh: "CPA 投稿"
-description_zh: >-
-  CPA 投稿：面向Chinese Public Administration的学术投稿与评审技能，围绕CPA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理投稿检查"
+description_zh: "向《中国行政管理》投稿前做最终预检：格式、匿名、参考文献、查重、作者信息、人类被试与质性数据伦理和补充文件，并提示到官网核对当年字数与摘要等易变数字。"
 examples_zh:
-  - 使用CPA 投稿处理此任务
-  - 帮我将CPA 投稿应用到当前项目中
+  - "明天要投《中国行政管理》，帮我做最后一次投稿前检查"
+  - "帮我核对《中国行政管理》的匿名、参考文献格式和伦理声明"
 ---
 
 # 投稿前 Preflight（cpa-submission）

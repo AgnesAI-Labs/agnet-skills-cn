@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcr data analysis for this task
   - Help me apply jcr data analysis to my current project
-name_zh: "JCR 数据分析"
-description_zh: >-
-  JCR 数据分析：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志数据分析"
+description_zh: "运行并报告 Journal of Consumer Research 稿件的证据：行为实验的中介与调节等过程证据、消费文化理论（CCT）研究的可信度解释，以及该刊要求的稳健性和透明度报告。"
 examples_zh:
-  - 使用JCR 数据分析处理此任务
-  - 帮我将JCR 数据分析应用到当前项目中
+  - "帮我把这三组 JCR 实验的中介、调节和有调节的中介按 Journal of Consumer Research 的透明度要求报告出来"
+  - "我这篇 CCT 田野研究被问证据可信度，按 JCR 标准该怎么组织解释和材料？"
 ---
 
 # Data Analysis & Evidence (jcr-data-analysis)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx email domains curl for this task
   - Help me apply telnyx email domains curl to my current project
-name_zh: "Telnyx 邮件 Domains cURL"
-description_zh: >-
-  Telnyx 邮件 Domains cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 邮件域名管理（cURL）"
+description_zh: "用 curl 管理 Telnyx 邮件发信域名：添加并验证 SPF、DKIM、DMARC、MX 等 DNS 记录，检查域名健康状态，并为投递事件配置域名级 webhook。"
 examples_zh:
-  - 使用Telnyx 邮件 Domains cURL处理此任务
-  - 帮我将Telnyx 邮件 Domains cURL应用到当前项目中
+  - "用 curl 添加一个发信域名并查看需要配置的 DNS 记录"
+  - "检查我的 Telnyx 发信域名 SPF 和 DKIM 是否验证通过"
 ---
 
 # Telnyx Email Domains — curl

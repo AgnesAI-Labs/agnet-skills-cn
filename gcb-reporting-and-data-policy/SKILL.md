@@ -16,12 +16,11 @@ tags:
 examples:
   - Use gcb reporting and data policy for this task
   - Help me apply gcb reporting and data policy to my current project
-name_zh: "GCB Reporting 与数据政策"
-description_zh: >-
-  GCB Reporting 与数据政策：面向Global Change Biology的学术投稿与评审技能，围绕GCB Reporting 与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球变化生物学报告与数据政策"
+description_zh: "准备 Global Change Biology 的数据可用性声明与数据代码归档：该刊把数据代码存入带永久 DOI 的公共仓库作为发表条件，不接受“按需索取”，技能覆盖仓库选择、DOI 和声明撰写。"
 examples_zh:
-  - 使用GCB Reporting 与数据政策处理此任务
-  - 帮我将GCB Reporting 与数据政策应用到当前项目中
+  - "GCB 要求数据存到带 DOI 的仓库，帮我规划数据、代码和 availability statement"
+  - "现在写的是数据可依请求提供，Global Change Biology 会拒吗？该怎么改？"
 ---
 
 # Reporting & Data Policy (gcb-reporting-and-data-policy)

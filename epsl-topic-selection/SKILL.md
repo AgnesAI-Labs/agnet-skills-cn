@@ -15,12 +15,11 @@ tags:
 examples:
   - Use epsl topic selection for this task
   - Help me apply epsl topic selection to my current project
-name_zh: "EPSL 选题定位"
-description_zh: >-
-  EPSL 选题定位：面向Earth and Planetary Science Letters的学术投稿与评审技能，围绕EPSL 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球与行星科学快报选题定位"
+description_zh: "判断一项结果是否适合投 Earth and Planetary Science Letters 以及如何框定：EPSL 只收关于地球和行星物理、化学与力学过程的简洁高意义 Letters，无过程洞察的区域案例会被桌拒；帮助在投入前检验前沿主张并定位贡献。"
 examples_zh:
-  - 使用EPSL 选题定位处理此任务
-  - 帮我将EPSL 选题定位应用到当前项目中
+  - "我这篇某造山带的区域案例研究能投 EPSL 吗，还是该选专业期刊？"
+  - "帮我判断这个同位素数据能不能提炼成 Earth and Planetary Science Letters 要的过程层面问题"
 ---
 
 # Topic Selection & Fit (epsl-topic-selection)

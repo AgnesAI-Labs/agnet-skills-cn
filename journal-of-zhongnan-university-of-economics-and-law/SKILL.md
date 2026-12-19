@@ -17,12 +17,11 @@ tags:
 examples:
   - Use journal of zhongnan university of economics and law for this task
   - Help me apply journal of zhongnan university of economics and law to my current project
-name_zh: "期刊 Zhongnan 大学经济法律"
-description_zh: >-
-  期刊 Zhongnan 大学经济法律：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊 Zhongnan 大学经济法律提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中南财经政法大学学报期刊匹配"
+description_zh: "评估经济、管理、法经济学、财政金融与会计审计稿件是否适合《中南财经政法大学学报》，该刊依托财经政法背景、偏好原创与国家级课题成果，并说明 6000 字左右篇幅、摘要 200–300 字、题名不超 20 字等投稿要求。"
 examples_zh:
-  - 使用期刊 Zhongnan 大学经济法律处理此任务
-  - 帮我将期刊 Zhongnan 大学经济法律应用到当前项目中
+  - "这篇会计审计与企业创新的稿子适合投《中南财经政法大学学报》吗？"
+  - "投稿前核对《中南财经政法大学学报》的字数、摘要和题名要求"
 ---
 
 # 《中南财经政法大学学报》投稿（journal-of-zhongnan-university-of-economics-and-law）

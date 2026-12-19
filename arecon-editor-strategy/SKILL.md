@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arecon editor strategy for this task
   - Help me apply arecon editor strategy to my current project
-name_zh: "AREcon 编辑策略"
-description_zh: >-
-  AREcon 编辑策略：面向Annual Review of Economics的学术投稿与评审技能，围绕AREcon 编辑策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学年度评论编辑沟通"
+description_zh: "处理与《经济学年度评论》编辑委员会及 Annual Reviews 制作团队的关系：商定约稿范围、预判综述审稿人的关注点、应对编辑要求扩写或删减，并厘清委员会评审节奏与年度卷制作周期。"
 examples_zh:
-  - 使用AREcon 编辑策略处理此任务
-  - 帮我将AREcon 编辑策略应用到当前项目中
+  - "经济学年度评论邀请我写综述，编辑让我调整覆盖范围，怎么回信谈范围？"
+  - "Annual Reviews 的制作编辑和编辑委员会分别管什么，交稿前后该找谁沟通？"
 ---
 
 # Editor & Committee Strategy (arecon-editor-strategy)

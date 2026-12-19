@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx video curl for this task
   - Help me apply telnyx video curl to my current project
-name_zh: "Telnyx 视频 cURL"
-description_zh: >-
-  Telnyx 视频 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 视频会议室（cURL）"
+description_zh: "使用 curl 请求 Telnyx Video REST API，创建、列出、更新和删除用于实时视频通信与会议的视频房间。"
 examples_zh:
-  - 使用Telnyx 视频 cURL处理此任务
-  - 帮我将Telnyx 视频 cURL应用到当前项目中
+  - "用 curl 创建一个 Telnyx 视频房间"
+  - "查一下现在有哪些视频房间并删除其中一个"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

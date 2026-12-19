@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iclr author response for this task
   - Help me apply iclr author response to my current project
-name_zh: "ICLR 作者回复"
-description_zh: >-
-  ICLR 作者回复：面向ICLR的学术投稿与评审技能，围绕ICLR 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICLR 审稿回复"
+description_zh: "撰写 ICLR 在 OpenReview 上的作者讨论回复、修订说明、公开评论与受限评论：在讨论期决定哪些问题公开回答、哪些私下回复，记录修订内容，并在领域主席写元评审前扭转边缘评分。"
 examples_zh:
-  - 使用ICLR 作者回复处理此任务
-  - 帮我将ICLR 作者回复应用到当前项目中
+  - "ICLR 审稿人给了 4 分，讨论期我该公开回复还是给 AC 发私密评论？"
+  - "ICLR 讨论期允许上传修订版，修订说明该怎么写才能让审稿人快速看到改动"
 ---
 
 # ICLR Author Response

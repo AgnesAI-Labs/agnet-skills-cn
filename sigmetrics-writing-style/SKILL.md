@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmetrics writing style for this task
   - Help me apply sigmetrics writing style to my current project
-name_zh: "Sigmetrics 写作风格"
-description_zh: >-
-  Sigmetrics 写作风格：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 写作风格"
+description_zh: "修订 ACM SIGMETRICS 论文，在首页清晰陈述性能贡献，显式给出建模假设及其有效性，定理配对数值或实证验证，证据与主张相称，保持双盲措辞并控制在20页单栏 acmsmall 篇幅内。"
 examples_zh:
-  - 使用Sigmetrics 写作风格处理此任务
-  - 帮我将Sigmetrics 写作风格应用到当前项目中
+  - "按 SIGMETRICS 风格改写论文首页，清晰陈述性能贡献和假设"
+  - "帮我修订论文，让证据强度和性能主张相称"
 ---
 
 # SIGMETRICS Writing Style

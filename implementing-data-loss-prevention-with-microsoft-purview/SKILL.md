@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing data loss prevention with microsoft purview for this task
   - Help me apply implementing data loss prevention with microsoft purview to my current project
-name_zh: "实施数据 LOSS Prevention Microsoft Purview"
-description_zh: >-
-  实施数据 LOSS Prevention Microsoft Purview：数据保护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Microsoft Purview 数据防泄漏"
+description_zh: "通过 Purview PowerShell 命令和 Graph API 配置 DLP 策略，覆盖 Exchange Online、SharePoint、Teams 和终端，含敏感度标签、正则自定义敏感信息类型、终端 DLP 规则与 Activity Explorer 监控。"
 examples_zh:
-  - 使用实施数据 LOSS Prevention Microsoft Purview处理此任务
-  - 帮我将实施数据 LOSS Prevention Microsoft Purview应用到当前项目中
+  - "在 Purview 里建一条策略，阻止含身份证号和银行卡号的邮件发到公司外"
+  - "用 PowerShell 创建自定义敏感信息类型并给财务文档自动打上机密标签"
 ---
 # Implementing Data Loss Prevention with Microsoft Purview
 

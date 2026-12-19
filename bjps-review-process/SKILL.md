@@ -16,11 +16,10 @@ examples:
   - Use bjps review process for this task
   - Help me apply bjps review process to my current project
 name_zh: "BJPS 审稿流程"
-description_zh: >-
-  BJPS 审稿流程：面向British Journal of Political Science的学术投稿与评审技能，围绕BJPS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 British Journal of Political Science 的双盲评审流程，通常至少两位审稿人加编辑团队初筛，梳理决策类别和审稿人关注点，帮助稿件避开编辑桌拒。"
 examples_zh:
-  - 使用BJPS 审稿流程处理此任务
-  - 帮我将BJPS 审稿流程应用到当前项目中
+  - "BJPS 的 desk screen 和双盲评审流程是怎样的？"
+  - "收到 BJPS 的 decision letter 了，帮我解读编辑和审稿人信号"
 ---
 
 # Review Process (bjps-review-process)

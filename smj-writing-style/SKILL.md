@@ -15,11 +15,10 @@ examples:
   - Use smj writing style for this task
   - Help me apply smj writing style to my current project
 name_zh: "SMJ 写作风格"
-description_zh: >-
-  SMJ 写作风格：面向Strategic Management Journal的学术投稿与评审技能，围绕SMJ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在理论与分析定稿后润色 SMJ 稿件的语言和结构，按战略管理实证论文的预期章节弧线（引言—理论与假设—方法—结果—讨论）提升清晰度，清理堆砌术语和模糊表述。"
 examples_zh:
-  - 使用SMJ 写作风格处理此任务
-  - 帮我将SMJ 写作风格应用到当前项目中
+  - "SMJ 论文主体写完了，帮我按期刊写作规范润色一遍"
+  - "审稿人嫌我的 SMJ 稿子读起来不清楚，帮我梳理行文和章节结构"
 ---
 
 # Writing Style & House Conventions (smj-writing-style)

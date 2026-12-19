@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecta replication package for this task
   - Help me apply ecta replication package to my current project
-name_zh: "Econometrica 复现包"
-description_zh: >-
-  Econometrica 复现包：面向Econometrica的学术投稿与评审技能，围绕Econometrica 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学复现包"
+description_zh: "按 Econometrica 的数据和代码可获取政策整理代码与数据存档：确保蒙特卡洛结果能从干净环境逐位复现、实证数据来源和访问路径有记录，并准备数据编辑的复现性核验。"
 examples_zh:
-  - 使用Econometrica 复现包处理此任务
-  - 帮我将Econometrica 复现包应用到当前项目中
+  - "帮我按 Econometrica 的数据政策整理复现包，确保蒙特卡洛表能干净重跑"
+  - "数据编辑要核验我的实证论文复现性，帮我检查数据来源记录和代码是否齐全"
 ---
 
 # Replication Package (ecta-replication-package)

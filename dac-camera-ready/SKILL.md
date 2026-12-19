@@ -15,12 +15,11 @@ tags:
 examples:
   - Use dac camera ready for this task
   - Help me apply dac camera ready to my current project
-name_zh: "DAC 终稿准备"
-description_zh: >-
-  DAC 终稿准备：面向DAC的学术投稿与评审技能，围绕DAC 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "DAC 最终版准备"
+description_zh: "制作 DAC Research Manuscript 的归档终稿：DAC 2027 版权归 IEEE，需填 IEEE 版权表（勿沿用 2026 ACM 版权块），去匿名并恢复作者、单位、致谢与基金信息，3 月 31 日前提交 proceedings 稿件，并满足 IEEE Xplore 与 ACM 数字图书馆收录所需的 4 月注册和海报展示条件，遵守 6+1 页预算。"
 examples_zh:
-  - 使用DAC 终稿准备处理此任务
-  - 帮我将DAC 终稿准备应用到当前项目中
+  - "DAC 录用了，帮我核对 IEEE 版权表、去匿名化和 3 月 31 日终稿截止"
+  - "DAC 2027 的 camera-ready 要注册全价 Speaker Registration 才能进 IEEE Xplore 吗？"
 ---
 
 # DAC Camera-Ready

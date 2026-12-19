@@ -16,12 +16,11 @@ tags:
 examples:
   - Use public administration and policy review for this task
   - Help me apply public administration and policy review to my current project
-name_zh: "公共管理政策评审"
-description_zh: >-
-  公共管理政策评审：面向中文社会科学期刊的学术投稿与评审技能，围绕公共管理政策评审提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共管理与政策评论投稿定位"
+description_zh: "判断中文公共管理与政策研究是否契合《公共管理与政策评论》（中国人民大学主办的双月刊，匿名评阅）：覆盖政策设计、执行与评估，政府治理、公共服务、数字治理、应急管理与基层治理，兼收政策评估、案例比较、调查、文本分析和混合方法。技能讲清刊物偏好、摘要与作者—年代参考文献体例、约 1–2 万字篇幅和改投方向。"
 examples_zh:
-  - 使用公共管理政策评审处理此任务
-  - 帮我将公共管理政策评审应用到当前项目中
+  - "我这篇基层治理案例分析适不适合投《公共管理与政策评论》，帮我评估问题意识和方法匹配度"
+  - "帮我把这篇公共政策评估稿按《公共管理与政策评论》的摘要和参考文献体例改一遍"
 ---
 
 # 《公共管理与政策评论》投稿（public-administration-and-policy-review）

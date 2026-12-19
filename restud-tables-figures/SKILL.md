@@ -15,12 +15,11 @@ tags:
 examples:
   - Use restud tables figures for this task
   - Help me apply restud tables figures to my current project
-name_zh: "Restud 表格与图表"
-description_zh: >-
-  Restud 表格与图表：面向Review of Economic Studies的学术投稿与评审技能，围绕Restud 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStud 经济研究评论图表制作"
+description_zh: "把《经济研究评论》（REStud）稿件的图表打磨到发表水准：精简列数过多的回归表、去掉堆砌脚注，让图真正承载核心结果，并确保每幅图能对应到存档代码中的具体行，辅助图表放进在线附录。不重跑底层分析。"
 examples_zh:
-  - 使用Restud 表格与图表处理此任务
-  - 帮我将Restud 表格与图表应用到当前项目中
+  - "帮我把 REStud 回归表精简到读者能记住的列数，并把重点结果改成图"
+  - "我的图没有自含注释、还是 PNG，按 REStud 标准该怎么改？"
 ---
 
 # REStud Tables & Figures (restud-tables-figures)

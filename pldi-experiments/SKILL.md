@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pldi experiments for this task
   - Help me apply pldi experiments to my current project
-name_zh: "PLDI 实验"
-description_zh: >-
-  PLDI 实验：面向PLDI的学术投稿与评审技能，围绕PLDI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PLDI 实验设计"
+description_zh: "设计或审查 PLDI 评估：选择站得住脚的基准套件与基线编译器配置，遵守预热与方差规范测量运行时间、编译时间和内存，用消融实验隔离所声称的机制，并把结论限定在实际测过的平台上。"
 examples_zh:
-  - 使用PLDI 实验处理此任务
-  - 帮我将PLDI 实验应用到当前项目中
+  - "帮我审查 PLDI 实验的基准选择、基线配置和测量方法是否可信"
+  - "审稿人说我夸大了适用范围，帮我把 PLDI 实验结论限定到实际测过的平台"
 ---
 
 # PLDI Experiments

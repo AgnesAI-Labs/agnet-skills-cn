@@ -14,12 +14,11 @@ tags:
 examples:
   - Use worlddev robustness for this task
   - Help me apply worlddev robustness to my current project
-name_zh: "Worlddev 稳健性"
-description_zh: >-
-  Worlddev 稳健性：面向World Development的学术投稿与评审技能，围绕Worlddev 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展稳健性检验"
+description_zh: "按威胁而非按表格组织《世界发展》稿件的稳健性与可信度检验：计量结果对设定、样本、测量或推断的敏感性，或质性结论对反例与三角验证的处理，逐项回应审稿人质疑。"
 examples_zh:
-  - 使用Worlddev 稳健性处理此任务
-  - 帮我将Worlddev 稳健性应用到当前项目中
+  - "帮我按审稿人可能质疑的威胁重排世界发展的稳健性检验，而不是堆一堆附录表"
+  - "我的质性结论只靠几段访谈引文，怎么补反例和三角验证"
 ---
 
 # Robustness & Trustworthiness (worlddev-robustness)

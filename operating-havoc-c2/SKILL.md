@@ -15,12 +15,11 @@ tags:
 examples:
   - Use operating havoc c2 for this task
   - Help me apply operating havoc c2 to my current project
-name_zh: "操作 HAVOC C2"
-description_zh: >-
-  操作 HAVOC C2：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Havoc C2 团队服务器运营"
+description_zh: "部署 Havoc C2 team server 并用 Yaotl 配置文件设置监听器和 Demon 载荷默认项，生成使用间接系统调用和睡眠混淆的规避型 Demon agent，执行授权红队演练中的任务下发、后渗透与横向跳板。"
 examples_zh:
-  - 使用操作 HAVOC C2处理此任务
-  - 帮我将操作 HAVOC C2应用到当前项目中
+  - "部署 Havoc team server 并写一份 Yaotl profile 配置 mTLS 监听器和 Demon 参数"
+  - "用 Havoc 生成启用间接系统调用和睡眠混淆的 Demon 载荷并做后渗透测试"
 ---
 # Operating Havoc C2
 

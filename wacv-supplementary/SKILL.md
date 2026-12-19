@@ -15,11 +15,10 @@ examples:
   - Use wacv supplementary for this task
   - Help me apply wacv supplementary to my current project
 name_zh: "WACV 补充材料"
-description_zh: >-
-  WACV 补充材料：面向WACV的学术投稿与评审技能，围绕WACV 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "组织 WACV 补充材料：判断哪些内容留在 8 页正文、哪些放进匿名补充包，包装定性视频和额外结果时不破坏双盲，保证补充材料与论文在两轮修订间一致，并遵守 WACV 不得出现作者可识别链接的规定。"
 examples_zh:
-  - 使用WACV 补充材料处理此任务
-  - 帮我将WACV 补充材料应用到当前项目中
+  - "WACV 的定性视频和额外实验该放补充材料还是 8 页正文？"
+  - "帮我检查 WACV 补充包里有没有泄露作者身份的链接或致谢"
 ---
 
 # WACV Supplementary

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use emnlp writing style for this task
   - Help me apply emnlp writing style to my current project
-name_zh: "EMNLP 写作风格"
-description_zh: >-
-  EMNLP 写作风格：面向EMNLP的学术投稿与评审技能，围绕EMNLP 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EMNLP 写作规范"
+description_zh: "按 EMNLP 的实证口吻修改稿件：现象优先的表述、把结论限定在实测语言与领域内、用有计数依据的错误分析举例、写出有内容的 Limitations、让措辞与证据强度相称，并遵守 ACL 双栏长文/短文格式。"
 examples_zh:
-  - 使用EMNLP 写作风格处理此任务
-  - 帮我将EMNLP 写作风格应用到当前项目中
+  - "帮我改掉这篇 EMNLP 稿件里“LLMs 无法理解否定”这类过度概括的表述"
+  - "按 EMNLP 的实证风格重写摘要和 Limitations，让声称和表格证据一致"
 ---
 
 # EMNLP Writing Style

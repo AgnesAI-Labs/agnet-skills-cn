@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jop replication and data policy for this task
   - Help me apply jop replication and data policy to my current project
-name_zh: "JOP 复现与数据政策"
-description_zh: >-
-  JOP 复现与数据政策：面向Journal of Politics的学术投稿与评审技能，围绕JOP 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治学杂志复现与数据政策"
+description_zh: "准备《政治学杂志》（JOP）的复现与数据获取材料：把数据、代码和说明包存入 JOP Dataverse（Harvard Dataverse），供有条件录用时指派的复现分析员核查；不可复现的稿件会被拒。"
 examples_zh:
-  - 使用JOP 复现与数据政策处理此任务
-  - 帮我将JOP 复现与数据政策应用到当前项目中
+  - "JOP 有条件录用要求交复现包，帮我把数据和代码按 Harvard Dataverse 要求整理好"
+  - "我的 JOP 数据有敏感字段，帮我按复现政策做脱敏和受限数据申请说明"
 ---
 
 # Replication & Data Policy (jop-replication-and-data-policy)

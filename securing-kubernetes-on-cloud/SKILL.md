@@ -14,12 +14,11 @@ tags:
 examples:
   - Use securing kubernetes on cloud for this task
   - Help me apply securing kubernetes on cloud to my current project
-name_zh: "加固 Kubernetes 云"
-description_zh: >-
-  加固 Kubernetes 云：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云上托管 Kubernetes 安全加固"
+description_zh: "加固 EKS、AKS 和 GKE 托管 Kubernetes 集群：实施 Pod Security Standards、网络策略、工作负载身份（IRSA/GKE Workload Identity/AKS Managed Identities）、RBAC 收敛、镜像准入控制和运行时监控。"
 examples_zh:
-  - 使用加固 Kubernetes 云处理此任务
-  - 帮我将加固 Kubernetes 云应用到当前项目中
+  - "帮我把 EKS 集群的 Pod 安全标准切到 restricted 并配上 IRSA"
+  - "给我们的 GKE 集群设计网络策略和镜像准入控制，防止容器逃逸"
 ---
 
 # Securing Kubernetes on Cloud

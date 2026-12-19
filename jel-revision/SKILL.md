@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jel revision for this task
   - Help me apply jel revision to my current project
-name_zh: "JEL 修订"
-description_zh: >-
-  JEL 修订：面向Journal of Economic Literature的学术投稿与评审技能，围绕JEL 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济文献杂志修回策略"
+description_zh: "回应《经济文献杂志》编辑与审稿人对综述的反馈：补上缺失文献、化解平衡性投诉、调整框架结构并提升可读性，分类型起草逐条回复信与修改计划。"
 examples_zh:
-  - 使用JEL 修订处理此任务
-  - 帮我将JEL 修订应用到当前项目中
+  - "JEL 综述的审稿意见说漏了重要文献，帮我规划怎么补进框架并写回复"
+  - "编辑要求调整综述结构和篇幅，帮我起草回复信和修改清单"
 ---
 
 # Revision & Response for a Survey (jel-revision)

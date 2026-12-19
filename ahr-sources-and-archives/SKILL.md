@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ahr sources and archives for this task
   - Help me apply ahr sources and archives to my current project
-name_zh: "AHR Sources Archives 技能"
-description_zh: >-
-  AHR Sources Archives 技能：面向American Historical Review的学术投稿与评审技能，围绕AHR Sources Archives 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国历史评论史料与档案"
+description_zh: "处理《美国历史评论》（AHR）稿件的一手史料与档案工作：区分一手与二手材料、开展史料批判、按 Chicago 注释著录手稿与馆藏并说明来源，同时管理图片授权与再现许可。"
 examples_zh:
-  - 使用AHR Sources Archives 技能处理此任务
-  - 帮我将AHR Sources Archives 技能应用到当前项目中
+  - "这篇 AHR 稿件该怎样做史料批判并引用档案馆藏号？"
+  - "论文要用档案馆照片，版权和图片授权该怎么处理？"
 ---
 
 # Sources & Archives (ahr-sources-and-archives)

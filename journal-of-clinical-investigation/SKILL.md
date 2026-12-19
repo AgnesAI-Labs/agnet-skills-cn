@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of clinical investigation for this task
   - Help me apply journal of clinical investigation to my current project
-name_zh: "期刊临床调查"
-description_zh: >-
-  期刊临床调查：面向英文学术期刊的学术投稿与评审技能，围绕期刊临床调查提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《临床研究杂志》期刊匹配"
+description_zh: "《临床研究杂志》（JCI，美国临床研究学会主办）强调疾病机制的清晰洞见而非仅相关性，且必须立足人类临床样本、遗传、影像或生物标志物，动物和体外实验只做机制深化；该技能评估转化医学稿件是否达到该刊门槛，定位介于综合大奖刊与学会临床刊之间。"
 examples_zh:
-  - 使用期刊临床调查处理此任务
-  - 帮我将期刊临床调查应用到当前项目中
+  - "我的转化医学论文有人类样本和动物机制实验，够不够投 JCI？帮我评估"
+  - "帮我把这篇疾病机制研究按《临床研究杂志》强调的人类样本和机制洞见重写框架"
 ---
 
 # Journal of Clinical Investigation (journal-of-clinical-investigation)

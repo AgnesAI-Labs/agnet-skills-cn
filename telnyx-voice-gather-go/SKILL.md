@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice gather go for this task
   - Help me apply telnyx voice gather go to my current project
-name_zh: "Telnyx 语音收集 Go"
-description_zh: >-
-  Telnyx 语音收集 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音采集（Go）"
+description_zh: "Go SDK 实现 Telnyx 语音输入采集，支持 DTMF 按键与语音识别两种方式以及 AI 驱动的 gather，可搭建 IVR 菜单和 AI 语音助手。"
 examples_zh:
-  - 使用Telnyx 语音收集 Go处理此任务
-  - 帮我将Telnyx 语音收集 Go应用到当前项目中
+  - "用 Go SDK 配一个收集 DTMF 的语音菜单"
+  - "Go 里怎么用 AI gather 收集用户语音"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

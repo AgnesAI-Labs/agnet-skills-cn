@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conbio figures and tables for this task
   - Help me apply conbio figures and tables to my current project
-name_zh: "Conbio 图表与表格"
-description_zh: >-
-  Conbio 图表与表格：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 图表与表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学图表与地图"
+description_zh: "为《Conservation Biology》稿件设计表格、图和地图，遵守约每四页正文一个图表的篇幅配额，覆盖研究区地图、效应图及敏感物种位置模糊化，适合审稿人指出图表不自明或需要区分正文与补充材料时使用。"
 examples_zh:
-  - 使用Conbio 图表与表格处理此任务
-  - 帮我将Conbio 图表与表格应用到当前项目中
+  - "我这张敏感物种分布地图怎么脱敏才能放进 Conservation Biology 正文？"
+  - "帮我按每四页一个图表的配额压缩这篇稿件的图表"
 ---
 
 # Figures, Tables & Maps (conbio-figures-and-tables)

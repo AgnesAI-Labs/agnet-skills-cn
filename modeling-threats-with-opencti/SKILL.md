@@ -15,12 +15,11 @@ tags:
 examples:
   - Use modeling threats with opencti for this task
   - Help me apply modeling threats with opencti to my current project
-name_zh: "建模威胁 Opencti"
-description_zh: >-
-  建模威胁 Opencti：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OpenCTI 威胁建模知识图谱"
+description_zh: "用 Docker Compose 部署 OpenCTI 并借助 pycti 把威胁组织、入侵集合、攻击活动、恶意软件和指标建模为 STIX 2.1 知识图谱，建立 uses、attributed-to、targets 等关系，用于集中威胁情报库和检测工程。"
 examples_zh:
-  - 使用建模威胁 Opencti处理此任务
-  - 帮我将建模威胁 Opencti应用到当前项目中
+  - "用 Docker 部署 OpenCTI 并用 pycti 把几个 APT 组织和相关指标建成知识图谱"
+  - "把 MISP 里的 IOC 汇入 OpenCTI 并关联到对应的攻击活动和分析报告"
 ---
 # Modeling Threats with OpenCTI
 

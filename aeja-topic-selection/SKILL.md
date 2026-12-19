@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aeja topic selection for this task
   - Help me apply aeja topic selection to my current project
-name_zh: "AEJA 选题定位"
-description_zh: >-
-  AEJA 选题定位：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学选题定位"
+description_zh: "判断应用微观项目是否属于 AEJ: Applied 而非 AER、AEJ: Economic Policy 或领域期刊，并确定核心研究问题：要求有可信因果设计来回答具有广泛应用微观意义的经济问题。"
 examples_zh:
-  - 使用AEJA 选题定位处理此任务
-  - 帮我将AEJA 选题定位应用到当前项目中
+  - "我这个项目该投 AEJ Applied 还是 AEJ Economic Policy？"
+  - "同一份数据有几种问法，帮我选一个最契合 AEJ Applied 的核心问题"
 ---
 
 # Topic Selection & Venue Fit (aeja-topic-selection)

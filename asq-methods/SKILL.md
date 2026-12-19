@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asq methods for this task
   - Help me apply asq methods to my current project
-name_zh: "ASQ 方法"
-description_zh: >-
-  ASQ 方法：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊研究设计"
+description_zh: "为 Administrative Science Quarterly 稿件选择并论证研究设计，比较定性（扎根理论、民族志、历史）与定量路线，并设定理论抽样、可信度保障、识别策略等方法严谨性标准。"
 examples_zh:
-  - 使用ASQ 方法处理此任务
-  - 帮我将ASQ 方法应用到当前项目中
+  - "我的 ASQ 研究该选定性还是定量设计，帮我论证研究设计的严谨性"
+  - "定性研究被质疑缺乏理论抽样和可信度保障，ASQ 的要求是什么？"
 ---
 
 # Methods & Research Design (asq-methods)

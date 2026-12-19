@@ -14,12 +14,11 @@ tags:
 examples:
   - Use chi writing style for this task
   - Help me apply chi writing style to my current project
-name_zh: "CHI 写作风格"
-description_zh: >-
-  CHI 写作风格：面向CHI的学术投稿与评审技能，围绕CHI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 写作风格"
+description_zh: "起草或修改 ACM CHI 论文的文字：写清贡献陈述、兼顾定量/设计/民族志等混合审稿人读者、保留参与者声音、校准结论、使用无障碍和无偏见表达，并在按词数对照贡献评审的体例下控制篇幅。"
 examples_zh:
-  - 使用CHI 写作风格处理此任务
-  - 帮我将CHI 写作风格应用到当前项目中
+  - "帮我重写 CHI 论文的贡献陈述，让不同方法背景的审稿人都看得懂"
+  - "CHI 论文有什么无偏见写作要求，帮我检查用词和篇幅"
 ---
 
 # CHI Writing Style

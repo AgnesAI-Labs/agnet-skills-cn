@@ -16,12 +16,11 @@ tags:
 examples:
   - Use auditing tls certificate transparency logs for this task
   - Help me apply auditing tls certificate transparency logs to my current project
-name_zh: "审计 TLS 证书透明度日志"
-description_zh: >-
-  审计 TLS 证书透明度日志：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "证书透明度日志审计"
+description_zh: "持续监测证书透明度（CT）日志以发现自有域名的未授权证书签发、来自 CT 数据的子域名和可疑证书活动，基于 crt.sh API 与 RFC 6962 直接查询 CT 日志构建监控流水线，捕获流氓证书、跟踪 CA 行为并测绘外部攻击面。"
 examples_zh:
-  - 使用审计 TLS 证书透明度日志处理此任务
-  - 帮我将审计 TLS 证书透明度日志应用到当前项目中
+  - "搭一个 CT 日志监控，我们域名一有陌生 CA 签发证书就告警"
+  - "从 CT 日志里发现我们域名下还没记录的子域名并核对 DNS"
 ---
 # Auditing TLS Certificate Transparency Logs
 

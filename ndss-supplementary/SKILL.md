@@ -15,11 +15,10 @@ examples:
   - Use ndss supplementary for this task
   - Help me apply ndss supplementary to my current project
 name_zh: "NDSS 补充材料"
-description_zh: >-
-  NDSS 补充材料：面向NDSS的学术投稿与评审技能，围绕NDSS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "划分 NDSS 论文中 13 页正文、伦理考量章节、参考文献与附录的内容归属：决定什么必须写在正文让审稿人看到、哪些章节不计页数，以及最终版如何增加两页产物附录。"
 examples_zh:
-  - 使用NDSS 补充材料处理此任务
-  - 帮我将NDSS 补充材料应用到当前项目中
+  - "NDSS 的伦理考量和附录都不计页数，披露时间线该放正文还是伦理章节？"
+  - "帮我按 NDSS 的页数规则拆分正文、附录和两页产物附录"
 ---
 
 # NDSS Supplementary Material

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use economist cn for this task
   - Help me apply economist cn to my current project
-name_zh: "Economist CN 技能"
-description_zh: >-
-  Economist CN 技能：面向中文社会科学期刊的学术投稿与评审技能，围绕Economist CN 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学家投稿定位"
+description_zh: "《经济学家》选刊与投稿定位：适合中国式现代化、宏观调控、财政金融与收入分配等理论经济学议题，核对 100–200 字摘要要求、可能的邮寄投稿方式（待核实）及拒稿风险和改投方向。"
 examples_zh:
-  - 使用Economist CN 技能处理此任务
-  - 帮我将Economist CN 技能应用到当前项目中
+  - "我这篇关于高质量发展的理论论文投《经济学家》合不合适？"
+  - "按《经济学家》的要求检查摘要和选题定位，并确认目前是邮寄还是官网投稿"
 ---
 
 # 《经济学家》投稿（economist-cn）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecta tables figures for this task
   - Help me apply ecta tables figures to my current project
-name_zh: "Econometrica 表格与图表"
-description_zh: >-
-  Econometrica 表格与图表：面向Econometrica的学术投稿与评审技能，围绕Econometrica 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学图表规范"
+description_zh: "定稿并审查 Econometrica 的模拟表和实证展示：每张表自成一体且标明样本量、名义水平与所报告的量，图配全坐标轴和图例，所有数字能追溯到具体脚本和随机种子。"
 examples_zh:
-  - 使用Econometrica 表格与图表处理此任务
-  - 帮我将Econometrica 表格与图表应用到当前项目中
+  - "帮我检查这张 Econometrica 蒙特卡洛表，表注没写清报告的是 size 还是 coverage"
+  - "我的功效曲线图缺图例和坐标轴，按 Econometrica 的展示标准该怎么改并保证可追溯？"
 ---
 
 # Tables and Figures (ecta-tables-figures)

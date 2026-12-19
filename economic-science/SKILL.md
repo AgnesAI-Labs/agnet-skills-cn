@@ -14,12 +14,11 @@ tags:
 examples:
   - Use economic science for this task
   - Help me apply economic science to my current project
-name_zh: "经济科学"
-description_zh: >-
-  经济科学：面向中文社会科学期刊的学术投稿与评审技能，围绕经济科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济科学投稿定位"
+description_zh: "判断中文经管稿件是否适合北京大学主办的《经济科学》：适合经济理论、应用微观、宏观和政策评估，要求清晰文献价值或显式识别假设，引言按问题-难点-方法-发现-贡献组织，并避免投错综合经济通道。"
 examples_zh:
-  - 使用经济科学处理此任务
-  - 帮我将经济科学应用到当前项目中
+  - "我这篇应用微观论文适不适合投北京大学主办的《经济科学》？"
+  - "帮我按《经济科学》的要求改引言结构，并检查 DID、IV 的诊断和稳健性是否报全"
 ---
 
 # 《经济科学》投稿（economic-science）

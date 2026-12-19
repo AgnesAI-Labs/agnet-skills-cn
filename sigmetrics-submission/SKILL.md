@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmetrics submission for this task
   - Help me apply sigmetrics submission to my current project
-name_zh: "Sigmetrics 投稿"
-description_zh: >-
-  Sigmetrics 投稿：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 投稿检查"
+description_zh: "审核 ACM SIGMETRICS 投稿的 HotCRP 准备，覆盖夏秋冬三个滚动截稿的选择、单独摘要注册、20页单栏 acmsmall 篇幅加不限参考文献、双匿名（运营系统轨道例外）、轨道选择与 AoE 截止前风险排查。"
 examples_zh:
-  - 使用Sigmetrics 投稿处理此任务
-  - 帮我将Sigmetrics 投稿应用到当前项目中
+  - "提交前帮我检查 SIGMETRICS 投稿的20页单栏和摘要注册"
+  - "SIGMETRICS 三个滚动截稿怎么选？帮我核对 AoE 截止和轨道"
 ---
 
 # SIGMETRICS Submission

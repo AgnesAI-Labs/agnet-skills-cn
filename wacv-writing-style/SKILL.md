@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wacv writing style for this task
   - Help me apply wacv writing style to my current project
-name_zh: "WACV 写作风格"
-description_zh: >-
-  WACV 写作风格：面向WACV的学术投稿与评审技能，围绕WACV 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WACV 写作规范"
+description_zh: "修改 WACV 论文的正文与首页：按所选 Applications 或 Algorithms 赛道来写，首页先讲清真实场景约束或方法贡献，在含图 8 页预算内写自包含的图注，主张要有边界，并让首页预先回答会触发 Revise-and-Resubmit 的疑问。"
 examples_zh:
-  - 使用WACV 写作风格处理此任务
-  - 帮我将WACV 写作风格应用到当前项目中
+  - "帮我按 WACV 应用赛道重写首页，突出真实场景约束"
+  - "WACV 论文含图只有 8 页，图注怎么改写得自包含又不超页？"
 ---
 
 # WACV Writing Style

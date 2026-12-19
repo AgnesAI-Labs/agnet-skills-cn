@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcadcg writing style for this task
   - Help me apply jcadcg writing style to my current project
-name_zh: "Jcadcg 写作风格"
-description_zh: >-
-  Jcadcg 写作风格：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报写作规范"
+description_zh: "按《计算机辅助设计与图形学学报》体例撰写或打磨中文图形学论文：问题、方法、结果、结论四要素的报道性中英文摘要、中英文关键词、TP 中图分类号、20 字以内题目、GB/T 7714 中英文对照参考文献、法定计量单位与图题表题规范，以及首页的问题—不足—贡献—图形证据范式。"
 examples_zh:
-  - 使用Jcadcg 写作风格处理此任务
-  - 帮我将Jcadcg 写作风格应用到当前项目中
+  - "帮我把这篇《计算机辅助设计与图形学学报》投稿的摘要改写成四要素齐全的报道性摘要"
+  - "参考文献格式和图表中英文题注怎么改才能符合《计算机辅助设计与图形学学报》的写作规范？"
 ---
 
 # 《计算机辅助设计与图形学学报》中文写作规范

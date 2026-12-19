@@ -15,12 +15,11 @@ tags:
 examples:
   - Use smj data analysis for this task
   - Help me apply smj data analysis to my current project
-name_zh: "SMJ 数据分析"
-description_zh: >-
-  SMJ 数据分析：面向Strategic Management Journal的学术投稿与评审技能，围绕SMJ 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《战略管理杂志》数据分析"
+description_zh: "针对 Strategic Management Journal 最高的方法门槛，执行并压力测试内生性与因果识别设计，覆盖 DID、工具变量、匹配与选择模型、机制检验和稳健性组合，避免数据挖掘式回归。"
 examples_zh:
-  - 使用SMJ 数据分析处理此任务
-  - 帮我将SMJ 数据分析应用到当前项目中
+  - "审稿人质疑我的回归有内生性，按 SMJ 的要求该怎么处理？"
+  - "帮我给这篇 SMJ 稿件设计 DID 和工具变量的稳健性检验组合"
 ---
 
 # Data Analysis & Endogeneity (smj-data-analysis)

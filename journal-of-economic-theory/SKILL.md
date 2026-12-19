@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of economic theory for this task
   - Help me apply journal of economic theory to my current project
-name_zh: "期刊经济理论"
-description_zh: >-
-  期刊经济理论：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊经济理论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《经济理论杂志》期刊匹配"
+description_zh: "《经济理论杂志》（JET）发表决策理论、一般均衡、博弈论、机制设计和经济学基础理论等领域的纯理论文章，胜出的论文必须证明一个正确、一般且有分量的定理；该技能评估纯经济理论稿件是否适合本刊，评判标准是结果的普遍性、新颖性和深度，而非实证相关性。"
 examples_zh:
-  - 使用期刊经济理论处理此任务
-  - 帮我将期刊经济理论应用到当前项目中
+  - "我的机制设计定理够不够投 Journal of Economic Theory？帮我评估理论贡献"
+  - "帮我把这篇博弈论论文按 JET 对定理通用性和深度的要求打磨引言"
 ---
 
 # Journal of Economic Theory (journal-of-economic-theory)

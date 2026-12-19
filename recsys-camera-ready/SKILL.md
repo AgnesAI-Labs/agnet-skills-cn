@@ -15,12 +15,11 @@ tags:
 examples:
   - Use recsys camera ready for this task
   - Help me apply recsys camera ready to my current project
-name_zh: "Recsys 终稿准备"
-description_zh: >-
-  Recsys 终稿准备：面向RecSys的学术投稿与评审技能，围绕Recsys 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 最终版准备"
+description_zh: "帮已录用的 ACM RecSys 论文准备终稿：完成双栏排版去匿名化与重新排版，办理 ACM Digital Library 版权表、元数据与 DOI，整合审稿回复中承诺的修改但不越界，公开原匿名代码仓库，并提醒注册、报告义务及 APC 事项。"
 examples_zh:
-  - 使用Recsys 终稿准备处理此任务
-  - 帮我将Recsys 终稿准备应用到当前项目中
+  - "论文中了 RecSys，帮我检查终稿去匿名化和 ACM 版权表要填哪些内容"
+  - "RecSys camera-ready 截止前，我该怎样把 rebuttal 承诺的修改补进去并公开仓库？"
 ---
 
 # RecSys Camera Ready

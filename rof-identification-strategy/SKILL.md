@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rof identification strategy for this task
   - Help me apply rof identification strategy to my current project
-name_zh: "ROF 识别策略"
-description_zh: >-
-  ROF 识别策略：面向Review of Finance的学术投稿与评审技能，围绕ROF 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoF 金融评论识别策略"
+description_zh: "压力测试《金融评论》（RoF）稿件的可信度核心：实证金融的 DID、IV、RDD、事件研究或自然实验等因果识别，或理论金融的假设、推导与证明表述，按金融前三刊标准把关。"
 examples_zh:
-  - 使用ROF 识别策略处理此任务
-  - 帮我将ROF 识别策略应用到当前项目中
+  - "我的 RoF 稿件交错 DID 没用新估计量，帮我检查识别有没有问题"
+  - "这篇理论金融论文的假设和证明被说不够严谨，帮我压力测试"
 ---
 
 # Identification & Theory Strategy (rof-identification-strategy)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use stoc author response for this task
   - Help me apply stoc author response to my current project
-name_zh: "STOC 作者回复"
-description_zh: >-
-  STOC 作者回复：面向STOC的学术投稿与评审技能，围绕STOC 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "STOC 作者答复"
+description_zh: "应对 STOC（ACM 计算理论研讨会）没有常规反驳环节的作者侧沟通：在正文中预先化解可能的质疑，PC 要求时通过主席做技术澄清，并撰写被拒后改投 FOCS 的 resubmission 说明信。"
 examples_zh:
-  - 使用STOC 作者回复处理此任务
-  - 帮我将STOC 作者回复应用到当前项目中
+  - "STOC 没有 rebuttal 环节，我该怎么在正文里提前回应审稿人可能的质疑"
+  - "论文被 STOC 拒了准备改投 FOCS，帮我写一封说明与前一版本差异的投稿信"
 ---
 
 # STOC Author Response

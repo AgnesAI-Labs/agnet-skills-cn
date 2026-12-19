@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigcomm experiments for this task
   - Help me apply sigcomm experiments to my current project
-name_zh: "Sigcomm 实验"
-description_zh: >-
-  Sigcomm 实验：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 实验设计"
+description_zh: "设计或审计 ACM SIGCOMM 实验，沿微基准、测试床与轨迹回放、真实部署逐级提升证据，选择匹配部署前沿的基线，报告尾部百分位与重复试验方差并定位性能断点。"
 examples_zh:
-  - 使用Sigcomm 实验处理此任务
-  - 帮我将Sigcomm 实验应用到当前项目中
+  - "帮我审查这篇 SIGCOMM 实验的基线和尾部延迟报告"
+  - "按 SIGCOMM 证据阶梯补测试床和轨迹回放实验"
 ---
 
 # SIGCOMM Experiments

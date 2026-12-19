@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeea rebuttal for this task
   - Help me apply jeea rebuttal to my current project
-name_zh: "JEEA 审稿回复"
-description_zh: >-
-  JEEA 审稿回复：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志审稿回复"
+description_zh: "收到《欧洲经济学会杂志》（JEEA）的修改重投或决定信后，把主编信和各审稿人的意见整理成修改计划并起草逐条回复；该刊为单盲、由共同主编主导，需同时照顾广泛读者关切。"
 examples_zh:
-  - 使用JEEA 审稿回复处理此任务
-  - 帮我将JEEA 审稿回复应用到当前项目中
+  - "JEEA 给了 R&R，两位审稿人意见冲突，帮我制定修改优先级并写回复信"
+  - "帮我分析 JEEA 共同主编的信里哪些意见是必须照做的"
 ---
 
 # Rebuttal & Response Letter (jeea-rebuttal)

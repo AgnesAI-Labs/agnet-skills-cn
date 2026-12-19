@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icra workflow for this task
   - Help me apply icra workflow to my current project
-name_zh: "ICRA 工作流程"
-description_zh: >-
-  ICRA 工作流程：面向ICRA的学术投稿与评审技能，围绕ICRA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICRA 项目流程"
+description_zh: "端到端规划 ICRA 投稿日历：九月论文截止、两个视频附件窗口、冬季评审无消息、一月底通知、三月最终版和五六月会议，并在一年的唯一机会周围穿插 RA-L 或 IROS 备选计划。"
 examples_zh:
-  - 使用ICRA 工作流程处理此任务
-  - 帮我将ICRA 工作流程应用到当前项目中
+  - "帮我按 ICRA 九月截稿、一月底通知、五六月会议的节点排一份项目计划"
+  - "如果 ICRA 赶不上，RA-L 或 IROS 的备选时间线该怎么安排"
 ---
 
 # ICRA Workflow

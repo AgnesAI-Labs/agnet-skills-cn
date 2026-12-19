@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acl experiments for this task
   - Help me apply acl experiments to my current project
-name_zh: "ACL 实验"
-description_zh: >-
-  ACL 实验：面向ACL的学术投稿与评审技能，围绕ACL 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACL 实验设计"
+description_zh: "为 ACL 投稿设计或审查实验：公平调优的 LLM 基线、多数据集与多语言评估、统计显著性与方差、带一致性指标的人工评估、数据污染与提示词敏感性控制、消融和错误分析，体现自然语言处理评审对可辩护测量的要求。"
 examples_zh:
-  - 使用ACL 实验处理此任务
-  - 帮我将ACL 实验应用到当前项目中
+  - "审稿人说我 LLM 基线没调好，帮我重做 ACL 实验的基线对比和显著性检验"
+  - "帮我检查这篇 ACL 论文有没有做数据污染测试和提示词敏感性分析"
 ---
 
 # ACL Experiments

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing docker container forensics for this task
   - Help me apply analyzing docker container forensics to my current project
-name_zh: "分析 Docker 容器取证"
-description_zh: >-
-  分析 Docker 容器取证：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Docker 容器取证分析"
+description_zh: "调查失陷的 Docker 容器：分析镜像、层、卷、日志和运行时痕迹，识别容器逃逸、权限提升、恶意镜像和配置错误，并可用 dive、docker-explorer、Trivy 等工具做镜像分析与漏洞扫描。"
 examples_zh:
-  - 使用分析 Docker 容器取证处理此任务
-  - 帮我将分析 Docker 容器取证应用到当前项目中
+  - "这个 Docker 容器疑似被入侵，帮我检查它的镜像层、日志和运行时异常"
+  - "分析从 registry 拉下来的可疑镜像，看有没有藏后门或被植入恶意文件"
 ---
 
 # Analyzing Docker Container Forensics

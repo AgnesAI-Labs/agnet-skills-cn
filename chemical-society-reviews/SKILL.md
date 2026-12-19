@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chemical society reviews for this task
   - Help me apply chemical society reviews to my current project
-name_zh: "化工学会评论"
-description_zh: >-
-  化工学会评论：面向英文学术期刊的学术投稿与评审技能，围绕化工学会评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "化学学会评论期刊定位"
+description_zh: "判断化学综述或教程综述是否适合 RSC 旗下的 Chemical Society Reviews：解读该刊只发综述类文章、不做原始研究，许多重要综述为约稿，以及其定位、框架、行文体例和桌拒判据。"
 examples_zh:
-  - 使用化工学会评论处理此任务
-  - 帮我将化工学会评论应用到当前项目中
+  - "我的教程综述适合投 Chem Soc Rev 吗？该准备到什么程度？"
+  - "Chem Soc Rev 只收综述吗，原始研究能不能投？"
 ---
 
 # Chemical Society Reviews (chemical-society-reviews)

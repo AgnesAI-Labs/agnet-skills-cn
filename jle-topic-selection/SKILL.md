@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jle topic selection for this task
   - Help me apply jle topic selection to my current project
-name_zh: "JLE 选题定位"
-description_zh: >-
-  JLE 选题定位：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志选题定位"
+description_zh: "研判法经济学项目是否更适合 JLE 而非 Journal of Legal Studies、JLEO 或 ALER，并提炼其核心法律或监管问题。"
 examples_zh:
-  - 使用JLE 选题定位处理此任务
-  - 帮我将JLE 选题定位应用到当前项目中
+  - "这个法院判决数据的研究该投 JLE 还是 JLS，帮我评估期刊匹配"
+  - "帮我判断这个反垄断选题的核心法律经济学问题是什么、适不适合 JLE"
 ---
 
 # Topic Selection & Venue Fit (jle-topic-selection)

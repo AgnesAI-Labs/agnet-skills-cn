@@ -16,12 +16,11 @@ tags:
 examples:
   - Use configuring aws verified access for ztna for this task
   - Help me apply configuring aws verified access for ztna to my current project
-name_zh: "配置 AWS Verified 访问 ZTNA"
-description_zh: >-
-  配置 AWS Verified 访问 ZTNA：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Verified Access 零信任接入"
+description_zh: "配置 AWS Verified Access 为内部应用提供免 VPN 的零信任网络访问，整合 IAM Identity Center、Okta/OIDC 等身份信任提供方和 CrowdStrike、Jamf 设备态势，编写 Cedar 策略并用 Terraform 跨账号部署。"
 examples_zh:
-  - 使用配置 AWS Verified 访问 ZTNA处理此任务
-  - 帮我将配置 AWS Verified 访问 ZTNA应用到当前项目中
+  - "帮我把内网应用从 VPN 迁到 AWS Verified Access，用 Cedar 写基于身份和设备的访问策略"
+  - "用 Terraform 在多个 AWS 账号里部署 Verified Access 实例、分组和终端节点"
 ---
 
 # Configuring AWS Verified Access for ZTNA

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use contemporary economy of japan for this task
   - Help me apply contemporary economy of japan to my current project
-name_zh: "Contemporary Economy JAPAN 技能"
-description_zh: >-
-  Contemporary Economy JAPAN 技能：面向中文社会科学期刊的学术投稿与评审技能，围绕Contemporary Economy JAPAN 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "现代日本经济期刊匹配"
+description_zh: "判断日本经济或东亚比较经济学稿件是否适合投吉林大学与中华全国日本经济学会合办的 CSSCI 双月刊《现代日本经济》，核对摘要 300 字以内、关键词 5–7 个、参考文献不少于 9 条顺序编码等体例及选题契合与退稿风险。"
 examples_zh:
-  - 使用Contemporary Economy JAPAN 技能处理此任务
-  - 帮我将Contemporary Economy JAPAN 技能应用到当前项目中
+  - "我这篇中日贸易投资比较的稿子适合投《现代日本经济》吗？"
+  - "帮我按《现代日本经济》的体例检查摘要、关键词和参考文献"
 ---
 
 # 《现代日本经济》投稿（contemporary-economy-of-japan）

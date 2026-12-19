@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ssc topic problematic for this task
   - Help me apply ssc topic problematic to my current project
-name_zh: "SSC 选题 Problematic"
-description_zh: >-
-  SSC 选题 Problematic：面向Social Sciences in China的学术投稿与评审技能，围绕SSC 选题 Problematic提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学选题与问题意识"
+description_zh: "在动笔写引言前打磨《中国社会科学》稿件的问题意识：把狭窄的实证问题上移为重大理论与现实问题，找准学术争论中的介入位置，并连接到国家发展、制度变迁与时代之问，避免选题写成政策评估。"
 examples_zh:
-  - 使用SSC 选题 Problematic处理此任务
-  - 帮我将SSC 选题 Problematic应用到当前项目中
+  - "我这个选题一直被说太小，帮我把问题意识上移到《中国社会科学》能接受的问题层级"
+  - "帮我改写引言的问题提出部分，找到能介入的学术争论并扣住时代之问"
 ---
 
 # 选题与问题意识（ssc-topic-problematic）

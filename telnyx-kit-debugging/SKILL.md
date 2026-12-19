@@ -14,12 +14,11 @@ tags:
 examples:
   - Use telnyx kit debugging for this task
   - Help me apply telnyx kit debugging to my current project
-name_zh: "Telnyx 工具包调试"
-description_zh: >-
-  Telnyx 工具包调试：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx API 故障排查"
+description_zh: "快速分诊 Telnyx API 错误和运行故障：解释错误码含义、判断能否重试，提示静默失败陷阱（如 TeXML 属性大小写、失效 webhook、10DLC 过滤），并指出通话或消息失败却无报错时的排查位置。"
 examples_zh:
-  - 使用Telnyx 工具包调试处理此任务
-  - 帮我将Telnyx 工具包调试应用到当前项目中
+  - "Telnyx 发短信返回 40300，帮我判断是不是用户退订导致的"
+  - "我的 TeXML 应用接不到通话也看不到报错，该怎么排查"
 ---
 
 # Telnyx Debugging & Observability

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ectheory workflow for this task
   - Help me apply ectheory workflow to my current project
-name_zh: "Ectheory 工作流程"
-description_zh: >-
-  Ectheory 工作流程：面向Econometric Theory的学术投稿与评审技能，围绕Ectheory 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论投稿流程"
+description_zh: "Econometric Theory 稿件的路由入口：按定理-证明生命周期判断下一步该调用哪个 ectheory-* 子技能，覆盖从选题、假设与证明、模拟到单匿名审稿和审稿回复的全过程。"
 examples_zh:
-  - 使用Ectheory 工作流程处理此任务
-  - 帮我将Ectheory 工作流程应用到当前项目中
+  - "我刚开始写一篇冲 Econometric Theory 的定理证明论文，不知道第一步先做什么"
+  - "ET 稿子改到一半卡住了，帮我判断瓶颈在假设、证明还是模拟"
 ---
 
 # Workflow Router (ectheory-workflow)

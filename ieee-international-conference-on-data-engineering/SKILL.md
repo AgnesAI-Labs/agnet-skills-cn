@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee international conference on data engineering for this task
   - Help me apply ieee international conference on data engineering to my current project
-name_zh: "IEEE 国际会议数据工程"
-description_zh: >-
-  IEEE 国际会议数据工程：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际会议数据工程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDE 投稿适配"
+description_zh: "评估数据工程论文与 IEEE 数据工程国际会议（ICDE）的匹配度，涵盖数据库系统、数据流、图数据、云数据管理和分析系统，要求在真实数据负载上给出系统或算法证据。"
 examples_zh:
-  - 使用IEEE 国际会议数据工程处理此任务
-  - 帮我将IEEE 国际会议数据工程应用到当前项目中
+  - "我的图数据库查询优化论文投 ICDE 还是 VLDB？"
+  - "按 ICDE 的标准检查我的流式分析实验和数据规模"
 ---
 
 # IEEE International Conference on Data Engineering (ICDE)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing gcp organization policy constraints for this task
   - Help me apply implementing gcp organization policy constraints to my current project
-name_zh: "实施 GCP 组织政策 Constraints"
-description_zh: >-
-  实施 GCP 组织政策 Constraints：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GCP 组织策略约束"
+description_zh: "用 gcloud 和 Terraform 实施 GCP Organization Policy 约束，例如禁止外部 IP、限制资源区域、禁用默认服务账号和阻止创建服务账号密钥，并能在正式生效前用 dry-run 评估策略影响。"
 examples_zh:
-  - 使用实施 GCP 组织政策 Constraints处理此任务
-  - 帮我将实施 GCP 组织政策 Constraints应用到当前项目中
+  - "用 Terraform 给整个组织设置禁止外部 IP 和限制资源区域的策略约束"
+  - "先 dry-run 看看禁止服务账号密钥这条组织策略会影响哪些现有项目"
 ---
 
 # Implementing GCP Organization Policy Constraints

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use agsy writing style for this task
   - Help me apply agsy writing style to my current project
-name_zh: "AGSY 写作风格"
-description_zh: >-
-  AGSY 写作风格：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统写作规范"
+description_zh: "打磨《农业系统》（Agricultural Systems）稿件，使其对农学、建模、经济和环境等系统科学读者清晰可读，满足不超过 250 词摘要、Highlights、图文摘要等前置材料要求，并把正文控制在大约 8000 词。"
 examples_zh:
-  - 使用AGSY 写作风格处理此任务
-  - 帮我将AGSY 写作风格应用到当前项目中
+  - "帮我写一份符合 AgSy 要求的 250 词摘要和三条 Highlights"
+  - "AgSy 方法部分太长了，怎么压到 8000 词左右又不丢系统细节？"
 ---
 
 # Writing Style (agsy-writing-style)

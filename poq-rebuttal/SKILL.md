@@ -14,12 +14,11 @@ tags:
 examples:
   - Use poq rebuttal for this task
   - Help me apply poq rebuttal to my current project
-name_zh: "POQ 审稿回复"
-description_zh: >-
-  POQ 审稿回复：面向Public Opinion Quarterly的学术投稿与评审技能，围绕POQ 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共舆论季刊审稿回复"
+description_zh: "为《公共舆论季刊》（POQ）修改重投撰写回复信：审稿人常是调查方法学家，会追问总调查误差和 AAPOR 披露要求，需要逐条在实质与方法上令其满意，同时让副编辑相信修改是收敛的。"
 examples_zh:
-  - 使用POQ 审稿回复处理此任务
-  - 帮我将POQ 审稿回复应用到当前项目中
+  - "POQ 给了 R&R，审稿人揪着总调查误差不放，帮我写逐条回复"
+  - "副编辑和审稿人对 AAPOR 披露的要求不同，POQ 回复信怎么协调？"
 ---
 
 # R&R Rebuttal (poq-rebuttal)

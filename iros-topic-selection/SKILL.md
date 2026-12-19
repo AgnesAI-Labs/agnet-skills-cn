@@ -16,11 +16,10 @@ examples:
   - Use iros topic selection for this task
   - Help me apply iros topic selection to my current project
 name_zh: "IROS 选题定位"
-description_zh: >-
-  IROS 选题定位：面向IROS的学术投稿与评审技能，围绕IROS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "确认一个机器人项目值不值得投 IROS，并从 IROS 在秋季 IEEE/RSJ 会议季的位置出发，在 ICRA、RSS、CoRL、RA-L、T-RO、HRI 和 CASE 之间分流；帮助识别集成系统贡献及其具身约束，在动笔前把智能机器人与系统的框架讲清楚。"
 examples_zh:
-  - 使用IROS 选题定位处理此任务
-  - 帮我将IROS 选题定位应用到当前项目中
+  - "我这个带机械臂感知到控制全链路的系统项目适合投 IROS 还是 CoRL？"
+  - "帮我判断论文的贡献是不是 IROS 喜欢的集成系统类型，以及具身约束怎么突出"
 ---
 
 # IROS Topic Selection

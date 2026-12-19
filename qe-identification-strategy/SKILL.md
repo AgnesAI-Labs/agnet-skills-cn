@@ -15,12 +15,11 @@ tags:
 examples:
   - Use qe identification strategy for this task
   - Help me apply qe identification strategy to my current project
-name_zh: "QE 识别策略"
-description_zh: >-
-  QE 识别策略：面向Quantitative Economics的学术投稿与评审技能，围绕QE 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "定量经济学识别策略"
+description_zh: "当识别论证是《定量经济学》（QE）稿件瓶颈时使用：无论是实证设计的因果识别、结构或计算模型的参数识别，还是实验中的处理效应识别，都要按 QE 面向广泛读者的定量标准做压力测试，确保从数据到目标对象的映射清晰可辩护。最好在图表定稿前完成。"
 examples_zh:
-  - 使用QE 识别策略处理此任务
-  - 帮我将QE 识别策略应用到当前项目中
+  - "我的 QE 结构模型参数估出来了，但说不清数据靠什么识别这些参数，帮我做识别论证"
+  - "帮我用计量经济学会的标准压力测试这篇论文的因果识别设计"
 ---
 
 # Identification Strategy (qe-identification-strategy)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aos review process for this task
   - Help me apply aos review process to my current project
-name_zh: "AOS 审稿流程"
-description_zh: >-
-  AOS 审稿流程：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会审稿流程"
+description_zh: "说明《会计、组织与社会》如何评审稿件：三位主编联合初筛并按学术传统分工、跨学科双匿名外审、各类决定的含义以及如何读懂编辑信，帮助投稿前后校准预期或判断被拒稿后是否改写重投。"
 examples_zh:
-  - 使用AOS 审稿流程处理此任务
-  - 帮我将AOS 审稿流程应用到当前项目中
+  - "投 AOS 之前想搞清楚它的主编初筛和双匿名审稿是怎么运作的"
+  - "收到 AOS 拒稿信，从编辑的措辞看还有没有修改后重投的可能？"
 ---
 
 # Review Process (aos-review-process)

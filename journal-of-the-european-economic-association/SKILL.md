@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of the european economic association for this task
   - Help me apply journal of the european economic association to my current project
-name_zh: "期刊欧洲经济协会"
-description_zh: >-
-  期刊欧洲经济协会：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊欧洲经济协会提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JEEA 欧洲经济学会期刊匹配"
+description_zh: "评估一般兴趣经济学稿件能否达到 Journal of the European Economic Association 接近前五刊的要求，强调一阶问题、干净方法与超越子领域的普遍意义，帮助提炼贡献并了解该刊的欧陆学术底色与投稿前核查。"
 examples_zh:
-  - 使用期刊欧洲经济协会处理此任务
-  - 帮我将期刊欧洲经济协会应用到当前项目中
+  - "这篇一般均衡模型的稿子能投 JEEA 吗？"
+  - "投 Journal of the European Economic Association 前检查问题是否有一阶重要性"
 ---
 
 # Journal of the European Economic Association (journal-of-the-european-economic-association)

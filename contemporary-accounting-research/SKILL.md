@@ -15,12 +15,11 @@ tags:
 examples:
   - Use contemporary accounting research for this task
   - Help me apply contemporary accounting research to my current project
-name_zh: "Contemporary 会计研究"
-description_zh: >-
-  Contemporary 会计研究：面向英文社会科学期刊的学术投稿与评审技能，围绕Contemporary 会计研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究期刊匹配"
+description_zh: "判断会计稿件是否适合投 Contemporary Accounting Research（CAR），该刊方法多元，涵盖档案式、实验、分析式与田野定性研究及财务会计、审计、税务与治理；核对契合度、框架、证据标准与桌拒风险。"
 examples_zh:
-  - 使用Contemporary 会计研究处理此任务
-  - 帮我将Contemporary 会计研究应用到当前项目中
+  - "我这篇审计师判断的实验会计论文适合投 CAR 吗？"
+  - "帮我按 CAR 的多元方法口味改写稿件的贡献框架"
 ---
 
 # Contemporary Accounting Research (contemporary-accounting-research)

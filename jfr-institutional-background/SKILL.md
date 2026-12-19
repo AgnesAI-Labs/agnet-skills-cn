@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfr institutional background for this task
   - Help me apply jfr institutional background to my current project
-name_zh: "JFR 制度背景"
-description_zh: >-
-  JFR 制度背景：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR 制度背景提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究制度背景"
+description_zh: "写准并检验《金融研究》稿件的制度背景：区分监管主体、规则时点与约束边界，讲清银行间与交易所等市场分割以及所有制和银行类型，因为制度口径写错是该刊常见的直接拒稿原因。"
 examples_zh:
-  - 使用JFR 制度背景处理此任务
-  - 帮我将JFR 制度背景应用到当前项目中
+  - "帮我检查制度背景部分对 MPA 考核和银行分类的表述有没有硬伤"
+  - "这篇稿子的市场分割写得太笼统，怎么补准制度细节来支撑外生性？"
 ---
 
 # 制度背景（jfr-institutional-background）

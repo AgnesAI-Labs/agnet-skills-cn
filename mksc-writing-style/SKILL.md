@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mksc writing style for this task
   - Help me apply mksc writing style to my current project
-name_zh: "MKSC 写作风格"
-description_zh: >-
-  MKSC 写作风格：面向Marketing Science的学术投稿与评审技能，围绕MKSC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销科学写作规范"
+description_zh: "打磨 Marketing Science 稿件的文字：先讲模型直觉再上符号，精简并统一记号，让编辑在前几页就能抓住贡献，同时遵循 INFORMS 作者—年份引用和格式规范。"
 examples_zh:
-  - 使用MKSC 写作风格处理此任务
-  - 帮我将MKSC 写作风格应用到当前项目中
+  - "我的 Marketing Science 稿件一上来全是符号和公式，帮我把直觉前置并精简记号"
+  - "按 INFORMS 的作者—年份格式检查我投稿的引用和排版"
 ---
 
 # Writing Style (mksc-writing-style)

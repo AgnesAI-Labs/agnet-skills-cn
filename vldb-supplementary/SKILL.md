@@ -15,11 +15,10 @@ examples:
   - Use vldb supplementary for this task
   - Help me apply vldb supplementary to my current project
 name_zh: "VLDB 补充材料"
-description_zh: >-
-  VLDB 补充材料：面向VLDB的学术投稿与评审技能，围绕VLDB 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 PVLDB 论文页数预算之外的东西往哪放：附录和致谢都计入 12/8/6 页限制，没有单独的补充材料上传通道；技能会指导把扩展技术报告放 arXiv、安排证明和算法位置、用产物仓库承载额外结果，并保证正文对 VLDB 审稿人自包含。"
 examples_zh:
-  - 使用VLDB 补充材料处理此任务
-  - 帮我将VLDB 补充材料应用到当前项目中
+  - "我的 PVLDB 论文附录超页了，除了 arXiv 技术报告还能把证明放哪？"
+  - "VLDB 论文页数不够，哪些内容能移出 PDF 又不影响审稿？"
 ---
 
 # VLDB Supplementary

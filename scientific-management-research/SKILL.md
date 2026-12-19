@@ -15,12 +15,11 @@ tags:
 examples:
   - Use scientific management research for this task
   - Help me apply scientific management research to my current project
-name_zh: "Scientific 管理研究"
-description_zh: >-
-  Scientific 管理研究：面向中文社会科学期刊的学术投稿与评审技能，围绕Scientific 管理研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学管理研究》选题定位"
+description_zh: "针对内蒙古自治区软科学研究会主办的《科学管理研究》，评估创新管理、科技政策评价、区域科技与企业研发稿件是否适合，并提醒中英文摘要100-200字、关键词3-5个及中英文标题要求。"
 examples_zh:
-  - 使用Scientific 管理研究处理此任务
-  - 帮我将Scientific 管理研究应用到当前项目中
+  - "关于区域创新政策的论文投《科学管理研究》要怎么定位？"
+  - "按《科学管理研究》要求检查中英文摘要和关键词，并建议改投方向"
 ---
 
 # 《科学管理研究》投稿（scientific-management-research）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cie literature review for this task
   - Help me apply cie literature review to my current project
-name_zh: "CIE 文献综述"
-description_zh: >-
-  CIE 文献综述：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济文献述评"
+description_zh: "用于《中国工业经济》文献述评部分，把罗列式综述改写成按线索分类、指出研究缺口并映射边际贡献的述评，要求覆盖近五年中英文前沿文献，且与理论分析、方法类文献分开。"
 examples_zh:
-  - 使用CIE 文献综述处理此任务
-  - 帮我将CIE 文献综述应用到当前项目中
+  - "我的文献综述像在堆引文，帮我按中国工业经济的要求改成缺口驱动的述评"
+  - "帮我检查文献综述有没有近五年前沿文献，并说明本文的边际贡献对应哪个不足"
 ---
 
 # 文献述评（cie-literature-review）

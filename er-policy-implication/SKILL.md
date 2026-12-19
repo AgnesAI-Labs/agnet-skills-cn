@@ -15,12 +15,11 @@ tags:
 examples:
   - Use er policy implication for this task
   - Help me apply er policy implication to my current project
-name_zh: "ER 政策启示"
-description_zh: >-
-  ER 政策启示：面向经济研究期刊的学术投稿与评审技能，围绕ER 政策启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究政策含义"
+description_zh: "撰写或加强《经济研究》论文的政策含义部分：聚焦研究结论的制度意义、宏观含义与理论启示，用 1–2 段与理论贡献相呼应，避免写成《管理世界》式可操作对策建议，并用“证据→含义”四步推导链展开。"
 examples_zh:
-  - 使用ER 政策启示处理此任务
-  - 帮我将ER 政策启示应用到当前项目中
+  - "我的《经济研究》结尾政策建议写成了“加强监管、完善制度”，帮我改成制度层面的政策含义"
+  - "审稿人说政策含义太薄，帮我按《经济研究》的三段式补写并与理论贡献呼应"
 ---
 
 # 政策含义（er-policy-implication）

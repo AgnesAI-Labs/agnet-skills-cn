@@ -16,12 +16,11 @@ tags:
 examples:
   - Use ieee symposium on security and privacy for this task
   - Help me apply ieee symposium on security and privacy to my current project
-name_zh: "IEEE 研讨会安全 Privacy"
-description_zh: >-
-  IEEE 研讨会安全 Privacy：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 研讨会安全 Privacy提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 投稿匹配"
+description_zh: "评估安全与隐私论文是否适合投 IEEE 安全与隐私研讨会（IEEE S&P），关注威胁模型、系统安全、攻击与防御、测量研究，检查定位框架、伦理处理、利用与防御证据以及直接拒稿风险。"
 examples_zh:
-  - 使用IEEE 研讨会安全 Privacy处理此任务
-  - 帮我将IEEE 研讨会安全 Privacy应用到当前项目中
+  - "帮我评估这篇侧信道攻击论文和 IEEE S&P 的匹配度"
+  - "按 IEEE S&P 的审稿口味检查我的防御评估是否够扎实"
 ---
 
 # IEEE Symposium on Security and Privacy (IEEE S&P)

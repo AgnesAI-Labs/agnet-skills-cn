@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jf submission for this task
   - Help me apply jf submission to my current project
-name_zh: "JF 投稿"
-description_zh: >-
-  JF 投稿：面向Journal of Finance的学术投稿与评审技能，围绕JF 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JF 金融学杂志投稿检查"
+description_zh: "在通过 AFA 在线系统向《金融学杂志》（JF）提交前的最后预检：分级投稿费、60 页篇幅限制、随稿打包的 Internet Appendix、代码共享和披露声明等逐项核对。"
 examples_zh:
-  - 使用JF 投稿处理此任务
-  - 帮我将JF 投稿应用到当前项目中
+  - "明天就要投 JF 了，帮我按 AFA 门户的要求核对文件清单和投稿费档位"
+  - "JF 投稿到底要不要写 cover letter？披露声明里 AI 使用该怎么填？"
 ---
 
 # Pre-Submission Preflight (jf-submission)

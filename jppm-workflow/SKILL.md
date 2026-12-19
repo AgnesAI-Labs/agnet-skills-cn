@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jppm workflow for this task
   - Help me apply jppm workflow to my current project
-name_zh: "JPPM 工作流程"
-description_zh: >-
-  JPPM 工作流程：面向Journal of Public Policy and Marketing的学术投稿与评审技能，围绕JPPM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共政策与营销杂志项目流程"
+description_zh: "作为 JPP&M 投稿的流程入口，根据当前所处的选题、理论、方法、分析、写作或审稿回复阶段，指出应调用哪个 jppm-* 子技能。只做路由，不代替具体专项工作。"
 examples_zh:
-  - 使用JPPM 工作流程处理此任务
-  - 帮我将JPPM 工作流程应用到当前项目中
+  - "刚开始写 JPP&M 论文，不知道该从哪个子技能入手"
+  - "JPP&M 修改稿收到决定了，接下来用哪个技能"
 ---
 
 # JPP&M Workflow Router (jppm-workflow)

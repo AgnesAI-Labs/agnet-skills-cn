@@ -14,12 +14,11 @@ tags:
 examples:
   - Use finman robustness for this task
   - Help me apply finman robustness to my current project
-name_zh: "Finman 稳健性"
-description_zh: >-
-  Finman 稳健性：面向Financial Management的学术投稿与评审技能，围绕Finman 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理稳健性检验"
+description_zh: "为 Financial Management 稿件筛选真正针对威胁的稳健性检验并砍掉机械堆砌，因为该刊明确不看重琐碎的稳健性测试；帮助区分哪些检验进正文、哪些归入网络附录，以及如何回应替代解释。"
 examples_zh:
-  - 使用Finman 稳健性处理此任务
-  - 帮我将Finman 稳健性应用到当前项目中
+  - "Financial Management 不重视堆稳健性表格，我该保留哪几项检验？"
+  - "审稿人问结果是否经得起替代解释，帮我设计有针对性的稳健性检验"
 ---
 
 # Robustness Strategy (finman-robustness)

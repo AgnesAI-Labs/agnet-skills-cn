@@ -15,12 +15,11 @@ tags:
 examples:
   - Use dac author response for this task
   - Help me apply dac author response to my current project
-name_zh: "DAC 作者回复"
-description_zh: >-
-  DAC 作者回复：面向DAC的学术投稿与评审技能，围绕DAC 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "DAC 作者答复"
+description_zh: "处理 DAC Research Manuscript 的审稿反馈：DAC 2027 没有作者答复期，只有从 11 月截稿直接到 3 月通知的评审流程；如果未来某届开设 response 窗口则写简短、以证据为先的 rebuttal，否则把审稿意见转化为转投 ICCAD、DATE、ASP-DAC 或期刊时的针对性回应。"
 examples_zh:
-  - 使用DAC 作者回复处理此任务
-  - 帮我将DAC 作者回复应用到当前项目中
+  - "DAC 没有 rebuttal 机会，审稿意见说基线不公平，我转投 ICCAD 时该怎么回应？"
+  - "收到 DAC 拒稿后准备改投 DATE，帮我根据审稿意见整理修改说明"
 ---
 
 # DAC Author Response

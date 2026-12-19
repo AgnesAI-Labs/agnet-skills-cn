@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aeri tables figures for this task
   - Help me apply aeri tables figures to my current project
-name_zh: "AERI 表格与图表"
-description_zh: >-
-  AERI 表格与图表：面向AER Insights的学术投稿与评审技能，围绕AERI 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AER Insights 图表制作"
+description_zh: "精简和设计《美国经济评论：洞察》（AER: Insights）短稿的图表，在最多五个、每个一页、每个占 200 词额度的硬约束下选出最小核心图表集，遵循 AEA 不用显著性星号的规范。"
 examples_zh:
-  - 使用AERI 表格与图表处理此任务
-  - 帮我将AERI 表格与图表应用到当前项目中
+  - "我草稿里有七张图表，AER Insights 最多五张，帮我砍到最关键的五个"
+  - "这个多面板表把主结果埋住了，帮我重做成 AER Insights 风格的单个核心图"
 ---
 
 # Tables & Figures — Five-Exhibit Budget (aeri-tables-figures)

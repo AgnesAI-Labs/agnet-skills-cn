@@ -15,12 +15,11 @@ tags:
 examples:
   - Use oopsla author response for this task
   - Help me apply oopsla author response to my current project
-name_zh: "Oopsla 作者回复"
-description_zh: >-
-  Oopsla 作者回复：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 审稿回复"
+description_zh: "在 OOPSLA 每轮短暂的作者回应窗口内，从接收、小修、大修、拒稿四种结果的角度阅读审稿意见，把边缘论文引向修改而非拒稿，并只承诺本轮修改机制内能交付的改动。技能帮助把每条质疑转成“属于哪个结果桶”的论证，把握两轮制特有的回应节奏。"
 examples_zh:
-  - 使用Oopsla 作者回复处理此任务
-  - 帮我将Oopsla 作者回复应用到当前项目中
+  - "帮我按 OOPSLA 的四种结果来写作者回应，争取小修而不是被拒"
+  - "OOPSLA 审稿人质疑缺实验，我该在回应里承诺哪些改动能落在这一轮？"
 ---
 
 # OOPSLA Author Response

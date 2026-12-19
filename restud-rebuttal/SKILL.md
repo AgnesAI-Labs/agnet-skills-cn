@@ -14,12 +14,11 @@ tags:
 examples:
   - Use restud rebuttal for this task
   - Help me apply restud rebuttal to my current project
-name_zh: "Restud 审稿回复"
-description_zh: >-
-  Restud 审稿回复：面向Review of Economic Studies的学术投稿与评审技能，围绕Restud 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStud 经济研究评论审稿回复"
+description_zh: "收到《经济研究评论》（REStud）的审稿报告或 R&R 后，组织逐条回复信并同步修改稿件：遵循先改稿件、后写回信的原则，协调多位审稿人的冲突意见，并针对该刊跨轮打磨论文的传统安排修改与答复。"
 examples_zh:
-  - 使用Restud 审稿回复处理此任务
-  - 帮我将Restud 审稿回复应用到当前项目中
+  - "REStud 给了 R&R，帮我先修改稿件再组织逐条回复信"
+  - "两位 REStud 审稿人意见冲突，回复信里怎么协调又不自相矛盾？"
 ---
 
 # REStud Rebuttal (restud-rebuttal)

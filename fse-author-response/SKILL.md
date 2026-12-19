@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fse author response for this task
   - Help me apply fse author response to my current project
-name_zh: "FSE 作者回复"
-description_zh: >-
-  FSE 作者回复：面向FSE的学术投稿与评审技能，围绕FSE 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 作者答复"
+description_zh: "撰写 ESEC/FSE 的两类作者回应：初评阶段的简短审稿回复，以及 PACMSE 期刊式大修后必须保持双盲、逐条对应跟踪修改并由原审稿人复审的完整回复信。"
 examples_zh:
-  - 使用FSE 作者回复处理此任务
-  - 帮我将FSE 作者回复应用到当前项目中
+  - "FSE 初审意见出来了，帮我起草简短 rebuttal 并排出必答问题"
+  - "FSE 给大修了，帮我写一份双盲的期刊式 response letter 和修改对照"
 ---
 
 # FSE Author Response

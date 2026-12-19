@@ -15,12 +15,11 @@ tags:
 examples:
   - Use operating sliver c2 for this task
   - Help me apply operating sliver c2 to my current project
-name_zh: "操作 Sliver C2"
-description_zh: >-
-  操作 Sliver C2：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Sliver C2 服务器与植入体运营"
+description_zh: "搭建 Sliver C2 服务端和 mTLS 监听器，生成跨平台 implant 与 beacon，通过 Armory 加载 BOF 和 .NET 工具，在授权红队演练中完成服务端配置、植入体生成、后渗透与跳板操作。"
 examples_zh:
-  - 使用操作 Sliver C2处理此任务
-  - 帮我将操作 Sliver C2应用到当前项目中
+  - "用 Sliver 起一个 mTLS 监听器并生成 Windows 和 Linux 的 beacon"
+  - "在 Sliver Armory 里安装 seatbelt 和 rubeus 并在会话里做内存执行"
 ---
 # Operating Sliver C2
 

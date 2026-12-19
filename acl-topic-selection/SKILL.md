@@ -16,11 +16,10 @@ examples:
   - Use acl topic selection for this task
   - Help me apply acl topic selection to my current project
 name_zh: "ACL 选题定位"
-description_zh: >-
-  ACL 选题定位：面向ACL的学术投稿与评审技能，围绕ACL 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目适合投 ACL 还是 EMNLP、NAACL、EACL、TACL、Computational Linguistics、COLM 或 ML 会议：为 NLP 工作归类贡献类型、选择长文或短文、考虑主题 track 与 Findings 档位，并在动笔前打磨计算语言学定位。"
 examples_zh:
-  - 使用ACL 选题定位处理此任务
-  - 帮我将ACL 选题定位应用到当前项目中
+  - "我这篇 NLP 论文投 ACL 主会还是 EMNLP、COLM 更合适？"
+  - "帮我判断我的工作算资源贡献还是方法贡献，该投 ACL 长文还是短文？"
 ---
 
 # ACL Topic Selection

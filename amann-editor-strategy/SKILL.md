@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amann editor strategy for this task
   - Help me apply amann editor strategy to my current project
-name_zh: "AMANN 编辑策略"
-description_zh: >-
-  AMANN 编辑策略：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 编辑策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴编辑策略"
+description_zh: "处理与管理学会年鉴（Academy of Management Annals）副主编和编辑的沟通：提案获邀后如何对齐综述范围、审稿人对综述文章真正考察什么，以及修改深度的预期，帮助规划与编辑的互动。"
 examples_zh:
-  - 使用AMANN 编辑策略处理此任务
-  - 帮我将AMANN 编辑策略应用到当前项目中
+  - "Annals 编辑邀请我提交完整综述，这句话是不是要我把范围缩小再对齐"
+  - "综述类文章审稿人一般会揪什么，帮我提前准备应对编辑和审稿人"
 ---
 
 # Editor & Referee Strategy for a Review (amann-editor-strategy)

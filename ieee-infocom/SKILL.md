@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ieee infocom for this task
   - Help me apply ieee infocom to my current project
-name_zh: "IEEE Infocom 技能"
-description_zh: >-
-  IEEE Infocom 技能：面向计算机科学会议的学术投稿与评审技能，围绕IEEE Infocom 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE INFOCOM 投稿适配"
+description_zh: "判断计算机网络论文能否投 IEEE INFOCOM，关注通信、网络协议、性能、无线与分布式网络算法，要求扎实的解析或实证性能证据，并涵盖选题框架、周期核查、审稿回复策略和直接拒稿风险。"
 examples_zh:
-  - 使用IEEE Infocom 技能处理此任务
-  - 帮我将IEEE Infocom 技能应用到当前项目中
+  - "这篇无线网络调度算法论文适合投 INFOCOM 吗？"
+  - "按 INFOCOM 的审稿口味检查我的性能评估够不够"
 ---
 
 # IEEE INFOCOM (INFOCOM)

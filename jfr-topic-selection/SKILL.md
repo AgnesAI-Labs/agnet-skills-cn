@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfr topic selection for this task
   - Help me apply jfr topic selection to my current project
-name_zh: "JFR 选题定位"
-description_zh: >-
-  JFR 选题定位：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究选题定位"
+description_zh: "帮助把金融数据发现升级为《金融研究》偏好的选题：锚定金融机理与中国制度抓手，明确在货币政策、银行信贷、公司金融或金融市场四条主线中的贡献，判断是否值得冲该刊。"
 examples_zh:
-  - 使用JFR 选题定位处理此任务
-  - 帮我将JFR 选题定位应用到当前项目中
+  - "我有个信贷数据发现但讲不清金融问题，帮我提炼成《金融研究》的选题"
+  - "帮我看看这个题目够不够《金融研究》的层次，还是投一般金融期刊就行？"
 ---
 
 # 选题与贡献（jfr-topic-selection）

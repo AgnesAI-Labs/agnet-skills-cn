@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigir related work for this task
   - Help me apply sigir related work to my current project
-name_zh: "SIGIR 相关工作"
-description_zh: >-
-  SIGIR 相关工作：面向SIGIR的学术投稿与评审技能，围绕SIGIR 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 相关工作"
+description_zh: "在信息检索文献中定位 SIGIR 投稿，梳理 SIGIR、TOIS、TREC 脉络，与最近的前人机制对比，避免把 DPR、ANCE、NCF 等论文的会议标错，并处理 arXiv 时代的同期工作。"
 examples_zh:
-  - 使用SIGIR 相关工作处理此任务
-  - 帮我将SIGIR 相关工作应用到当前项目中
+  - "这篇检索论文的相关工作该怎么梳理 SIGIR/TOIS/TREC 脉络？"
+  - "帮我核对引用出处，别把 DPR 或 ANCE 的会议标错"
 ---
 
 # SIGIR Related Work

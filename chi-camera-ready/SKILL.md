@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chi camera ready for this task
   - Help me apply chi camera ready to my current project
-name_zh: "CHI 终稿准备"
-description_zh: >-
-  CHI 终稿准备：面向CHI的学术投稿与评审技能，围绕CHI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 最终版准备"
+description_zh: "准备录用的 CHI 论文出版材料：通过 TAPS 上传源文件、完成 PCS publication-ready 打包、落实强制的无障碍要求（替代文本、屏幕阅读器友好 PDF、表头）、视频预览、ACM 开放获取与 eRights 和注册截止。"
 examples_zh:
-  - 使用CHI 终稿准备处理此任务
-  - 帮我将CHI 终稿准备应用到当前项目中
+  - "CHI 论文录用了，帮我按 TAPS 和 PCS 的要求准备最终版和源文件"
+  - "CHI 强制的无障碍要求包括哪些，帮我把 PDF 和图表改到合格"
 ---
 
 # CHI Camera-Ready

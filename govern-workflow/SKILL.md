@@ -14,12 +14,11 @@ tags:
 examples:
   - Use govern workflow for this task
   - Help me apply govern workflow to my current project
-name_zh: "治理工作流程"
-description_zh: >-
-  治理工作流程：面向Governance Journal的学术投稿与评审技能，围绕治理工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 项目流程"
+description_zh: "作为 Governance 稿件全流程的入口路由，根据论文所处的生命周期阶段和比较/制度契合度，判断该调用哪个 govern- 子技能，涵盖选题、研究设计、写作、投稿、审稿回复等环节；只做分派，不撰写内容。"
 examples_zh:
-  - 使用治理工作流程处理此任务
-  - 帮我将治理工作流程应用到当前项目中
+  - "我刚有一篇 Governance 投稿的想法，接下来该按什么顺序用这些技能？"
+  - "Governance 稿子收到 R&R 了，我不知道该先用哪个技能，帮我理一下流程"
 ---
 
 # Governance Workflow Router (govern-workflow)

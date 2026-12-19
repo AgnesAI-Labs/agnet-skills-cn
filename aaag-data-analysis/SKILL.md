@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aaag data analysis for this task
   - Help me apply aaag data analysis to my current project
-name_zh: "AAAG 数据分析"
-description_zh: >-
-  AAAG 数据分析：面向Annals of the American Association of Geographers的学术投稿与评审技能，围绕AAAG 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国地理学家协会会刊数据分析"
+description_zh: "针对《美国地理学家协会会刊》（Annals of the AAG）稿件的结果分析提供规范，覆盖空间统计与建模、遥感精度评估以及定性编码与解释。要求分析在空间上诚实、处处报告不确定性，适合撰写结果部分时对照审稿人对自相关、MAUP 或稳健性的质疑。"
 examples_zh:
-  - 使用AAAG 数据分析处理此任务
-  - 帮我将AAAG 数据分析应用到当前项目中
+  - "按 Annals 的要求检查我的空间回归残差有没有空间自相关"
+  - "我的遥感分类精度该怎么报告混淆矩阵和误差空间分布？"
 ---
 
 # Data Analysis (aaag-data-analysis)

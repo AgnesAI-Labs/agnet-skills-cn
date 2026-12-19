@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cogpsych rebuttal for this task
   - Help me apply cogpsych rebuttal to my current project
-name_zh: "Cogpsych 审稿回复"
-description_zh: >-
-  Cogpsych 审稿回复：面向Cognitive Psychology的学术投稿与评审技能，围绕Cogpsych 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知心理学审稿回复"
+description_zh: "撰写 Cognitive Psychology 大修或小修回复信：逐条回应审稿人新增实验、更多模型比较、参数恢复和可复现代码等要求，把编辑来信当作评分标准，强化模型裁决论证，但不编造新结果或模型拟合。"
 examples_zh:
-  - 使用Cogpsych 审稿回复处理此任务
-  - 帮我将Cogpsych 审稿回复应用到当前项目中
+  - "Cognitive Psychology 给了大修，审稿人要补实验和模型比较，帮我组织逐条回复信"
+  - "帮我按编辑来信的要点重写答辩策略，并规划需要补的模型恢复分析"
 ---
 
 # Revision Rebuttal (cogpsych-rebuttal)

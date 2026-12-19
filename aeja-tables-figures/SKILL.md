@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aeja tables figures for this task
   - Help me apply aeja tables figures to my current project
-name_zh: "AEJA 表格与图表"
-description_zh: >-
-  AEJA 表格与图表：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学表格图表"
+description_zh: "为 AEJ: Applied 稿件制作或修改图表，让主因果结果在一张表或图中一目了然并符合 AEA 排版规范：不用星号标显著性、括号内报标准误、注释自足，并让事件研究、RD 和第一阶段图承载识别。"
 examples_zh:
-  - 使用AEJA 表格与图表处理此任务
-  - 帮我将AEJA 表格与图表应用到当前项目中
+  - "帮我重排 AEJ Applied 的主表，让核心估计一秒就能找到"
+  - "AEA 风格不用星号标显著性，我的表格和事件研究图该怎么改？"
 ---
 
 # Tables & Figures (aeja-tables-figures)

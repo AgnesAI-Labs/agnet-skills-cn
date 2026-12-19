@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing canary tokens for network intrusion for this task
   - Help me apply implementing canary tokens for network intrusion to my current project
-name_zh: "实施 Canary 令牌网络入侵"
-description_zh: >-
-  实施 Canary 令牌网络入侵：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络金丝雀令牌入侵检测"
+description_zh: "在网络中部署 DNS、HTTP 和 AWS API Key 金丝雀令牌作为诱饵，一旦被访问即通过 Slack、Teams、邮件或通用 HTTP Webhook 实时告警，用于发现未授权访问和横向移动。提供令牌自动生成、布置策略以及与企业 SOC 流程的对接。"
 examples_zh:
-  - 使用实施 Canary 令牌网络入侵处理此任务
-  - 帮我将实施 Canary 令牌网络入侵应用到当前项目中
+  - "用 Canarytokens.org 生成一组假 AWS 凭证令牌，并接到 Slack 告警"
+  - "怎么把 DNS 金丝雀令牌布到内网，用来发现横向移动？"
 ---
 
 # Implementing Canary Tokens for Network Intrusion Detection

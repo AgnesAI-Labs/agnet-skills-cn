@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobisys experiments for this task
   - Help me apply mobisys experiments to my current project
-name_zh: "Mobisys 实验"
-description_zh: >-
-  Mobisys 实验：面向MobiSys的学术投稿与评审技能，围绕Mobisys 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 实验设计"
+description_zh: "MobiSys 投稿的评估要回答系统在设备上哪里赢：在真实设备测试床上构建系统，测量能耗与热行为、延迟与帧率尾部、内存占用，挑选调好的系统基线，并做部署或用户研究，让系统审稿人看到系统在设备上哪里赢、哪里崩。"
 examples_zh:
-  - 使用Mobisys 实验处理此任务
-  - 帮我将Mobisys 实验应用到当前项目中
+  - "审稿人说要看到我们在真实手机上的能耗和热数据，按 MobiSys 标准该怎么做"
+  - "帮我把这篇 MobiSys 论文的评估改成每个设备行为主张对应一个实验的结构"
 ---
 
 # MobiSys Experiments

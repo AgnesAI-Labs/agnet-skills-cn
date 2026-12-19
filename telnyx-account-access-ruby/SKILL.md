@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account access ruby for this task
   - Help me apply telnyx account access ruby to my current project
-name_zh: "Telnyx 账户访问 Ruby"
-description_zh: >-
-  Telnyx 账户访问 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户访问配置（Ruby）"
+description_zh: "在 Ruby 里通过 Telnyx SDK 调整账户地址、认证提供商、IP 访问限制、账单分组和集成密钥等设置。"
 examples_zh:
-  - 使用Telnyx 账户访问 Ruby处理此任务
-  - 帮我将Telnyx 账户访问 Ruby应用到当前项目中
+  - "用 Ruby SDK 更新 Telnyx 账户的账单分组配置"
+  - "用 Ruby 查看账户的认证提供商列表"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

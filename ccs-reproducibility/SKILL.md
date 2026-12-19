@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ccs reproducibility for this task
   - Help me apply ccs reproducibility to my current project
-name_zh: "CCS 可复现性"
-description_zh: >-
-  CCS 可复现性：面向ACM CCS的学术投稿与评审技能，围绕CCS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 可复现性"
+description_zh: "强化 ACM CCS 投稿的可复现证据：建立威胁模型到实验证据的映射、写清攻击复现步骤和防御开销测量方式、交代测量数据集来源与环境版本锁定，并在确实无法共享产物时给出诚实合理的说明。"
 examples_zh:
-  - 使用CCS 可复现性处理此任务
-  - 帮我将CCS 可复现性应用到当前项目中
+  - "按 CCS 的可复现性要求把威胁模型和证据逐条对应起来"
+  - "我们的数据集不能公开，可复现性章节该怎么如实说明？"
 ---
 
 # CCS Reproducibility

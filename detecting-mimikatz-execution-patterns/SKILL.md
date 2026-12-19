@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting mimikatz execution patterns for this task
   - Help me apply detecting mimikatz execution patterns to my current project
-name_zh: "检测 Mimikatz 执行模式"
-description_zh: >-
-  检测 Mimikatz 执行模式：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Mimikatz 执行模式检测"
+description_zh: "通过命令行特征匹配、LSASS 访问签名、二进制与哈希指标以及已知 Mimikatz 模块的内存特征，检测凭据转储活动，适用于 T1003 威胁狩猎、EDR/SIEM 告警分诊和紫队检测覆盖验证。"
 examples_zh:
-  - 使用检测 Mimikatz 执行模式处理此任务
-  - 帮我将检测 Mimikatz 执行模式应用到当前项目中
+  - "检查 EDR 告警和命令行日志里有没有 Mimikatz 的典型参数"
+  - "验证我们的检测规则能否覆盖 Mimikatz 各模块的执行特征"
 ---
 
 # Detecting Mimikatz Execution Patterns

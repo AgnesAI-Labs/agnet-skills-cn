@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jle theory model for this task
   - Help me apply jle theory model to my current project
-name_zh: "JLE 理论模型"
-description_zh: >-
-  JLE 理论模型：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志理论模型"
+description_zh: "构建 JLE 稿件的法律规则模型：威慑、责任、契约或监管，用来解释估计结果、生成可检验预测，或在芝加哥价格理论传统下完成理论贡献。"
 examples_zh:
-  - 使用JLE 理论模型处理此任务
-  - 帮我将JLE 理论模型应用到当前项目中
+  - "审稿人问这个法律效应的经济机制是什么，帮我建一个 JLE 的威慑模型"
+  - "帮我判断这篇 JLE 稿件需要多少理论模型，以及怎样用它推导比较静态"
 ---
 
 # Theory & Model of the Legal Rule (jle-theory-model)

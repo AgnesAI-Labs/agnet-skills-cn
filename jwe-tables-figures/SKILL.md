@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jwe tables figures for this task
   - Help me apply jwe tables figures to my current project
-name_zh: "JWE 表格与图表"
-description_zh: >-
-  JWE 表格与图表：面向Journal of World Economy的学术投稿与评审技能，围绕JWE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济图表制作"
+description_zh: "定稿《世界经济》的主表与图：精简过宽的回归表、统一表注与聚类标准误和显著性标记，并专业地呈现事件研究图、引力回归表和 GVC 分解等开放经济对象。结果确定后使用。"
 examples_zh:
-  - 使用JWE 表格与图表处理此任务
-  - 帮我将JWE 表格与图表应用到当前项目中
+  - "我的主回归表有十几列，帮我压到 4–6 列并规范表注和聚类说明"
+  - "帮我把引力回归表和 GVC 分解按《世界经济》的规范重新呈现"
 ---
 
 # 表格与图（jwe-tables-figures）

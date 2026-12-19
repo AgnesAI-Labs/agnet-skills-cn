@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting sql injection via waf logs for this task
   - Help me apply detecting sql injection via waf logs to my current project
-name_zh: "检测 SQL 注入 WAF 日志"
-description_zh: >-
-  检测 SQL 注入 WAF 日志：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WAF 日志 SQL 注入检测"
+description_zh: "解析 ModSecurity 审计日志以及 AWS WAF、Cloudflare 的 JSON 事件日志，识别 UNION SELECT、OR 1=1、SLEEP()、BENCHMARK() 等 SQL 注入模式，追踪攻击来源，关联多阶段注入尝试并生成带 OWASP 分类的事件报告。"
 examples_zh:
-  - 使用检测 SQL 注入 WAF 日志处理此任务
-  - 帮我将检测 SQL 注入 WAF 日志应用到当前项目中
+  - "分析这批 ModSecurity 审计日志，找出 SQL 注入攻击活动和来源 IP"
+  - "关联 Cloudflare WAF 日志里的多阶段注入尝试并生成事件报告"
 ---
 
 

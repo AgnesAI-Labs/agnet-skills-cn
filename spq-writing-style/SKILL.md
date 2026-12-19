@@ -14,12 +14,11 @@ tags:
 examples:
   - Use spq writing style for this task
   - Help me apply spq writing style to my current project
-name_zh: "SPQ 写作风格"
-description_zh: >-
-  SPQ 写作风格：面向Social Psychology Quarterly的学术投稿与评审技能，围绕SPQ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会心理学季刊写作规范"
+description_zh: "为投《社会心理学季刊》（SPQ）的稿件打磨行文与体例，让文章同时面向社会学与社会心理学读者，遵循 ASA 格式指南并守住字数上限：论文约 1 万词、研究简报约 5000 词、摘要约 150 词且不含身份信息。只收紧表达与格式，不代写观点。"
 examples_zh:
-  - 使用SPQ 写作风格处理此任务
-  - 帮我将SPQ 写作风格应用到当前项目中
+  - "帮我把这篇 SPQ 稿件改到 1 万词以内，别把论证删没了"
+  - "按 SPQ 和 ASA 格式要求重写摘要和关键词，摘要不能超过 150 词"
 ---
 
 # Writing Style (spq-writing-style)

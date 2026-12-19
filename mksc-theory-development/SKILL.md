@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mksc theory development for this task
   - Help me apply mksc theory development to my current project
-name_zh: "MKSC 理论发展"
-description_zh: >-
-  MKSC 理论发展：面向Marketing Science的学术投稿与评审技能，围绕MKSC 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销科学模型构建"
+description_zh: "把营销现象落成 Marketing Science 论文所需的正式模型：把营销现象转成博弈论分析模型或结构计量模型，明确原始假设、收益与均衡，或给出识别策略，并推出比较静态和可检验含义。"
 examples_zh:
-  - 使用MKSC 理论发展处理此任务
-  - 帮我将MKSC 理论发展应用到当前项目中
+  - "这个渠道竞争现象只有口头机制，帮我写成有玩家、时序和收益的博弈论模型并求均衡"
+  - "我的需求模型缺少识别论证，帮我说明哪种变异能识别各个结构参数"
 ---
 
 # Model & Mechanism Development (mksc-theory-development)

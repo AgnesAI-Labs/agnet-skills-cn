@@ -14,12 +14,11 @@ tags:
 examples:
   - Use past and present for this task
   - Help me apply past and present to my current project
-name_zh: "PAST Present 技能"
-description_zh: >-
-  PAST Present 技能：面向英文人文期刊的学术投稿与评审技能，围绕PAST Present 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "过去与现在期刊匹配"
+description_zh: "判断社会、经济或文化史稿件是否契合《过去与现在》（Past & Present）：围绕该刊以重大问题驱动论证的传统，检查一手史料与史学史功底、Chicago 格式与双盲规范，并给出直接拒稿风险提示。"
 examples_zh:
-  - 使用PAST Present 技能处理此任务
-  - 帮我将PAST Present 技能应用到当前项目中
+  - "我写的英国工人运动史论文适不适合投 Past & Present"
+  - "帮我按 Past & Present 的“大问题”取径重新组织论证并检查投稿要求"
 ---
 
 # Past & Present (past-and-present)

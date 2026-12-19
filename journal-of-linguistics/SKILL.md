@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of linguistics for this task
   - Help me apply journal of linguistics to my current project
-name_zh: "期刊语言学"
-description_zh: >-
-  期刊语言学：面向英文人文期刊的学术投稿与评审技能，围绕期刊语言学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "语言学杂志期刊匹配"
+description_zh: "评估普通理论语言学稿件是否适合投 Cambridge 出版的 Journal of Linguistics，该刊刻意保持框架中立，覆盖音系、形态、句法、语义、语用与历史语言学，要求以清晰论证和扎实语料呈现跨学派可理解的理论贡献，并核对行间注释与双盲规范。"
 examples_zh:
-  - 使用期刊语言学处理此任务
-  - 帮我将期刊语言学应用到当前项目中
+  - "这篇框架中立的句法分析稿能投 Journal of Linguistics 吗？"
+  - "按该刊的双盲和行间注释规范检查我的语言学稿件"
 ---
 
 # Journal of Linguistics (journal-of-linguistics)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use executing red team exercise for this task
   - Help me apply executing red team exercise to my current project
-name_zh: "执行红队团队演练"
-description_zh: >-
-  执行红队团队演练：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "红队实战演练执行"
+description_zh: "在已有执行授权和签署交战规则的前提下，使用 Cobalt Strike、Sliver、Brute Ratel、Mythic 等 C2 基础设施，按 MITRE ATT&CK 对人员、流程和技术实施隐蔽的对手模拟，覆盖完整攻击生命周期，检验 SOC 检测与响应能力。"
 examples_zh:
-  - 使用执行红队团队演练处理此任务
-  - 帮我将执行红队团队演练应用到当前项目中
+  - "在签署交战规则后，用 Sliver 执行一次全范围红队演练检验 SOC 响应"
+  - "按 TIBER-EU 要求规划并执行一次监管合规的红队对抗演练"
 ---
 # Executing Red Team Exercise
 

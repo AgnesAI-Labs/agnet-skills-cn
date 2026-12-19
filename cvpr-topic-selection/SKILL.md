@@ -16,11 +16,10 @@ examples:
   - Use cvpr topic selection for this task
   - Help me apply cvpr topic selection to my current project
 name_zh: "CVPR 选题定位"
-description_zh: >-
-  CVPR 选题定位：面向CVPR的学术投稿与评审技能，围绕CVPR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一个项目该投 CVPR 还是分流到其他会议：核心问题是贡献是否关于视觉数据或视觉计算，区分方法、数据集和应用论文的契合度，评估在 16k 投稿、25% 录取率下的现实胜算，并在 ICCV、ECCV、WACV、3DV、NeurIPS 或期刊之间做去向选择。"
 examples_zh:
-  - 使用CVPR 选题定位处理此任务
-  - 帮我将CVPR 选题定位应用到当前项目中
+  - "我这篇视觉语言推理论文是冲 CVPR 还是投 NeurIPS 更合适？"
+  - "帮我评估这个新视觉数据集的贡献够不够投 CVPR，要不要转投 ECCV？"
 ---
 
 # CVPR Topic Selection

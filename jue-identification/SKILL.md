@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jue identification for this task
   - Help me apply jue identification to my current project
-name_zh: "JUE 识别"
-description_zh: >-
-  JUE 识别：面向Journal of Urban Economics的学术投稿与评审技能，围绕JUE 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "城市经济学杂志空间识别"
+description_zh: "当空间识别成为《城市经济学杂志》（JUE）稿件瓶颈时，压力测试边界断点、shift-share 或 Bartik、历史或地理工具变量、地方政策 DiD 和迁移实验等设计，排查排序、溢出与空间自相关干扰。"
 examples_zh:
-  - 使用JUE 识别处理此任务
-  - 帮我将JUE 识别应用到当前项目中
+  - "我的 JUE 稿子用边界断点设计，审稿人质疑混杂因素不连续，帮我检查"
+  - "帮我评估 shift-share 工具的份额外生性并补空间自相关稳健标准误"
 ---
 
 # Spatial Identification (jue-identification)

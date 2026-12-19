@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ccs experiments for this task
   - Help me apply ccs experiments to my current project
-name_zh: "CCS 实验"
-description_zh: >-
-  CCS 实验：面向ACM CCS的学术投稿与评审技能，围绕CCS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 实验设计"
+description_zh: "设计或审查 ACM CCS 论文的攻击演示、防御评估、自适应攻击测试与安全测量：把每条安全主张对应到具体实验，检查基线、开销与成本报告、消融实验和自适应评估，目标是经得起对抗性程序委员会质疑而非只赢排行榜。"
 examples_zh:
-  - 使用CCS 实验处理此任务
-  - 帮我将CCS 实验应用到当前项目中
+  - "帮我审查这篇 CCS 投稿的攻击实验是否覆盖了自适应攻击基线"
+  - "防御开销只报了一个总数，按 CCS 审查标准还缺哪些实验？"
 ---
 
 # CCS Experiments

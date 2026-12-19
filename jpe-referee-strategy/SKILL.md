@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpe referee strategy for this task
   - Help me apply jpe referee strategy to my current project
-name_zh: "JPE 审稿策略"
-description_zh: >-
-  JPE 审稿策略：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPE 审稿人策略"
+description_zh: "在投 JPE 前做预演式体检，预判芝加哥风格审稿人会提出的价格理论、一般均衡与识别质疑，建立威胁清单并提前化解。"
 examples_zh:
-  - 使用JPE 审稿策略处理此任务
-  - 帮我将JPE 审稿策略应用到当前项目中
+  - "投 JPE 前帮我预判芝加哥审稿人会问的价格理论和均衡质疑"
+  - "帮我给 JPE 稿件做一次投稿前预演，列出可能被攻击的点"
 ---
 
 # Referee Strategy & Pre-Mortem (jpe-referee-strategy)

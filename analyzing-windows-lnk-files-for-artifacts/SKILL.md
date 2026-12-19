@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing windows lnk files for artifacts for this task
   - Help me apply analyzing windows lnk files for artifacts to my current project
-name_zh: "分析 Windows LNK 文件制品"
-description_zh: >-
-  分析 Windows LNK 文件制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows LNK 快捷方式取证"
+description_zh: "解析 Windows LNK 快捷方式文件，提取目标路径、MAC 时间戳、卷序列号和机器标识，用于还原最近访问文件、追踪快捷方式指向的移动介质或网络路径，以及构建 DFIR 时间线。"
 examples_zh:
-  - 使用分析 Windows LNK 文件制品处理此任务
-  - 帮我将分析 Windows LNK 文件制品应用到当前项目中
+  - "解析这台主机的 LNK 文件，看看快捷方式都指向了哪些网络共享和 U 盘路径"
+  - "从 LNK 文件里提取卷序列号和 MAC 时间戳来构建取证时间线"
 ---
 
 # Analyzing Windows LNK Files for Artifacts

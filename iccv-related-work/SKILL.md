@@ -16,11 +16,10 @@ examples:
   - Use iccv related work for this task
   - Help me apply iccv related work to my current project
 name_zh: "ICCV 相关工作"
-description_zh: >-
-  ICCV 相关工作：面向ICCV的学术投稿与评审技能，围绕ICCV 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 ICCV 论文放进文献坐标：处理两届 ICCV 之间积累的 CVPR 与 ECCV 论文，在三月截稿前后妥善处理同期预印本，遵守双盲自引和不得引用自己仓库的规定，并在 CVPR、ICCV、ECCV 三大视觉会议之间避免引文归属错误。"
 examples_zh:
-  - 使用ICCV 相关工作处理此任务
-  - 帮我将ICCV 相关工作应用到当前项目中
+  - "帮我检查 ICCV 的相关工作有没有漏掉上一届之后的 CVPR 和 ECCV 论文"
+  - "ICCV 双盲下我要引用自己之前的 CVPR 论文，措辞该怎么写"
 ---
 
 # ICCV Related Work

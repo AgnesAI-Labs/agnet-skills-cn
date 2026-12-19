@@ -15,12 +15,11 @@ tags:
 examples:
   - Use edbt artifact evaluation for this task
   - Help me apply edbt artifact evaluation to my current project
-name_zh: "EDBT 制品评估"
-description_zh: >-
-  EDBT 制品评估：面向EDBT的学术投稿与评审技能，围绕EDBT 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EDBT 产物评估"
+description_zh: "准备 EDBT 数据库系统论文的 artifact 与可复现包：系统论文审稿人最先检查的项、一键运行路径、固定负载与环境、OpenProceedings 开放获取记录的 DOI 归档，以及 Experiments & Analysis 稿件更高的要求。"
 examples_zh:
-  - 使用EDBT 制品评估处理此任务
-  - 帮我将EDBT 制品评估应用到当前项目中
+  - "帮我把 EDBT 论文的实验产物打包成审稿人一跑就能复现，并准备 DOI 归档"
+  - "EDBT 的 Experiments & Analysis 稿件对 artifact 要求更高，帮我检查还缺什么"
 ---
 
 # EDBT Artifact Evaluation

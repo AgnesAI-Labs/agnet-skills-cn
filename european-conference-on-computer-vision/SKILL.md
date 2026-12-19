@@ -16,12 +16,11 @@ tags:
 examples:
   - Use european conference on computer vision for this task
   - Help me apply european conference on computer vision to my current project
-name_zh: "欧洲会议计算机视觉"
-description_zh: >-
-  欧洲会议计算机视觉：面向计算机科学会议的学术投稿与评审技能，围绕欧洲会议计算机视觉提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECCV 会议匹配"
+description_zh: "对照欧洲计算机视觉会议 ECCV 的偏好检查稿件：在学习、几何、感知、生成与应用等方向上判断契合度、贡献立意与实验证据是否达标，并评估投稿周期和桌拒风险。"
 examples_zh:
-  - 使用欧洲会议计算机视觉处理此任务
-  - 帮我将欧洲会议计算机视觉应用到当前项目中
+  - "这篇三维视觉论文投 ECCV 有没有竞争力？"
+  - "按 ECCV 的要求检查我的实验和 ablation 够不够"
 ---
 
 # European Conference on Computer Vision (ECCV)

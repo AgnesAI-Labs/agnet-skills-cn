@@ -18,12 +18,11 @@ tags:
 examples:
   - Use deploying palo alto prisma access zero trust for this task
   - Help me apply deploying palo alto prisma access zero trust to my current project
-name_zh: "部署 Palo Alto Prisma 访问零信任"
-description_zh: >-
-  部署 Palo Alto Prisma 访问零信任：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Palo Alto Prisma Access 零信任"
+description_zh: "部署 Palo Alto Prisma Access 构建 SASE 零信任网络访问，配置 GlobalProtect、ZTNA Connector、安全策略与 Strata Cloud Manager 管理，整合 ZTNA、SWG、CASB 和 FWaaS。"
 examples_zh:
-  - 使用部署 Palo Alto Prisma 访问零信任处理此任务
-  - 帮我将部署 Palo Alto Prisma 访问零信任应用到当前项目中
+  - "帮我们把分支防火墙和 VPN 替换成 Prisma Access，配置 GlobalProtect 和 ZTNA Connector"
+  - "在 Strata Cloud Manager 里规划 Prisma Access 的移动用户和远程网络接入及安全策略"
 ---
 
 # Deploying Palo Alto Prisma Access Zero Trust

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aerj data analysis for this task
   - Help me apply aerj data analysis to my current project
-name_zh: "AERJ 数据分析"
-description_zh: >-
-  AERJ 数据分析：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志数据分析"
+description_zh: "规范《美国教育研究杂志》（AERJ）稿件的分析与结果报告：多层/HML 与增长模型、IRT/测量、准实验估计或质性编码，要求证据可靠、逻辑透明并符合 AERA 报告标准。"
 examples_zh:
-  - 使用AERJ 数据分析处理此任务
-  - 帮我将AERJ 数据分析应用到当前项目中
+  - "我的学生嵌套在学校数据该用多层模型怎么报告 ICC 和随机效应？"
+  - "审稿人质疑我的质性编码不够严谨，AERJ 数据分析部分该怎么写？"
 ---
 
 # Data Analysis (aerj-data-analysis)

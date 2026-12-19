@@ -16,12 +16,11 @@ tags:
 examples:
   - Use securing aws lambda execution roles for this task
   - Help me apply securing aws lambda execution roles to my current project
-name_zh: "加固 AWS Lambda 执行 ROLES"
-description_zh: >-
-  加固 AWS Lambda 执行 ROLES：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Lambda 执行角色加固"
+description_zh: "为新部署的 Lambda 函数编写最小权限 IAM 执行角色：限制策略资源、应用权限边界和资源策略，用 IAM Access Analyzer 验证并借 SCP 约束角色范围，适用于无服务器团队的角色模板。"
 examples_zh:
-  - 使用加固 AWS Lambda 执行 ROLES处理此任务
-  - 帮我将加固 AWS Lambda 执行 ROLES应用到当前项目中
+  - "这个 Lambda 的执行角色用了 AdministratorAccess，帮我改成最小权限策略"
+  - "根据 CloudTrail 里这个函数实际调用的 API，生成一个最小权限的 Lambda 执行角色"
 ---
 
 # Securing AWS Lambda Execution Roles

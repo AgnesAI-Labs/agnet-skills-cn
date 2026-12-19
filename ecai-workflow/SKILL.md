@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecai workflow for this task
   - Help me apply ecai workflow to my current project
-name_zh: "ECAI 工作流程"
-description_zh: >-
-  ECAI 工作流程：面向ECAI的学术投稿与评审技能，围绕ECAI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECAI 项目流程"
+description_zh: "从论文截稿倒排整个 ECAI 投稿周期：包括摘要注册、summary-reject 初筛、审稿回复窗口、录用通知和开放获取最终版，并区分独立 ECAI（FAIA/PAIS）与 IJCAI-ECAI 2026 联合会议两种流程。"
 examples_zh:
-  - 使用ECAI 工作流程处理此任务
-  - 帮我将ECAI 工作流程应用到当前项目中
+  - "帮我从 ECAI 的全文截稿日倒排一份完整投稿计划，包括摘要截止和 rebuttal 时间"
+  - "ECAI 2026 和往届独立 ECAI 的流程有什么不同？按这个差异给我排一下项目时间线"
 ---
 
 # ECAI Workflow

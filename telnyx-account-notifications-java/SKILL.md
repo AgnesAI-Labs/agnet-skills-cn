@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account notifications java for this task
   - Help me apply telnyx account notifications java to my current project
-name_zh: "Telnyx 账户通知 Java"
-description_zh: >-
-  Telnyx 账户通知 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户通知设置（Java）"
+description_zh: "通过 Telnyx Java SDK 管理账户通知设置：创建或更新通知渠道，为账单、用量等账户事件配置提醒。"
 examples_zh:
-  - 使用Telnyx 账户通知 Java处理此任务
-  - 帮我将Telnyx 账户通知 Java应用到当前项目中
+  - "用 Java SDK 配置 Telnyx 账户事件通知"
+  - "用 Java 更新现有通知渠道的接收地址"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

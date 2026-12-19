@@ -14,12 +14,11 @@ tags:
 examples:
   - Use naacl submission for this task
   - Help me apply naacl submission to my current project
-name_zh: "NAACL 投稿"
-description_zh: >-
-  NAACL 投稿：面向NAACL的学术投稿与评审技能，围绕NAACL 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NAACL 投稿检查"
+description_zh: "在把投 NAACL 的论文上传到 ARR 周期前做核查：确认所选周期能赶上下一届 NAACL、PDF 通过格式与匿名审查、OpenReview 表单上的每项声明经得起直接拒稿复核，并提醒 NAACL 并非每年举办。"
 examples_zh:
-  - 使用NAACL 投稿处理此任务
-  - 帮我将NAACL 投稿应用到当前项目中
+  - "我打算投 ARR 这个周期，还赶得上 NAACL 2027 的承诺截止吗？"
+  - "上传前帮我检查投 NAACL 的 PDF 匿名、页数和 OpenReview 声明"
 ---
 
 # NAACL Submission

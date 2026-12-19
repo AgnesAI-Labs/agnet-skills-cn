@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing uefi bootkit persistence for this task
   - Help me apply analyzing uefi bootkit persistence to my current project
-name_zh: "分析 UEFI 引导程序持久化"
-description_zh: >-
-  分析 UEFI 引导程序持久化：固件安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "UEFI Bootkit 持久化分析"
+description_zh: "用 chipsec 检查固件完整性，分析 UEFI bootkit 持久化手法，包括 SPI 闪存植入、ESP 修改、Secure Boot 绕过和 UEFI 变量篡改，并能识别 BlackLotus、LoJax、MoonBounce 等已知家族。"
 examples_zh:
-  - 使用分析 UEFI 引导程序持久化处理此任务
-  - 帮我将分析 UEFI 引导程序持久化应用到当前项目中
+  - "用 chipsec 检查这台机器的 SPI 闪存和 Secure Boot 状态有没有被 bootkit 篡改"
+  - "分析这段固件镜像，看是否带有 BlackLotus 或 MoonBounce 的痕迹"
 ---
 
 # Analyzing UEFI Bootkit Persistence

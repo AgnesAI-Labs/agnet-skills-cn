@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcp workflow for this task
   - Help me apply jcp workflow to my current project
-name_zh: "JCP 工作流程"
-description_zh: >-
-  JCP 工作流程：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志项目流程"
+description_zh: "决定下一步调用哪个 jcp 子技能，或为 Journal of Consumer Psychology 稿件把选题到审稿回复的工作按顺序排好；只承担路由，不替代各专项技能。"
 examples_zh:
-  - 使用JCP 工作流程处理此任务
-  - 帮我将JCP 工作流程应用到当前项目中
+  - "我这篇 JCP 稿件三个实验做完了，接下来按流程该做分析和图表吗？"
+  - "帮我按 Journal of Consumer Psychology 的要求排一下从选题到返修的技能顺序"
 ---
 
 # JCP Workflow Router (jcp-workflow)

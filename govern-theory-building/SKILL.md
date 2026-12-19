@@ -14,12 +14,11 @@ tags:
 examples:
   - Use govern theory building for this task
   - Help me apply govern theory building to my current project
-name_zh: "治理理论构建"
-description_zh: >-
-  治理理论构建：面向Governance Journal的学术投稿与评审技能，围绕治理理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 理论构建"
+description_zh: "围绕国家理论、制度理论、政策过程、官僚制、治理网络与问责理论，帮助 Governance 稿件搭建论证与理论贡献，要求概念界定扎实、结论能在不同案例间迁移；只构建论证，不负责实证检验。"
 examples_zh:
-  - 使用治理理论构建处理此任务
-  - 帮我将治理理论构建应用到当前项目中
+  - "我的 Governance 稿子理论部分只是罗列了三个治理概念，怎么搭出有贡献的分析框架？"
+  - "帮我论证这篇关于问责制度变迁的论文对治理理论的推进在哪里，写成 Governance 能接受的理论贡献"
 ---
 
 # Theory Building (govern-theory-building)

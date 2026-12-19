@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aas experiments for this task
   - Help me apply aas experiments to my current project
-name_zh: "AAS 实验"
-description_zh: >-
-  AAS 实验：面向ACTA Automatica Sinica的学术投稿与评审技能，围绕AAS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自动化学报实验与仿真设计"
+description_zh: "为《自动化学报》控制、自动化、机器人、模式识别方向稿件搭建证据链：从研究问题出发设计实验，选公平基线与对照，给出控制类稳定性/收敛性/鲁棒性分析和模式识别类指标与统计显著性，并规范消融、仿真与实物平台报告。"
 examples_zh:
-  - 使用AAS 实验处理此任务
-  - 帮我将AAS 实验应用到当前项目中
+  - "我的控制论文被质疑基线和调参不公平，帮我按自动化学报要求重写实验部分"
+  - "帮我设计控制律的稳定性证明加仿真实验，并补充消融和鲁棒性测试"
 ---
 
 # 《自动化学报》实验与仿真设计

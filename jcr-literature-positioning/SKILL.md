@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcr literature positioning for this task
   - Help me apply jcr literature positioning to my current project
-name_zh: "JCR 文献定位"
-description_zh: >-
-  JCR 文献定位：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志文献定位"
+description_zh: "把 Journal of Consumer Research 稿件放进跨学科的消费者研究对话中：用问题化而非找空白的方式切入，并说明本文与 JCP、JMR、JM 以及心理学、社会学等学科刊物的区别。"
 examples_zh:
-  - 使用JCR 文献定位处理此任务
-  - 帮我将JCR 文献定位应用到当前项目中
+  - "审稿人说看不到我在跟哪场学术对话，帮我按 Journal of Consumer Research 的方式重写文献定位"
+  - "这篇消费文化研究横跨社会学和人类学，怎么在 JCR 引言里把对话线搭建起来？"
 ---
 
 # Literature Positioning (jcr-literature-positioning)

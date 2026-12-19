@@ -16,11 +16,10 @@ examples:
   - Use icdt review process for this task
   - Help me apply icdt review process to my current project
 name_zh: "ICDT 审稿流程"
-description_zh: >-
-  ICDT 审稿流程：面向ICDT的学术投稿与评审技能，围绕ICDT 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解读 ICDT 的评审流程：每年两个投稿周期、首轮 Accept/Revise/Reject 的修改选项、2024 年起匿名评审、跨周期重投限制、数据库理论程序委员会对证明正确性的严格审查，以及它与 PODS 和同期 EDBT 系统赛道的差异。"
 examples_zh:
-  - 使用ICDT 审稿流程处理此任务
-  - 帮我将ICDT 审稿流程应用到当前项目中
+  - "ICDT 一年有两次投稿周期，我的工作该投哪一轮？"
+  - "ICDT 和 PODS 在审稿和出版上有什么区别？"
 ---
 
 # ICDT Review Process

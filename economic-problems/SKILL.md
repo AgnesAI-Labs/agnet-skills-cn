@@ -14,12 +14,11 @@ tags:
 examples:
   - Use economic problems for this task
   - Help me apply economic problems to my current project
-name_zh: "经济 Problems"
-description_zh: >-
-  经济 Problems：面向中文社会科学期刊的学术投稿与评审技能，围绕经济 Problems提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济问题投稿定位"
+description_zh: "帮助判断中文经济管理稿件是否适合投《经济问题》：覆盖区域经济、财政金融、产业发展等方向，核对不收审稿费版面费的政策、约两个月无回复可另投的审稿周期，以及摘要格式和高频拒稿风险。"
 examples_zh:
-  - 使用经济 Problems处理此任务
-  - 帮我将经济 Problems应用到当前项目中
+  - "我这篇山西区域产业政策的论文适不适合投《经济问题》？"
+  - "按《经济问题》的投稿须知检查稿件，并确认它的收费和审稿周期规定"
 ---
 
 # 《经济问题》投稿（economic-problems）

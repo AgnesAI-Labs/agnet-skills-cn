@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vldb camera ready for this task
   - Help me apply vldb camera ready to my current project
-name_zh: "VLDB 终稿准备"
-description_zh: >-
-  VLDB 终稿准备：面向VLDB的学术投稿与评审技能，围绕VLDB 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "VLDB 最终版准备"
+description_zh: "制作录用 PVLDB 论文的最终版：按对应卷的模板排版、满足 PDF/A 合规与字体嵌入、达到图表可读性下限、写好可用性段落和产物链接，完成论文集文件命名与版权步骤，并规划在对应 VLDB 会议上的报告。"
 examples_zh:
-  - 使用VLDB 终稿准备处理此任务
-  - 帮我将VLDB 终稿准备应用到当前项目中
+  - "PVLDB 接收了，帮我检查卷模板、PDF/A 合规和图表可读性"
+  - "VLDB 最终版的论文集文件命名和版权步骤有哪些要求？"
 ---
 
 # VLDB Camera Ready

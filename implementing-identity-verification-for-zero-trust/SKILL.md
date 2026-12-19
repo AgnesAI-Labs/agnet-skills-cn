@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing identity verification for zero trust for this task
   - Help me apply implementing identity verification for zero trust to my current project
-name_zh: "实施身份验证零信任"
-description_zh: >-
-  实施身份验证零信任：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "零信任身份验证"
+description_zh: "以 FIDO2/WebAuthn 抗钓鱼 MFA、基于风险的条件访问和身份治理实现持续、自适应风险的身份验证，对齐 NIST SP 800-207 与 CISA 零信任成熟度模型的身份支柱。"
 examples_zh:
-  - 使用实施身份验证零信任处理此任务
-  - 帮我将实施身份验证零信任应用到当前项目中
+  - "按 NIST SP 800-207 给核心系统设计抗钓鱼 MFA 加风险自适应的登录验证"
+  - "把设备态势、行为异常和登录位置都纳入身份验证决策，怎么落地？"
 ---
 
 # Implementing Identity Verification for Zero Trust

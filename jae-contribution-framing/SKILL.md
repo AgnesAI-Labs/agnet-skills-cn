@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jae contribution framing for this task
   - Help me apply jae contribution framing to my current project
-name_zh: "JAE 贡献定位"
-description_zh: >-
-  JAE 贡献定位：面向Journal of Accounting and Economics的学术投稿与评审技能，围绕JAE 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计与经济学杂志》贡献凝练"
+description_zh: "为《会计与经济学杂志》（JAE）稿件提炼贡献，明确论文揭示了会计在经济中的作用（信息含量、契约、披露、准则）中的什么新认识，并说明基于经济学的实证结果如何超越单纯的增量相关。"
 examples_zh:
-  - 使用JAE 贡献定位处理此任务
-  - 帮我将JAE 贡献定位应用到当前项目中
+  - "我的 JAE 论文结果有了，但说不清对会计和经济学到底贡献在哪，帮我重写贡献段"
+  - "审稿人说我的贡献只是在新样本里重复已知结果，帮我把 JAE 贡献表述改得站得住脚"
 ---
 
 # Contribution Framing for JAE (jae-contribution-framing)

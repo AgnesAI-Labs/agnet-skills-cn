@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeea robustness for this task
   - Help me apply jeea robustness to my current project
-name_zh: "JEEA 稳健性"
-description_zh: >-
-  JEEA 稳健性：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志稳健性检验"
+description_zh: "围绕《欧洲经济学会杂志》审稿人真正担心的威胁来组织主结果的稳健性检验，涵盖设定、样本、统计推断（如聚类与同方差假设）以及理论模型假设的扰动，并用标准误或置信集报告。"
 examples_zh:
-  - 使用JEEA 稳健性处理此任务
-  - 帮我将JEEA 稳健性应用到当前项目中
+  - "我的主结果一换设定就变号，帮我按 JEEA 审稿人的思路设计稳健性检验"
+  - "这些稳健性表格堆了一堆却说不清逻辑，帮我按威胁重新组织"
 ---
 
 # Robustness (jeea-robustness)

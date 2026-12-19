@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing ransomware kill switch detection for this task
   - Help me apply implementing ransomware kill switch detection to my current project
-name_zh: "实施勒索软件 KILL Switch 检测"
-description_zh: >-
-  实施勒索软件 KILL Switch 检测：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件终止开关检测"
+description_zh: "分析勒索软件样本的终止开关机制，如互斥锁执行守卫、域名型开关（类似 WannaCry）和注册表终止检查，并实施互斥锁占用（vaccination）和域名监控，在恶意代码运行前阻断其加密行为。"
 examples_zh:
-  - 使用实施勒索软件 KILL Switch 检测处理此任务
-  - 帮我将实施勒索软件 KILL Switch 检测应用到当前项目中
+  - "分析这个勒索软件样本有没有互斥锁或域名型 kill switch，并提取开关信息"
+  - "在终端上部署互斥锁占用和域名监控，阻止已知勒索家族运行"
 ---
 
 # Implementing Ransomware Kill Switch Detection

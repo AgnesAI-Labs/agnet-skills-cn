@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeea identification for this task
   - Help me apply jeea identification to my current project
-name_zh: "JEEA 识别"
-description_zh: >-
-  JEEA 识别：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志识别策略"
+description_zh: "《欧洲经济学会杂志》（JEEA）稿件的识别论证成为瓶颈时，检验实证设计的因果识别、结构模型的参数识别或理论结果所依赖的假设，按该刊面向广泛读者的标准在定稿图表前做压力测试。"
 examples_zh:
-  - 使用JEEA 识别处理此任务
-  - 帮我将JEEA 识别应用到当前项目中
+  - "我的双重差分用了交错处理时点，帮我按 JEEA 标准检验识别策略"
+  - "结构模型的参数到底靠数据里什么识别出来，帮我梳理并回应审稿人"
 ---
 
 # Identification Strategy (jeea-identification)

@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm siggraph symposium on interactive 3d graphics and games for this task
   - Help me apply acm siggraph symposium on interactive 3d graphics and games to my current project
-name_zh: "ACM Siggraph 研讨会交互 3d 图形游戏"
-description_zh: >-
-  ACM Siggraph 研讨会交互 3d 图形游戏：面向计算机科学会议的学术投稿与评审技能，围绕ACM Siggraph 研讨会交互 3d 图形游戏提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGGRAPH I3D 会议匹配"
+description_zh: "判断交互式三维图形与游戏方向的稿件是否适合投 ACM SIGGRAPH I3D：覆盖实时渲染、游戏、GPU 算法与视觉仿真等主题，并给出定位框定、证据门槛、投稿周期核查、审稿回复姿态和直接拒稿风险。"
 examples_zh:
-  - 使用ACM Siggraph 研讨会交互 3d 图形游戏处理此任务
-  - 帮我将ACM Siggraph 研讨会交互 3d 图形游戏应用到当前项目中
+  - "我这篇实时全局光照的稿子适合投 I3D 还是 SIGGRAPH？"
+  - "按 I3D 的标准看看我的交互式渲染论文还差哪些证据"
 ---
 
 # ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (I3D)

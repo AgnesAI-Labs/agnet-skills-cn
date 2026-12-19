@@ -15,12 +15,11 @@ tags:
 examples:
   - Use prl scope fit for this task
   - Help me apply prl scope fit to my current project
-name_zh: "PRL SCOPE 契合"
-description_zh: >-
-  PRL SCOPE 契合：面向Physical Review Letters的学术投稿与评审技能，围绕PRL SCOPE 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报期刊匹配"
+description_zh: "判断一项物理成果能否通过 Physical Review Letters（PRL）的「重要性与广泛兴趣」双重门槛，还是应投 Physical Review A–E 或 Physical Review Research：技能围绕结论是否实质推进领域、非本子领域物理学家是否关心来做选刊诊断。只判断期刊契合度，不撰写或框定结果。"
 examples_zh:
-  - 使用PRL SCOPE 契合处理此任务
-  - 帮我将PRL SCOPE 契合应用到当前项目中
+  - "我这个凝聚态结果够不够 PRL 的重要性与广泛兴趣门槛，还是该投 PRB"
+  - "帮我评估这篇物理评论快报备选稿件的广泛性，并提出若改投 PR Research 该怎么调整"
 ---
 
 # PRL Scope Fit (prl-scope-fit)

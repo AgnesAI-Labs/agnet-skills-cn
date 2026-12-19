@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aos submission for this task
   - Help me apply aos submission to my current project
-name_zh: "AOS 投稿"
-description_zh: >-
-  AOS 投稿：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会投稿检查"
+description_zh: "在通过 Editorial Manager 向《会计、组织与社会》提交前做最终检查：匿名稿件、单独标题页、声明文件，以及 Elsevier 的利益冲突、AI 使用与伦理政策和开放获取选择，确认材料是否齐备合规。"
 examples_zh:
-  - 使用AOS 投稿处理此任务
-  - 帮我将AOS 投稿应用到当前项目中
+  - "这周要投 AOS，帮我按 Editorial Manager 的要求核对匿名稿件和标题页材料"
+  - "AOS 的竞争利益声明、AI 使用声明和开放获取选项该怎么选？"
 ---
 
 # Pre-Submission Preflight (aos-submission)

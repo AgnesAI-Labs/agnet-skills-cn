@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cement and concrete research for this task
   - Help me apply cement and concrete research to my current project
-name_zh: "Cement Concrete 研究"
-description_zh: >-
-  Cement Concrete 研究：面向工程与技术期刊的学术投稿与评审技能，围绕Cement Concrete 研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "水泥与混凝土研究期刊定位"
+description_zh: "判断水泥基材料稿件是否适合 Cement and Concrete Research：解读该刊的材料科学定位、机制与表征并重的门槛、与配合比优化类研究的区别、表征严谨性、行文体例、官方投稿复核及桌拒判据。"
 examples_zh:
-  - 使用Cement Concrete 研究处理此任务
-  - 帮我将Cement Concrete 研究应用到当前项目中
+  - "我的水泥水化机理稿件适合投 Cement and Concrete Research 吗？"
+  - "帮我按该刊要求补强表征部分的论证，别写成配合比优化报告"
 ---
 
 # Cement and Concrete Research (cement-and-concrete-research)

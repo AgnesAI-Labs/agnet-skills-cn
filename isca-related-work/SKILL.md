@@ -16,11 +16,10 @@ examples:
   - Use isca related work for this task
   - Help me apply isca related work to my current project
 name_zh: "ISCA 相关工作"
-description_zh: >-
-  ISCA 相关工作：面向ISCA的学术投稿与评审技能，围绕ISCA 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 ISCA 投稿放到数十年的体系结构文献中定位：在 ACM DL、IEEE Xplore 和 dblp 三个目录交叉检索，按机制而不是指标差异说明区别，在双盲规则下处理自引和 arXiv 预印本，并利用 ISCA 不限制参考文献页数的优势。"
 examples_zh:
-  - 使用ISCA 相关工作处理此任务
-  - 帮我将ISCA 相关工作应用到当前项目中
+  - "帮我遍查 ISCA 论文的先前工作，重点找同名机制在早年会议里的版本"
+  - "ISCA 参考文献不限页数，帮我把相关工作的机制差异写得更完整"
 ---
 
 # ISCA Related Work

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aos rebuttal for this task
   - Help me apply aos rebuttal to my current project
-name_zh: "AOS 审稿回复"
-description_zh: >-
-  AOS 审稿回复：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会审稿回复"
+description_zh: "收到《会计、组织与社会》的修回（R&R）决定后，规划可能涉及重新编码田野资料、补充实验条件或深化理论的修订，并针对跨学科审稿人起草逐条回复信；适合用编辑信理清主次、协调立场不同的审稿意见，不跑新分析也不做投稿前检查。"
 examples_zh:
-  - 使用AOS 审稿回复处理此任务
-  - 帮我将AOS 审稿回复应用到当前项目中
+  - "AOS 给了 R&R，三位审稿人一个要补田野证据一个要深化理论，帮我排修订计划并写逐条回复"
+  - "编辑信说理论贡献不够，AOS 的回复信该怎么组织才算回应到位？"
 ---
 
 # R&R Rebuttal (aos-rebuttal)

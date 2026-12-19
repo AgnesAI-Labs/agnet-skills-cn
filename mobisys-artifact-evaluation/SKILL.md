@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobisys artifact evaluation for this task
   - Help me apply mobisys artifact evaluation to my current project
-name_zh: "Mobisys 制品评估"
-description_zh: >-
-  Mobisys 制品评估：面向MobiSys的学术投稿与评审技能，围绕Mobisys 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 产物评估"
+description_zh: "按 MobiSys 产物评估委员会的要求打包 artifact：在三枚独立 ACM 徽章（Available、Evaluated-Functional、Results Reproduced）中选择目标，编写单盲 AEC 能在自己的机器上运行的工作流脚本，并为缺少同款手机、可穿戴设备或板卡的评审提供替代路径。"
 examples_zh:
-  - 使用Mobisys 制品评估处理此任务
-  - 帮我将Mobisys 制品评估应用到当前项目中
+  - "MobiSys 录用了，帮我写一套 artifact evaluation 能在自己机器上跑的 workflow 脚本"
+  - "评审没有我们用的那块开发板，帮我设计一个不依赖特定硬件的 artifact 复现路径"
 ---
 
 # MobiSys Artifact Evaluation

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wp workflow for this task
   - Help me apply wp workflow to my current project
-name_zh: "WP 工作流程"
-description_zh: >-
-  WP 工作流程：面向World Politics的学术投稿与评审技能，围绕WP 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治项目流程"
+description_zh: "《世界政治》投稿的总入口，按稿件所处生命周期阶段以及做研究论文还是评论文章，路由到相应子技能，并首先确认问题能跨越案例或体系。"
 examples_zh:
-  - 使用WP 工作流程处理此任务
-  - 帮我将WP 工作流程应用到当前项目中
+  - "我想投 World Politics，现在在选题阶段，该从哪个技能开始"
+  - "收到世界政治的修改重投信了，帮我查下一步该用哪个技能"
 ---
 
 # World Politics Workflow Router (wp-workflow)

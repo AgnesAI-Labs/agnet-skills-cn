@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chi review process for this task
   - Help me apply chi review process to my current project
-name_zh: "CHI 审稿流程"
-description_zh: >-
-  CHI 审稿流程：面向CHI的学术投稿与评审技能，围绕CHI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 审稿流程"
+description_zh: "解读 ACM CHI Papers 的审稿流水线：领域主席、子社区主席与外审的分工，基于 descriptor 的审稿人匹配，A/ARR/RR/RRX/X 推荐量表，桌拒与 rubric 辅助筛选，小修/大修之分和第二轮录用决定，以及各阶段对作者意味着什么。"
 examples_zh:
-  - 使用CHI 审稿流程处理此任务
-  - 帮我将CHI 审稿流程应用到当前项目中
+  - "CHI 的 ARR 和 RRX 推荐分别代表什么，帮我解读这轮审稿意见"
+  - "CHI 两轮审稿和四周大修窗口具体怎么走？"
 ---
 
 # CHI Review Process

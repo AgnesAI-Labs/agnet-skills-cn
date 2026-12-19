@@ -15,11 +15,10 @@ examples:
   - Use isr writing style for this task
   - Help me apply isr writing style to my current project
 name_zh: "ISR 写作风格"
-description_zh: >-
-  ISR 写作风格：面向Information Systems Research的学术投稿与评审技能，围绕ISR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "润色 ISR 稿件的文字、结构、摘要和符号：把 IS 贡献前置，面向社会技术与跨学科读者写作，控制 300 词摘要并保持双匿名正文，遵循 INFORMS 作者-年份引用格式；仅适合贡献与识别、证明已定型后的收尾阶段。"
 examples_zh:
-  - 使用ISR 写作风格处理此任务
-  - 帮我将ISR 写作风格应用到当前项目中
+  - "帮我按 ISR 的风格重写摘要和引言，把 IS 贡献放到最前面"
+  - "解析模型的符号前后不一致，帮我把 ISR 最终稿的符号和行文统一一遍"
 ---
 
 # Writing Style (isr-writing-style)

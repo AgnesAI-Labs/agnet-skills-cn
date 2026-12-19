@@ -14,12 +14,11 @@ tags:
 examples:
   - Use recsys reproducibility for this task
   - Help me apply recsys reproducibility to my current project
-name_zh: "Recsys 可复现性"
-description_zh: >-
-  Recsys 可复现性：面向RecSys的学术投稿与评审技能，围绕Recsys 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 可复现性"
+description_zh: "提升 ACM RecSys 论文可复现性或准备其 Reproducibility Track 投稿：锁定数据集版本与划分、在等预算下调优基线、报告随机种子和方差、避免采样指标失真，并帮助按“复现、反驳或重新界定”的思路组织复现研究及诚实的分歧分析。"
 examples_zh:
-  - 使用Recsys 可复现性处理此任务
-  - 帮我将Recsys 可复现性应用到当前项目中
+  - "我想投 RecSys Reproducibility Track，帮我规划复现研究的设计和分歧分析"
+  - "审稿人怀疑我的 MovieLens 结果可复现，帮我检查数据版本、划分和随机种子"
 ---
 
 # RecSys Reproducibility

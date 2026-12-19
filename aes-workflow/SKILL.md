@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aes workflow for this task
   - Help me apply aes workflow to my current project
-name_zh: "AES 工作流程"
-description_zh: >-
-  AES 工作流程：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报项目流程"
+description_zh: "《电子学报》投稿的全流程总控：把选题、文献综述、实验设计、可复现性、写作、附录、图表、投稿、双盲外审、修回、录用校样到出版串成时间线，指明各阶段对应技能与关键时限。"
 examples_zh:
-  - 使用AES 工作流程处理此任务
-  - 帮我将AES 工作流程应用到当前项目中
+  - "刚准备投《电子学报》，帮我按全流程列出从选题到校样的时间安排"
+  - "这时候该准备投稿还是先补实验？按《电子学报》流程帮我定位"
 ---
 
 # 《电子学报》投稿全流程编排

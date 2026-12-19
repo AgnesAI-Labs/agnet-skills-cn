@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmgmt literature positioning for this task
   - Help me apply jmgmt literature positioning to my current project
-name_zh: "JMGMT 文献定位"
-description_zh: >-
-  JMGMT 文献定位：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志文献定位"
+description_zh: "锁定《管理学杂志》（Journal of Management，JOM）稿件的文献缺口与对话对象，明确它相对于 AMJ、SMJ、JMS、Organization Science 等姊妹刊的差异，讲清本文在哪个理论对话中做出了增量贡献。"
 examples_zh:
-  - 使用JMGMT 文献定位处理此任务
-  - 帮我将JMGMT 文献定位应用到当前项目中
+  - "帮我在引言里点明这篇论文要加入的 JOM 理论对话，而不是泛泛综述"
+  - "审稿人说我的贡献是增量的，怎么对比 AMJ 和 SMJ 的已发表文献来定位缺口？"
 ---
 
 # Literature Positioning (jmgmt-literature-positioning)

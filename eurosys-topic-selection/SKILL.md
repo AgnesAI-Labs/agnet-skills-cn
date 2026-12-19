@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eurosys topic selection for this task
   - Help me apply eurosys topic selection to my current project
-name_zh: "Eurosys 选题定位"
-description_zh: >-
-  Eurosys 选题定位：面向EuroSys的学术投稿与评审技能，围绕Eurosys 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 选题定位"
+description_zh: "判断系统类项目是否适合投 ACM SIGOPS 欧洲旗舰会议 EuroSys，覆盖操作系统、分布式系统、存储、云、虚拟化、安全与机器学习系统，并权衡是否改投 SOSP、OSDI、NSDI、ASPLOS、ATC、FAST 或 SoCC。"
 examples_zh:
-  - 使用Eurosys 选题定位处理此任务
-  - 帮我将Eurosys 选题定位应用到当前项目中
+  - "我这个系统项目投 EuroSys 还是 OSDI 更合适？"
+  - "EuroSys 和 ATC 的定位差别是什么，我的论文算哪边？"
 ---
 
 # EuroSys Topic Selection

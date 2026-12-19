@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rof writing style for this task
   - Help me apply rof writing style to my current project
-name_zh: "ROF 写作风格"
-description_zh: >-
-  ROF 写作风格：面向Review of Finance的学术投稿与评审技能，围绕ROF 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoF 金融评论写作风格"
+description_zh: "按《金融评论》（RoF）的要求打磨稿件：150 词摘要、双盲措辞、Chicago 参考文献体例、一阶金融问题导向的表述，并在 60 页总上限和两轮审稿节奏内组织行文。"
 examples_zh:
-  - 使用ROF 写作风格处理此任务
-  - 帮我将ROF 写作风格应用到当前项目中
+  - "帮我按 RoF 要求把摘要压到 150 词并突出发现"
+  - "RoF 稿子的引言和参考文献要按 Chicago 体例改，帮我回调"
 ---
 
 # Review of Finance Writing Style

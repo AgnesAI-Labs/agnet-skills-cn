@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jms literature positioning for this task
   - Help me apply jms literature positioning to my current project
-name_zh: "JMS 文献定位"
-description_zh: >-
-  JMS 文献定位：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志文献定位"
+description_zh: "定位《管理研究杂志》（JMS）稿件在有名字的理论对话中的位置，说明它到底在推进哪场争论。针对按时间罗列文献的“驼队式”综述和“我们首次提出”式的过度包装给出改写方向，让不同子领域的审稿人都认同归属。"
 examples_zh:
-  - 使用JMS 文献定位处理此任务
-  - 帮我将JMS 文献定位应用到当前项目中
+  - "审稿人说我的文献综述像按时间排的流水账，帮我改成有针对性的对话定位"
+  - "两个子领域的审稿人对这篇文章该归入哪个文献争议不下，怎么在定位里兼顾"
 ---
 
 # Literature Positioning (jms-literature-positioning)

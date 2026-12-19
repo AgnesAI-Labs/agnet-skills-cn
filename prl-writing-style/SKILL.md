@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prl writing style for this task
   - Help me apply prl writing style to my current project
-name_zh: "PRL 写作风格"
-description_zh: >-
-  PRL 写作风格：面向Physical Review Letters的学术投稿与评审技能，围绕PRL 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报写作风格"
+description_zh: "按 APS 评论规范打磨 Physical Review Letters（PRL）正文：简洁直接、符号首次出现即定义且全文一致、主动语态优先，让非本子领域的物理学家也能读懂。属于后期语言润色，不重构结论，也不负责篇幅预算。"
 examples_zh:
-  - 使用PRL 写作风格处理此任务
-  - 帮我将PRL 写作风格应用到当前项目中
+  - "帮我润色这篇 PRL 正文，统一符号记号并去掉冗长的被动句"
+  - "这段物理评论快报的引言写得太绕，帮我改得简洁直接、让外领域读者也能跟上"
 ---
 
 # PRL Writing Style (prl-writing-style)

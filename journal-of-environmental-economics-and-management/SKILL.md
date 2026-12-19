@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of environmental economics and management for this task
   - Help me apply journal of environmental economics and management to my current project
-name_zh: "期刊环境经济与管理"
-description_zh: >-
-  期刊环境经济与管理：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊环境经济与管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JEEM 环境经济与管理期刊匹配"
+description_zh: "判断环境经济学、资源经济学与气候能源政策类稿件能否达到 JEEM（环境经济与管理杂志）的发表标准，围绕外部性、估值、识别策略与结构模型给出框定建议、文风要求和投稿前自查重点。"
 examples_zh:
-  - 使用期刊环境经济与管理处理此任务
-  - 帮我将期刊环境经济与管理应用到当前项目中
+  - "这篇关于碳税与外部性的环境经济稿能投 JEEM 吗？"
+  - "按 JEEM 的口径检查识别策略和方法证据是不是够强"
 ---
 
 # Journal of Environmental Economics and Management (journal-of-environmental-economics-and-management)

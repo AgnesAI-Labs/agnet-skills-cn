@@ -15,12 +15,11 @@ tags:
 examples:
   - Use red data analysis for this task
   - Help me apply red data analysis to my current project
-name_zh: "红队数据分析"
-description_zh: >-
-  红队数据分析：面向Review of Economic Dynamics的学术投稿与评审技能，围绕红队数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RED 经济动态评论数据分析"
+description_zh: "构建或审查《经济动态评论》（RED）稿件背后的定量分析：涵盖校准、矩匹配、结构估计和动态模型的数值求解规范，以及 RED 代码优先文化要求的可复现计算；纯理论论文则侧重数值示例与可复现性。适合整理模型拟合和计算流程时使用。"
 examples_zh:
-  - 使用红队数据分析处理此任务
-  - 帮我将红队数据分析应用到当前项目中
+  - "帮我检查 RED 论文的校准表和矩匹配过程，参数来源有没有交代清楚"
+  - "我的动态模型数值求解结果不可复现，帮我按 RED 的代码优先要求整理计算流程"
 ---
 
 # Quantitative Analysis for RED (red-data-analysis)

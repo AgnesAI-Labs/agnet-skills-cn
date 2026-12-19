@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mlsys supplementary for this task
   - Help me apply mlsys supplementary to my current project
-name_zh: "MLSYS 补充材料"
-description_zh: >-
-  MLSYS 补充材料：面向MLSys的学术投稿与评审技能，围绕MLSYS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 补充材料"
+description_zh: "决定 MLSys 投稿的哪些内容放 10 页正文、哪些放可无限长但评审没有义务阅读的独立附录：配置、trace、扩展结果和匿名代码指针该如何组织，并确保 research track 的补充材料保持盲化。"
 examples_zh:
-  - 使用MLSYS 补充材料处理此任务
-  - 帮我将MLSYS 补充材料应用到当前项目中
+  - "哪些内容该放进 MLSys 的 10 页正文、哪些丢进附录？帮我按审稿人会不会读来划分"
+  - "帮我整理 MLSys 附录里的配置文件和 trace，并检查有没有泄露身份的信息"
 ---
 
 # MLSys Supplementary

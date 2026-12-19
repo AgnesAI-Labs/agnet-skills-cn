@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting email account compromise for this task
   - Help me apply detecting email account compromise to my current project
-name_zh: "检测邮件账户失陷"
-description_zh: >-
-  检测邮件账户失陷：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "邮箱账户失陷检测"
+description_zh: "分析 O365 统一审计日志和 Azure AD 登录日志，通过不可能旅行、收件箱规则创建与删除、外部转发规则、异常 Microsoft Graph API 访问或 OAuth 令牌使用，发现被入侵的 O365 和 Google Workspace 邮箱账户。"
 examples_zh:
-  - 使用检测邮件账户失陷处理此任务
-  - 帮我将检测邮件账户失陷应用到当前项目中
+  - "检查 O365 审计日志里有没有账号创建了隐藏的收件箱转发规则"
+  - "排查 Azure AD 登录日志里的不可能旅行和异常 OAuth 令牌使用"
 ---
 # Detecting Email Account Compromise
 

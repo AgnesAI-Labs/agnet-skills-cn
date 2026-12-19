@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asq tables figures for this task
   - Help me apply asq tables figures to my current project
-name_zh: "ASQ 表格与图表"
-description_zh: >-
-  ASQ 表格与图表：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊图表制作"
+description_zh: "设计并打磨 Administrative Science Quarterly 稿件的图表与附录，包括定性数据结构和数据到理论对照表、过程模型图，以及定量结果表的精简呈现。"
 examples_zh:
-  - 使用ASQ 表格与图表处理此任务
-  - 帮我将ASQ 表格与图表应用到当前项目中
+  - "帮我给 ASQ 定性论文画一张数据结构和数据到理论对照表"
+  - "ASQ 定量表格太满，怎样精简才能突出核心结果？"
 ---
 
 # Tables & Figures (asq-tables-figures)

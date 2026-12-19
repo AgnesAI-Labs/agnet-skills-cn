@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jppm methods for this task
   - Help me apply jppm methods to my current project
-name_zh: "JPPM 方法"
-description_zh: >-
-  JPPM 方法：面向Journal of Public Policy and Marketing的学术投稿与评审技能，围绕JPPM 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共政策与营销杂志研究设计"
+description_zh: "为 JPP&M 稿件选择和设计证据方案：政策情境写实的实验、DiD/RDD/合成控制等准实验评估、调查、田野数据或元分析，强调刺激材料与样本要贴合真实政策。负责研究设计，不负责估计结果。"
 examples_zh:
-  - 使用JPPM 方法处理此任务
-  - 帮我将JPPM 方法应用到当前项目中
+  - "我的标签披露实验刺激物太理想化，帮我改成政策真能实施的样子"
+  - "这项政策刚落地，帮我设计一个可行的准实验评估方案投 JPP&M"
 ---
 
 # Methods & Evaluation Design (jppm-methods)

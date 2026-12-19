@@ -16,12 +16,11 @@ tags:
 examples:
   - Use abusing shadow credentials for privesc for this task
   - Help me apply abusing shadow credentials for privesc to my current project
-name_zh: "Abusing 影子凭据 Privesc"
-description_zh: >-
-  Abusing 影子凭据 Privesc：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AD 影子凭据提权"
+description_zh: "利用 pyWhisker、Whisker 或 Certipy 向 Active Directory 对象的 msDS-KeyCredentialLink 写入攻击者公钥（Shadow Credentials），再通过 PKINIT 认证恢复目标 NT 哈希而无需重置密码。当 BloodHound 显示对目标有 GenericWrite、GenericAll 或 AddKeyCredentialLink 权限时，可替代 ForceChangePassword 实现更隐蔽的账号接管。"
 examples_zh:
-  - 使用Abusing 影子凭据 Privesc处理此任务
-  - 帮我将Abusing 影子凭据 Privesc应用到当前项目中
+  - "BloodHound 显示我对 Domain Admins 组有 GenericWrite，用 pyWhisker 写影子凭据拿 NT 哈希"
+  - "用 Certipy 往目标账号的 msDS-KeyCredentialLink 添加证书并尝试 PKINIT 认证"
 ---
 # Abusing Shadow Credentials for Privilege Escalation
 

@@ -13,12 +13,11 @@ tags:
 examples:
   - Use robocup for this task
   - Help me apply robocup to my current project
-name_zh: "Robocup 技能"
-description_zh: >-
-  Robocup 技能：面向计算机科学会议的学术投稿与评审技能，围绕Robocup 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoboCup 机器人竞赛会议匹配"
+description_zh: "判断计算机与机器人学稿件是否适合 RoboCup Symposium：聚焦机器人足球、救援、服务机器人、具身智能基准与多智能体研究，评估会议契合、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
-  - 使用Robocup 技能处理此任务
-  - 帮我将Robocup 技能应用到当前项目中
+  - "这篇机器人足球多智能体论文适不适合投 RoboCup Symposium？"
+  - "帮我对照 RoboCup 的录用偏好评估稿件并给出改投建议"
 ---
 
 # RoboCup Symposium (RoboCup)

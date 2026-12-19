@@ -14,12 +14,11 @@ tags:
 examples:
   - Use interspeech writing style for this task
   - Help me apply interspeech writing style to my current project
-name_zh: "Interspeech 写作风格"
-description_zh: >-
-  Interspeech 写作风格：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 写作风格"
+description_zh: "把 INTERSPEECH 论文压缩进四页正文：写好摘要与 index terms，面向科学与工程混合读者以任务为先，节制使用图表，用一句话交代协议以保住严谨性，并在不削弱声明的条件下删减页面。"
 examples_zh:
-  - 使用Interspeech 写作风格处理此任务
-  - 帮我将Interspeech 写作风格应用到当前项目中
+  - "帮我把 INTERSPEECH 论文压进四页，同时保留实验协议和关键数字"
+  - "INTERSPEECH 的摘要和 index terms 怎么写才能让审稿人一眼抓住任务和贡献？"
 ---
 
 # INTERSPEECH Writing Style

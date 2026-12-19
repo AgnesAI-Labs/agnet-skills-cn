@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for dns based persistence for this task
   - Help me apply hunting for dns based persistence to my current project
-name_zh: "排查 DNS 基于持久化"
-description_zh: >-
-  排查 DNS 基于持久化：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DNS 持久化机制狩猎"
+description_zh: "借助 SecurityTrails 被动 DNS 历史、Route53/Azure DNS/Cloudflare 审计日志和区域传送分析，检测 DNS 劫持、悬空 CNAME 导致的子域接管、通配符 DNS 滥用以及未授权的 NS 委派变更等 DNS 持久化机制。"
 examples_zh:
-  - 使用排查 DNS 基于持久化处理此任务
-  - 帮我将排查 DNS 基于持久化应用到当前项目中
+  - "用 SecurityTrails 的被动 DNS 历史检查这个域有没有悬空 CNAME 导致子域接管"
+  - "审计 Cloudflare 和 Route53 的 DNS 变更日志，看看有没有未授权的 NS 委派修改"
 ---
 
 # Hunting for DNS-based Persistence

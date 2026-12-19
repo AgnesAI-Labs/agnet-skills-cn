@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing ddos mitigation with cloudflare for this task
   - Help me apply implementing ddos mitigation with cloudflare to my current project
-name_zh: "实施 DDOS Mitigation Cloudflare"
-description_zh: >-
-  实施 DDOS Mitigation Cloudflare：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cloudflare DDoS 缓解"
+description_zh: "在 Cloudflare 上配置托管规则集、速率限制、WAF 规则、Bot 管理和源站保护，缓解容量型、协议型和应用层 DDoS 攻击，如 SYN 洪水、DNS 反射和 HTTP 洪水。"
 examples_zh:
-  - 使用实施 DDOS Mitigation Cloudflare处理此任务
-  - 帮我将实施 DDOS Mitigation Cloudflare应用到当前项目中
+  - "给我们的官网配上 Cloudflare DDoS 防护，限制单 IP 请求速率并开启 Bot 管理"
+  - "上次被 HTTP 洪水打了，怎么调 WAF 规则和源站保护来扛住应用层攻击？"
 ---
 
 # Implementing DDoS Mitigation with Cloudflare

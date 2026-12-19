@@ -15,12 +15,11 @@ tags:
 examples:
   - Use govern review process for this task
   - Help me apply govern review process to my current project
-name_zh: "治理审稿流程"
-description_zh: >-
-  治理审稿流程：面向Governance Journal的学术投稿与评审技能，围绕治理审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 审稿流程"
+description_zh: "说明 Governance 如何评估稿件：至少两位审稿人的双盲评审、对选题范围的初审（公司治理与文献综述会被桌拒）、拒稿/修回/录用决策类别，以及比较制度审稿人的评判方式，帮助预判审稿结果并调整论文；不联系编辑。"
 examples_zh:
-  - 使用治理审稿流程处理此任务
-  - 帮我将治理审稿流程应用到当前项目中
+  - "Governance 的初审会桌拒哪些主题？我写的是公司治理的文献综述还能投吗？"
+  - "这篇 Governance 稿件现在适合投还是等结果出来再说？帮我理清期刊的审稿流程和决策类型"
 ---
 
 # Review Process (govern-review-process)

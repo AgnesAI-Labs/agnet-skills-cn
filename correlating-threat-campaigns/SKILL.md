@@ -15,12 +15,11 @@ tags:
 examples:
   - Use correlating threat campaigns for this task
   - Help me apply correlating threat campaigns to my current project
-name_zh: "关联威胁 Campaigns"
-description_zh: >-
-  关联威胁 Campaigns：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁活动关联分析"
+description_zh: "跨时间和组织关联零散的安全事件、失陷指标与攻击者行为，归并成统一的威胁活动并关联到共同的行为体，提取共享指标用于检测，适用于疑似同源事件簇分析和 ISAC 跨组织情报协作。"
 examples_zh:
-  - 使用关联威胁 Campaigns处理此任务
-  - 帮我将关联威胁 Campaigns应用到当前项目中
+  - "这几起看起来无关的事件都用了同一个 C2 IP，帮我做关联分析确认是不是同一场活动"
+  - "把 MISP 里的历史事件按指标和 TTP 聚类，整理成一份威胁活动报告"
 ---
 # Correlating Threat Campaigns
 

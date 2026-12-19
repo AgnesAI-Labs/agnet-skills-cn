@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jme contribution framing for this task
   - Help me apply jme contribution framing to my current project
-name_zh: "JME 贡献定位"
-description_zh: >-
-  JME 贡献定位：面向Journal of Monetary Economics的学术投稿与评审技能，围绕JME 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币经济学杂志贡献凝练"
+description_zh: "提炼 JME 稿件对货币经济学的核心贡献与政策意义，让一个结果成为能通过单盲、两位审稿人和 up-or-out 流程的醒目论断。"
 examples_zh:
-  - 使用JME 贡献定位处理此任务
-  - 帮我将JME 贡献定位应用到当前项目中
+  - "帮我按 JME 口径重写摘要和引言，把结果提炼成一个明确的货币经济学贡献"
+  - "这个结果对政策意味着什么写得太弱，帮我强化 JME 贡献陈述以争取 R&R"
 ---
 
 # Contribution Framing (jme-contribution-framing)

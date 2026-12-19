@@ -14,12 +14,11 @@ tags:
 examples:
   - Use bjps workflow for this task
   - Help me apply bjps workflow to my current project
-name_zh: "BJPS 工作流程"
-description_zh: >-
-  BJPS 工作流程：面向British Journal of Political Science的学术投稿与评审技能，围绕BJPS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "BJPS 投稿流程"
+description_zh: "作为 British Journal of Political Science 投稿入口，根据稿件阶段和三种格式（Research Article、Letter、Comment）路由到相应的 BJPS 子技能，不负责撰写内容。"
 examples_zh:
-  - 使用BJPS 工作流程处理此任务
-  - 帮我将BJPS 工作流程应用到当前项目中
+  - "准备投 BJPS，第一步该用哪个子技能？"
+  - "我写了一篇 BJPS Comment，帮我理清从投稿到返修的流程"
 ---
 
 # BJPS Workflow Router (bjps-workflow)

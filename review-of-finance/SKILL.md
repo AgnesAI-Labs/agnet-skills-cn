@@ -14,12 +14,11 @@ tags:
 examples:
   - Use review of finance for this task
   - Help me apply review of finance to my current project
-name_zh: "评审金融"
-description_zh: >-
-  评审金融：面向英文社会科学期刊的学术投稿与评审技能，围绕评审金融提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoF 金融评论期刊匹配"
+description_zh: "判断金融学稿件是否契合《金融评论》（RoF，欧洲金融协会旗舰刊）：覆盖资产定价、公司金融、银行与市场微观结构，偏好略窄于金融前三刊但同样扎实的研究。"
 examples_zh:
-  - 使用评审金融处理此任务
-  - 帮我将评审金融应用到当前项目中
+  - "这篇公司金融论文适合投 Review of Finance 吗？"
+  - "帮我对照 RoF 的定位评估稿件，看看相对于金融前三刊差在哪"
 ---
 
 # Review of Finance (review-of-finance)

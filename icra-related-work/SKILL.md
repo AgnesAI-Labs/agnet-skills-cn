@@ -16,11 +16,10 @@ examples:
   - Use icra related work for this task
   - Help me apply icra related work to my current project
 name_zh: "ICRA 相关工作"
-description_zh: >-
-  ICRA 相关工作：面向ICRA的学术投稿与评审技能，围绕ICRA 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "ICRA 论文的相关工作构建与审查：覆盖近三届 ICRA/IROS 及 RSS、CoRL、RA-L、T-RO 等方向，处理仅有 arXiv 的机器人工作，在 ICRA 双匿名规则下引用自己的平台论文，并与商业系统做定位对比。"
 examples_zh:
-  - 使用ICRA 相关工作处理此任务
-  - 帮我将ICRA 相关工作应用到当前项目中
+  - "帮我检查 ICRA 的相关工作有没有漏掉近三年 IROS 和 CoRL 的同任务竞品"
+  - "ICRA 双盲评审下要引用我自己之前的平台论文，该怎么匿名引用"
 ---
 
 # ICRA Related Work

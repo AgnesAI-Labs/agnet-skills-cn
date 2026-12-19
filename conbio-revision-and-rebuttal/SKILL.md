@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conbio revision and rebuttal for this task
   - Help me apply conbio revision and rebuttal to my current project
-name_zh: "Conbio 修订与回复"
-description_zh: >-
-  Conbio 修订与回复：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学审稿回复"
+description_zh: "针对《Conservation Biology》修改重投决定撰写回复信和修订计划，围绕新颖性、可迁移性、方法可靠性和直接保护相关性逐条说服审稿人并让责任编辑确信修订收敛，全程保持双盲。"
 examples_zh:
-  - 使用Conbio 修订与回复处理此任务
-  - 帮我将Conbio 修订与回复应用到当前项目中
+  - "收到 Conservation Biology 的大修通知，帮我起草逐条回复信"
+  - "两个审稿人意见互相冲突，帮我协调修改方案并写好回复"
 ---
 
 # Revision & Rebuttal (conbio-revision-and-rebuttal)

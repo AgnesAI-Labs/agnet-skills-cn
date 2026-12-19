@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icassp review process for this task
   - Help me apply icassp review process to my current project
-name_zh: "Icassp 审稿流程"
-description_zh: >-
-  Icassp 审稿流程：面向ICASSP的学术投稿与评审技能，围绕Icassp 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 审稿流程"
+description_zh: "梳理 ICASSP 由 IEEE 信号处理学会技术委员会组织的审稿机制：按 EDICS 主题分配、单盲评审、新增的简短作者答复、口头与海报录用分配，以及近年大体稳定的录用率。适合判断阶段策略、解读审稿意见与录用结果。"
 examples_zh:
-  - 使用Icassp 审稿流程处理此任务
-  - 帮我将Icassp 审稿流程应用到当前项目中
+  - "ICASSP 是单盲评审，我在回复里可以怎么利用作者身份信息？"
+  - "ICASSP 的 short rebuttal 很短，审稿人质疑基线不公平该怎么取舍重点？"
 ---
 
 # ICASSP Review Process

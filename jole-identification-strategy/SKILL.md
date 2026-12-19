@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jole identification strategy for this task
   - Help me apply jole identification strategy to my current project
-name_zh: "JOLE 识别策略"
-description_zh: >-
-  JOLE 识别策略：面向Journal of Labor Economics的学术投稿与评审技能，围绕JOLE 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "劳动经济学杂志识别策略"
+description_zh: "当因果识别成为《劳动经济学杂志》（JOLE）稿件瓶颈时，压测 DID/事件研究、含 shift-share 的工具变量、断点回归、RCT 和 AKM 企业—工人设计，按该刊对可信因果主张的要求提前排除替代解释。"
 examples_zh:
-  - 使用JOLE 识别策略处理此任务
-  - 帮我将JOLE 识别策略应用到当前项目中
+  - "我的交错 DID 只用了双向固定效应，帮我按 JOLE 要求换成现代估计量并补事件研究检验"
+  - "帮我把这个 shift-share 工具变量的排他性和份额外生性论证补到能过劳动经济学审稿人的程度"
 ---
 
 # Identification Strategy (jole-identification-strategy)

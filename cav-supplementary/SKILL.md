@@ -15,11 +15,10 @@ examples:
   - Use cav supplementary for this task
   - Help me apply cav supplementary to my current project
 name_zh: "CAV 补充材料"
-description_zh: >-
-  CAV 补充材料：面向CAV的学术投稿与评审技能，围绕CAV 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 CAV 论文哪些内容留在正文、哪些放可选附录和 artifact，考虑 LNCS 页数限制、审稿人没有义务阅读附录的规则，说明完整证明与基准表的放置方式以及 Regular Paper 的双盲补充材料要求。"
 examples_zh:
-  - 使用CAV 补充材料处理此任务
-  - 帮我将CAV 补充材料应用到当前项目中
+  - "CAV 审稿人不一定会读附录，帮我判断哪些证明必须留在正文"
+  - "CAV 的补充材料和 artifact 怎么划分，双盲要求是什么？"
 ---
 
 # CAV Supplementary

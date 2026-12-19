@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hunting for dcsync attacks for this task
   - Help me apply hunting for dcsync attacks to my current project
-name_zh: "排查 DCSync 攻击"
-description_zh: >-
-  排查 DCSync 攻击：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DCSync 攻击狩猎"
+description_zh: "分析 Windows 安全事件 ID 4662（AccessMask 0x100），筛选由非域控账户发起的 DS-Replication-Get-Changes 与 DS-Replication-Get-Changes-All 目录复制权限请求，用于检测 DCSync 凭据窃取攻击（MITRE ATT&CK T1003.006），适合应急响应与紫队演练。"
 examples_zh:
-  - 使用排查 DCSync 攻击处理此任务
-  - 帮我将排查 DCSync 攻击应用到当前项目中
+  - "在安全日志里筛出 4662 且访问掩码是 0x100、发起者不是域控的账户"
+  - "怀疑域内有人用 Mimikatz 做 DCSync，帮我写检测规则查看复制权限请求"
 ---
 
 # Hunting for DCSync Attacks

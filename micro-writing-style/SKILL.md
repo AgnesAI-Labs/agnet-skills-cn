@@ -15,11 +15,10 @@ examples:
   - Use micro writing style for this task
   - Help me apply micro writing style to my current project
 name_zh: "MICRO 写作风格"
-description_zh: >-
-  MICRO 写作风格：面向MICRO的学术投稿与评审技能，围绕MICRO 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "起草或修改 MICRO 论文的结构与行文，围绕特征刻画动机开篇、为 11 页无附录的篇幅做预算、写出微体系结构同行能照着复现的机制讲解，并让每个加速比声明都附带面积、存储和功耗成本。"
 examples_zh:
-  - 使用MICRO 写作风格处理此任务
-  - 帮我将MICRO 写作风格应用到当前项目中
+  - "帮我按 MICRO 四拍论证结构重写引言"
+  - "我的加速比段落没写面积和功耗代价，帮我按 MICRO 风格补齐"
 ---
 
 # MICRO Writing Style

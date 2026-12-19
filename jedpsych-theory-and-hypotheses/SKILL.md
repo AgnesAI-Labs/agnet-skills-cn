@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jedpsych theory and hypotheses for this task
   - Help me apply jedpsych theory and hypotheses to my current project
-name_zh: "Jedpsych 理论与假设"
-description_zh: >-
-  Jedpsych 理论与假设：面向Journal of Educational Psychology的学术投稿与评审技能，围绕Jedpsych 理论与假设提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "教育心理学杂志理论与假设"
+description_zh: "《教育心理学杂志》要求明确的学习与动机心理机制和对应的方向性假设，并诚实区分（尽量预注册的）验证性分析与探索性分析，本技能专门搭建这套论证结构。"
 examples_zh:
-  - 使用Jedpsych 理论与假设处理此任务
-  - 帮我将Jedpsych 理论与假设应用到当前项目中
+  - "审稿人说我这项研究缺乏理论，帮我重新梳理学习动机机制和假设"
+  - "帮我区分哪些分析属于验证性假设、哪些是探索性，并按教育心理学杂志要求表述"
 ---
 
 # Theory & Hypotheses (jedpsych-theory-and-hypotheses)

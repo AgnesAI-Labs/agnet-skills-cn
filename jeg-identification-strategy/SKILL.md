@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeg identification strategy for this task
   - Help me apply jeg identification strategy to my current project
-name_zh: "JEG 识别策略"
-description_zh: >-
-  JEG 识别策略：面向Journal of Economic Growth的学术投稿与评审技能，围绕JEG 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济增长杂志论证策略"
+description_zh: "按论文类型分岔检验《经济增长杂志》稿件：实证增长论文关注内生性、反向因果、系统 GMM 与因果设计，理论论文关注假设的合理性、结论的一般性与证明展开。"
 examples_zh:
-  - 使用JEG 识别策略处理此任务
-  - 帮我将JEG 识别策略应用到当前项目中
+  - "我的跨国增长回归被质疑反向因果，帮我按 JEG 标准强化识别"
+  - "审稿人说这个增长模型结论依赖未论证的假设，帮我梳理假设和证明"
 ---
 
 # Identification & Argument Strategy (jeg-identification-strategy)

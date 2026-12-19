@@ -16,11 +16,10 @@ examples:
   - Use icse related work for this task
   - Help me apply icse related work to my current project
 name_zh: "ICSE 相关工作"
-description_zh: >-
-  ICSE 相关工作：面向ICSE的学术投稿与评审技能，围绕ICSE 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "ICSE 研究赛道论文的相关工作与定位：覆盖软件工程审稿人会检查的文献脉络，在 ACM DL、IEEE Xplore 和 dblp 检索旗舰会议，跟进 LLM4SE 等快速演进方向，并在双匿名下处理自引。"
 examples_zh:
-  - 使用ICSE 相关工作处理此任务
-  - 帮我将ICSE 相关工作应用到当前项目中
+  - "帮我用 ACM DL、IEEE Xplore 和 dblp 检索 ICSE 相关工作的五条脉络有没有漏"
+  - "帮我在 ICSE 论文里补上 LLM4SE 方向最新的相关工作并在双盲下处理自引"
 ---
 
 # ICSE Related Work

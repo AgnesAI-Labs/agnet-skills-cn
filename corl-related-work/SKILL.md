@@ -15,12 +15,11 @@ tags:
 examples:
   - Use corl related work for this task
   - Help me apply corl related work to my current project
-name_zh: "CORL 相关工作"
-description_zh: >-
-  CORL 相关工作：面向CoRL的学术投稿与评审技能，围绕CORL 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 相关工作"
+description_zh: "为 CoRL 论文做文献定位，覆盖 CoRL/RSS/ICRA 的机器人学习脉络、NeurIPS/ICLR/ICML 的方法线、快速演进的 VLA 与基础模型、经典机器人基线、同期 arXiv 工作，以及 PMLR 引用年份偏移的注意点。"
 examples_zh:
-  - 使用CORL 相关工作处理此任务
-  - 帮我将CORL 相关工作应用到当前项目中
+  - "帮我重写 CoRL 论文的相关工作，串起机器人学习和 ML 方法两条线"
+  - "我只引了机器人会议，审稿人说没覆盖 VLA 和基础模型文献，怎么补？"
 ---
 
 # CoRL Related Work

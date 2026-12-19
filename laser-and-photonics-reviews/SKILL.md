@@ -15,12 +15,11 @@ tags:
 examples:
   - Use laser and photonics reviews for this task
   - Help me apply laser and photonics reviews to my current project
-name_zh: "LASER Photonics 评论"
-description_zh: >-
-  LASER Photonics 评论：面向工程与技术期刊的学术投稿与评审技能，围绕LASER Photonics 评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "激光与光子学评论选刊定位"
+description_zh: "评估激光物理或光子学综述与原创研究是否适合 Wiley 期刊 Laser & Photonics Reviews，考察其综述导向的定位、综合与重要性门槛、综述与原创研究的严谨度要求和体例，并提示桌拒风险。"
 examples_zh:
-  - 使用LASER Photonics 评论处理此任务
-  - 帮我将LASER Photonics 评论应用到当前项目中
+  - "我写的量子点激光综述合不合适投 Laser & Photonics Reviews"
+  - "帮我判断这篇原创光子器件论文够不够该刊的综述级门槛"
 ---
 
 # Laser & Photonics Reviews (laser-and-photonics-reviews)

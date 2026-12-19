@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jais tables figures for this task
   - Help me apply jais tables figures to my current project
-name_zh: "JAIS 表格与图表"
-description_zh: >-
-  JAIS 表格与图表：面向Journal of the Association for Information Systems的学术投稿与评审技能，围绕JAIS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAIS 图表制作"
+description_zh: "为《信息系统协会会刊》（JAIS）稿件制作表格、图、SEM 相关系数或协方差矩阵和理论模型图，使正文成为自洽的 APA 风格文档，每张图表都直接回答读者的问题。"
 examples_zh:
-  - 使用JAIS 表格与图表处理此任务
-  - 帮我将JAIS 表格与图表应用到当前项目中
+  - "我的 JAIS 表格太乱且不符合 APA，帮我重做成能直接读出结论的表格"
+  - "给这篇 JAIS 理论构建论文补一张和正文论述一致的研究框架图"
 ---
 
 # Tables & Figures (jais-tables-figures)

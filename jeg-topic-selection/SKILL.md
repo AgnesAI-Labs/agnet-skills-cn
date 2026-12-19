@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeg topic selection for this task
   - Help me apply jeg topic selection to my current project
-name_zh: "JEG 选题定位"
-description_zh: >-
-  JEG 选题定位：面向Journal of Economic Growth的学术投稿与评审技能，围绕JEG 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济增长杂志选题定位"
+description_zh: "判断项目是否属于《经济增长杂志》这类增长与动态宏观专业刊的一流增长问题，要求因变量本身就是长期增长、发展或其动态，而不是把增长当附带结果。"
 examples_zh:
-  - 使用JEG 选题定位处理此任务
-  - 帮我将JEG 选题定位应用到当前项目中
+  - "我的研究只是顺带提到增长，够不够 JEG 的选题范围"
+  - "帮我在 JEG 和综合刊之间判断这个增长与人口转型选题的定位"
 ---
 
 # Topic Selection (jeg-topic-selection)

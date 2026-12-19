@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vis supplementary for this task
   - Help me apply vis supplementary to my current project
-name_zh: "VIS 补充材料"
-description_zh: >-
-  VIS 补充材料：面向VIS的学术投稿与评审技能，围绕VIS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 补充材料"
+description_zh: "决定 IEEE VIS 论文什么放进正文、什么留在补充材料：VGTC/TVCG 9+2 页预算、审稿人通常必看的补充视频、补充材料截止晚一周的窗口、补充材料的双盲匿名，以及如何把可视化论文拆成评审页面和归档材料。"
 examples_zh:
-  - 使用VIS 补充材料处理此任务
-  - 帮我将VIS 补充材料应用到当前项目中
+  - "IEEE VIS 补充视频和代码该放什么，正文的 9+2 页怎么分配？"
+  - "VIS 补充材料怎么匿名化才不会泄露作者身份？"
 ---
 
 # VIS Supplementary

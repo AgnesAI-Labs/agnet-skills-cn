@@ -14,12 +14,11 @@ tags:
 examples:
   - Use restat identification for this task
   - Help me apply restat identification to my current project
-name_zh: "Restat 识别"
-description_zh: >-
-  Restat 识别：面向Review of Economics and Statistics的学术投稿与评审技能，围绕Restat 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论识别策略"
+description_zh: "当《经济学与统计学评论》（REStat）稿件的识别或测量成为瓶颈时，按该刊应用计量与测量并重的标准检验 DID、RD、IV、份额移动设计，以及测量误差和新指标构造问题，并在图表定稿前把设计打磨可信。"
 examples_zh:
-  - 使用Restat 识别处理此任务
-  - 帮我将Restat 识别应用到当前项目中
+  - "帮我压力测试这篇 REStat 稿件的份额移动设计，审稿人可能怎么质疑外生性？"
+  - "我的核心变量测量误差很严重，按 REStat 标准该怎么处理才能过关？"
 ---
 
 # Identification & Measurement Strategy (restat-identification)

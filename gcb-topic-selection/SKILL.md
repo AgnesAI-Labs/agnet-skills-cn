@@ -15,12 +15,11 @@ tags:
 examples:
   - Use gcb topic selection for this task
   - Help me apply gcb topic selection to my current project
-name_zh: "GCB 选题定位"
-description_zh: >-
-  GCB 选题定位：面向Global Change Biology的学术投稿与评审技能，围绕GCB 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球变化生物学选题定位"
+description_zh: "判断研究想法是否适合 Global Change Biology 并打磨其意义：该刊要求全球变化驱动与生物系统响应之间存在具有跨系统广泛相关性的机理联系，技能帮助在投入设计前检验契合度。"
 examples_zh:
-  - 使用GCB 选题定位处理此任务
-  - 帮我将GCB 选题定位应用到当前项目中
+  - "我的研究能讲清全球变化驱动因子和生物响应的机理联系吗，适合 GCB 吗？"
+  - "想投 Global Change Biology，帮我区分它和区域性或保护实践期刊的定位"
 ---
 
 # Topic Selection & Fit (gcb-topic-selection)

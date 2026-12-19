@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jedpsych data analysis for this task
   - Help me apply jedpsych data analysis to my current project
-name_zh: "Jedpsych 数据分析"
-description_zh: >-
-  Jedpsych 数据分析：面向Journal of Educational Psychology的学术投稿与评审技能，围绕Jedpsych 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "教育心理学杂志数据分析"
+description_zh: "分析《教育心理学杂志》稿件的结果时，需用多层模型、SEM 或增长模型处理学生嵌套于班级和学校的结构，报告带置信区间的教育意义效应量，检验中介或调节机制，并按 JARS 完整披露。"
 examples_zh:
-  - 使用Jedpsych 数据分析处理此任务
-  - 帮我将Jedpsych 数据分析应用到当前项目中
+  - "这份教育心理学投稿的多层模型结果和效应量该怎么报告"
+  - "审稿人要求补做机制检验和 JARS 披露，帮我梳理分析方案"
 ---
 
 # Data Analysis (jedpsych-data-analysis)

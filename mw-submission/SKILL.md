@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mw submission for this task
   - Help me apply mw submission to my current project
-name_zh: "MW 投稿"
-description_zh: >-
-  MW 投稿：面向Journal of Management World的学术投稿与评审技能，围绕MW 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界投稿检查"
+description_zh: "《管理世界》投稿前的最终核对：格式与章节编号、1.5–2.5 万字篇幅、300 字中文摘要、双盲与自引去身份化、中英文参考文献规范、知网查重、研究类型勾选和单独提交的致谢基金附件。"
 examples_zh:
-  - 使用MW 投稿处理此任务
-  - 帮我将MW 投稿应用到当前项目中
+  - "明天就要投《管理世界》了，帮我按投稿系统要求做一遍提交前检查"
+  - "我的稿件双盲合规吗？检查致谢、基金和自引有没有泄露身份"
 ---
 
 # 投稿前 Preflight（mw-submission）

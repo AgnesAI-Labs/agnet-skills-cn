@@ -16,11 +16,10 @@ examples:
   - Use kdd review process for this task
   - Help me apply kdd review process to my current project
 name_zh: "KDD 审稿流程"
-description_zh: >-
-  KDD 审稿流程：面向KDD的学术投稿与评审技能，围绕KDD 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 KDD 双周期 OpenReview 审稿机制，包括逐篇反驳、领域主席按可复现性与伦理等维度权衡推荐、程序主席决定、Resubmit 结果如何进入下一周期，以及学术与工业混合审稿池和生成式 AI 审稿规则。"
 examples_zh:
-  - 使用KDD 审稿流程处理此任务
-  - 帮我将KDD 审稿流程应用到当前项目中
+  - "帮我分析这篇 KDD 投稿在领域主席那里可能卡在哪些评审维度"
+  - "KDD 的 Resubmit 到底怎么衔接下一个周期，帮我看一下决策流程"
 ---
 
 # KDD Review Process

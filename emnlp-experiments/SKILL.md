@@ -14,12 +14,11 @@ tags:
 examples:
   - Use emnlp experiments for this task
   - Help me apply emnlp experiments to my current project
-name_zh: "EMNLP 实验"
-description_zh: >-
-  EMNLP 实验：面向EMNLP的学术投稿与评审技能，围绕EMNLP 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EMNLP 实验设计"
+description_zh: "设计或审查 EMNLP 论文的实验方案：基线调参预算公平性、数据集与语言覆盖匹配声称、预训练/API 模型污染审计、显著性检验与随机种子方差、人工评估协议、prompt 敏感性以及错误分析。"
 examples_zh:
-  - 使用EMNLP 实验处理此任务
-  - 帮我将EMNLP 实验应用到当前项目中
+  - "帮我审查这篇 EMNLP 论文的实验，看基线调参和语言覆盖有没有硬伤"
+  - "审稿人怀疑模型见过测试集，帮我设计 EMNLP 要求的污染审计和 seeds 方差检验"
 ---
 
 # EMNLP Experiments

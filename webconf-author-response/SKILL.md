@@ -15,12 +15,11 @@ tags:
 examples:
   - Use webconf author response for this task
   - Help me apply webconf author response to my current project
-name_zh: "Webconf 作者回复"
-description_zh: >-
-  Webconf 作者回复：面向THE WEB Conference的学术投稿与评审技能，围绕Webconf 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WWW 会议审稿回复"
+description_zh: "在 WWW 会议为期一周的审稿回复窗口内起草回复，按 track 分类处理来自系统、挖掘、社科混合审稿池的意见，回应错配 track 的质疑并守住匿名，同时区分哪些能承诺进最终版、哪些需要新证据。"
 examples_zh:
-  - 使用Webconf 作者回复处理此任务
-  - 帮我将Webconf 作者回复应用到当前项目中
+  - "WWW 审稿意见回来了，七个审稿人来自不同 track，帮我在一周窗口内分配回复篇幅"
+  - "有个审稿人明显按系统 track 的标准读了我的推荐论文，回复里该怎么澄清又不失礼貌"
 ---
 
 # Web Conference Author Response

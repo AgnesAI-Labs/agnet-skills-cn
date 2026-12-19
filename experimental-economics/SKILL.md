@@ -14,12 +14,11 @@ tags:
 examples:
   - Use experimental economics for this task
   - Help me apply experimental economics to my current project
-name_zh: "Experimental 经济"
-description_zh: >-
-  Experimental 经济：面向英文社会科学期刊的学术投稿与评审技能，围绕Experimental 经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学期刊匹配"
+description_zh: "判断实验室或田野实验稿件是否适合投 ESA 官方期刊 Experimental Economics，评估实验设计、激励相容、可复现性等证据标准、期刊体例及桌拒风险。"
 examples_zh:
-  - 使用Experimental 经济处理此任务
-  - 帮我将Experimental 经济应用到当前项目中
+  - "我这篇田野实验论文适合投 Experimental Economics 吗？"
+  - "Experimental Economics 的编辑初审最看重实验设计的哪些方面？"
 ---
 
 # Experimental Economics (experimental-economics)

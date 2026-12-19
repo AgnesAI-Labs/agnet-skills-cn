@@ -16,11 +16,10 @@ examples:
   - Use hpca related work for this task
   - Help me apply hpca related work to my current project
 name_zh: "HPCA 相关工作"
-description_zh: >-
-  HPCA 相关工作：面向HPCA的学术投稿与评审技能，围绕HPCA 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写 HPCA 相关工作：在 dblp 和 IEEE Xplore 上梳理 HPCA/ISCA/MICRO/ASPLOS 的研究脉络，用结构性差异写清传承关系，在保持参考文献不被匿名化的同时处理自引，并遵守每条文献列全作者的规则。"
 examples_zh:
-  - 使用HPCA 相关工作处理此任务
-  - 帮我将HPCA 相关工作应用到当前项目中
+  - "帮我按 HPCA 的规则重写相关工作，把我们的方法相对 ISCA、MICRO 最近几篇的结构差异讲清"
+  - "HPCA 审稿意见说 related work 像堆引用，帮我梳理成有学术谱系的段落"
 ---
 
 # HPCA Related Work

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the embo journal for this task
   - Help me apply the embo journal to my current project
-name_zh: "EMBO 期刊"
-description_zh: >-
-  EMBO 期刊：面向英文学术期刊的学术投稿与评审技能，围绕EMBO 期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EMBO 期刊匹配"
+description_zh: "判断机制性分子生物学稿件是否适合投 EMBO Press 旗舰刊 The EMBO Journal：覆盖细胞与分子生物学、结构生物学和遗传学，要求清晰的概念性推进，说明透明同行评审模式、证据门槛与过程要求。"
 examples_zh:
-  - 使用EMBO 期刊处理此任务
-  - 帮我将EMBO 期刊应用到当前项目中
+  - "这篇研究细胞信号通路的机制论文适合投 The EMBO Journal 吗"
+  - "按 EMBO J 的透明评审和概念推进标准帮我评估这篇分子生物学稿件"
 ---
 
 # The EMBO Journal (the-embo-journal)

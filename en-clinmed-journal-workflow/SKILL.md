@@ -16,12 +16,11 @@ tags:
 examples:
   - Use en clinmed journal workflow for this task
   - Help me apply en clinmed journal workflow to my current project
-name_zh: "EN Clinmed 期刊工作流"
-description_zh: >-
-  EN Clinmed 期刊工作流：面向临床医学期刊的学术投稿与评审技能，围绕EN Clinmed 期刊工作流提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "英文临床医学期刊工作流"
+description_zh: "英文专科临床医学期刊的投稿路由：覆盖 30 本临床医学期刊路线图，按专科、研究设计（RCT、观察性研究、诊断准确性、综述）和证据强度分类，并把试验注册与报告清单作为前提条件，再转入对应单刊技能。"
 examples_zh:
-  - 使用EN Clinmed 期刊工作流处理此任务
-  - 帮我将EN Clinmed 期刊工作流应用到当前项目中
+  - "我这项心内科 RCT 想投英文专科期刊，帮我按指南和专科筛一下候选刊"
+  - "这篇肿瘤观察性研究还没做试验注册，临床医学期刊工作流会提醒哪些前置要求"
 ---
 
 # Clinical-medicine journal workflow (en-clinmed-journal-workflow)

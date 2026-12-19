@@ -15,11 +15,10 @@ examples:
   - Use cikm reproducibility for this task
   - Help me apply cikm reproducibility to my current project
 name_zh: "CIKM 可复现性"
-description_zh: >-
-  CIKM 可复现性：面向CIKM的学术投稿与评审技能，围绕CIKM 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "针对 CIKM 论文加固可复现性，定位检索、挖掘和知识管理系统串联时容易悄悄偏移的环节，记录无法公开的知识图谱和企业数据，保持 GenAI 披露与实际代码、数据生产一致，并准备录用后发布。"
 examples_zh:
-  - 使用CIKM 可复现性处理此任务
-  - 帮我将CIKM 可复现性应用到当前项目中
+  - "帮我梳理 CIKM 论文从预处理、检索到训练各环节的版本和配置，防止结果漂移"
+  - "企业数据不能公开，帮我写 CIKM 论文的复现说明和 GenAI 披露"
 ---
 
 # CIKM Reproducibility

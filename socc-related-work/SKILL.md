@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socc related work for this task
   - Help me apply socc related work to my current project
-name_zh: "SOCC 相关工作"
-description_zh: >-
-  SOCC 相关工作：面向SoCC的学术投稿与评审技能，围绕SOCC 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 相关工作"
+description_zh: "让 SoCC 投稿的相关工作同时覆盖系统文献（OSDI、NSDI、EuroSys、ATC、SOSP、SoCC）和数据管理文献（SIGMOD、VLDB），以差异为先做对比而非文献清单，处理自引匿名、同期工作、预印本和旧版本重叠。"
 examples_zh:
-  - 使用SOCC 相关工作处理此任务
-  - 帮我将SOCC 相关工作应用到当前项目中
+  - "帮我按系统和数据管理两条线重写 SoCC 论文的相关工作"
+  - "SoCC 相关工作被人说只引了系统会议，帮我补上 SIGMOD/VLDB 的对比"
 ---
 
 # SoCC Related Work

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conbio writing style for this task
   - Help me apply conbio writing style to my current project
-name_zh: "Conbio 写作风格"
-description_zh: >-
-  Conbio 写作风格：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学写作规范"
+description_zh: "按《Conservation Biology》体例打磨稿件，使行文面向广泛的保护科学实践者且易读，遵守 Style Guide 和各文章类型字数上限（如 Contributed Paper 约 6000–7000 词、摘要不超过 300 词），适合压缩超字数稿件和撰写摘要。"
 examples_zh:
-  - 使用Conbio 写作风格处理此任务
-  - 帮我将Conbio 写作风格应用到当前项目中
+  - "我的引言太学术了，帮我改成 Conservation Biology 读者能读懂的写法"
+  - "帮我把正文压到 Conservation Biology Contributed Paper 的字数上限并写好 300 词摘要"
 ---
 
 # Writing Style (conbio-writing-style)

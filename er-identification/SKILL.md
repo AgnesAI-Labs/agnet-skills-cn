@@ -14,12 +14,11 @@ tags:
 examples:
   - Use er identification for this task
   - Help me apply er identification to my current project
-name_zh: "ER 识别"
-description_zh: >-
-  ER 识别：面向经济研究期刊的学术投稿与评审技能，围绕ER 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究因果识别策略"
+description_zh: "当实证识别是《经济研究》稿件瓶颈时，用 2019–2024 年的现代估计量与报告规范压力测试 DID、IV、RDD、DML 和事件研究设计，例如交叠 DID 的 Goodman-Bacon 分解与 Callaway-Sant'Anna 等异质性稳健估计量。"
 examples_zh:
-  - 使用ER 识别处理此任务
-  - 帮我将ER 识别应用到当前项目中
+  - "我的《经济研究》论文用了交叠 DID 但只跑了 TWFE，帮我按现代估计量补全识别策略"
+  - "审稿人质疑工具变量排他性，帮我按《经济研究》标准完善 IV 论证和第一阶段报告"
 ---
 
 # 因果识别策略（er-identification）

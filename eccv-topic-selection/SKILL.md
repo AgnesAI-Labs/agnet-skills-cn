@@ -16,11 +16,10 @@ examples:
   - Use eccv topic selection for this task
   - Help me apply eccv topic selection to my current project
 name_zh: "ECCV 选题定位"
-description_zh: >-
-  ECCV 选题定位：面向ECCV的学术投稿与评审技能，围绕ECCV 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断视觉项目是否值得押注 ECCV：权衡两年一次的偶数年周期与 CVPR、ICCV、WACV、BMVC、NeurIPS 等替代会议，考察工作是否契合从三维几何到视觉语言的广度，并以 Koenderink 奖脉络作为持久性信号。"
 examples_zh:
-  - 使用ECCV 选题定位处理此任务
-  - 帮我将ECCV 选题定位应用到当前项目中
+  - "我的三维重建项目该投 ECCV 还是 CVPR，两年一次的时间成本值得等吗？"
+  - "帮我评估这篇视觉语言模型论文是不是 ECCV 风格的选题，有没有更合适的会议"
 ---
 
 # ECCV Topic Selection

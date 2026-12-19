@@ -14,12 +14,11 @@ tags:
 examples:
   - Use lang submission for this task
   - Help me apply lang submission to my current project
-name_zh: "LANG 投稿"
-description_zh: >-
-  LANG 投稿：面向Language Linguistic Society的学术投稿与评审技能，围绕LANG 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Language 投稿检查"
+description_zh: "在剑桥大学出版社 ScholarOne 提交《Language》稿件前的最终预检，检查双盲匿名化与自引暴露、栏目与字数限制（普通研究论文不超过 18000 词、综述不超过 5000 词）、摘要、莱比锡标注、IPA、期刊体例、图片替代文本和开放获取状态。"
 examples_zh:
-  - 使用LANG 投稿处理此任务
-  - 帮我将LANG 投稿应用到当前项目中
+  - "帮我检查 Language 投稿 PDF 的匿名化和字数是否达标"
+  - "我准备在 ScholarOne 交 Language，帮我核对莱比锡标注和期刊体例"
 ---
 
 # Submission Preflight (lang-submission)

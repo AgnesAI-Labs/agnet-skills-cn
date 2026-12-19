@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hlr argument structure for this task
   - Help me apply hlr argument structure to my current project
-name_zh: "HLR Argument Structure 技能"
-description_zh: >-
-  HLR Argument Structure 技能：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR Argument Structure 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论论证结构"
+description_zh: "按哈佛法律评论推崇的“教义梳理→理论诊断→规范处方”主线组织正文，让每一部分各司其职、层层递进，解决论证松散重复或处方缺少诊断支撑的问题；不负责确定论点或整理引注。"
 examples_zh:
-  - 使用HLR Argument Structure 技能处理此任务
-  - 帮我将HLR Argument Structure 技能应用到当前项目中
+  - "我的哈佛法律评论文章正文写到一半散掉了，帮我按教义—理论—处方的结构重排各部分"
+  - "审稿编辑说我的规范建议来得太突然，帮我检查 HLR 论证链条哪里断了"
 ---
 
 # Argument Structure (hlr-argument-structure)

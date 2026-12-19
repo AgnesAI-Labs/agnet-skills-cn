@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing beyondcorp zero trust access model for this task
   - Help me apply implementing beyondcorp zero trust access model to my current project
-name_zh: "实施 Beyondcorp 零信任访问模型"
-description_zh: >-
-  实施 Beyondcorp 零信任访问模型：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "BeyondCorp 零信任访问模型"
+description_zh: "基于 Google 的 BeyondCorp 零信任访问模型，使用 Cloud IAP、Access Context Manager、Endpoint Verification、Chrome Enterprise Premium 与 BeyondCorp Enterprise Connectors，按身份和设备状态控制应用访问，替代传统 VPN。"
 examples_zh:
-  - 使用实施 Beyondcorp 零信任访问模型处理此任务
-  - 帮我将实施 Beyondcorp 零信任访问模型应用到当前项目中
+  - "用 Cloud IAP 和 Access Context Manager 给内部应用配置基于设备和身份的零信任访问，替代 VPN"
+  - "配置 Endpoint Verification 作为访问前提，检查访问云端应用的设备是否合规"
 ---
 
 # Implementing BeyondCorp Zero Trust Access Model

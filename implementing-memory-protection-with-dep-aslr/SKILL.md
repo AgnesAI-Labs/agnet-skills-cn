@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing memory protection with dep aslr for this task
   - Help me apply implementing memory protection with dep aslr to my current project
-name_zh: "实施内存防护 DEP ASLR"
-description_zh: >-
-  实施内存防护 DEP ASLR：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DEP 与 ASLR 内存保护"
+description_zh: "在 Windows 上配置 DEP、ASLR、CFG（控制流保护）等漏洞缓解机制，支持系统级和应用级 Exploit Protection 设置，防止缓冲区溢出、ROP 链和代码注入攻击。"
 examples_zh:
-  - 使用实施内存防护 DEP ASLR处理此任务
-  - 帮我将实施内存防护 DEP ASLR应用到当前项目中
+  - "用 Windows Exploit Protection 给浏览器进程单独开启 CFG 和强制 ASLR"
+  - "检查我们终端上 DEP 和 ASLR 是否全局启用，并给出加固配置"
 ---
 # Implementing Memory Protection with DEP and ASLR
 

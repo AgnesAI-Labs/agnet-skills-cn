@@ -15,12 +15,11 @@ tags:
 examples:
   - Use car contribution framing for this task
   - Help me apply car contribution framing to my current project
-name_zh: "CAR 贡献定位"
-description_zh: >-
-  CAR 贡献定位：面向Contemporary Accounting Research的学术投稿与评审技能，围绕CAR 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究贡献凝练"
+description_zh: "把 Contemporary Accounting Research 稿件的实证结果凝练为明确的会计知识贡献与实践/准则启示，区分档案证据、实验机制或分析洞见三种路径，并在摘要中写出关键启示。"
 examples_zh:
-  - 使用CAR 贡献定位处理此任务
-  - 帮我将CAR 贡献定位应用到当前项目中
+  - "我的 CAR 稿子结果有了但会计贡献说不清，帮我凝练 contribution"
+  - "审稿人说贡献只是增量描述，帮我重写讨论和摘要启示"
 ---
 
 # Contribution Framing (car-contribution-framing)

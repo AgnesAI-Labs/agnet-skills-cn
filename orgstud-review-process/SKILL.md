@@ -15,12 +15,11 @@ tags:
 examples:
   - Use orgstud review process for this task
   - Help me apply orgstud review process to my current project
-name_zh: "Orgstud 审稿流程"
-description_zh: >-
-  Orgstud 审稿流程：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究审稿流程"
+description_zh: "校准对 Organization Studies 审稿周期的预期：编辑初筛概率、双盲的发展性评审流程、决定类型，以及如何读懂审稿人和处理编辑释放的信号。适合投稿前后判断 R&R 是“有诚意的大修”还是高风险重投，并决定修改还是改投同门期刊。"
 examples_zh:
-  - 使用Orgstud 审稿流程处理此任务
-  - 帮我将Orgstud 审稿流程应用到当前项目中
+  - "Organization Studies 的编辑初筛有多严，整个审稿周期通常怎样？"
+  - "收到 Organization Studies 的 R&R，帮我判断编辑和审稿人释放的是什么信号"
 ---
 
 # Review Process (orgstud-review-process)

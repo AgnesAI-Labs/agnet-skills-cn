@@ -13,12 +13,11 @@ tags:
 examples:
   - Use science for this task
   - Help me apply science to my current project
-name_zh: "科学"
-description_zh: >-
-  科学：面向英文学术期刊的学术投稿与评审技能，围绕科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》选题定位"
+description_zh: "针对 AAAS 旗舰期刊 Science 的多学科投稿定位，评估研究成果是否构成跨领域的重要概念推进，并提供框架凝练、体例要求与编辑初筛阶段的直接拒稿风险判断。"
 examples_zh:
-  - 使用科学处理此任务
-  - 帮我将科学应用到当前项目中
+  - "这篇跨学科的气候政策研究投 Science 有没有机会？"
+  - "按 Science 的期刊定位评估我们的核心发现够不够重要，并列出格式和投稿核查清单"
 ---
 
 # Science (science)

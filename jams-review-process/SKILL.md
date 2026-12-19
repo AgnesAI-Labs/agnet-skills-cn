@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jams review process for this task
   - Help me apply jams review process to my current project
-name_zh: "JAMS 审稿流程"
-description_zh: >-
-  JAMS 审稿流程：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》审稿流程"
+description_zh: "解释《营销科学学会会刊》（JAMS）的评审与决策机制：Springer Editorial Manager 流程、双盲发展性评审、领域编辑结构、理论与管理双重标准，以及如何解读决定信；不负责起草回复。"
 examples_zh:
-  - 使用JAMS 审稿流程处理此任务
-  - 帮我将JAMS 审稿流程应用到当前项目中
+  - "投 JAMS 之前，帮我说明它的领域编辑机制和双盲评审是怎样的"
+  - "刚收到 JAMS 的决定信，帮我解读这是修改还是拒稿，以及后续该做什么"
 ---
 
 # Review Process (jams-review-process)

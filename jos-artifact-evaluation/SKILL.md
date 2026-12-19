@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jos artifact evaluation for this task
   - Help me apply jos artifact evaluation to my current project
-name_zh: "JOS 制品评估"
-description_zh: >-
-  JOS 制品评估：面向Journal of Software的学术投稿与评审技能，围绕JOS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报代码与数据可用性"
+description_zh: "判断《软件学报》对代码与数据可用性的现状与要求：该刊目前没有强制的 artifact 评审轨道或徽章体系，技能指导如何把复现材料做成加分项、选择归档与许可、处理专刊与 CCF ChinaSoft 联动的材料要求，并对比国际会议 artifact badging。"
 examples_zh:
-  - 使用JOS 制品评估处理此任务
-  - 帮我将JOS 制品评估应用到当前项目中
+  - "《软件学报》要求 artifact 吗？帮我把代码和复现材料准备到合适的程度"
+  - "我想把复现包做成《软件学报》投稿加分项，帮我选归档方式和许可证"
 ---
 
 # 《软件学报》代码与数据可用性 (Journal of Software Artifact Evaluation)

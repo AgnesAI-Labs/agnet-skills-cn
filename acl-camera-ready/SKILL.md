@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acl camera ready for this task
   - Help me apply acl camera ready to my current project
-name_zh: "ACL 终稿准备"
-description_zh: >-
-  ACL 终稿准备：面向ACL的学术投稿与评审技能，围绕ACL 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACL 最终版准备"
+description_zh: "为录用的 ACL 主会或 Findings 论文准备最终版：善用额外内容页、去除匿名并补致谢、按政策披露 AI 辅助写作、保留 Limitations、补齐 ACL Anthology 元数据并接受 CC BY 4.0 开放出版，并落实 meta-review 修改与报告安排。"
 examples_zh:
-  - 使用ACL 终稿准备处理此任务
-  - 帮我将ACL 终稿准备应用到当前项目中
+  - "ACL 论文录用了，帮我检查 camera-ready 的匿名、AI 使用披露和 Limitations"
+  - "ACL Anthology 元数据怎么填，最终的额外内容页能放哪些内容？"
 ---
 
 # ACL Camera Ready

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conducting api security testing for this task
   - Help me apply conducting api security testing to my current project
-name_zh: "开展接口安全测试"
-description_zh: >-
-  开展接口安全测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 安全测试"
+description_zh: "依据 OWASP API Security Top 10 对 REST、GraphQL 和 gRPC API 做安全测试，借助 Burp Suite、Postman 和自定义脚本在多个权限级别下检查认证、授权、限流、输入校验和业务逻辑漏洞。"
 examples_zh:
-  - 使用开展接口安全测试处理此任务
-  - 帮我将开展接口安全测试应用到当前项目中
+  - "按 OWASP API Top 10 给我们的 REST 和 GraphQL 接口做一次渗透测试"
+  - "用 Burp 和 Postman 在不同权限 token 下测这组 API 有没有越权访问"
 ---
 # Conducting API Security Testing
 

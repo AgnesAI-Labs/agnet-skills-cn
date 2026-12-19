@@ -16,11 +16,10 @@ examples:
   - Use jpam data analysis for this task
   - Help me apply jpam data analysis to my current project
 name_zh: "JPAM 数据分析"
-description_zh: >-
-  JPAM 数据分析：面向Journal of Policy Analysis and Management的学术投稿与评审技能，围绕JPAM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "用于运行和报告 JPAM 稿件的估计结果：除因果估计外，还要完成该刊看重的成本收益与分配影响分析，涵盖稳健性、异质性和不确定性表达，指导分析规范而不替代识别设计。"
 examples_zh:
-  - 使用JPAM 数据分析处理此任务
-  - 帮我将JPAM 数据分析应用到当前项目中
+  - "帮我把 JPAM 稿件的成本收益和分配分析补进估计结果"
+  - "按 JPAM 要求整理主估计的稳健性、异质性和不确定性报告"
 ---
 
 # Data Analysis: Estimation, Cost-Benefit & Distribution (jpam-data-analysis)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amanthro data analysis for this task
   - Help me apply amanthro data analysis to my current project
-name_zh: "Amanthro 数据分析"
-description_zh: >-
-  Amanthro 数据分析：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家数据分析"
+description_zh: "为《美国人类学家》(AA) 稿件执行并报告分析与阐释，涵盖严谨的民族志和质性推断、诚实的解释，以及生物人类学与考古学的定量分析，经受横跨四领域的专家匿名评审。"
 examples_zh:
-  - 使用Amanthro 数据分析处理此任务
-  - 帮我将Amanthro 数据分析应用到当前项目中
+  - "帮我审查这篇民族志论文的阐释是否做到阐释即分析、有无过度推断"
+  - "我的考古量化分析要投 AA，帮我按该刊标准整理结果和不确定性"
 ---
 
 # Analysis & Interpretation (amanthro-data-analysis)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use executing active directory attack simulation for this task
   - Help me apply executing active directory attack simulation to my current project
-name_zh: "执行活动目录攻击仿真"
-description_zh: >-
-  执行活动目录攻击仿真：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Active Directory 攻击模拟"
+description_zh: "在授权范围内对 Active Directory 执行攻击模拟，用 BloodHound 分析攻击路径、Mimikatz 提取凭据、Impacket 实施 Kerberoasting、AS-REP Roasting 和委派滥用，找出配置错误、弱口令、危险权限路径和可信关系。"
 examples_zh:
-  - 使用执行活动目录攻击仿真处理此任务
-  - 帮我将执行活动目录攻击仿真应用到当前项目中
+  - "对测试域做一次授权 AD 攻击模拟，用 BloodHound 找通往域管的攻击路径"
+  - "用 Impacket 测试 Kerberoasting 和 AS-REP Roasting，找出弱服务账号口令"
 ---
 # Executing Active Directory Attack Simulation
 

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting command and control over dns for this task
   - Help me apply detecting command and control over dns to my current project
-name_zh: "检测命令与控制 OVER DNS"
-description_zh: >-
-  检测命令与控制 OVER DNS：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DNS 命令控制流量检测"
+description_zh: "识别 Iodine、dnscat2、dns2tcp 和 Cobalt Strike DNS 信标等藏在 DNS 里的 C2 隧道，结合子域名香农熵分析、DGA 机器学习分类、被动 DNS 关联和 Zeek/Suricata 签名，适用于 SOC/SIEM 的 DNS 异常规则建设。"
 examples_zh:
-  - 使用检测命令与控制 OVER DNS处理此任务
-  - 帮我将检测命令与控制 OVER DNS应用到当前项目中
+  - "排查这段时间的 DNS 查询里有没有 dnscat2 隧道特征"
+  - "用熵值分析找出子域名随机度异常高的可疑域名"
 ---
 
 # Detecting Command and Control Over DNS

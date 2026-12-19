@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobisys topic selection for this task
   - Help me apply mobisys topic selection to my current project
-name_zh: "Mobisys 选题定位"
-description_zh: >-
-  Mobisys 选题定位：面向MobiSys的学术投稿与评审技能，围绕Mobisys 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 选题定位"
+description_zh: "判断项目是否属于 MobiSys：核心贡献应是运行在移动或嵌入式设备上的系统、应用或服务（运行时、平台机制、端侧推理、感知管线、卸载调度），并排除无线、传感器网络、分布式系统、普适计算或太早期想法的稿件，分流到 MobiCom、SenSys、NSDI/OSDI、IMWUT 或 HotMobile。"
 examples_zh:
-  - 使用Mobisys 选题定位处理此任务
-  - 帮我将Mobisys 选题定位应用到当前项目中
+  - "这篇做手机上端侧推理引擎的论文投 MobiSys 还是 MobiCom？"
+  - "帮我判断我的可穿戴应用研究是不是 MobiSys 意义上的移动系统贡献"
 ---
 
 # MobiSys Topic Selection

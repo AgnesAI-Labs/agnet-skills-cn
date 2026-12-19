@@ -16,11 +16,10 @@ examples:
   - Use ase related work for this task
   - Help me apply ase related work to my current project
 name_zh: "ASE 相关工作"
-description_zh: >-
-  ASE 相关工作：面向ASE的学术投稿与评审技能，围绕ASE 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写 ASE 论文的相关工作与定位：覆盖程序分析、测试生成、故障定位与修复、合成推荐等自动化软件工程文献线，以相较已有工具多做了什么的增量论证为导向，并处理双匿名自引与公平对比框架。"
 examples_zh:
-  - 使用ASE 相关工作处理此任务
-  - 帮我将ASE 相关工作应用到当前项目中
+  - "帮我按 ASE 的几条自动化文献线重写相关工作，突出我的工具相比已有工具的增量"
+  - "ASE 相关工作要求对比可运行的前人工具，这部分该怎么组织才公平？"
 ---
 
 # ASE Related Work

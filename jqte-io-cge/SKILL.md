@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jqte io cge for this task
   - Help me apply jqte io cge to my current project
-name_zh: "JQTE IO CGE 技能"
-description_zh: >-
-  JQTE IO CGE 技能：面向Journal of Quantitative and Technological Economics的学术投稿与评审技能，围绕JQTE IO CGE 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究投入产出与 CGE"
+description_zh: "为基于投入产出表、CGE 模型或结构分解（SDA）的《数量经济技术经济研究》稿件把关：数据来源、参数校准、闭合规则、情景设计都要写清且能端到端复现。黑箱式跑模型结果是最常见的拒稿情形。"
 examples_zh:
-  - 使用JQTE IO CGE 技能处理此任务
-  - 帮我将JQTE IO CGE 技能应用到当前项目中
+  - "我的 CGE 模型被审稿人质疑参数和闭合，帮我逐项补上校准来源"
+  - "帮我把投入产出和结构分解的数据来源、分解公式写到可复现"
 ---
 
 # 投入产出 / CGE / 结构分解（jqte-io-cge）

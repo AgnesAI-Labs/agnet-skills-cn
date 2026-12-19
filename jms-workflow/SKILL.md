@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jms workflow for this task
   - Help me apply jms workflow to my current project
-name_zh: "JMS 工作流程"
-description_zh: >-
-  JMS 工作流程：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志项目流程"
+description_zh: "顺着《管理研究杂志》（JMS）的投稿周期判断下一步该用哪个 jms-* 子技能，按选题、理论、方法、分析、图表、写作、投稿到审稿回复的顺序提供路由，本身不代替专用技能。"
 examples_zh:
-  - 使用JMS 工作流程处理此任务
-  - 帮我将JMS 工作流程应用到当前项目中
+  - "我的 JMS 稿件理论框架搭好了，下一步该做方法还是先写文献定位？"
+  - "帮我把这篇 JMS 论文从选题到返修的子技能使用顺序理出来"
 ---
 
 # JMS Workflow Router (jms-workflow)

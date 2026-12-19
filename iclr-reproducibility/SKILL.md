@@ -15,11 +15,10 @@ examples:
   - Use iclr reproducibility for this task
   - Help me apply iclr reproducibility to my current project
 name_zh: "ICLR 可复现性"
-description_zh: >-
-  ICLR 可复现性：面向ICLR的学术投稿与评审技能，围绕ICLR 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 ICLR 论文的可复现证据：把每个表示学习核心声明对应到种子、数据划分和可执行命令，记录方差、算力、数据集与实现细节，写好 ICLR 可复现性声明，让任何读到永久 OpenReview 记录的人都能核查。"
 examples_zh:
-  - 使用ICLR 可复现性处理此任务
-  - 帮我将ICLR 可复现性应用到当前项目中
+  - "ICLR 审稿人说结果不可验证，帮我把每个核心结论映射到种子、命令和输出文件"
+  - "帮我写 ICLR 的可复现性声明，区分训练算力和推理算力"
 ---
 
 # ICLR Reproducibility

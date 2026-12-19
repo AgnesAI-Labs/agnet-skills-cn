@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcp topic selection for this task
   - Help me apply jcp topic selection to my current project
-name_zh: "JCP 选题定位"
-description_zh: >-
-  JCP 选题定位：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志选题定位"
+description_zh: "在理论和研究定稿之前，判断一个消费者现象是否属于 Journal of Consumer Psychology 而不是兄弟刊物，以及适合该刊哪种稿件类型，同时框定研究范围与投稿去向。"
 examples_zh:
-  - 使用JCP 选题定位处理此任务
-  - 帮我将JCP 选题定位应用到当前项目中
+  - "这个消费者行为发现适合投 Journal of Consumer Psychology 还是 JCR？"
+  - "我的结果小而干净，按 JCP 的类型能写成 Research Report 吗？"
 ---
 
 # Topic Selection (jcp-topic-selection)

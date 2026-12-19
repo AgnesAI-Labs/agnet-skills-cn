@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature machine intelligence for this task
   - Help me apply nature machine intelligence to my current project
-name_zh: "自然机器智能"
-description_zh: >-
-  自然机器智能：面向英文学术期刊的学术投稿与评审技能，围绕自然机器智能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·机器智能》期刊匹配"
+description_zh: "AI、机器学习或机器人学稿件是否适合投 Nature Machine Intelligence：看重概念意义或现实影响，并明确关注社会影响、伦理、公平与负责任发展，同时核对方法严谨与体例。"
 examples_zh:
-  - 使用自然机器智能处理此任务
-  - 帮我将自然机器智能应用到当前项目中
+  - "我的新优化算法投 Nature Machine Intelligence 还是 ICML 更合适？"
+  - "按该刊要求评估这篇 AI 医疗应用的伦理讨论和现实意义"
 ---
 
 # Nature Machine Intelligence (nature-machine-intelligence)

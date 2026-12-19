@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socs workflow for this task
   - Help me apply socs workflow to my current project
-name_zh: "SOCS 工作流程"
-description_zh: >-
-  SOCS 工作流程：面向Sociological Studies的学术投稿与评审技能，围绕SOCS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究项目流程"
+description_zh: "作为《社会学研究》投稿的路由器，按从问题意识、理论对话、机制、定性或定量路径到文风、摘要和审稿回复的阶段，指出下一步该调用哪个 socs-* 子技能，并把不对口的稿件导向其他期刊。"
 examples_zh:
-  - 使用SOCS 工作流程处理此任务
-  - 帮我将SOCS 工作流程应用到当前项目中
+  - "我要投《社会学研究》，现在卡在理论对话，帮我理一下下一阶段"
+  - "列一下《社会学研究》从选题到外审回复该走哪些流程"
 ---
 
 # 《社会学研究》工作流（socs-workflow）

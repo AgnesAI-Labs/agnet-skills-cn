@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of accounting and economics for this task
   - Help me apply journal of accounting and economics to my current project
-name_zh: "期刊会计与经济"
-description_zh: >-
-  期刊会计与经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊会计与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计与经济学杂志》期刊匹配"
+description_zh: "会计学稿件投向《会计与经济学杂志》（JAE，会计三大刊之一）时，用这个技能核对契合度并重新框架：该刊承袭罗切斯特/沃顿学派的经济学取向实证会计传统，偏好用经济理论和严谨识别研究契约、披露与会计选择的稿件。"
 examples_zh:
-  - 使用期刊会计与经济处理此任务
-  - 帮我将期刊会计与经济应用到当前项目中
+  - "我的会计披露论文用了双重差分识别，帮我判断适不适合投 JAE 或该改投 JAR"
+  - "帮我把这篇契约与会计选择研究按《会计与经济学杂志》的定位重写框架"
 ---
 
 # Journal of Accounting and Economics (journal-of-accounting-and-economics)

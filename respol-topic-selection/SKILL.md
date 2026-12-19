@@ -15,12 +15,11 @@ tags:
 examples:
   - Use respol topic selection for this task
   - Help me apply respol topic selection to my current project
-name_zh: "Respol 选题定位"
-description_zh: >-
-  Respol 选题定位：面向Research Policy的学术投稿与评审技能，围绕Respol 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策选题定位"
+description_zh: "帮 Research Policy（RP）稿件界定并检验研究问题：判断它是否属于 RP 所拥有的创新研究议题（研发、技术变迁、创新系统、科技政策等），还是会被视为超出范围的经济学或战略论文。只聚焦问题本身，不构建理论或定位文献。"
 examples_zh:
-  - 使用Respol 选题定位处理此任务
-  - 帮我将Respol 选题定位应用到当前项目中
+  - "我的稿件研究科技初创企业融资，这算 Research Policy 的范围还是战略期刊更合适？"
+  - "帮我判断这个研究问题是不是 Research Policy 所拥有的创新研究问题"
 ---
 
 # Topic Selection (respol-topic-selection)

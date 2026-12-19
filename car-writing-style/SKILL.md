@@ -14,12 +14,11 @@ tags:
 examples:
   - Use car writing style for this task
   - Help me apply car writing style to my current project
-name_zh: "CAR 写作风格"
-description_zh: >-
-  CAR 写作风格：面向Contemporary Accounting Research的学术投稿与评审技能，围绕CAR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究写作规范"
+description_zh: "润色 Contemporary Accounting Research 稿件的行文，要求研究问题前置、会计术语规范、300 词以内摘要依次写明问题/预测/方法/发现/启示，并遵循 CAR 风格指南的脚注与作者-年份引用规范。"
 examples_zh:
-  - 使用CAR 写作风格处理此任务
-  - 帮我将CAR 写作风格应用到当前项目中
+  - "我的 CAR 摘要超过 300 词又缺要素，帮我重写"
+  - "帮我润色 CAR 引言，把研究问题和发现提到最前面"
 ---
 
 # Writing Style (car-writing-style)

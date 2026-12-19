@@ -14,12 +14,11 @@ tags:
 examples:
   - Use tacas workflow for this task
   - Help me apply tacas workflow to my current project
-name_zh: "TACAS 工作流程"
-description_zh: >-
-  TACAS 工作流程：面向TACAS的学术投稿与评审技能，围绕TACAS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "TACAS 项目流程"
+description_zh: "为 TACAS（ETAPS）投稿排期：从类别选择与期刊匹配出发，安排 EasyChair 论文截止、工具论文强制制品截止（约晚两周且与 PC 并行评审）、审稿回复窗口、录用通知、录用后自愿制品轮次、LNCS 最终版到报告的倒推计划。"
 examples_zh:
-  - 使用TACAS 工作流程处理此任务
-  - 帮我将TACAS 工作流程应用到当前项目中
+  - "帮我从 TACAS 的 EasyChair 截止日倒推整条时间线，包括工具制品截止和 rebuttal"
+  - "今年 ETAPS 日历公布了，帮我排一份 TACAS 投稿和制品的项目计划"
 ---
 
 # TACAS Workflow

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ectj writing style for this task
   - Help me apply ectj writing style to my current project
-name_zh: "ECTJ 写作风格"
-description_zh: >-
-  ECTJ 写作风格：面向THE Econometrics Journal的学术投稿与评审技能，围绕ECTJ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（EctJ）写作规范"
+description_zh: "按 RES/OUP 的紧凑风格修改 The Econometrics Journal 稿件：150 词 summary、约 20 页印刷篇幅纪律、定理表达清晰、一页内模拟总结、应用价值明确，且行文符合模板以通过编辑部初筛。"
 examples_zh:
-  - 使用ECTJ 写作风格处理此任务
-  - 帮我将ECTJ 写作风格应用到当前项目中
+  - "帮我把 EctJ 稿件的 summary 压到 150 词，并把模拟部分缩到一页内"
+  - "我的 The Econometrics Journal 论文铺得太开，帮我按 20 页印刷上限做删减"
 ---
 
 # EctJ Writing Style

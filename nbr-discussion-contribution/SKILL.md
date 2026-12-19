@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nbr discussion contribution for this task
   - Help me apply nbr discussion contribution to my current project
-name_zh: "NBR Discussion 贡献"
-description_zh: >-
-  NBR Discussion 贡献：面向Nankai Business Review的学术投稿与评审技能，围绕NBR Discussion 贡献提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论讨论与理论贡献"
+description_zh: "重写《南开管理评论》稿件的讨论与理论贡献：回扣引言提出的缺口，明确以扩展、边界条件或整合哪一种方式推进管理学理论，示范如何点名理论、机制与条件，而不是复述假设结果。"
 examples_zh:
-  - 使用NBR Discussion 贡献处理此任务
-  - 帮我将NBR Discussion 贡献应用到当前项目中
+  - "讨论部分只复述了 H1 成立，按《南开管理评论》的标准怎么写出理论贡献？"
+  - "帮我把理论贡献段改成边界条件命题，点名理论、机制和适用条件"
 ---
 
 # 讨论与理论贡献（nbr-discussion-contribution）

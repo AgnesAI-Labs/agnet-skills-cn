@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aaag tables figures for this task
   - Help me apply aaag tables figures to my current project
-name_zh: "AAAG 表格与图表"
-description_zh: >-
-  AAAG 表格与图表：面向Annals of the American Association of Geographers的学术投稿与评审技能，围绕AAAG 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国地理学家协会会刊图表制作"
+description_zh: "为《美国地理学家协会会刊》稿件制作或修改地图、图和表，按期刊制图标准与制图编辑的要求检查投影、分级方法、图例、数据归一化和无障碍配色。也帮助压缩图件以计入 11,000 词总篇幅上限。"
 examples_zh:
-  - 使用AAAG 表格与图表处理此任务
-  - 帮我将AAAG 表格与图表应用到当前项目中
+  - "审稿人说我地图的分级方式有误导性，帮我按 Annals 的制图标准改一下"
+  - "我这张专题地图需要补充哪些制图要素才能在印刷和灰度下都清晰？"
 ---
 
 # Maps, Figures & Tables (aaag-tables-figures)

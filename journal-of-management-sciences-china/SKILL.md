@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of management sciences china for this task
   - Help me apply journal of management sciences china to my current project
-name_zh: "管理学期刊 Sciences CHINA"
-description_zh: >-
-  管理学期刊 Sciences CHINA：面向中文社会科学期刊的学术投稿与评审技能，围绕管理学期刊 Sciences CHINA提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报期刊匹配"
+description_zh: "判断中文管理稿件是否契合《管理科学学报》以模型、证明、算法、优化为核心的数量管理科学定位，覆盖运筹优化、决策理论、数理金融、行为运作与系统建模，帮助区分该刊与偏经验研究的《管理世界》并列出投稿前核对要点。"
 examples_zh:
-  - 使用管理学期刊 Sciences CHINA处理此任务
-  - 帮我将管理学期刊 Sciences CHINA应用到当前项目中
+  - "这篇排队定价的模型加算法稿适合投《管理科学学报》吗？"
+  - "帮我判断这篇行为运作实验稿该投《管理科学学报》还是《管理世界》"
 ---
 
 # 《管理科学学报》投稿（journal-of-management-sciences-china）

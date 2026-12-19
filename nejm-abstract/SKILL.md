@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nejm abstract for this task
   - Help me apply nejm abstract to my current project
-name_zh: "NEJM 摘要"
-description_zh: >-
-  NEJM 摘要：面向NEJM的学术投稿与评审技能，围绕NEJM 摘要提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新英格兰医学杂志结构化摘要"
+description_zh: "《新英格兰医学杂志》（NEJM）的四段式结构化摘要：背景、方法、结果、结论，不超过 250 词，附试验注册号和资助来源，结果段以主要结局的效应量和 95% 置信区间开篇。"
 examples_zh:
-  - 使用NEJM 摘要处理此任务
-  - 帮我将NEJM 摘要应用到当前项目中
+  - "帮我把这篇 NEJM 投稿摘要改成不超过 250 词的四段式结构"
+  - "NEJM 摘要的结果部分只报了 P 值，帮我改成主要结局效应量加 95% 置信区间"
 ---
 
 # Structured Abstract (nejm-abstract)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sosp reproducibility for this task
   - Help me apply sosp reproducibility to my current project
-name_zh: "SOSP 可复现性"
-description_zh: >-
-  SOSP 可复现性：面向SOSP的学术投稿与评审技能，围绕SOSP 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 可复现性"
+description_zh: "在投稿前加固 SOSP 论文结果的可复现性：固定操作系统级环境、记录硬件与拓扑，让每张图都能从日志运行重新生成，区分测量噪声与效应量，并为录用后的产物评审打好基础。"
 examples_zh:
-  - 使用SOSP 可复现性处理此任务
-  - 帮我将SOSP 可复现性应用到当前项目中
+  - "帮我检查 SOSP 论文的实验环境和硬件拓扑是否记录完整"
+  - "我的 SOSP 图表没法从日志重新生成，帮我建立可复现的评测流水线"
 ---
 
 # SOSP Reproducibility

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing ransomware payment wallets for this task
   - Help me apply analyzing ransomware payment wallets to my current project
-name_zh: "分析勒索软件支付 Wallets"
-description_zh: >-
-  分析勒索软件支付 Wallets：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索赎金钱包追踪分析"
+description_zh: "借助 Chainalysis Reactor、WalletExplorer、blockchain.com API 等区块链分析工具追踪勒索软件加密货币支付流向，识别钱包聚类，跟踪资金经过混币器和交易所的路径，为执法归因提供支持。"
 examples_zh:
-  - 使用分析勒索软件支付 Wallets处理此任务
-  - 帮我将分析勒索软件支付 Wallets应用到当前项目中
+  - "勒索信里的比特币地址，帮我追踪资金流向和它属于哪个钱包聚类"
+  - "分析这个钱包地址经过混币器和交易所的转账路径"
 ---
 
 # Analyzing Ransomware Payment Wallets

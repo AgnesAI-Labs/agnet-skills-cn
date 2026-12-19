@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing browser forensics with hindsight for this task
   - Help me apply analyzing browser forensics with hindsight to my current project
-name_zh: "分析浏览器取证 Hindsight"
-description_zh: >-
-  分析浏览器取证 Hindsight：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Hindsight 浏览器取证分析"
+description_zh: "用 Hindsight 解析 Chrome、Edge、Brave、Opera、Vivaldi 等 Chromium 浏览器的数据库文件，提取并关联浏览历史、下载记录、Cookie、缓存、自动填充、保存的密码和扩展，输出 XLSX、JSON 或 SQLite 统一时间线，用于事件响应、内鬼调查或刑事案件。"
 examples_zh:
-  - 使用分析浏览器取证 Hindsight处理此任务
-  - 帮我将分析浏览器取证 Hindsight应用到当前项目中
+  - "分析这个 Chrome 用户目录，把浏览历史、下载和保存的密码按时间线导出来"
+  - "用 Hindsight 解析嫌疑人电脑的浏览器痕迹，生成时间线报告"
 ---
 
 # Analyzing Browser Forensics with Hindsight

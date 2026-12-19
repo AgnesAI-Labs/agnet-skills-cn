@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acs nano for this task
   - Help me apply acs nano to my current project
-name_zh: "ACS NANO 技能"
-description_zh: >-
-  ACS NANO 技能：面向英文学术期刊的学术投稿与评审技能，围绕ACS NANO 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACS Nano 期刊匹配"
+description_zh: "评估纳米科学与技术稿件是否匹配 ACS Nano：覆盖 1–100 nm 尺度的结构、现象与应用，要求严格的纳米尺度表征和超出小圈子的意义，并提示仅做增量纳米粒子合成的稿件可能被直接拒稿。"
 examples_zh:
-  - 使用ACS NANO 技能处理此任务
-  - 帮我将ACS NANO 技能应用到当前项目中
+  - "这篇新合成纳米颗粒的论文投 ACS Nano 会不会被桌拒？"
+  - "ACS Nano 对纳米尺度表征的要求有多高，帮我对照看看"
 ---
 
 # ACS Nano (acs-nano)

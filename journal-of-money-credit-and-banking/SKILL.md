@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of money credit and banking for this task
   - Help me apply journal of money credit and banking to my current project
-name_zh: "期刊 MONEY Credit 银行"
-description_zh: >-
-  期刊 MONEY Credit 银行：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊 MONEY Credit 银行提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JMCB 货币信用与银行期刊匹配"
+description_zh: "评估货币经济学、银行与宏观金融稿件是否契合 Journal of Money, Credit and Banking，强调应用与政策相关性，要求以规范实证或定量模型回应货币、信贷、银行和央行关切，并给出框定与投稿前检查。"
 examples_zh:
-  - 使用期刊 MONEY Credit 银行处理此任务
-  - 帮我将期刊 MONEY Credit 银行应用到当前项目中
+  - "这篇银行监管与信贷供给的稿子能投 JMCB 吗？"
+  - "按 Journal of Money, Credit and Banking 的要求检查政策和实证相关度"
 ---
 
 # Journal of Money, Credit and Banking (journal-of-money-credit-and-banking)

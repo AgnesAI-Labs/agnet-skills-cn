@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jape data analysis for this task
   - Help me apply jape data analysis to my current project
-name_zh: "JAPE 数据分析"
-description_zh: >-
-  JAPE 数据分析：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》数据分析"
+description_zh: "执行《应用计量经济学杂志》（Journal of Applied Econometrics）的估计与推断，从纯文本数据和程序生成所有图表，遵守主脚本规范、稳健推断、蒙特卡洛证据及 JAE Data Archive 的纯 ASCII/CSV 格式要求，确保可复现、可归档。"
 examples_zh:
-  - 使用JAPE 数据分析处理此任务
-  - 帮我将JAPE 数据分析应用到当前项目中
+  - "帮我搭好这篇应用计量论文的估计流程，让每张表都能从纯文本数据和主脚本重新生成"
+  - "我的 Journal of Applied Econometrics 论文要被要求提交 Data Archive，帮我检查数据格式和程序是否达标"
 ---
 
 # Data Analysis for JAE (jape-data-analysis)

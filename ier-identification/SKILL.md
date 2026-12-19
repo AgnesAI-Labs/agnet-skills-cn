@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ier identification for this task
   - Help me apply ier identification to my current project
-name_zh: "IER 识别"
-description_zh: >-
-  IER 识别：面向International Economic Review的学术投稿与评审技能，围绕IER 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IER 识别策略"
+description_zh: "当识别论证成为 International Economic Review 稿件瓶颈时，检验结构参数识别、实证因果识别或理论结果的紧致性，按 IER 的严谨标准审查数据到研究对象的映射，不代跑估计。"
 examples_zh:
-  - 使用IER 识别处理此任务
-  - 帮我将IER 识别应用到当前项目中
+  - "审稿人说我的结果只是标定，帮我把 IER 这篇结构模型的识别论证补强"
+  - "我这篇因果推断只用了 OLS 加控制变量，按 IER 的标准该怎么加强识别？"
 ---
 
 # Identification Strategy (ier-identification)

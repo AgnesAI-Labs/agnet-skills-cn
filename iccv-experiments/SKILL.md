@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iccv experiments for this task
   - Help me apply iccv experiments to my current project
-name_zh: "ICCV 实验"
-description_zh: >-
-  ICCV 实验：面向ICCV的学术投稿与评审技能，围绕ICCV 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICCV 实验设计"
+description_zh: "围绕 ICCV 三月初截止设计实验方案：先审计两年间隔带来的基准漂移，在基础模型时代保证基线比较公平，设计隔离机理的消融、定性结果与失败案例分析，并把决定性的实验排到截稿之前完成。"
 examples_zh:
-  - 使用ICCV 实验处理此任务
-  - 帮我将ICCV 实验应用到当前项目中
+  - "距离 ICCV 截稿还有六周，帮我把消融和主结果实验排个先后顺序"
+  - "审稿人可能说我的基线没调好，ICCV 论文里基础模型基线该怎么做公平比较？"
 ---
 
 # ICCV Experiments

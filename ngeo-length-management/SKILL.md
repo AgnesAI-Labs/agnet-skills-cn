@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ngeo length management for this task
   - Help me apply ngeo length management to my current project
-name_zh: "NGEO Length 管理"
-description_zh: >-
-  NGEO Length 管理：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO Length 管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》篇幅管理"
+description_zh: "当 Nature Geoscience 稿件超出约 3,000 词的 Article 正文上限、4–6 个展示项上限或 50 条参考文献上限时，判断哪些内容该删减、压缩或移入在线方法与补充信息。技能按该刊各栏目的实际字数与图表配额做分流，不从头重写内容。"
 examples_zh:
-  - 使用NGEO Length 管理处理此任务
-  - 帮我将NGEO Length 管理应用到当前项目中
+  - "我的 Nature Geoscience 正文超了 3000 词，哪些内容该挪到在线方法？"
+  - "图表和参考文献都超上限了，帮我按 Nature Geoscience 的配额做删减计划"
 ---
 
 # Nature Geoscience Length Management (ngeo-length-management)

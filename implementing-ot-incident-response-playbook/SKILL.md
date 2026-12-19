@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing ot incident response playbook for this task
   - Help me apply implementing ot incident response playbook to my current project
-name_zh: "实施 OT 事件响应手册"
-description_zh: >-
-  实施 OT 事件响应手册：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OT 事件响应预案"
+description_zh: "基于 SANS PICERL 编写 OT 专用事件响应预案，用 Python 引擎按安全、工艺、访问、侦察等维度判定事件严重级，协调 IT SOC、OT 工程和工厂运营，对齐 IEC 62443 与 NIST SP 800-82。"
 examples_zh:
-  - 使用实施 OT 事件响应手册处理此任务
-  - 帮我将实施 OT 事件响应手册应用到当前项目中
+  - "帮我写一份 OT/SCADA 事件响应预案，贴合 IEC 62443 和 NIST SP 800-82"
+  - "勒索软件袭击工厂时 IT SOC 和工艺工程师各自的处置流程该怎么衔接？"
 ---
 
 # Implementing OT Incident Response Playbook

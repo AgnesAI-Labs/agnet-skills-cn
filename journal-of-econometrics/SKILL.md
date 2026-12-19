@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of econometrics for this task
   - Help me apply journal of econometrics to my current project
-name_zh: "期刊计量经济"
-description_zh: >-
-  期刊计量经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊计量经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JoE 计量经济学杂志期刊匹配"
+description_zh: "《计量经济学杂志》（JoE）发表新估计量、渐近与有限样本理论、推断程序以及推动方法的应用计量研究；该技能评估理论或应用计量稿件是否适合本刊，胜出的论文必须给出性质被证明、行为被演示、别人真的会用的工具，而非一次性应用现有工具箱。"
 examples_zh:
-  - 使用期刊计量经济处理此任务
-  - 帮我将期刊计量经济应用到当前项目中
+  - "我的新检验统计量论文适合投 Journal of Econometrics 吗？帮我评估方法学贡献"
+  - "帮我把这篇应用计量论文按 JoE 的工具型贡献标准重新定位和改写贡献陈述"
 ---
 
 # Journal of Econometrics (journal-of-econometrics)

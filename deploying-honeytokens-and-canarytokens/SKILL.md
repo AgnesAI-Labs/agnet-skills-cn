@@ -14,12 +14,11 @@ tags:
 examples:
   - Use deploying honeytokens and canarytokens for this task
   - Help me apply deploying honeytokens and canarytokens to my current project
-name_zh: "部署蜜标 Canarytokens"
-description_zh: >-
-  部署蜜标 Canarytokens：欺骗技术领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "蜜标与 Canarytokens 部署"
+description_zh: "使用 Thinkst 开源 Canarytokens 项目在文件共享和凭据库等低遥测区域放置诱饵凭据、DNS 令牌、web bug URL、AWS 密钥、文档和 kubeconfig 等，被触碰时通过邮件或 webhook 告警。"
 examples_zh:
-  - 使用部署蜜标 Canarytokens处理此任务
-  - 帮我将部署蜜标 Canarytokens应用到当前项目中
+  - "帮我在文件共享里放几个 Canarytoken 文档和假 AWS 密钥，触发时发邮件告警"
+  - "用自托管的 canarytokens-docker 生成 DNS 令牌和 web bug 链接，接入我们的告警 webhook"
 ---
 # Deploying Honeytokens and Canarytokens
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acs catalysis for this task
   - Help me apply acs catalysis to my current project
-name_zh: "ACS Catalysis 技能"
-description_zh: >-
-  ACS Catalysis 技能：面向英文学术期刊的学术投稿与评审技能，围绕ACS Catalysis 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACS Catalysis 期刊匹配"
+description_zh: "判断催化方向稿件是否适合 ACS Catalysis：覆盖多相、均相、有机、生物、电与光催化，要求活性/选择性数据、表征与机理洞见相互支撑，而非只有活性数字，并给出定位框定、文风、投稿复核与桌拒判断。"
 examples_zh:
-  - 使用ACS Catalysis 技能处理此任务
-  - 帮我将ACS Catalysis 技能应用到当前项目中
+  - "我的电催化论文只测了活性，投 ACS Catalysis 够吗？"
+  - "ACS Catalysis 审稿人最看重哪些机理证据，帮我自查一下"
 ---
 
 # ACS Catalysis (acs-catalysis)

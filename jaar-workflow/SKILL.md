@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jaar workflow for this task
   - Help me apply jaar workflow to my current project
-name_zh: "JAAR 工作流程"
-description_zh: >-
-  JAAR 工作流程：面向Journal of the American Academy of Religion的学术投稿与评审技能，围绕JAAR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAAR 投稿流程"
+description_zh: "JAAR 投稿的总入口：按稿件生命周期把作者路由到对应的 JAAR 子技能，并在一开始就落实编辑部的把关要求，即文章必须回应宗教研究中具有广泛而根本意义的问题、超出子专门领域；只做分流，不撰写内容。"
 examples_zh:
-  - 使用JAAR 工作流程处理此任务
-  - 帮我将JAAR 工作流程应用到当前项目中
+  - "我刚有一篇宗教学论文，想投 JAAR，该从哪个技能开始准备？"
+  - "帮我按 JAAR 的流程看看现在这篇稿子处在哪一步、下一步该做什么"
 ---
 
 # JAAR Workflow Router (jaar-workflow)

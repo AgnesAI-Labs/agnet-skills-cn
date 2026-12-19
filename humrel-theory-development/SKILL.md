@@ -15,12 +15,11 @@ tags:
 examples:
   - Use humrel theory development for this task
   - Help me apply humrel theory development to my current project
-name_zh: "Humrel 理论发展"
-description_zh: >-
-  Humrel 理论发展：面向Human Relations的学术投稿与评审技能，围绕Humrel 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Human Relations 理论构建"
+description_zh: "为 Human Relations 稿件构建理论引擎：以社会理论为基础的社会机制、过程与方差逻辑、核心构念和边界条件，回应“理论太薄”“事后拼凑”等批评；不负责选择方法或分析。"
 examples_zh:
-  - 使用Humrel 理论发展处理此任务
-  - 帮我将Humrel 理论发展应用到当前项目中
+  - "我的 HR 稿子理论只是方框加箭头，没有社会机制，帮我重搭理论框架"
+  - "Human Relations 审稿人说我把 resilience 当装饰词，帮我用社会理论重新论证这个概念"
 ---
 
 # Theory Development (humrel-theory-development)

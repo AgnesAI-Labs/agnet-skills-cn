@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeri rebuttal for this task
   - Help me apply aeri rebuttal to my current project
-name_zh: "AERI 审稿回复"
-description_zh: >-
-  AERI 审稿回复：面向AER Insights的学术投稿与评审技能，围绕AERI 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AER Insights 审稿回复"
+description_zh: "应对《美国经济评论：洞察》（AER: Insights）的有条件录用决定：在约八周窗口内、通常不再送审的情况下，围绕编辑来信简明、决断地列出修改与回应，不重新争论已定问题。"
 examples_zh:
-  - 使用AERI 审稿回复处理此任务
-  - 帮我将AERI 审稿回复应用到当前项目中
+  - "收到 AER Insights 的 conditional accept，帮我按编辑来信写一份简洁的回复和修改清单"
+  - "编辑给了大概八周时间返修，回复信该包含哪些内容？"
 ---
 
 # Conditional-Accept Response (aeri-rebuttal)

@@ -15,11 +15,10 @@ examples:
   - Use edbt reproducibility for this task
   - Help me apply edbt reproducibility to my current project
 name_zh: "EDBT 可复现性"
-description_zh: >-
-  EDBT 可复现性：面向EDBT的学术投稿与评审技能，围绕EDBT 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 EDBT 数据库系统论文的可复现性：可运行 artifact、固定的环境与负载、数据集和查询日志来源、结论到证据的映射、诚实标注可复现程度，以及论文与包在 OpenProceedings 记录上保持一致。"
 examples_zh:
-  - 使用EDBT 可复现性处理此任务
-  - 帮我将EDBT 可复现性应用到当前项目中
+  - "帮我给 EDBT 论文建一张 claim 到证据位置的映射表，检查可复现性缺口"
+  - "审稿人问我的 EDBT artifact 能复现到什么程度，帮我按诚实分级来写说明"
 ---
 
 # EDBT Reproducibility

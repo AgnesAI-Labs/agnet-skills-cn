@@ -15,12 +15,11 @@ tags:
 examples:
   - Use popdevr review process for this task
   - Help me apply popdevr review process to my current project
-name_zh: "Popdevr 审稿流程"
-description_zh: >-
-  Popdevr 审稿流程：面向Population and Development Review的学术投稿与评审技能，围绕Popdevr 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口与发展评论审稿流程"
+description_zh: "说明《人口与发展评论》（PDR）如何评审稿件：先由编辑委员会筛选再送至少两位双匿名外审、首次决定通常约三个月，帮助预期时间线并针对筛选与审稿人可能的质疑提前准备。"
 examples_zh:
-  - 使用Popdevr 审稿流程处理此任务
-  - 帮我将Popdevr 审稿流程应用到当前项目中
+  - "投 PDR 之前想了解一下它的编辑筛选和双匿名审稿流程"
+  - "PDR 稿子为什么没送外审就被拒了？它的评审标准怎么理解？"
 ---
 
 # Review Process (popdevr-review-process)

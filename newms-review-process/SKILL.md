@@ -15,12 +15,11 @@ tags:
 examples:
   - Use newms review process for this task
   - Help me apply newms review process to my current project
-name_zh: "NEWMS 审稿流程"
-description_zh: >-
-  NEWMS 审稿流程：面向NEW Media and Society的学术投稿与评审技能，围绕NEWMS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新媒体与社会审稿流程"
+description_zh: "说明《新媒体与社会》（New Media & Society）的严格双向匿名评审如何运作、跨学科审稿人看重什么，以及同类期刊的决定类别；既可投稿前预判质疑，也能在收到决定信后判断是否值得修改。适合评估该刊的筛选难度与投入产出时参考，不代写论文或回复信。"
 examples_zh:
-  - 使用NEWMS 审稿流程处理此任务
-  - 帮我将NEWMS 审稿流程应用到当前项目中
+  - "NM&S 的审稿有多严？投稿前帮我按审稿人可能的质疑压测一遍"
+  - "收到 New Media & Society 的决定信，该怎么理解各条意见的分量？"
 ---
 
 # Review Process (newms-review-process)

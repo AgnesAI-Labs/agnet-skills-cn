@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jimf submission for this task
   - Help me apply jimf submission to my current project
-name_zh: "JIMF 投稿"
-description_zh: >-
-  JIMF 投稿：面向Journal of International Money and Finance的学术投稿与评审技能，围绕JIMF 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际货币与金融杂志投稿检查"
+description_zh: "通过 Elsevier Editorial Manager 做 JIMF 投稿前最终核查：文件集、摘要、Highlights、JEL 代码、利益冲突与 CRediT 声明、数据可用性声明和体例。"
 examples_zh:
-  - 使用JIMF 投稿处理此任务
-  - 帮我将JIMF 投稿应用到当前项目中
+  - "明天要在 Editorial Manager 提交 JIMF 了，帮我核对 Highlights、JEL 和数据声明"
+  - "帮我检查 JIMF 投稿文件包是否齐全，CRediT 和利益冲突声明有没有漏"
 ---
 
 # Submission Preflight (jimf-submission)

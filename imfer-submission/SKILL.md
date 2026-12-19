@@ -14,12 +14,11 @@ tags:
 examples:
   - Use imfer submission for this task
   - Help me apply imfer submission to my current project
-name_zh: "IMFER 投稿"
-description_zh: >-
-  IMFER 投稿：面向IMF Economic Review的学术投稿与评审技能，围绕IMFER 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMF Economic Review 投稿检查"
+description_zh: "通过 Editorial Manager 提交 IMF Economic Review 前的最终预检：双盲匿名、斜体摘要与 JEL 代码、Chicago 引注体例、独立作者简介文件和数据可用性声明，确保主文件不泄露作者身份。"
 examples_zh:
-  - 使用IMFER 投稿处理此任务
-  - 帮我将IMFER 投稿应用到当前项目中
+  - "明天要交 IMF Economic Review，帮我检查匿名、斜体摘要和 JEL 代码有没有遗漏"
+  - "IMF Economic Review 的 Editorial Manager 投稿需要哪些文件，作者简介要单独上传吗？"
 ---
 
 # Submission Preflight (imfer-submission)

@@ -16,11 +16,10 @@ examples:
   - Use pods topic selection for this task
   - Help me apply pods topic selection to my current project
 name_zh: "PODS 选题定位"
-description_zh: >-
-  PODS 选题定位：面向PODS的学术投稿与评审技能，围绕PODS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断数据管理项目该投 ACM PODS 数据库理论研讨会，还是转向 SIGMOD/VLDB/ICDE 系统会议、ICDT、LICS/ICALP/STOC 理论会议或 TODS/LMCS/JACM 期刊，依据贡献形态、换结果测试以及 PODS 与 ICDT 的社群差异。"
 examples_zh:
-  - 使用PODS 选题定位处理此任务
-  - 帮我将PODS 选题定位应用到当前项目中
+  - "我这篇查询复杂度论文该投 PODS 还是 ICDT？"
+  - "这个数据管理项目偏系统实现，投 PODS 合适吗还是改投 VLDB？"
 ---
 
 # PODS Topic Selection

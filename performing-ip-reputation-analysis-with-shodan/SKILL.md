@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing ip reputation analysis with shodan for this task
   - Help me apply performing ip reputation analysis with shodan to my current project
-name_zh: "执行 IP Reputation 分析 Shodan"
-description_zh: >-
-  执行 IP Reputation 分析 Shodan：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Shodan IP 信誉分析"
+description_zh: "使用 Shodan API 和 InternetDB 免费接口分析 IP 的开放端口、运行服务、已知漏洞与托管归属，为告警分诊和威胁情报富化提供 IP 信誉与威胁等级判断。"
 examples_zh:
-  - 使用执行 IP Reputation 分析 Shodan处理此任务
-  - 帮我将执行 IP Reputation 分析 Shodan应用到当前项目中
+  - "这条告警的源 IP 用 Shodan 查一下开放端口和已知漏洞，判断是否恶意外联"
+  - "把这份 IP 列表批量跑 Shodan，输出托管服务和风险等级"
 ---
 # Performing IP Reputation Analysis with Shodan
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx texml ruby for this task
   - Help me apply telnyx texml ruby to my current project
-name_zh: "Telnyx TeXML Ruby 接口"
-description_zh: >-
-  Telnyx TeXML Ruby 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx TeXML 语音应用（Ruby）"
+description_zh: "Ruby 项目接入 TeXML 语音应用时可参考该技能，覆盖应用配置、呼叫控制、会议、录音、队列与流的创建和查询。"
 examples_zh:
-  - 使用Telnyx TeXML Ruby 接口处理此任务
-  - 帮我将Telnyx TeXML Ruby 接口应用到当前项目中
+  - "Ruby 里怎么注册 TeXML 应用并查询通话记录"
+  - "用 Ruby SDK 管理 TeXML 的会议和录音"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

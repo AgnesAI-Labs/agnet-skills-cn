@@ -15,12 +15,11 @@ tags:
 examples:
   - Use issta artifact evaluation for this task
   - Help me apply issta artifact evaluation to my current project
-name_zh: "ISSTA 制品评估"
-description_zh: >-
-  ISSTA 制品评估：面向ISSTA的学术投稿与评审技能，围绕ISSTA 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISSTA 产物评估"
+description_zh: "为 ISSTA 工具、基准和结果打包产物评审材料：按 ACM 徽章要求把产物存入可分配 DOI 的归档，提交匿名评审副本，按需提供容器或虚拟机以及 README、REQUIREMENTS、STATUS、LICENSE 文件，给出可运行入口，并对照评审最先尝试的运行项。"
 examples_zh:
-  - 使用ISSTA 制品评估处理此任务
-  - 帮我将ISSTA 制品评估应用到当前项目中
+  - "帮我把 ISSTA 的模糊测试工具和基准整理成产物评审包，包括容器和 README"
+  - "ISSTA 的 Artifacts Available 和 Reusable 徽章还差什么，帮我逐项核对"
 ---
 
 # ISSTA Artifact Evaluation

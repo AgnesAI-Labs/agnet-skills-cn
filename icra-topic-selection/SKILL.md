@@ -16,11 +16,10 @@ examples:
   - Use icra topic selection for this task
   - Help me apply icra topic selection to my current project
 name_zh: "ICRA 选题定位"
-description_zh: >-
-  ICRA 选题定位：面向ICRA的学术投稿与评审技能，围绕ICRA 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在动手排版前为机器人项目选路：判断工作是否符合 ICRA 定位，在 ICRA 直接投稿与带会议报告的 RA-L 期刊路径之间选择，或根据贡献类型、证据形态和实体化检验分流到 IROS、RSS、CoRL、T-RO、HRI、CASE。"
 examples_zh:
-  - 使用ICRA 选题定位处理此任务
-  - 帮我将ICRA 选题定位应用到当前项目中
+  - "我的机器人抓取论文该直接投 ICRA，还是走 RA-L 加会议报告？"
+  - "我的工作偏人机交互，ICRA、HRI 和 IROS 哪个更合适？"
 ---
 
 # ICRA Topic Selection

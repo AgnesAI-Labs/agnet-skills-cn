@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx video ruby for this task
   - Help me apply telnyx video ruby to my current project
-name_zh: "Telnyx 视频 Ruby"
-description_zh: >-
-  Telnyx 视频 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 视频会议室（Ruby）"
+description_zh: "Ruby 客户端操作 Telnyx Video 房间资源，可新建视频会议室、查看现有房间、调整设置或删除房间，适合远程会议类应用。"
 examples_zh:
-  - 使用Telnyx 视频 Ruby处理此任务
-  - 帮我将Telnyx 视频 Ruby应用到当前项目中
+  - "Ruby 里怎么新建一个 Telnyx 视频房间"
+  - "用 Ruby SDK 列出视频房间并更新配置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

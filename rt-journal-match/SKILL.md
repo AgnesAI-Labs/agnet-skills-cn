@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rt journal match for this task
   - Help me apply rt journal match to my current project
-name_zh: "RT 期刊 MATCH"
-description_zh: >-
-  RT 期刊 MATCH：面向Research Toolkit的学术投稿与评审技能，围绕RT 期刊 MATCH提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "期刊匹配推荐"
+description_zh: "回答「这篇稿子该投哪里」：从 744 个期刊会议索引中用 match_venues.py 筛选候选，按冲刺、匹配、保底分档排序并给出拒稿后的改投阶梯。"
 examples_zh:
-  - 使用RT 期刊 MATCH处理此任务
-  - 帮我将RT 期刊 MATCH应用到当前项目中
+  - "我这篇稿子该投哪个期刊？帮我按冲刺、匹配、保底给候选"
+  - "刚被拒了，帮我从 744 个期刊里找合适的改投目标"
 ---
 
 # Journal-Match (rt-journal-match)

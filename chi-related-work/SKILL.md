@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chi related work for this task
   - Help me apply chi related work to my current project
-name_zh: "CHI 相关工作"
-description_zh: >-
-  CHI 相关工作：面向CHI的学术投稿与评审技能，围绕CHI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 相关工作"
+description_zh: "构建 ACM CHI 论文的相关工作：覆盖 HCI 会议家族与 CHI 借鉴的非计算机学科，对齐近几届 CHI 的研究脉络并保持自引匿名——在该刊文献情境不足是最常触发的辅助桌拒理由。"
 examples_zh:
-  - 使用CHI 相关工作处理此任务
-  - 帮我将CHI 相关工作应用到当前项目中
+  - "帮我补全 CHI 论文的相关工作，对齐最近几届 CHI 的研究"
+  - "审稿前筛选说我的 CHI 稿件缺乏文献情境，怎么把相关工作写扎实？"
 ---
 
 # CHI Related Work

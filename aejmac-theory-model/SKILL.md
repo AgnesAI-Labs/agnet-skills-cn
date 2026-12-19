@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmac theory model for this task
   - Help me apply aejmac theory model to my current project
-name_zh: "Aejmac 理论模型"
-description_zh: >-
-  Aejmac 理论模型：面向AEJ Macroeconomics的学术投稿与评审技能，围绕Aejmac 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 宏观经济学理论模型"
+description_zh: "当定量模型成为 AEJ: Macro 稿件瓶颈时，对 DSGE、新凯恩斯、异质性主体（HANK / Aiyagari-Bewley）或结构估计的校准、参数识别、求解精度和反事实有效性进行检验，要求模型纪律而非装饰。"
 examples_zh:
-  - 使用Aejmac 理论模型处理此任务
-  - 帮我将Aejmac 理论模型应用到当前项目中
+  - "审稿人问每个校准参数由什么约束，帮我梳理参数识别论证"
+  - "我的 HANK 模型没报告求解精度和未目标矩，该怎么补？"
 ---
 
 # Quantitative Theory & Model Discipline (aejmac-theory-model)

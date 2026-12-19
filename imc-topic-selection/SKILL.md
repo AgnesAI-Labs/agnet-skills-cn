@@ -16,11 +16,10 @@ examples:
   - Use imc topic selection for this task
   - Help me apply imc topic selection to my current project
 name_zh: "IMC 选题定位"
-description_zh: >-
-  IMC 选题定位：面向IMC的学术投稿与评审技能，围绕IMC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一项实证网络测量工作该投 ACM IMC，还是转投 SIGCOMM、NSDI、CoNEXT、PAM、USENIX Security、WWW 或期刊：用 measurement-first 检验、数据集与观测点视角、伦理门槛检查和两个截稿周期来定位。"
 examples_zh:
-  - 使用IMC 选题定位处理此任务
-  - 帮我将IMC 选题定位应用到当前项目中
+  - "我的网络部署测量研究是投 IMC 还是 SIGCOMM 更合适？"
+  - "帮我用 IMC 的 measurement-first 标准判断这个项目算不算测量贡献"
 ---
 
 # IMC Topic Selection

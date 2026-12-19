@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx webrtc ruby for this task
   - Help me apply telnyx webrtc ruby to my current project
-name_zh: "Telnyx WebRTC Ruby 接口"
-description_zh: >-
-  Telnyx WebRTC Ruby 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC 凭据管理（Ruby）"
+description_zh: "Ruby 服务调用 Telnyx WebRTC 接口管理凭据和移动推送通知配置，为浏览器及手机软电话应用提供鉴权与推送参数。"
 examples_zh:
-  - 使用Telnyx WebRTC Ruby 接口处理此任务
-  - 帮我将Telnyx WebRTC Ruby 接口应用到当前项目中
+  - "Ruby 里怎么创建和撤销 WebRTC 凭据"
+  - "用 Ruby SDK 更新 Telnyx 移动推送设置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

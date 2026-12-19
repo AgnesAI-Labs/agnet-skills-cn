@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jru theory model for this task
   - Help me apply jru theory model to my current project
-name_zh: "JRU 理论模型"
-description_zh: >-
-  JRU 理论模型：面向Journal of RISK and Uncertainty的学术投稿与评审技能，围绕JRU 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "风险与不确定性杂志理论模型"
+description_zh: "当决策理论表示成为《风险与不确定性杂志》（JRU）稿件瓶颈时，打磨风险与不确定性下选择的模型：公理化基础、函数形式和行为含义，说明模型排除了什么以及相比期望效用有何新预测。只加固模型，不编造证据。"
 examples_zh:
-  - 使用JRU 理论模型处理此任务
-  - 帮我将JRU 理论模型应用到当前项目中
+  - "我的 JRU 稿子用了 CRRA 加 Prelec 权重却没说排除什么，帮我补公理和行为含义"
+  - "审稿人问我的模型比期望效用多预测了什么，帮我把答案写清楚"
 ---
 
 # Theory and Model Craft (jru-theory-model)

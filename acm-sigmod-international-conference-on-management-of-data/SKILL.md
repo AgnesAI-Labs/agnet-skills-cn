@@ -18,12 +18,11 @@ tags:
 examples:
   - Use acm sigmod international conference on management of data for this task
   - Help me apply acm sigmod international conference on management of data to my current project
-name_zh: "ACM SIGMOD 国际会议管理数据"
-description_zh: >-
-  ACM SIGMOD 国际会议管理数据：面向计算机科学会议的学术投稿与评审技能，围绕ACM SIGMOD 国际会议管理数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 数据管理会议匹配"
+description_zh: "判断数据库系统、查询处理、事务、数据湖与面向数据系统的机器学习等稿件是否适合数据库旗舰会议 ACM SIGMOD，要求扎实的系统或算法贡献及真实负载，并附带投稿检查与审稿回复策略。"
 examples_zh:
-  - 使用ACM SIGMOD 国际会议管理数据处理此任务
-  - 帮我将ACM SIGMOD 国际会议管理数据应用到当前项目中
+  - "我的查询优化论文投 SIGMOD 够格吗？"
+  - "SIGMOD 投稿前要核对哪些流程和桌拒风险？"
 ---
 
 # ACM SIGMOD International Conference on Management of Data (SIGMOD)

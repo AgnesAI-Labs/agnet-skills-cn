@@ -16,11 +16,10 @@ examples:
   - Use jebo topic selection for this task
   - Help me apply jebo topic selection to my current project
 name_zh: "JEBO 选题定位"
-description_zh: >-
-  JEBO 选题定位：面向Journal of Economic Behavior and Organization的学术投稿与评审技能，围绕JEBO 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一个行为、实验或组织经济学问题适合投 Journal of Economic Behavior & Organization 还是兄弟刊物，并打磨行为切入点，例如与实验经济学、GEB、经济心理学杂志的边界区分。"
 examples_zh:
-  - 使用JEBO 选题定位处理此任务
-  - 帮我将JEBO 选题定位应用到当前项目中
+  - "这个博弈实验选题投 Journal of Economic Behavior & Organization 还是 Experimental Economics 更合适？"
+  - "我的因果研究很扎实，但行为角度比较弱，帮我按 JEBO 的定位重新包装一下"
 ---
 
 # Topic Selection (jebo-topic-selection)

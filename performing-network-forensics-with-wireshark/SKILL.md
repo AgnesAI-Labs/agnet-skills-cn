@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing network forensics with wireshark for this task
   - Help me apply performing network forensics with wireshark to my current project
-name_zh: "执行网络取证 Wireshark"
-description_zh: >-
-  执行网络取证 Wireshark：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Wireshark 网络取证"
+description_zh: "使用 Wireshark 和 tshark 分析 PCAP/PCAPNG 流量，重建网络事件，提取传输的文件和凭据，识别 C2 通信和数据外带，寻找恶意软件分析中的网络失陷指标。"
 examples_zh:
-  - 使用执行网络取证 Wireshark处理此任务
-  - 帮我将执行网络取证 Wireshark应用到当前项目中
+  - "分析这个 PCAP，找出 C2 通信和可能的文件外传"
+  - "用 tshark 从抓包里把通过 HTTP 上传的文件和明文凭据提取出来"
 ---
 
 # Performing Network Forensics with Wireshark

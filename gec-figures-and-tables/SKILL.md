@@ -15,12 +15,11 @@ tags:
 examples:
   - Use gec figures and tables for this task
   - Help me apply gec figures and tables to my current project
-name_zh: "GEC 图表与表格"
-description_zh: >-
-  GEC 图表与表格：面向Global Environmental Change的学术投稿与评审技能，围绕GEC 图表与表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球环境变化图表制作"
+description_zh: "设计 Global Environmental Change 的图、表、框架示意图和地图以及必需的 Highlights，使展品跨学科自含、在黑白印刷下仍可读，并判断哪些放正文、哪些进补充材料。"
 examples_zh:
-  - 使用GEC 图表与表格处理此任务
-  - 帮我将GEC 图表与表格应用到当前项目中
+  - "帮我为 GEC 论文画一张跨学科读者也能看懂的概念框架图"
+  - "按 Global Environmental Change 要求写 3–5 条 Highlights 并整理主图表"
 ---
 
 # Figures & Tables (gec-figures-and-tables)

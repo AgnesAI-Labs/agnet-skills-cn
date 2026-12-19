@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting credential dumping techniques for this task
   - Help me apply detecting credential dumping techniques to my current project
-name_zh: "检测凭据 Dumping 技术"
-description_zh: >-
-  检测凭据 Dumping 技术：威胁检测领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows 凭据转储检测"
+description_zh: "通过 Sysmon 事件 ID 10 进程访问日志、Windows 安全日志和 SIEM 关联规则，检测 Mimikatz 等工具对 LSASS 内存、SAM 数据库和 NTDS.dit 的凭据窃取行为。"
 examples_zh:
-  - 使用检测凭据 Dumping 技术处理此任务
-  - 帮我将检测凭据 Dumping 技术应用到当前项目中
+  - "用 Sysmon 事件 ID 10 排查哪台主机有人读取 LSASS 内存"
+  - "在 SIEM 里写关联规则检测 SAM 和 NTDS.dit 转储痕迹"
 ---
 
 # Detecting Credential Dumping Techniques

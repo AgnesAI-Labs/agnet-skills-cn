@@ -17,12 +17,11 @@ tags:
 examples:
   - Use testing api for broken object level authorization for this task
   - Help me apply testing api for broken object level authorization to my current project
-name_zh: "测试 API 失效 Object 级别授权"
-description_zh: >-
-  测试 API 失效 Object 级别授权：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 对象级授权漏洞测试（BOLA）"
+description_zh: "针对 REST 和 GraphQL API 测试失效的对象级授权（BOLA/IDOR，OWASP API1:2023）：截获请求、定位对象 ID 参数，替换成其他用户的 ID 验证服务端是否逐个对象做授权检查。"
 examples_zh:
-  - 使用测试 API 失效 Object 级别授权处理此任务
-  - 帮我将测试 API 失效 Object 级别授权应用到当前项目中
+  - "用两个账号的 token 互换订单 ID，测试这个 API 有没有 BOLA 漏洞"
+  - "帮我系统性地测一下 /api/users/{id} 这类接口能不能越权读取别人的数据"
 ---
 # Testing API for Broken Object Level Authorization
 

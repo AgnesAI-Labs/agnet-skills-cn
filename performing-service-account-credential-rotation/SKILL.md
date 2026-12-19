@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing service account credential rotation for this task
   - Help me apply performing service account credential rotation to my current project
-name_zh: "执行服务账户凭据 Rotation"
-description_zh: >-
-  执行服务账户凭据 Rotation：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "服务账号凭据轮换"
+description_zh: "自动化 Active Directory、云平台和应用数据库的服务账号凭据轮换，定期替换密码、API 密钥和保险库中的密钥，并同步到所有依赖方，消除长期共享密钥的暴露风险。"
 examples_zh:
-  - 使用执行服务账户凭据 Rotation处理此任务
-  - 帮我将执行服务账户凭据 Rotation应用到当前项目中
+  - "帮我设计服务账号的自动化凭据轮换流程，覆盖 AD、云和数据库"
+  - "这些应用使用的 API 密钥已经好几年没换了，怎么安全地轮换并同步到各系统"
 ---
 
 # Performing Service Account Credential Rotation

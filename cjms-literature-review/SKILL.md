@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cjms literature review for this task
   - Help me apply cjms literature review to my current project
-name_zh: "CJMS 文献综述"
-description_zh: >-
-  CJMS 文献综述：面向Chinese Journal of Management Science的学术投稿与评审技能，围绕CJMS 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国管理科学文献综述"
+description_zh: "帮《中国管理科学》稿件写双线文献综述与贡献定位：中文线覆盖本刊及管理科学学报等近 3–5 年同主题文献，国际线锚定方法源头与前沿，并在问题、方法、发现三层说清可命名的增量，同时遵守顺序编码制。"
 examples_zh:
-  - 使用CJMS 文献综述处理此任务
-  - 帮我将CJMS 文献综述应用到当前项目中
+  - "帮我按中国管理科学的中文线和国际线双线要求重写文献综述并定位贡献"
+  - "审稿人问我的模型和已有文献有什么区别，帮我写出一句话方法层增量"
 ---
 
 # 文献综述与贡献定位（cjms-literature-review）

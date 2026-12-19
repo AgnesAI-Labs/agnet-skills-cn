@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing ios app security assessment for this task
   - Help me apply performing ios app security assessment to my current project
-name_zh: "执行 iOS 应用安全评估"
-description_zh: >-
-  执行 iOS 应用安全评估：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "iOS 应用安全评估"
+description_zh: "对 iOS 应用开展综合安全评估，使用 Frida 动态插桩、Objection 探索运行时、绕过 SSL 绑定抓包、提取 keychain 凭据并做 IPA 静态分析，对照 OWASP MASTG 评估数据保护与传输安全。"
 examples_zh:
-  - 使用执行 iOS 应用安全评估处理此任务
-  - 帮我将执行 iOS 应用安全评估应用到当前项目中
+  - "对这个 iOS App 做一次安全评估，先绕过 SSL pinning 再抓包看接口"
+  - "从 IPA 里提取 keychain 数据库和硬编码密钥，检查有没有敏感信息泄露"
 ---
 # Performing iOS App Security Assessment
 

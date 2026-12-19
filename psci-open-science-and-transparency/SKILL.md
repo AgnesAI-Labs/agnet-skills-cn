@@ -16,12 +16,11 @@ tags:
 examples:
   - Use psci open science and transparency for this task
   - Help me apply psci open science and transparency to my current project
-name_zh: "PSCI 开放科学与透明度"
-description_zh: >-
-  PSCI 开放科学与透明度：面向Psychological Science的学术投稿与评审技能，围绕PSCI 开放科学与透明度提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学开放科学与透明"
+description_zh: "满足《心理科学》（Psychological Science）的开放科学要求：2024 年 1 月 1 日起投稿须开放数据与材料（可逐案申请豁免），在引言与方法之间放置研究透明声明，为共享内容使用持久标识符；透明性限制和预注册质量还会影响编辑决定。技能帮你组建合规材料，不替代政策豁免。"
 examples_zh:
-  - 使用PSCI 开放科学与透明度处理此任务
-  - 帮我将PSCI 开放科学与透明度应用到当前项目中
+  - "我准备投 Psychological Science，帮我写研究透明声明并规划数据和材料的开放方式"
+  - "我的数据涉及隐私无法公开，怎么按《心理科学》的要求申请豁免并说明限制"
 ---
 
 # Open Science & Transparency (psci-open-science-and-transparency)

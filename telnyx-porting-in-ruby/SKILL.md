@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx porting in ruby for this task
   - Help me apply telnyx porting in ruby to my current project
-name_zh: "Telnyx 携号转网 Ruby"
-description_zh: >-
-  Telnyx 携号转网 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码携入（Ruby）"
+description_zh: "Telnyx Ruby SDK 示例，检查号码可携转性、创建携入订单、上传授权书（LOA）等文件并跟踪号码携入状态，说明 API Key 读取与错误处理方式。"
 examples_zh:
-  - 使用Telnyx 携号转网 Ruby处理此任务
-  - 帮我将Telnyx 携号转网 Ruby应用到当前项目中
+  - "用 Ruby SDK 检查这个号码能不能携入 Telnyx 并创建携入订单"
+  - "用 Ruby SDK，上传号码携入的 LOA 文件并跟踪携转进度"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

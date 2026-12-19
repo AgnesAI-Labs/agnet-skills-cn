@@ -20,12 +20,11 @@ tags:
 examples:
   - Use european conference on machine learning and principles and practice of knowledge discovery for this task
   - Help me apply european conference on machine learning and principles and practice of knowledge discovery to my current project
-name_zh: "欧洲会议机器学习 Principles 与实践 Knowledge 发现"
-description_zh: >-
-  欧洲会议机器学习 Principles 与实践 Knowledge 发现：面向计算机科学会议的学术投稿与评审技能，围绕欧洲会议机器学习 Principles 与实践 Knowledge 发现提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECML PKDD 会议匹配"
+description_zh: "检验机器学习或数据挖掘论文投向 ECML PKDD（欧洲机器学习与知识发现原则与实践会议）的合适程度，涵盖方法、挖掘、应用与以数据为中心的人工智能，并评估贡献定位与投稿风险。"
 examples_zh:
-  - 使用欧洲会议机器学习 Principles 与实践 Knowledge 发现处理此任务
-  - 帮我将欧洲会议机器学习 Principles 与实践 Knowledge 发现应用到当前项目中
+  - "这篇数据挖掘论文投 ECML PKDD 合适吗？"
+  - "帮我把稿件重新定位到 ECML PKDD 的 data-centric AI 方向"
 ---
 
 # European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD)

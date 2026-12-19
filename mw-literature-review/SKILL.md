@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mw literature review for this task
   - Help me apply mw literature review to my current project
-name_zh: "MW 文献综述"
-description_zh: >-
-  MW 文献综述：面向Journal of Management World的学术投稿与评审技能，围绕MW 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界文献综述"
+description_zh: "按《管理世界》偏好的三层对话式结构改写文献综述：国际主流脉络、中国本土研究、本文位置层层递进，同时核对中英文文献配比、五年内文献与顶刊占比，避免写成按时间罗列的清单。"
 examples_zh:
-  - 使用MW 文献综述处理此任务
-  - 帮我将MW 文献综述应用到当前项目中
+  - "我的综述全是英文文献，怎么补上《管理世界》《经济研究》里同主题的中文经典？"
+  - "帮我把按时间罗列的文献综述改成《管理世界》要求的三层对话式结构"
 ---
 
 # 管理世界文献综述（mw-literature-review）

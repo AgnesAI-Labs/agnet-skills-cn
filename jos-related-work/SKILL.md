@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jos related work for this task
   - Help me apply jos related work to my current project
-name_zh: "JOS 相关工作"
-description_zh: >-
-  JOS 相关工作：面向Journal of Software的学术投稿与评审技能，围绕JOS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报相关工作与综述"
+description_zh: "撰写《软件学报》稿件的工作或综述：按软件工程、系统软件、程序设计语言、数据库、网络与分布式、安全等分线整理文献，以「差异优先」讲清本文增量，并兼顾中英文文献和本刊近期论文。"
 examples_zh:
-  - 使用JOS 相关工作处理此任务
-  - 帮我将JOS 相关工作应用到当前项目中
+  - "帮我把这篇准备投《软件学报》的相关工作按软件学科分线重写，突出与已有工作的差异"
+  - "我的综述类《软件学报》稿件缺分类框架，帮我搭一个并补齐近三年本刊相关工作"
 ---
 
 # 《软件学报》相关工作与文献综述 (Journal of Software Related Work)

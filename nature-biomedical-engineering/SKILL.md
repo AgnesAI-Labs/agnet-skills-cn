@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature biomedical engineering for this task
   - Help me apply nature biomedical engineering to my current project
-name_zh: "自然 Biomedical 工程"
-description_zh: >-
-  自然 Biomedical 工程：面向工程与技术期刊的学术投稿与评审技能，围绕自然 Biomedical 工程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·生物医学工程》期刊匹配"
+description_zh: "生物医学工程或健康技术稿件与 Nature Biomedical Engineering 的契合度：看重对医学或生物学的实际意义和转化潜力，需要严谨的生物或临床验证而非仅台架演示，并可给出器件、生物材料或临床路径的定位。"
 examples_zh:
-  - 使用自然 Biomedical 工程处理此任务
-  - 帮我将自然 Biomedical 工程应用到当前项目中
+  - "我的可穿戴传感器论文只有体外实验，投 Nature Biomedical Engineering 合适吗？"
+  - "按该刊要求，帮我梳理这篇诊断器件论文的转化意义和验证缺口"
 ---
 
 # Nature Biomedical Engineering (nature-biomedical-engineering)

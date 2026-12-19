@@ -17,12 +17,11 @@ tags:
 examples:
   - Use building attack pattern library from cti reports for this task
   - Help me apply building attack pattern library from cti reports to my current project
-name_zh: "构建攻击 Pattern 图书馆 CTI 报告"
-description_zh: >-
-  构建攻击 Pattern 图书馆 CTI 报告：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CTI 报告攻击模式库构建"
+description_zh: "用 stix2、mitreattack-python 和 spaCy 解析 Mandiant、CrowdStrike、Talos、Microsoft 等厂商的威胁情报报告，抽取对手行为并映射到 MITRE ATT&CK 技术 ID，构建可检索的 STIX 2.1 攻击模式库并生成 Sigma/YARA 检测模板。"
 examples_zh:
-  - 使用构建攻击 Pattern 图书馆 CTI 报告处理此任务
-  - 帮我将构建攻击 Pattern 图书馆 CTI 报告应用到当前项目中
+  - "解析这份 Mandiant 报告，把里面描述的 TTP 抽取出来映射成 ATT&CK 技术 ID"
+  - "把这些 CTI 报告整理成 STIX 2.1 攻击模式库，并按技术生成 Sigma 规则模板"
 ---
 # Building Attack Pattern Library from CTI Reports
 

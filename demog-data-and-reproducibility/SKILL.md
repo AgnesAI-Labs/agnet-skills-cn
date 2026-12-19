@@ -15,12 +15,11 @@ tags:
 examples:
   - Use demog data and reproducibility for this task
   - Help me apply demog data and reproducibility to my current project
-name_zh: "DEMOG 数据与可复现性"
-description_zh: >-
-  DEMOG 数据与可复现性：面向Demography的学术投稿与评审技能，围绕DEMOG 数据与可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口学数据可用性与可复现"
+description_zh: "准备《Demography》录用稿的数据可用性声明和复现材料：该刊要求录用时提交带持久标识符的数据可用性声明并鼓励可复现、带注释的代码，但自身不设仓库，需要作者选择 FAIR 仓库存储；技能也覆盖受限数据无法共享时的豁免表述。"
 examples_zh:
-  - 使用DEMOG 数据与可复现性处理此任务
-  - 帮我将DEMOG 数据与可复现性应用到当前项目中
+  - "Demography 录用了，帮我写数据可用性声明并选一个 FAIR 仓库存放复现代码"
+  - "我的数据涉及隐私不能公开，Demography 的数据共享豁免说明该怎么写？"
 ---
 
 # Data & Reproducibility (demog-data-and-reproducibility)

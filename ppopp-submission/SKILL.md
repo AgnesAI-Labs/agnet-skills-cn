@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ppopp submission for this task
   - Help me apply ppopp submission to my current project
-name_zh: "PPOPP 投稿"
-description_zh: >-
-  PPOPP 投稿：面向PPoPP的学术投稿与评审技能，围绕PPOPP 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 投稿检查"
+description_zh: "在 HotCRP 上传前审计 PPoPP 研究论文投稿：双栏 acmart sigplan 模板、正文加图表 10 页且参考文献不限、100–400 词摘要、并行系统工作的双盲匿名、对 PC 与外部评审委员会的利益冲突声明，以及 AoE 截止前的桌拒排查。"
 examples_zh:
-  - 使用PPOPP 投稿处理此任务
-  - 帮我将PPOPP 投稿应用到当前项目中
+  - "明天投 PPoPP，帮我检查双栏模板、10 页限制和匿名"
+  - "PPoPP 要声明和外部评审委员会的利益冲突，怎么填？"
 ---
 
 # PPoPP Submission

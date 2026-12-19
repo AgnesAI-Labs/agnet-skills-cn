@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcadcg workflow for this task
   - Help me apply jcadcg workflow to my current project
-name_zh: "Jcadcg 工作流程"
-description_zh: >-
-  Jcadcg 工作流程：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报项目流程"
+description_zh: "把《计算机辅助设计与图形学学报》的 12 个投稿技能串成从选题契合、中文体例、相关工作、图形实验、可复现与制品、补充材料与演示视频、投稿审计、审稿流程到修回答复和录用校样的完整弧线，标注各阶段产物、易变待核实项与决策点。"
 examples_zh:
-  - 使用Jcadcg 工作流程处理此任务
-  - 帮我将Jcadcg 工作流程应用到当前项目中
+  - "帮我规划一篇投《计算机辅助设计与图形学学报》的图形学论文从选题到见刊的完整步骤"
+  - "我现在写到相关工作阶段了，按《计算机辅助设计与图形学学报》的流程下一步该调用哪个技能？"
 ---
 
 # 《计算机辅助设计与图形学学报》投稿全流程

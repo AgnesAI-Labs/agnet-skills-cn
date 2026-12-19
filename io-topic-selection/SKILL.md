@@ -15,12 +15,11 @@ tags:
 examples:
   - Use io topic selection for this task
   - Help me apply io topic selection to my current project
-name_zh: "IO 选题定位"
-description_zh: >-
-  IO 选题定位：面向International Organization的学术投稿与评审技能，围绕IO 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织选题定位"
+description_zh: "判断国际关系项目是否适合投 International Organization 及该选哪种文章类型：该刊是 IR 旗舰，要求关于国际政治的普适理论且国际或跨境现象是主要原因或结果，排除仅子领域新颖或国内政治结论。"
 examples_zh:
-  - 使用IO 选题定位处理此任务
-  - 帮我将IO 选题定位应用到当前项目中
+  - "我的跨国合作研究适合投 International Organization 吗，适合 Research Article 还是 Note？"
+  - "审稿人说我的 IO 稿件只是国内政治研究，帮我用该刊的适配标准检验选题"
 ---
 
 # Topic Selection & Fit (io-topic-selection)

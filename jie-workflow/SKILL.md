@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jie workflow for this task
   - Help me apply jie workflow to my current project
-name_zh: "JIE 工作流程"
-description_zh: >-
-  JIE 工作流程：面向Journal of International Economics的学术投稿与评审技能，围绕JIE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际经济学杂志项目流程"
+description_zh: "JIE 稿件流程路由：按稿件所处的选题、识别、数据、贡献、图表、润色、复现、审稿、投稿或回复阶段，指出下一项该用的 jie-* 技能，只做导航不产出内容。"
 examples_zh:
-  - 使用JIE 工作流程处理此任务
-  - 帮我将JIE 工作流程应用到当前项目中
+  - "我数据已经做好了但还没想清贡献，JIE 下一步该用哪个技能"
+  - "帮我排出投 JIE 从选题到回复审稿意见的标准流程顺序"
 ---
 
 # Workflow Router (jie-workflow)

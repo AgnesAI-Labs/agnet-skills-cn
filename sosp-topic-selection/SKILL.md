@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sosp topic selection for this task
   - Help me apply sosp topic selection to my current project
-name_zh: "SOSP 选题定位"
-description_zh: >-
-  SOSP 选题定位：面向SOSP的学术投稿与评审技能，围绕SOSP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 选题定位"
+description_zh: "评估系统项目是否适合 SOSP：标准是做出并测量过一个能提炼出原理的系统产物，据此与 OSDI、EuroSys、ATC、NSDI、FAST、ASPLOS、VLDB、MLSys 或 HotOS 比较，并把握在项目何时做决定。"
 examples_zh:
-  - 使用SOSP 选题定位处理此任务
-  - 帮我将SOSP 选题定位应用到当前项目中
+  - "这个系统项目该投 SOSP 还是 OSDI 或 EuroSys"
+  - "帮我判断我的工作有没有可提炼的系统原理，够不够 SOSP"
 ---
 
 # SOSP Topic Selection

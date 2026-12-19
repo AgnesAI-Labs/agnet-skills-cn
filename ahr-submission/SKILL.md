@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ahr submission for this task
   - Help me apply ahr submission to my current project
-name_zh: "AHR 投稿"
-description_zh: >-
-  AHR 投稿：面向American Historical Review的学术投稿与评审技能，围绕AHR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国历史评论投稿检查"
+description_zh: "通过 ScholarOne 向《美国历史评论》（AHR）投稿前的最终预检：作者匿名处理、约 8000 词篇幅、Chicago 注释、稿面格式、图片替代文本与授权以及专投声明，最常见失误是匿名不彻底。"
 examples_zh:
-  - 使用AHR 投稿处理此任务
-  - 帮我将AHR 投稿应用到当前项目中
+  - "明天上传 AHR，帮我检查稿件有没有能暴露作者身份的内容"
+  - "AHR 投稿需要提交哪些文件，图片授权和专投声明怎么办？"
 ---
 
 # Submission Preflight (ahr-submission)

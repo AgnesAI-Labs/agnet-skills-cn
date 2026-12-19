@@ -15,12 +15,11 @@ tags:
 examples:
   - Use smr simulation studies for this task
   - Help me apply smr simulation studies to my current project
-name_zh: "SMR 仿真研究"
-description_zh: >-
-  SMR 仿真研究：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 仿真研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SMR 模拟研究"
+description_zh: "设计 SMR 方法论文可信的蒙特卡洛模拟：设定数据生成过程空间、因子与水平、竞争方法和性能指标，并标出方法占优或失效的情形，使模拟能支撑有限样本下的性质宣称。"
 examples_zh:
-  - 使用SMR 仿真研究处理此任务
-  - 帮我将SMR 仿真研究应用到当前项目中
+  - "帮我设计 SMR 论文的蒙特卡洛模拟因子和对照方法"
+  - "SMR 审稿人嫌我的模拟太自说自话，帮我重设数据生成过程和指标"
 ---
 
 # SMR Simulation Studies

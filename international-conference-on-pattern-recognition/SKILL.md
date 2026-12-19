@@ -16,12 +16,11 @@ tags:
 examples:
   - Use international conference on pattern recognition for this task
   - Help me apply international conference on pattern recognition to my current project
-name_zh: "国际会议 Pattern Recognition"
-description_zh: >-
-  国际会议 Pattern Recognition：面向计算机科学会议的学术投稿与评审技能，围绕国际会议 Pattern Recognition提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICPR 模式识别会议匹配"
+description_zh: "判断模式识别、文档分析、生物特征识别、计算机视觉、机器学习和信号模式论文是否适合投 ICPR：要求方法有广泛相关性和扎实的实证验证，并给出投稿周期、审稿回复策略和直接拒稿风险。"
 examples_zh:
-  - 使用国际会议 Pattern Recognition处理此任务
-  - 帮我将国际会议 Pattern Recognition应用到当前项目中
+  - "我的文档分析论文适合投 ICPR 吗？"
+  - "按 ICPR 的评审口味帮我评估这篇生物特征识别工作的实证验证"
 ---
 
 # International Conference on Pattern Recognition (ICPR)

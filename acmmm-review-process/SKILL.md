@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acmmm review process for this task
   - Help me apply acmmm review process to my current project
-name_zh: "ACMMM 审稿流程"
-description_zh: >-
-  ACMMM 审稿流程：面向ACM MM的学术投稿与评审技能，围绕ACMMM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 审稿流程"
+description_zh: "梳理 ACM MM 的评审流程：主题领域分配审稿人和领域主席、OpenReview 双盲流程及单盲赛道例外、可选匿名反驳、meta-review 与决定层级和口头/海报及奖项档次，帮作者看清真正能施力的环节。"
 examples_zh:
-  - 使用ACMMM 审稿流程处理此任务
-  - 帮我将ACMMM 审稿流程应用到当前项目中
+  - "ACM MM 的主题领域选错了会影响审稿人分配吗？"
+  - "帮我理一下 ACM MM 从投稿到 meta-review 的整个流程和决策节点"
 ---
 
 # ACM MM Review Process

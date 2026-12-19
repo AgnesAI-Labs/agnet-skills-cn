@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jf identification for this task
   - Help me apply jf identification to my current project
-name_zh: "JF 识别"
-description_zh: >-
-  JF 识别：面向Journal of Finance的学术投稿与评审技能，围绕JF 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融学杂志因果识别"
+description_zh: "当《金融学杂志》公司金融或实证论文的因果识别成为瓶颈时，审视自然实验、工具变量、DID 和 RDD 设计，回应排他性约束与平行趋势等主要质疑。"
 examples_zh:
-  - 使用JF 识别处理此任务
-  - 帮我将JF 识别应用到当前项目中
+  - "我的公司金融论文用了 DID，帮我按 JF 的标准做识别压力测试"
+  - "审稿人攻击我的工具变量排他性，帮我设计应对与替代识别"
 ---
 
 # Causal Identification (jf-identification)

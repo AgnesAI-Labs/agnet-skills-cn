@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature immunology for this task
   - Help me apply nature immunology to my current project
-name_zh: "自然免疫学"
-description_zh: >-
-  自然免疫学：面向英文学术期刊的学术投稿与评审技能，围绕自然免疫学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·免疫学》期刊匹配"
+description_zh: "免疫学稿件与 Nature Immunology 的契合度：要求研究推动免疫学概念框架，涉及免疫细胞发育、活化、调控或与感染、肿瘤、自身免疫和稳态的交叉，只有亚专科兴趣的工作难过初筛。"
 examples_zh:
-  - 使用自然免疫学处理此任务
-  - 帮我将自然免疫学应用到当前项目中
+  - "我发现的共刺激分子只在细分领域有意义，能投 Nature Immunology 吗？"
+  - "按该刊的高门槛评估这篇肿瘤免疫论文的概念新意和叙事"
 ---
 
 # Nature Immunology (nature-immunology)

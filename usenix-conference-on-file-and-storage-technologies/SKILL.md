@@ -17,12 +17,11 @@ tags:
 examples:
   - Use usenix conference on file and storage technologies for this task
   - Help me apply usenix conference on file and storage technologies to my current project
-name_zh: "Usenix 会议文件存储 Technologies"
-description_zh: >-
-  Usenix 会议文件存储 Technologies：面向计算机科学会议的学术投稿与评审技能，围绕Usenix 会议文件存储 Technologies提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX FAST 文件与存储技术会议匹配"
+description_zh: "面向存储领域会议 USENIX FAST 的选刊评估：涉及存储、文件系统、内存/存储层级、可靠性与数据密集型系统，要求真实工作负载、明确故障模型和性能/可靠性权衡分析；技能覆盖会议匹配、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
-  - 使用Usenix 会议文件存储 Technologies处理此任务
-  - 帮我将Usenix 会议文件存储 Technologies应用到当前项目中
+  - "我的文件系统论文适合投 USENIX FAST 吗，需要补什么评估？"
+  - "按 FAST 的要求检查我的存储系统论文有没有讲清故障模型和真实工作负载"
 ---
 
 # USENIX Conference on File and Storage Technologies (FAST)

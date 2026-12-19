@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asr tables figures for this task
   - Help me apply asr tables figures to my current project
-name_zh: "ASR 表格与图表"
-description_zh: >-
-  ASR 表格与图表：面向American Sociological Review的学术投稿与评审技能，围绕ASR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论图表制作"
+description_zh: "为 American Sociological Review 稿件制作清晰、自洽且符合 ASA 格式的表格和图形，展示效应量与不确定性；ASR 不计入 1.5 万字限制，但每张图表都需物有所值。"
 examples_zh:
-  - 使用ASR 表格与图表处理此任务
-  - 帮我将ASR 表格与图表应用到当前项目中
+  - "帮我检查 ASR 的结果表格是否自洽、标签和注释完整"
+  - "ASR 论文里用系数图还是表格呈现结果更好，怎么画？"
 ---
 
 # Tables & Figures (asr-tables-figures)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jppm review process for this task
   - Help me apply jppm review process to my current project
-name_zh: "JPPM 审稿流程"
-description_zh: >-
-  JPPM 审稿流程：面向Journal of Public Policy and Marketing的学术投稿与评审技能，围绕JPPM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共政策与营销杂志审稿流程"
+description_zh: "解读 JPP&M 的审稿周期与决定机制：编辑初筛逻辑、营销与政策背景混合的审稿人池、各类决定的含义，以及拿到返修后通常需要补哪些工作。帮助预判风险、读懂决定信，不负责起草回复。"
 examples_zh:
-  - 使用JPPM 审稿流程处理此任务
-  - 帮我将JPPM 审稿流程应用到当前项目中
+  - "刚收到 JPP&M 的决定信，帮我看编辑到底要求补哪些内容"
+  - "投 JPP&M 前帮我评估一下直接拒稿的风险和编辑初筛会看什么"
 ---
 
 # Review Process (jppm-review-process)

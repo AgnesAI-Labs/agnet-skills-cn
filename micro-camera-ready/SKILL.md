@@ -15,12 +15,11 @@ tags:
 examples:
   - Use micro camera ready for this task
   - Help me apply micro camera ready to my current project
-name_zh: "MICRO 终稿准备"
-description_zh: >-
-  MICRO 终稿准备：面向MICRO的学术投稿与评审技能，围绕MICRO 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MICRO 最终版准备"
+description_zh: "MICRO 论文录用后的最终版筹备，利用 7 月到 9 月的九周窗口完成去匿名、恢复致谢、遵守全作者引用规则、落实反驳中承诺的修改、准备可选产物附录并处理 IEEE 与 ACM 出版流程。"
 examples_zh:
-  - 使用MICRO 终稿准备处理此任务
-  - 帮我将MICRO 终稿准备应用到当前项目中
+  - "MICRO 录用了，帮我排一个九周的最终版工作计划"
+  - "反驳时承诺的修改要落到最终版，帮我整理清单并处理匿名和致谢"
 ---
 
 # MICRO Camera-Ready

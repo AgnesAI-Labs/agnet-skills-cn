@@ -15,12 +15,11 @@ tags:
 examples:
   - Use revedres topic selection for this task
   - Help me apply revedres topic selection to my current project
-name_zh: "Revedres 选题定位"
-description_zh: >-
-  Revedres 选题定位：面向Review of Educational Research的学术投稿与评审技能，围绕Revedres 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RER 教育研究评论选题定位"
+description_zh: "判断一个教育综述选题是否值得写、够不够《教育研究评论》（RER）的规模，用四项契合测试筛查主题并凝练贡献，也帮助区分 AERJ 等同类期刊。"
 examples_zh:
-  - 使用Revedres 选题定位处理此任务
-  - 帮我将Revedres 选题定位应用到当前项目中
+  - "这个教育主题适不适合做 RER 综述，帮我过一遍四项契合测试"
+  - "我这个文献综述题目是不是太窄了，RER 会不会觉得不值得写？"
 ---
 
 # Topic Selection (revedres-topic-selection)

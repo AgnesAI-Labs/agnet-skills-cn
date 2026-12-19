@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx verify java for this task
   - Help me apply telnyx verify java to my current project
-name_zh: "Telnyx 验证 Java"
-description_zh: >-
-  Telnyx 验证 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码查询与验证（Java）"
+description_zh: "Java 版 Telnyx Verify 集成：调用号码信息查询接口获取运营商与主叫名称，配合短信/语音一次性密码完成用户身份验证。"
 examples_zh:
-  - 使用Telnyx 验证 Java处理此任务
-  - 帮我将Telnyx 验证 Java应用到当前项目中
+  - "Java 服务怎么查电话号码的主叫名称和线路类型"
+  - "用 Java SDK 接入 Telnyx Verify 做语音验证码校验"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

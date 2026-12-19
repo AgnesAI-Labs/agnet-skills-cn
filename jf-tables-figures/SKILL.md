@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jf tables figures for this task
   - Help me apply jf tables figures to my current project
-name_zh: "JF 表格与图表"
-description_zh: >-
-  JF 表格与图表：面向Journal of Finance的学术投稿与评审技能，围绕JF 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JF 金融学杂志图表规范"
+description_zh: "收尾《金融学杂志》（JF）稿件的表格与图：按罗马数字编号、做到图注和表注自包含、用经济量级而非只报 t 值，并让正文图表与 Internet Appendix 的编号相互对应。"
 examples_zh:
-  - 使用JF 表格与图表处理此任务
-  - 帮我将JF 表格与图表应用到当前项目中
+  - "按 JF 的体例检查我的主表，表注能不能让外行读者单看表格就懂？"
+  - "帮我把正文表格改成罗马数字编号，并和附录表的编号对齐"
 ---
 
 # Tables & Figures (jf-tables-figures)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conducting phishing incident response for this task
   - Help me apply conducting phishing incident response to my current project
-name_zh: "开展钓鱼事件响应"
-description_zh: >-
-  开展钓鱼事件响应：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "钓鱼事件响应"
+description_zh: "处理钓鱼事件：分析上报邮件、提取失陷指标、沙箱检测 URL 和附件、评估凭证是否泄露，在全组织范围隔离恶意邮件并修复受影响账号。"
 examples_zh:
-  - 使用开展钓鱼事件响应处理此任务
-  - 帮我将开展钓鱼事件响应应用到当前项目中
+  - "有员工点了可疑邮件里的链接，帮我分析邮件头、沙箱跑附件并评估账号是否泄露"
+  - "全公司收到同一封钓鱼邮件，帮我定位所有收件人并批量清除、重置受影响账号"
 ---
 
 # Conducting Phishing Incident Response

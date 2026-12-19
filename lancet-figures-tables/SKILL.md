@@ -15,12 +15,11 @@ tags:
 examples:
   - Use lancet figures tables for this task
   - Help me apply lancet figures tables to my current project
-name_zh: "Lancet 图表表格"
-description_zh: >-
-  Lancet 图表表格：面向Lancet的学术投稿与评审技能，围绕Lancet 图表表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀图表制作"
+description_zh: "制作并核查《柳叶刀》的临床展示项，包括基线特征表 1、带风险人数的 Kaplan–Meier 曲线、亚组或荟萃分析森林图、CONSORT 或研究流程图，以及多国研究地图，所有效应估计都要标出置信区间。"
 examples_zh:
-  - 使用Lancet 图表表格处理此任务
-  - 帮我将Lancet 图表表格应用到当前项目中
+  - "帮我做一张符合柳叶刀格式的基线特征表和 CONSORT 流程图"
+  - "我的 Kaplan–Meier 曲线缺风险人数，森林图也没标置信区间，帮我补齐"
 ---
 
 # Clinical Figures & Tables (lancet-figures-tables)

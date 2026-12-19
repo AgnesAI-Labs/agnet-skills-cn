@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eer theory model for this task
   - Help me apply eer theory model to my current project
-name_zh: "EER 理论模型"
-description_zh: >-
-  EER 理论模型：面向European Economic Review的学术投稿与评审技能，围绕EER 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论理论模型"
+description_zh: "为 European Economic Review 稿件构建或收紧理论模型：纯理论命题的清晰性与一般性、宏观/结构模型的校准估计与数据映射、或为实证论文提供机制框架，并说明假设合理性与模型的边际贡献；不做实证识别或稳健性。"
 examples_zh:
-  - 使用EER 理论模型处理此任务
-  - 帮我将EER 理论模型应用到当前项目中
+  - "审稿人说看不出我 EER 论文里的模型有什么用，帮我重写模型的贡献和与数据的联系"
+  - "帮我检查这个 European Economic Review 理论模型的假设是不是太多、能否再收紧"
 ---
 
 # Theory & Model Craft (eer-theory-model)

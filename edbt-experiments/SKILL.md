@@ -14,12 +14,11 @@ tags:
 examples:
   - Use edbt experiments for this task
   - Help me apply edbt experiments to my current project
-name_zh: "EDBT 实验"
-description_zh: >-
-  EDBT 实验：面向EDBT的学术投稿与评审技能，围绕EDBT 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EDBT 实验设计"
+description_zh: "设计或审查 EDBT 数据库系统论文的实证评估：使用真实负载和数据集、公平调优的基线、在现实规模下诚实测量、可复现的实验框架，并达到 Experiments & Analysis 稿件以测量本身为贡献的更高标准。"
 examples_zh:
-  - 使用EDBT 实验处理此任务
-  - 帮我将EDBT 实验应用到当前项目中
+  - "帮我审查 EDBT 投稿的实验部分，看基线和负载是否经得起数据库审稿人质疑"
+  - "准备投 EDBT 的 Experiments & Analysis，这个测量实验的规模和基线够不够"
 ---
 
 # EDBT Experiments

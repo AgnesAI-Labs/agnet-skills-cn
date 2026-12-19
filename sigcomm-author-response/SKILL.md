@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigcomm author response for this task
   - Help me apply sigcomm author response to my current project
-name_zh: "Sigcomm 作者回复"
-description_zh: >-
-  Sigcomm 作者回复：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 审稿回复"
+description_zh: "说明 ACM SIGCOMM 2027 没有审稿回复和一次性修改，回复渠道转为投稿本身、CCR 录用选择和 shepherd 阶段的最终版修订，同时保留2026式回复与一次修改流程供后续恢复时参考。"
 examples_zh:
-  - 使用Sigcomm 作者回复处理此任务
-  - 帮我将Sigcomm 作者回复应用到当前项目中
+  - "SIGCOMM 2027 没有 rebuttal，审稿意见回来我们还能做什么？"
+  - "帮我按 SIGCOMM 的 shepherd 流程规划最终版修改"
 ---
 
 # SIGCOMM Author Response

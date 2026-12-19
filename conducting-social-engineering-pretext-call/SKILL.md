@@ -16,12 +16,11 @@ tags:
 examples:
   - Use conducting social engineering pretext call for this task
   - Help me apply conducting social engineering pretext call to my current project
-name_zh: "开展社会工程 Pretext CALL"
-description_zh: >-
-  开展社会工程 Pretext CALL：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "社会工程话术电话测试"
+description_zh: "规划并执行授权的语音钓鱼（vishing）pretext 电话，模拟权威身份诱导目标透露信息或执行操作，检验员工是否遵守身份核验流程及安全意识培训效果。"
 examples_zh:
-  - 使用开展社会工程 Pretext CALL处理此任务
-  - 帮我将开展社会工程 Pretext CALL应用到当前项目中
+  - "帮我写几个 vishing 话术场景，测试客服是否会按流程核实来电人身份"
+  - "设计一次授权 pretext 电话演练，评估财务人员对假冒 IT 支持的警觉度"
 ---
 
 # Conducting Social Engineering Pretext Call

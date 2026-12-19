@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfr policy implication for this task
   - Help me apply jfr policy implication to my current project
-name_zh: "JFR 政策启示"
-description_zh: >-
-  JFR 政策启示：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR 政策启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究政策含义"
+description_zh: "撰写《金融研究》稿件的政策含义部分：面向货币当局、金融监管机构或金融机构给出由本文证据直接支撑、比《经济研究》更具操作性的建议，同时避免滑向工作报告腔。"
 examples_zh:
-  - 使用JFR 政策启示处理此任务
-  - 帮我将JFR 政策启示应用到当前项目中
+  - "帮我把文末空泛的“加强完善”改成面向监管机构的可操作建议"
+  - "我的政策含义怎么写得比《经济研究》更落地，又不像是工作汇报？"
 ---
 
 # 政策含义（jfr-policy-implication）

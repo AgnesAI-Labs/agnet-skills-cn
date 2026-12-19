@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfe writing style for this task
   - Help me apply jfe writing style to my current project
-name_zh: "JFE 写作风格"
-description_zh: >-
-  JFE 写作风格：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志写作规范"
+description_zh: "让《金融经济学杂志》（JFE）稿件的文字达到该刊语域：精确、证据先行、少对冲、不过度宣称，每处论断都与证据校准，引言第一页就能看到贡献所在。"
 examples_zh:
-  - 使用JFE 写作风格处理此任务
-  - 帮我将JFE 写作风格应用到当前项目中
+  - "这句话写得太满，“proves”换成什么更符合 JFE 的克制风格？"
+  - "帮我把引言改得贡献更醒目，去掉那些含糊的拖延段落"
 ---
 
 # Writing Style (jfe-writing-style)

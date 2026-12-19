@@ -16,11 +16,10 @@ examples:
   - Use colm review process for this task
   - Help me apply colm review process to my current project
 name_zh: "COLM 审稿流程"
-description_zh: >-
-  COLM 审稿流程：面向COLM的学术投稿与评审技能，围绕COLM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 COLM 的评审流程：OpenReview 上从 3 月投稿、5 月放榜审稿、5–6 月审稿回复、7 月决定到 10 月会议的节点，互审义务、审稿人 LLM 使用规则，以及新会议文化尚在形成中的特点。"
 examples_zh:
-  - 使用COLM 审稿流程处理此任务
-  - 帮我将COLM 审稿流程应用到当前项目中
+  - "帮我按 COLM 2026 的审稿和 rebuttal 时间线规划投稿前准备"
+  - "COLM 是第三届的新会议，帮我分析它的评审规范与成熟会议有什么不同"
 ---
 
 # COLM Review Process

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cjms solution algorithm for this task
   - Help me apply cjms solution algorithm to my current project
-name_zh: "CJMS Solution Algorithm 技能"
-description_zh: >-
-  CJMS Solution Algorithm 技能：面向Chinese Journal of Management Science的学术投稿与评审技能，围绕CJMS Solution Algorithm 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国管理科学求解算法"
+description_zh: "为《中国管理科学》稿件选择求解路线并撰写算法节：根据模型结构在求解器、精确算法、启发式、强化学习和解析解之间决策，交付伪代码、性质分析、基线对比和可复述的参数设置。"
 examples_zh:
-  - 使用CJMS Solution Algorithm 技能处理此任务
-  - 帮我将CJMS Solution Algorithm 技能应用到当前项目中
+  - "模型建好了，帮我判断该用 Gurobi 直接解还是设计启发式算法并给出理由"
+  - "审稿人说算法创新性不足，帮我补伪代码、性质分析和与已发表算法的对比"
 ---
 
 # 求解与算法设计（cjms-solution-algorithm）

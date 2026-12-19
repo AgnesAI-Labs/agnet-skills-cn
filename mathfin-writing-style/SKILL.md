@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mathfin writing style for this task
   - Help me apply mathfin writing style to my current project
-name_zh: "Mathfin 写作风格"
-description_zh: >-
-  Mathfin 写作风格：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融写作风格"
+description_zh: "打磨数理金融稿件的定理优先表达，包括定义先于使用、编号假设与结论、定理陈述、证明梗概、附录、面向随机分析读者的符号纪律，以及数值实验文字和伴随每个正式结果的金融建模直觉。"
 examples_zh:
-  - 使用Mathfin 写作风格处理此任务
-  - 帮我将Mathfin 写作风格应用到当前项目中
+  - "我的证明都对但读起来很吃力，帮我按数理金融风格重排定义和定理编号"
+  - "帮我给每个定理补一段金融建模直觉并统一符号"
 ---
 
 # Writing Style (mathfin-writing-style)

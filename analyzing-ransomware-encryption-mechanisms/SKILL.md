@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing ransomware encryption mechanisms for this task
   - Help me apply analyzing ransomware encryption mechanisms to my current project
-name_zh: "分析勒索软件加密机制"
-description_zh: >-
-  分析勒索软件加密机制：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件加密机制分析"
+description_zh: "分析勒索软件家族的加密算法、密钥管理和文件加密流程，涵盖 AES、RSA、ChaCha20 及混合加密方案，评估是否可能在不支付赎金的情况下解密，找出实现缺陷并支撑数据恢复和编写解密工具。"
 examples_zh:
-  - 使用分析勒索软件加密机制处理此任务
-  - 帮我将分析勒索软件加密机制应用到当前项目中
+  - "分析这个勒索样本的加密机制，看看密钥管理有没有缺陷可以写出解密工具"
+  - "评估这个家族能不能不交赎金解密，重点看 ChaCha20 和 RSA 的实现"
 ---
 
 # Analyzing Ransomware Encryption Mechanisms

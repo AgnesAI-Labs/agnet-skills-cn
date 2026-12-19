@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jim submission for this task
   - Help me apply jim submission to my current project
-name_zh: "JIM 投稿"
-description_zh: >-
-  JIM 投稿：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志投稿检查"
+description_zh: "JIM 投稿前的最后检查：ScholarOne 门户、两文件匿名化打包、格式与含图表 50 页上限、声明材料，以及 Insight 或特刊投稿的额外要求。"
 examples_zh:
-  - 使用JIM 投稿处理此任务
-  - 帮我将JIM 投稿应用到当前项目中
+  - "这周要交 JIM，帮我按 ScholarOne 要求检查匿名文件拆分和 50 页上限"
+  - "帮我核对 JIM 投稿需要的摘要字数、声明材料和格式是否符合最新规定"
 ---
 
 # Submission Preflight (jim-submission)

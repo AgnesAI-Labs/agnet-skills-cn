@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socs quantitative for this task
   - Help me apply socs quantitative to my current project
-name_zh: "SOCS Quantitative 技能"
-description_zh: >-
-  SOCS Quantitative 技能：面向Sociological Studies的学术投稿与评审技能，围绕SOCS Quantitative 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究定量路径"
+description_zh: "处理《社会学研究》的定量路径：用回归、Logit、多层模型、事件史或序列分析处理 CGSS/CFPS/CLDS 等调查数据，把结果解释成社会学机制与异质性，而不是陷入计量因果识别竞赛。"
 examples_zh:
-  - 使用SOCS Quantitative 技能处理此任务
-  - 帮我将SOCS Quantitative 技能应用到当前项目中
+  - "帮我用 CGSS 数据做多层模型并把结果解释成社会学机制"
+  - "审稿人嫌我只报系数，帮我按《社会学研究》定量传统重写解释部分"
 ---
 
 # 定量路径（socs-quantitative）

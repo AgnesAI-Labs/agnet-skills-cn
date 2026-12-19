@@ -15,12 +15,11 @@ tags:
 examples:
   - Use joc data analysis for this task
   - Help me apply joc data analysis to my current project
-name_zh: "JOC 数据分析"
-description_zh: >-
-  JOC 数据分析：面向Journal of Communication的学术投稿与评审技能，围绕JOC 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播学杂志数据分析"
+description_zh: "执行并报告《传播学杂志》（JoC）稿件的分析，应对定量、计算或内容分析工作的诚实不确定性、稳健性、信度与三角互证，也呼应该刊对每篇文章数据可用性声明的要求。"
 examples_zh:
-  - 使用JOC 数据分析处理此任务
-  - 帮我将JOC 数据分析应用到当前项目中
+  - "审稿人要求报告内容分析的编码者间信度，JoC 稿子里该怎么补？"
+  - "我的计算传播研究想补三角互证和稳健性检验，按《传播学杂志》的标准怎么做？"
 ---
 
 # Data Analysis (joc-data-analysis)

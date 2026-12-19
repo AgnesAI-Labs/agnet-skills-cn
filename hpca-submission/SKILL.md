@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hpca submission for this task
   - Help me apply hpca submission to my current project
-name_zh: "HPCA 投稿"
-description_zh: >-
-  HPCA 投稿：面向HPCA的学术投稿与评审技能，围绕HPCA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "HPCA 投稿检查"
+description_zh: "按 HPCA 七月两阶段截稿检查 HotCRP 投稿：正文 11 页上限、IEEE 模板、双盲匿名和参考文献列全作者规则、AI 使用声明、artifact 链接清理，以及截止前一周的时间安排。"
 examples_zh:
-  - 使用HPCA 投稿处理此任务
-  - 帮我将HPCA 投稿应用到当前项目中
+  - "HPCA 投稿前帮我做一遍检查：11 页、匿名、IEEE 模板和 AI 声明都合规吗？"
+  - "HPCA 的 abstract 注册和全文截稿差一周，帮我排一下最后一周该先做什么"
 ---
 
 # HPCA Submission

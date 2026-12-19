@@ -15,12 +15,11 @@ tags:
 examples:
   - Use humrel contribution framing for this task
   - Help me apply humrel contribution framing to my current project
-name_zh: "Humrel 贡献定位"
-description_zh: >-
-  Humrel 贡献定位：面向Human Relations的学术投稿与评审技能，围绕Humrel 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Human Relations 贡献凝练"
+description_zh: "在结果已定后为 Human Relations 稿件提炼理论贡献和“所以呢”的答案，把“我们发现了 X”提升为改变领域对工作与组织理解的理论陈述，避免读成案例描述或管理操作手册；不负责发展理论或分析。"
 examples_zh:
-  - 使用Humrel 贡献定位处理此任务
-  - 帮我将Humrel 贡献定位应用到当前项目中
+  - "我的 HR 稿子结果出来了但说不清理论贡献，帮我凝练成一句改变领域理解的主张"
+  - "审稿人说 findings interesting but theoretical contribution 不够，帮我改 Human Relations 的讨论部分"
 ---
 
 # Contribution Framing (humrel-contribution-framing)

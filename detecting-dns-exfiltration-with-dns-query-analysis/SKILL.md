@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting dns exfiltration with dns query analysis for this task
   - Help me apply detecting dns exfiltration with dns query analysis to my current project
-name_zh: "检测 DNS 外泄 DNS QUERY 分析"
-description_zh: >-
-  检测 DNS 外泄 DNS QUERY 分析：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DNS 数据外泄查询分析检测"
+description_zh: "通过被动 DNS 监控和统计/机器学习方法，分析查询熵、子域名长度、对单一域名的查询量、TXT/CNAME/NULL 记录滥用和超大响应载荷，识别 iodine、dnscat2、dns2tcp 等 DNS 隧道外泄。"
 examples_zh:
-  - 使用检测 DNS 外泄 DNS QUERY 分析处理此任务
-  - 帮我将检测 DNS 外泄 DNS QUERY 分析应用到当前项目中
+  - "分析被动 DNS 日志，找出子域名很长且熵值异常高的外泄隧道"
+  - "检查有没有主机在短时间内对单个域名发起大量 TXT 查询"
 ---
 
 # Detecting DNS Exfiltration with DNS Query Analysis

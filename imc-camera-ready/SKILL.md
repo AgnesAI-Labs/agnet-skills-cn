@@ -15,12 +15,11 @@ tags:
 examples:
   - Use imc camera ready for this task
   - Help me apply imc camera ready to my current project
-name_zh: "IMC 终稿准备"
-description_zh: >-
-  IMC 终稿准备：面向IMC的学术投稿与评审技能，围绕IMC 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMC 最终版准备"
+description_zh: "处理 ACM IMC 录用后的会议最终版：系统性解除匿名、定稿伦理声明与 artifact 可用性声明、把数据和代码链接永久化到 DOI 归档、配合可用性 shepherd，并完成 ACM 出版检查。"
 examples_zh:
-  - 使用IMC 终稿准备处理此任务
-  - 帮我将IMC 终稿准备应用到当前项目中
+  - "IMC 论文录用了，帮我列一遍 camera-ready 需要恢复的作者信息和匿名链接"
+  - "IMC 的 shepherd 要求把数据集迁到 DOI 归档，最终版前还要检查哪些内容？"
 ---
 
 # IMC Camera-Ready

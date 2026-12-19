@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mlsys topic selection for this task
   - Help me apply mlsys topic selection to my current project
-name_zh: "MLSYS 选题定位"
-description_zh: >-
-  MLSYS 选题定位：面向MLSys的学术投稿与评审技能，围绕MLSYS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 选题定位"
+description_zh: "决定项目该投 MLSys 还是 OSDI、SOSP、NSDI、ASPLOS、ATC 或机器学习会议：检验是否存在真正的机器学习与系统协同设计，选择 research track 还是 industrial track，并在动笔前收窄 systems-for-ML 或 ML-for-systems 的定位。"
 examples_zh:
-  - 使用MLSYS 选题定位处理此任务
-  - 帮我将MLSYS 选题定位应用到当前项目中
+  - "我这篇做 LLM 推理调度的工作投 MLSys 还是 OSDI 更合适？"
+  - "帮我判断这个项目算 systems for ML 还是普通机器学习论文，能不能通过 MLSys 的协同设计检验"
 ---
 
 # MLSys Topic Selection

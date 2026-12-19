@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eurosys writing style for this task
   - Help me apply eurosys writing style to my current project
-name_zh: "Eurosys 写作风格"
-description_zh: >-
-  Eurosys 写作风格：面向EuroSys的学术投稿与评审技能，围绕Eurosys 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 写作规范"
+description_zh: "按系统类审稿人的期待打磨 EuroSys 稿件：构建从问题到机制的论证弧、在设计与评估间分配 12 页技术内容、写出图表先行的评估章节、让结论限定在测量范围内，并保持 acmart sigplan 双盲语气。"
 examples_zh:
-  - 使用Eurosys 写作风格处理此任务
-  - 帮我将Eurosys 写作风格应用到当前项目中
+  - "帮我把 EuroSys 引言改成问题到机制的连贯论证"
+  - "EuroSys 12 页不够用，设计和评估章节怎么分配篇幅？"
 ---
 
 # EuroSys Writing Style

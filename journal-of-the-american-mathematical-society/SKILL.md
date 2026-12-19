@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of the american mathematical society for this task
   - Help me apply journal of the american mathematical society to my current project
-name_zh: "期刊美国 Mathematical 学会"
-description_zh: >-
-  期刊美国 Mathematical 学会：面向英文学术期刊的学术投稿与评审技能，围绕期刊美国 Mathematical 学会提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMS 美国数学会期刊匹配"
+description_zh: "评估纯数学与应用数学稿件是否够格投美国数学会旗舰刊 Journal of the American Mathematical Society，与 Annals、Inventiones 构成一般数学顶刊梯队，看重结果的最高重要性和证明标准，并给出投稿前核查要点。"
 examples_zh:
-  - 使用期刊美国 Mathematical 学会处理此任务
-  - 帮我将期刊美国 Mathematical 学会应用到当前项目中
+  - "这篇代数几何论文够不够投 Journal of the American Mathematical Society？"
+  - "投 JAMS 前检查证明标准和高重要性定位"
 ---
 
 # Journal of the American Mathematical Society (journal-of-the-american-mathematical-society)

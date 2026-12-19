@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building ransomware playbook with cisa framework for this task
   - Help me apply building ransomware playbook with cisa framework to my current project
-name_zh: "构建勒索软件手册 CISA 框架"
-description_zh: >-
-  构建勒索软件手册 CISA 框架：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CISA 勒索软件应对剧本"
+description_zh: "依据 CISA StopRansomware 指南和 NIST 网络安全框架构建勒索软件事件响应剧本，按准备、检测、遏制、根除、恢复和事后阶段给出可执行检查清单，并可用于桌面演练和就绪度评估。"
 examples_zh:
-  - 使用构建勒索软件手册 CISA 框架处理此任务
-  - 帮我将构建勒索软件手册 CISA 框架应用到当前项目中
+  - "按 CISA StopRansomware 指南帮我写一份勒索软件响应剧本和检查清单"
+  - "用 CISA 框架给公司做一次勒索软件就绪度评估，找出缺失的响应步骤"
 ---
 
 # Building Ransomware Playbook with CISA Framework

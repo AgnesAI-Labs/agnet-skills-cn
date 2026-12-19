@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing network segmentation for ot for this task
   - Help me apply implementing network segmentation for ot to my current project
-name_zh: "实施网络分段 OT"
-description_zh: >-
-  实施网络分段 OT：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OT 网络分段"
+description_zh: "用 VLAN、OT 感知防火墙、数据二极管和 IEC 62443 区域与通道架构对 OT 网络分段，提供基于流量基线的设计工具，把扁平的 Purdue 模型网络迁移成分层结构而不中断生产。"
 examples_zh:
-  - 使用实施网络分段 OT处理此任务
-  - 帮我将实施网络分段 OT应用到当前项目中
+  - "把现在是扁平网络的工厂 OT 按 Purdue 层级分段，并设计 IT/OT DMZ"
+  - "怎么把安全仪表系统 SIS 和基本过程控制系统从网络上隔离开？"
 ---
 
 # Implementing Network Segmentation for OT

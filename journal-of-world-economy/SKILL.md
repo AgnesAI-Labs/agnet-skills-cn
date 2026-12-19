@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of world economy for this task
   - Help me apply journal of world economy to my current project
-name_zh: "期刊世界 Economy"
-description_zh: >-
-  期刊世界 Economy：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊世界 Economy提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济期刊匹配"
+description_zh: "判断开放经济与国际经济学稿件是否适合中国社会科学院主办的《世界经济》，核心是国际视角，覆盖贸易、投资、金融、汇率与全球价值链，帮助把国内政策评估改写成国际维度叙事并核对方法与投稿要求。"
 examples_zh:
-  - 使用期刊世界 Economy处理此任务
-  - 帮我将期刊世界 Economy应用到当前项目中
+  - "这篇外资准入与全球价值链的稿子适合投《世界经济》吗？"
+  - "帮我把这篇国内政策评估改写成符合《世界经济》的国际视角叙事"
 ---
 
 # 《世界经济》投稿（journal-of-world-economy）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socc camera ready for this task
   - Help me apply socc camera ready to my current project
-name_zh: "SOCC 终稿准备"
-description_zh: >-
-  SOCC 终稿准备：面向SoCC的学术投稿与评审技能，围绕SOCC 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 最终版准备"
+description_zh: "论文被 SoCC 录用后的最终版工作：解除匿名恢复作者信息与真实系统名，套用 acmart/sigconf 终稿格式并补全 DOI、ORCID、CCS 概念，落实审稿要求但不扩大范围，固化发布的代码与 trace，完成 ACM 版权表与会议报告义务。"
 examples_zh:
-  - 使用SOCC 终稿准备处理此任务
-  - 帮我将SOCC 终稿准备应用到当前项目中
+  - "SoCC 录用了，帮我按 acmart 终稿格式检查匿名信息和元数据"
+  - "帮我整理 SoCC camera-ready 要补的审稿修改和代码固化事项"
 ---
 
 # SoCC Camera Ready

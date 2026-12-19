@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ci topic selection for this task
   - Help me apply ci topic selection to my current project
-name_zh: "CI 选题定位"
-description_zh: >-
-  CI 选题定位：面向Critical Inquiry的学术投稿与评审技能，围绕CI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Critical Inquiry 选题定位"
+description_zh: "判断项目是否适合 Critical Inquiry 并确定投稿体裁：该刊是艺术与人文学科批评理论的跨学科旗舰，不隶属任何学派或学科，通过标准是跨越单一领域的理论介入，而不是子领域的新颖性或单纯细读。"
 examples_zh:
-  - 使用CI 选题定位处理此任务
-  - 帮我将CI 选题定位应用到当前项目中
+  - "这个研究够不够投 Critical Inquiry，还是只适合专业期刊？"
+  - "我想投 Critical Inquiry，先帮我判断选 Article 还是 Critical Response 体裁"
 ---
 
 # Topic Selection & Fit (ci-topic-selection)

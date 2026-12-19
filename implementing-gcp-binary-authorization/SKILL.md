@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing gcp binary authorization for this task
   - Help me apply implementing gcp binary authorization to my current project
-name_zh: "实施 GCP 二进制授权"
-description_zh: >-
-  实施 GCP 二进制授权：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GCP 二进制授权"
+description_zh: "端到端落地 GCP Binary Authorization：创建基于 KMS 的证明者和 Container Analysis 备注，配置部署时策略并为镜像签名证明，确保只有经过验证的可信镜像能部署到 GKE 和 Cloud Run。"
 examples_zh:
-  - 使用实施 GCP 二进制授权处理此任务
-  - 帮我将实施 GCP 二进制授权应用到当前项目中
+  - "在 GCP 上建 KMS 证明者和 Binary Authorization 策略，只允许签过名的镜像部署到 GKE"
+  - "我们的 Cloud Run 部署被 Binary Authorization 拒绝了，帮我排查策略和证明怎么配"
 ---
 
 # Implementing GCP Binary Authorization

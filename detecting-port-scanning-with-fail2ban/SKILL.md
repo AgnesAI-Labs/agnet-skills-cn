@@ -14,12 +14,11 @@ tags:
 examples:
   - Use detecting port scanning with fail2ban for this task
   - Help me apply detecting port scanning with fail2ban to my current project
-name_zh: "检测 PORT 扫描 Fail2ban"
-description_zh: >-
-  检测 PORT 扫描 Fail2ban：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Fail2ban 端口扫描检测"
+description_zh: "为 Fail2ban 配置自定义过滤器和动作，检测端口扫描、SSH 暴力破解和网络侦察，自动封禁来源 IP 并向安全团队告警。"
 examples_zh:
-  - 使用检测 PORT 扫描 Fail2ban处理此任务
-  - 帮我将检测 PORT 扫描 Fail2ban应用到当前项目中
+  - "给 Fail2ban 写自定义 filter 自动封禁做端口扫描的 IP"
+  - "配置 Fail2ban 检测 SSH 暴力破解并告警到安全群"
 ---
 # Detecting Port Scanning with Fail2ban
 

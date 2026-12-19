@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account access javascript for this task
   - Help me apply telnyx account access javascript to my current project
-name_zh: "Telnyx 账户访问 JavaScript"
-description_zh: >-
-  Telnyx 账户访问 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户访问配置（JavaScript）"
+description_zh: "用 Telnyx Node.js SDK 设置账户地址、认证提供商、IP 访问控制、账单分组，并创建或更新集成密钥。"
 examples_zh:
-  - 使用Telnyx 账户访问 JavaScript处理此任务
-  - 帮我将Telnyx 账户访问 JavaScript应用到当前项目中
+  - "用 JS SDK 列出 Telnyx 账户的集成密钥和认证提供商"
+  - "帮我把办公网 IP 加到 Telnyx 账户访问白名单"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

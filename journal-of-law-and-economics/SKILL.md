@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of law and economics for this task
   - Help me apply journal of law and economics to my current project
-name_zh: "期刊法律与经济"
-description_zh: >-
-  期刊法律与经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊法律与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JLE 法律经济学期刊匹配"
+description_zh: "评估以实证或应用经济分析研究法律、监管、犯罪、反托拉斯与制度的稿件是否适合芝加哥传统下的 Journal of Law and Economics，强调价格理论与可信数据，协助匹配法律监管问题与实证设计并做投稿前自查。"
 examples_zh:
-  - 使用期刊法律与经济处理此任务
-  - 帮我将期刊法律与经济应用到当前项目中
+  - "这篇反托拉斯执法的实证研究适合投 Journal of Law and Economics 吗？"
+  - "检查我的稿件是否有足够强的法律监管问题和芝加哥式经济分析"
 ---
 
 # Journal of Law and Economics (journal-of-law-and-economics)

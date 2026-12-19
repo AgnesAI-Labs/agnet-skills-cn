@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asplos reproducibility for this task
   - Help me apply asplos reproducibility to my current project
-name_zh: "Asplos 可复现性"
-description_zh: >-
-  Asplos 可复现性：面向ASPLOS的学术投稿与评审技能，围绕Asplos 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 可复现性"
+description_zh: "为 ASPLOS 论文锁定可被独立复现的实验状态：固定模拟器版本与配置、记录内核、固件和 BIOS 设置、打包 FPGA 比特流与 RTL、说明评估者可能缺少的硬件依赖，并写出与 ACM 徽章要求一致的可用性声明。"
 examples_zh:
-  - 使用Asplos 可复现性处理此任务
-  - 帮我将Asplos 可复现性应用到当前项目中
+  - "帮我为 ASPLOS 论文整理一份实验状态台账，记录 CPU stepping、BIOS 设置和模拟器配置"
+  - "审稿人担心无法复现我的 FPGA 实验，需要打包哪些比特流、RTL 和依赖说明？"
 ---
 
 # ASPLOS Reproducibility

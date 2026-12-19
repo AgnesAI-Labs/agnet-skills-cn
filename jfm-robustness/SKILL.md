@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfm robustness for this task
   - Help me apply jfm robustness to my current project
-name_zh: "JFM 稳健性"
-description_zh: >-
-  JFM 稳健性：面向Journal of Financial Markets的学术投稿与评审技能，围绕JFM 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFM 金融市场杂志稳健性检验"
+description_zh: "针对《金融市场杂志》（JFM）结果可能随流动性指标、样本筛选、微观结构噪声或推断方式变化的问题，建立按威胁逐一对应的稳健性台账，而不是堆一墙无关的检验。"
 examples_zh:
-  - 使用JFM 稳健性处理此任务
-  - 帮我将JFM 稳健性应用到当前项目中
+  - "帮我做一份 JFM 的稳健性台账，每个检验对应一个具体威胁"
+  - "我的面板用了普通 OLS 标准误，微观结构噪声和自相关该怎么处理？"
 ---
 
 # Robustness Strategy (jfm-robustness)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcadcg related work for this task
   - Help me apply jcadcg related work to my current project
-name_zh: "Jcadcg 相关工作"
-description_zh: >-
-  Jcadcg 相关工作：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报相关工作"
+description_zh: "撰写《计算机辅助设计与图形学学报》的相关工作与文献综述时，以差异（delta）为纲：把本文与最接近的图形学、CAD、可视化、VR 工作逐一分清，按贡献类型归类梳理，采用 GB/T 7714 引用并给中文文献配英文著录，避免只罗列文献或漏引本刊近作。"
 examples_zh:
-  - 使用Jcadcg 相关工作处理此任务
-  - 帮我将Jcadcg 相关工作应用到当前项目中
+  - "帮我把《计算机辅助设计与图形学学报》论文的相关工作从文献清单改写成 delta 清晰的论证"
+  - "这篇 CAD 重建论文漏引了《计算机辅助设计与图形学学报》近几年的相关论文，帮我梳理该怎么补"
 ---
 
 # 《计算机辅助设计与图形学学报》相关工作与文献综述

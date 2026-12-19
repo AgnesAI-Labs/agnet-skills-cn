@@ -16,12 +16,11 @@ tags:
 examples:
   - Use en engtech journal workflow for this task
   - Help me apply en engtech journal workflow to my current project
-name_zh: "EN Engtech 期刊工作流"
-description_zh: >-
-  EN Engtech 期刊工作流：面向工程与技术期刊的学术投稿与评审技能，围绕EN Engtech 期刊工作流提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "英文工程技术期刊工作流"
+description_zh: "英文工程与技术期刊的投稿路由：覆盖 40 本工程期刊路线图，按工程子学科、贡献类型（理论、方法、系统、器件）和验证形态（证明、仿真、台架实验、现场部署）分类，再转入对应单刊技能做契合度判断与重定位。"
 examples_zh:
-  - 使用EN Engtech 期刊工作流处理此任务
-  - 帮我将EN Engtech 期刊工作流应用到当前项目中
+  - "我的电力电子系统论文该投哪本英文工程期刊？帮我按子学科和验证形态路由"
+  - "这个控制理论成果只有仿真验证，40 本工程技术期刊里哪些会接受？"
 ---
 
 # Engineering & technology journal workflow (en-engtech-journal-workflow)

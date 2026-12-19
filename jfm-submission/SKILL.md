@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfm submission for this task
   - Help me apply jfm submission to my current project
-name_zh: "JFM 投稿"
-description_zh: >-
-  JFM 投稿：面向Journal of Financial Markets的学术投稿与评审技能，围绕JFM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFM 金融市场杂志投稿检查"
+description_zh: "通过 Elsevier Editorial Manager 向《金融市场杂志》（JFM）提交前的最终核查：文件清单、盲审设置、声明、数据可用性声明和馆内排版格式。"
 examples_zh:
-  - 使用JFM 投稿处理此任务
-  - 帮我将JFM 投稿应用到当前项目中
+  - "这周要投 JFM，帮我核对 Editorial Manager 需要的文件和盲审处理"
+  - "JFM 要填的利益冲突、数据声明和 AI 使用说明有哪些？帮我检查一遍"
 ---
 
 # Submission Preflight (jfm-submission)

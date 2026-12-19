@@ -14,12 +14,11 @@ tags:
 examples:
   - Use expecon identification for this task
   - Help me apply expecon identification to my current project
-name_zh: "Expecon 识别"
-description_zh: >-
-  Expecon 识别：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学识别策略"
+description_zh: "检验实验经济学（ExpEcon）稿件的实验控制与识别：激励相容、随机化、ESA 禁止欺骗规范以及干净的处理对照，在定稿图表前对基于设计的识别做压力测试。"
 examples_zh:
-  - 使用Expecon 识别处理此任务
-  - 帮我将Expecon 识别应用到当前项目中
+  - "审稿人质疑我的处理效应不是因果，识别策略该怎么检查？"
+  - "这个实验的收益设置有没有激励相容问题，会不会违背禁止欺骗规范？"
 ---
 
 # Experimental Control & Identification (expecon-identification)

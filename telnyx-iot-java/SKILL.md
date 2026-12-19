@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx iot java for this task
   - Help me apply telnyx iot java to my current project
-name_zh: "Telnyx IoT Java 接口"
-description_zh: >-
-  Telnyx IoT Java 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx IoT SIM 卡管理（Java）"
+description_zh: "通过 Telnyx Java SDK 管理 IoT SIM 卡、eSIM、流量套餐和 M2M 连接。"
 examples_zh:
-  - 使用Telnyx IoT Java 接口处理此任务
-  - 帮我将Telnyx IoT Java 接口应用到当前项目中
+  - "用 Java SDK 管理 Telnyx IoT SIM 卡"
+  - "用 Java 查一下哪些 eSIM 还没激活"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

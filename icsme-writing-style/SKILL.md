@@ -15,11 +15,10 @@ examples:
   - Use icsme writing style for this task
   - Help me apply icsme writing style to my current project
 name_zh: "ICSME 写作风格"
-description_zh: >-
-  ICSME 写作风格：面向ICSME的学术投稿与评审技能，围绕ICSME 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 ICSME 审稿口味改写论文：第一页就点明软件维护或演化贡献、研究问题与证据形成明确对应、效度威胁要论证而非复述、论断强度与证据相称、措辞符合双匿名，并在 IEEEtran 双栏十页内控制篇幅。"
 examples_zh:
-  - 使用ICSME 写作风格处理此任务
-  - 帮我将ICSME 写作风格应用到当前项目中
+  - "帮我把 ICSME 论文第一页改成一眼能看出维护演化贡献的写法"
+  - "我的效度威胁章节读起来像模板，帮我改成有论证的版本"
 ---
 
 # ICSME Writing Style

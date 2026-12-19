@@ -15,12 +15,11 @@ tags:
 examples:
   - Use infocom camera ready for this task
   - Help me apply infocom camera ready to my current project
-name_zh: "Infocom 终稿准备"
-description_zh: >-
-  Infocom 终稿准备：面向INFOCOM的学术投稿与评审技能，围绕Infocom 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 最终版准备"
+description_zh: "处理 IEEE INFOCOM 录用后的 IEEE Xplore 最终版：解除匿名、按 IEEEtran 格式控制页数、提交 IEEE 电子版权表 eCF、通过 PDF eXpress 校验、完成作者注册，并在不扩大范围的前提下整合审稿要求的修改。"
 examples_zh:
-  - 使用Infocom 终稿准备处理此任务
-  - 帮我将Infocom 终稿准备应用到当前项目中
+  - "INFOCOM 录用了，帮我检查最终版的 IEEEtran 页数、eCF 和 PDF eXpress 流程"
+  - "INFOCOM camera-ready 的作者注册和版权表怎么弄，审稿人要求的实验补充怎么放进去？"
 ---
 
 # INFOCOM Camera Ready

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use uist camera ready for this task
   - Help me apply uist camera ready to my current project
-name_zh: "UIST 终稿准备"
-description_zh: >-
-  UIST 终稿准备：面向UIST的学术投稿与评审技能，围绕UIST 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 最终版准备"
+description_zh: "把 UIST 的有条件录用转成正式发表：在七月底 PCS/TAPS 上传前完成审稿回复承诺的修改，按 ACM TAPS 流程为每张图表补 alt text、正确解除匿名，定稿视频图和必须的 30 秒视频预告，并准备报告与 demo。"
 examples_zh:
-  - 使用UIST 终稿准备处理此任务
-  - 帮我将UIST 终稿准备应用到当前项目中
+  - "UIST 条件录用了，帮我列出 TAPS 上传前必须落实的回复承诺修改和 alt text"
+  - "UIST 最终版的 30 秒视频预告和视频图要按什么规格做？"
 ---
 
 # UIST Camera-Ready

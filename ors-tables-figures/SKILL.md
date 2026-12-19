@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ors tables figures for this task
   - Help me apply ors tables figures to my current project
-name_zh: "ORS 表格与图表"
-description_zh: >-
-  ORS 表格与图表：面向Operations Research的学术投稿与评审技能，围绕ORS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运筹学图表制作"
+description_zh: "为《运筹学》（Operations Research）稿件排布定理/假设编号、与前人工作的对比表、计算结果表和收敛或规模扩展图，遵循 INFORMS 版式，让读者不必翻正文就能读懂结果。"
 examples_zh:
-  - 使用ORS 表格与图表处理此任务
-  - 帮我将ORS 表格与图表应用到当前项目中
+  - "帮我把 Operations Research 稿件里的定理、假设和计算表整理成规范的展示"
+  - "给我做一张方法对比表，并把收敛性实验的结果图表按 INFORMS 风格排好"
 ---
 
 # Tables, Figures & Exhibits (ors-tables-figures)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use stoc artifact evaluation for this task
   - Help me apply stoc artifact evaluation to my current project
-name_zh: "STOC 制品评估"
-description_zh: >-
-  STOC 制品评估：面向STOC的学术投稿与评审技能，围绕STOC 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "STOC 产物评估"
+description_zh: "STOC（ACM 计算理论研讨会）不设制品评审通道和徽章，该技能说明理论论文真正需要交付的证据物：最终版全文须上传 arXiv 或 ECCC，证明依赖计算时附可验证证书，并可选提供形式化机检材料。"
 examples_zh:
-  - 使用STOC 制品评估处理此任务
-  - 帮我将STOC 制品评估应用到当前项目中
+  - "STOC 论文没有制品评审，我的代码和证明证书该怎么准备并放在哪里"
+  - "这篇 STOC 论文的证明用到枚举计算，怎么提供可验证的证书和公开全文"
 ---
 
 # STOC Artifact Evaluation

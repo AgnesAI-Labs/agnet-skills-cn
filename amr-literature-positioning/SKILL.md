@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amr literature positioning for this task
   - Help me apply amr literature positioning to my current project
-name_zh: "AMR 文献定位"
-description_zh: >-
-  AMR 文献定位：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论文献定位"
+description_zh: "确定 AMR 稿件介入哪场理论对话以及如何「挑战并推进」它，精准定位争论的理论流派；AMR 不欢迎综述式铺陈，也不负责构建新理论。"
 examples_zh:
-  - 使用AMR 文献定位处理此任务
-  - 帮我将AMR 文献定位应用到当前项目中
+  - "我有个理论困惑但说不清是在和哪一派理论对话，帮我定位"
+  - "我的文献部分像综述式罗列，帮我改成点名并挑战某个理论流派的写法"
 ---
 
 # Literature Positioning: Whose Conversation, and How You Challenge It (amr-literature-positioning)

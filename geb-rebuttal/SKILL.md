@@ -14,12 +14,11 @@ tags:
 examples:
   - Use geb rebuttal for this task
   - Help me apply geb rebuttal to my current project
-name_zh: "GEB 审稿回复"
-description_zh: >-
-  GEB 审稿回复：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为审稿回复"
+description_zh: "在 Games and Economic Behavior 返修时按理论正确性、新意与定位、实验数值证据、负责编辑关注点和 Elsevier 修改文件要求组织逐条回复，兼顾审稿人的博弈论专业质疑。"
 examples_zh:
-  - 使用GEB 审稿回复处理此任务
-  - 帮我将GEB 审稿回复应用到当前项目中
+  - "GEB 返修意见质疑我的均衡选择，帮我起草逐条回复"
+  - "帮我把 Games and Economic Behavior 的 R&R 整理成回复信和修改清单"
 ---
 
 # R&R Rebuttal (geb-rebuttal)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing cloud waf rules for this task
   - Help me apply implementing cloud waf rules to my current project
-name_zh: "实施云 WAF 规则"
-description_zh: >-
-  实施云 WAF 规则：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云 WAF 规则配置"
+description_zh: "在 AWS WAF、Azure WAF 和 Cloudflare 上部署并调优 Web 应用防火墙规则，涵盖托管规则集、自定义业务逻辑规则、速率限制、Bot 管理和误报压降，适合新应用上线、渗透发现注入或 XSS 后加固以及 PCI-DSS 合规场景。"
 examples_zh:
-  - 使用实施云 WAF 规则处理此任务
-  - 帮我将实施云 WAF 规则应用到当前项目中
+  - "给刚上线的订单 API 配一套 AWS WAF 托管规则加限速，并尽量减少误报"
+  - "渗透测试报了 SQL 注入，帮我在 Cloudflare 上补一条自定义 WAF 规则"
 ---
 
 # Implementing Cloud WAF Rules

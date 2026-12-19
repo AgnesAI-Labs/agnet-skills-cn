@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for t1098 account manipulation for this task
   - Help me apply hunting for t1098 account manipulation to my current project
-name_zh: "排查 T1098 账户 Manipulation"
-description_zh: >-
-  排查 T1098 账户 Manipulation：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "T1098 账户操纵狩猎"
+description_zh: "分析 Windows 安全事件日志 4738、4728、4732、4756、4670、5136，狩猎 MITRE ATT&CK T1098 账户操纵行为，包括影子管理员创建、SID History 注入、组成员变更与凭据修改，适用于 Active Directory 权限持久化调查。"
 examples_zh:
-  - 使用排查 T1098 账户 Manipulation处理此任务
-  - 帮我将排查 T1098 账户 Manipulation应用到当前项目中
+  - "从 4728/4732 和 5136 日志里找把账号加进高权限组并附带 SID History 的操作"
+  - "排查有没有针对 4738 密码重置和 4670 权限修改的异常操作，怀疑存在影子管理员"
 ---
 # Hunting for T1098 Account Manipulation
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cre submission for this task
   - Help me apply cre submission to my current project
-name_zh: "CRE 投稿"
-description_zh: >-
-  CRE 投稿：面向China Rural Economy的学术投稿与评审技能，围绕CRE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村经济投稿检查"
+description_zh: "向《中国农村经济》投稿前做最终预检：稿件格式、字数与摘要、双盲、参考文献、查重、作者信息与补充文件，并提醒到官网核对当年字数、图表数等易变要求。"
 examples_zh:
-  - 使用CRE 投稿处理此任务
-  - 帮我将CRE 投稿应用到当前项目中
+  - "明天要投《中国农村经济》，帮我做一遍投稿前检查"
+  - "帮我核对这篇三农稿件的双盲匿名、字数和图表格式"
 ---
 
 # 投稿前 Preflight（cre-submission）

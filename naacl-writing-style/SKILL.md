@@ -14,12 +14,11 @@ tags:
 examples:
   - Use naacl writing style for this task
   - Help me apply naacl writing style to my current project
-name_zh: "NAACL 写作风格"
-description_zh: >-
-  NAACL 写作风格：面向NAACL的学术投稿与评审技能，围绕NAACL 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NAACL 写作规范"
+description_zh: "修订投 NAACL 论文的行文：把每项结论限定到实际测试的语言和变体，为非英语例句配能支撑论证的注释，写出预判审稿人质疑的 Limitations 章节，并在 ARR 正文页预算内保留语言学实质。"
 examples_zh:
-  - 使用NAACL 写作风格处理此任务
-  - 帮我将NAACL 写作风格应用到当前项目中
+  - "审稿人总说我结论过度泛化，按 NAACL 的写作规范帮我逐句限定语言范围"
+  - "帮我把非英语例句改成带注释的写法，同时控制在 ARR 正文页数内"
 ---
 
 # NAACL Writing Style

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing ssl tls security assessment for this task
   - Help me apply performing ssl tls security assessment to my current project
-name_zh: "执行 SSL TLS 安全评估"
-description_zh: >-
-  执行 SSL TLS 安全评估：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "sslyze TLS 配置安全评估"
+description_zh: "用 Python 的 sslyze 库扫描服务器 SSL/TLS 配置，检查支持的协议版本、密码套件强度、证书链、HSTS 与 OCSP stapling，并探测 Heartbleed、ROBOT 等已知漏洞，适用于安全评估和加密弱点修复验证。"
 examples_zh:
-  - 使用执行 SSL TLS 安全评估处理此任务
-  - 帮我将执行 SSL TLS 安全评估应用到当前项目中
+  - "用 sslyze 扫一下这个域名的 TLS 配置，列出它支持的协议版本和弱密码套件"
+  - "帮我验证上次修复的 Heartbleed 和 ROBOT 问题是否真的解决了"
 ---
 # Performing SSL/TLS Security Assessment
 

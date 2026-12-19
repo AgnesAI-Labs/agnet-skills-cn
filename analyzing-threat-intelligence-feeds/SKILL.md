@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing threat intelligence feeds for this task
   - Help me apply analyzing threat intelligence feeds to my current project
-name_zh: "分析威胁情报情报源"
-description_zh: >-
-  分析威胁情报情报源：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁情报源分析处理"
+description_zh: "分析结构化与非结构化的威胁情报源，提取可用指标、对手战术和战役背景，支持将不同格式（STIX 2.1、OpenIOC、YARA、Sigma）归一化、评估情报源质量与时效，并接入 ThreatConnect、Recorded Future、MISP、AlienVault OTX 等平台。"
 examples_zh:
-  - 使用分析威胁情报情报源处理此任务
-  - 帮我将分析威胁情报情报源应用到当前项目中
+  - "评估这个新采购的商业威胁情报源的信噪比和相关性"
+  - "把 MISP 和 OTX 里的 IOC 归一化成 STIX 2.1 做统一入库"
 ---
 # Analyzing Threat Intelligence Feeds
 

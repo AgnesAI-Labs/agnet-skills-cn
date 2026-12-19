@@ -15,12 +15,11 @@ tags:
 examples:
   - Use energy storage materials for this task
   - Help me apply energy storage materials to my current project
-name_zh: "能源存储材料"
-description_zh: >-
-  能源存储材料：面向工程与技术期刊的学术投稿与评审技能，围绕能源存储材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "储能材料期刊匹配"
+description_zh: "判断电化学储能材料稿件是否适合 Elsevier 的 Energy Storage Materials：聚焦电极与电解质材料的结构—性能—机理关系，要求材料尺度的证据和表征严谨性，区分材料洞察与纯器件工程路径，并给出桌拒风险判断。"
 examples_zh:
-  - 使用能源存储材料处理此任务
-  - 帮我将能源存储材料应用到当前项目中
+  - "我这篇电极材料论文偏器件性能，Energy Storage Materials 会不会觉得缺材料机制？"
+  - "帮我按 Energy Storage Materials 的 structure-property-mechanism 标准检查表征够不够严谨"
 ---
 
 # Energy Storage Materials (energy-storage-materials)

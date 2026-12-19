@@ -15,12 +15,11 @@ tags:
 examples:
   - Use usenixsec related work for this task
   - Help me apply usenixsec related work to my current project
-name_zh: "Usenixsec 相关工作"
-description_zh: >-
-  Usenixsec 相关工作：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 相关工作"
+description_zh: "把 USENIX Security 论文放进已有工作版图中：覆盖四大安全会议和专门领域会议，处理多轮投稿周期下的同期工作，双盲引用自己的工作，并利用 USENIX 开放获取论文集核对引用。"
 examples_zh:
-  - 使用Usenixsec 相关工作处理此任务
-  - 帮我将Usenixsec 相关工作应用到当前项目中
+  - "帮我审计 USENIX Security 论文对四大安全会议相关工作的覆盖情况"
+  - "我的安全论文引用了同期待投工作，双盲和同期投稿该怎么处理？"
 ---
 
 # USENIX Security Related Work

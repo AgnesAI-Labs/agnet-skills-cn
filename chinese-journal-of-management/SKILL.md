@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chinese journal of management for this task
   - Help me apply chinese journal of management to my current project
-name_zh: "中国管理学期刊"
-description_zh: >-
-  中国管理学期刊：面向中文社会科学期刊的学术投稿与评审技能，围绕中国管理学期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学报期刊定位"
+description_zh: "判断管理学稿件是否适合《管理学报》：该刊由华中科技大学主办、教育部主管，2004 年创刊、双向匿名，覆盖工商管理、组织行为、战略、创新创业、公司治理、营销和运营与数字化转型，兼收问卷、档案、实验与多案例方法。"
 examples_zh:
-  - 使用中国管理学期刊处理此任务
-  - 帮我将中国管理学期刊应用到当前项目中
+  - "我的多案例管理研究适合投《管理学报》吗？"
+  - "按《管理学报》偏重中国管理实践理论建构的口味调整框架"
 ---
 
 # 《管理学报》投稿（chinese-journal-of-management）

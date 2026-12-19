@@ -14,12 +14,11 @@ tags:
 examples:
   - Use soctheory submission for this task
   - Help me apply soctheory submission to my current project
-name_zh: "Soctheory 投稿"
-description_zh: >-
-  Soctheory 投稿：面向Sociological Theory的学术投稿与评审技能，围绕Soctheory 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学理论投稿检查"
+description_zh: "在 Manuscript Central 提交《社会学理论》稿件前做最终预检：检查 ASA 格式与篇幅上限、摘要、双匿名遮蔽、ASA 参考文献、费用、伦理与原创性声明和所需文件；该刊为纯理论刊，不要求数据或复现包。"
 examples_zh:
-  - 使用Soctheory 投稿处理此任务
-  - 帮我将Soctheory 投稿应用到当前项目中
+  - "投 ST 前帮我检查匿名遮蔽、ASA 格式和篇幅是否超标"
+  - "帮我列一份《社会学理论》投稿系统要交的文件和声明清单"
 ---
 
 # Pre-Submission Preflight (soctheory-submission)

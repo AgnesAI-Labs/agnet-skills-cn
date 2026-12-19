@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmsc numerical experiments for this task
   - Help me apply jmsc numerical experiments to my current project
-name_zh: "JMSC 数值实验"
-description_zh: >-
-  JMSC 数值实验：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC 数值实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报数值实验"
+description_zh: "设计《管理科学学报》稿件的数值与仿真研究：验证已证明的理论性质、测试算法性能、探索参数敏感性并提炼管理洞见；数值实验服务于理论，不能拿来替代证明。"
 examples_zh:
-  - 使用JMSC 数值实验处理此任务
-  - 帮我将JMSC 数值实验应用到当前项目中
+  - "命题和算法都有了，帮我设计一组能验证理论性质又挖出管理洞见的数值实验"
+  - "审稿人说我的仿真只扫了一组参数，帮我补参数敏感性分析和基准对比"
 ---
 
 # 数值实验与仿真（jmsc-numerical-experiments）

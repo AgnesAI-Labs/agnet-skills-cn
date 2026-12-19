@@ -15,12 +15,11 @@ tags:
 examples:
   - Use academy of management annals for this task
   - Help me apply academy of management annals to my current project
-name_zh: "Academy 管理年鉴"
-description_zh: >-
-  Academy 管理年鉴：面向英文社会科学期刊的学术投稿与评审技能，围绕Academy 管理年鉴提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴匹配"
+description_zh: "判断管理或组织领域的综述与整合性文章是否适合投 Academy of Management Annals（AMA）：该刊只发长篇、议程设置型的综述而非原创理论（AMR）或实证（AMJ），技能给出来源定位、贡献门槛、体例要求、官方投稿复核与桌拒经验。"
 examples_zh:
-  - 使用Academy 管理年鉴处理此任务
-  - 帮我将Academy 管理年鉴应用到当前项目中
+  - "我这篇组织行为学的整合综述适不适合投 Academy of Management Annals？"
+  - "AMJ 和 AMA 都叫管理学会期刊，我的综述型论文该投哪一本？"
 ---
 
 # Academy of Management Annals (academy-of-management-annals)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing siem use case tuning for this task
   - Help me apply implementing siem use case tuning to my current project
-name_zh: "实施 SIEM USE CASE 调优"
-description_zh: >-
-  实施 SIEM USE CASE 调优：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SIEM 检测规则降噪调优"
+description_zh: "针对 Splunk 与 Elastic 的检测规则做误报降噪，分析告警量、利用环境基线调整阈值、建立带上下文的排除列表，并计算精确率与召回率来评估检测效能和告警转事件的比例。"
 examples_zh:
-  - 使用实施 SIEM USE CASE 调优处理此任务
-  - 帮我将实施 SIEM USE CASE 调优应用到当前项目中
+  - "我们 Splunk 里某条规则每天报几千条误报，帮我分析误报率并调优阈值"
+  - "给 Elastic Security 的检测规则做一次调优，并统计调优前后的精确率和召回率"
 ---
 
 # Implementing SIEM Use Case Tuning

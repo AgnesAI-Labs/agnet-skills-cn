@@ -15,12 +15,11 @@ tags:
 examples:
   - Use critical care medicine for this task
   - Help me apply critical care medicine to my current project
-name_zh: "重症医学"
-description_zh: >-
-  重症医学：面向临床医学期刊的学术投稿与评审技能，围绕重症医学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "重症医学期刊匹配"
+description_zh: "判断重症或危重医学研究是否适合投《Critical Care Medicine》(SCCM 旗舰刊)：围绕 ICU 全病种的危重症救治、器官支持和救治系统研究，考察临床重要性、转化价值、报告指南与注册要求以及 SCCM 体例，并给出桌拒风险。仅作选刊匹配参考，不提供临床建议。"
 examples_zh:
-  - 使用重症医学处理此任务
-  - 帮我将重症医学应用到当前项目中
+  - "帮我评估这项脓毒症早期液体复苏的单中心研究够不够投 Critical Care Medicine"
+  - "我的 ICU 机械通气研究想投重症医学，先看看它符合哪些报告指南和注册要求"
 ---
 
 # Critical Care Medicine (critical-care-medicine)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectj literature positioning for this task
   - Help me apply ectj literature positioning to my current project
-name_zh: "ECTJ 文献定位"
-description_zh: >-
-  ECTJ 文献定位：面向THE Econometrics Journal的学术投稿与评审技能，围绕ECTJ 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（EctJ）文献定位"
+description_zh: "在约 20 页的 RES 篇幅限制下为 The Econometrics Journal 论文做文献定位：厘清与计量理论、应用计量、统计学和机器学习文献的边界，区分前沿延伸与应用使用两类引用。"
 examples_zh:
-  - 使用ECTJ 文献定位处理此任务
-  - 帮我将ECTJ 文献定位应用到当前项目中
+  - "帮我找出和这篇 EctJ 论文最接近的 5 篇文献，并写清本文与之的差异"
+  - "我的相关工作写成了流水账，按 The Econometrics Journal 的定位要求压缩到一页"
 ---
 
 # EctJ Literature Positioning

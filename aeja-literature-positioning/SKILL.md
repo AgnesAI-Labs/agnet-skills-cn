@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aeja literature positioning for this task
   - Help me apply aeja literature positioning to my current project
-name_zh: "AEJA 文献定位"
-description_zh: >-
-  AEJA 文献定位：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学文献定位"
+description_zh: "厘清 AEJ: Applied 稿件的边际贡献并精准定位到最接近的先行应用微观研究，区分贡献属于答案、设计、情境还是测量，避免只堆砌参考文献或让论文读起来像复制与边际扩展。"
 examples_zh:
-  - 使用AEJA 文献定位处理此任务
-  - 帮我将AEJA 文献定位应用到当前项目中
+  - "审稿人问我和那篇最接近的论文相比新在哪，帮我一句话说清边际贡献"
+  - "我的引言引了一大堆文献但没说清新增什么，帮我重写定位"
 ---
 
 # Literature Positioning (aeja-literature-positioning)

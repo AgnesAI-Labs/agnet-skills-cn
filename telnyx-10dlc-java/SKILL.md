@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx 10dlc java for this task
   - Help me apply telnyx 10dlc java to my current project
-name_zh: "Telnyx 10DLC Java 接口"
-description_zh: >-
-  Telnyx 10DLC Java 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 10DLC 品牌活动注册（Java）"
+description_zh: "借助 Telnyx Java SDK 管理美国 A2P 10DLC 合规：创建品牌、提交活动注册、查询审核状态，并给活动分配短信号码。"
 examples_zh:
-  - 使用Telnyx 10DLC Java 接口处理此任务
-  - 帮我将Telnyx 10DLC Java 接口应用到当前项目中
+  - "用 Java SDK 给新公司提交 10DLC 品牌和活动注册"
+  - "在 Java 服务里把短信号码分配到已批准的 10DLC 活动"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

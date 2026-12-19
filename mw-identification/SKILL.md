@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mw identification for this task
   - Help me apply mw identification to my current project
-name_zh: "MW 识别"
-description_zh: >-
-  MW 识别：面向Journal of Management World的学术投稿与评审技能，围绕MW 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界因果识别策略"
+description_zh: "针对《管理世界》实证稿的因果识别瓶颈，比较政策冲击 DID、断点回归、工具变量、双重机器学习与合成控制等设计的编委偏好，逐项检查平行趋势、弱工具、最优带宽、随机安慰剂和异质性处理效应检验是否到位。"
 examples_zh:
-  - 使用MW 识别处理此任务
-  - 帮我将MW 识别应用到当前项目中
+  - "我的 DID 用的是 TWFE，审稿人质疑异质性处理效应，《管理世界》稿子该怎么补？"
+  - "帮我对比工具变量和断点回归，哪个更符合《管理世界》对识别策略的偏好"
 ---
 
 # 因果识别策略（mw-identification）

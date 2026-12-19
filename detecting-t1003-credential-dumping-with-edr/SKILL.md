@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting t1003 credential dumping with edr for this task
   - Help me apply detecting t1003 credential dumping with edr to my current project
-name_zh: "检测 T1003 凭据 Dumping EDR"
-description_zh: >-
-  检测 T1003 凭据 Dumping EDR：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "EDR 凭据转储检测（T1003）"
+description_zh: "关联 EDR 遥测、Sysmon 进程访问事件和 Windows 安全日志，检测针对 LSASS 内存、SAM 数据库、NTDS.dit 和缓存凭据的操作系统凭据转储（MITRE T1003），适用于 Mimikatz 类窃取狩猎和 EDR 告警分诊。"
 examples_zh:
-  - 使用检测 T1003 凭据 Dumping EDR处理此任务
-  - 帮我将检测 T1003 凭据 Dumping EDR应用到当前项目中
+  - "EDR 报了一个 LSASS 内存访问告警，帮我判断是不是凭据转储"
+  - "关联 Sysmon 进程访问事件，排查哪些主机在做 Mimikatz 式盗取"
 ---
 
 # Detecting T1003 Credential Dumping with EDR

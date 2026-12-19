@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigir topic selection for this task
   - Help me apply sigir topic selection to my current project
-name_zh: "SIGIR 选题定位"
-description_zh: >-
-  SIGIR 选题定位：面向SIGIR的学术投稿与评审技能，围绕SIGIR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 选题定位"
+description_zh: "判断项目是否属于 SIGIR 及应投哪个轨道，检验检索是贡献本身还是支撑工具，在全篇、短文、资源、可复现、观点和工业轨道间取舍，并把不匹配工作分流到 ECIR、CIKM、WSDM、CHIIR 等会议。"
 examples_zh:
-  - 使用SIGIR 选题定位处理此任务
-  - 帮我将SIGIR 选题定位应用到当前项目中
+  - "这个检索增强方法适合投 SIGIR 哪个轨道？"
+  - "帮我判断项目该投 SIGIR 还是 ECIR 或 CIKM"
 ---
 
 # SIGIR Topic Selection

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use applied energy for this task
   - Help me apply applied energy to my current project
-name_zh: "Applied 能源"
-description_zh: >-
-  Applied 能源：面向工程与技术期刊的学术投稿与评审技能，围绕Applied 能源提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "应用能源期刊匹配"
+description_zh: "判断能源研究是否适合投《应用能源》（Applied Energy）：该刊强调系统层面而非单一器件的贡献，要求可量化的能源、经济与环境影响；覆盖建模与评估严谨性、写作风格、系统研究与单器件研究的分流、投稿前官方核对和初审拒稿风险。"
 examples_zh:
-  - 使用Applied 能源处理此任务
-  - 帮我将Applied 能源应用到当前项目中
+  - "我这篇电极材料论文投 Applied Energy 会不会因为太偏器件被拒，该怎么改写成系统层面？"
+  - "帮我看这篇能源系统优化稿子够不够 Applied Energy 的量化影响和系统贡献标准"
 ---
 
 # Applied Energy (applied-energy)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sosp workflow for this task
   - Help me apply sosp workflow to my current project
-name_zh: "SOSP 工作流程"
-description_zh: >-
-  SOSP 工作流程：面向SOSP的学术投稿与评审技能，围绕SOSP 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 项目流程"
+description_zh: "规划 SOSP 年度周期：从春季摘要与论文截止倒推，安排夏季作者答复与七月通知、八月最终版与产物评审的衔接，并把被拒稿件重新路由到 SOSP、OSDI、EuroSys 等年度会议时间表。"
 examples_zh:
-  - 使用SOSP 工作流程处理此任务
-  - 帮我将SOSP 工作流程应用到当前项目中
+  - "帮我按 SOSP 的年度日程倒排论文计划和 camera-ready"
+  - "SOSP 被拒了，帮我结合 OSDI 和 EuroSys 的截止时间规划再投"
 ---
 
 # SOSP Workflow

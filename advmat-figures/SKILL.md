@@ -14,12 +14,11 @@ tags:
 examples:
   - Use advmat figures for this task
   - Help me apply advmat figures to my current project
-name_zh: "Advmat 图表"
-description_zh: >-
-  Advmat 图表：面向Advanced Materials的学术投稿与评审技能，围绕Advmat 图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料图表制作"
+description_zh: "设计或审查 Advanced Materials 稿件的图表策略：包括一眼传达核心进展的 lead figure、清晰不拥挤的多面板表征图，以及期刊重视的目录（TOC）图，强调视觉质量服务于科学论证。"
 examples_zh:
-  - 使用Advmat 图表处理此任务
-  - 帮我将Advmat 图表应用到当前项目中
+  - "我的 Advanced Materials lead figure 看不出核心进展，该怎么重画？"
+  - "帮我设计一个能当封面级别的 TOC 图并整理表征面板"
 ---
 
 # Advanced Materials Figures (advmat-figures)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aes writing style for this task
   - Help me apply aes writing style to my current project
-name_zh: "AES 写作风格"
-description_zh: >-
-  AES 写作风格：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报写作规范"
+description_zh: "按《电子学报》体例打磨中文科技论文：中英文题名、结构式中文摘要与英文 Abstract、关键词、中图分类号、量和单位、公式变量排版、图表规范及 GB/T 7714 顺序编码制参考文献著录。"
 examples_zh:
-  - 使用AES 写作风格处理此任务
-  - 帮我将AES 写作风格应用到当前项目中
+  - "帮我按《电子学报》要求把中文摘要改成目的—方法—结果—结论的结构式摘要"
+  - "检查这篇稿件的中英文题名、关键词和 GB/T 7714 参考文献格式"
 ---
 
 # 《电子学报》中文科技写作规范

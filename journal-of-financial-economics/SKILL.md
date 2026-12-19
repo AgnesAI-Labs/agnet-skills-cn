@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of financial economics for this task
   - Help me apply journal of financial economics to my current project
-name_zh: "期刊金融经济"
-description_zh: >-
-  期刊金融经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊金融经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学期刊匹配"
+description_zh: "检查金融经济学稿件是否达到 Journal of Financial Economics（JFE）的高门槛，覆盖资产定价、公司金融、银行与家庭金融等方向，强调稳健性与识别的严格要求，帮助判断贡献重要性并规避常见的直接拒稿情形。"
 examples_zh:
-  - 使用期刊金融经济处理此任务
-  - 帮我将期刊金融经济应用到当前项目中
+  - "这篇关于银行杠杆的稿子能过 JFE 的稳健性门槛吗？"
+  - "按 JFE 的标准预判可能出现哪些直接拒稿问题"
 ---
 
 # Journal of Financial Economics (journal-of-financial-economics)

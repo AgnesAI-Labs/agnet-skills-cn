@@ -15,12 +15,11 @@ tags:
 examples:
   - Use management science cn for this task
   - Help me apply management science cn to my current project
-name_zh: "管理科学 CN"
-description_zh: >-
-  管理科学 CN：面向中文社会科学期刊的学术投稿与评审技能，围绕管理科学 CN提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学中文刊选刊定位"
+description_zh: "评估中文管理科学与工程稿件是否适合哈尔滨工业大学主办的《管理科学》（与 INFORMS 的同名英文刊不同），考察运营与供应链、决策与风险等方向的模型设定和量化实证门槛、摘要与篇幅体例及拒稿风险。"
 examples_zh:
-  - 使用管理科学 CN处理此任务
-  - 帮我将管理科学 CN应用到当前项目中
+  - "我这篇供应链优化论文该投哈工大的《管理科学》吗"
+  - "帮我确认《管理科学》中文刊的摘要和篇幅要求，再看稿子合不合适"
 ---
 
 # 《管理科学》投稿（management-science-cn）

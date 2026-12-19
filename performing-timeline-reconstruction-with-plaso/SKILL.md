@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing timeline reconstruction with plaso for this task
   - Help me apply performing timeline reconstruction with plaso to my current project
-name_zh: "执行 Timeline Reconstruction PLASO"
-description_zh: >-
-  执行 Timeline Reconstruction PLASO：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Plaso 取证超级时间线构建"
+description_zh: "用 Plaso 的 log2timeline 和 psort 把文件系统元数据、事件日志、浏览器历史和注册表痕迹串成统一时间线，在复杂取证调查中跨来源关联事件先后顺序。"
 examples_zh:
-  - 使用执行 Timeline Reconstruction PLASO处理此任务
-  - 帮我将执行 Timeline Reconstruction PLASO应用到当前项目中
+  - "把这台主机的磁盘镜像用 Plaso 跑出超级时间线，我需要看文件访问和登录的先后顺序"
+  - "用 psort 过滤出时间线里和横向移动相关的登录和文件复制事件"
 ---
 
 # Performing Timeline Reconstruction with Plaso

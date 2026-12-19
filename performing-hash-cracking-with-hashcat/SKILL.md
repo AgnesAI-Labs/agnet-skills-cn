@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing hash cracking with hashcat for this task
   - Help me apply performing hash cracking with hashcat to my current project
-name_zh: "执行哈希 Cracking Hashcat"
-description_zh: >-
-  执行哈希 Cracking Hashcat：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Hashcat 哈希破解"
+description_zh: "使用 Hashcat 进行密码哈希识别与破解，涵盖字典、暴力、规则攻击模式、自定义规则编写、GPU 基准测试以及密码强度与合规报告，适用于授权渗透测试和密码策略审计。"
 examples_zh:
-  - 使用执行哈希 Cracking Hashcat处理此任务
-  - 帮我将执行哈希 Cracking Hashcat应用到当前项目中
+  - "这批 NTLM 哈希用 hashcat 跑字典加规则破解，顺便告诉我哪个密码强度最弱"
+  - "做一次 GPU 基准测试，评估我们的密码策略演练需要多久才能跑完"
 ---
 # Performing Hash Cracking with Hashcat
 

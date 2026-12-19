@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing zero knowledge proof for authentication for this task
   - Help me apply implementing zero knowledge proof for authentication to my current project
-name_zh: "实施零 Knowledge PROOF 认证"
-description_zh: >-
-  实施零 Knowledge PROOF 认证：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "零知识证明身份认证"
+description_zh: "基于离散对数问题实现 Schnorr 识别协议和简化版零知识密码证明（ZKPP），让客户端在不向服务端暴露密码的情况下完成认证，包含 Fiat-Shamir 非交互化以及完备性、可靠性和零知识性质的验证。"
 examples_zh:
-  - 使用实施零 Knowledge PROOF 认证处理此任务
-  - 帮我将实施零 Knowledge PROOF 认证应用到当前项目中
+  - "用 Python 实现一个 Schnorr 零知识身份认证的服务端和客户端示例"
+  - "设计一个服务端从不保存明文密码的零知识密码登录协议"
 ---
 # Implementing Zero-Knowledge Proof for Authentication
 

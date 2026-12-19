@@ -15,12 +15,11 @@ tags:
 examples:
   - Use geb tables figures for this task
   - Help me apply geb tables figures to my current project
-name_zh: "GEB 表格与图表"
-description_zh: >-
-  GEB 表格与图表：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为图表制作"
+description_zh: "为 Games and Economic Behavior 稿件设计收益矩阵、扩展式博弈树、均衡结果表和实验图，让策略结构与形式化结果对博弈论专业读者一目了然。"
 examples_zh:
-  - 使用GEB 表格与图表处理此任务
-  - 帮我将GEB 表格与图表应用到当前项目中
+  - "帮我用扩展式博弈树重画 GEB 论文里的博弈结构，别再用文字描述"
+  - "我的 Games and Economic Behavior 实验图没显示收敛和不确定性，怎么改进？"
 ---
 
 # Tables & Figures (geb-tables-figures)

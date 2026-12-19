@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conext experiments for this task
   - Help me apply conext experiments to my current project
-name_zh: "Conext 实验"
-description_zh: >-
-  Conext 实验：面向CoNEXT的学术投稿与评审技能，围绕Conext 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 实验设计"
+description_zh: "设计或审查 ACM CoNEXT 论文的实验评估，要求证据与论点形态匹配、使用真实测试床/部署/轨迹数据、基线与调参诚实、报告测量统计与不确定性、保留 trace 与配置来源，并针对 ML for networking 设计防数据污染的消融。"
 examples_zh:
-  - 使用Conext 实验处理此任务
-  - 帮我将Conext 实验应用到当前项目中
+  - "我这篇网络调度论文的实验够不够 CoNEXT 的系统测量标准？"
+  - "帮我审查 CoNEXT 论文的基线公平性和不确定性报告"
 ---
 
 # CoNEXT Experiments

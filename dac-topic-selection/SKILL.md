@@ -16,11 +16,10 @@ examples:
   - Use dac topic selection for this task
   - Help me apply dac topic selection to my current project
 name_zh: "DAC 选题定位"
-description_zh: >-
-  DAC 选题定位：面向DAC的学术投稿与评审技能，围绕DAC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断 EDA 或芯片设计项目该不该投 DAC，以及投双盲归档的 Research Manuscript 还是面向工业的 Engineering Track，或转投 ICCAD、DATE、ASP-DAC 及 ISCA、MICRO、HPCA 等体系结构会议；依据贡献形态、QoR 证据成熟度和 11 月时间表做选择。"
 examples_zh:
-  - 使用DAC 选题定位处理此任务
-  - 帮我将DAC 选题定位应用到当前项目中
+  - "我这个 EDA 项目该投 DAC 的 Research Manuscript 还是 Engineering Track？"
+  - "帮我判断这项工作更适合 DAC 还是 ICCAD，或者转投 ISCA"
 ---
 
 # DAC Topic Selection

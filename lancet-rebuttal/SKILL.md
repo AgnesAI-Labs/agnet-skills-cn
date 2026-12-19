@@ -14,12 +14,11 @@ tags:
 examples:
   - Use lancet rebuttal for this task
   - Help me apply lancet rebuttal to my current project
-name_zh: "Lancet 审稿回复"
-description_zh: >-
-  Lancet 审稿回复：面向Lancet的学术投稿与评审技能，围绕Lancet 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀审稿回复"
+description_zh: "收到《柳叶刀》审稿意见后梳理决定类型，先读编辑来信中强调和否决的事项，再回应统计学与临床审稿人的逐条意见，起草引用审稿原话、给出证据并摘录修改后正文的逐点回复，保持因果表述谨慎。"
 examples_zh:
-  - 使用Lancet 审稿回复处理此任务
-  - 帮我将Lancet 审稿回复应用到当前项目中
+  - "柳叶刀给了大修，帮我先拆解编辑信里哪些是必须解决的"
+  - "帮我写一封逐条回应统计审稿人意见的 rebuttal，并引用修改后的原文"
 ---
 
 # Reviewer Rebuttal (lancet-rebuttal)

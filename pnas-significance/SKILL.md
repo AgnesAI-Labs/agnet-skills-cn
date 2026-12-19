@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnas significance for this task
   - Help me apply pnas significance to my current project
-name_zh: "PNAS Significance 技能"
-description_zh: >-
-  PNAS Significance 技能：面向PNAS的学术投稿与评审技能，围绕PNAS Significance 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS 意义声明"
+description_zh: "撰写 PNAS 强制的意义声明（Significance Statement）：不超过 120 词，用连本科生都能懂的平实语言说明工作为何对科学和社会重要，区别于摘要，是 PNAS 最具特色的高价值材料。"
 examples_zh:
-  - 使用PNAS Significance 技能处理此任务
-  - 帮我将PNAS Significance 技能应用到当前项目中
+  - "帮我写一段 120 词以内的 PNAS Significance Statement"
+  - "帮我把 Significance Statement 改写得更通俗，让外行读者也能明白研究为什么重要"
 ---
 
 # Significance Statement (pnas-significance)

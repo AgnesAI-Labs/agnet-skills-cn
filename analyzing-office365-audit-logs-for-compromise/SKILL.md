@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing office365 audit logs for compromise for this task
   - Help me apply analyzing office365 audit logs for compromise to my current project
-name_zh: "分析 Office365 审计日志失陷"
-description_zh: >-
-  分析 Office365 审计日志失陷：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Office 365 审计日志失陷检测"
+description_zh: "通过 Microsoft Graph API 解析 Office 365 统一审计日志，检测收件箱转发规则创建、邮箱委派变更、可疑 OAuth 应用授权等账号失陷迹象，特别适合调查商务邮件欺诈（BEC）事件。"
 examples_zh:
-  - 使用分析 Office365 审计日志失陷处理此任务
-  - 帮我将分析 Office365 审计日志失陷应用到当前项目中
+  - "怀疑邮箱被 BEC 攻破了，帮我查 O365 审计日志里的收件箱转发规则和委派设置"
+  - "用 Graph API 查一下最近有哪些邮箱被授权了可疑的 OAuth 应用"
 ---
 
 # Analyzing Office 365 Audit Logs for Compromise

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use conducting full scope red team engagement for this task
   - Help me apply conducting full scope red team engagement to my current project
-name_zh: "开展 FULL SCOPE 红队团队评估"
-description_zh: >-
-  开展 FULL SCOPE 红队团队评估：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "全范围红队演练"
+description_zh: "对齐 MITRE ATT&CK 规划和执行全范围红队行动，覆盖威胁建模、侦察、初始访问和后期渗透，以 APT 式行为检验组织的检测、防护与响应能力，也可针对特定威胁行为体 TTP 做紫队演练。"
 examples_zh:
-  - 使用开展 FULL SCOPE 红队团队评估处理此任务
-  - 帮我将开展 FULL SCOPE 红队团队评估应用到当前项目中
+  - "帮我规划一次全范围红队演练，从侦察到外传数据并对应 ATT&CK 技术"
+  - "针对 APT29 的 TTP 组织一次紫队演练，评估我们的检测和响应能力"
 ---
 
 # Conducting Full-Scope Red Team Engagement

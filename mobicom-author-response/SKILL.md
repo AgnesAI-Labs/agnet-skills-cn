@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobicom author response for this task
   - Help me apply mobicom author response to my current project
-name_zh: "Mobicom 作者回复"
-description_zh: >-
-  Mobicom 作者回复：面向MobiCom的学术投稿与评审技能，围绕Mobicom 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 审稿回复"
+description_zh: "MobiCom 第二轮评审结束后写审稿回复或执行 one-shot revision：按严重程度分诊审稿意见，在篇幅限制内写出基于事实、该承认就承认的回复，并把 required-changes 清单转成高亮改动和变更摘要供同一批审稿人核验。"
 examples_zh:
-  - 使用Mobicom 作者回复处理此任务
-  - 帮我将Mobicom 作者回复应用到当前项目中
+  - "MobiCom 第二轮意见出来了，帮我把审稿点按严重程度分诊并起草 rebuttal"
+  - "要交 one-shot revision 了，帮我把 required changes 逐条落实并写变更摘要"
 ---
 
 # MobiCom Author Response

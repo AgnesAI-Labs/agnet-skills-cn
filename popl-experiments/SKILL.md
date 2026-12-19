@@ -14,12 +14,11 @@ tags:
 examples:
   - Use popl experiments for this task
   - Help me apply popl experiments to my current project
-name_zh: "POPL 实验"
-description_zh: >-
-  POPL 实验：面向POPL的学术投稿与评审技能，围绕POPL 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POPL 实证评估"
+description_zh: "设计 POPL 论文的实证部分：判断证据该是机械化证明、原型、案例研究还是基准测试，如实报告证明工作量和案例覆盖，并让性能数字退居辅助，保持形式化主张为论文核心。"
 examples_zh:
-  - 使用POPL 实验处理此任务
-  - 帮我将POPL 实验应用到当前项目中
+  - "我的 POPL 论文有原型实现，这部分实验该怎么设计才不喧宾夺主？"
+  - "帮我把案例研究的工作量和覆盖范围按 POPL 审稿人认可的方式报告"
 ---
 
 # POPL Experiments and Empirical Evidence

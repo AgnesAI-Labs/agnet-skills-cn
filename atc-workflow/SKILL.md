@@ -14,12 +14,11 @@ tags:
 examples:
   - Use atc workflow for this task
   - Help me apply atc workflow to my current project
-name_zh: "ATC 工作流程"
-description_zh: >-
-  ATC 工作流程：面向ATC的学术投稿与评审技能，围绕ATC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ATC 投稿流程"
+description_zh: "为 ATC 投稿做全流程倒排规划，从 2027 年 1 月 19 日截止往回经过两轮评审、72 小时作者答复、有条件录用 shepherd、录用后 artifact 评估到 6–7 月 Rennes 会议的终版准备。"
 examples_zh:
-  - 使用ATC 工作流程处理此任务
-  - 帮我将ATC 工作流程应用到当前项目中
+  - "帮我从 ATC 2027 的 1 月 19 日截止倒排整个投稿时间线"
+  - "ATC 从投稿到 camera-ready 有哪些关键节点和后续流程？"
 ---
 
 # ATC Workflow

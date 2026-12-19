@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aej applied economics for this task
   - Help me apply aej applied economics to my current project
-name_zh: "AEJ Applied 经济"
-description_zh: >-
-  AEJ Applied 经济：面向英文社会科学期刊的学术投稿与评审技能，围绕AEJ Applied 经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学期刊匹配"
+description_zh: "判断应用微观实证稿件是否适合 American Economic Journal: Applied Economics：侧重劳动、发展、健康、教育等领域中识别干净、经济量级有意义的实证研究，定位低于 AER 但要求一流的识别与执行。"
 examples_zh:
-  - 使用AEJ Applied 经济处理此任务
-  - 帮我将AEJ Applied 经济应用到当前项目中
+  - "我这项劳动经济学实证研究适合投 AEJ Applied 还是 AER？"
+  - "AEJ Applied 对识别和贡献范围的要求是什么，帮我判断一下"
 ---
 
 # American Economic Journal: Applied Economics (aej-applied-economics)

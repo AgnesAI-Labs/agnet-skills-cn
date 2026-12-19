@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ieeesp experiments for this task
   - Help me apply ieeesp experiments to my current project
-name_zh: "Ieeesp 实验"
-description_zh: >-
-  Ieeesp 实验：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 实验设计"
+description_zh: "设计或审查 IEEE S&P 论文的评估：攻击需给出针对真实目标的端到端演示，防御需对抗知道设计的自适应攻击者并报告开销，同时涵盖测量抽样、基线消融、攻击成功率统计和实验的伦理边界。"
 examples_zh:
-  - 使用Ieeesp 实验处理此任务
-  - 帮我将Ieeesp 实验应用到当前项目中
+  - "按 IEEE S&P 的标准检查我的防御评估有没有考虑自适应攻击者"
+  - "我的漏洞测量研究抽样方式会被审稿人挑毛病吗？帮我看一下"
 ---
 
 # IEEE S&P Experiments

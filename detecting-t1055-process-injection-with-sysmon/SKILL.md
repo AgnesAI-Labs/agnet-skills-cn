@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting t1055 process injection with sysmon for this task
   - Help me apply detecting t1055 process injection with sysmon to my current project
-name_zh: "检测 T1055 流程注入 Sysmon"
-description_zh: >-
-  检测 T1055 流程注入 Sysmon：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Sysmon 进程注入检测（T1055）"
+description_zh: "分析 Sysmon 事件 ID 1、7、8、10 和 25 中的跨进程内存操作、远程线程创建和异常 DLL 加载，检测 DLL 注入、进程镂空和 APC 注入等进程注入技术（T1055）。"
 examples_zh:
-  - 使用检测 T1055 流程注入 Sysmon处理此任务
-  - 帮我将检测 T1055 流程注入 Sysmon应用到当前项目中
+  - "用 Sysmon 事件 8 和 10 找出有远程线程创建和跨进程内存写入的进程"
+  - "校验当前 Sysmon 配置能否覆盖 DLL 注入和 APC 注入检测"
 ---
 
 # Detecting T1055 Process Injection with Sysmon

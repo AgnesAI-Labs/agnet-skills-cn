@@ -16,11 +16,10 @@ examples:
   - Use nsdi topic selection for this task
   - Help me apply nsdi topic selection to my current project
 name_zh: "NSDI 选题定位"
-description_zh: >-
-  NSDI 选题定位：面向NSDI的学术投稿与评审技能，围绕NSDI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "项目该不该投 NSDI：在 research、operational-systems 与 frontiers 间选择，或改投 SIGCOMM、OSDI、SOSP、FAST、SIGMETRICS。技能对照 CFP 的排除项（无网络系统设计贡献、硬件架构与物理层、感知定位）测试协议栈贡献，并帮选全年两个截止日之一。"
 examples_zh:
-  - 使用NSDI 选题定位处理此任务
-  - 帮我将NSDI 选题定位应用到当前项目中
+  - "我这个分布式应用只用了网络，算不算 NSDI 范围内的贡献？"
+  - "帮我判断该投 NSDI 的哪个 track，还是更适合 SIGCOMM 或 SIGMETRICS"
 ---
 
 # NSDI Topic Selection

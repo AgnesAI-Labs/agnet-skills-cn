@@ -14,12 +14,11 @@ tags:
 examples:
   - Use human relations for this task
   - Help me apply human relations to my current project
-name_zh: "人机关系"
-description_zh: >-
-  人机关系：面向英文社会科学期刊的学术投稿与评审技能，围绕人机关系提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Human Relations 期刊匹配"
+description_zh: "判断跨学科的工作、就业与组织社会科学稿件是否适合 SAGE 与塔维斯托克研究所的 Human Relations：该刊融合组织行为、社会学、心理学、劳动关系与批判管理研究，重视理论贡献与对人与社会维度的关怀，并给出框架建议和桌拒提示。"
 examples_zh:
-  - 使用人机关系处理此任务
-  - 帮我将人机关系应用到当前项目中
+  - "我这篇关于平台劳动者身份认同的定性研究适不适合投 Human Relations？"
+  - "帮我按 Human Relations 的跨学科定位检查稿件的理论贡献和方法匹配度"
 ---
 
 # Human Relations (human-relations)

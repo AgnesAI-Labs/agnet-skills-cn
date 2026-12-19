@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chi artifact evaluation for this task
   - Help me apply chi artifact evaluation to my current project
-name_zh: "CHI 制品评估"
-description_zh: >-
-  CHI 制品评估：面向CHI的学术投稿与评审技能，围绕CHI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 产物评估"
+description_zh: "为 ACM CHI 论文整理原型、研究工具、编码手册、数据集和分析代码等支撑材料，既满足匿名审查时的可审查需求，也便于录用后归档发布；CHI 不设正式产物评估委员会，因此需自行按高标准打包。"
 examples_zh:
-  - 使用CHI 制品评估处理此任务
-  - 帮我将CHI 制品评估应用到当前项目中
+  - "帮我把 CHI 论文的原型、访谈编码手册和数据整理成匿名可审查的归档"
+  - "CHI 没有正式的产物评估委员会，论文里的代码和数据该怎么打包发布？"
 ---
 
 # CHI Artifact Evaluation

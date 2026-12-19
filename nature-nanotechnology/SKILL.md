@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature nanotechnology for this task
   - Help me apply nature nanotechnology to my current project
-name_zh: "自然 Nanotechnology"
-description_zh: >-
-  自然 Nanotechnology：面向英文学术期刊的学术投稿与评审技能，围绕自然 Nanotechnology提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·纳米技术》期刊匹配"
+description_zh: "纳米科学稿件与 Nature Nanotechnology 的契合度：该刊选择性强，要求开辟新方向、推翻既有假设或展示纳米尺度全新能力，而非渐进式性能提升，并核对体例与初筛风险。"
 examples_zh:
-  - 使用自然 Nanotechnology处理此任务
-  - 帮我将自然 Nanotechnology应用到当前项目中
+  - "我的纳米颗粒合成论文能达到 Nature Nanotechnology 的门槛吗？"
+  - "按该刊要求评估这篇纳米尺度器件研究是否开创了新方向"
 ---
 
 # Nature Nanotechnology (nature-nanotechnology)

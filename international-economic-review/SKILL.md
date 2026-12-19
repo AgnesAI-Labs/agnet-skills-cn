@@ -15,12 +15,11 @@ tags:
 examples:
   - Use international economic review for this task
   - Help me apply international economic review to my current project
-name_zh: "国际经济评论"
-description_zh: >-
-  国际经济评论：面向英文社会科学期刊的学术投稿与评审技能，围绕国际经济评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际经济评论期刊匹配"
+description_zh: "判断理论、计量或宏观方向的技术型经济学稿件是否适合投 International Economic Review（IER）：该刊看重形式贡献的清晰性与技术严谨度，并核对定位、写作体例、官方投稿要求和直接拒稿情形。"
 examples_zh:
-  - 使用国际经济评论处理此任务
-  - 帮我将国际经济评论应用到当前项目中
+  - "我的宏观计量理论论文适合投 International Economic Review 吗？"
+  - "按 IER 对技术严谨性的要求帮我评估这篇结构宏观稿件的定位"
 ---
 
 # International Economic Review (international-economic-review)

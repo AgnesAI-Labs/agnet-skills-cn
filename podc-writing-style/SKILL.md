@@ -15,11 +15,10 @@ examples:
   - Use podc writing style for this task
   - Help me apply podc writing style to my current project
 name_zh: "PODC 写作风格"
-description_zh: >-
-  PODC 写作风格：面向PODC的学术投稿与评审技能，围绕PODC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "起草或修改 ACM PODC 正文：搭建分布式理论骨架，包括显式模型框、开篇即陈述定理、可导航的证明架构，并在委员会保证阅读的前 10 页内把贡献讲清楚。"
 examples_zh:
-  - 使用PODC 写作风格处理此任务
-  - 帮我将PODC 写作风格应用到当前项目中
+  - "帮我把 PODC 论文引言改成先给模型和定理的结构"
+  - "审稿人说到第 8 页还没看到我的上界，怎么按 PODC 风格重排前 10 页？"
 ---
 
 # PODC Writing Style

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ieeesp supplementary for this task
   - Help me apply ieeesp supplementary to my current project
-name_zh: "Ieeesp 补充材料"
-description_zh: >-
-  Ieeesp 补充材料：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 补充材料"
+description_zh: "决定 IEEE S&P（Oakland）论文什么放正文、什么放附录：正文最多 13 页，另有至多 5 页参考文献与附录，超过 13 页的内容需明确标为附录且审稿人没有义务阅读，同时指出哪些材料绝不能移出正文。"
 examples_zh:
-  - 使用Ieeesp 补充材料处理此任务
-  - 帮我将Ieeesp 补充材料应用到当前项目中
+  - "哪些证明和实验细节必须留在 IEEE S&P 论文前 13 页内？"
+  - "帮我规划这篇文章超过 13 页的部分该怎么标成附录"
 ---
 
 # IEEE S&P Supplementary Material

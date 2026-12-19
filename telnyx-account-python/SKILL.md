@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx account python for this task
   - Help me apply telnyx account python to my current project
-name_zh: "Telnyx 账户 Python"
-description_zh: >-
-  Telnyx 账户 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户账单与审计（Python）"
+description_zh: "使用 Telnyx Python SDK 操作账户余额、付款、发票、webhook 设置，并读取审计日志与明细记录。"
 examples_zh:
-  - 使用Telnyx 账户 Python处理此任务
-  - 帮我将Telnyx 账户 Python应用到当前项目中
+  - "用 Python SDK 拉取 Telnyx 账户余额和月度明细记录"
+  - "用 Python 给 Telnyx 账户添加新的 webhook 端点"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -16,11 +16,10 @@ examples:
   - Use tacas related work for this task
   - Help me apply tacas related work to my current project
 name_zh: "TACAS 相关工作"
-description_zh: >-
-  TACAS 相关工作：面向TACAS的学术投稿与评审技能，围绕TACAS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 TACAS（ETAPS）投稿放进验证文献脉络：覆盖 TACAS、CAV、VMCAI、FMCAD、SPIN 及 STTT、FMSD 等期刊，突出与最近工具和算法的差异，正确引用所依赖的基准与求解器，并处理双盲自引、竞赛工具和旧版本重叠。"
 examples_zh:
-  - 使用TACAS 相关工作处理此任务
-  - 帮我将TACAS 相关工作应用到当前项目中
+  - "帮我写 TACAS 论文的相关工作，重点对比最接近的工具并说明差异"
+  - "这篇 TACAS 投稿和之前竞赛工具、旧会议版本有重叠，怎么在相关工作和匿名上处理"
 ---
 
 # TACAS Related Work

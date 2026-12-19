@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icdm submission for this task
   - Help me apply icdm submission to my current project
-name_zh: "ICDM 投稿"
-description_zh: >-
-  ICDM 投稿：面向ICDM的学术投稿与评审技能，围绕ICDM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDM 投稿检查"
+description_zh: "ICDM 投稿就绪审查重点：研究赛道与应用赛道的选择及其匿名规则、三盲清扫、10 页含参考文献与附录的 IEEE 上限、六月单次截止、正文内引用产物，以及不等评审就直接拒稿的触发项。"
 examples_zh:
-  - 使用ICDM 投稿处理此任务
-  - 帮我将ICDM 投稿应用到当前项目中
+  - "帮我逐项检查 ICDM 投稿：研究赛道三盲、10 页上限和正文里的仓库链接"
+  - "ICDM 研究赛道和应用赛道的匿名要求不同，我该选哪个赛道投稿？"
 ---
 
 # ICDM Submission

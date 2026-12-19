@@ -16,11 +16,10 @@ examples:
   - Use fast related work for this task
   - Help me apply fast related work to my current project
 name_zh: "FAST 相关工作"
-description_zh: >-
-  FAST 相关工作：面向FAST的学术投稿与评审技能，围绕FAST 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 FAST 投稿定位在 FAST、OSDI、ATC、SOSP、EuroSys、HotStorage、MSST 与 ACM TOS 等存储文献版图中，写出差异先行的对比而非文献清单，双盲处理自引并说明同期、预印本与旧版本重叠。"
 examples_zh:
-  - 使用FAST 相关工作处理此任务
-  - 帮我将FAST 相关工作应用到当前项目中
+  - "帮我检查 FAST 论文相关工作有没有漏掉 OSDI/ATC 上的关键存储工作"
+  - "FAST 相关工作的差异先行对比该怎么写？"
 ---
 
 # FAST Related Work

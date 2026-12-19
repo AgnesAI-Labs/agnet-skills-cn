@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jbes replication and data policy for this task
   - Help me apply jbes replication and data policy to my current project
-name_zh: "JBES 复现与数据政策"
-description_zh: >-
-  JBES 复现与数据政策：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》复现与数据政策"
+description_zh: "按美国统计学会（ASA）的数据共享与可复现政策，为《商业与经济统计杂志》（JBES）论文整理可复现的数据代码补充材料，并处理受限或专有数据的合规披露计划与数据可用性声明。"
 examples_zh:
-  - 使用JBES 复现与数据政策处理此任务
-  - 帮我将JBES 复现与数据政策应用到当前项目中
+  - "这篇 JBES 论文要提交数据代码补充包，帮我按 ASA 政策整理成可复现的"
+  - "我的 JBES 数据是受限的专有数据，帮我写符合要求的数据可用性声明"
 ---
 
 # Replication & Data Policy (jbes-replication-and-data-policy)

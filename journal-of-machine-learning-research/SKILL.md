@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of machine learning research for this task
   - Help me apply journal of machine learning research to my current project
-name_zh: "期刊机器学习研究"
-description_zh: >-
-  期刊机器学习研究：面向英文学术期刊的学术投稿与评审技能，围绕期刊机器学习研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JMLR 机器学习研究期刊匹配"
+description_zh: "判断机器学习方法与理论稿件是否契合 JMLR 的开放获取、学会主办与档案式定位，强调严格方法、理论、开放代码和长期科学贡献而非快速刷榜，帮助定位贡献并完成体例、格式与投稿前核查。"
 examples_zh:
-  - 使用期刊机器学习研究处理此任务
-  - 帮我将期刊机器学习研究应用到当前项目中
+  - "这篇新的优化算法理论稿适合投 JMLR 吗？"
+  - "投 JMLR 前检查代码开放和档案式贡献定位"
 ---
 
 # Journal of Machine Learning Research (journal-of-machine-learning-research)

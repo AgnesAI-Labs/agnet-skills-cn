@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wsdm camera ready for this task
   - Help me apply wsdm camera ready to my current project
-name_zh: "WSDM 终稿准备"
-description_zh: >-
-  WSDM 终稿准备：面向WSDM的学术投稿与评审技能，围绕WSDM 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WSDM 会议最终版准备"
+description_zh: "处理 WSDM 录用后的 camera-ready：去匿名顺序、ACM 版权与 TAPS 流程编入 Digital Library 论文集、CCS 概念与关键词、页数核对、产物链接恢复以及冬季单 track 会议的注册与报告义务。"
 examples_zh:
-  - 使用WSDM 终稿准备处理此任务
-  - 帮我将WSDM 终稿准备应用到当前项目中
+  - "WSDM 录用了，帮我把 ACM 版权表、去匿名和 TAPS 流程按顺序列一遍"
+  - "帮我检查 WSDM 最终版页数、CCS 概念和产物链接有没有遗漏"
 ---
 
 # WSDM Camera-Ready

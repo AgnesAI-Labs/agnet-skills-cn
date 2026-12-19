@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee international symposium on biomedical imaging for this task
   - Help me apply ieee international symposium on biomedical imaging to my current project
-name_zh: "IEEE 国际研讨会 Biomedical Imaging"
-description_zh: >-
-  IEEE 国际研讨会 Biomedical Imaging：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际研讨会 Biomedical Imaging提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISBI 投稿适配"
+description_zh: "判断生物医学影像论文是否契合 IEEE 生物医学成像国际研讨会（ISBI），涵盖显微成像、医学影像重建、分割和定量成像，要求实验设计扎实并对生物医学问题有明确意义。"
 examples_zh:
-  - 使用IEEE 国际研讨会 Biomedical Imaging处理此任务
-  - 帮我将IEEE 国际研讨会 Biomedical Imaging应用到当前项目中
+  - "我的显微图像分割论文投 ISBI 合适吗？"
+  - "按 ISBI 的要求检查这篇医学影像重建论文的实验设计"
 ---
 
 # IEEE International Symposium on Biomedical Imaging (ISBI)

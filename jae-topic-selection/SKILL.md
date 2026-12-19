@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jae topic selection for this task
   - Help me apply jae topic selection to my current project
-name_zh: "JAE 选题定位"
-description_zh: >-
-  JAE 选题定位：面向Journal of Accounting and Economics的学术投稿与评审技能，围绕JAE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计与经济学杂志》选题定位"
+description_zh: "评估和打磨《会计与经济学杂志》（JAE）研究问题，检验是否符合实证会计经济学取向，区分 JAE 与 JAR、TAR、RAST 的定位差异，确保问题关乎会计的经济作用，而非规范或行为议题。"
 examples_zh:
-  - 使用JAE 选题定位处理此任务
-  - 帮我将JAE 选题定位应用到当前项目中
+  - "我有个会计数据集和直觉，帮我想一个符合 JAE 实证经济学定位的研究问题"
+  - "这个题目该投 JAE 还是 JAR，帮我按它们的定位差异判断一下"
 ---
 
 # Topic Selection & JAE Fit (jae-topic-selection)

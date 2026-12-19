@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cie workflow for this task
   - Help me apply cie workflow to my current project
-name_zh: "CIE 工作流程"
-description_zh: >-
-  CIE 工作流程：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济项目流程"
+description_zh: "《中国工业经济》稿件全流程路由，根据当前症状判断下一步该用哪个 cie-* 子技能，从选题定位、制度背景、识别与稳健性到投稿和审稿回复给出阶段顺序与默认路由。"
 examples_zh:
-  - 使用CIE 工作流程处理此任务
-  - 帮我将CIE 工作流程应用到当前项目中
+  - "我的稿子准备投中国工业经济，帮我理一下下一步该做识别、稳健性还是投稿检查"
+  - "帮我判断当前卡在机制还是异质性，并给出中国工业经济子技能的调用顺序"
 ---
 
 # 《中国工业经济》工作流（cie-workflow）

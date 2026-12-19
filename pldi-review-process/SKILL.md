@@ -16,11 +16,10 @@ examples:
   - Use pldi review process for this task
   - Help me apply pldi review process to my current project
 name_zh: "PLDI 审稿流程"
-description_zh: >-
-  PLDI 审稿流程：面向PLDI的学术投稿与评审技能，围绕PLDI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解读 PLDI 的评审流程：PL 实现者组成的 PC 在 HotCRP 双盲评审、2 月作者回应窗口、3 月通知、至多 10% 的 Distinguished Paper 评选，以及录用后的产物评估与 PACMPL 出版安排。"
 examples_zh:
-  - 使用PLDI 审稿流程处理此任务
-  - 帮我将PLDI 审稿流程应用到当前项目中
+  - "帮我了解 PLDI 从截稿到通知和作者回应的整个评审时间线"
+  - "PLDI 的 Distinguished Paper 是怎么评的，我的论文该如何理解审稿结果"
 ---
 
 # PLDI Review Process

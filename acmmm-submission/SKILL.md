@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acmmm submission for this task
   - Help me apply acmmm submission to my current project
-name_zh: "ACMMM 投稿"
-description_zh: >-
-  ACMMM 投稿：面向ACM MM的学术投稿与评审技能，围绕ACMMM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 投稿检查"
+description_zh: "对 ACM MM 投稿做 OpenReview 提交前审计：主题领域选择、6–8 页 ACM sigconf 篇幅与仅限参考文献的溢出页、双盲匿名与单盲赛道差异、补充媒体、重复投稿、桌拒触发条件及最后一周的时间安排。"
 examples_zh:
-  - 使用ACMMM 投稿处理此任务
-  - 帮我将ACMMM 投稿应用到当前项目中
+  - "投稿 ACM MM 前帮我检查篇幅、匿名和主题领域选择有没有问题"
+  - "ACM MM 主会和 Reproducibility 赛道的匿名要求有什么区别？"
 ---
 
 # ACM MM Submission

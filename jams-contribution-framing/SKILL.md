@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jams contribution framing for this task
   - Help me apply jams contribution framing to my current project
-name_zh: "JAMS 贡献定位"
-description_zh: >-
-  JAMS 贡献定位：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》贡献凝练"
+description_zh: "为《营销科学学会会刊》（JAMS）稿件明确贡献，同时满足理论贡献与管理启示的双重要求，并回应增量研究的质疑；不负责数据分析或文字润色。"
 examples_zh:
-  - 使用JAMS 贡献定位处理此任务
-  - 帮我将JAMS 贡献定位应用到当前项目中
+  - "审稿人说我的 JAMS 论文只是新情境复制，帮我补出理论和管理两方面的贡献"
+  - "我的 JAMS 讨论部分管理启示太空泛，帮我写出具体能改变经理决策的贡献"
 ---
 
 # Contribution Framing, Dual Mandate (jams-contribution-framing)

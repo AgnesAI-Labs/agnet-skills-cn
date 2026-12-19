@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcp contribution framing for this task
   - Help me apply jcp contribution framing to my current project
-name_zh: "JCP 贡献定位"
-description_zh: >-
-  JCP 贡献定位：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志贡献凝练"
+description_zh: "打磨 Journal of Consumer Psychology 稿件的一句话贡献，让新意读起来是关于消费者心理过程的发现而不是又一个效应；只凝练贡献，不搭建理论或代跑分析。"
 examples_zh:
-  - 使用JCP 贡献定位处理此任务
-  - 帮我将JCP 贡献定位应用到当前项目中
+  - "审稿人说我的发现有趣但增量有限，帮我按 Journal of Consumer Psychology 的要求把贡献重写成过程导向"
+  - "这篇 JCP 稿件的贡献句只说了 X 影响 Y，帮我改成点明心理机制的说法"
 ---
 
 # Contribution Framing (jcp-contribution-framing)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use testing api security with owasp top 10 for this task
   - Help me apply testing api security with owasp top 10 to my current project
-name_zh: "测试接口安全 OWASP TOP 10"
-description_zh: >-
-  测试接口安全 OWASP TOP 10：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OWASP API Top 10 安全测试"
+description_zh: "对照 OWASP API Security Top 10（2023）系统评估 REST、GraphQL 和 gRPC 接口，使用 Burp Suite、Postman 和 ffuf 做自动化与手工测试，覆盖授权、认证、限流和资源消耗等风险。"
 examples_zh:
-  - 使用测试接口安全 OWASP TOP 10处理此任务
-  - 帮我将测试接口安全 OWASP TOP 10应用到当前项目中
+  - "按 OWASP API Security Top 10 给这套 REST 接口做一次全面安全测试"
+  - "帮我用 Postman 和 ffuf 对照 API Top 10 检查这些接口的越权和限流问题"
 ---
 
 # Testing API Security with OWASP Top 10

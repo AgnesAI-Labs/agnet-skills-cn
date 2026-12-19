@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing cisa zero trust maturity model for this task
   - Help me apply implementing cisa zero trust maturity model to my current project
-name_zh: "实施 CISA 零信任 Maturity 模型"
-description_zh: >-
-  实施 CISA 零信任 Maturity 模型：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CISA 零信任成熟度模型"
+description_zh: "按 CISA 零信任成熟度模型 v2.0 的五大支柱（身份、设备、网络、应用与工作负载、数据）和三项横切能力，对联邦或企业环境做成熟度评估、差距分析并制定分阶段落地路线，可映射到 NIST SP 800-207 和 EO 14028。"
 examples_zh:
-  - 使用实施 CISA 零信任 Maturity 模型处理此任务
-  - 帮我将实施 CISA 零信任 Maturity 模型应用到当前项目中
+  - "按 CISA ZTMM v2.0 五个支柱评估我们单位现在的零信任成熟度，并给出差距分析"
+  - "把我们的零信任改造路线图映射到 NIST SP 800-207 和 EO 14028 的要求"
 ---
 
 # Implementing CISA Zero Trust Maturity Model

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeri robustness for this task
   - Help me apply aeri robustness to my current project
-name_zh: "AERI 稳健性"
-description_zh: >-
-  AERI 稳健性：面向AER Insights的学术投稿与评审技能，围绕AERI 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AER Insights 稳健性检验"
+description_zh: "在《美国经济评论：洞察》（AER: Insights）严格字数上限下做稳健性取舍：正文只保留一两项一旦失败会推翻主结果的检验，其余移至补充附录，并教作者用一句话向审稿人指明这些检验。"
 examples_zh:
-  - 使用AERI 稳健性处理此任务
-  - 帮我将AERI 稳健性应用到当前项目中
+  - "AER Insights 正文最多 7000 词，这十个稳健性检验哪些必须留在正文？"
+  - "帮我把稳健性部分压缩，只留最关键的两项并把其余的指向附录"
 ---
 
 # Robustness — Triage Against the Cap (aeri-robustness)

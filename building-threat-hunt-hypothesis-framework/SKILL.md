@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building threat hunt hypothesis framework for this task
   - Help me apply building threat hunt hypothesis framework to my current project
-name_zh: "构建威胁排查 Hypothesis 框架"
-description_zh: >-
-  构建威胁排查 Hypothesis 框架：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁狩猎假设框架"
+description_zh: "建立系统化的威胁狩猎流程，把情报和 ATT&CK 缺口分析转化为可验证假设，用 CrowdStrike、Defender、Splunk、Elastic、Sysmon、Velociraptor、Sigma 等 EDR/SIEM 执行验证并输出标准化狩猎报告。"
 examples_zh:
-  - 使用构建威胁排查 Hypothesis 框架处理此任务
-  - 帮我将构建威胁排查 Hypothesis 框架应用到当前项目中
+  - "帮我根据最新情报线索写几条可测试的威胁狩猎假设和对应的 Splunk 查询"
+  - "用 ATT&CK 覆盖缺口列一份威胁狩猎计划，并在 EDR 里执行验证"
 ---
 
 # Building Threat Hunt Hypothesis Framework

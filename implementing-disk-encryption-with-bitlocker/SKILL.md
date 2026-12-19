@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing disk encryption with bitlocker for this task
   - Help me apply implementing disk encryption with bitlocker to my current project
-name_zh: "实施磁盘加密 Bitlocker"
-description_zh: >-
-  实施磁盘加密 Bitlocker：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "BitLocker 磁盘加密"
+description_zh: "在 Windows 终端上启用 Microsoft BitLocker 全盘加密保护静态数据，涵盖 TPM 配置、PIN 或 USB 启动密钥、通过 Intune、SCCM 或组策略批量部署，用于设备丢失或被盗时的数据保护和合规加密要求。"
 examples_zh:
-  - 使用实施磁盘加密 Bitlocker处理此任务
-  - 帮我将实施磁盘加密 Bitlocker应用到当前项目中
+  - "用 Intune 给公司所有 Windows 笔记本批量启用带 TPM 的 BitLocker 加密"
+  - "帮我在组策略里配置 BitLocker，要求开机需要 PIN 并把恢复密钥存到 AD"
 ---
 # Implementing Disk Encryption with BitLocker
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jedpsych literature positioning for this task
   - Help me apply jedpsych literature positioning to my current project
-name_zh: "Jedpsych 文献定位"
-description_zh: >-
-  Jedpsych 文献定位：面向Journal of Educational Psychology的学术投稿与评审技能，围绕Jedpsych 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "教育心理学杂志文献定位"
+description_zh: "理清《教育心理学杂志》稿件在学习与教学领域的开放问题、最接近的先前研究和本研究的确切推进，避免把引言写成文献综述，让领域专家一眼看出贡献。"
 examples_zh:
-  - 使用Jedpsych 文献定位处理此任务
-  - 帮我将Jedpsych 文献定位应用到当前项目中
+  - "审稿意见说我的研究只是增量贡献，帮我重新定位教育心理学杂志稿件的贡献"
+  - "引言背景写得太长，帮我按教育心理学杂志的要求收束成清晰的问题与推进"
 ---
 
 # Literature Positioning (jedpsych-literature-positioning)

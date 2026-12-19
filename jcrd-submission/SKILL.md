@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcrd submission for this task
   - Help me apply jcrd submission to my current project
-name_zh: "JCRD 投稿"
-description_zh: >-
-  JCRD 投稿：面向Journal of Computer Research and Development的学术投稿与评审技能，围绕JCRD 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机研究与发展投稿检查"
+description_zh: "在官网 crad.ict.ac.cn 提交《计算机研究与发展》稿件前做就绪审计：中文稿要求、双盲匿名清扫（正文、致谢、基金号、自引、文件属性）、官方 Word/LaTeX 模板、中英文题名摘要关键词与 TP 中图分类号、GB/T 7714 参考文献、栏目或专题归属以及查重与一稿多投自查。"
 examples_zh:
-  - 使用JCRD 投稿处理此任务
-  - 帮我将JCRD 投稿应用到当前项目中
+  - "帮我按《计算机研究与发展》的投稿模板和双盲要求检查这份 Word 稿件的文件属性和致谢"
+  - "这篇中文论文准备投 JCRD 专题，投稿前还有哪些栏目归属和格式项要核对？"
 ---
 
 # 《计算机研究与发展》投稿就绪审计 (JCRD Submission)

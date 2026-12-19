@@ -14,12 +14,11 @@ tags:
 examples:
   - Use finance and economics for this task
   - Help me apply finance and economics to my current project
-name_zh: "金融与经济"
-description_zh: >-
-  金融与经济：面向中文社会科学期刊的学术投稿与评审技能，围绕金融与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经科学期刊定位"
+description_zh: "判断金融、财政、产业或区域经济中文稿件是否适合投西南财经大学主办的《财经科学》，梳理该刊不收投稿费与版面费的立场、关键词 3–8 个与参考文献 5 条以上的顺序编码制体例，以及投稿前核查和拒稿风险。"
 examples_zh:
-  - 使用金融与经济处理此任务
-  - 帮我将金融与经济应用到当前项目中
+  - "我这篇区域金融研究适合投《财经科学》吗？"
+  - "帮我按《财经科学》的投稿须知检查关键词和参考文献格式"
 ---
 
 # 《财经科学》投稿（finance-and-economics）

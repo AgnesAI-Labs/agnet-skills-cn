@@ -16,12 +16,11 @@ tags:
 examples:
   - Use ieee transactions on signal processing for this task
   - Help me apply ieee transactions on signal processing to my current project
-name_zh: "IEEE 汇刊信号处理"
-description_zh: >-
-  IEEE 汇刊信号处理：面向工程与技术期刊的学术投稿与评审技能，围绕IEEE 汇刊信号处理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE TSP 期刊匹配"
+description_zh: "评估信号处理方法论文是否契合 IEEE 信号处理汇刊，要求新方法伴随理论分析或性能界，基线公平且可对照，并帮助区分常规论文与 Correspondence 的写法。"
 examples_zh:
-  - 使用IEEE 汇刊信号处理处理此任务
-  - 帮我将IEEE 汇刊信号处理应用到当前项目中
+  - "我的稀疏信号恢复论文投 IEEE Transactions on Signal Processing 合适吗？"
+  - "这篇采样重构论文按 TSP 该写成长文还是 correspondence？"
 ---
 
 # IEEE Transactions on Signal Processing (ieee-transactions-on-signal-processing)

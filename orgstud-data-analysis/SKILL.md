@@ -15,12 +15,11 @@ tags:
 examples:
   - Use orgstud data analysis for this task
   - Help me apply orgstud data analysis to my current project
-name_zh: "Orgstud 数据分析"
-description_zh: >-
-  Orgstud 数据分析：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究数据分析"
+description_zh: "执行并报告 Organization Studies 稿件的证据分析：质性编码与数据到理论阶梯、过程分析与事件结构化、或定量估计和稳健性检验，核心是让从原始材料到理论论断的推断过程透明可审计。该刊的欧洲诠释传统把分析透明度视为首要标准，适合回应“如何从数据得到这些构念”的质疑。"
 examples_zh:
-  - 使用Orgstud 数据分析处理此任务
-  - 帮我将Orgstud 数据分析应用到当前项目中
+  - "审稿人问我的引文和编码怎么支撑理论，按 Organization Studies 的透明标准该怎么呈现？"
+  - "我的过程数据只有事件时间线，帮我搭出 Organization Studies 能看到的数据到理论阶梯"
 ---
 
 # Data Analysis & Evidence (orgstud-data-analysis)

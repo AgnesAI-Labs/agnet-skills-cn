@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icde camera ready for this task
   - Help me apply icde camera ready to my current project
-name_zh: "ICDE 终稿准备"
-description_zh: >-
-  ICDE 终稿准备：面向ICDE的学术投稿与评审技能，围绕ICDE 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDE 最终版准备"
+description_zh: "将录用的 IEEE ICDE 论文转为最终版并送入 IEEE Xplore：完成 IEEE eCopyright 与 PDF eXpress 校验、按 IEEE 双栏终稿格式整合必改意见且不扩大范围、发布最终产物、办理注册与报告，并留意 TKDE 扩展版邀稿。"
 examples_zh:
-  - 使用ICDE 终稿准备处理此任务
-  - 帮我将ICDE 终稿准备应用到当前项目中
+  - "ICDE 录用了，帮我把终稿过一遍 IEEE PDF eXpress 和版权表"
+  - "审稿意见要求改的地方有哪些必须写进 ICDE camera-ready？"
 ---
 
 # ICDE Camera Ready

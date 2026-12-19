@@ -15,12 +15,11 @@ tags:
 examples:
   - Use national science review for this task
   - Help me apply national science review to my current project
-name_zh: "National 科学评审"
-description_zh: >-
-  National 科学评审：面向英文学术期刊的学术投稿与评审技能，围绕National 科学评审提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国家科学评论期刊匹配"
+description_zh: "判断多学科稿件是否适合投 National Science Review（NSR，中国科学院与牛津大学出版社合办的国家级综合性科学期刊）：侧重物理、化学、材料、生命、地球环境与工程领域有广泛意义的原创研究或权威综述，并检查证据门槛与体例。"
 examples_zh:
-  - 使用National 科学评审处理此任务
-  - 帮我将National 科学评审应用到当前项目中
+  - "我的材料化学论文适合投 National Science Review 还是投专科期刊？"
+  - "NSR 对原创研究和综述的要求差别在哪，帮我评估这篇稿子符合哪种"
 ---
 
 # National Science Review (national-science-review)

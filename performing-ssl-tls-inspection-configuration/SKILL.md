@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing ssl tls inspection configuration for this task
   - Help me apply performing ssl tls inspection configuration to my current project
-name_zh: "执行 SSL TLS Inspection 配置"
-description_zh: >-
-  执行 SSL TLS Inspection 配置：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SSL/TLS 解密检测配置"
+description_zh: "在下一代防火墙和正向代理上配置 SSL/TLS 解密检测（break-and-inspect），解密并检查 HTTPS 明文流量以发现恶意软件和数据外带，涵盖受信 CA 部署、证书绑定应用豁免和隐私合规。"
 examples_zh:
-  - 使用执行 SSL TLS Inspection 配置处理此任务
-  - 帮我将执行 SSL TLS Inspection 配置应用到当前项目中
+  - "帮我在防火墙上配置 HTTPS 解密检测，并给证书绑定的 App 加豁免策略"
+  - "规划 SSL/TLS 解密检测方案，处理受信 CA 分发和隐私合规问题"
 ---
 
 # Performing SSL/TLS Inspection Configuration

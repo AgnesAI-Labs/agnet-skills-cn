@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jhe replication package for this task
   - Help me apply jhe replication package to my current project
-name_zh: "JHE 复现包"
-description_zh: >-
-  JHE 复现包：面向Journal of Health Economics的学术投稿与评审技能，围绕JHE 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHE 健康经济学杂志复现包"
+description_zh: "为《健康经济学杂志》（JHE）稿件整理数据、代码与访问说明：面对医保理赔、行政记录、电子病历等受限健康数据，该刊以鼓励而非强制存储为主，重点是把复现性和合法的受限数据获取路径写清楚。"
 examples_zh:
-  - 使用JHE 复现包处理此任务
-  - 帮我将JHE 复现包应用到当前项目中
+  - "我的分析用了 Medicare 理赔数据，怎么按 JHE 要求写数据可用性声明和访问路径？"
+  - "帮我整理一份能说明结果可复现的代码包和受限数据申请说明"
 ---
 
 # Replication Package (jhe-replication-package)

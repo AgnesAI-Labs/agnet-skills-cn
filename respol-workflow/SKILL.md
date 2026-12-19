@@ -14,12 +14,11 @@ tags:
 examples:
   - Use respol workflow for this task
   - Help me apply respol workflow to my current project
-name_zh: "Respol 工作流程"
-description_zh: >-
-  Respol 工作流程：面向Research Policy的学术投稿与评审技能，围绕Respol 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策项目流程"
+description_zh: "Research Policy（RP）投稿的阶段导航：根据稿件当前进展指出应调用哪个 respol-* 子技能，把选题、文献定位、理论构建、方法、数据分析、图表、撰写、投稿到审稿回复串成清晰顺序。只做分流，不替代专业子技能。"
 examples_zh:
-  - 使用Respol 工作流程处理此任务
-  - 帮我将Respol 工作流程应用到当前项目中
+  - "准备投 Research Policy，现在该依次用哪些 respol 子技能？"
+  - "我的 Research Policy 稿件改完数据分析了，下一步该做图表还是写作？"
 ---
 
 # Research Policy Workflow Router (respol-workflow)

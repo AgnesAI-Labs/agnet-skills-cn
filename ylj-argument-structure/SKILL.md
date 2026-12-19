@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ylj argument structure for this task
   - Help me apply ylj argument structure to my current project
-name_zh: "YLJ Argument Structure 技能"
-description_zh: >-
-  YLJ Argument Structure 技能：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ Argument Structure 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志论证结构"
+description_zh: "把《耶鲁法律杂志》（YLJ）文章的各个部分组织成学说到理论再到规范的论证弧线：先展示法律实然及断裂，再用理论框架解释，最后提出规范主张，并压测反方论点。"
 examples_zh:
-  - 使用YLJ Argument Structure 技能处理此任务
-  - 帮我将YLJ Argument Structure 技能应用到当前项目中
+  - "我的耶鲁法律杂志文章第三部分很突兀，帮我按学说、理论、规范的弧线重排结构"
+  - "帮我压测这篇 YLJ 文章有没有没回应的反方论点"
 ---
 
 # Argument Structure (ylj-argument-structure)

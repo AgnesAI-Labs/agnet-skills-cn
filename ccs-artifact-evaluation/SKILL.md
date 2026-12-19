@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ccs artifact evaluation for this task
   - Help me apply ccs artifact evaluation to my current project
-name_zh: "CCS 制品评估"
-description_zh: >-
-  CCS 制品评估：面向ACM CCS的学术投稿与评审技能，围绕CCS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 产物评估"
+description_zh: "用于 ACM CCS 录用后的产物评估流程，整理代码、攻击与防御实验等材料以争取 Artifacts Available、Functional、Reusable 和 Results Reproduced 等 ACM 徽章，说明安全评估者会检查什么、如何做成开箱即用，以及不能公开时的正当理由。"
 examples_zh:
-  - 使用CCS 制品评估处理此任务
-  - 帮我将CCS 制品评估应用到当前项目中
+  - "按 ACM CCS 产物评估要求整理攻击复现脚本和实验数据"
+  - "我的防御实现拿不到 Reusable 徽章，该怎么打包才够格？"
 ---
 
 # CCS Artifact Evaluation

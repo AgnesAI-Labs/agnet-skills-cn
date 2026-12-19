@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building c2 redirector infrastructure for this task
   - Help me apply building c2 redirector infrastructure to my current project
-name_zh: "构建 C2 Redirector 基础设施"
-description_zh: >-
-  构建 C2 Redirector 基础设施：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "C2 重定向器基础设施搭建"
+description_zh: "用 nginx 的 proxy_pass 与 Apache 的 mod_rewrite 搭建哑管道或流量过滤型 C2 重定向器，依据 Malleable C2 配置生成过滤规则，叠加 Let's Encrypt TLS 并实施域前置、UA 与地理过滤等 OPSEC 手段。"
 examples_zh:
-  - 使用构建 C2 Redirector 基础设施处理此任务
-  - 帮我将构建 C2 Redirector 基础设施应用到当前项目中
+  - "按这个 Malleable C2 profile 写 nginx 重定向配置，只放行匹配的 Beacon 流量"
+  - "搭一个带 Let's Encrypt TLS 和 UA 过滤的 C2 重定向器，把扫描器导到诱饵站点"
 ---
 # Building C2 Redirector Infrastructure
 

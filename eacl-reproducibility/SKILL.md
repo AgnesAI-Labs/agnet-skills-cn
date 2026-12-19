@@ -15,11 +15,10 @@ examples:
   - Use eacl reproducibility for this task
   - Help me apply eacl reproducibility to my current project
 name_zh: "EACL 可复现性"
-description_zh: >-
-  EACL 可复现性：面向EACL的学术投稿与评审技能，围绕EACL 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 Responsible NLP 清单当作 EACL 稿件的主张核验来逐条审查：超参数与算力披露、提示词与解码设置原文、数据污染立场、方差与显著性报告、多语言覆盖声明，以及清单答案与正文是否一致。"
 examples_zh:
-  - 使用EACL 可复现性处理此任务
-  - 帮我将EACL 可复现性应用到当前项目中
+  - "帮我逐条核对这篇 EACL 投稿的 Responsible NLP 检查表，看答案和正文有没有对不上的地方"
+  - "审稿前自检：我的 EACL 论文对提示词、算力和数据污染的披露够不够充分？"
 ---
 
 # EACL Reproducibility

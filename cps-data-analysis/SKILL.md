@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cps data analysis for this task
   - Help me apply cps data analysis to my current project
-name_zh: "CPS 数据分析"
-description_zh: >-
-  CPS 数据分析：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究数据分析"
+description_zh: "为 Comparative Political Studies（CPS）稿件执行并报告分析：估计、不确定性、稳健性以及跨国比较数据的多方法三角验证，处理小簇、跨国测量误差和按政体差异的缺失数据，不负责选择识别策略。"
 examples_zh:
-  - 使用CPS 数据分析处理此任务
-  - 帮我将CPS 数据分析应用到当前项目中
+  - "帮我按 CPS 的标准重做跨国面板的聚类和稳健性分析"
+  - "CPS 审稿人担心我的 20 个国家聚类太少，该怎么报告不确定性？"
 ---
 
 # Data Analysis (cps-data-analysis)

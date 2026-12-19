@@ -17,12 +17,11 @@ tags:
 examples:
   - Use detecting t1548 abuse elevation control mechanism for this task
   - Help me apply detecting t1548 abuse elevation control mechanism to my current project
-name_zh: "检测 T1548 滥用 Elevation 控制机制"
-description_zh: >-
-  检测 T1548 滥用 Elevation 控制机制：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "提权控制机制滥用检测（T1548）"
+description_zh: "通过 Sysmon 和 Windows 安全事件监控注册表变更、完整性级别转换和父子进程关系，检测利用 fodhelper.exe 等自动提权二进制绕过 UAC 以及 Linux sudo/setuid/setgid 滥用（T1548）。"
 examples_zh:
-  - 使用检测 T1548 滥用 Elevation 控制机制处理此任务
-  - 帮我将检测 T1548 滥用 Elevation 控制机制应用到当前项目中
+  - "检查日志里有没有通过 fodhelper.exe 绕过 UAC 的提权操作"
+  - "排查 Linux 主机上异常的 setuid 和 sudo 使用"
 ---
 
 # Detecting T1548 Abuse Elevation Control Mechanism

@@ -13,12 +13,11 @@ tags:
 examples:
   - Use biomaterials for this task
   - Help me apply biomaterials to my current project
-name_zh: "Biomaterials 技能"
-description_zh: >-
-  Biomaterials 技能：面向工程与技术期刊的学术投稿与评审技能，围绕Biomaterials 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "生物材料期刊匹配"
+description_zh: "评估生物医用材料稿件是否契合 Elsevier 的 Biomaterials，要求材料设计表征与体外/体内生物学评价双重严谨并用机制贯通，同时比较与 NBME 等功能材料期刊的分流。"
 examples_zh:
-  - 使用Biomaterials 技能处理此任务
-  - 帮我将Biomaterials 技能应用到当前项目中
+  - "我这个组织工程支架研究适合投 Biomaterials 吗？"
+  - "帮我检查稿件是否同时满足 Biomaterials 的材料表征和生物评价要求"
 ---
 
 # Biomaterials (biomaterials)

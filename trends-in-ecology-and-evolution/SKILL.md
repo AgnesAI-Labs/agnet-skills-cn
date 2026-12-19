@@ -15,12 +15,11 @@ tags:
 examples:
   - Use trends in ecology and evolution for this task
   - Help me apply trends in ecology and evolution to my current project
-name_zh: "Trends 生态与进化"
-description_zh: >-
-  Trends 生态与进化：面向英文学术期刊的学术投稿与评审技能，围绕Trends 生态与进化提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "生态学与进化趋势期刊匹配"
+description_zh: "判断生态学或进化生物学综述是否适合投《生态学与进化趋势》（TREE）。该刊不发表原创研究，只登综述、观点与论坛文章，要求对某领域做前瞻性综合并框定新兴方向；技能覆盖定位框定、证据尺度、体例与桌拒风险。"
 examples_zh:
-  - 使用Trends 生态与进化处理此任务
-  - 帮我将Trends 生态与进化应用到当前项目中
+  - "我这篇关于城市生态学新方向的综述投 TREE 合不合适？"
+  - "Trends in Ecology & Evolution 只收综述和观点，帮我检查文章的框架和前瞻性"
 ---
 
 # Trends in Ecology & Evolution (trends-in-ecology-and-evolution)

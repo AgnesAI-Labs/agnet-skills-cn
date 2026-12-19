@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cc scope fit for this task
   - Help me apply cc scope fit to my current project
-name_zh: "CC SCOPE 契合"
-description_zh: >-
-  CC SCOPE 契合：面向Cancer CELL的学术投稿与评审技能，围绕CC SCOPE 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》范围匹配"
+description_zh: "在投入完整投稿前判断分子或转化肿瘤学研究是否适合 Cancer Cell，诊断机制深度与转化相关性的契合度，不负责设计实验或润色文稿。"
 examples_zh:
-  - 使用CC SCOPE 契合处理此任务
-  - 帮我将CC SCOPE 契合应用到当前项目中
+  - "我这个肿瘤机制研究投 Cancer Cell 够不够格，还是应该投更宽的期刊？"
+  - "帮我评估这项研究的机制与转化价值是否符合 Cancer Cell 定位"
 ---
 
 # Scope Fit (cc-scope-fit)

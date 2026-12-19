@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cfe heterogeneity for this task
   - Help me apply cfe heterogeneity to my current project
-name_zh: "CFE Heterogeneity 技能"
-description_zh: >-
-  CFE Heterogeneity 技能：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE Heterogeneity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究异质性分析"
+description_zh: "为《财经研究》实证稿件设计或撰写异质性分析：按该刊读者期待给出五个维度的优先顺序（制度环境与市场化、产权与公司治理等），并要求每个切分维度都有理论依据，而不是机械地切分东中西或国企非国企。"
 examples_zh:
-  - 使用CFE Heterogeneity 技能处理此任务
-  - 帮我将CFE Heterogeneity 技能应用到当前项目中
+  - "主回归只切了东中西，按《财经研究》的维度优先级帮我重做异质性"
+  - "审稿人要求补异质性分析，怎么给每个切分维度找到理论依据？"
 ---
 
 # 异质性分析（cfe-heterogeneity）

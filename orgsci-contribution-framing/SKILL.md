@@ -15,12 +15,11 @@ tags:
 examples:
   - Use orgsci contribution framing for this task
   - Help me apply orgsci contribution framing to my current project
-name_zh: "Orgsci 贡献定位"
-description_zh: >-
-  Orgsci 贡献定位：面向Organization Science的学术投稿与评审技能，围绕Orgsci 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织科学贡献凝练"
+description_zh: "撰写 Organization Science 投稿信中的贡献论证（建议 500 词以内）和讨论部分，清晰说出研究对整个组织研究而非狭隘新颖性的贡献。它是该刊通过编辑初筛最关键的技能，适合编辑回复“有趣但贡献不清”或稿件只谈新颖性时使用。"
 examples_zh:
-  - 使用Orgsci 贡献定位处理此任务
-  - 帮我将Orgsci 贡献定位应用到当前项目中
+  - "高级编辑说我的贡献不清楚，帮我按 Organization Science 的标准重写贡献陈述"
+  - "帮我写 Organization Science 投稿信里 500 词以内的贡献论证"
 ---
 
 # Contribution Framing & the Contribution Statement (orgsci-contribution-framing)

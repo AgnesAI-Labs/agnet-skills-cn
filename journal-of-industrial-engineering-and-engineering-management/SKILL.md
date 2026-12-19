@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of industrial engineering and engineering management for this task
   - Help me apply journal of industrial engineering and engineering management to my current project
-name_zh: "期刊工业工程工程管理"
-description_zh: >-
-  期刊工业工程工程管理：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊工业工程工程管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理工程学报期刊匹配"
+description_zh: "判断工业工程与运营管理稿件是否契合《管理工程学报》的学科定位，聚焦制造与服务运营、供应链、工程项目管理、质量管理与优化决策，偏好模型、算法和数值实验支撑的方法贡献，并给出投稿前体例核对与拒稿风险。"
 examples_zh:
-  - 使用期刊工业工程工程管理处理此任务
-  - 帮我将期刊工业工程工程管理应用到当前项目中
+  - "这篇供应链库存优化的模型稿适合投《管理工程学报》吗？"
+  - "按《管理工程学报》要求检查算法、数值实验和体例"
 ---
 
 # 《管理工程学报》投稿（journal-of-industrial-engineering-and-engineering-management）

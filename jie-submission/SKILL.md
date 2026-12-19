@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jie submission for this task
   - Help me apply jie submission to my current project
-name_zh: "JIE 投稿"
-description_zh: >-
-  JIE 投稿：面向Journal of International Economics的学术投稿与评审技能，围绕JIE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际经济学杂志投稿检查"
+description_zh: "在 Elsevier Editorial Manager 上做 JIE 投稿前检查：不可退的投稿费、常规/短文/PRP 类型选择、150 词摘要、1–7 个关键词、建议编辑和参考文献完整性。"
 examples_zh:
-  - 使用JIE 投稿处理此任务
-  - 帮我将JIE 投稿应用到当前项目中
+  - "明天要提交 JIE 了，帮我最后核对 Editorial Manager 上的摘要、关键词和投稿费"
+  - "帮我检查这篇 JIE 稿件的参考文献是否齐全，并决定投常规还是短文类型"
 ---
 
 # Submission Preflight (jie-submission)

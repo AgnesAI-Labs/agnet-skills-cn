@@ -15,11 +15,10 @@ examples:
   - Use icse reproducibility for this task
   - Help me apply icse reproducibility to my current project
 name_zh: "ICSE 可复现性"
-description_zh: >-
-  ICSE 可复现性：面向ICSE的学术投稿与评审技能，围绕ICSE 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "ICSE 研究赛道论文的可验证性论证：ICSE 把可验证性与透明度列为五项评分标准之一，需要写好数据可用性章节、在评审期提供匿名复现包、为软件挖掘与大模型研究固定数据溯源，并诚实说明无法共享的理由。"
 examples_zh:
-  - 使用ICSE 可复现性处理此任务
-  - 帮我将ICSE 可复现性应用到当前项目中
+  - "ICSE 2028 把可验证性和透明度列为评分标准，帮我写 Data Availability 章节"
+  - "我的 ICSE 研究用到了私有仓库数据，无法公开共享该怎么诚实说明"
 ---
 
 # ICSE Reproducibility

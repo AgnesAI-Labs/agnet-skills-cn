@@ -15,12 +15,11 @@ tags:
 examples:
   - Use agsy figures and tables for this task
   - Help me apply agsy figures and tables to my current project
-name_zh: "AGSY 图表与表格"
-description_zh: >-
-  AGSY 图表与表格：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 图表与表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统图表制作"
+description_zh: "设计《农业系统》（Agricultural Systems）中能传达相互作用、动态、权衡和模型性能的图表：权衡前沿、观测对模拟的拟合、资源流动和系统概念图，而非单处理柱状图，并考虑哪些放正文哪些放补充材料。"
 examples_zh:
-  - 使用AGSY 图表与表格处理此任务
-  - 帮我将AGSY 图表与表格应用到当前项目中
+  - "帮我把这组情景对比画成 AgSy 喜欢的权衡前沿图"
+  - "审稿人说图表没说清模型表现，怎么重做观测与模拟拟合的展示？"
 ---
 
 # Figures & Tables (agsy-figures-and-tables)

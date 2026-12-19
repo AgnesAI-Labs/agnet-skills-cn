@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci framing for this task
   - Help me apply sci framing to my current project
-name_zh: "SCI 定位"
-description_zh: >-
-  SCI 定位：面向Science的学术投稿与评审技能，围绕SCI 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》贡献框定"
+description_zh: "在动笔前锁定 Science（AAAS）论文的概念推进和「为何是现在」，把正确的结果改写成以广泛进展开头的叙事，并为标题、摘要和投稿信埋好伏笔。"
 examples_zh:
-  - 使用SCI 定位处理此任务
-  - 帮我将SCI 定位应用到当前项目中
+  - "帮我把这个结果框定成 Science 喜欢的那种广泛进展叙事"
+  - "帮我写出一句话的核心推进，并据此拟标题和摘要"
 ---
 
 # Advance Framing (sci-framing)

@@ -15,11 +15,10 @@ examples:
   - Use osdi reproducibility for this task
   - Help me apply osdi reproducibility to my current project
 name_zh: "OSDI 可复现性"
-description_zh: >-
-  OSDI 可复现性：面向OSDI的学术投稿与评审技能，围绕OSDI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 OSDI 系统项目中把可复现性做进实验过程：实验进行时记录硬件、配置、负载和测量来源，防止论文与产物脱节，为录用后的 sysartifacts 评估和 USENIX 开放获取审查做好准备。"
 examples_zh:
-  - 使用OSDI 可复现性处理此任务
-  - 帮我将OSDI 可复现性应用到当前项目中
+  - "帮我在跑 OSDI 实验时建立硬件配置和负载的可复现记录"
+  - "我的 OSDI 论文数字要被公开复核，帮我检查哪些来源没记录清楚"
 ---
 
 # OSDI Reproducibility

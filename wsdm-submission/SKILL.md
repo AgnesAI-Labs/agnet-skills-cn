@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wsdm submission for this task
   - Help me apply wsdm submission to my current project
-name_zh: "WSDM 投稿"
-description_zh: >-
-  WSDM 投稿：面向WSDM的学术投稿与评审技能，围绕WSDM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WSDM 会议投稿检查"
+description_zh: "在八月截止前审查 WSDM 投稿：EasyChair 设置、摘要与全文相隔一周的节奏、含附录的页数预算、必备伦理章节、能经受副编辑元数据可见性的匿名化，以及无审稿回复下的直接拒稿风险。"
 examples_zh:
-  - 使用WSDM 投稿处理此任务
-  - 帮我将WSDM 投稿应用到当前项目中
+  - "八月的 WSDM 截止快到了，帮我审一下 EasyChair 稿件有没有匿名泄漏和页数超标"
+  - "WSDM 要求必须写伦理章节，附录又算在 9 页里，帮我检查整体篇幅合规"
 ---
 
 # WSDM Submission

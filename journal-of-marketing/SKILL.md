@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of marketing for this task
   - Help me apply journal of marketing to my current project
-name_zh: "期刊营销"
-description_zh: >-
-  期刊营销：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊营销提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JM 营销学杂志期刊匹配"
+description_zh: "判断营销稿件是否够得上 Journal of Marketing 旗舰刊的广度与影响：该刊看重理论推进和对营销思想与实践的明确管理意义，强调研究不能只停留在方法细分领域，并梳理定位、框定思路及投稿前检查。"
 examples_zh:
-  - 使用期刊营销处理此任务
-  - 帮我将期刊营销应用到当前项目中
+  - "这篇营销战略稿适合投 Journal of Marketing 吗？"
+  - "按 JM 的标准检查论文对营销实践的管理意义够不够"
 ---
 
 # Journal of Marketing (journal-of-marketing)

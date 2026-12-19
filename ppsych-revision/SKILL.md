@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ppsych revision for this task
   - Help me apply ppsych revision to my current project
-name_zh: "Ppsych 修订"
-description_zh: >-
-  Ppsych 修订：面向Perspectives on Psychological Science的学术投稿与评审技能，围绕Ppsych 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学展望审稿回复"
+description_zh: "面对《心理科学展望》（PoPS）编辑与审稿人的决定信时使用：处理覆盖缺口、平衡性或公平性质疑、框架与论证要求、可读性及开放科学方面的修改意见，起草逐条答复信和修订计划。它不负责重新设计论证主线，也不替代投稿前预检。"
 examples_zh:
-  - 使用Ppsych 修订处理此任务
-  - 帮我将Ppsych 修订应用到当前项目中
+  - "PoPS 给了大修，审稿人说我只引了自己领域的文献，帮我写一份逐条回复和修订计划"
+  - "编辑要求我加强开放科学部分并让论证更公平，帮我把回复信起草出来"
 ---
 
 # Revision & Response for a Perspective (ppsych-revision)

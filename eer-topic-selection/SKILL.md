@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eer topic selection for this task
   - Help me apply eer topic selection to my current project
-name_zh: "EER 选题定位"
-description_zh: >-
-  EER 选题定位：面向European Economic Review的学术投稿与评审技能，围绕EER 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论选题定位"
+description_zh: "判断研究问题是否适合 European Economic Review 这类覆盖全经济学领域的一般兴趣期刊，还是应投向领域期刊、JEEA 或 The Economic Journal；诊断契合度并帮助重写以扩大读者面，不负责识别或建模。"
 examples_zh:
-  - 使用EER 选题定位处理此任务
-  - 帮我将EER 选题定位应用到当前项目中
+  - "同事说我的选题太窄只对领域内专家有意义，能投 EER 吗？"
+  - "帮我把这篇 EER 论文的选题重新定位成对整个经济学界都关心的问题"
 ---
 
 # Topic Selection & Fit (eer-topic-selection)

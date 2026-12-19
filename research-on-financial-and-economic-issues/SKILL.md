@@ -16,12 +16,11 @@ tags:
 examples:
   - Use research on financial and economic issues for this task
   - Help me apply research on financial and economic issues to my current project
-name_zh: "研究金融经济 Issues"
-description_zh: >-
-  研究金融经济 Issues：面向中文社会科学期刊的学术投稿与评审技能，围绕研究金融经济 Issues提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经问题研究期刊定位"
+description_zh: "判断财经类中文稿件是否适合投《财经问题研究》（东北财经大学主办、辽宁省教育厅主管的月刊）：该刊关注现实财经问题与区域经济，实行双向匿名审稿且不收任何费用，投稿走 cjwt.cbpt.cnki.net；可用来核对选题定位、作者信息单独成页等体例要求。"
 examples_zh:
-  - 使用研究金融经济 Issues处理此任务
-  - 帮我将研究金融经济 Issues应用到当前项目中
+  - "这篇区域金融风险研究适不适合投《财经问题研究》？"
+  - "按《财经问题研究》双向匿名审稿要求，帮我把作者信息整理成独立页"
 ---
 
 # 《财经问题研究》投稿（research-on-financial-and-economic-issues）

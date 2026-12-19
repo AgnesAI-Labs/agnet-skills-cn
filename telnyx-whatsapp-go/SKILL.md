@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx whatsapp go for this task
   - Help me apply telnyx whatsapp go to my current project
-name_zh: "Telnyx WhatsApp Go 接口"
-description_zh: >-
-  Telnyx WhatsApp Go 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WhatsApp 消息（Go）"
+description_zh: "Go SDK 对接 Telnyx WhatsApp Business API，发送文本及模板 WhatsApp 消息，管理 WABA、消息模板和绑定号码。"
 examples_zh:
-  - 使用Telnyx WhatsApp Go 接口处理此任务
-  - 帮我将Telnyx WhatsApp Go 接口应用到当前项目中
+  - "用 Go SDK 发送 Telnyx WhatsApp 消息"
+  - "Go 里怎么管理 WhatsApp 模板和 WABA"
 ---
 
 # Telnyx WhatsApp Business API - Go

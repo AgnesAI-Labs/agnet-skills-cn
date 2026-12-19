@@ -14,12 +14,11 @@ tags:
 examples:
   - Use er workflow for this task
   - Help me apply er workflow to my current project
-name_zh: "ER 工作流程"
-description_zh: >-
-  ER 工作流程：面向经济研究期刊的学术投稿与评审技能，围绕ER 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究投稿流程"
+description_zh: "《经济研究》投稿的路由器：根据当前症状和阶段提示下一个该用哪个 er-* 子技能，串联选题、引言、文献综述、理论假设、数据样本、识别、机制、异质性、稳健性、图表、摘要、语言、回复与投稿；不替代专用技能。"
 examples_zh:
-  - 使用ER 工作流程处理此任务
-  - 帮我将ER 工作流程应用到当前项目中
+  - "《经济研究》的稿子改到一半，帮我判断下一步该做机制还是稳健性"
+  - "我刚收到《经济研究》外审意见，工作流里该切到哪个技能？"
 ---
 
 # 经济研究工作流（er-workflow）

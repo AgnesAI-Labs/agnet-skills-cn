@@ -15,12 +15,11 @@ tags:
 examples:
   - Use worlddev referee strategy for this task
   - Help me apply worlddev referee strategy to my current project
-name_zh: "Worlddev 审稿策略"
-description_zh: >-
-  Worlddev 审稿策略：面向World Development的学术投稿与评审技能，围绕Worlddev 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展审稿人策略"
+description_zh: "投稿前预演《世界发展》双盲多学科审稿可能提出的质疑，尤其是经济学家与非经济学审稿人的标准冲突，并区分哪些需要现在修改、哪些留在回复信中辩护。"
 examples_zh:
-  - 使用Worlddev 审稿策略处理此任务
-  - 帮我将Worlddev 审稿策略应用到当前项目中
+  - "投稿前帮我想想 World Development 的经济学家和非经济学审稿人会怎么挑刺"
+  - "上一篇在兄弟刊被拒的意见还没回应，帮我预演这篇可能遇到的审稿质疑"
 ---
 
 # Referee Strategy (worlddev-referee-strategy)

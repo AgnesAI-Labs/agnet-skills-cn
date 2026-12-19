@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vis author response for this task
   - Help me apply vis author response to my current project
-name_zh: "VIS 作者回复"
-description_zh: >-
-  VIS 作者回复：面向VIS的学术投稿与评审技能，围绕VIS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 审稿回复"
+description_zh: "起草 IEEE VIS 作者答复：覆盖两阶段评审中的第一轮审稿人讨论，以及更有特色的有条件录用后第二轮修订——需要提交变更摘要，把每项必改要求对应到具体修改，由原主审、副审和外部审稿人按 IEEE TVCG 流程重读。"
 examples_zh:
-  - 使用VIS 作者回复处理此任务
-  - 帮我将VIS 作者回复应用到当前项目中
+  - "IEEE VIS 第一轮审稿意见出来了，帮我写回应审稿人讨论的作者答复"
+  - "IEEE VIS 给了 conditional accept，第二轮修订的 summary of changes 怎么写？"
 ---
 
 # VIS Author Response

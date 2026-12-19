@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pldi workflow for this task
   - Help me apply pldi workflow to my current project
-name_zh: "PLDI 工作流程"
-description_zh: >-
-  PLDI 工作流程：面向PLDI的学术投稿与评审技能，围绕PLDI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PLDI 项目流程"
+description_zh: "按 PLDI 的年度节奏规划投稿项目：从 11 月截稿倒排冬季评审、2 月回应窗口、3 月通知、录用后产物评估、PACMPL 出版到 6 月会议，并明确每个交付物的负责人。"
 examples_zh:
-  - 使用PLDI 工作流程处理此任务
-  - 帮我将PLDI 工作流程应用到当前项目中
+  - "帮我做一份 PLDI 投稿到会议的完整时间表和分工"
+  - "PLDI 论文录用了，帮我安排产物评估、PACMPL 最终版和 6 月报告的时间"
 ---
 
 # PLDI Workflow

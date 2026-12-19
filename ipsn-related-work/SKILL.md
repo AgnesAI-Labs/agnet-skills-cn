@@ -16,11 +16,10 @@ examples:
   - Use ipsn related work for this task
   - Help me apply ipsn related work to my current project
 name_zh: "IPSN 相关工作"
-description_zh: >-
-  IPSN 相关工作：面向IPSN的学术投稿与评审技能，围绕IPSN 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 IPSN 投稿放进传感器网络与信息处理文献脉络（IPSN、SenSys、MobiCom、MobiSys、INFOCOM 和信号处理会议），用区别于引文目录的 delta 式对比说明新在哪，处理双盲自引、并发工作和预印本重叠。"
 examples_zh:
-  - 使用IPSN 相关工作处理此任务
-  - 帮我将IPSN 相关工作应用到当前项目中
+  - "帮我写 IPSN 论文的相关工作，突出和最接近的传感网络工作的区别"
+  - "这篇和 arXiv 上的并发预印本有重叠，IPSN 的双盲规则下该怎么处理？"
 ---
 
 # IPSN Related Work

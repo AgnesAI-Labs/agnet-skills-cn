@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amanthro research design for this task
   - Help me apply amanthro research design to my current project
-name_zh: "Amanthro 研究设计"
-description_zh: >-
-  Amanthro 研究设计：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家研究设计"
+description_zh: "论证 AA 稿件的研究设计：田野调查与参与观察、质性访谈与档案设计、考古学的材料与情境分析，以及生物人类学的实验室和定量设计，强调反身性与伦理，按各传统自身标准评估。"
 examples_zh:
-  - 使用Amanthro 研究设计处理此任务
-  - 帮我将Amanthro 研究设计应用到当前项目中
+  - "我的田野调查设计被 AA 审稿人批评不够反身，帮我补强方法论证"
+  - "这篇考古学论文的器物分析设计怎么写才符合 AA 的四领域评审标准"
 ---
 
 # Research Design (amanthro-research-design)

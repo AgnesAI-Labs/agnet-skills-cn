@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arsoc topic selection for this task
   - Help me apply arsoc topic selection to my current project
-name_zh: "ARSOC 选题定位"
-description_zh: >-
-  ARSOC 选题定位：面向Annual Review of Sociology的学术投稿与评审技能，围绕ARSOC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学年度评论选题定位"
+description_zh: "判断一个社会学文献领域是否适合做《社会学年度评论》规模的综述：成熟、跨子领域重要且确实需要权威综合，并提炼综述的核心问题，同时与 ASR、AJS 实证论文或理论期刊等区分。"
 examples_zh:
-  - 使用ARSOC 选题定位处理此任务
-  - 帮我将ARSOC 选题定位应用到当前项目中
+  - "这个社会学方向够不够大到写成社会学年度评论的综述？"
+  - "我该投社会学年度评论，还是拆成一篇实证论文投 ASR？"
 ---
 
 # Topic Selection for an ARSoc Review (arsoc-topic-selection)

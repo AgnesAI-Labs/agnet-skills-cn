@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmr workflow for this task
   - Help me apply jmr workflow to my current project
-name_zh: "JMR 工作流程"
-description_zh: >-
-  JMR 工作流程：面向Journal of Marketing Research的学术投稿与评审技能，围绕JMR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销研究杂志项目流程"
+description_zh: "按《营销研究杂志》（JMR）的写作流程判断下一步该用的 jmr-* 子技能，把选题到返修回复串成顺序，并把稿件归类为行为学研究、建模/计量研究或方法学贡献。"
 examples_zh:
-  - 使用JMR 工作流程处理此任务
-  - 帮我将JMR 工作流程应用到当前项目中
+  - "我的 JMR 稿件是行为实验路线，现在该做数据分析了还是先搭理论？"
+  - "帮我按 JMR 的项目流程给这篇论文安排子技能，并判断属于哪类贡献"
 ---
 
 # Journal of Marketing Research Workflow (jmr-workflow)

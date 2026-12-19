@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx verify python for this task
   - Help me apply telnyx verify python to my current project
-name_zh: "Telnyx 验证 Python"
-description_zh: >-
-  Telnyx 验证 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码查询与验证（Python）"
+description_zh: "用 Python SDK 做电话号码校验：查询 carrier、号码类型和主叫姓名，也支持通过 SMS 或语音验证码验证用户手机号。"
 examples_zh:
-  - 使用Telnyx 验证 Python处理此任务
-  - 帮我将Telnyx 验证 Python应用到当前项目中
+  - "用 Python 查一下这个号码的 carrier 和 caller name"
+  - "用 Python SDK 发短信 OTP 并完成号码验证"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

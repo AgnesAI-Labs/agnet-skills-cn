@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vldb writing style for this task
   - Help me apply vldb writing style to my current project
-name_zh: "VLDB 写作风格"
-description_zh: >-
-  VLDB 写作风格：面向VLDB的学术投稿与评审技能，围绕VLDB 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "VLDB 写作规范"
+description_zh: "修改 PVLDB 论文的表达：首页给系统读者一个清晰的投稿契约，性能主张限定在实测区间内，明说设计取舍而不是隐藏，在 12 页预算内保持术语与记号一致，并使用 VLDB 建设者型审稿人认可的务实语气。"
 examples_zh:
-  - 使用VLDB 写作风格处理此任务
-  - 帮我将VLDB 写作风格应用到当前项目中
+  - "帮我按 PVLDB 的首页契约重写引言开头的性能主张"
+  - "审稿人说我的 VLDB 论文只报喜不报忧，帮我补上设计取舍和适用区间"
 ---
 
 # VLDB Writing Style

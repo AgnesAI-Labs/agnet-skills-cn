@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aistats camera ready for this task
   - Help me apply aistats camera ready to my current project
-name_zh: "Aistats 终稿准备"
-description_zh: >-
-  Aistats 终稿准备：面向AISTATS的学术投稿与评审技能，围绕Aistats 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 最终版准备"
+description_zh: "AISTATS 录用后准备 PMLR 最终版：把 9 页正文改成双栏排版、解除作者匿名、填写 proceedings 表单和元数据、处理最终附录、会议注册与现场报告义务，并公开发布研究制品。"
 examples_zh:
-  - 使用Aistats 终稿准备处理此任务
-  - 帮我将Aistats 终稿准备应用到当前项目中
+  - "AISTATS 录用了，帮我检查 PMLR camera-ready 的九页正文和去匿名清单"
+  - "最终版需要把作者信息、致谢和代码链接都补回去，还要填哪些注册和声明？"
 ---
 
 # AISTATS Camera Ready

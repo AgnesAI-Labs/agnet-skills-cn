@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ylj revision and editing for this task
   - Help me apply ylj revision and editing to my current project
-name_zh: "YLJ 修订与编辑"
-description_zh: >-
-  YLJ 修订与编辑：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ 修订与编辑提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志修订与编辑"
+description_zh: "应对《耶鲁法律杂志》录用后多轮密集的学生编辑流程与作者质询，包括如何建设性回应可能影响论点的实质修改，以及准备更短更快的 YLJ Forum 在线文章。"
 examples_zh:
-  - 使用YLJ 修订与编辑处理此任务
-  - 帮我将YLJ 修订与编辑应用到当前项目中
+  - "耶鲁法律杂志录用了，学生编辑要改我的论证结构，帮我规划怎么回应作者质询"
+  - "我想把这篇文章改成更短的 YLJ Forum 投稿，帮我判断怎么改"
 ---
 
 # Revision & Editing (ylj-revision-and-editing)

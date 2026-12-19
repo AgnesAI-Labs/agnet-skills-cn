@@ -14,12 +14,11 @@ tags:
 examples:
   - Use anmath revision for this task
   - Help me apply anmath revision to my current project
-name_zh: "Anmath 修订"
-description_zh: >-
-  Anmath 修订：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊审稿回复"
+description_zh: "回应 Annals of Mathematics 审稿报告：修改稿件以补缺口或增强结果并撰写逐条回复，清楚展示每处改动的确切位置；不凭空编造结果不具备的意义。"
 examples_zh:
-  - 使用Anmath 修订处理此任务
-  - 帮我将Anmath 修订应用到当前项目中
+  - "审稿人指出证明里有一个缺口，帮我修改稿件并写逐条回复说明改动"
+  - "帮我针对 Annals of Mathematics 的审稿报告整理修改清单和逐点答复"
 ---
 
 # Revision and Response (anmath-revision)

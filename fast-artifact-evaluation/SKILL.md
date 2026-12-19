@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fast artifact evaluation for this task
   - Help me apply fast artifact evaluation to my current project
-name_zh: "FAST 制品评估"
-description_zh: >-
-  FAST 制品评估：面向FAST的学术投稿与评审技能，围绕FAST 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAST 产物评估"
+description_zh: "为 USENIX FAST 产物评估打包：覆盖 Artifacts Available、Functional、Results Reproduced 三级徽章、评审时匿名产物与归档产物的区别、DOI 存档、产物附录，以及需要特定设备、大规模 trace 或长耐久测试的存储类产物的特殊安排。"
 examples_zh:
-  - 使用FAST 制品评估处理此任务
-  - 帮我将FAST 制品评估应用到当前项目中
+  - "FAST 论文录用了，USENIX 产物评估的包要怎么组织？"
+  - "我的存储实验需要特定 SSD，FAST 产物评估怎么处理硬件依赖？"
 ---
 
 # FAST Artifact Evaluation

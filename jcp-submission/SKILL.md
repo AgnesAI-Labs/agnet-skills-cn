@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcp submission for this task
   - Help me apply jcp submission to my current project
-name_zh: "JCP 投稿"
-description_zh: >-
-  JCP 投稿：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志投稿检查"
+description_zh: "在 Wiley ScholarOne 提交 Journal of Consumer Psychology 稿件前做最终核对：稿件类型与篇幅、APA 格式、双盲匿名、开放科学的数据与材料包，以及必需声明。"
 examples_zh:
-  - 使用JCP 投稿处理此任务
-  - 帮我将JCP 投稿应用到当前项目中
+  - "下周要投 JCP，帮我检查 ScholarOne 要上传的双盲稿、数据材料包和 Disclosure 是否齐备"
+  - "这篇论文算 Journal of Consumer Psychology 的 Research Report 还是 full article？篇幅超了吗？"
 ---
 
 # Submission Preflight (jcp-submission)

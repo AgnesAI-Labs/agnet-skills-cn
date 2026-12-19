@@ -14,12 +14,11 @@ tags:
 examples:
   - Use orgsci submission for this task
   - Help me apply orgsci submission to my current project
-name_zh: "Orgsci 投稿"
-description_zh: >-
-  Orgsci 投稿：面向Organization Science的学术投稿与评审技能，围绕Orgsci 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织科学投稿检查"
+description_zh: "在 ScholarOne 提交 Organization Science 前的完整预检：投稿信贡献陈述、双盲稿件、约 50 页的全含篇幅规范、独立匿名附录、摘要关键词与 ORCID、INFORMS 格式、透明度清单，以及录用后可选的开放获取费用。帮助确认上传文件和匿名状态无误。"
 examples_zh:
-  - 使用Orgsci 投稿处理此任务
-  - 帮我将Orgsci 投稿应用到当前项目中
+  - "明天要在 ScholarOne 投 Organization Science，帮我做提交前的完整清单检查"
+  - "Organization Science 的 50 页篇幅和独立匿名附录要求，我有没有遗漏？"
 ---
 
 # Submission Preflight (orgsci-submission)

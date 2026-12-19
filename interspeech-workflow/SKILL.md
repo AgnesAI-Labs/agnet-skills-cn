@@ -14,12 +14,11 @@ tags:
 examples:
   - Use interspeech workflow for this task
   - Help me apply interspeech workflow to my current project
-name_zh: "Interspeech 工作流程"
-description_zh: >-
-  Interspeech 工作流程：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 项目流程"
+description_zh: "按 ISCA 年度周期管理 INTERSPEECH 投稿：从二月截稿倒排计划，经过截稿后更新窗口、四月审稿回复、六月通知、最终版与注册联动，直到夏末的会议周（2027 年圣保罗）。"
 examples_zh:
-  - 使用Interspeech 工作流程处理此任务
-  - 帮我将Interspeech 工作流程应用到当前项目中
+  - "帮我按 INTERSPEECH 2027 的二月截稿倒排实验和写作时间线"
+  - "INTERSPEECH 从投稿到 rebuttal、通知和 camera-ready 的关键节点是什么？"
 ---
 
 # INTERSPEECH Workflow

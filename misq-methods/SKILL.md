@@ -14,12 +14,11 @@ tags:
 examples:
   - Use misq methods for this task
   - Help me apply misq methods to my current project
-name_zh: "MISQ 方法"
-description_zh: >-
-  MISQ 方法：面向MIS Quarterly的学术投稿与评审技能，围绕MISQ 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MISQ 研究设计"
+description_zh: "为 MISQ 稿件选择和辩护研究设计：在行为实验或问卷、信息经济学识别策略、设计科学的构建—评估循环、组织或质性设计之间做取舍，使方法与 IS 主张和稿件类别匹配，并把估计与评估交给数据分析环节。"
 examples_zh:
-  - 使用MISQ 方法处理此任务
-  - 帮我将MISQ 方法应用到当前项目中
+  - "我想下因果结论但手头只有横截面问卷，按 MISQ 的要求这个研究设计该怎么改？"
+  - "帮我论证为什么这个设计科学研究用构建—评估循环来检验 IT 产物是合理的"
 ---
 
 # Research Design & Methods (misq-methods)

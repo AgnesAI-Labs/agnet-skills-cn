@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcadcg artifact evaluation for this task
   - Help me apply jcadcg artifact evaluation to my current project
-name_zh: "Jcadcg 制品评估"
-description_zh: >-
-  Jcadcg 制品评估：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报代码与数据可用性"
+description_zh: "整理《计算机辅助设计与图形学学报》稿件需要的代码、数据、网格、预训练模型与渲染脚本，说明该刊是否设正式制品评审需按当期刊务核实，并给出双盲外审下的匿名托管、演示视频与结果复现、受限数据的替代核验方式和可用性声明写法。"
 examples_zh:
-  - 使用Jcadcg 制品评估处理此任务
-  - 帮我将Jcadcg 制品评估应用到当前项目中
+  - "帮我给这篇投《计算机辅助设计与图形学学报》的网格处理论文写一份诚实的代码与数据可用性声明"
+  - "双盲阶段代码仓库怎么匿名托管才能通过《计算机辅助设计与图形学学报》的外审？"
 ---
 
 # 《计算机辅助设计与图形学学报》代码与数据可用性

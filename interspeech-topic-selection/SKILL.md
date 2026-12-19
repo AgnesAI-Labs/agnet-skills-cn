@@ -15,12 +15,11 @@ tags:
 examples:
   - Use interspeech topic selection for this task
   - Help me apply interspeech topic selection to my current project
-name_zh: "Interspeech 选题定位"
-description_zh: >-
-  Interspeech 选题定位：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 选题定位"
+description_zh: "判断项目该投 ISCA 旗舰会议 INTERSPEECH，还是改投 ICASSP、ASRU/SLT、Odyssey、SSW、ACL/EMNLP 或语音期刊：检验口语语言本身是否为核心贡献，匹配子领域与审稿池，并选择 4 页常规轨或 Long Paper。"
 examples_zh:
-  - 使用Interspeech 选题定位处理此任务
-  - 帮我将Interspeech 选题定位应用到当前项目中
+  - "我的语音与文本交叉论文适合投 INTERSPEECH 还是 ACL？"
+  - "帮我判断这个语音合成项目投 INTERSPEECH 应该走 4 页还是 Long Paper"
 ---
 
 # INTERSPEECH Topic Selection

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wp submission for this task
   - Help me apply wp submission to my current project
-name_zh: "WP 投稿"
-description_zh: >-
-  WP 投稿：面向World Politics的学术投稿与评审技能，围绕WP 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治投稿检查"
+description_zh: "在 ScholarOne 提交《世界政治》前的最终核查：文章类型选择、三盲匿名、含注释与参考文献 12,500 词上限、150 词摘要、双倍行距、15 页在线补充材料上限、体例与 APSA 伦理声明。"
 examples_zh:
-  - 使用WP 投稿处理此任务
-  - 帮我将WP 投稿应用到当前项目中
+  - "明天要交 World Politics 的 ScholarOne 稿件，帮我检查匿名化、12500 词上限和 150 词摘要"
+  - "在线补充材料超过 15 页了，帮我核对世界政治投稿的格式清单"
 ---
 
 # Submission Preflight (wp-submission)

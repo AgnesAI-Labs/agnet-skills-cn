@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pom submission for this task
   - Help me apply pom submission to my current project
-name_zh: "POM 投稿"
-description_zh: >-
-  POM 投稿：面向Production and Operations Management的学术投稿与评审技能，围绕POM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POM 投稿检查"
+description_zh: "在 ScholarOne 提交《生产与运营管理》（POM）前做最终预检：Department 选择、32 页字数与排版限制、双盲文件、e-companion 标注、350 词摘要、同数据披露以及拒稿后不得重投规则；不解读审稿决定。"
 examples_zh:
-  - 使用POM 投稿处理此任务
-  - 帮我将POM 投稿应用到当前项目中
+  - "明天要投 POM，帮我检查 ScholarOne 上的 Department 选择、双盲和 32 页限制"
+  - "POM 的 e-companion 该怎么标注？摘要 350 词够不够？帮我做投稿前检查"
 ---
 
 # Submission Preflight (pom-submission)

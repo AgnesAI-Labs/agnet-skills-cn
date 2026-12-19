@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fleet hunting with velociraptor for this task
   - Help me apply fleet hunting with velociraptor to my current project
-name_zh: "FLEET 排查 Velociraptor"
-description_zh: >-
-  FLEET 排查 Velociraptor：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Velociraptor 集群狩猎"
+description_zh: "部署 Velociraptor 服务端与客户端，编写 VQL（Velociraptor 查询语言）Artifact 并开展全网范围的狩猎、按需取证采集或生成离线采集器，适合在数百上千台终端上排查 TTP 或应急时避免重装系统。"
 examples_zh:
-  - 使用FLEET 排查 Velociraptor处理此任务
-  - 帮我将FLEET 排查 Velociraptor应用到当前项目中
+  - "在 500 台终端的 Velociraptor 集群上跑一个 VQL 狩猎，查找带可疑父进程的 powershell.exe"
+  - "给一台隔离内网主机生成 Velociraptor 离线采集器，收集进程和网络连接证据"
 ---
 # Fleet Hunting with Velociraptor
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ngeo writing style for this task
   - Help me apply ngeo writing style to my current project
-name_zh: "NGEO 写作风格"
-description_zh: >-
-  NGEO 写作风格：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》写作规范"
+description_zh: "按 Nature 的文字风格打磨 Nature Geoscience 稿件：让非本子领域的地球科学家也能读懂开篇与意义，首次出现即定义缩写与符号、统一术语和单位，把结论放在前面并使用主动语态，同时校准地球科学论断的确定程度与不确定性表述。适合结果和方法稳定后的后期润色。"
 examples_zh:
-  - 使用NGEO 写作风格处理此任务
-  - 帮我将NGEO 写作风格应用到当前项目中
+  - "我的稿子术语太专业，海洋学家和大气科学家都看不懂，按 Nature Geoscience 风格改一下"
+  - "帮我按 Nature 的写作风格统一缩写、单位和论断强度的措辞"
 ---
 
 # Nature Geoscience Writing Style (ngeo-writing-style)

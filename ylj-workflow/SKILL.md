@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ylj workflow for this task
   - Help me apply ylj workflow to my current project
-name_zh: "YLJ 工作流程"
-description_zh: >-
-  YLJ 工作流程：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志项目流程"
+description_zh: "《耶鲁法律杂志》投稿的总路由入口，按稿件生命周期阶段和适合的栏目（Article、Essay、Feature、学生 Note/Comment 或 Forum）推荐相应子技能，并提醒该刊要求投稿时即是接近定稿的 Bluebook 合规文章。"
 examples_zh:
-  - 使用YLJ 工作流程处理此任务
-  - 帮我将YLJ 工作流程应用到当前项目中
+  - "我准备给耶鲁法律杂志投稿，现在不知道从哪开始，该用哪个技能"
+  - "稿子已录用进入编辑阶段，帮我看看耶鲁法律杂志流程接下来走哪一步"
 ---
 
 # YLJ Workflow Router (ylj-workflow)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jimf literature positioning for this task
   - Help me apply jimf literature positioning to my current project
-name_zh: "JIMF 文献定位"
-description_zh: >-
-  JIMF 文献定位：面向Journal of International Money and Finance的学术投稿与评审技能，围绕JIMF 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际货币与金融杂志文献定位"
+description_zh: "把 JIMF 稿件定位到国际货币金融前沿及 JIE、JME、JFE 等邻近期刊之间，明确相对全球金融周期、主导货币等文献的贡献边界。"
 examples_zh:
-  - 使用JIMF 文献定位处理此任务
-  - 帮我将JIMF 文献定位应用到当前项目中
+  - "帮我说明这篇 JIMF 论文相比 Rey 的全球金融周期文献新在哪"
+  - "我的国际金融论文和 JIE 的论文很像，帮我划清 JIMF 的贡献定位"
 ---
 
 # Literature Positioning (jimf-literature-positioning)

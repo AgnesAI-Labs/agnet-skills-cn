@@ -14,12 +14,11 @@ tags:
 examples:
   - Use plos medicine for this task
   - Help me apply plos medicine to my current project
-name_zh: "PLOS 医学"
-description_zh: >-
-  PLOS 医学：面向英文学术期刊的学术投稿与评审技能，围绕PLOS 医学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PLOS Medicine 期刊匹配"
+description_zh: "判断医学或公共卫生稿件是否契合开放获取综合医学刊 PLOS Medicine：强调与临床实践、公共卫生和卫生政策的直接相关性，关注全球健康公平、透明报告和方法严谨，并梳理定位与直接拒稿风险。"
 examples_zh:
-  - 使用PLOS 医学处理此任务
-  - 帮我将PLOS 医学应用到当前项目中
+  - "这篇关于中低收入国家卫生政策的论文适合投 PLOS Medicine 吗"
+  - "帮我按 PLOS Medicine 对随机试验和系统综述的报告要求检查稿件"
 ---
 
 # PLOS Medicine (plos-medicine)

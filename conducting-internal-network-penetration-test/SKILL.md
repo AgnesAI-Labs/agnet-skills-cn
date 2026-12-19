@@ -16,12 +16,11 @@ tags:
 examples:
   - Use conducting internal network penetration test for this task
   - Help me apply conducting internal network penetration test to my current project
-name_zh: "开展 Internal 网络渗透测试"
-description_zh: >-
-  开展 Internal 网络渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "内网渗透测试"
+description_zh: "模拟内部威胁或失陷后的攻击者开展内网渗透测试，从已取得标准域账号的假定失陷位置出发，寻找横向移动路径、权限提升手段和敏感数据暴露面，评估单个端点失陷后的影响范围。"
 examples_zh:
-  - 使用开展 Internal 网络渗透测试处理此任务
-  - 帮我将开展 Internal 网络渗透测试应用到当前项目中
+  - "我们打算以普通域账号作为起点做一次内网渗透，重点看横向移动和提权路径"
+  - "帮我设计内网渗透测试方案，评估从一台失陷工作站能摸到哪些敏感系统"
 ---
 
 # Conducting Internal Network Penetration Test

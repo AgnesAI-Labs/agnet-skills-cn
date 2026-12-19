@@ -16,11 +16,10 @@ examples:
   - Use jebo replication package for this task
   - Help me apply jebo replication package to my current project
 name_zh: "JEBO 复现包"
-description_zh: >-
-  JEBO 复现包：面向Journal of Economic Behavior and Organization的学术投稿与评审技能，围绕JEBO 复现包提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 Journal of Economic Behavior & Organization 稿件组装数据、代码和实验材料存缴包：z-Tree/oTree 程序、实验说明、原始与分析数据，以及 Elsevier Research Data 或 Mendeley Data 的数据可用性声明。"
 examples_zh:
-  - 使用JEBO 复现包处理此任务
-  - 帮我将JEBO 复现包应用到当前项目中
+  - "帮我把这个 z-Tree 实验的 oTree 代码、指导语和原始数据整理成 JEBO 要求的复现包"
+  - "Journal of Economic Behavior & Organization 的 Mendeley Data 数据可用性声明怎么写？"
 ---
 
 # Replication & Materials Package (jebo-replication-package)

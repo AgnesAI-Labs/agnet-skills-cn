@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conducting domain persistence with dcsync for this task
   - Help me apply conducting domain persistence with dcsync to my current project
-name_zh: "开展 Domain 持久化 DCSync"
-description_zh: >-
-  开展 Domain 持久化 DCSync：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DCSync 域持久化"
+description_zh: "滥用 MS-DRSR 复制权限（DS-Replication-Get-Changes/-All）模拟域控执行 DCSync，常用 Mimikatz 导出 KRBTGT、域管理员和服务账号哈希以伪造黄金票据，用于授权评估与检测验证。"
 examples_zh:
-  - 使用开展 Domain 持久化 DCSync处理此任务
-  - 帮我将开展 Domain 持久化 DCSync应用到当前项目中
+  - "在授权测试里找到了有复制权限的账号，帮我用 Mimikatz 做 DCSync 并验证影响"
+  - "排查域里哪些主体拥有 DS-Replication-Get-Changes 权限，并测试 DCSync 检测规则"
 ---
 # Conducting Domain Persistence with DCSync
 

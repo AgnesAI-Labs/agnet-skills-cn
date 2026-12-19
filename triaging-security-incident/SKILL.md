@@ -15,12 +15,11 @@ tags:
 examples:
   - Use triaging security incident for this task
   - Help me apply triaging security incident to my current project
-name_zh: "分诊安全事件"
-description_zh: >-
-  分诊安全事件：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "安全事件初步分诊"
+description_zh: "依据 NIST SP 800-61r3 和 SANS PICERL 框架对安全事件做初判：收集告警上下文、按业务影响定级并分派给相应响应团队，适用于 SIEM/EDR 告警的人工分类和用户报告或情报命中的处置。"
 examples_zh:
-  - 使用分诊安全事件处理此任务
-  - 帮我将分诊安全事件应用到当前项目中
+  - "EDR 报了一个可疑进程，帮我按 NIST 800-61r3 分类定级并决定要不要升级"
+  - "用户报告疑似钓鱼邮件，帮我做初步分诊并判断处理优先级"
 ---
 
 # Triaging Security Incidents

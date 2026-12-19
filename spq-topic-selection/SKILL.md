@@ -16,11 +16,10 @@ examples:
   - Use spq topic selection for this task
   - Help me apply spq topic selection to my current project
 name_zh: "SPQ 选题定位"
-description_zh: >-
-  SPQ 选题定位：面向Social Psychology Quarterly的学术投稿与评审技能，围绕SPQ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "确认项目是否适合 SPQ 以及该投 Article 还是 Note：核心标准不是心理学上是否巧妙或宏观社会学是否重要，而是能否增进对社会结构与过程如何连接个体的理解，先筛选再投入。"
 examples_zh:
-  - 使用SPQ 选题定位处理此任务
-  - 帮我将SPQ 选题定位应用到当前项目中
+  - "帮我判断这个选题适不适合 SPQ，该投 Article 还是 Note"
+  - "我的研究偏认知心理，帮我看看够不够 SPQ 要求的结构与个体联系"
 ---
 
 # Topic Selection & Fit (spq-topic-selection)

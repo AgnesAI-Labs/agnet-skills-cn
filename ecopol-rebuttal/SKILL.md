@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecopol rebuttal for this task
   - Help me apply ecopol rebuttal to my current project
-name_zh: "Ecopol 审稿回复"
-description_zh: >-
-  Ecopol 审稿回复：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策审稿回复"
+description_zh: "回应 Economic Policy 讨论人意见和会议小组辩论，规划与评论一同发表的最终版修改：逐条决定哪些修改、哪些辩护，并理解 EP 回复会与讨论人评论并排公开的特殊流程。"
 examples_zh:
-  - 使用Ecopol 审稿回复处理此任务
-  - 帮我将Ecopol 审稿回复应用到当前项目中
+  - "我在 Economic Policy 会议上收到了两位讨论人的书面评论，帮我逐条规划最终版怎么改"
+  - "讨论人质疑我的政策结论，EP 的回复会跟评论一起发表，我该怎么写辩护和让步？"
 ---
 
 # Post-Panel Rebuttal (ecopol-rebuttal)

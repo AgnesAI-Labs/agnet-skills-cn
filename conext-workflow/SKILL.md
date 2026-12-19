@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conext workflow for this task
   - Help me apply conext workflow to my current project
-name_zh: "Conext 工作流程"
-description_zh: >-
-  Conext 工作流程：面向CoNEXT的学术投稿与评审技能，围绕Conext 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 投稿流程"
+description_zh: "从截稿日倒排整个 ACM CoNEXT 投稿计划，覆盖 12 月与 6 月双周期选择、强制注册、one-shot major revision 窗口、截稿时的可复现徽章 opt-in、PACMNET camera-ready 与会议报告。"
 examples_zh:
-  - 使用Conext 工作流程处理此任务
-  - 帮我将Conext 工作流程应用到当前项目中
+  - "帮我按 CoNEXT 12 月截稿倒排一份从注册到 camera-ready 的时间表"
+  - "CoNEXT 从投稿到开会各阶段的关键节点和风险帮我列出来"
 ---
 
 # CoNEXT Workflow

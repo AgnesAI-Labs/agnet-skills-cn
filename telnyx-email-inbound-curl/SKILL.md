@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx email inbound curl for this task
   - Help me apply telnyx email inbound curl to my current project
-name_zh: "Telnyx 邮件 Inbound cURL"
-description_zh: >-
-  Telnyx 邮件 Inbound cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 入站邮件与收件箱（cURL）"
+description_zh: "通过 curl 调用 Telnyx 邮件收件 API 管理收件箱，列出和搜索入站邮件、会话线程与发件人过滤器，并对邮件进行回复或转发，适合搭建读取和响应来信的邮件智能体。"
 examples_zh:
-  - 使用Telnyx 邮件 Inbound cURL处理此任务
-  - 帮我将Telnyx 邮件 Inbound cURL应用到当前项目中
+  - "用 curl 列出收件箱里最新的入站邮件并搜索某个发件人"
+  - "用 curl 回复收件箱里最近一条客户来信"
 ---
 
 # Telnyx Email Inbound - curl

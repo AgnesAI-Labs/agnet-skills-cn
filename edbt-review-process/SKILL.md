@@ -16,11 +16,10 @@ examples:
   - Use edbt review process for this task
   - Help me apply edbt review process to my current project
 name_zh: "EDBT 审稿流程"
-description_zh: >-
-  EDBT 审稿流程：面向EDBT的学术投稿与评审技能，围绕EDBT 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 EDBT 研究论文如何评审：Microsoft CMT 评审、author-feedback 阶段、accept/revise/reject 决定、同周期内原审稿人的 revise-and-resubmit 二次审读、周期到会议的顺延，以及 EDBT 滚动模式与 SIGMOD/VLDB/ICDE、ICDT 的差异。"
 examples_zh:
-  - 使用EDBT 审稿流程处理此任务
-  - 帮我将EDBT 审稿流程应用到当前项目中
+  - "EDBT 给了 revise，这和直接拒绝有什么区别？帮我理解同一周期内的重审流程"
+  - "EDBT 滚动周期和 SIGMOD 的单次截稿有什么不同，帮我判断该选哪个轮次"
 ---
 
 # EDBT Review Process

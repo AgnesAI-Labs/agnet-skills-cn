@@ -15,12 +15,11 @@ tags:
 examples:
   - Use american economic review for this task
   - Help me apply american economic review to my current project
-name_zh: "美国经济评论"
-description_zh: >-
-  美国经济评论：面向英文社会科学期刊的学术投稿与评审技能，围绕美国经济评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国经济评论期刊匹配"
+description_zh: "瞄准 American Economic Review (AER) 时，用来衡量经济学论文是否适合该刊；AER 要求跨领域广泛关注的一流问题与可信回答，技能覆盖定位、框架、方法与证据门槛、体例、官方投稿复核及桌拒经验。"
 examples_zh:
-  - 使用美国经济评论处理此任务
-  - 帮我将美国经济评论应用到当前项目中
+  - "我的应用微观论文适不适合投 AER，还是先试子领域顶刊"
+  - "帮我按 AER 的标准判断这篇论文的问题是否够广泛、结论有没有改变学界思考"
 ---
 
 # American Economic Review (american-economic-review)

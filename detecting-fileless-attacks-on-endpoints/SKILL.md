@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting fileless attacks on endpoints for this task
   - Help me apply detecting fileless attacks on endpoints to my current project
-name_zh: "检测 Fileless 攻击端点"
-description_zh: >-
-  检测 Fileless 攻击端点：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "终端无文件攻击检测"
+description_zh: "检测完全在内存中运行、不落盘的恶意软件与攻击，覆盖基于 PowerShell 的攻击、反射式 DLL 注入、WMI 持久化以及驻留在注册表中的恶意代码，用于发现绕过传统杀毒的内存威胁。"
 examples_zh:
-  - 使用检测 Fileless 攻击端点处理此任务
-  - 帮我将检测 Fileless 攻击端点应用到当前项目中
+  - "检查这台主机的日志里有没有反射式 DLL 注入或 WMI 持久化的痕迹"
+  - "分析可疑的 PowerShell 内存执行和无文件恶意软件行为"
 ---
 # Detecting Fileless Attacks on Endpoints
 

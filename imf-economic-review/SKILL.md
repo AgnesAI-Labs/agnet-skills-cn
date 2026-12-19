@@ -15,12 +15,11 @@ tags:
 examples:
   - Use imf economic review for this task
   - Help me apply imf economic review to my current project
-name_zh: "IMF 经济评论"
-description_zh: >-
-  IMF 经济评论：面向英文社会科学期刊的学术投稿与评审技能，围绕IMF 经济评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMF Economic Review 期刊匹配"
+description_zh: "判断一篇国际宏观或金融稿件是否适合投 IMF Economic Review：核对期刊定位、选题框架、方法与证据门槛、写作体例、官方投稿要求，以及常见的直接拒稿情形。"
 examples_zh:
-  - 使用IMF 经济评论处理此任务
-  - 帮我将IMF 经济评论应用到当前项目中
+  - "这篇关于资本流动和汇率干预的论文适合投 IMF Economic Review 吗？"
+  - "按 IMF Economic Review 的偏好帮我判断这篇国际金融稿子的定位合不合适"
 ---
 
 # IMF Economic Review (imf-economic-review)

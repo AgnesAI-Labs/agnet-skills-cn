@@ -15,12 +15,11 @@ tags:
 examples:
   - Use corl camera ready for this task
   - Help me apply corl camera ready to my current project
-name_zh: "CORL 终稿准备"
-description_zh: >-
-  CORL 终稿准备：面向CoRL的学术投稿与评审技能，围绕CORL 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 最终版准备"
+description_zh: "把录用的 CoRL 论文转为最终版：含为回应评审意见增加的 9 页正文、corl 最终模式 LaTeX 模板、合并为单个 PDF 的附录、去匿名化、因 PMLR 不收视频而将视频外链托管，并在 10 月截止前进入 PMLR 卷。"
 examples_zh:
-  - 使用CORL 终稿准备处理此任务
-  - 帮我将CORL 终稿准备应用到当前项目中
+  - "CoRL 论文录用了，帮我按 9 页正文和最终模板整理 camera-ready"
+  - "帮我检查 CoRL camera-ready 的去匿名化和视频外链托管"
 ---
 
 # CoRL Camera-Ready

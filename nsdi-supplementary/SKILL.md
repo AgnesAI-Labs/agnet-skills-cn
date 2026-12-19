@@ -15,11 +15,10 @@ examples:
   - Use nsdi supplementary for this task
   - Help me apply nsdi supplementary to my current project
 name_zh: "NSDI 补充材料"
-description_zh: >-
-  NSDI 补充材料：面向NSDI的学术投稿与评审技能，围绕NSDI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 NSDI 的四种容器之间分配材料：12 页正文（含脚注图表）、参考文献后允许的附录页、HotCRP 辅助材料上传以及一次性修改包。技能判断哪些内容必须让审稿人在正文看到、哪些只是支撑，避免把关键基线塞进附录或让修改证据缺席。"
 examples_zh:
-  - 使用NSDI 补充材料处理此任务
-  - 帮我将NSDI 补充材料应用到当前项目中
+  - "我的补充实验放 NSDI 附录还是 HotCRP auxiliary material？"
+  - "帮我按 NSDI 的规则整理附录和修改包，别让关键证据落在正文外"
 ---
 
 # NSDI Supplementary Material

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jegeo robustness for this task
   - Help me apply jegeo robustness to my current project
-name_zh: "JEGEO 稳健性"
-description_zh: >-
-  JEGEO 稳健性：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志稳健性检验"
+description_zh: "针对空间尺度、可变面元问题（MAUP）、空间权重矩阵、空间自相关推断、样本与设定等威胁，按具体空间风险组织《经济地理学杂志》稿件的稳健性检验。"
 examples_zh:
-  - 使用JEGEO 稳健性处理此任务
-  - 帮我将JEGEO 稳健性应用到当前项目中
+  - "换个空间尺度结果就变了，帮我按 JEG 审稿人的思路设计稳健性检验"
+  - "我的回归用不同权重矩阵结果不稳，帮我组织一整套空间稳健性检验"
 ---
 
 # Robustness Strategy (jegeo-robustness)

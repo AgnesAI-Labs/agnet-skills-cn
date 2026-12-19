@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eursr data analysis for this task
   - Help me apply eursr data analysis to my current project
-name_zh: "EURSR 数据分析"
-description_zh: >-
-  EURSR 数据分析：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论数据分析"
+description_zh: "规范 ESR 稿件的分析执行与报告：多层模型与纵向模型、诚实的不确定性、稳健性检验，以及在比较调查或登记数据上的小宏观样本推断，帮助结果经得起定量双盲评审。"
 examples_zh:
-  - 使用EURSR 数据分析处理此任务
-  - 帮我将EURSR 数据分析应用到当前项目中
+  - "我用多层模型分析欧洲多国调查数据，ESR 审稿人会查哪些？"
+  - "宏观层只有十几个国家，标准误和推断该怎么处理？"
 ---
 
 # Data Analysis (eursr-data-analysis)

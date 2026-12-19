@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arpsych workflow for this task
   - Help me apply arpsych workflow to my current project
-name_zh: "Arpsych 工作流程"
-description_zh: >-
-  Arpsych 工作流程：面向Annual Review of Psychology的学术投稿与评审技能，围绕Arpsych 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学年度评论投稿流程"
+description_zh: "《心理学年度评论》约稿综述的项目流程路由，按当前阶段（选到可综述的题目、争取约稿、读文献、搭框架、平衡覆盖、写作、交付、修订）把用户导向对应的 arpsych-* 子技能。"
 examples_zh:
-  - 使用Arpsych 工作流程处理此任务
-  - 帮我将Arpsych 工作流程应用到当前项目中
+  - "刚准备写心理学年度评论的约稿综述，接下来该用什么技能？"
+  - "心理学年度评论综述在修订阶段收到编辑信，应该走哪个流程？"
 ---
 
 # ARPsych Workflow Router (arpsych-workflow)

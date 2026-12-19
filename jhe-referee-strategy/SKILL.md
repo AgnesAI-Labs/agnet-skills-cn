@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jhe referee strategy for this task
   - Help me apply jhe referee strategy to my current project
-name_zh: "JHE 审稿策略"
-description_zh: >-
-  JHE 审稿策略：面向Journal of Health Economics的学术投稿与评审技能，围绕JHE 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHE 健康经济学杂志审稿人策略"
+description_zh: "在投稿前以健康经济学审稿人的视角给《健康经济学杂志》（JHE）稿件做预演：预判样本选择、同期政策、过度宣称等攻击点，并决定哪些放正文、哪些放附录来提前化解。"
 examples_zh:
-  - 使用JHE 审稿策略处理此任务
-  - 帮我将JHE 审稿策略应用到当前项目中
+  - "投稿前帮我找找 JHE 审稿人会抓住的选择偏误和同期政策问题"
+  - "哪些检验应该放进正文提前堵住审稿人的嘴，哪些放附录？"
 ---
 
 # Referee Strategy (jhe-referee-strategy)

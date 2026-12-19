@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asq submission for this task
   - Help me apply asq submission to my current project
-name_zh: "ASQ 投稿"
-description_zh: >-
-  ASQ 投稿：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊投稿检查"
+description_zh: "为 Administrative Science Quarterly 稿件做投稿前最终检查，覆盖期刊匹配度、匿名化、格式与 APA 参考文献、图表附件及投稿系统所需文件与元数据。"
 examples_zh:
-  - 使用ASQ 投稿处理此任务
-  - 帮我将ASQ 投稿应用到当前项目中
+  - "今晚要投 ASQ，帮我按投稿系统要求做一次最后检查"
+  - "检查我的 ASQ 稿件是否匿名化到位、摘要和 APA 格式合不合要求"
 ---
 
 # Submission Preflight (asq-submission)

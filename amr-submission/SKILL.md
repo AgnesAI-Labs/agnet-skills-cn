@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amr submission for this task
   - Help me apply amr submission to my current project
-name_zh: "AMR 投稿"
-description_zh: >-
-  AMR 投稿：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论投稿检查"
+description_zh: "在 ScholarOne 上为 AMR 稿件做提交前检查，涵盖 AOM 格式与篇幅、摘要、匿名化、参考文献、伦理与原创性声明及所需文件；纯理论期刊无需数据可用性或复现材料。"
 examples_zh:
-  - 使用AMR 投稿处理此任务
-  - 帮我将AMR 投稿应用到当前项目中
+  - "马上要在 ScholarOne 提交 AMR 稿件，帮我做最后的格式和匿名检查"
+  - "AMR 是纯理论期刊，帮我确认投稿文件清单里不需要交数据和代码"
 ---
 
 # Pre-Submission Preflight (amr-submission)

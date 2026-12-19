@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing bluetooth security assessment for this task
   - Help me apply performing bluetooth security assessment to my current project
-name_zh: "执行蓝牙安全评估"
-description_zh: >-
-  执行蓝牙安全评估：无线安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "蓝牙 BLE 安全评估"
+description_zh: "用 Python 的 bleak 异步库发现附近蓝牙低功耗设备，枚举 GATT 服务与特征，标记未加密或未认证即可读写敏感数据的特征，审计 IoT、医疗、健身和智能家居设备的配对配置与已知弱指纹。"
 examples_zh:
-  - 使用执行蓝牙安全评估处理此任务
-  - 帮我将执行蓝牙安全评估应用到当前项目中
+  - "用 bleak 扫描附近的 BLE 设备并枚举 GATT 特征，看看有没有未认证可写的特征"
+  - "评估这款智能手环的 BLE 配对配置和 GATT 服务是否存在安全风险"
 ---
 
 

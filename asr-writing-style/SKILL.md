@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asr writing style for this task
   - Help me apply asr writing style to my current project
-name_zh: "ASR 写作风格"
-description_zh: >-
-  ASR 写作风格：面向American Sociological Review的学术投稿与评审技能，围绕ASR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论写作规范"
+description_zh: "润色 American Sociological Review 稿件，使全文面向整个社会学可读、遵循 ASA 格式指南，并控制在正文加参考文献与脚注 1.5 万字、摘要 200 词以内的限制。"
 examples_zh:
-  - 使用ASR 写作风格处理此任务
-  - 帮我将ASR 写作风格应用到当前项目中
+  - "我的 ASR 论文超字数了，帮我在不丢论证的前提下压缩到 15000 词"
+  - "按 ASA 格式指南检查 ASR 稿件的标题层级、引用和摘要"
 ---
 
 # Writing Style (asr-writing-style)

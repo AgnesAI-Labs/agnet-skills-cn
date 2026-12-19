@@ -14,12 +14,11 @@ tags:
 examples:
   - Use demog rebuttal for this task
   - Help me apply demog rebuttal to my current project
-name_zh: "DEMOG 审稿回复"
-description_zh: >-
-  DEMOG 审稿回复：面向Demography的学术投稿与评审技能，围绕DEMOG 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口学审稿回复"
+description_zh: "撰写《Demography》修回（R&R）的回复信：该刊双盲评审并由分领域副主编汇总意见，回复信要在率构造、识别、方法等人口学实质问题上说服每位审稿人，同时让编辑确信修订方向一致、分歧已妥善调和，不编造新结果。"
 examples_zh:
-  - 使用DEMOG 审稿回复处理此任务
-  - 帮我将DEMOG 审稿回复应用到当前项目中
+  - "Demography 给了 R&R，两位审稿人在 APC 约束上意见相反，帮我写回复信协调"
+  - "帮我根据副主编的综合意见规划 Demography 修回并起草逐条答复"
 ---
 
 # R&R Rebuttal (demog-rebuttal)

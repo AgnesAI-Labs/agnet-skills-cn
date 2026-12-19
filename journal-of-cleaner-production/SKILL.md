@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of cleaner production for this task
   - Help me apply journal of cleaner production to my current project
-name_zh: "期刊 Cleaner 生产"
-description_zh: >-
-  期刊 Cleaner 生产：面向农业与环境期刊的学术投稿与评审技能，围绕期刊 Cleaner 生产提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《清洁生产杂志》期刊匹配"
+description_zh: "评估清洁生产与可持续性稿件是否契合 Journal of Cleaner Production（JCLP，Elsevier）：要求方法透明、清洁生产或可持续转型贡献明确，重视 LCA 假设、系统边界与数据来源，覆盖面比同行资源循环刊更广。"
 examples_zh:
-  - 使用期刊 Cleaner 生产处理此任务
-  - 帮我将期刊 Cleaner 生产应用到当前项目中
+  - "我的 LCA 案例研究系统边界说不清，帮我评估能不能投 Journal of Cleaner Production"
+  - "帮我把这篇循环经济论文按 JCLP 的清洁生产贡献和透明方法要求重新框定"
 ---
 
 # Journal of Cleaner Production (journal-of-cleaner-production)

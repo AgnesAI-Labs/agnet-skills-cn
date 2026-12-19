@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing insider threat investigation for this task
   - Help me apply performing insider threat investigation to my current project
-name_zh: "执行内部威胁调查"
-description_zh: >-
-  执行内部威胁调查：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "内部威胁调查"
+description_zh: "针对员工、承包商或可信伙伴滥用授权访问窃取数据、破坏系统或违反安全策略的事件，结合数字取证、用户行为分析与 HR/法务协同，基于 DLP 告警和 UBA 异常构建证据链。"
 examples_zh:
-  - 使用执行内部威胁调查处理此任务
-  - 帮我将执行内部威胁调查应用到当前项目中
+  - "DLP 报警说有人往个人云盘传了大量文件，帮我做一起内部威胁调查"
+  - "一名离职员工疑似带走专有资料，结合 UBA 和终端日志梳理证据"
 ---
 
 # Performing Insider Threat Investigation

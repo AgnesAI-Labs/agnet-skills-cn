@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ajps tables figures for this task
   - Help me apply ajps tables figures to my current project
-name_zh: "AJPS 表格与图表"
-description_zh: >-
-  AJPS 表格与图表：面向American Journal of Political Science的学术投稿与评审技能，围绕AJPS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学杂志图表制作"
+description_zh: "为 AJPS 论文设计表格和图形，兼顾表头与注释计入字数上限、每张图表都必须能由存档代码精确复现以通过第三方核验的要求，帮助决定哪些图表放正文、哪些放在线补充材料。"
 examples_zh:
-  - 使用AJPS 表格与图表处理此任务
-  - 帮我将AJPS 表格与图表应用到当前项目中
+  - "这张主结果表太长了，帮我按 AJPS 规则压缩并确认注释计入字数"
+  - "我的事件研究图要过 AJPS 复现核验，帮我检查代码能否精确重绘这张图"
 ---
 
 # Tables & Figures (ajps-tables-figures)

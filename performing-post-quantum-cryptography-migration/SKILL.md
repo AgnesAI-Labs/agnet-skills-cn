@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing post quantum cryptography migration for this task
   - Help me apply performing post quantum cryptography migration to my current project
-name_zh: "执行后量子 Cryptography 移民"
-description_zh: >-
-  执行后量子 Cryptography 移民：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "后量子密码迁移准备度评估"
+description_zh: "按 NIST FIPS 203/204/205 评估组织的后量子密码迁移准备度，盘点 RSA、ECDH、ECDSA 等量子脆弱算法，评估 X25519MLKEM768 混合 TLS、ML-KEM 与 ML-DSA 支持情况，并用 oqs-provider 做密码敏捷性测试。"
 examples_zh:
-  - 使用执行后量子 Cryptography 移民处理此任务
-  - 帮我将执行后量子 Cryptography 移民应用到当前项目中
+  - "盘点我们基础设施里还在用 RSA 和 ECDSA 的地方，规划向后量子密码的迁移"
+  - "测试一下我们的 OpenSSL 支不支持 X25519MLKEM768 和 ML-KEM 混合 TLS"
 ---
 
 # Performing Post-Quantum Cryptography Migration

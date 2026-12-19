@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing powershell empire artifacts for this task
   - Help me apply analyzing powershell empire artifacts to my current project
-name_zh: "分析 PowerShell Empire 制品"
-description_zh: >-
-  分析 PowerShell Empire 制品：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "PowerShell Empire 痕迹检测"
+description_zh: "在 Windows 脚本块日志（事件 ID 4104）和模块日志（4103）中检测 PowerShell Empire 后渗透框架痕迹，包括默认启动命令、Base64 编码的 WebClient/FromBase64String 载荷、Invoke-Mimikatz 等模块调用和暂存 URL 模式。"
 examples_zh:
-  - 使用分析 PowerShell Empire 制品处理此任务
-  - 帮我将分析 PowerShell Empire 制品应用到当前项目中
+  - "在 Windows 事件日志里排查 PowerShell Empire 的默认启动器和 Base64 载荷痕迹"
+  - "帮我确认这批 4104 日志里有没有 Empire 的 Invoke-Kerberoast 调用"
 ---
 
 # Analyzing PowerShell Empire Artifacts

@@ -15,11 +15,10 @@ examples:
   - Use smr rebuttal for this task
   - Help me apply smr rebuttal to my current project
 name_zh: "SMR 审稿回复"
-description_zh: >-
-  SMR 审稿回复：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "回应 SMR 决定信，按该刊逐字复制审稿意见并在下方作答的格式撰写逐条回复与修改计划，针对性质推导、模拟、实证示例、软件和论述分别给出可核查的改动；不代替新分析。"
 examples_zh:
-  - 使用SMR 审稿回复处理此任务
-  - 帮我将SMR 审稿回复应用到当前项目中
+  - "收到 SMR 审稿意见，帮我按逐字引用的格式写回复信"
+  - "SMR 审稿人要求补模拟和推导，帮我规划每条意见对应哪些修订"
 ---
 
 # SMR Rebuttal

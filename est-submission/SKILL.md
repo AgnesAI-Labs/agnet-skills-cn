@@ -14,12 +14,11 @@ tags:
 examples:
   - Use est submission for this task
   - Help me apply est submission to my current project
-name_zh: "EST 投稿"
-description_zh: >-
-  EST 投稿：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境科学与技术投稿检查"
+description_zh: "在 ACS Publishing Center / Paragon Plus 提交 ES&T 稿件前的最终核对，覆盖文章类型与字数上限、必备 TOC 图、Supporting Information、数据可用性声明、ACS 格式、ORCID 及伦理与利益冲突声明。"
 examples_zh:
-  - 使用EST 投稿处理此任务
-  - 帮我将EST 投稿应用到当前项目中
+  - "明天要交 ES&T 了，帮我按 ACS 系统要求过一遍投稿清单"
+  - "ES&T 投稿最容易漏掉的材料有哪些？"
 ---
 
 # Submission Preflight (est-submission)

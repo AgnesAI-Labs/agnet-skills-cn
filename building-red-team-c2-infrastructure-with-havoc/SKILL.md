@@ -17,12 +17,11 @@ tags:
 examples:
   - Use building red team c2 infrastructure with havoc for this task
   - Help me apply building red team c2 infrastructure with havoc to my current project
-name_zh: "构建红队团队 C2 基础设施 HAVOC"
-description_zh: >-
-  构建红队团队 C2 基础设施 HAVOC：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Havoc C2 基础设施搭建"
+description_zh: "在授权红队行动中部署 Havoc C2 框架，配置 teamserver、HTTP/HTTPS/SMB 监听器、Nginx 重定向器和 Demon 代理，并调优流量伪装配置与 OPSEC 加固。"
 examples_zh:
-  - 使用构建红队团队 C2 基础设施 HAVOC处理此任务
-  - 帮我将构建红队团队 C2 基础设施 HAVOC应用到当前项目中
+  - "给这次授权红队演练搭一套 Havoc teamserver 加 Nginx 重定向器的基础设施"
+  - "帮我配置 Havoc 的 HTTPS 监听器和 Demon 流量伪装 profile，做好 OPSEC 加固"
 ---
 
 # Building Red Team C2 Infrastructure with Havoc

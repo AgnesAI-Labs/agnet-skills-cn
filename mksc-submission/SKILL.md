@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mksc submission for this task
   - Help me apply mksc submission to my current project
-name_zh: "MKSC 投稿"
-description_zh: >-
-  MKSC 投稿：面向Marketing Science的学术投稿与评审技能，围绕MKSC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销科学投稿检查"
+description_zh: "Marketing Science 经 ScholarOne 投稿前的预检：按双匿名要求做盲化处理，选择 Regular、Frontiers、Database 或 Practice 轨道，准备复现包、cover letter、推荐 AE 与审稿人，并决定是否选择 Open Option。"
 examples_zh:
-  - 使用MKSC 投稿处理此任务
-  - 帮我将MKSC 投稿应用到当前项目中
+  - "准备投 Marketing Science 了，帮我确认选哪个 track 以及复现包和 cover letter 齐不齐"
+  - "帮我把投 Marketing Science 的稿件去掉作者信息并按要求做好双匿名"
 ---
 
 # Submission Preflight (mksc-submission)

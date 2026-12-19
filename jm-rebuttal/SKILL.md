@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jm rebuttal for this task
   - Help me apply jm rebuttal to my current project
-name_zh: "JM 审稿回复"
-description_zh: >-
-  JM 审稿回复：面向Journal of Marketing的学术投稿与评审技能，围绕JM 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志审稿回复"
+description_zh: "制定 JM 返修计划并撰写逐条回复信：优先回应联席编辑的关键关切，强化实质新颖性与管理相关性，同时遵守双盲规则，先修改再回复。"
 examples_zh:
-  - 使用JM 审稿回复处理此任务
-  - 帮我将JM 审稿回复应用到当前项目中
+  - "收到 JM 大修，编辑最关心管理相关性，帮我定返修计划和逐条回复信"
+  - "审稿人质疑识别，帮我修改后写 JM 回复信并说明每处改动"
 ---
 
 # R&R Revision & Response (jm-rebuttal)

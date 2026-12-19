@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asplos workflow for this task
   - Help me apply asplos workflow to my current project
-name_zh: "Asplos 工作流程"
-description_zh: >-
-  Asplos 工作流程：面向ASPLOS的学术投稿与评审技能，围绕Asplos 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 投稿流程"
+description_zh: "跨两个截止轮次规划 ASPLOS 投稿全程：证据准备、9 月 9 日投稿门槛、作者答复窗口、12 月 21 日通知、六周后的 Major Revision 重投、产物评估和 2027 年 4 月克里特会议，并按风险明确负责人。"
 examples_zh:
-  - 使用Asplos 工作流程处理此任务
-  - 帮我将Asplos 工作流程应用到当前项目中
+  - "帮我按 ASPLOS 2027 的两个截止轮次倒排投稿、rebuttal 和修订时间表"
+  - "ASPLOS 九月轮错过之后什么时候还能投，camera-ready 和会议时间线怎么排？"
 ---
 
 # ASPLOS Workflow

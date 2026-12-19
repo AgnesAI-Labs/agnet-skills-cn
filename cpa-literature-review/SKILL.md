@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cpa literature review for this task
   - Help me apply cpa literature review to my current project
-name_zh: "CPA 文献综述"
-description_zh: >-
-  CPA 文献综述：面向Chinese Public Administration的学术投稿与评审技能，围绕CPA 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理文献综述"
+description_zh: "为《中国行政管理》稿件起草或修改文献综述，按公共管理理论文献、中国治理与国际比较经验文献、本文位置三层结构搭建，补足治理、政策过程、街头官僚等公共管理理论坐标并平衡中外文献。"
 examples_zh:
-  - 使用CPA 文献综述处理此任务
-  - 帮我将CPA 文献综述应用到当前项目中
+  - "我的综述只引了中国案例，帮我补上公共管理理论三层结构"
+  - "审稿人说不引街头官僚和政策过程文献，帮我重写《中国行政管理》的文献综述"
 ---
 
 # 中国行政管理文献综述（cpa-literature-review）

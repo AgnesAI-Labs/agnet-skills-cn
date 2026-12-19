@@ -16,11 +16,10 @@ examples:
   - Use soda review process for this task
   - Help me apply soda review process to my current project
 name_zh: "SODA 审稿流程"
-description_zh: >-
-  SODA 审稿流程：面向SODA的学术投稿与评审技能，围绕SODA 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "理解 SODA 的评审机制：由 ACM SIGACT 与 SIAM 离散数学活动组联合赞助、每届重组的程序委员会、HotCRP 对创纪录投稿量的分诊、对完整版的轻量双盲审稿、九月作者答复与十月决定。"
 examples_zh:
-  - 使用SODA 审稿流程处理此任务
-  - 帮我将SODA 审稿流程应用到当前项目中
+  - "帮我理解 SODA 的审稿流程和程序委员会怎么分配稿件"
+  - "SODA 的轻量双盲规则具体指什么，帮我按评审流程准备"
 ---
 
 # SODA Review Process

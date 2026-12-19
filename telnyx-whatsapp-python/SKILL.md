@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx whatsapp python for this task
   - Help me apply telnyx whatsapp python to my current project
-name_zh: "Telnyx WhatsApp Python 接口"
-description_zh: >-
-  Telnyx WhatsApp Python 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WhatsApp 消息（Python）"
+description_zh: "用 Python SDK 调用 Telnyx WhatsApp Business API 发送消息，管理消息模板、WABA 账户和 WhatsApp 号码。"
 examples_zh:
-  - 使用Telnyx WhatsApp Python 接口处理此任务
-  - 帮我将Telnyx WhatsApp Python 接口应用到当前项目中
+  - "用 Python SDK 发送一条 WhatsApp 模板消息"
+  - "Python 里怎么查 Telnyx WhatsApp 号码和 WABA"
 ---
 
 # Telnyx WhatsApp Business API - Python

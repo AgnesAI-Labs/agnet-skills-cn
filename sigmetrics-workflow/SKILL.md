@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmetrics workflow for this task
   - Help me apply sigmetrics workflow to my current project
-name_zh: "Sigmetrics 工作流程"
-description_zh: >-
-  Sigmetrics 工作流程：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 项目流程"
+description_zh: "围绕 ACM SIGMETRICS 夏秋冬三个滚动截稿规划项目时间线，从选刊、摘要注册、投稿、shepherding、一次性修改到 POMACS 出版与报告，倒排性能评估论文节点并处理12个月重投限制。"
 examples_zh:
-  - 使用Sigmetrics 工作流程处理此任务
-  - 帮我将Sigmetrics 工作流程应用到当前项目中
+  - "帮我按 SIGMETRICS 三个滚动截稿规划一整年的投稿节奏"
+  - "SIGMETRICS 从摘要注册到一次性修改和 POMACS 出版怎么排期"
 ---
 
 # SIGMETRICS Workflow

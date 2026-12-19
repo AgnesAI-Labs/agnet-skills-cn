@@ -16,11 +16,10 @@ examples:
   - Use jpam review process for this task
   - Help me apply jpam review process to my current project
 name_zh: "JPAM 审稿流程"
-description_zh: >-
-  JPAM 审稿流程：面向Journal of Policy Analysis and Management的学术投稿与评审技能，围绕JPAM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 JPAM 如何评估稿件：编辑预审、双盲评审、各文章类型是否同行评审、决定类别以及审稿人奖惩什么，帮助投稿前预判评审意见和解读决定信。"
 examples_zh:
-  - 使用JPAM 审稿流程处理此任务
-  - 帮我将JPAM 审稿流程应用到当前项目中
+  - "投 JPAM 前想了解它的编辑预审和双盲流程"
+  - "JPAM 的决定信看不懂，帮我判断下一步怎么走"
 ---
 
 # Review Process (jpam-review-process)

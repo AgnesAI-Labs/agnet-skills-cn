@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jms contribution framing for this task
   - Help me apply jms contribution framing to my current project
-name_zh: "JMS 贡献定位"
-description_zh: >-
-  JMS 贡献定位：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志贡献凝练"
+description_zh: "当《管理研究杂志》（JMS）稿件对管理理论与实践“所以呢”说不清时，提炼一句话贡献与管理启示，让讨论部分说清楚这篇论文改变了理论对话中的什么认识，避免贡献过度夸大或埋没在文字里。"
 examples_zh:
-  - 使用JMS 贡献定位处理此任务
-  - 帮我将JMS 贡献定位应用到当前项目中
+  - "JMS 审稿人问这篇论文到底贡献了什么，帮我凝练一句话贡献和启示部分"
+  - "我的讨论只是复述结果，帮我改写成对管理研究理论对话有推进的收尾"
 ---
 
 # Contribution Framing (jms-contribution-framing)

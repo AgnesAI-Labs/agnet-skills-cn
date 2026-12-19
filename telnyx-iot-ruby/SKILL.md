@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx iot ruby for this task
   - Help me apply telnyx iot ruby to my current project
-name_zh: "Telnyx IoT Ruby 接口"
-description_zh: >-
-  Telnyx IoT Ruby 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx IoT SIM 卡管理（Ruby）"
+description_zh: "在 Ruby 中通过 Telnyx SDK 管理 IoT SIM 卡、eSIM、流量套餐与连接状态。"
 examples_zh:
-  - 使用Telnyx IoT Ruby 接口处理此任务
-  - 帮我将Telnyx IoT Ruby 接口应用到当前项目中
+  - "用 Ruby SDK 管理 Telnyx IoT SIM 卡"
+  - "用 Ruby 查询 SIM 卡的无线连接状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

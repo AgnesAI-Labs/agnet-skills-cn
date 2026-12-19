@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cte style for this task
   - Help me apply cte style to my current project
-name_zh: "CTE 风格"
-description_zh: >-
-  CTE 风格：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE 风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济语言风格"
+description_zh: "润色《财贸经济》稿件的语言和修辞：清除“具有重要意义”“为高质量发展提供新思路”等空洞意义表达和“加强完善推进”四件套，把方法炫耀改成可识别机制说明，规范时态、人称和学术措辞，并把只报数字的表格改写成落到主体经济含义的解读。"
 examples_zh:
-  - 使用CTE 风格处理此任务
-  - 帮我将CTE 风格应用到当前项目中
+  - "帮我通读《财贸经济》初稿，删掉空泛的价值表述并改写政策套话"
+  - "我的结果段读起来像工作汇报，帮我按《财贸经济》的语言风格改成学术表达"
 ---
 
 # 语言风格（cte-style）

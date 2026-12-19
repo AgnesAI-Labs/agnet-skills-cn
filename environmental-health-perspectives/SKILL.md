@@ -15,12 +15,11 @@ tags:
 examples:
   - Use environmental health perspectives for this task
   - Help me apply environmental health perspectives to my current project
-name_zh: "环境健康 Perspectives"
-description_zh: >-
-  环境健康 Perspectives：面向农业与环境期刊的学术投稿与评审技能，围绕环境健康 Perspectives提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境健康展望期刊匹配"
+description_zh: "判断环境健康稿件是否适合 Environmental Health Perspectives（EHP）：该刊由美国 NIEHS 支持，要求有公共卫生意义并建立在严谨的环境流行病学或毒理学证据之上，强调对健康保护和监管政策的启示及透明可复现。"
 examples_zh:
-  - 使用环境健康 Perspectives处理此任务
-  - 帮我将环境健康 Perspectives应用到当前项目中
+  - "我的环境流行病学研究适合投 Environmental Health Perspectives 还是 Environment International？"
+  - "EHP 很看重公共健康意义，帮我强调这篇毒性研究对监管政策的启示"
 ---
 
 # Environmental Health Perspectives (environmental-health-perspectives)

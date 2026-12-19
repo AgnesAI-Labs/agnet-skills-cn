@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecopol topic selection for this task
   - Help me apply ecopol topic selection to my current project
-name_zh: "Ecopol 选题定位"
-description_zh: >-
-  Ecopol 选题定位：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策选题定位"
+description_zh: "判断一个选题是否是 Economic Policy 政策小组愿意约稿并公开辩论的及时重要政策问题：检验政策时效性、政策制定者面对的真实决策以及学术与政策讨论人的兴趣，而非只让同行觉得有趣。"
 examples_zh:
-  - 使用Ecopol 选题定位处理此任务
-  - 帮我将Ecopol 选题定位应用到当前项目中
+  - "这个题目适合向 Economic Policy 提案吗，还是只是穿了政策外衣的领域期刊论文？"
+  - "帮我评估这个欧洲政策议题是否够及时重要、能吸引 Economic Policy 的两位讨论人"
 ---
 
 # Topic Selection (ecopol-topic-selection)

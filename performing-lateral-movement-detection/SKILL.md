@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing lateral movement detection for this task
   - Help me apply performing lateral movement detection to my current project
-name_zh: "执行横向移动检测"
-description_zh: >-
-  执行横向移动检测：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "横向移动检测"
+description_zh: "关联 Windows 安全日志、Sysmon、NetFlow/Zeek 流量和终端遥测，检测 Pass-the-Hash、PsExec、WMI 执行、RDP 跳板和 SMB 扩散等横向移动手法，并映射到 MITRE ATT&CK TA0008。"
 examples_zh:
-  - 使用执行横向移动检测处理此任务
-  - 帮我将执行横向移动检测应用到当前项目中
+  - "帮我写几条 SPL 检测规则，覆盖 PsExec 和 Pass-the-Hash 的横向移动行为"
+  - "排查一下这批 Sysmon 和 NetFlow 日志，有没有攻击者在内网跳板的痕迹"
 ---
 # Performing Lateral Movement Detection
 

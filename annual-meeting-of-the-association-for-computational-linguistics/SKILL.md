@@ -17,12 +17,11 @@ tags:
 examples:
   - Use annual meeting of the association for computational linguistics for this task
   - Help me apply annual meeting of the association for computational linguistics to my current project
-name_zh: "Annual Meeting 协会计算语言学"
-description_zh: >-
-  Annual Meeting 协会计算语言学：面向计算机科学会议的学术投稿与评审技能，围绕Annual Meeting 协会计算语言学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACL 计算语言学会议匹配"
+description_zh: "衡量 NLP 或计算语言学论文是否适合投 ACL 年会，该会议看重清晰的语言学或建模贡献与 ARR/ACL 格式；技能涵盖会议匹配、框架、证据门槛、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
-  - 使用Annual Meeting 协会计算语言学处理此任务
-  - 帮我将Annual Meeting 协会计算语言学应用到当前项目中
+  - "我的多语言生成论文适不适合投 ACL，ARR 投稿周期怎么安排"
+  - "帮我按 ACL 评审的口味判断这篇语义分析的贡献和证据够不够"
 ---
 
 # Annual Meeting of the Association for Computational Linguistics (ACL)

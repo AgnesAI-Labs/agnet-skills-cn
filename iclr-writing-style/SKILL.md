@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iclr writing style for this task
   - Help me apply iclr writing style to my current project
-name_zh: "ICLR 写作风格"
-description_zh: >-
-  ICLR 写作风格：面向ICLR的学术投稿与评审技能，围绕ICLR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICLR 写作规范"
+description_zh: "按 ICLR 的表示学习叙事改写稿件：把核心表示或模型行为洞见放进第一页，明确贡献类型，让摘要适合作为 OpenReview 片段阅读，补充局限与伦理说明，并给出该验证什么的路径以便审稿人在永久公开评审下确认声明。"
 examples_zh:
-  - 使用ICLR 写作风格处理此任务
-  - 帮我将ICLR 写作风格应用到当前项目中
+  - "帮我把 ICLR 论文的核心洞见提到摘要和前两页，不要埋在实验之后"
+  - "ICLR 的摘要会被当成 OpenReview 片段展示，帮我改得更直白"
 ---
 
 # ICLR Writing Style

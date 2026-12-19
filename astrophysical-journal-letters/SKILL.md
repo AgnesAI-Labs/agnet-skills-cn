@@ -15,12 +15,11 @@ tags:
 examples:
   - Use astrophysical journal letters for this task
   - Help me apply astrophysical journal letters to my current project
-name_zh: "Astrophysical 期刊快报"
-description_zh: >-
-  Astrophysical 期刊快报：面向英文学术期刊的学术投稿与评审技能，围绕Astrophysical 期刊快报提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ApJL 期刊匹配"
+description_zh: "判断天体物理稿件是否适合 The Astrophysical Journal Letters 这一 AAS 快速短格式高影响期刊，涵盖时效性与重要性要求、框架塑造、方法证据门槛、期刊风格与桌拒风险。"
 examples_zh:
-  - 使用Astrophysical 期刊快报处理此任务
-  - 帮我将Astrophysical 期刊快报应用到当前项目中
+  - "我这个新瞬变源的发现适合投 ApJL 吗？"
+  - "按 ApJL 的短篇幅要求帮我压缩并重写这篇天体物理稿件"
 ---
 
 # The Astrophysical Journal Letters (astrophysical-journal-letters)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use neurips submission for this task
   - Help me apply neurips submission to my current project
-name_zh: "NeurIPS 投稿"
-description_zh: >-
-  NeurIPS 投稿：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NeurIPS 投稿检查"
+description_zh: "论文进入 OpenReview 前的 NeurIPS 主会合规审计：核对当年 CFP 与主会手册、LaTeX 模板与页数限制、双盲匿名、轨道与贡献类型选择、必备 Paper Checklist、代码/数据附件、一稿多投禁令，以及 LLM 与代理使用政策。"
 examples_zh:
-  - 使用NeurIPS 投稿处理此任务
-  - 帮我将NeurIPS 投稿应用到当前项目中
+  - "NeurIPS 截稿前帮我把格式、匿名和 checklist 全部检查一遍"
+  - "我的论文选错 track 了吗？按 NeurIPS 当年的 CFP 核对一下"
 ---
 
 # NeurIPS Submission

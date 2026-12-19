@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mathfin data analysis for this task
   - Help me apply mathfin data analysis to my current project
-name_zh: "Mathfin 数据分析"
-description_zh: >-
-  Mathfin 数据分析：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融数值实验"
+description_zh: "设计或审计数理金融稿件的数值实验部分：该刊以理论为先，数值计算只能用于支撑证明，如收敛性、误差界和定性行为，而非实证数据分析；帮助保持数值严谨、可复现并从属于定理。"
 examples_zh:
-  - 使用Mathfin 数据分析处理此任务
-  - 帮我将Mathfin 数据分析应用到当前项目中
+  - "帮我给这篇数理金融论文的收敛性数值实验设计设置和误差指标"
+  - "审稿人说我的数值部分像实证金融，帮我改成支撑定理的展示"
 ---
 
 # Numerical Experiments (mathfin-data-analysis)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use interspeech camera ready for this task
   - Help me apply interspeech camera ready to my current project
-name_zh: "Interspeech 终稿准备"
-description_zh: >-
-  Interspeech 终稿准备：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 最终版准备"
+description_zh: "处理 INTERSPEECH 录用后的最终版与参会流程：为 ISCA Archive 解除匿名、在参考文献页补致谢、满足作者注册要求以进入论文集、核对 DOI 元数据，并准备会议周的口头或海报报告。"
 examples_zh:
-  - 使用Interspeech 终稿准备处理此任务
-  - 帮我将Interspeech 终稿准备应用到当前项目中
+  - "INTERSPEECH 论文录用了，帮我核对最终版匿名解除、注册和 ISCA Archive 元数据"
+  - "INTERSPEECH camera-ready 时间很紧，这一周内要完成哪些事？"
 ---
 
 # INTERSPEECH Camera-Ready

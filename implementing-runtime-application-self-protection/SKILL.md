@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing runtime application self protection for this task
   - Help me apply implementing runtime application self protection to my current project
-name_zh: "实施运行时应用 SELF 防护"
-description_zh: >-
-  实施运行时应用 SELF 防护：应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "RASP 运行时应用自保护"
+description_zh: "部署 OpenRASP 等运行时应用自保护（RASP）代理，在 Java 和 Python Web 应用内部拦截 SQL 查询、文件操作、命令执行与反序列化等危险调用，配置 OWASP Top 10 攻击检测策略并把告警遥测接入 SIEM。"
 examples_zh:
-  - 使用实施运行时应用 SELF 防护处理此任务
-  - 帮我将实施运行时应用 SELF 防护应用到当前项目中
+  - "用 OpenRASP 给我们的 Spring Boot 应用接入 RASP 并拦截 SQL 注入"
+  - "怎么调低 OpenRASP 的告警阈值并把 RASP 日志接入 Splunk SIEM"
 ---
 
 # Implementing Runtime Application Self-Protection

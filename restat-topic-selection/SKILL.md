@@ -15,12 +15,11 @@ tags:
 examples:
   - Use restat topic selection for this task
   - Help me apply restat topic selection to my current project
-name_zh: "Restat 选题定位"
-description_zh: >-
-  Restat 选题定位：面向Review of Economics and Statistics的学术投稿与评审技能，围绕Restat 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论选题定位"
+description_zh: "判断应用经济学项目是否适合投《经济学与统计学评论》（REStat），而非 AER、AEJ：Applied、J. Econometrics 或领域期刊，并按该刊实证优先、重视测量的门槛打磨研究问题。只评估选刊匹配和问题定位，不跑分析。"
 examples_zh:
-  - 使用Restat 选题定位处理此任务
-  - 帮我将Restat 选题定位应用到当前项目中
+  - "这篇应用微观实证稿该投 REStat 还是 AEJ: Applied？帮我比较定位"
+  - "我有一个新的测量指标，怎么把它框成 REStat 会看重的选题？"
 ---
 
 # Topic Selection & Venue Fit (restat-topic-selection)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jwe data sources for this task
   - Help me apply jwe data sources to my current project
-name_zh: "JWE 数据 Sources"
-description_zh: >-
-  JWE 数据 Sources：面向Journal of World Economy的学术投稿与评审技能，围绕JWE 数据 Sources提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济数据来源"
+description_zh: "选择和辩护《世界经济》稿件的数据来源：海关企业-产品-目的国微观数据、跨国宏观面板，以及全球价值链与投入产出分解（KWW 增加值、ADB 或 WIOD MRIO），引导避开泛泛的省级或上市公司面板。"
 examples_zh:
-  - 使用JWE 数据 Sources处理此任务
-  - 帮我将JWE 数据 Sources应用到当前项目中
+  - "我的《世界经济》稿件只用了省级面板，帮我换成海关微观或跨国数据"
+  - "想做 GVC 题目，帮我比较 KWW 增加值分解和 WIOD 等数据来源"
 ---
 
 # 国际经济数据来源（jwe-data-sources）

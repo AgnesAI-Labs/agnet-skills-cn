@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psci theory and hypotheses for this task
   - Help me apply psci theory and hypotheses to my current project
-name_zh: "PSCI 理论与假设"
-description_zh: >-
-  PSCI 理论与假设：面向Psychological Science的学术投稿与评审技能，围绕PSCI 理论与假设提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学理论与假设"
+description_zh: "为《心理科学》（Psychological Science）稿件规范地陈述理论与假设：该刊重视明确的理论主张和诚实的假设状态，要求把理论与验证性假设放在结果之前，把探索性分析明确标为探索性。技能帮你组织论证与预注册中的假设部分，不运行分析。"
 examples_zh:
-  - 使用PSCI 理论与假设处理此任务
-  - 帮我将PSCI 理论与假设应用到当前项目中
+  - "帮我把这篇心理学论文的理论框架和假设按《心理科学》的要求重写，区分验证性与探索性"
+  - "审稿人说我的假设是事后拼凑的，帮我梳理研究开始前的理论预测"
 ---
 
 # Theory & Hypotheses (psci-theory-and-hypotheses)

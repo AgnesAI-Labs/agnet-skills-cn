@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ylj preemption check for this task
   - Help me apply ylj preemption check to my current project
-name_zh: "YLJ Preemption CHECK 技能"
-description_zh: >-
-  YLJ Preemption CHECK 技能：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ Preemption CHECK 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志在先文献检索"
+description_zh: "通过 SSRN、Westlaw、HeinOnline 等四个数据库系统检索，确认《耶鲁法律杂志》论点未被在先发表成果抢先，并据此写出引言的贡献说明，区分与最接近文献的差异。"
 examples_zh:
-  - 使用YLJ Preemption CHECK 技能处理此任务
-  - 帮我将YLJ Preemption CHECK 技能应用到当前项目中
+  - "帮我在 SSRN 和 HeinOnline 系统检索一下，看我的耶鲁法律杂志论点有没有人抢先写过"
+  - "有人说这个观点已经有人提过，帮我区分它和那篇接近的论文并写出新意段"
 ---
 
 # Preemption Check (ylj-preemption-check)

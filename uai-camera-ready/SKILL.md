@@ -15,12 +15,11 @@ tags:
 examples:
   - Use uai camera ready for this task
   - Help me apply uai camera ready to my current project
-name_zh: "UAI 终稿准备"
-description_zh: >-
-  UAI 终稿准备：面向UAI的学术投稿与评审技能，围绕UAI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "UAI 最终版准备"
+description_zh: "把录用的 UAI 论文转成 PMLR 论文集版本：解除匿名、按 UAI 模板完成最终排版、补齐 PMLR 卷所需元数据、恢复公开的代码与数据链接，并规划 poster 与 spotlight 材料，从最终版截止日倒排工作。"
 examples_zh:
-  - 使用UAI 终稿准备处理此任务
-  - 帮我将UAI 终稿准备应用到当前项目中
+  - "UAI 论文录用了，帮我列一份七月 PMLR 最终版截止前要做的事项清单"
+  - "帮我把 UAI 接收稿解除匿名并核对 PMLR 模板和卷元数据"
 ---
 
 # UAI Camera Ready

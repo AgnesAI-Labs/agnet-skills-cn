@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmr writing style for this task
   - Help me apply jmr writing style to my current project
-name_zh: "JMR 写作风格"
-description_zh: >-
-  JMR 写作风格：面向Journal of Marketing Research的学术投稿与评审技能，围绕JMR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销研究杂志写作规范"
+description_zh: "润色《营销研究杂志》（JMR）稿件的文字：第三人称、200 词以内的摘要，AMA 作者—年份引用，精确统计量的数字报告惯例，以及前置研究论证，避开偏管理杂志的推销式口吻。"
 examples_zh:
-  - 使用JMR 写作风格处理此任务
-  - 帮我将JMR 写作风格应用到当前项目中
+  - "JMR 摘要要求第三人称且不超 200 词，帮我改写现在这篇第一人称的摘要"
+  - "帮我把这篇 JMR 稿件的引用和数字报告统一成 AMA 风格和精确统计写法"
 ---
 
 # Writing Style (jmr-writing-style)

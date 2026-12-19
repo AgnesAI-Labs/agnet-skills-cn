@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecai artifact evaluation for this task
   - Help me apply ecai artifact evaluation to my current project
-name_zh: "ECAI 制品评估"
-description_zh: >-
-  ECAI 制品评估：面向ECAI的学术投稿与评审技能，围绕ECAI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECAI 产物评估"
+description_zh: "为 ECAI 论文规划可复现与产物策略：ECAI 没有 ACM/IEEE 式产物徽章评审，审稿人依据论文与补充材料判断可信度，因此要按投稿时材料准备代码数据包，理论工作则准备完整证明附录。"
 examples_zh:
-  - 使用ECAI 制品评估处理此任务
-  - 帮我将ECAI 制品评估应用到当前项目中
+  - "ECAI 有 artifact evaluation 吗？我该怎么准备代码和补充材料让审稿人相信结果"
+  - "帮我把这篇 ECAI 理论论文的证明整理成补充材料，补上可复现性证据"
 ---
 
 # ECAI Artifact Evaluation

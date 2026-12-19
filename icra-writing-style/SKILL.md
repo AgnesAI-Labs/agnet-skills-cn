@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icra writing style for this task
   - Help me apply icra writing style to my current project
-name_zh: "ICRA 写作风格"
-description_zh: >-
-  ICRA 写作风格：面向ICRA的学术投稿与评审技能，围绕ICRA 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICRA 写作规范"
+description_zh: "起草或收紧 ICRA 稿件：先讲机器人任务与物理约束，把系统故事压进 6 页 IEEE 双栏正文，按方便快速浏览审稿人的方式以图优先呈现，用定量数据代替演示式描述，并在运动学、控制与学习章节间保持记号一致。"
 examples_zh:
-  - 使用ICRA 写作风格处理此任务
-  - 帮我将ICRA 写作风格应用到当前项目中
+  - "帮我把 ICRA 稿件开头改成先讲机器人任务和物理约束，而不是直接讲算法"
+  - "ICRA 只有 6 页正文，我的系统图和实验结果怎么排才能让审稿人一眼看懂"
 ---
 
 # ICRA Writing Style

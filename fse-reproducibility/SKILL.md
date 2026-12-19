@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fse reproducibility for this task
   - Help me apply fse reproducibility to my current project
-name_zh: "FSE 可复现性"
-description_zh: >-
-  FSE 可复现性：面向FSE的学术投稿与评审技能，围绕FSE 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 可复现性"
+description_zh: "强化 ESEC/FSE 的可复现与开放科学证据：撰写 Data Availability 声明、准备匿名但可运行的 artifact、固定挖掘与 LLM 研究的来源版本、建立主张到证据的映射，并如实标注可复现程度。"
 examples_zh:
-  - 使用FSE 可复现性处理此任务
-  - 帮我将FSE 可复现性应用到当前项目中
+  - "帮我为 FSE 论文建立每条主张到证据和脚本的对应表"
+  - "FSE 投稿的匿名 artifact 怎么做到既隐藏身份又能让审稿人跑起来？"
 ---
 
 # FSE Reproducibility

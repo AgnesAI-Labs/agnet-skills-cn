@@ -14,12 +14,11 @@ tags:
 examples:
   - Use chemical reviews for this task
   - Help me apply chemical reviews to my current project
-name_zh: "化工评论"
-description_zh: >-
-  化工评论：面向英文学术期刊的学术投稿与评审技能，围绕化工评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "化学评论期刊定位"
+description_zh: "判断化学综述稿件是否适合 ACS 旗下的 Chemical Reviews：解读该刊对权威大综述的定位、框架、行文体例和投稿复核要求，并提醒该刊多为约稿、未经邀请的原始数据论文会被直接拒稿。"
 examples_zh:
-  - 使用化工评论处理此任务
-  - 帮我将化工评论应用到当前项目中
+  - "我自荐写一篇 Chemical Reviews 综述，哪些情况和要求需要先知道？"
+  - "这篇综述够不够 Chemical Reviews 的深度和覆盖度？"
 ---
 
 # Chemical Reviews (chemical-reviews)

@@ -13,12 +13,11 @@ tags:
 examples:
   - Use mind for this task
   - Help me apply mind to my current project
-name_zh: "MIND 技能"
-description_zh: >-
-  MIND 技能：面向英文人文期刊的学术投稿与评审技能，围绕MIND 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心灵期刊匹配"
+description_zh: "判断分析哲学稿件是否适合投 Mind 这家英国传统、质量至上的综合哲学期刊：核对论文是否有原创而严密的论证、是否正面回应对手最强立场、是否掌握 critical notices 等体裁与双盲规范，并给出官方投稿复核点和直接拒稿风险。"
 examples_zh:
-  - 使用MIND 技能处理此任务
-  - 帮我将MIND 技能应用到当前项目中
+  - "我这篇分析哲学论文投 Mind 还是投更专门的期刊？帮我看看契合度"
+  - "按 Mind 的用稿偏好检查一下这篇论文的论证原创性和对手方回应够不够"
 ---
 
 # Mind (mind)

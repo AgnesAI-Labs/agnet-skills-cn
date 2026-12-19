@@ -15,11 +15,10 @@ examples:
   - Use eccv reproducibility for this task
   - Help me apply eccv reproducibility to my current project
 name_zh: "ECCV 可复现性"
-description_zh: >-
-  ECCV 可复现性：面向ECCV的学术投稿与评审技能，围绕ECCV 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "加固 ECCV 论文的可复现性：提供读者能重跑的训练配方与日程、数据集版本和划分来源、固定基础模型依赖、算力披露，以及基准差异的随机种子与方差报告，适配 14 页 LNCS 正文加补充材料。"
 examples_zh:
-  - 使用ECCV 可复现性处理此任务
-  - 帮我将ECCV 可复现性应用到当前项目中
+  - "帮我检查这篇 ECCV 论文的训练配方、数据版本和算力披露是否足以让别人复现"
+  - "ECCV 的基准提升只有零点几个点，帮我整理随机种子和方差报告来证明结果可靠"
 ---
 
 # ECCV Reproducibility

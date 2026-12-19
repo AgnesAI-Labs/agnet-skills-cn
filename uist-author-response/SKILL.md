@@ -15,12 +15,11 @@ tags:
 examples:
   - Use uist author response for this task
   - Help me apply uist author response to my current project
-name_zh: "UIST 作者回复"
-description_zh: >-
-  UIST 作者回复：面向UIST的学术投稿与评审技能，围绕UIST 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 审稿回复"
+description_zh: "撰写 UIST 的 5,000 字符自包含审稿回复：优先做事实更正与新颖性辩护而不是口味之争，只承诺最终版一定能兑现的修改，并针对随后 PC 讨论来写，因为 UIST 的录用条件之一就是审稿回复里承诺的改动。"
 examples_zh:
-  - 使用UIST 作者回复处理此任务
-  - 帮我将UIST 作者回复应用到当前项目中
+  - "UIST 审稿人怀疑我的交互设备不可行，5000 字符 rebuttal 该怎么组织？"
+  - "帮我写 UIST 审稿回复，只承诺最终版能交付的修改，并为 PC 讨论做准备"
 ---
 
 # UIST Author Response

@@ -16,11 +16,10 @@ examples:
   - Use cikm review process for this task
   - Help me apply cikm review process to my current project
 name_zh: "CIKM 审稿流程"
-description_zh: >-
-  CIKM 审稿流程：面向CIKM的学术投稿与评审技能，围绕CIKM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解析 CIKM 审稿机制：EasyChair 流程、Full/Short 双盲与 Applied/Resource/Demo 单盲、IR/数据挖掘/知识管理混合审稿人池及各 track 的评价标准，同时说明 ACM 审稿政策中的禁止 AI 写审稿规定与通知节点。"
 examples_zh:
-  - 使用CIKM 审稿流程处理此任务
-  - 帮我将CIKM 审稿流程应用到当前项目中
+  - "我投的是 CIKM Short track，帮我分析双盲和混合审稿人池会关注什么"
+  - "帮我按 CIKM 2026 审稿时间线倒排修改和准备计划，注意没有 author response"
 ---
 
 # CIKM Review Process

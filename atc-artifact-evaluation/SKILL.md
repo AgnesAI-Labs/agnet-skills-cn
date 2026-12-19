@@ -15,12 +15,11 @@ tags:
 examples:
   - Use atc artifact evaluation for this task
   - Help me apply atc artifact evaluation to my current project
-name_zh: "ATC 制品评估"
-description_zh: >-
-  ATC 制品评估：面向ATC的学术投稿与评审技能，围绕ATC 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ATC 产物评估"
+description_zh: "为已被 ATC 录用的论文打包供 Artifact Evaluation Committee 评审的产物，争取 Artifacts Available、Functional 和 Results Reproduced 三枚徽章，并准备可复现论文数字的评测文档与一键路径。"
 examples_zh:
-  - 使用ATC 制品评估处理此任务
-  - 帮我将ATC 制品评估应用到当前项目中
+  - "ATC 论文录用了，帮我按 AEC 流程准备可复现产物和三枚徽章材料"
+  - "我的 ATC artifact 评测脚本跑不出论文里的数字，帮我排查打包文档"
 ---
 
 # ATC Artifact Evaluation

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cjc workflow for this task
   - Help me apply cjc workflow to my current project
-name_zh: "CJC 工作流程"
-description_zh: >-
-  CJC 工作流程：面向Chinese Journal of Computers的学术投稿与评审技能，围绕CJC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机学报项目流程"
+description_zh: "把《计算机学报》从选题到见刊的全流程串成时间线，编排选题定位、写作与实验、投稿自审、三审制评审、多轮修回、录用定稿与校样的 12 个子技能，并给出各阶段检查点、经验周期和并行安排。"
 examples_zh:
-  - 使用CJC 工作流程处理此任务
-  - 帮我将CJC 工作流程应用到当前项目中
+  - "第一次投计算机学报，帮我规划从选题到见刊的完整时间线和各阶段要用的技能"
+  - "我的稿子正在外审，帮我按计算机学报流程安排接下来的修回和定稿准备"
 ---
 
 # 《计算机学报》投稿全流程

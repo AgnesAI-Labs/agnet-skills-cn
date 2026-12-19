@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amann tables figures for this task
   - Help me apply amann tables figures to my current project
-name_zh: "AMANN 表格与图表"
-description_zh: >-
-  AMANN 表格与图表：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴图表制作"
+description_zh: "为管理学会年鉴综述设计图表，包括标志性的框架图、「谁研究了什么」的整合表以及检索与覆盖情况展示表，不包含原创回归表，因为综述本身不报告新数据。"
 examples_zh:
-  - 使用AMANN 表格与图表处理此任务
-  - 帮我将AMANN 表格与图表应用到当前项目中
+  - "把我的组织框架画成一张能一眼看懂领域的图，并给出配套整合表"
+  - "这篇综述整理了很多零散研究，帮我设计一张综合对照表"
 ---
 
 # Tables & Figures for a Review (amann-tables-figures)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the economic journal for this task
   - Help me apply the economic journal to my current project
-name_zh: "经济期刊"
-description_zh: >-
-  经济期刊：面向英文社会科学期刊的学术投稿与评审技能，围绕经济期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志期刊匹配"
+description_zh: "判断广义经济学稿件是否适合投英国皇家经济学会的《经济杂志》（The Economic Journal）：该刊位于顶级五刊之下，看重清晰问题、可靠方法和广泛读者关心的结果，评估选题的普遍意义、证据门槛以及评审偏好。"
 examples_zh:
-  - 使用经济期刊处理此任务
-  - 帮我将经济期刊应用到当前项目中
+  - "这篇应用微观经济学论文适合投 The Economic Journal 吗，结果对广泛读者有没有意义"
+  - "帮我按 EJ 的选刊标准评估这篇劳动经济学稿件，看看要不要改投"
 ---
 
 # The Economic Journal (the-economic-journal)

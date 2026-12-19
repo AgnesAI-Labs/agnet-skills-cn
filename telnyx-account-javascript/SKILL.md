@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx account javascript for this task
   - Help me apply telnyx account javascript to my current project
-name_zh: "Telnyx 账户 JavaScript"
-description_zh: >-
-  Telnyx 账户 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户账单与审计（JavaScript）"
+description_zh: "在 Node.js 中用 Telnyx SDK 管理账户余额、付款、发票与 webhook，并查询审计日志和明细记录。"
 examples_zh:
-  - 使用Telnyx 账户 JavaScript处理此任务
-  - 帮我将Telnyx 账户 JavaScript应用到当前项目中
+  - "用 JS SDK 给 Telnyx 账户充值并查看发票状态"
+  - "查一下当前账户有哪些 webhook 配置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

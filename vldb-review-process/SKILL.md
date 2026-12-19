@@ -16,11 +16,10 @@ examples:
   - Use vldb review process for this task
   - Help me apply vldb review process to my current project
 name_zh: "VLDB 审稿流程"
-description_zh: >-
-  VLDB 审稿流程：面向VLDB的学术投稿与评审技能，围绕VLDB 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "理解 PVLDB 审稿运作：滚动月结的投稿流程、约六周审稿周期、accept/revise/reject 三种结果、一次性修订的通过概率、单盲机制、卷审稿委员会，以及 VLDB 决策与批量截稿会议的区别。"
 examples_zh:
-  - 使用VLDB 审稿流程处理此任务
-  - 帮我将VLDB 审稿流程应用到当前项目中
+  - "PVLDB 滚动投稿后大概多久出结果，accept/revise/reject 各意味着什么？"
+  - "VLDB 的单盲审稿和一次性修订是怎么回事，对作者有什么影响？"
 ---
 
 # VLDB Review Process

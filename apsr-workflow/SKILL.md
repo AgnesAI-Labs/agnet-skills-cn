@@ -14,12 +14,11 @@ tags:
 examples:
   - Use apsr workflow for this task
   - Help me apply apsr workflow to my current project
-name_zh: "APSR 工作流程"
-description_zh: >-
-  APSR 工作流程：面向American Political Science Review的学术投稿与评审技能，围绕APSR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学评论投稿流程"
+description_zh: "《美国政治学评论》投稿的总入口，根据稿件所处阶段与五类轨道（常规论文、研究笔记、复现与重审、综述、注册报告）把用户路由到对应的 APSR 子技能，本身不撰写内容。"
 examples_zh:
-  - 使用APSR 工作流程处理此任务
-  - 帮我将APSR 工作流程应用到当前项目中
+  - "我想给 APSR 投一篇综述类的文章，该从哪个技能开始？"
+  - "APSR 稿件写完在犹豫投常规论文还是研究笔记，帮我看下一步走哪个流程"
 ---
 
 # APSR Workflow Router (apsr-workflow)

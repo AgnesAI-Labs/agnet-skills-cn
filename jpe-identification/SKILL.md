@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpe identification for this task
   - Help me apply jpe identification to my current project
-name_zh: "JPE 识别"
-description_zh: >-
-  JPE 识别：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPE 因果识别"
+description_zh: "当实证识别成为 JPE 政治经济学杂志稿件的瓶颈时，压力测试准实验设计（双重差分、工具变量、断点回归、事件研究）或结构估计，并检查结果的经济学解释是否站得住。"
 examples_zh:
-  - 使用JPE 识别处理此任务
-  - 帮我将JPE 识别应用到当前项目中
+  - "审稿人质疑我的 JPE 稿子的交错双重差分有异质性偏误，帮我重新论证识别"
+  - "帮我在投 JPE 前检查工具变量的排他性论证和经济含义"
 ---
 
 # Identification & Economic Interpretation (jpe-identification)

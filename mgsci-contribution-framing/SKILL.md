@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mgsci contribution framing for this task
   - Help me apply mgsci contribution framing to my current project
-name_zh: "MGSCI 贡献定位"
-description_zh: >-
-  MGSCI 贡献定位：面向Management Science的学术投稿与评审技能，围绕MGSCI 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学贡献凝练"
+description_zh: "为投 Management Science 的稿件撰写明确的贡献陈述，把解析结果或实证发现转成跨系可传播、与决策相关的洞见，并说明为何属于本刊而非兄弟 INFORMS 期刊；只框定价值，不做分析。"
 examples_zh:
-  - 使用MGSCI 贡献定位处理此任务
-  - 帮我将MGSCI 贡献定位应用到当前项目中
+  - "我的模型结果出来了，帮我把贡献写成能打动管理学系编辑的表述"
+  - "帮我判断这篇论文的贡献为什么该投 Management Science 而不是 M&SOM"
 ---
 
 # Contribution Framing (mgsci-contribution-framing)

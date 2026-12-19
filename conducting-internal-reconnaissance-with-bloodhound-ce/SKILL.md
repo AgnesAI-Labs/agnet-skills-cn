@@ -16,12 +16,11 @@ tags:
 examples:
   - Use conducting internal reconnaissance with bloodhound ce for this task
   - Help me apply conducting internal reconnaissance with bloodhound ce to my current project
-name_zh: "开展 Internal Reconnaissance BloodHound CE"
-description_zh: >-
-  开展 Internal Reconnaissance BloodHound CE：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "BloodHound CE 内网侦察"
+description_zh: "使用 BloodHound 社区版的图数据库配合 SharpHound（AD）与 AzureHound（Entra ID）采集器，梳理 ACL、会话和组成员关系，定位从低权限立足点到域管理员的攻击路径并验证加固效果。"
 examples_zh:
-  - 使用开展 Internal Reconnaissance BloodHound CE处理此任务
-  - 帮我将开展 Internal Reconnaissance BloodHound CE应用到当前项目中
+  - "用 SharpHound 采集域数据导入 BloodHound CE，找出从普通用户到 Domain Admin 的路径"
+  - "跑一次 AzureHound 收集 Entra ID 数据，看看 BloodHound 里有哪些高危攻击链"
 ---
 # Conducting Internal Reconnaissance with BloodHound CE
 

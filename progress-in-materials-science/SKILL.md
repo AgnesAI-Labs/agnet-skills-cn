@@ -15,12 +15,11 @@ tags:
 examples:
   - Use progress in materials science for this task
   - Help me apply progress in materials science to my current project
-name_zh: "Progress 材料科学"
-description_zh: >-
-  Progress 材料科学：面向工程与技术期刊的学术投稿与评审技能，围绕Progress 材料科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "材料科学进展选刊定位"
+description_zh: "判断材料科学稿件是否适合 Progress in Materials Science（Elsevier）：该刊只收覆盖活跃重要领域的权威、全面、批判性综述，看重覆盖广度、批判深度和学派平衡，狭小的 mini-review 或无综合的文献汇总不合适；很多文章走邀稿或预先提案流程。技能提供定位、综述门槛、提案路线、体例与直接拒稿判断。"
 examples_zh:
-  - 使用Progress 材料科学处理此任务
-  - 帮我将Progress 材料科学应用到当前项目中
+  - "我这篇材料计算综述想投 Progress in Materials Science，帮我看看是否够全面批判"
+  - "材料科学进展很多是邀稿，我该怎么写预先提案争取投稿机会"
 ---
 
 # Progress in Materials Science (progress-in-materials-science)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jim methods for this task
   - Help me apply jim methods to my current project
-name_zh: "JIM 方法"
-description_zh: >-
-  JIM 方法：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志研究设计"
+description_zh: "设计 JIM 的多国或跨文化研究：国家选择的理论依据、抽样与翻译等值、测量不变性规划、跨文化实验，以及出口或市场进入模式的二手数据设计。"
 examples_zh:
-  - 使用JIM 方法处理此任务
-  - 帮我将JIM 方法应用到当前项目中
+  - "帮我为这篇 JIM 研究挑两三个国家，并说明为什么这样选能检验文化维度"
+  - "我们的量表要从英文翻成三种语言，帮我设计翻译等值和跨文化实验方案"
 ---
 
 # Multi-Country Research Design (jim-methods)

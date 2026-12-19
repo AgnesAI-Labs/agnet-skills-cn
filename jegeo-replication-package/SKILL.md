@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jegeo replication package for this task
   - Help me apply jegeo replication package to my current project
-name_zh: "JEGEO 复现包"
-description_zh: >-
-  JEGEO 复现包：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志复现包"
+description_zh: "整理《经济地理学杂志》稿件的空间数据与代码文档：shapefile、地理编码点、栅格与网络数据来源、投影与空间连接脚本，并在该刊录用后自愿分享的政策下决定分享范围。"
 examples_zh:
-  - 使用JEGEO 复现包处理此任务
-  - 帮我将JEGEO 复现包应用到当前项目中
+  - "我的空间连接和投影都是在软件里手工做的，帮我整理成可复现脚本"
+  - "JEG 的空间数据涉及保密，帮我写一份合规的复现包与说明文档"
 ---
 
 # Replication Package (jegeo-replication-package)

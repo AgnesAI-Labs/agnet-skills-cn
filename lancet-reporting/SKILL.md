@@ -14,12 +14,11 @@ tags:
 examples:
   - Use lancet reporting for this task
   - Help me apply lancet reporting to my current project
-name_zh: "Lancet Reporting 技能"
-description_zh: >-
-  Lancet Reporting 技能：面向Lancet的学术投稿与评审技能，围绕Lancet Reporting 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀报告规范"
+description_zh: "为《柳叶刀》稿件选择对应的 EQUATOR 报告规范，如随机对照试验用 CONSORT 并附强制流程图、观察性研究用 STROBE、系统综述与荟萃分析用 PRISMA、研究方案用 SPIRIT，并整理带页码行号的检查清单和研究流程图。"
 examples_zh:
-  - 使用Lancet Reporting 技能处理此任务
-  - 帮我将Lancet Reporting 技能应用到当前项目中
+  - "我的柳叶刀观察性研究该用哪个报告规范，帮我配好清单和流程图"
+  - "帮我按 CONSORT 核对随机试验稿件的流程图数字和检查表"
 ---
 
 # Reporting Guidelines & Flow Diagrams (lancet-reporting)

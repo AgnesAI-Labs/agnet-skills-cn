@@ -15,11 +15,10 @@ examples:
   - Use osdi writing style for this task
   - Help me apply osdi writing style to my current project
 name_zh: "OSDI 写作风格"
-description_zh: >-
-  OSDI 写作风格：面向OSDI的学术投稿与评审技能，围绕OSDI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 OSDI 的阅读方式组织论文叙事与结构：写出“痛点→抽象→机制→测量”的主线，在 12 页无附录约束内铺陈并优先写厚前两页以应对可能的早期评审，避免注水，并面向没有审稿回复的 PC 写作。"
 examples_zh:
-  - 使用OSDI 写作风格处理此任务
-  - 帮我将OSDI 写作风格应用到当前项目中
+  - "帮我按 OSDI 的叙事弧线重构论文前两页和引言的写法"
+  - "我的 OSDI 稿子像实验报告，帮我改成从问题到机制再到测量的论证结构"
 ---
 
 # OSDI Writing Style

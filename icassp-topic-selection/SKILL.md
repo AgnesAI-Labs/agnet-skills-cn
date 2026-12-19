@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icassp topic selection for this task
   - Help me apply icassp topic selection to my current project
-name_zh: "Icassp 选题定位"
-description_zh: >-
-  Icassp 选题定位：面向ICASSP的学术投稿与评审技能，围绕Icassp 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 选题定位"
+description_zh: "判断项目是否适合投向覆盖全部信号处理方向的 IEEE 旗舰会议 ICASSP，找出贡献对应的信号处理原语，并处理语音工作在 ICASSP 与 Interspeech 之间的分流，以及向 ICIP、EUSIPCO、WASPAA、SPS 期刊或机器学习会议改投的取舍。"
 examples_zh:
-  - 使用Icassp 选题定位处理此任务
-  - 帮我将Icassp 选题定位应用到当前项目中
+  - "我这篇语音增强论文该投 ICASSP 还是 Interspeech？帮我比较一下"
+  - "我的工作主要是通信雷达阵列估计，适不适合投 ICASSP？贡献该怎么定位"
 ---
 
 # ICASSP Topic Selection

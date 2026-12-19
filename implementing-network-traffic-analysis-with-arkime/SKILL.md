@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing network traffic analysis with arkime for this task
   - Help me apply implementing network traffic analysis with arkime to my current project
-name_zh: "实施网络流量分析 Arkime"
-description_zh: >-
-  实施网络流量分析 Arkime：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Arkime 流量分析"
+description_zh: "通过 Arkime（原 Moloch）API 查询全流量抓包数据，检索会话、下载 PCAP，用连接间隔和抖动统计识别 C2 心跳，通过查询长度分析发现 DNS 隧道，并标记已知恶意的 TLS 证书签发者。"
 examples_zh:
-  - 使用实施网络流量分析 Arkime处理此任务
-  - 帮我将实施网络流量分析 Arkime应用到当前项目中
+  - "用 Arkime API 查过去 24 小时到可疑域名的会话，并下载对应的 PCAP"
+  - "帮我分析 Arkime 里这批会话的连接间隔和抖动，看有没有 C2 心跳特征"
 ---
 
 

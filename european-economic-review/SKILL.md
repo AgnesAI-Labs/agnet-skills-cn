@@ -15,12 +15,11 @@ tags:
 examples:
   - Use european economic review for this task
   - Help me apply european economic review to my current project
-name_zh: "欧洲经济评论"
-description_zh: >-
-  欧洲经济评论：面向英文社会科学期刊的学术投稿与评审技能，围绕欧洲经济评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论期刊匹配"
+description_zh: "判断通用经济学稿件是否适合投 European Economic Review，覆盖微观、宏观、劳动、公共、产业组织、贸易与发展等各领域，检查问题是否清晰、方法是否扎实、结论是否超出子领域引人兴趣，以及初筛拒稿风险。"
 examples_zh:
-  - 使用欧洲经济评论处理此任务
-  - 帮我将欧洲经济评论应用到当前项目中
+  - "我这篇劳动经济学论文适合投 European Economic Review 吗？"
+  - "EER 编辑初筛最可能因为什么直接拒稿？"
 ---
 
 # European Economic Review (european-economic-review)

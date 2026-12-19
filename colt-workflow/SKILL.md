@@ -14,12 +14,11 @@ tags:
 examples:
   - Use colt workflow for this task
   - Help me apply colt workflow to my current project
-name_zh: "COLT 工作流程"
-description_zh: >-
-  COLT 工作流程：面向COLT的学术投稿与评审技能，围绕COLT 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLT 项目流程"
+description_zh: "规划 COLT 投稿日历：从 1 月底唯一 AoE 截止倒排证明完成与验证、写作和附录装配、CMT 流程、3–4 月审稿回复、5 月决定、PMLR camera-ready 和初夏会议报告。"
 examples_zh:
-  - 使用COLT 工作流程处理此任务
-  - 帮我将COLT 工作流程应用到当前项目中
+  - "帮我从 COLT 2027 的 1 月 29 日截止倒排证明冻结和附录装配计划"
+  - "我的学习理论论文准备投 COLT，帮我安排 rebuttal 和 camera-ready 的时间表"
 ---
 
 # COLT Workflow

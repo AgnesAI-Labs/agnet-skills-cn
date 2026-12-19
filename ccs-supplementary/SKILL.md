@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ccs supplementary for this task
   - Help me apply ccs supplementary to my current project
-name_zh: "CCS 补充材料"
-description_zh: >-
-  CCS 补充材料：面向ACM CCS的学术投稿与评审技能，围绕CCS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 补充材料"
+description_zh: "整理 ACM CCS 论文的附录与补充材料：在 12 页正文限制和匿名前提下处理伦理考量附录、协议记录、形式化证明、测量数据表等支持材料，并把握正文必须自足、审稿人可自行决定是否翻阅附录的安全论文惯例。"
 examples_zh:
-  - 使用CCS 补充材料处理此任务
-  - 帮我将CCS 补充材料应用到当前项目中
+  - "帮我把形式化证明和协议记录整理进 CCS 附录"
+  - "CCS 正文只有 12 页，哪些实验细节该放附录、哪些必须留在正文？"
 ---
 
 # CCS Supplementary

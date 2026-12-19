@@ -15,12 +15,11 @@ tags:
 examples:
   - Use prai topic selection for this task
   - Help me apply prai topic selection to my current project
-name_zh: "PRAI 选题定位"
-description_zh: >-
-  PRAI 选题定位：面向Pattern Recognition and Artificial Intelligence的学术投稿与评审技能，围绕PRAI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "模式识别与人工智能选题定位"
+description_zh: "判断选题是否契合《模式识别与人工智能》（PR&AI）并确定稿件类型。本刊聚焦模式识别、人工智能、机器学习、计算机视觉、自然语言处理与智能系统，比《计算机学报》等综合刊更专注 AI；技能帮助评估贡献是否有原创增量、走研究论文还是综述、以及是否更适合改投《自动化学报》《软件学报》等兄弟刊。"
 examples_zh:
-  - 使用PRAI 选题定位处理此任务
-  - 帮我将PRAI 选题定位应用到当前项目中
+  - "帮我判断这个视觉 Transformer 选题适不适合投《模式识别与人工智能》，还是改投《自动化学报》"
+  - "我的工作偏系统软件，PR&AI 要的是 AI 方向原创研究，帮我评估契合度和稿件类型"
 ---
 
 # 《模式识别与人工智能》选题与栏目定位

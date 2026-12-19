@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecopol literature positioning for this task
   - Help me apply ecopol literature positioning to my current project
-name_zh: "Ecopol 文献定位"
-description_zh: >-
-  Ecopol 文献定位：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策文献定位"
+description_zh: "帮 Economic Policy 稿件在实时政策辩论和相邻学术文献中确立贡献：同时对照学术前沿与智库、央行、欧盟委员会等政策前沿，回答论文改变了政策话语中的什么。"
 examples_zh:
-  - 使用Ecopol 文献定位处理此任务
-  - 帮我将Ecopol 文献定位应用到当前项目中
+  - "我的 EP 稿件只梳理了学术文献，忽略了政策辩论，帮我补充定位"
+  - "帮我用一句话说清这篇投 Economic Policy 的论文改变了政策讨论中的什么，并据此调整引言"
 ---
 
 # Literature Positioning (ecopol-literature-positioning)

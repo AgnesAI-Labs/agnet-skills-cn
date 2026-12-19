@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of business venturing for this task
   - Help me apply journal of business venturing to my current project
-name_zh: "期刊商业 Venturing"
-description_zh: >-
-  期刊商业 Venturing：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊商业 Venturing提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业创业杂志》期刊匹配"
+description_zh: "《商业创业杂志》（JBV，Elsevier，两本旗舰创业刊之一）聚焦创业过程本身——新企业创建、机会识别与评估、创业者行为与认知；该技能检验创业与新创企业稿件是否贡献直指创业理论并有严谨实证或强概念发展，泛泛的小企业管理或在创业样本里做战略研究并不对口。"
 examples_zh:
-  - 使用期刊商业 Venturing处理此任务
-  - 帮我将期刊商业 Venturing应用到当前项目中
+  - "我的新创企业机会识别研究适合投 JBV 吗？帮我评估是否够创业理论贡献"
+  - "帮我把这篇创业过程论文按 Journal of Business Venturing 的定位重写贡献和框架"
 ---
 
 # Journal of Business Venturing (journal-of-business-venturing)

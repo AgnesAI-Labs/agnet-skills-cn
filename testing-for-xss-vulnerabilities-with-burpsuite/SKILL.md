@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing for xss vulnerabilities with burpsuite for this task
   - Help me apply testing for xss vulnerabilities with burpsuite to my current project
-name_zh: "测试 XSS 漏洞 Burpsuite"
-description_zh: >-
-  测试 XSS 漏洞 Burpsuite：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Burp Suite XSS 漏洞测试"
+description_zh: "使用 Burp Suite 的扫描器、Intruder 和 Repeater 识别并验证反射型、存储型和 DOM 型 XSS，评估 CSP 与 XSS 过滤器实际效果，适用于授权渗透测试和漏洞赏金项目。"
 examples_zh:
-  - 使用测试 XSS 漏洞 Burpsuite处理此任务
-  - 帮我将测试 XSS 漏洞 Burpsuite应用到当前项目中
+  - "用 Burp 的主动扫描和 Repeater 验证这个搜索框的反射型 XSS"
+  - "帮我检查这批告警里的 XSS 是真是假，并看 CSP 能不能被绕过"
 ---
 
 # Testing for XSS Vulnerabilities with Burp Suite

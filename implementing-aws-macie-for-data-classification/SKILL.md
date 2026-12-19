@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing aws macie for data classification for this task
   - Help me apply implementing aws macie for data classification to my current project
-name_zh: "实施 AWS MACIE 数据分类"
-description_zh: >-
-  实施 AWS MACIE 数据分类：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Macie 敏感数据分类"
+description_zh: "通过 AWS CLI 或 Terraform 启用并配置 Amazon Macie，利用机器学习和模式匹配发现、分类并保护 S3 中的 PII、财务数据和凭据，包括敏感数据发现任务、自定义数据标识符、允许列表以及基于 EventBridge 的自动修复。"
 examples_zh:
-  - 使用实施 AWS MACIE 数据分类处理此任务
-  - 帮我将实施 AWS MACIE 数据分类应用到当前项目中
+  - "用 Terraform 开启 Macie 并配置 S3 敏感数据的定期发现任务，结果通过 EventBridge 触发告警"
+  - "创建自定义数据标识符，让 Macie 识别我们业务特有的敏感字段并扫描 S3 桶"
 ---
 
 # Implementing AWS Macie for Data Classification

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aistats author response for this task
   - Help me apply aistats author response to my current project
-name_zh: "Aistats 作者回复"
-description_zh: >-
-  Aistats 作者回复：面向AISTATS的学术投稿与评审技能，围绕Aistats 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 作者答复"
+description_zh: "在 OpenReview 上起草 AISTATS 作者回应与作者—审稿人讨论回复：只发文字、不放外部链接、不重传修改稿、保持匿名，并针对统计学审稿人对理论与实验的常见质疑做面向决定的澄清。"
 examples_zh:
-  - 使用Aistats 作者回复处理此任务
-  - 帮我将Aistats 作者回复应用到当前项目中
+  - "AISTATS 审稿意见出来了，帮我在 OpenReview 上起草一段只文字的作者回应"
+  - "审稿人质疑我的实验统计显著性，讨论阶段该怎么答复又不泄露身份？"
 ---
 
 # AISTATS Author Response

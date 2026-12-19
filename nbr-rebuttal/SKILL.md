@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nbr rebuttal for this task
   - Help me apply nbr rebuttal to my current project
-name_zh: "NBR 审稿回复"
-description_zh: >-
-  NBR 审稿回复：面向Nankai Business Review的学术投稿与评审技能，围绕NBR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论审稿回复"
+description_zh: "起草《南开管理评论》返修稿的逐条回复信：针对理论贡献、假设机理、信效度与共同方法偏差、中介调节或多层分析、实验和质性严谨性以及中国情境化等高频意见，坚持先改正文再写回复。"
 examples_zh:
-  - 使用NBR 审稿回复处理此任务
-  - 帮我将NBR 审稿回复应用到当前项目中
+  - "收到《南开管理评论》R&R，审稿人说理论贡献只是验证，回复信怎么写？"
+  - "审稿人同时质疑共同方法偏差和中介方法，帮我整合两份修改和回复"
 ---
 
 # 外审回复（nbr-rebuttal）

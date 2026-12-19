@@ -14,12 +14,11 @@ tags:
 examples:
   - Use accounting research for this task
   - Help me apply accounting research to my current project
-name_zh: "会计研究"
-description_zh: >-
-  会计研究：面向中文社会科学期刊的学术投稿与评审技能，围绕会计研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究期刊匹配"
+description_zh: "判断会计稿件是否适合投中国会计学会主办的《会计研究》：覆盖财务会计、审计、管理会计、信息披露与公司治理、税收，强调资本市场档案式实证的识别策略、会计准则与制度细节和实务相关性，并说明与《金融研究》等刊物的落点差异及体例要求。"
 examples_zh:
-  - 使用会计研究处理此任务
-  - 帮我将会计研究应用到当前项目中
+  - "我的论文讲盈余质量和审计费用，投《会计研究》合适还是《金融研究》？"
+  - "帮我按《会计研究》的偏好补强会计准则细节和档案式实证的识别设计"
 ---
 
 # 《会计研究》投稿（accounting-research）

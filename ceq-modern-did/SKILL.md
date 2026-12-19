@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ceq modern did for this task
   - Help me apply ceq modern did to my current project
-name_zh: "CEQ 现代 DID"
-description_zh: >-
-  CEQ 现代 DID：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 现代 DID提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊现代 DID 合规"
+description_zh: "处理《经济学(季刊)》稿件中的交错处理或异质处理效应 DID：改用 Callaway–Sant'Anna、de Chaisemartin–D'Haultfœuille、Sun–Abraham 等现代估计量，替代裸双向固定效应，因为在交错时点下 TWFE 几乎必被拒。"
 examples_zh:
-  - 使用CEQ 现代 DID处理此任务
-  - 帮我将CEQ 现代 DID应用到当前项目中
+  - "我的交错 DID 只跑了 TWFE，怎么改成 Callaway–Sant'Anna 等现代估计量？"
+  - "审稿人提负权重和前置效应，帮我按 CEQ 的现代 DID 要求补检验"
 ---
 
 # 现代 DID 合规（ceq-modern-did）

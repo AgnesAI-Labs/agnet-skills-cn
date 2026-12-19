@@ -15,12 +15,11 @@ tags:
 examples:
   - Use revedres editor strategy for this task
   - Help me apply revedres editor strategy to my current project
-name_zh: "Revedres 编辑策略"
-description_zh: >-
-  Revedres 编辑策略：面向Review of Educational Research的学术投稿与评审技能，围绕Revedres 编辑策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RER 教育研究评论编辑策略"
+description_zh: "预判《教育研究评论》（RER）编辑和审稿人的期待，锤炼综述的整合性贡献与范围定位，并梳理可预期的审稿异议和与同类期刊的匹配取舍。"
 examples_zh:
-  - 使用Revedres 编辑策略处理此任务
-  - 帮我将Revedres 编辑策略应用到当前项目中
+  - "帮我把这篇 RER 综述的贡献讲清楚，别让编辑觉得只是合格总结"
+  - "投 RER 之前，帮我预演编辑会提哪些质疑，以及要不要改投其他教育期刊"
 ---
 
 # Editor & Reviewer Strategy (revedres-editor-strategy)

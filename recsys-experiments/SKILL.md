@@ -14,12 +14,11 @@ tags:
 examples:
   - Use recsys experiments for this task
   - Help me apply recsys experiments to my current project
-name_zh: "Recsys 实验"
-description_zh: >-
-  Recsys 实验：面向RecSys的学术投稿与评审技能，围绕Recsys 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 实验设计"
+description_zh: "设计或审查 ACM RecSys 论文的实验部分：覆盖时间划分、等预算基线调优、全量排序与采样指标、IPS/SNIPS/双稳健离线策略估计、A/B 测试、曝光与流行度偏差、多种子与方差报告，并把每条推荐效果声明对应到具体表格或实验证据。"
 examples_zh:
-  - 使用Recsys 实验处理此任务
-  - 帮我将Recsys 实验应用到当前项目中
+  - "帮我审查这篇 RecSys 投稿的实验，检查基线是否等预算调优、划分有没有泄漏"
+  - "离线排序涨点能说明问题吗？帮我按 RecSys 标准设计离在线评估和离线策略估计"
 ---
 
 # RecSys Experiments

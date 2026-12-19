@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jms writing style for this task
   - Help me apply jms writing style to my current project
-name_zh: "JMS 写作风格"
-description_zh: >-
-  JMS 写作风格：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志写作规范"
+description_zh: "润色《管理研究杂志》（JMS）稿件的文字与结构：让摘要和引言点明贡献、保持理论先行的叙事，并符合 Harvard 引用、英式/美式拼写一致、200 词摘要等刊物体例。"
 examples_zh:
-  - 使用JMS 写作风格处理此任务
-  - 帮我将JMS 写作风格应用到当前项目中
+  - "我的 JMS 摘要写的都是“本文考察了”，帮我改成直接说贡献的 200 词摘要"
+  - "帮我把这篇 JMS 稿件的引言压缩，尽快把理论和贡献亮出来"
 ---
 
 # Writing Style (jms-writing-style)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icde experiments for this task
   - Help me apply icde experiments to my current project
-name_zh: "ICDE 实验"
-description_zh: >-
-  ICDE 实验：面向ICDE的学术投稿与评审技能，围绕ICDE 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDE 实验设计"
+description_zh: "为数据工程论文设计和审查 ICDE 实验：工作负载真实性、调优后的基线、跨规模的曲线而非单点、带方差声明的吞吐与尾延迟、隔离机理的消融、成本亏损披露，以及能让偏重系统实现的委员会满意的硬件报告。"
 examples_zh:
-  - 使用ICDE 实验处理此任务
-  - 帮我将ICDE 实验应用到当前项目中
+  - "我的 ICDE 实验只报了一个规模下的吞吐，怎么补成跨规模曲线"
+  - "帮我把基线调参预算和尾延迟方差写进 ICDE 论文的实验章节"
 ---
 
 # ICDE Experiments

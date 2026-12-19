@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecopol replication package for this task
   - Help me apply ecopol replication package to my current project
-name_zh: "Ecopol 复现包"
-description_zh: >-
-  Ecopol 复现包：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策复现包"
+description_zh: "按 Economic Policy 的可获取与可复现标准整理数据、代码和验证材料：建立主脚本和清晰路径、为受限数据设计验证方案，并准备好编辑部或讨论人现场核查数字所需的材料。"
 examples_zh:
-  - 使用Ecopol 复现包处理此任务
-  - 帮我将Ecopol 复现包应用到当前项目中
+  - "帮我把这篇 EP 论文散落各处的代码和数据整理成可复现的包，写一份主脚本"
+  - "我的数据受版权保护不能公开，在 Economic Policy 的复现标准下怎么做验证方案？"
 ---
 
 # Replication Package (ecopol-replication-package)

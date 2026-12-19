@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nbr survey sem for this task
   - Help me apply nbr survey sem to my current project
-name_zh: "NBR Survey SEM 技能"
-description_zh: >-
-  NBR Survey SEM 技能：面向Nankai Business Review的学术投稿与评审技能，围绕NBR Survey SEM 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论问卷与结构方程模型"
+description_zh: "分析《南开管理评论》稿件的问卷数据：CFA 拟合指数门槛、Bootstrap 中介检验、调节与简单斜率、被调节的中介指数，以及嵌套数据的 ICC 判断和多层 HLM 建模。"
 examples_zh:
-  - 使用NBR Survey SEM 技能处理此任务
-  - 帮我将NBR Survey SEM 技能应用到当前项目中
+  - "问卷数据要跑被调节的中介，按《南开管理评论》要求怎么报 Bootstrap 和指数？"
+  - "跨层数据没做多层模型，帮我检查 ICC 并按该刊规范改 HLM"
 ---
 
 # 问卷-SEM 分析（nbr-survey-sem）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jama internal medicine for this task
   - Help me apply jama internal medicine to my current project
-name_zh: "JAMA Internal 医学"
-description_zh: >-
-  JAMA Internal 医学：面向临床医学期刊的学术投稿与评审技能，围绕JAMA Internal 医学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 内科学期刊匹配"
+description_zh: "评估成人内科学临床研究是否适合投向 JAMA Internal Medicine，涵盖栏目定位、临床证据与方法学严谨性门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
-  - 使用JAMA Internal 医学处理此任务
-  - 帮我将JAMA Internal 医学应用到当前项目中
+  - "我这篇成人慢病比较效果研究，帮我判断适不适合投 JAMA Internal Medicine"
+  - "对照 JAMA Internal Medicine 的方法学门槛，帮我评估稿件的桌拒风险"
 ---
 
 # JAMA Internal Medicine (jama-internal-medicine)

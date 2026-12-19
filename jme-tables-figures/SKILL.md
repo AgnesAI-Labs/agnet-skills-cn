@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jme tables figures for this task
   - Help me apply jme tables figures to my current project
-name_zh: "JME 表格与图表"
-description_zh: >-
-  JME 表格与图表：面向Journal of Monetary Economics的学术投稿与评审技能，围绕JME 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币经济学杂志图表制作"
+description_zh: "在 JME 严格的 40 页且图表合计不超过 10 个的限制下设计正文图表：脉冲响应图、方差分解、矩表，并决定哪些推到在线补充附录。"
 examples_zh:
-  - 使用JME 表格与图表处理此任务
-  - 帮我将JME 表格与图表应用到当前项目中
+  - "我的 JME 正文图表超 10 个了，帮我决定哪些留正文哪些移在线附录"
+  - "帮我重画脉冲响应图，补上置信带、变量标注和冲击说明"
 ---
 
 # Tables & Figures (jme-tables-figures)

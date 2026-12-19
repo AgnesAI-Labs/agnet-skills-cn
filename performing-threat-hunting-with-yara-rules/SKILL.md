@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing threat hunting with yara rules for this task
   - Help me apply performing threat hunting with yara rules to my current project
-name_zh: "执行威胁狩猎 YARA 规则"
-description_zh: >-
-  执行威胁狩猎 YARA 规则：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "YARA 规则威胁狩猎"
+description_zh: "用 YARA 模式匹配规则在文件系统、目录和内存转储中批量扫描恶意样本、可疑文件与失陷指标，涵盖规则编写、yara-python 调用以及与威胁情报源的结合。"
 examples_zh:
-  - 使用执行威胁狩猎 YARA 规则处理此任务
-  - 帮我将执行威胁狩猎 YARA 规则应用到当前项目中
+  - "用 yara-python 扫一下这个隔离目录里的可疑文件有没有命中已知家族"
+  - "帮我写一条 YARA 规则来匹配这批样本里出现的 C2 字符串"
 ---
 
 # Performing Threat Hunting with YARA Rules

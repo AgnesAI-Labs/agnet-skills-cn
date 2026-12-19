@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amj tables figures for this task
   - Help me apply amj tables figures to my current project
-name_zh: "AMJ 表格与图表"
-description_zh: >-
-  AMJ 表格与图表：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊图表制作"
+description_zh: "构建和清理 AMJ 稿件的图表，包括相关系数表、回归/SEM/HLM 结果表、理论模型图和交互效应图，并统一到 AOM 体例；不负责运行分析。"
 examples_zh:
-  - 使用AMJ 表格与图表处理此任务
-  - 帮我将AMJ 表格与图表应用到当前项目中
+  - "我的结果表太乱、小数位不一致，帮我按 AMJ 体例整理相关系数表和回归表"
+  - "交互效应只在正文里写了没画图，帮我出图并画理论模型图"
 ---
 
 # Tables & Figures (amj-tables-figures)

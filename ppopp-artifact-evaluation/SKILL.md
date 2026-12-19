@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ppopp artifact evaluation for this task
   - Help me apply ppopp artifact evaluation to my current project
-name_zh: "PPOPP 制品评估"
-description_zh: >-
-  PPOPP 制品评估：面向PPoPP的学术投稿与评审技能，围绕PPOPP 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 产物评估"
+description_zh: "为 PPoPP 录用后的 CGO 联合产物评估打包材料：按其特殊徽章政策（Functional 或 Reusable 加 Results Reproduced，不设 Results Replicated）、在评估者硬件上复现并行测量，并注意独立于最终版的截止日期。"
 examples_zh:
-  - 使用PPOPP 制品评估处理此任务
-  - 帮我将PPOPP 制品评估应用到当前项目中
+  - "PPoPP 产物评估要交什么，徽章怎么申请？帮我核对政策"
+  - "我的并行基准在别人的机器上复现不了，PPoPP 产物评估怎么准备？"
 ---
 
 # PPoPP Artifact Evaluation

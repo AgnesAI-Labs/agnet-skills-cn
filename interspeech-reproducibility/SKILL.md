@@ -14,12 +14,11 @@ tags:
 examples:
   - Use interspeech reproducibility for this task
   - Help me apply interspeech reproducibility to my current project
-name_zh: "Interspeech 可复现性"
-description_zh: >-
-  Interspeech 可复现性：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 可复现性"
+description_zh: "在四页篇幅内加固 INTERSPEECH 论文的可复现性：固定语料版本和官方划分，公开文本归一化与评分规则，记录 MOS 听测协议，报告随机种子和方差，让工具包配方可以重新运行。"
 examples_zh:
-  - 使用Interspeech 可复现性处理此任务
-  - 帮我将Interspeech 可复现性应用到当前项目中
+  - "两个实验室用同一模型 WER 差一个点，帮我检查 INTERSPEECH 论文的文本归一化和评分脚本"
+  - "INTERSPEECH 只有四页，MOS 听测协议和随机种子该怎么报告？"
 ---
 
 # INTERSPEECH Reproducibility

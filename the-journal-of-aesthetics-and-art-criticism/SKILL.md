@@ -16,12 +16,11 @@ tags:
 examples:
   - Use the journal of aesthetics and art criticism for this task
   - Help me apply the journal of aesthetics and art criticism to my current project
-name_zh: "期刊美学艺术 Criticism"
-description_zh: >-
-  期刊美学艺术 Criticism：面向英文人文期刊的学术投稿与评审技能，围绕期刊美学艺术 Criticism提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美学与艺术批评杂志期刊匹配"
+description_zh: "判断美学稿件是否适合投《美学与艺术批评杂志》（JAAC）：该刊是美国美学学会会刊，考察哲学论证力度、对反驳意见的处理、艺术批评与具体艺术哲学议题、行文体例与匿名评审要求，并提示常见拒稿理由。"
 examples_zh:
-  - 使用期刊美学艺术 Criticism处理此任务
-  - 帮我将期刊美学艺术 Criticism应用到当前项目中
+  - "这篇讨论审美经验和艺术价值的哲学论文适合投 JAAC 吗"
+  - "帮我按《美学与艺术批评杂志》的哲学论证标准检查这篇文章是否处理了反驳意见"
 ---
 
 # The Journal of Aesthetics and Art Criticism (the-journal-of-aesthetics-and-art-criticism)

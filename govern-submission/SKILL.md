@@ -14,12 +14,11 @@ tags:
 examples:
   - Use govern submission for this task
   - Help me apply govern submission to my current project
-name_zh: "治理投稿"
-description_zh: >-
-  治理投稿：面向Governance Journal的学术投稿与评审技能，围绕治理投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 投稿检查"
+description_zh: "在 Wiley 投稿系统提交 Governance 稿件前做最终核对：双盲匿名与单独标题页、正文不超过 9000 词、约 150 词摘要、数据可用性声明、ORCID 以及期刊范围自查，帮助避免格式退稿；不负责撰写内容。"
 examples_zh:
-  - 使用治理投稿处理此任务
-  - 帮我将治理投稿应用到当前项目中
+  - "明天要投 Governance，帮我检查匿名化、9000 字上限和摘要长度是否合规"
+  - "Wiley 系统提交 Governance 时，标题页和 Data Availability Statement 该怎么处理？"
 ---
 
 # Submission Preflight (govern-submission)

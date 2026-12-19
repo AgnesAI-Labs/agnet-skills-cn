@@ -14,12 +14,11 @@ tags:
 examples:
   - Use etp methods for this task
   - Help me apply etp methods to my current project
-name_zh: "ETP 方法"
-description_zh: >-
-  ETP 方法：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践研究设计"
+description_zh: "选择并辩护 ETP 稿件的研究方法：让设计匹配创业过程问题，处理创业进入的选择效应、生存者偏差、抽样框不清等新创企业特有难题，并权衡定性归纳、实验、档案面板或混合方法。"
 examples_zh:
-  - 使用ETP 方法处理此任务
-  - 帮我将ETP 方法应用到当前项目中
+  - "我的理论讲的是创业过程，但设计是横截面问卷，怎么调整或辩护？"
+  - "审稿人说我的样本有生存者偏差，研究设计上该怎么补救？"
 ---
 
 # Methods & Research Design (etp-methods)

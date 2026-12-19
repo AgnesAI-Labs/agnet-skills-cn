@@ -16,11 +16,10 @@ examples:
   - Use ase review process for this task
   - Help me apply ase review process to my current project
 name_zh: "ASE 审稿流程"
-description_zh: >-
-  ASE 审稿流程：面向ASE的学术投稿与评审技能，围绕ASE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ASE 研究轨道的评审机制：双匿名评审、审稿回复前的早期拒稿门槛、Accept/Major revision/Reject 结果、按预设标准评审的修订轮，以及它与 FSE、ICSE、ISSTA 评审流程的差异。"
 examples_zh:
-  - 使用ASE 审稿流程处理此任务
-  - 帮我将ASE 审稿流程应用到当前项目中
+  - "ASE 的早期拒稿门槛是怎么触发的，如何判断我的稿子会不会在 rebuttal 前被拒？"
+  - "ASE 的 Major Revision 轮和 ICSE 的周期有什么不同，修订时要准备什么？"
 ---
 
 # ASE Review Process

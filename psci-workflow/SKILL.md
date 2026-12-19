@@ -14,12 +14,11 @@ tags:
 examples:
   - Use psci workflow for this task
   - Help me apply psci workflow to my current project
-name_zh: "PSCI 工作流程"
-description_zh: >-
-  PSCI 工作流程：面向Psychological Science的学术投稿与评审技能，围绕PSCI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学项目流程"
+description_zh: "《心理科学》（Psychological Science）投稿的总调度：根据研究阶段和稿件类型（研究论文、注册报告第一/二阶段、基于已有数据的注册报告、评论文章）路由到相应子技能，并提醒该刊的紧字数格式与开放科学要求。只负责分发，不直接起草内容。"
 examples_zh:
-  - 使用PSCI 工作流程处理此任务
-  - 帮我将PSCI 工作流程应用到当前项目中
+  - "我刚开始准备一篇 Psychological Science 稿件，不确定该用哪个技能"
+  - "我手里有一封《心理科学》的决定信，接下来该走哪个流程"
 ---
 
 # Psychological Science Workflow Router (psci-workflow)

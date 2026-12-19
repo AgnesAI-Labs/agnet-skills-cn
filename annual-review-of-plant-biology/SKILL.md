@@ -16,12 +16,11 @@ tags:
 examples:
   - Use annual review of plant biology for this task
   - Help me apply annual review of plant biology to my current project
-name_zh: "Annual 评审植物生物"
-description_zh: >-
-  Annual 评审植物生物：面向农业与环境期刊的学术投稿与评审技能，围绕Annual 评审植物生物提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "植物生物学年评匹配"
+description_zh: "植物生物学综述提案是否适合只发邀稿的 Annual Review of Plant Biology？技能考查权威综合与平衡性的门槛、证据与平衡预期、体例、官方投稿复核及桌拒判断。"
 examples_zh:
-  - 使用Annual 评审植物生物处理此任务
-  - 帮我将Annual 评审植物生物应用到当前项目中
+  - "我想综述植物逆境信号转导，Annual Review of Plant Biology 该怎么投提案"
+  - "帮我判断这份植物生物学综述提案够不够该刊的权威性和全面性"
 ---
 
 # Annual Review of Plant Biology (annual-review-of-plant-biology)

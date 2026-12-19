@@ -15,12 +15,11 @@ tags:
 examples:
   - Use popl camera ready for this task
   - Help me apply popl camera ready to my current project
-name_zh: "POPL 终稿准备"
-description_zh: >-
-  POPL 终稿准备：面向POPL的学术投稿与评审技能，围绕POPL 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POPL 最终版准备"
+description_zh: "处理 POPL 有条件录用后的最终版：完成评审委员会必须批准的强制修改、为 PACMPL Issue POPL 去匿名、处理 ORCID、开放获取与 APC 等 ACM 流程、让论文与证明产物保持一致，并准备一月会议报告。"
 examples_zh:
-  - 使用POPL 终稿准备处理此任务
-  - 帮我将POPL 终稿准备应用到当前项目中
+  - "POPL 给了 conditional accept，帮我把委员会要求的修改逐条落实"
+  - "POPL camera-ready 要处理 PACMPL 的开放获取和 ORCID，还有一月报告怎么准备？"
 ---
 
 # POPL Camera-Ready and Conditional-Acceptance Revision

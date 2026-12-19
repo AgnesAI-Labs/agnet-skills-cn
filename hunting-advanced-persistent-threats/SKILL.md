@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting advanced persistent threats for this task
   - Help me apply hunting advanced persistent threats to my current project
-name_zh: "排查高级 Persistent 威胁"
-description_zh: >-
-  排查高级 Persistent 威胁：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "APT 高级持续威胁狩猎"
+description_zh: "假设驱动的主动威胁狩猎，围绕终端遥测、网络日志和内存痕迹检索，排查高级持续威胁（APT）活动，结合 MITRE ATT&CK、Velociraptor、osquery、Zeek 与 UEBA 告警验证已知 APT TTP 是否存在。"
 examples_zh:
-  - 使用排查高级 Persistent 威胁处理此任务
-  - 帮我将排查高级 Persistent 威胁应用到当前项目中
+  - "根据这份 APT29 情报，用 Velociraptor 和 osquery 在全网做一轮为期两周的狩猎"
+  - "UEBA 报了某个账号的异常登录行为，帮我按 ATT&CK TTP 排查是不是 APT 活动"
 ---
 # Hunting Advanced Persistent Threats
 

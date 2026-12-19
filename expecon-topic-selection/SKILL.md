@@ -15,12 +15,11 @@ tags:
 examples:
   - Use expecon topic selection for this task
   - Help me apply expecon topic selection to my current project
-name_zh: "Expecon 选题定位"
-description_zh: >-
-  Expecon 选题定位：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学选题定位"
+description_zh: "判断一个经济学问题是否适合以实验方法投 ExpEcon，以及应围绕哪组处理对照来构建：该刊以方法为先，要求设计本身能回答因果行为问题并教会领域新东西。"
 examples_zh:
-  - 使用Expecon 选题定位处理此任务
-  - 帮我将Expecon 选题定位应用到当前项目中
+  - "我有个慈善捐赠的问题，用实验做适合投 Experimental Economics 吗？"
+  - "这个选题该设计成 pre-registration 还是 Registered Report？"
 ---
 
 # Topic Selection (expecon-topic-selection)

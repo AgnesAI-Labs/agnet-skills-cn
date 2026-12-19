@@ -15,11 +15,10 @@ examples:
   - Use icalp writing style for this task
   - Help me apply icalp writing style to my current project
 name_zh: "ICALP 写作风格"
-description_zh: >-
-  ICALP 写作风格：面向ICALP的学术投稿与评审技能，围绕ICALP 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "塑造 ICALP 理论论文的表述：先固定模型再陈述定理，首页给出清晰可读的定理陈述及相对已有界的改进，让标题页后前十页撑起论证、完整证明随后放入无页数限制的全版本，达到 Track A/B 审稿人的正确性与清晰度标准。"
 examples_zh:
-  - 使用ICALP 写作风格处理此任务
-  - 帮我将ICALP 写作风格应用到当前项目中
+  - "帮我重写 ICALP 论文第一页，把模型、定理和对已有界的改进说清楚"
+  - "ICALP 审稿人嫌我的定理陈述太难读，帮我改写前几页的 exposition"
 ---
 
 # ICALP Writing Style

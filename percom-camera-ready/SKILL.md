@@ -15,12 +15,11 @@ tags:
 examples:
   - Use percom camera ready for this task
   - Help me apply percom camera ready to my current project
-name_zh: "Percom 终稿准备"
-description_zh: >-
-  Percom 终稿准备：面向PerCom的学术投稿与评审技能，围绕Percom 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 最终版准备"
+description_zh: "准备 IEEE PerCom 录用论文的 IEEE Xplore 最终版：去除匿名、套用 IEEEtran compsocconf 模板并核对页数，完成 PDF eXpress、eCopyright、ORCID 与索引词等元数据，在不扩范围的前提下落实审稿修改并固化数据集链接。"
 examples_zh:
-  - 使用Percom 终稿准备处理此任务
-  - 帮我将Percom 终稿准备应用到当前项目中
+  - "我的 PerCom 论文录用了，帮我检查 camera-ready 的模板、页数和 Xplore 元数据"
+  - "帮我整理 PerCom 最终版要交的 PDF eXpress、版权表和数据集链接"
 ---
 
 # PerCom Camera Ready

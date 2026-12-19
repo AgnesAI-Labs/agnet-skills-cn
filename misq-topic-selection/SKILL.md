@@ -16,11 +16,10 @@ examples:
   - Use misq topic selection for this task
   - Help me apply misq topic selection to my current project
 name_zh: "MISQ 选题定位"
-description_zh: >-
-  MISQ 选题定位：面向MIS Quarterly的学术投稿与评审技能，围绕MISQ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在收集数据或构建系统之前，检验研究问题是不是真正的信息系统问题，指出它属于行为、设计科学、信息经济学还是组织研究传统，并据此选出匹配的稿件类别（Research Article、Research Note 等）。"
 examples_zh:
-  - 使用MISQ 选题定位处理此任务
-  - 帮我将MISQ 选题定位应用到当前项目中
+  - "我这个关于平台定价的题目算不算 MISQ 眼里的 IS 问题？"
+  - "帮我判断这个选题该走 MISQ 的行为学传统还是设计科学传统，投哪类稿件"
 ---
 
 # Topic Selection & Genre Fit (misq-topic-selection)

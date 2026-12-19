@@ -16,12 +16,11 @@ tags:
 examples:
   - Use recovering deleted files with photorec for this task
   - Help me apply recovering deleted files with photorec to my current project
-name_zh: "Recovering Deleted 文件 Photorec"
-description_zh: >-
-  Recovering Deleted 文件 Photorec：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "PhotoRec 删除文件恢复"
+description_zh: "用基于文件签名的 PhotoRec 从磁盘镜像、U 盘和内存卡中恢复已删除或丢失的文件，即使文件系统损坏或被格式化也能工作，适用于取证证据恢复和误删数据抢救。"
 examples_zh:
-  - 使用Recovering Deleted 文件 Photorec处理此任务
-  - 帮我将Recovering Deleted 文件 Photorec应用到当前项目中
+  - "这个 U 盘被格式化了，用 PhotoRec 把里面的照片和文档恢复出来"
+  - "用 photorec 从这份损坏的磁盘镜像里恢复能识别的文件类型"
 ---
 
 # Recovering Deleted Files with PhotoRec

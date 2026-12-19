@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pods workflow for this task
   - Help me apply pods workflow to my current project
-name_zh: "PODS 工作流程"
-description_zh: >-
-  PODS 工作流程：面向PODS的学术投稿与评审技能，围绕PODS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODS 项目流程"
+description_zh: "规划 ACM PODS 投稿项目时间线：一年多轮投稿周期中从期刊匹配、EasyChair 摘要与全文截止、48 小时审稿回复、录用/修改决定与 shepherd 修改轮、PACMMOD 出版、arXiv 完整版到会议报告，并给出理论论文的倒排安排。"
 examples_zh:
-  - 使用PODS 工作流程处理此任务
-  - 帮我将PODS 工作流程应用到当前项目中
+  - "帮我按 PODS 一年的多个投稿周期挑一个并倒排时间表"
+  - "PODS 收到修改决定后到 PACMMOD 出版还有哪些节点？"
 ---
 
 # PODS Workflow

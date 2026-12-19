@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pmla citation and style for this task
   - Help me apply pmla citation and style to my current project
-name_zh: "PMLA 引用与风格"
-description_zh: >-
-  PMLA 引用与风格：面向PMLA的学术投稿与评审技能，围绕PMLA 引用与风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PMLA 引用与 MLA 格式"
+description_zh: "按 MLA 最新版手册为 PMLA 论文处理引用格式：文内括号引用与基于核心元素模板的 Works Cited 列表，以及引文、翻译和论述性注释的规范，因为 PMLA 要求使用最新的 MLA Handbook。"
 examples_zh:
-  - 使用PMLA 引用与风格处理此任务
-  - 帮我将PMLA 引用与风格应用到当前项目中
+  - "帮我把 PMLA 论文的引文改成最新 MLA 格式并整理 Works Cited"
+  - "检查我的 PMLA 稿件里的括号引用、翻译和注释是否符合 MLA 规范"
 ---
 
 # Citation & MLA Style (pmla-citation-and-style)

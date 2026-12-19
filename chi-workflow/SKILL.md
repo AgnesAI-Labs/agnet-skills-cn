@@ -14,12 +14,11 @@ tags:
 examples:
   - Use chi workflow for this task
   - Help me apply chi workflow to my current project
-name_zh: "CHI 工作流程"
-description_zh: >-
-  CHI 工作流程：面向CHI的学术投稿与评审技能，围绕CHI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 项目流程"
+description_zh: "端到端规划 ACM CHI 投稿周期：唯一的九月截止、两轮评审加四周大修窗口、十二月决定、TAPS 与 publication-ready 链路以及五月会议，并为每个阶段分配负责人和风险缓冲。"
 examples_zh:
-  - 使用CHI 工作流程处理此任务
-  - 帮我将CHI 工作流程应用到当前项目中
+  - "帮我从九月截稿倒排一个完整的 ACM CHI 投稿时间表"
+  - "CHI 的大修窗口只有四周，怎么给修订和最终版准备留缓冲？"
 ---
 
 # CHI Workflow

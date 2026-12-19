@@ -16,11 +16,10 @@ examples:
   - Use nsdi related work for this task
   - Help me apply nsdi related work to my current project
 name_zh: "NSDI 相关工作"
-description_zh: >-
-  NSDI 相关工作：面向NSDI的学术投稿与评审技能，围绕NSDI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 NSDI 投稿定位到网络系统文献中：覆盖 NSDI/SIGCOMM/OSDI/SOSP、当前届两批录用论文、IMC 测量与部署经验研究，用 dblp 和 USENIX 开放获取论文集核对出处，并处理双盲下的自引用与同期投稿。重点是说明相较已有系统，这项设计多做到了什么。"
 examples_zh:
-  - 使用NSDI 相关工作处理此任务
-  - 帮我将NSDI 相关工作应用到当前项目中
+  - "帮我重写 NSDI 论文的相关工作，补齐 SIGCOMM 和 OSDI 里的直接竞争者"
+  - "双盲评审下我该怎么引用自己的 NSDI 前作并说明差异？"
 ---
 
 # NSDI Related Work

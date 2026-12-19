@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting credential stuffing attacks for this task
   - Help me apply hunting credential stuffing attacks to my current project
-name_zh: "排查凭据 Stuffing 攻击"
-description_zh: >-
-  排查凭据 Stuffing 攻击：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "撞库攻击狩猎检测"
+description_zh: "通过分析认证日志中的登录速率异常、ASN 多样性、密码喷洒模式与失败登录地理分布，统计识别撞库攻击（credential stuffing），用于账号接管调查或在 Splunk 等日志平台构建检测规则。"
 examples_zh:
-  - 使用排查凭据 Stuffing 攻击处理此任务
-  - 帮我将排查凭据 Stuffing 攻击应用到当前项目中
+  - "分析这批登录日志里的登录频率和 ASN 分布，判断是不是撞库"
+  - "给我写一个 Splunk 查询，检测同一 IP 段对多个账号的密码喷洒行为"
 ---
 
 # Hunting Credential Stuffing Attacks

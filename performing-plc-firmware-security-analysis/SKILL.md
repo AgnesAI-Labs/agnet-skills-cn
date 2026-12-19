@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing plc firmware security analysis for this task
   - Help me apply performing plc firmware security analysis to my current project
-name_zh: "执行 PLC 固件安全分析"
-description_zh: >-
-  执行 PLC 固件安全分析：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "PLC 固件安全分析"
+description_zh: "分析西门子 S7、Allen-Bradley、施耐德 Modicon 等 PLC 固件中的硬编码凭据、不安全升级机制、后门函数、内存破坏和未文档化调试接口，包含固件提取、静态与仿真动态分析及基线比对。"
 examples_zh:
-  - 使用执行 PLC 固件安全分析处理此任务
-  - 帮我将执行 PLC 固件安全分析应用到当前项目中
+  - "提取这台 Siemens S7 PLC 的固件，分析有没有硬编码凭据和未文档化调试接口"
+  - "把这个 PLC 固件与已知良好基线比对，检查是否被篡改"
 ---
 
 # Performing PLC Firmware Security Analysis

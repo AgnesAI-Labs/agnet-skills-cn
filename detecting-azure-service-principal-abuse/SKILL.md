@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting azure service principal abuse for this task
   - Help me apply detecting azure service principal abuse to my current project
-name_zh: "检测 Azure 服务 Principal 滥用"
-description_zh: >-
-  检测 Azure 服务 Principal 滥用：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Azure 服务主体滥用检测"
+description_zh: "针对 Entra ID 的 Azure AD 审计日志和登录日志编写 Sentinel/Splunk KQL 检测规则，捕获为服务主体添加凭据、分配特权角色、绕过管理员同意和服务主体枚举等滥用行为。"
 examples_zh:
-  - 使用检测 Azure 服务 Principal 滥用处理此任务
-  - 帮我将检测 Azure 服务 Principal 滥用应用到当前项目中
+  - "写一条 Sentinel KQL 规则，检测有人在服务主体上添加新凭据"
+  - "排查最近有哪些服务主体被分配了高权限角色"
 ---
 
 # Detecting Azure Service Principal Abuse

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mlsys artifact evaluation for this task
   - Help me apply mlsys artifact evaluation to my current project
-name_zh: "MLSYS 制品评估"
-description_zh: >-
-  MLSYS 制品评估：面向MLSys的学术投稿与评审技能，围绕MLSYS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 产物评估"
+description_zh: "录用后打包 MLSys 论文的代码、配置和测量脚本参加产物评估，瞄准 Availability、Functional、Reproducible 三枚徽章，撰写 Artifact Appendix，为评审拿不到硬件的实验设计替代路径，并匿名回答评估人提问。"
 examples_zh:
-  - 使用MLSYS 制品评估处理此任务
-  - 帮我将MLSYS 制品评估应用到当前项目中
+  - "MLSys 录用了，帮我按 Artifact Appendix 要求打包代码和脚本去冲三枚徽章"
+  - "评估人没有我们用的那种 GPU，帮我设计一条不依赖特定硬件的复现路径"
 ---
 
 # MLSys Artifact Evaluation

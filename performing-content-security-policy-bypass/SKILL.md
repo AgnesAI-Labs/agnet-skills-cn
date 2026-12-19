@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing content security policy bypass for this task
   - Help me apply performing content security policy bypass to my current project
-name_zh: "执行 Content 安全策略绕过"
-description_zh: >-
-  执行 Content 安全策略绕过：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CSP 策略绕过"
+description_zh: "分析站点的 CSP 响应头，利用 unsafe-inline/unsafe-eval、白名单 JSONP 端点、base-uri 与 form-action 缺口及 nonce/hash 弱点绕过限制，在 XSS 被拦截时完成脚本执行与数据外带，适用于 Web 渗透测试与 CSP 配置审计。"
 examples_zh:
-  - 使用执行 Content 安全策略绕过处理此任务
-  - 帮我将执行 Content 安全策略绕过应用到当前项目中
+  - "这个站点的 XSS 被 CSP 拦住了，帮我找绕过方式并尝试外带数据"
+  - "审计一下目标应用的 CSP 响应头有哪些可利用的缺口"
 ---
 
 # Performing Content Security Policy Bypass

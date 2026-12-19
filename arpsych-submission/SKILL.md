@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arpsych submission for this task
   - Help me apply arpsych submission to my current project
-name_zh: "Arpsych 投稿"
-description_zh: >-
-  Arpsych 投稿：面向Annual Review of Psychology的学术投稿与评审技能，围绕Arpsych 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学年度评论交付检查"
+description_zh: "通过 Annual Reviews 制作系统交付《心理学年度评论》约稿综述前的最终检查：披露声明、参考文献与格式合规、图件授权、篇幅，以及任何嵌入元分析的透明性要求。"
 examples_zh:
-  - 使用Arpsych 投稿处理此任务
-  - 帮我将Arpsych 投稿应用到当前项目中
+  - "心理学年度评论综述要交付了，帮我按 Annual Reviews 要求检查声明、文献和图片授权"
+  - "我的综述里有一个元分析，交付前需要准备哪些透明性材料？"
 ---
 
 # Delivery Preflight (arpsych-submission)

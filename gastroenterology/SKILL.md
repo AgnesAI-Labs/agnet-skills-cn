@@ -13,12 +13,11 @@ tags:
 examples:
   - Use gastroenterology for this task
   - Help me apply gastroenterology to my current project
-name_zh: "Gastroenterology 技能"
-description_zh: >-
-  Gastroenterology 技能：面向英文学术期刊的学术投稿与评审技能，围绕Gastroenterology 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "胃肠病学期刊匹配"
+description_zh: "消化道与肝病学稿件投美国胃肠病学会旗舰刊 Gastroenterology 前的契合评估：该刊同时看重机制性基础与转化科学以及临床试验，技能覆盖其定位、证据门槛、行文体例与投稿前核查。"
 examples_zh:
-  - 使用Gastroenterology 技能处理此任务
-  - 帮我将Gastroenterology 技能应用到当前项目中
+  - "我的肠道菌群机制研究适合投 Gastroenterology 吗？"
+  - "帮我对照 Gastroenterology 的要求检查这篇肝病临床论文的定位"
 ---
 
 # Gastroenterology (gastroenterology)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sports and science for this task
   - Help me apply sports and science to my current project
-name_zh: "体育科学"
-description_zh: >-
-  体育科学：面向Chinese Sport Science Journal的学术投稿与评审技能，围绕体育科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "体育与科学投稿定位"
+description_zh: "评估体育学稿件是否契合江苏省体育科学研究所主办的《体育与科学》：该刊重思辨性、跨学科、理论批判与方法论反思，欢迎学术对话、概念与理论批判、问题与方法论辩，常规问卷实证和应用训练稿偏弱。"
 examples_zh:
-  - 使用体育科学处理此任务
-  - 帮我将体育科学应用到当前项目中
+  - "我这篇体育概念反思的文章适合投《体育与科学》吗"
+  - "帮我按《体育与科学》的思辨理论取向改写论文的问题和论证"
 ---
 
 # 《体育与科学》投稿（sports-and-science）

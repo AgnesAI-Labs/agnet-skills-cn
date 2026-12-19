@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vis review process for this task
   - Help me apply vis review process to my current project
-name_zh: "VIS 审稿流程"
-description_zh: >-
-  VIS 审稿流程：面向VIS的学术投稿与评审技能，围绕VIS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 审稿流程"
+description_zh: "解释 IEEE VIS 全文如何被评审：镜像 IEEE TVCG 的两阶段评审、主审/副审/外部审稿人（及可选初级审稿人）的角色、经由领域论文主席的六大领域分流、有条件录用的第二轮，以及这种期刊化流程与单轮会议及 CHI/CVPR 的差别。"
 examples_zh:
-  - 使用VIS 审稿流程处理此任务
-  - 帮我将VIS 审稿流程应用到当前项目中
+  - "IEEE VIS 的两阶段评审是怎么走的，拿到 conditional accept 后还要做什么？"
+  - "VIS 审稿里的 primary、secondary 和 external reviewer 分别起什么作用？"
 ---
 
 # VIS Review Process

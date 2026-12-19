@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mgsci literature positioning for this task
   - Help me apply mgsci literature positioning to my current project
-name_zh: "MGSCI 文献定位"
-description_zh: >-
-  MGSCI 文献定位：面向Management Science的学术投稿与评审技能，围绕MGSCI 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学文献定位"
+description_zh: "将 Management Science 稿件放进对应学系的学术对话，引用解析与实证经典文献并采用作者-年份体例，让跨学系贡献可被学系编辑看懂，避免只指出研究空白。"
 examples_zh:
-  - 使用MGSCI 文献定位处理此任务
-  - 帮我将MGSCI 文献定位应用到当前项目中
+  - "我的引言只是在指出没人研究过，帮我重写成加入学系学术对话的定位"
+  - "帮我查这篇运营管理论文漏掉了哪些该学系的经典文献"
 ---
 
 # Literature Positioning (mgsci-literature-positioning)

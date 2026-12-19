@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ase artifact evaluation for this task
   - Help me apply ase artifact evaluation to my current project
-name_zh: "ASE 制品评估"
-description_zh: >-
-  ASE 制品评估：面向ASE的学术投稿与评审技能，围绕ASE 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASE 产物评估"
+description_zh: "为已录用的 ASE 论文准备产物评估：把工具和数据打包成 ACM 的 Artifacts Available 与 Artifacts Reusable 徽章，按评估轨独立截止时间提交，并让徽章显示在 IEEE Xplore 与 ACM 数字图书馆的论文首页；需存入带 DOI 的公共归档库。"
 examples_zh:
-  - 使用ASE 制品评估处理此任务
-  - 帮我将ASE 制品评估应用到当前项目中
+  - "我的 ASE 论文录用了，帮我准备产物评估要用的 Zenodo DOI 和可复用说明文档"
+  - "ASE 的 Artifacts Available 和 Artifacts Reusable 徽章各有什么要求，怎么安排提交？"
 ---
 
 # ASE Artifact Evaluation

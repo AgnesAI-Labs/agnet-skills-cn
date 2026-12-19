@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting bluetooth low energy attacks for this task
   - Help me apply detecting bluetooth low energy attacks to my current project
-name_zh: "检测蓝牙 LOW 能源攻击"
-description_zh: >-
-  检测蓝牙 LOW 能源攻击：无线安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "低功耗蓝牙攻击检测"
+description_zh: "针对嗅探、重放攻击、GATT 枚举滥用和中间人拦截等 BLE 攻击进行分析，使用 Ubertooth One、nRF52840 抓包、bleak 枚举 GATT 服务、crackle 破解 BLE 加密，适用于物联网设备安全评估和授权渗透测试。"
 examples_zh:
-  - 使用检测蓝牙 LOW 能源攻击处理此任务
-  - 帮我将检测蓝牙 LOW 能源攻击应用到当前项目中
+  - "用 Ubertooth 抓包分析周边 BLE 设备是否存在重放攻击"
+  - "枚举这个智能手环的 GATT 服务并检查配对加密强度"
 ---
 # Detecting Bluetooth Low Energy Attacks
 

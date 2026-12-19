@@ -15,12 +15,11 @@ tags:
 examples:
   - Use corl review process for this task
   - Help me apply corl review process to my current project
-name_zh: "CORL 审稿流程"
-description_zh: >-
-  CORL 审稿流程：面向CoRL的学术投稿与评审技能，围绕CORL 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 审稿流程"
+description_zh: "解释 CoRL 的评审机制：OpenReview 双匿名流程、审稿人/AC/SAC 层级、以 weak accept 为录用门槛的评分规则、审稿回复前的首轮拒稿闸、审稿人与 AC 讨论窗口、决定会议，以及录用后公开评审意见。"
 examples_zh:
-  - 使用CORL 审稿流程处理此任务
-  - 帮我将CORL 审稿流程应用到当前项目中
+  - "CoRL 的首轮拒稿闸是怎么运作的，我的论文会被筛掉吗？"
+  - "帮我理解 CoRL 的 OpenReview 评分和 weak accept 门槛"
 ---
 
 # CoRL Review Process

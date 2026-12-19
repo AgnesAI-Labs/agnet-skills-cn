@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature reviews materials for this task
   - Help me apply nature reviews materials to my current project
-name_zh: "自然评论材料"
-description_zh: >-
-  自然评论材料：面向英文学术期刊的学术投稿与评审技能，围绕自然评论材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然综述·材料》期刊匹配"
+description_zh: "材料科学综述提案能否投 Nature Reviews Materials：该刊内容由编辑约稿和共同开发、不发原创研究，要求提炼统一设计原理、权衡不同路线，并用原创图示向子领域外的科学家讲清领域现状。"
 examples_zh:
-  - 使用自然评论材料处理此任务
-  - 帮我将自然评论材料应用到当前项目中
+  - "我想给 Nature Reviews Materials 提一个柔性电子综述选题，够格吗？"
+  - "按该刊标准评估这篇能源材料综述的框架和图示规划"
 ---
 
 # Nature Reviews Materials (nature-reviews-materials)

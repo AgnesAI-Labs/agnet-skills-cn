@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nsdi camera ready for this task
   - Help me apply nsdi camera ready to my current project
-name_zh: "NSDI 终稿准备"
-description_zh: >-
-  NSDI 终稿准备：面向NSDI的学术投稿与评审技能，围绕NSDI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NSDI 最终版准备"
+description_zh: "NSDI 录用后的工作不止排版：在同一 12 页上限内解除匿名、赶上最终论文截止日期（同时关系 Community Award 资格）、指定报告人、完成版权授权，并在 USENIX 开放获取论文集发布，衔接五月研讨会安排。"
 examples_zh:
-  - 使用NSDI 终稿准备处理此任务
-  - 帮我将NSDI 终稿准备应用到当前项目中
+  - "NSDI 论文中了，camera-ready 要解匿、指定 presenter，还有什么截止日期？"
+  - "帮我核对 NSDI 最终论文的页数、字体和版权表格要求"
 ---
 
 # NSDI Camera-Ready

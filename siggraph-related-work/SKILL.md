@@ -15,12 +15,11 @@ tags:
 examples:
   - Use siggraph related work for this task
   - Help me apply siggraph related work to my current project
-name_zh: "Siggraph 相关工作"
-description_zh: >-
-  Siggraph 相关工作：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 相关工作"
+description_zh: "撰写或审查 SIGGRAPH / TOG 论文的相关工作定位，覆盖渲染、几何、动画、仿真、成像、制造与图形学习等脉络，以能力增量对比最强前人方法，并正确归属 SIGGRAPH、TOG、Eurographics 等场所。"
 examples_zh:
-  - 使用Siggraph 相关工作处理此任务
-  - 帮我将Siggraph 相关工作应用到当前项目中
+  - "这篇图形学论文怎么定位到渲染和几何方向的文献脉络？"
+  - "帮我核对 SIGGRAPH、TOG 和 Eurographics 的引用归属"
 ---
 
 # SIGGRAPH Related Work

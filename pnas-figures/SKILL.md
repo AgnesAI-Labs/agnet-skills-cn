@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnas figures for this task
   - Help me apply pnas figures to my current project
-name_zh: "PNAS 图表"
-description_zh: >-
-  PNAS 图表：面向PNAS的学术投稿与评审技能，围绕PNAS 图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS 图表制作"
+description_zh: "定稿 PNAS 的图表呈现：按约 9、11.4、18 厘米栏宽设计，保证最小字号可读，展示原始数据点和 n 及误差棒定义，提供比例尺，使用色盲友好配色，并核对图例结构与图像完整性。"
 examples_zh:
-  - 使用PNAS 图表处理此任务
-  - 帮我将PNAS 图表应用到当前项目中
+  - "帮我按 PNAS 的栏宽和字体要求检查所有图表的可读性"
+  - "我的 PNAS 柱状图没画数据点和误差棒定义，帮我改成符合规范的图"
 ---
 
 # Display Items (pnas-figures)

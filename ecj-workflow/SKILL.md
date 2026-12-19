@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecj workflow for this task
   - Help me apply ecj workflow to my current project
-name_zh: "ECJ 工作流程"
-description_zh: >-
-  ECJ 工作流程：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志项目流程"
+description_zh: "The Economic Journal 投稿各阶段的总路由：根据当前进度告诉你该调用哪个 ecj-* 子技能，覆盖从选题、识别、稳健性到投稿回复的完整稿件流程。"
 examples_zh:
-  - 使用ECJ 工作流程处理此任务
-  - 帮我将ECJ 工作流程应用到当前项目中
+  - "我刚开始构思一篇要投 The Economic Journal 的论文，现在该用哪个子技能？"
+  - "我的 EJ 稿件识别和理论都做完了，下一步按流程该做稳健性还是审稿人预演？"
 ---
 
 # EJ Workflow Router (ecj-workflow)

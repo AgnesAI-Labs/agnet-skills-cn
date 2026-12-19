@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigcomm artifact evaluation for this task
   - Help me apply sigcomm artifact evaluation to my current project
-name_zh: "Sigcomm 制品评估"
-description_zh: >-
-  Sigcomm 制品评估：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 产物评估"
+description_zh: "为 ACM SIGCOMM 论文整理代码、轨迹、拓扑和配置送交产物评估委员会，以 Available 与 Evaluated Functional 等 ACM 徽章校准主张，构建缩尺拓扑与轨迹替代，让审稿人能重建网络测试床结果。"
 examples_zh:
-  - 使用Sigcomm 制品评估处理此任务
-  - 帮我将Sigcomm 制品评估应用到当前项目中
+  - "帮我把 SIGCOMM 论文的代码和轨迹整理成可评估产物"
+  - "我不想承诺 Results Reproduced，SIGCOMM 产物该选哪个徽章？"
 ---
 
 # SIGCOMM Artifact Evaluation

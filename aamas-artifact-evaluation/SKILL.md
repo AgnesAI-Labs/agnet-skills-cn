@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aamas artifact evaluation for this task
   - Help me apply aamas artifact evaluation to my current project
-name_zh: "AAMAS 制品评估"
-description_zh: >-
-  AAMAS 制品评估：面向AAMAS的学术投稿与评审技能，围绕AAMAS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAMAS 产物评估"
+description_zh: "为 AAMAS 多智能体论文打包匿名补充证据或公开产物：博弈/环境定义、对手与种群设置、随机种子、收益日志和复现说明，让博弈论与多智能体强化学习审稿人能检查并重跑交互实验。"
 examples_zh:
-  - 使用AAMAS 制品评估处理此任务
-  - 帮我将AAMAS 制品评估应用到当前项目中
+  - "帮我整理 AAMAS 补充材料，把博弈定义、对手种群和种子都包含进去"
+  - "AAMAS 审稿人要复现多智能体交互实验，匿名产物包该怎么组织？"
 ---
 
 # AAMAS Artifact Evaluation

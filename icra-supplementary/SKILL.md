@@ -15,11 +15,10 @@ examples:
   - Use icra supplementary for this task
   - Help me apply icra supplementary to my current project
 name_zh: "ICRA 补充材料"
-description_zh: >-
-  ICRA 补充材料：面向ICRA的学术投稿与评审技能，围绕ICRA 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "规划 ICRA 的补充材料，这里主要指视频附件：180 秒、20 MB、在固定 PaperPlaza 窗口提交，以及外部代码链接；涵盖分镜脚本、展示失败案例、视频素材匿名化，以及哪些内容绝不能只放在 6+2 页 PDF 之外。"
 examples_zh:
-  - 使用ICRA 补充材料处理此任务
-  - 帮我将ICRA 补充材料应用到当前项目中
+  - "帮我把 ICRA 的视频附件做成 180 秒以内的脚本，既要展示成功也要展示失败案例"
+  - "ICRA 没有附录上传，我的关键实验数据该放正文还是放外部代码链接"
 ---
 
 # ICRA Supplementary

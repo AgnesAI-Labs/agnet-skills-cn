@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icra author response for this task
   - Help me apply icra author response to my current project
-name_zh: "ICRA 作者回复"
-description_zh: >-
-  ICRA 作者回复：面向ICRA的学术投稿与评审技能，围绕ICRA 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICRA 审稿回复"
+description_zh: "在 ICRA 实际存在的渠道里回应评审：经典 ICRA 没有 rebuttal，审稿意见与一月决定同时到达，因此作者回应体现在录用后的最终版修订、走 RA-L 期刊路径时的 revise-and-resubmit 回复信，以及被拒后改投 IROS 或 RA-L 的重投说明。"
 examples_zh:
-  - 使用ICRA 作者回复处理此任务
-  - 帮我将ICRA 作者回复应用到当前项目中
+  - "ICRA 没有 rebuttal，录用后审稿人提的意见我该怎么在最终版里逐条改"
+  - "ICRA 被拒了，帮我写一份改投 IROS 或 RA-L 的重投说明"
 ---
 
 # ICRA Author Response

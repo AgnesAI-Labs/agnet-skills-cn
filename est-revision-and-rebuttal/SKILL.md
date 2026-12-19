@@ -15,12 +15,11 @@ tags:
 examples:
   - Use est revision and rebuttal for this task
   - Help me apply est revision and rebuttal to my current project
-name_zh: "EST 修订与回复"
-description_zh: >-
-  EST 修订与回复：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境科学与技术审稿回复"
+description_zh: "针对 ES&T 的修改决定撰写回复信并规划修订，逐条回应三位外审常提的 QA/QC、质量平衡、对照实验和环境意义问题，以证据让审稿人和编辑信服。"
 examples_zh:
-  - 使用EST 修订与回复处理此任务
-  - 帮我将EST 修订与回复应用到当前项目中
+  - "收到 ES&T 大修意见，帮我列一份逐条回复信的框架"
+  - "审稿人要求补做 QA/QC 和空白对照，回复信里怎么说明？"
 ---
 
 # Revision & Rebuttal (est-revision-and-rebuttal)

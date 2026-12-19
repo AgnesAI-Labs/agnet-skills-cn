@@ -15,12 +15,11 @@ tags:
 examples:
   - Use molcell star methods for this task
   - Help me apply molcell star methods to my current project
-name_zh: "Molcell STAR 方法"
-description_zh: >-
-  Molcell STAR 方法：面向Molecular CELL的学术投稿与评审技能，围绕Molcell STAR 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》 STAR 方法"
+description_zh: "编写 Molecular Cell 强制的 STAR Methods：按规定顺序整理 Key Resources Table、Resource Availability 各子节、实验模型与受试者详情、方法详情以及定量与统计分析，并补全试剂标识、RRID 和货号以满足审稿人对可追溯性的要求。"
 examples_zh:
-  - 使用Molcell STAR 方法处理此任务
-  - 帮我将Molcell STAR 方法应用到当前项目中
+  - "Molecular Cell 要求 STAR Methods，帮我把自由文本的方法改写成 Key Resources Table 加各子节"
+  - "我的试剂表缺 RRID 和货号，帮我补齐 Molecular Cell 要求的 STAR Methods 清单"
 ---
 
 # STAR Methods (molcell-star-methods)

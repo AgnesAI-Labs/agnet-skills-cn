@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hrm workflow for this task
   - Help me apply hrm workflow to my current project
-name_zh: "HRM 工作流程"
-description_zh: >-
-  HRM 工作流程：面向Human Resource Management的学术投稿与评审技能，围绕HRM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理项目流程"
+description_zh: "Human Resource Management 稿件的流程路由：判断当前该调用哪个 hrm- 子技能，并从选题定位、理论构建、研究设计、数据分析、图表、写作到审稿回复安排先后顺序。"
 examples_zh:
-  - 使用HRM 工作流程处理此任务
-  - 帮我将HRM 工作流程应用到当前项目中
+  - "我这篇 HRM 稿子刚开始选题，接下来按什么顺序推进，该先用哪个技能？"
+  - "Human Resource Management 投稿全流程有哪些阶段，帮我排一下各阶段该用的子技能"
 ---
 
 # HRM Workflow Router (hrm-workflow)

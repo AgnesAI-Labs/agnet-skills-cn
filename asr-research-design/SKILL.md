@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asr research design for this task
   - Help me apply asr research design to my current project
-name_zh: "ASR 研究设计"
-description_zh: >-
-  ASR 研究设计：面向American Sociological Review的学术投稿与评审技能，围绕ASR 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论研究设计"
+description_zh: "为 American Sociological Review 稿件论证研究设计，覆盖定量与人口研究的因果识别、比较历史的案例选择、民族志的田野与报道人逻辑以及网络和计算设计，按各自传统标准加强可信度。"
 examples_zh:
-  - 使用ASR 研究设计处理此任务
-  - 帮我将ASR 研究设计应用到当前项目中
+  - "ASR 审稿人质疑我的因果识别，定量设计部分怎么补强？"
+  - "帮我为 ASR 的比较历史论文论证案例选择和比较逻辑"
 ---
 
 # Research Design (asr-research-design)

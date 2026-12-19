@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icra submission for this task
   - Help me apply icra submission to my current project
-name_zh: "ICRA 投稿"
-description_zh: >-
-  ICRA 投稿：面向ICRA的学术投稿与评审技能，围绕ICRA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICRA 投稿检查"
+description_zh: "对 ICRA 直接投稿做上传前审查：PaperPlaza 账户与元数据、6 页正文加最多 2 页仅参考文献的页数限制、IEEE 双栏模板、2026 届引入的双匿名规则、视频附件规格（180 秒、20 MB）、与 RA-L 的一稿多投冲突，以及不送审直接退回的触发项。"
 examples_zh:
-  - 使用ICRA 投稿处理此任务
-  - 帮我将ICRA 投稿应用到当前项目中
+  - "帮我按 ICRA 的 6+2 页限制检查论文，并确认视频附件不超过 180 秒和 20 MB"
+  - "ICRA 2026 起要求双匿名，帮我扫一遍 PDF 和视频里有没有作者信息"
 ---
 
 # ICRA Submission

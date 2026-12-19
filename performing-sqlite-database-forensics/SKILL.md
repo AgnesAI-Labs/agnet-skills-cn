@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing sqlite database forensics for this task
   - Help me apply performing sqlite database forensics to my current project
-name_zh: "执行 Sqlite 数据库取证"
-description_zh: >-
-  执行 Sqlite 数据库取证：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SQLite 数据库取证"
+description_zh: "解析 SQLite 的 B-tree 页结构，从 freelist 页和 WAL 文件中恢复已删除记录，解码各应用的时间戳格式，提取浏览器历史、聊天记录和移动设备数据库中的证据。"
 examples_zh:
-  - 使用执行 Sqlite 数据库取证处理此任务
-  - 帮我将执行 Sqlite 数据库取证应用到当前项目中
+  - "从浏览器的 History 数据库里恢复已删除的访问记录和下载痕迹"
+  - "分析这个聊天应用的 SQLite 数据库，从 WAL 和 freelist 页恢复删除的聊天记录"
 ---
 
 # Performing SQLite Database Forensics

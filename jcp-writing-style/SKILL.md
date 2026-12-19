@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcp writing style for this task
   - Help me apply jcp writing style to my current project
-name_zh: "JCP 写作风格"
-description_zh: >-
-  JCP 写作风格：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志写作规范"
+description_zh: "撰写或修改 Journal of Consumer Psychology 稿件的行文：以过程为主线的引言、摘要、理论论证和 APA 风格的语体，让故事的主角是心理机制而不是效应本身。"
 examples_zh:
-  - 使用JCP 写作风格处理此任务
-  - 帮我将JCP 写作风格应用到当前项目中
+  - "帮我按 Journal of Consumer Psychology 的风格重写引言，让它先讲心理过程而不是先报效应"
+  - "这篇 JCP 论文摘要只写了 X 影响 Y，帮我改成点明机制的写法"
 ---
 
 # Writing Style (jcp-writing-style)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of hydrology for this task
   - Help me apply journal of hydrology to my current project
-name_zh: "期刊水文"
-description_zh: >-
-  期刊水文：面向农业与环境期刊的学术投稿与评审技能，围绕期刊水文提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "水文学杂志期刊匹配"
+description_zh: "评估水文学稿件是否适合投 Journal of Hydrology，覆盖地表与地下、水文气象、水质、水文建模和观测研究，重视扎实的水文推进与数据可复现性；同时说明该刊与 Water Resources Research 的口径差异、体例和桌拒要点。"
 examples_zh:
-  - 使用期刊水文处理此任务
-  - 帮我将期刊水文应用到当前项目中
+  - "这篇流域水文模型稿件适合投 Journal of Hydrology 吗？"
+  - "Journal of Hydrology 投稿前检查数据可复现性和格式要求"
 ---
 
 # Journal of Hydrology (journal-of-hydrology)

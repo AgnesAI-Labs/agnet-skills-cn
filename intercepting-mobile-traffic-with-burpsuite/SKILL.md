@@ -16,12 +16,11 @@ tags:
 examples:
   - Use intercepting mobile traffic with burpsuite for this task
   - Help me apply intercepting mobile traffic with burpsuite to my current project
-name_zh: "Intercepting 移动流量 Burpsuite"
-description_zh: >-
-  Intercepting 移动流量 Burpsuite：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Burp Suite 移动端流量拦截"
+description_zh: "用 Burp Suite 代理拦截和分析移动应用的 HTTP/HTTPS 流量，找出不安全的 API 通信、认证缺陷、数据泄露和服务端漏洞，涉及设备 CA 证书安装、Android 网络安全配置与 SSL pinning 绕过。"
 examples_zh:
-  - 使用Intercepting 移动流量 Burpsuite处理此任务
-  - 帮我将Intercepting 移动流量 Burpsuite应用到当前项目中
+  - "配置 Burp Suite 代理并拦截 Android App 的 HTTPS 流量做接口安全测试"
+  - "用 Frida 绕过 App 的 SSL pinning 后分析它调用的后端 API"
 ---
 # Intercepting Mobile Traffic with Burp Suite
 

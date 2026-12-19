@@ -14,12 +14,11 @@ tags:
 examples:
   - Use performing kubernetes penetration testing for this task
   - Help me apply performing kubernetes penetration testing to my current project
-name_zh: "执行 Kubernetes 渗透测试"
-description_zh: >-
-  执行 Kubernetes 渗透测试：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes 渗透测试"
+description_zh: "模拟攻击者针对 API Server、kubelet、etcd、Pod、RBAC、网络策略和 Secret 的利用手法，借助 kube-hunter、Kubescape、peirates 和手动 kubectl 操作寻找集群接管路径。"
 examples_zh:
-  - 使用执行 Kubernetes 渗透测试处理此任务
-  - 帮我将执行 Kubernetes 渗透测试应用到当前项目中
+  - "用 kube-hunter 和 peirates 对这个集群做一次渗透测试，找出接管路径"
+  - "验证 kubelet 10250 匿名访问和 RBAC 配置是否能被用来横向移动"
 ---
 # Performing Kubernetes Penetration Testing
 

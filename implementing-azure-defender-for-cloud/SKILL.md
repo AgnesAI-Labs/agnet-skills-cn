@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing azure defender for cloud for this task
   - Help me apply implementing azure defender for cloud to my current project
-name_zh: "实施 Azure Defender 云"
-description_zh: >-
-  实施 Azure Defender 云：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Azure Defender for Cloud 部署"
+description_zh: "在虚拟机、容器、SQL、存储和 Key Vault 上启用 Microsoft Defender for Cloud（CSPM + CWPP），用 Azure Policy 评估、Log Analytics 采集遥测、Azure Arc 覆盖混合环境、Logic Apps 实现自动响应。"
 examples_zh:
-  - 使用实施 Azure Defender 云处理此任务
-  - 帮我将实施 Azure Defender 云应用到当前项目中
+  - "给 Azure 订阅启用 Defender for Cloud 的 CSPM 和各工作负载 CWPP 计划，并接入 Azure Arc 混合主机"
+  - "用 Azure Policy 和 Logic Apps 把 Defender for Cloud 的高危建议自动修复掉"
 ---
 
 # Implementing Azure Defender for Cloud

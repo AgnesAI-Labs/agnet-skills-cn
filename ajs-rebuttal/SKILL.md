@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ajs rebuttal for this task
   - Help me apply ajs rebuttal to my current project
-name_zh: "AJS 审稿回复"
-description_zh: >-
-  AJS 审稿回复：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志审稿回复"
+description_zh: "应对 AJS 的修改重投（R&R）决策信，撰写面向多位匿名审稿人与编辑的逐条回复信，也适用于 AJS 传统的 Comment 与作者 Reply 往来，强调冷静、具体、以证据回应。"
 examples_zh:
-  - 使用AJS 审稿回复处理此任务
-  - 帮我将AJS 审稿回复应用到当前项目中
+  - "收到 AJS 的 R&R，帮我写逐条回应审稿人和编辑的回复信"
+  - "我要对 AJS 上一篇 Comment 写作者 Reply，帮我组织论点和语气"
 ---
 
 # Rebuttal & Reply (ajs-rebuttal)

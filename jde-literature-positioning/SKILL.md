@@ -16,11 +16,10 @@ examples:
   - Use jde literature positioning for this task
   - Help me apply jde literature positioning to my current project
 name_zh: "JDE 文献定位"
-description_zh: >-
-  JDE 文献定位：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把稿件放在发展经济学文献的前沿与两三项直接对话的工作之间，说清相对已有研究的增量；不负责替作者写一篇独立综述。"
 examples_zh:
-  - 使用JDE 文献定位处理此任务
-  - 帮我将JDE 文献定位应用到当前项目中
+  - "审稿人问这跟已有发展经济学文献比新在哪里，帮我按 Journal of Development Economics 的定位写清楚"
+  - "帮我在 JDE 稿件的引言里点出两三篇直接对话的文献并说明我的推进"
 ---
 
 # Literature Positioning (jde-literature-positioning)

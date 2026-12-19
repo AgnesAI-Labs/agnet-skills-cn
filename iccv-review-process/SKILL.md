@@ -16,11 +16,10 @@ examples:
   - Use iccv review process for this task
   - Help me apply iccv review process to my current project
 name_zh: "ICCV 审稿流程"
-description_zh: >-
-  ICCV 审稿流程：面向ICCV的学术投稿与评审技能，围绕ICCV 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解读 ICCV 从三月到六月的 OpenReview 审稿流程和作者可施加影响之处：每位作者都要参与审稿的契约及其拒稿执行、审稿人禁用大模型的规定、约 24% 录用率下的决定统计、口头与 Highlight 档次及会后 Findings 去向。"
 examples_zh:
-  - 使用ICCV 审稿流程处理此任务
-  - 帮我将ICCV 审稿流程应用到当前项目中
+  - "ICCV 的 every-author 审稿义务缺席会怎样？我只是第四作者也要注册吗"
+  - "ICCV 录用率大概 24%，我现在的稿子投过去现实吗？流程里哪些环节能争取"
 ---
 
 # ICCV Review Process

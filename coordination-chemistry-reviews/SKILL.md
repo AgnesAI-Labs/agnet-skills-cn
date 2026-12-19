@@ -15,12 +15,11 @@ tags:
 examples:
   - Use coordination chemistry reviews for this task
   - Help me apply coordination chemistry reviews to my current project
-name_zh: "Coordination 化学评论"
-description_zh: >-
-  Coordination 化学评论：面向英文学术期刊的学术投稿与评审技能，围绕Coordination 化学评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "配位化学评论期刊匹配"
+description_zh: "判断综述稿件是否适合投 Elsevier 的 Coordination Chemistry Reviews（CCR），该刊只发配位、无机与金属有机化学领域的权威综述，强调对金属配合物等主题的批判性综合；覆盖综述契合、框架、体例与桌拒风险。"
 examples_zh:
-  - 使用Coordination 化学评论处理此任务
-  - 帮我将Coordination 化学评论应用到当前项目中
+  - "我这篇金属有机框架综述适合投 Coordination Chemistry Reviews 吗？"
+  - "帮我按 CCR 的综述标准重构这篇配位化学文献的批判性综述"
 ---
 
 # Coordination Chemistry Reviews (coordination-chemistry-reviews)

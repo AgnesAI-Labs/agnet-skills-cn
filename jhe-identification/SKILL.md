@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jhe identification for this task
   - Help me apply jhe identification to my current project
-name_zh: "JHE 识别"
-description_zh: >-
-  JHE 识别：面向Journal of Health Economics的学术投稿与评审技能，围绕JHE 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHE 健康经济学杂志识别策略"
+description_zh: "当《健康经济学杂志》（JHE）稿件的识别论证卡壳时，审视准实验健康政策变动、保险或治疗选择、资格断点回归以及需求与供方参数的结构识别，检查从数据到估计量的对应是否达到该刊标准。"
 examples_zh:
-  - 使用JHE 识别处理此任务
-  - 帮我将JHE 识别应用到当前项目中
+  - "我的医保参保效应被选择偏误污染了，怎么按 JHE 的要求做识别设计？"
+  - "用 65 岁 Medicare 资格断点做 RD，需要准备哪些检验和辩护？"
 ---
 
 # Identification Strategy (jhe-identification)

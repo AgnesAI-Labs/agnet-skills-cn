@@ -13,12 +13,11 @@ tags:
 examples:
   - Use matter for this task
   - Help me apply matter to my current project
-name_zh: "Matter 技能"
-description_zh: >-
-  Matter 技能：面向英文学术期刊的学术投稿与评审技能，围绕Matter 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物质期刊定位"
+description_zh: "评估材料科学稿件是否适合 Cell Press 的研究型期刊 Matter，该刊覆盖从原子到系统的材料研究并强调社会相关性，考察其概念重要性、叙事驱动风格、方法证据门槛和体例。"
 examples_zh:
-  - 使用Matter 技能处理此任务
-  - 帮我将Matter 技能应用到当前项目中
+  - "我这篇储能材料论文适合投 Matter 还是 Joule"
+  - "帮我判断这个纳米材料工作够不够 Matter 的概念新颖性和社会影响要求"
 ---
 
 # Matter (matter)

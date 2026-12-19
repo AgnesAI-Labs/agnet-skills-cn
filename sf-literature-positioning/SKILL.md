@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sf literature positioning for this task
   - Help me apply sf literature positioning to my current project
-name_zh: "SF 文献定位"
-description_zh: >-
-  SF 文献定位：面向Social Forces的学术投稿与评审技能，围绕SF 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》文献定位"
+description_zh: "帮助《社会力量》稿件面向广泛社会科学读者做紧凑的文献定位，在含参考文献1万字上限内凸显对学科整体而非狭窄领域的贡献。"
 examples_zh:
-  - 使用SF 文献定位处理此任务
-  - 帮我将SF 文献定位应用到当前项目中
+  - "这篇《社会力量》稿件的文献综述太散，怎么在1万字限制内做出精准定位？"
+  - "帮我梳理 Social Forces 稿件的文献贡献陈述，突出对广泛社会科学读者的意义"
 ---
 
 # Literature Positioning (sf-literature-positioning)

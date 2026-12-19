@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jegeo writing style for this task
   - Help me apply jegeo writing style to my current project
-name_zh: "JEGEO 写作风格"
-description_zh: >-
-  JEGEO 写作风格：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志写作风格"
+description_zh: "《经济地理学杂志》每段文字都可能同时被经济学家和地理学家读到：用平实语言抛出空间经济问题与利害，翻译而非丢弃技术术语，并把摘要控制在约 100 词。"
 examples_zh:
-  - 使用JEGEO 写作风格处理此任务
-  - 帮我将JEGEO 写作风格应用到当前项目中
+  - "我的 JEG 引言太偏 NEG 形式化，地理学家读不进去，帮我改写"
+  - "帮我把这篇稿件的摘要压到 JEG 的 100 词限制并突出空间贡献"
 ---
 
 # Writing Style (jegeo-writing-style)

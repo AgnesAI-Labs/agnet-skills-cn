@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hrm submission for this task
   - Help me apply hrm submission to my current project
-name_zh: "HRM 投稿"
-description_zh: >-
-  HRM 投稿：面向Human Resource Management的学术投稿与评审技能，围绕HRM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理投稿检查"
+description_zh: "通过 Wiley Research Exchange 提交 Human Resource Management 前的最终检查：双盲匿名与独立标题页、APA 格式、数据可用性声明、ORCID 以及主编初筛会看的双重贡献检查；只做核对，不代写内容。"
 examples_zh:
-  - 使用HRM 投稿处理此任务
-  - 帮我将HRM 投稿应用到当前项目中
+  - "明天要在 Wiley Research Exchange 交 HRM 稿件，帮我检查匿名、标题页和 APA 格式"
+  - "帮我做 Human Resource Management 投稿前 final check，确认双重贡献在摘要里写清楚了"
 ---
 
 # Submission Preflight (hrm-submission)

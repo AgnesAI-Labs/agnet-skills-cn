@@ -14,12 +14,11 @@ tags:
 examples:
   - Use auditing and economics research for this task
   - Help me apply auditing and economics research to my current project
-name_zh: "审计与经济研究"
-description_zh: >-
-  审计与经济研究：面向中文社会科学期刊的学术投稿与评审技能，围绕审计与经济研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "审计与经济研究选刊定位"
+description_zh: "针对《审计与经济研究》的判断与改写工具，评估审计、会计、经济与治理交叉稿件与南京审计大学主办 CSSCI 双月刊的匹配度，梳理选题框架、识别策略要求与桌拒风险。"
 examples_zh:
-  - 使用审计与经济研究处理此任务
-  - 帮我将审计与经济研究应用到当前项目中
+  - "这篇审计治理论文投《审计与经济研究》合适吗？"
+  - "帮我把一篇会计与公司治理稿件改写成《审计与经济研究》偏好的叙事"
 ---
 
 # 《审计与经济研究》投稿（auditing-and-economics-research）

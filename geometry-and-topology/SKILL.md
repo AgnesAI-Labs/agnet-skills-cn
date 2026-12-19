@@ -14,12 +14,11 @@ tags:
 examples:
   - Use geometry and topology for this task
   - Help me apply geometry and topology to my current project
-name_zh: "Geometry Topology 技能"
-description_zh: >-
-  Geometry Topology 技能：面向英文学术期刊的学术投稿与评审技能，围绕Geometry Topology 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "几何与拓扑期刊匹配"
+description_zh: "Geometry & Topology 的投稿契合评估：面向 MSP 的这本顶级期刊，考察微分、代数、辛几何、几何拓扑、低维拓扑、几何群论与规范场论等方向的深度、原创性和证明严谨性。"
 examples_zh:
-  - 使用Geometry Topology 技能处理此任务
-  - 帮我将Geometry Topology 技能应用到当前项目中
+  - "我的低维拓扑论文适合投 Geometry & Topology 吗？"
+  - "对照 Geometry & Topology 的标准检查稿件的深度和证明完整度"
 ---
 
 # Geometry & Topology (geometry-and-topology)

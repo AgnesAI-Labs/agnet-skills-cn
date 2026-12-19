@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing dynamic analysis with any run for this task
   - Help me apply performing dynamic analysis with any run to my current project
-name_zh: "执行动态分析 ANY 运行"
-description_zh: >-
-  执行动态分析 ANY 运行：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "ANY.RUN 交互式动态分析"
+description_zh: "使用 ANY.RUN 云沙箱引爆可疑样本或 URL，实时观察进程树、网络流量和系统变更，人工点击对话框、输入凭据或处理验证码以绕过反沙箱检测，适合需要交互的恶意软件行为分析。"
 examples_zh:
-  - 使用执行动态分析 ANY 运行处理此任务
-  - 帮我将执行动态分析 ANY 运行应用到当前项目中
+  - "这个带宏的文档要在 ANY.RUN 里手动点启用内容，帮我分析它的行为"
+  - "把可疑样本丢到 ANY.RUN 跑一遍，提取进程树和 C2 网络指标"
 ---
 
 # Performing Dynamic Analysis with ANY.RUN

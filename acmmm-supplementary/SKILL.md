@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acmmm supplementary for this task
   - Help me apply acmmm supplementary to my current project
-name_zh: "ACMMM 补充材料"
-description_zh: >-
-  ACMMM 补充材料：面向ACM MM的学术投稿与评审技能，围绕ACMMM 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 补充材料"
+description_zh: "规划 ACM MM 在论文截止后单独提交的补充材料：判断哪些内容留在 6–8 页正文、哪些放进附录，打包能在审稿人机器上正常播放的视频、音频和交互演示，双盲赛道保持全部素材匿名并指向代码数据。"
 examples_zh:
-  - 使用ACMMM 补充材料处理此任务
-  - 帮我将ACMMM 补充材料应用到当前项目中
+  - "ACM MM 补充材料里视频该用什么格式才能让审稿人顺利播放？"
+  - "帮我决定哪些实验细节放正文、哪些放补充材料"
 ---
 
 # ACM MM Supplementary Material

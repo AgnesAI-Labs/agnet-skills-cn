@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeg literature positioning for this task
   - Help me apply jeg literature positioning to my current project
-name_zh: "JEG 文献定位"
-description_zh: >-
-  JEG 文献定位：面向Journal of Economic Growth的学术投稿与评审技能，围绕JEG 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济增长杂志文献定位"
+description_zh: "在经济增长文献的两条轴上定位《经济增长杂志》稿件：具体增长流派（新古典、内生、统一增长、人力资本、制度等）与方法路径（形式理论、经验、校准），说明边际推进。"
 examples_zh:
-  - 使用JEG 文献定位处理此任务
-  - 帮我将JEG 文献定位应用到当前项目中
+  - "我的引言列了一堆文献但没说清站在哪条增长流派上，帮我改写"
+  - "帮我找出 JEG 审稿人会觉得最接近的三条文献并写清区别"
 ---
 
 # Literature Positioning (jeg-literature-positioning)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use gec revision and rebuttal for this task
   - Help me apply gec revision and rebuttal to my current project
-name_zh: "GEC 修订与回复"
-description_zh: >-
-  GEC 修订与回复：面向Global Environmental Change的学术投稿与评审技能，围绕GEC 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球环境变化审稿回复"
+description_zh: "针对 Global Environmental Change 的修改决定撰写回复信和修订，协调不同学科审稿人互相冲突的要求，在各自标准下逐条说服同时保住人类与社会维度贡献。"
 examples_zh:
-  - 使用GEC 修订与回复处理此任务
-  - 帮我将GEC 修订与回复应用到当前项目中
+  - "GEC 两位审稿人一个要更多数据一个要更多理论，回复信怎么协调？"
+  - "帮我起草 Global Environmental Change 的逐条审稿回复并规划修改顺序"
 ---
 
 # Revision & Rebuttal (gec-revision-and-rebuttal)

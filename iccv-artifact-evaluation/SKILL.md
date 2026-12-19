@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iccv artifact evaluation for this task
   - Help me apply iccv artifact evaluation to my current project
-name_zh: "ICCV 制品评估"
-description_zh: >-
-  ICCV 制品评估：面向ICCV的学术投稿与评审技能，围绕ICCV 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICCV 产物评估"
+description_zh: "面向 ICCV 论文的代码、模型与数据打包：评审阶段按不得引用自己仓库的规则提交匿名压缩包，录用后六到十月窗口公开发布，处理权重与许可证决策，并让产物达到可复用的包装水准。"
 examples_zh:
-  - 使用ICCV 制品评估处理此任务
-  - 帮我将ICCV 制品评估应用到当前项目中
+  - "ICCV 审稿阶段我想放代码，怎么打包才能既匿名又不违反不能引用自己仓库的规则"
+  - "ICCV 录用后模型权重和许可证该怎么安排公开发布"
 ---
 
 # ICCV Artifact Evaluation

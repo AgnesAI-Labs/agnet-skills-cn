@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for startup folder persistence for this task
   - Help me apply hunting for startup folder persistence to my current project
-name_zh: "排查 Startup Folder 持久化"
-description_zh: >-
-  排查 Startup Folder 持久化：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "启动文件夹持久化检测"
+description_zh: "针对 T1547.001 启动文件夹持久化，监控 Windows 启动目录中的可疑文件创建，交叉比对 Autoruns 条目，并用 Python watchdog 脚本做实时的文件系统监控。"
 examples_zh:
-  - 使用排查 Startup Folder 持久化处理此任务
-  - 帮我将排查 Startup Folder 持久化应用到当前项目中
+  - "扫描 %APPDATA% 和 ProgramData 下的 Startup 文件夹，找出新出现的 exe、lnk 和脚本"
+  - "用 Python watchdog 监控启动文件夹的实时变化，并与 Autoruns 基线比对"
 ---
 
 # Hunting for Startup Folder Persistence

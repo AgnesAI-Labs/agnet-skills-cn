@@ -15,12 +15,11 @@ tags:
 examples:
   - Use devpsych data analysis for this task
   - Help me apply devpsych data analysis to my current project
-name_zh: "Devpsych 数据分析"
-description_zh: >-
-  Devpsych 数据分析：面向Developmental Psychology的学术投稿与评审技能，围绕Devpsych 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "发展心理学数据分析"
+description_zh: "分析并报告《发展心理学》稿件的实证结果：正确建模发展变化（增长曲线、多层模型、SEM、中介与调节、测量不变性），报告效应量与置信区间，按 JARS 充分披露并区分验证性与探索性分析；该刊最忌未确认跨年龄测量等值就解释轨迹。"
 examples_zh:
-  - 使用Devpsych 数据分析处理此任务
-  - 帮我将Devpsych 数据分析应用到当前项目中
+  - "帮我检查这篇发展心理学稿件的增长曲线模型，测量不变性检验和效应量报告全不全？"
+  - "审稿人要求补中介分析，按 Developmental Psychology 的 JARS 标准该怎么报告？"
 ---
 
 # Data Analysis (devpsych-data-analysis)

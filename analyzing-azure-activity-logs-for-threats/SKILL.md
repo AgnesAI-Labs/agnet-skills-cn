@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing azure activity logs for threats for this task
   - Help me apply analyzing azure activity logs for threats to my current project
-name_zh: "分析 Azure 活动日志威胁"
-description_zh: >-
-  分析 Azure 活动日志威胁：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Azure 活动日志威胁分析"
+description_zh: "通过 azure-monitor-query 查询 Azure Monitor 活动日志和登录日志，编写 KQL 检测可疑管理操作、不可能行程、权限提升和资源配置变更；适用于调查可疑的 Azure 租户活动或构建云 SIEM 检测规则。"
 examples_zh:
-  - 使用分析 Azure 活动日志威胁处理此任务
-  - 帮我将分析 Azure 活动日志威胁应用到当前项目中
+  - "查一下 Azure 登录日志里有没有不可能行程和异常提权"
+  - "帮我写 KQL 检测 Azure 租户里高危的管理操作和资源配置修改"
 ---
 
 # Analyzing Azure Activity Logs for Threats

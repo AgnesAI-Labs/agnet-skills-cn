@@ -16,11 +16,10 @@ examples:
   - Use cikm related work for this task
   - Help me apply cikm related work to my current project
 name_zh: "CIKM 相关工作"
-description_zh: >-
-  CIKM 相关工作：面向CIKM的学术投稿与评审技能，围绕CIKM 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "帮助 CIKM 投稿同时应对检索、挖掘、知识管理/数据库三条文献线，写出边界定位段，避免把 SIGIR、KDD、ICDM 的经典工作误归 CIKM，并按 arXiv 声明与双投稿规则处理预印本。"
 examples_zh:
-  - 使用CIKM 相关工作处理此任务
-  - 帮我将CIKM 相关工作应用到当前项目中
+  - "帮我按 CIKM 的三个社区写相关工作，重点写清检索和知识图谱边界的增量"
+  - "我的 related work 被指漏了数据挖掘线，帮我补齐并检查有没有误引会议来源"
 ---
 
 # CIKM Related Work

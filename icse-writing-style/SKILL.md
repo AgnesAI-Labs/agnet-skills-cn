@@ -15,11 +15,10 @@ examples:
   - Use icse writing style for this task
   - Help me apply icse writing style to my current project
 name_zh: "ICSE 写作风格"
-description_zh: >-
-  ICSE 写作风格：面向ICSE的学术投稿与评审技能，围绕ICSE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "针对 ICSE 研究主轨论文润色和改写，覆盖实证软件工程论文结构、以研究问题为主线、审稿人期待的效度威胁讨论、有从业者依据的动机、克制的论断，以及把完整研究压进 ACM sigconf 十页正文。"
 examples_zh:
-  - 使用ICSE 写作风格处理此任务
-  - 帮我将ICSE 写作风格应用到当前项目中
+  - "按 ICSE 的写作习惯重写我的引言和研究问题部分"
+  - "帮我把效度威胁和动机写得更符合 ICSE 编辑的口味，同时压到十页以内"
 ---
 
 # ICSE Writing Style

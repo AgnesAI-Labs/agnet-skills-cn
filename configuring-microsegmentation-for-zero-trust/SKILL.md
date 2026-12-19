@@ -15,12 +15,11 @@ tags:
 examples:
   - Use configuring microsegmentation for zero trust for this task
   - Help me apply configuring microsegmentation for zero trust to my current project
-name_zh: "配置 Microsegmentation 零信任"
-description_zh: >-
-  配置 Microsegmentation 零信任：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "零信任微隔离配置"
+description_zh: "使用 VMware NSX、Illumio、Calico 等工具配置微隔离策略，按工作负载身份落实最小权限的东西向访问控制，阻断横向移动，构建符合 NIST SP 800-207 的零信任架构。"
 examples_zh:
-  - 使用配置 Microsegmentation 零信任处理此任务
-  - 帮我将配置 Microsegmentation 零信任应用到当前项目中
+  - "帮我把数据中心的工作负载按应用做微隔离，限制横向访问并符合 NIST 800-207"
+  - "用 Illumio 或 NSX 设计一套最小权限的东西向访问策略，并验证隔离效果"
 ---
 
 # Configuring Microsegmentation for Zero Trust

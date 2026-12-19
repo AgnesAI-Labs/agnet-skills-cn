@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cjc review process for this task
   - Help me apply cjc review process to my current project
-name_zh: "CJC 审稿流程"
-description_zh: >-
-  CJC 审稿流程：面向Chinese Journal of Computers的学术投稿与评审技能，围绕CJC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机学报审稿流程"
+description_zh: "解释《计算机学报》三审制审稿流程：编辑初审的退稿理由、2–3 名专家双盲外审、多轮复审退修与重新送审、主编终审，以及约 3–4 个月首轮、全程约半年的经验周期和作者在各环节可用的杠杆。"
 examples_zh:
-  - 使用CJC 审稿流程处理此任务
-  - 帮我将CJC 审稿流程应用到当前项目中
+  - "我的稿子投计算机学报两周了，帮我按三审制流程判断现在到哪个环节"
+  - "帮我分析计算机学报初审可能的退稿理由，并在投稿前逐项规避"
 ---
 
 # 《计算机学报》审稿流程

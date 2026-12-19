@@ -16,12 +16,11 @@ tags:
 examples:
   - Use world bank economic review for this task
   - Help me apply world bank economic review to my current project
-name_zh: "世界 BANK 经济评论"
-description_zh: >-
-  世界 BANK 经济评论：面向英文社会科学期刊的学术投稿与评审技能，围绕世界 BANK 经济评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界银行经济评论期刊匹配"
+description_zh: "评估发展经济学稿件是否适合投《世界银行经济评论》（WBER），按该刊面向发展政策制定者的定位梳理选题契合度、计量可信度与政策相关性并重的双重标准、写作风格和直接拒稿风险。"
 examples_zh:
-  - 使用世界 BANK 经济评论处理此任务
-  - 帮我将世界 BANK 经济评论应用到当前项目中
+  - "这篇发展经济学论文适不适合投 World Bank Economic Review？帮我看看政策相关性够不够"
+  - "帮我把稿件改写成 WBER 喜欢的样子，既讲清楚计量可信度又突出政策含义"
 ---
 
 # World Bank Economic Review (world-bank-economic-review)

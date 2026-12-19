@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mind topic selection for this task
   - Help me apply mind topic selection to my current project
-name_zh: "MIND 选题定位"
-description_zh: >-
-  MIND 选题定位：面向MIND的学术投稿与评审技能，围绕MIND 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心灵选题定位"
+description_zh: "判断一个哲学题目是否适合投 Mind，并决定写成 full article、discussion、book review 还是 critical notice：Mind 覆盖所有哲学方向、以质量为唯一标准，核心门槛是论点清晰、重要且能在约 8000 词内严密辩护。"
 examples_zh:
-  - 使用MIND 选题定位处理此任务
-  - 帮我将MIND 选题定位应用到当前项目中
+  - "这个认识论想法够不够格投 Mind，还是只能写成一篇 discussion？"
+  - "帮我把这个哲学选题按 Mind 的适配标准过一遍，看它是不是只是综述而不是论文"
 ---
 
 # Topic Selection & Fit (mind-topic-selection)

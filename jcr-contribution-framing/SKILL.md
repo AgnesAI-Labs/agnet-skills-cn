@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcr contribution framing for this task
   - Help me apply jcr contribution framing to my current project
-name_zh: "JCR 贡献定位"
-description_zh: >-
-  JCR 贡献定位：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志贡献凝练"
+description_zh: "撰写或打磨 Journal of Consumer Research 稿件的概念贡献，并起草投稿必需的 300 词 Consumer Relevance and Contribution Statement，把结果转化为关于消费的明确理论贡献。"
 examples_zh:
-  - 使用JCR 贡献定位处理此任务
-  - 帮我将JCR 贡献定位应用到当前项目中
+  - "帮我写这篇 JCR 稿件投稿要交的 300 词 Consumer Relevance and Contribution Statement"
+  - "审稿人说贡献太描述性，帮我按 Journal of Consumer Research 的标准提炼概念贡献"
 ---
 
 # Contribution Framing (jcr-contribution-framing)

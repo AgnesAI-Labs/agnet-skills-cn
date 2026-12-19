@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pacific graphics for this task
   - Help me apply pacific graphics to my current project
-name_zh: "Pacific 图形"
-description_zh: >-
-  Pacific 图形：面向计算机科学会议的学术投稿与评审技能，围绕Pacific 图形提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Pacific Graphics 会议匹配"
+description_zh: "评估计算机图形学稿件是否适合投 Pacific Graphics，并给出定位与重新框定建议：覆盖图形、可视化、几何计算、渲染、动画和亚太视觉计算方向，同时梳理投稿周期、审稿回复策略与直接拒稿风险。"
 examples_zh:
-  - 使用Pacific 图形处理此任务
-  - 帮我将Pacific 图形应用到当前项目中
+  - "我的渲染与几何计算论文适合投 Pacific Graphics 吗"
+  - "帮我按 Pacific Graphics 的口味重新框定这篇可视化论文的贡献，并检查直接拒稿风险"
 ---
 
 # Pacific Graphics (Pacific Graphics)

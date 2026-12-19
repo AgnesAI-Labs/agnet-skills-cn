@@ -16,11 +16,10 @@ examples:
   - Use jde data analysis for this task
   - Help me apply jde data analysis to my current project
 name_zh: "JDE 数据分析"
-description_zh: >-
-  JDE 数据分析：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让估计、异质性、样本流失、测量与推断符合 Journal of Development Economics 的实证规范：聚类田野数据、调查测量误差，以及中低收入情境下的处理效应异质性分析。"
 examples_zh:
-  - 使用JDE 数据分析处理此任务
-  - 帮我将JDE 数据分析应用到当前项目中
+  - "我的田野调查数据有严重样本流失和测量误差，按 JDE 的标准该怎么处理并报告？"
+  - "Journal of Development Economics 要求怎么呈现不同子群的处理效应异质性？帮我整理这一节"
 ---
 
 # Data Analysis (jde-data-analysis)

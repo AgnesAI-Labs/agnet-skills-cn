@@ -14,12 +14,11 @@ tags:
 examples:
   - Use anmath figures for this task
   - Help me apply anmath figures to my current project
-name_zh: "Anmath 图表"
-description_zh: >-
-  Anmath 图表：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath 图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊结构与表达"
+description_zh: "组织纯数学稿件的阐述与结构：章节划分、记号一致、先陈述再证明、交换图表的使用以及对非本方向专家的可读性；图表在纯数学中少见，重点是论述清晰，不评估证明对错。"
 examples_zh:
-  - 使用Anmath 图表处理此任务
-  - 帮我将Anmath 图表应用到当前项目中
+  - "我的证明是对的但读起来很难跟，帮我按 Annals 标准重排章节和记号"
+  - "这个对象之间的对应关系用文字太绕，帮我判断是否该画交换图表并整理图示"
 ---
 
 # Exposition and Structure (anmath-figures)

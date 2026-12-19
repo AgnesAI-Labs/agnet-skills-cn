@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmf literature positioning for this task
   - Help me apply jmf literature positioning to my current project
-name_zh: "JMF 文献定位"
-description_zh: >-
-  JMF 文献定位：面向Journal of Marriage and Family的学术投稿与评审技能，围绕JMF 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "婚姻与家庭杂志文献定位"
+description_zh: "把《婚姻与家庭杂志》（JMF）的稿件放进跨学科家庭科学对话中，覆盖人口学、家庭社会学、关系与发展心理学等读者熟悉的分支文献，讲清研究缺口与本文的推进，而不是只沿用单一学科的文献综述。"
 examples_zh:
-  - 使用JMF 文献定位处理此任务
-  - 帮我将JMF 文献定位应用到当前项目中
+  - "引言只引了社会学的家庭研究，怎么补充心理学和人口学文献让 JMF 审稿人认可"
+  - "帮我重写贡献段，把我的发现和家庭科学里关于亲子关系的争论连起来"
 ---
 
 # Literature Positioning (jmf-literature-positioning)

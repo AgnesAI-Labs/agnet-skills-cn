@@ -14,12 +14,11 @@ tags:
 examples:
   - Use orgsci writing style for this task
   - Help me apply orgsci writing style to my current project
-name_zh: "Orgsci 写作风格"
-description_zh: >-
-  Orgsci 写作风格：面向Organization Science的学术投稿与评审技能，围绕Orgsci 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织科学写作规范"
+description_zh: "润色 Organization Science 稿件的行文：把组织现象、参与的学术对话和贡献前置到开篇，面向跨微观到宏观的跨学科读者写作，并遵循 INFORMS 作者-日期格式等版式规范。属于理论贡献定型后的后期打磨，不建议在贡献尚未确定时使用。"
 examples_zh:
-  - 使用Orgsci 写作风格处理此任务
-  - 帮我将Orgsci 写作风格应用到当前项目中
+  - "我的 Organization Science 稿子把贡献埋在了讨论部分，帮我重写开篇把论证前置"
+  - "按 INFORMS 的作者-日期格式和 Organization Science 的写作习惯帮我润色全文"
 ---
 
 # Writing Style (orgsci-writing-style)

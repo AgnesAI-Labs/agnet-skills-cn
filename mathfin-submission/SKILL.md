@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mathfin submission for this task
   - Help me apply mathfin submission to my current project
-name_zh: "Mathfin 投稿"
-description_zh: >-
-  Mathfin 投稿：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融投稿检查"
+description_zh: "在 Wiley Research Exchange 提交 Mathematical Finance 前的最终预检，包括 LaTeX 源文件、编译好的 PDF、补充文件、分类号、数据可用性声明，以及单盲评审下作者信息的处理。"
 examples_zh:
-  - 使用Mathfin 投稿处理此任务
-  - 帮我将Mathfin 投稿应用到当前项目中
+  - "稿件要交 Mathematical Finance 了，帮我跑一遍 Wiley Research Exchange 上传预检"
+  - "帮我检查 LaTeX 源文件、附录和分类号是否满足该刊要求"
 ---
 
 # Submission Preflight (mathfin-submission)

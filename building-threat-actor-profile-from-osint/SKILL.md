@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building threat actor profile from osint for this task
   - Help me apply building threat actor profile from osint to my current project
-name_zh: "构建威胁行为者配置档案 OSINT"
-description_zh: >-
-  构建威胁行为者配置档案 OSINT：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OSINT 威胁行为体画像"
+description_zh: "从厂商报告、粘贴站、暗网论坛、社交媒体和代码仓库收集 OSINT，关联失陷指标，借助 Maltego、SpiderFoot 绘制攻击者基础设施，输出包含动机、能力、基础设施和 TTP 威胁档案。"
 examples_zh:
-  - 使用构建威胁行为者配置档案 OSINT处理此任务
-  - 帮我将构建威胁行为者配置档案 OSINT应用到当前项目中
+  - "根据公开报告和暗网论坛信息，帮某个勒索团伙整理一份威胁行为体档案"
+  - "用 Maltego 和 SpiderFoot 把攻击者的域名、IP、证书关联成基础设施图并写进画像"
 ---
 # Building Threat Actor Profile from OSINT
 

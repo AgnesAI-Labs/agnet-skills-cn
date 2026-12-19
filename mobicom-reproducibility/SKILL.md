@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobicom reproducibility for this task
   - Help me apply mobicom reproducibility to my current project
-name_zh: "Mobicom 可复现性"
-description_zh: >-
-  Mobicom 可复现性：面向MobiCom的学术投稿与评审技能，围绕Mobicom 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 可复现性"
+description_zh: "让 MobiCom 结果能在另一套测试床上复现：在实验进行时记录 radio、硬件、信道和移动性溯源信息，刻画空口测量带来的方差，并尽早决定哪些 trace、固件和部署数据可以合法安全地随产物评估交付。"
 examples_zh:
-  - 使用Mobicom 可复现性处理此任务
-  - 帮我将Mobicom 可复现性应用到当前项目中
+  - "帮我们设计一份 MobiCom 实验的 provenance 记录模板，包含射频前端和信道信息"
+  - "论文要交 artifact 了，哪些信道 trace 和固件可以公开、哪些涉及隐私要处理？"
 ---
 
 # MobiCom Reproducibility

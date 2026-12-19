@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing aqua security for container scanning for this task
   - Help me apply implementing aqua security for container scanning to my current project
-name_zh: "实施 AQUA 安全容器扫描"
-description_zh: >-
-  实施 AQUA 安全容器扫描：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Aqua Trivy 容器镜像扫描"
+description_zh: "部署 Aqua Security 的 Trivy 扫描器，在 CI/CD 流水线与镜像仓库中检测容器镜像的漏洞、配置错误、密钥泄露与许可证问题，覆盖操作系统包和语言依赖。"
 examples_zh:
-  - 使用实施 AQUA 安全容器扫描处理此任务
-  - 帮我将实施 AQUA 安全容器扫描应用到当前项目中
+  - "在 GitHub Actions 里用 Trivy 扫描镜像，发现高危 CVE 就让构建失败"
+  - "用 Trivy 检查这个 Docker 镜像里的系统包、npm 依赖漏洞和误配置的 Dockerfile"
 ---
 
 # Implementing Aqua Security for Container Scanning

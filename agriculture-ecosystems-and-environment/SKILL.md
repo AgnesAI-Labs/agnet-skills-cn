@@ -15,12 +15,11 @@ tags:
 examples:
   - Use agriculture ecosystems and environment for this task
   - Help me apply agriculture ecosystems and environment to my current project
-name_zh: "农业 Ecosystems 与环境"
-description_zh: >-
-  农业 Ecosystems 与环境：面向农业与环境期刊的学术投稿与评审技能，围绕农业 Ecosystems 与环境提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业生态系统与环境期刊匹配"
+description_zh: "核实稿件是否适合 Elsevier 的《农业、生态系统与环境》（AGEE）：核心贡献须是田块到景观尺度的农业生态系统管理环境效应，如养分与温室气体通量、生物多样性、水土质量和生态系统服务，而非纯产量研究。"
 examples_zh:
-  - 使用农业 Ecosystems 与环境处理此任务
-  - 帮我将农业 Ecosystems 与环境应用到当前项目中
+  - "我的农业管理对土壤氮流失影响的研究，契合 AGEE 还是该投农学期刊？"
+  - "这个田块尺度试验怎么重新框架才能达到 AGEE 的环境效应要求？"
 ---
 
 # Agriculture, Ecosystems & Environment (agriculture-ecosystems-and-environment)

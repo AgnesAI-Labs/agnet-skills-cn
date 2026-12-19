@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nankai business review for this task
   - Help me apply nankai business review to my current project
-name_zh: "Nankai 商业评审"
-description_zh: >-
-  Nankai 商业评审：面向中文社会科学期刊的学术投稿与评审技能，围绕Nankai 商业评审提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论期刊匹配"
+description_zh: "拿不准稿件与《南开管理评论》是否对口？该刊偏重战略、组织行为、人力资源、市场营销和公司治理的理论建构，适合基于中国情境、用问卷与结构方程或多案例方法推进管理学理论的稿件，而非计量政策评估。"
 examples_zh:
-  - 使用Nankai 商业评审处理此任务
-  - 帮我将Nankai 商业评审应用到当前项目中
+  - "我这篇问卷中介调节的稿子，适合投《南开管理评论》吗？"
+  - "这篇组织行为研究该投《南开管理评论》还是《管理世界》，帮我判断理论贡献够不够"
 ---
 
 # 《南开管理评论》投稿（nankai-business-review）

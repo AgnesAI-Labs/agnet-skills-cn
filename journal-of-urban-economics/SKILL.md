@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of urban economics for this task
   - Help me apply journal of urban economics to my current project
-name_zh: "期刊城市经济"
-description_zh: >-
-  期刊城市经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊城市经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JUE 城市经济学期刊匹配"
+description_zh: "评估城市、区域与空间经济学稿件是否适合 Journal of Urban Economics，聚焦集聚、住房、地方劳动力市场、交通与地方政策，要求以可信识别或空间均衡模型回答空间经济问题，并给出框定和投稿前检查。"
 examples_zh:
-  - 使用期刊城市经济处理此任务
-  - 帮我将期刊城市经济应用到当前项目中
+  - "这篇住房限购与人口流动的稿子适合投 Journal of Urban Economics 吗？"
+  - "投 JUE 前检查空间机制和识别设计"
 ---
 
 # Journal of Urban Economics (journal-of-urban-economics)

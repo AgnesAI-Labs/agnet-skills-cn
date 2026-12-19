@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx fax go for this task
   - Help me apply telnyx fax go to my current project
-name_zh: "Telnyx 传真 Go"
-description_zh: >-
-  Telnyx 传真 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 传真收发（Go）"
+description_zh: "在 Go 项目中用 Telnyx Go SDK 编程实现传真发送与接收，并管理传真应用和媒体资源。"
 examples_zh:
-  - 使用Telnyx 传真 Go处理此任务
-  - 帮我将Telnyx 传真 Go应用到当前项目中
+  - "用 Go SDK 调 Telnyx 发传真并查询状态"
+  - "用 Go 创建一个 Telnyx 传真应用"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

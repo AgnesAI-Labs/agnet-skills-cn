@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pmla submission for this task
   - Help me apply pmla submission to my current project
-name_zh: "PMLA 投稿"
-description_zh: >-
-  PMLA 投稿：面向PMLA的学术投稿与评审技能，围绕PMLA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PMLA 投稿检查"
+description_zh: "在 PMLA 的 ScholarOne 站点投稿前做最终预检：栏目选择、MLA 会员资格、匿名准备、字数区间、MLA 格式、封面页与 AI 内容披露，避免自曝身份和资格不符。"
 examples_zh:
-  - 使用PMLA 投稿处理此任务
-  - 帮我将PMLA 投稿应用到当前项目中
+  - "明天要在 ScholarOne 提交 PMLA，帮我做投稿前的最后检查"
+  - "帮我核对 PMLA 稿件是否完全匿名、字数合规并准备好封面页和 AI 使用声明"
 ---
 
 # Submission Preflight (pmla-submission)

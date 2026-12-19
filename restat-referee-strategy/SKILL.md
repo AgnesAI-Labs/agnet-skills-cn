@@ -15,12 +15,11 @@ tags:
 examples:
   - Use restat referee strategy for this task
   - Help me apply restat referee strategy to my current project
-name_zh: "Restat 审稿策略"
-description_zh: >-
-  Restat 审稿策略：面向Review of Economics and Statistics的学术投稿与评审技能，围绕Restat 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论审稿人策略"
+description_zh: "在投稿前站在《经济学与统计学评论》（REStat）审稿人角度预演可能的第一轮质疑：他们通常先攻识别和测量，因此可据此梳理威胁与防御、决定哪些稳健性检查进正文、哪些放在线附录，并提前在引言和稳健性部分作答。"
 examples_zh:
-  - 使用Restat 审稿策略处理此任务
-  - 帮我将Restat 审稿策略应用到当前项目中
+  - "投 REStat 前帮我站在审稿人角度找出识别和测量上最容易被攻击的点"
+  - "哪些稳健性检验该放进 REStat 正文，哪些放在线附录？帮我规划"
 ---
 
 # Referee Strategy (restat-referee-strategy)

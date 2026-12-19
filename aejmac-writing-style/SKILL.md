@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aejmac writing style for this task
   - Help me apply aejmac writing style to my current project
-name_zh: "Aejmac 写作风格"
-description_zh: >-
-  Aejmac 写作风格：面向AEJ Macroeconomics的学术投稿与评审技能，围绕Aejmac 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 宏观经济学写作规范"
+description_zh: "按 AEA 文风和广泛兴趣宏观的行文弧线修订 AEJ: Macro 稿件的摘要与引言：先用一般宏观经济学家能懂的语言提出问题和核心数量，再展开 DSGE 符号或 SVAR 方法，并遵守不超过 100 词的摘要限制。"
 examples_zh:
-  - 使用Aejmac 写作风格处理此任务
-  - 帮我将Aejmac 写作风格应用到当前项目中
+  - "帮我重写 AEJ Macro 引言，先讲清宏观问题再上模型符号"
+  - "我的摘要超过 100 词了，怎么压缩又不丢核心数量？"
 ---
 
 # Writing Style (aejmac-writing-style)

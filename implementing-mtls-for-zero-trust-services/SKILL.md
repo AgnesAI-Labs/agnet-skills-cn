@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing mtls for zero trust services for this task
   - Help me apply implementing mtls for zero trust services to my current project
-name_zh: "实施 MTLS 零信任服务"
-description_zh: >-
-  实施 MTLS 零信任服务：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "零信任服务 mTLS"
+description_zh: "配置微服务间的双向 TLS（mTLS）认证，用 Python cryptography 生成证书、用 ssl 模块校验证书链和有效期，并可审计服务间的 mTLS 部署状态，用于零信任服务间身份认证。"
 examples_zh:
-  - 使用实施 MTLS 零信任服务处理此任务
-  - 帮我将实施 MTLS 零信任服务应用到当前项目中
+  - "用 Python cryptography 给微服务生成客户端和服务端证书，实现双向 TLS 校验"
+  - "审计我们哪些内部服务还在用单向 TLS，需要补上 mTLS"
 ---
 
 # Implementing mTLS for Zero Trust Services

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing application whitelisting with applocker for this task
   - Help me apply implementing application whitelisting with applocker to my current project
-name_zh: "实施应用 Whitelisting Applocker"
-description_zh: >-
-  实施应用 Whitelisting Applocker：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AppLocker 应用白名单实施"
+description_zh: "使用 Windows AppLocker 实施应用白名单，限制终端上未授权软件的执行，减少恶意软件、影子 IT、LOLBins 与脚本攻击面，并满足 PCI DSS 6.4.3、NIST 800-53 CM-7、ACSC Essential Eight 等合规要求。"
 examples_zh:
-  - 使用实施应用 Whitelisting Applocker处理此任务
-  - 帮我将实施应用 Whitelisting Applocker应用到当前项目中
+  - "用 AppLocker 只允许 Program Files 和签名的安装包运行，禁止用户从 Downloads 执行 exe 和脚本"
+  - "给财务部门终端配置 AppLocker 白名单并先用审计模式评估影响"
 ---
 # Implementing Application Whitelisting with AppLocker
 

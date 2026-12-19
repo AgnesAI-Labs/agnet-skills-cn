@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hrm contribution framing for this task
   - Help me apply hrm contribution framing to my current project
-name_zh: "HRM 贡献定位"
-description_zh: >-
-  HRM 贡献定位：面向Human Resource Management的学术投稿与评审技能，围绕HRM 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理贡献凝练"
+description_zh: "为 Wiley 期刊 Human Resource Management 稿件打磨一句话核心主张，同时呈现该刊要求的双重贡献：学术推进与对劳动力政策或 HRM 实践的明确启示，适用于理论贡献清晰但实践意义缺位或反之的情形；不负责搭建理论。"
 examples_zh:
-  - 使用HRM 贡献定位处理此任务
-  - 帮我将HRM 贡献定位应用到当前项目中
+  - "我的 HRM 稿子审稿人说学术贡献有了但实践意义太虚，帮我重写贡献陈述"
+  - "帮我用一句话说清这篇 Human Resource Management 论文给 HR 实践带来的改变"
 ---
 
 # Contribution Framing (hrm-contribution-framing)

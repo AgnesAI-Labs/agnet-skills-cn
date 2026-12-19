@@ -14,12 +14,11 @@ tags:
 examples:
   - Use infocom writing style for this task
   - Help me apply infocom writing style to my current project
-name_zh: "Infocom 写作风格"
-description_zh: >-
-  Infocom 写作风格：面向INFOCOM的学术投稿与评审技能，围绕Infocom 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 写作风格"
+description_zh: "修改 IEEE INFOCOM 论文的行文：开头先交代网络问题与系统模型，让定理或协议设计有实际回报，评估与声明相称，用防御式写作提前回应质疑（因为没有 rebuttal），保持双盲措辞并精打细算地使用九页双栏篇幅。"
 examples_zh:
-  - 使用Infocom 写作风格处理此任务
-  - 帮我将Infocom 写作风格应用到当前项目中
+  - "帮我改 INFOCOM 论文的引言，把网络问题和系统模型提前讲清楚"
+  - "没有 rebuttal，INFOCOM 论文里该怎么用写作提前堵住审稿人的质疑？"
 ---
 
 # INFOCOM Writing Style

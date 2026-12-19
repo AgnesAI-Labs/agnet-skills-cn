@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing honeypot for ransomware detection for this task
   - Help me apply implementing honeypot for ransomware detection to my current project
-name_zh: "实施 Honeypot 勒索软件检测"
-description_zh: >-
-  实施 Honeypot 勒索软件检测：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件蜜罐检测"
+description_zh: "通过部署诱饵文件、蜜罐共享和诱饵系统，在勒索软件尝试加密或横向移动的最早阶段发出告警，包含 Canary 令牌、模拟高价值目标的蜜罐共享以及 Thinkst Canary 硬件设备。"
 examples_zh:
-  - 使用实施 Honeypot 勒索软件检测处理此任务
-  - 帮我将实施 Honeypot 勒索软件检测应用到当前项目中
+  - "在文件服务器上布一批诱饵文件，勒索软件一加密就立刻告警"
+  - "设计一个蜜罐共享目录来发现内网横向移动和加密前的数据暂存"
 ---
 # Implementing Honeypot for Ransomware Detection
 

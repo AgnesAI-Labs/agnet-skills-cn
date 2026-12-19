@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acr tables figures for this task
   - Help me apply acr tables figures to my current project
-name_zh: "ACR 表格与图表"
-description_zh: >-
-  ACR 表格与图表：面向Accounting Research的学术投稿与评审技能，围绕ACR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究表格与图表"
+description_zh: "在稳健性定稿后打磨《会计研究》的表格与图表：主表控制列数、准确报告系数精度，并把回归系数换算成可解读的会计经济量级而非只看显著性星号，同时给出规范的事件研究和平行趋势图。"
 examples_zh:
-  - 使用ACR 表格与图表处理此任务
-  - 帮我将ACR 表格与图表应用到当前项目中
+  - "帮我给主表补上经济意义解读，别只报系数和星号"
+  - "这篇稿子的事件研究平行趋势图该怎么画才规范？"
 ---
 
 # 表格与经济意义（acr-tables-figures）

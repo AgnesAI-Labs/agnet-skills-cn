@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieeesp author response for this task
   - Help me apply ieeesp author response to my current project
-name_zh: "Ieeesp 作者回复"
-description_zh: >-
-  Ieeesp 作者回复：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 审稿回复"
+description_zh: "为进入第二轮评审的 IEEE S&P 论文起草审稿回复：在约五天窗口内分诊意见，按 750 词非交互式或交互式模式（可补结果并交修订 PDF）撰写，回应自适应攻击、威胁模型与伦理质疑。"
 examples_zh:
-  - 使用Ieeesp 作者回复处理此任务
-  - 帮我将Ieeesp 作者回复应用到当前项目中
+  - "收到 IEEE S&P 第二轮评审的 750 词 rebuttal 要求，帮我梳理要回答哪些关键反对意见"
+  - "审稿人质疑我的防御没考虑自适应攻击，回复该怎么写？"
 ---
 
 # IEEE S&P Author Response

@@ -16,11 +16,10 @@ examples:
   - Use cav related work for this task
   - Help me apply cav related work to my current project
 name_zh: "CAV 相关工作"
-description_zh: >-
-  CAV 相关工作：面向CAV的学术投稿与评审技能，围绕CAV 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 CAV 投稿放进 CAV、TACAS、FMCAD、VMCAI、POPL/PLDI 及 FMSD、JAR、TOCL、STTT 等验证文献中定位，写增量式对比而非引文目录，正确归属基准和工具脉络、保持自引双盲并处理同期与旧版重叠。"
 examples_zh:
-  - 使用CAV 相关工作处理此任务
-  - 帮我将CAV 相关工作应用到当前项目中
+  - "帮我改写 CAV 论文相关工作，突出与最近工具的 delta"
+  - "CAV 对双投和有先前版本有规定，帮我检查相关工作与自引是否合规"
 ---
 
 # CAV Related Work

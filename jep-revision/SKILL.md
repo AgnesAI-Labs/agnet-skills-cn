@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jep revision for this task
   - Help me apply jep revision to my current project
-name_zh: "JEP 修订"
-description_zh: >-
-  JEP 修订：面向Journal of Economic Perspectives的学术投稿与评审技能，围绕JEP 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济展望杂志修回策略"
+description_zh: "回应《经济展望杂志》编辑与编辑部的修改意见：围绕可读性、平衡、框架与篇幅四大杠杆调整文章，并用协作、响应的姿态撰写回复，而非反驳匿名审稿人。"
 examples_zh:
-  - 使用JEP 修订处理此任务
-  - 帮我将JEP 修订应用到当前项目中
+  - "JEP 管理编辑发回了满是批注的稿子，帮我理出修改计划并写回复"
+  - "编辑说文章不够通俗平衡，帮我逐条回应并安排修改"
 ---
 
 # Revision (jep-revision)

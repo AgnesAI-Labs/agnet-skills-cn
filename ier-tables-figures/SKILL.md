@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ier tables figures for this task
   - Help me apply ier tables figures to my current project
-name_zh: "IER 表格与图表"
-description_zh: >-
-  IER 表格与图表：面向International Economic Review的学术投稿与评审技能，围绕IER 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IER 图表制作"
+description_zh: "改进 International Economic Review 稿件中的表格与图：让每个图表只回答一个问题，清楚呈现结构参数识别与精度、理论比较静态或回归的经济量级，并控制在 50 页总上限内，不生成底层数据。"
 examples_zh:
-  - 使用IER 表格与图表处理此任务
-  - 帮我将IER 表格与图表应用到当前项目中
+  - "我的结构模型参数表看不出识别和精度，帮我把 IER 表格重新设计一下"
+  - "回归表全是系数和星号，怎么改成能讲清经济量级的展示？"
 ---
 
 # Tables and Figures (ier-tables-figures)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nejm fit for this task
   - Help me apply nejm fit to my current project
-name_zh: "NEJM 契合"
-description_zh: >-
-  NEJM 契合：面向NEJM的学术投稿与评审技能，围绕NEJM 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新英格兰医学杂志期刊匹配"
+description_zh: "在动笔前评估临床研究能否达到《新英格兰医学杂志》（NEJM）的门槛：是否改变临床实践、方法是否严谨、结论是否可推广，并帮助在 NEJM、Lancet、JAMA 和专科期刊之间做选择。"
 examples_zh:
-  - 使用NEJM 契合处理此任务
-  - 帮我将NEJM 契合应用到当前项目中
+  - "我的随机试验结果能冲 NEJM 还是更适合投专科期刊？"
+  - "投稿前帮我按临床重要性、严谨性和普适性三关评估这篇研究"
 ---
 
 # Clinical Significance Fit (nejm-fit)

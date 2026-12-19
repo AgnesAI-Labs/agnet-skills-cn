@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychrev literature positioning for this task
   - Help me apply psychrev literature positioning to my current project
-name_zh: "Psychrev 文献定位"
-description_zh: >-
-  Psychrev 文献定位：面向Psychological Review的学术投稿与评审技能，围绕Psychrev 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学评论文献定位"
+description_zh: "把《心理学评论》（Psychological Review）论文放进理论对话中：点明它延伸了哪些理论，更重要的是它要击败或吸纳哪些竞争模型。技能负责理论与文献定位，不构建模型，也不做正面对比预测的推导。"
 examples_zh:
-  - 使用Psychrev 文献定位处理此任务
-  - 帮我将Psychrev 文献定位应用到当前项目中
+  - "帮我在引言里写清楚这篇心理学评论理论到底改进了谁的模型、和哪些竞争模型正面竞争"
+  - "审稿人问我的理论和现有模型有何不同，帮我梳理必须点名的对手理论"
 ---
 
 # Literature Positioning (psychrev-literature-positioning)

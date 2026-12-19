@@ -17,12 +17,11 @@ tags:
 examples:
   - Use collecting volatile evidence from compromised host for this task
   - Help me apply collecting volatile evidence from compromised host to my current project
-name_zh: "收集 Volatile 证据 Compromised 主机"
-description_zh: >-
-  收集 Volatile 证据 Compromised 主机：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "失陷主机易失证据采集"
+description_zh: "按易失性顺序从失陷主机采集内存、网络连接、运行进程和系统状态等易失性取证证据，记录保管链，在隔离关机或修复前尽量保留用于无文件恶意软件分析和法律取证的数据。"
 examples_zh:
-  - 使用收集 Volatile 证据 Compromised 主机处理此任务
-  - 帮我将收集 Volatile 证据 Compromised 主机应用到当前项目中
+  - "这台主机疑似中了无文件恶意软件，先帮我按易失性顺序采集内存、连接和进程信息"
+  - "在隔离失陷主机之前，怎么规范采集易失证据并记录完整保管链"
 ---
 
 # Collecting Volatile Evidence from Compromised Hosts

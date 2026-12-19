@@ -16,12 +16,11 @@ tags:
 examples:
   - Use comparative economic and social systems for this task
   - Help me apply comparative economic and social systems to my current project
-name_zh: "Comparative 经济社会系统"
-description_zh: >-
-  Comparative 经济社会系统：面向中文社会科学期刊的学术投稿与评审技能，围绕Comparative 经济社会系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济社会体制比较期刊匹配"
+description_zh: "判断中文经济社会学或经管稿件是否适合投 CSSCI 双月刊《经济社会体制比较》，该刊由中央党史和文献研究院主管、中央编译出版社主办，以比较视角与制度分析见长；核对选题契合、比较框架、摘要关键词体例与退稿风险。"
 examples_zh:
-  - 使用Comparative 经济社会系统处理此任务
-  - 帮我将Comparative 经济社会系统应用到当前项目中
+  - "我写的市场化改革比较研究适合投《经济社会体制比较》吗？"
+  - "帮我把这篇政策罗列型稿件改写成比较制度分析的框架"
 ---
 
 # 《经济社会体制比较》投稿（comparative-economic-and-social-systems）

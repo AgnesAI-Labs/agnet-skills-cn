@@ -15,11 +15,10 @@ examples:
   - Use issta writing style for this task
   - Help me apply issta writing style to my current project
 name_zh: "ISSTA 写作风格"
-description_zh: >-
-  ISSTA 写作风格：面向ISSTA的学术投稿与评审技能，围绕ISSTA 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 ISSTA 的习惯修改论文：先讲清威胁模型再展开技术，明确评估契约，写出不落俗套的效度威胁讨论，把结论限定在已测试对象之内，用双盲措辞并适应 18 页单栏 acmsmall 的篇幅，让熟悉该方向的专业审稿人信服。"
 examples_zh:
-  - 使用ISSTA 写作风格处理此任务
-  - 帮我将ISSTA 写作风格应用到当前项目中
+  - "帮我按 ISSTA 的结构重写方法和评估部分，先交代威胁模型"
+  - "审稿人说我们的效度威胁是套话，帮我重写这一节并结合实际实验分析"
 ---
 
 # ISSTA Writing Style

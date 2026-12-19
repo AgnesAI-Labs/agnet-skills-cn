@@ -15,12 +15,11 @@ tags:
 examples:
   - Use popdevr data analysis for this task
   - Help me apply popdevr data analysis to my current project
-name_zh: "Popdevr 数据分析"
-description_zh: >-
-  Popdevr 数据分析：面向Population and Development Review的学术投稿与评审技能，围绕Popdevr 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口与发展评论数据分析"
+description_zh: "为《人口与发展评论》（PDR）稿件执行并报告分析，以通过专家双匿名评审：正确构造率与生命表、诚实报告不确定性、规范使用分解、事件史、年龄—时期—队列和预测等方法，并说明每个数量对发展政策的意义。"
 examples_zh:
-  - 使用Popdevr 数据分析处理此任务
-  - 帮我将Popdevr 数据分析应用到当前项目中
+  - "帮我按 PDR 要求检查出生率构造和生命表，并说明它对发展的含义"
+  - "这篇 PDR 论文做了分解分析，结果部分怎么报告不确定性和政策意义？"
 ---
 
 # Data Analysis (popdevr-data-analysis)

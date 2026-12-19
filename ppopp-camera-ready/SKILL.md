@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ppopp camera ready for this task
   - Help me apply ppopp camera ready to my current project
-name_zh: "PPOPP 终稿准备"
-description_zh: >-
-  PPOPP 终稿准备：面向PPoPP的学术投稿与评审技能，围绕PPOPP 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 最终版准备"
+description_zh: "准备 PPoPP 录用论文最终版：系统去匿名、填写 ACM 版权与 CCS 元数据、恢复硬件名称和致谢、为产物申请 DOI 与徽章永久化，并通过双栏 acmart sigplan 的 ACM 生产检查。"
 examples_zh:
-  - 使用PPOPP 终稿准备处理此任务
-  - 帮我将PPOPP 终稿准备应用到当前项目中
+  - "PPoPP 录用了，帮我做 camera-ready 的去匿名和 ACM 元数据检查"
+  - "PPoPP 最终版要把产物 DOI 和徽章写进去，具体该放哪里？"
 ---
 
 # PPoPP Camera-Ready

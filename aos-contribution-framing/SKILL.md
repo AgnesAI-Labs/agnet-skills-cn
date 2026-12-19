@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aos contribution framing for this task
   - Help me apply aos contribution framing to my current project
-name_zh: "AOS 贡献定位"
-description_zh: >-
-  AOS 贡献定位：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会贡献凝练"
+description_zh: "阐明《会计、组织与社会》(AOS) 论文的贡献，把发现转化为能改变学界对会计的社会、组织、行为或制度运作理解的论断，避免只写「来自某情境的首个证据」或「扩展了某文献」。"
 examples_zh:
-  - 使用AOS 贡献定位处理此任务
-  - 帮我将AOS 贡献定位应用到当前项目中
+  - "我的 AOS 论文讨论部分只是复述发现，帮我提炼出改变学界理解的贡献"
+  - "审稿人问这篇文章除了案例还贡献了什么，帮我重写贡献段"
 ---
 
 # Contribution Framing (aos-contribution-framing)

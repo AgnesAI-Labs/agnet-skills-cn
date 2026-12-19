@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieee visualization conference for this task
   - Help me apply ieee visualization conference to my current project
-name_zh: "IEEE 可视化会议"
-description_zh: >-
-  IEEE 可视化会议：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 可视化会议提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 投稿适配"
+description_zh: "评估可视化论文是否适合投 IEEE 可视化会议（IEEE VIS），覆盖信息可视化、科学可视化、可视分析与可视化评估，要求任务定义明确、视觉编码有依据，且评估方式与贡献类型匹配。"
 examples_zh:
-  - 使用IEEE 可视化会议处理此任务
-  - 帮我将IEEE 可视化会议应用到当前项目中
+  - "我的科学可视化论文适合投 IEEE VIS 吗？"
+  - "按 IEEE VIS 的要求检查这篇可视分析论文的任务和评估设计"
 ---
 
 # IEEE Visualization Conference (IEEE VIS)

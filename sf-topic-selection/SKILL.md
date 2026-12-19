@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sf topic selection for this task
   - Help me apply sf topic selection to my current project
-name_zh: "SF 选题定位"
-description_zh: >-
-  SF 选题定位：面向Social Forces的学术投稿与评审技能，围绕SF 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》选题定位"
+description_zh: "判断研究项目是否适合《社会力量》这一以社会学为核心的综合性社会科学期刊，该刊重视方法严谨与面向广泛读者的理论贡献，并帮助框定研究问题和确定定位。"
 examples_zh:
-  - 使用SF 选题定位处理此任务
-  - 帮我将SF 选题定位应用到当前项目中
+  - "这个社会学计算研究适不适合投 Social Forces？"
+  - "帮我判断这篇论文投《社会力量》还是更合适的专业期刊，并拟出核心问题"
 ---
 
 # Topic Selection & Fit (sf-topic-selection)

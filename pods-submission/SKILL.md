@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pods submission for this task
   - Help me apply pods submission to my current project
-name_zh: "PODS 投稿"
-description_zh: >-
-  PODS 投稿：面向PODS的学术投稿与评审技能，围绕PODS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODS 投稿检查"
+description_zh: "上传 EasyChair 前审计 ACM PODS 研究论文投稿：所选投稿周期的摘要与全文截止、acmsmall[review,anonymous] 格式与 15 页预算、随稿件提交的证明附录、轻双盲、利益冲突声明、PACMMOD 出版，以及 AoE 截稿前的桌拒排查。"
 examples_zh:
-  - 使用PODS 投稿处理此任务
-  - 帮我将PODS 投稿应用到当前项目中
+  - "明天要交 PODS，帮我检查 acmsmall 匿名格式、15 页和证明附录"
+  - "PODS 投稿周期有好几轮，帮我确认这轮的摘要和全文截止时间并过一遍清单"
 ---
 
 # PODS Submission

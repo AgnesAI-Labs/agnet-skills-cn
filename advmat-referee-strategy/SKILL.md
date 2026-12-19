@@ -15,12 +15,11 @@ tags:
 examples:
   - Use advmat referee strategy for this task
   - Help me apply advmat referee strategy to my current project
-name_zh: "Advmat 审稿策略"
-description_zh: >-
-  Advmat 审稿策略：面向Advanced Materials的学术投稿与评审技能，围绕Advmat 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料审稿人策略"
+description_zh: "规划 Advanced Materials 投稿的推荐与回避审稿人，并预先化解材料审稿人最常提出的质疑：所选审稿人需同时覆盖合成表征与器件性能两类专长，并提前在稿件中回应可预见的反对意见。"
 examples_zh:
-  - 使用Advmat 审稿策略处理此任务
-  - 帮我将Advmat 审稿策略应用到当前项目中
+  - "Advanced Materials 投稿系统让我填推荐和回避审稿人，该怎么选？"
+  - "帮我预判材料审稿人会挑哪些毛病，并在正文里提前回应"
 ---
 
 # Advanced Materials Referee Strategy (advmat-referee-strategy)

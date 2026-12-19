@@ -16,11 +16,10 @@ examples:
   - Use aaai review process for this task
   - Help me apply aaai review process to my current project
 name_zh: "AAAI 审稿流程"
-description_zh: >-
-  AAAI 审稿流程：面向AAAI的学术投稿与评审技能，围绕AAAI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释并规划 AAAI 的两阶段评审流程：第一阶段的三位审稿人（含一份非决定性的 AI 审稿）、早期拒稿风险、第二阶段的追加评审、作者反馈窗口、SPC/AC 讨论与最终决定，并给出投稿和审稿回复策略。"
 examples_zh:
-  - 使用AAAI 审稿流程处理此任务
-  - 帮我将AAAI 审稿流程应用到当前项目中
+  - "AAAI 的两阶段评审到底怎么运作，第一阶段被拒的风险主要来自哪里？"
+  - "我的论文进了第二阶段，新增的审稿人会看到第一阶段意见吗？"
 ---
 
 # AAAI Review Process

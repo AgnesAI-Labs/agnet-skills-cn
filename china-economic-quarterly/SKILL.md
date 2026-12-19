@@ -15,12 +15,11 @@ tags:
 examples:
   - Use china economic quarterly for this task
   - Help me apply china economic quarterly to my current project
-name_zh: "CHINA 经济季刊"
-description_zh: >-
-  CHINA 经济季刊：面向中文社会科学期刊的学术投稿与评审技能，围绕CHINA 经济季刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊期刊定位"
+description_zh: "判断稿件是否适合《经济学(季刊)》：该刊由北大 CCER 主办，是国内最贴近国际经济学主流范式、方法规范要求最严的中文刊，适合需要干净结构模型或可信因果识别、严谨计量表达和前沿框架的研究。"
 examples_zh:
-  - 使用CHINA 经济季刊处理此任务
-  - 帮我将CHINA 经济季刊应用到当前项目中
+  - "这篇用准实验识别政策的稿子投《经济学(季刊)》对口吗？"
+  - "按《经济学(季刊)》对方法规范的要求检查我的实证设计"
 ---
 
 # 《经济学(季刊)》投稿（china-economic-quarterly）

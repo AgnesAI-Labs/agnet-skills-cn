@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmsc behavioral om for this task
   - Help me apply jmsc behavioral om to my current project
-name_zh: "JMSC Behavioral OM 技能"
-description_zh: >-
-  JMSC Behavioral OM 技能：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC Behavioral OM 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报行为运作建模"
+description_zh: "走《管理科学学报》的行为运作路径：设计受控实验、操纵检验和含行为参数的模型，从数据中识别偏差参数，让贡献成为一个能解释行为的模型而不只是报告实验效应。"
 examples_zh:
-  - 使用JMSC Behavioral OM 技能处理此任务
-  - 帮我将JMSC Behavioral OM 技能应用到当前项目中
+  - "我做了一个订货偏差的行为实验，怎么按《管理科学学报》的标准设计操纵检验和行为模型识别？"
+  - "审稿人说我的行为运作稿件只有实验没有模型，帮我补一个可识别的行为参数模型"
 ---
 
 # 行为运作（jmsc-behavioral-om）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use expecon robustness for this task
   - Help me apply expecon robustness to my current project
-name_zh: "Expecon 稳健性"
-description_zh: >-
-  Expecon 稳健性：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学稳健性检验"
+description_zh: "排除 ExpEcon 结果中的功效不足、多重比较、推断单位不当、样本排除规则或设计选择带来的伪影，强化统计论证（不负责设计实验或撰写正文）。"
 examples_zh:
-  - 使用Expecon 稳健性处理此任务
-  - 帮我将Expecon 稳健性应用到当前项目中
+  - "我跑了多个处理和多个结果变量，多重比较校正该怎么做？"
+  - "改变排除规则结果就变了，审稿人会怎么质疑，该怎么检验稳健性？"
 ---
 
 # Robustness & Inference (expecon-robustness)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amr topic selection for this task
   - Help me apply amr topic selection to my current project
-name_zh: "AMR 选题定位"
-description_zh: >-
-  AMR 选题定位：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论选题定位"
+description_zh: "当理论困惑是 AMR 稿件的瓶颈时，判断一个想法是否够得上理论构建并符合 AMR 定位：是否存在值得解释的「理论困惑」，而非只是可执行的实证研究。"
 examples_zh:
-  - 使用AMR 选题定位处理此任务
-  - 帮我将AMR 选题定位应用到当前项目中
+  - "我这个现象挺有意思但还没有理论，够不够格投 AMR"
+  - "帮我判断这个想法是值得构建理论还是只是一个该去跑数据的实证研究"
 ---
 
 # Topic Selection: Is There a Theoretical Puzzle? (amr-topic-selection)

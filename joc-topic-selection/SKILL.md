@@ -15,12 +15,11 @@ tags:
 examples:
   - Use joc topic selection for this task
   - Help me apply joc topic selection to my current project
-name_zh: "JOC 选题定位"
-description_zh: >-
-  JOC 选题定位：面向Journal of Communication的学术投稿与评审技能，围绕JOC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播学杂志选题定位"
+description_zh: "判断一个传播学项目是否适合国际传播学会的旗舰刊《传播学杂志》（JoC），以及该投原创文章还是 JoC Forum；该刊看重跨传播学研究的普遍意义，而不是单平台的新奇性。"
 examples_zh:
-  - 使用JOC 选题定位处理此任务
-  - 帮我将JOC 选题定位应用到当前项目中
+  - "我研究的是某个短视频平台的用户行为，够不够 JoC 的普遍传播学意义？"
+  - "帮我判断这篇传播学稿件该投 JoC 的原创研究还是 JoC Forum"
 ---
 
 # Topic Selection & Fit (joc-topic-selection)

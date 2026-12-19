@@ -13,12 +13,11 @@ tags:
 examples:
   - Use e government for this task
   - Help me apply e government to my current project
-name_zh: "E Government 技能"
-description_zh: >-
-  E Government 技能：面向中文社会科学期刊的学术投稿与评审技能，围绕E Government 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子政务投稿定位"
+description_zh: "《电子政务》中文稿件的选刊定位与改写工具：判断选题是否契合政务数据治理、数字政府与平台监管等方向，核对摘要与引注体例、多阶段审稿流程，并列出常见拒稿风险和改投建议。"
 examples_zh:
-  - 使用E Government 技能处理此任务
-  - 帮我将E Government 技能应用到当前项目中
+  - "我这篇写基层数字治理的论文适不适合投《电子政务》？"
+  - "按《电子政务》的摘要格式和引注规范检查稿件，并说说哪些地方容易被拒"
 ---
 
 # 《电子政务》投稿（e-government）

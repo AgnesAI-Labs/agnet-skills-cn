@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jape literature positioning for this task
   - Help me apply jape literature positioning to my current project
-name_zh: "JAPE 文献定位"
-description_zh: >-
-  JAPE 文献定位：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》文献定位"
+description_zh: "将《应用计量经济学杂志》（Journal of Applied Econometrics）稿件与已有应用计量研究、所用方法及该刊自身的可复现论文和 Data Archive 对照定位，把研究缺口表述为应用或复现上的推进。"
 examples_zh:
-  - 使用JAPE 文献定位处理此任务
-  - 帮我将JAPE 文献定位应用到当前项目中
+  - "帮我把这篇应用计量论文的相关工作定位到 Journal of Applied Econometrics 的可复现研究脉络上"
+  - "我的文献综述没体现 Journal of Applied Econometrics 重视复现的特点，帮我重写定位"
 ---
 
 # Literature Positioning for JAE (jape-literature-positioning)

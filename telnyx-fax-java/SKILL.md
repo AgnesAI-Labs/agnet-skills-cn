@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx fax java for this task
   - Help me apply telnyx fax java to my current project
-name_zh: "Telnyx 传真 Java"
-description_zh: >-
-  Telnyx 传真 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 传真收发（Java）"
+description_zh: "通过 Telnyx Java SDK 发送传真、查询传真状态，并维护传真应用和媒体内容。"
 examples_zh:
-  - 使用Telnyx 传真 Java处理此任务
-  - 帮我将Telnyx 传真 Java应用到当前项目中
+  - "用 Java SDK 发送传真文件并获取传真 ID"
+  - "用 Java 列出账户下的传真应用"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

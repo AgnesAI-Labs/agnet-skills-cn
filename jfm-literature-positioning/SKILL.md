@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfm literature positioning for this task
   - Help me apply jfm literature positioning to my current project
-name_zh: "JFM 文献定位"
-description_zh: >-
-  JFM 文献定位：面向Journal of Financial Markets的学术投稿与评审技能，围绕JFM 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFM 金融市场杂志文献定位"
+description_zh: "把《金融市场杂志》（JFM）稿件定位到市场微观结构前沿及其与 JF、JFE、RFS、JFQA 的关系，锚定 Kyle、Glosten-Milgrom 等理论谱系，让微观结构内行一眼看出新意。"
 examples_zh:
-  - 使用JFM 文献定位处理此任务
-  - 帮我将JFM 文献定位应用到当前项目中
+  - "我的贡献句写得太泛，帮我改写成市场微观结构专家一眼能认出的定位"
+  - "审稿人问为什么没引 Kyle (1985)，帮我梳一遍必须锚定的微观结构理论脉络"
 ---
 
 # Literature Positioning (jfm-literature-positioning)

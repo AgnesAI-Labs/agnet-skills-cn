@@ -16,12 +16,11 @@ tags:
 examples:
   - Use configuring windows event logging for detection for this task
   - Help me apply configuring windows event logging for detection to my current project
-name_zh: "配置 Windows 事件日志检测"
-description_zh: >-
-  配置 Windows 事件日志检测：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows 事件日志检测配置"
+description_zh: "通过高级审计策略配置 Windows 事件日志，为威胁检测和取证生成高保真安全事件，启用登录、进程创建（含命令行 4688）、特权使用和对象访问审计并转发到 SIEM。"
 examples_zh:
-  - 使用配置 Windows 事件日志检测处理此任务
-  - 帮我将配置 Windows 事件日志检测应用到当前项目中
+  - "帮我配置 Windows 高级审计策略，开启 4688 命令行记录并转发到 SIEM"
+  - "给域控和服务器开启登录与特权使用审计，确保事件日志容量和转发正常"
 ---
 # Configuring Windows Event Logging for Detection
 

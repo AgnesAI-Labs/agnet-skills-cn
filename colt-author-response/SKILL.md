@@ -15,12 +15,11 @@ tags:
 examples:
   - Use colt author response for this task
   - Help me apply colt author response to my current project
-name_zh: "COLT 作者回复"
-description_zh: >-
-  COLT 作者回复：面向COLT的学术投稿与评审技能，围绕COLT 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLT 作者答复"
+description_zh: "撰写 COLT 审稿回复：处理证明正确性质疑、紧界与技术创新性质疑，注意领域主席可在审稿回复期向审稿人透露身份的特殊规则，并针对定理优先论文选择何处让步、何处补证。"
 examples_zh:
-  - 使用COLT 作者回复处理此任务
-  - 帮我将COLT 作者回复应用到当前项目中
+  - "COLT 审稿人说命题 2 证明有漏洞，帮我组织回复并指出附录哪一行补上了"
+  - "审稿人质疑我的界不够紧，帮我写 COLT rebuttal 并决定哪些部分让步"
 ---
 
 # COLT Author Response

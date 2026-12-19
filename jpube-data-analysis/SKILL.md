@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpube data analysis for this task
   - Help me apply jpube data analysis to my current project
-name_zh: "JPUBE 数据分析"
-description_zh: >-
-  JPUBE 数据分析：面向Journal of Public Economics的学术投稿与评审技能，围绕JPUBE 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共经济学杂志数据分析"
+description_zh: "执行 JPubE 稿件的实证分析：行政税收、转移支付、医疗等登记数据，弹性与聚束估计，充分统计量和 MVPF 计算，以及异质性与稳健性。按既定识别方案跑分析，不负责设计因果识别本身。"
 examples_zh:
-  - 使用JPUBE 数据分析处理此任务
-  - 帮我将JPUBE 数据分析应用到当前项目中
+  - "帮我把税务登记数据算出的弹性换算成 MVPF 和福利影响"
+  - "我的 JPubE 论文用行政数据做了聚束估计，帮我补异质性和公开数据限制下的稳健性"
 ---
 
 # Data Analysis (jpube-data-analysis)

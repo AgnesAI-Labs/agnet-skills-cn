@@ -15,11 +15,10 @@ examples:
   - Use isca supplementary for this task
   - Help me apply isca supplementary to my current project
 name_zh: "ISCA 补充材料"
-description_zh: >-
-  ISCA 补充材料：面向ISCA的学术投稿与评审技能，围绕ISCA 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 ISCA 投稿在 11 页正文之外还能附带什么：评审者只看得到正文，因此关键内容必须留在页数预算内；说明如何在双盲下使用完全匿名的产物链接、为修改窗口预留材料，并规划录用后的公开发布。"
 examples_zh:
-  - 使用ISCA 补充材料处理此任务
-  - 帮我将ISCA 补充材料应用到当前项目中
+  - "ISCA 只有 11 页正文，帮我决定哪些实验细节必须留在正文、哪些等录用了再放产物链接"
+  - "ISCA 允许放匿名 GitHub 链接吗？帮我检查这个链接会不会暴露身份"
 ---
 
 # ISCA Supplementary Strategy

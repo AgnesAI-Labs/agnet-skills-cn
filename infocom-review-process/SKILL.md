@@ -15,12 +15,11 @@ tags:
 examples:
   - Use infocom review process for this task
   - Help me apply infocom review process to my current project
-name_zh: "Infocom 审稿流程"
-description_zh: >-
-  Infocom 审稿流程：面向INFOCOM的学术投稿与评审技能，围绕Infocom 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 审稿流程"
+description_zh: "解析 IEEE INFOCOM 的大规模评审机制：EDAS 双盲提交、自动化论文与审稿人匹配、两级 TPC 与 early-reject 阶段、传统上缺少作者审稿回复、TPC 讨论定案，以及与 SIGCOMM/NSDI 的差别。"
 examples_zh:
-  - 使用Infocom 审稿流程处理此任务
-  - 帮我将Infocom 审稿流程应用到当前项目中
+  - "INFOCOM 的审稿流程是怎样的，没有 rebuttal 的话我的分数怎么形成？"
+  - "投 INFOCOM 时怎么设置 topic tags 和摘要，才能被自动分配给合适的 TPC 成员？"
 ---
 
 # INFOCOM Review Process

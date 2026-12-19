@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jel organizing framework for this task
   - Help me apply jel organizing framework to my current project
-name_zh: "JEL Organizing 框架"
-description_zh: >-
-  JEL Organizing 框架：面向Journal of Economic Literature的学术投稿与评审技能，围绕JEL Organizing 框架提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济文献杂志组织框架"
+description_zh: "《经济文献杂志》综述成败在于能否提出一个组织框架这个「脊柱」，把文献清单变成关于该领域的论证，避免写成逐篇摘要式的注释书目。"
 examples_zh:
-  - 使用JEL Organizing 框架处理此任务
-  - 帮我将JEL Organizing 框架应用到当前项目中
+  - "我的 JEL 综述草稿读起来像论文清单，帮我设计一套组织框架"
+  - "帮我给这个综述选一个统一的分类体系并说明为什么合适"
 ---
 
 # Organizing Framework — the Survey's Spine (jel-organizing-framework)

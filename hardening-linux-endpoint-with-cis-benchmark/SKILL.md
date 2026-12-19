@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hardening linux endpoint with cis benchmark for this task
   - Help me apply hardening linux endpoint with cis benchmark to my current project
-name_zh: "加固 Linux 端点 CIS 基准"
-description_zh: >-
-  加固 Linux 端点 CIS 基准：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Linux 端点 CIS 基线加固"
+description_zh: "依据 CIS Benchmark 对 Ubuntu、RHEL、CentOS 等 Linux 服务器进行安全加固，降低攻击面并满足 PCI DSS、HIPAA、SOC 2 等合规基线，可用 OpenSCAP、CIS-CAT、Ansible 或脚本自动化实施。"
 examples_zh:
-  - 使用加固 Linux 端点 CIS 基准处理此任务
-  - 帮我将加固 Linux 端点 CIS 基准应用到当前项目中
+  - "用 OpenSCAP 按 CIS Level 1 扫描这台 Ubuntu 服务器，并给出加固脚本"
+  - "把 RHEL 的安全基线写成 Ansible playbook，覆盖 SSH、审计日志和内核参数"
 ---
 # Hardening Linux Endpoint with CIS Benchmark
 

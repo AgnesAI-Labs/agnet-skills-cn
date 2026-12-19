@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icdt artifact evaluation for this task
   - Help me apply icdt artifact evaluation to my current project
-name_zh: "ICDT 制品评估"
-description_zh: >-
-  ICDT 制品评估：面向ICDT的学术投稿与评审技能，围绕ICDT 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDT 产物评估"
+description_zh: "说明 ICDT 这个纯数据库理论会议没有代码产物赛道和 ACM 产物徽章，所谓产物是完整的可核查证明：明确标注的附录与归档的 arXiv 完整版需要包含哪些内容，以及少数算法类论文的代码应如何处理。"
 examples_zh:
-  - 使用ICDT 制品评估处理此任务
-  - 帮我将ICDT 制品评估应用到当前项目中
+  - "ICDT 有没有 artifact evaluation？我需要给论文准备 Docker 复现包吗？"
+  - "帮我把 ICDT 论文的附录整理成审稿人能逐条核查的完整证明"
 ---
 
 # ICDT Artifact Evaluation

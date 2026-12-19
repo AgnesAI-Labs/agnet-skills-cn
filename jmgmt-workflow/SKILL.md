@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmgmt workflow for this task
   - Help me apply jmgmt workflow to my current project
-name_zh: "JMGMT 工作流程"
-description_zh: >-
-  JMGMT 工作流程：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志项目流程"
+description_zh: "在《管理学杂志》（Journal of Management，JOM）的写作周期中判断下一步该调用哪个 jmgmt-* 子技能，把选题定位、理论构建、方法、数据分析、写作、图表、投稿到审稿回复按依赖顺序串起来，不代替这些专用技能。"
 examples_zh:
-  - 使用JMGMT 工作流程处理此任务
-  - 帮我将JMGMT 工作流程应用到当前项目中
+  - "我的 JOM 稿件刚拿到结果，下一步是该做贡献凝练还是先整理图表？"
+  - "按 JOM 投稿全流程，帮我排一份从选题到 rebuttal 的子技能调用顺序"
 ---
 
 # JOM Workflow Router (jmgmt-workflow)

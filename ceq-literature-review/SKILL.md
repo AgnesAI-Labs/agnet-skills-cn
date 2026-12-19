@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ceq literature review for this task
   - Help me apply ceq literature review to my current project
-name_zh: "CEQ 文献综述"
-description_zh: >-
-  CEQ 文献综述：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊文献综述"
+description_zh: "把《经济学(季刊)》稿件的贡献放进文献脉络：对标具体的中英文领域论文，说清方法与结果上的精确增量，而不是堆砌近年国内回归；适合选题确定后、与识别策略同步进行。"
 examples_zh:
-  - 使用CEQ 文献综述处理此任务
-  - 帮我将CEQ 文献综述应用到当前项目中
+  - "帮我重写《经济学(季刊)》的文献综述，说清相对某篇顶刊论文的增量"
+  - "审稿人说综述只是堆砌文献，帮我改成贡献定位式的写法"
 ---
 
 # 文献与贡献定位（ceq-literature-review）

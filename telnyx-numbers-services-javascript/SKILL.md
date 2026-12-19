@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx numbers services javascript for this task
   - Help me apply telnyx numbers services javascript to my current project
-name_zh: "Telnyx 号码服务 JavaScript"
-description_zh: >-
-  Telnyx 号码服务 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码增值服务（JavaScript）"
+description_zh: "使用 Telnyx JavaScript SDK 为电话号码配置语音信箱（voicemail）、语音通道（voice channels）和紧急呼叫 E911 服务，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
-  - 使用Telnyx 号码服务 JavaScript处理此任务
-  - 帮我将Telnyx 号码服务 JavaScript应用到当前项目中
+  - "用 JavaScript SDK 给这个号码开通语音信箱和 E911 紧急服务"
+  - "用 JavaScript SDK，调整号码的语音通道数量并检查 E911 地址配置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

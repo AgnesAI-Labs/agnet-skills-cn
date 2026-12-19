@@ -16,11 +16,10 @@ examples:
   - Use spq research design for this task
   - Help me apply spq research design to my current project
 name_zh: "SPQ 研究设计"
-description_zh: >-
-  SPQ 研究设计：面向Social Psychology Quarterly的学术投稿与评审技能，围绕SPQ 研究设计提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "论证 SPQ 稿件的研究设计：实验室或调查实验、调查与二手数据分析、观察与访谈民族志分别按各传统标准评判，但都要说明设计如何抓住社会结构到个体之间的联结。"
 examples_zh:
-  - 使用SPQ 研究设计处理此任务
-  - 帮我将SPQ 研究设计应用到当前项目中
+  - "帮我检查这篇 SPQ 投稿的实验设计能否说明结构与个体的联系"
+  - "我的 SPQ 稿件用访谈材料，怎么论证研究设计的可信度"
 ---
 
 # Research Design (spq-research-design)

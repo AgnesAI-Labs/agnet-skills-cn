@@ -17,12 +17,11 @@ tags:
 examples:
   - Use frontiers of engineering management science and technology for this task
   - Help me apply frontiers of engineering management science and technology to my current project
-name_zh: "Frontiers 工程管理科学与技术"
-description_zh: >-
-  Frontiers 工程管理科学与技术：面向中文社会科学期刊的学术投稿与评审技能，围绕Frontiers 工程管理科学与技术提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "工程管理科技前沿期刊定位"
+description_zh: "面向《工程管理科技前沿》（原《预测》）的投稿定位指南，判断工程管理、项目治理、重大工程与预测分析稿件是否契合这本合肥工业大学主办的双月刊，提示双盲匿名审稿、官方核查和拒稿风险。"
 examples_zh:
-  - 使用Frontiers 工程管理科学与技术处理此任务
-  - 帮我将Frontiers 工程管理科学与技术应用到当前项目中
+  - "这篇重大工程项目治理研究适合投《工程管理科技前沿》吗？"
+  - "帮我按原《预测》现名期刊的偏好重写这篇工程管理论文的定位"
 ---
 
 # 《工程管理科技前沿》投稿（frontiers-of-engineering-management-science-and-technology）

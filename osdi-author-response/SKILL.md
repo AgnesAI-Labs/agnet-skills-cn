@@ -15,12 +15,11 @@ tags:
 examples:
   - Use osdi author response for this task
   - Help me apply osdi author response to my current project
-name_zh: "OSDI 作者回复"
-description_zh: >-
-  OSDI 作者回复：面向OSDI的学术投稿与评审技能，围绕OSDI 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OSDI 作者答复"
+description_zh: "处理 OSDI 作者一侧的沟通：自 OSDI '26 起该会取消 rebuttal，因此重点是在投稿内部预先化解质疑，并在有条件录用后的 shepherd 交流中做好真正的作者回应，同时给出被要求修改与恢复回应期时的预案。"
 examples_zh:
-  - 使用OSDI 作者回复处理此任务
-  - 帮我将OSDI 作者回复应用到当前项目中
+  - "OSDI 取消了 rebuttal，帮我在投稿里提前回应审稿人可能提出的质疑"
+  - "我的 OSDI 论文拿到了有条件录用，帮我准备给 shepherd 的修改计划与回复"
 ---
 
 # OSDI Author Response

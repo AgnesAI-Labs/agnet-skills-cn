@@ -16,12 +16,11 @@ tags:
 examples:
   - Use european conference on information retrieval for this task
   - Help me apply european conference on information retrieval to my current project
-name_zh: "欧洲会议信息检索"
-description_zh: >-
-  欧洲会议信息检索：面向计算机科学会议的学术投稿与评审技能，围绕欧洲会议信息检索提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECIR 会议匹配"
+description_zh: "评估信息检索稿件与欧洲信息检索会议 ECIR 的匹配度，关注 IR 方法、评测、搜索交互、推荐系统和检索应用等方向，核对是否契合欧洲 IR 社区严谨的评测文化及会议投稿周期。"
 examples_zh:
-  - 使用欧洲会议信息检索处理此任务
-  - 帮我将欧洲会议信息检索应用到当前项目中
+  - "我的推荐系统论文适合投 ECIR 还是 SIGIR？"
+  - "ECIR 审稿人最看重哪些评测指标，我的实验设计够不够？"
 ---
 
 # European Conference on Information Retrieval (ECIR)

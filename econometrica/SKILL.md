@@ -13,12 +13,11 @@ tags:
 examples:
   - Use econometrica for this task
   - Help me apply econometrica to my current project
-name_zh: "Econometrica 技能"
-description_zh: >-
-  Econometrica 技能：面向英文社会科学期刊的学术投稿与评审技能，围绕Econometrica 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学期刊匹配"
+description_zh: "判断经济学稿件能否达到 Econometrica 这一计经济学会旗舰刊的门槛：看重计量理论、经济理论或高度严谨的结构与实证工作，以及定理、识别结果或新估计量的形式化贡献、格式规范与拒稿风险。"
 examples_zh:
-  - 使用Econometrica 技能处理此任务
-  - 帮我将Econometrica 技能应用到当前项目中
+  - "我这篇提出新识别结果的计量论文够不够 Econometrica 的水平？"
+  - "帮我按 Econometrica 的标准评估稿件的定位、格式和初审被拒风险"
 ---
 
 # Econometrica (econometrica)

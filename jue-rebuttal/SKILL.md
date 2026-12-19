@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jue rebuttal for this task
   - Help me apply jue rebuttal to my current project
-name_zh: "JUE 审稿回复"
-description_zh: >-
-  JUE 审稿回复：面向Journal of Urban Economics的学术投稿与评审技能，围绕JUE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "城市经济学杂志审稿回复"
+description_zh: "应对《城市经济学杂志》（JUE）的返修或拒后重投：先读编辑信确定哪些意见是必须满足的，再逐条处理排序、溢出、空间尺度、空间标准误等质疑，决定哪些照办、哪些申辩、哪些延后。不代替重跑分析。"
 examples_zh:
-  - 使用JUE 审稿回复处理此任务
-  - 帮我将JUE 审稿回复应用到当前项目中
+  - "JUE 给了 R&R，审稿人都在质疑空间溢出，帮我制定修改计划和回复信"
+  - "编辑信和审稿人意见冲突，帮我判断哪些必须照办、怎么回应"
 ---
 
 # Rebuttal Strategy (jue-rebuttal)

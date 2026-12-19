@@ -16,11 +16,10 @@ examples:
   - Use edbt related work for this task
   - Help me apply edbt related work to my current project
 name_zh: "EDBT 相关工作"
-description_zh: >-
-  EDBT 相关工作：面向EDBT的学术投稿与评审技能，围绕EDBT 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 SIGMOD、VLDB/PVLDB、ICDE、EDBT、同址 ICDT 及 VLDBJ、TODS、TKDE 等数据管理文献中定位 EDBT 投稿：写出以差异为先的对比而非引文目录，并处理 EDBT 的 12 个月重投禁令、预印本和旧版本重叠问题。"
 examples_zh:
-  - 使用EDBT 相关工作处理此任务
-  - 帮我将EDBT 相关工作应用到当前项目中
+  - "帮我用 delta-first 写法重写 EDBT 论文的相关工作，并覆盖 SIGMOD、VLDB 的经典前作"
+  - "我去年被 EDBT 拒过一篇类似的，现在这篇会违反 12 个月重投禁令吗？"
 ---
 
 # EDBT Related Work

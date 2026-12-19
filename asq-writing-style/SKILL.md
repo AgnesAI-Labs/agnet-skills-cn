@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asq writing style for this task
   - Help me apply asq writing style to my current project
-name_zh: "ASQ 写作风格"
-description_zh: >-
-  ASQ 写作风格：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊写作规范"
+description_zh: "打磨 Administrative Science Quarterly 全文行文与叙事风格，塑造声音、结构和 ASQ 著称的故事性，让过程研究摆脱呆板方差语言，同时不改动理论与分析。"
 examples_zh:
-  - 使用ASQ 写作风格处理此任务
-  - 帮我将ASQ 写作风格应用到当前项目中
+  - "我的 ASQ 论文写得像实验报告，帮我改出叙事张力"
+  - "审稿人说 ASQ 稿子写得太密太术语，帮我润色全文表达"
 ---
 
 # Writing Style & Craft (asq-writing-style)

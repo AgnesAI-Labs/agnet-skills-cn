@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing api security testing with 42crunch for this task
   - Help me apply implementing api security testing with 42crunch to my current project
-name_zh: "实施接口安全测试 42crunch"
-description_zh: >-
-  实施接口安全测试 42crunch：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "42Crunch API 安全测试"
+description_zh: "在 42Crunch 平台实施 API 安全测试，结合 API Audit 对 OpenAPI 定义的静态分析、API Conformance Scan 动态漏洞扫描和 API Protect 运行时防护，并集成到 CI/CD 与 IDE 中覆盖 OWASP API Security Top 10。"
 examples_zh:
-  - 使用实施接口安全测试 42crunch处理此任务
-  - 帮我将实施接口安全测试 42crunch应用到当前项目中
+  - "把 42Crunch 的 API Audit 和 Conformance Scan 接进 GitLab CI，每次提交都扫一遍 OpenAPI"
+  - "用 42Crunch 对这份 OpenAPI 做静态审计，列出 OWASP API Top 10 相关问题"
 ---
 
 # Implementing API Security Testing with 42Crunch

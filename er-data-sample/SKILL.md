@@ -15,12 +15,11 @@ tags:
 examples:
   - Use er data sample for this task
   - Help me apply er data sample to my current project
-name_zh: "ER 数据 Sample"
-description_zh: >-
-  ER 数据 Sample：面向经济研究期刊的学术投稿与评审技能，围绕ER 数据 Sample提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究数据与样本"
+description_zh: "撰写《经济研究》论文的数据与样本一节：点名数据库、给出变量定义表与计算公式、制作描述性统计表，并留下可复现的样本筛选留痕（剔除金融业、ST、缺失值、缩尾与多源合并键）。"
 examples_zh:
-  - 使用ER 数据 Sample处理此任务
-  - 帮我将ER 数据 Sample应用到当前项目中
+  - "帮我起草《经济研究》的“数据与样本”开头段，写清 CSMAR 来源、筛选标准和缩尾处理"
+  - "审稿人质疑变量定义含糊，帮我把变量定义表改成带公式的版本并补样本筛选流程"
 ---
 
 # 数据与样本（er-data-sample）

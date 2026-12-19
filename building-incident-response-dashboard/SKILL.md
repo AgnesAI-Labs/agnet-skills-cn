@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building incident response dashboard for this task
   - Help me apply building incident response dashboard to my current project
-name_zh: "构建事件响应 Dashboard"
-description_zh: >-
-  构建事件响应 Dashboard：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "事件响应态势仪表盘"
+description_zh: "在 Splunk、Elastic 或 Grafana 中搭建实时事件响应仪表盘，让 SOC 分析师和管理层在处置期间掌握受影响系统、遏制状态、IOC 扩散范围和响应时间线。"
 examples_zh:
-  - 使用构建事件响应 Dashboard处理此任务
-  - 帮我将构建事件响应 Dashboard应用到当前项目中
+  - "给正在处置的 IR-2024-0450 事件做一个 Splunk 实时看板，展示受影响主机和遏制进度"
+  - "把事件时间线和 IOC 扩散情况做成 Grafana 看板，用于事后复盘汇报"
 ---
 # Building Incident Response Dashboard
 

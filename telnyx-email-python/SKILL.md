@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx email python for this task
   - Help me apply telnyx email python to my current project
-name_zh: "Telnyx 邮件 Python"
-description_zh: >-
-  Telnyx 邮件 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 事务邮件发送（Python）"
+description_zh: "在 Python 里用 Telnyx SDK 发送事务邮件，支持单封与批量发送、模板、定时投递、沙箱测试发送、投递状态查询以及发信域名设置，常用于欢迎邮件、密码重置和账单通知。"
 examples_zh:
-  - 使用Telnyx 邮件 Python处理此任务
-  - 帮我将Telnyx 邮件 Python应用到当前项目中
+  - "用 Python SDK 发带模板的密码重置邮件"
+  - "用 Python 查询 Telnyx 邮件的投递状态"
 ---
 
 # Telnyx Email - Python

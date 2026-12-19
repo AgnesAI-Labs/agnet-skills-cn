@@ -15,12 +15,11 @@ tags:
 examples:
   - Use agsy revision and rebuttal for this task
   - Help me apply agsy revision and rebuttal to my current project
-name_zh: "AGSY 修订与回复"
-description_zh: >-
-  AGSY 修订与回复：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统审稿回复"
+description_zh: "针对《农业系统》（Agricultural Systems）的修回决定撰写答复信：回应至少两位系统审稿人和编辑关注的模型校准评估、敏感性与不确定性及权衡与决策框架，逐条答复并保持编辑对修改方向的信心。"
 examples_zh:
-  - 使用AGSY 修订与回复处理此任务
-  - 帮我将AGSY 修订与回复应用到当前项目中
+  - "AgSy 大修，两位审稿人一个要更多情景一个要简化模型，回复信怎么写？"
+  - "帮我把 AgSy 审稿意见整理成逐条回复和修改计划"
 ---
 
 # Revision & Rebuttal (agsy-revision-and-rebuttal)

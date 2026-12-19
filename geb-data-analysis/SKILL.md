@@ -15,12 +15,11 @@ tags:
 examples:
   - Use geb data analysis for this task
   - Help me apply geb data analysis to my current project
-name_zh: "GEB 数据分析"
-description_zh: >-
-  GEB 数据分析：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为数据分析"
+description_zh: "分析 Games and Economic Behavior 稿件中的策略博弈实验数据或数值示例，适配该刊以理论为主、数据服务于理论的特点，包括检验均衡预测、拟合 QRE、level-k 等行为模型并构建可验证的算例。"
 examples_zh:
-  - 使用GEB 数据分析处理此任务
-  - 帮我将GEB 数据分析应用到当前项目中
+  - "我的 GEB 实验数据该怎么检验观察到的选择是否符合均衡预测？"
+  - "帮我为博弈论定理构造数值示例并检查计算过程可复核"
 ---
 
 # Data & Numerical Analysis (geb-data-analysis)

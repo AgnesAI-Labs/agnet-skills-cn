@@ -14,12 +14,11 @@ tags:
 examples:
   - Use environmental pollution for this task
   - Help me apply environmental pollution to my current project
-name_zh: "环境 Pollution"
-description_zh: >-
-  环境 Pollution：面向农业与环境期刊的学术投稿与评审技能，围绕环境 Pollution提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境污染期刊匹配"
+description_zh: "判断污染物影响稿件是否适合 Elsevier 的 Environmental Pollution：覆盖新污染物、微塑料、重金属和持久性有机物的来源、归趋、迁移及生态与健康影响，要求除检测之外的定量影响证据与严格对照，否则易被桌拒。"
 examples_zh:
-  - 使用环境 Pollution处理此任务
-  - 帮我将环境 Pollution应用到当前项目中
+  - "我这篇只做了水体中污染物检出和浓度调查，Environmental Pollution 会收吗？"
+  - "帮我按 Environmental Pollution 的 source-fate-impact 证据要求补充这篇稿件的影响分析"
 ---
 
 # Environmental Pollution (environmental-pollution)

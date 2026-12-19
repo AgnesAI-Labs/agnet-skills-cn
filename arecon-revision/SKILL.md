@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arecon revision for this task
   - Help me apply arecon revision to my current project
-name_zh: "AREcon 修订"
-description_zh: >-
-  AREcon 修订：面向Annual Review of Economics的学术投稿与评审技能，围绕AREcon 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学年度评论修订与回复"
+description_zh: "回应《经济学年度评论》编辑委员会和审稿人对综述的反馈：分类处理覆盖缺口、平衡性或准确性投诉、框架结构要求和可读性问题，写出针对综述文章的逐条回复与修订计划。"
 examples_zh:
-  - 使用AREcon 修订处理此任务
-  - 帮我将AREcon 修订应用到当前项目中
+  - "经济学年度评论的审稿意见说漏了一个文献分支，帮我写逐条回复并安排怎么补进框架"
+  - "审稿人说我的经济学年度评论综述读起来像文献列表，修订说明该怎么写？"
 ---
 
 # Revision & Response for a Review (arecon-revision)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx meeting bot for this task
   - Help me apply telnyx meeting bot to my current project
-name_zh: "Telnyx Meeting BOT 接口"
-description_zh: >-
-  Telnyx Meeting BOT 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 会议机器人"
+description_zh: "让智能体加入 Zoom、Google Meet、Microsoft Teams 或 Webex 会议并观察、转写、总结和跟进：支持实时监听已定稿转写、名称/短语与语义触发、明确授权的发言或聊天操作、故障恢复以及各种转写产物。"
 examples_zh:
-  - 使用Telnyx Meeting BOT 接口处理此任务
-  - 帮我将Telnyx Meeting BOT 接口应用到当前项目中
+  - "让会议机器人加入这个 Zoom 会议并生成会后纪要"
+  - "加入 Teams 会议，有人提到预算时给我发通知"
 ---
 
 # Telnyx Meeting Bot

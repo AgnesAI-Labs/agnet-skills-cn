@@ -16,12 +16,11 @@ tags:
 examples:
   - Use bulletin of chinese academy of sciences for this task
   - Help me apply bulletin of chinese academy of sciences to my current project
-name_zh: "公报中国 Academy Sciences"
-description_zh: >-
-  公报中国 Academy Sciences：面向中文社会科学期刊的学术投稿与评审技能，围绕公报中国 Academy Sciences提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科学院院刊选刊定位"
+description_zh: "面向《中国科学院院刊》的投稿定位与改写，评估科技战略、前沿科技、创新体系与科技治理稿件是否符合其科技智库月刊的战略高度、国家意义和决策可用性要求，并预判约稿偏好与桌拒风险。"
 examples_zh:
-  - 使用公报中国 Academy Sciences处理此任务
-  - 帮我将公报中国 Academy Sciences应用到当前项目中
+  - "我这项科技政策研究适合投《中国科学院院刊》吗？"
+  - "帮我把一篇学术论文改写成《中国科学院院刊》要的智库决策风格"
 ---
 
 # 《中国科学院院刊》投稿（bulletin-of-chinese-academy-of-sciences）

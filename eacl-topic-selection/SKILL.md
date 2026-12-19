@@ -16,11 +16,10 @@ examples:
   - Use eacl topic selection for this task
   - Help me apply eacl topic selection to my current project
 name_zh: "EACL 选题定位"
-description_zh: >-
-  EACL 选题定位：面向EACL的学术投稿与评审技能，围绕EACL 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一个 NLP 项目是否适合投 EACL，还是应改投 ACL、EMNLP、NAACL、TACL、LREC-COLING 等会议或期刊：涵盖长篇与短文取舍、进入 Findings 的收益计算，以及 EACL 单轮 ARR 周期对投稿决策的影响。"
 examples_zh:
-  - 使用EACL 选题定位处理此任务
-  - 帮我将EACL 选题定位应用到当前项目中
+  - "我这个多语言低资源 NLP 项目该投 EACL 还是 EMNLP，长文还是短文更合适？"
+  - "结合 EACL 只有一轮 ARR 的日程，帮我判断这篇论文投 EACL 的风险和备选会议"
 ---
 
 # EACL Topic Selection

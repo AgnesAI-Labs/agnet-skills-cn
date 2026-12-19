@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting secure boot bypass for this task
   - Help me apply detecting secure boot bypass to my current project
-name_zh: "检测安全 BOOT 绕过"
-description_zh: >-
-  检测安全 BOOT 绕过：硬件与固件安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "UEFI Secure Boot 绕过检测"
+description_zh: "检测 BlackLotus、Bootkitty 等 UEFI Secure Boot 绕过和引导套件，校验 Secure Boot 状态、dbx 吊销列表更新和 EFI 启动二进制哈希，使用 mokutil、dbxtool、CHIPSEC、sbverify 和 Confirm-SecureBootUEFI。"
 examples_zh:
-  - 使用检测安全 BOOT 绕过处理此任务
-  - 帮我将检测安全 BOOT 绕过应用到当前项目中
+  - "用 mokutil 和 dbxtool 检查这些 Linux 主机的 Secure Boot 状态和 dbx 吊销列表是否过期"
+  - "排查这台疑似失陷的主机有没有被 Bootkitty 这类引导套件植入"
 ---
 # Detecting Secure Boot Bypass
 

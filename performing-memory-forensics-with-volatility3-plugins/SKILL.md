@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing memory forensics with volatility3 plugins for this task
   - Help me apply performing memory forensics with volatility3 plugins to my current project
-name_zh: "执行内存取证 Volatility3 Plugins"
-description_zh: >-
-  执行内存取证 Volatility3 Plugins：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Volatility3 插件内存取证"
+description_zh: "使用 Volatility3 的 malfind、psscan、cmdline 等插件分析 Windows、Linux 和 macOS 内存镜像，检测注入代码、rootkit、凭据窃取与恶意网络连接等磁盘取证看不到的痕迹。"
 examples_zh:
-  - 使用执行内存取证 Volatility3 Plugins处理此任务
-  - 帮我将执行内存取证 Volatility3 Plugins应用到当前项目中
+  - "用 windows.malfind 和 psscan 分析这个内存转储，找注入代码和隐藏进程"
+  - "用 Volatility3 插件从内存镜像里提取恶意进程和网络连接"
 ---
 # Performing Memory Forensics with Volatility3 Plugins
 

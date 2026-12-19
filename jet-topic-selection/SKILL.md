@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jet topic selection for this task
   - Help me apply jet topic selection to my current project
-name_zh: "JET 选题定位"
-description_zh: >-
-  JET 选题定位：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志选题定位"
+description_zh: "判断项目能否通过《经济理论杂志》的范围门槛：核心机制设计、信息经济学、决策论、博弈论、匹配、市场设计、政治经济学或宏观金融理论中的原创严谨理论贡献，实证与计算必须牢固依托理论。"
 examples_zh:
-  - 使用JET 选题定位处理此任务
-  - 帮我将JET 选题定位应用到当前项目中
+  - "我这个带回归结果的选题能投 JET 吗，还是更适合实证期刊"
+  - "帮我判断这个拍卖与机制设计结果够不够上 JET 的理论范围"
 ---
 
 # Topic Selection (jet-topic-selection)

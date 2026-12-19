@@ -16,11 +16,10 @@ examples:
   - Use jebo literature positioning for this task
   - Help me apply jebo literature positioning to my current project
 name_zh: "JEBO 文献定位"
-description_zh: >-
-  JEBO 文献定位：面向Journal of Economic Behavior and Organization的学术投稿与评审技能，围绕JEBO 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 Journal of Economic Behavior & Organization 稿件放进行为、实验与组织经济学文献，搭出已知、缺口和本文增量的框架，并说明复制或拓展已有研究的立场。"
 examples_zh:
-  - 使用JEBO 文献定位处理此任务
-  - 帮我将JEBO 文献定位应用到当前项目中
+  - "帮我按 Journal of Economic Behavior & Organization 的写法把引言整理成已知、缺口和本文增量三段"
+  - "我这篇论文是在复制并拓展一个经典实验，怎么在 JEBO 里诚实地定位？"
 ---
 
 # Literature Positioning (jebo-literature-positioning)

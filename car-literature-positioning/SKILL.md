@@ -15,12 +15,11 @@ tags:
 examples:
   - Use car literature positioning for this task
   - Help me apply car literature positioning to my current project
-name_zh: "CAR 文献定位"
-description_zh: >-
-  CAR 文献定位：面向Contemporary Accounting Research的学术投稿与评审技能，围绕CAR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究文献定位"
+description_zh: "将 Contemporary Accounting Research 稿件定位到会计学文献的具体对话中，区分会计、金融与经济学近邻研究，并按 CAR 作者声明要求披露与作者自身同期论文的重叠。"
 examples_zh:
-  - 使用CAR 文献定位处理此任务
-  - 帮我将CAR 文献定位应用到当前项目中
+  - "审稿人问我的 CAR 论文和那篇会计期刊论文有何不同，帮我做文献定位"
+  - "我的论文和同作者另一篇在审稿子有重叠，CAR 要求怎么披露？"
 ---
 
 # Literature Positioning (car-literature-positioning)

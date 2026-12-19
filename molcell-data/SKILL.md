@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molcell data for this task
   - Help me apply molcell data to my current project
-name_zh: "Molcell 数据"
-description_zh: >-
-  Molcell 数据：面向Molecular CELL的学术投稿与评审技能，围绕Molcell 数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》数据与代码声明"
+description_zh: "为 Molecular Cell 规划数据与代码存档并撰写 STAR Methods 的 Data and Code Availability：把测序、结构、蛋白质组等数据存入 GEO、PDB/EMDB、PRIDE 等批准库并在投稿时提供 accession/DOI，把分析代码放入公开存档，并按 Cell Press 标准格式（默认 Mendeley Data）写出可用性声明。"
 examples_zh:
-  - 使用Molcell 数据处理此任务
-  - 帮我将Molcell 数据应用到当前项目中
+  - "帮我写 Molecular Cell 要求的 Data and Code Availability 声明，并列出每个数据集该存的库和 accession"
+  - "审稿人要求数据和代码公开，按 Cell Press 的格式帮我把 GEO 编号和 GitHub 存档写进 STAR Methods"
 ---
 
 # Data & Code Availability (molcell-data)

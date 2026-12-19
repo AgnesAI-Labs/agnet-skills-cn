@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rss author response for this task
   - Help me apply rss author response to my current project
-name_zh: "RSS 作者回复"
-description_zh: >-
-  RSS 作者回复：面向RSS的学术投稿与评审技能，围绕RSS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RSS 审稿回复"
+description_zh: "起草 RSS（Robotics: Science and Systems）的受邀反驳信：RSS 2027 中回应第一阶段 Metareview、供领域主席形成扩展章程，涵盖意见优先级、篇幅分配、匿名与未获邀请时的处理。"
 examples_zh:
-  - 使用RSS 作者回复处理此任务
-  - 帮我将RSS 作者回复应用到当前项目中
+  - "RSS 2027 入围第一阶段 MetaReview 了，帮我起草 rebuttal"
+  - "RSS 的 rebuttal 篇幅有限，帮我决定优先回应哪几条意见"
 ---
 
 # RSS Author Response

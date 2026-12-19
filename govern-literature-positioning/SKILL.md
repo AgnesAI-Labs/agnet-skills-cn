@@ -15,12 +15,11 @@ tags:
 examples:
   - Use govern literature positioning for this task
   - Help me apply govern literature positioning to my current project
-name_zh: "治理文献定位"
-description_zh: >-
-  治理文献定位：面向Governance Journal的学术投稿与评审技能，围绕治理文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 文献定位"
+description_zh: "帮助 Governance: An International Journal of Policy, Administration, and Institutions 稿件在比较治理、公共政策、公共行政与制度研究文献中找到对话位置，并与相近期刊的读者区分开，强化贡献陈述；不负责构建理论。"
 examples_zh:
-  - 使用治理文献定位处理此任务
-  - 帮我将治理文献定位应用到当前项目中
+  - "我这篇数字政府比较研究在 Governance 的文献里该怎么定位，和 JPART 的写法有什么区别？"
+  - "帮我改写 Governance 稿件的引言，让文献综述指向比较制度治理的学术对话"
 ---
 
 # Literature Positioning (govern-literature-positioning)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use naacl workflow for this task
   - Help me apply naacl workflow to my current project
-name_zh: "NAACL 工作流程"
-description_zh: >-
-  NAACL 工作流程：面向NAACL的学术投稿与评审技能，围绕NAACL 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NAACL 投稿流程"
+description_zh: "为瞄准 NAACL 的研究项目排时间表：应对该会议跳过年份的节奏，在喂稿周期尚未公布时选对 ARR 周期，倒推数据与标注进度，并准备承诺、观望或改投其他会议的决策树。"
 examples_zh:
-  - 使用NAACL 工作流程处理此任务
-  - 帮我将NAACL 工作流程应用到当前项目中
+  - "我想把这篇论文投到 NAACL 2027，从今天起倒推 ARR 周期该怎么排？"
+  - "NAACL 可能会停办一届，帮我列一个承诺还是改投其他会议的决策树"
 ---
 
 # NAACL Workflow

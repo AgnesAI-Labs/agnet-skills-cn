@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iros submission for this task
   - Help me apply iros submission to my current project
-name_zh: "IROS 投稿"
-description_zh: >-
-  IROS 投稿：面向IROS的学术投稿与评审技能，围绕IROS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IROS 投稿检查"
+description_zh: "核查 IROS 在 PaperPlaza 上的投稿准备：作者 PIN 与元数据、含参考文献在内的页数上限、IEEE 双栏格式、2026 年起双匿名要求、60 秒且不超过 10 MB 的视频附件及其单独截止时间，以及和 ICRA、RA-L 共享的双投陷阱与直接退稿情形。"
 examples_zh:
-  - 使用IROS 投稿处理此任务
-  - 帮我将IROS 投稿应用到当前项目中
+  - "帮我对 IROS 投稿做一次 PaperPlaza 提交前检查，特别是页数和视频附件限制"
+  - "论文和 ICRA 的另一篇有重合，IROS 的双投规则允许吗？"
 ---
 
 # IROS Submission

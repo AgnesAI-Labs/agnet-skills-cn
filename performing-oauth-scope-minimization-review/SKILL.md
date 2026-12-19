@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing oauth scope minimization review for this task
   - Help me apply performing oauth scope minimization review to my current project
-name_zh: "执行 OAuth SCOPE Minimization 评审"
-description_zh: >-
-  执行 OAuth SCOPE Minimization 评审：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OAuth 权限范围最小化审查"
+description_zh: "审查 OAuth 2.0 第三方应用授权，识别过度授权、冗余 API scope、闲置 token 授权和风险同意模式，覆盖主流身份提供商与 SaaS 平台，用于权限最小化和合规审计。"
 examples_zh:
-  - 使用执行 OAuth SCOPE Minimization 评审处理此任务
-  - 帮我将执行 OAuth SCOPE Minimization 评审应用到当前项目中
+  - "盘一下我们 Okta 里第三方应用拿了哪些 OAuth scope，哪些明显过大"
+  - "清理已离职员工遗留的 OAuth 授权和影子 IT 应用的 API 权限"
 ---
 
 # Performing OAuth Scope Minimization Review

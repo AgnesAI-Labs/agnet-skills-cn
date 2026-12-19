@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hrm topic selection for this task
   - Help me apply hrm topic selection to my current project
-name_zh: "HRM 选题定位"
-description_zh: >-
-  HRM 选题定位：面向Human Resource Management的学术投稿与评审技能，围绕HRM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理选题定位"
+description_zh: "判断研究问题是否适合 Wiley 期刊 Human Resource Management，确认是否围绕 HR 系统或实践现象展开，并同时具备学术推进与劳动力政策或 HRM 实践价值；锁定问题，不负责理论构建。"
 examples_zh:
-  - 使用HRM 选题定位处理此任务
-  - 帮我将HRM 选题定位应用到当前项目中
+  - "我这个员工幸福感选题投 Human Resource Management 合适，还是更适合 JAP？"
+  - "帮我检验这篇 HRM 选题有没有同时满足学术贡献和 HR 实践价值"
 ---
 
 # Topic Selection (hrm-topic-selection)

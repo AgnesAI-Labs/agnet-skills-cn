@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conext reproducibility for this task
   - Help me apply conext reproducibility to my current project
-name_zh: "Conext 可复现性"
-description_zh: >-
-  Conext 可复现性：面向CoNEXT的学术投稿与评审技能，围绕Conext 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 可复现性"
+description_zh: "为 ACM CoNEXT 论文构建可复现性方案：固定 trace 与配置、提供可运行 artifact、如实说明数据可用性并准备可复现委员会需要的一页 artifact 说明，同时提醒 ACM 徽章 opt-in 必须在截稿前完成。"
 examples_zh:
-  - 使用Conext 可复现性处理此任务
-  - 帮我将Conext 可复现性应用到当前项目中
+  - "帮我为 CoNEXT 论文整理可运行的 artifact 和固定 trace"
+  - "CoNEXT 投稿时我漏了徽章 opt-in，还能补救吗？"
 ---
 
 # CoNEXT Reproducibility

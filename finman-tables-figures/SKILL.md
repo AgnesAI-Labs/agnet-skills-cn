@@ -15,12 +15,11 @@ tags:
 examples:
   - Use finman tables figures for this task
   - Help me apply finman tables figures to my current project
-name_zh: "Finman 表格与图表"
-description_zh: >-
-  Finman 表格与图表：面向Financial Management的学术投稿与评审技能，围绕Finman 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理图表制作"
+description_zh: "按 Wiley 金融期刊体例设计 Financial Management 稿件的主表和图形，让核心估计与经济量级一眼可见，整理事件研究、第一阶段或组合排序图，精简过度小数位与拥挤的表格。"
 examples_zh:
-  - 使用Finman 表格与图表处理此任务
-  - 帮我将Finman 表格与图表应用到当前项目中
+  - "帮我把 Financial Management 论文的主回归表精简到一眼能看到核心系数"
+  - "我的事件研究图太乱，怎么按 FM 体例重画以体现经济量级？"
 ---
 
 # Tables & Figures (finman-tables-figures)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing gdpr data subject access request for this task
   - Help me apply implementing gdpr data subject access request to my current project
-name_zh: "实施 GDPR 数据 Subject 访问请求"
-description_zh: >-
-  实施 GDPR 数据 Subject 访问请求：隐私合规领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GDPR 数据主体访问请求"
+description_zh: "自动化 GDPR 数据主体访问请求（DSAR）流程：身份核验、用正则和 NER 在数据库与文件中发现 PII、数据映射、按第 15 条生成回复模板、截止日期跟踪和审计日志，兼容 ICO/EDPB 指南与批量处理。"
 examples_zh:
-  - 使用实施 GDPR 数据 Subject 访问请求处理此任务
-  - 帮我将实施 GDPR 数据 Subject 访问请求应用到当前项目中
+  - "搭一条 GDPR DSAR 自动化流程，收到请求后能自动在各库里找这个人的数据"
+  - "有用户行使访问权，帮我在 30 天内整理出一份符合第 15 条的回复和审计记录"
 ---
 
 # Implementing GDPR Data Subject Access Request (DSAR) Workflow

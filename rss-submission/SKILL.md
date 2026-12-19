@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rss submission for this task
   - Help me apply rss submission to my current project
-name_zh: "RSS 投稿"
-description_zh: >-
-  RSS 投稿：面向RSS的学术投稿与评审技能，围绕RSS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RSS 投稿检查"
+description_zh: "在 OpenReview 提交 RSS（Robotics: Science and Systems）前的审核：RSS 2027 两阶段流程（5+1 页扩展摘要、正文 8 页不计参考文献）、双盲合规、PDF 自包含、终稿前不放链接、防幻觉引用与重复投稿风险。"
 examples_zh:
-  - 使用RSS 投稿处理此任务
-  - 帮我将RSS 投稿应用到当前项目中
+  - "帮我按 RSS 2027 要求检查 OpenReview 投稿的页数和双盲合规"
+  - "RSS 投稿不允许放外部链接，帮我逐项排查会触发直接拒稿的问题"
 ---
 
 # RSS Submission

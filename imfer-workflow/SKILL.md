@@ -14,12 +14,11 @@ tags:
 examples:
   - Use imfer workflow for this task
   - Help me apply imfer workflow to my current project
-name_zh: "IMFER 工作流程"
-description_zh: >-
-  IMFER 工作流程：面向IMF Economic Review的学术投稿与评审技能，围绕IMFER 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMF Economic Review 项目流程"
+description_zh: "用于判断 IMF Economic Review 稿件工作下一步该调用哪个 imfer-* 子技能，从选题、识别、理论、稳健性、图表到投稿和审稿回复给出阶段排序与路由。"
 examples_zh:
-  - 使用IMFER 工作流程处理此任务
-  - 帮我将IMFER 工作流程应用到当前项目中
+  - "我投 IMF Economic Review 的稿子现在做到稳健性检验，下一步该用哪个技能？"
+  - "帮我按 IMF Economic Review 的流程从选题一路排到 rebuttal 各阶段该做什么"
 ---
 
 # IMFER Workflow Router (imfer-workflow)

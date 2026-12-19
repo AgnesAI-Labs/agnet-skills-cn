@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vis camera ready for this task
   - Help me apply vis camera ready to my current project
-name_zh: "VIS 终稿准备"
-description_zh: >-
-  VIS 终稿准备：面向VIS的学术投稿与评审技能，围绕VIS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 最终版准备"
+description_zh: "把录用的 IEEE VIS 论文准备成 IEEE TVCG 最终版：解除匿名、套用 VGTC/TVCG 模板并补齐 DOI、ORCID、IEEE 关键词等期刊元数据，整合第二轮必改内容且不扩范围，固化开放材料链接，填写 Open Practices 披露表并衔接 GRSI 印章。"
 examples_zh:
-  - 使用VIS 终稿准备处理此任务
-  - 帮我将VIS 终稿准备应用到当前项目中
+  - "IEEE VIS 论文录用了，帮我核对 TVCG 最终版模板、ORCID 和关键词元数据"
+  - "第二轮必须修改的内容怎么整合进最终版又不超出范围？"
 ---
 
 # VIS Camera Ready

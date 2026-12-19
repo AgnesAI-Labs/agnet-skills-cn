@@ -15,11 +15,10 @@ examples:
   - Use ijcai supplementary for this task
   - Help me apply ijcai supplementary to my current project
 name_zh: "IJCAI 补充材料"
-description_zh: >-
-  IJCAI 补充材料：面向IJCAI的学术投稿与评审技能，围绕IJCAI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 IJCAI、IJCAI-ECAI 的截止时间、格式、大小、匿名和审稿人自选阅读规则准备补充材料、技术附录、ZIP 文件、证明、数据、源码和重投文件，并区分技术附录与重投文件。"
 examples_zh:
-  - 使用IJCAI 补充材料处理此任务
-  - 帮我将IJCAI 补充材料应用到当前项目中
+  - "帮我整理 IJCAI 的补充材料，把技术附录和重投文件分开"
+  - "IJCAI 补充附录的格式、大小和匿名要求是什么，帮我检查一下"
 ---
 
 # IJCAI Supplementary

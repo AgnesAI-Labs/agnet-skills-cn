@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aistats artifact evaluation for this task
   - Help me apply aistats artifact evaluation to my current project
-name_zh: "Aistats 制品评估"
-description_zh: >-
-  Aistats 制品评估：面向AISTATS的学术投稿与评审技能，围绕Aistats 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 研究制品评估"
+description_zh: "为 AISTATS 投稿打包匿名研究制品：代码、数据、证明细节、仿真脚本、notebook、随机种子与日志，即使没有独立制品评审徽章，也让统计学取向的审稿人容易检查并让蒙特卡洛研究可一键复跑。"
 examples_zh:
-  - 使用Aistats 制品评估处理此任务
-  - 帮我将Aistats 制品评估应用到当前项目中
+  - "帮我把 AISTATS 的模拟脚本和随机种子整理成匿名可复跑的补充材料"
+  - "没有 artifact badge，但审稿人想看代码，怎么匿名打包并避免泄露仓库归属？"
 ---
 
 # AISTATS Artifact Evaluation

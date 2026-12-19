@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jim data analysis for this task
   - Help me apply jim data analysis to my current project
-name_zh: "JIM 数据分析"
-description_zh: >-
-  JIM 数据分析：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志数据分析"
+description_zh: "估计和报告 JIM 稿件的跨国数据结果：MGCFA 与对齐法的测量不变性阶梯、含国家层预测变量的多层模型、多组 SEM 和多国面板分析。"
 examples_zh:
-  - 使用JIM 数据分析处理此任务
-  - 帮我将JIM 数据分析应用到当前项目中
+  - "帮我跑一下这个跨文化量表的 MGCFA 不变性阶梯，按 JIM 要求报告各级结果"
+  - "审稿人说跨国比较不可解释，帮我检查测量不变性并决定是否释放约束"
 ---
 
 # Cross-National Data Analysis (jim-data-analysis)

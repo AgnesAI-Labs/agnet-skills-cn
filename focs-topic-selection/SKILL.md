@@ -16,11 +16,10 @@ examples:
   - Use focs topic selection for this task
   - Help me apply focs topic selection to my current project
 name_zh: "FOCS 选题定位"
-description_zh: >-
-  FOCS 选题定位：面向FOCS的学术投稿与评审技能，围绕FOCS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断理论计算机科学成果是否适合投 FOCS，检验其基础性意义，权衡四月截止时间与 STOC、SODA、CCC、ITCS、CRYPTO 等同类会议，并考虑 CFP 中扩展理论影响范围的条款。"
 examples_zh:
-  - 使用FOCS 选题定位处理此任务
-  - 帮我将FOCS 选题定位应用到当前项目中
+  - "我这个复杂性结果更适合投 FOCS 还是 STOC？"
+  - "帮我评估这项理论工作够不够 FOCS 的基础性意义"
 ---
 
 # FOCS Topic Selection

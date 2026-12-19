@@ -13,12 +13,11 @@ tags:
 examples:
   - Use nejm writing for this task
   - Help me apply nejm writing to my current project
-name_zh: "NEJM 编写"
-description_zh: >-
-  NEJM 编写：面向NEJM的学术投稿与评审技能，围绕NEJM 编写提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NEJM 写作规范"
+description_zh: "把 NEJM 原创论文收紧成简洁的 IMRAD 结构：正文约 2700 词、参考文献约 40 条，结果先给结论，讨论保持克制并写明局限与切合临床的意义。适合解决引言堆成文献综述、方法细节塞进正文或讨论夸大结论等问题。"
 examples_zh:
-  - 使用NEJM 编写处理此任务
-  - 帮我将NEJM 编写应用到当前项目中
+  - "帮我把这篇 NEJM 原创论文压到 2700 词左右并理顺 IMRAD 结构"
+  - "导师说讨论把临床意义写过头了，按 NEJM 的文风该怎么改？"
 ---
 
 # Main-Text Writing (nejm-writing)

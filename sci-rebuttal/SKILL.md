@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci rebuttal for this task
   - Help me apply sci rebuttal to my current project
-name_zh: "SCI 审稿回复"
-description_zh: >-
-  SCI 审稿回复：面向Science的学术投稿与评审技能，围绕SCI 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》审稿回复"
+description_zh: "收到 Science（AAAS）审稿意见后分诊决定意见、排定补充实验优先级，并起草尊重、以证据为据且如实说明局限的逐条回复信，需在正文真正修改后再运行。"
 examples_zh:
-  - 使用SCI 审稿回复处理此任务
-  - 帮我将SCI 审稿回复应用到当前项目中
+  - "Science 审稿意见回来了，帮我判断要做哪些补充实验并写回复"
+  - "帮我起草给 Science 编辑和审稿人的逐条回复信"
 ---
 
 # Reviewer Rebuttal (sci-rebuttal)

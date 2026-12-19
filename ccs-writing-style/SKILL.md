@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ccs writing style for this task
   - Help me apply ccs writing style to my current project
-name_zh: "CCS 写作风格"
-description_zh: >-
-  CCS 写作风格：面向ACM CCS的学术投稿与评审技能，围绕CCS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 写作风格"
+description_zh: "修改 ACM CCS 主论文的写作：把威胁模型写精确、给攻击与防御结论校准措辞、压缩进 12 页 sigconf 篇幅、保持双盲匿名表述、如实汇报自适应评估，并遵循能扛住 SIGSAC 对抗性审稿的安全论文行文体例。"
 examples_zh:
-  - 使用CCS 写作风格处理此任务
-  - 帮我将CCS 写作风格应用到当前项目中
+  - "帮我把 CCS 论文的贡献段和威胁模型压缩到 12 页内并保持双盲"
+  - "审稿人说我们防御结论夸大了，帮我校准 ACM CCS 的写作表述"
 ---
 
 # CCS Writing Style

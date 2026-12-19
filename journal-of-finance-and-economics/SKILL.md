@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of finance and economics for this task
   - Help me apply journal of finance and economics to my current project
-name_zh: "期刊金融与经济"
-description_zh: >-
-  期刊金融与经济：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊金融与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究期刊匹配"
+description_zh: "判断中文经济学稿件是否契合《财经研究》覆盖财政、金融、产业、企业与区域经济的定位，说明该刊重视规范实证和清晰问题意识的取向、双向匿名审稿与免费政策，并给出选题框定、改投方向和拒稿风险提示。"
 examples_zh:
-  - 使用期刊金融与经济处理此任务
-  - 帮我将期刊金融与经济应用到当前项目中
+  - "这篇财政支出与企业创新的稿子适合投《财经研究》吗？"
+  - "按《财经研究》的双向匿名要求检查版式和首页信息"
 ---
 
 # 《财经研究》投稿（journal-of-finance-and-economics）

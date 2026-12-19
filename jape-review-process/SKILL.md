@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jape review process for this task
   - Help me apply jape review process to my current project
-name_zh: "JAPE 审稿流程"
-description_zh: >-
-  JAPE 审稿流程：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》审稿流程"
+description_zh: "说明《应用计量经济学杂志》（Journal of Applied Econometrics）的编辑流程：匿名审稿人加编辑的单盲评审、主编掌握最终录用权、同时在审不超过三篇以及被拒稿件未经邀请不得重投等规则。"
 examples_zh:
-  - 使用JAPE 审稿流程处理此任务
-  - 帮我将JAPE 审稿流程应用到当前项目中
+  - "我想了解 Journal of Applied Econometrics 的单盲评审和主编终审是怎么运作的"
+  - "帮忙确认这篇应用计量论文能否重投，以及同时在审篇数上限是多少"
 ---
 
 # Review Process at JAE (jape-review-process)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use restat rebuttal for this task
   - Help me apply restat rebuttal to my current project
-name_zh: "Restat 审稿回复"
-description_zh: >-
-  Restat 审稿回复：面向Review of Economics and Statistics的学术投稿与评审技能，围绕Restat 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论审稿回复"
+description_zh: "收到《经济学与统计学评论》（REStat）的 R&R 或拒稿重投决定信后，起草审稿回复信与修改方案：把最棘手的识别和测量质疑作为中心议题逐条回应，并指向正文中的具体改动。只做回应策略，新的分析需另走相关技能。"
 examples_zh:
-  - 使用Restat 审稿回复处理此任务
-  - 帮我将Restat 审稿回复应用到当前项目中
+  - "REStat 给了 R&R，帮我把识别和测量质疑放在中心起草回复信和修改计划"
+  - "两位审稿人对我的测量方式意见相反，怎么在 REStat 回复里处理好？"
 ---
 
 # Rebuttal & Response Letter (restat-rebuttal)

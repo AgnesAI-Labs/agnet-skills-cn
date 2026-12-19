@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icse submission for this task
   - Help me apply icse submission to my current project
-name_zh: "ICSE 投稿"
-description_zh: >-
-  ICSE 投稿：面向ICSE的学术投稿与评审技能，围绕ICSE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSE 投稿检查"
+description_zh: "ICSE 研究赛道投稿的 HotCRP 就绪审查：强制的摘要截止、10 页正文加 2 页参考文献的 ACM 格式、互惠审稿人提名、双匿名规则、开放科学数据可用性章节、补充材料上传，以及 AoE 截止前的直接拒稿分诊。"
 examples_zh:
-  - 使用ICSE 投稿处理此任务
-  - 帮我将ICSE 投稿应用到当前项目中
+  - "帮我检查 ICSE 投稿的 10+2 页 ACM 格式、摘要截止和 HotCRP 上的互惠审稿提名"
+  - "ICSE 2028 摘要截止是强制的，我报名后还需要在 HotCRP 填哪些信息"
 ---
 
 # ICSE Submission

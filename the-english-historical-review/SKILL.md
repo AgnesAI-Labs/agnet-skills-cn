@@ -15,12 +15,11 @@ tags:
 examples:
   - Use the english historical review for this task
   - Help me apply the english historical review to my current project
-name_zh: "English 历史评述"
-description_zh: >-
-  English 历史评述：面向英文人文期刊的学术投稿与评审技能，围绕English 历史评述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "英国历史评论期刊匹配"
+description_zh: "判断英国、欧洲或世界史稿件是否适合投牛津大学出版社的《英国历史评论》（EHR）：该刊强调档案与实证严谨性，考察一手史料基础、史学史对话、芝加哥体例与双盲规范以及宽时段覆盖，并指出投稿前容易被拒的环节。"
 examples_zh:
-  - 使用English 历史评述处理此任务
-  - 帮我将English 历史评述应用到当前项目中
+  - "这篇研究近代早期英国地方社会的论文适合投 English Historical Review 吗"
+  - "按 EHR 的档案严谨性要求帮我检查史料基础和史学史定位"
 ---
 
 # The English Historical Review (the-english-historical-review)

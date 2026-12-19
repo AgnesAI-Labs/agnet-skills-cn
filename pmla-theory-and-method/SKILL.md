@@ -16,11 +16,10 @@ examples:
   - Use pmla theory and method for this task
   - Help me apply pmla theory and method to my current project
 name_zh: "PMLA 理论与方法"
-description_zh: >-
-  PMLA 理论与方法：面向PMLA的学术投稿与评审技能，围绕PMLA 理论与方法提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 PMLA 论文选择并恰当运用理论或方法框架：该刊欢迎各种理论视角，但要求理论照亮文本而非替代阅读；也适用于 Theories and Methodologies 和 The Changing Profession 特辑。"
 examples_zh:
-  - 使用PMLA 理论与方法处理此任务
-  - 帮我将PMLA 理论与方法应用到当前项目中
+  - "我在 PMLA 论文里用了福柯，审稿人说像是在套模板，帮我调整理论和细读的关系"
+  - "帮我判断这篇论文适不适合改写成 PMLA 的 Theories and Methodologies 特辑格式"
 ---
 
 # Theory & Method (pmla-theory-and-method)

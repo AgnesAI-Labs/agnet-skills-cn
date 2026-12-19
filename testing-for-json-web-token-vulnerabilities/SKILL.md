@@ -16,12 +16,11 @@ tags:
 examples:
   - Use testing for json web token vulnerabilities for this task
   - Help me apply testing for json web token vulnerabilities to my current project
-name_zh: "测试 JSON Web 令牌漏洞"
-description_zh: >-
-  测试 JSON Web 令牌漏洞：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "JWT 漏洞测试"
+description_zh: "用 jwt_tool 和 Burp 的 JWT Editor 测试 JWT 实现的算法混淆、none 算法绕过、kid/jku 参数注入和弱密钥爆破，尝试实现认证绕过与权限提升，适用于 OAuth2/OIDC 与 SSO 系统评估。"
 examples_zh:
-  - 使用测试 JSON Web 令牌漏洞处理此任务
-  - 帮我将测试 JSON Web 令牌漏洞应用到当前项目中
+  - "用 jwt_tool 测试这个应用的 JWT，看能不能用 none 算法或弱密钥绕过认证"
+  - "帮我试一下 kid 参数注入和 RS256 转 HS256 的算法混淆攻击"
 ---
 
 # Testing for JSON Web Token Vulnerabilities

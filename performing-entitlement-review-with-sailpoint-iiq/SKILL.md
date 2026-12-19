@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing entitlement review with sailpoint iiq for this task
   - Help me apply performing entitlement review with sailpoint iiq to my current project
-name_zh: "执行 Entitlement 评审 Sailpoint IIQ"
-description_zh: >-
-  执行 Entitlement 评审 Sailpoint IIQ：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SailPoint IdentityIQ 权限复核"
+description_zh: "在 SailPoint IdentityIQ 中组织访问认证活动，覆盖经理认证、针对性权限复核、基于角色的访问校验、职责分离违规整改与自动回收流程，用于周期性访问再认证与 SOX、HIPAA 合规审计。"
 examples_zh:
-  - 使用执行 Entitlement 评审 Sailpoint IIQ处理此任务
-  - 帮我将执行 Entitlement 评审 Sailpoint IIQ应用到当前项目中
+  - "在 IdentityIQ 里发起本季度的用户访问再认证，按经理归属给直属下属做复核"
+  - "查出 IdentityIQ 里所有职责分离违规并生成整改与回收清单"
 ---
 
 # Performing Entitlement Review with SailPoint IdentityIQ

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing nerc cip compliance controls for this task
   - Help me apply implementing nerc cip compliance controls to my current project
-name_zh: "实施 NERC CIP 合规控制"
-description_zh: >-
-  实施 NERC CIP 合规控制：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NERC CIP 合规控制"
+description_zh: "为大宗电力系统（BES）落实 NERC CIP 控制，涵盖资产分类（CIP-002）、电子安全边界（CIP-005）、系统安全管理（CIP-007）、配置管理（CIP-010）和供应链风险（CIP-013），并包含 2025 年 MFA 更新。"
 examples_zh:
-  - 使用实施 NERC CIP 合规控制处理此任务
-  - 帮我将实施 NERC CIP 合规控制应用到当前项目中
+  - "按 CIP-002 对我们新投运的变电站做 BES 网络系统分类并登记"
+  - "准备 NERC CIP 区域实体审计，帮我核对 CIP-005 和 CIP-007 的证据缺哪些"
 ---
 
 # Implementing NERC CIP Compliance Controls

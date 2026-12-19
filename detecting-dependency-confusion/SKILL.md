@@ -14,12 +14,11 @@ tags:
 examples:
   - Use detecting dependency confusion for this task
   - Help me apply detecting dependency confusion to my current project
-name_zh: "检测 Dependency Confusion"
-description_zh: >-
-  检测 Dependency Confusion：供应链安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "依赖混淆攻击检测"
+description_zh: "针对 npm、PyPI 和 Maven 的依赖混淆（公有源覆盖私有包名）问题，用 confused 和 OWASP dep-scan 枚举可被抢注的内部包名，并通过 .npmrc、pip.conf/pyproject.toml 和 Maven settings.xml 限制包源。"
 examples_zh:
-  - 使用检测 Dependency Confusion处理此任务
-  - 帮我将检测 Dependency Confusion应用到当前项目中
+  - "检查我们内部 npm 包名有没有在公共仓库被抢注的风险"
+  - "帮这个仓库配置 .npmrc 和 pip.conf，限制只从私有源拉取依赖"
 ---
 # Detecting Dependency Confusion
 

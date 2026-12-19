@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rje topic selection for this task
   - Help me apply rje topic selection to my current project
-name_zh: "RJE 选题定位"
-description_zh: >-
-  RJE 选题定位：面向RAND Journal of Economics的学术投稿与评审技能，围绕RJE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RJE 兰德经济学杂志选题定位"
+description_zh: "检验研究问题是否符合《兰德经济学杂志》（RJE）刻意收窄的应用微观范围：受管制行业、反垄断与竞争、市场结构、企业战略与组织经济学，在投入完整写作前筛查契合度。"
 examples_zh:
-  - 使用RJE 选题定位处理此任务
-  - 帮我将RJE 选题定位应用到当前项目中
+  - "我这个应用微观题目适不适合投 RJE？"
+  - "这篇偏宏观的稿子还能投 RAND Journal of Economics 吗，帮我做范围检查"
 ---
 
 # Topic Selection & Fit (rje-topic-selection)

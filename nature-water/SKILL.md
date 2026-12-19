@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature water for this task
   - Help me apply nature water to my current project
-name_zh: "自然水"
-description_zh: >-
-  自然水：面向英文学术期刊的学术投稿与评审技能，围绕自然水提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·水》期刊匹配"
+description_zh: "水科学或水工程稿件能否投 Nature Water：该刊覆盖水循环与人类—水界面，包括水资源、水文、水处理与供应、水质与污染物、回用及政策社会维度，要求新颖严谨且对领域和社会有影响。"
 examples_zh:
-  - 使用自然水处理此任务
-  - 帮我将自然水应用到当前项目中
+  - "我的水处理膜论文投 Nature Water 够不够广度和影响？"
+  - "按 Nature Water 的标准评估这篇水污染监测论文的技术与政策连接"
 ---
 
 # Nature Water (nature-water)

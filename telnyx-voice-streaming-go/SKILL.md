@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice streaming go for this task
   - Help me apply telnyx voice streaming go to my current project
-name_zh: "Telnyx 语音流媒体 Go"
-description_zh: >-
-  Telnyx 语音流媒体 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音流媒体（Go）"
+description_zh: "Go SDK 实现 Telnyx 通话音频实时流式传输，可将媒体分叉到外部地址并做在线语音转写，便于接入实时分析和 AI 处理管线。"
 examples_zh:
-  - 使用Telnyx 语音流媒体 Go处理此任务
-  - 帮我将Telnyx 语音流媒体 Go应用到当前项目中
+  - "用 Go SDK 订阅 Telnyx 通话的实时音频流"
+  - "Go 里怎么把媒体 fork 到外部地址并实时转写"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

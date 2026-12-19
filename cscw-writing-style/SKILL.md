@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cscw writing style for this task
   - Help me apply cscw writing style to my current project
-name_zh: "CSCW 写作风格"
-description_zh: >-
-  CSCW 写作风格：面向CSCW的学术投稿与评审技能，围绕CSCW 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 写作规范"
+description_zh: "打磨 CSCW 论文的行文：让群体层面框定、可被领域复用的概念、对参与者声音的谨慎处理与理论论证在不同传统读者间都清晰，并控制篇幅。CSCW 无硬性页数限制，但低于约 5,000 词或超过约 12,000 词会被额外审查，文字要经得起同一批审稿人二次细读。"
 examples_zh:
-  - 使用CSCW 写作风格处理此任务
-  - 帮我将CSCW 写作风格应用到当前项目中
+  - "帮我按 CSCW 的写法重写引言，把群体层面的贡献放到最前面"
+  - "我的 CSCW 论文读起来太散，帮我检查概念、参与者引语和理论部分的写法"
 ---
 
 # CSCW Writing Style

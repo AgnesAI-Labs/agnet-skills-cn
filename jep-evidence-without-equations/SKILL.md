@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jep evidence without equations for this task
   - Help me apply jep evidence without equations to my current project
-name_zh: "JEP 证据 Equations"
-description_zh: >-
-  JEP 证据 Equations：面向Journal of Economic Perspectives的学术投稿与评审技能，围绕JEP 证据 Equations提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济展望杂志无公式证据呈现"
+description_zh: "在《经济展望杂志》文章里几乎不用公式地呈现实证或理论证据：靠直觉、实例、精心挑选的数字和诚实的保留条件说明效应大小、学界把握程度和可能的漏洞。"
 examples_zh:
-  - 使用JEP 证据 Equations处理此任务
-  - 帮我将JEP 证据 Equations应用到当前项目中
+  - "我的 JEP 段落满屏显著性水平，帮我改成平实语言讲清效应大小"
+  - "帮我从这一堆估计里挑出三四个最能说明问题的数字并讲清量级"
 ---
 
 # Evidence Without Equations (jep-evidence-without-equations)

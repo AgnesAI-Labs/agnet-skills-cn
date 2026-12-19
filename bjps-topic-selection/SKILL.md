@@ -16,11 +16,10 @@ examples:
   - Use bjps topic selection for this task
   - Help me apply bjps topic selection to my current project
 name_zh: "BJPS 选题定位"
-description_zh: >-
-  BJPS 选题定位：面向British Journal of Political Science的学术投稿与评审技能，围绕BJPS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断政治学项目是否适合 British Journal of Political Science 及其三种稿件格式，核心标准是跨子领域、超越单一国家案例的广泛兴趣而非子领域新颖性。"
 examples_zh:
-  - 使用BJPS 选题定位处理此任务
-  - 帮我将BJPS 选题定位应用到当前项目中
+  - "我的政治学选题投 BJPS 够不够 wide interest？"
+  - "帮我判断这篇稿子该按 Research Article 还是 Letter 投 BJPS"
 ---
 
 # Topic Selection & Fit (bjps-topic-selection)

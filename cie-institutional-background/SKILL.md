@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cie institutional background for this task
   - Help me apply cie institutional background to my current project
-name_zh: "CIE 制度背景"
-description_zh: >-
-  CIE 制度背景：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 制度背景提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济制度背景"
+description_zh: "帮作者把《中国工业经济》稿件的政策与制度背景写准，核对政策文件名称、发文机关、生效时点、分批试点名单和分配规则，并把这些细节接到 DID 处理组设定与外生性论证上，避免因政策细节马虎被拒。"
 examples_zh:
-  - 使用CIE 制度背景处理此任务
-  - 帮我将CIE 制度背景应用到当前项目中
+  - "帮我核对低碳城市试点政策的文件名称、批复批次和城市名单，写进制度背景"
+  - "DID 处理时点说不清来源，帮我按中国工业经济的制度背景要求补齐分配规则"
 ---
 
 # 制度背景（cie-institutional-background）

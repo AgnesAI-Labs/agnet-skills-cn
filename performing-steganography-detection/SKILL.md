@@ -14,12 +14,11 @@ tags:
 examples:
   - Use performing steganography detection for this task
   - Help me apply performing steganography detection to my current project
-name_zh: "执行 Steganography 检测"
-description_zh: >-
-  执行 Steganography 检测：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "隐写数据检测与提取"
+description_zh: "用 StegDetect、zsteg、stegsolve、binwalk、steghide、OpenStego 和 ExifTool 检测并提取藏匿在图片、音频等媒体文件中的隐藏数据，排查隐秘通信或数据外泄案件中的媒体异常。"
 examples_zh:
-  - 使用执行 Steganography 检测处理此任务
-  - 帮我将执行 Steganography 检测应用到当前项目中
+  - "这张图片大小和分辨率不太对劲，帮我查查是不是藏了隐写数据"
+  - "用 zsteg 和 binwalk 分析这批 PNG 文件里有没有嵌入的隐藏信息"
 ---
 
 # Performing Steganography Detection

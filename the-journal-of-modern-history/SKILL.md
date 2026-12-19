@@ -15,12 +15,11 @@ tags:
 examples:
   - Use the journal of modern history for this task
   - Help me apply the journal of modern history to my current project
-name_zh: "期刊现代历史"
-description_zh: >-
-  期刊现代历史：面向英文人文期刊的学术投稿与评审技能，围绕期刊现代历史提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "现代史杂志期刊匹配"
+description_zh: "判断近代欧洲史稿件是否适合投芝加哥大学出版社的《现代史杂志》（JMH）：该刊要求档案严谨与解释意义兼具，覆盖文艺复兴至今的欧洲及其全球联系，考察史学史对话、芝加哥体例与双盲规范以及投稿前审查要点。"
 examples_zh:
-  - 使用期刊现代历史处理此任务
-  - 帮我将期刊现代历史应用到当前项目中
+  - "这篇关于法国大革命时期外交史的论文适合投 The Journal of Modern History 吗"
+  - "按 JMH 的档案严谨性和广泛意义要求帮我检查这篇现代欧洲史稿件"
 ---
 
 # The Journal of Modern History (the-journal-of-modern-history)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icse artifact evaluation for this task
   - Help me apply icse artifact evaluation to my current project
-name_zh: "ICSE 制品评估"
-description_zh: >-
-  ICSE 制品评估：面向ICSE的学术投稿与评审技能，围绕ICSE 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSE 产物评估"
+description_zh: "ICSE 录用论文的 Artifact Evaluation 赛道准备：按 ACM 标准申请 Available、Reusable、Results Reproduced/Replicated 徽章，完成评审人友好的打包、归档要求与开放许可，并把握近期周期的一月窗口时间安排。"
 examples_zh:
-  - 使用ICSE 制品评估处理此任务
-  - 帮我将ICSE 制品评估应用到当前项目中
+  - "ICSE 论文录用了，帮我把 artifact 整理到能拿 Results Reproduced 徽章的程度"
+  - "ICSE artifact evaluation 的一月窗口前，我需要准备哪些归档和许可证材料"
 ---
 
 # ICSE Artifact Evaluation

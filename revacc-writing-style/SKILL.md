@@ -14,12 +14,11 @@ tags:
 examples:
   - Use revacc writing style for this task
   - Help me apply revacc writing style to my current project
-name_zh: "Revacc 写作风格"
-description_zh: >-
-  Revacc 写作风格：面向Review of Accounting Studies的学术投稿与评审技能，围绕Revacc 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAST 会计研究评论写作风格"
+description_zh: "打磨《会计研究评论》（RAST）稿件的英文表达：摘要和引言要开门见山给出贡献与会计含义，正文摆脱被动语态和术语堆砌，贴合该刊快节奏首轮评审的文体。"
 examples_zh:
-  - 使用Revacc 写作风格处理此任务
-  - 帮我将Revacc 写作风格应用到当前项目中
+  - "帮我改一下 RAST 摘要和引言，让贡献一眼能看出来"
+  - "这篇分析型论文公式太多，读不出直觉，按 RAST 的文风重写"
 ---
 
 # Writing Style (revacc-writing-style)

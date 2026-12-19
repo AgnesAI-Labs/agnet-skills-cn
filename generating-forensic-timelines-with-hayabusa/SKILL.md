@@ -15,12 +15,11 @@ tags:
 examples:
   - Use generating forensic timelines with hayabusa for this task
   - Help me apply generating forensic timelines with hayabusa to my current project
-name_zh: "生成取证 Timelines Hayabusa"
-description_zh: >-
-  生成取证 Timelines Hayabusa：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Hayabusa 取证时间线生成"
+description_zh: "用 Hayabusa 对收集到的 Windows EVTX 日志应用 Sigma 规则，生成按严重级别、MITRE ATT&CK 映射和每主机/事件 ID 统计排序的时间线 CSV/JSON，适合 DFIR 分诊阶段在无 SIEM 环境下快速形成事件时间线，并可导入 Timesketch 或 Timeline Explorer。"
 examples_zh:
-  - 使用生成取证 Timelines Hayabusa处理此任务
-  - 帮我将生成取证 Timelines Hayabusa应用到当前项目中
+  - "用 Hayabusa 把这批 EVTX 日志跑出时间线，按严重级别排序并导出 JSON"
+  - "应急现场没有 SIEM，用 Hayabusa 快速生成主机事件时间线并导入 Timesketch"
 ---
 # Generating Forensic Timelines with Hayabusa
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx verify curl for this task
   - Help me apply telnyx verify curl to my current project
-name_zh: "Telnyx 验证 cURL"
-description_zh: >-
-  Telnyx 验证 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码查询与验证（cURL）"
+description_zh: "用 curl 调用 Telnyx Verify REST 接口查询号码信息（运营商、号码类型、主叫姓名），并通过短信或语音一次性验证码核验用户，适用于号码校验与数据补全。"
 examples_zh:
-  - 使用Telnyx 验证 cURL处理此任务
-  - 帮我将Telnyx 验证 cURL应用到当前项目中
+  - "用 curl 查一下这个号码的运营商和主叫姓名"
+  - "用 curl 调 Telnyx Verify 发短信验证码并校验用户输入"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

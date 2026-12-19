@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conext author response for this task
   - Help me apply conext author response to my current project
-name_zh: "Conext 作者回复"
-description_zh: >-
-  Conext 作者回复：面向CoNEXT的学术投稿与评审技能，围绕Conext 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 审稿回复"
+description_zh: "起草 ACM CoNEXT 的两类作者答复：初审审稿回复与一次性的 major revision 回复信，后者须保持双盲、把每条最小必要修改对应到具体修订位置，以通过原审稿人和 shepherd 的唯一一次复审。"
 examples_zh:
-  - 使用Conext 作者回复处理此任务
-  - 帮我将Conext 作者回复应用到当前项目中
+  - "CoNEXT 初审意见出来了，帮我写 rebuttal"
+  - "CoNEXT 给了 one-shot major revision，帮我逐条对应修改并写回复信"
 ---
 
 # CoNEXT Author Response

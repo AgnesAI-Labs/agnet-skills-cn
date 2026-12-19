@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing code signing for artifacts for this task
   - Help me apply implementing code signing for artifacts to my current project
-name_zh: "实施代码签名制品"
-description_zh: >-
-  实施代码签名制品：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "制品代码签名"
+description_zh: "用 GPG、Sigstore 和平台签名工具为二进制、软件包和容器等构建产物签名，建立信任链并在部署流水线中验签，可防供应链篡改、证明发布者身份并满足 SLSA 2 级以上来源证明要求。"
 examples_zh:
-  - 使用实施代码签名制品处理此任务
-  - 帮我将实施代码签名制品应用到当前项目中
+  - "用 Sigstore 给 CI 产出的二进制和容器镜像签名，并在部署前强制验签"
+  - "怎么用 GPG 给发布包签名，让客户能验证是我们发布的且没被篡改？"
 ---
 
 # Implementing Code Signing for Artifacts

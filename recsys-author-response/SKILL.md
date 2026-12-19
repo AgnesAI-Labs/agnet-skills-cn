@@ -15,12 +15,11 @@ tags:
 examples:
   - Use recsys author response for this task
   - Help me apply recsys author response to my current project
-name_zh: "Recsys 作者回复"
-description_zh: >-
-  Recsys 作者回复：面向RecSys的学术投稿与评审技能，围绕Recsys 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 审稿回复"
+description_zh: "在 ACM RecSys 的作者答复窗口内起草简明反驳陈述：RecSys 只允许很短的叙述（2026 年为 500 字符）来澄清事实错误或误解，必须保持匿名并锚定已提交的论文、附录或匿名仓库证据，重点回应基线未调优、数据泄漏和离线在线差距等常见质疑。"
 examples_zh:
-  - 使用Recsys 作者回复处理此任务
-  - 帮我将Recsys 作者回复应用到当前项目中
+  - "RecSys 审稿意见出来了，帮我写 500 字符内的作者答复，针对基线未调优和泄漏问题"
+  - "作者答复期间只有几天，帮我判断哪些评论值得澄清、怎么引用已提交的证据"
 ---
 
 # RecSys Author Response

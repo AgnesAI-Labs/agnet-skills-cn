@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing ics firewall with tofino for this task
   - Help me apply implementing ics firewall with tofino to my current project
-name_zh: "实施 ICS 防火墙 Tofino"
-description_zh: >-
-  实施 ICS 防火墙 Tofino：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Tofino 工控防火墙"
+description_zh: "在工厂网络部署 Tofino 工业防火墙（Belden/Hirschmann），通过深度解析 Modbus、EtherNet/IP、OPC、S7comm 等 OT 协议，在 ICS 区域之间强制执行访问控制，常用于 PLC/RTU 前的分层防护和 IEC 62443 边界落实。"
 examples_zh:
-  - 使用实施 ICS 防火墙 Tofino处理此任务
-  - 帮我将实施 ICS 防火墙 Tofino应用到当前项目中
+  - "在 PLC 前面部署 Tofino 防火墙，用深度包检测只允许合法的 Modbus 读写"
+  - "老 PLC 没法打补丁，怎么用 Tofino 规则加补偿控制并划分区域？"
 ---
 
 # Implementing ICS Firewall with Tofino

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing identity governance with sailpoint for this task
   - Help me apply implementing identity governance with sailpoint to my current project
-name_zh: "实施身份治理 Sailpoint"
-description_zh: >-
-  实施身份治理 Sailpoint：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SailPoint 身份治理"
+description_zh: "部署 SailPoint IdentityNow 或 IdentityIQ 做身份治理与行政管理，涵盖身份生命周期管理、访问申请流程、权限认证活动、角色挖掘、职责分离（SOD）策略执行和合规报表。"
 examples_zh:
-  - 使用实施身份治理 Sailpoint处理此任务
-  - 帮我将实施身份治理 Sailpoint应用到当前项目中
+  - "在 SailPoint IdentityNow 里建一套季度权限复核活动，并自动回收没人复核的权限"
+  - "用 SailPoint 配 SOD 策略，禁止同一人同时拥有采购审批和付款权限"
 ---
 # Implementing Identity Governance with SailPoint
 

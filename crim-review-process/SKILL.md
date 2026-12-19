@@ -15,12 +15,11 @@ tags:
 examples:
   - Use crim review process for this task
   - Help me apply crim review process to my current project
-name_zh: "CRIM 审稿流程"
-description_zh: >-
-  CRIM 审稿流程：面向Criminology的学术投稿与评审技能，围绕CRIM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "犯罪学审稿流程"
+description_zh: "说明 Criminology 如何评审稿件：双匿名评审、编辑初筛、拒稿/大修/小修/录用的决定类别，以及这一跨学科、理论优先领域的专家审稿人看重什么，帮助投稿前预判风险。"
 examples_zh:
-  - 使用CRIM 审稿流程处理此任务
-  - 帮我将CRIM 审稿流程应用到当前项目中
+  - "帮我按 Criminology 审稿人看重的理论贡献预检稿件"
+  - "Criminology 的编辑初筛和双匿名审稿流程是怎样的？"
 ---
 
 # Review Process (crim-review-process)

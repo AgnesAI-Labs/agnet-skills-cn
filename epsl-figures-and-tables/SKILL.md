@@ -15,12 +15,11 @@ tags:
 examples:
   - Use epsl figures and tables for this task
   - Help me apply epsl figures and tables to my current project
-name_zh: "EPSL 图表与表格"
-description_zh: >-
-  EPSL 图表与表格：面向Earth and Planetary Science Letters的学术投稿与评审技能，围绕EPSL 图表与表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球与行星科学快报图表制作"
+description_zh: "为 Earth and Planetary Science Letters 论文设计图表：在约 6,500 词正文的 Letters 篇幅下精选少数承载全部论证的图，例如带构造背景的地图、带完整误差椭圆的谐和图、标出分辨率的地球动力学剖面，并兼顾地球化学、地震学和地球动力学读者的跨学科可读性。"
 examples_zh:
-  - 使用EPSL 图表与表格处理此任务
-  - 帮我将EPSL 图表与表格应用到当前项目中
+  - "帮我给这篇 EPSL 稿子挑 3 张最关键的图，并补上构造背景地图和误差椭圆"
+  - "审稿人说我的 Earth and Planetary Science Letters 图缺不确定度，帮我重画"
 ---
 
 # Figures & Tables (epsl-figures-and-tables)

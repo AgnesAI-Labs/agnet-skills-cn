@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeem submission for this task
   - Help me apply jeem submission to my current project
-name_zh: "JEEM 投稿"
-description_zh: >-
-  JEEM 投稿：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志投稿检查"
+description_zh: "经由 Elsevier Editorial Manager 投 JEEM 前的终检：范围与风格初审、约 100 美元（学生 50 美元）投稿费、摘要与篇幅限制、数据可得性声明及各类声明文件。"
 examples_zh:
-  - 使用JEEM 投稿处理此任务
-  - 帮我将JEEM 投稿应用到当前项目中
+  - "明天要提交 JEEM，帮我检查投稿费、文件、声明和篇幅要求"
+  - "怕在 JEEM 编辑初审就被拒，帮我检查选题范围和格式是否符合要求"
 ---
 
 # Submission Preflight (jeem-submission)

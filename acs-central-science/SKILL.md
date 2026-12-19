@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acs central science for this task
   - Help me apply acs central science to my current project
-name_zh: "ACS Central 科学"
-description_zh: >-
-  ACS Central 科学：面向英文学术期刊的学术投稿与评审技能，围绕ACS Central 科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACS Central Science 期刊匹配"
+description_zh: "判断化学研究能否达到 ACS Central Science 的开放获取旗舰门槛：看重化学在重要进展中的核心地位、跨学科辐射和广泛受众关注，适合评估论文是否够「中心性」并给出投稿复核与桌拒判断。"
 examples_zh:
-  - 使用ACS Central 科学处理此任务
-  - 帮我将ACS Central 科学应用到当前项目中
+  - "这篇化学-生物交叉的稿子投 ACS Central Science 的匹配度如何？"
+  - "ACS Central Science 对「重要性」的要求具体怎么把握？"
 ---
 
 # ACS Central Science (acs-central-science)

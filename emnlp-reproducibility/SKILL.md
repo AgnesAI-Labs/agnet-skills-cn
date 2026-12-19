@@ -15,11 +15,10 @@ examples:
   - Use emnlp reproducibility for this task
   - Help me apply emnlp reproducibility to my current project
 name_zh: "EMNLP 可复现性"
-description_zh: >-
-  EMNLP 可复现性：面向EMNLP的学术投稿与评审技能，围绕EMNLP 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 EMNLP 论文的可复现记录：如实填写 Responsible NLP checklist（ARR 自 2024 年因不实回答可直接桌拒）、固定模型版本和 API 快照日期、记录解码参数与 prompt、说明数据许可与标注、报告算力以便别处重跑。"
 examples_zh:
-  - 使用EMNLP 可复现性处理此任务
-  - 帮我将EMNLP 可复现性应用到当前项目中
+  - "帮我逐项核对 EMNLP 的 Responsible NLP checklist，别在桌拒项上翻车"
+  - "这篇 EMNLP 论文用了 API 模型，帮我记录快照日期、解码参数和算力信息"
 ---
 
 # EMNLP Reproducibility

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing memory forensics with lime and volatility for this task
   - Help me apply analyzing memory forensics with lime and volatility to my current project
-name_zh: "分析内存取证 LIME Volatility"
-description_zh: >-
-  分析内存取证 LIME Volatility：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "LiME 与 Volatility 内存取证"
+description_zh: "用 LiME 内核模块采集 Linux 内存，再用 Volatility 3 分析内存镜像中的进程列表、网络连接、bash 历史、已加载内核模块和注入代码；适用于对失陷 Linux 系统做应急响应取证。"
 examples_zh:
-  - 使用分析内存取证 LIME Volatility处理此任务
-  - 帮我将分析内存取证 LIME Volatility应用到当前项目中
+  - "用 LiME 采这台 Linux 主机的内存，然后用 Volatility 3 分析"
+  - "分析这个 Linux 内存镜像，提取进程列表、网络连接和被注入的代码"
 ---
 
 # Analyzing Memory Forensics with LiME and Volatility

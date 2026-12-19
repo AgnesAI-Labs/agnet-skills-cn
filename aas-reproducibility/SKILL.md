@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aas reproducibility for this task
   - Help me apply aas reproducibility to my current project
-name_zh: "AAS 可复现性"
-description_zh: >-
-  AAS 可复现性：面向ACTA Automatica Sinica的学术投稿与评审技能，围绕AAS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自动化学报可复现性"
+description_zh: "提升《自动化学报》稿件的实验可复现性：固定环境与依赖、随机种子并多次运行、划分数据防泄露、记录控制仿真的求解器/步长/系统参数、披露超参数与调参协议，并准备配合双盲的匿名复现材料。"
 examples_zh:
-  - 使用AAS 可复现性处理此任务
-  - 帮我将AAS 可复现性应用到当前项目中
+  - "审稿人问我的控制仿真结果换个人能不能复现，帮我列清求解器和参数记录"
+  - "帮我整理一份匿名化的复现包清单，包含随机种子、环境依赖和超参数"
 ---
 
 # 《自动化学报》可复现性与实验可重复

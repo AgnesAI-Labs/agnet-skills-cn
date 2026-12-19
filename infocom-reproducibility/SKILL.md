@@ -14,12 +14,11 @@ tags:
 examples:
   - Use infocom reproducibility for this task
   - Help me apply infocom reproducibility to my current project
-name_zh: "Infocom 可复现性"
-description_zh: >-
-  Infocom 可复现性：面向INFOCOM的学术投稿与评审技能，围绕Infocom 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 可复现性"
+description_zh: "在 IEEE INFOCOM 没有正式 artifact-evaluation 轨道的前提下提升可复现性：固定模拟器配置，尽量发布代码和数据，在页数预算内写全证明与参数，并让论文声明与读者能重建的证据保持一致。"
 examples_zh:
-  - 使用Infocom 可复现性处理此任务
-  - 帮我将Infocom 可复现性应用到当前项目中
+  - "INFOCOM 没有 artifact 评审，怎么在论文里证明我的实验可以被重建？"
+  - "我的证明太长放不下，按 INFOCOM 的页数限制该怎么安排附录和外部材料？"
 ---
 
 # INFOCOM Reproducibility

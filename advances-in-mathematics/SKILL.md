@@ -14,12 +14,11 @@ tags:
 examples:
   - Use advances in mathematics for this task
   - Help me apply advances in mathematics to my current project
-name_zh: "Advances Mathematics 技能"
-description_zh: >-
-  Advances Mathematics 技能：面向英文学术期刊的学术投稿与评审技能，围绕Advances Mathematics 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学进展期刊匹配"
+description_zh: "判断纯数学稿件是否适合 Elsevier 的 Advances in Mathematics：这是一本覆盖代数、几何、拓扑、数论、分析与组合等各分支的综合性期刊，接受优秀且对较广读者有意义的研究，门槛略低于最顶级综合刊但强调清晰与完全严谨。"
 examples_zh:
-  - 使用Advances Mathematics 技能处理此任务
-  - 帮我将Advances Mathematics 技能应用到当前项目中
+  - "这篇代数几何论文投 Advances in Mathematics 合适吗？"
+  - "Advances in Mathematics 对结果重要性的要求大概是什么水平？"
 ---
 
 # Advances in Mathematics (advances-in-mathematics)

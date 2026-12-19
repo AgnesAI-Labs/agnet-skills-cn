@@ -15,11 +15,10 @@ examples:
   - Use rss reproducibility for this task
   - Help me apply rss reproducibility to my current project
 name_zh: "RSS 可复现性"
-description_zh: >-
-  RSS 可复现性：面向RSS的学术投稿与评审技能，围绕RSS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "提升 RSS（Robotics: Science and Systems）论文的可复现性：对依赖硬件的证据做平台披露记录、日志支撑的试验声明、种子与配置、可复现等级划分，以及配合开放获取文化的发布计划。"
 examples_zh:
-  - 使用RSS 可复现性处理此任务
-  - 帮我将RSS 可复现性应用到当前项目中
+  - "帮我给 RSS 实机实验写平台披露和试验日志，方便其他实验室复现"
+  - "我的 RSS 论文一半仿真一半硬件，怎么划分可复现等级并公开材料？"
 ---
 
 # RSS Reproducibility

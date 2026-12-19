@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account access java for this task
   - Help me apply telnyx account access java to my current project
-name_zh: "Telnyx 账户访问 Java"
-description_zh: >-
-  Telnyx 账户访问 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户访问配置（Java）"
+description_zh: "通过 Telnyx Java SDK 维护账户的地址、认证提供商、IP 白名单、账单分组和集成密钥等访问控制配置。"
 examples_zh:
-  - 使用Telnyx 账户访问 Java处理此任务
-  - 帮我将Telnyx 账户访问 Java应用到当前项目中
+  - "用 Java SDK 查询 Telnyx 账户的 IP 访问控制配置"
+  - "用 Java 给账户新建一个账单分组"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

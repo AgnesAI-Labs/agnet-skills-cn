@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jleo literature positioning for this task
   - Help me apply jleo literature positioning to my current project
-name_zh: "JLEO 文献定位"
-description_zh: >-
-  JLEO 文献定位：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志文献定位"
+description_zh: "为新制度经济学与实证政治经济学前沿的 JLEO 稿件定位（Williamson、North、Weingast 等）和邻近期刊，精确说明概念贡献而非首次在某地研究某主题。"
 examples_zh:
-  - 使用JLEO 文献定位处理此任务
-  - 帮我将JLEO 文献定位应用到当前项目中
+  - "帮我重写 JLEO 稿件的贡献定位，说清它相对 Williamson 和 North 的新意"
+  - "审稿人说到制度经济学文献里看不出新在哪，帮我画清文献坐标和贡献"
 ---
 
 # Literature Positioning (jleo-literature-positioning)

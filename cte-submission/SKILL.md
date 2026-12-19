@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cte submission for this task
   - Help me apply cte submission to my current project
-name_zh: "CTE 投稿"
-description_zh: >-
-  CTE 投稿：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济投稿检查"
+description_zh: "《财贸经济》提交前的预检清单：核对 DOC 或 DOCX 格式、章节编号、1.5–2.5 万字量级、摘要与关键词、JEL 分类、匿名评审处理（自引、致谢、基金、文件属性）、参考文献格式、查重、数据来源透明和补充材料，并提醒投稿前核对官网当年投稿须知。"
 examples_zh:
-  - 使用CTE 投稿处理此任务
-  - 帮我将CTE 投稿应用到当前项目中
+  - "明天就要投《财贸经济》了，帮我按投稿清单检查格式、匿名化和参考文献"
+  - "我稿子里有基金信息和“作者前期研究”的自引，投稿前怎么处理匿名评审？"
 ---
 
 # 投稿前 Preflight（cte-submission）

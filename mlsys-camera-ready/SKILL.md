@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mlsys camera ready for this task
   - Help me apply mlsys camera ready to my current project
-name_zh: "MLSYS 终稿准备"
-description_zh: >-
-  MLSYS 终稿准备：面向MLSys的学术投稿与评审技能，围绕MLSYS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 最终版准备"
+description_zh: "把录用的 MLSys 论文准备到 proceedings.mlsys.org 发表：研究 track PDF 去匿名化、恢复公司与仓库署名、兑现回复中承诺的修改、处理作者预留票注册窗口，并与产物评估截止日期统筹安排。"
 examples_zh:
-  - 使用MLSYS 终稿准备处理此任务
-  - 帮我将MLSYS 终稿准备应用到当前项目中
+  - "MLSys 中了，帮我做 camera-ready 的去匿名化和元数据检查"
+  - "camera-ready 和 artifact evaluation 撞在同一个星期了，帮我排一下先后"
 ---
 
 # MLSys Camera Ready

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmic topic selection for this task
   - Help me apply aejmic topic selection to my current project
-name_zh: "Aejmic 选题定位"
-description_zh: >-
-  Aejmic 选题定位：面向AEJ Microeconomics的学术投稿与评审技能，围绕Aejmic 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学选题定位"
+description_zh: "评估一个微观经济学项目是否适合投《美国经济杂志：微观经济学》（AEJ: Micro），而非 JET、GEB、Theoretical Economics 或 AEJ: Applied，重点检验理论贡献与广泛微观读者兴趣。适合选题偏窄或不确定投稿去向时使用。"
 examples_zh:
-  - 使用Aejmic 选题定位处理此任务
-  - 帮我将Aejmic 选题定位应用到当前项目中
+  - "这个机制设计模型该投 AEJ Micro 还是 JET？帮我比较一下契合度"
+  - "同事说我的选题太小众，怎么判断它够不够 AEJ Micro 的广泛兴趣？"
 ---
 
 # Topic Selection & Scope Fit (aejmic-topic-selection)

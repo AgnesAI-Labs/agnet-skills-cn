@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jqte rebuttal for this task
   - Help me apply jqte rebuttal to my current project
-name_zh: "JQTE 审稿回复"
-description_zh: >-
-  JQTE 审稿回复：面向Journal of Quantitative and Technological Economics的学术投稿与评审技能，围绕JQTE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究审稿回复"
+description_zh: "回应《数量经济技术经济研究》的外审或返修意见：围绕方法透明度、测度与参数敏感性、样本外评估、CGE/IO 可复现性、数据口径等该刊典型关切写逐条回复信，并把识别不干净的质疑引回论文真正的测度或方法贡献。仅在稿件实际修改后使用。"
 examples_zh:
-  - 使用JQTE 审稿回复处理此任务
-  - 帮我将JQTE 审稿回复应用到当前项目中
+  - "收到《数量经济技术经济研究》外审意见，审稿人说识别不干净，帮我起草回复信"
+  - "帮我按逐条意见、回应、正文修改位置的结构写 JQTE 回复"
 ---
 
 # 外审回复（jqte-rebuttal）

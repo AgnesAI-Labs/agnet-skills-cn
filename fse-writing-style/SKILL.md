@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fse writing style for this task
   - Help me apply fse writing style to my current project
-name_zh: "FSE 写作风格"
-description_zh: >-
-  FSE 写作风格：面向FSE的学术投稿与评审技能，围绕FSE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 写作风格"
+description_zh: "按 ESEC/FSE 的软件工程实证口味修改正文：首页就给出实践者能识别的贡献，研究问题写成契约，威胁效度部分要论证而非罗列，证据与主张相称，并兼顾双盲措辞和 ACM 模板页数预算。"
 examples_zh:
-  - 使用FSE 写作风格处理此任务
-  - 帮我将FSE 写作风格应用到当前项目中
+  - "帮我在 FSE 论文第一页就写清软件工程贡献和证据"
+  - "我的 FSE 威胁效度部分只是套话，帮我改成有论证的写法"
 ---
 
 # FSE Writing Style

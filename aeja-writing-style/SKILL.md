@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeja writing style for this task
   - Help me apply aeja writing style to my current project
-name_zh: "AEJA 写作风格"
-description_zh: >-
-  AEJA 写作风格：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学写作规范"
+description_zh: "按 AEA 文风修订 AEJ: Applied 稿件的行文、摘要和引言：让研究设计和核心估计出现在第一段，按问题—识别难点—设计—估计—机制—启示的弧线组织，使非领域专家也能迅速抓住问题与答案。"
 examples_zh:
-  - 使用AEJA 写作风格处理此任务
-  - 帮我将AEJA 写作风格应用到当前项目中
+  - "帮我重写 AEJ Applied 的引言，第一段就要点出问题和核心估计"
+  - "我的摘要没写核心数值和不确定性，该怎么改？"
 ---
 
 # Writing Style (aeja-writing-style)

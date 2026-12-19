@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmic tables figures for this task
   - Help me apply aejmic tables figures to my current project
-name_zh: "Aejmic 表格与图表"
-description_zh: >-
-  Aejmic 表格与图表：面向AEJ Microeconomics的学术投稿与评审技能，围绕Aejmic 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学图表制作"
+description_zh: "设计和呈现《美国经济杂志：微观经济学》（AEJ: Micro）稿件中的命题、数值算例、示意图与实证表格，遵循 AEA 版式，如用括号标准误而非显著性星号。适合结果被埋在文字里、需要让形式化结论直观可读时使用。"
 examples_zh:
-  - 使用Aejmic 表格与图表处理此任务
-  - 帮我将Aejmic 表格与图表应用到当前项目中
+  - "帮我把这几个命题整理成 AEJ Micro 规范的编号形式并配上数值算例"
+  - "按 AEA 体例重做这张回归表，去掉显著性星号改用标准误"
 ---
 
 # Result Presentation: Propositions, Examples & Exhibits (aejmic-tables-figures)

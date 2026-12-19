@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing aws iam permission boundaries for this task
   - Help me apply implementing aws iam permission boundaries to my current project
-name_zh: "实施 AWS IAM Permission Boundaries"
-description_zh: >-
-  实施 AWS IAM Permission Boundaries：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS IAM 权限边界配置"
+description_zh: "配置 AWS IAM 权限边界来限定身份策略可授予的最大权限，使最终有效权限为身份策略与边界的交集，即使策略给了 AdministratorAccess 也不会越界，便于安全团队把角色和策略创建下放给开发者自助的同时守住最小权限。"
 examples_zh:
-  - 使用实施 AWS IAM Permission Boundaries处理此任务
-  - 帮我将实施 AWS IAM Permission Boundaries应用到当前项目中
+  - "给开发者自助建角色的权限加一个 permission boundary，防止他们给自己开出管理员权限"
+  - "检查这个 IAM Role 的权限边界和身份策略交集，确认实际有效权限没有越权"
 ---
 
 # Implementing AWS IAM Permission Boundaries

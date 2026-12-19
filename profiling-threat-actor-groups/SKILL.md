@@ -16,12 +16,11 @@ tags:
 examples:
   - Use profiling threat actor groups for this task
   - Help me apply profiling threat actor groups to my current project
-name_zh: "Profiling 威胁行为者 Groups"
-description_zh: >-
-  Profiling 威胁行为者 Groups：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁组织画像分析"
+description_zh: "汇总 MITRE ATT&CK Groups、Mandiant、CrowdStrike 等来源，为 APT 组织、犯罪团伙和黑客活动组织整理 TTP、历史战役、工具指纹和归因指标，形成可用于高管简报和威胁建模的画像。"
 examples_zh:
-  - 使用Profiling 威胁行为者 Groups处理此任务
-  - 帮我将Profiling 威胁行为者 Groups应用到当前项目中
+  - "给管理层准备一份针对我们行业的 APT 组织画像简报"
+  - "把 ATT&CK 里这个组织常用的 TTP 整理成画像，更新我们的威胁模型假设"
 ---
 # Profiling Threat Actor Groups
 

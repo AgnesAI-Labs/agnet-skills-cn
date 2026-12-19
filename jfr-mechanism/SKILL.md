@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfr mechanism for this task
   - Help me apply jfr mechanism to my current project
-name_zh: "JFR 机制"
-description_zh: >-
-  JFR 机制：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR 机制提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究机制分析"
+description_zh: "当《金融研究》稿件的机制分析停在“促进/抑制”时，把效应落到可命名的金融渠道——信贷、风险承担、资产负债表、信息——并用各渠道特有的可证伪证据，而不是泛泛的中介变量回归。"
 examples_zh:
-  - 使用JFR 机制处理此任务
-  - 帮我将JFR 机制应用到当前项目中
+  - "审稿人问通过什么渠道传导，帮我用风险承担渠道的证据重构机制部分"
+  - "我做了好几个中介变量回归，但说不清哪条金融渠道，怎么改？"
 ---
 
 # 金融渠道机制（jfr-mechanism）

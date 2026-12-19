@@ -15,12 +15,11 @@ tags:
 examples:
   - Use etp data analysis for this task
   - Help me apply etp data analysis to my current project
-name_zh: "ETP 数据分析"
-description_zh: >-
-  ETP 数据分析：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践数据分析"
+description_zh: "把关 ETP 稿件的实证分析：估计方法选择、事件史与生存分析、结构方程、内生性与选择偏差、生存者偏差以及定性编码规范，特别关注新创企业数据特有的推断陷阱，并按 APA 风格报告效应量与置信区间。"
 examples_zh:
-  - 使用ETP 数据分析处理此任务
-  - 帮我将ETP 数据分析应用到当前项目中
+  - "我用固定效应跑创业存活数据，审稿人质疑内生性，该怎么补？"
+  - "ETP 定性论文的编码流程要怎么向审稿人说明才可信？"
 ---
 
 # Data Analysis (etp-data-analysis)

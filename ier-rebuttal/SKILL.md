@@ -15,11 +15,10 @@ examples:
   - Use ier rebuttal for this task
   - Help me apply ier rebuttal to my current project
 name_zh: "IER 审稿回复"
-description_zh: >-
-  IER 审稿回复：面向International Economic Review的学术投稿与评审技能，围绕IER 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "针对 International Economic Review 的决定信或审稿意见制定回复策略和修改计划，分诊意见并把回复信组织得符合其重严谨、偏理论的评审风格，不编造新结果。"
 examples_zh:
-  - 使用IER 审稿回复处理此任务
-  - 帮我将IER 审稿回复应用到当前项目中
+  - "收到 IER 的 R&R 决定信，帮我把三位审稿人的意见整理成有条理的修改计划"
+  - "审稿人质疑我的核心假设，这条该让步还是据理力争？"
 ---
 
 # Rebuttal Strategy (ier-rebuttal)

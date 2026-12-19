@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pmla scholarly positioning for this task
   - Help me apply pmla scholarly positioning to my current project
-name_zh: "PMLA Scholarly 定位"
-description_zh: >-
-  PMLA Scholarly 定位：面向PMLA的学术投稿与评审技能，围绕PMLA Scholarly 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PMLA 学术定位"
+description_zh: "把 PMLA 论文放进批评对话中定位：由于读者横跨各时期、语言和学派，需要回应他们预期的批评并清楚标出自己的介入，使文章显得是文学与语言研究的重要贡献。"
 examples_zh:
-  - 使用PMLA Scholarly 定位处理此任务
-  - 帮我将PMLA Scholarly 定位应用到当前项目中
+  - "帮我写 PMLA 论文的“介入”段落，清楚说明它在批评史中的位置"
+  - "读者说我忽略了显然的批评意见，帮我重新做文献定位和论证介入"
 ---
 
 # Scholarly Positioning (pmla-scholarly-positioning)

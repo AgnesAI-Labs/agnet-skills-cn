@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amann writing style for this task
   - Help me apply amann writing style to my current project
-name_zh: "AMANN 写作风格"
-description_zh: >-
-  AMANN 写作风格：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴写作规范"
+description_zh: "按管理学会年鉴的「有态度的综述」文风打磨稿件，做到权威、整合、议题引领，开头直击领域问题、摘要直接陈述贡献，并调整结构与语气。"
 examples_zh:
-  - 使用AMANN 写作风格处理此任务
-  - 帮我将AMANN 写作风格应用到当前项目中
+  - "我的 Annals 综述草稿太平淡没有立场，帮我改成有议程设置感的文风"
+  - "帮我把摘要从论文式的『我们发现』改成综述式的贡献陈述"
 ---
 
 # Annals Writing Style — "Reviews with an Attitude" (amann-writing-style)

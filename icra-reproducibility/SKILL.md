@@ -15,11 +15,10 @@ examples:
   - Use icra reproducibility for this task
   - Help me apply icra reproducibility to my current project
 name_zh: "ICRA 可复现性"
-description_zh: >-
-  ICRA 可复现性：面向ICRA的学术投稿与评审技能，围绕ICRA 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 ICRA 论文的可复现性：写明机器人平台、固件、ROS 与驱动版本、控制频率和传感器标定，记录 rosbag 与随机种子，区分他人可复跑的部分（代码、仿真）和只能审计的部分（你的硬件实验），并写出诚实的可用性声明。"
 examples_zh:
-  - 使用ICRA 可复现性处理此任务
-  - 帮我将ICRA 可复现性应用到当前项目中
+  - "帮我把 ICRA 论文的机器人平台、ROS 版本、控制频率和传感器标定写全"
+  - "我的硬件实验别人没法复跑，ICRA 的可用性声明该怎么如实写"
 ---
 
 # ICRA Reproducibility

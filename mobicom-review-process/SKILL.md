@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobicom review process for this task
   - Help me apply mobicom review process to my current project
-name_zh: "Mobicom 审稿流程"
-description_zh: >-
-  Mobicom 审稿流程：面向MobiCom的学术投稿与评审技能，围绕Mobicom 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 审稿流程"
+description_zh: "分析 MobiCom 两轮评审中论文所处阶段：第一轮后的 early reject 截断、第二轮后的意见公布与回复窗口、accept/one-shot revision/reject 的结果空间、修订时的审稿人延续性，以及滚动截稿结构对下一步策略的影响。"
 examples_zh:
-  - 使用Mobicom 审稿流程处理此任务
-  - 帮我将Mobicom 审稿流程应用到当前项目中
+  - "MobiCom 第一轮刚过，第二轮 review 出来后被 early reject 还是进 rebuttal？"
+  - "收到 MobiCom 的 one-shot revision，帮我理解这条审稿通道和普通大修有什么不同"
 ---
 
 # MobiCom Review Process

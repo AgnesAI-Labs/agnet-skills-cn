@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sosp related work for this task
   - Help me apply sosp related work to my current project
-name_zh: "SOSP 相关工作"
-description_zh: >-
-  SOSP 相关工作：面向SOSP的学术投稿与评审技能，围绕SOSP 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 相关工作"
+description_zh: "撰写或审计 SOSP 投稿的相关工作：覆盖程序委员会期待熟悉的 SOSP/OSDI 系统谱系，用结构性对比代替引用罗列，在双盲规则下以第三人称自引，并处理年度会议周期中的同期工作。"
 examples_zh:
-  - 使用SOSP 相关工作处理此任务
-  - 帮我将SOSP 相关工作应用到当前项目中
+  - "帮我按 SOSP/OSDI 谱系重写论文的相关工作部分"
+  - "SOSP 相关工作该怎么双盲引用自己的论文，帮我检查"
 ---
 
 # SOSP Related Work

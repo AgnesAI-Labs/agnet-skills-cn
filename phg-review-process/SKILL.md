@@ -15,12 +15,11 @@ tags:
 examples:
   - Use phg review process for this task
   - Help me apply phg review process to my current project
-name_zh: "PHG 审稿流程"
-description_zh: >-
-  PHG 审稿流程：面向Progress in Human Geography的学术投稿与评审技能，围绕PHG 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人文地理学进展审稿流程"
+description_zh: "帮助预判《人文地理学进展》（PiHG）综述文章会如何被评审：双匿名模式、决定类别和综述期刊特有的直接拒稿触发条件，并说明资深领域审稿人真正会问的问题。"
 examples_zh:
-  - 使用PHG 审稿流程处理此任务
-  - 帮我将PHG 审稿流程应用到当前项目中
+  - "帮我了解 Progress in Human Geography 的评审标准和决定类型"
+  - "我的 PiHG 综述应该在投稿前重点避免哪些直接拒稿问题"
 ---
 
 # Review Process (phg-review-process)

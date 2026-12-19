@@ -15,12 +15,11 @@ tags:
 examples:
   - Use securing container registry with harbor for this task
   - Help me apply securing container registry with harbor to my current project
-name_zh: "加固容器注册表 Harbor"
-description_zh: >-
-  加固容器注册表 Harbor：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Harbor 容器仓库安全加固"
+description_zh: "配置 Harbor 开源容器仓库的安全能力：集成 Trivy 扫描、Cosign/Notary 内容信任、项目级 RBAC、不可变标签与保留规则以及 OIDC 认证，确保只有已签名和已扫描的镜像才能被拉取。"
 examples_zh:
-  - 使用加固容器注册表 Harbor处理此任务
-  - 帮我将加固容器注册表 Harbor应用到当前项目中
+  - "帮我把 Harbor 配成只有通过 Trivy 扫描且签名有效的镜像才能拉取"
+  - "给 Harbor 项目设置不可变标签规则和 OIDC 登录，限制机器人账号权限"
 ---
 # Securing Container Registry with Harbor
 

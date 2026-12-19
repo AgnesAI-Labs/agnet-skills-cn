@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing attack surface management for this task
   - Help me apply implementing attack surface management to my current project
-name_zh: "实施攻击面管理"
-description_zh: >-
-  实施攻击面管理：攻击性安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "外部攻击面管理实施"
+description_zh: "使用 Shodan、Censys 与 ProjectDiscovery 工具（subfinder、httpx、nuclei）实施外部攻击面管理（EASM），完成资产发现、子域枚举、服务指纹识别和暴露评分，并基于 OWASP 攻击面分析方法和相对攻击面商（RSQ）做加权风险评分。"
 examples_zh:
-  - 使用实施攻击面管理处理此任务
-  - 帮我将实施攻击面管理应用到当前项目中
+  - "用 subfinder、httpx 和 nuclei 搭一条自动化外部资产发现流水线，并给发现的资产算 RSQ 风险分"
+  - "用 Shodan 和 Censys 盘点公司暴露在公网的资产，按风险评分排优先级"
 ---
 
 # Implementing Attack Surface Management

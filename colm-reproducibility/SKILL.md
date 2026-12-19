@@ -15,11 +15,10 @@ examples:
   - Use colm reproducibility for this task
   - Help me apply colm reproducibility to my current project
 name_zh: "COLM 可复现性"
-description_zh: >-
-  COLM 可复现性：面向COLM的学术投稿与评审技能，围绕COLM 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "加固 COLM 论文的可复现性：锁定开源权重与分词器、诚实处理 API 模型漂移和下架、给评估框架和提示词做版本管理、披露算力，并写清哪些结果可释放、哪些不可释放的可用性声明。"
 examples_zh:
-  - 使用COLM 可复现性处理此任务
-  - 帮我将COLM 可复现性应用到当前项目中
+  - "帮我梳理 COLM 论文的开源和 API 实验分别属于哪一层复现性，并写可用性声明"
+  - "帮我固定开源模型版本、解码参数和评估框架版本，补全 COLM 的复现材料"
 ---
 
 # COLM Reproducibility

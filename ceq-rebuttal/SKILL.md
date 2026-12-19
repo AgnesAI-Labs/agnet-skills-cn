@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ceq rebuttal for this task
   - Help me apply ceq rebuttal to my current project
-name_zh: "CEQ 审稿回复"
-description_zh: >-
-  CEQ 审稿回复：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊审稿回复"
+description_zh: "为《经济学(季刊)》修改重投（R&R）撰写回复信：该刊审稿人多为海外训练的领域学者，火力集中在识别、现代 DID 合规与统计推断，需要逐条以证据承认或反驳；只应在正文修订完成后使用。"
 examples_zh:
-  - 使用CEQ 审稿回复处理此任务
-  - 帮我将CEQ 审稿回复应用到当前项目中
+  - "收到《经济学(季刊)》的 R&R，正文已改完，帮我起草逐条回复信"
+  - "审稿人质疑交错 DID 和聚类标准误，回复信该怎么组织证据"
 ---
 
 # 外审回复信（ceq-rebuttal）

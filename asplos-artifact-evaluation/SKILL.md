@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asplos artifact evaluation for this task
   - Help me apply asplos artifact evaluation to my current project
-name_zh: "Asplos 制品评估"
-description_zh: >-
-  Asplos 制品评估：面向ASPLOS的学术投稿与评审技能，围绕Asplos 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 产物评估"
+description_zh: "为 ASPLOS 录用后的产物评估做准备：撰写 ae.tex 产物附录并说明软件、硬件和数据集依赖，争取 Available、Functional、Reproducible 三个徽章，存入带 DOI 的公共归档库，并规划与评估员的协作式往返。"
 examples_zh:
-  - 使用Asplos 制品评估处理此任务
-  - 帮我将Asplos 制品评估应用到当前项目中
+  - "我的 ASPLOS 论文录用了，帮我写 ae.tex 产物附录并列出软硬件依赖"
+  - "ASPLOS 的 Available、Functional、Reproducible 三个徽章分别要达到什么标准？"
 ---
 
 # ASPLOS Artifact Evaluation

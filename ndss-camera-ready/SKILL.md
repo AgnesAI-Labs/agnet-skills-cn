@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ndss camera ready for this task
   - Help me apply ndss camera ready to my current project
-name_zh: "NDSS 终稿准备"
-description_zh: >-
-  NDSS 终稿准备：面向NDSS的学术投稿与评审技能，围绕NDSS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NDSS 最终版准备"
+description_zh: "把录用的 NDSS 论文转成最终开放获取版本：满足 Minor 或 Major Revision 的修改条件、解除匿名、恢复披露细节、加上已获产物徽章，并在 1 月截止前符合 Internet Society 论文集与 camera-ready 要求。"
 examples_zh:
-  - 使用NDSS 终稿准备处理此任务
-  - 帮我将NDSS 终稿准备应用到当前项目中
+  - "我的 NDSS 论文是 Major Revision 后录用，最终版要带哪些修改和附件？"
+  - "按 NDSS 的 camera-ready 要求检查匿名、披露时间和徽章材料"
 ---
 
 # NDSS Camera-Ready

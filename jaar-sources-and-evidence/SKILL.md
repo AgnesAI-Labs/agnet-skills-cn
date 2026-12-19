@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jaar sources and evidence for this task
   - Help me apply jaar sources and evidence to my current project
-name_zh: "JAAR Sources 证据"
-description_zh: >-
-  JAAR Sources 证据：面向Journal of the American Academy of Religion的学术投稿与评审技能，围绕JAAR Sources 证据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAAR 史料与证据"
+description_zh: "规划 JAAR 论文的证据基础：处理经文、注疏、礼仪文本、历史档案、物质与视觉材料及民族志田野等一手材料，确保史料选择、运用与论证主张相匹配，讲清人文研究的来源透明性，不涉及统计。"
 examples_zh:
-  - 使用JAAR Sources 证据处理此任务
-  - 帮我将JAAR Sources 证据应用到当前项目中
+  - "帮我梳理这篇 JAAR 论文要用的经文本、历史档案和田野记录，并说明选择依据"
+  - "审稿人质疑我的史料不足以支撑结论，帮我检查证据链并补强"
 ---
 
 # Sources & Evidence (jaar-sources-and-evidence)

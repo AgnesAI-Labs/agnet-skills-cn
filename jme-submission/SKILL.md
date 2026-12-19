@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jme submission for this task
   - Help me apply jme submission to my current project
-name_zh: "JME 投稿"
-description_zh: >-
-  JME 投稿：面向Journal of Monetary Economics的学术投稿与评审技能，围绕JME 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币经济学杂志投稿检查"
+description_zh: "提交 JME 前在 Editorial Manager 完成最后检查：350 美元（博士生 200 美元）预付费、单匿名、40 页且图表合计不超过 10 个、100 词摘要、行号、作者-年份引用、JEL 代码和补充材料存放。"
 examples_zh:
-  - 使用JME 投稿处理此任务
-  - 帮我将JME 投稿应用到当前项目中
+  - "明天在 Editorial Manager 交 JME，帮我核对 40 页上限、摘要字数和投稿费"
+  - "帮我检查 JME 稿件的图表总数是否超过 10 个，以及 JEL 代码和行号是否齐全"
 ---
 
 # Submission Preflight (jme-submission)

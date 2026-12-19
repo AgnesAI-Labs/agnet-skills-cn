@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigir reproducibility for this task
   - Help me apply sigir reproducibility to my current project
-name_zh: "SIGIR 可复现性"
-description_zh: >-
-  SIGIR 可复现性：面向SIGIR的学术投稿与评审技能，围绕SIGIR 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 可复现性"
+description_zh: "强化 SIGIR 论文可复现性或准备 Reproducibility 轨道投稿，锁定检索流水线、神经排序器随机种子与方差、记录集合版本和索引设置，并对复现既有 IR 结果的差异做如实分析。"
 examples_zh:
-  - 使用SIGIR 可复现性处理此任务
-  - 帮我将SIGIR 可复现性应用到当前项目中
+  - "我想投 SIGIR Reproducibility 轨道，复现研究该怎么组织？"
+  - "帮我锁定神经排序器的随机种子并报告方差"
 ---
 
 # SIGIR Reproducibility

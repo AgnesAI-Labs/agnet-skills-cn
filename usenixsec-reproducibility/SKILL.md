@@ -14,12 +14,11 @@ tags:
 examples:
   - Use usenixsec reproducibility for this task
   - Help me apply usenixsec reproducibility to my current project
-name_zh: "Usenixsec 可复现性"
-description_zh: >-
-  Usenixsec 可复现性：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 可复现性"
+description_zh: "提升 USENIX Security 论文的可复现性：撰写强制的 Open Science 附录，判断哪些内容可以共享、哪些受限制（如漏洞利用代码、易受攻击设备数据、人体受试者材料），并让测量、攻击与防御结果可被独立重新生成。"
 examples_zh:
-  - 使用Usenixsec 可复现性处理此任务
-  - 帮我将Usenixsec 可复现性应用到当前项目中
+  - "帮我写 USENIX Security 要求的 Open Science 附录"
+  - "我的漏洞利用代码和受测设备数据不能公开，Open Science 附录该怎么写才合规？"
 ---
 
 # USENIX Security Reproducibility

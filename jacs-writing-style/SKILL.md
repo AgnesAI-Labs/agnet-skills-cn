@@ -15,11 +15,10 @@ examples:
   - Use jacs writing style for this task
   - Help me apply jacs writing style to my current project
 name_zh: "JACS 写作风格"
-description_zh: >-
-  JACS 写作风格：面向Journal of the American Chemical Society的学术投稿与评审技能，围绕JACS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按美国化学会（ACS）社内风格与学术断言规范润色《美国化学会志》（JACS）稿件，统一语言、结构与命名，规范 SI 单位、化合物编号和 ACS 顺序引用；只改文字，不补数据或设计图。"
 examples_zh:
-  - 使用JACS 写作风格处理此任务
-  - 帮我将JACS 写作风格应用到当前项目中
+  - "帮我把这篇 JACS 手稿的语言按 ACS 社内风格润色，去掉 novel 这类空泛夸大"
+  - "检查我的 JACS 稿件里的化合物编号、SI 单位和 ACS 引用格式是否前后一致"
 ---
 
 # ACS House Style and Claim Discipline (jacs-writing-style)

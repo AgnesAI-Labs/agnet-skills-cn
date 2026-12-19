@@ -14,12 +14,11 @@ tags:
 examples:
   - Use siggraph supplementary for this task
   - Help me apply siggraph supplementary to my current project
-name_zh: "Siggraph 补充材料"
-description_zh: >-
-  Siggraph 补充材料：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 补充材料"
+description_zh: "规划 SIGGRAPH / TOG 补充材料包，重点是审稿人高度重视的结果视频，以及对比图集、额外结果、代码数据和附录，并决定哪些证据必须留在7页正文中。"
 examples_zh:
-  - 使用Siggraph 补充材料处理此任务
-  - 帮我将Siggraph 补充材料应用到当前项目中
+  - "SIGGRAPH 补充材料里的结果视频怎么组织最有效？"
+  - "哪些结果必须放7页正文、哪些可以放补充视频？"
 ---
 
 # SIGGRAPH Supplementary

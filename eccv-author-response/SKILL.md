@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eccv author response for this task
   - Help me apply eccv author response to my current project
-name_zh: "ECCV 作者回复"
-description_zh: >-
-  ECCV 作者回复：面向ECCV的学术投稿与评审技能，围绕ECCV 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECCV 审稿回复"
+description_zh: "起草 ECCV 的一页双栏审稿回复PDF（含参考文献也计入页数）：在约九天窗口内回应三位以上审稿人的意见，避免使用会议禁止的附加材料，并让每条论证都能直接进入领域主席的讨论和 meta-review。"
 examples_zh:
-  - 使用ECCV 作者回复处理此任务
-  - 帮我将ECCV 作者回复应用到当前项目中
+  - "ECCV 审稿人给了三条负面意见，帮我在一页双栏 rebuttal 里逐条回应"
+  - "ECCV 的 rebuttal 只有一页还要含参考文献，帮我挑出最该回应的审稿意见并控制篇幅"
 ---
 
 # ECCV Author Response

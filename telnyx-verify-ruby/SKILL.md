@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx verify ruby for this task
   - Help me apply telnyx verify ruby to my current project
-name_zh: "Telnyx 验证 Ruby"
-description_zh: >-
-  Telnyx 验证 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码查询与验证（Ruby）"
+description_zh: "Ruby 服务调用 Telnyx Verify 接口进行号码画像查询与 OTP 验证，可获取运营商、线路类型和主叫姓名，用于风控或注册校验。"
 examples_zh:
-  - 使用Telnyx 验证 Ruby处理此任务
-  - 帮我将Telnyx 验证 Ruby应用到当前项目中
+  - "Ruby 里怎么查电话号码归属运营商和类型"
+  - "用 Ruby 调 Telnyx Verify 发送语音验证码并验证用户"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

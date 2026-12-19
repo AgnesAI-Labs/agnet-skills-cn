@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jhe submission for this task
   - Help me apply jhe submission to my current project
-name_zh: "JHE 投稿"
-description_zh: >-
-  JHE 投稿：面向Journal of Health Economics的学术投稿与评审技能，围绕JHE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHE 健康经济学杂志投稿检查"
+description_zh: "通过 Elsevier Editorial Manager 向《健康经济学杂志》（JHE）提交前的最后预检：单匿名评审、关键词、各项声明、数据可用性声明，以及不设篇幅限制和短文的安排。"
 examples_zh:
-  - 使用JHE 投稿处理此任务
-  - 帮我将JHE 投稿应用到当前项目中
+  - "明天投 JHE，帮我核对 Editorial Manager 需要的声明和数据可用性说明"
+  - "JHE 是单盲评审，我现在的匿名处理是不是过度了？帮我检查"
 ---
 
 # Submission Preflight (jhe-submission)

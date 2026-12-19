@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mgsci topic selection for this task
   - Help me apply mgsci topic selection to my current project
-name_zh: "MGSCI 选题定位"
-description_zh: >-
-  MGSCI 选题定位：面向Management Science的学术投稿与评审技能，围绕MGSCI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学选题定位"
+description_zh: "打磨并压力测试 Management Science 的研究问题，确认决策相关性门槛、选择解析或实证学系路径，并与 Operations Research、M&SOM、Marketing Science 等兄弟期刊比较，避免因更适合别处被桌拒。"
 examples_zh:
-  - 使用MGSCI 选题定位处理此任务
-  - 帮我将MGSCI 选题定位应用到当前项目中
+  - "我这个选题适合投 Management Science 还是 Marketing Science"
+  - "帮我判断该进 Management Science 的哪个学系，以及决策相关性够不够"
 ---
 
 # Topic Selection & Fit (mgsci-topic-selection)

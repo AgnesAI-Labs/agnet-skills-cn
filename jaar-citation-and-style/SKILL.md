@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jaar citation and style for this task
   - Help me apply jaar citation and style to my current project
-name_zh: "JAAR 引用与风格"
-description_zh: >-
-  JAAR 引用与风格：面向Journal of the American Academy of Religion的学术投稿与评审技能，围绕JAAR 引用与风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAAR 引文与格式"
+description_zh: "按 JAAR 要求处理引文与参考文献：该刊的标志性规则是正文内作者-年份引用而非脚注引用，参考文献按字母排序、以年份为键，脚注只用于实质性补充；同时处理一手文献、译作等条目的著录形式。"
 examples_zh:
-  - 使用JAAR 引用与风格处理此任务
-  - 帮我将JAAR 引用与风格应用到当前项目中
+  - "帮我把 JAAR 稿子里的脚注引用全部改成正文内作者-年份格式"
+  - "JAAR 的参考文献表怎么排？帮我按作者-年份重新整理一遍"
 ---
 
 # Citation & Style (jaar-citation-and-style)

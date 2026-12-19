@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting model extraction attacks for this task
   - Help me apply detecting model extraction attacks to my current project
-name_zh: "检测模型提取攻击"
-description_zh: >-
-  检测模型提取攻击：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "模型提取攻击检测"
+description_zh: "针对 MITRE ATLAS AML.T0024 的模型窃取、模型反演和成员推断攻击，监控按调用方的查询量与分布，采取限速和输出扰动，并红队评估推理 API 的可提取性。"
 examples_zh:
-  - 使用检测模型提取攻击处理此任务
-  - 帮我将检测模型提取攻击应用到当前项目中
+  - "分析这个推理 API 的调用日志，看有没有账号在批量查询做模型窃取"
+  - "上线前对我们的模型做一次提取风险红队演练，评估反演和成员推断风险"
 ---
 # Detecting Model Extraction Attacks
 

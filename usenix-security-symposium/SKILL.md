@@ -15,12 +15,11 @@ tags:
 examples:
   - Use usenix security symposium for this task
   - Help me apply usenix security symposium to my current project
-name_zh: "Usenix 安全研讨会"
-description_zh: >-
-  Usenix 安全研讨会：面向计算机科学会议的学术投稿与评审技能，围绕Usenix 安全研讨会提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 安全会议匹配"
+description_zh: "判断安全稿件与 USENIX Security Symposium 的契合度：覆盖系统安全、网络安全、隐私、可用安全、软件安全与测量，看重严谨的产物、测量或漏洞分析以及负责任的漏洞披露；技能会检查会议定位、证据门槛、投稿周期和桌拒风险。"
 examples_zh:
-  - 使用Usenix 安全研讨会处理此任务
-  - 帮我将Usenix 安全研讨会应用到当前项目中
+  - "我这篇漏洞测量论文够不够投 USENIX Security？"
+  - "按 USENIX Security 的标准评估我的防御系统论文证据够不够硬"
 ---
 
 # USENIX Security Symposium (USENIX Security)

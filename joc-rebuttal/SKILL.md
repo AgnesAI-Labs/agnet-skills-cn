@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joc rebuttal for this task
   - Help me apply joc rebuttal to my current project
-name_zh: "JOC 审稿回复"
-description_zh: >-
-  JOC 审稿回复：面向Journal of Communication的学术投稿与评审技能，围绕JOC 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播学杂志审稿回复"
+description_zh: "处理《传播学杂志》（JoC）的返修：传播学是多范式领域，同一篇 R&R 可能同时收到后实证、解释主义、批判和计算取向审稿人互相冲突的要求，需在约 35 页的硬上限内规划修订并撰写回复备忘。"
 examples_zh:
-  - 使用JOC 审稿回复处理此任务
-  - 帮我将JOC 审稿回复应用到当前项目中
+  - "JoC 返修里一位批判取向和一位后实证取向审稿人的要求互相打架，怎么回应？"
+  - "只有 35 页还要回应四位审稿人，帮我规划 JoC 的修订和回复信"
 ---
 
 # R&R Revision & Response (joc-rebuttal)

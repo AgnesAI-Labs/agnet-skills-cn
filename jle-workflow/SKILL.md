@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jle workflow for this task
   - Help me apply jle workflow to my current project
-name_zh: "JLE 工作流程"
-description_zh: >-
-  JLE 工作流程：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志项目流程"
+description_zh: "JLE 稿件从选题到审稿回复的流程路由，按所在阶段提示下一个应使用的 jle-* 子技能，不替代各专项技能。"
 examples_zh:
-  - 使用JLE 工作流程处理此任务
-  - 帮我将JLE 工作流程应用到当前项目中
+  - "我的 JLE 稿子写完识别了，下一步该做稳健性检验还是图表"
+  - "帮我列出投 JLE 从选题到回复信的 jle 技能使用顺序"
 ---
 
 # JLE Workflow Router (jle-workflow)

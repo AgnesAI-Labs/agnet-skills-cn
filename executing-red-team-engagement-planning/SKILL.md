@@ -17,12 +17,11 @@ tags:
 examples:
   - Use executing red team engagement planning for this task
   - Help me apply executing red team engagement planning to my current project
-name_zh: "执行红队团队评估规划"
-description_zh: >-
-  执行红队团队评估规划：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "红队项目规划"
+description_zh: "在攻击测试开始前制定红队参与计划，包括范围定义、交战规则（限制、沟通计划、紧急停止流程、法律授权）、MITRE ATT&CK 对齐的威胁画像选择和行动时间线，产出供利益相关方审批的项目简报。"
 examples_zh:
-  - 使用执行红队团队评估规划处理此任务
-  - 帮我将执行红队团队评估规划应用到当前项目中
+  - "帮我起草一份全范围红队项目的交战规则和授权范围文档"
+  - "规划一次假设失陷的紫队演练，确定威胁画像和时间线"
 ---
 # Executing Red Team Engagement Planning
 

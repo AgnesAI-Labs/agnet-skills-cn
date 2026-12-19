@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jel workflow for this task
   - Help me apply jel workflow to my current project
-name_zh: "JEL 工作流程"
-description_zh: >-
-  JEL 工作流程：面向Journal of Economic Literature的学术投稿与评审技能，围绕JEL 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济文献杂志综述流程"
+description_zh: "《经济文献杂志》综述或评论文章的路由器，沿选题、提案、通读文献、搭建框架、综合与平衡、写作、投稿到修改的生命周期，判断下一步该用哪个 jel 子技能。"
 examples_zh:
-  - 使用JEL 工作流程处理此任务
-  - 帮我将JEL 工作流程应用到当前项目中
+  - "我准备写 JEL 综述，帮我排出从计划书到修改回复的完整流程"
+  - "JEL 综述做到一半，框架和覆盖都齐了，接下来该用哪个技能"
 ---
 
 # JEL Workflow Router (jel-workflow)

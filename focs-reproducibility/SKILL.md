@@ -15,11 +15,10 @@ examples:
   - Use focs reproducibility for this task
   - Help me apply focs reproducibility to my current project
 name_zh: "FOCS 可复现性"
-description_zh: >-
-  FOCS 可复现性：面向FOCS的学术投稿与评审技能，围绕FOCS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "提升 FOCS 理论论文的可核查性：维护假设清单、确保投稿版与 arXiv 版定理陈述同源不漂移、审计引用的定理，并为机器验证步骤提供证书，让同行仅凭论文即可重新推导。"
 examples_zh:
-  - 使用FOCS 可复现性处理此任务
-  - 帮我将FOCS 可复现性应用到当前项目中
+  - "帮我给 FOCS 论文建立假设清单，标清每条定理依赖哪些条件"
+  - "投稿版和 arXiv 版定理陈述不一致，怎么避免 FOCS 论文版本漂移？"
 ---
 
 # FOCS Reproducibility

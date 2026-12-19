@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice streaming java for this task
   - Help me apply telnyx voice streaming java to my current project
-name_zh: "Telnyx 语音流媒体 Java"
-description_zh: >-
-  Telnyx 语音流媒体 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音流媒体（Java）"
+description_zh: "Java 服务通过 Telnyx 语音流 API 实时传输呼叫音频、分叉媒体给外部接收端并执行实时转写，适合实时分析和智能语音集成。"
 examples_zh:
-  - 使用Telnyx 语音流媒体 Java处理此任务
-  - 帮我将Telnyx 语音流媒体 Java应用到当前项目中
+  - "Java 里怎么开启实时语音流并做在线转写"
+  - "用 Java SDK 把通话媒体分叉到第三方分析服务"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

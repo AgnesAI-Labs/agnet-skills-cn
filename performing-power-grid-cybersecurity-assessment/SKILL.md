@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing power grid cybersecurity assessment for this task
   - Help me apply performing power grid cybersecurity assessment to my current project
-name_zh: "执行电力 GRID Cybersecurity 评估"
-description_zh: >-
-  执行电力 GRID Cybersecurity 评估：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "电网网络安全评估"
+description_zh: "面向发电、输电变电站、配电和 EMS 控制中心的电网网络安全评估，覆盖 NERC CIP 合规核查、IEC 61850（GOOSE/MMS）变电站协议分析和 PMU 同步相量网络防护，防范 Industroyer 等威胁。"
 examples_zh:
-  - 使用执行电力 GRID Cybersecurity 评估处理此任务
-  - 帮我将执行电力 GRID Cybersecurity 评估应用到当前项目中
+  - "按 NERC CIP 要求评估这个变电站的 IEC 61850 GOOSE 和 MMS 通信安全"
+  - "检查 EMS 控制中心和 PMU 同步相量网络的网络安全措施"
 ---
 
 # Performing Power Grid Cybersecurity Assessment

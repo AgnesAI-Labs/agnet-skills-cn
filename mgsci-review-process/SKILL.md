@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mgsci review process for this task
   - Help me apply mgsci review process to my current project
-name_zh: "MGSCI 审稿流程"
-description_zh: >-
-  MGSCI 审稿流程：面向Management Science的学术投稿与评审技能，围绕MGSCI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学审稿流程"
+description_zh: "解释 Management Science 的评审与决策机制：学系与领域编辑初筛、双盲审稿、跨系匹配门槛、官方审稿周期目标，以及如何解读决定信，帮助投稿前后建立预期。"
 examples_zh:
-  - 使用MGSCI 审稿流程处理此任务
-  - 帮我将MGSCI 审稿流程应用到当前项目中
+  - "Management Science 投稿后多久能出初审结果，是谁做决定"
+  - "我被 Management Science 桌拒了，帮我分析编辑信和可能原因"
 ---
 
 # Review Process (mgsci-review-process)

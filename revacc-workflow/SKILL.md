@@ -14,12 +14,11 @@ tags:
 examples:
   - Use revacc workflow for this task
   - Help me apply revacc workflow to my current project
-name_zh: "Revacc 工作流程"
-description_zh: >-
-  Revacc 工作流程：面向Review of Accounting Studies的学术投稿与评审技能，围绕Revacc 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAST 会计研究评论项目流程"
+description_zh: "为《会计研究评论》（RAST）投稿梳理全流程，判断选题定位、写作、图表、投稿到审稿回复各阶段该调用哪个 revacc 子技能。适合不确定下一步该做什么，或需要安排整篇稿件推进顺序时使用。"
 examples_zh:
-  - 使用Revacc 工作流程处理此任务
-  - 帮我将Revacc 工作流程应用到当前项目中
+  - "我准备投 RAST，现在该从哪个环节开始？"
+  - "这篇会计稿子写到一半卡住了，帮我按 RAST 的流程排一下下一步"
 ---
 
 # RAST Workflow Router (revacc-workflow)

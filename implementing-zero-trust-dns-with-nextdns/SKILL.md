@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing zero trust dns with nextdns for this task
   - Help me apply implementing zero trust dns with nextdns to my current project
-name_zh: "实施零信任 DNS Nextdns"
-description_zh: >-
-  实施零信任 DNS Nextdns：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NextDNS 零信任 DNS 解析"
+description_zh: "把 NextDNS 配置为 DoH/DoT 加密的零信任 DNS 解析器，利用实时威胁情报拦截恶意、钓鱼和挖矿域名，检测 DNS 重绑定与 CNAME 隐藏，并在终端统一执行组织 DNS 策略，可结合 Windows 11 零信任 DNS。"
 examples_zh:
-  - 使用实施零信任 DNS Nextdns处理此任务
-  - 帮我将实施零信任 DNS Nextdns应用到当前项目中
+  - "把公司终端的 DNS 切到 NextDNS 的 DoH 并启用钓鱼和挖矿域名拦截"
+  - "用 NextDNS 做 DNS 层零信任策略，加上 Windows 11 零信任 DNS 限制解析服务器"
 ---
 
 # Implementing Zero Trust DNS with NextDNS

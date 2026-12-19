@@ -14,12 +14,11 @@ tags:
 examples:
   - Use etp submission for this task
   - Help me apply etp submission to my current project
-name_zh: "ETP 投稿"
-description_zh: >-
-  ETP 投稿：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践投稿检查"
+description_zh: "在 ScholarOne 提交 ETP 稿件前做最终核对：页数与格式限制、双匿名清洗、APA 参考文献格式、文章类型选择（Original Article 或 Research Brief）以及必需声明。"
 examples_zh:
-  - 使用ETP 投稿处理此任务
-  - 帮我将ETP 投稿应用到当前项目中
+  - "明天要在 ScholarOne 交 ETP 稿件，帮我检查匿名化和格式"
+  - "ETP 的 Original Article 和 Research Brief 有什么区别、我该选哪个？"
 ---
 
 # Submission Preflight (etp-submission)

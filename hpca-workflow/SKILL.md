@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hpca workflow for this task
   - Help me apply hpca workflow to my current project
-name_zh: "HPCA 工作流程"
-description_zh: >-
-  HPCA 工作流程：面向HPCA的学术投稿与评审技能，围绕HPCA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "HPCA 项目流程"
+description_zh: "为 HPCA 投稿做从选题到二月/三月报告的倒排时间线：覆盖七月两阶段注册与截稿、秋季审稿、唯一的 rebuttal/修订窗口、录用通知、IEEE 最终版、产物评估和会期报告，并给硬件评估论文留出缓冲。"
 examples_zh:
-  - 使用HPCA 工作流程处理此任务
-  - 帮我将HPCA 工作流程应用到当前项目中
+  - "我打算明年投 HPCA，帮我从七月截稿倒排整条时间线，算上做硬件评估的时间"
+  - "HPCA 从投稿到二月会议中间有哪些节点，什么时候该准备 artifact evaluation？"
 ---
 
 # HPCA Workflow

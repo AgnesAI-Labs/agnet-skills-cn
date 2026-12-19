@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hri writing style for this task
   - Help me apply hri writing style to my current project
-name_zh: "HRI 写作风格"
-description_zh: >-
-  HRI 写作风格：面向HRI的学术投稿与评审技能，围绕HRI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 写作风格"
+description_zh: "面向跨学科读者打磨 ACM/IEEE HRI 论文的结构与行文：开篇突出人机机器人交互贡献与研究问题，明确假设和测量，描述机器人具身形态，在 8 页 acmart 预算内让论断与研究相称，并使所选 track 的贡献类型一目了然。"
 examples_zh:
-  - 使用HRI 写作风格处理此任务
-  - 帮我将HRI 写作风格应用到当前项目中
+  - "帮我改写 HRI 论文的引言，让心理学和机器人背景的审稿人都能一眼看懂研究问题"
+  - "这篇 HRI 稿子被说贡献类型不清晰，帮我按 Technical track 的语言重写结构和摘要"
 ---
 
 # HRI Writing Style

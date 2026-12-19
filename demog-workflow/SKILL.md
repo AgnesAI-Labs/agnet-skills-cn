@@ -14,12 +14,11 @@ tags:
 examples:
   - Use demog workflow for this task
   - Help me apply demog workflow to my current project
-name_zh: "DEMOG 工作流程"
-description_zh: >-
-  DEMOG 工作流程：面向Demography的学术投稿与评审技能，围绕DEMOG 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口学项目流程"
+description_zh: "《Demography》投稿的总入口路由：先确认论文是否提出真正的人口科学问题（人口如何变化、为何变化及有何后果），再根据当前生命周期阶段和文章类型（Research Article、Research Note、Commentary）分派到对应的 demog-* 技能。"
 examples_zh:
-  - 使用DEMOG 工作流程处理此任务
-  - 帮我将DEMOG 工作流程应用到当前项目中
+  - "我刚完成一篇人口迁移论文，准备投 Demography，该从哪个环节开始？"
+  - "帮我判断这篇文章在 Demography 里选 Article 还是 Note，然后告诉我下一步技能"
 ---
 
 # Demography Workflow Router (demog-workflow)

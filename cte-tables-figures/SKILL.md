@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cte tables figures for this task
   - Help me apply cte tables figures to my current project
-name_zh: "CTE 表格与图表"
-description_zh: >-
-  CTE 表格与图表：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济图表制作"
+description_zh: "定稿《财贸经济》稿件的回归表和图形：强制三线表、规范表注与聚类稳健标准误说明、控制列数和信息密度，要求在数据来源处点名具体数据库或年鉴、避免“公开渠道”这种模糊说法，并检查图形分辨率、配色和专业性，禁止直接贴 Stata 截图。"
 examples_zh:
-  - 使用CTE 表格与图表处理此任务
-  - 帮我将CTE 表格与图表应用到当前项目中
+  - "帮我把《财贸经济》的主回归表改成规范的三线表并补上数据来源和聚类标准误注释"
+  - "审稿人嫌我的表 8 列信息太密，帮我精简并检查图形配色和分辨率"
 ---
 
 # 表格与图形（cte-tables-figures）

@@ -16,11 +16,10 @@ examples:
   - Use emnlp related work for this task
   - Help me apply emnlp related work to my current project
 name_zh: "EMNLP 相关工作"
-description_zh: >-
-  EMNLP 相关工作：面向EMNLP的学术投稿与评审技能，围绕EMNLP 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 NLP 快速演变的文献中为 EMNLP 投稿定位：梳理 ACL Anthology 谱系与 arXiv 同期工作、正确引用 Findings 和 workshop 论文、追溯数据集与基准来源、按幻觉引用政策核对每条参考文献，并保持双盲下的自引规避。"
 examples_zh:
-  - 使用EMNLP 相关工作处理此任务
-  - 帮我将EMNLP 相关工作应用到当前项目中
+  - "帮我梳理这篇 EMNLP 论文的任务谱系和数据集来源，补齐 ACL Anthology 里漏掉的文献"
+  - "EMNLP 投稿前检查所有参考文献是否真实可解析，并处理双盲自引"
 ---
 
 # EMNLP Related Work

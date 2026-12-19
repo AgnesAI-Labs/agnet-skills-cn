@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ase camera ready for this task
   - Help me apply ase camera ready to my current project
-name_zh: "ASE 终稿准备"
-description_zh: >-
-  ASE 终稿准备：面向ASE的学术投稿与评审技能，围绕ASE 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASE 最终版准备"
+description_zh: "在 ASE 录用或修订通过后准备最终版：系统性地解除匿名、用好额外的一页内容、完成强制的数据可用性声明终稿，按 IEEE/ACM 模板与元数据要求，并把产物链接永久化以通过 IEEE Xplore 和 ACM DL 双平台制作检查。"
 examples_zh:
-  - 使用ASE 终稿准备处理此任务
-  - 帮我将ASE 终稿准备应用到当前项目中
+  - "ASE 论文录用了，帮我检查 camera-ready 的匿名解除、模板和 IEEE/ACM 元数据"
+  - "ASE 的最终版有额外一页，数据可用性和工具链接该怎么定稿才能过双平台检查？"
 ---
 
 # ASE Camera-Ready

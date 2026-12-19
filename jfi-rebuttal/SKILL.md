@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfi rebuttal for this task
   - Help me apply jfi rebuttal to my current project
-name_zh: "JFI 审稿回复"
-description_zh: >-
-  JFI 审稿回复：面向Journal of Financial Intermediation的学术投稿与评审技能，围绕JFI 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFI 金融中介杂志审稿回复"
+description_zh: "起草《金融中介杂志》（JFI）修回的回复策略：该刊采用单盲评审、可能仅一位专家审稿就决定成败，申诉渠道也有限；回复要围绕中介渠道回应，语气克制，避免无谓辩解。"
 examples_zh:
-  - 使用JFI 审稿回复处理此任务
-  - 帮我将JFI 审稿回复应用到当前项目中
+  - "收到 JFI 的 R&R 和一个审稿人的尖锐意见，帮我规划回复信的结构和语气"
+  - "审稿人说没看出中介渠道的作用，回复时该怎么补证据又不显得辩解？"
 ---
 
 # R&R Rebuttal Strategy (jfi-rebuttal)

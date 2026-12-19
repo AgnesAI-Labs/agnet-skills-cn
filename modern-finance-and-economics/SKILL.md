@@ -15,12 +15,11 @@ tags:
 examples:
   - Use modern finance and economics for this task
   - Help me apply modern finance and economics to my current project
-name_zh: "现代金融与经济"
-description_zh: >-
-  现代金融与经济：面向中文社会科学期刊的学术投稿与评审技能，围绕现代金融与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "现代财经期刊匹配"
+description_zh: "判断中文经管稿件是否适合投天津财经大学主办的《现代财经（天津财经大学学报）》：该刊为经济类月刊，侧重财政金融、会计审计与资本市场、产业经济和城市区域经济；技能说明其 4000–5000 字符正文、200 字摘要、GB/T 7714 尾注文献、约 10 个工作日审稿反馈等要求，并提醒勿与其他同名“学报”混淆。"
 examples_zh:
-  - 使用现代金融与经济处理此任务
-  - 帮我将现代金融与经济应用到当前项目中
+  - "我这篇讲资本市场和审计质量的稿子投《现代财经（天津财经大学学报）》怎么样？"
+  - "帮我把这篇稿件按《现代财经》的摘要和 GB/T 7714 参考文献格式调整好"
 ---
 
 # 《现代财经（天津财经大学学报）》投稿（modern-finance-and-economics）

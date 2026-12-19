@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting dcsync attack in active directory for this task
   - Help me apply detecting dcsync attack in active directory to my current project
-name_zh: "检测 DCSync 攻击活动目录"
-description_zh: >-
-  检测 DCSync 攻击活动目录：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DCSync 攻击检测"
+description_zh: "针对滥用 Active Directory 复制权限提取密码哈希的 DCSync 攻击（MITRE T1003.006），审计事件 ID 4662 中的 DS-Replication-Get-Changes GUID，并标记非域控账户发起的 DsGetNCChanges RPC 调用。"
 examples_zh:
-  - 使用检测 DCSync 攻击活动目录处理此任务
-  - 帮我将检测 DCSync 攻击活动目录应用到当前项目中
+  - "审计域控事件日志，找出非域控账户发起的 DCSync 复制请求"
+  - "检查有哪些账户被授予了 DS-Replication-Get-Changes 权限"
 ---
 
 # Detecting DCSync Attack in Active Directory

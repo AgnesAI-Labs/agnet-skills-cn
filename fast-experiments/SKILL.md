@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fast experiments for this task
   - Help me apply fast experiments to my current project
-name_zh: "FAST 实验"
-description_zh: >-
-  FAST 实验：面向FAST的学术投稿与评审技能，围绕FAST 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAST 实验设计"
+description_zh: "设计或审查 FAST 存储评估：真实设备与固件、设备状态控制（老化、预处理、填充、TRIM）、标准工作负载与 trace（SNIA IOTTA、YCSB、filebench、fio）、写放大、尾延迟、耐久磨损、崩溃一致性测试与公平基线。"
 examples_zh:
-  - 使用FAST 实验处理此任务
-  - 帮我将FAST 实验应用到当前项目中
+  - "FAST 审稿人嫌我用新盘跑吞吐，存储实验该怎么重新设计？"
+  - "如何测试 SSD 的写放大和尾延迟，基线要不要调优？"
 ---
 
 # FAST Experiments

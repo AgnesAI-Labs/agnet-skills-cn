@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conext related work for this task
   - Help me apply conext related work to my current project
-name_zh: "Conext 相关工作"
-description_zh: >-
-  Conext 相关工作：面向CoNEXT的学术投稿与评审技能，围绕Conext 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 相关工作"
+description_zh: "撰写 ACM CoNEXT 论文的相关工作与定位，覆盖 SIGCOMM、NSDI、IMC、SIGMETRICS、MobiCom、CCR 等网络研究脉络，以增量为主对比该会议近年论文，并保持自引双盲匿名。"
 examples_zh:
-  - 使用Conext 相关工作处理此任务
-  - 帮我将Conext 相关工作应用到当前项目中
+  - "帮我重写 CoNEXT 论文的相关工作，突出相对 SIGCOMM 和 NSDI 最近工作的增量"
+  - "我的 related work 只引了自家论文，按 CoNEXT 的评审口味补充文献"
 ---
 
 # CoNEXT Related Work

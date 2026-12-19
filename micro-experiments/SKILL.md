@@ -14,12 +14,11 @@ tags:
 examples:
   - Use micro experiments for this task
   - Help me apply micro experiments to my current project
-name_zh: "MICRO 实验"
-description_zh: >-
-  MICRO 实验：面向MICRO的学术投稿与评审技能，围绕MICRO 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MICRO 实验设计"
+description_zh: "设计或审计 MICRO 论文的评估，在解析模型、周期级模拟、RTL 到真实芯片的量具阶梯上选匹配手段，挑选评审认可的基线、负载套件，做消融与敏感性扫描，并用几何平均完整报告开销。"
 examples_zh:
-  - 使用MICRO 实验处理此任务
-  - 帮我将MICRO 实验应用到当前项目中
+  - "帮我检查 MICRO 论文的模拟器基线调参合不合评审胃口"
+  - "我的加速比只报了均值，帮我按 MICRO 要求补几何平均和面积功耗开销"
 ---
 
 # MICRO Experiments

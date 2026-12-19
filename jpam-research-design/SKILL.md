@@ -16,11 +16,10 @@ examples:
   - Use jpam research design for this task
   - Help me apply jpam research design to my current project
 name_zh: "JPAM 研究设计"
-description_zh: >-
-  JPAM 研究设计：面向Journal of Policy Analysis and Management的学术投稿与评审技能，围绕JPAM 研究设计提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 JPAM 的政策与项目评估稿件捍卫因果识别，覆盖 RCT、双重差分与事件研究、断点回归、工具变量和合成控制，帮助明确估计目标与假设并排除最强竞争解释，不负责编写估计代码。"
 examples_zh:
-  - 使用JPAM 研究设计处理此任务
-  - 帮我将JPAM 研究设计应用到当前项目中
+  - "审稿人质疑我 JPAM 稿件的平行趋势假设，帮我加强双重差分设计论证"
+  - "帮我为 JPAM 的政策评估论文写清估计目标、假设和竞争解释"
 ---
 
 # Research Design & Identification (jpam-research-design)

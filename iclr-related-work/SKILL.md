@@ -16,11 +16,10 @@ examples:
   - Use iclr related work for this task
   - Help me apply iclr related work to my current project
 name_zh: "ICLR 相关工作"
-description_zh: >-
-  ICLR 相关工作：面向ICLR的学术投稿与评审技能，围绕ICLR 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 ICLR 论文放进近期工作、同期 OpenReview 投稿、arXiv 论文和基准谱系中定位：区分共享组件与解决同一个表示学习问题，回应审稿人漏引的质疑与公开讨论中的新颖性质疑，让新颖性声明经得起永久公开记录的检验。"
 examples_zh:
-  - 使用ICLR 相关工作处理此任务
-  - 帮我将ICLR 相关工作应用到当前项目中
+  - "审稿人说我的方法和某篇 arXiv 同期工作很像，帮我在 ICLR 回复和相关工作里把区别说清"
+  - "帮我梳理 ICLR 投稿的相关工作，补上最近的 OpenReview 和 arXiv 竞品"
 ---
 
 # ICLR Related Work

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing patch management workflow for this task
   - Help me apply implementing patch management workflow to my current project
-name_zh: "实施补丁管理工作流程"
-description_zh: >-
-  实施补丁管理工作流程：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "补丁管理流程"
+description_zh: "建立系统化的 IT 补丁管理流程：资产盘点与漏洞识别、补丁测试、灰度部署、验证和报告，协调变更窗口并跟踪修复 SLA，减少软件漏洞在整个基础设施上的暴露窗口。"
 examples_zh:
-  - 使用实施补丁管理工作流程处理此任务
-  - 帮我将实施补丁管理工作流程应用到当前项目中
+  - "帮我设计一套从漏洞扫描到测试、灰度部署和验证的补丁管理流程"
+  - "怎么跟踪每台服务器的补丁状态，并给出超期未修复的升级机制？"
 ---
 # Implementing Patch Management Workflow
 

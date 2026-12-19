@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sensys review process for this task
   - Help me apply sensys review process to my current project
-name_zh: "Sensys 审稿流程"
-description_zh: >-
-  Sensys 审稿流程：面向SenSys的学术投稿与评审技能，围绕Sensys 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 审稿流程"
+description_zh: "解读 SenSys 的双截稿自包含评审制度，说明首截稿结果的含义、被拒后仅凭实质修改与回复信可在第二截稿重投，以及系统审稿人如何权衡能耗与部署证据。"
 examples_zh:
-  - 使用Sensys 审稿流程处理此任务
-  - 帮我将Sensys 审稿流程应用到当前项目中
+  - "SenSys 第一截稿被拒还能在第二截稿重投吗？"
+  - "帮我判断这个 SenSys 评审结果是拒稿还是有机会，并解释双截稿规则"
 ---
 
 # SenSys Review Process

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcf writing style for this task
   - Help me apply jcf writing style to my current project
-name_zh: "JCF 写作风格"
-description_zh: >-
-  JCF 写作风格：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志写作规范"
+description_zh: "按 Journal of Corporate Finance 的体例撰写或润色稿件：不超过 250 词的摘要、1–7 个关键词、作者—年份（Harvard）文内引用，以及首投时 your paper your way 的参考文献弹性。"
 examples_zh:
-  - 使用JCF 写作风格处理此任务
-  - 帮我将JCF 写作风格应用到当前项目中
+  - "帮我按 Journal of Corporate Finance 的格式把摘要压到 250 词以内并检查关键词数量"
+  - "这篇 JCF 稿件的文内引用还是数字制，帮我统一成 Harvard 作者—年份格式"
 ---
 
 # Writing Style (jcf-writing-style)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eer submission for this task
   - Help me apply eer submission to my current project
-name_zh: "EER 投稿"
-description_zh: >-
-  EER 投稿：面向European Economic Review的学术投稿与评审技能，围绕EER 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论投稿检查"
+description_zh: "通过 Editorial Manager 向 European Economic Review 投稿前的最终核查：投稿费、单匿名评审、Elsevier 格式与刊物体例、各类声明以及数据与复现政策的披露；不负责起草内容。"
 examples_zh:
-  - 使用EER 投稿处理此任务
-  - 帮我将EER 投稿应用到当前项目中
+  - "明天要在 Editorial Manager 投 EER 了，帮我把投稿费、格式和声明清单核对一遍"
+  - "帮我检查这篇 European Economic Review 稿件的利益冲突声明和复现就绪情况"
 ---
 
 # Submission Preflight (eer-submission)

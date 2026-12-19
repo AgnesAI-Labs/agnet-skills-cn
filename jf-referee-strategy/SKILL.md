@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jf referee strategy for this task
   - Help me apply jf referee strategy to my current project
-name_zh: "JF 审稿策略"
-description_zh: >-
-  JF 审稿策略：面向Journal of Finance的学术投稿与评审技能，围绕JF 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JF 金融学杂志审稿人策略"
+description_zh: "在向《金融学杂志》（JF）投稿前后预判审稿人的攻击点，并规划推荐与回避审稿人名单、标注编辑和副编辑的利益冲突。结合该刊编辑初筛淘汰三到四成的现实，帮助把最可能被问到的质疑提前处理掉。"
 examples_zh:
-  - 使用JF 审稿策略处理此任务
-  - 帮我将JF 审稿策略应用到当前项目中
+  - "投 JF 之前帮我把审稿人最可能提的三个质疑列出来，并拟一份 suggested reviewers 名单"
+  - "我感觉要推荐的审稿人里有一位和我的合作者存在利益冲突，该怎么处理？"
 ---
 
 # Referee Strategy (jf-referee-strategy)

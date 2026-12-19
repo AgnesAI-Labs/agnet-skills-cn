@@ -15,12 +15,11 @@ tags:
 examples:
   - Use restud topic selection for this task
   - Help me apply restud topic selection to my current project
-name_zh: "Restud 选题定位"
-description_zh: >-
-  Restud 选题定位：面向Review of Economic Studies的学术投稿与评审技能，围绕Restud 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStud 经济研究评论选题定位"
+description_zh: "判断研究想法是否够得上《经济研究评论》（REStud）的 top-5 门槛，或把模糊想法收窄成一个干净且有原创性的贡献：该刊自 1933 年创立起对理论与应用同等看重。只做选题与贡献诊断，不撰写正文或设计实证。"
 examples_zh:
-  - 使用Restud 选题定位处理此任务
-  - 帮我将Restud 选题定位应用到当前项目中
+  - "帮我看这个想法够不够 REStud 的 top-5 门槛，还是投领域期刊更合适"
+  - "我的选题有点散，帮我把 REStud 论文收窄成一个干净的原创贡献"
 ---
 
 # REStud Topic Selection (restud-topic-selection)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use european chapter of the association for computational linguistics for this task
   - Help me apply european chapter of the association for computational linguistics to my current project
-name_zh: "欧洲 Chapter 协会计算语言学"
-description_zh: >-
-  欧洲 Chapter 协会计算语言学：面向计算机科学会议的学术投稿与评审技能，围绕欧洲 Chapter 协会计算语言学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EACL 会议匹配"
+description_zh: "评估自然语言处理与计算语言学稿件是否匹配 EACL（欧洲 ACL 分会年会），从议题契合度、贡献框架、实验证据要求、投稿周期到审稿回复准备与编辑初筛风险给出判断。"
 examples_zh:
-  - 使用欧洲 Chapter 协会计算语言学处理此任务
-  - 帮我将欧洲 Chapter 协会计算语言学应用到当前项目中
+  - "我的 NLP 论文更适合 EACL 还是 ACL 主会？"
+  - "按 EACL 的审稿口味帮我检查这篇稿件有没有初筛风险"
 ---
 
 # Conference of the European Chapter of the Association for Computational Linguistics (EACL)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing siem correlation rules for apt for this task
   - Help me apply implementing siem correlation rules for apt to my current project
-name_zh: "实施 SIEM 关联规则 APT"
-description_zh: >-
-  实施 SIEM 关联规则 APT：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "APT 横向移动 SIEM 关联规则"
+description_zh: "用 Splunk SPL 和 Sigma 编写多事件关联规则，在滑动时间窗口内串联 Windows 登录事件（4624、4648）、进程创建（4688、Sysmon 1）与网络连接（Sysmon 3），识别哈希传递、PsExec 式横向移动等单事件检测漏掉的攻击链。"
 examples_zh:
-  - 使用实施 SIEM 关联规则 APT处理此任务
-  - 帮我将实施 SIEM 关联规则 APT应用到当前项目中
+  - "写一条 Sigma 规则检测 4624 类型 3 登录后立刻创建后续攻击进程的行为"
+  - "用 Splunk SPL 做跨主机的 RDP 登录后服务安装关联检测"
 ---
 
 

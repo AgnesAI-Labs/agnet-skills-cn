@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sosp review process for this task
   - Help me apply sosp review process to my current project
-name_zh: "SOSP 审稿流程"
-description_zh: >-
-  SOSP 审稿流程：面向SOSP的学术投稿与评审技能，围绕SOSP 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 审稿流程"
+description_zh: "理解 SOSP 的评审过程：HotCRP 双盲审稿、分阶段评审轮次、程序主席核查利益冲突、会前作者答复、单轨程序委员会会议上逐项辩论决定、录用通知以及带 shepherd 的录用结果。"
 examples_zh:
-  - 使用SOSP 审稿流程处理此任务
-  - 帮我将SOSP 审稿流程应用到当前项目中
+  - "帮我了解 SOSP 从四月投稿到七月通知之间的评审阶段"
+  - "SOSP 的单轨 PC 会议怎么讨论论文，我该怎么配合作者答复"
 ---
 
 # SOSP Review Process

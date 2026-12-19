@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jacs au for this task
   - Help me apply jacs au to my current project
-name_zh: "JACS AU 技能"
-description_zh: >-
-  JACS AU 技能：面向英文学术期刊的学术投稿与评审技能，围绕JACS AU 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JACS Au 投稿定位"
+description_zh: "针对 JACS Au 的定位与投稿判断：这是美国化学会出版的金色开放获取期刊，沿用 JACS 的质量标准并覆盖化学全领域；技能帮助判断稿件的广泛兴趣与方法证据是否达标，说明选题框定、写作风格、编辑初筛规则及官网投稿复核要点。"
 examples_zh:
-  - 使用JACS AU 技能处理此任务
-  - 帮我将JACS AU 技能应用到当前项目中
+  - "我这篇催化剂的稿子投 JACS Au 合适吗？帮我对照它的定位判断"
+  - "JACS Au 要求开放获取，帮我检查论文的框架和证据够不够它的门槛"
 ---
 
 # JACS Au (jacs-au)

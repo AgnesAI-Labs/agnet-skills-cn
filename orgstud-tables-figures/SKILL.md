@@ -15,12 +15,11 @@ tags:
 examples:
   - Use orgstud tables figures for this task
   - Help me apply orgstud tables figures to my current project
-name_zh: "Orgstud 表格与图表"
-description_zh: >-
-  Orgstud 表格与图表：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究图表制作"
+description_zh: "为《组织研究》（OS）稿件设计承担论证可审计性的图表与呈现：质性研究的数据结构图、过程模型图、证据表，以及定量研究的结果表，让审稿人能从图表追溯到数据到理论的推断。"
 examples_zh:
-  - 使用Orgstud 表格与图表处理此任务
-  - 帮我将Orgstud 表格与图表应用到当前项目中
+  - "我的质性论文引文都散在正文里，帮我设计一套数据结构图和证据表"
+  - "给这篇 Organization Studies 的过程研究画一张过程模型图，并检查现有的结果表"
 ---
 
 # Tables & Figures (orgstud-tables-figures)

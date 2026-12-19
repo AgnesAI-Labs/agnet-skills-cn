@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing policy as code with open policy agent for this task
   - Help me apply implementing policy as code with open policy agent to my current project
-name_zh: "实施政策代码开放政策智能体"
-description_zh: >-
-  实施政策代码开放政策智能体：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Open Policy Agent 策略即代码"
+description_zh: "用 Open Policy Agent（OPA）和 Gatekeeper 实现策略即代码，编写 Rego 策略、把 Gatekeeper 部署为 Kubernetes 准入控制器、在开发阶段测试策略，并把策略评估接入 CI/CD 流水线作为门禁。"
 examples_zh:
-  - 使用实施政策代码开放政策智能体处理此任务
-  - 帮我将实施政策代码开放政策智能体应用到当前项目中
+  - "写一条 Rego 策略检查所有 Kubernetes 镜像来源必须是公司私有仓库，并在 CI 里跑测试"
+  - "在 CI/CD 里集成 OPA 门禁检查 Dockerfile 和 K8s 清单，不合规就阻断发布"
 ---
 
 # Implementing Policy as Code with Open Policy Agent

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting insider threat with ueba for this task
   - Help me apply detecting insider threat with ueba to my current project
-name_zh: "检测内部威胁 UEBA"
-description_zh: >-
-  检测内部威胁 UEBA：威胁检测领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "基于 UEBA 的内部威胁检测"
+description_zh: "使用 Elasticsearch/OpenSearch 搭建用户实体行为分析（UEBA）流水线，建立行为基线、计算异常分数、做同组人员对比，并对数据外泄、权限滥用和未授权访问等内部威胁指标告警。"
 examples_zh:
-  - 使用检测内部威胁 UEBA处理此任务
-  - 帮我将检测内部威胁 UEBA应用到当前项目中
+  - "在 Elasticsearch 上搭一个 UEBA 流程，对异常访问行为自动打分告警"
+  - "做同岗位人员的访问行为对比，找出偏离群体基线的账号"
 ---
 
 # Detecting Insider Threat with UEBA

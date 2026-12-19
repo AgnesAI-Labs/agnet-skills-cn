@@ -17,12 +17,11 @@ tags:
 examples:
   - Use performing android app static analysis with mobsf for this task
   - Help me apply performing android app static analysis with mobsf to my current project
-name_zh: "执行 Android 应用 Static 分析 MOBSF"
-description_zh: >-
-  执行 Android 应用 Static 分析 MOBSF：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MobSF Android 应用静态分析"
+description_zh: "用 Mobile Security Framework（MobSF）对 Android APK/AAB 做自动化静态分析，在不运行应用的情况下发现硬编码密钥、不安全权限、可导出组件、弱加密和代码层安全缺陷，可集成进 CI/CD 安全门禁。"
 examples_zh:
-  - 使用执行 Android 应用 Static 分析 MOBSF处理此任务
-  - 帮我将执行 Android 应用 Static 分析 MOBSF应用到当前项目中
+  - "用 MobSF 扫一下这个 Android APK，看看有没有硬编码密钥和危险权限"
+  - "把 MobSF 静态扫描接入 Android 构建流水线，发现高危项就阻止发布"
 ---
 # Performing Android App Static Analysis with MobSF
 

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice media python for this task
   - Help me apply telnyx voice media python to my current project
-name_zh: "Telnyx 语音媒体 Python"
-description_zh: >-
-  Telnyx 语音媒体 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音媒体播放（Python）"
+description_zh: "用 Python SDK 操作 Telnyx 语音媒体资源，实现在通话中播放音频、TTS 播报和录音，常用于 IVR 流程与对话录音留存。"
 examples_zh:
-  - 使用Telnyx 语音媒体 Python处理此任务
-  - 帮我将Telnyx 语音媒体 Python应用到当前项目中
+  - "用 Python SDK 在通话里播放音频并开始录音"
+  - "Python 里怎么用 TTS 给来电者播报提示音"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

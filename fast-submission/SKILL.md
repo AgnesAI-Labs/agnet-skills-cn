@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fast submission for this task
   - Help me apply fast submission to my current project
-name_zh: "FAST 投稿"
-description_zh: >-
-  FAST 投稿：面向FAST的学术投稿与评审技能，围绕FAST 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAST 投稿检查"
+description_zh: "在 HotCRP 提交 FAST 前的核查：春秋两轮截止日期选择、摘要注册、USENIX 双栏模板与 12 页长文或 6 页短文限制（不含参考文献）、双盲匿名、产物可用性说明和 AoE 截止前的初筛风险排查。"
 examples_zh:
-  - 使用FAST 投稿处理此任务
-  - 帮我将FAST 投稿应用到当前项目中
+  - "明天交 FAST，帮我检查 12 页限制和双盲是否达标"
+  - "FAST 春季和秋季两轮截稿，我该选哪个？"
 ---
 
 # FAST Submission

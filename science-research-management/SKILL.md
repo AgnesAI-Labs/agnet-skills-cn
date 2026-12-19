@@ -15,12 +15,11 @@ tags:
 examples:
   - Use science research management for this task
   - Help me apply science research management to my current project
-name_zh: "科学研究管理"
-description_zh: >-
-  科学研究管理：面向中文社会科学期刊的学术投稿与评审技能，围绕科学研究管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科研管理》选题定位"
+description_zh: "针对《科研管理》这本中科院科技战略咨询研究院主办的创新管理月刊，评估研发组织、科技项目管理、创新绩效与产学研协同稿件是否契合，并提示摘要200-300字、关键词3-5个等体例要求。"
 examples_zh:
-  - 使用科学研究管理处理此任务
-  - 帮我将科学研究管理应用到当前项目中
+  - "我们做企业研发管理的实证研究，投《科研管理》需要怎么调整框架？"
+  - "对照《科研管理》的体例帮我核对摘要、关键词和参考文献标注"
 ---
 
 # 《科研管理》投稿（science-research-management）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use artbull structure and exposition for this task
   - Help me apply artbull structure and exposition to my current project
-name_zh: "Artbull 结构与阐述"
-description_zh: >-
-  Artbull 结构与阐述：面向THE ART Bulletin的学术投稿与评审技能，围绕Artbull 结构与阐述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "艺术通报结构与行文"
+description_zh: "组织《艺术通报》文章的结构与展开顺序，在约 16000 词（含尾注）的篇幅内把论点、作品细读和证据按合理节奏呈现，并把每张图放在真正需要的讨论位置。"
 examples_zh:
-  - 使用Artbull 结构与阐述处理此任务
-  - 帮我将Artbull 结构与阐述应用到当前项目中
+  - "我的艺术通报稿子结构很散，帮我按论点和作品细读重新排章节和插图位置"
+  - "艺术通报限 16000 词含尾注，帮我决定删减哪些内容和图版讨论"
 ---
 
 # Structure & Exposition (artbull-structure-and-exposition)

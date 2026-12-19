@@ -16,12 +16,11 @@ tags:
 examples:
   - Use relaying ntlm for adcs esc8 for this task
   - Help me apply relaying ntlm for adcs esc8 to my current project
-name_zh: "Relaying NTLM ADCS Esc8 安全技能"
-description_zh: >-
-  Relaying NTLM ADCS Esc8 安全技能：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AD CS ESC8 NTLM 中继攻击"
+description_zh: "在域内渗透测试中结合 PetitPotam、Coercer 或 printerbug 强制域控认证，用 Impacket 的 ntlmrelayx.py 将 NTLM 认证中继到 AD CS HTTP 注册端点（ESC8），再用 Certipy 申请证书做 PKINIT 或 DCSync。"
 examples_zh:
-  - 使用Relaying NTLM ADCS Esc8 安全技能处理此任务
-  - 帮我将Relaying NTLM ADCS Esc8 安全技能应用到当前项目中
+  - "域里 AD CS 的 /certsrv/ 没开 EPA，帮我用 PetitPotam 加 ntlmrelayx 做 ESC8 中继"
+  - "拿到机器证书后怎么用 Certipy 走 PKINIT 拿域控权限"
 ---
 # Relaying NTLM for ADCS ESC8
 

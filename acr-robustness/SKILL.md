@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acr robustness for this task
   - Help me apply acr robustness to my current project
-name_zh: "ACR 稳健性"
-description_zh: >-
-  ACR 稳健性：面向Accounting Research的学术投稿与评审技能，围绕ACR 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究稳健性检验"
+description_zh: "为《会计研究》稿件搭建稳健性与敏感性检验：替换会计度量、加入治理与制度控制变量、做安慰剂与伪检验、补充内生性后续设定，并针对应计口径、行业分类、缩尾和样本剔除等会计特有细节展开验证。"
 examples_zh:
-  - 使用ACR 稳健性处理此任务
-  - 帮我将ACR 稳健性应用到当前项目中
+  - "主结果只用了可操纵性应计一种度量，帮我设计一套替换度量的稳健性检验"
+  - "审稿人问结果对行业分类和缩尾水平是否敏感，该怎么补表？"
 ---
 
 # 稳健性与敏感性（acr-robustness）

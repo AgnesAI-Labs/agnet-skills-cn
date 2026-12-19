@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vis topic selection for this task
   - Help me apply vis topic selection to my current project
-name_zh: "VIS 选题定位"
-description_zh: >-
-  VIS 选题定位：面向VIS的学术投稿与评审技能，围绕VIS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 选题定位"
+description_zh: "判断项目该投 IEEE VIS 还是分流到 EuroVis、PacificVis、CHI、图形学会议或 IEEE TVCG 期刊轨，并按贡献类型与证据成熟度在 VIS 六大领域（理论与实证、应用、系统与渲染、表示与交互、数据变换、分析与决策）中选定主领域。"
 examples_zh:
-  - 使用VIS 选题定位处理此任务
-  - 帮我将VIS 选题定位应用到当前项目中
+  - "我的可视化系统论文该投 IEEE VIS 还是 EuroVis，属于哪个领域？"
+  - "这篇交互分析工作该选 VIS 的表示与交互还是分析与决策领域？"
 ---
 
 # VIS Topic Selection

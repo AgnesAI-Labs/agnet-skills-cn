@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icra camera ready for this task
   - Help me apply icra camera ready to my current project
-name_zh: "ICRA 终稿准备"
-description_zh: >-
-  ICRA 终稿准备：面向ICRA的学术投稿与评审技能，围绕ICRA 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICRA 最终版准备"
+description_zh: "把录用的 ICRA 论文制作成最终版：2026 届要求总计 8 页含参考文献，解除双匿名、通过 PaperPlaza 提交并符合 PDF 规范、办理 IEEE 电子版权转让、准备最终视频、完成作者注册并送交 IEEE Xplore。"
 examples_zh:
-  - 使用ICRA 终稿准备处理此任务
-  - 帮我将ICRA 终稿准备应用到当前项目中
+  - "ICRA 录用了，帮我把 6+2 页的投稿改成总计 8 页的最终版并解除匿名"
+  - "ICRA 最终上传前的 PDF 合规、版权转移和作者注册该按什么顺序做？"
 ---
 
 # ICRA Camera-Ready

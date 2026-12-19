@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joe writing style for this task
   - Help me apply joe writing style to my current project
-name_zh: "JOE 写作风格"
-description_zh: >-
-  JOE 写作风格：面向Journal of Econometrics的学术投稿与评审技能，围绕JOE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（JoE）写作规范"
+description_zh: "让《计量经济学杂志》（JoE）稿件符合刊物体例：250 词以内的精确摘要、贡献前置的引言、清楚的定理与证明铺陈，以及 Elsevier elsarticle 模板和 [dataset] 引用格式的收尾润色。"
 examples_zh:
-  - 使用JOE 写作风格处理此任务
-  - 帮我将JOE 写作风格应用到当前项目中
+  - "帮我把 JoE 稿件摘要压到 250 词以内并把方法贡献前置到第一段"
+  - "我的定理证明写得太难懂，按 Journal of Econometrics 的写作习惯加一份证明路线图"
 ---
 
 # Writing Style (joe-writing-style)

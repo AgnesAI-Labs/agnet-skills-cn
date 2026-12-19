@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx networking curl for this task
   - Help me apply telnyx networking curl to my current project
-name_zh: "Telnyx 网络 cURL"
-description_zh: >-
-  Telnyx 网络 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 网络与 WireGuard 网关（cURL）"
+description_zh: "用 cURL 调用 Telnyx REST API 配置私有网络、WireGuard VPN 网关、互联网网关和虚拟交叉连接（virtual cross connect），以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
-  - 使用Telnyx 网络 cURL处理此任务
-  - 帮我将Telnyx 网络 cURL应用到当前项目中
+  - "用 cURL 调用 REST API 创建一个私有网络并添加 WireGuard VPN 网关"
+  - "用 cURL 调 REST API，配置到云厂商的虚拟交叉连接并检查私有网络网关状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx texml python for this task
   - Help me apply telnyx texml python to my current project
-name_zh: "Telnyx TeXML Python 接口"
-description_zh: >-
-  Telnyx TeXML Python 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx TeXML 语音应用（Python）"
+description_zh: "借助 Python SDK 编写 TeXML 语音应用，完成语音应用注册、外呼与来电处理、会议和录音管理、队列调度以及媒体流控制。"
 examples_zh:
-  - 使用Telnyx TeXML Python 接口处理此任务
-  - 帮我将Telnyx TeXML Python 接口应用到当前项目中
+  - "用 Python SDK 创建 TeXML 语音应用并把来电转接到队列"
+  - "帮我看下用 TeXML 做会议录音管理的 Python 写法"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

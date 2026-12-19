@@ -16,11 +16,10 @@ examples:
   - Use iros review process for this task
   - Help me apply iros review process to my current project
 name_zh: "IROS 审稿流程"
-description_zh: >-
-  IROS 审稿流程：面向IROS的学术投稿与评审技能，围绕IROS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "梳理 IROS 的同行评审流程：PaperPlaza 上由副编辑和编辑处理、传统的无反驳单次通知模式、视频和具身证据如何影响审稿、2026 年的双匿名政策、系统类论文的录用标准以及 IEEE Xplore 论文集产出。"
 examples_zh:
-  - 使用IROS 审稿流程处理此任务
-  - 帮我将IROS 审稿流程应用到当前项目中
+  - "IROS 审稿到底有没有反驳环节？帮我讲讲 PaperPlaza 的评审流程"
+  - "IROS 审稿人看重视频证据吗，我该怎么安排论文和视频的分工？"
 ---
 
 # IROS Review Process

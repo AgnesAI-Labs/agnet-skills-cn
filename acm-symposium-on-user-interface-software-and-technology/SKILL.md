@@ -18,12 +18,11 @@ tags:
 examples:
   - Use acm symposium on user interface software and technology for this task
   - Help me apply acm symposium on user interface software and technology to my current project
-name_zh: "ACM 研讨会用户 Interface 软件与技术"
-description_zh: >-
-  ACM 研讨会用户 Interface 软件与技术：面向计算机科学会议的学术投稿与评审技能，围绕ACM 研讨会用户 Interface 软件与技术提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 会议匹配"
+description_zh: "判断交互技术、输入、原型工具、AR/VR 交互、制造与界面工程等方向的稿件是否适合投 ACM UIST，要求交互系统新颖且有有说服力的使用演示，并提供投稿周期核查、审稿回复与桌拒风险提示。"
 examples_zh:
-  - 使用ACM 研讨会用户 Interface 软件与技术处理此任务
-  - 帮我将ACM 研讨会用户 Interface 软件与技术应用到当前项目中
+  - "我的新型输入设备论文适合投 UIST 吗？"
+  - "UIST 投稿前帮我把交互系统演示的证据梳理一下"
 ---
 
 # ACM Symposium on User Interface Software and Technology (UIST)

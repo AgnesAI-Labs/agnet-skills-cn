@@ -14,12 +14,11 @@ tags:
 examples:
   - Use io submission for this task
   - Help me apply io submission to my current project
-name_zh: "IO 投稿"
-description_zh: >-
-  IO 投稿：面向International Organization的学术投稿与评审技能，围绕IO 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织投稿检查"
+description_zh: "通过 Editorial Manager 提交 International Organization 前的最终预检：文章类型选择、第三人称自引的双盲准备、字数上限、摘要/字数/致谢分开提交、短作者-年份脚注、约 20 页补充材料、ORCID 和数据可用性声明。"
 examples_zh:
-  - 使用IO 投稿处理此任务
-  - 帮我将IO 投稿应用到当前项目中
+  - "明天要交 International Organization，帮我检查双盲自引、字数和补充材料"
+  - "IO 投稿的第三人称自引和数据可用性声明该怎么写？"
 ---
 
 # Submission Preflight (io-submission)

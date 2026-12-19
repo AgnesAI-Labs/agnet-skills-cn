@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eurosys author response for this task
   - Help me apply eurosys author response to my current project
-name_zh: "Eurosys 作者回复"
-description_zh: >-
-  Eurosys 作者回复：面向EuroSys的学术投稿与评审技能，围绕Eurosys 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 作者答复"
+description_zh: "撰写 EuroSys 可选的作者答复（约 500 词、两天窗口、不能加新数据），预判 accept、revise、reject 三种去向，回应系统类审稿人对测量与设计的质疑，并把 R&R 条件清单转成下一轮投稿计划。"
 examples_zh:
-  - 使用Eurosys 作者回复处理此任务
-  - 帮我将Eurosys 作者回复应用到当前项目中
+  - "EuroSys 审稿意见出来了，两天内怎么写出有效的作者答复？"
+  - "EuroSys 给了 revise-and-resubmit，条件清单怎么排成下一轮投稿计划？"
 ---
 
 # EuroSys Author Response

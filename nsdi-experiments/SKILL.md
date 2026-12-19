@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nsdi experiments for this task
   - Help me apply nsdi experiments to my current project
-name_zh: "NSDI 实验"
-description_zh: >-
-  NSDI 实验：面向NSDI的学术投稿与评审技能，围绕NSDI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NSDI 实验设计"
+description_zh: "NSDI 投稿的评估设计或审查：选择 trace、测试床与部署证据，规划规模和故障注入实验，挑选会“还手”的基线，并报告尾部分布，让网络系统审稿人看清设计在哪赢、在哪输、在哪崩。可按微基准、trace 驱动测试床、真实部署的证据阶梯自查强度。"
 examples_zh:
-  - 使用NSDI 实验处理此任务
-  - 帮我将NSDI 实验应用到当前项目中
+  - "审稿人嫌我的 NSDI 评估只有微基准，帮我补 trace 和故障注入实验"
+  - "按 NSDI 的口味，我的基线和尾部延迟报告该怎么设计？"
 ---
 
 # NSDI Experiments

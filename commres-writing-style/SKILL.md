@@ -14,12 +14,11 @@ tags:
 examples:
   - Use commres writing style for this task
   - Help me apply commres writing style to my current project
-name_zh: "Commres 写作风格"
-description_zh: >-
-  Commres 写作风格：面向Communication Research的学术投稿与评审技能，围绕Commres 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播研究写作规范"
+description_zh: "润色 Communication Research 稿件，使其读起来是累积性社会科学：清晰的理论到假设建构、APA 格式、45 页双倍行距含参考文献的限制内压缩，并让引言前列贡献。"
 examples_zh:
-  - 使用Commres 写作风格处理此任务
-  - 帮我将Commres 写作风格应用到当前项目中
+  - "帮我按 Communication Research 的 APA 风格润色稿件并压到 45 页双倍行距以内"
+  - "帮我重写 Communication Research 引言，让问题、理论、假设和意义前置"
 ---
 
 # Writing Style (commres-writing-style)

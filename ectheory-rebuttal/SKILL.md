@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ectheory rebuttal for this task
   - Help me apply ectheory rebuttal to my current project
-name_zh: "Ectheory 审稿回复"
-description_zh: >-
-  Ectheory 审稿回复：面向Econometric Theory的学术投稿与评审技能，围绕Ectheory 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论审稿回复"
+description_zh: "收到 Econometric Theory 决定信后规划修改与回复：应对审稿人对假设和证明步骤的质疑、修补定理缺口、利用在线补充材料，并撰写逐条回复信。"
 examples_zh:
-  - 使用Ectheory 审稿回复处理此任务
-  - 帮我将Ectheory 审稿回复应用到当前项目中
+  - "Econometric Theory 给了大修，审稿人质疑我的假设和证明步骤，帮我规划回复和修改"
+  - "两位审稿人对证明修改的要求有冲突，按 ET 的处理惯例我该怎么排优先级并写 response？"
 ---
 
 # Rebuttal & Revision (ectheory-rebuttal)

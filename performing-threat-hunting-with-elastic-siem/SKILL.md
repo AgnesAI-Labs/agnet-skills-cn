@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing threat hunting with elastic siem for this task
   - Help me apply performing threat hunting with elastic siem to my current project
-name_zh: "执行威胁狩猎 Elastic SIEM"
-description_zh: >-
-  执行威胁狩猎 Elastic SIEM：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Elastic SIEM 威胁狩猎"
+description_zh: "在 Elastic Security SIEM 中用 KQL/EQL 查询、检测规则和 Timeline 开展主动威胁狩猎，围绕 ATT&CK 技术构建假设并翻查历史数据，发现绕过自动化规则的异常行为与检测盲区。"
 examples_zh:
-  - 使用执行威胁狩猎 Elastic SIEM处理此任务
-  - 帮我将执行威胁狩猎 Elastic SIEM应用到当前项目中
+  - "假设攻击者用 certutil 下载文件，帮我写 EQL 在 Elastic 里狩猎最近 30 天的日志"
+  - "用 Kibana Timeline 查一下有没有绕过现有检测规则的横向移动行为"
 ---
 # Performing Threat Hunting with Elastic SIEM
 

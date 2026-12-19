@@ -16,11 +16,10 @@ examples:
   - Use spq literature positioning for this task
   - Help me apply spq literature positioning to my current project
 name_zh: "SPQ 文献定位"
-description_zh: >-
-  SPQ 文献定位：面向Social Psychology Quarterly的学术投稿与评审技能，围绕SPQ 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "将 SPQ 稿件定位为对社会学社会心理学的贡献：与符号互动论、社会结构与人格、群体过程、认同和情感等该刊理论传统对话，避免泛泛引用或纯心理学框架，写出论文为何属于 SPQ。"
 examples_zh:
-  - 使用SPQ 文献定位处理此任务
-  - 帮我将SPQ 文献定位应用到当前项目中
+  - "帮我按 SPQ 的符号互动和社会结构传统重写文献梳理"
+  - "我的稿子引的都是心理学文献，怎么改成 SPQ 的文献定位"
 ---
 
 # Literature Positioning (spq-literature-positioning)

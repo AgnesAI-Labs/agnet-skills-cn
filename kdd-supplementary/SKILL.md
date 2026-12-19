@@ -15,11 +15,10 @@ examples:
   - Use kdd supplementary for this task
   - Help me apply kdd supplementary to my current project
 name_zh: "KDD 补充材料"
-description_zh: >-
-  KDD 补充材料：面向KDD的学术投稿与评审技能，围绕KDD 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 KDD 的 8 页正文、参考文献后可选的附录以及论文引用仓库三个容器间分配材料，依据最终版参考文献加附录不超过 3 页的规则做附录取舍，并准备一页跨周期重投变更说明。"
 examples_zh:
-  - 使用KDD 补充材料处理此任务
-  - 帮我将KDD 补充材料应用到当前项目中
+  - "帮我决定 KDD 论文里哪些证明放正文、哪些挪到附录和代码仓库"
+  - "我要跨周期重投 KDD，帮我写一页变更摘要并整理附录"
 ---
 
 # KDD Supplementary

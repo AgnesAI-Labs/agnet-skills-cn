@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conext supplementary for this task
   - Help me apply conext supplementary to my current project
-name_zh: "Conext 补充材料"
-description_zh: >-
-  Conext 补充材料：面向CoNEXT的学术投稿与评审技能，围绕Conext 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 补充材料"
+description_zh: "决定 ACM CoNEXT 论文的哪些内容放正文、哪些放附录和 artifact，按决策关键性原则把审稿人判断录用所需的内容留在正文，并遵守附录页数上限（长文不超过 4 页、短文不超过 2 页）。"
 examples_zh:
-  - 使用Conext 补充材料处理此任务
-  - 帮我将Conext 补充材料应用到当前项目中
+  - "我这些额外实验该放 CoNEXT 正文还是附录？"
+  - "帮我按 CoNEXT 的决策关键性规则把材料分到正文、附录和 artifact"
 ---
 
 # CoNEXT Supplementary

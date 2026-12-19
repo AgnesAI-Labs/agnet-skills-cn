@@ -15,12 +15,11 @@ tags:
 examples:
   - Use artbull argument development for this task
   - Help me apply artbull argument development to my current project
-name_zh: "Artbull Argument 发展"
-description_zh: >-
-  Artbull Argument 发展：面向THE ART Bulletin的学术投稿与评审技能，围绕Artbull Argument 发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "艺术通报论证构建"
+description_zh: "为《艺术通报》文章构建核心艺术史论点、其重要性与从视觉和文献证据到解释的论证链；该刊看重新颖且有充分根据的断言而非描述，适用于草稿描写漂亮却找不到论点或需要界定反方解释时。"
 examples_zh:
-  - 使用Artbull Argument 发展处理此任务
-  - 帮我将Artbull Argument 发展应用到当前项目中
+  - "我的艺术通报稿件描述很细但审稿人找不到论点，帮我提炼一个可被质疑的核心命题"
+  - "帮我把视觉观察和档案材料连成一条完整的艺术史论证链"
 ---
 
 # Argument Development (artbull-argument-development)

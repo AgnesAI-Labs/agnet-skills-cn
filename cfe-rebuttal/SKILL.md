@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cfe rebuttal for this task
   - Help me apply cfe rebuttal to my current project
-name_zh: "CFE 审稿回复"
-description_zh: >-
-  CFE 审稿回复：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究审稿回复"
+description_zh: "应对《财经研究》双盲 R&R 的审稿意见：先改正文再写逐条回复信，保证回复内容与修订后的稿件一致，并注意双盲匿名要求，避免在回复中泄露作者身份。"
 examples_zh:
-  - 使用CFE 审稿回复处理此任务
-  - 帮我将CFE 审稿回复应用到当前项目中
+  - "收到《财经研究》的 R&R，帮我按双盲要求写逐条回复信"
+  - "审稿意见有三位，怎么把回复信和正文修改对应起来"
 ---
 
 # 修改回复（cfe-rebuttal）

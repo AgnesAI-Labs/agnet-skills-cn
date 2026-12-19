@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eer workflow for this task
   - Help me apply eer workflow to my current project
-name_zh: "EER 工作流程"
-description_zh: >-
-  EER 工作流程：面向European Economic Review的学术投稿与评审技能，围绕EER 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论投稿流程"
+description_zh: "European Economic Review 稿件的工作流路由器：根据当前阶段决定下一个调用哪个 eer-* 子技能，串联选题定位、识别策略、理论模型、稳健性、图表、写作、投稿与审稿回复。"
 examples_zh:
-  - 使用EER 工作流程处理此任务
-  - 帮我将EER 工作流程应用到当前项目中
+  - "准备投 EER 的一篇实证论文现在卡住了，帮我判断该下一步用哪个技能"
+  - "European Economic Review 从选题到 rebuttal 的完整流程是什么，帮我排个序"
 ---
 
 # EER Workflow Router (eer-workflow)

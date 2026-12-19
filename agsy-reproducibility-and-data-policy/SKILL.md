@@ -16,12 +16,11 @@ tags:
 examples:
   - Use agsy reproducibility and data policy for this task
   - Help me apply agsy reproducibility and data policy to my current project
-name_zh: "AGSY 可复现性与数据政策"
-description_zh: >-
-  AGSY 可复现性与数据政策：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 可复现性与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统数据政策"
+description_zh: "准备《农业系统》（Agricultural Systems）论文的数据、代码和模型材料：按 Elsevier 研究数据政策把软件、代码和模型视为研究数据，在仓库中存放并引用链接或说明无法共享的原因，并符合模型描述标准。"
 examples_zh:
-  - 使用AGSY 可复现性与数据政策处理此任务
-  - 帮我将AGSY 可复现性与数据政策应用到当前项目中
+  - "AgSy 要求把模型代码当研究数据存档，帮我准备数据和代码的可用性声明"
+  - "我的模型有商业许可不能公开，按 Elsevier 政策该怎么写说明？"
 ---
 
 # Reproducibility & Data Policy (agsy-reproducibility-and-data-policy)

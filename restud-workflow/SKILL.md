@@ -14,12 +14,11 @@ tags:
 examples:
   - Use restud workflow for this task
   - Help me apply restud workflow to my current project
-name_zh: "Restud 工作流程"
-description_zh: >-
-  Restud 工作流程：面向Review of Economic Studies的学术投稿与评审技能，围绕Restud 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStud 经济研究评论项目流程"
+description_zh: "《经济研究评论》（REStud）投稿的阶段路由：根据当前稿件进度指出下一个该用的 restud-* 子技能，把选题定位、识别、理论模型、文献定位、稳健性、复现包、图表、写作、投稿检查与审稿回复排成顺序。只做导航。"
 examples_zh:
-  - 使用Restud 工作流程处理此任务
-  - 帮我将Restud 工作流程应用到当前项目中
+  - "开始准备 REStud 投稿，帮我按阶段排好该用哪些 restud 子技能"
+  - "REStud 稿件写到稳健性了，接下来该做图表、写作还是复现包？"
 ---
 
 # REStud Workflow (restud-workflow)

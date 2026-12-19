@@ -14,12 +14,11 @@ tags:
 examples:
   - Use epsl submission for this task
   - Help me apply epsl submission to my current project
-name_zh: "EPSL 投稿"
-description_zh: >-
-  EPSL 投稿：面向Earth and Planetary Science Letters的学术投稿与评审技能，围绕EPSL 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球与行星科学快报投稿检查"
+description_zh: "通过 Editorial Manager 向 Earth and Planetary Science Letters 投稿前的最终核查：Letters 篇幅与约 6,500 词正文上限、标题页和研究亮点、利益冲突与 AI 使用等声明、带仓库 DOI 的数据可用性声明，以及图表文件合规。"
 examples_zh:
-  - 使用EPSL 投稿处理此任务
-  - 帮我将EPSL 投稿应用到当前项目中
+  - "明天要在 Editorial Manager 投 EPSL 了，帮我把篇幅、声明和数据可用性声明全查一遍"
+  - "帮我检查这篇 Earth and Planetary Science Letters 稿件有没有超 Letters 字数上限或漏声明"
 ---
 
 # Submission Preflight (epsl-submission)

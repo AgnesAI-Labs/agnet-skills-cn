@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jet literature positioning for this task
   - Help me apply jet literature positioning to my current project
-name_zh: "JET 文献定位"
-description_zh: >-
-  JET 文献定位：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志文献定位"
+description_zh: "相对理论前沿给《经济理论杂志》论文定位：以「弱化了哪条假设、推广了哪个结果、刻画了什么新现象」的形式，对照最接近的已有定理说明精确增量。"
 examples_zh:
-  - 使用JET 文献定位处理此任务
-  - 帮我将JET 文献定位应用到当前项目中
+  - "帮我写 JET 论文的相关工作段，说清我的定理和最接近结果的差别"
+  - "审稿人问这和已有定理有何不同，帮我按假设弱化或推广来表述"
 ---
 
 # Literature Positioning (jet-literature-positioning)

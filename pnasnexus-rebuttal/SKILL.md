@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnasnexus rebuttal for this task
   - Help me apply pnasnexus rebuttal to my current project
-name_zh: "Pnasnexus 审稿回复"
-description_zh: >-
-  Pnasnexus 审稿回复：面向PNAS Nexus的学术投稿与评审技能，围绕Pnasnexus 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS Nexus 审稿回复"
+description_zh: "收到 PNAS Nexus 审稿意见后，先判断决定类型并排出补充实验的优先级，再起草尊重审稿人、以证据为先、坦承局限的逐条回复信；也处理从 PNAS 转来时沿用原审稿意见的情况。"
 examples_zh:
-  - 使用Pnasnexus 审稿回复处理此任务
-  - 帮我将Pnasnexus 审稿回复应用到当前项目中
+  - "PNAS Nexus 给大修，帮我把三位审稿人的意见整理成逐条回复策略"
+  - "有一份是 PNAS 转过来的旧审稿意见，这次回复该怎么区分处理？"
 ---
 
 # Reviewer Rebuttal (pnasnexus-rebuttal)

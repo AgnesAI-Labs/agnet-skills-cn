@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing cloud native forensics with falco for this task
   - Help me apply performing cloud native forensics with falco to my current project
-name_zh: "执行云原生取证 Falco"
-description_zh: >-
-  执行云原生取证 Falco：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Falco 云原生运行时取证"
+description_zh: "编写 Falco YAML 规则做容器与 Kubernetes 运行时威胁检测，监控 shell 启动、文件篡改、网络异常和提权等系统调用行为，通过 Falco gRPC API 管理规则并解析告警用于事件响应。"
 examples_zh:
-  - 使用执行云原生取证 Falco处理此任务
-  - 帮我将执行云原生取证 Falco应用到当前项目中
+  - "写一条 Falco 规则检测容器内启动 shell 并解析这类告警做取证"
+  - "用 Falco gRPC API 加载自定义规则，排查 K8s 集群可疑提权行为"
 ---
 
 # Performing Cloud Native Forensics with Falco

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use orgsci rebuttal for this task
   - Help me apply orgsci rebuttal to my current project
-name_zh: "Orgsci 审稿回复"
-description_zh: >-
-  Orgsci 审稿回复：面向Organization Science的学术投稿与评审技能，围绕Orgsci 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织科学审稿回复"
+description_zh: "拿到 Organization Science 的修改重投后，按该刊成文的作者回复规范规划修改并撰写逐点回复信：逐字斜体引用每条意见、不跨审稿人重复回答、语气平和不过度谦卑，并优先回应拥有独立决定权的高级编辑关切。"
 examples_zh:
-  - 使用Orgsci 审稿回复处理此任务
-  - 帮我将Orgsci 审稿回复应用到当前项目中
+  - "收到 Organization Science 的 R&R，帮我按它的格式规范起草逐点回复信"
+  - "审稿人和高级编辑意见冲突，Organization Science 回复信里该先处理谁？"
 ---
 
 # R&R Revision & Response Letter (orgsci-rebuttal)

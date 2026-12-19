@@ -15,12 +15,11 @@ tags:
 examples:
   - Use industrial economics research for this task
   - Help me apply industrial economics research to my current project
-name_zh: "工业经济研究"
-description_zh: >-
-  工业经济研究：面向中文社会科学期刊的学术投稿与评审技能，围绕工业经济研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "产业经济研究投稿定位"
+description_zh: "为《产业经济研究》投稿做定位与选刊判断：该刊由南京财经大学主办、CSSCI 收录，偏好产业组织、竞争政策、企业创新与数字化转型、产业链绿色转型等实证与政策评估，并提示摘要关键词体例与拒稿风险。"
 examples_zh:
-  - 使用工业经济研究处理此任务
-  - 帮我将工业经济研究应用到当前项目中
+  - "我研究数字经济下制造业企业创新的稿件适合投《产业经济研究》吗？"
+  - "帮我把这篇产业政策评估论文改成《产业经济研究》更容易接受的叙事框架"
 ---
 
 # 《产业经济研究》投稿（industrial-economics-research）

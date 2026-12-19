@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnas citation for this task
   - Help me apply pnas citation to my current project
-name_zh: "PNAS 引用"
-description_zh: >-
-  PNAS 引用：面向PNAS的学术投稿与评审技能，围绕PNAS 引用提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS 引用格式"
+description_zh: "把参考文献转换成 PNAS 的数字编号引用格式：按正文出现顺序编号、单一编号文献列表、完整作者列表、期刊名缩写，并提供文章/书/章节/数据集/预印本的格式及作者—年份到 PNAS 的转换。"
 examples_zh:
-  - 使用PNAS 引用处理此任务
-  - 帮我将PNAS 引用应用到当前项目中
+  - "帮我把这篇论文的 APA 引用全部改成 PNAS 的数字编号格式"
+  - "检查我的 PNAS 参考文献是否按出现顺序编号并列出全部作者"
 ---
 
 # Reference Style (pnas-citation)

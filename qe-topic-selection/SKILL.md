@@ -15,12 +15,11 @@ tags:
 examples:
   - Use qe topic selection for this task
   - Help me apply qe topic selection to my current project
-name_zh: "QE 选题定位"
-description_zh: >-
-  QE 选题定位：面向Quantitative Economics的学术投稿与评审技能，围绕QE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QE 定量经济学选题定位"
+description_zh: "判断一个研究项目是否适合投《定量经济学》（QE）：该刊与 Econometrica、Theoretical Economics 同属 Econometric Society，偏爱用扎实定量方法（实证、结构或计算、实验或模拟）回答实质性经济问题。用来评估选题匹配度并打磨问题，具体估计设计不在此列。"
 examples_zh:
-  - 使用QE 选题定位处理此任务
-  - 帮我将QE 选题定位应用到当前项目中
+  - "我有个用结构模型估计最低工资影响的项目，适合投 Quantitative Economics 吗？"
+  - "在 QE、Econometrica 和田经之间纠结，帮我评估这篇稿子的选题匹配度"
 ---
 
 # Topic Selection (qe-topic-selection)

@@ -19,12 +19,11 @@ tags:
 examples:
   - Use ieee international conference on robot and human interactive communication for this task
   - Help me apply ieee international conference on robot and human interactive communication to my current project
-name_zh: "IEEE 国际会议 ROBOT 人机交互传播"
-description_zh: >-
-  IEEE 国际会议 ROBOT 人机交互传播：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际会议 ROBOT 人机交互传播提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RO-MAN 投稿适配"
+description_zh: "评估机器人交互研究是否适合 IEEE 机器人与人类交互通信国际会议（RO-MAN），涵盖社交行为、辅助机器人、交互设计与评估，强调沟通行为与人类被试证据为核心。"
 examples_zh:
-  - 使用IEEE 国际会议 ROBOT 人机交互传播处理此任务
-  - 帮我将IEEE 国际会议 ROBOT 人机交互传播应用到当前项目中
+  - "我的社交机器人陪伴研究投 RO-MAN 合适吗？"
+  - "按 RO-MAN 的标准检查这篇人机交互论文的人类被试评估"
 ---
 
 # IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)

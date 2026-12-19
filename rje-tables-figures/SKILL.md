@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rje tables figures for this task
   - Help me apply rje tables figures to my current project
-name_zh: "RJE 表格与图表"
-description_zh: >-
-  RJE 表格与图表：面向RAND Journal of Economics的学术投稿与评审技能，围绕RJE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RJE 兰德经济学杂志图表制作"
+description_zh: "设计《兰德经济学杂志》（RJE）产业组织论文的参数、弹性、加成率、并购模拟与反事实福利图表，遵循该刊体例（编号章节、不编号小节、公式编号右对齐）并受硬页数限制。"
 examples_zh:
-  - 使用RJE 表格与图表处理此任务
-  - 帮我将RJE 表格与图表应用到当前项目中
+  - "帮我把 RJE 的弹性矩阵和并购模拟结果做成主表"
+  - "RJE 的公式编号格式和图表体例怎么弄，帮我把图表排好"
 ---
 
 # Tables & Figures (rje-tables-figures)

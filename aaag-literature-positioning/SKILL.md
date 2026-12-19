@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aaag literature positioning for this task
   - Help me apply aaag literature positioning to my current project
-name_zh: "AAAG 文献定位"
-description_zh: >-
-  AAAG 文献定位：面向Annals of the American Association of Geographers的学术投稿与评审技能，围绕AAAG 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国地理学家协会会刊文献定位"
+description_zh: "帮助把《美国地理学家协会会刊》稿件放进地理学对话中：既接通所属领域（方法、人文、自然与社会、自然地理）的活跃争论，又回应尺度、地方、区域等跨领域地理议题。适合写引言、相关工作或回应“漏了地理学文献”的审稿意见。"
 examples_zh:
-  - 使用AAAG 文献定位处理此任务
-  - 帮我将AAAG 文献定位应用到当前项目中
+  - "帮我改写引言，让这篇稿子真正进入地理学的讨论而不是只附几条地理引用"
+  - "审稿人说我的研究读起来像社会学，怎么在文献定位上回应？"
 ---
 
 # Literature Positioning (aaag-literature-positioning)

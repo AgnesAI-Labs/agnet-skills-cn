@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acmmm author response for this task
   - Help me apply acmmm author response to my current project
-name_zh: "ACMMM 作者回复"
-description_zh: >-
-  ACMMM 作者回复：面向ACM MM的学术投稿与评审技能，围绕ACMMM 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 审稿回复"
+description_zh: "用于起草 ACM Multimedia 的匿名反驳信，把多位审稿人的意见归并为聚焦回应：优先纠正事实错误，补充小型跨模态验证结果，有分寸地让步，并遵守不加外部链接等政策，面向最终决策的领域主席写作。"
 examples_zh:
-  - 使用ACMMM 作者回复处理此任务
-  - 帮我将ACMMM 作者回复应用到当前项目中
+  - "帮我整理 ACM MM 三位审稿人的意见，写一份给领域主席的反驳信"
+  - "审稿人说没做融合消融，但正文其实有，我该怎么在 rebuttal 里回应？"
 ---
 
 # ACM MM Author Response

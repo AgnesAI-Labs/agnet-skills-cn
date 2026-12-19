@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hunting for data staging before exfiltration for this task
   - Help me apply hunting for data staging before exfiltration to my current project
-name_zh: "排查数据 Staging Before 外泄"
-description_zh: >-
-  排查数据 Staging Before 外泄：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "外传前数据暂存狩猎"
+description_zh: "基于 EDR/Sysmon 进程创建与文件系统遥测（事件 ID 4688、Sysmon 1/11），检测 7-Zip、RAR、tar 打包压缩、异常访问临时或隐藏目录以及跨目录批量汇聚文件等外传前暂存行为（MITRE ATT&CK T1074）。"
 examples_zh:
-  - 使用排查数据 Staging Before 外泄处理此任务
-  - 帮我将排查数据 Staging Before 外泄应用到当前项目中
+  - "从 Sysmon 1/11 日志里找同一条命令行连续压缩多个目录的异常打包行为"
+  - "排查有没有主机把多个共享目录的文件汇聚到 %TEMP% 再压缩成 rar"
 ---
 
 # Hunting for Data Staging Before Exfiltration

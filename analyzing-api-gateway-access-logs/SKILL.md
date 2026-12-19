@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing api gateway access logs for this task
   - Help me apply analyzing api gateway access logs to my current project
-name_zh: "分析 API 网关访问日志"
-description_zh: >-
-  分析 API 网关访问日志：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 网关访问日志分析"
+description_zh: "解析 AWS API Gateway、Kong 或 Nginx 的访问日志，用 pandas 统计请求模式并结合异常检测，发现 BOLA/IDOR 越权访问、限流绕过、凭据扫描和注入尝试；用于调查 API 滥用行为或编写 API 专用检测规则。"
 examples_zh:
-  - 使用分析 API 网关访问日志处理此任务
-  - 帮我将分析 API 网关访问日志应用到当前项目中
+  - "分析这批 API 网关访问日志，找出同一用户越权遍历对象 ID 的请求"
+  - "从 Kong 日志里检测有没有针对接口的凭据扫描和限流绕过"
 ---
 
 # Analyzing API Gateway Access Logs

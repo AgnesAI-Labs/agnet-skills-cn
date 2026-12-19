@@ -16,11 +16,10 @@ examples:
   - Use hpca topic selection for this task
   - Help me apply hpca topic selection to my current project
 name_zh: "HPCA 选题定位"
-description_zh: >-
-  HPCA 选题定位：面向HPCA的学术投稿与评审技能，围绕HPCA 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断研究项目是否适合 HPCA，还是该转向 ISCA、MICRO、ASPLOS 或系统/理论会议；衡量贡献重心在机器、机制还是测量，以及应投主会还是 HPCA Industry track，并结合体系结构会议日历看时机。"
 examples_zh:
-  - 使用HPCA 选题定位处理此任务
-  - 帮我将HPCA 选题定位应用到当前项目中
+  - "我这个新缓存结构的研究是投 HPCA 还是更适合 ISCA，Industry track 算不算选项？"
+  - "帮我判断这篇论文的贡献到底在机制还是测量，HPCA 会不会觉得不够 architecture？"
 ---
 
 # HPCA Topic Selection

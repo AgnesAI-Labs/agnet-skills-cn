@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cvpr writing style for this task
   - Help me apply cvpr writing style to my current project
-name_zh: "CVPR 写作风格"
-description_zh: >-
-  CVPR 写作风格：面向CVPR的学术投稿与评审技能，围绕CVPR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CVPR 写作规范"
+description_zh: "撰写和修改 CVPR 论文正文与图表：在含图表 8 页的预算内写好第一页 teaser 图、基准表格和面向怀疑态度视觉审稿人的主张校准，让读者先 90 秒翻图表就能看懂问题—思路—收益，同时按 CVPR 规则对工具辅助文字负责。"
 examples_zh:
-  - 使用CVPR 写作风格处理此任务
-  - 帮我将CVPR 写作风格应用到当前项目中
+  - "CVPR 只有 8 页，帮我重排第一页 teaser 图和主表，让审稿人扫一眼就懂"
+  - "帮我精简 CVPR 论文正文并检查图表占页和主张表述是否过头"
 ---
 
 # CVPR Writing Style

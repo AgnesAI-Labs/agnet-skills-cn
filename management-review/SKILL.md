@@ -14,12 +14,11 @@ tags:
 examples:
   - Use management review for this task
   - Help me apply management review to my current project
-name_zh: "管理评论"
-description_zh: >-
-  管理评论：面向中文社会科学期刊的学术投稿与评审技能，围绕管理评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理评论选刊定位"
+description_zh: "评估中文管理学稿件是否适合中国科学院大学主办的《管理评论》，看重理论构念、机制推演、测量规范与中国情境解释，涵盖战略、创新、组织行为、营销和运营等方向，并核查摘要体例和匿名审稿要求。"
 examples_zh:
-  - 使用管理评论处理此任务
-  - 帮我将管理评论应用到当前项目中
+  - "我这篇关于数字化转型的问卷研究适合投《管理评论》吗"
+  - "帮我按《管理评论》的理论构念要求改一下档案实证稿的框架"
 ---
 
 # 《管理评论》投稿（management-review）

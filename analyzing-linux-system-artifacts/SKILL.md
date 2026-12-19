@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing linux system artifacts for this task
   - Help me apply analyzing linux system artifacts to my current project
-name_zh: "分析 Linux 系统制品"
-description_zh: >-
-  分析 Linux 系统制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Linux 系统痕迹分析"
+description_zh: "检查 Linux 系统的认证日志、cron/systemd 持久化、Shell 历史、SSH 密钥和系统配置等痕迹，寻找失陷证据、检测 rootkit 或后门并还原用户与攻击者活动；适用于排查失陷的 Linux 主机或事件响应中界定入侵范围。"
 examples_zh:
-  - 使用分析 Linux 系统制品处理此任务
-  - 帮我将分析 Linux 系统制品应用到当前项目中
+  - "排查这台失陷的 Linux 服务器，重点看 cron、systemd 有没有持久化后门"
+  - "分析 log 镜像里的认证日志和 bash history，还原攻击者做过什么"
 ---
 
 # Analyzing Linux System Artifacts

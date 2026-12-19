@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing dragos platform for ot monitoring for this task
   - Help me apply implementing dragos platform for ot monitoring to my current project
-name_zh: "实施 Dragos Platform OT 监控"
-description_zh: >-
-  实施 Dragos Platform OT 监控：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Dragos 平台 OT 监控"
+description_zh: "部署和配置 Dragos Platform 传感器与检测分析，利用工业协议解析和威胁情报包检测 VOLTZITE、CHERNOVITE、KAMACITE 等 ICS 威胁组织，用于搭建 OT SOC 或把 OT 监控接入企业 SIEM。"
 examples_zh:
-  - 使用实施 Dragos Platform OT 监控处理此任务
-  - 帮我将实施 Dragos Platform OT 监控应用到当前项目中
+  - "部署 Dragos 传感器监控工厂 ICS 网络，并启用针对 VOLTZITE 的检测策略"
+  - "怎么把 Dragos Platform 的告警转发到我们现有的企业 SIEM 里做统一运营？"
 ---
 
 # Implementing Dragos Platform for OT Monitoring

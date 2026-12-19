@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hlr workflow for this task
   - Help me apply hlr workflow to my current project
-name_zh: "HLR 工作流程"
-description_zh: >-
-  HLR 工作流程：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论项目流程"
+description_zh: "哈佛法律评论投稿全流程的路由技能：按学生编辑、多刊同投与 expedite 的特殊机制，依阶段把作者导向选题、查新、论点、结构、引注、投稿或录用后编辑等对应 hlr- 子技能；只做分派，不生成内容。"
 examples_zh:
-  - 使用HLR 工作流程处理此任务
-  - 帮我将HLR 工作流程应用到当前项目中
+  - "我刚开始准备投 HLR，现在该先做什么、用哪个子技能？"
+  - "哈佛法律评论拿到 offer 之后有哪些阶段，接下来该转到哪个技能？"
 ---
 
 # HLR Workflow Router (hlr-workflow)

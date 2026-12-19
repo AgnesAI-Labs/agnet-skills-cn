@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpube writing style for this task
   - Help me apply jpube writing style to my current project
-name_zh: "JPUBE 写作风格"
-description_zh: >-
-  JPUBE 写作风格：面向Journal of Public Economics的学术投稿与评审技能，围绕JPUBE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共经济学杂志写作规范"
+description_zh: "润色 JPubE 稿件的英文行文：不超过 250 词且写明目的、主要结果和政策结论的摘要，直入政府角色问题的引言，作者-年份引用，以及把估计结果翻译成福利或财政代价。晚期润色，不改分析。"
 examples_zh:
-  - 使用JPUBE 写作风格处理此任务
-  - 帮我将JPUBE 写作风格应用到当前项目中
+  - "帮我把 JPubE 摘要压到 250 词并突出政策结论"
+  - "这段还没说清公共经济学问题就先报结果了，帮我改写引言"
 ---
 
 # Writing Style (jpube-writing-style)

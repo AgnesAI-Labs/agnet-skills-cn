@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hrm review process for this task
   - Help me apply hrm review process to my current project
-name_zh: "HRM 审稿流程"
-description_zh: >-
-  HRM 审稿流程：面向Human Resource Management的学术投稿与评审技能，围绕HRM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理审稿流程"
+description_zh: "帮助作者理解 Human Resource Management 的审稿流程与决策含义：主编的契合度与相关性初筛、双盲同行评审、发展性 R&R 文化和决定信解读，用于投稿前校准预期或收到决定后判断；不负责起草回复。"
 examples_zh:
-  - 使用HRM 审稿流程处理此任务
-  - 帮我将HRM 审稿流程应用到当前项目中
+  - "Human Resource Management 初审是主编先筛吗？我大概要等多久，R&R 和 reject 怎么读？"
+  - "收到 HRM 的 R&R 信了，帮我分析这封信的措辞说明下一步该做什么"
 ---
 
 # Understanding the Review Process (hrm-review-process)

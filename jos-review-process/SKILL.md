@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jos review process for this task
   - Help me apply jos review process to my current project
-name_zh: "JOS 审稿流程"
-description_zh: >-
-  JOS 审稿流程：面向Journal of Software的学术投稿与评审技能，围绕JOS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报审稿流程"
+description_zh: "解释《软件学报》的审稿流程、状态含义与作者可用力点：从在线投稿、领域/责任编委初审、外审、复审到主编终审和修回定稿，说明多轮修回、约 6 个月内通知、专刊评审差异及每阶段能做什么。"
 examples_zh:
-  - 使用JOS 审稿流程处理此任务
-  - 帮我将JOS 审稿流程应用到当前项目中
+  - "我的《软件学报》稿件显示外审中一个月了，帮我理解状态链和还要等多久"
+  - "《软件学报》专刊和常规投稿的审稿流程有什么不同？帮我判断现在该不该催稿"
 ---
 
 # 《软件学报》审稿流程 (Journal of Software Review Process)

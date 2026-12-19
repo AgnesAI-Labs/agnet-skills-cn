@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jie writing style for this task
   - Help me apply jie writing style to my current project
-name_zh: "JIE 写作风格"
-description_zh: >-
-  JIE 写作风格：面向Journal of International Economics的学术投稿与评审技能，围绕JIE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际经济学杂志写作规范"
+description_zh: "依据 JIE 期刊惯例调整摘要、行文与结构：150 词事实性摘要、1–7 个关键词、理论与实证的平衡，以及面向国际贸易与国际宏观金融两类读者的表述方式。"
 examples_zh:
-  - 使用JIE 写作风格处理此任务
-  - 帮我将JIE 写作风格应用到当前项目中
+  - "帮我把 JIE 摘要压到 150 词，并写明核心结果而不是引用文献"
+  - "我的论文读起来像纯理论文章，帮我调整成兼顾 JIE 贸易和宏观两类读者的写法"
 ---
 
 # Writing Style (jie-writing-style)

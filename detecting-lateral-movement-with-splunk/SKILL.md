@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting lateral movement with splunk for this task
   - Help me apply detecting lateral movement with splunk to my current project
-name_zh: "检测横向移动 Splunk"
-description_zh: >-
-  检测横向移动 Splunk：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Splunk 横向移动检测"
+description_zh: "针对 Windows 认证日志、SMB 流量以及 WMI、PsExec、RDP 等远程服务滥用，编写 Splunk SPL 查询来发现 MITRE ATT&CK TA0008 横向移动，适用于事件响应期间排查主机间的跳转。"
 examples_zh:
-  - 使用检测横向移动 Splunk处理此任务
-  - 帮我将检测横向移动 Splunk应用到当前项目中
+  - "写几条 Splunk SPL 查询，检测 PsExec 和 WMI 远程执行留下的痕迹"
+  - "用 Splunk 分析 RDP 和 SMB 登录，排查被入侵主机横向移动到了哪些机器"
 ---
 
 # Detecting Lateral Movement with Splunk

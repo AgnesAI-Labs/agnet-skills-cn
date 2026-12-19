@@ -14,12 +14,11 @@ tags:
 examples:
   - Use orgstud workflow for this task
   - Help me apply orgstud workflow to my current project
-name_zh: "Orgstud 工作流程"
-description_zh: >-
-  Orgstud 工作流程：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究项目流程"
+description_zh: "《组织研究》（OS）投稿流程路由器：根据稿件当前所处阶段（选题、理论、图表、写作、投稿或审稿回复），指出下一步应调用哪个 orgstud-* 子技能，并给出整份稿件的工作顺序。"
 examples_zh:
-  - 使用Orgstud 工作流程处理此任务
-  - 帮我将Orgstud 工作流程应用到当前项目中
+  - "我刚开始准备投 Organization Studies，不知道从哪一步开始，帮我理一下顺序"
+  - "OS 稿件理论部分写完了，接下来该做什么，该用哪个技能"
 ---
 
 # Organization Studies Workflow Router (orgstud-workflow)

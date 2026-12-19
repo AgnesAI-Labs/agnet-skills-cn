@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cc figures tables for this task
   - Help me apply cc figures tables to my current project
-name_zh: "CC 图表表格"
-description_zh: >-
-  CC 图表表格：面向Cancer CELL的学术投稿与评审技能，围绕CC 图表表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》图表制作"
+description_zh: "为 Cancer Cell 稿件构建或审查多面板机制图和表格，关注图像定量、面板逻辑、图像完整性（拼接与过度处理）以及图注和图形摘要的设计。"
 examples_zh:
-  - 使用CC 图表表格处理此任务
-  - 帮我将CC 图表表格应用到当前项目中
+  - "帮我检查 Cancer Cell 多面板图的逻辑和图像完整性风险"
+  - "Western blot 代表性图像需要定量，Cancer Cell 图注怎么写？"
 ---
 
 # Figures & Tables (cc-figures-tables)

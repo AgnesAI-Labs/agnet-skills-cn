@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of financial research for this task
   - Help me apply journal of financial research to my current project
-name_zh: "期刊金融研究"
-description_zh: >-
-  期刊金融研究：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊金融研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究投稿匹配"
+description_zh: "判断货币政策、银行、资本市场、公司金融与金融科技稿件是否适合《金融研究》，帮助区分宏观金融与微观公司金融两种叙事框架，并兼顾严谨识别与对中国金融体系的政策现实意义，附投稿前核对与拒稿风险提示。"
 examples_zh:
-  - 使用期刊金融研究处理此任务
-  - 帮我将期刊金融研究应用到当前项目中
+  - "这篇货币政策传导的稿子适合投《金融研究》吗？"
+  - "帮我把公司金融题目改写成更贴合《金融研究》的宏观金融叙事"
 ---
 
 # 《金融研究》投稿（journal-of-financial-research）

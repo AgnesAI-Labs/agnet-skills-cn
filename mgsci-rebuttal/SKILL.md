@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mgsci rebuttal for this task
   - Help me apply mgsci rebuttal to my current project
-name_zh: "MGSCI 审稿回复"
-description_zh: >-
-  MGSCI 审稿回复：面向Management Science的学术投稿与评审技能，围绕MGSCI 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学审稿回复"
+description_zh: "为 Management Science 修改再投录用决策规划修订与逐点回复，优先处理学系编辑必须解决的关切，回应证明或识别质疑，维持双盲匿名，并把加强后的论文控制在修订页数上限和数据代码披露要求内。"
 examples_zh:
-  - 使用MGSCI 审稿回复处理此任务
-  - 帮我将MGSCI 审稿回复应用到当前项目中
+  - "Management Science 给了 R&R，帮我拆解学系编辑信里哪些是必须回的"
+  - "帮我起草管理科学大修的逐条回复信并控制页数"
 ---
 
 # R&R Rebuttal (mgsci-rebuttal)

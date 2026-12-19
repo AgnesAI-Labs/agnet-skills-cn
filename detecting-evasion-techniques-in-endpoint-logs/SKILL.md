@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting evasion techniques in endpoint logs for this task
   - Help me apply detecting evasion techniques in endpoint logs to my current project
-name_zh: "检测规避技术端点日志"
-description_zh: >-
-  检测规避技术端点日志：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "终端日志防御规避检测"
+description_zh: "从终端日志中识别日志篡改、时间戳伪造、进程注入和安全工具被禁用等防御规避手法（MITRE ATT&CK TA0005），适用于调查可疑终端行为、编写规避检测规则或开展威胁狩猎。"
 examples_zh:
-  - 使用检测规避技术端点日志处理此任务
-  - 帮我将检测规避技术端点日志应用到当前项目中
+  - "排查终端日志里有没有安全日志被清空或时间戳被篡改的迹象"
+  - "分析这批事件日志中是否存在关闭 Defender 的防御规避操作"
 ---
 # Detecting Evasion Techniques in Endpoint Logs
 

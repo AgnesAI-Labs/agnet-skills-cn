@@ -16,11 +16,10 @@ examples:
   - Use colt related work for this task
   - Help me apply colt related work to my current project
 name_zh: "COLT 相关工作"
-description_zh: >-
-  COLT 相关工作：面向COLT的学术投稿与评审技能，围绕COLT 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "帮 COLT 投稿在已知与新颖结果之间建立定量对比：覆盖 COLT/ALT、STOC/FOCS、NeurIPS/ICML 理论 track、统计期刊和 arXiv 并行工作，写出各结果的模型、假设、界和增量类型，同时遵守匿名和并行投稿规则。"
 examples_zh:
-  - 使用COLT 相关工作处理此任务
-  - 帮我将COLT 相关工作应用到当前项目中
+  - "帮我做一张 COLT 相关工作对比表，列清每个近邻结果的模型、界和我的增量"
+  - "帮我检查 COLT 相关工作的引用是否符合并行投稿和匿名规则"
 ---
 
 # COLT Related Work

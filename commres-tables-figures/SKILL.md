@@ -15,12 +15,11 @@ tags:
 examples:
   - Use commres tables figures for this task
   - Help me apply commres tables figures to my current project
-name_zh: "Commres 表格与图表"
-description_zh: >-
-  Commres 表格与图表：面向Communication Research的学术投稿与评审技能，围绕Commres 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播研究图表规范"
+description_zh: "为 Communication Research 设计符合 APA 的表格和图件：每张表图自包含、可读、展示效应量和不确定性而不只是星号，清晰呈现中介、调节和测量结果。"
 examples_zh:
-  - 使用Commres 表格与图表处理此任务
-  - 帮我将Commres 表格与图表应用到当前项目中
+  - "帮我按 APA 重新设计 Communication Research 的结果表，加上置信区间和效应量"
+  - "我的中介分析图太乱，帮我改成自包含、带不确定性的图件"
 ---
 
 # Tables & Figures (commres-tables-figures)

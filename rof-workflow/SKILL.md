@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rof workflow for this task
   - Help me apply rof workflow to my current project
-name_zh: "ROF 工作流程"
-description_zh: >-
-  ROF 工作流程：面向Review of Finance的学术投稿与评审技能，围绕ROF 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoF 金融评论项目流程"
+description_zh: "在《金融评论》（RoF）稿件全流程中做导航：从选题定位、数据分析、识别与文献定位、图表、投稿到审稿回复，指出当前阶段该调用哪个 rof-* 子技能。"
 examples_zh:
-  - 使用ROF 工作流程处理此任务
-  - 帮我将ROF 工作流程应用到当前项目中
+  - "我正在准备 RoF 投稿，帮我安排各阶段该做什么"
+  - "这篇 RoF 稿子现在该先改识别还是先做图表？帮我排顺序"
 ---
 
 # Review of Finance Workflow Router (rof-workflow)

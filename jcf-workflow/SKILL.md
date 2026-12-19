@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcf workflow for this task
   - Help me apply jcf workflow to my current project
-name_zh: "JCF 工作流程"
-description_zh: >-
-  JCF 工作流程：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志项目流程"
+description_zh: "编排 Journal of Corporate Finance 论文的完整生命周期：从公司金融问题、识别策略、稳健性、Editorial Manager 的 340 美元投稿、单匿名评审到返修答复，按阶段关卡把任务路由到其余 11 个 jcf 技能。"
 examples_zh:
-  - 使用JCF 工作流程处理此任务
-  - 帮我将JCF 工作流程应用到当前项目中
+  - "帮我给这篇准备投 JCF 的公司金融论文排一条从选题到返修的进度线"
+  - "我现在识别策略还没定，按 Journal of Corporate Finance 的流程应该先用哪个技能？"
 ---
 
 # JCF Manuscript Workflow (jcf-workflow)

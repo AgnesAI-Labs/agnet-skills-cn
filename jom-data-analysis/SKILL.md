@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jom data analysis for this task
   - Help me apply jom data analysis to my current project
-name_zh: "JOM 数据分析"
-description_zh: >-
-  JOM 数据分析：面向Journal of Operations Management的学术投稿与评审技能，围绕JOM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运营管理杂志数据分析"
+description_zh: "执行并报告《运营管理杂志》（JOM）实证稿件的数据分析：问卷构念的测量效度、档案运营数据的识别与内生性、行为运营实验的操作检验和稳健性分析，回应实证研究方法部的审查。"
 examples_zh:
-  - 使用JOM 数据分析处理此任务
-  - 帮我将JOM 数据分析应用到当前项目中
+  - "我的 JOM 问卷数据被质疑同源偏差，帮我把测量效度和共同方法偏差检验补齐"
+  - "帮我把档案运营面板数据的估计和内生性检验按 JOM 要求完整报告"
 ---
 
 # Data Analysis & Validity for Empirical OM (jom-data-analysis)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jm review process for this task
   - Help me apply jm review process to my current project
-name_zh: "JM 审稿流程"
-description_zh: >-
-  JM 审稿流程：面向Journal of Marketing的学术投稿与评审技能，围绕JM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志审稿流程"
+description_zh: "拆解 JM 的双盲评审、联席编辑结构、实质性与相关性评价标准以及决定信含义，帮助了解审稿进程并正确解读编辑决定。"
 examples_zh:
-  - 使用JM 审稿流程处理此任务
-  - 帮我将JM 审稿流程应用到当前项目中
+  - "帮我解读这封 JM 决定信，看哪些意见是实质性的、下一步该盼什么"
+  - "投 JM 前想了解双盲评审和联席编辑怎么决策，以及条件接收意味着什么"
 ---
 
 # Review Process (jm-review-process)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeea submission for this task
   - Help me apply jeea submission to my current project
-name_zh: "JEEA 投稿"
-description_zh: >-
-  JEEA 投稿：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志投稿检查"
+description_zh: "通过 EEA 投稿系统提交 JEEA 前的最终核查：通讯作者须为在籍 EEA 会员、100 欧元投稿费、单盲格式、在线附录、禁用显著性星号的版式要求以及数据政策声明。"
 examples_zh:
-  - 使用JEEA 投稿处理此任务
-  - 帮我将JEEA 投稿应用到当前项目中
+  - "明天要投 JEEA，帮我检查会员资格、投稿费、文件和声明是否齐全"
+  - "JEEA 要求不用显著性星号，帮我把表格和正文的版式核查一遍"
 ---
 
 # Submission Preflight (jeea-submission)

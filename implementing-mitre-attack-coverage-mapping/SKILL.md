@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing mitre attack coverage mapping for this task
   - Help me apply implementing mitre attack coverage mapping to my current project
-name_zh: "实施 MITRE 攻击 Coverage 映射"
-description_zh: >-
-  实施 MITRE 攻击 Coverage 映射：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MITRE ATT&CK 覆盖映射"
+description_zh: "把现有检测规则映射到 MITRE ATT&CK 技术，找出检测盲区、安排规则开发优先级，并衡量和跟踪 SOC 的检测成熟度。"
 examples_zh:
-  - 使用实施 MITRE 攻击 Coverage 映射处理此任务
-  - 帮我将实施 MITRE 攻击 Coverage 映射应用到当前项目中
+  - "把我们 Splunk 里的检测规则映射到 MITRE ATT&CK，看看哪些战术还有盲区"
+  - "根据 ATT&CK 覆盖映射结果，排一份下季度检测规则开发计划"
 ---
 
 # Implementing MITRE ATT&CK Coverage Mapping

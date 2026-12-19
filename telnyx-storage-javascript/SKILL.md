@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx storage javascript for this task
   - Help me apply telnyx storage javascript to my current project
-name_zh: "Telnyx 存储 JavaScript"
-description_zh: >-
-  Telnyx 存储 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 对象存储（JavaScript）"
+description_zh: "使用 Telnyx JavaScript SDK 操作兼容 S3 的 Telnyx Storage API，创建和管理云存储桶（bucket）与对象（object），含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
-  - 使用Telnyx 存储 JavaScript处理此任务
-  - 帮我将Telnyx 存储 JavaScript应用到当前项目中
+  - "用 JavaScript SDK 创建 Telnyx 对象存储桶并上传一个文件对象"
+  - "用 JavaScript SDK，列出存储桶里的对象并生成下载链接"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

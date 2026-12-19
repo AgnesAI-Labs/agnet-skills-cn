@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing for email header injection for this task
   - Help me apply testing for email header injection to my current project
-name_zh: "测试邮件 Header 注入"
-description_zh: >-
-  测试邮件 Header 注入：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "邮件头注入漏洞测试"
+description_zh: "测试联系表单、找回密码和订阅通知等邮件发送功能的 CRLF/SMTP 头注入漏洞，检查攻击者能否注入额外邮件头、篡改收件人或把表单滥用成垃圾邮件中继。"
 examples_zh:
-  - 使用测试邮件 Header 注入处理此任务
-  - 帮我将测试邮件 Header 注入应用到当前项目中
+  - "这个联系表单会发邮件，帮我测试有没有 CRLF 邮件头注入"
+  - "在找回密码功能里试试注入 Bcc 头，看能不能收到额外的邮件"
 ---
 
 # Testing for Email Header Injection

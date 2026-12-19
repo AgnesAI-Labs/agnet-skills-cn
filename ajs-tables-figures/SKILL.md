@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ajs tables figures for this task
   - Help me apply ajs tables figures to my current project
-name_zh: "AJS 表格与图表"
-description_zh: >-
-  AJS 表格与图表：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志图表制作"
+description_zh: "按 AJS 体例制作表格和图形，涵盖连续编号、附录表格字母编号、正文之后单列的图表区以及投稿时每张图必附替代文本的要求，确保图表在双盲评审和排版中干净呈现。"
 examples_zh:
-  - 使用AJS 表格与图表处理此任务
-  - 帮我将AJS 表格与图表应用到当前项目中
+  - "帮我按 AJS 的体例重排附录表和正文图表编号"
+  - "AJS 要求每张图都有 alt 文本，帮我把这几张图表的替代文本一起补上"
 ---
 
 # Tables & Figures (ajs-tables-figures)

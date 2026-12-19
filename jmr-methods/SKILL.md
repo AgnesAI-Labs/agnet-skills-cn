@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmr methods for this task
   - Help me apply jmr methods to my current project
-name_zh: "JMR 方法"
-description_zh: >-
-  JMR 方法：面向Journal of Marketing Research的学术投稿与评审技能，围绕JMR 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销研究杂志方法设计"
+description_zh: "匹配《营销研究杂志》（JMR）稿件的研究设计与主张：实验室与田野实验设计、工具变量/双重差分/断点回归/匹配等因果识别，或结构模型与解析估计，并适应 JMR 主流体裁和严格的复现预期。"
 examples_zh:
-  - 使用JMR 方法处理此任务
-  - 帮我将JMR 方法应用到当前项目中
+  - "我的营销实验设计是实验室的，JMR 审稿人会质疑外部效度吗？怎么补田野实验"
+  - "这篇 JMR 论文要用因果识别，帮我比较 DiD、RDD 和匹配哪个更贴合数据"
 ---
 
 # Research Design & Identification (jmr-methods)

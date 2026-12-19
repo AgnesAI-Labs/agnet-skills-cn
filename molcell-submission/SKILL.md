@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molcell submission for this task
   - Help me apply molcell submission to my current project
-name_zh: "Molcell 投稿"
-description_zh: >-
-  Molcell 投稿：面向Molecular CELL的学术投稿与评审技能，围绕Molcell 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》投稿检查"
+description_zh: "投稿 Molecular Cell 前的完整预检清单：逐项核对机制深度、单一机制叙事、正文长度预算、图表、STAR Methods、数据存档、编号引用、Highlights 与摘要图等前置材料及必需文件，并附带投稿信模板。"
 examples_zh:
-  - 使用Molcell 投稿处理此任务
-  - 帮我将Molcell 投稿应用到当前项目中
+  - "马上要往 Molecular Cell 的 Editorial Manager 上传了，帮我把全部前置材料逐项过一遍"
+  - "帮我按 Molecular Cell 的投稿检查清单确认 revision 重新提交前没有回退"
 ---
 
 # Submission Preflight & Cover Letter (molcell-submission)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prx quantum for this task
   - Help me apply prx quantum to my current project
-name_zh: "PRX 量子"
-description_zh: >-
-  PRX 量子：面向英文学术期刊的学术投稿与评审技能，围绕PRX 量子提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PRX Quantum 选刊定位"
+description_zh: "判断量子信息科学或量子技术论文是否适合 APS 开放获取旗舰刊 PRX Quantum：聚焦量子计算、量子通信、量子传感和量子技术物理的基础与应用高影响力研究，定位比 Physical Review X 更专注量子生态。技能帮助你评估契合度、组织叙事框架、对照方法与证据门槛、核对体例，并预判直接拒稿风险。"
 examples_zh:
-  - 使用PRX 量子处理此任务
-  - 帮我将PRX 量子应用到当前项目中
+  - "我这篇量子纠错论文适合投 PRX Quantum 吗，帮我评估重要性和期刊匹配"
+  - "帮我按 PRX Quantum 的偏好重组这篇量子传感论文的框架和贡献陈述"
 ---
 
 # PRX Quantum (prx-quantum)

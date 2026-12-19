@@ -16,12 +16,11 @@ tags:
 examples:
   - Use annual review of astronomy and astrophysics for this task
   - Help me apply annual review of astronomy and astrophysics to my current project
-name_zh: "Annual 评审天文学与天体物理"
-description_zh: >-
-  Annual 评审天文学与天体物理：面向英文学术期刊的学术投稿与评审技能，围绕Annual 评审天文学与天体物理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "天文学与天体物理学年评匹配"
+description_zh: "综述提案是否适合投只发邀稿的 Annual Review of Astronomy and Astrophysics (ARA&A)？该刊不发表原创研究，技能涵盖期刊匹配、框架、证据门槛、体例、官方投稿复核及桌拒经验。"
 examples_zh:
-  - 使用Annual 评审天文学与天体物理处理此任务
-  - 帮我将Annual 评审天文学与天体物理应用到当前项目中
+  - "我想写一篇星系形成领域的综述，ARA&A 接受主动提案吗、门槛是什么"
+  - "帮我判断这个天文学综述选题够不够 ARA&A 的综合性权威定位"
 ---
 
 # Annual Review of Astronomy and Astrophysics (annual-review-of-astronomy-and-astrophysics)

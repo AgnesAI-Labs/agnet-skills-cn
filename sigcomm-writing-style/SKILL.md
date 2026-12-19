@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigcomm writing style for this task
   - Help me apply sigcomm writing style to my current project
-name_zh: "Sigcomm 写作风格"
-description_zh: >-
-  Sigcomm 写作风格：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 写作风格"
+description_zh: "按 ACM SIGCOMM 体例修订论文，以实测运维痛点开篇、陈述设计原则而非行为、让每条论断配测试床轨迹或部署证据、报告尾部百分位而非最高值，并在去匿名前提下压缩进含图12页。"
 examples_zh:
-  - 使用Sigcomm 写作风格处理此任务
-  - 帮我将Sigcomm 写作风格应用到当前项目中
+  - "按 SIGCOMM 风格改写论文引言，用实测运维痛点开篇"
+  - "帮我检查论文里的最高值表述，改成尾部百分位数据"
 ---
 
 # SIGCOMM Writing Style

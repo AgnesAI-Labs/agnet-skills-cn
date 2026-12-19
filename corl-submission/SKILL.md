@@ -14,12 +14,11 @@ tags:
 examples:
   - Use corl submission for this task
   - Help me apply corl submission to my current project
-name_zh: "CORL 投稿"
-description_zh: >-
-  CORL 投稿：面向CoRL的学术投稿与评审技能，围绕CORL 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 投稿检查"
+description_zh: "准备或审计 CoRL 的 OpenReview 投稿：corl_2026 LaTeX 模板、含必填 Limitations 的 8 页正文、不计页数的参考文献和附录、补充文件与 250 MB 视频、双匿名规则、摘要注册和重复投稿检查。"
 examples_zh:
-  - 使用CORL 投稿处理此任务
-  - 帮我将CORL 投稿应用到当前项目中
+  - "帮我按 CoRL 的 8 页限制和必填 Limitations 章节检查投稿 PDF"
+  - "CoRL 的 OpenReview 注册、匿名和视频大小要求帮我逐项核对"
 ---
 
 # CoRL Submission

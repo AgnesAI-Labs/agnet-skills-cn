@@ -15,12 +15,11 @@ tags:
 examples:
   - Use auditing uefi firmware with chipsec for this task
   - Help me apply auditing uefi firmware with chipsec to my current project
-name_zh: "审计 UEFI 固件 Chipsec"
-description_zh: >-
-  审计 UEFI 固件 Chipsec：硬件与固件安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CHIPSEC UEFI 固件审计"
+description_zh: "用 Intel CHIPSEC 评估平台固件配置、SPI 闪存写保护、BIOS 锁、SMM/SMRR 和 Secure Boot 变量状态，转储 SPI 闪存并分诊 UEFI 变量以排查固件级威胁。"
 examples_zh:
-  - 使用审计 UEFI 固件 Chipsec处理此任务
-  - 帮我将审计 UEFI 固件 Chipsec应用到当前项目中
+  - "用 chipsec 检查这台机器的 SPI 写保护和 BIOS 锁是否正常开启"
+  - "转储 SPI 闪存并检查 UEFI 变量有没有异常篡改"
 ---
 # Auditing UEFI Firmware with CHIPSEC
 

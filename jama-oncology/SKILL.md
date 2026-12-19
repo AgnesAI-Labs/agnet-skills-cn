@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jama oncology for this task
   - Help me apply jama oncology to my current project
-name_zh: "JAMA 肿瘤"
-description_zh: >-
-  JAMA 肿瘤：面向临床医学期刊的学术投稿与评审技能，围绕JAMA 肿瘤提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 肿瘤学期刊匹配"
+description_zh: "评估肿瘤学临床与转化研究是否适合投向 JAMA Oncology，涵盖栏目定位、癌症试验与结局研究证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
-  - 使用JAMA 肿瘤处理此任务
-  - 帮我将JAMA 肿瘤应用到当前项目中
+  - "这篇肿瘤免疫治疗的随机试验，帮我评估投 JAMA Oncology 的匹配度"
+  - "对照 JAMA Oncology 的证据和报告要求，检查我的稿件还缺什么"
 ---
 
 # JAMA Oncology (jama-oncology)

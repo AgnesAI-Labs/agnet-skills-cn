@@ -16,12 +16,11 @@ tags:
 examples:
   - Use manufacturing and service operations management for this task
   - Help me apply manufacturing and service operations management to my current project
-name_zh: "制造服务运营管理"
-description_zh: >-
-  制造服务运营管理：面向英文社会科学期刊的学术投稿与评审技能，围绕制造服务运营管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "M&SOM 运营管理选刊定位"
+description_zh: "评估运营管理理论、建模或实证稿件是否适合 INFORMS 的 Manufacturing and Service Operations Management，考察其以运营管理为本的贡献要求、供应链与库存及服务运营等方向、方法证据门槛与体例。"
 examples_zh:
-  - 使用制造服务运营管理处理此任务
-  - 帮我将制造服务运营管理应用到当前项目中
+  - "我的库存博弈模型适合投 M&SOM 还是 Operations Research"
+  - "帮我判断这篇服务运营实证论文是否符合 M&SOM 的贡献要求"
 ---
 
 # Manufacturing and Service Operations Management (manufacturing-and-service-operations-management)

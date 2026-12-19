@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for unusual network connections for this task
   - Help me apply hunting for unusual network connections to my current project
-name_zh: "排查 Unusual 网络 Connections"
-description_zh: >-
-  排查 Unusual 网络 Connections：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "异常网络连接狩猎"
+description_zh: "针对 C2 通信（T1071）的假设驱动狩猎，查询 SIEM/EDR 网络遥测中的异常出站流量、罕见目的地址、非标准端口和异常连接频率，以发现失陷端点。"
 examples_zh:
-  - 使用排查 Unusual 网络 Connections处理此任务
-  - 帮我将排查 Unusual 网络 Connections应用到当前项目中
+  - "在 EDR 网络日志里找出非标准端口（如 8443、53/TCP）的异常外联"
+  - "统计各主机访问目的地的新鲜度，挑出首次出现且频率异常的外联连接"
 ---
 
 # Hunting For Unusual Network Connections

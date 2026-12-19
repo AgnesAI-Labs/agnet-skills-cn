@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx porting out javascript for this task
   - Help me apply telnyx porting out javascript to my current project
-name_zh: "Telnyx 携号转网携出 JavaScript"
-description_zh: >-
-  Telnyx 携号转网携出 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码携出（JavaScript）"
+description_zh: "使用 Telnyx JavaScript SDK 列出、查看并更新号码携出（port-out）请求的状态，适用于号码正在被转往其他运营商时，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
-  - 使用Telnyx 携号转网携出 JavaScript处理此任务
-  - 帮我将Telnyx 携号转网携出 JavaScript应用到当前项目中
+  - "用 JavaScript SDK 查一下有哪些号码正在从 Telnyx 携出"
+  - "用 JavaScript SDK，查看携出请求详情并更新它的状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

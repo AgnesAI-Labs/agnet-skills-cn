@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socs style for this task
   - Help me apply socs style to my current project
-name_zh: "SOCS 风格"
-description_zh: >-
-  SOCS 风格：面向Sociological Studies的学术投稿与评审技能，围绕SOCS 风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究学理文风"
+description_zh: "润色《社会学研究》稿件的语言，去掉“加强、完善、推进”式的政策汇报腔和炫方法的纯技术腔，恢复学理克制的社会学语域，用段首主题句承载判断，让每个大词都能兑现为机制和边界。"
 examples_zh:
-  - 使用SOCS 风格处理此任务
-  - 帮我将SOCS 风格应用到当前项目中
+  - "帮我删掉这篇稿子里的政策汇报腔和堆砌的大词"
+  - "我的《社会学研究》稿子读起来像方法报告，帮我改成学理文风"
 ---
 
 # 学理文风（socs-style）

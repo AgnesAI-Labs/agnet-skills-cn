@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ier workflow for this task
   - Help me apply ier workflow to my current project
-name_zh: "IER 工作流程"
-description_zh: >-
-  IER 工作流程：面向International Economic Review的学术投稿与评审技能，围绕IER 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IER 项目流程"
+description_zh: "面向 International Economic Review 稿件的工作流路由，根据当前阶段判断该调用哪个 ier-* 子技能，从选题一路安排到审稿回复，不替代各专门技能的内容。"
 examples_zh:
-  - 使用IER 工作流程处理此任务
-  - 帮我将IER 工作流程应用到当前项目中
+  - "我的 IER 稿子改到一半了，现在该用哪个 ier 子技能？"
+  - "帮我按 IER 投稿从选题到 rebuttal 排一下各阶段该做什么"
 ---
 
 # IER Workflow Router (ier-workflow)

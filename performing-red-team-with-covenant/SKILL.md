@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing red team with covenant for this task
   - Help me apply performing red team with covenant to my current project
-name_zh: "执行红队团队 Covenant"
-description_zh: >-
-  执行红队团队 Covenant：红队领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Covenant C2 红队操作"
+description_zh: "使用 Covenant C2 框架开展授权对手模拟，通过其 REST API 配置 HTTP/HTTPS 监听器、生成 launcher、部署 grunt、在受控主机执行任务并跟踪横向移动。"
 examples_zh:
-  - 使用执行红队团队 Covenant处理此任务
-  - 帮我将执行红队团队 Covenant应用到当前项目中
+  - "用 Covenant 的 REST API 创建一个 HTTPS 监听器并生成 PowerShell launcher"
+  - "在 Covenant 里部署 grunt 到目标主机并跟踪执行的任务和横向移动"
 ---
 # Performing Red Team Operations with Covenant C2
 

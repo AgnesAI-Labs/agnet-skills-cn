@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ssi topic selection for this task
   - Help me apply ssi topic selection to my current project
-name_zh: "SSI 选题定位"
-description_zh: >-
-  SSI 选题定位：面向Scientia Sinica Informationis的学术投稿与评审技能，围绕SSI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科学信息科学选题定位"
+description_zh: "动笔前判断信息科学成果是否适合投《中国科学：信息科学》（SSI）、该投中文版还是英文姊妹刊，以及应选评述、论文、快报还是学术介绍栏目：按科学价值与创新高度门槛、与兄弟刊分流和换核检验给出选题决策。"
 examples_zh:
-  - 使用SSI 选题定位处理此任务
-  - 帮我将SSI 选题定位应用到当前项目中
+  - "这个信息科学选题投《中国科学：信息科学》够不够格，还是该改投兄弟刊"
+  - "帮我判断这篇稿件该选 SSI 的评述、论文还是快报栏目，以及投中文版还是英文版"
 ---
 
 # 《中国科学：信息科学》选题与栏目定位（Topic Selection）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acr literature review for this task
   - Help me apply acr literature review to my current project
-name_zh: "ACR 文献综述"
-description_zh: >-
-  ACR 文献综述：面向Accounting Research的学术投稿与评审技能，围绕ACR 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究文献综述"
+description_zh: "构建或修复《会计研究》的文献综述：按盈余质量、稳健性、审计质量、披露和价值相关性等会计研究脉络组织源流、进展、缺口与本文位置，而不是堆砌近年中文实证引用。"
 examples_zh:
-  - 使用ACR 文献综述处理此任务
-  - 帮我将ACR 文献综述应用到当前项目中
+  - "我的文献综述只是按年份堆文章，帮我按会计研究脉络重写"
+  - "这篇讲会计稳健性的稿子该接上哪些经典文献和计量基准？"
 ---
 
 # 会计文献脉络（acr-literature-review）

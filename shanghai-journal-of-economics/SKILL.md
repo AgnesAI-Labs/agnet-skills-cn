@@ -15,12 +15,11 @@ tags:
 examples:
   - Use shanghai journal of economics for this task
   - Help me apply shanghai journal of economics to my current project
-name_zh: "Shanghai 经济学期刊"
-description_zh: >-
-  Shanghai 经济学期刊：面向中文社会科学期刊的学术投稿与评审技能，围绕Shanghai 经济学期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《上海经济研究》选题定位"
+description_zh: "面向上海社会科学院经济研究所主办、1982年创刊的 CSSCI 月刊《上海经济研究》，评估长三角与城市经济、开放经济、产业升级和数字经济稿件，并提醒摘要100-300字、关键词3-8个及投稿邮箱。"
 examples_zh:
-  - 使用Shanghai 经济学期刊处理此任务
-  - 帮我将Shanghai 经济学期刊应用到当前项目中
+  - "我们写的是长三角产业升级，投《上海经济研究》怎么搭框架？"
+  - "按《上海经济研究》的体例检查摘要、关键词和投稿邮箱"
 ---
 
 # 《上海经济研究》投稿（shanghai-journal-of-economics）

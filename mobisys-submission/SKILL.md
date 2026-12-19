@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobisys submission for this task
   - Help me apply mobisys submission to my current project
-name_zh: "Mobisys 投稿"
-description_zh: >-
-  Mobisys 投稿：面向MobiSys的学术投稿与评审技能，围绕Mobisys 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 投稿检查"
+description_zh: "MobiSys 投稿的 HotCRP 就绪审计：100 词以内的摘要注册前置要求、12 月单次 AoE 截稿、含图表的 12 页双栏正文、完整的单盲作者信息与利益冲突声明、LLM 文字和伦理审查声明、Emerging Ideas track 及桌拒触发点。"
 examples_zh:
-  - 使用Mobisys 投稿处理此任务
-  - 帮我将Mobisys 投稿应用到当前项目中
+  - "MobiSys 截止前帮我逐项检查摘要注册、12 页正文和单盲作者信息"
+  - "这篇 MobiSys 稿件要声明 LLM 使用和伦理审查吗？帮我过一遍投稿检查"
 ---
 
 # MobiSys Submission

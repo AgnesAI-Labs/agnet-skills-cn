@@ -14,12 +14,11 @@ tags:
 examples:
   - Use itcs experiments for this task
   - Help me apply itcs experiments to my current project
-name_zh: "ITCS 实验"
-description_zh: >-
-  ITCS 实验：面向ITCS的学术投稿与评审技能，围绕ITCS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ITCS 理论证据"
+description_zh: "界定 ITCS 理论主张算什么样的证据：以证明为首要证据，用具体例子和分离结果让模型落地，偶尔辅以范围明确的说明性计算或仿真，并确保任何计算内容可核查且从属于数学论证。"
 examples_zh:
-  - 使用ITCS 实验处理此任务
-  - 帮我将ITCS 实验应用到当前项目中
+  - "ITCS 论文里要不要放实验数据？帮我判断这个理论结论需要什么证据"
+  - "我想加一段小规模计算验证定理假设，怎么写得让评审觉得它从属于证明？"
 ---
 
 # ITCS Experiments

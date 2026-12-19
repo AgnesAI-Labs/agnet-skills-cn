@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx texml go for this task
   - Help me apply telnyx texml go to my current project
-name_zh: "Telnyx TeXML Go 接口"
-description_zh: >-
-  Telnyx TeXML Go 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx TeXML 语音应用（Go）"
+description_zh: "用 Go SDK 开发 TeXML 语音应用，可创建和管理语音应用、发起通话、管理会议与录音、队列及媒体流，覆盖 TeXML 文档生成与回调处理。"
 examples_zh:
-  - 使用Telnyx TeXML Go 接口处理此任务
-  - 帮我将Telnyx TeXML Go 接口应用到当前项目中
+  - "用 Go SDK 注册 TeXML 应用并处理来电"
+  - "Go 里怎么用 TeXML 创建会议并查询录音"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

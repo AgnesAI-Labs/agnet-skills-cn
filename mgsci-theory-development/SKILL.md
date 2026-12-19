@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mgsci theory development for this task
   - Help me apply mgsci theory development to my current project
-name_zh: "MGSCI 理论发展"
-description_zh: >-
-  MGSCI 理论发展：面向Management Science的学术投稿与评审技能，围绕MGSCI 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学理论构建"
+description_zh: "构建 Management Science 论文的理论核心：解析路径下给出假设、均衡、命题与比较静态，实证路径下从清晰机制推导可检验假设，并按所属学系调整，使理论真正支撑问题。"
 examples_zh:
-  - 使用MGSCI 理论发展处理此任务
-  - 帮我将MGSCI 理论发展应用到当前项目中
+  - "我只有直觉没有模型，帮我给 Management Science 论文搭一个理论框架"
+  - "我的假设只是 X 与 Y 相关，帮我补上机制和可检验推导"
 ---
 
 # Theory Development (mgsci-theory-development)

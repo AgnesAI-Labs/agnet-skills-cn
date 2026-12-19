@@ -17,12 +17,11 @@ tags:
 examples:
   - Use telnyx ai outbound voice python for this task
   - Help me apply telnyx ai outbound voice python to my current project
-name_zh: "Telnyx AI Outbound 语音 Python"
-description_zh: >-
-  Telnyx AI Outbound 语音 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 助手外呼配置（Python）"
+description_zh: "用 Telnyx Python SDK 打通 AI 助手外呼全流程：购买号码、创建 TeXML 应用并绑定号码、配置 telephony_settings 与可拨打国家白名单，再通过定时事件触发 AI 助手拨打电话。"
 examples_zh:
-  - 使用Telnyx AI Outbound 语音 Python处理此任务
-  - 帮我将Telnyx AI Outbound 语音 Python应用到当前项目中
+  - "用 Python SDK 配好 AI 助手外呼，让它给这个客户号码打个电话"
+  - "AI 助手外呼报 422，帮我检查号码、TeXML 应用和目的地国家白名单"
 ---
 
 # Telnyx AI Outbound Voice Calls - Python

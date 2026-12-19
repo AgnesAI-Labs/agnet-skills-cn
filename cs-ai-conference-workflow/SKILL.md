@@ -16,12 +16,11 @@ tags:
 examples:
   - Use cs ai conference workflow for this task
   - Help me apply cs ai conference workflow to my current project
-name_zh: "CS AI 会议工作流程"
-description_zh: >-
-  CS AI 会议工作流程：面向计算机科学会议的学术投稿与评审技能，围绕CS AI 会议工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CS 与 AI 会议选型路由"
+description_zh: "计算机与 AI 会议投稿的技能路由：在 155 个会议的 CS 路线图里按贡献类型（机器学习、数据挖掘、视觉、NLP、机器人、HCI、系统、安全、软件工程、程序语言、数据库、理论）比较匹配度，选出下一份要调用的会议技能，并在提交前强制核对官方征稿周期。"
 examples_zh:
-  - 使用CS AI 会议工作流程处理此任务
-  - 帮我将CS AI 会议工作流程应用到当前项目中
+  - "我有一篇新的扩散模型工作，该从 CS 会议路线图里选哪个会议技能？"
+  - "帮我在 CVPR、ICCV、ECCV 和 NeurIPS 之间比较这篇视觉语言论文的匹配度"
 ---
 
 # CS/AI conference workflow (cs-ai-conference-workflow)

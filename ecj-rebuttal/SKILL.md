@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecj rebuttal for this task
   - Help me apply ecj rebuttal to my current project
-name_zh: "ECJ 审稿回复"
-description_zh: >-
-  ECJ 审稿回复：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志审稿回复"
+description_zh: "收到 The Economic Journal 的 R&R 或鼓励再投决定信后，起草给审稿人的逐条回复和修改计划：梳理编辑信与审稿意见的优先级，安排哪些修改执行、哪些礼貌反驳，并整理修改差异。"
 examples_zh:
-  - 使用ECJ 审稿回复处理此任务
-  - 帮我将ECJ 审稿回复应用到当前项目中
+  - "收到 The Economic Journal 的 R&R 了，帮我按审稿意见列一份逐条修改和回复计划"
+  - "审稿人要求重做稳健性检验，帮我规划修改顺序并起草 point-by-point response letter"
 ---
 
 # R&R Response & Rebuttal (ecj-rebuttal)

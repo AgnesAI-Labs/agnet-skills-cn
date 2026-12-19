@@ -16,11 +16,10 @@ examples:
   - Use misq literature positioning for this task
   - Help me apply misq literature positioning to my current project
 name_zh: "MISQ 文献定位"
-description_zh: >-
-  MISQ 文献定位：面向MIS Quarterly的学术投稿与评审技能，围绕MISQ 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 MISQ 稿件放进恰当的信息系统对话：引用 IS 领域的经典锚点文献、让 IT 产物保持中心地位，并区分本文与 ISR、JMIS、JAIS 等相邻期刊以及管理学、经济学、计算机等母学科的贡献差异。"
 examples_zh:
-  - 使用MISQ 文献定位处理此任务
-  - 帮我将MISQ 文献定位应用到当前项目中
+  - "审稿人说我的文章更像管理学论文，帮我按 MISQ 的要求重新定位 IS 文献对话"
+  - "帮我在前言里说清这篇论文和 ISR 上的同类研究相比新在哪里"
 ---
 
 # Literature Positioning (misq-literature-positioning)

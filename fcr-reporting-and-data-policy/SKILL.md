@@ -16,12 +16,11 @@ tags:
 examples:
   - Use fcr reporting and data policy for this task
   - Help me apply fcr reporting and data policy to my current project
-name_zh: "FCR Reporting 与数据政策"
-description_zh: >-
-  FCR Reporting 与数据政策：面向Field Crops Research的学术投稿与评审技能，围绕FCR Reporting 与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究报告与数据政策"
+description_zh: "为 Field Crops Research 稿件整理完整的农艺报告要素（品种、土壤、气象与物候、田间管理、试验设计）、投稿时必需的数据可用性声明和生成式 AI 使用披露，并判断数据或方法是否适合联投 Data in Brief 或 MethodsX。"
 examples_zh:
-  - 使用FCR Reporting 与数据政策处理此任务
-  - 帮我将FCR Reporting 与数据政策应用到当前项目中
+  - "按 FCR 要求检查我的方法部分还缺哪些农艺报告信息"
+  - "帮我起草符合 Field Crops Research 的数据可用性声明和 AI 使用声明"
 ---
 
 # Reporting & Data Policy (fcr-reporting-and-data-policy)

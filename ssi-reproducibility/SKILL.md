@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ssi reproducibility for this task
   - Help me apply ssi reproducibility to my current project
-name_zh: "SSI 可复现性"
-description_zh: >-
-  SSI 可复现性：面向Scientia Sinica Informationis的学术投稿与评审技能，围绕SSI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科学信息科学可复现性"
+description_zh: "帮助投《中国科学：信息科学》（SSI）的稿件做到实验可重复、结果可复现：固定数据集版本、工具链、随机种子与硬件平台，区分仿真与实测结果，规范统计报告，并撰写诚实的数据与代码可用性声明。"
 examples_zh:
-  - 使用SSI 可复现性处理此任务
-  - 帮我将SSI 可复现性应用到当前项目中
+  - "帮我检查这篇 SSI 稿件的实验记录，数据集版本、随机种子和硬件有没有固定好"
+  - "我该怎么在《中国科学：信息科学》论文里写数据与代码可用性声明才诚实可信"
 ---
 
 # 《中国科学：信息科学》可复现性与实验可重复（Reproducibility）

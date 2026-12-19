@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai inference java for this task
   - Help me apply telnyx ai inference java to my current project
-name_zh: "Telnyx AI 推理 Java"
-description_zh: >-
-  Telnyx AI 推理 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 推理与通话洞察（Java）"
+description_zh: "通过 Telnyx Java SDK 接入 Telnyx AI 推理服务，完成文本生成、向量嵌入以及通话洞察分析。"
 examples_zh:
-  - 使用Telnyx AI 推理 Java处理此任务
-  - 帮我将Telnyx AI 推理 Java应用到当前项目中
+  - "用 Java SDK 调 Telnyx AI 推理接口"
+  - "用 Java 获取某通电话的 AI 通话洞察"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

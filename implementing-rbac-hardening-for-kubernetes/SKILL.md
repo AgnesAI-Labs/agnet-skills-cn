@@ -14,12 +14,11 @@ tags:
 examples:
   - Use implementing rbac hardening for kubernetes for this task
   - Help me apply implementing rbac hardening for kubernetes to my current project
-name_zh: "实施 RBAC 加固 Kubernetes"
-description_zh: >-
-  实施 RBAC 加固 Kubernetes：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes RBAC 加固"
+description_zh: "加固 Kubernetes RBAC：设计最小权限的 Role 与 ClusterRole、审计 RoleBinding、清理过多的 cluster-admin 授权、分离 ServiceAccount 权限并接入外部 OIDC 身份提供方，防止权限提升与横向移动。"
 examples_zh:
-  - 使用实施 RBAC 加固 Kubernetes处理此任务
-  - 帮我将实施 RBAC 加固 Kubernetes应用到当前项目中
+  - "审计集群里所有 ClusterRoleBinding，找出过度授权和 cluster-admin 泛滥的地方"
+  - "把管理员接入外部 OIDC 登录，并给每个微服务单独建最小权限 ServiceAccount"
 ---
 
 # Implementing RBAC Hardening for Kubernetes

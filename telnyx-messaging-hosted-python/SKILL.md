@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx messaging hosted python for this task
   - Help me apply telnyx messaging hosted python to my current project
-name_zh: "Telnyx 消息托管 Python"
-description_zh: >-
-  Telnyx 消息托管 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 托管短信与 RCS 消息（Python）"
+description_zh: "通过 Telnyx Python SDK 配置托管短信（hosted SMS）号码、免费号码验证（toll-free verification）和 RCS 富消息，适用于号码迁移或开通富媒体消息，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
-  - 使用Telnyx 消息托管 Python处理此任务
-  - 帮我将Telnyx 消息托管 Python应用到当前项目中
+  - "用 Python SDK，帮我把现有托管短信号码迁到 Telnyx 并提交免费号码验证"
+  - "用 Python SDK 开通 RCS 富消息并查看托管短信号码配置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

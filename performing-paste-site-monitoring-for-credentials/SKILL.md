@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing paste site monitoring for credentials for this task
   - Help me apply performing paste site monitoring for credentials to my current project
-name_zh: "执行 PASTE SITE 监控凭据"
-description_zh: >-
-  执行 PASTE SITE 监控凭据：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Paste 站点凭据泄露监控"
+description_zh: "监控 Pastebin、GitHub Gists 等 paste 站点，通过自动抓取和关键词匹配发现泄露的凭据、API 密钥和敏感数据转储，在数据被进一步扩散前实现早期泄露预警。"
 examples_zh:
-  - 使用执行 PASTE SITE 监控凭据处理此任务
-  - 帮我将执行 PASTE SITE 监控凭据应用到当前项目中
+  - "搭个监控脚本盯着 Pastebin 和 GitHub Gist 上出现我们公司域名和邮箱的泄露内容"
+  - "用关键词匹配排查最近的 paste 内容里有没有我们的 API 密钥泄露"
 ---
 # Performing Paste Site Monitoring for Credentials
 

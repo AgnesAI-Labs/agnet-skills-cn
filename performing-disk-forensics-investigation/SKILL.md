@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing disk forensics investigation for this task
   - Help me apply performing disk forensics investigation to my current project
-name_zh: "执行磁盘取证调查"
-description_zh: >-
-  执行磁盘取证调查：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "磁盘取证调查"
+description_zh: "通过取证镜像、文件系统解析和时间线重建开展磁盘取证，使用 FTK Imager、Autopsy 和 The Sleuth Kit 完成证据固定、已删除文件恢复、浏览器与应用痕迹检验，适合事件调查及法务取证场景。"
 examples_zh:
-  - 使用执行磁盘取证调查处理此任务
-  - 帮我将执行磁盘取证调查应用到当前项目中
+  - "对这台涉事笔记本做磁盘取证并重建用户活动时间线"
+  - "用 Autopsy 分析这块磁盘镜像，恢复被删除的浏览器历史和应用痕迹"
 ---
 
 # Performing Disk Forensics Investigation

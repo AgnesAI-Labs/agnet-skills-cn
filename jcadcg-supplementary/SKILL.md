@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcadcg supplementary for this task
   - Help me apply jcadcg supplementary to my current project
-name_zh: "Jcadcg 补充材料"
-description_zh: >-
-  Jcadcg 补充材料：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报附录与补充材料"
+description_zh: "规划《计算机辅助设计与图形学学报》稿件的正文、附录与补充材料归属：把决定性证据留在正文，把扩展性几何结果、高分辨率渲染图、演示视频和交互录屏放到补充材料，并处理匿名化、文件格式与视频编码要求以及正文自足性。"
 examples_zh:
-  - 使用Jcadcg 补充材料处理此任务
-  - 帮我将Jcadcg 补充材料应用到当前项目中
+  - "这篇图形学论文的额外消融实验和演示视频应该放正文还是补充材料？"
+  - "《计算机辅助设计与图形学学报》投稿时演示视频用什么格式和命名规范提交？"
 ---
 
 # 《计算机辅助设计与图形学学报》附录与补充材料

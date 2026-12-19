@@ -16,11 +16,10 @@ examples:
   - Use aaai related work for this task
   - Help me apply aaai related work to my current project
 name_zh: "AAAI 相关工作"
-description_zh: >-
-  AAAI 相关工作：面向AAAI的学术投稿与评审技能，围绕AAAI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 AAAI 论文撰写或检查相关工作与新颖性定位：区分归档文献、同期 arXiv 或 workshop 论文，以及与 IJCAI、NeurIPS、ICML、ICLR 等邻近会议工作的差异，同时遵守 AAAI 禁止重复投稿和 AI 不能作为引用来源的规定。"
 examples_zh:
-  - 使用AAAI 相关工作处理此任务
-  - 帮我将AAAI 相关工作应用到当前项目中
+  - "帮我写 AAAI 的相关工作段落，把和最近 arXiv 预印本的区别说清楚"
+  - "这篇稿子和我投到另一归档会议的版本很像，AAAI 的重复投稿规定怎么看？"
 ---
 
 # AAAI Related Work

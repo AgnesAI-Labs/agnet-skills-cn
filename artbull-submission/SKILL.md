@@ -14,12 +14,11 @@ tags:
 examples:
   - Use artbull submission for this task
   - Help me apply artbull submission to my current project
-name_zh: "Artbull 投稿"
-description_zh: >-
-  Artbull 投稿：面向THE ART Bulletin的学术投稿与评审技能，围绕Artbull 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "艺术通报投稿检查"
+description_zh: "《艺术通报》投稿前最终检查：双盲匿名、必须提交的 Word 文件（正文、摘要、图版、图注、封面信息）、字数摘要图版上限、芝加哥格式以及版权许可进度；稿件只能以 Word 而非 PDF 发送至编辑部邮箱或大文件传输服务。"
 examples_zh:
-  - 使用Artbull 投稿处理此任务
-  - 帮我将Artbull 投稿应用到当前项目中
+  - "这周要把艺术通报稿子发到编辑部邮箱了，帮我检查 Word 文件清单、匿名和字数上限"
+  - "艺术通报只收 Word 不收 PDF，投稿前还要准备哪些单独文件？"
 ---
 
 # Submission Preflight (artbull-submission)

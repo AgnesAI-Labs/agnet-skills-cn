@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mgsci methods for this task
   - Help me apply mgsci methods to my current project
-name_zh: "MGSCI 方法"
-description_zh: >-
-  MGSCI 方法：面向Management Science的学术投稿与评审技能，围绕MGSCI 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学研究方法"
+description_zh: "为 Management Science 稿件选择并论证研究方法，在优化、随机模型、博弈与经济学理论等解析方法，或计量识别、实验室与田野实验、结构模型和数据科学等实证设计间做匹配，符合目标学系标准。"
 examples_zh:
-  - 使用MGSCI 方法处理此任务
-  - 帮我将MGSCI 方法应用到当前项目中
+  - "帮我判断这个研究问题该用解析模型还是实证设计"
+  - "审稿人质疑我的识别策略撑不起因果主张，帮我论证或更换方法"
 ---
 
 # Methods & Design (mgsci-methods)

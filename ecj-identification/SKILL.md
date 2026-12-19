@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecj identification for this task
   - Help me apply ecj identification to my current project
-name_zh: "ECJ 识别"
-description_zh: >-
-  ECJ 识别：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志识别策略"
+description_zh: "当 The Economic Journal 稿件的瓶颈在实证识别策略时使用：对 DID、IV、RDD、事件研究等准实验设计或结构估计做压力测试，并检查因果效应的经济学解释能否成立。"
 examples_zh:
-  - 使用ECJ 识别处理此任务
-  - 帮我将ECJ 识别应用到当前项目中
+  - "我这篇 EJ 投稿用交错 DID 但只跑了 TWFE，帮我检查识别策略能不能扛住审稿人质疑"
+  - "我的 IV 第一阶段偏弱、排他性约束也说不清，按 The Economic Journal 的标准该怎么改进？"
 ---
 
 # Identification & Economic Interpretation (ecj-identification)

@@ -16,11 +16,10 @@ examples:
   - Use icml topic selection for this task
   - Help me apply icml topic selection to my current project
 name_zh: "ICML 选题定位"
-description_zh: >-
-  ICML 选题定位：面向ICML的学术投稿与评审技能，围绕ICML 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在投入 ICML 投稿前判断稿件是否匹配：区分主研究赛道与 Position Papers 赛道，决定改投 NeurIPS、ICLR、AISTATS、UAI、COLT、MLSys、TMLR、JMLR，还是依据贡献类型、证据强度和理论实证比重留下。"
 examples_zh:
-  - 使用ICML 选题定位处理此任务
-  - 帮我将ICML 选题定位应用到当前项目中
+  - "我这是一篇立场文章，ICML 的 Position Papers 赛道还是主赛道更合适？"
+  - "我的 ML 论文理论和实验都一般，该投 ICML 还是改投 ICLR 或 AISTATS？"
 ---
 
 # ICML Topic Selection

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use generating threat intelligence reports for this task
   - Help me apply generating threat intelligence reports to my current project
-name_zh: "生成威胁情报报告"
-description_zh: >-
-  生成威胁情报报告：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络威胁情报报告生成"
+description_zh: "从原始情报收集数据生成面向高管、安全运营团队和技术分析师的战略、运营与战术级网络威胁情报报告，覆盖周期性威胁简报、突发零日或勒索事件快速评估以及行业威胁简报。"
 examples_zh:
-  - 使用生成威胁情报报告处理此任务
-  - 帮我将生成威胁情报报告应用到当前项目中
+  - "根据这几份周报素材，写一份给安全委员会看的季度威胁情报简报"
+  - "针对这个新爆出的零日漏洞，生成一份技术分析级威胁评估报告"
 ---
 # Generating Threat Intelligence Reports
 

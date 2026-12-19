@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icml workflow for this task
   - Help me apply icml workflow to my current project
-name_zh: "ICML 工作流程"
-description_zh: >-
-  ICML 工作流程：面向ICML的学术投稿与评审技能，围绕ICML 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICML 项目流程"
+description_zh: "端到端规划 ICML 稿件流程：从选题和起草到 OpenReview 投稿、双盲评审、作者回复、最终版、PMLR 出版、原始投稿公开与改投决策，并指出当前阶段下一步该用哪个 ICML 技能、需要重新查看的官方页面和阻塞缺口。"
 examples_zh:
-  - 使用ICML 工作流程处理此任务
-  - 帮我将ICML 工作流程应用到当前项目中
+  - "我准备投 ICML，现在该从哪一步开始、后面每个阶段要做什么？"
+  - "帮我用 ICML 的流程检查我现在卡在投稿前哪一步，还缺什么材料"
 ---
 
 # ICML Workflow

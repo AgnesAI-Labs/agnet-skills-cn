@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing pod security admission controller for this task
   - Help me apply implementing pod security admission controller to my current project
-name_zh: "实施 POD 安全 Admission Controller"
-description_zh: >-
-  实施 POD 安全 Admission Controller：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Pod 安全准入控制器"
+description_zh: "配置和运维 Kubernetes 内置的 Pod Security Admission 控制器，包括命名空间 enforce/audit/warn 标签、AdmissionConfiguration 集群默认值、按用户名和运行时类豁免、版本固定，以及排查被拒的 Pod。"
 examples_zh:
-  - 使用实施 POD 安全 Admission Controller处理此任务
-  - 帮我将实施 POD 安全 Admission Controller应用到当前项目中
+  - "在 kube-apiserver 里配置 PSA 集群默认强制 Baseline，并豁免 kube-system"
+  - "Pod 一直被 Pod Security Admission 拒绝，帮我查是哪个标签或字段导致的"
 ---
 
 # Implementing Pod Security Admission Controller

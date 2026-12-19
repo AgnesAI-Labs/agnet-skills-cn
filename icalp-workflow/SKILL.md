@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icalp workflow for this task
   - Help me apply icalp workflow to my current project
-name_zh: "ICALP 工作流程"
-description_zh: >-
-  ICALP 工作流程：面向ICALP的学术投稿与评审技能，围绕ICALP 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICALP 项目流程"
+description_zh: "为 ICALP 投稿做倒排规划：从二月截止（Track B 自 ICALP 2027 起有更早的九月轮次）回溯摘要注册、匿名投稿、Track B 审稿回复、通知、LIPIcs 最终版和报告，并协调匿名投稿与 arXiv/ECCC 全版本发布的时间。"
 examples_zh:
-  - 使用ICALP 工作流程处理此任务
-  - 帮我将ICALP 工作流程应用到当前项目中
+  - "我准备投明年的 ICALP，帮我从摘要注册到 LIPIcs camera-ready 倒排时间表"
+  - "ICALP Track B 九月轮次和二月轮次怎么选，arXiv 全版本什么时候挂出来合适？"
 ---
 
 # ICALP Workflow

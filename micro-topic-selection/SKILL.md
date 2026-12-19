@@ -16,11 +16,10 @@ examples:
   - Use micro topic selection for this task
   - Help me apply micro topic selection to my current project
 name_zh: "MICRO 选题定位"
-description_zh: >-
-  MICRO 选题定位：面向MICRO的学术投稿与评审技能，围绕MICRO 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否属于 MICRO 微体系结构会议，还是该转投 ISCA、HPCA、ASPLOS、DAC/ICCAD、SC 或 MLSys，检验机制是否真在机器内部、评估证据是否够到 MICRO 门槛，并权衡主会与 Industry Track。"
 examples_zh:
-  - 使用MICRO 选题定位处理此任务
-  - 帮我将MICRO 选题定位应用到当前项目中
+  - "我这个缓存一致性机制适合投 MICRO 还是 ISCA"
+  - "帮我判断这个硬件加速器工作够不够 MICRO 主会，还是投 Industry Track"
 ---
 
 # MICRO Topic Selection

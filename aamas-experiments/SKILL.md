@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aamas experiments for this task
   - Help me apply aamas experiments to my current project
-name_zh: "AAMAS 实验"
-description_zh: >-
-  AAMAS 实验：面向AAMAS的学术投稿与评审技能，围绕AAMAS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAMAS 实验设计"
+description_zh: "设计或审查 AAMAS 多智能体实验：自博弈与种群训练、对手选择、均衡与遗憾指标、博弈论仿真、消融、随机种子、超参数与算力，强调实验用来检验交互本身而不是刷单智能体榜单。"
 examples_zh:
-  - 使用AAMAS 实验处理此任务
-  - 帮我将AAMAS 实验应用到当前项目中
+  - "审稿人质疑我只用了自博弈对手，AAMAS 实验该怎么补 held-out 对手和种群设置？"
+  - "帮我检查这篇博弈论论文的仿真、均衡指标和随机种子报告够不够 AAMAS 的标准"
 ---
 
 # AAMAS Experiments

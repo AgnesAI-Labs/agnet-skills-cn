@@ -14,12 +14,11 @@ tags:
 examples:
   - Use tar submission for this task
   - Help me apply tar submission to my current project
-name_zh: "TAR 投稿"
-description_zh: >-
-  TAR 投稿：面向THE Accounting Review的学术投稿与评审技能，围绕TAR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计评论投稿检查"
+description_zh: "在《会计评论》（TAR）Editorial Manager 提交前做最终预检：双盲匿名化（文件与正文）、AI 使用披露声明、ORCID 与利益冲突表、数据真实性文件、每位作者投稿数量上限和 AAA 芝加哥格式要求，并提示重新核对当期限制与费用。"
 examples_zh:
-  - 使用TAR 投稿处理此任务
-  - 帮我将TAR 投稿应用到当前项目中
+  - "这周要投 TAR 了，帮我在 Editorial Manager 提交前按清单做最后一遍预检"
+  - "我的 TAR 稿件里有没有泄露作者身份，AI 披露、ORCID 和 COI 表格交齐了吗"
 ---
 
 # Pre-Submission Preflight (tar-submission)

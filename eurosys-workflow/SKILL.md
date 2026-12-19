@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eurosys workflow for this task
   - Help me apply eurosys workflow to my current project
-name_zh: "Eurosys 工作流程"
-description_zh: >-
-  Eurosys 工作流程：面向EuroSys的学术投稿与评审技能，围绕Eurosys 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 项目流程"
+description_zh: "为 EuroSys 投稿做端到端时间规划：在春秋两轮截稿中取舍、从摘要截止日倒推系统实现与评估、处理录用通知到修改再到重投的流程，并把 camera-ready、artifact 和四月会议出行排进日程。"
 examples_zh:
-  - 使用Eurosys 工作流程处理此任务
-  - 帮我将Eurosys 工作流程应用到当前项目中
+  - "帮我从 EuroSys 摘要截止日倒排整个投稿计划"
+  - "EuroSys 春季和秋季两轮，我该选哪一轮？"
 ---
 
 # EuroSys Workflow

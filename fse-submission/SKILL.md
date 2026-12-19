@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fse submission for this task
   - Help me apply fse submission to my current project
-name_zh: "FSE 投稿"
-description_zh: >-
-  FSE 投稿：面向FSE的学术投稿与评审技能，围绕FSE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 投稿检查"
+description_zh: "ESEC/FSE 研究轨道提交 HotCRP 前的审计，覆盖强制论文注册、ACM Primary Article Template 页数预算、重度双盲匿名、开放科学数据声明、PACMSE 出版要求以及 AoE 截止前的拒稿分诊。"
 examples_zh:
-  - 使用FSE 投稿处理此任务
-  - 帮我将FSE 投稿应用到当前项目中
+  - "FSE 投稿前帮我检查注册、页数和双盲匿名是否都合规"
+  - "ESEC/FSE 的论文注册和正式提交是两个截止，帮我列一份投稿检查清单"
 ---
 
 # FSE Submission

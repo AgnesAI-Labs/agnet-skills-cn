@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cvpr author response for this task
   - Help me apply cvpr author response to my current project
-name_zh: "CVPR 作者回复"
-description_zh: >-
-  CVPR 作者回复：面向CVPR的学术投稿与评审技能，围绕CVPR 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CVPR 作者答复"
+description_zh: "评审出来后规划并撰写 CVPR 的一页审稿回复：在官方 rebuttal.tex 模板内回应多份审稿意见，禁止新增贡献和外部链接，在一周窗口内分诊并挑选能放进一页的关键数字，面向最终阅读讨论的领域主席和审稿人写作。"
 examples_zh:
-  - 使用CVPR 作者回复处理此任务
-  - 帮我将CVPR 作者回复应用到当前项目中
+  - "CVPR 审稿意见有三份，一页 rebuttal 只能放最关键的几组数字，帮我取舍和排版"
+  - "帮我按 CVPR 的 rebuttal 模板写回复，注意不能加外链和新贡献"
 ---
 
 # CVPR Author Response

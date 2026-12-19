@@ -16,12 +16,11 @@ tags:
 examples:
   - Use conducting social engineering penetration test for this task
   - Help me apply conducting social engineering penetration test to my current project
-name_zh: "开展社会工程渗透测试"
-description_zh: >-
-  开展社会工程渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "社会工程渗透测试"
+description_zh: "将 OSINT 目标画像与钓鱼、语音钓鱼、短信钓鱼和物理 pretext 结合，使用 GoPhish、SET、Evilginx 等工具开展授权社会工程测试，衡量员工安全意识和培训缺口。"
 examples_zh:
-  - 使用开展社会工程渗透测试处理此任务
-  - 帮我将开展社会工程渗透测试应用到当前项目中
+  - "帮我设计一次社会工程渗透测试，覆盖钓鱼邮件、电话话术和短信测试"
+  - "用 GoPhish 和 Evilginx 对指定员工群体做授权测试，并统计谁的点击和提交率最高"
 ---
 
 # Conducting Social Engineering Penetration Test

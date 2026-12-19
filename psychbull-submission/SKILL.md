@@ -14,12 +14,11 @@ tags:
 examples:
   - Use psychbull submission for this task
   - Help me apply psychbull submission to my current project
-name_zh: "Psychbull 投稿"
-description_zh: >-
-  Psychbull 投稿：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报投稿检查"
+description_zh: "通过 APA Editorial Manager 提交《心理学公报》（Psychological Bulletin）前的预检：匿名掩码、不超过 250 词的摘要、APA 第 7 版格式、MARS/PRISMA/JARS 清单以及透明材料包。只做提交前核查，不撰写内容。"
 examples_zh:
-  - 使用Psychbull 投稿处理此任务
-  - 帮我将Psychbull 投稿应用到当前项目中
+  - "明天要往 Editorial Manager 提交 Psychological Bulletin 稿件，帮我检查匿名化和摘要字数"
+  - "帮我核对这篇《心理学公报》稿件的 MARS 清单和透明材料包是否齐全"
 ---
 
 # Submission Preflight (psychbull-submission)

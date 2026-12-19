@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmcb internet appendix for this task
   - Help me apply jmcb internet appendix to my current project
-name_zh: "JMCB 互联网附录"
-description_zh: >-
-  JMCB 互联网附录：面向Journal of Money Credit and Banking的学术投稿与评审技能，围绕JMCB 互联网附录提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币信贷与银行杂志在线附录"
+description_zh: "在 JMCB 约 40 页正文限制下安排在线附录：把推导、附加稳健性和数据构建细节移出正文并保持核心自足，同时规划受限银行数据的复现路径。"
 examples_zh:
-  - 使用JMCB 互联网附录处理此任务
-  - 帮我将JMCB 互联网附录应用到当前项目中
+  - "我的 JMCB 正文超 40 页了，帮我决定哪些证明和数据细节移到在线附录"
+  - "帮我组织 JMCB 在线附录，让每条附录结果都能对应回正文论断"
 ---
 
 # Online Appendix (jmcb-internet-appendix)

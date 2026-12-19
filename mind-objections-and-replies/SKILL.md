@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mind objections and replies for this task
   - Help me apply mind objections and replies to my current project
-name_zh: "MIND Objections Replies 技能"
-description_zh: >-
-  MIND Objections Replies 技能：面向MIND的学术投稿与评审技能，围绕MIND Objections Replies 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心灵异议与回应"
+description_zh: "为 Mind 论文主动提出最强反对意见并构造回应，在顶级分析哲学期刊中，预判并回答最佳质疑本身就是贡献的重要部分；帮助搭建辩证结构，不虚构用于驳倒的立场。"
 examples_zh:
-  - 使用MIND Objections Replies 技能处理此任务
-  - 帮我将MIND Objections Replies 技能应用到当前项目中
+  - "帮我为我的 Mind 论文设想最强的三个反对意见并写回应"
+  - "审稿人可能质疑我的论证前提，帮我把异议与回复章节搭起来"
 ---
 
 # Objections & Replies (mind-objections-and-replies)

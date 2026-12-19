@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hunting for webshell activity for this task
   - Help me apply hunting for webshell activity to my current project
-name_zh: "排查 Webshell 活动"
-description_zh: >-
-  排查 Webshell 活动：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WebShell 活动狩猎"
+description_zh: "针对暴露在互联网的服务器开展 WebShell 部署（T1505.003）的假设驱动狩猎，分析 Web 目录中的文件创建、Web 服务器进程衍生的可疑子进程以及异常 HTTP 请求模式。"
 examples_zh:
-  - 使用排查 Webshell 活动处理此任务
-  - 帮我将排查 Webshell 活动应用到当前项目中
+  - "检查 IIS 和 Nginx 的 web 目录最近新增的 aspx、php、jsp 文件，结合请求日志找 webshell"
+  - "从 403 和 200 交替的 POST 请求里排查有没有 webshell 通信，并看 w3wp.exe 有没有拉起 cmd"
 ---
 
 # Hunting For Webshell Activity

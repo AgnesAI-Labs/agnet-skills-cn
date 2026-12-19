@@ -17,12 +17,11 @@ tags:
 examples:
   - Use detecting qr code phishing with email security for this task
   - Help me apply detecting qr code phishing with email security to my current project
-name_zh: "检测 QR 代码钓鱼邮件安全"
-description_zh: >-
-  检测 QR 代码钓鱼邮件安全：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "二维码钓鱼邮件检测"
+description_zh: "识别把恶意 URL 藏在二维码图片里以绕过基于链接的邮件安全的二维码钓鱼（quishing），通过图片威胁检测、OCR/QR 解码和移动端扫描（Microsoft Defender for O365、Proofpoint TAP、Barracuda）进行防护。"
 examples_zh:
-  - 使用检测 QR 代码钓鱼邮件安全处理此任务
-  - 帮我将检测 QR 代码钓鱼邮件安全应用到当前项目中
+  - "检查这封带二维码图片的邮件里解码出来的链接是否指向钓鱼站点"
+  - "帮邮件网关配置规则，识别图片里嵌入恶意 URL 的二维码钓鱼邮件"
 ---
 # Detecting QR Code Phishing with Email Security
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use analyzing indicators of compromise for this task
   - Help me apply analyzing indicators of compromise to my current project
-name_zh: "分析指标失陷"
-description_zh: >-
-  分析指标失陷：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "失陷指标 IOC 研判"
+description_zh: "研判 IP、域名、文件哈希、URL 和邮件痕迹等失陷指标，结合 VirusTotal、AbuseIPDB、MalwareBazaar 与 MISP 多源情报判定恶意置信度、活动归因和阻断优先级，支持钓鱼邮件分诊以及封禁、监控或白名单决策。"
 examples_zh:
-  - 使用分析指标失陷处理此任务
-  - 帮我将分析指标失陷应用到当前项目中
+  - "这封钓鱼邮件里提取出十个 IOC，帮我用 VirusTotal 和 AbuseIPDB 研判要不要封"
+  - "批量富化 Threat Feed 里的 IOC 并给出阻断、监控或放行的优先级"
 ---
 # Analyzing Indicators of Compromise
 

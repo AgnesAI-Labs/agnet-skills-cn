@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ier submission for this task
   - Help me apply ier submission to my current project
-name_zh: "IER 投稿"
-description_zh: >-
-  IER 投稿：面向International Economic Review的学术投稿与评审技能，围绕IER 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IER 投稿检查"
+description_zh: "通过 Editorial Express 向 International Economic Review 投稿前的最终检查：投稿费环节、不超过 50 页的限制、格式风格、专有数据申报以及 AER 数据政策，只做检查不写正文。"
 examples_zh:
-  - 使用IER 投稿处理此任务
-  - 帮我将IER 投稿应用到当前项目中
+  - "明天要投 IER 了，帮我按 Editorial Express 要求做一遍提交前检查"
+  - "这篇稿子有没有超过 IER 的 50 页上限，专有数据需要现在向编辑申报吗？"
 ---
 
 # Submission Preflight (ier-submission)

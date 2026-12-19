@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing dynamic analysis of android app for this task
   - Help me apply performing dynamic analysis of android app to my current project
-name_zh: "执行动态分析 Android 应用"
-description_zh: >-
-  执行动态分析 Android 应用：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Android 应用动态分析"
+description_zh: "使用 Frida、Objection 和 ADB 在真机或模拟器上对 Android 应用做运行时分析，拦截函数调用、修改运行值，检测静态分析看不到的运行时安全缺陷，可用于绕过 root 检测、反调试与加固防护。"
 examples_zh:
-  - 使用执行动态分析 Android 应用处理此任务
-  - 帮我将执行动态分析 Android 应用应用到当前项目中
+  - "用 Frida hook 这个加固 APK 的登录函数，看它实际传了什么参数"
+  - "检测这个 Android 应用的 root 检测和反调试实现是怎么做的"
 ---
 # Performing Dynamic Analysis of Android App
 

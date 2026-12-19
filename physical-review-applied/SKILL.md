@@ -15,12 +15,11 @@ tags:
 examples:
   - Use physical review applied for this task
   - Help me apply physical review applied to my current project
-name_zh: "Physical 评审 Applied"
-description_zh: >-
-  Physical 评审 Applied：面向英文学术期刊的学术投稿与评审技能，围绕Physical 评审 Applied提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论应用期刊匹配"
+description_zh: "评估应用物理稿件是否适合 APS 的 Physical Review Applied：看工作在基础物理与器件、量子技术、光子学、能源或传感之间是否建立了清晰联系，并检查易读性、方法证据标准、体例与直接拒稿风险。"
 examples_zh:
-  - 使用Physical 评审 Applied处理此任务
-  - 帮我将Physical 评审 Applied应用到当前项目中
+  - "我做的量子器件工作适合投 Physical Review Applied 吗"
+  - "帮我按 PRApplied 的定位重写引言，强调物理机制如何带来实际功能"
 ---
 
 # Physical Review Applied (physical-review-applied)

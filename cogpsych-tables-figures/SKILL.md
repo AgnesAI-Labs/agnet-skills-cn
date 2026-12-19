@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cogpsych tables figures for this task
   - Help me apply cogpsych tables figures to my current project
-name_zh: "Cogpsych 表格与图表"
-description_zh: >-
-  Cogpsych 表格与图表：面向Cognitive Psychology的学术投稿与评审技能，围绕Cogpsych 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知心理学图表规范"
+description_zh: "为 Cognitive Psychology 设计表格与图件：主图应叠加模型预测与观测数据、展示分布和不确定性、报告带区间的参数估计，让读者一眼判断模型比较结果，而不是只画均值柱状图。"
 examples_zh:
-  - 使用Cogpsych 表格与图表处理此任务
-  - 帮我将Cogpsych 表格与图表应用到当前项目中
+  - "帮我把均值柱状图改成叠加模型预测曲线的拟合图，并展示置信区间"
+  - "帮我设计一张能让读者一眼看懂多个模型比较结果的表格"
 ---
 
 # Tables & Figures (cogpsych-tables-figures)

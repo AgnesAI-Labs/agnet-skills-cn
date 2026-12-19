@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jfqa replication and data policy for this task
   - Help me apply jfqa replication and data policy to my current project
-name_zh: "JFQA 复现与数据政策"
-description_zh: >-
-  JFQA 复现与数据政策：面向Journal of Financial and Quantitative Analysis的学术投稿与评审技能，围绕JFQA 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFQA 金融与定量分析杂志复现与数据政策"
+description_zh: "按《金融与定量分析杂志》（JFQA）的代码共享政策准备复现存档：能重现全部结果的源代码、原始或伪数据集、带执行路线的 read-me，存入哈佛大学 Dataverse 下的 JFQA 空间；2024 年起录用的投稿必须提交。"
 examples_zh:
-  - 使用JFQA 复现与数据政策处理此任务
-  - 帮我将JFQA 复现与数据政策应用到当前项目中
+  - "我的论文已被 JFQA 录用，帮我按 Code Sharing Policy 整理要交的代码和数据包"
+  - "数据受版权限制不能公开，JFQA 允许申请什么例外？"
 ---
 
 # JFQA Replication & Data Policy (jfqa-replication-and-data-policy)

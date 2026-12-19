@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting beaconing patterns with zeek for this task
   - Help me apply detecting beaconing patterns with zeek to my current project
-name_zh: "检测信标通信模式 Zeek"
-description_zh: >-
-  检测信标通信模式 Zeek：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Zeek 信标通信检测"
+description_zh: "用 ZAT 把 Zeek conn.log 加载到 Pandas，统计连接间隔并计算到达时间标准差，标记低抖动、周期性的外连，从而发现 C2 信标回连模式。"
 examples_zh:
-  - 使用检测信标通信模式 Zeek处理此任务
-  - 帮我将检测信标通信模式 Zeek应用到当前项目中
+  - "用 Zeek conn.log 找出内网主机周期性回连 C2 的信标通信"
+  - "分析这份网络连接日志里抖动很低的定时外连"
 ---
 
 # Detecting Beaconing Patterns with Zeek

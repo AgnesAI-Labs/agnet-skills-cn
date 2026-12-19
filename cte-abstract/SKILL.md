@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cte abstract for this task
   - Help me apply cte abstract to my current project
-name_zh: "CTE 摘要"
-description_zh: >-
-  CTE 摘要：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE 摘要提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济摘要写作"
+description_zh: "撰写和修改《财贸经济》稿件的中文摘要与英文 abstract：用五句法依次写清财经问题、数据与识别策略（CSMAR、WIND、CEIC、统计年鉴等）、带数字和方向的量化发现、机制与异质性、贡献与启示；英文摘要需重构而非逐句直译，并禁止空泛意义套话。"
 examples_zh:
-  - 使用CTE 摘要处理此任务
-  - 帮我将CTE 摘要应用到当前项目中
+  - "帮我按《财贸经济》的五句法重写这篇稿子的中文摘要，补上数据和量化发现"
+  - "我的英文 abstract 是中文直译，帮我按《财贸经济》要求重新组织结构"
 ---
 
 # 摘要写作（cte-abstract）

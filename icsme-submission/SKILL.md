@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icsme submission for this task
   - Help me apply icsme submission to my current project
-name_zh: "ICSME 投稿"
-description_zh: >-
-  ICSME 投稿：面向ICSME的学术投稿与评审技能，围绕ICSME 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSME 投稿检查"
+description_zh: "上传 ICSME EasyChair 之前做投稿预检：摘要与全文两步截止时间、IEEEtran 双栏 10+2 页预算、双匿名要求、开放科学数据可用性预期，以及在 AoE 截止前筛查可能触发直接拒稿的问题。"
 examples_zh:
-  - 使用ICSME 投稿处理此任务
-  - 帮我将ICSME 投稿应用到当前项目中
+  - "明天要交 ICSME 了，帮我按 EasyChair 要求过一遍投稿检查清单"
+  - "核对我的 ICSME 论文有没有超过 10+2 页并检查匿名信息"
 ---
 
 # ICSME Submission

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conducting cloud incident response for this task
   - Help me apply conducting cloud incident response to my current project
-name_zh: "开展云事件响应"
-description_zh: >-
-  开展云事件响应：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云环境事件响应"
+description_zh: "针对 AWS、Azure、GCP 中的安全事件，使用身份隔离、CloudTrail/Azure Activity Logs/GCP Audit Logs 日志分析、资源隔离和适配临时云资源的取证手段完成响应。"
 examples_zh:
-  - 使用开展云事件响应处理此任务
-  - 帮我将开展云事件响应应用到当前项目中
+  - "CloudTrail 里出现可疑的 IAM 权限变更，帮我排查是不是云凭证泄露并做隔离"
+  - "云上主机疑似失陷，按云原生方式保全证据、吊销密钥并控制影响范围"
 ---
 
 # Conducting Cloud Incident Response

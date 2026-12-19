@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cscw workflow for this task
   - Help me apply cscw workflow to my current project
-name_zh: "CSCW 工作流程"
-description_zh: >-
-  CSCW 工作流程：面向CSCW的学术投稿与评审技能，围绕CSCW 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 投稿流程"
+description_zh: "规划 CSCW 投稿的整条时间线：PACMHCI 期刊模式、已退出的固定截稿周期与 2027 起的滚动通道、跨数月的 R&R 轮次，以及为了让录用赶上会议年份展示截止的倒排计划。CSCW 不是赶截稿冲刺，而是规划一场修订战役。"
 examples_zh:
-  - 使用CSCW 工作流程处理此任务
-  - 帮我将CSCW 工作流程应用到当前项目中
+  - "我想让这篇论文赶在 CSCW 2027 会上展示，倒排一下从投稿到录用的时间线"
+  - "CSCW 是滚动投稿了，R&R 可能要几轮，帮我规划整体进度"
 ---
 
 # CSCW Workflow

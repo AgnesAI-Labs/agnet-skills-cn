@@ -15,12 +15,11 @@ tags:
 examples:
   - Use moving laterally with netexec for this task
   - Help me apply moving laterally with netexec to my current project
-name_zh: "Moving Laterally Netexec 安全技能"
-description_zh: >-
-  Moving Laterally Netexec 安全技能：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NetExec 横向移动测试"
+description_zh: "使用 NetExec（nxc）在 SMB、WinRM、LDAP、MSSQL、SSH 等协议模块上验证凭据、枚举共享与用户和密码策略、安全密码喷洒、远程执行命令并导出 SAM/LSA/NTDS 凭据，用于授权的内网渗透与横向路径验证。"
 examples_zh:
-  - 使用Moving Laterally Netexec 安全技能处理此任务
-  - 帮我将Moving Laterally Netexec 安全技能应用到当前项目中
+  - "拿到一组域凭据后用 NetExec 枚举各主机的 SMB 共享和本地管理员权限"
+  - "用 NetExec 在锁定阈值内对多个主机做受控密码喷洒并检查凭据有效性"
 ---
 # Moving Laterally with NetExec
 

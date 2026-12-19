@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account notifications go for this task
   - Help me apply telnyx account notifications go to my current project
-name_zh: "Telnyx 账户通知 Go"
-description_zh: >-
-  Telnyx 账户通知 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户通知设置（Go）"
+description_zh: "在 Go 里用 Telnyx Go SDK 设置账户通知渠道和通知偏好，控制告警与账户事件推送到哪里。"
 examples_zh:
-  - 使用Telnyx 账户通知 Go处理此任务
-  - 帮我将Telnyx 账户通知 Go应用到当前项目中
+  - "用 Go SDK 把 Telnyx 账户余额告警发到我们的 webhook"
+  - "用 Go 列出 Telnyx 账户的通知渠道"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

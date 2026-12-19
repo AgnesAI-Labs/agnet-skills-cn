@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jape submission for this task
   - Help me apply jape submission to my current project
-name_zh: "JAPE 投稿"
-description_zh: >-
-  JAPE 投稿：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》投稿检查"
+description_zh: "执行《应用计量经济学杂志》（Journal of Applied Econometrics）投前检查：Editorial Express 的 Free Format PDF、100 词无引用摘要、35 页正文上限、任意一致参考文献格式、免投稿费与在审不超三篇的限制。"
 examples_zh:
-  - 使用JAPE 投稿处理此任务
-  - 帮我将JAPE 投稿应用到当前项目中
+  - "准备在 Editorial Express 提交 Journal of Applied Econometrics 稿件，帮我核对页数、摘要和费用规则"
+  - "帮我检查这篇应用计量论文的 100 词无引用摘要和 35 页限制是否符合要求"
 ---
 
 # Submission Preflight for JAE (jape-submission)

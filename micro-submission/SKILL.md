@@ -14,12 +14,11 @@ tags:
 examples:
   - Use micro submission for this task
   - Help me apply micro submission to my current project
-name_zh: "MICRO 投稿"
-description_zh: >-
-  MICRO 投稿：面向MICRO的学术投稿与评审技能，围绕MICRO 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MICRO 投稿检查"
+description_zh: "在 HotCRP 上传前审计 MICRO 投稿，包括 11 页正文加不限页数参考文献且禁止附录、按美国东部时间计算的截止日、提前一周的摘要登记、最小 9 磅字体、强制页码、全作者引用条目及格式人工与自动检查。"
 examples_zh:
-  - 使用MICRO 投稿处理此任务
-  - 帮我将MICRO 投稿应用到当前项目中
+  - "帮我按 MICRO 投稿规则检查 PDF 的页数、字体和页码"
+  - "MICRO 截止按美东时间算，帮我核对摘要登记和终稿时间"
 ---
 
 # MICRO Submission

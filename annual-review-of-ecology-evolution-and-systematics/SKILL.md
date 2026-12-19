@@ -17,12 +17,11 @@ tags:
 examples:
   - Use annual review of ecology evolution and systematics for this task
   - Help me apply annual review of ecology evolution and systematics to my current project
-name_zh: "Annual 评审生态 Evolution Systematics"
-description_zh: >-
-  Annual 评审生态 Evolution Systematics：面向英文学术期刊的学术投稿与评审技能，围绕Annual 评审生态 Evolution Systematics提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "生态学、进化与系统学年评匹配"
+description_zh: "拟议的综合性综述是否适合只发邀稿综述的 Annual Review of Ecology, Evolution, and Systematics (AREES)？技能涵盖期刊匹配、框架、方法与证据门槛、体例及桌拒判断。"
 examples_zh:
-  - 使用Annual 评审生态 Evolution Systematics处理此任务
-  - 帮我将Annual 评审生态 Evolution Systematics应用到当前项目中
+  - "我想综述某个进化生态学方向，AREES 和普通期刊的综述栏目哪个合适"
+  - "帮我按 AREES 的标准判断这份综述提案是否够权威全面"
 ---
 
 # Annual Review of Ecology, Evolution, and Systematics (annual-review-of-ecology-evolution-and-systematics)

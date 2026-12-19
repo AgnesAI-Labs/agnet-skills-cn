@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joe workflow for this task
   - Help me apply joe workflow to my current project
-name_zh: "JOE 工作流程"
-description_zh: >-
-  JOE 工作流程：面向Journal of Econometrics的学术投稿与评审技能，围绕JOE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（JoE）项目流程"
+description_zh: "《计量经济学杂志》（JoE）投稿的阶段路由器：根据稿件当前处于选题、文献定位、写作、图表、投稿还是修回阶段，指出下一步该调用哪个 joe-* 子技能，本身不替代专项技能。"
 examples_zh:
-  - 使用JOE 工作流程处理此任务
-  - 帮我将JOE 工作流程应用到当前项目中
+  - "我的 Journal of Econometrics 稿件写到一半，帮我理清下一步该用哪个 joe 子技能"
+  - "帮我把 JoE 投稿从选题到修回各阶段排个顺序，并标出现在该做什么"
 ---
 
 # Journal of Econometrics Workflow Router (joe-workflow)

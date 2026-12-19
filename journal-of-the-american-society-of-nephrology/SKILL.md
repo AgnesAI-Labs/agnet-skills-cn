@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of the american society of nephrology for this task
   - Help me apply journal of the american society of nephrology to my current project
-name_zh: "期刊美国学会 Nephrology"
-description_zh: >-
-  期刊美国学会 Nephrology：面向临床医学期刊的学术投稿与评审技能，围绕期刊美国学会 Nephrology提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JASN 美国肾脏病学会期刊匹配"
+description_zh: "评估肾脏病学临床、转化与基础研究是否适合 Journal of the American Society of Nephrology，覆盖肾病、透析、移植与肾脏生理，看重机制或临床推进，并核对报告指南、临床试验注册要求、体例与桌拒风险。"
 examples_zh:
-  - 使用期刊美国学会 Nephrology处理此任务
-  - 帮我将期刊美国学会 Nephrology应用到当前项目中
+  - "这篇透析患者队列研究适合投 JASN 吗？"
+  - "按 Journal of the American Society of Nephrology 的报告规范核对稿件"
 ---
 
 # Journal of the American Society of Nephrology (journal-of-the-american-society-of-nephrology)

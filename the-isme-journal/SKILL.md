@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the isme journal for this task
   - Help me apply the isme journal to my current project
-name_zh: "ISME 期刊"
-description_zh: >-
-  ISME 期刊：面向英文学术期刊的学术投稿与评审技能，围绕ISME 期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISME 期刊匹配"
+description_zh: "判断微生物生态学稿件是否适合投国际微生物生态学会旗舰刊 The ISME Journal：强调群落结构与功能机制、演化及其与环境互作，覆盖土壤、海洋等生境，评估机制贡献、证据门槛与投稿要点。"
 examples_zh:
-  - 使用ISME 期刊处理此任务
-  - 帮我将ISME 期刊应用到当前项目中
+  - "这篇研究土壤微生物群落演化的论文适合投 The ISME Journal 吗"
+  - "按 ISME J 对群落功能和机制的要求帮我评估这篇稿件的贡献"
 ---
 
 # The ISME Journal (the-isme-journal)

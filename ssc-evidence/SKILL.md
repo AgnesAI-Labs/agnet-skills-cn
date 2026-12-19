@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ssc evidence for this task
   - Help me apply ssc evidence to my current project
-name_zh: "SSC 证据"
-description_zh: >-
-  SSC 证据：面向Social Sciences in China的学术投稿与评审技能，围绕SSC 证据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学经验证据"
+description_zh: "处理《中国社会科学》稿件中的经验证据：在定量、定性与历史比较方法之间按命题需要选择证据形态，并把回归系数等方法结果翻译成命题层面的思想发现，避免方法堆砌与证据和论证脱节。"
 examples_zh:
-  - 使用SSC 证据处理此任务
-  - 帮我将SSC 证据应用到当前项目中
+  - "我这篇稿子用了回归但说不清支撑了什么命题，帮我翻译成思想发现"
+  - "这个《中国社会科学》选题该用定量、定性还是历史比较？帮我把证据形态选对"
 ---
 
 # 经验证据（ssc-evidence）

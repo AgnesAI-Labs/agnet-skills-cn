@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing google workspace phishing protection for this task
   - Help me apply implementing google workspace phishing protection to my current project
-name_zh: "实施 Google 工作区钓鱼防护"
-description_zh: >-
-  实施 Google 工作区钓鱼防护：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Google Workspace 钓鱼防护"
+description_zh: "在 Google Workspace 管理控制台配置高级钓鱼和恶意软件防护：投递前消息扫描、附件保护、仿冒与身份冒充检测以及增强安全浏览，用于加固 Gmail 对抗钓鱼、伪造和恶意附件。"
 examples_zh:
-  - 使用实施 Google 工作区钓鱼防护处理此任务
-  - 帮我将实施 Google 工作区钓鱼防护应用到当前项目中
+  - "在 Workspace 后台开启投递前扫描和附件保护，拦截高危钓鱼邮件"
+  - "最近有冒充财务总监的邮件进来，帮我在 Gmail 安全设置里打开身份冒充检测"
 ---
 # Implementing Google Workspace Phishing Protection
 

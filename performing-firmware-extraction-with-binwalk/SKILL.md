@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing firmware extraction with binwalk for this task
   - Help me apply performing firmware extraction with binwalk to my current project
-name_zh: "执行固件提取 Binwalk"
-description_zh: >-
-  执行固件提取 Binwalk：固件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Binwalk 固件提取分析"
+description_zh: "使用 binwalk 识别固件镜像中内嵌的文件系统、压缩包、引导程序、内核与密钥材料，涵盖熵值分析、递归提取、SquashFS/CramFS/JFFS2 挂载以及字符串中的凭据与配置发现，适用于路由器和物联网设备逆向。"
 examples_zh:
-  - 使用执行固件提取 Binwalk处理此任务
-  - 帮我将执行固件提取 Binwalk应用到当前项目中
+  - "把路由器固件用 binwalk 提取并挂载里面的 SquashFS 文件系统"
+  - "分析这个摄像头固件镜像的熵值分布，看有没有加密区域和硬编码凭据"
 ---
 
 # Performing Firmware Extraction with Binwalk

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use environment international for this task
   - Help me apply environment international to my current project
-name_zh: "环境国际"
-description_zh: >-
-  环境国际：面向农业与环境期刊的学术投稿与评审技能，围绕环境国际提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境国际期刊匹配"
+description_zh: "判断环境暴露与健康稿件是否适合 Elsevier 的 Environment International：该刊聚焦环境暴露物与污染物、暴露组、环境流行病学和人群健康风险评估，要求人群相关的暴露—健康定量证据，覆盖空气、水、土壤、食品和建成环境。"
 examples_zh:
-  - 使用环境国际处理此任务
-  - 帮我将环境国际应用到当前项目中
+  - "我这项暴露组与健康风险的队列研究适合投 Environment International 吗？"
+  - "帮我按 Environment International 的暴露—健康证据标准调整这篇稿件的定位"
 ---
 
 # Environment International (environment-international)

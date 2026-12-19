@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpam tables figures for this task
   - Help me apply jpam tables figures to my current project
-name_zh: "JPAM 表格与图表"
-description_zh: >-
-  JPAM 表格与图表：面向Journal of Policy Analysis and Management的学术投稿与评审技能，围绕JPAM 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPAM 图表制作"
+description_zh: "为 JPAM 稿件设计自足、便于决策者阅读的图表，直观呈现政策效应、其不确定性、研究设计有效性和成本收益分配结果，让政策制定者不看方法部分也能抓住主结果。"
 examples_zh:
-  - 使用JPAM 表格与图表处理此任务
-  - 帮我将JPAM 表格与图表应用到当前项目中
+  - "把 JPAM 的主结果图改得让政策制定者一眼看懂"
+  - "帮我设计展示成本收益和分配结果的 JPAM 图表"
 ---
 
 # Tables & Figures (jpam-tables-figures)

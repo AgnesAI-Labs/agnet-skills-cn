@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ndss experiments for this task
   - Help me apply ndss experiments to my current project
-name_zh: "NDSS 实验"
-description_zh: >-
-  NDSS 实验：面向NDSS的学术投稿与评审技能，围绕NDSS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NDSS 实验设计"
+description_zh: "设计或审查 NDSS 论文的评估方案：攻击演示、自适应对手下的防护评估和互联网测量，比较测试床、仿真与真实网络实验，并满足 NDSS 对部署真实性的证据门槛。"
 examples_zh:
-  - 使用NDSS 实验处理此任务
-  - 帮我将NDSS 实验应用到当前项目中
+  - "我的攻击演示只在自建测试床验证，NDSS 审稿人会要求补真实网络证据吗？"
+  - "按 NDSS 的评估标准检查这项防护工作的自适应对手实验和基线"
 ---
 
 # NDSS Experiments

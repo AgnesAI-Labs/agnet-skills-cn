@@ -16,11 +16,10 @@ examples:
   - Use uai topic selection for this task
   - Help me apply uai topic selection to my current project
 name_zh: "UAI 选题定位"
-description_zh: >-
-  UAI 选题定位：面向UAI的学术投稿与评审技能，围绕UAI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在动笔前判断项目是否属于 UAI：不确定性表示、概率推理、图模型、因果推断或不确定性决策必须本身就是论文贡献。若重心偏离，技能会建议改投 AISTATS、NeurIPS、ICML、COLT、CLeaR 或统计学期刊。"
 examples_zh:
-  - 使用UAI 选题定位处理此任务
-  - 帮我将UAI 选题定位应用到当前项目中
+  - "我这个用图模型做因果推断的项目该投 UAI 还是 ICML？"
+  - "论文里不确定性只是辅助工具，还适合投 UAI 吗，帮我判断一下"
 ---
 
 # UAI Topic Selection

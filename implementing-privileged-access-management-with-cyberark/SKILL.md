@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing privileged access management with cyberark for this task
   - Help me apply implementing privileged access management with cyberark to my current project
-name_zh: "实施特权访问管理 Cyberark"
-description_zh: >-
-  实施特权访问管理 Cyberark：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CyberArk 特权访问管理"
+description_zh: "部署 CyberArk PAM 发现、保管、轮换和监控企业基础设施中的特权凭据，涵盖保险库架构、会话隔离、凭据轮换策略以及与 NIST 800-53 访问控制要求的对齐。"
 examples_zh:
-  - 使用实施特权访问管理 Cyberark处理此任务
-  - 帮我将实施特权访问管理 Cyberark应用到当前项目中
+  - "部署 CyberArk 保险库纳管所有 Windows 域管理员和服务账号，并配置 30 天自动轮换"
+  - "设计 CyberArk 会话隔离方案，让运维访问生产服务器时全程录屏审计"
 ---
 # Implementing Privileged Access Management with CyberArk
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use governance studies for this task
   - Help me apply governance studies to my current project
-name_zh: "治理研究"
-description_zh: >-
-  治理研究：面向中文社会科学期刊的学术投稿与评审技能，围绕治理研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "治理研究期刊匹配"
+description_zh: "判断中文治理与公共政策稿件是否适合投《治理研究》（中共浙江省委党校主办，不收版面费与审稿费）：涵盖国家治理、基层治理、数字治理与公共政策等选题偏好，摘要体例、约 1 万字以上篇幅和初审拒稿提示，并附官方投稿核对要点。"
 examples_zh:
-  - 使用治理研究处理此任务
-  - 帮我将治理研究应用到当前项目中
+  - "我这篇基层数字治理的论文适不适合投《治理研究》，选题和写法要往哪个方向靠？"
+  - "帮我按《治理研究》的摘要和结构要求检查这篇公共政策稿件"
 ---
 
 # 《治理研究》投稿（governance-studies）

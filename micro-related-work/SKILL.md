@@ -16,11 +16,10 @@ examples:
   - Use micro related work for this task
   - Help me apply micro related work to my current project
 name_zh: "MICRO 相关工作"
-description_zh: >-
-  MICRO 相关工作：面向MICRO的学术投稿与评审技能，围绕MICRO 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "构建 MICRO 论文的相关工作，扫过四大体系结构会议及期刊和产业披露，按机制结构与成本而非数字差异做区分，遵守全作者引用格式，并在引用前用 dblp 核对会议归属。"
 examples_zh:
-  - 使用MICRO 相关工作处理此任务
-  - 帮我将MICRO 相关工作应用到当前项目中
+  - "帮我用 dblp 核对 MICRO 相关工作里的会议归属和全作者引用"
+  - "我的相关工作在做数字比较，帮我改成按机制结构区分"
 ---
 
 # MICRO Related Work

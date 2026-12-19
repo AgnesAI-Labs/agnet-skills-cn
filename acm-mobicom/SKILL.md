@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acm mobicom for this task
   - Help me apply acm mobicom to my current project
-name_zh: "ACM Mobicom 技能"
-description_zh: >-
-  ACM Mobicom 技能：面向计算机科学会议的学术投稿与评审技能，围绕ACM Mobicom 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MobiCom 移动计算与无线网络会议匹配"
+description_zh: "移动计算、无线网络、边缘系统、感知与移动 AI 基础设施论文投 ACM MobiCom 是否契合？技能关注真实无线/移动约束和令人信服的部署证据，提供贡献重定位、投稿周期核查、审稿回复准备与桌拒风险。"
 examples_zh:
-  - 使用ACM Mobicom 技能处理此任务
-  - 帮我将ACM Mobicom 技能应用到当前项目中
+  - "我这篇基于边缘计算的移动感知系统适合投 MobiCom 吗？"
+  - "帮我按 MobiCom 的标准补强这篇无线网络论文的真实部署证据"
 ---
 
 # ACM MobiCom (MobiCom)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeg tables figures for this task
   - Help me apply jeg tables figures to my current project
-name_zh: "JEG 表格与图表"
-description_zh: >-
-  JEG 表格与图表：面向Journal of Economic Growth的学术投稿与评审技能，围绕JEG 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济增长杂志图表规范"
+description_zh: "《经济增长杂志》的图表涵盖增长回归表、收敛图、转移路径、校准矩、历史数据地图、稳健性表和附录诊断，要求每个图表在样本、固定效应、聚类和单位上都有清晰注释。"
 examples_zh:
-  - 使用JEG 表格与图表处理此任务
-  - 帮我将JEG 表格与图表应用到当前项目中
+  - "把这个增长收敛结果做成 JEG 规范的图表并补全注释"
+  - "这些校准矩和转移路径的输出太乱，帮我重新设计成清晰的展示结构"
 ---
 
 # Tables & Figures (jeg-tables-figures)

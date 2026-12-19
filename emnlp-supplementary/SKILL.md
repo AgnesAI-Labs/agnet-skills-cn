@@ -15,11 +15,10 @@ examples:
   - Use emnlp supplementary for this task
   - Help me apply emnlp supplementary to my current project
 name_zh: "EMNLP 补充材料"
-description_zh: >-
-  EMNLP 补充材料：面向EMNLP的学术投稿与评审技能，围绕EMNLP 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "划分 EMNLP 论文的内容页、不计页数的 Limitations 与伦理章节、附录和 ARR 补充上传：判断哪些评审必须读、哪些属提示词与完整结果表所在的附录区、哪些作为匿名代码和数据压缩包提交。"
 examples_zh:
-  - 使用EMNLP 补充材料处理此任务
-  - 帮我将EMNLP 补充材料应用到当前项目中
+  - "我的 EMNLP 论文附录塞了太多东西，帮我按 ARR 的四个层次重新分配内容"
+  - "这些完整结果表和 prompt 应该放 EMNLP 附录还是 supplementary 上传，帮我分一下"
 ---
 
 # EMNLP Supplementary

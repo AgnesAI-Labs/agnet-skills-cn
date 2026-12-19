@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of the academy of marketing science for this task
   - Help me apply journal of the academy of marketing science to my current project
-name_zh: "期刊 Academy 营销科学"
-description_zh: >-
-  期刊 Academy 营销科学：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊 Academy 营销科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMS 营销科学学会刊期刊匹配"
+description_zh: "评估营销稿件是否适合 Academy of Marketing Science 会刊 JAMS，该刊在营销战略、B2B 与关系营销方面见长，要求理论扎实且有可推广的管理启示，帮助判断选题与框定并完成投稿前复核。"
 examples_zh:
-  - 使用期刊 Academy 营销科学处理此任务
-  - 帮我将期刊 Academy 营销科学应用到当前项目中
+  - "这篇 B2B 关系营销的稿子适合投 JAMS 吗？"
+  - "投 Journal of the Academy of Marketing Science 前检查理论贡献和管理启示"
 ---
 
 # Journal of the Academy of Marketing Science (journal-of-the-academy-of-marketing-science)

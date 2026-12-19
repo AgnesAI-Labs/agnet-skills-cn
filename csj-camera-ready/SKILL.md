@@ -15,12 +15,11 @@ tags:
 examples:
   - Use csj camera ready for this task
   - Help me apply csj camera ready to my current project
-name_zh: "CSJ 终稿准备"
-description_zh: >-
-  CSJ 终稿准备：面向Computer Science Journal的学术投稿与评审技能，围绕CSJ 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机科学定稿与校样"
+description_zh: "稿件录用后按《计算机科学》流程完成清稿定稿与校样：中英文摘要和关键词终校、GB/T 7714—2015 顺序编码制参考文献、图表公式终检、版面费（第一作者为 CCF 会员享 8.5 折）、著作权协议，以及校样核对、勘误和排期沟通。"
 examples_zh:
-  - 使用CSJ 终稿准备处理此任务
-  - 帮我将CSJ 终稿准备应用到当前项目中
+  - "《计算机科学》录用通知下来了，帮我核对定稿的参考文献和图表格式"
+  - "清样回来了，帮我按校样阶段的要求逐项检查中英文摘要、作者信息和公式编号"
 ---
 
 # 《计算机科学》录用后定稿与校样

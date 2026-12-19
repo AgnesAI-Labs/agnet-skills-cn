@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prl methods for this task
   - Help me apply prl methods to my current project
-name_zh: "PRL 方法"
-description_zh: >-
-  PRL 方法：面向Physical Review Letters的学术投稿与评审技能，围绕PRL 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报方法编排"
+description_zh: "决定 Physical Review Letters（PRL）稿件哪些方法细节留在正文、哪些移入补充材料：正文方法只需让同行物理学家相信核心结论，完整复现细节放到 SM，避免 Letter 写成长文。技能按信任最小原则拆分装置、样本与推导细节，不设计图表，也不运行分析。"
 examples_zh:
-  - 使用PRL 方法处理此任务
-  - 帮我将PRL 方法应用到当前项目中
+  - "我的 PRL 方法部分写了好几段装置和样本细节，帮我区分哪些必须留正文、哪些进补充材料"
+  - "帮我把这段推导按物理评论快报的原则压缩，把证明步骤移到 SM"
 ---
 
 # PRL Methods (prl-methods)

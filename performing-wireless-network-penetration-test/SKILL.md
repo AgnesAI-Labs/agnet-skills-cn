@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing wireless network penetration test for this task
   - Help me apply performing wireless network penetration test to my current project
-name_zh: "执行无线网络渗透测试"
-description_zh: >-
-  执行无线网络渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WiFi 无线网络渗透测试"
+description_zh: "完整开展无线网络渗透测试，评估 WPA2-PSK、WPA2-Enterprise、WPA3-SAE 加密与认证，捕获握手破解密钥，检测流氓 AP 和客户端隔离情况并验证无线分段，也覆盖蓝牙与门户认证场景。"
 examples_zh:
-  - 使用执行无线网络渗透测试处理此任务
-  - 帮我将执行无线网络渗透测试应用到当前项目中
+  - "对办公楼的 WiFi 做一次全面渗透测试，包括握手抓包和流氓 AP 检测"
+  - "这个企业无线用的是 WPA2-Enterprise，帮我评估认证机制和客户端隔离配置"
 ---
 
 # Performing Wireless Network Penetration Test

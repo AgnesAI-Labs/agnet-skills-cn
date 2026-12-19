@@ -14,12 +14,11 @@ tags:
 examples:
   - Use apsr rebuttal for this task
   - Help me apply apsr rebuttal to my current project
-name_zh: "APSR 审稿回复"
-description_zh: >-
-  APSR 审稿回复：面向American Political Science Review的学术投稿与评审技能，围绕APSR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学评论审稿回复"
+description_zh: "针对《美国政治学评论》的修回（R&R）决定起草回复信：APSR 的修回取决于编辑裁量且需几乎所有审稿人支持，因此要逐条引用并回应每位审稿人、把编辑信当评分标准、化解审稿人之间的分歧。"
 examples_zh:
-  - 使用APSR 审稿回复处理此任务
-  - 帮我将APSR 审稿回复应用到当前项目中
+  - "APSR 给了 R&R，两位审稿人要求互相矛盾，帮我写能同时说服他们的逐条回复"
+  - "收到 APSR 的 R&R，编辑信里最看重哪几点，回复信和给编辑的说明怎么组织？"
 ---
 
 # R&R Rebuttal (apsr-rebuttal)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use cn sport journal workflow for this task
   - Help me apply cn sport journal workflow to my current project
-name_zh: "CN 体育期刊工作流"
-description_zh: >-
-  CN 体育期刊工作流：面向Chinese Sport Science Journal的学术投稿与评审技能，围绕CN 体育期刊工作流提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中文体育学期刊工作流"
+description_zh: "中文体育学期刊的投稿路由：先判断稿件的子学科、自然科学或人文社科方法形态和问题层级，在 12 本 CSSCI 体育学期刊之间比较契合度，并把只是拿体育当案例的稿件转回经管或临床期刊。"
 examples_zh:
-  - 使用CN 体育期刊工作流处理此任务
-  - 帮我将CN 体育期刊工作流应用到当前项目中
+  - "我的运动生理实验论文适合投哪本中文体育学期刊？帮我做期刊匹配"
+  - "这篇用体育案例研究区域经济的稿子该投体育刊还是经管刊？帮我判断"
 ---
 
 # 中文体育学期刊工作流（cn-sport-journal-workflow）

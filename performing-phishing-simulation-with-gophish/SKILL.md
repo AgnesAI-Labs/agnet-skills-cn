@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing phishing simulation with gophish for this task
   - Help me apply performing phishing simulation with gophish to my current project
-name_zh: "执行钓鱼仿真 Gophish"
-description_zh: >-
-  执行钓鱼仿真 Gophish：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GoPhish 钓鱼模拟演练"
+description_zh: "部署并运行 GoPhish 开展授权的钓鱼意识演练，涵盖管理面板配置、SMTP 发信配置、邮件模板与落地页制作、目标用户分组以及点击率和凭据提交率统计报告。"
 examples_zh:
-  - 使用执行钓鱼仿真 Gophish处理此任务
-  - 帮我将执行钓鱼仿真 Gophish应用到当前项目中
+  - "帮我们用 GoPhish 策划一次员工安全意识钓鱼演练，统计点击和提交密码的比例"
+  - "搭建 GoPhish 管理后台，创建发信配置、邮件模板和目标分组并启动活动"
 ---
 # Performing Phishing Simulation with GoPhish
 

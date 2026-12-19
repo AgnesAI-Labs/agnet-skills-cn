@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eursr research design for this task
   - Help me apply eursr research design to my current project
-name_zh: "EURSR 研究设计"
-description_zh: >-
-  EURSR 研究设计：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论研究设计"
+description_zh: "检验 ESR 稿件的设计能否支撑其主张：跨国比较、面板与事件史、多层结构以及协调调查或登记数据上的因果推断，看设计是否能识别理论机制并排除主要混淆因素。"
 examples_zh:
-  - 使用EURSR 研究设计处理此任务
-  - 帮我将EURSR 研究设计应用到当前项目中
+  - "审稿人质疑我的比较设计无法识别机制，该怎么回应？"
+  - "ESR 的跨国面板设计，抽样和识别策略要说明到什么程度？"
 ---
 
 # Research Design (eursr-research-design)

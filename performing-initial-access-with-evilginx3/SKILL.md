@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing initial access with evilginx3 for this task
   - Help me apply performing initial access with evilginx3 to my current project
-name_zh: "执行初始访问 Evilginx3"
-description_zh: >-
-  执行初始访问 Evilginx3：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "EvilGinx3 初始访问钓鱼"
+description_zh: "在授权红队行动中使用 EvilGinx3 中间人钓鱼框架搭建反向代理，捕获受害者的完整认证流程、会话 Cookie 与 MFA 令牌，演示绕过多因素认证的初始访问风险。"
 examples_zh:
-  - 使用执行初始访问 Evilginx3处理此任务
-  - 帮我将执行初始访问 Evilginx3应用到当前项目中
+  - "红队演练里用 EvilGinx3 搭一个反向代理钓鱼站点，演示如何绕过 MFA 拿到会话"
+  - "帮我部署 EvilGinx3 并配置好针对 Microsoft 登录页的钓鱼链接"
 ---
 # Performing Initial Access with EvilGinx3
 

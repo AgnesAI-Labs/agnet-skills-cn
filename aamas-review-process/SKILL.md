@@ -16,11 +16,10 @@ examples:
   - Use aamas review process for this task
   - Help me apply aamas review process to my current project
 name_zh: "AAMAS 审稿流程"
-description_zh: >-
-  AAMAS 审稿流程：面向AAMAS的学术投稿与评审技能，围绕AAMAS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 AAMAS 的评审机制：OpenReview 放审、针对初评的双盲审稿回复、区域主席讨论、博弈论/MARL/系统混合审稿人池、评审与决定的公开，以及录用标准如何权衡交互贡献。"
 examples_zh:
-  - 使用AAMAS 审稿流程处理此任务
-  - 帮我将AAMAS 审稿流程应用到当前项目中
+  - "AAMAS 的双盲 rebuttal 阶段能改论文吗？我想先了解评审流程"
+  - "AAMAS 评审和决定之后会公开吗，投稿前要注意什么？"
 ---
 
 # AAMAS Review Process

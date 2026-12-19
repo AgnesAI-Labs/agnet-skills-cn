@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jm topic selection for this task
   - Help me apply jm topic selection to my current project
-name_zh: "JM 选题定位"
-description_zh: >-
-  JM 选题定位：面向Journal of Marketing的学术投稿与评审技能，围绕JM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志选题定位"
+description_zh: "判断研究问题是否实质、具有管理和社会相关性并契合 JM，而非 JMR、Marketing Science 或 JCR，同时识别新情境复制风险。"
 examples_zh:
-  - 使用JM 选题定位处理此任务
-  - 帮我将JM 选题定位应用到当前项目中
+  - "这个消费者行为题目是投 JM 还是 JCR，帮我做匹配度评估"
+  - "帮我把这个管理者难题收成一个 JM 会认可的实质性研究问题"
 ---
 
 # Substantive Topic Selection (jm-topic-selection)

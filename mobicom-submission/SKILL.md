@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobicom submission for this task
   - Help me apply mobicom submission to my current project
-name_zh: "Mobicom 投稿"
-description_zh: >-
-  Mobicom 投稿：面向MobiCom的学术投稿与评审技能，围绕Mobicom 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 投稿检查"
+description_zh: "MobiCom 上传前的最终审计：确认当届 HotCRP 站点与轮次、按 AoE 标注的截稿时刻、双栏 12 页上限、摘要注册前置步骤，以及包括无线测试床身份在内的双盲排查。"
 examples_zh:
-  - 使用Mobicom 投稿处理此任务
-  - 帮我将Mobicom 投稿应用到当前项目中
+  - "MobiCom 投稿前帮我按 checklist 核对 HotCRP 轮次、12 页上限和摘要注册"
+  - "帮我扫一遍这篇 MobiCom 稿件的双盲漏洞，尤其是测试床和固件型号会不会暴露身份"
 ---
 
 # MobiCom Submission

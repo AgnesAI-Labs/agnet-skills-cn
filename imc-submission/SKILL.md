@@ -14,12 +14,11 @@ tags:
 examples:
   - Use imc submission for this task
   - Help me apply imc submission to my current project
-name_zh: "IMC 投稿"
-description_zh: >-
-  IMC 投稿：面向IMC的学术投稿与评审技能，围绕IMC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMC 投稿检查"
+description_zh: "对 ACM IMC 投稿做 HotCRP 提交前审计：论文注册步骤、acmart 模板与 BBL 上传、全文和短文页数限制、含观测点细节的双盲匿名、必备的 Ethics 章节和 artifact-availability 声明，以及 AoE 截止前的桌拒排查。"
 examples_zh:
-  - 使用IMC 投稿处理此任务
-  - 帮我将IMC 投稿应用到当前项目中
+  - "帮我按 IMC 的 acmart 要求检查这篇投稿的页数、伦理声明和匿名是否合规"
+  - "IMC 投稿的 artifact-availability 声明和双盲观测点细节该怎么处理？"
 ---
 
 # IMC Submission

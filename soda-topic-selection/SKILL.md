@@ -16,11 +16,10 @@ examples:
   - Use soda topic selection for this task
   - Help me apply soda topic selection to my current project
 name_zh: "SODA 选题定位"
-description_zh: >-
-  SODA 选题定位：面向SODA的学术投稿与评审技能，围绕SODA 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "衡量一项结果是否适合投 SODA：以具体算法问题、数据结构与离散数学的定量推进为准绳，并据此与 STOC/FOCS、ESA、ICALP、ITCS、SOSA、ALENEX、SoCG 及期刊比较分流。"
 examples_zh:
-  - 使用SODA 选题定位处理此任务
-  - 帮我将SODA 选题定位应用到当前项目中
+  - "这个算法结果该投 SODA 还是 STOC 或 FOCS"
+  - "帮我判断我的数据结构论文是不是 SODA 偏好的题目"
 ---
 
 # SODA Topic Selection

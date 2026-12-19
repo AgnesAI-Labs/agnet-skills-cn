@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prai writing style for this task
   - Help me apply prai writing style to my current project
-name_zh: "PRAI 写作风格"
-description_zh: >-
-  PRAI 写作风格：面向Pattern Recognition and Artificial Intelligence的学术投稿与评审技能，围绕PRAI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "模式识别与人工智能写作规范"
+description_zh: "按《模式识别与人工智能》（PR&AI）体例撰写和打磨中文长文：报道性中文摘要约 200 字与英文摘要约 200 词的四要素、3~5 个中英文关键词、TP 中图分类号、作者简介与基金项目、GB/T 7714 参考文献及中文文献英文对照、法定量符号，以及问题→现状不足→贡献→证据→意义的首页范式和算法图表规范。"
 examples_zh:
-  - 使用PRAI 写作风格处理此任务
-  - 帮我将PRAI 写作风格应用到当前项目中
+  - "帮我按《模式识别与人工智能》的体例改写摘要和关键词，并补上英文摘要"
+  - "这篇中文 AI 论文的公式和算法描述不够规范，帮我按 PR&AI 写作规范校一遍"
 ---
 
 # 《模式识别与人工智能》中文长文写作规范

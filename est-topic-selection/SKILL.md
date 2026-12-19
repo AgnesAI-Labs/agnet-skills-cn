@@ -15,12 +15,11 @@ tags:
 examples:
   - Use est topic selection for this task
   - Help me apply est topic selection to my current project
-name_zh: "EST 选题定位"
-description_zh: >-
-  EST 选题定位：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境科学与技术选题定位"
+description_zh: "判断研究问题是否适合投 ES&T 以及应选哪种文章类型。该刊偏好具有明确环境意义和引领方向的工作而非增量实验室结果，此技能帮助你提前检验「对环境有什么价值」。"
 examples_zh:
-  - 使用EST 选题定位处理此任务
-  - 帮我将EST 选题定位应用到当前项目中
+  - "我这个新材料表征结果能投 ES&T 吗，还是更适合专业期刊？"
+  - "怎么把现在这个选题提炼成 ES&T 看重的重要环境问题？"
 ---
 
 # Topic Selection & Fit (est-topic-selection)

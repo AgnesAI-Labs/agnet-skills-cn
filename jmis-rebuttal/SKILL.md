@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmis rebuttal for this task
   - Help me apply jmis rebuttal to my current project
-name_zh: "JMIS 审稿回复"
-description_zh: >-
-  JMIS 审稿回复：面向Journal of Management Information Systems的学术投稿与评审技能，围绕JMIS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理信息系统杂志审稿回复"
+description_zh: "规划并起草《管理信息系统杂志》（JMIS）大修或小修决定的回复信：逐条回应主编、副编辑和双盲审稿人关于识别、测量、贡献与稳健性的关切，并指向修改稿中的具体位置。"
 examples_zh:
-  - 使用JMIS 审稿回复处理此任务
-  - 帮我将JMIS 审稿回复应用到当前项目中
+  - "收到 JMIS 大修，副编辑和审稿人对识别策略意见不一，帮我规划回复策略"
+  - "把这轮 JMIS 审稿意见整理成逐条回复信，每一条标出修改稿位置"
 ---
 
 # Rebuttal Strategy (jmis-rebuttal)

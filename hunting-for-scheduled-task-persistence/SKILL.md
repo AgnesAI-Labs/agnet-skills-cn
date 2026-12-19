@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for scheduled task persistence for this task
   - Help me apply hunting for scheduled task persistence to my current project
-name_zh: "排查计划 TASK 持久化"
-description_zh: >-
-  排查计划 TASK 持久化：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "计划任务持久化狩猎"
+description_zh: "面向 Windows 计划任务持久化（T1053）的假设驱动威胁狩猎，指导对事件 ID 4698 等任务创建事件、可疑任务动作与异常调度模式的 SIEM/EDR 查询。"
 examples_zh:
-  - 使用排查计划 TASK 持久化处理此任务
-  - 帮我将排查计划 TASK 持久化应用到当前项目中
+  - "按假设写几条 Splunk 查询，从 4698 事件里找执行 powershell 或指向临时目录的计划任务"
+  - "排查 schtasks.exe 和 at.exe 创建的计划任务，重点看非工作时间触发和伪装成系统任务名的条目"
 ---
 
 # Hunting For Scheduled Task Persistence

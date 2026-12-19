@@ -19,12 +19,11 @@ tags:
 examples:
   - Use ieee international symposium on high performance computer architecture for this task
   - Help me apply ieee international symposium on high performance computer architecture to my current project
-name_zh: "IEEE 国际研讨会高性能计算机建筑"
-description_zh: >-
-  IEEE 国际研讨会高性能计算机建筑：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际研讨会高性能计算机建筑提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "HPCA 投稿适配"
+description_zh: "评估计算机体系结构论文与 IEEE 高性能计算机体系结构国际研讨会（HPCA）的匹配度，关注高性能架构、加速器、存储系统和数据中心硬件，强调性能、能效和经过验证的设计权衡。"
 examples_zh:
-  - 使用IEEE 国际研讨会高性能计算机建筑处理此任务
-  - 帮我将IEEE 国际研讨会高性能计算机建筑应用到当前项目中
+  - "我的数据中心内存架构论文适合投 HPCA 吗？"
+  - "按 HPCA 的要求检查我的性能与能效实验"
 ---
 
 # IEEE International Symposium on High-Performance Computer Architecture (HPCA)

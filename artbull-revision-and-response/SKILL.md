@@ -15,12 +15,11 @@ tags:
 examples:
   - Use artbull revision and response for this task
   - Help me apply artbull revision and response to my current project
-name_zh: "Artbull 修订与回复"
-description_zh: >-
-  Artbull 修订与回复：面向THE ART Bulletin的学术投稿与评审技能，围绕Artbull 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "艺术通报修订与审稿回复"
+description_zh: "在《艺术通报》收到决定后修订稿件并撰写给审稿人的回复：在不削弱艺术史贡献的前提下争取每位审稿人，同时维持双盲匿名并让新增图版的图像与版权计划跟上。"
 examples_zh:
-  - 使用Artbull 修订与回复处理此任务
-  - 帮我将Artbull 修订与回复应用到当前项目中
+  - "艺术通报给了 R&R，两位审稿人对图像证据意见不一，帮我写逐条回复并规划修订"
+  - "修订稿新增了几张图，怎么在保持双盲的同时更新图版和版权许可计划？"
 ---
 
 # Revision & Response (artbull-revision-and-response)

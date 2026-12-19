@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing passwordless authentication with fido2 for this task
   - Help me apply implementing passwordless authentication with fido2 to my current project
-name_zh: "实施 Passwordless 认证 Fido2"
-description_zh: >-
-  实施 Passwordless 认证 Fido2：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "FIDO2 无密码认证"
+description_zh: "使用安全密钥和平台认证器部署 FIDO2/WebAuthn 无密码认证，涵盖 WebAuthn API 集成、FIDO2 服务端配置、passkey 注册、生物识别认证，以及符合 NIST SP 800-63B AAL3 的密码迁移。"
 examples_zh:
-  - 使用实施 Passwordless 认证 Fido2处理此任务
-  - 帮我将实施 Passwordless 认证 Fido2应用到当前项目中
+  - "给内部系统接入 FIDO2/WebAuthn 无密码登录，支持 security key 和指纹认证"
+  - "怎么用 WebAuthn 注册 passkey 并逐步替换现有的密码登录，达到 AAL3？"
 ---
 # Implementing Passwordless Authentication with FIDO2
 

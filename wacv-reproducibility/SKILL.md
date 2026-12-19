@@ -15,11 +15,10 @@ examples:
   - Use wacv reproducibility for this task
   - Help me apply wacv reproducibility to my current project
 name_zh: "WACV 可复现性"
-description_zh: >-
-  WACV 可复现性：面向WACV的学术投稿与评审技能，围绕WACV 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "提高 WACV 论文的可复现性：为约束感知系统维护配方台账、保证基准与数据划分卫生、如实报告种子和会话、为应用主张记录设备与功耗，并在两轮 Revise-and-Resubmit 期间让复现包与论文保持同步。"
 examples_zh:
-  - 使用WACV 可复现性处理此任务
-  - 帮我将WACV 可复现性应用到当前项目中
+  - "帮我给 WACV 论文建一份复现配方台账，记录设备、功耗和随机种子"
+  - "WACV 改投第二轮后，论文和代码包有哪些地方容易不同步，帮我检查"
 ---
 
 # WACV Reproducibility

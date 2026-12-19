@@ -14,12 +14,11 @@ tags:
 examples:
   - Use itcs supplementary for this task
   - Help me apply itcs supplementary to my current project
-name_zh: "ITCS 补充材料"
-description_zh: >-
-  ITCS 补充材料：面向ITCS的学术投稿与评审技能，围绕ITCS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ITCS 附录与完整版"
+description_zh: "在 ITCS 论文正文、附录和 arXiv/ECCC/ePrint 完整版之间划分内容：评审判断论文所需的一切都必须放进投稿 PDF，不能让关键证明只留在审稿人没有义务阅读的预印本里，同时保持前 10 页的亮点窗口干净。"
 examples_zh:
-  - 使用ITCS 补充材料处理此任务
-  - 帮我将ITCS 补充材料应用到当前项目中
+  - "ITCS 的完整证明该放正文、附录还是 arXiv 完整版？帮我划分"
+  - "前 10 页要留给概念贡献，那证明细节放到哪里才符合 ITCS 的评审要求？"
 ---
 
 # ITCS Supplementary

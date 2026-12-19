@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eursr review process for this task
   - Help me apply eursr review process to my current project
-name_zh: "EURSR 审稿流程"
-description_zh: >-
-  EURSR 审稿流程：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论审稿流程"
+description_zh: "解释 ESR 如何评审稿件：双盲评审、比较定量取向审稿人看重什么、决定类别与伦理规则（匿名、禁止一稿多投），帮助投稿前预演审稿意见并设定预期。"
 examples_zh:
-  - 使用EURSR 审稿流程处理此任务
-  - 帮我将EURSR 审稿流程应用到当前项目中
+  - "ESR 的评审流程和决定类别是怎样的，多久出结果？"
+  - "投稿 ESR 前怎么预演审稿人可能提的比较设计问题？"
 ---
 
 # Review Process (eursr-review-process)

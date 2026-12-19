@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ipsn artifact evaluation for this task
   - Help me apply ipsn artifact evaluation to my current project
-name_zh: "IPSN 制品评估"
-description_zh: >-
-  IPSN 制品评估：面向IPSN的学术投稿与评审技能，围绕IPSN 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IPSN 产物评估"
+description_zh: "打包信息处理传感器网络会议（IPSN）的产物以争取 ACM 徽章和 Best Research Artifact Award：面向含固件、电路板文件、数据集的软硬件混合产物，按传感系统评审最常检查的点组织可验证文档，并区分匿名评审版与带 DOI 归档的公开版。"
 examples_zh:
-  - 使用IPSN 制品评估处理此任务
-  - 帮我将IPSN 制品评估应用到当前项目中
+  - "我的 IPSN 论文要把固件、板级文件和数据集整理成产物评估提交包"
+  - "IPSN 最佳研究产物奖要求什么？帮我检查匿名评审版还缺哪些材料"
 ---
 
 # IPSN Artifact Evaluation

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use geb writing style for this task
   - Help me apply geb writing style to my current project
-name_zh: "GEB 写作风格"
-description_zh: >-
-  GEB 写作风格：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为写作风格"
+description_zh: "打磨 Games and Economic Behavior 的摘要、引言与正文，让模型和结果对广泛的博弈论读者清晰可读：先讲想法和结果、证明思路不被代数淹没，并遵守 250 词摘要上限和 elsarticle 体例。"
 examples_zh:
-  - 使用GEB 写作风格处理此任务
-  - 帮我将GEB 写作风格应用到当前项目中
+  - "帮我把 GEB 的摘要控制在 250 词内并先写清模型和结果"
+  - "我的 Games and Economic Behavior 引言铺垫太长才到定理，帮我重排"
 ---
 
 # Writing Style (geb-writing-style)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use gcb review process for this task
   - Help me apply gcb review process to my current project
-name_zh: "GCB 审稿流程"
-description_zh: >-
-  GCB 审稿流程：面向Global Change Biology的学术投稿与评审技能，围绕GCB 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球变化生物学审稿流程"
+description_zh: "理解 Global Change Biology 的评审与决策方式：编辑对范围与意义的严格初筛、通常 2–3 位专家的单盲评审及各类决定，帮助投稿前预判桌面拒稿原因和审稿关注点。"
 examples_zh:
-  - 使用GCB 审稿流程处理此任务
-  - 帮我将GCB 审稿流程应用到当前项目中
+  - "GCB 桌面拒稿率很高，我的论文最容易在哪一步被编辑筛掉？"
+  - "帮我了解 Global Change Biology 的审稿流程和决定类型"
 ---
 
 # Review Process (gcb-review-process)

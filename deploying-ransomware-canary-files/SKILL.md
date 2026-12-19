@@ -15,12 +15,11 @@ tags:
 examples:
   - Use deploying ransomware canary files for this task
   - Help me apply deploying ransomware canary files to my current project
-name_zh: "部署勒索软件 Canary 文件"
-description_zh: >-
-  部署勒索软件 Canary 文件：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件金丝雀文件监控"
+description_zh: "使用 Python watchdog 库部署和监控勒索软件 canary 文件，在勒索软件常枚举的目录放置仿高价值目标的诱饵文件，对读取、修改、重命名或删除行为发送邮件、Slack 或 syslog 告警。"
 examples_zh:
-  - 使用部署勒索软件 Canary 文件处理此任务
-  - 帮我将部署勒索软件 Canary 文件应用到当前项目中
+  - "用 Python watchdog 写个金丝雀文件监控服务，文件被加密时发 Slack 和邮件告警"
+  - "在 NAS 共享盘和备份卷里放置像 Passwords.xlsx 这样的诱饵文件并监控访问"
 ---
 # Deploying Ransomware Canary Files
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hlr sources and bluebook for this task
   - Help me apply hlr sources and bluebook to my current project
-name_zh: "HLR 资料与蓝皮书"
-description_zh: >-
-  HLR 资料与蓝皮书：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR 资料与蓝皮书提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论引注与 Bluebook 规范"
+description_zh: "规范哈佛法律评论稿件的权威引注方式：处理 pinpoint cite、权威位阶判断和作为 Bluebook 共同出版方的第 22 版格式，决定引用什么以及如何给权重；不负责搭建整套脚注体系或撰写正文。"
 examples_zh:
-  - 使用HLR 资料与蓝皮书处理此任务
-  - 帮我将HLR 资料与蓝皮书应用到当前项目中
+  - "帮我把这篇 HLR 文章的判例和法条引注按 Bluebook 第 22 版统一格式"
+  - "这篇文章该多引次级文献还是判例，HLR 的权威位阶怎么排？"
 ---
 
 # Sources and Bluebook (hlr-sources-and-bluebook)

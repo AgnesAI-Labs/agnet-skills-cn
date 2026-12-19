@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ppopp experiments for this task
   - Help me apply ppopp experiments to my current project
-name_zh: "PPOPP 实验"
-description_zh: >-
-  PPOPP 实验：面向PPoPP的学术投稿与评审技能，围绕PPOPP 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 实验设计"
+description_zh: "设计或审查 PPoPP 论文的评估，同时满足并发正确性与可测扩展性两条门槛：加速曲线、强扩展与弱扩展、核心与线程扫描、NUMA 和 GPU 影响、竞争微基准加真实负载、方差与测量规范，以及诚实的强基线。"
 examples_zh:
-  - 使用PPOPP 实验处理此任务
-  - 帮我将PPOPP 实验应用到当前项目中
+  - "帮我按 PPoPP 要求设计加速比曲线和核心扫描实验，并检查基线"
+  - "PPoPP 审稿人质疑方差太大，帮我审查测量方法和预热设置"
 ---
 
 # PPoPP Experiments

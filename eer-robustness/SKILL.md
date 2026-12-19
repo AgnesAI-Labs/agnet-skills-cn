@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eer robustness for this task
   - Help me apply eer robustness to my current project
-name_zh: "EER 稳健性"
-description_zh: >-
-  EER 稳健性：面向European Economic Review的学术投稿与评审技能，围绕EER 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论稳健性检验"
+description_zh: "为 European Economic Review 论文构建经得起审稿人检验的稳健性检验组合：围绕可能推翻结论的设定、样本、测量和推断变化做有针对性的压力测试并透明报告，而不是撒网式堆附录；不建立核心识别。"
 examples_zh:
-  - 使用EER 稳健性处理此任务
-  - 帮我将EER 稳健性应用到当前项目中
+  - "帮我给这篇 EER 论文设计一套有针对性的稳健性检验，回应审稿人对样本选择的质疑"
+  - "我的 European Economic Review 结果担心聚类和多重检验问题，该补哪些检验？"
 ---
 
 # Robustness & Sensitivity (eer-robustness)

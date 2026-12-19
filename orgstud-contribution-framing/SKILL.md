@@ -15,12 +15,11 @@ tags:
 examples:
   - Use orgstud contribution framing for this task
   - Help me apply orgstud contribution framing to my current project
-name_zh: "Orgstud 贡献定位"
-description_zh: >-
-  Orgstud 贡献定位：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究贡献凝练"
+description_zh: "提炼 Organization Studies 稿件的理论贡献：把它压缩成一句话，并改写承载它的引言和讨论表述。该刊要求贡献是可被其他学者取用的理论动作（新机制、再概念化构念、过程模型、化解张力或边界条件），而非单纯发现；技能帮助把“我们发现 X”升级为理论推进。"
 examples_zh:
-  - 使用Orgstud 贡献定位处理此任务
-  - 帮我将Orgstud 贡献定位应用到当前项目中
+  - "我的 Organization Studies 稿子只会罗列发现，帮我把贡献凝练成一句话理论推进"
+  - "审稿人说我的贡献太增量，按 Organization Studies 的标准该怎么重新框定？"
 ---
 
 # Contribution Framing (orgstud-contribution-framing)

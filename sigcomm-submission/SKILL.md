@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigcomm submission for this task
   - Help me apply sigcomm submission to my current project
-name_zh: "Sigcomm 投稿"
-description_zh: >-
-  Sigcomm 投稿：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 投稿检查"
+description_zh: "对 ACM SIGCOMM 投稿做上传前审核，核对2月单一截稿、含图表12页单倍行距上限、200词摘要、作者块页数、双盲匿名与 acmart 格式，以及轨道、伦理、审稿义务和 ORCID 等表单字段。"
 examples_zh:
-  - 使用Sigcomm 投稿处理此任务
-  - 帮我将Sigcomm 投稿应用到当前项目中
+  - "提交前帮我审核 SIGCOMM 投稿的页数、匿名和 HotCRP 表单"
+  - "核对 SIGCOMM 的200词摘要、作者页数和相互审稿人确认"
 ---
 
 # SIGCOMM Submission

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use benchmarking kubernetes with kube bench for this task
   - Help me apply benchmarking kubernetes with kube bench to my current project
-name_zh: "基准测试 Kubernetes KUBE 基准"
-description_zh: >-
-  基准测试 Kubernetes KUBE 基准：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "kube-bench Kubernetes 合规检测"
+description_zh: "以 Job、DaemonSet 或独立二进制方式安装运行 kube-bench 对照 CIS Kubernetes Benchmark 检查集群，选择正确的基准版本和目标（控制面、etcd、kubelet、工作节点），输出 JSON 或 JUnit 结果接入流水线并排查被跳过或误判的检查项。"
 examples_zh:
-  - 使用基准测试 Kubernetes KUBE 基准处理此任务
-  - 帮我将基准测试 Kubernetes KUBE 基准应用到当前项目中
+  - "把 kube-bench 以 DaemonSet 部署到集群，对控制面和 kubelet 跑 CIS 检查并导出 JSON"
+  - "kube-bench 里 etcd 相关检查全被跳过了，帮我排查基准版本和 targets 配置"
 ---
 # Benchmarking Kubernetes with kube-bench
 

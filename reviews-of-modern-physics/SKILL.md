@@ -15,12 +15,11 @@ tags:
 examples:
   - Use reviews of modern physics for this task
   - Help me apply reviews of modern physics to my current project
-name_zh: "评论现代物理"
-description_zh: >-
-  评论现代物理：面向英文学术期刊的学术投稿与评审技能，围绕评论现代物理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "现代物理评论期刊匹配"
+description_zh: "判断物理学综述稿件是否契合《现代物理评论》（RMP，APS 旗舰综述刊）：该刊以邀稿的权威 Colloquia 和 Reviews 为主，梳理成熟子领域与新兴范式，不接受原创研究。"
 examples_zh:
-  - 使用评论现代物理处理此任务
-  - 帮我将评论现代物理应用到当前项目中
+  - "这篇凝聚态物理综述有没有可能投 Reviews of Modern Physics？"
+  - "帮我判断这份物理综述提案是否符合 RMP 的邀稿和体例要求"
 ---
 
 # Reviews of Modern Physics (reviews-of-modern-physics)

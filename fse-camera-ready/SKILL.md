@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fse camera ready for this task
   - Help me apply fse camera ready to my current project
-name_zh: "FSE 终稿准备"
-description_zh: >-
-  FSE 终稿准备：面向FSE的学术投稿与评审技能，围绕FSE 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 最终版准备"
+description_zh: "准备 ESEC/FSE 录用论文的 PACMSE 最终版：恢复作者与致谢完成去匿名、套用 ACM Primary Article Template 和 PACMSE 期刊元数据，整合审稿要求但不扩大范围，并永久化数据可用性链接与衔接 artifact 徽章。"
 examples_zh:
-  - 使用FSE 终稿准备处理此任务
-  - 帮我将FSE 终稿准备应用到当前项目中
+  - "FSE 论文录用了，帮我检查 PACMSE camera-ready 的去匿名和 ACM 模板要求"
+  - "FSE 最终版要补 DOI、ORCID、CCS 概念并把数据链接永久化，怎么弄？"
 ---
 
 # FSE Camera Ready

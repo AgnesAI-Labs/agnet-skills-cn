@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing dns logs for exfiltration for this task
   - Help me apply analyzing dns logs for exfiltration to my current project
-name_zh: "分析 DNS 日志外泄"
-description_zh: >-
-  分析 DNS 日志外泄：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DNS 日志外泄检测"
+description_zh: "分析 DNS 查询日志，通过信息熵、查询量异常和子域名长度检测 DNS 隧道、DGA 域名通信等隐蔽 C2 信道；当 SOC 怀疑有人利用 DNS 绕过防火墙或代理窃取数据时使用，可在 SIEM 中落地检测规则。"
 examples_zh:
-  - 使用分析 DNS 日志外泄处理此任务
-  - 帮我将分析 DNS 日志外泄应用到当前项目中
+  - "排查这几台主机的 DNS 日志有没有隧道外传，重点关注超长子域名"
+  - "在 Splunk 里写条规则检测 DGA 域名和异常 DNS 查询量"
 ---
 # Analyzing DNS Logs for Exfiltration
 

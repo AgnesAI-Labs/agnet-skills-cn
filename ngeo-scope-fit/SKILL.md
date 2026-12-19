@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ngeo scope fit for this task
   - Help me apply ngeo scope fit to my current project
-name_zh: "NGEO SCOPE 契合"
-description_zh: >-
-  NGEO SCOPE 契合：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO SCOPE 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》范围匹配"
+description_zh: "判断地球科学成果能否通过 Nature Geoscience 的“广泛兴趣加跨学科地球系统”双门槛，还是更适合 JGR、GRL 或 Communications Earth & Environment 等社区期刊。技能用两条测试做选刊诊断，适合动笔做图前先定去向。"
 examples_zh:
-  - 使用NGEO SCOPE 契合处理此任务
-  - 帮我将NGEO SCOPE 契合应用到当前项目中
+  - "我的火山学研究有没有达到 Nature Geoscience 的广泛兴趣门槛，还是投 JGR？"
+  - "帮我判断这项纯模型的地球科学成果够不够 Nature Geoscience 的范围要求"
 ---
 
 # Nature Geoscience Scope Fit (ngeo-scope-fit)

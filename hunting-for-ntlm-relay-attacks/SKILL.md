@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for ntlm relay attacks for this task
   - Help me apply hunting for ntlm relay attacks to my current project
-name_zh: "排查 NTLM RELAY 攻击"
-description_zh: >-
-  排查 NTLM RELAY 攻击：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NTLM 中继攻击检测"
+description_zh: "分析 Windows 事件 ID 4624 的 type 3 网络登录与 NTLMSSP 认证，识别 WorkstationName 与源 IP 不匹配、Responder/LLMNR 投毒特征、SMB 签名缺失及异常跨域认证模式，以检测 NTLM 中继与强制认证攻击（MITRE T1557.001）。"
 examples_zh:
-  - 使用排查 NTLM RELAY 攻击处理此任务
-  - 帮我将排查 NTLM RELAY 攻击应用到当前项目中
+  - "在 4624 type 3 日志里找 WorkstationName 和来源 IP 不一致的 NTLM 登录，判断有没有中继"
+  - "审计域内主机的 SMB 签名配置，并排查针对 Responder 和 ntlmrelayx 的中继迹象"
 ---
 
 # Hunting for NTLM Relay Attacks

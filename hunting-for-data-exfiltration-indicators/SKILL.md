@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for data exfiltration indicators for this task
   - Help me apply hunting for data exfiltration indicators to my current project
-name_zh: "排查数据外泄指标"
-description_zh: >-
-  排查数据外泄指标：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "数据外传迹象狩猎"
+description_zh: "分析 Zeek 与 Suricata 网络遥测，寻找异常数据流、大流量或高频 TXT 查询的 DNS 隧道、上传个人云存储和加密通道滥用等数据外传迹象，并与目的域名威胁情报关联。"
 examples_zh:
-  - 使用排查数据外泄指标处理此任务
-  - 帮我将排查数据外泄指标应用到当前项目中
+  - "检查 Zeek dns.log 里有没有大量 TXT 查询指向同一个域名，判断是不是 DNS 隧道外传"
+  - "分析近一周的 Suricata 日志，找出异常大数据量上传到个人网盘的主机"
 ---
 
 # Hunting for Data Exfiltration Indicators

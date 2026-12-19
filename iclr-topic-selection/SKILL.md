@@ -16,11 +16,10 @@ examples:
   - Use iclr topic selection for this task
   - Help me apply iclr topic selection to my current project
 name_zh: "ICLR 选题定位"
-description_zh: >-
-  ICLR 选题定位：面向ICLR的学术投稿与评审技能，围绕ICLR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否适合投 ICLR、是否需要改写成表示学习叙事，或分流到 NeurIPS、ICML、AAAI、AISTATS、ACL、CVPR、KDD 等会议：在项目缺少清晰表示学习洞见、应用成果需要学习贡献才契合时给出取舍建议。"
 examples_zh:
-  - 使用ICLR 选题定位处理此任务
-  - 帮我将ICLR 选题定位应用到当前项目中
+  - "我这个偏应用的模型工作适不适合投 ICLR，还是应该改投别的会议？"
+  - "帮我把项目重新定位成符合 ICLR 口味的表示学习贡献"
 ---
 
 # ICLR Topic Selection

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use itcs author response for this task
   - Help me apply itcs author response to my current project
-name_zh: "ITCS 作者回复"
-description_zh: >-
-  ITCS 作者回复：面向ITCS的学术投稿与评审技能，围绕ITCS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ITCS 审稿应对"
+description_zh: "围绕 ITCS 没有反驳和作者回复阶段的现实制定策略：在投稿里预先堵住审稿人可能的质疑，录用后在最终版窗口处理修改，被拒后则改投其他会议并复用审稿意见；ITCS 也没有大修和修改再投。"
 examples_zh:
-  - 使用ITCS 作者回复处理此任务
-  - 帮我将ITCS 作者回复应用到当前项目中
+  - "ITCS 没有反驳环节，帮我在投稿前把审稿人可能质疑的点提前写进引言和证明"
+  - "ITCS 被拒了，帮我整理审稿意见并规划改投 STOC 时的修改重点"
 ---
 
 # ITCS Author Response

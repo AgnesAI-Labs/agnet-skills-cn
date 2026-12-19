@@ -15,12 +15,11 @@ tags:
 examples:
   - Use anmath cover letter for this task
   - Help me apply anmath cover letter to my current project
-name_zh: "Anmath 投稿信"
-description_zh: >-
-  Anmath 投稿信：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath 投稿信提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊投稿信"
+description_zh: "为 Annals of Mathematics 投稿起草给编辑的简短投稿信，凝练主结果、意义、与期刊范围的契合以及任何优先权或重叠披露；动笔前提醒核对官方页面是否要求投稿信及形式。"
 examples_zh:
-  - 使用Anmath 投稿信处理此任务
-  - 帮我将Anmath 投稿信应用到当前项目中
+  - "帮我把这篇 Annals of Mathematics 论文的主要结果和意义写成简短的编辑投稿信"
+  - "我的论文已在 arXiv 预印，投稿信里该怎么披露优先权和重叠情况"
 ---
 
 # Cover Letter to the Editors (anmath-cover-letter)

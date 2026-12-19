@@ -14,12 +14,11 @@ tags:
 examples:
   - Use implementing secret scanning with gitleaks for this task
   - Help me apply implementing secret scanning with gitleaks to my current project
-name_zh: "实施密钥扫描 Gitleaks"
-description_zh: >-
-  实施密钥扫描 Gitleaks：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Gitleaks 仓库密钥扫描"
+description_zh: "用 Gitleaks 检测并阻止提交到 Git 仓库的 API 密钥、密码、令牌和私钥，配置 pre-commit 钩子与 CI/CD 扫描、编写组织自定义规则、管理历史仓库基线，并处理已泄露凭据的轮换与修复流程。"
 examples_zh:
-  - 使用实施密钥扫描 Gitleaks处理此任务
-  - 帮我将实施密钥扫描 Gitleaks应用到当前项目中
+  - "用 Gitleaks 扫一遍仓库历史里有没有泄漏的 AWS Key"
+  - "给项目加一个 Gitleaks pre-commit 钩子，再写条自定义规则检查内部 token 格式"
 ---
 
 # Implementing Secret Scanning with Gitleaks

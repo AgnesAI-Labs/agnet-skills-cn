@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing saml sso with okta for this task
   - Help me apply implementing saml sso with okta to my current project
-name_zh: "实施 SAML SSO Okta"
-description_zh: >-
-  实施 SAML SSO Okta：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Okta SAML 单点登录配置"
+description_zh: "以 Okta 作为身份提供商配置 SAML 2.0 单点登录，覆盖 SP 发起与 IdP 发起的认证流程、属性映射与断言加密、SHA-256 签名强制、证书轮换以及单点登出（SLO），并可用 SAML tracer 排查断言交互。"
 examples_zh:
-  - 使用实施 SAML SSO Okta处理此任务
-  - 帮我将实施 SAML SSO Okta应用到当前项目中
+  - "帮我把内部应用接到 Okta SAML SSO，配好 SP 和 IdP 发起的流程"
+  - "用 SAML tracer 排查 Okta 登录后属性映射为什么不对"
 ---
 # Implementing SAML SSO with Okta
 

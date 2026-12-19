@@ -14,12 +14,11 @@ tags:
 examples:
   - Use performing directory traversal testing for this task
   - Help me apply performing directory traversal testing to my current project
-name_zh: "执行目录 Traversal 测试"
-description_zh: >-
-  执行目录 Traversal 测试：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "目录遍历测试"
+description_zh: "测试 Web 应用的文件下载、查看与包含功能是否存在路径遍历及本地/远程文件包含漏洞，结合编码变形和过滤器绕过技巧，使用 ffuf、dotdotpwn 自动发现并读取高价值文件或实现代码执行。"
 examples_zh:
-  - 使用执行目录 Traversal 测试处理此任务
-  - 帮我将执行目录 Traversal 测试应用到当前项目中
+  - "这个下载接口的 filename 参数怀疑有路径遍历，帮我测一下能不能读到 /etc/passwd"
+  - "用 ffuf 和 dotdotpwn 对文件包含点做自动化遍历测试"
 ---
 
 # Performing Directory Traversal Testing

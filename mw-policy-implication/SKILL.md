@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mw policy implication for this task
   - Help me apply mw policy implication to my current project
-name_zh: "MW 政策启示"
-description_zh: >-
-  MW 政策启示：面向Journal of Management World的学术投稿与评审技能，围绕MW 政策启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界政策启示"
+description_zh: "把《管理世界》稿件的实证与异质性证据翻译成分层政策建议：按短期、中期、长期和微观、中观、宏观两个维度展开，每条点名具体部门、给出可执行动作，并对应本文的实证发现，避免空洞表态。"
 examples_zh:
-  - 使用MW 政策启示处理此任务
-  - 帮我将MW 政策启示应用到当前项目中
+  - "文末政策建议只写了建议政府重视，按《管理世界》的要求怎么改？"
+  - "帮我按时间层和层级层把政策启示写成三条，每条都要挂钩实证结果"
 ---
 
 # 政策启示（mw-policy-implication）

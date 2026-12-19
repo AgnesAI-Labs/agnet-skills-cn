@@ -15,12 +15,11 @@ tags:
 examples:
   - Use emnlp author response for this task
   - Help me apply emnlp author response to my current project
-name_zh: "EMNLP 作者回复"
-description_zh: >-
-  EMNLP 作者回复：面向EMNLP的学术投稿与评审技能，围绕EMNLP 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EMNLP 审稿回复"
+description_zh: "在 ACL Rolling Review 讨论窗口为 EMNLP 起草作者回复：按 soundness 与 excitement 两类评分威胁分诊审稿意见，判断评审中期能补哪些证据，保持匿名，并兼顾编辑的 meta-review 与后续 SAC 的阅读。"
 examples_zh:
-  - 使用EMNLP 作者回复处理此任务
-  - 帮我将EMNLP 作者回复应用到当前项目中
+  - "ARR 的审稿意见下来了，帮我按 soundness 和 excitement 分类起草 EMNLP 作者回复"
+  - "审稿人说基线调参不公平，我能在 ARR 回复期补实验吗？帮我写回复段"
 ---
 
 # EMNLP Author Response

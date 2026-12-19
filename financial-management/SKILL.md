@@ -14,12 +14,11 @@ tags:
 examples:
   - Use financial management for this task
   - Help me apply financial management to my current project
-name_zh: "金融管理"
-description_zh: >-
-  金融管理：面向英文社会科学期刊的学术投稿与评审技能，围绕金融管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理期刊匹配"
+description_zh: "瞄准 FMA 旗舰季刊 Financial Management 时，判断应用公司金融稿件是否契合：解读该刊重视实践相关性的定位、方法和证据要求、行文体例与官方投稿核查要点，并列出高频拒稿原因。"
 examples_zh:
-  - 使用金融管理处理此任务
-  - 帮我将金融管理应用到当前项目中
+  - "我这篇公司治理与股利政策的实证论文适合投 Financial Management 吗？"
+  - "对照 Financial Management 的偏好检查论文的贡献和实践意义"
 ---
 
 # Financial Management (financial-management)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aaai camera ready for this task
   - Help me apply aaai camera ready to my current project
-name_zh: "AAAI 终稿准备"
-description_zh: >-
-  AAAI 终稿准备：面向AAAI的学术投稿与评审技能，围绕AAAI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI 最终版准备"
+description_zh: "帮助已录用的 AAAI 论文准备最终版源文件：会议论文集页数与双栏模板合规、版权转让、购买额外技术页、去除匿名、作者注册与口头/海报报告，以及最终公开产物发布。"
 examples_zh:
-  - 使用AAAI 终稿准备处理此任务
-  - 帮我将AAAI 终稿准备应用到当前项目中
+  - "我的 AAAI 论文录用了，帮我检查 camera-ready 的 LaTeX 源文件和页数是否符合要求"
+  - "AAAI 最终版要不要把致谢和作者信息补回来，版权转让流程怎么走？"
 ---
 
 # AAAI Camera Ready

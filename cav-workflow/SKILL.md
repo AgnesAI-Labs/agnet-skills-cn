@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cav workflow for this task
   - Help me apply cav workflow to my current project
-name_zh: "CAV 工作流程"
-description_zh: >-
-  CAV 工作流程：面向CAV的学术投稿与评审技能，围绕CAV 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CAV 投稿流程"
+description_zh: "为 CAV 项目做从选刊选类、投稿、两阶段评审与 early reject/审稿回复、AEC artifact 评估到 LNCS 开放获取终版的时间线规划，为验证工具论文给出倒排节点并如实考虑一年一次的截止周期。"
 examples_zh:
-  - 使用CAV 工作流程处理此任务
-  - 帮我将CAV 工作流程应用到当前项目中
+  - "帮我从 CAV 的 AoE 截止日期倒排整个投稿和 artifact 评估时间线"
+  - "CAV 一年只有一次截止，验证工具论文的完整流程节点有哪些？"
 ---
 
 # CAV Workflow

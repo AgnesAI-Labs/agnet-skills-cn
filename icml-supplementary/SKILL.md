@@ -15,11 +15,10 @@ examples:
   - Use icml supplementary for this task
   - Help me apply icml supplementary to my current project
 name_zh: "ICML 补充材料"
-description_zh: >-
-  ICML 补充材料：面向ICML的学术投稿与评审技能，围绕ICML 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 ICML 材料如何放置：哪些留在 8 页正文，哪些放同一 PDF 的附录、补充手稿、代码数据附件、匿名同期投稿 PDF 或公开的最终版产物；因为审稿人可选择是否查看补充材料，关键评估内容应留在正文。"
 examples_zh:
-  - 使用ICML 补充材料处理此任务
-  - 帮我将ICML 补充材料应用到当前项目中
+  - "ICML 允许同一 PDF 放无限附录，我的证明和扩展实验该怎么在正文和附录间分配？"
+  - "帮我把 ICML 的代码补充包和同期投稿 PDF 整理成符合匿名要求的附件"
 ---
 
 # ICML Supplementary

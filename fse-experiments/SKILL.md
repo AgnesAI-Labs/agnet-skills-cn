@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fse experiments for this task
   - Help me apply fse experiments to my current project
-name_zh: "FSE 实验"
-description_zh: >-
-  FSE 实验：面向FSE的学术投稿与评审技能，围绕FSE 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 实验设计"
+description_zh: "设计或审计 ESEC/FSE 的实证评估，要求证据与主张形态相称：真实项目系统、公平基线、软件工程统计与效应量、定性与混合方法严谨性、防数据污染的 LLM 消融，以及挖掘研究的可追溯性。"
 examples_zh:
-  - 使用FSE 实验处理此任务
-  - 帮我将FSE 实验应用到当前项目中
+  - "帮我审查这篇 FSE 投稿的实验，基线和统计是否达到软件工程实证标准？"
+  - "我的 LLM 代码生成实验可能有训练集污染，FSE 审稿人会怎么挑？"
 ---
 
 # FSE Experiments

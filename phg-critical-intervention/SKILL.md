@@ -15,12 +15,11 @@ tags:
 examples:
   - Use phg critical intervention for this task
   - Help me apply phg critical intervention to my current project
-name_zh: "PHG Critical Intervention 技能"
-description_zh: >-
-  PHG Critical Intervention 技能：面向Progress in Human Geography的学术投稿与评审技能，围绕PHG Critical Intervention 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人文地理学进展批判介入"
+description_zh: "在《人文地理学进展》（PiHG）综述中做出核心的批判性介入：指出既有文献忽视、误判或习以为常之处，围绕更好的解释重新排列争论，让综述具备该刊看重的批判锋芒。"
 examples_zh:
-  - 使用PHG Critical Intervention 技能处理此任务
-  - 帮我将PHG Critical Intervention 技能应用到当前项目中
+  - "帮我找出这个文献领域里未被审视的假设，作为 Progress in Human Geography 综述的批判切入点"
+  - "我的综述很全面但没说出新东西，帮我设计能重新排列这场争论的批判介入"
 ---
 
 # Critical Intervention (phg-critical-intervention)

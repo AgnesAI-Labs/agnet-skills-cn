@@ -15,12 +15,11 @@ tags:
 examples:
   - Use gcb literature positioning for this task
   - Help me apply gcb literature positioning to my current project
-name_zh: "GCB 文献定位"
-description_zh: >-
-  GCB 文献定位：面向Global Change Biology的学术投稿与评审技能，围绕GCB 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球变化生物学文献定位"
+description_zh: "把 Global Change Biology 稿件放进跨生态、生物地球化学与地球系统科学的文献中，论证其全球变化进展而非局地报告，覆盖驱动与响应两侧的研究并提出研究缺口。"
 examples_zh:
-  - 使用GCB 文献定位处理此任务
-  - 帮我将GCB 文献定位应用到当前项目中
+  - "帮我把这篇 GCB 稿件的引言定位到全球变化文献而不是只谈本地生态系统"
+  - "审稿人说我的研究只是局地观测，怎么在文献定位里突出全球变化意义？"
 ---
 
 # Literature Positioning (gcb-literature-positioning)

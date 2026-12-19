@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jleo replication package for this task
   - Help me apply jleo replication package to my current project
-name_zh: "JLEO 复现包"
-description_zh: >-
-  JLEO 复现包：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志复现包"
+description_zh: "组装 JLEO 的数据代码复现包：从法院记录、合同、立法数据、企业边界数据等一手制度数据源到每个图表的可复现路径，并说明受限数据的访问条件。"
 examples_zh:
-  - 使用JLEO 复现包处理此任务
-  - 帮我将JLEO 复现包应用到当前项目中
+  - "帮我整理 JLEO 复现包，把手工采集的法院记录编码流程和代码路径写清楚"
+  - "我们的企业合同数据有保密协议，帮我写 JLEO 复现包里的访问条款和说明"
 ---
 
 # Replication Package (jleo-replication-package)

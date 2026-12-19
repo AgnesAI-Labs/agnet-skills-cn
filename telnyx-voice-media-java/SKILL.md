@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice media java for this task
   - Help me apply telnyx voice media java to my current project
-name_zh: "Telnyx 语音媒体 Java"
-description_zh: >-
-  Telnyx 语音媒体 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音媒体播放（Java）"
+description_zh: "Java 项目集成 Telnyx 媒体接口，在呼叫中播放音频、下发 TTS 语音并录制对话，用于语音公告和通话存档。"
 examples_zh:
-  - 使用Telnyx 语音媒体 Java处理此任务
-  - 帮我将Telnyx 语音媒体 Java应用到当前项目中
+  - "Java 里怎么播放音频文件并录制通话"
+  - "用 Java SDK 给通话做 TTS 语音播报"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

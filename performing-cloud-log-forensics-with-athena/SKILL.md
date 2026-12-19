@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing cloud log forensics with athena for this task
   - Help me apply performing cloud log forensics with athena to my current project
-name_zh: "执行云日志取证 Athena"
-description_zh: >-
-  执行云日志取证 Athena：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Athena 云日志取证"
+description_zh: "用 AWS Athena 查询 CloudTrail、VPC Flow Logs、S3 访问日志和 ALB 日志，包含分区投影的 CREATE TABLE DDL 和用于检测未授权访问、数据外传、横向移动和提权的 SQL 查询，适合大规模云取证分析。"
 examples_zh:
-  - 使用执行云日志取证 Athena处理此任务
-  - 帮我将执行云日志取证 Athena应用到当前项目中
+  - "在 Athena 里建带分区投影的 CloudTrail 表并排查未授权 API 调用"
+  - "写一段 Athena SQL 分析 VPC Flow Logs 和 S3 访问日志，找出数据外传迹象"
 ---
 
 # Performing Cloud Log Forensics with AWS Athena

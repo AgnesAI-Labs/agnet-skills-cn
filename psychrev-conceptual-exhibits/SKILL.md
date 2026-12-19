@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychrev conceptual exhibits for this task
   - Help me apply psychrev conceptual exhibits to my current project
-name_zh: "Psychrev Conceptual Exhibits 技能"
-description_zh: >-
-  Psychrev Conceptual Exhibits 技能：面向Psychological Review的学术投稿与评审技能，围绕Psychrev Conceptual Exhibits 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学评论概念图表"
+description_zh: "为《心理学评论》（Psychological Review）稿件设计图表：模型架构图，以及展示模型模拟行为的图（不是实验数据图），让理论结构及其动态可被看见。技能只构建理论图表，不推导图表所呈现的预测，也不界定模型范围。"
 examples_zh:
-  - 使用Psychrev Conceptual Exhibits 技能处理此任务
-  - 帮我将Psychrev Conceptual Exhibits 技能应用到当前项目中
+  - "帮我把这篇心理学评论文章的理论模型画成清晰的架构图"
+  - "我的形式模型没有展示模拟行为的图，帮我设计模型行为曲线图"
 ---
 
 # Conceptual Exhibits: Model Diagrams & Simulation Figures (psychrev-conceptual-exhibits)

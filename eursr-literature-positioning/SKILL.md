@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eursr literature positioning for this task
   - Help me apply eursr literature positioning to my current project
-name_zh: "EURSR 文献定位"
-description_zh: >-
-  EURSR 文献定位：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论文献定位"
+description_zh: "把 ESR 稿件定位为对比较的、理论驱动的定量社会学争论的贡献，而非单个国家的描述性报告：点明所参与的欧洲社会学辩论、给出最接近的既有估计并说明本文改变了什么。"
 examples_zh:
-  - 使用EURSR 文献定位处理此任务
-  - 帮我将EURSR 文献定位应用到当前项目中
+  - "审稿人说我的论文只是一个国家的注脚，文献定位怎么改？"
+  - "帮我找出这篇分层研究最该对话的欧洲社会学辩论和已有估计"
 ---
 
 # Literature Positioning (eursr-literature-positioning)

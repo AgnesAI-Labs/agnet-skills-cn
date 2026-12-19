@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobisys supplementary for this task
   - Help me apply mobisys supplementary to my current project
-name_zh: "Mobisys 补充材料"
-description_zh: >-
-  Mobisys 补充材料：面向MobiSys的学术投稿与评审技能，围绕Mobisys 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 补充材料"
+description_zh: "准备 MobiSys 补充材料：在 12 页正文、参考文献与无页数限制的附录及 HotCRP 字段之间划分附录、额外设备扫测、协议细节、demo 视频与媒体，以及由评审自行决定是否查看的产物。"
 examples_zh:
-  - 使用Mobisys 补充材料处理此任务
-  - 帮我将Mobisys 补充材料应用到当前项目中
+  - "哪些内容该放 MobiSys 正文、哪些放附录？帮我按评审可能不读附录的原则划分"
+  - "我们的 MobiSys 系统交互性强，帮我规划 demo 视频和补充材料该怎么准备"
 ---
 
 # MobiSys Supplementary

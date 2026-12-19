@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cikm submission for this task
   - Help me apply cikm submission to my current project
-name_zh: "CIKM 投稿"
-description_zh: >-
-  CIKM 投稿：面向CIKM的学术投稿与评审技能，围绕CIKM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CIKM 投稿检查"
+description_zh: "对 CIKM 投稿做 EasyChair 就绪检查，覆盖五条 track 的页数预算（附录计入正文）、必备的 GenAI Usage Disclosure、审稿人提名、双盲与 arXiv 声明、摘要截止后的作者冻结，以及桌拒触发点。"
 examples_zh:
-  - 使用CIKM 投稿处理此任务
-  - 帮我将CIKM 投稿应用到当前项目中
+  - "帮我检查 CIKM 投稿 PDF：10 页预算是否把附录算进去了，GenAI 披露有没有单独成节"
+  - "CIKM 投稿前帮我核对 track 选择、审稿人提名和双盲要求"
 ---
 
 # CIKM Submission

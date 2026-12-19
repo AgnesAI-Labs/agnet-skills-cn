@@ -13,12 +13,11 @@ tags:
 examples:
   - Use molcell writing for this task
   - Help me apply molcell writing to my current project
-name_zh: "Molcell 编写"
-description_zh: >-
-  Molcell 编写：面向Molecular CELL的学术投稿与评审技能，围绕Molcell 编写提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》正文写作"
+description_zh: "组织 Molecular Cell 论文正文并控制篇幅：按 Summary、Introduction、Results、Discussion、STAR Methods、图注、参考文献的顺序写作，守住约 7000 词正文和约 7 个展示项的预算，让 Results 小标题推进单一机制论证。"
 examples_zh:
-  - 使用Molcell 编写处理此任务
-  - 帮我将Molcell 编写应用到当前项目中
+  - "帮我按 Molecular Cell 的 Results 小标题写法重组我的结果部分，让每条小标题都在推进机制"
+  - "这篇文章正文超了 Molecular Cell 的 7000 词，帮我把 Discussion 和 Results 精简到预算内"
 ---
 
 # Main-Text Writing & Structure (molcell-writing)

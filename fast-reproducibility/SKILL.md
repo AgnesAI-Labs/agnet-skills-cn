@@ -15,11 +15,10 @@ examples:
   - Use fast reproducibility for this task
   - Help me apply fast reproducibility to my current project
 name_zh: "FAST 可复现性"
-description_zh: >-
-  FAST 可复现性：面向FAST的学术投稿与评审技能，围绕FAST 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 FAST 论文的可复现性与开放科学证据：记录设备与固件来源、披露设备状态、保证 trace 可得与可重放、建立主张到证据的映射，并诚实说明会老化、会波动的硬件上的可复现程度。"
 examples_zh:
-  - 使用FAST 可复现性处理此任务
-  - 帮我将FAST 可复现性应用到当前项目中
+  - "FAST 审稿人问别人能不能复现我的实验，我需要报告哪些设备信息？"
+  - "帮我建立论文主张到实验证据的对应表，方便 artifact 评估"
 ---
 
 # FAST Reproducibility

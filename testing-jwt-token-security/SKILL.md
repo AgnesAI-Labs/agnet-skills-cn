@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing jwt token security for this task
   - Help me apply testing jwt token security to my current project
-name_zh: "测试 JWT 令牌安全"
-description_zh: >-
-  测试 JWT 令牌安全：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "JWT 令牌安全评估"
+description_zh: "评估 JSON Web Token 实现的加密弱点、算法混淆攻击和授权绕过，用 jwt_tool、Burp JWT 扩展和 hashcat 爆破 HMAC 密钥，检查 Bearer、Cookie 和 SSO 场景下的令牌安全。"
 examples_zh:
-  - 使用测试 JWT 令牌安全处理此任务
-  - 帮我将测试 JWT 令牌安全应用到当前项目中
+  - "拿一个有效的 JWT，帮我用 jwt_tool 测试它的签名算法和密钥强度"
+  - "评估一下我们微服务间传递的 JWT 有没有算法混淆或缺少过期校验的问题"
 ---
 
 # Testing JWT Token Security

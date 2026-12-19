@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fast author response for this task
   - Help me apply fast author response to my current project
-name_zh: "FAST 作者回复"
-description_zh: >-
-  FAST 作者回复：面向FAST的学术投稿与评审技能，围绕FAST 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAST 作者答复"
+description_zh: "撰写 USENIX FAST 的作者答复：包括通知前的简短审稿回复，以及收到 one-shot revision 后随修订稿提交的变更对照表，把每项必改内容（含新增存储实验）对应到具体结果并参加下一轮终审。"
 examples_zh:
-  - 使用FAST 作者回复处理此任务
-  - 帮我将FAST 作者回复应用到当前项目中
+  - "FAST 审稿意见回来了，rebuttal 阶段该怎么写？"
+  - "FAST 给了 one-shot revision，变更对照表要怎么写？"
 ---
 
 # FAST Author Response

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cikm writing style for this task
   - Help me apply cikm writing style to my current project
-name_zh: "CIKM 写作风格"
-description_zh: >-
-  CIKM 写作风格：面向CIKM的学术投稿与评审技能，围绕CIKM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CIKM 写作规范"
+description_zh: "面向 CIKM 三类社区读者改稿：开头一页同时击中 IR 的任务与评估、数据挖掘的机制与增量、知识管理/数据库的数据现实，在附录计入页数的预算内压缩篇幅，保持主张不超出证据并符合双盲与披露要求。"
 examples_zh:
-  - 使用CIKM 写作风格处理此任务
-  - 帮我将CIKM 写作风格应用到当前项目中
+  - "帮我重写 CIKM 论文引言，让检索、挖掘和数据库审稿人在第一页都找到关注点"
+  - "CIKM 全文加附录不能超 10 页，帮我压缩篇幅同时保持核心主张完整"
 ---
 
 # CIKM Writing Style

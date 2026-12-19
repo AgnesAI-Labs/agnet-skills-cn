@@ -16,12 +16,11 @@ tags:
 examples:
   - Use geb replication and data policy for this task
   - Help me apply geb replication and data policy to my current project
-name_zh: "GEB 复现与数据政策"
-description_zh: >-
-  GEB 复现与数据政策：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为复现与数据政策"
+description_zh: "规划 Games and Economic Behavior 的数据与代码共享：该刊鼓励但不强制要求复现归档，不同于 AER 等期刊，技能帮助自愿规范地分享实验数据、模拟代码和求解器输入。"
 examples_zh:
-  - 使用GEB 复现与数据政策处理此任务
-  - 帮我将GEB 复现与数据政策应用到当前项目中
+  - "Games and Economic Behavior 强制要求数据归档吗？我该主动共享哪些材料？"
+  - "帮我整理 GEB 论文的实验数据和模拟代码并以合适方式公开"
 ---
 
 # Replication & Data Policy (geb-replication-and-data-policy)

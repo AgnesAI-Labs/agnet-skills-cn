@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of labor economics for this task
   - Help me apply journal of labor economics to my current project
-name_zh: "期刊劳动经济"
-description_zh: >-
-  期刊劳动经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊劳动经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JOLE 劳动经济学期刊匹配"
+description_zh: "判断劳动经济学稿件能否匹配 Journal of Labor Economics 对工资、就业、人力资本与教育到工作过渡等议题的要求，强调真实劳动问题配微观数据与可信识别，帮助提炼机制贡献并检查文风和投稿前事项。"
 examples_zh:
-  - 使用期刊劳动经济处理此任务
-  - 帮我将期刊劳动经济应用到当前项目中
+  - "这篇最低工资与就业的实证稿能投 Journal of Labor Economics 吗？"
+  - "按 JOLE 的标准检查微观数据识别和劳动机制贡献"
 ---
 
 # Journal of Labor Economics (journal-of-labor-economics)

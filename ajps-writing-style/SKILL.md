@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ajps writing style for this task
   - Help me apply ajps writing style to my current project
-name_zh: "AJPS 写作风格"
-description_zh: >-
-  AJPS 写作风格：面向American Journal of Political Science的学术投稿与评审技能，围绕AJPS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学杂志写作规范"
+description_zh: "按 AJPS 字数上限（Article 不超过 1 万词、Research Note 与 Correspondence 不超过 4000 词、摘要不超过 150 词）、APSA 或 Chicago 第 18 版格式以及双盲匿名要求，打磨论文导言、贡献表述与行文。"
 examples_zh:
-  - 使用AJPS 写作风格处理此任务
-  - 帮我将AJPS 写作风格应用到当前项目中
+  - "我的 AJPS 稿件超了 1500 词，帮我删减但保留核心论证"
+  - "帮我按 AJPS 的匿名化要求检查全文引用和致谢有没有暴露身份"
 ---
 
 # Writing Style (ajps-writing-style)

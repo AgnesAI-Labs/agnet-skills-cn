@@ -14,12 +14,11 @@ tags:
 examples:
   - Use geb submission for this task
   - Help me apply geb submission to my current project
-name_zh: "GEB 投稿"
-description_zh: >-
-  GEB 投稿：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为投稿检查"
+description_zh: "Games and Economic Behavior 经 Elsevier Editorial Manager 提交前的最终核对：Word 或 LaTeX elsarticle 源文件、250 词摘要、投稿信中必填的会议版本披露以及生成式 AI 声明。"
 examples_zh:
-  - 使用GEB 投稿处理此任务
-  - 帮我将GEB 投稿应用到当前项目中
+  - "明天投 GEB，帮我检查摘要词数、elsarticle 格式和 AI 声明"
+  - "我的论文之前发过会议版，Games and Economic Behavior 投稿信里该怎么披露？"
 ---
 
 # Submission Preflight (geb-submission)

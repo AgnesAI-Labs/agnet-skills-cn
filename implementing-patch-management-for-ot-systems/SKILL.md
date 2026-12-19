@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing patch management for ot systems for this task
   - Help me apply implementing patch management for ot systems to my current project
-name_zh: "实施补丁管理 OT 系统"
-description_zh: >-
-  实施补丁管理 OT 系统：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OT 系统补丁管理"
+description_zh: "为 OT/ICS 环境建立结构化补丁管理程序，充分考虑生产中断和安全风险：厂商兼容性测试、基于风险的优先级排序、分阶段测试部署、维护窗口协调、回滚预案和补偿控制。"
 examples_zh:
-  - 使用实施补丁管理 OT 系统处理此任务
-  - 帮我将实施补丁管理 OT 系统应用到当前项目中
+  - "给 SCADA 和 PLC 制定一套补丁管理流程，避免打补丁影响生产"
+  - "收到 ICS-CERT 高危漏洞通告，按风险分级帮我安排测试和部署计划"
 ---
 
 # Implementing Patch Management for OT Systems

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use qje literature positioning for this task
   - Help me apply qje literature positioning to my current project
-name_zh: "QJE 文献定位"
-description_zh: >-
-  QJE 文献定位：面向Quarterly Journal of Economics的学术投稿与评审技能，围绕QJE 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QJE 经济学季刊文献定位"
+description_zh: "帮《经济学季刊》（QJE）稿件在学术前沿中找准贡献位置：说清继承了什么、推翻了什么、为什么值得一本广义经济学期刊刊登，并把论证嵌入引言而非写成长篇文献综述。适合投稿前重写贡献段落或回应“与已有文献有何不同”的疑问。"
 examples_zh:
-  - 使用QJE 文献定位处理此任务
-  - 帮我将QJE 文献定位应用到当前项目中
+  - "帮我重写 QJE 论文引言的贡献段，让它跟最近五篇前沿文献真正拉开差距"
+  - "审稿人说没看出来我的文章新在哪，怎么在文献定位上回应？"
 ---
 
 # Literature Positioning (qje-literature-positioning)

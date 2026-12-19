@@ -15,12 +15,11 @@ tags:
 examples:
   - Use imfer theory model for this task
   - Help me apply imfer theory model to my current project
-name_zh: "IMFER 理论模型"
-description_zh: >-
-  IMFER 理论模型：面向IMF Economic Review的学术投稿与评审技能，围绕IMFER 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMF Economic Review 理论建模"
+description_zh: "为 IMF Economic Review 稿件选择与裁剪开放经济模型：判断用完整国际金融模型还是轻量框架支撑实证，用模型解释机制、生成反事实或校准福利与最优政策结果，让理论规模匹配期刊的政策相关门槛。"
 examples_zh:
-  - 使用IMFER 理论模型处理此任务
-  - 帮我将IMFER 理论模型应用到当前项目中
+  - "我的资本管制实证结果不错但讲不清福利含义，帮我选一个合适的开放经济模型"
+  - "IMF Economic Review 审稿人问什么机制能解释这个跨国事实，理论部分该怎么搭？"
 ---
 
 # Theory and Model Craft (imfer-theory-model)

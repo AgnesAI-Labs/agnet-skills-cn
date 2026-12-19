@@ -14,12 +14,11 @@ tags:
 examples:
   - Use anmath supplementary for this task
   - Help me apply anmath supplementary to my current project
-name_zh: "Anmath 补充材料"
-description_zh: >-
-  Anmath 补充材料：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊附录与辅助结果"
+description_zh: "决定 Annals of Mathematics 稿件中哪些内容放附录、哪些留正文：技术性与辅助结果、冗长计算和机器辅助计算；纯数学期刊通常没有科学论文式补充材料，必要内容都应留在正文。"
 examples_zh:
-  - 使用Anmath 补充材料处理此任务
-  - 帮我将Anmath 补充材料应用到当前项目中
+  - "这个很长的自包含计算该放附录还是正文，帮我按 Annals of Mathematics 的惯例判断"
+  - "我的证明依赖机器计算，帮我规划附录里要记录哪些计算细节和代码"
 ---
 
 # Appendices and Auxiliary Results (anmath-supplementary)

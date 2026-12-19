@@ -15,11 +15,10 @@ examples:
   - Use jde rebuttal for this task
   - Help me apply jde rebuttal to my current project
 name_zh: "JDE 审稿回复"
-description_zh: >-
-  JDE 审稿回复：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "回应 Journal of Development Economics 决定信的策略：为单匿名返修起草回复信与修改计划，并应对短论文通道只有有限修回轮次的结构限制；只给策略，不改写正文。"
 examples_zh:
-  - 使用JDE 审稿回复处理此任务
-  - 帮我将JDE 审稿回复应用到当前项目中
+  - "收到 JDE 的返修，某个审稿人要求补一个大规模田野实验，帮我评估怎么回复和取舍"
+  - "我投的是 Journal of Development Economics 的短论文，只有一轮修回该怎么规划回复信？"
 ---
 
 # Rebuttal & R&R Strategy (jde-rebuttal)

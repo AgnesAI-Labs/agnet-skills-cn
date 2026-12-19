@@ -14,12 +14,11 @@ tags:
 examples:
   - Use physical review x for this task
   - Help me apply physical review x to my current project
-name_zh: "Physical 评审 X"
-description_zh: >-
-  Physical 评审 X：面向英文学术期刊的学术投稿与评审技能，围绕Physical 评审 X提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论 X 期刊匹配"
+description_zh: "评估物理稿件是否适合 APS 开放获取旗舰 Physical Review X：该刊发表跨子领域重要且比快报有更多篇幅的较长论文，编辑标准看工作是否会被本领域之外广泛阅读和引用，并检查定位与体例。"
 examples_zh:
-  - 使用Physical 评审 X处理此任务
-  - 帮我将Physical 评审 X应用到当前项目中
+  - "我的凝聚态研究适合投 Physical Review X 吗，相比 PRL 怎么样"
+  - "按 PRX 的跨领域影响标准帮我评估这篇稿件的意义和形式"
 ---
 
 # Physical Review X (physical-review-x)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prl revision for this task
   - Help me apply prl revision to my current project
-name_zh: "PRL 修订"
-description_zh: >-
-  PRL 修订：面向Physical Review Letters的学术投稿与评审技能，围绕PRL 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报审稿回复"
+description_zh: "收到 Physical Review Letters（PRL）审稿报告或 APS 编辑决定后使用：区分修改重投、拒绝但可申诉、因重要性被拒等决定类型，撰写逐条回复信和修订计划，并权衡重新投稿、申诉与改投 Physical Review A–E 或 PR Research。只管答复与修回结构，不从头重做科学内容。"
 examples_zh:
-  - 使用PRL 修订处理此任务
-  - 帮我将PRL 修订应用到当前项目中
+  - "PRL 两位审稿人的意见回来了，帮我写逐条 response 并规划修改稿"
+  - "APS 编辑因重要性不足拒稿并给了申诉选项，帮我判断该申诉还是改投 Physical Review B"
 ---
 
 # PRL Revision (prl-revision)

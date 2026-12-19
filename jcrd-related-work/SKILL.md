@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcrd related work for this task
   - Help me apply jcrd related work to my current project
-name_zh: "JCRD 相关工作"
-description_zh: >-
-  JCRD 相关工作：面向Journal of Computer Research and Development的学术投稿与评审技能，围绕JCRD 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机研究与发展相关工作与综述"
+description_zh: "撰写《计算机研究与发展》的相关工作或文献综述：综述型稿件构建分类框架、原创稿件做 delta 定位、系统性文献检索与纳入排除标准、中英文文献并重、双盲下的第三人称自引，以及顺应本刊专题的组织方式。"
 examples_zh:
-  - 使用JCRD 相关工作处理此任务
-  - 帮我将JCRD 相关工作应用到当前项目中
+  - "帮我按《计算机研究与发展》的综述栏目要求，给这篇研究热点综述搭一个分类框架"
+  - "这篇原创论文的相关工作只是罗列，帮我改写成有 delta 定位的版本"
 ---
 
 # 《计算机研究与发展》相关工作与文献综述 (JCRD Related Work)

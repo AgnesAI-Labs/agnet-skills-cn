@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci statistics for this task
   - Help me apply sci statistics to my current project
-name_zh: "SCI 统计"
-description_zh: >-
-  SCI 统计：面向Science的学术投稿与评审技能，围绕SCI 统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》统计与可复现性"
+description_zh: "落实 Science（AAAS）的统计与可复现性报告要求：说明样本量 n 与重复单位、检验选择及前提、效应量与不确定性、多重比较校正、随机化与盲法，以及适用时的预注册。"
 examples_zh:
-  - 使用SCI 统计处理此任务
-  - 帮我将SCI 统计应用到当前项目中
+  - "帮我按 Science 要求检查统计报告，现在只有 P 值没有效应量和 n"
+  - "审稿人问是否预注册，帮我补全统计与可复现性部分"
 ---
 
 # Statistics & Reproducibility (sci-statistics)

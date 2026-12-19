@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing ai driven osint correlation for this task
   - Help me apply performing ai driven osint correlation to my current project
-name_zh: "执行 AI Driven OSINT 关联"
-description_zh: >-
-  执行 AI Driven OSINT 关联：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AI 驱动 OSINT 关联分析"
+description_zh: "用 Sherlock、theHarvester 和 SpiderFoot 采集用户名、邮箱、社交账号、域名记录、泄露数据库和暗网提及等 OSINT 数据，再结合大模型推理将其关联成带置信度的统一情报画像和链接分析。"
 examples_zh:
-  - 使用执行 AI Driven OSINT 关联处理此任务
-  - 帮我将执行 AI Driven OSINT 关联应用到当前项目中
+  - "把 Sherlock、theHarvester 和 SpiderFoot 的结果汇总，用大模型关联出目标人物的统一画像"
+  - "分析这些多个来源的 OSINT 数据，判断它们是否指向同一个身份"
 ---
 
 # Performing AI-Driven OSINT Correlation

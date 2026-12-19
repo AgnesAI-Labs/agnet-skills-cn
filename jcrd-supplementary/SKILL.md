@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcrd supplementary for this task
   - Help me apply jcrd supplementary to my current project
-name_zh: "JCRD 补充材料"
-description_zh: >-
-  JCRD 补充材料：面向Journal of Computer Research and Development的学术投稿与评审技能，围绕JCRD 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机研究与发展附录与补充材料"
+description_zh: "规划《计算机研究与发展》稿件的正文、附录与补充材料划分：把决定录用的核心证据留在正文，完整证明、超参表、扩展实验和算法细节放附录，并处理双盲匿名要求、专题稿件补充约定、多媒体与大数据附件的提交命名以及与代码数据可用性材料的分工。"
 examples_zh:
-  - 使用JCRD 补充材料处理此任务
-  - 帮我将JCRD 补充材料应用到当前项目中
+  - "这篇 JCRD 长文的完整定理证明应该放正文还是附录？帮我按《计算机研究与发展》的原则分层"
+  - "《计算机研究与发展》补充材料里的数据集附件怎么匿名命名和提交？"
 ---
 
 # 《计算机研究与发展》补充材料与附录 (JCRD Supplementary)

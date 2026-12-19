@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing alert fatigue reduction for this task
   - Help me apply implementing alert fatigue reduction to my current project
-name_zh: "实施 ALERT Fatigue Reduction"
-description_zh: >-
-  实施 ALERT Fatigue Reduction：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SOC 告警疲劳治理"
+description_zh: "通过调优检测规则、合并重复告警、实施基于风险的告警和度量告警质量指标来降低 SOC 告警疲劳，维持分析师效率并避免关键告警被忽略。"
 examples_zh:
-  - 使用实施 ALERT Fatigue Reduction处理此任务
-  - 帮我将实施 ALERT Fatigue Reduction应用到当前项目中
+  - "SOC 分析师每人每班要处理 200 多条告警，帮我梳理误报率最高的规则并设计降噪方案"
+  - "给我们设计基于风险的告警排序和告警质量指标，减少无效告警"
 ---
 # Implementing Alert Fatigue Reduction
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbf literature positioning for this task
   - Help me apply jbf literature positioning to my current project
-name_zh: "JBF 文献定位"
-description_zh: >-
-  JBF 文献定位：面向Journal of Banking and Finance的学术投稿与评审技能，围绕JBF 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《银行与金融杂志》文献定位"
+description_zh: "将《银行与金融杂志》（JBF）论文定位于银行、金融中介、公司金融、投资、监管和资本市场文献，使贡献精确而不是泛泛的金融文献综述。"
 examples_zh:
-  - 使用JBF 文献定位处理此任务
-  - 帮我将JBF 文献定位应用到当前项目中
+  - "我的 JBF 引言只是罗列文献没讲清缺口，帮我重写文献定位"
+  - "帮我梳理这篇 JBF 稿件该对接的银行监管和公司金融文献"
 ---
 
 # Literature Positioning (jbf-literature-positioning)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account management curl for this task
   - Help me apply telnyx account management curl to my current project
-name_zh: "Telnyx 账户管理 cURL"
-description_zh: >-
-  Telnyx 账户管理 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 子账户管理（cURL）"
+description_zh: "用 curl 调用 Telnyx REST API 管理经销商和企业场景下的子账户：创建、查询、更新和停用子账户，并分配号码或资源。"
 examples_zh:
-  - 使用Telnyx 账户管理 cURL处理此任务
-  - 帮我将Telnyx 账户管理 cURL应用到当前项目中
+  - "用 curl 给一个企业客户创建 Telnyx 子账户"
+  - "用 curl 列出我名下所有经销商子账户"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

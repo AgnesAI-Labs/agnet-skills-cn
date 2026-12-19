@@ -15,12 +15,11 @@ tags:
 examples:
   - Use oopsla related work for this task
   - Help me apply oopsla related work to my current project
-name_zh: "Oopsla 相关工作"
-description_zh: >-
-  Oopsla 相关工作：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 相关工作"
+description_zh: "构建 OOPSLA 相关工作：对照 PACMPL 同门（POPL、PLDI、ICFP、OOPSLA）及 ECOOP、Onward!、ICSE/FSE/ISSTA 等会议，按卷期格式引用期刊时代的 OOPSLA 论文，用 dblp 核实出处并逐条写清技术差异，避免出处错标和无增量的引用清单。"
 examples_zh:
-  - 使用Oopsla 相关工作处理此任务
-  - 帮我将Oopsla 相关工作应用到当前项目中
+  - "帮我重写 OOPSLA 相关工作，用 PACMPL 卷期格式补上 POPL 和 PLDI 的对比"
+  - "我引用的 OOPSLA 论文年份和会议出处不确定，帮我核对并写清技术差异"
 ---
 
 # OOPSLA Related Work

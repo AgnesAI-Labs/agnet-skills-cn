@@ -15,12 +15,11 @@ tags:
 examples:
   - Use containing active breach for this task
   - Help me apply containing active breach to my current project
-name_zh: "Containing 活动泄露"
-description_zh: >-
-  Containing 活动泄露：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "活动入侵遏制处置"
+description_zh: "在确认的安全入侵中执行遏制策略，阻止攻击者继续操作和横向移动，通过网络安全分段、终端隔离、凭据吊销和访问控制调整实施短期与长期遏制，同时保留取证证据。"
 examples_zh:
-  - 使用Containing 活动泄露处理此任务
-  - 帮我将Containing 活动泄露应用到当前项目中
+  - "确认有攻击者在内网活动，帮我列出立即隔离受影响主机、吊销凭据的遏制步骤"
+  - "勒索软件正在横向扩散，先怎么做短期遏制防止扩散，再考虑长期隔离"
 ---
 
 # Containing Active Breaches

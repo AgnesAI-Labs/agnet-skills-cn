@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ceq topic selection for this task
   - Help me apply ceq topic selection to my current project
-name_zh: "CEQ 选题定位"
-description_zh: >-
-  CEQ 选题定位：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊选题定位"
+description_zh: "打磨或收窄《经济学(季刊)》的研究问题：把数据和相关性转化为干净因果、可建模、国际可对话的选题，让领域经济学家一眼认出贡献；适合文献综述和识别策略之前。"
 examples_zh:
-  - 使用CEQ 选题定位处理此任务
-  - 帮我将CEQ 选题定位应用到当前项目中
+  - "我手上只有数据和相关性，帮我把题目改造成 CEQ 偏好的干净因果问题"
+  - "这个选题像政策评估，怎么改才让领域经济学家看出贡献？"
 ---
 
 # 选题（ceq-topic-selection）

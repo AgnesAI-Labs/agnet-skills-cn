@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eccv camera ready for this task
   - Help me apply eccv camera ready to my current project
-name_zh: "ECCV 终稿准备"
-description_zh: >-
-  ECCV 终稿准备：面向ECCV的学术投稿与评审技能，围绕ECCV 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECCV 最终版准备"
+description_zh: "准备 ECCV 录用论文的 Springer LNCS 最终版：处理扩充后的页数预算、Springer 作者工具包和版权许可、约 6 月 30 日的 camera-ready 截止、注册作为出版条件、ECVA 开放获取镜像和 arXiv 同步。"
 examples_zh:
-  - 使用ECCV 终稿准备处理此任务
-  - 帮我将ECCV 终稿准备应用到当前项目中
+  - "ECCV 论文录用了，帮我核对 Springer LNCS 最终版的页数、版权表和注册要求"
+  - "ECCV camera-ready 截止前，ECVA 开放获取镜像和 arXiv 版本该怎么同步更新？"
 ---
 
 # ECCV Camera Ready

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai inference javascript for this task
   - Help me apply telnyx ai inference javascript to my current project
-name_zh: "Telnyx AI 推理 JavaScript"
-description_zh: >-
-  Telnyx AI 推理 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 推理与通话洞察（JavaScript）"
+description_zh: "用 Telnyx Node.js SDK 调用 Telnyx 的 LLM 推理、嵌入与 AI 分析接口，生成通话摘要和洞察。"
 examples_zh:
-  - 使用Telnyx AI 推理 JavaScript处理此任务
-  - 帮我将Telnyx AI 推理 JavaScript应用到当前项目中
+  - "用 JS SDK 调 Telnyx 的模型做文本嵌入"
+  - "帮我拿这个通话记录的 AI 摘要"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

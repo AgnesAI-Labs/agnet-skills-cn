@@ -16,12 +16,11 @@ tags:
 examples:
   - Use nature reviews methods primers for this task
   - Help me apply nature reviews methods primers to my current project
-name_zh: "自然评论方法 Primers"
-description_zh: >-
-  自然评论方法 Primers：面向英文学术期刊的学术投稿与评审技能，围绕自然评论方法 Primers提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然综述·方法入门》期刊匹配"
+description_zh: "跨学科方法 Primer 提案能否投 Nature Reviews Methods Primers：该刊专注方法综述、不发原创研究，Primer 要讲清方法能做什么、如何做好、常见陷阱与局限、数据质量评估和可复现性。"
 examples_zh:
-  - 使用自然评论方法 Primers处理此任务
-  - 帮我将自然评论方法 Primers应用到当前项目中
+  - "我的冷冻电镜方法 Primer 提案投 Nature Reviews Methods Primers 合适吗？"
+  - "按该刊 Primer 的体例要求检查这篇计算方法综述的结构和内容"
 ---
 
 # Nature Reviews Methods Primers (nature-reviews-methods-primers)

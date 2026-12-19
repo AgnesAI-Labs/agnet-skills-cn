@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conext topic selection for this task
   - Help me apply conext topic selection to my current project
-name_zh: "Conext 选题定位"
-description_zh: >-
-  Conext 选题定位：面向CoNEXT的学术投稿与评审技能，围绕Conext 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 选题定位"
+description_zh: "判断网络研究项目应投 ACM CoNEXT 还是 SIGCOMM、NSDI、IMC、SIGMETRICS、MobiCom 或 HotNets，并结合 CoNEXT 每年两个投稿周期和 PACMNET 期刊式定位，按贡献形态与证据成熟度选择会议和周期。"
 examples_zh:
-  - 使用Conext 选题定位处理此任务
-  - 帮我将Conext 选题定位应用到当前项目中
+  - "我这篇网络测量论文该投 CoNEXT、IMC 还是 SIGMETRICS？"
+  - "帮我根据证据成熟度选择投 CoNEXT 的 12 月周期还是 6 月周期"
 ---
 
 # CoNEXT Topic Selection

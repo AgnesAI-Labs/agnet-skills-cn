@@ -15,12 +15,11 @@ tags:
 examples:
   - Use er tables figures for this task
   - Help me apply er tables figures to my current project
-name_zh: "ER 表格与图表"
-description_zh: >-
-  ER 表格与图表：面向经济研究期刊的学术投稿与评审技能，围绕ER 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究表格与图形"
+description_zh: "按《经济研究》规范定稿回归表格与图形：使用三线表（booktabs）并保留脚注惯例、控制列数避免信息密度过高、用 esttab/outreg2 等代码导出，同时兼顾图形分辨率、配色与规范的坐标轴标注。"
 examples_zh:
-  - 使用ER 表格与图表处理此任务
-  - 帮我将ER 表格与图表应用到当前项目中
+  - "我的主表有 9 列，帮我把这张《经济研究》回归表拆成符合三线表规范的版本"
+  - "这篇《经济研究》稿件的图分辨率太低、配色太花，帮我按规范重做"
 ---
 
 # 表格与图形（er-tables-figures）

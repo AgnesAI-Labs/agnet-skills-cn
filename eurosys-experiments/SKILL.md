@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eurosys experiments for this task
   - Help me apply eurosys experiments to my current project
-name_zh: "Eurosys 实验"
-description_zh: >-
-  Eurosys 实验：面向EuroSys的学术投稿与评审技能，围绕Eurosys 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 实验设计"
+description_zh: "设计或审查 EuroSys 论文的评估部分：选取当得起「真实」二字的工作负载、调好基线、把端到端收益拆解为各机制贡献、测量开销与最坏情况，让实验规模匹配论文声称。"
 examples_zh:
-  - 使用Eurosys 实验处理此任务
-  - 帮我将Eurosys 实验应用到当前项目中
+  - "EuroSys 审稿人常嫌评估不够真实，我的实验该怎么补？"
+  - "怎么把端到端性能提升分解成每个机制的贡献？"
 ---
 
 # EuroSys Experiments

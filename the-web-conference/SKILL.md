@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the web conference for this task
   - Help me apply the web conference to my current project
-name_zh: "Web 会议"
-description_zh: >-
-  Web 会议：面向计算机科学会议的学术投稿与评审技能，围绕Web 会议提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WWW 万维网会议匹配"
+description_zh: "判断计算机论文是否适合投 The Web Conference（WWW），聚焦 Web 系统、Web 挖掘、社交平台、搜索推荐、Web 经济与负责任的 Web AI。会权衡贡献是否依赖开放网络数据、用户行为或平台结构，并检查投稿周期、审稿回复姿态与桌拒风险。"
 examples_zh:
-  - 使用Web 会议处理此任务
-  - 帮我将Web 会议应用到当前项目中
+  - "我这篇利用社交平台行为数据的推荐论文适合投 WWW 吗？"
+  - "按 The Web Conference 的标准看看我的论文贡献是否够 Web 规模"
 ---
 
 # The Web Conference (WWW)

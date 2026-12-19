@@ -16,12 +16,11 @@ tags:
 examples:
   - Use red teaming llms with garak for this task
   - Help me apply red teaming llms with garak to my current project
-name_zh: "红队 Teaming LLMS GARAK"
-description_zh: >-
-  红队 Teaming LLMS GARAK：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "garak LLM 红队测试"
+description_zh: "用 NVIDIA 的 garak 探针集对 LLM 端点（Hugging Face、OpenAI 兼容 API、Bedrock）发起越狱、提示注入、数据泄露和毒性测试，并解读命中率报告，用于上线前后基线和护栏效果验证。"
 examples_zh:
-  - 使用红队 Teaming LLMS GARAK处理此任务
-  - 帮我将红队 Teaming LLMS GARAK应用到当前项目中
+  - "用 garak 对我们要上线的模型跑一轮越狱和提示注入测试并生成报告"
+  - "微调之后帮我又跑一次 garak，看看越狱成功率有没有下降"
 ---
 # Red-Teaming LLMs with garak
 

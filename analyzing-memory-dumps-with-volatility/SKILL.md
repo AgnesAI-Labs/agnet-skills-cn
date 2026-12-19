@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing memory dumps with volatility for this task
   - Help me apply analyzing memory dumps with volatility to my current project
-name_zh: "分析内存 DUMPS Volatility"
-description_zh: >-
-  分析内存 DUMPS Volatility：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Volatility 内存转储分析"
+description_zh: "用 Volatility 框架分析失陷系统的 RAM 转储，识别恶意进程、注入代码、网络连接、已加载模块并提取凭据，支持 Windows、Linux 和 macOS 内存取证；适用于文件无落地的内存驻留恶意代码和进程注入调查。"
 examples_zh:
-  - 使用分析内存 DUMPS Volatility处理此任务
-  - 帮我将分析内存 DUMPS Volatility应用到当前项目中
+  - "分析这份内存转储，用 Volatility 找出可疑进程和注入的 DLL"
+  - "用 Volatility 查一下内存里的网络连接并提取进程中的凭据"
 ---
 
 # Analyzing Memory Dumps with Volatility

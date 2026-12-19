@@ -20,12 +20,11 @@ tags:
 examples:
   - Use acm sigplan conference on object oriented programming systems languages and applications for this task
   - Help me apply acm sigplan conference on object oriented programming systems languages and applications to my current project
-name_zh: "ACM Sigplan 会议 Object Oriented Programming 系统 Languages 应用"
-description_zh: >-
-  ACM Sigplan 会议 Object Oriented Programming 系统 Languages 应用：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigplan 会议 Object Oriented Programming 系统 Languages 应用提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGPLAN OOPSLA 会议匹配"
+description_zh: "面向 ACM SIGPLAN OOPSLA，评估编程语言、语言设计、类型、验证与实证 PL 等方向的稿件是否匹配，看重语言或工具贡献及有说服力的语义或实证支撑，并提供投稿周期、审稿回复等策略。"
 examples_zh:
-  - 使用ACM Sigplan 会议 Object Oriented Programming 系统 Languages 应用处理此任务
-  - 帮我将ACM Sigplan 会议 Object Oriented Programming 系统 Languages 应用应用到当前项目中
+  - "这篇类型系统论文更适合 OOPSLA 还是 POPL？"
+  - "帮我对照 OOPSLA 的定位检查稿件的贡献和证据"
 ---
 
 # ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA)

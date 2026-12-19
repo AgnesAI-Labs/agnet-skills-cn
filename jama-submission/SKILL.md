@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jama submission for this task
   - Help me apply jama submission to my current project
-name_zh: "JAMA 投稿"
-description_zh: >-
-  JAMA 投稿：面向JAMA的学术投稿与评审技能，围绕JAMA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 投稿检查"
+description_zh: "执行 JAMA 投前最终检查，核对字数与格式上限、必需声明、报告清单和流程图文件、披露信息及投稿系统步骤；只核查完整性，不撰写或分析内容。"
 examples_zh:
-  - 使用JAMA 投稿处理此任务
-  - 帮我将JAMA 投稿应用到当前项目中
+  - "明天要投 JAMA，帮我做提交前最后检查：字数、声明、清单和流程图文件"
+  - "帮我核对这篇 JAMA 稿件的文件是否符合文章类型的篇幅和图表上限"
 ---
 
 # Pre-Submission Preflight (jama-submission)

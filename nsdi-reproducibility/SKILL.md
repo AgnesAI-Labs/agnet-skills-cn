@@ -15,11 +15,10 @@ examples:
   - Use nsdi reproducibility for this task
   - Help me apply nsdi reproducibility to my current project
 name_zh: "NSDI 可复现性"
-description_zh: >-
-  NSDI 可复现性：面向NSDI的学术投稿与评审技能，围绕NSDI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让 NSDI 论文的结果可重建：在实验进行时记录测试床拓扑、trace 来源、配置与时间信息，规划哪些数据集可以公开，并保持论文与产物一致，从而为录用后的徽章评估和 Community Award 保留机会。技能提供拓扑、流量、配置、时间四类溯源记录的做法。"
 examples_zh:
-  - 使用NSDI 可复现性处理此任务
-  - 帮我将NSDI 可复现性应用到当前项目中
+  - "我的 NSDI 实验跑完了，怎么补记测试床拓扑和 trace 来源方便复现？"
+  - "帮我把 NSDI 论文的实验配置和产物规划成可复现的溯源记录"
 ---
 
 # NSDI Reproducibility

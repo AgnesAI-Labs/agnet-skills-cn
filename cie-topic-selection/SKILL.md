@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cie topic selection for this task
   - Help me apply cie topic selection to my current project
-name_zh: "CIE 选题定位"
-description_zh: >-
-  CIE 选题定位：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济选题定位"
+description_zh: "帮作者梳理《中国工业经济》选题定位：以干净的中国政策准实验、企业行为、产业组织或数字经济为锚点，要求用特征事实支撑意义，并凝练 3–5 条区别于既有文献的边际贡献。"
 examples_zh:
-  - 使用CIE 选题定位处理此任务
-  - 帮我将CIE 选题定位应用到当前项目中
+  - "我有个政策冲击和企业创新数据，帮我判断适不适合投中国工业经济并写边际贡献"
+  - "选题意义只会说国家很重视，帮我找特征事实并重写三条边际贡献"
 ---
 
 # 选题与边际贡献（cie-topic-selection）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use configuring pfsense firewall rules for this task
   - Help me apply configuring pfsense firewall rules to my current project
-name_zh: "配置 Pfsense 防火墙规则"
-description_zh: >-
-  配置 Pfsense 防火墙规则：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "pfSense 防火墙规则配置"
+description_zh: "配置 pfSense 防火墙规则、NAT 策略、IPsec/OpenVPN 隧道和流量整形，在 DMZ、内网、访客和 IoT 等区域间执行分段与访问控制，支持端口转发、站点到站点 VPN 及 QoS 策略。"
 examples_zh:
-  - 使用配置 Pfsense 防火墙规则处理此任务
-  - 帮我将配置 Pfsense 防火墙规则应用到当前项目中
+  - "帮我在 pfSense 上给 DMZ、内网和访客 VLAN 配访问规则和端口转发 NAT"
+  - "搭一条总部到分部的 IPsec 站点到站点 VPN，并给 VoIP 流量配 QoS 限速"
 ---
 # Configuring pfSense Firewall Rules
 

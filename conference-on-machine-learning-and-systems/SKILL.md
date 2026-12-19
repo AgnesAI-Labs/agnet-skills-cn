@@ -16,12 +16,11 @@ tags:
 examples:
   - Use conference on machine learning and systems for this task
   - Help me apply conference on machine learning and systems to my current project
-name_zh: "会议机器学习与系统"
-description_zh: >-
-  会议机器学习与系统：面向计算机科学会议的学术投稿与评审技能，围绕会议机器学习与系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 机器学习系统会议匹配"
+description_zh: "判断机器学习系统、训练/推理基础设施、编译器、数据系统或硬件感知 ML 论文是否适合投 MLSys，要求系统贡献切实改变 ML 能力、成本、可靠性或部署规模；覆盖会议契合、证据标准、投稿检查与桌拒风险。"
 examples_zh:
-  - 使用会议机器学习与系统处理此任务
-  - 帮我将会议机器学习与系统应用到当前项目中
+  - "我这套分布式训练编译器优化适合投 MLSys 吗？"
+  - "帮我按 MLSys 的系统贡献标准改写论文的动机与评测"
 ---
 
 # Conference on Machine Learning and Systems (MLSys)

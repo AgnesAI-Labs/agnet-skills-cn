@@ -14,12 +14,11 @@ tags:
 examples:
   - Use crim writing style for this task
   - Help me apply crim writing style to my current project
-name_zh: "CRIM 写作风格"
-description_zh: >-
-  CRIM 写作风格：面向Criminology的学术投稿与评审技能，围绕CRIM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "犯罪学写作风格"
+description_zh: "打磨投向《犯罪学》(Criminology, ASC/Wiley) 的稿件，让文章对犯罪学跨学科读者（社会学、心理学、刑事司法、经济学）可读，遵循该刊基于 APA 的体例，并对涉案人群使用无偏见、以人为本的表述。适用于修改引言、凝练贡献或投稿前通读，只收紧语言和格式，不代拟内容。"
 examples_zh:
-  - 使用CRIM 写作风格处理此任务
-  - 帮我将CRIM 写作风格应用到当前项目中
+  - "帮我把这篇犯罪学稿件的引言改成更适合跨学科读者读的开头"
+  - "审一下稿子里对服刑人员和受害者的称呼，改成无偏见、以人为本的说法"
 ---
 
 # Writing Style (crim-writing-style)

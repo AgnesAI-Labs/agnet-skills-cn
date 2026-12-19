@@ -18,12 +18,11 @@ tags:
 examples:
   - Use ieee ras international conference on humanoid robots for this task
   - Help me apply ieee ras international conference on humanoid robots to my current project
-name_zh: "IEEE RAS 国际会议 Humanoid Robots"
-description_zh: >-
-  IEEE RAS 国际会议 Humanoid Robots：面向计算机科学会议的学术投稿与评审技能，围绕IEEE RAS 国际会议 Humanoid Robots提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Humanoids 投稿适配"
+description_zh: "判断人形机器人论文是否适合投 IEEE-RAS 人形机器人国际会议（Humanoids），涵盖全身控制、运动、操作、感知和拟人交互，要求强硬件证据与控制感知的集成。"
 examples_zh:
-  - 使用IEEE RAS 国际会议 Humanoid Robots处理此任务
-  - 帮我将IEEE RAS 国际会议 Humanoid Robots应用到当前项目中
+  - "我的双足人形机器人全身控制论文投 Humanoids 合适吗？"
+  - "按 Humanoids 的要求检查这篇人形机器人论文的硬件实验"
 ---
 
 # IEEE-RAS International Conference on Humanoid Robots (Humanoids)

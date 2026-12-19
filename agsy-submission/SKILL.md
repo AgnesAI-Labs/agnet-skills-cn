@@ -14,12 +14,11 @@ tags:
 examples:
   - Use agsy submission for this task
   - Help me apply agsy submission to my current project
-name_zh: "AGSY 投稿"
-description_zh: >-
-  AGSY 投稿：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统投稿检查"
+description_zh: "通过 Elsevier 投稿系统向《农业系统》（Agricultural Systems）投稿前的预检：文章类型、不超过 250 词摘要、Highlights、图文摘要、CRediT 与利益声明、基金和 AI 披露、参考文献格式及数据代码模型可用声明。"
 examples_zh:
-  - 使用AGSY 投稿处理此任务
-  - 帮我将AGSY 投稿应用到当前项目中
+  - "明天投 AgSy，帮我检查摘要字数、Highlights 和图文摘要是否齐全"
+  - "Editorial Manager 提交前还需要哪些 CRediT 和利益声明材料？"
 ---
 
 # Submission Preflight (agsy-submission)

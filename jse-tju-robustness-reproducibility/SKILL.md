@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jse tju robustness reproducibility for this task
   - Help me apply jse tju robustness reproducibility to my current project
-name_zh: "JSE TJU 稳健性可复现性"
-description_zh: >-
-  JSE TJU 稳健性可复现性：面向Journal of Systems Engineering的学术投稿与评审技能，围绕JSE TJU 稳健性可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "系统工程学报稳健性与可复现性"
+description_zh: "做《系统工程学报》稿件的稳健性与可复现性压力测试：参数敏感性、初始条件、替代模型与指标、极端情景、蒙特卡洛重复、随机种子、软件版本、数据与代码声明及明确的失败边界。"
 examples_zh:
-  - 使用JSE TJU 稳健性可复现性处理此任务
-  - 帮我将JSE TJU 稳健性可复现性应用到当前项目中
+  - "帮我对《系统工程学报》稿件的核心结论做参数、初值、模型和情景五层压力测试"
+  - "审稿人问可复现性，帮我整理随机种子、软件版本和代码说明"
 ---
 
 # 《系统工程学报》稳健性与可复现性（jse-tju-robustness-reproducibility）

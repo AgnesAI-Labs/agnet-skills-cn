@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecj theory model for this task
   - Help me apply ecj theory model to my current project
-name_zh: "ECJ 理论模型"
-description_zh: >-
-  ECJ 理论模型：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志理论构建"
+description_zh: "为 The Economic Journal 稿件建立或收紧经济模型与机制：既用于纯理论论文的模型，也用于给简约式实证结果提供经济学含义的框架，检查假设、比较静态与实证设定的衔接。"
 examples_zh:
-  - 使用ECJ 理论模型处理此任务
-  - 帮我将ECJ 理论模型应用到当前项目中
+  - "我的 EJ 实证结果没有模型解释，帮我搭一个能说明背后经济机制的简单理论框架"
+  - "审稿人问我的理论模型假设是否合理，帮我把 The Economic Journal 这篇稿件的模型和比较静态再检查一遍"
 ---
 
 # Theory & Mechanism Model (ecj-theory-model)

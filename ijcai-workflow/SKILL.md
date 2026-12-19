@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ijcai workflow for this task
   - Help me apply ijcai workflow to my current project
-name_zh: "IJCAI 工作流程"
-description_zh: >-
-  IJCAI 工作流程：面向IJCAI的学术投稿与评审技能，围绕IJCAI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJCAI 项目流程"
+description_zh: "规划 IJCAI 或 IJCAI-ECAI 投稿项目的完整时间线：从选会场、摘要注册、全文与作者信息提交、PPI 缴费、summary reject 风险，到作者回复、录用通知、最终版、现场报告和产物发布。"
 examples_zh:
-  - 使用IJCAI 工作流程处理此任务
-  - 帮我将IJCAI 工作流程应用到当前项目中
+  - "按 IJCAI 2027 的时间表帮我安排这篇论文从摘要到最终版的计划"
+  - "IJCAI 的摘要、全文、作者信息和缴费截止分别是什么时候，怎么倒排？"
 ---
 
 # IJCAI Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iccv author response for this task
   - Help me apply iccv author response to my current project
-name_zh: "ICCV 作者回复"
-description_zh: >-
-  ICCV 作者回复：面向ICCV的学术投稿与评审技能，围绕ICCV 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICCV 审稿回复"
+description_zh: "针对 ICCV 审稿公布后仅一周、限一页的 author response 窗口：遵守官方模板，在没有附件和外部链接的限制下挑选最有说服力的证据，逐一回应同样赶截止日期的审稿人，并为随后的元评审写清立场。"
 examples_zh:
-  - 使用ICCV 作者回复处理此任务
-  - 帮我将ICCV 作者回复应用到当前项目中
+  - "ICCV 只给一周写一页 rebuttal，三位审稿人各提了三四个问题该怎么取舍"
+  - "帮我起草 ICCV 的一页回复信，不能放附件和链接，只能引用正文里的数字"
 ---
 
 # ICCV Author Response

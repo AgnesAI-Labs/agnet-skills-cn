@@ -14,12 +14,11 @@ tags:
 examples:
   - Use osdi workflow for this task
   - Help me apply osdi workflow to my current project
-name_zh: "OSDI 工作流程"
-description_zh: >-
-  OSDI 工作流程：面向OSDI的学术投稿与评审技能，围绕OSDI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OSDI 项目流程"
+description_zh: "全程管理一个 OSDI 投稿周期：从 12 月 1 日注册与 8 日截稿、无审稿回复的静默评审、3 月通知、录用后产物截止、6 月 shepherd 最终版到 7 月会议，并覆盖被拒后改投 SOSP 或 NSDI 的安排。"
 examples_zh:
-  - 使用OSDI 工作流程处理此任务
-  - 帮我将OSDI 工作流程应用到当前项目中
+  - "帮我做一个 OSDI 投稿的全年时间表，标清每个截止日要交什么"
+  - "OSDI 被拒了，帮我评估是转投 SOSP 还是 NSDI 并调整时间线"
 ---
 
 # OSDI Workflow

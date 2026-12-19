@@ -16,11 +16,10 @@ examples:
   - Use rss topic selection for this task
   - Help me apply rss topic selection to my current project
 name_zh: "RSS 选题定位"
-description_zh: >-
-  RSS 选题定位：面向RSS的学术投稿与评审技能，围绕RSS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断机器人项目是否契合 RSS（Robotics: Science and Systems）这一单轨精品会议的科学主张门槛，并根据主张类型、证据形态和受众建议改投 ICRA、IROS、CoRL、HRI、WAFR、T-RO 或 IJRR。"
 examples_zh:
-  - 使用RSS 选题定位处理此任务
-  - 帮我将RSS 选题定位应用到当前项目中
+  - "我这个机器人项目更适合投 RSS 还是 ICRA？"
+  - "帮我判断这篇稿子的主张是不是 RSS 要求的科学问题"
 ---
 
 # RSS Topic Selection

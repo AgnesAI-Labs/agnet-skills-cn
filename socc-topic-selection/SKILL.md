@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socc topic selection for this task
   - Help me apply socc topic selection to my current project
-name_zh: "SOCC 选题定位"
-description_zh: >-
-  SOCC 选题定位：面向SoCC的学术投稿与评审技能，围绕SOCC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 选题定位"
+description_zh: "决定云计算项目该投 SoCC 还是转投 OSDI、NSDI、EuroSys、ATC、SOSP 或 SIGMOD、VLDB 等数据会议：依据 SoCC 由 SIGMOD 与 SIGOPS 联合主办、欢迎测量与经验论文的特点，用换模型和换标签测试检验定位。"
 examples_zh:
-  - 使用SOCC 选题定位处理此任务
-  - 帮我将SOCC 选题定位应用到当前项目中
+  - "这个云系统项目该投 SoCC 还是 OSDI，帮我做个定位判断"
+  - "我的论文偏测量和小规模经验总结，适合 SoCC 吗"
 ---
 
 # SoCC Topic Selection

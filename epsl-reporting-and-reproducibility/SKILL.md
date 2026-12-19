@@ -15,12 +15,11 @@ tags:
 examples:
   - Use epsl reporting and reproducibility for this task
   - Help me apply epsl reporting and reproducibility to my current project
-name_zh: "EPSL 报告与可复现性"
-description_zh: >-
-  EPSL 报告与可复现性：面向Earth and Planetary Science Letters的学术投稿与评审技能，围绕EPSL 报告与可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球与行星科学快报数据报告与可复现性"
+description_zh: "为 Earth and Planetary Science Letters 稿件整理补充材料、数据可用性声明和 FAIR 数据存缴：按 Elsevier 研究数据政策，把地球化学表格、地震波形、古地磁数据、模型代码等存入 EarthChem、PANGAEA、IRIS、MagIC、Zenodo 等学科仓库。"
 examples_zh:
-  - 使用EPSL 报告与可复现性处理此任务
-  - 帮我将EPSL 报告与可复现性应用到当前项目中
+  - "这篇 EPSL 论文的数据该存到 EarthChem 还是 PANGAEA，帮我写数据可用性声明"
+  - "帮我整理 Earth and Planetary Science Letters 的补充材料清单和 FAIR 存缴计划"
 ---
 
 # Reporting & Reproducibility (epsl-reporting-and-reproducibility)

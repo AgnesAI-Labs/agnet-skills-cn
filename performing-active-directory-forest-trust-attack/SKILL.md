@@ -17,12 +17,11 @@ tags:
 examples:
   - Use performing active directory forest trust attack for this task
   - Help me apply performing active directory forest trust attack to my current project
-name_zh: "执行活动目录 Forest 信任攻击"
-description_zh: >-
-  执行活动目录 Forest 信任攻击：红队领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Active Directory 林信任安全审计"
+description_zh: "用 Impacket 和 ldap3 枚举并审计 Active Directory 林信任关系，分析 SID 过滤配置、提取信任密钥、检测跨林 SID 历史滥用，并评估域间 Kerberos 信任票据伪造风险，用于多林环境的红队评估。"
 examples_zh:
-  - 使用执行活动目录 Forest 信任攻击处理此任务
-  - 帮我将执行活动目录 Forest 信任攻击应用到当前项目中
+  - "审计我们两个 AD 林之间的信任关系，检查 SID 过滤是否配置正确"
+  - "用 Impacket 枚举林信任提取信任密钥并评估跨林权限提升风险"
 ---
 
 # Performing Active Directory Forest Trust Attack

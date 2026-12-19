@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jqte topic selection for this task
   - Help me apply jqte topic selection to my current project
-name_zh: "JQTE 选题定位"
-description_zh: >-
-  JQTE 选题定位：面向Journal of Quantitative and Technological Economics的学术投稿与评审技能，围绕JQTE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究选题"
+description_zh: "打磨《数量经济技术经济研究》的选题：把泛泛的实证想法收成有明确量化对象、方法侧新意且服务中国规划或技术决策的测度、预测或方法应用题目。适合尚未动笔、贡献形态还模糊时使用。"
 examples_zh:
-  - 使用JQTE 选题定位处理此任务
-  - 帮我将JQTE 选题定位应用到当前项目中
+  - "我有个模糊的实证想法，帮我把核心对象收成可量化的测度命题"
+  - "这个选题落在本刊数量经济还是技术经济主线上？方法新意够不够"
 ---
 
 # 选题（jqte-topic-selection）

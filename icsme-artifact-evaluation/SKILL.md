@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icsme artifact evaluation for this task
   - Help me apply icsme artifact evaluation to my current project
-name_zh: "ICSME 制品评估"
-description_zh: >-
-  ICSME 制品评估：面向ICSME的学术投稿与评审技能，围绕ICSME 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSME 产物评估"
+description_zh: "面向 ICSME 与 SCAM、VISSOFT 合办的产物评估与 ROSE Festival 打包研究产物，覆盖 IEEE 的 Open Research Object 与 Research Object Reviewed 徽章、DOI 归档，以及去匿名评审版与永久归档版的区别。"
 examples_zh:
-  - 使用ICSME 制品评估处理此任务
-  - 帮我将ICSME 制品评估应用到当前项目中
+  - "帮我把 ICSME 论文的工具和数据集整理成 ROSE Festival 产物评估提交包"
+  - "ICSME 产物评估的 IEEE 徽章分别要满足什么条件，我的复现包还差哪些？"
 ---
 
 # ICSME Artifact Evaluation

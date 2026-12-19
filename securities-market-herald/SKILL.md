@@ -15,12 +15,11 @@ tags:
 examples:
   - Use securities market herald for this task
   - Help me apply securities market herald to my current project
-name_zh: "Securities Market Herald 技能"
-description_zh: >-
-  Securities Market Herald 技能：面向中文社会科学期刊的学术投稿与评审技能，围绕Securities Market Herald 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《证券市场导报》选题定位"
+description_zh: "聚焦证券市场监管与资本市场实务的选刊定位，适合上市公司治理、信息披露、并购重组、资产定价与投资者行为研究；帮助判断金融监管是否为核心贡献并提供改写框架与拒稿风险提示。"
 examples_zh:
-  - 使用Securities Market Herald 技能处理此任务
-  - 帮我将Securities Market Herald 技能应用到当前项目中
+  - "这篇研究注册制与信息披露的稿子投《证券市场导报》合适吗？"
+  - "帮我核对《证券市场导报》的选题匹配度，并判断金融监管是不是论文的主线"
 ---
 
 # 《证券市场导报》投稿（securities-market-herald）

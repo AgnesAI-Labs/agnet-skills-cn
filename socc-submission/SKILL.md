@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socc submission for this task
   - Help me apply socc submission to my current project
-name_zh: "SOCC 投稿"
-description_zh: >-
-  SOCC 投稿：面向SoCC的学术投稿与评审技能，围绕SOCC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 投稿检查"
+description_zh: "按 HotCRP 要求审计 SoCC 投稿：核对两轮的摘要与全文截止时间、acmart/sigconf 的 12 页全文或 6 页短文限额（参考文献不计）、双匿名、系统与数据两方面的可复现性姿态，以及 AoE 截止前的桌拒风险排查。"
 examples_zh:
-  - 使用SOCC 投稿处理此任务
-  - 帮我将SOCC 投稿应用到当前项目中
+  - "SoCC 投稿前帮我审核页数、双匿名和 HotCRP 提交信息"
+  - "SoCC 摘要截止和全文截止差几天，帮我做一份投稿前检查"
 ---
 
 # SoCC Submission

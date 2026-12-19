@@ -14,12 +14,11 @@ tags:
 examples:
   - Use securing serverless functions for this task
   - Help me apply securing serverless functions to my current project
-name_zh: "加固无服务器 Functions"
-description_zh: >-
-  加固无服务器 Functions：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "无服务器函数安全加固"
+description_zh: "加固 AWS Lambda、Azure Functions 和 Google Cloud Functions：最小权限 IAM 角色、依赖漏洞扫描、集成密钥管理服务、输入校验、函数 URL 认证和运行时监控，适用于部署和 DevSecOps 审计。"
 examples_zh:
-  - 使用加固无服务器 Functions处理此任务
-  - 帮我将加固无服务器 Functions应用到当前项目中
+  - "帮我把这个带敏感权限的 Lambda 函数改成最小权限并接入 Secrets Manager"
+  - "审计我们的 Azure Functions，看看有没有硬编码密钥或过宽的角色"
 ---
 
 # Securing Serverless Functions

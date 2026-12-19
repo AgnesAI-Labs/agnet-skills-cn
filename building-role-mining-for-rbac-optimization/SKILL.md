@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building role mining for rbac optimization for this task
   - Help me apply building role mining for rbac optimization to my current project
-name_zh: "构建 ROLE 采矿 RBAC Optimization"
-description_zh: >-
-  构建 ROLE 采矿 RBAC Optimization：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "RBAC 角色挖掘与优化"
+description_zh: "用自底向上和自顶向下的角色挖掘方法（聚类算法、形式概念分析等），从现有用户权限分配中发现最优 RBAC 角色，合并重叠角色并落实最小权限，解决角色爆炸问题。"
 examples_zh:
-  - 使用构建 ROLE 采矿 RBAC Optimization处理此任务
-  - 帮我将构建 ROLE 采矿 RBAC Optimization应用到当前项目中
+  - "拿现有用户权限导出表做角色挖掘，把几千个重叠角色收敛成一套精简 RBAC 角色"
+  - "用形式概念分析重新设计我们的 RBAC 角色集，并给出最小权限建议"
 ---
 
 # Building Role Mining for RBAC Optimization

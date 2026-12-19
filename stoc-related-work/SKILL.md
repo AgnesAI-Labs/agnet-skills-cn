@@ -16,11 +16,10 @@ examples:
   - Use stoc related work for this task
   - Help me apply stoc related work to my current project
 name_zh: "STOC 相关工作"
-description_zh: >-
-  STOC 相关工作：面向STOC的学术投稿与评审技能，围绕STOC 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 STOC（ACM 计算理论研讨会）论文准确地放进理论文献脉络：梳理界改进的谱系，正确引用会议版、期刊版与预印本的不同年份，处理同时期的 arXiv 与 ECCC 工作，并保证自引在双盲下不泄露身份。"
 examples_zh:
-  - 使用STOC 相关工作处理此任务
-  - 帮我将STOC 相关工作应用到当前项目中
+  - "帮我梳理这篇 STOC 论文所在的界改进谱系，确认没有漏掉更优结果"
+  - "同时期有 arXiv 和 ECCC 上的竞争工作，在 STOC 相关工作里该怎么引用又不破坏双盲"
 ---
 
 # STOC Related Work

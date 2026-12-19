@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmac literature positioning for this task
   - Help me apply aejmac literature positioning to my current project
-name_zh: "Aejmac 文献定位"
-description_zh: >-
-  Aejmac 文献定位：面向AEJ Macroeconomics的学术投稿与评审技能，围绕Aejmac 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 宏观经济学文献定位"
+description_zh: "当 AEJ: Macro 稿件的贡献相对宏观前沿模糊或被低估时，帮助面向一般宏观读者定位边际贡献，同时对照定量理论前沿与识别实证两条文献，避免把贡献说成对某文的增量扩展。"
 examples_zh:
-  - 使用Aejmac 文献定位处理此任务
-  - 帮我将Aejmac 文献定位应用到当前项目中
+  - "审稿人问我和那篇经典论文的区别，帮我写清 AEJ Macro 的贡献定位"
+  - "我的稿子横跨理论和实证两条文献，引言该怎么定位自己？"
 ---
 
 # Literature Positioning (aejmac-literature-positioning)

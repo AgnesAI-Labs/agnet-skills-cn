@@ -15,11 +15,10 @@ examples:
   - Use iccv reproducibility for this task
   - Help me apply iccv reproducibility to my current project
 name_zh: "ICCV 可复现性"
-description_zh: >-
-  ICCV 可复现性：面向ICCV的学术投稿与评审技能，围绕ICCV 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 ICCV 论文的可复现性声明：ICCV 不强制算力报告表，因此需要在完整复现配方、基础模型与零样本评测协议固定、大尺度视觉训练的种子与方差披露等方面自行把关，并让结果在两年后仍然可核查。"
 examples_zh:
-  - 使用ICCV 可复现性处理此任务
-  - 帮我将ICCV 可复现性应用到当前项目中
+  - "ICCV 没有算力报告模板，我的 GPU 训练成本该写在哪里、写多细"
+  - "帮我把零样本评测的协议和随机种子整理成可复现的实验设置说明"
 ---
 
 # ICCV Reproducibility

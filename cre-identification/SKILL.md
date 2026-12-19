@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cre identification for this task
   - Help me apply cre identification to my current project
-name_zh: "CRE 识别"
-description_zh: >-
-  CRE 识别：面向China Rural Economy的学术投稿与评审技能，围绕CRE 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村经济因果识别"
+description_zh: "当实证识别成为《中国农村经济》稿件瓶颈时压测农户与村级准实验设计（DID、IV、RDD、PSM），重点处理农户自选择和农村特有内生性，回应 staggered DID 的异质性处理批评并检查弱工具变量。"
 examples_zh:
-  - 使用CRE 识别处理此任务
-  - 帮我将CRE 识别应用到当前项目中
+  - "我的农户合作社入社效应只有 OLS，按《中国农村经济》要求该怎么补因果识别？"
+  - "审稿人质疑我的 DID 没处理异质性处理效应，帮我检查并改用 Callaway-Sant'Anna"
 ---
 
 # 因果识别策略（cre-identification）

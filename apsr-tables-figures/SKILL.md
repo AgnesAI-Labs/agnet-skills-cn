@@ -15,12 +15,11 @@ tags:
 examples:
   - Use apsr tables figures for this task
   - Help me apply apsr tables figures to my current project
-name_zh: "APSR 表格与图表"
-description_zh: >-
-  APSR 表格与图表：面向American Political Science Review的学术投稿与评审技能，围绕APSR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学评论图表制作"
+description_zh: "为《美国政治学评论》稿件设计表格与图，要求每张图表自包含、可读并计入字数预算（APSR 字数包含正文图表和脚注），也帮助判断哪些结果应移入在线附录而不挤占正文。"
 examples_zh:
-  - 使用APSR 表格与图表处理此任务
-  - 帮我将APSR 表格与图表应用到当前项目中
+  - "APSR 字数超了，帮我决定哪些表格移到在线附录、正文主表怎么精简"
+  - "APSR 主结果图怎么画才能不看正文也能读懂并说明估计量和样本？"
 ---
 
 # Tables & Figures (apsr-tables-figures)

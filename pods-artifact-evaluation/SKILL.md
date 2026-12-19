@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pods artifact evaluation for this task
   - Help me apply pods artifact evaluation to my current project
-name_zh: "PODS 制品评估"
-description_zh: >-
-  PODS 制品评估：面向PODS的学术投稿与评审技能，围绕PODS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODS 产物评估"
+description_zh: "处理 ACM PODS 的理论版产物要求：该研讨会没有系统式产物赛道，替代物是随投稿提交的完整证明附录、可核查的结论到证明对照表和 arXiv 完整版；只有当论文声称实用性时才需要诚实可选的代码产物。"
 examples_zh:
-  - 使用PODS 制品评估处理此任务
-  - 帮我将PODS 制品评估应用到当前项目中
+  - "PODS 没有 artifact track，我该交什么来替代产物？"
+  - "帮我把 PODS 论文里每个定理对应到附录证明，并准备 arXiv 完整版"
 ---
 
 # PODS Artifact Evaluation

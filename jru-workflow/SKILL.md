@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jru workflow for this task
   - Help me apply jru workflow to my current project
-name_zh: "JRU 工作流程"
-description_zh: >-
-  JRU 工作流程：面向Journal of RISK and Uncertainty的学术投稿与评审技能，围绕JRU 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "风险与不确定性杂志项目流程"
+description_zh: "判断《风险与不确定性杂志》（JRU）稿件当前阶段应使用哪个 jru-* 子技能，并给出从选题、理论模型到投稿和审稿回复的顺序。只做路由，不替代各个专门技能。"
 examples_zh:
-  - 使用JRU 工作流程处理此任务
-  - 帮我将JRU 工作流程应用到当前项目中
+  - "JRU 稿子模型写完了，下一步该用哪个子技能"
+  - "帮我排一下投 JRU 从选题到回复信的完整流程"
 ---
 
 # JRU Workflow Router (jru-workflow)

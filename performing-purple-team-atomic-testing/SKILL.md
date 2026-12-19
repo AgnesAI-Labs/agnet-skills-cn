@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing purple team atomic testing for this task
   - Help me apply performing purple team atomic testing to my current project
-name_zh: "执行 Purple 团队 Atomic 测试"
-description_zh: >-
-  执行 Purple 团队 Atomic 测试：紫队领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "紫队原子测试"
+description_zh: "通过 Invoke-AtomicRedTeam 执行映射到 MITRE ATT&CK 的 Atomic Red Team 测试，生成 ATT&CK Navigator 覆盖热图，与 Sigma 规则关联结果并运行检测验证闭环衡量蓝队可见性。"
 examples_zh:
-  - 使用执行 Purple 团队 Atomic 测试处理此任务
-  - 帮我将执行 Purple 团队 Atomic 测试应用到当前项目中
+  - "用 Atomic Red Team 对这几项 ATT&CK 技术做验证，看我们的 Sigma 规则会不会报警"
+  - "跑一遍原子测试并生成 ATT&CK Navigator 覆盖热图"
 ---
 
 # Performing Purple Team Atomic Testing

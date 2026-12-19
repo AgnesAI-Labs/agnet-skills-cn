@@ -14,12 +14,11 @@ tags:
 examples:
   - Use atc writing style for this task
   - Help me apply atc writing style to my current project
-name_zh: "ATC 写作风格"
-description_zh: >-
-  ATC 写作风格：面向ATC的学术投稿与评审技能，围绕ATC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ATC 写作规范"
+description_zh: "撰写或修改 ATC 系统论文，让前两页能独立撑过首轮阅读、按实现与测量组织叙事、在收益旁如实报告成本，并守住双栏 12 页（含附录）的篇幅预算。"
 examples_zh:
-  - 使用ATC 写作风格处理此任务
-  - 帮我将ATC 写作风格应用到当前项目中
+  - "帮我重写 ATC 论文前两页，让审稿人不读后文也能抓住贡献"
+  - "ATC 论文要在同一张图里报告成本和收益，怎么写才清楚？"
 ---
 
 # ATC Writing Style

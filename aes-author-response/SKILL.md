@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aes author response for this task
   - Help me apply aes author response to my current project
-name_zh: "AES 作者回复"
-description_zh: >-
-  AES 作者回复：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报审稿回复"
+description_zh: "《电子学报》收到退修或修改后再审通知后，把外审专家的分条意见拆成编号条目，起草逐条修改说明对照表、在正文标注修改痕迹，礼貌处理矛盾意见或补实验要求，并把握修回期限。"
 examples_zh:
-  - 使用AES 作者回复处理此任务
-  - 帮我将AES 作者回复应用到当前项目中
+  - "《电子学报》退修了，帮我把三位外审专家的意见整理成逐条修改说明"
+  - "审稿人要求补实验但另一位说没必要，修改说明里怎么回应才稳妥？"
 ---
 
 # 《电子学报》审稿意见答复与修回

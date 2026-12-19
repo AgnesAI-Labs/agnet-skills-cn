@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature energy for this task
   - Help me apply nature energy to my current project
-name_zh: "自然能源"
-description_zh: >-
-  自然能源：面向英文学术期刊的学术投稿与评审技能，围绕自然能源提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·能源》期刊匹配"
+description_zh: "能源研究稿件与 Nature Energy 的契合度：该刊覆盖能源生产、输配、存储与使用的全链条，要求太阳能电池或储能材料等结果对整个能源研究界有意义，能源政策研究则须立足技术现实。"
 examples_zh:
-  - 使用自然能源处理此任务
-  - 帮我将自然能源应用到当前项目中
+  - "我的钙钛矿电池论文只能吸引材料同行，能投 Nature Energy 吗？"
+  - "按 Nature Energy 的跨学科标准检查这篇储能系统论文的意义和体例"
 ---
 
 # Nature Energy (nature-energy)

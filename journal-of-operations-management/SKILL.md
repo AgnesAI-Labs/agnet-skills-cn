@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of operations management for this task
   - Help me apply journal of operations management to my current project
-name_zh: "期刊运营管理"
-description_zh: >-
-  期刊运营管理：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊运营管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JOM 运营管理期刊匹配"
+description_zh: "判断运营与供应链管理实证稿件是否适合 Journal of Operations Management（注意与管理学 Journal of Management 区分），该刊偏重问卷、行为与理论驱动的实证研究并重视构念测量，帮助匹配设计与投稿要求。"
 examples_zh:
-  - 使用期刊运营管理处理此任务
-  - 帮我将期刊运营管理应用到当前项目中
+  - "这篇供应链韧性问卷调查稿适合投 Journal of Operations Management 吗？"
+  - "投 JOM 运营管理前检查构念测量和研究设计"
 ---
 
 # Journal of Operations Management (journal-of-operations-management)

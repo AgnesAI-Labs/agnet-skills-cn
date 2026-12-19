@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nejm rebuttal for this task
   - Help me apply nejm rebuttal to my current project
-name_zh: "NEJM 审稿回复"
-description_zh: >-
-  NEJM 审稿回复：面向NEJM的学术投稿与评审技能，围绕NEJM 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新英格兰医学杂志审稿回复"
+description_zh: "收到《新英格兰医学杂志》（NEJM）审稿意见后处理决定信与统计审稿人的意见：先读编辑强调和否决点，逐条引用评论、回复和修改后正文，起草逐点回复信，且只在正文实际修改后使用。"
 examples_zh:
-  - 使用NEJM 审稿回复处理此任务
-  - 帮我将NEJM 审稿回复应用到当前项目中
+  - "NEJM 的审稿意见里统计审稿人提了一堆问题，帮我按优先顺序逐条回复"
+  - "编辑给了拒稿但可重投，回复信里怎么回应他强调的 ITT 分析要求？"
 ---
 
 # Response to Reviewers (nejm-rebuttal)

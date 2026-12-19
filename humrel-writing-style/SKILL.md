@@ -14,12 +14,11 @@ tags:
 examples:
   - Use humrel writing style for this task
   - Help me apply humrel writing style to my current project
-name_zh: "Humrel 写作风格"
-description_zh: >-
-  Humrel 写作风格：面向Human Relations的学术投稿与评审技能，围绕Humrel 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Human Relations 写作风格"
+description_zh: "打磨 Human Relations 全稿的行文与叙事：采用反思性、理论投入的语域，重组引言与摘要，在 13000 词上限内组织文章结构，让写作达到该刊的社科理论气质；不改理论或分析。"
 examples_zh:
-  - 使用Humrel 写作风格处理此任务
-  - 帮我将Humrel 写作风格应用到当前项目中
+  - "我的 HR 稿子写得太像枯燥的定量报告，帮我改成 Human Relations 的理论投入式写法"
+  - "帮我重写 Human Relations 文章的摘要和引言，并把全稿压进 13000 词"
 ---
 
 # Writing Style & Craft (humrel-writing-style)

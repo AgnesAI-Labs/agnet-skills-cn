@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acmmm experiments for this task
   - Help me apply acmmm experiments to my current project
-name_zh: "ACMMM 实验"
-description_zh: >-
-  ACMMM 实验：面向ACM MM的学术投稿与评审技能，围绕ACMMM 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 实验设计"
+description_zh: "设计或审查 ACM MM 论文的实验：按模态配平基线、用消融隔离跨模态融合的增益、主观结论补用户研究或 QoE 测量、处理数据集与媒体授权，并如实报告算力开销，让证据撑得起多媒体主张。"
 examples_zh:
-  - 使用ACMMM 实验处理此任务
-  - 帮我将ACMMM 实验应用到当前项目中
+  - "审稿人说我的跨模态增益说不清，实验该怎么补消融？"
+  - "ACM MM 论文的主观评价需要做用户研究吗，怎么设计？"
 ---
 
 # ACM MM Experiments

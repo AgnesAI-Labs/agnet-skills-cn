@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acl writing style for this task
   - Help me apply acl writing style to my current project
-name_zh: "ACL 写作风格"
-description_zh: >-
-  ACL 写作风格：面向ACL的学术投稿与评审技能，围绕ACL 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACL 写作规范"
+description_zh: "按计算语言学写作习惯修改 ACL 论文：以任务为先导框架、用贴合定量错误分析的语言学例子说明问题、把语言结论限定在实测语种范围内、注意 LLM 时代的表述纪律、匿名自引与 Limitations 写法，并压缩到 8 页或 4 页 ACL 格式。"
 examples_zh:
-  - 使用ACL 写作风格处理此任务
-  - 帮我将ACL 写作风格应用到当前项目中
+  - "帮我重写 ACL 论文的引言，把任务和语言现象放在最前面"
+  - "这篇 ACL 稿件要压到 8 页，帮我精简同时保留语言例子和 Limitations"
 ---
 
 # ACL Writing Style

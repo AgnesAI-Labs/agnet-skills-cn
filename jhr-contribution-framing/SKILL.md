@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jhr contribution framing for this task
   - Help me apply jhr contribution framing to my current project
-name_zh: "JHR 贡献定位"
-description_zh: >-
-  JHR 贡献定位：面向Journal of Human Resources的学术投稿与评审技能，围绕JHR 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHR 人力资源杂志贡献凝练"
+description_zh: "把《人力资源杂志》（JHR）的贡献主张凝练在应用微观经济学上：强调可信的设计型证据、公共政策相关性，把效应量换算成人力资本的自然单位，并明确与前人已发表估计的对照。"
 examples_zh:
-  - 使用JHR 贡献定位处理此任务
-  - 帮我将JHR 贡献定位应用到当前项目中
+  - "我的 JHR 稿子估计很扎实但贡献看不出来，帮我按政策相关性重写贡献段"
+  - "帮我把效应量换算成教育年限或收入百分比这类人力资本单位"
 ---
 
 # Contribution Framing (jhr-contribution-framing)

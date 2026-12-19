@@ -15,12 +15,11 @@ tags:
 examples:
   - Use kdd camera ready for this task
   - Help me apply kdd camera ready to my current project
-name_zh: "KDD 终稿准备"
-description_zh: >-
-  KDD 终稿准备：面向KDD的学术投稿与评审技能，围绕KDD 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "KDD 最终版准备"
+description_zh: "KDD 录用后的 ACM 会议论文集准备，核算 12 页中 9 页正文、3 页参考文献加附录的页数预算，处理 ACM e-rights、TAPS 源文件编译、ACM Open 开放获取费用、去除匿名和数字图书馆元数据。"
 examples_zh:
-  - 使用KDD 终稿准备处理此任务
-  - 帮我将KDD 终稿准备应用到当前项目中
+  - "KDD 录用了，帮我把最终版的页数安排和 TAPS 编译问题理一遍"
+  - "我的 LaTeX 本地能编译但 TAPS 报错，帮我检查 acmart 格式和 e-rights 流程"
 ---
 
 # KDD Camera Ready

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use edbt author response for this task
   - Help me apply edbt author response to my current project
-name_zh: "EDBT 作者回复"
-description_zh: >-
-  EDBT 作者回复：面向EDBT的学术投稿与评审技能，围绕EDBT 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EDBT 作者答复"
+description_zh: "起草 EDBT 两轮作者回复：初评后的简短 author-feedback 回复，以及进入 revise 后随修订稿提交、由原审稿人在同一周期内重读的逐条修改说明信，把每条意见对应到具体改动。"
 examples_zh:
-  - 使用EDBT 作者回复处理此任务
-  - 帮我将EDBT 作者回复应用到当前项目中
+  - "EDBT 初评意见出来了，帮我写一段简短有力的 author-feedback 回复"
+  - "EDBT 给了 revise，帮我写 change letter，把每条审稿意见对应到正文的具体修改"
 ---
 
 # EDBT Author Response

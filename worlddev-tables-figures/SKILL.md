@@ -15,12 +15,11 @@ tags:
 examples:
   - Use worlddev tables figures for this task
   - Help me apply worlddev tables figures to my current project
-name_zh: "Worlddev 表格与图表"
-description_zh: >-
-  Worlddev 表格与图表：面向World Development的学术投稿与评审技能，围绕Worlddev 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展图表制作"
+description_zh: "改造《世界发展》稿件中过于拥挤、满篇星号或让跨学科读者看不懂的表格、地图和质性展示，让每个展示都能独立回答一个发展问题，并呈现可解释的效应量。"
 examples_zh:
-  - 使用Worlddev 表格与图表处理此任务
-  - 帮我将Worlddev 表格与图表应用到当前项目中
+  - "我的回归表全是星号，世界发展的跨学科读者看不懂，帮我改成报告置信区间的版本"
+  - "这篇地理研究没配地图，帮我设计一张能讲清空间差异的图"
 ---
 
 # Tables, Figures & Qualitative Displays (worlddev-tables-figures)

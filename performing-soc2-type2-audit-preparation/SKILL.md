@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing soc2 type2 audit preparation for this task
   - Help me apply performing soc2 type2 audit preparation to my current project
-name_zh: "执行 Soc2 Type2 审计 Preparation"
-description_zh: >-
-  执行 Soc2 Type2 审计 Preparation：治理、风险与合规领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SOC 2 Type II 审计准备"
+description_zh: "自动化 SOC 2 Type II 审计准备，对照 AICPA 信任服务准则 CC1-CC9 做差距评估，从 AWS、Azure、GCP、Okta、GitHub、Jira 等收集证据，验证控制有效运行并跟踪整改。"
 examples_zh:
-  - 使用执行 Soc2 Type2 审计 Preparation处理此任务
-  - 帮我将执行 Soc2 Type2 审计 Preparation应用到当前项目中
+  - "我们准备做 SOC 2 Type II 审计，先对照 Trust Services Criteria 做一次差距评估"
+  - "自动从 AWS、Okta 和 GitHub 收集控制运行证据，整理成审计材料"
 ---
 
 # Performing SOC 2 Type II Audit Preparation

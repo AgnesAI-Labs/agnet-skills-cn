@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing graphql security assessment for this task
   - Help me apply performing graphql security assessment to my current project
-name_zh: "执行 GraphQL 安全评估"
-description_zh: >-
-  执行 GraphQL 安全评估：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GraphQL 安全评估"
+description_zh: "在授权安全测试中评估 GraphQL API 的内省信息泄露、注入攻击、授权缺陷与拒绝服务漏洞，覆盖 SPA 与移动端后端、GraphQL 网关及联邦架构等场景。"
 examples_zh:
-  - 使用执行 GraphQL 安全评估处理此任务
-  - 帮我将执行 GraphQL 安全评估应用到当前项目中
+  - "对这套 React 前端调用的 GraphQL API 做一轮安全评估"
+  - "用 InQL 扫描 GraphQL 端点，检查字段级授权和注入问题"
 ---
 
 # Performing GraphQL Security Assessment

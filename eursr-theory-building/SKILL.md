@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eursr theory building for this task
   - Help me apply eursr theory building to my current project
-name_zh: "EURSR 理论构建"
-description_zh: >-
-  EURSR 理论构建：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论理论构建"
+description_zh: "把 ESR 稿件的理论论证打磨成可迁移的机制与可检验假设，通常采用宏观—微观（制度到个体结果）框架，避免机制只绑定单一国家或单波数据。"
 examples_zh:
-  - 使用EURSR 理论构建处理此任务
-  - 帮我将EURSR 理论构建应用到当前项目中
+  - "我的模型结果不错但理论机制很薄，帮我建成宏观—微观论证"
+  - "怎么把这份欧洲多国数据里的发现提炼成可检验的假说？"
 ---
 
 # Theory & Argument Building (eursr-theory-building)

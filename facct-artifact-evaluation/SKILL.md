@@ -15,12 +15,11 @@ tags:
 examples:
   - Use facct artifact evaluation for this task
   - Help me apply facct artifact evaluation to my current project
-name_zh: "FACCT 制品评估"
-description_zh: >-
-  FACCT 制品评估：面向FAccT的学术投稿与评审技能，围绕FACCT 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 产物评估"
+description_zh: "为 ACM FAccT 论文准备透明度与问责配套材料：数据集数据表、模型卡、数据声明、审计与影响评估文档及代码数据发布；FAccT 不跑 ACM 徽章评审，而是看重这些文档的可信度及其与论文危害主张的一致性。"
 examples_zh:
-  - 使用FACCT 制品评估处理此任务
-  - 帮我将FACCT 制品评估应用到当前项目中
+  - "FAccT 论文要求的数据集数据表和模型卡该怎么写？"
+  - "匿名评审版和公开版的补充材料要分开准备吗？"
 ---
 
 # FAccT Artifact Evaluation

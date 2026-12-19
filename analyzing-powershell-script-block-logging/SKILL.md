@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing powershell script block logging for this task
   - Help me apply analyzing powershell script block logging to my current project
-name_zh: "分析 PowerShell Script BLOCK 日志"
-description_zh: >-
-  分析 PowerShell Script BLOCK 日志：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "PowerShell 脚本块日志分析"
+description_zh: "用 python-evtx 解析 EVTX 中的 PowerShell 脚本块日志（事件 ID 4104），重组多段脚本，并通过信息熵和模式匹配检测 Base64 编码命令、Invoke-Expression 滥用、下载执行和 AMSI 绕过尝试。"
 examples_zh:
-  - 使用分析 PowerShell Script BLOCK 日志处理此任务
-  - 帮我将分析 PowerShell Script BLOCK 日志应用到当前项目中
+  - "用 python-evtx 解析这份 PowerShell 日志，把混淆的 Base64 命令还原出来"
+  - "检查 4104 事件里有没有下载执行和 AMSI 绕过的脚本"
 ---
 
 

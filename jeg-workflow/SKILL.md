@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeg workflow for this task
   - Help me apply jeg workflow to my current project
-name_zh: "JEG 工作流程"
-description_zh: >-
-  JEG 工作流程：面向Journal of Economic Growth的学术投稿与评审技能，围绕JEG 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济增长杂志项目流程"
+description_zh: "《经济增长杂志》全稿生命周期的导向路由，覆盖理论与实证两条分支，按论文类型和所处阶段指向其余十一个 jeg 子技能，并提示专业刊的契合度门槛。"
 examples_zh:
-  - 使用JEG 工作流程处理此任务
-  - 帮我将JEG 工作流程应用到当前项目中
+  - "我准备把这篇增长论文投 JEG，从选题到投稿该怎么排流程"
+  - "我的 JEG 稿件是理论、实证还是定量混合型，下一步该用哪个技能"
 ---
 
 # JEG Manuscript Workflow (jeg-workflow)

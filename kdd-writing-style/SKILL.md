@@ -15,11 +15,10 @@ examples:
   - Use kdd writing style for this task
   - Help me apply kdd writing style to my current project
 name_zh: "KDD 写作风格"
-description_zh: >-
-  KDD 写作风格：面向KDD的学术投稿与评审技能，围绕KDD 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 KDD 稿件改成该会议的表达风格，要求首页就交代数据形态、机制与规模证据，每个效率形容词都对应设计决策，双栏 sigconf 排版下控制篇幅，涵盖 Research 与 ADS 的语气差异、数据集规模写法、贡献要点和 8 页压缩。"
 examples_zh:
-  - 使用KDD 写作风格处理此任务
-  - 帮我将KDD 写作风格应用到当前项目中
+  - "帮我按 KDD 风格重写引言，把数据规模和机制放在第一页"
+  - "帮我压缩这篇 KDD 论文到 8 页并改写贡献列表"
 ---
 
 # KDD Writing Style

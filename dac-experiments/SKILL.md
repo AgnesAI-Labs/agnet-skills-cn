@@ -14,12 +14,11 @@ tags:
 examples:
   - Use dac experiments for this task
   - Help me apply dac experiments to my current project
-name_zh: "DAC 实验"
-description_zh: >-
-  DAC 实验：面向DAC的学术投稿与评审技能，围绕DAC 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "DAC 实验设计"
+description_zh: "设计或审计 DAC Research Manuscript 的实验评估：选用 ISPD、EPFL、ISCAS/ITC、TAU、CircuitNet、OpenROAD 等标准 EDA 基准，设置公平的 SOTA 基线，按基准逐一报告 QoR/PPA 与运行时间，做隔离机制的消融，并在 ML-for-EDA 中防范基准污染。DAC 审稿人主要看 QoR 比较是否公平、标准和可复现。"
 examples_zh:
-  - 使用DAC 实验处理此任务
-  - 帮我将DAC 实验应用到当前项目中
+  - "帮我检查 DAC 论文的布局布线评估：基准套件、基线和 QoR 报告符不符合审稿人期待？"
+  - "我的 ML-for-EDA 实验可能和训练基准重叠，怎么设计防污染的评估协议？"
 ---
 
 # DAC Experiments

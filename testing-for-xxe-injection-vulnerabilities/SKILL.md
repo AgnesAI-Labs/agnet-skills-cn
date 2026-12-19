@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing for xxe injection vulnerabilities for this task
   - Help me apply testing for xxe injection vulnerabilities to my current project
-name_zh: "测试 XXE 注入漏洞"
-description_zh: >-
-  测试 XXE 注入漏洞：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "XXE 注入漏洞测试"
+description_zh: "在授权渗透测试中发现并利用 XML 外部实体（XXE）注入漏洞，通过读取服务器文件、发起 SSRF 和带外数据外带验证风险，覆盖 SOAP 接口及 DOCX、XLSX、SVG 等文件上传场景。"
 examples_zh:
-  - 使用测试 XXE 注入漏洞处理此任务
-  - 帮我将测试 XXE 注入漏洞应用到当前项目中
+  - "用 XXEinjector 测试这个 XML 接口能不能通过 XXE 读取 /etc/passwd"
+  - "帮我检查这个支持 SVG 和 DOCX 上传的功能有没有盲打 XXE"
 ---
 
 # Testing for XXE Injection Vulnerabilities

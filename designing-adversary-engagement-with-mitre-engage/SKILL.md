@@ -16,12 +16,11 @@ tags:
 examples:
   - Use designing adversary engagement with mitre engage for this task
   - Help me apply designing adversary engagement with mitre engage to my current project
-name_zh: "设计对手评估 MITRE Engage"
-description_zh: >-
-  设计对手评估 MITRE Engage：欺骗技术领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MITRE Engage 对抗交战设计"
+description_zh: "用 MITRE Engage 框架规划、运行和度量对抗交战行动，依据 Engage 矩阵（Prepare、Expose、Affect、Elicit、Understand）和十步流程，把蜜罐、蜜标、canary 令牌等部署映射到 ATT&CK 技术与可度量目标。"
 examples_zh:
-  - 使用设计对手评估 MITRE Engage处理此任务
-  - 帮我将设计对手评估 MITRE Engage应用到当前项目中
+  - "我们部署了不少蜜罐和蜜标但没有统一策略，帮我按 MITRE Engage 设计一套对抗交战计划"
+  - "针对某个特定威胁行为体，用 Engage 矩阵挑选诱骗活动并定下可衡量的行动目标"
 ---
 
 # Designing Adversary Engagement with MITRE Engage

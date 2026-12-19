@@ -15,12 +15,11 @@ tags:
 examples:
   - Use geb identification strategy for this task
   - Help me apply geb identification strategy to my current project
-name_zh: "GEB 识别策略"
-description_zh: >-
-  GEB 识别策略：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为识别策略"
+description_zh: "检验 Games and Economic Behavior 理论论文的逻辑架构：假设是否各司其职、定理陈述与证明是否严密易读、结果是否具有恰当的一般性，以及行为实验如何干净地区分竞争性策略理论。"
 examples_zh:
-  - 使用GEB 识别策略处理此任务
-  - 帮我将GEB 识别策略应用到当前项目中
+  - "帮我检查这个博弈论定理的证明有没有隐含假设和错误步骤"
+  - "审稿人可能问去掉这个假设是否还成立，帮我加固 GEB 论文的定理表述"
 ---
 
 # Identification Strategy — Assumptions, Results & Proofs (geb-identification-strategy)

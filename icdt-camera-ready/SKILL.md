@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icdt camera ready for this task
   - Help me apply icdt camera ready to my current project
-name_zh: "ICDT 终稿准备"
-description_zh: >-
-  ICDT 终稿准备：面向ICDT的学术投稿与评审技能，围绕ICDT 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDT 最终版准备"
+description_zh: "为录用的 ICDT 论文准备 LIPIcs 最终版：使用 lipics-v2021 模板、补齐强制 ACM CCS 概念与关键词、作者 ORCID、解除匿名、保留完整证明与完整版链接、采用 CC-BY 许可，并通过 Dagstuhl/DROPS 的出版检查以生成 DOI。"
 examples_zh:
-  - 使用ICDT 终稿准备处理此任务
-  - 帮我将ICDT 终稿准备应用到当前项目中
+  - "ICDT 录用了，帮我按 lipics-v2021 模板检查最终版和 ORCID 等元数据"
+  - "ICDT camera-ready 需要解除匿名并补全证明，帮我列一个检查清单"
 ---
 
 # ICDT Camera-Ready

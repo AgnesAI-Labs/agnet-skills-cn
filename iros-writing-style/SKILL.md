@@ -15,11 +15,10 @@ examples:
   - Use iros writing style for this task
   - Help me apply iros writing style to my current project
 name_zh: "IROS 写作风格"
-description_zh: >-
-  IROS 写作风格：面向IROS的学术投稿与评审技能，围绕IROS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 IROS 的写作偏好修改论文：开头直入机器人任务和具身约束，用集成系统而非单点模块的叙事，把参考文献计入页数且没有补充 PDF，保持双盲措辞，把演示口吻改写成数字支撑的陈述，并用图表优先的结构承载论证。"
 examples_zh:
-  - 使用IROS 写作风格处理此任务
-  - 帮我将IROS 写作风格应用到当前项目中
+  - "帮我改写 IROS 论文开头，把机器人平台、任务和物理难点放到第一段"
+  - "审稿人说我写得太像产品演示，帮我把这些效果描述改成有数字支撑的表述"
 ---
 
 # IROS Writing Style

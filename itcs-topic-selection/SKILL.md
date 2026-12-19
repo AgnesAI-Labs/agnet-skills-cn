@@ -16,11 +16,10 @@ examples:
   - Use itcs topic selection for this task
   - Help me apply itcs topic selection to my current project
 name_zh: "ITCS 选题定位"
-description_zh: >-
-  ITCS 选题定位：面向ITCS的学术投稿与评审技能，围绕ITCS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一项理论计算机科学成果该投 ITCS 还是分流到 STOC、FOCS、SODA、CCC、ICALP、TCC 或期刊：用概念新颖性标准区分 ITCS 与偏重技术深度的同级会议，考察它是否提出了值得追问的新问题、新模型或新联系。"
 examples_zh:
-  - 使用ITCS 选题定位处理此任务
-  - 帮我将ITCS 选题定位应用到当前项目中
+  - "我这个理论结果该投 ITCS 还是 STOC？帮我用概念新颖性判断一下"
+  - "ITCS 偏重新问题和新模型，帮我把论文的新颖点说得更符合它的定位"
 ---
 
 # ITCS Topic Selection

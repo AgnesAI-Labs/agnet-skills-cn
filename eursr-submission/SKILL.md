@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eursr submission for this task
   - Help me apply eursr submission to my current project
-name_zh: "EURSR 投稿"
-description_zh: >-
-  EURSR 投稿：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论投稿检查"
+description_zh: "通过 ScholarOne Manuscripts 提交 ESR 前的最终核查：匿名稿准备、字数与摘要上限、牛津大学出版社作者-年份引文体例、数据可用性声明和复现包就绪情况。"
 examples_zh:
-  - 使用EURSR 投稿处理此任务
-  - 帮我将EURSR 投稿应用到当前项目中
+  - "明天要交 ESR 了，帮我检查匿名稿和字数上限"
+  - "ESR 的 Data Availability Statement 该怎么准备？"
 ---
 
 # Submission Preflight (eursr-submission)

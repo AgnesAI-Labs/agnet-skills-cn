@@ -15,12 +15,11 @@ tags:
 examples:
   - Use focs artifact evaluation for this task
   - Help me apply focs artifact evaluation to my current project
-name_zh: "FOCS 制品评估"
-description_zh: >-
-  FOCS 制品评估：面向FOCS的学术投稿与评审技能，围绕FOCS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FOCS 产物评估"
+description_zh: "规划 FOCS 论文周边的可核查证据：该会没有 artifact track，公开的 arXiv 或 ECCC 完整版才是事实上的产物，技能指导整理证明证书、检查代码与 IEEE Xplore 版本的分工。"
 examples_zh:
-  - 使用FOCS 制品评估处理此任务
-  - 帮我将FOCS 制品评估应用到当前项目中
+  - "投 FOCS 的论文需要准备 artifact 吗？该把完整证明和检查脚本放在哪里？"
+  - "帮我规划 FOCS 论文的公开完整版、证明证书和 checker 代码"
 ---
 
 # FOCS Artifact Evaluation

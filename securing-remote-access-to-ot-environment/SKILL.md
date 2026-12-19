@@ -16,12 +16,11 @@ tags:
 examples:
   - Use securing remote access to ot environment for this task
   - Help me apply securing remote access to ot environment to my current project
-name_zh: "加固遥感访问 OT 环境"
-description_zh: >-
-  加固遥感访问 OT 环境：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OT 环境远程访问安全设计"
+description_zh: "为操作员、工程师和厂商设计 OT/ICS 环境的远程访问方案：跳板机架构、多因素认证、会话录制、特权访问管理、厂商访问控制，并满足 IEC 62443 与 NERC CIP-005 要求。"
 examples_zh:
-  - 使用加固遥感访问 OT 环境处理此任务
-  - 帮我将加固遥感访问 OT 环境应用到当前项目中
+  - "给我们的 OT 网络设计一套带 MFA 和会话录制的跳板机远程访问架构"
+  - "厂商要远程维护 PLC，怎么按 CIP-005-7 要求配置远程访问和会话审计"
 ---
 
 # Securing Remote Access to OT Environment

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use qe submission for this task
   - Help me apply qe submission to my current project
-name_zh: "QE 投稿"
-description_zh: >-
-  QE 投稿：面向Quantitative Economics的学术投稿与评审技能，围绕QE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QE 定量经济学投稿检查"
+description_zh: "提交《定量经济学》（QE）前的最后核查：通过 Econometric Society 在线投稿系统逐项确认作者会籍门槛、投稿费、PDF 排版与行数限制、转投 Econometrica 的选项和公开预印本要求，同时检查全文不用显著性星号。适合临近截止时做定稿把关，不负责撰写正文。"
 examples_zh:
-  - 使用QE 投稿处理此任务
-  - 帮我将QE 投稿应用到当前项目中
+  - "明天要在 Econometric Society 系统投 QE，帮我逐项核对会籍、投稿费和 PDF 格式"
+  - "QE 投稿能选转投 Econometrica 吗？公开预印本有没有强制要求？"
 ---
 
 # Submission Preflight (qe-submission)

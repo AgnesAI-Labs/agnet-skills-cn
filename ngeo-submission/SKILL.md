@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ngeo submission for this task
   - Help me apply ngeo submission to my current project
-name_zh: "NGEO 投稿"
-description_zh: >-
-  NGEO 投稿：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》投稿检查"
+description_zh: "Nature Geoscience 投稿前的最终预检：约 3,000 词正文、200 词摘要、90 字符标题、4–6 个图表、约 50 条参考文献，以及在线方法、补充信息、Reporting Summary、数据与代码可用性声明和 Editorial Manager 元数据。只检查就绪程度，不代写内容。"
 examples_zh:
-  - 使用NGEO 投稿处理此任务
-  - 帮我将NGEO 投稿应用到当前项目中
+  - "今晚要在 Editorial Manager 提交 Nature Geoscience，帮我做最后一轮格式和文件检查"
+  - "按 Nature Geoscience 的要求核对字数、摘要、图表数和 Reporting Summary"
 ---
 
 # Nature Geoscience Submission Preflight (ngeo-submission)

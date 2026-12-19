@@ -15,12 +15,11 @@ tags:
 examples:
   - Use tracking threat actor infrastructure for this task
   - Help me apply tracking threat actor infrastructure to my current project
-name_zh: "追踪威胁行为者基础设施"
-description_zh: >-
-  追踪威胁行为者基础设施：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁组织基础设施追踪"
+description_zh: "通过被动 DNS、证书透明度日志、Shodan/Censys 扫描、WHOIS 和 JARM/JA3S 网络指纹，发现并关联攻击者控制的 C2 服务器、钓鱼域名和托管基础设施，从已知 IOC 拓展出相关资产并输出 STIX 情报。"
 examples_zh:
-  - 使用追踪威胁行为者基础设施处理此任务
-  - 帮我将追踪威胁行为者基础设施应用到当前项目中
+  - "从一个 C2 的 IP 出发，用被动 DNS 和证书透明度扩展出这个组织的其他基础设施"
+  - "用 JARM 指纹和 Shodan 追踪这个钓鱼域名背后的服务器集群"
 ---
 # Tracking Threat Actor Infrastructure
 

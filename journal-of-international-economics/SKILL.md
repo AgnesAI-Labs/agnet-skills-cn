@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of international economics for this task
   - Help me apply journal of international economics to my current project
-name_zh: "期刊国际经济"
-description_zh: >-
-  期刊国际经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊国际经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JIE 国际经济学期刊匹配"
+description_zh: "判断国际贸易或国际宏观金融稿件能否达到 Journal of International Economics（JIE）的要求：该刊同时重视贸易与开放经济宏观，看重定量贸易模型、开放宏观模型或可信实证对贸易流、汇率、资本流动等问题的推进。"
 examples_zh:
-  - 使用期刊国际经济处理此任务
-  - 帮我将期刊国际经济应用到当前项目中
+  - "这篇贸易自由化与汇率的稿子能投 Journal of International Economics 吗？"
+  - "投 JIE 前判断这份开放宏观稿子更接近贸易还是国际金融分支"
 ---
 
 # Journal of International Economics (journal-of-international-economics)

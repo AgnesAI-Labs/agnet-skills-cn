@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hlr footnotes and cite check for this task
   - Help me apply hlr footnotes and cite check to my current project
-name_zh: "HLR Footnotes 与引用检查"
-description_zh: >-
-  HLR Footnotes 与引用检查：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR Footnotes 与引用检查提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论脚注与引注核查"
+description_zh: "搭建并自查哈佛法律评论稿件庞大的脚注体系，逐条核对每个引注是否支持命题、引文是否精确、页码是否准确，以经受学生编辑的 cite-check 与 source-pull 检索；不负责统一 Bluebook 格式或处理编辑沟通。"
 examples_zh:
-  - 使用HLR Footnotes 与引用检查处理此任务
-  - 帮我将HLR Footnotes 与引用检查应用到当前项目中
+  - "我的 HLR 文章准备投稿，帮我审计整篇脚注引注能不能扛住学生编辑的 source-pull"
+  - "帮我整理这篇哈佛法律评论文章的脚注，逐条检查引文和 pinpoint cite 是否准确"
 ---
 
 # Footnotes and Cite-Check (hlr-footnotes-and-cite-check)

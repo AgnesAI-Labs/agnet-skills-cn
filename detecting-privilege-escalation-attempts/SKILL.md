@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting privilege escalation attempts for this task
   - Help me apply detecting privilege escalation attempts to my current project
-name_zh: "检测权限提升尝试"
-description_zh: >-
-  检测权限提升尝试：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "权限提升尝试检测"
+description_zh: "跨 Windows 和 Linux 检测访问令牌操纵、UAC 绕过、未加引号服务路径滥用、内核漏洞利用以及 sudo/doas 滥用等提权尝试，适用于 T1068 类威胁狩猎、告警分诊和紫队覆盖验证。"
 examples_zh:
-  - 使用检测权限提升尝试处理此任务
-  - 帮我将检测权限提升尝试应用到当前项目中
+  - "排查日志里有没有 UAC 绕过或未加引号服务路径被利用的提权尝试"
+  - "检查 Linux 主机 sudo 和 doas 的异常使用记录"
 ---
 
 # Detecting Privilege Escalation Attempts

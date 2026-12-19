@@ -15,12 +15,11 @@ tags:
 examples:
   - Use soda camera ready for this task
   - Help me apply soda camera ready to my current project
-name_zh: "SODA 终稿准备"
-description_zh: >-
-  SODA 终稿准备：面向SODA的学术投稿与评审技能，围绕SODA 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SODA 最终版准备"
+description_zh: "将 SODA 录用论文转为 SIAM 正式会议论文：按十月终稿说明把无页数限制的投稿压缩为会议版，恢复作者身份、同步 arXiv 完整版本，并规划一月的会议报告。"
 examples_zh:
-  - 使用SODA 终稿准备处理此任务
-  - 帮我将SODA 终稿准备应用到当前项目中
+  - "SODA 录用了，帮我按 SIAM 终稿要求压缩版本并恢复作者信息"
+  - "帮我核对 SODA camera-ready 的 arXiv 同步和会议报告安排"
 ---
 
 # SODA Camera-Ready

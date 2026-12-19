@@ -14,12 +14,11 @@ tags:
 examples:
   - Use est workflow for this task
   - Help me apply est workflow to my current project
-name_zh: "EST 工作流程"
-description_zh: >-
-  EST 工作流程：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境科学与技术投稿流程"
+description_zh: "作为 ES&T 投稿的总入口，按稿件生命周期和文章类型（Research Article、Critical Review、Feature、Perspective、Policy Analysis 或 ES&T Letters）把作者分流到对应的子技能。"
 examples_zh:
-  - 使用EST 工作流程处理此任务
-  - 帮我将EST 工作流程应用到当前项目中
+  - "我刚开始写一篇投 ES&T 的论文，该从哪一步开始？"
+  - "这篇稿子写到一半不确定该用哪个流程，帮我判断下一步做什么"
 ---
 
 # ES&T Workflow Router (est-workflow)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amj submission for this task
   - Help me apply amj submission to my current project
-name_zh: "AMJ 投稿"
-description_zh: >-
-  AMJ 投稿：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊投稿检查"
+description_zh: "在 ScholarOne 门户为 AMJ 投稿做最终提交前检查，包括双盲匿名化、AOM 体例格式、所需文件与伦理声明，确认稿件可随时提交。"
 examples_zh:
-  - 使用AMJ 投稿处理此任务
-  - 帮我将AMJ 投稿应用到当前项目中
+  - "这周要投 AMJ，帮我检查 ScholarOne 需要的匿名稿、标题页和封面材料是否齐"
+  - "帮我核对 AMJ 稿件是否符合 AOM 最新格式和伦理声明要求"
 ---
 
 # Pre-Submission Preflight (amj-submission)

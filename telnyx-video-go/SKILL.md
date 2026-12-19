@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx video go for this task
   - Help me apply telnyx video go to my current project
-name_zh: "Telnyx 视频 Go"
-description_zh: >-
-  Telnyx 视频 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 视频会议室（Go）"
+description_zh: "通过 Go SDK 管理 Telnyx 视频会议室资源，支持创建房间、查询房间状态、更新配置和删除，适用于视频会议与实时通话场景。"
 examples_zh:
-  - 使用Telnyx 视频 Go处理此任务
-  - 帮我将Telnyx 视频 Go应用到当前项目中
+  - "用 Go SDK 创建一个 Telnyx 视频会议室并打印房间 ID"
+  - "Go 里怎么列出并更新 Telnyx 视频房间"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

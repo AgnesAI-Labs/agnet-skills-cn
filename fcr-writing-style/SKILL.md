@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fcr writing style for this task
   - Help me apply fcr writing style to my current project
-name_zh: "FCR 写作风格"
-description_zh: >-
-  FCR 写作风格：面向Field Crops Research的学术投稿与评审技能，围绕FCR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究写作风格"
+description_zh: "按 Field Crops Research 的体例打磨稿件，使写法面向广泛的农学与作物科学读者：结构聚焦、方法完整、结果简洁、讨论重在解释而非复述，并满足摘要不超过 400 词、3–5 条 highlights 和英文语法要求。"
 examples_zh:
-  - 使用FCR 写作风格处理此任务
-  - 帮我将FCR 写作风格应用到当前项目中
+  - "帮我把这篇 FCR 稿件的讨论从重复结果改成有解释力的写法"
+  - "按 Field Crops Research 的风格润色摘要和 highlights"
 ---
 
 # Writing Style (fcr-writing-style)

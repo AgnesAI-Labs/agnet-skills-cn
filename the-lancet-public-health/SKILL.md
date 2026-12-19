@@ -15,12 +15,11 @@ tags:
 examples:
   - Use the lancet public health for this task
   - Help me apply the lancet public health to my current project
-name_zh: "Lancet 公共卫生"
-description_zh: >-
-  Lancet 公共卫生：面向临床医学期刊的学术投稿与评审技能，围绕Lancet 公共卫生提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀公共卫生期刊匹配"
+description_zh: "判断人群健康研究是否适合投《柳叶刀公共卫生》：关注以人群为单位和后果的干预、卫生政策与系统、流行病学与疾病负担及全球健康公平，偏好严格的人群层面研究，核查报告规范与注册要求。"
 examples_zh:
-  - 使用Lancet 公共卫生处理此任务
-  - 帮我将Lancet 公共卫生应用到当前项目中
+  - "这项评估某国控烟政策人群效应的研究适合投 The Lancet Public Health 吗"
+  - "按《柳叶刀公共卫生》的人群层面证据要求帮我评估这篇疾病负担研究"
 ---
 
 # The Lancet Public Health (the-lancet-public-health)

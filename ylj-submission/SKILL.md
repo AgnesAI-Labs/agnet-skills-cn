@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ylj submission for this task
   - Help me apply ylj submission to my current project
-name_zh: "YLJ 投稿"
-description_zh: >-
-  YLJ 投稿：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志投稿检查"
+description_zh: "在 YLJ 自有在线投稿系统上传前的最终检查：栏目选择、匿名化、篇幅上限、Bluebook 引证就绪和所需材料，并指出它与 Scholastica、ExpressO 投稿流程的差异。"
 examples_zh:
-  - 使用YLJ 投稿处理此任务
-  - 帮我将YLJ 投稿应用到当前项目中
+  - "这周要上传耶鲁法律杂志投稿系统，帮我查一下栏目选择、匿名和篇幅上限"
+  - "YLJ 自己的投稿系统和 Scholastica 有什么不一样，提交前该核对哪些材料"
 ---
 
 # Submission Preflight (ylj-submission)

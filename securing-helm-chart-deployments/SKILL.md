@@ -15,12 +15,11 @@ tags:
 examples:
   - Use securing helm chart deployments for this task
   - Help me apply securing helm chart deployments to my current project
-name_zh: "加固 HELM CHART Deployments"
-description_zh: >-
-  加固 HELM CHART Deployments：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Helm Chart 部署安全加固"
+description_zh: "保障 Helm Chart 部署安全：校验 chart 签名与来源证明、渲染并 lint 模板排查错误配置、通过 values.yaml 强制 pod securityContext、把密钥迁到外部存储，并限制 CI/CD 中使用 Helm 的 RBAC。"
 examples_zh:
-  - 使用加固 HELM CHART Deployments处理此任务
-  - 帮我将加固 HELM CHART Deployments应用到当前项目中
+  - "帮我用 helm verify 校验这个 chart 的签名，并检查渲染后的模板有没有安全问题"
+  - "把 values.yaml 里的明文密码迁到外部 secret 存储，并加固发布用的 RBAC"
 ---
 
 # Securing Helm Chart Deployments

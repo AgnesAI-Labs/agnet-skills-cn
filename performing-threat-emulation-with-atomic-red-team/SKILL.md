@@ -17,12 +17,11 @@ tags:
 examples:
   - Use performing threat emulation with atomic red team for this task
   - Help me apply performing threat emulation with atomic red team to my current project
-name_zh: "执行威胁 Emulation Atomic 红队团队"
-description_zh: >-
-  执行威胁 Emulation Atomic 红队团队：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Atomic Red Team 威胁模拟"
+description_zh: "基于 atomic-operator 框架执行 Atomic Red Team 测试用例，按 MITRE ATT&CK 技术编号模拟攻击行为并验证 SIEM 检测规则与 EDR 覆盖，适用于紫队演练和检测能力评估。"
 examples_zh:
-  - 使用执行威胁 Emulation Atomic 红队团队处理此任务
-  - 帮我将执行威胁 Emulation Atomic 红队团队应用到当前项目中
+  - "用 atomic-operator 跑一下 T1059.001 的原子测试，看看 SIEM 有没有告警"
+  - "帮我挑一批 ATT&CK 技术做威胁模拟，验证 EDR 的检测覆盖情况"
 ---
 
 # Performing Threat Emulation with Atomic Red Team

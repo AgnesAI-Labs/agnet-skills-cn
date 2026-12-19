@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigcomm camera ready for this task
   - Help me apply sigcomm camera ready to my current project
-name_zh: "Sigcomm 终稿准备"
-description_zh: >-
-  Sigcomm 终稿准备：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 最终版准备"
+description_zh: "准备已录用 ACM SIGCOMM 论文的 TAPS 最终版，完成 HotCRP shepherd 签核、acmart 终稿与源码上传、作者和部署信息去匿名、12页正文控制，并在徽章截止前公开产物。"
 examples_zh:
-  - 使用Sigcomm 终稿准备处理此任务
-  - 帮我将Sigcomm 终稿准备应用到当前项目中
+  - "SIGCOMM 论文录了，帮我检查 TAPS 最终版和 shepherd 签核"
+  - "准备 SIGCOMM camera-ready 时怎么处理作者去匿名和12页正文上限"
 ---
 
 # SIGCOMM Camera Ready

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use advmat workflow for this task
   - Help me apply advmat workflow to my current project
-name_zh: "Advmat 工作流程"
-description_zh: >-
-  Advmat 工作流程：面向Advanced Materials的学术投稿与评审技能，围绕Advmat 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料投稿流程"
+description_zh: "Advanced Materials 稿件工作的路由器：根据当前所处阶段（范围适配、写风格、图表、方法、篇幅、补充材料、投稿检查到审稿回复）指出应使用的 advmat-* 子技能，本身不替代专用技能。"
 examples_zh:
-  - 使用Advmat 工作流程处理此任务
-  - 帮我将Advmat 工作流程应用到当前项目中
+  - "我的 Advanced Materials 稿子刚写完，接下来该用哪个 advmat 技能？"
+  - "帮我把 Advanced Materials 从选刊到修回的整体流程排一下"
 ---
 
 # Advanced Materials Workflow (advmat-workflow)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aejmac identification for this task
   - Help me apply aejmac identification to my current project
-name_zh: "Aejmac 识别"
-description_zh: >-
-  Aejmac 识别：面向AEJ Macroeconomics的学术投稿与评审技能，围绕Aejmac 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 宏观经济学因果识别"
+description_zh: "当宏观冲击或动态因果效应的识别成为 AEJ: Macro 稿件瓶颈时检验设计：覆盖 SVAR、局部投影、叙事冲击、高频/代理 SVAR 和微观数据宏观设计，要求从数据到脉冲响应、乘数等动态对象的映射明确可辩护。"
 examples_zh:
-  - 使用Aejmac 识别处理此任务
-  - 帮我将Aejmac 识别应用到当前项目中
+  - "我的 SVAR 只用了递归 Cholesky 排序，怎么回应审稿人对排序的质疑？"
+  - "局部投影的滞后阶数和推断设定很随意，帮我规范化"
 ---
 
 # Empirical Identification (aejmac-identification)

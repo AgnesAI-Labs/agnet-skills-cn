@@ -19,12 +19,11 @@ tags:
 examples:
   - Use ieee rsj international conference on intelligent robots and systems for this task
   - Help me apply ieee rsj international conference on intelligent robots and systems to my current project
-name_zh: "IEEE RSJ 国际会议 Intelligent Robots 与系统"
-description_zh: >-
-  IEEE RSJ 国际会议 Intelligent Robots 与系统：面向计算机科学会议的学术投稿与评审技能，围绕IEEE RSJ 国际会议 Intelligent Robots 与系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IROS 投稿适配"
+description_zh: "评估智能机器人与系统论文是否契合 IEEE/RSJ 智能机器人与系统国际会议（IROS），覆盖具身系统、感知、导航、操作和人机交互，要求系统级验证和可信的机器人实验。"
 examples_zh:
-  - 使用IEEE RSJ 国际会议 Intelligent Robots 与系统处理此任务
-  - 帮我将IEEE RSJ 国际会议 Intelligent Robots 与系统应用到当前项目中
+  - "我的移动机器人导航论文投 IROS 还是 ICRA 更合适？"
+  - "按 IROS 的标准检查这篇机器人操作论文的系统验证"
 ---
 
 # IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)

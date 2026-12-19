@@ -18,12 +18,11 @@ tags:
 examples:
   - Use performing windows artifact analysis with eric zimmerman tools for this task
   - Help me apply performing windows artifact analysis with eric zimmerman tools to my current project
-name_zh: "执行 Windows 制品分析 ERIC Zimmerman 工具"
-description_zh: >-
-  执行 Windows 制品分析 ERIC Zimmerman 工具：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Eric Zimmerman 工具 Windows 痕迹分析"
+description_zh: "使用 Eric Zimmerman 的 EZ Tools 套件（KAPE、MFTECmd、PECmd、LECmd、JLECmd、Timeline Explorer）解析注册表 hive、Prefetch、事件日志和文件系统元数据，构建程序执行、文件访问与持久化时间线。"
 examples_zh:
-  - 使用执行 Windows 制品分析 ERIC Zimmerman 工具处理此任务
-  - 帮我将执行 Windows 制品分析 ERIC Zimmerman 工具应用到当前项目中
+  - "用 KAPE 收集一台机器的痕迹，再用 MFTECmd 和 PECmd 解析出执行记录"
+  - "帮我用 EZ Tools 分析这个磁盘镜像的 Prefetch 和 LNK 文件，还原程序执行时间线"
 ---
 
 # Performing Windows Artifact Analysis with Eric Zimmerman Tools

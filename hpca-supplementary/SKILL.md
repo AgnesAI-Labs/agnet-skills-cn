@@ -15,11 +15,10 @@ examples:
   - Use hpca supplementary for this task
   - Help me apply hpca supplementary to my current project
 name_zh: "HPCA 补充材料"
-description_zh: >-
-  HPCA 补充材料：面向HPCA的学术投稿与评审技能，围绕HPCA 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 HPCA 材料该放到四个去处中的哪一个：11 页正文、匿名 artifact 镜像、rebuttal/修订窗口暂存区还是录用后公开仓库，同时保持匿名并让每条参考文献作者完整。"
 examples_zh:
-  - 使用HPCA 补充材料处理此任务
-  - 帮我将HPCA 补充材料应用到当前项目中
+  - "我这篇 HPCA 论文的灵敏度实验该放正文还是 appendix，怎么判断？"
+  - "HPCA 没有正式补充材料，我的额外数据该放哪里才不会破坏匿名？"
 ---
 
 # HPCA Supplementary

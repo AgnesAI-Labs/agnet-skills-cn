@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx iot python for this task
   - Help me apply telnyx iot python to my current project
-name_zh: "Telnyx IoT Python 接口"
-description_zh: >-
-  Telnyx IoT Python 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx IoT SIM 卡管理（Python）"
+description_zh: "使用 Telnyx Python SDK 管理 IoT SIM 卡、eSIM、数据套餐和无线连接。"
 examples_zh:
-  - 使用Telnyx IoT Python 接口处理此任务
-  - 帮我将Telnyx IoT Python 接口应用到当前项目中
+  - "用 Python SDK 列出 Telnyx IoT SIM 卡并更新套餐"
+  - "用 Python 检查 eSIM 的激活状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

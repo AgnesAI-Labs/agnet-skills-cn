@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmod related work for this task
   - Help me apply sigmod related work to my current project
-name_zh: "SIGMOD 相关工作"
-description_zh: >-
-  SIGMOD 相关工作：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 相关工作"
+description_zh: "在数据管理文献中定位 SIGMOD 投稿，覆盖 SIGMOD/PACMMOD、PVLDB、ICDE、TODS、PODS 脉络、数十年系统沿革、滚动期刊同期论文和工业系统引用，并注意 PACMMOD 的重大重叠排他规则。"
 examples_zh:
-  - 使用SIGMOD 相关工作处理此任务
-  - 帮我将SIGMOD 相关工作应用到当前项目中
+  - "这篇数据管理论文怎么覆盖 SIGMOD/PACMMOD、PVLDB、ICDE 文献？"
+  - "帮我检查有没有违反 PACMMOD 的重大重叠排他规则"
 ---
 
 # SIGMOD Related Work

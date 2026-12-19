@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmf topic selection for this task
   - Help me apply jmf topic selection to my current project
-name_zh: "JMF 选题定位"
-description_zh: >-
-  JMF 选题定位：面向Journal of Marriage and Family的学术投稿与评审技能，围绕JMF 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "婚姻与家庭杂志选题定位"
+description_zh: "判断研究项目是否适合投《婚姻与家庭杂志》（JMF），以及在全文与简报之间如何选择。JMF 作为跨学科家庭科学旗舰刊，考察的是对理解家庭、伴侣、亲子与亲属关系是否有真正贡献，而不只是一般社会科学发现。"
 examples_zh:
-  - 使用JMF 选题定位处理此任务
-  - 帮我将JMF 选题定位应用到当前项目中
+  - "我这个研究只是普通的幸福感调查，够不够格投 JMF？"
+  - "帮我判断这篇家庭研究该按 JMF 的全文还是简报来写"
 ---
 
 # Topic Selection & Fit (jmf-topic-selection)

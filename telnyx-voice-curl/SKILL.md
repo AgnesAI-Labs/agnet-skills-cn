@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx voice curl for this task
   - Help me apply telnyx voice curl to my current project
-name_zh: "Telnyx 语音 cURL"
-description_zh: >-
-  Telnyx 语音 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音呼叫控制（cURL）"
+description_zh: "用 curl 调用 Telnyx Voice REST 接口实现可编程呼叫控制，包括发起和接听电话、转接、桥接、收集 DTMF、播放音频流，并通过 Webhook 接收实时呼叫事件。"
 examples_zh:
-  - 使用Telnyx 语音 cURL处理此任务
-  - 帮我将Telnyx 语音 cURL应用到当前项目中
+  - "用 curl 发起一通 Telnyx 外呼并设置 Webhook 回调"
+  - "怎么用 curl 把通话转接或桥接到另一个号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

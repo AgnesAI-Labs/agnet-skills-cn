@@ -16,12 +16,11 @@ tags:
 examples:
   - Use natural language and linguistic theory for this task
   - Help me apply natural language and linguistic theory to my current project
-name_zh: "自然语言 Linguistic 理论"
-description_zh: >-
-  自然语言 Linguistic 理论：面向英文人文期刊的学术投稿与评审技能，围绕自然语言 Linguistic 理论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自然语言与语言学理论期刊匹配"
+description_zh: "理论句法或形态学稿件投 Natural Language & Linguistic Theory（NLLT，Springer）：要求形式分析建立在丰富语料尤其是冷门语言数据之上，并核对跨语言证据强度、行间注释、双盲规范与体例。"
 examples_zh:
-  - 使用自然语言 Linguistic 理论处理此任务
-  - 帮我将自然语言 Linguistic 理论应用到当前项目中
+  - "我的句法分析只用了英语语料，投 NLLT 会不会被嫌证据太薄？"
+  - "按 Natural Language & Linguistic Theory 的要求检查我的行间注释和双盲格式"
 ---
 
 # Natural Language & Linguistic Theory (natural-language-and-linguistic-theory)

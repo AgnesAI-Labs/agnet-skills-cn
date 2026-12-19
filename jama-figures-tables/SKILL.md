@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jama figures tables for this task
   - Help me apply jama figures tables to my current project
-name_zh: "JAMA 图表表格"
-description_zh: >-
-  JAMA 图表表格：面向JAMA的学术投稿与评审技能，围绕JAMA 图表表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 图表制作"
+description_zh: "按 JAMA 规范设计或审查图表，包括必需的流程图、基线特征表和主要结果图表，控制图表数量与格式并突出效应量和置信区间；不跑统计也不写摘要。"
 examples_zh:
-  - 使用JAMA 图表表格处理此任务
-  - 帮我将JAMA 图表表格应用到当前项目中
+  - "我的 JAMA 随机试验缺流程图，帮我补一张并检查基线表是否符合规范"
+  - "帮我审查 JAMA 稿件里的图表，看看有没有超标、只报 p 值不报效应量的问题"
 ---
 
 # Figures & Tables (jama-figures-tables)

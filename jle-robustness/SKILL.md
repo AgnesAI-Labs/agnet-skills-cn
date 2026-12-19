@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jle robustness for this task
   - Help me apply jle robustness to my current project
-name_zh: "JLE 稳健性"
-description_zh: >-
-  JLE 稳健性：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志稳健性检验"
+description_zh: "构建法经济学审稿人预期的 JLE 稳健性检验：替代控制变量、样本、辖区、法规生效日期、带宽和聚类选择，并预先回应设定搜索质疑。"
 examples_zh:
-  - 使用JLE 稳健性处理此任务
-  - 帮我将JLE 稳健性应用到当前项目中
+  - "帮我给这个法律效应估计补上替代辖区、样本和生效日期测度的稳健性检验"
+  - "审稿人担心结果来自带宽和聚类选择，帮我按 JLE 要求设计检验"
 ---
 
 # Robustness Suite (jle-robustness)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fse artifact evaluation for this task
   - Help me apply fse artifact evaluation to my current project
-name_zh: "FSE 制品评估"
-description_zh: >-
-  FSE 制品评估：面向FSE的学术投稿与评审技能，围绕FSE 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 产物评估"
+description_zh: "为 ESEC/FSE 论文打包 ACM Artifact Review and Badging 材料，说明 Available、Functional、Reusable、Results Reproduced 徽章要求、DOI 归档、评审文档及录用后的 artifact 截止时间。"
 examples_zh:
-  - 使用FSE 制品评估处理此任务
-  - 帮我将FSE 制品评估应用到当前项目中
+  - "FSE 录用后我要申请 artifact badge，需要准备哪些归档和文档？"
+  - "怎么让我的 FSE artifact 同时满足评审匿名版和永久存档版的要求？"
 ---
 
 # FSE Artifact Evaluation

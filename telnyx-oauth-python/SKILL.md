@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx oauth python for this task
   - Help me apply telnyx oauth python to my current project
-name_zh: "Telnyx OAuth Python 接口"
-description_zh: >-
-  Telnyx OAuth Python 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx OAuth 2.0 认证（Python）"
+description_zh: "通过 Telnyx Python SDK 实现 Telnyx API 的 OAuth 2.0 认证流程，获取和刷新访问令牌并用于 API 调用，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
-  - 使用Telnyx OAuth Python 接口处理此任务
-  - 帮我将Telnyx OAuth Python 接口应用到当前项目中
+  - "用 Python SDK 实现 Telnyx API 的 OAuth 2.0 取令牌和刷新流程"
+  - "用 Python SDK，帮我排查 OAuth 访问令牌过期后调用 Telnyx API 返回 401 的问题"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use siggraph review process for this task
   - Help me apply siggraph review process to my current project
-name_zh: "Siggraph 审稿流程"
-description_zh: >-
-  Siggraph 审稿流程：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 审稿流程"
+description_zh: "模拟 SIGGRAPH / SIGGRAPH Asia 技术论文评审流程，涵盖单一6分制评分、主副三级审稿人结构、1000词回复、技术论文委员会会议、有条件录用二阶段核验及 Journal 与 Conference 双轨决定。"
 examples_zh:
-  - 使用Siggraph 审稿流程处理此任务
-  - 帮我将Siggraph 审稿流程应用到当前项目中
+  - "SIGGRAPH 的6分制评分和三级审稿人是怎么运作的？"
+  - "帮我理解 SIGGRAPH 的条件录用和二阶段核验流程"
 ---
 
 # SIGGRAPH Review Process

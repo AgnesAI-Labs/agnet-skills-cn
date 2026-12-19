@@ -15,12 +15,11 @@ tags:
 examples:
   - Use respol theory development for this task
   - Help me apply respol theory development to my current project
-name_zh: "Respol 理论发展"
-description_zh: >-
-  Respol 理论发展：面向Research Policy的学术投稿与评审技能，围绕Respol 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策理论构建"
+description_zh: "为 Research Policy（RP）稿件构建跨学科读者认可的创新研究机制或框架：可以走经济学路径（激励、专属性、协调失灵）、管理组织路径（能力、搜索、重组、研发治理）或演化与 STS 路径（选择、路径依赖、社会技术体制）。只构建理论，不执行分析。"
 examples_zh:
-  - 使用Respol 理论发展处理此任务
-  - 帮我将Respol 理论发展应用到当前项目中
+  - "审稿人说我的 Research Policy 稿件只有实证没有理论贡献，帮我补创新机制框架"
+  - "这篇案例研究数据很丰富，帮我把结论提炼成可检验的构念和命题"
 ---
 
 # Theory Development (respol-theory-development)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use lancet workflow for this task
   - Help me apply lancet workflow to my current project
-name_zh: "Lancet 工作流程"
-description_zh: >-
-  Lancet 工作流程：面向Lancet的学术投稿与评审技能，围绕Lancet 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀项目流程"
+description_zh: "《柳叶刀》投稿全流程的路由器，按当前稿件阶段推荐下一步应使用的 lancet 系列技能，从重要性定位、研究设计、写作、统计到审稿回复，并提示目标是否为《柳叶刀》正刊而非子刊。"
 examples_zh:
-  - 使用Lancet 工作流程处理此任务
-  - 帮我将Lancet 工作流程应用到当前项目中
+  - "我的柳叶刀稿件刚拿到大修，不知道该先用哪个技能"
+  - "帮我理一下从选题定位到审稿回复的柳叶刀投稿流程"
 ---
 
 # Lancet Workflow Router (lancet-workflow)

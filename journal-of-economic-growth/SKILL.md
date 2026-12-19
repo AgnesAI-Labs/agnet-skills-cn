@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of economic growth for this task
   - Help me apply journal of economic growth to my current project
-name_zh: "期刊经济 Growth"
-description_zh: >-
-  期刊经济 Growth：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊经济 Growth提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《经济增长杂志》期刊匹配"
+description_zh: "《经济增长杂志》关注增长理论、跨国和历史实证、制度以及长期增长的根本决定因素，偏好用模型、长期实证策略或统一解释回答一阶增长问题，时间跨度常达数十年乃至数百年；该技能评估增长与长期发展稿件是否对口。"
 examples_zh:
-  - 使用期刊经济 Growth处理此任务
-  - 帮我将期刊经济 Growth应用到当前项目中
+  - "我的长期增长与制度论文适合投 Journal of Economic Growth 吗？帮我评估"
+  - "帮我把这篇增长理论论文按《经济增长杂志》的一阶问题和长期机制要求重写框架"
 ---
 
 # Journal of Economic Growth (journal-of-economic-growth)

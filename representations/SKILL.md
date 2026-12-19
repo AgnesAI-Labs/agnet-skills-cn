@@ -13,12 +13,11 @@ tags:
 examples:
   - Use representations for this task
   - Help me apply representations to my current project
-name_zh: "Representations 技能"
-description_zh: >-
-  Representations 技能：面向英文人文期刊的学术投稿与评审技能，围绕Representations 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "表象期刊匹配"
+description_zh: "判断新历史主义与跨学科文化分析稿件是否适合投加州大学出版社的 Representations：该刊要求从具体轶事、物件或档案片段向外展开论证，把文学与艺术放进历史语境中阅读，并遵循双向匿名审稿和体例要求。适合在选刊和改写引言框架时使用。"
 examples_zh:
-  - 使用Representations 技能处理此任务
-  - 帮我将Representations 技能应用到当前项目中
+  - "这篇关于维多利亚时期物质文化的稿子适不适合投 Representations？"
+  - "帮我把引言改成从档案片段向外展开论证，更符合 Representations 的审美"
 ---
 
 # Representations (representations)

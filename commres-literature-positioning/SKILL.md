@@ -15,12 +15,11 @@ tags:
 examples:
   - Use commres literature positioning for this task
   - Help me apply commres literature positioning to my current project
-name_zh: "Commres 文献定位"
-description_zh: >-
-  Commres 文献定位：面向Communication Research的学术投稿与评审技能，围绕Commres 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播研究文献定位"
+description_zh: "帮 Communication Research 稿件做累积性社会科学的文献定位：围绕实证传播研究中的活跃争论、竞争解释和假设裁决来组织引言，指出前人未解决的问题，而不是堆砌引用。"
 examples_zh:
-  - 使用Commres 文献定位处理此任务
-  - 帮我将Commres 文献定位应用到当前项目中
+  - "帮我按 Communication Research 要求重写引言，把假设接到传播学的实证争论上"
+  - "审稿人说我没参与辩论，帮我重新定位文献并区分我的假设与最接近的实证研究"
 ---
 
 # Literature Positioning (commres-literature-positioning)

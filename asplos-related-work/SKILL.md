@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asplos related work for this task
   - Help me apply asplos related work to my current project
-name_zh: "Asplos 相关工作"
-description_zh: >-
-  Asplos 相关工作：面向ASPLOS的学术投稿与评审技能，围绕Asplos 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 相关工作"
+description_zh: "把 ASPLOS 投稿同时定位到体系结构、操作系统与系统、编程语言与编译器、加速器和往届 ASPLOS 等多条文献线上，处理自己工作与 arXiv 材料在 2027 双盲规则下的引用，并遵守全名与 DOI 引注格式。"
 examples_zh:
-  - 使用Asplos 相关工作处理此任务
-  - 帮我将Asplos 相关工作应用到当前项目中
+  - "帮我按体系结构、OS 和编译三条线重写 ASPLOS 相关工作，确保每条线都覆盖到位"
+  - "ASPLOS 双盲下我该怎么引用自己的前期工作和 arXiv 版本？"
 ---
 
 # ASPLOS Related Work

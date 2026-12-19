@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting indirect prompt injection for this task
   - Help me apply detecting indirect prompt injection to my current project
-name_zh: "检测 Indirect 提示注入"
-description_zh: >-
-  检测 Indirect 提示注入：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "间接提示注入检测"
+description_zh: "针对智能体读取网页、文档、图片等外部内容时遭遇的间接提示注入（OWASP LLM01:2025），经 HTML/PDF/OCR 提取并规范化后，用 LLM Guard PromptInjection 扫描器或 Prompt Guard 2 筛选隐藏指令。"
 examples_zh:
-  - 使用检测 Indirect 提示注入处理此任务
-  - 帮我将检测 Indirect 提示注入应用到当前项目中
+  - "在把网页和 PDF 内容交给模型前，先扫描里面有没有隐藏的提示注入指令"
+  - "用 Prompt Guard 2 检查这批带 OCR 文本的图片里是否夹带注入内容"
 ---
 # Detecting Indirect Prompt Injection
 

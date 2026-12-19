@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing log source onboarding in siem for this task
   - Help me apply performing log source onboarding in siem to my current project
-name_zh: "执行日志源 Onboarding SIEM"
-description_zh: >-
-  执行日志源 Onboarding SIEM：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SIEM 日志源接入"
+description_zh: "按分级价值框架为 Splunk、Elastic、Sentinel、QRadar 等 SIEM 规划并接入新的日志源，配置采集器、编写解析器、按 CIM 等通用模式规范化字段并校验数据质量。"
 examples_zh:
-  - 使用执行日志源 Onboarding SIEM处理此任务
-  - 帮我将执行日志源 Onboarding SIEM应用到当前项目中
+  - "帮我把 Active Directory 和防火墙日志接入 Splunk，并配置好 CIM 字段映射"
+  - "规划一下 EDR、VPN、DNS 和云审计日志接入 SIEM 的优先级和采集方案"
 ---
 
 # Performing Log Source Onboarding in SIEM

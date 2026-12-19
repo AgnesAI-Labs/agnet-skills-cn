@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aamas workflow for this task
   - Help me apply aamas workflow to my current project
-name_zh: "AAMAS 工作流程"
-description_zh: >-
-  AAMAS 工作流程：面向AAMAS的学术投稿与评审技能，围绕AAMAS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAMAS 投稿流程"
+description_zh: "为 AAMAS 投稿规划从会议匹配、摘要、全文或扩展摘要上传、补充材料、双盲审稿回复、决定到 IFAAMAS 最终版、注册与报告的项目时间线，并给出博弈论加实验类论文的 track 截止日期与倒排时间。"
 examples_zh:
-  - 使用AAMAS 工作流程处理此任务
-  - 帮我将AAMAS 工作流程应用到当前项目中
+  - "帮我倒排一份 AAMAS 投稿时间表，包含摘要和补充材料截止"
+  - "AAMAS 从投稿到 camera-ready 要经过哪些节点，该怎么安排实验进度？"
 ---
 
 # AAMAS Workflow

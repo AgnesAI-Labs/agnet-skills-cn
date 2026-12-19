@@ -16,11 +16,10 @@ examples:
   - Use colt review process for this task
   - Help me apply colt review process to my current project
 name_zh: "COLT 审稿流程"
-description_zh: >-
-  COLT 审稿流程：面向COLT的学术投稿与评审技能，围绕COLT 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解析 COLT 审稿机制：双匿名但领域主席知情并可在审稿回复期披露身份的模式、专家理论学者以正确性为先的评审、决定前的审稿回复阶段、单 track 接受率和 PMLR 出版与证明文化。"
 examples_zh:
-  - 使用COLT 审稿流程处理此任务
-  - 帮我将COLT 审稿流程应用到当前项目中
+  - "帮我按 COLT 2027 的时间线和领域主席规则规划 rebuttal 准备"
+  - "帮我理解 COLT 审稿为什么正确性优先，以及单 track 下接受的难度"
 ---
 
 # COLT Review Process

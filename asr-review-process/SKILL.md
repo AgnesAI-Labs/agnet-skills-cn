@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asr review process for this task
   - Help me apply asr review process to my current project
-name_zh: "ASR 审稿流程"
-description_zh: >-
-  ASR 审稿流程：面向American Sociological Review的学术投稿与评审技能，围绕ASR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论审稿流程"
+description_zh: "解释 American Sociological Review 的匿名同行评审如何评估稿件，包括跨方法传统的审稿人关注点、编辑部初筛、决策类别与禁止同时投稿的伦理规则，帮助预判评审风险。"
 examples_zh:
-  - 使用ASR 审稿流程处理此任务
-  - 帮我将ASR 审稿流程应用到当前项目中
+  - "ASR 的 masked review 流程是什么，投稿前该防哪些问题？"
+  - "帮我理解 ASR 的决策类别和审稿人通常考察什么"
 ---
 
 # Review Process (asr-review-process)

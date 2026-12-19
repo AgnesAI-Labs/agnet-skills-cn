@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iccv camera ready for this task
   - Help me apply iccv camera ready to my current project
-name_zh: "ICCV 终稿准备"
-description_zh: >-
-  ICCV 终稿准备：面向ICCV的学术投稿与评审技能，围绕ICCV 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICCV 最终版准备"
+description_zh: "ICCV 录用后要准备最终版与公开发布：解除匿名并修改作者信息、利用六月决定到十月会议之间较长的窗口完成最终版、协调 CVF 开放获取与 IEEE Xplore 双渠道发表、禁运期后同步 arXiv，并安排国际会议报告。"
 examples_zh:
-  - 使用ICCV 终稿准备处理此任务
-  - 帮我将ICCV 终稿准备应用到当前项目中
+  - "ICCV 录用了，帮我把匿名稿件还原成最终版并列出需要改的地方"
+  - "ICCV 的 camera-ready 截止和 arXiv 同步该按什么顺序处理？"
 ---
 
 # ICCV Camera-Ready

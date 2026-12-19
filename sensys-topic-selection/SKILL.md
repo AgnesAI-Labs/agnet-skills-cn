@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sensys topic selection for this task
   - Help me apply sensys topic selection to my current project
-name_zh: "Sensys 选题定位"
-description_zh: >-
-  Sensys 选题定位：面向SenSys的学术投稿与评审技能，围绕Sensys 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 选题定位"
+description_zh: "判断项目在2026年并入 IPSN 与 IoTDI 后是否适合 SenSys，检验贡献是否为实际构建并测量的传感、嵌入式、IoT 或端侧 AI 系统，并把不匹配的工作分流到 MobiCom、MobiSys 或 ML 会议。"
 examples_zh:
-  - 使用Sensys 选题定位处理此任务
-  - 帮我将Sensys 选题定位应用到当前项目中
+  - "这个端侧 AI 系统项目适合投 SenSys 吗？"
+  - "帮我判断这个移动网络机制论文该投 SenSys 还是 MobiCom"
 ---
 
 # SenSys Topic Selection

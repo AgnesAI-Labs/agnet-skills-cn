@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ssc fit positioning for this task
   - Help me apply ssc fit positioning to my current project
-name_zh: "SSC 契合度定位"
-description_zh: >-
-  SSC 契合度定位：面向Social Sciences in China的学术投稿与评审技能，围绕SSC 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学匹配度判断"
+description_zh: "在投入大改前判断一篇稿件是否对口《中国社会科学》：按问题层级、原创理论、思想分量与技术复杂度三道筛子评估，特别识别细分实证论文被误投综合刊的风险，并在匹配度低时给出更合适的期刊方向。"
 examples_zh:
-  - 使用SSC 契合度定位处理此任务
-  - 帮我将SSC 契合度定位应用到当前项目中
+  - "这篇细分行业的实证论文够不够格冲《中国社会科学》？帮我评一下匹配度"
+  - "我拿不准这个选题算不算重大理论问题，按《中国社会科学》的标准帮我过三道筛子"
 ---
 
 # 匹配度判断（ssc-fit-positioning）

@@ -15,11 +15,10 @@ examples:
   - Use neurips reproducibility for this task
   - Help me apply neurips reproducibility to my current project
 name_zh: "NeurIPS 可复现性"
-description_zh: >-
-  NeurIPS 可复现性：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "加强 NeurIPS 论文的可复现证据：对齐 Paper Checklist 回答与正文、写清数据划分、超参数、随机种子协议和算力披露、补足置信区间与多种子敏感性分析，并判断主会轨道、Datasets & Benchmarks 或 MLRC/TMLR 复现路线哪个更合适。"
 examples_zh:
-  - 使用NeurIPS 可复现性处理此任务
-  - 帮我将NeurIPS 可复现性应用到当前项目中
+  - "帮我逐项核对 NeurIPS 的 Paper Checklist 与论文正文是否一致"
+  - "我的可复现实验该放哪些种子和算力信息，还是更适合投 MLRC/TMLR？"
 ---
 
 # NeurIPS Reproducibility

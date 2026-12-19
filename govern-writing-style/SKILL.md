@@ -14,12 +14,11 @@ tags:
 examples:
   - Use govern writing style for this task
   - Help me apply govern writing style to my current project
-name_zh: "治理写作风格"
-description_zh: >-
-  治理写作风格：面向Governance Journal的学术投稿与评审技能，围绕治理写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 写作风格"
+description_zh: "打磨 Governance 稿件的行文与框架，使文章面向比较与国际公共行政、政治学读者，开头即突出贡献，并满足正文不超过 9000 词、约 150 词摘要的篇幅上限；只收紧表达，不虚构内容。"
 examples_zh:
-  - 使用治理写作风格处理此任务
-  - 帮我将治理写作风格应用到当前项目中
+  - "帮我润色 Governance 投稿的引言，让比较制度贡献在前两段就凸显出来"
+  - "这篇 Governance 稿子正文超了 9000 词，帮我精简并改成更符合该刊风格的摘要"
 ---
 
 # Writing Style (govern-writing-style)

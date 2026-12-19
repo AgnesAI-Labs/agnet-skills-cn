@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing kubernetes pod security standards for this task
   - Help me apply implementing kubernetes pod security standards to my current project
-name_zh: "实施 Kubernetes POD 安全标准"
-description_zh: >-
-  实施 Kubernetes POD 安全标准：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes Pod 安全标准"
+description_zh: "判断工作负载应采用哪一档 Kubernetes Pod Security Standard（Privileged、Baseline、Restricted），说明各档位禁止项与需改动的 securityContext 字段，并规划 PSP 到 PSS 迁移。"
 examples_zh:
-  - 使用实施 Kubernetes POD 安全标准处理此任务
-  - 帮我将实施 Kubernetes POD 安全标准应用到当前项目中
+  - "审计我们所有命名空间的 Pod，看看哪些过不了 Restricted 标准，需要改哪些 securityContext"
+  - "从废弃的 PodSecurityPolicy 迁移到 Pod Security Standards，怎么不影响在线服务？"
 ---
 # Implementing Kubernetes Pod Security Standards
 

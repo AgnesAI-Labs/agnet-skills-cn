@@ -14,12 +14,11 @@ tags:
 examples:
   - Use science robotics for this task
   - Help me apply science robotics to my current project
-name_zh: "科学机器人"
-description_zh: >-
-  科学机器人：面向英文学术期刊的学术投稿与评审技能，围绕科学机器人提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学·机器人学》选题定位"
+description_zh: "面向 AAAS 旗下 Science Robotics 的选刊与定位，考察机器人研究是否在真实或挑战性环境中展现能力突破并具备广泛科学或社会意义，梳理方法证据门槛、写作体例与直接拒稿风险。"
 examples_zh:
-  - 使用科学机器人处理此任务
-  - 帮我将科学机器人应用到当前项目中
+  - "这个机械臂论文只有仿真结果，投 Science Robotics 够格吗？"
+  - "帮我按 Science Robotics 的定位重写贡献段，突出真实环境中的能力突破"
 ---
 
 # Science Robotics (science-robotics)

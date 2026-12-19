@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing network traffic analysis with tshark for this task
   - Help me apply performing network traffic analysis with tshark to my current project
-name_zh: "执行网络流量分析 Tshark"
-description_zh: >-
-  执行网络流量分析 Tshark：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "TShark 网络流量分析"
+description_zh: "用 tshark 和 pyshark 自动化分析 PCAP，统计协议分布，检测端口扫描、心跳等可疑流量，提取 IP、域名、URL 等 IOC，并识别 DNS 隧道模式，适合脚本化、可重复的抓包分析。"
 examples_zh:
-  - 使用执行网络流量分析 Tshark处理此任务
-  - 帮我将执行网络流量分析 Tshark应用到当前项目中
+  - "写个 tshark 脚本统计这个 PCAP 的协议分布并标出端口扫描和 beaconing"
+  - "用 pyshark 从抓包里批量提取 IP、域名和 URL 指标"
 ---
 
 # Performing Network Traffic Analysis with TShark

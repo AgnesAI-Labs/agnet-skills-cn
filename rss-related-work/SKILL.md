@@ -16,11 +16,10 @@ examples:
   - Use rss related work for this task
   - Help me apply rss related work to my current project
 name_zh: "RSS 相关工作"
-description_zh: >-
-  RSS 相关工作：面向RSS的学术投稿与评审技能，围绕RSS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 RSS（Robotics: Science and Systems）投稿梳理相关工作定位：覆盖 RSS、ICRA、IROS、CoRL 与期刊及机器学习会议，处理机器人学习领域 arXiv 并发工作，保持自引匿名并把综述写成贡献对比。"
 examples_zh:
-  - 使用RSS 相关工作处理此任务
-  - 帮我将RSS 相关工作应用到当前项目中
+  - "帮我写 RSS 论文的相关工作，覆盖 ICRA/IROS/CoRL 和最近的 arXiv 工作"
+  - "审稿人问我和某篇 RSS 近期论文的区别，帮我改写相关工作"
 ---
 
 # RSS Related Work

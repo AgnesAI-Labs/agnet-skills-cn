@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acm mobisys for this task
   - Help me apply acm mobisys to my current project
-name_zh: "ACM Mobisys 技能"
-description_zh: >-
-  ACM Mobisys 技能：面向计算机科学会议的学术投稿与评审技能，围绕ACM Mobisys 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MobiSys 移动系统会议匹配"
+description_zh: "移动与嵌入式系统、感知、可穿戴、边缘计算及移动应用方向的 ACM MobiSys 投稿判断：强调制品和测量能经受真实设备约束，并给出贡献定位、证据门槛、投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
-  - 使用ACM Mobisys 技能处理此任务
-  - 帮我将ACM Mobisys 技能应用到当前项目中
+  - "我这篇手机端低功耗推理系统论文适不适合投 MobiSys？"
+  - "帮我按 MobiSys 的要求检查这篇可穿戴系统论文的功耗和真实设备测量"
 ---
 
 # ACM MobiSys (MobiSys)

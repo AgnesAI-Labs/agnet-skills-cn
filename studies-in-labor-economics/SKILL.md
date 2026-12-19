@@ -15,12 +15,11 @@ tags:
 examples:
   - Use studies in labor economics for this task
   - Help me apply studies in labor economics to my current project
-name_zh: "研究劳动经济"
-description_zh: >-
-  研究劳动经济：面向中文社会科学期刊的学术投稿与评审技能，围绕研究劳动经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "劳动经济研究期刊匹配"
+description_zh: "评估劳动经济、经济社会学或管理学稿件是否适合投《劳动经济研究》：覆盖就业、工资、技能、人口、社保和劳动关系等选题偏好，考察问题意识、微观数据与 DID/IV/RDD 等方法强度以及高频拒稿风险。"
 examples_zh:
-  - 使用研究劳动经济处理此任务
-  - 帮我将研究劳动经济应用到当前项目中
+  - "这篇用微观调查数据研究技能工资溢价的稿件适合投《劳动经济研究》吗"
+  - "帮我按《劳动经济研究》的口味把这篇通用经管稿的选题和框架改一改"
 ---
 
 # 《劳动经济研究》投稿（studies-in-labor-economics）

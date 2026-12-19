@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychrev argument development for this task
   - Help me apply psychrev argument development to my current project
-name_zh: "Psychrev Argument 发展"
-description_zh: >-
-  Psychrev Argument 发展：面向Psychological Review的学术投稿与评审技能，围绕Psychrev Argument 发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学评论论证与预测"
+description_zh: "从《心理学评论》（Psychological Review）的理论推导可检验预测，并用现有数据和竞争模型来检验，这是该刊替代实证结果部分的核心工作。技能帮你看清理论是否真的产生预测、能否被证伪，并与对手模型在关键案例上对比；不负责构建模型本身，也不设定理论的适用范围。"
 examples_zh:
-  - 使用Psychrev Argument 发展处理此任务
-  - 帮我将Psychrev Argument 发展应用到当前项目中
+  - "我的心理学评论理论模型建好了，帮我把它能推出的预测和检验方式写出来"
+  - "审稿人问这个理论有没有可能被证伪，帮我对照现有数据和竞争模型展开论证"
 ---
 
 # Argument Development: Deriving & Confronting Predictions (psychrev-argument-development)

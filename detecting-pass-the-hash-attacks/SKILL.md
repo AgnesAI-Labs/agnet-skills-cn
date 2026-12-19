@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting pass the hash attacks for this task
   - Help me apply detecting pass the hash attacks to my current project
-name_zh: "检测传递哈希攻击"
-description_zh: >-
-  检测传递哈希攻击：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Pass-the-Hash 攻击检测"
+description_zh: "分析 NTLM 认证模式，标记本应用 Kerberos 却出现 NTLM 的 Type 3 登录，并结合凭据转储指标检测利用窃取哈希进行横向移动的 Pass-the-Hash 攻击（T1550.002）。"
 examples_zh:
-  - 使用检测传递哈希攻击处理此任务
-  - 帮我将检测传递哈希攻击应用到当前项目中
+  - "找出本该用 Kerberos 认证却出现 NTLM Type 3 登录的可疑主机"
+  - "用 NTLM 登录事件和凭据转储迹象关联，判断是否存在 Pass-the-Hash 横向移动"
 ---
 
 # Detecting Pass The Hash Attacks

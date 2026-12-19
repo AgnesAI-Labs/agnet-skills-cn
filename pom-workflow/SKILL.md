@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pom workflow for this task
   - Help me apply pom workflow to my current project
-name_zh: "POM 工作流程"
-description_zh: >-
-  POM 工作流程：面向Production and Operations Management的学术投稿与评审技能，围绕POM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POM 项目流程"
+description_zh: "《生产与运营管理》（POM）稿件的流程路由器：告诉你下一步该调用哪个 pom-* 子技能，并把从选题到审稿回复的稿件工作串起来，同时识别所属方法轨道（解析、实证、行为或数据科学）。"
 examples_zh:
-  - 使用POM 工作流程处理此任务
-  - 帮我将POM 工作流程应用到当前项目中
+  - "我刚写好 POM 稿件的引言，接下来该用哪个 pom 技能？"
+  - "帮我判断这篇 POM 论文属于解析还是实证轨道，并给出全流程顺序"
 ---
 
 # Production and Operations Management Workflow (pom-workflow)

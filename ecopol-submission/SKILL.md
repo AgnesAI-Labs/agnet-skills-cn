@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecopol submission for this task
   - Help me apply ecopol submission to my current project
-name_zh: "Ecopol 投稿"
-description_zh: >-
-  Ecopol 投稿：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策投稿检查"
+description_zh: "Economic Policy 不走开放投稿系统而采用约稿制，此技能检查约稿邀请、可上会的会议版草稿和评论发表后的最终版三类材料的格式规范与最终提交要求。"
 examples_zh:
-  - 使用Ecopol 投稿处理此任务
-  - 帮我将Ecopol 投稿应用到当前项目中
+  - "我收到了 Economic Policy 的约稿邀请，帮我把会议版草稿做一遍提交前检查"
+  - "想向 Economic Policy 主编提交选题提案争取约稿，提案该怎么写才算紧凑？"
 ---
 
 # Submission / Commissioning Preflight (ecopol-submission)

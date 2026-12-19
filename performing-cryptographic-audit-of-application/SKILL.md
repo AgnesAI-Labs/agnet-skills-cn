@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing cryptographic audit of application for this task
   - Help me apply performing cryptographic audit of application to my current project
-name_zh: "执行 Cryptographic 审计应用"
-description_zh: >-
-  执行 Cryptographic 审计应用：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "应用密码学审计"
+description_zh: "系统审查应用的密码学原语、协议和密钥管理使用，识别弱算法、不安全模式、硬编码密钥、熵不足和协议配置缺陷，并构建自动化脚本扫描 Python 代码与配置文件中的常见密码学弱点。"
 examples_zh:
-  - 使用执行 Cryptographic 审计应用处理此任务
-  - 帮我将执行 Cryptographic 审计应用应用到当前项目中
+  - "检查我们的 Python 服务有没有用 MD5、ECB 或硬编码密钥这类密码学问题"
+  - "帮我写个密码学审计脚本，扫描项目配置里的弱加密配置"
 ---
 # Performing Cryptographic Audit of Application
 

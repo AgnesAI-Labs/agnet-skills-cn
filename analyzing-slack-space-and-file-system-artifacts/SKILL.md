@@ -17,12 +17,11 @@ tags:
 examples:
   - Use analyzing slack space and file system artifacts for this task
   - Help me apply analyzing slack space and file system artifacts to my current project
-name_zh: "分析 SLACK SPACE 文件系统制品"
-description_zh: >-
-  分析 SLACK SPACE 文件系统制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NTFS 松弛空间取证分析"
+description_zh: "检查 NTFS 松弛空间、MFT 条目、USN 更改日志和备用数据流（ADS），用 TSK 工具、MFTECmd、MFTExplorer 和 analyzeMFT 恢复隐藏或残留数据、重建已删除文件元数据及文件系统变更活动。"
 examples_zh:
-  - 使用分析 SLACK SPACE 文件系统制品处理此任务
-  - 帮我将分析 SLACK SPACE 文件系统制品应用到当前项目中
+  - "用 TSK 和 MFTECmd 检查这块 NTFS 镜像的松弛空间和 ADS 里藏了什么"
+  - "从 USN 更改日志重建这个分区被删除文件的操作记录"
 ---
 
 # Analyzing Slack Space and File System Artifacts

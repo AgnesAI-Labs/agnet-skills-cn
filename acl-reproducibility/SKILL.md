@@ -15,11 +15,10 @@ examples:
   - Use acl reproducibility for this task
   - Help me apply acl reproducibility to my current project
 name_zh: "ACL 可复现性"
-description_zh: >-
-  ACL 可复现性：面向ACL的学术投稿与评审技能，围绕ACL 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 ACL Rolling Review 稿件的可复现证据：逐项填写强制性的 Responsible NLP 清单，报告超参数与算力、披露 LLM 实验的提示词和解码设置、审计数据污染、说明多次运行的方差，并确保清单与论文内容一致。"
 examples_zh:
-  - 使用ACL 可复现性处理此任务
-  - 帮我将ACL 可复现性应用到当前项目中
+  - "帮我逐项核对 Responsible NLP 清单和论文里报告的超参数算力是否一致"
+  - "我的 LLM 实验要披露哪些提示词、解码参数和多次运行的方差？"
 ---
 
 # ACL Reproducibility

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use acm interactive surfaces and spaces for this task
   - Help me apply acm interactive surfaces and spaces to my current project
-name_zh: "ACM 交互 Surfaces Spaces"
-description_zh: >-
-  ACM 交互 Surfaces Spaces：面向计算机科学会议的学术投稿与评审技能，围绕ACM 交互 Surfaces Spaces提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM ISS 交互表面与空间会议匹配"
+description_zh: "交互表面、桌面系统、空间界面、触控与实体显示论文的 ACM ISS 评估：强调硬件、交互技术与用户任务三者匹配的证据，并给出定位改写、投稿周期核查、审稿回复准备和桌拒风险提示。"
 examples_zh:
-  - 使用ACM 交互 Surfaces Spaces处理此任务
-  - 帮我将ACM 交互 Surfaces Spaces应用到当前项目中
+  - "我这篇大屏触控协作界面研究适合投 ISS 吗？"
+  - "帮我按 ISS 的要求补全这篇桌面交互论文的硬件与用户任务评估"
 ---
 
 # ACM Interactive Surfaces and Spaces (ISS)

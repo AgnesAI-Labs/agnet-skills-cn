@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ijoc contribution framing for this task
   - Help me apply ijoc contribution framing to my current project
-name_zh: "IJOC 贡献定位"
-description_zh: >-
-  IJOC 贡献定位：面向INFORMS Journal on Computing的学术投稿与评审技能，围绕IJOC 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJOC 贡献凝练"
+description_zh: "当 INFORMS Journal on Computing（IJOC）稿件的计算或方法论贡献不够锋利、读起来像应用论文时，把它凝练成可证伪的一句话贡献，写清方法新在哪、提升多少、证据来自何种实验，不代跑实验。"
 examples_zh:
-  - 使用IJOC 贡献定位处理此任务
-  - 帮我将IJOC 贡献定位应用到当前项目中
+  - "我的 IJOC 论文引言读起来像应用成果，帮我提炼出计算方法层面的贡献"
+  - "用一句话说清这篇论文比现有方法新在哪、提升多少，按 IJOC 的口吻改写贡献陈述"
 ---
 
 # Contribution Framing (ijoc-contribution-framing)

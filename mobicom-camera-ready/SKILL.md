@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobicom camera ready for this task
   - Help me apply mobicom camera ready to my current project
-name_zh: "Mobicom 终稿准备"
-description_zh: >-
-  Mobicom 终稿准备：面向MobiCom的学术投稿与评审技能，围绕Mobicom 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 最终版准备"
+description_zh: "准备录用的 MobiCom 论文：把匿名 12 页稿改成署名双栏最终版，逐项兑现审稿回复和修订中的承诺，完成 ACM 版权表格与元数据，配合产物徽章时间线，并规划在 Austin 的现场报告。"
 examples_zh:
-  - 使用Mobicom 终稿准备处理此任务
-  - 帮我将Mobicom 终稿准备应用到当前项目中
+  - "MobiCom 中了，帮我把 camera-ready 的去匿名化、版权表和元数据一步步过一遍"
+  - "帮我核对 rebuttal 里答应审稿人的修改是否都进了 MobiCom 最终版"
 ---
 
 # MobiCom Camera-Ready

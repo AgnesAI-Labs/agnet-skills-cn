@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mlsys related work for this task
   - Help me apply mlsys related work to my current project
-name_zh: "MLSYS 相关工作"
-description_zh: >-
-  MLSYS 相关工作：面向MLSys的学术投稿与评审技能，围绕MLSYS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 相关工作"
+description_zh: "帮助 MLSys 稿件在快速演进的机器学习系统文献中定位：覆盖 OSDI、SOSP、NSDI、ASPLOS 与 ML 会议的分散文献，处理先上 arXiv 或先开源的工作，对比没有论文的量产系统，并写出两类审稿人文化都认可的差异声明。"
 examples_zh:
-  - 使用MLSYS 相关工作处理此任务
-  - 帮我将MLSYS 相关工作应用到当前项目中
+  - "组里说我们的系统没有创新点，帮我按 MLSys 的要求梳理相关工作并写清 delta"
+  - "帮我找出这个方向在 OSDI、SOSP 和 MLSys 上的近邻系统，补全 related work"
 ---
 
 # MLSys Related Work

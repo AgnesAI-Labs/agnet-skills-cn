@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecology letters for this task
   - Help me apply ecology letters to my current project
-name_zh: "生态快报"
-description_zh: >-
-  生态快报：面向英文学术期刊的学术投稿与评审技能，围绕生态快报提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "生态学快报期刊匹配"
+description_zh: "判断生态学稿件是否适合投 Ecology Letters 这一高影响力短篇幅期刊：强调概念上的雄心和简洁表达（单一清晰观点）、理论与数据整合的门槛、Wiley 格式规范，以及初审拒稿风险。"
 examples_zh:
-  - 使用生态快报处理此任务
-  - 帮我将生态快报应用到当前项目中
+  - "我这篇提出新生态学理论的论文适合投 Ecology Letters 吗？篇幅会成问题吗？"
+  - "按 Ecology Letters 的短篇要求检查我的稿件，帮我把核心观点提炼得更单一清晰"
 ---
 
 # Ecology Letters (ecology-letters)

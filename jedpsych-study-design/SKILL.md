@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jedpsych study design for this task
   - Help me apply jedpsych study design to my current project
-name_zh: "Jedpsych 研究设计"
-description_zh: >-
-  Jedpsych 研究设计：面向Journal of Educational Psychology的学术投稿与评审技能，围绕Jedpsych 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "教育心理学杂志研究设计"
+description_zh: "设计符合《教育心理学杂志》标准的教育现场研究，把随机化、检验力和分析层级与班级、学校的嵌套结构对齐，强化学习构念测量与生态效度，并完善预注册和预分析计划。"
 examples_zh:
-  - 使用Jedpsych 研究设计处理此任务
-  - 帮我将Jedpsych 研究设计应用到当前项目中
+  - "我在几所学校做课堂干预，帮我检查随机化层级和集群检验力是否够"
+  - "帮我为教育心理学杂志写一份课堂实验的预注册分析计划"
 ---
 
 # Study Design (jedpsych-study-design)

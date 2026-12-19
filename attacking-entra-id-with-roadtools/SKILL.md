@@ -16,12 +16,11 @@ tags:
 examples:
   - Use attacking entra id with roadtools for this task
   - Help me apply attacking entra id with roadtools to my current project
-name_zh: "Attacking Entra ID Roadtools 安全技能"
-description_zh: >-
-  Attacking Entra ID Roadtools 安全技能：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "ROADtools Entra ID 枚举与令牌攻击"
+description_zh: "用 ROADtools 工具包对 Microsoft Entra ID 租户做安全测试：ROADrecon 将目录对象完整枚举进本地 SQLite 供离线分析，roadtx 获取、交换并滥用访问令牌与主刷新令牌（PRT），用于授权红队评估。"
 examples_zh:
-  - 使用Attacking Entra ID Roadtools 安全技能处理此任务
-  - 帮我将Attacking Entra ID Roadtools 安全技能应用到当前项目中
+  - "用 ROADrecon 把目标 Entra ID 租户的目录对象和条件访问策略导出到本地分析"
+  - "用 roadtx 获取主刷新令牌并换取 Microsoft Graph 的访问令牌"
 ---
 # Attacking Entra ID with ROADtools
 

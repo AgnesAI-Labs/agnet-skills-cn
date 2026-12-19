@@ -15,12 +15,11 @@ tags:
 examples:
   - Use china rural economy for this task
   - Help me apply china rural economy to my current project
-name_zh: "CHINA 农村 Economy"
-description_zh: >-
-  CHINA 农村 Economy：面向中文社会科学期刊的学术投稿与评审技能，围绕CHINA 农村 Economy提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村经济期刊定位"
+description_zh: "判断三农经济稿件是否适合《中国农村经济》：该刊是中国社科院农村发展研究所主办的三农旗舰月刊，双向匿名、不收审稿费和版面费，重视土地制度、粮食安全、农民收入、农村金融与乡村治理等经济学研究，并提供摘要引用体例与投稿复核。"
 examples_zh:
-  - 使用CHINA 农村 Economy处理此任务
-  - 帮我将CHINA 农村 Economy应用到当前项目中
+  - "这篇农村土地制度的经济学论文适合投《中国农村经济》吗？"
+  - "按《中国农村经济》的摘要和引用体例检查我的三农稿件"
 ---
 
 # 《中国农村经济》投稿（china-rural-economy）

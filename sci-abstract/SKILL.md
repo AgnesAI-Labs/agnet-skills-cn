@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci abstract for this task
   - Help me apply sci abstract to my current project
-name_zh: "SCI 摘要"
-description_zh: >-
-  SCI 摘要：面向Science的学术投稿与评审技能，围绕SCI 摘要提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》摘要与一句话总结"
+description_zh: "撰写 Science（AAAS）要求的两项前置文本：用于目录的一句话摘要（约 125 字符以内）和不超过 125 词的单段摘要，两者都要面向任何领域科学家可读并先讲量化进展而非方法。"
 examples_zh:
-  - 使用SCI 摘要处理此任务
-  - 帮我将SCI 摘要应用到当前项目中
+  - "帮我给这篇 Science 论文写一句话总结和 125 词摘要"
+  - "我的摘要像方法回顾，帮我改成以量化发现开头的 Science 风格"
 ---
 
 # Abstract & One-Sentence Summary (sci-abstract)

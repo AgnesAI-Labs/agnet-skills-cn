@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice gather java for this task
   - Help me apply telnyx voice gather java to my current project
-name_zh: "Telnyx 语音收集 Java"
-description_zh: >-
-  Telnyx 语音收集 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音采集（Java）"
+description_zh: "Java 服务使用 Telnyx gather 接口收集用户按键或语音回复，可选择标准模式或 AI 增强模式，适合交互式语音应答和智能语音助手。"
 examples_zh:
-  - 使用Telnyx 语音收集 Java处理此任务
-  - 帮我将Telnyx 语音收集 Java应用到当前项目中
+  - "Java 里怎么用 Telnyx gather 收集按键输入"
+  - "用 Java SDK 搭一个 AI 语音助手的 gather 流程"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

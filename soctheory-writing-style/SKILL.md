@@ -14,12 +14,11 @@ tags:
 examples:
   - Use soctheory writing style for this task
   - Help me apply soctheory writing style to my current project
-name_zh: "Soctheory 写作风格"
-description_zh: >-
-  Soctheory 写作风格：面向Sociological Theory的学术投稿与评审技能，围绕Soctheory 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学理论写作风格"
+description_zh: "起草或润色《社会学理论》稿件，让全文读起来是面向广泛理论读者的持续论证，符合 ASA 第 7 版格式规范，并把篇幅控制在约 14500 词以内（含脚注、参考文献、图表和附录，需以现行规定为准）。"
 examples_zh:
-  - 使用Soctheory 写作风格处理此任务
-  - 帮我将Soctheory 写作风格应用到当前项目中
+  - "帮我按 ST 的篇幅上限和 ASA 格式精简这篇理论论文"
+  - "我的《社会学理论》稿子语言太散，帮我收紧成连贯的理论论证"
 ---
 
 # Writing Style (soctheory-writing-style)

@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm chi conference on human factors in computing systems for this task
   - Help me apply acm chi conference on human factors in computing systems to my current project
-name_zh: "ACM CHI 会议人机 Factors 计算系统"
-description_zh: >-
-  ACM CHI 会议人机 Factors 计算系统：面向计算机科学会议的学术投稿与评审技能，围绕ACM CHI 会议人机 Factors 计算系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 人机交互会议匹配"
+description_zh: "CHI 人机交互旗舰会议的投稿匹配：看用户体验、社会计算、交互技术与设计类稿件是否契合，梳理其偏好的贡献类型和证据要求，并提示投稿周期检查、审稿回复策略与常见桌拒原因。"
 examples_zh:
-  - 使用ACM CHI 会议人机 Factors 计算系统处理此任务
-  - 帮我将ACM CHI 会议人机 Factors 计算系统应用到当前项目中
+  - "我这篇关于老年人使用语音助手的用户研究适合投 CHI 吗？"
+  - "帮我按 CHI 的贡献类型和写作偏好重写这篇交互论文的摘要和引言"
 ---
 
 # ACM CHI Conference on Human Factors in Computing Systems (CHI)

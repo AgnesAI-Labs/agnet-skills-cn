@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jegeo submission for this task
   - Help me apply jegeo submission to my current project
-name_zh: "JEGEO 投稿"
-description_zh: >-
-  JEGEO 投稿：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志投稿检查"
+description_zh: "经由 OUP 的 ScholarOne 投《经济地理学杂志》前的终检：8000 词以内正文与 100 词摘要、双匿名清理、ORCID、关键词与 JEL 代码、版式规范以及 Emerging Voices 栏目选择。"
 examples_zh:
-  - 使用JEGEO 投稿处理此任务
-  - 帮我将JEGEO 投稿应用到当前项目中
+  - "明天要交 JEG，帮我做双匿名清理并核对字数和摘要限制"
+  - "帮我检查这篇稿件是否符合 JEG 的 ScholarOne 投稿要求"
 ---
 
 # Submission Preflight (jegeo-submission)

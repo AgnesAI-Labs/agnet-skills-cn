@@ -15,12 +15,11 @@ tags:
 examples:
   - Use progress in aerospace sciences for this task
   - Help me apply progress in aerospace sciences to my current project
-name_zh: "Progress 航空航天 Sciences"
-description_zh: >-
-  Progress 航空航天 Sciences：面向工程与技术期刊的学术投稿与评审技能，围绕Progress 航空航天 Sciences提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "航空航天科学进展综述选刊"
+description_zh: "判断航空航天领域的综述稿件是否适合 Progress in Aerospace Sciences：该刊是档案型综述期刊，覆盖空气动力学、推进、结构、飞行动力学与控制及空间系统，只收权威、全面、梳理现状并指出开放问题的调查文章，原创研究论文不适合。技能给出综述定位、综合门槛、官方投稿复核要点与直接拒稿风险。"
 examples_zh:
-  - 使用Progress 航空航天 Sciences处理此任务
-  - 帮我将Progress 航空航天 Sciences应用到当前项目中
+  - "我这篇航空推进领域的综述适合投 Progress in Aerospace Sciences 吗"
+  - "我的航空航天原创实验论文想改写成综述投这个刊，帮我评估可行性和需要补的范围"
 ---
 
 # Progress in Aerospace Sciences (progress-in-aerospace-sciences)

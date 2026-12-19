@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building identity governance lifecycle process for this task
   - Help me apply building identity governance lifecycle process to my current project
-name_zh: "构建身份治理生命周期流程"
-description_zh: >-
-  构建身份治理生命周期流程：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "身份治理与生命周期管理"
+description_zh: "在 SailPoint、Saviynt 或 Entra ID Governance 等平台上设计身份治理与生命周期（IGA）流程，覆盖入转离（JML）自动化、角色挖掘、访问申请、定期复检以及基于 HR 数据源的孤儿账号清理。"
 examples_zh:
-  - 使用构建身份治理生命周期流程处理此任务
-  - 帮我将构建身份治理生命周期流程应用到当前项目中
+  - "用 HR 系统作为权威数据源，自动跑通的入职、调岗、离职账号开通和回收"
+  - "排查离职员工还留着访问权限的孤儿账号，并整理成 SOX 合规证据"
 ---
 
 # Building Identity Governance Lifecycle Process

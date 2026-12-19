@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing immutable backup with restic for this task
   - Help me apply implementing immutable backup with restic to my current project
-name_zh: "实施 Immutable 备份 Restic"
-description_zh: >-
-  实施 Immutable 备份 Restic：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Restic 不可变备份"
+description_zh: "用 restic 配合 S3 兼容的 Object Lock（AWS S3、MinIO、Backblaze B2）搭建防勒索备份，自动化创建备份、执行 restic check --read-data 完整性校验、落实保留策略并定期做恢复测试。"
 examples_zh:
-  - 使用实施 Immutable 备份 Restic处理此任务
-  - 帮我将实施 Immutable 备份 Restic应用到当前项目中
+  - "用 restic 把服务器备份到开了 Object Lock 的 MinIO，确保勒索软件删不掉"
+  - "写一个定时脚本跑 restic 备份、完整性校验和恢复测试，失败就告警"
 ---
 # Implementing Immutable Backup with Restic
 

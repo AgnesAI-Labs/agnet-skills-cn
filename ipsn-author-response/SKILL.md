@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ipsn author response for this task
   - Help me apply ipsn author response to my current project
-name_zh: "IPSN 作者回复"
-description_zh: >-
-  IPSN 作者回复：面向IPSN的学术投稿与评审技能，围绕IPSN 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IPSN 审稿回复"
+description_zh: "起草 IPSN 双盲审稿阶段的反驳信，针对传感系统审稿人关心的真值来源、基线公平性、部署真实性、能耗核算以及仿真与真实硬件差距逐条回应，同时确保不泄露作者身份、不承诺尚未完成的实验。"
 examples_zh:
-  - 使用IPSN 作者回复处理此任务
-  - 帮我将IPSN 作者回复应用到当前项目中
+  - "IPSN 审稿人质疑我们只做了仿真，帮我写一段反驳并说明真机实验计划"
+  - "帮我逐条回复 IPSN 关于基线和能耗统计的质疑，注意保持双盲"
 ---
 
 # IPSN Author Response

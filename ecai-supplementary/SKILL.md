@@ -15,11 +15,10 @@ examples:
   - Use ecai supplementary for this task
   - Help me apply ecai supplementary to my current project
 name_zh: "ECAI 补充材料"
-description_zh: >-
-  ECAI 补充材料：面向ECAI的学术投稿与评审技能，围绕ECAI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 ECAI 严格的 7 页正文与匿名补充材料之间分配内容：按对录用的关键程度而非方便程度切分，确保审稿人评判论文所需的一切都在正文或参考文献页内，补充材料只承载证明细节和额外表格代码。"
 examples_zh:
-  - 使用ECAI 补充材料处理此任务
-  - 帮我将ECAI 补充材料应用到当前项目中
+  - "我想把详细证明和额外实验表放补充材料，按 ECAI 的 7 页正文规则这样安排合理吗？"
+  - "帮我把这篇 ECAI 论文的内容拆到正文和匿名补充材料，列出哪些必须留在正文里"
 ---
 
 # ECAI Supplementary Material

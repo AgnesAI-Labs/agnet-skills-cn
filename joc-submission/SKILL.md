@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joc submission for this task
   - Help me apply joc submission to my current project
-name_zh: "JOC 投稿"
-description_zh: >-
-  JOC 投稿：面向Journal of Communication的学术投稿与评审技能，围绕JOC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播学杂志投稿检查"
+description_zh: "在通过 Manuscript Central 投出《传播学杂志》（JoC）稿件前做最终核对：格式选择、双匿名准备、页数与摘要上限、APA 第 7 版格式、Word 文档、数据可用性声明与各类声明。"
 examples_zh:
-  - 使用JOC 投稿处理此任务
-  - 帮我将JOC 投稿应用到当前项目中
+  - "明天投 JoC，帮我按 Manuscript Central 的要求检查双匿名和 APA 第 7 版"
+  - "JoC 要求提交 Word 文档和摘要不超过 150 词，帮我检查这些格式项"
 ---
 
 # Submission Preflight (joc-submission)

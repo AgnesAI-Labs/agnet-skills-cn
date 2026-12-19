@@ -16,12 +16,11 @@ tags:
 examples:
   - Use conducting mobile app penetration test for this task
   - Help me apply conducting mobile app penetration test to my current project
-name_zh: "开展移动应用渗透测试"
-description_zh: >-
-  开展移动应用渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "移动应用渗透测试"
+description_zh: "按 OWASP MASTG 对 iOS 和 Android 应用开展渗透测试，通过静态反编译、运行时动态分析、API 测试和逆向对抗评估数据存储、网络通信、认证加密及平台安全控制。"
 examples_zh:
-  - 使用开展移动应用渗透测试处理此任务
-  - 帮我将开展移动应用渗透测试应用到当前项目中
+  - "按 OWASP MASTG 给我们这个 Android 和 iOS 应用做一次渗透测试"
+  - "用 Frida、Objection 和 MobSF 分析这个 App 的本地存储、流量加密和反调试防护"
 ---
 # Conducting Mobile App Penetration Test
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing syslog centralization with rsyslog for this task
   - Help me apply implementing syslog centralization with rsyslog to my current project
-name_zh: "实施 Syslog Centralization Rsyslog"
-description_zh: >-
-  实施 Syslog Centralization Rsyslog：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "rsyslog 集中式日志传输"
+description_zh: "配置 rsyslog 实现 TLS 加密的集中日志收集，使用 GnuTLS 流驱动和 x509 证书认证生成服务端与客户端配置，支持按主机分目录、JSON 模板、磁盘辅助队列和日志轮转，并可通过 SSH 下发验证。"
 examples_zh:
-  - 使用实施 Syslog Centralization Rsyslog处理此任务
-  - 帮我将实施 Syslog Centralization Rsyslog应用到当前项目中
+  - "生成一套带 TLS 和 x509 认证的 rsyslog 服务端与客户端配置并部署到几台日志源主机"
+  - "帮我排查 rsyslog 经 TLS 转发日志到 6514 端口收不到的问题"
 ---
 
 

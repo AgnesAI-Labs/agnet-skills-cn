@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieeesp artifact evaluation for this task
   - Help me apply ieeesp artifact evaluation to my current project
-name_zh: "Ieeesp 制品评估"
-description_zh: >-
-  Ieeesp 制品评估：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 产物评估"
+description_zh: "为录用后的 IEEE S&P（Oakland）论文准备产物评估，帮助在 Available、Functional、Results Reproduced 三档徽章间选择，处理 DOI 存档、利用代码与恶意软件相关代码的合规打包，并界定评审能复跑的范围。"
 examples_zh:
-  - 使用Ieeesp 制品评估处理此任务
-  - 帮我将Ieeesp 制品评估应用到当前项目中
+  - "IEEE S&P 论文录用了，帮我把利用代码整理成合规的产物评估包"
+  - "我该申请 Available、Functional 还是 Results Reproduced 徽章？"
 ---
 
 # IEEE S&P Artifact Evaluation

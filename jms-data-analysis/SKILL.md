@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jms data analysis for this task
   - Help me apply jms data analysis to my current project
-name_zh: "JMS 数据分析"
-description_zh: >-
-  JMS 数据分析：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志数据分析"
+description_zh: "提升《管理研究杂志》（JMS）稿件分析的可信度：定量工作做回归、SEM 与稳健性检验，定性工作做编码、溯因推理与可信度评估（trustworthiness），让从数据到构念的路径经得起审稿。"
 examples_zh:
-  - 使用JMS 数据分析处理此任务
-  - 帮我将JMS 数据分析应用到当前项目中
+  - "我的 JMS 定性论文审稿人说看不出编码过程怎么到结论的，帮我补可信度说明"
+  - "定量部分的稳健性只有一种设定，按 JMS 的标准该补哪些检验？"
 ---
 
 # Data Analysis (jms-data-analysis)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing cloud storage forensic acquisition for this task
   - Help me apply performing cloud storage forensic acquisition to my current project
-name_zh: "执行云存储取证 Acquisition"
-description_zh: >-
-  执行云存储取证 Acquisition：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云存储取证采集"
+description_zh: "对 Google Drive、OneDrive、Dropbox 和 Box 执行取证采集，既通过 API 获取修订历史和审计日志等云端数据，也采集终端上的同步客户端产物（如 KAPE 目标、OneDrive 数据库），覆盖本地缓存、仅云端和已删除文件。"
 examples_zh:
-  - 使用执行云存储取证 Acquisition处理此任务
-  - 帮我将执行云存储取证 Acquisition应用到当前项目中
+  - "对员工 OneDrive 做取证采集，既拉取云端审计日志也提取本机同步数据库"
+  - "从 Google Drive 和 Dropbox 收集删除了的文件和修订历史作为证据"
 ---
 
 # Performing Cloud Storage Forensic Acquisition

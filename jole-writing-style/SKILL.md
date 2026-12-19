@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jole writing style for this task
   - Help me apply jole writing style to my current project
-name_zh: "JOLE 写作风格"
-description_zh: >-
-  JOLE 写作风格：面向Journal of Labor Economics的学术投稿与评审技能，围绕JOLE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "劳动经济学杂志写作规范"
+description_zh: "打磨《劳动经济学杂志》（JOLE）稿件的摘要（100 词以内）、引言和正文：面向一般劳动经济学读者，遵守 Chicago 作者—年份引用与 20,000 词篇幅经济，让劳动问题和主要发现尽早出现。"
 examples_zh:
-  - 使用JOLE 写作风格处理此任务
-  - 帮我将JOLE 写作风格应用到当前项目中
+  - "帮我把 JOLE 摘要压到 100 词以内并直接说出主要发现"
+  - "这篇劳动经济学论文的引言太绕，按 JOLE 的风格改成先讲劳动问题和结果再展开"
 ---
 
 # Writing Style (jole-writing-style)

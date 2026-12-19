@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx numbers config go for this task
   - Help me apply telnyx numbers config go to my current project
-name_zh: "Telnyx 号码配置 Go"
-description_zh: >-
-  Telnyx 号码配置 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码配置（Go）"
+description_zh: "基于 Telnyx Go SDK，修改电话号码设置：主叫号码显示（caller ID）、呼叫转移、消息功能开关以及连接（connection）的绑定与更换，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
-  - 使用Telnyx 号码配置 Go处理此任务
-  - 帮我将Telnyx 号码配置 Go应用到当前项目中
+  - "用 Go SDK 把这个号码的主叫显示改成公司总机并设置呼叫转移"
+  - "用 Go SDK，给号码开启消息功能并重新绑定到新的连接"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acm siggraph for this task
   - Help me apply acm siggraph to my current project
-name_zh: "ACM Siggraph 技能"
-description_zh: >-
-  ACM Siggraph 技能：面向计算机科学会议的学术投稿与评审技能，围绕ACM Siggraph 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGGRAPH 会议匹配"
+description_zh: "面向计算机图形学旗舰会议 ACM SIGGRAPH，评估渲染、动画、仿真、几何与交互等方向稿件的匹配度，梳理会议定位、贡献框定、证据标准、投稿流程检查及审稿回复策略，并提示桌拒风险。"
 examples_zh:
-  - 使用ACM Siggraph 技能处理此任务
-  - 帮我将ACM Siggraph 技能应用到当前项目中
+  - "帮我判断这篇几何处理论文够不够 SIGGRAPH 的门槛"
+  - "SIGGRAPH 投稿前该检查哪些格式和证据要求？"
 ---
 
 # ACM SIGGRAPH (SIGGRAPH)

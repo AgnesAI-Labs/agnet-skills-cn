@@ -15,12 +15,11 @@ tags:
 examples:
   - Use extracting credentials from memory dump for this task
   - Help me apply extracting credentials from memory dump to my current project
-name_zh: "提取凭据内存转储"
-description_zh: >-
-  提取凭据内存转储：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "内存转储凭据提取"
+description_zh: "借助 Volatility 3、Mimikatz 与 pypykatz 从 Windows 内存转储（LSASS 或完整内存）中提取缓存凭据、密码哈希、Kerberos 票据与认证令牌，用于事件响应和凭据泄露范围评估。"
 examples_zh:
-  - 使用提取凭据内存转储处理此任务
-  - 帮我将提取凭据内存转储应用到当前项目中
+  - "拿到一份 LSASS dump，用 pypykatz 把里面的 NTLM 哈希和明文密码提出来"
+  - "用 Volatility 3 分析这台 Windows 主机的全内存镜像，找找残留的 Kerberos 票据"
 ---
 
 # Extracting Credentials from Memory Dump

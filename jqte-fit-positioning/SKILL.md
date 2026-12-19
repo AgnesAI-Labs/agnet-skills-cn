@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jqte fit positioning for this task
   - Help me apply jqte fit positioning to my current project
-name_zh: "JQTE 契合度定位"
-description_zh: >-
-  JQTE 契合度定位：面向Journal of Quantitative and Technological Economics的学术投稿与评审技能，围绕JQTE 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究匹配定位"
+description_zh: "判断稿件是否适合《数量经济技术经济研究》，并在动笔大改前确定贡献框架：测度、预测、方法应用还是干净因果。最常见用途是避免把扎实的测度论文硬包装成弱因果研究，并引导真正干净因果的稿件改投他刊。"
 examples_zh:
-  - 使用JQTE 契合度定位处理此任务
-  - 帮我将JQTE 契合度定位应用到当前项目中
+  - "我有 TFP 测度结果，纠结该按测度投本刊还是包装成因果"
+  - "这篇稿子是因果识别很强的论文，帮我判断投《数量经济技术经济研究》对不对口"
 ---
 
 # 匹配度与贡献定位（jqte-fit-positioning）

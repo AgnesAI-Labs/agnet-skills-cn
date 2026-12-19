@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jet writing style for this task
   - Help me apply jet writing style to my current project
-name_zh: "JET 写作风格"
-description_zh: >-
-  JET 写作风格：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志写作风格"
+description_zh: "按《经济理论杂志》的 Elsevier elsarticle 定理—证明体例写稿：定义、假设、命题、引理、定理、推论、证明环境，记号规范，摘要中列全参考文献，250 词摘要与 1–7 个关键词。"
 examples_zh:
-  - 使用JET 写作风格处理此任务
-  - 帮我将JET 写作风格应用到当前项目中
+  - "帮我把工作论文改成 JET 的 elsarticle 定理—证明格式"
+  - "帮我统一 JET 稿件的符号体系并检查定理环境的写法"
 ---
 
 # Writing Style (jet-writing-style)

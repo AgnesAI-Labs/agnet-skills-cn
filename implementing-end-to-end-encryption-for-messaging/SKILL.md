@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing end to end encryption for messaging for this task
   - Help me apply implementing end to end encryption for messaging to my current project
-name_zh: "实施 END END 加密消息"
-description_zh: >-
-  实施 END END 加密消息：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "端到端消息加密"
+description_zh: "实现一个简化版 Signal Protocol 风格的即时消息端到端加密方案，涵盖密钥交换、前向保密和核心密码学组件，确保服务器和中间方无法解密消息，也适合评估消息系统的密钥管理取舍。"
 examples_zh:
-  - 使用实施 END END 加密消息处理此任务
-  - 帮我将实施 END END 加密消息应用到当前项目中
+  - "给我的聊天应用设计一套端到端加密，支持前向保密，服务端读不到明文"
+  - "帮我比较几种消息密钥轮换方案的前向保密强度和实现成本"
 ---
 # Implementing End-to-End Encryption for Messaging
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hlr preemption check for this task
   - Help me apply hlr preemption check to my current project
-name_zh: "HLR Preemption CHECK 技能"
-description_zh: >-
-  HLR Preemption CHECK 技能：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR Preemption CHECK 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论选题查新"
+description_zh: "在动笔前为哈佛法律评论选题做 preemption check，跨 SSRN、Westlaw/Lexis、HeinOnline 和 Google Scholar 排查是否已有相同论证，确认原创性并据此收窄或强化主张；不负责起草论点或正文文献对话。"
 examples_zh:
-  - 使用HLR Preemption CHECK 技能处理此任务
-  - 帮我将HLR Preemption CHECK 技能应用到当前项目中
+  - "我有个宪法学选题准备投 HLR，动笔前帮我做一次 preemption check 看有没有人写过"
+  - "我想声称这是首次讨论某问题，帮我查查 SSRN 和 HeinOnline 上是否已有相同论证"
 ---
 
 # Preemption Check (hlr-preemption-check)

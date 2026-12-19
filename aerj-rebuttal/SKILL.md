@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aerj rebuttal for this task
   - Help me apply aerj rebuttal to my current project
-name_zh: "AERJ 审稿回复"
-description_zh: >-
-  AERJ 审稿回复：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志审稿回复"
+description_zh: "为《美国教育研究杂志》（AERJ）的 R&R 撰写答复信：通过责任编辑和多位匿名审稿人，逐条回应每条意见，化解审稿人之间的冲突并维持修改稿论点连贯，不编造新结果。"
 examples_zh:
-  - 使用AERJ 审稿回复处理此任务
-  - 帮我将AERJ 审稿回复应用到当前项目中
+  - "AERJ 给了 R&R，两位审稿人的要求互相冲突，回复信该怎么协调？"
+  - "帮我按意见逐条起草给 AERJ 编辑和审稿人的答复信"
 ---
 
 # R&R Rebuttal (aerj-rebuttal)

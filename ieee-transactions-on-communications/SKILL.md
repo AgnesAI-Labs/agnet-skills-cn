@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieee transactions on communications for this task
   - Help me apply ieee transactions on communications to my current project
-name_zh: "IEEE 汇刊 Communications"
-description_zh: >-
-  IEEE 汇刊 Communications：面向工程与技术期刊的学术投稿与评审技能，围绕IEEE 汇刊 Communications提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE TCOM 期刊匹配"
+description_zh: "评估通信系统论文与 IEEE 通信汇刊（TCOM）的匹配度，强调带定量性能分析的系统贡献，需解析推导并以仿真佐证，同时帮助在 TCOM、TWC 和 JSAC 之间选刊。"
 examples_zh:
-  - 使用IEEE 汇刊 Communications处理此任务
-  - 帮我将IEEE 汇刊 Communications应用到当前项目中
+  - "我的调制检测论文适合投 IEEE TCOM 还是 TWC？"
+  - "按 TCOM 的标准检查这篇编码论文的分析与仿真是否配套"
 ---
 
 # IEEE Transactions on Communications (ieee-transactions-on-communications)

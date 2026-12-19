@@ -16,11 +16,10 @@ examples:
   - Use msom literature positioning for this task
   - Help me apply msom literature positioning to my current project
 name_zh: "MSOM 文献定位"
-description_zh: >-
-  MSOM 文献定位：面向Manufacturing and Service Operations Management的学术投稿与评审技能，围绕MSOM 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 MSOM 稿件放进运营管理文献：对接库存、排队、供应链契约、收益管理、服务运营、实证 OM 等经典脉络，选择合适的编辑部门，并说清论文加入的是哪一场运营管理对话。"
 examples_zh:
-  - 使用MSOM 文献定位处理此任务
-  - 帮我将MSOM 文献定位应用到当前项目中
+  - "审稿人说我没接上运营管理文献，帮我梳理这篇供应链契约论文该对话的 OM stream"
+  - "帮我判断这篇服务运营文章的 related work 指向 M&SOM 六个 Department 中的哪一个"
 ---
 
 # Literature Positioning (msom-literature-positioning)

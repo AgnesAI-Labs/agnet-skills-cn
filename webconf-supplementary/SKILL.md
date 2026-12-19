@@ -14,12 +14,11 @@ tags:
 examples:
   - Use webconf supplementary for this task
   - Help me apply webconf supplementary to my current project
-name_zh: "Webconf 补充材料"
-description_zh: >-
-  Webconf 补充材料：面向THE WEB Conference的学术投稿与评审技能，围绕Webconf 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WWW 会议补充材料"
+description_zh: "判断 WWW 论文哪些内容放 8 页正文、哪些放共享 12 页尾部的附录、哪些放外部产物：单 PDF 内参考文献与附录争抢尾部空间，审稿人无义务读第 8 页之后，研究 track 也没有单独补充材料上传。"
 examples_zh:
-  - 使用Webconf 补充材料处理此任务
-  - 帮我将Webconf 补充材料应用到当前项目中
+  - "WWW 的附录和参考文献共享 12 页尾部，帮我看看证明和超参表该怎么取舍"
+  - "审稿人只需要读前 8 页，哪些补充材料该塞附录、哪些该放外部仓库"
 ---
 
 # Web Conference Supplementary Material

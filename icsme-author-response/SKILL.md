@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icsme author response for this task
   - Help me apply icsme author response to my current project
-name_zh: "ICSME 作者回复"
-description_zh: >-
-  ICSME 作者回复：面向ICSME的学术投稿与评审技能，围绕ICSME 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSME 审稿回复"
+description_zh: "在 ICSME 双匿名作者答复窗口内撰写审稿回复：先判断论文处于 Accept、Reject 还是 Response Recommended 哪一档，再逐条回答 PC 提出的问题，保持匿名并利用仅有一次、没有大修机会的答复轮次。"
 examples_zh:
-  - 使用ICSME 作者回复处理此任务
-  - 帮我将ICSME 作者回复应用到当前项目中
+  - "收到 ICSME 的 Response Recommended 通知，帮我把审稿人提出的五个问题逐条回复"
+  - "ICSME 作者回复要匿名写，帮我把回复信改到不泄露作者身份"
 ---
 
 # ICSME Author Response

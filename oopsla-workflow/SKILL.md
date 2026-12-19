@@ -14,12 +14,11 @@ tags:
 examples:
   - Use oopsla workflow for this task
   - Help me apply oopsla workflow to my current project
-name_zh: "Oopsla 工作流程"
-description_zh: >-
-  Oopsla 工作流程：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 项目流程"
+description_zh: "围绕 OOPSLA 两轮时钟规划投稿路径：选择 10 月或 4 月入口，预估小修/大修的时间成本，把录用映射到 OOPSLA1 或 OOPSLA2 的 PACMPL 期次，安排产物评估并衔接 SPLASH 报告；帮助团队在轮次、修改结果和会议日程间做路径选择。"
 examples_zh:
-  - 使用Oopsla 工作流程处理此任务
-  - 帮我将Oopsla 工作流程应用到当前项目中
+  - "帮我规划 OOPSLA 是该投 10 月轮还是 4 月轮，以及后续修改和 SPLASH 的时间"
+  - "OOPSLA 两轮都什么时候截稿、录用后对应哪个 PACMPL 期次？"
 ---
 
 # OOPSLA Workflow

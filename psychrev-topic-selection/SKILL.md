@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychrev topic selection for this task
   - Help me apply psychrev topic selection to my current project
-name_zh: "Psychrev 选题定位"
-description_zh: >-
-  Psychrev 选题定位：面向Psychological Review的学术投稿与评审技能，围绕Psychrev 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学评论选题定位"
+description_zh: "判断一个想法是否构成《心理学评论》（Psychological Review）要求的、具有足够普遍性的真正理论问题，最关键的是它属于理论而非实证报告；该刊只发理论文章。技能负责筛选契合度并框定问题，不构建模型，也不做竞争模型定位。"
 examples_zh:
-  - 使用Psychrev 选题定位处理此任务
-  - 帮我将Psychrev 选题定位应用到当前项目中
+  - "这个想法适合投 Psychological Review 吗，还是更适合发一篇实证论文"
+  - "帮我判断这个问题的理论普遍性够不够《心理学评论》的要求"
 ---
 
 # Topic Selection & Theory-Fit Screening (psychrev-topic-selection)

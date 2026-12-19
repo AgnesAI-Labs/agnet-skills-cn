@@ -15,12 +15,11 @@ tags:
 examples:
   - Use uai author response for this task
   - Help me apply uai author response to my current project
-name_zh: "UAI 作者回复"
-description_zh: >-
-  UAI 作者回复：面向UAI的学术投稿与评审技能，围绕UAI 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "UAI 审稿回复"
+description_zh: "在 UAI 的 OpenReview 反驳窗口起草作者答复：把审稿人对技术正确性、新颖性、证据支撑和清晰度的质疑，转化为匿名且锚定证据的简明回应，并考虑答复结束后审稿人与领域主席讨论阶段会如何引用你的说法。"
 examples_zh:
-  - 使用UAI 作者回复处理此任务
-  - 帮我将UAI 作者回复应用到当前项目中
+  - "UAI 审稿人说我的新颖性不足，帮我写一段锚定实验证据的作者答复"
+  - "UAI 的反驳窗口只有几天，帮我按技术正确性和证据支撑逐条起草回应"
 ---
 
 # UAI Author Response

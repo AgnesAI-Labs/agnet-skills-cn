@@ -13,12 +13,11 @@ tags:
 examples:
   - Use optica for this task
   - Help me apply optica to my current project
-name_zh: "Optica 技能"
-description_zh: >-
-  Optica 技能：面向工程与技术期刊的学术投稿与评审技能，围绕Optica 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "光学期刊匹配"
+description_zh: "光学与光子学稿件投 Optica Publishing Group 旗舰刊 Optica 的评估：该刊以简洁的高影响力形式发表能推动整个光学领域的重要进展，重视测量与表征的严谨性。技能帮助判断投 Optica 还是专科期刊、如何框定成果，并覆盖写作风格与初筛风险。"
 examples_zh:
-  - 使用Optica 技能处理此任务
-  - 帮我将Optica 技能应用到当前项目中
+  - "我这个光学器件成果够不够 Optica 的重大进展门槛，还是该投专科期刊？"
+  - "按 Optica 的标准帮我评估实验表征的严谨性和稿件匹配度"
 ---
 
 # Optica (optica)

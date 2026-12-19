@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing ot network security assessment for this task
   - Help me apply performing ot network security assessment to my current project
-name_zh: "执行 OT 网络安全评估"
-description_zh: >-
-  执行 OT 网络安全评估：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OT 网络安全评估"
+description_zh: "评估 SCADA、DCS 和工业控制系统通信网络的整体安全，结合 Purdue 参考模型分层、IT/OT 融合风险、区域间防火墙规则以及 Modbus、DNP3、OPC UA、EtherNet/IP 协议流量，识别配置错误与未授权连接。"
 examples_zh:
-  - 使用执行 OT 网络安全评估处理此任务
-  - 帮我将执行 OT 网络安全评估应用到当前项目中
+  - "对照 Purdue 模型检查我们的 OT 网络分区和跨区防火墙规则"
+  - "分析工业协议流量，找出 Modbus 和 DNP3 里的未授权连接和错误配置"
 ---
 
 # Performing OT Network Security Assessment

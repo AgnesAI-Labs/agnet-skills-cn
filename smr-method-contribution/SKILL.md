@@ -16,11 +16,10 @@ examples:
   - Use smr method contribution for this task
   - Help me apply smr method contribution to my current project
 name_zh: "SMR 方法贡献"
-description_zh: >-
-  SMR 方法贡献：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 方法贡献提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "打磨 SMR 方法论文的核心方法贡献句：说清提出的新估计量、设计或诊断工具相对现有方法修正了什么，贡献大小是否合乎比例、能否被研究者直接采用；不负责推导性质或跑模拟。"
 examples_zh:
-  - 使用SMR 方法贡献处理此任务
-  - 帮我将SMR 方法贡献应用到当前项目中
+  - "帮我用一句话讲清这篇 SMR 方法论文到底贡献了什么"
+  - "SMR 方法贡献是不是说得太泛了，帮我收紧贡献声明和适用边界"
 ---
 
 # SMR Method Contribution

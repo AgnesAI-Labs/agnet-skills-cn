@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building detection rules with sigma for this task
   - Help me apply building detection rules with sigma to my current project
-name_zh: "构建检测规则 Sigma"
-description_zh: >-
-  构建检测规则 Sigma：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Sigma 通用检测规则编写"
+description_zh: "使用 Sigma 规则格式编写与厂商无关的检测规则，可移植到 Splunk、Elastic、Microsoft Sentinel 等 SIEM；支持从威胁情报提炼检测逻辑、映射 MITRE ATT&CK 技术，并用 sigmac 或 pySigma 后端把社区规则转换成平台查询。"
 examples_zh:
-  - 使用构建检测规则 Sigma处理此任务
-  - 帮我将构建检测规则 Sigma应用到当前项目中
+  - "把这条针对 lsass 转储的检测思路写成 Sigma 规则并转成 Splunk 查询"
+  - "用 pySigma 把这份 Sigma 规则转成 Elastic 和 Sentinel 的查询语句"
 ---
 # Building Detection Rules with Sigma
 

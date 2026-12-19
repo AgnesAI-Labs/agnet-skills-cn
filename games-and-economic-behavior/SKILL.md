@@ -15,12 +15,11 @@ tags:
 examples:
   - Use games and economic behavior for this task
   - Help me apply games and economic behavior to my current project
-name_zh: "游戏经济行为"
-description_zh: >-
-  游戏经济行为：面向英文社会科学期刊的学术投稿与评审技能，围绕游戏经济行为提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为期刊匹配"
+description_zh: "Games and Economic Behavior 的选刊判断：检查稿件是否具有真正的博弈论贡献，如新模型、均衡结果、机制设计或策略行为分析，并梳理这本 Elsevier 期刊的定位、体例与拒稿风险。"
 examples_zh:
-  - 使用游戏经济行为处理此任务
-  - 帮我将游戏经济行为应用到当前项目中
+  - "我的机制设计论文适合投 Games and Economic Behavior 吗？"
+  - "对照 GEB 的偏好检查这篇博弈论论文的理论贡献够不够"
 ---
 
 # Games and Economic Behavior (games-and-economic-behavior)

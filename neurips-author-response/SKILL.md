@@ -15,12 +15,11 @@ tags:
 examples:
   - Use neurips author response for this task
   - Help me apply neurips author response to my current project
-name_zh: "NeurIPS 作者回复"
-description_zh: >-
-  NeurIPS 作者回复：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NeurIPS 审稿回复"
+description_zh: "在 NeurIPS 评审意见公布后，借助 OpenReview 撰写作者回应、反驳信和讨论期答复。依据当年回应规则（每轮 10,000 字符上限、不得上传文件、不得泄露身份、仅可向 AC 提供匿名代码链接）做优先级分诊，澄清误解并推动审稿人与领域主席形成准确判断。"
 examples_zh:
-  - 使用NeurIPS 作者回复处理此任务
-  - 帮我将NeurIPS 作者回复应用到当前项目中
+  - "NeurIPS 审稿人质疑我的 baseline 不够强，帮我写一段回应并控制字数"
+  - "三条审稿意见互相矛盾，怎么在讨论期逐一回应才不浪费字符？"
 ---
 
 # NeurIPS Author Response

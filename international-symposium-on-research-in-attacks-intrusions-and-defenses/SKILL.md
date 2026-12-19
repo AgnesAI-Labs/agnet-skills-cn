@@ -18,12 +18,11 @@ tags:
 examples:
   - Use international symposium on research in attacks intrusions and defenses for this task
   - Help me apply international symposium on research in attacks intrusions and defenses to my current project
-name_zh: "国际研讨会研究攻击 Intrusions Defenses"
-description_zh: >-
-  国际研讨会研究攻击 Intrusions Defenses：面向计算机科学会议的学术投稿与评审技能，围绕国际研讨会研究攻击 Intrusions Defenses提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAID 会议匹配"
+description_zh: "判断入侵检测、攻击、恶意软件、防御、网络犯罪测量与安全运营论文是否适合投 RAID：要求真实的评估和实际安全运营相关性，并梳理会议定位、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
-  - 使用国际研讨会研究攻击 Intrusions Defenses处理此任务
-  - 帮我将国际研讨会研究攻击 Intrusions Defenses应用到当前项目中
+  - "我的恶意软件检测论文适合投 RAID 吗？"
+  - "按 RAID 对真实评估的要求帮我检查这篇入侵检测工作的实验设计"
 ---
 
 # International Symposium on Research in Attacks, Intrusions and Defenses (RAID)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ors review process for this task
   - Help me apply ors review process to my current project
-name_zh: "ORS 审稿流程"
-description_zh: >-
-  ORS 审稿流程：面向Operations Research的学术投稿与评审技能，围绕ORS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运筹学审稿流程"
+description_zh: "解读《运筹学》（Operations Research）的编辑与评审机制：INFORMS 按领域分流给领域编辑、软双盲下作者与审稿人可见性不对称、决定类型，以及如何读懂处理领域编辑的决定信并规划下一步。"
 examples_zh:
-  - 使用ORS 审稿流程处理此任务
-  - 帮我将ORS 审稿流程应用到当前项目中
+  - "Operations Research 决定信来了，帮我看懂各角色和这些意见意味着什么"
+  - "我想了解 OR 投稿后谁会看到我的身份、哪些审稿人名字我能看到"
 ---
 
 # Review Process (ors-review-process)

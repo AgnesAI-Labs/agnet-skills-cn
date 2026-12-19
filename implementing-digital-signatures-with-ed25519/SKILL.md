@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing digital signatures with ed25519 for this task
   - Help me apply implementing digital signatures with ed25519 to my current project
-name_zh: "实施数字 Signatures Ed25519"
-description_zh: >-
-  实施数字 Signatures Ed25519：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Ed25519 数字签名"
+description_zh: "基于 Curve25519 的 Ed25519 算法实现密钥对生成、签名与验签，说明其 64 字节签名、32 字节公钥以及相对 RSA 和 ECDSA 的安全与性能取舍，适合为消息或制品增加来源认证与完整性校验。"
 examples_zh:
-  - 使用实施数字 Signatures Ed25519处理此任务
-  - 帮我将实施数字 Signatures Ed25519应用到当前项目中
+  - "在 Python 里用 Ed25519 给我们的消息签名并做验签，顺便对比一下和 ECDSA 的取舍"
+  - "怎么生成一对 Ed25519 密钥并安全地分发给下游服务用于验签？"
 ---
 # Implementing Digital Signatures with Ed25519
 

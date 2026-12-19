@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx numbers services java for this task
   - Help me apply telnyx numbers services java to my current project
-name_zh: "Telnyx 号码服务 Java"
-description_zh: >-
-  Telnyx 号码服务 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码增值服务（Java）"
+description_zh: "Telnyx Java SDK 示例，为电话号码配置语音信箱（voicemail）、语音通道（voice channels）和紧急呼叫 E911 服务，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
-  - 使用Telnyx 号码服务 Java处理此任务
-  - 帮我将Telnyx 号码服务 Java应用到当前项目中
+  - "用 Java SDK 给这个号码开通语音信箱和 E911 紧急服务"
+  - "用 Java SDK，调整号码的语音通道数量并检查 E911 地址配置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

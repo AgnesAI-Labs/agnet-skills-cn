@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ssi related work for this task
   - Help me apply ssi related work to my current project
-name_zh: "SSI 相关工作"
-description_zh: >-
-  SSI 相关工作：面向Scientia Sinica Informationis的学术投稿与评审技能，围绕SSI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科学信息科学相关工作"
+description_zh: "撰写《中国科学：信息科学》（SSI）稿件的相关工作与文献综述：采用差异优先的定位写法，清楚说明本文与已有工作的区别，均衡覆盖国内外文献，按技术脉络组织评述，并处理自引与参考文献著录规范，支撑创新高度的论证。"
 examples_zh:
-  - 使用SSI 相关工作处理此任务
-  - 帮我将SSI 相关工作应用到当前项目中
+  - "帮我改写这篇 SSI 论文的相关工作，突出和已有工作的具体差异"
+  - "《中国科学：信息科学》的评述文章文献综述怎么写才有观点又不偏倚中英文文献"
 ---
 
 # 《中国科学：信息科学》相关工作与文献综述（Related Work）

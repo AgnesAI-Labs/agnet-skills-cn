@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fast workflow for this task
   - Help me apply fast workflow to my current project
-name_zh: "FAST 工作流程"
-description_zh: >-
-  FAST 工作流程：面向FAST的学术投稿与评审技能，围绕FAST 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAST 项目流程"
+description_zh: "为 FAST 投稿做端到端项目规划：选择春秋截止轮次、双盲提交、作者答复期、shepherding 或 one-shot revision、产物评估到开放获取最终版，并针对存储实验倒排时间、应对一年两轮的节奏。"
 examples_zh:
-  - 使用FAST 工作流程处理此任务
-  - 帮我将FAST 工作流程应用到当前项目中
+  - "帮我从 FAST 截稿日倒排存储实验和写作的时间表"
+  - "FAST 有两次截止机会，怎么规划才能赶上秋季轮？"
 ---
 
 # FAST Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use smj theory development for this task
   - Help me apply smj theory development to my current project
-name_zh: "SMJ 理论发展"
-description_zh: >-
-  SMJ 理论发展：面向Strategic Management Journal的学术投稿与评审技能，围绕SMJ 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SMJ 理论构建"
+description_zh: "为 SMJ 稿件搭建理论机制并推导假设：把战略选择或条件到绩效优势的因果逻辑讲清楚，说明调节变量为什么改变效应，避免只写“X 与 Y 正相关”的空壳假设。"
 examples_zh:
-  - 使用SMJ 理论发展处理此任务
-  - 帮我将SMJ 理论发展应用到当前项目中
+  - "帮我把 SMJ 论文的假设部分补上因果机制而不是只写正相关"
+  - "这个调节假设我说不清为什么成立，按 SMJ 的理论构建要求帮我理清"
 ---
 
 # Theory Development & Hypotheses (smj-theory-development)

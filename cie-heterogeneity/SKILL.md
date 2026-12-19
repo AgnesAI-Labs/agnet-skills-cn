@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cie heterogeneity for this task
   - Help me apply cie heterogeneity to my current project
-name_zh: "CIE Heterogeneity 技能"
-description_zh: >-
-  CIE Heterogeneity 技能：面向China Industrial Economics的学术投稿与评审技能，围绕CIE Heterogeneity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济异质性分析"
+description_zh: "针对《中国工业经济》稿件的异质性分析，要求从所有制、企业规模、行业属性、要素密集度、市场结构、融资约束等维度做至少三组切分，并为每个维度给出经济解释和组间系数差异检验，避免只切东中西一刀。"
 examples_zh:
-  - 使用CIE Heterogeneity 技能处理此任务
-  - 帮我将CIE Heterogeneity 技能应用到当前项目中
+  - "审稿人说我的异质性只切了东中西，帮我重新设计多维度的异质性分析"
+  - "我的子样本回归每组都显著，但怎么检验组间差异并写出经济含义？"
 ---
 
 # 异质性分析（cie-heterogeneity）

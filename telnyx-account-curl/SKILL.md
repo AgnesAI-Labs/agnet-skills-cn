@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx account curl for this task
   - Help me apply telnyx account curl to my current project
-name_zh: "Telnyx 账户 cURL"
-description_zh: >-
-  Telnyx 账户 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户账单与审计（cURL）"
+description_zh: "通过 Telnyx REST API（curl）管理账户余额、付款、发票和 webhook 配置，并查询审计日志与通话/消息明细记录（detail records）。"
 examples_zh:
-  - 使用Telnyx 账户 cURL处理此任务
-  - 帮我将Telnyx 账户 cURL应用到当前项目中
+  - "用 curl 查一下 Telnyx 账户余额和最近一张发票"
+  - "用 curl 列出上个月的 Telnyx 审计日志"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,11 +15,10 @@ examples:
   - Use rss supplementary for this task
   - Help me apply rss supplementary to my current project
 name_zh: "RSS 补充材料"
-description_zh: >-
-  RSS 补充材料：面向RSS的学术投稿与评审技能，围绕RSS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "组装 RSS（Robotics: Science and Systems）补充材料：RSS 2027 仅在第二阶段接收（100MB 压缩包、终稿后三天截止），判断哪些内容应留在自包含正文外，剪辑作为证据的机器人视频并匿名化。"
 examples_zh:
-  - 使用RSS 补充材料处理此任务
-  - 帮我将RSS 补充材料应用到当前项目中
+  - "帮我整理 RSS 第二阶段要交的 100MB 补充材料压缩包"
+  - "这段机器人视频该怎么剪成证据补充材料并去掉作者信息？"
 ---
 
 # RSS Supplementary

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amann workflow for this task
   - Help me apply amann workflow to my current project
-name_zh: "AMANN 工作流程"
-description_zh: >-
-  AMANN 工作流程：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴投稿流程"
+description_zh: "管理学会年鉴综述写作的总路由，指导从选题、提案、文献综合、框架搭建到修改的 amann-* 子技能调用顺序，不乱替具体技能。"
 examples_zh:
-  - 使用AMANN 工作流程处理此任务
-  - 帮我将AMANN 工作流程应用到当前项目中
+  - "我要写一篇投 Annals 的整合性综述，从选题到最后修改该怎么排步骤"
+  - "Annals 综述卡在证据整理阶段，下一步该切到哪个子技能"
 ---
 
 # Annals Workflow Router (amann-workflow)

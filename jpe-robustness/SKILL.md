@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpe robustness for this task
   - Help me apply jpe robustness to my current project
-name_zh: "JPE 稳健性"
-description_zh: >-
-  JPE 稳健性：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPE 稳健性检验"
+description_zh: "当 JPE 政治经济学杂志的主结果只依赖单一设定时，构建稳健性检验组合与证伪逻辑，排除竞争性经济解释并证明结论对关键假设扰动依然成立。"
 examples_zh:
-  - 使用JPE 稳健性处理此任务
-  - 帮我将JPE 稳健性应用到当前项目中
+  - "我的 JPE 主结果只靠一个设定，帮我设计完整的稳健性检验"
+  - "JPE 审稿人说结果脆弱，帮我排除竞争性经济解释并补证伪检验"
 ---
 
 # Robustness & Alternative Explanations (jpe-robustness)

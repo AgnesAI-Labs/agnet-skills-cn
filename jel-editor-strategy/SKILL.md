@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jel editor strategy for this task
   - Help me apply jel editor strategy to my current project
-name_zh: "JEL 编辑策略"
-description_zh: >-
-  JEL 编辑策略：面向Journal of Economic Literature的学术投稿与评审技能，围绕JEL 编辑策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济文献杂志编辑策略"
+description_zh: "规划与《经济文献杂志》编辑和审稿人的互动：范围协商、综述审稿人真正评估什么（覆盖、平衡、框架而非识别策略）以及修改周期和轮次的预期。"
 examples_zh:
-  - 使用JEL 编辑策略处理此任务
-  - 帮我将JEL 编辑策略应用到当前项目中
+  - "JEL 编辑让我扩大或缩减综述范围，我该怎么回应和谈判"
+  - "综述稿的审稿人会和论文审稿人关注点有什么不同？帮我预判"
 ---
 
 # Editor & Referee Strategy for a Survey (jel-editor-strategy)

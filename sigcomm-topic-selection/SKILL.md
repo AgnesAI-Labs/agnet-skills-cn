@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigcomm topic selection for this task
   - Help me apply sigcomm topic selection to my current project
-name_zh: "Sigcomm 选题定位"
-description_zh: >-
-  Sigcomm 选题定位：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 选题定位"
+description_zh: "判断项目是否适合 ACM SIGCOMM，选择研究轨道或经验轨道，提炼贡献核心的网络栈机制，并在动笔前把不匹配的工作分流到 NSDI、MobiCom、CoNEXT、IMC 或 SIGMETRICS。"
 examples_zh:
-  - 使用Sigcomm 选题定位处理此任务
-  - 帮我将Sigcomm 选题定位应用到当前项目中
+  - "这个只要仿真的网络机制研究适合投 SIGCOMM 吗？"
+  - "帮我选 SIGCOMM 的研究轨道还是经验轨道，并判断要不要改投 NSDI"
 ---
 
 # SIGCOMM Topic Selection

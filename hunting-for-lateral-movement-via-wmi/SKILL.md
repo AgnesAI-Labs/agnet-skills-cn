@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for lateral movement via wmi for this task
   - Help me apply hunting for lateral movement via wmi to my current project
-name_zh: "排查横向移动 WMI"
-description_zh: >-
-  排查横向移动 WMI：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WMI 横向移动狩猎"
+description_zh: "分析 Windows 事件 ID 4688 与 Sysmon 事件 ID 1，找出 WmiPrvSE.exe 衍生的 cmd.exe、powershell.exe 等可疑子进程，并结合 WMI-Activity/Operational 5857/5860/5861 事件检测基于订阅的持久化与远程 WMI 执行。"
 examples_zh:
-  - 使用排查横向移动 WMI处理此任务
-  - 帮我将排查横向移动 WMI应用到当前项目中
+  - "在 Sysmon 日志里筛选 WmiPrvSE.exe 拉起 powershell 的进程树，排查 WMI 横向移动"
+  - "检查 WMI-Activity 日志里的 5857/5860/5861 事件，看有没有事件订阅持久化"
 ---
 # Hunting for Lateral Movement via WMI
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmsc submission for this task
   - Help me apply jmsc submission to my current project
-name_zh: "JMSC 投稿"
-description_zh: >-
-  JMSC 投稿：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报投稿检查"
+description_zh: "投《管理科学学报》前逐项核对：通过 jmsc.tju.edu.cn 投稿，全文不超过 8000 字（综述不超过 12000 字）、摘要不超过 300 字、关键词 3–8 个、中英文标题摘要、按出现顺序的〔1〕式编号引用、公式编号及定理和符号排印规范。"
 examples_zh:
-  - 使用JMSC 投稿处理此任务
-  - 帮我将JMSC 投稿应用到当前项目中
+  - "准备投《管理科学学报》，帮我核对字数、摘要 300 字和〔1〕式参考文献格式"
+  - "投稿前帮我按《管理科学学报》要求检查公式编号、中英文摘要和符号排印"
 ---
 
 # 投稿前 preflight（jmsc-submission）

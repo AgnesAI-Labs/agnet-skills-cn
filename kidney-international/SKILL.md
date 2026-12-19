@@ -14,12 +14,11 @@ tags:
 examples:
   - Use kidney international for this task
   - Help me apply kidney international to my current project
-name_zh: "Kidney 国际"
-description_zh: >-
-  Kidney 国际：面向临床医学期刊的学术投稿与评审技能，围绕Kidney 国际提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际肾脏选刊定位"
+description_zh: "评估肾脏病学或高血压临床与转化研究是否适合投向国际肾脏病学会旗舰刊 Kidney International，考量其全球视野、证据与机制门槛、报告规范与注册要求、学会体例及高频桌拒情形。仅作选刊参考，不构成临床建议。"
 examples_zh:
-  - 使用Kidney 国际处理此任务
-  - 帮我将Kidney 国际应用到当前项目中
+  - "我这个透析队列研究适不适合投 Kidney International"
+  - "帮我按 Kidney International 的全球视角和机制门槛评估这篇高血压论文"
 ---
 
 # Kidney International (kidney-international)

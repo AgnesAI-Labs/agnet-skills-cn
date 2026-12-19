@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asq review process for this task
   - Help me apply asq review process to my current project
-name_zh: "ASQ 审稿流程"
-description_zh: >-
-  ASQ 审稿流程：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊审稿流程"
+description_zh: "解释 Administrative Science Quarterly 发展性、多轮双盲审稿机制的决策类型、编辑与审稿人角色及各阶段期待，帮助判断录用信号、返修邀请和应对策略。"
 examples_zh:
-  - 使用ASQ 审稿流程处理此任务
-  - 帮我将ASQ 审稿流程应用到当前项目中
+  - "ASQ 的 developmental review 是怎么运作的，收到大修意味着什么？"
+  - "帮我解读 ASQ 的 decision letter，看看下一步该不该接受返修邀请"
 ---
 
 # Review Process Navigation (asq-review-process)

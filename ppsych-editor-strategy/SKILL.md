@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ppsych editor strategy for this task
   - Help me apply ppsych editor strategy to my current project
-name_zh: "Ppsych 编辑策略"
-description_zh: >-
-  Ppsych 编辑策略：面向Perspectives on Psychological Science的学术投稿与评审技能，围绕Ppsych 编辑策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学展望编辑沟通策略"
+description_zh: "规划与《心理科学展望》（PoPS）主编和编辑团队的互动：提案阶段如何界定范围、视角类稿件的审稿人会追问什么、如何拟定推荐审稿人，以及作者与编辑关系如何维护。只安排编辑沟通策略，不代替投稿前检查，也不代写回复信。"
 examples_zh:
-  - 使用Ppsych 编辑策略处理此任务
-  - 帮我将Ppsych 编辑策略应用到当前项目中
+  - "我的 PoPS 提案被编辑要求收窄范围，帮我分析该怎么回应并重定框架"
+  - "准备投一篇 Perspectives on Psychological Science 的视角文章，帮我想怎么提请哪些审稿人"
 ---
 
 # Editor & Editorial Strategy (ppsych-editor-strategy)

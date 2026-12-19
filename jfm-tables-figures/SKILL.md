@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfm tables figures for this task
   - Help me apply jfm tables figures to my current project
-name_zh: "JFM 表格与图表"
-description_zh: >-
-  JFM 表格与图表：面向Journal of Financial Markets的学术投稿与评审技能，围绕JFM 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFM 金融市场杂志图表规范"
+description_zh: "打磨《金融市场杂志》（JFM）的微观结构图表：点差、深度、价格冲击、订单流和事件研究图，统一基点与美分等单位，并补上展示事件前后价差和深度路径的图。"
 examples_zh:
-  - 使用JFM 表格与图表处理此任务
-  - 帮我将JFM 表格与图表应用到当前项目中
+  - "帮我把 JFM 主表改成一眼能看到核心流动性结果的写法，并统一 bps 单位"
+  - "我的市场结构事件缺事件研究图，帮我设计一张展示点差和深度路径的图"
 ---
 
 # Tables and Figures (jfm-tables-figures)

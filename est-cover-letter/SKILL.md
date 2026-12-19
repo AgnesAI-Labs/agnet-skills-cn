@@ -15,12 +15,11 @@ tags:
 examples:
   - Use est cover letter for this task
   - Help me apply est cover letter to my current project
-name_zh: "EST 投稿信"
-description_zh: >-
-  EST 投稿信：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 投稿信提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ES&T 投稿信"
+description_zh: "撰写投 Environmental Science & Technology（ES&T）的投稿信和面向编辑的元数据：该刊编辑桌拒比例高，投稿信要在两三句内突出环境意义与契合度、点明稿件类型（Article、Perspective 等），并提供无冲突的推荐审稿人。"
 examples_zh:
-  - 使用EST 投稿信处理此任务
-  - 帮我将EST 投稿信应用到当前项目中
+  - "帮我给 ES&T 写一封能让编辑一眼看出环境意义和契合度的投稿信"
+  - "Environmental Science & Technology 要求推荐审稿人，帮我整理带利益冲突声明的名单"
 ---
 
 # Cover Letter & Editor Pitch (est-cover-letter)

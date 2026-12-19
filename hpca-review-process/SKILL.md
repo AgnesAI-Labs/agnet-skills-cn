@@ -16,11 +16,10 @@ examples:
   - Use hpca review process for this task
   - Help me apply hpca review process to my current project
 name_zh: "HPCA 审稿流程"
-description_zh: >-
-  HPCA 审稿流程：面向HPCA的学术投稿与评审技能，围绕HPCA 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 HPCA 的评审管线：双盲评审、合并 rebuttal/修订窗口的含义、程序委员会上的 champion 机制、各类录用结果如何解读，以及保密规则和预印本政策如何影响投稿预期。"
 examples_zh:
-  - 使用HPCA 审稿流程处理此任务
-  - 帮我将HPCA 审稿流程应用到当前项目中
+  - "HPCA 的 rebuttal 和修订合并在一起是什么意思，这段时间该做什么？"
+  - "HPCA 审稿结果出来了是 weak accept，帮我分析它在程序委员会上还有戏吗？"
 ---
 
 # HPCA Review Process

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wber submission for this task
   - Help me apply wber submission to my current project
-name_zh: "WBER 投稿"
-description_zh: >-
-  WBER 投稿：面向World BANK Economic Review的学术投稿与评审技能，围绕WBER 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界银行经济评论投稿检查"
+description_zh: "在 ScholarOne ManuscriptCentral 提交 WBER 前做最终预检：总额 40 页上限、单盲标题页、摘要与 JEL 分类、带 DOI 的数据可用性声明和刊物体例，并确认全文与短文轨道的选择；只做检查，不撰写内容。"
 examples_zh:
-  - 使用WBER 投稿处理此任务
-  - 帮我将WBER 投稿应用到当前项目中
+  - "明天要在 ScholarOne 提交 WBER，帮我最后核对 40 页上限和各项格式要求"
+  - "WBER 投稿的标题页和摘要、JEL、数据可用性声明都齐了吗？帮我检查"
 ---
 
 # Submission Preflight (wber-submission)

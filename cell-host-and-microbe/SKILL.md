@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cell host and microbe for this task
   - Help me apply cell host and microbe to my current project
-name_zh: "细胞主机 Microbe"
-description_zh: >-
-  细胞主机 Microbe：面向英文学术期刊的学术投稿与评审技能，围绕细胞主机 Microbe提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞·宿主与微生物》期刊定位"
+description_zh: "判断宿主-微生物互作或微生物组稿件是否适合 Cell Host & Microbe：解读该刊的定位、框架、方法与证据门槛、行文体例、官方投稿复核步骤和桌拒的常见情形。"
 examples_zh:
-  - 使用细胞主机 Microbe处理此任务
-  - 帮我将细胞主机 Microbe应用到当前项目中
+  - "我的微生物组研究该投 Cell Host & Microbe 还是 Cell？"
+  - "帮我按 Cell Host & Microbe 的偏好改写这篇宿主-病原互作稿件的框架"
 ---
 
 # Cell Host & Microbe (cell-host-and-microbe)

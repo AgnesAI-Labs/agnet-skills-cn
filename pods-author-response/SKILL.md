@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pods author response for this task
   - Help me apply pods author response to my current project
-name_zh: "PODS 作者回复"
-description_zh: >-
-  PODS 作者回复：面向PODS的学术投稿与评审技能，围绕PODS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODS 作者答复"
+description_zh: "起草 ACM PODS 作者答复：审稿后约 48 小时的短 rebuttal，纠正对证明和定义的误读；以及收到修改决定后给 shepherd 的修改说明信，把每项要求对应到重投稿的具体改动。"
 examples_zh:
-  - 使用PODS 作者回复处理此任务
-  - 帮我将PODS 作者回复应用到当前项目中
+  - "PODS 给了 48 小时 rebuttal，审稿人说我引理 2 有问题，帮我起草回复"
+  - "PODS 修改后要给 shepherd 写 cover letter，逐条对应修改怎么组织？"
 ---
 
 # PODS Author Response

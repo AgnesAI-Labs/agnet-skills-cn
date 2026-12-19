@@ -15,12 +15,11 @@ tags:
 examples:
   - Use commres data analysis for this task
   - Help me apply commres data analysis to my current project
-name_zh: "Commres 数据分析"
-description_zh: >-
-  Commres 数据分析：面向Communication Research的学术投稿与评审技能，围绕Commres 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播研究数据分析"
+description_zh: "指导 Communication Research 稿件的分析执行与报告，使结果经得起双盲专家审稿：ANOVA、回归、SEM、带不确定性的中介和调节分析、信度检验，以及 APA 风格的效应量、置信区间和精确 p 值报告。"
 examples_zh:
-  - 使用Commres 数据分析处理此任务
-  - 帮我将Commres 数据分析应用到当前项目中
+  - "帮我按 Communication Research 的 APA 要求写结果部分，报告效应量和置信区间"
+  - "审稿人要求重新做中介分析，帮我设计带不确定性的中介和调节检验"
 ---
 
 # Data Analysis (commres-data-analysis)

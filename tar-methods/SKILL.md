@@ -14,12 +14,11 @@ tags:
 examples:
   - Use tar methods for this task
   - Help me apply tar methods to my current project
-name_zh: "TAR 方法"
-description_zh: >-
-  TAR 方法：面向THE Accounting Review的学术投稿与评审技能，围绕TAR 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计评论研究设计"
+description_zh: "为《会计评论》（TAR）稿件设计识别策略：选择研究场景、政策或披露冲击与实证设计，可信地识别会计效应，或构建解析模型与实验；处理处理变量内生性、交错采纳的 DiD 设计和关联与因果的质疑。"
 examples_zh:
-  - 使用TAR 方法处理此任务
-  - 帮我将TAR 方法应用到当前项目中
+  - "我的披露政策研究可能内生，按 TAR 的标准帮我把识别策略重新设计一遍"
+  - "企业交错采纳新准则，这篇 TAR 稿件的 DiD 设计该怎么写才站得住"
 ---
 
 # Research Design & Identification (tar-methods)

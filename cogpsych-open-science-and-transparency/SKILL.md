@@ -16,12 +16,11 @@ tags:
 examples:
   - Use cogpsych open science and transparency for this task
   - Help me apply cogpsych open science and transparency to my current project
-name_zh: "Cogpsych 开放科学与透明度"
-description_zh: >-
-  Cogpsych 开放科学与透明度：面向Cognitive Psychology的学术投稿与评审技能，围绕Cogpsych 开放科学与透明度提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知心理学开放科学"
+description_zh: "帮 Cognitive Psychology 作者满足开放科学要求：共享数据、模型代码和分析脚本以便重新生成全部拟合结果，存放到带持久标识的仓库，填写 Elsevier 研究数据声明和利益冲突声明，并在适用时预注册。"
 examples_zh:
-  - 使用Cogpsych 开放科学与透明度处理此任务
-  - 帮我将Cogpsych 开放科学与透明度应用到当前项目中
+  - "帮我整理 Cognitive Psychology 投稿需要的数据、模型代码和预注册材料"
+  - "帮我写 Elsevier 的研究数据声明并规划模型代码的公开仓库和持久标识"
 ---
 
 # Open Science & Transparency (cogpsych-open-science-and-transparency)

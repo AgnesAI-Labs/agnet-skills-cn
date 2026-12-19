@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hri review process for this task
   - Help me apply hri review process to my current project
-name_zh: "HRI 审稿流程"
-description_zh: >-
-  HRI 审稿流程：面向HRI的学术投稿与评审技能，围绕HRI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 审稿流程"
+description_zh: "梳理 ACM/IEEE HRI 全论文评审管线：初审与 track 分配、1AC/2AC 加三位外部审稿人、双盲两阶段评审、作者审稿回复、线上审稿讨论、程序委员会和分 track 小组，指出作者可以在哪些环节发力。"
 examples_zh:
-  - 使用HRI 审稿流程处理此任务
-  - 帮我将HRI 审稿流程应用到当前项目中
+  - "HRI 的审稿流程里 rebuttal 之后还有审稿人讨论吗，作者能做什么？"
+  - "我的 HRI 论文被分到 User Studies track，帮我理解这个 track 的评审流程和决定方式"
 ---
 
 # HRI Review Process

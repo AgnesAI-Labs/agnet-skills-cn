@@ -15,12 +15,11 @@ tags:
 examples:
   - Use light science and applications for this task
   - Help me apply light science and applications to my current project
-name_zh: "LIGHT 科学应用"
-description_zh: >-
-  LIGHT 科学应用：面向工程与技术期刊的学术投稿与评审技能，围绕LIGHT 科学应用提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "光：科学与应用选刊定位"
+description_zh: "评估光子学稿件是否适合 Nature Portfolio 与中科院长春光机所合办的开放获取期刊 Light: Science & Applications，对照 Nature 系列的重要性门槛、光学测量严谨度、开放获取体例以及改投 Optica 或综述刊的路径。"
 examples_zh:
-  - 使用LIGHT 科学应用处理此任务
-  - 帮我将LIGHT 科学应用应用到当前项目中
+  - "我这篇超表面成像论文能冲 Light: Science & Applications 吗"
+  - "帮我评估这篇光学测量研究是否符合该刊的广泛影响力要求"
 ---
 
 # Light: Science & Applications (light-science-and-applications)

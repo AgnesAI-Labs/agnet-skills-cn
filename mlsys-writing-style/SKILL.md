@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mlsys writing style for this task
   - Help me apply mlsys writing style to my current project
-name_zh: "MLSYS 写作风格"
-description_zh: >-
-  MLSYS 写作风格：面向MLSys的学术投稿与评审技能，围绕MLSYS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 写作规范"
+description_zh: "按 MLSys 的写法修改论文结构与文字：开篇用实测瓶颈切入，点名机制而不是罗列优化点，把评估写成研究问题的回答，每个性能断言都带工作负载上下文，并塞进 10 页双栏正文。"
 examples_zh:
-  - 使用MLSYS 写作风格处理此任务
-  - 帮我将MLSYS 写作风格应用到当前项目中
+  - "审稿人说我的 MLSys 引言像技术报告，帮我改成从 profiling 瓶颈切入的开篇"
+  - "帮我压缩这篇 MLSys 稿件到 10 页双栏，并把评估部分改写成研究问题加回答的结构"
 ---
 
 # MLSys Writing Style

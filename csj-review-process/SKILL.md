@@ -15,12 +15,11 @@ tags:
 examples:
   - Use csj review process for this task
   - Help me apply csj review process to my current project
-name_zh: "CSJ 审稿流程"
-description_zh: >-
-  CSJ 审稿流程：面向Computer Science Journal的学术投稿与评审技能，围绕CSJ 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机科学审稿流程"
+description_zh: "梳理《计算机科学》的审稿流程与作者杠杆：单盲制下编辑初审、专家外审、复审退修、主编终审和修回各环节的判据、可能结果（录用、小修、大修、退稿）及作者应对。该刊没有会议式 rebuttal，而是期刊式多轮修回，具体周期以编辑部通知为准。"
 examples_zh:
-  - 使用CSJ 审稿流程处理此任务
-  - 帮我将CSJ 审稿流程应用到当前项目中
+  - "投了《计算机科学》两周还没有消息，它现在大概走到审稿哪一步了？"
+  - "编辑给了大修，按这本刊的流程接下来是复审还是直接送主编终审？"
 ---
 
 # 《计算机科学》审稿流程建模

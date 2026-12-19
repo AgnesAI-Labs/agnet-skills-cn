@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx 10dlc ruby for this task
   - Help me apply telnyx 10dlc ruby to my current project
-name_zh: "Telnyx 10DLC Ruby 接口"
-description_zh: >-
-  Telnyx 10DLC Ruby 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 10DLC 品牌活动注册（Ruby）"
+description_zh: "在 Ruby 项目中通过 Telnyx SDK 创建 10DLC 品牌、提交活动申请、查询审核状态并关联电话号码。"
 examples_zh:
-  - 使用Telnyx 10DLC Ruby 接口处理此任务
-  - 帮我将Telnyx 10DLC Ruby 接口应用到当前项目中
+  - "用 Ruby SDK 提交 Telnyx 10DLC 品牌注册并跟踪活动状态"
+  - "用 Ruby 把短信号码关联到 10DLC 活动"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

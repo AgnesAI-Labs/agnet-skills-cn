@@ -16,12 +16,11 @@ tags:
 examples:
   - Use psychbull meta analysis methods for this task
   - Help me apply psychbull meta analysis methods to my current project
-name_zh: "Psychbull META 分析方法"
-description_zh: >-
-  Psychbull META 分析方法：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull META 分析方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报元分析方法"
+description_zh: "计算《心理学公报》（Psychological Bulletin）元分析的核心部分：选择效应量指标、决定随机效应还是固定效应模型、处理同一研究多个依赖效应量（RVE/多层模型），并报告异质性 Q、I²、τ² 和预测区间，达到 MARS 合规。它只做估计，调节效应与偏倚诊断另走对应技能。"
 examples_zh:
-  - 使用Psychbull META 分析方法处理此任务
-  - 帮我将Psychbull META 分析方法应用到当前项目中
+  - "帮我把这批编码好的研究算成效应量并选随机效应模型，报告 I² 和 τ²"
+  - "我的 Psychological Bulletin 元分析里一篇论文有多个相关效应量，帮我用多层模型处理"
 ---
 
 # Meta-Analysis Methods (psychbull-meta-analysis-methods)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai inference ruby for this task
   - Help me apply telnyx ai inference ruby to my current project
-name_zh: "Telnyx AI 推理 Ruby"
-description_zh: >-
-  Telnyx AI 推理 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 推理与通话洞察（Ruby）"
+description_zh: "在 Ruby 中通过 Telnyx SDK 调用 LLM 推理、嵌入及通话摘要等 AI 分析能力。"
 examples_zh:
-  - 使用Telnyx AI 推理 Ruby处理此任务
-  - 帮我将Telnyx AI 推理 Ruby应用到当前项目中
+  - "用 Ruby SDK 调 Telnyx 推理接口"
+  - "用 Ruby 查看通话的 AI 摘要"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

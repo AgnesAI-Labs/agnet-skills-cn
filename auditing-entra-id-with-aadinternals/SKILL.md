@@ -15,12 +15,11 @@ tags:
 examples:
   - Use auditing entra id with aadinternals for this task
   - Help me apply auditing entra id with aadinternals to my current project
-name_zh: "审计 Entra ID Aadinternals"
-description_zh: >-
-  审计 Entra ID Aadinternals：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AADInternals Entra ID 安全审计"
+description_zh: "驱动 AADInternals PowerShell 工具包做 Microsoft Entra ID 租户侦察、跨 Microsoft API 的访问令牌获取以及联合身份/AD FS 后门测试（Golden SAML，T1606.002），用于授权红队测绘外部攻击面或验证 AD FS 签名证书抗风险能力。"
 examples_zh:
-  - 使用审计 Entra ID Aadinternals处理此任务
-  - 帮我将审计 Entra ID Aadinternals应用到当前项目中
+  - "用 AADInternals 做一次租户外部侦察，看看哪些用户允许邮件密码喷洒"
+  - "测试我们的 AD FS 能否被 Golden SAML 伪造令牌，验证签名证书是否安全"
 ---
 # Auditing Entra ID with AADInternals
 

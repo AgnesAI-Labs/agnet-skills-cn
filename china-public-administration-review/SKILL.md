@@ -16,12 +16,11 @@ tags:
 examples:
   - Use china public administration review for this task
   - Help me apply china public administration review to my current project
-name_zh: "CHINA 公共管理评审"
-description_zh: >-
-  CHINA 公共管理评审：面向中文社会科学期刊的学术投稿与评审技能，围绕CHINA 公共管理评审提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共管理评论期刊定位"
+description_zh: "判断公共管理或治理论文是否适合《公共管理评论》：该刊由教育部主管、清华大学主办的公共管理学术季刊，重视理论对话与机制扎实，覆盖公共治理理论、政策过程、行政改革、基层治理和数字政府等，并提供行文与投稿复核建议。"
 examples_zh:
-  - 使用CHINA 公共管理评审处理此任务
-  - 帮我将CHINA 公共管理评审应用到当前项目中
+  - "我的基层治理调研稿适合投《公共管理评论》吗？"
+  - "按《公共管理评论》的栏目和匿名评审体例调整这篇政策过程论文"
 ---
 
 # 《公共管理评论》投稿（china-public-administration-review）

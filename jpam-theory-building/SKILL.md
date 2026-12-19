@@ -15,11 +15,10 @@ examples:
   - Use jpam theory building for this task
   - Help me apply jpam theory building to my current project
 name_zh: "JPAM 理论构建"
-description_zh: >-
-  JPAM 理论构建：面向Journal of Policy Analysis and Management的学术投稿与评审技能，围绕JPAM 理论构建提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "帮助 JPAM 稿件搭建变革理论或逻辑模型：说明政策杠杆为何、通过什么机制、对谁产生影响，以及在何种条件下可迁移到其他地区或规模，为后续成本收益和异质性分析定框架。"
 examples_zh:
-  - 使用JPAM 理论构建处理此任务
-  - 帮我将JPAM 理论构建应用到当前项目中
+  - "审稿人问 JPAM 稿子的机制是什么，帮我补写变革理论"
+  - "帮我把 JPAM 稿件迁移到其他辖区的边界条件写清楚"
 ---
 
 # Theory of Change & Mechanism (jpam-theory-building)

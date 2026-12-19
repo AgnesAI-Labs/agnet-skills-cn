@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing privileged access workstation for this task
   - Help me apply implementing privileged access workstation to my current project
-name_zh: "实施特权访问 Workstation"
-description_zh: >-
-  实施特权访问 Workstation：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "特权访问工作站"
+description_zh: "基于分层管理模式设计实施特权访问工作站（PAW），包括设备加固、通过 Microsoft Intune 或组策略强制合规、JIT 即时授权以及与 CyberArk、BeyondTrust 等 PAM 平台集成。"
 examples_zh:
-  - 使用实施特权访问 Workstation处理此任务
-  - 帮我将实施特权访问 Workstation应用到当前项目中
+  - "设计一套分层管理的特权工作站方案，管理员只能用 PAW 做生产运维"
+  - "用 Intune 把特权管理员设备加固，并限制只能访问管理平面"
 ---
 
 # Implementing Privileged Access Workstation

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use smr tables figures for this task
   - Help me apply smr tables figures to my current project
-name_zh: "SMR 表格与图表"
-description_zh: >-
-  SMR 表格与图表：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SMR 图表制作"
+description_zh: "设计 SMR 方法论文的表格与图形：以自足的模拟结果网格和方法对比表为核心，配诊断图与公式记号展示，采用 ASA 排版风格，让审稿人无需正文也能直接核对结论。"
 examples_zh:
-  - 使用SMR 表格与图表处理此任务
-  - 帮我将SMR 表格与图表应用到当前项目中
+  - "帮我把 SMR 论文的模拟结果整理成一张可独立阅读的对比表"
+  - "SMR 论文的图表该怎么排，帮我把方法比较表和诊断图画出来"
 ---
 
 # SMR Tables and Figures

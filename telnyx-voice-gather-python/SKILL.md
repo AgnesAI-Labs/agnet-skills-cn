@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice gather python for this task
   - Help me apply telnyx voice gather python to my current project
-name_zh: "Telnyx 语音收集 Python"
-description_zh: >-
-  Telnyx 语音收集 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音采集（Python）"
+description_zh: "用 Python SDK 收集来电者的 DTMF 按键或语音，支持标准 gather 与 AI gather 两种模式，用于 IVR 菜单和 AI 语音助手流程。"
 examples_zh:
-  - 使用Telnyx 语音收集 Python处理此任务
-  - 帮我将Telnyx 语音收集 Python应用到当前项目中
+  - "用 Python SDK 创建标准 gather 收集用户按键"
+  - "Python 里怎么用 AI gather 收集语音输入"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

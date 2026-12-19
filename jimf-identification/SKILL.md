@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jimf identification for this task
   - Help me apply jimf identification to my current project
-name_zh: "JIMF 识别"
-description_zh: >-
-  JIMF 识别：面向Journal of International Money and Finance的学术投稿与评审技能，围绕JIMF 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际货币与金融杂志识别策略"
+description_zh: "按国际金融标准检验 JIMF 稿件的识别：开放经济因果设计、高频政策与汇率意外、资本管制自然实验、开放经济模型参数识别，并应对全球共同冲击与政策内生性。"
 examples_zh:
-  - 使用JIMF 识别处理此任务
-  - 帮我将JIMF 识别应用到当前项目中
+  - "审稿人会说我的结果只是全球金融周期，帮我强化 JIMF 的识别论证"
+  - "帮我评估这个资本管制事件研究，控制组和高频意外测度能不能过 JIMF 标准"
 ---
 
 # Identification Strategy (jimf-identification)

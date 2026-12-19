@@ -16,11 +16,10 @@ examples:
   - Use pom review process for this task
   - Help me apply pom review process to my current project
 name_zh: "POM 审稿流程"
-description_zh: >-
-  POM 审稿流程：面向Production and Operations Management的学术投稿与评审技能，围绕POM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释《生产与运营管理》（POM）的评审机制：按 Department 由部门编辑从筛选到终审全程负责、双盲评审、对严谨性与实践相关性的双重考核，以及拒稿后不得重投的严格规定。只解读流程与决定信，不起草回复。"
 examples_zh:
-  - 使用POM 审稿流程处理此任务
-  - 帮我将POM 审稿流程应用到当前项目中
+  - "POM 拒稿后还能重新投吗？帮我解释它的审稿流程和规则"
+  - "我收到 POM 的决定信，帮我读懂部门编辑的意思和下一步"
 ---
 
 # Review Process (pom-review-process)

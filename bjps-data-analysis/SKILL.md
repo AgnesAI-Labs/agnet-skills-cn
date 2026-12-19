@@ -16,11 +16,10 @@ examples:
   - Use bjps data analysis for this task
   - Help me apply bjps data analysis to my current project
 name_zh: "BJPS 数据分析"
-description_zh: >-
-  BJPS 数据分析：面向British Journal of Political Science的学术投稿与评审技能，围绕BJPS 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "针对 British Journal of Political Science 稿件分析结果的执行与报告，强调如实不确定性、稳健性和三角验证，按 DA-RT 要求在录用时归档数据与代码，面向定量的实验与计算研究。"
 examples_zh:
-  - 使用BJPS 数据分析处理此任务
-  - 帮我将BJPS 数据分析应用到当前项目中
+  - "帮我按 BJPS 要求检查回归分析的稳健性和复现代码"
+  - "BJPS 投稿的 replication data 和代码要怎么整理归档？"
 ---
 
 # Data Analysis (bjps-data-analysis)

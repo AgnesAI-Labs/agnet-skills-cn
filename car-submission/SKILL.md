@@ -14,12 +14,11 @@ tags:
 examples:
   - Use car submission for this task
   - Help me apply car submission to my current project
-name_zh: "CAR 投稿"
-description_zh: >-
-  CAR 投稿：面向Contemporary Accounting Research的学术投稿与评审技能，围绕CAR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究投稿检查"
+description_zh: "Contemporary Accounting Research 投稿前通过 Editorial Manager 的最终核对，含盲审稿件与独立标题页、作者声明、伦理审批核验、付款凭证、250/600 美元投稿费、篇幅摘要限制及数据完整性材料。"
 examples_zh:
-  - 使用CAR 投稿处理此任务
-  - 帮我将CAR 投稿应用到当前项目中
+  - "本周要投 CAR，帮我检查 Editorial Manager 需要的文件和付费证明"
+  - "CAR 投稿要求盲审稿和单独标题页，顺便帮我核对字数和摘要上限"
 ---
 
 # Pre-Submission Preflight (car-submission)

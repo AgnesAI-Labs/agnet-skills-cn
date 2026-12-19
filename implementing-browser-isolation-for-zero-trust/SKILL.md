@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing browser isolation for zero trust for this task
   - Help me apply implementing browser isolation for zero trust to my current project
-name_zh: "实施浏览器 Isolation 零信任"
-description_zh: >-
-  实施浏览器 Isolation 零信任：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "零信任远程浏览器隔离部署"
+description_zh: "将远程浏览器隔离（RBI）作为零信任架构的核心组件部署，实现带 URL 分类和风险路由的隔离策略、内容消解与重建（CDR）文件净化、隔离会话内的数据防泄露控制，并与 SWG 和 ZTNA 平台集成。"
 examples_zh:
-  - 使用实施浏览器 Isolation 零信任处理此任务
-  - 帮我将实施浏览器 Isolation 零信任应用到当前项目中
+  - "按 Cloudflare Browser Isolation 的方案给高风险网站配置远程浏览器隔离和下载文件 CDR"
+  - "在隔离会话里启用 DLP 策略，阻止用户把网页内容复制、上传或下载到本地"
 ---
 
 # Implementing Browser Isolation for Zero Trust

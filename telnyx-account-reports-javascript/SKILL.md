@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account reports javascript for this task
   - Help me apply telnyx account reports javascript to my current project
-name_zh: "Telnyx 账户报告 JavaScript"
-description_zh: >-
-  Telnyx 账户报告 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户用量报表（JavaScript）"
+description_zh: "用 Telnyx Node.js SDK 获取 Telnyx 账户用量报表，用于月度账单核对和用量统计。"
 examples_zh:
-  - 使用Telnyx 账户报告 JavaScript处理此任务
-  - 帮我将Telnyx 账户报告 JavaScript应用到当前项目中
+  - "用 JS SDK 拉取这个月的账户用量报表"
+  - "帮我用 Node 生成 Telnyx 对账用的用量报表"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

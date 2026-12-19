@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wber tables figures for this task
   - Help me apply wber tables figures to my current project
-name_zh: "WBER 表格与图表"
-description_zh: >-
-  WBER 表格与图表：面向World BANK Economic Review的学术投稿与评审技能，围绕WBER 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界银行经济评论图表制作"
+description_zh: "为 WBER 稿件设计并审计表格与图：让经济学家和政策制定者混合读者都能读懂，控制总量在 40 页上限内，并让结果传达政策量级——例如用标准误或置信区间取代星号、报告有政策意义的效应量、避免密集回归表。"
 examples_zh:
-  - 使用WBER 表格与图表处理此任务
-  - 帮我将WBER 表格与图表应用到当前项目中
+  - "帮我把 WBER 论文的回归表改成政策制定者能读懂的形式，标出效应量"
+  - "这些图表已经让 WBER 稿件超过 40 页了，帮我精简并保留关键信息"
 ---
 
 # Tables and Figures (wber-tables-figures)

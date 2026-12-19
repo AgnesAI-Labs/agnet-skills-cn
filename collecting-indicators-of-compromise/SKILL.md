@@ -15,12 +15,11 @@ tags:
 examples:
   - Use collecting indicators of compromise for this task
   - Help me apply collecting indicators of compromise to my current project
-name_zh: "收集指标失陷"
-description_zh: >-
-  收集指标失陷：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "失陷指标收集与共享"
+description_zh: "在安全事件期间及事后系统收集、分类和分发失陷指标（IOC），覆盖网络、主机、邮件和行为指标，支持 STIX/TAXII 格式与 MISP、OpenCTI 等威胁情报平台，并可做 IOC 富化与风险评分。"
 examples_zh:
-  - 使用收集指标失陷处理此任务
-  - 帮我将收集指标失陷应用到当前项目中
+  - "从这次事件的主机日志和流量里提取网络、主机、邮箱类 IOC 并导出 STIX"
+  - "把整理好的失陷指标富化后共享给行业 ISAC 和内部 SIEM 检测规则"
 ---
 
 # Collecting Indicators of Compromise

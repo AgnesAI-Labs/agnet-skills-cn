@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wber workflow for this task
   - Help me apply wber workflow to my current project
-name_zh: "WBER 工作流程"
-description_zh: >-
-  WBER 工作流程：面向World BANK Economic Review的学术投稿与评审技能，围绕WBER 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界银行经济评论项目流程"
+description_zh: "作为 WBER 稿件的流程路由：根据当前阶段告诉你接下来该用哪个 wber-* 子技能，并安排从选题定位、识别策略、文献定位、稳健性、复现包、图表到审稿回复的整条稿件工作顺序；它不替代各专项技能。"
 examples_zh:
-  - 使用WBER 工作流程处理此任务
-  - 帮我将WBER 工作流程应用到当前项目中
+  - "我的 WBER 稿件现在该用哪个子技能，下一步做什么？"
+  - "帮我排出 WBER 从选题到审稿回复的完整工作顺序，标出现在处于哪一步"
 ---
 
 # WBER Workflow Router (wber-workflow)

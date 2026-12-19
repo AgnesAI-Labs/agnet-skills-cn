@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing network access control for this task
   - Help me apply implementing network access control to my current project
-name_zh: "实施网络访问控制"
-description_zh: >-
-  实施网络访问控制：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "802.1X 网络准入控制"
+description_zh: "基于 802.1X 端口认证、RADIUS 和 PacketFence 实现网络准入控制，配合交换机配置强制执行基于身份的访问策略、终端态势评估和自动 VLAN 分配，可用于隔离不合规终端。"
 examples_zh:
-  - 使用实施网络访问控制处理此任务
-  - 帮我将实施网络访问控制应用到当前项目中
+  - "用 PacketFence 搭一套 802.1X 准入，把未装补丁的终端自动划到隔离 VLAN"
+  - "写一份 Cisco 交换机 802.1X 配置，对接 RADIUS 并给访客分配独立 VLAN"
 ---
 # Implementing Network Access Control
 

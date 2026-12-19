@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting golden ticket forgery for this task
   - Help me apply detecting golden ticket forgery to my current project
-name_zh: "检测 Golden 工单 Forgery"
-description_zh: >-
-  检测 Golden 工单 Forgery：威胁检测领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "黄金票据伪造检测"
+description_zh: "分析 Windows 事件 ID 4769，用 Splunk 和 Elastic SIEM 查询检测 RC4 加密降级（0x17）、异常票据有效期以及 krbtgt 账户异常，识别 Mimikatz 等工具伪造的 Kerberos 黄金票据。"
 examples_zh:
-  - 使用检测 Golden 工单 Forgery处理此任务
-  - 帮我将检测 Golden 工单 Forgery应用到当前项目中
+  - "在 Elastic 里查 4769 事件中 RC4 0x17 加密降级的可疑票据请求"
+  - "检查域控日志有没有伪造黄金票据留下的 krbtgt 异常"
 ---
 
 # Detecting Golden Ticket Forgery

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing runtime security with tetragon for this task
   - Help me apply implementing runtime security with tetragon to my current project
-name_zh: "实施运行时安全 Tetragon"
-description_zh: >-
-  实施运行时安全 Tetragon：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cilium Tetragon 运行时安全"
+description_zh: "用 Cilium Tetragon 基于 eBPF 在 Kubernetes 内核层面监控进程执行、文件访问、网络连接和系统调用，并通过 TracingPolicy 阻断 ptrace、mount、unshare 等危险调用，实现低开销的运行时检测与强制执行。"
 examples_zh:
-  - 使用实施运行时安全 Tetragon处理此任务
-  - 帮我将实施运行时安全 Tetragon应用到当前项目中
+  - "给我们的 K8s 集群部署 Tetragon，用 TracingPolicy 拦截容器里的 ptrace 调用"
+  - "用 Tetragon 按进程谱系监控容器内的文件访问和网络连接"
 ---
 
 # Implementing Runtime Security with Tetragon

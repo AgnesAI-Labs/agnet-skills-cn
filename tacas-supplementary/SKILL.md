@@ -15,11 +15,10 @@ examples:
   - Use tacas supplementary for this task
   - Help me apply tacas supplementary to my current project
 name_zh: "TACAS 补充材料"
-description_zh: >-
-  TACAS 补充材料：面向TACAS的学术投稿与评审技能，围绕TACAS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 TACAS（ETAPS）论文正文、附录、补充网站与制品之间的内容分配：核对 16 页或 6 页 llncs.cls 篇幅不含参考文献与附录、决定录用的内容必须留在受审页内、补充材料按类别匿名，以及验证论文如何拆分。"
 examples_zh:
-  - 使用TACAS 补充材料处理此任务
-  - 帮我将TACAS 补充材料应用到当前项目中
+  - "帮我分一下 TACAS 论文哪些内容放正文、哪些放附录和制品，别把关键证据放进补充"
+  - "TACAS 的 16 页限制不含附录，我的补充网站和附录该怎么安排"
 ---
 
 # TACAS Supplementary

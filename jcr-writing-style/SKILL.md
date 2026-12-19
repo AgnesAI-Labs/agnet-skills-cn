@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcr writing style for this task
   - Help me apply jcr writing style to my current project
-name_zh: "JCR 写作风格"
-description_zh: >-
-  JCR 写作风格：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志写作规范"
+description_zh: "润色 Journal of Consumer Research 稿件：把消费者洞见前置、为跨学科读者写作，并符合 JCR 与 Chicago 的体例、200 词摘要和双匿名要求。"
 examples_zh:
-  - 使用JCR 写作风格处理此任务
-  - 帮我将JCR 写作风格应用到当前项目中
+  - "帮我按 Journal of Consumer Research 的 Chicago 体例和 200 词限制改写摘要与标题层级"
+  - "审稿人说另一个学科读不懂我的论证，帮我按 JCR 的跨学科读者定位重写引言"
 ---
 
 # Writing Style (jcr-writing-style)

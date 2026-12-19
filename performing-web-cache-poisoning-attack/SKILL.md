@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing web cache poisoning attack for this task
   - Help me apply performing web cache poisoning attack to my current project
-name_zh: "执行 Web CACHE 投毒攻击"
-description_zh: >-
-  执行 Web CACHE 投毒攻击：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Web 缓存投毒攻击测试"
+description_zh: "在授权安全测试中利用未纳入缓存键的请求头和参数投毒缓存响应，使其他用户拿到被篡改的内容，用于评估 CDN 或反向代理缓存机制的配置缺陷；测试时先用缓存破坏参数隔离请求。"
 examples_zh:
-  - 使用执行 Web CACHE 投毒攻击处理此任务
-  - 帮我将执行 Web CACHE 投毒攻击应用到当前项目中
+  - "帮我看看这个 CDN 有没有把 X-Forwarded-Host 这类未键控头反射进缓存"
+  - "用 Burp 的 Param Miner 找一下未键控的请求头，测试缓存投毒漏洞"
 ---
 
 # Performing Web Cache Poisoning Attack

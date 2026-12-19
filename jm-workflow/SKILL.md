@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jm workflow for this task
   - Help me apply jm workflow to my current project
-name_zh: "JM 工作流程"
-description_zh: >-
-  JM 工作流程：面向Journal of Marketing的学术投稿与评审技能，围绕JM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志项目流程"
+description_zh: "JM 稿件的流程路由：从选题、理论、方法、数据分析到图表、投稿和审稿回复，指出当前该用哪个 jm-* 子技能。"
 examples_zh:
-  - 使用JM 工作流程处理此任务
-  - 帮我将JM 工作流程应用到当前项目中
+  - "我的 JM 稿子方法定下来了，下一步该用哪个 jm 技能"
+  - "帮我梳理投 JM 从选题到 rebuttal 的标准技能顺序"
 ---
 
 # Journal of Marketing Workflow (jm-workflow)

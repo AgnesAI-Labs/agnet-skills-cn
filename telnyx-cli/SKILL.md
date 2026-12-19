@@ -14,12 +14,11 @@ tags:
 examples:
   - Use telnyx cli for this task
   - Help me apply telnyx cli to my current project
-name_zh: "Telnyx CLI 接口"
-description_zh: >-
-  Telnyx CLI 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 命令行工具"
+description_zh: "通过 Telnyx CLI 在终端管理电话号码、发送消息、发起通话并访问全部 Telnyx API；946 条命令由 OpenAPI 规范自动生成，每个 API 端点对应一条 CLI 命令。"
 examples_zh:
-  - 使用Telnyx CLI 接口处理此任务
-  - 帮我将Telnyx CLI 接口应用到当前项目中
+  - "用 telnyx CLI 查一下账户下的号码列表"
+  - "在终端用 telnyx 命令发一条测试短信并查看通话记录"
 ---
 
 # Telnyx CLI

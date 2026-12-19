@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ssc argumentation for this task
   - Help me apply ssc argumentation to my current project
-name_zh: "SSC Argumentation 技能"
-description_zh: >-
-  SSC Argumentation 技能：面向Social Sciences in China的学术投稿与评审技能，围绕SSC Argumentation 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学论证与思辨"
+description_zh: "收紧《中国社会科学》稿件的逻辑论证与概念严谨性：要求关键概念显式界定、前后一致，每一节都推进核心命题，理论、规范与历史比较论证不能被数据表格替代，适用于思辨型与实证型各类稿件。"
 examples_zh:
-  - 使用SSC Argumentation 技能处理此任务
-  - 帮我将SSC Argumentation 技能应用到当前项目中
+  - "审一下我这篇《中国社会科学》投稿，各节是不是像专题拼盘，没指向同一个命题"
+  - "帮我把文里的核心概念写成严格的界定句，再检查全文有没有语义漂移"
 ---
 
 # 论证与思辨规范（ssc-argumentation）

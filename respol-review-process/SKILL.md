@@ -15,12 +15,11 @@ tags:
 examples:
   - Use respol review process for this task
   - Help me apply respol review process to my current project
-name_zh: "Respol 审稿流程"
-description_zh: >-
-  Respol 审稿流程：面向Research Policy的学术投稿与评审技能，围绕Respol 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策审稿流程"
+description_zh: "帮助熟悉 Research Policy（RP）的审稿周期与规则：双盲评审、超出范围的编辑初筛、按领域分配处理编辑、Research Note 选项，以及 RP 审稿人通常奖励和否决的稿件特征。用于设定预期，不负责起草回复信。"
 examples_zh:
-  - 使用Respol 审稿流程处理此任务
-  - 帮我将Respol 审稿流程应用到当前项目中
+  - "Research Policy 的审稿流程是怎样的？被 desk reject 后怎么判断是范围问题？"
+  - "我的稿子该投 Research Policy 全文还是 Research Note？帮我分析"
 ---
 
 # Review Process (respol-review-process)

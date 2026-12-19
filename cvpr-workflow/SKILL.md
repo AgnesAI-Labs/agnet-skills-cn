@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cvpr workflow for this task
   - Help me apply cvpr workflow to my current project
-name_zh: "CVPR 工作流程"
-description_zh: >-
-  CVPR 工作流程：面向CVPR的学术投稿与评审技能，围绕CVPR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CVPR 投稿流程"
+description_zh: "端到端规划 CVPR 投稿战役：11 月的摘要、论文、补充材料截止链，合作者审稿人职责安排，1 月审稿回复冲刺、2 月录用决定、camera-ready 和 6 月西雅图会议，以及被拒后沿 ICCV、ECCV、下一届 CVPR 的再投阶梯。"
 examples_zh:
-  - 使用CVPR 工作流程处理此任务
-  - 帮我将CVPR 工作流程应用到当前项目中
+  - "帮我从 CVPR 2027 的 11 月截稿倒排一份完整的投稿和 rebuttal 计划"
+  - "这篇 CVPR 论文如果被拒，下一步应投 ICCV 还是 ECCV？帮我排时间线"
 ---
 
 # CVPR Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jams theory development for this task
   - Help me apply jams theory development to my current project
-name_zh: "JAMS 理论发展"
-description_zh: >-
-  JAMS 理论发展：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》理论构建"
+description_zh: "为《营销科学学会会刊》（JAMS）稿件构建概念框架与机制，从营销理论推导假设、明确中介与边界条件，并把逻辑延伸到管理启示。"
 examples_zh:
-  - 使用JAMS 理论发展处理此任务
-  - 帮我将JAMS 理论发展应用到当前项目中
+  - "我的 JAMS 论文有漂亮的实证结果但缺营销理论框架，帮我补机制和假设推导"
+  - "审稿人会问为什么选这些调节变量，帮我完善 JAMS 理论论证"
 ---
 
 # Theory Development (jams-theory-development)

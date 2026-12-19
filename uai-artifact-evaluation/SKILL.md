@@ -15,12 +15,11 @@ tags:
 examples:
   - Use uai artifact evaluation for this task
   - Help me apply uai artifact evaluation to my current project
-name_zh: "UAI 制品评估"
-description_zh: >-
-  UAI 制品评估：面向UAI的学术投稿与评审技能，围绕UAI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "UAI 产物评估"
+description_zh: "为 UAI 投稿打包代码、数据、采样器、求解器与日志，既能生成随稿提交的 50 MB 匿名补充 ZIP，也能规划录用后的公开发布，让概率推断结论可被独立运行验证，并确保整个压缩包保持双盲。"
 examples_zh:
-  - 使用UAI 制品评估处理此任务
-  - 帮我将UAI 制品评估应用到当前项目中
+  - "帮我把 UAI 论文的代码和采样器打成一个 50 MB 以内的匿名补充 ZIP"
+  - "怎么整理 UAI 录用后的开源发布包，让概率推断实验能独立复现？"
 ---
 
 # UAI Artifact Evaluation

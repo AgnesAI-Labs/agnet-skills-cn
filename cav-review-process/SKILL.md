@@ -16,11 +16,10 @@ examples:
   - Use cav review process for this task
   - Help me apply cav review process to my current project
 name_zh: "CAV 审稿流程"
-description_zh: >-
-  CAV 审稿流程：面向CAV的学术投稿与评审技能，围绕CAV 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 CAV 两阶段评审流程（先两审再早拒过滤、再两审加 rebuttal）、2027 年仅 Regular Paper 双盲的分类匿名规则、录用结果、Tool Paper 强制 artifact 评估以及其他类别可选评估，并对比 TACAS 与 FMCAD。"
 examples_zh:
-  - 使用CAV 审稿流程处理此任务
-  - 帮我将CAV 审稿流程应用到当前项目中
+  - "CAV 的两阶段审稿和 early reject 是怎么运作的？"
+  - "CAV 2027 哪些类别双盲，artifact 评估对 Tool Paper 有何强制要求？"
 ---
 
 # CAV Review Process

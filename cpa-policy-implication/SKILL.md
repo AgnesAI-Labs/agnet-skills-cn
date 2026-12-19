@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cpa policy implication for this task
   - Help me apply cpa policy implication to my current project
-name_zh: "CPA 政策启示"
-description_zh: >-
-  CPA 政策启示：面向Chinese Public Administration的学术投稿与评审技能，围绕CPA 政策启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理政策含义"
+description_zh: "为《中国行政管理》稿件撰写或强化政策含义，把每条建议按本文发现、识别机制、具体措施三步推导链落到政府实践，拒绝“强化、完善、健全、推进”式空泛套话。"
 examples_zh:
-  - 使用CPA 政策启示处理此任务
-  - 帮我将CPA 政策启示应用到当前项目中
+  - "我的政策建议全是“加强完善推进”，按《中国行政管理》要求改写成有依据的对策"
+  - "帮我检查文末政策含义是否与本文发现脱节"
 ---
 
 # 政策含义（cpa-policy-implication）

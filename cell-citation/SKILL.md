@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cell citation for this task
   - Help me apply cell citation to my current project
-name_zh: "细胞引用"
-description_zh: >-
-  细胞引用：面向CELL的学术投稿与评审技能，围绕细胞引用提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞》参考文献格式"
+description_zh: "把参考文献转换成 Cell Press 的作者-年份体例：正文用 (Smith et al., 2021)，文后按第一作者字母排序并列出完整作者名单、期刊名拼全，注意它与 Science 按出现顺序编号的体例正好相反。"
 examples_zh:
-  - 使用细胞引用处理此任务
-  - 帮我将细胞引用应用到当前项目中
+  - "帮我把这篇 Cell 稿子的参考文献从编号制改成作者-年份制"
+  - "文献列表里用了 et al. 截断作者，按 Cell 要求该怎么补全？"
 ---
 
 # Reference Style (cell-citation)

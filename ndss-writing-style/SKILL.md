@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ndss writing style for this task
   - Help me apply ndss writing style to my current project
-name_zh: "NDSS 写作风格"
-description_zh: >-
-  NDSS 写作风格：面向NDSS的学术投稿与评审技能，围绕NDSS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NDSS 写作规范"
+description_zh: "起草或修订 NDSS 论文的行文：把第一页围绕有明确能力边界的网络化对手展开、让声明与证据相称、把伦理信号织入叙事，并把论证收进 13 页正文以应对两轮评审。"
 examples_zh:
-  - 使用NDSS 写作风格处理此任务
-  - 帮我将NDSS 写作风格应用到当前项目中
+  - "NDSS 论文第一页要交代清楚谁在攻击、破了什么，帮我改写引言"
+  - "按 NDSS 的写作规范控制声明强度，并把伦理考量自然写进正文"
 ---
 
 # NDSS Writing Style

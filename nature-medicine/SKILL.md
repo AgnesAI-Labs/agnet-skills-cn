@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature medicine for this task
   - Help me apply nature medicine to my current project
-name_zh: "自然医学"
-description_zh: >-
-  自然医学：面向英文学术期刊的学术投稿与评审技能，围绕自然医学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·医学》期刊匹配"
+description_zh: "转化或临床医学稿件与 Nature Medicine 的匹配度：要求从生物机制到临床应用有直接的人类疾病相关性，需兼具生物学深度与临床可信度，并按转化研究、生物标志物、临床试验或计算医学定位。"
 examples_zh:
-  - 使用自然医学处理此任务
-  - 帮我将自然医学应用到当前项目中
+  - "我的临床回顾性研究缺机制证据，投 Nature Medicine 行不行？"
+  - "按该刊要求评估这项临床试验论文的转化价值和证据链"
 ---
 
 # Nature Medicine (nature-medicine)

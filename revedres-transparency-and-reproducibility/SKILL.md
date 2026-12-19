@@ -15,12 +15,11 @@ tags:
 examples:
   - Use revedres transparency and reproducibility for this task
   - Help me apply revedres transparency and reproducibility to my current project
-name_zh: "Revedres 透明度与可复现性"
-description_zh: >-
-  Revedres 透明度与可复现性：面向Review of Educational Research的学术投稿与评审技能，围绕Revedres 透明度与可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RER 教育研究评论透明度与可复现性"
+description_zh: "让《教育研究评论》（RER）综述可审计、可重跑：量化编码信度，公开检索策略、编码手册与分析脚本，并按 PRISMA 和 MARS 规范报告。"
 examples_zh:
-  - 使用Revedres 透明度与可复现性处理此任务
-  - 帮我将Revedres 透明度与可复现性应用到当前项目中
+  - "帮我整理 RER 综述的编码信度报告和要公开的材料清单"
+  - "审稿人问这个元分析能不能被复现，帮我补透明度和可复现性材料"
 ---
 
 # Transparency & Reproducibility (revedres-transparency-and-reproducibility)

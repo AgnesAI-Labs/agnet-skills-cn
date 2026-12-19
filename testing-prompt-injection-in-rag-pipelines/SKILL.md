@@ -16,12 +16,11 @@ tags:
 examples:
   - Use testing prompt injection in rag pipelines for this task
   - Help me apply testing prompt injection in rag pipelines to my current project
-name_zh: "测试提示注入 RAG Pipelines"
-description_zh: >-
-  测试提示注入 RAG Pipelines：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "RAG 管道提示注入测试"
+description_zh: "探测检索增强生成（RAG）管道的间接提示注入：通过投毒检索文档和嵌入空间操纵影响模型输出，使用 garak、Promptfoo 和 Microsoft PyRIT 对 FAISS、Chroma、Pinecone、pgvector 等向量库做安全测试。"
 examples_zh:
-  - 使用测试提示注入 RAG Pipelines处理此任务
-  - 帮我将测试提示注入 RAG Pipelines应用到当前项目中
+  - "我们的文档问答机器人用了 RAG，帮我测试投毒文档能不能让模型越权输出"
+  - "用 Promptfoo 和 PyRIT 给这个 RAG 管道做一轮提示注入红队测试"
 ---
 # Testing Prompt Injection in RAG Pipelines
 

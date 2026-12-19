@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jar writing style for this task
   - Help me apply jar writing style to my current project
-name_zh: "JAR 写作风格"
-description_zh: >-
-  JAR 写作风格：面向Journal of Accounting Research的学术投稿与评审技能，围绕JAR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计研究杂志》写作风格"
+description_zh: "按《会计研究杂志》（JAR）设计先行的实证会计文风润色稿件，在开头就交代研究问题、场景与识别，行文接近近期实证档案论文；不负责贡献表述或图表格式。"
 examples_zh:
-  - 使用JAR 写作风格处理此任务
-  - 帮我将JAR 写作风格应用到当前项目中
+  - "我的 JAR 引言把研究问题、场景和识别都埋在文献综述后面，帮我重写"
+  - "帮我把这篇 JAR 论文的文字改得更像近期实证会计论文，并统一引用格式"
 ---
 
 # Writing Style (jar-writing-style)

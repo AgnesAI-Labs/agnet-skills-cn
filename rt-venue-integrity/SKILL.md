@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rt venue integrity for this task
   - Help me apply rt venue integrity to my current project
-name_zh: "RT VENUE 完整性"
-description_zh: >-
-  RT VENUE 完整性：面向Research Toolkit的学术投稿与评审技能，围绕RT VENUE 完整性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "期刊会议资质核查"
+description_zh: "投稿到尚未收录的期刊、邮件邀约期刊，或索引状态会影响考核和学位的期刊前，逐项核查索引情况、出版社、编委会、收费和撤稿历史，只报告各一手来源的证据而不给期刊贴标签。"
 examples_zh:
-  - 使用RT VENUE 完整性处理此任务
-  - 帮我将RT VENUE 完整性应用到当前项目中
+  - "我收到一封期刊邀稿邮件，帮我核一下它是不是正规期刊"
+  - "这个期刊的 SCI 收录和编委会情况能帮我逐项查证吗？"
 ---
 
 # Venue Integrity Check (rt-venue-integrity)

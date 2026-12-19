@@ -16,11 +16,10 @@ examples:
   - Use ier replication package for this task
   - Help me apply ier replication package to my current project
 name_zh: "IER 复现包"
-description_zh: >-
-  IER 复现包：面向International Economic Review的学术投稿与评审技能，围绕IER 复现包提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 International Economic Review 采用的 AER 式数据可用性政策，整理数据与代码存档、README、数据可用性声明和自包含的证明附录，不负责撰写分析代码。"
 examples_zh:
-  - 使用IER 复现包处理此任务
-  - 帮我将IER 复现包应用到当前项目中
+  - "帮我把 IER 论文的数据、代码和 README 整理成符合 AER 式数据政策的复现包"
+  - "审稿人说附录证明不完整，帮我把这些证明补成自包含的附录"
 ---
 
 # Replication Package and Proof Appendix (ier-replication-package)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socc review process for this task
   - Help me apply socc review process to my current project
-name_zh: "SOCC 审稿流程"
-description_zh: >-
-  SOCC 审稿流程：面向SoCC的学术投稿与评审技能，围绕SOCC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 审稿流程"
+description_zh: "说明 SoCC 的评审机制：双匿名、每年两轮且不允许跨轮重投、作者答复期、来自 SIGMOD 与 SIGOPS 的联合审稿池同时看系统与数据质量，并比较它与 OSDI、NSDI、EuroSys 的差异。"
 examples_zh:
-  - 使用SOCC 审稿流程处理此任务
-  - 帮我将SOCC 审稿流程应用到当前项目中
+  - "SoCC 两轮投稿规则是什么，跨轮重投会被拒吗"
+  - "帮我理解 SoCC 的联合审稿池为什么既有系统也有人看数据质量"
 ---
 
 # SoCC Review Process

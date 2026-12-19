@@ -14,12 +14,11 @@ tags:
 examples:
   - Use stoc workflow for this task
   - Help me apply stoc workflow to my current project
-name_zh: "STOC 工作流程"
-description_zh: >-
-  STOC 工作流程：面向STOC的学术投稿与评审技能，围绕STOC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "STOC 项目流程"
+description_zh: "为 STOC（ACM 计算理论研讨会）项目排期：从 11 月初截止日期倒推，兼顾 STOC 与 FOCS 交替的双截止年历、完整版与最终版里程碑，以及 6 月 TheoryFest 终点，帮助理论课题组规划整个投稿周期。"
 examples_zh:
-  - 使用STOC 工作流程处理此任务
-  - 帮我将STOC 工作流程应用到当前项目中
+  - "帮我从 11 月的 STOC 截止日倒推排一份投稿时间表，包括完整版和 TheoryFest"
+  - "STOC 和 FOCS 的截止时间怎么错开的？帮我规划这一年的理论论文投稿节奏"
 ---
 
 # STOC Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conbio data analysis for this task
   - Help me apply conbio data analysis to my current project
-name_zh: "Conbio 数据分析"
-description_zh: >-
-  Conbio 数据分析：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学数据分析"
+description_zh: "为《Conservation Biology》稿件执行并报告分析，覆盖检测概率、分层模型、空间结构和保护相关的效应量，要求诚实报告不确定性、稳健性检查与可复现，适合构建结果部分和回应审稿人对替代模型与不确定性的质疑。"
 examples_zh:
-  - 使用Conbio 数据分析处理此任务
-  - 帮我将Conbio 数据分析应用到当前项目中
+  - "帮我按 Conservation Biology 的要求重做物种检测率的分层模型并报告不确定性"
+  - "审稿人要我补稳健性检验，怎么做才能过保护生物学评审？"
 ---
 
 # Data Analysis (conbio-data-analysis)

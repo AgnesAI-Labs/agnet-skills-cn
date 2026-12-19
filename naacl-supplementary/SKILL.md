@@ -15,11 +15,10 @@ examples:
   - Use naacl supplementary for this task
   - Help me apply naacl supplementary to my current project
 name_zh: "NAACL 补充材料"
-description_zh: >-
-  NAACL 补充材料：面向NAACL的学术投稿与评审技能，围绕NAACL 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "划分 NAACL 投稿中正文页、不计页数的章节、附录和可选上传附件的归属：按审稿人实际必须阅读的范围安排材料，避免带注释的语言例子和长表格挤占正文论证空间，并说明各层的审阅义务。"
 examples_zh:
-  - 使用NAACL 补充材料处理此任务
-  - 帮我将NAACL 补充材料应用到当前项目中
+  - "我的长表格和提示词放到正文还是附录？按 NAACL 的审稿约定帮我分配"
+  - "附录里加了大量带注释的语言例子，怎么压缩才不掏空 NAACL 正文论证？"
 ---
 
 # NAACL Supplementary

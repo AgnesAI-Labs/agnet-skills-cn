@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature microbiology for this task
   - Help me apply nature microbiology to my current project
-name_zh: "自然微生物学"
-description_zh: >-
-  自然微生物学：面向英文学术期刊的学术投稿与评审技能，围绕自然微生物学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·微生物学》期刊匹配"
+description_zh: "微生物学或微生物生态学稿件是否适合投 Nature Microbiology：覆盖细菌、古菌、病毒、真菌和原虫，要求机制新发现或对宿主—病原关系、微生物群落过程有观念推进，描述性工作不在收稿范围。"
 examples_zh:
-  - 使用自然微生物学处理此任务
-  - 帮我将自然微生物学应用到当前项目中
+  - "我这篇菌株鉴定论文投 Nature Microbiology 会直接拒稿吗？"
+  - "按该刊标准评估这篇肠道微生物组研究的机制和普适意义"
 ---
 
 # Nature Microbiology (nature-microbiology)

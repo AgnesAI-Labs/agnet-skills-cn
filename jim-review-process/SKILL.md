@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jim review process for this task
   - Help me apply jim review process to my current project
-name_zh: "JIM 审稿流程"
-description_zh: >-
-  JIM 审稿流程：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志审稿流程"
+description_zh: "梳理 JIM 的编辑与评审流程：ScholarOne 初审、编辑筛选、领域编辑与双盲审稿、决定类型和桌拒触发点，以及等待期间如何规划返修时间。"
 examples_zh:
-  - 使用JIM 审稿流程处理此任务
-  - 帮我将JIM 审稿流程应用到当前项目中
+  - "我的 JIM 稿子交上去三个月了，帮我看看评审流程现在可能卡在哪一步"
+  - "帮我了解 JIM 的桌拒常见原因，投稿前先避开这些问题"
 ---
 
 # Navigating JIM Review (jim-review-process)

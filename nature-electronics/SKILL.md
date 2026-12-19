@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature electronics for this task
   - Help me apply nature electronics to my current project
-name_zh: "自然 Electronics"
-description_zh: >-
-  自然 Electronics：面向工程与技术期刊的学术投稿与评审技能，围绕自然 Electronics提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·电子学》期刊匹配"
+description_zh: "电子器件、电路或系统稿件是否达到 Nature Electronics 的门槛：需要概念突破、性能或功能跃升或全新系统能力，并要求器件与系统测量严谨，可给出器件、材料或系统路径的定位建议。"
 examples_zh:
-  - 使用自然 Electronics处理此任务
-  - 帮我将自然 Electronics应用到当前项目中
+  - "我的柔性电路论文只是提升了迁移率，投 Nature Electronics 合适吗？"
+  - "按该刊标准评估这篇存内计算芯片论文的系统级验证和测量规范"
 ---
 
 # Nature Electronics (nature-electronics)

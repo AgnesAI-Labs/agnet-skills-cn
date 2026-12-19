@@ -14,12 +14,11 @@ tags:
 examples:
   - Use neurips writing style for this task
   - Help me apply neurips writing style to my current project
-name_zh: "NeurIPS 写作风格"
-description_zh: >-
-  NeurIPS 写作风格：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NeurIPS 写作规范"
+description_zh: "按 NeurIPS 的偏好重写机器学习论文：突出单一明确的贡献框架、校准论断强度、对齐贡献类型、如实报告局限与广泛影响，并让表述预先回应必填的 Paper Checklist。适用于主会与 Datasets & Benchmarks 轨道，也便于跨子领域的审稿人读懂技术贡献。"
 examples_zh:
-  - 使用NeurIPS 写作风格处理此任务
-  - 帮我将NeurIPS 写作风格应用到当前项目中
+  - "帮我把这篇 ML 论文的引言改成 NeurIPS 喜欢的贡献导向写法"
+  - "审稿人说我的结论说过头了，按 NeurIPS 风格怎么改成可证伪的表述？"
 ---
 
 # NeurIPS Writing Style

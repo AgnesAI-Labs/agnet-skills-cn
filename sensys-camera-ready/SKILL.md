@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sensys camera ready for this task
   - Help me apply sensys camera ready to my current project
-name_zh: "Sensys 终稿准备"
-description_zh: >-
-  Sensys 终稿准备：面向SenSys的学术投稿与评审技能，围绕Sensys 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 最终版准备"
+description_zh: "准备已录用 SenSys 论文的最终版，完成 ACM 双栏格式去匿名、版权与元数据、恢复致谢、落位所获 ACM 产物徽章，并在约束内释放轨迹与固件及规划现场报告。"
 examples_zh:
-  - 使用Sensys 终稿准备处理此任务
-  - 帮我将Sensys 终稿准备应用到当前项目中
+  - "SenSys 论文录用了，帮我准备双栏最终版并检查去匿名"
+  - "整理 SenSys camera-ready 的 ACM 版权、徽章和轨迹固件释放"
 ---
 
 # SenSys Camera-Ready

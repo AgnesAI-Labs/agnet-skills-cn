@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joc writing style for this task
   - Help me apply joc writing style to my current project
-name_zh: "JOC 写作风格"
-description_zh: >-
-  JOC 写作风格：面向Journal of Communication的学术投稿与评审技能，围绕JOC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播学杂志写作规范"
+description_zh: "打磨《传播学杂志》（JoC）稿件的行文与格式：让本子领域之外的传播学研究者也能读懂，遵循 APA 第 7 版，满足正文不超过 35 页（含参考文献、表格、图和尾注）和摘要不超过 150 词的硬性限制。"
 examples_zh:
-  - 使用JOC 写作风格处理此任务
-  - 帮我将JOC 写作风格应用到当前项目中
+  - "帮我把 JoC 论文改写成其他子领域读者也能读懂的写法"
+  - "我的 JoC 正文超了 35 页还带着尾注，帮我在保留论证的前提下删减"
 ---
 
 # Writing Style (joc-writing-style)

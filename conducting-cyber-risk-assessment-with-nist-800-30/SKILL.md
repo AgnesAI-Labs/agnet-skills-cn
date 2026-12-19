@@ -18,12 +18,11 @@ tags:
 examples:
   - Use conducting cyber risk assessment with nist 800 30 for this task
   - Help me apply conducting cyber risk assessment with nist 800 30 to my current project
-name_zh: "开展网络风险评估 NIST 800 30"
-description_zh: >-
-  开展网络风险评估 NIST 800 30：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NIST 800-30 网络安全风险评估"
+description_zh: "按 NIST SP 800-30 Rev 1 方法开展可辩护的网络安全风险评估：界定范围与风险模型、识别威胁源与威胁事件、脆弱性和诱发条件，评估可能性与影响并输出排序的风险登记表。"
 examples_zh:
-  - 使用开展网络风险评估 NIST 800 30处理此任务
-  - 帮我将开展网络风险评估 NIST 800 30应用到当前项目中
+  - "按 NIST SP 800-30 给公司做一次正式风险评估，形成带优先级排序的风险登记表"
+  - "领导问我们最大的几项风险是什么，帮我用 800-30 方法评估新上线系统"
 ---
 
 # Conducting a Cyber Risk Assessment with NIST SP 800-30

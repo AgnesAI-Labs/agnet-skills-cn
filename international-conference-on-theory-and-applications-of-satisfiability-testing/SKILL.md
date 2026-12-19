@@ -17,12 +17,11 @@ tags:
 examples:
   - Use international conference on theory and applications of satisfiability testing for this task
   - Help me apply international conference on theory and applications of satisfiability testing to my current project
-name_zh: "国际会议理论应用 Satisfiability 测试"
-description_zh: >-
-  国际会议理论应用 Satisfiability 测试：面向计算机科学会议的学术投稿与评审技能，围绕国际会议理论应用 Satisfiability 测试提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SAT 可满足性会议匹配"
+description_zh: "判断 SAT 求解、MaxSAT、SMT 接口、证明复杂性、编码设计和求解器工程论文是否适合投 SAT 会议：要求求解器行为、证明或编码设计是核心，并提供会议定位、周期核查和桌拒风险提示。"
 examples_zh:
-  - 使用国际会议理论应用 Satisfiability 测试处理此任务
-  - 帮我将国际会议理论应用 Satisfiability 测试应用到当前项目中
+  - "我的 MaxSAT 求解器工程论文适合投 SAT 会议吗？"
+  - "按 SAT 的评审口味帮我评估这篇编码复杂度的理论和实验贡献"
 ---
 
 # International Conference on Theory and Applications of Satisfiability Testing (SAT)

@@ -16,11 +16,10 @@ examples:
   - Use atc related work for this task
   - Help me apply atc related work to my current project
 name_zh: "ATC 相关工作"
-description_zh: >-
-  ATC 相关工作：面向ATC的学术投稿与评审技能，围绕ATC 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写或审查 ATC 系统论文的相关工作与定位，覆盖 OSDI、SOSP、NSDI、EuroSys、FAST 等系统文献脉络，强调增量式对比而非引用罗列，并确保自引在双盲评审下合规。"
 examples_zh:
-  - 使用ATC 相关工作处理此任务
-  - 帮我将ATC 相关工作应用到当前项目中
+  - "帮我改写 ATC 论文的相关工作，清楚说明相对 OSDI/SOSP 工作的增量"
+  - "ATC 双盲评审下自引怎么处理，相关工作还要避开哪些坑？"
 ---
 
 # ATC Related Work

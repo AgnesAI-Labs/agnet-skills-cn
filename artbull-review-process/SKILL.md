@@ -15,12 +15,11 @@ tags:
 examples:
   - Use artbull review process for this task
   - Help me apply artbull review process to my current project
-name_zh: "Artbull 审稿流程"
-description_zh: >-
-  Artbull 审稿流程：面向THE ART Bulletin的学术投稿与评审技能，围绕Artbull 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "艺术通报审稿流程"
+description_zh: "解释《艺术通报》如何评审投稿：双盲同行评审、评审人和编辑在艺术史作品中看重什么以及可能的决定结果，帮助投稿前对照可能的审稿异议做准备，不联系编辑也不模拟具体审稿人。"
 examples_zh:
-  - 使用Artbull 审稿流程处理此任务
-  - 帮我将Artbull 审稿流程应用到当前项目中
+  - "投艺术通报之前想了解它的双盲评审流程和审稿人主要看什么"
+  - "艺术通报的决定信该怎么解读，被拒后还有哪些可能的选择？"
 ---
 
 # Review Process (artbull-review-process)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing csrf attack simulation for this task
   - Help me apply performing csrf attack simulation to my current project
-name_zh: "执行 CSRF 攻击仿真"
-description_zh: >-
-  执行 CSRF 攻击仿真：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CSRF 攻击模拟测试"
+description_zh: "在授权渗透测试中构造伪造请求，验证应用的状态变更操作是否存在跨站请求伪造漏洞，检查反 CSRF token 实现与 SameSite Cookie 属性是否在不同浏览器下有效。"
 examples_zh:
-  - 使用执行 CSRF 攻击仿真处理此任务
-  - 帮我将执行 CSRF 攻击仿真应用到当前项目中
+  - "帮我测试这个后台的改密和转账接口有没有 CSRF 漏洞"
+  - "用 Burp 生成 CSRF PoC，验证我们的 SameSite 配置是否真的生效"
 ---
 
 # Performing CSRF Attack Simulation

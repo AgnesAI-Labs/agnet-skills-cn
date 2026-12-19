@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the art bulletin for this task
   - Help me apply the art bulletin to my current project
-name_zh: "艺术公报"
-description_zh: >-
-  艺术公报：面向英文人文期刊的学术投稿与评审技能，围绕艺术公报提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "艺术公报期刊匹配"
+description_zh: "判断艺术史稿件是否适合投《艺术公报》（The Art Bulletin）：作为美国学院艺术协会的综合性旗舰刊，覆盖各时期、媒介和地区，要求原创学术论点、细致的视觉分析和一手文献掌握，并核查芝加哥体例和图像版权。"
 examples_zh:
-  - 使用艺术公报处理此任务
-  - 帮我将艺术公报应用到当前项目中
+  - "这篇研究文艺复兴绘画的艺术史论文适合投 The Art Bulletin 吗"
+  - "帮我按《艺术公报》的标准检查视觉分析、图像版权和芝加哥体例"
 ---
 
 # The Art Bulletin (the-art-bulletin)

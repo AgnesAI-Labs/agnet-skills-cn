@@ -15,12 +15,11 @@ tags:
 examples:
   - Use usenixsec artifact evaluation for this task
   - Help me apply usenixsec artifact evaluation to my current project
-name_zh: "Usenixsec 制品评估"
-description_zh: >-
-  Usenixsec 制品评估：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 产物评估"
+description_zh: "为 USENIX Security 准备产物：第一阶段可用性检查是强制的，否则录用可能被撤销；第二阶段可选，可争取 Artifacts Functional 与 Results Reproduced 徽章。技能还覆盖如何打包漏洞利用、扫描器、数据集等安全产物，让评估者能安全运行。"
 examples_zh:
-  - 使用Usenixsec 制品评估处理此任务
-  - 帮我将Usenixsec 制品评估应用到当前项目中
+  - "USENIX Security 录用了，帮我准备强制性的 Phase-1 产物可用性检查"
+  - "我想冲 USENIX Security 的 Results Reproduced 徽章，漏洞利用代码该怎么打包？"
 ---
 
 # USENIX Security Artifact Evaluation

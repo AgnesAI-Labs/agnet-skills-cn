@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rand journal of economics for this task
   - Help me apply rand journal of economics to my current project
-name_zh: "RAND 经济学期刊"
-description_zh: >-
-  RAND 经济学期刊：面向英文社会科学期刊的学术投稿与评审技能，围绕RAND 经济学期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAND 经济学杂志期刊匹配"
+description_zh: "评估产业组织领域的理论与实证稿件是否匹配 RAND Journal of Economics：围绕企业行为、市场结构、监管与反垄断等主题检查问题框架、方法证据门槛和写作体例，并提醒官方投稿复核事项与直接拒稿风险。"
 examples_zh:
-  - 使用RAND 经济学期刊处理此任务
-  - 帮我将RAND 经济学期刊应用到当前项目中
+  - "这篇关于平台反垄断的产业组织论文适不适合投 RAND Journal of Economics？"
+  - "RAND 的审稿人通常怎么看实证识别，我的稿子需要补什么证据？"
 ---
 
 # RAND Journal of Economics (rand-journal-of-economics)

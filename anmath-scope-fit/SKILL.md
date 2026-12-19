@@ -15,12 +15,11 @@ tags:
 examples:
   - Use anmath scope fit for this task
   - Help me apply anmath scope fit to my current project
-name_zh: "Anmath SCOPE 契合"
-description_zh: >-
-  Anmath SCOPE 契合：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath SCOPE 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊期刊匹配"
+description_zh: "在投入框架写作或投稿前，判断纯数学结果是否越过 Annals of Mathematics 的重要性与原创性门槛并属于该刊范围；只评估匹配度与意义，不负责判断证明是否正确。"
 examples_zh:
-  - 使用Anmath SCOPE 契合处理此任务
-  - 帮我将Anmath SCOPE 契合应用到当前项目中
+  - "我这个结果够不够 Annals of Mathematics 的级别，还是投子领域顶刊更现实"
+  - "合作者坚持投 Annals of Mathematics，帮我做一次诚实的内部筛选评估"
 ---
 
 # Scope and Significance Fit (anmath-scope-fit)

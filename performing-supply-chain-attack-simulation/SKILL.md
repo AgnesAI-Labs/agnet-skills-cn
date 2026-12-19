@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing supply chain attack simulation for this task
   - Help me apply performing supply chain attack simulation to my current project
-name_zh: "执行供应链攻击仿真"
-description_zh: >-
-  执行供应链攻击仿真：应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "软件供应链攻击模拟检测"
+description_zh: "模拟并检测软件供应链攻击：用 Levenshtein 距离识别仿冒 PyPI 包的抢注包，测试私有源依赖混淆，做 SHA-256 完整性校验并用 pip-audit 扫描已知 CVE，适用于审计项目依赖的供应链风险。"
 examples_zh:
-  - 使用执行供应链攻击仿真处理此任务
-  - 帮我将执行供应链攻击仿真应用到当前项目中
+  - "帮我检查项目依赖里有没有和常用 PyPI 包名字很像的仿冒包"
+  - "用 pip-audit 扫一下这个 requirements.txt 并验证包哈希有没有被篡改"
 ---
 
 # Performing Supply Chain Attack Simulation

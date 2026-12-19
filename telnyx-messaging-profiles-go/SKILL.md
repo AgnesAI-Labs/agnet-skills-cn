@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx messaging profiles go for this task
   - Help me apply telnyx messaging profiles go to my current project
-name_zh: "Telnyx 消息配置 Go"
-description_zh: >-
-  Telnyx 消息配置 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 消息配置文件（Go）"
+description_zh: "基于 Telnyx Go SDK，创建和管理消息配置文件，配置号码池、粘性发送（sticky sender）、地理位置匹配（geomatch）和短代码，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
-  - 使用Telnyx 消息配置 Go处理此任务
-  - 帮我将Telnyx 消息配置 Go应用到当前项目中
+  - "用 Go SDK 新建一个消息配置文件，配置号码池、粘性发送和地理位置匹配"
+  - "用 Go SDK，给高量短信活动配置带短代码的 messaging profile 并绑定号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

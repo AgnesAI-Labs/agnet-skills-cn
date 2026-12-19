@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of financial markets for this task
   - Help me apply journal of financial markets to my current project
-name_zh: "期刊金融 Markets"
-description_zh: >-
-  期刊金融 Markets：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊金融 Markets提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFM 金融市场期刊匹配"
+description_zh: "针对市场微观结构与交易研究，评估稿件是否契合 Journal of Financial Markets（JFM）对流动性、价格发现、市场设计、订单流和高频动态的要求，并提供该刊的定位说明、写作风格与投稿前复核清单。"
 examples_zh:
-  - 使用期刊金融 Markets处理此任务
-  - 帮我将期刊金融 Markets应用到当前项目中
+  - "这篇订单流与价格发现的微观结构稿能投 JFM 吗？"
+  - "按 Journal of Financial Markets 的要求核对引用和投稿材料"
 ---
 
 # Journal of Financial Markets (journal-of-financial-markets)

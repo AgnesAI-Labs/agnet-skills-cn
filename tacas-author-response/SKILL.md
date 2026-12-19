@@ -15,12 +15,11 @@ tags:
 examples:
   - Use tacas author response for this task
   - Help me apply tacas author response to my current project
-name_zh: "TACAS 作者回复"
-description_zh: >-
-  TACAS 作者回复：面向TACAS的学术投稿与评审技能，围绕TACAS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "TACAS 作者答复"
+description_zh: "在 TACAS（ETAPS）审稿回复窗口内撰写作者答复：只有一轮简短发言机会，重点纠正误读并给出可核查事实回应可靠性与基准公平性质疑，兼顾工具论文的制品问题，并判断哪些意见值得争、哪些争不动。"
 examples_zh:
-  - 使用TACAS 作者回复处理此任务
-  - 帮我将TACAS 作者回复应用到当前项目中
+  - "TACAS 审稿意见出来了，帮我在 rebuttal 里回应算法可靠性和基准公平性的质疑"
+  - "这是 TACAS 工具论文的答复窗口，帮我挑出真正影响录用的意见来回应"
 ---
 
 # TACAS Author Response

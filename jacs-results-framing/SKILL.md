@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jacs results framing for this task
   - Help me apply jacs results framing to my current project
-name_zh: "JACS Results 定位"
-description_zh: >-
-  JACS Results 定位：面向Journal of the American Chemical Society的学术投稿与评审技能，围绕JACS Results 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JACS 成果凝练"
+description_zh: "把 JACS 稿件的化学进展和意义讲清楚：把摘要和引言写成有明确推进的叙事，构建从证据到结论的主张链，用数据展示意义而非只写重要和新颖；不生成新数据，也不修补表征缺口。"
 examples_zh:
-  - 使用JACS Results 定位处理此任务
-  - 帮我将JACS Results 定位应用到当前项目中
+  - "我的 JACS 稿子被说成实验清单，帮我把核心化学进展讲成一个完整故事"
+  - "帮我重写摘要，把这项工作的新意和广泛影响明确表达出来"
 ---
 
 # Framing the Chemical Advance (jacs-results-framing)

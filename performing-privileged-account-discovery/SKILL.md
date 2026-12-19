@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing privileged account discovery for this task
   - Help me apply performing privileged account discovery to my current project
-name_zh: "执行特权账户发现"
-description_zh: >-
-  执行特权账户发现：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "特权账号发现"
+description_zh: "通过自动化扫描和风险分级，盘点企业内的域管理员、本地管理员、服务账号、数据库管理员、云 IAM 角色和应用管理员账号，用于建立特权账号清单和 PAM 接入范围界定。"
 examples_zh:
-  - 使用执行特权账户发现处理此任务
-  - 帮我将执行特权账户发现应用到当前项目中
+  - "扫描全网，把域管、本地管理员和云 IAM 高权限角色都盘点出来"
+  - "准备接入 PAM，先摸清哪些账号属于特权账号需要纳管"
 ---
 # Performing Privileged Account Discovery
 

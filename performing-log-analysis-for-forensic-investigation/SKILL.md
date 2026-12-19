@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing log analysis for forensic investigation for this task
   - Help me apply performing log analysis for forensic investigation to my current project
-name_zh: "执行日志分析取证调查"
-description_zh: >-
-  执行日志分析取证调查：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "取证日志分析"
+description_zh: "收集、解析并关联系统、应用和安全日志，重建安全事件的时间线与事件链，识别初始访问、横向移动和数据外带，为取证报告提供详细的事件纪年。"
 examples_zh:
-  - 使用执行日志分析取证调查处理此任务
-  - 帮我将执行日志分析取证调查应用到当前项目中
+  - "把这几台主机的 Windows 事件日志和 syslog 汇总，重建入侵时间线"
+  - "关联多源日志，找出攻击者最初的入口点和横向移动路径"
 ---
 
 # Performing Log Analysis for Forensic Investigation

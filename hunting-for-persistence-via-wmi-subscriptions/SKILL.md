@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for persistence via wmi subscriptions for this task
   - Help me apply hunting for persistence via wmi subscriptions to my current project
-name_zh: "排查持久化 WMI Subscriptions"
-description_zh: >-
-  排查持久化 WMI Subscriptions：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WMI 事件订阅持久化狩猎"
+description_zh: "监控 WMI 事件过滤器、消费者及过滤器到消费者绑定的创建，狩猎利用 WMI 事件订阅实现的无文件、触发式持久化（MITRE T1546.003），可审计 WMI 仓库内容中的恶意订阅。"
 examples_zh:
-  - 使用排查持久化 WMI Subscriptions处理此任务
-  - 帮我将排查持久化 WMI Subscriptions应用到当前项目中
+  - "检查 Sysmon 19/20/21 事件，找出刚创建的 WMI 事件过滤器、消费者和绑定"
+  - "系统重启后恶意样本又活了但 Run 键和计划任务都是干净的，排查 WMI 事件订阅持久化"
 ---
 
 # Hunting for Persistence via WMI Subscriptions

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use qje robustness for this task
   - Help me apply qje robustness to my current project
-name_zh: "QJE 稳健性"
-description_zh: >-
-  QJE 稳健性：面向Quarterly Journal of Economics的学术投稿与评审技能，围绕QJE 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QJE 经济学季刊稳健性检验"
+description_zh: "为《经济学季刊》（QJE）稿件规划稳健性检验套件和在线附录：利用该刊不限正文页数的惯例，系统预判审稿人关心的替代设定、异质性、机制与安慰剂检验，并排好优先级，避免为凑数堆砌无关表格。不改变核心识别设计。"
 examples_zh:
-  - 使用QJE 稳健性处理此任务
-  - 帮我将QJE 稳健性应用到当前项目中
+  - "QJE 审稿人肯定要问替代设定，帮我列一份在线附录的稳健性检验清单并排优先级"
+  - "我的 QJE 稳健性部分太薄，哪些检查是必须补的，哪些是凑数？"
 ---
 
 # Robustness & Online Appendix (qje-robustness)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting service account abuse for this task
   - Help me apply detecting service account abuse to my current project
-name_zh: "检测服务账户滥用"
-description_zh: >-
-  检测服务账户滥用：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "服务账号滥用检测"
+description_zh: "利用 CrowdStrike Falcon、Microsoft Defender、Splunk、Elastic Security、Sysmon、Velociraptor 等 EDR/SIEM 遥测和 Sigma 规则，检测服务账号的异常交互式登录、权限提升和横向移动等滥用行为。"
 examples_zh:
-  - 使用检测服务账户滥用处理此任务
-  - 帮我将检测服务账户滥用应用到当前项目中
+  - "找出最近有服务账号发生交互式登录或 RDP 登录的主机"
+  - "写一条 Sigma 规则，告警服务账号执行了非预期的提权操作"
 ---
 
 # Detecting Service Account Abuse

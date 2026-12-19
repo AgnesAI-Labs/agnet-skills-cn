@@ -15,12 +15,11 @@ tags:
 examples:
   - Use crim literature positioning for this task
   - Help me apply crim literature positioning to my current project
-name_zh: "CRIM 文献定位"
-description_zh: >-
-  CRIM 文献定位：面向Criminology的学术投稿与评审技能，围绕CRIM 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "犯罪学文献定位"
+description_zh: "把 Criminology 稿件放进犯罪学的活跃理论争论中定位，对接相关理论传统和跨学科最接近的实证工作，避免读成又一个数据集的堆引用，适合写引言和贡献段。"
 examples_zh:
-  - 使用CRIM 文献定位处理此任务
-  - 帮我将CRIM 文献定位应用到当前项目中
+  - "审稿人说我的稿子没对接理论，帮我重写引言和贡献定位"
+  - "帮我梳理犯罪学理论传统并把这篇实证研究放进某场争论"
 ---
 
 # Literature Positioning (crim-literature-positioning)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use abusing dpapi for credential access for this task
   - Help me apply abusing dpapi for credential access to my current project
-name_zh: "Abusing DPAPI 凭据访问"
-description_zh: >-
-  Abusing DPAPI 凭据访问：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DPAPI 凭据提取与解密"
+description_zh: "借助 SharpDPAPI、SharpChrome、Mimikatz 或 Impacket 的 dpapi.py 在线或离线提取并解密 Windows DPAPI 保护的秘密，涵盖凭据管理器、浏览器登录与 Cookie、Wi-Fi 凭据和 KeePass 密钥，并支持用 DPAPI 备份密钥做域级解密；适用于授权红队凭据访问或分析主机上取出的 DPAPI blob。"
 examples_zh:
-  - 使用Abusing DPAPI 凭据访问处理此任务
-  - 帮我将Abusing DPAPI 凭据访问应用到当前项目中
+  - "用 SharpDPAPI 解密从失陷主机导出的 DPAPI 凭据 blob"
+  - "手里有域 DPAPI 备份密钥，帮我把域内用户的浏览器密码和 WiFi 凭据全解出来"
 ---
 # Abusing DPAPI for Credential Access
 

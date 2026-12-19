@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acs energy letters for this task
   - Help me apply acs energy letters to my current project
-name_zh: "ACS 能源快报"
-description_zh: >-
-  ACS 能源快报：面向英文学术期刊的学术投稿与评审技能，围绕ACS 能源快报提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACS Energy Letters 期刊匹配"
+description_zh: "判断短篇高影响力能源研究是否适合投 ACS Energy Letters：聚焦光伏、电池与电化学储能、燃料电池、电催化与能量转换，强调时效性、单一重要结果和简洁 Letters 体例，提供定位、证据门槛及桌拒风险分析。"
 examples_zh:
-  - 使用ACS 能源快报处理此任务
-  - 帮我将ACS 能源快报应用到当前项目中
+  - "我有篇钙钛矿电池的短通讯，投 ACS Energy Letters 合适吗？"
+  - "ACS Energy Letters 的篇幅和证据门槛该注意哪些？"
 ---
 
 # ACS Energy Letters (acs-energy-letters)

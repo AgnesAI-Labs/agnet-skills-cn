@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cc cover letter for this task
   - Help me apply cc cover letter to my current project
-name_zh: "CC 投稿信"
-description_zh: >-
-  CC 投稿信：面向Cancer CELL的学术投稿与评审技能，围绕CC 投稿信提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》投稿信"
+description_zh: "为 Cancer Cell（Cell Press）投稿起草 cover letter 及可选的 presubmission inquiry，突出研究意义、期刊契合度、新颖性，并建议或回避审稿人、声明专投与预印本状态。"
 examples_zh:
-  - 使用CC 投稿信处理此任务
-  - 帮我将CC 投稿信应用到当前项目中
+  - "帮我写一封投 Cancer Cell 的 cover letter，突出机制和转化意义"
+  - "投稿前想先发 Cell Press 的 presubmission inquiry，该怎么写？"
 ---
 
 # Cover Letter & Presubmission Inquiry (cc-cover-letter)

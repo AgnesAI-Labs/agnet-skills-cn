@@ -16,12 +16,11 @@ tags:
 examples:
   - Use nature reviews drug discovery for this task
   - Help me apply nature reviews drug discovery to my current project
-name_zh: "自然评论 DRUG 发现"
-description_zh: >-
-  自然评论 DRUG 发现：面向英文学术期刊的学术投稿与评审技能，围绕自然评论 DRUG 发现提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然综述·药物发现》期刊匹配"
+description_zh: "药物发现综述与分析稿件能否投 Nature Reviews Drug Discovery：该刊以编辑约稿为主、不发原创研究，看重对治疗领域、靶点类别或研发范式的权威综合，整合机制、临床证据、管线与监管背景。"
 examples_zh:
-  - 使用自然评论 DRUG 发现处理此任务
-  - 帮我将自然评论 DRUG 发现应用到当前项目中
+  - "我的小分子靶点综述适合投 Nature Reviews Drug Discovery 吗？"
+  - "按该刊约稿综述的标准检查这篇新药研发管线分析的框架"
 ---
 
 # Nature Reviews Drug Discovery (nature-reviews-drug-discovery)

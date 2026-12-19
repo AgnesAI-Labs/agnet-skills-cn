@@ -15,12 +15,11 @@ tags:
 examples:
   - Use anmath results framing for this task
   - Help me apply anmath results framing to my current project
-name_zh: "Anmath Results 定位"
-description_zh: >-
-  Anmath Results 定位：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath Results 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊主定理表述"
+description_zh: "为 Annals of Mathematics 投稿精确陈述主定理、阐明其意义并相对于已有工作定位，让读者第一页就看出哪个是核心结果、哪些是推论；不负责写证明。"
 examples_zh:
-  - 使用Anmath Results 定位处理此任务
-  - 帮我将Anmath Results 定位应用到当前项目中
+  - "我的主结果在导言里只用一段话描述了，帮我改成精确的定理陈述并定位与已有工作的差距"
+  - "帮我理清哪个结果该作为主定理、哪些只是推论，并重写导言的意义说明"
 ---
 
 # Stating the Main Theorem(s) (anmath-results-framing)

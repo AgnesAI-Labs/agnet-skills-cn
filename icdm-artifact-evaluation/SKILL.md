@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icdm artifact evaluation for this task
   - Help me apply icdm artifact evaluation to my current project
-name_zh: "ICDM 制品评估"
-description_zh: >-
-  ICDM 制品评估：面向ICDM的学术投稿与评审技能，围绕ICDM 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDM 产物评估"
+description_zh: "打包 ICDM 论文的代码、数据与日志：为三盲的研究赛道构建必须被 PDF 引用的匿名且清除历史记录的仓库，说明单盲的应用赛道可公开哪些内容，并做好让 ICDM 审稿人真正可用起来的冒烟检查。"
 examples_zh:
-  - 使用ICDM 制品评估处理此任务
-  - 帮我将ICDM 制品评估应用到当前项目中
+  - "帮我准备 ICDM 研究赛道要引用的匿名代码仓库，清掉提交历史里的作者信息"
+  - "ICDM 应用赛道是单盲，我的仓库和演示链接可以公开到什么程度？"
 ---
 
 # ICDM Artifact Evaluation

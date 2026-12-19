@@ -16,12 +16,11 @@ tags:
 examples:
   - Use extracting config from agent tesla rat for this task
   - Help me apply extracting config from agent tesla rat to my current project
-name_zh: "提取配置智能体 TESLA RAT"
-description_zh: >-
-  提取配置智能体 TESLA RAT：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Agent Tesla 木马配置提取"
+description_zh: "从 Agent Tesla RAT 样本中提取内嵌配置，包括 SMTP/FTP/Telegram 外传凭据、键盘记录设置与 C2 地址，通过 dnSpy/ILSpy 的 .NET 反编译和内存分析还原其外传通道。"
 examples_zh:
-  - 使用提取配置智能体 TESLA RAT处理此任务
-  - 帮我将提取配置智能体 TESLA RAT应用到当前项目中
+  - "分析这个疑似 Agent Tesla 的 .NET 样本，用 dnSpy 找到配置解密函数并提取 SMTP 和 C2"
+  - "这个样本做了字符串加密，帮我提取 Agent Tesla 的 Telegram Bot 外传配置"
 ---
 # Extracting Config from Agent Tesla RAT
 

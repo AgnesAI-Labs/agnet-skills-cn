@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pubar rebuttal for this task
   - Help me apply pubar rebuttal to my current project
-name_zh: "PUBAR 审稿回复"
-description_zh: >-
-  PUBAR 审稿回复：面向Public Administration Review的学术投稿与评审技能，围绕PUBAR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共行政评论审稿回复"
+description_zh: "为《公共行政评论》（PAR）的修改重投撰写答复信：PAR 同时看重学术严谨性和对实践者的意义，答复必须争取每位审稿人、满足处理编辑，并保留实践启示部分。技能只组织答复信，不编造新结果。"
 examples_zh:
-  - 使用PUBAR 审稿回复处理此任务
-  - 帮我将PUBAR 审稿回复应用到当前项目中
+  - "PAR 给了大修，两位审稿人对实践启示部分都不满意，帮我写回复信"
+  - "帮我起草《公共行政评论》的逐条答复，同时保住 Evidence for Practice 要点"
 ---
 
 # R&R Rebuttal (pubar-rebuttal)

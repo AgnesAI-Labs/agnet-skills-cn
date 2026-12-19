@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icalp camera ready for this task
   - Help me apply icalp camera ready to my current project
-name_zh: "ICALP 终稿准备"
-description_zh: >-
-  ICALP 终稿准备：面向ICALP的学术投稿与评审技能，围绕ICALP 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICALP 最终版准备"
+description_zh: "为录用的 ICALP 论文准备 LIPIcs 开放获取最终版：转换为 lipics-v2021 文档类、恢复作者与致谢信息、补全 ACM CCS 分类/关键词/ORCID/基金等 LIPIcs 元数据，并让正文与公开全版本一致通过 Dagstuhl 出版检查。"
 examples_zh:
-  - 使用ICALP 终稿准备处理此任务
-  - 帮我将ICALP 终稿准备应用到当前项目中
+  - "ICALP 论文录用了，帮我转换成 lipics-v2021 并列出 LIPIcs 元数据要补的项"
+  - "最终版要和 arXiv 全版本对齐，帮我把 ICALP camera-ready 的正文、致谢和 ORCID 检查一遍"
 ---
 
 # ICALP Camera-Ready

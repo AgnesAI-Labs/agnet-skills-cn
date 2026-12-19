@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci data for this task
   - Help me apply sci data to my current project
-name_zh: "SCI 数据"
-description_zh: >-
-  SCI 数据：面向Science的学术投稿与评审技能，围绕SCI 数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》数据与代码可用性"
+description_zh: "构建 Science（AAAS）要求的数据、代码与材料可用性：把序列、结构和数据集存入认可的公共库并给出登录号，撰写合规的数据可用性声明，并安排独特试剂或细胞系的共享。"
 examples_zh:
-  - 使用SCI 数据处理此任务
-  - 帮我将SCI 数据应用到当前项目中
+  - "帮我写 Science 的数据可用性声明并检查登录号齐不齐"
+  - "审稿人要求公开代码和试剂共享，帮我整理 Science 要求的材料可用性部分"
 ---
 
 # Data, Code & Materials Availability (sci-data)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hlr revision and editing for this task
   - Help me apply hlr revision and editing to my current project
-name_zh: "HLR 修订与编辑"
-description_zh: >-
-  HLR 修订与编辑：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR 修订与编辑提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论修订编辑"
+description_zh: "指导哈佛法律评论录用后的多轮编辑流程：跟进实质修改、技术性行文编辑、Bluebook 引注核查与校样，回应学生编辑的修改标注和 query，保护论点在各轮中不走样；不处理 offer 或 expedite 阶段。"
 examples_zh:
-  - 使用HLR 修订与编辑处理此任务
-  - 帮我将HLR 修订与编辑应用到当前项目中
+  - "我的 HLR 文章录用了，学生编辑发来第一轮 substantive edit 标注，该怎么逐条回应？"
+  - "哈佛法律评论进入 Bluebook 核查和校样阶段，帮我梳理各轮截止时间和修改重点"
 ---
 
 # Revision and Editing (hlr-revision-and-editing)

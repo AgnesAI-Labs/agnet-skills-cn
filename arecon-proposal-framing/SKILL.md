@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arecon proposal framing for this task
   - Help me apply arecon proposal framing to my current project
-name_zh: "AREcon Proposal 定位"
-description_zh: >-
-  AREcon Proposal 定位：面向Annual Review of Economics的学术投稿与评审技能，围绕AREcon Proposal 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学年度评论选题邀约"
+description_zh: "把综述选题推到《经济学年度评论》编辑委员会面前或细化已收到的约稿：解释该刊的约稿制（不接受自由投稿）、如何建议选题以及委员会认可的提案应包含什么，提高获得约稿的机会。"
 examples_zh:
-  - 使用AREcon Proposal 定位处理此任务
-  - 帮我将AREcon Proposal 定位应用到当前项目中
+  - "我想向经济学年度评论建议一个综述选题，提案里应该写哪些内容？"
+  - "收到 Annual Review of Economics 的约稿邀请，怎么在开始读文献前把角度和范围锁定？"
 ---
 
 # Invitation & Commissioning (arecon-proposal-framing)

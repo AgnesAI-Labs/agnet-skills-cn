@@ -14,12 +14,11 @@ tags:
 examples:
   - Use smj workflow for this task
   - Help me apply smj workflow to my current project
-name_zh: "SMJ 工作流程"
-description_zh: >-
-  SMJ 工作流程：面向Strategic Management Journal的学术投稿与评审技能，围绕SMJ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SMJ 项目流程"
+description_zh: "作为 SMJ 稿件工作的路由器，根据当前阶段（选题、理论、研究设计、写作、投稿或审稿回复）判断下一步应调用哪个 smj-* 子技能并安排先后顺序，不替代各专项技能本身。"
 examples_zh:
-  - 使用SMJ 工作流程处理此任务
-  - 帮我将SMJ 工作流程应用到当前项目中
+  - "我的 SMJ 稿件写到一半不知道下一步该做什么"
+  - "列一下从选题到审稿回复，投 SMJ 该按什么顺序走各子技能"
 ---
 
 # Strategic Management Journal Workflow (smj-workflow)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nejm submission for this task
   - Help me apply nejm submission to my current project
-name_zh: "NEJM 投稿"
-description_zh: >-
-  NEJM 投稿：面向NEJM的学术投稿与评审技能，围绕NEJM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NEJM 投稿检查"
+description_zh: "投稿 NEJM 前的完整临床预检：从临床意义、试验注册、CONSORT/STROBE/PRISMA 报告规范、结构化摘要、统计、图表、伦理与参考文献，到投稿系统要求的全部文件；附带检查清单和临床投稿信模板，适合上传前最后把关或返修重投时确认没有回退。"
 examples_zh:
-  - 使用NEJM 投稿处理此任务
-  - 帮我将NEJM 投稿应用到当前项目中
+  - "稿件今晚要投 NEJM，帮我按预检清单逐项核对摘要、注册号和报告规范"
+  - "返修补投 NEJM 前，帮我确认上次提交的材料一项都没漏"
 ---
 
 # Submission Preflight (nejm-submission)

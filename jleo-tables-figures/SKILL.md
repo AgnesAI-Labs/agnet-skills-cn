@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jleo tables figures for this task
   - Help me apply jleo tables figures to my current project
-name_zh: "JLEO 表格与图表"
-description_zh: >-
-  JLEO 表格与图表：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志图表制作"
+description_zh: "设计能清楚承载制度或组织比较的 JLEO 图表，面向 OUP 经济学读者，让治理形式对比或制度效应在图表中直接可见，注释自足。"
 examples_zh:
-  - 使用JLEO 表格与图表处理此任务
-  - 帮我将JLEO 表格与图表应用到当前项目中
+  - "我这 JLEO 主表有十五列，帮我重做让治理形式对比一眼可见"
+  - "这个制度改革的比较静态用表看不出来，帮我改画成 JLEO 风格的事件研究图"
 ---
 
 # Tables & Figures (jleo-tables-figures)

@@ -15,11 +15,10 @@ examples:
   - Use icml reproducibility for this task
   - Help me apply icml reproducibility to my current project
 name_zh: "ICML 可复现性"
-description_zh: >-
-  ICML 可复现性：面向ICML的学术投稿与评审技能，围绕ICML 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 ICML 论文的可复现证据：代码与数据可用性、随机种子、算力披露、附录证据和影响声明支撑；ICML 作者说明明确指出评审会考虑可复现性与代码可得性，适合用来应对 soundness 相关的质疑。"
 examples_zh:
-  - 使用ICML 可复现性处理此任务
-  - 帮我将ICML 可复现性应用到当前项目中
+  - "ICML 审稿人质疑我的结果不可复现，帮我列出数据、代码、种子和算力的补充清单"
+  - "帮我把 ICML 的影响声明和可复现性证据对应到论文里的具体实验"
 ---
 
 # ICML Reproducibility

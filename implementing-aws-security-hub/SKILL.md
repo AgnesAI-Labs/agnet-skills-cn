@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing aws security hub for this task
   - Help me apply implementing aws security hub to my current project
-name_zh: "实施 AWS 安全中心"
-description_zh: >-
-  实施 AWS 安全中心：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Security Hub 集中部署"
+description_zh: "部署 AWS Security Hub 作为集中式 CSPM 平台，以 AWS Config 为后盾聚合 GuardDuty、Inspector、Macie 及第三方工具发现，启用 CIS Foundations、PCI-DSS、NIST 等标准，通过 EventBridge/Systems Manager 自动修复，并用 Audit Manager 产出合规审计证据。"
 examples_zh:
-  - 使用实施 AWS 安全中心处理此任务
-  - 帮我将实施 AWS 安全中心应用到当前项目中
+  - "在新账号里一键启用 Security Hub、CIS 和 NIST 标准，并把发现汇总到管理者账号"
+  - "配置 Security Hub 自动修复常见配置错误，并在 Audit Manager 里生成审计证据"
 ---
 
 # Implementing AWS Security Hub

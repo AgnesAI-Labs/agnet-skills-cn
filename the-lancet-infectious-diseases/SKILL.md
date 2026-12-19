@@ -15,12 +15,11 @@ tags:
 examples:
   - Use the lancet infectious diseases for this task
   - Help me apply the lancet infectious diseases to my current project
-name_zh: "Lancet 传染病 Diseases"
-description_zh: >-
-  Lancet 传染病 Diseases：面向英文学术期刊的学术投稿与评审技能，围绕Lancet 传染病 Diseases提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀传染病学期刊匹配"
+description_zh: "判断感染病稿件是否适合投《柳叶刀传染病学》：覆盖细菌、病毒、寄生虫与真菌感染、抗菌药物耐药、疫苗、疫情科学和全球健康，偏好高影响力临床、流行病学与公共卫生研究，评估证据门槛并预判拒稿情形。"
 examples_zh:
-  - 使用Lancet 传染病 Diseases处理此任务
-  - 帮我将Lancet 传染病 Diseases应用到当前项目中
+  - "这篇关于抗菌药物耐药的流行病学研究适合投 The Lancet Infectious Diseases 吗"
+  - "按柳叶刀传染病学的临床与公共卫生证据标准帮我评估这篇疫苗研究"
 ---
 
 # The Lancet Infectious Diseases (the-lancet-infectious-diseases)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jegeo rebuttal for this task
   - Help me apply jegeo rebuttal to my current project
-name_zh: "JEGEO 审稿回复"
-description_zh: >-
-  JEGEO 审稿回复：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志审稿回复"
+description_zh: "收到《经济地理学杂志》决定信后，为经济学家与地理学家组成的跨学科审稿组合制定修改计划与回复信，按评论来源分类回应空间工作、机制与语境要求，不牺牲核心论断。"
 examples_zh:
-  - 使用JEGEO 审稿回复处理此任务
-  - 帮我将JEGEO 审稿回复应用到当前项目中
+  - "JEG 的两位审稿人一个要识别一个要机理，意见相反，帮我写回复策略"
+  - "帮我整理 JEG 大修意见，判断哪些空间检验必须补做"
 ---
 
 # Rebuttal Strategy (jegeo-rebuttal)

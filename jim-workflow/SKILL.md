@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jim workflow for this task
   - Help me apply jim workflow to my current project
-name_zh: "JIM 工作流程"
-description_zh: >-
-  JIM 工作流程：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志项目流程"
+description_zh: "JIM 稿件起步或卡壳时的路由：从最初构想到回复信，根据当前阶段选出应使用的 jim-* 子技能，不替代各专项技能的工作。"
 examples_zh:
-  - 使用JIM 工作流程处理此任务
-  - 帮我将JIM 工作流程应用到当前项目中
+  - "我刚有个国际营销的点子，想投 JIM，该从哪个 jim 技能开始"
+  - "JIM 稿件的文献和理论都写完了，帮我确定接下来用哪个技能"
 ---
 
 # JIM Workflow Router (jim-workflow)

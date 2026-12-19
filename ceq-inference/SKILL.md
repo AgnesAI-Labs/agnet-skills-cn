@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ceq inference for this task
   - Help me apply ceq inference to my current project
-name_zh: "CEQ 推理"
-description_zh: >-
-  CEQ 推理：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 推理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊统计推断"
+description_zh: "审视《经济学(季刊)》稿件的统计推断细节：选择和论证聚类层级、用稳健推断处理弱工具变量、做多重假设检验校正，并让标准误经得起技术型审稿人推敲，因为默认稳健标准误通常不够。"
 examples_zh:
-  - 使用CEQ 推理处理此任务
-  - 帮我将CEQ 推理应用到当前项目中
+  - "帮我说明为什么在省还是行业层面聚类，按 CEQ 审稿人会怎么看？"
+  - "第一阶段 F 值偏低、又跑了很多子样本，该怎么补弱工具和多重检验校正？"
 ---
 
 # 推断细节（ceq-inference）

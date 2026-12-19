@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeg contribution framing for this task
   - Help me apply jeg contribution framing to my current project
-name_zh: "JEG 贡献定位"
-description_zh: >-
-  JEG 贡献定位：面向Journal of Economic Growth的学术投稿与评审技能，围绕JEG 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济增长杂志贡献凝练"
+description_zh: "《经济增长杂志》的贡献要能被一句话说清：把「关于 X 的研究」凝练成「首个证明 Y 的结果」，明确理论或实证贡献如何推进对长期增长与动态宏观的理解。"
 examples_zh:
-  - 使用JEG 贡献定位处理此任务
-  - 帮我将JEG 贡献定位应用到当前项目中
+  - "引言说了我做了什么但没说清对增长理论的贡献，帮我重写贡献陈述"
+  - "帮我把这篇经济增长论文的贡献压成一句不带保留的话"
 ---
 
 # Contribution Framing (jeg-contribution-framing)

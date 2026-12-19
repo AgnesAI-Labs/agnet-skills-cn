@@ -15,11 +15,10 @@ examples:
   - Use colt supplementary for this task
   - Help me apply colt supplementary to my current project
 name_zh: "COLT 补充材料"
-description_zh: >-
-  COLT 补充材料：面向COLT的学术投稿与评审技能，围绕COLT 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "组织 COLT 投稿的附录：主文 12 页 PMLR 限制，附录与参考文献页数不限且放在同一 PDF 中；指导正文与附录的内容划分、定理重述、引理排序、记号表，以及审稿人在哪里期待看到什么。"
 examples_zh:
-  - 使用COLT 补充材料处理此任务
-  - 帮我将COLT 补充材料应用到当前项目中
+  - "COLT 论文的证明细节怎么放附录？帮我设计正文与 12 页之外的附录结构"
+  - "帮我按 COLT 习惯整理附录里的定理重述、引理顺序和记号表"
 ---
 
 # COLT Supplementary

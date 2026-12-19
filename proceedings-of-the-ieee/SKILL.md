@@ -14,12 +14,11 @@ tags:
 examples:
   - Use proceedings of the ieee for this task
   - Help me apply proceedings of the ieee to my current project
-name_zh: "论文集 IEEE"
-description_zh: >-
-  论文集 IEEE：面向工程与技术期刊的学术投稿与评审技能，围绕论文集 IEEE提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE 会刊综述投稿定位"
+description_zh: "面向 Proceedings of the IEEE 的投稿定位与选刊判断：该刊只发电气、电子与计算机工程领域的权威综述、调查和教程，要求全面平衡且面向跨子领域读者，不发表原创结果。技能评估稿件是否达到综合综述门槛、是否属于邀稿或投稿、教程与综述的框架差异、体例要求，以及直接拒稿的常见原因。"
 examples_zh:
-  - 使用论文集 IEEE处理此任务
-  - 帮我将论文集 IEEE应用到当前项目中
+  - "我这篇综述想投 Proceedings of the IEEE，帮我判断够不够全面平衡、符合它的综述定位"
+  - "帮我按 IEEE 会刊的要求重构这篇调查论文的框架，并列出投稿前需要复核的官方要求"
 ---
 
 # Proceedings of the IEEE (proceedings-of-the-ieee)

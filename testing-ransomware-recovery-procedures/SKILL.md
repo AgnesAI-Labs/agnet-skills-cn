@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing ransomware recovery procedures for this task
   - Help me apply testing ransomware recovery procedures to my current project
-name_zh: "测试勒索软件恢复 Procedures"
-description_zh: >-
-  测试勒索软件恢复 Procedures：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件恢复流程验证"
+description_zh: "测试并验证勒索软件恢复流程是否可靠：用 Restic 等工具做备份恢复演练，核对 RTO/RPO 目标、恢复顺序和干净恢复结果，在模拟加密后确认备份数据的完整性和可用性。"
 examples_zh:
-  - 使用测试勒索软件恢复 Procedures处理此任务
-  - 帮我将测试勒索软件恢复 Procedures应用到当前项目中
+  - "用 Restic 做一次模拟勒索后的恢复演练，测量实际 RTO 和 RPO"
+  - "验证我们的备份恢复顺序是否合理，恢复出来的数据是否完整干净"
 ---
 # Testing Ransomware Recovery Procedures
 

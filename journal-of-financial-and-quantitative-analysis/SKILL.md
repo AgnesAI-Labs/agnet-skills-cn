@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of financial and quantitative analysis for this task
   - Help me apply journal of financial and quantitative analysis to my current project
-name_zh: "期刊金融 Quantitative 分析"
-description_zh: >-
-  期刊金融 Quantitative 分析：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊金融 Quantitative 分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFQA 金融与数量分析期刊匹配"
+description_zh: "判断金融稿件是否匹配 Journal of Financial and Quantitative Analysis（JFQA）偏爱测量严谨、技术规范的实证公司金融与资产定价研究的定位，说明其略低于金融前三刊的定位差异、方法要求与投稿前的自查要点。"
 examples_zh:
-  - 使用期刊金融 Quantitative 分析处理此任务
-  - 帮我将期刊金融 Quantitative 分析应用到当前项目中
+  - "帮我看看这篇资产定价实证稿适不适合 JFQA"
+  - "JFQA 投稿前检查方法严谨性和格式要求"
 ---
 
 # Journal of Financial and Quantitative Analysis (journal-of-financial-and-quantitative-analysis)

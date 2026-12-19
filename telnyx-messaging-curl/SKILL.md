@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx messaging curl for this task
   - Help me apply telnyx messaging curl to my current project
-name_zh: "Telnyx 消息 cURL"
-description_zh: >-
-  Telnyx 消息 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 消息收发（cURL）"
+description_zh: "用 curl 调用 Telnyx 消息 REST API 发送和接收 SMS/MMS，处理用户退订（opt-out）与投递状态 webhook，适用于通知、2FA 和消息类应用。"
 examples_zh:
-  - 使用Telnyx 消息 cURL处理此任务
-  - 帮我将Telnyx 消息 cURL应用到当前项目中
+  - "用 curl 给这个号码发一条测试短信"
+  - "用 curl 查看某条消息的投递状态和退订记录"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

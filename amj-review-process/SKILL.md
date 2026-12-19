@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amj review process for this task
   - Help me apply amj review process to my current project
-name_zh: "AMJ 审稿流程"
-description_zh: >-
-  AMJ 审稿流程：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊审稿流程"
+description_zh: "解释 AMJ 的编辑与同行评审流程：编辑初筛、发展性多轮 R&R 文化以及如何解读决定信（R&R 还是拒稿、大修还是小修），帮助区分审稿人和责任编辑意见的分量。"
 examples_zh:
-  - 使用AMJ 审稿流程处理此任务
-  - 帮我将AMJ 审稿流程应用到当前项目中
+  - "刚收到 AMJ 的决定信，帮我看看这是 R&R 还是拒稿、接下来怎么办"
+  - "AMJ 的 R&R 一般要几轮，帮我理解编辑和审稿人意见的分量"
 ---
 
 # Understanding the Review Process (amj-review-process)

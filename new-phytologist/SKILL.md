@@ -14,12 +14,11 @@ tags:
 examples:
   - Use new phytologist for this task
   - Help me apply new phytologist to my current project
-name_zh: "NEW Phytologist 技能"
-description_zh: >-
-  NEW Phytologist 技能：面向农业与环境期刊的学术投稿与评审技能，围绕NEW Phytologist 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新植物学家期刊匹配"
+description_zh: "植物科学稿件能否投 New Phytologist？该刊在植物生态、生理、环境互作与共生（菌根、植物-微生物关系）上积淀深厚，要求整株或生态系统尺度的整合性概念推进，而非孤立的基因到功能机制。技能评估期刊匹配、数据存缴期望、写作风格与初筛风险。"
 examples_zh:
-  - 使用NEW Phytologist 技能处理此任务
-  - 帮我将NEW Phytologist 技能应用到当前项目中
+  - "我这个菌根共生研究算不算 New Phytologist 要的整合性概念突破？"
+  - "按 New Phytologist 的标准帮我评估数据存缴和稿件匹配度"
 ---
 
 # New Phytologist (new-phytologist)

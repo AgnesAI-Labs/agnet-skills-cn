@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jhr identification strategy for this task
   - Help me apply jhr identification strategy to my current project
-name_zh: "JHR 识别策略"
-description_zh: >-
-  JHR 识别策略：面向Journal of Human Resources的学术投稿与评审技能，围绕JHR 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHR 人力资源杂志识别策略"
+description_zh: "对《人力资源杂志》（JHR）的应用微观稿做因果识别压力测试：覆盖随机对照试验、DID、断点回归、工具变量、事件研究、分解和政策冲击，并规划与前人估计的对照与敏感性分析。"
 examples_zh:
-  - 使用JHR 识别策略处理此任务
-  - 帮我将JHR 识别策略应用到当前项目中
+  - "审稿人说我的结果可能由政策时点驱动，帮我按 JHR 标准检验识别策略"
+  - "我的 RCT 有样本流失和多重检验问题，该怎么补设计和敏感性分析？"
 ---
 
 # Identification Strategy (jhr-identification-strategy)

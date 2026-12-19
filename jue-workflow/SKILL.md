@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jue workflow for this task
   - Help me apply jue workflow to my current project
-name_zh: "JUE 工作流程"
-description_zh: >-
-  JUE 工作流程：面向Journal of Urban Economics的学术投稿与评审技能，围绕JUE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "城市经济学杂志项目流程"
+description_zh: "判断《城市经济学杂志》（JUE）稿件当前阶段应调用哪个 jue-* 子技能，并给从选题到审稿回复的流程顺序建议。只做路由指路，不代替各专项技能。"
 examples_zh:
-  - 使用JUE 工作流程处理此任务
-  - 帮我将JUE 工作流程应用到当前项目中
+  - "我的 JUE 稿子识别做完了，下一步该用哪个子技能"
+  - "帮我推导投 JUE 从选题到回复信的完整工作顺序"
 ---
 
 # JUE Workflow Router (jue-workflow)

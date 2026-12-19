@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uist reproducibility for this task
   - Help me apply uist reproducibility to my current project
-name_zh: "UIST 可复现性"
-description_zh: >-
-  UIST 可复现性：面向UIST的学术投稿与评审技能，围绕UIST 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 可复现性"
+description_zh: "让 UIST 论文的结果可被复现：报告实现参数与测量协议，让有能力的实验室能重建系统；把硬件细节精确到部件和校准；以确定性方式记录技术评估；并为交互系统撰写诚实的可用性声明，覆盖构建、测量与研究三类记录。"
 examples_zh:
-  - 使用UIST 可复现性处理此任务
-  - 帮我将UIST 可复现性应用到当前项目中
+  - "帮我按 UIST 的要求补齐硬件部件、校准和测量协议的可复现信息"
+  - "我的 UIST 论文代码暂不公开，可用性声明该怎么诚实写？"
 ---
 
 # UIST Reproducibility

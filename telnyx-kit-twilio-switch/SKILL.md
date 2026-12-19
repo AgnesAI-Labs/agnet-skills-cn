@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx kit twilio switch for this task
   - Help me apply telnyx kit twilio switch to my current project
-name_zh: "Telnyx 工具包 Twilio Switch"
-description_zh: >-
-  Telnyx 工具包 Twilio Switch：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 从 Twilio 迁移对照"
+description_zh: "从 Twilio 转到 Telnyx 时的快速对照：概念和名称映射（Account SID、TwiML、Messaging Service、Verify 等）、会导致移植代码静默失效的差异，以及何时应改用完整的 telnyx-twilio-migration 技能。"
 examples_zh:
-  - 使用Telnyx 工具包 Twilio Switch处理此任务
-  - 帮我将Telnyx 工具包 Twilio Switch应用到当前项目中
+  - "我有一段 Twilio 发短信代码，帮我对照改成 Telnyx 的写法"
+  - "Twilio 的 Messaging Service SID 在 Telnyx 里对应什么"
 ---
 
 # Coming from Twilio

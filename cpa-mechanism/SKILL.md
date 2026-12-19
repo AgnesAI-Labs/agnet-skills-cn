@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cpa mechanism for this task
   - Help me apply cpa mechanism to my current project
-name_zh: "CPA 机制"
-description_zh: >-
-  CPA 机制：面向Chinese Public Administration的学术投稿与评审技能，围绕CPA 机制提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理机制分析"
+description_zh: "为《中国行政管理》稿件设计或撰写治理与政策过程机制分析，把效应落到政策执行、注意力分配、央地关系、激励问责、资源能力等公共管理机制，并用 Bootstrap 中介或定性过程证据呈现。"
 examples_zh:
-  - 使用CPA 机制处理此任务
-  - 帮我将CPA 机制应用到当前项目中
+  - "审稿人问数字化考核为什么会加重基层负担，帮我设计机制分析"
+  - "帮我把《中国行政管理》稿件的机制部分从口头说明改成有过程证据的论证"
 ---
 
 # 治理 / 政策过程机制（cpa-mechanism）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use gec submission for this task
   - Help me apply gec submission to my current project
-name_zh: "GEC 投稿"
-description_zh: >-
-  GEC 投稿：面向Global Environmental Change的学术投稿与评审技能，围绕GEC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球环境变化投稿检查"
+description_zh: "Global Environmental Change 经 Elsevier 在线系统提交前的最终检查：格式选择、双盲匿名文件、字数与摘要上限、Highlights、数据可用性声明、利益声明和 ORCID。"
 examples_zh:
-  - 使用GEC 投稿处理此任务
-  - 帮我将GEC 投稿应用到当前项目中
+  - "明天投 GEC，帮我检查双盲匿名、Highlights 和数据可用性声明是否齐全"
+  - "按 Global Environmental Change 要求核对稿件字数和摘要上限"
 ---
 
 # Submission Preflight (gec-submission)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use annual computer security applications conference for this task
   - Help me apply annual computer security applications conference to my current project
-name_zh: "Annual 计算机安全应用会议"
-description_zh: >-
-  Annual 计算机安全应用会议：面向计算机科学会议的学术投稿与评审技能，围绕Annual 计算机安全应用会议提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACSAC 计算机安全应用会议匹配"
+description_zh: "衡量应用计算机安全论文是否适合投 Annual Computer Security Applications Conference (ACSAC)，该会关注可部署经验与风险框架；技能涵盖会议匹配、框架、证据门槛、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
-  - 使用Annual 计算机安全应用会议处理此任务
-  - 帮我将Annual 计算机安全应用会议应用到当前项目中
+  - "我的企业级入侵检测系统论文适不适合投 ACSAC，还是更偏理论的安全顶会"
+  - "帮我按 ACSAC 的应用安全标准检查这篇论文的部署经验和风险论证"
 ---
 
 # Annual Computer Security Applications Conference (ACSAC)

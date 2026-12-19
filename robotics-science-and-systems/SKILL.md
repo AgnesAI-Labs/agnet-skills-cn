@@ -15,12 +15,11 @@ tags:
 examples:
   - Use robotics science and systems for this task
   - Help me apply robotics science and systems to my current project
-name_zh: "机器人科学与系统"
-description_zh: >-
-  机器人科学与系统：面向计算机科学会议的学术投稿与评审技能，围绕机器人科学与系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RSS 机器人学会议匹配"
+description_zh: "判断机器人学稿件是否契合 Robotics: Science and Systems（RSS）这一旗舰会议：看重集中的科学创新与严谨的具身实验证据，并提示投稿周期、反驳信姿态和直接拒稿风险。"
 examples_zh:
-  - 使用机器人科学与系统处理此任务
-  - 帮我将机器人科学与系统应用到当前项目中
+  - "这篇操作臂学习论文够不够投 RSS？"
+  - "帮我评估稿件和 Robotics Science and Systems 的匹配度，顺便看看直接拒稿风险"
 ---
 
 # Robotics: Science and Systems (RSS)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icassp artifact evaluation for this task
   - Help me apply icassp artifact evaluation to my current project
-name_zh: "Icassp 制品评估"
-description_zh: >-
-  Icassp 制品评估：面向ICASSP的学术投稿与评审技能，围绕Icassp 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 产物评估"
+description_zh: "为 ICASSP 论文打包证据材料：代码、数据划分、音频或图像样本、模型检查点、评分脚本、随机种子和日志，尽管 ICASSP 没有正式产物徽章；说明信号处理审稿人实际会打开什么，以及单盲评审下材料可以从一开始就公开。"
 examples_zh:
-  - 使用Icassp 制品评估处理此任务
-  - 帮我将Icassp 制品评估应用到当前项目中
+  - "ICASSP 没有 artifact 徽章，那我的评分脚本、检查点和样本该怎么打包才有评审价值？"
+  - "帮我把这篇 ICASSP 语音分离论文的代码、数据划分和日志整理成可复现材料"
 ---
 
 # ICASSP Artifact Evaluation

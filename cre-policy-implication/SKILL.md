@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cre policy implication for this task
   - Help me apply cre policy implication to my current project
-name_zh: "CRE 政策启示"
-description_zh: >-
-  CRE 政策启示：面向China Rural Economy的学术投稿与评审技能，围绕CRE 政策启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村经济政策含义"
+description_zh: "为《中国农村经济》稿件撰写或强化政策含义，把结论落到具体三农对象与制度层面（哪类农户、哪个环节、哪项政策），拒绝空泛的“加强完善推进”式套话。"
 examples_zh:
-  - 使用CRE 政策启示处理此任务
-  - 帮我将CRE 政策启示应用到当前项目中
+  - "我的政策建议太空了，按《中国农村经济》要求改写成落到农户类型的制度含义"
+  - "帮我检查政策含义是否紧扣本文证据并删除套话"
 ---
 
 # 政策含义（cre-policy-implication）

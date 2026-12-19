@@ -15,12 +15,11 @@ tags:
 examples:
   - Use review of economics and statistics for this task
   - Help me apply review of economics and statistics to my current project
-name_zh: "评审经济统计"
-description_zh: >-
-  评审经济统计：面向英文社会科学期刊的学术投稿与评审技能，围绕评审经济统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论期刊匹配"
+description_zh: "评估应用计量与实证经济学稿件是否适合《经济学与统计学评论》（REStat）：该刊侧重干净的识别、细致的测量与扎实执行，篇幅常比综合顶刊更聚焦。"
 examples_zh:
-  - 使用评审经济统计处理此任务
-  - 帮我将评审经济统计应用到当前项目中
+  - "我这篇应用计量论文适不适合投 REStat？"
+  - "帮我对照 Review of Economics and Statistics 的偏好，看看这篇实证稿的识别够不够硬"
 ---
 
 # Review of Economics and Statistics (review-of-economics-and-statistics)

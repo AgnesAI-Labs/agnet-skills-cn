@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vis artifact evaluation for this task
   - Help me apply vis artifact evaluation to my current project
-name_zh: "VIS 制品评估"
-description_zh: >-
-  VIS 制品评估：面向VIS的学术投稿与评审技能，围绕VIS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 产物评估"
+description_zh: "为 IEEE VIS 论文打包可视化产物：TVCG 论文可申请图形可复现印章（GRSI/TVCG Replicability Stamp），并参与 IEEE VIS Open Practices 计划。技能覆盖独立志愿者首先复现什么、带 DOI 归档、让评估者能用的代码与数据文档，以及它与 ACM 式徽章的区别。"
 examples_zh:
-  - 使用VIS 制品评估处理此任务
-  - 帮我将VIS 制品评估应用到当前项目中
+  - "我想给 TVCG 论文申请 Graphics Replicability Stamp，产物包该怎么准备？"
+  - "IEEE VIS 的 Open Practices 和 GRSI 复现印章有什么区别，各自要求什么？"
 ---
 
 # VIS Artifact Evaluation

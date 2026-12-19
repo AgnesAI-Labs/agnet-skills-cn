@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeem workflow for this task
   - Help me apply jeem workflow to my current project
-name_zh: "JEEM 工作流程"
-description_zh: >-
-  JEEM 工作流程：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志项目流程"
+description_zh: "JEEM 投稿全流程的路由器，从选题定位、识别、稳健性、复现包、图表到投稿和回复，按稿件阶段指向对应的 jeem 子技能，并提醒该刊作为领域期刊的核心标准。"
 examples_zh:
-  - 使用JEEM 工作流程处理此任务
-  - 帮我将JEEM 工作流程应用到当前项目中
+  - "我打算投 JEEM，帮我排一下从选题到 rebuttal 的步骤"
+  - "JEEM 稿件卡在稳健性上，接下来该用哪个技能继续"
 ---
 
 # JEEM Workflow Router (jeem-workflow)

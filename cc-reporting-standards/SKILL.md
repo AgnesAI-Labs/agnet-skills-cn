@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cc reporting standards for this task
   - Help me apply cc reporting standards to my current project
-name_zh: "CC Reporting 标准"
-description_zh: >-
-  CC Reporting 标准：面向Cancer CELL的学术投稿与评审技能，围绕CC Reporting 标准提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》报告规范"
+description_zh: "为 Cancer Cell 稿件整理 STAR Methods 和 Key Resources Table，确保细胞系鉴定、支原体检测、抗体验证、ARRIVE 动物报告以及数据代码存档等可重复性要求得到满足。"
 examples_zh:
-  - 使用CC Reporting 标准处理此任务
-  - 帮我将CC Reporting 标准应用到当前项目中
+  - "帮我按 Cell Press 要求搭建 STAR Methods 和 Key Resources Table"
+  - "细胞系鉴定和抗体验证信息该怎么写进 Cancer Cell 方法部分？"
 ---
 
 # Rigor, Reproducibility & STAR Methods (cc-reporting-standards)

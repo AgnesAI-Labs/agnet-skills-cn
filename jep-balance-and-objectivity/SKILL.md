@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jep balance and objectivity for this task
   - Help me apply jep balance and objectivity to my current project
-name_zh: "JEP Balance Objectivity 技能"
-description_zh: >-
-  JEP Balance Objectivity 技能：面向Journal of Economic Perspectives的学术投稿与评审技能，围绕JEP Balance Objectivity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济展望杂志平衡与客观"
+description_zh: "确保《经济展望杂志》文章公平呈现学术争议和政策争论的各方观点，以证据而非作者偏好权衡，坦诚说明不确定与未知之处，避免写成倡导文或评论。"
 examples_zh:
-  - 使用JEP Balance Objectivity 技能处理此任务
-  - 帮我将JEP Balance Objectivity 技能应用到当前项目中
+  - "我的 JEP 文章倾向性太强，帮我补充反方最强论证并平衡语气"
+  - "帮我把这段写得像政策倡导，改成客观综述并交代不确定性"
 ---
 
 # Balance & Objectivity (jep-balance-and-objectivity)

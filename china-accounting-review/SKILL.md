@@ -15,12 +15,11 @@ tags:
 examples:
   - Use china accounting review for this task
   - Help me apply china accounting review to my current project
-name_zh: "CHINA 会计评审"
-description_zh: >-
-  CHINA 会计评审：面向中文社会科学期刊的学术投稿与评审技能，围绕CHINA 会计评审提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国会计评论期刊定位"
+description_zh: "判断中文会计或财务稿件是否适合《中国会计评论》：该刊是北京大学等高校发起、依托北大光华管理学院的匿名审稿会计学术季刊，偏学术规范化的财务会计、资本市场会计、审计与披露研究，并提供定位、行文和投稿复核建议。"
 examples_zh:
-  - 使用CHINA 会计评审处理此任务
-  - 帮我将CHINA 会计评审应用到当前项目中
+  - "这篇资本市场会计实证稿适合投《中国会计评论》吗？"
+  - "按《中国会计评论》匿名审稿的偏好帮我调整论文框架"
 ---
 
 # 《中国会计评论》投稿（china-accounting-review）

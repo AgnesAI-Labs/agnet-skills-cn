@@ -15,12 +15,11 @@ tags:
 examples:
   - Use science of science and management of st for this task
   - Help me apply science of science and management of st to my current project
-name_zh: "科学科学与管理 ST"
-description_zh: >-
-  科学科学与管理 ST：面向中文社会科学期刊的学术投稿与评审技能，围绕科学科学与管理 ST提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学学与科学技术管理》选题定位"
+description_zh: "面向《科学学与科学技术管理》的中文投稿选题与定位工具，该刊由天津市科技发展战略研究院主办、1980年创刊。帮助判断科学学与科技管理稿件是否匹配，给出框架改写、摘要关键词体例、高频拒稿风险与改投方向。"
 examples_zh:
-  - 使用科学科学与管理 ST处理此任务
-  - 帮我将科学科学与管理 ST应用到当前项目中
+  - "这篇科技政策评估的稿子适不适合投《科学学与科学技术管理》？"
+  - "按《科学学与科学技术管理》的要求帮我检查摘要字数和关键词数量，并说说最可能被拒的理由"
 ---
 
 # 《科学学与科学技术管理》投稿（science-of-science-and-management-of-st）

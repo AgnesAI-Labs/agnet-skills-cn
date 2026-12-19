@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pods camera ready for this task
   - Help me apply pods camera ready to my current project
-name_zh: "PODS 终稿准备"
-description_zh: >-
-  PODS 终稿准备：面向PODS的学术投稿与评审技能，围绕PODS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODS 最终版准备"
+description_zh: "为录用的 ACM PODS 论文准备 PACMMOD PODS track 最终版：去匿名、套用 acmsmall 与 PACMMOD 期刊元数据（DOI、ORCID、CCS）、落实 shepherd 要求的修改且不夸大，发布并关联 arXiv 完整版 DOI，确认注册与报告。"
 examples_zh:
-  - 使用PODS 终稿准备处理此任务
-  - 帮我将PODS 终稿准备应用到当前项目中
+  - "PODS 论文录用了，帮我检查 PACMMOD 最终版的去匿名和元数据"
+  - "shepherd 要求加一段对比实验，PODS camera-ready 该怎么整合才不夸大？"
 ---
 
 # PODS Camera Ready

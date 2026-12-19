@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ajs submission for this task
   - Help me apply ajs submission to my current project
-name_zh: "AJS 投稿"
-description_zh: >-
-  AJS 投稿：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志投稿检查"
+description_zh: "在 Editorial Manager 上为 AJS 投稿做提交前检查，包括 30 美元投稿费（独立作者的博士生可免）、双盲用的单独封面页、约 150 词摘要、每张图必填的替代文本、AJS 自家体例和原创性声明。"
 examples_zh:
-  - 使用AJS 投稿处理此任务
-  - 帮我将AJS 投稿应用到当前项目中
+  - "明天投 AJS，帮我检查封面页是否单独上传、全文有没有泄露作者信息"
+  - "AJS 投稿费怎么减免，我的摘要和图的替代文本都齐了吗"
 ---
 
 # Submission Preflight (ajs-submission)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vldb workflow for this task
   - Help me apply vldb workflow to my current project
-name_zh: "VLDB 工作流程"
-description_zh: >-
-  VLDB 工作流程：面向VLDB的学术投稿与评审技能，围绕VLDB 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "VLDB 项目流程"
+description_zh: "在 PVLDB 滚动日历上规划 VLDB 项目：选月份策略、卷与会议对应及录用截止、为可能的 2.5 个月修订留预算、协调团队作者数量上限，并从每月 25 日摘要和 1 日全文的节奏倒排。"
 examples_zh:
-  - 使用VLDB 工作流程处理此任务
-  - 帮我将VLDB 工作流程应用到当前项目中
+  - "帮我挑一个能赶上 VLDB 2027 的 PVLDB 投稿月份并倒排计划"
+  - "团队多人要投 PVLDB，怎么协调每月的作者投稿上限和可能的修订窗口？"
 ---
 
 # VLDB Workflow

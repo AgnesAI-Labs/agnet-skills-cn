@@ -14,12 +14,11 @@ tags:
 examples:
   - Use expecon writing style for this task
   - Help me apply expecon writing style to my current project
-name_zh: "Expecon 写作风格"
-description_zh: >-
-  Expecon 写作风格：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学写作规范"
+description_zh: "打磨 ExpEcon 稿件的结构与叙述，让实验经济学读者能看清处理对照与核心结果：摘要明确处理对比，先讲清被试实际做了什么，过程部分集中呈现实验设计，不写成行为经济学随笔或理论论文。"
 examples_zh:
-  - 使用Expecon 写作风格处理此任务
-  - 帮我将Expecon 写作风格应用到当前项目中
+  - "我的 Experimental Economics 摘要只说了主题，怎么改成点明处理效应？"
+  - "审稿人说读起来像 JEBO 随笔，帮我把设计部分改写成实验方法论文"
 ---
 
 # Writing Style (expecon-writing-style)

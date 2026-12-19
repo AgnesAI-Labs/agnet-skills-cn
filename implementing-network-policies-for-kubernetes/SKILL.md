@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing network policies for kubernetes for this task
   - Help me apply implementing network policies for kubernetes to my current project
-name_zh: "实施网络政策 Kubernetes"
-description_zh: >-
-  实施网络政策 Kubernetes：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes 原生网络策略"
+description_zh: "编写可移植的上游 Kubernetes NetworkPolicy YAML，包含默认拒绝、放行 DNS 出站、命名空间和 Pod 选择器规则，在 Calico、Cilium 等任意合规 CNI 上都能生效。"
 examples_zh:
-  - 使用实施网络政策 Kubernetes处理此任务
-  - 帮我将实施网络政策 Kubernetes应用到当前项目中
+  - "写一套 Kubernetes NetworkPolicy，先默认拒绝所有流量，再只放行 DNS 和同命名空间访问"
+  - "限制 prod 命名空间的 Pod 只能访问数据库命名空间的 5432 端口，且不依赖厂商 CRD"
 ---
 # Implementing Network Policies for Kubernetes
 

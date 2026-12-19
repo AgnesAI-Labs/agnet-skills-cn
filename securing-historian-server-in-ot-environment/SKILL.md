@@ -16,12 +16,11 @@ tags:
 examples:
   - Use securing historian server in ot environment for this task
   - Help me apply securing historian server in ot environment to my current project
-name_zh: "加固 Historian 服务器 OT 环境"
-description_zh: >-
-  加固 Historian 服务器 OT 环境：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OT 历史数据库服务器加固"
+description_zh: "审计并加固 OT 环境中的过程历史数据库服务器（OSIsoft PI、Honeywell PHD、GE Proficy、AVEVA Historian）：按 Purdue 模型放置网络、控制接口访问、设计 DMZ 安全复制、防范 SQL 注入并保障过程数据完整性。"
 examples_zh:
-  - 使用加固 Historian 服务器 OT 环境处理此任务
-  - 帮我将加固 Historian 服务器 OT 环境应用到当前项目中
+  - "帮我审计这套 OSIsoft PI 历史服务器的网络位置和接口访问控制"
+  - "设计一个通过 DMZ 把历史数据安全复制到 IT 侧的架构，用数据二极管还是 PI-to-PI"
 ---
 
 # Securing Historian Server in OT Environment

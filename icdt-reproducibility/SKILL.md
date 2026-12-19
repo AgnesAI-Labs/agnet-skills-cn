@@ -15,11 +15,10 @@ examples:
   - Use icdt reproducibility for this task
   - Help me apply icdt reproducibility to my current project
 name_zh: "ICDT 可复现性"
-description_zh: >-
-  ICDT 可复现性：面向ICDT的学术投稿与评审技能，围绕ICDT 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在理论会议语境下提升 ICDT 论文的可验证性：证明完整自洽、精确陈述模型与假设、把每个结论对应到证明、确保上下界匹配、保持 LIPIcs 论文与 arXiv 完整版一致，并诚实区分已证明与猜想的内容。"
 examples_zh:
-  - 使用ICDT 可复现性处理此任务
-  - 帮我将ICDT 可复现性应用到当前项目中
+  - "帮我把 ICDT 论文里的每个定理和引理对应到附录中的完整证明"
+  - "我的 LIPIcs 版本和 arXiv 完整版的定理编号不一致，怎么对齐"
 ---
 
 # ICDT Reproducibility

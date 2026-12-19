@@ -15,12 +15,11 @@ tags:
 examples:
   - Use uist artifact evaluation for this task
   - Help me apply uist artifact evaluation to my current project
-name_zh: "UIST 制品评估"
-description_zh: >-
-  UIST 制品评估：面向UIST的学术投稿与评审技能，围绕UIST 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 产物评估"
+description_zh: "为 UIST 论文整理代码、工具包、硬件设计文件与数据集，先作为匿名评审证据证明系统真实存在，再做成便于他人复用的公开发布。UIST 没有正式的产物评审委员会，论文必须能独立成立，产物更多靠视频与文档自证。"
 examples_zh:
-  - 使用UIST 制品评估处理此任务
-  - 帮我将UIST 制品评估应用到当前项目中
+  - "帮我把 UIST 论文的工具包和硬件设计文件整理成匿名评审包，再准备公开版本"
+  - "UIST 没有 artifact badge，我该怎么打包代码和视频才能让审稿人相信系统真的能用？"
 ---
 
 # UIST Artifact Evaluation

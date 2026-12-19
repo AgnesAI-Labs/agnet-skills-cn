@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pldi artifact evaluation for this task
   - Help me apply pldi artifact evaluation to my current project
-name_zh: "PLDI 制品评估"
-description_zh: >-
-  PLDI 制品评估：面向PLDI的学术投稿与评审技能，围绕PLDI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PLDI 产物评估"
+description_zh: "为 PLDI 录用后产物评估打包材料：争取 Functional、Reusable、Available 徽章，在 Zenodo 归档带 DOI 的快照，用容器封装工具链与基准套件，并写一份评审在全新虚拟机里能照做的 README。"
 examples_zh:
-  - 使用PLDI 制品评估处理此任务
-  - 帮我将PLDI 制品评估应用到当前项目中
+  - "我的 PLDI 论文录用了，帮我打包可复现产物以争取三枚徽章"
+  - "帮我写 PLDI 产物的 README 和容器配置，确保评审在新 VM 里能跑通基准"
 ---
 
 # PLDI Artifact Evaluation

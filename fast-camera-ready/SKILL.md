@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fast camera ready for this task
   - Help me apply fast camera ready to my current project
-name_zh: "FAST 终稿准备"
-description_zh: >-
-  FAST 终稿准备：面向FAST的学术投稿与评审技能，围绕FAST 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAST 最终版准备"
+description_zh: "准备 FAST 录用论文的开放获取最终版：解除匿名、套用 USENIX 双栏模板与更宽松的页数、整合 shepherd 或修改轮要求的改动、固定 trace 与代码的永久可用性、附产物附录与 USENIX 徽章并赶上最终文件截止。"
 examples_zh:
-  - 使用FAST 终稿准备处理此任务
-  - 帮我将FAST 终稿准备应用到当前项目中
+  - "FAST 录用了，camera-ready 要改哪些格式和声明？"
+  - "FAST 最终版怎么把 artifact 徽章和附录加进去？"
 ---
 
 # FAST Camera Ready

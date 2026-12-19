@@ -15,12 +15,11 @@ tags:
 examples:
   - Use focs author response for this task
   - Help me apply focs author response to my current project
-name_zh: "FOCS 作者回复"
-description_zh: >-
-  FOCS 作者回复：面向FOCS的学术投稿与评审技能，围绕FOCS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FOCS 作者答复"
+description_zh: "应对 FOCS 没有审稿回复环节的投稿沟通：提交前在正文中预先消解质疑，处理少见的程序主席转达询问，并把被拒稿件有计划地改投秋季的下一轮理论会议。"
 examples_zh:
-  - 使用FOCS 作者回复处理此任务
-  - 帮我将FOCS 作者回复应用到当前项目中
+  - "FOCS 没有 rebuttal，我该怎么在提交前预先把审稿人质疑写进论文？"
+  - "FOCS 被拒了，帮我规划改成秋季投稿的修改清单"
 ---
 
 # FOCS Author Response

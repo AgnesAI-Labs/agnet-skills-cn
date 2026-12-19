@@ -14,12 +14,11 @@ tags:
 examples:
   - Use restat workflow for this task
   - Help me apply restat workflow to my current project
-name_zh: "Restat 工作流程"
-description_zh: >-
-  Restat 工作流程：面向Review of Economics and Statistics的学术投稿与评审技能，围绕Restat 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论项目流程"
+description_zh: "《经济学与统计学评论》（REStat）投稿的流程导航：依据稿件当前阶段推荐下一步使用的 restat-* 子技能，将选题定位、识别、文献定位、稳健性、复现包、图表、写作、投稿检查到审稿回复串起来。只负责路由，不替代专项技能。"
 examples_zh:
-  - 使用Restat 工作流程处理此任务
-  - 帮我将Restat 工作流程应用到当前项目中
+  - "准备投 REStat，帮我梳理从选题到审稿回复该用哪些 restat 子技能"
+  - "REStat 稿件写到一半，接下来该先做稳健性还是图表？"
 ---
 
 # REStat Workflow Router (restat-workflow)

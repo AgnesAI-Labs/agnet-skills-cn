@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ppopp reproducibility for this task
   - Help me apply ppopp reproducibility to my current project
-name_zh: "PPOPP 可复现性"
-description_zh: >-
-  PPOPP 可复现性：面向PPoPP的学术投稿与评审技能，围绕PPOPP 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 可复现性"
+description_zh: "让 PPoPP 的并行性能结果可复现：写清评估者复跑所需的硬件与拓扑、线程绑定与 NUMA 控制、随机种子与预热、编译器和驱动及参数来源，构建能在不同机器上还原扩展趋势和相对比较的环境。"
 examples_zh:
-  - 使用PPOPP 可复现性处理此任务
-  - 帮我将PPOPP 可复现性应用到当前项目中
+  - "帮我把 PPoPP 实验的硬件拓扑、线程绑定和编译参数写全以便复现"
+  - "审稿人问能不能在别的机器复现，怎么让我的扩展趋势更可复现？"
 ---
 
 # PPoPP Reproducibility

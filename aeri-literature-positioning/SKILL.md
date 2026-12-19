@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aeri literature positioning for this task
   - Help me apply aeri literature positioning to my current project
-name_zh: "AERI 文献定位"
-description_zh: >-
-  AERI 文献定位：面向AER Insights的学术投稿与评审技能，围绕AERI 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AER Insights 文献定位"
+description_zh: "帮《美国经济评论：洞察》（AER: Insights）短稿用一两段紧凑文字定位贡献：锁定最接近的已有结果，说明本文单一洞见新增、修正或推翻什么，避免写成长篇文献综述浪费字数预算。"
 examples_zh:
-  - 使用AERI 文献定位处理此任务
-  - 帮我将AERI 文献定位应用到当前项目中
+  - "审稿人说这个方法早有人用过，我该怎么在 AER Insights 里用两段话定位贡献？"
+  - "帮我把三页文献综述压缩成 AER Insights 需要的一段定位"
 ---
 
 # Literature Positioning — Compressed (aeri-literature-positioning)

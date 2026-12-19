@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx video java for this task
   - Help me apply telnyx video java to my current project
-name_zh: "Telnyx 视频 Java"
-description_zh: >-
-  Telnyx 视频 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 视频会议室（Java）"
+description_zh: "Java 项目集成 Telnyx Video，调用 SDK 创建和管理视频房间，用于搭建实时视频通话与多方会议功能。"
 examples_zh:
-  - 使用Telnyx 视频 Java处理此任务
-  - 帮我将Telnyx 视频 Java应用到当前项目中
+  - "Java 里怎么用 SDK 创建和管理 Telnyx 视频房间"
+  - "用 Java SDK 查询视频房间列表并删除旧房间"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

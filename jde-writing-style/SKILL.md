@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jde writing style for this task
   - Help me apply jde writing style to my current project
-name_zh: "JDE 写作风格"
-description_zh: >-
-  JDE 写作风格：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JDE 写作规范"
+description_zh: "润色 Journal of Development Economics 稿件，让发展问题、回答和政策意义对领域读者立得住：摘要写清发现与量级，引言把发展问题放在方法之前，并统一英美拼写。"
 examples_zh:
-  - 使用JDE 写作风格处理此任务
-  - 帮我将JDE 写作风格应用到当前项目中
+  - "帮我按 Journal of Development Economics 的风格重写引言，把发展问题和政策含义提到前面"
+  - "这篇 JDE 稿件的摘要只说了研究地点没说发现和幅度，帮我改一下"
 ---
 
 # Writing Style (jde-writing-style)

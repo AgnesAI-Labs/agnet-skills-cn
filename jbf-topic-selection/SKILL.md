@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbf topic selection for this task
   - Help me apply jbf topic selection to my current project
-name_zh: "JBF 选题定位"
-description_zh: >-
-  JBF 选题定位：面向Journal of Banking and Finance的学术投稿与评审技能，围绕JBF 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "银行与金融杂志选题定位"
+description_zh: "判断一篇实证或理论金融稿件是否落在 Journal of Banking & Finance 的范围内，重点考察银行、金融中介、金融机构、资本市场、投资、公司金融和金融监管等方向的贡献是否足够。"
 examples_zh:
-  - 使用JBF 选题定位处理此任务
-  - 帮我将JBF 选题定位应用到当前项目中
+  - "我这篇关于银行风险承担和监管的论文，投 Journal of Banking & Finance 还是 JFI 更合适？"
+  - "帮我评估一下这个金融中介选题够不够 Journal of Banking & Finance 的门槛"
 ---
 
 # Topic Selection (jbf-topic-selection)

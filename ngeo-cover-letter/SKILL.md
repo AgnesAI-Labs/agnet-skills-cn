@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ngeo cover letter for this task
   - Help me apply ngeo cover letter to my current project
-name_zh: "NGEO 投稿信"
-description_zh: >-
-  NGEO 投稿信：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO 投稿信提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》投稿信"
+description_zh: "撰写 Nature Geoscience 投稿信，向把关初筛的内稿编辑说明这项工作为何是广泛的、跨学科的地球系统推进，值得送外审。该刊没有预提交咨询渠道，投稿信要独立承担“为何值得看”的论证，并可协调建议或回避的审稿人；不修改稿件本身。"
 examples_zh:
-  - 使用NGEO 投稿信处理此任务
-  - 帮我将NGEO 投稿信应用到当前项目中
+  - "帮我写一封 Nature Geoscience 投稿信，说服编辑这项工作值得送审"
+  - "上一次没送审就被拒了，这次投稿信该怎么重新论证广泛兴趣？"
 ---
 
 # Nature Geoscience Cover Letter (ngeo-cover-letter)

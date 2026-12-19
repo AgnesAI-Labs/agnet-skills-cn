@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing network traffic for incidents for this task
   - Help me apply analyzing network traffic for incidents to my current project
-name_zh: "分析网络流量 Incidents"
-description_zh: >-
-  分析网络流量 Incidents：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "事件响应网络流量分析"
+description_zh: "分析网络抓包与流量数据以识别事件中的攻击者活动，包括 C2 通信、横向移动、数据外泄和漏洞利用尝试，运用 Wireshark、Zeek 与 NetFlow 技术；适用于 PCAP 调查、网络取证以及 C2 或外传流量的确认。"
 examples_zh:
-  - 使用分析网络流量 Incidents处理此任务
-  - 帮我将分析网络流量 Incidents应用到当前项目中
+  - "基于这份 PCAP 复盘事件，确认主机有没有 C2 回连和外泄流量"
+  - "用 Zeek 日志分析这次入侵中攻击者在内网横向移动的路径"
 ---
 
 # Analyzing Network Traffic for Incidents

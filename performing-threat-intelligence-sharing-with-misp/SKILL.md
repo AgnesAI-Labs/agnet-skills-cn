@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing threat intelligence sharing with misp for this task
   - Help me apply performing threat intelligence sharing with misp to my current project
-name_zh: "执行威胁情报共享 MISP"
-description_zh: >-
-  执行威胁情报共享 MISP：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "PyMISP 威胁情报共享"
+description_zh: "通过官方库 PyMISP 操作 MISP 实例：创建含 IP、域名、哈希、URL 等结构化 IOC 的事件，打上 MITRE ATT&CK 标签与 galaxy 簇，管理共享组和分发级别，并导出 STIX 2.1 格式情报。"
 examples_zh:
-  - 使用执行威胁情报共享 MISP处理此任务
-  - 帮我将执行威胁情报共享 MISP应用到当前项目中
+  - "用 PyMISP 把这几条 IOC 建成一个事件并加上 ATT&CK 标签"
+  - "把 MISP 里上周的威胁事件导出成 STIX 2.1 发给合作单位"
 ---
 # Performing Threat Intelligence Sharing with MISP
 

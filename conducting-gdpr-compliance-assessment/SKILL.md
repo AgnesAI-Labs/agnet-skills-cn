@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conducting gdpr compliance assessment for this task
   - Help me apply conducting gdpr compliance assessment to my current project
-name_zh: "开展 GDPR 合规评估"
-description_zh: >-
-  开展 GDPR 合规评估：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GDPR 合规评估"
+description_zh: "对照欧盟条例 2016/679 评估数据处理活动的 GDPR 合规性，覆盖第 30 条处理记录、合法性依据、数据主体权利、第 35 条数据保护影响评估、泄露通报、跨境传输保障和第 32 条技术组织措施。"
 examples_zh:
-  - 使用开展 GDPR 合规评估处理此任务
-  - 帮我将开展 GDPR 合规评估应用到当前项目中
+  - "按 GDPR 要求评估我们的客户数据处理流程，检查处理记录和合法性依据是否齐全"
+  - "准备监管机构审计，帮我们做一次 GDPR 合规差距评估并列出整改项"
 ---
 # Conducting GDPR Compliance Assessment
 

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing email headers for phishing investigation for this task
   - Help me apply analyzing email headers for phishing investigation to my current project
-name_zh: "分析邮件 Headers 钓鱼调查"
-description_zh: >-
-  分析邮件 Headers 钓鱼调查：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "邮件头钓鱼溯源分析"
+description_zh: "解析邮件的 Received 链、Return-Path、Message-ID 等头部字段，追溯钓鱼邮件的真实来源，并校验 SPF、DKIM 与 DMARC 对齐结果，确认或排除发件人伪造；适用于可疑邮件分诊、钓鱼事件调查和伪造核验。"
 examples_zh:
-  - 使用分析邮件 Headers 钓鱼调查处理此任务
-  - 帮我将分析邮件 Headers 钓鱼调查应用到当前项目中
+  - "收到一封冒充财务的钓鱼邮件，帮我分析原始邮件头找出真实发件源"
+  - "验证这封邮件的 SPF、DKIM、DMARC 结果，确认发件域名是不是被伪造了"
 ---
 
 # Analyzing Email Headers for Phishing Investigation

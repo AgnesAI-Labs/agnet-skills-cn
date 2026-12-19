@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cie policy implication for this task
   - Help me apply cie policy implication to my current project
-name_zh: "CIE 政策启示"
-description_zh: >-
-  CIE 政策启示：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 政策启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济政策含义"
+description_zh: "把《中国工业经济》文末的政策建议从「加强、完善、推进、深化」空话改成可操作建议：每条明确主体、作用节点、具体动作和对应本文哪条发现或异质性维度，并体现差异化施策。"
 examples_zh:
-  - 使用CIE 政策启示处理此任务
-  - 帮我将CIE 政策启示应用到当前项目中
+  - "文末政策建议全是加强完善推进，帮我根据实证结果和异质性改成可操作建议"
+  - "帮我写一段从融资约束异质性推导出的差异化政策建议，要具体到主体和环节"
 ---
 
 # 政策含义（cie-policy-implication）

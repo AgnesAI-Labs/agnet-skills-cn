@@ -16,11 +16,10 @@ examples:
   - Use imc related work for this task
   - Help me apply imc related work to my current project
 name_zh: "IMC 相关工作"
-description_zh: >-
-  IMC 相关工作：面向IMC的学术投稿与评审技能，围绕IMC 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 ACM IMC 稿件撰写或审查相关工作与定位，覆盖测量文献的各个赛道、相对既有数据集和观测点的增量论证、所依赖数据与工具的规范引用，以及区分 SIGCOMM/NSDI/PAM 工作并保持自引双盲。"
 examples_zh:
-  - 使用IMC 相关工作处理此任务
-  - 帮我将IMC 相关工作应用到当前项目中
+  - "帮我重写 IMC 论文的相关工作，突出相对已有测量数据集和观测点的增量"
+  - "IMC 审稿人说我不了解测量领域，相关工作该怎么覆盖 RIPE Atlas 和 CAIDA 这些基础工作？"
 ---
 
 # IMC Related Work

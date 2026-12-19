@@ -15,11 +15,10 @@ examples:
   - Use eacl supplementary for this task
   - Help me apply eacl supplementary to my current project
 name_zh: "EACL 补充材料"
-description_zh: >-
-  EACL 补充材料：面向EACL的学术投稿与评审技能，围绕EACL 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "规划 EACL 论文正文、必填 Limitations、附录和匿名补充压缩包的放置：确保决定录用的关键内容都在评审有义务阅读的正文页内，并用 8 页或 4 页正文预算撑起完整论证。"
 examples_zh:
-  - 使用EACL 补充材料处理此任务
-  - 帮我将EACL 补充材料应用到当前项目中
+  - "帮我把这篇 EACL 论文的内容分配到正文、Limitations 和附录，别把关键证据藏在审稿人不一定看的附录里"
+  - "我的实验细节太多，按 EACL 的补充材料规则哪些该留正文、哪些能放进匿名附录？"
 ---
 
 # EACL Supplementary Material

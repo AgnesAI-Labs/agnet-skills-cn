@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iccv submission for this task
   - Help me apply iccv submission to my current project
-name_zh: "ICCV 投稿"
-description_zh: >-
-  ICCV 投稿：面向ICCV的学术投稿与评审技能，围绕ICCV 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICCV 投稿检查"
+description_zh: "ICCV 三月初截稿前的投稿审查：OpenReview 注册与个人资料完整度、论文与补充材料同日单次上传、含参考文献的 8 页格式、每位作者 25 篇投稿上限、全员审稿登记、匿名与媒体禁运规则，以及直接拒稿的分诊。"
 examples_zh:
-  - 使用ICCV 投稿处理此任务
-  - 帮我将ICCV 投稿应用到当前项目中
+  - "帮我按 ICCV 的 8 页含参考文献要求检查排版，顺便确认 OpenReview 资料是否填全"
+  - "ICCV 的论文和补充材料同一天截稿，我上传前需要核对哪些检查项？"
 ---
 
 # ICCV Submission

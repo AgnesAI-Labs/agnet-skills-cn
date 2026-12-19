@@ -15,12 +15,11 @@ tags:
 examples:
   - Use crim research design for this task
   - Help me apply crim research design to my current project
-name_zh: "CRIM 研究设计"
-description_zh: >-
-  CRIM 研究设计：面向Criminology的学术投稿与评审技能，围绕CRIM 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "犯罪学研究设计"
+description_zh: "为 Criminology 稿件辩护研究设计：定量因果识别、纵向与生命历程设计、犯罪生涯与轨迹方法、地点导向与实验设计，或定性案例选择与过程追踪，并回应暗数、选择和混杂质疑。"
 examples_zh:
-  - 使用CRIM 研究设计处理此任务
-  - 帮我将CRIM 研究设计应用到当前项目中
+  - "审稿人质疑我的纵向犯罪生涯设计的因果推断，帮我重写研究设计"
+  - "帮我判断这个准实验设计在 Criminology 能回应对暗数和选择的质疑吗"
 ---
 
 # Research Design (crim-research-design)

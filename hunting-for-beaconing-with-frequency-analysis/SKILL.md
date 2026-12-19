@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for beaconing with frequency analysis for this task
   - Help me apply hunting for beaconing with frequency analysis to my current project
-name_zh: "排查信标通信 Frequency 分析"
-description_zh: >-
-  排查信标通信 Frequency 分析：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "C2 心跳周期频率分析狩猎"
+description_zh: "对网络流量应用统计频率分析、抖动计算和变异系数评分，识别失陷端点周期性回连的 C2 心跳（beaconing）模式，适合在代理、防火墙、Zeek 日志中排查定时外联。"
 examples_zh:
-  - 使用排查信标通信 Frequency 分析处理此任务
-  - 帮我将排查信标通信 Frequency 分析应用到当前项目中
+  - "用 Zeek conn.log 做频率分析，找出心跳间隔规律、抖动小的可疑外联"
+  - "用变异系数给这些代理日志打分，把周期回连 C2 的失陷主机挑出来"
 ---
 
 # Hunting for Beaconing with Frequency Analysis

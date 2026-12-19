@@ -16,11 +16,10 @@ examples:
   - Use issta topic selection for this task
   - Help me apply issta topic selection to my current project
 name_zh: "ISSTA 选题定位"
-description_zh: >-
-  ISSTA 选题定位：面向ISSTA的学术投稿与评审技能，围绕ISSTA 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "评估一个项目是否适合投 ISSTA，还是改投 ICSE、FSE、ASE、ICST、PLDI/CAV 或软件工程期刊：识别贡献是不是测试或分析技术、梳理评估形态，并在动笔前收紧论文定位。"
 examples_zh:
-  - 使用ISSTA 选题定位处理此任务
-  - 帮我将ISSTA 选题定位应用到当前项目中
+  - "我的静态分析工具论文投 ISSTA 还是 ASE 更合适？"
+  - "帮我判断这个软件测试方向的贡献够不够 ISSTA 的选题标准"
 ---
 
 # ISSTA Topic Selection

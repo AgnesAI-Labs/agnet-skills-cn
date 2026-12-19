@@ -15,12 +15,11 @@ tags:
 examples:
   - Use tar tables figures for this task
   - Help me apply tar tables figures to my current project
-name_zh: "TAR 表格与图表"
-description_zh: >-
-  TAR 表格与图表：面向THE Accounting Review的学术投稿与评审技能，围绕TAR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计评论图表制作"
+description_zh: "为《会计评论》（TAR）稿件制作和清理展示材料：描述统计表、相关系数表、回归表、事件研究与断点回归图、实验各单元均值以及解析模型展示，遵循芝加哥体例并控制页面预算，让图表不靠正文也能读懂。"
 examples_zh:
-  - 使用TAR 表格与图表处理此任务
-  - 帮我将TAR 表格与图表应用到当前项目中
+  - "帮我按 TAR 的芝加哥体例整理描述统计、相关性和主回归三张表"
+  - "审稿人说图表看不懂，帮我把这篇 TAR 稿件的 DiD 图和回归表做得自明"
 ---
 
 # Tables & Figures (tar-tables-figures)

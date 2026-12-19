@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing ioc enrichment automation for this task
   - Help me apply performing ioc enrichment automation to my current project
-name_zh: "执行 IOC 富化自动化"
-description_zh: >-
-  执行 IOC 富化自动化：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "IOC 富化自动化"
+description_zh: "编排 VirusTotal、AbuseIPDB、Shodan、MISP 等多源情报查询，对 IP、域名、URL 和文件哈希进行自动化富化，输出上下文化评分与处置建议，用于告警分诊和事件调查。"
 examples_zh:
-  - 使用执行 IOC 富化自动化处理此任务
-  - 帮我将执行 IOC 富化自动化应用到当前项目中
+  - "把这批告警里的 IP、域名和哈希自动跑一遍 VirusTotal、AbuseIPDB 和 Shodan 富化"
+  - "给我们的 SOAR 流程加一个 IOC 多源富化动作，输出处置建议"
 ---
 # Performing IOC Enrichment Automation
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use phg literature positioning for this task
   - Help me apply phg literature positioning to my current project
-name_zh: "PHG 文献定位"
-description_zh: >-
-  PHG 文献定位：面向Progress in Human Geography的学术投稿与评审技能，围绕PHG 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人文地理学进展文献定位"
+description_zh: "为《人文地理学进展》（PiHG）综述划定并进入一个庞大而有争议的文献领域：界定综述语料、阵营与争论，明确自己的介入位置，让文章读起来权威、公正且及时。"
 examples_zh:
-  - 使用PHG 文献定位处理此任务
-  - 帮我将PHG 文献定位应用到当前项目中
+  - "帮我界定 Progress in Human Geography 综述的文献范围、主要阵营和我的切入点"
+  - "审稿人可能会挑我漏掉的文献，帮我梳理这个领域的关键争论并定位我的综述"
 ---
 
 # Literature Positioning (phg-literature-positioning)

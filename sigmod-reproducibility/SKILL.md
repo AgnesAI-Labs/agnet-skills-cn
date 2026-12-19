@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmod reproducibility for this task
   - Help me apply sigmod reproducibility to my current project
-name_zh: "SIGMOD 可复现性"
-description_zh: >-
-  SIGMOD 可复现性：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 可复现性"
+description_zh: "夯实 SIGMOD 投稿的可复现叙事，满足 PACMMOD 对代码、数据、脚本与笔记本共享的期待，追踪从配置到图表的实验来源，披露数据集与负载、系统结果方差，并衔接后续 ARI 徽章。"
 examples_zh:
-  - 使用SIGMOD 可复现性处理此任务
-  - 帮我将SIGMOD 可复现性应用到当前项目中
+  - "SIGMOD 论文的代码数据怎么共享才符合 PACMMOD 期待？"
+  - "帮我整理从配置到图表的实验来源和系统结果方差"
 ---
 
 # SIGMOD Reproducibility

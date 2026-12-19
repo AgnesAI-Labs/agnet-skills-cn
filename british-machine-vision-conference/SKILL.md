@@ -16,12 +16,11 @@ tags:
 examples:
   - Use british machine vision conference for this task
   - Help me apply british machine vision conference to my current project
-name_zh: "英国机器视觉会议"
-description_zh: >-
-  英国机器视觉会议：面向计算机科学会议的学术投稿与评审技能，围绕英国机器视觉会议提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "BMVC 会议匹配"
+description_zh: "面向 British Machine Vision Conference 的投稿匹配指导，从计算机视觉会议定位、选题框架、方法证据门槛、投稿周期到审稿回复策略和桌拒风险做全面判断。"
 examples_zh:
-  - 使用英国机器视觉会议处理此任务
-  - 帮我将英国机器视觉会议应用到当前项目中
+  - "我这篇视觉识别论文投 BMVC 合适吗？"
+  - "帮我按 BMVC 的证据标准和 rebuttal 风格评估这篇 CV 稿件"
 ---
 
 # British Machine Vision Conference (BMVC)

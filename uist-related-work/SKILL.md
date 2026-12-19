@@ -15,12 +15,11 @@ tags:
 examples:
   - Use uist related work for this task
   - Help me apply uist related work to my current project
-name_zh: "UIST 相关工作"
-description_zh: >-
-  UIST 相关工作：面向UIST的学术投稿与评审技能，围绕UIST 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 相关工作"
+description_zh: "在 UIST 投稿中把相关工作写成新颖性证明而非文献清单：按能力差异组织，覆盖技术谱系、工具包渊源和审稿人熟悉的商业系统，用第三人称引用自己的工作，并通过 ACM DL 与 dblp 核实所引会议信息。"
 examples_zh:
-  - 使用UIST 相关工作处理此任务
-  - 帮我将UIST 相关工作应用到当前项目中
+  - "帮我按能力差异而不是论文列表重写 UIST 论文的相关工作"
+  - "UIST 审稿人可能就是我引用的系统作者，帮我检查有没有误述他们的系统"
 ---
 
 # UIST Related Work

@@ -16,11 +16,10 @@ examples:
   - Use cikm topic selection for this task
   - Help me apply cikm topic selection to my current project
 name_zh: "CIKM 选题定位"
-description_zh: >-
-  CIKM 选题定位：面向CIKM的学术投稿与评审技能，围绕CIKM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否适合 CIKM 这个横跨信息检索、数据挖掘与知识管理/数据库的三社区会议，比较 CIKM 与 SIGIR、KDD、WSDM、TheWebConf、SIGMOD/VLDB、ISWC 的差异，并在动笔前选择五条 track 之一。"
 examples_zh:
-  - 使用CIKM 选题定位处理此任务
-  - 帮我将CIKM 选题定位应用到当前项目中
+  - "我的工作同时涉及知识图谱和检索，帮我比较投 CIKM 还是 SIGIR、ISWC 更合适"
+  - "帮我判断这个项目适合 CIKM 的哪个 track，以及它的三社区交叉是不是优势"
 ---
 
 # CIKM Topic Selection

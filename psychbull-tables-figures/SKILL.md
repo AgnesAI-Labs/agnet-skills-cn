@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychbull tables figures for this task
   - Help me apply psychbull tables figures to my current project
-name_zh: "Psychbull 表格与图表"
-description_zh: >-
-  Psychbull 表格与图表：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报图表制作"
+description_zh: "为《心理学公报》（Psychological Bulletin）稿件制作标准图表：PRISMA 流程图、森林图、漏斗图与偏倚图、调节变量气泡图，以及符合 APA 第 7 版的 MARS 汇总表。技能负责图表设计，底层的效应量估计来自分析类技能。"
 examples_zh:
-  - 使用Psychbull 表格与图表处理此任务
-  - 帮我将Psychbull 表格与图表应用到当前项目中
+  - "帮我把这篇元分析画成规范的森林图和 PRISMA 流程图"
+  - "审稿人要求加调节变量气泡图和漏斗图，帮我按《心理学公报》的 APA 格式设计"
 ---
 
 # Tables & Figures (psychbull-tables-figures)

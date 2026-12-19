@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing active directory acl abuse for this task
   - Help me apply analyzing active directory acl abuse to my current project
-name_zh: "分析活动目录 ACL 滥用"
-description_zh: >-
-  分析活动目录 ACL 滥用：身份安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Active Directory ACL 滥用分析"
+description_zh: "用 ldap3 连接域控并查询对象的 nTSecurityDescriptor，将二进制安全描述符解析为 SDDL，识别对敏感对象授予 GenericAll、WriteDACL、WriteOwner、GenericWrite 等危险权限的非特权主体，从而发现 Active Directory 中的 ACL 滥用攻击路径。"
 examples_zh:
-  - 使用分析活动目录 ACL 滥用处理此任务
-  - 帮我将分析活动目录 ACL 滥用应用到当前项目中
+  - "用 ldap3 扫一遍域内 ACL，找出普通用户对敏感组有 WriteDACL 的对象"
+  - "解析域控的 nTSecurityDescriptor，列出给非管理员 GenericAll 权限的 ACE"
 ---
 
 

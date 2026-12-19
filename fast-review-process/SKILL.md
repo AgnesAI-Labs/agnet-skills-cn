@@ -16,11 +16,10 @@ examples:
   - Use fast review process for this task
   - Help me apply fast review process to my current project
 name_zh: "FAST 审稿流程"
-description_zh: >-
-  FAST 审稿流程：面向FAST的学术投稿与评审技能，围绕FAST 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "理解 USENIX FAST 的评审机制：双盲程序委员会评审加外部审稿人、作者答复期、Accept / Accept-with-shepherding / One-shot Revision / Reject 四种结果，以及 one-shot revision 与期刊 R&R、OSDI/ATC 处理方式的差异。"
 examples_zh:
-  - 使用FAST 审稿流程处理此任务
-  - 帮我将FAST 审稿流程应用到当前项目中
+  - "FAST 的 one-shot revision 和期刊 R&R 有什么不同？"
+  - "FAST 评审有哪几种结果，shepherd 阶段作者要做什么？"
 ---
 
 # FAST Review Process

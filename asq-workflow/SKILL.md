@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asq workflow for this task
   - Help me apply asq workflow to my current project
-name_zh: "ASQ 工作流程"
-description_zh: >-
-  ASQ 工作流程：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊投稿流程"
+description_zh: "Administrative Science Quarterly 稿件的流程导航，根据当前阶段（选题、理论、方法、写作、投稿、返修）指示应调用哪个 asq-* 子技能，不替代具体技能。"
 examples_zh:
-  - 使用ASQ 工作流程处理此任务
-  - 帮我将ASQ 工作流程应用到当前项目中
+  - "我刚开始准备 ASQ 投稿，应该先用哪个子技能？"
+  - "ASQ 稿件改到一半，帮我判断下一步该走哪个环节"
 ---
 
 # Administrative Science Quarterly Workflow (asq-workflow)

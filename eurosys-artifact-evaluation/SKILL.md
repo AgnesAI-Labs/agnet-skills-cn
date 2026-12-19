@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eurosys artifact evaluation for this task
   - Help me apply eurosys artifact evaluation to my current project
-name_zh: "Eurosys 制品评估"
-description_zh: >-
-  Eurosys 制品评估：面向EuroSys的学术投稿与评审技能，围绕Eurosys 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 产物评估"
+description_zh: "为 EuroSys 的 sysartifacts 产物评估做准备：选择 Available、Functional 或 Reproduced 徽章，安排录用后提交通知前后的时间，让产能在陌生硬件上构建并冲击 Gilles Muller 最佳产奖品。"
 examples_zh:
-  - 使用Eurosys 制品评估处理此任务
-  - 帮我将Eurosys 制品评估应用到当前项目中
+  - "EuroSys 论文录用了，sysartifacts 产物评估该怎么准备？"
+  - "我的系统想拿 EuroSys 最佳产奖品，评估包需要包含哪些东西？"
 ---
 
 # EuroSys Artifact Evaluation

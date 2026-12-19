@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice streaming python for this task
   - Help me apply telnyx voice streaming python to my current project
-name_zh: "Telnyx 语音流媒体 Python"
-description_zh: >-
-  Telnyx 语音流媒体 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音流媒体（Python）"
+description_zh: "用 Python SDK 订阅 Telnyx 通话实时音频流、把媒体分叉到外部目的地并实时转写，支撑实时语音分析和 AI 集成场景。"
 examples_zh:
-  - 使用Telnyx 语音流媒体 Python处理此任务
-  - 帮我将Telnyx 语音流媒体 Python应用到当前项目中
+  - "用 Python SDK 订阅实时通话音频流并转写"
+  - "Python 里怎么把音频分叉给外部 AI 服务"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

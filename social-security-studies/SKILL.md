@@ -15,12 +15,11 @@ tags:
 examples:
   - Use social security studies for this task
   - Help me apply social security studies to my current project
-name_zh: "社会安全研究"
-description_zh: >-
-  社会安全研究：面向中文社会科学期刊的学术投稿与评审技能，围绕社会安全研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会保障评论投稿定位"
+description_zh: "评估中文社科、经济或管理稿件是否契合《社会保障评论》，并按其偏好改写：聚焦养老、医保、长期护理、社保基金、社会救助、就业保障与共同富裕，方法可用微观调查、政策试点、精算或制度比较，同时列出高频拒稿风险与改投方向。"
 examples_zh:
-  - 使用社会安全研究处理此任务
-  - 帮我将社会安全研究应用到当前项目中
+  - "帮我看看这篇养老和医保的稿子适不适合投《社会保障评论》"
+  - "我这篇通用经管稿想改写成《社会保障评论》偏好的叙事，怎么改"
 ---
 
 # 《社会保障评论》投稿（social-security-studies）

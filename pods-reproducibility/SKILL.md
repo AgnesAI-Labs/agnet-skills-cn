@@ -15,11 +15,10 @@ examples:
   - Use pods reproducibility for this task
   - Help me apply pods reproducibility to my current project
 name_zh: "PODS 可复现性"
-description_zh: >-
-  PODS 可复现性：面向PODS的学术投稿与评审技能，围绕PODS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 ACM PODS 论文的可验证性：完整的结论到证明对照表、随投稿提交的自足证明附录（PODS 不允许外部附录）、正确陈述的假设、诚实的范围与开放问题、arXiv 完整版惯例，以及主张与证明实际所证内容的一致性。"
 examples_zh:
-  - 使用PODS 可复现性处理此任务
-  - 帮我将PODS 可复现性应用到当前项目中
+  - "PODS 不允许在线附录，帮我检查每个定理是否都在正文或附录里有完整证明"
+  - "我的摘要主张和证明实际证的结论不一致，怎么改才符合 PODS 要求？"
 ---
 
 # PODS Reproducibility

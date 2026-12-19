@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ceq mechanism for this task
   - Help me apply ceq mechanism to my current project
-name_zh: "CEQ 机制"
-description_zh: >-
-  CEQ 机制：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 机制提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊机制分析"
+description_zh: "针对《经济学(季刊)》稿件主效应可信但机制只是断言的情况，设计能够区分竞争渠道并给出可证伪证据的检验，而不是把中介回归显著当机制证明；适合识别策略确定之后。"
 examples_zh:
-  - 使用CEQ 机制处理此任务
-  - 帮我将CEQ 机制应用到当前项目中
+  - "主效应很干净但机制只是口头解释，帮我设计能区分竞争渠道的检验"
+  - "审稿人问怎么证明是 M 而不是 M'，按 CEQ 要求补机制证据"
 ---
 
 # 机制证据（ceq-mechanism）

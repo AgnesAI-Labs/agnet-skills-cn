@@ -14,12 +14,11 @@ tags:
 examples:
   - Use advmat methods for this task
   - Help me apply advmat methods to my current project
-name_zh: "Advmat 方法"
-description_zh: >-
-  Advmat 方法：面向Advanced Materials的学术投稿与评审技能，围绕Advmat 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料方法表征"
+description_zh: "判断 Advanced Materials 稿件证明结构—性能主张所需的表征与实验细节，决定哪些进实验部分、哪些放补充信息：坚持多种互补技术三角互证，检查对标、合成来源、批次间差异与统计是否充分。"
 examples_zh:
-  - 使用Advmat 方法处理此任务
-  - 帮我将Advmat 方法应用到当前项目中
+  - "我只用一张 XRD 证明物相，够不够 Advanced Materials 的要求？"
+  - "帮我梳理哪些表征数据放正文实验部分、哪些放 Supporting Information"
 ---
 
 # Advanced Materials Methods & Characterization (advmat-methods)

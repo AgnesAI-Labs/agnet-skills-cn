@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aerj workflow for this task
   - Help me apply aerj workflow to my current project
-name_zh: "AERJ 工作流程"
-description_zh: >-
-  AERJ 工作流程：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志项目流程"
+description_zh: "《美国教育研究杂志》（AERJ）投稿的总入口路由：先确认稿件的主导教育研究视角与全领域契合度，再按所处阶段分发到相应 aerj-* 子技能，负责调度而不负责起草。"
 examples_zh:
-  - 使用AERJ 工作流程处理此任务
-  - 帮我将AERJ 工作流程应用到当前项目中
+  - "我刚起笔写 AERJ 论文，帮我判断该走哪条流程和用哪些技能"
+  - "稿子在重修中，AERJ 流程里接下来该用哪个技能？"
 ---
 
 # AERJ Workflow Router (aerj-workflow)

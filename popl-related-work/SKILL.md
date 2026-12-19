@@ -16,11 +16,10 @@ examples:
   - Use popl related work for this task
   - Help me apply popl related work to my current project
 name_zh: "POPL 相关工作"
-description_zh: >-
-  POPL 相关工作：面向POPL的学术投稿与评审技能，围绕POPL 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "将 POPL 论文放进语义、类型系统与验证文献中定位：对最近的形式系统逐条写技术差异，覆盖 PACMPL 家族以及 LICS、CAV、CPP、TOPLAS 等邻近工作，用期刊形式引用 PACMPL 时代的论文，并在把经典工作归到 POPL 前用 dblp 核实。"
 examples_zh:
-  - 使用POPL 相关工作处理此任务
-  - 帮我将POPL 相关工作应用到当前项目中
+  - "帮我按 POPL 风格把相关工作改成逐条技术差异而不是文献浏览"
+  - "这篇 PACMPL 论文该按期刊还是会议引用？帮我用 dblp 核对"
 ---
 
 # POPL Related Work

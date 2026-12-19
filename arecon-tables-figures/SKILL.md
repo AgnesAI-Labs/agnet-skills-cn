@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arecon tables figures for this task
   - Help me apply arecon tables figures to my current project
-name_zh: "AREcon 表格与图表"
-description_zh: >-
-  AREcon 表格与图表：面向Annual Review of Economics的学术投稿与评审技能，围绕AREcon 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学年度评论图表制作"
+description_zh: "为《经济学年度评论》综述设计图表：汇总各研究谁发现了什么的汇总表、呈现分析框架的概念图，以及跨研究综合的元证据图表，不制作作者自己的回归结果表。"
 examples_zh:
-  - 使用AREcon 表格与图表处理此任务
-  - 帮我将AREcon 表格与图表应用到当前项目中
+  - "帮我为经济学年度评论综述设计一张 who-found-what 汇总表，按框架而不是年代排序"
+  - "我的经济学年度评论框架想画成一张概念图，该怎么画才能承载全文主干？"
 ---
 
 # Tables & Figures for a Review (arecon-tables-figures)

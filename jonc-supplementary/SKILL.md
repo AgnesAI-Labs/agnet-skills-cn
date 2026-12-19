@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jonc supplementary for this task
   - Help me apply jonc supplementary to my current project
-name_zh: "JONC 补充材料"
-description_zh: >-
-  JONC 补充材料：面向Journal on Communications的学术投稿与评审技能，围绕JONC 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报补充材料"
+description_zh: "在《通信学报》约 12000 字符篇幅下划分正文与附录/补充材料：用「决定性」标准判断关键推导、主实验和核心算法必须留正文，冗长证明、超参搜索、额外场景、演示视频等放附录或补充材料，并规范编号与引用。"
 examples_zh:
-  - 使用JONC 补充材料处理此任务
-  - 帮我将JONC 补充材料应用到当前项目中
+  - "我的《通信学报》稿件超篇幅了，帮我决定哪些证明和额外实验移到补充材料"
+  - "帮我给通信论文的补充材料写编号、引用和可获取性说明，别把关键结果移出正文"
 ---
 
 # 《通信学报》补充材料与正文/附录切分

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing ics asset discovery with claroty for this task
   - Help me apply performing ics asset discovery with claroty to my current project
-name_zh: "执行 ICS 资产发现 Claroty"
-description_zh: >-
-  执行 ICS 资产发现 Claroty：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Claroty ICS 资产发现"
+description_zh: "结合 Claroty xDome 的被动监控与 Claroty Edge 主动查询，跨 Purdue 模型各层级盘点 PLC、RTU、HMI 和网络基础设施，用于建立 IEC 62443 资产清单或梳理未文档化的 OT 环境。"
 examples_zh:
-  - 使用执行 ICS 资产发现 Claroty处理此任务
-  - 帮我将执行 ICS 资产发现 Claroty应用到当前项目中
+  - "用 Claroty xDome 对这片未登记的 OT 网络做一次资产发现和清点"
+  - "准备 IEC 62443 评估，帮我整理现有 ICS 资产清单并核对实际通信"
 ---
 
 # Performing ICS Asset Discovery with Claroty

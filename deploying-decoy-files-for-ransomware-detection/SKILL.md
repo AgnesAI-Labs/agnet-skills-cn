@@ -16,12 +16,11 @@ tags:
 examples:
   - Use deploying decoy files for ransomware detection for this task
   - Help me apply deploying decoy files for ransomware detection to my current project
-name_zh: "部署 DECOY 文件勒索软件检测"
-description_zh: >-
-  部署 DECOY 文件勒索软件检测：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件诱饵文件部署"
+description_zh: "在文件系统中策略性放置 canary 诱饵文件，通过文件完整性监控或系统级监听实时发现勒索软件的加密篡改并告警，用于文件服务器和高价值共享目录的早期预警。"
 examples_zh:
-  - 使用部署 DECOY 文件勒索软件检测处理此任务
-  - 帮我将部署 DECOY 文件勒索软件检测应用到当前项目中
+  - "帮我在财务和 HR 共享目录里布置诱饵文件并配置修改告警，提前发现勒索加密"
+  - "用 watchdog 写个监控脚本，一旦诱饵文件被改名或加密就立刻触发告警"
 ---
 
 # Deploying Decoy Files for Ransomware Detection

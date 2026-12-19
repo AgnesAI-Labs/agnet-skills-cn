@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amj literature positioning for this task
   - Help me apply amj literature positioning to my current project
-name_zh: "AMJ 文献定位"
-description_zh: >-
-  AMJ 文献定位：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊文献定位"
+description_zh: "让 AMJ 稿件前端真正介入相关理论对话并表明立场，避免只指出「没人研究过 X」的找缺口写法，梳理焦点领域的经典理论工作与争论中的关键学者。"
 examples_zh:
-  - 使用AMJ 文献定位处理此任务
-  - 帮我将AMJ 文献定位应用到当前项目中
+  - "我的导言只会写『尚无研究探讨 X』，帮我改写成加入理论争论的定位"
+  - "帮我找出这个 AMJ 选题该对话的经典理论文献和权威学者"
 ---
 
 # Literature Positioning (amj-literature-positioning)

@@ -16,11 +16,10 @@ examples:
   - Use aamas topic selection for this task
   - Help me apply aamas topic selection to my current project
 name_zh: "AAMAS 选题定位"
-description_zh: >-
-  AAMAS 选题定位：面向AAMAS的学术投稿与评审技能，围绕AAMAS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否真正适合 AAMAS：确认智能体本身是研究对象、说清交互原语（解概念、机制、协调、谈判），并与 AAAI、IJCAI、NeurIPS、ICML、EC 及 JAAMAS 期刊比较后再动笔。"
 examples_zh:
-  - 使用AAMAS 选题定位处理此任务
-  - 帮我将AAMAS 选题定位应用到当前项目中
+  - "我的研究算不算真正的多智能体工作，适不适合投 AAMAS？"
+  - "把单智能体方法套上多智能体术语能投 AAMAS 吗，还是应该改投 NeurIPS？"
 ---
 
 # AAMAS Topic Selection

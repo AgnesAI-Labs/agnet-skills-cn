@@ -14,12 +14,11 @@ tags:
 examples:
   - Use edbt writing style for this task
   - Help me apply edbt writing style to my current project
-name_zh: "EDBT 写作风格"
-description_zh: >-
-  EDBT 写作风格：面向EDBT的学术投稿与评审技能，围绕EDBT 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EDBT 写作规范"
+description_zh: "按数据库系统审稿人的阅读习惯修改 EDBT 论文：首页就亮出数据管理贡献、用文字把机制描述到可复现、让评估经得起怀疑、诚实界定范围，并在 OpenProceedings 模板下守住各稿件形态的页数纪律。"
 examples_zh:
-  - 使用EDBT 写作风格处理此任务
-  - 帮我将EDBT 写作风格应用到当前项目中
+  - "我的 EDBT 稿子读起来像泛泛的性能宣传，帮我改写成清晰的数据管理贡献"
+  - "帮我把 EDBT 论文的机制部分补到别人能照着复现的程度，同时不超页数"
 ---
 
 # EDBT Writing Style

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acr rebuttal for this task
   - Help me apply acr rebuttal to my current project
-name_zh: "ACR 审稿回复"
-description_zh: >-
-  ACR 审稿回复：面向Accounting Research的学术投稿与评审技能，围绕ACR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究审稿回复"
+description_zh: "收到《会计研究》外审意见或修改要求后，先修订正文再起草逐条回复信与匿名修改说明，重点应对度量构造、制度与准则准确性、因果识别和信息机制等审稿人常见质疑，并协调相互冲突的意见。"
 examples_zh:
-  - 使用ACR 审稿回复处理此任务
-  - 帮我将ACR 审稿回复应用到当前项目中
+  - "收到《会计研究》外审意见，帮我把三位审稿人的意见逐条整理成回复信"
+  - "两位审稿人对我的度量口径要求相反，回复信里该怎么处理？"
 ---
 
 # 外审回复 / R&R（acr-rebuttal）

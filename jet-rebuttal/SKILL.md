@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jet rebuttal for this task
   - Help me apply jet rebuttal to my current project
-name_zh: "JET 审稿回复"
-description_zh: >-
-  JET 审稿回复：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志审稿回复"
+description_zh: "《经济理论杂志》的修改重投回复信写作：逐条回应单盲审稿人对正确性、一般性和表述的意见，补交修正或加强的证明、反例，并标明 tex 源文件的修改位置。"
 examples_zh:
-  - 使用JET 审稿回复处理此任务
-  - 帮我将JET 审稿回复应用到当前项目中
+  - "JET 给了 R&R，审稿人指出证明有漏洞，帮我起草回复并组织补证"
+  - "帮我按严重程度给 JET 审稿意见排序，先处理正确性问题"
 ---
 
 # R&R Rebuttal (jet-rebuttal)

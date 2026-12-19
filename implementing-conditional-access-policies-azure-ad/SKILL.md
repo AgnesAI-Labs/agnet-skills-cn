@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing conditional access policies azure ad for this task
   - Help me apply implementing conditional access policies azure ad to my current project
-name_zh: "实施 Conditional 访问政策 Azure AD"
-description_zh: >-
-  实施 Conditional 访问政策 Azure AD：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Microsoft Entra 条件访问策略"
+description_zh: "设计并配置 Microsoft Entra ID（Azure AD）条件访问策略，按用户、设备合规性、登录风险和命名位置等信号决定访问，并设置会话控制，对齐 NIST SP 1800-35 零信任架构要求。"
 examples_zh:
-  - 使用实施 Conditional 访问政策 Azure AD处理此任务
-  - 帮我将实施 Conditional 访问政策 Azure AD应用到当前项目中
+  - "帮我在 Entra ID 里设计条件访问策略，要求非合规设备登录 MFA 才能访问邮箱"
+  - "按 NIST SP 1800-35 检查我们现有的 Azure AD 条件访问策略还缺哪些信号"
 ---
 # Implementing Conditional Access Policies in Azure AD
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ndss workflow for this task
   - Help me apply ndss workflow to my current project
-name_zh: "NDSS 工作流程"
-description_zh: >-
-  NDSS 工作流程：面向NDSS的学术投稿与评审技能，围绕NDSS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NDSS 投稿流程"
+description_zh: "规划 NDSS 投稿日历：在夏季和秋季两个周期之间选择，从 AoE 截止日倒推第一轮评审、早期拒稿、审稿回复、通知、最终版到首尔研讨会的日期，并安排安全四大之间的改投节奏。"
 examples_zh:
-  - 使用NDSS 工作流程处理此任务
-  - 帮我将NDSS 工作流程应用到当前项目中
+  - "我想投 NDSS 2027，夏季和秋季两个周期哪个更适合我的进度？"
+  - "帮我按 NDSS 的截止时间倒推实验完成、投稿和 rebuttal 的时间表"
 ---
 
 # NDSS Workflow

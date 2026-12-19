@@ -15,12 +15,11 @@ tags:
 examples:
   - Use interspeech review process for this task
   - Help me apply interspeech review process to my current project
-name_zh: "Interspeech 审稿流程"
-description_zh: >-
-  Interspeech 审稿流程：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 审稿流程"
+description_zh: "说明 INTERSPEECH 的评审机制：按科学领域分配审稿人、多位审稿人打分与领域主席 meta-review、rebuttal 能改变与不能改变的内容、口头与海报名额、ISCA 最佳学生论文评选，以及如何解读决定信。"
 examples_zh:
-  - 使用Interspeech 审稿流程处理此任务
-  - 帮我将Interspeech 审稿流程应用到当前项目中
+  - "INTERSPEECH 的 rebuttal 能影响最终录用吗，审稿流程是怎样的？"
+  - "帮我解读 INTERSPEECH 的审稿意见和决定信，判断下一届要不要再投"
 ---
 
 # INTERSPEECH Review Process

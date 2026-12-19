@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rss workflow for this task
   - Help me apply rss workflow to my current project
-name_zh: "RSS 工作流程"
-description_zh: >-
-  RSS 工作流程：面向RSS的学术投稿与评审技能，围绕RSS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RSS 项目流程"
+description_zh: "按真实日历整体规划 RSS（Robotics: Science and Systems）投稿：RSS 2027 两阶段时间表（12 月扩展摘要、2 月审稿回复与扩展章程、4 月终稿与录用、7 月会期），以及放在全年 ICRA/IROS/RSS/CoRL 截稿日程中的位置。"
 examples_zh:
-  - 使用RSS 工作流程处理此任务
-  - 帮我将RSS 工作流程应用到当前项目中
+  - "帮我按 RSS 2027 的日历倒排投稿计划"
+  - "今年在 ICRA、IROS 和 RSS 之间怎么排投稿节奏？"
 ---
 
 # RSS Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rss artifact evaluation for this task
   - Help me apply rss artifact evaluation to my current project
-name_zh: "RSS 制品评估"
-description_zh: >-
-  RSS 制品评估：面向RSS的学术投稿与评审技能，围绕RSS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RSS 产物评估"
+description_zh: "为 RSS（Robotics: Science and Systems）论文打包代码、训练策略、试验台账、硬件文档与视频等产物，先满足匿名评审阶段证据要求，再规划符合其免费开放获取会议文化的公开发布。"
 examples_zh:
-  - 使用RSS 制品评估处理此任务
-  - 帮我将RSS 制品评估应用到当前项目中
+  - "帮我整理 RSS 论文要公开的代码、策略权重和硬件文档清单"
+  - "RSS 没有 artifact badge 流程，评审阶段的匿名产物该怎么打包？"
 ---
 
 # RSS Artifact Evaluation

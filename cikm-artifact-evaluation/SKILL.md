@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cikm artifact evaluation for this task
   - Help me apply cikm artifact evaluation to my current project
-name_zh: "CIKM 制品评估"
-description_zh: >-
-  CIKM 制品评估：面向CIKM的学术投稿与评审技能，围绕CIKM 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CIKM 产物评估"
+description_zh: "面向 CIKM 论文规划代码、数据集、知识图谱、提示词和演示系统的制品形态，区分 research、applied、resource、demo 四条 track 的评估门槛，并指导把匿名评审制品转为可引用的公开发布。"
 examples_zh:
-  - 使用CIKM 制品评估处理此任务
-  - 帮我将CIKM 制品评估应用到当前项目中
+  - "我的 CIKM resource track 论文要怎么打包数据集和代码才满足复用与文档要求？"
+  - "帮我把这篇 CIKM 投稿的匿名代码仓库整理成录用后可公开引用的 artifact"
 ---
 
 # CIKM Artifact Evaluation

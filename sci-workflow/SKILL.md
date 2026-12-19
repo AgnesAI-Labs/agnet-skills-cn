@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci workflow for this task
   - Help me apply sci workflow to my current project
-name_zh: "SCI 工作流程"
-description_zh: >-
-  SCI 工作流程：面向Science的学术投稿与评审技能，围绕SCI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》项目流程"
+description_zh: "为 Science（AAAS）稿件做阶段路由：从意义检验、贡献框定、正文与图表、数据统计到审稿回复，判断当前该用哪个 sci-* 子技能。"
 examples_zh:
-  - 使用SCI 工作流程处理此任务
-  - 帮我将SCI 工作流程应用到当前项目中
+  - "我准备投 Science，现在到哪一步了，接下来该做什么？"
+  - "Science 一轮意见回来，帮我判断该用哪些子技能处理"
 ---
 
 # Science Workflow Router (sci-workflow)

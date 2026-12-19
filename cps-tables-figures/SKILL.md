@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cps tables figures for this task
   - Help me apply cps tables figures to my current project
-name_zh: "CPS 表格与图表"
-description_zh: >-
-  CPS 表格与图表：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究图表制作"
+description_zh: "为 CPS 稿件设计自变量、易读且符合 SAGE 体例的表格与图，使每个图表能独立承载跨案例或跨时间论证，并善用参考文献与图表不计入字数上限的空间。"
 examples_zh:
-  - 使用CPS 表格与图表处理此任务
-  - 帮我将CPS 表格与图表应用到当前项目中
+  - "帮我重画 CPS 论文的跨国趋势图，让图和标题能独立讲清结论"
+  - "审稿人说我的表读不懂，按 CPS 和 SAGE 的图表规范改一版"
 ---
 
 # Tables & Figures (cps-tables-figures)

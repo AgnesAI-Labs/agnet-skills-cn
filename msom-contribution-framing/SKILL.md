@@ -15,12 +15,11 @@ tags:
 examples:
   - Use msom contribution framing for this task
   - Help me apply msom contribution framing to my current project
-name_zh: "MSOM 贡献定位"
-description_zh: >-
-  MSOM 贡献定位：面向Manufacturing and Service Operations Management的学术投稿与评审技能，围绕MSOM 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MSOM 贡献凝练"
+description_zh: "把分析或实证结果提炼成 MSOM 稿件明确的操作管理贡献：说清管理启示、新的运营洞察，以及为何某个运营决策处在核心位置，并按 M&SOM 要求写出结构式摘要框架。"
 examples_zh:
-  - 使用MSOM 贡献定位处理此任务
-  - 帮我将MSOM 贡献定位应用到当前项目中
+  - "我证明了最优订购策略的结构，但说不清管理意义，帮我按 MSOM 要求写贡献和管理启示段"
+  - "Department Editor 说我的文章运营管理内核不清，帮我重新提炼贡献陈述和结构式摘要"
 ---
 
 # Contribution Framing (msom-contribution-framing)

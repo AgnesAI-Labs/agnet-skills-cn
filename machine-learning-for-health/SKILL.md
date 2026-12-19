@@ -15,12 +15,11 @@ tags:
 examples:
   - Use machine learning for health for this task
   - Help me apply machine learning for health to my current project
-name_zh: "机器学习健康"
-description_zh: >-
-  机器学习健康：面向计算机科学会议的学术投稿与评审技能，围绕机器学习健康提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ML4H 医疗机器学习选刊定位"
+description_zh: "评估医疗健康机器学习稿件是否适合 ML4H 会议，重点看临床预测、生物医学数据和部署评估，考察医学数据泄漏、混杂与部署风险的证据是否到位，并给出投稿周期、反驳姿态与桌拒风险提示。"
 examples_zh:
-  - 使用机器学习健康处理此任务
-  - 帮我将机器学习健康应用到当前项目中
+  - "我的临床预测模型论文适合投 ML4H 吗"
+  - "帮我按 ML4H 的评审口味检查这篇生物医学数据论文有没有泄漏和混杂问题"
 ---
 
 # Machine Learning for Health (ML4H)

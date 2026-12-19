@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uist submission for this task
   - Help me apply uist submission to my current project
-name_zh: "UIST 投稿"
-description_zh: >-
-  UIST 投稿：面向UIST的学术投稿与评审技能，围绕UIST 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 投稿检查"
+description_zh: "在 PCS 上传前做 UIST 终检：摘要与论文两段截止时间、双栏 10 页或 5 页的页数限制及桌拒执行、匿名 acmart 选项、视频图与补充材料上传、与已有工作的重叠规则，以及截稿周的执行顺序。"
 examples_zh:
-  - 使用UIST 投稿处理此任务
-  - 帮我将UIST 投稿应用到当前项目中
+  - "UIST 截稿前帮我核对摘要、页数限制和匿名 acmart 选项"
+  - "既有论文和 UIST 稿件有重叠，这个 prior-work overlap 规则怎么算？"
 ---
 
 # UIST Submission

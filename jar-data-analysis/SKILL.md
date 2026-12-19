@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jar data analysis for this task
   - Help me apply jar data analysis to my current project
-name_zh: "JAR 数据分析"
-description_zh: >-
-  JAR 数据分析：面向Journal of Accounting Research的学术投稿与评审技能，围绕JAR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计研究杂志》数据分析"
+description_zh: "执行并报告《会计研究杂志》（JAR）稿件的实证档案分析：标准误聚类、内生性处理、构念测量和审稿人期待的稳健性检验，并整理 JAR 要求的可复现代码与数据包。"
 examples_zh:
-  - 使用JAR 数据分析处理此任务
-  - 帮我将JAR 数据分析应用到当前项目中
+  - "帮我按 JAR 规范处理面板数据的标准误聚类，并补上审稿人要的稳健性检验"
+  - "这篇 JAR 稿件需要提交数据与代码包，帮我整理成可复现的版本"
 ---
 
 # Data Analysis & Robustness (jar-data-analysis)

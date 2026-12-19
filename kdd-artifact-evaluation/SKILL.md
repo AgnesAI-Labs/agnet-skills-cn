@@ -15,12 +15,11 @@ tags:
 examples:
   - Use kdd artifact evaluation for this task
   - Help me apply kdd artifact evaluation to my current project
-name_zh: "KDD 制品评估"
-description_zh: >-
-  KDD 制品评估：面向KDD的学术投稿与评审技能，围绕KDD 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "KDD 产物评估"
+description_zh: "在 KDD 投稿组装阶段规划匿名代码仓库、配置、数据加载器和部署证据，应对反驳阶段禁止超链接、评审只能访问论文内所引仓库的约束，并衔接录用后的正式发布。"
 examples_zh:
-  - 使用KDD 制品评估处理此任务
-  - 帮我将KDD 制品评估应用到当前项目中
+  - "帮我为 KDD 投稿搭一个能通过产物审查的匿名代码仓库"
+  - "KDD 反驳阶段不能放链接，我该往论文引用的仓库放哪些实验和部署证据"
 ---
 
 # KDD Artifact Evaluation

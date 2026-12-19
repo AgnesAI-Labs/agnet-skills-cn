@@ -14,12 +14,11 @@ tags:
 examples:
   - Use one earth for this task
   - Help me apply one earth to my current project
-name_zh: "ONE EARTH 技能"
-description_zh: >-
-  ONE EARTH 技能：面向英文学术期刊的学术投稿与评审技能，围绕ONE EARTH 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "同一地球期刊匹配"
+description_zh: "可持续性科学稿件投 Cell Press 的 One Earth 是否合适？该刊关注自然系统、社会系统与应用干预的交汇，偏好解决方案导向、跨学科综合并指向可持续转型的研究。技能检查期刊匹配、大胆框定、方法与证据门槛、写作风格，并提示初筛风险。"
 examples_zh:
-  - 使用ONE EARTH 技能处理此任务
-  - 帮我将ONE EARTH 技能应用到当前项目中
+  - "我的气候适应政策研究适合投 One Earth 还是 Nature Sustainability？"
+  - "按 One Earth 的解决方案导向标准，帮我评估稿件的跨学科贡献"
 ---
 
 # One Earth (one-earth)

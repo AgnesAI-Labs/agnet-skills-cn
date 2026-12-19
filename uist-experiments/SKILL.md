@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uist experiments for this task
   - Help me apply uist experiments to my current project
-name_zh: "UIST 实验"
-description_zh: >-
-  UIST 实验：面向UIST的学术投稿与评审技能，围绕UIST 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 实验设计"
+description_zh: "为 UIST 论文选择与系统主张相匹配的评估方式：技术基准、受控对比、可用性走查、专家访谈或演示应用各有适用场景。技能会检查评估是否真正测了论文的主张，避免与贡献脱节的仪式性用户研究。"
 examples_zh:
-  - 使用UIST 实验处理此任务
-  - 帮我将UIST 实验应用到当前项目中
+  - "我的 UIST 论文是工具包，该做用户研究还是技术基准测试？"
+  - "审稿人说我的 UIST 实验只是凑数的 SUS 问卷，帮我重新设计匹配系统主张的评估"
 ---
 
 # UIST Experiments

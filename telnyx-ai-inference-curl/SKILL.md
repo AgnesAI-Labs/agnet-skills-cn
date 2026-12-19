@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai inference curl for this task
   - Help me apply telnyx ai inference curl to my current project
-name_zh: "Telnyx AI 推理 cURL"
-description_zh: >-
-  Telnyx AI 推理 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 推理与通话洞察（cURL）"
+description_zh: "用 curl 调用 Telnyx 的 LLM 推理与嵌入接口，并访问 AI 分析能力生成通话洞察和摘要。"
 examples_zh:
-  - 使用Telnyx AI 推理 cURL处理此任务
-  - 帮我将Telnyx AI 推理 cURL应用到当前项目中
+  - "用 curl 调 Telnyx 的 LLM 推理接口生成一段摘要"
+  - "用 curl 获取某通电话的 AI 洞察结果"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

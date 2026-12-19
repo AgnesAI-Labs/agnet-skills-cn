@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee acm international symposium on microarchitecture for this task
   - Help me apply ieee acm international symposium on microarchitecture to my current project
-name_zh: "IEEE ACM 国际研讨会 Microarchitecture"
-description_zh: >-
-  IEEE ACM 国际研讨会 Microarchitecture：面向计算机科学会议的学术投稿与评审技能，围绕IEEE ACM 国际研讨会 Microarchitecture提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MICRO 投稿适配"
+description_zh: "评估微体系结构论文是否契合 IEEE/ACM 国际微体系结构研讨会（MICRO），面向处理器、加速器、存储层次与软硬件接口，检查选题定位、方法学与基线及工作负载刻画证据、周期核查和直接拒稿风险。"
 examples_zh:
-  - 使用IEEE ACM 国际研讨会 Microarchitecture处理此任务
-  - 帮我将IEEE ACM 国际研讨会 Microarchitecture应用到当前项目中
+  - "我的加速器架构论文投 MICRO 还是 ISCA 更合适？"
+  - "按 MICRO 的要求检查我的工作负载刻画和基线设计够不够"
 ---
 
 # IEEE/ACM International Symposium on Microarchitecture (MICRO)

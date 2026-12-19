@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieee transactions on robotics for this task
   - Help me apply ieee transactions on robotics to my current project
-name_zh: "IEEE 汇刊机器人"
-description_zh: >-
-  IEEE 汇刊机器人：面向工程与技术期刊的学术投稿与评审技能，围绕IEEE 汇刊机器人提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE T-RO 期刊匹配"
+description_zh: "判断机器人论文是否适合投 IEEE 机器人学汇刊（T-RO），要求完整且经严格验证的贡献，在真实机器人或高保真仿真上给出定量实验，并帮助区分 T-RO 与 IJRR 的定位。"
 examples_zh:
-  - 使用IEEE 汇刊机器人处理此任务
-  - 帮我将IEEE 汇刊机器人应用到当前项目中
+  - "我的操作规划论文适合投 IEEE T-RO 还是 IJRR？"
+  - "按 T-RO 的要求检查这篇机器人论文的真机实验和自洽性"
 ---
 
 # IEEE Transactions on Robotics (ieee-transactions-on-robotics)

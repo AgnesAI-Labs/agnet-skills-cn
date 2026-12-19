@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx messaging profiles java for this task
   - Help me apply telnyx messaging profiles java to my current project
-name_zh: "Telnyx 消息配置 Java"
-description_zh: >-
-  Telnyx 消息配置 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 消息配置文件（Java）"
+description_zh: "Telnyx Java SDK 示例，创建和管理消息配置文件，配置号码池、粘性发送（sticky sender）、地理位置匹配（geomatch）和短代码，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
-  - 使用Telnyx 消息配置 Java处理此任务
-  - 帮我将Telnyx 消息配置 Java应用到当前项目中
+  - "用 Java SDK 新建一个消息配置文件，配置号码池、粘性发送和地理位置匹配"
+  - "用 Java SDK，给高量短信活动配置带短代码的 messaging profile 并绑定号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

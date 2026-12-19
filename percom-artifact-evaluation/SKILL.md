@@ -15,12 +15,11 @@ tags:
 examples:
   - Use percom artifact evaluation for this task
   - Help me apply percom artifact evaluation to my current project
-name_zh: "Percom 制品评估"
-description_zh: >-
-  Percom 制品评估：面向PerCom的学术投稿与评审技能，围绕Percom 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 产物评估"
+description_zh: "打包 IEEE PerCom 的传感产物与数据集用于复现和徽章申请：按 IEEE Open Research Objects / Results Reproduced 要求准备 IEEE DataPort 或 Zenodo 存档，处理人类被试传感数据的去标识化、跨被试复现与可复现程度说明。"
 examples_zh:
-  - 使用Percom 制品评估处理此任务
-  - 帮我将Percom 制品评估应用到当前项目中
+  - "帮我把 PerCom 论文的穿戴传感数据集去标识化并打包到 Zenodo"
+  - "IEEE PerCom 有没有复现徽章，我的数据集要怎样整理才符合评估要求"
 ---
 
 # PerCom Artifact Evaluation

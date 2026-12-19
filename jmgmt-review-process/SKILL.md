@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmgmt review process for this task
   - Help me apply jmgmt review process to my current project
-name_zh: "JMGMT 审稿流程"
-description_zh: >-
-  JMGMT 审稿流程：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志审稿流程"
+description_zh: "了解《管理学杂志》（Journal of Management，JOM）的编辑与匿名评审机制：初审筛选、注重发展的返修文化、审稿专题（Review Issue）通道以及决定信该怎么解读，帮助作者在投稿前建立合理预期和修订姿态。"
 examples_zh:
-  - 使用JMGMT 审稿流程处理此任务
-  - 帮我将JMGMT 审稿流程应用到当前项目中
+  - "JOM 的返修文化是怎样的，一轮大修大概要多久？"
+  - "收到 JOM 的决定信，帮我判断这是大修还是小修、下一步该怎么准备"
 ---
 
 # Understanding the Review Process (jmgmt-review-process)

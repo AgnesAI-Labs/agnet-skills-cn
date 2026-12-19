@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jet tables figures for this task
   - Help me apply jet tables figures to my current project
-name_zh: "JET 表格与图表"
-description_zh: >-
-  JET 表格与图表：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志图表规范"
+description_zh: "《经济理论杂志》论文的图表以示意性理论图为主：最优反应与相位图、格图、博弈时序树、机制流程图和少量辅助说明理论的小数值表，符号与正文一致并输出矢量图。"
 examples_zh:
-  - 使用JET 表格与图表处理此任务
-  - 帮我将JET 表格与图表应用到当前项目中
+  - "帮我为 JET 论文画一张机制流程示意图并统一符号"
+  - "这个博弈的扩展式树图该用什么样的图表规范，帮我按 JET 要求整理"
 ---
 
 # Exhibits: Tables & Figures (jet-tables-figures)

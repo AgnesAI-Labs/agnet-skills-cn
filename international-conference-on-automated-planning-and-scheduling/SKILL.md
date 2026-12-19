@@ -17,12 +17,11 @@ tags:
 examples:
   - Use international conference on automated planning and scheduling for this task
   - Help me apply international conference on automated planning and scheduling to my current project
-name_zh: "国际会议自动化规划 Scheduling"
-description_zh: >-
-  国际会议自动化规划 Scheduling：面向计算机科学会议的学术投稿与评审技能，围绕国际会议自动化规划 Scheduling提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICAPS 规划与调度会议匹配"
+description_zh: "判断自动规划、调度、搜索、时序推理和决策过程论文是否适合投 ICAPS：要求形式化问题结构与实证或理论规划器证据，并给出会议定位、周期核查和直接拒稿风险判断。"
 examples_zh:
-  - 使用国际会议自动化规划 Scheduling处理此任务
-  - 帮我将国际会议自动化规划 Scheduling应用到当前项目中
+  - "我的时序规划算法论文适合投 ICAPS 吗？"
+  - "按 ICAPS 的标准帮我评估这篇调度求解器的形式化贡献和实验证据"
 ---
 
 # International Conference on Automated Planning and Scheduling (ICAPS)

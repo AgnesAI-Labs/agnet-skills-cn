@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbf review process for this task
   - Help me apply jbf review process to my current project
-name_zh: "JBF 审稿流程"
-description_zh: >-
-  JBF 审稿流程：面向Journal of Banking and Finance的学术投稿与评审技能，围绕JBF 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《银行与金融杂志》审稿流程"
+description_zh: "解读《银行与金融杂志》（JBF）的编辑流程：初筛、双盲审稿、350 美元投稿费在审稿回报中的作用，以及投稿到决定之间会经历什么；收到修改决定后可配合审稿回复技能使用。"
 examples_zh:
-  - 使用JBF 审稿流程处理此任务
-  - 帮我将JBF 审稿流程应用到当前项目中
+  - "投 JBF 之前，帮我说明初筛、双盲审稿和投稿费机制是怎么运作的"
+  - "我刚在 Editorial Manager 提交 JBF，帮我解释状态变化和 350 美元费用的用途"
 ---
 
 # Review Process (jbf-review-process)

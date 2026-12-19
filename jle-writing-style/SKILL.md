@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jle writing style for this task
   - Help me apply jle writing style to my current project
-name_zh: "JLE 写作风格"
-description_zh: >-
-  JLE 写作风格：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志写作规范"
+description_zh: "以芝加哥大学出版社体例和作者-年份引用打磨 JLE 稿件：让法律制度和研究设计在前言中尽早交代，摘要写明规则的核心效应与不确定性，兼顾法学与经济学读者。"
 examples_zh:
-  - 使用JLE 写作风格处理此任务
-  - 帮我将JLE 写作风格应用到当前项目中
+  - "帮我重写 JLE 引言，把法律问题和效应提到前面而不是埋在制度背景里"
+  - "我的 JLE 摘要没写清效应大小和标准误，帮我按芝大风格改写"
 ---
 
 # Writing Style (jle-writing-style)

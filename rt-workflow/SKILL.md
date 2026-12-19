@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rt workflow for this task
   - Help me apply rt workflow to my current project
-name_zh: "RT 工作流程"
-description_zh: >-
-  RT 工作流程：面向Research Toolkit的学术投稿与评审技能，围绕RT 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "跨期刊投稿流程"
+description_zh: "串联跨期刊的稿件推进阶段：选定目标期刊、执行实证分析、投稿准备度检查、模拟审稿、回复审稿人，直到复现包整理，指出下一步该用哪个跨刊工具技能。"
 examples_zh:
-  - 使用RT 工作流程处理此任务
-  - 帮我将RT 工作流程应用到当前项目中
+  - "我有一份稿子想从选刊一路做到投稿，帮我排一下全流程"
+  - "被拒之后不知道下一步该干嘛，帮我梳理跨期刊的推进顺序"
 ---
 
 # Cross-Journal Workflow Router (rt-workflow)

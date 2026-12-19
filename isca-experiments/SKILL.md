@@ -14,12 +14,11 @@ tags:
 examples:
   - Use isca experiments for this task
   - Help me apply isca experiments to my current project
-name_zh: "ISCA 实验"
-description_zh: >-
-  ISCA 实验：面向ISCA的学术投稿与评审技能，围绕ISCA 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISCA 实验设计"
+description_zh: "审查或搭建 ISCA 的体系结构评估：让仿真器保真度匹配论文结论，规范 gem5 类配置与采样方案，挑选能代表主张的工作负载套件，公平调优基线，并把架构效应与建模假象区分开来。"
 examples_zh:
-  - 使用ISCA 实验处理此任务
-  - 帮我将ISCA 实验应用到当前项目中
+  - "帮我审查 ISCA 论文的 gem5 配置和采样方法，看看能不能支撑结论"
+  - "审稿人质疑基线调参不公平，帮我按 ISCA 实验要求重新设计基线对比"
 ---
 
 # ISCA Experiments

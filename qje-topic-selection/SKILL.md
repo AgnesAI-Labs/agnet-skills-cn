@@ -15,12 +15,11 @@ tags:
 examples:
   - Use qje topic selection for this task
   - Help me apply qje topic selection to my current project
-name_zh: "QJE 选题定位"
-description_zh: >-
-  QJE 选题定位：面向Quarterly Journal of Economics的学术投稿与评审技能，围绕QJE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QJE 经济学季刊选题定位"
+description_zh: "评估研究问题是否达到《经济学季刊》（QJE）的选题标准：核查问题的重要性、是否具备“大想法”以及结论对广义读者的普适性，并帮助收窄或重塑研究问题。只做选题范围与匹配诊断，不涉及具体实证设计。"
 examples_zh:
-  - 使用QJE 选题定位处理此任务
-  - 帮我将QJE 选题定位应用到当前项目中
+  - "帮我看这个研究问题够不够 QJE 的“大想法”标准，还是只适合领域期刊"
+  - "我有一组数据但讲不出广泛启示，帮我重新框定成 QJE 题目"
 ---
 
 # Topic Selection & Fit (qje-topic-selection)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amann submission for this task
   - Help me apply amann submission to my current project
-name_zh: "AMANN 投稿"
-description_zh: >-
-  AMANN 投稿：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴投稿检查"
+description_zh: "在 Manuscript Central 上为管理学会年鉴的提案或受邀完整综述做提交前检查，涵盖路线选择、截止日期、格式、简历与匿名要求，确认门户所需文件。"
 examples_zh:
-  - 使用AMANN 投稿处理此任务
-  - 帮我将AMANN 投稿应用到当前项目中
+  - "快到 Annals 提案截止了，帮我检查上传到 Manuscript Central 的文件是否齐全"
+  - "提案通过后要交完整综述，帮我核对这次投稿的格式和匿名要求"
 ---
 
 # Submission Preflight (amann-submission)

@@ -16,11 +16,10 @@ examples:
   - Use osdi related work for this task
   - Help me apply osdi related work to my current project
 name_zh: "OSDI 相关工作"
-description_zh: >-
-  OSDI 相关工作：面向OSDI的学术投稿与评审技能，围绕OSDI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 OSDI 稿件做相关工作定位：区分 OSDI/SOSP/NSDI/FAST/EuroSys/ATC 等系统会议的文献脉络，用 USENIX 开放论文和 dblp 核实出处，并在遵守改名系统匿名规则下引用自己的前期工作。"
 examples_zh:
-  - 使用OSDI 相关工作处理此任务
-  - 帮我将OSDI 相关工作应用到当前项目中
+  - "帮我把 OSDI 的相关工作改写成与每个相近系统对照的差异清单"
+  - "检查我 OSDI 论文里的会议出处是否准确，以及自引会不会破坏匿名"
 ---
 
 # OSDI Related Work

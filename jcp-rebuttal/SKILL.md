@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcp rebuttal for this task
   - Help me apply jcp rebuttal to my current project
-name_zh: "JCP 审稿回复"
-description_zh: >-
-  JCP 审稿回复：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志审稿回复"
+description_zh: "起草 Journal of Consumer Psychology 返修阶段的回复信与修改方案：把审稿人对过程的质疑转化成新研究，逐条答复并证明机制已被钉实；解读决定信和评估可行性请先用 jcp-review-process。"
 examples_zh:
-  - 使用JCP 审稿回复处理此任务
-  - 帮我将JCP 审稿回复应用到当前项目中
+  - "JCP 大修要求补一个机制实验，帮我把它落成具体设计并写进回复信"
+  - "两位 JCP 审稿人的意见有冲突，帮我起草一份既不伤和气又能守住立场的答复"
 ---
 
 # Rebuttal Strategy (jcp-rebuttal)

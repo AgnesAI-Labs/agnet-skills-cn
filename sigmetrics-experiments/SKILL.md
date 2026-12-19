@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmetrics experiments for this task
   - Help me apply sigmetrics experiments to my current project
-name_zh: "Sigmetrics 实验"
-description_zh: >-
-  Sigmetrics 实验：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 实验设计"
+description_zh: "设计或审查 ACM SIGMETRICS 评估，涵盖定理加数值验证的严谨性、建模假设的陈述与检验、解析与仿真一致、真实负载与轨迹、公平调参基线、随机系统置信区间及测量来源。"
 examples_zh:
-  - 使用Sigmetrics 实验处理此任务
-  - 帮我将Sigmetrics 实验应用到当前项目中
+  - "帮我审查这篇 SIGMETRICS 论文的解析模型和仿真一致性"
+  - "审稿人要求置信区间，按 SIGMETRICS 标准补随机系统统计"
 ---
 
 # SIGMETRICS Experiments

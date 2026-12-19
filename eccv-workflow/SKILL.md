@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eccv workflow for this task
   - Help me apply eccv workflow to my current project
-name_zh: "ECCV 工作流程"
-description_zh: >-
-  ECCV 工作流程：面向ECCV的学术投稿与评审技能，围绕ECCV 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECCV 项目流程"
+description_zh: "从项目角度管理 ECCV 投稿：偶数年 2 月注册到 9 月会议的日程、从 ECCV 视角看 CVPR 与 ICCV 的改投三角、2026 周期当前进度，以及从 3 月截稿倒排 2028 年投稿计划。"
 examples_zh:
-  - 使用ECCV 工作流程处理此任务
-  - 帮我将ECCV 工作流程应用到当前项目中
+  - "帮我从 ECCV 3 月截稿倒排一份 2028 年的投稿时间表"
+  - "如果这次 ECCV 来不及，按 ECCV 的日程改投 CVPR 或 ICCV 分别要等多久？"
 ---
 
 # ECCV Workflow

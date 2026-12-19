@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jama psychiatry for this task
   - Help me apply jama psychiatry to my current project
-name_zh: "JAMA 精神"
-description_zh: >-
-  JAMA 精神：面向临床医学期刊的学术投稿与评审技能，围绕JAMA 精神提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 精神病学期刊匹配"
+description_zh: "评估临床精神病学与心理健康研究是否适合投向 JAMA Psychiatry，涵盖栏目定位、精神科试验与观察性/神经影像证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
-  - 使用JAMA 精神处理此任务
-  - 帮我将JAMA 精神应用到当前项目中
+  - "我的心理治疗随机对照试验适不适合投 JAMA Psychiatry，帮我评估"
+  - "帮我对照 JAMA Psychiatry 的证据门槛，判断这篇脑影像研究会不会被桌拒"
 ---
 
 # JAMA Psychiatry (jama-psychiatry)

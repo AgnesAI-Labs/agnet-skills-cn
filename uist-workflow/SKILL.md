@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uist workflow for this task
   - Help me apply uist workflow to my current project
-name_zh: "UIST 工作流程"
-description_zh: >-
-  UIST 工作流程：面向UIST的学术投稿与评审技能，围绕UIST 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 项目流程"
+description_zh: "把 UIST 全周期当作项目来管：春季摘要、论文与材料截稿、视频制作前十个工作日的构建冻结、审稿回复窗口、有条件录用、七月底最终版以及 adjunct track 并行安排，并配置负责人与风险缓冲。"
 examples_zh:
-  - 使用UIST 工作流程处理此任务
-  - 帮我将UIST 工作流程应用到当前项目中
+  - "帮我从 UIST 的三月截稿倒排到十一月开会的完整时间线和负责人"
+  - "UIST 视频制作前要留出十周构建冻结，帮我规划这段期间的风险缓冲"
 ---
 
 # UIST Workflow

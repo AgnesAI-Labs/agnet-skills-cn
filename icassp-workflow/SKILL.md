@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icassp workflow for this task
   - Help me apply icassp workflow to my current project
-name_zh: "Icassp 工作流程"
-description_zh: >-
-  Icassp 工作流程：面向ICASSP的学术投稿与评审技能，围绕Icassp 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 项目流程"
+description_zh: "规划 ICASSP 从选题匹配到九月论文截止、单盲评审、冬季简短答复、春季录用通知、IEEE Xplore 最终版和五月会议的全流程时间线，倒推各阶段节点，并帮助在常规投稿、OJSP-ICASSP 与 grand challenge 赛道间做选择。"
 examples_zh:
-  - 使用Icassp 工作流程处理此任务
-  - 帮我将Icassp 工作流程应用到当前项目中
+  - "离 ICASSP 九月截稿还有四个月，帮我把实验、写作和答复倒排一个时间表"
+  - "ICASSP 的 OJSP-ICASSP 和 grand challenge 赛道分别适合什么情况？"
 ---
 
 # ICASSP Workflow

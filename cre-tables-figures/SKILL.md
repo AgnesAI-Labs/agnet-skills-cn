@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cre tables figures for this task
   - Help me apply cre tables figures to my current project
-name_zh: "CRE 表格与图表"
-description_zh: >-
-  CRE 表格与图表：面向China Rural Economy的学术投稿与评审技能，围绕CRE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村经济图表规范"
+description_zh: "为《中国农村经济》稿件定稿回归表和图形，执行三线表、脚注惯例和列数控制，避免边框阴影、Stata 截图和分辨率不足等常见问题。"
 examples_zh:
-  - 使用CRE 表格与图表处理此任务
-  - 帮我将CRE 表格与图表应用到当前项目中
+  - "我的回归表列数太多，按《中国农村经济》三线表规范精简一下"
+  - "帮我把 Stata 截图换成出版级图形并在表注写清显著性水平"
 ---
 
 # 表格与图形（cre-tables-figures）

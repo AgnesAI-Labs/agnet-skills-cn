@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejpol referee strategy for this task
   - Help me apply aejpol referee strategy to my current project
-name_zh: "Aejpol 审稿策略"
-description_zh: >-
-  Aejpol 审稿策略：面向AEJ Economic Policy的学术投稿与评审技能，围绕Aejpol 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 经济政策审稿人策略"
+description_zh: "投稿前或 R&R 前预判《美国经济杂志：经济政策》（AEJ: Economic Policy）编辑与审稿人会如何阅读稿件，把政策评估论文常见的致命质疑映射到具体修改，并了解匿名评审与时间线预期。"
 examples_zh:
-  - 使用Aejpol 审稿策略处理此任务
-  - 帮我将Aejpol 审稿策略应用到当前项目中
+  - "投 AEJ Policy 前帮我模拟审稿人最可能攻击的几个点"
+  - "哪些弱点应该在投稿前修掉，哪些披露一下就行？"
 ---
 
 # Referee Strategy — Reading the Manuscript as an AEJ: Policy Referee (aejpol-referee-strategy)

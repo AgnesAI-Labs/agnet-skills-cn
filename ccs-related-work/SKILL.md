@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ccs related work for this task
   - Help me apply ccs related work to my current project
-name_zh: "CCS 相关工作"
-description_zh: >-
-  CCS 相关工作：面向ACM CCS的学术投稿与评审技能，围绕CCS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 相关工作"
+description_zh: "把 ACM CCS 投稿放进安全四大会议与专门文献的脉络中：梳理 arXiv 预印本、CCS/S&P/USENIX/NDSS 前作、同期披露、CVE 与安全公告，并厘清攻防谱系与新颖性边界，避免与该会议期刊的重复投稿规则冲突。"
 examples_zh:
-  - 使用CCS 相关工作处理此任务
-  - 帮我将CCS 相关工作应用到当前项目中
+  - "帮我把这篇 CCS 稿子的相关工作补上 S&P 和 USENIX Security 的攻防线"
+  - "审稿人说我漏了同期披露和 CVE，相关工作该怎么改？"
 ---
 
 # CCS Related Work

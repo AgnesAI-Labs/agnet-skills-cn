@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rje workflow for this task
   - Help me apply rje workflow to my current project
-name_zh: "RJE 工作流程"
-description_zh: >-
-  RJE 工作流程：面向RAND Journal of Economics的学术投稿与评审技能，围绕RJE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RJE 兰德经济学杂志项目流程"
+description_zh: "在《兰德经济学杂志》（RJE）产业组织全生命周期中分派合适的 rje-* 子技能，从选题契合、结构或简化式识别、图表设计到 Wiley 投稿、编辑初筛和两位审稿人回复。"
 examples_zh:
-  - 使用RJE 工作流程处理此任务
-  - 帮我将RJE 工作流程应用到当前项目中
+  - "我刚起步写 RJE 稿件，帮我规划下一步和对应技能"
+  - "审稿人的这条意见该用哪个 RJE 子技能来处理？"
 ---
 
 # RJE Workflow Router (rje-workflow)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jom rebuttal for this task
   - Help me apply jom rebuttal to my current project
-name_zh: "JOM 审稿回复"
-description_zh: >-
-  JOM 审稿回复：面向Journal of Operations Management的学术投稿与评审技能，围绕JOM 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运营管理杂志审稿回复"
+description_zh: "为《运营管理杂志》（JOM）返修（R&R）规划和起草修改稿与逐条回复信：优先回应 Department Editor/Associate Editor 的核心关切，解决实证研究方法检查问题，并记录多轮新增的运营分析。"
 examples_zh:
-  - 使用JOM 审稿回复处理此任务
-  - 帮我将JOM 审稿回复应用到当前项目中
+  - "JOM 给了 major revision，帮我把 Department Editor 和审稿人的意见排优先级并起草回复信"
+  - "JOM 方法审查要求补做分析，帮我把新增的运营实证分析写进多轮修回计划"
 ---
 
 # R&R Rebuttal for JOM (jom-rebuttal)

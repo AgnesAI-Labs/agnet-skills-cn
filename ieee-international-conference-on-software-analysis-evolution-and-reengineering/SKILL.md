@@ -19,12 +19,11 @@ tags:
 examples:
   - Use ieee international conference on software analysis evolution and reengineering for this task
   - Help me apply ieee international conference on software analysis evolution and reengineering to my current project
-name_zh: "IEEE 国际会议软件分析 Evolution Reengineering"
-description_zh: >-
-  IEEE 国际会议软件分析 Evolution Reengineering：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际会议软件分析 Evolution Reengineering提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SANER 投稿适配"
+description_zh: "判断软件分析论文与 IEEE 软件分析、演化与再工程国际会议（SANER）的契合度，涵盖逆向工程、再工程、演化与代码智能，要求有实用工具证据和明确的再工程价值。"
 examples_zh:
-  - 使用IEEE 国际会议软件分析 Evolution Reengineering处理此任务
-  - 帮我将IEEE 国际会议软件分析 Evolution Reengineering应用到当前项目中
+  - "我的代码克隆检测工具论文投 SANER 合适吗？"
+  - "按 SANER 的标准看看这篇再工程论文的工具评估还缺什么"
 ---
 
 # IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)

@@ -15,11 +15,10 @@ examples:
   - Use stoc supplementary for this task
   - Help me apply stoc supplementary to my current project
 name_zh: "STOC 补充材料"
-description_zh: >-
-  STOC 补充材料：面向STOC的学术投稿与评审技能，围绕STOC 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "规划 STOC（ACM 计算理论研讨会）投稿前 12 页之外的内容：委员会可自由裁量是否阅读的附录、经审阅的目录、定理到证明的指向规则，以及投稿附录与 arXiv/ECCC 完整版之间的分工。"
 examples_zh:
-  - 使用STOC 补充材料处理此任务
-  - 帮我将STOC 补充材料应用到当前项目中
+  - "STOC 没有补充材料上传通道，我的长证明和附录该怎么安排进 PDF"
+  - "帮我设计 STOC 投稿的目录和 12 页之后的附录，让审稿人能顺藤摸瓜找到证明"
 ---
 
 # STOC Supplementary

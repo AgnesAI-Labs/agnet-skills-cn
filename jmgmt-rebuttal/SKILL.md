@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmgmt rebuttal for this task
   - Help me apply jmgmt rebuttal to my current project
-name_zh: "JMGMT 审稿回复"
-description_zh: >-
-  JMGMT 审稿回复：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志审稿回复"
+description_zh: "应对《管理学杂志》（Journal of Management，JOM）的返修决定，起草逐条回复信：采取编辑优先的修订策略，化解匿名审稿人之间的分歧，并保证多轮修改后全文仍不超过 50 页的硬性上限。"
 examples_zh:
-  - 使用JMGMT 审稿回复处理此任务
-  - 帮我将JMGMT 审稿回复应用到当前项目中
+  - "收到 JOM 的返修决定，两位审稿人意见相反，回复信该怎么协调并写给编辑看？"
+  - "帮我把 JOM 返修回复信整理成逐条回应，同时控制稿件不超 50 页"
 ---
 
 # Rebuttal & Response Letter (jmgmt-rebuttal)

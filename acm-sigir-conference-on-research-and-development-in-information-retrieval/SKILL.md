@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm sigir conference on research and development in information retrieval for this task
   - Help me apply acm sigir conference on research and development in information retrieval to my current project
-name_zh: "ACM SIGIR 会议研究发展信息检索"
-description_zh: >-
-  ACM SIGIR 会议研究发展信息检索：面向计算机科学会议的学术投稿与评审技能，围绕ACM SIGIR 会议研究发展信息检索提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 会议匹配"
+description_zh: "面向信息检索旗舰会议 ACM SIGIR，评估搜索、排序、推荐、评测、对话式检索与 RAG 等稿件是否对口，强调强排序基线、测试集与测量效度，并覆盖会议定位、投稿周期检查与桌拒风险提示。"
 examples_zh:
-  - 使用ACM SIGIR 会议研究发展信息检索处理此任务
-  - 帮我将ACM SIGIR 会议研究发展信息检索应用到当前项目中
+  - "这篇神经排序论文投 SIGIR 的匹配度怎么样？"
+  - "SIGIR 审稿看重哪些基线，帮我在投稿前自查一遍"
 ---
 
 # ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jibs submission for this task
   - Help me apply jibs submission to my current project
-name_zh: "JIBS 投稿"
-description_zh: >-
-  JIBS 投稿：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JIBS 国际商务研究杂志投稿检查"
+description_zh: "通过 Springer Nature 平台向《国际商务研究杂志》（JIBS）投稿前的预检：双盲匿名、JIBS 体例指南和弹性的字数上限、DART 数据可访问性声明与伦理守则，以及所需文件清单。"
 examples_zh:
-  - 使用JIBS 投稿处理此任务
-  - 帮我将JIBS 投稿应用到当前项目中
+  - "这周要投 JIBS，帮我核对双盲匿名、标题页和 DART 数据声明是否齐全"
+  - "帮我按 JIBS Style Guide 检查格式和字数是否在弹性上限内"
 ---
 
 # Pre-Submission Preflight (jibs-submission)

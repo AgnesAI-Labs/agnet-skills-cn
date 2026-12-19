@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing hashicorp vault dynamic secrets for this task
   - Help me apply implementing hashicorp vault dynamic secrets to my current project
-name_zh: "实施 Hashicorp VAULT 动态密钥"
-description_zh: >-
-  实施 Hashicorp VAULT 动态密钥：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "HashiCorp Vault 动态凭据"
+description_zh: "配置 HashiCorp Vault 动态密钥引擎，为数据库、AWS IAM 和 PKI 按需生成短期凭据并管理租约与自动轮换，消除配置文件里的长期静态密钥，符合 PCI-DSS、NIST 800-53 IA-5 等要求。"
 examples_zh:
-  - 使用实施 Hashicorp VAULT 动态密钥处理此任务
-  - 帮我将实施 Hashicorp VAULT 动态密钥应用到当前项目中
+  - "配置 Vault 数据库动态凭据引擎，让应用每次启动拿到短期数据库账号"
+  - "把应用里写死的 AWS Access Key 换成 Vault 动态生成的 IAM 凭据"
 ---
 
 # Implementing HashiCorp Vault Dynamic Secrets

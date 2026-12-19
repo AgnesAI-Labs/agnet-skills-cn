@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx import vapi for this task
   - Help me apply telnyx import vapi to my current project
-name_zh: "Telnyx 导入 VAPI"
-description_zh: >-
-  Telnyx 导入 VAPI：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 导入 Vapi 语音助手"
+description_zh: "把 Vapi 语音助手迁移到 Telnyx，导入指令、开场白、语音设置、工具和通话分析等全部配置，支持按助手 ID 选择性导入，覆盖各 SDK 语言。"
 examples_zh:
-  - 使用Telnyx 导入 VAPI处理此任务
-  - 帮我将Telnyx 导入 VAPI应用到当前项目中
+  - "按助手 ID 把 Vapi 里的两个语音助手导入 Telnyx"
+  - "把 Vapi 语音助手的指令、开场白和通话分析配置完整迁到 Telnyx"
 ---
 
 # Import Vapi Assistants into Telnyx

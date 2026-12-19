@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx voice javascript for this task
   - Help me apply telnyx voice javascript to my current project
-name_zh: "Telnyx 语音 JavaScript"
-description_zh: >-
-  Telnyx 语音 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音呼叫控制（JavaScript）"
+description_zh: "JavaScript 集成 Telnyx 语音 API，实现外呼、来电处理、转接、桥接、DTMF 采集与音频流控制，并订阅 Webhook 呼叫事件。"
 examples_zh:
-  - 使用Telnyx 语音 JavaScript处理此任务
-  - 帮我将Telnyx 语音 JavaScript应用到当前项目中
+  - "用 JavaScript 发起外呼并监听呼叫事件 Webhook"
+  - "Node.js 里怎么把通话转接到另一个号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

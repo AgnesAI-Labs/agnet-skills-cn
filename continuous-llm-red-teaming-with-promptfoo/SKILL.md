@@ -17,12 +17,11 @@ tags:
 examples:
   - Use continuous llm red teaming with promptfoo for this task
   - Help me apply continuous llm red teaming with promptfoo to my current project
-name_zh: "Continuous LLM 红队 Teaming Promptfoo"
-description_zh: >-
-  Continuous LLM 红队 Teaming Promptfoo：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Promptfoo LLM 持续红队测试"
+description_zh: "把 Promptfoo 和 DeepTeam 接入 CI/CD，对 LLM 应用按 OWASP LLM Top 10、OWASP Agentic 和 MITRE ATLAS 预设自动执行可重复的越狱与注入红队测试，出现回归时令构建失败。"
 examples_zh:
-  - 使用Continuous LLM 红队 Teaming Promptfoo处理此任务
-  - 帮我将Continuous LLM 红队 Teaming Promptfoo应用到当前项目中
+  - "帮我把 Promptfoo 红队测试接进 GitHub Actions，作为合并前的安全门禁"
+  - "用 DeepTeam 和 Promptfoo 对比两个模型版本的越狱抗性，并生成合规报告"
 ---
 # Continuous LLM Red Teaming with Promptfoo
 

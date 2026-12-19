@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cfe tables figures for this task
   - Help me apply cfe tables figures to my current project
-name_zh: "CFE 表格与图表"
-description_zh: >-
-  CFE 表格与图表：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究图表规范"
+description_zh: "定稿《财经研究》的回归表与图形：要求三线表、规范的脚注、控制列数与信息密度、提供变量定义表，并按 CSSCI 财经期刊审美处理图形配色、分辨率和数据来源标注。"
 examples_zh:
-  - 使用CFE 表格与图表处理此任务
-  - 帮我将CFE 表格与图表应用到当前项目中
+  - "我的主回归表列数太多还加边框，按《财经研究》的三线表规范重排"
+  - "审稿人嫌表格信息密度过高，帮我拆表和补变量定义表"
 ---
 
 # 表格与图形（cfe-tables-figures）

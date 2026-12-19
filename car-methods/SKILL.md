@@ -14,12 +14,11 @@ tags:
 examples:
   - Use car methods for this task
   - Help me apply car methods to my current project
-name_zh: "CAR 方法"
-description_zh: >-
-  CAR 方法：面向Contemporary Accounting Research的学术投稿与评审技能，围绕CAR 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究研究设计"
+description_zh: "当研究设计与识别成为 Contemporary Accounting Research 稿件瓶颈时，帮助选择并论证档案、实验、分析、田野或调查研究，并为涉及人类受试者的研究准备 CAR 强制要求的伦理审批核验。"
 examples_zh:
-  - 使用CAR 方法处理此任务
-  - 帮我将CAR 方法应用到当前项目中
+  - "我这篇 CAR 档案论文的识别策略站不住，帮我补强设计"
+  - "CAR 涉及人类受试者实验，伦理审批和核验材料该怎么准备？"
 ---
 
 # Research Design & Methods (car-methods)

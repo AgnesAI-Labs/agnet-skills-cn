@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbv literature positioning for this task
   - Help me apply jbv literature positioning to my current project
-name_zh: "JBV 文献定位"
-description_zh: >-
-  JBV 文献定位：面向Journal of Business Venturing的学术投稿与评审技能，围绕JBV 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "企业创业杂志文献定位"
+description_zh: "帮助 Journal of Business Venturing 稿件切入正在进行的创业研究对话，用问题化假设代替找空白，并横跨经济学、心理学和社会学文献说明本文的位置；不负责推导理论机制或陈述贡献主张。"
 examples_zh:
-  - 使用JBV 文献定位处理此任务
-  - 帮我将JBV 文献定位应用到当前项目中
+  - "审稿人说我的引言只是在找空白，帮我按 Journal of Business Venturing 的风格重做文献定位"
+  - "这篇创业研究同时涉及组织社会学和创业者认知，怎么在 JBV 引言里把这几个脉络接起来？"
 ---
 
 # Literature Positioning (jbv-literature-positioning)

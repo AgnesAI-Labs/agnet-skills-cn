@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigcomm related work for this task
   - Help me apply sigcomm related work to my current project
-name_zh: "Sigcomm 相关工作"
-description_zh: >-
-  Sigcomm 相关工作：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 相关工作"
+description_zh: "对照网络领域文献定位 ACM SIGCOMM 投稿，覆盖 SIGCOMM、NSDI、MobiCom、CoNEXT、IMC、SIGMETRICS 及期刊，用 dblp 和 ACM DL 核实出处，区分主会论文与 CCR 文章并处理同期工作。"
 examples_zh:
-  - 使用Sigcomm 相关工作处理此任务
-  - 帮我将Sigcomm 相关工作应用到当前项目中
+  - "这篇网络论文的相关工作该怎么覆盖 SIGCOMM/NSDI/IMC 文献？"
+  - "帮我核对引用的会议出处，并区分 SIGCOMM 主会论文和 CCR 文章"
 ---
 
 # SIGCOMM Related Work

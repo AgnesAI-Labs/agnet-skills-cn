@@ -15,12 +15,11 @@ tags:
 examples:
   - Use io data analysis for this task
   - Help me apply io data analysis to my current project
-name_zh: "IO 数据分析"
-description_zh: >-
-  IO 数据分析：面向International Organization的学术投稿与评审技能，围绕IO 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织数据分析"
+description_zh: "为 International Organization 稿件执行并报告实证分析或形式模型结果：处理二元依赖、条约与联盟的自我选择、引力结构等国际关系数据特有的估计问题，并确保结果能通过编辑部在最终录用前的重跑核验。"
 examples_zh:
-  - 使用IO 数据分析处理此任务
-  - 帮我将IO 数据分析应用到当前项目中
+  - "我的 IO 稿件用了国家二元面板，怎么处理二元观测不独立和条约选择问题？"
+  - "International Organization 录用前会重跑分析，帮我检查结果部分和代码是否一致"
 ---
 
 # Data Analysis (io-data-analysis)

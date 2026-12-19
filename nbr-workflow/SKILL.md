@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nbr workflow for this task
   - Help me apply nbr workflow to my current project
-name_zh: "NBR 工作流程"
-description_zh: >-
-  NBR 工作流程：面向Nankai Business Review的学术投稿与评审技能，围绕NBR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论投稿流程"
+description_zh: "《南开管理评论》稿件的流程路由：按当前症状指向对口判断、理论缺口、假设推演、测量、问卷与结构方程、实验、质性案例、中国情境化、讨论贡献、投稿检查或审稿回复等 nbr-* 子技能。"
 examples_zh:
-  - 使用NBR 工作流程处理此任务
-  - 帮我将NBR 工作流程应用到当前项目中
+  - "我手头这篇管理学初稿下一步该用哪个 nbr 技能？"
+  - "准备投《南开管理评论》，帮我按对口判断到返修回复的顺序排一遍"
 ---
 
 # 《南开管理评论》工作流（nbr-workflow）

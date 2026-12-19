@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigir writing style for this task
   - Help me apply sigir writing style to my current project
-name_zh: "SIGIR 写作风格"
-description_zh: >-
-  SIGIR 写作风格：面向SIGIR的学术投稿与评审技能，围绕SIGIR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 写作风格"
+description_zh: "按信息检索写作体例打磨 SIGIR 论文，以任务、测试集和指标开篇，论断与显著性结果匹配，首页架构突出检索贡献，以表格推理为主并在不损失严谨性的前提下压缩到9页。"
 examples_zh:
-  - 使用SIGIR 写作风格处理此任务
-  - 帮我将SIGIR 写作风格应用到当前项目中
+  - "按 SIGIR 的 IR 写作风格改写论文第一页"
+  - "帮我压缩这篇检索论文到9页，同时保留显著性结果"
 ---
 
 # SIGIR Writing Style

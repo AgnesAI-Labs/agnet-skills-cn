@@ -15,11 +15,10 @@ examples:
   - Use jais writing style for this task
   - Help me apply jais writing style to my current project
 name_zh: "JAIS 写作风格"
-description_zh: >-
-  JAIS 写作风格：面向Journal of the Association for Information Systems的学术投稿与评审技能，围绕JAIS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在《信息系统协会会刊》（JAIS）稿件后期润色摘要、引言、理论叙述与 APA 第 7 版格式，让多元且重理论的审稿群体能顺畅跟随论证，避免文献堆砌和圈内缩写造成的晦涩。"
 examples_zh:
-  - 使用JAIS 写作风格处理此任务
-  - 帮我将JAIS 写作风格应用到当前项目中
+  - "我的 JAIS 引言像文献堆砌，贡献到第三页才出现，帮我重写开头和论证"
+  - "帮我把 JAIS 稿件里的缩写和行话改得更易懂，并统一 APA 第 7 版引用"
 ---
 
 # Writing Style (jais-writing-style)

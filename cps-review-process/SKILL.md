@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cps review process for this task
   - Help me apply cps review process to my current project
-name_zh: "CPS 审稿流程"
-description_zh: >-
-  CPS 审稿流程：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究审稿流程"
+description_zh: "解释 CPS 如何评审稿件：经 SAGE Track (ScholarOne) 匿名同行评审、编辑初筛、决定类别，以及比较政治学者如何评判比较杠杆、可迁移性和方法严谨性，帮助投稿前预判反对意见。"
 examples_zh:
-  - 使用CPS 审稿流程处理此任务
-  - 帮我将CPS 审稿流程应用到当前项目中
+  - "帮我按 CPS 审稿人可能提的质疑逐条预检稿件"
+  - "CPS 编辑初筛一般会直接拒掉哪类稿件？"
 ---
 
 # Review Process (cps-review-process)

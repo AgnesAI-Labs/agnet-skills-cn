@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing web application scanning with nikto for this task
   - Help me apply performing web application scanning with nikto to my current project
-name_zh: "执行 Web 应用扫描 NIKTO"
-description_zh: >-
-  执行 Web 应用扫描 NIKTO：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Nikto Web 应用扫描"
+description_zh: "运行开源扫描器 Nikto 检测 Web 服务器和应用的 7000 多种危险文件、过时服务器版本、默认凭据、错误配置以及 XSS、SQL 注入和存在漏洞的 CGI 脚本。"
 examples_zh:
-  - 使用执行 Web 应用扫描 NIKTO处理此任务
-  - 帮我将执行 Web 应用扫描 NIKTO应用到当前项目中
+  - "用 Nikto 扫一下这个网站，看看有没有危险文件和过时的服务器版本"
+  - "定期安全扫描中加上 Nikto，检查这台 Web 服务器的默认凭据和 CGI 漏洞"
 ---
 # Performing Web Application Scanning with Nikto
 

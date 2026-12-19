@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeja rebuttal for this task
   - Help me apply aeja rebuttal to my current project
-name_zh: "AEJA 审稿回复"
-description_zh: >-
-  AEJA 审稿回复：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学审稿回复"
+description_zh: "收到 AEJ: Applied 的 R&R 或条件录用决定信后，起草给审稿人和编辑的回复信与修改计划：先按编辑信排出优先级，把意见分成必做、可辩和可延后，并优先回应设计可信度问题。"
 examples_zh:
-  - 使用AEJA 审稿回复处理此任务
-  - 帮我将AEJA 审稿回复应用到当前项目中
+  - "收到 AEJ Applied 的 R&R，帮我把三位审稿人意见分成必改和可辩两类"
+  - "编辑信和审稿人意见有冲突时，回复信该以谁为准、怎么组织修改计划？"
 ---
 
 # Rebuttal & Response Letter (aeja-rebuttal)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting business email compromise for this task
   - Help me apply detecting business email compromise to my current project
-name_zh: "检测商业邮件失陷"
-description_zh: >-
-  检测商业邮件失陷：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "商务邮件欺诈检测"
+description_zh: "针对冒充高管或供应商、诱导员工转账或泄露数据的商务邮件欺诈（BEC），结合邮件网关规则、行为分析和财务流程控制进行检测和防范，适用于调查可疑冒充邮件或搭建转账欺诈检测规则。"
 examples_zh:
-  - 使用检测商业邮件失陷处理此任务
-  - 帮我将检测商业邮件失陷应用到当前项目中
+  - "分析这封冒充供应商催款的邮件是不是 BEC 欺诈"
+  - "给邮件网关配置规则，识别冒充高管要求汇款的邮件"
 ---
 # Detecting Business Email Compromise
 

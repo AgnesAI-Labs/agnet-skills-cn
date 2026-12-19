@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfe robustness for this task
   - Help me apply jfe robustness to my current project
-name_zh: "JFE 稳健性"
-description_zh: >-
-  JFE 稳健性：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志稳健性检验"
+description_zh: "搭建《金融经济学杂志》（JFE）稿件招牌式的稳健性检验矩阵：替代度量、子样本、不同设定和证伪检验，并区分哪些放正文、哪些放 Internet Appendix。"
 examples_zh:
-  - 使用JFE 稳健性处理此任务
-  - 帮我将JFE 稳健性应用到当前项目中
+  - "JFE 审稿人肯定会问不同度量下结果还在不在，帮我列一份系统的稳健性清单"
+  - "帮我想几个能证伪主结果的安慰剂检验放在 Internet Appendix"
 ---
 
 # Robustness Battery (jfe-robustness)

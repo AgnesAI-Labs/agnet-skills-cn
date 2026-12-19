@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx verify go for this task
   - Help me apply telnyx verify go to my current project
-name_zh: "Telnyx 验证 Go"
-description_zh: >-
-  Telnyx 验证 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码查询与验证（Go）"
+description_zh: "在 Go 服务里通过 SDK 查询电话号码的运营商、类型和主叫姓名，或发起短信/语音 OTP 验证流程，实现注册核验与号码数据补全。"
 examples_zh:
-  - 使用Telnyx 验证 Go处理此任务
-  - 帮我将Telnyx 验证 Go应用到当前项目中
+  - "Go 里调用 Telnyx 查号码类型和运营商"
+  - "用 Go SDK 发短信 OTP 并核验用户提交的验证码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

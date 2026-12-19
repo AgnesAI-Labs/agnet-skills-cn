@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account notifications ruby for this task
   - Help me apply telnyx account notifications ruby to my current project
-name_zh: "Telnyx 账户通知 Ruby"
-description_zh: >-
-  Telnyx 账户通知 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户通知设置（Ruby）"
+description_zh: "在 Ruby 项目中用 Telnyx SDK 管理账户通知渠道以及告警事件的通知开关。"
 examples_zh:
-  - 使用Telnyx 账户通知 Ruby处理此任务
-  - 帮我将Telnyx 账户通知 Ruby应用到当前项目中
+  - "用 Ruby SDK 配置 Telnyx 账户告警通知"
+  - "用 Ruby 查看账户通知设置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcp theory development for this task
   - Help me apply jcp theory development to my current project
-name_zh: "JCP 理论发展"
-description_zh: >-
-  JCP 理论发展：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志理论构建"
+description_zh: "为 Journal of Consumer Psychology 稿件构建心理理论与假设：点明中介机制、推导理论预测的调节变量并排除竞争性过程；这个机制本身就是论文的贡献所在。"
 examples_zh:
-  - 使用JCP 理论发展处理此任务
-  - 帮我将JCP 理论发展应用到当前项目中
+  - "我的 JCP 假设只写了 A 提高 B，帮我补一个能说清消费者内心过程的中介理论"
+  - "审稿人说理论太薄，帮我按 Journal of Consumer Psychology 的标准重新推导机制和预测的调节变量"
 ---
 
 # Theory Development (jcp-theory-development)

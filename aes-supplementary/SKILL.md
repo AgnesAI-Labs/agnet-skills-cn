@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aes supplementary for this task
   - Help me apply aes supplementary to my current project
-name_zh: "AES 补充材料"
-description_zh: >-
-  AES 补充材料：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报补充材料"
+description_zh: "为《电子学报》稿件划分正文与附录或补充材料：完整证明、扩展实验、超参数表、信号波形或音视频等多媒体附件如何提交、如何匿名化，以及与正文的引用对应关系，在有限版面内保持主线清晰。"
 examples_zh:
-  - 使用AES 补充材料处理此任务
-  - 帮我将AES 补充材料应用到当前项目中
+  - "《电子学报》正文篇幅不够，帮我判断哪些推导和扩展实验该下沉到附录"
+  - "我有一个信号波形视频想作为多媒体附件提交，本刊该怎么组织？"
 ---
 
 # 《电子学报》附录与补充材料

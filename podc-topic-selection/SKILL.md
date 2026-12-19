@@ -16,11 +16,10 @@ examples:
   - Use podc topic selection for this task
   - Help me apply podc topic selection to my current project
 name_zh: "PODC 选题定位"
-description_zh: >-
-  PODC 选题定位：面向PODC的学术投稿与评审技能，围绕PODC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一项分布式计算成果该投 ACM PODC，还是转向 DISC、SPAA、OPODIS/SIROCCO/SSS、STOC/FOCS/SODA、系统会议、区块链理论会议或 JACM/Distributed Computing 期刊，并避开 PODC 与 PODS 混淆的陷阱。"
 examples_zh:
-  - 使用PODC 选题定位处理此任务
-  - 帮我将PODC 选题定位应用到当前项目中
+  - "我的分布式一致性结果适合投 PODC 还是 DISC？"
+  - "PODC 和 PODS 到底有什么区别，我这篇该投哪个？"
 ---
 
 # PODC Topic Selection

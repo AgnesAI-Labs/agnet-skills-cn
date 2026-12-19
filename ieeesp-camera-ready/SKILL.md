@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieeesp camera ready for this task
   - Help me apply ieeesp camera ready to my current project
-name_zh: "Ieeesp 终稿准备"
-description_zh: >-
-  Ieeesp 终稿准备：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 最终版准备"
+description_zh: "把 IEEE S&P（Oakland）录用论文整理成最终版：与 shepherd 逐项解决 draft meta-review 列出的关切、补写伦理章节、去匿名并恢复披露信息，满足 IEEE Computer Society 与 Xplore 要求并协调产物提交。"
 examples_zh:
-  - 使用Ieeesp 终稿准备处理此任务
-  - 帮我将Ieeesp 终稿准备应用到当前项目中
+  - "IEEE S&P 录用了，帮我对 shepherd 提出的问题清单准备修改稿"
+  - "最终版要补伦理章节和利益冲突声明，帮我检查还缺什么"
 ---
 
 # IEEE S&P Camera-Ready

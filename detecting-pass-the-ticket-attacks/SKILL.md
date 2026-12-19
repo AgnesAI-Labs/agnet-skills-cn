@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting pass the ticket attacks for this task
   - Help me apply detecting pass the ticket attacks to my current project
-name_zh: "检测传递工单攻击"
-description_zh: >-
-  检测传递工单攻击：威胁检测领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Pass-the-Ticket 攻击检测"
+description_zh: "分析 Windows 事件 ID 4768、4769 和 4771 中的异常票据使用模式，提供 Splunk 和 Elastic SIEM 检测查询，识别被盗或重放的 Kerberos 票据滥用（Pass-the-Ticket）。"
 examples_zh:
-  - 使用检测传递工单攻击处理此任务
-  - 帮我将检测传递工单攻击应用到当前项目中
+  - "用 Splunk 查 4768 和 4769 事件里可疑的票据使用模式"
+  - "在 Elastic 里写检测规则，找出 Kerberos 票据被重放使用的情况"
 ---
 
 # Detecting Pass-the-Ticket Attacks

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iclr experiments for this task
   - Help me apply iclr experiments to my current project
-name_zh: "ICLR 实验"
-description_zh: >-
-  ICLR 实验：面向ICLR的学术投稿与评审技能，围绕ICLR 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICLR 实验设计"
+description_zh: "设计或审查 ICLR 实验：基线、消融、缩放规律、鲁棒性、统计、基准与人工评估及算力报告，在审稿人质疑表示学习或模型收益是否为真时，用隔离单一机制的消融或可在讨论期公开的小型算力匹配对照来回应。"
 examples_zh:
-  - 使用ICLR 实验处理此任务
-  - 帮我将ICLR 实验应用到当前项目中
+  - "ICLR 审稿人说我的提升可能来自超参而不是方法，该补什么消融实验？"
+  - "帮我把 ICLR 论文各实验的随机种子方差和算力报告补齐"
 ---
 
 # ICLR Experiments

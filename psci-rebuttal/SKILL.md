@@ -14,12 +14,11 @@ tags:
 examples:
   - Use psci rebuttal for this task
   - Help me apply psci rebuttal to my current project
-name_zh: "PSCI 审稿回复"
-description_zh: >-
-  PSCI 审稿回复：面向Psychological Science的学术投稿与评审技能，围绕PSCI 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学审稿回复"
+description_zh: "为《心理科学》（Psychological Science）的修改重投撰写答复信：审稿人常要求补充稳健性检验、更完整的数据披露或更强的透明性，同时全文仍受极紧字数格式约束。技能帮你逐条回应所有意见、在不突破格式的前提下增强可信度，不编造新结果。"
 examples_zh:
-  - 使用PSCI 审稿回复处理此任务
-  - 帮我将PSCI 审稿回复应用到当前项目中
+  - "《心理科学》给了 R&R，审稿人要求加稳健性分析和透明性材料，帮我写回复信"
+  - "帮我起草这篇 Psychological Science 大修稿的逐条答复，同时控制在字数限制内"
 ---
 
 # R&R Rebuttal (psci-rebuttal)

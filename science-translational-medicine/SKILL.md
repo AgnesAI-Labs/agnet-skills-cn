@@ -15,12 +15,11 @@ tags:
 examples:
   - Use science translational medicine for this task
   - Help me apply science translational medicine to my current project
-name_zh: "科学 Translational 医学"
-description_zh: >-
-  科学 Translational 医学：面向英文学术期刊的学术投稿与评审技能，围绕科学 Translational 医学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学·转化医学》选题定位"
+description_zh: "面向 AAAS 的 Science Translational Medicine，判断转化医学稿件是否同时具备机制洞见与走向临床应用的可行路径，并提供定位改写、体例核查与直接拒稿风险提示。"
 examples_zh:
-  - 使用科学 Translational 医学处理此任务
-  - 帮我将科学 Translational 医学应用到当前项目中
+  - "这项生物标志物研究有临床队列验证，投 Science Translational Medicine 的转化链条够完整吗？"
+  - "帮我对照 Science Translational Medicine 的体例检查投稿要点和直接拒稿风险"
 ---
 
 # Science Translational Medicine (science-translational-medicine)

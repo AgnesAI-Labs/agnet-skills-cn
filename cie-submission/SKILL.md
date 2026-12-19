@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cie submission for this task
   - Help me apply cie submission to my current project
-name_zh: "CIE 投稿"
-description_zh: >-
-  CIE 投稿：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济投稿检查"
+description_zh: "《中国工业经济》投稿前核对清单，检查约 2.5 万字 18 页以上的篇幅、450–500 字摘要与 3–5 个关键词、三级标题、页下注和实引参考文献、双向匿名及初审后提交原始数据与代码等要求。"
 examples_zh:
-  - 使用CIE 投稿处理此任务
-  - 帮我将CIE 投稿应用到当前项目中
+  - "准备投中国工业经济，帮我按官网投稿指南逐项核对篇幅、摘要和参考文献格式"
+  - "帮我做投稿前 preflight：检查摘要字数、页下注、实引和匿名是否合规"
 ---
 
 # 投稿前 preflight（cie-submission）

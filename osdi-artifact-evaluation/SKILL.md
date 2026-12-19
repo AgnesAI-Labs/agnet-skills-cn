@@ -15,12 +15,11 @@ tags:
 examples:
   - Use osdi artifact evaluation for this task
   - Help me apply osdi artifact evaluation to my current project
-name_zh: "OSDI 制品评估"
-description_zh: >-
-  OSDI 制品评估：面向OSDI的学术投稿与评审技能，围绕OSDI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OSDI 产物评估"
+description_zh: "为 OSDI 录用后的 sysartifacts 产物评估做准备：按最新公布规则（OSDI '26 仅设 Artifacts Available 徽章）整理 Zenodo 永久归档、评审委员会运行手册要求的材料，并写好记录结果的 Artifact Appendix。"
 examples_zh:
-  - 使用OSDI 制品评估处理此任务
-  - 帮我将OSDI 制品评估应用到当前项目中
+  - "论文中了 OSDI，帮我按 sysartifacts 的要求打包产物并准备 Zenodo 归档"
+  - "帮我写 OSDI 的 Artifact Appendix 并检查评审能复现的步骤是否齐全"
 ---
 
 # OSDI Artifact Evaluation

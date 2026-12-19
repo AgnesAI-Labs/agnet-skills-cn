@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpube tables figures for this task
   - Help me apply jpube tables figures to my current project
-name_zh: "JPUBE 表格与图表"
-description_zh: >-
-  JPUBE 表格与图表：面向Journal of Public Economics的学术投稿与评审技能，围绕JPUBE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共经济学杂志图表制作"
+description_zh: "设计 JPubE 稿件图表，让公共财政识别一眼可见：聚束密度图、事件研究与 RD/RKD 图、税负归宿与分布图，以及可独立读懂的表格。负责呈现识别设计，不负责跑分析。"
 examples_zh:
-  - 使用JPUBE 表格与图表处理此任务
-  - 帮我将JPUBE 表格与图表应用到当前项目中
+  - "帮我把 JPubE 论文的税制折点聚束结果画成清晰的密度图"
+  - "我的 JPubE 回归表太密，帮我重做成突出识别变化的图表"
 ---
 
 # Tables & Figures (jpube-tables-figures)

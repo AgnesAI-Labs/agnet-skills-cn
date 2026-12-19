@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of the acm for this task
   - Help me apply journal of the acm to my current project
-name_zh: "期刊 ACM"
-description_zh: >-
-  期刊 ACM：面向英文学术期刊的学术投稿与评审技能，围绕期刊 ACM提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JACM 期刊匹配"
+description_zh: "判断理论计算机科学稿件是否达到 Journal of the ACM（JACM）的顶级广度与决定性标准，覆盖算法、复杂性、逻辑、数据结构、分布式计算、密码学与程序语言理论，强调结果需具中心地位而非仅仅新颖正确，并提示投稿核对。"
 examples_zh:
-  - 使用期刊 ACM处理此任务
-  - 帮我将期刊 ACM应用到当前项目中
+  - "这篇关于分布式共识下界的论文够投 JACM 吗？"
+  - "按 Journal of the ACM 的标准检查证明严谨性和结果中心性"
 ---
 
 # Journal of the ACM (journal-of-the-acm)

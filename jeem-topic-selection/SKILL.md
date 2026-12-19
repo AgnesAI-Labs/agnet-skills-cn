@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeem topic selection for this task
   - Help me apply jeem topic selection to my current project
-name_zh: "JEEM 选题定位"
-description_zh: >-
-  JEEM 选题定位：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志选题定位"
+description_zh: "在动手分析前判断环境或资源机制是否承担了论文的核心，问题能否达到 JEEM 这类领域旗舰刊的福利相关标准，并在 JEEM、JAERE、JPubE 和生态经济学期刊之间做出选择。"
 examples_zh:
-  - 使用JEEM 选题定位处理此任务
-  - 帮我将JEEM 选题定位应用到当前项目中
+  - "我这个选题只是把环境当标签还是真有环境机制？够不够投 JEEM"
+  - "帮我在 JEEM 和 JAERE 之间判断这篇环境政策论文更适合投哪里"
 ---
 
 # Topic Selection (jeem-topic-selection)

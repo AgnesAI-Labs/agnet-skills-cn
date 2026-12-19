@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jole rebuttal for this task
   - Help me apply jole rebuttal to my current project
-name_zh: "JOLE 审稿回复"
-description_zh: >-
-  JOLE 审稿回复：面向Journal of Labor Economics的学术投稿与评审技能，围绕JOLE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "劳动经济学杂志审稿回复"
+description_zh: "收到《劳动经济学杂志》（JOLE）修回（R&R）邀请后起草回复信：在单盲评审和约 20,000 词篇幅限制下，逐条回应审稿人对劳动识别与数据的质疑，并协调相互冲突的意见。"
 examples_zh:
-  - 使用JOLE 审稿回复处理此任务
-  - 帮我将JOLE 审稿回复应用到当前项目中
+  - "JOLE 给了 R&R，两个审稿人对 DID 设定的意见相反，帮我起草平衡的逐条回复信"
+  - "帮我把新做的稳健性结果写进 JOLE 修回信，同时控制修订稿不超过两万词"
 ---
 
 # R&R Rebuttal Strategy (jole-rebuttal)

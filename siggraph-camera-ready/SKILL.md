@@ -15,12 +15,11 @@ tags:
 examples:
   - Use siggraph camera ready for this task
   - Help me apply siggraph camera ready to my current project
-name_zh: "Siggraph 终稿准备"
-description_zh: >-
-  Siggraph 终稿准备：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 最终版准备"
+description_zh: "准备有条件录用的 SIGGRAPH / SIGGRAPH Asia 技术论文最终版，完成二阶段委员会核验、TOG 期刊元数据与 DOI、ACM 版权和 CCS 分类、最终结果视频与代表图，以及长期代码数据链接。"
 examples_zh:
-  - 使用Siggraph 终稿准备处理此任务
-  - 帮我将Siggraph 终稿准备应用到当前项目中
+  - "SIGGRAPH 条件录用转正后，最终版要准备哪些 TOG 元数据？"
+  - "帮我检查 SIGGRAPH camera-ready 的版权、代表图和结果视频"
 ---
 
 # SIGGRAPH Camera-Ready

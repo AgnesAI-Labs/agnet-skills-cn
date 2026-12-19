@@ -16,12 +16,11 @@ tags:
 examples:
   - Use conducting man in the middle attack simulation for this task
   - Help me apply conducting man in the middle attack simulation to my current project
-name_zh: "开展 MAN Middle 攻击仿真"
-description_zh: >-
-  开展 MAN Middle 攻击仿真：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "中间人攻击模拟"
+description_zh: "在授权环境中使用 Ettercap、mitmproxy 和 Bettercap 模拟中间人攻击，拦截、分析和篡改网络流量，以测试加密强制、证书校验和 ARP/DHCP/DNS 欺骗检测能力。"
 examples_zh:
-  - 使用开展 MAN Middle 攻击仿真处理此任务
-  - 帮我将开展 MAN Middle 攻击仿真应用到当前项目中
+  - "在隔离实验网里用 Bettercap 模拟 ARP 欺骗，看看业务系统有没有做证书校验"
+  - "用 mitmproxy 和自定义 CA 测试 App 是否校验证书以及有没有 HSTS 和证书固定"
 ---
 # Conducting Man-in-the-Middle Attack Simulation
 

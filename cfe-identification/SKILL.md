@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cfe identification for this task
   - Help me apply cfe identification to my current project
-name_zh: "CFE 识别"
-description_zh: >-
-  CFE 识别：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究识别策略"
+description_zh: "当实证识别成为《财经研究》稿件的瓶颈时，压力测试准实验设计：包括 DID（含交错处理）、IV、RDD、DML、PSM 和事件研究，在画回归表前处理平行趋势、弱工具和不可观测异质性等问题。"
 examples_zh:
-  - 使用CFE 识别处理此任务
-  - 帮我将CFE 识别应用到当前项目中
+  - "我的 DID 用了 TWFE，按《财经研究》审稿人的要求该补哪些异质性处理检验？"
+  - "IV 第一阶段偏弱且有内生性疑虑，帮我重新审视识别策略"
 ---
 
 # 因果识别策略（cfe-identification）

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of geophysical research atmospheres for this task
   - Help me apply journal of geophysical research atmospheres to my current project
-name_zh: "期刊 Geophysical 研究 Atmospheres"
-description_zh: >-
-  期刊 Geophysical 研究 Atmospheres：面向英文学术期刊的学术投稿与评审技能，围绕期刊 Geophysical 研究 Atmospheres提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JGR 大气学期刊匹配"
+description_zh: "评估大气科学稿件是否适合投 Journal of Geophysical Research: Atmospheres（AGU 旗舰刊），涵盖大气成分与化学、气溶胶、云与降水、动力学、辐射及边界层过程，强调长文深度与完整验证，并提示格式和投稿前核查。"
 examples_zh:
-  - 使用期刊 Geophysical 研究 Atmospheres处理此任务
-  - 帮我将期刊 Geophysical 研究 Atmospheres应用到当前项目中
+  - "这篇气溶胶与云相互作用的稿子适合 JGR: Atmospheres 吗？"
+  - "投 JGR 大气学前帮我核对方法完整性和数据验证要求"
 ---
 
 # Journal of Geophysical Research: Atmospheres (journal-of-geophysical-research-atmospheres)

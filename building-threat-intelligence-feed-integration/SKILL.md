@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building threat intelligence feed integration for this task
   - Help me apply building threat intelligence feed integration to my current project
-name_zh: "构建威胁情报情报源集成"
-description_zh: >-
-  构建威胁情报情报源集成：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁情报源集成管道"
+description_zh: "搭建自动化威胁情报源集成管道，将 STIX/TAXII、开源情报源和商业 TI 平台的数据摄入 SIEM 与安全工具，完成归一化、评分、去重并实现实时 IOC 匹配告警。"
 examples_zh:
-  - 使用构建威胁情报情报源集成处理此任务
-  - 帮我将构建威胁情报情报源集成应用到当前项目中
+  - "帮我设计一条从 AlienVault OTX、Abuse.ch 到 Splunk 的情报源接入与归一化管道"
+  - "给现有的多个威胁情报源做质量评估和去重，并统一成 STIX 2.1 格式"
 ---
 # Building Threat Intelligence Feed Integration
 

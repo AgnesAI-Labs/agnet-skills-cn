@@ -17,12 +17,11 @@ tags:
 examples:
   - Use analyzing lnk file and jump list artifacts for this task
   - Help me apply analyzing lnk file and jump list artifacts to my current project
-name_zh: "分析 LNK 文件 JUMP LIST 制品"
-description_zh: >-
-  分析 LNK 文件 JUMP LIST 制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "LNK 与 Jump List 痕迹分析"
+description_zh: "用 LECmd、JLECmd 以及手动解析 Shell Link 二进制格式分析 Windows LNK 快捷方式和 Jump List，还原文件访问与程序执行证据，即使目标文件已被删除；适用于 Windows 用户活动调查和取证时间线重建。"
 examples_zh:
-  - 使用分析 LNK 文件 JUMP LIST 制品处理此任务
-  - 帮我将分析 LNK 文件 JUMP LIST 制品应用到当前项目中
+  - "用 LECmd 和 JLECmd 解析这个目录里的 LNK 和 Jump List，还原用户打开过哪些文件"
+  - "目标文件已经删了，帮我从 LNK 快捷方式里提取原始路径和时间戳"
 ---
 
 # Analyzing LNK File and Jump List Artifacts

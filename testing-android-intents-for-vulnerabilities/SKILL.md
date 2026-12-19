@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing android intents for vulnerabilities for this task
   - Help me apply testing android intents for vulnerabilities to my current project
-name_zh: "测试 Android Intents 漏洞"
-description_zh: >-
-  测试 Android Intents 漏洞：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Android Intent 漏洞测试"
+description_zh: "通过 Intent 测试 Android 应用进程间通信安全，排查 Intent 注入、未授权组件访问、广播窃听、PendingIntent 劫持和 Content Provider 数据泄露，使用 Drozer 与 Frida 评估导出组件的攻击面。"
 examples_zh:
-  - 使用测试 Android Intents 漏洞处理此任务
-  - 帮我将测试 Android Intents 漏洞应用到当前项目中
+  - "用 Drozer 枚举这个 APK 导出的 activity 和 broadcast receiver，看有没有未授权访问"
+  - "帮我测试这个 Android 应用的 Intent 注入和 PendingIntent 劫持风险"
 ---
 # Testing Android Intents for Vulnerabilities
 

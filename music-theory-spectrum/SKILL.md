@@ -15,12 +15,11 @@ tags:
 examples:
   - Use music theory spectrum for this task
   - Help me apply music theory spectrum to my current project
-name_zh: "音乐理论 Spectrum"
-description_zh: >-
-  音乐理论 Spectrum：面向英文人文期刊的学术投稿与评审技能，围绕音乐理论 Spectrum提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "音乐理论谱期刊匹配"
+description_zh: "音乐理论稿件是否适合投 Music Theory Spectrum（美国音乐理论学会会刊，牛津大学出版社）：核对分析性或理论性论证的深度、精确记谱的乐谱证据、谱例与近距离分析期待、刊物体例和审稿规范，并提示直接拒稿风险。"
 examples_zh:
-  - 使用音乐理论 Spectrum处理此任务
-  - 帮我将音乐理论 Spectrum应用到当前项目中
+  - "我这篇关于申克分析的稿子，投 Music Theory Spectrum 合适吗？"
+  - "按 Music Theory Spectrum 的标准检查我的谱例格式和论证是否够分析深度"
 ---
 
 # Music Theory Spectrum (music-theory-spectrum)

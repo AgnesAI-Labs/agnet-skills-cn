@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecj referee strategy for this task
   - Help me apply ecj referee strategy to my current project
-name_zh: "ECJ 审稿策略"
-description_zh: >-
-  ECJ 审稿策略：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志审稿人策略"
+description_zh: "在投 The Economic Journal 前做预演式挑错：从一位要求严格的通识型审稿人视角，预判广泛兴趣、识别策略和机制方面的质疑，列出威胁清单并在正文中提前化解。"
 examples_zh:
-  - 使用ECJ 审稿策略处理此任务
-  - 帮我将ECJ 审稿策略应用到当前项目中
+  - "帮我从 The Economic Journal 审稿人的角度挑这篇稿子的问题：广泛兴趣够不够、机制有没有说清"
+  - "投稿前做一次 pre-mortem，列出 EJ 审稿人最可能提出的五个质疑并给出应对"
 ---
 
 # Referee Strategy & Pre-Mortem (ecj-referee-strategy)

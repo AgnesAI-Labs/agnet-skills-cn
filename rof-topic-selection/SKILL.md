@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rof topic selection for this task
   - Help me apply rof topic selection to my current project
-name_zh: "ROF 选题定位"
-description_zh: >-
-  ROF 选题定位：面向Review of Finance的学术投稿与评审技能，围绕ROF 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoF 金融评论选题定位"
+description_zh: "在估计或建模前判断金融想法是否够《金融评论》（RoF）的一般性兴趣门槛：是不是一阶问题、契不契合该刊实证与理论并重的范围，以及金融前三刊的审稿标准。"
 examples_zh:
-  - 使用ROF 选题定位处理此任务
-  - 帮我将ROF 选题定位应用到当前项目中
+  - "这个金融选题是不是太小众了，够不够投 RoF？"
+  - "帮我评估这个想法能否通过 Review of Finance 的一阶问题门槛"
 ---
 
 # Topic Selection (rof-topic-selection)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use corl writing style for this task
   - Help me apply corl writing style to my current project
-name_zh: "CORL 写作风格"
-description_zh: >-
-  CORL 写作风格：面向CoRL的学术投稿与评审技能，围绕CORL 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 写作规范"
+description_zh: "撰写或修改 CoRL 论文行文：开篇交代具身任务与学习成分、按评测规模校准论断、把必填的 Limitations 写成得分点、在 8 页内完成论证，并同时服务 ML 和机器人两类审稿人。"
 examples_zh:
-  - 使用CORL 写作风格处理此任务
-  - 帮我将CORL 写作风格应用到当前项目中
+  - "帮我按 CoRL 的双读者口味重写论文引言"
+  - "我的 CoRL 稿件 Limitations 写得很敷衍，帮我改写成有加分的部分"
 ---
 
 # CoRL Writing Style

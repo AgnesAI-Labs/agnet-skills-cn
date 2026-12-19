@@ -15,12 +15,11 @@ tags:
 examples:
   - Use humrel topic selection for this task
   - Help me apply humrel topic selection to my current project
-name_zh: "Humrel 选题定位"
-description_zh: >-
-  Humrel 选题定位：面向Human Relations的学术投稿与评审技能，围绕Humrel 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Human Relations 选题定位"
+description_zh: "判断一个工作场所或组织现象是否属于 Human Relations 的问题，并面向该刊跨学科的工作与社会读者框定研究问题，避免只是追热点（如 AI 与工作、平台劳动、混合办公）而缺少社会理论意义；不发展理论或编造证据。"
 examples_zh:
-  - 使用Humrel 选题定位处理此任务
-  - 帮我将Humrel 选题定位应用到当前项目中
+  - "我研究平台骑手的工作时间安排，这个题目是 Human Relations 该投的吗？"
+  - "AI 在职场里的应用这个热点怎么收窄成 Human Relations 愿意发的研究问题？"
 ---
 
 # Topic Selection (humrel-topic-selection)

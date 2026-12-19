@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigcomm supplementary for this task
   - Help me apply sigcomm supplementary to my current project
-name_zh: "Sigcomm 补充材料"
-description_zh: >-
-  Sigcomm 补充材料：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 补充材料"
+description_zh: "组织 ACM SIGCOMM 论文周边材料，划分12页正文、参考文献与可选附录的边界，保持主文自含并预判 shepherd 对附录必要性的审批，把扩展测量与证明放在篇幅之外。"
 examples_zh:
-  - 使用Sigcomm 补充材料处理此任务
-  - 帮我将Sigcomm 补充材料应用到当前项目中
+  - "这篇 SIGCOMM 论文的扩展测量放正文还是附录？"
+  - "按 SIGCOMM 要求检查主文是否自含、附录是否必要"
 ---
 
 # SIGCOMM Supplementary

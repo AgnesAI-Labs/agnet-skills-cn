@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cfe abstract for this task
   - Help me apply cfe abstract to my current project
-name_zh: "CFE 摘要"
-description_zh: >-
-  CFE 摘要：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE 摘要提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究摘要写作"
+description_zh: "起草或修改《财经研究》的中文摘要与英文 abstract：强制五句要素（中国现实问题、数据与识别、量化发现、机制异质性、贡献启示），逐句打磨并保证中英文语义对齐、关键词配套，清除“提供新视角”式空泛套话。"
 examples_zh:
-  - 使用CFE 摘要处理此任务
-  - 帮我将CFE 摘要应用到当前项目中
+  - "帮我把《财经研究》的中文摘要改成五句法，并检查中英文是否对齐"
+  - "摘要里全是“具有重要意义”，按财经研究的规范重写并配好关键词"
 ---
 
 # 摘要写作（cfe-abstract）

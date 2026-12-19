@@ -16,12 +16,11 @@ tags:
 examples:
   - Use en humanities journal workflow for this task
   - Help me apply en humanities journal workflow to my current project
-name_zh: "EN 人文期刊工作流"
-description_zh: >-
-  EN 人文期刊工作流：面向英文人文期刊的学术投稿与评审技能，围绕EN 人文期刊工作流提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "英文人文学科期刊工作流"
+description_zh: "英文人文学科期刊的投稿路由：覆盖 36 本人文学科期刊路线图，按子领域（历史、哲学、文学、古典学、艺术史、宗教、语言学、音乐学）、贡献类型（论证、阐释、理论、校勘）及刊物体例与评审惯例分类，再转入对应单刊技能。"
 examples_zh:
-  - 使用EN 人文期刊工作流处理此任务
-  - 帮我将EN 人文期刊工作流应用到当前项目中
+  - "我这篇英国史档案研究适合投哪些英文历史学期刊？帮我按人文学科路线图筛"
+  - "帮我根据子领域和贡献类型，在 36 本英文人文期刊里找最合适的投稿目标"
 ---
 
 # Humanities journal workflow (en-humanities-journal-workflow)

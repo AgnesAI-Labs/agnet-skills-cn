@@ -16,12 +16,11 @@ tags:
 examples:
   - Use processing stix taxii feeds for this task
   - Help me apply processing stix taxii feeds to my current project
-name_zh: "处理 STIX TAXII 情报源"
-description_zh: >-
-  处理 STIX TAXII 情报源：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "STIX/TAXII 情报源处理"
+description_zh: "通过 taxii2client 和 stix2 处理 TAXII 2.1 服务器下发的 STIX 2.1 威胁情报 bundle，校验对象结构、归一化为 MISP/OpenCTI 等消费系统格式，并自动投递给 SIEM 或 TIP。"
 examples_zh:
-  - 使用处理 STIX TAXII 情报源处理此任务
-  - 帮我将处理 STIX TAXII 情报源应用到当前项目中
+  - "帮我把 CISA AIS 的 TAXII 2.1 情报源接入进来并解析成 STIX 对象"
+  - "写个脚本校验这批 STIX bundle 是否符合 2.1 规范并导入 MISP"
 ---
 # Processing STIX/TAXII Feeds
 

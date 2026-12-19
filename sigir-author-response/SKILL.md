@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigir author response for this task
   - Help me apply sigir author response to my current project
-name_zh: "SIGIR 作者回复"
-description_zh: >-
-  SIGIR 作者回复：面向SIGIR的学术投稿与评审技能，围绕SIGIR 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 审稿回复"
+description_zh: "审稿意见到位后决定如何答复 SIGIR 审稿人，对基线不足、缺少显著性检验、测试集选择等 IR 评审异议分诊，在当期提供的答复机制内撰写，并在拒稿时规划重投路径。"
 examples_zh:
-  - 使用SIGIR 作者回复处理此任务
-  - 帮我将SIGIR 作者回复应用到当前项目中
+  - "SIGIR 审稿人质疑基线太弱和缺少显著性检验，该怎么答复？"
+  - "SIGIR 回复窗口很短，帮我分诊审稿意见并起草回复"
 ---
 
 # SIGIR Author Response

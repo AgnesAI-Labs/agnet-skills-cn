@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icassp supplementary for this task
   - Help me apply icassp supplementary to my current project
-name_zh: "Icassp 补充材料"
-description_zh: >-
-  Icassp 补充材料：面向ICASSP的学术投稿与评审技能，围绕Icassp 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 补充材料"
+description_zh: "在 ICASSP 没有评审附录的前提下，规划四页正文、可选第 5 页与公开发布之间的分工：管理 4+1 页篇幅，整理审稿人可能打开的音视频等多元素材，把推导和额外结果放到外部，并保证正文在单盲评审下自洽。"
 examples_zh:
-  - 使用Icassp 补充材料处理此任务
-  - 帮我将Icassp 补充材料应用到当前项目中
+  - "ICASSP 的第五页只能放什么？参考文献和伦理声明能不能占第 5 页？"
+  - "我有一段额外的消融结果和演示音频，ICASSP 投稿该怎么安排公开链接？"
 ---
 
 # ICASSP Supplementary

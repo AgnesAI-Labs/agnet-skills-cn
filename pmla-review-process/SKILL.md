@@ -16,11 +16,10 @@ examples:
   - Use pmla review process for this task
   - Help me apply pmla review process to my current project
 name_zh: "PMLA 审稿流程"
-description_zh: >-
-  PMLA 审稿流程：面向PMLA的学术投稿与评审技能，围绕PMLA 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "了解 PMLA 如何评审论文：至少两位审稿人的匿名盲审、编辑委员会最终决定、顾问委员会报告、MLA 会员资格要求以及匿名如何维持，帮助投稿前预判审稿关注点。"
 examples_zh:
-  - 使用PMLA 审稿流程处理此任务
-  - 帮我将PMLA 审稿流程应用到当前项目中
+  - "帮我解释 PMLA 的盲审流程和编辑委员会在决定中的角色"
+  - "投稿 PMLA 前帮我了解它的会员资格要求和匿名评审标准"
 ---
 
 # Review Process (pmla-review-process)

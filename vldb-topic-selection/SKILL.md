@@ -16,11 +16,10 @@ examples:
   - Use vldb topic selection for this task
   - Help me apply vldb topic selection to my current project
 name_zh: "VLDB 选题定位"
-description_zh: >-
-  VLDB 选题定位：面向VLDB的学术投稿与评审技能，围绕VLDB 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定项目是否属于 VLDB 以及该投哪个 PVLDB 类别：用数据管理原语检验契合度，在 Regular、EA&B、Scalable Data Science 和 Vision 之间选择，并对照 SIGMOD、ICDE、CIDR、EDBT、PODS、KDD、系统会议和 The VLDB Journal 分流。"
 examples_zh:
-  - 使用VLDB 选题定位处理此任务
-  - 帮我将VLDB 选题定位应用到当前项目中
+  - "我的索引结构论文该投 PVLDB 的 Regular 还是 Scalable Data Science？"
+  - "帮我判断这篇数据系统工作该投 VLDB 还是 SIGMOD"
 ---
 
 # VLDB Topic Selection

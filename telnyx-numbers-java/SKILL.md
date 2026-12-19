@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx numbers java for this task
   - Help me apply telnyx numbers java to my current project
-name_zh: "Telnyx 号码 Java"
-description_zh: >-
-  Telnyx 号码 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码搜索与订购（Java）"
+description_zh: "Telnyx Java SDK 示例，按地区、功能和覆盖范围搜索可用电话号码，下单订购并管理已购号码，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
-  - 使用Telnyx 号码 Java处理此任务
-  - 帮我将Telnyx 号码 Java应用到当前项目中
+  - "用 Java SDK 按地区搜索可用的美国本地号码并下单购买"
+  - "用 Java SDK，查一下带短信和语音功能的号码库存，再管理我刚买的号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

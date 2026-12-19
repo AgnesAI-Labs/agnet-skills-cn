@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychrev theory construction for this task
   - Help me apply psychrev theory construction to my current project
-name_zh: "Psychrev 理论 Construction"
-description_zh: >-
-  Psychrev 理论 Construction：面向Psychological Review的学术投稿与评审技能，围绕Psychrev 理论 Construction提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学评论理论构建"
+description_zh: "为《心理学评论》（Psychological Review）构建真正的理论或形式化、计算模型：把已界定的问题转化为明确假设、机制、形式结构和推导步骤。技能负责模型本身的搭建，不负责推导预测并用数据检验，也不设定边界条件与可识别性。"
 examples_zh:
-  - 使用Psychrev 理论 Construction处理此任务
-  - 帮我将Psychrev 理论 Construction应用到当前项目中
+  - "帮我把这个心理学现象建成一个明确假设和机制的理论模型，投 Psychological Review"
+  - "我的模型现在只有框图没有方程，帮我按《心理学评论》的要求补全形式化机制"
 ---
 
 # Theory & Model Construction (psychrev-theory-construction)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jse tju workflow for this task
   - Help me apply jse tju workflow to my current project
-name_zh: "JSE TJU 工作流程"
-description_zh: >-
-  JSE TJU 工作流程：面向Journal of Systems Engineering的学术投稿与评审技能，围绕JSE TJU 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "系统工程学报全流程路由"
+description_zh: "《系统工程学报》投稿的流程路由：先判断稿件属于系统理论与复杂系统、优化运筹、预测、实证等哪条研究主线及当前阶段，再指向下一个 jse-tju 子技能，避免机械跑完所有技能。"
 examples_zh:
-  - 使用JSE TJU 工作流程处理此任务
-  - 帮我将JSE TJU 工作流程应用到当前项目中
+  - "刚开始写《系统工程学报》论文，帮我判断研究主线和下一步该用哪个技能"
+  - "我的初稿写完了，帮我定位是哪种系统研究、该进入哪个环节"
 ---
 
 # 《系统工程学报》全流程路由（jse-tju-workflow）

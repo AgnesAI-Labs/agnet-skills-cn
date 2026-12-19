@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aos workflow for this task
   - Help me apply aos workflow to my current project
-name_zh: "AOS 工作流程"
-description_zh: >-
-  AOS 工作流程：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会投稿流程"
+description_zh: "《会计、组织与社会》稿件全流程的路由入口，根据当前所处阶段（选题、方法、理论、写作、投稿、审稿回复）指出下一步该用哪个 aos-* 子技能，本身不替代各专项技能。"
 examples_zh:
-  - 使用AOS 工作流程处理此任务
-  - 帮我将AOS 工作流程应用到当前项目中
+  - "刚开始写 AOS 稿子，不知道现在该先用选题定位还是理论构建的技能"
+  - "AOS 稿子现在卡在审稿回复阶段，应该走哪个技能？"
 ---
 
 # Accounting, Organizations and Society Workflow (aos-workflow)

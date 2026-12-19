@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mind workflow for this task
   - Help me apply mind workflow to my current project
-name_zh: "MIND 工作流程"
-description_zh: >-
-  MIND 工作流程：面向MIND的学术投稿与评审技能，围绕MIND 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心灵项目流程"
+description_zh: "Mind 投稿的总入口路由：先确认论文是否有一个明确论点和站得住的论证，再按当前进度和体裁（article、discussion、book review、critical notice）导向对应的 Mind 子技能，不直接代写内容。"
 examples_zh:
-  - 使用MIND 工作流程处理此任务
-  - 帮我将MIND 工作流程应用到当前项目中
+  - "我刚想给 Mind 投稿但不知道第一步该从选题还是论证入手，该走哪个流程？"
+  - "决定信回来了，按 Mind 的流程接下来该用哪个技能处理修改和回复？"
 ---
 
 # Mind Workflow Router (mind-workflow)

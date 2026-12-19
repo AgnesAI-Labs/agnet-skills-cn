@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icml author response for this task
   - Help me apply icml author response to my current project
-name_zh: "ICML 作者回复"
-description_zh: >-
-  ICML 作者回复：面向ICML的学术投稿与评审技能，围绕ICML 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICML 审稿回复"
+description_zh: "在 OpenReview 双盲约束下起草 ICML审稿回复与作者讨论回复：ICML 2027 允许审稿人和作者后续轮次（每轮上限 5000 字符），反馈期不能上传修订论文，需要按正确性、新颖性、重要性、清晰度、伦理和可复现性对质疑分类并保持匿名。"
 examples_zh:
-  - 使用ICML 作者回复处理此任务
-  - 帮我将ICML 作者回复应用到当前项目中
+  - "ICML 的 rebuttal 限 5000 字符，帮我按正确性、新颖性和清晰度整理三位审稿人的质疑"
+  - "ICML 允许后续追加讨论轮次，第二轮回复该怎么聚焦还有争议的问题"
 ---
 
 # ICML Author Response

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx fax javascript for this task
   - Help me apply telnyx fax javascript to my current project
-name_zh: "Telnyx 传真 JavaScript"
-description_zh: >-
-  Telnyx 传真 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 传真收发（JavaScript）"
+description_zh: "用 Telnyx Node.js SDK 以编程方式发送和接收传真，管理传真应用与传真媒体。"
 examples_zh:
-  - 使用Telnyx 传真 JavaScript处理此任务
-  - 帮我将Telnyx 传真 JavaScript应用到当前项目中
+  - "用 JS SDK 发送 Telnyx 传真"
+  - "帮我用 Node 下载刚收到的传真文件"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

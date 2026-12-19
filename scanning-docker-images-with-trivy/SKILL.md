@@ -15,12 +15,11 @@ tags:
 examples:
   - Use scanning docker images with trivy for this task
   - Help me apply scanning docker images with trivy to my current project
-name_zh: "扫描 Docker 镜像 Trivy"
-description_zh: >-
-  扫描 Docker 镜像 Trivy：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Trivy Docker 镜像扫描"
+description_zh: "用 Trivy 扫描单个 Docker 镜像中的 OS 包与语言依赖漏洞、配置错误、泄露密钥和许可证违规，输出 SARIF、CycloneDX 或 SPDX 格式结果，适用于镜像门禁、CI 接入和事件调查。"
 examples_zh:
-  - 使用扫描 Docker 镜像 Trivy处理此任务
-  - 帮我将扫描 Docker 镜像 Trivy应用到当前项目中
+  - "扫一下这个本地 Docker 镜像，输出 SARIF 报告并列出高危漏洞"
+  - "用 .trivyignore 忽略已确认的误报，然后重新扫描这个镜像并设置 --exit-code"
 ---
 # Scanning Docker Images with Trivy
 

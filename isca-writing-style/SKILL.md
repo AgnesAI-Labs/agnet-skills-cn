@@ -15,11 +15,10 @@ examples:
   - Use isca writing style for this task
   - Help me apply isca writing style to my current project
 name_zh: "ISCA 写作风格"
-description_zh: >-
-  ISCA 写作风格：面向ISCA的学术投稿与评审技能，围绕ISCA 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写或修改 ISCA 论文的正文：围绕一个体系结构洞察组织 11 页内容，用实测数据写动机部分，以评审可核查的精度描述机制并让图表承载设计，同时让定量结论与建模工具的能力相匹配。"
 examples_zh:
-  - 使用ISCA 写作风格处理此任务
-  - 帮我将ISCA 写作风格应用到当前项目中
+  - "帮我按 ISCA 的风格重写动机部分，用实测数据说明问题"
+  - "审稿人说机制描述不够清楚，帮我把缓存替换机制的伪代码和图表改到可核查的精度"
 ---
 
 # ISCA Writing Style

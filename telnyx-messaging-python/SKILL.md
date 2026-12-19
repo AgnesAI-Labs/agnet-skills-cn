@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx messaging python for this task
   - Help me apply telnyx messaging python to my current project
-name_zh: "Telnyx 消息 Python"
-description_zh: >-
-  Telnyx 消息 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 短信与 MMS 收发（Python）"
+description_zh: "Telnyx Python SDK 示例，发送和接收 SMS/MMS，处理退订（opt-out）和送达状态 webhook，用于通知、2FA 验证码及消息类应用，说明 TELNYX_API_KEY 读取和异常处理。"
 examples_zh:
-  - 使用Telnyx 消息 Python处理此任务
-  - 帮我将Telnyx 消息 Python应用到当前项目中
+  - "用 Python SDK 给新注册用户发一条 2FA 验证码短信"
+  - "用 Python SDK，帮我处理短信退订回调并排查 MMS 送达 webhook 没触发的问题"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

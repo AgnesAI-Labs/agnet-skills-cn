@@ -15,12 +15,11 @@ tags:
 examples:
   - Use popl artifact evaluation for this task
   - Help me apply popl artifact evaluation to my current project
-name_zh: "POPL 制品评估"
-description_zh: >-
-  POPL 制品评估：面向POPL的学术投稿与评审技能，围绕POPL 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POPL 产物评估"
+description_zh: "为有条件录用的 POPL 论文打包产物评估材料，尤其是 Coq、Lean、Agda 或 Isabelle 的机械化证明：满足无 admit 无 sorry 的完整性要求、建立定理到证明的映射、固定工具链版本，争取 Functional、Reusable、Available 徽章。"
 examples_zh:
-  - 使用POPL 制品评估处理此任务
-  - 帮我将POPL 制品评估应用到当前项目中
+  - "帮我把 Lean 形式化证明打包成 POPL 产物评估材料，确保没有 sorry"
+  - "POPL AE 要求论文定理对应到证明文件，帮我做一份映射表并锁定工具链"
 ---
 
 # POPL Artifact Evaluation

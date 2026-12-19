@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejpol topic selection for this task
   - Help me apply aejpol topic selection to my current project
-name_zh: "Aejpol 选题定位"
-description_zh: >-
-  Aejpol 选题定位：面向AEJ Economic Policy的学术投稿与评审技能，围绕Aejpol 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 经济政策选题定位"
+description_zh: "核实项目是否适合《美国经济杂志：经济政策》（AEJ: Economic Policy），而非 J. Public Economics、AEJ: Applied 或 AER，并凝练政策问题及其福利、成本收益或分配含义，强调具体政策工具与广泛读者兴趣。"
 examples_zh:
-  - 使用Aejpol 选题定位处理此任务
-  - 帮我将Aejpol 选题定位应用到当前项目中
+  - "这个税收抵免评估该投 AEJ Policy 还是 JPubE？帮我判断契合度"
+  - "我的结果很干净，但怎么把它改写成有政策问题和福利含义的选题？"
 ---
 
 # Topic Selection & Policy-Question Fit (aejpol-topic-selection)

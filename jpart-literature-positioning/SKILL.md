@@ -16,11 +16,10 @@ examples:
   - Use jpart literature positioning for this task
   - Help me apply jpart literature positioning to my current project
 name_zh: "JPART 文献定位"
-description_zh: >-
-  JPART 文献定位：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让 JPART 稿件与具体的公共管理理论对话（公共服务动机、繁文缛节、代表性、绩效、治理等）挂钩，说明论文推进了哪场争论，从而读起来是理论贡献而非孤立数据点。"
 examples_zh:
-  - 使用JPART 文献定位处理此任务
-  - 帮我将JPART 文献定位应用到当前项目中
+  - "审稿人说我的 JPART 论文没接上公共服务动机理论，帮我重新定位"
+  - "帮我把 JPART 引言改写成推进具体公共管理理论对话"
 ---
 
 # Literature Positioning (jpart-literature-positioning)

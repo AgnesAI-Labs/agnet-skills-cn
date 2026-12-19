@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing privilege escalation assessment for this task
   - Help me apply performing privilege escalation assessment to my current project
-name_zh: "执行权限提升评估"
-description_zh: >-
-  执行权限提升评估：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "权限提升评估"
+description_zh: "在已获得低权限访问的 Linux 和 Windows 主机上枚举错误配置、脆弱服务、内核漏洞、SUID 二进制、未加引号的服务路径和凭据存储，找出提权到 root 或 SYSTEM 的路径。"
 examples_zh:
-  - 使用执行权限提升评估处理此任务
-  - 帮我将执行权限提升评估应用到当前项目中
+  - "假设我现在只有普通用户权限，帮我在这台 Linux 上找提权到 root 的路子"
+  - "检查这台 Windows 有没有 unquoted service path 和可滥用的配置来提权"
 ---
 # Performing Privilege Escalation Assessment
 

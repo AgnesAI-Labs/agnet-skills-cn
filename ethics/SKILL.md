@@ -13,12 +13,11 @@ tags:
 examples:
   - Use ethics for this task
   - Help me apply ethics to my current project
-name_zh: "伦理"
-description_zh: >-
-  伦理：面向英文人文期刊的学术投稿与评审技能，围绕伦理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "伦理学期刊匹配"
+description_zh: "判断道德、政治或法哲学稿件是否适合投 University of Chicago Press 的 Ethics 期刊，涵盖理论伦理学、元伦理学、应用伦理等方向，并核对规范性论证的说服力、原创性、立场交锋和双盲投稿惯例。"
 examples_zh:
-  - 使用伦理处理此任务
-  - 帮我将伦理应用到当前项目中
+  - "我的应用伦理论文能投 Ethics 期刊吗？它要有理论层面的贡献吗？"
+  - "帮我看这篇规范伦理学的稿件是否符合 Ethics 的选题和写作标准"
 ---
 
 # Ethics (ethics)

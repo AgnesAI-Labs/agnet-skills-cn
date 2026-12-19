@@ -15,12 +15,11 @@ tags:
 examples:
   - Use foundations of computational mathematics for this task
   - Help me apply foundations of computational mathematics to my current project
-name_zh: "Foundations Computational Mathematics 技能"
-description_zh: >-
-  Foundations Computational Mathematics 技能：面向英文学术期刊的学术投稿与评审技能，围绕Foundations Computational Mathematics 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算数学基础期刊匹配"
+description_zh: "跨数学与计算交叉领域的手稿，投 Springer 的 Foundations of Computational Mathematics 前用它判断契合度：该刊要求以定理证明为核心的严谨数学基础，覆盖数值分析、逼近与复杂性、优化、计算几何拓扑和信息复杂性。"
 examples_zh:
-  - 使用Foundations Computational Mathematics 技能处理此任务
-  - 帮我将Foundations Computational Mathematics 技能应用到当前项目中
+  - "我的数值优化理论论文适合投 Foundations of Computational Mathematics 吗？"
+  - "对照 FoCM 的偏好检查这篇论文的定理贡献是否足够基础"
 ---
 
 # Foundations of Computational Mathematics (foundations-of-computational-mathematics)

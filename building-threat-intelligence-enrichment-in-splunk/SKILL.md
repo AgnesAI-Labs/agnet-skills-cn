@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building threat intelligence enrichment in splunk for this task
   - Help me apply building threat intelligence enrichment in splunk to my current project
-name_zh: "构建威胁情报富化 Splunk"
-description_zh: >-
-  构建威胁情报富化 Splunk：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Splunk 威胁情报富化"
+description_zh: "在 Splunk Enterprise Security 中构建自动化 IOC 富化管道，把威胁情报源摄入 KV Store 集合，借助查找表、模块化输入和威胁情报框架与安全事件关联匹配，缩短 SOC 分诊时间。"
 examples_zh:
-  - 使用构建威胁情报富化 Splunk处理此任务
-  - 帮我将构建威胁情报富化 Splunk应用到当前项目中
+  - "把 MISP 和 VirusTotal 的威胁情报源接进 Splunk ES，用 lookup 关联安全事件"
+  - "帮我配置 Splunk 威胁情报框架，让匹配到 IOC 的事件自动打标签告警"
 ---
 
 # Building Threat Intelligence Enrichment in Splunk

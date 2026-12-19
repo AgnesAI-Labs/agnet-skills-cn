@@ -14,12 +14,11 @@ tags:
 examples:
   - Use psychbull rebuttal for this task
   - Help me apply psychbull rebuttal to my current project
-name_zh: "Psychbull 审稿回复"
-description_zh: >-
-  Psychbull 审稿回复：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报审稿回复"
+description_zh: "为《心理学公报》（Psychological Bulletin）的修改重投撰写答复信：审稿意见常涉及重新检索、追加研究或新的偏倚与调节分析，任何改动都会牵动下游估计、表格和图形，答复必须在不破坏元分析内部一致性和已存放材料的前提下说服每位审稿人和编辑。只组织答复，不编造结果。"
 examples_zh:
-  - 使用Psychbull 审稿回复处理此任务
-  - 帮我将Psychbull 审稿回复应用到当前项目中
+  - "Psychological Bulletin 的 R&R 要求扩大检索并补做偏倚分析，帮我写回复信并规划修订"
+  - "审稿人意见牵涉重算效应量，帮我梳理哪些表格和图形需要同步更新并在答复中说明"
 ---
 
 # R&R Rebuttal (psychbull-rebuttal)

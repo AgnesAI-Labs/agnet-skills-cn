@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conbio submission for this task
   - Help me apply conbio submission to my current project
-name_zh: "Conbio 投稿"
-description_zh: >-
-  Conbio 投稿：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学投稿检查"
+description_zh: "通过 Wiley 的 ScholarOne Manuscript Central 向《Conservation Biology》投稿前的最终预检，核对文章类型、双盲匿名、字数与摘要上限、Style Guide 格式、数据可用性声明和各项声明。"
 examples_zh:
-  - 使用Conbio 投稿处理此任务
-  - 帮我将Conbio 投稿应用到当前项目中
+  - "明天要投 Conservation Biology，帮我做一遍投稿前预检"
+  - "帮我检查 ScholarOne 上传的稿件有没有泄露作者信息"
 ---
 
 # Submission Preflight (conbio-submission)

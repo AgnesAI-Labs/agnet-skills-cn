@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbes review process for this task
   - Help me apply jbes review process to my current project
-name_zh: "JBES 审稿流程"
-description_zh: >-
-  JBES 审稿流程：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》审稿流程"
+description_zh: "帮助作者规划《商业与经济统计杂志》（JBES）审稿流程：多位副主编轮值模式、方法审稿人重点审查什么，以及讨论论文传统。"
 examples_zh:
-  - 使用JBES 审稿流程处理此任务
-  - 帮我将JBES 审稿流程应用到当前项目中
+  - "投 JBES 之前，帮我了解多位副主编的审稿结构和方法审稿人最看重什么"
+  - "我的 JBES 论文有没有可能走讨论论文渠道，帮我判断"
 ---
 
 # Review Process (jbes-review-process)

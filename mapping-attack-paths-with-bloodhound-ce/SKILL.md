@@ -16,12 +16,11 @@ tags:
 examples:
   - Use mapping attack paths with bloodhound ce for this task
   - Help me apply mapping attack paths with bloodhound ce to my current project
-name_zh: "映射攻击 PATHS BloodHound CE"
-description_zh: >-
-  映射攻击 PATHS BloodHound CE：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "BloodHound CE 攻击路径分析"
+description_zh: "用 SharpHound 采集 Active Directory 数据、AzureHound 采集 Entra ID 数据并导入 BloodHound Community Edition，通过内置查询和自定义 Cypher 分析本地、云端及混合环境的权限提升链。"
 examples_zh:
-  - 使用映射攻击 PATHS BloodHound CE处理此任务
-  - 帮我将映射攻击 PATHS BloodHound CE应用到当前项目中
+  - "用 SharpHound 采集域数据导入 BloodHound CE，找出低权限用户到 Domain Admins 的攻击路径"
+  - "在 BloodHound CE 里写一条自定义 Cypher 查询分析混合环境的权限提升链"
 ---
 # Mapping Attack Paths with BloodHound CE
 

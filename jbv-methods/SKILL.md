@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jbv methods for this task
   - Help me apply jbv methods to my current project
-name_zh: "JBV 方法"
-description_zh: >-
-  JBV 方法：面向Journal of Business Venturing的学术投稿与评审技能，围绕JBV 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "企业创业杂志研究设计"
+description_zh: "设计或辩护 Journal of Business Venturing 稿件的创业研究方案：在创业面板、实验、定性过程研究和混合方法之间匹配理论优先的多元方法，并提前处理选择、生存和新型数据集问题。"
 examples_zh:
-  - 使用JBV 方法处理此任务
-  - 帮我将JBV 方法应用到当前项目中
+  - "我想研究创业团队如何调整商业模式，按 JBV 的偏好看该用定性过程研究还是实验设计？"
+  - "审稿人说我用横截面问卷证明不了创业过程，帮我和 Journal of Business Venturing 的研究设计要求对齐"
 ---
 
 # Methods & Research Design (jbv-methods)

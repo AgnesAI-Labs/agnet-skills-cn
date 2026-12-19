@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jle referee strategy for this task
   - Help me apply jle referee strategy to my current project
-name_zh: "JLE 审稿策略"
-description_zh: >-
-  JLE 审稿策略：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志审稿人策略"
+description_zh: "以 JLE 法经济学审稿人的视角预判可能的质疑并提前设防，围绕 JLE 的单盲评审机制规划哪些稳健性检验现在做、哪些留到返修。"
 examples_zh:
-  - 使用JLE 审稿策略处理此任务
-  - 帮我将JLE 审稿策略应用到当前项目中
+  - "按 JLE 单盲审稿的特点，帮我模拟审稿人最可能攻击哪些法律识别环节"
+  - "我拿不准哪些稳健性检验趁投稿前做、哪些留到返修，帮我按 JLE 审稿人视角排一下"
 ---
 
 # Referee Strategy (jle-referee-strategy)

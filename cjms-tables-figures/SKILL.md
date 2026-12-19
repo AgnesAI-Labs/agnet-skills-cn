@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cjms tables figures for this task
   - Help me apply cjms tables figures to my current project
-name_zh: "CJMS 表格与图表"
-description_zh: >-
-  CJMS 表格与图表：面向Chinese Journal of Management Science的学术投稿与评审技能，围绕CJMS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国管理科学图表规范"
+description_zh: "规范《中国管理科学》稿件中的图表、公式和算法框：三线表、最优值加粗、均值方差报告、用公式编译器排印并统一编号的公式、Algorithm 算法框，以及收敛图和敏感性图的清晰排版。"
 examples_zh:
-  - 使用CJMS 表格与图表处理此任务
-  - 帮我将CJMS 表格与图表应用到当前项目中
+  - "帮我把这篇中国管理科学稿件的表格改成三线表，公式统一编号并用公式编辑器排印"
+  - "我的收敛图和敏感性图挤在一起，帮我按期刊规范重新设计图件"
 ---
 
 # 图表与公式规范（cjms-tables-figures）

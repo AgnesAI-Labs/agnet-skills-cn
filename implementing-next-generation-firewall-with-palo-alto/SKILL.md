@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing next generation firewall with palo alto for this task
   - Help me apply implementing next generation firewall with palo alto to my current project
-name_zh: "实施 NEXT Generation 防火墙 Palo Alto"
-description_zh: >-
-  实施 NEXT Generation 防火墙 Palo Alto：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Palo Alto 下一代防火墙"
+description_zh: "端到端配置 Palo Alto Networks 下一代防火墙，涵盖 App-ID 应用感知策略、User-ID 身份识别、基于区域的安全规则、SSL 解密以及 Content-ID 威胁防护配置文件，从端口式规则迁移到应用与身份感知策略。"
 examples_zh:
-  - 使用实施 NEXT Generation 防火墙 Palo Alto处理此任务
-  - 帮我将实施 NEXT Generation 防火墙 Palo Alto应用到当前项目中
+  - "把现有基于端口的防火墙规则翻译成 Palo Alto 的 App-ID 应用策略"
+  - "在 Palo Alto NGFW 上开启 SSL 解密并配置 Content-ID 防护配置文件"
 ---
 
 # Implementing Next-Generation Firewall with Palo Alto

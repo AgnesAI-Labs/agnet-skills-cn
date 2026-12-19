@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pubar theory building for this task
   - Help me apply pubar theory building to my current project
-name_zh: "PUBAR 理论构建"
-description_zh: >-
-  PUBAR 理论构建：面向Public Administration Review的学术投稿与评审技能，围绕PUBAR 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共行政评论理论构建"
+description_zh: "把《公共行政评论》（PAR）论文的理论论证构建成既能推进公共管理理论、又能指导实践的贡献：要求提出清晰可迁移的机制、明确的适用条件，以及站得住脚的实践意义。技能负责搭建论证结构，不运行分析。"
 examples_zh:
-  - 使用PUBAR 理论构建处理此任务
-  - 帮我将PUBAR 理论构建应用到当前项目中
+  - "帮我把这篇 PAR 的实证结果提炼成一个带适用条件的公共管理理论机制"
+  - "我的公共行政评论稿件被说理论贡献不足，帮我重写论证部分"
 ---
 
 # Theory & Argument Building (pubar-theory-building)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmod writing style for this task
   - Help me apply sigmod writing style to my current project
-name_zh: "SIGMOD 写作风格"
-description_zh: >-
-  SIGMOD 写作风格：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 写作风格"
+description_zh: "修订 SIGMOD 研究论文的行文与结构，首页呈现数据管理读者预期的框架、运行示例与架构图，把系统主张限定在实测负载内，采用第三人称匿名表述并在12页 ACM 模板内讲清系统论证。"
 examples_zh:
-  - 使用SIGMOD 写作风格处理此任务
-  - 帮我将SIGMOD 写作风格应用到当前项目中
+  - "按 SIGMOD 的数据管理写作惯例改写论文首页"
+  - "帮我检查系统论文里的加速比声明是否超出实测负载"
 ---
 
 # SIGMOD Writing Style

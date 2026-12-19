@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ipsn submission for this task
   - Help me apply ipsn submission to my current project
-name_zh: "IPSN 投稿"
-description_zh: >-
-  IPSN 投稿：面向IPSN的学术投稿与评审技能，围绕IPSN 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IPSN 投稿检查"
+description_zh: "核查 IPSN 投稿的 HotCRP 提交准备：决定投 IP 还是 SPOTS 赛道，按 ACM Primary Article Template 把全文压在含所有内容不超过 12 页，检查面向硬件与部署论文的双盲清理、数据集和产物链接，并排查直接拒稿风险；因 IPSN 已并入 SenSys，需对照最新征稿。"
 examples_zh:
-  - 使用IPSN 投稿处理此任务
-  - 帮我将IPSN 投稿应用到当前项目中
+  - "论文定稿了，帮我按 IPSN 投稿要求做上传前检查，顺便判断该投 IP 还是 SPOTS"
+  - "帮我扫一遍 IPSN 匿名稿，看看有没有暴露测试床型号或作者信息的地方"
 ---
 
 # IPSN Submission

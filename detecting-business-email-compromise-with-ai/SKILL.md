@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting business email compromise with ai for this task
   - Help me apply detecting business email compromise with ai to my current project
-name_zh: "检测商业邮件失陷 AI"
-description_zh: >-
-  检测商业邮件失陷 AI：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AI 商务邮件欺诈检测"
+description_zh: "部署基于 AI 和 NLP 的检测系统，通过分析写作风格、行为模式和上下文异常识别商务邮件欺诈，捕捉能绕过传统规则过滤器的伪造邮件。"
 examples_zh:
-  - 使用检测商业邮件失陷 AI处理此任务
-  - 帮我将检测商业邮件失陷 AI应用到当前项目中
+  - "用 NLP 模型分析这封疑似冒充 CFO 的邮件写作风格是否异常"
+  - "帮我们搭一套基于 AI 的商务邮件欺诈检测流程来分析邮件行为特征"
 ---
 # Detecting Business Email Compromise with AI
 

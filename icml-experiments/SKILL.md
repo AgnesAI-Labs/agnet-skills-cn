@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icml experiments for this task
   - Help me apply icml experiments to my current project
-name_zh: "ICML 实验"
-description_zh: >-
-  ICML 实验：面向ICML的学术投稿与评审技能，围绕ICML 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICML 实验设计"
+description_zh: "在 ICML 投稿或审稿回复前压测实验证据：强而调优的基线、隔离单一机制的消融、种子方差与置信区间、算力披露、数据泄漏与划分检查、可复现性、负面结果，以及是否符合 ICML 对 soundness、originality、significance 的评分。"
 examples_zh:
-  - 使用ICML 实验处理此任务
-  - 帮我将ICML 实验应用到当前项目中
+  - "ICML 审稿人质疑我的实验数据有泄漏，帮我检查划分构造和去重过程"
+  - "帮我补上 ICML 论文各实验的种子方差、置信区间和算力开销"
 ---
 
 # ICML Experiments

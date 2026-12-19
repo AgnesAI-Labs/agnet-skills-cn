@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ccs author response for this task
   - Help me apply ccs author response to my current project
-name_zh: "CCS 作者回复"
-description_zh: >-
-  CCS 作者回复：面向ACM CCS的学术投稿与评审技能，围绕CCS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 作者答复"
+description_zh: "在 ACM CCS 的 HotCRP 作者答复窗口内撰写审稿回复：回应威胁模型质疑、自适应攻击反驳、伦理与漏洞披露问题及匿名约束，针对对抗性审稿人和领域主席关心的决定性问题给出聚焦的答复。"
 examples_zh:
-  - 使用CCS 作者回复处理此任务
-  - 帮我将CCS 作者回复应用到当前项目中
+  - "ACM CCS 的 rebuttal 窗口开了，审稿人说我的攻击没考虑自适应对手，怎么写答复？"
+  - "帮我把这轮 CCS 的作者答复按领域主席最关心的决策点重新组织"
 ---
 
 # CCS Author Response

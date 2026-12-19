@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of climate for this task
   - Help me apply journal of climate to my current project
-name_zh: "期刊气候"
-description_zh: >-
-  期刊气候：面向农业与环境期刊的学术投稿与评审技能，围绕期刊气候提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《气候杂志》期刊匹配"
+description_zh: "《气候杂志》（Journal of Climate，美国气象学会 AMS 主办）要求对区域到全球尺度的气候动力、变率、变化、可预报性或诊断做出贡献，并具备严格分析和模式评估；该技能判断气候动力学或气候变率稿件是否对口，局部天气案例或仅套用气候数据的影响类论文契合度差。"
 examples_zh:
-  - 使用期刊气候处理此任务
-  - 帮我将期刊气候应用到当前项目中
+  - "我的大尺度气候变率研究适合投 Journal of Climate 还是区域气候刊？帮我评估"
+  - "帮我把这篇气候模式评估论文按《气候杂志》强调的气候科学贡献和统计严谨性重写摘要"
 ---
 
 # Journal of Climate (journal-of-climate)

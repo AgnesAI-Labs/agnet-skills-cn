@@ -15,12 +15,11 @@ tags:
 examples:
   - Use smr software and reproducibility for this task
   - Help me apply smr software and reproducibility to my current project
-name_zh: "SMR 软件与可复现性"
-description_zh: >-
-  SMR 软件与可复现性：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 软件与可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SMR 软件与复现"
+description_zh: "准备 SMR 论文的软件包、代码、数据与复现材料：提供接口清晰的 R、Stata 或 Python 实现和最小运行示例，用脚本重现每张表、图和模拟，并撰写该刊的数据与代码可用性声明。"
 examples_zh:
-  - 使用SMR 软件与可复现性处理此任务
-  - 帮我将SMR 软件与可复现性应用到当前项目中
+  - "帮我把 SMR 方法论文的估计量整理成可发布的 R 包并写复现脚本"
+  - "SMR 要交代数据与代码可用性声明，帮我准备软件和复现材料清单"
 ---
 
 # SMR Software and Reproducibility

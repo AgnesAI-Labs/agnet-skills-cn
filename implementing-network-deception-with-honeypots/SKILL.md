@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing network deception with honeypots for this task
   - Help me apply implementing network deception with honeypots to my current project
-name_zh: "实施网络欺骗 Honeypots"
-description_zh: >-
-  实施网络欺骗 Honeypots：欺骗技术领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络蜜罐欺骗"
+description_zh: "使用 OpenCanary、T-Pot 或 Cowrie 部署和管理网络蜜罐，发现未授权访问、横向移动和攻击者侦察，为网络入侵提供早期预警信号。"
 examples_zh:
-  - 使用实施网络欺骗 Honeypots处理此任务
-  - 帮我将实施网络欺骗 Honeypots应用到当前项目中
+  - "用 T-Pot 部署一个网络蜜罐，记录攻击者的扫描和暴力破解行为"
+  - "怎么在 DMZ 放几台 OpenCanary 和 Cowrie 蜜罐，并接入告警？"
 ---
 
 # Implementing Network Deception with Honeypots

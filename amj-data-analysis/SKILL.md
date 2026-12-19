@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amj data analysis for this task
   - Help me apply amj data analysis to my current project
-name_zh: "AMJ 数据分析"
-description_zh: >-
-  AMJ 数据分析：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊数据分析"
+description_zh: "为 AMJ 稿件执行和报告统计分析：测量效度、共同方法偏差、合适估计方法（HLM、SEM、面板、实验）、内生性与稳健性检验，并正确检验和报告交互与中介效应。"
 examples_zh:
-  - 使用AMJ 数据分析处理此任务
-  - 帮我将AMJ 数据分析应用到当前项目中
+  - "我的嵌套数据该用 HLM 还是普通回归，帮我按 AMJ 标准定估计方法"
+  - "审稿人质疑共同方法偏差和内生性，帮我补分析和稳健性检验"
 ---
 
 # Data Analysis & Validity (amj-data-analysis)

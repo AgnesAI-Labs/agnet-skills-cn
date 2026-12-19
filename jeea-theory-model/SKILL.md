@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeea theory model for this task
   - Help me apply jeea theory model to my current project
-name_zh: "JEEA 理论模型"
-description_zh: >-
-  JEEA 理论模型：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志理论模型"
+description_zh: "打磨《欧洲经济学会杂志》稿件中的理论或结构模型，让假设有依据且在结果中恰当起作用，结论足够一般而不依赖便利的函数形式，并用文字讲清经济直觉与反事实含义。"
 examples_zh:
-  - 使用JEEA 理论模型处理此任务
-  - 帮我将JEEA 理论模型应用到当前项目中
+  - "审稿人说我的命题只是特例，帮我检查模型假设并加强一般性"
+  - "帮我给 JEEA 理论稿的模型补上经济直觉和可检验的比较静态"
 ---
 
 # Theory & Model Craft (jeea-theory-model)

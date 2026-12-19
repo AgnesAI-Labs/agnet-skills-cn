@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jimf writing style for this task
   - Help me apply jimf writing style to my current project
-name_zh: "JIMF 写作风格"
-description_zh: >-
-  JIMF 写作风格：面向Journal of International Money and Finance的学术投稿与评审技能，围绕JIMF 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际货币与金融杂志写作规范"
+description_zh: "让 JIMF 稿件的摘要、引言、Highlights 和正文面向国际金融读者：直截了当的实证与政策导向，尽早给出核心数字和机制，区别于理论期刊或公司金融文风。"
 examples_zh:
-  - 使用JIMF 写作风格处理此任务
-  - 帮我将JIMF 写作风格应用到当前项目中
+  - "帮我把 JIMF 引言重写成先抛国际问题和核心数字的结构"
+  - "我的摘要超过 250 词且太虚，帮我压缩并补上 Highlights 和关键词"
 ---
 
 # Writing Style (jimf-writing-style)

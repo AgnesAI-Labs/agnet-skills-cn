@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sensys submission for this task
   - Help me apply sensys submission to my current project
-name_zh: "Sensys 投稿"
-description_zh: >-
-  Sensys 投稿：面向SenSys的学术投稿与评审技能，围绕Sensys 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 投稿检查"
+description_zh: "对 SenSys 投稿做上传前最终审核，确认当届 HotCRP 站点与开放截稿轮次、AoE 截止时间、12/6页双栏上限，并完成包含硬件与部署信息在内的双盲排查及第二截稿重投约定核对。"
 examples_zh:
-  - 使用Sensys 投稿处理此任务
-  - 帮我将Sensys 投稿应用到当前项目中
+  - "上传前帮我检查 SenSys 投稿的页数、双盲和 HotCRP 站点"
+  - "核对 SenSys 的 AoE 截止时间和12/6页双栏限制"
 ---
 
 # SenSys Submission

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use lang research design for this task
   - Help me apply lang research design to my current project
-name_zh: "LANG 研究设计"
-description_zh: >-
-  LANG 研究设计：面向Language Linguistic Society的学术投稿与评审技能，围绕LANG 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Language 研究设计"
+description_zh: "用相应子领域的标准论证《Language》稿件的实证设计，覆盖田野诱导调查、语料构建、语音测量、实验，或历时与类型学样本，确保设计能支持理论主张；只论证设计，不执行分析。"
 examples_zh:
-  - 使用LANG 研究设计处理此任务
-  - 帮我将LANG 研究设计应用到当前项目中
+  - "帮我按 Language 的标准说明我的田野诱导调查样本和证据效力"
+  - "审稿人质疑我的语料覆盖面，帮我补强研究设计论证"
 ---
 
 # Research Design (lang-research-design)

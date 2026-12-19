@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting typosquatting packages in npm pypi for this task
   - Help me apply detecting typosquatting packages in npm pypi to my current project
-name_zh: "检测域名抢注包 NPM PYPI"
-description_zh: >-
-  检测域名抢注包 NPM PYPI：供应链安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "npm PyPI 包名仿冒检测"
+description_zh: "通过 Levenshtein 距离等字符串相似度、发布时间启发式和下载量异常指标，对比 PyPI JSON API 与 npm registry API 的包元数据，发现模仿知名库的包名仿冒（typosquatting）包。"
 examples_zh:
-  - 使用检测域名抢注包 NPM PYPI处理此任务
-  - 帮我将检测域名抢注包 NPM PYPI应用到当前项目中
+  - "对比 PyPI 和 npm 上的包名相似度，找出模仿知名库的新建包"
+  - "检查这几个下载量低但名字很像 requests 的包是不是仿冒恶意包"
 ---
 # Detecting Typosquatting Packages in npm and PyPI
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jape identification strategy for this task
   - Help me apply jape identification strategy to my current project
-name_zh: "JAPE 识别策略"
-description_zh: >-
-  JAPE 识别策略：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》识别策略"
+description_zh: "为《应用计量经济学杂志》（Journal of Applied Econometrics）稿件设计或辩护真实数据上的实证识别，覆盖时间序列、面板、工具变量和准实验设计，把每条识别假设对应到可作为归档证据的检验。"
 examples_zh:
-  - 使用JAPE 识别策略处理此任务
-  - 帮我将JAPE 识别策略应用到当前项目中
+  - "帮我为这篇应用计量论文设计识别策略，并给每条假设配上可复现的检验"
+  - "审稿人质疑我的估计量在真实数据上是否可识别，帮我补识别论证和检验"
 ---
 
 # Identification Strategy for JAE (jape-identification-strategy)

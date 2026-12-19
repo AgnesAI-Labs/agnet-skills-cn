@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vldb experiments for this task
   - Help me apply vldb experiments to my current project
-name_zh: "VLDB 实验"
-description_zh: >-
-  VLDB 实验：面向VLDB的学术投稿与评审技能，围绕VLDB 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "VLDB 实验设计"
+description_zh: "设计与审计 VLDB 论文的实验：大规模真实工作负载与数据集、竞争者调优公平性、可扩展性曲线而非单点数据、尾延迟与吞吐报告、隔离机制的消融实验，以及 PVLDB 审稿人最先寻找的劣势案例披露。"
 examples_zh:
-  - 使用VLDB 实验处理此任务
-  - 帮我将VLDB 实验应用到当前项目中
+  - "审稿人说我的 VLDB 实验只报了单点性能，帮我补可扩展性曲线和尾延迟"
+  - "帮我检查数据库论文的实验有没有给竞争系统公平调优并披露劣势案例"
 ---
 
 # VLDB Experiments

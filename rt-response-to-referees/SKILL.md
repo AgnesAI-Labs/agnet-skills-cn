@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rt response to referees for this task
   - Help me apply rt response to referees to my current project
-name_zh: "RT 响应 Referees"
-description_zh: >-
-  RT 响应 Referees：面向Research Toolkit的学术投稿与评审技能，围绕RT 响应 Referees提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "审稿意见逐条回复"
+description_zh: "修回后把审稿报告转成逐条回复信和修订计划：先处理编辑意见，逐条回应每位审稿人，每个实证修改都通过目标期刊技能和执行桥接真实重跑验证。"
 examples_zh:
-  - 使用RT 响应 Referees处理此任务
-  - 帮我将RT 响应 Referees应用到当前项目中
+  - "R&R 意见回来了，帮我逐条回复并列出每个实证修改该怎么重跑"
+  - "帮我把模拟审稿的报告整理成一份正式回复信和修订计划"
 ---
 
 # Response-to-Referees (rt-response-to-referees)

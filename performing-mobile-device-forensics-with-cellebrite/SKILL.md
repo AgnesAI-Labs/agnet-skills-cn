@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing mobile device forensics with cellebrite for this task
   - Help me apply performing mobile device forensics with cellebrite to my current project
-name_zh: "执行移动设备取证 Cellebrite"
-description_zh: >-
-  执行移动设备取证 Cellebrite：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cellebrite 移动设备取证"
+description_zh: "使用 Cellebrite UFED Touch/4PC、Physical Analyzer 以及 ALEAPP、iLEAPP、libimobiledevice 等开源工具提取和分析手机数据，恢复通信记录、通话日志、定位数据和应用证据。"
 examples_zh:
-  - 使用执行移动设备取证 Cellebrite处理此任务
-  - 帮我将执行移动设备取证 Cellebrite应用到当前项目中
+  - "用 Cellebrite 对这部涉案手机做完整提取，恢复已删除的聊天记录和定位数据"
+  - "用 ALEAPP 和 iLEAPP 分析 Android 与 iOS 备份里的通信和应用痕迹"
 ---
 
 # Performing Mobile Device Forensics with Cellebrite

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeg submission for this task
   - Help me apply jeg submission to my current project
-name_zh: "JEG 投稿"
-description_zh: >-
-  JEG 投稿：面向Journal of Economic Growth的学术投稿与评审技能，围绕JEG 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济增长杂志投稿检查"
+description_zh: "经由 Springer Nature 提交《经济增长杂志》前的终检：150–250 词摘要、标题页信息与 ORCID、LaTeX 或 Word 源文件、声明、数据可得性、LLM 使用披露和 Open Choice 费用。"
 examples_zh:
-  - 使用JEG 投稿处理此任务
-  - 帮我将JEG 投稿应用到当前项目中
+  - "这周要投 JEG，帮我按 Springer Nature 要求逐项检查稿件文件"
+  - "帮我核对 JEG 投稿的摘要长度、关键词、JEL 代码和声明是否齐全"
 ---
 
 # Submission Preflight (jeg-submission)

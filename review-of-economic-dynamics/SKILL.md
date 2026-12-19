@@ -15,12 +15,11 @@ tags:
 examples:
   - Use review of economic dynamics for this task
   - Help me apply review of economic dynamics to my current project
-name_zh: "评审经济 Dynamics"
-description_zh: >-
-  评审经济 Dynamics：面向英文社会科学期刊的学术投稿与评审技能，围绕评审经济 Dynamics提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RED 经济动态评论期刊匹配"
+description_zh: "评估数量宏观或动态经济学稿件是否适合《经济动态评论》（RED）：考察是否认真求解动态均衡模型，并用校准或估计的数据回答实质性宏观问题。"
 examples_zh:
-  - 使用评审经济 Dynamics处理此任务
-  - 帮我将评审经济 Dynamics应用到当前项目中
+  - "我的动态一般均衡论文适合投 Review of Economic Dynamics 吗？"
+  - "帮我看看这篇异质主体宏观稿件离 RED 的要求差在哪"
 ---
 
 # Review of Economic Dynamics (review-of-economic-dynamics)

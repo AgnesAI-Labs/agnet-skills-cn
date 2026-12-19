@@ -15,12 +15,11 @@ tags:
 examples:
   - Use govern topic selection for this task
   - Help me apply govern topic selection to my current project
-name_zh: "治理选题定位"
-description_zh: >-
-  治理选题定位：面向Governance Journal的学术投稿与评审技能，围绕治理选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 选题定位"
+description_zh: "判断一个研究项目是否契合 Governance: An International Journal of Policy, Administration, and Institutions，并帮助框定问题：该刊看重的是国家治理方式的比较与制度意义，而非单一国家的行政新现象；不负责收集数据。"
 examples_zh:
-  - 使用治理选题定位处理此任务
-  - 帮我将治理选题定位应用到当前项目中
+  - "我研究某市政务服务改革，这个题目投 Governance 会不会显得只是单国行政案例？"
+  - "帮我把这个政策执行研究框成 Governance 更看重的比较制度治理问题"
 ---
 
 # Topic Selection & Fit (govern-topic-selection)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecj replication package for this task
   - Help me apply ecj replication package to my current project
-name_zh: "ECJ 复现包"
-description_zh: >-
-  ECJ 复现包：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志复现包"
+description_zh: "按 RES 与 EJ 数据编辑的标准为 The Economic Journal 稿件整理数据和代码复现包：DCAS 认可、Zenodo 存档、终审前的可复现性检查，并编写 README 及受限数据的豁免申请说明。"
 examples_zh:
-  - 使用ECJ 复现包处理此任务
-  - 帮我将ECJ 复现包应用到当前项目中
+  - "帮我按 EJ 数据编辑的要求把这篇论文的数据和代码整理成 Zenodo 复现包并写好 README"
+  - "我的数据有版权限制不能公开，在 The Economic Journal 复现包政策下该怎么申请豁免并记录访问方式？"
 ---
 
 # Replication Package (ecj-replication-package)

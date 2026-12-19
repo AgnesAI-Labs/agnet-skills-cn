@@ -15,12 +15,11 @@ tags:
 examples:
   - Use revacc tables figures for this task
   - Help me apply revacc tables figures to my current project
-name_zh: "Revacc 表格与图表"
-description_zh: >-
-  Revacc 表格与图表：面向Review of Accounting Studies的学术投稿与评审技能，围绕Revacc 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAST 会计研究评论图表制作"
+description_zh: "为《会计研究评论》（RAST）稿件设计经得起审稿人推敲的图表：自含式会计面板表、事件研究与均衡图、描述性统计表，以及标注数据来源的变量定义表；有 DID 或事件研究时补上动态效应图。只做图表，不跑分析。"
 examples_zh:
-  - 使用Revacc 表格与图表处理此任务
-  - 帮我将Revacc 表格与图表应用到当前项目中
+  - "帮我把 RAST 论文的描述性统计表和变量定义表整理到审稿人能复核样本"
+  - "我的交错 DID 没有动态效应图，按 RAST 标准该怎么补？"
 ---
 
 # Tables & Figures (revacc-tables-figures)

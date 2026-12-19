@@ -15,12 +15,11 @@ tags:
 examples:
   - Use curranthro review process for this task
   - Help me apply curranthro review process to my current project
-name_zh: "Curranthro 审稿流程"
-description_zh: >-
-  Curranthro 审稿流程：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学审稿流程"
+description_zh: "解释 Current Anthropology 如何评估稿件：编辑初筛、同行评审，以及标志性的 CA✩ Treatment——录用的 Major Article 会送给受邀评论者，署名评论与作者 Reply 一同刊发。技能帮助预判评审和公开评论中的失败点，选择文章类型并做提交前压力测试，但不联系编辑。"
 examples_zh:
-  - 使用Curranthro 审稿流程处理此任务
-  - 帮我将Curranthro 审稿流程应用到当前项目中
+  - "投 Current Anthropology 前，帮我按 CA✩ Treatment 的压力测试一下稿件"
+  - "Current Anthropology 的 Major Article、Report 和 Forum 评审流程有什么不同？"
 ---
 
 # Review Process & the CA✩ Treatment (curranthro-review-process)

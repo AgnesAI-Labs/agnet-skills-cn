@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnasnexus figures for this task
   - Help me apply pnasnexus figures to my current project
-name_zh: "Pnasnexus 图表"
-description_zh: >-
-  Pnasnexus 图表：面向PNAS Nexus的学术投稿与评审技能，围绕Pnasnexus 图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS Nexus 图表制作"
+description_zh: "定稿 PNAS Nexus 的图表并控制图表预算：按页面长度限制计算图与表的占位，按栏宽设定尺寸和字号，展示数据点与样本量、定义误差棒和比例尺，使用色盲友好配色并保留原始图像以保证图像完整性。"
 examples_zh:
-  - 使用Pnasnexus 图表处理此任务
-  - 帮我将Pnasnexus 图表应用到当前项目中
+  - "按 PNAS Nexus 的页面预算，我这几张图要不要合并？"
+  - "帮我检查这张柱状图的误差棒、n 值和色盲友好配色是否达标"
 ---
 
 # Display Items (pnasnexus-figures)

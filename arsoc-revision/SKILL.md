@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arsoc revision for this task
   - Help me apply arsoc revision to my current project
-name_zh: "ARSOC 修订"
-description_zh: >-
-  ARSOC 修订：面向Annual Review of Sociology的学术投稿与评审技能，围绕ARSOC 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学年度评论修订与回复"
+description_zh: "回应《社会学年度评论》编辑委员会和审稿人对综述的反馈：把覆盖缺口、平衡性、准确性、方法单一化和像列清单等意见分类处理，写出综述文章专用的逐条回复和修订计划。"
 examples_zh:
-  - 使用ARSOC 修订处理此任务
-  - 帮我将ARSOC 修订应用到当前项目中
+  - "社会学年度评论的审稿人说我漏了定性研究，帮我分类回应并写出修订回复"
+  - "编辑要求我重新平衡定量和定性文献，回复信该怎么写？"
 ---
 
 # Revision & Response for a Review (arsoc-revision)

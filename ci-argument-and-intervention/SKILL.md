@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ci argument and intervention for this task
   - Help me apply ci argument and intervention to my current project
-name_zh: "CI Argument Intervention 技能"
-description_zh: >-
-  CI Argument Intervention 技能：面向Critical Inquiry的学术投稿与评审技能，围绕CI Argument Intervention 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Critical Inquiry 论点与介入"
+description_zh: "帮助为 Critical Inquiry 随笔锻造真正的中心论点与理论介入：该刊奖励能重定向批评与理论讨论、跨越学科边界的激进主张，而不是合格的细读、综述或方法演示；只打磨论点及其意义，不编造证据或理论。"
 examples_zh:
-  - 使用CI Argument Intervention 技能处理此任务
-  - 帮我将CI Argument Intervention 技能应用到当前项目中
+  - "帮我提炼这篇 Critical Inquiry 随笔的中心论点，让它构成真正的理论介入"
+  - "审稿人说我的读法合格但缺乏介入性，怎么把主张和意义讲清楚？"
 ---
 
 # Argument & Intervention (ci-argument-and-intervention)

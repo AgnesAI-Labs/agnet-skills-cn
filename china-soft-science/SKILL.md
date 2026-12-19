@@ -15,12 +15,11 @@ tags:
 examples:
   - Use china soft science for this task
   - Help me apply china soft science to my current project
-name_zh: "CHINA 软科学"
-description_zh: >-
-  CHINA 软科学：面向中文社会科学期刊的学术投稿与评审技能，围绕CHINA 软科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国软科学期刊定位"
+description_zh: "判断创新战略或科技政策稿件是否适合《中国软科学》：该刊由科技部主管、创刊于 1986 年的软科学权威月刊，面向创新战略、科技治理、产业政策与重大决策咨询，看重问题的国家战略落点、政策含义厚度和低重复率，并提供投稿复核建议。"
 examples_zh:
-  - 使用CHINA 软科学处理此任务
-  - 帮我将CHINA 软科学应用到当前项目中
+  - "这篇科技政策评估稿适合投《中国软科学》吗？"
+  - "按《中国软科学》偏重国家战略落点的口味改写摘要和政策部分"
 ---
 
 # 《中国软科学》投稿（china-soft-science）

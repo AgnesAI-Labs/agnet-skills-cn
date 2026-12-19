@@ -14,12 +14,11 @@ tags:
 examples:
   - Use facct submission for this task
   - Help me apply facct submission to my current project
-name_zh: "FACCT 投稿"
-description_zh: >-
-  FACCT 投稿：面向FAccT的学术投稿与评审技能，围绕FACCT 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 投稿检查"
+description_zh: "上传 OpenReview 前的 FAccT 投稿核查：必须的摘要注册与焦点领域选择、acmart 匿名评审版 PDF、14 页加 1 页尾注的篇幅、相互匿名、必交的生成式 AI 使用声明与伦理考量声明、档案与非档案选择以及全体作者注册审稿。"
 examples_zh:
-  - 使用FACCT 投稿处理此任务
-  - 帮我将FACCT 投稿应用到当前项目中
+  - "FAccT 明天截止，帮我检查 OpenReview 投稿的页数和声明"
+  - "FAccT 要求的生成式 AI 使用声明和伦理声明该怎么写？"
 ---
 
 # FAccT Submission

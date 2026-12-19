@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ssc theory contribution for this task
   - Help me apply ssc theory contribution to my current project
-name_zh: "SSC 理论贡献"
-description_zh: >-
-  SSC 理论贡献：面向Social Sciences in China的学术投稿与评审技能，围绕SSC 理论贡献提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学原创理论贡献"
+description_zh: "帮助《中国社会科学》稿件把实证发现提炼成新概念、新命题或新分析框架，并在中国自主知识体系里定位理论贡献，说明中国经验如何改写理论前提或适用边界，改变“本文发现 X 影响 Y”式的微弱贡献陈述。"
 examples_zh:
-  - 使用SSC 理论贡献处理此任务
-  - 帮我将SSC 理论贡献应用到当前项目中
+  - "我的贡献只写成“发现 X 影响 Y”，帮我提炼成《中国社会科学》认可的原创命题"
+  - "帮我把这篇稿子的理论贡献放进自主知识体系的叙述里，说清修正了什么既有判断"
 ---
 
 # 原创理论贡献（ssc-theory-contribution）

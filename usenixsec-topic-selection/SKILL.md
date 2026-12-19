@@ -15,12 +15,11 @@ tags:
 examples:
   - Use usenixsec topic selection for this task
   - Help me apply usenixsec topic selection to my current project
-name_zh: "Usenixsec 选题定位"
-description_zh: >-
-  Usenixsec 选题定位：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 选题定位"
+description_zh: "判断项目该投 USENIX Security 还是兄弟会议：在 USENIX Security、IEEE S&P、ACM CCS、NDSS 及 PETS、SOUPS、RAID、WOOT 等专门会议之间分流，并确认工作具备 USENIX Security 看重的产物、测量或系统证据。"
 examples_zh:
-  - 使用Usenixsec 选题定位处理此任务
-  - 帮我将Usenixsec 选题定位应用到当前项目中
+  - "我的隐私保护论文该投 USENIX Security、PETS 还是 SOUPS？"
+  - "帮我判断这篇可用安全研究够不够 USENIX Security 的证据门槛"
 ---
 
 # USENIX Security Topic Selection

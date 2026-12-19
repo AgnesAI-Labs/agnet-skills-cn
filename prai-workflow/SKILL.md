@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prai workflow for this task
   - Help me apply prai workflow to my current project
-name_zh: "PRAI 工作流程"
-description_zh: >-
-  PRAI 工作流程：面向Pattern Recognition and Artificial Intelligence的学术投稿与评审技能，围绕PRAI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "模式识别与人工智能项目流程"
+description_zh: "规划《模式识别与人工智能》（PR&AI）完整投稿周期的总调度：覆盖编辑初审、专家外审、主编终审的时间线、约 6 个月的官方审稿口径、18000~44000 字长文节奏与多轮修回预算，并指出各阶段应启动哪个子技能。把一篇模式识别或人工智能中文长文从选题到见刊拆成可执行阶段。"
 examples_zh:
-  - 使用PRAI 工作流程处理此任务
-  - 帮我将PRAI 工作流程应用到当前项目中
+  - "我准备投《模式识别与人工智能》，帮我排一份从选题到见刊的全流程计划和里程碑"
+  - "PR&AI 稿件到了修回阶段，接下来还有哪些环节和大概要多久"
 ---
 
 # 《模式识别与人工智能》投稿全流程编排

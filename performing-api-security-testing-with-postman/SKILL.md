@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing api security testing with postman for this task
   - Help me apply performing api security testing with postman to my current project
-name_zh: "执行接口安全测试 Postman"
-description_zh: >-
-  执行接口安全测试 Postman：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Postman API 安全测试"
+description_zh: "用 Postman 构建覆盖 OWASP API Security Top 10 的结构化安全测试集合，包含认证绕过、授权缺陷、注入和数据泄露场景，配置多角色环境、自动化测试脚本，并通过 Newman 和 OWASP ZAP 集成到 CI/CD。"
 examples_zh:
-  - 使用执行接口安全测试 Postman处理此任务
-  - 帮我将执行接口安全测试 Postman应用到当前项目中
+  - "用 Postman 写一套覆盖 OWASP API Top 10 的安全测试集合并用 Newman 在 CI 里跑"
+  - "配置多角色 Postman 环境，系统测试 API 的越权访问问题"
 ---
 # Performing API Security Testing with Postman
 

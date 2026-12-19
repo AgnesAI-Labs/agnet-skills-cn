@@ -15,12 +15,11 @@ tags:
 examples:
   - Use triaging windows with kape for this task
   - Help me apply triaging windows with kape to my current project
-name_zh: "分诊 Windows KAPE"
-description_zh: >-
-  分诊 Windows KAPE：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "KAPE Windows 痕迹采集与初筛"
+description_zh: "用 Kroll 的 KAPE 在事件早期按 Targets 定向采集注册表 hive、$MFT、事件日志、Prefetch 和浏览器数据，再用封装 EZ Tools 的 Modules 解析成 CSV/JSON，适合无法整盘镜像时的快速取证和远程采集。"
 examples_zh:
-  - 使用分诊 Windows KAPE处理此任务
-  - 帮我将分诊 Windows KAPE应用到当前项目中
+  - "时间紧没法整盘镜像，用 KAPE 的 KapeTriage 目标快速把关键痕迹收下来"
+  - "用 KAPE 的 EZParser 模块解析刚采集的注册表和 Prefetch 数据并输出 CSV"
 ---
 # Triaging Windows with KAPE
 

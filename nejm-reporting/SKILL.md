@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nejm reporting for this task
   - Help me apply nejm reporting to my current project
-name_zh: "NEJM Reporting 技能"
-description_zh: >-
-  NEJM Reporting 技能：面向NEJM的学术投稿与评审技能，围绕NEJM Reporting 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新英格兰医学杂志报告规范"
+description_zh: "投《新英格兰医学杂志》（NEJM）的临床研究该用哪套 EQUATOR 报告指南：随机对照试验用 CONSORT 并配流程图，观察性研究用 STROBE，系统评价用 PRISMA，并生成带页码行号的检查表。"
 examples_zh:
-  - 使用NEJM Reporting 技能处理此任务
-  - 帮我将NEJM Reporting 技能应用到当前项目中
+  - "我的随机对照试验要投 NEJM，帮我按 CONSORT 做 25 项检查表和流程图"
+  - "这篇观察性研究该用 STROBE 还是 PRISMA？按 NEJM 要求整理检查表"
 ---
 
 # Reporting Guidelines (nejm-reporting)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use limnology and oceanography for this task
   - Help me apply limnology and oceanography to my current project
-name_zh: "Limnology Oceanography 技能"
-description_zh: >-
-  Limnology Oceanography 技能：面向农业与环境期刊的学术投稿与评审技能，围绕Limnology Oceanography 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "湖沼学与海洋学选刊定位"
+description_zh: "评估水生科学稿件是否适合 ASLO 旗舰刊 Limnology and Oceanography，考察淡水与海洋过程洞察门槛、生物地球化学和浮游与微生物证据要求、ASLO 体例及高频桌拒情形。"
 examples_zh:
-  - 使用Limnology Oceanography 技能处理此任务
-  - 帮我将Limnology Oceanography 技能应用到当前项目中
+  - "我的湖泊碳循环研究适不适合投 Limnology and Oceanography"
+  - "帮我判断这篇近海浮游微生物论文的证据够不够该刊门槛"
 ---
 
 # Limnology and Oceanography (limnology-and-oceanography)

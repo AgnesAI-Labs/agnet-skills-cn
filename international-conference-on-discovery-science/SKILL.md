@@ -16,12 +16,11 @@ tags:
 examples:
   - Use international conference on discovery science for this task
   - Help me apply international conference on discovery science to my current project
-name_zh: "国际会议发现科学"
-description_zh: >-
-  国际会议发现科学：面向计算机科学会议的学术投稿与评审技能，围绕国际会议发现科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Discovery Science 会议匹配"
+description_zh: "判断自动化发现、数据驱动科学推断、可解释模式与知识发现流程论文是否适合投 Discovery Science：要求论文讲的是科学发现过程而非又一个预测模型，并涵盖投稿周期、审稿回复和桌拒风险。"
 examples_zh:
-  - 使用国际会议发现科学处理此任务
-  - 帮我将国际会议发现科学应用到当前项目中
+  - "我的可解释科学发现流程论文适合投 Discovery Science 吗？"
+  - "帮我按 Discovery Science 的偏好评估这篇数据驱动推断研究的定位"
 ---
 
 # International Conference on Discovery Science (Discovery Science)

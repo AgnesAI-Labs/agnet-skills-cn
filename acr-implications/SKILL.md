@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acr implications for this task
   - Help me apply acr implications to my current project
-name_zh: "ACR Implications 技能"
-description_zh: >-
-  ACR Implications 技能：面向Accounting Research的学术投稿与评审技能，围绕ACR Implications 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究贡献与启示"
+description_zh: "在结果和表格定稿后撰写《会计研究》的贡献与启示部分：既要凝练会计理论贡献，又要分别给出面向准则制定者、监管者和审计实务的具体可落地建议，避免「丰富文献」「加强监管」式空话。"
 examples_zh:
-  - 使用ACR Implications 技能处理此任务
-  - 帮我将ACR Implications 技能应用到当前项目中
+  - "审稿人说我的文末贡献只有「丰富了文献」，帮我重写这段"
+  - "帮我把实证结果转成对准则制定者和监管者的具体建议"
 ---
 
 # 贡献与实务启示（acr-implications）

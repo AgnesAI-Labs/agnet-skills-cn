@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpart submission for this task
   - Help me apply jpart submission to my current project
-name_zh: "JPART 投稿"
-description_zh: >-
-  JPART 投稿：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPART 投稿检查"
+description_zh: "通过 Editorial Express 提交 JPART 稿件前的最终预检：字数与格式限制（含摘要、表格和参考文献的 12000 词上限）、双盲匿名、OUP 作者年份体例、关键词、数据可用性声明和声明事项。"
 examples_zh:
-  - 使用JPART 投稿处理此任务
-  - 帮我将JPART 投稿应用到当前项目中
+  - "明天投 JPART，帮我核对双盲匿名和 Editorial Express 的格式要求"
+  - "检查我的 JPART 稿件是否超过含表格参考文献的 12000 词上限"
 ---
 
 # Submission Preflight (jpart-submission)

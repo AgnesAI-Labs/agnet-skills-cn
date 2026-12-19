@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfr heterogeneity for this task
   - Help me apply jfr heterogeneity to my current project
-name_zh: "JFR Heterogeneity 技能"
-description_zh: >-
-  JFR Heterogeneity 技能：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR Heterogeneity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究异质性分析"
+description_zh: "针对《金融研究》稿件的异质性分析，要求沿所有制、银行类型、融资约束、市场板块、区域等与金融机制相关的维度切分，并且切分方向要能由渠道机制事前预测，而不是随意试切。"
 examples_zh:
-  - 使用JFR Heterogeneity 技能处理此任务
-  - 帮我将JFR Heterogeneity 技能应用到当前项目中
+  - "审稿人问我这个效应在哪些企业更强，帮我按融资约束和所有制设计异质性检验"
+  - "我只按东中西部做了异质性，帮我改成有金融机制预期的切分维度"
 ---
 
 # 异质性分析（jfr-heterogeneity）

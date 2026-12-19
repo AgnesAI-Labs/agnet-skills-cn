@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aistats submission for this task
   - Help me apply aistats submission to my current project
-name_zh: "Aistats 投稿"
-description_zh: >-
-  Aistats 投稿：面向AISTATS的学术投稿与评审技能，围绕Aistats 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 投稿检查"
+description_zh: "对 AISTATS 投稿做 OpenReview 提交前审计：摘要与全文截止时间、8 页正文、双盲匿名、补充材料、可复现性清单、并行投稿政策、审稿志愿者要求、自动退稿触发条件和最后一周提交顺序。"
 examples_zh:
-  - 使用Aistats 投稿处理此任务
-  - 帮我将Aistats 投稿应用到当前项目中
+  - "明天是 AISTATS 全文截止，帮我核对 OpenReview 上的 8 页限制和匿名要求"
+  - "AISTATS 投稿前要确认哪些事项才不会触发 desk reject？"
 ---
 
 # AISTATS Submission

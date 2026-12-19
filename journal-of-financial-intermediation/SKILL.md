@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of financial intermediation for this task
   - Help me apply journal of financial intermediation to my current project
-name_zh: "期刊金融 Intermediation"
-description_zh: >-
-  期刊金融 Intermediation：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊金融 Intermediation提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFI 金融中介期刊匹配"
+description_zh: "判断银行与金融中介方向的稿件是否适合 Journal of Financial Intermediation（JFI）：该刊聚焦流动性创造、信贷筛选与监督、监管响应，稿件必须作出中介经济学贡献而非只是使用银行数据，同时给出框定和投稿检查建议。"
 examples_zh:
-  - 使用期刊金融 Intermediation处理此任务
-  - 帮我将期刊金融 Intermediation应用到当前项目中
+  - "这篇用银行数据做信贷配置的论文适合投 JFI 吗？"
+  - "检查我的稿子是否真正做出了金融中介贡献"
 ---
 
 # Journal of Financial Intermediation (journal-of-financial-intermediation)

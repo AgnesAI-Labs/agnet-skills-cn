@@ -14,12 +14,11 @@ tags:
 examples:
   - Use newms workflow for this task
   - Help me apply newms workflow to my current project
-name_zh: "NEWMS 工作流程"
-description_zh: >-
-  NEWMS 工作流程：面向NEW Media and Society的学术投稿与评审技能，围绕NEWMS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新媒体与社会项目流程"
+description_zh: "《新媒体与社会》（New Media & Society）稿件的总入口：根据生命周期阶段和研究方法（质性访谈/民族志、批判理论、内容/话语分析、计算或混合方法）把用户路由到合适的 NM&S 子技能，避免在跨学科选刊和投稿规划上走弯路。它只负责分派，不代写内容。"
 examples_zh:
-  - 使用NEWMS 工作流程处理此任务
-  - 帮我将NEWMS 工作流程应用到当前项目中
+  - "我刚开始写一篇投 NM&S 的质性研究，应该从哪个技能一步步做起？"
+  - "论文卡在方法阶段了，帮我判断该用 NM&S 的哪项子技能"
 ---
 
 # NM&S Workflow Router (newms-workflow)

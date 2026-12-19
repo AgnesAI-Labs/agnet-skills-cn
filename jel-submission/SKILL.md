@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jel submission for this task
   - Help me apply jel submission to my current project
-name_zh: "JEL 投稿"
-description_zh: >-
-  JEL 投稿：面向Journal of Economic Literature的学术投稿与评审技能，围绕JEL 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济文献杂志投稿检查"
+description_zh: "通过 AEA 的 ScholarOne 提交 JEL 计划书或完整综述前的终检：提案与全文两种路径的选择、披露声明、JEL 代码、数据与代码政策义务及体例规范。"
 examples_zh:
-  - 使用JEL 投稿处理此任务
-  - 帮我将JEL 投稿应用到当前项目中
+  - "明天要往 AEA 系统交 JEL 综述提案，帮我检查文件和声明"
+  - "帮我核对 JEL 投稿的代码、披露声明和体例是否符合 AEA 要求"
 ---
 
 # Submission Preflight (jel-submission)

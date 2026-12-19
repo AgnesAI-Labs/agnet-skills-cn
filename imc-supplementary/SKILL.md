@@ -15,11 +15,10 @@ examples:
   - Use imc supplementary for this task
   - Help me apply imc supplementary to my current project
 name_zh: "IMC 补充材料"
-description_zh: >-
-  IMC 补充材料：面向IMC的学术投稿与评审技能，围绕IMC 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断 ACM IMC 论文哪些内容留在正文、哪些放进附录或发布的 artifact：acmart 页数限制下决策关键证据和伦理讨论必须留在评审页内，补充材料保持双盲，并合理拆分测量论文的正文、附录与数据集。"
 examples_zh:
-  - 使用IMC 补充材料处理此任务
-  - 帮我将IMC 补充材料应用到当前项目中
+  - "IMC 论文的附录可以无限长，哪些结果必须留在正文页数限制内？"
+  - "我的测量数据表很大，按 IMC 要求该怎么分到正文、附录和数据集？"
 ---
 
 # IMC Supplementary

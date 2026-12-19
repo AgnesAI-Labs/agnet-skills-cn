@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asplos topic selection for this task
   - Help me apply asplos topic selection to my current project
-name_zh: "Asplos 选题定位"
-description_zh: >-
-  Asplos 选题定位：面向ASPLOS的学术投稿与评审技能，围绕Asplos 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 选题定位"
+description_zh: "判断项目该投 ASPLOS 还是单一社区会议：用跨层删除测试检验贡献是否真正落在体系结构、编程语言和操作系统的交叉点，并给出分流的 ISCA/MICRO/HPCA、PLDI/POPL、SOSP/OSDI/EuroSys、SC、MLSys 等去向及 4 月与 9 月两轮截止的选择。"
 examples_zh:
-  - 使用Asplos 选题定位处理此任务
-  - 帮我将Asplos 选题定位应用到当前项目中
+  - "删掉软件部分论文还完整，我该投 ASPLOS 还是 ISCA？"
+  - "帮我在 ASPLOS 的四月和九月两个截止轮次之间选一个并评估我的跨层贡献"
 ---
 
 # ASPLOS Topic Selection

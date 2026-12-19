@@ -16,12 +16,11 @@ tags:
 examples:
   - Use configuring windows defender advanced settings for this task
   - Help me apply configuring windows defender advanced settings to my current project
-name_zh: "配置 Windows Defender 高级 Settings"
-description_zh: >-
-  配置 Windows Defender 高级 Settings：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows Defender 高级防护配置"
+description_zh: "配置 Microsoft Defender for Endpoint 的高级防护，包括攻击面缩减规则、受控文件夹访问、网络保护和漏洞利用防护，可通过 Intune、SCCM 或组策略在终端规模部署。"
 examples_zh:
-  - 使用配置 Windows Defender 高级 Settings处理此任务
-  - 帮我将配置 Windows Defender 高级 Settings应用到当前项目中
+  - "帮我批量启用 Windows Defender 的 ASR 规则和受控文件夹访问，通过 Intune 下发"
+  - "给安全合规审计配置 Defender for Endpoint 的网络保护和利用防护，并导出策略状态"
 ---
 # Configuring Windows Defender Advanced Settings
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use est review process for this task
   - Help me apply est review process to my current project
-name_zh: "EST 审稿流程"
-description_zh: >-
-  EST 审稿流程：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境科学与技术审稿流程"
+description_zh: "解释 ES&T 的编辑初筛与同行评审机制：相当比例的稿件会在送外审前被编辑拒稿，外审通常由三位专家参与并由编辑主导决定，帮助作者预判风险并调整稿件定位。"
 examples_zh:
-  - 使用EST 审稿流程处理此任务
-  - 帮我将EST 审稿流程应用到当前项目中
+  - "ES&T 编辑直接拒稿一般是什么原因？我该怎么自查？"
+  - "收到 ES&T 的审稿意见，三位审稿人各说各的，编辑会怎么裁决？"
 ---
 
 # Review Process (est-review-process)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jhr data analysis for this task
   - Help me apply jhr data analysis to my current project
-name_zh: "JHR 数据分析"
-description_zh: >-
-  JHR 数据分析：面向Journal of Human Resources的学术投稿与评审技能，围绕JHR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHR 人力资源杂志数据分析"
+description_zh: "构建或审查《人力资源杂志》（JHR）的实证流水线：样本构建、设计导向的因果估计与正确的聚类、稳健性、与前人已发表结果的对照估计、在线附录材料和可复现分析。"
 examples_zh:
-  - 使用JHR 数据分析处理此任务
-  - 帮我将JHR 数据分析应用到当前项目中
+  - "帮我梳理 JHR 稿子的样本流失和合并规则，并把前人估计对照表补齐"
+  - "我的实证代码还没到能复现的程度，按 JHR 的要求该补哪些环节？"
 ---
 
 # Data Analysis (jhr-data-analysis)

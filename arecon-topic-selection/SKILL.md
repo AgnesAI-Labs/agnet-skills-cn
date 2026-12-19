@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arecon topic selection for this task
   - Help me apply arecon topic selection to my current project
-name_zh: "AREcon 选题定位"
-description_zh: >-
-  AREcon 选题定位：面向Annual Review of Economics的学术投稿与评审技能，围绕AREcon 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学年度评论选题定位"
+description_zh: "判断一个经济学文献是否达到《经济学年度评论》综述选题的尺度：成熟、重要且确实需要权威而通俗的综合，并提炼综述的核心问题，同时与 JEL、JEP、手册章节等同类出版物区分。"
 examples_zh:
-  - 使用AREcon 选题定位处理此任务
-  - 帮我将AREcon 选题定位应用到当前项目中
+  - "这个快速发展的经济学新领域够不够格写成《经济学年度评论》的综述？"
+  - "我有两个候选综述题目，帮我判断哪个更适合投经济学年度评论而不是 JEL"
 ---
 
 # Topic Selection for an ARE Review (arecon-topic-selection)

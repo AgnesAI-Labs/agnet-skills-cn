@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acta mathematica for this task
   - Help me apply acta mathematica to my current project
-name_zh: "ACTA Mathematica 技能"
-description_zh: >-
-  ACTA Mathematica 技能：面向英文学术期刊的学术投稿与评审技能，围绕ACTA Mathematica 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Acta Mathematica 期刊匹配"
+description_zh: "判断纯数学稿件能否达到 Acta Mathematica 的极高选择性门槛：该刊每年录用很少，要求解决重大问题、引入有持久影响的方法或开辟新方向，覆盖所有数学分支但统一要求定理的深度、正确性与重要性。"
 examples_zh:
-  - 使用ACTA Mathematica 技能处理此任务
-  - 帮我将ACTA Mathematica 技能应用到当前项目中
+  - "这篇偏微分方程论文够不够 Acta Mathematica 的级别？"
+  - "Acta Mathematica 对「重要性」和原创方法的门槛怎么衡量？"
 ---
 
 # Acta Mathematica (acta-mathematica)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeem writing style for this task
   - Help me apply jeem writing style to my current project
-name_zh: "JEEM 写作风格"
-description_zh: >-
-  JEEM 写作风格：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志写作风格"
+description_zh: "打磨 JEEM 稿件的摘要、引言与行文，把环境机制、福利和政策的链条在首页讲清，用经济学语言陈述市场失灵与福利损失，避免「危机」「刻不容缓」等倡导式措辞。"
 examples_zh:
-  - 使用JEEM 写作风格处理此任务
-  - 帮我将JEEM 写作风格应用到当前项目中
+  - "我的 JEEM 摘要只写了结果没写福利和政策含义，帮我改写"
+  - "引言里的环境机制一直没点明，帮我按 JEEM 的领域口吻重写开头"
 ---
 
 # Writing Style (jeem-writing-style)

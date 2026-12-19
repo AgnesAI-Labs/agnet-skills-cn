@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jos submission for this task
   - Help me apply jos submission to my current project
-name_zh: "JOS 投稿"
-description_zh: >-
-  JOS 投稿：面向Journal of Software的学术投稿与评审技能，围绕JOS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报投稿检查"
+description_zh: "向《软件学报》提交前做完整的在线投稿审计：核对 jos.org.cn 投稿系统和流程、2021 版模板、GB/T 7714 参考文献、中英文题目摘要关键词和中图分类号、软件学科栏目、学术规范承诺、基金和通信作者信息及退稿风险自查。"
 examples_zh:
-  - 使用JOS 投稿处理此任务
-  - 帮我将JOS 投稿应用到当前项目中
+  - "要在 jos.org.cn 投《软件学报》，帮我按投稿清单核对模板、摘要、中图号和作者信息"
+  - "帮我检查这篇《软件学报》投稿有没有一稿多投风险、通信作者和基金标注是否齐全"
 ---
 
 # 《软件学报》投稿审计 (Journal of Software Submission)

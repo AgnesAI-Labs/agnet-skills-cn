@@ -17,12 +17,11 @@ tags:
 examples:
   - Use attacking oauth with device code phishing for this task
   - Help me apply attacking oauth with device code phishing to my current project
-name_zh: "Attacking OAuth 设备代码钓鱼"
-description_zh: >-
-  Attacking OAuth 设备代码钓鱼：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OAuth 设备码钓鱼攻击"
+description_zh: "针对 Microsoft Entra ID 实施 OAuth 2.0 设备码钓鱼和非法授权（illicit consent）攻击，用 TokenTactics 类工具窃取访问令牌与刷新令牌、绕过 MFA 并在 Microsoft 365 各服务间横向，用于授权红队演练。"
 examples_zh:
-  - 使用Attacking OAuth 设备代码钓鱼处理此任务
-  - 帮我将Attacking OAuth 设备代码钓鱼应用到当前项目中
+  - "模拟一次设备码钓鱼，用 TokenTactics 拿令牌后去访问 Outlook 和 Teams"
+  - "看下这种非法授权钓鱼能拿到哪些 Microsoft Graph 权限并持续刷新令牌"
 ---
 # Attacking OAuth with Device-Code Phishing
 

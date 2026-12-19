@@ -15,11 +15,10 @@ examples:
   - Use stoc reproducibility for this task
   - Help me apply stoc reproducibility to my current project
 name_zh: "STOC 可复现性"
-description_zh: >-
-  STOC 可复现性：面向STOC的学术投稿与评审技能，围绕STOC 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让 STOC（ACM 计算理论研讨会）论文的结论可被第三方独立核验：处理 12 页扩展摘要与 arXiv/ECCC 完整版之间证明完整性和陈述一致性，用单一来源构建避免两份文档漂移，并保证依赖的计算可确定性复现。"
 examples_zh:
-  - 使用STOC 可复现性处理此任务
-  - 帮我将STOC 可复现性应用到当前项目中
+  - "帮我对一下 STOC 投稿的正文摘要和完整版证明，有没有定理陈述不一致"
+  - "我的证明依赖一段计算，怎么保证别人能独立复现这个结果"
 ---
 
 # STOC Reproducibility

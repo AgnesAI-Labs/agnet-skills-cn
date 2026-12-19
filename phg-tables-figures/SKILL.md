@@ -15,12 +15,11 @@ tags:
 examples:
   - Use phg tables figures for this task
   - Help me apply phg tables figures to my current project
-name_zh: "PHG 表格与图表"
-description_zh: >-
-  PHG 表格与图表：面向Progress in Human Geography的学术投稿与评审技能，围绕PHG 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人文地理学进展图表制作"
+description_zh: "为《人文地理学进展》（PiHG）综述设计概念性图表：类型学、框架图、概念谱系和综合对照表，让图表承担论证工作而非做数据展示，因为综述期刊没有实证图表。"
 examples_zh:
-  - 使用PHG 表格与图表处理此任务
-  - 帮我将PHG 表格与图表应用到当前项目中
+  - "帮我为 Progress in Human Geography 综述设计一张概念框架图和综合对照表"
+  - "我的 PiHG 论文需要一个类型学来组织文献，帮我设计有论证作用的表格或图"
 ---
 
 # Conceptual Exhibits (phg-tables-figures)

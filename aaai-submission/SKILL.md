@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aaai submission for this task
   - Help me apply aaai submission to my current project
-name_zh: "AAAI 投稿"
-description_zh: >-
-  AAAI 投稿：面向AAAI的学术投稿与评审技能，围绕AAAI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI 投稿检查"
+description_zh: "在投递 AAAI 主技术赛道前做 OpenReview 提交审计：双盲匿名、页数限制（正文 7 页加 2 页参考文献）、单独上传的可复现性清单、补充材料、作者数量与署名变更规则、重复投稿政策以及 AI 使用政策合规。"
 examples_zh:
-  - 使用AAAI 投稿处理此任务
-  - 帮我将AAAI 投稿应用到当前项目中
+  - "投稿 AAAI 前帮我检查 PDF 是否符合双盲要求和 9 页限制"
+  - "AAAI 的可复现性清单现在要单独上传，我该检查哪些字段？"
 ---
 
 # AAAI Submission

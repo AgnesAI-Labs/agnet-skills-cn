@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfm rebuttal for this task
   - Help me apply jfm rebuttal to my current project
-name_zh: "JFM 审稿回复"
-description_zh: >-
-  JFM 审稿回复：面向Journal of Financial Markets的学术投稿与评审技能，围绕JFM 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFM 金融市场杂志审稿回复"
+description_zh: "起草《金融市场杂志》（JFM）的 R&R 或审稿意见逐条回复和修订稿：把微观结构质疑转化为可核查的回应，协调审稿人之间的分歧，并把修订控制在编辑真正关心的范围内。"
 examples_zh:
-  - 使用JFM 审稿回复处理此任务
-  - 帮我将JFM 审稿回复应用到当前项目中
+  - "收到 JFM 的 R&R，审稿人要加替代流动性指标和安慰剂，帮我排修订和回复"
+  - "两位审稿人对同一张表的解读相反，回复信里怎么请编辑裁决？"
 ---
 
 # Rebuttal Strategy (jfm-rebuttal)

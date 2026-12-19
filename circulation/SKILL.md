@@ -13,12 +13,11 @@ tags:
 examples:
   - Use circulation for this task
   - Help me apply circulation to my current project
-name_zh: "Circulation 技能"
-description_zh: >-
-  Circulation 技能：面向英文学术期刊的学术投稿与评审技能，围绕Circulation 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "循环期刊匹配"
+description_zh: "判断心血管稿件是否适合投美国心脏协会旗舰期刊 Circulation，并帮助重新框定研究定位以通过「能否改变 AHA 指南或临床思维」的门槛，涵盖选刊匹配、体裁风格、证据要求和常见桌拒情形。"
 examples_zh:
-  - 使用Circulation 技能处理此任务
-  - 帮我将Circulation 技能应用到当前项目中
+  - "这篇心衰临床试验适不适合投 Circulation？帮我评估它的指南影响力"
+  - "帮我把这篇机制研究按 Circulation 的临床转化要求重新定位和改写摘要"
 ---
 
 # Circulation (circulation)

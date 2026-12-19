@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rje submission for this task
   - Help me apply rje submission to my current project
-name_zh: "RJE 投稿"
-description_zh: >-
-  RJE 投稿：面向RAND Journal of Economics的学术投稿与评审技能，围绕RJE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RJE 兰德经济学杂志投稿检查"
+description_zh: "通过 Wiley Research Exchange 提交《兰德经济学杂志》（RJE）前的最终检查：40/50 页双倍行距上限、100 词以内摘要、不退投稿费、Word/LaTeX 文件与 RJE 体例。"
 examples_zh:
-  - 使用RJE 投稿处理此任务
-  - 帮我将RJE 投稿应用到当前项目中
+  - "明天就要投 RJE，帮我做最后的格式和页数检查"
+  - "帮我核对 RJE 的摘要字数、页数上限和投稿费要求"
 ---
 
 # Submission Preflight (rje-submission)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ppopp author response for this task
   - Help me apply ppopp author response to my current project
-name_zh: "PPOPP 作者回复"
-description_zh: >-
-  PPOPP 作者回复：面向PPoPP的学术投稿与评审技能，围绕PPOPP 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 作者答复"
+description_zh: "在 PPoPP 固定字数的短暂回应窗口内撰写审稿回复：用预先跑好的数字回答反复出现的扩展性与基线性问题，纠正对并发论证的事实误读，保持双盲，并优先回应真正能改变决定的关键点。"
 examples_zh:
-  - 使用PPOPP 作者回复处理此任务
-  - 帮我将PPOPP 作者回复应用到当前项目中
+  - "PPoPP rebuttal 只有两天，审稿人问扩展性，帮我用已有数据写回应"
+  - "审稿人读错了我的并发正确性论证，PPoPP 作者答复该怎么澄清？"
 ---
 
 # PPoPP Author Response

@@ -20,12 +20,11 @@ tags:
 examples:
   - Use joint international conference on computational linguistics language resources and evaluation for this task
   - Help me apply joint international conference on computational linguistics language resources and evaluation to my current project
-name_zh: "JOINT 国际会议计算语言学语言 Resources 评估"
-description_zh: >-
-  JOINT 国际会议计算语言学语言 Resources 评估：面向计算机科学会议的学术投稿与评审技能，围绕JOINT 国际会议计算语言学语言 Resources 评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "LREC-COLING 语言资源会议匹配"
+description_zh: "判断语言资源、语料标注、评估与语言基础设施类计算机科学稿件是否适合投 LREC-COLING，并梳理会议契合度、证据门槛、投稿周期核查、反驳姿态和直接拒稿风险；不替代当年 CFP 与作者指南。"
 examples_zh:
-  - 使用JOINT 国际会议计算语言学语言 Resources 评估处理此任务
-  - 帮我将JOINT 国际会议计算语言学语言 Resources 评估应用到当前项目中
+  - "我建了一个带标注指南和许可说明的语料库，帮我评估适不适合投 LREC-COLING"
+  - "这篇语言资源评估论文该投 LREC-COLING 还是 ACL，帮我做会议匹配和定位调整"
 ---
 
 # Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use global biogeochemical cycles for this task
   - Help me apply global biogeochemical cycles to my current project
-name_zh: "Global Biogeochemical Cycles 技能"
-description_zh: >-
-  Global Biogeochemical Cycles 技能：面向农业与环境期刊的学术投稿与评审技能，围绕Global Biogeochemical Cycles 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球生物地球化学循环期刊匹配"
+description_zh: "以碳、营养元素循环的系统尺度定量进展为标尺，判断稿件是否适合 AGU 的 Global Biogeochemical Cycles，考察通量、收支与反馈的证据强度，以及 FAIR 数据存档、写作体例和投稿核查要求。"
 examples_zh:
-  - 使用Global Biogeochemical Cycles 技能处理此任务
-  - 帮我将Global Biogeochemical Cycles 技能应用到当前项目中
+  - "我的海洋碳通量收支研究适合投 Global Biogeochemical Cycles 吗？"
+  - "对照 GBC 的 FAIR 数据要求检查这篇生物地球化学论文的数据存档"
 ---
 
 # Global Biogeochemical Cycles (global-biogeochemical-cycles)

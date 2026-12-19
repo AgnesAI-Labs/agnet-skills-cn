@@ -14,12 +14,11 @@ tags:
 examples:
   - Use curranthro workflow for this task
   - Help me apply curranthro workflow to my current project
-name_zh: "Curranthro 工作流程"
-description_zh: >-
-  Curranthro 工作流程：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学项目流程"
+description_zh: "Current Anthropology 投稿的总入口路由：先判断你处在哪个生命周期阶段、属于社会文化、考古、生物还是语言人类学，以及目标文章类型（接受 CA✩ Treatment 的 Major Article、Report、Forum、Discussion/Comment），再把任务分派到对应的 curranthro-* 技能。"
 examples_zh:
-  - 使用Curranthro 工作流程处理此任务
-  - 帮我将Curranthro 工作流程应用到当前项目中
+  - "我要开始写一篇 Current Anthropology 论文，不知道该从哪个环节入手"
+  - "帮我判断我这篇语言人类学稿件在 CA 里算 Major Article 还是 Report，下一步做什么"
 ---
 
 # CA Workflow Router (curranthro-workflow)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use network and distributed system security symposium for this task
   - Help me apply network and distributed system security symposium to my current project
-name_zh: "网络分布式系统安全研讨会"
-description_zh: >-
-  网络分布式系统安全研讨会：面向计算机科学会议的学术投稿与评审技能，围绕网络分布式系统安全研讨会提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NDSS 会议匹配"
+description_zh: "网络安全、分布式系统安全、Web 安全、隐私与应用密码学方向的稿件能否投 NDSS？该会看重贴近现实的攻击者模型与严谨实验验证；技能评估会议契合度、贡献框定、证据门槛和投稿周期，也提示审稿回复姿态与直接拒稿风险。"
 examples_zh:
-  - 使用网络分布式系统安全研讨会处理此任务
-  - 帮我将网络分布式系统安全研讨会应用到当前项目中
+  - "这篇关于分布式系统隐私保护的论文适合投 NDSS 吗？"
+  - "按 NDSS 的评审口味，我的攻击者模型和实验验证还缺什么？"
 ---
 
 # Network and Distributed System Security Symposium (NDSS)

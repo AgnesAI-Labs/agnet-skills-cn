@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icra artifact evaluation for this task
   - Help me apply icra artifact evaluation to my current project
-name_zh: "ICRA 制品评估"
-description_zh: >-
-  ICRA 制品评估：面向ICRA的学术投稿与评审技能，围绕ICRA 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICRA 产物评估"
+description_zh: "把 ICRA 论文背后的 ROS 包、控制器、仿真环境、训练好的策略、CAD 与 PCB 文件、数据集和试验日志整理成机器人审稿人或读者能真正运行或审计的形态；ICRA 没有正式的产物徽章赛道，需要自己按产物评估者的标准把关。"
 examples_zh:
-  - 使用ICRA 制品评估处理此任务
-  - 帮我将ICRA 制品评估应用到当前项目中
+  - "帮我整理 ICRA 论文的 ROS 包和仿真环境，让审稿人能直接复现实验"
+  - "ICRA 没有 artifact badge，我该把 CAD、PCB 和策略权重打包到什么程度"
 ---
 
 # ICRA Artifact Evaluation

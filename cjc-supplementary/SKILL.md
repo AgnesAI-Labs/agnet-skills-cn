@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cjc supplementary for this task
   - Help me apply cjc supplementary to my current project
-name_zh: "CJC 补充材料"
-description_zh: >-
-  CJC 补充材料：面向Chinese Journal of Computers的学术投稿与评审技能，围绕CJC 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机学报附录与补充材料"
+description_zh: "帮《计算机学报》长文规划附录与补充材料：按「是否决定录用」划分正文与附录，安排完整证明、额外实验、参数表和算法伪码的取舍，保证补充材料与正文互相指引，在双盲外审下做好匿名，并处理多媒体附件格式。"
 examples_zh:
-  - 使用CJC 补充材料处理此任务
-  - 帮我将CJC 补充材料应用到当前项目中
+  - "计算机学报长文的证明推导太长，帮我决定哪些留在正文、哪些放附录"
+  - "帮我检查附录和补充材料的匿名处理，以及在正文中的引用是否自洽"
 ---
 
 # 《计算机学报》附录与补充材料

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use review of economic studies for this task
   - Help me apply review of economic studies to my current project
-name_zh: "评审经济研究"
-description_zh: >-
-  评审经济研究：面向英文社会科学期刊的学术投稿与评审技能，围绕评审经济研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStud 经济研究评论期刊匹配"
+description_zh: "判断经济学稿件是否够得上《经济研究评论》（REStud）这一经济学前五刊的门槛：看重理论或前沿方法上的原创性与技术严谨性，并提示投稿与直接拒稿要点。"
 examples_zh:
-  - 使用评审经济研究处理此任务
-  - 帮我将评审经济研究应用到当前项目中
+  - "这篇理论文章有没有希望投 REStud？"
+  - "帮我按 Review of Economic Studies 的标准评估稿件的原创性和严谨性"
 ---
 
 # Review of Economic Studies (review-of-economic-studies)

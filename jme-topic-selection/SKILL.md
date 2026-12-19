@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jme topic selection for this task
   - Help me apply jme topic selection to my current project
-name_zh: "JME 选题定位"
-description_zh: >-
-  JME 选题定位：面向Journal of Monetary Economics的学术投稿与评审技能，围绕JME 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币经济学杂志选题定位"
+description_zh: "评估研究问题是否落在 JME 范围内：货币理论与政策、央行、商业周期、增长、金融中介、财政互动和预期，并检查政策或概念回报是否足够。"
 examples_zh:
-  - 使用JME 选题定位处理此任务
-  - 帮我将JME 选题定位应用到当前项目中
+  - "这个宏观选题够不够货币经济学，适合投 JME 吗"
+  - "帮我判断这个财政与货币政策互动的题目是否在 JME 范围内并有无政策回报"
 ---
 
 # Topic Selection & Scope Fit (jme-topic-selection)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arthritis and rheumatology for this task
   - Help me apply arthritis and rheumatology to my current project
-name_zh: "Arthritis Rheumatology 技能"
-description_zh: >-
-  Arthritis Rheumatology 技能：面向临床医学期刊的学术投稿与评审技能，围绕Arthritis Rheumatology 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "关节炎与风湿病期刊匹配"
+description_zh: "判断风湿病或自身免疫疾病研究是否适合投《关节炎与风湿病》（ACR 旗舰刊）：覆盖临床试验、观察性研究和基础转化研究，以及报告指南、试验注册、ACR/Wiley 写作格式、投稿前官方核对和初审拒稿风险；仅做选刊匹配，不提供临床建议。"
 examples_zh:
-  - 使用Arthritis Rheumatology 技能处理此任务
-  - 帮我将Arthritis Rheumatology 技能应用到当前项目中
+  - "我这篇单中心类风湿关节炎回顾队列投 Arthritis & Rheumatology 够不够分量？"
+  - "帮我看这篇狼疮机制研究符不符合 ACR 旗舰刊的范围和报告规范要求"
 ---
 
 # Arthritis & Rheumatology (arthritis-and-rheumatology)

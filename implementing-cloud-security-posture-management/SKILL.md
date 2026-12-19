@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing cloud security posture management for this task
   - Help me apply implementing cloud security posture management to my current project
-name_zh: "实施云安全态势管理"
-description_zh: >-
-  实施云安全态势管理：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云安全态势管理"
+description_zh: "用 Prowler、ScoutSuite、AWS Security Hub 和 Microsoft Defender for Cloud 等持续监控多云环境的配置错误、合规违规与配置漂移，按 CIS、SOC 2、PCI DSS 基线核查。"
 examples_zh:
-  - 使用实施云安全态势管理处理此任务
-  - 帮我将实施云安全态势管理应用到当前项目中
+  - "用 Prowler 给三个云账号做一次 CIS 基线检查并汇总配置错误"
+  - "怎么持续监控 AWS 和 Azure 的资源变更，发现偏离合规基线的漂移？"
 ---
 
 # Implementing Cloud Security Posture Management

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfe referee strategy for this task
   - Help me apply jfe referee strategy to my current project
-name_zh: "JFE 审稿策略"
-description_zh: >-
-  JFE 审稿策略：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志审稿人策略"
+description_zh: "在投稿前或审稿过程中预判《金融经济学杂志》（JFE）审稿人会提的质疑（内生性、脆弱性、多重检验、替代解释），并规划哪些该补、哪些该争、哪些该让的应对策略。"
 examples_zh:
-  - 使用JFE 审稿策略处理此任务
-  - 帮我将JFE 审稿策略应用到当前项目中
+  - "帮我做一次投稿前自查，列出 JFE 审稿人最可能开火的四个弱点"
+  - "一审回来了，哪些意见必须照做，哪些可以礼貌地争一下？"
 ---
 
 # Referee Strategy (jfe-referee-strategy)

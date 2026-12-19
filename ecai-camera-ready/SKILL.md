@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecai camera ready for this task
   - Help me apply ecai camera ready to my current project
-name_zh: "ECAI 终稿准备"
-description_zh: >-
-  ECAI 终稿准备：面向ECAI的学术投稿与评审技能，围绕ECAI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECAI 最终版准备"
+description_zh: "准备 ECAI 录用论文的 camera-ready：去匿名、在篇幅预算内定稿并满足出版方要求，按独立 ECAI（IOS Press FAIA、ecai.cls、版权表）或 IJCAI-ECAI 2026 联合会议（ijcai.sty、IJCAI 论文集）两种出版体制分别处理。"
 examples_zh:
-  - 使用ECAI 终稿准备处理此任务
-  - 帮我将ECAI 终稿准备应用到当前项目中
+  - "我的 ECAI 2026 联合会议论文录用了，camera-ready 该用哪个模板、要交哪些版权材料？"
+  - "帮我检查 ECAI camera-ready 的去匿名和页数是否符合出版要求"
 ---
 
 # ECAI Camera-Ready

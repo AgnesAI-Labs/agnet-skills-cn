@@ -15,11 +15,10 @@ examples:
   - Use colm supplementary for this task
   - Help me apply colm supplementary to my current project
 name_zh: "COLM 补充材料"
-description_zh: >-
-  COLM 补充材料：面向COLM的学术投稿与评审技能，围绕COLM 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 COLM 论文哪些内容放正文、附录或补充材料：正文严格 9 页，附录承载逐字提示词、完整评估配置、逐任务结果表、污染分析和人工评估协议，并确保匿名代码和数据包通过双盲评审。"
 examples_zh:
-  - 使用COLM 补充材料处理此任务
-  - 帮我将COLM 补充材料应用到当前项目中
+  - "COLM 正文只有 9 页，帮我安排哪些提示词和结果表进附录、哪些必须留在正文"
+  - "帮我检查 COLM 补充材料里的代码和数据有没有泄露作者身份"
 ---
 
 # COLM Supplementary Material

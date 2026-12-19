@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcadcg reproducibility for this task
   - Help me apply jcadcg reproducibility to my current project
-name_zh: "Jcadcg 可复现性"
-description_zh: >-
-  Jcadcg 可复现性：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报可复现性"
+description_zh: "提升《计算机辅助设计与图形学学报》稿件的可复现性：固定随机种子，记录 GPU、驱动和渲染器版本，锁定网格、点云、纹理与视频数据集版本，固定采样数、光照、相机、分辨率等渲染参数，对齐几何误差与渲染指标计算脚本，并对大型数据做稳定托管。"
 examples_zh:
-  - 使用Jcadcg 可复现性处理此任务
-  - 帮我将Jcadcg 可复现性应用到当前项目中
+  - "按《计算机辅助设计与图形学学报》的要求，帮我给这篇几何处理论文列一份可复现检查清单"
+  - "审稿人说换台机器复现不出我的渲染结果，我该固定哪些环境和参数？"
 ---
 
 # 《计算机辅助设计与图形学学报》可复现性与实验可重复

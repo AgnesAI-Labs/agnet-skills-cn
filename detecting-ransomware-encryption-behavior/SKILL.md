@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting ransomware encryption behavior for this task
   - Help me apply detecting ransomware encryption behavior to my current project
-name_zh: "检测勒索软件加密行为"
-description_zh: >-
-  检测勒索软件加密行为：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件加密行为检测"
+description_zh: "利用熵值分析、文件系统 I/O 监控（Sysmon、watchdog、psutil）和行为评分实时检测勒索软件加密活动，识别大量文件修改、写入数据熵值异常飙升和加密流程的可疑进程行为。"
 examples_zh:
-  - 使用检测勒索软件加密行为处理此任务
-  - 帮我将检测勒索软件加密行为应用到当前项目中
+  - "实时监控这台主机，发现大量文件被改写且写入数据熵值飙升就告警"
+  - "调整勒索软件检测的熵值阈值，减少对压缩文件写入的误报"
 ---
 
 # Detecting Ransomware Encryption Behavior

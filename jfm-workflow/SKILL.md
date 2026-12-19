@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfm workflow for this task
   - Help me apply jfm workflow to my current project
-name_zh: "JFM 工作流程"
-description_zh: >-
-  JFM 工作流程：面向Journal of Financial Markets的学术投稿与评审技能，围绕JFM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFM 金融市场杂志项目流程"
+description_zh: "面向《金融市场杂志》（JFM）稿件的路由器：从选题、实证设计、识别、稳健性到写作、投稿和审稿回复，按当前阶段指向应当调用的 jfm-* 子技能。"
 examples_zh:
-  - 使用JFM 工作流程处理此任务
-  - 帮我将JFM 工作流程应用到当前项目中
+  - "目标 JFM，我该按什么顺序推进选题、设计和写作？"
+  - "JFM 稿子的稳健性做完了，下一步该用哪个技能？"
 ---
 
 # JFM Workflow Router (jfm-workflow)

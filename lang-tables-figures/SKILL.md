@@ -15,12 +15,11 @@ tags:
 examples:
   - Use lang tables figures for this task
   - Help me apply lang tables figures to my current project
-name_zh: "LANG 表格与图表"
-description_zh: >-
-  LANG 表格与图表：面向Language Linguistic Society的学术投稿与评审技能，围绕LANG 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Language 图表制作"
+description_zh: "按《Language》的体例准备语言学展示项，包括编号例句、莱比锡惯例的逐语素标注、IPA 转写、句法树与优选论候选表、数量表格和图形，帮助稿件顺利通过双盲评审与排版。"
 examples_zh:
-  - 使用LANG 表格与图表处理此任务
-  - 帮我将LANG 表格与图表应用到当前项目中
+  - "帮我按 Language 风格排版例句的莱比锡标注和 IPA 转写"
+  - "我的音系论文有表格式候选集和数量图，帮我检查格式符合体例吗"
 ---
 
 # Examples, Tables & Figures (lang-tables-figures)

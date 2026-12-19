@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing deception based detection with canarytoken for this task
   - Help me apply implementing deception based detection with canarytoken to my current project
-name_zh: "实施欺骗基于检测 Canarytoken"
-description_zh: >-
-  实施欺骗基于检测 Canarytoken：欺骗技术领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Canarytoken 诱饵检测"
+description_zh: "通过 Thinkst Canary REST API 批量创建 web bug、DNS、Word 文档和 AWS API Key 令牌，部署到关键位置并监控触发告警，还能根据触发情况生成欺骗技术覆盖报告，用于尽早发现失陷。"
 examples_zh:
-  - 使用实施欺骗基于检测 Canarytoken处理此任务
-  - 帮我将实施欺骗基于检测 Canarytoken应用到当前项目中
+  - "用 Thinkst Canary API 批量生成一批 DNS 和 Word 文档诱饵令牌，布到财务共享盘"
+  - "根据过去一个月的令牌触发记录，生成一份欺骗检测覆盖报告"
 ---
 
 # Implementing Deception-Based Detection with Canarytoken

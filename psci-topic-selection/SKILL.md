@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psci topic selection for this task
   - Help me apply psci topic selection to my current project
-name_zh: "PSCI 选题定位"
-description_zh: >-
-  PSCI 选题定位：面向Psychological Science的学术投稿与评审技能，围绕PSCI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学选题定位"
+description_zh: "判断一项实证心理学研究是否契合《心理科学》（Psychological Science）以及该选哪种稿件类型：该刊偏好简洁、高影响力、样本功效充分且结论稳健、具有广泛相关性的工作，复制或扩展研究也只能以研究论文或注册报告形式投。技能帮你框定研究问题，不收集数据。"
 examples_zh:
-  - 使用PSCI 选题定位处理此任务
-  - 帮我将PSCI 选题定位应用到当前项目中
+  - "我这个社会心理学选题够不够 Psychological Science 的高影响力和广泛相关性"
+  - "我想投一篇《心理科学》的复制研究，帮我判断选研究论文还是注册报告"
 ---
 
 # Topic Selection & Fit (psci-topic-selection)

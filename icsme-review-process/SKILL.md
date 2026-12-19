@@ -16,11 +16,10 @@ examples:
   - Use icsme review process for this task
   - Help me apply icsme review process to my current project
 name_zh: "ICSME 审稿流程"
-description_zh: >-
-  ICSME 审稿流程：面向ICSME的学术投稿与评审技能，围绕ICSME 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ICSME 研究论文如何被评审：双匿名、在审稿回复前就给出 Accept/Reject 的早期决定筛选、仅对 Response Recommended 论文开放的作者答复，以及没有大修的单轮录用制，并对比 FSE 的期刊式流程与 ICSE 的双轮次。"
 examples_zh:
-  - 使用ICSME 审稿流程处理此任务
-  - 帮我将ICSME 审稿流程应用到当前项目中
+  - "ICSME 的早期决定筛选是怎么运作的，我的论文有机会进作者回复吗？"
+  - "ICSME 的双匿名单轮审稿和 ICSE 的流程有什么区别？"
 ---
 
 # ICSME Review Process

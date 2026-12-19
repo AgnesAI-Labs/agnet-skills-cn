@@ -14,12 +14,11 @@ tags:
 examples:
   - Use orgstud writing style for this task
   - Help me apply orgstud writing style to my current project
-name_zh: "Orgstud 写作风格"
-description_zh: >-
-  Orgstud 写作风格：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究写作风格"
+description_zh: "按《组织研究》（OS）偏重理论的欧洲话语风格打磨整篇稿件：强化理论线索与概念质感，调整论证弧线和质性写作手法，让文章摆脱平铺的结果叙述，达到 OS 的理论语域。"
 examples_zh:
-  - 使用Orgstud 写作风格处理此任务
-  - 帮我将Orgstud 写作风格应用到当前项目中
+  - "我的 Organization Studies 稿子技术没问题但读起来很平，帮我按 OS 风格润色一遍"
+  - "审稿人说我的过程研究写成了变量语言，帮我把行文改成交织社会理论的论证风格"
 ---
 
 # Writing Style & Craft (orgstud-writing-style)

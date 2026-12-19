@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of international business studies for this task
   - Help me apply journal of international business studies to my current project
-name_zh: "期刊国际商业研究"
-description_zh: >-
-  期刊国际商业研究：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊国际商业研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JIBS 国际商务研究期刊匹配"
+description_zh: "评估国际商务与跨境研究稿件是否适合 Academy of International Business 旗舰刊 JIBS，要求国际或跨境维度处于核心而非附带，涉及跨国企业、FDI、跨国距离、全球战略与制度差异，并说明跨学科贡献与投稿前检查。"
 examples_zh:
-  - 使用期刊国际商业研究处理此任务
-  - 帮我将期刊国际商业研究应用到当前项目中
+  - "这篇跨国企业进入模式的稿子适合投 JIBS 吗？"
+  - "检查我的国际商务论文是否把跨境维度放在了核心位置"
 ---
 
 # Journal of International Business Studies (journal-of-international-business-studies)

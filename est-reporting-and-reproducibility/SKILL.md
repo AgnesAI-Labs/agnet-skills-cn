@@ -15,12 +15,11 @@ tags:
 examples:
   - Use est reporting and reproducibility for this task
   - Help me apply est reporting and reproducibility to my current project
-name_zh: "EST 报告与可复现性"
-description_zh: >-
-  EST 报告与可复现性：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 报告与可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境科学与技术数据报告与复现"
+description_zh: "整理 ES&T 投稿所需的 Supporting Information、数据可用性声明以及材料、数据与实验方案的公共数据库存缴，让稿件随附 SI 并通过可复现性审查。"
 examples_zh:
-  - 使用EST 报告与可复现性处理此任务
-  - 帮我将EST 报告与可复现性应用到当前项目中
+  - "帮我把 ES&T 稿件的 Supporting Information 目录和文件清单整理出来"
+  - "我的数据可用性声明该怎么写才符合 ES&T 要求？"
 ---
 
 # Reporting & Reproducibility (est-reporting-and-reproducibility)

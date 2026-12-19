@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jme workflow for this task
   - Help me apply jme workflow to my current project
-name_zh: "JME 工作流程"
-description_zh: >-
-  JME 工作流程：面向Journal of Monetary Economics的学术投稿与评审技能，围绕JME 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币经济学杂志项目流程"
+description_zh: "JME 稿件从选题到 up-or-out 回复的流程路由：按所在阶段提示下一个应使用的 jme-* 子技能，不替代具体技能。"
 examples_zh:
-  - 使用JME 工作流程处理此任务
-  - 帮我将JME 工作流程应用到当前项目中
+  - "我的 JME 稿子识别搞定了，下一步该做数据分析还是先写贡献"
+  - "帮我排一下投 JME 从选题到 rebuttal 的完整技能流程"
 ---
 
 # JME Workflow Router (jme-workflow)

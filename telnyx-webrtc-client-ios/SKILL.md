@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx webrtc client ios for this task
   - Help me apply telnyx webrtc client ios to my current project
-name_zh: "Telnyx WebRTC 客户端 iOS"
-description_zh: >-
-  Telnyx WebRTC 客户端 iOS：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC iOS 客户端"
+description_zh: "用 Telnyx WebRTC iOS SDK 开发实时语音通话应用，包含认证登录、呼叫收发、CallKit 与 PushKit/APNS 推送集成、质量指标采集及 AI Agent 对接。"
 examples_zh:
-  - 使用Telnyx WebRTC 客户端 iOS处理此任务
-  - 帮我将Telnyx WebRTC 客户端 iOS应用到当前项目中
+  - "在 iOS 上用 Telnyx WebRTC SDK 实现来电 CallKit 集成"
+  - "帮我配置 iOS 的 PushKit 推送和通话质量上报"
 ---
 
 # Telnyx WebRTC - iOS SDK

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cogpsych writing style for this task
   - Help me apply cogpsych writing style to my current project
-name_zh: "Cogpsych 写作风格"
-description_zh: >-
-  Cogpsych 写作风格：面向Cognitive Psychology的学术投稿与评审技能，围绕Cogpsych 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知心理学写作规范"
+description_zh: "润色 Cognitive Psychology 长篇整合性论文：把多个实验和形式模型串成一条连续的理论论证，收紧结构、实验到模型的叙事和 APA 统计报告，避免长文读成实验清单。"
 examples_zh:
-  - 使用Cogpsych 写作风格处理此任务
-  - 帮我将Cogpsych 写作风格应用到当前项目中
+  - "帮我按 Cognitive Psychology 的长文要求把几个实验和模型整合成一条论证主线"
+  - "帮我检查稿件的 APA 统计报告格式和实验之间的过渡逻辑"
 ---
 
 # Writing Style (cogpsych-writing-style)

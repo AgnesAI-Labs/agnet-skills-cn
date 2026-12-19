@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcf submission for this task
   - Help me apply jcf submission to my current project
-name_zh: "JCF 投稿"
-description_zh: >-
-  JCF 投稿：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志投稿检查"
+description_zh: "在 Editorial Manager 提交 Journal of Corporate Finance 稿件前做最终预检：340 美元不可退费用、单匿名正文、不超过 250 词的摘要、作者—年份的 your paper your way 参考文献、Option C 数据声明、各项声明和可选的免费 SSRN 预印本。"
 examples_zh:
-  - 使用JCF 投稿处理此任务
-  - 帮我将JCF 投稿应用到当前项目中
+  - "明天要投 Journal of Corporate Finance，帮我照 Editorial Manager 的要求把投稿材料过一遍"
+  - "JCF 投稿的 340 美元费用和 SSRN 预印本选项怎么处理？帮我确认还有哪些没填"
 ---
 
 # Submission Preflight (jcf-submission)

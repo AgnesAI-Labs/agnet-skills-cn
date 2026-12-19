@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing privileged account access review for this task
   - Help me apply performing privileged account access review to my current project
-name_zh: "执行特权账户访问评审"
-description_zh: >-
-  执行特权账户访问评审：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "特权账号访问复核"
+description_zh: "系统复核域管理员、服务账号、数据库管理员、云 IAM 角色和应用特权账号，验证权限是否仍然必要，识别过多或闲置权限并在 PAM 体系内落实最小权限。"
 examples_zh:
-  - 使用执行特权账户访问评审处理此任务
-  - 帮我将执行特权账户访问评审应用到当前项目中
+  - "把域管、云 IAM 角色和数据库管理员账号做一次季度特权访问复核"
+  - "审计 PAM 里的特权账号，找出长期未使用但仍保留高权限的账号"
 ---
 
 # Performing Privileged Account Access Review

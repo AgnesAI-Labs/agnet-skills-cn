@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cjc camera ready for this task
   - Help me apply cjc camera ready to my current project
-name_zh: "CJC 终稿准备"
-description_zh: >-
-  CJC 终稿准备：面向Chinese Journal of Computers的学术投稿与评审技能，围绕CJC 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机学报定稿与校样"
+description_zh: "指导《计算机学报》录用后的定稿与校样：办理版权协议、确认作者与基金信息、按官方模板排版并核对中英文摘要和中图分类号，按 GB/T 7714 校订参考文献，校样阶段只做编辑性勘误并确认版面费与排期。"
 examples_zh:
-  - 使用CJC 终稿准备处理此任务
-  - 帮我将CJC 终稿准备应用到当前项目中
+  - "我的稿子被计算机学报录用了，帮我列一份定稿排版和校样核对清单"
+  - "这篇计算机学报文章要交清样了，帮我核查作者简介、基金号和参考文献著录"
 ---
 
 # 《计算机学报》录用后定稿与校样

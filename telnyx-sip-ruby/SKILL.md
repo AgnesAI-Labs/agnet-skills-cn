@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx sip ruby for this task
   - Help me apply telnyx sip ruby to my current project
-name_zh: "Telnyx SIP Ruby 接口"
-description_zh: >-
-  Telnyx SIP Ruby 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx SIP 中继（Ruby）"
+description_zh: "Telnyx Ruby SDK 示例，配置 SIP 中继连接和外呼语音配置文件（outbound voice profile），用于对接 PBX 与 SIP 基础设施，说明 API Key 读取与错误处理方式。"
 examples_zh:
-  - 使用Telnyx SIP Ruby 接口处理此任务
-  - 帮我将Telnyx SIP Ruby 接口应用到当前项目中
+  - "用 Ruby SDK 创建一个 SIP 中继连接对接公司 PBX"
+  - "用 Ruby SDK，配置外呼语音配置文件并检查 SIP 连接状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

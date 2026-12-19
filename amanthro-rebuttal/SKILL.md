@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amanthro rebuttal for this task
   - Help me apply amanthro rebuttal to my current project
-name_zh: "Amanthro 审稿回复"
-description_zh: >-
-  Amanthro 审稿回复：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家审稿回复"
+description_zh: "撰写 AA 修改重投（R&R）的回复信，应对可能来自跨子领域的匿名审稿人，在保持编辑信心与民族志贡献完整的同时逐条说服每位审稿人。"
 examples_zh:
-  - 使用Amanthro 审稿回复处理此任务
-  - 帮我将Amanthro 审稿回复应用到当前项目中
+  - "收到 AA 的 R&R，审稿人来自考古和语言人类学，帮我写回复信"
+  - "审稿人质疑民族志材料的代表性，帮我在回复中回应又保住原有贡献"
 ---
 
 # R&R Rebuttal (amanthro-rebuttal)

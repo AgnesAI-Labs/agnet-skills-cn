@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting oauth token theft for this task
   - Help me apply detecting oauth token theft to my current project
-name_zh: "检测 OAuth 令牌 THEFT"
-description_zh: >-
-  检测 OAuth 令牌 THEFT：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OAuth 令牌窃取检测"
+description_zh: "面向 Microsoft Entra ID（Azure AD）检测和响应 OAuth 令牌窃取与重放，覆盖访问令牌窃取、刷新令牌重放、主刷新令牌（PRT）滥用、pass-the-cookie 攻击以及令牌保护条件访问策略配置。"
 examples_zh:
-  - 使用检测 OAuth 令牌 THEFT处理此任务
-  - 帮我将检测 OAuth 令牌 THEFT应用到当前项目中
+  - "分析登录日志里异常令牌使用和不可能旅行，判断刷新令牌是否被盗"
+  - "在 Entra ID 里配置 Token Protection 条件访问策略来防令牌重放"
 ---
 
 # Detecting OAuth Token Theft

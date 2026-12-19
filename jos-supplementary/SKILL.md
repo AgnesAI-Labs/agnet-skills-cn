@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jos supplementary for this task
   - Help me apply jos supplementary to my current project
-name_zh: "JOS 补充材料"
-description_zh: >-
-  JOS 补充材料：面向Journal of Software的学术投稿与评审技能，围绕JOS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报补充材料"
+description_zh: "组织《软件学报》稿件的附录、补充材料与多媒体附件：判断哪些决定性内容必须留正文、哪些支撑细节可放附录或补充材料，规范补充材料类型格式和在线附件引用方式，并处理附录在评审与出版两阶段的不同处理。"
 examples_zh:
-  - 使用JOS 补充材料处理此任务
-  - 帮我将JOS 补充材料应用到当前项目中
+  - "我的《软件学报》论文正文太长，帮我把哪些推导和细节移到附录并写好引用"
+  - "帮我为这篇软件论文组织补充材料，处理多媒体附件引用和可获取性说明"
 ---
 
 # 《软件学报》附录与补充材料 (Journal of Software Supplementary)

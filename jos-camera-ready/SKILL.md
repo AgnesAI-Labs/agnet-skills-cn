@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jos camera ready for this task
   - Help me apply jos camera ready to my current project
-name_zh: "JOS 终稿准备"
-description_zh: >-
-  JOS 终稿准备：面向Journal of Software的学术投稿与评审技能，围绕JOS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报录用定稿"
+description_zh: "《软件学报》录用后的定稿、校样与清样指导：按 2021 版模板终排、终校中英文摘要和关键词、复核 GB/T 7714 参考文献、检查图表清晰度与版权、核对作者与基金信息，并处理校样勘误、版面费和版权协议。"
 examples_zh:
-  - 使用JOS 终稿准备处理此任务
-  - 帮我将JOS 终稿准备应用到当前项目中
+  - "《软件学报》稿件录用了，帮我把中英文摘要、参考文献和 2021 版模板逐项核对"
+  - "帮我看《软件学报》清样上的图表清晰度、作者基金信息和版权协议还有哪些要改"
 ---
 
 # 《软件学报》录用后定稿与清样 (Journal of Software Camera-Ready)

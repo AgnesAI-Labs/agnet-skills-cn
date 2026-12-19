@@ -16,11 +16,10 @@ examples:
   - Use wacv related work for this task
   - Help me apply wacv related work to my current project
 name_zh: "WACV 相关工作"
-description_zh: >-
-  WACV 相关工作：面向WACV的学术投稿与评审技能，围绕WACV 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写或审计 WACV 相关工作：把应用或算法贡献放进快速演进的视觉文献中，覆盖 CVPR/ICCV/ECCV 同期工作和 arXiv 预印本、应用领域文献、双盲自我引用，并核实所引的 WACV 论文确实是 WACV 论文。"
 examples_zh:
-  - 使用WACV 相关工作处理此任务
-  - 帮我将WACV 相关工作应用到当前项目中
+  - "帮我检查 WACV 论文相关工作是否覆盖了应用领域的文献和同期 CVPR 工作"
+  - "我引用的几篇标成 WACV 的论文，帮我用 dblp 核实会议来源"
 ---
 
 # WACV Related Work

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmf rebuttal for this task
   - Help me apply jmf rebuttal to my current project
-name_zh: "JMF 审稿回复"
-description_zh: >-
-  JMF 审稿回复：面向Journal of Marriage and Family的学术投稿与评审技能，围绕JMF 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "婚姻与家庭杂志审稿回复"
+description_zh: "针对《婚姻与家庭杂志》（JMF）的返修（R&R）决定信，起草给匿名审稿人和编辑的逐条回复与修改说明。JMF 采双盲评审，回复既要争取每一位审稿人，也要让编辑相信修订方向收敛、家庭科学贡献没有被稀释。"
 examples_zh:
-  - 使用JMF 审稿回复处理此任务
-  - 帮我将JMF 审稿回复应用到当前项目中
+  - "收到 JMF 的返修决定，三位匿名审稿人意见有冲突，帮我先理一份回复策略和逐条信件"
+  - "审稿人说我的家庭理论贡献不清楚，回复信里怎么结合修改稿讲清楚？"
 ---
 
 # R&R Rebuttal (jmf-rebuttal)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use isr workflow for this task
   - Help me apply isr workflow to my current project
-name_zh: "ISR 工作流程"
-description_zh: >-
-  ISR 工作流程：面向Information Systems Research的学术投稿与评审技能，围绕ISR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISR 项目流程"
+description_zh: "ISR 稿件工作的技能路由与阶段排序：根据当前进度指出下一步该用哪个 isr-* 子技能，从选题定位一路串到审稿回复，理解 ISR 的社会技术与跨学科定位及其行为、解析两大同等地位的体裁。"
 examples_zh:
-  - 使用ISR 工作流程处理此任务
-  - 帮我将ISR 工作流程应用到当前项目中
+  - "我刚开始写一篇 ISR 论文，接下来该先做选题还是先搭理论？"
+  - "ISR 稿件进入修改阶段了，帮我梳理从选题到审稿回复还差哪些步骤"
 ---
 
 # Information Systems Research Workflow (isr-workflow)

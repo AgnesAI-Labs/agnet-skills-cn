@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jet workflow for this task
   - Help me apply jet workflow to my current project
-name_zh: "JET 工作流程"
-description_zh: >-
-  JET 工作流程：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志项目流程"
+description_zh: "《经济理论杂志》定理—证明生命周期的路由，从理论优先的范围检查、假设论证、写作到 Editorial Manager 投稿与单盲修改重投，判断下一步用哪个 jet 子技能。"
 examples_zh:
-  - 使用JET 工作流程处理此任务
-  - 帮我将JET 工作流程应用到当前项目中
+  - "我想把理论论文投 JET，帮我梳理整个投稿流程该用哪些技能"
+  - "JET 稿件做到提出定理这步，接下来该检查范围还是打磨证明"
 ---
 
 # JET Workflow Router (jet-workflow)

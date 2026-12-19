@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee symposium on foundations of computer science for this task
   - Help me apply ieee symposium on foundations of computer science to my current project
-name_zh: "IEEE 研讨会 Foundations 计算机科学"
-description_zh: >-
-  IEEE 研讨会 Foundations 计算机科学：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 研讨会 Foundations 计算机科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FOCS 投稿适配"
+description_zh: "评估理论计算机科学论文是否适合投 IEEE 计算机科学基础研讨会（FOCS），覆盖算法、复杂性、密码学、学习理论和计算基础，要求结果锋利、证明有新意且具基础性意义。"
 examples_zh:
-  - 使用IEEE 研讨会 Foundations 计算机科学处理此任务
-  - 帮我将IEEE 研讨会 Foundations 计算机科学应用到当前项目中
+  - "我的复杂性下界论文适合投 FOCS 吗？"
+  - "按 FOCS 的标准看看这篇算法论文的证明新意和重要性够不够"
 ---
 
 # IEEE Symposium on Foundations of Computer Science (FOCS)

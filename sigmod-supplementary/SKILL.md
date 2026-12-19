@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmod supplementary for this task
   - Help me apply sigmod supplementary to my current project
-name_zh: "SIGMOD 补充材料"
-description_zh: >-
-  SIGMOD 补充材料：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 补充材料"
+description_zh: "决定 SIGMOD 投稿在12页之外附带什么，包括扩展技术报告、能跨多轮评审存续的匿名代码数据链接、附录相对不限参考文献页的位置，以及审稿人在 PACMMOD 轮次中实际会打开的材料。"
 examples_zh:
-  - 使用SIGMOD 补充材料处理此任务
-  - 帮我将SIGMOD 补充材料应用到当前项目中
+  - "SIGMOD 的扩展技术报告和附录该怎么放？"
+  - "检查匿名代码链接能不能跨多轮评审存续"
 ---
 
 # SIGMOD Supplementary

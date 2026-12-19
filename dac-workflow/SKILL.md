@@ -14,12 +14,11 @@ tags:
 examples:
   - Use dac workflow for this task
   - Help me apply dac workflow to my current project
-name_zh: "DAC 工作流程"
-description_zh: >-
-  DAC 工作流程：面向DAC的学术投稿与评审技能，围绕DAC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "DAC 投稿流程"
+description_zh: "从 11 月中旬全文截稿倒排整年 DAC Research Manuscript 计划：Softconf 两阶段摘要与全文提交、冬季评审、3 月通知、3 月底 proceedings 稿件与 IEEE 版权表、4 月注册和幻灯片截止、7 月圣何塞会议，并附 Engineering Track 的侧边时间表。"
 examples_zh:
-  - 使用DAC 工作流程处理此任务
-  - 帮我将DAC 工作流程应用到当前项目中
+  - "帮我从 DAC 2027 的 11 月 18 日截稿倒排一份全年投稿和准备计划"
+  - "DAC 摘要和全文提交分两阶段，还有终稿、注册和会议，帮我理一遍时间线"
 ---
 
 # DAC Workflow

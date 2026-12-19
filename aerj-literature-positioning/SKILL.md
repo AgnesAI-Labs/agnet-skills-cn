@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aerj literature positioning for this task
   - Help me apply aerj literature positioning to my current project
-name_zh: "AERJ 文献定位"
-description_zh: >-
-  AERJ 文献定位：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志文献定位"
+description_zh: "帮助《美国教育研究杂志》（AERJ）稿件面向整片教育研究领域定位：梳理领域争论与空白，连通政策、组织、公平及学习、教学、发展等读者期待的文献，而不是只和本子领域对话。"
 examples_zh:
-  - 使用AERJ 文献定位处理此任务
-  - 帮我将AERJ 文献定位应用到当前项目中
+  - "审稿人说我只跟小圈子对话，帮我重写引言让 AERJ 全体读者都能进入对话"
+  - "怎么组织文献综述才能既覆盖政策文献又覆盖学习科学文献？"
 ---
 
 # Literature Positioning (aerj-literature-positioning)

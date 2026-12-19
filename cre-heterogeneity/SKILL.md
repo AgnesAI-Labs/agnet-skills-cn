@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cre heterogeneity for this task
   - Help me apply cre heterogeneity to my current project
-name_zh: "CRE Heterogeneity 技能"
-description_zh: >-
-  CRE Heterogeneity 技能：面向China Rural Economy的学术投稿与评审技能，围绕CRE Heterogeneity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村经济异质性分析"
+description_zh: "为《中国农村经济》稿件设计或撰写异质性分析，按农户禀赋与经营特征、要素市场约束、区域制度环境、政策时间窗、村庄特征等三农相关维度切分，每个维度至少两个子样本并给出理论依据。"
 examples_zh:
-  - 使用CRE Heterogeneity 技能处理此任务
-  - 帮我将CRE Heterogeneity 技能应用到当前项目中
+  - "审稿人要求补异质性，按《中国农村经济》偏好该怎么切农户维度？"
+  - "帮我用土地规模和兼业类型做异质性分析并写清理论依据"
 ---
 
 # 异质性分析（cre-heterogeneity）

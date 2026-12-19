@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fcr workflow for this task
   - Help me apply fcr workflow to my current project
-name_zh: "FCR 工作流程"
-description_zh: >-
-  FCR 工作流程：面向Field Crops Research的学术投稿与评审技能，围绕FCR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究项目流程"
+description_zh: "Field Crops Research 投稿的总入口，先按田间多季多环境的范围门槛判断是否契合，再根据稿件阶段和文章类型（原创论文、综述、短通讯、观点、Loomis 综述）分流到对应的 FCR 子技能。"
 examples_zh:
-  - 使用FCR 工作流程处理此任务
-  - 帮我将FCR 工作流程应用到当前项目中
+  - "我刚准备写一篇目标 Field Crops Research 的论文，该从哪个环节开始？"
+  - "手上数据在 FCR 范围内吗？帮我判断下一步该做什么"
 ---
 
 # FCR Workflow Router (fcr-workflow)

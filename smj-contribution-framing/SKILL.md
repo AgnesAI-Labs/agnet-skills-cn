@@ -15,12 +15,11 @@ tags:
 examples:
   - Use smj contribution framing for this task
   - Help me apply smj contribution framing to my current project
-name_zh: "SMJ 贡献定位"
-description_zh: >-
-  SMJ 贡献定位：面向Strategic Management Journal的学术投稿与评审技能，围绕SMJ 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《战略管理杂志》贡献凝练"
+description_zh: "打磨 Strategic Management Journal 稿件的贡献声明，把研究发现提炼为对战略理论认知的推进，并补上不超过125词、面向管理实践的管理者摘要。"
 examples_zh:
-  - 使用SMJ 贡献定位处理此任务
-  - 帮我将SMJ 贡献定位应用到当前项目中
+  - "审稿人问 so what，帮我重新提炼这篇 SMJ 稿件的理论贡献"
+  - "把这篇战略管理论文的讨论段改成对战略理论的贡献陈述，并补一段管理者摘要"
 ---
 
 # Contribution Framing (smj-contribution-framing)

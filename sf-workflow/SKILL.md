@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sf workflow for this task
   - Help me apply sf workflow to my current project
-name_zh: "SF 工作流程"
-description_zh: >-
-  SF 工作流程：面向Social Forces的学术投稿与评审技能，围绕SF 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》项目流程"
+description_zh: "《社会力量》稿件全周期入口，按当前所处阶段路由到对应子技能，并始终提醒保持面向广泛社会科学读者、含参考文献1万字上限和10个图表面板的限制。"
 examples_zh:
-  - 使用SF 工作流程处理此任务
-  - 帮我将SF 工作流程应用到当前项目中
+  - "我刚决定投 Social Forces，按投稿生命周期下一步该做什么？"
+  - "帮我规划 Social Forces 投稿全流程，提醒1万字含文献和10面板限制"
 ---
 
 # Social Forces Workflow Router (sf-workflow)

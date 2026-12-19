@@ -16,11 +16,10 @@ examples:
   - Use dac related work for this task
   - Help me apply dac related work to my current project
 name_zh: "DAC 相关工作"
-description_zh: >-
-  DAC 相关工作：面向DAC的学术投稿与评审技能，围绕DAC 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写或审计 DAC Research Manuscript 的相关工作与定位：覆盖 DAC、ICCAD、DATE、ASP-DAC、TCAD、TODAES 等 EDA 文献主线，以 delta 优先对比最强先前工具，诚实交代基准套件谱系，并在双盲六页预算内使用第三人称自引。"
 examples_zh:
-  - 使用DAC 相关工作处理此任务
-  - 帮我将DAC 相关工作应用到当前项目中
+  - "帮我把 DAC 论文的相关工作改成 delta 优先，对比最强的先前布局工具"
+  - "DAC 六页篇幅里相关工作怎么压缩，自引还要保持双盲？"
 ---
 
 # DAC Related Work

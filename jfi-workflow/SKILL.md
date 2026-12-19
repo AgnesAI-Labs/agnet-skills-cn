@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfi workflow for this task
   - Help me apply jfi workflow to my current project
-name_zh: "JFI 工作流程"
-description_zh: >-
-  JFI 工作流程：面向Journal of Financial Intermediation的学术投稿与评审技能，围绕JFI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFI 金融中介杂志项目流程"
+description_zh: "导航《金融中介杂志》（JFI）稿件的生命周期：根据你在银行与中介论文流程中的位置推荐下一个 jfi-* 技能，并区分理论主导和实证主导两条路径。"
 examples_zh:
-  - 使用JFI 工作流程处理此任务
-  - 帮我将JFI 工作流程应用到当前项目中
+  - "准备写一篇投 JFI 的文章，该从哪一步开始？"
+  - "我在做 JFI 的稿子，理论路径和实证路径的下一步分别是什么？"
 ---
 
 # JFI Workflow Router (jfi-workflow)

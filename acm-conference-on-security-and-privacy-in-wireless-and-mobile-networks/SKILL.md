@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm conference on security and privacy in wireless and mobile networks for this task
   - Help me apply acm conference on security and privacy in wireless and mobile networks to my current project
-name_zh: "ACM 会议安全 Privacy 无线移动网络"
-description_zh: >-
-  ACM 会议安全 Privacy 无线移动网络：面向计算机科学会议的学术投稿与评审技能，围绕ACM 会议安全 Privacy 无线移动网络提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM WiSec 无线与移动安全会议匹配"
+description_zh: "无线、移动、IoT 安全与隐私方向的论文可借助它对标 ACM WiSec：覆盖该会定位、贡献框架、证据门槛、投稿周期检查、审稿回复准备和桌拒风险。"
 examples_zh:
-  - 使用ACM 会议安全 Privacy 无线移动网络处理此任务
-  - 帮我将ACM 会议安全 Privacy 无线移动网络应用到当前项目中
+  - "我这篇蓝牙协议漏洞分析适不适合投 WiSec？"
+  - "帮我按 WiSec 的要求检查这篇移动安全论文的威胁模型和实验设置"
 ---
 
 # ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)

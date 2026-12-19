@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ci structure and exposition for this task
   - Help me apply ci structure and exposition to my current project
-name_zh: "CI 结构与阐述"
-description_zh: >-
-  CI 结构与阐述：面向Critical Inquiry的学术投稿与评审技能，围绕CI 结构与阐述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Critical Inquiry 结构与论述"
+description_zh: "架构 Critical Inquiry 长篇人文随笔的结构：安排介入、分析对象与理论展开的先后顺序，让其他学科的读者也能跟上宏大论证，重点设计开头、递进、转折与收束，而不是套用 IMRaD 结构。"
 examples_zh:
-  - 使用CI 结构与阐述处理此任务
-  - 帮我将CI 结构与阐述应用到当前项目中
+  - "帮我设计这篇 Critical Inquiry 随笔从开场到转折再到收尾的结构"
+  - "我的文章论证绕来绕去，按 CI 长篇人文散文的写法重排章节顺序"
 ---
 
 # Structure & Exposition (ci-structure-and-exposition)

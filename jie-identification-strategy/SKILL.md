@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jie identification strategy for this task
   - Help me apply jie identification strategy to my current project
-name_zh: "JIE 识别策略"
-description_zh: >-
-  JIE 识别策略：面向Journal of International Economics的学术投稿与评审技能，围绕JIE 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际经济学杂志识别策略"
+description_zh: "依照国际经济学标准检验 JIE 稿件的识别或建模策略：引力/PPML、关税与自贸协定冲击、shift-share 暴露、汇率传递，以及需要与数据严密对应的开放经济结构模型。"
 examples_zh:
-  - 使用JIE 识别策略处理此任务
-  - 帮我将JIE 识别策略应用到当前项目中
+  - "我的引力回归用的是 log-OLS，审稿人一定会问零贸易和异方差，帮我改成 PPML 并论证"
+  - "帮我评估这个中国冲击式 shift-share 设计能不能过 JIE 的识别标准"
 ---
 
 # Identification / Modelling Strategy (jie-identification-strategy)

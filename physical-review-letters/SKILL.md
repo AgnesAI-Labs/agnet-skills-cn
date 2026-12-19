@@ -15,12 +15,11 @@ tags:
 examples:
   - Use physical review letters for this task
   - Help me apply physical review letters to my current project
-name_zh: "Physical 评审快报"
-description_zh: >-
-  Physical 评审快报：面向英文学术期刊的学术投稿与评审技能，围绕Physical 评审快报提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报（PRL）期刊定位"
+description_zh: "判断物理稿件是否达到 APS 旗舰快报 Physical Review Letters 的门槛：既要对其他子领域物理学家有重要性，又要具备值得快报形式的即时性，并梳理长度限制、框架写法与直接拒稿风险。"
 examples_zh:
-  - 使用Physical 评审快报处理此任务
-  - 帮我将Physical 评审快报应用到当前项目中
+  - "这项量子光学结果够不够投 Physical Review Letters，帮我评估其广泛重要性"
+  - "我的 PRL 投稿超页数了，帮我判断哪些内容必须压缩并调整呈现"
 ---
 
 # Physical Review Letters (physical-review-letters)

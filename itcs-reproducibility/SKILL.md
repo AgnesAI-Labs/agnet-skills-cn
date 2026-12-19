@@ -15,11 +15,10 @@ examples:
   - Use itcs reproducibility for this task
   - Help me apply itcs reproducibility to my current project
 name_zh: "ITCS 可复现性"
-description_zh: >-
-  ITCS 可复现性：面向ITCS的学术投稿与评审技能，围绕ITCS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让 ITCS 论文的数学结论可以被独立核查：为每个核心主张提供完整证明、定义自足、明确依赖的已发表结果版本，并在 arXiv、ECCC 或 ePrint 放置与投稿一致的完整版，相当于纯理论会议的可复现性包。"
 examples_zh:
-  - 使用ITCS 可复现性处理此任务
-  - 帮我将ITCS 可复现性应用到当前项目中
+  - "帮我检查 ITCS 论文里的核心定理证明是不是自足、有没有引用未给版本的结果"
+  - "我的证明有部分放在 arXiv 完整版里，ITCS 投稿该怎么安排正文和完整版？"
 ---
 
 # ITCS Reproducibility

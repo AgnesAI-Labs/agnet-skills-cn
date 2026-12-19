@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cc statistics for this task
   - Help me apply cc statistics to my current project
-name_zh: "CC 统计"
-description_zh: >-
-  CC 统计：面向Cancer CELL的学术投稿与评审技能，围绕CC 统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》统计规范"
+description_zh: "为 Cancer Cell 稿件界定 n 的定义、选择统计检验、校正多重比较并规范误差棒报告，重点防范伪重复等生物统计问题。"
 examples_zh:
-  - 使用CC 统计处理此任务
-  - 帮我将CC 统计应用到当前项目中
+  - "Cancer Cell 审稿人质疑我的 n 有伪重复，帮我检查统计设计"
+  - "多组比较多重比较校正和误差棒怎么报告才符合 Cell Press 要求？"
 ---
 
 # Biological Statistics (cc-statistics)

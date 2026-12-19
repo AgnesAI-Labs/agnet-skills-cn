@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vis reproducibility for this task
   - Help me apply vis reproducibility to my current project
-name_zh: "VIS 可复现性"
-description_zh: >-
-  VIS 可复现性：面向VIS的学术投稿与评审技能，围绕VIS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 可复现性"
+description_zh: "强化 IEEE VIS 的可复现与开放实践证据：开放材料声明、匿名但可运行的代码与刺激材料、知觉和用户研究的预注册、数据集与渲染流程的来源记录、主张到图表的映射，如实说明可复现程度，并保证 TVCG 论文与补充材料一致。"
 examples_zh:
-  - 使用VIS 可复现性处理此任务
-  - 帮我将VIS 可复现性应用到当前项目中
+  - "帮我检查 TVCG 论文的主张到图表映射和开放材料声明是否一致"
+  - "我的 VIS 用户研究需要预注册吗，开放材料声明该怎么写？"
 ---
 
 # VIS Reproducibility

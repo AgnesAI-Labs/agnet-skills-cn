@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cell metabolism for this task
   - Help me apply cell metabolism to my current project
-name_zh: "细胞 Metabolism"
-description_zh: >-
-  细胞 Metabolism：面向英文学术期刊的学术投稿与评审技能，围绕细胞 Metabolism提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞·代谢》期刊定位"
+description_zh: "判断代谢或生理学稿件是否适合 Cell Metabolism：解读该刊对体内生理与疾病意义的机制研究偏好、框架与证据标准、行文体例、官方投稿复核要点和桌拒判据。"
 examples_zh:
-  - 使用细胞 Metabolism处理此任务
-  - 帮我将细胞 Metabolism应用到当前项目中
+  - "这篇代谢组学加小鼠表型的稿子适合投 Cell Metabolism 吗？"
+  - "按 Cell Metabolism 的定位帮我调整研究的框架和证据呈现"
 ---
 
 # Cell Metabolism (cell-metabolism)

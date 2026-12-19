@@ -14,12 +14,11 @@ tags:
 examples:
   - Use anmath submission for this task
   - Help me apply anmath submission to my current project
-name_zh: "Anmath 投稿"
-description_zh: >-
-  Anmath 投稿：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊投稿检查"
+description_zh: "对 Annals of Mathematics 稿件做提交前检查：AMS-LaTeX 编译、定理环境、摘要与 MSC 分类、参考文献、arXiv、图形以及投稿系统流程和所需元数据。"
 examples_zh:
-  - 使用Anmath 投稿处理此任务
-  - 帮我将Anmath 投稿应用到当前项目中
+  - "明天要投 Annals of Mathematics，帮我检查 LaTeX 编译、定理环境和 MSC 分类是否齐全"
+  - "帮我核对数学年刊投稿系统需要哪些文件和元数据"
 ---
 
 # Pre-Submission Preflight (anmath-submission)

@@ -15,11 +15,10 @@ examples:
   - Use ase supplementary for this task
   - Help me apply ase supplementary to my current project
 name_zh: "ASE 补充材料"
-description_zh: >-
-  ASE 补充材料：面向ASE的学术投稿与评审技能，围绕ASE 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 ASE 的 10 页正文与产物、补充材料之间做取舍，按是否影响录用决定划分内容：决定性的任务、技术、真实对象结果、基线和消融必须留在正文，而配置、完整结果表、原始日志和模型输出放入产物或补充。"
 examples_zh:
-  - 使用ASE 补充材料处理此任务
-  - 帮我将ASE 补充材料应用到当前项目中
+  - "ASE 正文只有 10 页，帮我判断哪些结果必须留在正文、哪些可以放进产物"
+  - "我的 ASE 论文想把部分基线对比放进补充材料，这样会不会影响评审？"
 ---
 
 # ASE Supplementary

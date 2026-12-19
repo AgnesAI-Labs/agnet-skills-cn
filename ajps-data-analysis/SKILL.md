@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ajps data analysis for this task
   - Help me apply ajps data analysis to my current project
-name_zh: "AJPS 数据分析"
-description_zh: >-
-  AJPS 数据分析：面向American Journal of Political Science的学术投稿与评审技能，围绕AJPS 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学杂志数据分析"
+description_zh: "规范《美国政治学杂志》（AJPS）稿件的分析与结果报告：AJPS 审稿人方法训练扎实，录用后还有独立第三方按正文数字复跑代码，因此要从第一行起就保证分析可复现、不确定性和效应量报告完整。"
 examples_zh:
-  - 使用AJPS 数据分析处理此任务
-  - 帮我将AJPS 数据分析应用到当前项目中
+  - "帮我把 AJPS 主分析改写成第三方复跑也能完全对上的结果报告"
+  - "审稿人要求异质性和替代规格，我该按 AJPS 规范补哪些分析？"
 ---
 
 # Data Analysis (ajps-data-analysis)

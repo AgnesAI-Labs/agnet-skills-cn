@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jape contribution framing for this task
   - Help me apply jape contribution framing to my current project
-name_zh: "JAPE 贡献定位"
-description_zh: >-
-  JAPE 贡献定位：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》贡献凝练"
+description_zh: "为《应用计量经济学杂志》（Journal of Applied Econometrics）稿件凝练贡献，将其定位为基于真实数据、结果可复现的实证应用，而非纯理论推进，并把表述压缩进 100 词摘要中。"
 examples_zh:
-  - 使用JAPE 贡献定位处理此任务
-  - 帮我将JAPE 贡献定位应用到当前项目中
+  - "帮我把这篇应用计量论文的贡献写成可复现真实数据应用，并压缩到 100 词摘要"
+  - "我的应用计量论文结论说得太满，帮我按数据和设计能支持的程度校准贡献"
 ---
 
 # Contribution Framing for JAE (jape-contribution-framing)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use tar rebuttal for this task
   - Help me apply tar rebuttal to my current project
-name_zh: "TAR 审稿回复"
-description_zh: >-
-  TAR 审稿回复：面向THE Accounting Review的学术投稿与评审技能，围绕TAR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计评论审稿回复"
+description_zh: "收到《会计评论》（TAR）的 revise-and-resubmit 后，在修订正文与代码之后起草给编辑和至少两位审稿人的逐条回复与修改说明，覆盖识别策略、贡献和数据真实性要求，并协调审稿人之间相互冲突的意见。"
 examples_zh:
-  - 使用TAR 审稿回复处理此任务
-  - 帮我将TAR 审稿回复应用到当前项目中
+  - "收到 TAR 的 R&R 了，帮我逐条回复编辑和两位审稿人的意见并标出修改位置"
+  - "两位 TAR 审稿人要求互相冲突，回复信里该怎么写才能让编辑裁决"
 ---
 
 # R&R Response & Rebuttal (tar-rebuttal)

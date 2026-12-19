@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jegeo identification for this task
   - Help me apply jegeo identification to my current project
-name_zh: "JEGEO 识别"
-description_zh: >-
-  JEGEO 识别：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志识别策略"
+description_zh: "检验《经济地理学杂志》稿件的推断论证，要求同时说服经济学家和地理学家：应对空间自相关、空间溢出与 SUTVA 违背、定量空间模型的弹性识别以及案例比较的推断逻辑。"
 examples_zh:
-  - 使用JEGEO 识别处理此任务
-  - 帮我将JEGEO 识别应用到当前项目中
+  - "我的空间 DID 处理效应会溢出到邻近地区，帮我按 JEG 标准检查识别"
+  - "定量空间模型的贸易弹性到底靠什么识别，帮我回应地理学审稿人"
 ---
 
 # Identification Strategy (jegeo-identification)

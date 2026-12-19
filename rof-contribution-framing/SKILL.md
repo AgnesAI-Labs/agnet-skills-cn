@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rof contribution framing for this task
   - Help me apply rof contribution framing to my current project
-name_zh: "ROF 贡献定位"
-description_zh: >-
-  ROF 贡献定位：面向Review of Finance的学术投稿与评审技能，围绕ROF 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoF 金融评论贡献凝练"
+description_zh: "把《金融评论》（RoF）稿件的边际贡献从含糊的「我们研究 X」改写成经得起金融前三刊标准审稿的「我们证明了什么、改变了什么认知」，方法或数据新颖不算金融洞见。"
 examples_zh:
-  - 使用ROF 贡献定位处理此任务
-  - 帮我将ROF 贡献定位应用到当前项目中
+  - "读者看完我的 RoF 引言还是不知道所以呢，帮我重写贡献陈述"
+  - "我这篇论文的创新点只在数据上，怎么凝练成 RoF 认可的金融贡献？"
 ---
 
 # Contribution Framing (rof-contribution-framing)

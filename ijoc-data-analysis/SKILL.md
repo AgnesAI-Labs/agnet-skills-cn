@@ -16,11 +16,10 @@ examples:
   - Use ijoc data analysis for this task
   - Help me apply ijoc data analysis to my current project
 name_zh: "IJOC 数据分析"
-description_zh: >-
-  IJOC 数据分析：面向INFORMS Journal on Computing的学术投稿与评审技能，围绕IJOC 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "运行并报告 INFORMS Journal on Computing（IJOC）稿件的计算实验，把实验结果做成经得起推敲的统计对比，并整理可复现的代码与数据存档（IJOC GitHub 仓库），不重新设计实验方案。"
 examples_zh:
-  - 使用IJOC 数据分析处理此任务
-  - 帮我将IJOC 数据分析应用到当前项目中
+  - "按 IJOC 的要求把我的求解器对比实验结果做成有统计意义的对比分析"
+  - "帮我整理 IJOC 的 GitHub 代码与数据存档，让论文结果能完整复现"
 ---
 
 # Computational Experiments & Reproducibility (ijoc-data-analysis)

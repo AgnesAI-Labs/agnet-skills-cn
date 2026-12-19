@@ -15,12 +15,11 @@ tags:
 examples:
   - Use securing github actions workflows for this task
   - Help me apply securing github actions workflows to my current project
-name_zh: "加固 GitHub Actions Workflows"
-description_zh: >-
-  加固 GitHub Actions Workflows：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GitHub Actions 工作流加固"
+description_zh: "防范 GitHub Actions 工作流的供应链攻击、凭据窃取与权限提升：把 action 固定到 SHA、收紧 GITHUB_TOKEN 权限、保护 secrets、阻止表达式脚本注入，并要求工作流变更经过审批。"
 examples_zh:
-  - 使用加固 GitHub Actions Workflows处理此任务
-  - 帮我将加固 GitHub Actions Workflows应用到当前项目中
+  - "帮我检查这些 workflow 文件，把第三方 action 都固定到 SHA 并最小化 token 权限"
+  - "我们的 workflow 里用了 PR 标题做变量，怎么防止脚本注入"
 ---
 
 # Securing GitHub Actions Workflows

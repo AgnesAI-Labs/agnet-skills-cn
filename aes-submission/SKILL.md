@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aes submission for this task
   - Help me apply aes submission to my current project
-name_zh: "AES 投稿"
-description_zh: >-
-  AES 投稿：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报投稿检查"
+description_zh: "向《电子学报》官方网站投稿前做就绪审计：核对在线投稿系统、官方 Word/LaTeX 模板、中英文摘要与关键词、中图分类号、GB/T 7714 参考文献、双盲匿名化、评审费、涉密脱敏和栏目选择，并分诊退稿风险。"
 examples_zh:
-  - 使用AES 投稿处理此任务
-  - 帮我将AES 投稿应用到当前项目中
+  - "明天要在《电子学报》网站提交稿件，帮我逐项检查模板、摘要、中图分类号和匿名要求"
+  - "这篇稿子有没有涉密或双盲身份泄露的问题，投前帮我排查一下"
 ---
 
 # 《电子学报》投稿就绪审计

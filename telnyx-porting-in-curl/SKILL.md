@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx porting in curl for this task
   - Help me apply telnyx porting in curl to my current project
-name_zh: "Telnyx 携号转网 cURL"
-description_zh: >-
-  Telnyx 携号转网 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码携入（cURL）"
+description_zh: "用 cURL 调用 Telnyx REST API 检查号码可携转性、创建携入订单、上传授权书（LOA）等文件并跟踪号码携入状态，以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
-  - 使用Telnyx 携号转网 cURL处理此任务
-  - 帮我将Telnyx 携号转网 cURL应用到当前项目中
+  - "用 cURL 调用 REST API 检查这个号码能不能携入 Telnyx 并创建携入订单"
+  - "用 cURL 调 REST API，上传号码携入的 LOA 文件并跟踪携转进度"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use prl results framing for this task
   - Help me apply prl results framing to my current project
-name_zh: "PRL Results 定位"
-description_zh: >-
-  PRL Results 定位：面向Physical Review Letters的学术投稿与评审技能，围绕PRL Results 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报结果凝练"
+description_zh: "当 Physical Review Letters（PRL）的结果本身正确，但核心主张和广泛意义还不够鲜明时使用：PRL 每篇 Letter 只讲一个主要结论，其他发现都是支撑，技能帮你选定标题和摘要共同承载的那句话，把其余内容降级为佐证或移入补充材料，组织成单一论证线。不运行分析，也不设计图表。"
 examples_zh:
-  - 使用PRL Results 定位处理此任务
-  - 帮我将PRL Results 定位应用到当前项目中
+  - "我的 PRL 数据有了，但核心结论一句话说不清，帮我凝练成单一主张"
+  - "稿子读起来像按时间顺序的实验记录，帮我重组为物理评论快报的一点主张式叙事"
 ---
 
 # PRL Results Framing (prl-results-framing)

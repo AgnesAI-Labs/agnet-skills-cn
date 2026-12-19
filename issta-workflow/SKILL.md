@@ -14,12 +14,11 @@ tags:
 examples:
   - Use issta workflow for this task
   - Help me apply issta workflow to my current project
-name_zh: "ISSTA 工作流程"
-description_zh: >-
-  ISSTA 工作流程：面向ISSTA的学术投稿与评审技能，围绕ISSTA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISSTA 项目流程"
+description_zh: "规划 ISSTA 项目全周期：从会议匹配、1 月摘要与研究论文截止、3 月作者回复、4 月第一轮决定（含早期拒稿）、5 月大修冲刺、6 月最终决定、7 月最终版、产物评审到 9 月会议，为测试分析工具论文和产物倒排准备时间。"
 examples_zh:
-  - 使用ISSTA 工作流程处理此任务
-  - 帮我将ISSTA 工作流程应用到当前项目中
+  - "以 ISSTA 为节点帮我倒排工具论文从投稿到会议的时间表"
+  - "ISSTA 一轮给大修的话只有一个月，帮我提前规划修改和补充实验安排"
 ---
 
 # ISSTA Workflow

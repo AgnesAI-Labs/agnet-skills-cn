@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hri artifact evaluation for this task
   - Help me apply hri artifact evaluation to my current project
-name_zh: "HRI 制品评估"
-description_zh: >-
-  HRI 制品评估：面向HRI的学术投稿与评审技能，围绕HRI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 产物评估"
+description_zh: "为录用后的 ACM/IEEE HRI 论文整理代码、机器人行为、去标识化数据和实验材料，提升开放性与可核查性，并如实说明具身人类被试研究在复现上的限度；若该届设有 ACM 徽章则按相应要求申报。"
 examples_zh:
-  - 使用HRI 制品评估处理此任务
-  - 帮我将HRI 制品评估应用到当前项目中
+  - "HRI 论文录用了，帮我整理机器人行为配置和去标识化的实验材料准备公开"
+  - "HRI 的 artifact 评估没有统一流程，我要怎么打包才诚实又有可信度？"
 ---
 
 # HRI Artifact Evaluation

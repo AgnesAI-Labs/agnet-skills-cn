@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing active directory compromise investigation for this task
   - Help me apply performing active directory compromise investigation to my current project
-name_zh: "执行活动目录失陷调查"
-description_zh: >-
-  执行活动目录失陷调查：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Active Directory 失陷调查"
+description_zh: "调查 Active Directory 失陷事件，分析认证日志、复制元数据、组策略变更和 Kerberos 票据异常，检查 NTDS.dit 完整性与特权组成员变化，识别攻击者的持久化机制、凭据泄露范围和横向移动路径。"
 examples_zh:
-  - 使用执行活动目录失陷调查处理此任务
-  - 帮我将执行活动目录失陷调查应用到当前项目中
+  - "域控疑似被拿下，帮我分析认证日志和 Krbtgt 票据异常确认失陷范围"
+  - "检查 AD 复制元数据、GPO 变更和特权组新增成员，还原攻击链"
 ---
 
 # Performing Active Directory Compromise Investigation

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing api inventory and discovery for this task
   - Help me apply performing api inventory and discovery to my current project
-name_zh: "执行 API Inventory 发现"
-description_zh: >-
-  执行 API Inventory 发现：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 资产盘点与发现"
+description_zh: "通过被动流量分析、主动扫描、DNS 枚举、JavaScript 分析和云资源盘点，发现组织中已记录、未记录、影子、僵尸和弃用的 API 端点，建立完整 API 清单并对应 OWASP API9:2023 不当清单管理。"
 examples_zh:
-  - 使用执行 API Inventory 发现处理此任务
-  - 帮我将执行 API Inventory 发现应用到当前项目中
+  - "帮我们盘点公司对外暴露的全部 API，包括文档里没写的影子 API"
+  - "分析这批 HAR 流量和 JS 文件，找出前端调用但没登记的 API 端点"
 ---
 # Performing API Inventory and Discovery
 

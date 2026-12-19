@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account management javascript for this task
   - Help me apply telnyx account management javascript to my current project
-name_zh: "Telnyx 账户管理 JavaScript"
-description_zh: >-
-  Telnyx 账户管理 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 子账户管理（JavaScript）"
+description_zh: "用 Telnyx Node.js SDK 管理 Telnyx 子账户，例如为下游客户创建子账户、列出子账户和更新设置。"
 examples_zh:
-  - 使用Telnyx 账户管理 JavaScript处理此任务
-  - 帮我将Telnyx 账户管理 JavaScript应用到当前项目中
+  - "用 JS SDK 给新客户开通 Telnyx 子账户"
+  - "在我后台里列出所有 Telnyx 子账户"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

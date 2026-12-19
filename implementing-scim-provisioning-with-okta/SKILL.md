@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing scim provisioning with okta for this task
   - Help me apply implementing scim provisioning with okta to my current project
-name_zh: "实施 SCIM 置备 Okta"
-description_zh: >-
-  实施 SCIM 置备 Okta：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Okta SCIM 用户生命周期同步"
+description_zh: "基于 SCIM 2.0 协议在 Okta 与下游应用之间实现自动化的用户创建、属性同步、停用和组管理，包括编写符合 RFC 7644 的 SCIM API 端点、配置 Okta SCIM 集成以及排查同步失败。"
 examples_zh:
-  - 使用实施 SCIM 置备 Okta处理此任务
-  - 帮我将实施 SCIM 置备 Okta应用到当前项目中
+  - "给我们的自研 SaaS 写一个 SCIM 2.0 接口并接入 Okta 做账号开通和停用"
+  - "Okta SCIM provisioning 一直报 409 冲突，帮我定位问题"
 ---
 
 # Implementing SCIM Provisioning with Okta

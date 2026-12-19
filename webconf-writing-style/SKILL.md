@@ -14,12 +14,11 @@ tags:
 examples:
   - Use webconf writing style for this task
   - Help me apply webconf writing style to my current project
-name_zh: "Webconf 写作风格"
-description_zh: >-
-  Webconf 写作风格：面向THE WEB Conference的学术投稿与评审技能，围绕Webconf 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WWW 会议写作风格"
+description_zh: "起草或修改 WWW 论文行文：第一页就立住 Web 原生机制来回答为何投 WWW，面向计算、社科、经济混合读者，压缩成 8 页自洽正文，并精确处理规模数字和平台名称。"
 examples_zh:
-  - 使用Webconf 写作风格处理此任务
-  - 帮我将Webconf 写作风格应用到当前项目中
+  - "帮我改 WWW 论文第一页，让审稿人一眼看出为什么这是篇 Web 论文"
+  - "8 页正文要同时写清规模和机制，帮我把这段平台数据描述改得更精确"
 ---
 
 # Web Conference Writing Style

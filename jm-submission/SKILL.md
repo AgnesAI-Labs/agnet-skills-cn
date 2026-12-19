@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jm submission for this task
   - Help me apply jm submission to my current project
-name_zh: "JM 投稿"
-description_zh: >-
-  JM 投稿：面向Journal of Marketing的学术投稿与评审技能，围绕JM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志投稿检查"
+description_zh: "在 ScholarOne（Sage Track）上做 JM 投稿前检查：双盲格式、含图表 50 页上限、精确统计量报告、数据可用性声明和 JM Dataverse 计划。"
 examples_zh:
-  - 使用JM 投稿处理此任务
-  - 帮我将JM 投稿应用到当前项目中
+  - "这周要交 JM，帮我按 ScholarOne 要求检查双盲匿名、页数上限和统计报告"
+  - "帮我核对 JM 投稿的数据可用性声明和 JM Dataverse 计划是否齐备"
 ---
 
 # Pre-Submission Preflight (jm-submission)

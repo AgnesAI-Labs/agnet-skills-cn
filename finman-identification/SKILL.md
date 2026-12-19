@@ -14,12 +14,11 @@ tags:
 examples:
   - Use finman identification for this task
   - Help me apply finman identification to my current project
-name_zh: "Finman 识别"
-description_zh: >-
-  Finman 识别：面向Financial Management的学术投稿与评审技能，围绕Finman 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理识别策略"
+description_zh: "针对 Financial Management 稿件的因果与经济学可信度做压力测试，处理内生性公司政策选择、交错事件的双重差分、弱工具变量以及把相关关系伪装成传导渠道等问题，检验是否达到应用金融期刊的识别标准。"
 examples_zh:
-  - 使用Finman 识别处理此任务
-  - 帮我将Finman 识别应用到当前项目中
+  - "我的交错 DID 用的是普通双向固定效应，投 Financial Management 前怎么加固识别？"
+  - "这篇论文声称找到了传导机制，帮我看当前设计是否撑得起因果结论"
 ---
 
 # Identification Strategy (finman-identification)

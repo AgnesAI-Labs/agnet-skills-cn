@@ -15,12 +15,11 @@ tags:
 examples:
   - Use curranthro topic selection for this task
   - Help me apply curranthro topic selection to my current project
-name_zh: "Curranthro 选题定位"
-description_zh: >-
-  Curranthro 选题定位：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学选题定位"
+description_zh: "判断人类学研究是否适合投 Current Anthropology、该投哪种文章类型：CA 是由 Wenner-Gren 基金会资助、面向全球所有子领域的期刊，Major Article 会接受 CA✩ 评论与答复的公开检验，因此标准是能引发国际辩论、塑造未来研究议程的干预，而非单一子领域的新意。"
 examples_zh:
-  - 使用Curranthro 选题定位处理此任务
-  - 帮我将Curranthro 选题定位应用到当前项目中
+  - "这个考古项目适合投 Current Anthropology 的 Major Article 还是 Report？"
+  - "同事说我的研究太窄，帮我看它能不能达到 CA 的跨领域、议程设置门槛"
 ---
 
 # Topic Selection & Fit (curranthro-topic-selection)

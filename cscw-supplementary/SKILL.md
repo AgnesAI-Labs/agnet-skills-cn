@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cscw supplementary for this task
   - Help me apply cscw supplementary to my current project
-name_zh: "CSCW 补充材料"
-description_zh: >-
-  CSCW 补充材料：面向CSCW的学术投稿与评审技能，围绕CSCW 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 补充材料"
+description_zh: "为 CSCW 投稿组织补充材料：附录、编码本、访谈提纲、问卷工具、分析代码和数据摘录，判断哪些进正文、哪些进附录或单独文件，并要求端到端匿名、各轮 R&R 之间保持一致版本。因为返修送回同一批审稿人，补充材料也是可逐轮比对的版本记录。"
 examples_zh:
-  - 使用CSCW 补充材料处理此任务
-  - 帮我将CSCW 补充材料应用到当前项目中
+  - "CSCW 的访谈提纲和编码本分别该放正文附录还是单独的补充材料？"
+  - "帮我检查 CSCW 补充材料里有没有会暴露作者身份的痕迹"
 ---
 
 # CSCW Supplementary Materials

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icassp related work for this task
   - Help me apply icassp related work to my current project
-name_zh: "Icassp 相关工作"
-description_zh: >-
-  Icassp 相关工作：面向ICASSP的学术投稿与评审技能，围绕Icassp 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 相关工作"
+description_zh: "定位 ICASSP 投稿在信号处理文献中的位置：对照 IEEE SPS 期刊（TSP、TASLP、SPL、TIP 等）和 Interspeech、ICIP、EUSIPCO、WASPAA 等同级会议及机器学习会议，在单盲评审下正常引用，并在四页内对最近工作说清技术差异。"
 examples_zh:
-  - 使用Icassp 相关工作处理此任务
-  - 帮我将Icassp 相关工作应用到当前项目中
+  - "帮我重写 ICASSP 论文的 related work，在四页内说清和我们最接近的 TASLP 论文的技术差异"
+  - "ICASSP 是单盲评审，我可以直接按正常格式引用自己的前作吗？帮我检查自引和定位"
 ---
 
 # ICASSP Related Work

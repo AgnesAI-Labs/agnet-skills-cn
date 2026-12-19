@@ -16,11 +16,10 @@ examples:
   - Use eccv review process for this task
   - Help me apply eccv review process to my current project
 name_zh: "ECCV 审稿流程"
-description_zh: >-
-  ECCV 审稿流程：面向ECCV的学术投稿与评审技能，围绕ECCV 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 ECCV 评审实际如何运转：从 3 月注册到 6 月决定的 OpenReview 流程、2026 年对迟交或 AI 代写审稿的作者执行桌拒的规定、审稿回复到领域主席讨论的互动，以及 ECVA 主办与 Springer 出版结构对结果的影响。"
 examples_zh:
-  - 使用ECCV 审稿流程处理此任务
-  - 帮我将ECCV 审稿流程应用到当前项目中
+  - "ECCV 的 OpenReview 审稿从注册到出结果大概经历哪些阶段？"
+  - "听说 ECCV 2026 会处罚迟交审稿的作者，这对我的投稿和审稿义务有什么影响？"
 ---
 
 # ECCV Review Process

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx 10dlc python for this task
   - Help me apply telnyx 10dlc python to my current project
-name_zh: "Telnyx 10DLC Python 接口"
-description_zh: >-
-  Telnyx 10DLC Python 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 10DLC 品牌活动注册（Python）"
+description_zh: "使用 Telnyx Python SDK 注册 10DLC 品牌和活动，并调用号码分配接口把短信号码加入活动，满足美国 A2P 短信合规要求。"
 examples_zh:
-  - 使用Telnyx 10DLC Python 接口处理此任务
-  - 帮我将Telnyx 10DLC Python 接口应用到当前项目中
+  - "用 Python SDK 给 Telnyx 注册 10DLC 品牌和活动"
+  - "用 Python 检查哪些号码还没有绑定 10DLC 活动"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

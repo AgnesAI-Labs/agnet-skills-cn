@@ -14,12 +14,11 @@ tags:
 examples:
   - Use isr methods for this task
   - Help me apply isr methods to my current project
-name_zh: "ISR 方法"
-description_zh: >-
-  ISR 方法：面向Information Systems Research的学术投稿与评审技能，围绕ISR 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISR 研究设计"
+description_zh: "为 ISR 稿件选择和压力测试研究设计：根据研究问题匹配行为实证、解析经济建模、设计科学或多方法路径，确保设计真的能支撑 IS 贡献，防止无法识别效应或假设站不住脚；不负责具体执行分析。"
 examples_zh:
-  - 使用ISR 方法处理此任务
-  - 帮我将ISR 方法应用到当前项目中
+  - "我这个 ISR 课题该用行为实验还是设计科学方法？帮我评估研究设计是否匹配"
+  - "审稿人说方法回答不了研究问题，帮我重新检查 ISR 研究设计和多方法逻辑"
 ---
 
 # Research Design & Method Fit (isr-methods)

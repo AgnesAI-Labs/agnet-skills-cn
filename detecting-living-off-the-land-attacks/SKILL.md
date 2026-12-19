@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting living off the land attacks for this task
   - Help me apply detecting living off the land attacks to my current project
-name_zh: "检测寄生关闭部署攻击"
-description_zh: >-
-  检测寄生关闭部署攻击：威胁检测领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "就地取材攻击检测"
+description_zh: "监控进程创建、命令行参数和父子进程关系，发现攻击者滥用 certutil、PowerShell 等合法 Windows 二进制（LOLBins）实施就地取材攻击的可疑执行模式。"
 examples_zh:
-  - 使用检测寄生关闭部署攻击处理此任务
-  - 帮我将检测寄生关闭部署攻击应用到当前项目中
+  - "检查进程创建日志里有没有可疑的 certutil 下载命令"
+  - "分析父子进程关系，找出 Office 程序启动的异常 LOLBin 命令"
 ---
 
 # Detecting Living Off the Land Attacks

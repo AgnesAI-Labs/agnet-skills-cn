@@ -16,12 +16,11 @@ tags:
 examples:
   - Use ieee transactions on automatic control for this task
   - Help me apply ieee transactions on automatic control to my current project
-name_zh: "IEEE 汇刊 Automatic 控制"
-description_zh: >-
-  IEEE 汇刊 Automatic 控制：面向工程与技术期刊的学术投稿与评审技能，围绕IEEE 汇刊 Automatic 控制提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE TAC 期刊匹配"
+description_zh: "评估系统与控制论文是否契合 IEEE 自动控制汇刊（TAC），强调可证明的一般性理论结果、证明与假设严谨性，并帮助区分长文与 Technical Note 的定位及直接拒稿风险。"
 examples_zh:
-  - 使用IEEE 汇刊 Automatic 控制处理此任务
-  - 帮我将IEEE 汇刊 Automatic 控制应用到当前项目中
+  - "我的非线性系统稳定性论文适合投 IEEE TAC 吗？"
+  - "按 TAC 的标准看看这篇控制论文够不够理论性，该投 regular paper 还是 technical note"
 ---
 
 # IEEE Transactions on Automatic Control (ieee-transactions-on-automatic-control)

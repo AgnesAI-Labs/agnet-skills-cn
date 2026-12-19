@@ -15,12 +15,11 @@ tags:
 examples:
   - Use agsy literature positioning for this task
   - Help me apply agsy literature positioning to my current project
-name_zh: "AGSY 文献定位"
-description_zh: >-
-  AGSY 文献定位：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统文献定位"
+description_zh: "帮《农业系统》（Agricultural Systems）稿件在农业系统、建模、畜牧、经济、环境与食物系统等跨学科文献中定位，让论文读起来是系统科学贡献而非单个子领域的又一个数据点。"
 examples_zh:
-  - 使用AGSY 文献定位处理此任务
-  - 帮我将AGSY 文献定位应用到当前项目中
+  - "审稿人说我没引用相关建模文献，怎么在 AgSy 引言里定位我的系统贡献？"
+  - "帮我梳理作物—畜牧全过程建模文献，找出本文的系统科学空白"
 ---
 
 # Literature Positioning (agsy-literature-positioning)

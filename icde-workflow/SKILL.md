@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icde workflow for this task
   - Help me apply icde workflow to my current project
-name_zh: "ICDE 工作流程"
-description_zh: >-
-  ICDE 工作流程：面向ICDE的学术投稿与评审技能，围绕ICDE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDE 项目流程"
+description_zh: "围绕 IEEE ICDE 每届两轮的日历规划项目：在六月与十一月的研究论文截止间选择轮次，确认该届是否有修改重投窗口（ICDE 2027 没有），并从 CMT 投稿倒推评审、最终版到 IEEE Xplore 出版的全程安排。"
 examples_zh:
-  - 使用ICDE 工作流程处理此任务
-  - 帮我将ICDE 工作流程应用到当前项目中
+  - "帮我以十一月那轮为目标倒排 ICDE 的投稿和实验计划"
+  - "ICDE 2027 有没有修改重投机会？没有的话我的进度该怎么排"
 ---
 
 # ICDE Workflow

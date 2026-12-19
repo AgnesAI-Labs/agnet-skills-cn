@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the astronomical journal for this task
   - Help me apply the astronomical journal to my current project
-name_zh: "Astronomical 期刊"
-description_zh: >-
-  Astronomical 期刊：面向英文学术期刊的学术投稿与评审技能，围绕Astronomical 期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "天文学杂志期刊匹配"
+description_zh: "判断观测天文学稿件是否适合投由 AAS 与 IOP 出版的天文学杂志（AJ）：该刊偏重观测与数据驱动的巡天、星表、仪器和观测技术，评估方法与证据门槛、期刊风格并做投稿前核对，同时预判初筛阶段的拒稿情形。"
 examples_zh:
-  - 使用Astronomical 期刊处理此任务
-  - 帮我将Astronomical 期刊应用到当前项目中
+  - "这篇基于巡天数据编制星表的论文适合投 The Astronomical Journal 吗"
+  - "按 AJ 的观测数据导向帮我评估稿件的贡献和格式要求"
 ---
 
 # The Astronomical Journal (the-astronomical-journal)

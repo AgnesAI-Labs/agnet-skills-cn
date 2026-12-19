@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieeesp related work for this task
   - Help me apply ieeesp related work to my current project
-name_zh: "Ieeesp 相关工作"
-description_zh: >-
-  Ieeesp 相关工作：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 相关工作"
+description_zh: "把 IEEE S&P（Oakland）稿件对准安全领域文献：覆盖四大安全顶会近三年的同类工作、并发工作和 arXiv 规范，处理重新投稿与重叠披露规则、通过 dblp 与 IEEE Xplore 核对出处，并保证自我引用匿名。"
 examples_zh:
-  - 使用Ieeesp 相关工作处理此任务
-  - 帮我将Ieeesp 相关工作应用到当前项目中
+  - "帮我重写 IEEE S&P 相关工作，补齐 USENIX Security、CCS、NDSS 近年的同类攻击研究"
+  - "我的上一版被拒后重投，相关工作里该怎么披露重叠内容又不破坏匿名？"
 ---
 
 # IEEE S&P Related Work

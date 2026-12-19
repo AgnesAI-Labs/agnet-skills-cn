@@ -16,11 +16,10 @@ examples:
   - Use acl related work for this task
   - Help me apply acl related work to my current project
 name_zh: "ACL 相关工作"
-description_zh: >-
-  ACL 相关工作：面向ACL的学术投稿与评审技能，围绕ACL 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 ACL 投稿梳理 NLP 文献定位：遵循 ACL Anthology 引用规范，区分 arXiv 与正式发表版本、留意 LLM 时代同期预印本、说明上一 ARR 周期重投的重叠、做保持匿名的自引，并解决计算语言学基线迭代过快的问题。"
 examples_zh:
-  - 使用ACL 相关工作处理此任务
-  - 帮我将ACL 相关工作应用到当前项目中
+  - "帮我检查这篇 ACL 论文的相关工作有没有漏掉最新的 LLM 预印本"
+  - "ARR 重投时相关工作怎么更新，匿名的自引该怎么写？"
 ---
 
 # ACL Related Work

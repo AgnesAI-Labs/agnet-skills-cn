@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing honeytokens for breach detection for this task
   - Help me apply implementing honeytokens for breach detection to my current project
-name_zh: "实施蜜标泄露检测"
-description_zh: >-
-  实施蜜标泄露检测：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "蜜标入侵检测"
+description_zh: "部署虚假的 AWS 凭证、DNS 金丝雀、文档信标、数据库记录等蜜标，借助 Canarytokens API 和自定义 Webhook，一旦被攻击者触碰即触发告警，用于入侵行为的早期发现。"
 examples_zh:
-  - 使用实施蜜标泄露检测处理此任务
-  - 帮我将实施蜜标泄露检测应用到当前项目中
+  - "用 Canarytokens API 生成假 AWS 凭证和文档信标，放到核心代码仓库和共享盘"
+  - "怎么搭建蜜标告警的 Webhook，让触发事件自动进入我们的工单系统？"
 ---
 
 # Implementing Honeytokens for Breach Detection

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for defense evasion via timestomping for this task
   - Help me apply hunting for defense evasion via timestomping to my current project
-name_zh: "排查防御规避 Timestomping"
-description_zh: >-
-  排查防御规避 Timestomping：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "时间戳篡改狩猎"
+description_zh: "通过比较 NTFS MFT 中 $STANDARD_INFORMATION 与 $FILE_NAME 时间戳的差异，用 analyzeMFT 和 Python 识别异常时间模式，检测攻击者篡改文件时间戳的防取证行为（MITRE T1070.006）。"
 examples_zh:
-  - 使用排查防御规避 Timestomping处理此任务
-  - 帮我将排查防御规避 Timestomping应用到当前项目中
+  - "用 analyzeMFT 解析这份 MFT，找出 $STANDARD_INFORMATION 早于 $FILE_NAME 创建时间的可疑文件"
+  - "排查有没有恶意样本的时间戳比系统安装时间还早这种 timestomping 痕迹"
 ---
 
 # Hunting for Defense Evasion via Timestomping

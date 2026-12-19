@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account reports python for this task
   - Help me apply telnyx account reports python to my current project
-name_zh: "Telnyx 账户报告 Python"
-description_zh: >-
-  Telnyx 账户报告 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户用量报表（Python）"
+description_zh: "使用 Telnyx Python SDK 生成与拉取账户用量报表，服务于计费、分析和对账场景。"
 examples_zh:
-  - 使用Telnyx 账户报告 Python处理此任务
-  - 帮我将Telnyx 账户报告 Python应用到当前项目中
+  - "用 Python SDK 获取 Telnyx 用量报表并导出 CSV"
+  - "用 Python 按日期范围查询报表数据"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

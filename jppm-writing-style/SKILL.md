@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jppm writing style for this task
   - Help me apply jppm writing style to my current project
-name_zh: "JPPM 写作风格"
-description_zh: >-
-  JPPM 写作风格：面向Journal of Public Policy and Marketing的学术投稿与评审技能，围绕JPPM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共政策与营销杂志写作规范"
+description_zh: "打磨 JPP&M 稿件文字：以政策问题开篇的引言、约 200 词摘要、面向学术与政策双读者的清晰表达，以及只陈述证据、不说教的语气。适用于设计和分析已稳定后的行文修改。"
 examples_zh:
-  - 使用JPPM 写作风格处理此任务
-  - 帮我将JPPM 写作风格应用到当前项目中
+  - "我的 JPP&M 引言从文献空白开头，帮我改成以政策问题切入"
+  - "这段把方法术语堆得太满，政策读者看不懂，帮我改写"
 ---
 
 # Writing Style (jppm-writing-style)

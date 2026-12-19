@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jme literature positioning for this task
   - Help me apply jme literature positioning to my current project
-name_zh: "JME 文献定位"
-description_zh: >-
-  JME 文献定位：面向Journal of Monetary Economics的学术投稿与评审技能，围绕JME 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币经济学杂志文献定位"
+description_zh: "将 JME 稿件放到货币经济学与宏观经济学前沿：货币政策传导、商业周期、DSGE、金融中介和预期等文献，明确增量而不写成综述。"
 examples_zh:
-  - 使用JME 文献定位处理此任务
-  - 帮我将JME 文献定位应用到当前项目中
+  - "帮我写清这篇 JME 稿件相对于已知 DSGE 结果的新意和文献定位"
+  - "我的相关工作部分写成了文献综述，帮我改成在货币政策传导文献里表明立场"
 ---
 
 # Literature Positioning (jme-literature-positioning)

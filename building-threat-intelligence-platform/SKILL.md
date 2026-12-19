@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building threat intelligence platform for this task
   - Help me apply building threat intelligence platform to my current project
-name_zh: "构建威胁情报 Platform"
-description_zh: >-
-  构建威胁情报 Platform：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁情报平台建设"
+description_zh: "整合 MISP、OpenCTI、TheHive 和 Cortex 等开源 CTI 工具，设计并部署统一的威胁情报平台，包括情报源摄入管道、富化工作流、STIX/TAXII 互通和分析师看板。"
 examples_zh:
-  - 使用构建威胁情报 Platform处理此任务
-  - 帮我将构建威胁情报 Platform应用到当前项目中
+  - "帮我把 MISP、OpenCTI、TheHive 和 Cortex 集成成一套统一的威胁情报平台"
+  - "规划威胁情报平台的架构：情报采集、富化流程、STIX/TAXII 互通和看板"
 ---
 # Building Threat Intelligence Platform
 

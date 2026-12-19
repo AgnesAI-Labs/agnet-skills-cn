@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmcb topic selection for this task
   - Help me apply jmcb topic selection to my current project
-name_zh: "JMCB 选题定位"
-description_zh: >-
-  JMCB 选题定位：面向Journal of Money Credit and Banking的学术投稿与评审技能，围绕JMCB 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币信贷与银行杂志选题定位"
+description_zh: "判断货币、银行、信贷或宏观金融问题是否适合 JMCB 而非 JME、AEJ:Macro、RED 或 JBF，并提炼其政策含义和期刊契合度。"
 examples_zh:
-  - 使用JMCB 选题定位处理此任务
-  - 帮我将JMCB 选题定位应用到当前项目中
+  - "这个银行信贷配给题目投 JMCB 还是 JBF，帮我看选题契合度"
+  - "审稿人问这个选题够不够 JMCB，帮我重新框定政策钩子和贡献"
 ---
 
 # Topic Selection (jmcb-topic-selection)

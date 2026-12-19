@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vldb artifact evaluation for this task
   - Help me apply vldb artifact evaluation to my current project
-name_zh: "VLDB 制品评估"
-description_zh: >-
-  VLDB 制品评估：面向VLDB的学术投稿与评审技能，围绕VLDB 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "VLDB 产物评估"
+description_zh: "为录用后的 PVLDB 论文准备 pVLDB 可复现性评估或 ACM 可用性徽章：EA&B 论文必须参与，技能会梳理评估者要重建的四类产物面、如何打包让陌生人也能重跑实验，以及如何争取 VLDB 最佳可复现论文奖。"
 examples_zh:
-  - 使用VLDB 制品评估处理此任务
-  - 帮我将VLDB 制品评估应用到当前项目中
+  - "PVLDB 论文录用了，帮我准备 pVLDB 可复现性评估的打包清单"
+  - "EA&B 论文必须参加可复现性评估吗，需要打包哪些内容和 README？"
 ---
 
 # VLDB Artifact Evaluation

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing api rate limiting and throttling for this task
   - Help me apply implementing api rate limiting and throttling to my current project
-name_zh: "实施 API 速率限制 Throttling"
-description_zh: >-
-  实施 API 速率限制 Throttling：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 限流与节流实施"
+description_zh: "用令牌桶、滑动窗口和固定窗口算法实施 API 限流与节流，通过 Redis 计数器、API 网关插件或中间件配置按用户、IP、端点的配额，并返回规范的 HTTP 429 与 Retry-After 响应头。"
 examples_zh:
-  - 使用实施 API 速率限制 Throttling处理此任务
-  - 帮我将实施 API 速率限制 Throttling应用到当前项目中
+  - "给我们的 REST API 加上按用户和按 IP 的双层限流，超限返回 429 和 Retry-After"
+  - "用 Redis 滑动窗口实现免费、付费、企业分层的 API 配额控制"
 ---
 # Implementing API Rate Limiting and Throttling
 

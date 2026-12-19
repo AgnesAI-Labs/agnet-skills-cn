@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting suspicious powershell execution for this task
   - Help me apply detecting suspicious powershell execution to my current project
-name_zh: "检测可疑 PowerShell 执行"
-description_zh: >-
-  检测可疑 PowerShell 执行：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "可疑 PowerShell 执行检测"
+description_zh: "借助 CrowdStrike、Microsoft Defender for Endpoint 等 EDR 遥测、Sysmon 和 Splunk/Elastic SIEM 查询，狩猎编码命令、下载执行、AMSI 绕过和受限语言模式规避等可疑 PowerShell 执行（T1059.001）。"
 examples_zh:
-  - 使用检测可疑 PowerShell 执行处理此任务
-  - 帮我将检测可疑 PowerShell 执行应用到当前项目中
+  - "用 Sysmon 和 Splunk 查有没有人用编码命令和下载器执行 PowerShell"
+  - "排查 EDR 告警里的 PowerShell 活动是否涉及 AMSI 绕过"
 ---
 
 # Detecting Suspicious Powershell Execution

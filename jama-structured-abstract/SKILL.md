@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jama structured abstract for this task
   - Help me apply jama structured abstract to my current project
-name_zh: "JAMA Structured 摘要"
-description_zh: >-
-  JAMA Structured 摘要：面向JAMA的学术投稿与评审技能，围绕JAMA Structured 摘要提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 结构化摘要"
+description_zh: "撰写或审查 JAMA 结构化摘要与 Key Points 要点框，严格遵循 JAMA 的标题集合并在结果中给出量化数据，临床试验摘要需包含试验注册号；不负责研究设计或统计。"
 examples_zh:
-  - 使用JAMA Structured 摘要处理此任务
-  - 帮我将JAMA Structured 摘要应用到当前项目中
+  - "帮我把这段单段摘要改成 JAMA 要求的结构化摘要，并补上效应量和置信区间"
+  - "检查我的 JAMA 稿件有没有 Key Points 框，试验注册号是否写进摘要"
 ---
 
 # Structured Abstract & Key Points (jama-structured-abstract)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jm contribution framing for this task
   - Help me apply jm contribution framing to my current project
-name_zh: "JM 贡献定位"
-description_zh: >-
-  JM 贡献定位：面向Journal of Marketing的学术投稿与评审技能，围绕JM 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志贡献凝练"
+description_zh: "帮 JM 稿件明确实质性洞见并满足管理、政策与社会相关性的双重使命，写出结果究竟改变管理者哪个决策，避免被批为增量或新情境复制。"
 examples_zh:
-  - 使用JM 贡献定位处理此任务
-  - 帮我将JM 贡献定位应用到当前项目中
+  - "审稿人说我们的贡献只是新情境复制，帮我按 JM 的管理者相关性重写贡献"
+  - "帮我写出这篇 JM 论文具体改变了营销管理者什么决策"
 ---
 
 # Contribution Framing, Dual Mandate (jm-contribution-framing)

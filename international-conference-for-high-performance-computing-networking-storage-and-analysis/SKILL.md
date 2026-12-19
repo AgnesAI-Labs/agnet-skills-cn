@@ -20,12 +20,11 @@ tags:
 examples:
   - Use international conference for high performance computing networking storage and analysis for this task
   - Help me apply international conference for high performance computing networking storage and analysis to my current project
-name_zh: "国际会议高性能计算网络存储分析"
-description_zh: >-
-  国际会议高性能计算网络存储分析：面向计算机科学会议的学术投稿与评审技能，围绕国际会议高性能计算网络存储分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SC 高性能计算会议匹配"
+description_zh: "判断高性能计算、并行系统、科学计算、存储与网络论文是否适合投 SC 会议：看重规模、性能可移植性和科学或系统影响，并梳理投稿周期检查、审稿回复策略与直接拒稿风险。"
 examples_zh:
-  - 使用国际会议高性能计算网络存储分析处理此任务
-  - 帮我将国际会议高性能计算网络存储分析应用到当前项目中
+  - "我的大规模并行训练性能论文适合投 SC 吗？"
+  - "SC 投稿前帮我核对这篇 HPC 论文的定位和证据强度"
 ---
 
 # International Conference for High Performance Computing, Networking, Storage and Analysis (SC)

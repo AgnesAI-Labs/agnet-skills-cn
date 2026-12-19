@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building ioc defanging and sharing pipeline for this task
   - Help me apply building ioc defanging and sharing pipeline to my current project
-name_zh: "构建 IOC Defanging 共享流水线"
-description_zh: >-
-  构建 IOC Defanging 共享流水线：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "IOC 去活化与共享流水线"
+description_zh: "搭建自动化流水线，摄入原始 URL、IP、域名和邮箱等失陷指标，完成归一化去重，生成可安全点击的 defang 展示文本与 STIX 2.1 包，并通过 TAXII、MISP 或邮件报告分发。"
 examples_zh:
-  - 使用构建 IOC Defanging 共享流水线处理此任务
-  - 帮我将构建 IOC Defanging 共享流水线应用到当前项目中
+  - "写个脚本把情报里的 URL 和域名批量 defang，同时导出 STIX 2.1 包推到 TAXII 服务器"
+  - "把多家来源的 IOC 归一化去重后同步到 MISP，并生成安全的邮件简报"
 ---
 # Building IOC Defanging and Sharing Pipeline
 

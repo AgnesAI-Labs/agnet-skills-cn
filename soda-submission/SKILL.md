@@ -14,12 +14,11 @@ tags:
 examples:
   - Use soda submission for this task
   - Help me apply soda submission to my current project
-name_zh: "SODA 投稿"
-description_zh: >-
-  SODA 投稿：面向SODA的学术投稿与评审技能，围绕SODA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SODA 投稿检查"
+description_zh: "准备或审计 SODA 投稿：核对无页数限制的完整版惯例、标题页摘要、11 号字单栏 letter 格式、轻量双盲规则、HotCRP 录入以及七月 AoE 截止和其摘要拒稿触发条件。"
 examples_zh:
-  - 使用SODA 投稿处理此任务
-  - 帮我将SODA 投稿应用到当前项目中
+  - "SODA 投稿前帮我检查 letter 格式、双盲和 HotCRP 信息"
+  - "帮我按 SODA 的摘要和完整版要求做一次投稿预检"
 ---
 
 # SODA Submission

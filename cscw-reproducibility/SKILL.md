@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cscw reproducibility for this task
   - Help me apply cscw reproducibility to my current project
-name_zh: "CSCW 可复现性"
-description_zh: >-
-  CSCW 可复现性：面向CSCW的学术投稿与评审技能，围绕CSCW 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 可复现性"
+description_zh: "提升 CSCW 论文的可审计性与透明度：为定性分析留下可追踪的编码与备忘录记录，记录痕迹分析流水线、查询定义和编码本，并在社区与参与者数据不能共享时写出诚实的数据可用性声明。即使无法重跑实验，读者也应能看清从数据到结论的路径。"
 examples_zh:
-  - 使用CSCW 可复现性处理此任务
-  - 帮我将CSCW 可复现性应用到当前项目中
+  - "我的 CSCW 访谈数据不能公开，数据分析的可审计性该怎么写进论文？"
+  - "帮我补全 CSCW 日志分析研究的流水线文档和数据可用性声明"
 ---
 
 # CSCW Reproducibility and Transparency

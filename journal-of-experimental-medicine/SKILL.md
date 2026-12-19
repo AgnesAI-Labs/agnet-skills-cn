@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of experimental medicine for this task
   - Help me apply journal of experimental medicine to my current project
-name_zh: "期刊 Experimental 医学"
-description_zh: >-
-  期刊 Experimental 医学：面向英文学术期刊的学术投稿与评审技能，围绕期刊 Experimental 医学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JEM 实验医学期刊匹配"
+description_zh: "面向免疫学与实验医学研究，判断稿件是否适合投 Journal of Experimental Medicine（JEM），重点看免疫机制、宿主病原互作、造血与疾病免疫生物学的机制深度，并提示体例要求、投稿复核和直接拒稿风险。"
 examples_zh:
-  - 使用期刊 Experimental 医学处理此任务
-  - 帮我将期刊 Experimental 医学应用到当前项目中
+  - "帮我判断这篇巨噬细胞机制研究适不适合 Journal of Experimental Medicine"
+  - "投 JEM 前看看免疫机制的深度够不够、体例符合不符合"
 ---
 
 # Journal of Experimental Medicine (journal-of-experimental-medicine)

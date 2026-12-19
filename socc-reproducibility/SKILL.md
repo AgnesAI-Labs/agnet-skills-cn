@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socc reproducibility for this task
   - Help me apply socc reproducibility to my current project
-name_zh: "SOCC 可复现性"
-description_zh: >-
-  SOCC 可复现性：面向SoCC的学术投稿与评审技能，围绕SOCC 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 可复现性"
+description_zh: "加强 SoCC 投稿的可复现性：交代测试床与负载、发布代码和 trace、固定测量数据的来源版本，复现尾延迟与成本而不只报均值，建立主张与证据的对应，并如实说明可复现程度及论文数字与产物的一致性。"
 examples_zh:
-  - 使用SOCC 可复现性处理此任务
-  - 帮我将SOCC 可复现性应用到当前项目中
+  - "帮我逐一核对 SoCC 论文里的数字和发布产物能否对得上"
+  - "SoCC 论文的可复现材料还缺什么，按 tail latency 和成本复现要求帮我列出来"
 ---
 
 # SoCC Reproducibility

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building soc playbook for ransomware for this task
   - Help me apply building soc playbook for ransomware to my current project
-name_zh: "构建 SOC 手册勒索软件"
-description_zh: >-
-  构建 SOC 手册勒索软件：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SOC 勒索软件响应剧本"
+description_zh: "为 SOC 编写结构化的勒索软件事件响应剧本，覆盖检测、遏制、根除和恢复阶段，给出具体 SIEM 查询、主机隔离步骤和决策树，对齐 NIST SP 800-61 与 MITRE ATT&CK 勒索手法。"
 examples_zh:
-  - 使用构建 SOC 手册勒索软件处理此任务
-  - 帮我将构建 SOC 手册勒索软件应用到当前项目中
+  - "给一线到三线分析师写一份勒索软件 SOC 处置手册，配好 Splunk 检测查询"
+  - "帮我梳理勒索软件加密爆发时的隔离、取证和恢复决策流程"
 ---
 # Building SOC Playbook for Ransomware
 

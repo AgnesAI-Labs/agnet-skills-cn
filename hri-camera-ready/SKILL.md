@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hri camera ready for this task
   - Help me apply hri camera ready to my current project
-name_zh: "HRI 终稿准备"
-description_zh: >-
-  HRI 终稿准备：面向HRI的学术投稿与评审技能，围绕HRI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 最终版准备"
+description_zh: "准备 ACM/IEEE HRI 录用论文的最终版：系统恢复作者身份、补齐 ACM+IEEE 双出版元数据（CCS 分类、ORCID、版权表）、在 8 页预算内兑现审稿回复承诺、定稿视频与去匿名归档并通过出版检查。"
 examples_zh:
-  - 使用HRI 终稿准备处理此任务
-  - 帮我将HRI 终稿准备应用到当前项目中
+  - "HRI 论文录用了，帮我列出 camera-ready 的去匿名和 ACM/IEEE 元数据补全清单"
+  - "rebuttal 时答应补充的分析要放进 HRI 8 页最终版，帮我安排篇幅和改动"
 ---
 
 # HRI Camera-Ready

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jue theory model for this task
   - Help me apply jue theory model to my current project
-name_zh: "JUE 理论模型"
-description_zh: >-
-  JUE 理论模型：面向Journal of Urban Economics的学术投稿与评审技能，围绕JUE 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "城市经济学杂志理论模型"
+description_zh: "构建《城市经济学杂志》（JUE）稿件中能解释机制的空间模型：空间均衡框架、排序模型或用于反事实的定量空间模型（QSM），让模型约束实证结果的解释。不负责识别或稳健性。"
 examples_zh:
-  - 使用JUE 理论模型处理此任务
-  - 帮我将JUE 理论模型应用到当前项目中
+  - "我的 JUE 实证结果需要一个能解释数量级的排序模型，帮我搭框架"
+  - "审稿人问均衡下政策反事实含义，帮我选一个合适的 QSM 并说清设定"
 ---
 
 # Spatial Theory & Model Craft (jue-theory-model)

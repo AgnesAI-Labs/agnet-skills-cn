@@ -16,11 +16,10 @@ examples:
   - Use misq data analysis for this task
   - Help me apply misq data analysis to my current project
 name_zh: "MISQ 数据分析"
-description_zh: >-
-  MISQ 数据分析：面向MIS Quarterly的学术投稿与评审技能，围绕MISQ 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "执行并报告 MISQ 稿件的实证核心：行为研究做测量模型与结构模型（PLS/CB-SEM），信息经济学做因果识别与稳健性检验，设计科学做产物评估，质性研究做可信度论证，并整理投稿所需的多元透明度材料。"
 examples_zh:
-  - 使用MISQ 数据分析处理此任务
-  - 帮我将MISQ 数据分析应用到当前项目中
+  - "审稿人质疑我的测量效度和共同方法偏差，MISQ 稿件该怎么补 PLS 结构模型和 HTMT？"
+  - "帮我整理 MISQ 投稿要交的透明度承诺材料，说明识别策略和稳健性检验"
 ---
 
 # Data Analysis, Evaluation & Transparency (misq-data-analysis)

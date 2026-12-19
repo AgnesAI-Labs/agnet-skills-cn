@@ -15,11 +15,10 @@ examples:
   - Use iccv supplementary for this task
   - Help me apply iccv supplementary to my current project
 name_zh: "ICCV 补充材料"
-description_zh: >-
-  ICCV 补充材料：面向ICCV的学术投稿与评审技能，围绕ICCV 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 ICCV 论文与补充材料同日截稿的规则下规划补充材料：决定哪些内容移出 8 页正文、从二月起并行制作视频和代码、在压缩包内保持双盲清洁，并让愿意深入阅读的审稿人能快速导航。"
 examples_zh:
-  - 使用ICCV 补充材料处理此任务
-  - 帮我将ICCV 补充材料应用到当前项目中
+  - "ICCV 补充材料和正文同一天截止，视频和代码附件该怎么提前安排"
+  - "帮我检查 ICCV 补充材料压缩包里有没有暴露作者身份的路径或元数据"
 ---
 
 # ICCV Supplementary Material

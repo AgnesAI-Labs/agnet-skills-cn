@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobisys workflow for this task
   - Help me apply mobisys workflow to my current project
-name_zh: "Mobisys 工作流程"
-description_zh: >-
-  Mobisys 工作流程：面向MobiSys的学术投稿与评审技能，围绕Mobisys 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 项目流程"
+description_zh: "以 MobiSys 唯一一次十二月初截稿为终点倒排项目时间线：从摘要注册、两轮评审与 early-reject 截断、审稿回复、通知、产物评估、camera-ready 到六月会议，并给设备实验留出提前量、明确一年只此一次截稿的风险。"
 examples_zh:
-  - 使用Mobisys 工作流程处理此任务
-  - 帮我将Mobisys 工作流程应用到当前项目中
+  - "帮我按 MobiSys 的日程从 12 月截稿倒推一份含设备实验的项目计划"
+  - "MobiSys 的 timeline 里 artifact evaluation 和 camera-ready 怎么衔接？"
 ---
 
 # MobiSys Workflow

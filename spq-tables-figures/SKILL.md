@@ -15,12 +15,11 @@ tags:
 examples:
   - Use spq tables figures for this task
   - Help me apply spq tables figures to my current project
-name_zh: "SPQ 表格与图表"
-description_zh: >-
-  SPQ 表格与图表：面向Social Psychology Quarterly的学术投稿与评审技能，围绕SPQ 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SPQ 图表制作"
+description_zh: "制作 SPQ 论文的表格和图形：按 ASA 格式规范，让展品脱离正文也能读懂、面向社会学与心理学混合读者清楚呈现结构与个体的联系，并控制展品占用篇幅。"
 examples_zh:
-  - 使用SPQ 表格与图表处理此任务
-  - 帮我将SPQ 表格与图表应用到当前项目中
+  - "帮我按 ASA 格式重做 SPQ 论文的描述统计表"
+  - "我的 SPQ 图表对心理学审稿人不够直观，帮我改成能清楚展示结构与个体联系的图"
 ---
 
 # Tables & Figures (spq-tables-figures)

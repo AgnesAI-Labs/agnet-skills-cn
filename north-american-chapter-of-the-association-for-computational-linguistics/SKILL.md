@@ -18,12 +18,11 @@ tags:
 examples:
   - Use north american chapter of the association for computational linguistics for this task
   - Help me apply north american chapter of the association for computational linguistics to my current project
-name_zh: "NORTH 美国 Chapter 协会计算语言学"
-description_zh: >-
-  NORTH 美国 Chapter 协会计算语言学：面向计算机科学会议的学术投稿与评审技能，围绕NORTH 美国 Chapter 协会计算语言学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NAACL 会议匹配"
+description_zh: "NLP 稿件投 NAACL 的会议评估：该会要求 ACL 级别的严谨度，又面向北美 ACL 社区与年会周期。技能分析会议契合度、贡献框定、证据门槛、投稿周期、审稿回复姿态，并提示 NLP 区域旗舰会议的桌拒风险。"
 examples_zh:
-  - 使用NORTH 美国 Chapter 协会计算语言学处理此任务
-  - 帮我将NORTH 美国 Chapter 协会计算语言学应用到当前项目中
+  - "我的 NLP 论文适合投 NAACL 还是 ACL 或 EMNLP？"
+  - "按 NAACL 的评审标准，帮我看看证据和贡献框定还差什么"
 ---
 
 # Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL)

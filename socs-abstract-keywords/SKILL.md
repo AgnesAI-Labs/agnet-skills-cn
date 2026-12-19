@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socs abstract keywords for this task
   - Help me apply socs abstract keywords to my current project
-name_zh: "SOCS 摘要 Keywords"
-description_zh: >-
-  SOCS 摘要 Keywords：面向Sociological Studies的学术投稿与评审技能，围绕SOCS 摘要 Keywords提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究摘要与关键词"
+description_zh: "撰写《社会学研究》要求的中英文摘要与关键词：中文摘要不超过 200 字、关键词 3–5 个、英文摘要不超过 150 词，开篇直给社会学问题意识与核心机制或概念，不先铺背景套话。"
 examples_zh:
-  - 使用SOCS 摘要 Keywords处理此任务
-  - 帮我将SOCS 摘要 Keywords应用到当前项目中
+  - "帮我按《社会学研究》的字数要求重写这篇稿子的摘要和关键词"
+  - "我的中文摘要写成背景介绍了，帮我改成问题意识前置的写法"
 ---
 
 # 摘要与关键词（socs-abstract-keywords）

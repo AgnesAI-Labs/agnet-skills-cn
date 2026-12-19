@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnasnexus fit for this task
   - Help me apply pnasnexus fit to my current project
-name_zh: "Pnasnexus 契合"
-description_zh: >-
-  Pnasnexus 契合：面向PNAS Nexus的学术投稿与评审技能，围绕Pnasnexus 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS Nexus 期刊匹配"
+description_zh: "在动笔前先做匹配度检验：判断结果是否够得上 PNAS Nexus 的高质量、广泛意义和跨学科要求（生物医学、物理工程、社会科学），并在 PNAS Nexus、旗舰 PNAS 与领域期刊之间做现实取舍，包括从 PNAS 转投的路径。"
 examples_zh:
-  - 使用Pnasnexus 契合处理此任务
-  - 帮我将Pnasnexus 契合应用到当前项目中
+  - "PNAS 把我们拒了，要不要接受转投 PNAS Nexus？帮我评估一下"
+  - "这篇生物与政策交叉的论文适合投 PNAS Nexus 还是领域刊？"
 ---
 
 # Scope & Significance Fit (pnasnexus-fit)

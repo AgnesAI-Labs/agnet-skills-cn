@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing zero trust in cloud for this task
   - Help me apply implementing zero trust in cloud to my current project
-name_zh: "实施零信任云"
-description_zh: >-
-  实施零信任云：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云环境零信任架构实施"
+description_zh: "按 NIST SP 800-207 与 BeyondCorp 原则在 AWS、Azure、GCP 落地零信任，涵盖以身份为中心的访问控制、微隔离、持续验证、设备信任评估和 Identity-Aware Proxy 部署，摆脱对 VPN 的依赖。"
 examples_zh:
-  - 使用实施零信任云处理此任务
-  - 帮我将实施零信任云应用到当前项目中
+  - "按 NIST SP 800-207 给我们的多云环境设计零信任架构和微隔离方案"
+  - "帮助我们移除 VPN，改用身份感知代理让员工访问云上应用"
 ---
 
 # Implementing Zero Trust in Cloud

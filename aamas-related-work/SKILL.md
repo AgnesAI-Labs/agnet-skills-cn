@@ -16,11 +16,10 @@ examples:
   - Use aamas related work for this task
   - Help me apply aamas related work to my current project
 name_zh: "AAMAS 相关工作"
-description_zh: >-
-  AAMAS 相关工作：面向AAMAS的学术投稿与评审技能，围绕AAMAS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "帮助把 AAMAS 投稿放在多智能体、博弈论和强化学习文献中定位：覆盖 AAMAS、AAAI、IJCAI、NeurIPS、ICML、EC、JAAMAS 及 arXiv/workshop 版本，检查并发投稿、先前会议版本与跨社区引用覆盖。"
 examples_zh:
-  - 使用AAMAS 相关工作处理此任务
-  - 帮我将AAMAS 相关工作应用到当前项目中
+  - "帮我按 AAMAS、NeurIPS、EC 的文献重新梳理这篇多智能体论文的新颖性"
+  - "这篇论文的方法去年发过 workshop，投 AAMAS 时相关工作该怎么写？"
 ---
 
 # AAMAS Related Work

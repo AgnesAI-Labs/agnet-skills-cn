@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cell reports medicine for this task
   - Help me apply cell reports medicine to my current project
-name_zh: "细胞报告医学"
-description_zh: >-
-  细胞报告医学：面向英文学术期刊的学术投稿与评审技能，围绕细胞报告医学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞报告·医学》期刊定位"
+description_zh: "判断有机制深度的转化或临床医学稿件是否适合开放获取的 Cell Reports Medicine：解读该刊的定位与疾病谱覆盖、框架、证据强度要求、行文体例、官方投稿复核与桌拒判据。"
 examples_zh:
-  - 使用细胞报告医学处理此任务
-  - 帮我将细胞报告医学应用到当前项目中
+  - "我有临床队列加机制验证的稿子，适合 Cell Reports Medicine 吗？"
+  - "按 Cell Reports Medicine 的开放获取定位改写摘要和框架"
 ---
 
 # Cell Reports Medicine (cell-reports-medicine)

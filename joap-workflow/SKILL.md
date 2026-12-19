@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joap workflow for this task
   - Help me apply joap workflow to my current project
-name_zh: "JOAP 工作流程"
-description_zh: >-
-  JOAP 工作流程：面向Journal of Applied Psychology的学术投稿与评审技能，围绕JOAP 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "应用心理学杂志项目流程"
+description_zh: "寻找《应用心理学杂志》（JAP）投稿的总入口，按生命周期阶段和文章类型（Feature Article、Research Report、理论构建、综述、定性研究、元分析）路由到合适的 joap-* 子技能，并提醒同时应对理论贡献和测量严谨两道关卡。"
 examples_zh:
-  - 使用JOAP 工作流程处理此任务
-  - 帮我将JOAP 工作流程应用到当前项目中
+  - "我要投 JAP 的元分析，不知道从哪开始，帮我找对应流程"
+  - "拿到 JAP 的决定信了，现在该用哪个子技能来规划返修？"
 ---
 
 # Journal of Applied Psychology Workflow Router (joap-workflow)

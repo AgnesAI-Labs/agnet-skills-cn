@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting stuxnet style attacks for this task
   - Help me apply detecting stuxnet style attacks to my current project
-name_zh: "检测 Stuxnet 风格攻击"
-description_zh: >-
-  检测 Stuxnet 风格攻击：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Stuxnet 式工控攻击检测"
+description_zh: "检测按 Stuxnet 模式篡改 PLC 逻辑同时伪造传感器读数以掩盖操作的高级网络物理攻击，使用 Claroty xDome、Nozomi Guardian 等 PLC 逻辑完整性监控以及基于物理过程模型的异常检测。"
 examples_zh:
-  - 使用检测 Stuxnet 风格攻击处理此任务
-  - 帮我将检测 Stuxnet 风格攻击应用到当前项目中
+  - "检查 ICS 环境里 PLC 程序状态和实际物理过程读数是否对不上"
+  - "排查 IT 到 OT 的横向移动以及疑似 Stuxnet 式的 PLC 逻辑篡改"
 ---
 
 # Detecting Stuxnet-Style Attacks

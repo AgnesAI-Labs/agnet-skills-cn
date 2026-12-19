@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amj contribution framing for this task
   - Help me apply amj contribution framing to my current project
-name_zh: "AMJ 贡献定位"
-description_zh: >-
-  AMJ 贡献定位：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊贡献凝练"
+description_zh: "把 AMJ 论文的研究结果转化为明确的理论贡献，回答「我们学到了什么新理论」并写好讨论部分，区分理论贡献与实践启示，避免讨论只复述发现。"
 examples_zh:
-  - 使用AMJ 贡献定位处理此任务
-  - 帮我将AMJ 贡献定位应用到当前项目中
+  - "结果都有了但讨论只会重复发现，帮我提炼 AMJ 要的理论贡献陈述"
+  - "审稿人说我的贡献是增量式的，帮我重写讨论段落讲清新理论是什么"
 ---
 
 # Contribution Framing & Discussion (amj-contribution-framing)

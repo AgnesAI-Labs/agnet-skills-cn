@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmgmt topic selection for this task
   - Help me apply jmgmt topic selection to my current project
-name_zh: "JMGMT 选题定位"
-description_zh: >-
-  JMGMT 选题定位：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志选题定位"
+description_zh: "选定《管理学杂志》（Journal of Management，JOM）稿件的文章类型——实证研究、元分析还是系统综述，并判断它属于管理学的哪个子领域、是否具有 JOM 看重的一般管理贡献而非小众选题。"
 examples_zh:
-  - 使用JMGMT 选题定位处理此任务
-  - 帮我将JMGMT 选题定位应用到当前项目中
+  - "我这个选题会不会显得太小众，够不够 JOM 的一般管理贡献标准？"
+  - "我手头数据既想写实证又想试试元分析，投 JOM 该选哪种文章类型？"
 ---
 
 # Topic Selection & Fit (jmgmt-topic-selection)

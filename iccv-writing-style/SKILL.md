@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iccv writing style for this task
   - Help me apply iccv writing style to my current project
-name_zh: "ICCV 写作风格"
-description_zh: >-
-  ICCV 写作风格：面向ICCV的学术投稿与评审技能，围绕ICCV 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICCV 写作规范"
+description_zh: "按 ICCV 面向国际化通用审稿人池的定位打磨正文与图表：在包含参考文献的 8 页篇幅内以机理为先展开、定义子领域术语、校准结论措辞以经得起一页审稿回复的考验，并让图注和图表在读者快速浏览时就能撑起论文。"
 examples_zh:
-  - 使用ICCV 写作风格处理此任务
-  - 帮我将ICCV 写作风格应用到当前项目中
+  - "帮我把 ICCV 稿件改写得让非本子领域的视觉审稿人也能看懂"
+  - "ICCV 只有 8 页，我的图表和图注怎么组织才更利于速读"
 ---
 
 # ICCV Writing Style

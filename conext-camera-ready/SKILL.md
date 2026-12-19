@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conext camera ready for this task
   - Help me apply conext camera ready to my current project
-name_zh: "Conext 终稿准备"
-description_zh: >-
-  Conext 终稿准备：面向CoNEXT的学术投稿与评审技能，围绕Conext 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 最终版准备"
+description_zh: "为录用的 ACM CoNEXT 论文准备发往 PACMNET 期次的 camera-ready：系统解除匿名、补全 PACMNET 期刊元数据与 ACM 版权/CCS/关键词，固化 artifact 与 DOI 链接，落实 shepherd 要求的修改并通过 ACM 制作检查。"
 examples_zh:
-  - 使用Conext 终稿准备处理此任务
-  - 帮我将Conext 终稿准备应用到当前项目中
+  - "CoNEXT 录用后要交 camera-ready，帮我逐项去匿名化"
+  - "帮我把 CoNEXT 论文的 PACMNET 元数据和 ACM 版权字段补全"
 ---
 
 # CoNEXT Camera-Ready

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use modern economic research for this task
   - Help me apply modern economic research to my current project
-name_zh: "现代经济研究"
-description_zh: >-
-  现代经济研究：面向中文社会科学期刊的学术投稿与评审技能，围绕现代经济研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "现代经济探讨期刊匹配"
+description_zh: "判断中文经济或管理稿件是否适合投江苏省社科院主办的《现代经济探讨》：该刊为综合性经济理论月刊，偏重改革、产业、区域、数字经济与绿色转型的现实经济研究，实行双向匿名审稿且不收版面费；技能核对选题偏好、体例（标题不超 20 字、顺序编码制参考文献）、邮箱投稿方式和拒稿风险。"
 examples_zh:
-  - 使用现代经济研究处理此任务
-  - 帮我将现代经济研究应用到当前项目中
+  - "这篇写数字经济和制造业转型的稿子投《现代经济探讨》合适吗？"
+  - "帮我把这篇通用经管稿按《现代经济探讨》的选题偏好和体例改写"
 ---
 
 # 《现代经济探讨》投稿（modern-economic-research）

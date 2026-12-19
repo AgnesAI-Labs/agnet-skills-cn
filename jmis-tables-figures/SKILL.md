@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmis tables figures for this task
   - Help me apply jmis tables figures to my current project
-name_zh: "JMIS 表格与图表"
-description_zh: >-
-  JMIS 表格与图表：面向Journal of Management Information Systems的学术投稿与评审技能，围绕JMIS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理信息系统杂志图表制作"
+description_zh: "定稿《管理信息系统杂志》（JMIS）稿件的表格与图：回归/SEM 表、平台与价值示意图、测量模型展示和产物评估图，要求图表自明、在 50 页预算内承担论证任务并规范标注。"
 examples_zh:
-  - 使用JMIS 表格与图表处理此任务
-  - 帮我将JMIS 表格与图表应用到当前项目中
+  - "我的 JMIS 测量模型表缺了信效度指标，帮我补上并排成自明的图表"
+  - "帮我把这篇平台研究的回归表精简到能放进 JMIS 的 50 页里"
 ---
 
 # Tables and Figures (jmis-tables-figures)

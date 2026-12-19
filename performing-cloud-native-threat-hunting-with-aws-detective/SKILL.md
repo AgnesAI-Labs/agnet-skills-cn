@@ -17,12 +17,11 @@ tags:
 examples:
   - Use performing cloud native threat hunting with aws detective for this task
   - Help me apply performing cloud native threat hunting with aws detective to my current project
-name_zh: "执行云原生威胁狩猎 AWS Detective"
-description_zh: >-
-  执行云原生威胁狩猎 AWS Detective：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Detective 云原生威胁狩猎"
+description_zh: "用 Amazon Detective 基于 CloudTrail、VPC Flow Logs、GuardDuty 和 EKS 审计日志构建行为图谱，追踪 IAM 用户、角色、EC2 实例和 IP 的时间线，分析 GuardDuty 发现、跨账号横向移动并还原攻击链。"
 examples_zh:
-  - 使用执行云原生威胁狩猎 AWS Detective处理此任务
-  - 帮我将执行云原生威胁狩猎 AWS Detective应用到当前项目中
+  - "用 AWS Detective 的行为图谱分析这个可疑 IAM 用户的 API 调用时间线"
+  - "把 GuardDuty 高危发现关联起来，排查是否已经跨账号横向移动"
 ---
 
 # Performing Cloud-Native Threat Hunting with AWS Detective

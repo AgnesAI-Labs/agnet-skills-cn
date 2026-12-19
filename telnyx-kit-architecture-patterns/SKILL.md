@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx kit architecture patterns for this task
   - Help me apply telnyx kit architecture patterns to my current project
-name_zh: "Telnyx 工具包建筑模式"
-description_zh: >-
-  Telnyx 工具包建筑模式：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 架构模式参考"
+description_zh: "Telnyx 系统设计的参考架构，覆盖 AI 语音智能体、高并发消息、webhook 处理和多产品组合应用，帮助在写代码前选定组件、数据流与故障处理方式。"
 examples_zh:
-  - 使用Telnyx 工具包建筑模式处理此任务
-  - 帮我将Telnyx 工具包建筑模式应用到当前项目中
+  - "我准备用 Telnyx 做一个高并发短信系统，帮我先选一下架构模式"
+  - "设计一个结合 AI 语音智能体和 webhook 的 Telnyx 应用架构"
 ---
 
 # Telnyx Architecture Patterns

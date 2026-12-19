@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing container escape detection for this task
   - Help me apply performing container escape detection to my current project
-name_zh: "执行容器逃逸检测"
-description_zh: >-
-  执行容器逃逸检测：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "容器逃逸配置审计"
+description_zh: "用 Kubernetes Python 客户端审计 Pod 与容器配置中的逃逸风险，包括 privileged、危险 capability、hostPath 挂载、共享主机命名空间和 CVE-2022-0492 式 cgroup 滥用，输出安全态势报告。"
 examples_zh:
-  - 使用执行容器逃逸检测处理此任务
-  - 帮我将执行容器逃逸检测应用到当前项目中
+  - "用 Kubernetes Python 客户端扫一遍集群里哪些 Pod 开了 privileged 或 hostPath"
+  - "审计所有命名空间的容器配置，找出可能被用来逃逸的 CAP_SYS_ADMIN 和共享命名空间"
 ---
 
 # Performing Container Escape Detection

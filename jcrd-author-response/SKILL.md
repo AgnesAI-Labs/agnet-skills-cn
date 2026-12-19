@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcrd author response for this task
   - Help me apply jcrd author response to my current project
-name_zh: "JCRD 作者回复"
-description_zh: >-
-  JCRD 作者回复：面向Journal of Computer Research and Development的学术投稿与评审技能，围绕JCRD 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机研究与发展审稿回复"
+description_zh: "收到《计算机研究与发展》外审意见后撰写逐条答复与修回说明：把每条意见映射到可追踪的正文修改，在双盲约束下用中性措辞、礼貌反驳分歧意见，并整理标红修改稿和面向客座编辑的专题补充答复。"
 examples_zh:
-  - 使用JCRD 作者回复处理此任务
-  - 帮我将JCRD 作者回复应用到当前项目中
+  - "《计算机研究与发展》返修意见回来了，帮我按多轮修回的格式整理逐条答复和标红稿"
+  - "审稿人意见互相矛盾，双盲下回复时怎么措辞才不泄露身份又能据理反驳？"
 ---
 
 # 《计算机研究与发展》审稿意见答复与修回说明 (JCRD Author Response)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jde submission for this task
   - Help me apply jde submission to my current project
-name_zh: "JDE 投稿"
-description_zh: >-
-  JDE 投稿：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JDE 投稿检查"
+description_zh: "经 Editorial Manager 提交 Journal of Development Economics 前的最后检查：投稿路线选择、单匿名要求、50 美元投稿费、复现准备度、语言一致性和各路线篇幅上限。"
 examples_zh:
-  - 使用JDE 投稿处理此任务
-  - 帮我将JDE 投稿应用到当前项目中
+  - "明天要投 Journal of Development Economics，帮我按 Editorial Manager 的要求核对材料、费用和篇幅上限"
+  - "JDE 的 short paper 通道对字数有什么限制？帮我检查终稿是否符合"
 ---
 
 # Submission Preflight (jde-submission)

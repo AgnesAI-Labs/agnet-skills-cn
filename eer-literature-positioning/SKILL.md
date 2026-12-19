@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eer literature positioning for this task
   - Help me apply eer literature positioning to my current project
-name_zh: "EER 文献定位"
-description_zh: >-
-  EER 文献定位：面向European Economic Review的学术投稿与评审技能，围绕EER 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论文献定位"
+description_zh: "收紧或纠偏 European Economic Review 论文中与前沿文献的差异主张：为跨领域的 EER 读者写出广义兴趣钩子加精确前沿增量的两层定位，点名最接近的 3–5 篇文献，并确保单匿名审稿下的引用准确公正。"
 examples_zh:
-  - 使用EER 文献定位处理此任务
-  - 帮我将EER 文献定位应用到当前项目中
+  - "审稿人说我这篇 EER 论文的贡献写得含糊又像重复，帮我重写引言的定位段"
+  - "帮我找出这篇 European Economic Review 稿件直接超越的 3–5 篇文献并说明差异"
 ---
 
 # Literature Positioning (eer-literature-positioning)

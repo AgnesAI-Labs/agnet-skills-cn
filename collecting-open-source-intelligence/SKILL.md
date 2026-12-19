@@ -16,12 +16,11 @@ tags:
 examples:
   - Use collecting open source intelligence for this task
   - Help me apply collecting open source intelligence to my current project
-name_zh: "收集开放源智能"
-description_zh: >-
-  收集开放源智能：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "开源威胁情报收集"
+description_zh: "利用公开数据源、被动侦察工具和暗网监控收集并综合分析威胁行为体、恶意基础设施与攻击活动的开源情报，涉及 Maltego、Shodan、OSINT Framework 和 SpiderFoot 等工具。"
 examples_zh:
-  - 使用收集开放源智能处理此任务
-  - 帮我将收集开放源智能应用到当前项目中
+  - "用 Shodan 和 Maltego 调查这批钓鱼域名背后的基础设施和注册信息"
+  - "帮我用 SpiderFoot 对目标组织做一次被动 OSINT 侦察，整理外部暴露面"
 ---
 # Collecting Open-Source Intelligence
 

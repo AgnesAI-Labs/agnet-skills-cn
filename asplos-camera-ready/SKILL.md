@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asplos camera ready for this task
   - Help me apply asplos camera ready to my current project
-name_zh: "Asplos 终稿准备"
-description_zh: >-
-  Asplos 终稿准备：面向ASPLOS的学术投稿与评审技能，围绕Asplos 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 最终版准备"
+description_zh: "在 ASPLOS 录用或 Major Revision 通知后约六周的窗口内完成可发表的 ACM 论文：区分录用论文与修订重投两条路径，系统解除匿名、履行 ACM 版权与模板要求、写修订变更说明、整合产物附录与徽章位置并核对数字图书馆元数据。"
 examples_zh:
-  - 使用Asplos 终稿准备处理此任务
-  - 帮我将Asplos 终稿准备应用到当前项目中
+  - "ASPLOS 录用了，帮我检查六周 camera-ready 窗口里的匿名解除、ACM 模板和版权表单"
+  - "ASPLOS 给了 Major Revision，这次是当投稿重审，camera-ready 阶段的处理有什么不同？"
 ---
 
 # ASPLOS Camera-Ready

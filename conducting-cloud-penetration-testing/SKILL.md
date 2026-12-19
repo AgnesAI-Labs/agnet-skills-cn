@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conducting cloud penetration testing for this task
   - Help me apply conducting cloud penetration testing to my current project
-name_zh: "开展云渗透测试"
-description_zh: >-
-  开展云渗透测试：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云环境渗透测试"
+description_zh: "对 AWS、Azure、GCP 授权云环境开展渗透测试，理解共享责任模型下的测试边界，使用 Pacu、ScoutSuite、Prowler 等工具测试 IAM 配置错误、SSRF 访问元数据服务等风险并按 MITRE ATT&CK Cloud 矩阵报告。"
 examples_zh:
-  - 使用开展云渗透测试处理此任务
-  - 帮我将开展云渗透测试应用到当前项目中
+  - "对我们的 AWS 测试账号做一次授权渗透测试，重点看 IAM 配置和元数据 SSRF"
+  - "用 ScoutSuite 和 Pacu 评估 Azure 和 GCP 环境，并按 ATT&CK Cloud 矩阵出报告"
 ---
 
 # Conducting Cloud Penetration Testing

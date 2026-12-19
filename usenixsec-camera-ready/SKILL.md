@@ -15,12 +15,11 @@ tags:
 examples:
   - Use usenixsec camera ready for this task
   - Help me apply usenixsec camera ready to my current project
-name_zh: "Usenixsec 终稿准备"
-description_zh: >-
-  Usenixsec 终稿准备：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 最终版准备"
+description_zh: "录用后准备 USENIX Security 最终论文：解除匿名，在 20 页最终版限制内保持 Open Science 附录和可能的伦理考量附录最新，在终稿截止前通过强制 Phase-1 产物可用性检查，并履行 USENIX 的开放获取与报告义务。"
 examples_zh:
-  - 使用Usenixsec 终稿准备处理此任务
-  - 帮我将Usenixsec 终稿准备应用到当前项目中
+  - "帮我列 USENIX Security 终稿前的待办：匿名、20 页限制和 Phase-1 产物检查"
+  - "USENIX Security 录用后的 Open Science 附录要更新哪些内容？"
 ---
 
 # USENIX Security Camera-Ready

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcadcg camera ready for this task
   - Help me apply jcadcg camera ready to my current project
-name_zh: "Jcadcg 终稿准备"
-description_zh: >-
-  Jcadcg 终稿准备：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报定稿与校样"
+description_zh: "稿件被《计算机辅助设计与图形学学报》录用后要处理的事项：解除匿名、补全致谢与基金编号和作者简介、按编辑部要求定稿排版、校样逐轮校对、图形结果的印刷分辨率与色彩检查、演示视频等多媒体附件提交以及版权与出版许可核对。"
 examples_zh:
-  - 使用Jcadcg 终稿准备处理此任务
-  - 帮我将Jcadcg 终稿准备应用到当前项目中
+  - "我的论文被《计算机辅助设计与图形学学报》录用了，定稿阶段要解除匿名并补哪些信息？"
+  - "校样阶段发现图 4 的颜色印不到纸上，按《计算机辅助设计与图形学学报》的要求该怎么改？"
 ---
 
 # 《计算机辅助设计与图形学学报》录用后定稿与校样

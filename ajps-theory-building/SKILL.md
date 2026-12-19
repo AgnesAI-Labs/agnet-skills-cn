@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ajps theory building for this task
   - Help me apply ajps theory building to my current project
-name_zh: "AJPS 理论构建"
-description_zh: >-
-  AJPS 理论构建：面向American Journal of Political Science的学术投稿与评审技能，围绕AJPS 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学杂志理论构建"
+description_zh: "为 AJPS 论文打磨理论论证，把想法整理成可检验的假设、机制和范围条件；适用于实证、形式博弈或测量驱动的研究，强调假设须在结果之前提出并与实证策略紧密衔接。"
 examples_zh:
-  - 使用AJPS 理论构建处理此任务
-  - 帮我将AJPS 理论构建应用到当前项目中
+  - "审稿人说我的论文没有理论只是模型，帮我补出机制和可证伪假设"
+  - "帮我按 AJPS 的要求把形式模型转成可在结果前陈述的假设"
 ---
 
 # Theory & Argument Building (ajps-theory-building)

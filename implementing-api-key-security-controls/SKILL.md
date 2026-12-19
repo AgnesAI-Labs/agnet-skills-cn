@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing api key security controls for this task
   - Help me apply implementing api key security controls to my current project
-name_zh: "实施 API 密钥安全控制"
-description_zh: >-
-  实施 API 密钥安全控制：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 密钥安全管控"
+description_zh: "实施高熵 API 密钥生成、服务端哈希存储（SHA-256/bcrypt）、按端点/IP/限流范围的作用域限制、零停机轮换以及 GitHub 仓库、日志和客户端代码中的密钥泄露自动监测。"
 examples_zh:
-  - 使用实施 API 密钥安全控制处理此任务
-  - 帮我将实施 API 密钥安全控制应用到当前项目中
+  - "设计带前缀的 API key 格式并改成 SHA-256 哈希存库，同时支持新旧密钥轮换"
+  - "帮我排查 GitHub 仓库和日志里有没有泄露我们服务的 API key，并设计泄露监测告警"
 ---
 # Implementing API Key Security Controls
 

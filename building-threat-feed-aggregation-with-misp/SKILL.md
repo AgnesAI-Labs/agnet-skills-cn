@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building threat feed aggregation with misp for this task
   - Help me apply building threat feed aggregation with misp to my current project
-name_zh: "构建威胁情报源 Aggregation MISP"
-description_zh: >-
-  构建威胁情报源 Aggregation MISP：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MISP 威胁情报源聚合"
+description_zh: "用 Docker 部署 MISP 并接入 abuse.ch、AlienVault OTX、CIRCL 等情报源，实现威胁情报聚合、关联与分发，支持自动同步及经 STIX/TAXII 对接 Splunk、Elasticsearch 和 SOAR。"
 examples_zh:
-  - 使用构建威胁情报源 Aggregation MISP处理此任务
-  - 帮我将构建威胁情报源 Aggregation MISP应用到当前项目中
+  - "用 Docker 搭一套 MISP，把 abuse.ch 和 OTX 的情报源自动同步进来"
+  - "把 MISP 里的 IOC 通过 STIX/TAXII 推送到 SIEM，做自动告警匹配"
 ---
 # Building Threat Feed Aggregation with MISP
 

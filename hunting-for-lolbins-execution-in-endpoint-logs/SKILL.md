@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hunting for lolbins execution in endpoint logs for this task
   - Help me apply hunting for lolbins execution in endpoint logs to my current project
-name_zh: "排查 Lolbins 执行端点日志"
-description_zh: >-
-  排查 Lolbins 执行端点日志：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "终端日志 LOLBins 执行狩猎"
+description_zh: "映射 MITRE T1218，分析终端进程创建日志中 Windows 合法系统二进制（certutil、mshta、rundll32、regsvr32 等）的可疑执行模式，用于防御规避狩猎或构建签名二进制代理执行检测规则。"
 examples_zh:
-  - 使用排查 Lolbins 执行端点日志处理此任务
-  - 帮我将排查 Lolbins 执行端点日志应用到当前项目中
+  - "从 Sysmon 1 和 4688 日志里筛 certutil 解码 base64 或 regsvr32 远程加载的调用"
+  - "评估我们现有检测规则对 ATT&CK T1218 各子技术的覆盖情况"
 ---
 
 # Hunting for LOLBins Execution in Endpoint Logs

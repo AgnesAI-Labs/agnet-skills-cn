@@ -15,12 +15,11 @@ tags:
 examples:
   - Use new literary history for this task
   - Help me apply new literary history to my current project
-name_zh: "NEW Literary 历史"
-description_zh: >-
-  NEW Literary 历史：面向英文人文期刊的学术投稿与评审技能，围绕NEW Literary 历史提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新文学史期刊匹配"
+description_zh: "文学理论与方法论评论投《新文学史》（New Literary History）的适配判断：单纯的文本细读或批评流派综述不合适，论文须提出真正的理论或方法问题、展示方法论自反性并重新思考文学研究范畴。技能覆盖概念问题门槛、双盲规范与直接拒稿风险。"
 examples_zh:
-  - 使用NEW Literary 历史处理此任务
-  - 帮我将NEW Literary 历史应用到当前项目中
+  - "我这篇文学理论文章提的是理论问题还是普通文本分析，适合投 New Literary History 吗？"
+  - "按 New Literary History 的要求，帮我检查论文的问题意识和投稿定位"
 ---
 
 # New Literary History (new-literary-history)

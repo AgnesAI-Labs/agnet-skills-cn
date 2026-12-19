@@ -13,12 +13,11 @@ tags:
 examples:
   - Use chem for this task
   - Help me apply chem to my current project
-name_zh: "CHEM 技能"
-description_zh: >-
-  CHEM 技能：面向英文学术期刊的学术投稿与评审技能，围绕CHEM 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Chem 期刊定位"
+description_zh: "判断化学稿件是否适合 Cell Press 旗下的 Chem：解读该刊偏好面向可持续、能源、医药、材料等重大问题的根本性化学发现，以及其定位、叙事框架、证据门槛、行文体例、投稿复核与桌拒判据。"
 examples_zh:
-  - 使用CHEM 技能处理此任务
-  - 帮我将CHEM 技能应用到当前项目中
+  - "这篇催化材料的基础发现适合投 Chem 还是其他 Cell Press 化学刊？"
+  - "按 Chem 的定位帮我调整论文的开头框架和证据呈现"
 ---
 
 # Chem (chem)

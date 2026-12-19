@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aaai experiments for this task
   - Help me apply aaai experiments to my current project
-name_zh: "AAAI 实验"
-description_zh: >-
-  AAAI 实验：面向AAAI的学术投稿与评审技能，围绕AAAI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI 实验设计"
+description_zh: "设计或审查 AAAI 论文的实验方案：基线、消融、统计显著性、鲁棒性、人工评估、AI 社会影响与对齐安全证据、算力与成本报告，以及与可复现性清单对齐的论点—证据对照表，帮助论文通过第一阶段评审。"
 examples_zh:
-  - 使用AAAI 实验处理此任务
-  - 帮我将AAAI 实验应用到当前项目中
+  - "帮我按 AAAI 审稿人口味审查实验部分，看是否缺消融和统计显著性"
+  - "我的 AAAI 稿件有安全声明但缺少证据，该怎么补实验和成本报告？"
 ---
 
 # AAAI Experiments

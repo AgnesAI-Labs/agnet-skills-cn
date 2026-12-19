@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing anti ransomware group policy for this task
   - Help me apply implementing anti ransomware group policy to my current project
-name_zh: "实施 ANTI 勒索软件 GROUP 政策"
-description_zh: >-
-  实施 ANTI 勒索软件 GROUP 政策：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "防勒索软件组策略加固"
+description_zh: "配置 Windows 组策略对象（GPO）以阻止勒索软件执行与横向扩散，覆盖 AppLocker 规则、软件限制策略、受控文件夹访问、攻击面减少（ASR）规则和网络保护设置。"
 examples_zh:
-  - 使用实施 ANTI 勒索软件 GROUP 政策处理此任务
-  - 帮我将实施 ANTI 勒索软件 GROUP 政策应用到当前项目中
+  - "用 GPO 配置 AppLocker 和受控文件夹访问，阻止用户目录下的可执行文件运行并保护共享盘"
+  - "给域环境部署 ASR 规则和网络保护策略，封掉勒索软件常用的 RDP、SMB、WMI 传播路径"
 ---
 
 # Implementing Anti-Ransomware Group Policy

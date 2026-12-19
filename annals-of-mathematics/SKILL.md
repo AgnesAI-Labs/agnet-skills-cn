@@ -14,12 +14,11 @@ tags:
 examples:
   - Use annals of mathematics for this task
   - Help me apply annals of mathematics to my current project
-name_zh: "年鉴 Mathematics"
-description_zh: >-
-  年鉴 Mathematics：面向英文学术期刊的学术投稿与评审技能，围绕年鉴 Mathematics提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊匹配"
+description_zh: "衡量纯数学稿件是否适合投普林斯顿大学与高等研究院合办的 Annals of Mathematics，该刊只发意义和深度格外突出的定理；技能涵盖期刊匹配、框架、证明标准、体例及桌拒判断。"
 examples_zh:
-  - 使用年鉴 Mathematics处理此任务
-  - 帮我将年鉴 Mathematics应用到当前项目中
+  - "我这个偏微分方程的结果够不够 Annals of Mathematics 的级别"
+  - "帮我按数学年刊的标准判断这篇论文的原创性和重要性是否达标"
 ---
 
 # Annals of Mathematics (annals-of-mathematics)

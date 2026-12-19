@@ -16,12 +16,11 @@ tags:
 examples:
   - Use validating tpm measured boot attestation for this task
   - Help me apply validating tpm measured boot attestation to my current project
-name_zh: "验证 TPM Measured BOOT Attestation"
-description_zh: >-
-  验证 TPM Measured BOOT Attestation：硬件与固件安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "TPM 2.0 度量启动与远程证明验证"
+description_zh: "用 tpm2-tools 验证 TPM 2.0 度量启动的完整性：读取 PCR、回放启动事件日志、生成并校验签名 quote、把秘密密封到 PCR 策略，用于确认系统启动链可信、发现 PCR 漂移和建立设备基线。"
 examples_zh:
-  - 使用验证 TPM Measured BOOT Attestation处理此任务
-  - 帮我将验证 TPM Measured BOOT Attestation应用到当前项目中
+  - "用 tpm2_pcrread 和 tpm2_eventlog 检查这台机器的启动链有没有被篡改"
+  - "生成一个 TPM quote 并校验签名，为设备可信状态做远程证明"
 ---
 # Validating TPM Measured Boot and Attestation
 

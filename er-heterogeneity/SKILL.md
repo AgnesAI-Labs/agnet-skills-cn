@@ -14,12 +14,11 @@ tags:
 examples:
   - Use er heterogeneity for this task
   - Help me apply er heterogeneity to my current project
-name_zh: "ER Heterogeneity 技能"
-description_zh: >-
-  ER Heterogeneity 技能：面向经济研究期刊的学术投稿与评审技能，围绕ER Heterogeneity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究异质性分析"
+description_zh: "为《经济研究》稿件设计或撰写异质性分析：按制度环境、产权治理、行业属性和时间窗等维度切分并给出理论依据，报告子样本结果与系数差异检验（Chow 检验或交互项），并至少把一个维度接回机制解释。"
 examples_zh:
-  - 使用ER Heterogeneity 技能处理此任务
-  - 帮我将ER Heterogeneity 技能应用到当前项目中
+  - "我的《经济研究》论文只按东中西切了异质性，帮我补三个有理论依据的维度和系数差异检验"
+  - "帮我写《经济研究》的异质性分析段落，把市场化维度接回机制故事"
 ---
 
 # 异质性分析（er-heterogeneity）

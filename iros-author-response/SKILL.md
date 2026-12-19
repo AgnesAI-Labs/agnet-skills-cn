@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iros author response for this task
   - Help me apply iros author response to my current project
-name_zh: "IROS 作者回复"
-description_zh: >-
-  IROS 作者回复：面向IROS的学术投稿与评审技能，围绕IROS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IROS 审稿回复"
+description_zh: "应对 IROS 传统上不给反驳期的评审方式：投稿前就在论文和视频里预先回应可能的质疑，录用后通过最终版修改回应元评审，走期刊路线时撰写 RA-L 回复信，被拒后按双盲规则起草改投 ICRA、CoRL 或 RA-L 的重投说明。"
 examples_zh:
-  - 使用IROS 作者回复处理此任务
-  - 帮我将IROS 作者回复应用到当前项目中
+  - "IROS 没有反驳机会，帮我找出论文里哪些质疑点需要在投稿前先写进正文"
+  - "IROS 被拒了，帮我写一份改投 ICRA 的重投说明，列出新增实验和修改"
 ---
 
 # IROS Author Response

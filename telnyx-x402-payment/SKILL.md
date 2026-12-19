@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx x402 payment for this task
   - Help me apply telnyx x402 payment to my current project
-name_zh: "Telnyx X402 支付"
-description_zh: >-
-  Telnyx X402 支付：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx x402 加密货币充值"
+description_zh: "通过 x402 协议用 Base 链上的 USDC 为 Telnyx 账户充值，流程包括获取报价、客户端 EIP-712 签名和提交结算，需账户已开通 x402 且报价 5 分钟内有效。"
 examples_zh:
-  - 使用Telnyx X402 支付处理此任务
-  - 帮我将Telnyx X402 支付应用到当前项目中
+  - "用 x402 协议给 Telnyx 账户充值 USDC，先帮我取个报价"
+  - "怎么用 Base 上的 USDC 完成 Telnyx x402 支付签名和结算"
 ---
 
 # Telnyx x402 Cryptocurrency Payment

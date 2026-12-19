@@ -14,12 +14,11 @@ tags:
 examples:
   - Use science advances for this task
   - Help me apply science advances to my current project
-name_zh: "科学 Advances"
-description_zh: >-
-  科学 Advances：面向英文学术期刊的学术投稿与评审技能，围绕科学 Advances提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学·进展》期刊匹配"
+description_zh: "判断多学科开放获取稿件是否适合 Science Advances：它比 Science 本刊范围更宽、意义门槛略低，但仍要求跨学科影响、方法严谨和清晰的社会或科学价值。"
 examples_zh:
-  - 使用科学 Advances处理此任务
-  - 帮我将科学 Advances应用到当前项目中
+  - "这篇跨学科论文适合投 Science Advances 吗？"
+  - "帮我评估稿件和 Science Advances 的匹配度及直接拒稿风险"
 ---
 
 # Science Advances (science-advances)

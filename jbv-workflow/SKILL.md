@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jbv workflow for this task
   - Help me apply jbv workflow to my current project
-name_zh: "JBV 工作流程"
-description_zh: >-
-  JBV 工作流程：面向Journal of Business Venturing的学术投稿与评审技能，围绕JBV 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "企业创业杂志项目流程"
+description_zh: "拿不准下一步该用哪个 jbv 技能时用它路由，把 Journal of Business Venturing 稿件从选题定位、理论构建、研究设计、分析、图表、投稿到返修答复按顺序串起来；只负责分流，不替代各专项技能。"
 examples_zh:
-  - 使用JBV 工作流程处理此任务
-  - 帮我将JBV 工作流程应用到当前项目中
+  - "我这篇 JBV 稿件理论已经写完了，接下来该做哪块？"
+  - "帮我按 Journal of Business Venturing 的投稿节奏排一下从选题到返修的完整顺序"
 ---
 
 # Journal of Business Venturing Workflow (jbv-workflow)

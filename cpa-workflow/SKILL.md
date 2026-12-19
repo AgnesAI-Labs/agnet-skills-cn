@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cpa workflow for this task
   - Help me apply cpa workflow to my current project
-name_zh: "CPA 工作流程"
-description_zh: >-
-  CPA 工作流程：面向Chinese Public Administration的学术投稿与评审技能，围绕CPA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理投稿流程"
+description_zh: "《中国行政管理》投稿的总路由，按当前症状把用户分派到对应的 cpa-* 子技能，并串起从选题、研究设计、写作、政策含义到修改回复的稿件阶段，不替代专业子技能。"
 examples_zh:
-  - 使用CPA 工作流程处理此任务
-  - 帮我将CPA 工作流程应用到当前项目中
+  - "我有一份《中国行政管理》初稿，帮我判断现在最大的瓶颈该用哪一步"
+  - "我该先做选题收敛还是先补机制分析？按中国行政管理工作流给我排一下"
 ---
 
 # 中国行政管理工作流（cpa-workflow）

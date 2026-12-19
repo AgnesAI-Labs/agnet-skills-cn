@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ase author response for this task
   - Help me apply ase author response to my current project
-name_zh: "ASE 作者回复"
-description_zh: >-
-  ASE 作者回复：面向ASE的学术投稿与评审技能，围绕ASE 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASE 作者答复"
+description_zh: "起草 ASE 的作者答复，区分两轮回应：先是在早期拒稿门槛之后的双匿名短 rebuttal，随后若收到修订（Revision）需提交把每条明示修订标准对应到具体改动的 summary-of-changes 并接受逐条复核；两者都必须保持双匿名。"
 examples_zh:
-  - 使用ASE 作者回复处理此任务
-  - 帮我将ASE 作者回复应用到当前项目中
+  - "ASE 的审稿意见出来了，帮我分事实错误和问题两类写一份双匿名 rebuttal"
+  - "我拿到 ASE 的 Revision，帮我按审稿人列出的修订标准逐条对应改动写 summary-of-changes"
 ---
 
 # ASE Author Response

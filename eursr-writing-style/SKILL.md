@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eursr writing style for this task
   - Help me apply eursr writing style to my current project
-name_zh: "EURSR 写作风格"
-description_zh: >-
-  EURSR 写作风格：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论写作规范"
+description_zh: "按牛津大学出版社与 ESR 体例打磨稿件文字，让比较定量读者顺畅阅读：Article 约 8,000 词且含尾注与参考文献，摘要不超过 200 词，帮助在压缩篇幅时保住论证。"
 examples_zh:
-  - 使用EURSR 写作风格处理此任务
-  - 帮我将EURSR 写作风格应用到当前项目中
+  - "ESR 稿件超了 8,000 词，帮我删减又不丢论证"
+  - "帮我把 ESR 摘要压到 200 词以内并突出比较贡献"
 ---
 
 # Writing Style (eursr-writing-style)

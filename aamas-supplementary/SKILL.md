@@ -15,11 +15,10 @@ examples:
   - Use aamas supplementary for this task
   - Help me apply aamas supplementary to my current project
 name_zh: "AAMAS 补充材料"
-description_zh: >-
-  AAMAS 补充材料：面向AAMAS的学术投稿与评审技能，围绕AAMAS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "组织 AAMAS 补充材料：完整证明、扩展的博弈与机制定义、额外的多智能体实验、对手集合说明和匿名制品 zip，在大小上限、匿名和审稿人自行取舍的限制下，决定哪些内容留在 8 页正文。"
 examples_zh:
-  - 使用AAMAS 补充材料处理此任务
-  - 帮我将AAMAS 补充材料应用到当前项目中
+  - "这篇博弈论加实验的 AAMAS 论文，哪些证明该放正文哪些放补充材料？"
+  - "帮我整理 AAMAS 的匿名补充材料 zip，附上对手集合和额外实验"
 ---
 
 # AAMAS Supplementary

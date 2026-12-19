@@ -17,12 +17,11 @@ tags:
 examples:
   - Use parsing artifacts with eric zimmerman tools for this task
   - Help me apply parsing artifacts with eric zimmerman tools to my current project
-name_zh: "Parsing 制品 ERIC Zimmerman 工具"
-description_zh: >-
-  Parsing 制品 ERIC Zimmerman 工具：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Eric Zimmerman 工具解析 Windows 取证"
+description_zh: "用 Eric Zimmerman 的 EZ Tools 解析 Windows 取证产物为规范化 CSV/JSON：MFTECmd 处理 $MFT/$J、PECmd 处理 Prefetch、RECmd 处理注册表、SBECmd 处理 ShellBags，再导入 Timeline Explorer 分析程序执行与持久化证据。"
 examples_zh:
-  - 使用Parsing 制品 ERIC Zimmerman 工具处理此任务
-  - 帮我将Parsing 制品 ERIC Zimmerman 工具应用到当前项目中
+  - "用 MFTECmd 和 PECmd 解析从主机采集的 $MFT 和 Prefetch 文件并导入 Timeline Explorer"
+  - "用 RECmd 和 AmcacheParser 批量解析注册表 hive，查程序执行痕迹"
 ---
 # Parsing Artifacts with Eric Zimmerman Tools
 

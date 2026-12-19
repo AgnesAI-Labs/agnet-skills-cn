@@ -14,12 +14,11 @@ tags:
 examples:
   - Use siggraph submission for this task
   - Help me apply siggraph submission to my current project
-name_zh: "Siggraph 投稿"
-description_zh: >-
-  Siggraph 投稿：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 投稿检查"
+description_zh: "审核 ACM SIGGRAPH / SIGGRAPH Asia 技术论文在 Linklings 的准备情况，覆盖两步表单与上传截稿、acmart 2.16 以上格式、会议轨道7页篇幅、双轨选择、必需代表图与补充视频及 UTC 截止前风险排查。"
 examples_zh:
-  - 使用Siggraph 投稿处理此任务
-  - 帮我将Siggraph 投稿应用到当前项目中
+  - "提交前帮我检查 SIGGRAPH Asia 论文的 acmart 格式和7页篇幅"
+  - "核对 SIGGRAPH 投稿的两步截稿、补充视频和双轨选择"
 ---
 
 # SIGGRAPH Submission

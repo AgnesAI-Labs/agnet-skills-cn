@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amr contribution framing for this task
   - Help me apply amr contribution framing to my current project
-name_zh: "AMR 贡献定位"
-description_zh: >-
-  AMR 贡献定位：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论贡献凝练"
+description_zh: "阐明并区分 AMR 理论稿件的贡献，精确说明相对于既有理论什么是新的以及为何重要，避免贡献段只是复述命题，并帮助用一句话说清学者们现在能解释什么。"
 examples_zh:
-  - 使用AMR 贡献定位处理此任务
-  - 帮我将AMR 贡献定位应用到当前项目中
+  - "审稿人说看不出我的 AMR 论文新在哪里，帮我写清与既有理论的差异和意义"
+  - "我的贡献段只是在复述命题，帮我改成真正区分新知识贡献的写法"
 ---
 
 # Contribution Framing: What Is New, and So What (amr-contribution-framing)

@@ -16,11 +16,10 @@ examples:
   - Use pldi topic selection for this task
   - Help me apply pldi topic selection to my current project
 name_zh: "PLDI 选题定位"
-description_zh: >-
-  PLDI 选题定位：面向PLDI的学术投稿与评审技能，围绕PLDI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否属于 PLDI 形态（带基准级证据的实现洞见），还是更适合 PACMPL 家族的 POPL、OOPSLA、ICFP，或改投 ASPLOS、CGO、CAV、ICSE/FSE 及系统会议，依据在于关键证据落在哪种载体上。"
 examples_zh:
-  - 使用PLDI 选题定位处理此任务
-  - 帮我将PLDI 选题定位应用到当前项目中
+  - "我的编译器优化项目适合投 PLDI 还是 POPL 或 OOPSLA"
+  - "帮我看这个验证工具的工作是不是更适合 CAV 或 ICSE 而不是 PLDI"
 ---
 
 # PLDI Topic Selection

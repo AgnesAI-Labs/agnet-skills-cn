@@ -14,12 +14,11 @@ tags:
 examples:
   - Use chi submission for this task
   - Help me apply chi submission to my current project
-name_zh: "CHI 投稿"
-description_zh: >-
-  CHI 投稿：面向CHI的学术投稿与评审技能，围绕CHI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 投稿检查"
+description_zh: "按 PCS 要求审计 ACM CHI Papers 投稿：九月的全文截止、匿名单栏模板、按词数而非页数限制、150 词摘要上限、审稿人匹配 descriptor 与 Review Responsibility、补充材料和视频上传、外链匿名化以及上传前的桌拒分诊。"
 examples_zh:
-  - 使用CHI 投稿处理此任务
-  - 帮我将CHI 投稿应用到当前项目中
+  - "CHI 九月截稿前帮我按 PCS 要求检查匿名模板、摘要字数和 descriptor"
+  - "我的投稿里有 GitHub 链接，CHI 的匿名化要求怎么处理？"
 ---
 
 # CHI Submission

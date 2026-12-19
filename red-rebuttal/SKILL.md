@@ -14,12 +14,11 @@ tags:
 examples:
   - Use red rebuttal for this task
   - Help me apply red rebuttal to my current project
-name_zh: "红队审稿回复"
-description_zh: >-
-  红队审稿回复：面向Review of Economic Dynamics的学术投稿与评审技能，围绕红队审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RED 经济动态评论审稿回复"
+description_zh: "收到《经济动态评论》（RED）的 R&R 后规划审稿回复：针对单匿名、至少两位审稿人的流程组织逐条答复和致协调编辑的说明信，优先处理机制、假设、校准与数值精度问题，并留意二次及以后重投免收投稿费的规则。"
 examples_zh:
-  - 使用红队审稿回复处理此任务
-  - 帮我将红队审稿回复应用到当前项目中
+  - "RED 给了 R&R，帮我按最低两位审稿人的意见组织逐条回复和修改计划"
+  - "审稿人质疑模型校准和数值精度，RED 回复信该先回应哪些内容？"
 ---
 
 # Rebuttal Strategy for RED (red-rebuttal)

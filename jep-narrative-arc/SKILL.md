@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jep narrative arc for this task
   - Help me apply jep narrative arc to my current project
-name_zh: "JEP Narrative ARC 技能"
-description_zh: >-
-  JEP Narrative ARC 技能：面向Journal of Economic Perspectives的学术投稿与评审技能，围绕JEP Narrative ARC 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济展望杂志叙事结构"
+description_zh: "把《经济展望杂志》文章结构成面向普通经济学读者的故事论证，而不是文献综述：从钩子、张力到综合与要点，建立贯穿全文的论证主线。"
 examples_zh:
-  - 使用JEP Narrative ARC 技能处理此任务
-  - 帮我将JEP Narrative ARC 技能应用到当前项目中
+  - "我的 JEP 草稿按章节罗列文献，帮我改成有钩子和主线的叙事"
+  - "读者读完说不清这篇文章的论点，帮我重新设计 JEP 文章的结构"
 ---
 
 # Narrative Arc for JEP (jep-narrative-arc)

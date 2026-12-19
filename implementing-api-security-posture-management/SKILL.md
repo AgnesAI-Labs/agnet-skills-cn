@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing api security posture management for this task
   - Help me apply implementing api security posture management to my current project
-name_zh: "实施接口安全态势管理"
-description_zh: >-
-  实施接口安全态势管理：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 安全态势管理"
+description_zh: "实施 API Security Posture Management（API-SPM），持续发现、分类并风险评分内部、外部、合作方及影子 API，聚合 DAST、SAST、SCA 与运行时监控结果形成统一风险视图。"
 examples_zh:
-  - 使用实施接口安全态势管理处理此任务
-  - 帮我将实施接口安全态势管理应用到当前项目中
+  - "帮我把 DAST、SAST 和运行时监控的 API 风险汇总到一个统一视图，并对影子 API 做风险评分"
+  - "建立持续的 API 资产清单，检测配置漂移和新增未纳管端点"
 ---
 
 # Implementing API Security Posture Management

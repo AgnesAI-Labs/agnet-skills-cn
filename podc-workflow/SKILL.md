@@ -14,12 +14,11 @@ tags:
 examples:
   - Use podc workflow for this task
   - Help me apply podc workflow to my current project
-name_zh: "PODC 工作流程"
-description_zh: >-
-  PODC 工作流程：面向PODC的学术投稿与评审技能，围绕PODC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODC 项目流程"
+description_zh: "全程规划 ACM PODC 投稿周期：从 2 月截稿倒推摘要注册、轻双盲评审、4 月底通知、5 月最终版到 arXiv 完整版，并在途中协调正式论文与 Brief Announcement 的选择。PODC 一年只有一轮，没有修改重投。"
 examples_zh:
-  - 使用PODC 工作流程处理此任务
-  - 帮我将PODC 工作流程应用到当前项目中
+  - "帮我按 2 月截稿倒排一份 PODC 投稿时间表"
+  - "PODC 一年一轮，从摘要注册到 camera-ready 该怎么安排？"
 ---
 
 # PODC Workflow

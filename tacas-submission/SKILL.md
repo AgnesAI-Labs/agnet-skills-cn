@@ -14,12 +14,11 @@ tags:
 examples:
   - Use tacas submission for this task
   - Help me apply tacas submission to my current project
-name_zh: "TACAS 投稿"
-description_zh: >-
-  TACAS 投稿：面向TACAS的学术投稿与评审技能，围绕TACAS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "TACAS 投稿检查"
+description_zh: "在提交 TACAS（ETAPS）EasyChair 前做投稿审计：在 research、case-study、regular tool、tool-demonstration 四类中选对类别，核对 LNCS 页数与 llncs.cls 格式、分类别盲审模式及工具论文强制制品截止日。"
 examples_zh:
-  - 使用TACAS 投稿处理此任务
-  - 帮我将TACAS 投稿应用到当前项目中
+  - "准备投 TACAS 了，帮我选论文类别并检查 LNCS 页数、匿名模式和格式"
+  - "这是 TACAS 工具论文，帮我核对 EasyChair 提交要求和强制制品截止时间"
 ---
 
 # TACAS Submission

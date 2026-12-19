@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icse camera ready for this task
   - Help me apply icse camera ready to my current project
-name_zh: "ICSE 终稿准备"
-description_zh: >-
-  ICSE 终稿准备：面向ICSE的学术投稿与评审技能，围绕ICSE 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSE 最终版准备"
+description_zh: "把录用的 ICSE 研究赛道论文转为最终发表版本：使用多出的一页最终版篇幅（11+2 页）、按顺序解除匿名、用归档 DOI 完善数据可用性章节、通过 ACM 模板生产检查，并确认会议报告义务。"
 examples_zh:
-  - 使用ICSE 终稿准备处理此任务
-  - 帮我将ICSE 终稿准备应用到当前项目中
+  - "ICSE 录用了，帮我把最终版扩到 11+2 页并在 Data Availability 里补上归档 DOI"
+  - "ICSE camera-ready 的匿名解除和 ACM 模板检查该怎么逐项完成"
 ---
 
 # ICSE Camera-Ready

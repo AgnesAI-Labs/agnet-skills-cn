@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sosp writing style for this task
   - Help me apply sosp writing style to my current project
-name_zh: "SOSP 写作风格"
-description_zh: >-
-  SOSP 写作风格：面向SOSP的学术投稿与评审技能，围绕SOSP 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 写作风格"
+description_zh: "起草或修改 SOSP 论文的写法：以设计原理而非功能列表开头，构建从问题到洞见的引言弧线，在 12 页双栏篇幅中平衡系统设计与评测，画能说话且论证有力的图，并让每句主张不超出测量支持。"
 examples_zh:
-  - 使用SOSP 写作风格处理此任务
-  - 帮我将SOSP 写作风格应用到当前项目中
+  - "帮我改写 SOSP 论文引言，突出设计原理而非功能清单"
+  - "帮我按 SOSP 写作风格调整实验图和论证边界"
 ---
 
 # SOSP Writing Style

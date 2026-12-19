@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing usb device connection history for this task
   - Help me apply analyzing usb device connection history to my current project
-name_zh: "分析 USB 设备 Connection 历史"
-description_zh: >-
-  分析 USB 设备 Connection 历史：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "USB 设备连接历史分析"
+description_zh: "关联 Windows 注册表（USBSTOR、MountedDevices）、事件日志和 setupapi.dev.log，重建 USB 设备的连接历史、首次与最后插入时间以及盘符映射；适用于调查移动介质使用、设备来源追溯和外泄时间线构建。"
 examples_zh:
-  - 使用分析 USB 设备 Connection 历史处理此任务
-  - 帮我将分析 USB 设备 Connection 历史应用到当前项目中
+  - "还原这台电脑连接过哪些 U 盘以及对应的盘符和首次插入时间"
+  - "从注册表和事件日志找出最近插入过这台主机的外部存储设备"
 ---
 
 # Analyzing USB Device Connection History

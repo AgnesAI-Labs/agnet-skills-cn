@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting s3 data exfiltration attempts for this task
   - Help me apply detecting s3 data exfiltration attempts to my current project
-name_zh: "检测 S3 数据外泄尝试"
-description_zh: >-
-  检测 S3 数据外泄尝试：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "S3 数据外泄检测"
+description_zh: "分析 CloudTrail S3 数据事件、VPC Flow Logs、GuardDuty 发现、Amazon Macie 告警和 S3 访问模式，识别针对 AWS S3 存储桶的未授权批量下载和跨账户数据传输。"
 examples_zh:
-  - 使用检测 S3 数据外泄尝试处理此任务
-  - 帮我将检测 S3 数据外泄尝试应用到当前项目中
+  - "分析 CloudTrail 的 S3 数据事件，找出异常的大量对象下载"
+  - "排查有没有别的 AWS 账户在批量复制我们的 S3 桶数据"
 ---
 
 # Detecting S3 Data Exfiltration Attempts

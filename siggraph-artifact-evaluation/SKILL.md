@@ -15,12 +15,11 @@ tags:
 examples:
   - Use siggraph artifact evaluation for this task
   - Help me apply siggraph artifact evaluation to my current project
-name_zh: "Siggraph 制品评估"
-description_zh: >-
-  Siggraph 制品评估：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 产物评估"
+description_zh: "为已录用的 SIGGRAPH 或 TOG 论文申请 Graphics Replicability Stamp（GRSI）与 CRCG 认可，说明其与 ACM 产物徽章的区别、志愿者实际运行内容、确定性复现与 Software Heritage 归档及独立的录用后时间安排。"
 examples_zh:
-  - 使用Siggraph 制品评估处理此任务
-  - 帮我将Siggraph 制品评估应用到当前项目中
+  - "SIGGRAPH 论文录用了，怎么申请 Graphics Replicability Stamp？"
+  - "帮我把图形学论文的代码和场景数据整理成 GRSI 志愿者能跑的形式"
 ---
 
 # SIGGRAPH Artifact Evaluation (Replicability Stamp)

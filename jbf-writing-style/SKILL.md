@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jbf writing style for this task
   - Help me apply jbf writing style to my current project
-name_zh: "JBF 写作风格"
-description_zh: >-
-  JBF 写作风格：面向Journal of Banking and Finance的学术投稿与评审技能，围绕JBF 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "银行与金融杂志写作规范"
+description_zh: "润色 Journal of Banking & Finance 稿件的英文行文与结构，涵盖摘要、引言、变量定义、结果段落的系数解读以及 Elsevier 顺序编码参考文献，让金融论文读起来紧凑直接。"
 examples_zh:
-  - 使用JBF 写作风格处理此任务
-  - 帮我将JBF 写作风格应用到当前项目中
+  - "把我这篇 JBF 稿件的引言和摘要改得更像金融期刊的紧凑风格"
+  - "这段回归结果只报了系数没讲经济含义，按 Journal of Banking & Finance 的写法帮我改写"
 ---
 
 # Writing Style (jbf-writing-style)

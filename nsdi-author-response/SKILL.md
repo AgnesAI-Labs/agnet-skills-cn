@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nsdi author response for this task
   - Help me apply nsdi author response to my current project
-name_zh: "NSDI 作者回复"
-description_zh: >-
-  NSDI 作者回复：面向NSDI的学术投稿与评审技能，围绕NSDI 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NSDI 审稿回复"
+description_zh: "通过 NSDI 实际提供的渠道回应审稿人：一是投稿阶段就预埋对常见质疑的回答；二是在获得机会时，围绕 required-issues 清单提交一次性修改包，并附修改备忘与高亮 diff 给同一批审稿人。技能指出 NSDI 通常没有传统反驳阶段，帮助在无回应窗口时提前防守。"
 examples_zh:
-  - 使用NSDI 作者回复处理此任务
-  - 帮我将NSDI 作者回复应用到当前项目中
+  - "NSDI 没有 rebuttal 阶段，投稿时该怎么在 PDF 里预先回应审稿人质疑？"
+  - "NSDI 给了 one-shot revision，帮我起草修改备忘和 diff 说明"
 ---
 
 # NSDI Author Response

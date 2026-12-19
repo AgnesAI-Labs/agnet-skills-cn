@@ -15,12 +15,11 @@ tags:
 examples:
   - Use production and operations management for this task
   - Help me apply production and operations management to my current project
-name_zh: "生产运营管理"
-description_zh: >-
-  生产运营管理：面向英文社会科学期刊的学术投稿与评审技能，围绕生产运营管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "生产与运营管理选刊定位"
+description_zh: "判断运营管理的分析建模或实证研究是否适合 Production and Operations Management（POM）：该刊是 POMS 会刊，方法包容，供应链、运营战略、可持续运营、医疗与服务运营以及运营同营销和金融的交叉都收，看重运营问题重要性与贡献严谨度。技能覆盖选题契合、框架、方法与证据门槛、格式体例和直接拒稿风险。"
 examples_zh:
-  - 使用生产运营管理处理此任务
-  - 帮我将生产运营管理应用到当前项目中
+  - "我这篇供应链实证研究投 POM 还是 M&SOM 更合适，帮我做选刊判断"
+  - "帮我按 Production and Operations Management 的偏好重新组织这篇运营管理论文的问题与贡献陈述"
 ---
 
 # Production and Operations Management (production-and-operations-management)

@@ -16,11 +16,10 @@ examples:
   - Use itcs related work for this task
   - Help me apply itcs related work to my current project
 name_zh: "ITCS 相关工作"
-description_zh: >-
-  ITCS 相关工作：面向ITCS的学术投稿与评审技能，围绕ITCS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 ITCS 的同领域文献中定位论文：写出证明模型或问题确实全新的差异说明，覆盖 STOC、FOCS、SODA、CCC、TCC 等脉络，并在参考文献不匿名的轻量双盲规则下保持诚实。"
 examples_zh:
-  - 使用ITCS 相关工作处理此任务
-  - 帮我将ITCS 相关工作应用到当前项目中
+  - "帮我写 ITCS 论文的相关工作，重点证明我们的模型不是已有模型换个名字"
+  - "ITCS 是轻量双盲、参考文献不匿名，自引该怎么写才不显突兀？"
 ---
 
 # ITCS Related Work

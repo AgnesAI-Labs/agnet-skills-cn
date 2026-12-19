@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing ios app security with objection for this task
   - Help me apply analyzing ios app security with objection to my current project
-name_zh: "分析 iOS 应用安全 Objection"
-description_zh: >-
-  分析 iOS 应用安全 Objection：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Objection iOS 应用安全测试"
+description_zh: "用 Objection（基于 Frida）对 iOS 应用做运行时安全测试：查看 Keychain、文件系统和内存数据，探查应用内部实现，并在授权评估中验证或绕过 SSL Pinning、越狱检测等客户端防护。"
 examples_zh:
-  - 使用分析 iOS 应用安全 Objection处理此任务
-  - 帮我将分析 iOS 应用安全 Objection应用到当前项目中
+  - "用 Objection 检查这个 iOS 应用的 Keychain 里有没有明文敏感数据"
+  - "在测试设备上绕过这个 App 的 SSL pinning 和越狱检测，方便抓包"
 ---
 # Analyzing iOS App Security with Objection
 

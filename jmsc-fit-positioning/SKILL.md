@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmsc fit positioning for this task
   - Help me apply jmsc fit positioning to my current project
-name_zh: "JMSC 契合度定位"
-description_zh: >-
-  JMSC 契合度定位：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报匹配定位"
+description_zh: "判断稿件是否适合数理/定量取向的《管理科学学报》：该刊交付物是模型、可证明的性质与算法；若稿件只有回归系数加政策讨论或问卷-SEM，应识别为不对口并转投《管理世界》《南开管理评论》或《金融研究》等。"
 examples_zh:
-  - 使用JMSC 契合度定位处理此任务
-  - 帮我将JMSC 契合度定位应用到当前项目中
+  - "我手头是回归结果加政策建议，这篇稿子到底该投《管理科学学报》吗？"
+  - "帮我判断这篇问卷-SEM 研究是不是不对口《管理科学学报》，该改投哪本刊"
 ---
 
 # 匹配度与赛道定位（jmsc-fit-positioning）

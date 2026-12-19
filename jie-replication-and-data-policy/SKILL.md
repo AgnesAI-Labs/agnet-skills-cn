@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jie replication and data policy for this task
   - Help me apply jie replication and data policy to my current project
-name_zh: "JIE 复现与数据政策"
-description_zh: >-
-  JIE 复现与数据政策：面向Journal of International Economics的学术投稿与评审技能，围绕JIE 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际经济学杂志复现与数据政策"
+description_zh: "按 JIE 政策准备复现包：把复现已发表论文所需的程序和数据存入期刊指定安全仓库（Mendeley Data），并合规处理专有或受限的贸易和宏观数据。"
 examples_zh:
-  - 使用JIE 复现与数据政策处理此任务
-  - 帮我将JIE 复现与数据政策应用到当前项目中
+  - "我的 JIE 论文快接收了，帮我整理要上传 Mendeley Data 的代码和数据清单"
+  - "我用的是受限的海关微观数据，帮我做一份符合 JIE 数据政策的存放方案"
 ---
 
 # Replication & Data Policy (jie-replication-and-data-policy)

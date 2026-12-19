@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jonc related work for this task
   - Help me apply jonc related work to my current project
-name_zh: "JONC 相关工作"
-description_zh: >-
-  JONC 相关工作：面向Journal on Communications的学术投稿与评审技能，围绕JONC 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报相关工作与综述"
+description_zh: "撰写《通信学报》稿件的工作与文献综述：以相对最强基线的增量为线索，归纳信道编码、无线传输、网络协议、信息安全与信号处理等方向文献，避免罗列式综述和漏引近三年工作，并按 GB/T 7714 规范中英文引用。"
 examples_zh:
-  - 使用JONC 相关工作处理此任务
-  - 帮我将JONC 相关工作应用到当前项目中
+  - "我的《通信学报》相关工作像文献流水账，帮我按相对最强基线的增量重写"
+  - "帮我把这篇通信论文的相关工作补上近三年关键文献并改成 GB/T 7714 格式"
 ---
 
 # 《通信学报》相关工作与文献综述

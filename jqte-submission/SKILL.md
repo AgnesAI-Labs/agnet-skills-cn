@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jqte submission for this task
   - Help me apply jqte submission to my current project
-name_zh: "JQTE 投稿"
-description_zh: >-
-  JQTE 投稿：面向Journal of Quantitative and Technological Economics的学术投稿与评审技能，围绕JQTE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究投稿检查"
+description_zh: "《数量经济技术经济研究》投稿前预检：脚注逐页编号、题目关键词摘要格式、不少于 1000 字（体例要求 1200 字）的政策建议、摘要不超过 500 字、关键词不超过 5 个、600–800 词英文 Summary、至少两个 JEL 代码、录用后数据代码提交以及官网投稿系统。投稿前逐项核对数字规则。"
 examples_zh:
-  - 使用JQTE 投稿处理此任务
-  - 帮我将JQTE 投稿应用到当前项目中
+  - "准备投《数量经济技术经济研究》，帮我核对脚注体例、摘要字数和英文 Summary 长度"
+  - "投稿前帮我按官网投稿须知检查作者人数、关键词数量和 JEL 代码"
 ---
 
 # 投稿前 preflight（jqte-submission）

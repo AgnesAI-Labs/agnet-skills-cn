@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing diamond model analysis for this task
   - Help me apply implementing diamond model analysis to my current project
-name_zh: "实施 Diamond 模型分析"
-description_zh: >-
-  实施 Diamond 模型分析：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "钻石模型入侵分析"
+description_zh: "以钻石模型（对手、能力、基础设施、受害者四个核心特征）对网络入侵事件进行程序化分类和关联，构建活动线索并生成便于继续转轴的情报画像，用于入侵分析与威胁情报生产。"
 examples_zh:
-  - 使用实施 Diamond 模型分析处理此任务
-  - 帮我将实施 Diamond 模型分析应用到当前项目中
+  - "按钻石模型把这几条入侵告警归类成对手、能力、基础设施、受害者四个维度并关联起来"
+  - "用钻石模型给我这次内网失陷事件生成可继续转轴调查的活动线索"
 ---
 # Implementing Diamond Model Analysis
 

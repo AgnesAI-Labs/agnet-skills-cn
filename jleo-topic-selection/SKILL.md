@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jleo topic selection for this task
   - Help me apply jleo topic selection to my current project
-name_zh: "JLEO 选题定位"
-description_zh: >-
-  JLEO 选题定位：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志选题定位"
+description_zh: "判断选题是否构成真正的法-经济学-组织或实证政治经济学贡献，而非 JLE、JLS、ALER 或 Organization Science 的邻近题目，并明确问题与受众。"
 examples_zh:
-  - 使用JLEO 选题定位处理此任务
-  - 帮我将JLEO 选题定位应用到当前项目中
+  - "帮我判断这个立法机构改革的选题是 JLEO 还是 JLE 更合适"
+  - "这个关于企业纵向一体化的结果怎样才算 JLEO 的制度组织贡献，帮我定题"
 ---
 
 # Topic Selection (jleo-topic-selection)

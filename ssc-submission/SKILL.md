@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ssc submission for this task
   - Help me apply ssc submission to my current project
-name_zh: "SSC 投稿"
-description_zh: >-
-  SSC 投稿：面向Social Sciences in China的学术投稿与评审技能，围绕SSC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学投稿检查"
+description_zh: "在提交《中国社会科学》前做投稿预检：核对页下注（脚注）体例、300 字以内中英文摘要与 3–5 个关键词、中英文标题、双向匿名、2 万字篇幅上限、Word 原稿与签字版作者承诺书及投稿系统信息，并以官网当期《投稿须知》为准。"
 examples_zh:
-  - 使用SSC 投稿处理此任务
-  - 帮我将SSC 投稿应用到当前项目中
+  - "准备投《中国社会科学》了，帮我按投稿须知做一遍投稿前逐项检查"
+  - "看看我的稿件页下注、中英文摘要和匿名信息是否符合《中国社会科学》的体例"
 ---
 
 # 投稿前 preflight（ssc-submission）

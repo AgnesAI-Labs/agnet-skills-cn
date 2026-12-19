@@ -17,12 +17,11 @@ tags:
 examples:
   - Use performing kubernetes cis benchmark with kube bench for this task
   - Help me apply performing kubernetes cis benchmark with kube bench to my current project
-name_zh: "执行 Kubernetes CIS 基准 KUBE 基准"
-description_zh: >-
-  执行 Kubernetes CIS 基准 KUBE 基准：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "kube-bench CIS 基准评估"
+description_zh: "解读 kube-bench 输出的 CIS Kubernetes Benchmark 审计结果，逐控制项分析 PASS/FAIL/WARN，判断托管集群中哪些失败项真实适用，编写修复建议并为 SOC 2 或 PCI DSS 准备合规证据。"
 examples_zh:
-  - 使用执行 Kubernetes CIS 基准 KUBE 基准处理此任务
-  - 帮我将执行 Kubernetes CIS 基准 KUBE 基准应用到当前项目中
+  - "这是 kube-bench 的输出，帮我判断 EKS 上哪些 FAIL 项不适用并整理整改建议"
+  - "为年度合规审计整理 kube-bench 的 CIS 基线评估证据"
 ---
 
 # Performing Kubernetes CIS Benchmark with kube-bench

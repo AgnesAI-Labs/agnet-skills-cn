@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing malicious url with urlscan for this task
   - Help me apply analyzing malicious url with urlscan to my current project
-name_zh: "分析恶意 URL Urlscan"
-description_zh: >-
-  分析恶意 URL Urlscan：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "URLScan 恶意网址分析"
+description_zh: "借助 URLScan.io 在隔离环境中扫描并分析可疑网址，获取页面截图、DOM 内容、HTTP 事务、JavaScript 行为和网络连接，用于调查钓鱼链接、凭据窃取页面和恶意跳转，而不让分析机暴露风险。"
 examples_zh:
-  - 使用分析恶意 URL Urlscan处理此任务
-  - 帮我将分析恶意 URL Urlscan应用到当前项目中
+  - "把这个钓鱼链接丢到 URLScan 扫一下，看它的截图和跳转链"
+  - "用 URLScan API 批量查询这几个可疑网址的 DOM 和网络请求"
 ---
 # Analyzing Malicious URL with URLScan
 

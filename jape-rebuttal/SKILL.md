@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jape rebuttal for this task
   - Help me apply jape rebuttal to my current project
-name_zh: "JAPE 审稿回复"
-description_zh: >-
-  JAPE 审稿回复：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》审稿回复"
+description_zh: "为《应用计量经济学杂志》（Journal of Applied Econometrics）修改再投撰写回复信，回应单盲审稿人和主编关于真实数据识别、推断与稳健性的质疑，并让 Data Archive 数据代码包与每个修订结果同步。"
 examples_zh:
-  - 使用JAPE 审稿回复处理此任务
-  - 帮我将JAPE 审稿回复应用到当前项目中
+  - "收到 Journal of Applied Econometrics 修改意见，帮我起草给主编和审稿人的回复信"
+  - "审稿人质疑我的识别和推断，帮我补检验并同步更新 Data Archive 的数据代码包"
 ---
 
 # Rebuttal for JAE (jape-rebuttal)

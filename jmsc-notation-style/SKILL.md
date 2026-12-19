@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmsc notation style for this task
   - Help me apply jmsc notation style to my current project
-name_zh: "JMSC Notation 风格"
-description_zh: >-
-  JMSC Notation 风格：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC Notation 风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报记号与文风"
+description_zh: "统一《管理科学学报》稿件的记号并收紧数学表述：一个符号只表示一个含义，假设集中显式列出，定理和命题在正文严谨陈述而把完整证明移到附录，保持正文可读。"
 examples_zh:
-  - 使用JMSC Notation 风格处理此任务
-  - 帮我将JMSC Notation 风格应用到当前项目中
+  - "全文记号乱套了，同一个量出现两种符号，帮我统一并整理一份符号表"
+  - "正文被长证明压得读不下，帮我按《管理科学学报》体例把证明挪到附录"
 ---
 
 # 记号与数理文风（jmsc-notation-style）

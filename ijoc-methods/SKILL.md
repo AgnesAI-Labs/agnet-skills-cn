@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ijoc methods for this task
   - Help me apply ijoc methods to my current project
-name_zh: "IJOC 方法"
-description_zh: >-
-  IJOC 方法：面向INFORMS Journal on Computing的学术投稿与评审技能，围绕IJOC 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJOC 方法设计"
+description_zh: "在跑大规模实验前为 INFORMS Journal on Computing（IJOC）稿件协调方法选择、基线和计算实验设计，覆盖测试实例、调参、硬件、指标与公平性，设计可复现的实验协议，不写算法证明。"
 examples_zh:
-  - 使用IJOC 方法处理此任务
-  - 帮我将IJOC 方法应用到当前项目中
+  - "按 IJOC 的公平性标准检查我的实验协议，基线和时间限制是否对等"
+  - "帮我设计一份 IJOC 稿件能用的实验协议，包括实例、指标和调参规则"
 ---
 
 # Method & Experimental Design (ijoc-methods)

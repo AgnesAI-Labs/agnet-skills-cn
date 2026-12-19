@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmsc managerial insights for this task
   - Help me apply jmsc managerial insights to my current project
-name_zh: "JMSC Managerial Insights 技能"
-description_zh: >-
-  JMSC Managerial Insights 技能：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC Managerial Insights 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报管理启示"
+description_zh: "把《管理科学学报》稿件中已证明的命题和数值结果转成可执行的决策规则：每条管理启示都要绑定模型参数和具体条件，而不是“加强完善推进”式的政策口号。"
 examples_zh:
-  - 使用JMSC Managerial Insights 技能处理此任务
-  - 帮我将JMSC Managerial Insights 技能应用到当前项目中
+  - "帮我把命题 3 的比较静态结论写成一条可操作的管理启示"
+  - "审稿人说我的管理启示和模型脱节，帮我改成带参数区间的决策规则"
 ---
 
 # 管理启示（jmsc-managerial-insights）

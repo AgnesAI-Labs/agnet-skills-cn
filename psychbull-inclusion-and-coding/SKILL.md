@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychbull inclusion and coding for this task
   - Help me apply psychbull inclusion and coding to my current project
-name_zh: "Psychbull Inclusion Coding 技能"
-description_zh: >-
-  Psychbull Inclusion Coding 技能：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull Inclusion Coding 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报纳入与编码"
+description_zh: "为《心理学公报》（Psychological Bulletin）综述或元分析定义纳入排除标准并编码研究：包括资格规则、编码手册、双人独立编码和评分者信度，确保哪些研究进入综述以及其特征如何编码都可复现。它只管纳入与编码流程，效应量建模由元分析方法技能处理。"
 examples_zh:
-  - 使用Psychbull Inclusion Coding 技能处理此任务
-  - 帮我将Psychbull Inclusion Coding 技能应用到当前项目中
+  - "帮我为这篇投 Psychological Bulletin 的元分析写纳入排除标准和编码手册"
+  - "两位编码者对研究特征做双人独立编码，帮我设计信度检验方案"
 ---
 
 # Inclusion & Coding (psychbull-inclusion-and-coding)

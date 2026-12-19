@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uist supplementary for this task
   - Help me apply uist supplementary to my current project
-name_zh: "UIST 补充材料"
-description_zh: >-
-  UIST 补充材料：面向UIST的学术投稿与评审技能，围绕UIST 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 补充材料"
+description_zh: "制作 UIST 投稿的视频图与补充材料：2026 年视频图最长 5 分钟，在这个重视演示的会议里几乎是必备证据；技能会帮你围绕论文主张设计脚本、满足 1080p/4K H.264 规格、匿名化画面与音频，并决定随 PDF 附带的其它内容。"
 examples_zh:
-  - 使用UIST 补充材料处理此任务
-  - 帮我将UIST 补充材料应用到当前项目中
+  - "帮我写 UIST 视频图的脚本，五分钟内讲清楚系统主张并满足 H.264 规格"
+  - "UIST 视频图里出现了人脸和实验室设备，怎么匿名化画面和音频？"
 ---
 
 # UIST Supplementary

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pmla revision and response for this task
   - Help me apply pmla revision and response to my current project
-name_zh: "PMLA 修订与回复"
-description_zh: >-
-  PMLA 修订与回复：面向PMLA的学术投稿与评审技能，围绕PMLA 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PMLA 修回与审稿回复"
+description_zh: "在 PMLA 收到决定后修改论文并答复读者报告：回应至少两份（常为三份）实质性报告和编辑委员会，在保护论证的前提下逐条回应并继续保持匿名，不能编造证据。"
 examples_zh:
-  - 使用PMLA 修订与回复处理此任务
-  - 帮我将PMLA 修订与回复应用到当前项目中
+  - "收到 PMLA 的修改再投决定，读者意见彼此矛盾，帮我规划修改并逐条回复"
+  - "帮我起草 PMLA 修订说明，在保持匿名和论证完整的前提下回应每位读者"
 ---
 
 # Revision & Response (pmla-revision-and-response)

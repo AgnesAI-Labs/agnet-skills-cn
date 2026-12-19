@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ssi submission for this task
   - Help me apply ssi submission to my current project
-name_zh: "SSI 投稿"
-description_zh: >-
-  SSI 投稿：面向Scientia Sinica Informationis的学术投稿与评审技能，围绕SSI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科学信息科学投稿检查"
+description_zh: "按《中国科学：信息科学》（SSI）要求做投稿前完整审计：作者账户注册与 PDF 上传、LaTeX 官方模板、栏目选择、中英文摘要与关键词、参考文献与中图分类号、基金著录、版面费以及一稿多投与中英文姊妹刊择一投稿等规范。"
 examples_zh:
-  - 使用SSI 投稿处理此任务
-  - 帮我将SSI 投稿应用到当前项目中
+  - "准备投《中国科学：信息科学》，帮我按官网须知把投稿材料和格式全查一遍"
+  - "这篇中文稿的 LaTeX 模板、中英文摘要和中图分类号符不符合 SSI 要求"
 ---
 
 # 《中国科学：信息科学》投稿审计（Submission）

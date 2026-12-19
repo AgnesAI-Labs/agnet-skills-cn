@@ -16,11 +16,10 @@ examples:
   - Use ase topic selection for this task
   - Help me apply ase topic selection to my current project
 name_zh: "ASE 选题定位"
-description_zh: >-
-  ASE 选题定位：面向ASE的学术投稿与评审技能，围绕ASE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断软件工程研究应投 ASE 还是 ICSE、ESEC/FSE、ISSTA、PL 会议或 SE 期刊，核心看贡献是否为自动化软件工程任务的技术或工具，并区分 ASE 的 AI4SE/SE4AI 范围与它不偏好的纯经验观察或纯机器学习研究。"
 examples_zh:
-  - 使用ASE 选题定位处理此任务
-  - 帮我将ASE 选题定位应用到当前项目中
+  - "我这篇自动生成测试的工作投 ASE 合适还是 ISSTA？"
+  - "我的 SE 论文偏经验研究而不是工具自动化，ASE 会不会觉得偏题，该改投哪里？"
 ---
 
 # ASE Topic Selection

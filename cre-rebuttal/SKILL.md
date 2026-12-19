@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cre rebuttal for this task
   - Help me apply cre rebuttal to my current project
-name_zh: "CRE 审稿回复"
-description_zh: >-
-  CRE 审稿回复：面向China Rural Economy的学术投稿与评审技能，围绕CRE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村经济审稿回复"
+description_zh: "针对《中国农村经济》的 R&R 通知写逐条回复信并同步修订正文，坚持先改正文再写回复，逐条标明修订位置，让主编和 1–3 位匿名审稿人方便核对。"
 examples_zh:
-  - 使用CRE 审稿回复处理此任务
-  - 帮我将CRE 审稿回复应用到当前项目中
+  - "收到《中国农村经济》的 R&R，帮我写逐条回复信"
+  - "帮我按审稿人意见先列修订清单，再起草《中国农村经济》回复信"
 ---
 
 # 修改回复（cre-rebuttal）

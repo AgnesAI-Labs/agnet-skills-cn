@@ -14,12 +14,11 @@ tags:
 examples:
   - Use io rebuttal for this task
   - Help me apply io rebuttal to my current project
-name_zh: "IO 审稿回复"
-description_zh: >-
-  IO 审稿回复：面向International Organization的学术投稿与评审技能，围绕IO 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织审稿回复"
+description_zh: "撰写 International Organization 的 R&R 回复：专家 IR 审稿人的匿名意见由编辑裁决，回复需在理论和设计上逐一争取审稿人、不疏远编辑、保持双盲，并确保结果和证明可被最终录用前的核验重跑。"
 examples_zh:
-  - 使用IO 审稿回复处理此任务
-  - 帮我将IO 审稿回复应用到当前项目中
+  - "收到 International Organization 的 R&R，理性主义和建构主义审稿人意见相反，怎么回复？"
+  - "帮我给 IO 编辑写修改说明信，把两位审稿人的修改要求逐条对应"
 ---
 
 # R&R Rebuttal (io-rebuttal)

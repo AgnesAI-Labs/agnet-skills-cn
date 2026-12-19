@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jonc camera ready for this task
   - Help me apply jonc camera ready to my current project
-name_zh: "JONC 终稿准备"
-description_zh: >-
-  JONC 终稿准备：面向Journal on Communications的学术投稿与评审技能，围绕JONC 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报录用定稿"
+description_zh: "《通信学报》三审录用后的定稿与出版指导：按官方模板终排、核对清样、缴纳版面费（约 600 元/面）、签署版权、核对作者与基金信息以及处理 DOI，帮助稿件赶上月刊每月 25 日的出版节奏。"
 examples_zh:
-  - 使用JONC 终稿准备处理此任务
-  - 帮我将JONC 终稿准备应用到当前项目中
+  - "《通信学报》刚录用，帮我列一份定稿到见刊的检查清单，包括清样核对和版面费"
+  - "离《通信学报》每月 25 日出版还有两周，帮我核对终排摘要、图表和版权材料"
 ---
 
 # 《通信学报》录用后定稿与出版

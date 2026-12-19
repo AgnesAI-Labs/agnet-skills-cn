@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting deepfake audio in vishing attacks for this task
   - Help me apply detecting deepfake audio in vishing attacks to my current project
-name_zh: "检测 Deepfake AUDIO Vishing 攻击"
-description_zh: >-
-  检测 Deepfake AUDIO Vishing 攻击：社会工程防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "语音钓鱼深度伪造音频检测"
+description_zh: "提取 MFCC、频谱质心、频谱对比度和过零率等声学特征并用机器学习模型分类，识别语音钓鱼中使用的 AI 合成音频，支持批量分析、置信度评分和取证报告。"
 examples_zh:
-  - 使用检测 Deepfake AUDIO Vishing 攻击处理此任务
-  - 帮我将检测 Deepfake AUDIO Vishing 攻击应用到当前项目中
+  - "分析这段录音是不是 AI 合成的，怀疑是冒充领导的语音钓鱼"
+  - "批量检测这批语音留言的深度伪造置信度并生成取证报告"
 ---
 
 # Detecting Deepfake Audio in Vishing Attacks

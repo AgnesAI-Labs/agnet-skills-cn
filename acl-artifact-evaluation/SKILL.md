@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acl artifact evaluation for this task
   - Help me apply acl artifact evaluation to my current project
-name_zh: "ACL 制品评估"
-description_zh: >-
-  ACL 制品评估：面向ACL的学术投稿与评审技能，围绕ACL 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACL 产物评估"
+description_zh: "为 ACL Rolling Review 稿件打包代码、数据、提示词、模型输出或标注材料：整理匿名补充归档、Responsible NLP 清单的科研制品条目、许可说明及数据声明，并规划录用后公开。ACL 无单独 artifact badge，制品审查并入补充材料与清单评审。"
 examples_zh:
-  - 使用ACL 制品评估处理此任务
-  - 帮我将ACL 制品评估应用到当前项目中
+  - "投 ARR 时我的代码和数据集要怎么匿名打包，Responsible NLP 清单 B 节怎么填？"
+  - "帮我给这篇 ACL 论文补数据声明和许可说明，规划录用后的公开发布"
 ---
 
 # ACL Artifact Evaluation

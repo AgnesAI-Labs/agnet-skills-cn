@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building super timelines with plaso for this task
   - Help me apply building super timelines with plaso to my current project
-name_zh: "构建 SUPER Timelines PLASO"
-description_zh: >-
-  构建 SUPER Timelines PLASO：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Plaso 超级时间线构建"
+description_zh: "使用 Plaso 的 log2timeline.py、pinfo.py、psort.py 和 psteal.py 融合文件系统 MACB、注册表、EVTX、浏览器历史、Prefetch、LNK 等痕迹生成取证超级时间线，并在 Timesketch 中筛选研判。"
 examples_zh:
-  - 使用构建 SUPER Timelines PLASO处理此任务
-  - 帮我将构建 SUPER Timelines PLASO应用到当前项目中
+  - "用 log2timeline 从这台主机的磁盘镜像生成 .plaso 超级时间线并导出 CSV"
+  - "把这台被入侵主机的时间线导入 Timesketch，筛选出攻击当晚的异常活动"
 ---
 # Building Super Timelines with Plaso
 

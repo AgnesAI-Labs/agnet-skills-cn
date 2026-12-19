@@ -15,12 +15,11 @@ tags:
 examples:
   - Use micro author response for this task
   - Help me apply micro author response to my current project
-name_zh: "MICRO 作者回复"
-description_zh: >-
-  MICRO 作者回复：面向MICRO的学术投稿与评审技能，围绕MICRO 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MICRO 作者答复"
+description_zh: "MICRO 审稿意见返回并进入反驳修订窗口后，按能否改变决定对意见排序，用新跑的数据和配置回应方法学质疑而非空头承诺，保持匿名并遵守会议反驳行为规范。"
 examples_zh:
-  - 使用MICRO 作者回复处理此任务
-  - 帮我将MICRO 作者回复应用到当前项目中
+  - "MICRO 审稿回来了，帮我按重要性分类意见并起草反驳"
+  - "反驳窗口有两周，帮我列一个能补跑实验的 rebuttal 计划"
 ---
 
 # MICRO Author Response

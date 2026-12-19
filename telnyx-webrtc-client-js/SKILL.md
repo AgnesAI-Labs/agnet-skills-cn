@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx webrtc client js for this task
   - Help me apply telnyx webrtc client js to my current project
-name_zh: "Telnyx WebRTC 客户端 JS"
-description_zh: >-
-  Telnyx WebRTC 客户端 JS：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC JavaScript 客户端"
+description_zh: "在浏览器中通过 @telnyx/webrtc JavaScript SDK 实现 VoIP 通话，覆盖认证、语音呼叫、事件监听与调试、通话质量指标以及 AI Agent 集成。"
 examples_zh:
-  - 使用Telnyx WebRTC 客户端 JS处理此任务
-  - 帮我将Telnyx WebRTC 客户端 JS应用到当前项目中
+  - "用 @telnyx/webrtc 在浏览器里发起和接听语音通话"
+  - "帮我排查浏览器端 Telnyx WebRTC 呼叫事件收不到的问题"
 ---
 
 # Telnyx WebRTC - JavaScript SDK

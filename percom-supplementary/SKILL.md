@@ -14,12 +14,11 @@ tags:
 examples:
   - Use percom supplementary for this task
   - Help me apply percom supplementary to my current project
-name_zh: "Percom 补充材料"
-description_zh: >-
-  Percom 补充材料：面向PerCom的学术投稿与评审技能，围绕Percom 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 补充材料"
+description_zh: "安排 IEEE PerCom 哪些内容放正文、哪些进数据集或附录：在紧凑的 IEEEtran 9+1 页预算下，确保决定录用的证据留在评审页内，补充材料保持双盲，并合理拆分人类被试传感论文的正文与数据集。"
 examples_zh:
-  - 使用Percom 补充材料处理此任务
-  - 帮我将Percom 补充材料应用到当前项目中
+  - "PerCom 只有 9 页正文，帮我把哪些实验移到补充材料做个取舍"
+  - "帮我检查补充材料有没有破坏双盲，以及决定录用证据是否都在正文里"
 ---
 
 # PerCom Supplementary

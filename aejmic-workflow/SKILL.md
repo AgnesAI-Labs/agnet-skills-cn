@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aejmic workflow for this task
   - Help me apply aejmic workflow to my current project
-name_zh: "Aejmic 工作流程"
-description_zh: >-
-  Aejmic 工作流程：面向AEJ Microeconomics的学术投稿与评审技能，围绕Aejmic 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学项目流程"
+description_zh: "《美国经济杂志：微观经济学》（AEJ: Micro）投稿的流程路由：根据稿件所处阶段，指明该调用哪个 aejmic-* 子技能，覆盖从选题、建模、写作到修回的先后顺序，本身不替代各专项技能。"
 examples_zh:
-  - 使用Aejmic 工作流程处理此任务
-  - 帮我将Aejmic 工作流程应用到当前项目中
+  - "我刚开始准备一篇 AEJ Micro 理论论文，接下来该按什么顺序用这些技能？"
+  - "稿子已经收到 R&R，AEJ Micro 流程里下一步该用哪个技能？"
 ---
 
 # AEJ: Micro Workflow Router (aejmic-workflow)

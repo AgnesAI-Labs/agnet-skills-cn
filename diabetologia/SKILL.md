@@ -13,12 +13,11 @@ tags:
 examples:
   - Use diabetologia for this task
   - Help me apply diabetologia to my current project
-name_zh: "Diabetologia 技能"
-description_zh: >-
-  Diabetologia 技能：面向临床医学期刊的学术投稿与评审技能，围绕Diabetologia 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Diabetologia 期刊匹配"
+description_zh: "面向 EASD 旗舰刊 Diabetologia 的选刊与定位工具，覆盖临床、流行病学及基础转化糖尿病研究的匹配度、机制和方法学门槛、报告指南与注册要求，以及 EASD 格式和拒稿风险判断。"
 examples_zh:
-  - 使用Diabetologia 技能处理此任务
-  - 帮我将Diabetologia 技能应用到当前项目中
+  - "我的胰岛 β 细胞机制研究适不适合投 Diabetologia，还是更适合临床内分泌刊物？"
+  - "按 Diabetologia 的要求检查这篇糖尿病队列研究：报告指南、注册信息和 EASD 格式还缺什么？"
 ---
 
 # Diabetologia (diabetologia)

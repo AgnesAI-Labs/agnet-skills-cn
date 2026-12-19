@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmetrics reproducibility for this task
   - Help me apply sigmetrics reproducibility to my current project
-name_zh: "Sigmetrics 可复现性"
-description_zh: >-
-  Sigmetrics 可复现性：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 可复现性"
+description_zh: "提升 ACM SIGMETRICS 论文可复现性，把证明及其假设作为可复现产物，使用带种子且图表可重新生成并与分析一致的仿真器，记录测量与轨迹来源、主张到证据映射并诚实说明复现程度。"
 examples_zh:
-  - 使用Sigmetrics 可复现性处理此任务
-  - 帮我将Sigmetrics 可复现性应用到当前项目中
+  - "SIGMETRICS 的定理和证明怎么作为可复现产物提供？"
+  - "帮我让带种子的仿真器重新生成图表并和分析对上"
 ---
 
 # SIGMETRICS Reproducibility

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use respol writing style for this task
   - Help me apply respol writing style to my current project
-name_zh: "Respol 写作风格"
-description_zh: >-
-  Respol 写作风格：面向Research Policy的学术投稿与评审技能，围绕Respol 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策写作规范"
+description_zh: "润色 Research Policy（RP）稿件的文字与结构，让创新研究论证同时对经济学家、管理学者和政策制定者成立：开篇点明谜题与贡献，先用平实语言说清创新机制，再处理专业术语。只改写作，不动贡献主张或跳过投稿检查。"
 examples_zh:
-  - 使用Respol 写作风格处理此任务
-  - 帮我将Respol 写作风格应用到当前项目中
+  - "帮我改写 Research Policy 引言，让经济学家、管理学者和政策制定者都能读懂"
+  - "审稿人说我的稿子很难跟上，帮我调整行文结构和术语表达"
 ---
 
 # Writing Style (respol-writing-style)

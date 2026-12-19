@@ -15,12 +15,11 @@ tags:
 examples:
   - Use recsys review process for this task
   - Help me apply recsys review process to my current project
-name_zh: "Recsys 审稿流程"
-description_zh: >-
-  Recsys 审稿流程：面向RecSys的学术投稿与评审技能，围绕Recsys 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 审稿流程"
+description_zh: "说明并帮助规划 ACM RecSys 的同行评审：实行双盲互匿名、每篇至少三位程序委员加一位资深程序委员把关，设有短暂作者答复阶段，审稿人受可复现性危机文化影响而看重离线到在线的评估链路，录用后进入 ACM Digital Library。"
 examples_zh:
-  - 使用Recsys 审稿流程处理此任务
-  - 帮我将Recsys 审稿流程应用到当前项目中
+  - "RecSys 的审稿是几位评审？资深 PC 在决定中起什么作用？"
+  - "RecSys 审稿人会怎么看我的离线评估？帮我理解他们的评审重点"
 ---
 
 # RecSys Review Process

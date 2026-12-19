@@ -14,12 +14,11 @@ tags:
 examples:
   - Use managing intelligence lifecycle for this task
   - Help me apply managing intelligence lifecycle to my current project
-name_zh: "管理智能生命周期"
-description_zh: >-
-  管理智能生命周期：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁情报生命周期运营"
+description_zh: "端到端管理网络威胁情报生命周期，从规划与方向、收集、处理、分析、分发到反馈，用 FIRST CTI-SIG 成熟度模型评估项目，与业务相关方定义优先情报需求（PIR）并建立反馈闭环。"
 examples_zh:
-  - 使用管理智能生命周期处理此任务
-  - 帮我将管理智能生命周期应用到当前项目中
+  - "按 FIRST CTI-SIG 模型评估我们当前 CTI 项目的成熟度并规划改进"
+  - "和 SOC、应急响应团队一起定义本季度的优先情报需求 PIR"
 ---
 # Managing Intelligence Lifecycle
 

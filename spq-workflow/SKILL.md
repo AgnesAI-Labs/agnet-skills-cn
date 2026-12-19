@@ -14,12 +14,11 @@ tags:
 examples:
   - Use spq workflow for this task
   - Help me apply spq workflow to my current project
-name_zh: "SPQ 工作流程"
-description_zh: >-
-  SPQ 工作流程：面向Social Psychology Quarterly的学术投稿与评审技能，围绕SPQ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SPQ 项目流程"
+description_zh: "作为 SPQ 稿件入口路由器：先判断所处阶段、所属社会学社会心理学传统（符号互动、社会结构与人格、群体过程、地位与情感、认同）和文章类型，再分派给匹配的 SPQ 子技能，本身不撰写内容。"
 examples_zh:
-  - 使用SPQ 工作流程处理此任务
-  - 帮我将SPQ 工作流程应用到当前项目中
+  - "我要投 SPQ，不确定该用哪个子技能，帮我判断阶段和传统"
+  - "帮我按 SPQ 的流程梳理从选题到投稿的下一步"
 ---
 
 # SPQ Workflow Router (spq-workflow)

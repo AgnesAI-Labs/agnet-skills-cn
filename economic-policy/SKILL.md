@@ -14,12 +14,11 @@ tags:
 examples:
   - Use economic policy for this task
   - Help me apply economic policy to my current project
-name_zh: "经济政策"
-description_zh: >-
-  经济政策：面向英文社会科学期刊的学术投稿与评审技能，围绕经济政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策期刊匹配"
+description_zh: "评估面向政策的欧洲经济学稿件是否适合投 Economic Policy：该刊通过经济政策小组会议和两位指定讨论人评审，偏好严肃且可读性强的实时政策分析，技能覆盖匹配度、格式规范与拒稿风险。"
 examples_zh:
-  - 使用经济政策处理此任务
-  - 帮我将经济政策应用到当前项目中
+  - "我这篇关于欧盟碳边境税的政策评估稿适合投 Economic Policy 吗？"
+  - "按 Economic Policy 的 panel review 特点检查稿件，看它够不够政策相关性和可读性"
 ---
 
 # Economic Policy (economic-policy)

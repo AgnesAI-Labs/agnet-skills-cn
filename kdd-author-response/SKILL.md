@@ -15,12 +15,11 @@ tags:
 examples:
   - Use kdd author response for this task
   - Help me apply kdd author response to my current project
-name_zh: "KDD 作者回复"
-description_zh: >-
-  KDD 作者回复：面向KDD的学术投稿与评审技能，围绕KDD 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "KDD 作者答复"
+description_zh: "针对 KDD 在 OpenReview 上的逐篇审稿意见起草答复，在禁止超链接、不能上传修订稿的规则下用行号和证据锚定回应，面向决定 Accept、Reject 或 Resubmit 的领域主席做取舍，并规划 Resubmit 后的下一轮投稿。"
 examples_zh:
-  - 使用KDD 作者回复处理此任务
-  - 帮我将KDD 作者回复应用到当前项目中
+  - "收到 KDD 的三份审稿意见了，帮我按无链接规则起草逐条答复"
+  - "这次 KDD 大概率是 Resubmit，帮我把审稿意见转成下一轮的修改清单"
 ---
 
 # KDD Author Response

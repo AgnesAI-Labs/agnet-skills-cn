@@ -15,11 +15,10 @@ examples:
   - Use bjps rebuttal for this task
   - Help me apply bjps rebuttal to my current project
 name_zh: "BJPS 审稿回复"
-description_zh: >-
-  BJPS 审稿回复：面向British Journal of Political Science的学术投稿与评审技能，围绕BJPS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写 British Journal of Political Science 返修的回复信，逐条说服通常两位以上双盲审稿人并让编辑确信修订方向收敛，协调审稿人分歧而不自相矛盾。"
 examples_zh:
-  - 使用BJPS 审稿回复处理此任务
-  - 帮我将BJPS 审稿回复应用到当前项目中
+  - "BJPS 给了 R&R，两位审稿人意见相反，帮我写逐条回复"
+  - "编辑提醒修订要更聚焦，BJPS 的 response letter 怎么组织？"
 ---
 
 # R&R Rebuttal (bjps-rebuttal)

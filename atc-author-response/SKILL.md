@@ -15,12 +15,11 @@ tags:
 examples:
   - Use atc author response for this task
   - Help me apply atc author response to my current project
-name_zh: "ATC 作者回复"
-description_zh: >-
-  ATC 作者回复：面向ATC的学术投稿与评审技能，围绕ATC 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ATC 作者答复"
+description_zh: "处理 ATC 三种答复写作：72 小时作者答复（仅澄清事实错误、回答审稿问题）、重投稿件的重投变更摘要，以及有条件录用后给 shepherd 的逐项修改说明。"
 examples_zh:
-  - 使用ATC 作者回复处理此任务
-  - 帮我将ATC 作者回复应用到当前项目中
+  - "ATC 72 小时 rebuttal 只有时间澄清事实错误，帮我起草回复"
+  - "帮我写一页重投变更摘要，说明上次被拒后改了什么"
 ---
 
 # ATC Author Response

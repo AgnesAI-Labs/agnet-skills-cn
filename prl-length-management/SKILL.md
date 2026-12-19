@@ -15,12 +15,11 @@ tags:
 examples:
   - Use prl length management for this task
   - Help me apply prl length management to my current project
-name_zh: "PRL Length 管理"
-description_zh: >-
-  PRL Length 管理：面向Physical Review Letters的学术投稿与评审技能，围绕PRL Length 管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报篇幅管理"
+description_zh: "当 Physical Review Letters（PRL）稿件超出 3750 词核心字数额度时使用：PRL 把图、表和独立公式都按等价词数计入篇幅，技能帮你判定每张图或公式实际占多少空间，并决定哪些内容该删、压缩或移到补充材料与 End Matter。只做篇幅取舍，不重写内容。"
 examples_zh:
-  - 使用PRL Length 管理处理此任务
-  - 帮我将PRL Length 管理应用到当前项目中
+  - "我的 PRL 正文超了 3750 词，帮我算一下图表和公式占了多少额度并给删减方案"
+  - "这篇物理评论快报马上要截稿，帮我判断哪些段落和公式可以挪到补充材料"
 ---
 
 # PRL Length Management (prl-length-management)

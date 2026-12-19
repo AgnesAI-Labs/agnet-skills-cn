@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molcell fit for this task
   - Help me apply molcell fit to my current project
-name_zh: "Molcell 契合"
-description_zh: >-
-  Molcell 契合：面向Molecular CELL的学术投稿与评审技能，围绕Molcell 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》机制与范围评估"
+description_zh: "在动笔前判断研究能否过 Molecular Cell 的门槛：是否用独立正交方法把深层分子机制做透，并证明其在生理背景下有意义；据此决定该投 Molecular Cell、Cell、Cell Reports 还是 NSMB、EMBO J 等同类期刊。"
 examples_zh:
-  - 使用Molcell 契合处理此任务
-  - 帮我将Molcell 契合应用到当前项目中
+  - "我们只有一个表型和初步机制，够不够投 Molecular Cell？还是应该现实点投 Cell Reports"
+  - "帮我按 Molecular Cell 的三级机制标准评估这个课题的深度和生理相关性"
 ---
 
 # Mechanism & Scope Fit (molcell-fit)

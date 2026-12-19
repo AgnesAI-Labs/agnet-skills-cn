@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectheory tables figures for this task
   - Help me apply ectheory tables figures to my current project
-name_zh: "Ectheory 表格与图表"
-description_zh: >-
-  Ectheory 表格与图表：面向Econometric Theory的学术投稿与评审技能，围绕Ectheory 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论图表制作"
+description_zh: "为 Econometric Theory 论文制作展示材料：Monte Carlo 检验水平、功效与覆盖率表格，有限样本分布和收敛到极限的图，并附自足注释、符合 ET 的 TIFF/EPS/PDF 图像规格、缩小 50% 后仍清晰可读。"
 examples_zh:
-  - 使用Ectheory 表格与图表处理此任务
-  - 帮我将Ectheory 表格与图表应用到当前项目中
+  - "把这批 Monte Carlo 模拟结果整理成 Econometric Theory 风格的水平、功效和覆盖率表格"
+  - "帮我检查这几张收敛性图的 TIFF 分辨率和注释在缩印后是否还看得清"
 ---
 
 # Tables & Figures (ectheory-tables-figures)

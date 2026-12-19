@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jams topic selection for this task
   - Help me apply jams topic selection to my current project
-name_zh: "JAMS 选题定位"
-description_zh: >-
-  JAMS 选题定位：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》选题定位"
+description_zh: "打磨《营销科学学会会刊》（JAMS）研究问题，确认它是宽泛且有管理意义的营销科学问题，并判断它为何属于 JAMS 而不是 JM、JMR、Marketing Science 或 JCR。"
 examples_zh:
-  - 使用JAMS 选题定位处理此任务
-  - 帮我将JAMS 选题定位应用到当前项目中
+  - "我这个营销题目是投 JAMS 还是 JMR，帮我按期刊定位判断"
+  - "帮我从一个营销数据集中提炼出够 JAMS 分量、能改变管理决策的研究问题"
 ---
 
 # Topic Selection (jams-topic-selection)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use international semantic web conference for this task
   - Help me apply international semantic web conference to my current project
-name_zh: "国际 Semantic Web 会议"
-description_zh: >-
-  国际 Semantic Web 会议：面向计算机科学会议的学术投稿与评审技能，围绕国际 Semantic Web 会议提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISWC 语义网会议匹配"
+description_zh: "判断语义网、知识图谱、本体、关联数据、推理与网络规模知识基础设施论文是否适合投 ISWC：要求语义互操作与真实数据使用，并覆盖会议定位、周期核查、审稿回复策略和桌拒风险。"
 examples_zh:
-  - 使用国际 Semantic Web 会议处理此任务
-  - 帮我将国际 Semantic Web 会议应用到当前项目中
+  - "我的知识图谱本体对齐论文适合投 ISWC 吗？"
+  - "帮我按 ISWC 的评审标准评估这篇关联数据推理工作的定位"
 ---
 
 # International Semantic Web Conference (ISWC)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hunting for registry run key persistence for this task
   - Help me apply hunting for registry run key persistence to my current project
-name_zh: "排查注册表运行密钥持久化"
-description_zh: >-
-  排查注册表运行密钥持久化：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "注册表 Run 键持久化检测"
+description_zh: "通过分析 Sysmon 事件 ID 13 注册表值设置日志与注册表查询，识别 HKLM/HKCU 的 Run、RunOnce 键下的恶意自启动项，检测 MITRE ATT&CK T1547.001 持久化。"
 examples_zh:
-  - 使用排查注册表运行密钥持久化处理此任务
-  - 帮我将排查注册表运行密钥持久化应用到当前项目中
+  - "用 Sysmon 13 日志找写入 Run 和 RunOnce 键的进程，看看是不是恶意自启动项"
+  - "对比这批主机的 HKCU Run 键基线，找出新出现的自启动程序"
 ---
 # Hunting for Registry Run Key Persistence
 

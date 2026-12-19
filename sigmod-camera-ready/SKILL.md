@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmod camera ready for this task
   - Help me apply sigmod camera ready to my current project
-name_zh: "SIGMOD 终稿准备"
-description_zh: >-
-  SIGMOD 终稿准备：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 最终版准备"
+description_zh: "把录用 SIGMOD 研究论文转为 PACMMOD 期刊版，完成 ACM 投稿模板到 PACMMOD 格式迁移、去匿名、按轮次安排刊期、ACM DL 元数据、会议报告安排，以及录用后的产物与 ARI 移交。"
 examples_zh:
-  - 使用SIGMOD 终稿准备处理此任务
-  - 帮我将SIGMOD 终稿准备应用到当前项目中
+  - "SIGMOD 论文录用了，帮我从 ACM 模板迁到 PACMMOD 格式"
+  - "检查 SIGMOD camera-ready 的元数据、去匿名和产物移交"
 ---
 
 # SIGMOD Camera Ready

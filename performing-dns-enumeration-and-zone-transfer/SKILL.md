@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing dns enumeration and zone transfer for this task
   - Help me apply performing dns enumeration and zone transfer to my current project
-name_zh: "执行 DNS 枚举 ZONE Transfer"
-description_zh: >-
-  执行 DNS 枚举 ZONE Transfer：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DNS 枚举与区域传送测试"
+description_zh: "在授权侦察阶段枚举 DNS 记录、尝试 AXFR 区域传送、爆破子域名并绘制 DNS 基础设施，发现暴露的子域、内部主机名、邮件服务器以及未授权区域传送造成的配置缺陷。"
 examples_zh:
-  - 使用执行 DNS 枚举 ZONE Transfer处理此任务
-  - 帮我将执行 DNS 枚举 ZONE Transfer应用到当前项目中
+  - "对这个目标域名做子域名爆破并检查是否允许未授权区域传送"
+  - "帮我枚举目标的 MX、NS、TXT 记录，顺便验证 DNSSEC 和 SPF 配置"
 ---
 # Performing DNS Enumeration and Zone Transfer
 

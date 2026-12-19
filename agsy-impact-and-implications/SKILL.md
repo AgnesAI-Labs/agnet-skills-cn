@@ -15,12 +15,11 @@ tags:
 examples:
   - Use agsy impact and implications for this task
   - Help me apply agsy impact and implications to my current project
-name_zh: "AGSY Impact 与启示"
-description_zh: >-
-  AGSY Impact 与启示：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY Impact 与启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统影响与启示"
+description_zh: "帮《农业系统》（Agricultural Systems）稿件说清研究结果的决策意义：对农场设计、管理、决策支持或政策的作用，在模型适用边界内诚实提炼启示，避免只像方法演示或过度宣称政策影响。"
 examples_zh:
-  - 使用AGSY Impact 与启示处理此任务
-  - 帮我将AGSY Impact 与启示应用到当前项目中
+  - "审稿人说我的 AgSy 论文没有应用价值，怎么在讨论部分写出决策启示？"
+  - "这个模型结果能对农户和管理者提什么具体建议，又不至于过度承诺？"
 ---
 
 # Impact & Implications (agsy-impact-and-implications)

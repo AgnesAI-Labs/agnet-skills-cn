@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asq theory development for this task
   - Help me apply asq theory development to my current project
-name_zh: "ASQ 理论发展"
-description_zh: >-
-  ASQ 理论发展：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊理论构建"
+description_zh: "为 Administrative Science Quarterly 稿件搭建理论引擎，区分过程理论与方差理论，明确机制、构念和边界条件，避免只有方框箭头的空壳理论。"
 examples_zh:
-  - 使用ASQ 理论发展处理此任务
-  - 帮我将ASQ 理论发展应用到当前项目中
+  - "我的 ASQ 研究只有框架图没有机制，帮我构建过程理论"
+  - "怎么判断我的组织现象该用 process theory 还是 variance theory？"
 ---
 
 # Theory Development (asq-theory-development)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arecon workflow for this task
   - Help me apply arecon workflow to my current project
-name_zh: "AREcon 工作流程"
-description_zh: >-
-  AREcon 工作流程：面向Annual Review of Economics的学术投稿与评审技能，围绕AREcon 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学年度评论投稿流程"
+description_zh: "《经济学年度评论》约稿综述的项目流程路由：根据当前阶段（选题、邀约、读文献、搭框架、评估证据、写作、交付、修订）提示该使用哪个 arecon-* 子技能。"
 examples_zh:
-  - 使用AREcon 工作流程处理此任务
-  - 帮我将AREcon 工作流程应用到当前项目中
+  - "经济学年度评论的综述现在卡在搭框架阶段，下一步该用哪个技能？"
+  - "第一次给 Annual Review of Economics 写约稿综述，整个流程该从哪一步开始？"
 ---
 
 # ARE Workflow Router (arecon-workflow)

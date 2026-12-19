@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eursr topic selection for this task
   - Help me apply eursr topic selection to my current project
-name_zh: "EURSR 选题定位"
-description_zh: >-
-  EURSR 选题定位：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论选题定位"
+description_zh: "判断社会学项目是否适合投欧洲定量社会学旗舰期刊 ESR，以及应写完整 Article、Comment/Reply 还是 Data Brief；检验标准是能否用严谨的比较或纵向定量设计研究可迁移的机制。"
 examples_zh:
-  - 使用EURSR 选题定位处理此任务
-  - 帮我将EURSR 选题定位应用到当前项目中
+  - "我这个跨国社会学研究适合投 ESR 吗？"
+  - "论文被说成「单国研究」，怎么重新定位选题才够 ESR 门槛？"
 ---
 
 # Topic Selection & Fit (eursr-topic-selection)

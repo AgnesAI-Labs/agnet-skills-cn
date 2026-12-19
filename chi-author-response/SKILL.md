@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chi author response for this task
   - Help me apply chi author response to my current project
-name_zh: "CHI 作者回复"
-description_zh: >-
-  CHI 作者回复：面向CHI的学术投稿与评审技能，围绕CHI 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 作者答复"
+description_zh: "收到 ACM CHI 的小修或大修（R&R）邀请并进入四周修改窗口时，规划修订分诊、做出审稿人可核查的修订标记，并撰写能支撑第二轮录用决定的回复信。"
 examples_zh:
-  - 使用CHI 作者回复处理此任务
-  - 帮我将CHI 作者回复应用到当前项目中
+  - "CHI 给了大修和四周时间，帮我排一下修订优先级和回复信结构"
+  - "怎么在 CHI 的修订稿里标出改动方便审稿人核查，并写回复信？"
 ---
 
 # CHI Author Response

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use percom review process for this task
   - Help me apply percom review process to my current project
-name_zh: "Percom 审稿流程"
-description_zh: >-
-  Percom 审稿流程：面向PerCom的学术投稿与评审技能，围绕Percom 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 审稿流程"
+description_zh: "解释 IEEE PerCom 研究论文的评审机制：双盲评审、三位 TPC 成员的审稿模式、早期拒稿关、由“弱接收”触发的单轮限定审稿回复和最终决定，并对比 ACM UbiComp/IMWUT 的期刊修回制度。"
 examples_zh:
-  - 使用Percom 审稿流程处理此任务
-  - 帮我将Percom 审稿流程应用到当前项目中
+  - "帮我理解 PerCom 从投稿到录用的评审流程和早期拒稿是怎么回事"
+  - "PerCom 和 IMWUT 的审稿制度有什么不同，我的论文更适合哪个"
 ---
 
 # PerCom Review Process

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use international conference on automated machine learning for this task
   - Help me apply international conference on automated machine learning to my current project
-name_zh: "国际会议自动化机器学习"
-description_zh: >-
-  国际会议自动化机器学习：面向计算机科学会议的学术投稿与评审技能，围绕国际会议自动化机器学习提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AutoML 会议匹配"
+description_zh: "判断神经架构搜索、超参数优化、AutoML 系统、元学习和基准测试论文是否适合投 AutoML Conference：奖励改进搜索过程本身而非只刷榜，并涵盖投稿周期、审稿回复策略和桌拒风险。"
 examples_zh:
-  - 使用国际会议自动化机器学习处理此任务
-  - 帮我将国际会议自动化机器学习应用到当前项目中
+  - "我的超参数优化方法论文适合投 AutoML Conference 吗？"
+  - "帮我按 AutoML Conference 的口味检查这篇 NAS 工作的贡献定位"
 ---
 
 # International Conference on Automated Machine Learning (AutoML Conference)

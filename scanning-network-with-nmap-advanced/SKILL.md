@@ -15,12 +15,11 @@ tags:
 examples:
   - Use scanning network with nmap advanced for this task
   - Help me apply scanning network with nmap advanced to my current project
-name_zh: "扫描网络 NMAP 高级"
-description_zh: >-
-  扫描网络 NMAP 高级：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Nmap 高级网络侦察"
+description_zh: "使用 Nmap 的脚本引擎（NSE）、时间控制、防火墙与 IDS 规避和结构化输出解析，发现主机、枚举服务版本、检测漏洞并识别操作系统，适用于授权渗透和企业资产发现。"
 examples_zh:
-  - 使用扫描网络 NMAP 高级处理此任务
-  - 帮我将扫描网络 NMAP 高级应用到当前项目中
+  - "用 Nmap 的 NSE 脚本对这批主机做服务版本和漏洞探测，输出成 XML"
+  - "在授权测试里用 Nmap 的规避参数绕过防火墙做全端口扫描"
 ---
 # Scanning Network with Nmap Advanced Techniques
 

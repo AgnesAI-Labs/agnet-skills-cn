@@ -15,12 +15,11 @@ tags:
 examples:
   - Use revacc review process for this task
   - Help me apply revacc review process to my current project
-name_zh: "Revacc 审稿流程"
-description_zh: >-
-  Revacc 审稿流程：面向Review of Accounting Studies的学术投稿与评审技能，围绕Revacc 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAST 会计研究评论审稿流程"
+description_zh: "了解《会计研究评论》（RAST）的审稿文化并规划投稿：该刊以快速、多在首轮直接给出录用或拒稿决定著称，流程为双盲评审，另有 RAST Conference 通道，可据此与 TAR、JAR、JAE、CAR 等同类期刊做取舍。"
 examples_zh:
-  - 使用Revacc 审稿流程处理此任务
-  - 帮我将Revacc 审稿流程应用到当前项目中
+  - "RAST 是不是通常首轮就决定录拒？帮我理解它的审稿节奏再决定投不投"
+  - "我的稿子适合走 RAST Conference 还是常规投稿？跟 TAR、JAR 比哪个流程更合适？"
 ---
 
 # Review Process (revacc-review-process)

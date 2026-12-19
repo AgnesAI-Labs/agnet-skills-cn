@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account reports ruby for this task
   - Help me apply telnyx account reports ruby to my current project
-name_zh: "Telnyx 账户报告 Ruby"
-description_zh: >-
-  Telnyx 账户报告 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户用量报表（Ruby）"
+description_zh: "在 Ruby 中通过 Telnyx SDK 查询账户用量报表，方便财务对账与用量分析。"
 examples_zh:
-  - 使用Telnyx 账户报告 Ruby处理此任务
-  - 帮我将Telnyx 账户报告 Ruby应用到当前项目中
+  - "用 Ruby SDK 下载 Telnyx 用量报表"
+  - "用 Ruby 查看用量报表是否已生成"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

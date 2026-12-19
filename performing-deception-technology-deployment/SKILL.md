@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing deception technology deployment for this task
   - Help me apply performing deception technology deployment to my current project
-name_zh: "执行欺骗技术 Deployment"
-description_zh: >-
-  执行欺骗技术 Deployment：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "欺骗技术部署"
+description_zh: "在网络中部署蜜罐、蜜标（honeytoken）和诱饵系统，以近乎零误报的高保真告警发现绕过边界防御的攻击者，感知横向移动、凭据滥用和内部侦察行为。"
 examples_zh:
-  - 使用执行欺骗技术 Deployment处理此任务
-  - 帮我将执行欺骗技术 Deployment应用到当前项目中
+  - "帮我们在核心网段部署几台蜜罐和假凭据蜜标，用来发现横向移动"
+  - "设计一套欺骗防御方案，给绕过边界设备的攻击者设诱饵"
 ---
 # Performing Deception Technology Deployment
 

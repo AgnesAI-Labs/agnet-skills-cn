@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfr rebuttal for this task
   - Help me apply jfr rebuttal to my current project
-name_zh: "JFR 审稿回复"
-description_zh: >-
-  JFR 审稿回复：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究审稿回复"
+description_zh: "起草《金融研究》修回的回复信：按识别、金融机制、制度准确性、稳健性、政策含义的优先级逐条答复外审意见，并标明正文改动位置。务必先改正文，再写回复。"
 examples_zh:
-  - 使用JFR 审稿回复处理此任务
-  - 帮我将JFR 审稿回复应用到当前项目中
+  - "收到《金融研究》外审意见，帮我按识别和机制两条主线起草逐条回复"
+  - "审稿人说机制没落到金融渠道，回复信里该补哪些结果并指向哪页？"
 ---
 
 # 外审回复 / R&R（jfr-rebuttal）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecai submission for this task
   - Help me apply ecai submission to my current project
-name_zh: "ECAI 投稿"
-description_zh: >-
-  ECAI 投稿：面向ECAI的学术投稿与评审技能，围绕ECAI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECAI 投稿检查"
+description_zh: "对 ECAI 投稿做上传前审查：先确认是独立 ECAI（ecai.cls/FAIA，7 页正文加 1 页参考文献）还是 IJCAI-ECAI 2026 联合会议（ijcai.sty，7 页加 2 页），并检查摘要与全文两阶段截稿、双盲、作者投稿上限、伦理声明和直接拒稿风险。"
 examples_zh:
-  - 使用ECAI 投稿处理此任务
-  - 帮我将ECAI 投稿应用到当前项目中
+  - "帮我按 ECAI 2026 的投稿要求检查稿件：页数、双盲和模板是不是 ijcai.sty？"
+  - "ECAI 投稿前需要准备哪些材料？摘要截稿和全文截稿分别要注意什么？"
 ---
 
 # ECAI Submission

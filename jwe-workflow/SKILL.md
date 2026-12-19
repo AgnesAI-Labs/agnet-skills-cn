@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jwe workflow for this task
   - Help me apply jwe workflow to my current project
-name_zh: "JWE 工作流程"
-description_zh: >-
-  JWE 工作流程：面向Journal of World Economy的学术投稿与评审技能，围绕JWE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济项目流程"
+description_zh: "《世界经济》投稿全流程的路由器，根据当前阶段把稿件导向选刊定位、国际视角选题、文献综述、数据来源、传导渠道分析或审稿回复等专用技能，并提示何时改投国内导向期刊。"
 examples_zh:
-  - 使用JWE 工作流程处理此任务
-  - 帮我将JWE 工作流程应用到当前项目中
+  - "我的稿子准备投《世界经济》，不确定下一步该先补文献还是先做渠道检验"
+  - "帮我判断这篇开放宏观论文该走《世界经济》哪一步流程，还是改投《金融研究》"
 ---
 
 # 《世界经济》工作流（jwe-workflow）

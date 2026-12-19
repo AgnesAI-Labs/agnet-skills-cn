@@ -15,12 +15,11 @@ tags:
 examples:
   - Use qe tables figures for this task
   - Help me apply qe tables figures to my current project
-name_zh: "QE 表格与图表"
-description_zh: >-
-  QE 表格与图表：面向Quantitative Economics的学术投稿与评审技能，围绕QE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QE 定量经济学图表制作"
+description_zh: "按《定量经济学》（QE）的图表规范制作和检查表格与图：不得用星号或加粗表示显著性，改为报告标准误和置信或覆盖集，图表须排在正文对应位置，终稿提交 LaTeX 源文件配合 .eps/.jpg 图。适合定稿前整改现有图表，不改动估计结果。"
 examples_zh:
-  - 使用QE 表格与图表处理此任务
-  - 帮我将QE 表格与图表应用到当前项目中
+  - "按 QE 规范检查我的回归表，把显著性星号和加粗都改成标准误与覆盖集"
+  - "QE 终稿的图表要用什么格式排版？帮我把图表挪到正文对应位置"
 ---
 
 # Tables & Figures (qe-tables-figures)

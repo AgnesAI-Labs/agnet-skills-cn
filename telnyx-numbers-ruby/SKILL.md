@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx numbers ruby for this task
   - Help me apply telnyx numbers ruby to my current project
-name_zh: "Telnyx 号码 Ruby"
-description_zh: >-
-  Telnyx 号码 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码搜索与订购（Ruby）"
+description_zh: "Telnyx Ruby SDK 示例，按地区、功能和覆盖范围搜索可用电话号码，下单订购并管理已购号码，说明 API Key 读取与错误处理方式。"
 examples_zh:
-  - 使用Telnyx 号码 Ruby处理此任务
-  - 帮我将Telnyx 号码 Ruby应用到当前项目中
+  - "用 Ruby SDK 按地区搜索可用的美国本地号码并下单购买"
+  - "用 Ruby SDK，查一下带短信和语音功能的号码库存，再管理我刚买的号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

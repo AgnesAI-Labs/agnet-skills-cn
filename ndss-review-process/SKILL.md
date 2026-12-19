@@ -16,11 +16,10 @@ examples:
   - Use ndss review process for this task
   - Help me apply ndss review process to my current project
 name_zh: "NDSS 审稿流程"
-description_zh: >-
-  NDSS 审稿流程：面向NDSS的学术投稿与评审技能，围绕NDSS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "讲清 NDSS 每个投稿周期的两轮筛选：第一轮广度阅读与早期拒稿、第二轮深度评审，以及审稿回复、交互讨论、录用或大小修的决策和伦理审查委员会的角色，帮你判断所处阶段与可争取的空间。"
 examples_zh:
-  - 使用NDSS 审稿流程处理此任务
-  - 帮我将NDSS 审稿流程应用到当前项目中
+  - "NDSS 第一轮被 early reject 了，还能改投同一届的另一个周期吗？"
+  - "NDSS 第二轮之后可能拿到哪些决定，交互讨论阶段我该做什么？"
 ---
 
 # NDSS Review Process

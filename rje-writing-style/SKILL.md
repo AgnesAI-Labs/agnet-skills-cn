@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rje writing style for this task
   - Help me apply rje writing style to my current project
-name_zh: "RJE 写作风格"
-description_zh: >-
-  RJE 写作风格：面向RAND Journal of Economics的学术投稿与评审技能，围绕RJE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RJE 兰德经济学杂志写作风格"
+description_zh: "让《兰德经济学杂志》（RJE）稿件符合该刊体例：作者-年份引用不写页码、参考文献不写期号、编号章节配不编号小节、公式编号右对齐，以及其特有的用词规范。"
 examples_zh:
-  - 使用RJE 写作风格处理此任务
-  - 帮我将RJE 写作风格应用到当前项目中
+  - "帮我按 RJE Style Guide 把稿件的引用和章节编号改好"
+  - "RJE 有哪些特有的用词和公式格式规定，帮我逐项检查"
 ---
 
 # RJE House Style (rje-writing-style)

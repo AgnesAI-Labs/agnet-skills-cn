@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jedpsych writing style for this task
   - Help me apply jedpsych writing style to my current project
-name_zh: "Jedpsych 写作风格"
-description_zh: >-
-  Jedpsych 写作风格：面向Journal of Educational Psychology的学术投稿与评审技能，围绕Jedpsych 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "教育心理学杂志写作风格"
+description_zh: "起草或打磨《教育心理学杂志》稿件的语言与格式：正文一般不超过 1.2 万字（不含参考文献、表图、附录）、250 词摘要、APA 第 7 版、双倍行距，并全程保持匿名。"
 examples_zh:
-  - 使用Jedpsych 写作风格处理此任务
-  - 帮我将Jedpsych 写作风格应用到当前项目中
+  - "我的教育心理学杂志稿件超了字数，帮我压缩正文又不丢论证"
+  - "帮我把这篇稿子的摘要改到 250 词并统一成 APA 第 7 版格式"
 ---
 
 # Writing Style (jedpsych-writing-style)

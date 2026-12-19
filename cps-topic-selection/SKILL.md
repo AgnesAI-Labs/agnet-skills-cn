@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cps topic selection for this task
   - Help me apply cps topic selection to my current project
-name_zh: "CPS 选题定位"
-description_zh: >-
-  CPS 选题定位：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究选题定位"
+description_zh: "判断研究问题是否适合投 Comparative Political Studies 以及如何框定其比较贡献，检验比较杠杆和跨情境可迁移性，适合区分 CPS 与国别区域期刊或一般政治学旗舰刊。"
 examples_zh:
-  - 使用CPS 选题定位处理此任务
-  - 帮我将CPS 选题定位应用到当前项目中
+  - "我这个单一国家案例研究适合投 CPS 吗？"
+  - "帮我判断这项比较政治选题该投 CPS 还是区域研究期刊，并把比较贡献框出来"
 ---
 
 # Topic Selection & Comparative Fit (cps-topic-selection)

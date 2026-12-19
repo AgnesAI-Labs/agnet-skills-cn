@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting anomalies in industrial control systems for this task
   - Help me apply detecting anomalies in industrial control systems to my current project
-name_zh: "检测异常工业控制系统"
-description_zh: >-
-  检测异常工业控制系统：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "工业控制系统异常检测"
+description_zh: "为 OT/ICS 环境部署异常检测，基于 OT 网络基线做机器学习建模，结合物理过程模型和 Modbus、DNP3、OPC UA 流量分析，发现异常偏差、非法设备以及与历史数据不符的行为。"
 examples_zh:
-  - 使用检测异常工业控制系统处理此任务
-  - 帮我将检测异常工业控制系统应用到当前项目中
+  - "用我们采集的 Modbus 流量做基线，建立一个能发现异常轮询和非法设备的检测模型"
+  - "Nozomi 报了一条告警，帮我结合 DNP3 流量和历史库数据做深入协议分析确认是否异常"
 ---
 
 # Detecting Anomalies in Industrial Control Systems

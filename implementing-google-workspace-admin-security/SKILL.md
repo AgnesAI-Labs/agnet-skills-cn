@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing google workspace admin security for this task
   - Help me apply implementing google workspace admin security to my current project
-name_zh: "实施 Google 工作区 ADMIN 安全"
-description_zh: >-
-  实施 Google 工作区 ADMIN 安全：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Google Workspace 管理安全加固"
+description_zh: "通过管理控制台加固 Google Workspace 租户：强制抗钓鱼 MFA、配置 DLP 策略、设置 SPF/DKIM/DMARC 邮件认证、管控第三方 OAuth 应用和限制外部共享，并可用于 CIS 基线核查。"
 examples_zh:
-  - 使用实施 Google 工作区 ADMIN 安全处理此任务
-  - 帮我将实施 Google 工作区 ADMIN 安全应用到当前项目中
+  - "按 CIS 基线检查我们 Google Workspace 租户的 MFA、OAuth 应用和外部共享配置"
+  - "在管理后台强制所有员工用安全密钥登录，并限制第三方应用访问邮箱"
 ---
 
 # Implementing Google Workspace Admin Security

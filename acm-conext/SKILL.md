@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acm conext for this task
   - Help me apply acm conext to my current project
-name_zh: "ACM Conext 技能"
-description_zh: >-
-  ACM Conext 技能：面向计算机科学会议的学术投稿与评审技能，围绕ACM Conext 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 新兴网络会议匹配"
+description_zh: "判断新兴网络技术、互联网测量、网络系统与协议论文是否适合投 ACM CoNEXT——它看重聚焦的网络创新和测量/实现证据；同时给出定位改写、投稿周期检查、rebuttal 应对与桌拒风险。"
 examples_zh:
-  - 使用ACM Conext 技能处理此任务
-  - 帮我将ACM Conext 技能应用到当前项目中
+  - "我这篇网络测量和协议设计论文投 CoNEXT 还是 SIGCOMM 更合适？"
+  - "帮我按 CoNEXT 的要求补强这篇互联网测量论文的评估部分"
 ---
 
 # ACM CoNEXT (CoNEXT)

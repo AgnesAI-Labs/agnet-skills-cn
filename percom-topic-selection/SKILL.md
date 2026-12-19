@@ -15,12 +15,11 @@ tags:
 examples:
   - Use percom topic selection for this task
   - Help me apply percom topic selection to my current project
-name_zh: "Percom 选题定位"
-description_zh: >-
-  Percom 选题定位：面向PerCom的学术投稿与评审技能，围绕Percom 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 选题定位"
+description_zh: "判断普适计算项目该投 IEEE PerCom 还是 UbiComp/IMWUT、MobiCom、MobiSys、SenSys 或 IPSN：按贡献形态和以人为中心的程度区分 PerCom 与网络化传感系统会议，并比较 IEEE 会议与 IMWUT 期刊模式。"
 examples_zh:
-  - 使用Percom 选题定位处理此任务
-  - 帮我将Percom 选题定位应用到当前项目中
+  - "我的可穿戴活动识别项目适合投 PerCom 吗，还是应该去 UbiComp/IMWUT"
+  - "帮我看这个低功耗网络协议的工作适不适合 PerCom"
 ---
 
 # PerCom Topic Selection

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use international conference on learning representations for this task
   - Help me apply international conference on learning representations to my current project
-name_zh: "国际会议学习 Representations"
-description_zh: >-
-  国际会议学习 Representations：面向计算机科学会议的学术投稿与评审技能，围绕国际会议学习 Representations提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICLR 会议匹配"
+description_zh: "判断表示学习、深度学习、生成模型和优化论文是否适合投 ICLR：要求工作能经受公开评审、修改和快速演进的前沿对比，并梳理会议定位、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
-  - 使用国际会议学习 Representations处理此任务
-  - 帮我将国际会议学习 Representations应用到当前项目中
+  - "我的生成模型新方法适合投 ICLR 吗？"
+  - "按 ICLR 公开评审的特点帮我评估这篇表示学习论文的定位"
 ---
 
 # International Conference on Learning Representations (ICLR)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use oopsla review process for this task
   - Help me apply oopsla review process to my current project
-name_zh: "Oopsla 审稿流程"
-description_zh: >-
-  Oopsla 审稿流程：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 审稿流程"
+description_zh: "解释并策略性分析 OOPSLA 的两轮评审机制：多阶段双盲评审、接收/小修/大修/拒稿四种结果、跨轮审稿人延续、大修跨轮转投，以及录用如何进入 PACMPL 期次和 SPLASH 报告。适合投稿前预判结果或收到决定后理解下一步选择。"
 examples_zh:
-  - 使用Oopsla 审稿流程处理此任务
-  - 帮我将Oopsla 审稿流程应用到当前项目中
+  - "OOPSLA 的两轮评审里大修是什么机制，能在下一轮再投吗？"
+  - "帮我分析 OOPSLA 的决定信，四种结果里我这种情况意味着什么？"
 ---
 
 # OOPSLA Review Process

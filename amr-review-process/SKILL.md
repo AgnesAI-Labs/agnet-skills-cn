@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amr review process for this task
   - Help me apply amr review process to my current project
-name_zh: "AMR 审稿流程"
-description_zh: >-
-  AMR 审稿流程：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论审稿流程"
+description_zh: "解释 AMR 的发展性多轮评审流程，以及如何解读侧重理论新颖性和逻辑严谨性的决定信，理解各类决定并判断是否值得继续 R&R。"
 examples_zh:
-  - 使用AMR 审稿流程处理此任务
-  - 帮我将AMR 审稿流程应用到当前项目中
+  - "刚收到 AMR 的决定信，帮我解读编辑释放的信号和修改期待"
+  - "AMR 的发展性评审是什么意思，我该按什么优先级梳理审稿意见"
 ---
 
 # Understanding AMR's Developmental Review (amr-review-process)

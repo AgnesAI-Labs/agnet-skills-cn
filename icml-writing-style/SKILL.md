@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icml writing style for this task
   - Help me apply icml writing style to my current project
-name_zh: "ICML 写作风格"
-description_zh: >-
-  ICML 写作风格：面向ICML的学术投稿与评审技能，围绕ICML 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICML 写作规范"
+description_zh: "按 ICML 风格改写机器学习论文：在紧凑的 8 页正文内说清严谨贡献，围绕 soundness、originality、significance 和 reproducibility 组织引言，写好影响声明，适配通俗摘要，并为可更新的审稿回复留出论证姿态。"
 examples_zh:
-  - 使用ICML 写作风格处理此任务
-  - 帮我将ICML 写作风格应用到当前项目中
+  - "帮我把 ICML 稿件引言改写成清晰定义问题、指出前人缺口并预告证据的结构"
+  - "ICML 要求影响声明，帮我写一节能通过审稿人检查的影响与局限说明"
 ---
 
 # ICML Writing Style

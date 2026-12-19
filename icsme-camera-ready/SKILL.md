@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icsme camera ready for this task
   - Help me apply icsme camera ready to my current project
-name_zh: "ICSME 终稿准备"
-description_zh: >-
-  ICSME 终稿准备：面向ICSME的学术投稿与评审技能，围绕ICSME 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSME 最终版准备"
+description_zh: "把录用的 ICSME 论文整理成 IEEE Xplore 最终版，包括彻底去匿名、按 IEEEtran 双栏格式控制页数、填写 IEEE eCopyright、合入审稿和答复中承诺的修改、把数据可用性链接永久化，并交接 ROSE Festival 产物。"
 examples_zh:
-  - 使用ICSME 终稿准备处理此任务
-  - 帮我将ICSME 终稿准备应用到当前项目中
+  - "ICSME 录用了，帮我对最终版做一遍去匿名和 IEEEtran 格式检查"
+  - "审稿人要求的修改和作者回复里的承诺，帮我核对最终版是不是都落实了"
 ---
 
 # ICSME Camera Ready

@@ -16,11 +16,10 @@ examples:
   - Use podc review process for this task
   - Help me apply podc review process to my current project
 name_zh: "PODC 审稿流程"
-description_zh: >-
-  PODC 审稿流程：面向PODC的学术投稿与评审技能，围绕PODC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ACM PODC 如何评审稿件：轻双盲、阅读证明的程序委员会、只给录用或拒绝且没有期刊式修改轮次、Brief Announcement 较轻的门槛，以及它与 DISC、SPAA 和 STOC/FOCS/SODA 等理论会的差别。"
 examples_zh:
-  - 使用PODC 审稿流程处理此任务
-  - 帮我将PODC 审稿流程应用到当前项目中
+  - "PODC 被拒后还能修改再投吗？它的审稿流程是怎样的？"
+  - "PODC 正式论文和 Brief Announcement 的录用标准差在哪？"
 ---
 
 # PODC Review Process

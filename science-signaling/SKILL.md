@@ -14,12 +14,11 @@ tags:
 examples:
   - Use science signaling for this task
   - Help me apply science signaling to my current project
-name_zh: "科学 Signaling"
-description_zh: >-
-  科学 Signaling：面向英文学术期刊的学术投稿与评审技能，围绕科学 Signaling提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学·信号》选题定位"
+description_zh: "针对 AAAS 出版的 Science Signaling，评估细胞信号转导、系统生物学与信号药理学稿件是否达到机制深度要求，并整理框架定位、体例核查与直接拒稿要点。"
 examples_zh:
-  - 使用科学 Signaling处理此任务
-  - 帮我将科学 Signaling应用到当前项目中
+  - "我的激酶网络动力学研究适不适合投 Science Signaling？"
+  - "按 Science Signaling 的机制深度要求检查这篇信号转导论文还缺什么证据"
 ---
 
 # Science Signaling (science-signaling)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use interspeech supplementary for this task
   - Help me apply interspeech supplementary to my current project
-name_zh: "Interspeech 补充材料"
-description_zh: >-
-  Interspeech 补充材料：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 补充材料"
+description_zh: "判断 INTERSPEECH 四页正文之外还能带什么：用于听感判断的音频样例页和多媒体、审稿人可看可不看的伴随材料、参考文献与致谢页的严格范围，以及在没有受审附录时如何打包额外分析。"
 examples_zh:
-  - 使用Interspeech 补充材料处理此任务
-  - 帮我将Interspeech 补充材料应用到当前项目中
+  - "INTERSPEECH 没有附录，我的额外实验和听感样例该放在哪里？"
+  - "INTERSPEECH 的参考文献页能放别的内容吗，补充音频页该怎么组织？"
 ---
 
 # INTERSPEECH Supplementary Material

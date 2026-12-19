@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing alert triage with elastic siem for this task
   - Help me apply performing alert triage with elastic siem to my current project
-name_zh: "执行 ALERT 分诊 Elastic SIEM"
-description_zh: >-
-  执行 ALERT 分诊 Elastic SIEM：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Elastic SIEM 告警分诊"
+description_zh: "在 Elastic Security SIEM 中通过 Kibana、ES|QL 查询和 ECS 规范化数据对安全告警做系统化分诊：分类、优先级排序和调查，利用 Attack Discovery 和告警详情推动 SOC 分析员工作流。"
 examples_zh:
-  - 使用执行 ALERT 分诊 Elastic SIEM处理此任务
-  - 帮我将执行 ALERT 分诊 Elastic SIEM应用到当前项目中
+  - "按分诊流程处理 Elastic Security 里今天积压的高危告警并排出优先级"
+  - "写 ES|QL 查询调查这批登录异常告警是否属于真实攻击"
 ---
 
 # Performing Alert Triage with Elastic SIEM

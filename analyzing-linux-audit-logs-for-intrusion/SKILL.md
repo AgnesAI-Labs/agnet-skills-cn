@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing linux audit logs for intrusion for this task
   - Help me apply analyzing linux audit logs for intrusion to my current project
-name_zh: "分析 Linux 审计日志入侵"
-description_zh: >-
-  分析 Linux 审计日志入侵：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Linux auditd 入侵日志分析"
+description_zh: "使用 Linux Audit 框架（auditd）配合 ausearch 与 aureport 检测入侵尝试、未授权访问、权限提升和可疑系统活动，涵盖审计规则配置、日志查询、时间线重建以及与 SIEM 平台的集成。"
 examples_zh:
-  - 使用分析 Linux 审计日志入侵处理此任务
-  - 帮我将分析 Linux 审计日志入侵应用到当前项目中
+  - "用 ausearch 查这台 Linux 主机最近有没有提权和异常文件访问"
+  - "帮我配置 auditd 规则监控 /etc/passwd 改动，并生成时间线报告"
 ---
 
 # Analyzing Linux Audit Logs for Intrusion

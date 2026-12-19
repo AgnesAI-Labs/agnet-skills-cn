@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of economic perspectives for this task
   - Help me apply journal of economic perspectives to my current project
-name_zh: "期刊经济 Perspectives"
-description_zh: >-
-  期刊经济 Perspectives：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊经济 Perspectives提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《经济展望杂志》期刊匹配"
+description_zh: "《经济展望杂志》（JEP，美国经济学会）是面向全体经济学人的传播优先期刊，发表非技术的专题 symposium 式文章，解释经济思想、证据和争论，看重清晰表达与综合而非原创估计或技术推导，多为约稿；该技能评估易懂的专题综述文章是否契合。"
 examples_zh:
-  - 使用期刊经济 Perspectives处理此任务
-  - 帮我将期刊经济 Perspectives应用到当前项目中
+  - "我写了一篇面向普通经济学读者的专题综述，适合投 JEP 吗？帮我评估"
+  - "帮我把这篇技术性很强的经济学论文改写成《经济展望杂志》风格的非技术文章"
 ---
 
 # Journal of Economic Perspectives (journal-of-economic-perspectives)

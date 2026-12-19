@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing sca dependency scanning with snyk for this task
   - Help me apply performing sca dependency scanning with snyk to my current project
-name_zh: "执行 SCA Dependency 扫描 SNYK"
-description_zh: >-
-  执行 SCA Dependency 扫描 SNYK：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Snyk SCA 依赖扫描"
+description_zh: "使用 Snyk 在 CI/CD 流水线中实施软件成分分析，扫描依赖清单和锁文件中的已知漏洞，自动生成修复 PR，检查开源许可证合规并持续监控已部署依赖的新披露漏洞。"
 examples_zh:
-  - 使用执行 SCA Dependency 扫描 SNYK处理此任务
-  - 帮我将执行 SCA Dependency 扫描 SNYK应用到当前项目中
+  - "把 Snyk 接入 GitHub Actions，扫描依赖漏洞并自动提修复 PR"
+  - "检查这个项目的 lockfile 有没有高危依赖和许可证合规问题"
 ---
 
 # Performing SCA Dependency Scanning with Snyk

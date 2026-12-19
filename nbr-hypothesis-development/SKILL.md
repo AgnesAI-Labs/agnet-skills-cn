@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nbr hypothesis development for this task
   - Help me apply nbr hypothesis development to my current project
-name_zh: "NBR Hypothesis 发展"
-description_zh: >-
-  NBR Hypothesis 发展：面向Nankai Business Review的学术投稿与评审技能，围绕NBR Hypothesis 发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论假设推演"
+description_zh: "推演《南开管理评论》稿件的假设：每条假设都要讲清可命名的理论机制，主效应、中介、调节和被调节的中介各有推演要求，并核对假设集与引言所用理论是否一致。"
 examples_zh:
-  - 使用NBR Hypothesis 发展处理此任务
-  - 帮我将NBR Hypothesis 发展应用到当前项目中
+  - "我的假设只写了 X 与 Y 正相关，按《南开管理评论》要求怎么补机制链？"
+  - "帮我把被调节的中介假设重新推演，说明调节的是哪一段机制"
 ---
 
 # 假设推演（nbr-hypothesis-development）

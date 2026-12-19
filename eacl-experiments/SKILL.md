@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eacl experiments for this task
   - Help me apply eacl experiments to my current project
-name_zh: "EACL 实验"
-description_zh: >-
-  EACL 实验：面向EACL的学术投稿与评审技能，围绕EACL 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EACL 实验设计"
+description_zh: "设计或审查 EACL 论文的实证部分：包括调优基线与 LLM 基线、与主张匹配的多语言覆盖、显著性与方差下限、人工评测一致性、数据污染控制、消融实验和错误分类体系。"
 examples_zh:
-  - 使用EACL 实验处理此任务
-  - 帮我将EACL 实验应用到当前项目中
+  - "帮我审查这篇 EACL 投稿的实验设计，基线有没有调优、显著性检验和消融够不够？"
+  - "审稿人质疑训练数据污染，我该补哪些控制和误差分析来支撑 EACL 论文的结果？"
 ---
 
 # EACL Experiments

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rje identification strategy for this task
   - Help me apply rje identification strategy to my current project
-name_zh: "RJE 识别策略"
-description_zh: >-
-  RJE 识别策略：面向RAND Journal of Economics的学术投稿与评审技能，围绕RJE 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RJE 兰德经济学杂志识别策略"
+description_zh: "在画表前按产业组织旗舰标准压力测试《兰德经济学杂志》（RJE）稿件的识别或估计策略，覆盖结构需求与供给、进入与动态博弈、拍卖及并购监管评估的简化式设计。"
 examples_zh:
-  - 使用RJE 识别策略处理此任务
-  - 帮我将RJE 识别策略应用到当前项目中
+  - "我的 RJE 稿件结构模型识别没讲清工具变量和矩条件，帮我补论证"
+  - "这篇并购监管评估用的交错 DID，能不能达到 RJE 的识别标准？"
 ---
 
 # Identification Strategy (rje-identification-strategy)

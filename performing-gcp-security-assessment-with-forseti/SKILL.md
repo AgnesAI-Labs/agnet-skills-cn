@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing gcp security assessment with forseti for this task
   - Help me apply performing gcp security assessment with forseti to my current project
-name_zh: "执行 GCP 安全评估 Forseti"
-description_zh: >-
-  执行 GCP 安全评估 Forseti：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Forseti GCP 安全评估"
+description_zh: "借助 Forseti Security、Security Command Center 和 gcloud CLI 对 Google Cloud 环境做全面安全评估，审计 IAM 策略、防火墙规则、存储权限并对照 CIS GCP Foundations Benchmark 检查合规性。"
 examples_zh:
-  - 使用执行 GCP 安全评估 Forseti处理此任务
-  - 帮我将执行 GCP 安全评估 Forseti应用到当前项目中
+  - "用 Forseti 对这个 GCP 组织做一次 CIS Foundations 基线评估并列出不合规项"
+  - "审计多个 GCP 项目的 IAM 绑定、防火墙规则和存储 ACL，生成风险报告"
 ---
 
 # Performing GCP Security Assessment with Forseti

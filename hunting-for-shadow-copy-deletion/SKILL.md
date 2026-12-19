@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for shadow copy deletion for this task
   - Help me apply hunting for shadow copy deletion to my current project
-name_zh: "排查影子 COPY Deletion"
-description_zh: >-
-  排查影子 COPY Deletion：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "卷影副本删除行为狩猎"
+description_zh: "针对卷影副本删除（T1490）的假设驱动狩猎，通过查询 SIEM/EDR 遥测中的 vssadmin、wmic shadowcopy 与 PowerShell 删除卷影命令，识别勒索软件准备或反取证活动。"
 examples_zh:
-  - 使用排查影子 COPY Deletion处理此任务
-  - 帮我将排查影子 COPY Deletion应用到当前项目中
+  - "在 EDR 日志里查找 vssadmin delete shadows、wmic shadowcopy delete 等命令的执行记录"
+  - "排查域内主机有没有无故删除卷影副本，判断是否是勒索软件在作准备"
 ---
 
 # Hunting For Shadow Copy Deletion

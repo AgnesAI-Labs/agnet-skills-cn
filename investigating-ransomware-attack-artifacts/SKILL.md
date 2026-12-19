@@ -15,12 +15,11 @@ tags:
 examples:
   - Use investigating ransomware attack artifacts for this task
   - Help me apply investigating ransomware attack artifacts to my current project
-name_zh: "调查勒索软件攻击制品"
-description_zh: >-
-  调查勒索软件攻击制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件攻击取证调查"
+description_zh: "在发现勒索加密后立即保全内存与磁盘证据，收集赎金信和加密文件样本，用 ID Ransomware、Volatility、Chainsaw/Hayabusa 识别勒索软件家族，追踪初始入侵途径并评估解密恢复可能性。"
 examples_zh:
-  - 使用调查勒索软件攻击制品处理此任务
-  - 帮我将调查勒索软件攻击制品应用到当前项目中
+  - "服务器刚中勒索软件，帮我按取证流程保全内存和磁盘证据并识别家族"
+  - "用 Volatility 和 Chainsaw 分析勒索攻击现场，查清初始入侵和横向路径"
 ---
 
 # Investigating Ransomware Attack Artifacts

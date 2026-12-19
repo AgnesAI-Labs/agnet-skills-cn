@@ -15,12 +15,11 @@ tags:
 examples:
   - Use modern financial research for this task
   - Help me apply modern financial research to my current project
-name_zh: "现代金融研究"
-description_zh: >-
-  现代金融研究：面向中文社会科学期刊的学术投稿与评审技能，围绕现代金融研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "现代金融研究期刊匹配"
+description_zh: "判断中文金融稿件是否适合投中国工商银行与中国现代金融学会主办的《现代金融研究》：该刊 2024 年由《金融论坛》更名，偏好银行与金融机构、金融科技、普惠绿色金融和金融服务实体经济等议题，采用双匿名评审、不收任何费用且仅接受邮箱投稿，技能覆盖匹配定位、框架改写与拒稿风险。"
 examples_zh:
-  - 使用现代金融研究处理此任务
-  - 帮我将现代金融研究应用到当前项目中
+  - "这篇写银行数字化转型的稿子适合投《现代金融研究》吗？"
+  - "帮我把这篇金融监管研究按《现代金融研究》的定位重新组织并核对邮箱投稿要求"
 ---
 
 # 《现代金融研究》投稿（modern-financial-research）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mgsci submission for this task
   - Help me apply mgsci submission to my current project
-name_zh: "MGSCI 投稿"
-description_zh: >-
-  MGSCI 投稿：面向Management Science的学术投稿与评审技能，围绕MGSCI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学投稿检查"
+description_zh: "在 ScholarOne 提交 Management Science 前的最终预检，包括七步上传流程、双盲匿名、作者-年份体例、79 美元投稿费及减免、数据与代码披露包和项目页链接、会议论文集披露。"
 examples_zh:
-  - 使用MGSCI 投稿处理此任务
-  - 帮我将MGSCI 投稿应用到当前项目中
+  - "这周要交 Management Science，帮我过一遍 ScholarOne 投稿检查清单"
+  - "帮我确认数据代码披露包和双盲匿名都符合 Management Science 要求"
 ---
 
 # Pre-Submission Preflight (mgsci-submission)

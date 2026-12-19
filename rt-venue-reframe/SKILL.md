@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rt venue reframe for this task
   - Help me apply rt venue reframe to my current project
-name_zh: "RT VENUE Reframe 技能"
-description_zh: >-
-  RT VENUE Reframe 技能：面向Research Toolkit的学术投稿与评审技能，围绕RT VENUE Reframe 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "改投重定位"
+description_zh: "被拒或更换目标期刊时，对照原期刊与目标期刊两套资料包，给出具体的改投重定位差异清单：引言走向、贡献主张、要增删的证据、期刊文体与格式。"
 examples_zh:
-  - 使用RT VENUE Reframe 技能处理此任务
-  - 帮我将RT VENUE Reframe 技能应用到当前项目中
+  - "这篇稿子被 A 刊拒了想改投 B 刊，帮我列一份具体要改的差异清单"
+  - "帮我对照两个期刊的要求，看看改投需要重写哪些部分"
 ---
 
 # Cross-Venue Reframe (rt-venue-reframe)

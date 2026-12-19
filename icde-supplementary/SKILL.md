@@ -15,11 +15,10 @@ examples:
   - Use icde supplementary for this task
   - Help me apply icde supplementary to my current project
 name_zh: "ICDE 补充材料"
-description_zh: >-
-  ICDE 补充材料：面向ICDE的学术投稿与评审技能，围绕ICDE 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 IEEE ICDE 的 CMT 投稿准备补充材料：划分 12 页正文与补充材料的内容，打包可运行的产物（README、run_all.sh、run_small.sh、数据生成器）和扩展实验，并在单盲下让审稿人能独立评估可用性而正文不依赖补充材料。"
 examples_zh:
-  - 使用ICDE 补充材料处理此任务
-  - 帮我将ICDE 补充材料应用到当前项目中
+  - "帮我组织 ICDE 的补充材料，让审稿人能一键跑通我的实验脚本"
+  - "ICDE 正文 12 页放不下的额外基线和完整实验，该放补充材料还是 artifact 里？"
 ---
 
 # ICDE Supplementary

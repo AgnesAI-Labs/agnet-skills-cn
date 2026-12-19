@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee journal on selected areas in communications for this task
   - Help me apply ieee journal on selected areas in communications to my current project
-name_zh: "IEEE 期刊 Selected AREAS Communications"
-description_zh: >-
-  IEEE 期刊 Selected AREAS Communications：面向工程与技术期刊的学术投稿与评审技能，围绕IEEE 期刊 Selected AREAS Communications提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE JSAC 期刊匹配"
+description_zh: "判断通信与网络论文是否适合投 IEEE 通信选定领域期刊（JSAC），核心是按当前征稿专题匹配具体专刊、评估影响力和时效性门槛，并核查期刊写作风格与直接拒稿条件。"
 examples_zh:
-  - 使用IEEE 期刊 Selected AREAS Communications处理此任务
-  - 帮我将IEEE 期刊 Selected AREAS Communications应用到当前项目中
+  - "我这篇 6G 网络切片论文适合投 JSAC 当前哪个专刊？"
+  - "按 JSAC 的影响力和时效性标准评估这篇通信论文"
 ---
 
 # IEEE Journal on Selected Areas in Communications (ieee-journal-on-selected-areas-in-communications)

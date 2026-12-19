@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting attacks on historian servers for this task
   - Help me apply detecting attacks on historian servers to my current project
-name_zh: "检测攻击 Historian 服务器"
-description_zh: >-
-  检测攻击 Historian 服务器：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "工控历史数据库服务器攻击检测"
+description_zh: "用 Python 检测器监控 OSIsoft PI、Ignition、GE Proficy、Wonderware InSQL 等 OT 历史数据库服务器，识别未授权查询、数据篡改和借道历史库在 IT/OT 间横向移动的迹象。"
 examples_zh:
-  - 使用检测攻击 Historian 服务器处理此任务
-  - 帮我将检测攻击 Historian 服务器应用到当前项目中
+  - "写个 Python 检测脚本监控 PI 历史库，标记异常查询和跨 IT/OT 的横向访问"
+  - "怀疑有人改过历史数据库里的工艺数据，帮我做数据完整性校验和攻击排查"
 ---
 
 # Detecting Attacks on Historian Servers

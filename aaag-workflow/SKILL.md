@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aaag workflow for this task
   - Help me apply aaag workflow to my current project
-name_zh: "AAAG 工作流程"
-description_zh: >-
-  AAAG 工作流程：面向Annals of the American Association of Geographers的学术投稿与评审技能，围绕AAAG 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国地理学家协会会刊投稿流程"
+description_zh: "《美国地理学家协会会刊》投稿的入口路由技能：根据稿件所处阶段（选题、写作、投稿、修回）和目标领域（方法、人文、自然与社会、自然地理或综合方向）引导到对应的子技能。适合刚开始准备或中途不确定下一步时使用。"
 examples_zh:
-  - 使用AAAG 工作流程处理此任务
-  - 帮我将AAAG 工作流程应用到当前项目中
+  - "我准备投 Annals，现在在写引言阶段，该用哪些流程？"
+  - "稿件刚收到大修意见，按 Annals 的工作流接下来该做什么？"
 ---
 
 # Annals of the AAG Workflow Router (aaag-workflow)

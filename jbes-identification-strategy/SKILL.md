@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbes identification strategy for this task
   - Help me apply jbes identification strategy to my current project
-name_zh: "JBES 识别策略"
-description_zh: >-
-  JBES 识别策略：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》识别策略"
+description_zh: "压力测试《商业与经济统计杂志》（JBES）新估计量、检验或算法的方法有效性：假设与正则条件、渐近理论以及蒙特卡洛设计，确保方法在何处成立、何处失效都有说明。"
 examples_zh:
-  - 使用JBES 识别策略处理此任务
-  - 帮我将JBES 识别策略应用到当前项目中
+  - "我的 JBES 新估计量还没写清正则条件和渐近分布，帮我补全理论验证"
+  - "帮我设计蒙特卡洛模拟，检验这个 JBES 方法在什么条件下会失效"
 ---
 
 # Method Validity & Asymptotics (jbes-identification-strategy)

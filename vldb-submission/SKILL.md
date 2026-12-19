@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vldb submission for this task
   - Help me apply vldb submission to my current project
-name_zh: "VLDB 投稿"
-description_zh: >-
-  VLDB 投稿：面向VLDB的学术投稿与评审技能，围绕VLDB 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "VLDB 投稿检查"
+description_zh: "在 PVLDB 月度截稿前审计投稿：每月 25 日的强制摘要、CMT 投稿窗口、月初太平洋时间下午 5 点的截稿、类别和页数预算选择、单盲封面页要求、每月与每年作者数量上限，以及 VLDB 特有的桌拒风险。"
 examples_zh:
-  - 使用VLDB 投稿处理此任务
-  - 帮我将VLDB 投稿应用到当前项目中
+  - "PVLDB 截稿前帮我核对 25 日摘要、CMT 窗口和太平洋时间截止点"
+  - "VLDB 对作者每年和每月的投稿数量有什么限制，该怎么选类别和页数？"
 ---
 
 # VLDB Submission

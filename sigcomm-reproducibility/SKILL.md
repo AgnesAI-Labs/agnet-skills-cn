@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigcomm reproducibility for this task
   - Help me apply sigcomm reproducibility to my current project
-name_zh: "Sigcomm 可复现性"
-description_zh: >-
-  Sigcomm 可复现性：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 可复现性"
+description_zh: "强化 ACM SIGCOMM 论文的可复现证据，整理拓扑与测试床台账、流量负载与轨迹来源、配置版本锁定、尾部百分位的重复次数和方差，并保证论文声明与支撑产物一致。"
 examples_zh:
-  - 使用Sigcomm 可复现性处理此任务
-  - 帮我将Sigcomm 可复现性应用到当前项目中
+  - "帮我整理 SIGCOMM 论文的拓扑台账和轨迹来源"
+  - "审稿人问重复试验次数和方差，按 SIGCOMM 标准该怎么报告"
 ---
 
 # SIGCOMM Reproducibility

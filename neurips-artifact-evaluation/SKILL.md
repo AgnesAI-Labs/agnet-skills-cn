@@ -15,12 +15,11 @@ tags:
 examples:
   - Use neurips artifact evaluation for this task
   - Help me apply neurips artifact evaluation to my current project
-name_zh: "NeurIPS 制品评估"
-description_zh: >-
-  NeurIPS 制品评估：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NeurIPS 产物评估"
+description_zh: "为 NeurIPS 论文打包代码、数据、模型、演示或基准等研究产物，服务于匿名评审、可复现性评估和后续公开发布。覆盖不同贡献类型的产物取舍（方法代码、数据集元数据与许可、模型权重与提示词、理论证明脚本）、匿名打包规范和 MLRC 式的产物审查要求。"
 examples_zh:
-  - 使用NeurIPS 制品评估处理此任务
-  - 帮我将NeurIPS 制品评估应用到当前项目中
+  - "帮我按 NeurIPS 的匿名要求整理代码和数据 ZIP"
+  - "贡献是数据集，NeurIPS 的产物包该放哪些元数据和许可说明？"
 ---
 
 # NeurIPS Artifact Evaluation

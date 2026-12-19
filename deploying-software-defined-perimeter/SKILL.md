@@ -15,12 +15,11 @@ tags:
 examples:
   - Use deploying software defined perimeter for this task
   - Help me apply deploying software defined perimeter to my current project
-name_zh: "部署软件 Defined Perimeter"
-description_zh: >-
-  部署软件 Defined Perimeter：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "软件定义边界 SDP 部署"
+description_zh: "按 CSA v2.0 规范部署软件定义边界，配置单包授权（SPA）、双向 TLS 以及 SDP 控制器和网关组件，实现对未认证扫描不可见的零信任网络访问。"
 examples_zh:
-  - 使用部署软件 Defined Perimeter处理此任务
-  - 帮我将部署软件 Defined Perimeter应用到当前项目中
+  - "按 CSA SDP 2.0 规范帮我部署控制器和网关，启用单包授权隐藏内部服务"
+  - "用 SDP 和 mTLS 对内部管理后台做零信任加固，让未认证扫描看不到端口"
 ---
 
 # Deploying Software-Defined Perimeter

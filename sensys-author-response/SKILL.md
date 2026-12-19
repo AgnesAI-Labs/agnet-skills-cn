@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sensys author response for this task
   - Help me apply sensys author response to my current project
-name_zh: "Sensys 作者回复"
-description_zh: >-
-  Sensys 作者回复：面向SenSys的学术投稿与评审技能，围绕Sensys 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 审稿回复"
+description_zh: "撰写 SenSys 修改重投所需的审稿回复信，把评审意见视为必改清单，逐条对应到具体修改和能解决问题的新的测量数据，并满足 CFP 的匿名与格式要求。"
 examples_zh:
-  - 使用Sensys 作者回复处理此任务
-  - 帮我将Sensys 作者回复应用到当前项目中
+  - "SenSys 被拒后修改重投，帮我写 Response to Reviewers"
+  - "按 SenSys 要求把审稿人的阻塞意见逐条对应到修改和新的能耗测量"
 ---
 
 # SenSys Author Response

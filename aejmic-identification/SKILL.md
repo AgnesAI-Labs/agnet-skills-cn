@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aejmic identification for this task
   - Help me apply aejmic identification to my current project
-name_zh: "Aejmic 识别"
-description_zh: >-
-  Aejmic 识别：面向AEJ Microeconomics的学术投稿与评审技能，围绕Aejmic 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学因果识别"
+description_zh: "检验 AEJ: Micro 稿件中让结果成立的关键是什么：纯理论分支关注哪些假设在起作用及机制的稳健性，结构实证与实验分支则检验参数识别、处理效应估计量等数据到对象的映射。"
 examples_zh:
-  - 使用Aejmic 识别处理此任务
-  - 帮我将Aejmic 识别应用到当前项目中
+  - "审稿人问我的定理是不是某个假设下的刀锋结果，该怎么检验？"
+  - "我的实验估计量没交代清楚，AEJ Micro 会怎么要求？"
 ---
 
 # Identification & What Makes the Result Tight (aejmic-identification)

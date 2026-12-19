@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing email sandboxing with proofpoint for this task
   - Help me apply implementing email sandboxing with proofpoint to my current project
-name_zh: "实施邮件 Sandboxing Proofpoint"
-description_zh: >-
-  实施邮件 Sandboxing Proofpoint：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Proofpoint 邮件沙箱"
+description_zh: "利用 Proofpoint Targeted Attack Protection（TAP）在隔离环境中引爆可疑附件和 URL，通过多阶段沙箱分析检测零日恶意软件和规避式钓鱼载荷，并给出威胁评分与投递处置建议。"
 examples_zh:
-  - 使用实施邮件 Sandboxing Proofpoint处理此任务
-  - 帮我将实施邮件 Sandboxing Proofpoint应用到当前项目中
+  - "配置 Proofpoint TAP 对可疑附件做沙箱引爆，并说明误报时怎么放行"
+  - "分析这封绕过网关的邮件，看 Proofpoint 沙箱为什么没拦下它的附件"
 ---
 # Implementing Email Sandboxing with Proofpoint
 

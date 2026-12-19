@@ -16,12 +16,11 @@ tags:
 examples:
   - Use earth system science data for this task
   - Help me apply earth system science data to my current project
-name_zh: "EARTH 系统科学数据"
-description_zh: >-
-  EARTH 系统科学数据：面向农业与环境期刊的学术投稿与评审技能，围绕EARTH 系统科学数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ESSD 数据期刊匹配"
+description_zh: "判断地球系统数据集是否适合投 Earth System Science Data（ESSD）：强调数据论文定位、带 DOI 的开放存储、质量控制和可复用文档、Copernicus 格式规范，并给出投稿前核对与拒稿风险提示。"
 examples_zh:
-  - 使用EARTH 系统科学数据处理此任务
-  - 帮我将EARTH 系统科学数据应用到当前项目中
+  - "我有一个带质量控制的全球土壤湿度数据集，适合写成 ESSD 数据论文吗？"
+  - "按 Earth System Science Data 的要求检查这篇数据论文：开放存储 DOI 和复用说明是否齐全？"
 ---
 
 # Earth System Science Data (earth-system-science-data)

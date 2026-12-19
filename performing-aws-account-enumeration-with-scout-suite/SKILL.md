@@ -17,12 +17,11 @@ tags:
 examples:
   - Use performing aws account enumeration with scout suite for this task
   - Help me apply performing aws account enumeration with scout suite to my current project
-name_zh: "执行 AWS 账户枚举 SCOUT SUITE"
-description_zh: >-
-  执行 AWS 账户枚举 SCOUT SUITE：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "ScoutSuite AWS 账号资源枚举"
+description_zh: "用无代理开源工具 ScoutSuite（scout CLI）以只读 IAM 凭据枚举 AWS 账号各服务资源，识别错误配置并生成交互式 HTML 安全报告，适用于云安全审计和合规审查。"
 examples_zh:
-  - 使用执行 AWS 账户枚举 SCOUT SUITE处理此任务
-  - 帮我将执行 AWS 账户枚举 SCOUT SUITE应用到当前项目中
+  - "用只读凭据跑 ScoutSuite 枚举我们 AWS 账号并生成 HTML 安全报告"
+  - "分析 ScoutSuite 的扫描结果，列出 AWS 账号里最严重的高风险配置项"
 ---
 
 # Performing AWS Account Enumeration with ScoutSuite

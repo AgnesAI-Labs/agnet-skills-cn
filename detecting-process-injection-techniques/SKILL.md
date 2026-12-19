@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting process injection techniques for this task
   - Help me apply detecting process injection techniques to my current project
-name_zh: "检测流程注入技术"
-description_zh: >-
-  检测流程注入技术：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "进程注入检测与内存取证"
+description_zh: "检测并分析经典 DLL 注入、进程镂空、APC 注入、线程劫持和反射式加载等恶意软件进程注入手法，借助内存取证、API 监控和行为分析发现注入痕迹。"
 examples_zh:
-  - 使用检测流程注入技术处理此任务
-  - 帮我将检测流程注入技术应用到当前项目中
+  - "分析这份内存镜像，找出是否存在被注入代码的进程"
+  - "监控 API 调用，识别远程线程创建和 APC 注入行为"
 ---
 
 # Detecting Process Injection Techniques

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jibs contribution framing for this task
   - Help me apply jibs contribution framing to my current project
-name_zh: "JIBS 贡献定位"
-description_zh: >-
-  JIBS 贡献定位：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JIBS 国际商务研究杂志贡献凝练"
+description_zh: "把研究成果转化为对国际商务理论的明确贡献：说明该领域关于跨境活动学到了什么、为何不是增量，以及对 IB 理论、实践和《国际商务研究杂志》（JIBS）重视的社会影响有何意义。"
 examples_zh:
-  - 使用JIBS 贡献定位处理此任务
-  - 帮我将JIBS 贡献定位应用到当前项目中
+  - "审稿人说我的贡献是增量的，帮我重写引言和讨论里的理论贡献句"
+  - "我的发现很稳健，但“对 IB 理论意味着什么”没写出来，帮我凝练"
 ---
 
 # Framing the IB Theoretical Contribution (jibs-contribution-framing)

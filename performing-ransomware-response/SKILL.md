@@ -14,12 +14,11 @@ tags:
 examples:
   - Use performing ransomware response for this task
   - Help me apply performing ransomware response to my current project
-name_zh: "执行勒索软件响应"
-description_zh: >-
-  执行勒索软件响应：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件事件响应"
+description_zh: "执行从检测、遏制、取证分析、解密评估、恢复到事后加固的勒索软件响应流程，涵盖赎金谈判决策、备份完整性验证和监管通报要求。"
 examples_zh:
-  - 使用执行勒索软件响应处理此任务
-  - 帮我将执行勒索软件响应应用到当前项目中
+  - "生产环境正在被勒索软件加密，帮我按标准流程做遏制、取证和恢复决策"
+  - "发现勒索信后，怎么评估能不能用备份恢复、要不要考虑支付赎金"
 ---
 
 # Performing Ransomware Response

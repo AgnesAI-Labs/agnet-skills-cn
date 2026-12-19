@@ -15,12 +15,11 @@ tags:
 examples:
   - Use deploying active directory honeytokens for this task
   - Help me apply deploying active directory honeytokens to my current project
-name_zh: "部署活动目录蜜标"
-description_zh: >-
-  部署活动目录蜜标：欺骗技术领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Active Directory 蜜标部署"
+description_zh: "在 Active Directory 中部署蜜标，包括 AdminCount=1 的假特权账号、检测 Kerberoasting 的假 SPN、带 cpassword 陷阱的诱饵 GPO 和假 BloodHound 路径，并监控 4769、4625、4662、5136 等事件。"
 examples_zh:
-  - 使用部署活动目录蜜标处理此任务
-  - 帮我将部署活动目录蜜标应用到当前项目中
+  - "帮我在 AD 里创建假 SPN 和诱饵特权账号，并配置 4769、4662 告警来发现 Kerberoasting"
+  - "部署一个带 cpassword 的诱饵 GPO，用来抓扫描 Group Policy Preferences 的攻击者"
 ---
 
 # Deploying Active Directory Honeytokens

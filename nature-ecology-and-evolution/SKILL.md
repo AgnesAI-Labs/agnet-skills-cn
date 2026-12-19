@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature ecology and evolution for this task
   - Help me apply nature ecology and evolution to my current project
-name_zh: "自然生态与进化"
-description_zh: >-
-  自然生态与进化：面向英文学术期刊的学术投稿与评审技能，围绕自然生态与进化提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·生态与演化》期刊匹配"
+description_zh: "生态学或进化生物学稿件能否投 Nature Ecology & Evolution：强调重塑领域认识的观念突破而非增量实证，要求结论在焦点系统或类群之外同样有意义，并核对证据与初筛风险。"
 examples_zh:
-  - 使用自然生态与进化处理此任务
-  - 帮我将自然生态与进化应用到当前项目中
+  - "我这篇系统发育研究投 Nature Ecology & Evolution 够不够概念突破？"
+  - "按该刊要求检查生态学论文的意义阐述和证据强度"
 ---
 
 # Nature Ecology & Evolution (nature-ecology-and-evolution)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use deploying cloudflare access for zero trust for this task
   - Help me apply deploying cloudflare access for zero trust to my current project
-name_zh: "部署 Cloudflare 访问零信任"
-description_zh: >-
-  部署 Cloudflare 访问零信任：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cloudflare Access 零信任部署"
+description_zh: "部署 Cloudflare Access 与 Cloudflare Tunnel，为自托管应用提供零信任访问，配置身份感知策略、设备态势检查和 WARP 客户端注册，替代传统 VPN 并安全开放内部应用给承包商。"
 examples_zh:
-  - 使用部署 Cloudflare 访问零信任处理此任务
-  - 帮我将部署 Cloudflare 访问零信任应用到当前项目中
+  - "用 Cloudflare Tunnel 把内网自托管应用暴露出去，并用 Access 限制只有指定员工能访问"
+  - "帮我在 Cloudflare 上配置 Access 策略和 WARP 设备注册，替代公司的远程 VPN"
 ---
 
 # Deploying Cloudflare Access for Zero Trust

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jama statistics for this task
   - Help me apply jama statistics to my current project
-name_zh: "JAMA 统计"
-description_zh: >-
-  JAMA 统计：面向JAMA的学术投稿与评审技能，围绕JAMA 统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 统计审查"
+description_zh: "为通过 JAMA 专门统计审稿做准备或自查分析与报告，强制要求报告效应量及 95% 置信区间、多重比较控制和预注册一致性；不负责选择研究设计或写文字。"
 examples_zh:
-  - 使用JAMA 统计处理此任务
-  - 帮我将JAMA 统计应用到当前项目中
+  - "我的 JAMA 稿件只报了 p 值，帮我补上效应量和 95% 置信区间"
+  - "帮我按 JAMA 统计审稿标准检查多重比较和预注册方案是否一致"
 ---
 
 # Statistics & Statistical Review (jama-statistics)

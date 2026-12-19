@@ -15,12 +15,11 @@ tags:
 examples:
   - Use studies of financial economics for this task
   - Help me apply studies of financial economics to my current project
-name_zh: "研究金融经济"
-description_zh: >-
-  研究金融经济：面向中文社会科学期刊的学术投稿与评审技能，围绕研究金融经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融经济学研究期刊匹配"
+description_zh: "评估金融或经济稿件是否适合投《金融经济学研究》：覆盖资产定价、公司金融、金融风险与金融制度等方向，说明该刊不收版面费、双向匿名评审及体例要求，并评估问题明确性、识别策略和直接拒稿风险。"
 examples_zh:
-  - 使用研究金融经济处理此任务
-  - 帮我将研究金融经济应用到当前项目中
+  - "这篇关于金融风险传染的中文论文适合投《金融经济学研究》吗"
+  - "帮我按《金融经济学研究》的选题偏好和匿名评审要求核对投稿准备"
 ---
 
 # 《金融经济学研究》投稿（studies-of-financial-economics）

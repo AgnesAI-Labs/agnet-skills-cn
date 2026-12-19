@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing aws privilege escalation assessment for this task
   - Help me apply performing aws privilege escalation assessment to my current project
-name_zh: "执行 AWS 权限提升评估"
-description_zh: >-
-  执行 AWS 权限提升评估：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS IAM 权限提升评估"
+description_zh: "在 AWS 环境中用 Pacu、CloudFox、Principal Mapper 和手工 IAM 策略分析识别可被利用的权限提升路径，检查 IAM 策略是否符合最小权限、评估泄露凭据的影响范围以及跨账号信任风险。"
 examples_zh:
-  - 使用执行 AWS 权限提升评估处理此任务
-  - 帮我将执行 AWS 权限提升评估应用到当前项目中
+  - "用 Pacu 和 CloudFox 评估我们 AWS 账号里普通 IAM 用户能否提权到管理员"
+  - "用 PMapper 分析 IAM 角色和跨账号信任里的权限提升路径"
 ---
 
 # Performing AWS Privilege Escalation Assessment

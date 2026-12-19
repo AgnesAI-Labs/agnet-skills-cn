@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eacl workflow for this task
   - Help me apply eacl workflow to my current project
-name_zh: "EACL 工作流程"
-description_zh: >-
-  EACL 工作流程：面向EACL的学术投稿与评审技能，围绕EACL 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EACL 项目流程"
+description_zh: "管理 EACL 投稿的项目时间线：从唯一可行的 ARR 截稿倒排计划、审稿回复窗口、向 EACL commitment 的决定到通知和 ACL Anthology 最终版，并规划若押错会议后的改投路径。"
 examples_zh:
-  - 使用EACL 工作流程处理此任务
-  - 帮我将EACL 工作流程应用到当前项目中
+  - "帮我从 EACL 的 ARR 截稿日倒排一份投稿时间表，包含实验冻结和 rebuttal 窗口"
+  - "离 EACL 截稿只剩两个月，按项目流程我该先做什么、哪些还能往后放？"
 ---
 
 # EACL Workflow

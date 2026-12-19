@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of business and economic statistics for this task
   - Help me apply journal of business and economic statistics to my current project
-name_zh: "期刊商业经济统计"
-description_zh: >-
-  期刊商业经济统计：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊商业经济统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》期刊匹配"
+description_zh: "处统计与计量交叉地带的稿件可以用这个技能评估与《商业与经济统计杂志》（JBES，美国统计学会主办）的匹配度：该刊涵盖时间序列与预测、微观计量及面向经济商业数据的统计方法，要求方法严谨与经济相关性兼得，方法论文和严肃应用均收。"
 examples_zh:
-  - 使用期刊商业经济统计处理此任务
-  - 帮我将期刊商业经济统计应用到当前项目中
+  - "我的时间序列预测方法论文该投 JBES 还是计量专业刊？帮我评估期刊匹配"
+  - "帮我把这篇面向面板数据的统计方法论文按 Journal of Business and Economic Statistics 的双重标准打磨"
 ---
 
 # Journal of Business and Economic Statistics (journal-of-business-and-economic-statistics)

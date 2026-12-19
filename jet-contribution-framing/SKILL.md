@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jet contribution framing for this task
   - Help me apply jet contribution framing to my current project
-name_zh: "JET 贡献定位"
-description_zh: >-
-  JET 贡献定位：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志贡献凝练"
+description_zh: "《经济理论杂志》论文要让人一眼看出理论推进：以定理开头，说清结果对相关理论的意义，并把论断严格限定在证明所及的范围，不夸大。"
 examples_zh:
-  - 使用JET 贡献定位处理此任务
-  - 帮我将JET 贡献定位应用到当前项目中
+  - "帮我把 JET 论文的摘要和引言改成定理先行、贡献明确"
+  - "审稿人说我的贡献表述超出了证明，帮我重新校准主张"
 ---
 
 # Contribution Framing (jet-contribution-framing)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use european symposium on research in computer security for this task
   - Help me apply european symposium on research in computer security to my current project
-name_zh: "欧洲研讨会研究计算机安全"
-description_zh: >-
-  欧洲研讨会研究计算机安全：面向计算机科学会议的学术投稿与评审技能，围绕欧洲研讨会研究计算机安全提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ESORICS 会议匹配"
+description_zh: "面向欧洲计算机安全研究会议 ESORICS 评估安全稿件契合度，覆盖隐私、系统安全、密码学与应用安全，检查贡献定位、证据标准、投稿周期和初筛拒稿风险。"
 examples_zh:
-  - 使用欧洲研讨会研究计算机安全处理此任务
-  - 帮我将欧洲研讨会研究计算机安全应用到当前项目中
+  - "这篇系统安全论文投 ESORICS 合适吗？"
+  - "按 ESORICS 的审稿偏好帮我检查一下这篇隐私保护稿件"
 ---
 
 # European Symposium on Research in Computer Security (ESORICS)

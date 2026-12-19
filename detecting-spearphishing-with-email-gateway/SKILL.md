@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting spearphishing with email gateway for this task
   - Help me apply detecting spearphishing with email gateway to my current project
-name_zh: "检测鱼叉钓鱼邮件网关"
-description_zh: >-
-  检测鱼叉钓鱼邮件网关：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "邮件网关鱼叉钓鱼检测"
+description_zh: "在 Microsoft Defender for Office 365、Proofpoint、Mimecast 或 Barracuda 等邮件安全网关上配置冒充防护、URL 重写、附件沙箱和自定义检测规则，识别并拦截经过定制包装、绕过通用垃圾过滤的鱼叉钓鱼邮件。"
 examples_zh:
-  - 使用检测鱼叉钓鱼邮件网关处理此任务
-  - 帮我将检测鱼叉钓鱼邮件网关应用到当前项目中
+  - "在 Mimecast 上配置冒充防护规则，拦截冒充高管的鱼叉钓鱼邮件"
+  - "调查这批针对财务部门的定向钓鱼邮件，分析发件伪装和附件沙箱结果"
 ---
 # Detecting Spearphishing with Email Gateway
 

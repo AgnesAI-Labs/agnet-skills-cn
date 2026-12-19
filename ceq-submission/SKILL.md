@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ceq submission for this task
   - Help me apply ceq submission to my current project
-name_zh: "CEQ 投稿"
-description_zh: >-
-  CEQ 投稿：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊投稿检查"
+description_zh: "投稿《经济学(季刊)》前的预检：核对在线系统（oaj.pku.edu.cn / ccj.pku.edu.cn）、页内夹注的作者-年份引用、中文摘要不超过 200 字与英文不超过 100 词、三个关键词和三个 JEL 代码、一万五千词上限、可复现性和双盲匿名。"
 examples_zh:
-  - 使用CEQ 投稿处理此任务
-  - 帮我将CEQ 投稿应用到当前项目中
+  - "明天要投《经济学(季刊)》，帮我按投稿须知逐项核对字数、摘要和 JEL 代码"
+  - "我的稿子用了脚注引用，按 CEQ 要求该怎么改成页内夹注？"
 ---
 
 # 投稿前 preflight（ceq-submission）

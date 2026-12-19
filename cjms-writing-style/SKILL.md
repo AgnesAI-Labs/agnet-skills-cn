@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cjms writing style for this task
   - Help me apply cjms writing style to my current project
-name_zh: "CJMS 写作风格"
-description_zh: >-
-  CJMS 写作风格：面向Chinese Journal of Management Science的学术投稿与评审技能，围绕CJMS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国管理科学写作规范"
+description_zh: "校对《中国管理科学》稿件的体例与行文：官方规定的章节顺序、100–200 字自明摘要、3 个以上关键词、中图分类号、三段式结语、顺序编码制参考文献和中英文摘要块，并统一术语和动词化表达。"
 examples_zh:
-  - 使用CJMS 写作风格处理此任务
-  - 帮我将CJMS 写作风格应用到当前项目中
+  - "帮我按中国管理科学规定的结构检查这篇稿件的章节顺序和英文摘要块"
+  - "我的摘要空转又超字数，帮我压到 100–200 字并重写结语三段式"
 ---
 
 # 体例与写作风格（cjms-writing-style）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectheory data analysis for this task
   - Help me apply ectheory data analysis to my current project
-name_zh: "Ectheory 数据分析"
-description_zh: >-
-  Ectheory 数据分析：面向Econometric Theory的学术投稿与评审技能，围绕Ectheory 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论数据分析"
+description_zh: "为 Econometric Theory 理论论文设计蒙特卡洛和数值示例：用模拟展示有限样本行为如何跟随渐近结果，并让示例经验应用服务于理论而非反客为主。"
 examples_zh:
-  - 使用Ectheory 数据分析处理此任务
-  - 帮我将Ectheory 数据分析应用到当前项目中
+  - "我的 Econometric Theory 定理证完了，帮我设计展示有限样本逼近效果的蒙特卡洛模拟"
+  - "审稿人会问渐近近似在实际样本量下准不准，帮我规划模拟方案和示例应用"
 ---
 
 # Numerical Illustration & Monte Carlo (ectheory-data-analysis)

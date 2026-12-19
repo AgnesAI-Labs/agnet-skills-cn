@@ -16,12 +16,11 @@ tags:
 examples:
   - Use ylj student editor review for this task
   - Help me apply ylj student editor review to my current project
-name_zh: "YLJ 学生编辑评审"
-description_zh: >-
-  YLJ 学生编辑评审：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ 学生编辑评审提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志学生编辑评审"
+description_zh: "解释《耶鲁法律杂志》完全由耶鲁法学院学生编辑、非同行评审的评审模式：Articles & Essays 委员会的匿名阅读、学生作者的 Note 开发流程以及来源核查如何进行。"
 examples_zh:
-  - 使用YLJ 学生编辑评审处理此任务
-  - 帮我将YLJ 学生编辑评审应用到当前项目中
+  - "耶鲁法律杂志的学生编辑是怎么匿名评审文章的？让我知道该准备到什么程度"
+  - "我是耶鲁法学院学生想写一篇 Note，帮我理一下 Notes Development 流程"
 ---
 
 # Student-Editor Review (ylj-student-editor-review)

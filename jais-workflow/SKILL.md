@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jais workflow for this task
   - Help me apply jais workflow to my current project
-name_zh: "JAIS 工作流程"
-description_zh: >-
-  JAIS 工作流程：面向Journal of the Association for Information Systems的学术投稿与评审技能，围绕JAIS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAIS 项目流程"
+description_zh: "作为《信息系统协会会刊》（JAIS）稿件的路由技能，先帮作者确认稿件属于七类栏目中的哪一类，再决定下一步该调用哪个 jais 专项技能以及从选题到审稿回复的顺序。"
 examples_zh:
-  - 使用JAIS 工作流程处理此任务
-  - 帮我将JAIS 工作流程应用到当前项目中
+  - "我准备投 JAIS，但说不清属于哪类栏目，帮我判断后再安排后续流程"
+  - "我的 JAIS 稿件做到一半了，帮我看看现在该用哪个 jais 子技能"
 ---
 
 # JAIS Workflow Router (jais-workflow)

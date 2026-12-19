@@ -16,11 +16,10 @@ examples:
   - Use icde topic selection for this task
   - Help me apply icde topic selection to my current project
 name_zh: "ICDE 选题定位"
-description_zh: >-
-  ICDE 选题定位：面向ICDE的学术投稿与评审技能，围绕ICDE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "从 ICDE 的视角判断项目是否合适：在 SIGMOD 的季度轮次、PVLDB 的月度截止与 ICDE 的两轮之间做选择，区分研究赛道与工业赛道，用数据管理原语检验贡献，并与 TKDE、EDBT 或系统会议比较。"
 examples_zh:
-  - 使用ICDE 选题定位处理此任务
-  - 帮我将ICDE 选题定位应用到当前项目中
+  - "我的数据管理系统论文该投 ICDE、SIGMOD 还是 PVLDB？"
+  - "我的工作偏工程落地，ICDE 的研究赛道和工业赛道哪个更合适？"
 ---
 
 # ICDE Topic Selection

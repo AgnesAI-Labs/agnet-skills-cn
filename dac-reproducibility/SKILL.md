@@ -15,11 +15,10 @@ examples:
   - Use dac reproducibility for this task
   - Help me apply dac reproducibility to my current project
 name_zh: "DAC 可复现性"
-description_zh: >-
-  DAC 可复现性：面向DAC的学术投稿与评审技能，围绕DAC 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "建立 DAC Research Manuscript 的可复现性依据：固定 EDA 基准套件及版本、披露开源流程来源（OpenROAD、ABC、Yosys）、明确 PDK/库和工具版本，报告随机及 ML 流程的种子与方差，并规划先匿名后公开的仓库路径。DAC 无正式 artifact 徽章评审，可复现性决定 QoR 数字是否可信。"
 examples_zh:
-  - 使用DAC 可复现性处理此任务
-  - 帮我将DAC 可复现性应用到当前项目中
+  - "帮我为 DAC 论文补上基准套件版本、OpenROAD 流程和工具版本的披露"
+  - "我的 ML 布线实验有随机性，DAC 审稿人要看种子和方差该怎么报告？"
 ---
 
 # DAC Reproducibility

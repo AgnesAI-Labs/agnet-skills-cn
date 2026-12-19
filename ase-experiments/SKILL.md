@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ase experiments for this task
   - Help me apply ase experiments to my current project
-name_zh: "ASE 实验"
-description_zh: >-
-  ASE 实验：面向ASE的学术投稿与评审技能，围绕ASE 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASE 实验设计"
+description_zh: "设计或审查 ASE 论文的评估：用真实对象系统、能公平运行的工具基线、与任务匹配的有效性指标、隔离学习组件的消融、正确性判定与预言机验证，以及挖掘类工作的来源追溯和 LLM 污染意识。"
 examples_zh:
-  - 使用ASE 实验处理此任务
-  - 帮我将ASE 实验应用到当前项目中
+  - "审稿人质疑我的 ASE 工具只跟不可运行的基线比，帮我重设计公平的对照实验"
+  - "我的代码修复工具有验证检查，ASE 的消融实验该怎么设计才算充分？"
 ---
 
 # ASE Experiments

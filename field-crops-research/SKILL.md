@@ -15,12 +15,11 @@ tags:
 examples:
   - Use field crops research for this task
   - Help me apply field crops research to my current project
-name_zh: "FIELD CROPS 研究"
-description_zh: >-
-  FIELD CROPS 研究：面向农业与环境期刊的学术投稿与评审技能，围绕FIELD CROPS 研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究期刊匹配"
+description_zh: "瞄准 Elsevier 的 Field Crops Research 时，先确认农学或作物生理学稿件是否契合该刊：涵盖田间尺度多点多年重复、数据报告、写作体例和投稿核查，并列出常见编辑拒稿情形。"
 examples_zh:
-  - 使用FIELD CROPS 研究处理此任务
-  - 帮我将FIELD CROPS 研究应用到当前项目中
+  - "判断我的田间作物试验适不适合投 Field Crops Research"
+  - "对照 Field Crops Research 的偏好检查论文的创新点和证据强度"
 ---
 
 # Field Crops Research (field-crops-research)

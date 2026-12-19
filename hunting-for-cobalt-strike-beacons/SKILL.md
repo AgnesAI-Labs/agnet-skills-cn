@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for cobalt strike beacons for this task
   - Help me apply hunting for cobalt strike beacons to my current project
-name_zh: "排查 Cobalt Strike Beacons"
-description_zh: >-
-  排查 Cobalt Strike Beacons：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cobalt Strike Beacon 流量狩猎"
+description_zh: "通过默认 TLS 证书序列号 8BB00EE、JA3/JA3S/JARM 指纹、HTTP 可塑 C2 配置特征匹配与心跳抖动间隔分析检测 Cobalt Strike Beacon，结合 Zeek 日志、Suricata 规则和 Python PCAP 分析构建检测。"
 examples_zh:
-  - 使用排查 Cobalt Strike Beacons处理此任务
-  - 帮我将排查 Cobalt Strike Beacons应用到当前项目中
+  - "分析这份 PCAP，用 JA3/JA3S 和默认证书序列号找 Cobalt Strike beacon 回连"
+  - "用 Zeek 日志加 Suricata 规则搭一套 Cobalt Strike 检测，覆盖 malleable C2 配置特征"
 ---
 
 # Hunting for Cobalt Strike Beacons

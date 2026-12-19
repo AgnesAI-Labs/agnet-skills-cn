@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing cloud dlp for data protection for this task
   - Help me apply implementing cloud dlp for data protection to my current project
-name_zh: "实施云 DLP 数据防护"
-description_zh: >-
-  实施云 DLP 数据防护：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云数据防泄漏"
+description_zh: "用 Amazon Macie、Google Cloud DLP API、Microsoft Purview 和 Nightfall AI 在云存储与数据库中分类、脱敏 PII、PHI 等敏感数据，支撑 GDPR、HIPAA、PCI DSS 数据发现与 CI/CD 扫描，不覆盖终端或邮件侧。"
 examples_zh:
-  - 使用实施云 DLP 数据防护处理此任务
-  - 帮我将实施云 DLP 数据防护应用到当前项目中
+  - "用 Amazon Macie 扫描 S3 桶里未保护的 PII 并自动分类打标签"
+  - "在 CI/CD 里加一层 Google Cloud DLP 检查，拦住带身份证号的文件上传"
 ---
 
 # Implementing Cloud DLP for Data Protection

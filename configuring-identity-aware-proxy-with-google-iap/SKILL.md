@@ -17,12 +17,11 @@ tags:
 examples:
   - Use configuring identity aware proxy with google iap for this task
   - Help me apply configuring identity aware proxy with google iap to my current project
-name_zh: "配置身份 AWARE 代理 Google IAP"
-description_zh: >-
-  配置身份 AWARE 代理 Google IAP：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Google IAP 身份感知代理配置"
+description_zh: "通过 gcloud 配置 Google Cloud Identity-Aware Proxy，为 Compute Engine、App Engine、Cloud Run 和 GKE 强制逐请求身份验证，涵盖 IAM 绑定、访问级别、会话重认证及服务账号访问。"
 examples_zh:
-  - 使用配置身份 AWARE 代理 Google IAP处理此任务
-  - 帮我将配置身份 AWARE 代理 Google IAP应用到当前项目中
+  - "帮我在 GKE 和 Cloud Run 服务上启用 Google IAP，并配好 IAM 访问绑定"
+  - "想用 IAP 替代 VPN 访问内部工具，帮我配置基于设备态势和地理位置的访问级别"
 ---
 
 # Configuring Identity-Aware Proxy with Google IAP

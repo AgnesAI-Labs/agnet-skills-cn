@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sosp camera ready for this task
   - Help me apply sosp camera ready to my current project
-name_zh: "SOSP 终稿准备"
-description_zh: >-
-  SOSP 终稿准备：面向SOSP的学术投稿与评审技能，围绕SOSP 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 最终版准备"
+description_zh: "准备 SOSP 录用后的最终版：与指派 shepherd 协作到截止日，从投稿 12 页扩展到终稿 13 页（经 shepherd 同意可加 1 页），安全解除匿名、补上 artifact 徽章并满足 ACM 论文集要求。"
 examples_zh:
-  - 使用SOSP 终稿准备处理此任务
-  - 帮我将SOSP 终稿准备应用到当前项目中
+  - "SOSP 录用了，帮我按相机稿要求扩到 13 页并解除匿名"
+  - "帮我整理 SOSP camera-ready 要补的徽章、shepherd 修改和 ACM 格式"
 ---
 
 # SOSP Camera-Ready

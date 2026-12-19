@@ -14,12 +14,11 @@ tags:
 examples:
   - Use colt submission for this task
   - Help me apply colt submission to my current project
-name_zh: "COLT 投稿"
-description_zh: >-
-  COLT 投稿：面向COLT的学术投稿与评审技能，围绕COLT 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLT 投稿检查"
+description_zh: "审计 COLT 投稿的 CMT 就绪度：12 页 PMLR 格式正文、单 PDF 含不限页数附录、双匿名格式、禁止与期刊和会议论文集并投的规则，以及 AoE 截止前最后一周的有序检查。"
 examples_zh:
-  - 使用COLT 投稿处理此任务
-  - 帮我将COLT 投稿应用到当前项目中
+  - "帮我按 COLT 2027 CFP 检查投稿 PDF 的 12 页正文和匿名格式"
+  - "帮我列一份 COLT 截止前最后一周的检查清单，包含并投规则和 CMT 上传"
 ---
 
 # COLT Submission

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prai submission for this task
   - Help me apply prai submission to my current project
-name_zh: "PRAI 投稿"
-description_zh: >-
-  PRAI 投稿：面向Pattern Recognition and Artificial Intelligence的学术投稿与评审技能，围绕PRAI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "模式识别与人工智能投稿检查"
+description_zh: "通过《模式识别与人工智能》（PR&AI）官方投稿系统 manu46.magtech.com.cn 的「作者中心」提交前做投稿就绪审计：核对上传前病毒检查、18000~44000 字长文体例、约 200 字中文摘要和约 200 词英文摘要的四要素、3~5 个中英文关键词、TP 中图分类号、GB/T 7714 中英文对照参考文献、重复率检测红线与栏目类型，并分诊退稿风险。"
 examples_zh:
-  - 使用PRAI 投稿处理此任务
-  - 帮我将PRAI 投稿应用到当前项目中
+  - "明天要在 manu46.magtech.com.cn 提交 PR&AI 稿件，帮我按《模式识别与人工智能》要求做投稿检查"
+  - "帮我核对这篇中文长文的摘要四要素、中图分类号和中英文参考文献格式"
 ---
 
 # 《模式识别与人工智能》投稿就绪审计

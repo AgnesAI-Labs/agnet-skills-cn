@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing http parameter pollution attack for this task
   - Help me apply performing http parameter pollution attack to my current project
-name_zh: "执行 HTTP Parameter Pollution 攻击"
-description_zh: >-
-  执行 HTTP Parameter Pollution 攻击：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "HTTP 参数污染攻击"
+description_zh: "通过注入重复的 HTTP 请求参数利用前后端对同名参数解析不一致的差异，绕过输入校验、WAF 规则和其他安全控制，适用于 Web 渗透测试与参数优先级测试。"
 examples_zh:
-  - 使用执行 HTTP Parameter Pollution 攻击处理此任务
-  - 帮我将执行 HTTP Parameter Pollution 攻击应用到当前项目中
+  - "这个接口的 WAF 拦截了注入语句，试试用 HTTP 参数污染拆分载荷绕过"
+  - "测试一下前后端对重复参数取值的差异，看能不能绕过校验"
 ---
 
 # Performing HTTP Parameter Pollution Attack

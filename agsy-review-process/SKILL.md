@@ -15,12 +15,11 @@ tags:
 examples:
   - Use agsy review process for this task
   - Help me apply agsy review process to my current project
-name_zh: "AGSY 审稿流程"
-description_zh: >-
-  AGSY 审稿流程：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统审稿流程"
+description_zh: "解读《农业系统》（Agricultural Systems）的评审机制：单盲评审、至少两位系统领域审稿人加编辑决定、对系统内容的初审筛选、Perspective 快速审稿通道，以及审稿人重点考察的内容。"
 examples_zh:
-  - 使用AGSY 审稿流程处理此任务
-  - 帮我将AGSY 审稿流程应用到当前项目中
+  - "AgSy 是单盲还是双盲？我的稿子会被初审筛选掉吗？"
+  - "我的观点文章能走 AgSy 的 Perspective 快速审稿通道吗？"
 ---
 
 # Review Process (agsy-review-process)

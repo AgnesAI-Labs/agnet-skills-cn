@@ -14,12 +14,11 @@ tags:
 examples:
   - Use recsys workflow for this task
   - Help me apply recsys workflow to my current project
-name_zh: "Recsys 工作流程"
-description_zh: >-
-  Recsys 工作流程：面向RecSys的学术投稿与评审技能，围绕Recsys 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 项目流程"
+description_zh: "为 ACM RecSys 投稿做项目排期：从选会定位、摘要与全文、匿名仓库、作者答复、录用决定到 ACM 终稿、注册与报告，按截止日期倒推时间线，并区分 Main、Reproducibility、Industry、Resource、R&P Notes 各轨道的日期差异。"
 examples_zh:
-  - 使用Recsys 工作流程处理此任务
-  - 帮我将Recsys 工作流程应用到当前项目中
+  - "帮我把 RecSys 投稿从摘要到 camera-ready 按日期倒排一个时间表"
+  - "RecSys 各轨道的截止日期不一样，我该按哪个时间线准备？"
 ---
 
 # RecSys Workflow

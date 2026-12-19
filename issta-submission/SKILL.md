@@ -14,12 +14,11 @@ tags:
 examples:
   - Use issta submission for this task
   - Help me apply issta submission to my current project
-name_zh: "ISSTA 投稿"
-description_zh: >-
-  ISSTA 投稿：面向ISSTA的学术投稿与评审技能，围绕ISSTA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISSTA 投稿检查"
+description_zh: "核查 ISSTA 在 HotCRP 上的投稿准备：不含参考文献和数据可用性声明的 18 页上限，acmsmall 及盲审、评审、匿名版式选择，必需的数据可用性章节，双盲完整性，1 月摘要与全文截止，产物意向，以及研究、经验、可复现等轨道的选择。"
 examples_zh:
-  - 使用ISSTA 投稿处理此任务
-  - 帮我将ISSTA 投稿应用到当前项目中
+  - "帮我在 HotCRP 提交前检查 ISSTA 论文的页数、盲审版式和数据可用性声明"
+  - "ISSTA 有 research、experience 和 replicability 几个轨道，我的论文该选哪个？"
 ---
 
 # ISSTA Submission

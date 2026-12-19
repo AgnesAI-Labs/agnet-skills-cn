@@ -14,12 +14,11 @@ tags:
 examples:
   - Use recsys supplementary for this task
   - Help me apply recsys supplementary to my current project
-name_zh: "Recsys 补充材料"
-description_zh: >-
-  Recsys 补充材料：面向RecSys的学术投稿与评审技能，围绕Recsys 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 补充材料"
+description_zh: "按 ACM RecSys 不设独立匿名补充文件的惯例安排支撑材料：决定哪些内容留在正文、哪些进计入页数预算的附录、哪些放进论文链接的匿名仓库，让调参网格、额外数据集和消融实验出现在审稿人真正会看的位置。适合整理附录与仓库分工时使用。"
 examples_zh:
-  - 使用Recsys 补充材料处理此任务
-  - 帮我将Recsys 补充材料应用到当前项目中
+  - "RecSys 没有单独补充文件，帮我决定调参网格和额外数据集该放附录还是仓库"
+  - "我的 RecSys 论文正文 8 页已经满了，附录和匿名仓库怎么拆分？"
 ---
 
 # RecSys Supplementary

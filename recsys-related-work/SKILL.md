@@ -15,12 +15,11 @@ tags:
 examples:
   - Use recsys related work for this task
   - Help me apply recsys related work to my current project
-name_zh: "Recsys 相关工作"
-description_zh: >-
-  Recsys 相关工作：面向RecSys的学术投稿与评审技能，围绕Recsys 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 相关工作"
+description_zh: "帮 ACM RecSys 投稿在推荐系统及其邻近领域（SIGIR、KDD、WSDM、TheWebConf、UAI）中定位相关工作：处理可复现性批评脉络、arXiv 与先前版本、并行工作以及 ACM Digital Library 的归档认定，并检查协同过滤、序列推荐、离线评估、公平性等子方向的引用覆盖。"
 examples_zh:
-  - 使用Recsys 相关工作处理此任务
-  - 帮我将Recsys 相关工作应用到当前项目中
+  - "审稿人说我的 RecSys 相关工作漏了序列推荐和离线评估，帮我补一版定位"
+  - "我的方法和一篇 arXiv 预印本很近，双盲投稿时该怎么写相关工作？"
 ---
 
 # RecSys Related Work

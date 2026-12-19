@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfe literature positioning for this task
   - Help me apply jfe literature positioning to my current project
-name_zh: "JFE 文献定位"
-description_zh: >-
-  JFE 文献定位：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志文献定位"
+description_zh: "让《金融经济学杂志》（JFE）稿件的相关文献部分不再像流水账，把边际贡献对准金融学顶三刊前沿：识别必须对话的文献脉络，并能用两句话讲清与最接近论文的区别。"
 examples_zh:
-  - 使用JFE 文献定位处理此任务
-  - 帮我将JFE 文献定位应用到当前项目中
+  - "我的文献综述只是按时间罗列，帮我改成能凸显与 JF/RFS/JFE 前沿差异的定位论证"
+  - "审稿人说我的工作已经包含在某篇顶刊论文里，我该怎么在定位上回应？"
 ---
 
 # Literature Positioning (jfe-literature-positioning)

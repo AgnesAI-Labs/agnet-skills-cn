@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rfs robustness for this task
   - Help me apply rfs robustness to my current project
-name_zh: "RFS 稳健性"
-description_zh: >-
-  RFS 稳健性：面向Review of Financial Studies的学术投稿与评审技能，围绕RFS 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RFS 金融研究评论稳健性检验"
+description_zh: "针对《金融研究评论》（RFS）稿件结果可能脆弱的问题，搭建审稿人会要求的稳健性检验组合，并落实多重检验与样本外检验纪律，应对新因子和异象主张。"
 examples_zh:
-  - 使用RFS 稳健性处理此任务
-  - 帮我将RFS 稳健性应用到当前项目中
+  - "我这篇 RFS 异象论文测了很多变量，怎么应对多重检验质疑？"
+  - "帮我给 RFS 稿件设计一套稳健性检验，看看结果会不会一换设定就没了"
 ---
 
 # Robustness & Multiple-Testing Discipline (rfs-robustness)

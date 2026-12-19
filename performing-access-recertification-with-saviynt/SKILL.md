@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing access recertification with saviynt for this task
   - Help me apply performing access recertification with saviynt to my current project
-name_zh: "执行访问 Recertification Saviynt"
-description_zh: >-
-  执行访问 Recertification Saviynt：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Saviynt 权限再认证"
+description_zh: "在 Saviynt Enterprise Identity Cloud 中配置并执行访问再认证活动，审阅用户权限、撤销过度授权，利用风险评分、使用分析和同行组分析辅助决策，满足 SOX、SOC 2 和 HIPAA 审计要求。"
 examples_zh:
-  - 使用执行访问 Recertification Saviynt处理此任务
-  - 帮我将执行访问 Recertification Saviynt应用到当前项目中
+  - "在 Saviynt EIC 里创建季度访问再认证活动并分配给各部门经理审批"
+  - "用 Saviynt 的权限风险评分排查过度授权并跟踪撤销进度"
 ---
 
 # Performing Access Recertification with Saviynt

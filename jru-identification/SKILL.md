@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jru identification for this task
   - Help me apply jru identification to my current project
-name_zh: "JRU 识别"
-description_zh: >-
-  JRU 识别：面向Journal of RISK and Uncertainty的学术投稿与评审技能，围绕JRU 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "风险与不确定性杂志识别策略"
+description_zh: "当风险或不确定性参数的识别成为《风险与不确定性杂志》（JRU）稿件瓶颈时，检验实验的激励相容、选择清单或 BDM 等诱发机制能否干净测出参数，以及结构估计、VSL、保险需求回归的识别假设。只做识别压力测试，不编造证据或引用。"
 examples_zh:
-  - 使用JRU 识别处理此任务
-  - 帮我将JRU 识别应用到当前项目中
+  - "我的风险偏好实验用选择清单，审稿人质疑不激励相容，帮我检查并修改设计"
+  - "帮我评估结构模型的变量变异是否真的识别了风险参数而不是信念"
 ---
 
 # Identification Strategy (jru-identification)

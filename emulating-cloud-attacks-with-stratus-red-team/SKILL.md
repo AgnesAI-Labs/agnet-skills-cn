@@ -18,12 +18,11 @@ tags:
 examples:
   - Use emulating cloud attacks with stratus red team for this task
   - Help me apply emulating cloud attacks with stratus red team to my current project
-name_zh: "Emulating 云攻击 Stratus 红队团队"
-description_zh: >-
-  Emulating 云攻击 Stratus 红队团队：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Stratus 云攻击模拟"
+description_zh: "安装并运行 Stratus Red Team，通过预热-触发-还原-清理生命周期执行映射到 MITRE ATT&CK 的 AWS、Azure、GCP 和 Kubernetes 攻击技术，并验证 CloudTrail、GuardDuty、Sentinel、Falco 等检测是否触发。"
 examples_zh:
-  - 使用Emulating 云攻击 Stratus 红队团队处理此任务
-  - 帮我将Emulating 云攻击 Stratus 红队团队应用到当前项目中
+  - "用 Stratus Red Team 在 AWS 上触发 IAM 提权技术，验证 GuardDuty 会不会告警"
+  - "跑一次可重复的紫队演练，生成真实攻击遥测来测试云检测覆盖"
 ---
 # Emulating Cloud Attacks with Stratus Red Team
 

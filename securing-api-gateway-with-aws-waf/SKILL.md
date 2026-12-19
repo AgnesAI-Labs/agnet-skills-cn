@@ -16,12 +16,11 @@ tags:
 examples:
   - Use securing api gateway with aws waf for this task
   - Help me apply securing api gateway with aws waf to my current project
-name_zh: "加固 API 网关 AWS WAF"
-description_zh: >-
-  加固 API 网关 AWS WAF：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS WAF 保护 API Gateway"
+description_zh: "用 AWS WAF 保护 API Gateway 端点，配置 OWASP Top 10 托管规则组、自定义限流规则、Bot Control、IP 信誉过滤和 WAF 指标监控，防范常见 Web 攻击和 API 滥用。"
 examples_zh:
-  - 使用加固 API 网关 AWS WAF处理此任务
-  - 帮我将加固 API 网关 AWS WAF应用到当前项目中
+  - "给我的 API Gateway 加上 AWS WAF 托管规则和限流，防止接口被刷"
+  - "帮我配置 WAF 速率限制规则，并开启 CloudWatch 日志监控命中情况"
 ---
 
 # Securing API Gateway with AWS WAF

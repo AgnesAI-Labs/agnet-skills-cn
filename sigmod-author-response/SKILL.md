@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmod author response for this task
   - Help me apply sigmod author response to my current project
-name_zh: "SIGMOD 作者回复"
-description_zh: >-
-  SIGMOD 作者回复：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 审稿回复"
+description_zh: "撰写 SIGMOD 在 PACMMOD 轮次中的作者反馈或大修小修后的修订信，把握轮中反馈窗口、四页篇幅限制、按审稿人逐条高亮修改、额外内容页以及须坚持到重投的匿名要求。"
 examples_zh:
-  - 使用SIGMOD 作者回复处理此任务
-  - 帮我将SIGMOD 作者回复应用到当前项目中
+  - "PACMMOD 轮次的作者反馈只有四页，帮我起草"
+  - "SIGMOD 大修意见回来，帮我写逐条修改说明并保持匿名"
 ---
 
 # SIGMOD Author Response

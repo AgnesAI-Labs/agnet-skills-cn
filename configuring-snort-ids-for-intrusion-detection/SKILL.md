@@ -16,12 +16,11 @@ tags:
 examples:
   - Use configuring snort ids for intrusion detection for this task
   - Help me apply configuring snort ids for intrusion detection to my current project
-name_zh: "配置 SNORT IDS 入侵检测"
-description_zh: >-
-  配置 SNORT IDS 入侵检测：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Snort IDS 入侵检测配置"
+description_zh: "安装、配置和调优 Snort 3，利用社区与自定义规则集、预处理器和告警输出插件监控网络流量，部署在网络边界并编写自有规则、降低误报、对接 SIEM。"
 examples_zh:
-  - 使用配置 SNORT IDS 入侵检测处理此任务
-  - 帮我将配置 SNORT IDS 入侵检测应用到当前项目中
+  - "帮我部署 Snort 3 并接入社区规则，写几条针对内部应用的检测规则"
+  - "Snort 告警误报太多，帮我调优 ruleset 并把告警输出接到 SIEM"
 ---
 # Configuring Snort IDS for Intrusion Detection
 

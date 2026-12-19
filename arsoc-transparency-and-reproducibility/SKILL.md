@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arsoc transparency and reproducibility for this task
   - Help me apply arsoc transparency and reproducibility to my current project
-name_zh: "ARSOC 透明度与可复现性"
-description_zh: >-
-  ARSOC 透明度与可复现性：面向Annual Review of Sociology的学术投稿与评审技能，围绕ARSOC 透明度与可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学年度评论透明度与可复现性"
+description_zh: "为《社会学年度评论》综述记录文献搜索与筛选的覆盖说明（近似 PRISMA 流程），并处理系统综述检索、元分析或引文分析的透明性要求，提前回应为什么没有纳入某些文献的质疑。"
 examples_zh:
-  - 使用ARSOC 透明度与可复现性处理此任务
-  - 帮我将ARSOC 透明度与可复现性应用到当前项目中
+  - "社会学年度评论的综述要交代怎么检索和筛选文献，帮我写覆盖说明"
+  - "审稿人很可能会问我这篇社会学综述为什么排除某类研究，怎么把筛选过程记录清楚？"
 ---
 
 # Transparency & Reproducibility for a Review (arsoc-transparency-and-reproducibility)

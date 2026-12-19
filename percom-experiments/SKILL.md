@@ -14,12 +14,11 @@ tags:
 examples:
   - Use percom experiments for this task
   - Help me apply percom experiments to my current project
-name_zh: "Percom 实验"
-description_zh: >-
-  Percom 实验：面向PerCom的学术投稿与评审技能，围绕Percom 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 实验设计"
+description_zh: "设计或审查 IEEE PerCom 的实证评估：使用真实人类被试，采用留一被试/跨被试评估，在不平衡活动类别上报告 F1 和事件级指标，兼顾自由生活与实验室部署的真实性、公平基线以及受污染感知的消融实验。"
 examples_zh:
-  - 使用Percom 实验处理此任务
-  - 帮我将Percom 实验应用到当前项目中
+  - "帮我审查 PerCom 实验的跨被试评估和活动识别指标是否够严格"
+  - "审稿人质疑我的基线不公平，帮我重新设计 PerCom 论文的实验对照"
 ---
 
 # PerCom Experiments

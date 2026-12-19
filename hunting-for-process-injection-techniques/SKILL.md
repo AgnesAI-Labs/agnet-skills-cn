@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for process injection techniques for this task
   - Help me apply hunting for process injection techniques to my current project
-name_zh: "排查流程注入技术"
-description_zh: >-
-  排查流程注入技术：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Sysmon 进程注入狩猎"
+description_zh: "通过分析 Sysmon 事件 ID 8（CreateRemoteThread）与 ID 10（ProcessAccess）以及 EDR 进程遥测，检测 CreateRemoteThread 注入、进程镂空和 DLL 注入等进程注入技术（MITRE T1055），识别利用合法进程实施的内存代码注入。"
 examples_zh:
-  - 使用排查流程注入技术处理此任务
-  - 帮我将排查流程注入技术应用到当前项目中
+  - "分析 Sysmon 8/10 日志，找带 PROCESS_ALL_ACCESS 或 VM_WRITE 权限访问其他进程的源目标组合"
+  - "在终端遥测里检测进程镂空和 DLL 注入，并区分正常注入和恶意行为"
 ---
 
 # Hunting for Process Injection Techniques

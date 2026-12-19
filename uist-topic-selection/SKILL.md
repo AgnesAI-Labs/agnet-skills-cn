@@ -15,12 +15,11 @@ tags:
 examples:
   - Use uist topic selection for this task
   - Help me apply uist topic selection to my current project
-name_zh: "UIST 选题定位"
-description_zh: >-
-  UIST 选题定位：面向UIST的学术投稿与评审技能，围绕UIST 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 选题定位"
+description_zh: "判断项目是否达到 UIST 的界面系统贡献门槛：需要是真正可用的新交互技术、工具包或硬件；技能会明确做 CHI 还是 UIST 的路线选择，并在产物并非核心贡献时建议改投 CSCW、IMWUT、TEI、ISMAR、IUI 或 TOCHI。"
 examples_zh:
-  - 使用UIST 选题定位处理此任务
-  - 帮我将UIST 选题定位应用到当前项目中
+  - "我这个新交互硬件项目该投 UIST 还是 CHI？"
+  - "论文的贡献主要在用户研究而不是交互技术，还适合 UIST 吗，该改投哪里？"
 ---
 
 # UIST Topic Selection

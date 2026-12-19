@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aamas camera ready for this task
   - Help me apply aamas camera ready to my current project
-name_zh: "AAMAS 终稿准备"
-description_zh: >-
-  AAMAS 终稿准备：面向AAMAS的学术投稿与评审技能，围绕AAMAS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAMAS 最终版准备"
+description_zh: "为录用的 AAMAS 论文准备 IFAAMAS 开放获取最终版：去除匿名、补充作者与基金信息、按双栏模板重排博弈图和学习曲线、落实审稿回复承诺、注册与现场报告，以及公开发布代码和多智能体环境。"
 examples_zh:
-  - 使用AAMAS 终稿准备处理此任务
-  - 帮我将AAMAS 终稿准备应用到当前项目中
+  - "我的 AAMAS 论文录用了，帮我检查 camera-ready 要不要把匿名占位链接换成公开仓库"
+  - "AAMAS 最终版页数和 rebuttal 里承诺的修改该怎么落实到源文件？"
 ---
 
 # AAMAS Camera Ready

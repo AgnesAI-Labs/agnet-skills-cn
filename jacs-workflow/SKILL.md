@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jacs workflow for this task
   - Help me apply jacs workflow to my current project
-name_zh: "JACS 工作流程"
-description_zh: >-
-  JACS 工作流程：面向Journal of the American Chemical Society的学术投稿与评审技能，围绕JACS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JACS 项目流程"
+description_zh: "JACS 稿件工作的路由与阶段排序：根据当前进度指出下一步应使用哪个 jacs-* 子技能，从期刊适配检查一路安排到审稿修改与回复，覆盖投稿信、图表、方法、补充材料、篇幅调整和审稿人策略。"
 examples_zh:
-  - 使用JACS 工作流程处理此任务
-  - 帮我将JACS 工作流程应用到当前项目中
+  - "我有篇化学论文想投 JACS，现在该用哪个技能开始准备？"
+  - "JACS 稿件做到一半了，帮我梳理从范围匹配到审稿回复的完整步骤"
 ---
 
 # JACS Workflow Router (jacs-workflow)

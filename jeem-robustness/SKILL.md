@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeem robustness for this task
   - Help me apply jeem robustness to my current project
-name_zh: "JEEM 稳健性"
-description_zh: >-
-  JEEM 稳健性：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志稳健性检验"
+description_zh: "围绕环境经济学特有的威胁（空间相关、缓冲半径、市场或空间单元定义、污染监测点选择、样本与函数形式）设计有针对性的稳健性检验，证明核心福利估计在符号和量级上稳定。"
 examples_zh:
-  - 使用JEEM 稳健性处理此任务
-  - 帮我将JEEM 稳健性应用到当前项目中
+  - "我的支付意愿估计可能依赖函数形式，帮我设计 JEEM 审稿人要的稳健性检验"
+  - "稳健性附录堆得太长，帮我按具体威胁重新组织并精简"
 ---
 
 # Robustness Strategy (jeem-robustness)

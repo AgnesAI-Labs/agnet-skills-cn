@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpe topic selection for this task
   - Help me apply jpe topic selection to my current project
-name_zh: "JPE 选题定位"
-description_zh: >-
-  JPE 选题定位：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治经济学杂志选题定位"
+description_zh: "判断研究问题是否具有 JPE 强调的机制驱动与价格理论内核，对标 JPE 本体和 2023 年新设的 JPE Microeconomics、JPE Macroeconomics 子刊，诊断选题契合度并框定贡献。适合投稿前定方向、排查仅停留在相关关系的选题。"
 examples_zh:
-  - 使用JPE 选题定位处理此任务
-  - 帮我将JPE 选题定位应用到当前项目中
+  - "这个题目只有 X 与 Y 的相关性，帮我判断够不够 JPE 的机制驱动标准"
+  - "我的论文在 JPE 本体和 JPE Microeconomics 之间该投哪个"
 ---
 
 # Topic Selection & Fit (jpe-topic-selection)

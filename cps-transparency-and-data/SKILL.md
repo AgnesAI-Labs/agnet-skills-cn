@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cps transparency and data for this task
   - Help me apply cps transparency and data to my current project
-name_zh: "CPS 透明度与数据"
-description_zh: >-
-  CPS 透明度与数据：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 透明度与数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究数据透明与复现"
+description_zh: "为 CPS 稿件准备复现与透明度材料：定量论文须把数据、代码、日志存入哈佛 Dataverse 的 CPS 专区才能获最终录用，每篇论文还要写数据可用性声明，质性证据也按 DA-RT 标准透明。"
 examples_zh:
-  - 使用CPS 透明度与数据处理此任务
-  - 帮我将CPS 透明度与数据应用到当前项目中
+  - "帮我为 CPS 论文整理要存进 CPS Dataverse 的复现包"
+  - "CPS 要求的数据可用性声明怎么写，质性材料的透明度怎么做？"
 ---
 
 # Transparency & Data (cps-transparency-and-data)

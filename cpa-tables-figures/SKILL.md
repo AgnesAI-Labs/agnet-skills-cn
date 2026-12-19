@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cpa tables figures for this task
   - Help me apply cpa tables figures to my current project
-name_zh: "CPA 表格与图表"
-description_zh: >-
-  CPA 表格与图表：面向Chinese Public Administration的学术投稿与评审技能，围绕CPA 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理图表规范"
+description_zh: "为《中国行政管理》稿件定稿回归表、问卷测量表、质性编码表和机制/过程图，执行三线表、编码表惯例和图形规范，避免过度密集的列、边框阴影和缺少资料来源表。"
 examples_zh:
-  - 使用CPA 表格与图表处理此任务
-  - 帮我将CPA 表格与图表应用到当前项目中
+  - "我的回归表有十列，按《中国行政管理》三线表规范帮我精简"
+  - "帮我为案例研究补一张资料来源与编码表和一个政策过程图"
 ---
 
 # 表格与图形（cpa-tables-figures）

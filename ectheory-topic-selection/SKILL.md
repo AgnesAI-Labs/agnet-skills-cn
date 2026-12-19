@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectheory topic selection for this task
   - Help me apply ectheory topic selection to my current project
-name_zh: "Ectheory 选题定位"
-description_zh: >-
-  Ectheory 选题定位：面向Econometric Theory的学术投稿与评审技能，围绕Ectheory 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论选题定位"
+description_zh: "判断一项结果是否达到 Econometric Theory 要求的贡献类型：应是关于渐近理论、证明与定理的一般性、奠基性计量理论成果，而非某个应用估计；并帮助在完整 Article 与简短 Miscellanea 之间做选择。"
 examples_zh:
-  - 使用Ectheory 选题定位处理此任务
-  - 帮我将Ectheory 选题定位应用到当前项目中
+  - "我提出了一个新估计量的渐近性质，帮我判断够不够 Econometric Theory 的门槛"
+  - "这个结果只够写成一页短文，适不适合按 ET 的 Miscellanea 投而不是 Article"
 ---
 
 # Topic Selection (ectheory-topic-selection)

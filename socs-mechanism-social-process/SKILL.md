@@ -16,12 +16,11 @@ tags:
 examples:
   - Use socs mechanism social process for this task
   - Help me apply socs mechanism social process to my current project
-name_zh: "SOCS 机制社会流程"
-description_zh: >-
-  SOCS 机制社会流程：面向Sociological Studies的学术投稿与评审技能，围绕SOCS 机制社会流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究社会过程与机制"
+description_zh: "把回归系数或田野材料翻译成《社会学研究》要求的社会过程：讲清谁作为行动者、在何种结构条件下、经由互动、制度、网络或文化等什么机制，产生何种社会后果并再生产或瓦解何种结构。"
 examples_zh:
-  - 使用SOCS 机制社会流程处理此任务
-  - 帮我将SOCS 机制社会流程应用到当前项目中
+  - "我的回归只写了显著，帮我翻译成《社会学研究》要的社会过程解释"
+  - "帮我把定性材料里的故事写成有行动者、结构和机制的分析"
 ---
 
 # 社会过程与机制（socs-mechanism-social-process）

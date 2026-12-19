@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of law economics and organization for this task
   - Help me apply journal of law economics and organization to my current project
-name_zh: "期刊法律经济组织"
-description_zh: >-
-  期刊法律经济组织：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊法律经济组织提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JLEO 法律经济学与组织期刊匹配"
+description_zh: "判断法律、经济与组织交叉领域稿件是否契合 Journal of Law, Economics, and Organization，覆盖实证政治理论、合同与制度经济学、组织经济学，强调法律规则、政治制度与组织安排如何塑造行为，并提示框定与投稿检查。"
 examples_zh:
-  - 使用期刊法律经济组织处理此任务
-  - 帮我将期刊法律经济组织应用到当前项目中
+  - "这篇合同不完全性与组织设计的稿子适合投 JLEO 吗？"
+  - "投 JLEO 前看看法律、经济与组织三者的交叉贡献是否立得住"
 ---
 
 # Journal of Law, Economics, and Organization (journal-of-law-economics-and-organization)

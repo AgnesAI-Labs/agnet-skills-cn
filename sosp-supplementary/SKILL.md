@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sosp supplementary for this task
   - Help me apply sosp supplementary to my current project
-name_zh: "SOSP 补充材料"
-description_zh: >-
-  SOSP 补充材料：面向SOSP的学术投稿与评审技能，围绕SOSP 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 补充材料"
+description_zh: "决定 SOSP 论文哪些内容放入补充文档而非 12 页正文：把证明、扩展分析和实验方法细节打包成单独匿名上传，同时确保影响录用决策的证据不被放进审稿人无义务阅读的材料里。"
 examples_zh:
-  - 使用SOSP 补充材料处理此任务
-  - 帮我将SOSP 补充材料应用到当前项目中
+  - "SOSP 论文的完整证明该放正文还是补充文档"
+  - "帮我按 SOSP 规则把补充材料改匿名并检查是否藏了关键证据"
 ---
 
 # SOSP Supplementary Material

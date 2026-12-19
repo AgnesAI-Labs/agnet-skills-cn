@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmsc workflow for this task
   - Help me apply jmsc workflow to my current project
-name_zh: "JMSC 工作流程"
-description_zh: >-
-  JMSC 工作流程：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报项目流程"
+description_zh: "在《管理科学学报》的写作流程中判断下一个该用的 jmsc-* 子技能，覆盖从决策问题形式化到审稿回复的全过程，关键分叉是先判断属于数理型（模型/证明/算法）还是经验实证型。"
 examples_zh:
-  - 使用JMSC 工作流程处理此任务
-  - 帮我将JMSC 工作流程应用到当前项目中
+  - "我不确定这篇稿子该走《管理科学学报》的数理主线还是先做匹配定位，帮我指个方向"
+  - "帮我给这篇《管理科学学报》论文从问题形式化到返修回复排一套技能调用顺序"
 ---
 
 # 《管理科学学报》工作流（jmsc-workflow）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnas fit for this task
   - Help me apply pnas fit to my current project
-name_zh: "PNAS 契合"
-description_zh: >-
-  PNAS 契合：面向PNAS的学术投稿与评审技能，围绕PNAS 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS 期刊匹配"
+description_zh: "在动笔前判断研究结果能否达到 PNAS 的门槛：高质量且对广泛科学读者有重要意义，并帮助在 PNAS、Science/Nature 与专业领域期刊之间做出务实的投稿选择。"
 examples_zh:
-  - 使用PNAS 契合处理此任务
-  - 帮我将PNAS 契合应用到当前项目中
+  - "我的研究够不够投 PNAS，帮我做一次期刊匹配评估"
+  - "帮我比较这项工作是投 PNAS、Science 还是专业领域期刊更合适"
 ---
 
 # Scope & Significance Fit (pnas-fit)

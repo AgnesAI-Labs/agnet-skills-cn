@@ -14,12 +14,11 @@ tags:
 examples:
   - Use commres workflow for this task
   - Help me apply commres workflow to my current project
-name_zh: "Commres 工作流程"
-description_zh: >-
-  Commres 工作流程：面向Communication Research的学术投稿与评审技能，围绕Commres 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播研究项目流程"
+description_zh: "Communication Research 稿件入口路由：确认论文是否理论驱动且量化识别，再按实验、调查面板或内容分析等研究类型和生命周期阶段，导向对应的 commres-* 子技能。"
 examples_zh:
-  - 使用Commres 工作流程处理此任务
-  - 帮我将Commres 工作流程应用到当前项目中
+  - "刚开始准备投 Communication Research，帮我判断研究类型和下一步该用哪个技能"
+  - "我的稿件收到修回意见，帮我按 Communication Research 流程规划后续"
 ---
 
 # CR Workflow Router (commres-workflow)

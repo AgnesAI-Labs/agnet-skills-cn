@@ -16,11 +16,10 @@ examples:
   - Use smr literature positioning for this task
   - Help me apply smr literature positioning to my current project
 name_zh: "SMR 文献定位"
-description_zh: >-
-  SMR 文献定位：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "将 SMR 稿件放到方法学文献中定位，覆盖社会学、统计学、计量经济学、心理测量与计算社会科学，厘清最接近的既有方法与贡献差异，避免遗漏前人推导或误引邻近学科期刊。"
 examples_zh:
-  - 使用SMR 文献定位处理此任务
-  - 帮我将SMR 文献定位应用到当前项目中
+  - "帮我按方法文献给这篇 SMR 投稿梳理一篇小的方法定位综述"
+  - "我要投 SMR，帮我排查有没有漏掉最接近的既有估计量文献"
 ---
 
 # SMR Literature Positioning

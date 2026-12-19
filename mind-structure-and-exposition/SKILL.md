@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mind structure and exposition for this task
   - Help me apply mind structure and exposition to my current project
-name_zh: "MIND 结构与阐述"
-description_zh: >-
-  MIND 结构与阐述：面向MIND的学术投稿与评审技能，围绕MIND 结构与阐述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心灵结构与论述"
+description_zh: "在大约 8000 词的篇幅内安排 Mind 论文的论证顺序，做好路线图、前提次序、路标指引，并让结论只声称已被证明的内容；负责篇章架构，而非逐句润色。"
 examples_zh:
-  - 使用MIND 结构与阐述处理此任务
-  - 帮我将MIND 结构与阐述应用到当前项目中
+  - "我的 Mind 论文论点很好但读起来很乱，帮我重新安排章节顺序"
+  - "帮我给这篇 8000 词的 Mind 论文写结构路线图和路标指引"
 ---
 
 # Structure & Exposition (mind-structure-and-exposition)

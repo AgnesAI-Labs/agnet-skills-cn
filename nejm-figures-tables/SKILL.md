@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nejm figures tables for this task
   - Help me apply nejm figures tables to my current project
-name_zh: "NEJM 图表表格"
-description_zh: >-
-  NEJM 图表表格：面向NEJM的学术投稿与评审技能，围绕NEJM 图表表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新英格兰医学杂志图表制作"
+description_zh: "制作符合《新英格兰医学杂志》（NEJM）要求的临床图表：按组呈现基线特征的 Table 1 用标准化差值而非 P 值，Kaplan-Meier 曲线附风险人数，亚组用森林图，随机对照试验配 CONSORT 流程图。"
 examples_zh:
-  - 使用NEJM 图表表格处理此任务
-  - 帮我将NEJM 图表表格应用到当前项目中
+  - "帮我把 NEJM 稿件的 Table 1 改成标准化差值，不再报 P 值"
+  - "我的 Kaplan-Meier 图缺风险人数行，按 NEJM 要求补上并检查 CONSORT 流程图"
 ---
 
 # Clinical Display Items (nejm-figures-tables)

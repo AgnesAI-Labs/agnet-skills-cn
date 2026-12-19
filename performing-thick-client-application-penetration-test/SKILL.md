@@ -17,12 +17,11 @@ tags:
 examples:
   - Use performing thick client application penetration test for this task
   - Help me apply performing thick client application penetration test to my current project
-name_zh: "执行 THICK 客户端应用渗透测试"
-description_zh: >-
-  执行 THICK 客户端应用渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "厚客户端应用渗透测试"
+description_zh: "针对桌面厚客户端应用开展渗透测试，检查本地存储中的明文数据与硬编码凭据、DLL 劫持、内存篡改和客户端与服务端之间的不安全通信，常用 dnSpy、Procmon、Wireshark 和 Burp Suite 等工具。"
 examples_zh:
-  - 使用执行 THICK 客户端应用渗透测试处理此任务
-  - 帮我将执行 THICK 客户端应用渗透测试应用到当前项目中
+  - "我们要测一款银行客户端的桌面程序，帮我规划本地存储和 DLL 劫持的测试步骤"
+  - "用 Procmon 和 Burp 看看这个 ERP 客户端和服务器之间的通信有没有明文凭据"
 ---
 
 # Performing Thick Client Application Penetration Test

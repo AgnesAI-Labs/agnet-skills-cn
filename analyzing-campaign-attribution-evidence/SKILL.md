@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing campaign attribution evidence for this task
   - Help me apply analyzing campaign attribution evidence to my current project
-name_zh: "分析行动 Attribution 证据"
-description_zh: >-
-  分析行动 Attribution 证据：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络攻击归因证据评估"
+description_zh: "基于 Diamond Model 与竞争假设分析（ACH）系统评估网络战役证据，权衡基础设施重叠、TTP 一致性、恶意代码相似度以及时间与语言特征，给出带置信度的攻击归因评估，适用于需要可辩护归因结论的事件调查。"
 examples_zh:
-  - 使用分析行动 Attribution 证据处理此任务
-  - 帮我将分析行动 Attribution 证据应用到当前项目中
+  - "手上有一批 IOCs 和样本，帮我用 ACH 方法评估这次攻击最可能来自哪个组织"
+  - "从基础设施重叠、TTP 和代码相似度评估这次行动的归因置信度"
 ---
 # Analyzing Campaign Attribution Evidence
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use configuring oauth2 authorization flow for this task
   - Help me apply configuring oauth2 authorization flow to my current project
-name_zh: "配置 Oauth2 授权 FLOW"
-description_zh: >-
-  配置 Oauth2 授权 FLOW：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OAuth 2.0 授权流程配置"
+description_zh: "配置安全的 OAuth 2.0 授权流程，包括带 PKCE 的授权码模式、客户端凭证模式和设备授权模式，涵盖流程选型、PKCE 实现、令牌生命周期管理和符合 OAuth 2.1 的 scope 设计。"
 examples_zh:
-  - 使用配置 Oauth2 授权 FLOW处理此任务
-  - 帮我将配置 Oauth2 授权 FLOW应用到当前项目中
+  - "给我们 SPA 和移动端选型并实现 OAuth 2.0 授权码加 PKCE 流程"
+  - "检查现有 OAuth 配置有没有不安全的简化模式，并按 OAuth 2.1 加固 scope 和令牌刷新"
 ---
 # Configuring OAuth 2.0 Authorization Flow
 

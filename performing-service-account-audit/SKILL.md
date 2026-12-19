@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing service account audit for this task
   - Help me apply performing service account audit to my current project
-name_zh: "执行服务账户审计"
-description_zh: >-
-  执行服务账户审计：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "服务账号审计"
+description_zh: "审计企业环境中的服务账号，覆盖 Active Directory、云平台、数据库和应用，识别孤立、权限过高和无责任人的账号，评估权限级别并落实生命周期管理策略。"
 examples_zh:
-  - 使用执行服务账户审计处理此任务
-  - 帮我将执行服务账户审计应用到当前项目中
+  - "盘点 Active Directory 和云平台里的服务账号，找出没主人和权限过大的"
+  - "审计数据库和应用里的服务账号，检查是否符合生命周期策略"
 ---
 # Performing Service Account Audit
 

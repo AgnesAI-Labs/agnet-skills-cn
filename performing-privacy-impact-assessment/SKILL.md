@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing privacy impact assessment for this task
   - Help me apply performing privacy impact assessment to my current project
-name_zh: "执行 Privacy Impact 评估"
-description_zh: >-
-  执行 Privacy Impact 评估：隐私合规领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "隐私影响评估"
+description_zh: "自动化隐私影响评估（PIA）流程，包括数据流映射、隐私风险评分矩阵、GDPR 第 35 条 DPIA 与 CCPA/CPRA 对齐检查、数据清单编目和整改跟踪，参照 NIST 隐私框架与 ICO 指南。"
 examples_zh:
-  - 使用执行 Privacy Impact 评估处理此任务
-  - 帮我将执行 Privacy Impact 评估应用到当前项目中
+  - "上线前帮这个处理个人数据的新系统做一份 GDPR 第 35 条 DPIA"
+  - "按 NIST 隐私框架对这个业务做隐私风险评分并整理整改清单"
 ---
 
 # Performing Privacy Impact Assessment

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecj robustness for this task
   - Help me apply ecj robustness to my current project
-name_zh: "ECJ 稳健性"
-description_zh: >-
-  ECJ 稳健性：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志稳健性检验"
+description_zh: "当 The Economic Journal 稿件的主要结果只依赖一种设定时，构建稳健性检验组合和证伪逻辑，提前回应审稿人关于替代解释、样本脆弱性和机制归属的质疑。"
 examples_zh:
-  - 使用ECJ 稳健性处理此任务
-  - 帮我将ECJ 稳健性应用到当前项目中
+  - "我的 EJ 论文核心结果只跑了一个回归，帮我设计一套能挡住替代解释质疑的稳健性检验"
+  - "审稿人可能说结果脆弱或是别的机制，帮我按 The Economic Journal 的标准补做稳健性分析"
 ---
 
 # Robustness & Alternative Explanations (ecj-robustness)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sensys related work for this task
   - Help me apply sensys related work to my current project
-name_zh: "Sensys 相关工作"
-description_zh: >-
-  Sensys 相关工作：面向SenSys的学术投稿与评审技能，围绕Sensys 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 相关工作"
+description_zh: "在 SenSys 与 IPSN、IoTDI 合并后的格局中梳理传感、嵌入式、IoT 与端侧 AI 文献，借助 dblp 和 ACM DL 核实每篇引用的发表场所，区分自身机制与最接近的前人系统并安全自引。"
 examples_zh:
-  - 使用Sensys 相关工作处理此任务
-  - 帮我将Sensys 相关工作应用到当前项目中
+  - "SenSys 投稿的相关工作怎么覆盖 IPSN 和 IoTDI 合并后的文献？"
+  - "帮我用 dblp 核实这篇传感系统论文每篇引用的发表场所，避免会议误标"
 ---
 
 # SenSys Related Work

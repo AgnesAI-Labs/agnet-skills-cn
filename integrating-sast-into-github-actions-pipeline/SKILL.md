@@ -16,12 +16,11 @@ tags:
 examples:
   - Use integrating sast into github actions pipeline for this task
   - Help me apply integrating sast into github actions pipeline to my current project
-name_zh: "集成 SAST GitHub Actions 流水线"
-description_zh: >-
-  集成 SAST GitHub Actions 流水线：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GitHub Actions 接入 SAST 扫描"
+description_zh: "把 CodeQL 和 Semgrep 集成进 GitHub Actions，在 PR 和推送时自动扫描代码漏洞，调优规则降低误报，上传 SARIF 到 GitHub Advanced Security，并对高危发现设置阻断合并的门禁。"
 examples_zh:
-  - 使用集成 SAST GitHub Actions 流水线处理此任务
-  - 帮我将集成 SAST GitHub Actions 流水线应用到当前项目中
+  - "给仓库加上 CodeQL 和 Semgrep 的 PR 扫描并把 SARIF 上传到 GitHub 安全页"
+  - "配置 SAST 质量门禁，发现高危漏洞时阻止 PR 合并"
 ---
 
 # Integrating SAST into GitHub Actions Pipeline

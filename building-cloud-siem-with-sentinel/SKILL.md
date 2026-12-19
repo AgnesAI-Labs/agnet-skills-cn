@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building cloud siem with sentinel for this task
   - Help me apply building cloud siem with sentinel to my current project
-name_zh: "构建云 SIEM Sentinel"
-description_zh: >-
-  构建云 SIEM Sentinel：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Microsoft Sentinel 云 SIEM 搭建"
+description_zh: "部署 Microsoft Sentinel 作为云原生 SIEM/SOAR：配置针对 AWS、Azure、GCP 的多云数据连接器，编写 KQL 检测与狩猎查询，并用 Logic Apps 构建自动化响应剧本，适合建设多云集中式 SOC 或从传统 SIEM 迁移。"
 examples_zh:
-  - 使用构建云 SIEM Sentinel处理此任务
-  - 帮我将构建云 SIEM Sentinel应用到当前项目中
+  - "把 AWS CloudTrail 和 Azure 审计日志接入 Sentinel，并写几条 KQL 检测规则"
+  - "在 Sentinel 里用 Logic App 做个发现可疑登录自动禁用账号的响应剧本"
 ---
 
 # Building Cloud SIEM with Sentinel

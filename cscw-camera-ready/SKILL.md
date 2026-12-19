@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cscw camera ready for this task
   - Help me apply cscw camera ready to my current project
-name_zh: "CSCW 终稿准备"
-description_zh: >-
-  CSCW 终稿准备：面向CSCW的学术投稿与评审技能，围绕CSCW 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 最终版准备"
+description_zh: "CSCW 录用后两条线并行：PACMHCI 期刊文章的定稿制作（完成 minor-change 条件、去除正文与材料匿名、ACM 期刊版权与 TAPS 流程、安排期号）和下一届 CSCW 会议的展示准备。两条线时间表和负责人不同，技能提醒别把期刊制作与参会事务混为一谈。"
 examples_zh:
-  - 使用CSCW 终稿准备处理此任务
-  - 帮我将CSCW 终稿准备应用到当前项目中
+  - "CSCW 条件录用给了一份必须修改清单，帮我逐项完成后做 PACMHCI 定稿检查"
+  - "CSCW 论文录用后要怎么做去匿名化和 TAPS 提交？"
 ---
 
 # CSCW Camera-Ready and Production

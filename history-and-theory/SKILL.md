@@ -14,12 +14,11 @@ tags:
 examples:
   - Use history and theory for this task
   - Help me apply history and theory to my current project
-name_zh: "历史理论"
-description_zh: >-
-  历史理论：面向英文人文期刊的学术投稿与评审技能，围绕历史理论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "历史与理论期刊匹配"
+description_zh: "判断历史哲学、史学史或历史方法论文是否适合历史理论期刊 History and Theory：该刊不研究过去本身，而关注历史思维、解释、叙事和历史知识的方法论，要求有原创的理论或方法论证，并给出改写方向与初审拒稿提示。"
 examples_zh:
-  - 使用历史理论处理此任务
-  - 帮我将历史理论应用到当前项目中
+  - "我这篇关于历史叙事方式的论文有没有 History and Theory 要的元理论层次？"
+  - "帮我判断这篇史学方法反思文章适不适合投 History and Theory，该怎么改框架？"
 ---
 
 # History and Theory (history-and-theory)

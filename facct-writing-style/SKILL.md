@@ -14,12 +14,11 @@ tags:
 examples:
   - Use facct writing style for this task
   - Help me apply facct writing style to my current project
-name_zh: "FACCT 写作风格"
-description_zh: >-
-  FACCT 写作风格：面向FAccT的学术投稿与评审技能，围绕FACCT 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 写作规范"
+description_zh: "修改 FAccT 论文，让公平、问责、透明贡献在跨计算机、法律与社会科学评审池面前一读即懂：标题页就点明受影响人群，把局限与危害论证而非罗列，合理使用 acmart 页数预算与尾注声明。"
 examples_zh:
-  - 使用FACCT 写作风格处理此任务
-  - 帮我将FACCT 写作风格应用到当前项目中
+  - "帮我把 FAccT 论文首页改成混合评审池一眼能懂的贡献陈述"
+  - "我的局限性和危害部分像在念清单，怎么改成有论证的写法？"
 ---
 
 # FAccT Writing Style

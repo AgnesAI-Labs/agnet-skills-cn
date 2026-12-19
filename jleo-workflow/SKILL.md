@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jleo workflow for this task
   - Help me apply jleo workflow to my current project
-name_zh: "JLEO 工作流程"
-description_zh: >-
-  JLEO 工作流程：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志项目流程"
+description_zh: "JLEO 稿件从选题到审稿回复的流程路由：根据当前阶段指出该调用的 jleo-* 子技能，只做导航不替代具体工作。"
 examples_zh:
-  - 使用JLEO 工作流程处理此任务
-  - 帮我将JLEO 工作流程应用到当前项目中
+  - "JLEO 稿子模型写完了，接下来该做识别设计还是先画图表"
+  - "帮我梳理投 JLEO 从选题到回复信该按什么顺序用这些子技能"
 ---
 
 # JLEO Workflow Router (jleo-workflow)

@@ -16,11 +16,10 @@ examples:
   - Use acl review process for this task
   - Help me apply acl review process to my current project
 name_zh: "ACL 审稿流程"
-description_zh: >-
-  ACL 审稿流程：面向ACL的学术投稿与评审技能，围绕ACL 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 ACL 论文如何经过 ACL Rolling Review 再承诺到会议：审稿人与领域主席的角色、meta-review、资深领域主席和程序主席的承诺决定、主会与 Findings 的结果差异、伦理审查升级，以及跨周期重投策略。"
 examples_zh:
-  - 使用ACL 审稿流程处理此任务
-  - 帮我将ACL 审稿流程应用到当前项目中
+  - "ACL 论文从 ARR 评审到承诺到主会或 Findings 是什么流程？"
+  - "我的论文拿到 ARR 评审后，承诺去 ACL 还是等下一个周期重投更合适？"
 ---
 
 # ACL Review Process

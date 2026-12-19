@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting malicious scheduled tasks with sysmon for this task
   - Help me apply detecting malicious scheduled tasks with sysmon to my current project
-name_zh: "检测恶意计划 TASKS Sysmon"
-description_zh: >-
-  检测恶意计划 TASKS Sysmon：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Sysmon 恶意计划任务检测"
+description_zh: "结合 Sysmon 事件 ID 1（schtasks.exe 进程创建）、11（任务 XML 文件创建）和 Windows 安全事件 4698/4702，关联可疑父进程、公共目录路径和编码命令行参数，发现计划任务持久化与横向移动（T1053.005）。"
 examples_zh:
-  - 使用检测恶意计划 TASKS Sysmon处理此任务
-  - 帮我将检测恶意计划 TASKS Sysmon应用到当前项目中
+  - "分析 Sysmon 日志，找出由可疑父进程调用 schtasks 创建的计划任务"
+  - "排查系统里指向公共目录且带编码参数的可疑计划任务"
 ---
 # Detecting Malicious Scheduled Tasks with Sysmon
 

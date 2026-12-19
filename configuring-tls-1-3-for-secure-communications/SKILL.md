@@ -15,12 +15,11 @@ tags:
 examples:
   - Use configuring tls 1 3 for secure communications for this task
   - Help me apply configuring tls 1 3 for secure communications to my current project
-name_zh: "配置 TLS 1 3 安全 Communications"
-description_zh: >-
-  配置 TLS 1 3 安全 Communications：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "TLS 1.3 安全通信配置"
+description_zh: "在服务器上配置 TLS 1.3（RFC 8446），选择密码套件与密钥交换组，并用 openssl s_client 和 testssl.sh 验证加固结果，排查常见 TLS 错误配置和漏洞。"
 examples_zh:
-  - 使用配置 TLS 1 3 安全 Communications处理此任务
-  - 帮我将配置 TLS 1 3 安全 Communications应用到当前项目中
+  - "把 nginx 和 Apache 的 TLS 配置升级到 TLS 1.3，并挑选合适的密码套件"
+  - "用 testssl.sh 扫一下这台服务器，看看还有没有 TLS 1.1/1.2 或弱加密套件的问题"
 ---
 # Configuring TLS 1.3 for Secure Communications
 

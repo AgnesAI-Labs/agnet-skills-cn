@@ -15,12 +15,11 @@ tags:
 examples:
   - Use red literature positioning for this task
   - Help me apply red literature positioning to my current project
-name_zh: "红队文献定位"
-description_zh: >-
-  红队文献定位：面向Review of Economic Dynamics的学术投稿与评审技能，围绕红队文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RED 经济动态评论文献定位"
+description_zh: "把《经济动态评论》（RED）稿件放进动态经济学与 SED 学界的文献脉络：追溯其所属的定量宏观传统（如 RBC/DSGE、异质主体、搜索匹配、HANK 等），用作者—年份体例引用，并让边际推进对 SED 读者清晰可见。"
 examples_zh:
-  - 使用红队文献定位处理此任务
-  - 帮我将红队文献定位应用到当前项目中
+  - "帮我把这篇 RED 稿子放进异质主体宏观文献里定位，而不是只对一般读者讲"
+  - "审稿人说我引错了文献传统，帮我重写 RED 论文的文献定位段落"
 ---
 
 # Literature Positioning for RED (red-literature-positioning)

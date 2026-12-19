@@ -14,12 +14,11 @@ tags:
 examples:
   - Use oopsla submission for this task
   - Help me apply oopsla submission to my current project
-name_zh: "Oopsla 投稿"
-description_zh: >-
-  Oopsla 投稿：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 投稿检查"
+description_zh: "准备或审计 OOPSLA 投稿：在每年两轮 PACMPL 投稿中选择轮次，满足 23 页 acmsmall 双盲格式，撰写必填的 Data-Availability Statement，通过双盲与一稿多投检查，并在 HotCRP 的 AoE 硬截止前提交；同时核对开放轮次及首轮被拒不得转投次轮。"
 examples_zh:
-  - 使用Oopsla 投稿处理此任务
-  - 帮我将Oopsla 投稿应用到当前项目中
+  - "OOPSLA 第二轮要截稿了，帮我审计格式、匿名和 Data-Availability Statement"
+  - "刚被 OOPSLA 第一轮拒了，能改投第二轮吗？顺便检查投稿材料"
 ---
 
 # OOPSLA Submission

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molecular ecology for this task
   - Help me apply molecular ecology to my current project
-name_zh: "分子生态"
-description_zh: >-
-  分子生态：面向英文学术期刊的学术投稿与评审技能，围绕分子生态提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "分子生态学期刊匹配"
+description_zh: "判断用分子手段回答生态、进化或保护问题的稿件是否适合投 Wiley 的 Molecular Ecology：该刊要求分子方法是手段而非目的，偏好群体基因组、谱系地理、景观遗传、适应、eDNA 与宏条形码、宿主—微生物等假设驱动研究，不适合标记开发或纯方法笔记。"
 examples_zh:
-  - 使用分子生态处理此任务
-  - 帮我将分子生态应用到当前项目中
+  - "我这项用 eDNA 做群落监测的研究投 Molecular Ecology 合不合适？"
+  - "帮我检查这篇景观遗传学论文的生物学解释是不是和遗传分析一样扎实"
 ---
 
 # Molecular Ecology (molecular-ecology)

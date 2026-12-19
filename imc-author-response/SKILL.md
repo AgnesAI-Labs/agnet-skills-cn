@@ -15,12 +15,11 @@ tags:
 examples:
   - Use imc author response for this task
   - Help me apply imc author response to my current project
-name_zh: "IMC 作者回复"
-description_zh: >-
-  IMC 作者回复：面向IMC的学术投稿与评审技能，围绕IMC 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMC 审稿回复"
+description_zh: "起草 ACM IMC 的初审 rebuttal，以及 One-Shot-Revision 重新投稿所需的修改说明：针对限定 action points 逐项回应、保持双盲匿名、说服 reviewer champion，并在下个截稿日接受同一批审稿人复审。"
 examples_zh:
-  - 使用IMC 作者回复处理此任务
-  - 帮我将IMC 作者回复应用到当前项目中
+  - "IMC 一审意见回来了，帮我写 rebuttal 回复审稿人对观测点代表性的质疑"
+  - "收到 IMC 的 One-Shot-Revision，帮我起草面向同一批审稿人的修改说明"
 ---
 
 # IMC Author Response

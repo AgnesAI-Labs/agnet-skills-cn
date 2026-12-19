@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbes literature positioning for this task
   - Help me apply jbes literature positioning to my current project
-name_zh: "JBES 文献定位"
-description_zh: >-
-  JBES 文献定位：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》文献定位"
+description_zh: "将《商业与经济统计杂志》（JBES）方法论文与已有计量和统计方法对照定位，说清相对于现有工具的创新点与增量，而不是写一篇泛泛的文献综述。"
 examples_zh:
-  - 使用JBES 文献定位处理此任务
-  - 帮我将JBES 文献定位应用到当前项目中
+  - "审稿人会问我的 JBES 方法和已有估计量有什么区别，帮我写清创新点"
+  - "帮我梳理这篇 JBES 方法论文该对标和比较的现有方法"
 ---
 
 # Literature Positioning (jbes-literature-positioning)

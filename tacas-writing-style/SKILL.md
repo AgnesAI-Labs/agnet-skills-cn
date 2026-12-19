@@ -14,12 +14,11 @@ tags:
 examples:
   - Use tacas writing style for this task
   - Help me apply tacas writing style to my current project
-name_zh: "TACAS 写作风格"
-description_zh: >-
-  TACAS 写作风格：面向TACAS的学术投稿与评审技能，围绕TACAS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "TACAS 写作规范"
+description_zh: "修改 TACAS（ETAPS）论文使其首页就讲清构建或分析贡献、明确说出可靠性与完备性主张、给出诚实的基准证据，并按研究、工具、案例、工具演示类别的结构在 16 页或 6 页 LNCS 篇幅内精打细算，研究论文还要正确处理双盲措辞。"
 examples_zh:
-  - 使用TACAS 写作风格处理此任务
-  - 帮我将TACAS 写作风格应用到当前项目中
+  - "帮我改这篇 TACAS 论文的第一页，把算法贡献和可靠性主张讲清楚"
+  - "按 TACAS 的 LNCS 篇幅和双盲要求帮我收紧写作，并检查工具论文的结构"
 ---
 
 # TACAS Writing Style

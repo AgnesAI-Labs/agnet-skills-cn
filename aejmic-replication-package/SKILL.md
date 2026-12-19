@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmic replication package for this task
   - Help me apply aejmic replication package to my current project
-name_zh: "Aejmic 复现包"
-description_zh: >-
-  Aejmic 复现包：面向AEJ Microeconomics的学术投稿与评审技能，围绕Aejmic 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学复现包"
+description_zh: "按 AEA 数据与代码可用性政策整理 AEJ: Micro 的证明附录及代码数据存放：纯理论论文要有自足的证明附录，涉及数值例子、模拟、结构估计或实验的还要提交 AEA 数据代码仓库。"
 examples_zh:
-  - 使用Aejmic 复现包处理此任务
-  - 帮我将Aejmic 复现包应用到当前项目中
+  - "我的证明附录写得像「显然可得」，帮我改成自足可核验的版本"
+  - "论文里的数值模拟代码要怎么存入 AEA 数据仓库？"
 ---
 
 # Replication Package: Proofs + Code (aejmic-replication-package)

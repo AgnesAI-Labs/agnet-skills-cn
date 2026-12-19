@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting living off the land with lolbas for this task
   - Help me apply detecting living off the land with lolbas to my current project
-name_zh: "检测寄生关闭部署 Lolbas"
-description_zh: >-
-  检测寄生关闭部署 Lolbas：威胁检测领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "LOLBAS 合法二进制滥用检测"
+description_zh: "基于 Sysmon 终端数据、Sigma 规则和父子进程分析，检测攻击者对 certutil、regsvr32、mshta、rundll32 等内置 Windows 二进制（LOLBins/LOLBAS）的滥用，发现下载、执行或代理恶意代码的行为。"
 examples_zh:
-  - 使用检测寄生关闭部署 Lolbas处理此任务
-  - 帮我将检测寄生关闭部署 Lolbas应用到当前项目中
+  - "写几条 Sigma 规则检测 regsvr32 和 mshta 的远程脚本执行"
+  - "用 Sysmon 进程日志排查 rundll32 是否被用于加载恶意 DLL"
 ---
 
 # Detecting Living Off the Land with LOLBAS

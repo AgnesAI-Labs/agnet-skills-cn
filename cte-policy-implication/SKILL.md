@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cte policy implication for this task
   - Help me apply cte policy implication to my current project
-name_zh: "CTE 政策启示"
-description_zh: >-
-  CTE 政策启示：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE 政策启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济政策含义"
+description_zh: "打磨《财贸经济》文末的政策含义：把“加强、完善、推进、深化”的套话改成“意义层加具体政策抓手”，明确哪类主体、哪种政策工具、哪档参数，让每条建议与本文机制和异质性结论严格对应，既体现财政金融制度含义又不写成部委备忘录。"
 examples_zh:
-  - 使用CTE 政策启示处理此任务
-  - 帮我将CTE 政策启示应用到当前项目中
+  - "帮我改写《财贸经济》稿件的政策建议，把加强完善推进换成有具体政策对象的建议"
+  - "审稿人说政策含义太薄，怎么让结论更贴合我论文的异质性发现？"
 ---
 
 # 政策含义（cte-policy-implication）

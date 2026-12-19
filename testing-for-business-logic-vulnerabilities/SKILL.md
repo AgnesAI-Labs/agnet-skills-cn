@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing for business logic vulnerabilities for this task
   - Help me apply testing for business logic vulnerabilities to my current project
-name_zh: "测试商业逻辑漏洞"
-description_zh: >-
-  测试商业逻辑漏洞：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "业务逻辑漏洞测试"
+description_zh: "手工挖掘自动化扫描器难以发现的业务逻辑缺陷：改价、跳过购物车或多步流程、滥用优惠券与积分、绕过审批或提权，适用于电商结算、优惠系统和各类强业务规则场景。"
 examples_zh:
-  - 使用测试商业逻辑漏洞处理此任务
-  - 帮我将测试商业逻辑漏洞应用到当前项目中
+  - "帮我测试这个电商的结算流程，看能不能把订单金额改低或跳过支付步骤"
+  - "优惠券系统可能有逻辑漏洞，帮我分析多步请求里哪些参数能篡改"
 ---
 
 # Testing for Business Logic Vulnerabilities

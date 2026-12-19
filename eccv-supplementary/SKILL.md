@@ -15,11 +15,10 @@ examples:
   - Use eccv supplementary for this task
   - Help me apply eccv supplementary to my current project
 name_zh: "ECCV 补充材料"
-description_zh: >-
-  ECCV 补充材料：面向ECCV的学术投稿与评审技能，围绕ECCV 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "组织 ECCV 补充材料：利用论文截稿后多出的一周提交视频和定性结果、匿名清理代码压缩包，并保持 14 页 LNCS 正文自洽，明确补充材料只能支撑而不能新增论文主张。"
 examples_zh:
-  - 使用ECCV 补充材料处理此任务
-  - 帮我将ECCV 补充材料应用到当前项目中
+  - "ECCV 论文截稿后还有一周可以交补充材料，帮我规划该放哪些视频和定性结果"
+  - "帮我把 ECCV 补充材料压缩包里的作者信息和路径清理干净，确保匿名"
 ---
 
 # ECCV Supplementary

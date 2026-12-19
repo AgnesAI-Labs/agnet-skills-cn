@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecj topic selection for this task
   - Help me apply ecj topic selection to my current project
-name_zh: "ECJ 选题定位"
-description_zh: >-
-  ECJ 选题定位：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志选题定位"
+description_zh: "评估研究问题是否具有 The Economic Journal 所需的广泛经济学兴趣和实质贡献，区分全文与短文（AER:Insights 风格）路径，诊断选题与期刊的契合度并提炼贡献表述。"
 examples_zh:
-  - 使用ECJ 选题定位处理此任务
-  - 帮我将ECJ 选题定位应用到当前项目中
+  - "我这篇论文的主题够不够 The Economic Journal 要求的广泛兴趣，还是更适合投领域期刊？"
+  - "帮我判断这个题目该写成 The Economic Journal 的全文还是短文，并把贡献点讲清楚"
 ---
 
 # Topic Selection & Fit (ecj-topic-selection)

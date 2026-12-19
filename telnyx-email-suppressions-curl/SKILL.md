@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx email suppressions curl for this task
   - Help me apply telnyx email suppressions curl to my current project
-name_zh: "Telnyx 邮件 Suppressions cURL"
-description_zh: >-
-  Telnyx 邮件 Suppressions cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 邮件抑制名单（cURL）"
+description_zh: "用 curl 管理 Telnyx 邮件抑制名单（blocks）：查询、添加、导入导出抑制列表，以及管理退订分组，用于退信处理和送达率合规。"
 examples_zh:
-  - 使用Telnyx 邮件 Suppressions cURL处理此任务
-  - 帮我将Telnyx 邮件 Suppressions cURL应用到当前项目中
+  - "用 curl 把这几个退信地址加入邮件抑制名单"
+  - "导出当前的 Telnyx 邮件抑制列表并查看退订分组"
 ---
 
 # Telnyx Email Suppressions - curl

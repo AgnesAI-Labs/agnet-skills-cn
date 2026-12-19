@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hpca camera ready for this task
   - Help me apply hpca camera ready to my current project
-name_zh: "HPCA 终稿准备"
-description_zh: >-
-  HPCA 终稿准备：面向HPCA的学术投稿与评审技能，围绕HPCA 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "HPCA 最终版准备"
+description_zh: "准备 HPCA 录用后的 IEEE 最终版：逐项撤销双盲匿名、套用 IEEE 模板和版权表单、恢复致谢与 AI 使用声明、整合可复现徽章与 DOI，并筹备二月或三月冬季会期的报告。"
 examples_zh:
-  - 使用HPCA 终稿准备处理此任务
-  - 帮我将HPCA 终稿准备应用到当前项目中
+  - "HPCA 论文刚录用，帮我列一份 camera-ready 待办：去匿名、IEEE 模板和致谢恢复都别漏"
+  - "HPCA 最终版要提交了，帮我检查双盲时删掉的资助信息和 artifact 链接都补回来了吗"
 ---
 
 # HPCA Camera-Ready

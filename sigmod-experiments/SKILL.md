@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmod experiments for this task
   - Help me apply sigmod experiments to my current project
-name_zh: "SIGMOD 实验"
-description_zh: >-
-  SIGMOD 实验：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 实验设计"
+description_zh: "设计或审查 SIGMOD 论文评估，覆盖负载真实性与标准基准、基线调参公平性、可扩展性和尾部延迟方法、隔离机制的消融，以及数据系统审稿人要求实验设置披露后才相信加速比。"
 examples_zh:
-  - 使用SIGMOD 实验处理此任务
-  - 帮我将SIGMOD 实验应用到当前项目中
+  - "帮我审查这篇 SIGMOD 论文的负载真实性和基线调参公平性"
+  - "按 SIGMOD 要求补可扩展性和尾部延迟实验"
 ---
 
 # SIGMOD Experiments

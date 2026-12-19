@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature climate change for this task
   - Help me apply nature climate change to my current project
-name_zh: "自然气候变化"
-description_zh: >-
-  自然气候变化：面向英文学术期刊的学术投稿与评审技能，围绕自然气候变化提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·气候变化》期刊匹配"
+description_zh: "气候变化稿件投 Nature Climate Change 对口吗？该刊有意打通自然科学与社会科学，覆盖气候物理、影响、减缓、适应和政策，要求方法严谨且意义在这些读者之间可读。"
 examples_zh:
-  - 使用自然气候变化处理此任务
-  - 帮我将自然气候变化应用到当前项目中
+  - "我研究农户适应行为的论文适合投 Nature Climate Change 吗？"
+  - "这篇气候模型预估论文的意义够不够跨学科读者看懂，按该刊标准评估"
 ---
 
 # Nature Climate Change (nature-climate-change)

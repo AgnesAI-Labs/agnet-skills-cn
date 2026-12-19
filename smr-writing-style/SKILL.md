@@ -15,11 +15,10 @@ examples:
   - Use smr writing style for this task
   - Help me apply smr writing style to my current project
 name_zh: "SMR 写作风格"
-description_zh: >-
-  SMR 写作风格：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "修改 SMR 稿件的行文：按方法论文的引言推进顺序写清应用场景中的方法问题、既有方法为何失效和本文贡献，遵守 ASA 引文格式与 150 词非括号摘要，并把估计量、假设和结果表述清楚。"
 examples_zh:
-  - 使用SMR 写作风格处理此任务
-  - 帮我将SMR 写作风格应用到当前项目中
+  - "帮我按 SMR 方法论文的引言弧线改写开头几段"
+  - "SMR 摘要超了 150 词还用了括号，帮我改到合规并润色全文"
 ---
 
 # SMR Writing Style

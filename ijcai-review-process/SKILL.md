@@ -16,11 +16,10 @@ examples:
   - Use ijcai review process for this task
   - Help me apply ijcai review process to my current project
 name_zh: "IJCAI 审稿流程"
-description_zh: >-
-  IJCAI 审稿流程：面向IJCAI的学术投稿与评审技能，围绕IJCAI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 IJCAI、IJCAI-ECAI 的两阶段评审、summary rejection、PC/SPC/AC/SAC 角色分工、作者回复可见性、审稿人保密与利益冲突政策、伦理审查及录用动态，帮助安排投稿策略。"
 examples_zh:
-  - 使用IJCAI 审稿流程处理此任务
-  - 帮我将IJCAI 审稿流程应用到当前项目中
+  - "IJCAI 的两阶段评审是怎么筛选的，summary reject 一般发生在什么时候？"
+  - "IJCAI 的作者回复评委会看到多少？互审义务没完成会怎样？"
 ---
 
 # IJCAI Review Process

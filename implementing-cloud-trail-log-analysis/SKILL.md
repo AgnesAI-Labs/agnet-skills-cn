@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing cloud trail log analysis for this task
   - Help me apply implementing cloud trail log analysis to my current project
-name_zh: "实施云 TRAIL 日志分析"
-description_zh: >-
-  实施云 TRAIL 日志分析：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS CloudTrail 日志分析"
+description_zh: "用 Athena、CloudWatch Logs Insights 和 SIEM 集成分析 AWS CloudTrail 日志，识别未授权访问、权限提升和可疑 API 调用，服务于安全监控、威胁检测和事件取证。"
 examples_zh:
-  - 使用实施云 TRAIL 日志分析处理此任务
-  - 帮我将实施云 TRAIL 日志分析应用到当前项目中
+  - "帮我写 Athena 查询，从 CloudTrail 里找出可能提权的 IAM 操作"
+  - "用 CloudWatch Logs Insights 追踪这次安全事件中攻击者在 AWS 里做了哪些 API 调用"
 ---
 
 # Implementing CloudTrail Log Analysis

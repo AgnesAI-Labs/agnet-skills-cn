@@ -14,12 +14,11 @@ tags:
 examples:
   - Use newms writing style for this task
   - Help me apply newms writing style to my current project
-name_zh: "NEWMS 写作风格"
-description_zh: >-
-  NEWMS 写作风格：面向NEW Media and Society的学术投稿与评审技能，围绕NEWMS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新媒体与社会写作风格"
+description_zh: "按《新媒体与社会》（New Media & Society）的标准打磨行文：在跨学科读者面前讲清问题、贡献与证据，用 SAGE Harvard 引用格式，并把总篇幅控制在约 8,000 词以内。适合引言起草、消除行话、避免把贡献埋在细节里，或在超字数时做不伤论证的删减。"
 examples_zh:
-  - 使用NEWMS 写作风格处理此任务
-  - 帮我将NEWMS 写作风格应用到当前项目中
+  - "我的 NM&S 稿子超了 8000 词还被说行话太多，帮我压缩并改得更跨学科"
+  - "按 New Media & Society 的引言结构，帮我重写开篇的论证弧线"
 ---
 
 # Writing Style (newms-writing-style)

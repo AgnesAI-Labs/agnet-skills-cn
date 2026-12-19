@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing linux kernel rootkits for this task
   - Help me apply analyzing linux kernel rootkits to my current project
-name_zh: "分析 Linux 内核 Rootkits"
-description_zh: >-
-  分析 Linux 内核 Rootkits：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Linux 内核 Rootkit 检测"
+description_zh: "用 Volatility3 的 Linux 插件（check_syscall、lsmod、hidden_modules）检测内存转储中的内核级 rootkit，并结合 rkhunter 系统扫描以及 /proc 与 /sys 的差异比对，发现被劫持的系统调用、隐藏内核模块和被篡改的内核结构。"
 examples_zh:
-  - 使用分析 Linux 内核 Rootkits处理此任务
-  - 帮我将分析 Linux 内核 Rootkits应用到当前项目中
+  - "这份 Linux 内存镜像怀疑中了 rootkit，帮我检查有没有隐藏内核模块和被 hook 的系统调用"
+  - "对比 /proc 和 /sys 的输出，找出隐藏的进程和加载模块"
 ---
 
 # Analyzing Linux Kernel Rootkits

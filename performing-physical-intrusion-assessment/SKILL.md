@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing physical intrusion assessment for this task
   - Help me apply performing physical intrusion assessment to my current project
-name_zh: "执行 Physical 入侵评估"
-description_zh: >-
-  执行 Physical 入侵评估：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "物理入侵评估"
+description_zh: "在签署授权的红队项目中评估设施、机房和限制区域的物理安全控制，尝试尾随进入、克隆 RFID 门禁卡、绕过门锁、部署 rogue 网络设备并检验保安处置流程。"
 examples_zh:
-  - 使用执行 Physical 入侵评估处理此任务
-  - 帮我将执行 Physical 入侵评估应用到当前项目中
+  - "这次全范围红队演练包含物理入侵，帮我制定尾随进入和克隆门禁卡的测试计划"
+  - "测试办公楼的物理安防，看看能不能绕过门禁进入机房并接入网络"
 ---
 
 # Performing Physical Intrusion Assessment

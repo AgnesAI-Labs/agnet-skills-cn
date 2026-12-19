@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aas topic selection for this task
   - Help me apply aas topic selection to my current project
-name_zh: "AAS 选题定位"
-description_zh: >-
-  AAS 选题定位：面向ACTA Automatica Sinica的学术投稿与评审技能，围绕AAS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自动化学报选题定位"
+description_zh: "判断选题是否契合《自动化学报》控制理论与控制工程、模式识别与智能系统、机器人等定位，并在综述/论文/短文三类栏目间定位；辨析与《计算机学报》《软件学报》等兄弟中文刊的分工，评估创新性，避免“主题超范围”“无新意”等初审退稿。"
 examples_zh:
-  - 使用AAS 选题定位处理此任务
-  - 帮我将AAS 选题定位应用到当前项目中
+  - "我这个选题投《自动化学报》对口吗，还是更适合《软件学报》？"
+  - "帮我判断这篇稿件该投自动化学报的综述栏目还是论文栏目"
 ---
 
 # 《自动化学报》选题与栏目定位

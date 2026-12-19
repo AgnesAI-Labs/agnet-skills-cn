@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for suspicious scheduled tasks for this task
   - Help me apply hunting for suspicious scheduled tasks to my current project
-name_zh: "排查可疑计划 TASKS"
-description_zh: >-
-  排查可疑计划 TASKS：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "可疑计划任务排查"
+description_zh: "通过分析安全事件 ID 4698 的任务创建事件、可疑任务属性以及 schtasks.exe/at.exe 的异常执行模式，狩猎基于 Windows 计划任务的持久化与执行行为（T1053.005）。"
 examples_zh:
-  - 使用排查可疑计划 TASKS处理此任务
-  - 帮我将排查可疑计划 TASKS应用到当前项目中
+  - "从 4698 事件里找指向 System32 之外路径、由普通用户创建的计划任务"
+  - "进程创建日志里出现 schtasks.exe 后，帮我顺藤摸瓜枚举它创建的计划任务和触发条件"
 ---
 
 # Hunting for Suspicious Scheduled Tasks

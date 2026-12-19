@@ -14,12 +14,11 @@ tags:
 examples:
   - Use stoc submission for this task
   - Help me apply stoc submission to my current project
-name_zh: "STOC 投稿"
-description_zh: >-
-  STOC 投稿：面向STOC的学术投稿与评审技能，围绕STOC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "STOC 投稿检查"
+description_zh: "在上传 STOC（ACM 计算理论研讨会）HotCRP 前审计投稿：摘要加目录加前 12 页的阅读规则、单栏 11 磅格式、双盲清理、SIGACT 关于先发表与同时投稿的政策，以及 11 月截止周的时间安排。"
 examples_zh:
-  - 使用STOC 投稿处理此任务
-  - 帮我将STOC 投稿应用到当前项目中
+  - "准备提交 STOC 了，帮我按 HotCRP 要求和前 12 页阅读规则做投稿检查"
+  - "STOC 的双盲匿名和 SIGACT 同时投稿政策我有没有踩雷，帮我审一遍"
 ---
 
 # STOC Submission

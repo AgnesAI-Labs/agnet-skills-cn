@@ -15,12 +15,11 @@ tags:
 examples:
   - Use colm artifact evaluation for this task
   - Help me apply colm artifact evaluation to my current project
-name_zh: "COLM 制品评估"
-description_zh: >-
-  COLM 制品评估：面向COLM的学术投稿与评审技能，围绕COLM 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLM 产物评估"
+description_zh: "为 COLM 论文打包模型权重、训练数据、提示词、评估集和缓存输出：虽然 COLM 没有正式 artifact track，仍需按匿名评审和录用后公开的要求处理许可证、API 服务条款限制，并按五类制品清单准备发布。"
 examples_zh:
-  - 使用COLM 制品评估处理此任务
-  - 帮我将COLM 制品评估应用到当前项目中
+  - "帮我规划这篇 COLM 论文的匿名代码、提示词和评估集打包，注意模型权重托管"
+  - "COLM 没有 artifact track，帮我按评审可访问和录用后可公开两套要求整理制品"
 ---
 
 # COLM Artifact Evaluation

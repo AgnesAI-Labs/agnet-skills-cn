@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing security headers audit for this task
   - Help me apply performing security headers audit to my current project
-name_zh: "执行安全 Headers 审计"
-description_zh: >-
-  执行安全 Headers 审计：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "HTTP 安全响应头审计"
+description_zh: "审计 HTTP 安全响应头，包括 CSP、HSTS、X-Frame-Options 和 Cookie 属性，找出缺失或配置错误的浏览器端防护，评估对 XSS、点击劫持和数据泄露的防护效果。"
 examples_zh:
-  - 使用执行安全 Headers 审计处理此任务
-  - 帮我将执行安全 Headers 审计应用到当前项目中
+  - "检查这个站点缺少哪些安全响应头，HSTS 和 CSP 配置对不对"
+  - "审计一下 Cookie 的 Secure、HttpOnly 和 SameSite 属性设置"
 ---
 
 # Performing Security Headers Audit

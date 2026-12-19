@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cogpsych theory and hypotheses for this task
   - Help me apply cogpsych theory and hypotheses to my current project
-name_zh: "Cogpsych 理论与假设"
-description_zh: >-
-  Cogpsych 理论与假设：面向Cognitive Psychology的学术投稿与评审技能，围绕Cogpsych 理论与假设提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知心理学理论与假设"
+description_zh: "帮 Cognitive Psychology 稿件陈述理论并形式化模型：把口头理论转成参数有解释意义的计算或数学模型，推导能与竞争模型区分的预测，并区分验证性预测和探索性发现。"
 examples_zh:
-  - 使用Cogpsych 理论与假设处理此任务
-  - 帮我将Cogpsych 理论与假设应用到当前项目中
+  - "帮我用形式化模型表述这个认知机制，并推导能区分竞争理论的预测"
+  - "审稿人说我的模型只是曲线拟合，帮我重构理论说明参数含义和区分性预测"
 ---
 
 # Theory, Models & Hypotheses (cogpsych-theory-and-hypotheses)

@@ -16,11 +16,10 @@ examples:
   - Use jacs cover letter for this task
   - Help me apply jacs cover letter to my current project
 name_zh: "JACS 投稿信"
-description_zh: >-
-  JACS 投稿信：面向Journal of the American Chemical Society的学术投稿与评审技能，围绕JACS 投稿信提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 JACS 稿件撰写给编辑的投稿信：清楚陈述化学进展、为什么具有广泛兴趣以及为何契合 JACS，还可说明相关或先前投稿、重叠工作以及推荐或回避的审稿人；只负责面向编辑的陈述，不评估底层化学。"
 examples_zh:
-  - 使用JACS 投稿信处理此任务
-  - 帮我将JACS 投稿信应用到当前项目中
+  - "帮我给 JACS 写一封投稿信，突出这项工作对整个化学领域的广泛意义"
+  - "投稿信里要披露相关投稿和推荐审稿人，帮我写清楚这些内容"
 ---
 
 # Cover Letter to the Editor (jacs-cover-letter)

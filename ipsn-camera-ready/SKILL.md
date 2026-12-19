@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ipsn camera ready for this task
   - Help me apply ipsn camera ready to my current project
-name_zh: "IPSN 终稿准备"
-description_zh: >-
-  IPSN 终稿准备：面向IPSN的学术投稿与评审技能，围绕IPSN 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IPSN 最终版准备"
+description_zh: "准备录用的 IPSN 论文最终版：完成去匿名、套用 ACM Primary Article Template 并补齐 CCS 概念、ORCID、DOI 等元数据，同时走 IEEE PDF eXpress 与电子版权流程，合并审稿要求的修改并把数据集和固件链接永久化。"
 examples_zh:
-  - 使用IPSN 终稿准备处理此任务
-  - 帮我将IPSN 终稿准备应用到当前项目中
+  - "IPSN 论文录用了，帮我把匿名稿改成终稿并检查 ACM 和 IEEE 两边的元数据"
+  - "最终版要补 CCS 概念和 ORCID，还要合并审稿人要求的实验，帮我列个清单"
 ---
 
 # IPSN Camera Ready

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jse tju fit positioning for this task
   - Help me apply jse tju fit positioning to my current project
-name_zh: "JSE TJU 契合度定位"
-description_zh: >-
-  JSE TJU 契合度定位：面向Journal of Systems Engineering的学术投稿与评审技能，围绕JSE TJU 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "系统工程学报匹配与改投"
+description_zh: "判断系统工程、管理科学、运筹、工程或实证稿件是否真正契合《系统工程学报》，并给出在《系统工程理论与实践》《中国管理科学》《系统工程与电子技术》《控制与决策》等期刊之间的具体改投建议。"
 examples_zh:
-  - 使用JSE TJU 契合度定位处理此任务
-  - 帮我将JSE TJU 契合度定位应用到当前项目中
+  - "我的稿件到底适不适合投《系统工程学报》，还是该改投《中国管理科学》"
+  - "帮我用系统边界、机制、方法增量和验证闭环判断这篇稿子的匹配度"
 ---
 
 # 《系统工程学报》匹配与改投定位（jse-tju-fit-positioning）

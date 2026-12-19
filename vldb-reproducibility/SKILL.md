@@ -15,11 +15,10 @@ examples:
   - Use vldb reproducibility for this task
   - Help me apply vldb reproducibility to my current project
 name_zh: "VLDB 可复现性"
-description_zh: >-
-  VLDB 可复现性：面向VLDB的学术投稿与评审技能，围绕VLDB 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在实验运行阶段就把可复现性做进 VLDB 论文：硬件与配置披露、数据和负载来源、系统测量的运行间方差、竞争系统版本固定、图表到原始数据的可追溯性，以及 PVLDB 审稿人对性能主张的基本披露要求。"
 examples_zh:
-  - 使用VLDB 可复现性处理此任务
-  - 帮我将VLDB 可复现性应用到当前项目中
+  - "帮我检查 VLDB 性能图表的硬件配置、数据集来源和原始数据可追溯性"
+  - "PVLDB 审稿人要求性能主张可复现，论文里至少要披露哪些配置和方差？"
 ---
 
 # VLDB Reproducibility

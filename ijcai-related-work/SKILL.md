@@ -16,11 +16,10 @@ examples:
   - Use ijcai related work for this task
   - Help me apply ijcai related work to my current project
 name_zh: "IJCAI 相关工作"
-description_zh: >-
-  IJCAI 相关工作：面向IJCAI的学术投稿与评审技能，围绕IJCAI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 IJCAI、IJCAI-ECAI 稿件审定新意、先前工作和投稿资格：区分非档案型 workshop 与正式发表版本、遵守双投和重投披露要求，并处理被拒版本与缩短版先前工作的说明。"
 examples_zh:
-  - 使用IJCAI 相关工作处理此任务
-  - 帮我将IJCAI 相关工作应用到当前项目中
+  - "帮我梳理 IJCAI 稿件和 arXiv 预印本的关系，以及重投需要披露什么"
+  - "我的论文去年被别的主会拒了，投 IJCAI 需要提交被拒版本和评审意见吗？"
 ---
 
 # IJCAI Related Work

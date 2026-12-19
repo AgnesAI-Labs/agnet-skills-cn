@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jms theory development for this task
   - Help me apply jms theory development to my current project
-name_zh: "JMS 理论发展"
-description_zh: >-
-  JMS 理论发展：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志理论构建"
+description_zh: "构建《管理研究杂志》（JMS）稿件的理论论证：既包括演绎地建立机制并事先推出假设，也包括从定性资料中归纳抽象出构念和命题，应对审稿人“只是描述不是理论”的批评。"
 examples_zh:
-  - 使用JMS 理论发展处理此任务
-  - 帮我将JMS 理论发展应用到当前项目中
+  - "我的定性研究被 JMS 审稿人说成只是描述，帮我从资料里抽象出构念和命题"
+  - "帮我为这篇 JMS 稿件的假设补上机理论证，别只写 A 和 B 正相关"
 ---
 
 # Theory Development (jms-theory-development)

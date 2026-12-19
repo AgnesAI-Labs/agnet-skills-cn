@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eacl artifact evaluation for this task
   - Help me apply eacl artifact evaluation to my current project
-name_zh: "EACL 制品评估"
-description_zh: >-
-  EACL 制品评估：面向EACL的学术投稿与评审技能，围绕EACL 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EACL 产物评估"
+description_zh: "为 EACL 稿件打包代码、数据、提示词和标注材料：先制作符合 Responsible NLP 清单的匿名 ARR 补充包，录用后再整理成 ACL Anthology 公开发布，涵盖许可、数据集文档和复现说明。"
 examples_zh:
-  - 使用EACL 制品评估处理此任务
-  - 帮我将EACL 制品评估应用到当前项目中
+  - "帮我把这篇 EACL 投稿的代码和模型输出整理成匿名的 ARR 补充材料包"
+  - "论文被 EACL 接收了，教我怎么把数据集和代码整理成符合 ACL Anthology 要求的公开产物"
 ---
 
 # EACL Artifact Evaluation

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hri workflow for this task
   - Help me apply hri workflow to my current project
-name_zh: "HRI 工作流程"
-description_zh: >-
-  HRI 工作流程：面向HRI的学术投稿与评审技能，围绕HRI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 项目流程"
+description_zh: "为 ACM/IEEE HRI 投稿做倒排规划：从全文截稿回溯摘要先行的两段式截止、审稿回复、程序委员会、最终版到三月会期，并协调 alt.HRI、Late-Breaking Reports、视频和学生设计等并行截止。"
 examples_zh:
-  - 使用HRI 工作流程处理此任务
-  - 帮我将HRI 工作流程应用到当前项目中
+  - "我准备投明年的 HRI，帮我倒排从摘要注册到三月开会的完整时间线"
+  - "HRI 的 alt.HRI 和 Late-Breaking Reports 截稿日各是什么时候，怎么和主会投稿协调？"
 ---
 
 # HRI Workflow

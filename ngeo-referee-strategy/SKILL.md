@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ngeo referee strategy for this task
   - Help me apply ngeo referee strategy to my current project
-name_zh: "NGEO 审稿策略"
-description_zh: >-
-  NGEO 审稿策略：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》审稿人策略"
+description_zh: "为 Nature Geoscience 投稿选择建议和回避的审稿人，并预先化解地球科学审稿人常提的质疑。该刊由内稿编辑按广泛兴趣筛选，外审通常为两三位审稿人，可能以“兴趣度不足”否定技术上正确的工作；技能帮助准备推荐名单、匿名选项与针对性预案，不代写稿件或反驳信。"
 examples_zh:
-  - 使用NGEO 审稿策略处理此任务
-  - 帮我将NGEO 审稿策略应用到当前项目中
+  - "Editorial Manager 要我填建议和回避的审稿人，Nature Geoscience 该怎么选？"
+  - "帮我预判 Nature Geoscience 审稿人会挑哪些毛病并提前准备应对"
 ---
 
 # Nature Geoscience Referee Strategy (ngeo-referee-strategy)

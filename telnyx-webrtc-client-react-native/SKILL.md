@@ -17,12 +17,11 @@ tags:
 examples:
   - Use telnyx webrtc client react native for this task
   - Help me apply telnyx webrtc client react native to my current project
-name_zh: "Telnyx WebRTC 客户端 REACT 原生"
-description_zh: >-
-  Telnyx WebRTC 客户端 REACT 原生：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC React Native 客户端"
+description_zh: "使用 @telnyx/react-voice-commons-sdk 构建 React Native VoIP 应用，带 RxJS 响应式状态流、自动生命周期管理、CallKit/ConnectionService 原生通话界面和推送通知，适配 Android 与 iOS。"
 examples_zh:
-  - 使用Telnyx WebRTC 客户端 REACT 原生处理此任务
-  - 帮我将Telnyx WebRTC 客户端 REACT 原生应用到当前项目中
+  - "用 @telnyx/react-voice-commons-sdk 搭一个 React Native VoIP 应用"
+  - "React Native 里怎么接入 CallKit 和推送通知"
 ---
 
 # Telnyx WebRTC - React Native SDK

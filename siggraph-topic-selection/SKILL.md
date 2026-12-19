@@ -15,12 +15,11 @@ tags:
 examples:
   - Use siggraph topic selection for this task
   - Help me apply siggraph topic selection to my current project
-name_zh: "Siggraph 选题定位"
-description_zh: >-
-  Siggraph 选题定位：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 选题定位"
+description_zh: "在立项前判断贡献是否具有图形学形态及适合 SIGGRAPH、SIGGRAPH Asia、直接投 TOG 还是 CVPR、CHI、Eurographics 等周边会议，并决定走双轨还是仅期刊轨道。"
 examples_zh:
-  - 使用Siggraph 选题定位处理此任务
-  - 帮我将Siggraph 选题定位应用到当前项目中
+  - "这个新渲染方法适合投 SIGGRAPH 还是 EGSR？"
+  - "帮我判断项目该走 SIGGRAPH 双轨还是直接投 TOG"
 ---
 
 # SIGGRAPH Topic Selection

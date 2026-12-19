@@ -15,12 +15,11 @@ tags:
 examples:
   - Use public finance research for this task
   - Help me apply public finance research to my current project
-name_zh: "公共金融研究"
-description_zh: >-
-  公共金融研究：面向中文社会科学期刊的学术投稿与评审技能，围绕公共金融研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财政研究投稿定位"
+description_zh: "面向《财政研究》（财政部主管、中国财政学会主办的财政学核心月刊，不收版面费）的选题定位与投稿判断：覆盖财政分权、预算治理与转移支付、税制改革与税负分配、地方债和公共服务绩效，要求制度背景准确、数据口径清楚、机制从财政激励落到经济结果。技能说明篇幅、审稿周期、CNKI 采编系统与摘要关键词体例。"
 examples_zh:
-  - 使用公共金融研究处理此任务
-  - 帮我将公共金融研究应用到当前项目中
+  - "我这篇转移支付与企业投资的实证研究适合投《财政研究》吗，帮我判断选题契合度"
+  - "帮我把这篇税制改革论文改成《财政研究》偏好的叙事，并核对中英文摘要和关键词格式"
 ---
 
 # 《财政研究》投稿（public-finance-research）

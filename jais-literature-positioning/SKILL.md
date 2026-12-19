@@ -16,11 +16,10 @@ examples:
   - Use jais literature positioning for this task
   - Help me apply jais literature positioning to my current project
 name_zh: "JAIS 文献定位"
-description_zh: >-
-  JAIS 文献定位：面向Journal of the Association for Information Systems的学术投稿与评审技能，围绕JAIS 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把《信息系统协会会刊》（JAIS）稿件放进信息系统领域的学术对话，兼顾交叉学科文献、IS 经典与 JAIS 自身脉络，并明确理论将要填补的缺口；不负责构建理论本身。"
 examples_zh:
-  - 使用JAIS 文献定位处理此任务
-  - 帮我将JAIS 文献定位应用到当前项目中
+  - "我的 JAIS 引言只借用了心理学文献，帮我接上 IS 领域的讨论脉络"
+  - "帮我梳理 JAIS 稿件该对话的 IS 经典文献，并指出理论要填补的空白"
 ---
 
 # Literature Positioning (jais-literature-positioning)

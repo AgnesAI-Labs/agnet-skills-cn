@@ -15,12 +15,11 @@ tags:
 examples:
   - Use entrepreneurship theory and practice for this task
   - Help me apply entrepreneurship theory and practice to my current project
-name_zh: "创业理论与实践"
-description_zh: >-
-  创业理论与实践：面向英文社会科学期刊的学术投稿与评审技能，围绕创业理论与实践提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践期刊匹配"
+description_zh: "判断以理论为驱动的创业学稿件是否适合 SAGE 的 Entrepreneurship Theory and Practice（ETP）：该刊横跨定量、定性和概念研究，强调对创业理论的实质贡献，帮助评估契合度、凝练理论框架并预判桌拒风险。"
 examples_zh:
-  - 使用创业理论与实践处理此任务
-  - 帮我将创业理论与实践应用到当前项目中
+  - "我的创业研究概念论文适合投 ETP 吗？它和 JBV 的取向有什么区别"
+  - "帮我按 Entrepreneurship Theory and Practice 的理论贡献标准重写论文贡献段"
 ---
 
 # Entrepreneurship Theory and Practice (entrepreneurship-theory-and-practice)

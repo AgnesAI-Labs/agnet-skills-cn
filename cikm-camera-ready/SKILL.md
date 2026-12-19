@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cikm camera ready for this task
   - Help me apply cikm camera ready to my current project
-name_zh: "CIKM 终稿准备"
-description_zh: >-
-  CIKM 终稿准备：面向CIKM的学术投稿与评审技能，围绕CIKM 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CIKM 最终版准备"
+description_zh: "指导 CIKM 录用论文在通知到 camera-ready 的短窗口内完成 ACM 论文集版本：去匿名、e-rights 与 TAPS 上传、CCS 概念和元数据、保留 GenAI 披露、公开制品链接及会议报告准备。"
 examples_zh:
-  - 使用CIKM 终稿准备处理此任务
-  - 帮我将CIKM 终稿准备应用到当前项目中
+  - "CIKM 论文录用了，投稿到 camera-ready 只有半个月，帮我列出 ACM TAPS 和去匿名待办"
+  - "帮我检查 CIKM camera-ready 的 CCS 概念、GenAI 披露和制品链接是否齐全"
 ---
 
 # CIKM Camera Ready

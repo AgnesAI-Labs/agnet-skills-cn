@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmetrics review process for this task
   - Help me apply sigmetrics review process to my current project
-name_zh: "Sigmetrics 审稿流程"
-description_zh: >-
-  Sigmetrics 审稿流程：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 审稿流程"
+description_zh: "解释 ACM SIGMETRICS 的会议期刊混合模式与双匿名评审，三种首轮结果（带 shepherd 录用、一次性修改、拒绝）、修订稿重投后续滚动截稿、12个月重投限制及其与 IMC、SIGCOMM、NSDI 的差异。"
 examples_zh:
-  - 使用Sigmetrics 审稿流程处理此任务
-  - 帮我将Sigmetrics 审稿流程应用到当前项目中
+  - "SIGMETRICS 的混合会议期刊模式和一次性修改是怎么运作的？"
+  - "SIGMETRICS 被拒后12个月内还能重投吗？"
 ---
 
 # SIGMETRICS Review Process

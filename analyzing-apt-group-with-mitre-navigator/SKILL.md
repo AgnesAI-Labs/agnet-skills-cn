@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing apt group with mitre navigator for this task
   - Help me apply analyzing apt group with mitre navigator to my current project
-name_zh: "分析 APT GROUP MITRE Navigator"
-description_zh: >-
-  分析 APT GROUP MITRE Navigator：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "APT 组织 ATT&CK Navigator 热力图"
+description_zh: "用 attackcti、mitreattack-python 和 stix2 查询 ATT&CK 数据，为单个或多个 APT 组织生成 MITRE ATT&CK Navigator 图层与多层热力图叠加，用于比对威胁组织的技术覆盖、发现检测工程缺口并输出情报报告。"
 examples_zh:
-  - 使用分析 APT GROUP MITRE Navigator处理此任务
-  - 帮我将分析 APT GROUP MITRE Navigator应用到当前项目中
+  - "帮我把 APT29 的 TTP 做成 ATT&CK Navigator 图层，并和我们的检测覆盖叠加对比"
+  - "用 attackcti 查几个 APT 组织的技术，生成多层热力图看检测盲区"
 ---
 # Analyzing APT Group with MITRE ATT&CK Navigator
 

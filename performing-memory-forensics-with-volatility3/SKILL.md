@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing memory forensics with volatility3 for this task
   - Help me apply performing memory forensics with volatility3 to my current project
-name_zh: "执行内存取证 Volatility3"
-description_zh: >-
-  执行内存取证 Volatility3：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Volatility 3 内存取证"
+description_zh: "使用 Volatility 3 分析 RAM 转储，提取运行进程、网络连接、加载模块、凭据和加密密钥，并检测进程镂空、DLL 注入与隐藏 rootkit，适用于磁盘取证不足时的事件响应。"
 examples_zh:
-  - 使用执行内存取证 Volatility3处理此任务
-  - 帮我将执行内存取证 Volatility3应用到当前项目中
+  - "这个可疑主机的内存 dump 用 Volatility 3 分析进程和网络连接"
+  - "从 RAM 镜像里提取凭据和加密密钥，并检查有没有进程镂空"
 ---
 
 # Performing Memory Forensics with Volatility 3

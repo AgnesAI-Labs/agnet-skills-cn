@@ -17,12 +17,11 @@ tags:
 examples:
   - Use analyzing threat actor ttps with mitre navigator for this task
   - Help me apply analyzing threat actor ttps with mitre navigator to my current project
-name_zh: "分析威胁行为者 TTPS MITRE Navigator"
-description_zh: >-
-  分析威胁行为者 TTPS MITRE Navigator：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MITRE Navigator 威胁组织 TTP 映射"
+description_zh: "用 attackcti 通过 STIX/TAXII 查询 ATT&CK 数据，把 APT 组织的 TTP 映射生成 ATT&CK Navigator 图层文件，可视化对比多个组织的技术画像并评估防御覆盖缺口。"
 examples_zh:
-  - 使用分析威胁行为者 TTPS MITRE Navigator处理此任务
-  - 帮我将分析威胁行为者 TTPS MITRE Navigator应用到当前项目中
+  - "用 attackcti 查这个 APT 组织的技术并生成 Navigator 图层文件"
+  - "把两个 APT 组织的 TTP 图层叠加，对比我们哪些技术没覆盖到"
 ---
 # Analyzing Threat Actor TTPs with MITRE Navigator
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cie did identification for this task
   - Help me apply cie did identification to my current project
-name_zh: "CIE DID 识别"
-description_zh: >-
-  CIE DID 识别：面向China Industrial Economics的学术投稿与评审技能，围绕CIE DID 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济多期 DID 识别"
+description_zh: "针对《中国工业经济》稿件中的多期或交错 DID 与事件研究：要求画平行趋势事件研究图、做安慰剂检验，并在处理时点变化时使用 Callaway-Sant'Anna、Sun-Abraham、de Chaisemartin-D'Haultfœuille、Goodman-Bacon 等异质性稳健估计量。"
 examples_zh:
-  - 使用CIE DID 识别处理此任务
-  - 帮我将CIE DID 识别应用到当前项目中
+  - "我的多期 DID 只声明平行趋势没画事件研究图，按《中国工业经济》红线补上"
+  - "交错处理时点用了 TWFE，怎么改成现代异质性稳健估计量？"
 ---
 
 # 识别策略：多期 DID / 事件研究（cie-did-identification）

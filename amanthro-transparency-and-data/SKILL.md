@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amanthro transparency and data for this task
   - Help me apply amanthro transparency and data to my current project
-name_zh: "Amanthro 透明度与数据"
-description_zh: >-
-  Amanthro 透明度与数据：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 透明度与数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家伦理与数据透明"
+description_zh: "处理 AA 稿件的伦理与数据透明：知情同意、匿名化、保护弱势对话者、遗产与文物归还义务，以及哪些能共享、哪些不能共享，依据 AAA 伦理原则与关怀伦理规划，非简单复现包。"
 examples_zh:
-  - 使用Amanthro 透明度与数据处理此任务
-  - 帮我将Amanthro 透明度与数据应用到当前项目中
+  - "我的访谈对象是脆弱群体，帮我在 AA 稿件里写清知情同意和匿名保护方案"
+  - "涉及原住民遗产材料，哪些能交数据共享、哪些涉及归还义务要说明"
 ---
 
 # Ethics, Consent & Accountability (amanthro-transparency-and-data)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing threat landscape with misp for this task
   - Help me apply analyzing threat landscape with misp to my current project
-name_zh: "分析威胁景观 MISP"
-description_zh: >-
-  分析威胁景观 MISP：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MISP 威胁态势分析"
+description_zh: "通过 PyMISP 查询 MISP 实例，统计事件数量、IOC 类型分布、威胁组织 galaxy 聚类和标签趋势，并生成带时间趋势的威胁态势报告，适合总结主要威胁组织或恶意家族。"
 examples_zh:
-  - 使用分析威胁景观 MISP处理此任务
-  - 帮我将分析威胁景观 MISP应用到当前项目中
+  - "用 PyMISP 拉一下最近三个月的事件，统计主要威胁组织和恶意家族排名"
+  - "基于 MISP 数据生成一份带时间趋势的威胁态势报告"
 ---
 
 

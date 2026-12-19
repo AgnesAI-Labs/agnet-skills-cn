@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mlsys submission for this task
   - Help me apply mlsys submission to my current project
-name_zh: "MLSYS 投稿"
-description_zh: >-
-  MLSYS 投稿：面向MLSys的学术投稿与评审技能，围绕MLSYS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 投稿检查"
+description_zh: "在截止前审查 MLSys 投稿的 OpenReview 就绪情况：双栏 10 页正文（不含参考文献）、单独的附录上传、允许同时挂 arXiv 的双盲规则、research 与 industrial track 的不同要求、双投例外和样式包合规，并排查桌拒风险。"
 examples_zh:
-  - 使用MLSYS 投稿处理此任务
-  - 帮我将MLSYS 投稿应用到当前项目中
+  - "投 MLSys 前帮我核对格式：10 页双栏、附录分文件上传和双盲规则都满足吗？"
+  - "帮我看看这篇 MLSys 稿件有哪些可能被 desk reject 的问题，industrial track 要不要选"
 ---
 
 # MLSys Submission

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building c2 infrastructure with sliver framework for this task
   - Help me apply building c2 infrastructure with sliver framework to my current project
-name_zh: "构建 C2 基础设施 Sliver 框架"
-description_zh: >-
-  构建 C2 基础设施 Sliver 框架：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Sliver C2 基础设施部署"
+description_zh: "部署并加固 Sliver C2 团队服务器（BishopFox 的 Go 语言对抗模拟框架），配置 mTLS、HTTP/S、DNS、WireGuard 等多协议监听器、重定向器、域前置和多操作员支持，用于授权的红队行动。"
 examples_zh:
-  - 使用构建 C2 基础设施 Sliver 框架处理此任务
-  - 帮我将构建 C2 基础设施 Sliver 框架应用到当前项目中
+  - "用 Sliver 搭一套带 mTLS 和 HTTPS 监听器的团队服务器，并配好多操作员账号"
+  - "生成 Sliver beacon 植入并配置重定向器和域前置"
 ---
 # Building C2 Infrastructure with Sliver Framework
 

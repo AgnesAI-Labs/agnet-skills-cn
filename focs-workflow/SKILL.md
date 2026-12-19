@@ -14,12 +14,11 @@ tags:
 examples:
   - Use focs workflow for this task
   - Help me apply focs workflow to my current project
-name_zh: "FOCS 工作流程"
-description_zh: >-
-  FOCS 工作流程：面向FOCS的学术投稿与评审技能，围绕FOCS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FOCS 项目流程"
+description_zh: "端到端规划 FOCS 投稿周期：从 4 月 1 日截止倒推排期，管理提交后夏季的等待与评审，协同 STOC 节奏，准备 11 月会议，并安排下一届 FOCS 的再次尝试。"
 examples_zh:
-  - 使用FOCS 工作流程处理此任务
-  - 帮我将FOCS 工作流程应用到当前项目中
+  - "帮我按 FOCS 四月截止日期倒排这一年的研究和投稿计划"
+  - "FOCS 今年没赶上，下一届的投稿时间线该怎么安排？"
 ---
 
 # FOCS Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use interspeech author response for this task
   - Help me apply interspeech author response to my current project
-name_zh: "Interspeech 作者回复"
-description_zh: >-
-  Interspeech 作者回复：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 审稿回复"
+description_zh: "在 INTERSPEECH 的审稿回复窗口内处理三位以上科学与工程背景混杂的审稿人：用四页正文里已有的证据回应 WER/MOS 质疑、保持匿名，并写给六月做 meta-review 的领域主席。"
 examples_zh:
-  - 使用Interspeech 作者回复处理此任务
-  - 帮我将Interspeech 作者回复应用到当前项目中
+  - "INTERSPEECH 的 rebuttal 快截止了，帮我回应对 WER 提升不显著的质疑"
+  - "三位审稿人对 MOS 实验意见不一致，INTERSPEECH 的回复该怎么写？"
 ---
 
 # INTERSPEECH Author Response

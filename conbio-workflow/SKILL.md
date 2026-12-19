@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conbio workflow for this task
   - Help me apply conbio workflow to my current project
-name_zh: "Conbio 工作流程"
-description_zh: >-
-  Conbio 工作流程：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学投稿流程"
+description_zh: "《Conservation Biology》投稿的总入口，按科研生命周期和文章类型（Contributed Paper、Research Note、Review、Essay、Conservation Practice and Policy、Comment）把用户路由到合适的 conbio 子技能。"
 examples_zh:
-  - 使用Conbio 工作流程处理此任务
-  - 帮我将Conbio 工作流程应用到当前项目中
+  - "我刚有了一个保护生物学研究想法，该从哪一步开始？"
+  - "我的 Conservation Biology 稿件做到一半了，下一步该用哪个流程？"
 ---
 
 # Conservation Biology Workflow Router (conbio-workflow)

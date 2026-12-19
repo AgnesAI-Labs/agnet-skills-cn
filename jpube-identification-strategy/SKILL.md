@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpube identification strategy for this task
   - Help me apply jpube identification strategy to my current project
-name_zh: "JPUBE 识别策略"
-description_zh: >-
-  JPUBE 识别策略：面向Journal of Public Economics的学术投稿与评审技能，围绕JPUBE 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共经济学杂志识别策略"
+description_zh: "当因果识别成为 JPubE 稿件瓶颈时，检验并打磨设计：税制折点或断点处的聚束、回归扭结 RKD、改革推行的 DiD、政策工具变量、资格门槛 RDD，并按公共财政规范做压力测试。"
 examples_zh:
-  - 使用JPUBE 识别策略处理此任务
-  - 帮我将JPUBE 识别策略应用到当前项目中
+  - "我的 JPubE 稿子用的是交错 DID，帮我评估够不够公共财政的识别标准"
+  - "聚束估计的反事实密度怎么构造才经得起审稿人质疑"
 ---
 
 # Identification Strategy (jpube-identification-strategy)

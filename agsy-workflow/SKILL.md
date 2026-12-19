@@ -14,12 +14,11 @@ tags:
 examples:
   - Use agsy workflow for this task
   - Help me apply agsy workflow to my current project
-name_zh: "AGSY 工作流程"
-description_zh: >-
-  AGSY 工作流程：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统项目流程"
+description_zh: "《农业系统》（Agricultural Systems）投稿的入口路由：先确认稿件具有真正的系统问题与合适文章类型，再按生命周期分发到相应的 agsy-* 子技能，负责调度而不起草内容。"
 examples_zh:
-  - 使用AGSY 工作流程处理此任务
-  - 帮我将AGSY 工作流程应用到当前项目中
+  - "准备写一篇 AgSy 论文，帮我判断该用哪些技能和文章类型"
+  - "审稿意见回来了，AgSy 流程里下一步该用哪个技能？"
 ---
 
 # Agricultural Systems Workflow Router (agsy-workflow)

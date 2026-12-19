@@ -15,12 +15,11 @@ tags:
 examples:
   - Use molecular biology and evolution for this task
   - Help me apply molecular biology and evolution to my current project
-name_zh: "分子生物与演进"
-description_zh: >-
-  分子生物与演进：面向英文学术期刊的学术投稿与评审技能，围绕分子生物与演进提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "分子生物学与进化期刊匹配"
+description_zh: "判断分子进化稿件是否适合 SMBE 旗舰刊 Molecular Biology and Evolution（MBE）：该刊由牛津大学出版社出版，覆盖分子进化、群体遗传、系统发育和进化改变的分子基础，看重方法严谨性、显式进化模型下的推断，以及基因组数据与进化理论的整合。"
 examples_zh:
-  - 使用分子生物与演进处理此任务
-  - 帮我将分子生物与演进应用到当前项目中
+  - "我这篇用全基因组数据做群体遗传推断的论文适不适合投 MBE？"
+  - "MBE 要求显式进化模型下的推断，帮我检查这篇系统发育分析的方法学够不够严谨"
 ---
 
 # Molecular Biology and Evolution (molecular-biology-and-evolution)

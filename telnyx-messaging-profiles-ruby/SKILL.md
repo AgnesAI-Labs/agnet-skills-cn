@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx messaging profiles ruby for this task
   - Help me apply telnyx messaging profiles ruby to my current project
-name_zh: "Telnyx 消息配置 Ruby"
-description_zh: >-
-  Telnyx 消息配置 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 消息配置文件（Ruby）"
+description_zh: "Telnyx Ruby SDK 示例，创建和管理消息配置文件，配置号码池、粘性发送（sticky sender）、地理位置匹配（geomatch）和短代码，说明 API Key 读取与错误处理方式。"
 examples_zh:
-  - 使用Telnyx 消息配置 Ruby处理此任务
-  - 帮我将Telnyx 消息配置 Ruby应用到当前项目中
+  - "用 Ruby SDK 新建一个消息配置文件，配置号码池、粘性发送和地理位置匹配"
+  - "用 Ruby SDK，给高量短信活动配置带短代码的 messaging profile 并绑定号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

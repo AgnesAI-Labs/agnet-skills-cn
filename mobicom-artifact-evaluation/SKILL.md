@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobicom artifact evaluation for this task
   - Help me apply mobicom artifact evaluation to my current project
-name_zh: "Mobicom 制品评估"
-description_zh: >-
-  Mobicom 制品评估：面向MobiCom的学术投稿与评审技能，围绕Mobicom 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 产物评估"
+description_zh: "打包 MobiCom 制品交给产物评估委员会：在三枚 ACM 徽章之间按能证明的程度做取舍，为没有 radios 的评审设计硬件可选的复现路径，写出证明功能可用的 smoke run，并公开代码、数据与 trace。"
 examples_zh:
-  - 使用Mobicom 制品评估处理此任务
-  - 帮我将Mobicom 制品评估应用到当前项目中
+  - "MobiCom 录用了，帮我根据没有无线测试床的评审条件准备 artifact 和 smoke run"
+  - "三枚 ACM 徽章里我们能冲 Results Reproduced 吗？帮我评估需要准备什么"
 ---
 
 # MobiCom Artifact Evaluation

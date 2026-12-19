@@ -16,12 +16,11 @@ tags:
 examples:
   - Use aaai conference on artificial intelligence for this task
   - Help me apply aaai conference on artificial intelligence to my current project
-name_zh: "AAAI 会议人工智能"
-description_zh: >-
-  AAAI 会议人工智能：面向计算机科学会议的学术投稿与评审技能，围绕AAAI 会议人工智能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI 人工智能会议匹配"
+description_zh: "评估一篇 AI/ML 论文是否适合投 AAAI Conference on Artificial Intelligence，并从会议定位、证据标准、投稿周期检查、审稿回复策略和桌拒风险说明如何把稿件改写成该会议偏好的广泛 AI 叙事。"
 examples_zh:
-  - 使用AAAI 会议人工智能处理此任务
-  - 帮我将AAAI 会议人工智能应用到当前项目中
+  - "这篇论文投 AAAI 主会合适吗，还是更适合 NeurIPS 或 IJCAI？"
+  - "帮我把这篇期刊风格的稿件改写成符合 AAAI 会议评审口味的叙事"
 ---
 
 # AAAI Conference on Artificial Intelligence (AAAI)

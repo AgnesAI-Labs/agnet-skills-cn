@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asr workflow for this task
   - Help me apply asr workflow to my current project
-name_zh: "ASR 工作流程"
-description_zh: >-
-  ASR 工作流程：面向American Sociological Review的学术投稿与评审技能，围绕ASR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论投稿流程"
+description_zh: "作为 American Sociological Review 投稿入口，根据稿件所处生命周期和稿件类型（1.5 万字内的 Article 或 3000 字内的 Comment/Reply）派发到对应的 ASR 子技能。"
 examples_zh:
-  - 使用ASR 工作流程处理此任务
-  - 帮我将ASR 工作流程应用到当前项目中
+  - "我准备向 ASR 投稿，应该从哪个环节开始？"
+  - "我是回复已发表 ASR 文章的 Comment，帮我理一下该用哪些技能"
 ---
 
 # ASR Workflow Router (asr-workflow)

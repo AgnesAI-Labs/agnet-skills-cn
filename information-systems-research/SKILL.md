@@ -15,12 +15,11 @@ tags:
 examples:
   - Use information systems research for this task
   - Help me apply information systems research to my current project
-name_zh: "信息系统研究"
-description_zh: >-
-  信息系统研究：面向英文社会科学期刊的学术投稿与评审技能，围绕信息系统研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISR 期刊匹配"
+description_zh: "判断信息系统行为、经济或设计科学稿件是否适合投 Information Systems Research（ISR）：关注理论贡献、分析模型与计量识别取向，并核对写作体例、官方投稿要求与直接拒稿风险。"
 examples_zh:
-  - 使用信息系统研究处理此任务
-  - 帮我将信息系统研究应用到当前项目中
+  - "我的信息系统实证论文适合投 ISR 还是 MISQ？"
+  - "按 ISR 的定位帮我评估这篇设计科学稿件的贡献够不够"
 ---
 
 # Information Systems Research (information-systems-research)

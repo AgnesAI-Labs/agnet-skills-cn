@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jel writing style for this task
   - Help me apply jel writing style to my current project
-name_zh: "JEL 写作风格"
-description_zh: >-
-  JEL 写作风格：面向Journal of Economic Literature的学术投稿与评审技能，围绕JEL 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济文献杂志写作风格"
+description_zh: "《经济文献杂志》综述要写出权威、可读、长文且有路标的风格：面向非本领域经济学家讲授该领域，开头有力度，摘要写成综述式摘要而非「我们发现」式论文摘要。"
 examples_zh:
-  - 使用JEL 写作风格处理此任务
-  - 帮我将JEL 写作风格应用到当前项目中
+  - "我的 JEL 综述开头铺陈太多，帮我按综述口吻重写引言"
+  - "把这篇综述的摘要改成 JEL 风格，让别人一眼看出领域全貌"
 ---
 
 # JEL Writing Style — the Survey Voice (jel-writing-style)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use imfer robustness for this task
   - Help me apply imfer robustness to my current project
-name_zh: "IMFER 稳健性"
-description_zh: >-
-  IMFER 稳健性：面向IMF Economic Review的学术投稿与评审技能，围绕IMFER 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMF Economic Review 稳健性检验"
+description_zh: "为 IMF Economic Review 的核心跨国估计设计稳健性检验组合：覆盖设定、样本、国家构成、汇率与平减约定及推断方式，排除少数国家或单一危机事件的驱动，并说明结论在合理替代方案下仍能指导政策。"
 examples_zh:
-  - 使用IMFER 稳健性处理此任务
-  - 帮我将IMFER 稳健性应用到当前项目中
+  - "审稿人怀疑我的 IMF Economic Review 结果由几个国家驱动，帮我设计国家构成和样本窗口的稳健性检验"
+  - "帮我给核心估计补齐 IMF Economic Review 审稿人期待的稳健性组合"
 ---
 
 # Robustness Suite (imfer-robustness)

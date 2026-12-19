@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the econometrics journal for this task
   - Help me apply the econometrics journal to my current project
-name_zh: "计量经济期刊"
-description_zh: >-
-  计量经济期刊：面向英文社会科学期刊的学术投稿与评审技能，围绕计量经济期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（EctJ）期刊匹配"
+description_zh: "判断计量经济学稿件是否适合投英国皇家经济学会的 The Econometrics Journal：该刊偏理论与方法，收录新估计量、推断程序与计量理论结果，评估方法学推进程度、技术深度、体例与桌拒要点。"
 examples_zh:
-  - 使用计量经济期刊处理此任务
-  - 帮我将计量经济期刊应用到当前项目中
+  - "我提出了一个新的工具变量估计量，适合投 The Econometrics Journal 吗"
+  - "按 EctJ 的计量理论标准帮我评估这篇推断方法论文的贡献和证明要求"
 ---
 
 # The Econometrics Journal (the-econometrics-journal)

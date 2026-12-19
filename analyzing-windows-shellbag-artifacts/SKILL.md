@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing windows shellbag artifacts for this task
   - Help me apply analyzing windows shellbag artifacts to my current project
-name_zh: "分析 Windows Shellbag 制品"
-description_zh: >-
-  分析 Windows Shellbag 制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows Shellbag 痕迹分析"
+description_zh: "用 SBECmd 和 Shellbags Explorer 分析 Windows Shellbag（BagMRU）注册表痕迹，还原用户在资源管理器中浏览过的文件夹，包括已删除的目录、移动介质和网络共享，证明用户对特定目录的访问行为。"
 examples_zh:
-  - 使用分析 Windows Shellbag 制品处理此任务
-  - 帮我将分析 Windows Shellbag 制品应用到当前项目中
+  - "分析这个用户的 Shellbag 记录，看看他浏览过哪些移动硬盘和网络共享目录"
+  - "用 SBECmd 解析 NTUSER.DAT 的 BagMRU，证明该用户访问过已删除的文件夹"
 ---
 
 # Analyzing Windows Shellbag Artifacts

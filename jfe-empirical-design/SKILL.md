@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfe empirical design for this task
   - Help me apply jfe empirical design to my current project
-name_zh: "JFE 实证设计"
-description_zh: >-
-  JFE 实证设计：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 实证设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志实证设计"
+description_zh: "敲定《金融经济学杂志》（JFE）稿件的测量与估计层面选择：因子构建、组合排序、Fama-MacBeth 与 GMM、标准误聚类和多重检验纪律。适合在审稿人盯变量定义与推断细节之前自查。"
 examples_zh:
-  - 使用JFE 实证设计处理此任务
-  - 帮我将JFE 实证设计应用到当前项目中
+  - "按 JFE 的偏好检查我的组合排序，断点、加权和变量定义都说清楚了吗？"
+  - "我的面板回归只按公司聚类，感觉需要双维聚类，怎么报告标准误？"
 ---
 
 # Empirical Design & Inference (jfe-empirical-design)

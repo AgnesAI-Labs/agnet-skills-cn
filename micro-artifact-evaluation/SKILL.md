@@ -15,12 +15,11 @@ tags:
 examples:
   - Use micro artifact evaluation for this task
   - Help me apply micro artifact evaluation to my current project
-name_zh: "MICRO 制品评估"
-description_zh: >-
-  MICRO 制品评估：面向MICRO的学术投稿与评审技能，围绕MICRO 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MICRO 产物评估"
+description_zh: "为 MICRO 录用论文的产后产物评估做准备，打包模拟器、配置、轨迹和脚本以便评估者复现论文图表，争取 ACM 可用、功能与可复现徽章，处理授权负载和长时模拟，并冲刺可选的产物附录。"
 examples_zh:
-  - 使用MICRO 制品评估处理此任务
-  - 帮我将MICRO 制品评估应用到当前项目中
+  - "帮我为 MICRO 录用论文打包匿名模拟器、配置和脚本冲可复现徽章"
+  - "MICRO 产物评估要重跑长时模拟，帮我整理产物清单和运行说明"
 ---
 
 # MICRO Artifact Evaluation

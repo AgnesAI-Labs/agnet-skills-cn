@@ -16,11 +16,10 @@ examples:
   - Use ecai review process for this task
   - Help me apply ecai review process to my current project
 name_zh: "ECAI 审稿流程"
-description_zh: >-
-  ECAI 审稿流程：面向ECAI的学术投稿与评审技能，围绕ECAI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "梳理 ECAI 投稿的评审机制：双盲单轮评审、summary-reject 初筛、领域主席与资深程序委员会、唯一一次作者答复窗口，以及直接给出录用或拒稿而无大修轮次；并比较 IJCAI-ECAI 2026 联合形式与 AAAI、AAMAS 等会议的差异。"
 examples_zh:
-  - 使用ECAI 审稿流程处理此任务
-  - 帮我将ECAI 审稿流程应用到当前项目中
+  - "ECAI 的 review process 是怎样的？summary-reject 阶段会怎么筛选论文？"
+  - "我的 ECAI 投稿收到拒稿没有大修机会，按这个审稿流程我下一步该怎么做？"
 ---
 
 # ECAI Review Process

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing zero trust for saas applications for this task
   - Help me apply implementing zero trust for saas applications to my current project
-name_zh: "实施零信任 SAAS 应用"
-description_zh: >-
-  实施零信任 SAAS 应用：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SaaS 应用零信任访问"
+description_zh: "通过 CASB/SSPM 部署、条件访问策略、OAuth 应用治理和会话级 DLP 保护 Microsoft 365、Google Workspace、Salesforce、Slack 等 SaaS 应用，要求 MFA 与设备合规，并发现影子 IT、限制敏感数据外泄。"
 examples_zh:
-  - 使用实施零信任 SAAS 应用处理此任务
-  - 帮我将实施零信任 SAAS 应用应用到当前项目中
+  - "给 Microsoft 365 和 Salesforce 配置要求 MFA 与合规设备才能访问的条件访问策略"
+  - "用 CASB 盘点员工在用的影子 SaaS 应用，并限制高风险 OAuth 授权"
 ---
 
 # Implementing Zero Trust for SaaS Applications

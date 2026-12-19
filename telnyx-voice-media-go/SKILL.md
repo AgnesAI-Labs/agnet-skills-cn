@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice media go for this task
   - Help me apply telnyx voice media go to my current project
-name_zh: "Telnyx 语音媒体 Go"
-description_zh: >-
-  Telnyx 语音媒体 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音媒体播放（Go）"
+description_zh: "Go SDK 的 Telnyx 语音媒体操作：播放音频文件、调用文本转语音播报、开始或停止通话录音，面向 IVR 与客服质检录音场景。"
 examples_zh:
-  - 使用Telnyx 语音媒体 Go处理此任务
-  - 帮我将Telnyx 语音媒体 Go应用到当前项目中
+  - "用 Go SDK 在通话中播放音频并开始录音"
+  - "Go 里怎么用文本转语音给呼叫方播报"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

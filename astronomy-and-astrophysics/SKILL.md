@@ -14,12 +14,11 @@ tags:
 examples:
   - Use astronomy and astrophysics for this task
   - Help me apply astronomy and astrophysics to my current project
-name_zh: "天文学与天体物理"
-description_zh: >-
-  天文学与天体物理：面向英文学术期刊的学术投稿与评审技能，围绕天文学与天体物理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "A&A 期刊匹配"
+description_zh: "面向 Astronomy & Astrophysics（EDP Sciences 出版的欧洲天文学旗舰刊）的投稿匹配指导，涵盖期刊定位、选题框定、观测与方法证据门槛、写作风格、投稿前复核和桌拒风险判断。"
 examples_zh:
-  - 使用天文学与天体物理处理此任务
-  - 帮我将天文学与天体物理应用到当前项目中
+  - "我这篇天文观测论文适不适合投 A&A？"
+  - "帮我把论文按 A&A 的格式和证据要求做一次投稿前检查"
 ---
 
 # Astronomy & Astrophysics (astronomy-and-astrophysics)

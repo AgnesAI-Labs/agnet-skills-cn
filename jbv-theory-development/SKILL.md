@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbv theory development for this task
   - Help me apply jbv theory development to my current project
-name_zh: "JBV 理论发展"
-description_zh: >-
-  JBV 理论发展：面向Journal of Business Venturing的学术投稿与评审技能，围绕JBV 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "企业创业杂志理论构建"
+description_zh: "为 Journal of Business Venturing 稿件搭建创业现象的理论论证：用经济学、心理学或社会学构建跨学科机制，并在假设检验式推理与叙事或解释型理论之间做选择。"
 examples_zh:
-  - 使用JBV 理论发展处理此任务
-  - 帮我将JBV 理论发展应用到当前项目中
+  - "我的假设只是说 A 和 B 相关，帮我按 JBV 的要求补一个关于创业者机会识别的跨学科机制"
+  - "这篇 Journal of Business Venturing 论文到底该走演绎假设还是叙事型理论，帮我判断一下"
 ---
 
 # Theory Development (jbv-theory-development)

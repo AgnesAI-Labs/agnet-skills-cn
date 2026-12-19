@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amann revision for this task
   - Help me apply amann revision to my current project
-name_zh: "AMANN 修订"
-description_zh: >-
-  AMANN 修订：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴返修回复"
+description_zh: "回应管理学会年鉴的提案决定信或完整综述的审稿信，处理框架与态度、覆盖缺口、平衡性以及可读性等意见，起草逐条答复信和修改计划。"
 examples_zh:
-  - 使用AMANN 修订处理此任务
-  - 帮我将AMANN 修订应用到当前项目中
+  - "Annals 审稿意见说我的综述没有真正的框架，帮我写逐条回复和修改计划"
+  - "收到 Annals 提案的 revise and resubmit，帮我分析该改什么并起草答复"
 ---
 
 # Revision & Response for a Review (amann-revision)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jaar submission for this task
   - Help me apply jaar submission to my current project
-name_zh: "JAAR 投稿"
-description_zh: >-
-  JAAR 投稿：面向Journal of the American Academy of Religion的学术投稿与评审技能，围绕JAAR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAAR 投稿检查"
+description_zh: "在经 ScholarOne/Manuscript Central 投 JAAR 前做最后预检：匿名正文与单独标题页、广泛意义的首段框定、篇幅与摘要限制、正文内引文格式和刊物惯例；最常被退回的两个问题是只谈子领域和匿名不彻底。"
 examples_zh:
-  - 使用JAAR 投稿处理此任务
-  - 帮我将JAAR 投稿应用到当前项目中
+  - "明天就要交 JAAR 了，帮我检查正文匿名和标题页是否分开、格式是否合规"
+  - "帮我对照 JAAR 的投稿清单检查一下摘要、篇幅和正文引文格式"
 ---
 
 # Submission Preflight (jaar-submission)

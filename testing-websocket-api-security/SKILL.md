@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing websocket api security for this task
   - Help me apply testing websocket api security to my current project
-name_zh: "测试 Websocket 接口安全"
-description_zh: >-
-  测试 Websocket 接口安全：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WebSocket API 安全测试"
+description_zh: "测试 WebSocket 接口的握手鉴权缺失、跨站 WebSocket 劫持（CSWSH）、消息注入、输入校验不足、消息泛洪 DoS 和信息泄露，使用 Burp Suite 拦截 WebSocket 帧并用 wscat 构造载荷。"
 examples_zh:
-  - 使用测试 Websocket 接口安全处理此任务
-  - 帮我将测试 Websocket 接口安全应用到当前项目中
+  - "帮我检查这个 wss 接口握手时有没有校验 token，能否被 CSWSH 劫持"
+  - "用 Burp 拦截 WebSocket 消息，测试消息注入和输入校验问题"
 ---
 # Testing WebSocket API Security
 

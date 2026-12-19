@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aaai writing style for this task
   - Help me apply aaai writing style to my current project
-name_zh: "AAAI 写作风格"
-description_zh: >-
-  AAAI 写作风格：面向AAAI的学术投稿与评审技能，围绕AAAI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI 写作规范"
+description_zh: "按 AAAI 面向广泛 AI 审稿人的口味修改论文写作：第一页清楚写出问题、贡献与证据，适配双栏排版，精简新颖性表述，与可复现性清单保持一致，并谨慎陈述局限、伦理和 AI 能力主张。"
 examples_zh:
-  - 使用AAAI 写作风格处理此任务
-  - 帮我将AAAI 写作风格应用到当前项目中
+  - "帮我重写 AAAI 论文首页，让非本领域的审稿人一分钟内看懂贡献"
+  - "这篇稿子里有「接近人类水平」的说法，按 AAAI 风格该怎么改得更审慎？"
 ---
 
 # AAAI Writing Style

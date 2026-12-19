@@ -16,11 +16,10 @@ examples:
   - Use osdi topic selection for this task
   - Help me apply osdi topic selection to my current project
 name_zh: "OSDI 选题定位"
-description_zh: >-
-  OSDI 选题定位：面向OSDI的学术投稿与评审技能，围绕OSDI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断系统项目是否适合投 OSDI，以及选 Research 还是 Operational Systems 赛道：用“必须有真实构建与测量”的标准检验，并对照 SOSP、NSDI、FAST、EuroSys 和 ATC 给出改投建议。"
 examples_zh:
-  - 使用OSDI 选题定位处理此任务
-  - 帮我将OSDI 选题定位应用到当前项目中
+  - "我这个系统项目适合投 OSDI 吗，还是应该去 SOSP 或 NSDI"
+  - "帮我在 OSDI 的 Research 和 Operational Systems 两个赛道之间做选择"
 ---
 
 # OSDI Topic Selection

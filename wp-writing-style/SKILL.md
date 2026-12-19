@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wp writing style for this task
   - Help me apply wp writing style to my current project
-name_zh: "WP 写作风格"
-description_zh: >-
-  WP 写作风格：面向World Politics的学术投稿与评审技能，围绕WP 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治写作风格"
+description_zh: "打磨《世界政治》稿件行文，使其对研究其他案例的比较政治与国际关系读者友好，遵循作者-年份体例，并控制 12,500 词（含注释与参考文献）、150 词摘要和 15 页补充材料上限。"
 examples_zh:
-  - 使用WP 写作风格处理此任务
-  - 帮我将WP 写作风格应用到当前项目中
+  - "帮我按世界政治的体例把这篇稿子压到 12500 词以内，同时保留跨案例的说服力"
+  - "这篇世界政治论文的匿名版本还有自我引用露馅，帮我做提交前的最后打磨"
 ---
 
 # Writing Style (wp-writing-style)

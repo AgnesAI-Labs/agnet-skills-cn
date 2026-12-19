@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcadcg submission for this task
   - Help me apply jcadcg submission to my current project
-name_zh: "Jcadcg 投稿"
-description_zh: >-
-  Jcadcg 投稿：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报投稿检查"
+description_zh: "上传官网 jcad.cn 之前给《计算机辅助设计与图形学学报》稿件做投稿就绪审计：核对 DOC/PDF/ZIP/RAR 电子版、20 字以内的题目、中英文摘要与关键词、TP 中图分类号、GB/T 7714 中英文对照参考文献、图形结果与演示视频匿名化、查重及栏目归属和退稿风险。"
 examples_zh:
-  - 使用Jcadcg 投稿处理此任务
-  - 帮我将Jcadcg 投稿应用到当前项目中
+  - "帮我按《计算机辅助设计与图形学学报》的投稿须知检查这份 PDF 的格式和匿名化"
+  - "这篇可视化论文准备投《计算机辅助设计与图形学学报》，题目超过 20 字了，帮我压缩并检查摘要和中图分类号"
 ---
 
 # 《计算机辅助设计与图形学学报》投稿就绪审计

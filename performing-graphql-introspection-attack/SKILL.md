@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing graphql introspection attack for this task
   - Help me apply performing graphql introspection attack to my current project
-name_zh: "执行 GraphQL Introspection 攻击"
-description_zh: >-
-  执行 GraphQL Introspection 攻击：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GraphQL 内省攻击"
+description_zh: "通过 GraphQL 内省查询提取完整 API 架构（类型、查询、变更、订阅和字段定义），绘制攻击面，并测试查询深度/复杂度限制、批量查询攻击、别名爆破和嵌套查询 DoS 等 GraphQL 特有弱点。"
 examples_zh:
-  - 使用执行 GraphQL Introspection 攻击处理此任务
-  - 帮我将执行 GraphQL Introspection 攻击应用到当前项目中
+  - "对这个 GraphQL 端点跑内省查询，把完整 schema 和敏感 mutation 列出来"
+  - "即使关闭了内省，也试试从错误信息里还原 schema 并测试别名爆破"
 ---
 # Performing GraphQL Introspection Attack
 

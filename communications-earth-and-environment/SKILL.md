@@ -15,12 +15,11 @@ tags:
 examples:
   - Use communications earth and environment for this task
   - Help me apply communications earth and environment to my current project
-name_zh: "Communications 地球与环境"
-description_zh: >-
-  Communications 地球与环境：面向农业与环境期刊的学术投稿与评审技能，围绕Communications 地球与环境提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球与环境通讯期刊匹配"
+description_zh: "判断地球、环境或行星科学稿件是否适合投 Communications Earth & Environment，并帮助按该刊「扎实、完整、面向广泛读者」的推进标准重新框定，涵盖 Nature Portfolio 的报告与数据规范、写作风格和桌拒情形。"
 examples_zh:
-  - 使用Communications 地球与环境处理此任务
-  - 帮我将Communications 地球与环境应用到当前项目中
+  - "这篇气候模型论文适不适合投 Communications Earth & Environment？帮我评估匹配度"
+  - "帮我按 Communications Earth & Environment 的广泛读者要求重新写摘要和引言"
 ---
 
 # Communications Earth & Environment (communications-earth-and-environment)

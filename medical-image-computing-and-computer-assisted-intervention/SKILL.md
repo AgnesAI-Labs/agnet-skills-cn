@@ -18,12 +18,11 @@ tags:
 examples:
   - Use medical image computing and computer assisted intervention for this task
   - Help me apply medical image computing and computer assisted intervention to my current project
-name_zh: "医疗镜像计算计算机 Assisted Intervention"
-description_zh: >-
-  医疗镜像计算计算机 Assisted Intervention：面向计算机科学会议的学术投稿与评审技能，围绕医疗镜像计算计算机 Assisted Intervention提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MICCAI 投稿定位"
+description_zh: "评估医学影像人工智能稿件是否适合 MICCAI 会议，关注医学影像分析、影像引导干预、计算解剖和临床验证，考察临床任务落点、稳健验证和效用表述，并提示投稿周期、反驳与桌拒风险。"
 examples_zh:
-  - 使用医疗镜像计算计算机 Assisted Intervention处理此任务
-  - 帮我将医疗镜像计算计算机 Assisted Intervention应用到当前项目中
+  - "我这个医学影像分割论文适合投 MICCAI 吗"
+  - "帮我按 MICCAI 的评审标准检查临床验证设计是不是过于乐观"
 ---
 
 # International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)

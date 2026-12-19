@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cte rebuttal for this task
   - Help me apply cte rebuttal to my current project
-name_zh: "CTE 审稿回复"
-description_zh: >-
-  CTE 审稿回复：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济审稿回复"
+description_zh: "收到《财贸经济》R&R 后组织修订与回复信：先改正文再写回复信，逐条照抄审稿意见，按完全接受、部分接受、不接受三种模式回应并标注正文页码段落，从理论、实证和中国财经制度场景给出依据，同时兼顾编辑或编委意见。"
 examples_zh:
-  - 使用CTE 审稿回复处理此任务
-  - 帮我将CTE 审稿回复应用到当前项目中
+  - "收到《财贸经济》R&R 了，帮我先梳理三位审稿人的修改点再起草回复信"
+  - "有一条审稿意见我打算不接受，按《财贸经济》的风格该怎么写论证？"
 ---
 
 # 修改回复（cte-rebuttal）

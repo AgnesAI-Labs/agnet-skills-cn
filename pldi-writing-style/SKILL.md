@@ -15,11 +15,10 @@ examples:
   - Use pldi writing style for this task
   - Help me apply pldi writing style to my current project
 name_zh: "PLDI 写作风格"
-description_zh: >-
-  PLDI 写作风格：面向PLDI的学术投稿与评审技能，围绕PLDI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 PLDI 的表达习惯修改草稿：先讲设计洞见再报名号，用机制而非形容词，用一个贯穿语义的运行示例，诚实写局限，并让单栏 acmsmall 期刊版式的行文自然而不是为凑页数注水。"
 examples_zh:
-  - 使用PLDI 写作风格处理此任务
-  - 帮我将PLDI 写作风格应用到当前项目中
+  - "帮我把 PLDI 论文改成先讲设计洞见再介绍工具，用运行示例串起全文"
+  - "审稿人说我的 PLDI 草稿像在堆形容词，帮我用机制描述重写核心部分"
 ---
 
 # PLDI Writing Style

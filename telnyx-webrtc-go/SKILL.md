@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx webrtc go for this task
   - Help me apply telnyx webrtc go to my current project
-name_zh: "Telnyx WebRTC Go 接口"
-description_zh: >-
-  Telnyx WebRTC Go 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC 凭据管理（Go）"
+description_zh: "Go SDK 管理 Telnyx WebRTC 凭据（创建、查看、删除）以及移动端推送通知设置，为软电话后端提供登录令牌与推送配置。"
 examples_zh:
-  - 使用Telnyx WebRTC Go 接口处理此任务
-  - 帮我将Telnyx WebRTC Go 接口应用到当前项目中
+  - "用 Go SDK 创建 WebRTC 凭据并生成登录令牌"
+  - "Go 里怎么管理 Telnyx 的移动推送通知设置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

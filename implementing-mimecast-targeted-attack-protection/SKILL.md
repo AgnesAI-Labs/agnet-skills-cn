@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing mimecast targeted attack protection for this task
   - Help me apply implementing mimecast targeted attack protection to my current project
-name_zh: "实施 Mimecast Targeted 攻击防护"
-description_zh: >-
-  实施 Mimecast Targeted 攻击防护：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Mimecast 定向威胁防护"
+description_zh: "配置 Mimecast Targeted Threat Protection 的 URL Protect、Attachment Protect 沙箱、Impersonation Protect 与 Internal Email Protect，防定向钓鱼和 BEC。"
 examples_zh:
-  - 使用实施 Mimecast Targeted 攻击防护处理此任务
-  - 帮我将实施 Mimecast Targeted 攻击防护应用到当前项目中
+  - "在 Mimecast 后台开启 URL Protect 和附件沙箱，拦截针对财务的定向钓鱼"
+  - "配好 Impersonation Protect，检测冒充高管的 BEC 邮件并自动隔离"
 ---
 # Implementing Mimecast Targeted Attack Protection
 

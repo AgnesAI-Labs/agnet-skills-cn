@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing network packet capture analysis for this task
   - Help me apply performing network packet capture analysis to my current project
-name_zh: "执行网络 Packet Capture 分析"
-description_zh: >-
-  执行网络 Packet Capture 分析：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络数据包取证分析"
+description_zh: "使用 Wireshark、tshark 和 tcpdump 对 PCAP/PCAPNG 做取证分析，重建主机间通信、提取传输文件、识别恶意流量，为横向移动、恶意投递和未授权访问提供证据。"
 examples_zh:
-  - 使用执行网络 Packet Capture 分析处理此任务
-  - 帮我将执行网络 Packet Capture 分析应用到当前项目中
+  - "这个事件的抓包帮我分析一下，证明有没有横向移动和恶意文件投递"
+  - "从 PCAP 里重构会话并提取被传输的可疑文件和域名"
 ---
 
 # Performing Network Packet Capture Analysis

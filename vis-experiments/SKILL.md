@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vis experiments for this task
   - Help me apply vis experiments to my current project
-name_zh: "VIS 实验"
-description_zh: >-
-  VIS 实验：面向VIS的学术投稿与评审技能，围绕VIS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 实验设计"
+description_zh: "设计与审计 IEEE VIS 评估：让证据匹配贡献类型（知觉研究、受控用户研究、算法基准、设计研究验证或质性工作），掌握带功效和效应量的受控实验设计、对色觉缺陷友好且有知觉依据的编码选择、任务分类与数据来源追溯，让 TVCG 审稿人信任结果。"
 examples_zh:
-  - 使用VIS 实验处理此任务
-  - 帮我将VIS 实验应用到当前项目中
+  - "我的可视化论文该做知觉实验还是用户研究，帮我匹配贡献类型设计评估"
+  - "帮我检查 VIS 图表编码对色觉缺陷用户是否安全，实验功效够不够"
 ---
 
 # VIS Experiments

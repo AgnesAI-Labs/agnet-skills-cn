@@ -14,12 +14,11 @@ tags:
 examples:
   - Use finman rebuttal for this task
   - Help me apply finman rebuttal to my current project
-name_zh: "Finman 审稿回复"
-description_zh: >-
-  Finman 审稿回复：面向Financial Management的学术投稿与评审技能，围绕Finman 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理审稿回复"
+description_zh: "收到 Financial Management 的 R&R 或条件接收决定后，把审稿意见分为必做、可争辩与可延后三类，并据此起草逐点回复信和修改计划，优先处理编辑信号中涉及可信度与贡献重要性的问题。"
 examples_zh:
-  - 使用Finman 审稿回复处理此任务
-  - 帮我将Finman 审稿回复应用到当前项目中
+  - "FMA 给回来了 revise and resubmit，帮我根据编辑信排出回复优先级"
+  - "把我的 Financial Management 审稿意见整理成 rebuttal 回复信结构"
 ---
 
 # Rebuttal & Response Letter (finman-rebuttal)

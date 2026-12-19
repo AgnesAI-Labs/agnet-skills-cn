@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nbr experiment for this task
   - Help me apply nbr experiment to my current project
-name_zh: "NBR 实验"
-description_zh: >-
-  NBR 实验：面向Nankai Business Review的学术投稿与评审技能，围绕NBR 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论实验法"
+description_zh: "把关《南开管理评论》的实验研究：被试间、被试内或混合设计，情境、实验室或现场实验的选型，预测试与操纵检验、随机分配和混淆控制、效应量与统计功效，以及实验因果链或测量中介路径。"
 examples_zh:
-  - 使用NBR 实验处理此任务
-  - 帮我将NBR 实验应用到当前项目中
+  - "我的 2×2 情境实验缺预测试和操纵检验，《南开管理评论》审稿会不会挑？"
+  - "想用情境实验补强问卷研究，按该刊要求帮我设计随机分配和效应量报告"
 ---
 
 # 实验法（nbr-experiment）

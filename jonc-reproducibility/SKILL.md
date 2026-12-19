@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jonc reproducibility for this task
   - Help me apply jonc reproducibility to my current project
-name_zh: "JONC 可复现性"
-description_zh: >-
-  JONC 可复现性：面向Journal on Communications的学术投稿与评审技能，围绕JONC 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报可复现性"
+description_zh: "建立《通信学报》稿件的可复现性：固定信道实现、随机种子、蒙特卡洛次数、参数表与数据集划分，规范复现包的环境依赖、配置、脚本和校验和，并把复现信息写进正文实验设置与数据可用性声明。"
 examples_zh:
-  - 使用JONC 可复现性处理此任务
-  - 帮我将JONC 可复现性应用到当前项目中
+  - "帮我把《通信学报》仿真实验的信道实现、随机种子和参数表固定下来，整理成复现包"
+  - "外审问结果能否复现，帮我写一份通信实验的复现说明和数据可用性声明"
 ---
 
 # 《通信学报》可复现性与实验可重复

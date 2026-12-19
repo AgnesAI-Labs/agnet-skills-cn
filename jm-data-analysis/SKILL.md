@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jm data analysis for this task
   - Help me apply jm data analysis to my current project
-name_zh: "JM 数据分析"
-description_zh: >-
-  JM 数据分析：面向Journal of Marketing的学术投稿与评审技能，围绕JM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志数据分析"
+description_zh: "选择和报告 JM 稿件的统计分析：匹配大帐篷设计的估计方法，满足精确 p 值、标准误与效应量的报告要求，处理识别稳健性并整理 JM Dataverse 复现包。"
 examples_zh:
-  - 使用JM 数据分析处理此任务
-  - 帮我将JM 数据分析应用到当前项目中
+  - "帮我检查这篇 JM 稿件的实验和面板估计，按精确 p 值要求重做结果表"
+  - "JM 条件接收了，帮我整理 JM Dataverse 的复现数据包和代码"
 ---
 
 # Data Analysis & Reporting (jm-data-analysis)

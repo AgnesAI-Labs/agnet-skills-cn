@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conducting network penetration test for this task
   - Help me apply conducting network penetration test to my current project
-name_zh: "开展网络渗透测试"
-description_zh: >-
-  开展网络渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络渗透测试"
+description_zh: "遵循 PTES 方法对授权网络环境开展全面渗透测试，涵盖主机发现、端口扫描、服务枚举、漏洞识别与受控利用，从侦察到后渗透和报告，评估网络基础设施安全状况。"
 examples_zh:
-  - 使用开展网络渗透测试处理此任务
-  - 帮我将开展网络渗透测试应用到当前项目中
+  - "按 PTES 流程对这批目标网段做一次授权网络渗透测试并输出报告"
+  - "帮我测试外网边界和内网的防火墙规则、分段以及可被利用的服务漏洞"
 ---
 # Conducting Network Penetration Test
 

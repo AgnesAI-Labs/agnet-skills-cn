@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ccs camera ready for this task
   - Help me apply ccs camera ready to my current project
-name_zh: "CCS 终稿准备"
-description_zh: >-
-  CCS 终稿准备：面向ACM CCS的学术投稿与评审技能，围绕CCS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 最终版准备"
+description_zh: "帮助 ACM CCS 录用论文完成最终版：去除匿名、按 ACM sigconf 模板排版、填写 ACM 版权与 eRights 表、放置产物评估徽章、落实 shepherd 和小修要求，并协调漏洞披露时间、会议注册与现场报告安排。"
 examples_zh:
-  - 使用CCS 终稿准备处理此任务
-  - 帮我将CCS 终稿准备应用到当前项目中
+  - "CCS 论文录用了，帮我按 ACM sigconf 格式和 eRights 表准备 camera-ready"
+  - "论文有产物评估徽章，camera-ready 里徽章该放在哪一页？"
 ---
 
 # CCS Camera Ready

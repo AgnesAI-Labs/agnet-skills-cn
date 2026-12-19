@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jebo robustness for this task
   - Help me apply jebo robustness to my current project
-name_zh: "JEBO 稳健性"
-description_zh: >-
-  JEBO 稳健性：面向Journal of Economic Behavior and Organization的学术投稿与评审技能，围绕JEBO 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JEBO 稳健性检验"
+description_zh: "当实验结果可能受需求效应、多重比较、设定或参数调优影响时，按所应对的行为威胁组织 Journal of Economic Behavior & Organization 的稳健性检验，覆盖实验、观察性设计和仿真三类研究。"
 examples_zh:
-  - 使用JEBO 稳健性处理此任务
-  - 帮我将JEBO 稳健性应用到当前项目中
+  - "我这个实验有好几个处理组和结果变量，按 JEBO 的标准该怎么做多重比较校正和稳健性检验？"
+  - "审稿人担心我的 agent-based 模型结果是参数调出来的，帮我在 Journal of Economic Behavior & Organization 的框架下设计稳健性检验"
 ---
 
 # Robustness Strategy (jebo-robustness)

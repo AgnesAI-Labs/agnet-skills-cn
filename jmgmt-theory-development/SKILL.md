@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmgmt theory development for this task
   - Help me apply jmgmt theory development to my current project
-name_zh: "JMGMT 理论发展"
-description_zh: >-
-  JMGMT 理论发展：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志理论构建"
+description_zh: "构建《管理学杂志》（Journal of Management，JOM）稿件的理论论证：界定构念、机制与边界条件，事先推出方向明确的研究假设，或为综述和元分析搭一个统整框架，避免根据结果倒推假设（HARKing）。"
 examples_zh:
-  - 使用JMGMT 理论发展处理此任务
-  - 帮我将JMGMT 理论发展应用到当前项目中
+  - "我的假设现在只有“A 与 B 正相关”，帮我按 JOM 要求补出机制、边界条件和方向性假设"
+  - "准备写一篇 JOM 综述，帮我搭一个能统整现有文献的理论组织框架"
 ---
 
 # Theory Development (jmgmt-theory-development)

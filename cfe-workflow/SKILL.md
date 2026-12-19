@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cfe workflow for this task
   - Help me apply cfe workflow to my current project
-name_zh: "CFE 工作流程"
-description_zh: >-
-  CFE 工作流程：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究工作流程"
+description_zh: "《财经研究》稿件写作的路由器：按当前阶段（选题、文献、识别、机制、异质性、政策含义、图表、摘要、风格、投稿、回复）推荐对应的 cfe-* 子技能，不替代各专门技能。"
 examples_zh:
-  - 使用CFE 工作流程处理此任务
-  - 帮我将CFE 工作流程应用到当前项目中
+  - "《财经研究》的稿子卡在机制和政策含义之间，下一步该用哪个技能？"
+  - "帮我把《财经研究》从选题到审稿回复的流程理一遍"
 ---
 
 # 财经研究工作流（cfe-workflow）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use managing cloud identity with okta for this task
   - Help me apply managing cloud identity with okta to my current project
-name_zh: "管理云身份 Okta"
-description_zh: >-
-  管理云身份 Okta：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Okta 云身份统一管理"
+description_zh: "以 Okta 作为集中式云身份提供商，配置与 AWS、Azure、GCP 的 SSO 联邦，部署抗钓鱼的 Okta FastPass MFA，自动化用户开通与回收，并基于设备合规与风险信号实施自适应访问策略。"
 examples_zh:
-  - 使用管理云身份 Okta处理此任务
-  - 帮我将管理云身份 Okta应用到当前项目中
+  - "用 Okta 统一 AWS、Azure 和 GCP 的控制台登录并开启 FastPass MFA"
+  - "在 Okta 里配置基于设备状态和用户风险的自适应访问策略"
 ---
 
 # Managing Cloud Identity with Okta

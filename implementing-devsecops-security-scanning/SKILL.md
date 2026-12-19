@@ -14,12 +14,11 @@ tags:
 examples:
   - Use implementing devsecops security scanning for this task
   - Help me apply implementing devsecops security scanning to my current project
-name_zh: "实施 Devsecops 安全扫描"
-description_zh: >-
-  实施 Devsecops 安全扫描：应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DevSecOps 流水线安全扫描"
+description_zh: "在 CI/CD 中集成 Semgrep（SAST）、Trivy（SCA 与容器扫描）、OWASP ZAP（DAST）和 Gitleaks（密钥检测），在提交阶段拦截漏洞与泄露凭据，可满足 SOC 2、PCI-DSS、ISO 27001 的自动化测试要求。"
 examples_zh:
-  - 使用实施 Devsecops 安全扫描处理此任务
-  - 帮我将实施 Devsecops 安全扫描应用到当前项目中
+  - "给 GitHub Actions 流水线加上 Semgrep、Trivy 和 Gitleaks，有严重漏洞就阻断合并"
+  - "帮我用 OWASP ZAP 在预发布环境跑一轮 DAST，并把结果汇总到构建报告里"
 ---
 
 # Implementing DevSecOps Security Scanning

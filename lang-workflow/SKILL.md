@@ -14,12 +14,11 @@ tags:
 examples:
   - Use lang workflow for this task
   - Help me apply lang workflow to my current project
-name_zh: "LANG 工作流程"
-description_zh: >-
-  LANG 工作流程：面向Language Linguistic Society的学术投稿与评审技能，围绕LANG 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Language 项目流程"
+description_zh: "为投《Language》的稿件提供导航，按当前阶段和稿件类型（普通研究论文、研究报告、综述、讨论短文，以及 Perspectives、音系分析、语言与公共政策、语言学教学等在线栏目）路由到对应子技能。"
 examples_zh:
-  - 使用LANG 工作流程处理此任务
-  - 帮我将LANG 工作流程应用到当前项目中
+  - "我准备给 Language 投一篇 Perspective，帮我看看该用哪些技能"
+  - "我的 Language 综述文章刚开题，下一步该做文献定位还是研究设计"
 ---
 
 # Language Workflow Router (lang-workflow)

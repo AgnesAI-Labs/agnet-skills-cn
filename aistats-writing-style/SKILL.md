@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aistats writing style for this task
   - Help me apply aistats writing style to my current project
-name_zh: "Aistats 写作风格"
-description_zh: >-
-  Aistats 写作风格：面向AISTATS的学术投稿与评审技能，围绕Aistats 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 写作规范"
+description_zh: "按 AISTATS 风格修订论文：用简洁的 AI 统计框架、清楚的定理与实验陈述、8 页双栏篇幅、双盲措辞、可复现细节和严谨的统计表述，并显式标注分布、渐近与优化假设。"
 examples_zh:
-  - 使用Aistats 写作风格处理此任务
-  - 帮我将Aistats 写作风格应用到当前项目中
+  - "帮我把 AISTATS 论文的引言改成第一页就讲清问题、方法和贡献"
+  - "审稿人觉得假设藏得太深，怎么在正文里显式标注统计假设并保持双盲措辞？"
 ---
 
 # AISTATS Writing Style

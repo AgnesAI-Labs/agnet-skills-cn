@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hpca author response for this task
   - Help me apply hpca author response to my current project
-name_zh: "HPCA 作者回复"
-description_zh: >-
-  HPCA 作者回复：面向HPCA的学术投稿与评审技能，围绕HPCA 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "HPCA 审稿回复"
+description_zh: "在 HPCA 仅有的合并 rebuttal/修订窗口内起草回复与小幅改稿：按窗口能解决的程度给审稿意见分级，补做少量关键实验，面向程序委员会和论文 champion 写作，并让修改与回复承诺保持一致。"
 examples_zh:
-  - 使用HPCA 作者回复处理此任务
-  - 帮我将HPCA 作者回复应用到当前项目中
+  - "HPCA 给了一个 rebuttal 加修订的合并窗口，三个审稿人意见很杂，帮我分级取舍并起草回复"
+  - "为了回应 HPCA 审稿人的 baseline 质疑，这周只能补一组实验，帮我决定补哪个并写成回复"
 ---
 
 # HPCA Author Response

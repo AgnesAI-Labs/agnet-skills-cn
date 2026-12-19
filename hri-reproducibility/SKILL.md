@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hri reproducibility for this task
   - Help me apply hri reproducibility to my current project
-name_zh: "HRI 可复现性"
-description_zh: >-
-  HRI 可复现性：面向HRI的学术投稿与评审技能，围绕HRI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 可复现性"
+description_zh: "构建 ACM/IEEE HRI 论文的开放与可复现叙事：共享研究材料、机器人行为规范、去标识化数据与分析代码，报告 Wizard-of-Oz 流程和预注册情况，并诚实说明具身人类被试研究中能复现与不能复现的边界。"
 examples_zh:
-  - 使用HRI 可复现性处理此任务
-  - 帮我将HRI 可复现性应用到当前项目中
+  - "HRI 论文的开放材料该怎么整理，哪些能公开哪些要说明无法复现？"
+  - "帮我写论文里的可复现性部分，说明 Wizard-of-Oz 流程、预注册和去标识化数据"
 ---
 
 # HRI Reproducibility

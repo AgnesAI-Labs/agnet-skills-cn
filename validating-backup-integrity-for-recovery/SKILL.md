@@ -15,12 +15,11 @@ tags:
 examples:
   - Use validating backup integrity for recovery for this task
   - Help me apply validating backup integrity for recovery to my current project
-name_zh: "验证备份完整性恢复"
-description_zh: >-
-  验证备份完整性恢复：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "备份完整性验证"
+description_zh: "通过加密哈希校验、自动化恢复测试、损坏检测和可恢复性检查验证备份是否可靠，发现静默数据损坏或篡改，适用于依赖备份做灾难恢复和勒索响应的场景及合规审计。"
 examples_zh:
-  - 使用验证备份完整性恢复处理此任务
-  - 帮我将验证备份完整性恢复应用到当前项目中
+  - "帮我给备份目录生成 SHA-256 基线清单，并写个定时校验脚本对比是否损坏"
+  - "验证一下我们不可变备份和离线备份有没有被静默篡改"
 ---
 # Validating Backup Integrity for Recovery
 

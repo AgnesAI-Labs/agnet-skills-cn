@@ -15,11 +15,10 @@ examples:
   - Use focs writing style for this task
   - Help me apply focs writing style to my current project
 name_zh: "FOCS 写作风格"
-description_zh: >-
-  FOCS 写作风格：面向FOCS的学术投稿与评审技能，围绕FOCS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "打磨 FOCS 论文的正文表达，让摘要、参考文献和前十页就能向跨领域的理论委员会讲清全部论证，配合非正式与正式定理陈述、单栏 11 磅排版的可读性和双盲安全的自我引用。"
 examples_zh:
-  - 使用FOCS 写作风格处理此任务
-  - 帮我将FOCS 写作风格应用到当前项目中
+  - "帮我把 FOCS 论文的前十页重写成能让非本方向委员看懂贡献的结构"
+  - "检查 FOCS 投稿的定理陈述和自引写法是否适合双盲且易读"
 ---
 
 # FOCS Writing Style

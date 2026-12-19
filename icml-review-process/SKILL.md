@@ -16,11 +16,10 @@ examples:
   - Use icml review process for this task
   - Help me apply icml review process to my current project
 name_zh: "ICML 审稿流程"
-description_zh: >-
-  ICML 审稿流程：面向ICML的学术投稿与评审技能，围绕ICML 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释和诊断 ICML 审稿流程：OpenReview 双盲、互惠审稿、审稿人与领域主席的行为、评审维度、作者回复、讨论轮次、大模型评审政策、伦理标记与公开评审记录；ICML 2027 还新增两阶段流程，由领域主席决定是否进入完整评审，初审拒稿由高级领域主席确认。"
 examples_zh:
-  - 使用ICML 审稿流程处理此任务
-  - 帮我将ICML 审稿流程应用到当前项目中
+  - "ICML 2027 新增了 AC 初审阶段，我的摘要和第一页该怎么写才能避免一审被拒？"
+  - "ICML 的评审记录会公开，审稿人提到伦理问题会怎么处理？"
 ---
 
 # ICML Review Process

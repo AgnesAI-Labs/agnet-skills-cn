@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cc submission for this task
   - Help me apply cc submission to my current project
-name_zh: "CC 投稿"
-description_zh: >-
-  CC 投稿：面向Cancer CELL的学术投稿与评审技能，围绕CC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》投稿检查"
+description_zh: "Cancer Cell（Cell Press）投稿前的最后把关，核查文件完整性、STAR Methods 与 Key Resources Table、数据存档登录号、统计报告、伦理声明、图像完整性和投稿系统流程。"
 examples_zh:
-  - 使用CC 投稿处理此任务
-  - 帮我将CC 投稿应用到当前项目中
+  - "点击提交 Cancer Cell 前，帮我按清单检查所有文件、KRT 和声明"
+  - "Cell Press 投稿门户需要哪些材料，帮我做最后一致性核对"
 ---
 
 # Pre-Submission Preflight (cc-submission)

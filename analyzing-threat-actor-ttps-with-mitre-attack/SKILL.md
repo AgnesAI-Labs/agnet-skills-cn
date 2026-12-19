@@ -17,12 +17,11 @@ tags:
 examples:
   - Use analyzing threat actor ttps with mitre attack for this task
   - Help me apply analyzing threat actor ttps with mitre attack to my current project
-name_zh: "分析威胁行为者 TTPS MITRE 攻击"
-description_zh: >-
-  分析威胁行为者 TTPS MITRE 攻击：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MITRE ATT&CK TTP 映射分析"
+description_zh: "将威胁组织行为与观察到的 IOC 系统映射到 MITRE ATT&CK 框架，用 ATT&CK Navigator 构建技术覆盖热力图并识别检测盲区，覆盖 Enterprise、Mobile 和 ICS 矩阵，产出可行动的威胁情报报告。"
 examples_zh:
-  - 使用分析威胁行为者 TTPS MITRE 攻击处理此任务
-  - 帮我将分析威胁行为者 TTPS MITRE 攻击应用到当前项目中
+  - "把这批 IOC 和攻击行为映射到 MITRE ATT&CK 技术，做成覆盖热力图"
+  - "对照企业矩阵评估我们检测覆盖了该组织哪些 TTP，还有哪些盲区"
 ---
 # Analyzing Threat Actor TTPs with MITRE ATT&CK
 

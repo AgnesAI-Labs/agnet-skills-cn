@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing aws security hub compliance for this task
   - Help me apply implementing aws security hub compliance to my current project
-name_zh: "实施 AWS 安全中心合规"
-description_zh: >-
-  实施 AWS 安全中心合规：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Security Hub 合规聚合"
+description_zh: "部署由 AWS Config 支撑的 AWS Security Hub，在多账号 AWS Organizations 中聚合 GuardDuty、Inspector、Macie、Firewall Manager 与 Prowler 的发现，启用 CIS AWS Foundations、PCI DSS 等合规标准，并通过 EventBridge 与 Lambda 自动修复。"
 examples_zh:
-  - 使用实施 AWS 安全中心合规处理此任务
-  - 帮我将实施 AWS 安全中心合规应用到当前项目中
+  - "把多个 AWS 账号的 GuardDuty、Inspector 和 Macie 发现汇总到 Security Hub，并启用 CIS 和 PCI DSS 标准"
+  - "用 EventBridge 和 Lambda 对 Security Hub 的高危合规发现做自动修复"
 ---
 
 # Implementing AWS Security Hub Compliance

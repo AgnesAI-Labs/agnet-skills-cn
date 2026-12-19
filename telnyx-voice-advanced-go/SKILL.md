@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice advanced go for this task
   - Help me apply telnyx voice advanced go to my current project
-name_zh: "Telnyx 语音高级 Go"
-description_zh: >-
-  Telnyx 语音高级 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 高级语音控制（Go）"
+description_zh: "Go SDK 实现 Telnyx 高级语音控制：发送 DTMF、启用 SIPREC 录制、配置噪声抑制、更新客户端状态，以及执行主管监控类操作。"
 examples_zh:
-  - 使用Telnyx 语音高级 Go处理此任务
-  - 帮我将Telnyx 语音高级 Go应用到当前项目中
+  - "用 Go SDK 给 Telnyx 通话发 DTMF 并开启 SIPREC 录制"
+  - "Go 里怎么更新客户端状态并调用主管控制接口"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nsdi artifact evaluation for this task
   - Help me apply nsdi artifact evaluation to my current project
-name_zh: "NSDI 制品评估"
-description_zh: >-
-  NSDI 制品评估：面向NSDI的学术投稿与评审技能，围绕NSDI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NSDI 产物评估"
+description_zh: "已录用的 NSDI 论文如何做产物评估：打包代码、trace 与测试床配置，在 Artifacts Available、Functional、Results Reproduced 三类徽章中选定目标，满足 Zenodo 等永久存档要求，赶在每轮截止日期前提交，并配合公开时间争取 Community Award。"
 examples_zh:
-  - 使用NSDI 制品评估处理此任务
-  - 帮我将NSDI 制品评估应用到当前项目中
+  - "NSDI 论文录用了，帮我规划 artifact evaluation 该冲哪几个徽章"
+  - "我要把 NSDI 的代码和 trace 放到 Zenodo 拿 Available 徽章，清单怎么写？"
 ---
 
 # NSDI Artifact Evaluation

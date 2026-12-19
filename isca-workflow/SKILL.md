@@ -14,12 +14,11 @@ tags:
 examples:
   - Use isca workflow for this task
   - Help me apply isca workflow to my current project
-name_zh: "ISCA 工作流程"
-description_zh: >-
-  ISCA 工作流程：面向ISCA的学术投稿与评审技能，围绕ISCA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISCA 项目流程"
+description_zh: "按年度周期规划完整的 ISCA 投稿计划：从预计 11 月中旬摘要和全文截止倒推何时冻结仿真证据，安排冬季两轮审稿等待期的人员分工，准备 2 至 3 月的反驳修改窗口，并分流到最终版、产物评审和 6 月会议。"
 examples_zh:
-  - 使用ISCA 工作流程处理此任务
-  - 帮我将ISCA 工作流程应用到当前项目中
+  - "以 ISCA 为目标帮我倒排从冻结仿真到开会前的完整项目时间线"
+  - "ISCA 十一月截稿，帮我把冬季审稿等待期和二月反驳窗口的任务分给组员"
 ---
 
 # ISCA Workflow

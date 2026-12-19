@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jole review process for this task
   - Help me apply jole review process to my current project
-name_zh: "JOLE 审稿流程"
-description_zh: >-
-  JOLE 审稿流程：面向Journal of Labor Economics的学术投稿与评审技能，围绕JOLE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "劳动经济学杂志审稿流程"
+description_zh: "解释《劳动经济学杂志》（JOLE）实际怎么审稿：单盲评审、不可退的投稿费、Editorial Manager 流程和 SOLE 学会背景，以及劳动经济学审稿人与编辑通常看重什么。"
 examples_zh:
-  - 使用JOLE 审稿流程处理此任务
-  - 帮我将JOLE 审稿流程应用到当前项目中
+  - "JOLE 是不是双盲？投稿费多少、什么时候给决定？帮我理清这套审稿流程"
+  - "帮我按 SOLE 旗下 JOLE 的单盲和非匿名投稿要求预估 R&R 与拒稿的可能性"
 ---
 
 # Review Process (jole-review-process)

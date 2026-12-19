@@ -15,12 +15,11 @@ tags:
 examples:
   - Use lang review process for this task
   - Help me apply lang review process to my current project
-name_zh: "LANG 审稿流程"
-description_zh: >-
-  LANG 审稿流程：面向Language Linguistic Society的学术投稿与评审技能，围绕LANG 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Language 审稿流程"
+description_zh: "预判《Language》如何评审稿件，包括双盲审稿、面向广泛读者和跨框架的门槛、描述性数据堆砌或单一框架偏狭等直接退稿筛选，以及各类决定；帮助在投稿前做压力测试，不代写论文。"
 examples_zh:
-  - 使用LANG 审稿流程处理此任务
-  - 帮我将LANG 审稿流程应用到当前项目中
+  - "帮我预判这篇 Language 论文会不会在初审就被退回"
+  - "Language 双盲审稿最看重什么，帮我按评审视角找出稿件的短板"
 ---
 
 # Review Process (lang-review-process)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conducting pass the ticket attack for this task
   - Help me apply conducting pass the ticket attack to my current project
-name_zh: "开展传递工单攻击"
-description_zh: >-
-  开展传递工单攻击：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kerberos 票据传递攻击"
+description_zh: "从失陷主机 LSASS 内存提取 Kerberos TGT/TGS 票据并注入其他会话，在不知道密码的情况下冒充票据持有者进行横向移动和权限提升，常用于授权后渗透及票据盗用检测验证。"
 examples_zh:
-  - 使用开展传递工单攻击处理此任务
-  - 帮我将开展传递工单攻击应用到当前项目中
+  - "在授权后渗透阶段用 Rubeus 导出 LSASS 里的 Kerberos 票据，测试横向移动"
+  - "验证我们的 SIEM 能不能检测到票据从一台主机被提取并在别处重放"
 ---
 # Conducting Pass-the-Ticket Attack
 

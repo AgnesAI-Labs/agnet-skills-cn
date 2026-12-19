@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmis methods for this task
   - Help me apply jmis methods to my current project
-name_zh: "JMIS 方法"
-description_zh: >-
-  JMIS 方法：面向Journal of Management Information Systems的学术投稿与评审技能，围绕JMIS 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理信息系统杂志方法设计"
+description_zh: "选定并辩护《管理信息系统杂志》（JMIS）稿件的研究设计：IT 价值/平台计量经济学、行为问卷或实验、解析/经济模型、设计科学或数据科学产物，使方法与信息系统主张以及 50 页篇幅相匹配。"
 examples_zh:
-  - 使用JMIS 方法处理此任务
-  - 帮我将JMIS 方法应用到当前项目中
+  - "我声称 IT 投入提升企业价值，但设计只有横断面相关，按 JMIS 要求该怎么设计识别策略"
+  - "设计科学类稿件投 JMIS，方法部分该怎么说明评估标准和证据类型？"
 ---
 
 # Research Design & Methods (jmis-methods)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use respol tables figures for this task
   - Help me apply respol tables figures to my current project
-name_zh: "Respol 表格与图表"
-description_zh: >-
-  Respol 表格与图表：面向Research Policy的学术投稿与评审技能，围绕Respol 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策图表制作"
+description_zh: "为跨学科读者设计 Research Policy（RP）稿件的表格与图：回归表、专利与文献计量图谱、事件研究图和案例数据结构都需自解释，让经济学、管理学与政策读者都能读懂。只负责呈现，不跑分析或写正文。"
 examples_zh:
-  - 使用Respol 表格与图表处理此任务
-  - 帮我将Respol 表格与图表应用到当前项目中
+  - "帮我把 Research Policy 论文里的专利网络图改成跨学科读者能看懂的版本"
+  - "我的回归表全是一堆系数，帮我重新设计成能突出创新机制的主表"
 ---
 
 # Tables and Figures (respol-tables-figures)

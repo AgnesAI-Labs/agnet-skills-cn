@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ci workflow for this task
   - Help me apply ci workflow to my current project
-name_zh: "CI 工作流程"
-description_zh: >-
-  CI 工作流程：面向Critical Inquiry的学术投稿与评审技能，围绕CI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Critical Inquiry 项目流程"
+description_zh: "Critical Inquiry 投稿的入口路由器：根据所处生命周期和适合的体裁（Article、Critical Response 或 Review）把作者导向对应的 ci-* 子技能，始终把项目指向有跨学科理论介入的宏大主张，不负责起草正文。"
 examples_zh:
-  - 使用CI 工作流程处理此任务
-  - 帮我将CI 工作流程应用到当前项目中
+  - "我开始写 Critical Inquiry 投稿了，该从哪个步骤和体裁入手？"
+  - "帮我把 CI 从选题、理论到投稿、修订的流程梳理一遍"
 ---
 
 # Critical Inquiry Workflow Router (ci-workflow)

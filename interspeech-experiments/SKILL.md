@@ -14,12 +14,11 @@ tags:
 examples:
   - Use interspeech experiments for this task
   - Help me apply interspeech experiments to my current project
-name_zh: "Interspeech 实验"
-description_zh: >-
-  Interspeech 实验：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 实验设计"
+description_zh: "设计或审查 INTERSPEECH 论文的实验证据：按任务选对指标（WER/CER、MOS/CMOS、EER/minDCF、PESQ/STOI），使用审稿人认可的基线，在语句和随机种子上做显著性检验，并覆盖说话人、噪声和语言条件与语料卫生。"
 examples_zh:
-  - 使用Interspeech 实验处理此任务
-  - 帮我将Interspeech 实验应用到当前项目中
+  - "帮我按 INTERSPEECH 的规范审查这篇 ASR 论文的 WER 显著性检验和基线"
+  - "我的语音增强实验缺少哪些指标和条件覆盖才够 INTERSPEECH 的要求？"
 ---
 
 # INTERSPEECH Experiments

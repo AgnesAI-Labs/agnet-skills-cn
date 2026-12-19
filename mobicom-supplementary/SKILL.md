@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobicom supplementary for this task
   - Help me apply mobicom supplementary to my current project
-name_zh: "Mobicom 补充材料"
-description_zh: >-
-  Mobicom 补充材料：面向MobiCom的学术投稿与评审技能，围绕Mobicom 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 补充材料"
+description_zh: "决定 MobiCom 内容放 12 页双栏正文、参考文献、可选附录还是 HotCRP 字段：信道模型推导、完整协议和扩展测量放正文之外，保证贡献在正文自洽，并让回复与修订材料不计入页数。"
 examples_zh:
-  - 使用Mobicom 补充材料处理此任务
-  - 帮我将Mobicom 补充材料应用到当前项目中
+  - "信道的推导和完整协议该放正文还是附录？帮我按 MobiCom 的 12 页限制划分"
+  - "帮我把这篇 MobiCom 论文的附录重新组织，让正文只用 12 页就能自洽"
 ---
 
 # MobiCom Supplementary Material

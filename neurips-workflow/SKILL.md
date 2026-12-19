@@ -14,12 +14,11 @@ tags:
 examples:
   - Use neurips workflow for this task
   - Help me apply neurips workflow to my current project
-name_zh: "NeurIPS 工作流程"
-description_zh: >-
-  NeurIPS 工作流程：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NeurIPS 项目流程"
+description_zh: "NeurIPS 全周期规划与排序：从选题与轨道选择、写作、必填 Paper Checklist、OpenReview 提交、双盲评审、作者回应、决定，到最终版与产物发布，必要时转投 Datasets & Benchmarks、workshop 或 MLRC/TMLR；适合不清楚下一步做什么或怕临近截稿才发现政策缺口时。"
 examples_zh:
-  - 使用NeurIPS 工作流程处理此任务
-  - 帮我将NeurIPS 工作流程应用到当前项目中
+  - "帮我按 NeurIPS 的时间线排一下从选题到 camera-ready 的完整计划"
+  - "NeurIPS 投稿被拒了，后面转投 workshop 还是 TMLR 更合适？"
 ---
 
 # NeurIPS Workflow

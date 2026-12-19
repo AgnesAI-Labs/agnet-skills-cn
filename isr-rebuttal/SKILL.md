@@ -15,11 +15,10 @@ examples:
   - Use isr rebuttal for this task
   - Help me apply isr rebuttal to my current project
 name_zh: "ISR 审稿回复"
-description_zh: >-
-  ISR 审稿回复：面向Information Systems Research的学术投稿与评审技能，围绕ISR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在收到 ISR 修改再投（R&R）通知后规划修改与回复信：优先回应领域编辑（Senior Editor）有约束力的意见，逐项处理审稿人在假设证明、识别效度或评估上的要求，更新约 500 词贡献陈述，并善用电子附录。"
 examples_zh:
-  - 使用ISR 审稿回复处理此任务
-  - 帮我将ISR 审稿回复应用到当前项目中
+  - "ISR 给了 R&R，帮我把领域编辑和审稿人的意见排个优先级并起草回复信"
+  - "修改稿要更新贡献陈述，还有好几条识别性追问，帮我一起规划"
 ---
 
 # R&R Rebuttal (isr-rebuttal)

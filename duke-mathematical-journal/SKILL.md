@@ -15,12 +15,11 @@ tags:
 examples:
   - Use duke mathematical journal for this task
   - Help me apply duke mathematical journal to my current project
-name_zh: "DUKE Mathematical 期刊"
-description_zh: >-
-  DUKE Mathematical 期刊：面向英文学术期刊的学术投稿与评审技能，围绕DUKE Mathematical 期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Duke Mathematical Journal 期刊匹配"
+description_zh: "评估纯数学稿件是否达到 Duke Mathematical Journal 这一顶尖综合数学期刊的门槛，包括选题重要性与深度、证明标准、Duke University Press 的稿件规范，以及投稿前需核对的事项和被拒风险。"
 examples_zh:
-  - 使用DUKE Mathematical 期刊处理此任务
-  - 帮我将DUKE Mathematical 期刊应用到当前项目中
+  - "这篇代数几何论文的深度和贡献够不够投 Duke Mathematical Journal？"
+  - "帮我按 Duke Mathematical Journal 的标准检查稿件的引言、证明表述和参考文献格式"
 ---
 
 # Duke Mathematical Journal (duke-mathematical-journal)

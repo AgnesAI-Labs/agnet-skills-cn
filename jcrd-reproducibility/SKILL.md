@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcrd reproducibility for this task
   - Help me apply jcrd reproducibility to my current project
-name_zh: "JCRD 可复现性"
-description_zh: >-
-  JCRD 可复现性：面向Journal of Computer Research and Development的学术投稿与评审技能，围绕JCRD 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机研究与发展可复现性"
+description_zh: "构建《计算机研究与发展》稿件的可复现证据：固定环境与依赖版本、随机种子和非确定性控制、数据集版本与抽取日期、大模型与 API 输出缓存、硬件与度量口径记录、双盲匿名可运行材料，以及让外审无需联系作者就能重跑主结果。"
 examples_zh:
-  - 使用JCRD 可复现性处理此任务
-  - 帮我将JCRD 可复现性应用到当前项目中
+  - "按《计算机研究与发展》双盲外审的要求，帮我列一份可复现性材料和匿名运行包清单"
+  - "我的大模型实验结果每次跑都不一样，怎么固定随机性和 API 输出让结果可重复？"
 ---
 
 # 《计算机研究与发展》可复现性与实验可重复 (JCRD Reproducibility)

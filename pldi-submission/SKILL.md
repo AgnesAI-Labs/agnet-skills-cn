@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pldi submission for this task
   - Help me apply pldi submission to my current project
-name_zh: "PLDI 投稿"
-description_zh: >-
-  PLDI 投稿：面向PLDI的学术投稿与评审技能，围绕PLDI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PLDI 投稿检查"
+description_zh: "在 HotCRP 上传前审计 PLDI 投稿：一年一次的 11 月截稿、单栏 acmsmall 格式下 20 页正文（不含参考文献）、工具名与代码仓库的双盲处理、重复投稿规则，以及截稿前的摘要拒稿触发项。"
 examples_zh:
-  - 使用PLDI 投稿处理此任务
-  - 帮我将PLDI 投稿应用到当前项目中
+  - "11 月截稿前帮我按 PLDI 要求检查页数、格式和双盲"
+  - "我的 PLDI 稿件代码仓库可能会泄露身份，帮我检查所有匿名细节"
 ---
 
 # PLDI Submission

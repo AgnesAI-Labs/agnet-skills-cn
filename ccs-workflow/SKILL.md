@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ccs workflow for this task
   - Help me apply ccs workflow to my current project
-name_zh: "CCS 工作流程"
-description_zh: >-
-  CCS 工作流程：面向ACM CCS的学术投稿与评审技能，围绕CCS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 项目流程"
+description_zh: "按 ACM CCS 一年两轮 HotCRP 周期倒排项目时间表，覆盖选会匹配、摘要注册、全文上传、审稿回复、通知、修订、产物评估、ACM 最终版和现场报告，并与安全四大会议截止日做避让规划。"
 examples_zh:
-  - 使用CCS 工作流程处理此任务
-  - 帮我将CCS 工作流程应用到当前项目中
+  - "从今天倒排一个投 ACM CCS 一年两轮周期的完整时间表"
+  - "我的 CCS 项目要同时避开 USENIX Security 截稿，帮我排一下节点"
 ---
 
 # CCS Workflow

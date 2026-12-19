@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing velociraptor for ir collection for this task
   - Help me apply implementing velociraptor for ir collection to my current project
-name_zh: "实施 Velociraptor IR Collection"
-description_zh: >-
-  实施 Velociraptor IR Collection：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Velociraptor 事件响应取证采集"
+description_zh: "部署并配置 Velociraptor 端点取证平台，使用 VQL 查询、hunt 和预置 artifact 对 Windows、Linux、macOS 主机做可扩展的事件响应证据采集与实时端点监控；Fleetspeak 支持大规模并发和离线主机重连补采。"
 examples_zh:
-  - 使用实施 Velociraptor IR Collection处理此任务
-  - 帮我将实施 Velociraptor IR Collection应用到当前项目中
+  - "部署 Velociraptor 服务端并对全网 Windows 主机发起一次 VQL hunt 采集"
+  - "写一个 VQL artifact 收集 Linux 主机的登录记录和持久化项"
 ---
 
 # Implementing Velociraptor for IR Collection

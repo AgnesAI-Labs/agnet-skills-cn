@@ -15,12 +15,11 @@ tags:
 examples:
   - Use imfer referee strategy for this task
   - Help me apply imfer referee strategy to my current project
-name_zh: "IMFER 审稿策略"
-description_zh: >-
-  IMFER 审稿策略：面向IMF Economic Review的学术投稿与评审技能，围绕IMFER 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMF Economic Review 审稿人策略"
+description_zh: "在投稿前预判 IMF Economic Review 双审稿人群体会提出的质疑，针对跨国或政策冲击设计的可信度、国家构成、外部有效性和政策含义提前布置防御，并决定哪些稳健性检验现在做、哪些留作后手。"
 examples_zh:
-  - 使用IMFER 审稿策略处理此任务
-  - 帮我将IMFER 审稿策略应用到当前项目中
+  - "投稿 IMF Economic Review 前，帮我列出审稿人最可能攻击的识别和政策含义问题"
+  - "哪些稳健性检验应该在 IMF Economic Review 投稿前就做，哪些可以留到 R&R？"
 ---
 
 # Referee Strategy (imfer-referee-strategy)

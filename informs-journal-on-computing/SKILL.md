@@ -15,12 +15,11 @@ tags:
 examples:
   - Use informs journal on computing for this task
   - Help me apply informs journal on computing to my current project
-name_zh: "Informs 计算期刊"
-description_zh: >-
-  Informs 计算期刊：面向英文社会科学期刊的学术投稿与评审技能，围绕Informs 计算期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJOC 期刊匹配"
+description_zh: "判断算法、优化、计算方法或机器学习与运筹交叉的稿件是否适合投 INFORMS Journal on Computing（IJOC）：看重可计算贡献而非单纯建模或应用，并核对期刊定位、证据门槛与投稿要求。"
 examples_zh:
-  - 使用Informs 计算期刊处理此任务
-  - 帮我将Informs 计算期刊应用到当前项目中
+  - "我的组合优化算法论文适合投 IJOC 吗？"
+  - "IJOC 对计算贡献的要求到底指什么，帮我判断这篇新启发式算法的定位"
 ---
 
 # INFORMS Journal on Computing (informs-journal-on-computing)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use soda workflow for this task
   - Help me apply soda workflow to my current project
-name_zh: "SODA 工作流程"
-description_zh: >-
-  SODA 工作流程：面向SODA的学术投稿与评审技能，围绕SODA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SODA 项目流程"
+description_zh: "规划 SODA 投稿全流程：从七月 AoE 截止倒排，处理 SODA 在 STOC 与 FOCS 之间的理论会议日历位置、九月答复与十月决定、ALENEX 和 SOSA 等卫星会截止以及一月会议。"
 examples_zh:
-  - 使用SODA 工作流程处理此任务
-  - 帮我将SODA 工作流程应用到当前项目中
+  - "帮我按 SODA 的七月截止倒排投稿和 rebuttal 计划"
+  - "SODA、ALENEX、SOSA 的截止时间怎么排，帮我做个项目时间表"
 ---
 
 # SODA Workflow

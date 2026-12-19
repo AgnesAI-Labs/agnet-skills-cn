@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molecular psychiatry for this task
   - Help me apply molecular psychiatry to my current project
-name_zh: "分子精神"
-description_zh: >-
-  分子精神：面向英文学术期刊的学术投稿与评审技能，围绕分子精神提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子精神病学》期刊匹配"
+description_zh: "判断生物精神病学或转化神经科学稿件是否适合 Springer Nature 的 Molecular Psychiatry：该刊聚焦精神疾病的分子、遗传、细胞与环路机制及其与临床现象的联系，要求既有机制深度又有清晰的转化或临床意义，技能覆盖定位、框架、证据门槛与直接拒稿风险。"
 examples_zh:
-  - 使用分子精神处理此任务
-  - 帮我将分子精神应用到当前项目中
+  - "这篇研究抑郁症小鼠环路机制的稿子投 Molecular Psychiatry 合适吗？"
+  - "帮我按 Molecular Psychiatry 的要求补强这篇精神疾病遗传学论文的临床相关性论证"
 ---
 
 # Molecular Psychiatry (molecular-psychiatry)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing semgrep for custom sast rules for this task
   - Help me apply implementing semgrep for custom sast rules to my current project
-name_zh: "实施 Semgrep Custom SAST 规则"
-description_zh: >-
-  实施 Semgrep Custom SAST 规则：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Semgrep 自定义 SAST 规则"
+description_zh: "用 YAML 编写 Semgrep 自定义静态分析规则，检测应用特有的安全漏洞、统一编码规范，并把规则接入 CI/CD 流水线，支持 Python、JavaScript、Go、Java、C 等多种语言。"
 examples_zh:
-  - 使用实施 Semgrep Custom SAST 规则处理此任务
-  - 帮我将实施 Semgrep Custom SAST 规则应用到当前项目中
+  - "写一条 Semgrep 规则检测代码里直接拼接 SQL 的写法"
+  - "帮我给项目定制几条 Semgrep 规则，并在 CI 里对 PR 做增量扫描"
 ---
 
 # Implementing Semgrep for Custom SAST Rules

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ci evidence and objects for this task
   - Help me apply ci evidence and objects to my current project
-name_zh: "CI 证据 Objects"
-description_zh: >-
-  CI 证据 Objects：面向Critical Inquiry的学术投稿与评审技能，围绕CI 证据 Objects提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Critical Inquiry 证据与对象"
+description_zh: "为 Critical Inquiry 随笔选择和细读分析对象——文本、图像、艺术品、电影、表演、事件或案例：该刊的证据不是数据，而是经理论细读的对象，需选能检验并支撑论点的对象，并按期刊标准处理图片。"
 examples_zh:
-  - 使用CI 证据 Objects处理此任务
-  - 帮我将CI 证据 Objects应用到当前项目中
+  - "我这篇 Critical Inquiry 随笔该选哪些文本和图像作为分析对象？"
+  - "帮我判断选的作品能不能检验并撑起我的理论介入"
 ---
 
 # Evidence & Objects (ci-evidence-and-objects)

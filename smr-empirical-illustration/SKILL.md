@@ -15,12 +15,11 @@ tags:
 examples:
   - Use smr empirical illustration for this task
   - Help me apply smr empirical illustration to my current project
-name_zh: "SMR 实证 Illustration"
-description_zh: >-
-  SMR 实证 Illustration：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 实证 Illustration提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SMR 实证示例"
+description_zh: "设计 SMR 方法论文的真实数据实证示例，主题是让读者看到新方法与既有方法得出不同且更有依据的实质结论，而不是走形式地“顺手跑一组数据”；不涉及性质推导或模拟研究。"
 examples_zh:
-  - 使用SMR 实证 Illustration处理此任务
-  - 帮我将SMR 实证 Illustration应用到当前项目中
+  - "帮我给 SMR 方法论文设计一个能显示新方法改变结论的实证示例"
+  - "SMR 论文的真实数据部分像走过场，怎么改成有说服力的实证说明"
 ---
 
 # SMR Empirical Illustration

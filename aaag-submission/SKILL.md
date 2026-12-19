@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aaag submission for this task
   - Help me apply aaag submission to my current project
-name_zh: "AAAG 投稿"
-description_zh: >-
-  AAAG 投稿：面向Annals of the American Association of Geographers的学术投稿与评审技能，围绕AAAG 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国地理学家协会会刊投稿检查"
+description_zh: "在通过 ScholarOne Manuscripts 投递《美国地理学家协会会刊》前做最终预检：确认领域与文章类型、双匿名材料、11,000 词含图表与参考文献的总上限、Chicago 格式、关键词、ORCID 与声明。适合提交前最后一晚逐项核对。"
 examples_zh:
-  - 使用AAAG 投稿处理此任务
-  - 帮我将AAAG 投稿应用到当前项目中
+  - "明天要投 Annals 了，帮我按 ScholarOne 要求做一遍投稿前检查"
+  - "帮我核对这篇稿子的总词数有没有超过 Annals 的 11,000 词上限"
 ---
 
 # Submission Preflight (aaag-submission)

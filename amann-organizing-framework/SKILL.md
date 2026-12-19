@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amann organizing framework for this task
   - Help me apply amann organizing framework to my current project
-name_zh: "AMANN Organizing 框架"
-description_zh: >-
-  AMANN Organizing 框架：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN Organizing 框架提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴组织框架"
+description_zh: "构建管理学会年鉴综述必须交付的新颖整合框架，即能推进理论的「重新看这个领域的方式」，而非按主题罗列论文；帮助设计统领全文的主线和论证骨架。"
 examples_zh:
-  - 使用AMANN Organizing 框架处理此任务
-  - 帮我将AMANN Organizing 框架应用到当前项目中
+  - "我的综述草稿读起来像一堆论文的清单，帮我设计一个能统领全文的整合框架"
+  - "帮我想出一句话概括这篇 Annals 综述带来的新视角，并据此重排章节"
 ---
 
 # Organizing Framework — the Acceptance Bar (amann-organizing-framework)

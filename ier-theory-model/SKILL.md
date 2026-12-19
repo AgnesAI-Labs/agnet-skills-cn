@@ -16,11 +16,10 @@ examples:
   - Use ier theory model for this task
   - Help me apply ier theory model to my current project
 name_zh: "IER 理论模型"
-description_zh: >-
-  IER 理论模型：面向International Economic Review的学术投稿与评审技能，围绕IER 理论模型提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "当模型本身是 International Economic Review 稿件贡献时，检验核心假设、一般性、均衡存在唯一性和比较静态符号，按 IER 偏理论、重结构的标准判断结果是否稳健，不代写证明。"
 examples_zh:
-  - 使用IER 理论模型处理此任务
-  - 帮我将IER 理论模型应用到当前项目中
+  - "审稿人怀疑我的均衡结果依赖函数形式，帮我把 IER 模型的假设和比较静态检查一遍"
+  - "我的模型数值上成立但说不清哪个假设在起作用，该怎么梳理？"
 ---
 
 # Theory and Model Craft (ier-theory-model)

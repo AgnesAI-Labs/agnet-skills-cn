@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aerj tables figures for this task
   - Help me apply aerj tables figures to my current project
-name_zh: "AERJ 表格与图表"
-description_zh: >-
-  AERJ 表格与图表：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志图表规范"
+description_zh: "制作《美国教育研究杂志》（AERJ）中符合 APA 第 7 版且可独立阅读、无障碍的表格和图表，并在匿名评审下清除会暴露机构或数据来源的线索。"
 examples_zh:
-  - 使用AERJ 表格与图表处理此任务
-  - 帮我将AERJ 表格与图表应用到当前项目中
+  - "帮我把这张 AERJ 表格改成 APA 第七版格式并补全注释"
+  - "审稿人说图表不清晰还带机构名，怎么改才既符合 APA 又不暴露身份？"
 ---
 
 # Tables & Figures (aerj-tables-figures)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hunting evtx with chainsaw for this task
   - Help me apply hunting evtx with chainsaw to my current project
-name_zh: "排查 EVTX Chainsaw"
-description_zh: >-
-  排查 EVTX Chainsaw：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Chainsaw EVTX 威胁狩猎"
+description_zh: "用 Chainsaw 对收集到的 Windows EVTX 日志使用 SigmaHQ 规则库、内置检测规则和高速关键词/正则搜索进行狩猎，并分析 shimcache、SRUM 数据库和事件日志缺口，输出彩色表格、CSV 或 JSON。"
 examples_zh:
-  - 使用排查 EVTX Chainsaw处理此任务
-  - 帮我将排查 EVTX Chainsaw应用到当前项目中
+  - "用 Chainsaw 的 sigma 规则跑一遍这批 EVTX，输出高风险事件到 JSON"
+  - "用 Chainsaw 的 hunt 命令做关键词搜索，并顺便分析一下 SRUM 和 shimcache"
 ---
 # Hunting EVTX with Chainsaw
 

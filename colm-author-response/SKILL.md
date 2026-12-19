@@ -15,12 +15,11 @@ tags:
 examples:
   - Use colm author response for this task
   - Help me apply colm author response to my current project
-name_zh: "COLM 作者回复"
-description_zh: >-
-  COLM 作者回复：面向COLM的学术投稿与评审技能，围绕COLM 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLM 作者答复"
+description_zh: "撰写 COLM 在 OpenReview 讨论期的 rebuttal：在约十八天窗口内把审稿意见分箱、跑基于缓存或小预算的补充实验、用证据回应数据污染和基线公平性质疑，并为 7 月做决定的领域主席组织答复。"
 examples_zh:
-  - 使用COLM 作者回复处理此任务
-  - 帮我将COLM 作者回复应用到当前项目中
+  - "COLM 审稿意见出来了，帮我分诊意见并规划 18 天 rebuttal 里能做哪些缓存实验"
+  - "审稿人质疑我的评估数据被污染，帮我写有证据的 COLM rebuttal 段落"
 ---
 
 # COLM Author Response

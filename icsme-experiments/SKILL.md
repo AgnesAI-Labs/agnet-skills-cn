@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icsme experiments for this task
   - Help me apply icsme experiments to my current project
-name_zh: "ICSME 实验"
-description_zh: >-
-  ICSME 实验：面向ICSME的学术投稿与评审技能，围绕ICSME 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSME 实验设计"
+description_zh: "设计或审查 ICSME 的实证评估：使用真实演化的代码系统和软件仓库挖掘数据，保证基线公平、统计量与效应量规范、处理变更历史和幸存者偏差、定性研究严谨性，以及避免数据污染的 LLM 消融实验。"
 examples_zh:
-  - 使用ICSME 实验处理此任务
-  - 帮我将ICSME 实验应用到当前项目中
+  - "审稿人质疑我的基线不公平，帮我按 ICSME 标准重看实验设计"
+  - "我的 LLM 消融实验可能污染了训练数据，该怎么设计符合条件的 ICSME 实验？"
 ---
 
 # ICSME Experiments

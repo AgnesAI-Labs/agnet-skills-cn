@@ -16,11 +16,10 @@ examples:
   - Use ipsn review process for this task
   - Help me apply ipsn review process to my current project
 name_zh: "IPSN 审稿流程"
-description_zh: >-
-  IPSN 审稿流程：面向IPSN的学术投稿与评审技能，围绕IPSN 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 IPSN 的评审机制：双盲审稿、按 IP 与 SPOTS 分赛道的程序委员会、反驳环节、最佳论文与最佳研究产物奖的评审方式，以及它和 SenSys 修订模式、OpenReview 场所和 CPS-IoT Week 周边会议的区别。"
 examples_zh:
-  - 使用IPSN 审稿流程处理此任务
-  - 帮我将IPSN 审稿流程应用到当前项目中
+  - "IPSN 审稿是双盲单轮还是像期刊那样可以修改后再交？帮我理清楚"
+  - "IPSN 的 IP 和 SPOTS 两个赛道分别由谁审稿、决定怎么做出？"
 ---
 
 # IPSN Review Process

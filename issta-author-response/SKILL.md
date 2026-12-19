@@ -15,12 +15,11 @@ tags:
 examples:
   - Use issta author response for this task
   - Help me apply issta author response to my current project
-name_zh: "ISSTA 作者回复"
-description_zh: >-
-  ISSTA 作者回复：面向ISSTA的学术投稿与评审技能，围绕ISSTA 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISSTA 审稿回复"
+description_zh: "撰写 ISSTA 作者回复或规划大修再交：围绕技术可靠性和基线公平等影响决定的意见逐条回应，处理 Accept、Major Revision、Reject 三种结果，把审稿要求转化成分工明确的修订台账，保持回复匿名，并区分回复承诺与实际落实的修改。"
 examples_zh:
-  - 使用ISSTA 作者回复处理此任务
-  - 帮我将ISSTA 作者回复应用到当前项目中
+  - "ISSTA 第一轮给了 Major Revision，帮我按审稿意见列一份修订台账"
+  - "这条审稿意见我只能在回复里解释、改不了，怎么措辞才不会被当成空头承诺？"
 ---
 
 # ISSTA Author Response

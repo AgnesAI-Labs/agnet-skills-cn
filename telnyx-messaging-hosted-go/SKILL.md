@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx messaging hosted go for this task
   - Help me apply telnyx messaging hosted go to my current project
-name_zh: "Telnyx 消息托管 Go"
-description_zh: >-
-  Telnyx 消息托管 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 托管号码与 RCS 消息（Go）"
+description_zh: "在 Go 里用 Telnyx Go SDK 设置托管 SMS 号码、办理 toll-free 号码验证，并配置 RCS 消息功能。"
 examples_zh:
-  - 使用Telnyx 消息托管 Go处理此任务
-  - 帮我将Telnyx 消息托管 Go应用到当前项目中
+  - "用 Go SDK 设置托管 SMS 号码并提交 toll-free 验证"
+  - "用 Go 查一下 RCS 是否已经启用"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

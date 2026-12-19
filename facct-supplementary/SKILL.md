@@ -14,12 +14,11 @@ tags:
 examples:
   - Use facct supplementary for this task
   - Help me apply facct supplementary to my current project
-name_zh: "FACCT 补充材料"
-description_zh: >-
-  FACCT 补充材料：面向FAccT的学术投稿与评审技能，围绕FACCT 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 补充材料"
+description_zh: "决定 FAccT 论文正文与尾注声明、附录及补充材料的划分：14 页 acmart 预算加额外一页尾注、伦理与不利影响声明有独立匿名规则，决定性的证据必须留在评审页面内。"
 examples_zh:
-  - 使用FACCT 补充材料处理此任务
-  - 帮我将FACCT 补充材料应用到当前项目中
+  - "FAccT 的 14 页装不下附录，哪些该放尾注哪些该放补充材料？"
+  - "FAccT 的 Ethical Considerations 放在正文还是尾注页？"
 ---
 
 # FAccT Supplementary

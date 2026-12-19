@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx 10dlc go for this task
   - Help me apply telnyx 10dlc go to my current project
-name_zh: "Telnyx 10DLC Go 接口"
-description_zh: >-
-  Telnyx 10DLC Go 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 10DLC 品牌活动注册（Go）"
+description_zh: "在 Go 项目中用 Telnyx Go SDK 办理美国 A2P 短信 10DLC 品牌与活动注册，创建品牌实体、提交活动审核并把号码分配到活动。"
 examples_zh:
-  - 使用Telnyx 10DLC Go 接口处理此任务
-  - 帮我将Telnyx 10DLC Go 接口应用到当前项目中
+  - "用 Go SDK 注册 Telnyx 10DLC 品牌并把号码绑定到活动"
+  - "用 Go 查一下 10DLC 活动为什么还没通过审核"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

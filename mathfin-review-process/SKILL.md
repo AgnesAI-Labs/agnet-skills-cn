@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mathfin review process for this task
   - Help me apply mathfin review process to my current project
-name_zh: "Mathfin 审稿流程"
-description_zh: >-
-  Mathfin 审稿流程：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融审稿流程"
+description_zh: "了解 Mathematical Finance 的审稿流程：编辑初筛、副编辑处理、逐行核验证明的审稿人，说明该理论刊先看什么、定理型论文常见的初筛失败模式，以及如何解读审稿阶段信号。"
 examples_zh:
-  - 使用Mathfin 审稿流程处理此任务
-  - 帮我将Mathfin 审稿流程应用到当前项目中
+  - "帮我预判这篇定理论文在 Mathematical Finance 初筛会被卡在哪"
+  - "Mathematical Finance 是单盲还是双盲，审稿流程大概要多久"
 ---
 
 # Review Process (mathfin-review-process)

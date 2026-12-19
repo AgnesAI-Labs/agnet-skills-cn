@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobisys camera ready for this task
   - Help me apply mobisys camera ready to my current project
-name_zh: "Mobisys 终稿准备"
-description_zh: >-
-  Mobisys 终稿准备：面向MobiSys的学术投稿与评审技能，围绕Mobisys 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 最终版准备"
+description_zh: "把录用的 MobiSys 论文准备进 ACM 数字图书馆：通过匿名 shepherd 审核、核对作者元数据、套用 ACM 双栏最终版式并守住 12 页预算、完成版权与 CCS 元数据、兑现审稿回复承诺的结果、协调三枚产物徽章，并处理注册、ACM Open 或 APC、一页公开评审和六月胡志明市现场报告。"
 examples_zh:
-  - 使用Mobisys 终稿准备处理此任务
-  - 帮我将Mobisys 终稿准备应用到当前项目中
+  - "MobiSys 中了，帮我把 camera-ready 的 shepherd 反馈、版权表和 CCS 分类都核对一遍"
+  - "我的机构不在 ACM Open，帮我算一下 MobiSys 的 APC 和注册安排"
 ---
 
 # MobiSys Camera Ready

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx iot go for this task
   - Help me apply telnyx iot go to my current project
-name_zh: "Telnyx IoT Go 接口"
-description_zh: >-
-  Telnyx IoT Go 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx IoT SIM 卡管理（Go）"
+description_zh: "在 Go 项目中用 Telnyx Go SDK 管理 IoT SIM 卡、eSIM 配置、数据套餐和无线连接状态。"
 examples_zh:
-  - 使用Telnyx IoT Go 接口处理此任务
-  - 帮我将Telnyx IoT Go 接口应用到当前项目中
+  - "用 Go SDK 查询 IoT SIM 卡列表和用量"
+  - "用 Go 给设备上的 SIM 卡启用数据套餐"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -16,11 +16,10 @@ examples:
   - Use icdm related work for this task
   - Help me apply icdm related work to my current project
 name_zh: "ICDM 相关工作"
-description_zh: >-
-  ICDM 相关工作：面向ICDM的学术投稿与评审技能，围绕ICDM 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "ICDM 论文的相关工作按机理与挖掘任务而非排行榜来组织：梳理与往届 ICDM 及 IEEE 数据挖掘邻域的血缘，写出机理对比的新颖性表述，避免把 KDD、SDM、CIKM、WSDM 的工作误归于 ICDM，并以第三人称引用来保持三盲安全。"
 examples_zh:
-  - 使用ICDM 相关工作处理此任务
-  - 帮我将ICDM 相关工作应用到当前项目中
+  - "帮我把 ICDM 的相关工作改成按机理对比的写法，并检查有没有把 KDD 论文错说成 ICDM"
+  - "ICDM 研究赛道是三盲，引用我自己之前的论文该怎么措辞"
 ---
 
 # ICDM Related Work

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cikm author response for this task
   - Help me apply cikm author response to my current project
-name_zh: "CIKM 作者回复"
-description_zh: >-
-  CIKM 作者回复：面向CIKM的学术投稿与评审技能，围绕CIKM 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CIKM 作者答复"
+description_zh: "处理 CIKM 审稿后的作者侧沟通：在可能存在的 response 窗口内撰写回复（2026 年无此环节），录用后写 camera-ready 修改说明回应审稿人关切，与程序主席沟通，并把拒稿意见整理成改投稿的 resubmission brief。"
 examples_zh:
-  - 使用CIKM 作者回复处理此任务
-  - 帮我将CIKM 作者回复应用到当前项目中
+  - "CIKM 审稿意见出来了但没有 response 窗口，帮我规划录用了怎么写修改说明"
+  - "这篇 CIKM 被拒了，帮我把审稿意见拆解成下一次投稿的 resubmission brief"
 ---
 
 # CIKM Author Response

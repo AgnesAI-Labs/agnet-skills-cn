@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jaar structure and exposition for this task
   - Help me apply jaar structure and exposition to my current project
-name_zh: "JAAR 结构与阐述"
-description_zh: >-
-  JAAR 结构与阐述：面向Journal of the American Academy of Religion的学术投稿与评审技能，围绕JAAR 结构与阐述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAAR 结构与论述"
+description_zh: "组织 JAAR 论文的结构，让有方法意识的论证在约 8000 到 12000 词（含参考文献和脚注）内清晰展开：人文学术随笔没有固定的方法和结果章节，本技能设计论文架构、安排章节推进并让广泛意义显眼。"
 examples_zh:
-  - 使用JAAR 结构与阐述处理此任务
-  - 帮我将JAAR 结构与阐述应用到当前项目中
+  - "我的 JAAR 稿子章节太多读者容易迷路，帮我重新设计文章结构"
+  - "这篇宗教学论文要在 1 万词内讲清论证，帮我列一份带字数分配的提纲"
 ---
 
 # Structure & Exposition (jaar-structure-and-exposition)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use managing third party vendor risk for this task
   - Help me apply managing third party vendor risk to my current project
-name_zh: "管理 THIRD PARTY Vendor 风险"
-description_zh: >-
-  管理 THIRD PARTY Vendor 风险：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "第三方供应商风险管理"
+description_zh: "按 NIST SP 800-161 C-SCRM 建立第三方风险（TPRM）项目：供应商清单与分级、SIG/CAIQ 问卷、SOC 2 与 ISO 27001 证据审查、合同审计权限条款、持续监控和安全下线，覆盖第四方风险。"
 examples_zh:
-  - 使用管理 THIRD PARTY Vendor 风险处理此任务
-  - 帮我将管理 THIRD PARTY Vendor 风险应用到当前项目中
+  - "按 NIST SP 800-161 给我们的供应商体系做风险分级并设计年度评估流程"
+  - "帮我审查这家供应商的 SOC 2 Type II 报告和 CAIQ 问卷里有哪些风险点"
 ---
 
 # Managing Third-Party Vendor Risk

@@ -16,11 +16,10 @@ examples:
   - Use ijcai topic selection for this task
   - Help me apply ijcai topic selection to my current project
 name_zh: "IJCAI 选题定位"
-description_zh: >-
-  IJCAI 选题定位：面向IJCAI的学术投稿与评审技能，围绕IJCAI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断 AI 项目是否适合投 IJCAI 或 IJCAI-ECAI，比较主轨与各专轨、Survey Track 及 AIJ/JAIR 加速发表的可能，并与 NeurIPS、ICML、ICLR、AAAI、KDD、CVPR、ACL 等替代会议做取舍。"
 examples_zh:
-  - 使用IJCAI 选题定位处理此任务
-  - 帮我将IJCAI 选题定位应用到当前项目中
+  - "我的多模态推理论文适合投 IJCAI 主轨还是 NeurIPS？"
+  - "这个 AI 应用工作适合 IJCAI 的哪个专轨，或者该投 AAAI？"
 ---
 
 # IJCAI Topic Selection

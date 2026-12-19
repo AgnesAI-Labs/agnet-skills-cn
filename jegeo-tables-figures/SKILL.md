@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jegeo tables figures for this task
   - Help me apply jegeo tables figures to my current project
-name_zh: "JEGEO 表格与图表"
-description_zh: >-
-  JEGEO 表格与图表：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志图表规范"
+description_zh: "《经济地理学杂志》的地图和表格要真正承担论证：地图展示文章利用的空间变化而非仅标出数据位置，分类断点本身即论点，回归表需交代权重矩阵、截断与尺度等空间推断选择。"
 examples_zh:
-  - 使用JEGEO 表格与图表处理此任务
-  - 帮我将JEGEO 表格与图表应用到当前项目中
+  - "这张地图只是彩色分级图没讲出论点，帮我按 JEG 规范重做"
+  - "这些系数表能不能改成更能呈现空间梯度和断点的图表"
 ---
 
 # Tables and Figures (jegeo-tables-figures)

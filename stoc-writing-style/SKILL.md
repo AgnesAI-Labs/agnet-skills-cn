@@ -14,12 +14,11 @@ tags:
 examples:
   - Use stoc writing style for this task
   - Help me apply stoc writing style to my current project
-name_zh: "STOC 写作风格"
-description_zh: >-
-  STOC 写作风格：面向STOC的学术投稿与评审技能，围绕STOC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "STOC 写作规范"
+description_zh: "撰写或修改 STOC（ACM 计算理论研讨会）论文写作：首屏即呈现定理，非正式表述与正式定理成对出现，用技术概述节承载录用关键，为跨领域委员会控制符号量，并让行文在 12 页保证阅读窗口内成立。"
 examples_zh:
-  - 使用STOC 写作风格处理此任务
-  - 帮我将STOC 写作风格应用到当前项目中
+  - "帮我改这篇 STOC 稿件的开头，让定理和贡献在第一页就立住"
+  - "按 STOC 的阅读习惯调整技术概述和符号，让非本方向的程序委员也能看懂"
 ---
 
 # STOC Writing Style

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aos literature positioning for this task
   - Help me apply aos literature positioning to my current project
-name_zh: "AOS 文献定位"
-description_zh: >-
-  AOS 文献定位：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会文献定位"
+description_zh: "将 AOS 稿件放入该刊自身的长期对话中，并接上组织理论、社会学、心理学等跨学科来源，明确论文具体推进了什么，回答「为什么属于 AOS 而不是一般管理或社会学期刊」。"
 examples_zh:
-  - 使用AOS 文献定位处理此任务
-  - 帮我将AOS 文献定位应用到当前项目中
+  - "审稿人问我的论文为什么投 AOS 而不是 AMJ 或社会学期刊，帮我重写文献定位"
+  - "我的引用都集中在会计顶刊的盈余质量链条，帮我接上 AOS 自己的跨学科对话"
 ---
 
 # Literature Positioning (aos-literature-positioning)

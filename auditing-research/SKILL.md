@@ -13,12 +13,11 @@ tags:
 examples:
   - Use auditing research for this task
   - Help me apply auditing research to my current project
-name_zh: "审计研究"
-description_zh: >-
-  审计研究：面向中文社会科学期刊的学术投稿与评审技能，围绕审计研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "审计研究选刊定位"
+description_zh: "面向《审计研究》的投稿定位与改写指导，说明审计署主管、中国审计学会主办的核心双月刊在国家审计、注册会计师审计、内部审计与审计治理方面对制度背景和构念清晰度的要求与拒稿风险。"
 examples_zh:
-  - 使用审计研究处理此任务
-  - 帮我将审计研究应用到当前项目中
+  - "我的国家审计选题符合《审计研究》的定位吗？"
+  - "帮我按《审计研究》的摘要和引用规范检查这篇审计稿件"
 ---
 
 # 《审计研究》投稿（auditing-research）

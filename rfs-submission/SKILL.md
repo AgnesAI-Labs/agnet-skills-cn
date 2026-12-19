@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rfs submission for this task
   - Help me apply rfs submission to my current project
-name_zh: "RFS 投稿"
-description_zh: >-
-  RFS 投稿：面向Review of Financial Studies的学术投稿与评审技能，围绕RFS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RFS 金融研究评论投稿检查"
+description_zh: "在 SFS Editorial Express 门户提交《金融研究评论》（RFS）稿件前的最终核查：投稿信、格式、Internet Appendix、投稿费与 SFS 规范。"
 examples_zh:
-  - 使用RFS 投稿处理此任务
-  - 帮我将RFS 投稿应用到当前项目中
+  - "这周要提交 RFS 了，帮我按 Editorial Express 的要求做最后检查"
+  - "帮我核对 RFS 投稿需要哪些文件、投稿费是多少"
 ---
 
 # Submission Preflight (rfs-submission)

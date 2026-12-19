@@ -16,11 +16,10 @@ examples:
   - Use itcs review process for this task
   - Help me apply itcs review process to my current project
 name_zh: "ITCS 审稿流程"
-description_zh: >-
-  ITCS 审稿流程：面向ITCS的学术投稿与评审技能，围绕ITCS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "梳理 ITCS 的评审流程：程序委员会加外部审稿人、以概念新颖性为主要权重、轻量双盲、没有作者回复或反驳阶段，只有一次录用或拒绝决定，并指出作者的有限发力空间在哪里。"
 examples_zh:
-  - 使用ITCS 审稿流程处理此任务
-  - 帮我将ITCS 审稿流程应用到当前项目中
+  - "ITCS 的审稿人只看概念新颖性还是也看技术难度？帮我理解它的评审标准"
+  - "ITCS 一轮出结果没有反驳阶段，我该在投稿前重点检查什么？"
 ---
 
 # ITCS Review Process

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wsdm reproducibility for this task
   - Help me apply wsdm reproducibility to my current project
-name_zh: "WSDM 可复现性"
-description_zh: >-
-  WSDM 可复现性：面向WSDM的学术投稿与评审技能，围绕WSDM 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WSDM 会议可复现性"
+description_zh: "针对基于日志、图或用户交互数据的 WSDM 论文强化可复现性：行为数据来源记录、时序划分纪律、点击偏差假设、随机种子与方差报告、隐私保护发布，以及外部无法重跑时的诚实分级。"
 examples_zh:
-  - 使用WSDM 可复现性处理此任务
-  - 帮我将WSDM 可复现性应用到当前项目中
+  - "我的 WSDM 论文用的是搜索日志，帮我把数据来源、时间切分和随机种子报告补全"
+  - "交互数据涉及隐私，帮我设计可公开的发布方式和结果复现的诚实分级"
 ---
 
 # WSDM Reproducibility

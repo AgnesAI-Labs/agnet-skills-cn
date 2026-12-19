@@ -16,11 +16,10 @@ examples:
   - Use pods review process for this task
   - Help me apply pods review process to my current project
 name_zh: "PODS 审稿流程"
-description_zh: >-
-  PODS 审稿流程：面向PODS的学术投稿与评审技能，围绕PODS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ACM PODS 投稿如何被评审：轻双匿评、一年多轮投稿周期、每轮两轮评审、48 小时审稿回复、录用/拒绝/修改决定与带 shepherd 的修改轮，以及 PACMMOD 出版和与 SIGMOD 分轮、ICDT 流程的区别。"
 examples_zh:
-  - 使用PODS 审稿流程处理此任务
-  - 帮我将PODS 审稿流程应用到当前项目中
+  - "PODS 的 revision 是带 shepherd 的吗？整个评审流程是怎样的？"
+  - "PODS 和 SIGMOD 的评审轮次有什么区别，我该投哪个？"
 ---
 
 # PODS Review Process

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vldb author response for this task
   - Help me apply vldb author response to my current project
-name_zh: "VLDB 作者回复"
-description_zh: >-
-  VLDB 作者回复：面向VLDB的学术投稿与评审技能，围绕VLDB 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "VLDB 审稿回复"
+description_zh: "PVLDB 给出 revise 结论后构建修订回复包：PVLDB 决策前没有常规反驳环节，只有一次修订机会和最多 2.5 个月窗口；技能帮你看懂审稿人的必改清单、在时限内规划新实验，并撰写审稿人将据以复核的修改说明文档。"
 examples_zh:
-  - 使用VLDB 作者回复处理此任务
-  - 帮我将VLDB 作者回复应用到当前项目中
+  - "PVLDB 给的是 revise，只有一次机会，帮我按审稿人的必改清单规划两个月的工作"
+  - "VLDB 的修改说明文档该怎么写，怎么把每项修改和审稿意见对应起来？"
 ---
 
 # VLDB Author Response

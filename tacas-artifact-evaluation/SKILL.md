@@ -15,12 +15,11 @@ tags:
 examples:
   - Use tacas artifact evaluation for this task
   - Help me apply tacas artifact evaluation to my current project
-name_zh: "TACAS 制品评估"
-description_zh: >-
-  TACAS 制品评估：面向TACAS的学术投稿与评审技能，围绕TACAS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "TACAS 产物评估"
+description_zh: "为 TACAS（ETAPS）论文打包 ETAPS 制品徽章材料：区分工具类论文与论文、案例类论文的两轮评估（强制并行评审与录用后自愿评估），说明可用、可运行、可复用徽章标准、干净评估虚拟机检查、带 DOI 的归档和写给评审人的文档。"
 examples_zh:
-  - 使用TACAS 制品评估处理此任务
-  - 帮我将TACAS 制品评估应用到当前项目中
+  - "我是 TACAS 工具论文，制品评估和论文评审并行，要准备哪些材料才能拿徽章"
+  - "帮我把 TACAS 的 artifact 整理到能在干净虚拟机上跑通并拿到 Reusable 徽章"
 ---
 
 # TACAS Artifact Evaluation

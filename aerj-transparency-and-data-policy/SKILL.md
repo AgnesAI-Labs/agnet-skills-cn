@@ -16,12 +16,11 @@ tags:
 examples:
   - Use aerj transparency and data policy for this task
   - Help me apply aerj transparency and data policy to my current project
-name_zh: "AERJ 透明度与数据政策"
-description_zh: >-
-  AERJ 透明度与数据政策：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 透明度与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志数据政策"
+description_zh: "为《美国教育研究杂志》（AERJ）稿件准备透明性、研究报告和数据可用材料，对齐 AERA 实证社会科学报告标准及伦理规范中的数据共享期望，包括无法公开的人类被试数据的处理说明。"
 examples_zh:
-  - 使用AERJ 透明度与数据政策处理此任务
-  - 帮我将AERJ 透明度与数据政策应用到当前项目中
+  - "按 AERA 报告标准帮我检查 AERJ 稿件的透明性说明和数据可用声明"
+  - "访谈数据受 IRB 和隐私限制不能公开，AERJ 的数据共享部分该怎么写？"
 ---
 
 # Transparency & Data Policy (aerj-transparency-and-data-policy)

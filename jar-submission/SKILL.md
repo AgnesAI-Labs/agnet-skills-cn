@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jar submission for this task
   - Help me apply jar submission to my current project
-name_zh: "JAR 投稿"
-description_zh: >-
-  JAR 投稿：面向Journal of Accounting Research的学术投稿与评审技能，围绕JAR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计研究杂志》投稿检查"
+description_zh: "执行《会计研究杂志》（JAR）投前检查：Wiley Research Exchange 门户、双盲匿名、分档投稿费与一周缴费期限、文章类型选择以及 JAR 要求的数据与代码包。"
 examples_zh:
-  - 使用JAR 投稿处理此任务
-  - 帮我将JAR 投稿应用到当前项目中
+  - "这周要投 JAR，帮我核对 Wiley Research Exchange 要求的双盲文件和投稿费期限"
+  - "帮我检查 JAR 投稿包是否齐备，特别是数据代码包和文章类型"
 ---
 
 # Pre-Submission Preflight (jar-submission)

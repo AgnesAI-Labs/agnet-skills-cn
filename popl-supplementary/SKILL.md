@@ -15,11 +15,10 @@ examples:
   - Use popl supplementary for this task
   - Help me apply popl supplementary to my current project
 name_zh: "POPL 补充材料"
-description_zh: >-
-  POPL 补充材料：面向POPL的学术投稿与评审技能，围绕POPL 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 POPL 投稿拆到 25 页正文、证明附录和匿名补充材料中：决定哪些证明与辅助判断移出正文，在完全双盲下打包证明脚本而不泄露身份，并保持产物与投稿 PDF 一致。"
 examples_zh:
-  - 使用POPL 补充材料处理此任务
-  - 帮我将POPL 补充材料应用到当前项目中
+  - "POPL 正文 25 页放不下证明，帮我决定哪些移进附录和匿名补充材料"
+  - "我的 POPL 补充材料里的证明脚本带了用户名路径，怎么匿名化？"
 ---
 
 # POPL Supplementary Material

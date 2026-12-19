@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jfi replication and data policy for this task
   - Help me apply jfi replication and data policy to my current project
-name_zh: "JFI 复现与数据政策"
-description_zh: >-
-  JFI 复现与数据政策：面向Journal of Financial Intermediation的学术投稿与评审技能，围绕JFI 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFI 金融中介杂志复现与数据政策"
+description_zh: "准备《金融中介杂志》（JFI）遵循 Elsevier Option C 的研究数据材料：数据存储与引用、无法共享时的说明、Data Statement、带 [dataset] 标签的参考文献，以及受限监管或征信数据的获取路径。"
 examples_zh:
-  - 使用JFI 复现与数据政策处理此任务
-  - 帮我将JFI 复现与数据政策应用到当前项目中
+  - "JFI 要求交 Data Statement，用监管微观数据不能公开分享该怎么写说明？"
+  - "帮我整理投稿 JFI 要附的代码和数据集引用，以及受限数据的访问途径"
 ---
 
 # Replication & Data Policy (jfi-replication-and-data-policy)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use contemporary finance and economics for this task
   - Help me apply contemporary finance and economics to my current project
-name_zh: "Contemporary 金融与经济"
-description_zh: >-
-  Contemporary 金融与经济：面向中文社会科学期刊的学术投稿与评审技能，围绕Contemporary 金融与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代财经期刊匹配"
+description_zh: "判断中文财经或经管稿件是否适合投江西财经大学主办的《当代财经》（双向匿名审稿的综合性财经月刊），核对选题契合、摘要须含研究方法名、关键词与引用体例，并提示与《江西财经大学学报》的区分及退稿风险。"
 examples_zh:
-  - 使用Contemporary 金融与经济处理此任务
-  - 帮我将Contemporary 金融与经济应用到当前项目中
+  - "我这篇区域金融发展的稿子适合投《当代财经》吗？"
+  - "帮我按《当代财经》要求补上摘要里的研究方法名并调整引用体例"
 ---
 
 # 《当代财经》投稿（contemporary-finance-and-economics）

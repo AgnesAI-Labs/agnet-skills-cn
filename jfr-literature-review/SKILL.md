@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfr literature review for this task
   - Help me apply jfr literature review to my current project
-name_zh: "JFR 文献综述"
-description_zh: >-
-  JFR 文献综述：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究文献综述"
+description_zh: "把《金融研究》稿件的文献综述从引用堆改成对话：按理论源流、中国情境进展、缺口与本文位置三段展开，兼顾国际金融机制经典与本土必引文献。"
 examples_zh:
-  - 使用JFR 文献综述处理此任务
-  - 帮我将JFR 文献综述应用到当前项目中
+  - "我的综述只堆了近五年中文实证，帮我补上国际经典并按源流重组"
+  - "综述里怎么说明我站在谁的肩膀上、又改变了谁的判断？"
 ---
 
 # 文献综述（jfr-literature-review）

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing github advanced security for code scanning for this task
   - Help me apply implementing github advanced security for code scanning to my current project
-name_zh: "实施 GitHub 高级安全代码扫描"
-description_zh: >-
-  实施 GitHub 高级安全代码扫描：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GitHub 高级安全代码扫描"
+description_zh: "配置 GitHub Advanced Security 的 CodeQL 代码扫描、密钥扫描、依赖审查和 Dependabot 告警，在仓库中做自动化静态分析，支持自定义 CodeQL 查询与 CI 工作流集成，把 SAST 前移到 PR 阶段。"
 examples_zh:
-  - 使用实施 GitHub 高级安全代码扫描处理此任务
-  - 帮我将实施 GitHub 高级安全代码扫描应用到当前项目中
+  - "给组织里所有仓库开启 GHAS 代码扫描，并用自定义 CodeQL 查询检查不安全的反序列化"
+  - "配置 CodeQL 在 PR 上运行，发现严重问题就阻止合并"
 ---
 
 # Implementing GitHub Advanced Security for Code Scanning

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chinese public administration for this task
   - Help me apply chinese public administration to my current project
-name_zh: "中国公共管理"
-description_zh: >-
-  中国公共管理：面向中文社会科学期刊的学术投稿与评审技能，围绕中国公共管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理期刊定位"
+description_zh: "判断行政管理或政府治理稿件是否适合《中国行政管理》：该刊由国务院办公厅主管、中国行政管理学会主办，不收版面费和审稿费，覆盖行政改革、政策执行、数字政府、基层治理和公共服务，兼顾学术性与决策影响力。"
 examples_zh:
-  - 使用中国公共管理处理此任务
-  - 帮我将中国公共管理应用到当前项目中
+  - "这篇数字政府治理研究适合投《中国行政管理》吗？"
+  - "按《中国行政管理》对治理实践解释力的要求改写稿件的政策部分"
 ---
 
 # 《中国行政管理》投稿（chinese-public-administration）

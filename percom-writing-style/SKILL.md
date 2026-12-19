@@ -14,12 +14,11 @@ tags:
 examples:
   - Use percom writing style for this task
   - Help me apply percom writing style to my current project
-name_zh: "Percom 写作风格"
-description_zh: >-
-  Percom 写作风格：面向PerCom的学术投稿与评审技能，围绕Percom 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 写作风格"
+description_zh: "按 IEEE PerCom 的写作要求修改论文：第一页就点明普适计算贡献，精确陈述跨被试主张，写出有论证而非罗列局限的局限性章节，让证据与主张成比例，保持双盲措辞并克制使用紧凑的 9 页篇幅。"
 examples_zh:
-  - 使用Percom 写作风格处理此任务
-  - 帮我将Percom 写作风格应用到当前项目中
+  - "审稿人说我的 PerCom 论文像普通机器学习论文，帮我在第一页突出普适计算贡献"
+  - "帮我把 PerCom 论文的跨被试结论和局限性部分改得更准确克制"
 ---
 
 # PerCom Writing Style

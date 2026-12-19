@@ -15,11 +15,10 @@ examples:
   - Use aamas reproducibility for this task
   - Help me apply aamas reproducibility to my current project
 name_zh: "AAMAS 可复现性"
-description_zh: >-
-  AAMAS 可复现性：面向AAMAS的学术投稿与评审技能，围绕AAMAS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 AAMAS 交互结论的可复现证据：证明与博弈定义、对手和种群集合、自博弈协议、随机种子、算力、战略结果的不确定性以及基线，确保论文对智能体行为的描述与制品实际能展示的一致。"
 examples_zh:
-  - 使用AAMAS 可复现性处理此任务
-  - 帮我将AAMAS 可复现性应用到当前项目中
+  - "AAMAS 审稿人说我的涌现结果无法复现，帮我整理需要提交的对手集和随机种子"
+  - "帮我核对论文里关于智能体策略的结论和复现包能证明的是否一致"
 ---
 
 # AAMAS Reproducibility

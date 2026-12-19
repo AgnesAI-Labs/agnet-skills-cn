@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arpsych comprehensiveness and balance for this task
   - Help me apply arpsych comprehensiveness and balance to my current project
-name_zh: "Arpsych 全面性与平衡"
-description_zh: >-
-  Arpsych 全面性与平衡：面向Annual Review of Psychology的学术投稿与评审技能，围绕Arpsych 全面性与平衡提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学年度评论全面性与平衡"
+description_zh: "检查《心理学年度评论》综述是否跨实验室、研究范式和竞争理论均衡覆盖，并按证据可信度加权，避免把有争议的效应写成定论或过度引用作者自己的研究。"
 examples_zh:
-  - 使用Arpsych 全面性与平衡处理此任务
-  - 帮我将Arpsych 全面性与平衡应用到当前项目中
+  - "帮我检查这篇心理学年度评论综述是不是过度偏向某个实验室或某种范式"
+  - "综述里两个对立理论一个写得多一个一笔带过，怎么调整才平衡？"
 ---
 
 # Comprehensiveness & Balance (arpsych-comprehensiveness-and-balance)

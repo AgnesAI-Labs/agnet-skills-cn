@@ -15,12 +15,11 @@ tags:
 examples:
   - Use colt camera ready for this task
   - Help me apply colt camera ready to my current project
-name_zh: "COLT 终稿准备"
-description_zh: >-
-  COLT 终稿准备：面向COLT的学术投稿与评审技能，围绕COLT 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLT 最终版准备"
+description_zh: "指导 COLT 录用论文转为 PMLR 论文集版本：去匿名、恢复致谢与资助、把附录合并进归档 PDF、核对 PMLR 卷元数据和 BibTeX、落实审稿回复承诺的修改并准备会议报告。"
 examples_zh:
-  - 使用COLT 终稿准备处理此任务
-  - 帮我将COLT 终稿准备应用到当前项目中
+  - "COLT 论文录用了，帮我按 PMLR 要求准备 camera-ready 的附录合并和元数据"
+  - "帮我核对 COLT camera-ready 的作者信息、资助致谢和 BibTeX 条目"
 ---
 
 # COLT Camera Ready

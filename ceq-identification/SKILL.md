@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ceq identification for this task
   - Help me apply ceq identification to my current project
-name_zh: "CEQ 识别"
-description_zh: >-
-  CEQ 识别：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊识别策略"
+description_zh: "当识别策略成为《经济学(季刊)》投稿瓶颈时，在可信参数的结构模型与干净的准实验（DID、IV、RDD、事件研究）之间做选择，要求明确写出每条识别假设并逐条辩护，在画图表前先做压力测试。"
 examples_zh:
-  - 使用CEQ 识别处理此任务
-  - 帮我将CEQ 识别应用到当前项目中
+  - "《经济学(季刊)》的审稿人质疑我的识别假设，帮我逐条辩护"
+  - "这个题该走结构估计还是准实验，按 CEQ 的标准帮我拿主意"
 ---
 
 # 识别策略（ceq-identification）

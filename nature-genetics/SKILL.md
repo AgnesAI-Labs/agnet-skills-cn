@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature genetics for this task
   - Help me apply nature genetics to my current project
-name_zh: "自然遗传学"
-description_zh: >-
-  自然遗传学：面向英文学术期刊的学术投稿与评审技能，围绕自然遗传学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·遗传学》期刊匹配"
+description_zh: "遗传学或基因组学稿件与 Nature Genetics 的匹配度：GWAS、全基因组测序和多祖源分析要求规模大且解读严谨，功能基因组研究需把统计关联推进到机制认识，并检查体例与初筛风险。"
 examples_zh:
-  - 使用自然遗传学处理此任务
-  - 帮我将自然遗传学应用到当前项目中
+  - "我这篇 GWAS 样本量一般但功能验证很扎实，够投 Nature Genetics 吗？"
+  - "按该刊要求评估这篇多祖源基因组学论文的规模和解读深度"
 ---
 
 # Nature Genetics (nature-genetics)

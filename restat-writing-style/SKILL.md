@@ -14,12 +14,11 @@ tags:
 examples:
   - Use restat writing style for this task
   - Help me apply restat writing style to my current project
-name_zh: "Restat 写作风格"
-description_zh: >-
-  Restat 写作风格：面向Review of Economics and Statistics的学术投稿与评审技能，围绕Restat 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论写作规范"
+description_zh: "润色《经济学与统计学评论》（REStat）稿件的文字，尤其是摘要和引言：让应用问题、研究设计和带单位与标准误的核心估计在第一页就清楚呈现，摘要控制在 100 词以内，行文保持平实的定量经济学风格。只改表达，不动结果或识别。"
 examples_zh:
-  - 使用Restat 写作风格处理此任务
-  - 帮我将Restat 写作风格应用到当前项目中
+  - "帮我重写 REStat 摘要到 100 词以内，并在第一段亮出问题和核心估计"
+  - "我的 REStat 引言铺垫太长，帮我改成一眼看到设计、估计和标准误"
 ---
 
 # Writing Style (restat-writing-style)

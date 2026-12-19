@@ -15,12 +15,11 @@ tags:
 examples:
   - Use oopsla artifact evaluation for this task
   - Help me apply oopsla artifact evaluation to my current project
-name_zh: "Oopsla 制品评估"
-description_zh: >-
-  Oopsla 制品评估：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 产物评估"
+description_zh: "已录用或小修的 OOPSLA 论文如何做 SPLASH 产物评估：通过 kick-the-tires 阶段，争取 Functional 与 Reusable 徽章，在 Zenodo 存入带 DOI 的快照以拿 Available，并让产物声明与论文的数据可用性声明一致。覆盖两轮截止和单盲评审要求。"
 examples_zh:
-  - 使用Oopsla 制品评估处理此任务
-  - 帮我将Oopsla 制品评估应用到当前项目中
+  - "我的 OOPSLA 论文录用了，artifact 怎么准备才能拿到 Functional 和 Reusable？"
+  - "OOPSLA 产物评估的 kick-the-tires 和 Zenodo DOI 快照该怎么安排？"
 ---
 
 # OOPSLA Artifact Evaluation

@@ -16,11 +16,10 @@ examples:
   - Use colm topic selection for this task
   - Help me apply colm topic selection to my current project
 name_zh: "COLM 选题定位"
-description_zh: >-
-  COLM 选题定位：面向COLM的学术投稿与评审技能，围绕COLM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断语言模型研究该投 COLM 还是 ACL/EMNLP、ICLR、NeurIPS、ICML 或 workshop：用研究对象测试判断语言模型是被研究对象还是工具，匹配 COLM 的 training、data、evaluation、inference、safety 征稿方向。"
 examples_zh:
-  - 使用COLM 选题定位处理此任务
-  - 帮我将COLM 选题定位应用到当前项目中
+  - "我的论文是拿 LLM 做下游任务，帮我判断适不适合投 COLM 还是 ACL"
+  - "帮我检查这个语言模型研究项目是否符合 COLM 的征稿方向和对象测试"
 ---
 
 # COLM Topic Selection

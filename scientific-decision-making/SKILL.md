@@ -15,12 +15,11 @@ tags:
 examples:
   - Use scientific decision making for this task
   - Help me apply scientific decision making to my current project
-name_zh: "Scientific Decision Making 技能"
-description_zh: >-
-  Scientific Decision Making 技能：面向中文社会科学期刊的学术投稿与评审技能，围绕Scientific Decision Making 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学决策》选题定位"
+description_zh: "面向《科学决策》这本中国航天系统科学与工程研究院等主办的决策科学月刊，覆盖政策评估、决策模型、风险评估与治理工具，并提示页下注脚注体例、数字用法与版面费等信息。"
 examples_zh:
-  - 使用Scientific Decision Making 技能处理此任务
-  - 帮我将Scientific Decision Making 技能应用到当前项目中
+  - "这篇政策评估加系统建模的稿子适合投《科学决策》吗？"
+  - "帮我按《科学决策》的页下注格式和选题偏好改写引言"
 ---
 
 # 《科学决策》投稿（scientific-decision-making）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use gcb figures and tables for this task
   - Help me apply gcb figures and tables to my current project
-name_zh: "GCB 图表与表格"
-description_zh: >-
-  GCB 图表与表格：面向Global Change Biology的学术投稿与评审技能，围绕GCB 图表与表格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球变化生物学图表制作"
+description_zh: "设计 Global Change Biology 的图、表和必需的图形摘要，强调机理优先、自含且易读，图形摘要须呈现驱动因子到生物响应的机制联系，并检查分辨率、可读性和无障碍要求。"
 examples_zh:
-  - 使用GCB 图表与表格处理此任务
-  - 帮我将GCB 图表与表格应用到当前项目中
+  - "帮我为 GCB 论文设计一张能体现驱动因子到响应机制的图形摘要"
+  - "我的 Global Change Biology 主图太挤，怎么按期刊要求重做机制图？"
 ---
 
 # Figures & Tables (gcb-figures-and-tables)

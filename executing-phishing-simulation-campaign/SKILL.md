@@ -16,12 +16,11 @@ tags:
 examples:
   - Use executing phishing simulation campaign for this task
   - Help me apply executing phishing simulation campaign to my current project
-name_zh: "执行钓鱼仿真行动"
-description_zh: >-
-  执行钓鱼仿真行动：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "钓鱼模拟演练执行"
+description_zh: "在获得书面授权后设计和执行钓鱼模拟活动，用 GoPhish 等平台搭建凭据收集基础设施、发送定向钓鱼邮件，并跟踪打开率、点击率和凭据提交率来衡量员工安全意识。"
 examples_zh:
-  - 使用执行钓鱼仿真行动处理此任务
-  - 帮我将执行钓鱼仿真行动应用到当前项目中
+  - "用 GoPhish 设计并执行一次面向财务部门的授权钓鱼模拟，统计点击和提交凭据比例"
+  - "搭建一套钓鱼演练域名和落地页，评估员工对可疑邮件的报告率"
 ---
 # Executing Phishing Simulation Campaign
 

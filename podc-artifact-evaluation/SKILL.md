@@ -15,12 +15,11 @@ tags:
 examples:
   - Use podc artifact evaluation for this task
   - Help me apply podc artifact evaluation to my current project
-name_zh: "PODC 制品评估"
-description_zh: >-
-  PODC 制品评估：面向PODC的学术投稿与评审技能，围绕PODC 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODC 产物评估"
+description_zh: "纠正对 PODC 产物评审的预期：PODC 没有产物评审赛道和 ACM 徽章，审的是定理与证明。这个技能把产物文化转为 PODC 真正看重的东西：证明附录完整、模型与假设严谨，以及模拟在理论论文中诚实且可选的位置。"
 examples_zh:
-  - 使用PODC 制品评估处理此任务
-  - 帮我将PODC 制品评估应用到当前项目中
+  - "PODC 有没有 artifact evaluation 或 ACM 徽章？我该准备什么产物？"
+  - "我没有可运行系统只有证明，投稿 PODC 还需要准备代码或数据吗？"
 ---
 
 # PODC Artifact Evaluation (there isn't one — read this)

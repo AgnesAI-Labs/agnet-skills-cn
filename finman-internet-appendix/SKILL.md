@@ -15,12 +15,11 @@ tags:
 examples:
   - Use finman internet appendix for this task
   - Help me apply finman internet appendix to my current project
-name_zh: "Finman 互联网附录"
-description_zh: >-
-  Finman 互联网附录：面向Financial Management的学术投稿与评审技能，围绕Finman 互联网附录提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理网络附录"
+description_zh: "规划 Financial Management 稿件的网络附录内容与组织方式，决定哪些次要表格、变量构造、样本筛选和审稿人要求的检验应移出正文，并让每条补充证据对应正文的具体主张。"
 examples_zh:
-  - 使用Finman 互联网附录处理此任务
-  - 帮我将Finman 互联网附录应用到当前项目中
+  - "我的 Financial Management 主文塞了太多稳健性表格，帮我拆分哪些放进网络附录"
+  - "按 FMA 惯例整理网络附录，让每个附表对应正文的一个结论"
 ---
 
 # Internet Appendix (finman-internet-appendix)

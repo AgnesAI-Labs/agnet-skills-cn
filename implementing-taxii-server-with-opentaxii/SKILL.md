@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing taxii server with opentaxii for this task
   - Help me apply implementing taxii server with opentaxii to my current project
-name_zh: "实施 TAXII 服务器 Opentaxii"
-description_zh: >-
-  实施 TAXII 服务器 Opentaxii：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "TAXII 2.1 威胁情报服务搭建"
+description_zh: "用 Docker 部署 Medallion（或 OpenTAXII）TAXII 2.1 服务器，按 collection 发布和消费 STIX 2.1 bundle，并把情报源接入 SIEM/SOAR 实现跨组织自动化指标交换。"
 examples_zh:
-  - 使用实施 TAXII 服务器 Opentaxii处理此任务
-  - 帮我将实施 TAXII 服务器 Opentaxii应用到当前项目中
+  - "用 Docker Compose 起一个 TAXII 2.1 服务器并创建几个情报 collection"
+  - "怎么配置 TAXII collection 的读取权限并让 SIEM 自动拉取 STIX bundle"
 ---
 # Implementing TAXII Server with OpenTAXII
 

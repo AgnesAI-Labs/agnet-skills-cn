@@ -15,12 +15,11 @@ tags:
 examples:
   - Use auditing cloud with cis benchmarks for this task
   - Help me apply auditing cloud with cis benchmarks to my current project
-name_zh: "审计云 CIS Benchmarks"
-description_zh: >-
-  审计云 CIS Benchmarks：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CIS 基准云环境合规审计"
+description_zh: "用 Prowler、ScoutSuite 等工具对 AWS、Azure 和 GCP 执行自动化扫描，对照 CIS Foundations Benchmarks（AWS v5、Azure v4、GCP v4）解读未通过的控制项并跟踪修复，以持续满足合规要求。"
 examples_zh:
-  - 使用审计云 CIS Benchmarks处理此任务
-  - 帮我将审计云 CIS Benchmarks应用到当前项目中
+  - "用 Prowler 按 CIS AWS v5 基准跑一遍我们账号，汇总所有 FAIL 的控制项"
+  - "对照 CIS Azure v4 做云合规审计并生成修复跟踪清单"
 ---
 
 # Auditing Cloud with CIS Benchmarks

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hunting for domain fronting c2 traffic for this task
   - Help me apply hunting for domain fronting c2 traffic to my current project
-name_zh: "排查 Domain Fronting C2 流量"
-description_zh: >-
-  排查 Domain Fronting C2 流量：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "域前置 C2 流量检测"
+description_zh: "通过比对代理日志中 TLS SNI 与 HTTP Host 头的不一致，并用 pyOpenSSL 检查证书差异，检测借用合法 CDN 域名隐藏 C2 的域前置（MITRE ATT&CK T1090.004）流量。"
 examples_zh:
-  - 使用排查 Domain Fronting C2 流量处理此任务
-  - 帮我将排查 Domain Fronting C2 流量应用到当前项目中
+  - "检查代理日志里 SNI 是高信誉 CDN 域名但 Host 头指向陌生域名的连接"
+  - "用 pyOpenSSL 看一下这些 TLS 握手证书和 SNI 是否匹配，判断有没有域前置 C2"
 ---
 
 # Hunting for Domain Fronting C2 Traffic

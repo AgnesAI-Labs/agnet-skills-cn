@@ -16,11 +16,10 @@ examples:
   - Use micro review process for this task
   - Help me apply micro review process to my current project
 name_zh: "MICRO 审稿流程"
-description_zh: >-
-  MICRO 审稿流程：面向MICRO的学术投稿与评审技能，围绕MICRO 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 MICRO 投稿如何被评审：双盲 HotCRP 流水线从 4 月截止到 6 月反驳修订窗口再到 7 月初通知，评审看重的微体系结构要点、行为规范以及新设 Industry Track 的评审差异。"
 examples_zh:
-  - 使用MICRO 审稿流程处理此任务
-  - 帮我将MICRO 审稿流程应用到当前项目中
+  - "帮我梳理 MICRO 从投稿到通知的时间线和评审重点"
+  - "MICRO 的 Industry Track 和主会在评审上有什么不同"
 ---
 
 # MICRO Review Process

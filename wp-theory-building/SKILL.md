@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wp theory building for this task
   - Help me apply wp theory building to my current project
-name_zh: "WP 理论构建"
-description_zh: >-
-  WP 理论构建：面向World Politics的学术投稿与评审技能，围绕WP 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治理论构建"
+description_zh: "帮助《世界政治》稿件把案例证据提炼为能跨案例传播的理论论点：明确机制、假设与适用范围，使研究真正推进比较政治与国际关系理论争论。"
 examples_zh:
-  - 使用WP 理论构建处理此任务
-  - 帮我将WP 理论构建应用到当前项目中
+  - "世界政治的审稿人说我的文章缺乏理论，帮我从案例里提炼可跨案例的机制和范围条件"
+  - "帮我把这篇单案例研究的论证提升到比较政治理论争论的层面"
 ---
 
 # Theory & Argument Building (wp-theory-building)

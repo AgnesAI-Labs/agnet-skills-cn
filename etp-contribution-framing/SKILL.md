@@ -15,12 +15,11 @@ tags:
 examples:
   - Use etp contribution framing for this task
   - Help me apply etp contribution framing to my current project
-name_zh: "ETP 贡献定位"
-description_zh: >-
-  ETP 贡献定位：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践贡献凝练"
+description_zh: "把 ETP 稿件的核心主张提炼成对创业理论与实践的双重贡献：既要有明确的理论推进（新构念、机制或边界条件），也要有由机制推导出的实践启示，避免实践部分流于套话。"
 examples_zh:
-  - 使用ETP 贡献定位处理此任务
-  - 帮我将ETP 贡献定位应用到当前项目中
+  - "审稿人问这篇 ETP 论文一句话贡献是什么，帮我把主张凝练出来"
+  - "我的实践启示写得太空泛，怎么让它紧扣创业理论机制？"
 ---
 
 # Contribution Framing (etp-contribution-framing)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobicom workflow for this task
   - Help me apply mobicom workflow to my current project
-name_zh: "Mobicom 工作流程"
-description_zh: >-
-  Mobicom 工作流程：面向MobiCom的学术投稿与评审技能，围绕Mobicom 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 项目流程"
+description_zh: "按 MobiCom 每年两轮滚动截稿的日历规划整个投稿战役：确认目标轮次对应哪一届会议，倒排留出空口实验时间，并把两轮评审、审稿回复和 one-shot revision 串起来，避免错过一轮就悄悄损失一届。"
 examples_zh:
-  - 使用Mobicom 工作流程处理此任务
-  - 帮我将Mobicom 工作流程应用到当前项目中
+  - "MobiCom 一年有两轮投稿，帮我确认夏季轮和冬季轮各对应哪届会议并排时间表"
+  - "按 MobiCom 的滚动截稿帮我倒排一份计划，要留出 real-device 实验的时间"
 ---
 
 # MobiCom Workflow

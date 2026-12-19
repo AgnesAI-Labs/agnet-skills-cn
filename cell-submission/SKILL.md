@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cell submission for this task
   - Help me apply cell submission to my current project
-name_zh: "细胞投稿"
-description_zh: >-
-  细胞投稿：面向CELL的学术投稿与评审技能，围绕细胞投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞》投稿检查"
+description_zh: "投 Cell 前的最终预检清单，逐项核对重要性、叙事、Highlights 与 eTOC 及图形摘要、Summary、图表、STAR Methods、数据、参考文献和必需文件，并附带清单与投稿信模板。"
 examples_zh:
-  - 使用细胞投稿处理此任务
-  - 帮我将细胞投稿应用到当前项目中
+  - "明天要投 Cell 了，帮我按完整清单做最后一轮投稿预检"
+  - "帮我用模板起草 Cell 投稿信并确认 STAR Methods 和文件齐全"
 ---
 
 # Submission Preflight & Cover Letter (cell-submission)

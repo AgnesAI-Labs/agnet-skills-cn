@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx storage ruby for this task
   - Help me apply telnyx storage ruby to my current project
-name_zh: "Telnyx 存储 Ruby"
-description_zh: >-
-  Telnyx 存储 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 云存储（Ruby）"
+description_zh: "通过 Ruby SDK 调用 Telnyx Storage 的 S3 兼容 API，完成存储桶与对象的列出、读写、复制和删除，适合把文件托管接入 Ruby 服务。"
 examples_zh:
-  - 使用Telnyx 存储 Ruby处理此任务
-  - 帮我将Telnyx 存储 Ruby应用到当前项目中
+  - "用 Ruby 列出 Telnyx Storage 的存储桶并下载其中一个对象"
+  - "怎么在 Ruby 里用 Telnyx Storage API 创建桶并上传文件"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

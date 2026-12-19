@@ -15,12 +15,11 @@ tags:
 examples:
   - Use qje replication package for this task
   - Help me apply qje replication package to my current project
-name_zh: "QJE 复现包"
-description_zh: >-
-  QJE 复现包：面向Quarterly Journal of Economics的学术投稿与评审技能，围绕QJE 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QJE 经济学季刊复现包"
+description_zh: "按《经济学季刊》（QJE）的数据可用性政策，为已接收的实证论文整理可复现的数据与代码包：包括向 QJE Dataverse（Harvard Dataverse）归档、编写 README、生成全部图表的流水线，以及受限或专有数据的披露方案。只负责打包，不重跑分析。"
 examples_zh:
-  - 使用QJE 复现包处理此任务
-  - 帮我将QJE 复现包应用到当前项目中
+  - "这篇 QJE 论文快录用了，帮我把数据代码整理成能上传 QJE Dataverse 的复现包"
+  - "QJE 的复现政策对受限数据怎么要求？帮我写一份合规方案"
 ---
 
 # Replication Package (qje-replication-package)

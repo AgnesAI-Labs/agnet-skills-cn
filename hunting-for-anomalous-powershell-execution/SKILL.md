@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for anomalous powershell execution for this task
   - Help me apply hunting for anomalous powershell execution to my current project
-name_zh: "排查 Anomalous PowerShell 执行"
-description_zh: >-
-  排查 Anomalous PowerShell 执行：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "异常 PowerShell 执行狩猎"
+description_zh: "解析 Windows 事件日志 EVTX，分析 Script Block Logging（4104）、Module Logging（4103）和进程创建事件，检测混淆命令、AMSI 绕过、编码载荷、凭据转储关键词与可疑下载 cradle 等恶意 PowerShell 行为。"
 examples_zh:
-  - 使用排查 Anomalous PowerShell 执行处理此任务
-  - 帮我将排查 Anomalous PowerShell 执行应用到当前项目中
+  - "从 4104 脚本块日志里找包含 AMSI 绕过和 -enc 编码命令的 PowerShell 执行"
+  - "分析这批 PowerShell 日志，筛出用 IEX 加 DownloadString 的下载 cradle"
 ---
 # Hunting for Anomalous PowerShell Execution
 

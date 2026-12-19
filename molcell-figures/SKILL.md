@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molcell figures for this task
   - Help me apply molcell figures to my current project
-name_zh: "Molcell 图表"
-description_zh: >-
-  Molcell 图表：面向Molecular CELL的学术投稿与评审技能，围绕Molcell 图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》图表制作"
+description_zh: "定稿 Molecular Cell 的展示项：按 Cell Press 单栏 85 mm、1.5 栏 114 mm、双栏 174 mm 尺寸和最小字号出图，使用 RGB 和色盲安全配色，柱状图必须显示数据点、误差棒定义、n 和重复类型，保证凝胶/印迹及结构图完整合规，并写能独立读懂的图注。"
 examples_zh:
-  - 使用Molcell 图表处理此任务
-  - 帮我将Molcell 图表应用到当前项目中
+  - "我的柱状图被审稿人说看不出数据和重复类型，按 Molecular Cell 的标准该怎么补？"
+  - "帮我把这组 Molecular Cell 图按单栏和双栏尺寸重新排版，检查字体和色盲配色"
 ---
 
 # Display Items (molcell-figures)

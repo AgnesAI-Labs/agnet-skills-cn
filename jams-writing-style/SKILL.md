@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jams writing style for this task
   - Help me apply jams writing style to my current project
-name_zh: "JAMS 写作风格"
-description_zh: >-
-  JAMS 写作风格：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》写作风格"
+description_zh: "调整《营销科学学会会刊》（JAMS）稿件的行文、摘要与引言，使理论与管理双重贡献以该刊风格清晰呈现，开场先讲现象而非堆砌文献。"
 examples_zh:
-  - 使用JAMS 写作风格处理此任务
-  - 帮我将JAMS 写作风格应用到当前项目中
+  - "我的 JAMS 引言一上来就是文献综述，帮我改成先讲营销现象、突出贡献"
+  - "帮我把 JAMS 摘要重写成能体现理论贡献和管理启示的版本"
 ---
 
 # Writing Style (jams-writing-style)

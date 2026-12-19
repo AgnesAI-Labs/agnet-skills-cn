@@ -16,11 +16,10 @@ examples:
   - Use misq review process for this task
   - Help me apply misq review process to my current project
 name_zh: "MISQ 审稿流程"
-description_zh: >-
-  MISQ 审稿流程：面向MIS Quarterly的学术投稿与评审技能，围绕MISQ 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "梳理 MISQ 的编辑审稿机制：双匿名评审、高级编辑与副编辑的两级路由、由高级编辑拍板，以及 major/minor revision 与 reject 各代表什么、多轮修改大致如何推进，帮助在投稿前后正确解读决定信。"
 examples_zh:
-  - 使用MISQ 审稿流程处理此任务
-  - 帮我将MISQ 审稿流程应用到当前项目中
+  - "刚收到 MISQ 的 decision letter，帮我解读这是大修还是被拒，接下来怎么走"
+  - "MISQ 的 senior editor 和 associate editor 分别管什么？审稿流程是怎样的"
 ---
 
 # Review Process (misq-review-process)

@@ -16,11 +16,10 @@ examples:
   - Use pods related work for this task
   - Help me apply pods related work to my current project
 name_zh: "PODS 相关工作"
-description_zh: >-
-  PODS 相关工作：面向PODS的学术投稿与评审技能，围绕PODS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "将 ACM PODS 投稿放在 PODS、ICDT、LICS 及 TODS、LMCS、JACM、VLDBJ 等数据库理论文献中定位：写结果对比式的差异而非文献目录，保持双盲自引，并处理并发工作、arXiv 预印本和旧版本重叠。"
 examples_zh:
-  - 使用PODS 相关工作处理此任务
-  - 帮我将PODS 相关工作应用到当前项目中
+  - "帮我按结论差异重写 PODS 相关工作，而不是罗列引用"
+  - "有篇 arXiv 预印本和我结论几乎一样，PODS 投稿该怎么处理和引用？"
 ---
 
 # PODS Related Work

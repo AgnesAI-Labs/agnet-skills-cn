@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobicom writing style for this task
   - Help me apply mobicom writing style to my current project
-name_zh: "Mobicom 写作风格"
-description_zh: >-
-  Mobicom 写作风格：面向MobiCom的学术投稿与评审技能，围绕Mobicom 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 写作规范"
+description_zh: "按 MobiCom 体例撰写或修改论文：第一页就摆出无线/移动机制和适用工况，每个结论都配空口实测，用分位数和区间代替最高级形容词，并把论证压缩进双栏 12 页正文。"
 examples_zh:
-  - 使用Mobicom 写作风格处理此任务
-  - 帮我将Mobicom 写作风格应用到当前项目中
+  - "审稿人说我们的 MobiCom 稿件只有最高级形容词没有实测，帮我改写评估表述"
+  - "帮我把这篇 MobiCom 论文的第一页改成从无线痛点到机制和实测证据的写法"
 ---
 
 # MobiCom Writing Style

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of international trade for this task
   - Help me apply journal of international trade to my current project
-name_zh: "期刊国际 TRADE"
-description_zh: >-
-  期刊国际 TRADE：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊国际 TRADE提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际贸易问题期刊匹配"
+description_zh: "判断国际贸易与开放经济中文稿件是否适合《国际贸易问题》，涵盖贸易政策、关税摩擦、企业进出口、服务贸易、数字贸易、FDI 与全球价值链，并核实其不收版面费与审稿费、仅在线投稿等政策以及格式和桌拒风险。"
 examples_zh:
-  - 使用期刊国际 TRADE处理此任务
-  - 帮我将期刊国际 TRADE应用到当前项目中
+  - "这篇数字贸易规则的稿子适合投《国际贸易问题》吗？"
+  - "投稿前确认《国际贸易问题》的在线投稿流程和摘要格式"
 ---
 
 # 《国际贸易问题》投稿（journal-of-international-trade）

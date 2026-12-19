@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jue robustness for this task
   - Help me apply jue robustness to my current project
-name_zh: "JUE 稳健性"
-description_zh: >-
-  JUE 稳健性：面向Journal of Urban Economics的学术投稿与评审技能，围绕JUE 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "城市经济学杂志稳健性检验"
+description_zh: "在投稿或返修前证明《城市经济学杂志》（JUE）的核心空间估计经得起规格、空间尺度、排序、溢出和推断选择的检验，设计包括带宽、缓冲区、边界定义与 MAUP 的稳健性组合。不负责建立识别或做地图。"
 examples_zh:
-  - 使用JUE 稳健性处理此任务
-  - 帮我将JUE 稳健性应用到当前项目中
+  - "JUE 审稿人问结果对空间尺度和缓冲区是否稳健，帮我设计全套空间稳健性检验"
+  - "帮我排除空间排序和可变面元问题导致的伪结果"
 ---
 
 # Spatial Robustness Suite (jue-robustness)

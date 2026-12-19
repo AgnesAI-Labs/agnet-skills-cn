@@ -14,12 +14,11 @@ tags:
 examples:
   - Use csj writing style for this task
   - Help me apply csj writing style to my current project
-name_zh: "CSJ 写作风格"
-description_zh: >-
-  CSJ 写作风格：面向Computer Science Journal的学术投稿与评审技能，围绕CSJ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机科学写作规范"
+description_zh: "按《计算机科学》的中文科技体例润色与校稿：中英文题名、报道性中文摘要四要素、对应英文摘要、中英文关键词、中图分类号、GB/T 7714—2015 参考文献、法定计量单位、图表中英文题注与公式排版，帮助研究长文或综述通过编辑初审的体例关。"
 examples_zh:
-  - 使用CSJ 写作风格处理此任务
-  - 帮我将CSJ 写作风格应用到当前项目中
+  - "帮我按《计算机科学》的体例重写中文摘要和英文摘要，补上中图分类号"
+  - "检查一下我稿子的 GB/T 7714 参考文献和图表题注符不符合编辑初审要求"
 ---
 
 # 《计算机科学》中文写作与体例规范

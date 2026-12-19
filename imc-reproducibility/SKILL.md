@@ -15,11 +15,10 @@ examples:
   - Use imc reproducibility for this task
   - Help me apply imc reproducibility to my current project
 name_zh: "IMC 可复现性"
-description_zh: >-
-  IMC 可复现性：面向IMC的学术投稿与评审技能，围绕IMC 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "增强 ACM IMC 稿件的可复现性与可用性证据：填写 artifact-availability 声明，记录观测点、日期和工具版本等测量来源，带 schema 发布数据集，区分分析复现与方法复现，并对接 Replicability Track 的要求。"
 examples_zh:
-  - 使用IMC 可复现性处理此任务
-  - 帮我将IMC 可复现性应用到当前项目中
+  - "我的 IMC 论文要交 artifact-availability 声明，数据集和脚本怎么组织才够可复现？"
+  - "动态网络没法重采同样数据，IMC 的分析复现和方法复现分别要做到什么程度？"
 ---
 
 # IMC Reproducibility

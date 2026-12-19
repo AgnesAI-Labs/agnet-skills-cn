@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hardening docker containers for production for this task
   - Help me apply hardening docker containers for production to my current project
-name_zh: "加固 Docker 容器生产"
-description_zh: >-
-  加固 Docker 容器生产：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Docker 容器生产环境加固"
+description_zh: "依据 CIS Docker Benchmark v1.8.0 加固 Dockerfile、镜像和容器运行时配置，包括非 root 用户、能力裁剪、只读根文件系统、seccomp 与 AppArmor、多阶段最小镜像，并用 docker-bench-security、Hadolint、Dockle 验证。"
 examples_zh:
-  - 使用加固 Docker 容器生产处理此任务
-  - 帮我将加固 Docker 容器生产应用到当前项目中
+  - "按 CIS 规范审查这个 Dockerfile，补上 USER、--cap-drop 和只读根文件系统"
+  - "用 Hadolint 和 Dockle 对生产镜像做检查，并跑 docker-bench-security 评估宿主机"
 ---
 # Hardening Docker Containers for Production
 

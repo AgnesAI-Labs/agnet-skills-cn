@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ndss submission for this task
   - Help me apply ndss submission to my current project
-name_zh: "NDSS 投稿"
-description_zh: >-
-  NDSS 投稿：面向NDSS的学术投稿与评审技能，围绕NDSS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NDSS 投稿检查"
+description_zh: "NDSS 上传截止周的最后把关：HotCRP 字段、Anywhere-on-Earth 时区截止、模板与 13 页正文合规、双盲清扫、伦理准备、每作者六篇限制、重复投稿规则和最后一周的直接拒稿排查。"
 examples_zh:
-  - 使用NDSS 投稿处理此任务
-  - 帮我将NDSS 投稿应用到当前项目中
+  - "明天 NDSS 截止了，帮我按 HotCRP 要求过一遍硬门槛和 13 页页数"
+  - "检查我的 NDSS PDF 有没有漏掉匿名、伦理声明或超了作者篇数限制"
 ---
 
 # NDSS Submission

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing credential access with lazagne for this task
   - Help me apply performing credential access with lazagne to my current project
-name_zh: "执行凭据访问 Lazagne"
-description_zh: >-
-  执行凭据访问 Lazagne：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "LaZagne 凭据提取"
+description_zh: "在已控制的 Windows、Linux 或 macOS 主机上使用 LaZagne 后渗透工具提取浏览器、邮件客户端、数据库、系统凭据库、Wi-Fi 配置和 Git 中保存的密码，用于授权红队行动中的凭据收集。"
 examples_zh:
-  - 使用执行凭据访问 Lazagne处理此任务
-  - 帮我将执行凭据访问 Lazagne应用到当前项目中
+  - "用 LaZagne 把这台 Windows 上浏览器和 Credential Manager 里保存的密码捞出来"
+  - "红队行动中，用 LaZagne 提取目标主机的数据库和邮件客户端凭据"
 ---
 # Performing Credential Access with LaZagne
 

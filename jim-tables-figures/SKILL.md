@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jim tables figures for this task
   - Help me apply jim tables figures to my current project
-name_zh: "JIM 表格与图表"
-description_zh: >-
-  JIM 表格与图表：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志图表制作"
+description_zh: "设计或精简 JIM 稿件的图表：测量不变性表、分国描述统计、跨层次模型图，并把全部图表控制进 50 页的总篇幅上限。"
 examples_zh:
-  - 使用JIM 表格与图表处理此任务
-  - 帮我将JIM 表格与图表应用到当前项目中
+  - "帮我重做 JIM 稿件的图表集，把国家样本表和跨层次模型图整理得清楚可读"
+  - "稿子超过 JIM 的 50 页上限了，帮我决定哪些表留正文、哪些移附录"
 ---
 
 # Tables, Figures & the Page Budget (jim-tables-figures)

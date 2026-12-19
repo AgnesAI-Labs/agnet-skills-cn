@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmod review process for this task
   - Help me apply sigmod review process to my current project
-name_zh: "SIGMOD 审稿流程"
-description_zh: >-
-  SIGMOD 审稿流程：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 审稿流程"
+description_zh: "解释 SIGMOD 研究论文在 PACMMOD 轮次中的流程，涵盖双匿名 CMT 评审、作者反馈阶段、录用/拒绝/修改决定、一个月修改窗口、12个月拒稿禁投期，以及数据库评审委员如何权衡证据。"
 examples_zh:
-  - 使用SIGMOD 审稿流程处理此任务
-  - 帮我将SIGMOD 审稿流程应用到当前项目中
+  - "SIGMOD 在 PACMMOD 轮次里的评审和修改窗口是怎样的？"
+  - "SIGMOD 被拒后的12个月禁投期是什么意思？"
 ---
 
 # SIGMOD Review Process

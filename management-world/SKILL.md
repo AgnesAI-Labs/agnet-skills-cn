@@ -14,12 +14,11 @@ tags:
 examples:
   - Use management world for this task
   - Help me apply management world to my current project
-name_zh: "管理世界"
-description_zh: >-
-  管理世界：面向中文社会科学期刊的学术投稿与评审技能，围绕管理世界提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界选刊定位"
+description_zh: "评估中文社科与经济管理稿件是否适合《管理世界》，围绕中国管理实践与制度情境、企业和公共政策问题，检查方法、体例与可操作性政策建议，并给出高频拒稿风险与改投方向。"
 examples_zh:
-  - 使用管理世界处理此任务
-  - 帮我将管理世界应用到当前项目中
+  - "我这篇企业创新政策研究适合投《管理世界》吗"
+  - "帮我按《管理世界》的选题偏好调整一篇案例研究的引言和政策建议"
 ---
 
 # 《管理世界》投稿（management-world）

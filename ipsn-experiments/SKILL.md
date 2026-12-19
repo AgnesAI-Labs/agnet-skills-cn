@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ipsn experiments for this task
   - Help me apply ipsn experiments to my current project
-name_zh: "IPSN 实验"
-description_zh: >-
-  IPSN 实验：面向IPSN的学术投稿与评审技能，围绕IPSN 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IPSN 实验设计"
+description_zh: "设计或审查 IPSN 评估方案：围绕真实测试床和部署、真值测量、真实硬件上的能耗延迟与占用测量、端侧 TinyML 性能分析，以及估计理论基线和界，让证据与 IP、SPOTS 两个赛道各自的传感主张相匹配。"
 examples_zh:
-  - 使用IPSN 实验处理此任务
-  - 帮我将IPSN 实验应用到当前项目中
+  - "帮我设计 IPSN 论文的真机测试床实验，要包含能耗和延迟指标"
+  - "审稿人说我们的评估只在仿真上做的，帮我对照 IPSN 的实验要求补真值测量和基线"
 ---
 
 # IPSN Experiments

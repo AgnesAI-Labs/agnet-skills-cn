@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature food for this task
   - Help me apply nature food to my current project
-name_zh: "自然食品"
-description_zh: >-
-  自然食品：面向农业与环境期刊的学术投稿与评审技能，围绕自然食品提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·食品》期刊匹配"
+description_zh: "食品系统稿件能否投 Nature Food：要求结果超越单一作物、工艺或地区，对食品生产与消费的可持续和健康意义给出系统层面启示，并核对跨学科证据、可复现性与体例。"
 examples_zh:
-  - 使用自然食品处理此任务
-  - 帮我将自然食品应用到当前项目中
+  - "我的作物产量论文投 Nature Food 够不够系统意义？"
+  - "按 Nature Food 的标准评估这篇食品供应链研究的证据和数据透明度"
 ---
 
 # Nature Food (nature-food)

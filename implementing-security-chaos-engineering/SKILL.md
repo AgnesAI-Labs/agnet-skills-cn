@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing security chaos engineering for this task
   - Help me apply implementing security chaos engineering to my current project
-name_zh: "实施安全 CHAOS 工程"
-description_zh: >-
-  实施安全 CHAOS 工程：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "安全混沌工程实验"
+description_zh: "设计并执行刻意停用或降级安全控制的安全混沌实验，例如临时放开安全组、移除防火墙规则、破坏日志管道或禁用 EDR，用 boto3 和子进程脚本验证 SOC 的检测、告警和响应能力是否可靠。"
 examples_zh:
-  - 使用实施安全 CHAOS 工程处理此任务
-  - 帮我将实施安全 CHAOS 工程应用到当前项目中
+  - "临时在 AWS 安全组开放 22 端口，验证 GuardDuty 和 Config 会不会在 SLA 内告警"
+  - "设计一组安全混沌实验，验证 CloudTrail 被关闭时 SOC 能不能发现"
 ---
 
 # Implementing Security Chaos Engineering

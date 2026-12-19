@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cps workflow for this task
   - Help me apply cps workflow to my current project
-name_zh: "CPS 工作流程"
-description_zh: >-
-  CPS 工作流程：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究投稿流程"
+description_zh: "CPS 投稿的总入口，根据稿件生命周期阶段以及是否具备真正的跨国、次国家或跨时间比较论证，把用户分派到对应的 cps 子技能，不直接撰写内容。"
 examples_zh:
-  - 使用CPS 工作流程处理此任务
-  - 帮我将CPS 工作流程应用到当前项目中
+  - "我刚起笔一篇比较政治论文，CPS 的流程该从哪开始？"
+  - "帮我判断这份 CPS 稿件现在卡在哪个阶段、下一步用哪个子技能"
 ---
 
 # CPS Workflow Router (cps-workflow)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amr rebuttal for this task
   - Help me apply amr rebuttal to my current project
-name_zh: "AMR 审稿回复"
-description_zh: >-
-  AMR 审稿回复：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论审稿回复"
+description_zh: "为 AMR 的修改重投（R&R）撰写回复文件，逐条展示理论确实被强化而非只是辩护；提醒先修改稿件理论再写回复信。"
 examples_zh:
-  - 使用AMR 审稿回复处理此任务
-  - 帮我将AMR 审稿回复应用到当前项目中
+  - "收到 AMR 的 R&R，我改完理论后帮我写逐条回复审稿人的文件"
+  - "审稿人要求补理论细节，帮我把改动和回复信对应起来写清楚"
 ---
 
 # R&R Response Document (amr-rebuttal)

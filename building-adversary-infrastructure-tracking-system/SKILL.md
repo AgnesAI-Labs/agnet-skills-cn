@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building adversary infrastructure tracking system for this task
   - Help me apply building adversary infrastructure tracking system to my current project
-name_zh: "构建对手基础设施追踪系统"
-description_zh: >-
-  构建对手基础设施追踪系统：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "攻击者基础设施追踪系统构建"
+description_zh: "用 Python（dnspython、python-whois、shodan、networkx）构建自动化攻击者基础设施追踪系统，沿被动 DNS、证书透明度日志、WHOIS 记录和 IP 富化做关联扩展，测绘威胁组织的 C2 网络并标记新注册的可疑域名。"
 examples_zh:
-  - 使用构建对手基础设施追踪系统处理此任务
-  - 帮我将构建对手基础设施追踪系统应用到当前项目中
+  - "写个 Python 工具从已知 C2 域名出发，沿被动 DNS、WHOIS 和 CT 日志找出关联基础设施"
+  - "搭个持续追踪系统，发现有符合这个团伙命名规律的新注册域名就提醒"
 ---
 # Building Adversary Infrastructure Tracking System
 

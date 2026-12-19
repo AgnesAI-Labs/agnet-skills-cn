@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting ntlm relay with event correlation for this task
   - Help me apply detecting ntlm relay with event correlation to my current project
-name_zh: "检测 NTLM RELAY 事件关联"
-description_zh: >-
-  检测 NTLM RELAY 事件关联：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NTLM 中继事件关联检测"
+description_zh: "关联 Windows 事件 4624 中 LogonType 3 的 IP 与主机名不匹配、Responder/LLMNR 投毒痕迹、SMB 与 LDAP 签名配置以及 NTLMv2 降级到 NTLMv1 的情况，检测 NTLM 中继攻击（T1557.001）。"
 examples_zh:
-  - 使用检测 NTLM RELAY 事件关联处理此任务
-  - 帮我将检测 NTLM RELAY 事件关联应用到当前项目中
+  - "关联 4624 登录事件，找出 IP 和主机名不匹配的 NTLM 中继迹象"
+  - "检查域控和文件服务器的 SMB、LDAP 签名配置，排查 PetitPotam 类攻击风险"
 ---
 
 # Detecting NTLM Relay with Event Correlation

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing api fuzzing with restler for this task
   - Help me apply performing api fuzzing with restler to my current project
-name_zh: "执行 API Fuzzing Restler"
-description_zh: >-
-  执行 API Fuzzing Restler：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "RESTler REST API 模糊测试"
+description_zh: "使用 Microsoft RESTler 对 REST API 做有状态模糊测试：将 OpenAPI/Swagger 编译为 RESTler 语法，配置认证后运行 test/fuzz-lean/fuzz 模式，生成跨接口依赖的请求序列，发现 500 错误、认证绕过、资源泄漏和注入缺陷。"
 examples_zh:
-  - 使用执行 API Fuzzing Restler处理此任务
-  - 帮我将执行 API Fuzzing Restler应用到当前项目中
+  - "用 RESTler 根据我们的 OpenAPI 规范对 staging 环境做有状态 API 模糊测试"
+  - "把 RESTler 的 fuzz 模式跑在我们 API 上，重点找 500 错误和认证绕过"
 ---
 # Performing API Fuzzing with RESTler
 

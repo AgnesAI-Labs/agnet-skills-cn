@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jonc review process for this task
   - Help me apply jonc review process to my current project
-name_zh: "JONC 审稿流程"
-description_zh: >-
-  JONC 审稿流程：面向Journal on Communications的学术投稿与评审技能，围绕JONC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报审稿流程"
+description_zh: "梳理《通信学报》初审→外审（约 2–3 名专家）→终审（编委会）的三审制，解释约 1–3 个月的审稿周期、大修小修与退稿的常见判定，并指出作者在每个环节可以发力的地方。"
 examples_zh:
-  - 使用JONC 审稿流程处理此任务
-  - 帮我将JONC 审稿流程应用到当前项目中
+  - "我的《通信学报》稿件卡在初审两周了，帮我理解三审制流程和现在是哪个环节"
+  - "《通信学报》审稿周期大概多久？被给大修后作者能做哪些事提高通过率"
 ---
 
 # 《通信学报》审稿流程建模

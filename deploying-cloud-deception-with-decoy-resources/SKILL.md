@@ -16,12 +16,11 @@ tags:
 examples:
   - Use deploying cloud deception with decoy resources for this task
   - Help me apply deploying cloud deception with decoy resources to my current project
-name_zh: "部署云欺骗 DECOY Resources"
-description_zh: >-
-  部署云欺骗 DECOY Resources：欺骗技术领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云原生诱饵资源欺骗"
+description_zh: "在 AWS、Azure、GCP 中部署诱饵资源，包括 canary IAM 密钥、无权限诱饵用户/角色、蜜罐对象桶和 Secrets Manager/Key Vault 假密钥，通过 CloudTrail/EventBridge、Sentinel 和审计日志告警。"
 examples_zh:
-  - 使用部署云欺骗 DECOY Resources处理此任务
-  - 帮我将部署云欺骗 DECOY Resources应用到当前项目中
+  - "帮我在 AWS 里放一对假的 IAM 访问密钥和蜜罐 S3 桶，一旦被用就通过 EventBridge 告警"
+  - "给 Azure 和 GCP 账号部署诱饵服务主体和假密钥，把触碰事件接到 Sentinel 和 SOC"
 ---
 
 # Deploying Cloud Deception with Decoy Resources

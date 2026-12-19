@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing threat modeling with mitre attack for this task
   - Help me apply implementing threat modeling with mitre attack to my current project
-name_zh: "实施威胁建模 MITRE 攻击"
-description_zh: >-
-  实施威胁建模 MITRE 攻击：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "基于 MITRE ATT&CK 的威胁建模"
+description_zh: "用 MITRE ATT&CK 框架把对手 TTP 映射到组织资产，利用 ATT&CK Navigator 评估检测覆盖缺口，为新建环境制定检测策略并据此排定防御投入优先级。"
 examples_zh:
-  - 使用实施威胁建模 MITRE 攻击处理此任务
-  - 帮我将实施威胁建模 MITRE 攻击应用到当前项目中
+  - "根据针对我们行业的 APT 组织做一份 ATT&CK 威胁模型并标出检测缺口"
+  - "用 ATT&CK Navigator 给新上云的迁移环境做威胁建模和检测覆盖规划"
 ---
 # Implementing Threat Modeling with MITRE ATT&CK
 

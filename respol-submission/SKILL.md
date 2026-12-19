@@ -14,12 +14,11 @@ tags:
 examples:
   - Use respol submission for this task
   - Help me apply respol submission to my current project
-name_zh: "Respol 投稿"
-description_zh: >-
-  Respol 投稿：面向Research Policy的学术投稿与评审技能，围绕Respol 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策投稿检查"
+description_zh: "通过 Elsevier 投稿系统提交 Research Policy（RP）前的最终检查：选择全文还是 Research Note、核对篇幅和摘要限制、完成双盲匿名与单独标题页、准备数据与代码声明，并避免落入范围不符的编辑初筛。"
 examples_zh:
-  - 使用Respol 投稿处理此任务
-  - 帮我将Respol 投稿应用到当前项目中
+  - "明天要往 Elsevier 系统交 Research Policy 稿子，帮我检查双盲匿名和篇幅限制"
+  - "Research Policy 的数据与代码声明怎么写？我的稿子会触发范围外初筛吗？"
 ---
 
 # Submission Preflight (respol-submission)

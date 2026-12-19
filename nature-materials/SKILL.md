@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature materials for this task
   - Help me apply nature materials to my current project
-name_zh: "自然材料"
-description_zh: >-
-  自然材料：面向英文学术期刊的学术投稿与评审技能，围绕自然材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·材料》期刊匹配"
+description_zh: "材料科学稿件能否投 Nature Materials：要求对结构—性能—功能关系有新认识、发现新一类材料或提出新设计原理，单纯表征已知材料或刷新性能记录不算概念突破。"
 examples_zh:
-  - 使用自然材料处理此任务
-  - 帮我将自然材料应用到当前项目中
+  - "我的二维材料性能刷新记录但机理没讲清，够投 Nature Materials 吗？"
+  - "按 Nature Materials 的标准检查这篇材料设计论文的概念推进"
 ---
 
 # Nature Materials (nature-materials)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfqa literature positioning for this task
   - Help me apply jfqa literature positioning to my current project
-name_zh: "JFQA 文献定位"
-description_zh: >-
-  JFQA 文献定位：面向Journal of Financial and Quantitative Analysis的学术投稿与评审技能，围绕JFQA 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFQA 金融与定量分析杂志文献定位"
+description_zh: "把《金融与定量分析杂志》（JFQA）稿件的贡献对准公司金融、投资、资产定价、市场微观结构和金融机构等金融学前沿，用紧凑的定位段而非独立综述说明已知、缺口与本文新增。"
 examples_zh:
-  - 使用JFQA 文献定位处理此任务
-  - 帮我将JFQA 文献定位应用到当前项目中
+  - "帮我把综述式的文献部分压缩成一段紧凑的 JFQA 定位段"
+  - "审稿人说看不出相对临近论文的区别，帮我明确划清与它们的界限"
 ---
 
 # JFQA Literature Positioning (jfqa-literature-positioning)

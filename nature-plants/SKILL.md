@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature plants for this task
   - Help me apply nature plants to my current project
-name_zh: "自然 Plants"
-description_zh: >-
-  自然 Plants：面向农业与环境期刊的学术投稿与评审技能，围绕自然 Plants提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·植物》期刊匹配"
+description_zh: "植物科学稿件能否投 Nature Plants：覆盖分子细胞生物学、发育、生理、遗传、演化、生态与作物科学，要求结果对整个植物科学读者群体有广泛意义，而非单一专科文献里的稳妥增量。"
 examples_zh:
-  - 使用自然 Plants处理此任务
-  - 帮我将自然 Plants应用到当前项目中
+  - "我的拟南芥基因功能研究投 Nature Plants 够不够广泛意义？"
+  - "按该刊要求评估这篇作物抗逆论文的证据、可复现性和体例"
 ---
 
 # Nature Plants (nature-plants)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigir submission for this task
   - Help me apply sigir submission to my current project
-name_zh: "SIGIR 投稿"
-description_zh: >-
-  SIGIR 投稿：面向SIGIR的学术投稿与评审技能，围绕SIGIR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 投稿检查"
+description_zh: "审核 SIGIR 全文或短文截稿前的准备，核对含附录的9页全文篇幅、ACM sigconf 匿名、各轨道提交平台、作者兼审稿义务、OpenReview 资料与作者名单冻结、跨轨道重复投稿禁令及 AI 使用披露。"
 examples_zh:
-  - 使用SIGIR 投稿处理此任务
-  - 帮我将SIGIR 投稿应用到当前项目中
+  - "提交前帮我检查 SIGIR 全文的9页篇幅和匿名格式"
+  - "核对 SIGIR 各轨道截稿、作者名单冻结和 AI 使用披露"
 ---
 
 # SIGIR Submission

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use auditing kubernetes cluster rbac for this task
   - Help me apply auditing kubernetes cluster rbac to my current project
-name_zh: "审计 Kubernetes Cluster RBAC"
-description_zh: >-
-  审计 Kubernetes Cluster RBAC：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes 集群 RBAC 审计"
+description_zh: "用 kubectl、rbac-tool、KubiScan 和 Kubeaudit 审计 Kubernetes 集群（EKS、GKE、AKS 等）的 RBAC 配置，找出权限过大的角色、通配符权限、危险 ClusterRoleBinding、ServiceAccount 滥用和提权路径。"
 examples_zh:
-  - 使用审计 Kubernetes Cluster RBAC处理此任务
-  - 帮我将审计 Kubernetes Cluster RBAC应用到当前项目中
+  - "用 rbac-tool 和 KubiScan 扫一下集群里权限过大的 ClusterRole 和绑定"
+  - "审计 EKS 集群的 ServiceAccount，找出能创建特权 Pod 的账号"
 ---
 
 # Auditing Kubernetes Cluster RBAC

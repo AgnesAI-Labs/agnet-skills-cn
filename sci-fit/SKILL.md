@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci fit for this task
   - Help me apply sci fit to my current project
-name_zh: "SCI 契合"
-description_zh: >-
-  SCI 契合：面向Science的学术投稿与评审技能，围绕SCI 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》期刊匹配评估"
+description_zh: "在动笔前检验研究成果能否通过 Science（AAAS）的编辑初筛：是否具有跨学科的广泛意义与普遍兴趣，并帮助判断该投 Science、Science Advances 还是专业期刊。"
 examples_zh:
-  - 使用SCI 契合处理此任务
-  - 帮我将SCI 契合应用到当前项目中
+  - "这篇成果够不够 Science 的广泛兴趣门槛，还是该投 Science Advances？"
+  - "帮我评估这个研究投 Science 被直接拒稿的风险有多大"
 ---
 
 # Scope & Significance Fit (sci-fit)

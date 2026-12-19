@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx messaging go for this task
   - Help me apply telnyx messaging go to my current project
-name_zh: "Telnyx 消息 Go"
-description_zh: >-
-  Telnyx 消息 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 消息收发（Go）"
+description_zh: "在 Go 项目中用 Telnyx Go SDK 发送和接收 SMS/MMS，并处理退订请求和投递状态 webhook。"
 examples_zh:
-  - 使用Telnyx 消息 Go处理此任务
-  - 帮我将Telnyx 消息 Go应用到当前项目中
+  - "用 Go SDK 调 Telnyx 发送 2FA 验证码短信"
+  - "用 Go 处理短信投递 webhook 和用户退订"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

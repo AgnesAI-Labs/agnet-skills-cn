@@ -16,11 +16,10 @@ examples:
   - Use icdm review process for this task
   - Help me apply icdm review process to my current project
 name_zh: "ICDM 审稿流程"
-description_zh: >-
-  ICDM 审稿流程：面向ICDM的学术投稿与评审技能，围绕ICDM 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "理解 ICDM 的评审机器：研究赛道的三盲机制、Accept 分 Regular/Short 或 Reject 的结果空间、混合的数据挖掘审稿人池、程序委员会联席主席的决策方式、传统上不设审稿回复的姿态，以及如何解读 ICDM 的决定通知。"
 examples_zh:
-  - 使用ICDM 审稿流程处理此任务
-  - 帮我将ICDM 审稿流程应用到当前项目中
+  - "ICDM 是三盲审稿，审稿人之间能看到彼此意见吗？"
+  - "我收到的是 ICDM 的 Short paper 录用，这在评审里意味着什么？"
 ---
 
 # ICDM Review Process

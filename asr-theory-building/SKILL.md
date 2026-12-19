@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asr theory building for this task
   - Help me apply asr theory building to my current project
-name_zh: "ASR 理论构建"
-description_zh: >-
-  ASR 理论构建：面向American Sociological Review的学术投稿与评审技能，围绕ASR 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论理论构建"
+description_zh: "把 American Sociological Review 稿件的经验证据提升为可迁移的理论贡献，提炼机制、范围条件和概念，适用于定量、人口、比较历史、民族志、网络和计算等多种研究路径。"
 examples_zh:
-  - 使用ASR 理论构建处理此任务
-  - 帮我将ASR 理论构建应用到当前项目中
+  - "我的 ASR 论文实证很强但为什么的论证很弱，帮我搭理论论证"
+  - "审稿人说研究只是描述性的，怎么把案例发现上升为可推广的社会学理论？"
 ---
 
 # Theory & Argument Building (asr-theory-building)

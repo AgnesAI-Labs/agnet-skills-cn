@@ -15,11 +15,10 @@ examples:
   - Use jpe rebuttal for this task
   - Help me apply jpe rebuttal to my current project
 name_zh: "JPE 审稿回复"
-description_zh: >-
-  JPE 审稿回复：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "收到 JPE 的返修或鼓励重投决定后，起草给审稿人的逐条回复信与修改计划，处理编辑信约束、审稿意见取舍和修改差异说明，不重新做分析。"
 examples_zh:
-  - 使用JPE 审稿回复处理此任务
-  - 帮我将JPE 审稿回复应用到当前项目中
+  - "收到 JPE 的返修决定，帮我起草逐条回复信和修改计划"
+  - "JPE 审稿人的要求有些互相冲突，帮我决定哪些做哪些礼貌反驳"
 ---
 
 # R&R Response & Rebuttal (jpe-rebuttal)

@@ -15,11 +15,10 @@ examples:
   - Use pldi reproducibility for this task
   - Help me apply pldi reproducibility to my current project
 name_zh: "PLDI 可复现性"
-description_zh: >-
-  PLDI 可复现性：面向PLDI的学术投稿与评审技能，围绕PLDI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 SIGPLAN 实证评估指南强化 PLDI 论文的测量：规范预热与稳态、报告方差与置信区间、合理选择基准、固定工具链、验证跨平台有效性，并留下能经受产物评估的测量日志。"
 examples_zh:
-  - 使用PLDI 可复现性处理此任务
-  - 帮我将PLDI 可复现性应用到当前项目中
+  - "帮我把 PLDI 的测量记录按 SIGPLAN 实证评估清单补齐"
+  - "审稿人说我的编译时间测量没写方差和预热设置，帮我修正并补日志"
 ---
 
 # PLDI Reproducibility

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hri author response for this task
   - Help me apply hri author response to my current project
-name_zh: "HRI 作者回复"
-description_zh: >-
-  HRI 作者回复：面向HRI的学术投稿与评审技能，围绕HRI 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 审稿回复"
+description_zh: "撰写 ACM/IEEE HRI 全文轮唯一的 rebuttal，回应三位审稿人与两位领域主席：梳理研究设计与统计质疑、纠正误读、只承诺最终版能做到的修改，保持匿名与字数限制，并为线上讨论加分创造条件。"
 examples_zh:
-  - 使用HRI 作者回复处理此任务
-  - 帮我将HRI 作者回复应用到当前项目中
+  - "HRI 的 rebuttal 窗口只有一周，三位审稿人都在质疑我的实验样本量，帮我起草回复"
+  - "审稿人误读了我的机器人实验设置，HRI rebuttal 里怎么澄清又不超长度限制？"
 ---
 
 # HRI Author Response (Rebuttal)

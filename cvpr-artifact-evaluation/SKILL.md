@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cvpr artifact evaluation for this task
   - Help me apply cvpr artifact evaluation to my current project
-name_zh: "CVPR 制品评估"
-description_zh: >-
-  CVPR 制品评估：面向CVPR的学术投稿与评审技能，围绕CVPR 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CVPR 产物评估"
+description_zh: "在评审期和录用后为 CVPR 论文打包代码、模型、数据集或演示视频：评审期补充材料受外部链接禁令约束，必须封在匿名包内；数据集需在 camera-ready 前公开，还要决定模型权重与许可，并让视觉产物能被挑剔的陌生人真正跑起来。CVPR 没有发徽章的产物委员会。"
 examples_zh:
-  - 使用CVPR 制品评估处理此任务
-  - 帮我将CVPR 制品评估应用到当前项目中
+  - "CVPR 补充材料不能放外链，我的匿名代码仓库和预训练权重该怎么打包？"
+  - "这篇 CVPR 论文的数据集必须在 camera-ready 前释放吗？帮我检查发布材料"
 ---
 
 # CVPR Artifact Evaluation

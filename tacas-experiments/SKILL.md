@@ -14,12 +14,11 @@ tags:
 examples:
   - Use tacas experiments for this task
   - Help me apply tacas experiments to my current project
-name_zh: "TACAS 实验"
-description_zh: >-
-  TACAS 实验：面向TACAS的学术投稿与评审技能，围绕TACAS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "TACAS 实验设计"
+description_zh: "设计或审计 TACAS（ETAPS）论文的评估实验：使用 SV-COMP 风格的共享验证基准，公平配置基线并给相同时间预算，在说明硬件上诚实报告实际耗时与可扩展性，核查结果可靠性，并确保能在干净制品虚拟机上复现。"
 examples_zh:
-  - 使用TACAS 实验处理此任务
-  - 帮我将TACAS 实验应用到当前项目中
+  - "帮我把 TACAS 工具论文的实验设计和基线配置过一遍，时间预算公不公平"
+  - "我的验证实验只在自建基准上跑，按 TACAS 的要求该怎么改成共享基准和可复现报告"
 ---
 
 # TACAS Experiments

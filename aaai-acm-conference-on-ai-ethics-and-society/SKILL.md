@@ -18,12 +18,11 @@ tags:
 examples:
   - Use aaai acm conference on ai ethics and society for this task
   - Help me apply aaai acm conference on ai ethics and society to my current project
-name_zh: "AAAI ACM 会议 AI 伦理学会"
-description_zh: >-
-  AAAI ACM 会议 AI 伦理学会：面向计算机科学会议的学术投稿与评审技能，围绕AAAI ACM 会议 AI 伦理学会提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI/ACM AI 伦理与社会会议匹配"
+description_zh: "评估 AI 伦理、治理、问责、安全或社会影响方向的计算机论文是否适合投 AAAI/ACM Conference on AI, Ethics, and Society（AIES），并给出定位重构、证据标准、投稿周期检查、审稿回复策略和桌拒风险提示。"
 examples_zh:
-  - 使用AAAI ACM 会议 AI 伦理学会处理此任务
-  - 帮我将AAAI ACM 会议 AI 伦理学会应用到当前项目中
+  - "我这篇关于大模型问责机制的论文适不适合投 AIES？"
+  - "帮我判断这篇 AI 社会影响研究是投 AIES 还是偏技术的会议更合适"
 ---
 
 # AAAI/ACM Conference on AI, Ethics, and Society (AIES)

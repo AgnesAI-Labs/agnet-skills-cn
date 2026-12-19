@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcadcg author response for this task
   - Help me apply jcadcg author response to my current project
-name_zh: "Jcadcg 作者回复"
-description_zh: >-
-  Jcadcg 作者回复：面向Journal of CAD and Computer Graphics的学术投稿与评审技能，围绕Jcadcg 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机辅助设计与图形学学报审稿回复"
+description_zh: "收到《计算机辅助设计与图形学学报》外审意见后，整理逐条点对点答复和修回说明：区分大修与小修策略，用渲染对比、几何误差、消融或用户研究等新增图形证据回应质疑，标注正文修改位置，并对不采纳的意见给出礼貌但据理的说明。"
 examples_zh:
-  - 使用Jcadcg 作者回复处理此任务
-  - 帮我将Jcadcg 作者回复应用到当前项目中
+  - "《计算机辅助设计与图形学学报》大修意见回来了，帮我做一个逐条答复的模板和修回说明"
+  - "审稿人质疑我的渲染对比基线不公平，修回信里该怎么补实验并回应？"
 ---
 
 # 《计算机辅助设计与图形学学报》审稿意见答复与修回说明

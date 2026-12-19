@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prl workflow for this task
   - Help me apply prl workflow to my current project
-name_zh: "PRL 工作流程"
-description_zh: >-
-  PRL 工作流程：面向Physical Review Letters的学术投稿与评审技能，围绕PRL 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报项目流程"
+description_zh: "Physical Review Letters（PRL）投稿流程的路由器：根据当前阶段告诉你该用哪个 prl 子技能，从期刊匹配、结果凝练、图表与篇幅管理一路排到投稿预检和审稿回复。只做分发，不替代各专项技能。"
 examples_zh:
-  - 使用PRL 工作流程处理此任务
-  - 帮我将PRL 工作流程应用到当前项目中
+  - "刚开始准备一篇 PRL 稿件，不知道该从哪一步开始，帮我排一下流程"
+  - "我的物理评论快报论文在图和长度上卡住了，下一步该先用哪个专项技能"
 ---
 
 # Physical Review Letters Workflow (prl-workflow)

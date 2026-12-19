@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing typosquatting domains with dnstwist for this task
   - Help me apply analyzing typosquatting domains with dnstwist to my current project
-name_zh: "分析域名抢注 Domains Dnstwist"
-description_zh: >-
-  分析域名抢注 Domains Dnstwist：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "dnstwist 仿冒域名检测"
+description_zh: "用 dnstwist 生成域名排列组合（字符替换、转置、同形异义等）并检查 DNS 解析，再结合 ssdeep 和 pHash 计算网页相似度，检测针对本组织的错别字抢注、同形钓鱼和品牌仿冒域名。"
 examples_zh:
-  - 使用分析域名抢注 Domains Dnstwist处理此任务
-  - 帮我将分析域名抢注 Domains Dnstwist应用到当前项目中
+  - "用 dnstwist 扫一下我们主域名有哪些已注册的仿冒变体"
+  - "生成这个品牌的域名变体，筛出正在解析的可疑钓鱼站"
 ---
 # Analyzing Typosquatting Domains with DNSTwist
 

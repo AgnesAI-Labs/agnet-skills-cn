@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jse tju theory analysis for this task
   - Help me apply jse tju theory analysis to my current project
-name_zh: "JSE TJU 理论分析"
-description_zh: >-
-  JSE TJU 理论分析：面向Journal of Systems Engineering的学术投稿与评审技能，围绕JSE TJU 理论分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "系统工程学报理论分析"
+description_zh: "设计或审查《系统工程学报》稿件中的命题、定理、推论、比较静态、均衡、稳定性、证明、反例、边界条件和适用范围，确保形式结果解释的是系统机制，而不是把有公式当成理论贡献。"
 examples_zh:
-  - 使用JSE TJU 理论分析处理此任务
-  - 帮我将JSE TJU 理论分析应用到当前项目中
+  - "帮我把《系统工程学报》稿件的命题和证明整理成能解释系统机制的结论"
+  - "审稿人说我的定理只是存在性，帮我补比较静态和适用边界"
 ---
 
 # 《系统工程学报》理论分析（jse-tju-theory-analysis）

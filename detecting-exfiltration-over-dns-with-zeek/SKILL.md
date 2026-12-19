@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting exfiltration over dns with zeek for this task
   - Help me apply detecting exfiltration over dns with zeek to my current project
-name_zh: "检测外泄 OVER DNS Zeek"
-description_zh: >-
-  检测外泄 OVER DNS Zeek：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Zeek DNS 外泄检测"
+description_zh: "分析 Zeek dns.log，查找高熵子域名、超大 TXT/NULL 记录和异常查询量或查询模式，识别 DNS 隧道、隐蔽 C2 或用 DNS 隐藏的数据外泄。"
 examples_zh:
-  - 使用检测外泄 OVER DNS Zeek处理此任务
-  - 帮我将检测外泄 OVER DNS Zeek应用到当前项目中
+  - "用 Zeek 的 dns.log 检查内网有没有通过 DNS 传输数据的隧道"
+  - "找出查询负载异常大、带超长 TXT 记录的 DNS 请求"
 ---
 
 

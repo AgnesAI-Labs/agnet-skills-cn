@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wacv camera ready for this task
   - Help me apply wacv camera ready to my current project
-name_zh: "WACV 终稿准备"
-description_zh: >-
-  WACV 终稿准备：面向WACV的学术投稿与评审技能，围绕WACV 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WACV 最终版准备"
+description_zh: "把录用的 WACV 论文做成正式版本：解除匿名、处理 IEEE Xplore 与 CVF 开放获取的双重出版、完成 IEEE 版权和 PDF 检查、履行数据集和代码发布义务、按论文注册缴费，并在通过第一轮或第二轮后准备冬季会议报告或海报。"
 examples_zh:
-  - 使用WACV 终稿准备处理此任务
-  - 帮我将WACV 终稿准备应用到当前项目中
+  - "WACV 录用了，帮我核对 IEEE Xplore 和 CVF 双版本的最终版要求"
+  - "WACV 最终版需要交注册费、数据集和代码吗，帮我列一个清单"
 ---
 
 # WACV Camera-Ready

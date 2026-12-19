@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conext artifact evaluation for this task
   - Help me apply conext artifact evaluation to my current project
-name_zh: "Conext 制品评估"
-description_zh: >-
-  Conext 制品评估：面向CoNEXT的学术投稿与评审技能，围绕Conext 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 产物评估"
+description_zh: "把已被 ACM CoNEXT 录用的论文材料包转为可选的 ACM 可复现徽章：从截稿前必须勾选的徽章 opt-in，到录用后一周内提交的一页 artifact 说明，再到 Available、Functional、Reusable、Reproduced 评审标准与方便评估者复用的文档。"
 examples_zh:
-  - 使用Conext 制品评估处理此任务
-  - 帮我将Conext 制品评估应用到当前项目中
+  - "我想让 CoNEXT 论文拿 ACM 可复现徽章，什么时候该 opt-in？"
+  - "帮我写 CoNEXT 可复现委员会要的一页 artifact 说明"
 ---
 
 # CoNEXT Artifact Evaluation

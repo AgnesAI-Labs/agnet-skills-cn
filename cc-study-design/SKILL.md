@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cc study design for this task
   - Help me apply cc study design to my current project
-name_zh: "CC 研究设计"
-description_zh: >-
-  CC 研究设计：面向Cancer CELL的学术投稿与评审技能，围绕CC 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》实验设计"
+description_zh: "设计或审查 Cancer Cell 研究的实验方案，要求在体外、体内和人体肿瘤系统中进行正交验证，并处理对照、重复、样本量、随机化和盲法。"
 examples_zh:
-  - 使用CC 研究设计处理此任务
-  - 帮我将CC 研究设计应用到当前项目中
+  - "我的机制只在细胞系验证，Cancer Cell 审稿人会要哪些体内和人体验证？"
+  - "帮我审查 Cancer Cell 实验设计的对照、重复和盲法安排"
 ---
 
 # Experimental Design (cc-study-design)

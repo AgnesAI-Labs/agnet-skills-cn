@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jue submission for this task
   - Help me apply jue submission to my current project
-name_zh: "JUE 投稿"
-description_zh: >-
-  JUE 投稿：面向Journal of Urban Economics的学术投稿与评审技能，围绕JUE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "城市经济学杂志投稿检查"
+description_zh: "经 Elsevier Editorial Manager 投递《城市经济学杂志》（JUE）前的终检：投稿费、单匿名评审、格式、JUE: Insights 短文赛道，以及保密数据在投稿时申请豁免的说明。只做最后检查，不撰写内容。"
 examples_zh:
-  - 使用JUE 投稿处理此任务
-  - 帮我将JUE 投稿应用到当前项目中
+  - "明天要投 JUE，帮我把投稿费、格式和保密数据豁免申请核对一下"
+  - "我的论文投 JUE 正刊还是 JUE: Insights 短文更合适"
 ---
 
 # Submission Preflight (jue-submission)

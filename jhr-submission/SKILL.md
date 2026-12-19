@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jhr submission for this task
   - Help me apply jhr submission to my current project
-name_zh: "JHR 投稿"
-description_zh: >-
-  JHR 投稿：面向Journal of Human Resources的学术投稿与评审技能，围绕JHR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHR 人力资源杂志投稿检查"
+description_zh: "通过 msubmit.net 向《人力资源杂志》（JHR）提交前的预检：40 页篇幅上限、不退还的预付投稿费、每作者利益披露声明、数据存档脚注以及范围契合度。"
 examples_zh:
-  - 使用JHR 投稿处理此任务
-  - 帮我将JHR 投稿应用到当前项目中
+  - "明天投 JHR，帮我检查是否满足 40 页限制和单盲格式要求"
+  - "JHR 投稿要交哪些披露声明和脚注？帮我列个核对清单"
 ---
 
 # Submission Preflight (jhr-submission)

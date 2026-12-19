@@ -15,11 +15,10 @@ examples:
   - Use ier writing style for this task
   - Help me apply ier writing style to my current project
 name_zh: "IER 写作风格"
-description_zh: >-
-  IER 写作风格：面向International Economic Review的学术投稿与评审技能，围绕IER 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "当 International Economic Review 稿件的行文、引言或摘要无法打动偏严谨的广义经济学读者时，打磨从模型到证据的叙述和引言，属于后期润色而非内容修改。"
 examples_zh:
-  - 使用IER 写作风格处理此任务
-  - 帮我将IER 写作风格应用到当前项目中
+  - "帮我把 IER 引言改到第二页结束就能看出新意和一般性"
+  - "我的摘要只写了主题没写结果和贡献，按 IER 的风格重写一版"
 ---
 
 # Writing Style (ier-writing-style)

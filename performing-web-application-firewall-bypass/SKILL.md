@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing web application firewall bypass for this task
   - Help me apply performing web application firewall bypass to my current project
-name_zh: "执行 Web 应用防火墙绕过"
-description_zh: >-
-  执行 Web 应用防火墙绕过：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WAF 绕过测试"
+description_zh: "针对 WAF 防护，通过编码变形、HTTP 方法篡改、参数污染和 payload 混淆绕过检测规则，把 SQL 注入、XSS 等利用载荷送进后端，用于验证 WAF 规则的有效性和抗绕过能力。"
 examples_zh:
-  - 使用执行 Web 应用防火墙绕过处理此任务
-  - 帮我将执行 Web 应用防火墙绕过应用到当前项目中
+  - "SQL 注入被 WAF 拦了，帮我用编码和混淆试试能不能绕过去"
+  - "用 wafw00f 识别一下目标用的 WAF 并测试它的规则抗绕过能力"
 ---
 
 # Performing Web Application Firewall Bypass

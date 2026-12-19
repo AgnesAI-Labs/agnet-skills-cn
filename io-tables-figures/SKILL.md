@@ -15,12 +15,11 @@ tags:
 examples:
   - Use io tables figures for this task
   - Help me apply io tables figures to my current project
-name_zh: "IO 表格与图表"
-description_zh: >-
-  IO 表格与图表：面向International Organization的学术投稿与评审技能，围绕IO 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织图表制作"
+description_zh: "为 International Organization 稿件设计图表：要求自包含、可访问、可复现，并明确标注分析层级；该刊字数上限计入表格、图和注释（不含参考文献），且图表数值必须能在出版前核验中复现。"
 examples_zh:
-  - 使用IO 表格与图表处理此任务
-  - 帮我将IO 表格与图表应用到当前项目中
+  - "International Organization 的字数限制包括图表，帮我检查哪些表该移到补充材料"
+  - "我的 IR 结果图单位层级没写清，按 IO 规范该怎么改？"
 ---
 
 # Tables & Figures (io-tables-figures)

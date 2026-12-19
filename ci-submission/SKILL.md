@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ci submission for this task
   - Help me apply ci submission to my current project
-name_zh: "CI 投稿"
-description_zh: >-
-  CI 投稿：面向Critical Inquiry的学术投稿与评审技能，围绕CI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Critical Inquiry 投稿检查"
+description_zh: "在 Editorial Manager 上提交 Critical Inquiry 投稿前的最终检查：格式选择、含注释和书目信息的 9,500 词上限、Microsoft Word 稿件、Chicago 第 17 版脚注且无参考文献列表、另附 300 ppi 图像与授权，以及禁止同时多投。"
 examples_zh:
-  - 使用CI 投稿处理此任务
-  - 帮我将CI 投稿应用到当前项目中
+  - "投 Critical Inquiry 前帮我核对 9,500 词上限、脚注格式和图像文件"
+  - "我的稿件用 Word 提交吗？按 CI 的 Editorial Manager 清单逐项检查"
 ---
 
 # Submission Preflight (ci-submission)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acr measurement for this task
   - Help me apply acr measurement to my current project
-name_zh: "ACR Measurement 技能"
-description_zh: >-
-  ACR Measurement 技能：面向Accounting Research的学术投稿与评审技能，围绕ACR Measurement 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究度量构造"
+description_zh: "在识别之前构造或审查《会计研究》的会计度量：包括修正 Jones 可操纵性应计、Roychowdhury 真实盈余管理、Basu/C-Score 稳健性、可比性、披露指数以及审计质量和避税代理，要求估计模型、粒度与缩尾处理透明可复现。"
 examples_zh:
-  - 使用ACR Measurement 技能处理此任务
-  - 帮我将ACR Measurement 技能应用到当前项目中
+  - "帮我检查这段修正 Jones 模型可操纵性应计的分年分行业估计是否交代清楚"
+  - "审稿人说我的披露指数不可复现，该补充编码手册和一致性检验吗？"
 ---
 
 # 会计度量构造（acr-measurement）

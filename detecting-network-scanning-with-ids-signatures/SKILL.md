@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting network scanning with ids signatures for this task
   - Help me apply detecting network scanning with ids signatures to my current project
-name_zh: "检测网络扫描 IDS Signatures"
-description_zh: >-
-  检测网络扫描 IDS Signatures：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "IDS 签名网络扫描检测"
+description_zh: "利用 Suricata 和 Snort 的 IDS 签名、基于阈值的检测规则和流量异常分析，识别 Nmap、Masscan 以及自定义端口扫描和网络侦察活动。"
 examples_zh:
-  - 使用检测网络扫描 IDS Signatures处理此任务
-  - 帮我将检测网络扫描 IDS Signatures应用到当前项目中
+  - "写 Suricata 规则来检测 Nmap 和 Masscan 的端口扫描特征"
+  - "配置 Suricata 阈值规则，对短时间内的端口探测告警"
 ---
 
 # Detecting Network Scanning with IDS Signatures

@@ -15,11 +15,10 @@ examples:
   - Use jama writing style for this task
   - Help me apply jama writing style to my current project
 name_zh: "JAMA 写作风格"
-description_zh: >-
-  JAMA 写作风格：面向JAMA的学术投稿与评审技能，围绕JAMA 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 JAMA 临床写作风格和 AMA 写作手册收紧 JAMA 稿件文字、去除夸大表述，让语言适合普通临床读者，观察性结果避免使用因果动词；不改动分析或数字。"
 examples_zh:
-  - 使用JAMA 写作风格处理此任务
-  - 帮我将JAMA 写作风格应用到当前项目中
+  - "帮我把这篇 JAMA 稿件的结论改掉夸大说法，别把观察性结果写成因果"
+  - "帮我按 AMA 写作手册润色 JAMA 正文，精简术语让普通临床医生也能读懂"
 ---
 
 # Writing Style & House Style (jama-writing-style)

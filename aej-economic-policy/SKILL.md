@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aej economic policy for this task
   - Help me apply aej economic policy to my current project
-name_zh: "AEJ 经济政策"
-description_zh: >-
-  AEJ 经济政策：面向英文社会科学期刊的学术投稿与评审技能，围绕AEJ 经济政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 经济政策期刊匹配"
+description_zh: "判断政策相关应用经济稿件是否适合 American Economic Journal: Economic Policy：发表公共、卫生、教育、环境和税收转移政策的可信评估，要求因果识别可靠且量级直接回应政策问题。"
 examples_zh:
-  - 使用AEJ 经济政策处理此任务
-  - 帮我将AEJ 经济政策应用到当前项目中
+  - "我的最低工资政策评估论文投 AEJ Economic Policy 合适吗？"
+  - "AEJ Economic Policy 更喜欢怎样的政策评估设计？"
 ---
 
 # American Economic Journal: Economic Policy (aej-economic-policy)

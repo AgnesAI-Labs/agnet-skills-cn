@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sf review process for this task
   - Help me apply sf review process to my current project
-name_zh: "SF 审稿流程"
-description_zh: >-
-  SF 审稿流程：面向Social Forces的学术投稿与评审技能，围绕SF 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》审稿流程"
+description_zh: "说明《社会力量》经由 ScholarOne 的双匿名评审流程、专家审稿人关注的方法严谨性与普遍意义、典型决定类别和公布审稿周期，帮助预判评审并调整稿件。"
 examples_zh:
-  - 使用SF 审稿流程处理此任务
-  - 帮我将SF 审稿流程应用到当前项目中
+  - "Social Forces 是双匿名评审吗？一般多久给决定？"
+  - "帮我看懂 ScholarOne 里 Social Forces 的审稿流程和常见决定类型"
 ---
 
 # Review Process (sf-review-process)

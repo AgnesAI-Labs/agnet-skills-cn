@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jibs tables figures for this task
   - Help me apply jibs tables figures to my current project
-name_zh: "JIBS 表格与图表"
-description_zh: >-
-  JIBS 表格与图表：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际商务研究杂志图表制作"
+description_zh: "整理 JIBS 投稿的表格与图，涵盖跨国描述统计、相关与结果表、测量不变性和共同方法偏差诊断表、跨层次交互图及国家覆盖地图，并按 JIBS 体例控制图表与字数预算。"
 examples_zh:
-  - 使用JIBS 表格与图表处理此任务
-  - 帮我将JIBS 表格与图表应用到当前项目中
+  - "帮我把这篇 JIBS 稿件的跨国样本表和国家覆盖地图按体例整理好"
+  - "审稿人说跨层次交互图看不懂，帮我重画并精简表格到字数限制内"
 ---
 
 # Exhibits in JIBS House Style (jibs-tables-figures)

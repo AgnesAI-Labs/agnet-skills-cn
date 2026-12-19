@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aes camera ready for this task
   - Help me apply aes camera ready to my current project
-name_zh: "AES 终稿准备"
-description_zh: >-
-  AES 终稿准备：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报定稿校样"
+description_zh: "《电子学报》录用后的定稿与校样流程：签署版权协议、按排版规范核对中英文题名摘要与中图分类号、回填双盲阶段隐去的作者和基金信息、终校 GB/T 7714 参考文献并完成一校二校。"
 examples_zh:
-  - 使用AES 终稿准备处理此任务
-  - 帮我将AES 终稿准备应用到当前项目中
+  - "《电子学报》录用了，帮我列出揭盲后要补回的作者信息和基金编号清单"
+  - "校样阶段该重点核对哪些公式、图表和参考文献格式？"
 ---
 
 # 《电子学报》录用后定稿与校样

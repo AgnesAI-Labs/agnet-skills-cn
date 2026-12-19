@@ -15,12 +15,11 @@ tags:
 examples:
   - Use securing aws iam permissions for this task
   - Help me apply securing aws iam permissions to my current project
-name_zh: "加固 AWS IAM 权限"
-description_zh: >-
-  加固 AWS IAM 权限：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS IAM 最小权限加固"
+description_zh: "收紧 AWS IAM 配置以落实最小权限：缩小策略范围、设置权限边界、接入 IAM Access Analyzer 并轮换长期凭据，降低 AWS 身份泄露后的影响面，适用于权限审计和合规整改。"
 examples_zh:
-  - 使用加固 AWS IAM 权限处理此任务
-  - 帮我将加固 AWS IAM 权限应用到当前项目中
+  - "Access Analyzer 报了一堆过度宽松的策略，帮我逐个改成最小权限"
+  - "帮我们设计一套 IAM 权限边界，并要求所有新账号迁移到临时角色凭据"
 ---
 
 # Securing AWS IAM Permissions

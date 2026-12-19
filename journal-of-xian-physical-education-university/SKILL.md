@@ -17,12 +17,11 @@ tags:
 examples:
   - Use journal of xian physical education university for this task
   - Help me apply journal of xian physical education university to my current project
-name_zh: "期刊 XIAN Physical 教育大学"
-description_zh: >-
-  期刊 XIAN Physical 教育大学：面向Chinese Sport Science Journal的学术投稿与评审技能，围绕期刊 XIAN Physical 教育大学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "西安体育学院学报期刊匹配"
+description_zh: "判断体育学全谱稿件是否适合《西安体育学院学报》，涵盖训练竞技、运动人体科学、体育人文社会学和学校体育，要求学科本体真问题、规范设计与扎实证据，并说明综合学报的定位与体例要求。"
 examples_zh:
-  - 使用期刊 XIAN Physical 教育大学处理此任务
-  - 帮我将期刊 XIAN Physical 教育大学应用到当前项目中
+  - "这篇西北地区全民健身服务的稿子适合投《西安体育学院学报》吗？"
+  - "按《西安体育学院学报》的规范检查稿件方法和体例"
 ---
 
 # 《西安体育学院学报》投稿（journal-of-xian-physical-education-university）

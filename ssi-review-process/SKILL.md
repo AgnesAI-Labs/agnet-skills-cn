@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ssi review process for this task
   - Help me apply ssi review process to my current project
-name_zh: "SSI 审稿流程"
-description_zh: >-
-  SSI 审稿流程：面向Scientia Sinica Informationis的学术投稿与评审技能，围绕SSI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科学信息科学审稿流程"
+description_zh: "解析《中国科学：信息科学》（SSI）从编辑部初审、编委送外审、专家评议、复审到主编终审的审稿链路，说明三审三校、退修与录用决定、90 天未获意见可改投等规则以及各环节作者的可行动空间，帮助投稿后校准预期。"
 examples_zh:
-  - 使用SSI 审稿流程处理此任务
-  - 帮我将SSI 审稿流程应用到当前项目中
+  - "投了《中国科学：信息科学》两个月还没消息，按审稿流程我还能做什么"
+  - "帮我理一下 SSI 的初审外审复审流程，以及收到退修后怎么判断下一步"
 ---
 
 # 《中国科学：信息科学》审稿流程（Review Process）

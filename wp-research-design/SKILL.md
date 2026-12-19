@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wp research design for this task
   - Help me apply wp research design to my current project
-name_zh: "WP 研究设计"
-description_zh: >-
-  WP 研究设计：面向World Politics的学术投稿与评审技能，围绕WP 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治研究设计"
+description_zh: "论证《世界政治》稿件的研究设计：比较历史与案例选择、跨国定量识别、质性过程追踪、实验或形式模型与实证的连接，并按定量与定性各自传统回应审稿质疑。"
 examples_zh:
-  - 使用WP 研究设计处理此任务
-  - 帮我将WP 研究设计应用到当前项目中
+  - "帮我为 World Politics 稿件论证比较历史案例选择，回应审稿人对外部效度的质疑"
+  - "我用了过程追踪加跨国面板，帮我按世界政治的期待把研究设计写清楚"
 ---
 
 # Research Design (wp-research-design)

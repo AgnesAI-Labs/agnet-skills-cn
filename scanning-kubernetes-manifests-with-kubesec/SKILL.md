@@ -15,12 +15,11 @@ tags:
 examples:
   - Use scanning kubernetes manifests with kubesec for this task
   - Help me apply scanning kubernetes manifests with kubesec to my current project
-name_zh: "扫描 Kubernetes Manifests Kubesec"
-description_zh: >-
-  扫描 Kubernetes Manifests Kubesec：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubesec Kubernetes 清单评分"
+description_zh: "用 Kubesec 对 Kubernetes 资源清单做安全评分，标出权限提升、可写宿主挂载和过多 capability 等风险，并针对每项发现给出应修改的 securityContext 建议，适合 CI 门禁和部署前评审。"
 examples_zh:
-  - 使用扫描 Kubernetes Manifests Kubesec处理此任务
-  - 帮我将扫描 Kubernetes Manifests Kubesec应用到当前项目中
+  - "用 kubesec 给这个 Deployment 的 YAML 打分，并告诉我哪些 securityContext 要改"
+  - "在 CI 里加一步 Kubesec 检查，分数为负时阻止清单部署"
 ---
 
 # Scanning Kubernetes Manifests with Kubesec

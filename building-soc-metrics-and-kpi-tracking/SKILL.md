@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building soc metrics and kpi tracking for this task
   - Help me apply building soc metrics and kpi tracking to my current project
-name_zh: "构建 SOC Metrics KPI 追踪"
-description_zh: >-
-  构建 SOC Metrics KPI 追踪：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SOC 指标与 KPI 跟踪"
+description_zh: "基于 SIEM 数据搭建 SOC 绩效指标与 KPI 看板，跟踪平均检测时间（MTTD）、平均响应时间（MTTR）、告警质量比、分析师产能和检测覆盖率，用于运营改进与高管汇报。"
 examples_zh:
-  - 使用构建 SOC Metrics KPI 追踪处理此任务
-  - 帮我将构建 SOC Metrics KPI 追踪应用到当前项目中
+  - "帮 SOC 领导层做一套 MTTD、MTTR 和告警误报率的 KPI 跟踪看板"
+  - "统计最近 90 天的安全运营指标，生成给管理层看的效果汇报"
 ---
 # Building SOC Metrics and KPI Tracking
 

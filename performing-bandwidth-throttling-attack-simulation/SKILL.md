@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing bandwidth throttling attack simulation for this task
   - Help me apply performing bandwidth throttling attack simulation to my current project
-name_zh: "执行 Bandwidth Throttling 攻击仿真"
-description_zh: >-
-  执行 Bandwidth Throttling 攻击仿真：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "带宽限速攻击模拟"
+description_zh: "在授权实验环境中用 tc、iperf3 和 Scapy 模拟带宽限制与网络降级攻击，测试 QoS 策略、VoIP/视频等实时应用的韧性，以及网络监控工具对慢速限流和异常带宽的检测能力。"
 examples_zh:
-  - 使用执行 Bandwidth Throttling 攻击仿真处理此任务
-  - 帮我将执行 Bandwidth Throttling 攻击仿真应用到当前项目中
+  - "在实验室里用 tc netem 和 iperf3 模拟带宽下降，测试 VoIP 应用的抗压能力"
+  - "验证我们的网络监控能不能发现 slowloris 式的带宽限速攻击"
 ---
 # Performing Bandwidth Throttling Attack Simulation
 

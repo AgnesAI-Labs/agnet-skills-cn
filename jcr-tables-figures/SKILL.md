@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcr tables figures for this task
   - Help me apply jcr tables figures to my current project
-name_zh: "JCR 表格与图表"
-description_zh: >-
-  JCR 表格与图表：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志图表制作"
+description_zh: "按 Chicago 体例制作 Journal of Consumer Research 稿件的展示材料：研究汇总表、中介与调节结果、交互与 spotlight 图、概念与过程图以及 CCT 数据展示，并留意 60 页计入规则和网络附录的分工。"
 examples_zh:
-  - 使用JCR 表格与图表处理此任务
-  - 帮我将JCR 表格与图表应用到当前项目中
+  - "帮我把这篇 JCR 多研究论文的汇总表和过程图统一成芝加哥体例"
+  - "哪些图表要留在正文、哪些放网络附录，才不超 Journal of Consumer Research 的 60 页限制？"
 ---
 
 # Tables & Figures (jcr-tables-figures)

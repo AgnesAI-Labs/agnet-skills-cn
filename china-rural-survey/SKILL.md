@@ -15,12 +15,11 @@ tags:
 examples:
   - Use china rural survey for this task
   - Help me apply china rural survey to my current project
-name_zh: "CHINA 农村 Survey"
-description_zh: >-
-  CHINA 农村 Survey：面向中文社会科学期刊的学术投稿与评审技能，围绕CHINA 农村 Survey提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村观察期刊定位"
+description_zh: "判断三农论文是否适合《中国农村观察》：该刊是中国社科院农村发展研究所主办的双月刊，双向匿名、零审稿与版面费，覆盖农村经济政治社会法律文化教育等多领域，强调原创性与前瞻性，并提供中英文摘要和投稿复核建议。"
 examples_zh:
-  - 使用CHINA 农村 Survey处理此任务
-  - 帮我将CHINA 农村 Survey应用到当前项目中
+  - "我的农村社会治理研究适合投《中国农村观察》还是《中国农村经济》？"
+  - "按《中国农村观察》的要求准备中英文摘要和匿名稿件"
 ---
 
 # 《中国农村观察》投稿（china-rural-survey）

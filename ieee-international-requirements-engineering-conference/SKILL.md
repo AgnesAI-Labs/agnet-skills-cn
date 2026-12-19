@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee international requirements engineering conference for this task
   - Help me apply ieee international requirements engineering conference to my current project
-name_zh: "IEEE 国际 Requirements 工程会议"
-description_zh: >-
-  IEEE 国际 Requirements 工程会议：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际 Requirements 工程会议提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE RE 投稿适配"
+description_zh: "评估需求工程论文是否适合投 IEEE 需求工程国际会议（RE），覆盖需求获取、建模、可追溯性、验证和利益相关者研究，要求有利益相关者、流程或建模方面的实质证据。"
 examples_zh:
-  - 使用IEEE 国际 Requirements 工程会议处理此任务
-  - 帮我将IEEE 国际 Requirements 工程会议应用到当前项目中
+  - "我的需求可追溯性论文适合投 RE 会议吗？"
+  - "按 RE 的评审标准检查这篇需求建模论文的证据"
 ---
 
 # IEEE International Requirements Engineering Conference (RE)

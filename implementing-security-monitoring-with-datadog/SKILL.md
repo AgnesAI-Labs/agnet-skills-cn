@@ -14,12 +14,11 @@ tags:
 examples:
   - Use implementing security monitoring with datadog for this task
   - Help me apply implementing security monitoring with datadog to my current project
-name_zh: "实施安全监控 Datadog"
-description_zh: >-
-  实施安全监控 Datadog：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Datadog 云安全监控配置"
+description_zh: "使用 Datadog Cloud SIEM、Cloud Security Management 和 Workload Protection 检测云与混合基础设施威胁，涵盖 Agent 部署、CloudTrail 与审计日志接入、自定义检测规则、安全仪表盘告警和自动化通知流程。"
 examples_zh:
-  - 使用实施安全监控 Datadog处理此任务
-  - 帮我将实施安全监控 Datadog应用到当前项目中
+  - "给我们的 AWS 环境接入 Datadog Cloud SIEM，并写一条检测异常控制台登录的规则"
+  - "在 Datadog 里搭一个 SOC 安全仪表盘，展示各类威胁信号和响应指标"
 ---
 
 # Implementing Security Monitoring with Datadog

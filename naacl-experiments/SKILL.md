@@ -14,12 +14,11 @@ tags:
 examples:
   - Use naacl experiments for this task
   - Help me apply naacl experiments to my current project
-name_zh: "NAACL 实验"
-description_zh: >-
-  NAACL 实验：面向NAACL的学术投稿与评审技能，围绕NAACL 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NAACL 实验设计"
+description_zh: "设计或审查投 NAACL 论文的实验方案：让证据匹配语言覆盖声明，保证跨语言比较的预算公平，在声明需要时使用母语者写成的数据而非翻译数据，并报告经得起审稿人追问的方差与误差分析。"
 examples_zh:
-  - 使用NAACL 实验处理此任务
-  - 帮我将NAACL 实验应用到当前项目中
+  - "我想声称方法适用于美洲多种语言，NAACL 实验最少要覆盖哪些语系？"
+  - "审稿人质疑我的跨语言比较预算不公平，实验部分该怎么重新设计？"
 ---
 
 # NAACL Experiments

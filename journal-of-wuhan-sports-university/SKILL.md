@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of wuhan sports university for this task
   - Help me apply journal of wuhan sports university to my current project
-name_zh: "期刊 WUHAN 体育大学"
-description_zh: >-
-  期刊 WUHAN 体育大学：面向Chinese Sport Science Journal的学术投稿与评审技能，围绕期刊 WUHAN 体育大学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "武汉体育学院学报期刊匹配"
+description_zh: "评估体育学各子学科稿件是否适合《武汉体育学院学报》，该刊口径宽、训练、人体科学、人文社科与学校体育较均衡，适合方法规范、分量中上的稿件，并提示理论社科、民族传统体育和竞技应用稿件的改投去向。"
 examples_zh:
-  - 使用期刊 WUHAN 体育大学处理此任务
-  - 帮我将期刊 WUHAN 体育大学应用到当前项目中
+  - "这篇青少年体质监测的稿子适合投《武汉体育学院学报》吗？"
+  - "按《武汉体育学院学报》要求检查研究设计的完整性"
 ---
 
 # 《武汉体育学院学报》投稿（journal-of-wuhan-sports-university）

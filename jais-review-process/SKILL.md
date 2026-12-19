@@ -16,11 +16,10 @@ examples:
   - Use jais review process for this task
   - Help me apply jais review process to my current project
 name_zh: "JAIS 审稿流程"
-description_zh: >-
-  JAIS 审稿流程：面向Journal of the Association for Information Systems的学术投稿与评审技能，围绕JAIS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "帮助作者了解《信息系统协会会刊》（JAIS）的编辑流程：高级编辑主导的发展性双盲评审、七类栏目分流机制、决定信的含义，以及何时借力期刊的发展性评审文化；不负责起草回复或做投稿检查。"
 examples_zh:
-  - 使用JAIS 审稿流程处理此任务
-  - 帮我将JAIS 审稿流程应用到当前项目中
+  - "投 JAIS 之前，帮我解释它的高级编辑主导评审和七类栏目是怎么分流的"
+  - "刚收到 JAIS 的决定信，帮我看懂这是大修邀请还是拒稿"
 ---
 
 # Review Process (jais-review-process)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icse author response for this task
   - Help me apply icse author response to my current project
-name_zh: "ICSE 作者回复"
-description_zh: >-
-  ICSE 作者回复：面向ICSE的学术投稿与评审技能，围绕ICSE 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSE 审稿回复"
+description_zh: "起草 ICSE 作者回复或执行 Major Revision：针对研究赛道审稿人按五项评审标准逐条作答，把握九月回复窗口与到十一月截止的四周修订冲刺，组织回复信结构并跟踪修改以便程序委员会复审。"
 examples_zh:
-  - 使用ICSE 作者回复处理此任务
-  - 帮我将ICSE 作者回复应用到当前项目中
+  - "ICSE 给了 Major Revision，帮我规划四周修订期内要补哪些实验和怎么写回复信"
+  - "ICSE 正式回复只有三天，帮我按审稿标准把审稿人意见分组并起草回复"
 ---
 
 # ICSE Author Response

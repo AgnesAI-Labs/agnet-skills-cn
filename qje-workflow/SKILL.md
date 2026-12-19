@@ -14,12 +14,11 @@ tags:
 examples:
   - Use qje workflow for this task
   - Help me apply qje workflow to my current project
-name_zh: "QJE 工作流程"
-description_zh: >-
-  QJE 工作流程：面向Quarterly Journal of Economics的学术投稿与评审技能，围绕QJE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QJE 经济学季刊项目流程"
+description_zh: "为《经济学季刊》（QJE）投稿提供全流程导航：根据当前进度推荐该用哪个 qje-* 子技能，把选题、识别、文献定位、写作、图表、复现包、投稿检查到审稿回复串成有序路径。只负责分流和排序，不替代专项技能。"
 examples_zh:
-  - 使用QJE 工作流程处理此任务
-  - 帮我将QJE 工作流程应用到当前项目中
+  - "刚开始准备 QJE 投稿，帮我按阶段排一下该依次用哪些 qje 技能"
+  - "QJE 稿件现在改到一半，下一步该做识别、图表还是写作检查？"
 ---
 
 # QJE Workflow Router (qje-workflow)

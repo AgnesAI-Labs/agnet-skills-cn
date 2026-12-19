@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nejm statistics for this task
   - Help me apply nejm statistics to my current project
-name_zh: "NEJM 统计"
-description_zh: >-
-  NEJM 统计：面向NEJM的学术投稿与评审技能，围绕NEJM 统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新英格兰医学杂志统计分析"
+description_zh: "落实《新英格兰医学杂志》（NEJM）的临床统计报告要求：主要和次要结局给出效应估计与 95% 置信区间并写精确 P 值，首要分析用预先设定的意向治疗人群，控制多重比较、缺失数据和亚组交互检验，并报告绝对风险与 NNT。"
 examples_zh:
-  - 使用NEJM 统计处理此任务
-  - 帮我将NEJM 统计应用到当前项目中
+  - "NEJM 审稿要求主要分析必须是 ITT，帮我检查统计方法和报告"
+  - "帮我把这篇临床稿件的结果改成置信区间加绝对风险和 NNT 的写法"
 ---
 
 # Clinical Statistics & Reporting (nejm-statistics)

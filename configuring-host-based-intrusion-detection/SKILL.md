@@ -16,12 +16,11 @@ tags:
 examples:
   - Use configuring host based intrusion detection for this task
   - Help me apply configuring host based intrusion detection to my current project
-name_zh: "配置主机基于入侵检测"
-description_zh: >-
-  配置主机基于入侵检测：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "主机入侵检测配置"
+description_zh: "配置基于主机的入侵检测系统（HIDS），使用 OSSEC、Wazuh 或 AIDE 监控端点文件完整性、系统调用和配置变更，建设 FIM 策略并满足 PCI DSS 11.5、NIST SI-7 等合规要求。"
 examples_zh:
-  - 使用配置主机基于入侵检测处理此任务
-  - 帮我将配置主机基于入侵检测应用到当前项目中
+  - "帮我部署 Wazuh 代理并配置文件完整性监控，覆盖关键系统目录和配置文件"
+  - "用 OSSEC 或 AIDE 搭建主机入侵检测，并设置监控规则来满足 PCI DSS 11.5"
 ---
 # Configuring Host-Based Intrusion Detection
 

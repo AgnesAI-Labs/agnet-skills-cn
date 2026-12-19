@@ -15,12 +15,11 @@ tags:
 examples:
   - Use restud literature positioning for this task
   - Help me apply restud literature positioning to my current project
-name_zh: "Restud 文献定位"
-description_zh: >-
-  Restud 文献定位：面向Review of Economic Studies的学术投稿与评审技能，围绕Restud 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStud 经济研究评论文献定位"
+description_zh: "把《经济研究评论》（REStud）稿件与最接近的相关工作正面对比：点出三到五篇最近论文已解决和未能解决的问题，精确说明边际贡献，并让理论或实证任一方向的非专业读者都能理解其位置。不代写完整引言，也不跑实证。"
 examples_zh:
-  - 使用Restud 文献定位处理此任务
-  - 帮我将Restud 文献定位应用到当前项目中
+  - "帮我找出与我这篇 REStud 稿件最接近的三篇论文，并写清各自解决了什么、我还多了什么"
+  - "研讨会有人说看不出和那篇经典结果的区别，帮我重写文献定位"
 ---
 
 # REStud Literature Positioning (restud-literature-positioning)

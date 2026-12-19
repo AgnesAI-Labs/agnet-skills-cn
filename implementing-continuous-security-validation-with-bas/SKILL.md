@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing continuous security validation with bas for this task
   - Help me apply implementing continuous security validation with bas to my current project
-name_zh: "实施 Continuous 安全校验 BAS"
-description_zh: >-
-  实施 Continuous 安全校验 BAS：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "BAS 持续安全验证"
+description_zh: "部署 SafeBreach、AttackIQ、Picus、Cymulate、Pentera 或 SCYTHE 等入侵与攻击模拟（BAS）平台，安全地持续模拟 MITRE ATT&CK 技术，验证终端、网络、邮件网关、SIEM 和事件响应控制是否真正有效。"
 examples_zh:
-  - 使用实施 Continuous 安全校验 BAS处理此任务
-  - 帮我将实施 Continuous 安全校验 BAS应用到当前项目中
+  - "选型 SafeBreach 还是 AttackIQ 来持续验证我们的端点检测和邮件网关？"
+  - "用 BAS 平台模拟一轮 MITRE ATT&CK 战术，看看 SOC 哪些告警没触发"
 ---
 # Implementing Continuous Security Validation with BAS
 

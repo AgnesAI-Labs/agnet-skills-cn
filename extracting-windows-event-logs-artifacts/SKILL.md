@@ -16,12 +16,11 @@ tags:
 examples:
   - Use extracting windows event logs artifacts for this task
   - Help me apply extracting windows event logs artifacts to my current project
-name_zh: "提取 Windows 事件日志制品"
-description_zh: >-
-  提取 Windows 事件日志制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows 事件日志取证分析"
+description_zh: "使用 Chainsaw、Hayabusa 和 EvtxECmd 提取、解析并分析 Windows 事件日志（EVTX），结合 Sigma 规则检测横向移动、持久化与权限提升行为。"
 examples_zh:
-  - 使用提取 Windows 事件日志制品处理此任务
-  - 帮我将提取 Windows 事件日志制品应用到当前项目中
+  - "用 Hayabusa 跑一遍导出的 EVTX，重点看 4624 type 3 和 4698 事件"
+  - "用 EvtxECmd 把安全日志转成 CSV，建立事件时间线排查横向移动"
 ---
 
 # Extracting Windows Event Logs Artifacts

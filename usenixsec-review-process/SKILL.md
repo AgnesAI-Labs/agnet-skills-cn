@@ -15,12 +15,11 @@ tags:
 examples:
   - Use usenixsec review process for this task
   - Help me apply usenixsec review process to my current project
-name_zh: "Usenixsec 审稿流程"
-description_zh: >-
-  Usenixsec 审稿流程：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 审稿流程"
+description_zh: "理清 USENIX Security 一轮投稿实际如何决策：提前拒稿通知、多轮评审、用 shepherd 批准录用取代 Major Revision、跨轮次再投限制，以及每种通知邮件对后续规划意味着什么。"
 examples_zh:
-  - 使用Usenixsec 审稿流程处理此任务
-  - 帮我将Usenixsec 审稿流程应用到当前项目中
+  - "USENIX Security 的 early reject 通知意味着什么，还能改投下一轮吗？"
+  - "USENIX Security 取消 Major Revision 后，被拒和 conditional accept 各代表什么？"
 ---
 
 # USENIX Security Review Process

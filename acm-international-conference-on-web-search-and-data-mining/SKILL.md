@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm international conference on web search and data mining for this task
   - Help me apply acm international conference on web search and data mining to my current project
-name_zh: "ACM 国际会议 Web Search 与数据挖掘"
-description_zh: >-
-  ACM 国际会议 Web Search 与数据挖掘：面向计算机科学会议的学术投稿与评审技能，围绕ACM 国际会议 Web Search 与数据挖掘提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM WSDM 网络搜索与数据挖掘会议匹配"
+description_zh: "网络搜索、排序、网络挖掘、社交与网络数据、广告、推荐及可信 Web AI 论文的 ACM WSDM 匹配评估：关注检索/排序基线与平台感知评估，并给出贡献定位、投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
-  - 使用ACM 国际会议 Web Search 与数据挖掘处理此任务
-  - 帮我将ACM 国际会议 Web Search 与数据挖掘应用到当前项目中
+  - "我这篇面向搜索排序的图神经网络论文适合投 WSDM 吗？"
+  - "帮我按 WSDM 的平台感知评估要求补强这篇网络挖掘论文"
 ---
 
 # ACM International Conference on Web Search and Data Mining (WSDM)

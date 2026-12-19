@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acmmm artifact evaluation for this task
   - Help me apply acmmm artifact evaluation to my current project
-name_zh: "ACMMM 制品评估"
-description_zh: >-
-  ACMMM 制品评估：面向ACM MM的学术投稿与评审技能，围绕ACMMM 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 产物评估"
+description_zh: "指导把代码、模型、数据集或媒体打包成 ACM Multimedia 的产物，区分匿名评审包与公开发布包，并在开源软件竞赛、数据集赛道、可复现性赛道和主会补充材料之间选择，理清各自的盲审和评审标准。"
 examples_zh:
-  - 使用ACMMM 制品评估处理此任务
-  - 帮我将ACMMM 制品评估应用到当前项目中
+  - "我的 ACM MM 论文代码该投开源软件竞赛还是作为主会补充材料？"
+  - "帮我准备数据集赛道的匿名评审包和公开版本"
 ---
 
 # ACM MM Artifact Evaluation

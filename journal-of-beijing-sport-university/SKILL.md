@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of beijing sport university for this task
   - Help me apply journal of beijing sport university to my current project
-name_zh: "期刊 Beijing 体育大学"
-description_zh: >-
-  期刊 Beijing 体育大学：面向Chinese Sport Science Journal的学术投稿与评审技能，围绕期刊 Beijing 体育大学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "北京体育大学学报期刊匹配"
+description_zh: "《北京体育大学学报》是北体主办的 CSSCI 综合性体育学报，全学科覆盖且分量偏重：运动人体科学、运动训练、体育人文社会学和学校体育皆收，看重学科本体真问题、扎实证据与规范写作。该技能帮助判断稿件是否对口，并提示偏应用可考虑《中国体育科技》、理论引领型可考虑《体育科学》。"
 examples_zh:
-  - 使用期刊 Beijing 体育大学处理此任务
-  - 帮我将期刊 Beijing 体育大学应用到当前项目中
+  - "我的运动训练研究适合投《北京体育大学学报》还是《中国体育科技》？帮我选刊"
+  - "帮我把这篇体育人文社会学稿件按《北京体育大学学报》的综合名刊分量调整选题定位"
 ---
 
 # 《北京体育大学学报》投稿（journal-of-beijing-sport-university）

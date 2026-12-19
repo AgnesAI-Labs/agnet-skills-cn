@@ -14,12 +14,11 @@ tags:
 examples:
   - Use osdi experiments for this task
   - Help me apply osdi experiments to my current project
-name_zh: "OSDI 实验"
-description_zh: >-
-  OSDI 实验：面向OSDI的学术投稿与评审技能，围绕OSDI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OSDI 实验设计"
+description_zh: "设计或审查 OSDI 投稿的实验评估：围绕研究问题组织章节，选择成熟基线和真实负载，测量可扩展性与尾部行为，量化设计成本，并把证据塞进 12 页正文。"
 examples_zh:
-  - 使用OSDI 实验处理此任务
-  - 帮我将OSDI 实验应用到当前项目中
+  - "帮我按 OSDI 审稿人的期待检查实验部分的研究问题、基线和负载"
+  - "我的 OSDI 实验页数不够了，帮我重新安排实验并砍掉冗余图表"
 ---
 
 # OSDI Experiments

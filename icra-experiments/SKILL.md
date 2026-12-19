@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icra experiments for this task
   - Help me apply icra experiments to my current project
-name_zh: "ICRA 实验"
-description_zh: >-
-  ICRA 实验：面向ICRA的学术投稿与评审技能，围绕ICRA 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICRA 实验设计"
+description_zh: "设计或审查 ICRA 实验部分：真机与纯仿真的证据层级、试验次数与成功率报告、任务分布与重置、共享硬件上的基线公平性、sim-to-real 迁移声明、失败模式分析，以及机器人审稿人真正期待的错误统计方法。"
 examples_zh:
-  - 使用ICRA 实验处理此任务
-  - 帮我将ICRA 实验应用到当前项目中
+  - "ICRA 审稿人说我只有一个成功视频，帮我设计带试验次数和成功率置信区间的实验"
+  - "我的 ICRA 论文只有仿真结果，该怎么补真机实验或说明 sim-to-real 证据"
 ---
 
 # ICRA Experiments

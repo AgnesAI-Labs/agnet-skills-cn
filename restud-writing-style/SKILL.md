@@ -14,12 +14,11 @@ tags:
 examples:
   - Use restud writing style for this task
   - Help me apply restud writing style to my current project
-name_zh: "Restud 写作风格"
-description_zh: >-
-  Restud 写作风格：面向Review of Economic Studies的学术投稿与评审技能，围绕Restud 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStud 经济研究评论写作规范"
+description_zh: "润色《经济研究评论》（REStud）稿件的引言、摘要和整体叙述，让原创贡献以清晰、简洁的方式呈现：遵循该刊清晰胜于修饰、表达讲究经济的原则，使理论家与应用经济学家都能轻松读懂。只改文字，不动结果、设计或模型。"
 examples_zh:
-  - 使用Restud 写作风格处理此任务
-  - 帮我将Restud 写作风格应用到当前项目中
+  - "帮我重写 REStud 引言和摘要，让贡献更简洁清晰、读起来不啰嗦"
+  - "审稿人说读不出我的核心贡献，帮我按 REStud 体例润色成文"
 ---
 
 # REStud Writing Style (restud-writing-style)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ylj topic selection for this task
   - Help me apply ylj topic selection to my current project
-name_zh: "YLJ 选题定位"
-description_zh: >-
-  YLJ 选题定位：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志选题定位"
+description_zh: "判断一个法律学术选题是否适合《耶鲁法律杂志》这一美国法学通识旗舰刊，检验其通识重要性、时效性与新颖潜力，并确定该投 Article、Essay、Feature 还是学生 Note/Comment 栏目。"
 examples_zh:
-  - 使用YLJ 选题定位处理此任务
-  - 帮我将YLJ 选题定位应用到当前项目中
+  - "帮我判断这个法律议题够不够耶鲁法律杂志的通识分量，还是更适合专业刊物"
+  - "我这篇短文适合投 Article、Essay 还是 YLJ Forum，帮我对照选题标准"
 ---
 
 # Topic Selection & Fit (ylj-topic-selection)

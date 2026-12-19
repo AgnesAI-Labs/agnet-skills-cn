@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sociological studies for this task
   - Help me apply sociological studies to my current project
-name_zh: "Sociological 研究"
-description_zh: >-
-  Sociological 研究：面向中文社会科学期刊的学术投稿与评审技能，围绕Sociological 研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究投稿定位"
+description_zh: "评估稿件是否适合投国内社会学第一刊《社会学研究》并给改写方向：覆盖社会分层、家庭、网络、城乡、劳动与治理等主题，定量用 CGSS/CFPS/CLDS 等调查、定性用田野或访谈，但核心必须是社会学问题意识和理论对话，而非经济学式政策评估。"
 examples_zh:
-  - 使用Sociological 研究处理此任务
-  - 帮我将Sociological 研究应用到当前项目中
+  - "帮我判断这篇 CFPS 实证稿适不适合投《社会学研究》"
+  - "我的稿子像经济学政策评估，怎么按《社会学研究》改成社会学问题"
 ---
 
 # 《社会学研究》投稿（sociological-studies）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pods experiments for this task
   - Help me apply pods experiments to my current project
-name_zh: "PODS 实验"
-description_zh: >-
-  PODS 实验：面向PODS的学术投稿与评审技能，围绕PODS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODS 理论分析与证据"
+description_zh: "设计或审查 ACM PODS 论文的分析证据：最坏与平均情形分析、上下界匹配、二分法完备性、复杂度假设是否成立，以及理论论文声称实用性时的少量实证验证，让严谨程度匹配每类理论主张。"
 examples_zh:
-  - 使用PODS 实验处理此任务
-  - 帮我将PODS 实验应用到当前项目中
+  - "PODS 审稿人质疑我的最优性没有下界，帮我补一份匹配下界论证"
+  - "我的复杂度结论用到的假设合理吗？按 PODS 标准检查一遍"
 ---
 
 # PODS Experiments

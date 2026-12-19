@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ylj sources and bluebook for this task
   - Help me apply ylj sources and bluebook to my current project
-name_zh: "YLJ 资料与蓝皮书"
-description_zh: >-
-  YLJ 资料与蓝皮书：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ 资料与蓝皮书提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志引证与 Bluebook"
+description_zh: "在起草《耶鲁法律杂志》稿件时构建脚注引证体系：每个法律或事实断言都配脚注并精确到页地指向真正支持的权威出处，遵循 Bluebook 与杂志自身的引证要求。"
 examples_zh:
-  - 使用YLJ 资料与蓝皮书处理此任务
-  - 帮我将YLJ 资料与蓝皮书应用到当前项目中
+  - "帮我给这篇耶鲁法律杂志稿子补脚注，每条法律断言都要 pinpoint 到具体页码"
+  - "这条法院判例的 Bluebook 格式我拿不准，帮我核对一下"
 ---
 
 # Sources & Bluebook (ylj-sources-and-bluebook)

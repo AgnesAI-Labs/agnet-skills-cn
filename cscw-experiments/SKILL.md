@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cscw experiments for this task
   - Help me apply cscw experiments to my current project
-name_zh: "CSCW 实验"
-description_zh: >-
-  CSCW 实验：面向CSCW的学术投稿与评审技能，围绕CSCW 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 实验设计"
+description_zh: "设计或审查 CSCW 论文的实证研究：访谈、民族志、痕迹与日志分析、问卷、田野部署、受控实验和混合方法。CSCW 按每种方法自身的严谨标准评判，技能帮助对照各方法补齐抽样逻辑、分析过程和真实社区伦理。"
 examples_zh:
-  - 使用CSCW 实验处理此任务
-  - 帮我将CSCW 实验应用到当前项目中
+  - "帮我审一下这篇 CSCW 访谈研究，12 个受访者的抽样和分析过程够不够严谨？"
+  - "CSCW 田野部署研究需要交代哪些社区伦理和日志分析细节？"
 ---
 
 # CSCW Empirical Work

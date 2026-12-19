@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ijoc workflow for this task
   - Help me apply ijoc workflow to my current project
-name_zh: "IJOC 工作流程"
-description_zh: >-
-  IJOC 工作流程：面向INFORMS Journal on Computing的学术投稿与评审技能，围绕IJOC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJOC 项目流程"
+description_zh: "面向 INFORMS Journal on Computing（IJOC）稿件的工作流路由，根据所处阶段指出下一步该用哪个 ijoc-* 子技能，覆盖从选题到审稿回复的全过程，不替代专门技能。"
 examples_zh:
-  - 使用IJOC 工作流程处理此任务
-  - 帮我将IJOC 工作流程应用到当前项目中
+  - "我的 IJOC 稿子实验跑完了，接下来该用哪个 ijoc 子技能？"
+  - "帮我理一下 IJOC 投稿从选题到 rebuttal 各阶段对应的子技能"
 ---
 
 # IJOC Workflow Router (ijoc-workflow)

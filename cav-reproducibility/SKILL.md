@@ -15,11 +15,10 @@ examples:
   - Use cav reproducibility for this task
   - Help me apply cav reproducibility to my current project
 name_zh: "CAV 可复现性"
-description_zh: >-
-  CAV 可复现性：面向CAV的学术投稿与评审技能，围绕CAV 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 CAV 验证论文的可复现性，固定 SV-COMP/SMT-COMP/HWMCC/VNN-COMP 等基准集版本、工具与基线版本、资源限制和硬件、随机或组合求解器种子，并为 soundness 声明提供可检查的证明见证，保证论文表格与 artifact 一致。"
 examples_zh:
-  - 使用CAV 可复现性处理此任务
-  - 帮我将CAV 可复现性应用到当前项目中
+  - "帮我整理 CAV 论文的基准版本、工具版本和证明见证以便复现"
+  - "CAV 论文表格里的数字和 artifact 对不上，怎么排查和固定环境？"
 ---
 
 # CAV Reproducibility

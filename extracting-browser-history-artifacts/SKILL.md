@@ -15,12 +15,11 @@ tags:
 examples:
   - Use extracting browser history artifacts for this task
   - Help me apply extracting browser history artifacts to my current project
-name_zh: "提取浏览器历史制品"
-description_zh: >-
-  提取浏览器历史制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "浏览器历史记录取证提取"
+description_zh: "从 Chrome、Firefox、Edge 的历史记录、Cookie、缓存、下载和书签中提取并分析网页活动证据，可使用 sqlite3、DB Browser for SQLite、Hindsight 以及 NirSoft 的 BrowsingHistoryView、ChromeCacheView、MZCacheView 等工具，适合数字取证与事件响应中重建用户上网时间线。"
 examples_zh:
-  - 使用提取浏览器历史制品处理此任务
-  - 帮我将提取浏览器历史制品应用到当前项目中
+  - "从这台主机的镜像里提取 Chrome 访问历史，整理出最近一周的下载记录"
+  - "用 Hindsight 解析 Chrome 配置目录，看看用户点过哪些钓鱼邮件里的链接"
 ---
 
 # Extracting Browser History Artifacts

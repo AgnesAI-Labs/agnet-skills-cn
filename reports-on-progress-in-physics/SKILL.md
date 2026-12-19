@@ -15,12 +15,11 @@ tags:
 examples:
   - Use reports on progress in physics for this task
   - Help me apply reports on progress in physics to my current project
-name_zh: "报告 Progress 物理"
-description_zh: >-
-  报告 Progress 物理：面向英文学术期刊的学术投稿与评审技能，围绕报告 Progress 物理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理学进展报告期刊匹配"
+description_zh: "判断物理综述稿件是否适合投 IOP 旗下的 Reports on Progress in Physics（RoPP）：该刊以特邀的权威进展综述为主，要求系统梳理一个领域的既有共识、争议焦点和前沿问题，而非发表原创结果。检查选题定位、综述深度与体例，并提示投稿复核要点。"
 examples_zh:
-  - 使用报告 Progress 物理处理此任务
-  - 帮我将报告 Progress 物理应用到当前项目中
+  - "我写的二维材料综述适不适合投 Reports on Progress in Physics？"
+  - "RoPP 主要发特邀综述，我的物理进展综述该怎么定位才不会被直接拒稿？"
 ---
 
 # Reports on Progress in Physics (reports-on-progress-in-physics)

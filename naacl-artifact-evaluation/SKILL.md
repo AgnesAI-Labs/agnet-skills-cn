@@ -15,12 +15,11 @@ tags:
 examples:
   - Use naacl artifact evaluation for this task
   - Help me apply naacl artifact evaluation to my current project
-name_zh: "NAACL 制品评估"
-description_zh: >-
-  NAACL 制品评估：面向NAACL的学术投稿与评审技能，围绕NAACL 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NAACL 产物评估"
+description_zh: "投 NAACL 前整理数据集、模型、提示词和标注材料：对照 Responsible NLP 清单的科学产物部分说明语料来源与许可，规范社区所有或原住民语言资源的处理方式，让审稿人能追踪与核验。"
 examples_zh:
-  - 使用NAACL 制品评估处理此任务
-  - 帮我将NAACL 制品评估应用到当前项目中
+  - "我的语料包含原住民语言数据，按 NAACL 要求该怎么写许可和来源说明？"
+  - "帮我把提示词和标注指南打包成 NAACL 审稿人能查验的产物材料"
 ---
 
 # NAACL Artifact Evaluation

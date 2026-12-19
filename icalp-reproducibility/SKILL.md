@@ -15,11 +15,10 @@ examples:
   - Use icalp reproducibility for this task
   - Help me apply icalp reproducibility to my current project
 name_zh: "ICALP 可复现性"
-description_zh: >-
-  ICALP 可复现性：面向ICALP的学术投稿与评审技能，围绕ICALP 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让 ICALP 理论结果可被独立核查：在附录和完整版（arXiv/ECCC/HAL）中给出自洽完整的证明，把计算步骤固定为可复现证书，并可选在 Coq/Lean/Isabelle 中形式化关键定理，因为证明可验证性就是理论会议的复现标准。"
 examples_zh:
-  - 使用ICALP 可复现性处理此任务
-  - 帮我将ICALP 可复现性应用到当前项目中
+  - "帮我把 ICALP 论文的完整证明补全到 appendix 并准备 arXiv 全版本"
+  - "我想把 ICALP 论文的核心定理在 Lean 里形式化，值得做吗、怎么对应到完整版？"
 ---
 
 # ICALP Reproducibility (proof verifiability and the full version)

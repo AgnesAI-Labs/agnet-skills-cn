@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for registry persistence mechanisms for this task
   - Help me apply hunting for registry persistence mechanisms to my current project
-name_zh: "排查注册表持久化机制"
-description_zh: >-
-  排查注册表持久化机制：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "注册表持久化机制狩猎"
+description_zh: "在 Windows 环境中狩猎基于注册表的持久化机制（MITRE T1547），包括 Run/RunOnce 键、Winlogon Shell/Userinit 篡改、Image File Execution Options（IFEO）调试器注入以及通过 CLSID 覆盖的 COM 劫持。"
 examples_zh:
-  - 使用排查注册表持久化机制处理此任务
-  - 帮我将排查注册表持久化机制应用到当前项目中
+  - "检查 Winlogon 的 Shell 和 Userinit 值以及 IFEO Debugger 键有没有被改过"
+  - "用 Sysmon 13 事件排查 HKCU 下 Run 键和 CLSID 劫持的持久化痕迹"
 ---
 
 # Hunting For Registry Persistence Mechanisms

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for command and control beaconing for this task
   - Help me apply hunting for command and control beaconing to my current project
-name_zh: "排查命令与控制信标通信"
-description_zh: >-
-  排查命令与控制信标通信：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "C2 回连心跳狩猎"
+description_zh: "结合频率分析、抖动检测和域名信誉识别网络流量中的 C2 心跳模式，定位与攻击者基础设施通信的失陷主机，数据源包括代理/防火墙日志、DNS 查询日志、Zeek conn.log 和 NetFlow。"
 examples_zh:
-  - 使用排查命令与控制信标通信处理此任务
-  - 帮我将排查命令与控制信标通信应用到当前项目中
+  - "检查 DNS 查询日志里异常周期性的域名请求，确认有没有主机在向 C2 回连"
+  - "结合威胁情报和 Zeek 连接日志，排查这台失陷主机的外联 C2 通道"
 ---
 
 # Hunting for Command and Control Beaconing

@@ -16,11 +16,10 @@ examples:
   - Use soda related work for this task
   - Help me apply soda related work to my current project
 name_zh: "SODA 相关工作"
-description_zh: >-
-  SODA 相关工作：面向SODA的学术投稿与评审技能，围绕SODA 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在算法文献中定位 SODA 论文：沿 SODA、STOC、FOCS、ESA、ICALP 及期刊追踪界限谱系，处理 arXiv 优先的行业习惯、正确引用会议版与期刊版，并遵守轻量双盲下的自引规则。"
 examples_zh:
-  - 使用SODA 相关工作处理此任务
-  - 帮我将SODA 相关工作应用到当前项目中
+  - "帮我核对 SODA 论文相关工作里各个界限的会议版和期刊版引用"
+  - "审稿人说我的算法界限对比过时了，帮我按 SODA 谱系梳理相关工作"
 ---
 
 # SODA Related Work

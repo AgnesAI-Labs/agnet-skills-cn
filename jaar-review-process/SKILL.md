@@ -16,11 +16,10 @@ examples:
   - Use jaar review process for this task
   - Help me apply jaar review process to my current project
 name_zh: "JAAR 审稿流程"
-description_zh: >-
-  JAAR 审稿流程：面向Journal of the American Academy of Religion的学术投稿与评审技能，围绕JAAR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 JAAR 的稿件评审机制：编辑先筛选题的广泛意义，再进行双盲评审，拒稿率约 90%，审稿周期长达数月，书评栏目只接受约稿；帮助作者建立合理预期并让文章在早期关卡存活，不涉及联系编辑。"
 examples_zh:
-  - 使用JAAR 审稿流程处理此任务
-  - 帮我将JAAR 审稿流程应用到当前项目中
+  - "JAAR 的审稿要多久、拒稿率多高？帮我判断投稿前还要强化什么"
+  - "我想给 JAAR 写书评，是直接投还是先联系编辑？"
 ---
 
 # Review Process (jaar-review-process)

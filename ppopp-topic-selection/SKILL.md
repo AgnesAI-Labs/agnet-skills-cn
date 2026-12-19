@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ppopp topic selection for this task
   - Help me apply ppopp topic selection to my current project
-name_zh: "PPOPP 选题定位"
-description_zh: >-
-  PPOPP 选题定位：面向PPoPP的学术投稿与评审技能，围绕PPOPP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 选题定位"
+description_zh: "判断并行或并发计算项目该投 PPoPP，还是转向 PLDI、CGO、POPL、ASPLOS、HPCA、SC、SPAA、OOPSLA，并区分 PPoPP 以并行为核心的范围与编译器、并发逻辑或微架构贡献。"
 examples_zh:
-  - 使用PPOPP 选题定位处理此任务
-  - 帮我将PPOPP 选题定位应用到当前项目中
+  - "我这个并行算法项目该投 PPoPP 还是 SPAA？"
+  - "这篇论文的贡献偏编译器优化，投 PPoPP 还是 CGO 更合适？"
 ---
 
 # PPoPP Topic Selection

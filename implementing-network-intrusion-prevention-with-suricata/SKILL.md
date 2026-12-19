@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing network intrusion prevention with suricata for this task
   - Help me apply implementing network intrusion prevention with suricata to my current project
-name_zh: "实施网络入侵 Prevention Suricata"
-description_zh: >-
-  实施网络入侵 Prevention Suricata：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Suricata 入侵防御"
+description_zh: "将 Suricata 部署为串联的入侵防御系统（IPS），涵盖 NFQueue 模式配置、自定义规则编写、Emerging Threats 规则集管理、性能调优和日志集成，用于实时阻断恶意流量。"
 examples_zh:
-  - 使用实施网络入侵 Prevention Suricata处理此任务
-  - 帮我将实施网络入侵 Prevention Suricata应用到当前项目中
+  - "把 Suricata 配成 NFQueue 串联 IPS 模式，先只告警观察一星期再加阻断"
+  - "写一条 Suricata 规则检测可疑的 DNS 隧道流量，并调优性能减少丢包"
 ---
 
 # Implementing Network Intrusion Prevention with Suricata

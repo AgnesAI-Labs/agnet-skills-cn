@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eer writing style for this task
   - Help me apply eer writing style to my current project
-name_zh: "EER 写作风格"
-description_zh: >-
-  EER 写作风格：面向European Economic Review的学术投稿与评审技能，围绕EER 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论写作规范"
+description_zh: "按 Elsevier 体例修改 European Economic Review 稿件：摘要不超过 250 词、研究亮点 3–5 条、JEL 代码与关键词、利益冲突声明，以及能抓住一般经济学读者的引言弧线和结果先行表述；不负责识别、理论或图表。"
 examples_zh:
-  - 使用EER 写作风格处理此任务
-  - 帮我将EER 写作风格应用到当前项目中
+  - "帮我把这篇 EER 论文的摘要控制在 250 词内并补上 3–5 条研究亮点"
+  - "我的 European Economic Review 引言开头太技术化，帮我改成一般读者也能抓住问题"
 ---
 
 # Writing Style (eer-writing-style)

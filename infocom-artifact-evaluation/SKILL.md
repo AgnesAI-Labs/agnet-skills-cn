@@ -15,12 +15,11 @@ tags:
 examples:
   - Use infocom artifact evaluation for this task
   - Help me apply infocom artifact evaluation to my current project
-name_zh: "Infocom 制品评估"
-description_zh: >-
-  Infocom 制品评估：面向INFOCOM的学术投稿与评审技能，围绕Infocom 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 产物评估"
+description_zh: "为 IEEE INFOCOM 的代码、模拟器和数据集打包：由于会议没有常设 artifact evaluation 轨道，重点用 DOI 归档、可复核文档和可重建配置赢得无审稿回复的审稿人信任，并说明可选 IEEE 复现徽章。"
 examples_zh:
-  - 使用Infocom 制品评估处理此任务
-  - 帮我将Infocom 制品评估应用到当前项目中
+  - "INFOCOM 没有 artifact track，我的模拟器代码和数据集该怎么打包才更有说服力？"
+  - "想给 INFOCOM 投稿附上可复现产物，DOI 归档和文档要做到什么程度？"
 ---
 
 # INFOCOM Artifact Evaluation

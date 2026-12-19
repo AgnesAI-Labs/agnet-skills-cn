@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jep proposal and symposium for this task
   - Help me apply jep proposal and symposium to my current project
-name_zh: "JEP Proposal 研讨会"
-description_zh: >-
-  JEP Proposal 研讨会：面向Journal of Economic Perspectives的学术投稿与评审技能，围绕JEP Proposal 研讨会提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济展望杂志提案与专题"
+description_zh: "《经济展望杂志》以约稿为主，动笔前应提交 2–5 页文章提案或专题研讨会策划：讲清选题为何广泛吸引人、为何此时重要、能否写出平衡可读的文章以及为何由你来写。"
 examples_zh:
-  - 使用JEP Proposal 研讨会处理此任务
-  - 帮我将JEP Proposal 研讨会应用到当前项目中
+  - "我想给 JEP 投个选题，帮我写一份 2–5 页的文章提案"
+  - "帮我把这几篇相关文章组织成一个 JEP 专题研讨会的策划方案"
 ---
 
 # Proposal & Symposium Pitch (jep-proposal-and-symposium)

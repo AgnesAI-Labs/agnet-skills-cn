@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmsc rebuttal for this task
   - Help me apply jmsc rebuttal to my current project
-name_zh: "JMSC 审稿回复"
-description_zh: >-
-  JMSC 审稿回复：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报审稿回复"
+description_zh: "撰写《管理科学学报》返修阶段的回复信：先修改正文再逐条回应，针对假设、证明漏洞、算法分析、数值设计和模型贡献等该刊典型意见给出回应，并精确指向修订后的命题、公式与附录位置。"
 examples_zh:
-  - 使用JMSC 审稿回复处理此任务
-  - 帮我将JMSC 审稿回复应用到当前项目中
+  - "收到《管理科学学报》外审意见，说我的假设太强，回复信该怎么辩护或放松重证？"
+  - "修改稿改好了，帮我写逐条回复并标出每个修订命题和附录的页码"
 ---
 
 # 外审回复 / R&R（jmsc-rebuttal）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting shadow api endpoints for this task
   - Help me apply detecting shadow api endpoints to my current project
-name_zh: "检测影子 API 端点"
-description_zh: >-
-  检测影子 API 端点：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "影子 API 端点发现"
+description_zh: "通过分析 API 网关（Kong、AWS API Gateway、Envoy）流量、扫描云配置和挖掘代码仓库中未文档化的路由，发现并清点不在 OpenAPI/Swagger 规范内的影子 API 端点，适用于评估 API 攻击面或治理已废弃接口。"
 examples_zh:
-  - 使用检测影子 API 端点处理此任务
-  - 帮我将检测影子 API 端点应用到当前项目中
+  - "对比网关流量和 Swagger 文档，找出没有登记的影子 API 接口"
+  - "扫描代码仓库和云配置，清点还在运行的测试环境或废弃版本接口"
 ---
 
 # Detecting Shadow API Endpoints

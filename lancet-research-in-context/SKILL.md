@@ -15,12 +15,11 @@ tags:
 examples:
   - Use lancet research in context for this task
   - Help me apply lancet research in context to my current project
-name_zh: "Lancet 研究 Context"
-description_zh: >-
-  Lancet 研究 Context：面向Lancet的学术投稿与评审技能，围绕Lancet 研究 Context提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀研究背景"
+description_zh: "撰写《柳叶刀》原创研究必备的 Research in context 栏目，按 Evidence before this study、Added value of this study、Implications of all the available evidence 三部分组织，并以写明数据库、检索词和日期的系统文献检索为依据。"
 examples_zh:
-  - 使用Lancet 研究 Context处理此任务
-  - 帮我将Lancet 研究 Context应用到当前项目中
+  - "帮我写柳叶刀要求的 Research in context 三栏并补上系统检索说明"
+  - "我的研究背景栏只写了结论，帮我按三部分结构和检索词重写"
 ---
 
 # Research in Context Panel (lancet-research-in-context)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jais contribution framing for this task
   - Help me apply jais contribution framing to my current project
-name_zh: "JAIS 贡献定位"
-description_zh: >-
-  JAIS 贡献定位：面向Journal of the Association for Information Systems的学术投稿与评审技能，围绕JAIS 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAIS 贡献凝练"
+description_zh: "提炼《信息系统协会会刊》（JAIS）稿件的理论贡献，明确论文为信息系统知识增加了什么，使贡献声明与所投栏目类别相符，并让多元、重理论的审稿群体一眼看懂；不负责构建理论或做分析。"
 examples_zh:
-  - 使用JAIS 贡献定位处理此任务
-  - 帮我将JAIS 贡献定位应用到当前项目中
+  - "审稿人说我的 JAIS 论文贡献不清楚，帮我把对 IS 理论的贡献提炼成明确表述"
+  - "帮我把 JAIS 论文的贡献声明和所投栏目对上，别让编辑觉得是增量研究"
 ---
 
 # Contribution Framing (jais-contribution-framing)

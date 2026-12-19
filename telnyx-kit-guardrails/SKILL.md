@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx kit guardrails for this task
   - Help me apply telnyx kit guardrails to my current project
-name_zh: "Telnyx 工具包护栏"
-description_zh: >-
-  Telnyx 工具包护栏：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 安全合规护栏"
+description_zh: "面向 Telnyx 项目的安全与合规检查：webhook 签名验证、API 密钥管理、10DLC 合规、花费控制和智能体安全规则，适合在上线生产前或审查生成代码时使用。"
 examples_zh:
-  - 使用Telnyx 工具包护栏处理此任务
-  - 帮我将Telnyx 工具包护栏应用到当前项目中
+  - "上线前帮我检查 Telnyx webhook 的 Ed25519 签名验证有没有写对"
+  - "审查这段 Telnyx 代码的 API 密钥处理和花费控制是否合规"
 ---
 
 # Telnyx Guardrails

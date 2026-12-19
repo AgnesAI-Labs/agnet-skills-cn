@@ -16,12 +16,11 @@ tags:
 examples:
   - Use annual review of environment and resources for this task
   - Help me apply annual review of environment and resources to my current project
-name_zh: "Annual 评审环境 Resources"
-description_zh: >-
-  Annual 评审环境 Resources：面向农业与环境期刊的学术投稿与评审技能，围绕Annual 评审环境 Resources提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境与资源年评匹配"
+description_zh: "环境与资源领域的综述是否适合投 Annual Review of Environment and Resources (AREAR)？该刊以邀稿综述为主，综合气候、能源、水、土地、生物多样性、生态系统与污染等议题，技能涵盖结构预期与桌拒判断。"
 examples_zh:
-  - 使用Annual 评审环境 Resources处理此任务
-  - 帮我将Annual 评审环境 Resources应用到当前项目中
+  - "我想为气候适应领域写综述，AREAR 的邀稿流程和结构要求是什么"
+  - "帮我按 AREAR 的标准评估这份能源政策综述提案的权威性"
 ---
 
 # Annual Review of Environment and Resources (annual-review-of-environment-and-resources)

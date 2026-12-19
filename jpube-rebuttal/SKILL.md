@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpube rebuttal for this task
   - Help me apply jpube rebuttal to my current project
-name_zh: "JPUBE 审稿回复"
-description_zh: >-
-  JPUBE 审稿回复：面向Journal of Public Economics的学术投稿与评审技能，围绕JPUBE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共经济学杂志审稿回复"
+description_zh: "收到 JPubE 修改或拒稿决定后制定应对策略：在单盲专家评审下梳理主编信中的约束性意见，把相互冲突的审稿要求排优先级并撰写回复信，也可评估是否使用唯一一次申诉。不重做分析。"
 examples_zh:
-  - 使用JPUBE 审稿回复处理此任务
-  - 帮我将JPUBE 审稿回复应用到当前项目中
+  - "JPubE 给了 major revision，两位审稿人要求冲突，帮我排优先级并写回复信"
+  - "编辑信里哪些意见是必须照办的？帮我拆解并起草逐条答复"
 ---
 
 # Rebuttal & Revision (jpube-rebuttal)

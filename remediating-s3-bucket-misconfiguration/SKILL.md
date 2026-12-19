@@ -15,12 +15,11 @@ tags:
 examples:
   - Use remediating s3 bucket misconfiguration for this task
   - Help me apply remediating s3 bucket misconfiguration to my current project
-name_zh: "修复 S3 Bucket 错误配置"
-description_zh: >-
-  修复 S3 Bucket 错误配置：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "S3 存储桶配置错误修复"
+description_zh: "修复导致敏感数据暴露的 Amazon S3 配置问题：启用 Block Public Access、审计桶策略与 ACL、强制加密、配置访问日志，并用 AWS Config 和 Lambda 实现自动化修复。"
 examples_zh:
-  - 使用修复 S3 Bucket 错误配置处理此任务
-  - 帮我将修复 S3 Bucket 错误配置应用到当前项目中
+  - "Security Hub 报了几个公开可读的 S3 桶，帮我一步步关掉公开访问并检查桶策略"
+  - "帮我写个 AWS Config 规则加 Lambda，自动修复新建的未加密 S3 桶"
 ---
 
 # Remediating S3 Bucket Misconfiguration

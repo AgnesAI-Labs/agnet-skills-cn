@@ -14,12 +14,11 @@ tags:
 examples:
   - Use oopsla supplementary for this task
   - Help me apply oopsla supplementary to my current project
-name_zh: "Oopsla 补充材料"
-description_zh: >-
-  Oopsla 补充材料：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 补充材料"
+description_zh: "决定 OOPSLA 投稿在 23 页正文之外附带什么：附录、完整证明或机器化、扩展表格与匿名代码，确保整个材料包保持双盲、与 PDF 一致，并分清审稿人有义务读的内容与可留待修改阶段吸收的内容。核心原则是审稿人只读正文也能在四种结果间作出判断。"
 examples_zh:
-  - 使用Oopsla 补充材料处理此任务
-  - 帮我将Oopsla 补充材料应用到当前项目中
+  - "我的完整证明和扩展表该放在 OOPSLA 正文还是附录里？"
+  - "帮我整理 OOPSLA 的附录和匿名代码，确保不会破坏双盲又和正文一致"
 ---
 
 # OOPSLA Supplementary Material

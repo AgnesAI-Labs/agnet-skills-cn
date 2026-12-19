@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of management en for this task
   - Help me apply journal of management en to my current project
-name_zh: "管理学期刊 EN"
-description_zh: >-
-  管理学期刊 EN：面向英文社会科学期刊的学术投稿与评审技能，围绕管理学期刊 EN提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JOM 管理学期刊匹配"
+description_zh: "评估组织行为、人力资源管理、战略、创业与组织理论等广义管理稿件是否适合 SAGE 出版的 Journal of Management（JOM），该刊看重清晰理论贡献与严谨识别，也收高影响力元分析与综述，并给出投稿前检查建议。"
 examples_zh:
-  - 使用管理学期刊 EN处理此任务
-  - 帮我将管理学期刊 EN应用到当前项目中
+  - "这篇组织行为实证稿适合投 Journal of Management 吗？"
+  - "投 JOM 前检查理论贡献是否足够清晰、跨子领域可传播"
 ---
 
 # Journal of Management (journal-of-management-en)

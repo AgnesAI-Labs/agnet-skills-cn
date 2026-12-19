@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmf data analysis for this task
   - Help me apply jmf data analysis to my current project
-name_zh: "JMF 数据分析"
-description_zh: >-
-  JMF 数据分析：面向Journal of Marriage and Family的学术投稿与评审技能，围绕JMF 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "婚姻与家庭杂志数据分析"
+description_zh: "梳理《婚姻与家庭杂志》（JMF）稿件的结果分析执行与报告规范，应对复杂抽样权重、面板流失、缺失值以及伴侣和家庭成员的非独立性，给出稳健性、选择检验与异质性分析，经得起方法学见长的双盲审稿人检验，不编造结果。"
 examples_zh:
-  - 使用JMF 数据分析处理此任务
-  - 帮我将JMF 数据分析应用到当前项目中
+  - "审稿人问夫妻双方数据不独立会不会影响标准误，JMF 稿子里该怎么补稳健性检验"
+  - "我的追踪数据缺失严重，按《婚姻与家庭杂志》的标准该怎么报告和做选择检验？"
 ---
 
 # Data Analysis (jmf-data-analysis)

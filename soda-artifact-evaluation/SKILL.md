@@ -15,12 +15,11 @@ tags:
 examples:
   - Use soda artifact evaluation for this task
   - Help me apply soda artifact evaluation to my current project
-name_zh: "SODA 制品评估"
-description_zh: >-
-  SODA 制品评估：面向SODA的学术投稿与评审技能，围绕SODA 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SODA 产物评估"
+description_zh: "说明代码、计算或数据如何附着于 SODA 论文：SODA 本身不设产物评审轨道，需要区分计算机辅助证明证据与实现配套，并判断何时应把产物送往同址的 ALENEX 正式产物评审。"
 examples_zh:
-  - 使用SODA 制品评估处理此任务
-  - 帮我将SODA 制品评估应用到当前项目中
+  - "我的 SODA 论文有验证程序，该放 appendix 还是投 ALENEX 的 artifact 评审"
+  - "帮我判断这个计算实验结果在 SODA 论文里算不算可提交的产物证据"
 ---
 
 # SODA Artifact Evaluation

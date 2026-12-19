@@ -14,12 +14,11 @@ tags:
 examples:
   - Use colm experiments for this task
   - Help me apply colm experiments to my current project
-name_zh: "COLM 实验"
-description_zh: >-
-  COLM 实验：面向COLM的学术投稿与评审技能，围绕COLM 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLM 实验设计"
+description_zh: "为 COLM 论文设计或审计实验：做评估数据污染分析、在匹配提示词和算力下的公平基线、固定模型版本和解码参数、报告多次运行与样本的不确定性、覆盖不同规模并诚实报告 API 模型比较。"
 examples_zh:
-  - 使用COLM 实验处理此任务
-  - 帮我将COLM 实验应用到当前项目中
+  - "帮我按 COLM 标准检查实验部分的数据污染声明、基线公平性和模型版本固定"
+  - "审稿人说我的 API 基线不公平，帮我设计匹配提示词和算力的对照实验"
 ---
 
 # COLM Experiments

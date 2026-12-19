@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing endpoint dlp controls for this task
   - Help me apply implementing endpoint dlp controls to my current project
-name_zh: "实施端点 DLP 控制"
-description_zh: >-
-  实施端点 DLP 控制：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "终端 DLP 控制"
+description_zh: "在终端上部署数据防泄漏控制，检测并阻止敏感数据经由邮件、USB、云盘上传和打印外泄，涵盖 DLP 客户端部署、内容检查策略配置以及 Microsoft Purview 终端 DLP 集成。"
 examples_zh:
-  - 使用实施端点 DLP 控制处理此任务
-  - 帮我将实施端点 DLP 控制应用到当前项目中
+  - "在终端上配 DLP 规则，阻止把含客户手机号的 Excel 拷到 U 盘里"
+  - "怎么部署终端 DLP 客户端并检查员工打印和云盘上传的敏感文件？"
 ---
 # Implementing Endpoint DLP Controls
 

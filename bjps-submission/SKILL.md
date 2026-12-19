@@ -14,12 +14,11 @@ tags:
 examples:
   - Use bjps submission for this task
   - Help me apply bjps submission to my current project
-name_zh: "BJPS 投稿"
-description_zh: >-
-  BJPS 投稿：面向British Journal of Political Science的学术投稿与评审技能，围绕BJPS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "BJPS 投稿检查"
+description_zh: "投稿 British Journal of Political Science 前的最终核对，涵盖 Research Article、Letter、Comment 的格式选择、双盲匿名化、字数与摘要上限、Cambridge Harvard 作者-年份体例、ORCID 与声明。"
 examples_zh:
-  - 使用BJPS 投稿处理此任务
-  - 帮我将BJPS 投稿应用到当前项目中
+  - "明天投 BJPS，帮我检查匿名化和格式是否符合 Research Article 要求"
+  - "BJPS 的参考文献体例和摘要字数上限是什么？"
 ---
 
 # Submission Preflight (bjps-submission)

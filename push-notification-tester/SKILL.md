@@ -15,12 +15,11 @@ tags:
 examples:
   - Use push notification tester for this task
   - Help me apply push notification tester to my current project
-name_zh: "PUSH Notification Tester 接口"
-description_zh: >-
-  PUSH Notification Tester 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC 推送测试"
+description_zh: "向 iOS（APNs）和 Android（FCM）设备发送测试 VoIP 推送通知，用于调试 Telnyx WebRTC 应用的推送投递、验证证书或 Firebase 凭据配置，以及确认设备能否正确收到 VoIP 推送。"
 examples_zh:
-  - 使用PUSH Notification Tester 接口处理此任务
-  - 帮我将PUSH Notification Tester 接口应用到当前项目中
+  - "用测试脚本给这台 iPhone 发一条 APNs VoIP 推送，验证证书配置是否正确"
+  - "Android 设备收不到 Telnyx 来电推送，用 FCM 脚本测一下投递"
 ---
 
 # Push Notification Tester

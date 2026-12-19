@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mksc topic selection for this task
   - Help me apply mksc topic selection to my current project
-name_zh: "MKSC 选题定位"
-description_zh: >-
-  MKSC 选题定位：面向Marketing Science的学术投稿与评审技能，围绕MKSC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销科学选题定位"
+description_zh: "判断营销现象是否既能提出重要营销问题、又能写成正式模型（结构计量或博弈论分析模型），并决定它该投 Marketing Science 还是 JCR、JMR、Management Science；选题需同时通过实质重要性与可建模性两道门槛。"
 examples_zh:
-  - 使用MKSC 选题定位处理此任务
-  - 帮我将MKSC 选题定位应用到当前项目中
+  - "我有一个关于平台补贴的营销现象，按 Marketing Science 的标准它够不够重要、能不能建模？"
+  - "这篇只做了回归相关性的营销稿投 Marketing Science 还是 JMR 更合适？"
 ---
 
 # Topic Selection & Venue Fit (mksc-topic-selection)

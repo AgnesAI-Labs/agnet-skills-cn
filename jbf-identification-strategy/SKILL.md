@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbf identification strategy for this task
   - Help me apply jbf identification strategy to my current project
-name_zh: "JBF 识别策略"
-description_zh: >-
-  JBF 识别策略：面向Journal of Banking and Finance的学术投稿与评审技能，围绕JBF 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《银行与金融杂志》识别策略"
+description_zh: "压力测试《银行与金融杂志》（JBF）论文的实证识别策略，覆盖银行面板、政策冲击、事件研究、工具变量、交错 DID 与动态面板，并判断审稿人会追问哪些稳健性和证伪检验。"
 examples_zh:
-  - 使用JBF 识别策略处理此任务
-  - 帮我将JBF 识别策略应用到当前项目中
+  - "我的 JBF 银行面板结果可能被质疑内生性，帮我设计识别策略和检验"
+  - "帮我为这篇 JBF 政策冲击研究补上交错 DID 的稳健性和证伪检验"
 ---
 
 # Identification Strategy (jbf-identification-strategy)

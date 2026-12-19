@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing graphql depth limit attack for this task
   - Help me apply performing graphql depth limit attack to my current project
-name_zh: "执行 GraphQL DEPTH LIMIT 攻击"
-description_zh: >-
-  执行 GraphQL DEPTH LIMIT 攻击：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GraphQL 深度限制攻击"
+description_zh: "构造深度嵌套的递归 GraphQL 查询来测试 API 是否缺少查询深度限制，通过利用循环引用关系耗尽服务器 CPU、内存和数据库连接，识别拒绝服务风险。"
 examples_zh:
-  - 使用执行 GraphQL DEPTH LIMIT 攻击处理此任务
-  - 帮我将执行 GraphQL DEPTH LIMIT 攻击应用到当前项目中
+  - "帮我构造一个深度嵌套的 GraphQL 查询，测试这个 API 有没有深度限制"
+  - "评估这个 GraphQL 接口面对循环引用查询时的 DoS 风险"
 ---
 
 # Performing GraphQL Depth Limit Attack

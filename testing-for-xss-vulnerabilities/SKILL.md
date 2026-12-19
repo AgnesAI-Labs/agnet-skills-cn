@@ -14,12 +14,11 @@ tags:
 examples:
   - Use testing for xss vulnerabilities for this task
   - Help me apply testing for xss vulnerabilities to my current project
-name_zh: "测试 XSS 漏洞"
-description_zh: >-
-  测试 XSS 漏洞：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "跨站脚本漏洞测试"
+description_zh: "按 OWASP WSTG 测试 Web 应用的反射型、存储型和 DOM 型跨站脚本：用 Burp Suite 扩展和浏览器工具注入 JavaScript 载荷、绕过过滤与 CSP，演示会话劫持和用户冒充的影响。"
 examples_zh:
-  - 使用测试 XSS 漏洞处理此任务
-  - 帮我将测试 XSS 漏洞应用到当前项目中
+  - "按 OWASP WSTG 测试这个 SPA 应用的 DOM 型 XSS"
+  - "这个评论区的输出过滤能绕过吗？帮我测试存储型 XSS 并演示影响"
 ---
 # Testing for XSS Vulnerabilities
 

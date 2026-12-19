@@ -16,12 +16,11 @@ tags:
 examples:
   - Use configuring zscaler private access for ztna for this task
   - Help me apply configuring zscaler private access for ztna to my current project
-name_zh: "配置 Zscaler Private 访问 ZTNA"
-description_zh: >-
-  配置 Zscaler Private 访问 ZTNA：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Zscaler Private Access 零信任"
+description_zh: "配置 Zscaler Private Access（ZPA）替代传统 VPN，部署 App Connector、定义应用网段、配置基于身份和设备态势的访问策略，并与 Okta、Entra ID 等 IdP 集成。"
 examples_zh:
-  - 使用配置 Zscaler Private 访问 ZTNA处理此任务
-  - 帮我将配置 Zscaler Private 访问 ZTNA应用到当前项目中
+  - "帮我把内网应用迁到 Zscaler ZPA，部署 App Connector 并配置基于用户组的访问策略"
+  - "用 ZPA 替换现有 VPN，让远程员工只能看到自己有权访问的内部应用"
 ---
 
 # Configuring Zscaler Private Access for ZTNA

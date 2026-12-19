@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cjc artifact evaluation for this task
   - Help me apply cjc artifact evaluation to my current project
-name_zh: "CJC 制品评估"
-description_zh: >-
-  CJC 制品评估：面向Chinese Journal of Computers的学术投稿与评审技能，围绕CJC 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机学报代码与数据可用性"
+description_zh: "说明《计算机学报》目前没有独立的制品评审徽章制度，并指导作者在投稿长文时自愿、规范地提供可复现代码、数据和实验脚本，在正文声明可用性、托管到 Zenodo 或带 tag 的仓库并给出访问方式。"
 examples_zh:
-  - 使用CJC 制品评估处理此任务
-  - 帮我将CJC 制品评估应用到当前项目中
+  - "投计算机学报想附上代码和数据，帮我整理可复现制品清单和稳定托管方式"
+  - "帮我写稿件里的代码与数据可用性声明，并检查实验脚本和表图是否一一对应"
 ---
 
 # 《计算机学报》代码与数据可用性

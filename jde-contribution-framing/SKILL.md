@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jde contribution framing for this task
   - Help me apply jde contribution framing to my current project
-name_zh: "JDE 贡献定位"
-description_zh: >-
-  JDE 贡献定位：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JDE 贡献凝练"
+description_zh: "提炼 Journal of Development Economics 稿件的发展经济学启示，让编辑和审稿人能用一句话复述这项研究对贫困、增长或政策意味着什么，而不是只读到一个发展中国家的结果。"
 examples_zh:
-  - 使用JDE 贡献定位处理此任务
-  - 帮我将JDE 贡献定位应用到当前项目中
+  - "我的结果只讲了系数，帮我按 Journal of Development Economics 的标准提炼一句发展经济学启示"
+  - "审稿人说这读起来像某个发展中国家的个案，帮我重写 JDE 论文的贡献陈述"
 ---
 
 # Contribution Framing (jde-contribution-framing)

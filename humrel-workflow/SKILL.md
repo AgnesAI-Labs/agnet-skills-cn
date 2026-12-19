@@ -14,12 +14,11 @@ tags:
 examples:
   - Use humrel workflow for this task
   - Help me apply humrel workflow to my current project
-name_zh: "Humrel 工作流程"
-description_zh: >-
-  Humrel 工作流程：面向Human Relations的学术投稿与评审技能，围绕Humrel 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Human Relations 项目流程"
+description_zh: "Human Relations 投稿流程的路由器：告诉你当前阶段该用哪个 humrel- 子技能，并从选题、理论、方法、分析、图表、写作、投稿到审稿回复排好顺序；不替代各专项技能。"
 examples_zh:
-  - 使用Humrel 工作流程处理此任务
-  - 帮我将Humrel 工作流程应用到当前项目中
+  - "我刚开始准备投 Human Relations，现在这个阶段该用哪个子技能？"
+  - "Human Relations 稿件写完要投了，接下来按流程该调用哪些 humrel 技能？"
 ---
 
 # Human Relations Workflow Router (humrel-workflow)

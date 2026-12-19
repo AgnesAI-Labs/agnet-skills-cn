@@ -14,12 +14,11 @@ tags:
 examples:
   - Use psci submission for this task
   - Help me apply psci submission to my current project
-name_zh: "PSCI 投稿"
-description_zh: >-
-  PSCI 投稿：面向Psychological Science的学术投稿与评审技能，围绕PSCI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学投稿检查"
+description_zh: "通过 Manuscript Central 投递《心理科学》（Psychological Science）前的最后预检：字数格式合规（引言、讨论、脚注、致谢和附录合计不超过 2000 词）、150 词结构式摘要、APA 第 7 版格式、匿名化、研究透明声明以及带 DOI 的开放数据和材料。只做核查，不起草内容。"
 examples_zh:
-  - 使用PSCI 投稿处理此任务
-  - 帮我将PSCI 投稿应用到当前项目中
+  - "明天要在 Manuscript Central 提交 Psychological Science 稿件，帮我检查字数格式和摘要"
+  - "帮我核对这篇《心理科学》投稿的匿名化、研究透明声明和数据 DOI 是否齐全"
 ---
 
 # Submission Preflight (psci-submission)

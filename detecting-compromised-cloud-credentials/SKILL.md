@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting compromised cloud credentials for this task
   - Help me apply detecting compromised cloud credentials to my current project
-name_zh: "检测 Compromised 云凭据"
-description_zh: >-
-  检测 Compromised 云凭据：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云凭据泄露检测"
+description_zh: "结合 GuardDuty、Microsoft Defender for Identity 和 Google SCC 事件威胁检测，通过异常 API 行为、不可能旅行和撞库指标识别 AWS、Azure、GCP 上被泄露的云凭据，适用于排查异地 API 调用告警或划定泄露范围。"
 examples_zh:
-  - 使用检测 Compromised 云凭据处理此任务
-  - 帮我将检测 Compromised 云凭据应用到当前项目中
+  - "收到一条云端凭据可能泄露的告警，帮我分析异常 API 调用范围"
+  - "检查 GuardDuty 和 Defender 里是否有从陌生地点使用云凭据的记录"
 ---
 
 # Detecting Compromised Cloud Credentials

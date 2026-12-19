@@ -19,12 +19,11 @@ tags:
 examples:
   - Use ieee conference on virtual reality and 3d user interfaces for this task
   - Help me apply ieee conference on virtual reality and 3d user interfaces to my current project
-name_zh: "IEEE 会议虚拟现实 3d 用户 Interfaces"
-description_zh: >-
-  IEEE 会议虚拟现实 3d 用户 Interfaces：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 会议虚拟现实 3d 用户 Interfaces提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VR 投稿适配"
+description_zh: "评估虚拟现实论文与 IEEE 虚拟现实与 3D 用户界面会议（IEEE VR）的契合度，覆盖 VR 系统、3D 交互、沉浸式分析、感知、触觉与用户研究，检查技术新意是否与实测的沉浸体验挂钩。"
 examples_zh:
-  - 使用IEEE 会议虚拟现实 3d 用户 Interfaces处理此任务
-  - 帮我将IEEE 会议虚拟现实 3d 用户 Interfaces应用到当前项目中
+  - "我的 VR 触觉交互研究投 IEEE VR 合适吗？"
+  - "按 IEEE VR 的标准检查我的用户研究部分够不够有说服力"
 ---
 
 # IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)

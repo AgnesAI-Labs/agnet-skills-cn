@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sensys reproducibility for this task
   - Help me apply sensys reproducibility to my current project
-name_zh: "Sensys 可复现性"
-description_zh: >-
-  Sensys 可复现性：面向SenSys的学术投稿与评审技能，围绕Sensys 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 可复现性"
+description_zh: "趁测试床仍在运行，记录 SenSys 结果的能耗测量方法、硬件与固件来源、传感真值协议和部署条件，并提前判断哪些轨迹与固件可以合法安全地公开。"
 examples_zh:
-  - 使用Sensys 可复现性处理此任务
-  - 帮我将Sensys 可复现性应用到当前项目中
+  - "测试床还开着，帮我记录 SenSys 能耗测量方法和硬件固件来源"
+  - "这篇 SenSys 论文哪些轨迹和固件可以公开？帮我判断并写进复现材料"
 ---
 
 # SenSys Reproducibility

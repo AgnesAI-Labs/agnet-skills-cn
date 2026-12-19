@@ -15,12 +15,11 @@ tags:
 examples:
   - Use revedres tables figures for this task
   - Help me apply revedres tables figures to my current project
-name_zh: "Revedres 表格与图表"
-description_zh: >-
-  Revedres 表格与图表：面向Review of Educational Research的学术投稿与评审技能，围绕Revedres 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RER 教育研究评论图表制作"
+description_zh: "为《教育研究评论》（RER）综述和元分析设计能承载综合结论的图表：PRISMA 流程图、森林图与漏斗图，以及研究特征表和证据分级表。"
 examples_zh:
-  - 使用Revedres 表格与图表处理此任务
-  - 帮我将Revedres 表格与图表应用到当前项目中
+  - "帮我给 RER 元分析设计一张森林图和 PRISMA 流程图"
+  - "我的综述表格只是罗列研究，怎么改成能横向比较的图表？"
 ---
 
 # Tables & Figures (revedres-tables-figures)

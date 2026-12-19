@@ -14,12 +14,11 @@ tags:
 examples:
   - Use recsys writing style for this task
   - Help me apply recsys writing style to my current project
-name_zh: "Recsys 写作风格"
-description_zh: >-
-  Recsys 写作风格：面向RecSys的学术投稿与评审技能，围绕Recsys 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 写作规范"
+description_zh: "修改 ACM RecSys 论文的写法：第一页就突出推荐问题与贡献，如实交代离线和在线评估的边界，说明基线在等预算下调优、评估无泄漏，在 ACM 双栏 8 页内压缩行文，保持双盲措辞，并把结论严格限定在排序证据能支持的范围内，避免排行榜式夸大。"
 examples_zh:
-  - 使用Recsys 写作风格处理此任务
-  - 帮我将Recsys 写作风格应用到当前项目中
+  - "帮我把 RecSys 论文第一页改成推荐优先，并去掉 leaderboard 式措辞"
+  - "审稿人说我的离在线评估讲得不诚实，帮我改写评估部分和结论表述"
 ---
 
 # RecSys Writing Style

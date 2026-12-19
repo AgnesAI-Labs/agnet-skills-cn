@@ -14,12 +14,11 @@ tags:
 examples:
   - Use chi reproducibility for this task
   - Help me apply chi reproducibility to my current project
-name_zh: "CHI 可复现性"
-description_zh: >-
-  CHI 可复现性：面向CHI的学术投稿与评审技能，围绕CHI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 可复现性"
+description_zh: "提升 ACM CHI 论文的研究透明度：整理实验协议、研究工具、编码手册、分析脚本、预注册和受人类被试隐私限制的数据可用性，让方法经得起 ADR-Method 筛选并便于他人复用。"
 examples_zh:
-  - 使用CHI 可复现性处理此任务
-  - 帮我将CHI 可复现性应用到当前项目中
+  - "CHI 论文的定性编码没有存档，怎么整理编码手册和分析脚本提高透明度？"
+  - "受人类被试隐私限制，CHI 的数据可用性该怎么写？"
 ---
 
 # CHI Reproducibility

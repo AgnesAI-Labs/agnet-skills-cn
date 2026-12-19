@@ -16,12 +16,11 @@ tags:
 examples:
   - Use coercing authentication with coercer petitpotam for this task
   - Help me apply coercing authentication with coercer petitpotam to my current project
-name_zh: "Coercing 认证 Coercer Petitpotam"
-description_zh: >-
-  Coercing 认证 Coercer Petitpotam：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Coercer 与 PetitPotam 认证强制"
+description_zh: "利用 PetitPotam（MS-EFSR）和 Coercer（MS-RPRN、MS-DFSNM、MS-FSRVP、MS-EVEN 等）强制域控发起机器账号认证，并把 NTLM 中继到 AD CS Web 注册（ESC8）、LDAP 或 SMB，用于授权测试与检测验证。"
 examples_zh:
-  - 使用Coercing 认证 Coercer Petitpotam处理此任务
-  - 帮我将Coercing 认证 Coercer Petitpotam应用到当前项目中
+  - "在授权演练里用 Coercer 的 scan 模式找出可被强制认证的域控并中继到 AD CS 拿证书"
+  - "验证我们域里 PetitPotam 和 Coercer 的认证强制是否已被签名和 EPA 加固阻断"
 ---
 # Coercing Authentication with Coercer and PetitPotam
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nbr measurement for this task
   - Help me apply nbr measurement to my current project
-name_zh: "NBR Measurement 技能"
-description_zh: >-
-  NBR Measurement 技能：面向Nankai Business Review的学术投稿与评审技能，围绕NBR Measurement 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论测量规范"
+description_zh: "检查《南开管理评论》问卷研究的测量质量：Cronbach's α 与组合信度、AVE 收敛效度、Fornell-Larcker 或 HTMT 区分效度、Harman 单因子与标记变量等共同方法偏差诊断，以及量表翻译回译和预测试流程。"
 examples_zh:
-  - 使用NBR Measurement 技能处理此任务
-  - 帮我将NBR Measurement 技能应用到当前项目中
+  - "我的量表照搬国外没做回译和预测试，按《南开管理评论》要求该补什么？"
+  - "同行质疑我的区分效度只报了 AVE，帮我补 Fornell-Larcker 和 HTMT"
 ---
 
 # 测量规范（nbr-measurement）

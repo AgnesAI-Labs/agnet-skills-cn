@@ -16,11 +16,10 @@ examples:
   - Use iccv topic selection for this task
   - Help me apply iccv topic selection to my current project
 name_zh: "ICCV 选题定位"
-description_zh: >-
-  ICCV 选题定位：面向ICCV的学术投稿与评审技能，围绕ICCV 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断计算机视觉项目是否应投往两年一届的 ICCV：权衡奇数年周期与等待成本、从 Marr Prize 谱系看 ICCV 的偏好、以约 24% 录用率评估真实胜算，并决定何时保留成果改投 CVPR、ECCV、WACV 或期刊而非硬赶三月截止。"
 examples_zh:
-  - 使用ICCV 选题定位处理此任务
-  - 帮我将ICCV 选题定位应用到当前项目中
+  - "我的视觉项目现在还不成熟，是该赶 ICCV 还是等明年的 CVPR？"
+  - "我的工作偏应用和基准分析，适合投 ICCV 吗？"
 ---
 
 # ICCV Topic Selection

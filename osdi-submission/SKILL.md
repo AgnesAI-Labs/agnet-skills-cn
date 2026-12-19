@@ -14,12 +14,11 @@ tags:
 examples:
   - Use osdi submission for this task
   - Help me apply osdi submission to my current project
-name_zh: "OSDI 投稿"
-description_zh: >-
-  OSDI 投稿：面向OSDI的学术投稿与评审技能，围绕OSDI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OSDI 投稿检查"
+description_zh: "在 HotCRP 上传前审计 OSDI 投稿：核对 2026 年 12 月 1 日注册与 8 日全文截稿、12 页且无附录的 PDF、可选独立补充文件、机构级双盲与改名系统要求、赛道选择、作者八篇上限和 AI 与重复投稿规则。"
 examples_zh:
-  - 使用OSDI 投稿处理此任务
-  - 帮我将OSDI 投稿应用到当前项目中
+  - "12 月 8 日要交 OSDI 全文，帮我按 CFP 检查页数、匿名和系统改名"
+  - "帮我在 HotCRP 提交前核对 OSDI 的作者名额、赛道和补充文件设置"
 ---
 
 # OSDI Submission

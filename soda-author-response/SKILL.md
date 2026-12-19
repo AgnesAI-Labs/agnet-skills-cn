@@ -15,12 +15,11 @@ tags:
 examples:
   - Use soda author response for this task
   - Help me apply soda author response to my current project
-name_zh: "SODA 作者回复"
-description_zh: >-
-  SODA 作者回复：面向SODA的学术投稿与评审技能，围绕SODA 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SODA 作者答复"
+description_zh: "在 SODA 评审公布后约三天的短窗口内起草审稿回复：区分审稿人误读与真实缺口，用定理定位的简短措辞在 HotCRP 内作答，并遵守轻量双盲规则。"
 examples_zh:
-  - 使用SODA 作者回复处理此任务
-  - 帮我将SODA 作者回复应用到当前项目中
+  - "SODA 审稿意见刚出，帮我在三天答复期内写一份简洁 rebuttal"
+  - "审稿人误解了我的定理条件，帮我写定理导向的 SODA 答复"
 ---
 
 # SODA Author Response

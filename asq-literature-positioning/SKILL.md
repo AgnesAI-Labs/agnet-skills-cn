@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asq literature positioning for this task
   - Help me apply asq literature positioning to my current project
-name_zh: "ASQ 文献定位"
-description_zh: >-
-  ASQ 文献定位：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊文献定位"
+description_zh: "把 Administrative Science Quarterly 稿件放进组织理论的具体学术对话中，识别 2–4 条相关争论并说明其既有假设与本稿推进的缺口，避免文献部分沦为注释清单。"
 examples_zh:
-  - 使用ASQ 文献定位处理此任务
-  - 帮我将ASQ 文献定位应用到当前项目中
+  - "帮我重写 ASQ 引言，让文献部分真正进入组织理论的争论"
+  - "审稿人说我没有参与相关对话，文献定位该怎么调整？"
 ---
 
 # Literature Positioning (asq-literature-positioning)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use focs submission for this task
   - Help me apply focs submission to my current project
-name_zh: "FOCS 投稿"
-description_zh: >-
-  FOCS 投稿：面向FOCS的学术投稿与评审技能，围绕FOCS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FOCS 投稿检查"
+description_zh: "FOCS 上传前的最终审计：四月的 HotCRP 截止时间、摘要参考文献加前十页必读规则、11 磅单栏格式底线、PDF 安全限制、双盲检查和 SIGACT 发表政策合规。"
 examples_zh:
-  - 使用FOCS 投稿处理此任务
-  - 帮我将FOCS 投稿应用到当前项目中
+  - "帮我按 FOCS 2026 的 CFP 检查投稿 PDF 的格式和双盲要求"
+  - "FOCS 截止前要确认哪些 HotCRP 上传细则和篇幅规定？"
 ---
 
 # FOCS Submission

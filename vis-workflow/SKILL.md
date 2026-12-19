@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vis workflow for this task
   - Help me apply vis workflow to my current project
-name_zh: "VIS 工作流程"
-description_zh: >-
-  VIS 工作流程：面向VIS的学术投稿与评审技能，围绕VIS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 项目流程"
+description_zh: "为 IEEE VIS 投稿编排项目时间线：从领域匹配、摘要与全文截稿、两阶段评审、有条件录用第二轮、IEEE TVCG 最终版、图形可复现印章到现场报告，按可视化论文倒排缓冲，并如实处理年度周期和第二轮修订窗口。"
 examples_zh:
-  - 使用VIS 工作流程处理此任务
-  - 帮我将VIS 工作流程应用到当前项目中
+  - "帮我从 IEEE VIS 摘要截稿倒排到开会的完整时间线"
+  - "VIS 很可能给 conditional accept，项目计划里该怎么预留第二轮修订时间？"
 ---
 
 # VIS Workflow

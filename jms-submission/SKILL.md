@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jms submission for this task
   - Help me apply jms submission to my current project
-name_zh: "JMS 投稿"
-description_zh: >-
-  JMS 投稿：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志投稿检查"
+description_zh: "在通过 Wiley ScholarOne 提交《管理研究杂志》（JMS）稿件前做预检：双盲匿名、Harvard 引用格式、计入上限的字数、文章类型选择以及独立的匿名标题页。"
 examples_zh:
-  - 使用JMS 投稿处理此任务
-  - 帮我将JMS 投稿应用到当前项目中
+  - "明天投 JMS，帮我检查双盲匿名、Harvard 引用和匿名标题页"
+  - "JMS 的字数限制包括哪些部分，摘要和参考文献算不算在内？"
 ---
 
 # Submission Preflight (jms-submission)

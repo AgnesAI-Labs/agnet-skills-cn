@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aerj theory and framework for this task
   - Help me apply aerj theory and framework to my current project
-name_zh: "AERJ 理论框架"
-description_zh: >-
-  AERJ 理论框架：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 理论框架提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志理论框架"
+description_zh: "为《美国教育研究杂志》（AERJ）构建概念或理论框架：说明理论来源，用框架框定研究问题、指导设计与分析，并把结果提升为对教育研究的理解，避免稿件被批缺乏理论。"
 examples_zh:
-  - 使用AERJ 理论框架处理此任务
-  - 帮我将AERJ 理论框架应用到当前项目中
+  - "审稿人说我的 AERJ 稿件没有理论，帮我搭一个学习理论框架并写清楚它怎么指导设计"
+  - "怎么把研究构念和测量或编码对应到一个明确的概念框架上？"
 ---
 
 # Theory & Conceptual Framework (aerj-theory-and-framework)

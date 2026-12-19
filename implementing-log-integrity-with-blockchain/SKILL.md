@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing log integrity with blockchain for this task
   - Help me apply implementing log integrity with blockchain to my current project
-name_zh: "实施日志完整性区块链"
-description_zh: >-
-  实施日志完整性区块链：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "哈希链日志完整性"
+description_zh: "用 SHA-256 哈希链构建只追加的日志完整性链，每条记录包含前一条的哈希，篡改任意条目都会让后续哈希失效；支持 syslog、JSON 和纯文本日志导入、链校验、精确定位被改条目，并可将检查点锚定到外部时间戳服务。"
 examples_zh:
-  - 使用实施日志完整性区块链处理此任务
-  - 帮我将实施日志完整性区块链应用到当前项目中
+  - "给我们的审计日志加哈希链，能精确定位是哪一条被篡改过"
+  - "帮我实现日志链校验，并把每日检查点锚定到外部时间戳服务"
 ---
 
 

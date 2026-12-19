@@ -14,12 +14,11 @@ tags:
 examples:
   - Use performing kerberoasting attack for this task
   - Help me apply performing kerberoasting attack to my current project
-name_zh: "执行 Kerberoasting 攻击"
-description_zh: >-
-  执行 Kerberoasting 攻击：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kerberoasting 攻击"
+description_zh: "枚举 Active Directory 中注册了 SPN 的服务账号，请求其 Kerberos TGS 票据并离线破解 NTLM 加密的票据哈希，评估服务账号弱密码带来的权限提升风险。"
 examples_zh:
-  - 使用执行 Kerberoasting 攻击处理此任务
-  - 帮我将执行 Kerberoasting 攻击应用到当前项目中
+  - "在域内用 Impacket 的 GetUserSPNs 枚举 SPN 账号并导出可破解的 TGS 票据"
+  - "红队演练中做一次 Kerberoasting，并列出破解出的弱口令服务账号"
 ---
 # Performing Kerberoasting Attack
 

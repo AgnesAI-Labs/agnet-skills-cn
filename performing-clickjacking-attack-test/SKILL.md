@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing clickjacking attack test for this task
   - Help me apply performing clickjacking attack test to my current project
-name_zh: "执行 Clickjacking 攻击测试"
-description_zh: >-
-  执行 Clickjacking 攻击测试：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "点击劫持攻击测试"
+description_zh: "在授权安全评估中测试 Web 应用的点击劫持漏洞，检查 X-Frame-Options 和 CSP frame-ancestors 的框架嵌入控制是否有效，并构造透明覆盖图层 PoC 验证敏感操作能否被诱导点击。"
 examples_zh:
-  - 使用执行 Clickjacking 攻击测试处理此任务
-  - 帮我将执行 Clickjacking 攻击测试应用到当前项目中
+  - "检查我们后台页面有没有配置 X-Frame-Options 和 CSP frame-ancestors 防护"
+  - "构造一个点击劫持 PoC 页面，测试转账按钮能否被诱骗点击"
 ---
 
 # Performing Clickjacking Attack Test

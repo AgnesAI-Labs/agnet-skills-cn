@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeja identification for this task
   - Help me apply aeja identification to my current project
-name_zh: "AEJA 识别"
-description_zh: >-
-  AEJA 识别：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学因果识别"
+description_zh: "当因果识别成为 AEJ: Applied 稿件瓶颈时，压力测试从数据到因果估计的映射：覆盖 RCT、双重差分与事件研究、断点回归、工具变量和 shift-share，要求设计显式、可辩护且可证伪。"
 examples_zh:
-  - 使用AEJA 识别处理此任务
-  - 帮我将AEJA 识别应用到当前项目中
+  - "我的交错 DID 用了 TWFE，怎么回应异质性处理偏误的质疑？"
+  - "审稿人说我的工具变量排他性只是断言，帮我补强识别论证"
 ---
 
 # Identification Strategy (aeja-identification)

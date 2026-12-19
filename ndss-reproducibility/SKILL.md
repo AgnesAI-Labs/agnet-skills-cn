@@ -15,11 +15,10 @@ examples:
   - Use ndss reproducibility for this task
   - Help me apply ndss reproducibility to my current project
 name_zh: "NDSS 可复现性"
-description_zh: >-
-  NDSS 可复现性：面向NDSS的学术投稿与评审技能，围绕NDSS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让 NDSS 论文的结果可重建、可复跑：冻结扫描人群与目标软件版本、快照网络观测、固定测试床和工具链、清除轨迹中的身份信息，并在伦理或厂商禁运限制发布时如实撰写可得性声明。"
 examples_zh:
-  - 使用NDSS 可复现性处理此任务
-  - 帮我将NDSS 可复现性应用到当前项目中
+  - "我扫描的互联网主机列表下个月就变了，NDSS 要求怎么冻结和记录？"
+  - "厂商不让公开数据，按 NDSS 的可复现性要求可得性声明该怎么写？"
 ---
 
 # NDSS Reproducibility

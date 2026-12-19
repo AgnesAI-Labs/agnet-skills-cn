@@ -14,12 +14,11 @@ tags:
 examples:
   - Use qje rebuttal for this task
   - Help me apply qje rebuttal to my current project
-name_zh: "QJE 审稿回复"
-description_zh: >-
-  QJE 审稿回复：面向Quarterly Journal of Economics的学术投稿与评审技能，围绕QJE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QJE 经济学季刊审稿回复"
+description_zh: "收到《经济学季刊》（QJE）的 R&R 或拒稿重投决定信后，规划修改并起草审稿回复信：依据责任编辑信件的优先级拆解审稿意见，组织逐条回应和修改清单。侧重应对策略与信件结构，需要重跑分析时请转用相关 qje-* 技能。"
 examples_zh:
-  - 使用QJE 审稿回复处理此任务
-  - 帮我将QJE 审稿回复应用到当前项目中
+  - "QJE 给了 R&R，帮我按编辑信件的优先级拆解意见并起草回复策略"
+  - "这两份 QJE 审稿意见互相冲突，我该怎么取舍并写回复信？"
 ---
 
 # Rebuttal & Revision (qje-rebuttal)

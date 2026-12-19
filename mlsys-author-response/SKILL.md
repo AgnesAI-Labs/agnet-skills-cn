@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mlsys author response for this task
   - Help me apply mlsys author response to my current project
-name_zh: "MLSYS 作者回复"
-description_zh: >-
-  MLSYS 作者回复：面向MLSys的学术投稿与评审技能，围绕MLSYS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 审稿回复"
+description_zh: "在 MLSys 极短的 OpenReview 回复窗口内起草作者答复：优先回应系统审稿人对工作负载代表性、基线调优和缺少测量的质疑，判断几天内能否补跑新实验，保持匿名并聚焦决策。"
 examples_zh:
-  - 使用MLSYS 作者回复处理此任务
-  - 帮我将MLSYS 作者回复应用到当前项目中
+  - "MLSys 审稿意见出来了，只有四天时间，帮我列出最该回应和补跑的实验"
+  - "系统审稿人质疑基线没调好，帮我起草一段简短匿名、有说服力的 MLSys author response"
 ---
 
 # MLSys Author Response

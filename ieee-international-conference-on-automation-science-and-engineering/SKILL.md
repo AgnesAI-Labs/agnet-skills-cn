@@ -18,12 +18,11 @@ tags:
 examples:
   - Use ieee international conference on automation science and engineering for this task
   - Help me apply ieee international conference on automation science and engineering to my current project
-name_zh: "IEEE 国际会议自动化科学工程"
-description_zh: >-
-  IEEE 国际会议自动化科学工程：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际会议自动化科学工程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE CASE 投稿适配"
+description_zh: "判断自动化论文是否契合 IEEE 自动化科学与工程国际会议（CASE），领域包括制造、物流、赛博物理系统、调度与工业机器人，要求算法设计结合运营或制造场景的实证证据。"
 examples_zh:
-  - 使用IEEE 国际会议自动化科学工程处理此任务
-  - 帮我将IEEE 国际会议自动化科学工程应用到当前项目中
+  - "我的车间调度论文投 IEEE CASE 合适还是投 ICRA？"
+  - "按 CASE 的要求看看这篇工业机器人论文的证据够不够落地"
 ---
 
 # IEEE International Conference on Automation Science and Engineering (CASE)

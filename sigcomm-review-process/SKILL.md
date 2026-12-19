@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigcomm review process for this task
   - Help me apply sigcomm review process to my current project
-name_zh: "Sigcomm 审稿流程"
-description_zh: >-
-  Sigcomm 审稿流程：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 审稿流程"
+description_zh: "解释 ACM SIGCOMM 的双盲 HotCRP 评审、2027年协作评审与单一共识意见、无回复和一次修改流程、会议录用配 shepherd、CCR 录用、拒绝三种决定以及相互审稿人要求。"
 examples_zh:
-  - 使用Sigcomm 审稿流程处理此任务
-  - 帮我将Sigcomm 审稿流程应用到当前项目中
+  - "SIGCOMM 2027 的协作评审没有 rebuttal 是怎么回事？"
+  - "帮我理解 SIGCOMM 的会议录用、CCR 录用和拒绝三种结果"
 ---
 
 # SIGCOMM Review Process

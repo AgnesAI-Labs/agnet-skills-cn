@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecj literature positioning for this task
   - Help me apply ecj literature positioning to my current project
-name_zh: "ECJ 文献定位"
-description_zh: >-
-  ECJ 文献定位：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志文献定位"
+description_zh: "为 The Economic Journal 稿件撰写或修复引言与文献综述：面向广泛经济学读者用作者-年份引用清楚定位贡献，梳理引言叙事弧线，让非本领域读者也能看出论文对话的是哪一支文献。"
 examples_zh:
-  - 使用ECJ 文献定位处理此任务
-  - 帮我将ECJ 文献定位应用到当前项目中
+  - "我的 EJ 论文引言像文献清单，帮我重写成能说清经济学贡献和定位的叙事"
+  - "这篇稿子投 The Economic Journal，帮我检查引言和文献综述对广泛读者的可读性"
 ---
 
 # Literature Positioning & Introduction (ecj-literature-positioning)

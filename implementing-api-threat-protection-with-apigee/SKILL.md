@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing api threat protection with apigee for this task
   - Help me apply implementing api threat protection with apigee to my current project
-name_zh: "实施 API 威胁防护 Apigee"
-description_zh: >-
-  实施 API 威胁防护 Apigee：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Apigee API 威胁防护"
+description_zh: "使用 Google Apigee 反向代理策略实施 API 威胁防护，包括 JSON/XML 威胁防护、OAuth 2.0 强制校验、SpikeArrest 限流、正则威胁检测以及用于识别恶意客户端的 Advanced API Security。"
 examples_zh:
-  - 使用实施 API 威胁防护 Apigee处理此任务
-  - 帮我将实施 API 威胁防护 Apigee应用到当前项目中
+  - "在 Apigee 代理里加上 JSONThreatProtection 和 OAuthV2 策略，挡住异常嵌套的请求体"
+  - "用 Apigee 的 SpikeArrest 和正则威胁检测策略抵御 OWASP API Top 10 攻击"
 ---
 
 # Implementing API Threat Protection with Apigee

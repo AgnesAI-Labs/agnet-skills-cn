@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jos author response for this task
   - Help me apply jos author response to my current project
-name_zh: "JOS 作者回复"
-description_zh: >-
-  JOS 作者回复：面向Journal of Software的学术投稿与评审技能，围绕JOS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报审稿答复与修回"
+description_zh: "收到《软件学报》外审意见后撰写修回说明和修改稿件：按「必须改/可讨论/礼貌不改」分级逐条答复，标注修改位置，取舍补做实验，保持多轮修回一致，并把握与责任编委和主编终审衔接的中文表达分寸。"
 examples_zh:
-  - 使用JOS 作者回复处理此任务
-  - 帮我将JOS 作者回复应用到当前项目中
+  - "《软件学报》给我修改后再审，帮我按必须改和可讨论分级写逐条修回说明"
+  - "第二轮修回意见和第一轮冲突了，帮我保持前后一致地答复并标注稿件修改处"
 ---
 
 # 《软件学报》审稿意见答复与修回 (Journal of Software Author Response)

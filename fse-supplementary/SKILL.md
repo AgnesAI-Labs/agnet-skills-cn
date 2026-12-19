@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fse supplementary for this task
   - Help me apply fse supplementary to my current project
-name_zh: "FSE 补充材料"
-description_zh: >-
-  FSE 补充材料：面向FSE的学术投稿与评审技能，围绕FSE 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 补充材料"
+description_zh: "划分 ESEC/FSE 论文正文与匿名 artifact、附录的内容边界：决定成败的证据必须留在受评审页数内，附录与制品只起支撑作用，并规划实证论文正文与代码包的拆分。"
 examples_zh:
-  - 使用FSE 补充材料处理此任务
-  - 帮我将FSE 补充材料应用到当前项目中
+  - "FSE 论文里的附加结果该放正文还是 artifact，怎么判断？"
+  - "帮我按仅凭正文页数即可判断的原则整理 FSE 的补充材料"
 ---
 
 # FSE Supplementary

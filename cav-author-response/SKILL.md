@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cav author response for this task
   - Help me apply cav author response to my current project
-name_zh: "CAV 作者回复"
-description_zh: >-
-  CAV 作者回复：面向CAV的学术投稿与评审技能，围绕CAV 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CAV 作者答复"
+description_zh: "为通过 CAV 两阶段评审初筛的论文起草审稿回复，用可核验的证据回应 soundness/证明、基准公平性和新颖性增量等质疑，并对 Regular Paper 保持双盲。"
 examples_zh:
-  - 使用CAV 作者回复处理此任务
-  - 帮我将CAV 作者回复应用到当前项目中
+  - "CAV 进入 rebuttal 阶段，审稿人质疑证明的 soundness，帮我起草回复"
+  - "帮我回应 CAV 审稿人对基准公平性和 novelty delta 的质疑"
 ---
 
 # CAV Author Response

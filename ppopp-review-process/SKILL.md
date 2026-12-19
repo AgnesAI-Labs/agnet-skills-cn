@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ppopp review process for this task
   - Help me apply ppopp review process to my current project
-name_zh: "PPOPP 审稿流程"
-description_zh: >-
-  PPOPP 审稿流程：面向PPoPP的学术投稿与评审技能，围绕PPOPP 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 审稿流程"
+description_zh: "解释 PPoPP 投稿的评审方式：双盲评审、程序委员会加外部扩展评审委员会、TPMS 审稿人匹配、安排好的作者答复审稿回复、录用或拒绝决定以及未录用论文自动转海报的机制，并对照 PLDI 和 CGO 的差异。"
 examples_zh:
-  - 使用PPOPP 审稿流程处理此任务
-  - 帮我将PPOPP 审稿流程应用到当前项目中
+  - "PPoPP 的评审流程是怎样的，被拒后能转 poster 吗？"
+  - "PPoPP 和 PLDI 的 rebuttal 机制有什么不同？"
 ---
 
 # PPoPP Review Process

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mw rebuttal for this task
   - Help me apply mw rebuttal to my current project
-name_zh: "MW 审稿回复"
-description_zh: >-
-  MW 审稿回复：面向Journal of Management World的学术投稿与评审技能，围绕MW 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界审稿回复"
+description_zh: "处理《管理世界》退修时，先改正文再写导览式逐条回复信：覆盖主编、编委和多位审稿人的每条意见，标注修订位置，在识别、机制、政策三条线上实质补强，并控制不接受意见的比例。"
 examples_zh:
-  - 使用MW 审稿回复处理此任务
-  - 帮我将MW 审稿回复应用到当前项目中
+  - "收到《管理世界》的退修通知，三位审稿专家意见有冲突，帮我理一份逐条回复信"
+  - "《管理世界》返修要在正文哪里改、回复信怎么标修订位置？帮我排一下"
 ---
 
 # 修改回复（mw-rebuttal）

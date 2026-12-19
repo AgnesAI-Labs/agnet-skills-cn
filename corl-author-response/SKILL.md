@@ -15,12 +15,11 @@ tags:
 examples:
   - Use corl author response for this task
   - Help me apply corl author response to my current project
-name_zh: "CORL 作者回复"
-description_zh: >-
-  CORL 作者回复：面向CoRL的学术投稿与评审技能，围绕CORL 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 作者答复"
+description_zh: "起草 CoRL rebuttal——审稿意见公布后数日内提交的单页 PDF，面向审稿人、领域主席和随后讨论窗口，涵盖按首轮门槛做分诊、一页版面取舍、紧凑呈现新数字以及录用后公开讨论的措辞。"
 examples_zh:
-  - 使用CORL 作者回复处理此任务
-  - 帮我将CORL 作者回复应用到当前项目中
+  - "CoRL 审稿意见出来了，帮我规划一页 PDF rebuttal 的内容取舍"
+  - "帮我把新补的实验结果压缩进 CoRL 的一页 rebuttal 模板"
 ---
 
 # CoRL Author Response

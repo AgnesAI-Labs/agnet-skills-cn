@@ -14,12 +14,11 @@ tags:
 examples:
   - Use automating ioc enrichment for this task
   - Help me apply automating ioc enrichment to my current project
-name_zh: "自动化 IOC 富化"
-description_zh: >-
-  自动化 IOC 富化：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "IOC 情报富化自动化"
+description_zh: "用 SOAR 平台（Cortex XSOAR、Splunk SOAR、TheHive）或 Python 管线自动为原始 IOC 富化多源威胁情报上下文，把 VirusTotal、Shodan、MISP 结果标准化输出并接入 SIEM 告警，减少分析师分诊时间。"
 examples_zh:
-  - 使用自动化 IOC 富化处理此任务
-  - 帮我将自动化 IOC 富化应用到当前项目中
+  - "写个 Python 管线把钓鱼邮件提交的 IOC 自动查 VirusTotal、Shodan 和 MISP 并回填告警"
+  - "在 XSOAR 里配个 playbook，告警触发时自动富化 IOC 上下文再派给分析员"
 ---
 # Automating IOC Enrichment
 

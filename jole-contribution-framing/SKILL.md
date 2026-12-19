@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jole contribution framing for this task
   - Help me apply jole contribution framing to my current project
-name_zh: "JOLE 贡献定位"
-description_zh: >-
-  JOLE 贡献定位：面向Journal of Labor Economics的学术投稿与评审技能，围绕JOLE 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "劳动经济学杂志贡献凝练"
+description_zh: "为《劳动经济学杂志》（JOLE）稿件提炼面向劳动经济学通识读者的边际贡献与「劳动启示」，说清为什么本领域以外的劳动经济学家也应该关心，用于引言和投稿信的一段贡献陈述。"
 examples_zh:
-  - 使用JOLE 贡献定位处理此任务
-  - 帮我将JOLE 贡献定位应用到当前项目中
+  - "审稿人说我只能报出一个回归系数，帮我把这篇 JOLE 论文的贡献写成清楚的劳动经济学启示"
+  - "帮我把这个劳动经济学选题的贡献从过窄的政策结论提升到 JOLE 读者能理解的层面"
 ---
 
 # Contribution Framing (jole-contribution-framing)

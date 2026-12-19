@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychrev review process for this task
   - Help me apply psychrev review process to my current project
-name_zh: "Psychrev 审稿流程"
-description_zh: >-
-  Psychrev 审稿流程：面向Psychological Review的学术投稿与评审技能，围绕Psychrev 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学评论审稿流程"
+description_zh: "预期《心理学评论》（Psychological Review）如何评审稿件：默认公开署名评审（作者可申请匿名），不同决定类型，全文与理论短文的区分，以及理论刊审稿人真正会追问什么。帮助理解流程与决策含义，不代写回复文档，也不做投稿预检。"
 examples_zh:
-  - 使用Psychrev 审稿流程处理此任务
-  - 帮我将Psychrev 审稿流程应用到当前项目中
+  - "投稿前帮我了解 Psychological Review 的评审方式，以及理论文章审稿人一般会挑什么毛病"
+  - "我收到《心理学评论》的决定信，帮我解读这属于哪种决定、下一步怎么办"
 ---
 
 # Understanding the Review Process (psychrev-review-process)

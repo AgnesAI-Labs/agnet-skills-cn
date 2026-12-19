@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing mobile api authentication for this task
   - Help me apply testing mobile api authentication to my current project
-name_zh: "测试移动 API 认证"
-description_zh: >-
-  测试移动 API 认证：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "移动应用 API 认证测试"
+description_zh: "测试移动应用后端 API 的认证与授权机制，识别认证失效、令牌管理不当、会话固定、权限提升和 IDOR 漏洞，覆盖 JWT、OAuth 流程以及 BOLA 场景，适用于移动 API 渗透测试。"
 examples_zh:
-  - 使用测试移动 API 认证处理此任务
-  - 帮我将测试移动 API 认证应用到当前项目中
+  - "抓取这个 App 的流量，测试它的登录接口和令牌刷新机制有没有问题"
+  - "检查移动端 OAuth 流程的 PKCE 和 redirect 校验，以及接口的 IDOR"
 ---
 # Testing Mobile API Authentication
 

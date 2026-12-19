@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing api rate limiting bypass for this task
   - Help me apply performing api rate limiting bypass to my current project
-name_zh: "执行 API 速率限制绕过"
-description_zh: >-
-  执行 API 速率限制绕过：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 速率限制绕过测试"
+description_zh: "用 Python requests/aiohttp 和 Burp Suite Turbo Intruder 测试 API 限流能否被绕过：伪造 X-Forwarded-For 等请求头、更换 IP 或 HTTP 方法和版本，对应 OWASP API4:2023 资源消耗限制缺失。"
 examples_zh:
-  - 使用执行 API 速率限制绕过处理此任务
-  - 帮我将执行 API 速率限制绕过应用到当前项目中
+  - "测试我们登录接口的 API 限流能不能通过伪造 X-Forwarded-For 绕过"
+  - "评估不同 API 版本和 HTTP 方法上的速率限制是否一致生效"
 ---
 # Performing API Rate Limiting Bypass
 

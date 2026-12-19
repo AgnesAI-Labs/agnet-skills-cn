@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jonc artifact evaluation for this task
   - Help me apply jonc artifact evaluation to my current project
-name_zh: "JONC 制品评估"
-description_zh: >-
-  JONC 制品评估：面向Journal on Communications的学术投稿与评审技能，围绕JONC 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报代码与数据可用性"
+description_zh: "处理《通信学报》稿件代码与数据可用性时，先澄清该刊目前没有独立于正文评审的正式制品徽章制度，再指导如何通过开放代码、数据、复现包、规范声明和匿名仓库提升实验可信度，适用于物理层、网络、安全与信号处理方向。"
 examples_zh:
-  - 使用JONC 制品评估处理此任务
-  - 帮我将JONC 制品评估应用到当前项目中
+  - "《通信学报》有没有 artifact 徽章？我想准备代码和数据材料该做到什么程度"
+  - "帮我为投《通信学报》的通信实验整理公开代码、数据可用性声明和匿名仓库"
 ---
 
 # 《通信学报》代码与数据可用性

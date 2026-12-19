@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acr topic selection for this task
   - Help me apply acr topic selection to my current project
-name_zh: "ACR 选题定位"
-description_zh: >-
-  ACR 选题定位：面向Accounting Research的学术投稿与评审技能，围绕ACR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究选题定位"
+description_zh: "把泛泛的「X 影响 Y」实证想法打磨成《会计研究》意义上的会计学贡献：从新准则与新现象、修正既有会计认识、打通信息生产链条和中国制度特征四类来源选题，避免蹭热点却落点不在会计。"
 examples_zh:
-  - 使用ACR 选题定位处理此任务
-  - 帮我将ACR 选题定位应用到当前项目中
+  - "我有个数字化转型的数据集，怎么把它改成有会计学贡献的选题？"
+  - "ESG 这个热点题怎么落到《会计研究》对口的信息披露问题上？"
 ---
 
 # 选题与会计学贡献（acr-topic-selection）

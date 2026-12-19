@@ -15,12 +15,11 @@ tags:
 examples:
   - Use apsr review process for this task
   - Help me apply apsr review process to my current project
-name_zh: "APSR 审稿流程"
-description_zh: >-
-  APSR 审稿流程：面向American Political Science Review的学术投稿与评审技能，围绕APSR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学评论审稿流程"
+description_zh: "解释《美国政治学评论》如何评审稿件：双匿名评审、约三分之二稿件在初审阶段被拒的桌面筛查（范围、伦理、实质）、拒稿/录用/修回等决定类别、编辑裁量以及注册报告通道，帮助投稿前预判失败点。"
 examples_zh:
-  - 使用APSR 审稿流程处理此任务
-  - 帮我将APSR 审稿流程应用到当前项目中
+  - "投 APSR 前想了解它的 desk rejection 有哪些硬性理由，我该重点检查什么？"
+  - "APSR 的 Registered Reports 通道是怎么回事，适合我的研究吗？"
 ---
 
 # Review Process (apsr-review-process)

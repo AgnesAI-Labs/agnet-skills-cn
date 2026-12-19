@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing file carving with foremost for this task
   - Help me apply performing file carving with foremost to my current project
-name_zh: "执行文件 Carving Foremost"
-description_zh: >-
-  执行文件 Carving Foremost：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Foremost 文件雕刻恢复"
+description_zh: "利用 Foremost 基于文件头尾签名的雕刻方式，从原始磁盘镜像和未分配空间中恢复已删除或碎片化的文档、图片与压缩包，不依赖文件系统状态，适合取证中的证据提取。"
 examples_zh:
-  - 使用执行文件 Carving Foremost处理此任务
-  - 帮我将执行文件 Carving Foremost应用到当前项目中
+  - "这块被格式化的硬盘做了 dd 镜像，用 Foremost 把能恢复的文档和图片捞出来"
+  - "从这块 raw 镜像的未分配空间里按文件类型雕刻恢复已删除文件"
 ---
 
 # Performing File Carving with Foremost

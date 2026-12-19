@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cps submission for this task
   - Help me apply cps submission to my current project
-name_zh: "CPS 投稿"
-description_zh: >-
-  CPS 投稿：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究投稿检查"
+description_zh: "为 CPS 准备 SAGE Track (ScholarOne) 投稿包：匿名化、字数、摘要、ORCID、标题页与数据可用性声明，在点击提交前对照 SAGE 作者须知做最终预检。"
 examples_zh:
-  - 使用CPS 投稿处理此任务
-  - 帮我将CPS 投稿应用到当前项目中
+  - "帮我按 CPS 的 SAGE Track 要求检查匿名稿和标题页"
+  - "明天投 CPS，帮我逐项做投稿前预检"
 ---
 
 # Submission Preflight (cps-submission)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ngeo workflow for this task
   - Help me apply ngeo workflow to my current project
-name_zh: "NGEO 工作流程"
-description_zh: >-
-  NGEO 工作流程：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》项目流程"
+description_zh: "Nature Geoscience 稿件各阶段的路由器：根据当前进度判断下一步该用哪个 ngeo 子技能，并给出从选刊范围匹配到审稿回复的整体顺序。技能在稿件写到一半、想改投更合适的期刊，或不确定该先处理结果框定还是方法时提供流程指引。"
 examples_zh:
-  - 使用NGEO 工作流程处理此任务
-  - 帮我将NGEO 工作流程应用到当前项目中
+  - "我的 Nature Geoscience 稿子刚完成分析，整个流程下一步该做什么？"
+  - "帮我排一下投 Nature Geoscience 从范围匹配到返修的完整步骤"
 ---
 
 # Nature Geoscience Workflow (ngeo-workflow)

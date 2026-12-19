@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice media javascript for this task
   - Help me apply telnyx voice media javascript to my current project
-name_zh: "Telnyx 语音媒体 JavaScript"
-description_zh: >-
-  Telnyx 语音媒体 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音媒体播放（JavaScript）"
+description_zh: "JavaScript 通过 Telnyx SDK 控制语音媒体：播放预录音频、使用文本转语音、录制通话，适合构建 IVR 或自动播报应用。"
 examples_zh:
-  - 使用Telnyx 语音媒体 JavaScript处理此任务
-  - 帮我将Telnyx 语音媒体 JavaScript应用到当前项目中
+  - "用 JavaScript 在 IVR 中播放音频和录音"
+  - "Node.js 里怎么调用 Telnyx 文本转语音播报"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

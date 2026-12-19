@@ -14,12 +14,11 @@ tags:
 examples:
   - Use additive manufacturing for this task
   - Help me apply additive manufacturing to my current project
-name_zh: "Additive 制造"
-description_zh: >-
-  Additive 制造：面向工程与技术期刊的学术投稿与评审技能，围绕Additive 制造提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "增材制造期刊匹配"
+description_zh: "判断增材制造科学稿件是否适合 Additive Manufacturing 期刊：关注新工艺与工艺物理、工艺—组织—性能关系、AM 专用材料、面向增材的设计、原位监测与认证，并区分于冶金或精密加工类期刊。"
 examples_zh:
-  - 使用Additive 制造处理此任务
-  - 帮我将Additive 制造应用到当前项目中
+  - "我这篇打印参数优化的稿子适合 Additive Manufacturing 还是冶金期刊？"
+  - "Additive Manufacturing 看重哪些 AM 特有的实验严谨性？"
 ---
 
 # Additive Manufacturing (additive-manufacturing)

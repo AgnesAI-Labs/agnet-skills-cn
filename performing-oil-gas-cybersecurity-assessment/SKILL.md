@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing oil gas cybersecurity assessment for this task
   - Help me apply performing oil gas cybersecurity assessment to my current project
-name_zh: "执行石油天然气 Cybersecurity 评估"
-description_zh: >-
-  执行石油天然气 Cybersecurity 评估：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "石油天然气行业网络安全评估"
+description_zh: "面向油气上游、中游、下游业务的网络安全评估，覆盖管道 SCADA、炼厂 DCS、安全仪表系统和远程井口 RTU，对照 API 1164、TSA 管道安全指令与 IEC 62443 检查合规性。"
 examples_zh:
-  - 使用执行石油天然气 Cybersecurity 评估处理此任务
-  - 帮我将执行石油天然气 Cybersecurity 评估应用到当前项目中
+  - "帮我们对这个炼厂和管道 SCADA 做一次网络安全评估，对照 API 1164 和 TSA 指令"
+  - "评估远程井口 RTU 和卫星通信的安全风险，准备监管审计"
 ---
 
 # Performing Oil & Gas Cybersecurity Assessment

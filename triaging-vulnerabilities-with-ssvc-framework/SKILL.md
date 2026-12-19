@@ -16,12 +16,11 @@ tags:
 examples:
   - Use triaging vulnerabilities with ssvc framework for this task
   - Help me apply triaging vulnerabilities with ssvc framework to my current project
-name_zh: "分诊漏洞 SSVC 框架"
-description_zh: >-
-  分诊漏洞 SSVC 框架：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SSVC 漏洞分诊与优先级排序"
+description_zh: "用 CISA 的利益相关方特定漏洞分类（SSVC）决策树评估漏洞：结合 CISA KEV 和 FIRST EPSS 判断利用状态，再按技术影响、可自动化程度和任务影响输出 Track、Track*、Attend 或 Act 处置结论。"
 examples_zh:
-  - 使用分诊漏洞 SSVC 框架处理此任务
-  - 帮我将分诊漏洞 SSVC 框架应用到当前项目中
+  - "别只看 CVSS 了，用 SSVC 决策树给这批扫描结果输出 Track/Attend/Act 结论"
+  - "结合 KEV 和 EPSS 数据，用 SSVC 帮我排出下周要修的漏洞清单"
 ---
 
 # Triaging Vulnerabilities with SSVC Framework

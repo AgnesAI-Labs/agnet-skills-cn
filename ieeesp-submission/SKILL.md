@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ieeesp submission for this task
   - Help me apply ieeesp submission to my current project
-name_zh: "Ieeesp 投稿"
-description_zh: >-
-  Ieeesp 投稿：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 投稿检查"
+description_zh: "在论文进入 IEEE S&P HotCRP 前做最终核查：带 ORCID 匹配的注册冻结、13 页正文加 5 页参考文献附录的 compsoc 格式、匿名、Ethics Considerations 字段、SoK 勾选项、利益冲突声明及该会议特有的直接拒稿触发条件。"
 examples_zh:
-  - 使用Ieeesp 投稿处理此任务
-  - 帮我将Ieeesp 投稿应用到当前项目中
+  - "明天要提交 IEEE S&P 了，帮我检查注册信息、ORCID 和 13 页格式"
+  - "帮我核对这篇 SoK 论文该勾选的选项和伦理声明"
 ---
 
 # IEEE S&P Submission

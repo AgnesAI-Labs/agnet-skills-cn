@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jibs theory development for this task
   - Help me apply jibs theory development to my current project
-name_zh: "JIBS 理论发展"
-description_zh: >-
-  JIBS 理论发展：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际商务研究杂志理论构建"
+description_zh: "为 JIBS 稿件建立跨国层次的理论机制：把国家或文化设为分析层次，说明从宏观条件到企业或个体过程的跨层次逻辑、边界条件及明确的国际商务理论贡献。"
 examples_zh:
-  - 使用JIBS 理论发展处理此任务
-  - 帮我将JIBS 理论发展应用到当前项目中
+  - "我的假设只是 A 和 B 相关，帮我补上 JIBS 要求的跨层次国际商务机制"
+  - "审稿人说理论贡献不清晰，帮我重写国家文化层面的边界条件和假设推导"
 ---
 
 # Cross-Level IB Theory Development (jibs-theory-development)

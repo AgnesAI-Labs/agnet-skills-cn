@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amanthro literature positioning for this task
   - Help me apply amanthro literature positioning to my current project
-name_zh: "Amanthro 文献定位"
-description_zh: >-
-  Amanthro 文献定位：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家文献定位"
+description_zh: "将 AA 稿件置于文献脉络中，呈现为跨四领域（社会文化、考古、生物、语言人类学）的贡献，回应各领域读者期待的对话并实践该刊看重的引用政治，去美国与英语世界中心化。"
 examples_zh:
-  - 使用Amanthro 文献定位处理此任务
-  - 帮我将Amanthro 文献定位应用到当前项目中
+  - "我的语言人类学论文怎么定位才能让考古和生物人类学读者也看出价值"
+  - "帮我检查这篇 AA 稿件的引用是否只集中在英美经典、缺少边缘群体研究"
 ---
 
 # Literature Positioning (amanthro-literature-positioning)

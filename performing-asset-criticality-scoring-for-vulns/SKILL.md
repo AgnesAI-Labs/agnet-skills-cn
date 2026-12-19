@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing asset criticality scoring for vulns for this task
   - Help me apply performing asset criticality scoring for vulns to my current project
-name_zh: "执行资产 Criticality Scoring VULNS"
-description_zh: >-
-  执行资产 Criticality Scoring VULNS：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "漏洞优先级资产重要性评分"
+description_zh: "构建多因子资产重要性评分模型，综合数据敏感性、业务功能依赖、合规范围、网络暴露和可恢复性给出 1-5 级关键性分层，用来加权漏洞修复优先级并调整 SLA 时限、对齐 CMDB 资产数据。"
 examples_zh:
-  - 使用执行资产 Criticality Scoring VULNS处理此任务
-  - 帮我将执行资产 Criticality Scoring VULNS应用到当前项目中
+  - "帮我建立一个 1-5 级的资产重要性评分模型，用于调整漏洞修复优先级"
+  - "结合 CMDB 资产数据按业务影响给漏洞扫描结果重新排序"
 ---
 # Performing Asset Criticality Scoring for Vulns
 

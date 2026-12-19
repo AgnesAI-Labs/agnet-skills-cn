@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building incident response playbook for this task
   - Help me apply building incident response playbook to my current project
-name_zh: "构建事件响应手册"
-description_zh: >-
-  构建事件响应手册：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "事件响应剧本设计"
+description_zh: "依据 NIST SP 800-61r3 和 SANS PICERL 设计结构化的事件响应剧本，包含分类型处置步骤、决策树、升级标准、RACI 矩阵，并可与 Cortex XSOAR、Splunk SOAR 等 SOAR 平台集成。"
 examples_zh:
-  - 使用构建事件响应手册处理此任务
-  - 帮我将构建事件响应手册应用到当前项目中
+  - "帮我给勒索软件事件写一份完整的应急响应剧本，包含决策树和升级条件"
+  - "按 NIST 800-61r3 评估现有事件响应剧本的缺口，并补上 RACI 分工"
 ---
 
 # Building Incident Response Playbooks

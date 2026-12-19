@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jde tables figures for this task
   - Help me apply jde tables figures to my current project
-name_zh: "JDE 表格与图表"
-description_zh: >-
-  JDE 表格与图表：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JDE 图表制作"
+description_zh: "为 Journal of Development Economics 稿件设计主展示图：用图为主呈现处理效应、异质性和发展情境下的事件研究，并配上自足的表注；估算本身另由数据分析技能负责。"
 examples_zh:
-  - 使用JDE 表格与图表处理此任务
-  - 帮我将JDE 表格与图表应用到当前项目中
+  - "帮我把九列的回归表改造成 Journal of Development Economics 偏好的处理效应图和异质性图"
+  - "JDE 稿件的事件研究预趋势图怎么画和加注才符合该刊的图表标准？"
 ---
 
 # Tables & Figures (jde-tables-figures)

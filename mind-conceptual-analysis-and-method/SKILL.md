@@ -16,12 +16,11 @@ tags:
 examples:
   - Use mind conceptual analysis and method for this task
   - Help me apply mind conceptual analysis and method to my current project
-name_zh: "MIND Conceptual 分析与方法"
-description_zh: >-
-  MIND Conceptual 分析与方法：面向MIND的学术投稿与评审技能，围绕MIND Conceptual 分析与方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心灵概念分析与方法"
+description_zh: "打磨 Mind 稿件的核心概念、区分与方法，精确定义关键术语、划定概念边界、运用思想实验并选择适合问题的哲学方法，让分析哲学论证建立在可靠的词项上；只收紧概念工具，不代你判定实质问题。"
 examples_zh:
-  - 使用MIND Conceptual 分析与方法处理此任务
-  - 帮我将MIND Conceptual 分析与方法应用到当前项目中
+  - "帮我检查这篇 Mind 论文里关键术语有没有前后偷换含义"
+  - "这个心灵哲学问题该用思想实验还是概念分析，帮我选方法"
 ---
 
 # Conceptual Analysis & Method (mind-conceptual-analysis-and-method)

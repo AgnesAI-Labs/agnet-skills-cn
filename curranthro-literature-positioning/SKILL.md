@@ -15,12 +15,11 @@ tags:
 examples:
   - Use curranthro literature positioning for this task
   - Help me apply curranthro literature positioning to my current project
-name_zh: "Curranthro 文献定位"
-description_zh: >-
-  Curranthro 文献定位：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学文献定位"
+description_zh: "做 Current Anthropology 稿件的文献定位，使其成为所有人类学子领域都看得懂的议程设置贡献：接通活跃的人类学对话、回应评论者期待的文献脉络，并实践跨国期刊的引用政治，纳入研究地区和世界传统的学术成果而不只引欧美经典。你引用的文献也会影响 CA✩ 评论人阵容。"
 examples_zh:
-  - 使用Curranthro 文献定位处理此任务
-  - 帮我将Curranthro 文献定位应用到当前项目中
+  - "帮我改写 Current Anthropology 稿件的引言，让非本子领域的读者也看懂我对话的脉络"
+  - "审稿人说我只引了欧美经典文献，怎么在文献定位里纳入研究对象地区的学术传统？"
 ---
 
 # Literature Positioning (curranthro-literature-positioning)

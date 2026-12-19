@@ -14,12 +14,11 @@ tags:
 examples:
   - Use quantitative economics for this task
   - Help me apply quantitative economics to my current project
-name_zh: "Quantitative 经济"
-description_zh: >-
-  Quantitative 经济：面向英文社会科学期刊的学术投稿与评审技能，围绕Quantitative 经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "QE 定量经济学期刊匹配"
+description_zh: "评估稿件是否适合投 Econometric Society 的《定量经济学》（QE）：梳理该刊的结构与计算建模取向、选题框架和方法证据门槛、写作体例，并给出官方投稿复核要点与直接拒稿的常见信号。适合在选刊和改投重定位阶段做整体匹配判断。"
 examples_zh:
-  - 使用Quantitative 经济处理此任务
-  - 帮我将Quantitative 经济应用到当前项目中
+  - "帮我判断这篇结构与计算建模结合的稿子适不适合 Quantitative Economics"
+  - "QE 和 Theoretical Economics 的定位有什么区别？我这篇该投哪本"
 ---
 
 # Quantitative Economics (quantitative-economics)

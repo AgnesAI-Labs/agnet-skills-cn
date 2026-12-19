@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmgmt tables figures for this task
   - Help me apply jmgmt tables figures to my current project
-name_zh: "JMGMT 表格与图表"
-description_zh: >-
-  JMGMT 表格与图表：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志图表制作"
+description_zh: "定稿《管理学杂志》（Journal of Management，JOM）稿件中符合 JOM 格式指南的表格与图：均值/标准差/相关矩阵表、CFA/SEM 与 HLM 结果表、理论模型图、交互作用图以及元分析森林图与漏斗图，所有 p 值都写精确数值而不用星号。"
 examples_zh:
-  - 使用JMGMT 表格与图表处理此任务
-  - 帮我将JMGMT 表格与图表应用到当前项目中
+  - "我的 SEM 结果表太密，审稿人找不到核心效应，按 JOM 体例重做一张"
+  - "JOM 要求不用星号报告 p 值，帮我把这张相关矩阵表和交互图改合规"
 ---
 
 # Tables & Figures (jmgmt-tables-figures)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecopol referee strategy for this task
   - Help me apply ecopol referee strategy to my current project
-name_zh: "Ecopol 审稿策略"
-description_zh: >-
-  Ecopol 审稿策略：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策审稿人策略"
+description_zh: "为 Economic Policy 的 panel review 做准备：该刊没有匿名审稿，而是两位具名讨论人加现场辩论，技能帮你预演讨论人质疑、区分会前必改与会后承诺修改的内容，并纠正按匿名审稿准备的做法。"
 examples_zh:
-  - 使用Ecopol 审稿策略处理此任务
-  - 帮我将Ecopol 审稿策略应用到当前项目中
+  - "我的论文要在 Economic Policy 会议上报告，帮我预测两位讨论人会怎么质疑"
+  - "EP 的评审是两位具名讨论人而不是匿名审稿，我该怎么在会前准备？"
 ---
 
 # Panel & Discussant Strategy (ecopol-referee-strategy)

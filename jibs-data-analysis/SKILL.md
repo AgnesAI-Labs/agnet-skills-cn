@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jibs data analysis for this task
   - Help me apply jibs data analysis to my current project
-name_zh: "JIBS 数据分析"
-description_zh: >-
-  JIBS 数据分析：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JIBS 国际商务研究杂志数据分析"
+description_zh: "为《国际商务研究杂志》（JIBS）稿件执行并报告实证分析：跨国测量等价性、共同方法偏差检验、匹配嵌套结构的多层或动态面板估计、内生性与动态内生性识别，以及符合该刊方法社论的稳健性。"
 examples_zh:
-  - 使用JIBS 数据分析处理此任务
-  - 帮我将JIBS 数据分析应用到当前项目中
+  - "我的跨国数据要先做测量等价性检验，帮我规划并报告这部分"
+  - "审稿人引用了 JIBS 的方法社论质疑我的内生性，我该怎么补估计？"
 ---
 
 # Data Analysis & Cross-National Validity (jibs-data-analysis)

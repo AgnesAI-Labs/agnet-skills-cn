@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socc workflow for this task
   - Help me apply socc workflow to my current project
-name_zh: "SOCC 工作流程"
-description_zh: >-
-  SOCC 工作流程：面向SoCC的学术投稿与评审技能，围绕SOCC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 项目流程"
+description_zh: "规划 SoCC 投稿项目的时间线，从会议匹配到每年两轮的摘要与全文截止、作者答复、录用通知、最终版和会议报告，给出云系统测量论文的倒排节点，并提醒禁止跨轮重投的规则。"
 examples_zh:
-  - 使用SOCC 工作流程处理此任务
-  - 帮我将SOCC 工作流程应用到当前项目中
+  - "帮我按 SoCC 两轮的时间表倒排这篇论文的投稿计划"
+  - "SoCC 被拒后能不能下一轮再投，帮我看看项目节奏怎么安排"
 ---
 
 # SoCC Workflow

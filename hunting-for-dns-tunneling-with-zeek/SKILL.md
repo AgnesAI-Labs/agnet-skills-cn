@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for dns tunneling with zeek for this task
   - Help me apply hunting for dns tunneling with zeek to my current project
-name_zh: "排查 DNS Tunneling Zeek"
-description_zh: >-
-  排查 DNS Tunneling Zeek：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Zeek DNS 隧道检测"
+description_zh: "分析 Zeek dns.log 中的高熵子域名查询、异常查询量、超长查询名以及 TXT/NULL/CNAME 等少见记录类型，检测 DNS 隧道与隐蔽信道外传，可识别 iodine、dnscat2、DNSExfiltrator 等工具流量。"
 examples_zh:
-  - 使用排查 DNS Tunneling Zeek处理此任务
-  - 帮我将排查 DNS Tunneling Zeek应用到当前项目中
+  - "用 Zeek 的 dns.log 统计每个域名的子域名熵值和查询长度，筛出 DNS 隧道迹象"
+  - "排查有没有 dnscat2 或 iodine 这类高查询量的 DNS 隐蔽信道"
 ---
 
 # Hunting for DNS Tunneling with Zeek

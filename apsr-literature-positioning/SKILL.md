@@ -15,12 +15,11 @@ tags:
 examples:
   - Use apsr literature positioning for this task
   - Help me apply apsr literature positioning to my current project
-name_zh: "APSR 文献定位"
-description_zh: >-
-  APSR 文献定位：面向American Political Science Review的学术投稿与评审技能，围绕APSR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学评论文献定位"
+description_zh: "把《美国政治学评论》稿件放进整个政治学而非单一子领域的文献对话中；未与人相关文献对话是该刊明确的桌面拒稿理由，本技能帮助讲清已有争论、研究缺口和贡献，并同时照顾专业读者与跨领域读者。"
 examples_zh:
-  - 使用APSR 文献定位处理此任务
-  - 帮我将APSR 文献定位应用到当前项目中
+  - "APSR 审稿人说我没卷入相关文献的讨论，帮我重写引言里的文献定位和贡献段"
+  - "我的比较政治稿子子领域文献很熟，怎么让 APSR 的普通读者也看出它重要？"
 ---
 
 # Literature Positioning (apsr-literature-positioning)

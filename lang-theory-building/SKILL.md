@@ -14,12 +14,11 @@ tags:
 examples:
   - Use lang theory building for this task
   - Help me apply lang theory building to my current project
-name_zh: "LANG 理论构建"
-description_zh: >-
-  LANG 理论构建：面向Language Linguistic Society的学术投稿与评审技能，围绕LANG 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Language 理论构建"
+description_zh: "把语言现象提炼成《Language》稿件的理论主张，给出明确假设、可观察预测并跨框架对话，而不是停留在单一形式体系内部；帮助搭建论证结构，不做语料标注也不跑统计。"
 examples_zh:
-  - 使用LANG 理论构建处理此任务
-  - 帮我将LANG 理论构建应用到当前项目中
+  - "我的语料现象很清楚，但审稿人说理论贡献太薄，帮我构建分析框架"
+  - "帮我把这个句法模式写成有明确预测并能回应竞争分析的理论主张"
 ---
 
 # Theory & Analysis Building (lang-theory-building)

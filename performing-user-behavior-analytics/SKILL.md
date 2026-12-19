@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing user behavior analytics for this task
   - Help me apply performing user behavior analytics to my current project
-name_zh: "执行用户行为 Analytics"
-description_zh: >-
-  执行用户行为 Analytics：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "用户行为分析 UEBA"
+description_zh: "基于 SIEM 历史认证与访问日志建立行为基线，用统计方法识别不可能旅行、异常访问模式、权限滥用和内鬼威胁等偏离基线的用户活动，帮助 SOC 发现失陷账号。"
 examples_zh:
-  - 使用执行用户行为 Analytics处理此任务
-  - 帮我将执行用户行为 Analytics应用到当前项目中
+  - "帮我在 O365 和 AD 登录日志里找不可能旅行和异常时间的登录"
+  - "给特权账号做一套行为基线，标出偏离日常习惯的访问"
 ---
 # Performing User Behavior Analytics
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jom submission for this task
   - Help me apply jom submission to my current project
-name_zh: "JOM 投稿"
-description_zh: >-
-  JOM 投稿：面向Journal of Operations Management的学术投稿与评审技能，围绕JOM 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运营管理杂志投稿检查"
+description_zh: "在 Wiley Research Exchange（ReX）门户提交《运营管理杂志》（JOM）稿件前准备：选择 Department 并路由、按规范写含推荐人姓名的投稿信、填强制提交清单、完成双盲匿名、披露要求及格式与相似度合规。"
 examples_zh:
-  - 使用JOM 投稿处理此任务
-  - 帮我将JOM 投稿应用到当前项目中
+  - "要在 Wiley Research Exchange 提交 JOM，帮我按规则整理投稿信、checklist 和匿名文件"
+  - "帮我在 JOM 投稿时选合适的 Department 并准备推荐审稿人和利益披露"
 ---
 
 # Submission Preflight for JOM (jom-submission)

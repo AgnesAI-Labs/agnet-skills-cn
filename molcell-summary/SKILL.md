@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molcell summary for this task
   - Help me apply molcell summary to my current project
-name_zh: "Molcell Summary 技能"
-description_zh: >-
-  Molcell Summary 技能：面向Molecular CELL的学术投稿与评审技能，围绕Molcell Summary 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》摘要撰写"
+description_zh: "撰写 Molecular Cell 的 Summary：一段不分小标题、无引用、约 150 词以内的单段式摘要，向分子生物学读者说清分子问题、所证明的机制及其生理后果，并给出关键对象的名称和定量结果。"
 examples_zh:
-  - 使用Molcell Summary 技能处理此任务
-  - 帮我将Molcell Summary 技能应用到当前项目中
+  - "帮我按 Molecular Cell 的 Summary 要求写一段 150 词内的摘要，点明机制和定量结果"
+  - "我的摘要像方法回顾，没讲清分子机制，按 Molecular Cell 的口味重写一下"
 ---
 
 # Summary / Abstract (molcell-summary)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socs concept building for this task
   - Help me apply socs concept building to my current project
-name_zh: "SOCS Concept 构建"
-description_zh: >-
-  SOCS Concept 构建：面向Sociological Studies的学术投稿与评审技能，围绕SOCS Concept 构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究概念提炼"
+description_zh: "从田野、访谈等经验材料中提炼《社会学研究》看重的研究概念：给现象命名、作出界定、划清与近邻概念的边界、指明机制内核与适用边界，并让概念与经典或当代社会学理论往返对话。"
 examples_zh:
-  - 使用SOCS Concept 构建处理此任务
-  - 帮我将SOCS Concept 构建应用到当前项目中
+  - "我的田野材料很丰富但提炼不出概念，帮我想个站得住的社会学概念"
+  - "帮我给访谈里发现的这个现象命名并写清定义和适用边界"
 ---
 
 # 概念提炼（socs-concept-building）

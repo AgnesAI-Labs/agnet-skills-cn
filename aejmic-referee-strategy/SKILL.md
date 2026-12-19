@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmic referee strategy for this task
   - Help me apply aejmic referee strategy to my current project
-name_zh: "Aejmic 审稿策略"
-description_zh: >-
-  Aejmic 审稿策略：面向AEJ Microeconomics的学术投稿与评审技能，围绕Aejmic 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学审稿人策略"
+description_zh: "在向 AEJ: Micro 投稿前预判理论审稿人的反对意见、评估桌拒门槛，并规划 JEL 代码与框定以匹配到合适的副主编，同时了解该刊的匿名评审改革与流程。"
 examples_zh:
-  - 使用Aejmic 审稿策略处理此任务
-  - 帮我将Aejmic 审稿策略应用到当前项目中
+  - "投稿 AEJ Micro 前，帮我模拟理论审稿人会挑哪些证明和一般性问题"
+  - "AEJ Micro 的桌拒门槛怎么判断，JEL 代码怎么选能分到合适的副主编？"
 ---
 
 # Referee Strategy (aejmic-referee-strategy)

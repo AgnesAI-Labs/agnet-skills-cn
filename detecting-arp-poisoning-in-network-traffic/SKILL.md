@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting arp poisoning in network traffic for this task
   - Help me apply detecting arp poisoning in network traffic to my current project
-name_zh: "检测 ARP 投毒网络流量"
-description_zh: >-
-  检测 ARP 投毒网络流量：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "ARP 欺骗流量检测"
+description_zh: "通过 ARPWatch、动态 ARP 检查（DAI）、Wireshark 抓包分析和自定义 Python 监控脚本，检测二层 ARP 投毒/欺骗，识别免费 ARP 洪水、IP-MAC 映射变化和重复 IP。"
 examples_zh:
-  - 使用检测 ARP 投毒网络流量处理此任务
-  - 帮我将检测 ARP 投毒网络流量应用到当前项目中
+  - "帮我在交换机上启用 DAI 并部署 ARPWatch，检测本网段的 ARP 投毒"
+  - "用 Wireshark 分析这段抓包，看看有没有异常的免费 ARP 或 IP-MAC 映射变化"
 ---
 
 # Detecting ARP Poisoning in Network Traffic

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icdm workflow for this task
   - Help me apply icdm workflow to my current project
-name_zh: "ICDM 工作流程"
-description_zh: >-
-  ICDM 工作流程：面向ICDM的学术投稿与评审技能，围绕ICDM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDM 项目流程"
+description_zh: "规划 ICDM 一年一次截止的项目进度：从选题匹配到六月摘要与全文截止、漫长等待到八月通知、没有审稿回复的评审、可能的 Short 论文录用分支、IEEE 最终版，以及必须现场报告的要求。"
 examples_zh:
-  - 使用ICDM 工作流程处理此任务
-  - 帮我将ICDM 工作流程应用到当前项目中
+  - "离 ICDM 六月截稿还有三个月，帮我倒排实验和写作的时间"
+  - "ICDM 没有 rebuttal，从投稿到八月出结果这段该准备些什么"
 ---
 
 # ICDM Workflow

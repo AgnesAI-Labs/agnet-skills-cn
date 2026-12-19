@@ -14,12 +14,11 @@ tags:
 examples:
   - Use spq submission for this task
   - Help me apply spq submission to my current project
-name_zh: "SPQ 投稿"
-description_zh: >-
-  SPQ 投稿：面向Social Psychology Quarterly的学术投稿与评审技能，围绕SPQ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SPQ 投稿检查"
+description_zh: "在 SageTrack/ScholarOne 提交 SPQ 稿件前做预检：核对文章类型、匿名正文与单独标题页、篇幅与摘要上限、关键词、ASA 格式、25 美元处理费及减免和伦理声明。"
 examples_zh:
-  - 使用SPQ 投稿处理此任务
-  - 帮我将SPQ 投稿应用到当前项目中
+  - "投 SPQ 前帮我检查匿名稿、标题页和摘要字数"
+  - "SPQ 投稿系统要交哪些文件，帮我核对处理费和 ASA 格式"
 ---
 
 # Submission Preflight (spq-submission)

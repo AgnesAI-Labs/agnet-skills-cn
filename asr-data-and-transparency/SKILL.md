@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asr data and transparency for this task
   - Help me apply asr data and transparency to my current project
-name_zh: "ASR 数据与透明度"
-description_zh: >-
-  ASR 数据与透明度：面向American Sociological Review的学术投稿与评审技能，围绕ASR 数据与透明度提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论数据透明与共享"
+description_zh: "按美国社会学学会数据共享政策准备 American Sociological Review 稿件的材料，说明哪些数据与文档应共享、如何处理保密与专有豁免，并如实撰写数据可用性声明。"
 examples_zh:
-  - 使用ASR 数据与透明度处理此任务
-  - 帮我将ASR 数据与透明度应用到当前项目中
+  - "ASR 要求的数据共享声明怎么写，哪些数据可以因保密不公开？"
+  - "帮我整理 ASR 稿件的访谈数据文档和共享方案"
 ---
 
 # Data & Transparency (asr-data-and-transparency)

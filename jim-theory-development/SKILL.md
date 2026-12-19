@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jim theory development for this task
   - Help me apply jim theory development to my current project
-name_zh: "JIM 理论发展"
-description_zh: >-
-  JIM 理论发展：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志理论构建"
+description_zh: "搭建 JIM 稿件的跨国家概念框架：选择文化或制度视角，解释效应为何随国家而异并推导跨国假设，避免事后拿文化解释结果。"
 examples_zh:
-  - 使用JIM 理论发展处理此任务
-  - 帮我将JIM 理论发展应用到当前项目中
+  - "我的假设缺少为什么各国不同的原因，帮我用制度视角补上 JIM 的跨国论证"
+  - "审稿人说文化只在讨论部分事后出现，帮我重构理论框架和跨国假设"
 ---
 
 # Cross-National Theory Development (jim-theory-development)

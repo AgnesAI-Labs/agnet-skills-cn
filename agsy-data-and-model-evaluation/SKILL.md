@@ -16,12 +16,11 @@ tags:
 examples:
   - Use agsy data and model evaluation for this task
   - Help me apply agsy data and model evaluation to my current project
-name_zh: "AGSY 数据模型评估"
-description_zh: >-
-  AGSY 数据模型评估：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 数据模型评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统数据与模型评估"
+description_zh: "评估《农业系统》（Agricultural Systems）论文的模型并分析结果：用独立观测数据检验模型、报告拟合统计量、开展敏感性与不确定性分析以及系统层面的权衡和情景比较，经得起系统建模专家审稿。"
 examples_zh:
-  - 使用AGSY 数据模型评估处理此任务
-  - 帮我将AGSY 数据模型评估应用到当前项目中
+  - "帮我把农业系统模型的模拟值和观测值对比做成符合 AgSy 的评估分析"
+  - "审稿人要敏感性和不确定性分析，我该报告哪些指标和情景？"
 ---
 
 # Data & Model Evaluation (agsy-data-and-model-evaluation)

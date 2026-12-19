@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx webrtc client android for this task
   - Help me apply telnyx webrtc client android to my current project
-name_zh: "Telnyx WebRTC 客户端 Android"
-description_zh: >-
-  Telnyx WebRTC 客户端 Android：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC Android 客户端"
+description_zh: "使用 Telnyx WebRTC Android SDK 开发 VoIP 应用，涵盖身份认证、拨出与接听、FCM 推送通知、通话质量指标以及 AI Agent 集成，适合在 Android 上实现实时语音通信。"
 examples_zh:
-  - 使用Telnyx WebRTC 客户端 Android处理此任务
-  - 帮我将Telnyx WebRTC 客户端 Android应用到当前项目中
+  - "在 Android 项目里用 Telnyx WebRTC SDK 接入登录并接听来电"
+  - "帮我配置 Android 端的 FCM 推送和通话质量指标"
 ---
 
 # Telnyx WebRTC - Android SDK

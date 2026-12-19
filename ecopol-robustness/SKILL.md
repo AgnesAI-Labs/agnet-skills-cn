@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecopol robustness for this task
   - Help me apply ecopol robustness to my current project
-name_zh: "Ecopol 稳健性"
-description_zh: >-
-  Ecopol 稳健性：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策稳健性检验"
+description_zh: "在 Economic Policy 两位讨论人评审前组织稳健性分析：按讨论人可能提出的威胁分类，检查政策效应的规格、样本、国家或时期敏感性，以及少聚类等推断脆弱性，确保政策量级可信。"
 examples_zh:
-  - 使用Ecopol 稳健性处理此任务
-  - 帮我将Ecopol 稳健性应用到当前项目中
+  - "我的 EP 论文政策效应在不同国家和时期的样本下会变，帮我组织一套针对性的稳健性检验"
+  - "我的结果显著但政策量级置信区间很宽，按 Economic Policy 两位讨论人可能怎么追问来补检验"
 ---
 
 # Robustness Strategy (ecopol-robustness)

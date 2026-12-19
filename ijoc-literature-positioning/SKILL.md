@@ -16,11 +16,10 @@ examples:
   - Use ijoc literature positioning for this task
   - Help me apply ijoc literature positioning to my current project
 name_zh: "IJOC 文献定位"
-description_zh: >-
-  IJOC 文献定位：面向INFORMS Journal on Computing的学术投稿与评审技能，围绕IJOC 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 INFORMS Journal on Computing（IJOC）稿件的计算与方法贡献对照运筹管理科学和计算机科学两条前沿定位，选对真正要比较的基线，不编造引用。"
 examples_zh:
-  - 使用IJOC 文献定位处理此任务
-  - 帮我将IJOC 文献定位应用到当前项目中
+  - "审稿人说我的方法相对现有工作增量不明显，帮我重新做 IJOC 的文献定位"
+  - "我的论文横跨运筹和算法，帮我理清它相对于哪条前沿在推进"
 ---
 
 # Literature Positioning (ijoc-literature-positioning)

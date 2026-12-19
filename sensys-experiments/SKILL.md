@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sensys experiments for this task
   - Help me apply sensys experiments to my current project
-name_zh: "Sensys 实验"
-description_zh: >-
-  Sensys 实验：面向SenSys的学术投稿与评审技能，围绕Sensys 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 实验设计"
+description_zh: "设计或审查 SenSys 论文的实验评估，覆盖有具名仪器支撑的能耗与低功耗测量、真实测试床与部署、诚实的传感真值、端侧延迟内存及同硬件基线，让证据达到实际构建与实测标准。"
 examples_zh:
-  - 使用Sensys 实验处理此任务
-  - 帮我将Sensys 实验应用到当前项目中
+  - "审稿人说我的 SenSys 能耗实验没写仪器，帮我审查整体评估设计"
+  - "按 SenSys 的要求补真实测试床部署和同硬件基线"
 ---
 
 # SenSys Experiments

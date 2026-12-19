@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aes artifact evaluation for this task
   - Help me apply aes artifact evaluation to my current project
-name_zh: "AES 制品评估"
-description_zh: >-
-  AES 制品评估：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报研究制品"
+description_zh: "《电子学报》目前没有强制性的研究制品评审徽章，本技能说明如何自愿开放算法代码、数据集、仿真工程、FPGA/HDL 硬件设计等制品，并在正文、附录和双盲阶段规范披露与匿名托管，提升稿件可信度。"
 examples_zh:
-  - 使用AES 制品评估处理此任务
-  - 帮我将AES 制品评估应用到当前项目中
+  - "投《电子学报》想公开 FPGA 代码和数据集，正文和附录该怎么披露？"
+  - "双盲评审期间要匿名托管 GitHub 仓库，怎么处理才不会暴露作者身份？"
 ---
 
 # 《电子学报》研究制品与代码/数据可用性

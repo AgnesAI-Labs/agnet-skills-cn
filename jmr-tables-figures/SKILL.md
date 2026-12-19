@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmr tables figures for this task
   - Help me apply jmr tables figures to my current project
-name_zh: "JMR 表格与图表"
-description_zh: >-
-  JMR 表格与图表：面向Journal of Marketing Research的学术投稿与评审技能，围绕JMR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销研究杂志图表制作"
+description_zh: "制作《营销研究杂志》（JMR）稿件所需的 AMA 格式结果表、研究流程图、交互图与模型摘要，并决定哪些图表放进计入 50 页的正文、哪些放进不计页数的 W 前缀网络附录，同时落实精确统计量的报告惯例。"
 examples_zh:
-  - 使用JMR 表格与图表处理此任务
-  - 帮我将JMR 表格与图表应用到当前项目中
+  - "帮我判断这张交互图该放 JMR 正文还是 Web Appendix"
+  - "JMR 表里不想用星号标显著性，帮我把系数表改成精确 p 值和标准误"
 ---
 
 # Tables & Figures (jmr-tables-figures)

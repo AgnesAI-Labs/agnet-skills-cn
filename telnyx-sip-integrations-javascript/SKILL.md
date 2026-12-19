@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx sip integrations javascript for this task
   - Help me apply telnyx sip integrations javascript to my current project
-name_zh: "Telnyx SIP 集成 JavaScript"
-description_zh: >-
-  Telnyx SIP 集成 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx SIP 集成（JavaScript）"
+description_zh: "使用 Telnyx JavaScript SDK 管理 SIP 中继相关的通话录音、媒体存储、Dialogflow 集成和外部连接（external connections），含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
-  - 使用Telnyx SIP 集成 JavaScript处理此任务
-  - 帮我将Telnyx SIP 集成 JavaScript应用到当前项目中
+  - "用 JavaScript SDK 配置通话录音和媒体存储"
+  - "用 JavaScript SDK，把 Dialogflow 集成和外部连接接到 SIP 中继承上"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting data and model poisoning for this task
   - Help me apply detecting data and model poisoning to my current project
-name_zh: "检测数据模型投毒"
-description_zh: >-
-  检测数据模型投毒：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "训练数据与模型投毒检测"
+description_zh: "在训练或部署第三方数据、用户贡献数据和下载的模型检查点前，用 IBM Adversarial Robustness Toolbox 的激活聚类、谱签名、触发器重建以及 Cleanlab 标签质量检查、权重哈希校验和 safetensors 约束来识别投毒数据与后门模型。"
 examples_zh:
-  - 使用检测数据模型投毒处理此任务
-  - 帮我将检测数据模型投毒应用到当前项目中
+  - "训练前用激活聚类和谱签名检查这份数据集有没有被植入后门"
+  - "核查这个下载的模型检查点权重哈希，并重建可能的后门触发器"
 ---
 # Detecting Data and Model Poisoning
 

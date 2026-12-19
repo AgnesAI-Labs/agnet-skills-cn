@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jse tju validation for this task
   - Help me apply jse tju validation to my current project
-name_zh: "JSE TJU 校验"
-description_zh: >-
-  JSE TJU 校验：面向Journal of Systems Engineering的学术投稿与评审技能，围绕JSE TJU 校验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "系统工程学报验证设计"
+description_zh: "选择和设计《系统工程学报》稿件的证据，按数值实验、仿真、真实数据、案例、样本外预测、优化比较和金融社会经济系统实证分别设定标准，并要求每条主张与相称证据闭环。"
 examples_zh:
-  - 使用JSE TJU 校验处理此任务
-  - 帮我将JSE TJU 校验应用到当前项目中
+  - "我的《系统工程学报》稿件有模型和定理，帮我设计数值实验和仿真的验证方案"
+  - "审稿人质疑证据和主张不匹配，帮我做主张—证据矩阵并补对照"
 ---
 
 # 《系统工程学报》验证设计（jse-tju-validation）

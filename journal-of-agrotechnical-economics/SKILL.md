@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of agrotechnical economics for this task
   - Help me apply journal of agrotechnical economics to my current project
-name_zh: "期刊 Agrotechnical 经济"
-description_zh: >-
-  期刊 Agrotechnical 经济：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊 Agrotechnical 经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《农业技术经济》期刊匹配"
+description_zh: "《农业技术经济》（中国农业技术经济研究会与中国农科院农经所主办、农业农村部主管的月刊）偏重技术经济与效率方法；该技能帮助判断农业技术或效率类中文稿件是否对口并按本刊定位重写问题意识与框架，同时提示双向匿名审稿、与《农业经济问题》共用 iaecn.cn 投稿平台等关键事实。"
 examples_zh:
-  - 使用期刊 Agrotechnical 经济处理此任务
-  - 帮我将期刊 Agrotechnical 经济应用到当前项目中
+  - "我的农业技术效率测度论文适合投《农业技术经济》还是《农业经济问题》？帮我比较"
+  - "帮我把这篇农业技术采纳研究改写成《农业技术经济》更看重的技术经济问题框架"
 ---
 
 # 《农业技术经济》投稿（journal-of-agrotechnical-economics）

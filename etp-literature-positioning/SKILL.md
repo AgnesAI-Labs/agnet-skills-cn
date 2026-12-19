@@ -15,12 +15,11 @@ tags:
 examples:
   - Use etp literature positioning for this task
   - Help me apply etp literature positioning to my current project
-name_zh: "ETP 文献定位"
-description_zh: >-
-  ETP 文献定位：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践文献定位"
+description_zh: "把 ETP 论文的贡献建立在创业研究前沿及其竞争期刊（JBV、SEJ、AMJ、Research Policy）的对话上，明确本文改变了哪一领域认知、为何以 ETP 为归宿，避免被批「增量研究」。"
 examples_zh:
-  - 使用ETP 文献定位处理此任务
-  - 帮我将ETP 文献定位应用到当前项目中
+  - "审稿人说这篇论文只是增量贡献，帮我重新梳理与创业文献的对话"
+  - "怎么在引言里说明这篇稿子属于 ETP 而不是 JBV 或 AMJ？"
 ---
 
 # Literature Positioning (etp-literature-positioning)

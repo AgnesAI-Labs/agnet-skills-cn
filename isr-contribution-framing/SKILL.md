@@ -15,12 +15,11 @@ tags:
 examples:
   - Use isr contribution framing for this task
   - Help me apply isr contribution framing to my current project
-name_zh: "ISR 贡献定位"
-description_zh: >-
-  ISR 贡献定位：面向Information Systems Research的学术投稿与评审技能，围绕ISR 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISR 贡献凝练"
+description_zh: "把研究结果提炼成对信息系统（IS）领域的明确贡献，并撰写 ISR 自 2023 年 6 月起在投稿信中强制要求的约 500 词贡献陈述；处理评审说贡献增量或只覆盖单一范式的情形，不负责文献定位和投稿预检。"
 examples_zh:
-  - 使用ISR 贡献定位处理此任务
-  - 帮我将ISR 贡献定位应用到当前项目中
+  - "ISR 投稿信里那 500 词的贡献陈述怎么写？帮我把这项研究对 IS 的贡献提炼出来"
+  - "审稿人说我们的贡献太增量，帮我重新梳理这篇 ISR 稿件的贡献主张"
 ---
 
 # Contribution Framing (isr-contribution-framing)

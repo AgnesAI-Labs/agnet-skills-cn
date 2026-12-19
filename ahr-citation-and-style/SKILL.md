@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ahr citation and style for this task
   - Help me apply ahr citation and style to my current project
-name_zh: "AHR 引用与风格"
-description_zh: >-
-  AHR 引用与风格：面向American Historical Review的学术投稿与评审技能，围绕AHR 引用与风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国历史评论引文格式"
+description_zh: "按 Chicago 手册为《美国历史评论》（AHR）稿件整理引文和注释：全部引用放入脚注或尾注，不设参考文献表、不用正文夹注，并正确著录档案、书籍和数字化材料，保持 AHR 较高的注释篇幅。"
 examples_zh:
-  - 使用AHR 引用与风格处理此任务
-  - 帮我将AHR 引用与风格应用到当前项目中
+  - "帮我把 AHR 稿件的参考文献改成 Chicago 脚注，去掉文末参考文献表"
+  - "引用档案馆手稿和数字化档案的注释该怎么写？"
 ---
 
 # Citation & Chicago Style (ahr-citation-and-style)

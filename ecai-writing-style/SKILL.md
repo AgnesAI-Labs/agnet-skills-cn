@@ -15,11 +15,10 @@ examples:
   - Use ecai writing style for this task
   - Help me apply ecai writing style to my current project
 name_zh: "ECAI 写作风格"
-description_zh: >-
-  ECAI 写作风格：面向ECAI的学术投稿与评审技能，围绕ECAI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "打磨 ECAI 论文正文：在第一页以通用 AI 读者能理解的方式亮出贡献、让证据与主张形态匹配（定理与构造，或公平的实证比较），并在 7 页正文里做到每段都服务于论证。"
 examples_zh:
-  - 使用ECAI 写作风格处理此任务
-  - 帮我将ECAI 写作风格应用到当前项目中
+  - "帮我把这篇 ECAI 论文的引言改得更紧凑，第一页就讲清问题和贡献"
+  - "我的 ECAI 草稿写得太啰嗦，怎么在 7 页内保留所有关键论证并提高信息密度？"
 ---
 
 # ECAI Writing Style

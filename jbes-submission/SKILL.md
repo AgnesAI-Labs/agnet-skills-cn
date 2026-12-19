@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jbes submission for this task
   - Help me apply jbes submission to my current project
-name_zh: "JBES 投稿"
-description_zh: >-
-  JBES 投稿：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》投稿检查"
+description_zh: "执行《商业与经济统计杂志》（JBES）投前最终检查：文件清单、数据与代码补充材料、各类声明，以及面向多位副主编方法期刊的投稿信。"
 examples_zh:
-  - 使用JBES 投稿处理此任务
-  - 帮我将JBES 投稿应用到当前项目中
+  - "明天要投 JBES，帮我检查文件、数据代码补充材料和声明是否备齐"
+  - "帮我给 JBES 起草投稿信并核对初投要求的文件"
 ---
 
 # Submission Preflight (jbes-submission)

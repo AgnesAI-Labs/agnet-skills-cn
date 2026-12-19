@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vis writing style for this task
   - Help me apply vis writing style to my current project
-name_zh: "VIS 写作风格"
-description_zh: >-
-  VIS 写作风格：面向VIS的学术投稿与评审技能，围绕VIS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 写作规范"
+description_zh: "修改 IEEE VIS 论文，让首页呈现以任务为锚的可视化贡献：设计理由要把每个视觉编码和交互都对应到任务，评估要与贡献类型匹配，局限性要诚实，并在 VGTC/TVCG 9+2 页预算内精打细算，因为论文会被当作 IEEE TVCG 期刊文章来读。"
 examples_zh:
-  - 使用VIS 写作风格处理此任务
-  - 帮我将VIS 写作风格应用到当前项目中
+  - "帮我改写 VIS 论文首页，把任务驱动的可视化贡献和设计理由讲清楚"
+  - "审稿人说我的 VIS 论文像漂亮的图片集，帮我重写设计理由和评估对应关系"
 ---
 
 # VIS Writing Style

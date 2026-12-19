@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asplos submission for this task
   - Help me apply asplos submission to my current project
-name_zh: "Asplos 投稿"
-description_zh: >-
-  Asplos 投稿：面向ASPLOS的学术投稿与评审技能，围绕Asplos 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 投稿检查"
+description_zh: "对 ASPLOS 待上传稿件做最后核对：11 页上限（含图表和脚注，参考文献不计）、强制模板、不得使用 et al. 的全名引注规则、超链接 DOI、双匿名卫生、生成式 AI 披露、附录自洽性和 HotCRP 完成情况。"
 examples_zh:
-  - 使用Asplos 投稿处理此任务
-  - 帮我将Asplos 投稿应用到当前项目中
+  - "帮我检查 ASPLOS 投稿 PDF 的 11 页限制、全名引注和 DOI 链接是否合规"
+  - "ASPLOS 投稿前要披露 GenAI 使用，还有哪些格式硬门槛容易违规？"
 ---
 
 # ASPLOS Submission

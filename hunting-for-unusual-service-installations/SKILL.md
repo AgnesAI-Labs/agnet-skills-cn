@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for unusual service installations for this task
   - Help me apply hunting for unusual service installations to my current project
-name_zh: "排查 Unusual 服务 Installations"
-description_zh: >-
-  排查 Unusual 服务 Installations：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "异常服务安装检测"
+description_zh: "解析系统事件日志中的 Event ID 7045 并分析服务二进制路径，结合 Sysmon/EDR 遥测标记可疑 Windows 服务安装（MITRE ATT&CK T1543.003），用于排查基于新服务的持久化。"
 examples_zh:
-  - 使用排查 Unusual 服务 Installations处理此任务
-  - 帮我将排查 Unusual 服务 Installations应用到当前项目中
+  - "解析 .evtx 里的 7045 事件，筛出二进制路径在临时目录或命令行包含编码参数的服务安装"
+  - "刚收到一条陌生服务的 7045 告警，帮我判断是正常软件安装还是恶意持久化"
 ---
 
 # Hunting for Unusual Service Installations

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nsdi writing style for this task
   - Help me apply nsdi writing style to my current project
-name_zh: "NSDI 写作风格"
-description_zh: >-
-  NSDI 写作风格：面向NSDI的学术投稿与评审技能，围绕NSDI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NSDI 写作规范"
+description_zh: "按 NSDI 的风格起草或修改论文：从有证据的运维痛点到命名清楚的设计原则，组织叙事的开篇弧线；在 12 页正文内安排论证与图表，把论断校准到 trace 和测试床证据，并面向先看尾部百分位数的系统审稿人写作。"
 examples_zh:
-  - 使用NSDI 写作风格处理此任务
-  - 帮我将NSDI 写作风格应用到当前项目中
+  - "帮我按 NSDI 的开篇弧线重写引言，从真实运维痛点引出设计原则"
+  - "审稿人说我的结论说得太满，按 NSDI 习惯把论断校准到实验证据"
 ---
 
 # NSDI Writing Style

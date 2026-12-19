@@ -14,12 +14,11 @@ tags:
 examples:
   - Use newms theory building for this task
   - Help me apply newms theory building to my current project
-name_zh: "NEWMS 理论构建"
-description_zh: >-
-  NEWMS 理论构建：面向NEW Media and Society的学术投稿与评审技能，围绕NEWMS 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新媒体与社会理论构建"
+description_zh: "把《新媒体与社会》（New Media & Society）稿件中的平台发现提炼成可迁移的概念或机制，借助媒介、传播与社会理论展开概念性论证。该刊“理论”范围很广，可以是新构念、流动概念的再界定、批判性论点或解释数字媒介现象的社会机制；适合回应“缺乏理论”类意见。"
 examples_zh:
-  - 使用NEWMS 理论构建处理此任务
-  - 帮我将NEWMS 理论构建应用到当前项目中
+  - "我的平台研究发现很扎实但说不出理论贡献，帮我在 NM&S 提炼一个可迁移的概念"
+  - "审稿人说我的稿子只是描述现象，如何用社会理论构建机制论证？"
 ---
 
 # Theory Building (newms-theory-building)

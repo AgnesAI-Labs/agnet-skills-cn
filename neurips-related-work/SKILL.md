@@ -16,11 +16,10 @@ examples:
   - Use neurips related work for this task
   - Help me apply neurips related work to my current project
 name_zh: "NeurIPS 相关工作"
-description_zh: >-
-  NeurIPS 相关工作：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 NeurIPS 投稿放进当前机器学习的文献脉络中，对比同期工作、预印本、邻近会议（ICML、ICLR、AAAI、CVPR、ACL 等）与已有方法的技术差异。提供逐篇写清技术增量的模板，帮助判断新颖性风险、处理同期工作和自引用，避免用过时比较被审稿人扣分。"
 examples_zh:
-  - 使用NeurIPS 相关工作处理此任务
-  - 帮我将NeurIPS 相关工作应用到当前项目中
+  - "帮我重写 NeurIPS 论文的相关工作，说明和最近 ICML/ICLR 论文的区别"
+  - "审稿人说我的方法只是已有工作的增量，相关工作部分该怎么回应？"
 ---
 
 # NeurIPS Related Work

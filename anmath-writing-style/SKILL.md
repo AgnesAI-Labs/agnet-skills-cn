@@ -14,12 +14,11 @@ tags:
 examples:
   - Use anmath writing style for this task
   - Help me apply anmath writing style to my current project
-name_zh: "Anmath 写作风格"
-description_zh: >-
-  Anmath 写作风格：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊写作严谨性"
+description_zh: "打磨 Annals of Mathematics 纯数学稿件的文字与严谨性：消除缺口、去掉「clearly」「it is easy to see」这类含糊说法、精确使用量词并统一数学英语风格，适合证明与架构定稿后的后期。"
 examples_zh:
-  - 使用Anmath 写作风格处理此任务
-  - 帮我将Anmath 写作风格应用到当前项目中
+  - "我的证明里写了不少『显然成立』，帮我逐条检查是否真的成立并改写"
+  - "帮我检查这篇数学年刊稿件的量词和假设表述是否严谨、英语是否一致"
 ---
 
 # Writing Style and Rigor (anmath-writing-style)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use advmat scope fit for this task
   - Help me apply advmat scope fit to my current project
-name_zh: "Advmat SCOPE 契合"
-description_zh: >-
-  Advmat SCOPE 契合：面向Advanced Materials的学术投稿与评审技能，围绕Advmat SCOPE 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料范围适配"
+description_zh: "诊断材料结果能否通过 Advanced Materials 的「真实进展 + 广泛影响」双重门槛，还是更适合 AFM、Advanced Science、Small 或 Advanced Materials Interfaces，给出投稿前的选刊判断。"
 examples_zh:
-  - 使用Advmat SCOPE 契合处理此任务
-  - 帮我将Advmat SCOPE 契合应用到当前项目中
+  - "我这篇工作够不够 Advanced Materials，还是投 AFM 更稳？"
+  - "帮我做一下投稿前的有点击/不投判断，看看该选哪个 Advanced 子刊"
 ---
 
 # Advanced Materials Scope Fit (advmat-scope-fit)

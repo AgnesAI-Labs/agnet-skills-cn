@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amanthro writing style for this task
   - Help me apply amanthro writing style to my current project
-name_zh: "Amanthro 写作风格"
-description_zh: >-
-  Amanthro 写作风格：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家写作规范"
+description_zh: "按 AA 体例（Chicago 作者—年份，接受自由格式投稿）和栏目字数上限（研究论文不超过 8000 词、摘要 200 词）打磨稿件，使文字能跨四领域阅读，并使用包容与关怀性语言及公平引用。"
 examples_zh:
-  - 使用Amanthro 写作风格处理此任务
-  - 帮我将Amanthro 写作风格应用到当前项目中
+  - "这篇 AA 稿件 9000 词了，帮我压到上限并保留厚描述和论证"
+  - "帮我把论文里的语言改得更包容、引用更多边缘群体学者的研究"
 ---
 
 # Writing Style (amanthro-writing-style)

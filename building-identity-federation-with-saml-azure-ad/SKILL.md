@@ -17,12 +17,11 @@ tags:
 examples:
   - Use building identity federation with saml azure ad for this task
   - Help me apply building identity federation with saml azure ad to my current project
-name_zh: "构建身份 Federation SAML Azure AD"
-description_zh: >-
-  构建身份 Federation SAML Azure AD：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Entra ID SAML 联合身份"
+description_zh: "在本地 Active Directory（通过 AD FS 或第三方 IdP）与 Microsoft Entra ID 之间配置 SAML 2.0 身份联合，涵盖 AD FS、密码哈希同步、直通认证等联合模型及 SAML 认证流程。"
 examples_zh:
-  - 使用构建身份 Federation SAML Azure AD处理此任务
-  - 帮我将构建身份 Federation SAML Azure AD应用到当前项目中
+  - "把本地 AD FS 和 Entra ID 配成 SAML 2.0 联合身份，让员工用域账号单点登录云资源"
+  - "帮我比较联合身份认证的几种模型，选一种适合混合云 SSO 的架构"
 ---
 
 # Building Identity Federation with SAML Azure AD

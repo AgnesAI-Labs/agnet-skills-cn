@@ -18,12 +18,11 @@ tags:
 examples:
   - Use acm sigplan symposium on principles of programming languages for this task
   - Help me apply acm sigplan symposium on principles of programming languages to my current project
-name_zh: "ACM Sigplan 研讨会 Principles 编程语言"
-description_zh: >-
-  ACM Sigplan 研讨会 Principles 编程语言：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigplan 研讨会 Principles 编程语言提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGPLAN POPL 会议匹配"
+description_zh: "面向编程语言理论旗舰会议 ACM SIGPLAN POPL，评估类型系统、语义、验证、逻辑与形式推理等以证明为核心的稿件，关注形式贡献是否精确、意义是否清晰，并提供投稿检查与桌拒风险提示。"
 examples_zh:
-  - 使用ACM Sigplan 研讨会 Principles 编程语言处理此任务
-  - 帮我将ACM Sigplan 研讨会 Principles 编程语言应用到当前项目中
+  - "这篇程序逻辑论文投 POPL 的匹配度如何？"
+  - "POPL 投稿前帮我检查一下定理陈述和形式化贡献"
 ---
 
 # ACM SIGPLAN Symposium on Principles of Programming Languages (POPL)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ci review process for this task
   - Help me apply ci review process to my current project
-name_zh: "CI 审稿流程"
-description_zh: >-
-  CI 审稿流程：面向Critical Inquiry的学术投稿与评审技能，围绕CI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Critical Inquiry 审稿流程"
+description_zh: "解释 Critical Inquiry 如何评估投稿：同行评审加主编会同编辑团队的细读，禁止同时多投，另设约稿与专刊渠道以及很高的雄心门槛，帮作者理解评审流程并预判如何让文章经得起审读。"
 examples_zh:
-  - 使用CI 审稿流程处理此任务
-  - 帮我将CI 审稿流程应用到当前项目中
+  - "投 Critical Inquiry 前想了解它的审稿流程和禁止同时投稿规则"
+  - "CI 的主编会细读全文，这对我准备稿件有什么影响？"
 ---
 
 # Review Process (ci-review-process)

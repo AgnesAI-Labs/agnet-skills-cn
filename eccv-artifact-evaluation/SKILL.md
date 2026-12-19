@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eccv artifact evaluation for this task
   - Help me apply eccv artifact evaluation to my current project
-name_zh: "ECCV 制品评估"
-description_zh: >-
-  ECCV 制品评估：面向ECCV的学术投稿与评审技能，围绕ECCV 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECCV 产物评估"
+description_zh: "规划 ECCV 论文的代码、模型和数据发布：投稿时随补充材料提交密封匿名压缩包且不能链接作者公开仓库，6 月录用后有约十周时间准备公开版本，并与 ECVA 镜像和 Springer 论文保持一致。"
 examples_zh:
-  - 使用ECCV 制品评估处理此任务
-  - 帮我将ECCV 制品评估应用到当前项目中
+  - "ECCV 投稿时我的代码仓库能放链接吗？帮我准备匿名补充压缩包"
+  - "ECCV 论文录用后，帮我规划从 6 月到 9 月会议前的代码和模型公开发布步骤"
 ---
 
 # ECCV Artifact Evaluation

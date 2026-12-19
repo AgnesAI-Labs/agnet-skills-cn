@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing network flow data with netflow for this task
   - Help me apply analyzing network flow data with netflow to my current project
-name_zh: "分析网络 FLOW 数据 Netflow"
-description_zh: >-
-  分析网络 FLOW 数据 Netflow：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NetFlow 流量数据分析"
+description_zh: "解析 NetFlow v9 和 IPFIX 流记录，用 Python netflow 库解码并建立流量基线，通过统计分析识别异常字节数、连接时长和周期性时间模式，检测端口扫描、数据外泄和 C2 beacon 回连。"
 examples_zh:
-  - 使用分析网络 FLOW 数据 Netflow处理此任务
-  - 帮我将分析网络 FLOW 数据 Netflow应用到当前项目中
+  - "分析这批 NetFlow 记录，找出周期性回连的 C2 beaconing 和端口扫描"
+  - "用净流量数据建个基线，找出字节数和连接时长异常的流"
 ---
 
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psci literature positioning for this task
   - Help me apply psci literature positioning to my current project
-name_zh: "PSCI 文献定位"
-description_zh: >-
-  PSCI 文献定位：面向Psychological Science的学术投稿与评审技能，围绕PSCI 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学文献定位"
+description_zh: "在《心理科学》（Psychological Science）极紧的字数预算下定位文献：参考文献约 40 条，引言与讨论合计仅 2000 词，必须几段内点明空白、贡献与广泛意义。技能帮你筛选引用优先级、把增量说清楚，不撰写长篇文献综述。"
 examples_zh:
-  - 使用PSCI 文献定位处理此任务
-  - 帮我将PSCI 文献定位应用到当前项目中
+  - "我的《心理科学》引言超出 2000 词，帮我压缩文献并突出空白与贡献"
+  - "审稿人说我的贡献不够清晰，帮我重新定位这篇 Psychological Science 稿件"
 ---
 
 # Literature Positioning (psci-literature-positioning)

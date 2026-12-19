@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm sigkdd conference on knowledge discovery and data mining for this task
   - Help me apply acm sigkdd conference on knowledge discovery and data mining to my current project
-name_zh: "ACM Sigkdd 会议 Knowledge 发现与数据挖掘"
-description_zh: >-
-  ACM Sigkdd 会议 Knowledge 发现与数据挖掘：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigkdd 会议 Knowledge 发现与数据挖掘提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGKDD 数据挖掘会议匹配"
+description_zh: "判断数据挖掘、应用数据科学、大规模学习与知识发现类稿件是否适合投 ACM SIGKDD（KDD），关注新颖性、规模、可复现性和实际收益，并提供投稿检查、贡献框定与拒稿风险判断。"
 examples_zh:
-  - 使用ACM Sigkdd 会议 Knowledge 发现与数据挖掘处理此任务
-  - 帮我将ACM Sigkdd 会议 Knowledge 发现与数据挖掘应用到当前项目中
+  - "我的图挖掘应用论文适合投 KDD 吗？"
+  - "KDD 投稿前帮我看下这篇稿子的贡献框定和可复现性够不够"
 ---
 
 # ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)

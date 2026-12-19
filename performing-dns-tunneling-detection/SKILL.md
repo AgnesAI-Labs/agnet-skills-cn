@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing dns tunneling detection for this task
   - Help me apply performing dns tunneling detection to my current project
-name_zh: "执行 DNS Tunneling 检测"
-description_zh: >-
-  执行 DNS Tunneling 检测：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DNS 隧道检测"
+description_zh: "通过计算 DNS 查询名的香农熵、分析查询长度分布、检查 TXT 记录载荷和子域基数，使用 scapy 做抓包分析与统计判定，从正常解析流量中识别隐蔽的 DNS 隧道外带通道。"
 examples_zh:
-  - 使用执行 DNS Tunneling 检测处理此任务
-  - 帮我将执行 DNS Tunneling 检测应用到当前项目中
+  - "这段 DNS 抓包里子域名字符串很怪，帮我跑一遍熵值分析看看是不是隧道"
+  - "用 scapy 写个检测脚本，从 PCAP 中识别 DNS 隧道外带行为的指标"
 ---
 
 # Performing DNS Tunneling Detection

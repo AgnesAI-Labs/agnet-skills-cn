@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing scada hmi security assessment for this task
   - Help me apply performing scada hmi security assessment to my current project
-name_zh: "执行 SCADA HMI 安全评估"
-description_zh: >-
-  执行 SCADA HMI 安全评估：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SCADA HMI 安全评估"
+description_zh: "评估 SCADA 人机界面系统安全，检查 Web 型 HMI、瘦客户端配置、认证机制以及 HMI 与 PLC 之间的通信通道，对照 IEC 62443 和 NIST SP 800-82 识别漏洞。"
 examples_zh:
-  - 使用执行 SCADA HMI 安全评估处理此任务
-  - 帮我将执行 SCADA HMI 安全评估应用到当前项目中
+  - "对这套 Web 型 HMI 做安全评估，检查认证、会话和到 PLC 的通信安全"
+  - "按 IEC 62443 要求审计 HMI 系统的配置弱点和默认凭据"
 ---
 
 # Performing SCADA HMI Security Assessment

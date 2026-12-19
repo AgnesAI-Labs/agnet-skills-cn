@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icdt author response for this task
   - Help me apply icdt author response to my current project
-name_zh: "ICDT 作者回复"
-description_zh: >-
-  ICDT 作者回复：面向ICDT的学术投稿与评审技能，围绕ICDT 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDT 审稿回复"
+description_zh: "回应 ICDT 审稿人，核心是首轮 revise-and-resubmit：返回一篇补上每个证明漏洞的修订稿并写清改动位置，同时保持匿名、把审稿人每条意见对应到修订 PDF 里的具体修改，并确认当轮是否还有简短的作者评论环节。"
 examples_zh:
-  - 使用ICDT 作者回复处理此任务
-  - 帮我将ICDT 作者回复应用到当前项目中
+  - "ICDT 首轮给了 revise and resubmit，帮我逐条对应审稿人指出的证明漏洞写修订说明"
+  - "ICDT 审稿人说我引理 3 的界有问题，答复里该怎么写才不越改越乱"
 ---
 
 # ICDT Author Response

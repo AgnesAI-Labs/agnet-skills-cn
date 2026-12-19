@@ -15,11 +15,10 @@ examples:
   - Use jpart rebuttal for this task
   - Help me apply jpart rebuttal to my current project
 name_zh: "JPART 审稿回复"
-description_zh: >-
-  JPART 审稿回复：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "针对 JPART 详细且具建设性的返修意见起草逐条回复信与修改计划，在回应每位审稿人的同时守住公共管理理论贡献，让编辑确信修改收敛。"
 examples_zh:
-  - 使用JPART 审稿回复处理此任务
-  - 帮我将JPART 审稿回复应用到当前项目中
+  - "收到 JPART 的返修决定，帮我写逐条回复信并保住理论贡献"
+  - "JPART 审稿意见很长，帮我整理解读并按优先级修改"
 ---
 
 # R&R Rebuttal (jpart-rebuttal)

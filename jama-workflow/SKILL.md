@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jama workflow for this task
   - Help me apply jama workflow to my current project
-name_zh: "JAMA 工作流程"
-description_zh: >-
-  JAMA 工作流程：面向JAMA的学术投稿与评审技能，围绕JAMA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 项目流程"
+description_zh: "作为 JAMA 稿件的流程路由器，按作者所处阶段判断该调用哪个 jama 专项技能，安排从范围评估到审稿回复的临床稿件推进顺序；只分流，不替代专项技能。"
 examples_zh:
-  - 使用JAMA 工作流程处理此任务
-  - 帮我将JAMA 工作流程应用到当前项目中
+  - "我在准备投 JAMA 的原创研究，现在卡在选刊评估，接下来按什么顺序推进"
+  - "帮我把 JAMA 稿件从选题范围、统计到修改回复的流程排一下，现在该用哪个技能"
 ---
 
 # JAMA Manuscript Workflow (jama-workflow)

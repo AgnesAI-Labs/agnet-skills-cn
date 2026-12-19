@@ -14,12 +14,11 @@ tags:
 examples:
   - Use corl supplementary for this task
   - Help me apply corl supplementary to my current project
-name_zh: "CORL 补充材料"
-description_zh: >-
-  CORL 补充材料：面向CoRL的学术投稿与评审技能，围绕CORL 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 补充材料"
+description_zh: "组装 CoRL 补充材料：强烈建议的 3 分钟左右、上限 250 MB 的概览视频，同一 PDF 内的可选附录，代码和数据附件，以及所有内容的匿名化，并说明 PMLR 不收视频对 camera-ready 的影响。"
 examples_zh:
-  - 使用CORL 补充材料处理此任务
-  - 帮我将CORL 补充材料应用到当前项目中
+  - "帮我写一个 CoRL 概览视频脚本并控制在 250 MB 以内"
+  - "CoRL 的附录、视频和代码附件该怎么分工和匿名化？"
 ---
 
 # CoRL Supplementary Material

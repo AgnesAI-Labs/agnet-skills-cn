@@ -15,12 +15,11 @@ tags:
 examples:
   - Use issues in agricultural economy for this task
   - Help me apply issues in agricultural economy to my current project
-name_zh: "Issues Agricultural Economy 技能"
-description_zh: >-
-  Issues Agricultural Economy 技能：面向中文社会科学期刊的学术投稿与评审技能，围绕Issues Agricultural Economy 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业经济问题投稿定位"
+description_zh: "《农业经济问题》是 1980 年创刊、农业农村部主管的农经综合月刊，本技能帮作者判断粮食安全、农业补贴保险、合作社、农村金融、农民收入、农业绿色发展等三农稿件是否匹配，并按该刊的选题框架、写作风格、双向匿名与收审稿费政策改写定位，同时提示官网复核和直接拒稿风险点。"
 examples_zh:
-  - 使用Issues Agricultural Economy 技能处理此任务
-  - 帮我将Issues Agricultural Economy 技能应用到当前项目中
+  - "我这篇讲农业保险补贴的稿子适合投《农业经济问题》吗？"
+  - "帮我把这篇通用经管论文改成《农业经济问题》喜欢的三农政策问题意识和框架"
 ---
 
 # 《农业经济问题》投稿（issues-in-agricultural-economy）

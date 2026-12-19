@@ -14,12 +14,11 @@ tags:
 examples:
   - Use msom workflow for this task
   - Help me apply msom workflow to my current project
-name_zh: "MSOM 工作流程"
-description_zh: >-
-  MSOM 工作流程：面向Manufacturing and Service Operations Management的学术投稿与评审技能，围绕MSOM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "M&SOM 投稿流程"
+description_zh: "“M&SOM”（Manufacturing & Service Operations Management）稿件推进的路由器：按当前阶段判断下一步该调用哪个 msom-* 子技能，把选题、写作、识别与审稿回复串起来，适合不确定下一步或整个工作流混乱时使用。"
 examples_zh:
-  - 使用MSOM 工作流程处理此任务
-  - 帮我将MSOM 工作流程应用到当前项目中
+  - "我的 M&SOM 稿件写完了引言，接下来该做哪一步？"
+  - "准备投 M&SOM，帮我排一下从选题到审稿回复的完整工作流"
 ---
 
 # Manufacturing & Service Operations Management Workflow (msom-workflow)

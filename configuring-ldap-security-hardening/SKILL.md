@@ -14,12 +14,11 @@ tags:
 examples:
   - Use configuring ldap security hardening for this task
   - Help me apply configuring ldap security hardening to my current project
-name_zh: "配置 LDAP 安全加固"
-description_zh: >-
-  配置 LDAP 安全加固：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "LDAP 安全加固"
+description_zh: "加固 LDAP 目录服务以防凭据收集、LDAP 注入、匿名绑定和通道绑定绕过，强制启用 LDAPS、通道绑定和 LDAP 签名，并完善 ACL 与 LDAP 攻击监控。"
 examples_zh:
-  - 使用配置 LDAP 安全加固处理此任务
-  - 帮我将配置 LDAP 安全加固应用到当前项目中
+  - "帮我们检查并加固 LDAP 配置，强制 LDAPS、LDAP 签名和通道绑定"
+  - "审计 Active Directory 的 LDAP 设置，看看有没有允许匿名绑定或未签名连接的漏洞"
 ---
 # Configuring LDAP Security Hardening
 

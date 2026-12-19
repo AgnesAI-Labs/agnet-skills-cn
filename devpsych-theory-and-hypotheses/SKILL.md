@@ -15,12 +15,11 @@ tags:
 examples:
   - Use devpsych theory and hypotheses for this task
   - Help me apply devpsych theory and hypotheses to my current project
-name_zh: "Devpsych 理论与假设"
-description_zh: >-
-  Devpsych 理论与假设：面向Developmental Psychology的学术投稿与评审技能，围绕Devpsych 理论与假设提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "发展心理学理论与假设"
+description_zh: "陈述《发展心理学》稿件的发展理论与年龄分级假设：明确变化机制和预期变化形态，提出关于年龄效应、个体内轨迹或机制的定向假设，并在 JARS 框架下清晰区分验证性与探索性分析，适合撰写理论框架、假设和预分析计划。"
 examples_zh:
-  - 使用Devpsych 理论与假设处理此任务
-  - 帮我将Devpsych 理论与假设应用到当前项目中
+  - "帮我为发展心理学稿件写出关于变化机制和年龄分级的定向假设"
+  - "审稿人说这篇稿子没理论，帮我补发展理论和验证性/探索性分析的区分"
 ---
 
 # Developmental Theory & Hypotheses (devpsych-theory-and-hypotheses)

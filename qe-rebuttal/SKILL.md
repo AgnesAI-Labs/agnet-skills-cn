@@ -14,12 +14,11 @@ tags:
 examples:
   - Use qe rebuttal for this task
   - Help me apply qe rebuttal to my current project
-name_zh: "QE 审稿回复"
-description_zh: >-
-  QE 审稿回复：面向Quantitative Economics的学术投稿与评审技能，围绕QE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "定量经济学审稿回复"
+description_zh: "收到《定量经济学》（QE）的修改重投或有条件大修决定后，制定修订策略并撰写答复信：QE 的处理联合主编会在信中给审稿意见排序，明确哪些是必须回应的约束项、哪些可选，修订窗口通常约 12 个月。技能只组织修订和答复，不重做分析。"
 examples_zh:
-  - 使用QE 审稿回复处理此任务
-  - 帮我将QE 审稿回复应用到当前项目中
+  - "QE 给了修改机会，两位审稿人意见冲突，帮我制定修订优先级并写回复信"
+  - "帮我解读 Quantitative Economics 处理编辑的来信，确定哪些意见必须满足并规划 12 个月修订"
 ---
 
 # Rebuttal & Revision (qe-rebuttal)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use kdd experiments for this task
   - Help me apply kdd experiments to my current project
-name_zh: "KDD 实验"
-description_zh: >-
-  KDD 实验：面向KDD的学术投稿与评审技能，围绕KDD 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "KDD 实验设计"
+description_zh: "设计或审计 KDD 论文的实证部分，同时覆盖质量提升、可扩展规模、计算开销与机制归因四条证据轴，保证时序切分无泄漏、消融能隔离机制、基线调参对称，并规划 ADS 轨道的上线后测量。"
 examples_zh:
-  - 使用KDD 实验处理此任务
-  - 帮我将KDD 实验应用到当前项目中
+  - "帮我检查 KDD 论文的实验部分有没有时序泄漏和调参不公平"
+  - "帮我给 ADS 投稿设计一套能通过评审质检的上线后效果测量方案"
 ---
 
 # KDD Experiments

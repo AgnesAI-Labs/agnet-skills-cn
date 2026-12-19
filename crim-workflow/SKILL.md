@@ -14,12 +14,11 @@ tags:
 examples:
   - Use crim workflow for this task
   - Help me apply crim workflow to my current project
-name_zh: "CRIM 工作流程"
-description_zh: >-
-  CRIM 工作流程：面向Criminology的学术投稿与评审技能，围绕CRIM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "犯罪学投稿流程"
+description_zh: "Criminology 投稿的总入口，按科研生命周期和文章类型（Article 或 Research Note）把用户路由到对应的 crim 子技能，并首先确认稿件是否有犯罪学理论或测量贡献而非只报告相关关系。"
 examples_zh:
-  - 使用CRIM 工作流程处理此任务
-  - 帮我将CRIM 工作流程应用到当前项目中
+  - "我准备投 Criminology，该从哪个流程开始？"
+  - "帮我判断这份犯罪学初稿的阶段和文章类型，再告诉我用哪个子技能"
 ---
 
 # Criminology Workflow Router (crim-workflow)

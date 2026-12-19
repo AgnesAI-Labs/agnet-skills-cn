@@ -15,12 +15,11 @@ tags:
 examples:
   - Use usenixsec author response for this task
   - Help me apply usenixsec author response to my current project
-name_zh: "Usenixsec 作者回复"
-description_zh: >-
-  Usenixsec 作者回复：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 审稿回复"
+description_zh: "处理 USENIX Security 审稿意见：撰写能经受线上 PC 讨论的反驳信，应对审稿中途被标记的伦理内容修改要求，以及在 Accepted on Shepherd Approval 决定后与 shepherd 协作完成修订。"
 examples_zh:
-  - 使用Usenixsec 作者回复处理此任务
-  - 帮我将Usenixsec 作者回复应用到当前项目中
+  - "USENIX Security 审稿人要求补充伦理内容说明，回复信该怎么写？"
+  - "我拿到 Accepted on Shepherd Approval，接下来该怎么和 shepherd 沟通修订？"
 ---
 
 # USENIX Security Author Response

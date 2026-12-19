@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx storage python for this task
   - Help me apply telnyx storage python to my current project
-name_zh: "Telnyx 存储 Python"
-description_zh: >-
-  Telnyx 存储 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 云存储（Python）"
+description_zh: "用 Python SDK 操作 Telnyx Storage 的 S3 兼容接口，管理云存储桶与对象，涵盖桶的创建列举、对象上传下载和删除等常见场景。"
 examples_zh:
-  - 使用Telnyx 存储 Python处理此任务
-  - 帮我将Telnyx 存储 Python应用到当前项目中
+  - "用 Python SDK 列一下 Telnyx Storage 里所有存储桶和对象"
+  - "帮我用 Python 把本地文件上传到 Telnyx Storage 的指定桶里"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

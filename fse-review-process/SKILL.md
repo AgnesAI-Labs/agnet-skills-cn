@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fse review process for this task
   - Help me apply fse review process to my current project
-name_zh: "FSE 审稿流程"
-description_zh: >-
-  FSE 审稿流程：面向FSE的学术投稿与评审技能，围绕FSE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 审稿流程"
+description_zh: "说明 ESEC/FSE 的评审机制：重度双盲评审、带早期拒稿的程序委员会模式、Accept、Major Revision 与 Reject 三类决定、PACMSE 期刊式返修轮次，以及它与 ICSE 周期和 ISSTA 轮次的区别。"
 examples_zh:
-  - 使用FSE 审稿流程处理此任务
-  - 帮我将FSE 审稿流程应用到当前项目中
+  - "FSE 的 Major Revision 算不算软拒？流程和普通会议有什么不同？"
+  - "帮我理解 ESEC/FSE 的重度双盲审稿和决定类别"
 ---
 
 # FSE Review Process

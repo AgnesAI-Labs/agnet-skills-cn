@@ -18,12 +18,11 @@ tags:
 examples:
   - Use acm sigplan international conference on functional programming for this task
   - Help me apply acm sigplan international conference on functional programming to my current project
-name_zh: "ACM Sigplan 国际会议 Functional Programming"
-description_zh: >-
-  ACM Sigplan 国际会议 Functional Programming：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigplan 国际会议 Functional Programming提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGPLAN ICFP 会议匹配"
+description_zh: "面向函数式编程国际会议 ACM SIGPLAN ICFP，判断函数式编程、类型系统、语义、编译器与定理证明等稿件是否对口，强调技术深度和语言社区相关性，并提供投稿周期检查与审稿回复建议。"
 examples_zh:
-  - 使用ACM Sigplan 国际会议 Functional Programming处理此任务
-  - 帮我将ACM Sigplan 国际会议 Functional Programming应用到当前项目中
+  - "这篇依赖类型语言论文适合投 ICFP 吗？"
+  - "ICFP 审稿人通常会挑哪些毛病，帮我提前看看"
 ---
 
 # ACM SIGPLAN International Conference on Functional Programming (ICFP)

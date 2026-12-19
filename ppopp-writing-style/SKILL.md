@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ppopp writing style for this task
   - Help me apply ppopp writing style to my current project
-name_zh: "PPOPP 写作风格"
-description_zh: >-
-  PPOPP 写作风格：面向PPoPP的学术投稿与评审技能，围绕PPOPP 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 写作风格"
+description_zh: "起草或收紧 PPoPP 论文的行文与结构：按双栏 acmart sigplan 版式和正文加图表 10 页的预算组织，开头即讲清并发正确性与可扩展性主张，呈现加速比曲线和核心扫描，并遵循并行编程领域的表达惯例。"
 examples_zh:
-  - 使用PPOPP 写作风格处理此任务
-  - 帮我将PPOPP 写作风格应用到当前项目中
+  - "帮我按 PPoPP 风格改引言，让第一页就点明并发正确性和扩展性主张"
+  - "我的 PPoPP 论文加速比图放在第 8 页，怎么调整结构让前 10 页更完整？"
 ---
 
 # PPoPP Writing Style

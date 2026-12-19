@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arsoc workflow for this task
   - Help me apply arsoc workflow to my current project
-name_zh: "ARSOC 工作流程"
-description_zh: >-
-  ARSOC 工作流程：面向Annual Review of Sociology的学术投稿与评审技能，围绕ARSOC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学年度评论投稿流程"
+description_zh: "《社会学年度评论》约稿综述的项目流程路由，按阶段（选题、争取约稿、读文献、搭框架、全面平衡、写作、交付、修订）指引该调用哪个 arsoc-* 子技能。"
 examples_zh:
-  - 使用ARSOC 工作流程处理此任务
-  - 帮我将ARSOC 工作流程应用到当前项目中
+  - "刚开始准备社会学年度评论的综述，整个流程该从哪个技能开始？"
+  - "社会学年度评论综述写到一半不确定下一步用哪个技能，帮我导航一下"
 ---
 
 # ARSoc Workflow Router (arsoc-workflow)

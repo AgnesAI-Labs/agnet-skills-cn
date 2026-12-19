@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the journal of religion for this task
   - Help me apply the journal of religion to my current project
-name_zh: "期刊宗教"
-description_zh: >-
-  期刊宗教：面向英文人文期刊的学术投稿与评审技能，围绕期刊宗教提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "宗教杂志期刊匹配"
+description_zh: "判断宗教学稿件是否适合投芝加哥大学出版社的《宗教杂志》（The Journal of Religion）：覆盖神学、宗教哲学、宗教伦理、宗教史和宗教与文化，兼收建构性、分析性与历史性研究，评估论证证据、体例要求与选刊建议。"
 examples_zh:
-  - 使用期刊宗教处理此任务
-  - 帮我将期刊宗教应用到当前项目中
+  - "这篇比较基督教与佛教伦理的论文适合投 The Journal of Religion 吗"
+  - "按《宗教杂志》的标准帮我评估这篇宗教史稿件的论证和文献基础"
 ---
 
 # The Journal of Religion (the-journal-of-religion)

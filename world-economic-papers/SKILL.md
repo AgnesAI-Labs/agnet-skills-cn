@@ -15,12 +15,11 @@ tags:
 examples:
   - Use world economic papers for this task
   - Help me apply world economic papers to my current project
-name_zh: "世界经济 Papers"
-description_zh: >-
-  世界经济 Papers：面向中文社会科学期刊的学术投稿与评审技能，围绕世界经济 Papers提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济文汇投稿匹配"
+description_zh: "面向复旦大学《世界经济文汇》的选刊与改写工具，梳理该刊国际经济、国际金融与开放宏观的选题偏好、双向匿名审稿、摘要 200 字与 3 个关键词、音序参考文献等体例及高频拒稿风险。"
 examples_zh:
-  - 使用世界经济 Papers处理此任务
-  - 帮我将世界经济 Papers应用到当前项目中
+  - "帮我看看这篇国际金融论文投《世界经济文汇》的参数：摘要字数、关键词和参考文献排序"
+  - "我这个开放宏观的选题适不适合《世界经济文汇》，常被拒稿的点有哪些"
 ---
 
 # 《世界经济文汇》投稿（world-economic-papers）

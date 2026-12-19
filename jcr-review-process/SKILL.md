@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcr review process for this task
   - Help me apply jcr review process to my current project
-name_zh: "JCR 审稿流程"
-description_zh: >-
-  JCR 审稿流程：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志审稿流程"
+description_zh: "解释 Journal of Consumer Research 的评审与决定机制：双匿名评审、共同编辑—领域编辑—审稿人的结构、决定信的字面含义，以及来自不同学科的审稿人各自看重什么。"
 examples_zh:
-  - 使用JCR 审稿流程处理此任务
-  - 帮我将JCR 审稿流程应用到当前项目中
+  - "刚收到 JCR 的决定信，帮我读懂共同编辑和领域编辑各自的意思"
+  - "投 Journal of Consumer Research 之前想了解双匿名评审的流程和各学科审稿人的口味"
 ---
 
 # Review Process (jcr-review-process)

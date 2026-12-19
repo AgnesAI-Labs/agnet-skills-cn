@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icde submission for this task
   - Help me apply icde submission to my current project
-name_zh: "ICDE 投稿"
-description_zh: >-
-  ICDE 投稿：面向ICDE的学术投稿与评审技能，围绕ICDE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDE 投稿检查"
+description_zh: "审查 IEEE ICDE 研究赛道的投稿准备：选择投稿轮次、Microsoft CMT 设置与利益冲突声明、IEEE 12 页格式与单盲要求、补充材料可用性、六月与十一月两轮日程、直接拒稿触发项，以及数据工程系统论文最后一周的提交顺序。"
 examples_zh:
-  - 使用ICDE 投稿处理此任务
-  - 帮我将ICDE 投稿应用到当前项目中
+  - "帮我核对 ICDE 投稿的 12 页 IEEE 格式和 CMT 上的冲突声明"
+  - "ICDE 有六月和十一月两轮，我的实验还没做完该选哪一轮？"
 ---
 
 # ICDE Submission

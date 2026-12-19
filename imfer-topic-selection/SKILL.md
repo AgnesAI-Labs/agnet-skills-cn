@@ -15,12 +15,11 @@ tags:
 examples:
   - Use imfer topic selection for this task
   - Help me apply imfer topic selection to my current project
-name_zh: "IMFER 选题定位"
-description_zh: >-
-  IMFER 选题定位：面向IMF Economic Review的学术投稿与评审技能，围绕IMFER 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMF Economic Review 选题定位"
+description_zh: "判断一个问题是否适合投 IMF Economic Review：要求国际宏观金融问题兼具真实政策相关性和 IMF 项目或全球机构受众，能在汇率资本流动、全球失衡、主权债务、危机传染等主题上说出政策意义。"
 examples_zh:
-  - 使用IMFER 选题定位处理此任务
-  - 帮我将IMFER 选题定位应用到当前项目中
+  - "我的研究是干净的国别实证，但不确定够不够投 IMF Economic Review，帮我评估选题"
+  - "帮我判断这个关于主权债务和资本流动的题目适不适合 IMF Economic Review 的选题口味"
 ---
 
 # Topic Selection (imfer-topic-selection)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbes tables figures for this task
   - Help me apply jbes tables figures to my current project
-name_zh: "JBES 表格与图表"
-description_zh: >-
-  JBES 表格与图表：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》图表制作"
+description_zh: "设计《商业与经济统计杂志》（JBES）方法论文的模拟表和图表，使 size、power、coverage 与实证结果对统计学者和应用经济学家都清晰可读，并标明 DGP、样本量、重复次数与名义水平。"
 examples_zh:
-  - 使用JBES 表格与图表处理此任务
-  - 帮我将JBES 表格与图表应用到当前项目中
+  - "我的 JBES 模拟表格太密，帮我重排成能一眼看出 size 和 power 的表格"
+  - "帮我检查 JBES 图表是否缺基线对比和置信带，并补全表注信息"
 ---
 
 # Tables & Figures (jbes-tables-figures)

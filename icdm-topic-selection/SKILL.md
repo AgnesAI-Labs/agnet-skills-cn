@@ -16,11 +16,10 @@ examples:
   - Use icdm topic selection for this task
   - Help me apply icdm topic selection to my current project
 name_zh: "ICDM 选题定位"
-description_zh: >-
-  ICDM 选题定位：面向ICDM的学术投稿与评审技能，围绕ICDM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否契合 ICDM 并选择研究、应用或 Blue Sky 赛道：看重具名数据挖掘机理、明确挖掘任务、强基线以及可扩展性或发现有效性，并在 KDD、SDM、CIKM、WSDM、WWW、ICDE 与机器学习会议之间按贡献类型和截止日历做取舍。"
 examples_zh:
-  - 使用ICDM 选题定位处理此任务
-  - 帮我将ICDM 选题定位应用到当前项目中
+  - "我的图异常检测论文该投 ICDM 还是 KDD？"
+  - "ICDM 的研究赛道、应用赛道和 Blue Sky 赛道分别适合什么样的工作"
 ---
 
 # ICDM Topic Selection

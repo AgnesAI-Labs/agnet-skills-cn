@@ -17,12 +17,11 @@ tags:
 examples:
   - Use international conference on advanced visual interfaces for this task
   - Help me apply international conference on advanced visual interfaces to my current project
-name_zh: "国际会议高级视觉 Interfaces"
-description_zh: >-
-  国际会议高级视觉 Interfaces：面向计算机科学会议的学术投稿与评审技能，围绕国际会议高级视觉 Interfaces提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AVI 视觉界面会议匹配"
+description_zh: "判断视觉交互、信息界面、交互式可视化、多模态界面和设计工具论文是否适合投 AVI：强调界面新颖性与具体用户或任务证据，并提供投稿周期核查、审稿回复策略和桌拒风险提示。"
 examples_zh:
-  - 使用国际会议高级视觉 Interfaces处理此任务
-  - 帮我将国际会议高级视觉 Interfaces应用到当前项目中
+  - "我的多模态交互界面论文适合投 AVI 吗？"
+  - "按 AVI 的评审标准帮我检查这篇可视化设计研究的用户证据"
 ---
 
 # International Conference on Advanced Visual Interfaces (AVI)

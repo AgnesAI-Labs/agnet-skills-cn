@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cre style for this task
   - Help me apply cre style to my current project
-name_zh: "CRE 风格"
-description_zh: >-
-  CRE 风格：面向China Rural Economy的学术投稿与评审技能，围绕CRE 风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国农村经济语言风格"
+description_zh: "打磨《中国农村经济》稿件的语言与修辞：清除空洞意义和“加强完善推进”四件套，用农户机制替代方法堆砌，统一时态、人称与 CSSCI 体例，并让表格数字落到农户经济含义。"
 examples_zh:
-  - 使用CRE 风格处理此任务
-  - 帮我将CRE 风格应用到当前项目中
+  - "我的稿子读起来像三农政策文件，按《中国农村经济》风格帮我润色"
+  - "帮我把文中“具有重要意义”和四件套建议改成有数据支撑的表述"
 ---
 
 # 语言风格（cre-style）

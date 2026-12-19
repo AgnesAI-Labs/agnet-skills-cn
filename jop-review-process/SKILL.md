@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jop review process for this task
   - Help me apply jop review process to my current project
-name_zh: "JOP 审稿流程"
-description_zh: >-
-  JOP 审稿流程：面向Journal of Politics的学术投稿与评审技能，围绕JOP 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治学杂志审稿流程"
+description_zh: "了解《政治学杂志》（JOP）如何评估稿件：双盲评审、针对一般读者兴趣和契合度的编辑初筛、偏高效的审稿流程，以及最终录用以复现分析员核查为条件。"
 examples_zh:
-  - 使用JOP 审稿流程处理此任务
-  - 帮我将JOP 审稿流程应用到当前项目中
+  - "投 JOP 前想知道编辑初筛看什么、多久给决定，帮我梳理审稿流程"
+  - "JOP 的审稿人说方法没问题但兴趣不够，帮我理解编辑口中的一般读者兴趣标准"
 ---
 
 # Review Process (jop-review-process)

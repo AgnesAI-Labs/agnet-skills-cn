@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing authenticated scan with openvas for this task
   - Help me apply performing authenticated scan with openvas to my current project
-name_zh: "执行 Authenticated 扫描 Openvas"
-description_zh: >-
-  执行 Authenticated 扫描 Openvas：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OpenVAS 认证扫描"
+description_zh: "用 OpenVAS/Greenbone Vulnerability Management 配置并执行认证（凭据）漏洞扫描，通过 SSH、SMB 或 ESXi 凭据登录目标主机，深度检测本地漏洞、缺失补丁和错误配置，发现量通常比非认证扫描多 10-50 倍。"
 examples_zh:
-  - 使用执行 Authenticated 扫描 Openvas处理此任务
-  - 帮我将执行 Authenticated 扫描 Openvas应用到当前项目中
+  - "用 OpenVAS 对这几台 Linux 服务器配 SSH 凭据做认证漏洞扫描"
+  - "GVM 里怎么配置 SMB 凭据并跑一次 Windows 主机的认证扫描"
 ---
 
 # Performing Authenticated Scan with OpenVAS

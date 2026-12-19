@@ -19,12 +19,11 @@ tags:
 examples:
   - Use ieee international conference on acoustics speech and signal processing for this task
   - Help me apply ieee international conference on acoustics speech and signal processing to my current project
-name_zh: "IEEE 国际会议 Acoustics Speech 信号处理"
-description_zh: >-
-  IEEE 国际会议 Acoustics Speech 信号处理：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际会议 Acoustics Speech 信号处理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 投稿适配"
+description_zh: "评估信号处理论文是否适合投 IEEE 声学、语音与信号处理国际会议（ICASSP），覆盖信号处理、语音、音频、图像与通信信号方法，要求数学框架清晰且有可复现的实证验证。"
 examples_zh:
-  - 使用IEEE 国际会议 Acoustics Speech 信号处理处理此任务
-  - 帮我将IEEE 国际会议 Acoustics Speech 信号处理应用到当前项目中
+  - "我的阵列信号处理论文适合投 ICASSP 吗？"
+  - "按 ICASSP 的要求检查这篇音频论文的数学框架和实验可复现性"
 ---
 
 # IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)

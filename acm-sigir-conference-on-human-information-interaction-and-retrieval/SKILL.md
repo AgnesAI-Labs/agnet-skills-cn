@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm sigir conference on human information interaction and retrieval for this task
   - Help me apply acm sigir conference on human information interaction and retrieval to my current project
-name_zh: "ACM SIGIR 会议人机信息交互 Retrieval"
-description_zh: >-
-  ACM SIGIR 会议人机信息交互 Retrieval：面向计算机科学会议的学术投稿与评审技能，围绕ACM SIGIR 会议人机信息交互 Retrieval提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR CHIIR 会议匹配"
+description_zh: "判断人机信息交互与检索方向的研究（搜索行为、交互式检索、探索式搜索、以用户为中心的 IR）是否适合投 ACM SIGIR CHIIR，并说明该会如何要求把用户行为与交互设计纳入证据，附带投稿周期与审稿回复建议。"
 examples_zh:
-  - 使用ACM SIGIR 会议人机信息交互 Retrieval处理此任务
-  - 帮我将ACM SIGIR 会议人机信息交互 Retrieval应用到当前项目中
+  - "我的交互式检索用户实验适合投 CHIIR 吗？"
+  - "CHIIR 对搜索行为研究的证据要求是什么，帮我对照检查一下"
 ---
 
 # ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR)

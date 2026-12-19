@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing aes encryption for data at rest for this task
   - Help me apply implementing aes encryption for data at rest to my current project
-name_zh: "实施 AES 加密数据 REST"
-description_zh: >-
-  实施 AES 加密数据 REST：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "静态数据 AES 加密实施"
+description_zh: "指导按 FIPS 197 实施 AES-256-GCM 的静态数据加密，覆盖密钥派生、IV/nonce 管理和认证加密，适用于文件与数据存储加密部署、合规控制建立及安全评估中的实现审查。"
 examples_zh:
-  - 使用实施 AES 加密数据 REST处理此任务
-  - 帮我将实施 AES 加密数据 REST应用到当前项目中
+  - "用 Python 给这个存储用户资料的数据库设计一套 AES-256-GCM 加密方案，包括 IV 和密钥管理"
+  - "审查这份加密代码有没有 IV 重用、密钥派生不当等问题"
 ---
 # Implementing AES Encryption for Data at Rest
 

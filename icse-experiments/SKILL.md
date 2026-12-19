@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icse experiments for this task
   - Help me apply icse experiments to my current project
-name_zh: "ICSE 实验"
-description_zh: >-
-  ICSE 实验：面向ICSE的学术投稿与评审技能，围绕ICSE 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSE 实验设计"
+description_zh: "设计或审查 ICSE 研究赛道论文的评估：受试对象与基准选择、基线公平性、软件工程审稿人期待的统计检验与效应量、定性方法的严谨性、面向 AI 技术的消融，以及以威胁为中心的研究设计。"
 examples_zh:
-  - 使用ICSE 实验处理此任务
-  - 帮我将ICSE 实验应用到当前项目中
+  - "ICSE 审稿人质疑我的对比基线没有实际运行，帮我重新设计实验和统计检验"
+  - "我的 ICSE 论文用了访谈这种定性方法，该怎么满足评审对严谨性的要求"
 ---
 
 # ICSE Experiments

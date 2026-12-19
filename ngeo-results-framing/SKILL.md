@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ngeo results framing for this task
   - Help me apply ngeo results framing to my current project
-name_zh: "NGEO Results 定位"
-description_zh: >-
-  NGEO Results 定位：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO Results 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》结果框定"
+description_zh: "当 Nature Geoscience 的结果正确但核心推进和跨学科意义还不够清晰时，帮助确立“一个主推进”的叙事，并写出以“Here we show”开头的摘要。技能会把次要发现降为佐证或移入补充材料，避免开篇写成按时间记录的科考或模型运行报告。"
 examples_zh:
-  - 使用NGEO Results 定位处理此任务
-  - 帮我将NGEO Results 定位应用到当前项目中
+  - "我的 Nature Geoscience 稿件发现很多但主线不清，帮我定一个核心推进"
+  - "帮我按 Nature Geoscience 的写法重写摘要，把带来地球系统新认识的那句话放前面"
 ---
 
 # Nature Geoscience Results Framing (ngeo-results-framing)

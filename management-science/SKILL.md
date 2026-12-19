@@ -14,12 +14,11 @@ tags:
 examples:
   - Use management science for this task
   - Help me apply management science to my current project
-name_zh: "管理科学"
-description_zh: >-
-  管理科学：面向英文社会科学期刊的学术投稿与评审技能，围绕管理科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学选刊定位"
+description_zh: "评估运营、金融、信息系统、营销、决策分析、行为与战略稿件是否适合 INFORMS 旗舰刊 Management Science，考察其跨系部门制下的匹配度、方法与证据门槛、体例和桌拒风险。"
 examples_zh:
-  - 使用管理科学处理此任务
-  - 帮我将管理科学应用到当前项目中
+  - "我这篇定价与竞争实证适合投 Management Science 的哪个系别"
+  - "帮我判断这篇信息系统论文是投 Management Science 还是 ISR"
 ---
 
 # Management Science (management-science)

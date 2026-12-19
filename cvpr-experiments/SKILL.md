@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cvpr experiments for this task
   - Help me apply cvpr experiments to my current project
-name_zh: "CVPR 实验"
-description_zh: >-
-  CVPR 实验：面向CVPR的学术投稿与评审技能，围绕CVPR 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CVPR 实验设计"
+description_zh: "设计或审查 CVPR 论文的实验方案：在算力匹配公平原则下选基准和基线，补齐审稿人视为必需的消融实验、定性结果与失败案例证据，给出与 Compute Reporting Form 挂钩的效率指标，并在多个数据集上验证泛化性，回答有效、为何有效、何时失败、成本多少。"
 examples_zh:
-  - 使用CVPR 实验处理此任务
-  - 帮我将CVPR 实验应用到当前项目中
+  - "帮我按 CVPR 的标准审查实验部分，看看基线算力是否对齐、消融够不够"
+  - "CVPR 审稿人一定会看消融和失败案例，帮我设计这两组实验和效率报告"
 ---
 
 # CVPR Experiments

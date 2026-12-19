@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmcb tables figures for this task
   - Help me apply jmcb tables figures to my current project
-name_zh: "JMCB 表格与图表"
-description_zh: >-
-  JMCB 表格与图表：面向Journal of Money Credit and Banking的学术投稿与评审技能，围绕JMCB 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币信贷与银行杂志图表制作"
+description_zh: "制作能独立回答问题的 JMCB 图表：IRF 图、系数与事件研究图、银行资产负债表和回归表，清楚标注冲击、单位、期限和经济显著性。"
 examples_zh:
-  - 使用JMCB 表格与图表处理此任务
-  - 帮我将JMCB 表格与图表应用到当前项目中
+  - "我这 JMCB 的 IRF 图没有写清冲击和单位，帮我补齐图例和置信带"
+  - "帮我重排 JMCB 回归表，标出头列主结果并加上经济幅度解读"
 ---
 
 # Tables and Figures (jmcb-tables-figures)

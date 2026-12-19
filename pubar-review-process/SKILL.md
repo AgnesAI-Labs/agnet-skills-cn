@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pubar review process for this task
   - Help me apply pubar review process to my current project
-name_zh: "PUBAR 审稿流程"
-description_zh: >-
-  PUBAR 审稿流程：面向Public Administration Review的学术投稿与评审技能，围绕PUBAR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共行政评论审稿流程"
+description_zh: "了解《公共行政评论》（PAR）如何评估稿件：双盲评审、对契合度、范围和实践相关性的初审筛查、拒绝/大修/小修/录用的决定谱、实践启示部分的角色以及稿件类型。帮助设定预期并让论文经得起评审，不负责联系编辑。"
 examples_zh:
-  - 使用PUBAR 审稿流程处理此任务
-  - 帮我将PUBAR 审稿流程应用到当前项目中
+  - "投稿前帮我按 PAR 的初审标准做一次风险筛查，看看会不会因实践相关性不足被拒"
+  - "帮我理解《公共行政评论》的决定信，以及 Evidence for Practice 在评审中的作用"
 ---
 
 # Review Process (pubar-review-process)

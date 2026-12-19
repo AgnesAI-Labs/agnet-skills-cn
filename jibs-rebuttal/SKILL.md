@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jibs rebuttal for this task
   - Help me apply jibs rebuttal to my current project
-name_zh: "JIBS 审稿回复"
-description_zh: >-
-  JIBS 审稿回复：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JIBS 国际商务研究杂志审稿回复"
+description_zh: "规划《国际商务研究杂志》（JIBS）修回：按领域编辑的信排定优先级，执行审稿人要求的跨国测量、共同方法偏差和动态内生性分析，并在回复中引用相关的方法社论。"
 examples_zh:
-  - 使用JIBS 审稿回复处理此任务
-  - 帮我将JIBS 审稿回复应用到当前项目中
+  - "收到 JIBS 的大修意见，审稿人要求补测量不变性和内生性检验，帮我安排修订和回复信"
+  - "回复信里怎么引用 JIBS 的 From the Editors 方法社论来支持我的做法？"
 ---
 
 # R&R Revision & Response Letter (jibs-rebuttal)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conbio review process for this task
   - Help me apply conbio review process to my current project
-name_zh: "Conbio 审稿流程"
-description_zh: >-
-  Conbio 审稿流程：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学审稿流程"
+description_zh: "解释《Conservation Biology》如何评估稿件：2014 年起的双盲评审、编辑部对范围/新颖性/保护相关性的初筛、编委会结构、决定类别以及 Registered Reports 途径，适合投稿前预判直接拒稿理由或理解决定信。"
 examples_zh:
-  - 使用Conbio 审稿流程处理此任务
-  - 帮我将Conbio 审稿流程应用到当前项目中
+  - "我的稿子投 Conservation Biology 前会被编辑直接拒吗？"
+  - "帮我解释 Conservation Biology 的双盲审稿流程和 Registered Reports 该怎么走"
 ---
 
 # Review Process (conbio-review-process)

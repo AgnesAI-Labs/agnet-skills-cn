@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sf rebuttal for this task
   - Help me apply sf rebuttal to my current project
-name_zh: "SF 审稿回复"
-description_zh: >-
-  SF 审稿回复：面向Social Forces的学术投稿与评审技能，围绕SF 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》审稿回复"
+description_zh: "指导撰写《社会力量》修改后再审的回复信，逐条回应审稿人对方法严谨性与普遍意义的关切，在说服审稿人的同时保持修改篇幅不超过含文献1万字和10个图表面板。"
 examples_zh:
-  - 使用SF 审稿回复处理此任务
-  - 帮我将SF 审稿回复应用到当前项目中
+  - "收到 Social Forces 的修改后再审意见，帮我写逐条回复信"
+  - "按《社会力量》R&R 的要求，把审稿人的方法学质疑转成修改清单并控制在10个图表内"
 ---
 
 # R&R Rebuttal (sf-rebuttal)

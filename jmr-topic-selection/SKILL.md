@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmr topic selection for this task
   - Help me apply jmr topic selection to my current project
-name_zh: "JMR 选题定位"
-description_zh: >-
-  JMR 选题定位：面向Journal of Marketing Research的学术投稿与评审技能，围绕JMR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销研究杂志选题定位"
+description_zh: "检验一个营销问题是否契合《营销研究杂志》（JMR）——AMA 旗下偏方法与建模的旗舰刊，并把它与偏管理导向的 Journal of Marketing、偏解析的 Marketing Science 和偏消费者理论的 JCR 区分开，锁定同时过得了严格性与实质贡献两道门槛的选题。"
 examples_zh:
-  - 使用JMR 选题定位处理此任务
-  - 帮我将JMR 选题定位应用到当前项目中
+  - "我的营销选题适合投 JMR、Marketing Science 还是 Journal of Marketing？"
+  - "这个发现管理上很有意思但理论上说不清，帮我判断能不能过 JMR 的选题门槛"
 ---
 
 # Topic Selection & JMR Fit (jmr-topic-selection)

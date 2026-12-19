@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting cloud threats with guardduty for this task
   - Help me apply detecting cloud threats with guardduty to my current project
-name_zh: "检测云威胁 Guardduty"
-description_zh: >-
-  检测云威胁 Guardduty：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Amazon GuardDuty 云威胁检测"
+description_zh: "部署并运营 Amazon GuardDuty，开启 S3、EKS、EC2 运行时监控和 Lambda 等保护计划，解读发现严重级别，并用 EventBridge 和 Lambda 搭建自动化响应和事件处置流程。"
 examples_zh:
-  - 使用检测云威胁 Guardduty处理此任务
-  - 帮我将检测云威胁 Guardduty应用到当前项目中
+  - "帮我在新 AWS 账户上启用 GuardDuty 的 S3、EKS 和 EC2 运行时监控"
+  - "用 EventBridge 和 Lambda 为 GuardDuty 的高危发现配置自动隔离响应"
 ---
 
 # Detecting Cloud Threats with GuardDuty

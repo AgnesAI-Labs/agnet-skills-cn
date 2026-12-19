@@ -15,12 +15,11 @@ tags:
 examples:
   - Use finance and trade economics for this task
   - Help me apply finance and trade economics to my current project
-name_zh: "金融 TRADE 经济"
-description_zh: >-
-  金融 TRADE 经济：面向中文社会科学期刊的学术投稿与评审技能，围绕金融 TRADE 经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济期刊定位"
+description_zh: "面向《财贸经济》的选刊定位与改写指导：判断财政税收、地方债、国内贸易流通与开放贸易稿件是否契合这本中国社科院财经战略研究院主办的月刊，并提示仅网络投稿、正文匿名、题名 20 字以内与顺序编码制等要求。"
 examples_zh:
-  - 使用金融 TRADE 经济处理此任务
-  - 帮我将金融 TRADE 经济应用到当前项目中
+  - "我的地方债与消费流通论文适合投《财贸经济》吗？"
+  - "帮我把这篇贸易政策稿件改写成符合《财贸经济》匿名投稿要求的版本"
 ---
 
 # 《财贸经济》投稿（finance-and-trade-economics）

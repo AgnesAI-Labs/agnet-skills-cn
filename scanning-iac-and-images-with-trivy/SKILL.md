@@ -15,12 +15,11 @@ tags:
 examples:
   - Use scanning iac and images with trivy for this task
   - Help me apply scanning iac and images with trivy to my current project
-name_zh: "扫描 IAC 镜像 Trivy"
-description_zh: >-
-  扫描 IAC 镜像 Trivy：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Trivy IaC 与镜像综合扫描"
+description_zh: "用 Trivy 的 vuln、misconfig、secret 和 license 扫描器检查容器镜像、Terraform/CloudFormation/Kubernetes 清单、文件系统、Git 仓库和 SBOM，在 CI/CD 中作为安全门禁并在违规时令构建失败。"
 examples_zh:
-  - 使用扫描 IAC 镜像 Trivy处理此任务
-  - 帮我将扫描 IAC 镜像 Trivy应用到当前项目中
+  - "在 apply 之前用 Trivy 扫一下这些 Terraform 和 Kubernetes 清单里的错误配置"
+  - "帮我写个 CI 步骤，用 Trivy 同时扫镜像和 IaC，发现高危就失败"
 ---
 # Scanning IaC and Images with Trivy
 

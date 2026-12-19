@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeg data analysis for this task
   - Help me apply jeg data analysis to my current project
-name_zh: "JEG 数据分析"
-description_zh: >-
-  JEG 数据分析：面向Journal of Economic Growth的学术投稿与评审技能，围绕JEG 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济增长杂志数据分析"
+description_zh: "构建或审查《经济增长杂志》稿件的经验估计与校准：跨国及次国家面板、历史数据、收敛回归、校准模型与转移路径，以及 Conley 空间推断、稳健性和可复现性检查。"
 examples_zh:
-  - 使用JEG 数据分析处理此任务
-  - 帮我将JEG 数据分析应用到当前项目中
+  - "帮我检查这篇跨国增长面板的样本构建、合并规则和 Conley 标准误"
+  - "理论稿里的校准和转移路径怎么做敏感性和稳健性检查才达 JEG 标准"
 ---
 
 # Data Analysis (jeg-data-analysis)

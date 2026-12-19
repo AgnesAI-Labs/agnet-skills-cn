@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cscw author response for this task
   - Help me apply cscw author response to my current project
-name_zh: "CSCW 作者回复"
-description_zh: >-
-  CSCW 作者回复：面向CSCW的学术投稿与评审技能，围绕CSCW 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 作者答复"
+description_zh: "收到 CSCW 的 Revise and Resubmit 或 Revise for External Review 后，先把审稿人的每条要求整理成分类台账（采纳、换种做法、拒绝），把可能需要数月的修订当作项目推进，再写给同一批审稿人看的逐条答复信。"
 examples_zh:
-  - 使用CSCW 作者回复处理此任务
-  - 帮我将CSCW 作者回复应用到当前项目中
+  - "收到 CSCW 的 R&R 了，帮我逐条梳理三位审稿人的要求并排修订优先级"
+  - "CSCW 返修要写答复信，哪些审稿意见可以直接说明不采纳的理由？"
 ---
 
 # CSCW Author Response

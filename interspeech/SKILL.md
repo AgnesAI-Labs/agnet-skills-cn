@@ -13,12 +13,11 @@ tags:
 examples:
   - Use interspeech for this task
   - Help me apply interspeech to my current project
-name_zh: "Interspeech 技能"
-description_zh: >-
-  Interspeech 技能：面向计算机科学会议的学术投稿与评审技能，围绕Interspeech 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 会议匹配"
+description_zh: "判断语音识别、语音合成、副语言、口语对话、音频语言建模和语音资源论文是否适合投 INTERSPEECH：要求有音频特有的评估、数据集和错误分析，并覆盖会议定位、投稿周期、审稿回复与桌拒风险。"
 examples_zh:
-  - 使用Interspeech 技能处理此任务
-  - 帮我将Interspeech 技能应用到当前项目中
+  - "我的音频语言建模论文适合投 INTERSPEECH 吗？"
+  - "帮我按 INTERSPEECH 的标准评估这篇口语对话工作的音频评估设计"
 ---
 
 # INTERSPEECH (INTERSPEECH)

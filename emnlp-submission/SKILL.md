@@ -14,12 +14,11 @@ tags:
 examples:
   - Use emnlp submission for this task
   - Help me apply emnlp submission to my current project
-name_zh: "EMNLP 投稿"
-description_zh: >-
-  EMNLP 投稿：面向EMNLP的学术投稿与评审技能，围绕EMNLP 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EMNLP 投稿检查"
+description_zh: "在 ACL Rolling Review 截稿前审查 EMNLP 投稿：ACL 模板、8 页长文/4 页短文上限、必填 Limitations、Responsible NLP checklist 及桌拒执行、无需匿名期的匿名化、会议偏好与互审义务。"
 examples_zh:
-  - 使用EMNLP 投稿处理此任务
-  - 帮我将EMNLP 投稿应用到当前项目中
+  - "明天 ARR 截稿，帮我检查这篇 EMNLP 长文有没有超 8 页、Limitations 有没有填"
+  - "EMNLP 投稿要填 Responsible NLP checklist 和匿名，帮我按 ARR 规则逐项核对"
 ---
 
 # EMNLP Submission

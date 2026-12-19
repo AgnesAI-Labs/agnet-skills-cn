@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jole submission for this task
   - Help me apply jole submission to my current project
-name_zh: "JOLE 投稿"
-description_zh: >-
-  JOLE 投稿：面向Journal of Labor Economics的学术投稿与评审技能，围绕JOLE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "劳动经济学杂志投稿检查"
+description_zh: "通过 Editorial Manager 向《劳动经济学杂志》（JOLE）提交前的最终预检：核对非匿名标题页、全部作者信息、100 词摘要、20,000 词软上限、Chicago 作者—年份参考文献和不可退投稿费等要求。"
 examples_zh:
-  - 使用JOLE 投稿处理此任务
-  - 帮我将JOLE 投稿应用到当前项目中
+  - "明天要交 JOLE 了，帮我按投稿检查清单核对标题页、摘要字数和 Chicago 引用格式"
+  - "帮我看这篇准备投 Journal of Labor Economics 的稿件是否为单盲非匿名格式、文件是否齐全"
 ---
 
 # Submission Preflight (jole-submission)

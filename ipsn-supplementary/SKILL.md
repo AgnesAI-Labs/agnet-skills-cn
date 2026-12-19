@@ -15,11 +15,10 @@ examples:
   - Use ipsn supplementary for this task
   - Help me apply ipsn supplementary to my current project
 name_zh: "IPSN 补充材料"
-description_zh: >-
-  IPSN 补充材料：面向IPSN的学术投稿与评审技能，围绕IPSN 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "划分 IPSN 论文正文、产物、附录与 demo/poster 之间的内容归属：在 12 页 ACM 双栏篇幅内保留决定录用与否的关键证据，把补充材料保持双盲，安排数据集发布，并决定传感系统论文哪些内容该留在正文、哪些进产物包。"
 examples_zh:
-  - 使用IPSN 补充材料处理此任务
-  - 帮我将IPSN 补充材料应用到当前项目中
+  - "我的 IPSN 论文有 14 页，帮我想想哪些内容该移出正文、哪些必须留下"
+  - "IPSN 的补充材料和产物包要怎么区分，哪些内容不能只放附录？"
 ---
 
 # IPSN Supplementary

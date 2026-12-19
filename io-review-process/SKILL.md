@@ -15,12 +15,11 @@ tags:
 examples:
   - Use io review process for this task
   - Help me apply io review process to my current project
-name_zh: "IO 审稿流程"
-description_zh: >-
-  IO 审稿流程：面向International Organization的学术投稿与评审技能，围绕IO 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织审稿流程"
+description_zh: "解释 International Organization 如何评审稿件：双盲同行评审、专家 IR 审稿人、匿名意见返回作者、决定与 R&R 流程，以及该刊在最终录用前对定量结果和形式证明的独特核验步骤。"
 examples_zh:
-  - 使用IO 审稿流程处理此任务
-  - 帮我将IO 审稿流程应用到当前项目中
+  - "International Organization 从条件录用到最终录用还要核验什么？"
+  - "帮我了解 IO 的双盲审稿和 R&R 流程，好安排投稿与修改时间"
 ---
 
 # Review Process (io-review-process)

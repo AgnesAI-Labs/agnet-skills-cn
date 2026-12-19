@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpart workflow for this task
   - Help me apply jpart workflow to my current project
-name_zh: "JPART 工作流程"
-description_zh: >-
-  JPART 工作流程：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPART 项目流程"
+description_zh: "JPART 投稿流程的入口路由器：按生命周期阶段把作者引导到对应 JPART 子技能，并始终以该刊的核心检验——公共管理理论贡献而非单纯实证发现——来把关。"
 examples_zh:
-  - 使用JPART 工作流程处理此任务
-  - 帮我将JPART 工作流程应用到当前项目中
+  - "刚开始准备 JPART 投稿，帮我判断现在该用哪个子技能"
+  - "我的 JPART 论文被说图表理论都不够，帮梳理修改路线"
 ---
 
 # JPART Workflow Router (jpart-workflow)

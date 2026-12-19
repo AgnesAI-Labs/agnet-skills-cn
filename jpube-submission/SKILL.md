@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpube submission for this task
   - Help me apply jpube submission to my current project
-name_zh: "JPUBE 投稿"
-description_zh: >-
-  JPUBE 投稿：面向Journal of Public Economics的学术投稿与评审技能，围绕JPUBE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共经济学杂志投稿检查"
+description_zh: "JPubE 经 Editorial Manager 投稿前的最终核对：165 美元投稿费（学生 82.5 美元，转投可免）、单匿名评审、250 词摘要、作者-年份参考文献、可编辑源文件、SSRN 选项和 AI 使用披露。只查格式与手续，不负责内容。"
 examples_zh:
-  - 使用JPUBE 投稿处理此任务
-  - 帮我将JPUBE 投稿应用到当前项目中
+  - "明天投 JPubE，帮我把摘要字数、参考文献格式和投稿费减免核对一遍"
+  - "我是学生，投稿费能减半吗？投稿系统还需要哪些文件"
 ---
 
 # Submission Preflight (jpube-submission)

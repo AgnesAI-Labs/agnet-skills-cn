@@ -15,12 +15,11 @@ tags:
 examples:
   - Use colt artifact evaluation for this task
   - Help me apply colt artifact evaluation to my current project
-name_zh: "COLT 制品评估"
-description_zh: >-
-  COLT 制品评估：面向COLT的学术投稿与评审技能，围绕COLT 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLT 产物评估"
+description_zh: "说明 COLT 没有 artifact track 或徽章，真正的制品是证明附录；指导作者做证明验证检查、为数值内容提供可选代码、使用形式化工具辅助，并在录用后发布脚本。"
 examples_zh:
-  - 使用COLT 制品评估处理此任务
-  - 帮我将COLT 制品评估应用到当前项目中
+  - "COLT 没有 artifact 评审，帮我检查证明附录的可验证性并规划代码附件"
+  - "帮我按 COLT 的证明即制品思路安排附录里的引理、假设和外部结果引用"
 ---
 
 # COLT Artifact Evaluation

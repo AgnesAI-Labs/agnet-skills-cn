@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hlr thesis and contribution for this task
   - Help me apply hlr thesis and contribution to my current project
-name_zh: "HLR 论点与贡献"
-description_zh: >-
-  HLR 论点与贡献：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR 论点与贡献提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论论点与贡献"
+description_zh: "把哈佛法律评论选题打磨成原创、规范且有后果的法律主张，明确说出“论点是什么、为什么重要”，避免写成平铺直叙的教义综述，让读者一眼看到规范收益；不做查新或搭建论证结构。"
 examples_zh:
-  - 使用HLR 论点与贡献处理此任务
-  - 帮我将HLR 论点与贡献应用到当前项目中
+  - "我关于算法歧视的 HLR 文章只会描述法律现状，帮我提炼一句有规范力度和后果的核心主张"
+  - "编辑问 so what，帮我把这篇法律的教义分析收束成可辩论的中心论点"
 ---
 
 # Thesis and Contribution (hlr-thesis-and-contribution)

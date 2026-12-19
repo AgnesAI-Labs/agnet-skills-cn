@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jegeo referee strategy for this task
   - Help me apply jegeo referee strategy to my current project
-name_zh: "JEGEO 审稿策略"
-description_zh: >-
-  JEGEO 审稿策略：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志审稿人策略"
+description_zh: "《经济地理学杂志》的审稿通常由经济学家与地理学家配对。本技能预判两方审稿人的不同攻击面，规划现在就要做的稳健性与图表工作、可留到修改期的内容，并考虑审稿人推荐与回避。"
 examples_zh:
-  - 使用JEGEO 审稿策略处理此任务
-  - 帮我将JEGEO 审稿策略应用到当前项目中
+  - "这篇稿子偏经济学传统，地理学审稿人会怎么攻击？帮我提前补强"
+  - "投稿 JEG 前帮我模拟经济学家和地理学家两位审稿人各自的质疑"
 ---
 
 # Referee Strategy (jegeo-referee-strategy)

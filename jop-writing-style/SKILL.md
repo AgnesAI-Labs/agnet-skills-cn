@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jop writing style for this task
   - Help me apply jop writing style to my current project
-name_zh: "JOP 写作风格"
-description_zh: >-
-  JOP 写作风格：面向Journal of Politics的学术投稿与评审技能，围绕JOP 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治学杂志写作规范"
+description_zh: "调整《政治学杂志》（JOP）稿件的行文、长度与格式：JOP 按页数计而非按词计，研究论文 35 页、短文 10 页，双倍行距 12 号字且计入注释、参考文献和图表，并遵守双盲下的 JOP 格式指南。"
 examples_zh:
-  - 使用JOP 写作风格处理此任务
-  - 帮我将JOP 写作风格应用到当前项目中
+  - "帮我把这篇 JOP 稿件压进 35 页，连注释和参考文献都算在内"
+  - "JOP 稿件需要按格式指南和双盲要求润色排版，帮我把行文和篇幅一起调整"
 ---
 
 # Writing Style & Length (jop-writing-style)

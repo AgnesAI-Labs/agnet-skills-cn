@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecopol theory model for this task
   - Help me apply ecopol theory model to my current project
-name_zh: "Ecopol 理论模型"
-description_zh: >-
-  Ecopol 理论模型：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策理论构建"
+description_zh: "为 Economic Policy 稿件构建或收紧支撑政策逻辑的概念框架或定量模型：保持模型简洁诚实且对政策读者可读，说清哪个假设驱动了核心数字，避免机械过度复杂。"
 examples_zh:
-  - 使用Ecopol 理论模型处理此任务
-  - 帮我将Ecopol 理论模型应用到当前项目中
+  - "我的 EP 实证结果需要模型映射到福利或政策成本，帮我搭一个简洁的框架"
+  - "我的定量政策模型对非专家太晦涩，讨论人会问为什么要这么多机制，帮我精简并讲清关键假设"
 ---
 
 # Theory and Model Craft (ecopol-theory-model)

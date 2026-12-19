@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing packet injection attack for this task
   - Help me apply performing packet injection attack to my current project
-name_zh: "执行 Packet 注入攻击"
-description_zh: >-
-  执行 Packet 注入攻击：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "数据包注入攻击测试"
+description_zh: "在授权安全评估中使用 Scapy、hping3 和 Nemesis 构造并注入自定义网络数据包，测试防火墙规则、IDS 检测、协议解析和网络栈对畸形及伪造流量的容错能力。"
 examples_zh:
-  - 使用执行 Packet 注入攻击处理此任务
-  - 帮我将执行 Packet 注入攻击应用到当前项目中
+  - "用 Scapy 构造带特定标志位和伪造源地址的包，测试我们的防火墙规则和反欺骗控制"
+  - "注入一批畸形分片包，看看 IDS 能不能检测到并评估协议栈健壮性"
 ---
 # Performing Packet Injection Attack
 

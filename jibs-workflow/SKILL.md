@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jibs workflow for this task
   - Help me apply jibs workflow to my current project
-name_zh: "JIBS 工作流程"
-description_zh: >-
-  JIBS 工作流程：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际商务研究杂志项目流程"
+description_zh: "JIBS 稿件的流程路由入口：根据稿件所处的选题、理论、写作、图表或审稿回复阶段，指出下一步应使用哪个 jibs-* 子技能，不替代具体技能的工作。"
 examples_zh:
-  - 使用JIBS 工作流程处理此任务
-  - 帮我将JIBS 工作流程应用到当前项目中
+  - "我的 JIBS 稿子理论部分写完了，下一步该做图表还是先改写作"
+  - "刚开始准备投 JIBS，帮我理一下从选题到回复审稿意见的完整顺序"
 ---
 
 # Journal of International Business Studies Workflow (jibs-workflow)

@@ -15,11 +15,10 @@ examples:
   - Use iclr supplementary for this task
   - Help me apply iclr supplementary to my current project
 name_zh: "ICLR 补充材料"
-description_zh: >-
-  ICLR 补充材料：面向ICLR的学术投稿与评审技能，围绕ICLR 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 OpenReview 规则组织 ICLR 的附录、补充文件、匿名代码与数据、修订 PDF、私有链接和讨论期更新：决定正文与附录的内容分工，标注讨论期修订让审稿人快速找到改动，并打包录用后仍属于永久公开记录的匿名产物。"
 examples_zh:
-  - 使用ICLR 补充材料处理此任务
-  - 帮我将ICLR 补充材料应用到当前项目中
+  - "ICLR 论文里哪些推导和额外实验该放正文附录，哪些该做成补充文件？"
+  - "讨论期我上传了修订 PDF，怎么在附录里标注改动让审稿人一眼看到"
 ---
 
 # ICLR Supplementary

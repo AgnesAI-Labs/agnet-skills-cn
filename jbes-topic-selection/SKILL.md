@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbes topic selection for this task
   - Help me apply jbes topic selection to my current project
-name_zh: "JBES 选题定位"
-description_zh: >-
-  JBES 选题定位：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》选题定位"
+description_zh: "判断项目是否适合《商业与经济统计杂志》（JBES），用方法创新加实证相关的标准在投入前完成适配测试；不负责发展方法本身。"
 examples_zh:
-  - 使用JBES 选题定位处理此任务
-  - 帮我将JBES 选题定位应用到当前项目中
+  - "我这个有方法创新但应用只有玩具例子的项目，适合投 JBES 吗"
+  - "帮我按 JBES 的标准评估这个机器学习统计方法是否兼具新意和实证价值"
 ---
 
 # Topic / Scope Fit (jbes-topic-selection)

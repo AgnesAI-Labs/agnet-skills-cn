@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jama scope fit for this task
   - Help me apply jama scope fit to my current project
-name_zh: "JAMA SCOPE 契合"
-description_zh: >-
-  JAMA SCOPE 契合：面向JAMA的学术投稿与评审技能，围绕JAMA SCOPE 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 范围与重要性匹配"
+description_zh: "在投入完整投稿前判断临床研究能否达到 JAMA 的总体医学重要性门槛，评估与 JAMA 的契合度和文章类型是否匹配；不负责研究设计或写作。"
 examples_zh:
-  - 使用JAMA SCOPE 契合处理此任务
-  - 帮我将JAMA SCOPE 契合应用到当前项目中
+  - "这个结果感觉太专科了，帮我判断够不够 JAMA 的总体医学重要性"
+  - "我该投 JAMA 正刊、JAMA 子刊还是专科期刊，帮我做范围匹配评估"
 ---
 
 # Scope & Importance Fit (jama-scope-fit)

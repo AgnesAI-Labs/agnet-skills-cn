@@ -15,12 +15,11 @@ tags:
 examples:
   - Use isca author response for this task
   - Help me apply isca author response to my current project
-name_zh: "ISCA 作者回复"
-description_zh: >-
-  ISCA 作者回复：面向ISCA的学术投稿与评审技能，围绕ISCA 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISCA 审稿回复"
+description_zh: "在 ISCA 反驳与修改合一的三周窗口内组织应对：先按三周内能真正解决的问题给审稿意见分诊，决定做纯文字反驳还是带新实验的修订版，写出能在程序委员会会议上帮论文争取支持者的回复，并避开浪费窗口的错误。"
 examples_zh:
-  - 使用ISCA 作者回复处理此任务
-  - 帮我将ISCA 作者回复应用到当前项目中
+  - "ISCA 给了三周反驳加修改时间，帮我把审稿意见按值不值得补实验分个优先级"
+  - "反驳窗口期间我该只写信还是改论文？帮我把回复结构写成能争取 PC 支持者的样子"
 ---
 
 # ISCA Author Response

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prl supplementary for this task
   - Help me apply prl supplementary to my current project
-name_zh: "PRL 补充材料"
-description_zh: >-
-  PRL 补充材料：面向Physical Review Letters的学术投稿与评审技能，围绕PRL 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报补充材料"
+description_zh: "在 Physical Review Letters（PRL）正文与补充材料之间划分内容：Letter 必须能独立读懂，SM 只能支撑而不能承载核心主张，推导细节、扩展数据和方法说明可放进 SM。技能帮助组织补充材料并检查「不看 SM 也能理解结果」这一硬性要求，不撰写正文。"
 examples_zh:
-  - 使用PRL 补充材料处理此任务
-  - 帮我将PRL 补充材料应用到当前项目中
+  - "我的 PRL 稿子篇幅超了，帮我把推导和扩展数据整理成规范的补充材料"
+  - "检查一下我这份物理评论快报稿件，正文有没有哪个关键结论必须看 SM 才能懂"
 ---
 
 # PRL Supplemental Material (prl-supplementary)

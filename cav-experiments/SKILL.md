@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cav experiments for this task
   - Help me apply cav experiments to my current project
-name_zh: "CAV 实验"
-description_zh: >-
-  CAV 实验：面向CAV的学术投稿与评审技能，围绕CAV 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CAV 实验设计"
+description_zh: "设计或审查 CAV 验证论文的实证评估，使用 SV-COMP、SMT-COMP、HWMCC、VNN-COMP 等标准基准集、固定版本且资源限制对等的基线求解器、超时主导下的 cactus/scatter 报告、soundness 交叉检查与证明见证。"
 examples_zh:
-  - 使用CAV 实验处理此任务
-  - 帮我将CAV 实验应用到当前项目中
+  - "帮我审查 CAV 论文的 benchmark 选择和基线求解器资源限制是否公平"
+  - "CAV 验证实验该怎么报告超时情况和 cactus 图？"
 ---
 
 # CAV Experiments

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use acm conference on intelligent user interfaces for this task
   - Help me apply acm conference on intelligent user interfaces to my current project
-name_zh: "ACM 会议 Intelligent 用户 Interfaces"
-description_zh: >-
-  ACM 会议 Intelligent 用户 Interfaces：面向计算机科学会议的学术投稿与评审技能，围绕ACM 会议 Intelligent 用户 Interfaces提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM IUI 智能用户界面会议匹配"
+description_zh: "AI 增强交互、自适应界面、推荐界面与可解释交互类论文的 ACM IUI 匹配评估：给出贡献定位、证据门槛、投稿周期核查、审稿回复准备和桌拒风险判断。"
 examples_zh:
-  - 使用ACM 会议 Intelligent 用户 Interfaces处理此任务
-  - 帮我将ACM 会议 Intelligent 用户 Interfaces应用到当前项目中
+  - "我这篇可解释推荐界面的用户实验适合投 IUI 吗？"
+  - "帮我按 IUI 的偏好重写这篇自适应界面论文，突出智能交互贡献"
 ---
 
 # ACM Conference on Intelligent User Interfaces (IUI)

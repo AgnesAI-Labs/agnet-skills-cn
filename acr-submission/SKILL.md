@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acr submission for this task
   - Help me apply acr submission to my current project
-name_zh: "ACR 投稿"
-description_zh: >-
-  ACR 投稿：面向Accounting Research的学术投稿与评审技能，围绕ACR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究投稿检查"
+description_zh: "面向《会计研究》的投稿前预检：核对当页脚注体例、著者—出版年制参考文献、200–300 字摘要与 3–8 个关键词、不低于 16000 字的篇幅、学会网站线上投稿、双向匿名及作者署名等细节，并提示以官网最新投稿指南为准。"
 examples_zh:
-  - 使用ACR 投稿处理此任务
-  - 帮我将ACR 投稿应用到当前项目中
+  - "投稿《会计研究》前帮我核对脚注体例、参考文献格式和摘要字数"
+  - "《会计研究》的线上投稿系统和署名限制有哪些要注意的？"
 ---
 
 # 投稿前 preflight（acr-submission）

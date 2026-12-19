@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amann review process for this task
   - Help me apply amann review process to my current project
-name_zh: "AMANN 审稿流程"
-description_zh: >-
-  AMANN 审稿流程：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴审稿流程"
+description_zh: "梳理管理学会年鉴两步式流程：每年两次的提案截止与双盲提案评审、仅由编辑主导的完整综述开发流程和时间线，帮助决定何时启动并规划从提案到发表的现实进度。"
 examples_zh:
-  - 使用AMANN 审稿流程处理此任务
-  - 帮我将AMANN 审稿流程应用到当前项目中
+  - "Annals 的提案到发表一般要多久，帮我排一个现实的时间表"
+  - "Annals 提案双盲审但完整综述只由编辑把关，这对我准备材料有什么影响"
 ---
 
 # The Annals Review Process (amann-review-process)

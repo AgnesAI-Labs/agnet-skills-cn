@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ijoc tables figures for this task
   - Help me apply ijoc tables figures to my current project
-name_zh: "IJOC 表格与图表"
-description_zh: >-
-  IJOC 表格与图表：面向INFORMS Journal on Computing的学术投稿与评审技能，围绕IJOC 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJOC 图表制作"
+description_zh: "为 INFORMS Journal on Computing（IJOC）稿件设计计算类图表：性能 profile、运行时间随规模变化的曲线和结果表，让计算优势一眼可读，避免密集误导的展示方式，不生成底层结果。"
 examples_zh:
-  - 使用IJOC 表格与图表处理此任务
-  - 帮我将IJOC 表格与图表应用到当前项目中
+  - "我的求解器对比表密密麻麻没人看得懂，帮我按 IJOC 风格重做成性能 profile"
+  - "审稿人说图表看不出优势，帮我把 IJOC 的运行时间图表改清楚"
 ---
 
 # Performance Exhibits (ijoc-tables-figures)

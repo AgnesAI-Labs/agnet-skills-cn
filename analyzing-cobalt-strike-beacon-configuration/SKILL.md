@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing cobalt strike beacon configuration for this task
   - Help me apply analyzing cobalt strike beacon configuration to my current project
-name_zh: "分析 Cobalt Strike 信标配置"
-description_zh: >-
-  分析 Cobalt Strike 信标配置：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cobalt Strike Beacon 配置提取"
+description_zh: "从 PE 文件、shellcode 或内存转储中提取 Cobalt Strike Beacon 的配置，解密其 XOR 与 TLV 结构，还原 C2 服务器、通信协议、睡眠与抖动间隔、Malleable C2 配置和 watermark，帮助事件响应人员测绘攻击基础设施与归因。"
 examples_zh:
-  - 使用分析 Cobalt Strike 信标配置处理此任务
-  - 帮我将分析 Cobalt Strike 信标配置应用到当前项目中
+  - "从这个 Cobalt Strike 样本的 PE 文件里提取并解密 beacon 配置，找出 C2 地址"
+  - "分析内存转储里的 beacon 配置，看看用了哪个 Malleable profile"
 ---
 # Analyzing Cobalt Strike Beacon Configuration
 

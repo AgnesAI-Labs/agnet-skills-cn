@@ -15,11 +15,10 @@ examples:
   - Use rss writing style for this task
   - Help me apply rss writing style to my current project
 name_zh: "RSS 写作风格"
-description_zh: >-
-  RSS 写作风格：面向RSS的学术投稿与评审技能，围绕RSS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 RSS（Robotics: Science and Systems）的科学优先标准修改稿件：第一页亮出可证伪的机器人学主张、证据范围与主张匹配、如实报告失败、在 8 页上限内简洁行文，并预先回应审稿人。"
 examples_zh:
-  - 使用RSS 写作风格处理此任务
-  - 帮我将RSS 写作风格应用到当前项目中
+  - "帮我按 RSS 风格改第一页，现在主张模糊也不可证伪"
+  - "RSS 稿子 8 页上限装不下，帮我压缩并把失败结果如实写进去"
 ---
 
 # RSS Writing Style

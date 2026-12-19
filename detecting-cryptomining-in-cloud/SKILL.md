@@ -14,12 +14,11 @@ tags:
 examples:
   - Use detecting cryptomining in cloud for this task
   - Help me apply detecting cryptomining in cloud to my current project
-name_zh: "检测 Cryptomining 云"
-description_zh: >-
-  检测 Cryptomining 云：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云环境挖矿行为检测"
+description_zh: "帮助安全团队发现并响应云环境中未授权的加密货币挖矿，通过计算资源用量异常、矿池网络流量、GuardDuty CryptoCurrency 发现以及 EC2、ECS、EKS 和 Azure Automation 的运行时进程监控识别挖矿迹象。"
 examples_zh:
-  - 使用检测 Cryptomining 云处理此任务
-  - 帮我将检测 Cryptomining 云应用到当前项目中
+  - "看看 EC2 和 EKS 里有没有算力异常飙升、疑似被拿去挖矿的实例"
+  - "分析 GuardDuty 的 CryptoCurrency 发现，确认哪些主机连了矿池"
 ---
 
 # Detecting Cryptomining in Cloud

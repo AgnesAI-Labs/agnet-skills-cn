@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeem referee strategy for this task
   - Help me apply jeem referee strategy to my current project
-name_zh: "JEEM 审稿策略"
-description_zh: >-
-  JEEM 审稿策略：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志审稿人策略"
+description_zh: "投稿前或修改期预判环境经济学家审稿人的典型反应：空间排序、空间标准误、政策泄漏、假想偏差与范围不敏感，把可提前回应的稳健性检查放进正文或附录。"
 examples_zh:
-  - 使用JEEM 审稿策略处理此任务
-  - 帮我将JEEM 审稿策略应用到当前项目中
+  - "投稿 JEEM 前帮我模拟一位苛刻的环境经济学审稿人会怎么挑刺"
+  - "这篇特征价格论文最容易被 JEEM 审稿人攻击哪几点？帮我提前补上"
 ---
 
 # Referee Strategy (jeem-referee-strategy)

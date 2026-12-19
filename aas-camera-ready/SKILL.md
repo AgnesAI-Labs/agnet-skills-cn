@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aas camera ready for this task
   - Help me apply aas camera ready to my current project
-name_zh: "AAS 终稿准备"
-description_zh: >-
-  AAS 终稿准备：面向ACTA Automatica Sinica的学术投稿与评审技能，围绕AAS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自动化学报录用定稿与校样"
+description_zh: "稿件被《自动化学报》录用后的收尾清单：从匿名稿恢复作者署名、单位、基金和作者简介，套用本刊定稿模板，终校中英文摘要与 GB/T 7714 参考文献，逐处核对清样，并了解样刊与稿酬安排。"
 examples_zh:
-  - 使用AAS 终稿准备处理此任务
-  - 帮我将AAS 终稿准备应用到当前项目中
+  - "《自动化学报》录用后要交定稿了，帮我检查署名、基金和参考文献格式"
+  - "编辑发来清样了，帮我逐条核对公式编号、图表和英文摘要有没有错"
 ---
 
 # 《自动化学报》录用后定稿与校样

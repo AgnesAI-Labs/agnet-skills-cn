@@ -15,12 +15,11 @@ tags:
 examples:
   - Use social sciences in china for this task
   - Help me apply social sciences in china to my current project
-name_zh: "社会 Sciences CHINA"
-description_zh: >-
-  社会 Sciences CHINA：面向中文社会科学期刊的学术投稿与评审技能，围绕社会 Sciences CHINA提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学投稿定位"
+description_zh: "评估稿件能否投《中国社会科学》并帮助重定位：该刊是中国社科院主办的综合性社科第一刊，重思想分量而非方法复杂度，要求重大理论与现实问题、原创理论贡献和中国自主知识体系，对琐碎的技术型实证不友好。"
 examples_zh:
-  - 使用社会 Sciences CHINA处理此任务
-  - 帮我将社会 Sciences CHINA应用到当前项目中
+  - "我这篇用大数据做识别的实证稿，够不够格投《中国社会科学》"
+  - "帮我按《中国社会科学》的要求把论文重新框定为重大理论问题"
 ---
 
 # 《中国社会科学》投稿（social-sciences-in-china）

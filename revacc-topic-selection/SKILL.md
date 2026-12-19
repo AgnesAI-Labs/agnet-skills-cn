@@ -15,12 +15,11 @@ tags:
 examples:
   - Use revacc topic selection for this task
   - Help me apply revacc topic selection to my current project
-name_zh: "Revacc 选题定位"
-description_zh: >-
-  Revacc 选题定位：面向Review of Accounting Studies的学术投稿与评审技能，围绕Revacc 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAST 会计研究评论选题定位"
+description_zh: "评估研究问题是否构成《会计研究评论》（RAST）看重的、以贡献为驱动的财务会计问题，并确认它适合该刊的档案实证、分析建模或实验研究路径；同时对照 TAR、JAR、JAE、CAR 判断选刊，识别该刊容易直接拒稿的选题。"
 examples_zh:
-  - 使用Revacc 选题定位处理此任务
-  - 帮我将Revacc 选题定位应用到当前项目中
+  - "我这篇用 Compustat 做的稿子像纯金融论文，适不适合投 RAST？"
+  - "帮我在 RAST 与 TAR、JAR、JAE 之间比较，看这个会计选题最该投哪里"
 ---
 
 # Topic Selection (revacc-topic-selection)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aej microeconomics for this task
   - Help me apply aej microeconomics to my current project
-name_zh: "AEJ 微观经济学"
-description_zh: >-
-  AEJ 微观经济学：面向英文社会科学期刊的学术投稿与评审技能，围绕AEJ 微观经济学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学期刊匹配"
+description_zh: "判断微观经济理论稿件是否适合 American Economic Journal: Microeconomics：涵盖微观理论、博弈论、机制与市场设计及理论产业组织，要求定理正确、结论一般且有经济意义，定位低于顶级综合刊但同样严谨。"
 examples_zh:
-  - 使用AEJ 微观经济学处理此任务
-  - 帮我将AEJ 微观经济学应用到当前项目中
+  - "这篇拍卖机制设计论文适合投 AEJ Micro 吗？"
+  - "AEJ Micro 对理论的一般性和贡献范围有什么要求？"
 ---
 
 # American Economic Journal: Microeconomics (aej-microeconomics)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building devsecops pipeline with gitlab ci for this task
   - Help me apply building devsecops pipeline with gitlab ci to my current project
-name_zh: "构建 Devsecops 流水线 Gitlab CI"
-description_zh: >-
-  构建 Devsecops 流水线 Gitlab CI：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GitLab CI DevSecOps 流水线"
+description_zh: "在 GitLab CI/CD 中用托管安全模板接入 Semgrep、SpotBugs、Gosec、Bandit、NodeJsScan 等 SAST 扫描，以及 DAST、容器扫描、依赖扫描和密钥检测，并可用 GitLab Duo AI 分诊扫描结果。"
 examples_zh:
-  - 使用构建 Devsecops 流水线 Gitlab CI处理此任务
-  - 帮我将构建 Devsecops 流水线 Gitlab CI应用到当前项目中
+  - "帮我在 .gitlab-ci.yml 里加上 SAST、DAST 和容器扫描阶段"
+  - "用 GitLab Duo AI 分诊这批 SAST 高危告警，判断哪些是误报"
 ---
 
 # Building DevSecOps Pipeline with GitLab CI

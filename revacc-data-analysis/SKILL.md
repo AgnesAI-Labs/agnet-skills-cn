@@ -15,12 +15,11 @@ tags:
 examples:
   - Use revacc data analysis for this task
   - Help me apply revacc data analysis to my current project
-name_zh: "Revacc 数据分析"
-description_zh: >-
-  Revacc 数据分析：面向Review of Accounting Studies的学术投稿与评审技能，围绕Revacc 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAST 会计研究评论数据分析"
+description_zh: "执行并汇报《会计研究评论》（RAST）稿件的实证分析：正确选择标准误聚类方式（按公司、公司—年度双向或少量聚类处理），落实识别设计，验证会计构念，完成审稿人期待的稳健性检验，并记录 Compustat、CRSP、I/B/E/S 和审计数据的来源链条。"
 examples_zh:
-  - 使用Revacc 数据分析处理此任务
-  - 帮我将Revacc 数据分析应用到当前项目中
+  - "帮我检查 RAST 会计面板回归的标准误聚类方式，该按公司还是公司—年度双向？"
+  - "审稿人怀疑我的 Compustat 样本来源不透明，帮我补上数据来源链和稳健性"
 ---
 
 # Data Analysis & Robustness (revacc-data-analysis)

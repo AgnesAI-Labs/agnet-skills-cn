@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account reports go for this task
   - Help me apply telnyx account reports go to my current project
-name_zh: "Telnyx 账户报告 Go"
-description_zh: >-
-  Telnyx 账户报告 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户用量报表（Go）"
+description_zh: "在 Go 项目中用 Telnyx Go SDK 请求和下载账户用量报表，可按周期做账单核对与分析。"
 examples_zh:
-  - 使用Telnyx 账户报告 Go处理此任务
-  - 帮我将Telnyx 账户报告 Go应用到当前项目中
+  - "用 Go SDK 下载上个月的 Telnyx 用量报表"
+  - "用 Go 请求一份用于账单核对的报表"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

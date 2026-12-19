@@ -16,11 +16,10 @@ examples:
   - Use isr review process for this task
   - Help me apply isr review process to my current project
 name_zh: "ISR 审稿流程"
-description_zh: >-
-  ISR 审稿流程：面向Information Systems Research的学术投稿与评审技能，围绕ISR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 ISR 如何处理投稿：主编先做适配筛选，再由领域编辑主导、副编辑和审稿人参与的双匿名评审流程，帮助作者看懂决定信中的等级与修改方向，建立合理的轮次与时间预期；不负责起草回复。"
 examples_zh:
-  - 使用ISR 审稿流程处理此任务
-  - 帮我将ISR 审稿流程应用到当前项目中
+  - "ISR 的决定信里写的是大修还是小修？帮我解读一下主编和领域编辑的意思"
+  - "投 ISR 之后大概会经过哪些环节、几轮审稿、要等多久？"
 ---
 
 # Review Process (isr-review-process)

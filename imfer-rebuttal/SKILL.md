@@ -14,12 +14,11 @@ tags:
 examples:
   - Use imfer rebuttal for this task
   - Help me apply imfer rebuttal to my current project
-name_zh: "IMFER 审稿回复"
-description_zh: >-
-  IMFER 审稿回复：面向IMF Economic Review的学术投稿与评审技能，围绕IMFER 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMF Economic Review 审稿回复"
+description_zh: "收到 IMF Economic Review 的 R&R 或决定信后，规划面向学术与政策双重审稿人小组的回复信：读懂编辑信的重点排序，决定哪些让步、哪些反驳、哪些延后，并把审稿意见转成具体修改计划。"
 examples_zh:
-  - 使用IMFER 审稿回复处理此任务
-  - 帮我将IMFER 审稿回复应用到当前项目中
+  - "收到 IMF Economic Review 的 R&R，帮我按编辑信的重点起草逐条回复策略"
+  - "审稿人要求补充新的识别检验，回复信里该答应还是解释现有证据已足够？"
 ---
 
 # Rebuttal Strategy (imfer-rebuttal)

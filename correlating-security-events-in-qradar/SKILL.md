@@ -16,12 +16,11 @@ tags:
 examples:
   - Use correlating security events in qradar for this task
   - Help me apply correlating security events in qradar to my current project
-name_zh: "关联安全事件 QRadar"
-description_zh: >-
-  关联安全事件 QRadar：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "QRadar 安全事件关联"
+description_zh: "在 IBM QRadar SIEM 中用 AQL 查询、自定义关联规则、building blocks 和 offense 管理，跨网络、终端与应用日志识别多阶段攻击，并调优检测逻辑降低误报。"
 examples_zh:
-  - 使用关联安全事件 QRadar处理此任务
-  - 帮我将关联安全事件 QRadar应用到当前项目中
+  - "帮我用一个 AQL 查询梳理这个 QRadar offense 的全部关联事件和时间线"
+  - "写几条 QRadar 自定义关联规则来识别跨日志源的多阶段攻击，并压低误报"
 ---
 # Correlating Security Events in QRadar
 

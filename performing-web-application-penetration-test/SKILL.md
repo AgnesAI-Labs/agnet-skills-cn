@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing web application penetration test for this task
   - Help me apply performing web application penetration test to my current project
-name_zh: "执行 Web 应用渗透测试"
-description_zh: >-
-  执行 Web 应用渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Web 应用渗透测试"
+description_zh: "按 OWASP Web 安全测试指南（WSTG）方法系统测试 Web 应用的认证、授权、输入校验、会话管理和业务逻辑，以 Burp Suite 为主配合手工测试，发现自动扫描器找不到的漏洞。"
 examples_zh:
-  - 使用执行 Web 应用渗透测试处理此任务
-  - 帮我将执行 Web 应用渗透测试应用到当前项目中
+  - "按 OWASP WSTG 给我这个后台做一次 Web 渗透测试"
+  - "帮我测一下这个应用在认证和会话管理上有没有漏洞，Burp 已经配好"
 ---
 # Performing Web Application Penetration Test
 

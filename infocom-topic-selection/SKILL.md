@@ -15,12 +15,11 @@ tags:
 examples:
   - Use infocom topic selection for this task
   - Help me apply infocom topic selection to my current project
-name_zh: "Infocom 选题定位"
-description_zh: >-
-  Infocom 选题定位：面向INFOCOM的学术投稿与评审技能，围绕Infocom 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 选题定位"
+description_zh: "判断一项网络研究该投 IEEE INFOCOM，还是转投 SIGCOMM、NSDI、MobiCom、ICNP 或 ToN/JSAC：根据 INFOCOM 的广度、解析与优化传统以及建模与系统构建的取向做出投稿路径判断。"
 examples_zh:
-  - 使用Infocom 选题定位处理此任务
-  - 帮我将Infocom 选题定位应用到当前项目中
+  - "我的队列调度优化论文适合投 INFOCOM 还是 SIGCOMM？"
+  - "帮我判断这个网络测量项目在 INFOCOM、NSDI 和 MobiCom 之间该选哪个"
 ---
 
 # INFOCOM Topic Selection

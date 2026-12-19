@@ -16,12 +16,11 @@ tags:
 examples:
   - Use financial cryptography and data security for this task
   - Help me apply financial cryptography and data security to my current project
-name_zh: "金融 Cryptography 与数据安全"
-description_zh: >-
-  金融 Cryptography 与数据安全：面向计算机科学会议的学术投稿与评审技能，围绕金融 Cryptography 与数据安全提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FC 金融密码学与数据安全会议匹配"
+description_zh: "面向 Financial Cryptography and Data Security（FC）的选会参考：判断金融密码学、区块链、数字资产、支付系统或金融安全论文是否契合该会，解析其偏重的技术机制与经济或运营背景、证据门槛、投稿周期与回复姿态。"
 examples_zh:
-  - 使用金融 Cryptography 与数据安全处理此任务
-  - 帮我将金融 Cryptography 与数据安全应用到当前项目中
+  - "我的支付协议安全论文适合投 FC 会议吗？"
+  - "帮我对照 Financial Cryptography and Data Security 的审稿口味重写贡献定位"
 ---
 
 # Financial Cryptography and Data Security (FC)

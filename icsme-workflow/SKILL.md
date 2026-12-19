@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icsme workflow for this task
   - Help me apply icsme workflow to my current project
-name_zh: "ICSME 工作流程"
-description_zh: >-
-  ICSME 工作流程：面向ICSME的学术投稿与评审技能，围绕ICSME 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSME 项目流程"
+description_zh: "为 ICSME 投稿做项目时间管理：从选轨道、摘要注册、全文提交、早期筛选和作者答复、录用通知、IEEE Xplore 最终版到 ROSE Festival 产物评估和现场报告，并按每年一轮、没有大修的特点倒排维护演化论文的工作。"
 examples_zh:
-  - 使用ICSME 工作流程处理此任务
-  - 帮我将ICSME 工作流程应用到当前项目中
+  - "帮我按 ICSME 的年度单轮日历给这篇维护演化论文倒排计划"
+  - "ICSME 投稿被拒后没有大修机会，重新提交前该重点补哪些东西？"
 ---
 
 # ICSME Workflow

@@ -15,11 +15,10 @@ examples:
   - Use ipsn reproducibility for this task
   - Help me apply ipsn reproducibility to my current project
 name_zh: "IPSN 可复现性"
-description_zh: >-
-  IPSN 可复现性：面向IPSN的学术投稿与评审技能，围绕IPSN 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 IPSN 硬件、嵌入式与部署类产物提升可复现性：整理固件与电路板文件、固定工具链版本、保存原始轨迹和标定数据，诚实说明哪些结果只有在你的硬件上才能复现，并保证匿名包可运行且与论文数字一致。"
 examples_zh:
-  - 使用IPSN 可复现性处理此任务
-  - 帮我将IPSN 可复现性应用到当前项目中
+  - "帮我给 IPSN 的固件和测试平台整理一份可复现性清单"
+  - "论文里的能耗数字和实验包对不上，帮我核对复现包与正文是否一致"
 ---
 
 # IPSN Reproducibility

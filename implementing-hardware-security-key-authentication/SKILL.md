@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing hardware security key authentication for this task
   - Help me apply implementing hardware security key authentication to my current project
-name_zh: "实施 Hardware 安全密钥认证"
-description_zh: >-
-  实施 Hardware 安全密钥认证：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "FIDO2 硬件安全密钥认证"
+description_zh: "用 python-fido2 构建 FIDO2/WebAuthn 认证方服务器，实现注册和认证流程、YubiKey 注册、常驻密钥（可发现凭据/passkey）以及用户验证策略，用于抗钓鱼 MFA 和密码迁移。"
 examples_zh:
-  - 使用实施 Hardware 安全密钥认证处理此任务
-  - 帮我将实施 Hardware 安全密钥认证应用到当前项目中
+  - "用 python-fido2 写一个 WebAuthn 服务端，支持 YubiKey 注册和登录"
+  - "给管理员账号强制绑定 FIDO2 安全密钥，并支持用 passkey 登录"
 ---
 # Implementing Hardware Security Key Authentication
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use smr derivation and properties for this task
   - Help me apply smr derivation and properties to my current project
-name_zh: "SMR Derivation Properties 技能"
-description_zh: >-
-  SMR Derivation Properties 技能：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR Derivation Properties 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SMR 推导与性质"
+description_zh: "核查 SMR 方法论文的假设、识别与统计性质（偏差、一致性、效率、渐近性、有效条件）的理论推导，要求每个关于方法行为的断言都能从明示假设追溯出来并精简冗余证明；不负责蒙特卡洛设计或实证示例。"
 examples_zh:
-  - 使用SMR Derivation Properties 技能处理此任务
-  - 帮我将SMR Derivation Properties 技能应用到当前项目中
+  - "帮我检查这篇投 SMR 的方法论文里每个假设和定理是否前后可追溯"
+  - "SMR 审稿人说我的性质只断言没推导，帮我补全推导链"
 ---
 
 # SMR Derivation and Properties

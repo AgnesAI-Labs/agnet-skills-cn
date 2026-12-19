@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amann evidence standards for this task
   - Help me apply amann evidence standards to my current project
-name_zh: "AMANN 证据标准"
-description_zh: >-
-  AMANN 证据标准：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 证据标准提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴证据标准"
+description_zh: "在年鉴综述中评估累积证据并保持平衡：按可信度权衡相互矛盾的发现、公平呈现竞争学派的主张、客观处理作者自己的研究，判断哪些文献该纳入、哪些该取舍。"
 examples_zh:
-  - 使用AMANN 证据标准处理此任务
-  - 帮我将AMANN 证据标准应用到当前项目中
+  - "这个领域有两派结论相反的研究，帮我按 Annals 的标准权衡并说明取舍"
+  - "我自己也在这个领域发过文章，怎么在综述里公平处理不显得自吹"
 ---
 
 # Evidence Standards — Appraisal & Balance (amann-evidence-standards)

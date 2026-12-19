@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socs qualitative for this task
   - Help me apply socs qualitative to my current project
-name_zh: "SOCS Qualitative 技能"
-description_zh: >-
-  SOCS Qualitative 技能：面向Sociological Studies的学术投稿与评审技能，围绕SOCS Qualitative 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究定性路径"
+description_zh: "处理《社会学研究》的定性研究路径：田野民族志、深度访谈、扩展个案法或扎根理论，确保材料厚度、编码透明、反身性与可信度，并推动稿件从复述故事走向概念与机制提炼。"
 examples_zh:
-  - 使用SOCS Qualitative 技能处理此任务
-  - 帮我将SOCS Qualitative 技能应用到当前项目中
+  - "帮我按《社会学研究》的定性标准检查田野材料的编码和可信度"
+  - "我的定性稿像在讲故事，怎么改成有分析概念和机制的论文"
 ---
 
 # 定性路径（socs-qualitative）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socc supplementary for this task
   - Help me apply socc supplementary to my current project
-name_zh: "SOCC 补充材料"
-description_zh: >-
-  SOCC 补充材料：面向SoCC的学术投稿与评审技能，围绕SOCC 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 补充材料"
+description_zh: "划分 SoCC 论文正文与产物、附录的边界：坚持决策相关的关键证据必须留在送审页内，在 acmart 12 页或 6 页篇幅下安排补充内容，并确保补充材料同样匿名，说明云系统测量论文如何拆分正文与代码包。"
 examples_zh:
-  - 使用SOCC 补充材料处理此任务
-  - 帮我将SOCC 补充材料应用到当前项目中
+  - "SoCC 论文写不下，帮我判断哪些实验该留在正文、哪些放补充材料"
+  - "帮我按 SoCC 规则检查附录和 artifact 是否泄露身份或藏了关键证据"
 ---
 
 # SoCC Supplementary

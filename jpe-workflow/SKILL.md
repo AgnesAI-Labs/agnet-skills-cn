@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpe workflow for this task
   - Help me apply jpe workflow to my current project
-name_zh: "JPE 工作流程"
-description_zh: >-
-  JPE 工作流程：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治经济学杂志项目流程"
+description_zh: "按选题、理论模型、识别、图表、写作到审稿回复的阶段，判断下一步该调用哪个 jpe-* 子技能，并给出 JPE 投稿全流程的排序建议。只做路由指路，具体工作交给对应的专项技能。"
 examples_zh:
-  - 使用JPE 工作流程处理此任务
-  - 帮我将JPE 工作流程应用到当前项目中
+  - "我的 JPE 稿子模型已定，接下来该先做哪一步"
+  - "投 JPE 的整个流程帮我排一下顺序，从选题到审稿回复"
 ---
 
 # JPE Workflow Router (jpe-workflow)

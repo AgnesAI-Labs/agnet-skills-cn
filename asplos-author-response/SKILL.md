@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asplos author response for this task
   - Help me apply asplos author response to my current project
-name_zh: "Asplos 作者回复"
-description_zh: >-
-  Asplos 作者回复：面向ASPLOS的学术投稿与评审技能，围绕Asplos 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 作者答复"
+description_zh: "在 ASPLOS 短暂固定的审稿回复窗口内起草作者答复：把审稿意见分成事实错误、直接问题和证据分歧，控制审稿人实际只读约 800 词的篇幅，只用投稿中已有的证据论证，为 Accept/Major Revision/Reject 争取有利结果。"
 examples_zh:
-  - 使用Asplos 作者回复处理此任务
-  - 帮我将Asplos 作者回复应用到当前项目中
+  - "ASPLOS rebuttal 只有几天，帮我把审稿意见分成事实错误和问题并压到 800 词内"
+  - "审稿人质疑我的模拟器结果，ASPLOS 回复里该怎么用稿中已有证据争辩？"
 ---
 
 # ASPLOS Author Response

@@ -16,11 +16,10 @@ examples:
   - Use atc topic selection for this task
   - Help me apply atc topic selection to my current project
 name_zh: "ATC 选题定位"
-description_zh: >-
-  ATC 选题定位：面向ATC的学术投稿与评审技能，围绕ATC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断计算机系统项目应投 ATC 还是 OSDI、SOSP、NSDI、EuroSys、FAST 或 HotOS/HotStorage 等 workshop，结合 ATC 的广泛实践定位、Operational Systems Track、投稿数限制与 2027 年时间表做选择。"
 examples_zh:
-  - 使用ATC 选题定位处理此任务
-  - 帮我将ATC 选题定位应用到当前项目中
+  - "我这个系统实现项目更适合投 ATC 还是 OSDI？"
+  - "帮我比较一下投 ATC 和 EuroSys 的定位差异和录用取舍"
 ---
 
 # ATC Topic Selection

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conext submission for this task
   - Help me apply conext submission to my current project
-name_zh: "Conext 投稿"
-description_zh: >-
-  Conext 投稿：面向CoNEXT的学术投稿与评审技能，围绕Conext 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 投稿检查"
+description_zh: "向 CoNEXT HotCRP 系统上传前审计投稿材料：在 12 月与 6 月两个周期之间选择、完成强制论文注册、遵守 ACM acmart 页数预算（长文不超过 16 页加 4 页附录，短文不超过 10 页加 2 页）、双盲要求、截稿时的可复现徽章 opt-in 与 PACMNET 出版事项。"
 examples_zh:
-  - 使用Conext 投稿处理此任务
-  - 帮我将Conext 投稿应用到当前项目中
+  - "帮我按 CoNEXT 的 acmart 页数限制检查论文并做投稿前审计"
+  - "CoNEXT 12 月和 6 月两个周期我该选哪个，注册要怎么弄？"
 ---
 
 # CoNEXT Submission

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jae tables figures for this task
   - Help me apply jae tables figures to my current project
-name_zh: "JAE 表格与图表"
-description_zh: >-
-  JAE 表格与图表：面向Journal of Accounting and Economics的学术投稿与评审技能，围绕JAE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计与经济学杂志》图表制作"
+description_zh: "按 Elsevier 版式制作《会计与经济学杂志》（JAE）的变量定义附录、样本构建表、描述统计与相关系数表、带聚类标准误的回归表，以及事件研究和 DiD 图，让每张图表都能独立读懂并可按流程复现。"
 examples_zh:
-  - 使用JAE 表格与图表处理此任务
-  - 帮我将JAE 表格与图表应用到当前项目中
+  - "我的 JAE 回归结果直接贴的原始输出，帮我做成带聚类标准误和变量定义的规范表格"
+  - "帮我补一张 JAE 要求的样本筛选瀑布表，再画事件研究图"
 ---
 
 # Tables & Figures for JAE (jae-tables-figures)

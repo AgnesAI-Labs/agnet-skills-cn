@@ -15,12 +15,11 @@ tags:
 examples:
   - Use orgstud topic selection for this task
   - Help me apply orgstud topic selection to my current project
-name_zh: "Orgstud 选题定位"
-description_zh: >-
-  Orgstud 选题定位：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究选题定位"
+description_zh: "判断或打磨《组织研究》（OS）稿件的研究现象与问题：检验选题能否面向欧洲组织理论读者产生理论贡献，并评估它与 ASQ、Organization Science 等期刊的匹配与取舍。"
 examples_zh:
-  - 使用Orgstud 选题定位处理此任务
-  - 帮我将Orgstud 选题定位应用到当前项目中
+  - "我研究一次并购带来的职业变迁，帮我判断适不适合投 Organization Studies"
+  - "这篇论文更像在描述案例而不是推进组织理论，帮我诊断选题并重新框定研究问题"
 ---
 
 # Topic Selection (orgstud-topic-selection)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aas writing style for this task
   - Help me apply aas writing style to my current project
-name_zh: "AAS 写作风格"
-description_zh: >-
-  AAS 写作风格：面向ACTA Automatica Sinica的学术投稿与评审技能，围绕AAS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自动化学报写作规范"
+description_zh: "按《自动化学报》体例打磨中文稿件：报道性中英文摘要四要素（目的/方法/结果/结论）、中英文关键词、中图分类号（TP 类）、GB/T 7714 顺序编码制参考文献、法定计量单位与控制类公式图表规范，以及综述/论文/短文三类栏目的体例差异。"
 examples_zh:
-  - 使用AAS 写作风格处理此任务
-  - 帮我将AAS 写作风格应用到当前项目中
+  - "帮我按自动化学报要求改写中英文摘要和关键词"
+  - "我的参考文献还是作者—年份格式，帮我改成 GB/T 7714 顺序编码制"
 ---
 
 # 《自动化学报》中文科技写作规范

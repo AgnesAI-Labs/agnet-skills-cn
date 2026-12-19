@@ -15,12 +15,11 @@ tags:
 examples:
   - Use soctheory topic selection for this task
   - Help me apply soctheory topic selection to my current project
-name_zh: "Soctheory 选题定位"
-description_zh: >-
-  Soctheory 选题定位：面向Sociological Theory的学术投稿与评审技能，围绕Soctheory 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学理论选题定位"
+description_zh: "筛查一个想法是否是真正的理论问题、适合投《社会学理论》而非实证研究或综述文章：筛查问题的理论性和期刊契合度，并检验它能否一句话说清做了什么理论工作。"
 examples_zh:
-  - 使用Soctheory 选题定位处理此任务
-  - 帮我将Soctheory 选题定位应用到当前项目中
+  - "帮我判断这个想法够不够理论、该投 ST 还是实证期刊"
+  - "我的选题觉得有趣但说不清理论贡献，按 ST 的选题标准检验一下"
 ---
 
 # Topic Selection: Is There a Real Theoretical Problem? (soctheory-topic-selection)

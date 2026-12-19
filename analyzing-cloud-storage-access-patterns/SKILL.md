@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing cloud storage access patterns for this task
   - Help me apply analyzing cloud storage access patterns to my current project
-name_zh: "分析云存储访问模式"
-description_zh: >-
-  分析云存储访问模式：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云存储异常访问分析"
+description_zh: "分析 CloudTrail Data Events、GCS 审计日志和 Azure Storage Analytics，对 S3、GCS、Azure Blob 的访问建立统计基线与时间序列异常检测，识别非工作时段批量下载、新 IP 访问和 GetObject 调用激增；适合调查云数据外泄或编写检测规则。"
 examples_zh:
-  - 使用分析云存储访问模式处理此任务
-  - 帮我将分析云存储访问模式应用到当前项目中
+  - "怀疑 S3 数据被拖走，帮我基于 CloudTrail 找非工作时段的批量 GetObject"
+  - "分析 GCS 存储访问日志，检测有没有新 IP 的大量下载异常"
 ---
 
 

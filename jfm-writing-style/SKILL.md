@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfm writing style for this task
   - Help me apply jfm writing style to my current project
-name_zh: "JFM 写作风格"
-description_zh: >-
-  JFM 写作风格：面向Journal of Financial Markets的学术投稿与评审技能，围绕JFM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFM 金融市场杂志写作规范"
+description_zh: "打磨《金融市场杂志》（JFM）稿件定稿前的文字：让摘要直接给出微观结构结果，引言第一段就表明这是市场微观结构研究，并把订单类型、交易规则等制度细节写准确。"
 examples_zh:
-  - 使用JFM 写作风格处理此任务
-  - 帮我将JFM 写作风格应用到当前项目中
+  - "我的 JFM 摘要只讲了数据和办法，没说出微观结构发现，帮我重写"
+  - "帮我把引言改得像微观结构论文，机构细节写得再精确些"
 ---
 
 # Writing Style (jfm-writing-style)

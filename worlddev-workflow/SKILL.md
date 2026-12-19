@@ -14,12 +14,11 @@ tags:
 examples:
   - Use worlddev workflow for this task
   - Help me apply worlddev workflow to my current project
-name_zh: "Worlddev 工作流程"
-description_zh: >-
-  Worlddev 工作流程：面向World Development的学术投稿与评审技能，围绕Worlddev 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展项目流程"
+description_zh: "《世界发展》投稿的流程路由入口，根据稿件当前阶段指引应使用哪个 worlddev 子技能，从选题、理论框架、识别、稳健性一路排到投稿与审稿回复。"
 examples_zh:
-  - 使用Worlddev 工作流程处理此任务
-  - 帮我将Worlddev 工作流程应用到当前项目中
+  - "我刚开始写投 World Development 的稿子，接下来该用哪个 worlddev 技能"
+  - "世界发展稿件数据已经跑完，帮我排一下从识别、稳健性到投稿的步骤"
 ---
 
 # World Development Workflow Router (worlddev-workflow)

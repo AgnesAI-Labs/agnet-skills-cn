@@ -16,12 +16,11 @@ tags:
 examples:
   - Use bypassing authentication with forced browsing for this task
   - Help me apply bypassing authentication with forced browsing to my current project
-name_zh: "Bypassing 认证 Forced Browsing"
-description_zh: >-
-  Bypassing 认证 Forced Browsing：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "强制浏览绕过认证"
+description_zh: "在授权安全评估中通过枚举 URL 和未链接路径，发现未受保护的管理页面、API 和备份配置文件，测试应用各端点是否一致执行身份认证。"
 examples_zh:
-  - 使用Bypassing 认证 Forced Browsing处理此任务
-  - 帮我将Bypassing 认证 Forced Browsing应用到当前项目中
+  - "用 ffuf 和 SecLists 对目标站点做目录枚举，找出没做认证的后台页面"
+  - "检查这个应用有没有可直接访问的管理接口、备份文件或调试页面"
 ---
 
 # Bypassing Authentication with Forced Browsing

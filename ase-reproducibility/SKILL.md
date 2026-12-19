@@ -15,11 +15,10 @@ examples:
   - Use ase reproducibility for this task
   - Help me apply ase reproducibility to my current project
 name_zh: "ASE 可复现性"
-description_zh: >-
-  ASE 可复现性：面向ASE的学术投稿与评审技能，围绕ASE 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 ASE 投稿构建开放科学与可复现性材料：正文必填的数据可用性声明、匿名但可运行的工具、工具与被试系统的版本锁定、缓存的 LLM 输出，并为 ACM Available/Reusable 产物徽章提前铺路。"
 examples_zh:
-  - 使用ASE 可复现性处理此任务
-  - 帮我将ASE 可复现性应用到当前项目中
+  - "ASE 投稿要求数据可用性声明，帮我写清楚工具、数据集和匿名链接该怎么填"
+  - "我的 ASE 工具用了 LLM，怎么保存缓存输出和版本信息让审稿人能复现？"
 ---
 
 # ASE Reproducibility

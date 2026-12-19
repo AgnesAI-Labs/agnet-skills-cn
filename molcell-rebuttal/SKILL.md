@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molcell rebuttal for this task
   - Help me apply molcell rebuttal to my current project
-name_zh: "Molcell 审稿回复"
-description_zh: >-
-  Molcell 审稿回复：面向Molecular CELL的学术投稿与评审技能，围绕Molcell 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》审稿回复"
+description_zh: "Molecular Cell 审稿意见到来后，先判断决定类型，再按影响×可行性给（常常需要补机制实验的）新实验排序，并起草尊重、以证据为据的逐条回复，补上审稿人要求的机制缺口；应在实验和修订真正完成后再写。"
 examples_zh:
-  - 使用Molcell 审稿回复处理此任务
-  - 帮我将Molcell 审稿回复应用到当前项目中
+  - "Molecular Cell 审稿人要求补点突变和分离功能实验，帮我按重要性和可行性排优先级"
+  - "修回实验做完了，帮我起草一封逐条回应 Molecular Cell 审稿人的 rebuttal letter"
 ---
 
 # Reviewer Rebuttal (molcell-rebuttal)

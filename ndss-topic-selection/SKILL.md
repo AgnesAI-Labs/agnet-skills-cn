@@ -16,11 +16,10 @@ examples:
   - Use ndss topic selection for this task
   - Help me apply ndss topic selection to my current project
 name_zh: "NDSS 选题定位"
-description_zh: >-
-  NDSS 选题定位：面向NDSS的学术投稿与评审技能，围绕NDSS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "安全项目应投 NDSS 还是 IEEE S&P、USENIX Security、CCS、PETS、IMC 或 ACSAC：用网络化对手测试和部署真实性测试检验选题是否契合 NDSS 对网络与分布式系统安全的侧重。"
 examples_zh:
-  - 使用NDSS 选题定位处理此任务
-  - 帮我将NDSS 选题定位应用到当前项目中
+  - "我的加密协议实现研究投 NDSS 还是密码学会议更对口？"
+  - "动手写之前帮我用网络化测试判断这个安全项目该不该投 NDSS"
 ---
 
 # NDSS Topic Selection

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing nist csf maturity assessment for this task
   - Help me apply performing nist csf maturity assessment to my current project
-name_zh: "执行 NIST CSF Maturity 评估"
-description_zh: >-
-  执行 NIST CSF Maturity 评估：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NIST CSF 成熟度评估"
+description_zh: "按 NIST 网络安全框架 2.0 的治理、识别、保护、检测、响应、恢复六个核心功能，结合四个实施层级对组织安全态势打分，输出差距分析与改进路线图。"
 examples_zh:
-  - 使用执行 NIST CSF Maturity 评估处理此任务
-  - 帮我将执行 NIST CSF Maturity 评估应用到当前项目中
+  - "对照 NIST CSF 2.0 对我们公司做一次成熟度评估并给出改进路线图"
+  - "按 Govern、Protect、Detect 等六大功能给现有安全措施打分"
 ---
 # Performing NIST CSF Maturity Assessment
 

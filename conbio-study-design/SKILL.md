@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conbio study design for this task
   - Help me apply conbio study design to my current project
-name_zh: "Conbio 研究设计"
-description_zh: >-
-  Conbio 研究设计：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学研究设计"
+description_zh: "为《Conservation Biology》稿件辩护研究设计，按生态抽样与推断（检测、空间结构、伪重复）、比较/观察与 BACI 准实验、建模与综合设计及人类维度方法分别强化，适合回应审稿人对检测、重复或因果主张的质疑。"
 examples_zh:
-  - 使用Conbio 研究设计处理此任务
-  - 帮我将Conbio 研究设计应用到当前项目中
+  - "审稿人质疑我的空间自相关和伪重复，帮我重写研究设计部分"
+  - "我想用 BACI 设计评估某项管理干预，帮我论证它在 Conservation Biology 站得住脚"
 ---
 
 # Study Design (conbio-study-design)

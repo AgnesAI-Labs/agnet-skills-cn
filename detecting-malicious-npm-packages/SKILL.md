@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting malicious npm packages for this task
   - Help me apply detecting malicious npm packages to my current project
-name_zh: "检测恶意 NPM 包"
-description_zh: >-
-  检测恶意 NPM 包：供应链安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "恶意 npm 包检测"
+description_zh: "使用 GuardDog、手动检查 tarball 以及带网络与文件系统监控的动态沙箱运行，对 npm 包和 lockfile 做分诊，识别安装脚本恶意代码、凭据窃取和蠕虫式传播行为。"
 examples_zh:
-  - 使用检测恶意 NPM 包处理此任务
-  - 帮我将检测恶意 NPM 包应用到当前项目中
+  - "用 GuardDog 检查这个 npm 包的安装脚本有没有窃取凭据"
+  - "审查这份 package-lock.json，看看有没有被换成已知恶意版本的依赖"
 ---
 # Detecting Malicious npm Packages
 

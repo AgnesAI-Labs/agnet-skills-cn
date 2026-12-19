@@ -15,11 +15,10 @@ examples:
   - Use pom rebuttal for this task
   - Help me apply pom rebuttal to my current project
 name_zh: "POM 审稿回复"
-description_zh: >-
-  POM 审稿回复：面向Production and Operations Management的学术投稿与评审技能，围绕POM 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在《生产与运营管理》（POM）修改重投后，给部门编辑和审稿人写逐条回复与修改说明：协调相互冲突的审稿要求，安排正文与在线 e-companion 的内容分配，并守住 32 页上限。先改稿再写信。"
 examples_zh:
-  - 使用POM 审稿回复处理此任务
-  - 帮我将POM 审稿回复应用到当前项目中
+  - "收到 POM 的 R&R，帮我把两位审稿人冲突的意见整理成给部门编辑的回复"
+  - "POM 修改稿超过 32 页，帮我决定哪些内容移到 e-companion 并在回复里说明"
 ---
 
 # R&R Response & Rebuttal (pom-rebuttal)

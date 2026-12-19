@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing ssl certificate lifecycle management for this task
   - Help me apply performing ssl certificate lifecycle management to my current project
-name_zh: "执行 SSL 证书生命周期管理"
-description_zh: >-
-  执行 SSL 证书生命周期管理：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SSL 证书生命周期管理"
+description_zh: "使用 Python 和 ACME 协议工具自动化 X.509 证书的全生命周期，包括生成 CSR、签发、部署、监控、续期和吊销，防止证书过期导致的服务中断并构建自动化的 PKI 工作流。"
 examples_zh:
-  - 使用执行 SSL 证书生命周期管理处理此任务
-  - 帮我将执行 SSL 证书生命周期管理应用到当前项目中
+  - "用 ACME 协议给我们的域名自动签发和续期 Let's Encrypt 证书，并加过期告警"
+  - "帮我把全公司证书的监控、续期和吊销流程自动化起来"
 ---
 # Performing SSL Certificate Lifecycle Management
 

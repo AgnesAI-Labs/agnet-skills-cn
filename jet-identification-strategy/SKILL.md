@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jet identification strategy for this task
   - Help me apply jet identification strategy to my current project
-name_zh: "JET 识别策略"
-description_zh: >-
-  JET 识别策略：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 识别策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志假设与证明架构"
+description_zh: "《经济理论杂志》的「识别策略」等价物：让每条假设正式、必要且明示，把证明架构组织得能被两位专家审稿人逐步核查，并处理一般性与可处理性的权衡。"
 examples_zh:
-  - 使用JET 识别策略处理此任务
-  - 帮我将JET 识别策略应用到当前项目中
+  - "审稿人质疑某条假设是否必要，帮我梳理假设体系和证明结构"
+  - "帮我把这个定理的证明整理成审稿人容易验证的分步结构"
 ---
 
 # Assumptions, Results & Proof Architecture (jet-identification-strategy)

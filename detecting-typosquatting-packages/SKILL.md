@@ -14,12 +14,11 @@ tags:
 examples:
   - Use detecting typosquatting packages for this task
   - Help me apply detecting typosquatting packages to my current project
-name_zh: "检测域名抢注包"
-description_zh: >-
-  检测域名抢注包：供应链安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "软件包名称仿冒检测"
+description_zh: "在安装前用编辑距离、键盘邻近度和已知目标语料匹配，借助 typomania、oss-find-squats 和 pypi-scan，标记 npm、PyPI、crates.io 上的拼写错误、品牌劫持和仿冒包名，包括审查 AI 生成依赖清单的 slopsquatting。"
 examples_zh:
-  - 使用检测域名抢注包处理此任务
-  - 帮我将检测域名抢注包应用到当前项目中
+  - "安装前检查这几个依赖名是不是拼错或被抢注的仿冒包"
+  - "审查这份 AI 生成的依赖清单有没有 slopsquatting 风险，并接入 CI/CD 门禁"
 ---
 # Detecting Typosquatting Packages
 

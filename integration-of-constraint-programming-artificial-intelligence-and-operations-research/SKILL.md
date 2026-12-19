@@ -19,12 +19,11 @@ tags:
 examples:
   - Use integration of constraint programming artificial intelligence and operations research for this task
   - Help me apply integration of constraint programming artificial intelligence and operations research to my current project
-name_zh: "集成 Constraint Programming 人工智能运筹学"
-description_zh: >-
-  集成 Constraint Programming 人工智能运筹学：面向计算机科学会议的学术投稿与评审技能，围绕集成 Constraint Programming 人工智能运筹学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CPAIOR 会议匹配"
+description_zh: "判断约束规划、人工智能与运筹交叉的优化论文是否适合投 CPAIOR：看重混合优化建模与算法性能可信度，提供会议定位、投稿周期检查、审稿回复策略和直接拒稿风险判断。"
 examples_zh:
-  - 使用集成 Constraint Programming 人工智能运筹学处理此任务
-  - 帮我将集成 Constraint Programming 人工智能运筹学应用到当前项目中
+  - "我的约束规划与机器学习混合优化论文适合投 CPAIOR 吗？"
+  - "按 CPAIOR 的评审口味帮我检查这篇调度优化稿件的证据够不够"
 ---
 
 # Integration of Constraint Programming, Artificial Intelligence, and Operations Research (CPAIOR)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amj writing style for this task
   - Help me apply amj writing style to my current project
-name_zh: "AMJ 写作风格"
-description_zh: >-
-  AMJ 写作风格：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊写作规范"
+description_zh: "对 AMJ 全文做语言与结构润色：突出前置论证、使用主动语态、理清理论→方法→结果→讨论的脉络并按 AOM 体例排版，在理论和方法定稿之后进行。"
 examples_zh:
-  - 使用AMJ 写作风格处理此任务
-  - 帮我将AMJ 写作风格应用到当前项目中
+  - "我的 AMJ 论文被动句太多、论点埋在术语里，帮我做语言和结构润色"
+  - "导言第一页看不出贡献，帮我按 AMJ 的行文习惯重写开篇"
 ---
 
 # Writing Style (amj-writing-style)

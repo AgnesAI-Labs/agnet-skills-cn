@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of the mechanics and physics of solids for this task
   - Help me apply journal of the mechanics and physics of solids to my current project
-name_zh: "期刊 Mechanics 物理 Solids"
-description_zh: >-
-  期刊 Mechanics 物理 Solids：面向工程与技术期刊的学术投稿与评审技能，围绕期刊 Mechanics 物理 Solids提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JMPS 固体力学与物理期刊匹配"
+description_zh: "判断基础固体力学稿件是否适合 Journal of the Mechanics and Physics of Solids，覆盖本构理论、断裂损伤、微观力学、失稳分岔及软材料力学，要求物理洞见与数学严谨兼具，并说明与塑性类期刊的分流及桌拒要点。"
 examples_zh:
-  - 使用期刊 Mechanics 物理 Solids处理此任务
-  - 帮我将期刊 Mechanics 物理 Solids应用到当前项目中
+  - "这篇软材料失稳力学的稿子适合投 JMPS 吗？"
+  - "判断我的断裂力学稿件该投 JMPS 还是塑性类期刊"
 ---
 
 # Journal of the Mechanics and Physics of Solids (journal-of-the-mechanics-and-physics-of-solids)

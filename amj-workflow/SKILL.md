@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amj workflow for this task
   - Help me apply amj workflow to my current project
-name_zh: "AMJ 工作流程"
-description_zh: >-
-  AMJ 工作流程：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊投稿流程"
+description_zh: "AMJ 稿件写作的总路由，按从选题、理论、文献、方法、数据分析到贡献、图表、写作、投稿和回复的阶段，告诉你当前该调用哪个 amj-* 子技能。"
 examples_zh:
-  - 使用AMJ 工作流程处理此任务
-  - 帮我将AMJ 工作流程应用到当前项目中
+  - "我要投 AMJ，现在有数据有初稿，接下来按什么顺序推进各项准备"
+  - "AMJ 投稿卡在方法部分，下一步该用哪个子技能"
 ---
 
 # Academy of Management Journal Workflow (amj-workflow)

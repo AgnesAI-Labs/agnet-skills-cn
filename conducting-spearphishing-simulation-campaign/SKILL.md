@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conducting spearphishing simulation campaign for this task
   - Help me apply conducting spearphishing simulation campaign to my current project
-name_zh: "开展鱼叉钓鱼仿真行动"
-description_zh: >-
-  开展鱼叉钓鱼仿真行动：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "鱼叉钓鱼模拟演练"
+description_zh: "在授权红队行动中开展定向鱼叉钓鱼模拟：基于 OSINT 构思个性化话术，制作 HTML 走私、宏文档、ISO/LNK、OneNote、二维码等载荷，通过 GoPhish 搭建配好 SPF/DKIM/DMARC 的仿冒域名邮件设施并跟踪结果。"
 examples_zh:
-  - 使用开展鱼叉钓鱼仿真行动处理此任务
-  - 帮我将开展鱼叉钓鱼仿真行动应用到当前项目中
+  - "给这次红队演练设计一轮定向鱼叉钓鱼，用 GoPhish 搭仿冒域名并跟踪点击和提交"
+  - "帮我用 OSINT 给目标员工定制钓鱼话术，并测试 HTML 走私和 LNK 载荷的送达率"
 ---
 # Conducting Spearphishing Simulation Campaign
 

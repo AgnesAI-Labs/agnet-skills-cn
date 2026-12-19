@@ -16,11 +16,10 @@ examples:
   - Use jpe replication package for this task
   - Help me apply jpe replication package to my current project
 name_zh: "JPE 复现包"
-description_zh: >-
-  JPE 复现包：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 复现包提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为条件录用的 JPE 稿件按 DCAS 与 JPE 数据编辑标准整理数据与代码复现包并存入 JPE Dataverse，包含 README、受限数据豁免与访问说明，确保通过可复现性检查。"
 examples_zh:
-  - 使用JPE 复现包处理此任务
-  - 帮我将JPE 复现包应用到当前项目中
+  - "JPE 条件录用了，帮我按 DCAS 标准整理 Dataverse 复现包"
+  - "我的 JPE 数据有使用限制，帮我准备数据编辑的豁免材料"
 ---
 
 # Replication Package (jpe-replication-package)

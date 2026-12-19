@@ -14,12 +14,11 @@ tags:
 examples:
   - Use geb workflow for this task
   - Help me apply geb workflow to my current project
-name_zh: "GEB 工作流程"
-description_zh: >-
-  GEB 工作流程：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为项目流程"
+description_zh: "Games and Economic Behavior 投稿的工作流路由，根据当前阶段提示调用哪个 geb 子技能，覆盖从选题、贡献凝练、证明与实验到返修回复的顺序。"
 examples_zh:
-  - 使用GEB 工作流程处理此任务
-  - 帮我将GEB 工作流程应用到当前项目中
+  - "准备投 Games and Economic Behavior，帮我排一下从选题到返修要做什么"
+  - "这个 GEB 稿件现在卡在引言，下一步该用哪个环节的技能？"
 ---
 
 # GEB Workflow Router (geb-workflow)

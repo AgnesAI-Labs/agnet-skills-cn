@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jom topic selection for this task
   - Help me apply jom topic selection to my current project
-name_zh: "JOM 选题定位"
-description_zh: >-
-  JOM 选题定位：面向Journal of Operations Management的学术投稿与评审技能，围绕JOM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运营管理杂志选题定位"
+description_zh: "打磨并筛选《运营管理杂志》（JOM）的研究问题：检验运营是否真正处于问题核心、研究能否做成实证，以及应路由到 JOM 十二个 Department 中的哪一个（而非 M&SOM、Management Science、Operations Research 等解析运营刊）。"
 examples_zh:
-  - 使用JOM 选题定位处理此任务
-  - 帮我将JOM 选题定位应用到当前项目中
+  - "我这个供应链选题运营只是背景，帮我判断适不适合投 JOM 还是解析运营期刊"
+  - "帮我把这个运营管理想法筛选成 JOM 对口的研究问题，并建议投哪个 Department"
 ---
 
 # Topic Selection & JOM Fit (jom-topic-selection)

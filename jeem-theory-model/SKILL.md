@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeem theory model for this task
   - Help me apply jeem theory model to my current project
-name_zh: "JEEM 理论模型"
-description_zh: >-
-  JEEM 理论模型：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志理论模型"
+description_zh: "让 JEEM 稿件中的污染控制或动态资源模型真正干活：给出可检验的比较静态、把简化式估计转成福利或最优政策表达式，或揭示泄漏、规避与动态调整等机制。"
 examples_zh:
-  - 使用JEEM 理论模型处理此任务
-  - 帮我将JEEM 理论模型应用到当前项目中
+  - "审稿人问模型有什么用，帮我强化渔业动态模型的比较静态和福利含义"
+  - "帮我把这个减排模型和实证估计衔接成有效政策工具的表达式"
 ---
 
 # Theory and Model Craft (jeem-theory-model)

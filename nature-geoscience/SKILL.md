@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature geoscience for this task
   - Help me apply nature geoscience to my current project
-name_zh: "自然 Geoscience"
-description_zh: >-
-  自然 Geoscience：面向英文学术期刊的学术投稿与评审技能，围绕自然 Geoscience提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》期刊匹配"
+description_zh: "地球科学稿件能否投 Nature Geoscience：覆盖固体地球、海洋、大气与行星科学，要求对地球作为耦合动态系统的认识有概念推进，结论须对子学科之外的研究者也有意义。"
 examples_zh:
-  - 使用自然 Geoscience处理此任务
-  - 帮我将自然 Geoscience应用到当前项目中
+  - "我的海洋化学数据论文如何向气候或生物地球化学读者说明意义？按 Nature Geoscience 标准评估"
+  - "这篇地幔动力学研究投 Nature Geoscience 够不够跨子学科影响？"
 ---
 
 # Nature Geoscience (nature-geoscience)

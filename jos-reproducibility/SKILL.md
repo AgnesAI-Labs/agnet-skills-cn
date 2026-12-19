@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jos reproducibility for this task
   - Help me apply jos reproducibility to my current project
-name_zh: "JOS 可复现性"
-description_zh: >-
-  JOS 可复现性：面向Journal of Software的学术投稿与评审技能，围绕JOS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报可复现性"
+description_zh: "建立《软件学报》稿件的可复现性与实验可重复保障：规范数据与代码可用性声明、固定环境和依赖、控制随机种子、锁定挖掘与大模型实验的出处和数据缓存、组织可复现材料目录与 README，并避免「可根据要求提供」这类弱表述。"
 examples_zh:
-  - 使用JOS 可复现性处理此任务
-  - 帮我将JOS 可复现性应用到当前项目中
+  - "帮我把《软件学报》稿件的代码和数据整理成目录清晰、带 README 的可复现包"
+  - "审稿人质疑我的大模型实验不可重复，帮我固定种子、出处和数据缓存并改掉弱表述"
 ---
 
 # 《软件学报》可复现性与实验可重复 (Journal of Software Reproducibility)

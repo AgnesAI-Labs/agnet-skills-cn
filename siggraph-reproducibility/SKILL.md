@@ -14,12 +14,11 @@ tags:
 examples:
   - Use siggraph reproducibility for this task
   - Help me apply siggraph reproducibility to my current project
-name_zh: "Siggraph 可复现性"
-description_zh: >-
-  Siggraph 可复现性：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 可复现性"
+description_zh: "为 SIGGRAPH / TOG 论文构建可复现性链路，涵盖确定性结果重建、场景网格与权重来源、硬件和计时披露、浮点及 GPU 非确定性，以及读者或 GRSI 志愿者可直接运行的代码数据发布。"
 examples_zh:
-  - 使用Siggraph 可复现性处理此任务
-  - 帮我将Siggraph 可复现性应用到当前项目中
+  - "SIGGRAPH 论文的 GPU 结果有非确定性，怎么做可复现声明？"
+  - "帮我整理场景、网格和权重的来源，写出能复现的结果流程"
 ---
 
 # SIGGRAPH Reproducibility

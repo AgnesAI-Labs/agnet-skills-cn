@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing ethereum smart contract vulnerabilities for this task
   - Help me apply analyzing ethereum smart contract vulnerabilities to my current project
-name_zh: "分析 Ethereum SMART 契约漏洞"
-description_zh: >-
-  分析 Ethereum SMART 契约漏洞：区块链安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "以太坊智能合约漏洞分析"
+description_zh: "用 Slither 和 Mythril 对 Solidity 智能合约做静态与符号执行分析，发现重入、整数溢出、访问控制缺陷等漏洞，并在部署到以太坊主网前分诊定级、生成审计报告。"
 examples_zh:
-  - 使用分析 Ethereum SMART 契约漏洞处理此任务
-  - 帮我将分析 Ethereum SMART 契约漏洞应用到当前项目中
+  - "部署前用 Slither 和 Mythril 扫一下这个 Solidity 合约的重入和溢出问题"
+  - "分析这个以太坊合约的访问控制漏洞，并按严重程度输出审计报告"
 ---
 
 # Analyzing Ethereum Smart Contract Vulnerabilities

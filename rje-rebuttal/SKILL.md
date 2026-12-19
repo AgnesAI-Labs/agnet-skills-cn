@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rje rebuttal for this task
   - Help me apply rje rebuttal to my current project
-name_zh: "RJE 审稿回复"
-description_zh: >-
-  RJE 审稿回复：面向RAND Journal of Economics的学术投稿与评审技能，围绕RJE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RJE 兰德经济学杂志审稿回复"
+description_zh: "应对《兰德经济学杂志》（RJE）的修回决定：围绕处理编辑的综合意见和两位匿名审稿人的报告起草回复策略，在 50 页硬性上限内协调相互冲突的修改要求。"
 examples_zh:
-  - 使用RJE 审稿回复处理此任务
-  - 帮我将RJE 审稿回复应用到当前项目中
+  - "帮我分析 RJE 修回信，处理编辑最看重哪些点？"
+  - "两个 RJE 审稿人的要求互相打架，还卡着 50 页上限，怎么取舍和回复？"
 ---
 
 # R&R Rebuttal Strategy (rje-rebuttal)

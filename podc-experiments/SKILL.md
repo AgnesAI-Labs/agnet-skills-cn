@@ -14,12 +14,11 @@ tags:
 examples:
   - Use podc experiments for this task
   - Help me apply podc experiments to my current project
-name_zh: "PODC 实验"
-description_zh: >-
-  PODC 实验：面向PODC的学术投稿与评审技能，围绕PODC 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODC 证明与证据"
+description_zh: "为 ACM PODC 论文组织理论证据：上界与下界匹配、紧性论证、模型与假设的压力测试、对手能力标定，以及模拟在分布式计算理论论文中只作说明、明确可选的定位。"
 examples_zh:
-  - 使用PODC 实验处理此任务
-  - 帮我将PODC 实验应用到当前项目中
+  - "PODC 审稿人问下界是否紧，帮我检查上下界匹配的论证"
+  - "我的分布式算法论文里加了一段模拟，PODC 风格下该怎么定位它？"
 ---
 
 # PODC Experiments

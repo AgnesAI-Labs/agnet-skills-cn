@@ -16,11 +16,10 @@ examples:
   - Use icalp review process for this task
   - Help me apply icalp review process to my current project
 name_zh: "ICALP 审稿流程"
-description_zh: >-
-  ICALP 审稿流程：面向ICALP的学术投稿与评审技能，围绕ICALP 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ICALP 的评审机制：轻量双盲、Track A 与 Track B 各自独立的程序委员会、两者不对称的作者交互（Track B 有 rebuttal，Track A 仅正确性询问）、以正确性为核心的录用标准和单轮决定，并对比 STOC/FOCS/SODA 的差异。"
 examples_zh:
-  - 使用ICALP 审稿流程处理此任务
-  - 帮我将ICALP 审稿流程应用到当前项目中
+  - "ICALP 的 Track A 和 Track B 审稿流程有什么不同，为什么 Track A 没有 rebuttal？"
+  - "ICALP 被拒了能改投下一轮吗，这个流程和 STOC 有什么区别？"
 ---
 
 # ICALP Review Process

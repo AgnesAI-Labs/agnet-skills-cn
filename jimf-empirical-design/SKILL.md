@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jimf empirical design for this task
   - Help me apply jimf empirical design to my current project
-name_zh: "JIMF 实证设计"
-description_zh: >-
-  JIMF 实证设计：面向Journal of International Money and Finance的学术投稿与评审技能，围绕JIMF 实证设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际货币与金融杂志实证设计"
+description_zh: "整理 JIMF 稿件的跨国与时间序列数据：样本、频率、变量测量和可比性（汇率口径、资本流动、主权利差、传递效应），解决不同数据源拼接与制度分期问题。"
 examples_zh:
-  - 使用JIMF 实证设计处理此任务
-  - 帮我将JIMF 实证设计应用到当前项目中
+  - "我的跨国面板把发达和新兴市场混在一起了，帮我检查 JIMF 实证设计的样本和测量"
+  - "日度汇率和季度宏观数据频率不匹配，帮我设计 JIMF 稿件的对齐方案"
 ---
 
 # Empirical Design (jimf-empirical-design)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcr topic selection for this task
   - Help me apply jcr topic selection to my current project
-name_zh: "JCR 选题定位"
-description_zh: >-
-  JCR 选题定位：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志选题定位"
+description_zh: "塑造并检验 Journal of Consumer Research 的研究问题：确认它是真正的消费者行为问题且有概念贡献，并判断 JCR 而不是 JCP、JMR 或 JM 才是合适去处。"
 examples_zh:
-  - 使用JCR 选题定位处理此任务
-  - 帮我将JCR 选题定位应用到当前项目中
+  - "我这个消费现象能写成 JCR 的问题吗，还是更适合投 JCP？"
+  - "合作者问够不够概念化，帮我按 Journal of Consumer Research 的标准检验选题"
 ---
 
 # Topic Selection & JCR Fit (jcr-topic-selection)

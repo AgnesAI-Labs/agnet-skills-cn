@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jacs scope fit for this task
   - Help me apply jacs scope fit to my current project
-name_zh: "JACS SCOPE 契合"
-description_zh: >-
-  JACS SCOPE 契合：面向Journal of the American Chemical Society的学术投稿与评审技能，围绕JACS SCOPE 契合提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JACS 期刊匹配"
+description_zh: "判断一项化学成果应投 JACS 还是领域内的 ACS 子刊，并确定适合的 JACS 体裁：按广泛兴趣和高严谨性两道标准检验稿件，处理被编辑以缺乏普遍兴趣直接拒稿的情况，及早决定 Article 还是 Communication。"
 examples_zh:
-  - 使用JACS SCOPE 契合处理此任务
-  - 帮我将JACS SCOPE 契合应用到当前项目中
+  - "这篇有机合成方法学投 JACS 还是 Organic Letters 更合适？"
+  - "编辑说我们的工作缺乏普遍兴趣，帮我重新评估它够不够 JACS 的门槛"
 ---
 
 # Scope and Venue Fit (jacs-scope-fit)

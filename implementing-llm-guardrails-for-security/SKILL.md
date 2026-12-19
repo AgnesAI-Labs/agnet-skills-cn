@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing llm guardrails for security for this task
   - Help me apply implementing llm guardrails for security to my current project
-name_zh: "实施 LLM 护栏安全"
-description_zh: >-
-  实施 LLM 护栏安全：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "LLM 安全护栏"
+description_zh: "为 LLM 应用加上输入输出校验护栏，结合 NVIDIA NeMo Guardrails（Colang）、自定义 Python 校验器和 Guardrails AI，拦截提示注入、PII、跑题询问以及模型幻觉、有害内容和结构不符的输出。"
 examples_zh:
-  - 使用实施 LLM 护栏安全处理此任务
-  - 帮我将实施 LLM 护栏安全应用到当前项目中
+  - "给我们的客服机器人加输入输出护栏，拦住提示注入和敏感信息泄露"
+  - "用 Guardrails AI 校验 RAG 的输出，不符合 JSON schema 就重试"
 ---
 # Implementing LLM Guardrails for Security
 

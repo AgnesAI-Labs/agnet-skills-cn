@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ors topic selection for this task
   - Help me apply ors topic selection to my current project
-name_zh: "ORS 选题定位"
-description_zh: >-
-  ORS 选题定位：面向Operations Research的学术投稿与评审技能，围绕ORS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运筹学选题定位"
+description_zh: "判断一个研究问题是否适合投《运筹学》（Operations Research）以及应归入哪个编辑领域：用 OR/MS 方法贡献标准检验其是否具备可证结果和方法新颖性，并给出改投相近期刊的建议。"
 examples_zh:
-  - 使用ORS 选题定位处理此任务
-  - 帮我将ORS 选题定位应用到当前项目中
+  - "帮我看这个调度问题够不够 Operations Research 要求的方法学贡献"
+  - "我该选 Operations Research 的哪个 editorial area，帮我做选题匹配"
 ---
 
 # Topic Selection & Area Fit (ors-topic-selection)

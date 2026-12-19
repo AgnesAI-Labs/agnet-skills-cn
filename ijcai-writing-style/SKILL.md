@@ -15,11 +15,10 @@ examples:
   - Use ijcai writing style for this task
   - Help me apply ijcai writing style to my current project
 name_zh: "IJCAI 写作风格"
-description_zh: >-
-  IJCAI 写作风格：面向IJCAI的学术投稿与评审技能，围绕IJCAI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 IJCAI、IJCAI-ECAI 的要求改写论文：突出面向广义 AI 社区的重要性、在 7 页正文内自包含地讲清贡献、使用双盲措辞、适当讨论伦理与复现性，并合规使用 LLM 润色。"
 examples_zh:
-  - 使用IJCAI 写作风格处理此任务
-  - 帮我将IJCAI 写作风格应用到当前项目中
+  - "帮我把 IJCAI 论文压到 7 页正文内，同时第一页就能看出广受关注的重要性"
+  - "我的论文补充材料承担了太多论证，怎么按 IJCAI 的要求改成正文自包含？"
 ---
 
 # IJCAI Writing Style

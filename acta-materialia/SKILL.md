@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acta materialia for this task
   - Help me apply acta materialia to my current project
-name_zh: "ACTA Materialia 技能"
-description_zh: >-
-  ACTA Materialia 技能：面向工程与技术期刊的学术投稿与评审技能，围绕ACTA Materialia 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Acta Materialia 期刊匹配"
+description_zh: "判断结构材料与物理冶金类稿件是否适合 Acta Materialia：关注加工—微观组织—性能—服役之间的定量机理关系，区分与 Scripta Materialia 及功能材料期刊的分流，并给出表征严谨性、文风与桌拒判断。"
 examples_zh:
-  - 使用ACTA Materialia 技能处理此任务
-  - 帮我将ACTA Materialia 技能应用到当前项目中
+  - "我的新合金论文只有性能提升没有机理，适合投 Acta Materialia 还是 Scripta？"
+  - "Acta Materialia 要求的那种工艺-组织-性能机理链条，我的稿子该怎么表述？"
 ---
 
 # Acta Materialia (acta-materialia)

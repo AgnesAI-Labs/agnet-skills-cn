@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icalp author response for this task
   - Help me apply icalp author response to my current project
-name_zh: "ICALP 作者回复"
-description_zh: >-
-  ICALP 作者回复：面向ICALP的学术投稿与评审技能，围绕ICALP 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICALP 审稿回复"
+description_zh: "撰写 ICALP Track B 的审稿回复或回应 Track A 的正确性询问：纠正审稿人对证明的误读，指明具体引理或步骤回应质疑，诚实承认真实漏洞，并遵守轻量双盲规则与较短的回复窗口。"
 examples_zh:
-  - 使用ICALP 作者回复处理此任务
-  - 帮我将ICALP 作者回复应用到当前项目中
+  - "收到 ICALP Track B 的三份审稿意见，帮我起草 rebuttal，逐条对应到引理"
+  - "Track A 编辑来信说证明第 4 步可能有误，我该怎么在回复里澄清？"
 ---
 
 # ICALP Author Response

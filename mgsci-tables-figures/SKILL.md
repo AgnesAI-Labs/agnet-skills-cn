@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mgsci tables figures for this task
   - Help me apply mgsci tables figures to my current project
-name_zh: "MGSCI 表格与图表"
-description_zh: >-
-  MGSCI 表格与图表：面向Management Science的学术投稿与评审技能，围绕MGSCI 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFORMS 管理科学图表制作"
+description_zh: "为 Management Science 稿件制作展示项：解析论文的命题和数值示例图，或实证论文的结果表、识别表和效应图，保持符号简洁、展示自足，并控制修订页数预算。"
 examples_zh:
-  - 使用MGSCI 表格与图表处理此任务
-  - 帮我将MGSCI 表格与图表应用到当前项目中
+  - "帮我精简这篇 Management Science 论文里过于拥挤的回归表和符号"
+  - "解析论文的数值图怎么画才符合 Management Science 偏好，帮我出方案"
 ---
 
 # Tables & Figures (mgsci-tables-figures)

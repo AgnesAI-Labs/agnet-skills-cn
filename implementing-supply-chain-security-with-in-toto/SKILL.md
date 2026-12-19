@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing supply chain security with in toto for this task
   - Help me apply implementing supply chain security with in toto to my current project
-name_zh: "实施供应链安全 TOTO"
-description_zh: >-
-  实施供应链安全 TOTO：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "in-toto 供应链完整性与溯源"
+description_zh: "使用 in-toto 框架为容器构建建立供应链完整性校验：生成签名密钥、定义 layout 策略、把流水线步骤记录为签名的 link 元数据，并在部署和 Kubernetes 准入环节验证构建来源与 SLSA 溯源。"
 examples_zh:
-  - 使用实施供应链安全 TOTO处理此任务
-  - 帮我将实施供应链安全 TOTO应用到当前项目中
+  - "用 in-toto 给我们的 CI 构建流水线生成 layout 和 link 元数据并校验镜像来源"
+  - "在 K8s 准入阶段校验镜像是否严格走了 in-toto 定义的构建步骤"
 ---
 
 # Implementing Supply Chain Security with in-toto

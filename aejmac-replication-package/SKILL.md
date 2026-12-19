@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmac replication package for this task
   - Help me apply aejmac replication package to my current project
-name_zh: "Aejmac 复现包"
-description_zh: >-
-  Aejmac 复现包：面向AEJ Macroeconomics的学术投稿与评审技能，围绕Aejmac 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 宏观经济学复现包"
+description_zh: "为 AEJ: Macro 稿件整理数据、代码与文档复现包以通过 AEA 数据与代码可用性政策和 AEA 数据编辑的出版前可复现检查：涵盖模拟与校准代码、受限访问数据的处理以及 AEA 数据仓库存放。"
 examples_zh:
-  - 使用Aejmac 复现包处理此任务
-  - 帮我将Aejmac 复现包应用到当前项目中
+  - "我的 DSGE 模拟和校准代码还没打包，帮我按 AEA 数据编辑要求整理"
+  - "论文用了受限的微观数据，AEJ Macro 的复现包该怎么规划？"
 ---
 
 # Replication Package (aejmac-replication-package)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use poq theory and hypotheses for this task
   - Help me apply poq theory and hypotheses to my current project
-name_zh: "POQ 理论与假设"
-description_zh: >-
-  POQ 理论与假设：面向Public Opinion Quarterly的学术投稿与评审技能，围绕POQ 理论与假设提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共舆论季刊理论与假设"
+description_zh: "把《公共舆论季刊》（POQ）稿件的理论论证与假设立起来：无论贡献在舆论传播理论还是调查方法，都要明确构念、机制和可检验假设；方法论文需对某个调查误差来源提出清晰主张。"
 examples_zh:
-  - 使用POQ 理论与假设处理此任务
-  - 帮我将POQ 理论与假设应用到当前项目中
+  - "我的 POQ 实证结果很强但讲不出所以然，帮我构建理论和可检验假设"
+  - "这篇方法论文该怎么提出关于测量误差来源的明确假设？"
 ---
 
 # Theory & Hypotheses (poq-theory-and-hypotheses)

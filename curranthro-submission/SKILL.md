@@ -14,12 +14,11 @@ tags:
 examples:
   - Use curranthro submission for this task
   - Help me apply curranthro submission to my current project
-name_zh: "Curranthro 投稿"
-description_zh: >-
-  Curranthro 投稿：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学投稿检查"
+description_zh: "通过 Editorial Manager 投递 Current Anthropology 前的最终预检：选择文章类型、核对字数与摘要上限、准备 .doc/.rtf 正文和单独的 TIFF/EPS 图件、在最终文件使用 Chicago 作者-年份制、伦理声明、图片授权及 Wenner-Gren 版权转让，并排查文章类型错配和 PDF 嵌图等常见失误。"
 examples_zh:
-  - 使用Curranthro 投稿处理此任务
-  - 帮我将Curranthro 投稿应用到当前项目中
+  - "明天要在 Editorial Manager 提交 Current Anthropology，帮我检查文章类型、字数、图件和伦理声明"
+  - "Current Anthropology 的图件必须是单独的 TIFF 或 EPS 吗？帮我过一遍投稿清单"
 ---
 
 # Submission Preflight (curranthro-submission)

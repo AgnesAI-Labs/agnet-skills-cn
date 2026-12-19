@@ -16,11 +16,10 @@ examples:
   - Use tacas topic selection for this task
   - Help me apply tacas topic selection to my current project
 name_zh: "TACAS 选题定位"
-description_zh: >-
-  TACAS 选题定位：面向TACAS的学术投稿与评审技能，围绕TACAS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断形式方法与验证项目是否适合投 TACAS（ETAPS），还是该去 CAV、VMCAI、FMCAD、SPIN 或期刊；并区分 TACAS 四类论文（研究、案例、常规工具、工具演示）以及成果属于 SV-COMP 竞赛贡献而非论文。"
 examples_zh:
-  - 使用TACAS 选题定位处理此任务
-  - 帮我将TACAS 选题定位应用到当前项目中
+  - "这个模型检测工具项目该投 TACAS 还是 CAV，属于哪类论文"
+  - "我的工作更像 SV-COMP 竞赛工具，还要不要写成 TACAS 论文"
 ---
 
 # TACAS Topic Selection

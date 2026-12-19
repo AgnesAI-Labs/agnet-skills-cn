@@ -16,11 +16,10 @@ examples:
   - Use jpe literature positioning for this task
   - Help me apply jpe literature positioning to my current project
 name_zh: "JPE 文献定位"
-description_zh: >-
-  JPE 文献定位：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写或修补 JPE 稿件的引言与相关工作：把贡献放进经济学文献并用作者年份引用，让引言成为经济学论证而非文献清单，前三页说清问题、机制、已有认知与缺口。"
 examples_zh:
-  - 使用JPE 文献定位处理此任务
-  - 帮我将JPE 文献定位应用到当前项目中
+  - "我的 JPE 引言读起来像文献清单，帮我改成经济学论证"
+  - "帮我在 JPE 稿件里准确说明它推进了哪支经济学文献"
 ---
 
 # Literature Positioning & Introduction (jpe-literature-positioning)

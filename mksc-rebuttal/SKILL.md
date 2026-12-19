@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mksc rebuttal for this task
   - Help me apply mksc rebuttal to my current project
-name_zh: "MKSC 审稿回复"
-description_zh: >-
-  MKSC 审稿回复：面向Marketing Science的学术投稿与评审技能，围绕MKSC 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销科学审稿回复"
+description_zh: "在 Marketing Science 修改再投后起草修订与回复信：针对高级编辑、副编辑和审稿人的意见逐条回应，聚焦假设、识别、反事实、计算和复现等争议，在多轮评审中协调互相冲突的审稿要求。"
 examples_zh:
-  - 使用MKSC 审稿回复处理此任务
-  - 帮我将MKSC 审稿回复应用到当前项目中
+  - "Marketing Science 给了 revise and resubmit，帮我按审稿人关于识别和反事实的质疑写逐条回复"
+  - "两位审稿人对模型假设意见冲突，帮我写一封给副编辑的 response 说明取舍"
 ---
 
 # R&R Response & Rebuttal (mksc-rebuttal)

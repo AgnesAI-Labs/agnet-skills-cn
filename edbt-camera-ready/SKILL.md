@@ -15,12 +15,11 @@ tags:
 examples:
   - Use edbt camera ready for this task
   - Help me apply edbt camera ready to my current project
-name_zh: "EDBT 终稿准备"
-description_zh: >-
-  EDBT 终稿准备：面向EDBT的学术投稿与评审技能，围绕EDBT 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EDBT 最终版准备"
+description_zh: "为录用的 EDBT 论文准备 OpenProceedings 最终版：使用主办方/OpenProceedings 的 LaTeX 模板、CC-BY-NC-ND 许可与版权表单、ISBN/卷号元数据，整合审稿要求的改动并把 artifact 链接永久化。"
 examples_zh:
-  - 使用EDBT 终稿准备处理此任务
-  - 帮我将EDBT 终稿准备应用到当前项目中
+  - "我的 EDBT 论文录用了，帮我核对 OpenProceedings 的模板和 CC-BY-NC-ND 版权表单"
+  - "EDBT 最终版要把审稿人要求的改动合进去又不能扩大范围，帮我列一份修改清单"
 ---
 
 # EDBT Camera Ready

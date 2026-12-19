@@ -15,12 +15,11 @@ tags:
 examples:
   - Use infocom related work for this task
   - Help me apply infocom related work to my current project
-name_zh: "Infocom 相关工作"
-description_zh: >-
-  Infocom 相关工作：面向INFOCOM的学术投稿与评审技能，围绕Infocom 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 相关工作"
+description_zh: "把 IEEE INFOCOM 投稿放进网络文献脉络中定位：覆盖 INFOCOM、SIGCOMM、NSDI、MobiCom、ICNP 及 ToN/JSAC/TMC 等，用增量式对比而非引用清单，处理 EDAS 双盲自引和并发、预印本及早期版本的重叠。"
 examples_zh:
-  - 使用Infocom 相关工作处理此任务
-  - 帮我将Infocom 相关工作应用到当前项目中
+  - "帮我重写 INFOCOM 投稿的相关工作，用增量对比说明和 SIGCOMM 最近工作的差别"
+  - "我的论文和另一篇在投工作重叠，INFOCOM 的 EDAS 自引和双投规则怎么处理？"
 ---
 
 # INFOCOM Related Work

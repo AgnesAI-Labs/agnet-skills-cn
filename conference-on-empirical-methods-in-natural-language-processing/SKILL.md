@@ -18,12 +18,11 @@ tags:
 examples:
   - Use conference on empirical methods in natural language processing for this task
   - Help me apply conference on empirical methods in natural language processing to my current project
-name_zh: "会议实证方法自然语言处理"
-description_zh: >-
-  会议实证方法自然语言处理：面向计算机科学会议的学术投稿与评审技能，围绕会议实证方法自然语言处理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EMNLP 经验方法自然语言处理会议匹配"
+description_zh: "判断经验性 NLP、语言模型评测、生成、信息抽取或多语言系统论文是否适合投 EMNLP，要求稳健基线、错误分析和透明评测；技能涵盖会议契合、证据标准、投稿周期检查、rebuttal 定位与桌拒风险。"
 examples_zh:
-  - 使用会议实证方法自然语言处理处理此任务
-  - 帮我将会议实证方法自然语言处理应用到当前项目中
+  - "我的大语言模型评测论文适合投 EMNLP 吗？"
+  - "帮我按 EMNLP 口味补强基线和错误分析"
 ---
 
 # Conference on Empirical Methods in Natural Language Processing (EMNLP)

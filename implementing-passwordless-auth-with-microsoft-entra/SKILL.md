@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing passwordless auth with microsoft entra for this task
   - Help me apply implementing passwordless auth with microsoft entra to my current project
-name_zh: "实施 Passwordless AUTH Microsoft Entra"
-description_zh: >-
-  实施 Passwordless AUTH Microsoft Entra：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Entra ID 无密码认证"
+description_zh: "基于 Microsoft Entra ID 部署无密码认证，支持 FIDO2 安全密钥、Windows Hello for Business、Microsoft Authenticator 通行密钥和基于证书的认证，消除密码钓鱼与撞库风险。"
 examples_zh:
-  - 使用实施 Passwordless AUTH Microsoft Entra处理此任务
-  - 帮我将实施 Passwordless AUTH Microsoft Entra应用到当前项目中
+  - "在 Entra ID 里启用 FIDO2 安全密钥和 Windows Hello 无密码登录，并禁用密码认证"
+  - "配置 Entra 身份验证方法策略，要求管理员只能使用抗钓鱼的无密码方式"
 ---
 
 # Implementing Passwordless Auth with Microsoft Entra

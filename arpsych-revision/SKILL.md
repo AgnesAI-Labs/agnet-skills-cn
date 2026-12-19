@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arpsych revision for this task
   - Help me apply arpsych revision to my current project
-name_zh: "Arpsych 修订"
-description_zh: >-
-  Arpsych 修订：面向Annual Review of Psychology的学术投稿与评审技能，围绕Arpsych 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学年度评论修订与回复"
+description_zh: "回应《心理学年度评论》编辑或委员会对交稿综述的审稿意见，以及文字编辑和校样问题：分类处理覆盖缺口、平衡性、篇幅和准确性质疑，并整理成可跟踪的逐条修订。"
 examples_zh:
-  - 使用Arpsych 修订处理此任务
-  - 帮我将Arpsych 修订应用到当前项目中
+  - "心理学年度评论的编辑来信说某条文献线覆盖不足，帮我写逐条回复和修订计划"
+  - "收到心理学年度评论的校样问题，怎么逐条回复并保持前后一致？"
 ---
 
 # Revision — Responding to the Editor & Committee (arpsych-revision)

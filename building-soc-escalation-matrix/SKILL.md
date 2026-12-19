@@ -15,12 +15,11 @@ tags:
 examples:
   - Use building soc escalation matrix for this task
   - Help me apply building soc escalation matrix to my current project
-name_zh: "构建 SOC 提升 Matrix"
-description_zh: >-
-  构建 SOC 提升 Matrix：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SOC 事件升级矩阵"
+description_zh: "为安全运营中心制定结构化的升级矩阵，定义严重级别、响应 SLA、分级升级路径和通知流程，并结合业务风险、资产关键性和数据敏感性做上下文驱动的研判。"
 examples_zh:
-  - 使用构建 SOC 提升 Matrix处理此任务
-  - 帮我将构建 SOC 提升 Matrix应用到当前项目中
+  - "帮我们 SOC 设计一套 P1 到 P4 的升级矩阵，明确各级响应时限和升级路径"
+  - "现有升级规则只看告警严重度，帮我改成结合资产重要性和数据敏感性的矩阵"
 ---
 
 # Building SOC Escalation Matrix

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use auditing aws s3 bucket permissions for this task
   - Help me apply auditing aws s3 bucket permissions to my current project
-name_zh: "审计 AWS S3 Bucket 权限"
-description_zh: >-
-  审计 AWS S3 Bucket 权限：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS S3 存储桶权限审计"
+description_zh: "系统审计 AWS S3 存储桶权限，用 AWS CLI、S3audit 和 Prowler 找出公开可访问的桶、过度宽松的 ACL、配置错误的桶策略和缺失的加密设置，以落实最小权限的数据访问控制。"
 examples_zh:
-  - 使用审计 AWS S3 Bucket 权限处理此任务
-  - 帮我将审计 AWS S3 Bucket 权限应用到当前项目中
+  - "用 Prowler 和 S3audit 扫一遍我们所有 S3 桶，列出公开可读和没开加密的"
+  - "检查这批 S3 桶策略和 ACL 有没有配置成所有人可写或可列目录"
 ---
 
 # Auditing AWS S3 Bucket Permissions

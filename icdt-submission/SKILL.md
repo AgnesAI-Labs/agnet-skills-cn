@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icdt submission for this task
   - Help me apply icdt submission to my current project
-name_zh: "ICDT 投稿"
-description_zh: >-
-  ICDT 投稿：面向ICDT的学术投稿与评审技能，围绕ICDT 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDT 投稿检查"
+description_zh: "为 ICDT 常规论文投稿做 Microsoft CMT 就绪审查：选对周期的摘要加全文两步截止、lipics-v2021 不含参考文献的 15 页上限、清晰标注且由 PC 酌情阅读的附录、2024 年起的匿名提交、完整证明与完整版要求，以及 AoE 截止后无法补救的问题。"
 examples_zh:
-  - 使用ICDT 投稿处理此任务
-  - 帮我将ICDT 投稿应用到当前项目中
+  - "帮我检查 ICDT 投稿的 15 页上限和附录标记是否符合规定"
+  - "ICDT 摘要截止和全文截止相差一周，我在 CMT 上要提前准备什么"
 ---
 
 # ICDT Submission

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cell figures for this task
   - Help me apply cell figures to my current project
-name_zh: "细胞图表"
-description_zh: >-
-  细胞图表：面向CELL的学术投稿与评审技能，围绕细胞图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞》图表规范"
+description_zh: "按 Cell Press 要求定稿图表：栏宽尺寸、最小字号、RGB 模式、带误差棒与 n 值和重复类型的展示数据点、比例尺、色盲友好配色、多面板排版、独立图注以及图像完整性核查。"
 examples_zh:
-  - 使用细胞图表处理此任务
-  - 帮我将细胞图表应用到当前项目中
+  - "帮我把 Cell 的图 2 改成色盲友好配色并补上 n 和误差棒定义"
+  - "免疫印迹图被裁过，Cell 的图像完整性要求该怎么标注？"
 ---
 
 # Display Items (cell-figures)

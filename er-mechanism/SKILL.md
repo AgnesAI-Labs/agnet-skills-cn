@@ -14,12 +14,11 @@ tags:
 examples:
   - Use er mechanism for this task
   - Help me apply er mechanism to my current project
-name_zh: "ER 机制"
-description_zh: >-
-  ER 机制：面向经济研究期刊的学术投稿与评审技能，围绕ER 机制提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究机制分析"
+description_zh: "按江艇（2022）后的范式设计并撰写《经济研究》的机制分析：不跑中介效应逐步法或 Sobel 检验，而是用主回归相同的识别策略估计 D→M，再靠经济学理论论证 M→Y，并组织为三段式写作。"
 examples_zh:
-  - 使用ER 机制处理此任务
-  - 帮我将ER 机制应用到当前项目中
+  - "审稿人问我论文的机制，我们原来打算跑 Baron-Kenny 三步法，这样在《经济研究》会被枪毙吗？"
+  - "帮我按《经济研究》的机制分析范式写 D→M 的实证段和 M→Y 的理论论证"
 ---
 
 # 机制分析（er-mechanism）

@@ -13,12 +13,11 @@ tags:
 examples:
   - Use pnasnexus writing for this task
   - Help me apply pnasnexus writing to my current project
-name_zh: "Pnasnexus 编写"
-description_zh: >-
-  Pnasnexus 编写：面向PNAS Nexus的学术投稿与评审技能，围绕Pnasnexus 编写提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS Nexus 写作规范"
+description_zh: "选定 Research Report、Brief Report、Perspective 等 PNAS Nexus 文章类型，组织正文结构与按页计算的篇幅预算，保持 Materials and Methods 在正文中，并在投稿时选好研究领域分类。"
 examples_zh:
-  - 使用Pnasnexus 编写处理此任务
-  - 帮我将Pnasnexus 编写应用到当前项目中
+  - "我的内容该投 PNAS Nexus 的 Research Report 还是 Brief Report？"
+  - "PNAS Nexus 按页算篇幅，帮我看看正文结构和页数怎么控制"
 ---
 
 # Article Type, Structure & Length (pnasnexus-writing)

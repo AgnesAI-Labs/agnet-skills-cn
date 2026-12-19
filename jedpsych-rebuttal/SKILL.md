@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jedpsych rebuttal for this task
   - Help me apply jedpsych rebuttal to my current project
-name_zh: "Jedpsych 审稿回复"
-description_zh: >-
-  Jedpsych 审稿回复：面向Journal of Educational Psychology的学术投稿与评审技能，围绕Jedpsych 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "教育心理学杂志审稿回复"
+description_zh: "针对《教育心理学杂志》的修改重投（R&R），逐条回应审稿人关于多层建模、集群层面检验力、机制检验、JARS 披露和透明度的要求，并确保修改后的稿件仍在篇幅限制内且保持匿名。"
 examples_zh:
-  - 使用Jedpsych 审稿回复处理此任务
-  - 帮我将Jedpsych 审稿回复应用到当前项目中
+  - "教育心理学杂志给了大修，审稿人要求重做多层分析和机制检验，帮我起草回复信"
+  - "帮我把这份 R&R 审稿意见分类，制定修改计划并写逐条答复"
 ---
 
 # R&R Rebuttal (jedpsych-rebuttal)

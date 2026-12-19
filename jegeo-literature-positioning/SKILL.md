@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jegeo literature positioning for this task
   - Help me apply jegeo literature positioning to my current project
-name_zh: "JEGEO 文献定位"
-description_zh: >-
-  JEGEO 文献定位：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志文献定位"
+description_zh: "同时对照地理经济学与人文地理学两条前沿来定位《经济地理学杂志》稿件的贡献，避免只引用 NEG 或只引用演化、制度文献而被认为「已有研究」，并说明与 JUE、RSUE 等相近刊的边界。"
 examples_zh:
-  - 使用JEGEO 文献定位处理此任务
-  - 帮我将JEGEO 文献定位应用到当前项目中
+  - "审稿人说这个结论早有人做过，帮我同时对照两派文献重新定位贡献"
+  - "帮我把这篇 JEG 论文的贡献写清相对于集聚经济学和演化地理学的新意"
 ---
 
 # Literature Positioning (jegeo-literature-positioning)

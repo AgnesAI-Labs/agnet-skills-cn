@@ -15,11 +15,10 @@ examples:
   - Use micro reproducibility for this task
   - Help me apply micro reproducibility to my current project
 name_zh: "MICRO 可复现性"
-description_zh: >-
-  MICRO 可复现性：面向MICRO的学术投稿与评审技能，围绕MICRO 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "加固 MICRO 论文结果的可重推性，固定模拟器提交版本与配置、记录负载轨迹来源和 SimPoint 方案、给功耗面积模型定版、保存 RTL 工具链状态，并编写能撑过产后产物评估的运行清单。"
 examples_zh:
-  - 使用MICRO 可复现性处理此任务
-  - 帮我将MICRO 可复现性应用到当前项目中
+  - "帮我给 MICRO 论文写运行清单，固定模拟器版本、配置和轨迹来源"
+  - "审稿人质疑我的图统计不可重推，帮我补齐 SimPoint 和工具链记录"
 ---
 
 # MICRO Reproducibility

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icdt experiments for this task
   - Help me apply icdt experiments to my current project
-name_zh: "ICDT 实验"
-description_zh: >-
-  ICDT 实验：面向ICDT的学术投稿与评审技能，围绕ICDT 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDT 实验设计"
+description_zh: "判断 ICDT 论文需要何种证据：以匹配上下界的复杂性分析为主要证据，用构造实例与反例建立分离，只有带真实算法贡献的论文才需要比例适度、范围诚实的实验评估，且实验不应冒充主要贡献。"
 examples_zh:
-  - 使用ICDT 实验处理此任务
-  - 帮我将ICDT 实验应用到当前项目中
+  - "我的 ICDT 论文是纯理论结果，需要加一节实验吗？"
+  - "ICDT 审稿人希望看到算法实验，我该补多少实验才不算喧宾夺主？"
 ---
 
 # ICDT Experiments

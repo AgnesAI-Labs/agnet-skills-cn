@@ -14,12 +14,11 @@ tags:
 examples:
   - Use misq submission for this task
   - Help me apply misq submission to my current project
-name_zh: "MISQ 投稿"
-description_zh: >-
-  MISQ 投稿：面向MIS Quarterly的学术投稿与评审技能，围绕MISQ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MISQ 投稿检查"
+description_zh: "MISQ 投稿前的最终合规预检：核对 ScholarOne 流程、Word/LaTeX 模板格式、双匿名要求、稿件类别与页数上限、第二步要上传的多元透明度承诺，以及审稿服务协议，避免还没送审就被行政退回。"
 examples_zh:
-  - 使用MISQ 投稿处理此任务
-  - 帮我将MISQ 投稿应用到当前项目中
+  - "这周要往 MISQ 的 ScholarOne 提交了，帮我把页数、匿名化和透明度材料逐项检查一遍"
+  - "我该按 Research Article 还是 Research Note 投 MISQ？帮我核对类别和 55 页上限"
 ---
 
 # Submission Preflight (misq-submission)

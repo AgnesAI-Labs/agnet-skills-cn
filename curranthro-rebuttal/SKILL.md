@@ -14,12 +14,11 @@ tags:
 examples:
   - Use curranthro rebuttal for this task
   - Help me apply curranthro rebuttal to my current project
-name_zh: "Curranthro 审稿回复"
-description_zh: >-
-  Curranthro 审稿回复：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学审稿回复与评论答复"
+description_zh: "应对 Current Anthropology 的两种回复任务：录用前给审稿人和编辑的私下逐条 R&R 答复信，以及 Major Article 录用后针对随刊公开发表的 CA✩ Comments 撰写署名作者 Reply。技能先判断处在哪种任务，再用对应套路组织论证，不编造新证据。"
 examples_zh:
-  - 使用Curranthro 审稿回复处理此任务
-  - 帮我将Curranthro 审稿回复应用到当前项目中
+  - "Current Anthropology 给了 R&R，帮我写逐条回复信并规划修订"
+  - "我的 CA Major Article 收到国际学者的评论了，帮我组织要发表的作者 Reply"
 ---
 
 # Rebuttal & the CA✩ Reply (curranthro-rebuttal)

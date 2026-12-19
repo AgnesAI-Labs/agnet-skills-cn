@@ -16,11 +16,10 @@ examples:
   - Use eacl related work for this task
   - Help me apply eacl related work to my current project
 name_zh: "EACL 相关工作"
-description_zh: >-
-  EACL 相关工作：面向EACL的学术投稿与评审技能，围绕EACL 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "构建能凸显贡献的 EACL 相关工作章节：优先引用 ACL Anthology 版本、正确标注 Findings、公平处理同期预印本、追踪近期 *ACL 与 LREC-COLING 等欧洲会议文献，并用对比式论证替代罗列。"
 examples_zh:
-  - 使用EACL 相关工作处理此任务
-  - 帮我将EACL 相关工作应用到当前项目中
+  - "帮我重写这篇 EACL 论文的 related work，让它和最新 ACL Anthology 文献形成对比而不是单纯罗列"
+  - "我的相关工作只引到了去年，帮我梳理 EACL 投稿前应该补的近两届 *ACL 文献"
 ---
 
 # EACL Related Work

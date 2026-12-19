@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci figures for this task
   - Help me apply sci figures to my current project
-name_zh: "SCI 图表"
-description_zh: >-
-  SCI 图表：面向Science的学术投稿与评审技能，围绕SCI 图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》图表规范"
+description_zh: "定稿 Science（AAAS）的图表：按单栏约 5.5 厘米、双栏约 12 厘米的印刷宽度设计，控制面板数与字数预算、最小字号和色盲友好配色，并用散点叠加而非纯柱状图展示数据。"
 examples_zh:
-  - 使用SCI 图表处理此任务
-  - 帮我将SCI 图表应用到当前项目中
+  - "帮我按 Science 的栏宽和字号要求调整主图"
+  - "这几张图颜色分不清且柱子遮住了数据点，帮我按 Science 规范重做"
 ---
 
 # Display Items (sci-figures)

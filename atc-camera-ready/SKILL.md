@@ -15,12 +15,11 @@ tags:
 examples:
   - Use atc camera ready for this task
   - Help me apply atc camera ready to my current project
-name_zh: "ATC 终稿准备"
-description_zh: >-
-  ATC 终稿准备：面向ATC的学术投稿与评审技能，围绕ATC 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ATC 最终版准备"
+description_zh: "ATC 有条件录用后的 camera-ready 准备，涵盖系统性去匿名、落实 shepherd 要求的修改、固化 artifact 链接、完成 ACM Open Access 元数据与 APC，并在 2027 年 5 月截止前通过制作检查。"
 examples_zh:
-  - 使用ATC 终稿准备处理此任务
-  - 帮我将ATC 终稿准备应用到当前项目中
+  - "ATC 有条件录用了，帮我核对 shepherd 的修改并准备 camera-ready"
+  - "ATC 终版要提交 ACM Open Access 元数据，我需要准备哪些材料？"
 ---
 
 # ATC Camera-Ready

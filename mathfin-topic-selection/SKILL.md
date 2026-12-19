@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mathfin topic selection for this task
   - Help me apply mathfin topic selection to my current project
-name_zh: "Mathfin 选题定位"
-description_zh: >-
-  Mathfin 选题定位：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融选题定位"
+description_zh: "选择或打磨投向 Mathematical Finance 的问题，检验它是否在随机分析、定价、风险、组合或微观结构上具有方法论新颖性和可严格求解性，而不是对数据的常规计算应用。"
 examples_zh:
-  - 使用Mathfin 选题定位处理此任务
-  - 帮我将Mathfin 选题定位应用到当前项目中
+  - "我这个关于最优投资组合的题目适合投 Mathematical Finance 吗"
+  - "帮我判断这个结果是不是只是常规数值研究，够不够新颖"
 ---
 
 # Problem Selection (mathfin-topic-selection)

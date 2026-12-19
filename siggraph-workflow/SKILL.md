@@ -14,12 +14,11 @@ tags:
 examples:
   - Use siggraph workflow for this task
   - Help me apply siggraph workflow to my current project
-name_zh: "Siggraph 工作流程"
-description_zh: >-
-  Siggraph 工作流程：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 项目流程"
+description_zh: "从截稿日倒排 SIGGRAPH 或 SIGGRAPH Asia 技术论文计划，覆盖每年两轮周期、先表单后上传的两步投稿、回复窗口、委员会决定、有条件录用二阶段修改、TOG 最终版与现场报告。"
 examples_zh:
-  - 使用Siggraph 工作流程处理此任务
-  - 帮我将Siggraph 工作流程应用到当前项目中
+  - "帮我从截稿日倒排 SIGGRAPH 技术论文的投稿计划"
+  - "SIGGRAPH 从表单提交到 TOG 最终版和现场报告怎么安排"
 ---
 
 # SIGGRAPH Workflow

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acr mechanism for this task
   - Help me apply acr mechanism to my current project
-name_zh: "ACR 机制"
-description_zh: >-
-  ACR 机制：面向Accounting Research的学术投稿与评审技能，围绕ACR 机制提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究信息机制"
+description_zh: "在主结果成立后补齐《会计研究》的机制分析：机制必须落在信息渠道，如降低信息不对称、提升披露质量、约束盈余管理或改善审计鉴证，并直接测量信息中介变量、用理论一致的横截面切分，而非泛泛的定价或融资渠道。"
 examples_zh:
-  - 使用ACR 机制处理此任务
-  - 帮我将ACR 机制应用到当前项目中
+  - "我只有主结果，机制只能猜是信息不对称降低，该怎么补检验？"
+  - "审稿人说我的机制写成了定价渠道，怎么把信息机理讲清楚？"
 ---
 
 # 信息机制（acr-mechanism）

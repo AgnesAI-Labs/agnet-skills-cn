@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cav camera ready for this task
   - Help me apply cav camera ready to my current project
-name_zh: "CAV 终稿准备"
-description_zh: >-
-  CAV 终稿准备：面向CAV的学术投稿与评审技能，围绕CAV 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CAV 最终版准备"
+description_zh: "准备 CAV 录用论文的 Springer LNCS 开放获取最终版，涵盖 Regular Paper 去匿名、LNCS 模板与 Springer 元数据（ORCID、作者顺序、页眉）、版权与开放获取表单、落实审稿要求、固化 artifact 链接和 AEC 徽章交接。"
 examples_zh:
-  - 使用CAV 终稿准备处理此任务
-  - 帮我将CAV 终稿准备应用到当前项目中
+  - "CAV 论文录用了，帮我按 LNCS 模板准备 camera-ready 和 Springer 元数据"
+  - "CAV 终版要处理版权、开放获取表单和 artifact 徽章交接，怎么做？"
 ---
 
 # CAV Camera Ready

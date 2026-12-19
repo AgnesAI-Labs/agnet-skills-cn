@@ -14,12 +14,11 @@ tags:
 examples:
   - Use est writing style for this task
   - Help me apply est writing style to my current project
-name_zh: "EST 写作风格"
-description_zh: >-
-  EST 写作风格：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境科学与技术写作规范"
+description_zh: "按 ACS 风格打磨 ES&T 稿件文字与结构，让多学科读者快速抓住环境意义，并在文章类型规定的字数内保持表达紧凑：包括摘要、引言、结论的写作和精简到字数上限。"
 examples_zh:
-  - 使用EST 写作风格处理此任务
-  - 帮我将EST 写作风格应用到当前项目中
+  - "帮我把这段 ES&T 引言改得更简洁并突出环境意义"
+  - "ES&T 研究论文超字数了，怎么在不丢信息的情况下降下来？"
 ---
 
 # Writing Style (est-writing-style)

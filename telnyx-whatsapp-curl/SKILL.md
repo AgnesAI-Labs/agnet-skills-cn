@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx whatsapp curl for this task
   - Help me apply telnyx whatsapp curl to my current project
-name_zh: "Telnyx WhatsApp cURL 接口"
-description_zh: >-
-  Telnyx WhatsApp cURL 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WhatsApp 消息（cURL）"
+description_zh: "通过 curl 调用 Telnyx WhatsApp Business API，发送 WhatsApp 消息并管理消息模板、WABA 账号和 WhatsApp 电话号码，接口位于 /v2/messages/whatsapp。"
 examples_zh:
-  - 使用Telnyx WhatsApp cURL 接口处理此任务
-  - 帮我将Telnyx WhatsApp cURL 接口应用到当前项目中
+  - "用 curl 通过 Telnyx 发送一条 WhatsApp 文本消息"
+  - "怎么用 curl 提交一个 WhatsApp 消息模板审批"
 ---
 
 # Telnyx WhatsApp Business API - curl

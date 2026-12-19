@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jbv writing style for this task
   - Help me apply jbv writing style to my current project
-name_zh: "JBV 写作风格"
-description_zh: >-
-  JBV 写作风格：面向Journal of Business Venturing的学术投稿与评审技能，围绕JBV 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "企业创业杂志写作规范"
+description_zh: "润色 Journal of Business Venturing 稿件文字：把创业现象前置、为跨学科读者写作、保留 JBV 对叙事与解释性文风的包容，并落实 Elsevier 参考文献格式和不超过 250 词的摘要。"
 examples_zh:
-  - 使用JBV 写作风格处理此任务
-  - 帮我将JBV 写作风格应用到当前项目中
+  - "我的 JBV 引言第一段从文献缺口开头，帮我改成先讲创业现象"
+  - "按 Journal of Business Venturing 的要求把摘要压到 250 词以内并调整参考文献格式"
 ---
 
 # Writing Style (jbv-writing-style)

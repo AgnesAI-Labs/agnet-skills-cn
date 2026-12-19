@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx email curl for this task
   - Help me apply telnyx email curl to my current project
-name_zh: "Telnyx 邮件 cURL"
-description_zh: >-
-  Telnyx 邮件 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 事务邮件发送（cURL）"
+description_zh: "通过 curl 调用 Telnyx 邮件 REST API（/v2/email_messages）发送事务邮件，支持批量发送、定时投递、模板、邮箱地址校验，并跟踪投递事件。"
 examples_zh:
-  - 使用Telnyx 邮件 cURL处理此任务
-  - 帮我将Telnyx 邮件 cURL应用到当前项目中
+  - "用 curl 调 Telnyx 邮件接口给用户发一封带模板的通知邮件"
+  - "用 curl 查一下已发送邮件的投递状态和事件"
 ---
 
 # Telnyx Email - curl

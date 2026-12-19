@@ -14,12 +14,11 @@ tags:
 examples:
   - Use phg rebuttal for this task
   - Help me apply phg rebuttal to my current project
-name_zh: "PHG 审稿回复"
-description_zh: >-
-  PHG 审稿回复：面向Progress in Human Geography的学术投稿与评审技能，围绕PHG 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人文地理学进展审稿回复"
+description_zh: "回应《人文地理学进展》（PiHG）的大修或小修决定信：面向编辑和资深审稿人撰写逐条回复，修订重点放在强化论证和文献覆盖，而不是只改措辞。"
 examples_zh:
-  - 使用PHG 审稿回复处理此任务
-  - 帮我将PHG 审稿回复应用到当前项目中
+  - "收到 Progress in Human Geography 的大修信，帮我起草给编辑和审稿人的逐条回复"
+  - "帮我把 PiHG 修订说明写清楚，说明每条意见如何加强了论证和文献覆盖"
 ---
 
 # Revision & Rebuttal (phg-rebuttal)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use podc submission for this task
   - Help me apply podc submission to my current project
-name_zh: "PODC 投稿"
-description_zh: >-
-  PODC 投稿：面向PODC的学术投稿与评审技能，围绕PODC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODC 投稿检查"
+description_zh: "在 HotCRP 上传前审计 ACM PODC 投稿：先注册摘要再交全文的两步截止、ACM 模板下 10 页正文预算与不限页完整版、轻双盲匿名、正式论文与 Brief Announcement 的选择，以及 AoE 截止前的直接拒稿排查。"
 examples_zh:
-  - 使用PODC 投稿处理此任务
-  - 帮我将PODC 投稿应用到当前项目中
+  - "PODC 投稿要交完整版，帮我检查 10 页正文和匿名处理"
+  - "摘要注册和全文截稿分别是什么时候？帮我按 PODC 要求做投稿前自查"
 ---
 
 # PODC Submission

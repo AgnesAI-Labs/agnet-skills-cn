@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cc writing style for this task
   - Help me apply cc writing style to my current project
-name_zh: "CC 写作风格"
-description_zh: >-
-  CC 写作风格：面向Cancer CELL的学术投稿与评审技能，围绕CC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》写作风格"
+description_zh: "打磨 Cancer Cell 稿件的语言与叙事：写好 Summary、Introduction、Results、Discussion，校准机制结论与转化意义的表述强度，并遵守 Cell Press 的命名与行文体例；只改语言与框架，不设计实验或作图。"
 examples_zh:
-  - 使用CC 写作风格处理此任务
-  - 帮我将CC 写作风格应用到当前项目中
+  - "帮我把 Cancer Cell 的 Results 从实验流水账改成机制叙事"
+  - "Discussion 里把临床前景说得太满了，帮我校准结论强度"
 ---
 
 # Writing Style & Claim Calibration (cc-writing-style)

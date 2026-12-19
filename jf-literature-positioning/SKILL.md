@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jf literature positioning for this task
   - Help me apply jf literature positioning to my current project
-name_zh: "JF 文献定位"
-description_zh: >-
-  JF 文献定位：面向Journal of Finance的学术投稿与评审技能，围绕JF 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JF 金融学杂志文献定位"
+description_zh: "在《金融学杂志》（JF）稿件的引言和文献部分说不清边际贡献时，帮助把论文真正定位到金融学文献前沿：找出最贴近的 3–5 篇标杆文献，说明本文新增了什么，把文献织进贡献段落而不是罗列成编年清单。适合改写引言或回应“这早已被某篇论文做过”的质疑。"
 examples_zh:
-  - 使用JF 文献定位处理此任务
-  - 帮我将JF 文献定位应用到当前项目中
+  - "帮我改写引言，让编辑一眼看出本文相对最接近的那几篇金融学论文新增了什么"
+  - "审稿人说我的贡献在 Sharpe (1964) 之后只是增量，我该怎么重新定位文献部分？"
 ---
 
 # Literature Positioning & Contribution (jf-literature-positioning)

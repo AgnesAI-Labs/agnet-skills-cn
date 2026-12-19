@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing gcp penetration testing with gcpbucketbrute for this task
   - Help me apply performing gcp penetration testing with gcpbucketbrute to my current project
-name_zh: "执行 GCP 渗透测试 Gcpbucketbrute"
-description_zh: >-
-  执行 GCP 渗透测试 Gcpbucketbrute：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GCPBucketBrute GCP 渗透测试"
+description_zh: "用 GCPBucketBrute 枚举 Google Cloud 公开存储桶并测试访问权限，结合 gcloud CLI 枚举 IAM 绑定，寻找权限提升路径并审计服务账号密钥暴露情况。"
 examples_zh:
-  - 使用执行 GCP 渗透测试 Gcpbucketbrute处理此任务
-  - 帮我将执行 GCP 渗透测试 Gcpbucketbrute应用到当前项目中
+  - "用 GCPBucketBrute 枚举这家公司的公开 GCS 存储桶，看看有没有配置过松的"
+  - "审计这个 GCP 项目的 IAM 绑定和服务账号密钥，找出权限提升路径"
 ---
 
 # Performing GCP Penetration Testing with GCPBucketBrute

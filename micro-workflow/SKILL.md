@@ -14,12 +14,11 @@ tags:
 examples:
   - Use micro workflow for this task
   - Help me apply micro workflow to my current project
-name_zh: "MICRO 工作流程"
-description_zh: >-
-  MICRO 工作流程：面向MICRO的学术投稿与评审技能，围绕MICRO 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MICRO 项目流程"
+description_zh: "端到端规划 MICRO 投稿，从 2026 年 4 月截止到 10 月雅典会议的周期时钟，宏观审视 MICRO、ISCA、HPCA、ASPLOS 四大体系结构会议日历，安排每种结果后的重投路径并提前启动下一届评估准备。"
 examples_zh:
-  - 使用MICRO 工作流程处理此任务
-  - 帮我将MICRO 工作流程应用到当前项目中
+  - "帮我规划 MICRO、ISCA、HPCA、ASPLOS 四个会议的重投时间表"
+  - "MICRO 这次没中，帮我排一下下一轮该投哪个会和要补的实验"
 ---
 
 # MICRO Workflow

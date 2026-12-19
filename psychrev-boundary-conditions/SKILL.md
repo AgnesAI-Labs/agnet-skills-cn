@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychrev boundary conditions for this task
   - Help me apply psychrev boundary conditions to my current project
-name_zh: "Psychrev Boundary Conditions 技能"
-description_zh: >-
-  Psychrev Boundary Conditions 技能：面向Psychological Review的学术投稿与评审技能，围绕Psychrev Boundary Conditions 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学评论边界条件"
+description_zh: "界定《心理学评论》（Psychological Review）理论的适用范围：它能解释什么、不能解释什么，以及形式化模型的参数是否可识别。技能帮助作者主动声明理论边界，避免稿件显得能解释一切而被审稿人质疑，不负责推导预测或框定贡献。"
 examples_zh:
-  - 使用Psychrev Boundary Conditions 技能处理此任务
-  - 帮我将Psychrev Boundary Conditions 技能应用到当前项目中
+  - "帮我把这篇 Psychological Review 理论的适用范围和不能解释的现象明确写出来"
+  - "我的形式模型参数估计出来了，帮我检查这些参数是否可识别"
 ---
 
 # Boundary Conditions, Scope & Identifiability (psychrev-boundary-conditions)

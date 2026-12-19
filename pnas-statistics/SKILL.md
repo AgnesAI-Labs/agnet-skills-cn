@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnas statistics for this task
   - Help me apply pnas statistics to my current project
-name_zh: "PNAS 统计"
-description_zh: >-
-  PNAS 统计：面向PNAS的学术投稿与评审技能，围绕PNAS 统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS 统计与可复现性"
+description_zh: "落实 PNAS 的统计与可复现报告要求：报告 n 与重复、检验选择及其假设、带不确定性的效应量、多重比较控制、随机化与盲法、样本量论证、必要的预注册和可复现代码。"
 examples_zh:
-  - 使用PNAS 统计处理此任务
-  - 帮我将PNAS 统计应用到当前项目中
+  - "帮我按 PNAS 的统计要求检查论文里的 n、效应量和多重比较校正"
+  - "审稿人会问分析是否预先设定，帮我把 PNAS 论文的统计与可复现报告补齐"
 ---
 
 # Statistics & Reproducibility (pnas-statistics)

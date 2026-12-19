@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conbio topic selection for this task
   - Help me apply conbio topic selection to my current project
-name_zh: "Conbio 选题定位"
-description_zh: >-
-  Conbio 选题定位：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学选题定位"
+description_zh: "判断项目是否契合《Conservation Biology》并选择文章类型，按新颖、可迁移且对生物多样性保护有直接意义的标准而非地方性描述来检验选题，帮助在 Contributed Paper、Research Note、Essay 等类型间选择。"
 examples_zh:
-  - 使用Conbio 选题定位处理此任务
-  - 帮我将Conbio 选题定位应用到当前项目中
+  - "我这个只针对本地种群的保护研究适合投 Conservation Biology 吗？"
+  - "帮我判断该投 Contributed Paper 还是 Research Note"
 ---
 
 # Topic Selection & Fit (conbio-topic-selection)

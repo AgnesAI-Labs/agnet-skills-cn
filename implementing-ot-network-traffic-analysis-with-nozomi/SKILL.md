@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing ot network traffic analysis with nozomi for this task
   - Help me apply implementing ot network traffic analysis with nozomi to my current project
-name_zh: "实施 OT 网络流量分析 Nozomi"
-description_zh: >-
-  实施 OT 网络流量分析 Nozomi：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Nozomi OT 流量分析"
+description_zh: "部署 Nozomi Networks Guardian 传感器对 OT 网络做被动流量分析，无需主动扫描即可获得资产可见性、行为异常检测、协议级监控和漏洞评估，不干扰工业生产。"
 examples_zh:
-  - 使用实施 OT 网络流量分析 Nozomi处理此任务
-  - 帮我将实施 OT 网络流量分析 Nozomi应用到当前项目中
+  - "在工厂部署 Nozomi Guardian 传感器，先建立 ICS 资产清单"
+  - "用 Nozomi 的被动流量监控分析工艺网络中的异常行为并给出漏洞评估"
 ---
 
 # Implementing OT Network Traffic Analysis with Nozomi

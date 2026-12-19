@@ -15,11 +15,10 @@ examples:
   - Use soda writing style for this task
   - Help me apply soda writing style to my current project
 name_zh: "SODA 写作风格"
-description_zh: >-
-  SODA 写作风格：面向SODA的学术投稿与评审技能，围绕SODA 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写或修改 SODA 论文：精确陈述核心界限，写好能吸引程序委员会分诊的标题页摘要，为快速审阅者准备前十页概览，用对比表呈现与既有界限的比较，并把握无页数限制完整版的层次组织。"
 examples_zh:
-  - 使用SODA 写作风格处理此任务
-  - 帮我将SODA 写作风格应用到当前项目中
+  - "帮我改写 SODA 论文的摘要和前几页概览以吸引分诊"
+  - "帮我按 SODA 写作风格整理算法界限对比表和定理陈述"
 ---
 
 # SODA Writing Style

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use imc workflow for this task
   - Help me apply imc workflow to my current project
-name_zh: "IMC 工作流程"
-description_zh: >-
-  IMC 工作流程：面向IMC的学术投稿与评审技能，围绕IMC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMC 项目流程"
+description_zh: "为 ACM IMC 投稿做端到端时间规划：在一年两个截稿周期中选档，从目标截止日倒排计划，安排论文注册、跨截稿的 One-Shot-Revision 路径、可用性 shepherd、最终版与数据集发布，以及 Replicability Track 日程。"
 examples_zh:
-  - 使用IMC 工作流程处理此任务
-  - 帮我将IMC 工作流程应用到当前项目中
+  - "我打算投 IMC 2027，帮我按两个截稿周期倒推数据采集和伦理审批的时间线"
+  - "如果走 IMC 的 One-Shot-Revision，后续最终版和数据集发布怎么排期？"
 ---
 
 # IMC Workflow

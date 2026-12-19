@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jf internet appendix for this task
   - Help me apply jf internet appendix to my current project
-name_zh: "JF 互联网附录"
-description_zh: >-
-  JF 互联网附录：面向Journal of Finance的学术投稿与评审技能，围绕JF 互联网附录提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融学杂志网络附录"
+description_zh: "判断哪些内容该放《金融学杂志》主文、哪些放进 Internet Appendix：附录在投稿时附在稿件同一 PDF 末尾而非单独上传、不计入 60 页篇幅限制，并按该刊实际政策组织结构。"
 examples_zh:
-  - 使用JF 互联网附录处理此任务
-  - 帮我将JF 互联网附录应用到当前项目中
+  - "论文快到 JF 的 60 页上限了，帮我决定哪些证明和稳健性挪到网络附录"
+  - "JF 要求 Internet Appendix 放在同一个 PDF 末尾，帮我按规范整理附录"
 ---
 
 # Internet Appendix (jf-internet-appendix)

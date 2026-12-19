@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing jwt none algorithm attack for this task
   - Help me apply performing jwt none algorithm attack to my current project
-name_zh: "执行 JWT NONE Algorithm 攻击"
-description_zh: >-
-  执行 JWT NONE Algorithm 攻击：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "JWT none 算法攻击"
+description_zh: "构造 alg 头为 none 的 JWT 令牌，配合 PyJWT 和 Burp Suite/mitmproxy 拦截代理测试服务端是否接受未签名令牌，以伪造任意声明验证签名校验绕过风险。"
 examples_zh:
-  - 使用执行 JWT NONE Algorithm 攻击处理此任务
-  - 帮我将执行 JWT NONE Algorithm 攻击应用到当前项目中
+  - "用 PyJWT 生成 alg=none 的令牌，测试这个接口是否校验签名"
+  - "在授权渗透中拿现有 JWT 篡改 claims 并去掉签名，看后端会不会放行"
 ---
 
 # Performing JWT None Algorithm Attack

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmf workflow for this task
   - Help me apply jmf workflow to my current project
-name_zh: "JMF 工作流程"
-description_zh: >-
-  JMF 工作流程：面向Journal of Marriage and Family的学术投稿与评审技能，围绕JMF 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "婚姻与家庭杂志项目流程"
+description_zh: "刚投《婚姻与家庭杂志》（JMF）不知道下一步做什么时，从这份总入口按稿件所处阶段以及全文或简报的文章类型路由到对应的 JMF 子技能，并先确认稿件确有家庭科学贡献，再分派选题、理论、方法、写作、投稿或返修等环节。"
 examples_zh:
-  - 使用JMF 工作流程处理此任务
-  - 帮我将JMF 工作流程应用到当前项目中
+  - "我刚准备投 JMF，不知道现在该先做选题定位还是理论框架，帮我指个路"
+  - "JMF 返修阶段该用哪个子技能？帮我按流程排一下接下来要做的事"
 ---
 
 # JMF Workflow Router (jmf-workflow)

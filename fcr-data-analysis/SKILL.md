@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fcr data analysis for this task
   - Help me apply fcr data analysis to my current project
-name_zh: "FCR 数据分析"
-description_zh: >-
-  FCR 数据分析：面向Field Crops Research的学术投稿与评审技能，围绕FCR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究数据分析"
+description_zh: "规范 FCR 稿件的统计分析：适配多环境、区组和裂区设计的混合模型，G×E 交互与稳定性分析，估计边际均值与 SED/LSD，以及作物模型评估，让统计方法与试验设计相匹配。"
 examples_zh:
-  - 使用FCR 数据分析处理此任务
-  - 帮我将FCR 数据分析应用到当前项目中
+  - "多环境田间试验的数据该用什么混合模型来分析？"
+  - "帮我算各品种的 G×E 稳定性和估计边际均值"
 ---
 
 # Data Analysis (fcr-data-analysis)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use annals of oncology for this task
   - Help me apply annals of oncology to my current project
-name_zh: "年鉴肿瘤"
-description_zh: >-
-  年鉴肿瘤：面向临床医学期刊的学术投稿与评审技能，围绕年鉴肿瘤提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "肿瘤学年鉴匹配"
+description_zh: "衡量临床或转化肿瘤研究是否适合投欧洲肿瘤内科学会旗舰刊 Annals of Oncology，该刊重视改变实践的治疗试验与 ESMO 指南；技能涵盖证据门槛、报告指南与注册要求、ESMO 体例及桌拒风险。"
 examples_zh:
-  - 使用年鉴肿瘤处理此任务
-  - 帮我将年鉴肿瘤应用到当前项目中
+  - "我的 III 期肿瘤试验结果适不适合投 Annals of Oncology"
+  - "帮我按 ESMO 的要求检查这篇肿瘤生物标志物研究的报告规范和注册信息"
 ---
 
 # Annals of Oncology (annals-of-oncology)

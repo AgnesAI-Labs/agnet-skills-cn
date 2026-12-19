@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeem literature positioning for this task
   - Help me apply jeem literature positioning to my current project
-name_zh: "JEEM 文献定位"
-description_zh: >-
-  JEEM 文献定位：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志文献定位"
+description_zh: "把 JEEM 稿件的贡献对准环境与资源经济学前沿及同类期刊，说明研究改变了学界对外部性、管制工具、资源边际或非市场价值的哪一点认识，而不是泛泛的应用微观方法展示。"
 examples_zh:
-  - 使用JEEM 文献定位处理此任务
-  - 帮我将JEEM 文献定位应用到当前项目中
+  - "审稿人说这和政策评估文献差不多，帮我重写 JEEM 稿件的贡献定位"
+  - "帮我查明这篇环境经济学论文相对已有 hedonic 和 DiD 研究新在哪里"
 ---
 
 # Literature Positioning (jeem-literature-positioning)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use vis submission for this task
   - Help me apply vis submission to my current project
-name_zh: "VIS 投稿"
-description_zh: >-
-  VIS 投稿：面向VIS的学术投稿与评审技能，围绕VIS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 投稿检查"
+description_zh: "在 PCS 上传前审计 IEEE VIS 全文投稿：VGTC 学会下摘要与论文两段截止结构、IEEE VGTC/TVCG 9+2 页预算、作者可选的双盲匿名、补充材料的一周窗口，以及要在 AoE 截稿前排查的桌拒风险，因为论文最终发表在 IEEE TVCG。"
 examples_zh:
-  - 使用VIS 投稿处理此任务
-  - 帮我将VIS 投稿应用到当前项目中
+  - "IEEE VIS 截稿前帮我检查 PCS 的摘要截止、9+2 页预算和匿名选项"
+  - "VIS 的补充材料截止比正文晚一周，我该怎么安排上传？"
 ---
 
 # VIS Submission

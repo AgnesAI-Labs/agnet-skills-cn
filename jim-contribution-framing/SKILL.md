@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jim contribution framing for this task
   - Help me apply jim contribution framing to my current project
-name_zh: "JIM 贡献定位"
-description_zh: >-
-  JIM 贡献定位：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志贡献凝练"
+description_zh: "帮 JIM 稿件把结果转化为国际营销理论进展和跨境管理者决策，论证跨国维度确实改变了理论，避免被审稿人判为单纯的情境延伸。"
 examples_zh:
-  - 使用JIM 贡献定位处理此任务
-  - 帮我将JIM 贡献定位应用到当前项目中
+  - "审稿人说我们的研究只是把国内结论搬到国外，帮我按 JIM 双重要求重写贡献段"
+  - "帮我提炼这篇 JIM 稿件的理论贡献和给跨境营销经理的具体决策建议"
 ---
 
 # Contribution Framing (jim-contribution-framing)

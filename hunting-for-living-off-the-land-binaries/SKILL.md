@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hunting for living off the land binaries for this task
   - Help me apply hunting for living off the land binaries to my current project
-name_zh: "排查寄生关闭部署 Binaries"
-description_zh: >-
-  排查寄生关闭部署 Binaries：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "LOLBins 合法二进制滥用狩猎"
+description_zh: "主动狩猎攻击者滥用系统自带签名二进制（LOLBins）执行恶意载荷、下载文件或代理执行以绕过应用白名单和防御规避控制的行为，可构建面向 EDR/SIEM 的检测规则。"
 examples_zh:
-  - 使用排查寄生关闭部署 Binaries处理此任务
-  - 帮我将排查寄生关闭部署 Binaries应用到当前项目中
+  - "给 EDR 写检测规则，重点盯 certutil、mshta、rundll32 通过 HTTP 下载或执行脚本的父进程"
+  - "排查终端日志里合法签名工具被用来代理执行 payload 的 LOLBins 活动"
 ---
 
 # Hunting for Living-off-the-Land Binaries (LOLBins)

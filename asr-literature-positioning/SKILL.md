@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asr literature positioning for this task
   - Help me apply asr literature positioning to my current project
-name_zh: "ASR 文献定位"
-description_zh: >-
-  ASR 文献定位：面向American Sociological Review的学术投稿与评审技能，围绕ASR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学评论文献定位"
+description_zh: "将 American Sociological Review 稿件定位于整个社会学都关心的不平等、文化、制度等大辩论中，说明研究改变什么，避免沦为狭窄子领域的短讯。"
 examples_zh:
-  - 使用ASR 文献定位处理此任务
-  - 帮我将ASR 文献定位应用到当前项目中
+  - "审稿人说我的 ASR 稿子只像个子领域研究，帮我重做文献定位"
+  - "怎样在 ASR 引言里把研究接入学界公认的宏观社会学争论？"
 ---
 
 # Literature Positioning (asr-literature-positioning)

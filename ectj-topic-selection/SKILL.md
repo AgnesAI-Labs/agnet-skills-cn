@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectj topic selection for this task
   - Help me apply ectj topic selection to my current project
-name_zh: "ECTJ 选题定位"
-description_zh: >-
-  ECTJ 选题定位：面向THE Econometrics Journal的学术投稿与评审技能，围绕ECTJ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（EctJ）选题定位"
+description_zh: "判断计量经济学论文是否契合 The Econometrics Journal 的 leading-case 与应用价值门槛，以及该投 EctJ、Journal of Econometrics、Econometric Theory、Quantitative Economics 还是领域期刊；纯理论成果也要求实证应用。"
 examples_zh:
-  - 使用ECTJ 选题定位处理此任务
-  - 帮我将ECTJ 选题定位应用到当前项目中
+  - "我的计量方法论文该投 EctJ 还是 Journal of Econometrics，帮我比较一下"
+  - "觉得我的结果更偏纯理论，Econometrics Journal 和 Econometric Theory 哪个更合适？"
 ---
 
 # EctJ Topic Selection

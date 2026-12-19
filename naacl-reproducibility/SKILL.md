@@ -15,11 +15,10 @@ examples:
   - Use naacl reproducibility for this task
   - Help me apply naacl reproducibility to my current project
 name_zh: "NAACL 可复现性"
-description_zh: >-
-  NAACL 可复现性：面向NAACL的学术投稿与评审技能，围绕NAACL 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "加固投 NAACL 论文的可复现性：把 Responsible NLP 清单当作约束性契约逐项对照正文作答，固定模型版本与 API 访问日期，让多语言评测可重跑，并如实说明发布级别而非许下空头承诺。"
 examples_zh:
-  - 使用NAACL 可复现性处理此任务
-  - 帮我将NAACL 可复现性应用到当前项目中
+  - "Responsible NLP 清单里我有多项答不上来，按 NAACL 要求该怎么如实填写？"
+  - "帮我把模型版本、API 日期和多语言评测脚本整理成可复现说明"
 ---
 
 # NAACL Reproducibility

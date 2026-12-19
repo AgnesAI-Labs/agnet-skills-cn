@@ -16,12 +16,11 @@ tags:
 examples:
   - Use european conference on artificial intelligence for this task
   - Help me apply european conference on artificial intelligence to my current project
-name_zh: "欧洲会议人工智能"
-description_zh: >-
-  欧洲会议人工智能：面向计算机科学会议的学术投稿与评审技能，围绕欧洲会议人工智能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECAI 会议匹配"
+description_zh: "面向欧洲人工智能会议 ECAI 的投稿适配评估，覆盖推理、学习、智能体、规划等广义 AI 方向，检查论文是否面向跨领域欧洲 AI 读者、证据是否达标以及投稿周期与初筛拒稿风险。"
 examples_zh:
-  - 使用欧洲会议人工智能处理此任务
-  - 帮我将欧洲会议人工智能应用到当前项目中
+  - "这篇强化学习论文投 ECAI 合适吗？"
+  - "帮我看 ECAI 的审稿人会对这篇智能体论文挑什么毛病"
 ---
 
 # European Conference on Artificial Intelligence (ECAI)

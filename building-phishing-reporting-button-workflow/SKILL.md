@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building phishing reporting button workflow for this task
   - Help me apply building phishing reporting button workflow to my current project
-name_zh: "构建钓鱼 Reporting Button 工作流程"
-description_zh: >-
-  构建钓鱼 Reporting Button 工作流程：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "钓鱼邮件举报按钮流程"
+description_zh: "在邮件客户端部署钓鱼举报按钮（Microsoft 365 内置 Report 按钮或 KnowBe4、Cofense 等第三方方案），配合 SOAR 自动分类上报邮件、提取 IOC、执行处置并给举报人反馈。"
 examples_zh:
-  - 使用构建钓鱼 Reporting Button 工作流程处理此任务
-  - 帮我将构建钓鱼 Reporting Button 工作流程应用到当前项目中
+  - "帮我在 M365 里启用内置举报按钮，并配置举报邮箱的自动分诊流程"
+  - "用户举报的钓鱼邮件怎么自动提取 IOC 并批量隔离同主题邮件"
 ---
 # Building Phishing Reporting Button Workflow
 

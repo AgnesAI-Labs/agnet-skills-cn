@@ -14,12 +14,11 @@ tags:
 examples:
   - Use critical inquiry for this task
   - Help me apply critical inquiry to my current project
-name_zh: "Critical Inquiry 技能"
-description_zh: >-
-  Critical Inquiry 技能：面向英文人文期刊的学术投稿与评审技能，围绕Critical Inquiry 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "批判性探究期刊匹配"
+description_zh: "评估理论性或跨学科批判人文学科稿件是否契合芝加哥大学的《Critical Inquiry》：看重能重构问题意识的高理论性议程设置文章，覆盖文学、视觉艺术、音乐、电影、哲学、历史与政治，并梳理刊物风格、双盲规范和拒稿风险，适合投稿前判断契合度与重新框定论点。"
 examples_zh:
-  - 使用Critical Inquiry 技能处理此任务
-  - 帮我将Critical Inquiry 技能应用到当前项目中
+  - "这篇讨论数字监控美学的理论文章适合投 Critical Inquiry 吗？"
+  - "帮我把这篇文化研究的论证重新框定成能改变领域问题意识的 Critical Inquiry 来稿"
 ---
 
 # Critical Inquiry (critical-inquiry)

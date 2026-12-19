@@ -14,12 +14,11 @@ tags:
 examples:
   - Use expecon submission for this task
   - Help me apply expecon submission to my current project
-name_zh: "Expecon 投稿"
-description_zh: >-
-  Expecon 投稿：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学投稿检查"
+description_zh: "通过 Editorial Manager 提交 ExpEcon 稿件前的最终核对：非欺骗与激励声明、投稿必附的被试指令、双盲匿名、以及 ESA 数据存缴准备。"
 examples_zh:
-  - 使用Expecon 投稿处理此任务
-  - 帮我将Expecon 投稿应用到当前项目中
+  - "明天要交 Experimental Economics，帮我按 Editorial Manager 要求过一遍"
+  - "ExpEcon 投稿必须附被试指令吗？匿名化要注意什么？"
 ---
 
 # Submission Preflight (expecon-submission)

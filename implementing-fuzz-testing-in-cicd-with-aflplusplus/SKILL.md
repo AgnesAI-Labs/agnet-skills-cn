@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing fuzz testing in cicd with aflplusplus for this task
   - Help me apply implementing fuzz testing in cicd with aflplusplus to my current project
-name_zh: "实施 FUZZ 测试 CI/CD Aflplusplus"
-description_zh: >-
-  实施 FUZZ 测试 CI/CD Aflplusplus：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AFL++ 模糊测试集成"
+description_zh: "把 AFL++ 覆盖率引导模糊测试接入 CI/CD，编写测试 harness、构建带 AddressSanitizer 和 CmpLog 插桩的目标并启用持久模式，用于发现 C/C++ 程序中的内存破坏和输入处理漏洞。"
 examples_zh:
-  - 使用实施 FUZZ 测试 CI/CD Aflplusplus处理此任务
-  - 帮我将实施 FUZZ 测试 CI/CD Aflplusplus应用到当前项目中
+  - "给我们的 C 解析库写一个 AFL++ harness，并在 CI 里每天跑一轮模糊测试"
+  - "用 AddressSanitizer 和 CmpLog 重新编译目标，改成 AFL++ 持久模式提高效率"
 ---
 
 # Implementing Fuzz Testing in CI/CD with AFL++

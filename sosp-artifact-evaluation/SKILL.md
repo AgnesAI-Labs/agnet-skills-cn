@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sosp artifact evaluation for this task
   - Help me apply sosp artifact evaluation to my current project
-name_zh: "SOSP 制品评估"
-description_zh: >-
-  SOSP 制品评估：面向SOSP的学术投稿与评审技能，围绕SOSP 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 产物评估"
+description_zh: "准备 SOSP 录用后的产物评审：在收到通知后数日内注册 sysartifacts 社区评审，按协作评审方式打包代码和数据，争取 Artifacts Available、Functional 与 Reusable 三项 ACM 徽章。"
 examples_zh:
-  - 使用SOSP 制品评估处理此任务
-  - 帮我将SOSP 制品评估应用到当前项目中
+  - "SOSP 论文录用了，帮我按 sysartifacts 要求打包 artifact 并注册"
+  - "SOSP 的 artifact 评审要冲哪几个 ACM 徽章，帮我列准备清单"
 ---
 
 # SOSP Artifact Evaluation

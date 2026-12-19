@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amanthro theory building for this task
   - Help me apply amanthro theory building to my current project
-name_zh: "Amanthro 理论构建"
-description_zh: >-
-  Amanthro 理论构建：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家理论构建"
+description_zh: "把 AA 稿件的田野、器物材料或测量材料提升为跨四领域的理论贡献，明确概念、机制或解释逻辑、范围条件和研究者立场，民族志、考古、生物或语言人类学各有对应表达方式。"
 examples_zh:
-  - 使用Amanthro 理论构建处理此任务
-  - 帮我将Amanthro 理论构建应用到当前项目中
+  - "审稿人说这篇论文只有厚描述没有理论，帮我提炼可迁移的概念和论证"
+  - "帮我在理论部分写清研究者立场和范围条件，符合 AA 的反身性要求"
 ---
 
 # Theory & Argument Building (amanthro-theory-building)

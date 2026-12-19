@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sosp experiments for this task
   - Help me apply sosp experiments to my current project
-name_zh: "SOSP 实验"
-description_zh: >-
-  SOSP 实验：面向SOSP的学术投稿与评审技能，围绕SOSP 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 实验设计"
+description_zh: "设计或审计 SOSP 论文的评测：把每条主张映射到实验，选择系统程序委员会认可的公平基线，结合微基准、端到端与故障实验，如实报告尾延迟和开销，并隔离设计所归功的机制。"
 examples_zh:
-  - 使用SOSP 实验处理此任务
-  - 帮我将SOSP 实验应用到当前项目中
+  - "帮我检查 SOSP 论文每个贡献主张是否都有对应实验支撑"
+  - "SOSP 审稿人质疑基线选择和尾延迟报告，帮我重设评测方案"
 ---
 
 # SOSP Experiments

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jqte implications for this task
   - Help me apply jqte implications to my current project
-name_zh: "JQTE Implications 技能"
-description_zh: >-
-  JQTE Implications 技能：面向Journal of Quantitative and Technological Economics的学术投稿与评审技能，围绕JQTE Implications 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究实践含义"
+description_zh: "撰写《数量经济技术经济研究》稿件的政策与实践含义：把测度、预测或分解结果转成规划、预测、产业或技术决策的具体建议，本刊要求政策部分有实质篇幅（一般不少于 1000 字，体例要求 1200 字）且立足本文量化结果。"
 examples_zh:
-  - 使用JQTE Implications 技能处理此任务
-  - 帮我将JQTE Implications 技能应用到当前项目中
+  - "我的测度结果已经出来了，帮我写不少于 1200 字、每条都由数据支撑的政策建议"
+  - "文末政策含义太空泛，帮我改成针对具体行业和决策的条款"
 ---
 
 # 实践含义（jqte-implications）

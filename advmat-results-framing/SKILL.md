@@ -15,12 +15,11 @@ tags:
 examples:
   - Use advmat results framing for this task
   - Help me apply advmat results framing to my current project
-name_zh: "Advmat Results 定位"
-description_zh: >-
-  Advmat Results 定位：面向Advanced Materials的学术投稿与评审技能，围绕Advmat Results 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料结果呈现"
+description_zh: "当 Advanced Materials 的结果扎实但核心进展与意义不够突出时，围绕「一个中心进展」重构叙事，把其余结果组织为支撑证据；也适用于 Communication 需要让开篇段落兼作摘要的情形。"
 examples_zh:
-  - 使用Advmat Results 定位处理此任务
-  - 帮我将Advmat Results 定位应用到当前项目中
+  - "我的数据都有了，但说不出核心进展是什么，帮我理出一条主线"
+  - "Communication 的开篇段落要兼作摘要，该怎么写？"
 ---
 
 # Advanced Materials Results Framing (advmat-results-framing)

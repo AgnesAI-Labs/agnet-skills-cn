@@ -16,11 +16,10 @@ examples:
   - Use ecai related work for this task
   - Help me apply ecai related work to my current project
 name_zh: "ECAI 相关工作"
-description_zh: >-
-  ECAI 相关工作：面向ECAI的学术投稿与评审技能，围绕ECAI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写 ECAI 论文的相关工作：覆盖符号推理、机器学习、多智能体与应用等广谱 AI 方向以应对多元审稿人，采用差异优先的定位方式、保持自引双盲，并在 1 页或 2 页的紧凑参考文献预算内完成。"
 examples_zh:
-  - 使用ECAI 相关工作处理此任务
-  - 帮我将ECAI 相关工作应用到当前项目中
+  - "帮我重写这篇 ECAI 论文的 related work，既要覆盖规划和 ML 两条线又要控制在 1 页内"
+  - "ECAI 审稿人可能来自 KR 和 ML 两个方向，我的相关工作该补哪些文献并怎么对比定位？"
 ---
 
 # ECAI Related Work

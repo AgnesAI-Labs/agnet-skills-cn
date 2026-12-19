@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting network anomalies with zeek for this task
   - Help me apply detecting network anomalies with zeek to my current project
-name_zh: "检测网络异常 Zeek"
-description_zh: >-
-  检测网络异常 Zeek：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Zeek 网络异常检测部署"
+description_zh: "部署并配置 Zeek（原 Bro）被动分析网络流量，生成结构化连接、DNS、HTTP、SSL 和文件日志，检测异常行为并编写针对组织特定威胁的自定义脚本，可用于网络关键节点监控和 SIEM 数据供给。"
 examples_zh:
-  - 使用检测网络异常 Zeek处理此任务
-  - 帮我将检测网络异常 Zeek应用到当前项目中
+  - "帮我在核心交换机镜像口部署 Zeek 并输出到 SIEM 做协议元数据分析"
+  - "写一个 Zeek 脚本检测内网主机访问非常规端口的异常连接"
 ---
 # Detecting Network Anomalies with Zeek
 

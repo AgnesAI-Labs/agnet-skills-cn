@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jle identification for this task
   - Help me apply jle identification to my current project
-name_zh: "JLE 识别"
-description_zh: >-
-  JLE 识别：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志识别策略"
+description_zh: "依照 JLE 的可信度标准检验法经济学稿件的因果识别：法律变动的双重差分与事件研究、法院法官案件分配设计、监管阈值断点回归，以及反垄断执法事件。"
 examples_zh:
-  - 使用JLE 识别处理此任务
-  - 帮我将JLE 识别应用到当前项目中
+  - "帮我检查这个州法规变动的 DiD 设计能不能过 JLE 的识别要求"
+  - "审稿人会问法官随机分配和排除性约束，帮我强化 JLE 识别论证"
 ---
 
 # Identification Strategy (jle-identification)

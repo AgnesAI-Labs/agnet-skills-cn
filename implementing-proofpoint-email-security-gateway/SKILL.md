@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing proofpoint email security gateway for this task
   - Help me apply implementing proofpoint email security gateway to my current project
-name_zh: "实施 Proofpoint 邮件安全网关"
-description_zh: >-
-  实施 Proofpoint 邮件安全网关：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Proofpoint 邮件安全网关"
+description_zh: "将 Proofpoint Email Protection 配置为安全邮件网关，在邮件到达用户收件箱前检测并阻断钓鱼、恶意软件、商务邮件欺诈和垃圾邮件。"
 examples_zh:
-  - 使用实施 Proofpoint 邮件安全网关处理此任务
-  - 帮我将实施 Proofpoint 邮件安全网关应用到当前项目中
+  - "把公司所有入站和出站邮件都指向 Proofpoint 安全网关，并配置垃圾邮件和 BEC 拦截策略"
+  - "一封 BEC 邮件穿过了 Proofpoint 网关，帮我调一下网关策略和隔离规则"
 ---
 # Implementing Proofpoint Email Security Gateway
 

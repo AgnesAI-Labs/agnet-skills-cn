@@ -14,12 +14,11 @@ tags:
 examples:
   - Use expecon rebuttal for this task
   - Help me apply expecon rebuttal to my current project
-name_zh: "Expecon 审稿回复"
-description_zh: >-
-  Expecon 审稿回复：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学审稿回复"
+description_zh: "应对 ExpEcon 的 R&R 或审稿报告：判断哪些意见让步、反驳或补跑，处理审稿人要求加新处理组或增加实验场次、质疑欺骗或检验功效等常见难题，并形成连贯的修改计划。"
 examples_zh:
-  - 使用Expecon 审稿回复处理此任务
-  - 帮我将Expecon 审稿回复应用到当前项目中
+  - "审稿人要求我加一个新处理组，ExpEcon 的 R&R 该怎么权衡成本？"
+  - "两位审稿人对实验功效的判断相反，回复信怎么组织？"
 ---
 
 # Rebuttal Strategy (expecon-rebuttal)

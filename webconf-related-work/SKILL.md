@@ -15,12 +15,11 @@ tags:
 examples:
   - Use webconf related work for this task
   - Help me apply webconf related work to my current project
-name_zh: "Webconf 相关工作"
-description_zh: >-
-  Webconf 相关工作：面向THE WEB Conference的学术投稿与评审技能，围绕Webconf 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WWW 会议相关工作"
+description_zh: "帮 WWW 投稿梳理贯穿 1994 年以来历届会议的研究谱系，与 WSDM、CIKM、SIGIR、KDD 同圈会议划清界线，处理会议不引预印本的规定，并在 12 页 PDF 尾部预算内安排参考文献。"
 examples_zh:
-  - 使用Webconf 相关工作处理此任务
-  - 帮我将Webconf 相关工作应用到当前项目中
+  - "帮我把 WWW 投稿的相关工作按点击模型到图神经网络的谱系重写，并和 WSDM、SIGIR 的工作划清区别"
+  - "我的参考文献已经 90 条了，12 页 PDF 里还要放附录，相关工作怎么压缩"
 ---
 
 # Web Conference Related Work

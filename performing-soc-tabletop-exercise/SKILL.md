@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing soc tabletop exercise for this task
   - Help me apply performing soc tabletop exercise to my current project
-name_zh: "执行 SOC Tabletop 演练"
-description_zh: >-
-  执行 SOC Tabletop 演练：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SOC 桌面推演"
+description_zh: "为 SOC 团队设计讨论式安全事件桌面推演场景，在不影响生产系统的情况下检验事件响应流程、沟通协作和压力下的决策能力，验证 IR 手册并满足合规演练要求。"
 examples_zh:
-  - 使用执行 SOC Tabletop 演练处理此任务
-  - 帮我将执行 SOC Tabletop 演练应用到当前项目中
+  - "给 SOC 分析师安排一次桌面推演，模拟大规模数据泄露的处置流程"
+  - "年度合规要求做事件响应演练，帮我设计一个 SOC 推演场景和评估表"
 ---
 # Performing SOC Tabletop Exercise
 

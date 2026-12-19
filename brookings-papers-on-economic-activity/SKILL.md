@@ -16,12 +16,11 @@ tags:
 examples:
   - Use brookings papers on economic activity for this task
   - Help me apply brookings papers on economic activity to my current project
-name_zh: "Brookings Papers 经济活动"
-description_zh: >-
-  Brookings Papers 经济活动：面向英文社会科学期刊的学术投稿与评审技能，围绕Brookings Papers 经济活动提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "BPEA 期刊匹配"
+description_zh: "判断宏观政策稿件是否适合 Brookings Papers on Economic Activity，这一 Brookings 会议导向的实时宏观经济与政策期刊强调会议报告、讨论人评论和影响当前政策辩论的定位。"
 examples_zh:
-  - 使用Brookings Papers 经济活动处理此任务
-  - 帮我将Brookings Papers 经济活动应用到当前项目中
+  - "我这篇财政政策论文适合投 BPEA 吗？"
+  - "BPEA 是会议形式，帮我准备适合讨论人评议的选题框架"
 ---
 
 # Brookings Papers on Economic Activity (brookings-papers-on-economic-activity)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx kit product navigator for this task
   - Help me apply telnyx kit product navigator to my current project
-name_zh: "Telnyx 工具包产品导航"
-description_zh: >-
-  Telnyx 工具包产品导航：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 产品选型导航"
+description_zh: "在写代码前按场景挑选合适的 Telnyx 产品和 API：把通知、2FA、语音智能体、联络中心、邮件、IoT、视频、传真、Twilio 迁移等需求映射到对应产品、API 接口和配套技能。"
 examples_zh:
-  - 使用Telnyx 工具包产品导航处理此任务
-  - 帮我将Telnyx 工具包产品导航应用到当前项目中
+  - "我想做短信验证码和语音验证码登录，Telnyx 该用哪个产品"
+  - "从 Twilio 迁到 Telnyx 做联络中心，应该选哪些产品和 API"
 ---
 
 # Telnyx Product Navigator

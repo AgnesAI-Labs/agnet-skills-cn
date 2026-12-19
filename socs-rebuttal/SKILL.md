@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socs rebuttal for this task
   - Help me apply socs rebuttal to my current project
-name_zh: "SOCS 审稿回复"
-description_zh: >-
-  SOCS 审稿回复：面向Sociological Studies的学术投稿与评审技能，围绕SOCS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究外审回复"
+description_zh: "起草《社会学研究》修改再投的逐条回复信：先修订正文再回应，分别答复匿名审稿人和编辑意见并保持匿名，重点处理问题意识、理论对话、机制与社会过程、定性可信度或定量解读等高频关切。"
 examples_zh:
-  - 使用SOCS 审稿回复处理此任务
-  - 帮我将SOCS 审稿回复应用到当前项目中
+  - "收到《社会学研究》的修改意见，帮我起草逐条回复信"
+  - "审稿人说我的稿子问题意识不清又像政策评估，帮我写回复策略"
 ---
 
 # 外审回复（socs-rebuttal）

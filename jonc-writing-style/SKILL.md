@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jonc writing style for this task
   - Help me apply jonc writing style to my current project
-name_zh: "JONC 写作风格"
-description_zh: >-
-  JONC 写作风格：面向Journal on Communications的学术投稿与评审技能，围绕JONC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报写作规范"
+description_zh: "按《通信学报》中文科技长文体例撰写与润色稿件：覆盖官方行文次序、中文题名≤20 字、中英文结构式摘要、关键词≥4、中图分类号 TN、量与单位、公式图表规范、GB/T 7714 参考文献和基金标注，以过初审格式审查。"
 examples_zh:
-  - 使用JONC 写作风格处理此任务
-  - 帮我将JONC 写作风格应用到当前项目中
+  - "帮我把《通信学报》稿件的摘要改成目的/方法/结果/结论结构式，并检查题名不超过 20 字"
+  - "这篇通信论文格式被退修了，帮我按《通信学报》体例核对关键词、中图号和参考文献"
 ---
 
 # 《通信学报》中文科技写作规范

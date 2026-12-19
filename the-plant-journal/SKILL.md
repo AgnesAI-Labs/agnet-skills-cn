@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the plant journal for this task
   - Help me apply the plant journal to my current project
-name_zh: "植物期刊"
-description_zh: >-
-  植物期刊：面向农业与环境期刊的学术投稿与评审技能，围绕植物期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "植物杂志期刊匹配"
+description_zh: "针对《The Plant Journal》的选刊与投稿适配：该刊关注植物分子、细胞、生化与遗传机制及从基因到功能的严谨证据，技能覆盖数据存储要求、体例规范、投稿前复核与桌拒判断。"
 examples_zh:
-  - 使用植物期刊处理此任务
-  - 帮我将植物期刊应用到当前项目中
+  - "这篇植物蛋白功能研究的稿子投 The Plant Journal 合不合适？"
+  - "按 The Plant Journal 的标准检查我的数据存储和分子机制证据"
 ---
 
 # The Plant Journal (the-plant-journal)

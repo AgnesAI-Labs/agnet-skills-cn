@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx whatsapp java for this task
   - Help me apply telnyx whatsapp java to my current project
-name_zh: "Telnyx WhatsApp Java 接口"
-description_zh: >-
-  Telnyx WhatsApp Java 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WhatsApp 消息（Java）"
+description_zh: "Java 项目使用 Telnyx SDK 发送 WhatsApp 消息，并管理模板、WABA 商业账户与 WhatsApp 电话号码资源。"
 examples_zh:
-  - 使用Telnyx WhatsApp Java 接口处理此任务
-  - 帮我将Telnyx WhatsApp Java 接口应用到当前项目中
+  - "Java 里怎么通过 Telnyx 发 WhatsApp 消息"
+  - "用 Java SDK 管理 WABA 账号和模板"
 ---
 
 # Telnyx WhatsApp Business API - Java

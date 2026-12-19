@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hri related work for this task
   - Help me apply hri related work to my current project
-name_zh: "HRI 相关工作"
-description_zh: >-
-  HRI 相关工作：面向HRI的学术投稿与评审技能，围绕HRI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 相关工作"
+description_zh: "撰写或审计 ACM/IEEE HRI 论文的相关工作与定位：同时覆盖机器人学、HCI、心理学和设计等交叉文献，用差异优先的论证给每个社群应有的引用位置，并让自引与双盲评审兼容。"
 examples_zh:
-  - 使用HRI 相关工作处理此任务
-  - 帮我将HRI 相关工作应用到当前项目中
+  - "HRI 审稿人说我的相关工作只像 ICRA 综述，帮我重写以覆盖心理学和 HCI 文献"
+  - "帮我把这篇 HRI 论文的研究定位和交叉领域的文献脉络写清楚，自引也要匿名处理"
 ---
 
 # HRI Related Work

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cancer discovery for this task
   - Help me apply cancer discovery to my current project
-name_zh: "癌症发现"
-description_zh: >-
-  癌症发现：面向英文学术期刊的学术投稿与评审技能，围绕癌症发现提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "癌症发现匹配"
+description_zh: "判断肿瘤生物学或转化肿瘤学稿件是否适合 AACR 旗舰刊 Cancer Discovery，聚焦驱动癌基因、抑癌机制、克隆演化、耐药和免疫逃逸等能根本推进理解并具即刻转化意义的高影响发现。"
 examples_zh:
-  - 使用癌症发现处理此任务
-  - 帮我将癌症发现应用到当前项目中
+  - "我这篇免疫逃逸机制论文适合投 Cancer Discovery 吗？"
+  - "帮我评估结果是够 Cancer Discovery 的高影响标准，还是该投专科刊"
 ---
 
 # Cancer Discovery (cancer-discovery)

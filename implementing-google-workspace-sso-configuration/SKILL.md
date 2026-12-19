@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing google workspace sso configuration for this task
   - Help me apply implementing google workspace sso configuration to my current project
-name_zh: "实施 Google 工作区 SSO 配置"
-description_zh: >-
-  实施 Google 工作区 SSO 配置：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Google Workspace SAML SSO"
+description_zh: "将 Google Workspace 作为服务提供方对接 Okta、Azure AD/Entra ID、ADFS 等第三方身份提供方，配置 SAML 2.0 单点登录，集中管理认证并在员工离职时立即回收访问权限。"
 examples_zh:
-  - 使用实施 Google 工作区 SSO 配置处理此任务
-  - 帮我将实施 Google 工作区 SSO 配置应用到当前项目中
+  - "把 Google Workspace 接到 Okta 上做 SAML 单点登录，需要哪些配置步骤？"
+  - "员工从 Workspace 改走 Azure AD 登录后一直报 SAML 断言错误，帮我排查"
 ---
 
 # Implementing Google Workspace SSO Configuration

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cte literature review for this task
   - Help me apply cte literature review to my current project
-name_zh: "CTE 文献综述"
-description_zh: >-
-  CTE 文献综述：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济文献综述"
+description_zh: "撰写或修改《财贸经济》稿件的文献综述：按理论文献、财经领域实证文献、本文定位三层结构组织，要求中外文献配比合理（中文约 40%–60%、理论文献不低于 20%、近五年文献不低于 40%），同时对话国内财经权威期刊和中国制度背景，避免罗列式堆砌。"
 examples_zh:
-  - 使用CTE 文献综述处理此任务
-  - 帮我将CTE 文献综述应用到当前项目中
+  - "我的《财贸经济》文献综述全是英文顶刊，怎么补中文财经文献和理论根基？"
+  - "帮我把按时间罗列的综述改成理论—实证—本文位置的三层对话结构"
 ---
 
 # 财贸经济文献综述（cte-literature-review）

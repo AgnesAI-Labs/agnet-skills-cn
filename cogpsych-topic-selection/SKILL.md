@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cogpsych topic selection for this task
   - Help me apply cogpsych topic selection to my current project
-name_zh: "Cogpsych 选题定位"
-description_zh: >-
-  Cogpsych 选题定位：面向Cognitive Psychology的学术投稿与评审技能，围绕Cogpsych 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知心理学选题定位"
+description_zh: "判断认知心理学项目是否适合投 Cognitive Psychology：该刊偏好较长的整合性、模型驱动研究，需要多实验项目配合形式模型带来实质理论推进，而不是单个孤立效应；帮助确定贡献形态。"
 examples_zh:
-  - 使用Cogpsych 选题定位处理此任务
-  - 帮我将Cogpsych 选题定位应用到当前项目中
+  - "我这个只有单个效应的小实验适合投 Cognitive Psychology 吗？帮我评估"
+  - "帮我判断这个认知项目要不要补形式模型才能达到 Cognitive Psychology 的理论推进门槛"
 ---
 
 # Topic Selection & Fit (cogpsych-topic-selection)

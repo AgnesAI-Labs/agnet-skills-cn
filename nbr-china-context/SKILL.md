@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nbr china context for this task
   - Help me apply nbr china context to my current project
-name_zh: "NBR CHINA Context 技能"
-description_zh: >-
-  NBR CHINA Context 技能：面向Nankai Business Review的学术投稿与评审技能，围绕NBR CHINA Context 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论中国情境化"
+description_zh: "把中国情境真正写进《南开管理评论》的理论而非只当采样地：说明情境如何改变构念含义、机制或边界条件，用可测的情境变量做调节或对比，并提供情境化深度分级自评，避免两种极端。"
 examples_zh:
-  - 使用NBR CHINA Context 技能处理此任务
-  - 帮我将NBR CHINA Context 技能应用到当前项目中
+  - "审稿人说我的中国情境只是样本背景，按《南开管理评论》要求怎么让情境进入理论？"
+  - "论文讲中国情境但说不清改变了什么，帮我按 L0 到 L3 分级改写成调节机制"
 ---
 
 # 中国情境化（nbr-china-context）

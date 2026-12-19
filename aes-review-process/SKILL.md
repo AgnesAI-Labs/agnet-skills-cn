@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aes review process for this task
   - Help me apply aes review process to my current project
-name_zh: "AES 审稿流程"
-description_zh: >-
-  AES 审稿流程：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报审稿流程"
+description_zh: "解读《电子学报》从投稿受理、编辑初审、双盲外审、复审、主编或编委会终审到退修与录用的多级审理流程，说明各阶段决定、6 个月未答复红线、稿件状态含义、礼貌催稿方式及与英文姊妹刊 CJE 的分流。"
 examples_zh:
-  - 使用AES 审稿流程处理此任务
-  - 帮我将AES 审稿流程应用到当前项目中
+  - "我的《电子学报》稿子投稿三个月还是外审中，正常吗？该怎么礼貌催稿？"
+  - "《电子学报》的 6 个月答复红线是什么，退修后还能再审几轮？"
 ---
 
 # 《电子学报》审稿流程全解

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jebo workflow for this task
   - Help me apply jebo workflow to my current project
-name_zh: "JEBO 工作流程"
-description_zh: >-
-  JEBO 工作流程：面向Journal of Economic Behavior and Organization的学术投稿与评审技能，围绕JEBO 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JEBO 项目流程"
+description_zh: "按论文类型为 Journal of Economic Behavior & Organization 投稿路由到合适的 jebo 技能：实验、观察性行为实证、行为理论或主体仿真各有不同顺序，从选题一直排到返修答复。"
 examples_zh:
-  - 使用JEBO 工作流程处理此任务
-  - 帮我将JEBO 工作流程应用到当前项目中
+  - "我这篇 JEBO 文章是观察性行为实证，帮我按这个类型排一下各阶段该用什么技能"
+  - "投 Journal of Economic Behavior & Organization 的实验类论文，从选题到返修怎么安排步骤？"
 ---
 
 # JEBO Workflow Router (jebo-workflow)

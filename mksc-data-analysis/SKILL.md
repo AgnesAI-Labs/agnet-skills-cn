@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mksc data analysis for this task
   - Help me apply mksc data analysis to my current project
-name_zh: "MKSC 数据分析"
-description_zh: >-
-  MKSC 数据分析：面向Marketing Science的学术投稿与评审技能，围绕MKSC 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销科学估计与反事实"
+description_zh: "完成 Marketing Science 论文的估计与验证：按模型选用 GMM、MLE、SMM 或贝叶斯估计，实证检验识别、评估模型拟合，计算反事实和政策模拟，并整理可复现包（数据与估计代码）。"
 examples_zh:
-  - 使用MKSC 数据分析处理此任务
-  - 帮我将MKSC 数据分析应用到当前项目中
+  - "BLP 模型参数估出来了，但审稿人不信反事实结果，帮我做识别检验和拟合评估"
+  - "帮我把 Marketing Science 投稿要的估计代码和数据整理成 replication package"
 ---
 
 # Estimation, Fit & Counterfactuals (mksc-data-analysis)

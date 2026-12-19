@@ -15,12 +15,11 @@ tags:
 examples:
   - Use vis related work for this task
   - Help me apply vis related work to my current project
-name_zh: "VIS 相关工作"
-description_zh: >-
-  VIS 相关工作：面向VIS的学术投稿与评审技能，围绕VIS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE VIS 相关工作"
+description_zh: "为 IEEE VIS 投稿定位可视化文献：覆盖 TVCG、VIS 六大领域、EuroVis/CGF、PacificVis 及相邻 HCI/图形会议，强调以差异为先的对比而非文献目录，处理双盲自引、同期投稿、预印本与旧版本重叠等 TVCG 期刊论文规则。"
 examples_zh:
-  - 使用VIS 相关工作处理此任务
-  - 帮我将VIS 相关工作应用到当前项目中
+  - "帮我按差异优先的方式重写 VIS 论文相关工作，说清与最近工作的区别"
+  - "我的 VIS 论文有预印本和会议旧版，和 TVCG 的双盲与重复投稿规则怎么协调？"
 ---
 
 # VIS Related Work

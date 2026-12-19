@@ -15,12 +15,11 @@ tags:
 examples:
   - Use qe literature positioning for this task
   - Help me apply qe literature positioning to my current project
-name_zh: "QE 文献定位"
-description_zh: >-
-  QE 文献定位：面向Quantitative Economics的学术投稿与评审技能，围绕QE 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "定量经济学文献定位"
+description_zh: "定位《定量经济学》（QE）稿件相对研究前沿的贡献：它相对既有实证、结构与方法论工作补上了什么定量空白，以及在计量经济学会姊妹刊中处于什么位置；审稿人关心的是是否推进了一个定量问题，而不是文献综述是否详尽。技能只做定位，不撰写独立综述。"
 examples_zh:
-  - 使用QE 文献定位处理此任务
-  - 帮我将QE 文献定位应用到当前项目中
+  - "帮我把这篇 QE 论文的贡献放到文献前沿里讲清楚，对比最接近的两三篇实证和结构论文"
+  - "审稿人问我和之前的结构估计论文相比新在哪里，帮我重写文献定位段落"
 ---
 
 # Literature Positioning (qe-literature-positioning)

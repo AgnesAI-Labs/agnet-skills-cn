@@ -16,12 +16,11 @@ tags:
 examples:
   - Use ieee transactions on antennas and propagation for this task
   - Help me apply ieee transactions on antennas and propagation to my current project
-name_zh: "IEEE 汇刊 Antennas Propagation"
-description_zh: >-
-  IEEE 汇刊 Antennas Propagation：面向工程与技术期刊的学术投稿与评审技能，围绕IEEE 汇刊 Antennas Propagation提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE TAP 期刊匹配"
+description_zh: "判断天线、应用电磁学或电磁波传播论文是否适合投 IEEE 天线与传播汇刊（TAP），覆盖天线设计与分析、电磁理论、散射、计算电磁、超表面和信道表征，要求理论、仿真与实测的证据链。"
 examples_zh:
-  - 使用IEEE 汇刊 Antennas Propagation处理此任务
-  - 帮我将IEEE 汇刊 Antennas Propagation应用到当前项目中
+  - "我的超表面天线设计论文投 IEEE TAP 合适吗？"
+  - "按 TAP 的标准检查这篇天线论文的仿真与实测证据"
 ---
 
 # IEEE Transactions on Antennas and Propagation (ieee-transactions-on-antennas-and-propagation)

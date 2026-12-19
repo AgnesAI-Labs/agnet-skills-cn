@@ -15,12 +15,11 @@ tags:
 examples:
   - Use red topic selection for this task
   - Help me apply red topic selection to my current project
-name_zh: "红队选题定位"
-description_zh: >-
-  红队选题定位：面向Review of Economic Dynamics的学术投稿与评审技能，围绕红队选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RED 经济动态评论选题定位"
+description_zh: "判断研究问题是否适合《经济动态评论》（RED）：该刊由方法与视角界定范围而非子领域，需要看论文是否通过动态模型研究一个真正动态的机制，并权衡投 RED 还是综合性或领域专刊更合适。"
 examples_zh:
-  - 使用红队选题定位处理此任务
-  - 帮我将红队选题定位应用到当前项目中
+  - "我这篇动态宏观选题是投 RED 还是综合性 top-5 更合适？帮我判断范围"
+  - "我的研究问题偏静态，是否还属于 RED 的选题范围？"
 ---
 
 # Topic Selection for RED (red-topic-selection)

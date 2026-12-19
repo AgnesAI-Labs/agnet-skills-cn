@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ijcai submission for this task
   - Help me apply ijcai submission to my current project
-name_zh: "IJCAI 投稿"
-description_zh: >-
-  IJCAI 投稿：面向IJCAI的学术投稿与评审技能，围绕IJCAI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJCAI 投稿检查"
+description_zh: "在投 IJCAI 主轨前审查投稿系统就绪情况：摘要和作者信息截止、页数限制、双盲匿名、补充文件、复现性、重投信息、作者数量限制、双投政策和 LLM 使用政策。"
 examples_zh:
-  - 使用IJCAI 投稿处理此任务
-  - 帮我将IJCAI 投稿应用到当前项目中
+  - "明天要交 IJCAI 主轨了，帮我按投稿页面要求做最终检查"
+  - "帮我核对这篇 IJCAI 稿子的双盲、ORCID 和 LLM 使用声明是否合规"
 ---
 
 # IJCAI Submission

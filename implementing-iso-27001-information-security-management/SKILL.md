@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing iso 27001 information security management for this task
   - Help me apply implementing iso 27001 information security management to my current project
-name_zh: "实施 ISO 27001 信息安全管理"
-description_zh: >-
-  实施 ISO 27001 信息安全管理：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "ISO 27001 信息安全管理体系"
+description_zh: "指导端到端建立 ISO/IEC 27001:2022 信息安全管理体系（ISMS）：范围界定与差距分析、风险评估方法、附录 A 控制项选择、适用性声明（SoA）编制以及持续改进。"
 examples_zh:
-  - 使用实施 ISO 27001 信息安全管理处理此任务
-  - 帮我将实施 ISO 27001 信息安全管理应用到当前项目中
+  - "我们准备申请 ISO 27001 认证，帮我从差距分析和范围界定开始梳理"
+  - "帮我根据风险评估结果挑选附录 A 控制项并起草适用性声明"
 ---
 # Implementing ISO 27001 Information Security Management
 

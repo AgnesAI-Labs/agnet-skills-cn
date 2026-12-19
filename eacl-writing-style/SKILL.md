@@ -15,11 +15,10 @@ examples:
   - Use eacl writing style for this task
   - Help me apply eacl writing style to my current project
 name_zh: "EACL 写作风格"
-description_zh: >-
-  EACL 写作风格：面向EACL的学术投稿与评审技能，围绕EACL 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 EACL 的阅读习惯修改论文行文：第一页直接给出任务和结果、开头放具体例子、收紧 LLM 时代的夸大表述、量化错误分析、保持匿名安全的语气、诚实写 Limitations，并把论证压进 8 页或 4 页正文预算。"
 examples_zh:
-  - 使用EACL 写作风格处理此任务
-  - 帮我将EACL 写作风格应用到当前项目中
+  - "帮我把这篇 EACL 论文的开头改成一上来就说清任务和结果，别铺垫太久"
+  - "这篇 EACL 草稿有 10 页，教我压缩到 8 页正文又不把关键论证挤进附录"
 ---
 
 # EACL Writing Style

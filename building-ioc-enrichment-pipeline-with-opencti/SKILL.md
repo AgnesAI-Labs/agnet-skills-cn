@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building ioc enrichment pipeline with opencti for this task
   - Help me apply building ioc enrichment pipeline with opencti to my current project
-name_zh: "构建 IOC 富化流水线 Opencti"
-description_zh: >-
-  构建 IOC 富化流水线 Opencti：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OpenCTI IOC 富化流水线"
+description_zh: "基于原生支持 STIX 2.1 的 OpenCTI 搭建自动化失陷指标富化流水线，通过内部连接器对接 VirusTotal、Shodan、AbuseIPDB 和 GreyNoise，关联已知攻击者与活动并打分排序。"
 examples_zh:
-  - 使用构建 IOC 富化流水线 Opencti处理此任务
-  - 帮我将构建 IOC 富化流水线 Opencti应用到当前项目中
+  - "在 OpenCTI 里给新入库的 IP 和哈希自动调用 VirusTotal、Shodan 富化并打分"
+  - "配一套 OpenCTI 连接器流水线，把新指标关联到已知威胁活动并按置信度排序"
 ---
 # Building IOC Enrichment Pipeline with OpenCTI
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use oopsla writing style for this task
   - Help me apply oopsla writing style to my current project
-name_zh: "Oopsla 写作风格"
-description_zh: >-
-  Oopsla 写作风格：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 写作规范"
+description_zh: "把草稿改写成 OOPSLA 的期刊式语域：先讲设计洞见再呈现产物，论断写成可证伪的表述，用能承载语义的动机例子，在 23 页上限内保持 PACMPL 文章的节奏，并以诚实的效度威胁段落预先防止审稿人动用修改条款。适合投稿前最终润色。"
 examples_zh:
-  - 使用Oopsla 写作风格处理此任务
-  - 帮我将Oopsla 写作风格应用到当前项目中
+  - "帮我按 OOPSLA 的风格重写引言，先给设计洞见再介绍系统"
+  - "审稿人说我论证靠形容词，帮我改成 OOPSLA 式的可核查表述"
 ---
 
 # OOPSLA Writing Style

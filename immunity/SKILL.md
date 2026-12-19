@@ -13,12 +13,11 @@ tags:
 examples:
   - Use immunity for this task
   - Help me apply immunity to my current project
-name_zh: "Immunity 技能"
-description_zh: >-
-  Immunity 技能：面向英文学术期刊的学术投稿与评审技能，围绕Immunity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《免疫》期刊匹配"
+description_zh: "判断免疫学稿件是否适合投 Cell Press 旗舰刊 Immunity：核对期刊定位、机制性研究的框架与证据门槛、写作体例、官方投稿要求，以及常见的直接拒稿风险。"
 examples_zh:
-  - 使用Immunity 技能处理此任务
-  - 帮我将Immunity 技能应用到当前项目中
+  - "我的免疫细胞机制研究适合投 Immunity 吗？"
+  - "按 Immunity 的口味帮我评估这篇自身免疫稿件的机制深度够不够"
 ---
 
 # Immunity (immunity)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectheory contribution framing for this task
   - Help me apply ectheory contribution framing to my current project
-name_zh: "Ectheory 贡献定位"
-description_zh: >-
-  Ectheory 贡献定位：面向Econometric Theory的学术投稿与评审技能，围绕Ectheory 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论贡献凝练"
+description_zh: "凝练 Econometric Theory 论文的核心结果，让一般性和重要性一眼可读：开头就陈述定理及其适用范围，在 Article 与 Miscellanea 两种体裁间选择，并对齐期刊 2026 年新设的主题方向。"
 examples_zh:
-  - 使用Ectheory 贡献定位处理此任务
-  - 帮我将Ectheory 贡献定位应用到当前项目中
+  - "帮我给这篇 Econometric Theory 论文写一段两句话的主定理和适用范围概括"
+  - "我的理论结果比较多，该按 Article 还是 Miscellanea 来组织投稿？"
 ---
 
 # Contribution Framing (ectheory-contribution-framing)

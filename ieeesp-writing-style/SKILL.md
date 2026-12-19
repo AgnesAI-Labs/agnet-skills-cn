@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ieeesp writing style for this task
   - Help me apply ieeesp writing style to my current project
-name_zh: "Ieeesp 写作风格"
-description_zh: >-
-  Ieeesp 写作风格：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 写作风格"
+description_zh: "按 IEEE S&P（Oakland）的口味改写论文：采用威胁模型先行的结构、把安全论断限定在已评估边界内、确保前两页通过首轮无审稿回复的生存测试、拿捏 SoK 的语调并控制在 13 页 compsoc 篇幅。"
 examples_zh:
-  - 使用Ieeesp 写作风格处理此任务
-  - 帮我将Ieeesp 写作风格应用到当前项目中
+  - "帮我把 IEEE S&P 论文前两页改到能单独撑过首轮评审"
+  - "我的摘要把攻击效果说得太满，帮我按 S&P 的尺度收敛一下论断"
 ---
 
 # IEEE S&P Writing Style

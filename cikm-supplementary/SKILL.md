@@ -15,11 +15,10 @@ examples:
   - Use cikm supplementary for this task
   - Help me apply cikm supplementary to my current project
 name_zh: "CIKM 补充材料"
-description_zh: >-
-  CIKM 补充材料：面向CIKM的学术投稿与评审技能，围绕CIKM 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 CIKM 投稿在附录计入页数限制的前提下如何安排补充材料：区分 PDF 内附录与被引用的匿名制品，在 Full/Short 双盲与 Applied/Resource/Demo 单盲之间保持匿名，并正确处理不计页限的 GenAI 披露和参考文献部分。"
 examples_zh:
-  - 使用CIKM 补充材料处理此任务
-  - 帮我将CIKM 补充材料应用到当前项目中
+  - "CIKM full paper 只有 10 页，帮我决定哪些证明和提示词放正文附录、哪些放匿名制品"
+  - "帮我检查 CIKM 补充材料有没有露出作者身份"
 ---
 
 # CIKM Supplementary

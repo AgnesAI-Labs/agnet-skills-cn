@@ -15,12 +15,11 @@ tags:
 examples:
   - Use prai review process for this task
   - Help me apply prai review process to my current project
-name_zh: "PRAI 审稿流程"
-description_zh: >-
-  PRAI 审稿流程：面向Pattern Recognition and Artificial Intelligence的学术投稿与评审技能，围绕PRAI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "模式识别与人工智能审稿流程"
+description_zh: "梳理《模式识别与人工智能》（PR&AI）从编辑初审、专家外审（官方口径一般 6 个月内出结果）、多轮修回、较大修改重新送审到主编终审录用的完整评审链路，说明各环节的退稿或退修理由、超过 6 个月作者可通知编辑部自行处理的规则，以及作者可施加影响的着力点。审稿是否双盲等细节以官网当期须知为准。"
 examples_zh:
-  - 使用PRAI 审稿流程处理此任务
-  - 帮我将PRAI 审稿流程应用到当前项目中
+  - "投 PR&AI 已经五个多月还没消息，按《模式识别与人工智能》的流程我该怎么办"
+  - "帮我梳理《模式识别与人工智能》从初审到终审的各环节，以及哪些节点作者可以推进"
 ---
 
 # 《模式识别与人工智能》审稿流程建模

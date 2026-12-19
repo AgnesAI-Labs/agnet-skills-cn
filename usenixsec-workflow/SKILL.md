@@ -14,12 +14,11 @@ tags:
 examples:
   - Use usenixsec workflow for this task
   - Help me apply usenixsec workflow to my current project
-name_zh: "Usenixsec 工作流程"
-description_zh: >-
-  Usenixsec 工作流程：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 项目流程"
+description_zh: "把 USENIX Security 项目从选轮次管到最终版：在一年两轮之间做选择，为选定轮次排出从注册到最终版的日历，尽早安排产物与伦理工作，并在多截止日期的四大安全会议日历下协调团队。"
 examples_zh:
-  - 使用Usenixsec 工作流程处理此任务
-  - 帮我将Usenixsec 工作流程应用到当前项目中
+  - "帮我比较 USENIX Security 一年两轮的时间线，选一个适合我们团队的轮次"
+  - "团队同时准备多个安全会议，帮我排一份 USENIX Security 的注册到终稿日历"
 ---
 
 # USENIX Security Workflow

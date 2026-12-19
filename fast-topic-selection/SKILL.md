@@ -16,11 +16,10 @@ examples:
   - Use fast topic selection for this task
   - Help me apply fast topic selection to my current project
 name_zh: "FAST 选题定位"
-description_zh: >-
-  FAST 选题定位：面向FAST的学术投稿与评审技能，围绕FAST 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断存储项目该投 USENIX FAST 还是 OSDI、ATC、NSDI、EuroSys、HotStorage、MSST、SYSTOR 或 ACM TOS：FAST 只看存储贡献、真实设备证据和双截止日期节奏，区别于一般系统会议。"
 examples_zh:
-  - 使用FAST 选题定位处理此任务
-  - 帮我将FAST 选题定位应用到当前项目中
+  - "我这个文件系统项目投 FAST 还是 OSDI 更合适？"
+  - "我的论文其实讲的是调度和网络，还适合 FAST 吗？"
 ---
 
 # FAST Topic Selection

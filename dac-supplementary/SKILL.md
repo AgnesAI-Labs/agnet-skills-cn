@@ -15,11 +15,10 @@ examples:
   - Use dac supplementary for this task
   - Help me apply dac supplementary to my current project
 name_zh: "DAC 补充材料"
-description_zh: >-
-  DAC 补充材料：面向DAC的学术投稿与评审技能，围绕DAC 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 DAC 紧张的 6+1 页预算下划分正文与外部材料：论文只有六页正文加一页仅参考文献，也没有不限页数的审阅附录或 artifact 评审，因此任何决定录用的内容都必须放进六页正文，外部仓库与附加材料同时要满足双盲约束。"
 examples_zh:
-  - 使用DAC 补充材料处理此任务
-  - 帮我将DAC 补充材料应用到当前项目中
+  - "帮我把 DAC 的补充证明和基线细节分配一下，哪些必须留在这六页正文里？"
+  - "DAC 链接外部仓库会不会破坏双盲？补充材料该怎么处理？"
 ---
 
 # DAC Supplementary Material

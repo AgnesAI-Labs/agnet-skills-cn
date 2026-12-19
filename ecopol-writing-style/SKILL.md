@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecopol writing style for this task
   - Help me apply ecopol writing style to my current project
-name_zh: "Ecopol 写作风格"
-description_zh: >-
-  Ecopol 写作风格：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策写作风格"
+description_zh: "把 Economic Policy 稿件的行文从技术报告改成面向政策读者的写作：正文少术语少公式、把严谨推导放进附录，引言从政策问题而非计量设定切入，摘要说清政策制定者该得出什么结论。"
 examples_zh:
-  - 使用Ecopol 写作风格处理此任务
-  - 帮我将Ecopol 写作风格应用到当前项目中
+  - "我的 EP 论文引言一上来就是计量模型，帮我改成从政策问题切入的可读叙事"
+  - "按 Economic Policy 的风格把正文里的方程推到附录，重写摘要让政策读者明白结论"
 ---
 
 # Writing Style (ecopol-writing-style)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ahr workflow for this task
   - Help me apply ahr workflow to my current project
-name_zh: "AHR 工作流程"
-description_zh: >-
-  AHR 工作流程：面向American Historical Review的学术投稿与评审技能，围绕AHR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国历史评论项目流程"
+description_zh: "《美国历史评论》（AHR）投稿的总入口路由：从选题意义、史学史定位、档案、解释方法、Chicago 风格写作到评审和修回，按稿件所处阶段分发到对应的 ahr-* 子技能，负责调度而不起草。"
 examples_zh:
-  - 使用AHR 工作流程处理此任务
-  - 帮我将AHR 工作流程应用到当前项目中
+  - "我刚有档案材料还没确定题目，AHR 流程里应该先用哪个技能？"
+  - "稿子收到修回意见了，接下来 AHR 流程该怎么走？"
 ---
 
 # AHR Workflow Router (ahr-workflow)

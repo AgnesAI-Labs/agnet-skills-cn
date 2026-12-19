@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jacs figures for this task
   - Help me apply jacs figures to my current project
-name_zh: "JACS 图表"
-description_zh: >-
-  JACS 图表：面向Journal of the American Chemical Society的学术投稿与评审技能，围绕JACS 图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JACS 图表制作"
+description_zh: "按 ACS 规范设计并审查 JACS 稿件中的反应式、机理循环、谱图、结构图和 TOC 摘要图，检查字体、键长、面板标注等约定与可读性，并明确各类图件必须传达的信息；不负责生成数据。"
 examples_zh:
-  - 使用JACS 图表处理此任务
-  - 帮我将JACS 图表应用到当前项目中
+  - "帮我按 ACS 规范画一个催化循环机理图，并检查键长和字体"
+  - "我的 JACS 稿件的谱图标注太乱，帮我重排并检查面板字母和图例"
 ---
 
 # Schemes, Structures, and Figures (ACS Style) (jacs-figures)

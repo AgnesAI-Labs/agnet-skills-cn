@@ -17,12 +17,11 @@ tags:
 examples:
   - Use reverse engineering ransomware encryption routine for this task
   - Help me apply reverse engineering ransomware encryption routine to my current project
-name_zh: "逆向工程勒索软件加密 Routine"
-description_zh: >-
-  逆向工程勒索软件加密 Routine：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件加密例程逆向分析"
+description_zh: "静态与动态分析勒索软件的混合加密实现，识别 AES/ChaCha20 等对称算法、RSA/Curve25519 非对称密钥保护方式、密钥生成与 IV 处理缺陷，判断是否存在无需赎金的解密机会。"
 examples_zh:
-  - 使用逆向工程勒索软件加密 Routine处理此任务
-  - 帮我将逆向工程勒索软件加密 Routine应用到当前项目中
+  - "分析这个勒索样本的加密流程，看它的密钥生成有没有实现缺陷"
+  - "帮我逆向 Rhysida 家族的加密例程，确认用的是哪些算法和 IV 生成方式"
 ---
 # Reverse Engineering Ransomware Encryption Routine
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use geb review process for this task
   - Help me apply geb review process to my current project
-name_zh: "GEB 审稿流程"
-description_zh: >-
-  GEB 审稿流程：面向Games and Economic Behavior的学术投稿与评审技能，围绕GEB 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "博弈与经济行为审稿流程"
+description_zh: "解释 Games and Economic Behavior 的负责编辑模式：主编把稿件分给七位编辑之一，由匿名顾问编辑和审稿人评审，并说明桌面拒稿与录用概率，帮助作者选准读者预设结果。"
 examples_zh:
-  - 使用GEB 审稿流程处理此任务
-  - 帮我将GEB 审稿流程应用到当前项目中
+  - "GEB 是谁来决定我的稿件？负责编辑模式是怎么运作的？"
+  - "投稿前想了解 Games and Economic Behavior 的桌面拒稿率和审稿周期"
 ---
 
 # Review Process (geb-review-process)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use en journal workflow for this task
   - Help me apply en journal workflow to my current project
-name_zh: "EN 期刊工作流"
-description_zh: >-
-  EN 期刊工作流：面向英文社会科学期刊的学术投稿与评审技能，围绕EN 期刊工作流提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "英文经管期刊工作流"
+description_zh: "英文经济学、金融、管理、会计、市场营销、运营与信息系统期刊的投稿路由：基于 100 本英文经管期刊路线图，按学科、贡献类型、方法形态和读者对象分类，再进入对应的单刊技能做契合度判断与重定位。"
 examples_zh:
-  - 使用EN 期刊工作流处理此任务
-  - 帮我将EN 期刊工作流应用到当前项目中
+  - "我的公司金融实证论文该投哪本英文期刊？帮我在 100 本经管期刊里路由"
+  - "这篇信息系统论文不确定投 MISQ 还是管理学期刊，帮我按工作流比较一下"
 ---
 
 # English econ / business journal workflow (en-journal-workflow)

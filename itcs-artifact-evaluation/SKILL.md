@@ -15,12 +15,11 @@ tags:
 examples:
   - Use itcs artifact evaluation for this task
   - Help me apply itcs artifact evaluation to my current project
-name_zh: "ITCS 制品评估"
-description_zh: >-
-  ITCS 制品评估：面向ITCS的学术投稿与评审技能，围绕ITCS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ITCS 证明可验证性"
+description_zh: "解释纯理论的 ITCS 没有产物评审赛道、代码提交和徽章，真正的「产物」是数学本身：确保每个核心结论在投稿 PDF 里有完整证明，在 arXiv、ECCC 或 ePrint 有对应的公开完整版，并为涉及计算的内容附上可核查的有限对象。"
 examples_zh:
-  - 使用ITCS 制品评估处理此任务
-  - 帮我将ITCS 制品评估应用到当前项目中
+  - "ITCS 没有产物评审，那投稿时证明要完整到什么程度？"
+  - "我的 ITCS 论文含一个小规模枚举验证，该怎么整理成评审可核查的材料？"
 ---
 
 # ITCS Artifact Evaluation

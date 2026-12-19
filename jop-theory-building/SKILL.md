@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jop theory building for this task
   - Help me apply jop theory building to my current project
-name_zh: "JOP 理论构建"
-description_zh: >-
-  JOP 理论构建：面向Journal of Politics的学术投稿与评审技能，围绕JOP 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治学杂志理论构建"
+description_zh: "把《政治学杂志》（JOP）的想法打磨成理论上有新意的论证：形式/博弈论、实证或规范理论均可，强调论点的锐度、一般性和篇幅经济，让一般读者一眼看出新在哪里。"
 examples_zh:
-  - 使用JOP 理论构建处理此任务
-  - 帮我将JOP 理论构建应用到当前项目中
+  - "帮我把这个政治学想法发展成 JOP 要求的理论上新颖的论点，兼顾形式化和一般性"
+  - "我的 JOP 稿件理论贡献被说太平，帮我重搭论证让一般读者看出新在哪"
 ---
 
 # Theory & Argument Building (jop-theory-building)

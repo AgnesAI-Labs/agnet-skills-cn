@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing zero standing privilege with cyberark for this task
   - Help me apply implementing zero standing privilege with cyberark to my current project
-name_zh: "实施零 Standing 权限 Cyberark"
-description_zh: >-
-  实施零 Standing 权限 Cyberark：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CyberArk 零常驻权限"
+description_zh: "用 CyberArk Secure Cloud Access 在 AWS、Azure、GCP 中消除常驻权限，按时间、权限范围和审批的 TEA 框架按需发放短期、最小范围的角色，会话结束后自动回收，替代长期云管理员角色。"
 examples_zh:
-  - 使用实施零 Standing 权限 Cyberark处理此任务
-  - 帮我将实施零 Standing 权限 Cyberark应用到当前项目中
+  - "用 CyberArk SCA 把 AWS 管理员权限改成按需申请、时限有效的临时角色"
+  - "设计零常驻权限模型，让云控制台访问都要经过审批并限时回收"
 ---
 
 # Implementing Zero Standing Privilege with CyberArk

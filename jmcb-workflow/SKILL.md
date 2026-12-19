@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmcb workflow for this task
   - Help me apply jmcb workflow to my current project
-name_zh: "JMCB 工作流程"
-description_zh: >-
-  JMCB 工作流程：面向Journal of Money Credit and Banking的学术投稿与评审技能，围绕JMCB 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币信贷与银行杂志项目流程"
+description_zh: "JMCB 稿件从选题到审稿回复的流程路由：按当前可能阶段指出该用哪个 jmcb-* 子技能，只做导航。"
 examples_zh:
-  - 使用JMCB 工作流程处理此任务
-  - 帮我将JMCB 工作流程应用到当前项目中
+  - "我的 JMCB 稿子实证设计做完了，下一步该做识别还是稳健性"
+  - "帮我列出 JMCB 投稿从选题到 rebuttal 的技能使用顺序"
 ---
 
 # JMCB Workflow Router (jmcb-workflow)

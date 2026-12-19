@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeea tables figures for this task
   - Help me apply jeea tables figures to my current project
-name_zh: "JEEA 表格与图表"
-description_zh: >-
-  JEEA 表格与图表：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志图表规范"
+description_zh: "按 JEEA 的通用读者与内部版式规范制作或修改表格和图：一行表格或一张图配合注释就能读出主结果，使用三线表、报告标准误或置信集而非显著性星号，并补齐样本、单位与推断说明。"
 examples_zh:
-  - 使用JEEA 表格与图表处理此任务
-  - 帮我将JEEA 表格与图表应用到当前项目中
+  - "我的 JEEA 表格还带着显著性星号，帮我改成标准误和置信区间并精简"
+  - "这个主结果用表还是用图更合适？帮我按通用读者视角重新设计"
 ---
 
 # Tables & Figures (jeea-tables-figures)

@@ -18,12 +18,11 @@ tags:
 examples:
   - Use acm symposium on virtual reality software and technology for this task
   - Help me apply acm symposium on virtual reality software and technology to my current project
-name_zh: "ACM 研讨会虚拟现实软件与技术"
-description_zh: >-
-  ACM 研讨会虚拟现实软件与技术：面向计算机科学会议的学术投稿与评审技能，围绕ACM 研讨会虚拟现实软件与技术提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM VRST 会议匹配"
+description_zh: "面向 ACM VRST，评估 VR 软件、沉浸式系统、交互技术、渲染系统与虚拟环境等稿件是否匹配，重视软件贡献和沉浸式性能证据，并给出投稿检查、贡献框定和审稿回复策略。"
 examples_zh:
-  - 使用ACM 研讨会虚拟现实软件与技术处理此任务
-  - 帮我将ACM 研讨会虚拟现实软件与技术应用到当前项目中
+  - "这篇 VR 交互系统论文投 VRST 合适吗？"
+  - "VRST 投稿前该确认哪些格式和证据要求？"
 ---
 
 # ACM Symposium on Virtual Reality Software and Technology (VRST)

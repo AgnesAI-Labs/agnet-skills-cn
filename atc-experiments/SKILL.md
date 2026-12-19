@@ -14,12 +14,11 @@ tags:
 examples:
   - Use atc experiments for this task
   - Help me apply atc experiments to my current project
-name_zh: "ATC 实验"
-description_zh: >-
-  ATC 实验：面向ATC的学术投稿与评审技能，围绕ATC 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ATC 实验设计"
+description_zh: "设计或审查 ATC 系统论文的实验评估，要求真实测试床、公平基线、端到端与微基准结果、尾部延迟和方差报告、工作负载真实性以及诚实的成本核算，使证据匹配论断。"
 examples_zh:
-  - 使用ATC 实验处理此任务
-  - 帮我将ATC 实验应用到当前项目中
+  - "帮我审查 ATC 论文的实验部分，基线和测试床是否公平充分？"
+  - "ATC 系统论文该怎么报告尾部延迟、方差和成本开销？"
 ---
 
 # ATC Experiments

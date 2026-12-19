@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mind writing style for this task
   - Help me apply mind writing style to my current project
-name_zh: "MIND 写作风格"
-description_zh: >-
-  MIND 写作风格：面向MIND的学术投稿与评审技能，围绕MIND 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心灵写作规范"
+description_zh: "在约 8000 词篇幅内把 Mind 论文写得更易读：面向广泛的哲学读者，句子平实准确，技术符号和形式化内容都配通俗阐释，并在不丢论证的前提下压缩字数；只调整清晰度与表达经济性，不生成论点。"
 examples_zh:
-  - 使用MIND 写作风格处理此任务
-  - 帮我将MIND 写作风格应用到当前项目中
+  - "审稿人说我的 Mind 稿件太 technical 只适合专家读，帮我给形式化部分补上通俗解释"
+  - "这篇哲学论文超了 8000 词，帮我在不削弱论证的情况下删词并理顺句子"
 ---
 
 # Writing Style (mind-writing-style)

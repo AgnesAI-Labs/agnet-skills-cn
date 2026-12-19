@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice streaming javascript for this task
   - Help me apply telnyx voice streaming javascript to my current project
-name_zh: "Telnyx 语音流媒体 JavaScript"
-description_zh: >-
-  Telnyx 语音流媒体 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音流媒体（JavaScript）"
+description_zh: "JavaScript 项目接入 Telnyx 实时语音流，订阅通话音频、将媒体 fork 到外部目标并获取实时转写结果，用于分析和 AI 集成。"
 examples_zh:
-  - 使用Telnyx 语音流媒体 JavaScript处理此任务
-  - 帮我将Telnyx 语音流媒体 JavaScript应用到当前项目中
+  - "用 JavaScript 订阅呼叫音频流并实时转写"
+  - "Node.js 里怎么把媒体 fork 到外部目标做实时分析"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

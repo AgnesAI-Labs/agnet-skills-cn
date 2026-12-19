@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jama surgery for this task
   - Help me apply jama surgery to my current project
-name_zh: "JAMA 外科"
-description_zh: >-
-  JAMA 外科：面向临床医学期刊的学术投稿与评审技能，围绕JAMA 外科提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 外科学期刊匹配"
+description_zh: "评估外科结局或外科试验研究是否适合投向 JAMA Surgery，涵盖栏目定位、外科试验与围术期证据门槛、外科报告难点、报告规范和试验注册要求及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
-  - 使用JAMA 外科处理此任务
-  - 帮我将JAMA 外科应用到当前项目中
+  - "我这个围术期结局的登记数据分析，投 JAMA Surgery 合适吗"
+  - "对照 JAMA Surgery 的证据和报告要求，帮我评估这篇外科试验的匹配度"
 ---
 
 # JAMA Surgery (jama-surgery)

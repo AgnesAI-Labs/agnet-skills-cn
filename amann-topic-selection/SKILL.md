@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amann topic selection for this task
   - Help me apply amann topic selection to my current project
-name_zh: "AMANN 选题定位"
-description_zh: >-
-  AMANN 选题定位：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴选题定位"
+description_zh: "某管理或组织文献是否够格成为管理学会年鉴规模的综述选题——成熟、重要、碎片化且能整合成新框架，而非狭窄的小综述？本技能帮助你做选题匹配并确定综述的核心问题。"
 examples_zh:
-  - 使用AMANN 选题定位处理此任务
-  - 帮我将AMANN 选题定位应用到当前项目中
+  - "我想做某个管理构念的综述，这个选题够不够 Annals 的体量和整合空间"
+  - "我的领域太新太散，帮我判断该投 Annals 还是 Annual Review 或 AMR"
 ---
 
 # Topic Selection for an Annals Review (amann-topic-selection)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature neuroscience for this task
   - Help me apply nature neuroscience to my current project
-name_zh: "自然神经科学"
-description_zh: >-
-  自然神经科学：面向英文学术期刊的学术投稿与评审技能，围绕自然神经科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·神经科学》期刊匹配"
+description_zh: "神经科学稿件是否适合投 Nature Neuroscience：要求从分子、突触到环路、系统和行为层面带来概念推进，结论不能局限于模式动物、脑区或技术细分，并体现 Nature 系严格的编辑初筛。"
 examples_zh:
-  - 使用自然神经科学处理此任务
-  - 帮我将自然神经科学应用到当前项目中
+  - "我的小鼠突触研究意义只限于本领域，投 Nature Neuroscience 合适吗？"
+  - "按该刊要求评估这篇神经环路论文的概念新意和广泛意义"
 ---
 
 # Nature Neuroscience (nature-neuroscience)

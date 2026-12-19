@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iclr workflow for this task
   - Help me apply iclr workflow to my current project
-name_zh: "ICLR 工作流程"
-description_zh: >-
-  ICLR 工作流程：面向ICLR的学术投稿与评审技能，围绕ICLR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICLR 项目流程"
+description_zh: "规划 ICLR 从选题到 OpenReview 投稿、公开讨论、修订、决定、最终版、海报、视频和公开产物发布的全周期时间线：按当届截止日期倒排节点，为较长的公开讨论期留时间，并为匿名审查和可验证证据路径分配负责人。"
 examples_zh:
-  - 使用ICLR 工作流程处理此任务
-  - 帮我将ICLR 工作流程应用到当前项目中
+  - "帮我用 ICLR 这届的 OpenReview 截止日期倒排一个带负责人的时间表"
+  - "ICLR 投稿后讨论期很长，这段时间该提前准备哪些材料？"
 ---
 
 # ICLR Workflow

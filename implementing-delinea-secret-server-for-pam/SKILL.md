@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing delinea secret server for pam for this task
   - Help me apply implementing delinea secret server for pam to my current project
-name_zh: "实施 Delinea 密钥服务器 PAM"
-description_zh: >-
-  实施 Delinea 密钥服务器 PAM：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Delinea Secret Server 凭据管理"
+description_zh: "部署 Delinea Secret Server 管理特权凭据，涵盖保险库配置、基于角色的访问策略、密码自动轮换、会话录制以及 Active Directory 和云平台集成，满足 SOX、PCI-DSS、HIPAA、NIST 800-53 等 PAM 要求。"
 examples_zh:
-  - 使用实施 Delinea 密钥服务器 PAM处理此任务
-  - 帮我将实施 Delinea 密钥服务器 PAM应用到当前项目中
+  - "把运维团队存在表格里的共享管理员密码迁到 Delinea Secret Server 并开启自动轮换"
+  - "在 Secret Server 里给数据库服务账号配置基于角色的访问和会话录制"
 ---
 
 # Implementing Delinea Secret Server for PAM

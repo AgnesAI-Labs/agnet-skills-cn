@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jie topic selection for this task
   - Help me apply jie topic selection to my current project
-name_zh: "JIE 选题定位"
-description_zh: >-
-  JIE 选题定位：面向Journal of International Economics的学术投稿与评审技能，围绕JIE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际经济学杂志选题定位"
+description_zh: "判断论文是否属于 JIE 范围并达到原创性门槛：贸易格局与商业政策、汇率、开放经济宏观、国际金融、主权债务、要素流动和空间经济学等主题的契合度检查。"
 examples_zh:
-  - 使用JIE 选题定位处理此任务
-  - 帮我将JIE 选题定位应用到当前项目中
+  - "这个汇率传递的题目是投 JIE 还是 JME 更合适，帮我看范围契合度"
+  - "帮我判断放在封闭经济下也成立的政策评估能不能投 JIE"
 ---
 
 # Topic Selection (jie-topic-selection)

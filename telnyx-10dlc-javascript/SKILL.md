@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx 10dlc javascript for this task
   - Help me apply telnyx 10dlc javascript to my current project
-name_zh: "Telnyx 10DLC JavaScript 接口"
-description_zh: >-
-  Telnyx 10DLC JavaScript 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 10DLC 品牌活动注册（JavaScript）"
+description_zh: "在 Node.js/JavaScript 项目里用 Telnyx SDK 完成 10DLC 品牌与活动注册，包括创建品牌、提交活动审核以及为活动分配电话号码。"
 examples_zh:
-  - 使用Telnyx 10DLC JavaScript 接口处理此任务
-  - 帮我将Telnyx 10DLC JavaScript 接口应用到当前项目中
+  - "用 JS SDK 创建 Telnyx 10DLC 品牌并提交活动申请"
+  - "帮我把刚买的美国号码加进 10DLC 活动里"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

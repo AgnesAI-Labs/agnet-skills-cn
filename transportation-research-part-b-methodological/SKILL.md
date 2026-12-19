@@ -16,12 +16,11 @@ tags:
 examples:
   - Use transportation research part b methodological for this task
   - Help me apply transportation research part b methodological to my current project
-name_zh: "交通研究 PART B Methodological"
-description_zh: >-
-  交通研究 PART B Methodological：面向工程与技术期刊的学术投稿与评审技能，围绕交通研究 PART B Methodological提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "交通研究B辑方法论期刊匹配"
+description_zh: "判断交通研究稿件是否适合投《交通研究 B 辑：方法论》。作为 Elsevier 交通研究系列的方法论旗舰，它只认方法论或理论层面的推进（如交通流理论、网络均衡），技能会区分 B 辑与 A/C/E 辑的定位、检查建模与证明严谨度及桌拒风险。"
 examples_zh:
-  - 使用交通研究 PART B Methodological处理此任务
-  - 帮我将交通研究 PART B Methodological应用到当前项目中
+  - "我的交通流理论论文适合投 Transportation Research Part B 还是 Part C？"
+  - "按 TRB Methodological 的要求检查我的网络均衡模型的建模和证明"
 ---
 
 # Transportation Research Part B: Methodological (transportation-research-part-b-methodological)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use configuring suricata for network monitoring for this task
   - Help me apply configuring suricata for network monitoring to my current project
-name_zh: "配置 Suricata 网络监控"
-description_zh: >-
-  配置 Suricata 网络监控：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Suricata 网络监控配置"
+description_zh: "部署并配置 Suricata IDS/IPS，使用 Emerging Threats 规则集、EVE JSON 日志和自定义规则，对 HTTP、TLS、DNS、SMB 等协议做高吞吐检测与文件提取，并接入 SIEM。"
 examples_zh:
-  - 使用配置 Suricata 网络监控处理此任务
-  - 帮我将配置 Suricata 网络监控应用到当前项目中
+  - "帮我在 10G 链路上部署 Suricata，用 ET Open 规则并输出 EVE JSON 到 Elasticsearch"
+  - "把 Suricata 切到 inline IPS 模式，并加几条自定义规则拦截恶意 DNS 和 SMB 流量"
 ---
 # Configuring Suricata for Network Monitoring
 

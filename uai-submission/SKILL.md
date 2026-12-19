@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uai submission for this task
   - Help me apply uai submission to my current project
-name_zh: "UAI 投稿"
-description_zh: >-
-  UAI 投稿：面向UAI的学术投稿与评审技能，围绕UAI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "UAI 投稿检查"
+description_zh: "上传 UAI OpenReview 之前做投稿审计：二月截稿、正文 8 页但附录不限且须放在同一个 PDF、15 MB 文件上限、可选 50 MB 补充 ZIP、双盲规则、审稿志愿者协议、重复投稿检查和桌拒风险。"
 examples_zh:
-  - 使用UAI 投稿处理此任务
-  - 帮我将UAI 投稿应用到当前项目中
+  - "UAI 截稿前帮我核对单 PDF 页数、文件大小和双盲要求"
+  - "我的 UAI 补充材料 ZIP 有 60 MB，该怎么拆分或压缩才符合投稿规定？"
 ---
 
 # UAI Submission

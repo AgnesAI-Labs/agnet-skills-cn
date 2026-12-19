@@ -15,12 +15,11 @@ tags:
 examples:
   - Use tar data analysis for this task
   - Help me apply tar data analysis to my current project
-name_zh: "TAR 数据分析"
-description_zh: >-
-  TAR 数据分析：面向THE Accounting Review的学术投稿与评审技能，围绕TAR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计评论数据分析"
+description_zh: "执行并报告《会计评论》（TAR）稿件的估计分析：选择估计量与固定效应、聚类标准误、稳健性和替代度量，并整理该刊要求的数据真实性与代码访问文档，使结果能经得起审稿人对稳健性的追问。"
 examples_zh:
-  - 使用TAR 数据分析处理此任务
-  - 帮我将TAR 数据分析应用到当前项目中
+  - "帮我检查这篇 TAR 稿件的固定效应、聚类标准误和稳健性检验设置"
+  - "《会计评论》要求的数据真实性文件和代码访问材料该怎么打包"
 ---
 
 # Estimation, Robustness & Data Authenticity (tar-data-analysis)

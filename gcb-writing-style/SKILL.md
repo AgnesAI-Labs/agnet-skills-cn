@@ -14,12 +14,11 @@ tags:
 examples:
   - Use gcb writing style for this task
   - Help me apply gcb writing style to my current project
-name_zh: "GCB 写作风格"
-description_zh: >-
-  GCB 写作风格：面向Global Change Biology的学术投稿与评审技能，围绕GCB 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球变化生物学写作风格"
+description_zh: "打磨 Global Change Biology 稿件文字，使其面向生态、生物地球化学和地球系统广泛读者：突出机理与全球变化意义、量化所有结果，并遵守篇幅和摘要上限。"
 examples_zh:
-  - 使用GCB 写作风格处理此任务
-  - 帮我将GCB 写作风格应用到当前项目中
+  - "帮我把 GCB 稿件的摘要改成先讲机理和全球变化意义"
+  - "这篇 Global Change Biology 论文超出字数上限，帮我精简同时保留关键数据"
 ---
 
 # Writing Style (gcb-writing-style)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfe tables figures for this task
   - Help me apply jfe tables figures to my current project
-name_zh: "JFE 表格与图表"
-description_zh: >-
-  JFE 表格与图表：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志图表规范"
+description_zh: "按《金融经济学杂志》（JFE）的馆内标准打磨图表：表格易读、表注自包含、标准误和 t 值报告一致，让图真正承载论证，并取舍哪些留在正文、哪些进附录。"
 examples_zh:
-  - 使用JFE 表格与图表处理此任务
-  - 帮我将JFE 表格与图表应用到当前项目中
+  - "我的主表列数太多没人看得懂，帮我按 JFE 风格精简并重写表注"
+  - "这张图只是装饰，怎么改才能让它承载部分论证？"
 ---
 
 # Tables & Figures (jfe-tables-figures)

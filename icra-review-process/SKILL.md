@@ -16,11 +16,10 @@ examples:
   - Use icra review process for this task
   - Help me apply icra review process to my current project
 name_zh: "ICRA 审稿流程"
-description_zh: >-
-  ICRA 审稿流程：面向ICRA的学术投稿与评审技能，围绕ICRA 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ICRA 的评审机制并据此制定策略：由 RAS 会议编委会和副编辑在 PaperPlaza 上运作、审稿人招募、经典 ICRA 流程中没有作者审稿回复、一月给出录用结果，以及它与支持修改的 RA-L 期刊审稿的区别。"
 examples_zh:
-  - 使用ICRA 审稿流程处理此任务
-  - 帮我将ICRA 审稿流程应用到当前项目中
+  - "ICRA 的审稿是 CEB 和 AE 负责的，和 RA-L 的流程有什么不同？"
+  - "ICRA 从九月截稿到一月出结果中间没有任何回复机会吗？"
 ---
 
 # ICRA Review Process

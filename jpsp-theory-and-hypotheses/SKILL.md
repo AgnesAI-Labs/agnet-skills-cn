@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpsp theory and hypotheses for this task
   - Help me apply jpsp theory and hypotheses to my current project
-name_zh: "JPSP 理论与假设"
-description_zh: >-
-  JPSP 理论与假设：面向Journal of Personality and Social Psychology的学术投稿与评审技能，围绕JPSP 理论与假设提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人格与社会心理学杂志理论与假设"
+description_zh: "为 JPSP 稿件构建理论论证并推导可检验假设；JPSP 的首要门槛是理论创新，组合中的每项研究都要检验具体的理论推导。负责理论结构，不凭空编造构念或结果。"
 examples_zh:
-  - 使用JPSP 理论与假设处理此任务
-  - 帮我将JPSP 理论与假设应用到当前项目中
+  - "JPSP 审稿人质疑理论新颖性，帮我重构理论论证并让每个研究对应一条推导"
+  - "帮我把这个社会心理学现象提炼成有生成力的理论假设"
 ---
 
 # Theory & Hypotheses (jpsp-theory-and-hypotheses)

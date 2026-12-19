@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of accounting research for this task
   - Help me apply journal of accounting research to my current project
-name_zh: "期刊会计研究"
-description_zh: >-
-  期刊会计研究：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊会计研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计研究杂志》期刊匹配"
+description_zh: "对照《会计研究杂志》（JAR，芝加哥大学 Booth 学院主办、会计三大刊之一）的高实证门槛评估稿件：该刊以基于经济学的严谨实证研究立身，核心是档案资本市场和分析性研究，对研究设计与识别设定要求很高，还有年会 discussant 评审机制。"
 examples_zh:
-  - 使用期刊会计研究处理此任务
-  - 帮我将期刊会计研究应用到当前项目中
+  - "我的资本市场会计论文识别设计够不够 JAR 的门槛？帮我做个定位和改框架评估"
+  - "帮我把这篇会计论文按 Journal of Accounting Research 的高实证标准检查研究设计"
 ---
 
 # Journal of Accounting Research (journal-of-accounting-research)

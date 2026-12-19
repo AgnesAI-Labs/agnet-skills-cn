@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cie robustness for this task
   - Help me apply cie robustness to my current project
-name_zh: "CIE 稳健性"
-description_zh: >-
-  CIE 稳健性：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济稳健性检验"
+description_zh: "为《中国工业经济》稿件搭建该刊招牌式的稳健性「军备竞赛」清单：替换变量度量、剔除竞争性政策、调整样本窗口、PSM-DID、安慰剂、缩尾处理，并逐条排除竞争性解释。"
 examples_zh:
-  - 使用CIE 稳健性处理此任务
-  - 帮我将CIE 稳健性应用到当前项目中
+  - "帮我按中国工业经济的稳健性清单逐项检查我的 DID 稿子还缺哪些检验"
+  - "审稿人要求再补稳健性，帮我设计替换度量、剔除同期政策和安慰剂检验"
 ---
 
 # 稳健性"军备竞赛"（cie-robustness）

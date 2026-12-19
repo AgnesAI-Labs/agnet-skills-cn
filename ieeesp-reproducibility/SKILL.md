@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ieeesp reproducibility for this task
   - Help me apply ieeesp reproducibility to my current project
-name_zh: "Ieeesp 可复现性"
-description_zh: >-
-  Ieeesp 可复现性：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 可复现性"
+description_zh: "在投稿前加固 IEEE S&P 论文证据的可复现性：固定利用程序与侧信道的环境和目标版本、报告概率性攻击的种子与试验次数、快照在线系统测量对象，并在伦理发布限制下写出如实的可用性声明。"
 examples_zh:
-  - 使用Ieeesp 可复现性处理此任务
-  - 帮我将Ieeesp 可复现性应用到当前项目中
+  - "按 IEEE S&P 的要求检查我的漏洞利用复现环境有没有固定版本和补丁级别"
+  - "我的侧信道攻击是概率性的，实验部分该怎么报告种子和试验次数？"
 ---
 
 # IEEE S&P Reproducibility

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use newms research design for this task
   - Help me apply newms research design to my current project
-name_zh: "NEWMS 研究设计"
-description_zh: >-
-  NEWMS 研究设计：面向NEW Media and Society的学术投稿与评审技能，围绕NEWMS 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新媒体与社会研究设计"
+description_zh: "论证《新媒体与社会》（New Media & Society）稿件研究设计的合理性：访谈与数字民族志的受访者和田野选择逻辑、内容/话语分析的抽样与编码、计算研究的数据构建与效度、混合方法的整合逻辑。该刊按各方法传统自身标准评判，技能帮助把设计与论点及竞争解释衔接起来，不写代码。"
 examples_zh:
-  - 使用NEWMS 研究设计处理此任务
-  - 帮我将NEWMS 研究设计应用到当前项目中
+  - "审稿人质疑我的访谈样本代表性，按 NM&S 标准该怎么补强研究设计？"
+  - "我用混合方法做了 NM&S 研究，两种数据怎么在方法部分说清整合逻辑？"
 ---
 
 # Research Design (newms-research-design)

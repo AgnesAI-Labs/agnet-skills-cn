@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfqa workflow for this task
   - Help me apply jfqa workflow to my current project
-name_zh: "JFQA 工作流程"
-description_zh: >-
-  JFQA 工作流程：面向Journal of Financial and Quantitative Analysis的学术投稿与评审技能，围绕JFQA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFQA 金融与定量分析杂志项目流程"
+description_zh: "选择《金融与定量分析杂志》（JFQA）稿件的下一步 jfqa-* 技能，覆盖选题、文献定位、识别、数据分析、贡献凝练、图表、写作、代码存档、审稿流程、投稿检查和审稿回复。"
 examples_zh:
-  - 使用JFQA 工作流程处理此任务
-  - 帮我将JFQA 工作流程应用到当前项目中
+  - "刚决定投 JFQA，不确定现在该做文献定位还是识别策略，帮我指个路"
+  - "帮我把 JFQA 从选题到 R&R 的完整流程排出来"
 ---
 
 # JFQA Workflow Router (jfqa-workflow)

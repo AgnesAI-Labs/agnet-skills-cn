@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aaai workflow for this task
   - Help me apply aaai workflow to my current project
-name_zh: "AAAI 工作流程"
-description_zh: >-
-  AAAI 工作流程：面向AAAI的学术投稿与评审技能，围绕AAAI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI 投稿流程"
+description_zh: "规划从选题到最终公开产物的 AAAI 投稿全流程时间线：选题与 track 选择、摘要和 OpenReview 提交、两阶段评审、审稿回复、决定、camera-ready、注册与线下报告。适合当作 AAAI 项目的进度管理指南。"
 examples_zh:
-  - 使用AAAI 工作流程处理此任务
-  - 帮我将AAAI 工作流程应用到当前项目中
+  - "帮我按 AAAI 的截止日期倒排一份从选题到 camera-ready 的时间表"
+  - "AAAI 要求至少一位作者现场注册报告，工作流里该怎么安排？"
 ---
 
 # AAAI Workflow

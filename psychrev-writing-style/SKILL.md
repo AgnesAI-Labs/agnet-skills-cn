@@ -14,12 +14,11 @@ tags:
 examples:
   - Use psychrev writing style for this task
   - Help me apply psychrev writing style to my current project
-name_zh: "Psychrev 写作风格"
-description_zh: >-
-  Psychrev 写作风格：面向Psychological Review的学术投稿与评审技能，围绕Psychrev 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学评论写作风格"
+description_zh: "把《心理学评论》（Psychological Review）稿件打磨成 APA 风格的理论论文语体：机制优先的论述、清晰的模型术语，避免实证报告式表述。属于后期润色，不构建理论，也不推导预测。"
 examples_zh:
-  - 使用Psychrev 写作风格处理此任务
-  - 帮我将Psychrev 写作风格应用到当前项目中
+  - "帮我把这篇 Psychological Review 稿件改成机制优先的理论语体，去掉实证报告式开头"
+  - "按《心理学评论》的 APA 体例润色这篇理论文章，并统一模型术语"
 ---
 
 # Writing Style: APA Theory-Paper Register (psychrev-writing-style)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing network traffic baselining for this task
   - Help me apply implementing network traffic baselining to my current project
-name_zh: "实施网络流量 Baselining"
-description_zh: >-
-  实施网络流量 Baselining：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络流量基线分析"
+description_zh: "用 Python pandas 从 NetFlow/IPFIX 的 CSV 或 JSON 导出数据构建流量基线，计算小时与日级流量分布、按主机和协议端口统计、识别 top talker，并用 z-score 和 IQR 标记异常，发现数据外泄尖峰、心跳或异常端口。"
 examples_zh:
-  - 使用实施网络流量 Baselining处理此任务
-  - 帮我将实施网络流量 Baselining应用到当前项目中
+  - "拿这三个月的 NetFlow 数据建立基线，并用 z-score 找出流量异常的主机"
+  - "分析导出的 IPFIX JSON，按协议和端口统计并找出异常的端口访问"
 ---
 
 # Implementing Network Traffic Baselining

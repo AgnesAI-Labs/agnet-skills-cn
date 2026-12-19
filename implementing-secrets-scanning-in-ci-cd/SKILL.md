@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing secrets scanning in ci cd for this task
   - Help me apply implementing secrets scanning in ci cd to my current project
-name_zh: "实施密钥扫描 CI CD"
-description_zh: >-
-  实施密钥扫描 CI CD：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CI/CD 流水线密钥扫描接入"
+description_zh: "把 Gitleaks 和 trufflehog 集成到 GitHub Actions、GitLab CI、Jenkins 等 CI/CD 流水线中，在部署前扫描源码与提交历史里误提交的 API 密钥、令牌和密码，并设置阻断高危发现的发布门禁。"
 examples_zh:
-  - 使用实施密钥扫描 CI CD处理此任务
-  - 帮我将实施密钥扫描 CI CD应用到当前项目中
+  - "在 GitHub Actions 里加 Gitleaks 和 trufflehog 扫描，发现高危密钥就阻止部署"
+  - "CI 上 trufflehog 扫描历史很慢，怎么配置只检查新增提交"
 ---
 
 

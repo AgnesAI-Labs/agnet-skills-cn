@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecopol identification for this task
   - Help me apply ecopol identification to my current project
-name_zh: "Ecopol 识别"
-description_zh: >-
-  Ecopol 识别：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策识别策略"
+description_zh: "当 Economic Policy 稿件的瓶颈在识别论证时做压力测试：无论政策效应的因果识别还是定量政策模型的参数识别，都要同时说服学术讨论人和政策讨论人，按该刊双读者标准检查后定稿图表。"
 examples_zh:
-  - 使用Ecopol 识别处理此任务
-  - 帮我将Ecopol 识别应用到当前项目中
+  - "我这篇投 Economic Policy 的政策评估用的是交错 DID，帮我检查识别策略能不能说服学术讨论人"
+  - "我的定量政策模型里每个参数靠什么识别不清楚，按 EP 的标准该怎么补强说明？"
 ---
 
 # Identification Strategy (ecopol-identification)

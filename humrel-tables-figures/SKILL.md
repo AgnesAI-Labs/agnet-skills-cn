@@ -15,12 +15,11 @@ tags:
 examples:
   - Use humrel tables figures for this task
   - Help me apply humrel tables figures to my current project
-name_zh: "Humrel 表格与图表"
-description_zh: >-
-  Humrel 表格与图表：面向Human Relations的学术投稿与评审技能，围绕Humrel 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Human Relations 图表制作"
+description_zh: "为 Human Relations 稿件制作和审计图表：定性研究的数据结构与证据表、过程模型图，以及定量表格和图形，让图表成为理论论证的一部分而非附录证明；不改分析或理论。"
 examples_zh:
-  - 使用Humrel 表格与图表处理此任务
-  - 帮我将Humrel 表格与图表应用到当前项目中
+  - "我的 HR 定性论文引语都散在正文里，帮我设计一张数据结构和证据表"
+  - "这篇 Human Relations 过程研究的时序阶段没有图，帮我画一张能体现过程模型的结构图"
 ---
 
 # Tables & Figures (humrel-tables-figures)

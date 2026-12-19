@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice advanced python for this task
   - Help me apply telnyx voice advanced python to my current project
-name_zh: "Telnyx 语音高级 Python"
-description_zh: >-
-  Telnyx 语音高级 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 高级语音控制（Python）"
+description_zh: "用 Python SDK 操作 Telnyx 高级呼叫控制，支持发送 DTMF 音、SIPREC 录制、噪声抑制设置、客户端状态查询与主管控制。"
 examples_zh:
-  - 使用Telnyx 语音高级 Python处理此任务
-  - 帮我将Telnyx 语音高级 Python应用到当前项目中
+  - "用 Python SDK 给进行中的通话发 DTMF"
+  - "Python 里怎么开启 SIPREC 录音和噪声抑制"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

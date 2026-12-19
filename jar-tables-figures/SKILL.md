@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jar tables figures for this task
   - Help me apply jar tables figures to my current project
-name_zh: "JAR 表格与图表"
-description_zh: >-
-  JAR 表格与图表：面向Journal of Accounting Research的学术投稿与评审技能，围绕JAR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计研究杂志》图表制作"
+description_zh: "按 JAR 版式定稿《会计研究杂志》（JAR）的描述性图表、结果表与识别图，包括描述统计表、相关系数矩阵、主回归表和预趋势或断点回归图，使每张表都能看懂样本、单位与标准误聚类。"
 examples_zh:
-  - 使用JAR 表格与图表处理此任务
-  - 帮我将JAR 表格与图表应用到当前项目中
+  - "我的 JAR 回归表看不出样本和聚类方式，帮我补全表注并整理成规范图表"
+  - "帮我为 JAR 稿件制作预趋势图，证明识别假设成立"
 ---
 
 # Tables & Figures (jar-tables-figures)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use international joint conference on artificial intelligence for this task
   - Help me apply international joint conference on artificial intelligence to my current project
-name_zh: "国际 JOINT 会议人工智能"
-description_zh: >-
-  国际 JOINT 会议人工智能：面向计算机科学会议的学术投稿与评审技能，围绕国际 JOINT 会议人工智能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJCAI 会议匹配"
+description_zh: "判断学习、推理、规划、知识、智能体与应用方向的 AI 论文是否适合投 IJCAI：看重简洁表述下的广泛思想框架与跨领域相关性，并提示投稿周期、rebuttal 空间及直接拒稿风险。"
 examples_zh:
-  - 使用国际 JOINT 会议人工智能处理此任务
-  - 帮我将国际 JOINT 会议人工智能应用到当前项目中
+  - "我的 AI 规划与知识结合论文适合投 IJCAI 吗？"
+  - "帮我按 IJCAI 的评审偏好评估这篇智能体工作的跨领域相关性"
 ---
 
 # International Joint Conference on Artificial Intelligence (IJCAI)

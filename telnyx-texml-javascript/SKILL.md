@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx texml javascript for this task
   - Help me apply telnyx texml javascript to my current project
-name_zh: "Telnyx TeXML JavaScript 接口"
-description_zh: >-
-  Telnyx TeXML JavaScript 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx TeXML 语音应用（JavaScript）"
+description_zh: "在 Node.js 或 JavaScript 项目中使用 TeXML 构建语音流程，管理语音应用、通话、会议、录音、队列和流资源，兼容 TwiML 写法。"
 examples_zh:
-  - 使用Telnyx TeXML JavaScript 接口处理此任务
-  - 帮我将Telnyx TeXML JavaScript 接口应用到当前项目中
+  - "用 JavaScript 和 TeXML 搭一个语音应用的来电流程"
+  - "Node.js 里怎么用 TeXML 接口管理会议和流"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

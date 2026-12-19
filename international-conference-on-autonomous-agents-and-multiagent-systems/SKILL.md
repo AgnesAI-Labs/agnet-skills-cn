@@ -18,12 +18,11 @@ tags:
 examples:
   - Use international conference on autonomous agents and multiagent systems for this task
   - Help me apply international conference on autonomous agents and multiagent systems to my current project
-name_zh: "国际会议 Autonomous Agents Multiagent 系统"
-description_zh: >-
-  国际会议 Autonomous Agents Multiagent 系统：面向计算机科学会议的学术投稿与评审技能，围绕国际会议 Autonomous Agents Multiagent 系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAMAS 会议匹配"
+description_zh: "判断自主智能体、多智能体学习、博弈交互、拍卖、谈判与协调论文是否适合投 AAMAS：要求智能体交互、激励或去中心化决策成为论文核心对象，并梳理投稿周期、审稿回复和桌拒风险。"
 examples_zh:
-  - 使用国际会议 Autonomous Agents Multiagent 系统处理此任务
-  - 帮我将国际会议 Autonomous Agents Multiagent 系统应用到当前项目中
+  - "我的多智能体强化学习协调论文适合投 AAMAS 吗？"
+  - "帮我按 AAMAS 的定位评估这篇拍卖机制设计稿件"
 ---
 
 # International Conference on Autonomous Agents and Multiagent Systems (AAMAS)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing zero trust network access for this task
   - Help me apply implementing zero trust network access to my current project
-name_zh: "实施零信任网络访问"
-description_zh: >-
-  实施零信任网络访问：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云上零信任网络访问"
+description_zh: "在 AWS、Azure、GCP 中用身份感知代理、微隔离和条件访问实现零信任网络访问，以 BeyondCorp 式架构替代 VPN 远程接入，在不暴露公网的前提下让通过认证的用户访问云工作负载。"
 examples_zh:
-  - 使用实施零信任网络访问处理此任务
-  - 帮我将实施零信任网络访问应用到当前项目中
+  - "用 GCP Identity-Aware Proxy 替换 VPN 访问内部 Web 应用"
+  - "在 AWS 里设计基于身份和微隔离的零信任网络访问方案"
 ---
 
 # Implementing Zero Trust Network Access

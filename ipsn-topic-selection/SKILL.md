@@ -16,11 +16,10 @@ examples:
   - Use ipsn topic selection for this task
   - Help me apply ipsn topic selection to my current project
 name_zh: "IPSN 选题定位"
-description_zh: >-
-  IPSN 选题定位：面向IPSN的学术投稿与评审技能，围绕IPSN 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一个传感或嵌入式项目该投 IPSN 的信息处理（IP）赛道还是传感器平台与设计方法（SPOTS）赛道，以及应投并入 SenSys 之后的 IPSN 脉络、RTAS/ICCPS/HSCC 等 CPS-IoT Week 邻会、MobiSys/MobiCom、INFOCOM 还是信号处理期刊。"
 examples_zh:
-  - 使用IPSN 选题定位处理此任务
-  - 帮我将IPSN 选题定位应用到当前项目中
+  - "我这个低功耗传感估计项目适合投 IPSN 的 IP 赛道还是 SPOTS 赛道？"
+  - "IPSN 并入 SenSys 后，我的传感网络论文该投哪个会议，帮我比较一下"
 ---
 
 # IPSN Topic Selection

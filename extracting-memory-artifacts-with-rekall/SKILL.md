@@ -15,12 +15,11 @@ tags:
 examples:
   - Use extracting memory artifacts with rekall for this task
   - Help me apply extracting memory artifacts with rekall to my current project
-name_zh: "提取内存制品 Rekall"
-description_zh: >-
-  提取内存制品 Rekall：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Rekall 内存取证分析"
+description_zh: "使用 Rekall 内存取证框架分析内存镜像，通过 pslist、psscan、vadinfo、malfind、dlllist 等插件检测进程镂空、VAD 异常注入代码、隐藏进程与 Rootkit，提取 Windows 内存取证产物。"
 examples_zh:
-  - 使用提取内存制品 Rekall处理此任务
-  - 帮我将提取内存制品 Rekall应用到当前项目中
+  - "用 Rekall 的 malfind 和 pslist 对比这台机器的内存镜像，找被镂空或注入的进程"
+  - "分析这个内存转储，看有没有隐藏进程和可疑的 DLL 加载"
 ---
 
 # Extracting Memory Artifacts with Rekall

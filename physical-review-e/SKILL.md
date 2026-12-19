@@ -14,12 +14,11 @@ tags:
 examples:
   - Use physical review e for this task
   - Help me apply physical review e to my current project
-name_zh: "Physical 评审 E"
-description_zh: >-
-  Physical 评审 E：面向英文学术期刊的学术投稿与评审技能，围绕Physical 评审 E提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论 E 期刊匹配"
+description_zh: "判断统计、非线性、软物质或复杂系统稿件是否契合 APS 的 Physical Review E：该刊重视方法严谨和完整记录而非轰动性发现，帮助核对研究定位、定量理解标准、体例要求及直接拒稿风险。"
 examples_zh:
-  - 使用Physical 评审 E处理此任务
-  - 帮我将Physical 评审 E应用到当前项目中
+  - "这篇软物质颗粒流的稿子适不适合投 Physical Review E"
+  - "帮我按 PRE 偏好检查论文的方法细节和定量论证是否完整"
 ---
 
 # Physical Review E (physical-review-e)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arpsych tables figures for this task
   - Help me apply arpsych tables figures to my current project
-name_zh: "Arpsych 表格与图表"
-description_zh: >-
-  Arpsych 表格与图表：面向Annual Review of Psychology的学术投稿与评审技能，围绕Arpsych 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学年度评论图表制作"
+description_zh: "为《心理学年度评论》综述设计汇总表和概念图：把谁发现了什么做成一张表，并设计一张承载分析主干、读者愿意截图记住的标志性框架图，以及必要的元分析森林图或效应汇总图。"
 examples_zh:
-  - 使用Arpsych 表格与图表处理此任务
-  - 帮我将Arpsych 表格与图表应用到当前项目中
+  - "帮我为心理学年度评论的综述设计那张标志性的概念框架图"
+  - "这篇心理学综述的 who-found-what 表列该怎么设才方便比较？"
 ---
 
 # Tables & Figures — Exhibits That Carry the Spine (arpsych-tables-figures)

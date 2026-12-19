@@ -17,12 +17,11 @@ tags:
 examples:
   - Use conference on computational natural language learning for this task
   - Help me apply conference on computational natural language learning to my current project
-name_zh: "会议 Computational 自然语言学习"
-description_zh: >-
-  会议 Computational 自然语言学习：面向计算机科学会议的学术投稿与评审技能，围绕会议 Computational 自然语言学习提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoNLL 计算自然语言学习会议匹配"
+description_zh: "判断语言机器学习、结构化预测、共享任务、语义或多语言建模论文是否适合投 CoNLL，强调方法新颖性和与强学习基线的细致比较；覆盖会议契合、框架改写、证据门槛与桌拒风险。"
 examples_zh:
-  - 使用会议 Computational 自然语言学习处理此任务
-  - 帮我将会议 Computational 自然语言学习应用到当前项目中
+  - "我这篇结构化预测的学习方法论文投 CoNLL 合适吗？"
+  - "帮我按 CoNLL 的要求补充强基线和方法新颖性论证"
 ---
 
 # Conference on Computational Natural Language Learning (CoNLL)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amr writing style for this task
   - Help me apply amr writing style to my current project
-name_zh: "AMR 写作风格"
-description_zh: >-
-  AMR 写作风格：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论写作规范"
+description_zh: "按 AOM 体例和以论证为驱动的行文打磨 AMR 理论稿件的语言与结构，让全文朝贡献推进，避免读起来像文献综述或随笔；应在理论与逻辑定稿之后进行。"
 examples_zh:
-  - 使用AMR 写作风格处理此任务
-  - 帮我将AMR 写作风格应用到当前项目中
+  - "我的 AMR 理论稿读起来像文献综述，帮我按 AOM 体例改成论证驱动的写法"
+  - "帮我把 AMR 稿件各章节的行文衔接和结构理顺，让论证指向贡献"
 ---
 
 # Writing Style: AOM House Style, Argument-Driven Prose (amr-writing-style)

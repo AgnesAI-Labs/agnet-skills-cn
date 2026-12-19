@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jleo writing style for this task
   - Help me apply jleo writing style to my current project
-name_zh: "JLEO 写作风格"
-description_zh: >-
-  JLEO 写作风格：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志写作规范"
+description_zh: "面向 OUP 制度经济学读者打磨 JLEO 的引言、摘要与行文：在前言明确制度或组织问题及其意义，把机制从符号或数据描述中提炼出来，说清加入哪场学术对话。"
 examples_zh:
-  - 使用JLEO 写作风格处理此任务
-  - 帮我将JLEO 写作风格应用到当前项目中
+  - "帮我重写 JLEO 引言，第一页就讲清制度问题和它对组织理论的意义"
+  - "我的摘要写成了方法总结，帮我改成关于制度如何运作的明确论断"
 ---
 
 # Writing Style (jleo-writing-style)

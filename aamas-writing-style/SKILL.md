@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aamas writing style for this task
   - Help me apply aamas writing style to my current project
-name_zh: "AAMAS 写作风格"
-description_zh: >-
-  AAMAS 写作风格：面向AAMAS的学术投稿与评审技能，围绕AAMAS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAMAS 写作规范"
+description_zh: "按 AAMAS 口径修改论文：第一页先讲清交互贡献、点名解概念或激励性质、让博弈与智能体易于理解、每项主张配证明或多智能体实验，并压进 8 页双栏正文加参考文献且保持双盲。"
 examples_zh:
-  - 使用AAMAS 写作风格处理此任务
-  - 帮我将AAMAS 写作风格应用到当前项目中
+  - "帮我改写 AAMAS 论文第一页，让多智能体交互贡献更突出"
+  - "这篇 AAMAS 稿件超页了，帮我压缩同时保留博弈定义和实验"
 ---
 
 # AAMAS Writing Style

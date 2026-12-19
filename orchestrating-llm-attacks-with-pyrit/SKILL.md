@@ -16,12 +16,11 @@ tags:
 examples:
   - Use orchestrating llm attacks with pyrit for this task
   - Help me apply orchestrating llm attacks with pyrit to my current project
-name_zh: "Orchestrating LLM 攻击 PYRIT"
-description_zh: >-
-  Orchestrating LLM 攻击 PYRIT：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "PyRIT 多轮 LLM 红队攻击编排"
+description_zh: "使用 Microsoft PyRIT 的 RedTeamingOrchestrator、CrescendoOrchestrator 和 TreeOfAttacksWithPruningOrchestrator 对对话式 LLM 构造自动化多轮对抗攻击，配合评分器反馈和持久化对话记忆评估聊天机器人与智能体。"
 examples_zh:
-  - 使用Orchestrating LLM 攻击 PYRIT处理此任务
-  - 帮我将Orchestrating LLM 攻击 PYRIT应用到当前项目中
+  - "用 PyRIT 的 CrescendoOrchestrator 对内部客服机器人做多轮越狱测试"
+  - "给 PyRIT 配置攻击模型和评分模型，对自有 LLM 端点做自动化红队评估"
 ---
 # Orchestrating LLM Attacks with PyRIT
 

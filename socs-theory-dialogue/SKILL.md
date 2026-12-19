@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socs theory dialogue for this task
   - Help me apply socs theory dialogue to my current project
-name_zh: "SOCS 理论 Dialogue"
-description_zh: >-
-  SOCS 理论 Dialogue：面向Sociological Studies的学术投稿与评审技能，围绕SOCS 理论 Dialogue提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究理论对话"
+description_zh: "让《社会学研究》稿件的文献综述与经典和当代社会学理论真正对话：进入分层与阶级、网络、制度、文化或行动等理论脉络，说明继承、修正或推进了什么，而不是堆近五年实证引用清单。"
 examples_zh:
-  - 使用SOCS 理论 Dialogue处理此任务
-  - 帮我将SOCS 理论 Dialogue应用到当前项目中
+  - "我的文献综述只是近五年实证列表，帮我补上社会学理论脉络"
+  - "帮我梳理这篇稿子该跟哪条社会学理论传统对话"
 ---
 
 # 理论对话（socs-theory-dialogue）

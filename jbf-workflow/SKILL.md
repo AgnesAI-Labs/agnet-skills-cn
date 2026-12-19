@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jbf workflow for this task
   - Help me apply jbf workflow to my current project
-name_zh: "JBF 工作流程"
-description_zh: >-
-  JBF 工作流程：面向Journal of Banking and Finance的学术投稿与评审技能，围绕JBF 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "银行与金融杂志项目流程"
+description_zh: "把 Journal of Banking & Finance 投稿从选题契合、文献定位、识别设计、银行面板数据处理、图表制作、Editorial Manager 投递、双匿名评审到返修答复串成一条流程，按当前阶段指到对应的 jbf 技能。"
 examples_zh:
-  - 使用JBF 工作流程处理此任务
-  - 帮我将JBF 工作流程应用到当前项目中
+  - "我刚开始准备一篇投 JBF 的银行信贷论文，现在该先做哪一步？"
+  - "帮我排一下这篇 Journal of Banking & Finance 稿件从投稿到返修的技能顺序"
 ---
 
 # JBF Workflow Router (jbf-workflow)

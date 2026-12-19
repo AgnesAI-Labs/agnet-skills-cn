@@ -15,12 +15,11 @@ tags:
 examples:
   - Use securing azure with microsoft defender for this task
   - Help me apply securing azure with microsoft defender to my current project
-name_zh: "加固 Azure Microsoft Defender"
-description_zh: >-
-  加固 Azure Microsoft Defender：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Microsoft Defender for Cloud 加固"
+description_zh: "在 Azure、多云和混合环境中部署 Microsoft Defender for Cloud 作为 CNAPP：为服务器、容器、存储和数据库启用 Defender 计划，配置建议项并通过统一门户管理 Secure Score。"
 examples_zh:
-  - 使用加固 Azure Microsoft Defender处理此任务
-  - 帮我将加固 Azure Microsoft Defender应用到当前项目中
+  - "帮我给 Azure 订阅启用 Defender for Cloud 的服务器和容器保护计划"
+  - "怎么在 Defender 门户里提升 Secure Score 并处理高危建议项"
 ---
 
 # Securing Azure with Microsoft Defender

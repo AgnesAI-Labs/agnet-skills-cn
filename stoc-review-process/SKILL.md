@@ -16,11 +16,10 @@ examples:
   - Use stoc review process for this task
   - Help me apply stoc review process to my current project
 name_zh: "STOC 审稿流程"
-description_zh: >-
-  STOC 审稿流程：面向STOC的学术投稿与评审技能，围绕STOC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "说明 STOC（ACM 计算理论研讨会）投稿如何被评审：SIGACT 程序委员会加外部副审的机制、HotCRP 流程、双盲利益冲突、11 月到 2 月的决定周期，以及最佳论文和拒稿含义，帮助作者理解评审信号。"
 examples_zh:
-  - 使用STOC 审稿流程处理此任务
-  - 帮我将STOC 审稿流程应用到当前项目中
+  - "STOC 的审稿是怎么走流程的？从投稿到通知大概要经历什么"
+  - "STOC 决定信说没进最佳论文，这到底意味着什么，我该怎么看待评审结果"
 ---
 
 # STOC Review Process

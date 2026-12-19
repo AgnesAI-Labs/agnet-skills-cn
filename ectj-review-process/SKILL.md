@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectj review process for this task
   - Help me apply ectj review process to my current project
-name_zh: "ECTJ 审稿流程"
-description_zh: >-
-  ECTJ 审稿流程：面向THE Econometrics Journal的学术投稿与评审技能，围绕ECTJ 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（EctJ）审稿流程"
+description_zh: "解释 The Econometrics Journal 的审稿节奏并据此安排投稿：编辑部约一周初筛、分配编辑、三个月内给出决定的目标、约一个月的返修窗口、格式不合规直接退稿，以及条件录用后的复现审查。"
 examples_zh:
-  - 使用ECTJ 审稿流程处理此任务
-  - 帮我将ECTJ 审稿流程应用到当前项目中
+  - "EctJ 说一周内会被编辑初筛，我需要在这之前重点检查哪些东西"
+  - "帮我按 The Econometrics Journal 三个月决定、一个月返修的时间表倒排投稿计划"
 ---
 
 # EctJ Review Process

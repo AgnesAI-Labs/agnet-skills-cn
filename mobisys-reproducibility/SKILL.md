@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobisys reproducibility for this task
   - Help me apply mobisys reproducibility to my current project
-name_zh: "Mobisys 可复现性"
-description_zh: >-
-  Mobisys 可复现性：面向MobiSys的学术投稿与评审技能，围绕Mobisys 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 可复现性"
+description_zh: "强化 MobiSys 稿件的可复现证据：记录设备型号、SoC、OS 构建、框架与模型版本、功耗测量装置、随机种子和热状态，让端侧结果能在另一台手机上重建，并决定哪些数据和固件可随 ACM 徽章流程交付。"
 examples_zh:
-  - 使用Mobisys 可复现性处理此任务
-  - 帮我将Mobisys 可复现性应用到当前项目中
+  - "根据不同机型复现我们的 MobiSys 结果需要记录哪些设备和热状态信息？"
+  - "帮我把论文里的能耗数字对应到可复现的测量设置和功耗仪器说明"
 ---
 
 # MobiSys Reproducibility

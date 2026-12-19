@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing gdpr data protection controls for this task
   - Help me apply implementing gdpr data protection controls to my current project
-name_zh: "实施 GDPR 数据防护控制"
-description_zh: >-
-  实施 GDPR 数据防护控制：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GDPR 数据保护控制"
+description_zh: "按 GDPR（EU 2016/679）落实技术和组织措施：默认与设计隐私保护、数据保护影响评估（DPIA）、数据主体权利管理、72 小时泄露通知，以及 SCC、BCR、充分性认定等跨境传输机制。"
 examples_zh:
-  - 使用实施 GDPR 数据防护控制处理此任务
-  - 帮我将实施 GDPR 数据防护控制应用到当前项目中
+  - "帮我们给新上线的客户画像系统做一份 GDPR DPIA 并列出要补的措施"
+  - "公司要把欧洲用户数据传到国内处理，需要哪些 GDPR 跨境传输机制？"
 ---
 # Implementing GDPR Data Protection Controls
 

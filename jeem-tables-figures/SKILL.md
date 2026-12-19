@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jeem tables figures for this task
   - Help me apply jeem tables figures to my current project
-name_zh: "JEEM 表格与图表"
-description_zh: >-
-  JEEM 表格与图表：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志图表规范"
+description_zh: "用 JEEM/Elsevier 版式设计能直接讲出环境信号的图表：事件研究图、政策地图、RD 图、支付意愿密度和需求曲线等，善用地理与时间维度，让识别变化和福利量级一眼可见。"
 examples_zh:
-  - 使用JEEM 表格与图表处理此任务
-  - 帮我将JEEM 表格与图表应用到当前项目中
+  - "把这个政策的处理区域和对比区域画成 JEEM 风格的清晰地图"
+  - "我的估值结果用事件研究图还是系数表更好？帮我按 JEEM 规范重做"
 ---
 
 # Tables and Figures (jeem-tables-figures)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use popdevr workflow for this task
   - Help me apply popdevr workflow to my current project
-name_zh: "Popdevr 工作流程"
-description_zh: >-
-  Popdevr 工作流程：面向Population and Development Review的学术投稿与评审技能，围绕Popdevr 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口与发展评论项目流程"
+description_zh: "《人口与发展评论》（PDR）稿件的入口路由器：按稿件所处阶段和文章类型（Research Article、Notes & Commentary、Data & Perspectives、Archives、Book Review）把作者指向对应的 PDR 子技能，不负责起草内容。"
 examples_zh:
-  - 使用Popdevr 工作流程处理此任务
-  - 帮我将Popdevr 工作流程应用到当前项目中
+  - "我刚起草 PDR 稿件，不知道该从哪个技能开始，帮我指路"
+  - "PDR 的 Notes & Commentary 和 Research Article 流程有什么不同？"
 ---
 
 # Population and Development Review Workflow Router (popdevr-workflow)

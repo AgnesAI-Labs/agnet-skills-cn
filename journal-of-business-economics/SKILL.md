@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of business economics for this task
   - Help me apply journal of business economics to my current project
-name_zh: "期刊商业经济"
-description_zh: >-
-  期刊商业经济：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊商业经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业经济与管理》期刊匹配"
+description_zh: "中文经管稿件能否投《商业经济与管理》（浙江工商大学主办的「商」字特色月刊）？该技能按商业流通、消费、平台与服务业、企业管理、营销与供应链、区域商务等方向判断契合度，并提示双向匿名、不收版面费与审稿费、篇幅约 1 万字、仅走官方采编系统 zzs.zjgsu.edu.cn 等事实。"
 examples_zh:
-  - 使用期刊商业经济处理此任务
-  - 帮我将期刊商业经济应用到当前项目中
+  - "我的平台经济与企业供应链论文适合投《商业经济与管理》吗？帮我判断契合度"
+  - "帮我把这篇通用管理稿改写成《商业经济与管理》更接受的商务问题叙事并控制在一万字"
 ---
 
 # 《商业经济与管理》投稿（journal-of-business-economics）

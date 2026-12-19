@@ -14,12 +14,11 @@ tags:
 examples:
   - Use worlddev writing style for this task
   - Help me apply worlddev writing style to my current project
-name_zh: "Worlddev 写作风格"
-description_zh: >-
-  Worlddev 写作风格：面向World Development的学术投稿与评审技能，围绕Worlddev 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展写作风格"
+description_zh: "调整《世界发展》稿件的语气与结构以服务跨学科、政策导向的全球读者：引言从发展问题而非方法空白起笔，摘要讲清发展意涵，讨论落到政策与实践含义。"
 examples_zh:
-  - 使用Worlddev 写作风格处理此任务
-  - 帮我将Worlddev 写作风格应用到当前项目中
+  - "帮我把世界发展论文的引言改成从发展问题切入，而不是从文献空白开始"
+  - "摘要只写了方法没写发展意涵，按世界发展的风格帮我重写"
 ---
 
 # Writing Style (worlddev-writing-style)

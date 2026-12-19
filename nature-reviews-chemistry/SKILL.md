@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature reviews chemistry for this task
   - Help me apply nature reviews chemistry to my current project
-name_zh: "自然评论化学"
-description_zh: >-
-  自然评论化学：面向英文学术期刊的学术投稿与评审技能，围绕自然评论化学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然综述·化学》期刊匹配"
+description_zh: "化学综述选题能否投 Nature Reviews Chemistry：该刊以编辑约稿为主、不发原创研究，看重对领域的概念性综合、把竞争观点组织成叙事并用图示做教学，技能也会说明约稿与选题提案路径。"
 examples_zh:
-  - 使用自然评论化学处理此任务
-  - 帮我将自然评论化学应用到当前项目中
+  - "我想给 Nature Reviews Chemistry 投一篇综述提案，需要满足什么条件？"
+  - "按该刊的约稿标准评估我的有机合成综述选题和框架"
 ---
 
 # Nature Reviews Chemistry (nature-reviews-chemistry)

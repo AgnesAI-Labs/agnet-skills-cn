@@ -14,12 +14,11 @@ tags:
 examples:
   - Use poq writing style for this task
   - Help me apply poq writing style to my current project
-name_zh: "POQ 写作风格"
-description_zh: >-
-  POQ 写作风格：面向Public Opinion Quarterly的学术投稿与评审技能，围绕POQ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共舆论季刊写作风格"
+description_zh: "按《公共舆论季刊》（POQ）的读者和字数规范打磨稿件：Original Article 6,500 词、Research Note 3,000 词、Polls in Context 2,500 词（均含正文与注释），图表、参考文献和附录不计入，措辞需让舆论学者和方法学者都读得懂。"
 examples_zh:
-  - 使用POQ 写作风格处理此任务
-  - 帮我将POQ 写作风格应用到当前项目中
+  - "我的 POQ 原创论文超过 6,500 词了，帮我在保留论证下压缩"
+  - "帮我把 POQ 稿件改得既能让舆论学者也能让调查方法学者读懂"
 ---
 
 # Writing Style (poq-writing-style)

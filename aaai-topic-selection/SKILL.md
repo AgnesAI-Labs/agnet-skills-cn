@@ -16,11 +16,10 @@ examples:
   - Use aaai topic selection for this task
   - Help me apply aaai topic selection to my current project
 name_zh: "AAAI 选题定位"
-description_zh: >-
-  AAAI 选题定位：面向AAAI的学术投稿与评审技能，围绕AAAI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一个项目是否适合作为 AAAI 投稿，是否应重构或改投 AI for Social Impact、AI Alignment 等专门 track，或更适合 IJCAI、NeurIPS、ICML、ICLR、ACL、CVPR 等专业会议，并给出匹配与分流建议。"
 examples_zh:
-  - 使用AAAI 选题定位处理此任务
-  - 帮我将AAAI 选题定位应用到当前项目中
+  - "帮我判断这个研究是投 AAAI 主会好，还是改投 NeurIPS 更合适"
+  - "我的论文偏应用部署，AAAI 会不会觉得 AI 贡献不够？"
 ---
 
 # AAAI Topic Selection

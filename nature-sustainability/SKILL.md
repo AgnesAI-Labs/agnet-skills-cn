@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature sustainability for this task
   - Help me apply nature sustainability to my current project
-name_zh: "自然可持续性"
-description_zh: >-
-  自然可持续性：面向英文学术期刊的学术投稿与评审技能，围绕自然可持续性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·可持续性》期刊匹配"
+description_zh: "可持续性科学稿件与 Nature Sustainability 的契合度：该刊位于 Nature 之下一档，要求融合自然系统、社会系统与应用干预，对可持续性认识或可行动方案有切实推进，并兼顾跨学科可读与学科严谨。"
 examples_zh:
-  - 使用自然可持续性处理此任务
-  - 帮我将自然可持续性应用到当前项目中
+  - "我的城市可持续发展研究投 Nature Sustainability 够不够行动意义？"
+  - "按该刊要求评估这篇生态与政策交叉论文的跨学科框架"
 ---
 
 # Nature Sustainability (nature-sustainability)

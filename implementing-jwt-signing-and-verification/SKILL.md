@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing jwt signing and verification for this task
   - Help me apply implementing jwt signing and verification to my current project
-name_zh: "实施 JWT 签名验证"
-description_zh: >-
-  实施 JWT 签名验证：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "JWT 签名与验证"
+description_zh: "按 RFC 7519 实现安全的 JWT 签发与验签，支持 HMAC-SHA256、RSA-PSS、ES256 和 EdDSA，覆盖过期时间、声明校验以及防御算法混淆、none 算法和密钥注入攻击。"
 examples_zh:
-  - 使用实施 JWT 签名验证处理此任务
-  - 帮我将实施 JWT 签名验证应用到当前项目中
+  - "审查我们的 JWT 验证代码，看有没有接受 alg=none 或算法混淆的漏洞"
+  - "用 RS256 签发并验证 JWT，加上过期校验和 kid 轮换密钥"
 ---
 # Implementing JWT Signing and Verification
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hunting for spearphishing indicators for this task
   - Help me apply hunting for spearphishing indicators to my current project
-name_zh: "排查鱼叉钓鱼指标"
-description_zh: >-
-  排查鱼叉钓鱼指标：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "鱼叉式钓鱼指标狩猎"
+description_zh: "结合邮件日志、终端遥测与网络数据搜索鱼叉式钓鱼活动迹象，如异常发件人、恶意附件、可疑链接点击及后续进程行为，用于定向邮件的检测与排查。"
 examples_zh:
-  - 使用排查鱼叉钓鱼指标处理此任务
-  - 帮我将排查鱼叉钓鱼指标应用到当前项目中
+  - "检查邮件网关日志里同一发件域名向多个部门投递相似主题带附件邮件的记录"
+  - "从员工点击可疑链接后的终端遥测里追踪是否拉起了恶意子进程"
 ---
 
 # Hunting For Spearphishing Indicators

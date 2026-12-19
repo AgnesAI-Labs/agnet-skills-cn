@@ -16,11 +16,10 @@ examples:
   - Use iros related work for this task
   - Help me apply iros related work to my current project
 name_zh: "IROS 相关工作"
-description_zh: >-
-  IROS 相关工作：面向IROS的学术投稿与评审技能，围绕IROS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 IROS 投稿放进机器人系统文献中定位，覆盖 ICRA、IROS、RSS、CoRL、RA-L 和 T-RO 等场所，核对具身系统审稿人关注的定位维度、并发 arXiv 工作、旧版本重叠和 IEEE Xplore 归档状态，并在双盲周期内保持自引匿名。"
 examples_zh:
-  - 使用IROS 相关工作处理此任务
-  - 帮我将IROS 相关工作应用到当前项目中
+  - "帮我写 IROS 论文的相关工作，说清楚和最近的机器人系统工作差在哪里"
+  - "这篇和同一个实验室的旧会议版本有重叠，双盲下该怎么在相关工作里处理？"
 ---
 
 # IROS Related Work

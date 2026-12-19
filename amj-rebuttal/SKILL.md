@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amj rebuttal for this task
   - Help me apply amj rebuttal to my current project
-name_zh: "AMJ 审稿回复"
-description_zh: >-
-  AMJ 审稿回复：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊审稿回复"
+description_zh: "在 AMJ 修改重投（R&R）后起草修改稿和逐条回复信，面向责任编辑和审稿人回应多轮发展性修改意见，并协调审稿人之间相互冲突的要求。"
 examples_zh:
-  - 使用AMJ 审稿回复处理此任务
-  - 帮我将AMJ 审稿回复应用到当前项目中
+  - "收到 AMJ 的 R&R，我改完稿了，帮我写逐条回复编辑和审稿人的信"
+  - "两位审稿人的修改要求互相矛盾，帮我想怎么向编辑说明并折中处理"
 ---
 
 # R&R Response & Rebuttal (amj-rebuttal)

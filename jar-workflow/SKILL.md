@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jar workflow for this task
   - Help me apply jar workflow to my current project
-name_zh: "JAR 工作流程"
-description_zh: >-
-  JAR 工作流程：面向Journal of Accounting Research的学术投稿与评审技能，围绕JAR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计研究杂志》项目流程"
+description_zh: "作为《会计研究杂志》（JAR）稿件的分流技能，判断下一步该调用哪个 jar 专项技能，安排从选题到审稿回复的写作顺序；不替代专项技能。"
 examples_zh:
-  - 使用JAR 工作流程处理此任务
-  - 帮我将JAR 工作流程应用到当前项目中
+  - "我在写 JAR 稿件，帮我看现在该用哪个 jar 子技能"
+  - "帮我把 JAR 论文从选题定位到审稿回复的步骤按顺序排好"
 ---
 
 # Journal of Accounting Research Workflow (jar-workflow)

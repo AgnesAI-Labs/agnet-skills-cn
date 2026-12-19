@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cps theory building for this task
   - Help me apply cps theory building to my current project
-name_zh: "CPS 理论构建"
-description_zh: >-
-  CPS 理论构建：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究理论构建"
+description_zh: "为 CPS 稿件构建可迁移、可检验的比较政治理论，把机制、适用边界和可观察含义写清，能预测跨案例差异及机制何时失效，适用于把比较谜题转化为理论的阶段。"
 examples_zh:
-  - 使用CPS 理论构建处理此任务
-  - 帮我将CPS 理论构建应用到当前项目中
+  - "帮我把这个比较政治谜题提炼成带边界条件的机制理论"
+  - "审稿人说我的理论只是贴标签，帮我补上可检验的跨案例含义"
 ---
 
 # Theory Building (cps-theory-building)

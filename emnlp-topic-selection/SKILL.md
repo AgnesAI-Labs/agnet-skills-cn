@@ -16,11 +16,10 @@ examples:
   - Use emnlp topic selection for this task
   - Help me apply emnlp topic selection to my current project
 name_zh: "EMNLP 选题定位"
-description_zh: >-
-  EMNLP 选题定位：面向EMNLP的学术投稿与评审技能，围绕EMNLP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否适合投 EMNLP，并与 ACL、NAACL、EACL、AACL、CoNLL、LREC-COLING、TACL 及 ML 会议比较；匹配 EMNLP 欢迎的实证论文类型（含负面结果与复现），并在主会、Findings、industry 和 demo 轨道间选择。"
 examples_zh:
-  - 使用EMNLP 选题定位处理此任务
-  - 帮我将EMNLP 选题定位应用到当前项目中
+  - "我的 NLP 项目偏实证分析，该投 EMNLP 还是 ACL 或 NAACL？"
+  - "这个复现研究有负面结果，EMNLP 接受吗？该走主会还是 Findings？"
 ---
 
 # EMNLP Topic Selection

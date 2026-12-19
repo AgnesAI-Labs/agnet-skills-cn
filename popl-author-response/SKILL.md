@@ -15,12 +15,11 @@ tags:
 examples:
   - Use popl author response for this task
   - Help me apply popl author response to my current project
-name_zh: "POPL 作者回复"
-description_zh: >-
-  POPL 作者回复：面向POPL的学术投稿与评审技能，围绕POPL 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POPL 作者答复"
+description_zh: "在 POPL 可选的多日答复窗口内撰写作者回应：区分对可靠性的真实质疑和对定义、定理的误读，用指向原文的方式回答“定理 3 到底假设了什么”，按征稿要求保持简洁，并守住通往有条件录用的路。"
 examples_zh:
-  - 使用POPL 作者回复处理此任务
-  - 帮我将POPL 作者回复应用到当前项目中
+  - "POPL 审稿人问定理 3 的假设到底是什么，帮我写一段简洁的作者答复"
+  - "审稿人把定义读错了，POPL 回应期该怎么纠正又不显得防御？"
 ---
 
 # POPL Author Response

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting email forwarding rules attack for this task
   - Help me apply detecting email forwarding rules attack to my current project
-name_zh: "检测邮件 Forwarding 规则攻击"
-description_zh: >-
-  检测邮件 Forwarding 规则攻击：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "邮箱转发规则后门检测"
+description_zh: "检测攻击者为长期窃取邮件通信而创建的恶意收件箱或邮件流转发规则，覆盖可疑自动转发、隐藏邮箱规则以及账户失陷或 BEC 事件后的 T1114 式邮件收集持久化。"
 examples_zh:
-  - 使用检测邮件 Forwarding 规则攻击处理此任务
-  - 帮我将检测邮件 Forwarding 规则攻击应用到当前项目中
+  - "排查所有邮箱里是否存在规则会自动转发到外部陌生地址"
+  - "账号疑似被黑后，帮我检查 Exchange 里有没有隐藏的邮件转发后门"
 ---
 
 # Detecting Email Forwarding Rules Attack

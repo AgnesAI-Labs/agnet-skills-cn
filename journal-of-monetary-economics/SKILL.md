@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of monetary economics for this task
   - Help me apply journal of monetary economics to my current project
-name_zh: "期刊 Monetary 经济"
-description_zh: >-
-  期刊 Monetary 经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊 Monetary 经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JME 货币经济学期刊匹配"
+description_zh: "判断宏观经济与货币政策稿件是否适合 Journal of Monetary Economics，注重商业周期、货币财政政策、通胀与增长的定量理论结合数据，帮助检验模型是否真正回应宏观问题并完成体例与投稿前复核。"
 examples_zh:
-  - 使用期刊 Monetary 经济处理此任务
-  - 帮我将期刊 Monetary 经济应用到当前项目中
+  - "这篇货币政策 DSGE 稿适合投 Journal of Monetary Economics 吗？"
+  - "投 JME 前检查模型是否认真面对数据"
 ---
 
 # Journal of Monetary Economics (journal-of-monetary-economics)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use physical review b for this task
   - Help me apply physical review b to my current project
-name_zh: "Physical 评审 B"
-description_zh: >-
-  Physical 评审 B：面向英文学术期刊的学术投稿与评审技能，围绕Physical 评审 B提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论 B 期刊匹配"
+description_zh: "判断凝聚态物理或材料物理稿件是否契合 APS 的 Physical Review B：覆盖强关联电子、拓扑相、半导体、磁性材料、超导、纳米体系等方向，梳理期刊定位、写法与证据要求及直接拒稿风险。"
 examples_zh:
-  - 使用Physical 评审 B处理此任务
-  - 帮我将Physical 评审 B应用到当前项目中
+  - "帮我看看这篇拓扑绝缘体论文适不适合投 Physical Review B"
+  - "按 PRB 的体例和审稿期待检查我的凝聚态论文引言与结论"
 ---
 
 # Physical Review B (physical-review-b)

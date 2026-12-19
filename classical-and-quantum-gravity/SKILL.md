@@ -15,12 +15,11 @@ tags:
 examples:
   - Use classical and quantum gravity for this task
   - Help me apply classical and quantum gravity to my current project
-name_zh: "Classical 量子 Gravity"
-description_zh: >-
-  Classical 量子 Gravity：面向英文学术期刊的学术投稿与评审技能，围绕Classical 量子 Gravity提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经典与量子引力期刊匹配"
+description_zh: "判断引力、广义相对论、宇宙学、量子引力或引力波稿件是否适合投 IOP 的 Classical and Quantum Gravity，并帮助按该刊的完整性与技术严谨标准重新框定，说明投稿格式与桌拒情形。"
 examples_zh:
-  - 使用Classical 量子 Gravity处理此任务
-  - 帮我将Classical 量子 Gravity应用到当前项目中
+  - "这篇修改引力理论的文章适不适合投 Classical and Quantum Gravity？帮我评估匹配度"
+  - "帮我按 CQG 的完整性和技术严谨要求重新组织这篇数值相对论论文的摘要和引言"
 ---
 
 # Classical and Quantum Gravity (classical-and-quantum-gravity)

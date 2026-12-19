@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pom methods for this task
   - Help me apply pom methods to my current project
-name_zh: "POM 方法"
-description_zh: >-
-  POM 方法：面向Production and Operations Management的学术投稿与评审技能，围绕POM 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POM 方法匹配"
+description_zh: "为《生产与运营管理》（POM）稿件选择或审查研究方法：解析建模（优化、随机模型、博弈论）、实证识别、行为实验、仿真或运营数据科学，让方法契合运营问题并对应到合适的 Department。只选方法，不执行分析。"
 examples_zh:
-  - 使用POM 方法处理此任务
-  - 帮我将POM 方法应用到当前项目中
+  - "我这个问题该用解析模型、实验还是实证设计？帮我在 POM 里选方法"
+  - "审稿人说 POM 方法支撑不了结论，帮我检查方法和问题的匹配度"
 ---
 
 # Method Fit (pom-methods)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use expecon literature positioning for this task
   - Help me apply expecon literature positioning to my current project
-name_zh: "Expecon 文献定位"
-description_zh: >-
-  Expecon 文献定位：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学文献定位"
+description_zh: "明确 ExpEcon 稿件相对于已有实验和行为理论的边际贡献：判断设计是否只是经典范式（独裁者、最后通牒、公共品、信任、选美博弈、双向拍卖）的复刻，以及处理检验的是哪条理论预测。"
 examples_zh:
-  - 使用Expecon 文献定位处理此任务
-  - 帮我将Expecon 文献定位应用到当前项目中
+  - "审稿人说「这个我们早就知道了」，怎么说明我的实验贡献在哪？"
+  - "我的公共品实验和经典范式很接近，引言怎么定位新颖性？"
 ---
 
 # Literature Positioning (expecon-literature-positioning)

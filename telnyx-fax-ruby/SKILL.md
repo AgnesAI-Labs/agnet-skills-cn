@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx fax ruby for this task
   - Help me apply telnyx fax ruby to my current project
-name_zh: "Telnyx 传真 Ruby"
-description_zh: >-
-  Telnyx 传真 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 传真收发（Ruby）"
+description_zh: "在 Ruby 里通过 Telnyx SDK 调用传真接口收发传真，管理传真应用与媒体文件。"
 examples_zh:
-  - 使用Telnyx 传真 Ruby处理此任务
-  - 帮我将Telnyx 传真 Ruby应用到当前项目中
+  - "用 Ruby SDK 发送 Telnyx 传真"
+  - "用 Ruby 查看最近的传真发送记录"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

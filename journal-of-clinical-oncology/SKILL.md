@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of clinical oncology for this task
   - Help me apply journal of clinical oncology to my current project
-name_zh: "期刊临床肿瘤"
-description_zh: >-
-  期刊临床肿瘤：面向英文学术期刊的学术投稿与评审技能，围绕期刊临床肿瘤提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《临床肿瘤学杂志》期刊匹配"
+description_zh: "《临床肿瘤学杂志》（JCO，ASCO 官方期刊、肿瘤领域影响因子最高的专科刊）覆盖所有癌种及预防筛查到治疗、生存者各阶段，偏好能确立或改写 ASCO 临床实践指南的确定性临床研究；该技能帮助判断临床肿瘤学稿件是否适合本刊，小型单臂、有限回顾性研究和缺乏临床落点的转化研究很难成功。"
 examples_zh:
-  - 使用期刊临床肿瘤处理此任务
-  - 帮我将期刊临床肿瘤应用到当前项目中
+  - "我的 III 期肿瘤临床试验结果适合投 JCO 吗？帮我评估证据层级和期刊匹配"
+  - "帮我把这篇临床肿瘤研究按《临床肿瘤学杂志》的试验报告标准整理摘要和统计呈现"
 ---
 
 # Journal of Clinical Oncology (journal-of-clinical-oncology)

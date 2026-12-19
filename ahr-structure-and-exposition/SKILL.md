@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ahr structure and exposition for this task
   - Help me apply ahr structure and exposition to my current project
-name_zh: "AHR 结构与阐述"
-description_zh: >-
-  AHR 结构与阐述：面向American Historical Review的学术投稿与评审技能，围绕AHR 结构与阐述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国历史评论结构与行文"
+description_zh: "组织《美国历史评论》（AHR）文章结构，让叙事与分析在约 8000 词正文（不含注释）内相互配合：安排论点位置、交替推进时序与论证、决定删减内容，避免文章读起来像两篇拼在一起的论文。"
 examples_zh:
-  - 使用AHR 结构与阐述处理此任务
-  - 帮我将AHR 结构与阐述应用到当前项目中
+  - "我的 AHR 稿子叙事和论证像两篇论文，怎么重新组织结构？"
+  - "超过 8000 词了，帮我判断哪些背景该删、哪里该前置论点"
 ---
 
 # Structure & Exposition (ahr-structure-and-exposition)

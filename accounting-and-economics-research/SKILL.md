@@ -15,12 +15,11 @@ tags:
 examples:
   - Use accounting and economics research for this task
   - Help me apply accounting and economics research to my current project
-name_zh: "会计与经济研究"
-description_zh: >-
-  会计与经济研究：面向中文社会科学期刊的学术投稿与评审技能，围绕会计与经济研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计与经济研究期刊匹配"
+description_zh: "判断中文会计、金融或经济稿件是否适合投《会计与经济研究》——上海市教委主管、上海立信会计金融学院主办的双向匿名评审、不收版面费的财经双月刊，覆盖财务会计、审计、公司治理、金融市场与税收等，并给出选题适配、摘要关键词与征引体例及退稿风险提示。"
 examples_zh:
-  - 使用会计与经济研究处理此任务
-  - 帮我将会计与经济研究应用到当前项目中
+  - "我这篇关于企业避税和会计信息质量的稿子适合投《会计与经济研究》吗？"
+  - "帮我按《会计与经济研究》的体例检查摘要、关键词和参考文献"
 ---
 
 # 《会计与经济研究》投稿（accounting-and-economics-research）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ahr argument development for this task
   - Help me apply ahr argument development to my current project
-name_zh: "AHR Argument 发展"
-description_zh: >-
-  AHR Argument 发展：面向American Historical Review的学术投稿与评审技能，围绕AHR Argument 发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国历史评论论点构建"
+description_zh: "帮《美国历史评论》（AHR）稿件把档案发现转化为持续的历史论证：凝练可争议的中心论点，用一手证据支撑，同时留意历史偶然性与复杂性，避免写成只叙述发生了什么的编年史。"
 examples_zh:
-  - 使用AHR Argument 发展处理此任务
-  - 帮我将AHR Argument 发展应用到当前项目中
+  - "我有一堆档案材料但说不出论点，怎么提炼一个 AHR 级别的核心主张？"
+  - "审稿人说我的稿子只是描述史实，帮我把它改写成有论点的文章"
 ---
 
 # Argument Development (ahr-argument-development)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing indicator lifecycle management for this task
   - Help me apply performing indicator lifecycle management to my current project
-name_zh: "执行 Indicator 生命周期管理"
-description_zh: >-
-  执行 Indicator 生命周期管理：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁指标生命周期管理"
+description_zh: "管理 IOC 从发现、富化验证（VirusTotal、Shodan、被动 DNS）、下发到 SIEM/IDS 观察名单到置信度衰减和自动过期的全生命周期，基于 MISP/OpenCTI 与 STIX 减少低质量指标造成的告警疲劳。"
 examples_zh:
-  - 使用执行 Indicator 生命周期管理处理此任务
-  - 帮我将执行 Indicator 生命周期管理应用到当前项目中
+  - "我们的威胁情报指标越积越多，帮我设计一套 IOC 老化与置信度衰减机制"
+  - "用 MISP 管理这些 IOC 的过期策略，统计命中率和误报情况"
 ---
 # Performing Indicator Lifecycle Management
 

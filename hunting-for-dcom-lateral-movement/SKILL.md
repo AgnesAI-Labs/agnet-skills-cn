@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for dcom lateral movement for this task
   - Help me apply hunting for dcom lateral movement to my current project
-name_zh: "排查 DCOM 横向移动"
-description_zh: >-
-  排查 DCOM 横向移动：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DCOM 横向移动狩猎"
+description_zh: "通过 Sysmon 事件 ID 1/3 关联、WMI 事件分析和 135 端口 RPC 端点映射流量，检测利用 MMC20.Application、ShellBrowserWindow、ShellWindows COM 对象实施 DCOM 横向移动（MITRE T1021.003），适用于排查可疑的 mmc.exe、dllhost.exe 子进程。"
 examples_zh:
-  - 使用排查 DCOM 横向移动处理此任务
-  - 帮我将排查 DCOM 横向移动应用到当前项目中
+  - "检查 Sysmon 日志里 mmc.exe 和 dllhost.exe 有没有拉起可疑子进程，判断是否被用于 DCOM 横向移动"
+  - "审计域内主机的 DCOM 暴露面，重点看 MMC20.Application 和 ShellWindows 的调用痕迹"
 ---
 
 # Hunting for DCOM Lateral Movement

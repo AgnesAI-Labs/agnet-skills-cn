@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing external network penetration test for this task
   - Help me apply performing external network penetration test to my current project
-name_zh: "执行 External 网络渗透测试"
-description_zh: >-
-  执行 External 网络渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "外部网络渗透测试"
+description_zh: "按 PTES 方法论对互联网暴露资产（防火墙、Web 服务器、邮件服务器、DNS、VPN 网关和云端点）开展侦察、扫描、利用和报告编写，全面识别外部可被利用的漏洞。"
 examples_zh:
-  - 使用执行 External 网络渗透测试处理此任务
-  - 帮我将执行 External 网络渗透测试应用到当前项目中
+  - "帮我们按 PTES 流程做一轮外部网络渗透测试，目标是公网暴露的资产"
+  - "对这几个公网域名和 VPN 入口做侦察扫描，并整理成渗透测试报告"
 ---
 
 # Performing External Network Penetration Test

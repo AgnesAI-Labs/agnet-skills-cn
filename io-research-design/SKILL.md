@@ -15,12 +15,11 @@ tags:
 examples:
   - Use io research design for this task
   - Help me apply io research design to my current project
-name_zh: "IO 研究设计"
-description_zh: >-
-  IO 研究设计：面向International Organization的学术投稿与评审技能，围绕IO 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织研究设计"
+description_zh: "为 International Organization 的国际层面问题辩护研究设计：针对二元、面板或网络数据做因果识别，国际案例选择与过程追踪，外交政策态度的调查或联合实验，形式与实证的衔接，并按各自 IR 传统标准接受核验。"
 examples_zh:
-  - 使用IO 研究设计处理此任务
-  - 帮我将IO 研究设计应用到当前项目中
+  - "审稿人质疑我的国际关系因果识别和案例选择，帮我补强研究设计"
+  - "我准备做一个外交政策态度的联合实验，按 IO 的要求预分析计划该怎么写？"
 ---
 
 # Research Design (io-research-design)

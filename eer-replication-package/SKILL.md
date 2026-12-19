@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eer replication package for this task
   - Help me apply eer replication package to my current project
-name_zh: "EER 复现包"
-description_zh: >-
-  EER 复现包：面向European Economic Review的学术投稿与评审技能，围绕EER 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济评论复现包"
+description_zh: "按 Elsevier 强制复现政策为 European Economic Review 稿件整理数据与代码存档：编写 README、整理变量文档和种子，并选择 Mendeley Data、Zenodo 等仓库链接到文章；不运行分析也不写论文。"
 examples_zh:
-  - 使用EER 复现包处理此任务
-  - 帮我将EER 复现包应用到当前项目中
+  - "帮我按 EER 的强制复现政策整理数据和代码包，并写一份 README"
+  - "European Economic Review 录用后要求存缴复现材料，帮我打包并选好仓库"
 ---
 
 # Replication Package (eer-replication-package)

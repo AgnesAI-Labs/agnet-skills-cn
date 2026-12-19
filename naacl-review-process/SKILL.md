@@ -16,11 +16,10 @@ examples:
   - Use naacl review process for this task
   - Help me apply naacl review process to my current project
 name_zh: "NAACL 审稿流程"
-description_zh: >-
-  NAACL 审稿流程：面向NAACL的学术投稿与评审技能，围绕NAACL 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "讲清 NAACL 的录用决定如何产生：ARR 承担审稿和元审稿，NAACL 项目委员会在承诺阶段把论文分入主会、Findings 或拒稿；说明各阶段作者能发力的位置，以及跳过年份的会议日历对委员会的影响。"
 examples_zh:
-  - 使用NAACL 审稿流程处理此任务
-  - 帮我将NAACL 审稿流程应用到当前项目中
+  - "NAACL 是怎么从 ARR 评审走到承诺录用的？我在哪一步还能争取？"
+  - "被 NAACL 的 ARR 给了负面评分，承诺阶段还有机会进 Findings 吗？"
 ---
 
 # NAACL Review Process

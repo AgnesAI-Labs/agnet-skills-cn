@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aej macroeconomics for this task
   - Help me apply aej macroeconomics to my current project
-name_zh: "AEJ 宏观经济学"
-description_zh: >-
-  AEJ 宏观经济学：面向英文社会科学期刊的学术投稿与评审技能，围绕AEJ 宏观经济学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 宏观经济学期刊匹配"
+description_zh: "判断宏观经济学稿件是否适合 American Economic Journal: Macroeconomics：涵盖宏观、货币、增长与商业周期研究，兼收 DSGE、HANK 等定量结构模型和实证宏观，要求模型纪律或实证识别达到一流水准。"
 examples_zh:
-  - 使用AEJ 宏观经济学处理此任务
-  - 帮我将AEJ 宏观经济学应用到当前项目中
+  - "我的货币政策 DSGE 论文投 AEJ Macro 匹配度如何？"
+  - "AEJ Macro 和 JME 的定位有什么区别，这篇稿子该投哪边？"
 ---
 
 # American Economic Journal: Macroeconomics (aej-macroeconomics)

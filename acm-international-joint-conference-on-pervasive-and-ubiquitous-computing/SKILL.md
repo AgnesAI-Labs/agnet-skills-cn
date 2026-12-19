@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm international joint conference on pervasive and ubiquitous computing for this task
   - Help me apply acm international joint conference on pervasive and ubiquitous computing to my current project
-name_zh: "ACM 国际 JOINT 会议普适普适计算"
-description_zh: >-
-  ACM 国际 JOINT 会议普适普适计算：面向计算机科学会议的学术投稿与评审技能，围绕ACM 国际 JOINT 会议普适普适计算提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UbiComp 泛在与普适计算会议匹配"
+description_zh: "泛在计算、感知、移动与可穿戴系统、情境感知和真实部署方向的论文是否适合 ACM UbiComp？技能要求部署级感知证据或现场交互数据，并覆盖贡献定位、投稿周期核查、审稿回复与桌拒风险。"
 examples_zh:
-  - 使用ACM 国际 JOINT 会议普适普适计算处理此任务
-  - 帮我将ACM 国际 JOINT 会议普适普适计算应用到当前项目中
+  - "我这篇可穿戴压力监测系统的真实部署研究适合投 UbiComp 吗？"
+  - "帮我按 UbiComp 的要求检查这篇情境感知论文的现场数据和评估"
 ---
 
 # ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)

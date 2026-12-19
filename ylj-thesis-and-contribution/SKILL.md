@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ylj thesis and contribution for this task
   - Help me apply ylj thesis and contribution to my current project
-name_zh: "YLJ 论点与贡献"
-description_zh: >-
-  YLJ 论点与贡献：面向YALE LAW Journal的学术投稿与评审技能，围绕YLJ 论点与贡献提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "耶鲁法律杂志论点凝练"
+description_zh: "帮《耶鲁法律杂志》稿件打磨出一个普通法律读者能用一句话复述的可证伪中心论点，并明确贡献属于描述、学说、理论还是规范层面，避免把选题或综述当成论点。"
 examples_zh:
-  - 使用YLJ 论点与贡献处理此任务
-  - 帮我将YLJ 论点与贡献应用到当前项目中
+  - "我的耶鲁法律杂志稿子只有主题没有一句话论点，帮我凝练出可证伪的中心主张"
+  - "帮我判断这篇文章的贡献属于学说层面还是规范层面，以及该怎么在引言里说清"
 ---
 
 # Thesis & Contribution (ylj-thesis-and-contribution)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpe theory model for this task
   - Help me apply jpe theory model to my current project
-name_zh: "JPE 理论模型"
-description_zh: >-
-  JPE 理论模型：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治经济学杂志理论模型"
+description_zh: "构建或打磨《政治经济学杂志》（JPE）稿件的显式经济模型与机制：无论是理论论文的模型设定，还是给简约式实证结果补上提供经济含义的框架，都会检验假设、比较静态与机制是否站得住。只管理论框架，不做估计。"
 examples_zh:
-  - 使用JPE 理论模型处理此任务
-  - 帮我将JPE 理论模型应用到当前项目中
+  - "我的 JPE 稿子只有回归结果，帮我补一个能解释机制的价格理论模型"
+  - "审稿人问我的实证结果背后是什么经济力量，帮我整理模型里的比较静态"
 ---
 
 # Theory & Mechanism Model (jpe-theory-model)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use usenixsec submission for this task
   - Help me apply usenixsec submission to my current project
-name_zh: "Usenixsec 投稿"
-description_zh: >-
-  Usenixsec 投稿：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 投稿检查"
+description_zh: "USENIX Security 投稿前的最终核对：每轮独立的 HotCRP 站点、比论文截稿早一周的注册截止、13 页正文加强制 Open Science 附录与强烈建议的伦理附录、双盲清理，以及上传质量差会带来的提前拒稿风险。"
 examples_zh:
-  - 使用Usenixsec 投稿处理此任务
-  - 帮我将Usenixsec 投稿应用到当前项目中
+  - "USENIX Security 截稿前帮我核对注册截止时间、13 页正文和 Open Science 附录"
+  - "投稿前要做哪些双盲清理，哪些地方容易泄露身份？"
 ---
 
 # USENIX Security Submission

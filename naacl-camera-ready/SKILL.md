@@ -15,12 +15,11 @@ tags:
 examples:
   - Use naacl camera ready for this task
   - Help me apply naacl camera ready to my current project
-name_zh: "NAACL 终稿准备"
-description_zh: >-
-  NAACL 终稿准备：面向NAACL的学术投稿与评审技能，围绕NAACL 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NAACL 最终版准备"
+description_zh: "把录用到 NAACL 主会或 Findings 的论文转成 ACL Anthology 最终版：合并作者答复里承诺的修改、恢复身份与社区致谢、用足额外页数、修正 Anthology 元数据，并安排美洲主办城市的报告事项。"
 examples_zh:
-  - 使用NAACL 终稿准备处理此任务
-  - 帮我将NAACL 终稿准备应用到当前项目中
+  - "论文被 NAACL 录用了，帮我把作者答复里承诺的修改合并进最终版"
+  - "按 NAACL 2027 的 camera-ready 要求检查页数、匿名信息和 Anthology 元数据"
 ---
 
 # NAACL Camera Ready

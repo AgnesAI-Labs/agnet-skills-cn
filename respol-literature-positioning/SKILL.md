@@ -15,12 +15,11 @@ tags:
 examples:
   - Use respol literature positioning for this task
   - Help me apply respol literature positioning to my current project
-name_zh: "Respol 文献定位"
-description_zh: >-
-  Respol 文献定位：面向Research Policy的学术投稿与评审技能，围绕Respol 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策文献定位"
+description_zh: "帮 Research Policy（RP）稿件在创新研究文献中站稳位置：扎根 RP 与 SPRU 传统（Freeman、Nelson & Winter、Pavitt、Dosi、Cohen & Levinthal、Lundvall、Malerba 等），说明真正的知识缺口而非增量重复。适合被指“增量贡献”或“引文几乎全是经济学、管理学”时使用。"
 examples_zh:
-  - 使用Respol 文献定位处理此任务
-  - 帮我将Respol 文献定位应用到当前项目中
+  - "审稿人说我的贡献太增量，帮我把 Research Policy 稿子放进 SPRU 创新研究传统重新定位"
+  - "我的参考文献几乎全是经济学和管理学刊，怎么补上创新研究脉络？"
 ---
 
 # Literature Positioning (respol-literature-positioning)

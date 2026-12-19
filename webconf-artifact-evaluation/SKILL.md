@@ -15,12 +15,11 @@ tags:
 examples:
   - Use webconf artifact evaluation for this task
   - Help me apply webconf artifact evaluation to my current project
-name_zh: "Webconf 制品评估"
-description_zh: >-
-  Webconf 制品评估：面向THE WEB Conference的学术投稿与评审技能，围绕Webconf 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WWW 会议产物评估"
+description_zh: "围绕 WWW 会议 Artifacts Available 徽章说明轻量核验门槛，覆盖归档仓库选择、Web 数据许可与下架风险、审稿期匿名产物以及徽章到底认证什么，帮你在审稿与最终版阶段打包数据集、模型或代码。"
 examples_zh:
-  - 使用Webconf 制品评估处理此任务
-  - 帮我将Webconf 制品评估应用到当前项目中
+  - "我要给 WWW 论文申请 Artifacts Available 徽章，该选哪个归档仓库、README 至少要写什么"
+  - "Web 数据涉及平台许可，帮我规划审稿期匿名化的产物打包和 camera-ready 时的公开方式"
 ---
 
 # Web Conference Artifact Evaluation

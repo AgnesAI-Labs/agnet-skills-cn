@@ -15,11 +15,10 @@ examples:
   - Use edbt supplementary for this task
   - Help me apply edbt supplementary to my current project
 name_zh: "EDBT 补充材料"
-description_zh: >-
-  EDBT 补充材料：面向EDBT的学术投稿与评审技能，围绕EDBT 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "划分 EDBT 论文正文与 artifact、附录的边界：各稿件形态的页数预算（参考文献不计）、决定成败的证据必须留在评审页面内，并说明数据库系统论文如何把正文与可复现包拆开。"
 examples_zh:
-  - 使用EDBT 补充材料处理此任务
-  - 帮我将EDBT 补充材料应用到当前项目中
+  - "这个 EDBT 论文的详细实验表该放正文还是 artifact，帮我按页数预算划一下界限"
+  - "EDBT 审稿人只按正文页数判断，帮我检查结论依赖的证据是不是都在正文里"
 ---
 
 # EDBT Supplementary

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conbio literature positioning for this task
   - Help me apply conbio literature positioning to my current project
-name_zh: "Conbio 文献定位"
-description_zh: >-
-  Conbio 文献定位：面向Conservation Biology的学术投稿与评审技能，围绕Conbio 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "保护生物学文献定位"
+description_zh: "把《Conservation Biology》稿件放进保护科学文献中定位，面向涵盖生态学、社会科学与实践的读者讲清研究空白和贡献，适合写引言与贡献段落，以及回应漏引关键文献或未连接更广保护科学的审稿意见。"
 examples_zh:
-  - 使用Conbio 文献定位处理此任务
-  - 帮我将Conbio 文献定位应用到当前项目中
+  - "审稿人说我没接到更广的保护科学文献，帮我重写引言定位"
+  - "帮我把这篇关于某类群的论文定位成对保护科学有普遍贡献的研究"
 ---
 
 # Literature Positioning (conbio-literature-positioning)

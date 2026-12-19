@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jams workflow for this task
   - Help me apply jams workflow to my current project
-name_zh: "JAMS 工作流程"
-description_zh: >-
-  JAMS 工作流程：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》项目流程"
+description_zh: "作为《营销科学学会会刊》（JAMS）稿件的分流技能，判断当前阶段该调用哪个 jams 专项技能，并安排从研究问题到审稿回复的推进顺序。"
 examples_zh:
-  - 使用JAMS 工作流程处理此任务
-  - 帮我将JAMS 工作流程应用到当前项目中
+  - "我在写 JAMS 稿件，帮我按当前阶段列出该用哪个 jams 子技能"
+  - "帮我把 JAMS 论文从选题、理论构建到投稿和回复的流程排一下"
 ---
 
 # JAMS Workflow Router (jams-workflow)

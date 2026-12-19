@@ -14,12 +14,11 @@ tags:
 examples:
   - Use apsr writing style for this task
   - Help me apply apsr writing style to my current project
-name_zh: "APSR 写作风格"
-description_zh: >-
-  APSR 写作风格：面向American Political Science Review的学术投稿与评审技能，围绕APSR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学评论写作规范"
+description_zh: "让《美国政治学评论》稿件面向全学科读者：遵循 APSA 风格手册、减少子领域术语，并满足字数上限（常规论文 11000 词以内、研究笔记 7000 词、摘要不超过 150 词），帮助压缩篇幅而不损失论证。"
 examples_zh:
-  - 使用APSR 写作风格处理此任务
-  - 帮我将APSR 写作风格应用到当前项目中
+  - "APSR 稿子超过 11000 词了，帮我删减并保持论证完整"
+  - "按 APSR 要求把摘要压到 150 词以内，并检查引用格式是否符合 APSA 手册"
 ---
 
 # Writing Style (apsr-writing-style)

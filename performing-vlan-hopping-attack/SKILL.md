@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing vlan hopping attack for this task
   - Help me apply performing vlan hopping attack to my current project
-name_zh: "执行 VLAN Hopping 攻击"
-description_zh: >-
-  执行 VLAN Hopping 攻击：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "VLAN 跳跃攻击模拟"
+description_zh: "在授权实验环境中利用交换机欺骗和 802.1Q 双重标签实施 VLAN 跳跃，检验 VLAN 分段是否有效、trunk 端口是否加固、DTP 是否已在接入端口禁用，验证二层隔离绕过风险。"
 examples_zh:
-  - 使用执行 VLAN Hopping 攻击处理此任务
-  - 帮我将执行 VLAN Hopping 攻击应用到当前项目中
+  - "在测试交换机上模拟一下 VLAN 跳跃，看看能不能从办公 VLAN 跳到服务器 VLAN"
+  - "帮我验证接入端口是不是都关了 DTP，并测试 802.1Q 双标签攻击是否可行"
 ---
 # Performing VLAN Hopping Attack
 

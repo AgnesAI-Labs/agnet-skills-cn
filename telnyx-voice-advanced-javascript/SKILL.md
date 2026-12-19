@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice advanced javascript for this task
   - Help me apply telnyx voice advanced javascript to my current project
-name_zh: "Telnyx 语音高级 JavaScript"
-description_zh: >-
-  Telnyx 语音高级 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 高级语音控制（JavaScript）"
+description_zh: "JavaScript 集成 Telnyx 高级语音功能，可向通话发送 DTMF、开启 SIPREC 录音、调节噪声抑制、维护客户端状态并使用主管控制接口。"
 examples_zh:
-  - 使用Telnyx 语音高级 JavaScript处理此任务
-  - 帮我将Telnyx 语音高级 JavaScript应用到当前项目中
+  - "用 JavaScript 给通话发 DTMF 按键并开启 SIPREC 录音"
+  - "Node.js 里怎么设置噪声抑制和查询客户端状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

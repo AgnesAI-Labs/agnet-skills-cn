@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hri supplementary for this task
   - Help me apply hri supplementary to my current project
-name_zh: "HRI 补充材料"
-description_zh: >-
-  HRI 补充材料：面向HRI的学术投稿与评审技能，围绕HRI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 补充材料"
+description_zh: "规划 ACM/IEEE HRI 全论文的补充材料：以展示具身交互的视频图为首要，再配实验工具、扩展结果和附录，区分审稿人判断交互所必需的内容与应放在 8 页正文之外的内容，全部按双盲要求匿名。"
 examples_zh:
-  - 使用HRI 补充材料处理此任务
-  - 帮我将HRI 补充材料应用到当前项目中
+  - "HRI 投稿要准备补充视频，帮我规划视频内容和哪些材料放正文、哪些放附录"
+  - "我的 HRI 论文 8 页放不下实验工具和扩展结果，帮我设计补充材料结构并检查匿名"
 ---
 
 # HRI Supplementary Materials

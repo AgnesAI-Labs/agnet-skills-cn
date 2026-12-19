@@ -17,12 +17,11 @@ tags:
 examples:
   - Use detecting broken object property level authorization for this task
   - Help me apply detecting broken object property level authorization to my current project
-name_zh: "检测失效 Object Property 级别授权"
-description_zh: >-
-  检测失效 Object Property 级别授权：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 对象属性级授权漏洞检测"
+description_zh: "围绕 OWASP API3:2023 BOPLA 检测和测试接口的过量数据暴露与批量赋值问题，检查响应里泄露的敏感字段和请求体中可被注入写入的属性，补充对象级检查覆盖不到的授权缺口。"
 examples_zh:
-  - 使用检测失效 Object Property 级别授权处理此任务
-  - 帮我将检测失效 Object Property 级别授权应用到当前项目中
+  - "检查这个 API 的响应是不是返回了不该暴露的用户敏感字段"
+  - "测试修改用户接口是否存在批量赋值可以篡改角色字段"
 ---
 
 # Detecting Broken Object Property Level Authorization

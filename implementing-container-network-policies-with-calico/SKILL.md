@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing container network policies with calico for this task
   - Help me apply implementing container network policies with calico to my current project
-name_zh: "实施容器网络政策 Calico"
-description_zh: >-
-  实施容器网络政策 Calico：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Calico 扩展网络策略"
+description_zh: "使用 calicoctl 编写和审计 Calico 自有策略资源 GlobalNetworkPolicy、HostEndpoint、NetworkSet、策略分层（tier）和基于域名的 DNS 出口规则，适合策略需跨命名空间或保护宿主机本身、或用域名表达出口限制的场景。"
 examples_zh:
-  - 使用实施容器网络政策 Calico处理此任务
-  - 帮我将实施容器网络政策 Calico应用到当前项目中
+  - "写一条 Calico GlobalNetworkPolicy，禁止所有命名空间访问外网，只放行内部域名"
+  - "用 calicoctl 审计现有的 HostEndpoint 和策略分层，看哪些规则顺序写反了"
 ---
 # Implementing Container Network Policies with Calico
 

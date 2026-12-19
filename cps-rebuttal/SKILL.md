@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cps rebuttal for this task
   - Help me apply cps rebuttal to my current project
-name_zh: "CPS 审稿回复"
-description_zh: >-
-  CPS 审稿回复：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究审稿回复"
+description_zh: "针对 Comparative Political Studies 的 revise-and-resubmit 写给多位匿名审稿人和编辑的回复信，逐条回应、标明修订位置，并围绕比较杠杆、竞争解释、跨案例测量和推断展开。"
 examples_zh:
-  - 使用CPS 审稿回复处理此任务
-  - 帮我将CPS 审稿回复应用到当前项目中
+  - "收到 CPS 的 R&R，帮我写给审稿人和编辑的逐条回复信"
+  - "帮我规划 CPS 修改，并确保回复信能让编辑核对每处改动"
 ---
 
 # Rebuttal & R&R Response (cps-rebuttal)

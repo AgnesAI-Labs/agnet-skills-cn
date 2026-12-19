@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arpsych literature synthesis for this task
   - Help me apply arpsych literature synthesis to my current project
-name_zh: "Arpsych 文献 Synthesis"
-description_zh: >-
-  Arpsych 文献 Synthesis：面向Annual Review of Psychology的学术投稿与评审技能，围绕Arpsych 文献 Synthesis提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学年度评论文献综述"
+description_zh: "为《心理学年度评论》综述系统地搜集、阅读和整理文献，使覆盖既全面又跟到前沿：建立可记录的系统检索、避免只覆盖一个范式或一个实验室，并为可能的元分析保留可追溯的检索过程。"
 examples_zh:
-  - 使用Arpsych 文献 Synthesis处理此任务
-  - 帮我将Arpsych 文献 Synthesis应用到当前项目中
+  - "心理学年度评论的综述要开始读文献了，帮我设计一套可记录的系统检索方案"
+  - "帮我检查我的心理学综述笔记是不是漏掉了其他范式或实验室的重要工作"
 ---
 
 # Literature Synthesis — Reading the Whole Field (arpsych-literature-synthesis)

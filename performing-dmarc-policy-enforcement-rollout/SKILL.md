@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing dmarc policy enforcement rollout for this task
   - Help me apply performing dmarc policy enforcement rollout to my current project
-name_zh: "执行 DMARC 政策 Enforcement Rollout"
-description_zh: >-
-  执行 DMARC 政策 Enforcement Rollout：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DMARC 策略分阶段部署"
+description_zh: "盘点邮件发送源、配置 SPF 与 DKIM 对齐，推动 DNS 策略从 p=none 监控逐步过渡到 p=quarantine 隔离直至 p=reject 拒绝，确保合法发件源完成认证后再拦截伪造邮件。"
 examples_zh:
-  - 使用执行 DMARC 政策 Enforcement Rollout处理此任务
-  - 帮我将执行 DMARC 政策 Enforcement Rollout应用到当前项目中
+  - "帮我们规划从 p=none 到 p=reject 的 DMARC 分阶段上线方案"
+  - "Google 和 Yahoo 的批量发件人要求怎么过？帮我盘点发信源并推进 DMARC 强制策略"
 ---
 # Performing DMARC Policy Enforcement Rollout
 

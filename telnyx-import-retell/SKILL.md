@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx import retell for this task
   - Help me apply telnyx import retell to my current project
-name_zh: "Telnyx 导入 Retell"
-description_zh: >-
-  Telnyx 导入 Retell：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 导入 Retell 智能体"
+description_zh: "将 Retell AI 智能体导入 Telnyx，单提示词和多提示词配置都支持，保留指令、语音设置、工具与通话分析，提供多种 SDK 语言的导入步骤。"
 examples_zh:
-  - 使用Telnyx 导入 Retell处理此任务
-  - 帮我将Telnyx 导入 Retell应用到当前项目中
+  - "把 Retell 上的单提示词智能体迁移到 Telnyx"
+  - "用 Telnyx API 导入我的 Retell 多提示词配置并验证"
 ---
 
 # Import Retell Agents into Telnyx

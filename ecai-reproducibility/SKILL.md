@@ -15,11 +15,10 @@ examples:
   - Use ecai reproducibility for this task
   - Help me apply ecai reproducibility to my current project
 name_zh: "ECAI 可复现性"
-description_zh: >-
-  ECAI 可复现性：面向ECAI的学术投稿与评审技能，围绕ECAI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "构建 ECAI 论文的可复现性材料：理论/KR 工作给出完整证明附录，实证或机器学习工作提供带随机种子和缓存的代码包，固定数据集与模型来源，并用匿名补充材料在 7 页正文和双盲审稿约束下说清可信度。"
 examples_zh:
-  - 使用ECAI 可复现性处理此任务
-  - 帮我将ECAI 可复现性应用到当前项目中
+  - "帮我把这篇 ECAI 机器学习论文的代码整理成带随机种子、匿名且可复现的补充材料"
+  - "ECAI 的审稿人会怎么判断我的证明和结果是否可信？帮我准备对应的复现材料"
 ---
 
 # ECAI Reproducibility

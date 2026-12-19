@@ -16,11 +16,10 @@ examples:
   - Use cvpr review process for this task
   - Help me apply cvpr review process to my current project
 name_zh: "CVPR 审稿流程"
-description_zh: >-
-  CVPR 审稿流程：面向CVPR的学术投稿与评审技能，围绕CVPR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解读 16,000 投稿量级下 CVPR 的评审机制：OpenReview 流程与时间线、审稿人履职要求和桌拒、会议认可的 LLM 工具与外部 LLM 禁令、领域主席与讨论动态、口头/亮点/海报决定层级，以及约 25% 录取率下的预期校准。"
 examples_zh:
-  - 使用CVPR 审稿流程处理此任务
-  - 帮我将CVPR 审稿流程应用到当前项目中
+  - "CVPR 投稿后到出结果的流程是怎样的，作者在讨论阶段有什么杠杆？"
+  - "CVPR 审稿人可以用 LLM 吗？帮我理解审稿规则和 desk reject 风险"
 ---
 
 # CVPR Review Process

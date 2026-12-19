@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icml submission for this task
   - Help me apply icml submission to my current project
-name_zh: "ICML 投稿"
-description_zh: >-
-  ICML 投稿：面向ICML的学术投稿与评审技能，围绕ICML 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICML 投稿检查"
+description_zh: "ICML 主赛道投稿的最终审查覆盖 OpenReview、LaTeX 格式、8 页正文、匿名、补充材料、影响声明、一稿多投、同期 ICML 投稿、互惠审稿和大模型与提示注入政策合规。"
 examples_zh:
-  - 使用ICML 投稿处理此任务
-  - 帮我将ICML 投稿应用到当前项目中
+  - "帮我检查 ICML 主赛道投稿的 8 页正文、影响声明和匿名是否符合要求"
+  - "ICML 投稿前我要核对互惠审稿、同期投稿声明和 LLM 政策，帮我列清单"
 ---
 
 # ICML Submission

@@ -13,12 +13,11 @@ tags:
 examples:
   - Use cell writing for this task
   - Help me apply cell writing to my current project
-name_zh: "细胞编写"
-description_zh: >-
-  细胞编写：面向CELL的学术投稿与评审技能，围绕细胞编写提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞》正文写作"
+description_zh: "搭建 Cell Article 的正文结构并控制篇幅：Summary、Introduction、Results、Discussion、STAR Methods、图注和参考文献，把握正文与图表预算，用 Results 小标题驱动单一主线。"
 examples_zh:
-  - 使用细胞编写处理此任务
-  - 帮我将细胞编写应用到当前项目中
+  - "帮我按 Cell Article 的结构重排正文并控制主文和图的总量"
+  - "我的 Results 小标题太零散，怎么用它们串起 Cell 要求的主线？"
 ---
 
 # Main-Text Writing & Structure (cell-writing)

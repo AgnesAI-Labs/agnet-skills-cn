@@ -14,12 +14,11 @@ tags:
 examples:
   - Use european urology for this task
   - Help me apply european urology to my current project
-name_zh: "欧洲 Urology"
-description_zh: >-
-  欧洲 Urology：面向临床医学期刊的学术投稿与评审技能，围绕欧洲 Urology提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲泌尿外科杂志期刊匹配"
+description_zh: "判断泌尿外科临床或手术研究是否适合投 EAU 旗舰期刊 European Urology，重点核对高影响力临床与手术结局证据、报告规范与注册要求、EAU/Elsevier 体例及初筛拒稿风险。"
 examples_zh:
-  - 使用欧洲 Urology处理此任务
-  - 帮我将欧洲 Urology应用到当前项目中
+  - "这篇前列腺癌手术回顾性研究能投 European Urology 吗？"
+  - "European Urology 对手术并发症报告和注册有什么硬性要求？"
 ---
 
 # European Urology (european-urology)

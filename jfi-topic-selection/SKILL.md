@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfi topic selection for this task
   - Help me apply jfi topic selection to my current project
-name_zh: "JFI 选题定位"
-description_zh: >-
-  JFI 选题定位：面向Journal of Financial Intermediation的学术投稿与评审技能，围绕JFI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFI 金融中介杂志选题定位"
+description_zh: "判断《金融中介杂志》（JFI）稿件是否真正围绕银行与金融中介：中介机制是不是处于核心、与 Journal of Banking and Finance 的定位有何差异，以及应以理论还是实证为主线。"
 examples_zh:
-  - 使用JFI 选题定位处理此任务
-  - 帮我将JFI 选题定位应用到当前项目中
+  - "这篇稿子里的银行机制是不是第一位的，投 JFI 合适还是 JBF 更合适？"
+  - "题目在理论和实证之间摇摆，帮我决定 JFI 的主线怎么搭"
 ---
 
 # Topic Selection (jfi-topic-selection)

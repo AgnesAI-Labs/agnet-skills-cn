@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting container escape attempts for this task
   - Help me apply detecting container escape attempts to my current project
-name_zh: "检测容器逃逸尝试"
-description_zh: >-
-  检测容器逃逸尝试：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "容器逃逸尝试检测"
+description_zh: "不绑定特定工具，梳理容器逃逸的关键信号，包括命名空间操纵、能力滥用、内核漏洞利用、敏感宿主机挂载和异常系统调用，适用于决定要监控哪些逃逸行为、调查 Docker/Kubernetes 逃逸嫌疑或比较不同运行时传感器的覆盖。"
 examples_zh:
-  - 使用检测容器逃逸尝试处理此任务
-  - 帮我将检测容器逃逸尝试应用到当前项目中
+  - "排查这条容器内出现 CAP_SYS_ADMIN 操作的告警是否是逃逸尝试"
+  - "列出容器逃逸应该重点监控的行为信号，对比我们用 Falco 和 auditd 的覆盖"
 ---
 # Detecting Container Escape Attempts
 

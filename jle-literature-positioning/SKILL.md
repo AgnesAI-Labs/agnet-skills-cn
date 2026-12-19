@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jle literature positioning for this task
   - Help me apply jle literature positioning to my current project
-name_zh: "JLE 文献定位"
-description_zh: >-
-  JLE 文献定位：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志文献定位"
+description_zh: "把 JLE 稿件的边际贡献精确对标法经济学既有文献，说清新增的是答案、法律变异来源、制度或辖区、机制，还是法律对象的测量。"
 examples_zh:
-  - 使用JLE 文献定位处理此任务
-  - 帮我将JLE 文献定位应用到当前项目中
+  - "审稿人问相比最近的科斯传统论文我们新在哪，帮我重写 JLE 贡献定位"
+  - "帮我改掉引言里只把 Coase、Becker 当背景的写法，写清边际贡献"
 ---
 
 # Literature Positioning (jle-literature-positioning)

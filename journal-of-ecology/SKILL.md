@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of ecology for this task
   - Help me apply journal of ecology to my current project
-name_zh: "期刊生态"
-description_zh: >-
-  期刊生态：面向英文学术期刊的学术投稿与评审技能，围绕期刊生态提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《生态学杂志》期刊匹配"
+description_zh: "《生态学杂志》（Journal of Ecology，英国生态学会与 Wiley 合办）以植物生态为主但也收跨种群、群落和生态系统的广义生态研究，特点是给足篇幅深入展开问题，要求充分重复、严谨设计和对单一地点之外有意义的概念性结论；该技能评估生态学稿件是否契合本刊的深度优先口味。"
 examples_zh:
-  - 使用期刊生态处理此任务
-  - 帮我将期刊生态应用到当前项目中
+  - "我的植物群落生态论文适合投 Journal of Ecology 还是应用生态刊？帮我评估"
+  - "帮我把这篇生态系统研究按《生态学杂志》的充分重复和概念贡献要求重新设计"
 ---
 
 # Journal of Ecology (journal-of-ecology)

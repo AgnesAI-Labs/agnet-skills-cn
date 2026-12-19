@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iccv workflow for this task
   - Help me apply iccv workflow to my current project
-name_zh: "ICCV 工作流程"
-description_zh: >-
-  ICCV 工作流程：面向ICCV的学术投稿与评审技能，围绕ICCV 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICCV 项目流程"
+description_zh: "管理横跨奇数年 ICCV 周期的项目进度：秋季在 CVPR 与 ICCV 之间做路线分叉，三月初注册与单次投稿截止、五月审稿回复周、六月底出结果、十月国际会议含签证规划，以及赶不上时的 ECCV/CVPR 备选梯队。"
 examples_zh:
-  - 使用ICCV 工作流程处理此任务
-  - 帮我将ICCV 工作流程应用到当前项目中
+  - "帮我把 ICCV 从前一年秋天到十月的会议全程排一个项目时间表"
+  - "如果 ICCV 没中，接下来 ECCV 和 CVPR 的时间线怎么衔接"
 ---
 
 # ICCV Workflow

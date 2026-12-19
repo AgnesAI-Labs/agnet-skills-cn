@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of management for this task
   - Help me apply journal of management to my current project
-name_zh: "管理学期刊"
-description_zh: >-
-  管理学期刊：面向中文社会科学期刊的学术投稿与评审技能，围绕管理学期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学刊期刊匹配"
+description_zh: "判断经济与管理交叉稿件是否适合《管理学刊》，该刊由新乡学院等主办、属 CSSCI 与北大核心，偏经济学和制度视角下的管理与发展问题，提醒勿与《管理学报》《中国管理科学》混淆，并给出双盲审稿周期和投稿前核对。"
 examples_zh:
-  - 使用管理学期刊处理此任务
-  - 帮我将管理学期刊应用到当前项目中
+  - "这篇制度经济学视角的管理稿适合投《管理学刊》吗？"
+  - "投稿前确认《管理学刊》和《管理学报》《中国管理科学》的区别"
 ---
 
 # 《管理学刊》投稿（journal-of-management）

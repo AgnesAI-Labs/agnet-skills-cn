@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wp rebuttal for this task
   - Help me apply wp rebuttal to my current project
-name_zh: "WP 审稿回复"
-description_zh: >-
-  WP 审稿回复：面向World Politics的学术投稿与评审技能，围绕WP 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治审稿回复"
+description_zh: "撰写《世界政治》修改重投阶段的作者回复备忘，在三盲审稿下把约五页单倍行距的回复写得紧凑完整，逐条争取匿名审稿人并让编辑相信修改方向一致。"
 examples_zh:
-  - 使用WP 审稿回复处理此任务
-  - 帮我将WP 审稿回复应用到当前项目中
+  - "收到 World Politics 的 R&R，帮我写五页以内的回复备忘，把三个审稿人的冲突要求理顺"
+  - "审稿人各说各话，帮我判断哪些要求必须照做、哪些要礼貌说明"
 ---
 
 # R&R Rebuttal (wp-rebuttal)

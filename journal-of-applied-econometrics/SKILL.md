@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of applied econometrics for this task
   - Help me apply journal of applied econometrics to my current project
-name_zh: "期刊 Applied 计量经济"
-description_zh: >-
-  期刊 Applied 计量经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊 Applied 计量经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》期刊匹配"
+description_zh: "《应用计量经济学杂志》（JAE）偏好把计量方法用到实质经济问题、数据丰富且可复现的实证工作，并设有数据存档；该技能用来评估稿件是否适合本刊，是方法用得漂亮的应用研究，还是能在真实应用中证明有用的新方法，而非纯计量理论。"
 examples_zh:
-  - 使用期刊 Applied 计量经济处理此任务
-  - 帮我将期刊 Applied 计量经济应用到当前项目中
+  - "我的论文把一种新估计量用到劳动力市场数据上，适合投 Journal of Applied Econometrics 吗"
+  - "帮我把这篇实证计量论文按《应用计量经济学杂志》看重的应用贡献和数据可复现性重写框架"
 ---
 
 # Journal of Applied Econometrics (journal-of-applied-econometrics)

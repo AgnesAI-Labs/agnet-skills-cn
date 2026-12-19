@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing api authentication weaknesses for this task
   - Help me apply testing api authentication weaknesses to my current project
-name_zh: "测试 API 认证 Weaknesses"
-description_zh: >-
-  测试 API 认证 Weaknesses：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 认证弱点测试"
+description_zh: "测试 API 认证机制中的薄弱点：令牌校验缺陷、端点缺少认证、弱密码策略、撞库风险、URL 或日志中的令牌泄露和会话管理问题，覆盖 JWT、API Key 与 OAuth 流程，对应 OWASP API2:2023。"
 examples_zh:
-  - 使用测试 API 认证 Weaknesses处理此任务
-  - 帮我将测试 API 认证 Weaknesses应用到当前项目中
+  - "帮我测试这个 REST API 的认证，看看有没有端点漏了鉴权和 JWT none 算法问题"
+  - "用 Burp 检查 API 的令牌校验、过期和刷新机制有没有漏洞"
 ---
 # Testing API Authentication Weaknesses
 

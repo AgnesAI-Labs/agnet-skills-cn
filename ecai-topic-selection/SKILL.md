@@ -16,11 +16,10 @@ examples:
   - Use ecai topic selection for this task
   - Help me apply ecai topic selection to my current project
 name_zh: "ECAI 选题定位"
-description_zh: >-
-  ECAI 选题定位：面向ECAI的学术投稿与评审技能，围绕ECAI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在动笔前判断项目该投 ECAI 还是 IJCAI、AAAI、AAMAS、KR 或纯机器学习会议，以及应走 ECAI 主会还是同期 PAIS 应用 track，依据贡献形态、模型替换测试、欧洲与通用 AI 适配度和会议日程综合评估。"
 examples_zh:
-  - 使用ECAI 选题定位处理此任务
-  - 帮我将ECAI 选题定位应用到当前项目中
+  - "我的多智能体规划工作属于 ECAI 主会场还是 PAIS 应用 track 更合适？"
+  - "帮我判断这篇强化学习应用论文该投 ECAI、AAAI 还是 AAMAS，并说明理由"
 ---
 
 # ECAI Topic Selection

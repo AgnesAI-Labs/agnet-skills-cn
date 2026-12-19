@@ -15,11 +15,10 @@ examples:
   - Use icdt supplementary for this task
   - Help me apply icdt supplementary to my current project
 name_zh: "ICDT 补充材料"
-description_zh: >-
-  ICDT 补充材料：面向ICDT的学术投稿与评审技能，围绕ICDT 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 ICDT 论文如何在 15 页 lipics-v2021 正文与审稿人酌情阅读的明确标注附录之间分配内容：ICDT 不允许在线或外部附录，所有证明都必须放进单一提交 PDF，正文也必须假定附录未必被阅读。"
 examples_zh:
-  - 使用ICDT 补充材料处理此任务
-  - 帮我将ICDT 补充材料应用到当前项目中
+  - "ICDT 不允许外部附录，我的长证明该怎么在 15 页正文和正文后附录之间分配"
+  - "审稿人可能不读附录，我怎么保证 ICDT 正文本身就能判断定理成立"
 ---
 
 # ICDT Supplementary Material

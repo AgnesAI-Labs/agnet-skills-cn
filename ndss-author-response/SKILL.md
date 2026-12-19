@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ndss author response for this task
   - Help me apply ndss author response to my current project
-name_zh: "NDSS 作者回复"
-description_zh: >-
-  NDSS 作者回复：面向NDSS的学术投稿与评审技能，围绕NDSS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NDSS 审稿回复"
+description_zh: "为 NDSS 第二轮审稿撰写审稿回复并应对交互讨论环节：按误读、小缺口、大缺口和伦理质疑给意见分类，用可指认的证据回应自适应攻击质疑，争取录用或范围清晰的修改决定。"
 examples_zh:
-  - 使用NDSS 作者回复处理此任务
-  - 帮我将NDSS 作者回复应用到当前项目中
+  - "NDSS 进入第二轮 rebuttal 了，审稿人质疑攻击不适用于自适应对手，怎么回？"
+  - "NDSS rebuttal 只有几天，帮我给所有审稿意见分桶并安排回复策略"
 ---
 
 # NDSS Author Response

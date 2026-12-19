@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socc author response for this task
   - Help me apply socc author response to my current project
-name_zh: "SOCC 作者回复"
-description_zh: >-
-  SOCC 作者回复：面向SoCC的学术投稿与评审技能，围绕SOCC 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 作者答复"
+description_zh: "在 SoCC 的单一书面作者答复窗口内起草审稿回复：同时回应来自 SIGOPS 的系统审稿人和 SIGMOD 的数据与测量审稿人，补上他们追问的尾延迟与成本数字，遵守双匿名且注意 SoCC 没有大修轮次可挽回。"
 examples_zh:
-  - 使用SOCC 作者回复处理此任务
-  - 帮我将SOCC 作者回复应用到当前项目中
+  - "SoCC 审稿意见出来了，帮我写 rebuttal 回应系统和测量两类审稿人"
+  - "审稿人要尾延迟和成本数据，SoCC 作者答复里该怎么给才不超规则"
 ---
 
 # SoCC Author Response

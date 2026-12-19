@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing just in time access provisioning for this task
   - Help me apply implementing just in time access provisioning to my current project
-name_zh: "实施 JUST TIME 访问置备"
-description_zh: >-
-  实施 JUST TIME 访问置备：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "JIT 即时访问授权"
+description_zh: "实施即时（JIT）访问授权以消除长期常驻特权，只在需要时授予临时、有期限的权限，涵盖审批工作流、自动到期回收以及 PAM/IGA 平台集成。"
 examples_zh:
-  - 使用实施 JUST TIME 访问置备处理此任务
-  - 帮我将实施 JUST TIME 访问置备应用到当前项目中
+  - "把常驻的数据库管理员权限改成申请后临时 2 小时有效的 JIT 授权"
+  - "设计审批流程和自动回收机制，让运维只能在有工单时获得生产服务器权限"
 ---
 # Implementing Just-In-Time Access Provisioning
 

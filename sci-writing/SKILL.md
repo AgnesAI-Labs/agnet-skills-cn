@@ -13,12 +13,11 @@ tags:
 examples:
   - Use sci writing for this task
   - Help me apply sci writing to my current project
-name_zh: "SCI 编写"
-description_zh: >-
-  SCI 编写：面向Science的学术投稿与评审技能，围绕SCI 编写提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》正文写作"
+description_zh: "选定 Science（AAAS）研究论文格式（标准版或扩展在线版）并管住篇幅与结构：正文字数上限、图表数量、按论证逻辑而非实验顺序组织结果，以及决定什么留在正文、什么放进补充材料。"
 examples_zh:
-  - 使用SCI 编写处理此任务
-  - 帮我将SCI 编写应用到当前项目中
+  - "这篇 Science 稿件正文超字数了，帮我从方法和结果里精简"
+  - "帮我判断该用标准研究论文还是扩展在线格式，并重排结果结构"
 ---
 
 # Main-Text Writing & Format (sci-writing)

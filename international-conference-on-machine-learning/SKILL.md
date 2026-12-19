@@ -16,12 +16,11 @@ tags:
 examples:
   - Use international conference on machine learning for this task
   - Help me apply international conference on machine learning to my current project
-name_zh: "国际会议机器学习"
-description_zh: >-
-  国际会议机器学习：面向计算机科学会议的学术投稿与评审技能，围绕国际会议机器学习提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICML 会议匹配"
+description_zh: "判断核心机器学习方法、理论、应用和负责任部署论文是否适合投 ICML：看重技术严谨性、干净的实验和清晰的局限，并提供当届格式与投稿周期、审稿回复准备和桌拒风险判断。"
 examples_zh:
-  - 使用国际会议机器学习处理此任务
-  - 帮我将国际会议机器学习应用到当前项目中
+  - "我的机器学习理论论文适合投 ICML 吗？"
+  - "帮我按 ICML 的标准检查这篇优化算法工作的实验和局限说明"
 ---
 
 # International Conference on Machine Learning (ICML)

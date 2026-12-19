@@ -15,12 +15,11 @@ tags:
 examples:
   - Use podc camera ready for this task
   - Help me apply podc camera ready to my current project
-name_zh: "PODC 终稿准备"
-description_zh: >-
-  PODC 终稿准备：面向PODC的学术投稿与评审技能，围绕PODC 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODC 最终版准备"
+description_zh: "录取后的 ACM PODC 论文最终版制作：在轻双盲后恢复作者信息，把无页数限制的投稿压缩进 10 页双栏 ACM 会议版式而不丢证明脉络，完成 ACM 版权与 CCS 信息，并把含全部证明的完整版同步发到 arXiv。"
 examples_zh:
-  - 使用PODC 终稿准备处理此任务
-  - 帮我将PODC 终稿准备应用到当前项目中
+  - "PODC 论文录用了，帮我按 10 页双栏会议版式压缩并保留证明主线"
+  - "PODC camera-ready 要填 eRights、CCS，还要发 arXiv 完整版，怎么安排？"
 ---
 
 # PODC Camera-Ready

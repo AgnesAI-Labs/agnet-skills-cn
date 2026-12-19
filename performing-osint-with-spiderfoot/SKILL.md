@@ -14,12 +14,11 @@ tags:
 examples:
   - Use performing osint with spiderfoot for this task
   - Help me apply performing osint with spiderfoot to my current project
-name_zh: "执行 OSINT Spiderfoot"
-description_zh: >-
-  执行 OSINT Spiderfoot：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SpiderFoot 开源情报自动化"
+description_zh: "使用 SpiderFoot 的 REST API 与 CLI（sf.py/spiderfoot-cli）调用 200 多个模块，选择 footprint、investigate、passive 等扫描模式，解析域名、IP、邮箱、泄露凭据和 DNS 记录形成目标情报画像。"
 examples_zh:
-  - 使用执行 OSINT Spiderfoot处理此任务
-  - 帮我将执行 OSINT Spiderfoot应用到当前项目中
+  - "用 SpiderFoot 对这个域名跑一次 footprint 扫描，整理出子域、邮箱和泄露凭据"
+  - "通过 SpiderFoot API 批量创建被动扫描并汇总目标资产画像"
 ---
 
 # Performing OSINT with SpiderFoot

@@ -16,11 +16,10 @@ examples:
   - Use wacv review process for this task
   - Help me apply wacv review process to my current project
 name_zh: "WACV 审稿流程"
-description_zh: >-
-  WACV 审稿流程：面向WACV的学术投稿与评审技能，围绕WACV 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "理解 WACV 的决策流程：两轮制模型、第一轮的 Accept / Revise-and-Resubmit / Reject 推荐、可选的一轮审稿回复、没有反驳的第二轮、领域主席合并意见、双盲保密要求，以及作者影响力在两轮中真正落在何处。"
 examples_zh:
-  - 使用WACV 审稿流程处理此任务
-  - 帮我将WACV 审稿流程应用到当前项目中
+  - "WACV 的 Round 1 和 Round 2 分别是怎么决定的，什么时候作者能影响结果？"
+  - "WACV 第一轮给了 Revise-and-Resubmit，第二轮还有反驳机会吗？"
 ---
 
 # WACV Review Process

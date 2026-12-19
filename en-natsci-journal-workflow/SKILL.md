@@ -16,12 +16,11 @@ tags:
 examples:
   - Use en natsci journal workflow for this task
   - Help me apply en natsci journal workflow to my current project
-name_zh: "EN Natsci 期刊工作流"
-description_zh: >-
-  EN Natsci 期刊工作流：面向英文学术期刊的学术投稿与评审技能，围绕EN Natsci 期刊工作流提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "英文自然科学期刊工作流"
+description_zh: "英文自然科学、临床、物质与形式科学期刊的投稿路由：基于 100 本自然科学期刊路线图，按学科、推进类型、证据形态和读者广度分类，再转入对应单刊技能做契合度判断与重定位。"
 examples_zh:
-  - 使用EN Natsci 期刊工作流处理此任务
-  - 帮我将EN Natsci 期刊工作流应用到当前项目中
+  - "我的材料化学论文该投哪本英文自然科学期刊？帮我按 100 本期刊路线图路由"
+  - "这篇物理理论文章的读者面该按广还是专来定，帮我选候选期刊"
 ---
 
 # English natural-science journal workflow (en-natsci-journal-workflow)

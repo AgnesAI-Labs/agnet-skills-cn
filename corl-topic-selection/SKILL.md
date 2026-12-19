@@ -15,12 +15,11 @@ tags:
 examples:
   - Use corl topic selection for this task
   - Help me apply corl topic selection to my current project
-name_zh: "CORL 选题定位"
-description_zh: >-
-  CORL 选题定位：面向CoRL的学术投稿与评审技能，围绕CORL 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 选题定位"
+description_zh: "判断项目该投 CoRL 还是 ICRA、IROS、RSS、NeurIPS、ICLR、ICML 或期刊：看学习成分是否为核心贡献、有多少具身证据、哪类审稿社区适合评判。"
 examples_zh:
-  - 使用CORL 选题定位处理此任务
-  - 帮我将CORL 选题定位应用到当前项目中
+  - "我的学习型机器人论文该投 CoRL 还是 RSS 或 ICRA？"
+  - "帮我用学习是否为核心贡献和具身证据两条标准判断投 CoRL 是否合适"
 ---
 
 # CoRL Topic Selection

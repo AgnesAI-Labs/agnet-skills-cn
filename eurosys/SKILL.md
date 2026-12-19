@@ -13,12 +13,11 @@ tags:
 examples:
   - Use eurosys for this task
   - Help me apply eurosys to my current project
-name_zh: "Eurosys 技能"
-description_zh: >-
-  Eurosys 技能：面向计算机科学会议的学术投稿与评审技能，围绕Eurosys 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 会议匹配"
+description_zh: "判断系统类项目与 EuroSys（欧洲系统研究旗舰会议）是否匹配：覆盖操作系统、分布式系统、存储、云与系统安全，考察实现深度和系统社区相关性，并给出投稿周期与初筛拒稿风险判断。"
 examples_zh:
-  - 使用Eurosys 技能处理此任务
-  - 帮我将Eurosys 技能应用到当前项目中
+  - "这篇存储系统论文投 EuroSys 合适吗？"
+  - "帮我判断稿件够不够 EuroSys 看重的实现深度"
 ---
 
 # EuroSys (EuroSys)

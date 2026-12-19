@@ -14,12 +14,11 @@ tags:
 examples:
   - Use world development for this task
   - Help me apply world development to my current project
-name_zh: "世界发展"
-description_zh: >-
-  世界发展：面向英文社会科学期刊的学术投稿与评审技能，围绕世界发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展期刊匹配"
+description_zh: "判断发展研究稿件是否适合 Elsevier 的多学科期刊《世界发展》（World Development），按其涵盖贫困、制度、健康、环境、治理等全球南方议题的定位检查框架、方法证据与直接拒稿风险。"
 examples_zh:
-  - 使用世界发展处理此任务
-  - 帮我将世界发展应用到当前项目中
+  - "帮我判断这个农村治理研究是投 World Development 还是 Journal of Development Studies"
+  - "World Development 是多学科期刊，帮我看看引言能不能打动非经济学审稿人"
 ---
 
 # World Development (world-development)

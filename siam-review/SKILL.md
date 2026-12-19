@@ -14,12 +14,11 @@ tags:
 examples:
   - Use siam review for this task
   - Help me apply siam review to my current project
-name_zh: "SIAM 评审"
-description_zh: >-
-  SIAM 评审：面向英文学术期刊的学术投稿与评审技能，围绕SIAM 评审提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIAM 评论选题定位"
+description_zh: "面向 SIAM 旗舰综述期刊 SIAM Review，评估应用与计算数学稿件是否适合 Survey and Review、Research Spotlights、SIGEST 或 Education 栏目，强调面向广泛读者的可读性与阐释价值。"
 examples_zh:
-  - 使用SIAM 评审处理此任务
-  - 帮我将SIAM 评审应用到当前项目中
+  - "这篇应用数学综述适合投 SIAM Review 的 Survey and Review 栏目吗？"
+  - "按 SIAM Review 面向广泛读者的要求改写论文摘要和导言"
 ---
 
 # SIAM Review (siam-review)

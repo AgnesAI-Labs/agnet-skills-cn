@@ -15,12 +15,11 @@ tags:
 examples:
   - Use enumerating cloud with cloudfox for this task
   - Help me apply enumerating cloud with cloudfox to my current project
-name_zh: "Enumerating 云 Cloudfox"
-description_zh: >-
-  Enumerating 云 Cloudfox：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CloudFox 云环境枚举"
+description_zh: "运行 CloudFox 只读的 Describe/List/Get 枚举命令（all-checks、role-trusts、secrets、endpoints 等），梳理 AWS 和 Azure 攻击路径，发现可利用的错误配置、暴露资源和 AssumeRole 信任关系。"
 examples_zh:
-  - 使用Enumerating 云 Cloudfox处理此任务
-  - 帮我将Enumerating 云 Cloudfox应用到当前项目中
+  - "刚拿到一个 AWS 凭据，用 CloudFox 做只读枚举摸清可访问的资源和权限"
+  - "用 CloudFox 的 role-trusts 梳理跨账户 AssumeRole 信任关系"
 ---
 # Enumerating Cloud with CloudFox
 

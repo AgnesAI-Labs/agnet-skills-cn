@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socs submission for this task
   - Help me apply socs submission to my current project
-name_zh: "SOCS 投稿"
-description_zh: >-
-  SOCS 投稿：面向Sociological Studies的学术投稿与评审技能，围绕SOCS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究投稿检查"
+description_zh: "投《社会学研究》前的预检：核对文中夹注（作者，年：页）与文末按字母排列、中外文分列的参考文献体例，检查说明性脚注、摘要和关键词字数、官网投稿系统、匿名性与文档规范。"
 examples_zh:
-  - 使用SOCS 投稿处理此任务
-  - 帮我将SOCS 投稿应用到当前项目中
+  - "投《社会学研究》前帮我核对夹注、参考文献和脚注格式"
+  - "帮我确认摘要关键词字数够不够，顺便检查投稿系统是不是官网唯一渠道"
 ---
 
 # 投稿前 preflight（socs-submission）

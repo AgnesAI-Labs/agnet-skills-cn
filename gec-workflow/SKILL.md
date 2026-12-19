@@ -14,12 +14,11 @@ tags:
 examples:
   - Use gec workflow for this task
   - Help me apply gec workflow to my current project
-name_zh: "GEC 工作流程"
-description_zh: >-
-  GEC 工作流程：面向Global Environmental Change的学术投稿与评审技能，围绕GEC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球环境变化项目流程"
+description_zh: "Global Environmental Change 投稿的总入口，先确认论文具有显著社会科学成分和现实政策回报，再按阶段和 Research Article 或 Perspective 等篇幅类型分流到对应 GEC 子技能。"
 examples_zh:
-  - 使用GEC 工作流程处理此任务
-  - 帮我将GEC 工作流程应用到当前项目中
+  - "准备投 Global Environmental Change，帮我判断该走研究论文还是 Perspective"
+  - "这篇 GEC 稿件现在到哪一步了，接下来该做什么？"
 ---
 
 # GEC Workflow Router (gec-workflow)

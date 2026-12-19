@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hunting for living off the cloud techniques for this task
   - Help me apply hunting for living off the cloud techniques to my current project
-name_zh: "排查寄生关闭云技术"
-description_zh: >-
-  排查寄生关闭云技术：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云端原生攻击手法狩猎"
+description_zh: "狩猎攻击者滥用 Azure、AWS、GCP 及 SaaS 合法云服务进行 C2、数据暂存与外传的“寄生云”手法，在正常云 API 与服务活动中识别可疑的云原生 C2 通道、存储/SaaS 滥用和藏在合法云流量中的外传。"
 examples_zh:
-  - 使用排查寄生关闭云技术处理此任务
-  - 帮我将排查寄生关闭云技术应用到当前项目中
+  - "审计 Azure 和 AWS 的 API 日志，找攻击者用合法存储服务做数据暂存外传的痕迹"
+  - "排查云环境中通过 Teams、Dropbox 等 SaaS 应用做 C2 通信的异常活动"
 ---
 
 # Hunting For Living Off The Cloud Techniques

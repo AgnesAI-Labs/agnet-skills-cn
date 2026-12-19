@@ -14,12 +14,11 @@ tags:
 examples:
   - Use phg theory building for this task
   - Help me apply phg theory building to my current project
-name_zh: "PHG 理论构建"
-description_zh: >-
-  PHG 理论构建：面向Progress in Human Geography的学术投稿与评审技能，围绕PHG 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人文地理学进展理论构建"
+description_zh: "为《人文地理学进展》（PiHG）综述构建统摄全文的承重概念：打磨那个让分散文献被重新读成一个论证的核心概念，它决定什么被纳入、来源如何关联、学界该换什么视角。"
 examples_zh:
-  - 使用PHG 理论构建处理此任务
-  - 帮我将PHG 理论构建应用到当前项目中
+  - "帮我把 Progress in Human Geography 综述里的核心概念打磨成能重新组织文献的理论工具"
+  - "我的 PiHG 综述缺少一个贯穿全文的组织概念，帮我想清楚并构建它"
 ---
 
 # Theory Building (phg-theory-building)

@@ -15,11 +15,10 @@ examples:
   - Use ijcai reproducibility for this task
   - Help me apply ijcai reproducibility to my current project
 name_zh: "IJCAI 可复现性"
-description_zh: >-
-  IJCAI 可复现性：面向IJCAI的学术投稿与评审技能，围绕IJCAI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 IJCAI、IJCAI-ECAI 的 convincing/credible/irreproducible 评审标准和可选的复现性章节，为理论、算法、数据集和计算实验补强复现证据，使主要结果至少达到 credible。"
 examples_zh:
-  - 使用IJCAI 可复现性处理此任务
-  - 帮我将IJCAI 可复现性应用到当前项目中
+  - "按 IJCAI 的复现性评分标准检查我的算法和数据集说明"
+  - "想让 IJCAI 评审给出 convincing 的复现性评价，我还需要补充哪些材料？"
 ---
 
 # IJCAI Reproducibility

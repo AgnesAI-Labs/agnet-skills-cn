@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmis submission for this task
   - Help me apply jmis submission to my current project
-name_zh: "JMIS 投稿"
-description_zh: >-
-  JMIS 投稿：面向Journal of Management Information Systems的学术投稿与评审技能，围绕JMIS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理信息系统杂志投稿检查"
+description_zh: "预检《管理信息系统杂志》（JMIS）投稿前的各项要求：直接邮件提交给主编的流程、面向双盲的彻底匿名化、全文不超过 50 页、摘要不超过 150 词、方括号数字参考文献体例，以及投稿信与附件清单。"
 examples_zh:
-  - 使用JMIS 投稿处理此任务
-  - 帮我将JMIS 投稿应用到当前项目中
+  - "准备给 JMIS 主编发投稿邮件，帮我检查匿名化、摘要 150 词和 50 页限制"
+  - "JMIS 用方括号数字引用，帮我把参考文献和投稿信附件清单整理好"
 ---
 
 # Submission Preflight (jmis-submission)

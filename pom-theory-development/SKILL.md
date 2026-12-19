@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pom theory development for this task
   - Help me apply pom theory development to my current project
-name_zh: "POM 理论发展"
-description_zh: >-
-  POM 理论发展：面向Production and Operations Management的学术投稿与评审技能，围绕POM 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POM 模型与理论构建"
+description_zh: "为《生产与运营管理》（POM）稿件构建模型或机制：规范化假设、推导解析模型的均衡与命题，或为实证、行为研究发展运营管理假设。只搭论证，不跑分析也不框定贡献。"
 examples_zh:
-  - 使用POM 理论发展处理此任务
-  - 帮我将POM 理论发展应用到当前项目中
+  - "审稿人说我的 POM 模型假设在运营上没依据，帮我重新论证假设"
+  - "这篇实证只有相关性，帮我补上运营管理机制和假设推导"
 ---
 
 # Model & Theory Development (pom-theory-development)

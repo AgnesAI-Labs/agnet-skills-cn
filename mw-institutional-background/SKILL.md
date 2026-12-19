@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mw institutional background for this task
   - Help me apply mw institutional background to my current project
-name_zh: "MW 制度背景"
-description_zh: >-
-  MW 制度背景：面向Journal of Management World的学术投稿与评审技能，围绕MW 制度背景提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界制度背景"
+description_zh: "按《管理世界》编委的期待撰写或修改独立的制度背景章节：交代中国政策的起源与目标、关键时间节点、谁被处理与控制组划分，并制作政策时间线表，把制度细节与识别策略衔接起来。"
 examples_zh:
-  - 使用MW 制度背景处理此任务
-  - 帮我将MW 制度背景应用到当前项目中
+  - "我的政策试点时间线没说清，《管理世界》要求的制度背景章节该怎么写？"
+  - "审稿人说制度背景太薄，帮我按四段式结构补写并做一张政策时间线表"
 ---
 
 # 制度背景章节（mw-institutional-background）

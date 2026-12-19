@@ -16,11 +16,10 @@ examples:
   - Use vldb related work for this task
   - Help me apply vldb related work to my current project
 name_zh: "VLDB 相关工作"
-description_zh: >-
-  VLDB 相关工作：面向VLDB的学术投稿与评审技能，围绕VLDB 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在写作前对 VLDB 稿件的新颖性做压力测试：回溯 1980 年代以来的数据库经典文献、SIGMOD/ICDE/CIDR 周边工作、滚动月截稿下的同期研究，把工业和开源系统作为可引用的先前工作，并处理扩展版本的重复声明。"
 examples_zh:
-  - 使用VLDB 相关工作处理此任务
-  - 帮我将VLDB 相关工作应用到当前项目中
+  - "帮我审计 VLDB 论文有没有重复造轮子，从 1980 年代数据库经典文献开始查"
+  - "这篇 PVLDB 投稿扩展自之前的会议论文，重叠声明该怎么写？"
 ---
 
 # VLDB Related Work

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fcr submission for this task
   - Help me apply fcr submission to my current project
-name_zh: "FCR 投稿"
-description_zh: >-
-  FCR 投稿：面向Field Crops Research的学术投稿与评审技能，围绕FCR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究投稿检查"
+description_zh: "在 Editorial Manager 提交 Field Crops Research 前的最终检查：文章类型、不超过 400 词的摘要、3–5 条不超过 85 字符的 highlights、完整农艺报告、数据可用性与生成式 AI 声明、Elsevier 格式和投稿信。"
 examples_zh:
-  - 使用FCR 投稿处理此任务
-  - 帮我将FCR 投稿应用到当前项目中
+  - "明天要投 Field Crops Research，帮我按 Editorial Manager 要求逐项检查上传材料"
+  - "检查我的 FCR 稿件摘要有没有超过 400 词、highlights 是否合规"
 ---
 
 # Submission Preflight (fcr-submission)

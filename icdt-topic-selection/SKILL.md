@@ -16,11 +16,10 @@ examples:
   - Use icdt topic selection for this task
   - Help me apply icdt topic selection to my current project
 name_zh: "ICDT 选题定位"
-description_zh: >-
-  ICDT 选题定位：面向ICDT的学术投稿与评审技能，围绕ICDT 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断数据库理论项目该投 ICDT 还是分流到 PODS、同期 EDBT 系统赛道、LICS/ICALP/STACS 等理论会议或 ACM TODS、LMCS、TheoretiCS 等期刊，并从日历、出版方与学术社区角度区分 ICDT 与姊妹会议 PODS。"
 examples_zh:
-  - 使用ICDT 选题定位处理此任务
-  - 帮我将ICDT 选题定位应用到当前项目中
+  - "我的查询复杂度论文该投 ICDT 还是 PODS？"
+  - "我的工作偏逻辑和复杂度理论，更适合 ICDT 还是 LICS？"
 ---
 
 # ICDT Topic Selection

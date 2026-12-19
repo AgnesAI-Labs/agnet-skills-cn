@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigir supplementary for this task
   - Help me apply sigir supplementary to my current project
-name_zh: "SIGIR 补充材料"
-description_zh: >-
-  SIGIR 补充材料：面向SIGIR的学术投稿与评审技能，围绕SIGIR 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 补充材料"
+description_zh: "判断 SIGIR 论文篇幅内外的内容分配，附录计入9页全文和4页短文上限且仅参考文献不计，溢出材料需改放入运行文件、仓库文档或删减，不能把关键评审证据藏在论文之外。"
 examples_zh:
-  - 使用SIGIR 补充材料处理此任务
-  - 帮我将SIGIR 补充材料应用到当前项目中
+  - "SIGIR 附录也算页数，多出来的内容该放哪？"
+  - "帮我检查论文里的关键证据有没有被移到仓库文档里"
 ---
 
 # SIGIR Supplementary

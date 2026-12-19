@@ -14,12 +14,11 @@ tags:
 examples:
   - Use popdevr rebuttal for this task
   - Help me apply popdevr rebuttal to my current project
-name_zh: "Popdevr 审稿回复"
-description_zh: >-
-  Popdevr 审稿回复：面向Population and Development Review的学术投稿与评审技能，围绕Popdevr 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口与发展评论审稿回复"
+description_zh: "《人口与发展评论》（PDR）修改重投的回复信撰写：面对跨领域双匿名审稿人（人口学者与发展政策学者），逐条回应人口学实质与政策含义两方面的质疑，同时让编辑确信修改是收敛的，不编造新结果。"
 examples_zh:
-  - 使用Popdevr 审稿回复处理此任务
-  - 帮我将Popdevr 审稿回复应用到当前项目中
+  - "收到 PDR 的 R&R，人口学审稿人和发展政策审稿人意见角度不同，怎么分别回应？"
+  - "帮我给 PDR 写修改回复信，既回应方法质疑又让编辑看到修改方向一致"
 ---
 
 # R&R Rebuttal (popdevr-rebuttal)

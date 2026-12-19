@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nbr qualitative case for this task
   - Help me apply nbr qualitative case to my current project
-name_zh: "NBR Qualitative CASE 技能"
-description_zh: >-
-  NBR Qualitative CASE 技能：面向Nankai Business Review的学术投稿与评审技能，围绕NBR Qualitative CASE 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论质性与多案例"
+description_zh: "把关《南开管理评论》的质性研究：多案例比较的复制逻辑与案例选择、扎根理论的开放—主轴—选择编码、理论饱和依据，以及三角验证、成员核查和审计追踪等可信度手段。"
 examples_zh:
-  - 使用NBR Qualitative CASE 技能处理此任务
-  - 帮我将NBR Qualitative CASE 技能应用到当前项目中
+  - "我的双案例研究被说像讲故事，按《南开管理评论》要求怎么讲清复制逻辑？"
+  - "帮我把扎根理论的开放—主轴—选择编码和饱和依据整理成证据链"
 ---
 
 # 质性与多案例（nbr-qualitative-case）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use performing fuzzing with aflplusplus for this task
   - Help me apply performing fuzzing with aflplusplus to my current project
-name_zh: "执行 Fuzzing Aflplusplus"
-description_zh: >-
-  执行 Fuzzing Aflplusplus：应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AFL++ 覆盖率导向模糊测试"
+description_zh: "使用 AFL++ 对编译后的二进制进行覆盖率导向模糊测试，包括 afl-cc/afl-clang-fast 插桩、afl-cmin 与 afl-tmin 语料最小化、afl-fuzz 并行测试以及用 CASR 或 GDB 脚本对崩溃进行分类。"
 examples_zh:
-  - 使用执行 Fuzzing Aflplusplus处理此任务
-  - 帮我将执行 Fuzzing Aflplusplus应用到当前项目中
+  - "用 AFL++ 对这个解析器二进制做模糊测试，帮我最小化初始语料并跑并行任务"
+  - "把 afl-fuzz 跑出来的崩溃样本用 CASR 分个类，看哪些是真实内存破坏"
 ---
 # Performing Fuzzing with AFL++
 

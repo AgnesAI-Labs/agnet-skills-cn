@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigir camera ready for this task
   - Help me apply sigir camera ready to my current project
-name_zh: "SIGIR 终稿准备"
-description_zh: >-
-  SIGIR 终稿准备：面向SIGIR的学术投稿与评审技能，围绕SIGIR 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 最终版准备"
+description_zh: "把录用 SIGIR 论文制成 ACM Digital Library 正式版本，完成 sigconf 源码去匿名、CCS 概念与关键词、电子版权表、TAPS 源码上传与校样，并还原真实系统与数据集名称。"
 examples_zh:
-  - 使用SIGIR 终稿准备处理此任务
-  - 帮我将SIGIR 终稿准备应用到当前项目中
+  - "SIGIR 论文录用了，帮我准备 ACM DL 最终版和 TAPS 上传"
+  - "检查 SIGIR camera-ready 的 CCS 分类、去匿名和真实数据集名称恢复"
 ---
 
 # SIGIR Camera Ready

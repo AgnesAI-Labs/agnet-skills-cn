@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icalp experiments for this task
   - Help me apply icalp experiments to my current project
-name_zh: "ICALP 实验"
-description_zh: >-
-  ICALP 实验：面向ICALP的学术投稿与评审技能，围绕ICALP 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICALP 实验设计"
+description_zh: "处理 ICALP 理论论文中论证与论断的匹配：为上界或下界选择证明策略，判断哪些辅助计算（SAT/SMT 验证的基例、计算机辅助分类、小规模穷举）能合法支撑定理，并保持其可复现而不把证明论文写成实验论文。"
 examples_zh:
-  - 使用ICALP 实验处理此任务
-  - 帮我将ICALP 实验应用到当前项目中
+  - "我这篇 ICALP 论文的下界证明卡住了，该用归约还是对手论证，帮我梳理证明策略"
+  - "我想用程序穷举验证小规模基例来支撑定理，ICALP 审稿人会接受这种计算吗？"
 ---
 
 # ICALP Experiments (proof strategy, and computation in service of proofs)

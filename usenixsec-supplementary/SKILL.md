@@ -14,12 +14,11 @@ tags:
 examples:
   - Use usenixsec supplementary for this task
   - Help me apply usenixsec supplementary to my current project
-name_zh: "Usenixsec 补充材料"
-description_zh: >-
-  Usenixsec 补充材料：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 补充材料"
+description_zh: "决定 USENIX Security 论文各部分该放在哪里：13 页正文、强制的 Open Science 附录、强烈建议的伦理附录、参考文献后的可选附录，以及外部产物，确保关键决策信息不落在审稿人不会看的位置。"
 examples_zh:
-  - 使用Usenixsec 补充材料处理此任务
-  - 帮我将Usenixsec 补充材料应用到当前项目中
+  - "USENIX Security 的伦理附录和参考文献后的附录，内容该怎么分配？"
+  - "我的证明和额外实验放不进 13 页正文，USENIX Security 允许多长的附录？"
 ---
 
 # USENIX Security Supplementary Material

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aejpol submission for this task
   - Help me apply aejpol submission to my current project
-name_zh: "Aejpol 投稿"
-description_zh: >-
-  Aejpol 投稿：面向AEJ Economic Policy的学术投稿与评审技能，围绕Aejpol 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 经济政策投稿检查"
+description_zh: "通过 AEA ScholarOne 向《美国经济杂志：经济政策》（AEJ: Economic Policy）投稿前的最终检查：匿名稿与标题页、JEL 代码、投稿与发表费、格式、数据与代码可用声明及利益披露是否齐全。"
 examples_zh:
-  - 使用Aejpol 投稿处理此任务
-  - 帮我将Aejpol 投稿应用到当前项目中
+  - "准备提交 AEJ Policy，帮我对一遍 ScholarOne 的匿名稿、JEL 和数据声明要求"
+  - "AEJ Policy 投稿费是多少，提交前还缺哪些声明？"
 ---
 
 # Submission Preflight (aejpol-submission)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of physical education for this task
   - Help me apply journal of physical education to my current project
-name_zh: "期刊 Physical 教育"
-description_zh: >-
-  期刊 Physical 教育：面向Chinese Sport Science Journal的学术投稿与评审技能，围绕期刊 Physical 教育提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "体育学刊期刊匹配"
+description_zh: "判断学校体育、群众体育、体育政策与体育人文社会学稿件是否适合《体育学刊》，该刊以学校体育和体育人文社会学见长，要求超越教学经验总结并与理论对话，同时提示实验室运动科学或竞技应用稿件应改投何处。"
 examples_zh:
-  - 使用期刊 Physical 教育处理此任务
-  - 帮我将期刊 Physical 教育应用到当前项目中
+  - "这篇体教融合课程改革的稿子适合投《体育学刊》吗？"
+  - "按《体育学刊》要求把教学经验总结改写成有理论对话的研究"
 ---
 
 # 《体育学刊》投稿（journal-of-physical-education）

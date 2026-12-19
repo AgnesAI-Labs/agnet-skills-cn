@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx sip integrations go for this task
   - Help me apply telnyx sip integrations go to my current project
-name_zh: "Telnyx SIP 集成 Go"
-description_zh: >-
-  Telnyx SIP 集成 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx SIP 集成（Go）"
+description_zh: "基于 Telnyx Go SDK，管理 SIP 中继相关的通话录音、媒体存储、Dialogflow 集成和外部连接（external connections），附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
-  - 使用Telnyx SIP 集成 Go处理此任务
-  - 帮我将Telnyx SIP 集成 Go应用到当前项目中
+  - "用 Go SDK 配置通话录音和媒体存储"
+  - "用 Go SDK，把 Dialogflow 集成和外部连接接到 SIP 中继承上"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

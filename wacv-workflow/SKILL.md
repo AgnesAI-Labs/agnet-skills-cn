@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wacv workflow for this task
   - Help me apply wacv workflow to my current project
-name_zh: "WACV 工作流程"
-description_zh: >-
-  WACV 工作流程：面向WACV的学术投稿与评审技能，围绕WACV 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WACV 项目流程"
+description_zh: "规划 WACV 的两轮制项目日历：从赛道与轮次选择，到第一轮投稿、审稿回复、Accept/Revise-and-Resubmit/Reject 决策，再到第二轮修订与决策、最终版和冬季会议，并标出单截止计划会遗漏的分支点。"
 examples_zh:
-  - 使用WACV 工作流程处理此任务
-  - 帮我将WACV 工作流程应用到当前项目中
+  - "帮我排一份 WACV 两轮制的完整项目日历，包括 Revise-and-Resubmit 分支"
+  - "WACV 可能进第二轮修订，项目时间线该怎么预留分支缓冲？"
 ---
 
 # WACV Workflow

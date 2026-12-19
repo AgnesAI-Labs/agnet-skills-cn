@@ -14,12 +14,11 @@ tags:
 examples:
   - Use conext writing style for this task
   - Help me apply conext writing style to my current project
-name_zh: "Conext 写作风格"
-description_zh: >-
-  Conext 写作风格：面向CoNEXT的学术投稿与评审技能，围绕Conext 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CoNEXT 写作规范"
+description_zh: "按 ACM CoNEXT 的风格组织论文行文与结构：开篇就交代网络问题与部署背景，每个论断都绑定真实平台上的测量，主动论证局限性而非罗列，并在 acmart 页数预算内（长文不超过 16 页、短文不超过 10 页）讲清贡献。"
 examples_zh:
-  - 使用Conext 写作风格处理此任务
-  - 帮我将Conext 写作风格应用到当前项目中
+  - "帮我按 CoNEXT 的写作风格重写引言，把网络问题和部署背景放第一页"
+  - "我的论文像 ML 论文不像网络系统论文，按 CoNEXT 口味改写并控制页数"
 ---
 
 # CoNEXT Writing Style

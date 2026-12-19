@@ -16,12 +16,11 @@ tags:
 examples:
   - Use collecting threat intelligence with misp for this task
   - Help me apply collecting threat intelligence with misp to my current project
-name_zh: "收集威胁情报 MISP"
-description_zh: >-
-  收集威胁情报 MISP：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MISP 威胁情报收集"
+description_zh: "部署 MISP 并配置 MISP 社区、freetext、TAXII、CSV 等情报源，使用 PyMISP API 以编程方式拉取、添加和检索事件与 IOC，构建自动化情报采集管道。"
 examples_zh:
-  - 使用收集威胁情报 MISP处理此任务
-  - 帮我将收集威胁情报 MISP应用到当前项目中
+  - "用 PyMISP 写脚本从 MISP 社区源定时拉取事件并同步到内部实例"
+  - "帮我在 MISP 里配好 feed 并在 Python 里按类型和标签检索 IOC"
 ---
 # Collecting Threat Intelligence with MISP
 

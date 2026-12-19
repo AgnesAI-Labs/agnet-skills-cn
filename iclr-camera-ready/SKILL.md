@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iclr camera ready for this task
   - Help me apply iclr camera ready to my current project
-name_zh: "ICLR 终稿准备"
-description_zh: >-
-  ICLR 终稿准备：面向ICLR的学术投稿与评审技能，围绕ICLR 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICLR 最终版准备"
+description_zh: "为录用的 ICLR 论文准备最终版及配套材料：解除匿名、把讨论期承诺的修改并入最终 PDF、确认当届最终版页数（ICLR 2027 正文放宽到 10 页），并完善 OpenReview 元数据、海报、幻灯片、项目页和视频等以海报为主的项目素材。"
 examples_zh:
-  - 使用ICLR 终稿准备处理此任务
-  - 帮我将ICLR 终稿准备应用到当前项目中
+  - "ICLR 录用了，帮我把讨论期答应的修改和匿名信息一起处理到最终版"
+  - "ICLR camera-ready 阶段除了 PDF 还要准备哪些海报、视频和项目页材料？"
 ---
 
 # ICLR Camera Ready

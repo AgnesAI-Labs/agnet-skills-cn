@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jru referee strategy for this task
   - Help me apply jru referee strategy to my current project
-name_zh: "JRU 审稿策略"
-description_zh: >-
-  JRU 审稿策略：面向Journal of RISK and Uncertainty的学术投稿与评审技能，围绕JRU 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "风险与不确定性杂志审稿人策略"
+description_zh: "投稿前预演《风险与不确定性杂志》（JRU）审稿人可能提出的质疑：从决策理论、实验风险和 VSL 与保险研究等审稿人池出发，提前安排哪些内容放正文、哪些放附录以化解可预见的批评。只做策略推演，不编造证据。"
 examples_zh:
-  - 使用JRU 审稿策略处理此任务
-  - 帮我将JRU 审稿策略应用到当前项目中
+  - "我的 JRU 稿子挑战了期望效用，帮我预演审稿人会怎么反驳并提前回应"
+  - "投稿前帮我列出风险偏好领域的审稿人最可能质疑的三个点"
 ---
 
 # Referee Strategy (jru-referee-strategy)

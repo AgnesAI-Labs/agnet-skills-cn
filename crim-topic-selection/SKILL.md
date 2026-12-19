@@ -15,12 +15,11 @@ tags:
 examples:
   - Use crim topic selection for this task
   - Help me apply crim topic selection to my current project
-name_zh: "CRIM 选题定位"
-description_zh: >-
-  CRIM 选题定位：面向Criminology的学术投稿与评审技能，围绕CRIM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "犯罪学选题定位"
+description_zh: "判断项目是否契合 ASC/Wiley 旗舰刊 Criminology 以及该投 Article 还是 Research Note，标准是对犯罪成因、模式或控制的普遍犯罪学贡献而非某数据集内的相关关系。"
 examples_zh:
-  - 使用CRIM 选题定位处理此任务
-  - 帮我将CRIM 选题定位应用到当前项目中
+  - "我这个犯罪学选题够不够 Criminology 的旗舰刊标准？"
+  - "帮我判断这篇论文该投 Article 还是 Research Note"
 ---
 
 # Topic Selection & Fit (crim-topic-selection)

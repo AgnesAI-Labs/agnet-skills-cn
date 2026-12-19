@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing open source intelligence gathering for this task
   - Help me apply performing open source intelligence gathering to my current project
-name_zh: "执行开放源智能 Gathering"
-description_zh: >-
-  执行开放源智能 Gathering：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "红队开源情报侦察"
+description_zh: "作为红队行动的第一阶段，系统收集目标组织公开可获取的信息，识别攻击面、社会工程目标、技术栈与人员线索，为后续侦察和攻击路径规划提供依据。"
 examples_zh:
-  - 使用执行开放源智能 Gathering处理此任务
-  - 帮我将执行开放源智能 Gathering应用到当前项目中
+  - "红队项目启动，先对这个目标组织做一轮开源情报收集"
+  - "从公开渠道梳理目标公司的技术栈、邮箱格式和员工信息"
 ---
 # Performing Open Source Intelligence Gathering
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use implementing ebpf security monitoring for this task
   - Help me apply implementing ebpf security monitoring to my current project
-name_zh: "实施 EBPF 安全监控"
-description_zh: >-
-  实施 EBPF 安全监控：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "eBPF 安全监控"
+description_zh: "使用 Cilium Tetragon 做内核级 eBPF 运行时安全，实时跟踪进程执行、网络连接和文件访问；编写 kprobe/tracepoint 的 TracingPolicy，用 matchArgs、matchBinaries 在核内过滤后以 JSON 导出到 SIEM。"
 examples_zh:
-  - 使用实施 EBPF 安全监控处理此任务
-  - 帮我将实施 EBPF 安全监控应用到当前项目中
+  - "用 Tetragon 写一条 TracingPolicy，监控容器里执行 /bin/sh 的进程并告警"
+  - "怎么用 matchBinaries 在内核里过滤事件，只把可疑进程的执行记录送到 SIEM？"
 ---
 
 # Implementing eBPF Security Monitoring

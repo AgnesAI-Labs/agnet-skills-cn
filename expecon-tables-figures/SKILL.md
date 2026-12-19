@@ -15,12 +15,11 @@ tags:
 examples:
   - Use expecon tables figures for this task
   - Help me apply expecon tables figures to my current project
-name_zh: "Expecon 表格与图表"
-description_zh: >-
-  Expecon 表格与图表：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学图表制作"
+description_zh: "设计 ExpEcon 的图表，让处理对照及其不确定性一眼可见：主图直接呈现各处理组均值与分布、时间或轮次动态、正确的误差棒与推断层级。"
 examples_zh:
-  - 使用Expecon 表格与图表处理此任务
-  - 帮我将Expecon 表格与图表应用到当前项目中
+  - "我的主图看不出处理效应，帮我重新设计实验经济学的结果图"
+  - "实验图表上误差棒和推断层级该怎么标才规范？"
 ---
 
 # Tables and Figures (expecon-tables-figures)

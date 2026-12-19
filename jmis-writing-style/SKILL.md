@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmis writing style for this task
   - Help me apply jmis writing style to my current project
-name_zh: "JMIS 写作风格"
-description_zh: >-
-  JMIS 写作风格：面向Journal of Management Information Systems的学术投稿与评审技能，围绕JMIS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理信息系统杂志写作规范"
+description_zh: "润色《管理信息系统杂志》（JMIS）稿件的摘要、引言与正文，让信息系统管理贡献清晰落地，行文面向懂方法但更关心管理的读者。适合机制、识别和贡献都已敲定后的收尾阶段，不适合过早调用。"
 examples_zh:
-  - 使用JMIS 写作风格处理此任务
-  - 帮我将JMIS 写作风格应用到当前项目中
+  - "我的 JMIS 摘要超过 150 词还塞了引用，帮我改写并突出管理贡献"
+  - "机制已经定好了，帮我把 JMIS 的引言改写成让 IS 管理读者一眼看到贡献的开头"
 ---
 
 # Writing Style (jmis-writing-style)

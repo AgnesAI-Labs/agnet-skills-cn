@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of management information systems for this task
   - Help me apply journal of management information systems to my current project
-name_zh: "管理学期刊信息系统"
-description_zh: >-
-  管理学期刊信息系统：面向英文社会科学期刊的学术投稿与评审技能，围绕管理学期刊信息系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JMIS 管理信息系统期刊匹配"
+description_zh: "判断信息系统管理、IT 商业价值与 IS 战略稿件是否适合 Journal of Management Information Systems（AIS Basket 八刊成员），涵盖行为、经济、分析与设计研究，强调理论贡献与管理相关性，并提示写作体例与投稿复核。"
 examples_zh:
-  - 使用管理学期刊信息系统处理此任务
-  - 帮我将管理学期刊信息系统应用到当前项目中
+  - "这篇 IT 商业价值的实证稿能投 Journal of Management Information Systems 吗？"
+  - "按 JMIS 的标准检查 IS 战略稿子的理论贡献和管理相关性"
 ---
 
 # Journal of Management Information Systems (journal-of-management-information-systems)

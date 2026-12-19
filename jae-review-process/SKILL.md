@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jae review process for this task
   - Help me apply jae review process to my current project
-name_zh: "JAE 审稿流程"
-description_zh: >-
-  JAE 审稿流程：面向Journal of Accounting and Economics的学术投稿与评审技能，围绕JAE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计与经济学杂志》审稿流程"
+description_zh: "解读《会计与经济学杂志》（JAE）的审稿流程：编辑适用性初筛与 Article Transfer Service 桌拒文化、至少两位审稿人的双盲评审、编辑终审模式，以及年度 JAE 会议特刊通道。"
 examples_zh:
-  - 使用JAE 审稿流程处理此任务
-  - 帮我将JAE 审稿流程应用到当前项目中
+  - "投 JAE 之前想了解它的编辑初筛和桌拒有多严格"
+  - "收到 JAE 的拒稿信，帮我判断是不是 Article Transfer Service 转投，以及会议特刊通道怎么回事"
 ---
 
 # Understanding JAE's Review Process (jae-review-process)

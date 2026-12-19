@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pubar literature positioning for this task
   - Help me apply pubar literature positioning to my current project
-name_zh: "PUBAR 文献定位"
-description_zh: >-
-  PUBAR 文献定位：面向Public Administration Review的学术投稿与评审技能，围绕PUBAR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共行政评论文献定位"
+description_zh: "把《公共行政评论》（PAR）稿件放进文献脉络，使其读起来是面向整个公共管理领域、同时能指导实践的贡献：PAR 读者横跨公共管理、治理研究和实务界，文章必须回应公共行政核心争论而不只局限某一个细分领域。技能负责贡献定位，不撰写文献综述。"
 examples_zh:
-  - 使用PUBAR 文献定位处理此任务
-  - 帮我将PUBAR 文献定位应用到当前项目中
+  - "帮我重写这篇 PAR 稿件的引言，让公共管理不同子领域和实践者都能看出它的价值"
+  - "审稿人说我漏掉了核心公共行政文献，帮我重新定位这篇稿子的贡献"
 ---
 
 # Literature Positioning (pubar-literature-positioning)

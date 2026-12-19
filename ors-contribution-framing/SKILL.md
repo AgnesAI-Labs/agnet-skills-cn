@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ors contribution framing for this task
   - Help me apply ors contribution framing to my current project
-name_zh: "ORS 贡献定位"
-description_zh: >-
-  ORS 贡献定位：面向Operations Research的学术投稿与评审技能，围绕ORS 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运筹学贡献凝练"
+description_zh: "为《运筹学》（Operations Research）稿件凝练贡献：写好自 2023 年 6 月起强制要求的 500 词以内投稿信贡献声明，并在引言与讨论中讲清工作对运筹学界的意义，回应“增量式贡献”的质疑。"
 examples_zh:
-  - 使用ORS 贡献定位处理此任务
-  - 帮我将ORS 贡献定位应用到当前项目中
+  - "帮我写 Operations Research 要求的 500 词投稿信贡献声明"
+  - "审稿人说贡献是增量式的，帮我在讨论部分重新讲清对 OR 社区的意义"
 ---
 
 # Contribution Framing (ors-contribution-framing)

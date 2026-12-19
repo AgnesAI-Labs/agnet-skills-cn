@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jama neurology for this task
   - Help me apply jama neurology to my current project
-name_zh: "JAMA Neurology 技能"
-description_zh: >-
-  JAMA Neurology 技能：面向临床医学期刊的学术投稿与评审技能，围绕JAMA Neurology 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 神经病学期刊匹配"
+description_zh: "评估神经病学临床研究是否适合投向 JAMA Neurology，涵盖栏目定位、神经试验与观察性证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
-  - 使用JAMA Neurology 技能处理此任务
-  - 帮我将JAMA Neurology 技能应用到当前项目中
+  - "我的帕金森病队列研究投 JAMA Neurology 合适吗，帮我按期刊定位评估"
+  - "帮我按 JAMA Neurology 的证据门槛和注册要求检查这篇神经科稿件"
 ---
 
 # JAMA Neurology (jama-neurology)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use finman topic selection for this task
   - Help me apply finman topic selection to my current project
-name_zh: "Finman 选题定位"
-description_zh: >-
-  Finman 选题定位：面向Financial Management的学术投稿与评审技能，围绕Finman 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理选题定位"
+description_zh: "在文献与设计工作之前判断选题是否适合 Financial Management，评估其一般性金融意义、时效性以及对企业管理者和市场的实际价值，避免过于专门或已过时的话题。"
 examples_zh:
-  - 使用Finman 选题定位处理此任务
-  - 帮我将Finman 选题定位应用到当前项目中
+  - "这个选题对 Financial Management 来说够不够一般性，还是只能投专门期刊？"
+  - "帮我判断这个公司金融题目在 FMA 旗舰刊有没有卖点"
 ---
 
 # Topic Selection (finman-topic-selection)

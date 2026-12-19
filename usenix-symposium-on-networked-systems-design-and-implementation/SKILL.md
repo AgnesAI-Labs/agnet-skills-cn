@@ -18,12 +18,11 @@ tags:
 examples:
   - Use usenix symposium on networked systems design and implementation for this task
   - Help me apply usenix symposium on networked systems design and implementation to my current project
-name_zh: "Usenix 研讨会网络化系统设计与实现"
-description_zh: >-
-  Usenix 研讨会网络化系统设计与实现：面向计算机科学会议的学术投稿与评审技能，围绕Usenix 研讨会网络化系统设计与实现提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX NSDI 网络系统会议匹配"
+description_zh: "评估网络系统稿件是否适合投 USENIX NSDI：主题包括网络系统、分布式系统、云平台、测量、可靠性与基础设施，偏好已部署或接近真实规模的实现证据；技能检查定位框定、证据标准、投稿流程、审稿回复策略与桌拒风险。"
 examples_zh:
-  - 使用Usenix 研讨会网络化系统设计与实现处理此任务
-  - 帮我将Usenix 研讨会网络化系统设计与实现应用到当前项目中
+  - "我这篇分布式网络测量的工作投 NSDI 合适吗？"
+  - "NSDI 审稿人要求真实规模证据，帮我评估论文还差什么"
 ---
 
 # USENIX Symposium on Networked Systems Design and Implementation (NSDI)

@@ -16,11 +16,10 @@ examples:
   - Use colt topic selection for this task
   - Help me apply colt topic selection to my current project
 name_zh: "COLT 选题定位"
-description_zh: >-
-  COLT 选题定位：面向COLT的学术投稿与评审技能，围绕COLT 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一项结果是否 COLT 形状的理论贡献：要求头条结论是数学定理（速率、分离、刻画、硬度或算法保证），并比较 COLT 与 ALT、STOC/FOCS、NeurIPS/ICML、JMLR 或统计期刊，以及全文与 open problem 的选择。"
 examples_zh:
-  - 使用COLT 选题定位处理此任务
-  - 帮我将COLT 选题定位应用到当前项目中
+  - "我这个结果是定理驱动但偏经验，帮我判断投 COLT 还是 ICML"
+  - "帮我用 COLT 的三问测试评估这个学习理论结果适不适合投"
 ---
 
 # COLT Topic Selection

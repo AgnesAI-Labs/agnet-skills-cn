@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing cloud forensics with aws cloudtrail for this task
   - Help me apply performing cloud forensics with aws cloudtrail to my current project
-name_zh: "执行云取证 AWS Cloudtrail"
-description_zh: >-
-  执行云取证 AWS Cloudtrail：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS CloudTrail 取证分析"
+description_zh: "用 boto3 的 LookupEvents 或基于 S3 日志的 Athena SQL 调查 AWS 账号失陷，按可疑 user agent、源 IP 和事件名称过滤 CloudTrail，还原攻击时间线，追踪未授权 API 调用、S3 数据外传、IAM 提权和凭据泄露。"
 examples_zh:
-  - 使用执行云取证 AWS Cloudtrail处理此任务
-  - 帮我将执行云取证 AWS Cloudtrail应用到当前项目中
+  - "用 boto3 查询 CloudTrail 日志，按可疑 IP 过滤出这次 AWS 账号失陷的事件时间线"
+  - "用 Athena 查询 S3 里的 CloudTrail 日志，排查 IAM 提权和 S3 数据外传"
 ---
 
 # Performing Cloud Forensics with AWS CloudTrail

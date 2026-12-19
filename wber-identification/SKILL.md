@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wber identification for this task
   - Help me apply wber identification to my current project
-name_zh: "WBER 识别"
-description_zh: >-
-  WBER 识别：面向World BANK Economic Review的学术投稿与评审技能，围绕WBER 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界银行经济评论识别策略"
+description_zh: "为《世界银行经济评论》（WBER）稿件打磨因果识别论证：覆盖发展中国家的 RCT/项目评估、改革前后的双重差分与事件研究、断点回归和工具变量，同时按 WBER 标准压力测试从数据到估计的映射以及外部效度与政策解读。"
 examples_zh:
-  - 使用WBER 识别处理此任务
-  - 帮我将WBER 识别应用到当前项目中
+  - "我的 WBER 稿件用双重差分评估教育改革，识别假设怎么经得起审稿人挑刺？"
+  - "帮我压力测试这个工具变量设计的一阶段强度和排他性约束"
 ---
 
 # Identification Strategy (wber-identification)

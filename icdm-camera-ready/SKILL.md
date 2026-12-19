@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icdm camera ready for this task
   - Help me apply icdm camera ready to my current project
-name_zh: "ICDM 终稿准备"
-description_zh: >-
-  ICDM 终稿准备：面向ICDM的学术投稿与评审技能，围绕ICDM 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDM 最终版准备"
+description_zh: "把录用的 ICDM 论文制作成 IEEE 出版版：完成 IEEE 最终排版与 eCopyright、对三盲稿件解除匿名、确认 Regular/Short 认定在 2026 届同为 10 页，并办理现场报告注册和送交 IEEE Xplore。"
 examples_zh:
-  - 使用ICDM 终稿准备处理此任务
-  - 帮我将ICDM 终稿准备应用到当前项目中
+  - "ICDM 录用后要解除三盲匿名，帮我列出所有需要改回作者信息的段落"
+  - "ICDM 的 Regular 和 Short 都是 10 页吗？camera-ready 前我该核对哪些格式项"
 ---
 
 # ICDM Camera-Ready

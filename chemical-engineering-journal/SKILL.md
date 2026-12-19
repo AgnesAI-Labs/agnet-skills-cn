@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chemical engineering journal for this task
   - Help me apply chemical engineering journal to my current project
-name_zh: "化工工程期刊"
-description_zh: >-
-  化工工程期刊：面向工程与技术期刊的学术投稿与评审技能，围绕化工工程期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "化学工程杂志期刊定位"
+description_zh: "判断应用化学工程或功能材料稿件是否适合 Chemical Engineering Journal：该刊体量大、偏应用与功能材料，强调应用进展加机理、性能与基准测试的严谨性，并区分应用与基础研究的投稿路线。"
 examples_zh:
-  - 使用化工工程期刊处理此任务
-  - 帮我将化工工程期刊应用到当前项目中
+  - "我的功能材料吸附性能研究适合投 Chemical Engineering Journal 吗？"
+  - "审稿人说要补机理和基准对比，按 CEJ 的风格该怎么加强？"
 ---
 
 # Chemical Engineering Journal (chemical-engineering-journal)

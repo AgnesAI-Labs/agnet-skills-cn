@@ -14,12 +14,11 @@ tags:
 examples:
   - Use research policy for this task
   - Help me apply research policy to my current project
-name_zh: "研究政策"
-description_zh: >-
-  研究政策：面向英文社会科学期刊的学术投稿与评审技能，围绕研究政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策期刊匹配"
+description_zh: "判断创新研究或科技政策稿件是否适合 Elsevier 的 Research Policy：该刊是创新研究领域的旗舰刊，要求贡献明确落在创新理论或证据上并通常带有政策或管理含义，适合用来核查选题匹配、贡献框定和直接拒稿风险。"
 examples_zh:
-  - 使用研究政策处理此任务
-  - 帮我将研究政策应用到当前项目中
+  - "这篇关于科技政策评估的稿子适合投 Research Policy 吗？"
+  - "Research Policy 审稿人会质疑我的创新贡献不够，帮我重新框定"
 ---
 
 # Research Policy (research-policy)

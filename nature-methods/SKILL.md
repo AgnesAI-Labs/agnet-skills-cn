@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature methods for this task
   - Help me apply nature methods to my current project
-name_zh: "自然方法"
-description_zh: >-
-  自然方法：面向英文学术期刊的学术投稿与评审技能，围绕自然方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·方法》期刊匹配"
+description_zh: "方法或工具稿件能否投 Nature Methods：针对生命科学的新方法须具有通用性、能被他人在自身生物学问题上采用，并与现有方案充分基准比较，同时要求清晰技术说明和诚实评测。"
 examples_zh:
-  - 使用自然方法处理此任务
-  - 帮我将自然方法应用到当前项目中
+  - "我开发的单细胞分析方法投 Nature Methods 需要和哪些基线做对比？"
+  - "按该刊要求评估这款成像工具的新意、通用性和基准测试"
 ---
 
 # Nature Methods (nature-methods)

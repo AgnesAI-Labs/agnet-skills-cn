@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hardening windows endpoint with cis benchmark for this task
   - Help me apply hardening windows endpoint with cis benchmark to my current project
-name_zh: "加固 Windows 端点 CIS 基准"
-description_zh: >-
-  加固 Windows 端点 CIS 基准：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows 端点 CIS 基线加固"
+description_zh: "依据 CIS Benchmark 的建议加固 Windows 10/11 与 Server 2019/2022 端点，通过 GPO 配置安全基线、减少攻击面并满足 PCI DSS、HIPAA、SOC 2 等合规要求。"
 examples_zh:
-  - 使用加固 Windows 端点 CIS 基准处理此任务
-  - 帮我将加固 Windows 端点 CIS 基准应用到当前项目中
+  - "用 GPO 按 CIS Level 1 基线加固新部署的 Windows Server 2022"
+  - "对照最新版 CIS Windows 11 Benchmark 检查现有组策略并列出不合规项"
 ---
 # Hardening Windows Endpoint with CIS Benchmark
 

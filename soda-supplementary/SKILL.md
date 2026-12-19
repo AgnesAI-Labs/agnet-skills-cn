@@ -15,11 +15,10 @@ examples:
   - Use soda supplementary for this task
   - Help me apply soda supplementary to my current project
 name_zh: "SODA 补充材料"
-description_zh: >-
-  SODA 补充材料：面向SODA的学术投稿与评审技能，围绕SODA 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "安排 SODA 投稿的后置材料：该会没有补充材料上传通道，需要在唯一一份无页数限制的 PDF 内设计附录结构，包括前后置内容划分、附录排序和外部存档的引用方式。"
 examples_zh:
-  - 使用SODA 补充材料处理此任务
-  - 帮我将SODA 补充材料应用到当前项目中
+  - "SODA 没有补充材料上传，帮我把实验细节和证明安排进附录"
+  - "帮我规划 SODA 这篇 60 页论文的附录结构和顺序"
 ---
 
 # SODA Supplementary Material

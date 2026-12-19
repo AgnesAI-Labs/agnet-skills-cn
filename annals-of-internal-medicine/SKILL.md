@@ -15,12 +15,11 @@ tags:
 examples:
   - Use annals of internal medicine for this task
   - Help me apply annals of internal medicine to my current project
-name_zh: "年鉴 Internal 医学"
-description_zh: >-
-  年鉴 Internal 医学：面向英文学术期刊的学术投稿与评审技能，围绕年鉴 Internal 医学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "内科学年鉴匹配"
+description_zh: "衡量内科学或临床证据类稿件是否适合投美国内科医师学会官方期刊 Annals of Internal Medicine；技能考察内科学临床研究、系统综述与指南的匹配度、证据门槛、体例及桌拒经验。"
 examples_zh:
-  - 使用年鉴 Internal 医学处理此任务
-  - 帮我将年鉴 Internal 医学应用到当前项目中
+  - "我的临床证据综述适不适合投 Annals of Internal Medicine"
+  - "帮我按该刊标准检查这篇内科学原创研究的框架和证据强度"
 ---
 
 # Annals of Internal Medicine (annals-of-internal-medicine)

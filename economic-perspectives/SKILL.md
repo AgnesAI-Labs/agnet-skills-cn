@@ -14,12 +14,11 @@ tags:
 examples:
   - Use economic perspectives for this task
   - Help me apply economic perspectives to my current project
-name_zh: "经济 Perspectives"
-description_zh: >-
-  经济 Perspectives：面向中文社会科学期刊的学术投稿与评审技能，围绕经济 Perspectives提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学动态投稿定位"
+description_zh: "《经济学动态》适合什么样的中文理论经济学稿件？本技能判断经济学前沿综述、学术争鸣和重大问题评论是否契合，核对约 8000 字篇幅、200 字摘要与篇尾注体例、匿名要求及拒稿风险。"
 examples_zh:
-  - 使用经济 Perspectives处理此任务
-  - 帮我将经济 Perspectives应用到当前项目中
+  - "我这篇综述新制度经济学前沿的稿子投《经济学动态》合适吗？"
+  - "按《经济学动态》的要求检查这篇 8000 字左右的稿件：摘要、关键词和匿名格式是否合规？"
 ---
 
 # 《经济学动态》投稿（economic-perspectives）

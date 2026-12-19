@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmcb empirical design for this task
   - Help me apply jmcb empirical design to my current project
-name_zh: "JMCB 实证设计"
-description_zh: >-
-  JMCB 实证设计：面向Journal of Money Credit and Banking的学术投稿与评审技能，围绕JMCB 实证设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币信贷与银行杂志实证设计"
+description_zh: "检查并夯实 JMCB 稿件的银行与央行数据构建、测量和样本设计：Call Reports、Y-9C、监管和信用登记数据，以及货币冲击、资本比率、信贷供给等构造变量的定义。"
 examples_zh:
-  - 使用JMCB 实证设计处理此任务
-  - 帮我将JMCB 实证设计应用到当前项目中
+  - "我用 Call Reports 和 Y-9C 拼了银行面板，帮我检查 JMCB 实证设计的变量构造"
+  - "审稿人会质疑货币冲击和信贷供给的测量，帮我重新定义并论证样本选择"
 ---
 
 # Empirical Design (jmcb-empirical-design)

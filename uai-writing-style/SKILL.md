@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uai writing style for this task
   - Help me apply uai writing style to my current project
-name_zh: "UAI 写作风格"
-description_zh: >-
-  UAI 写作风格：面向UAI的学术投稿与评审技能，围绕UAI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "UAI 写作规范"
+description_zh: "按概率推断读者的阅读习惯修改 UAI 稿件：分布、图与干预的记号要精确一致，假设与可识别性声明要明确；8 页正文需独立承载完整论证，证明放附录，所有论断都要与理论和实验结果相称。"
 examples_zh:
-  - 使用UAI 写作风格处理此任务
-  - 帮我将UAI 写作风格应用到当前项目中
+  - "帮我检查 UAI 稿件的概率记号、假设和可识别性表述是否清楚一致"
+  - "我的 UAI 论文正文 8 页放不下，怎么把证明移到附录又保住主线论证？"
 ---
 
 # UAI Writing Style

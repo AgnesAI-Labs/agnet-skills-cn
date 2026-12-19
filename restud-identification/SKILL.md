@@ -14,12 +14,11 @@ tags:
 examples:
   - Use restud identification for this task
   - Help me apply restud identification to my current project
-name_zh: "Restud 识别"
-description_zh: >-
-  Restud 识别：面向Review of Economic Studies的学术投稿与评审技能，围绕Restud 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStud 经济研究评论识别策略"
+description_zh: "为《经济研究评论》（REStud）实证稿件选择、实施或压力测试因果识别策略：覆盖 DID（含交错处理）、IV（含弱工具稳健推断）、RDD、合成控制、份额移动设计和 RCT，并对照该刊理论与实证并重的标准。适合在写结果前使用，理论论文改用 restud-theory-model。"
 examples_zh:
-  - 使用Restud 识别处理此任务
-  - 帮我将Restud 识别应用到当前项目中
+  - "帮我检查这篇 REStud 稿件用的交错 DID 和弱工具变量推断是否过关"
+  - "审稿人说我的 RDD 带宽选择太随意，按 REStud 标准该怎么补？"
 ---
 
 # REStud Identification (restud-identification)

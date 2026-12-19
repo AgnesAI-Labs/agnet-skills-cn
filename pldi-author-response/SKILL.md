@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pldi author response for this task
   - Help me apply pldi author response to my current project
-name_zh: "PLDI 作者回复"
-description_zh: >-
-  PLDI 作者回复：面向PLDI的学术投稿与评审技能，围绕PLDI 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PLDI 作者答复"
+description_zh: "在 PLDI 短暂的 2 月回应窗口内起草作者答复：对审稿人关于可靠性、基线和基准有效性的质疑做分类，用指向已提交 PDF 的方式纠正事实错误，并承诺可实现的修改而不许诺新系统工作。"
 examples_zh:
-  - 使用PLDI 作者回复处理此任务
-  - 帮我将PLDI 作者回复应用到当前项目中
+  - "PLDI 审稿意见来了，帮我在五天窗口内写作者答复"
+  - "审稿人质疑我的基准不公平，帮我起草有针对性且不承诺新实验的 PLDI 回复"
 ---
 
 # PLDI Author Response

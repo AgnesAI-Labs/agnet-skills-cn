@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmgmt contribution framing for this task
   - Help me apply jmgmt contribution framing to my current project
-name_zh: "JMGMT 贡献定位"
-description_zh: >-
-  JMGMT 贡献定位：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志贡献凝练"
+description_zh: "把《管理学杂志》（Journal of Management，JOM）的结果提炼为明确的理论贡献，写好“读者能学到什么新理论”的陈述与讨论部分，避免讨论只复述发现，并回应审稿人关于贡献增量或描述性的批评。"
 examples_zh:
-  - 使用JMGMT 贡献定位处理此任务
-  - 帮我将JMGMT 贡献定位应用到当前项目中
+  - "JOM 审稿人说我的讨论只是在重复结果，帮我写出真正的理论贡献段"
+  - "帮我用一句话讲清楚这篇组织行为研究对管理学理论推进了什么"
 ---
 
 # Contribution Framing & Discussion (jmgmt-contribution-framing)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcf tables figures for this task
   - Help me apply jcf tables figures to my current project
-name_zh: "JCF 表格与图表"
-description_zh: >-
-  JCF 表格与图表：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志图表制作"
+description_zh: "构建 Journal of Corporate Finance 实证论文的图表：披露固定效应与聚类方式的描述统计和主回归表、事件研究或 CAR 图，以及不看正文也能读懂的自足表注，需与 jcf-data-analysis 给出的估计结果配合使用。"
 examples_zh:
-  - 使用JCF 表格与图表处理此任务
-  - 帮我将JCF 表格与图表应用到当前项目中
+  - "帮我把这篇 JCF 论文的主回归表改成标明固定效应和聚类层级的规范格式"
+  - "CAR 图的置信区间怎么画才符合 Journal of Corporate Finance 的图表惯例？"
 ---
 
 # Tables & Figures (jcf-tables-figures)

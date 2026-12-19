@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing threat landscape assessment for sector for this task
   - Help me apply performing threat landscape assessment for sector to my current project
-name_zh: "执行威胁景观评估 Sector"
-description_zh: >-
-  执行威胁景观评估 Sector：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "行业威胁态势评估"
+description_zh: "面向金融、医疗、能源、政府等特定行业，梳理针对该行业的威胁组织、攻击向量与 ATT&CK TTP，用 attackcti 和 pandas 分析被利用的 CVE 与事件趋势，产出供风险管理和董事会汇报使用的 CTI 报告。"
 examples_zh:
-  - 使用执行威胁景观评估 Sector处理此任务
-  - 帮我将执行威胁景观评估 Sector应用到当前项目中
+  - "给医疗行业出一份威胁态势评估，说明主要威胁组织和常用攻击手法"
+  - "结合 ISAC 报告和 ATT&CK 数据，分析我们金融行业近两年被利用最多的 CVE"
 ---
 # Performing Threat Landscape Assessment for Sector
 

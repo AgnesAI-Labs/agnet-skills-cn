@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx texml java for this task
   - Help me apply telnyx texml java to my current project
-name_zh: "Telnyx TeXML Java 接口"
-description_zh: >-
-  Telnyx TeXML Java 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx TeXML 语音应用（Java）"
+description_zh: "基于 Java SDK 的 TeXML 语音应用开发技能，涉及语音应用配置、呼叫与会议控制、录音管理、队列和实时流等资源操作。"
 examples_zh:
-  - 使用Telnyx TeXML Java 接口处理此任务
-  - 帮我将Telnyx TeXML Java 接口应用到当前项目中
+  - "Java 项目里怎么用 TeXML 配一个语音应用并接续呼叫"
+  - "用 Java SDK 管理 TeXML 的会议、队列和录音"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

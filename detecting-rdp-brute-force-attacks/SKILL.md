@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting rdp brute force attacks for this task
   - Help me apply detecting rdp brute force attacks to my current project
-name_zh: "检测 RDP BRUTE FORCE 攻击"
-description_zh: >-
-  检测 RDP BRUTE FORCE 攻击：威胁检测领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "RDP 暴力破解检测"
+description_zh: "用 python-evtx 解析 Windows 安全事件日志（EVTX）中的失败登录模式（事件 ID 4625、登录类型 10/3），关联成功登录（4624），分析 NLA 失败和来源 IP 频率，发现 RDP 暴力破解。"
 examples_zh:
-  - 使用检测 RDP BRUTE FORCE 攻击处理此任务
-  - 帮我将检测 RDP BRUTE FORCE 攻击应用到当前项目中
+  - "解析这批 EVTX 日志，找出针对 RDP 的大量失败登录和随后成功的账号"
+  - "分析 4625 事件里来源 IP 的高频尝试，确认是否存在 RDP 密码爆破"
 ---
 # Detecting RDP Brute Force Attacks
 

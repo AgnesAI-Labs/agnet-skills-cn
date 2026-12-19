@@ -14,12 +14,11 @@ tags:
 examples:
   - Use curranthro writing style for this task
   - Help me apply curranthro writing style to my current project
-name_zh: "Curranthro 写作风格"
-description_zh: >-
-  Curranthro 写作风格：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学写作风格"
+description_zh: "打磨 Current Anthropology 稿件的语言与格式：让其他子领域的全球读者读得懂、论点亮明，使用清晰少术语的包容性表达，最终文件按 Chicago 作者-年份制，并遵守文章类型字数上限（Major Article 6,000–10,000 词，Report 3,000–5,000 词，摘要不超过 200 词）。"
 examples_zh:
-  - 使用Curranthro 写作风格处理此任务
-  - 帮我将Curranthro 写作风格应用到当前项目中
+  - "帮我按 Current Anthropology 的风格把引言改得让外子领域读者也能看懂"
+  - "我的 CA Major Article 超了 10,000 词，怎么压缩并统一成 Chicago 作者-年份制？"
 ---
 
 # Writing Style (curranthro-writing-style)

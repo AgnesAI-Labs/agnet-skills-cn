@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hlr topic selection for this task
   - Help me apply hlr topic selection to my current project
-name_zh: "HLR 选题定位"
-description_zh: >-
-  HLR 选题定位：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论选题定位"
+description_zh: "为哈佛法律评论的 Article、Essay 或 Book Review 选择或收窄题目，从跨领域重要性、时事时机和学生编辑通识可读性判断可投性，贴合学生主编的选稿口味；不负责查新或起草主张。"
 examples_zh:
-  - 使用HLR 选题定位处理此任务
-  - 帮我将HLR 选题定位应用到当前项目中
+  - "我手上有三个法律选题，哪个更适合投哈佛法律评论，怎么判断时机和普适性？"
+  - "这个题目只有实务界关心，帮我改造成 HLR 学生编辑也看得懂、愿意读的选题"
 ---
 
 # Topic Selection (hlr-topic-selection)

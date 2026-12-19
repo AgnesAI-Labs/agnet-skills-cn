@@ -17,12 +17,11 @@ tags:
 examples:
   - Use executing nist rmf authorization to operate for this task
   - Help me apply executing nist rmf authorization to operate to my current project
-name_zh: "执行 NIST RMF 授权 Operate"
-description_zh: >-
-  执行 NIST RMF 授权 Operate：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NIST RMF 运行授权（ATO）"
+description_zh: "按 NIST 风险管理框架 SP 800-37 Rev 2 推动联邦系统取得运行授权（ATO），覆盖准备、FIPS 199 分级、FIPS 200/SP 800-53 Rev 5 控制基线选择、SP 800-53A 评估、授权以及持续监控，并产出 SSP、SAR 和 POA&M 等文档。"
 examples_zh:
-  - 使用执行 NIST RMF 授权 Operate处理此任务
-  - 帮我将执行 NIST RMF 授权 Operate应用到当前项目中
+  - "按 NIST RMF 流程帮我把这个云系统从分级推进到 ATO，并起草 SSP 和 POA&M"
+  - "用 FIPS 199 给这个系统做低中高影响分级并选择 SP 800-53 Rev 5 基线"
 ---
 
 # Executing the NIST RMF to an Authorization to Operate (ATO)

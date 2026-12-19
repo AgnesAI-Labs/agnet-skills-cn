@@ -14,12 +14,11 @@ tags:
 examples:
   - Use lancet ethics for this task
   - Help me apply lancet ethics to my current project
-name_zh: "Lancet 伦理"
-description_zh: >-
-  Lancet 伦理：面向Lancet的学术投稿与评审技能，围绕Lancet 伦理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀伦理规范"
+description_zh: "满足《柳叶刀》的临床伦理与研究诚信要求，涵盖赫尔辛基宣言下的伦理审批与知情同意、利益声明、ICMJE 作者贡献、资助方角色声明、数据共享声明、患者与公众参与，以及 SAGER 性别与公平性报告。"
 examples_zh:
-  - 使用Lancet 伦理处理此任务
-  - 帮我将Lancet 伦理应用到当前项目中
+  - "帮我起草柳叶刀投稿需要的利益声明、资助方角色和数据共享声明"
+  - "我的多中心试验有多个伦理批件，帮我检查知情同意和 SAGER 报告是否齐全"
 ---
 
 # Ethics & Research Integrity (lancet-ethics)

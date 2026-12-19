@@ -14,12 +14,11 @@ tags:
 examples:
   - Use infocom workflow for this task
   - Help me apply infocom workflow to my current project
-name_zh: "Infocom 工作流程"
-description_zh: >-
-  Infocom 工作流程：面向INFOCOM的学术投稿与评审技能，围绕Infocom 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 项目流程"
+description_zh: "规划 IEEE INFOCOM 投稿时间线：从选刊适配到 EDAS 摘要与全文两步注册、early-reject 检查点、十二月通知、含 PDF eXpress 和 eCF 的 IEEE Xplore 最终版及会议报告，并为只有一个夏季截稿周期倒排计划。"
 examples_zh:
-  - 使用Infocom 工作流程处理此任务
-  - 帮我将Infocom 工作流程应用到当前项目中
+  - "距离 INFOCOM 七月摘要截稿还有四个月，帮我倒排实验和写作时间线"
+  - "INFOCOM 一年只有一次机会，帮我列出从投稿到 camera-ready 的关键节点"
 ---
 
 # INFOCOM Workflow

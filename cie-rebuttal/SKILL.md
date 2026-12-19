@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cie rebuttal for this task
   - Help me apply cie rebuttal to my current project
-name_zh: "CIE 审稿回复"
-description_zh: >-
-  CIE 审稿回复：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济审稿回复"
+description_zh: "针对《中国工业经济》外审意见和退修通知，按「先改正文再写回复」的原则生成逐条点对点答复信，优先回应识别的平行趋势、交错处理与安慰剂问题，并备好期刊要求的数据和程序代码。"
 examples_zh:
-  - 使用CIE 审稿回复处理此任务
-  - 帮我将CIE 审稿回复应用到当前项目中
+  - "收到中国工业经济的外审意见，帮我按识别、稳健性、机制的顺序写逐条回复信"
+  - "审稿人质疑我的平行趋势和交错处理，帮我规划补充检验并写答复说明"
 ---
 
 # 外审回复 / R&R（cie-rebuttal）

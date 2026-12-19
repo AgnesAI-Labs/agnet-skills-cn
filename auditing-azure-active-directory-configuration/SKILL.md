@@ -16,12 +16,11 @@ tags:
 examples:
   - Use auditing azure active directory configuration for this task
   - Help me apply auditing azure active directory configuration to my current project
-name_zh: "审计 Azure 活动目录配置"
-description_zh: >-
-  审计 Azure 活动目录配置：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Entra ID 配置安全审计"
+description_zh: "使用 AzureAD PowerShell、Microsoft Graph API 与 ScoutSuite 审计 Microsoft Entra ID（Azure AD）配置，发现高风险认证策略、权限过大的角色分配、长期未用账号、条件访问缺口和访客用户风险。"
 examples_zh:
-  - 使用审计 Azure 活动目录配置处理此任务
-  - 帮我将审计 Azure 活动目录配置应用到当前项目中
+  - "审计我们 Azure 租户的认证配置，找出没启用 MFA 和条件访问覆盖不到的用户"
+  - "检查 Entra ID 里有没有权限过大的角色分配和长期不活跃的账号"
 ---
 
 # Auditing Azure Active Directory Configuration

@@ -16,11 +16,10 @@ examples:
   - Use bjps literature positioning for this task
   - Help me apply bjps literature positioning to my current project
 name_zh: "BJPS 文献定位"
-description_zh: >-
-  BJPS 文献定位：面向British Journal of Political Science的学术投稿与评审技能，围绕BJPS 文献定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 British Journal of Political Science 稿件定位到跨子领域、跨国界的广泛政治学争论中，避免显得狭隘或只关注单一国家，从而通过编辑初筛并吸引非专家读者。"
 examples_zh:
-  - 使用BJPS 文献定位处理此任务
-  - 帮我将BJPS 文献定位应用到当前项目中
+  - "审稿人说我的 BJPS 稿子太局限本国，帮我重新做文献定位"
+  - "怎样在引言里让 BJPS 的编辑一眼看到这项研究具有广泛跨领域意义？"
 ---
 
 # Literature Positioning (bjps-literature-positioning)

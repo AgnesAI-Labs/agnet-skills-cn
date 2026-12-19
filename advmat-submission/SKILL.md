@@ -14,12 +14,11 @@ tags:
 examples:
   - Use advmat submission for this task
   - Help me apply advmat submission to my current project
-name_zh: "Advmat 投稿"
-description_zh: >-
-  Advmat 投稿：面向Advanced Materials的学术投稿与评审技能，围绕Advmat 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料投稿检查"
+description_zh: "对 Advanced Materials 稿件做提交前最终检查：文章类型、格式与页数预算、文件清单、Supporting Information、TOC 图、ORCID 及 Wiley 投稿系统所需元数据，确认一切就绪后再上传。"
 examples_zh:
-  - 使用Advmat 投稿处理此任务
-  - 帮我将Advmat 投稿应用到当前项目中
+  - "今晚就要提交 Advanced Materials，帮我过一遍文件和元数据清单"
+  - "Wiley 投稿系统要求哪些文件，TOC 图和 ORCID 有没有漏？"
 ---
 
 # Advanced Materials Submission Preflight (advmat-submission)

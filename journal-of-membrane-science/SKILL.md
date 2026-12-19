@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of membrane science for this task
   - Help me apply journal of membrane science to my current project
-name_zh: "期刊 Membrane 科学"
-description_zh: >-
-  期刊 Membrane 科学：面向工程与技术期刊的学术投稿与评审技能，围绕期刊 Membrane 科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "膜科学期刊匹配"
+description_zh: "评估膜材料与膜过程研究是否契合 Journal of Membrane Science，核心是膜结构如何决定渗透与选择性，要求传输和分离机制居于中心而非把商用膜当黑箱，覆盖水、气、能源与生物应用并提示机制与应用的区分。"
 examples_zh:
-  - 使用期刊 Membrane 科学处理此任务
-  - 帮我将期刊 Membrane 科学应用到当前项目中
+  - "这篇纳滤膜表面改性稿适合投 Journal of Membrane Science 吗？"
+  - "检查我的稿子是否讲清膜结构如何决定渗透与选择性"
 ---
 
 # Journal of Membrane Science (journal-of-membrane-science)

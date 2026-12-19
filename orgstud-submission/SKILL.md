@@ -14,12 +14,11 @@ tags:
 examples:
   - Use orgstud submission for this task
   - Help me apply orgstud submission to my current project
-name_zh: "Orgstud 投稿"
-description_zh: >-
-  Orgstud 投稿：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究投稿检查"
+description_zh: "在通过 ScholarOne 投递《组织研究》（Organization Studies）前做最后预检：核对双盲匿名、1.3 万词上限、300 词非结构式摘要、关键词规则与 SAGE 格式，并确认需上传的文件与字段。"
 examples_zh:
-  - 使用Orgstud 投稿处理此任务
-  - 帮我将Orgstud 投稿应用到当前项目中
+  - "我明天要在 ScholarOne 提交 Organization Studies 的稿子，帮我做最后一次投稿前检查"
+  - "核对我的 OS 稿件有没有作者信息泄露，摘要和关键词是否符合期刊要求"
 ---
 
 # Submission Preflight (orgstud-submission)

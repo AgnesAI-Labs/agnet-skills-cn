@@ -18,12 +18,11 @@ tags:
 examples:
   - Use architectural support for programming languages and operating systems for this task
   - Help me apply architectural support for programming languages and operating systems to my current project
-name_zh: "Architectural Support 编程语言操作系统"
-description_zh: >-
-  Architectural Support 编程语言操作系统：面向计算机科学会议的学术投稿与评审技能，围绕Architectural Support 编程语言操作系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 会议匹配"
+description_zh: "判断体系结构、操作系统、编程语言与跨层系统研究是否适合投 ACM ASPLOS：强调体系结构、系统与语言/运行时证据互相支撑的跨层论文，并覆盖选会增加、贡献框架、证据门槛、投稿周期核对、审稿回复策略和初审拒稿风险。"
 examples_zh:
-  - 使用Architectural Support 编程语言操作系统处理此任务
-  - 帮我将Architectural Support 编程语言操作系统应用到当前项目中
+  - "我这篇同时改了内核和编译器的论文，投 ASPLOS 还是 PLDI 更合适？"
+  - "帮我看这篇体系结构稿子有没有跨层的硬件加软件证据，够不够 ASPLOS 的门槛"
 ---
 
 # ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)

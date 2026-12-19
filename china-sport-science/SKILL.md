@@ -15,12 +15,11 @@ tags:
 examples:
   - Use china sport science for this task
   - Help me apply china sport science to my current project
-name_zh: "CHINA 体育科学"
-description_zh: >-
-  CHINA 体育科学：面向Chinese Sport Science Journal的学术投稿与评审技能，围绕CHINA 体育科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "体育科学期刊定位"
+description_zh: "判断体育与运动科学稿件是否适合《体育科学》：该刊是中国体育科学学会主办、国内体育学第一刊，横跨运动人体科学、体育人文社会学、运动训练与竞技体育、学校体育和民族传统体育，要求真实的体育科学问题与学科相称的严谨性。"
 examples_zh:
-  - 使用CHINA 体育科学处理此任务
-  - 帮我将CHINA 体育科学应用到当前项目中
+  - "这篇运动生理干预研究够不够《体育科学》的学术分量？"
+  - "帮我判断该把稿子投《体育科学》还是偏应用的《中国体育科技》"
 ---
 
 # 《体育科学》投稿（china-sport-science）

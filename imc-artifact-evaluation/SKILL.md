@@ -15,12 +15,11 @@ tags:
 examples:
   - Use imc artifact evaluation for this task
   - Help me apply imc artifact evaluation to my current project
-name_zh: "IMC 制品评估"
-description_zh: >-
-  IMC 制品评估：面向IMC的学术投稿与评审技能，围绕IMC 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMC 产物评估"
+description_zh: "在向 ACM IMC 提交或发布测量产物时，梳理 artifact-availability 声明、录用后的可用性 shepherd 流程、DOI 数据集归档、测量来源与观测点记录，以及匿名评审产物与公开版本的差别。"
 examples_zh:
-  - 使用IMC 制品评估处理此任务
-  - 帮我将IMC 制品评估应用到当前项目中
+  - "我的 IMC 论文要提交 artifact-availability 声明，评审版和公开版分别该怎么准备？"
+  - "IMC 录用后的 shepherd 会检查什么，数据集要怎么归档才能拿 Community Contribution Award？"
 ---
 
 # IMC Artifact Evaluation

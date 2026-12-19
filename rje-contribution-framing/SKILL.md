@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rje contribution framing for this task
   - Help me apply rje contribution framing to my current project
-name_zh: "RJE 贡献定位"
-description_zh: >-
-  RJE 贡献定位：面向RAND Journal of Economics的学术投稿与评审技能，围绕RJE 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RJE 兰德经济学杂志贡献凝练"
+description_zh: "面向《兰德经济学杂志》（RJE）的快速编辑初筛，把产业组织论文的贡献凝练成一句可感知的「所以呢」，让主编和两位审稿人在严格页数上限内看到市场洞察而非方法练习。"
 examples_zh:
-  - 使用RJE 贡献定位处理此任务
-  - 帮我将RJE 贡献定位应用到当前项目中
+  - "帮我给这篇 RJE 产业组织论文写出一句话贡献"
+  - "我的 RJE 引言读起来像方法练习，帮我重新框定贡献"
 ---
 
 # Contribution Framing (rje-contribution-framing)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use infocom experiments for this task
   - Help me apply infocom experiments to my current project
-name_zh: "Infocom 实验"
-description_zh: >-
-  Infocom 实验：面向INFOCOM的学术投稿与评审技能，围绕Infocom 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 实验设计"
+description_zh: "设计或审查 IEEE INFOCOM 的评估方案：解析结果要有明确假设和证明，仿真要说明模拟器并记录随机种子，测试床和测量用真实流量，基线要调优且公平，让证据强度匹配网络声明的形态。"
 examples_zh:
-  - 使用Infocom 实验处理此任务
-  - 帮我将Infocom 实验应用到当前项目中
+  - "审稿人质疑我的 INFOCOM 仿真基线不够公平，帮我审查评估设计"
+  - "我的理论证明和实验验证该怎么配合才符合 INFOCOM 的实验标准？"
 ---
 
 # INFOCOM Experiments

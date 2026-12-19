@@ -16,12 +16,11 @@ tags:
 examples:
   - Use integrating dast with owasp zap in pipeline for this task
   - Help me apply integrating dast with owasp zap in pipeline to my current project
-name_zh: "集成 DAST OWASP ZAP 流水线"
-description_zh: >-
-  集成 DAST OWASP ZAP 流水线：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OWASP ZAP 流水线 DAST 集成"
+description_zh: "把 OWASP ZAP 集成到 GitHub Actions 和 GitLab CI，对运行中的 Web 应用和 REST/GraphQL API 执行 baseline、full 和 API 扫描，解读发现、调整策略并设置 DAST 质量门禁，检测 XSS、SQL 注入、CSRF 与认证授权缺陷。"
 examples_zh:
-  - 使用集成 DAST OWASP ZAP 流水线处理此任务
-  - 帮我将集成 DAST OWASP ZAP 流水线应用到当前项目中
+  - "在 GitHub Actions 里加一个 OWASP ZAP baseline 扫描 job，产出报告并做门禁"
+  - "用 ZAP 对我们的 REST API 跑 DAST 扫描，重点查认证和注入问题"
 ---
 
 # Integrating DAST with OWASP ZAP in Pipeline

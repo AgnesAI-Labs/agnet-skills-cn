@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigir experiments for this task
   - Help me apply sigir experiments to my current project
-name_zh: "SIGIR 实验"
-description_zh: >-
-  SIGIR 实验：面向SIGIR的学术投稿与评审技能，围绕SIGIR 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 实验设计"
+description_zh: "设计或审查 SIGIR 论文的实证方案，匹配主张选择测试集、规范指标截断、采用配对显著性检验与多重比较校正、保证基线调参对称、用消融隔离机制并报告效率。"
 examples_zh:
-  - 使用SIGIR 实验处理此任务
-  - 帮我将SIGIR 实验应用到当前项目中
+  - "帮我审查这篇 SIGIR 论文的测试集选择和显著性检验"
+  - "按 SIGIR 标准设计基线调参对称和消融实验"
 ---
 
 # SIGIR Experiments

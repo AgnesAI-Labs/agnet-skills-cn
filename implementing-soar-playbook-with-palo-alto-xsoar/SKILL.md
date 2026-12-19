@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing soar playbook with palo alto xsoar for this task
   - Help me apply implementing soar playbook with palo alto xsoar to my current project
-name_zh: "实施 SOAR 手册 Palo Alto XSOAR"
-description_zh: >-
-  实施 SOAR 手册 Palo Alto XSOAR：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cortex XSOAR 事件响应剧本"
+description_zh: "在 Cortex XSOAR（Demisto）中用 YAML 剧本结构、集成命令和任务类型编排钓鱼、恶意软件、账号失陷和 DDoS 响应流程，并可编写自定义集成命令与 Python 脚本以缩短 SOC 平均响应时间。"
 examples_zh:
-  - 使用实施 SOAR 手册 Palo Alto XSOAR处理此任务
-  - 帮我将实施 SOAR 手册 Palo Alto XSOAR应用到当前项目中
+  - "帮我在 Cortex XSOAR 里写一个钓鱼事件响应剧本，串起邮件网关和沙箱查询"
+  - "给 XSOAR 开发一个自定义集成命令，用来查询内部威胁情报平台"
 ---
 
 # Implementing SOAR Playbook with Palo Alto XSOAR

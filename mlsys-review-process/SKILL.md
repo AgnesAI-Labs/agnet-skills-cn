@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mlsys review process for this task
   - Help me apply mlsys review process to my current project
-name_zh: "MLSYS 审稿流程"
-description_zh: >-
-  MLSYS 审稿流程：面向MLSys的学术投稿与评审技能，围绕MLSYS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 审稿流程"
+description_zh: "说明 MLSys 的同行评审如何运作：OpenReview 流程、机器学习与系统背景混合审稿人池的打分差异、压缩的回复窗口、工业 track 评审预期、决策动态，以及录用后产物评估阶段对评审策略的影响。"
 examples_zh:
-  - 使用MLSYS 审稿流程处理此任务
-  - 帮我将MLSYS 审稿流程应用到当前项目中
+  - "帮我梳理 MLSys 从 OpenReview 投稿到出结果的完整评审流程"
+  - "MLSys 的审稿人一半是 ML 一半是系统，他们各自最看重什么？"
 ---
 
 # MLSys Review Process

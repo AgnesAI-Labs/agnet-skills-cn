@@ -14,12 +14,11 @@ tags:
 examples:
   - Use econometric theory for this task
   - Help me apply econometric theory to my current project
-name_zh: "Econometric 理论"
-description_zh: >-
-  Econometric 理论：面向英文社会科学期刊的学术投稿与评审技能，围绕Econometric 理论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论期刊匹配"
+description_zh: "评估计量理论稿件是否适合投 Econometric Theory：覆盖渐近与有限样本分布理论、估计与推断的数学基础等主题，考察理论结果的严谨性与深度、期刊格式规范和被拒风险。"
 examples_zh:
-  - 使用Econometric 理论处理此任务
-  - 帮我将Econometric 理论应用到当前项目中
+  - "我这篇关于估计量渐近分布的纯理论论文适合投 Econometric Theory 吗？"
+  - "按 Econometric Theory 的要求检查稿件的证明严谨性、格式和主题契合度"
 ---
 
 # Econometric Theory (econometric-theory)

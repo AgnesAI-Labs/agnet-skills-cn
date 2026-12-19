@@ -16,11 +16,10 @@ examples:
   - Use emnlp review process for this task
   - Help me apply emnlp review process to my current project
 name_zh: "EMNLP 审稿流程"
-description_zh: >-
-  EMNLP 审稿流程：面向EMNLP的学术投稿与评审技能，围绕EMNLP 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 EMNLP 两阶段评审并据此制定策略：ACL Rolling Review 的 soundness、excitement 与总评分，领域主席 meta-review、commitment 步骤，以及会议侧高级领域主席决定进入主会、Findings 还是拒稿，还包括重投动态与伦理标记。"
 examples_zh:
-  - 使用EMNLP 审稿流程处理此任务
-  - 帮我将EMNLP 审稿流程应用到当前项目中
+  - "帮我理一下 EMNLP 从 ARR 投稿到主会/Findings 录用的完整评审流程"
+  - "ARR 给了三个评审和 meta-review，帮我判断该 commitment 到 EMNLP 还是重投"
 ---
 
 # EMNLP Review Process

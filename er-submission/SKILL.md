@@ -14,12 +14,11 @@ tags:
 examples:
   - Use er submission for this task
   - Help me apply er submission to my current project
-name_zh: "ER 投稿"
-description_zh: >-
-  ER 投稿：面向经济研究期刊的学术投稿与评审技能，围绕ER 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究投稿检查"
+description_zh: "通过官网投稿系统提交《经济研究》前的最终检查：独立页作者信息与全文匿名化、作者署名规则、摘要与关键词、参考文献体例、查重、扩展资料文件以及投稿系统要求，并区分已核实的官方要求与经验值。"
 examples_zh:
-  - 使用ER 投稿处理此任务
-  - 帮我将ER 投稿应用到当前项目中
+  - "明天要在《经济研究》官网投稿了，帮我检查匿名化、摘要和参考文献体例有没有问题"
+  - "《经济研究》投稿系统要哪些附件？帮我按官方要求再做一遍 preflight"
 ---
 
 # 投稿前 Preflight（er-submission）

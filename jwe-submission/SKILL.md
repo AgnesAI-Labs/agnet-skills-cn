@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jwe submission for this task
   - Help me apply jwe submission to my current project
-name_zh: "JWE 投稿"
-description_zh: >-
-  JWE 投稿：面向Journal of World Economy的学术投稿与评审技能，围绕JWE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济投稿检查"
+description_zh: "《世界经济》投稿前预检：页下注体例、文末参考文献、内容提要（官网未定字数）与 3–5 个关键词、标题不超过 26 字及中英文题名、双匿名要求，以及唯一官方投稿网站和终审后数据代码提交规定。投稿前逐项核对现行投稿须知。"
 examples_zh:
-  - 使用JWE 投稿处理此任务
-  - 帮我将JWE 投稿应用到当前项目中
+  - "准备投《世界经济》，帮我核对标题 26 字上限、关键词数量和脚注体例"
+  - "投稿前帮我检查正文是否去掉了作者姓名和可泄露身份的提示"
 ---
 
 # 投稿前 preflight（jwe-submission）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use investigating phishing email incident for this task
   - Help me apply investigating phishing email incident to my current project
-name_zh: "调查钓鱼邮件事件"
-description_zh: >-
-  调查钓鱼邮件事件：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "钓鱼邮件事件调查"
+description_zh: "从用户上报的钓鱼邮件入手，做信头分析、URL 与附件沙箱引爆、受影响用户排查和遏制处置，结合 Splunk、Microsoft Defender、邮件网关日志及 VirusTotal 等情报源确定影响范围。"
 examples_zh:
-  - 使用调查钓鱼邮件事件处理此任务
-  - 帮我将调查钓鱼邮件事件应用到当前项目中
+  - "用户上报了一封可疑钓鱼邮件，帮我分析 .eml 信头并判断附件是否恶意"
+  - "排查这封钓鱼邮件还有哪些员工收到，并给出清理和遏制步骤"
 ---
 # Investigating Phishing Email Incident
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use qe contribution framing for this task
   - Help me apply qe contribution framing to my current project
-name_zh: "QE 贡献定位"
-description_zh: >-
-  QE 贡献定位：面向Quantitative Economics的学术投稿与评审技能，围绕QE 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "定量经济学贡献凝练"
+description_zh: "把《定量经济学》（QE）稿件的贡献凝练成一句话，让计量经济学会的广泛读者立刻看到定量层面的收获：贡献应表述为对实质性经济问题的定量回答，而不是方法或数据集本身，并说明该答案的适用范围。只做主张与范围框定，不重做估计，也不撰写全文。"
 examples_zh:
-  - 使用QE 贡献定位处理此任务
-  - 帮我将QE 贡献定位应用到当前项目中
+  - "帮我把这篇 Quantitative Economics 论文的贡献凝练成一句话，让非本领域读者也看到定量价值"
+  - "审稿人说我的贡献读起来像是提出了一个方法而非回答了经济学问题，帮我重写贡献陈述"
 ---
 
 # Contribution Framing (qe-contribution-framing)

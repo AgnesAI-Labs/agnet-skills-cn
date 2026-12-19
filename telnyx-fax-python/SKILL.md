@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx fax python for this task
   - Help me apply telnyx fax python to my current project
-name_zh: "Telnyx 传真 Python"
-description_zh: >-
-  Telnyx 传真 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 传真收发（Python）"
+description_zh: "使用 Telnyx Python SDK 发送和接收传真，创建传真应用并上传或下载传真媒体。"
 examples_zh:
-  - 使用Telnyx 传真 Python处理此任务
-  - 帮我将Telnyx 传真 Python应用到当前项目中
+  - "用 Python SDK 给客户发一份传真"
+  - "用 Python 创建传真应用并查询发送状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

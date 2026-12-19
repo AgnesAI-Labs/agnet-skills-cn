@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychbull moderators and bias for this task
   - Help me apply psychbull moderators and bias to my current project
-name_zh: "Psychbull Moderators BIAS 技能"
-description_zh: >-
-  Psychbull Moderators BIAS 技能：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull Moderators BIAS 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报调节与发表偏倚"
+description_zh: "解释《心理学公报》（Psychological Bulletin）元分析中的异质性并检验稳健性：调节变量与亚组分析、元回归，以及漏斗图、Egger 检验、trim-and-fill、PET-PEESE、p 曲线和选择模型等发表偏倚诊断与敏感性分析。它扩展核心模型，基础估计由元分析方法技能负责。"
 examples_zh:
-  - 使用Psychbull Moderators BIAS 技能处理此任务
-  - 帮我将Psychbull Moderators BIAS 技能应用到当前项目中
+  - "帮我测试预定的调节变量是不是异质性的来源，并做元回归"
+  - "审稿人要求补发表偏倚诊断，帮我对这篇元分析做 Egger 检验、trim-and-fill 和 p 曲线"
 ---
 
 # Moderators & Publication Bias (psychbull-moderators-and-bias)

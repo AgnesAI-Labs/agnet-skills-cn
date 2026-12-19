@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cikm experiments for this task
   - Help me apply cikm experiments to my current project
-name_zh: "CIKM 实验"
-description_zh: >-
-  CIKM 实验：面向CIKM的学术投稿与评审技能，围绕CIKM 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CIKM 实验设计"
+description_zh: "为 CIKM 论文设计或审查实证方案，覆盖检索、数据挖掘和知识管理三套评审文化的评估标准，选择能通过混合评审组的基线和数据集，隔离边界机制并满足 applied track 的落地证据要求。"
 examples_zh:
-  - 使用CIKM 实验处理此任务
-  - 帮我将CIKM 实验应用到当前项目中
+  - "帮我按 CIKM 检索与数据挖掘两个评审口径检查实验部分的基线和显著性检验"
+  - "我的 CIKM applied track 论文缺少部署证据，帮我设计实验补足"
 ---
 
 # CIKM Experiments

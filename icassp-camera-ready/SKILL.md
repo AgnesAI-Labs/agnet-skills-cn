@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icassp camera ready for this task
   - Help me apply icassp camera ready to my current project
-name_zh: "Icassp 终稿准备"
-description_zh: >-
-  Icassp 终稿准备：面向ICASSP的学术投稿与评审技能，围绕Icassp 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 最终版准备"
+description_zh: "准备 ICASSP 录用论文的 IEEE Xplore 出版材料：最终 4+1 页 PDF、IEEE PDF eXpress 校验、IEEE 电子版权表，在不改变已录用结论的前提下整合审稿人要求的修改，并处理注册、现场报告和开放获取选项。"
 examples_zh:
-  - 使用Icassp 终稿准备处理此任务
-  - 帮我将Icassp 终稿准备应用到当前项目中
+  - "ICASSP 论文录用了，帮我做最终版检查：4+1 页、PDF eXpress 和版权表"
+  - "审稿人要求补一个小实验，ICASSP camera-ready 怎么加进去又不改变原结论？"
 ---
 
 # ICASSP Camera Ready

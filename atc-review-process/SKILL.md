@@ -16,11 +16,10 @@ examples:
   - Use atc review process for this task
   - Help me apply atc review process to my current project
 name_zh: "ATC 审稿流程"
-description_zh: >-
-  ATC 审稿流程：面向ATC的学术投稿与评审技能，围绕ATC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ATC 的两轮评审模型、首轮只读前两页的规则、首轮六类拒稿标准、72 小时作者答复、双盲、带 shepherd 的有条件录用与口头/海报展示，并说明它与 OSDI/SOSP/NSDI 的差异。"
 examples_zh:
-  - 使用ATC 审稿流程处理此任务
-  - 帮我将ATC 审稿流程应用到当前项目中
+  - "ATC 的首轮只看前两页是什么意思，评审流程怎么走？"
+  - "ATC 的有条件录用和 shepherd 机制是什么，我该怎么准备？"
 ---
 
 # ATC Review Process

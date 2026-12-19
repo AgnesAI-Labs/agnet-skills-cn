@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobisys author response for this task
   - Help me apply mobisys author response to my current project
-name_zh: "Mobisys 作者回复"
-description_zh: >-
-  Mobisys 作者回复：面向MobiSys的学术投稿与评审技能，围绕Mobisys 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 审稿回复"
+description_zh: "MobiSys 第二轮评审结果公布后起草审稿回复：严格限定在纠正事实错误和回答审稿人具体问题，只补充直接相关的新结果，如实承诺 camera-ready 能完成的工作，控制在 500 词内，并给领域主席一个清晰的录用理由。"
 examples_zh:
-  - 使用Mobisys 作者回复处理此任务
-  - 帮我将Mobisys 作者回复应用到当前项目中
+  - "MobiSys 的 rebuttal 只有 500 词，帮我按纠正事实错误和回答问题的范围写一版"
+  - "审稿人问了一个具体问题，我们来不及补实验，MobiSys 回复里该怎么诚实地承诺 camera-ready 补"
 ---
 
 # MobiSys Author Response

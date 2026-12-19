@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eacl author response for this task
   - Help me apply eacl author response to my current project
-name_zh: "EACL 作者回复"
-description_zh: >-
-  EACL 作者回复：面向EACL的学术投稿与评审技能，围绕EACL 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EACL 审稿回复"
+description_zh: "在 ACL Rolling Review 的审稿回复窗口为 EACL 稿件撰写作者答复：梳理审稿人意见、面向写 meta-review 的 action editor 组织回应、回应 NLP 常见质疑、安排窗口内补实验，并判断各处回复优先级。"
 examples_zh:
-  - 使用EACL 作者回复处理此任务
-  - 帮我将EACL 作者回复应用到当前项目中
+  - "EACL 的 ARR 审稿意见出来了，帮我分类整理并起草给审稿人和 action editor 的作者答复"
+  - "审稿人说我的多语言基线不够强，在 EACL rebuttal 窗口里我该怎么回应并补一个实验？"
 ---
 
 # EACL Author Response

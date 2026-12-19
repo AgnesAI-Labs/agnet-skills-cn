@@ -17,12 +17,11 @@ tags:
 examples:
   - Use international conference on computer aided verification for this task
   - Help me apply international conference on computer aided verification to my current project
-name_zh: "国际会议计算机 AIDED 验证"
-description_zh: >-
-  国际会议计算机 AIDED 验证：面向计算机科学会议的学术投稿与评审技能，围绕国际会议计算机 AIDED 验证提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CAV 形式验证会议匹配"
+description_zh: "判断验证、模型检验、SMT、定理证明、程序合成与形式化方法工具论文是否适合投 CAV：看重形式化正确性与工具或基准证据，并给出投稿周期检查、审稿回复准备和直接拒稿风险。"
 examples_zh:
-  - 使用国际会议计算机 AIDED 验证处理此任务
-  - 帮我将国际会议计算机 AIDED 验证应用到当前项目中
+  - "我的模型检验工具论文适合投 CAV 吗？"
+  - "帮我按 CAV 的标准评估这篇程序合成工作的工具证据"
 ---
 
 # International Conference on Computer Aided Verification (CAV)

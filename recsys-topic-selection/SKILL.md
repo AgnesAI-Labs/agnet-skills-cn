@@ -15,12 +15,11 @@ tags:
 examples:
   - Use recsys topic selection for this task
   - Help me apply recsys topic selection to my current project
-name_zh: "Recsys 选题定位"
-description_zh: >-
-  Recsys 选题定位：面向RecSys的学术投稿与评审技能，围绕Recsys 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 选题定位"
+description_zh: "判断项目是否真正契合 ACM RecSys 并选择投稿轨道：确认核心贡献确实属于推荐问题而非仅能应用于推荐，并给出在 RecSys、SIGIR、KDD、WSDM、TheWebConf、UAI、CHI 及通用机器学习会议之间的分流建议。"
 examples_zh:
-  - 使用Recsys 选题定位处理此任务
-  - 帮我将Recsys 选题定位应用到当前项目中
+  - "我这个排序方法主要是通用检索算法，应该投 RecSys 还是 SIGIR、KDD？"
+  - "帮我看这篇推荐公平性研究算不算真正的 RecSys 选题，该走哪个轨道？"
 ---
 
 # RecSys Topic Selection

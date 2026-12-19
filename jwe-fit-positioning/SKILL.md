@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jwe fit positioning for this task
   - Help me apply jwe fit positioning to my current project
-name_zh: "JWE 契合度定位"
-description_zh: >-
-  JWE 契合度定位：面向Journal of World Economy的学术投稿与评审技能，围绕JWE 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济匹配与定位"
+description_zh: "判断稿件的国际或开放经济维度是否真正撑得起《世界经济》，还是实为国内论文应改投《金融研究》《中国工业经济》或《经济研究》；核心检验是去掉开放或外部维度后文章是否还成立。适合动笔前先做。"
 examples_zh:
-  - 使用JWE 契合度定位处理此任务
-  - 帮我将JWE 契合度定位应用到当前项目中
+  - "帮我把开放维度拿掉后，这篇稿子还成立吗？适不适合投《世界经济》"
+  - "题目里有国际字样但内容像国内实证，帮我判断该投《世界经济》还是改投"
 ---
 
 # 对口判断与定位（jwe-fit-positioning）

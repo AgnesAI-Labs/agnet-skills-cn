@@ -18,12 +18,11 @@ tags:
 examples:
   - Use international conference on principles of knowledge representation and reasoning for this task
   - Help me apply international conference on principles of knowledge representation and reasoning to my current project
-name_zh: "国际会议 Principles Knowledge Representation Reasoning"
-description_zh: >-
-  国际会议 Principles Knowledge Representation Reasoning：面向计算机科学会议的学术投稿与评审技能，围绕国际会议 Principles Knowledge Representation Reasoning提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "KR 知识表示与推理会议匹配"
+description_zh: "判断逻辑、推理、本体、非单调推理、论辩和可解释符号 AI 论文是否适合投 KR：要求表示承诺与形式语义处于核心位置，并梳理投稿周期检查、审稿回复准备与桌拒风险。"
 examples_zh:
-  - 使用国际会议 Principles Knowledge Representation Reasoning处理此任务
-  - 帮我将国际会议 Principles Knowledge Representation Reasoning应用到当前项目中
+  - "我的非单调推理论文适合投 KR 吗？"
+  - "按 KR 对形式语义的要求帮我评估这篇论辩框架工作的定位"
 ---
 
 # International Conference on Principles of Knowledge Representation and Reasoning (KR)

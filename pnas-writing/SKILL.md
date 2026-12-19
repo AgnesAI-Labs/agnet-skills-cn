@@ -13,12 +13,11 @@ tags:
 examples:
   - Use pnas writing for this task
   - Help me apply pnas writing to my current project
-name_zh: "PNAS 编写"
-description_zh: >-
-  PNAS 编写：面向PNAS的学术投稿与评审技能，围绕PNAS 编写提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS 写作规范"
+description_zh: "组织 PNAS 正文结构并守住篇幅：按标题、意义声明、摘要、引言、结果、讨论、正文内 Materials and Methods 和参考文献的固定顺序排稿，选好学科分类（生物/物理/社会）与关键词。"
 examples_zh:
-  - 使用PNAS 编写处理此任务
-  - 帮我将PNAS 编写应用到当前项目中
+  - "帮我按 PNAS 的顺序检查正文，Methods 该不该留在正文里？"
+  - "PNAS 要求选 Classification 和 keywords，我该填哪个大类和小类？"
 ---
 
 # Main-Text Writing & Structure (pnas-writing)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jue literature positioning for this task
   - Help me apply jue literature positioning to my current project
-name_zh: "JUE 文献定位"
-description_zh: >-
-  JUE 文献定位：面向Journal of Urban Economics的学术投稿与评审技能，围绕JUE 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "城市经济学杂志文献定位"
+description_zh: "讲清《城市经济学杂志》（JUE）稿件相对城市经济学前沿的边际贡献，把论文放到集聚、住房、排序、交通、地方公共财政或地方政策等正确文献脉络中，而不是泛泛说文献未研究某城市。"
 examples_zh:
-  - 使用JUE 文献定位处理此任务
-  - 帮我将JUE 文献定位应用到当前项目中
+  - "我的 JUE 稿子贡献写得太模糊，帮我定位到住房供给这条文献并说清新在哪"
+  - "审稿人说这跟 Rosen-Roback 框架已有含义重复，帮我重写贡献定位"
 ---
 
 # Literature Positioning (jue-literature-positioning)

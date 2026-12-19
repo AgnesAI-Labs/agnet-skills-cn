@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing api abuse detection with rate limiting for this task
   - Help me apply implementing api abuse detection with rate limiting to my current project
-name_zh: "实施 API 滥用检测速率限制"
-description_zh: >-
-  实施 API 滥用检测速率限制：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "基于限流的 API 滥用检测"
+description_zh: "使用 Redis 支撑的令牌桶、滑动窗口和固定窗口算法实现 API 滥用检测与限流，并支持在检测到攻击时自动收紧、正常流量时放宽的自适应限制，防范 DDoS、暴力破解、撞库与爬虫滥用。"
 examples_zh:
-  - 使用实施 API 滥用检测速率限制处理此任务
-  - 帮我将实施 API 滥用检测速率限制应用到当前项目中
+  - "用 Redis 实现令牌桶限流中间件，并给登录接口加自适应阈值应对撞库"
+  - "设计一套滑动窗口限流策略，区分正常爬虫和恶意 API 滥用"
 ---
 
 # Implementing API Abuse Detection with Rate Limiting

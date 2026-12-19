@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aaai artifact evaluation for this task
   - Help me apply aaai artifact evaluation to my current project
-name_zh: "AAAI 制品评估"
-description_zh: >-
-  AAAI 制品评估：面向AAAI的学术投稿与评审技能，围绕AAAI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI 产物评估"
+description_zh: "为 AAAI 投稿打包代码、数据、多媒体附录、技术附录和可复现证据，并规划录用后的公开产物发布。强调双盲匿名、补充材料提交即不可更改、ZIP 完整性以及供非深度学习背景审稿人快速查看的说明。"
 examples_zh:
-  - 使用AAAI 制品评估处理此任务
-  - 帮我将AAAI 制品评估应用到当前项目中
+  - "帮我按 AAAI 要求整理代码和数据 ZIP，确保双盲审查时不含作者信息"
+  - "我的 AAAI 补充材料里有路径和仓库历史，提交前该怎么清理并检查完整性？"
 ---
 
 # AAAI Artifact Evaluation

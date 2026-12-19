@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmcb submission for this task
   - Help me apply jmcb submission to my current project
-name_zh: "JMCB 投稿"
-description_zh: >-
-  JMCB 投稿：面向Journal of Money Credit and Banking的学术投稿与评审技能，围绕JMCB 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币信贷与银行杂志投稿检查"
+description_zh: "通过 Editorial Express 做 JMCB 投稿前检查：约 40 页篇幅建议、投稿费、标题页和格式规则、受限银行数据的豁免申请以及期刊引用体例。"
 examples_zh:
-  - 使用JMCB 投稿处理此任务
-  - 帮我将JMCB 投稿应用到当前项目中
+  - "明天要交 JMCB，帮我核对 Editorial Express 上的篇幅、费用和标题页格式"
+  - "我用的是受限监管数据，帮我准备 JMCB 的数据豁免申请和投稿材料"
 ---
 
 # Submission Preflight (jmcb-submission)

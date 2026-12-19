@@ -16,11 +16,10 @@ examples:
   - Use tacas review process for this task
   - Help me apply tacas review process to my current project
 name_zh: "TACAS 审稿流程"
-description_zh: >-
-  TACAS 审稿流程：面向TACAS的学术投稿与评审技能，围绕TACAS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 TACAS（ETAPS）投稿如何评审：按论文类别决定盲审模式（研究论文双盲、工具与案例论文单盲）、每年一轮 PC 评审加简短审稿回复、工具论文并行强制制品评估，以及录用决定与 CAV 和期刊评审的差异。"
 examples_zh:
-  - 使用TACAS 审稿流程处理此任务
-  - 帮我将TACAS 审稿流程应用到当前项目中
+  - "TACAS 的评审是双盲还是单盲？按我的工具论文类别解释一下流程"
+  - "TACAS 决定信里的意见该怎么理解，并行制品评估在录用里占多大权重"
 ---
 
 # TACAS Review Process

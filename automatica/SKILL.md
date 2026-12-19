@@ -13,12 +13,11 @@ tags:
 examples:
   - Use automatica for this task
   - Help me apply automatica to my current project
-name_zh: "Automatica 技能"
-description_zh: >-
-  Automatica 技能：面向工程与技术期刊的学术投稿与评审技能，围绕Automatica 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Automatica 期刊匹配"
+description_zh: "判断系统与控制领域稿件是否适合 IFAC 旗舰刊 Automatica，考察理论保证下的方法贡献广度与深度、控制估计优化等主题匹配、与 TAC 的分流及桌拒风险。"
 examples_zh:
-  - 使用Automatica 技能处理此任务
-  - 帮我将Automatica 技能应用到当前项目中
+  - "我这篇带稳定性证明的控制论文更适合投 Automatica 还是 TAC？"
+  - "帮我按 Automatica 的理论严谨性要求审查论文贡献定位"
 ---
 
 # Automatica (automatica)

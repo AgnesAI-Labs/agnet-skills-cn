@@ -15,12 +15,11 @@ tags:
 examples:
   - Use scanning containers with trivy in cicd for this task
   - Help me apply scanning containers with trivy in cicd to my current project
-name_zh: "扫描容器 Trivy CI/CD"
-description_zh: >-
-  扫描容器 Trivy CI/CD：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CI/CD 集成 Trivy 容器扫描"
+description_zh: "把 Aqua Security 的 Trivy 集成进 CI/CD 流水线，扫描容器镜像的 OS 包与依赖 CVE、Dockerfile 错误配置及文件系统或 Git 仓库问题，并按严重级别设置质量门禁阻止有漏洞的镜像推送。"
 examples_zh:
-  - 使用扫描容器 Trivy CI/CD处理此任务
-  - 帮我将扫描容器 Trivy CI/CD应用到当前项目中
+  - "帮我把 Trivy 加到 GitHub Actions 里，出现高危 CVE 时就阻断镜像推送"
+  - "给我们的 CI 流水线加一个 Trivy 质量门禁，只允许无严重漏洞的镜像推仓库"
 ---
 
 # Scanning Containers with Trivy in CI/CD

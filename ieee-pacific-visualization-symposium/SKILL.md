@@ -16,12 +16,11 @@ tags:
 examples:
   - Use ieee pacific visualization symposium for this task
   - Help me apply ieee pacific visualization symposium to my current project
-name_zh: "IEEE Pacific 可视化研讨会"
-description_zh: >-
-  IEEE Pacific 可视化研讨会：面向计算机科学会议的学术投稿与评审技能，围绕IEEE Pacific 可视化研讨会提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PacificVis 投稿适配"
+description_zh: "评估可视化论文与 IEEE 太平洋可视化研讨会（PacificVis）的契合度，面向亚太社区的可视化与可视分析研究，强调视觉设计质量和有针对性的评估。"
 examples_zh:
-  - 使用IEEE Pacific 可视化研讨会处理此任务
-  - 帮我将IEEE Pacific 可视化研讨会应用到当前项目中
+  - "我的可视分析系统论文适合投 PacificVis 吗？"
+  - "按 PacificVis 的偏好检查这篇可视化的设计和评估"
 ---
 
 # IEEE Pacific Visualization Symposium (PacificVis)

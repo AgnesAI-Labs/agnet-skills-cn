@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acmmm camera ready for this task
   - Help me apply acmmm camera ready to my current project
-name_zh: "ACMMM 终稿准备"
-description_zh: >-
-  ACMMM 终稿准备：面向ACM MM的学术投稿与评审技能，围绕ACMMM 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 最终版准备"
+description_zh: "录用后把 ACM MM 评审版转成 ACM Digital Library 正式版本：安全解除匿名、完成 ACM 版权表与 CCS 分类、满足 sigconf 排版规范、发布代码数据获取可复现徽章、完成注册并规划口头或海报报告。"
 examples_zh:
-  - 使用ACMMM 终稿准备处理此任务
-  - 帮我将ACMMM 终稿准备应用到当前项目中
+  - "ACM MM 录用了，帮我列一份 camera-ready 的去匿名和版权表检查清单"
+  - "最终版要提交 ACM 版权表和 CCS concepts，具体怎么填？"
 ---
 
 # ACM MM Camera-Ready

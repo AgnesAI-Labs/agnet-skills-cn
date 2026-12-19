@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx numbers compliance java for this task
   - Help me apply telnyx numbers compliance java to my current project
-name_zh: "Telnyx 号码合规 Java"
-description_zh: >-
-  Telnyx 号码合规 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码合规管理（Java）"
+description_zh: "Telnyx Java SDK 示例，管理号码的监管要求（regulatory requirements）、号码包（number bundles）、证明文件和已验证号码，用于合规审核，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
-  - 使用Telnyx 号码合规 Java处理此任务
-  - 帮我将Telnyx 号码合规 Java应用到当前项目中
+  - "用 Java SDK 查看这个号码需要的监管要求并上传证明文件"
+  - "用 Java SDK，提交号码包并查询已验证号码的合规审核状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

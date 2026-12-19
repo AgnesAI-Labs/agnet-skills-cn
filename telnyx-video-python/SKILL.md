@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx video python for this task
   - Help me apply telnyx video python to my current project
-name_zh: "Telnyx 视频 Python"
-description_zh: >-
-  Telnyx 视频 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 视频会议室（Python）"
+description_zh: "用 Python SDK 创建和管理 Telnyx 视频房间，完成房间资源的新增、列表查询、状态查看与删除，用于实时视频通信应用。"
 examples_zh:
-  - 使用Telnyx 视频 Python处理此任务
-  - 帮我将Telnyx 视频 Python应用到当前项目中
+  - "用 Python SDK 创建一个 Telnyx 视频房间"
+  - "帮我看下用 Python 管理视频房间列表和删除的写法"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeea workflow for this task
   - Help me apply jeea workflow to my current project
-name_zh: "JEEA 工作流程"
-description_zh: >-
-  JEEA 工作流程：面向Journal of the European Economic Association的学术投稿与评审技能，围绕JEEA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲经济学会杂志项目流程"
+description_zh: "JEEA 投稿流程的路由器，按选题、识别、模型、稳健性、图表、投稿到审稿回复的阶段，判断下一步该调用哪个 jeea 子技能，并说明各环节的先后关系。"
 examples_zh:
-  - 使用JEEA 工作流程处理此任务
-  - 帮我将JEEA 工作流程应用到当前项目中
+  - "我准备投 JEEA，帮我梳理从选题到回复审稿的完整流程"
+  - "正在改 JEEA 稿件，不确定下一步该做识别检验还是图表"
 ---
 
 # JEEA Workflow Router (jeea-workflow)

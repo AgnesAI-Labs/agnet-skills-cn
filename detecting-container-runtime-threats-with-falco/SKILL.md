@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting container runtime threats with falco for this task
   - Help me apply detecting container runtime threats with falco to my current project
-name_zh: "检测容器运行时威胁 Falco"
-description_zh: >-
-  检测容器运行时威胁 Falco：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Falco 容器运行时威胁部署"
+description_zh: "在 Kubernetes 和 Docker 中部署并运维使用现代 eBPF 驱动的 Falco，涵盖驱动选型、Helm 安装、告警输出渠道以及内置规则集，可检测容器逃逸、命名空间滥用、特权挂载和异常系统调用。"
 examples_zh:
-  - 使用检测容器运行时威胁 Falco处理此任务
-  - 帮我将检测容器运行时威胁 Falco应用到当前项目中
+  - "帮我在 Kubernetes 集群上用 Helm 部署 Falco 并选用 modern eBPF 驱动"
+  - "把 Falco 告警通过 Falcosidekick 转发到 SIEM"
 ---
 # Detecting Container Runtime Threats with Falco
 

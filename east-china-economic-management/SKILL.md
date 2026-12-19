@@ -16,12 +16,11 @@ tags:
 examples:
   - Use east china economic management for this task
   - Help me apply east china economic management to my current project
-name_zh: "EAST CHINA 经济管理"
-description_zh: >-
-  EAST CHINA 经济管理：面向中文社会科学期刊的学术投稿与评审技能，围绕EAST CHINA 经济管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "华东经济管理投稿定位"
+description_zh: "面向《华东经济管理》的中文经管稿件选刊与改写：判断区域发展、产业升级、企业管理或数字化转型等选题是否契合该刊，核对摘要与格式体例、约 1–3 个月的审稿周期，并识别高频拒稿风险。"
 examples_zh:
-  - 使用EAST CHINA 经济管理处理此任务
-  - 帮我将EAST CHINA 经济管理应用到当前项目中
+  - "我这篇长三角产业升级的论文适不适合投《华东经济管理》？"
+  - "帮我把这篇通用经管稿改写成《华东经济管理》更接受的叙事，并检查摘要格式"
 ---
 
 # 《华东经济管理》投稿（east-china-economic-management）

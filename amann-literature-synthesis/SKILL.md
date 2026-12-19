@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amann literature synthesis for this task
   - Help me apply amann literature synthesis to my current project
-name_zh: "AMANN 文献 Synthesis"
-description_zh: >-
-  AMANN 文献 Synthesis：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN 文献 Synthesis提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴文献综合"
+description_zh: "为管理学会年鉴综述系统检索、编码和综合管理与组织文献，涵盖检索与覆盖方法论以及叙述性、系统性和文献计量式整合方法的选择，产出文献语料和综合笔记。"
 examples_zh:
-  - 使用AMANN 文献 Synthesis处理此任务
-  - 帮我将AMANN 文献 Synthesis应用到当前项目中
+  - "帮我给这个管理学研究领域设计一套可复查的检索与编码流程"
+  - "我的 Annals 综述该做叙述性、系统性还是文献计量整合，帮我判断"
 ---
 
 # Literature Synthesis Methodology (amann-literature-synthesis)

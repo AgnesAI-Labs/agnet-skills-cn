@@ -17,12 +17,11 @@ tags:
 examples:
   - Use winter conference on applications of computer vision for this task
   - Help me apply winter conference on applications of computer vision to my current project
-name_zh: "Winter 会议应用计算机视觉"
-description_zh: >-
-  Winter 会议应用计算机视觉：面向计算机科学会议的学术投稿与评审技能，围绕Winter 会议应用计算机视觉提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WACV 计算机视觉应用会议匹配"
+description_zh: "面向 IEEE/CVF 冬季计算机视觉应用大会（WACV）的投稿匹配与改写工具，说明该会应用型视觉研究的定位、框架搭建、证据门槛、投稿周期检查、审稿回复策略和直接拒稿风险。"
 examples_zh:
-  - 使用Winter 会议应用计算机视觉处理此任务
-  - 帮我将Winter 会议应用计算机视觉应用到当前项目中
+  - "帮我评估这篇视觉检测论文投 WACV 合不合适，还是该冲 CVPR"
+  - "按 WACV 审稿人的习惯，帮我看看需要补哪些应用验证和 rebuttal 准备"
 ---
 
 # IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)

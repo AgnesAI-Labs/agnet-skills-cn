@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asplos review process for this task
   - Help me apply asplos review process to my current project
-name_zh: "Asplos 审稿流程"
-description_zh: >-
-  Asplos 审稿流程：面向ASPLOS的学术投稿与评审技能，围绕Asplos 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 审稿流程"
+description_zh: "解释 ASPLOS 投稿将如何被评审：只读前两页的快速评审筛选、完整双匿名评审、作者答复窗口、Accept/Major Revision/Reject 结果、修订稿按投稿重新评审，以及作者在各阶段真正能施加影响的地方。"
 examples_zh:
-  - 使用Asplos 审稿流程处理此任务
-  - 帮我将Asplos 审稿流程应用到当前项目中
+  - "ASPLOS 只读前两页的 rapid review 会筛掉什么，我的引言前两页该怎么写？"
+  - "ASPLOS 的 Major Revision 重新评审怎么进行，作者在哪些阶段有影响力？"
 ---
 
 # ASPLOS Review Process

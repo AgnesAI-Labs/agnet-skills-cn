@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cte mechanism for this task
   - Help me apply cte mechanism to my current project
-name_zh: "CTE 机制"
-description_zh: >-
-  CTE 机制：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE 机制提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济机制分析"
+description_zh: "补足《财贸经济》实证稿件的可识别渠道机制分析，打破“政策黑箱”：把机制落到企业、银行、地方政府、居民或市场的可观测行为，用中介/调节、替换机制变量或跨子样本对比三条路径，并配以理论与已有财经文献论证，避免停留在“促进高质量发展”式口号。"
 examples_zh:
-  - 使用CTE 机制处理此任务
-  - 帮我将CTE 机制应用到当前项目中
+  - "审稿人说我的《财贸经济》论文缺机制分析，帮我设计融资约束和现金流两条渠道的检验"
+  - "机制部分怎么从口号改写成能识别的企业行为渠道，并用子样本差异佐证？"
 ---
 
 # 机制分析（cte-mechanism）

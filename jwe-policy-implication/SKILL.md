@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jwe policy implication for this task
   - Help me apply jwe policy implication to my current project
-name_zh: "JWE 政策启示"
-description_zh: >-
-  JWE 政策启示：面向Journal of World Economy的学术投稿与评审技能，围绕JWE 政策启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济政策含义"
+description_zh: "撰写《世界经济》稿件的政策含义：落在贸易、汇率、资本账户、产业开放和全球价值链等对外开放政策工具上，每条建议由本文识别的机制或边界推出，而不是国内操作清单。结果、渠道和异质性确定后使用。"
 examples_zh:
-  - 使用JWE 政策启示处理此任务
-  - 帮我将JWE 政策启示应用到当前项目中
+  - "文末政策建议写成了加强完善推进的清单，帮我改成对外开放政策层面的含义"
+  - "帮我根据关税转嫁的识别结果，提炼针对中间品关税谈判的政策建议"
 ---
 
 # 开放政策含义（jwe-policy-implication）

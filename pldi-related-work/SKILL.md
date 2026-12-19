@@ -16,11 +16,10 @@ examples:
   - Use pldi related work for this task
   - Help me apply pldi related work to my current project
 name_zh: "PLDI 相关工作"
-description_zh: >-
-  PLDI 相关工作：面向PLDI的学术投稿与评审技能，围绕PLDI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 PLDI 论文做相关工作定位：针对 PLDI/POPL/OOPSLA/ICFP 近几届工作和系统邻居逐条写出技术差异，按 PACMPL 期刊形式引用同期论文，并在定稿前用 dblp 核实每条会议归属。"
 examples_zh:
-  - 使用PLDI 相关工作处理此任务
-  - 帮我将PLDI 相关工作应用到当前项目中
+  - "帮我把 PLDI 论文的相关工作改写成每条引用都带机制差异的段落"
+  - "检查我的 PLDI 参考文献是否按 PACMPL 期刊形式著录并在 dblp 上核实"
 ---
 
 # PLDI Related Work

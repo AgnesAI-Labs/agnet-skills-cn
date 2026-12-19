@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ajs data and transparency for this task
   - Help me apply ajs data and transparency to my current project
-name_zh: "AJS 数据与透明度"
-description_zh: >-
-  AJS 数据与透明度：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 数据与透明度提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志数据透明与共享"
+description_zh: "处理 AJS 稿件的数据文档、共享与保密问题；AJS 并未像 APSR、AJPS 那样明示强制编辑复核的复现包，技能帮助撰写透明文档、在伦理允许范围内共享，并提醒核对最新政策避免夸大要求。"
 examples_zh:
-  - 使用AJS 数据与透明度处理此任务
-  - 帮我将AJS 数据与透明度应用到当前项目中
+  - "AJS 到底要不要交公开的复现数据包，帮我把数据文档和可用性声明写规范"
+  - "我的访谈数据涉及受访者隐私，帮我判断哪些材料能共享、哪些要脱敏"
 ---
 
 # Data & Transparency (ajs-data-and-transparency)

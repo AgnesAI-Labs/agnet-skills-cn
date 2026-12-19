@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the lancet psychiatry for this task
   - Help me apply the lancet psychiatry to my current project
-name_zh: "Lancet 精神"
-description_zh: >-
-  Lancet 精神：面向临床医学期刊的学术投稿与评审技能，围绕Lancet 精神提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀精神病学期刊匹配"
+description_zh: "衡量精神病学或心理健康稿件是否适合投《柳叶刀精神病学》：覆盖心境、焦虑、精神病性与神经发育障碍、成瘾及儿童青少年与老年精神医学，偏好改变实践或政策的随机试验与人群研究，核查报告规范与注册。"
 examples_zh:
-  - 使用Lancet 精神处理此任务
-  - 帮我将Lancet 精神应用到当前项目中
+  - "这篇青少年抑郁症干预试验适合投 The Lancet Psychiatry 吗"
+  - "按《柳叶刀精神病学》的报告规范和注册要求帮我检查这篇心理健康人群研究"
 ---
 
 # The Lancet Psychiatry (the-lancet-psychiatry)

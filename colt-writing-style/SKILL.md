@@ -14,12 +14,11 @@ tags:
 examples:
   - Use colt writing style for this task
   - Help me apply colt writing style to my current project
-name_zh: "COLT 写作风格"
-description_zh: >-
-  COLT 写作风格：面向COLT的学术投稿与评审技能，围绕COLT 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLT 写作规范"
+description_zh: "按 COLT 定理优先风格修改论文：先给形式化设定再给结果，定理先非正式后正式陈述，用证明概览卖出技术，管理量词与常数，并把论证主线装进 12 页 PMLR 格式正文。"
 examples_zh:
-  - 使用COLT 写作风格处理此任务
-  - 帮我将COLT 写作风格应用到当前项目中
+  - "帮我按 COLT 风格重写引言和主定理陈述，先给形式化模型再写定理"
+  - "帮我检查 COLT 论文的证明概览有没有讲清新意，并把主线压进 12 页"
 ---
 
 # COLT Writing Style

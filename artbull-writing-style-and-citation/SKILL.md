@@ -15,12 +15,11 @@ tags:
 examples:
   - Use artbull writing style and citation for this task
   - Help me apply artbull writing style and citation to my current project
-name_zh: "Artbull 写作风格引用"
-description_zh: >-
-  Artbull 写作风格引用：面向THE ART Bulletin的学术投稿与评审技能，围绕Artbull 写作风格引用提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "艺术通报写作风格与引注"
+description_zh: "按《芝加哥手册》和 CAA 出版风格指南打磨《艺术通报》文章的文字与引注：使用尾注而非脚注、完整规范的图注与来源行、对作品媒介和制作精确表述，并保持注释一致。"
 examples_zh:
-  - 使用Artbull 写作风格引用处理此任务
-  - 帮我将Artbull 写作风格引用应用到当前项目中
+  - "帮我把艺术通报稿件的引注改成芝加哥尾注格式，并统一图注和版权行"
+  - "我的艺术通报稿件里有些引注格式不一致，按 CAA 风格指南检查一遍"
 ---
 
 # Writing Style & Citation (artbull-writing-style-and-citation)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing cobaltstrike malleable c2 profiles for this task
   - Help me apply analyzing cobaltstrike malleable c2 profiles to my current project
-name_zh: "分析 Cobaltstrike 可塑 C2 配置"
-description_zh: >-
-  分析 Cobaltstrike 可塑 C2 配置：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Malleable C2 配置文件分析"
+description_zh: "用 dissect.cobaltstrike 和 pyMalleableC2 解析 Cobalt Strike Malleable C2 配置文件及 Beacon 配置，提取 HTTP/DNS 转换规则、URI、请求头、睡眠与抖动设置和进程注入行为，并据此生成网络检测签名。"
 examples_zh:
-  - 使用分析 Cobaltstrike 可塑 C2 配置处理此任务
-  - 帮我将分析 Cobaltstrike 可塑 C2 配置应用到当前项目中
+  - "拿到一个 Malleable C2 profile，帮我提取 URI 模式和 HTTP 头用于写检测规则"
+  - "用 pyMalleableC2 解析这个 profile 的注入行为和 sleep/jitter 设置"
 ---
 # Analyzing CobaltStrike Malleable C2 Profiles
 

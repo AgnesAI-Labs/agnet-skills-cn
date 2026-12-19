@@ -15,12 +15,11 @@ tags:
 examples:
   - Use finman empirical design for this task
   - Help me apply finman empirical design to my current project
-name_zh: "Finman 实证设计"
-description_zh: >-
-  Finman 实证设计：面向Financial Management的学术投稿与评审技能，围绕Finman 实证设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理实证设计"
+description_zh: "加固 Financial Management 稿件的实证数据层，检查 CRSP、Compustat 等样本筛选与幸存者偏差、关键变量定义、面板结构和标准误聚类是否经得起审稿人复现，在识别策略之前先把数据基础做扎实。"
 examples_zh:
-  - 使用Finman 实证设计处理此任务
-  - 帮我将Finman 实证设计应用到当前项目中
+  - "帮我审查这篇 FMA 投稿的 Compustat 样本筛选和面板设定有没有漏洞"
+  - "审稿人质疑我的标准误聚类，怎么重新论证 Financial Management 稿件的实证设计？"
 ---
 
 # Empirical Design (finman-empirical-design)

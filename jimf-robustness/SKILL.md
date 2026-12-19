@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jimf robustness for this task
   - Help me apply jimf robustness to my current project
-name_zh: "JIMF 稳健性"
-description_zh: >-
-  JIMF 稳健性：面向Journal of International Money and Finance的学术投稿与评审技能，围绕JIMF 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际货币与金融杂志稳健性检验"
+description_zh: "设计按威胁组织的 JIMF 稳健性检验：样本、时期、制度、测量与推断选择，针对单一危机事件、美国主导、制度依赖和跨国相关性等国际金融威胁逐项回应。"
 examples_zh:
-  - 使用JIMF 稳健性处理此任务
-  - 帮我将JIMF 稳健性应用到当前项目中
+  - "帮我设计 JIMF 稳健性检验，覆盖全球金融危机时期、美国样本和替代汇率口径"
+  - "审稿人问标准误是否考虑了跨国相关，帮我补上双向聚类等推断检验"
 ---
 
 # Robustness Strategy (jimf-robustness)

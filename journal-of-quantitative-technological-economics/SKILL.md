@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of quantitative technological economics for this task
   - Help me apply journal of quantitative technological economics to my current project
-name_zh: "期刊 Quantitative Technological 经济"
-description_zh: >-
-  期刊 Quantitative Technological 经济：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊 Quantitative Technological 经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究期刊匹配"
+description_zh: "判断数量经济学与技术经济学稿件是否适合《数量经济技术经济研究》，覆盖计量方法应用、宏观预测、投入产出与 CGE、生产率效率测度和技术创新评价，强调测度透明与方法应用价值，并说明投稿前体例核对。"
 examples_zh:
-  - 使用期刊 Quantitative Technological 经济处理此任务
-  - 帮我将期刊 Quantitative Technological 经济应用到当前项目中
+  - "这篇全要素生产率测度的稿子适合投《数量经济技术经济研究》吗？"
+  - "按《数量经济技术经济研究》的要求检查指标构造和测度敏感性"
 ---
 
 # 《数量经济技术经济研究》投稿（journal-of-quantitative-technological-economics）

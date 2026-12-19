@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aistats supplementary for this task
   - Help me apply aistats supplementary to my current project
-name_zh: "Aistats 补充材料"
-description_zh: >-
-  Aistats 补充材料：面向AISTATS的学术投稿与评审技能，围绕Aistats 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 补充材料"
+description_zh: "在截止时间、大小、匿名和审稿人酌情查阅的约束下准备 AISTATS 补充材料：定理证明、推导、额外消融、仿真细节、数据说明与匿名代码归档，并合理安排理论与实验论文在正文和补充之间的分配。"
 examples_zh:
-  - 使用Aistats 补充材料处理此任务
-  - 帮我将Aistats 补充材料应用到当前项目中
+  - "帮我把 AISTATS 的完整定理证明和额外实验整理成匿名补充附录"
+  - "补充材料的截止时间和大小限制是什么？代码该怎么单独打包上传？"
 ---
 
 # AISTATS Supplementary

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx whatsapp ruby for this task
   - Help me apply telnyx whatsapp ruby to my current project
-name_zh: "Telnyx WhatsApp Ruby 接口"
-description_zh: >-
-  Telnyx WhatsApp Ruby 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WhatsApp 消息（Ruby）"
+description_zh: "Ruby 客户端发送 WhatsApp 消息并管理 Telnyx WhatsApp 模板、WABA 与号码配置。"
 examples_zh:
-  - 使用Telnyx WhatsApp Ruby 接口处理此任务
-  - 帮我将Telnyx WhatsApp Ruby 接口应用到当前项目中
+  - "Ruby 里怎么通过 Telnyx 发 WhatsApp 消息"
+  - "用 Ruby SDK 创建和管理 WhatsApp 模板"
 ---
 
 # Telnyx WhatsApp Business API - Ruby

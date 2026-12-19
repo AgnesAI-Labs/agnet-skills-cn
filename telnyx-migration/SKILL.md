@@ -14,12 +14,11 @@ tags:
 examples:
   - Use telnyx migration for this task
   - Help me apply telnyx migration to my current project
-name_zh: "Telnyx 移民"
-description_zh: >-
-  Telnyx 移民：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 迁移规划"
+description_zh: "规划从 Twilio、Bandwidth、Vonage 等供应商迁移到 Telnyx：用 telnyx-migrate CLI 扫描代码库并归类 IVR、呼叫转移、队列、SMS、WhatsApp、语音 AI 等流程，生成 agent 提示词、迁移指南和成本报告。"
 examples_zh:
-  - 使用Telnyx 移民处理此任务
-  - 帮我将Telnyx 移民应用到当前项目中
+  - "帮我评估从 Twilio 迁移到 Telnyx 要改哪些代码和大概多少成本"
+  - "扫描这个仓库并生成从 Vonage 和 SignalWire 迁到 Telnyx 的迁移指南"
 ---
 
 # Plan a migration to Telnyx

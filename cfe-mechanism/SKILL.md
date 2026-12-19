@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cfe mechanism for this task
   - Help me apply cfe mechanism to my current project
-name_zh: "CFE 机制"
-description_zh: >-
-  CFE 机制：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE 机制提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究机制分析"
+description_zh: "为《财经研究》实证稿件设计机制分析：该刊实证投稿几乎必备机制检验，需在路径 A/B/C 之间选择，遵循时间一致性与可证伪性原则，排除竞争性解释，并按本刊惯例把机制独立成节并写好机制表解读。"
 examples_zh:
-  - 使用CFE 机制处理此任务
-  - 帮我将CFE 机制应用到当前项目中
+  - "主回归稳健但没有机制，帮我按《财经研究》的惯例设计机制检验"
+  - "只跑了 Sobel 检验，审稿人追问为什么会有这个效应，该怎么补？"
 ---
 
 # 机制分析（cfe-mechanism）

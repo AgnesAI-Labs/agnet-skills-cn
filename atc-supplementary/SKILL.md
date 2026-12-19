@@ -15,11 +15,10 @@ examples:
   - Use atc supplementary for this task
   - Help me apply atc supplementary to my current project
 name_zh: "ATC 补充材料"
-description_zh: >-
-  ATC 补充材料：面向ATC的学术投稿与评审技能，围绕ATC 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "规划 ATC 论文的内容分配，把材料放到前两页、正文其余部分、计入 12 页上限的可选附录和 artifact 四个位置，按评审轮次与对录用决定的重要性切分，避免关键内容藏在审稿人不读的地方。"
 examples_zh:
-  - 使用ATC 补充材料处理此任务
-  - 帮我将ATC 补充材料应用到当前项目中
+  - "ATC 2027 附录计入页数了，帮我决定哪些内容留正文、哪些挪附录"
+  - "我的证明和额外实验该放 ATC 论文附录还是 artifact？"
 ---
 
 # ATC Supplementary

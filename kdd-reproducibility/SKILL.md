@@ -15,11 +15,10 @@ examples:
   - Use kdd reproducibility for this task
   - Help me apply kdd reproducibility to my current project
 name_zh: "KDD 可复现性"
-description_zh: >-
-  KDD 可复现性：面向KDD的学术投稿与评审技能，围绕KDD 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "提升 KDD 论文的可复现性论述，按可重跑、可重建、可信任三档标注每个结果，交代大图与流数据上的随机种子和划分、基线调参披露、算力报告以及 ADS 部署结果的真实局限。"
 examples_zh:
-  - 使用KDD 可复现性处理此任务
-  - 帮我将KDD 可复现性应用到当前项目中
+  - "帮我把 KDD 论文里所有结果按可重跑和可重建分清并补齐披露"
+  - "审稿人质疑我的大规模图实验不可复现，帮我补种子、划分和算力报告"
 ---
 
 # KDD Reproducibility

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing zero trust with beyondcorp for this task
   - Help me apply implementing zero trust with beyondcorp to my current project
-name_zh: "实施零信任 Beyondcorp"
-description_zh: >-
-  实施零信任 Beyondcorp：零信任领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Google BeyondCorp 零信任访问"
+description_zh: "配置 Google BeyondCorp Enterprise 的 Identity-Aware Proxy（IAP）作为 Web 应用的访问执行点，用设备信任和网络属性在 Access Context Manager 定义访问级别，并审计策略合规性。"
 examples_zh:
-  - 使用实施零信任 Beyondcorp处理此任务
-  - 帮我将实施零信任 Beyondcorp应用到当前项目中
+  - "给 GCP 上的内部应用配置 BeyondCorp IAP，按设备状态和网络位置定义访问级别"
+  - "用 Access Context Manager 建一套访问级别并检查 IAP 策略是否符合合规要求"
 ---
 
 # Implementing Zero Trust with BeyondCorp

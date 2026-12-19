@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of hepatology for this task
   - Help me apply journal of hepatology to my current project
-name_zh: "期刊 Hepatology"
-description_zh: >-
-  期刊 Hepatology：面向临床医学期刊的学术投稿与评审技能，围绕期刊 Hepatology提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "肝病学杂志期刊匹配"
+description_zh: "判断肝脏疾病临床、转化与基础研究是否适合投 EASL 旗下 Journal of Hepatology，涉及病毒性、代谢性、酒精相关与自身免疫性肝病、肝硬化及肝移植等，并核对报告指南与注册要求、体例及桌拒风险。"
 examples_zh:
-  - 使用期刊 Hepatology处理此任务
-  - 帮我将期刊 Hepatology应用到当前项目中
+  - "这篇 MASH 机制研究适不适合投 Journal of Hepatology？"
+  - "按 EASL 的报告规范和注册要求核对我的肝病稿件"
 ---
 
 # Journal of Hepatology (journal-of-hepatology)

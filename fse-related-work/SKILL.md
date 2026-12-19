@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fse related work for this task
   - Help me apply fse related work to my current project
-name_zh: "FSE 相关工作"
-description_zh: >-
-  FSE 相关工作：面向FSE的学术投稿与评审技能，围绕FSE 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 相关工作"
+description_zh: "围绕 ICSE、FSE、ASE、ISSTA、MSR 及 EMSE、TSE、TOSEM 等软件工程文献定位投稿差异，以 delta-first 对比代替文献罗列，处理双盲自引、同期预印本和旧版本重叠。"
 examples_zh:
-  - 使用FSE 相关工作处理此任务
-  - 帮我将FSE 相关工作应用到当前项目中
+  - "帮我把 FSE 论文的相关工作从引用清单改写成清晰的差异对比"
+  - "FSE 投稿怎么处理与前作重叠和同期预印本的说明？"
 ---
 
 # FSE Related Work

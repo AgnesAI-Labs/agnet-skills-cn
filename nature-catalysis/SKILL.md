@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature catalysis for this task
   - Help me apply nature catalysis to my current project
-name_zh: "自然 Catalysis"
-description_zh: >-
-  自然 Catalysis：面向英文学术期刊的学术投稿与评审技能，围绕自然 Catalysis提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·催化》期刊匹配"
+description_zh: "催化领域稿件能否达到 Nature Catalysis 的标准：要求多相、均相、生物或电催化工作在机理认识或设计原则上取得突破、影响超出具体反应体系，并核查机理证据、性能对比与体例。"
 examples_zh:
-  - 使用自然 Catalysis处理此任务
-  - 帮我将自然 Catalysis应用到当前项目中
+  - "我这篇电催化剂研究只是性能提升，投 Nature Catalysis 会不会不够新？"
+  - "按 Nature Catalysis 的要求检查论文的机理证据和编辑初筛风险"
 ---
 
 # Nature Catalysis (nature-catalysis)

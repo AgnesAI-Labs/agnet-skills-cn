@@ -14,12 +14,11 @@ tags:
 examples:
   - Use govern rebuttal for this task
   - Help me apply govern rebuttal to my current project
-name_zh: "治理审稿回复"
-description_zh: >-
-  治理审稿回复：面向Governance Journal的学术投稿与评审技能，围绕治理审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 审稿回复"
+description_zh: "收到 Governance 的修回（R&R）后，起草逐条回应至少两位审稿人和编辑的回复信，重点处理案例选择、跨国普适性、制度测量及替代性制度解释等比较研究质疑；只组织结构化回复，不编造新结果。"
 examples_zh:
-  - 使用治理审稿回复处理此任务
-  - 帮我将治理审稿回复应用到当前项目中
+  - "Governance 给了 R&R，一位审稿人质疑我案例选择的代表性，回复信该怎么写？"
+  - "审稿人提出还有别的制度解释能说明结果，帮我起草 Governance 的逐条回复"
 ---
 
 # R&R Rebuttal (govern-rebuttal)

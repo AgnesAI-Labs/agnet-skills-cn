@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jar methods for this task
   - Help me apply jar methods to my current project
-name_zh: "JAR 方法"
-description_zh: >-
-  JAR 方法：面向Journal of Accounting Research的学术投稿与评审技能，围绕JAR 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计研究杂志》研究设计"
+description_zh: "在《会计研究杂志》（JAR）稿件中解决研究设计与识别策略瓶颈：选择研究场景、识别变异来源和样本，以支撑因果性会计主张；不负责估计、聚类或稳健性检验。"
 examples_zh:
-  - 使用JAR 方法处理此任务
-  - 帮我将JAR 方法应用到当前项目中
+  - "我的 JAR 论文只是面板回归，没有识别变异，帮我设计合适的因果研究方案"
+  - "审稿人说这是相关不是因果，帮我为 JAR 稿件找合适的识别策略和样本"
 ---
 
 # Research Design & Identification (jar-methods)

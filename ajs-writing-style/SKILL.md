@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ajs writing style for this task
   - Help me apply ajs writing style to my current project
-name_zh: "AJS 写作风格"
-description_zh: >-
-  AJS 写作风格：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志写作规范"
+description_zh: "按 AJS 自家的作者—年份体例（注意不是 ASA Style Guide）打磨正文、结构与引用，帮助写出理论上有雄心且能让普通社会学读者读懂的文字，并符合 AJS 独特的注释和参考文献惯例。"
 examples_zh:
-  - 使用AJS 写作风格处理此任务
-  - 帮我将AJS 写作风格应用到当前项目中
+  - "帮我检查这篇 AJS 稿件的引用用的是不是 AJS 自家体例而不是 ASA 格式"
+  - "导言太晦涩，帮我改成 AJS 风格的理论雄心表达并统一注释格式"
 ---
 
 # Writing & House Style (ajs-writing-style)

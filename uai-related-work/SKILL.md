@@ -16,11 +16,10 @@ examples:
   - Use uai related work for this task
   - Help me apply uai related work to my current project
 name_zh: "UAI 相关工作"
-description_zh: >-
-  UAI 相关工作：面向UAI的学术投稿与评审技能，围绕UAI 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "投稿前审计 UAI 稿件的文献定位：横跨概率推理、图模型、因果推断与贝叶斯机器学习，检查对近期 UAI 卷（PMLR 归档）的引用、双盲自我引用纪律、同期 arXiv 与 workshop 版本的覆盖，以及跨社区审稿人最先查看的引用缺口。"
 examples_zh:
-  - 使用UAI 相关工作处理此任务
-  - 帮我将UAI 相关工作应用到当前项目中
+  - "帮我检查 UAI 稿件在概率推理和图模型社区的引用覆盖有没有漏"
+  - "我的相关工作只引了机器学习会议论文，怎么补上因果推断和统计社区的文献？"
 ---
 
 # UAI Related Work

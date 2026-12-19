@@ -16,11 +16,10 @@ examples:
   - Use nsdi review process for this task
   - Help me apply nsdi review process to my current project
 name_zh: "NSDI 审稿流程"
-description_zh: >-
-  NSDI 审稿流程：面向NSDI的学术投稿与评审技能，围绕NSDI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解析 NSDI 投稿在多截止日期机制下的审稿与决策：每个春季/秋季截止日独立的双盲 PC 流程、预筛环节，以及接收、一次性修改、拒稿的三岔结果和跨截止日禁止重投规则。帮助读懂决定信究竟开放了哪些下一步、关闭了哪些选项。"
 examples_zh:
-  - 使用NSDI 审稿流程处理此任务
-  - 帮我将NSDI 审稿流程应用到当前项目中
+  - "NSDI 决定信给了 one-shot revision，这意味着后面还有哪些机会？"
+  - "NSDI 的春季被拒稿后还能投秋季吗？帮我理清跨截止日重投规则"
 ---
 
 # NSDI Review Process

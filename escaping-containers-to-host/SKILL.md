@@ -15,12 +15,11 @@ tags:
 examples:
   - Use escaping containers to host for this task
   - Help me apply escaping containers to host to my current project
-name_zh: "Escaping 容器主机"
-description_zh: >-
-  Escaping 容器主机：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "容器逃逸到宿主机"
+description_zh: "在授权容器安全评估中利用特权 Pod、宿主机挂载、runC CVE（如 CVE-2019-5736、CVE-2024-21626）和暴露的 Docker socket 突破容器访问宿主机，验证逃逸缓解措施是否有效；不用于防御检测。"
 examples_zh:
-  - 使用Escaping 容器主机处理此任务
-  - 帮我将Escaping 容器主机应用到当前项目中
+  - "在授权的测试集群里用特权 Pod 和 hostPath 挂载演示容器逃逸到宿主机"
+  - "检查这个部署的 docker.sock 暴露和 runC 版本是否存在逃逸风险"
 ---
 # Escaping Containers to Host
 

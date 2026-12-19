@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asplos writing style for this task
   - Help me apply asplos writing style to my current project
-name_zh: "Asplos 写作风格"
-description_zh: >-
-  Asplos 写作风格：面向ASPLOS的学术投稿与评审技能，围绕Asplos 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 写作规范"
+description_zh: "面向 ASPLOS 投稿的论文写作指导，针对快速评审只读前两页、11 页篇幅含图表脚注的规则，打磨跨层核心洞见、分层机制章节与克制论断，帮助稿件在篇幅预算内自洽呈现。"
 examples_zh:
-  - 使用Asplos 写作风格处理此任务
-  - 帮我将Asplos 写作风格应用到当前项目中
+  - "帮我改写 ASPLOS 投稿的前两页，让快速评审一眼看到跨层洞见"
+  - "我的 ASPLOS 初稿超页了，怎么取舍图表和脚注把内容压进 11 页？"
 ---
 
 # ASPLOS Writing Style

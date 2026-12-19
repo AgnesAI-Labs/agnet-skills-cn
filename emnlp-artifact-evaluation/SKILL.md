@@ -15,12 +15,11 @@ tags:
 examples:
   - Use emnlp artifact evaluation for this task
   - Help me apply emnlp artifact evaluation to my current project
-name_zh: "EMNLP 制品评估"
-description_zh: >-
-  EMNLP 制品评估：面向EMNLP的学术投稿与评审技能，围绕EMNLP 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EMNLP 产物评估"
+description_zh: "为 EMNLP 论文打包数据集、标注指南、提示词、评估代码和模型输出等 artifact：可作为评审期匿名材料或录用后公开，涵盖许可和数据声明，并对应 NLP 审稿人实际的检查顺序（数据样本、prompt、评分脚本等）。"
 examples_zh:
-  - 使用EMNLP 制品评估处理此任务
-  - 帮我将EMNLP 制品评估应用到当前项目中
+  - "帮我按 EMNLP 审稿人会打开的先后顺序检查数据集、prompt 和评估脚本"
+  - "EMNLP 论文要公开 artifact，帮我写数据声明并确认许可证齐全"
 ---
 
 # EMNLP Artifact Evaluation

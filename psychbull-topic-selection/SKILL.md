@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psychbull topic selection for this task
   - Help me apply psychbull topic selection to my current project
-name_zh: "Psychbull 选题定位"
-description_zh: >-
-  Psychbull 选题定位：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报选题定位"
+description_zh: "判断一个问题是否值得综述且适合做元分析，以及契合《心理学公报》（Psychological Bulletin）的哪种综合类型：元分析、系统综述、元综述或质性综述。该刊只发对已有研究的综合，不发原创实证研究，技能负责判断选题与综合类型的匹配。"
 examples_zh:
-  - 使用Psychbull 选题定位处理此任务
-  - 帮我将Psychbull 选题定位应用到当前项目中
+  - "我这个主题适合投 Psychological Bulletin 吗，应该做元分析还是系统综述"
+  - "帮我评估这个心理学主题的文献量够不够做一篇《心理学公报》的元综述"
 ---
 
 # Topic Selection & Synthesis Fit (psychbull-topic-selection)

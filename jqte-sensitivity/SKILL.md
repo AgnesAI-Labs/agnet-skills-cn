@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jqte sensitivity for this task
   - Help me apply jqte sensitivity to my current project
-name_zh: "JQTE Sensitivity 技能"
-description_zh: >-
-  JQTE Sensitivity 技能：面向Journal of Quantitative and Technological Economics的学术投稿与评审技能，围绕JQTE Sensitivity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数量经济技术经济研究敏感性分析"
+description_zh: "为以测度、模型或预测为贡献的《数量经济技术经济研究》稿件设计并报告稳健性：检验方法选择、参数与设定、数据口径和样本窗口的敏感性，而不是照搬因果论文的安慰剂检验。主结果出来后使用。"
 examples_zh:
-  - 使用JQTE Sensitivity 技能处理此任务
-  - 帮我将JQTE Sensitivity 技能应用到当前项目中
+  - "审稿人问换折旧率或换方法结论还成不成立，帮我设计敏感性矩阵"
+  - "帮我做 DEA/SFA 方法替代下的效率排名秩相关检验，并按本刊方式报告"
 ---
 
 # 敏感性与稳健性（jqte-sensitivity）

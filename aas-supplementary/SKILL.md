@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aas supplementary for this task
   - Help me apply aas supplementary to my current project
-name_zh: "AAS 补充材料"
-description_zh: >-
-  AAS 补充材料：面向ACTA Automatica Sinica的学术投稿与评审技能，围绕AAS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自动化学报附录与补充材料"
+description_zh: "帮助《自动化学报》稿件按“读者理解主贡献是否必需”划分正文与附录：冗长证明、额外仿真和扩展实验移入附录，整理补充材料/多媒体附件的组织与命名，并配合双盲做匿名化，使中文长文正文紧凑而证据完整。"
 examples_zh:
-  - 使用AAS 补充材料处理此任务
-  - 帮我将AAS 补充材料应用到当前项目中
+  - "这篇自动化学报长文的证明太长了，帮我决定哪些留正文哪些进附录"
+  - "帮我给补充材料里的额外仿真和多媒体附件命名并做匿名检查"
 ---
 
 # 《自动化学报》附录与补充材料组织

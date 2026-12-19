@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jos experiments for this task
   - Help me apply jos experiments to my current project
-name_zh: "JOS 实验"
-description_zh: >-
-  JOS 实验：面向Journal of Software的学术投稿与评审技能，围绕JOS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报实验设计"
+description_zh: "设计或打磨《软件学报》稿件的实验与评测：明确研究问题契约、选真实系统与数据集、设可信基线和指标、报告统计显著性与效应量、做消融与大模型评测防污染，并论证威胁有效性，让证据与论点相称。"
 examples_zh:
-  - 使用JOS 实验处理此任务
-  - 帮我将JOS 实验应用到当前项目中
+  - "审稿人说我的《软件学报》实验基线不够强，帮我重选基线并补消融和显著性检验"
+  - "帮我为这篇软件工程论文写研究问题、数据集和 threats to validity 一节"
 ---
 
 # 《软件学报》实验设计与呈现 (Journal of Software Experiments)

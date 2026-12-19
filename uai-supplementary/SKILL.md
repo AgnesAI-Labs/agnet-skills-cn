@@ -15,11 +15,10 @@ examples:
   - Use uai supplementary for this task
   - Help me apply uai supplementary to my current project
 name_zh: "UAI 补充材料"
-description_zh: >-
-  UAI 补充材料：面向UAI的学术投稿与评审技能，围绕UAI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 UAI 论文内容该放进 8 页正文、不限页数的文内附录，还是可选的 50 MB 补充 ZIP。三层材料的审阅地位不同：正文必须承载核心论证，证明与实验协议放附录，压缩包里的内容审稿人不一定有义务读，同时全程要满足双盲与单文件约束。"
 examples_zh:
-  - 使用UAI 补充材料处理此任务
-  - 帮我将UAI 补充材料应用到当前项目中
+  - "UAI 的证明和实验协议该放正文附录还是补充 ZIP，帮我分一下"
+  - "哪些内容必须写进 UAI 的 8 页正文，哪些可以挪到补充材料里？"
 ---
 
 # UAI Supplementary

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use review of financial studies for this task
   - Help me apply review of financial studies to my current project
-name_zh: "评审金融研究"
-description_zh: >-
-  评审金融研究：面向英文社会科学期刊的学术投稿与评审技能，围绕评审金融研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RFS 金融研究评论期刊匹配"
+description_zh: "评估金融学稿件与《金融研究评论》（RFS）的匹配度：该刊是金融前三刊中最强调方法与理论创新的，设有注册报告通道，要求研究能影响更广泛的金融学界。"
 examples_zh:
-  - 使用评审金融研究处理此任务
-  - 帮我将评审金融研究应用到当前项目中
+  - "我的资产定价论文够不够投 RFS？"
+  - "帮我对照 Review of Financial Studies 的偏好判断这篇稿件的契合度"
 ---
 
 # Review of Financial Studies (review-of-financial-studies)

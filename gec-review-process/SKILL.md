@@ -15,12 +15,11 @@ tags:
 examples:
   - Use gec review process for this task
   - Help me apply gec review process to my current project
-name_zh: "GEC 审稿流程"
-description_zh: >-
-  GEC 审稿流程：面向Global Environmental Change的学术投稿与评审技能，围绕GEC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球环境变化审稿流程"
+description_zh: "解释 Global Environmental Change 的双盲评审与决策过程：编辑先筛选范围和社会科学契合度，再由多位外部审稿人评估，并说明其决定类别与社会维度贡献的常见拒稿原因。"
 examples_zh:
-  - 使用GEC 审稿流程处理此任务
-  - 帮我将GEC 审稿流程应用到当前项目中
+  - "GEC 的编辑初筛最看重什么，哪些稿件会因缺少社会科学贡献被拒？"
+  - "帮我了解 Global Environmental Change 的双盲审稿和决定流程"
 ---
 
 # Review Process (gec-review-process)

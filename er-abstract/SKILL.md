@@ -14,12 +14,11 @@ tags:
 examples:
   - Use er abstract for this task
   - Help me apply er abstract to my current project
-name_zh: "ER 摘要"
-description_zh: >-
-  ER 摘要：面向经济研究期刊的学术投稿与评审技能，围绕ER 摘要提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究摘要写作"
+description_zh: "撰写或修改《经济研究》的中文内容提要（约 300 字，五句法）和英文梗概 Summary（约 4400 字符、另附中文对照），校正官方口径、对齐中英文核心结论，并避免“提供了新视角”一类空洞意义表述。"
 examples_zh:
-  - 使用ER 摘要处理此任务
-  - 帮我将ER 摘要应用到当前项目中
+  - "帮我把这段摘要改成《经济研究》要求的中文内容提要五句法，约 300 字"
+  - "我的英文 Summary 写得太短，按《经济研究》的 4400 字符要求扩写并配中文对照"
 ---
 
 # 摘要写作（er-abstract）

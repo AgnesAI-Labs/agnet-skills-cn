@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing container security scanning with trivy for this task
   - Help me apply performing container security scanning with trivy to my current project
-name_zh: "执行容器安全扫描 Trivy"
-description_zh: >-
-  执行容器安全扫描 Trivy：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Trivy 容器安全扫描"
+description_zh: "使用 Trivy 扫描容器镜像、文件系统、Git 仓库和 Kubernetes 集群，检测 OS 与依赖漏洞、IaC 错误配置、密钥泄漏和许可证问题，生成 CycloneDX 或 SPDX SBOM，并部署 Trivy Operator 和接入 CI/CD。"
 examples_zh:
-  - 使用执行容器安全扫描 Trivy处理此任务
-  - 帮我将执行容器安全扫描 Trivy应用到当前项目中
+  - "用 Trivy 扫描我们的镜像仓库并生成 CycloneDX 格式的 SBOM"
+  - "在 CI 里加 Trivy 扫描，还部署 Trivy Operator 对 K8s 集群做配置和漏洞检查"
 ---
 
 # Performing Container Security Scanning with Trivy

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ndss artifact evaluation for this task
   - Help me apply ndss artifact evaluation to my current project
-name_zh: "NDSS 制品评估"
-description_zh: >-
-  NDSS 制品评估：面向NDSS的学术投稿与评审技能，围绕NDSS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NDSS 产物评估"
+description_zh: "在 NDSS 条件录用后准备可选的 artifacts 评审，冲刺 Available、Functional 和 Reproduced 三个徽章：把攻击与测量代码负责地打包、写两页产物附录，并处理危险材料或禁运数据。"
 examples_zh:
-  - 使用NDSS 制品评估处理此任务
-  - 帮我将NDSS 制品评估应用到当前项目中
+  - "论文被 NDSS 条件录用了，想冲三个 artifact 徽章，需要打包和提交什么？"
+  - "我的攻击代码涉及可滥用工具，NDSS 产物评估的两页附录该怎么写？"
 ---
 
 # NDSS Artifact Evaluation

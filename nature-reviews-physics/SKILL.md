@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature reviews physics for this task
   - Help me apply nature reviews physics to my current project
-name_zh: "自然评论物理"
-description_zh: >-
-  自然评论物理：面向英文学术期刊的学术投稿与评审技能，围绕自然评论物理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然综述·物理学》期刊匹配"
+description_zh: "物理学各方向的综述提案与 Nature Reviews Physics 是否匹配：该刊以编辑约稿为主、不发原创研究，要求综述和观点在各物理子学科间都可读，提供综合梳理与前瞻判断。"
 examples_zh:
-  - 使用自然评论物理处理此任务
-  - 帮我将自然评论物理应用到当前项目中
+  - "我的量子计算综述投 Nature Reviews Physics 需要改什么？"
+  - "按该刊约稿标准评估这篇软物质物理论文的选题提案"
 ---
 
 # Nature Reviews Physics (nature-reviews-physics)

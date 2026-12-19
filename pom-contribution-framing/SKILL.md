@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pom contribution framing for this task
   - Help me apply pom contribution framing to my current project
-name_zh: "POM 贡献定位"
-description_zh: >-
-  POM 贡献定位：面向Production and Operations Management的学术投稿与评审技能，围绕POM 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POM 贡献凝练"
+description_zh: "帮助《生产与运营管理》（POM）稿件把贡献说清楚：向实践中的运营管理者讲明管理启示，同时说明对运营管理知识的推进，并与目标 Department 的定位一致。只做贡献框定，不跑分析也不润色行文。"
 examples_zh:
-  - 使用POM 贡献定位处理此任务
-  - 帮我将POM 贡献定位应用到当前项目中
+  - "审稿人说我的 POM 论文贡献增量且不贴近实践，怎么重写贡献陈述？"
+  - "帮我把这篇 POM 稿件的一句话管理启示和理论贡献提炼出来"
 ---
 
 # Contribution Framing (pom-contribution-framing)

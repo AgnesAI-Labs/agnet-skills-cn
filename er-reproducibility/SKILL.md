@@ -14,12 +14,11 @@ tags:
 examples:
   - Use er reproducibility for this task
   - Help me apply er reproducibility to my current project
-name_zh: "ER 可复现性"
-description_zh: >-
-  ER 可复现性：面向经济研究期刊的学术投稿与评审技能，围绕ER 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究可复现研究包"
+description_zh: "为《经济研究》实证稿件整理可复现研究包：标准目录结构（data/raw、code、output 分离）、00_master.do 一键运行、数据可得性声明与 README，确保审稿人和录用后扩展资料提交时结果能被重跑。"
 examples_zh:
-  - 使用ER 可复现性处理此任务
-  - 帮我将ER 可复现性应用到当前项目中
+  - "帮我按《经济研究》的要求把 Stata 脚本整理成带 master do-file 的可复现研究包"
+  - "收到《经济研究》R&R，我要在干净环境里重跑三个月前的结果，帮我理顺目录和代码"
 ---
 
 # 可复现研究包（er-reproducibility）

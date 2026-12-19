@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icalp artifact evaluation for this task
   - Help me apply icalp artifact evaluation to my current project
-name_zh: "ICALP 制品评估"
-description_zh: >-
-  ICALP 制品评估：面向ICALP的学术投稿与评审技能，围绕ICALP 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICALP 产物评估"
+description_zh: "解释 ICALP 为何没有产物评估 track 和徽章，以及纯理论论文用什么替代：完整证明的全版本、可复现的计算证书和可选的形式化验证，避免从系统或机器学习会议转投的作者白做一套不会被评审的 artifact。"
 examples_zh:
-  - 使用ICALP 制品评估处理此任务
-  - 帮我将ICALP 制品评估应用到当前项目中
+  - "我平时投系统会议，这次投 ICALP 需要准备 artifact 和可复现包吗？"
+  - "ICALP 没有 artifact evaluation，理论论文该用什么来证明结果可被独立检查？"
 ---
 
 # ICALP Artifact Evaluation (there isn't one — and what replaces it)

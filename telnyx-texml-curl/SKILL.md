@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx texml curl for this task
   - Help me apply telnyx texml curl to my current project
-name_zh: "Telnyx TeXML cURL 接口"
-description_zh: >-
-  Telnyx TeXML cURL 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx TeXML 语音应用（cURL）"
+description_zh: "通过 REST API 构建 TwiML 兼容的 TeXML 语音应用，管理语音应用、通话、会议、录音、队列与音频流，适合需要直接构造 HTTP 请求的集成。"
 examples_zh:
-  - 使用Telnyx TeXML cURL 接口处理此任务
-  - 帮我将Telnyx TeXML cURL 接口应用到当前项目中
+  - "用 curl 创建一个 TeXML 语音应用并配置来电回调地址"
+  - "给我一段用 TeXML 控制会议和录音的 curl 示例"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

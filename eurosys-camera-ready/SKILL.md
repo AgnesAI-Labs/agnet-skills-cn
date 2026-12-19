@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eurosys camera ready for this task
   - Help me apply eurosys camera ready to my current project
-name_zh: "Eurosys 终稿准备"
-description_zh: >-
-  Eurosys 终稿准备：面向EuroSys的学术投稿与评审技能，围绕Eurosys 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 最终版准备"
+description_zh: "将录用的 EuroSys 论文转为 ACM 会议最终版：关闭 acmart 匿名模式、恢复作者与致谢、完成 ACM 版权与元数据、附加 sysartifacts 徽章，并赶在统一 camera-ready 截止日期前提交。"
 examples_zh:
-  - 使用Eurosys 终稿准备处理此任务
-  - 帮我将Eurosys 终稿准备应用到当前项目中
+  - "EuroSys 论文录用了，帮我列出 camera-ready 前要改哪些地方"
+  - "acmart 从匿名审稿模式切到最终版需要改什么？"
 ---
 
 # EuroSys Camera Ready

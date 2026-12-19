@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm international conference on tangible embedded and embodied interaction for this task
   - Help me apply acm international conference on tangible embedded and embodied interaction to my current project
-name_zh: "ACM 国际会议 Tangible 嵌入式 Embodied 交互"
-description_zh: >-
-  ACM 国际会议 Tangible 嵌入式 Embodied 交互：面向计算机科学会议的学术投稿与评审技能，围绕ACM 国际会议 Tangible 嵌入式 Embodied 交互提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM TEI 实体与具身交互会议匹配"
+description_zh: "实体界面、具身交互、制造材料、传感器与体验设计论文的 ACM TEI 适配评估：强调实体制品与交互证据不可分割，并给出贡献定位、投稿周期检查、审稿回复策略与桌拒风险。"
 examples_zh:
-  - 使用ACM 国际会议 Tangible 嵌入式 Embodied 交互处理此任务
-  - 帮我将ACM 国际会议 Tangible 嵌入式 Embodied 交互应用到当前项目中
+  - "我这篇可触摸交互装置的设计研究适合投 TEI 吗？"
+  - "帮我按 TEI 的要求把这篇实体交互论文的制品制作和用户体验证据写清楚"
 ---
 
 # ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI)

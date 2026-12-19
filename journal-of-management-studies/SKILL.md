@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of management studies for this task
   - Help me apply journal of management studies to my current project
-name_zh: "管理学期刊研究"
-description_zh: >-
-  管理学期刊研究：面向英文社会科学期刊的学术投稿与评审技能，围绕管理学期刊研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JMS 管理研究期刊匹配"
+description_zh: "评估理论驱动、方法多元的管理学稿件是否适合 Journal of Management Studies，该刊兼收定量、定性与概念研究，强调战略、组织理论、组织行为与创业方向的雄心理论化，帮助框定概念贡献并了解体例和桌拒风险。"
 examples_zh:
-  - 使用管理学期刊研究处理此任务
-  - 帮我将管理学期刊研究应用到当前项目中
+  - "这篇定性组织理论稿适合投 Journal of Management Studies 吗？"
+  - "投 JMS 前检查概念贡献和理论雄心够不够"
 ---
 
 # Journal of Management Studies (journal-of-management-studies)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnasnexus statistics for this task
   - Help me apply pnasnexus statistics to my current project
-name_zh: "Pnasnexus 统计"
-description_zh: >-
-  Pnasnexus 统计：面向PNAS Nexus的学术投稿与评审技能，围绕Pnasnexus 统计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS Nexus 统计与可复现性"
+description_zh: "按 PNAS Nexus 要求检查统计与可复现性报告：样本量 n 与重复单位、检验选择及假设、效应量与不确定性、多重比较校正、随机化与盲法、样本量论证和可复现代码，并判断确认性研究是否适合走注册报告。"
 examples_zh:
-  - 使用Pnasnexus 统计处理此任务
-  - 帮我将Pnasnexus 统计应用到当前项目中
+  - "审稿人问我的多重比较有没有校正，帮我按 PNAS Nexus 的统计要求补齐"
+  - "我想先拿审稿意见再做实验，PNAS Nexus 的注册报告怎么投？"
 ---
 
 # Statistics & Reproducibility (pnasnexus-statistics)

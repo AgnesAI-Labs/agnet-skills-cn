@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmgmt data analysis for this task
   - Help me apply jmgmt data analysis to my current project
-name_zh: "JMGMT 数据分析"
-description_zh: >-
-  JMGMT 数据分析：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志数据分析"
+description_zh: "处理《管理学杂志》（Journal of Management，JOM）稿件的估计与结果报告难题：SEM/CFA、HLM 多层模型、回归与交互、中介和调节以及带伪影校正的元分析估计，要求报告效应量、拟合指标和不依赖星号的显著度呈现。"
 examples_zh:
-  - 使用JMGMT 数据分析处理此任务
-  - 帮我将JMGMT 数据分析应用到当前项目中
+  - "审稿人质疑我的中介效应检验不合 JOM 方法标准，帮我补 bootstrap 间接效应和效应量"
+  - "我的多层数据没建嵌套模型，按 JOM 的标准该怎么重跑 HLM 并报告？"
 ---
 
 # Data Analysis (jmgmt-data-analysis)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cscw review process for this task
   - Help me apply cscw review process to my current project
-name_zh: "CSCW 审稿流程"
-description_zh: >-
-  CSCW 审稿流程：面向CSCW的学术投稿与评审技能，围绕CSCW 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CSCW 审稿流程"
+description_zh: "解读 CSCW 稿件在评审中的位置：PACMHCI 期刊式决定词汇（Revise for External Review、Revise and Resubmit、Conditional Accept）、同一批审稿人复审、滚动编辑委员会，以及上一轮各结果的实际含义，帮助作者读懂决定信、判断等待与修订策略。"
 examples_zh:
-  - 使用CSCW 审稿流程处理此任务
-  - 帮我将CSCW 审稿流程应用到当前项目中
+  - "我收到 CSCW 的 Revise for External Review，这个决定在流程里意味着什么？"
+  - "CSCW 滚动编辑委员会模式下稿件要等多久、复审会不会换审稿人？"
 ---
 
 # CSCW Review Process

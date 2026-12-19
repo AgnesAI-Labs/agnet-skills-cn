@@ -16,11 +16,10 @@ examples:
   - Use stoc topic selection for this task
   - Help me apply stoc topic selection to my current project
 name_zh: "STOC 选题定位"
-description_zh: >-
-  STOC 选题定位：面向STOC的学术投稿与评审技能，围绕STOC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一个理论计算结果是否适合投 STOC（ACM 计算理论研讨会）：检验它是否具有广泛的计算理论意义，还是在专才、概念或实证语境下更适合 FOCS、SODA、CCC、ITCS、COLT、CRYPTO、PODC、SoCG、EC 或 JACM、SICOMP 等期刊。"
 examples_zh:
-  - 使用STOC 选题定位处理此任务
-  - 帮我将STOC 选题定位应用到当前项目中
+  - "这个算法结果该投 STOC 还是 SODA 或 FOCS，帮我按各会议定位判断"
+  - "我的复杂度结论适合 STOC，还是更适合投 JACM 这样的期刊"
 ---
 
 # STOC Topic Selection

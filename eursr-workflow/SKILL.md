@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eursr workflow for this task
   - Help me apply eursr workflow to my current project
-name_zh: "EURSR 工作流程"
-description_zh: >-
-  EURSR 工作流程：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论投稿流程"
+description_zh: "ESR 投稿的总路由：先确认工作是严谨的定量贡献，再按稿件类型（约 8,000 词的 Article、Comment/Reply 或 Data Brief）和生命周期阶段把作者导向对应的 eursr-* 子技能。"
 examples_zh:
-  - 使用EURSR 工作流程处理此任务
-  - 帮我将EURSR 工作流程应用到当前项目中
+  - "准备投 ESR，不确定该从哪个环节开始，帮我分派下一步"
+  - "ESR 的 Comment/Reply 和完整 Article 流程有什么不同？"
 ---
 
 # ESR Workflow Router (eursr-workflow)

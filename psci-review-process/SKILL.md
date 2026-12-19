@@ -15,12 +15,11 @@ tags:
 examples:
   - Use psci review process for this task
   - Help me apply psci review process to my current project
-name_zh: "PSCI 审稿流程"
-description_zh: >-
-  PSCI 审稿流程：面向Psychological Science的学术投稿与评审技能，围绕PSCI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学审稿流程"
+description_zh: "解释《心理科学》（Psychological Science）如何评审稿件：匿名同行评审、编辑对稳健性、透明性和预注册质量的加权、直接拒稿与不再外审即退稿的常见情形，以及注册报告通道。适用于投稿前压力测试或解读决定信，不负责联系编辑。"
 examples_zh:
-  - 使用PSCI 审稿流程处理此任务
-  - 帮我将PSCI 审稿流程应用到当前项目中
+  - "投稿前帮我按《心理科学》的审稿偏好做一次压力测试，看看最可能被拒的理由"
+  - "我收到了 Psychological Science 的决定信，帮我解读编辑的关注点并判断是否走注册报告"
 ---
 
 # Review Process (psci-review-process)

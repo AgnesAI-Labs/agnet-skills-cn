@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jep workflow for this task
   - Help me apply jep workflow to my current project
-name_zh: "JEP 工作流程"
-description_zh: >-
-  JEP 工作流程：面向Journal of Economic Perspectives的学术投稿与评审技能，围绕JEP 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济展望杂志项目流程"
+description_zh: "《经济展望杂志》通俗综述文章的路由器，从选题构思、提案、写作到编辑修改，判断当前阶段应调用哪个 jep 子技能，并说明 JEP 与 JEL 等姊妹刊的区别。"
 examples_zh:
-  - 使用JEP 工作流程处理此任务
-  - 帮我将JEP 工作流程应用到当前项目中
+  - "我第一次给 JEP 写文章，帮我规划从选题到修改的步骤"
+  - "JEP 稿件卡在结构和证据呈现上，接下来该用哪个技能"
 ---
 
 # JEP Workflow Router (jep-workflow)

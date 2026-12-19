@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acm sigmetrics for this task
   - Help me apply acm sigmetrics to my current project
-name_zh: "ACM Sigmetrics 技能"
-description_zh: >-
-  ACM Sigmetrics 技能：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigmetrics 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 会议匹配"
+description_zh: "面向性能评估与测量领域的 ACM SIGMETRICS，判断队列、测量、建模、网络与系统类稿件是否契合，强调以测量设计或分析模型作为核心贡献，并给出投稿周期核查、审稿回复和桌拒风险。"
 examples_zh:
-  - 使用ACM Sigmetrics 技能处理此任务
-  - 帮我将ACM Sigmetrics 技能应用到当前项目中
+  - "这篇排队论分析稿投 SIGMETRICS 合适吗？"
+  - "帮我按 SIGMETRICS 的口味检查一下测量设计和模型贡献"
 ---
 
 # ACM SIGMETRICS (SIGMETRICS)

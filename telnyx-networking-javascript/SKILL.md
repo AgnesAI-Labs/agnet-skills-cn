@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx networking javascript for this task
   - Help me apply telnyx networking javascript to my current project
-name_zh: "Telnyx 网络 JavaScript"
-description_zh: >-
-  Telnyx 网络 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 网络与 WireGuard 网关（JavaScript）"
+description_zh: "使用 Telnyx JavaScript SDK 配置私有网络、WireGuard VPN 网关、互联网网关和虚拟交叉连接（virtual cross connect），含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
-  - 使用Telnyx 网络 JavaScript处理此任务
-  - 帮我将Telnyx 网络 JavaScript应用到当前项目中
+  - "用 JavaScript SDK 创建一个私有网络并添加 WireGuard VPN 网关"
+  - "用 JavaScript SDK，配置到云厂商的虚拟交叉连接并检查私有网络网关状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

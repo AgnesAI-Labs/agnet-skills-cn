@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wsdm topic selection for this task
   - Help me apply wsdm topic selection to my current project
-name_zh: "WSDM 选题定位"
-description_zh: >-
-  WSDM 选题定位：面向WSDM的学术投稿与评审技能，围绕WSDM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WSDM 会议选题定位"
+description_zh: "判断项目是否属于 WSDM 关注的 Web 与社交网络数据检索挖掘范围，检验务实而有原则的标准，在 SIGIR、KDD、WWW、CIKM、RecSys、ICWSM 之间选刊并判断长文还是短文更合适。"
 examples_zh:
-  - 使用WSDM 选题定位处理此任务
-  - 帮我将WSDM 选题定位应用到当前项目中
+  - "帮我判断这个社交图挖掘项目是投 WSDM 还是 ICWSM 更合适"
+  - "我的方法只在一个 web 数据集上做实验，够不够得上 WSDM 的数据门槛"
 ---
 
 # WSDM Topic Selection

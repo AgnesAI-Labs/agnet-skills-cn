@@ -14,12 +14,11 @@ tags:
 examples:
   - Use uist writing style for this task
   - Help me apply uist writing style to my current project
-name_zh: "UIST 写作风格"
-description_zh: >-
-  UIST 写作风格：面向UIST的学术投稿与评审技能，围绕UIST 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM UIST 写作规范"
+description_zh: "修改 UIST 论文的结构与表达：系统论文要按先走查体验、后讲机制的弧线展开；实现部分要有真正的技术深度；每条能力主张都配上图或测量；论证要能放进双栏 10 页或 5 页限制。"
 examples_zh:
-  - 使用UIST 写作风格处理此任务
-  - 帮我将UIST 写作风格应用到当前项目中
+  - "按 UIST 论文的结构帮我调整章节，让读者先体验系统再看实现细节"
+  - "我的 UIST 稿件 10 页放不下，怎么把每条能力主张配好图并精简机制描述？"
 ---
 
 # UIST Writing Style

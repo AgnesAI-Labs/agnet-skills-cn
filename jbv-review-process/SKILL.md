@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbv review process for this task
   - Help me apply jbv review process to my current project
-name_zh: "JBV 审稿流程"
-description_zh: >-
-  JBV 审稿流程：面向Journal of Business Venturing的学术投稿与评审技能，围绕JBV 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "企业创业杂志审稿流程"
+description_zh: "解释 Journal of Business Venturing 的审稿机制：共同主编与领域编辑的分流、至少两位审稿人的双匿名评审、偏离创业现象的桌拒风险，以及如何解读 JBV 的决定信。"
 examples_zh:
-  - 使用JBV 审稿流程处理此任务
-  - 帮我将JBV 审稿流程应用到当前项目中
+  - "收到 JBV 的拒稿信，帮我读一下编辑到底在说什么、还有没有改投再战的空间"
+  - "投 Journal of Business Venturing 之前想了解双匿名评审和桌拒风险，这个流程是怎样的？"
 ---
 
 # Review Process (jbv-review-process)

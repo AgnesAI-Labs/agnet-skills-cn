@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of health economics for this task
   - Help me apply journal of health economics to my current project
-name_zh: "期刊健康经济"
-description_zh: >-
-  期刊健康经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊健康经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHE 健康经济学期刊匹配"
+description_zh: "评估医疗市场、保险、医疗服务提供者行为与健康政策类稿件是否匹配 Journal of Health Economics（JHE）的定位，强调用可信识别和经济机制回答实质健康经济学问题，并给出框定、方法和投稿前检查建议。"
 examples_zh:
-  - 使用期刊健康经济处理此任务
-  - 帮我将期刊健康经济应用到当前项目中
+  - "这篇医保支付改革的实证稿能投 Journal of Health Economics 吗？"
+  - "投 JHE 前检查识别设计和政策机制是否讲清楚"
 ---
 
 # Journal of Health Economics (journal-of-health-economics)

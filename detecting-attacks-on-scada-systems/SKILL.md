@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting attacks on scada systems for this task
   - Help me apply detecting attacks on scada systems to my current project
-name_zh: "检测攻击 SCADA 系统"
-description_zh: >-
-  检测攻击 SCADA 系统：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SCADA 系统攻击检测"
+description_zh: "检测针对 SCADA 系统的网络攻击，包括工业协议中间人、对 PLC 的未授权指令注入、HMI 失陷、历史数据篡改和拒绝服务，依托 OT 入侵检测、工控协议异常分析和过程数据分析。"
 examples_zh:
-  - 使用检测攻击 SCADA 系统处理此任务
-  - 帮我将检测攻击 SCADA 系统应用到当前项目中
+  - "帮我给 SCADA 环境搭一套检测规则，识别 Modbus 指令注入和工业协议中间人"
+  - "OT 监控平台报了 Dragos 告警，帮我分析是不是针对 PLC 的攻击并关联过程数据"
 ---
 
 # Detecting Attacks on SCADA Systems

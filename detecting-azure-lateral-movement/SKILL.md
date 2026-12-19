@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting azure lateral movement for this task
   - Help me apply detecting azure lateral movement to my current project
-name_zh: "检测 Azure 横向移动"
-description_zh: >-
-  检测 Azure 横向移动：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Azure Entra ID 横向移动检测"
+description_zh: "结合 Microsoft Graph 审计日志、Sentinel KQL 狩猎查询和登录异常关联，识别 Azure AD/Entra ID 环境中的横向移动，覆盖应用冒用、邮箱委派滥用、条件访问绕过以及令牌窃取和跨租户跳转。"
 examples_zh:
-  - 使用检测 Azure 横向移动处理此任务
-  - 帮我将检测 Azure 横向移动应用到当前项目中
+  - "用 Graph 审计日志和 Sentinel KQL 排查 Azure AD 里的横向移动迹象"
+  - "分析租户登录日志，找出可能被盗的刷新令牌和跨租户访问"
 ---
 
 # Detecting Azure Lateral Movement

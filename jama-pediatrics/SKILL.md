@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jama pediatrics for this task
   - Help me apply jama pediatrics to my current project
-name_zh: "JAMA 儿科"
-description_zh: >-
-  JAMA 儿科：面向临床医学期刊的学术投稿与评审技能，围绕JAMA 儿科提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 儿科学期刊匹配"
+description_zh: "评估婴幼儿、儿童和青少年健康研究是否适合投向 JAMA Pediatrics，涵盖儿科临床与人群研究证据门槛、儿科设计与伦理要求、报告规范和试验注册期望及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
-  - 使用JAMA 儿科处理此任务
-  - 帮我将JAMA 儿科应用到当前项目中
+  - "我这个青少年健康状况的大样本队列，适合投 JAMA Pediatrics 吗"
+  - "帮我按 JAMA Pediatrics 的儿科伦理和报告规范检查稿件"
 ---
 
 # JAMA Pediatrics (jama-pediatrics)

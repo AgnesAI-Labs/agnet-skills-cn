@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing cloud workload protection for this task
   - Help me apply implementing cloud workload protection to my current project
-name_zh: "实施云 Workload 防护"
-description_zh: >-
-  实施云 Workload 防护：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云工作负载保护"
+description_zh: "基于 boto3 和 google-cloud API 对 EC2、GCE 实例做运行时安全监控，检测进程异常、文件完整性变化，并扫描挖矿程序、反弹 Shell 和未授权二进制文件。"
 examples_zh:
-  - 使用实施云 Workload 防护处理此任务
-  - 帮我将实施云 Workload 防护应用到当前项目中
+  - "用 boto3 给 EC2 实例加上运行时监控，发现挖矿进程就告警"
+  - "帮我检查几台 GCE 主机上有没有反弹 shell 或来路不明的可执行文件"
 ---
 
 # Implementing Cloud Workload Protection

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use epsl workflow for this task
   - Help me apply epsl workflow to my current project
-name_zh: "EPSL 工作流程"
-description_zh: >-
-  EPSL 工作流程：面向Earth and Planetary Science Letters的学术投稿与评审技能，围绕EPSL 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球与行星科学快报投稿流程"
+description_zh: "Earth and Planetary Science Letters 投稿的入口和工作流路由器：根据稿件生命周期阶段以及是否属于 Letters（简洁高意义快报、邀约 Frontiers Paper 或 Comment/Reply）来分派到正确的 epsl-* 子技能；不负责起草内容。"
 examples_zh:
-  - 使用EPSL 工作流程处理此任务
-  - 帮我将EPSL 工作流程应用到当前项目中
+  - "刚开始准备投 EPSL 的稿子，不知道该从哪个步骤开始"
+  - "我的论文是给 Earth and Planetary Science Letters 的 Comment，该走工作流里哪条路径？"
 ---
 
 # EPSL Workflow Router (epsl-workflow)

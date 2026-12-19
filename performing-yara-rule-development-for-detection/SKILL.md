@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing yara rule development for detection for this task
   - Help me apply performing yara rule development for detection to my current project
-name_zh: "执行 YARA 规则发展检测"
-description_zh: >-
-  执行 YARA 规则发展检测：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "YARA 检测规则编写"
+description_zh: "为恶意软件检测编写精确的 YARA 和 YARA-X 规则，从脱壳后的样本中提取唯一字符串、字节序列、PE 头特征、C2 URL、互斥体名和加密常量，并尽量压低误报率。"
 examples_zh:
-  - 使用执行 YARA 规则发展检测处理此任务
-  - 帮我将执行 YARA 规则发展检测应用到当前项目中
+  - "根据这个样本里的 C2 URL 和互斥体名，写一条误报率低的 YARA 规则"
+  - "帮我优化现有 YARA 规则，减少对正常文件的误报并适配 YARA-X"
 ---
 # Performing YARA Rule Development for Detection
 

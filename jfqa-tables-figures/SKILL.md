@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfqa tables figures for this task
   - Help me apply jfqa tables figures to my current project
-name_zh: "JFQA 表格与图表"
-description_zh: >-
-  JFQA 表格与图表：面向Journal of Financial and Quantitative Analysis的学术投稿与评审技能，围绕JFQA 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFQA 金融与定量分析杂志图表规范"
+description_zh: "设计《金融与定量分析杂志》（JFQA）论文的表格与图：描述统计、相关系数矩阵、主回归与稳健性表，表注要写明样本、聚类、缩尾和经济量级，保证双盲审稿时每张表都能独立读懂。"
 examples_zh:
-  - 使用JFQA 表格与图表处理此任务
-  - 帮我将JFQA 表格与图表应用到当前项目中
+  - "帮我把 JFQA 的主回归表补充样本、聚类和缩尾说明，让审稿人能单看表格"
+  - "JFQA 要求的描述统计表该放哪些变量和分位数？"
 ---
 
 # JFQA Tables & Figures (jfqa-tables-figures)

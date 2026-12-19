@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cjc writing style for this task
   - Help me apply cjc writing style to my current project
-name_zh: "CJC 写作风格"
-description_zh: >-
-  CJC 写作风格：面向Chinese Journal of Computers的学术投稿与评审技能，围绕CJC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机学报写作规范"
+description_zh: "规范《计算机学报》中文科技长文写作：报道性中英文摘要四要素、3–8 个对应关键词、TP 类中图分类号、题名规范、正文结构与论证密度、术语符号统一、法定计量单位和 GB/T 7714 中英文对照著录。"
 examples_zh:
-  - 使用CJC 写作风格处理此任务
-  - 帮我将CJC 写作风格应用到当前项目中
+  - "帮我按计算机学报的报道性摘要四要素重写中英文摘要并选 TP 分类号"
+  - "帮我检查这篇中文长文的术语统一、图表题名和 GB/T 7714 参考文献格式"
 ---
 
 # 《计算机学报》中文科技写作规范

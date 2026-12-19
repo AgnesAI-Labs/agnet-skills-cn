@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing outlook pst for email forensics for this task
   - Help me apply analyzing outlook pst for email forensics to my current project
-name_zh: "分析 Outlook PST 邮件取证"
-description_zh: >-
-  分析 Outlook PST 邮件取证：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Outlook PST 邮件取证"
+description_zh: "用 libpff 和 pst-utils 解析 Outlook PST/OST 文件，提取邮件内容、头部、附件、删除邮件和 MAPI 元数据，并能从 Recoverable Items 目录恢复已删条目；适用于邮件取证、法律电子发现和事件响应中的通信还原。"
 examples_zh:
-  - 使用分析 Outlook PST 邮件取证处理此任务
-  - 帮我将分析 Outlook PST 邮件取证应用到当前项目中
+  - "解析这个 PST 归档，把已删除邮件和附件都提取出来"
+  - "分析嫌疑人 Outlook 的 PST 文件，还原收发件人通信记录"
 ---
 
 # Analyzing Outlook PST for Email Forensics

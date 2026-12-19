@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ier referee strategy for this task
   - Help me apply ier referee strategy to my current project
-name_zh: "IER 审稿策略"
-description_zh: >-
-  IER 审稿策略：面向International Economic Review的学术投稿与评审技能，围绕IER 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IER 审稿人策略"
+description_zh: "在投稿 International Economic Review 前预判审稿人可能提出的反对意见，按审稿人原型归类并提前化解，帮助分清哪些写进论文、哪些留作回复储备，与起草回复信的 ier-rebuttal 分工。"
 examples_zh:
-  - 使用IER 审稿策略处理此任务
-  - 帮我将IER 审稿策略应用到当前项目中
+  - "投 IER 之前帮我想想审稿人最可能攻击哪里"
+  - "这个没辩护的假设会不会成为审稿人的软肋？我该写进正文还是留作回复？"
 ---
 
 # Referee Strategy (ier-referee-strategy)

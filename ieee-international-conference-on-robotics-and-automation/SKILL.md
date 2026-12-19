@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee international conference on robotics and automation for this task
   - Help me apply ieee international conference on robotics and automation to my current project
-name_zh: "IEEE 国际会议机器人自动化"
-description_zh: >-
-  IEEE 国际会议机器人自动化：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际会议机器人自动化提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICRA 投稿适配"
+description_zh: "评估机器人论文是否契合 IEEE 机器人学与自动化国际会议（ICRA），覆盖操作、感知、规划、控制与具身智能，要求清晰的任务定义、硬件或仿真证据以及对真实约束的考虑。"
 examples_zh:
-  - 使用IEEE 国际会议机器人自动化处理此任务
-  - 帮我将IEEE 国际会议机器人自动化应用到当前项目中
+  - "我的机械臂抓取论文适合投 ICRA 吗？"
+  - "按 ICRA 的要求检查我的真机实验和任务设定够不够清楚"
 ---
 
 # IEEE International Conference on Robotics and Automation (ICRA)

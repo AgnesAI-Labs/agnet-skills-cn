@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing command and control communication for this task
   - Help me apply analyzing command and control communication to my current project
-name_zh: "分析命令与控制传播"
-description_zh: >-
-  分析命令与控制传播：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "C2 通信协议分析"
+description_zh: "针对 HTTP、HTTPS、DNS 和自定义协议分析恶意软件的 C2 通信，逆向还原 beacon 模式、命令结构、数据编码与基础设施（主控服务器、备用域名、死信箱）；在逆向发现网络流量或为 Cobalt Strike、Metasploit、Sliver 编写检测签名时使用。"
 examples_zh:
-  - 使用分析命令与控制传播处理此任务
-  - 帮我将分析命令与控制传播应用到当前项目中
+  - "样本逆向发现它在跟主控通信，帮我分析这个 PCAP 里的 C2 协议和命令格式"
+  - "分析这部分 C2 流量，还原 beacon 心跳和基础设施域名"
 ---
 
 # Analyzing Command-and-Control Communication

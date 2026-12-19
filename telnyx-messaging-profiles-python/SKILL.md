@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx messaging profiles python for this task
   - Help me apply telnyx messaging profiles python to my current project
-name_zh: "Telnyx 消息配置 Python"
-description_zh: >-
-  Telnyx 消息配置 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 消息配置文件（Python）"
+description_zh: "通过 Telnyx Python SDK 创建和管理消息配置文件，配置号码池、粘性发送（sticky sender）、地理位置匹配（geomatch）和短代码，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
-  - 使用Telnyx 消息配置 Python处理此任务
-  - 帮我将Telnyx 消息配置 Python应用到当前项目中
+  - "用 Python SDK 新建一个消息配置文件，配置号码池、粘性发送和地理位置匹配"
+  - "用 Python SDK，给高量短信活动配置带短代码的 messaging profile 并绑定号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

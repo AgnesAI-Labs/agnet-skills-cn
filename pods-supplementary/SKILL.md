@@ -15,11 +15,10 @@ examples:
   - Use pods supplementary for this task
   - Help me apply pods supplementary to my current project
 name_zh: "PODS 补充材料"
-description_zh: >-
-  PODS 补充材料：面向PODS的学术投稿与评审技能，围绕PODS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 ACM PODS 论文哪些内容放正文、哪些放进随投稿的附录：在 acmsmall 15 页正文预算下分隔正文与附录，遵守 PODS 不允许在线外部附录、所有证明随稿提交的规则，并保持双盲补充材料干净。"
 examples_zh:
-  - 使用PODS 补充材料处理此任务
-  - 帮我将PODS 补充材料应用到当前项目中
+  - "PODS 正文只有 15 页，帮我决定哪些证明放正文哪些放附录"
+  - "PODS 禁止外部附录，我的补充材料该怎么打包进同一个 PDF？"
 ---
 
 # PODS Supplementary

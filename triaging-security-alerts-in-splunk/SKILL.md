@@ -16,12 +16,11 @@ tags:
 examples:
   - Use triaging security alerts in splunk for this task
   - Help me apply triaging security alerts in splunk to my current project
-name_zh: "分诊安全 Alerts Splunk"
-description_zh: >-
-  分诊安全 Alerts Splunk：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Splunk 安全告警分诊"
+description_zh: "在 Splunk Enterprise Security 中分诊安全告警：按紧急度分类 notable events、用 SPL 关联相关遥测、决定升级或关闭，并通过 Incident Review 面板记录处置结论供 Tier 2/3 接手。"
 examples_zh:
-  - 使用分诊安全 Alerts Splunk处理此任务
-  - 帮我将分诊安全 Alerts Splunk应用到当前项目中
+  - "Incident Review 队列里堆了 300 条告警，帮我按紧急度挑出要先查的"
+  - "写一段 SPL 把这条 notable event 相关的登录和网络日志关联起来看看"
 ---
 # Triaging Security Alerts in Splunk
 

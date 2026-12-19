@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jleo submission for this task
   - Help me apply jleo submission to my current project
-name_zh: "JLEO 投稿"
-description_zh: >-
-  JLEO 投稿：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志投稿检查"
+description_zh: "走 Editorial Express 完成 JLEO 投稿前检查：牛津大学出版社稿件的文件、匿名化、格式、披露声明及数据政策与 COPE 准备情况。"
 examples_zh:
-  - 使用JLEO 投稿处理此任务
-  - 帮我将JLEO 投稿应用到当前项目中
+  - "明天要交 JLEO，帮我核对 Editorial Express 要上传的文件和匿名化要求"
+  - "帮我检查 JLEO 稿件的格式、披露声明和数据政策是否满足 OUP 最新要求"
 ---
 
 # Submission Preflight (jleo-submission)

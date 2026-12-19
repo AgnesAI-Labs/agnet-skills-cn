@@ -15,12 +15,11 @@ tags:
 examples:
   - Use investigating insider threat indicators for this task
   - Help me apply investigating insider threat indicators to my current project
-name_zh: "调查内部威胁指标"
-description_zh: >-
-  调查内部威胁指标：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "内部威胁指标调查"
+description_zh: "结合 SIEM 分析、DLP 告警和 HR 数据调查内部威胁迹象，包括批量数据外传、异常访问、离职前行为和政策违规，为潜在内部威胁建立完整调查时间线，需在 HR、法务和隐私授权下开展。"
 examples_zh:
-  - 使用调查内部威胁指标处理此任务
-  - 帮我将调查内部威胁指标应用到当前项目中
+  - "有员工提出离职后出现大量文件下载，帮我结合 DLP 和 SIEM 日志做内部威胁调查"
+  - "HR 转来一名员工的异常访问情况，帮我按流程建立内部威胁调查时间线"
 ---
 # Investigating Insider Threat Indicators
 

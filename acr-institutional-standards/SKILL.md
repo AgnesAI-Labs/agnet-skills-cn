@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acr institutional standards for this task
   - Help me apply acr institutional standards to my current project
-name_zh: "ACR Institutional 标准"
-description_zh: >-
-  ACR Institutional 标准：面向Accounting Research的学术投稿与评审技能，围绕ACR Institutional 标准提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究制度与准则背景"
+description_zh: "撰写或核验《会计研究》稿件的制度与准则背景：把准则名称、文号、版本、生效与过渡时点、适用主体和豁免查准，因为条款细节的准确性是该刊审稿的硬门槛，并需论证制度变更的外生性。"
 examples_zh:
-  - 使用ACR Institutional 标准处理此任务
-  - 帮我将ACR Institutional 标准应用到当前项目中
+  - "帮我核对新收入准则的文号、施行时间和适用主体有没有写错"
+  - "审稿人质疑我的制度背景不准确，这段准则描述该怎么改？"
 ---
 
 # 制度与准则背景（acr-institutional-standards）

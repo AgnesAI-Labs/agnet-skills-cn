@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing zero trust with hashicorp boundary for this task
   - Help me apply implementing zero trust with hashicorp boundary to my current project
-name_zh: "实施零信任 Hashicorp Boundary"
-description_zh: >-
-  实施零信任 Hashicorp Boundary：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "HashiCorp Boundary 零信任访问"
+description_zh: "安装配置 HashiCorp Boundary 作为默认拒绝的身份感知代理，涵盖 controller/worker 部署、Vault 凭据代理、会话录制、OIDC/LDAP 认证以及组织与项目的范围层级，实现无需 VPN 的临时凭据会话。"
 examples_zh:
-  - 使用实施零信任 Hashicorp Boundary处理此任务
-  - 帮我将实施零信任 Hashicorp Boundary应用到当前项目中
+  - "部署 Boundary controller 和 worker，并接 Vault 做数据库凭据代理"
+  - "配置 Boundary 的 OIDC 登录和会话录制，替代团队直连 VPN"
 ---
 
 # Implementing Zero Trust with HashiCorp Boundary

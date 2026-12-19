@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx messaging hosted java for this task
   - Help me apply telnyx messaging hosted java to my current project
-name_zh: "Telnyx 消息托管 Java"
-description_zh: >-
-  Telnyx 消息托管 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 托管号码与 RCS 消息（Java）"
+description_zh: "通过 Telnyx Java SDK 开通托管 SMS 号码、提交 toll-free 号码验证，并开启 RCS 富媒体消息。"
 examples_zh:
-  - 使用Telnyx 消息托管 Java处理此任务
-  - 帮我将Telnyx 消息托管 Java应用到当前项目中
+  - "用 Java SDK 配置 Telnyx 托管短信号码"
+  - "用 Java 给免费号码提交 toll-free 号码验证"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

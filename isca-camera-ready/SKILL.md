@@ -15,12 +15,11 @@ tags:
 examples:
   - Use isca camera ready for this task
   - Help me apply isca camera ready to my current project
-name_zh: "ISCA 终稿准备"
-description_zh: >-
-  ISCA 终稿准备：面向ISCA的学术投稿与评审技能，围绕ISCA 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISCA 最终版准备"
+description_zh: "把录用的 ISCA 论文整理成正式出版版本：恢复作者信息、致谢与产物链接，按该届 ACM 或 IEEE 轮换的出版方流程完成排版和版权，落实 shepherd 要求与产物徽章展示，并准备 6 月会议报告和参会安排。"
 examples_zh:
-  - 使用ISCA 终稿准备处理此任务
-  - 帮我将ISCA 终稿准备应用到当前项目中
+  - "ISCA 论文录用了，帮我检查去匿名有没有遗漏，包括 PDF 元数据和致谢"
+  - "最终版要提交给 ACM 还是 IEEE？帮我把出版流程和徽章信息整理清楚"
 ---
 
 # ISCA Camera-Ready

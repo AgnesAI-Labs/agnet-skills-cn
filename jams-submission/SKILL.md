@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jams submission for this task
   - Help me apply jams submission to my current project
-name_zh: "JAMS 投稿"
-description_zh: >-
-  JAMS 投稿：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》投稿检查"
+description_zh: "执行《营销科学学会会刊》（JAMS）投前最终检查：Springer Editorial Manager 门户、双盲匿名、APA 格式、匿名标题页、数据与代码可用性声明以及各类声明。"
 examples_zh:
-  - 使用JAMS 投稿处理此任务
-  - 帮我将JAMS 投稿应用到当前项目中
+  - "这周要在 Editorial Manager 提交 JAMS 稿件，帮我检查匿名文件和声明齐不齐"
+  - "帮我核对 JAMS 投稿包的 APA 格式、匿名标题页和数据可用性声明"
 ---
 
 # Pre-Submission Preflight (jams-submission)

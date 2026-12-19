@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icdm writing style for this task
   - Help me apply icdm writing style to my current project
-name_zh: "ICDM 写作风格"
-description_zh: >-
-  ICDM 写作风格：面向ICDM的学术投稿与评审技能，围绕ICDM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDM 写作规范"
+description_zh: "按 ICDM 审稿人偏好的语域修改论文：从数据形态而非模型家族切入，把具名的数据挖掘机理讲清楚，用实测的规模表述代替可扩展之类形容词，写出发现有效性论证，保持三盲安全的自我引用，并压进 10 页含附录的 IEEE 双栏篇幅。"
 examples_zh:
-  - 使用ICDM 写作风格处理此任务
-  - 帮我将ICDM 写作风格应用到当前项目中
+  - "帮我把 ICDM 稿件里 scalable 之类的形容词都换成实测数据"
+  - "ICDM 论文开头该怎么从数据形态切入而不是从模型结构讲起？"
 ---
 
 # ICDM Writing Style

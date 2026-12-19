@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai inference go for this task
   - Help me apply telnyx ai inference go to my current project
-name_zh: "Telnyx AI 推理 Go"
-description_zh: >-
-  Telnyx AI 推理 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 推理与通话洞察（Go）"
+description_zh: "在 Go 项目中用 Telnyx Go SDK 调用 LLM 推理和 embeddings 接口，同时获取通话洞察与摘要分析。"
 examples_zh:
-  - 使用Telnyx AI 推理 Go处理此任务
-  - 帮我将Telnyx AI 推理 Go应用到当前项目中
+  - "用 Go SDK 调 Telnyx 嵌入接口做文本向量化"
+  - "用 Go 拉取某通电话的摘要分析结果"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

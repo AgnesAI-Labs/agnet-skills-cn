@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hlr writing style for this task
   - Help me apply hlr writing style to my current project
-name_zh: "HLR 写作风格"
-description_zh: >-
-  HLR 写作风格：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论写作风格"
+description_zh: "面向通识读者和学生编辑打磨哈佛法律评论的行文与结构：清晰的开篇、纪律分明的 Parts，以及正文讲论证、重脚注承载支撑与限定的法学写作语域，让文章在脱离单一专业语境后仍可读；不改论点也不排引注。"
 examples_zh:
-  - 使用HLR 写作风格处理此任务
-  - 帮我将HLR 写作风格应用到当前项目中
+  - "帮我改写 HLR 文章的引言和 Part 标题，让非法学读者也能快速抓住主线"
+  - "审稿编辑说我的 HLR 稿件 bury the point，帮我把正文和脚注的分工重新理顺"
 ---
 
 # Writing Style (hlr-writing-style)

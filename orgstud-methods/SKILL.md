@@ -14,12 +14,11 @@ tags:
 examples:
   - Use orgstud methods for this task
   - Help me apply orgstud methods to my current project
-name_zh: "Orgstud 方法"
-description_zh: >-
-  Orgstud 方法：面向Organization Studies的学术投稿与评审技能，围绕Orgstud 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "组织研究研究设计"
+description_zh: "论证 Organization Studies 的研究设计：在质性/民族志、过程、历史或定量之间选择，并达到该刊审稿人期待的严谨与透明度标准。该刊以质性、民族志、过程与历史研究为重心，但不预设方法优劣，关键是设计契合理论问题且执行有功力；不负责执行分析。"
 examples_zh:
-  - 使用Orgstud 方法处理此任务
-  - 帮我将Orgstud 方法应用到当前项目中
+  - "我是选质性过程设计还是定量设计更合适投 Organization Studies？"
+  - "审稿人说我的质性研究缺少抽样逻辑和沉浸说明，帮我按 Organization Studies 的标准补设计论证"
 ---
 
 # Methods & Research Design (orgstud-methods)

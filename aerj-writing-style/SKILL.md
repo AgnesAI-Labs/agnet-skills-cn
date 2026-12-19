@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aerj writing style for this task
   - Help me apply aerj writing style to my current project
-name_zh: "AERJ 写作风格"
-description_zh: >-
-  AERJ 写作风格：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志写作规范"
+description_zh: "按 APA 第 7 版与《美国教育研究杂志》（AERJ）要求打磨教育研究论文文字：让其他子领域研究者也能读懂论证与意义，写出 100–120 词摘要，并在 50 页上限内保住论证。"
 examples_zh:
-  - 使用AERJ 写作风格处理此任务
-  - 帮我将AERJ 写作风格应用到当前项目中
+  - "我的 AERJ 稿件摘要超字数了，帮我压到 100 词并保留目的方法和发现"
+  - "帮我把跨子领域读者看不懂的术语改写，让稿件更符合 AERJ 的行文要求"
 ---
 
 # Writing Style (aerj-writing-style)

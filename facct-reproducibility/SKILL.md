@@ -14,12 +14,11 @@ tags:
 examples:
   - Use facct reproducibility for this task
   - Help me apply facct reproducibility to my current project
-name_zh: "FACCT 可复现性"
-description_zh: >-
-  FACCT 可复现性：面向FAccT的学术投稿与评审技能，围绕FACCT 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 可复现性"
+description_zh: "强化 FAccT 论文的透明度与可复现性：发布代码数据并配备数据表、模型卡，让定性参与式研究在保护参与者前提下可审计，记录抓取或模型生成数据的来源，并保持论文、补充材料与发布产物一致。"
 examples_zh:
-  - 使用FACCT 可复现性处理此任务
-  - 帮我将FACCT 可复现性应用到当前项目中
+  - "FAccT 论文要公开审计代码和数据，又不泄露参与者信息，怎么做？"
+  - "帮我检查论文和补充材料里的数据来源描述是否一致"
 ---
 
 # FAccT Reproducibility

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing adversary in the middle phishing detection for this task
   - Help me apply performing adversary in the middle phishing detection to my current project
-name_zh: "执行对手 Middle 钓鱼检测"
-description_zh: >-
-  执行对手 Middle 钓鱼检测：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AiTM 中间人钓鱼检测"
+description_zh: "检测和响应利用 EvilProxy、Evilginx、Tycoon 2FA 等反向代理工具绕过 MFA 并窃取会话令牌的中间人（AiTM）钓鱼攻击，关联 Entra ID 登录日志、SIEM 告警和 EDR 遥测，建立检测与响应剧本。"
 examples_zh:
-  - 使用执行对手 Middle 钓鱼检测处理此任务
-  - 帮我将执行对手 Middle 钓鱼检测应用到当前项目中
+  - "排查一起可疑的 MFA 绕过登录，检查 Entra ID 登录日志里有没有 AiTM 代理特征"
+  - "帮我们写一套检测 Evilginx 类反向代理钓鱼的登录告警规则"
 ---
 # Performing Adversary-in-the-Middle Phishing Detection
 

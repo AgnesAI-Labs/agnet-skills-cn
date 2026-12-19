@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing ransomware leak site intelligence for this task
   - Help me apply analyzing ransomware leak site intelligence to my current project
-name_zh: "分析勒索软件 LEAK SITE 智能"
-description_zh: >-
-  分析勒索软件 LEAK SITE 智能：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索组织泄漏站点情报分析"
+description_zh: "安全地监测勒索组织托管在 Tor 上的数据泄漏站点，收集并提取结构化的受害企业发布数据，追踪组织活跃度变化，并输出按行业和地区划分的勒索风险报告，用于威胁情报或主动防御汇报。"
 examples_zh:
-  - 使用分析勒索软件 LEAK SITE 智能处理此任务
-  - 帮我将分析勒索软件 LEAK SITE 智能应用到当前项目中
+  - "收集最近勒索组织泄漏站点的受害企业数据，按行业做个风险趋势分析"
+  - "跟踪这个勒索团伙在 Tor 泄漏站上的发帖趋势，生成季度风险评估"
 ---
 # Analyzing Ransomware Leak Site Intelligence
 

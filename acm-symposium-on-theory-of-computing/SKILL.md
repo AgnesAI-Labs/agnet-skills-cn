@@ -16,12 +16,11 @@ tags:
 examples:
   - Use acm symposium on theory of computing for this task
   - Help me apply acm symposium on theory of computing to my current project
-name_zh: "ACM 研讨会理论计算"
-description_zh: >-
-  ACM 研讨会理论计算：面向计算机科学会议的学术投稿与评审技能，围绕ACM 研讨会理论计算提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM STOC 会议匹配"
+description_zh: "面向理论计算机科学旗舰会议 ACM STOC，评估算法、复杂性、密码学理论、学习理论与量子计算等稿件是否匹配，关注重要定理贡献和广泛理论意义，并附带投稿检查、定位框定与桌拒风险。"
 examples_zh:
-  - 使用ACM 研讨会理论计算处理此任务
-  - 帮我将ACM 研讨会理论计算应用到当前项目中
+  - "这篇复杂性下界论文适合投 STOC 吗？"
+  - "STOC 投稿前帮我看看定理贡献的定位够不够力"
 ---
 
 # ACM Symposium on Theory of Computing (STOC)

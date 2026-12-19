@@ -15,12 +15,11 @@ tags:
 examples:
   - Use facct topic selection for this task
   - Help me apply facct topic selection to my current project
-name_zh: "FACCT 选题定位"
-description_zh: >-
-  FACCT 选题定位：面向FAccT的学术投稿与评审技能，围绕FACCT 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 选题定位"
+description_zh: "判断负责任 AI 项目该投 ACM FAccT，还是改投纯机器学习会议（NeurIPS/ICML/ICLR）、HCI 会议（CHI/CSCW）、法律政策或 AI 伦理会议（AIES）：检验公平、问责或透明是否是首要贡献，以及跨学科框架是否原本就成立。"
 examples_zh:
-  - 使用FACCT 选题定位处理此任务
-  - 帮我将FACCT 选题定位应用到当前项目中
+  - "我这个公平性算法论文该投 FAccT 还是 NeurIPS？"
+  - "帮我看这个项目够不够 FAccT 的一等贡献，还是只是加了一段公平性讨论"
 ---
 
 # FAccT Topic Selection

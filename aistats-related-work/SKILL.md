@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aistats related work for this task
   - Help me apply aistats related work to my current project
-name_zh: "Aistats 相关工作"
-description_zh: >-
-  Aistats 相关工作：面向AISTATS的学术投稿与评审技能，围绕Aistats 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 相关工作"
+description_zh: "帮 AISTATS 投稿在人工智能、机器学习、统计学与不确定性文献中定位，覆盖 arXiv 预印本、研讨会版本、并行投稿和会议前版，满足审稿人对 ML 与统计两个社区引用覆盖的期待。"
 examples_zh:
-  - 使用Aistats 相关工作处理此任务
-  - 帮我将Aistats 相关工作应用到当前项目中
+  - "审稿人说我没覆盖统计学会的相关工作，帮我检查 AISTATS 的相关工作章节"
+  - "这篇和已有的 arXiv 预印本很接近，怎么在 AISTATS 稿里说明区别和可发表性？"
 ---
 
 # AISTATS Related Work

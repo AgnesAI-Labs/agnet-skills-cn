@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amj theory development for this task
   - Help me apply amj theory development to my current project
-name_zh: "AMJ 理论发展"
-description_zh: >-
-  AMJ 理论发展：面向Academy of Management Journal的学术投稿与评审技能，围绕AMJ 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会期刊理论构建"
+description_zh: "当理论论证和假设是 AMJ 稿件的瓶颈时，构建机制并先验推导可检验假设，避免无机制的直白预测或照结果倒写假设（HARKing），并为中介和调节建立理论。"
 examples_zh:
-  - 使用AMJ 理论发展处理此任务
-  - 帮我将AMJ 理论发展应用到当前项目中
+  - "我的假设都是『A 与 B 正相关』没有机制，帮我重写 AMJ 的理论推导"
+  - "数据里有中介变量但没理论化，帮我补出机制和假设"
 ---
 
 # Theory Development & Hypotheses (amj-theory-development)

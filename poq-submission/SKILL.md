@@ -14,12 +14,11 @@ tags:
 examples:
   - Use poq submission for this task
   - Help me apply poq submission to my current project
-name_zh: "POQ 投稿"
-description_zh: >-
-  POQ 投稿：面向Public Opinion Quarterly的学术投稿与评审技能，围绕POQ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共舆论季刊投稿检查"
+description_zh: "在 ScholarOne Manuscripts 提交《公共舆论季刊》（POQ）前做最终预检：投稿类型选择、双盲准备、字数上限、AAPOR 标准的 Appendix A 披露、数据可用性声明和复现包。"
 examples_zh:
-  - 使用POQ 投稿处理此任务
-  - 帮我将POQ 投稿应用到当前项目中
+  - "明天投 POQ，帮我检查双盲匿名和 Appendix A 披露元素"
+  - "POQ 的 Research Note 有字数上限吗？投稿前帮我核对清单"
 ---
 
 # Submission Preflight (poq-submission)

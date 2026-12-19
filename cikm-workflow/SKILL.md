@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cikm workflow for this task
   - Help me apply cikm workflow to my current project
-name_zh: "CIKM 工作流程"
-description_zh: >-
-  CIKM 工作流程：面向CIKM的学术投稿与评审技能，围绕CIKM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CIKM 项目流程"
+description_zh: "规划 CIKM 项目日历：从 5 月摘要和全文截止、6 月 short track 截止、8 月通知与 camera-ready 到 11 月会议，协调多 track 投稿，并为 CIKM 2027 悉尼或邻近会议做倒排计划。"
 examples_zh:
-  - 使用CIKM 工作流程处理此任务
-  - 帮我将CIKM 工作流程应用到当前项目中
+  - "帮我按 CIKM 2026 的 5 月摘要和 8 月 camera-ready 做一份投稿倒排日历"
+  - "我在准备 CIKM 2027，帮我规划多 track 并行的准备节奏"
 ---
 
 # CIKM Workflow

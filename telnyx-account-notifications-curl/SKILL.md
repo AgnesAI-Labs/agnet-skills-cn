@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account notifications curl for this task
   - Help me apply telnyx account notifications curl to my current project
-name_zh: "Telnyx 账户通知 cURL"
-description_zh: >-
-  Telnyx 账户通知 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户通知设置（cURL）"
+description_zh: "用 curl 调用 Telnyx REST API 配置账户告警和事件的通知渠道与通知设置，例如邮件、webhook 等通知目标及开关。"
 examples_zh:
-  - 使用Telnyx 账户通知 cURL处理此任务
-  - 帮我将Telnyx 账户通知 cURL应用到当前项目中
+  - "用 curl 给 Telnyx 账户加一个告警通知渠道"
+  - "用 curl 查看当前的账户通知设置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

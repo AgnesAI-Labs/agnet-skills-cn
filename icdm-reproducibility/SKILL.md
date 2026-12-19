@@ -15,11 +15,10 @@ examples:
   - Use icdm reproducibility for this task
   - Help me apply icdm reproducibility to my current project
 name_zh: "ICDM 可复现性"
-description_zh: >-
-  ICDM 可复现性：面向ICDM的学术投稿与评审技能，围绕ICDM 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "提升 ICDM 论文的可复现程度：披露随机种子、配置、算力与数据，并提供在三盲研究赛道下不暴露身份的复现包，同时把关键信息压缩进单一 10 页含参考文献与附录的硬上限；投稿时填写的可复现性清单只是底线。"
 examples_zh:
-  - 使用ICDM 可复现性处理此任务
-  - 帮我将ICDM 可复现性应用到当前项目中
+  - "ICDM 投稿时填了可复现性清单，正文里还需要补哪些种子和配置信息？"
+  - "帮我把 ICDM 的复现代码包做成匿名的，还要塞进 10 页的限制里"
 ---
 
 # ICDM Reproducibility

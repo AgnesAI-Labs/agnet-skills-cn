@@ -16,11 +16,10 @@ examples:
   - Use focs review process for this task
   - Help me apply focs review process to my current project
 name_zh: "FOCS 审稿流程"
-description_zh: >-
-  FOCS 审稿流程：面向FOCS的学术投稿与评审技能，围绕FOCS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解析 FOCS 的评审机制：IEEE 计算机学会 TCMF 赞助下的程序委员会、子审稿人委派、早于 STOC 采用的双盲规范、夏季决策时间线以及不同决定对理论论文的含义。"
 examples_zh:
-  - 使用FOCS 审稿流程处理此任务
-  - 帮我将FOCS 审稿流程应用到当前项目中
+  - "FOCS 的审稿流程是怎样的，程序委员会怎么分派论文？"
+  - "帮我理解 FOCS 的七月通知和双盲政策对接下来的投稿意味着什么"
 ---
 
 # FOCS Review Process

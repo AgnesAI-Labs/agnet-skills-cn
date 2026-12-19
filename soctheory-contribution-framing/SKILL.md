@@ -15,12 +15,11 @@ tags:
 examples:
   - Use soctheory contribution framing for this task
   - Help me apply soctheory contribution framing to my current project
-name_zh: "Soctheory 贡献定位"
-description_zh: >-
-  Soctheory 贡献定位：面向Sociological Theory的学术投稿与评审技能，围绕Soctheory 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学理论贡献凝练"
+description_zh: "说清《社会学理论》稿件提供了什么新的看待方式、与既有理论差在哪里，把贡献段从复述命题改成能一句话讲出社会学家因此能做什么；不负责构建理论本身。"
 examples_zh:
-  - 使用Soctheory 贡献定位处理此任务
-  - 帮我将Soctheory 贡献定位应用到当前项目中
+  - "帮我用一句话讲清这篇 ST 论文的理论贡献是什么"
+  - "审稿人说看不出新意，帮我重写 ST 论文的贡献段"
 ---
 
 # Contribution Framing: What New Way of Seeing (soctheory-contribution-framing)

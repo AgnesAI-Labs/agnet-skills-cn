@@ -15,12 +15,11 @@ tags:
 examples:
   - Use demog topic selection for this task
   - Help me apply demog topic selection to my current project
-name_zh: "DEMOG 选题定位"
-description_zh: >-
-  DEMOG 选题定位：面向Demography的学术投稿与评审技能，围绕DEMOG 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口学选题定位"
+description_zh: "判断项目是否适合投《Demography》以及该选哪种文章类型：核心是是否提出真正的人口变化问题——人口如何变化、怎样测量人口构成与变化、生育死亡迁移的成因与后果——并对人口学家具有普遍意义，而非仅仅使用了人口普查数据。"
 examples_zh:
-  - 使用DEMOG 选题定位处理此任务
-  - 帮我将DEMOG 选题定位应用到当前项目中
+  - "同事说我的研究不像人口学，帮我看它适不适合投 Demography"
+  - "帮我判断这个研究该投 Demography 的 Research Article、Research Note 还是 Commentary"
 ---
 
 # Topic Selection & Fit (demog-topic-selection)

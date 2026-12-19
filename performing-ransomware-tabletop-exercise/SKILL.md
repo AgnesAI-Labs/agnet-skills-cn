@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing ransomware tabletop exercise for this task
   - Help me apply performing ransomware tabletop exercise to my current project
-name_zh: "执行勒索软件 Tabletop 演练"
-description_zh: >-
-  执行勒索软件 Tabletop 演练：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件桌面推演"
+description_zh: "以 LockBit、ALPHV/BlackCat 等真实威胁为背景策划勒索软件桌面演练，注入双重勒索、备份被毁等事件情节，并按 NIST CSF 与 CISA 指南评估组织响应能力。"
 examples_zh:
-  - 使用执行勒索软件 Tabletop 演练处理此任务
-  - 帮我将执行勒索软件 Tabletop 演练应用到当前项目中
+  - "帮我们设计一场基于 LockBit 场景的勒索软件桌面演练，包含双重勒索注入"
+  - "组织高管、法务和运维做一次勒索事件桌面推演，检验决策和通报流程"
 ---
 # Performing Ransomware Tabletop Exercise
 

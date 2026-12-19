@@ -16,11 +16,10 @@ examples:
   - Use icdt related work for this task
   - Help me apply icdt related work to my current project
 name_zh: "ICDT 相关工作"
-description_zh: >-
-  ICDT 相关工作：面向ICDT的学术投稿与评审技能，围绕ICDT 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "将 ICDT 论文与数据库理论文献定位：覆盖 ICDT/PODS 谱系、有限模型论与复杂性，先指出与最近定理的增量，诚实处理重叠的界，并在 2024 年起的匿名规则下把自引也写成匿名形式。"
 examples_zh:
-  - 使用ICDT 相关工作处理此任务
-  - 帮我将ICDT 相关工作应用到当前项目中
+  - "帮我把 ICDT 论文的相关工作改成逐个定理对比、说清我们的结果比它强在哪"
+  - "ICDT 现在匿名评审，我自引以前的 PODS 论文该怎么写"
 ---
 
 # ICDT Related Work

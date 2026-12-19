@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pldi camera ready for this task
   - Help me apply pldi camera ready to my current project
-name_zh: "PLDI 终稿准备"
-description_zh: >-
-  PLDI 终稿准备：面向PLDI的学术投稿与评审技能，围绕PLDI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PLDI 最终版准备"
+description_zh: "把录用 PLDI 论文做成 PACMPL Issue PLDI 期刊文章：去除匿名、套用 acmsmall 期刊格式、处理 ACM 版权与开放获取，落实作者答复中的每项承诺，并协调 Zenodo 产物与 6 月会议报告。"
 examples_zh:
-  - 使用PLDI 终稿准备处理此任务
-  - 帮我将PLDI 终稿准备应用到当前项目中
+  - "PLDI 论文录用了，帮我按 PACMPL 的 acmsmall 格式准备最终版"
+  - "帮我核对 PLDI 最终版是否兑现了所有作者答复承诺，并整理 ACM 版权和产物归档"
 ---
 
 # PLDI Camera-Ready

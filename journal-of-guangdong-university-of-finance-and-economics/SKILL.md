@@ -17,12 +17,11 @@ tags:
 examples:
   - Use journal of guangdong university of finance and economics for this task
   - Help me apply journal of guangdong university of finance and economics to my current project
-name_zh: "期刊 Guangdong 大学金融与经济"
-description_zh: >-
-  期刊 Guangdong 大学金融与经济：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊 Guangdong 大学金融与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "广东财经大学学报期刊匹配"
+description_zh: "判断经管法中文稿件是否适合《广东财经大学学报》，梳理其经济理论与探索、金融与资本市场、公司财务与会计等八个栏目，突出法经济学与粤港澳大湾区、粤商特色，并说明免费政策、写作体例和拒稿风险。"
 examples_zh:
-  - 使用期刊 Guangdong 大学金融与经济处理此任务
-  - 帮我将期刊 Guangdong 大学金融与经济应用到当前项目中
+  - "这篇粤港澳大湾区产业协同的稿子适合投《广东财经大学学报》吗？"
+  - "按《广东财经大学学报》八个栏目判断该归哪个栏目、格式是否合规"
 ---
 
 # 《广东财经大学学报》投稿（journal-of-guangdong-university-of-finance-and-economics）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cpa identification for this task
   - Help me apply cpa identification to my current project
-name_zh: "CPA 识别"
-description_zh: >-
-  CPA 识别：面向Chinese Public Administration的学术投稿与评审技能，围绕CPA 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国行政管理研究设计"
+description_zh: "当研究设计是《中国行政管理》稿件瓶颈时，在定量（准实验、回归、多层模型）、定性（案例、过程追踪、QCA）、规范分析与混合方法间选择并压测设计与研究问题的匹配，避免方法错配。"
 examples_zh:
-  - 使用CPA 识别处理此任务
-  - 帮我将CPA 识别应用到当前项目中
+  - "我的案例研究被审稿人说只是讲故事，帮我重做设计逻辑"
+  - "我想在《中国行政管理》里用 DID，怎么判断研究问题适不适合？"
 ---
 
 # 研究设计与因果推断（cpa-identification）

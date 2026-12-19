@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmcb referee strategy for this task
   - Help me apply jmcb referee strategy to my current project
-name_zh: "JMCB 审稿策略"
-description_zh: >-
-  JMCB 审稿策略：面向Journal of Money Credit and Banking的学术投稿与评审技能，围绕JMCB 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币信贷与银行杂志审稿人策略"
+description_zh: "提前模拟 JMCB 货币银行审稿人，找出常见攻击点：冲击不干净、需求污染、推断方法、识别薄弱和贡献不够 JMCB，并提前加固论文。"
 examples_zh:
-  - 使用JMCB 审稿策略处理此任务
-  - 帮我将JMCB 审稿策略应用到当前项目中
+  - "投 JMCB 前帮我模拟审稿人，找出冲击干净度和需求污染上可能被拒的点"
+  - "上次被拒的意见反复提到识别问题，帮我按 JMCB 审稿人视角逐一化解"
 ---
 
 # Referee Strategy (jmcb-referee-strategy)

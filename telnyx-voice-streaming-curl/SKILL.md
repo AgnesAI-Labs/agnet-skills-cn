@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice streaming curl for this task
   - Help me apply telnyx voice streaming curl to my current project
-name_zh: "Telnyx 语音流媒体 cURL"
-description_zh: >-
-  Telnyx 语音流媒体 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音流媒体（cURL）"
+description_zh: "用 curl 调用 Telnyx 语音流推送接口，实时推送通话音频、将媒体分叉转发到外部目标并实时转写语音，服务于实时分析与 AI 集成。"
 examples_zh:
-  - 使用Telnyx 语音流媒体 cURL处理此任务
-  - 帮我将Telnyx 语音流媒体 cURL应用到当前项目中
+  - "用 curl 开启通话音频的实时流推送"
+  - "怎么用 curl 把媒体分叉到外部 WebSocket 地址"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

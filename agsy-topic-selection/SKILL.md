@@ -15,12 +15,11 @@ tags:
 examples:
   - Use agsy topic selection for this task
   - Help me apply agsy topic selection to my current project
-name_zh: "AGSY 选题定位"
-description_zh: >-
-  AGSY 选题定位：面向Agricultural Systems的学术投稿与评审技能，围绕AGSY 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "农业系统选题定位"
+description_zh: "检验项目是否属于《农业系统》（Agricultural Systems）的系统科学问题：关注多组分交互、田块到食物系统的层级、权衡与涌现行为，并借助集成建模分析，而非单因素田间试验；同时确定文章类型。"
 examples_zh:
-  - 使用AGSY 选题定位处理此任务
-  - 帮我将AGSY 选题定位应用到当前项目中
+  - "我的田间试验怎么判断是不是 AgSy 要的系统问题？"
+  - "这个研究该投 AgSy 的 research paper、short communication 还是 perspective？"
 ---
 
 # Topic Selection & Fit (agsy-topic-selection)

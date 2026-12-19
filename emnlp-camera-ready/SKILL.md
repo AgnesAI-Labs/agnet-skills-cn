@@ -15,12 +15,11 @@ tags:
 examples:
   - Use emnlp camera ready for this task
   - Help me apply emnlp camera ready to my current project
-name_zh: "EMNLP 终稿准备"
-description_zh: >-
-  EMNLP 终稿准备：面向EMNLP的学术投稿与评审技能，围绕EMNLP 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EMNLP 最终版准备"
+description_zh: "把录用的 EMNLP 主会或 Findings 论文转为 ACL Anthology 最终版：去除匿名、整合回复期承诺的修改、处理 Limitations 与 checklist 附录、清理 Anthology 元数据、恢复 artifact 链接及布达佩斯会议注册和报告安排。"
 examples_zh:
-  - 使用EMNLP 终稿准备处理此任务
-  - 帮我将EMNLP 终稿准备应用到当前项目中
+  - "我的 EMNLP 主会论文录用了，帮我把回复期承诺的修改合进最终版并去匿名"
+  - "EMNLP 的 Findings 论文最终版要生成 Anthology 版本，帮我检查 Limitations 和元数据"
 ---
 
 # EMNLP Camera Ready

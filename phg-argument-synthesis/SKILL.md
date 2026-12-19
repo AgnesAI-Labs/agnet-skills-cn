@@ -15,12 +15,11 @@ tags:
 examples:
   - Use phg argument synthesis for this task
   - Help me apply phg argument synthesis to my current project
-name_zh: "PHG Argument Synthesis 技能"
-description_zh: >-
-  PHG Argument Synthesis 技能：面向Progress in Human Geography的学术投稿与评审技能，围绕PHG Argument Synthesis 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人文地理学进展论证综合"
+description_zh: "把已梳理的文献综合成《人文地理学进展》（PiHG）综述文章的累积论证：由多个来源归纳出任何单一研究都未提出的核心主张，避免写成带注释的文献目录。"
 examples_zh:
-  - 使用PHG Argument Synthesis 技能处理此任务
-  - 帮我将PHG Argument Synthesis 技能应用到当前项目中
+  - "我读了一堆文献但写出来像逐篇总结，帮我综合成一篇 Progress in Human Geography 综述的核心论点"
+  - "帮我把这些关于城市治理的研究整合成有累积性的论证主线"
 ---
 
 # Argument Synthesis (phg-argument-synthesis)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use recsys artifact evaluation for this task
   - Help me apply recsys artifact evaluation to my current project
-name_zh: "Recsys 制品评估"
-description_zh: >-
-  Recsys 制品评估：面向RecSys的学术投稿与评审技能，围绕Recsys 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 产物评估"
+description_zh: "为 ACM RecSys 稿件打包审稿期匿名仓库或接收后的公开归档：该会没有单独的产物徽章，但审稿人会查看仓库能否端到端重跑 top-N 排序表，因此需整理数据版本、划分脚本、基线配置、调参网格、模型检查点和随机种子，并清除身份线索。适合在审稿和录用前后整理代码数据时使用。"
 examples_zh:
-  - 使用Recsys 制品评估处理此任务
-  - 帮我将Recsys 制品评估应用到当前项目中
+  - "按 RecSys 要求整理匿名仓库，让 top-N 排序表能一键复现"
+  - "RecSys 审稿人会先看仓库里哪些文件？帮我列一份清单"
 ---
 
 # RecSys Artifact Evaluation

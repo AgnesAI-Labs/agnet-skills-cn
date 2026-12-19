@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing pam for database access for this task
   - Help me apply implementing pam for database access to my current project
-name_zh: "实施 PAM 数据库访问"
-description_zh: >-
-  实施 PAM 数据库访问：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "数据库特权访问管理"
+description_zh: "为 Oracle、SQL Server、PostgreSQL、MySQL 等数据库部署特权访问管理，涵盖会话代理、凭据保险库、查询审计、动态凭据生成和最小权限数据库角色，用于保护 DBA 访问和审计特权会话。"
 examples_zh:
-  - 使用实施 PAM 数据库访问处理此任务
-  - 帮我将实施 PAM 数据库访问应用到当前项目中
+  - "给我们的 Oracle 和 PostgreSQL 数据库加会话代理和查询审计，满足 PAM 要求"
+  - "怎么让外包 DBA 通过跳板代理连接数据库并记录他执行的每条 SQL？"
 ---
 # Implementing PAM for Database Access
 

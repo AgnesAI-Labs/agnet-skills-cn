@@ -15,12 +15,11 @@ tags:
 examples:
   - Use anmath referee strategy for this task
   - Help me apply anmath referee strategy to my current project
-name_zh: "Anmath 审稿策略"
-description_zh: >-
-  Anmath 审稿策略：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊审稿人策略"
+description_zh: "预判 Annals of Mathematics 专家审稿人如何核查证明：压力测试论证中的缺口、检查外部依赖，并预先回答细心读者会问的问题，帮助投稿前加固稿件；不负责撰写回复信。"
 examples_zh:
-  - 使用Anmath 审稿策略处理此任务
-  - 帮我将Anmath 审稿策略应用到当前项目中
+  - "帮我像 Annals of Mathematics 审稿人一样挑这份证明的漏洞和可疑步骤"
+  - "这个引理依赖的外部结果我引用了，帮我检查审稿人可能会追问什么"
 ---
 
 # Referee Strategy (anmath-referee-strategy)

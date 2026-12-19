@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx import elevenlabs for this task
   - Help me apply telnyx import elevenlabs to my current project
-name_zh: "Telnyx 导入 Elevenlabs"
-description_zh: >-
-  Telnyx 导入 Elevenlabs：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 导入 ElevenLabs 智能体"
+description_zh: "把 ElevenLabs 的对话式 AI 智能体迁移到 Telnyx：用 ElevenLabs API 密钥拉取配置并重建为 Telnyx AI 助手，保留指令、语音设置、工具和通话分析，支持各 SDK 语言。"
 examples_zh:
-  - 使用Telnyx 导入 Elevenlabs处理此任务
-  - 帮我将Telnyx 导入 Elevenlabs应用到当前项目中
+  - "把我在 ElevenLabs 上的对话智能体导入 Telnyx，保留语音和工具配置"
+  - "用 Telnyx API 把 ElevenLabs 智能体转成 Telnyx AI 助手并核对导入结果"
 ---
 
 # Import ElevenLabs Agents into Telnyx

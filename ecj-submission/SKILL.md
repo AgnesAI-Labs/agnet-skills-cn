@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecj submission for this task
   - Help me apply ecj submission to my current project
-name_zh: "ECJ 投稿"
-description_zh: >-
-  ECJ 投稿：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志投稿检查"
+description_zh: "通过 Editorial Express 提交 The Economic Journal 前的最后机械检查：单 PDF 格式、作者-年份参考文献、单向盲审、JEL 代码与关键词、长文与短文选择、投稿费、资助披露，以及 RES/EJ 数据代码政策。"
 examples_zh:
-  - 使用ECJ 投稿处理此任务
-  - 帮我将ECJ 投稿应用到当前项目中
+  - "明天要交 The Economic Journal 了，帮我做一遍 Editorial Express 投稿前的格式和材料检查"
+  - "按 EJ 的投稿要求核对这篇稿件：JEL 代码、关键词、参考文献格式和数据政策声明全不全？"
 ---
 
 # Submission Preflight (ecj-submission)

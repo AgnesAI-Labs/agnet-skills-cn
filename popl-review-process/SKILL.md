@@ -16,11 +16,10 @@ examples:
   - Use popl review process for this task
   - Help me apply popl review process to my current project
 name_zh: "POPL 审稿流程"
-description_zh: >-
-  POPL 审稿流程：面向POPL的学术投稿与评审技能，围绕POPL 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解读 POPL 投稿目前处在哪个环节：7 月 HotCRP 截稿、全双盲评审、可选作者答复、10 月有条件录用决定、强制修改关、Distinguished Paper 评选以及 1 月作为 PACMPL Issue POPL 出版。"
 examples_zh:
-  - 使用POPL 审稿流程处理此任务
-  - 帮我将POPL 审稿流程应用到当前项目中
+  - "POPL 的 conditional accept 之后还要经过哪些环节？"
+  - "POPL 投稿从 7 月截稿到 1 月会议整个评审时间线是怎样的？"
 ---
 
 # POPL Review Process

@@ -15,11 +15,10 @@ examples:
   - Use icse supplementary for this task
   - Help me apply icse supplementary to my current project
 name_zh: "ICSE 补充材料"
-description_zh: >-
-  ICSE 补充材料：面向ICSE的学术投稿与评审技能，围绕ICSE 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 ICSE 研究赛道投稿中哪些内容放入 10 页正文、哪些放入复现包：ICSE 没有无限页附录，正文 10 页已含所有图表与附录再加最多 2 页参考文献，其余通过匿名链接或 HotCRP 上传作为可选阅读的补充材料。"
 examples_zh:
-  - 使用ICSE 补充材料处理此任务
-  - 帮我将ICSE 补充材料应用到当前项目中
+  - "ICSE 的 10 页正文已经包含附录，我的实验数据和复现包该放在哪里？"
+  - "帮我组织 ICSE 的复现包结构，让审稿人能快速找到运行入口和实验脚本"
 ---
 
 # ICSE Supplementary Material

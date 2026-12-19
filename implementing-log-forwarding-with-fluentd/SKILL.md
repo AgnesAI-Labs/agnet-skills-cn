@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing log forwarding with fluentd for this task
   - Help me apply implementing log forwarding with fluentd to my current project
-name_zh: "实施日志 Forwarding Fluentd"
-description_zh: >-
-  实施日志 Forwarding Fluentd：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Fluentd 日志转发"
+description_zh: "配置 Fluent Bit 作为终端日志转发器、Fluentd 作为中心聚合器，完成 syslog、文件尾随和应用日志的采集、过滤、富化与路由，输出到 Elasticsearch、S3 或 Splunk。"
 examples_zh:
-  - 使用实施日志 Forwarding Fluentd处理此任务
-  - 帮我将实施日志 Forwarding Fluentd应用到当前项目中
+  - "写一份 Fluent Bit 配置收集每台主机的 syslog 和 Nginx 日志，转发到中心 Fluentd"
+  - "让中心 Fluentd 按来源过滤后分路由到 Elasticsearch 和 S3 归档"
 ---
 
 # Implementing Log Forwarding with Fluentd

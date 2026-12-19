@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ci scholarly positioning for this task
   - Help me apply ci scholarly positioning to my current project
-name_zh: "CI Scholarly 定位"
-description_zh: >-
-  CI Scholarly 定位：面向Critical Inquiry的学术投稿与评审技能，围绕CI Scholarly 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Critical Inquiry 学术定位"
+description_zh: "把 Critical Inquiry 随笔放进它要进入的跨学科对话：CI 横跨文学、艺术、电影、哲学、政治与历史，定位要指名所参与的批评与理论争论及精确介入位置，而不是学科内部的文献综述。"
 examples_zh:
-  - 使用CI Scholarly 定位处理此任务
-  - 帮我将CI Scholarly 定位应用到当前项目中
+  - "帮我给这篇 Critical Inquiry 随笔做学术定位，讲清它介入的是哪场理论争论"
+  - "审稿人说我没交代对话对象，该怎么说明在艺术与人文学科中的位置？"
 ---
 
 # Scholarly Positioning (ci-scholarly-positioning)

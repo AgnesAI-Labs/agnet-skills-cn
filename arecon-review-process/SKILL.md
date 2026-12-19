@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arecon review process for this task
   - Help me apply arecon review process to my current project
-name_zh: "AREcon 审稿流程"
-description_zh: >-
-  AREcon 审稿流程：面向Annual Review of Economics的学术投稿与评审技能，围绕AREcon 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学年度评论审稿流程"
+description_zh: "说明《经济学年度评论》约稿文章交稿后的评审流程：被邀请不等于自动录用，编辑委员会会按准确性、严谨性和平衡性评审并可能送另一位委员或外部专家，以及年度卷的制作时间线。"
 examples_zh:
-  - 使用AREcon 审稿流程处理此任务
-  - 帮我将AREcon 审稿流程应用到当前项目中
+  - "经济学年度评论的约稿交稿后还会外审吗，大概多久有反馈？"
+  - "编辑委员会评审综述时最看重哪些方面，年度卷的时间线该怎么安排？"
 ---
 
 # Review Process — What to Expect (arecon-review-process)

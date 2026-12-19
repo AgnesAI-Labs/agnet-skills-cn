@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wacv author response for this task
   - Help me apply wacv author response to my current project
-name_zh: "WACV 作者回复"
-description_zh: >-
-  WACV 作者回复：面向WACV的学术投稿与评审技能，围绕WACV 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WACV 审稿回复"
+description_zh: "应对 WACV 审稿意见：第一轮可选的一页审稿回复与进入无反驳第二轮的 Revise-and-Resubmit 变更摘要是两种不同工具；技能帮你为领域主席梳理三份评审意见、界定审稿回复能主张什么、不能主张什么，并全程保持双盲。"
 examples_zh:
-  - 使用WACV 作者回复处理此任务
-  - 帮我将WACV 作者回复应用到当前项目中
+  - "WACV 第一轮意见出来了，帮我判断该写一页 rebuttal 还是直接准备 Revise-and-Resubmit"
+  - "WACV 二审没有反驳机会，Revise-and-Resubmit 的变更摘要该写哪些内容？"
 ---
 
 # WACV Author Response

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting modbus protocol anomalies for this task
   - Help me apply detecting modbus protocol anomalies to my current project
-name_zh: "检测 Modbus 协议异常"
-description_zh: >-
-  检测 Modbus 协议异常：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Modbus 协议异常检测"
+description_zh: "通过功能码监控、寄存器范围校验、时序分析、深度包检测，以及 Zeek Modbus 解析器、带 OT 规则的 Suricata 和 Python 马尔可夫链交易序列模型，发现 Modbus/TCP 与 RTU 工业流量的异常。"
 examples_zh:
-  - 使用检测 Modbus 协议异常处理此任务
-  - 帮我将检测 Modbus 协议异常应用到当前项目中
+  - "用 Zeek 的 Modbus 分析器给产线轮询建立基线，找出异常的寄存器读写"
+  - "帮我们基于正常交易序列的马尔可夫模型检测 Modbus 异常流量"
 ---
 
 # Detecting Modbus Protocol Anomalies

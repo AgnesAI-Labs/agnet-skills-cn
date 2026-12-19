@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieeesp topic selection for this task
   - Help me apply ieeesp topic selection to my current project
-name_zh: "Ieeesp 选题定位"
-description_zh: >-
-  Ieeesp 选题定位：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 选题定位"
+description_zh: "判断安全或隐私项目是否适合投 IEEE S&P（Oakland）：用威胁模型测试和 SoK 适配检查定位，比较 USENIX Security、CCS、NDSS、PETS 与 CRYPTO 的分流，并确认一年禁投期和相似贡献重投规则是否影响计划。"
 examples_zh:
-  - 使用Ieeesp 选题定位处理此任务
-  - 帮我将Ieeesp 选题定位应用到当前项目中
+  - "我的隐私测量研究适合投 IEEE S&P 还是 PETS？"
+  - "这个协议分析项目能算 IEEE S&P 吗，该做研究论文还是 SoK？"
 ---
 
 # IEEE S&P Topic Selection

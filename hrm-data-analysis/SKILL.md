@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hrm data analysis for this task
   - Help me apply hrm data analysis to my current project
-name_zh: "HRM 数据分析"
-description_zh: >-
-  HRM 数据分析：面向Human Resource Management的学术投稿与评审技能，围绕HRM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理数据分析"
+description_zh: "解决 Human Resource Management 稿件估计与分析瓶颈：拟合 HLM/SEM、检验中介与跨层调节、论证聚合合理性，以及定性编码的规范流程；运行并验证分析，不负责研究设计。"
 examples_zh:
-  - 使用HRM 数据分析处理此任务
-  - 帮我将HRM 数据分析应用到当前项目中
+  - "我的 HRM 数据是员工嵌套在部门里，帮我选对多层模型并检验跨层调节"
+  - "审稿人质疑我把个体数据聚合成团队 HR 系统的依据，帮我准备聚合论证和稳健性检验"
 ---
 
 # Data Analysis (hrm-data-analysis)

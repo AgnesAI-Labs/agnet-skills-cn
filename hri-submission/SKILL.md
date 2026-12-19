@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hri submission for this task
   - Help me apply hri submission to my current project
-name_zh: "HRI 投稿"
-description_zh: >-
-  HRI 投稿：面向HRI的学术投稿与评审技能，围绕HRI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 投稿检查"
+description_zh: "按 PCS 系统要求审计 ACM/IEEE HRI 全文投稿：先摘要后全文的两段式截止、五个 track 的正确选择、8 页 acmart 匿名格式、PDF 与视频的双盲清理、人类参与者伦理声明，以及 AoE 截止前的桌拒自查。"
 examples_zh:
-  - 使用HRI 投稿处理此任务
-  - 帮我将HRI 投稿应用到当前项目中
+  - "明天要投 HRI，帮我检查 PCS 上的 track 选择、8 页格式和视频里的匿名信息"
+  - "HRI 的两段式截稿快到了，帮我对全文做一遍匿名和伦理声明 preflight"
 ---
 
 # HRI Submission

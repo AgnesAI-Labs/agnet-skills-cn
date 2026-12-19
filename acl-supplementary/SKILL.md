@@ -15,11 +15,10 @@ examples:
   - Use acl supplementary for this task
   - Help me apply acl supplementary to my current project
 name_zh: "ACL 补充材料"
-description_zh: >-
-  ACL 补充材料：面向ACL的学术投稿与评审技能，围绕ACL 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "规划 ACL 论文的正文、附录与补充归档：必需的 Limitations 与可选伦理章节、参考文献之后的附录、匿名的软件和数据归档、禁止云盘链接，并判断哪些决定性内容必须放进 8 页或 4 页正文，因为审稿人并无义务查看附录。"
 examples_zh:
-  - 使用ACL 补充材料处理此任务
-  - 帮我将ACL 补充材料应用到当前项目中
+  - "这篇 ACL 论文的附录里放了关键实验，审稿人会不会不看？该怎么挪回正文？"
+  - "ARR 投稿的补充材料能放 GitHub 链接吗，匿名归档该怎么组织？"
 ---
 
 # ACL Supplementary

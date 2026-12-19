@@ -16,12 +16,11 @@ tags:
 examples:
   - Use sigdial conference on discourse and dialogue for this task
   - Help me apply sigdial conference on discourse and dialogue to my current project
-name_zh: "Sigdial 会议 Discourse Dialogue"
-description_zh: >-
-  Sigdial 会议 Discourse Dialogue：面向计算机科学会议的学术投稿与评审技能，围绕Sigdial 会议 Discourse Dialogue提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGDIAL 话语与对话会议选题定位"
+description_zh: "面向 SIGDIAL Conference on Discourse and Dialogue 的会议选刊定位，评估对话系统、话语分析、会话智能体与口语交流稿件，强调交互感知评估而非孤立文本生成，并提示投稿与直接拒稿风险。"
 examples_zh:
-  - 使用Sigdial 会议 Discourse Dialogue处理此任务
-  - 帮我将Sigdial 会议 Discourse Dialogue应用到当前项目中
+  - "这篇多轮对话系统的论文投 SIGDIAL 要怎么强化交互评估？"
+  - "按 SIGDIAL 的会议定位检查我的话语分析投稿，并判断它该投哪个会话会议"
 ---
 
 # SIGDIAL Conference on Discourse and Dialogue (SIGDIAL)

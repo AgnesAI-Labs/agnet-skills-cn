@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmetrics author response for this task
   - Help me apply sigmetrics author response to my current project
-name_zh: "Sigmetrics 作者回复"
-description_zh: >-
-  Sigmetrics 作者回复：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 审稿回复"
+description_zh: "回应 ACM SIGMETRICS 审稿意见，涵盖初轮审稿回复以及特有的一次性修改回复信，把审稿人必改清单逐条映射到修订版 POMACS 论文的具体修改，并重投后续滚动截稿接受原审稿人复审。"
 examples_zh:
-  - 使用Sigmetrics 作者回复处理此任务
-  - 帮我将Sigmetrics 作者回复应用到当前项目中
+  - "SIGMETRICS 的 one-shot revision 回复信该怎么写到四页内？"
+  - "帮我按审稿人必改清单逐条对应 POMACS 修订版的改动"
 ---
 
 # SIGMETRICS Author Response

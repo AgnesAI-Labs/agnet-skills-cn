@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing purdue model network segmentation for this task
   - Help me apply implementing purdue model network segmentation to my current project
-name_zh: "实施 Purdue 模型网络分段"
-description_zh: >-
-  实施 Purdue 模型网络分段：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Purdue 模型网络分段"
+description_zh: "按 Purdue 企业参考架构（PERA）把 ICS 网络划分为 Level 0 到 Level 5 的分层安全区，并在 OT 与 IT 域之间部署符合 IEC 62443 的 DMZ 实施严格流量控制。"
 examples_zh:
-  - 使用实施 Purdue 模型网络分段处理此任务
-  - 帮我将实施 Purdue 模型网络分段应用到当前项目中
+  - "按 Purdue 模型把工厂 ICS 网络划成 Level 0 到 Level 5 并设计 3.5 层的 IT/OT DMZ"
+  - "怎么在棕地工厂里落地 Purdue 分层和 IEC 62443 区域通道要求？"
 ---
 
 # Implementing Purdue Model Network Segmentation

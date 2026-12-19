@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of political economy for this task
   - Help me apply journal of political economy to my current project
-name_zh: "期刊政治经济"
-description_zh: >-
-  期刊政治经济：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊政治经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPE 政治经济学期刊匹配"
+description_zh: "评估经济学稿件能否达到芝加哥编辑的 Journal of Political Economy 一般兴趣顶刊标准，重视价格理论传统、激励与均衡的经济逻辑，无论理论还是实证都需以清晰经济学框架回应广泛读者，并附投稿前检查。"
 examples_zh:
-  - 使用期刊政治经济处理此任务
-  - 帮我将期刊政治经济应用到当前项目中
+  - "这篇激励机制的实证稿能投 Journal of Political Economy 吗？"
+  - "投 JPE 前检查是否用清晰的经济学逻辑回应广泛读者"
 ---
 
 # Journal of Political Economy (journal-of-political-economy)

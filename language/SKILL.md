@@ -13,12 +13,11 @@ tags:
 examples:
   - Use language for this task
   - Help me apply language to my current project
-name_zh: "语言"
-description_zh: >-
-  语言：面向英文人文期刊的学术投稿与评审技能，围绕语言提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Language 期刊定位"
+description_zh: "评估语言学稿件是否适合美国语言学会旗舰刊《Language》，涵盖其跨子领域的选稿标准、主张加数据的门槛、理论与跨语言期待、期刊体例、标注和双盲规范，以及高频桌拒情形。"
 examples_zh:
-  - 使用语言处理此任务
-  - 帮我将语言应用到当前项目中
+  - "我这篇句法论文适不适合投 Language，还是改投子刊"
+  - "帮我按 Language 的选稿标准判断这篇语音学论文的匹配度"
 ---
 
 # Language (language)

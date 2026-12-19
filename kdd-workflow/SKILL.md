@@ -14,12 +14,11 @@ tags:
 examples:
   - Use kdd workflow for this task
   - Help me apply kdd workflow to my current project
-name_zh: "KDD 工作流程"
-description_zh: >-
-  KDD 工作流程：面向KDD的学术投稿与评审技能，围绕KDD 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "KDD 项目流程"
+description_zh: "规划 KDD 全年双周期投稿日历，协调周期选择、相隔一周的摘要与全文截止、反驳精力安排、Resubmit 转下一周期的衔接、ADS 证据准备提前量以及 ACM e-rights 和 TAPS 的最终版排期。"
 examples_zh:
-  - 使用KDD 工作流程处理此任务
-  - 帮我将KDD 工作流程应用到当前项目中
+  - "帮我排一份从现在到下一个 KDD 周期的投稿时间表"
+  - "今年 KDD 第一周期来不及了，帮我规划第二周期和反驳时间"
 ---
 
 # KDD Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use american journal of gastroenterology for this task
   - Help me apply american journal of gastroenterology to my current project
-name_zh: "美国期刊 Gastroenterology"
-description_zh: >-
-  美国期刊 Gastroenterology：面向临床医学期刊的学术投稿与评审技能，围绕美国期刊 Gastroenterology提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国胃肠病学杂志匹配"
+description_zh: "临床胃肠病或肝病研究该不该投美国胃肠病学会旗舰刊 The American Journal of Gastroenterology（红刊）？技能考察与临床实践相关的证据门槛、报告指南与注册要求、ACG 体例及桌拒风险。"
 examples_zh:
-  - 使用美国期刊 Gastroenterology处理此任务
-  - 帮我将美国期刊 Gastroenterology应用到当前项目中
+  - "我的肝硬化回顾性队列研究适不适合投 AJG，还是胃肠领域其它期刊"
+  - "帮我按 AJG 的要求检查这篇内镜研究的报告指南和注册信息"
 ---
 
 # The American Journal of Gastroenterology (american-journal-of-gastroenterology)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing for sensitive data exposure for this task
   - Help me apply testing for sensitive data exposure to my current project
-name_zh: "测试敏感数据暴露"
-description_zh: >-
-  测试敏感数据暴露：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "敏感数据泄露测试"
+description_zh: "识别敏感数据暴露问题：API 响应中的密钥和 PII、本地存储中的明文数据、传输未加密等，并用 trufflehog、gitleaks 和 testssl.sh 检查密钥泄露、存储与加密配置，适用于合规测试。"
 examples_zh:
-  - 使用测试敏感数据暴露处理此任务
-  - 帮我将测试敏感数据暴露应用到当前项目中
+  - "用 trufflehog 和 gitleaks 扫一下仓库，看有没有泄露的 API key"
+  - "帮我检查这个接口的响应里有没有多余返回的手机号和身份证号"
 ---
 
 # Testing for Sensitive Data Exposure

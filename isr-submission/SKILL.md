@@ -14,12 +14,11 @@ tags:
 examples:
   - Use isr submission for this task
   - Help me apply isr submission to my current project
-name_zh: "ISR 投稿"
-description_zh: >-
-  ISR 投稿：面向Information Systems Research的学术投稿与评审技能，围绕ISR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISR 投稿检查"
+description_zh: "在投 ISR 前做最后一轮提交预检：核对 INFORMS ScholarOne 系统、双匿名处理、32 页正文与 38 页总篇幅上限及格式、投稿信里必需的约 500 词贡献陈述，以及编辑和审稿人提名信息。"
 examples_zh:
-  - 使用ISR 投稿处理此任务
-  - 帮我将ISR 投稿应用到当前项目中
+  - "这周就要交 ISR 了，帮我检查 ScholarOne 上传文件和匿名是否都到位"
+  - "ISR 投稿信除了贡献陈述还要写审稿人提名吗？帮我核对要求"
 ---
 
 # Pre-Submission Preflight (isr-submission)

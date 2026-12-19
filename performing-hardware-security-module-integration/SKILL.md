@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing hardware security module integration for this task
   - Help me apply performing hardware security module integration to my current project
-name_zh: "执行 Hardware 安全 Module 集成"
-description_zh: >-
-  执行 Hardware 安全 Module 集成：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "硬件安全模块（HSM）集成"
+description_zh: "通过 PKCS#11 接口和 python-pkcs11 集成 HSM，执行密钥生成、签名、加密、验签以及 token/slot 查询，适用于 SoftHSM2、AWS CloudHSM、YubiHSM2 以及 FIPS 140-2/3 合规验证。"
 examples_zh:
-  - 使用执行 Hardware 安全 Module 集成处理此任务
-  - 帮我将执行 Hardware 安全 Module 集成应用到当前项目中
+  - "用 python-pkcs11 连上 SoftHSM2，写个生成密钥并签名的示例"
+  - "验证我们的 YubiHSM2 配置是否符合 FIPS 140-2/3 要求"
 ---
 
 # Performing Hardware Security Module Integration

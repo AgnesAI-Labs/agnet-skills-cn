@@ -16,12 +16,11 @@ tags:
 examples:
   - Use the international journal of robotics research for this task
   - Help me apply the international journal of robotics research to my current project
-name_zh: "国际期刊机器人研究"
-description_zh: >-
-  国际期刊机器人研究：面向工程与技术期刊的学术投稿与评审技能，围绕国际期刊机器人研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJRR 机器人研究期刊匹配"
+description_zh: "判断机器人学稿件是否适合投《国际机器人研究杂志》（IJRR）：该刊偏好长篇幅、概念化且具有普遍性和深度的基础研究，而非单一演示，并比较 IJRR 与 IEEE T-RO 的分流、考察体例与投稿门槛。"
 examples_zh:
-  - 使用国际期刊机器人研究处理此任务
-  - 帮我将国际期刊机器人研究应用到当前项目中
+  - "这篇提出通用机器人操控框架的长文适合投 IJRR 吗，还是更适合 T-RO"
+  - "按 IJRR 对深度和普适性的要求帮我评估这篇机器人学稿件"
 ---
 
 # The International Journal of Robotics Research (the-international-journal-of-robotics-research)

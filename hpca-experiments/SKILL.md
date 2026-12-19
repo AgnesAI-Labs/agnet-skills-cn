@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hpca experiments for this task
   - Help me apply hpca experiments to my current project
-name_zh: "HPCA 实验"
-description_zh: >-
-  HPCA 实验：面向HPCA的学术投稿与评审技能，围绕HPCA 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "HPCA 实验设计"
+description_zh: "审计 HPCA 论文评估部分：声明模拟器、配置、负载、采样区和验证组成的保真契约，让每项主张配得上所用测量工具，记录真实芯片状态，公平调优基线，并报告逐负载分布而非单一均值。"
 examples_zh:
-  - 使用HPCA 实验处理此任务
-  - 帮我将HPCA 实验应用到当前项目中
+  - "审稿人质疑我的 HPCA 评估保真度，帮我把模拟器配置、负载和采样区的细节补齐"
+  - "我这篇 HPCA 论文只报了平均加速比，帮我改成逐负载分布并检查基线是否公平"
 ---
 
 # HPCA Experiments

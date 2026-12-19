@@ -15,12 +15,11 @@ tags:
 examples:
   - Use trends in cognitive sciences for this task
   - Help me apply trends in cognitive sciences to my current project
-name_zh: "Trends 认知 Sciences"
-description_zh: >-
-  Trends 认知 Sciences：面向英文学术期刊的学术投稿与评审技能，围绕Trends 认知 Sciences提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "认知科学趋势期刊匹配"
+description_zh: "面向 Cell Press 综述与观点刊《认知科学趋势》（TiCS）的适配评估。该刊多为邀稿，强调认知心理学、认知神经科学、语言学、计算建模与心灵哲学交叉的前沿综合，技能会检查综论文体、证据门槛、体例与投稿可行性。"
 examples_zh:
-  - 使用Trends 认知 Sciences处理此任务
-  - 帮我将Trends 认知 Sciences应用到当前项目中
+  - "我写的认知神经科学综述适合投 Trends in Cognitive Sciences 吗？"
+  - "TiCS 大多是约稿，帮我评估这篇观点文章有没有投稿机会以及该怎么框定"
 ---
 
 # Trends in Cognitive Sciences (trends-in-cognitive-sciences)

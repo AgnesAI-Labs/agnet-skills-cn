@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aistats reproducibility for this task
   - Help me apply aistats reproducibility to my current project
-name_zh: "Aistats 可复现性"
-description_zh: >-
-  Aistats 可复现性：面向AISTATS的学术投稿与评审技能，围绕Aistats 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 可复现性"
+description_zh: "强化 AISTATS 可复现性证据：完成官方可复现性清单并核对统计假设、证明、数据集、超参数、随机种子、算力和不确定性报告，确保代码数据声明与实际主张一致。"
 examples_zh:
-  - 使用Aistats 可复现性处理此任务
-  - 帮我将Aistats 可复现性应用到当前项目中
+  - "帮我逐项填写 AISTATS 的可复现性清单并核对它和论文主张是否一致"
+  - "论文里的每个定理和实验该在附录哪里找到支持证据？帮我做一张证据映射表"
 ---
 
 # AISTATS Reproducibility

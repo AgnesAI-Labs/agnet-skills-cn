@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pubar data analysis for this task
   - Help me apply pubar data analysis to my current project
-name_zh: "PUBAR 数据分析"
-description_zh: >-
-  PUBAR 数据分析：面向Public Administration Review的学术投稿与评审技能，围绕PUBAR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共行政评论数据分析"
+description_zh: "为《公共行政评论》（PAR）稿件执行和报告分析，使其经得起专家双盲评审并支撑诚实的实践启示：无论定量、实验还是混合方法，都要恰当处理不确定性、稳健性检验与三角互证，并遵循 TOP 透明规范记录。技能只指导分析规范，不编造结果。"
 examples_zh:
-  - 使用PUBAR 数据分析处理此任务
-  - 帮我将PUBAR 数据分析应用到当前项目中
+  - "帮我把这篇投 PAR 的实验数据做稳健性检验并报告置信区间"
+  - "审稿人质疑我的因果推断，帮我检查分析过程并补充透明文档"
 ---
 
 # Data Analysis (pubar-data-analysis)

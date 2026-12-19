@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sf submission for this task
   - Help me apply sf submission to my current project
-name_zh: "SF 投稿"
-description_zh: >-
-  SF 投稿：面向Social Forces的学术投稿与评审技能，围绕SF 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》投稿检查"
+description_zh: "在 ScholarOne 上对《社会力量》稿件做提交前检查，核对双匿名与单独标题页、含参考文献1万字上限、10个图表面板、Chicago 第17版作者-年份制、数据可得性声明、ORCID 和50美元处理费。"
 examples_zh:
-  - 使用SF 投稿处理此任务
-  - 帮我将SF 投稿应用到当前项目中
+  - "投稿 Social Forces 前帮我做最终检查：字数、图表数、Chicago 格式和匿名页"
+  - "核对 Social Forces 的 ScholarOne 投稿清单，包括50美元处理费和 ORCID"
 ---
 
 # Submission Preflight (sf-submission)

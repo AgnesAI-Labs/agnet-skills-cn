@@ -15,12 +15,11 @@ tags:
 examples:
   - Use migrating to post quantum cryptography for this task
   - Help me apply migrating to post quantum cryptography to my current project
-name_zh: "迁移后量子 Cryptography"
-description_zh: >-
-  迁移后量子 Cryptography：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OpenSSL 后量子密码迁移"
+description_zh: "用 OpenSSL 3.5+ 盘点加密资产并建立 CBOM，在 TLS、VPN、SSH 端点部署 X25519MLKEM768 混合后量子密钥交换，签发和验证 ML-KEM/ML-DSA 证书，并按 NIST SP 1800-38 以先窃取后解密风险排定迁移优先级。"
 examples_zh:
-  - 使用迁移后量子 Cryptography处理此任务
-  - 帮我将迁移后量子 Cryptography应用到当前项目中
+  - "用 OpenSSL 3.5 盘点我们系统里的 RSA 和 ECDH 证书并评估先窃取后解密风险"
+  - "在 Nginx 和 SSH 上启用 X25519MLKEM768 混合后量子密钥交换并生成 PQC 证书"
 ---
 # Migrating to Post-Quantum Cryptography
 

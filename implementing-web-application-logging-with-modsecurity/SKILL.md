@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing web application logging with modsecurity for this task
   - Help me apply implementing web application logging with modsecurity to my current project
-name_zh: "实施 Web 应用日志 Modsecurity"
-description_zh: >-
-  实施 Web 应用日志 Modsecurity：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "ModSecurity WAF 审计日志配置"
+description_zh: "配置 ModSecurity WAF 与 OWASP Core Rule Set，调整 SecRuleEngine、SecAuditEngine 和 CRS 偏执级别以记录 Web 请求审计日志、降低误报，并编写自定义 SecRule 检测应用特有攻击。"
 examples_zh:
-  - 使用实施 Web 应用日志 Modsecurity处理此任务
-  - 帮我将实施 Web 应用日志 Modsecurity应用到当前项目中
+  - "给 Nginx 配置 ModSecurity 加 OWASP CRS，先用检测模式看审计日志"
+  - "调低 CRS 的误报并写一条自定义 SecRule 拦截业务接口的特定攻击"
 ---
 # Implementing Web Application Logging with ModSecurity
 

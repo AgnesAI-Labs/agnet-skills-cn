@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conference on robot learning for this task
   - Help me apply conference on robot learning to my current project
-name_zh: "会议 ROBOT 学习"
-description_zh: >-
-  会议 ROBOT 学习：面向计算机科学会议的学术投稿与评审技能，围绕会议 ROBOT 学习提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 机器人学习会议匹配"
+description_zh: "判断机器人学习、模仿学习、强化学习、灵巧操作、sim-to-real 或具身基础模型论文是否适合投 Conference on Robot Learning（CoRL），强调学习对鲁棒具身行为的贡献而非只展示仿真奖励曲线；覆盖契合度、证据门槛与桌拒风险。"
 examples_zh:
-  - 使用会议 ROBOT 学习处理此任务
-  - 帮我将会议 ROBOT 学习应用到当前项目中
+  - "我做的灵巧操作策略学习论文适合投 CoRL 吗？"
+  - "帮我判断这篇 sim-to-real 工作该投 CoRL、ICRA 还是 RSS"
 ---
 
 # Conference on Robot Learning (CoRL)

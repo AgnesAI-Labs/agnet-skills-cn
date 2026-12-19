@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jar theory development for this task
   - Help me apply jar theory development to my current project
-name_zh: "JAR 理论发展"
-description_zh: >-
-  JAR 理论发展：面向Journal of Accounting Research的学术投稿与评审技能，围绕JAR 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计研究杂志》理论构建"
+description_zh: "为《会计研究杂志》（JAR）稿件构建经济机制并推导有符号、可证伪的预测，用信息经济学、契约和披露理论为假设奠基，而非心理学式构念链。"
 examples_zh:
-  - 使用JAR 理论发展处理此任务
-  - 帮我将JAR 理论发展应用到当前项目中
+  - "我的 JAR 假设只有相关方向没有经济机制，帮我用信息经济学重写预测"
+  - "审稿人问为什么理性主体会这么做，帮我补上 JAR 讲求的经济机制"
 ---
 
 # Theory & Prediction Development (jar-theory-development)

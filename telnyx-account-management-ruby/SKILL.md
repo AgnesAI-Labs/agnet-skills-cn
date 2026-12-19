@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account management ruby for this task
   - Help me apply telnyx account management ruby to my current project
-name_zh: "Telnyx 账户管理 Ruby"
-description_zh: >-
-  Telnyx 账户管理 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 子账户管理（Ruby）"
+description_zh: "在 Ruby 中通过 Telnyx SDK 管理经销商子账户的创建、查询和属性更新。"
 examples_zh:
-  - 使用Telnyx 账户管理 Ruby处理此任务
-  - 帮我将Telnyx 账户管理 Ruby应用到当前项目中
+  - "用 Ruby SDK 查看 Telnyx 子账户详情"
+  - "用 Ruby 更新子账户的联系邮箱"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mathfin tables figures for this task
   - Help me apply mathfin tables figures to my current project
-name_zh: "Mathfin 表格与图表"
-description_zh: >-
-  Mathfin 表格与图表：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融图表制作"
+description_zh: "为数学金融稿件准备图、数值表、定理关系图、附录展示项和算法伪代码，确保每个展示都服务于严谨结果，读起来是定理支撑而不是独立的实证金融证据。"
 examples_zh:
-  - 使用Mathfin 表格与图表处理此任务
-  - 帮我将Mathfin 表格与图表应用到当前项目中
+  - "帮我给这篇数理金融论文画定理关系图和数值收敛表"
+  - "审稿人说我的图看起来像实证金融，帮我改成对应定理的展示"
 ---
 
 # Tables & Figures (mathfin-tables-figures)

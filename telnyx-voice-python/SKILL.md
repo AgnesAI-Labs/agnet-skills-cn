@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx voice python for this task
   - Help me apply telnyx voice python to my current project
-name_zh: "Telnyx 语音 Python"
-description_zh: >-
-  Telnyx 语音 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音呼叫控制（Python）"
+description_zh: "用 Python SDK 控制 Telnyx 通话：发起或接收呼叫、转接、桥接、采集 DTMF、流式播放音频，并通过回调 Webhook 获取实时事件。"
 examples_zh:
-  - 使用Telnyx 语音 Python处理此任务
-  - 帮我将Telnyx 语音 Python应用到当前项目中
+  - "用 Python SDK 发一通外呼并处理 Webhook 事件"
+  - "Python 里怎么把通话桥接并采集 DTMF 输入"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

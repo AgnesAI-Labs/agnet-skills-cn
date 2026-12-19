@@ -15,12 +15,11 @@ tags:
 examples:
   - Use apsr data analysis for this task
   - Help me apply apsr data analysis to my current project
-name_zh: "APSR 数据分析"
-description_zh: >-
-  APSR 数据分析：面向American Political Science Review的学术投稿与评审技能，围绕APSR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学评论数据分析"
+description_zh: "按《美国政治学评论》的标准执行和报告实证分析：诚实报告不确定性、做真正能检验结果的稳健性检验，并让代码与图表可复现以供编辑部复核，适用于定量、实验和计算类稿件。"
 examples_zh:
-  - 使用APSR 数据分析处理此任务
-  - 帮我将APSR 数据分析应用到当前项目中
+  - "APSR 审稿人质疑我只报了显著性星号，帮我补上置信区间和实质解释"
+  - "帮我把 APSR 论文的稳健性检验做得更有说服力，而不是堆砌规格"
 ---
 
 # Data Analysis (apsr-data-analysis)

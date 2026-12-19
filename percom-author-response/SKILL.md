@@ -15,12 +15,11 @@ tags:
 examples:
   - Use percom author response for this task
   - Help me apply percom author response to my current project
-name_zh: "Percom 作者回复"
-description_zh: >-
-  Percom 作者回复：面向PerCom的学术投稿与评审技能，围绕Percom 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 作者答复"
+description_zh: "为 IEEE PerCom 初审后受邀提交的审稿回复写单轮限定回复：逐条回答审稿人明确提出的问题、纠正误读并指向论文已有证据，不承诺新实验，同时保持双盲。"
 examples_zh:
-  - 使用Percom 作者回复处理此任务
-  - 帮我将Percom 作者回复应用到当前项目中
+  - "PerCom 邀请我写 rebuttal，帮我逐条回复审稿人问题并控制在规定篇幅"
+  - "帮我检查 PerCom 的 rebuttal 草稿有没有泄露作者信息或承诺做新实验"
 ---
 
 # PerCom Author Response

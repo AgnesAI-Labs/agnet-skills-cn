@@ -15,12 +15,11 @@ tags:
 examples:
   - Use worlddev literature positioning for this task
   - Help me apply worlddev literature positioning to my current project
-name_zh: "Worlddev 文献定位"
-description_zh: >-
-  Worlddev 文献定位：面向World Development的学术投稿与评审技能，围绕Worlddev 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展文献定位"
+description_zh: "帮《世界发展》稿件在多学科发展研究文献中厘清空白与贡献，避免只引单一学科文献或以某国首个研究自居，让引言对经济学、政治学、社会学等背景的读者都成立；不编造证据或引文。"
 examples_zh:
-  - 使用Worlddev 文献定位处理此任务
-  - 帮我将Worlddev 文献定位应用到当前项目中
+  - "世界发展的审稿人问我们到底新增了什么，帮我重写引言的贡献和文献空白"
+  - "我的论文夹在经济学和政治学之间，帮我把它在多学科发展文献中定位好"
 ---
 
 # Literature Positioning (worlddev-literature-positioning)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amanthro submission for this task
   - Help me apply amanthro submission to my current project
-name_zh: "Amanthro 投稿"
-description_zh: >-
-  Amanthro 投稿：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家投稿检查"
+description_zh: "在 Research Exchange 平台上对 AA 投稿做最终检查：栏目选择、匿名化、字数与摘要上限、Chicago 作者—年份体例（接受自由格式）、DOI、ORCID、伦理声明以及图片授权与替代文本。"
 examples_zh:
-  - 使用Amanthro 投稿处理此任务
-  - 帮我将Amanthro 投稿应用到当前项目中
+  - "明天要投 AA，帮我检查 Research Exchange 上传文件的匿名和伦理声明"
+  - "AA 支持自由格式投稿，但图片授权和 ORCID 这些还缺什么"
 ---
 
 # Submission Preflight (amanthro-submission)

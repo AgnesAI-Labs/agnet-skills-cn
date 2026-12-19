@@ -13,12 +13,11 @@ tags:
 examples:
   - Use nous for this task
   - Help me apply nous to my current project
-name_zh: "NOUS 技能"
-description_zh: >-
-  NOUS 技能：面向英文人文期刊的学术投稿与评审技能，围绕NOUS 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Noûs 期刊匹配"
+description_zh: "分析哲学稿件投 Noûs 的适配评估：作为与《哲学评论》《哲学杂志》并列的三大综合刊，它覆盖形而上学、认识论、心灵哲学、语言哲学、逻辑与价值论，要求论证严谨、原创并正面回应最强竞争观点。技能检查期刊契合、写作规范、双向匿名与桌拒风险。"
 examples_zh:
-  - 使用NOUS 技能处理此任务
-  - 帮我将NOUS 技能应用到当前项目中
+  - "我这篇认识论论文够得上 Noûs 的论证和原创性门槛吗？"
+  - "按 Noûs 的标准看看我的论证有没有正面回应最强的反对意见"
 ---
 
 # Noûs (nous)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing kubernetes audit logs for this task
   - Help me apply analyzing kubernetes audit logs to my current project
-name_zh: "分析 Kubernetes 审计日志"
-description_zh: >-
-  分析 Kubernetes 审计日志：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes 审计日志分析"
+description_zh: "解析 kube-apiserver 审计日志（JSON lines），检测 exec 进入 Pod、读取 Secret、修改 RBAC、创建特权 Pod 和匿名 API 访问等事件，并基于事件模式编写面向 Kubernetes 的 SIEM 检测规则。"
 examples_zh:
-  - 使用分析 Kubernetes 审计日志处理此任务
-  - 帮我将分析 Kubernetes 审计日志应用到当前项目中
+  - "分析这份 kube-apiserver 审计日志，看有没有 exec 进 Pod 或读取 Secret 的行为"
+  - "写检测规则识别集群里的匿名访问和 RBAC 变更"
 ---
 
 # Analyzing Kubernetes Audit Logs

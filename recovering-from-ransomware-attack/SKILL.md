@@ -15,12 +15,11 @@ tags:
 examples:
   - Use recovering from ransomware attack for this task
   - Help me apply recovering from ransomware attack to my current project
-name_zh: "Recovering 勒索软件攻击"
-description_zh: >-
-  Recovering 勒索软件攻击：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件攻击恢复"
+description_zh: "按 NIST 和 CISA 框架执行勒索软件事件恢复：隔离环境、保全取证证据、重建干净基础设施、按优先级从已验证备份恢复、重置凭据，并按依赖顺序恢复 Active Directory 与数据库。"
 examples_zh:
-  - 使用Recovering 勒索软件攻击处理此任务
-  - 帮我将Recovering 勒索软件攻击应用到当前项目中
+  - "公司刚遭了勒索软件，隔离和取证做完后，帮我按 NIST 流程制定恢复步骤"
+  - "我们要做一次勒索恢复演练，从备份恢复 Active Directory 和文件服务器的顺序该怎么排"
 ---
 # Recovering from Ransomware Attack
 

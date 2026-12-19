@@ -14,12 +14,11 @@ tags:
 examples:
   - Use soda experiments for this task
   - Help me apply soda experiments to my current project
-name_zh: "SODA 实验"
-description_zh: >-
-  SODA 实验：面向SODA的学术投稿与评审技能，围绕SODA 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SODA 实验设计"
+description_zh: "厘清实验在 SODA 论文中的地位与写法：该会范围包含实验验证但定理才是决定依据，因此只做诚实支撑数值，并把以实现为主的工作引导到同址 ALENEX 或 SEA。"
 examples_zh:
-  - 使用SODA 实验处理此任务
-  - 帮我将SODA 实验应用到当前项目中
+  - "这篇算法论文的实验部分该放多少在 SODA 投稿里"
+  - "我的结果主要靠工程实现，帮我判断该投 SODA 还是 ALENEX"
 ---
 
 # SODA Experiments

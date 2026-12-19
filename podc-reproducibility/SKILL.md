@@ -15,11 +15,10 @@ examples:
   - Use podc reproducibility for this task
   - Help me apply podc reproducibility to my current project
 name_zh: "PODC 可复现性"
-description_zh: >-
-  PODC 可复现性：面向PODC的学术投稿与评审技能，围绕PODC 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让 ACM PODC 论文的定理可被独立核验：写好自足的证明附录、明确可检查的模型与假设框，诚实处理可选的模拟，并保证含全部证明的完整版与 10 页最终版一致。"
 examples_zh:
-  - 使用PODC 可复现性处理此任务
-  - 帮我将PODC 可复现性应用到当前项目中
+  - "PODC 没有产物评审，怎么用证明附录和模型说明让结论可被复核？"
+  - "我的完整版和 camera-ready 的证明内容有出入，帮我核对同步"
 ---
 
 # PODC Reproducibility

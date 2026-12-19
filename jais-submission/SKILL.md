@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jais submission for this task
   - Help me apply jais submission to my current project
-name_zh: "JAIS 投稿"
-description_zh: >-
-  JAIS 投稿：面向Journal of the Association for Information Systems的学术投稿与评审技能，围绕JAIS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAIS 投稿检查"
+description_zh: "完成《信息系统协会会刊》（JAIS）投前最终检查：ManuscriptCentral 门户、双盲匿名、栏目类别与篇幅上限、SEM 相关系数矩阵、投稿信要素（提名 2-3 位高级编辑、利益冲突、字数、生成式 AI 透明页且不推荐审稿人）和 APA 第 7 版格式。"
 examples_zh:
-  - 使用JAIS 投稿处理此任务
-  - 帮我将JAIS 投稿应用到当前项目中
+  - "这周要投 JAIS，帮我做最后检查：双盲、栏目字数、相关系数矩阵和 APA 格式"
+  - "帮我起草 JAIS 投稿信，包含高级编辑提名、利益冲突和 GenAI 透明声明"
 ---
 
 # Submission Preflight (jais-submission)

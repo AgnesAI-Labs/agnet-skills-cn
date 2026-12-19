@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ahr writing style for this task
   - Help me apply ahr writing style to my current project
-name_zh: "AHR 写作风格"
-description_zh: >-
-  AHR 写作风格：面向American Historical Review的学术投稿与评审技能，围绕AHR 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国历史评论写作规范"
+description_zh: "打磨《美国历史评论》（AHR）稿件的散文风格：用清晰、有权威感且带叙事意识的学术文字面向各领域历史学者，少用行话，让引文与证据自然融入论证，不编造内容或论点。"
 examples_zh:
-  - 使用AHR 写作风格处理此任务
-  - 帮我将AHR 写作风格应用到当前项目中
+  - "帮我把这段满是术语的 AHR 稿子改写得清晰好读"
+  - "怎么把档案引文自然地嵌进叙述而不打断论证节奏？"
 ---
 
 # Writing Style (ahr-writing-style)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jonc experiments for this task
   - Help me apply jonc experiments to my current project
-name_zh: "JONC 实验"
-description_zh: >-
-  JONC 实验：面向Journal on Communications的学术投稿与评审技能，围绕JONC 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报实验设计"
+description_zh: "设计《通信学报》稿件的实验、仿真或实测证据：覆盖 AWGN/Rayleigh/多径等标准信道模型、SNR-BER 与容量/时延曲线、蒙特卡洛置信区间、公平基线、消融实验、NS-3/OMNeT++ 协议仿真和安全实验，用研究问题驱动证据并保证统计严谨。"
 examples_zh:
-  - 使用JONC 实验处理此任务
-  - 帮我将JONC 实验应用到当前项目中
+  - "帮我的《通信学报》论文设计链路级仿真实验，补齐 SNR-BER 曲线、置信区间和公平基线"
+  - "审稿人嫌我的通信仿真基线不公平，帮我重选基线和消融实验并写清信道模型"
 ---
 
 # 《通信学报》实验设计与呈现

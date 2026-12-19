@@ -15,12 +15,11 @@ tags:
 examples:
   - Use restat literature positioning for this task
   - Help me apply restat literature positioning to my current project
-name_zh: "Restat 文献定位"
-description_zh: >-
-  Restat 文献定位：面向Review of Economics and Statistics的学术投稿与评审技能，围绕Restat 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论文献定位"
+description_zh: "当《经济学与统计学评论》（REStat）稿件相对最近先行研究的边际贡献表述模糊、泛泛或夸大时，帮助对照具体文献给出精确的识别增量或测量增量，而不是泛读式文献回顾。不运行分析，也不代写整篇综述。"
 examples_zh:
-  - 使用Restat 文献定位处理此任务
-  - 帮我将Restat 文献定位应用到当前项目中
+  - "审稿人问我的 REStat 稿子和三年前那篇有什么区别，帮我写出精确的边际贡献"
+  - "我的引言像是在罗列文献，帮我改成针对最近几篇工作的识别或测量增量"
 ---
 
 # Literature Positioning (restat-literature-positioning)

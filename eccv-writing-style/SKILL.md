@@ -15,11 +15,10 @@ examples:
   - Use eccv writing style for this task
   - Help me apply eccv writing style to my current project
 name_zh: "ECCV 写作风格"
-description_zh: >-
-  ECCV 写作风格：面向ECCV的学术投稿与评审技能，围绕ECCV 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "按 Springer LNCS 单栏格式撰写和修改 ECCV 论文：规划含图表在内的 14 页预算、LNCS 专属排版技巧、面向欧洲混合评审团的第一页结构、编号引用规范，以及能经受一页审稿回复的主张表述。"
 examples_zh:
-  - 使用ECCV 写作风格处理此任务
-  - 帮我将ECCV 写作风格应用到当前项目中
+  - "帮我把这篇 ECCV 论文按 LNCS 单栏 14 页的预算重新规划章节和图表篇幅"
+  - "ECCV 的 related work 用编号引用，帮我检查引用规范并让第一页更清楚"
 ---
 
 # ECCV Writing Style

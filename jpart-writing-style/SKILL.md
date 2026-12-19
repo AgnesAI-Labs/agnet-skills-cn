@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpart writing style for this task
   - Help me apply jpart writing style to my current project
-name_zh: "JPART 写作风格"
-description_zh: >-
-  JPART 写作风格：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPART 写作规范"
+description_zh: "打磨 JPART 稿件文字，使其呈现理论加严谨证据、遵循 OUP 作者年份体例并控制在含摘要、表格和参考文献约 12000 词的上限内，摘要按理论、方法数据、结果、理论启示的顺序行文。"
 examples_zh:
-  - 使用JPART 写作风格处理此任务
-  - 帮我将JPART 写作风格应用到当前项目中
+  - "帮我把 JPART 摘要按理论、方法、结果、理论启示的顺序重写"
+  - "JPART 稿件超过 12000 词，帮我压缩行文又不丢论证"
 ---
 
 # Writing Style (jpart-writing-style)

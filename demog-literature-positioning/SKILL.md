@@ -15,12 +15,11 @@ tags:
 examples:
   - Use demog literature positioning for this task
   - Help me apply demog literature positioning to my current project
-name_zh: "DEMOG 文献定位"
-description_zh: >-
-  DEMOG 文献定位：面向Demography的学术投稿与评审技能，围绕DEMOG 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口学文献定位"
+description_zh: "把《Demography》稿件放进人口科学的文献脉络中，使其成为生育、死亡、迁移、家庭和健康各方向人口学家都关心的贡献：识别稿件所属的人口学对话，回应“漏了人口学文献”“只是应用论文”的审稿意见，并凸显对一般读者的意义。"
 examples_zh:
-  - 使用DEMOG 文献定位处理此任务
-  - 帮我将DEMOG 文献定位应用到当前项目中
+  - "审稿人说我的 Demography 稿件只是使用人口数据的应用研究，怎么重做文献定位？"
+  - "帮我在引言里把这项迁移研究接到人口科学的中心争论上"
 ---
 
 # Literature Positioning (demog-literature-positioning)

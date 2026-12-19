@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jwe identification for this task
   - Help me apply jwe identification to my current project
-name_zh: "JWE 识别"
-description_zh: >-
-  JWE 识别：面向Journal of World Economy的学术投稿与评审技能，围绕JWE 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济识别策略"
+description_zh: "当识别策略成为《世界经济》稿件瓶颈时，打磨以外部或制度性冲击为准实验的设计：关税、贸易协定、汇改、外资负面清单等，以及 shift-share 或 Bartik 和引力模型，并按现代推断批评检验外生性与推断。"
 examples_zh:
-  - 使用JWE 识别处理此任务
-  - 帮我将JWE 识别应用到当前项目中
+  - "我的《世界经济》稿子用了 shift-share，审稿人追问份额外生性，帮我补论证和稳健标准误"
+  - "帮我用关税冲击作为准实验，设计一个投《世界经济》的 DID 识别策略"
 ---
 
 # 开放经济识别策略（jwe-identification）

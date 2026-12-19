@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aerj topic selection for this task
   - Help me apply aerj topic selection to my current project
-name_zh: "AERJ 选题定位"
-description_zh: >-
-  AERJ 选题定位：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志选题定位"
+description_zh: "评估选题是否契合整合后的《美国教育研究杂志》（AERJ）全领域定位：是否对教育研究有广泛意义而非仅限子领域，以及主导的研究视角（政策、制度、教学、学习、人的发展等）是否清晰。"
 examples_zh:
-  - 使用AERJ 选题定位处理此任务
-  - 帮我将AERJ 选题定位应用到当前项目中
+  - "我的选题是不是太窄，够不上 AERJ 全领域期刊的层次？"
+  - "帮我把这个教育技术选题改造成 AERJ 喜欢的广泛意义问题"
 ---
 
 # Topic Selection & AERJ Fit (aerj-topic-selection)

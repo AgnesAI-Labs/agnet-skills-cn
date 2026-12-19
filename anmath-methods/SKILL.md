@@ -14,12 +14,11 @@ tags:
 examples:
   - Use anmath methods for this task
   - Help me apply anmath methods to my current project
-name_zh: "Anmath 方法"
-description_zh: >-
-  Anmath 方法：面向Annals of Mathematics的学术投稿与评审技能，围绕Anmath 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学年刊证明策略"
+description_zh: "梳理 Annals of Mathematics 稿件的证明策略与论证架构：整体证明计划、关键引理与命题、新颖技巧以及难点所在，帮助读者在陷入细节前看清路线；不逐行核对最终正确性。"
 examples_zh:
-  - 使用Anmath 方法处理此任务
-  - 帮我将Anmath 方法应用到当前项目中
+  - "我的证明基本完成但结构没写清楚，帮我拆分成引理并写清整体策略"
+  - "审稿人看不出新想法在哪，帮我标出证明里的关键技术难点和路线图"
 ---
 
 # Proof Strategy and Architecture (anmath-methods)

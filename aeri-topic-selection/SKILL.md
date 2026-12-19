@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aeri topic selection for this task
   - Help me apply aeri topic selection to my current project
-name_zh: "AERI 选题定位"
-description_zh: >-
-  AERI 选题定位：面向AER Insights的学术投稿与评审技能，围绕AERI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AER Insights 选题定位"
+description_zh: "检验项目是否够得上《美国经济评论：洞察》（AER: Insights）的单一洞见门槛：能否用一句含单个核心对象的话概括贡献、是否具有 AER 级别的重要性且适合短稿，而不是多结果长文或领域期刊论文。"
 examples_zh:
-  - 使用AERI 选题定位处理此任务
-  - 帮我将AERI 选题定位应用到当前项目中
+  - "我这篇有两个次要结果，是不是更适合投 AER 而不是 AER Insights？"
+  - "用一句话讲不清贡献，帮我检验它够不够 AER Insights 的单一洞见要求"
 ---
 
 # Topic Selection — Single-Insight Fit (aeri-topic-selection)

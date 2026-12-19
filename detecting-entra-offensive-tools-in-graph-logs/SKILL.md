@@ -17,12 +17,11 @@ tags:
 examples:
   - Use detecting entra offensive tools in graph logs for this task
   - Help me apply detecting entra offensive tools in graph logs to my current project
-name_zh: "检测 Entra Offensive 工具 GRAPH 日志"
-description_zh: >-
-  检测 Entra Offensive 工具 GRAPH 日志：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Entra 攻击工具日志溯源"
+description_zh: "在 Microsoft Sentinel/Log Analytics 中用 KQL 检索 Graph 活动日志，依据 User-Agent 特征、roadrecon 端点扫描和登录关联，识别 ROADtools、AADInternals、AzureHound 等 Entra ID 枚举工具。"
 examples_zh:
-  - 使用检测 Entra Offensive 工具 GRAPH 日志处理此任务
-  - 帮我将检测 Entra Offensive 工具 GRAPH 日志应用到当前项目中
+  - "在 Sentinel 里用 KQL 查 ROADtools 和 AzureHound 的 Graph 枚举痕迹"
+  - "分析 Graph 活动日志的 User-Agent，找出使用 AADInternals 的主机"
 ---
 # Detecting Entra Offensive Tools in Graph Logs
 

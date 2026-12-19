@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mobisys writing style for this task
   - Help me apply mobisys writing style to my current project
-name_zh: "Mobisys 写作风格"
-description_zh: >-
-  Mobisys 写作风格：面向MobiSys的学术投稿与评审技能，围绕Mobisys 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 写作规范"
+description_zh: "按 MobiSys 风格修改论文：第一页讲清移动系统的端侧痛点，按 pain→系统设计→端侧证据展开，把 12 页双栏正文写紧凑，遵守单盲惯例（署名作者、自然自引、披露 LLM 生成文字），并用实测的延迟、能耗、内存和热预算约束表述。"
 examples_zh:
-  - 使用Mobisys 写作风格处理此任务
-  - 帮我将Mobisys 写作风格应用到当前项目中
+  - "帮我把这篇 MobiSys 稿件的首段改成从端侧痛点到系统机制和实测收益的写法"
+  - "MobiSys 是单盲，帮我把自引改成自然的 first-person 表达并补上 LLM 使用声明"
 ---
 
 # MobiSys Writing Style

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfe workflow for this task
   - Help me apply jfe workflow to my current project
-name_zh: "JFE 工作流程"
-description_zh: >-
-  JFE 工作流程：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志项目流程"
+description_zh: "针对《金融经济学杂志》（JFE）稿件的工作流路由器：从选题、识别、稳健性、写作到 R&R 回复，根据当前瓶颈推荐下一步要用的 jfe-* 子技能。"
 examples_zh:
-  - 使用JFE 工作流程处理此任务
-  - 帮我将JFE 工作流程应用到当前项目中
+  - "我在写 JFE 的稿子，识别部分刚改完，接下来该补稳健性还是先写引言？"
+  - "帮我把 JFE 投稿从头到尾要走的步骤排个顺序"
 ---
 
 # JFE Workflow Router (jfe-workflow)

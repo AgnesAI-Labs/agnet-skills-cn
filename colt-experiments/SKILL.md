@@ -14,12 +14,11 @@ tags:
 examples:
   - Use colt experiments for this task
   - Help me apply colt experiments to my current project
-name_zh: "COLT 实验"
-description_zh: >-
-  COLT 实验：面向COLT的学术投稿与评审技能，围绕COLT 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLT 实验设计"
+description_zh: "判断 COLT 论文是否需要数值内容：该会议没有实验要求，多数论文不含实验；当数值确有帮助时，设计小型示意性仿真来可视化已证明的界、分离结果或相变，而不稀释理论贡献。"
 examples_zh:
-  - 使用COLT 实验处理此任务
-  - 帮我将COLT 实验应用到当前项目中
+  - "COLT 论文要不要加实验？帮我判断这个学习理论结果是否需要数值示意"
+  - "帮我设计一个小规模仿真，直观展示定理里的相变又不抢理论主线"
 ---
 
 # COLT Experiments

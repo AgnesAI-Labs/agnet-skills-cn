@@ -15,12 +15,11 @@ tags:
 examples:
   - Use reform of economic system for this task
   - Help me apply reform of economic system to my current project
-name_zh: "Reform 经济系统"
-description_zh: >-
-  Reform 经济系统：面向中文社会科学期刊的学术投稿与评审技能，围绕Reform 经济系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济体制改革期刊匹配"
+description_zh: "针对《经济体制改革》这本四川省社科院主办的 CSSCI 双月刊，判断中文经管稿是否适合投递并调整叙事：该刊偏重体制机制改革、要素市场、营商环境、国企改革与区域试点，要求讲清政策背景、试点选择和反事实，摘要约 150 字、关键词 3–6 个，走 FounderSS 在线投稿。"
 examples_zh:
-  - 使用Reform 经济系统处理此任务
-  - 帮我将Reform 经济系统应用到当前项目中
+  - "帮我判断这篇营商环境改革稿件适不适合投《经济体制改革》"
+  - "按《经济体制改革》的要求改一下摘要、关键词和引言框架"
 ---
 
 # 《经济体制改革》投稿（reform-of-economic-system）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mind revision and response for this task
   - Help me apply mind revision and response to my current project
-name_zh: "MIND 修订与回复"
-description_zh: >-
-  MIND 修订与回复：面向MIND的学术投稿与评审技能，围绕MIND 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心灵修改与回复"
+description_zh: "回应 Mind 的修改再投、鼓励性拒稿或审稿意见，在不削弱原论点的前提下，对专家哲学质疑逐条选择反驳、让步限定或坚持到底，同时保持符合三重匿名要求的稿件。"
 examples_zh:
-  - 使用MIND 修订与回复处理此任务
-  - 帮我将MIND 修订与回复应用到当前项目中
+  - "Mind 给了鼓励重投，帮我写针对每条哲学质疑的回复信"
+  - "审稿人说我该让步但我怕削弱论点，帮我规划修改和回应策略"
 ---
 
 # Revision & Response (mind-revision-and-response)

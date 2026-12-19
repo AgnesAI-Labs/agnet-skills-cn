@@ -16,12 +16,11 @@ tags:
 examples:
   - Use hunting bootkits in efi system partition for this task
   - Help me apply hunting bootkits in efi system partition to my current project
-name_zh: "排查 Bootkits EFI 系统 Partition"
-description_zh: >-
-  排查 Bootkits EFI 系统 Partition：硬件与固件安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "EFI 系统分区 Bootkit 狩猎"
+description_zh: "对 EFI 系统分区（ESP）做基线测量并猎捕 ESPecter、BlackLotus、Bootkitty、Glupteba 等恶意 EFI 二进制，包括挂载 ESP、哈希校验引导加载程序、YARA 扫描，以及标记异常非 EFI 文件或带外引导修改（MITRE T1542.003）。"
 examples_zh:
-  - 使用排查 Bootkits EFI 系统 Partition处理此任务
-  - 帮我将排查 Bootkits EFI 系统 Partition应用到当前项目中
+  - "挂载这台主机的 EFI 系统分区，用 YARA 和基线哈希扫描有没有 BlackLotus 之类的 Bootkit"
+  - "重装系统后仍然怀疑有 UEFI 层持久化，帮我检查 ESP 里的引导文件是否被篡改"
 ---
 # Hunting Bootkits in the EFI System Partition
 

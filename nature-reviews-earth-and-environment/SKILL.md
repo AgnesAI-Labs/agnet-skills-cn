@@ -16,12 +16,11 @@ tags:
 examples:
   - Use nature reviews earth and environment for this task
   - Help me apply nature reviews earth and environment to my current project
-name_zh: "自然评论地球与环境"
-description_zh: >-
-  自然评论地球与环境：面向英文学术期刊的学术投稿与评审技能，围绕自然评论地球与环境提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然综述·地球与环境》期刊匹配"
+description_zh: "地球或环境科学综述类稿件与 Nature Reviews Earth & Environment 的匹配度：该刊不发原创研究，主要刊登约稿的综述、观点和评论，要求能综合领域、评判竞争解释并指明共识与开放问题。"
 examples_zh:
-  - 使用自然评论地球与环境处理此任务
-  - 帮我将自然评论地球与环境应用到当前项目中
+  - "我的气候适应综述投 Nature Reviews Earth & Environment 合适吗？"
+  - "按该刊要求评估这篇地下水资源综述的框架、图示和前瞻议程"
 ---
 
 # Nature Reviews Earth & Environment (nature-reviews-earth-and-environment)

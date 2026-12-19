@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socc writing style for this task
   - Help me apply socc writing style to my current project
-name_zh: "SOCC 写作风格"
-description_zh: >-
-  SOCC 写作风格：面向SoCC的学术投稿与评审技能，围绕SOCC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 写作风格"
+description_zh: "修改 SoCC 论文让首页就用运维者能认出的云规模问题开场，突出系统与数据交叉处的贡献，以真实部署上测得的尾延迟和成本为证据，保持双匿名措辞并精打细算 acmart 的 12 页篇幅。"
 examples_zh:
-  - 使用SOCC 写作风格处理此任务
-  - 帮我将SOCC 写作风格应用到当前项目中
+  - "帮我改写 SoCC 论文引言，让第一页呈现云规模的真实问题"
+  - "SoCC 稿子太像纯系统论文了，帮我按云与数据交叉的定位调整写法"
 ---
 
 # SoCC Writing Style

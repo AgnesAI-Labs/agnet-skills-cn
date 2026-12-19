@@ -15,11 +15,10 @@ examples:
   - Use micro supplementary for this task
   - Help me apply micro supplementary to my current project
 name_zh: "MICRO 补充材料"
-description_zh: >-
-  MICRO 补充材料：面向MICRO的学术投稿与评审技能，围绕MICRO 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 MICRO 论文支撑材料去向：该会议不允许任何附录，需要把内容分流到 11 页评审正文、不限量参考文献、匿名产物仓库或录用后两页产物附录，并果断删掉放不下的部分。"
 examples_zh:
-  - 使用MICRO 补充材料处理此任务
-  - 帮我将MICRO 补充材料应用到当前项目中
+  - "MICRO 不许放附录，帮我决定这些表和图该进正文、仓库还是删掉"
+  - "帮我审查 MICRO 稿件里哪些内容可以移到匿名产物仓库"
 ---
 
 # MICRO Supplementary Material

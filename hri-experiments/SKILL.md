@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hri experiments for this task
   - Help me apply hri experiments to my current project
-name_zh: "HRI 实验"
-description_zh: >-
-  HRI 实验：面向HRI的学术投稿与评审技能，围绕HRI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 实验设计"
+description_zh: "设计或审计 HRI 全论文核心的人类被试研究：被试间/被试内设计、Wizard-of-Oz 实验的诚实操作、样本量功效、带效应量的统计与定性严谨性、成熟量表、操纵检验、预注册以及 HRI 的人类参与者伦理要求。"
 examples_zh:
-  - 使用HRI 实验处理此任务
-  - 帮我将HRI 实验应用到当前项目中
+  - "我这个 HRI 机器人陪伴研究该用被试内还是被试间设计，样本量怎么估？"
+  - "审稿人质疑我的 Wizard-of-Oz 实验和统计报告，帮我按 HRI 的标准检查实验设计"
 ---
 
 # HRI Experiments

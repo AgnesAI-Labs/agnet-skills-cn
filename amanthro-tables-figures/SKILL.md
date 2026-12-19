@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amanthro tables figures for this task
   - Help me apply amanthro tables figures to my current project
-name_zh: "Amanthro 表格与图表"
-description_zh: >-
-  Amanthro 表格与图表：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家图表制作"
+description_zh: "为 AA 稿件制作照片、地图、遗址平面图、器物图、亲属关系图、转写和证据表等多模态展示物，确保其自解释、带替代文本、完成知情同意与授权并计入字数预算。"
 examples_zh:
-  - 使用Amanthro 表格与图表处理此任务
-  - 帮我将Amanthro 表格与图表应用到当前项目中
+  - "这几张田野照片和亲属关系图要投 AA，帮我检查授权、替代文本和字数占用"
+  - "我的考古遗址平面图怎么排版才能算清它在 AA 正文中的字数"
 ---
 
 # Tables, Figures & Multimodal Exhibits (amanthro-tables-figures)

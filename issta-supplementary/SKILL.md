@@ -15,11 +15,10 @@ examples:
   - Use issta supplementary for this task
   - Help me apply issta supplementary to my current project
 name_zh: "ISSTA 补充材料"
-description_zh: >-
-  ISSTA 补充材料：面向ISSTA的学术投稿与评审技能，围绕ISSTA 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 ISSTA 补充材料放在哪：18 页上限把附录计入总篇幅，没有无限附录可用，因此关键证据必须留在正文，额外材料放进产物而不是单独的 PDF 补充文件；同时保持补充材料匿名并确认当前征稿是否允许额外上传。"
 examples_zh:
-  - 使用ISSTA 补充材料处理此任务
-  - 帮我将ISSTA 补充材料应用到当前项目中
+  - "ISSTA 的 18 页包含附录，帮我决定哪些实验细节该放正文、哪些进产物"
+  - "审稿人看不到附录里的关键证明，帮我调整正文和产物的内容分配"
 ---
 
 # ISSTA Supplementary

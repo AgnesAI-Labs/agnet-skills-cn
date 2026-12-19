@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfqa review process for this task
   - Help me apply jfqa review process to my current project
-name_zh: "JFQA 审稿流程"
-description_zh: >-
-  JFQA 审稿流程：面向Journal of Financial and Quantitative Analysis的学术投稿与评审技能，围绕JFQA 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFQA 金融与定量分析杂志审稿流程"
+description_zh: "说明《金融与定量分析杂志》（JFQA）的审稿机制：双盲评审、七位责任编辑共同负责、350 美元投稿费（未送审退 275 美元），以及近年不到 9% 的录用率，帮助预期投稿后的结果。"
 examples_zh:
-  - 使用JFQA 审稿流程处理此任务
-  - 帮我将JFQA 审稿流程应用到当前项目中
+  - "投 JFQA 后会经历怎样的审稿流程，多久有结果？"
+  - "JFQA 的 350 美元投稿费能退吗？帮我看一遍它的评审和决定方式"
 ---
 
 # JFQA Review Process (jfqa-review-process)

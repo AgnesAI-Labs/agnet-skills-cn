@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ors methods for this task
   - Help me apply ors methods to my current project
-name_zh: "ORS 方法"
-description_zh: >-
-  ORS 方法：面向Operations Research的学术投稿与评审技能，围绕ORS 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运筹学证明方法"
+description_zh: "为《运筹学》（Operations Research）稿件选择证明技术、算法或仿真方案：根据要确立的结论匹配合适的工具，如对偶、动态规划、概率耦合、收敛率分析和仿真输出分析，堵住证明漏洞并建立速率保证。"
 examples_zh:
-  - 使用ORS 方法处理此任务
-  - 帮我将ORS 方法应用到当前项目中
+  - "审稿人说定理 2 的证明有漏洞，帮我检查该用哪种证明技术补上"
+  - "我需要给这个算法建立收敛率保证，帮我设计证明或仿真验证方案"
 ---
 
 # Proof & Algorithm Methodology (ors-methods)

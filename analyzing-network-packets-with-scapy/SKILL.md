@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing network packets with scapy for this task
   - Help me apply analyzing network packets with scapy to my current project
-name_zh: "分析网络 Packets SCAPY"
-description_zh: >-
-  分析网络 Packets SCAPY：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Scapy 数据包分析与构造"
+description_zh: "用 Scapy 构造、发送、嗅探和解析 TCP/UDP/ICMP/DNS 数据包，分析 pcap 文件、实现 SYN 扫描，并检测异常分片或畸形报文等异常流量；适用于授权的网络侦察、协议级取证或流量异常检测。"
 examples_zh:
-  - 使用分析网络 Packets SCAPY处理此任务
-  - 帮我将分析网络 Packets SCAPY应用到当前项目中
+  - "用 Scapy 读这个 pcap，提取所有 DNS 查询和异常的畸形 TCP 包"
+  - "帮我写段 Scapy 脚本做 SYN 扫描并抓回响应判断开放端口"
 ---
 
 # Analyzing Network Packets with Scapy

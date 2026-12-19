@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wp topic selection for this task
   - Help me apply wp topic selection to my current project
-name_zh: "WP 选题定位"
-description_zh: >-
-  WP 选题定位：面向World Politics的学术投稿与评审技能，围绕WP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治选题定位"
+description_zh: "判断项目是否契合《世界政治》这一比较政治与国际关系专业刊：要求问题能跨案例或跨体系传播并推进理论争论，同时帮助决定做研究论文还是评论文章。"
 examples_zh:
-  - 使用WP 选题定位处理此任务
-  - 帮我将WP 选题定位应用到当前项目中
+  - "帮我判断这个选题够不够投 World Politics，会不会太单国、太政策导向"
+  - "我该写成研究论文还是评论文章？帮我对照世界政治的选题标准"
 ---
 
 # Topic Selection & Fit (wp-topic-selection)

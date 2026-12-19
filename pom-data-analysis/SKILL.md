@@ -16,11 +16,10 @@ examples:
   - Use pom data analysis for this task
   - Help me apply pom data analysis to my current project
 name_zh: "POM 数据分析"
-description_zh: >-
-  POM 数据分析：面向Production and Operations Management的学术投稿与评审技能，围绕POM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "执行并报告《生产与运营管理》（POM）稿件的分析：解析建模论文要给出证明与数值示例，实证、行为或运营数据科学研究要完成估计与验证。只负责执行与报告，不负责选方法或框定贡献。"
 examples_zh:
-  - 使用POM 数据分析处理此任务
-  - 帮我将POM 数据分析应用到当前项目中
+  - "POM 模型论文的命题证明和数值算例该怎么组织和呈现？"
+  - "审稿人说我的估计量级不清楚，帮我补效应大小和置信区间"
 ---
 
 # Analysis & Results (pom-data-analysis)

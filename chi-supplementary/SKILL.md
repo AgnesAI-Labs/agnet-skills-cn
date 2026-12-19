@@ -14,12 +14,11 @@ tags:
 examples:
   - Use chi supplementary for this task
   - Help me apply chi supplementary to my current project
-name_zh: "CHI 补充材料"
-description_zh: >-
-  CHI 补充材料：面向CHI的学术投稿与评审技能，围绕CHI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 补充材料"
+description_zh: "组装 ACM CHI 投稿的补充材料：带强制字幕的视频图、附录、研究工具、代码和数据归档，全部与论文在同一个九月截止日提交并全程匿名，另含最终版视频预览的要求。"
 examples_zh:
-  - 使用CHI 补充材料处理此任务
-  - 帮我将CHI 补充材料应用到当前项目中
+  - "帮我把 CHI 投稿的视频图加上字幕并和附录一起整理好"
+  - "CHI 的补充材料和论文同一天截止，代码和数据怎么匿名上传？"
 ---
 
 # CHI Supplementary Materials

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use curranthro research design for this task
   - Help me apply curranthro research design to my current project
-name_zh: "Curranthro 研究设计"
-description_zh: >-
-  Curranthro 研究设计：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学研究设计"
+description_zh: "辩护 Current Anthropology 稿件的研究设计：按模式覆盖田野调查与参与观察、访谈与档案设计、考古物质与情境分析、生物人类学的实验室或量化设计。CA 以反身性和各自方法的严谨标准评判，且设计会在 CA✩ 公开评论中受审视，技能帮你预判最有力的替代解释并补强。"
 examples_zh:
-  - 使用Curranthro 研究设计处理此任务
-  - 帮我将Curranthro 研究设计应用到当前项目中
+  - "帮我检查这篇考古学 CA 稿件的发掘和材料选择设计，能否顶住公开评论的质疑"
+  - "Current Anthropology 编辑问我的民族志田野抽样依据，研究设计部分怎么补？"
 ---
 
 # Research Design (curranthro-research-design)

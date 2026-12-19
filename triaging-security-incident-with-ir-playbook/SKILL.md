@@ -17,12 +17,11 @@ tags:
 examples:
   - Use triaging security incident with ir playbook for this task
   - Help me apply triaging security incident with ir playbook to my current project
-name_zh: "分诊安全事件 IR 手册"
-description_zh: >-
-  分诊安全事件 IR 手册：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "基于 IR 剧本的事件分诊"
+description_zh: "用结构化事件响应剧本和 SIEM/工单查询（Splunk、TheHive）对安全事件分类定级、分配响应团队并启动对应的处置流程，适用于新告警分诊、并发事件排序和自动分诊规则调优。"
 examples_zh:
-  - 使用分诊安全事件 IR 手册处理此任务
-  - 帮我将分诊安全事件 IR 手册应用到当前项目中
+  - "来了一个新告警，按 IR 剧本判断严重级别并指定负责的响应团队"
+  - "同时有好几个事件在排队，帮我按业务影响排序并匹配对应的 playbook"
 ---
 
 # Triaging Security Incidents with IR Playbooks

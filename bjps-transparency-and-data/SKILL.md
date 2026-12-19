@@ -15,12 +15,11 @@ tags:
 examples:
   - Use bjps transparency and data for this task
   - Help me apply bjps transparency and data to my current project
-name_zh: "BJPS 透明度与数据"
-description_zh: >-
-  BJPS 透明度与数据：面向British Journal of Political Science的学术投稿与评审技能，围绕BJPS 透明度与数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "BJPS 数据透明与共享"
+description_zh: "按 DA-RT 声明准备 British Journal of Political Science 稿件的复制与透明材料，说明录用时须向哈佛 Dataverse 的 BJPolS Dataverse 提交数据代码及受限访问豁免，覆盖定量与定性材料。"
 examples_zh:
-  - 使用BJPS 透明度与数据处理此任务
-  - 帮我将BJPS 透明度与数据应用到当前项目中
+  - "BJPS 要求的 replication data 包应该怎么准备？"
+  - "我的定性访谈数据涉及隐私，BJPS 的 DA-RT 透明要求怎么处理？"
 ---
 
 # Transparency & Replication Data (bjps-transparency-and-data)

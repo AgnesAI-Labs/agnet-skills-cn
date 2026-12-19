@@ -14,12 +14,11 @@ tags:
 examples:
   - Use revedres workflow for this task
   - Help me apply revedres workflow to my current project
-name_zh: "Revedres 工作流程"
-description_zh: >-
-  Revedres 工作流程：面向Review of Educational Research的学术投稿与评审技能，围绕Revedres 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RER 教育研究评论项目流程"
+description_zh: "为《教育研究评论》（RER）综述、元分析或批判性整合综述做全流程导航，从选题、预注册、检索综合到修订回复，指出当前该用哪个 revedres 子技能。"
 examples_zh:
-  - 使用Revedres 工作流程处理此任务
-  - 帮我将Revedres 工作流程应用到当前项目中
+  - "我刚开始写一篇 RER 综述，该按什么顺序推进？"
+  - "RER 稿子改到一半，帮我判断下一步该用哪个技能"
 ---
 
 # RER Workflow Router (revedres-workflow)

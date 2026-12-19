@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectj contribution framing for this task
   - Help me apply ectj contribution framing to my current project
-name_zh: "ECTJ 贡献定位"
-description_zh: >-
-  ECTJ 贡献定位：面向THE Econometrics Journal的学术投稿与评审技能，围绕ECTJ 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（EctJ）贡献凝练"
+description_zh: "把投 The Econometrics Journal 的论文贡献收束成紧凑的 leading-case 论断：点明现有方法的失效场景、最小的关键推进、应用价值与范围边界，以撑过 RES 编辑部约一周的初筛和 150 词 summary 的快速阅读。"
 examples_zh:
-  - 使用ECTJ 贡献定位处理此任务
-  - 帮我将ECTJ 贡献定位应用到当前项目中
+  - "帮我用 EctJ 的方式重写 150 词 summary，让编辑一眼看出这个方法的应用价值"
+  - "感觉我的贡献写得又散又大，帮我凝练成 The Econometrics Journal 要的 leading-case"
 ---
 
 # EctJ Contribution Framing

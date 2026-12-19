@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeri submission for this task
   - Help me apply aeri submission to my current project
-name_zh: "AERI 投稿"
-description_zh: >-
-  AERI 投稿：面向AER Insights的学术投稿与评审技能，围绕AERI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AER Insights 投稿检查"
+description_zh: "通过 AEA/ScholarOne 投《美国经济评论：洞察》（AER: Insights）前的预检：正文 7000 词及每图扣 200 词、最多五个图表的硬门槛、100 词摘要、费用、作者元数据、声明与数据代码可用政策。"
 examples_zh:
-  - 使用AERI 投稿处理此任务
-  - 帮我将AERI 投稿应用到当前项目中
+  - "明天投 AER Insights，帮我核对字数和图表数量会不会触发自动退回"
+  - "AER Insights 投稿需要哪些声明和文件？帮我列个投稿前清单"
 ---
 
 # Submission Preflight (aeri-submission)

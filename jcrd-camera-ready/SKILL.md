@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcrd camera ready for this task
   - Help me apply jcrd camera ready to my current project
-name_zh: "JCRD 终稿准备"
-description_zh: >-
-  JCRD 终稿准备：面向Journal of Computer Research and Development的学术投稿与评审技能，围绕JCRD 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机研究与发展定稿与校样"
+description_zh: "《计算机研究与发展》稿件录用后的定稿与校样工作：从双盲版恢复作者与单位署名，补全基金项目号、作者简介和通信作者，终校中英文题名摘要关键词与中图分类号，核对 GB/T 7714 参考文献、图表清晰度、DOI 与校样修改幅度，并把代码数据链接永久化。"
 examples_zh:
-  - 使用JCRD 终稿准备处理此任务
-  - 帮我将JCRD 终稿准备应用到当前项目中
+  - "我的论文被《计算机研究与发展》录用了，定稿时要补哪些作者信息和基金编号？"
+  - "校样阶段发现摘要里有个术语和正文不一致，按《计算机研究与发展》的规定还能改吗？"
 ---
 
 # 《计算机研究与发展》录用后定稿与校样 (JCRD Camera-Ready)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use foreign economics and management for this task
   - Help me apply foreign economics and management to my current project
-name_zh: "Foreign 经济与管理"
-description_zh: >-
-  Foreign 经济与管理：面向中文社会科学期刊的学术投稿与评审技能，围绕Foreign 经济与管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "外国经济与管理期刊定位"
+description_zh: "判断中文管理学稿件是否适合投上海财经大学主办的《外国经济与管理》，该刊侧重引介国外管理理论、中国情境检验与管理前沿综述，技能涵盖双盲匿名首页格式、官方投稿核查和常见拒稿风险。"
 examples_zh:
-  - 使用Foreign 经济与管理处理此任务
-  - 帮我将Foreign 经济与管理应用到当前项目中
+  - "这篇基于国外管理理论做中国情境检验的论文适合《外国经济与管理》吗？"
+  - "帮我按《外国经济与管理》的双盲格式要求检查作者信息页"
 ---
 
 # 《外国经济与管理》投稿（foreign-economics-and-management）

@@ -13,12 +13,11 @@ tags:
 examples:
   - Use the lancet for this task
   - Help me apply the lancet to my current project
-name_zh: "Lancet 技能"
-description_zh: >-
-  Lancet 技能：面向英文学术期刊的学术投稿与评审技能，围绕Lancet 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀期刊匹配"
+description_zh: "判断临床医学或全球健康稿件是否适合投《柳叶刀》（The Lancet）：该刊发表高影响力的临床研究、全球健康和政策分析，评估选题重要性、证据门槛与行文体例，并预判桌拒可能。"
 examples_zh:
-  - 使用Lancet 技能处理此任务
-  - 帮我将Lancet 技能应用到当前项目中
+  - "这篇全球健康政策分析适合投 The Lancet 吗，影响力和证据够不够"
+  - "按《柳叶刀》的投稿标准和体例帮我评估这篇临床研究稿件"
 ---
 
 # The Lancet (the-lancet)

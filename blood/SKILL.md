@@ -13,12 +13,11 @@ tags:
 examples:
   - Use blood for this task
   - Help me apply blood to my current project
-name_zh: "BLOOD 技能"
-description_zh: >-
-  BLOOD 技能：面向英文学术期刊的学术投稿与评审技能，围绕BLOOD 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "血液期刊匹配"
+description_zh: "判断血液学研究是否适合美国血液学会旗舰刊 Blood，覆盖克隆造血、骨髓生物学、凝血机制到白血病淋巴瘤等临床试验的版面范围，并评估证据门槛、写作风格与桌拒风险。"
 examples_zh:
-  - 使用BLOOD 技能处理此任务
-  - 帮我将BLOOD 技能应用到当前项目中
+  - "我这篇血液病机制研究适合投 Blood 吗？"
+  - "按 Blood 的投稿和格式要求检查这篇白血病临床稿件"
 ---
 
 # Blood (blood)

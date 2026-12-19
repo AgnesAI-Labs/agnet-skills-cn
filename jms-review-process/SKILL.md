@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jms review process for this task
   - Help me apply jms review process to my current project
-name_zh: "JMS 审稿流程"
-description_zh: >-
-  JMS 审稿流程：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志审稿流程"
+description_zh: "了解《管理研究杂志》（JMS）的编辑与同行评审机制：初审筛选、双盲且注重发展的评审以及决定信解读，帮助作者在投稿前校准时间与拒稿预期，并区分编辑与审稿人的权重。"
 examples_zh:
-  - 使用JMS 审稿流程处理此任务
-  - 帮我将JMS 审稿流程应用到当前项目中
+  - "JMS 的初审和双盲评审流程是怎样的，直接拒稿的风险大吗？"
+  - "收到 JMS 决定信，帮我判断是大修还是小修、编辑和审稿人谁的意见更重"
 ---
 
 # Understanding the Review Process (jms-review-process)

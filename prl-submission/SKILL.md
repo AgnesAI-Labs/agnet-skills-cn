@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prl submission for this task
   - Help me apply prl submission to my current project
-name_zh: "PRL 投稿"
-description_zh: >-
-  PRL 投稿：面向Physical Review Letters的学术投稿与评审技能，围绕PRL 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "物理评论快报投稿检查"
+description_zh: "在 Physical Review Letters（PRL）提交前做最终预检：核对核心正文不超过 3750 词且 End Matter 不超过两页的篇幅规则、REVTeX 与格式、所需文件、补充材料、分类、作者信息与元数据，并确认稿件类型选的是 Letter 而不是普通论文。只验证提交就绪，不撰写内容。"
 examples_zh:
-  - 使用PRL 投稿处理此任务
-  - 帮我将PRL 投稿应用到当前项目中
+  - "今晚要提交 PRL 了，帮我做最后一遍投稿前检查，确认长度和文件都合格"
+  - "帮我核对这篇物理评论快报稿件的 REVTeX 格式、补充材料和作者元数据"
 ---
 
 # PRL Submission Preflight (prl-submission)

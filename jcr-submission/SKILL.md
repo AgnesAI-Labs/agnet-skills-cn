@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcr submission for this task
   - Help me apply jcr submission to my current project
-name_zh: "JCR 投稿"
-description_zh: >-
-  JCR 投稿：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志投稿检查"
+description_zh: "在 ScholarOne 提交 Journal of Consumer Research 稿件前的最终核对：双匿名处理、60 页上限、200 词摘要、300 词消费者相关性与贡献声明、Step-6 数据采集声明、Chicago 体例与透明度材料。"
 examples_zh:
-  - 使用JCR 投稿处理此任务
-  - 帮我将JCR 投稿应用到当前项目中
+  - "帮我把 Journal of Consumer Research 投稿前的材料逐项核对：60 页限制、摘要和 300 词贡献声明"
+  - "JCR 的 Step-6 Data Collection Statement 怎么填？我的数据采集说明写得太长"
 ---
 
 # Pre-Submission Preflight (jcr-submission)

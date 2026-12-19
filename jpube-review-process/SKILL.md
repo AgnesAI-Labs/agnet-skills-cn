@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpube review process for this task
   - Help me apply jpube review process to my current project
-name_zh: "JPUBE 审稿流程"
-description_zh: >-
-  JPUBE 审稿流程：面向Journal of Public Economics的学术投稿与评审技能，围绕JPUBE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共经济学杂志审稿流程"
+description_zh: "解释 JPubE 的编辑与评审流程：至少两位审稿人的单盲评审、Editorial Manager 工作流、Hendren 与 Kopczuk 主编团队、SSRN 预印本选项及仅一次申诉的规定，帮助规划时间线。只说明流程，最终文件检查另看 jpube-submission。"
 examples_zh:
-  - 使用JPUBE 审稿流程处理此任务
-  - 帮我将JPUBE 审稿流程应用到当前项目中
+  - "投 JPubE 之后大概什么流程？能不能同时挂 SSRN 预印本"
+  - "JPubE 被拒了，什么情况下可以申诉、流程怎么走"
 ---
 
 # Review Process (jpube-review-process)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use accounts of chemical research for this task
   - Help me apply accounts of chemical research to my current project
-name_zh: "Accounts 化工研究"
-description_zh: >-
-  Accounts 化工研究：面向英文学术期刊的学术投稿与评审技能，围绕Accounts 化工研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "化学研究述评期刊匹配"
+description_zh: "判断化学述评（account）稿件是否适合投 ACS 的 Accounts of Chemical Research：该刊多为约稿，发表作者围绕本课题组工作的简明个人述评而非一般综述；技能涵盖约稿资格、定位框架、体例要求、官方投稿复核及桌拒风险。"
 examples_zh:
-  - 使用Accounts 化工研究处理此任务
-  - 帮我将Accounts 化工研究应用到当前项目中
+  - "我想给 Accounts of Chemical Research 投一篇课题组研究述评，非约稿能投吗？"
+  - "帮我判断这篇综述更适合投 Accounts of Chemical Research 还是 Chem Soc Rev"
 ---
 
 # Accounts of Chemical Research (accounts-of-chemical-research)

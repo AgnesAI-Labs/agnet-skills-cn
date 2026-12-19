@@ -16,11 +16,10 @@ examples:
   - Use imc review process for this task
   - Help me apply imc review process to my current project
 name_zh: "IMC 审稿流程"
-description_zh: >-
-  IMC 审稿流程：面向IMC的学术投稿与评审技能，围绕IMC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ACM IMC 的评审机制：双盲多轮审稿、Accept / One-Shot-Revision / Reject 三类决定、限定 action points、共识拒稿提前通知、录用后可用性 shepherd，以及双截稿周期与 SIGCOMM/NSDI 的差别。"
 examples_zh:
-  - 使用IMC 审稿流程处理此任务
-  - 帮我将IMC 审稿流程应用到当前项目中
+  - "IMC 的 One-Shot-Revision 到底什么意思，和普通的 major revision 有什么区别？"
+  - "投稿前想了解 IMC 的提前拒稿和双截稿流程，帮我梳理审稿时间线"
 ---
 
 # IMC Review Process

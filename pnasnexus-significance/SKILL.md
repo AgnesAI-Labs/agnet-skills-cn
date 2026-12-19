@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnasnexus significance for this task
   - Help me apply pnasnexus significance to my current project
-name_zh: "Pnasnexus Significance 技能"
-description_zh: >-
-  Pnasnexus Significance 技能：面向PNAS Nexus的学术投稿与评审技能，围绕Pnasnexus Significance 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS Nexus 意义声明"
+description_zh: "撰写 PNAS Nexus 要求的意义声明：用 50–120 词平实语言向跨学科读者说明这项工作为何对科学和社会重要。研究报告和第二期注册报告都必须提交，且不能写成摘要的翻版。"
 examples_zh:
-  - 使用Pnasnexus Significance 技能处理此任务
-  - 帮我将Pnasnexus Significance 技能应用到当前项目中
+  - "帮我写一份 80 词左右的 PNAS Nexus Significance Statement"
+  - "我的意义声明和摘要写得太像了，怎么改成讲清为什么重要？"
 ---
 
 # Significance Statement (pnasnexus-significance)

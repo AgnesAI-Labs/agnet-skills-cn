@@ -16,11 +16,10 @@ examples:
   - Use nejm study design for this task
   - Help me apply nejm study design to my current project
 name_zh: "NEJM 研究设计"
-description_zh: >-
-  NEJM 研究设计：面向NEJM的学术投稿与评审技能，围绕NEJM 研究设计提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "动笔写 NEJM 临床研究前核对研究设计：确认试验已在入组前完成前瞻性注册（ClinicalTrials.gov 或 WHO ICTRP），备齐定稿方案与统计分析计划，并论证随机化、盲法、终点设定或观察性研究的队列/病例对照/横断面设计。注册问题无法事后补救，越早发现越好。"
 examples_zh:
-  - 使用NEJM 研究设计处理此任务
-  - 帮我将NEJM 研究设计应用到当前项目中
+  - "我的临床试验准备投 NEJM，入组前注册和研究方案有哪些必须确认的地方？"
+  - "这篇队列研究该怎么按 NEJM 的标准把研究设计写进方法部分？"
 ---
 
 # Study Design & Registration (nejm-study-design)

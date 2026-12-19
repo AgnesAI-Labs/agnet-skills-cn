@@ -15,12 +15,11 @@ tags:
 examples:
   - Use facct camera ready for this task
   - Help me apply facct camera ready to my current project
-name_zh: "FACCT 终稿准备"
-description_zh: >-
-  FACCT 终稿准备：面向FAccT的学术投稿与评审技能，围绕FACCT 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 最终版准备"
+description_zh: "处理 FAccT 录用后的最终版：解除匿名并补上 Positionality 与致谢声明、改用 acmart sigconf 会议格式、补齐 ACM 元数据（DOI、ORCID、CCS 分类）、按录用或修改类别赶截止日期，并定稿数据表和模型卡。"
 examples_zh:
-  - 使用FACCT 终稿准备处理此任务
-  - 帮我将FACCT 终稿准备应用到当前项目中
+  - "FAccT 录用了，camera-ready 要补哪些声明和 ACM 元数据？"
+  - "FAccT 最终版要恢复 Positionality 声明，该怎么写才合适？"
 ---
 
 # FAccT Camera Ready

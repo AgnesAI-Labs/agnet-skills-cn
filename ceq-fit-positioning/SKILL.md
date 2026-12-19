@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ceq fit positioning for this task
   - Help me apply ceq fit positioning to my current project
-name_zh: "CEQ 契合度定位"
-description_zh: >-
-  CEQ 契合度定位：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊匹配度判断"
+description_zh: "在投入大幅修改前判断稿件是否对得上《经济学(季刊)》：该刊对识别策略要求国内最严、最贴近国际范式；若匹配度弱，指出改投《经济研究》《中国工业经济》《金融研究》或《世界经济》等方向。"
 examples_zh:
-  - 使用CEQ 契合度定位处理此任务
-  - 帮我将CEQ 契合度定位应用到当前项目中
+  - "这篇稿子投《经济学(季刊)》够不够格，还是该改投《经济研究》？"
+  - "只有相关性结果，帮我判断在 CEQ 是否撑得起识别要求"
 ---
 
 # 匹配度判断（ceq-fit-positioning）

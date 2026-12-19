@@ -15,12 +15,11 @@ tags:
 examples:
   - Use auditing terraform infrastructure for security for this task
   - Help me apply auditing terraform infrastructure for security to my current project
-name_zh: "审计 Terraform 基础设施安全"
-description_zh: >-
-  审计 Terraform 基础设施安全：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Terraform 基础设施安全审计"
+description_zh: "用 Checkov、tfsec、Terrascan 和 OPA/Rego 策略审计 Terraform 基础设施即代码中的安全配置错误，在部署上云前检出过度宽松的 IAM 策略、public 资源暴露、缺失加密和不安全默认项。"
 examples_zh:
-  - 使用审计 Terraform 基础设施安全处理此任务
-  - 帮我将审计 Terraform 基础设施安全应用到当前项目中
+  - "把 Checkov 接进 Terraform 的 CI，扫描出公开 S3 桶和过宽 IAM 策略"
+  - "用 tfsec 和 Terrascan 检查这份 terraform 计划里的加密和网络暴露问题"
 ---
 
 # Auditing Terraform Infrastructure for Security

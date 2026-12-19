@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmr submission for this task
   - Help me apply jmr submission to my current project
-name_zh: "JMR 投稿"
-description_zh: >-
-  JMR 投稿：面向Journal of Marketing Research的学术投稿与评审技能，围绕JMR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销研究杂志投稿检查"
+description_zh: "在通过 ScholarOne 投出《营销研究杂志》（JMR）稿件前做最终核对：双匿名、50 页总页数上限、W 前缀的网络附录 PDF、标题页的数据可用性声明、AMA 格式以及 AI 使用和伦理声明。"
 examples_zh:
-  - 使用JMR 投稿处理此任务
-  - 帮我将JMR 投稿应用到当前项目中
+  - "这周要提交 JMR，帮我核对双匿名、50 页上限和 Web Appendix 的命名"
+  - "JMR 投稿的标题页数据可用性声明和 AI 使用声明怎么写？"
 ---
 
 # Pre-Submission Preflight (jmr-submission)

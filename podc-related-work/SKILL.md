@@ -16,11 +16,10 @@ examples:
   - Use podc related work for this task
   - Help me apply podc related work to my current project
 name_zh: "PODC 相关工作"
-description_zh: >-
-  PODC 相关工作：面向PODC的学术投稿与评审技能，围绕PODC 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "写好 ACM PODC 论文的相关工作与定位：覆盖 PODC、DISC、SPAA 及 JACM、Distributed Computing 等文献脉络，用模型—问题—代价度量—界的方式精确说明相对前人的推进，区分相邻模型并保护轻双盲下的自引。"
 examples_zh:
-  - 使用PODC 相关工作处理此任务
-  - 帮我将PODC 相关工作应用到当前项目中
+  - "帮我把 PODC 相关工作按模型加界的格式对比最近的前人结果"
+  - "在轻双盲下我该怎么引用自己的会议论文才不泄露身份？"
 ---
 
 # PODC Related Work

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sf data analysis for this task
   - Help me apply sf data analysis to my current project
-name_zh: "SF 数据分析"
-description_zh: >-
-  SF 数据分析：面向Social Forces的学术投稿与评审技能，围绕SF 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《社会力量》数据分析"
+description_zh: "执行并报告《社会力量》（Social Forces）稿件的量化、人口、网络或计算分析，强调诚实的不确定性、稳健性检验与三角互证，以经受专家双盲评审。"
 examples_zh:
-  - 使用SF 数据分析处理此任务
-  - 帮我将SF 数据分析应用到当前项目中
+  - "帮我把这篇 Social Forces 量化论文的稳健性检验和不确定性报告理清楚"
+  - "审稿人要我补三角互证，按《社会力量》的标准该怎么做"
 ---
 
 # Data Analysis (sf-data-analysis)

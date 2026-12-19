@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nbr theory gap for this task
   - Help me apply nbr theory gap to my current project
-name_zh: "NBR 理论 GAP"
-description_zh: >-
-  NBR 理论 GAP：面向Nankai Business Review的学术投稿与评审技能，围绕NBR 理论 GAP提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开管理评论理论缺口"
+description_zh: "帮《南开管理评论》稿件把构念关系提升为理论缺口与贡献：区分解释、机制和整合边界三类缺口，用 G0 到 G3 分级自评，给出新概念、新命题或新框架的贡献落点和三处闭环检查。"
 examples_zh:
-  - 使用NBR 理论 GAP处理此任务
-  - 帮我将NBR 理论 GAP应用到当前项目中
+  - "我的引言只写 X 与 Y 研究不足，《南开管理评论》审稿人会嫌是数空白吗？"
+  - "帮我把只是验证了已有理论的说法升级为 G2 理论缺口和边界条件贡献"
 ---
 
 # 理论缺口与贡献（nbr-theory-gap）

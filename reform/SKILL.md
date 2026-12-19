@@ -13,12 +13,11 @@ tags:
 examples:
   - Use reform for this task
   - Help me apply reform to my current project
-name_zh: "Reform 技能"
-description_zh: >-
-  Reform 技能：面向中文社会科学期刊的学术投稿与评审技能，围绕Reform 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "改革期刊匹配"
+description_zh: "帮中文经管稿件对接《改革》期刊（重庆社科院主办的 CSSCI 月刊，1988 年创刊、不收版面费）：核查选题是否落在体制改革、要素市场化、国企与营商环境等政策议题，按 GB/T 7714 实引体例整理参考文献，并排查直接拒稿风险。"
 examples_zh:
-  - 使用Reform 技能处理此任务
-  - 帮我将Reform 技能应用到当前项目中
+  - "这篇国企混合所有制改革的稿子投《改革》合适吗？"
+  - "按《改革》的 GB/T 7714 实引体例帮我整理参考文献和引用格式"
 ---
 
 # 《改革》投稿（reform）

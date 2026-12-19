@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx webrtc java for this task
   - Help me apply telnyx webrtc java to my current project
-name_zh: "Telnyx WebRTC Java 接口"
-description_zh: >-
-  Telnyx WebRTC Java 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC 凭据管理（Java）"
+description_zh: "Java 后端通过 Telnyx SDK 维护 WebRTC 凭据并配置移动推送通知，支撑浏览器或移动软电话应用的接入鉴权。"
 examples_zh:
-  - 使用Telnyx WebRTC Java 接口处理此任务
-  - 帮我将Telnyx WebRTC Java 接口应用到当前项目中
+  - "Java 里怎么创建和查询 WebRTC 凭据"
+  - "用 Java SDK 配置 Telnyx 移动推送通知"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

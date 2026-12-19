@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hpca artifact evaluation for this task
   - Help me apply hpca artifact evaluation to my current project
-name_zh: "HPCA 制品评估"
-description_zh: >-
-  HPCA 制品评估：面向HPCA的学术投稿与评审技能，围绕HPCA 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "HPCA 产物评估"
+description_zh: "为 HPCA 录用论文打包自愿参与的录用后产物评估材料，在独立的 AE HotCRP 上申报可复现层级，准备模拟器与真实芯片实验流程供冷启动评估者复现，合理安排评估耗时并争取 IEEE 可复现徽章。"
 examples_zh:
-  - 使用HPCA 制品评估处理此任务
-  - 帮我将HPCA 制品评估应用到当前项目中
+  - "HPCA 论文录用了，帮我规划 artifact evaluation 的复现层级和需要打包的模拟器材料"
+  - "评估者没接触过我们的 gem5 环境，怎么打包镜像和说明才能拿到 IEEE 徽章？"
 ---
 
 # HPCA Artifact Evaluation

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx kit quickstart for this task
   - Help me apply telnyx kit quickstart to my current project
-name_zh: "Telnyx 工具包 Quickstart"
-description_zh: >-
-  Telnyx 工具包 Quickstart：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 快速上手指南"
+description_zh: "一个会话内完成从零到可用的 Telnyx 集成：配置账户和 API 密钥、发出首个验证过的 API 调用，并完成各产品所需的前置开通与合规配置，适合新建 Telnyx 项目或首个调用报认证、开通错误时。"
 examples_zh:
-  - 使用Telnyx 工具包 Quickstart处理此任务
-  - 帮我将Telnyx 工具包 Quickstart应用到当前项目中
+  - "我刚注册 Telnyx，帮我从配置 API 密钥到发出第一条短信跑通"
+  - "第一次调 Telnyx API 就报认证和合规错误，帮我一步步排查并开通"
 ---
 
 # Telnyx Quickstart

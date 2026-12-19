@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting anomalous authentication patterns for this task
   - Help me apply detecting anomalous authentication patterns to my current project
-name_zh: "检测 Anomalous 认证模式"
-description_zh: >-
-  检测 Anomalous 认证模式：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "异常认证行为检测"
+description_zh: "用 UEBA 分析、统计基线和机器学习模型检测异常认证模式，识别不可能旅行、撞库、暴力破解、密码喷洒和账号失陷行为，适用于登录日志分析和可疑登录调查。"
 examples_zh:
-  - 使用检测 Anomalous 认证模式处理此任务
-  - 帮我将检测 Anomalous 认证模式应用到当前项目中
+  - "分析 Entra ID 和 AD 登录日志，找出不可能旅行和密码喷洒的可疑账号"
+  - "给用户建立登录行为基线，检测偏离日常时段和地点的异常认证"
 ---
 
 # Detecting Anomalous Authentication Patterns

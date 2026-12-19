@@ -15,12 +15,11 @@ tags:
 examples:
   - Use car theory development for this task
   - Help me apply car theory development to my current project
-name_zh: "CAR 理论发展"
-description_zh: >-
-  CAR 理论发展：面向Contemporary Accounting Research的学术投稿与评审技能，围绕CAR 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究理论构建"
+description_zh: "为 Contemporary Accounting Research 稿件构建概念引擎，依据档案、实验、分析或定性传统发展经济/行为机制、预测假设或形式模型，避免没有机制的相关性陈述。"
 examples_zh:
-  - 使用CAR 理论发展处理此任务
-  - 帮我将CAR 理论发展应用到当前项目中
+  - "我的 CAR 档案研究只有关联没有机制，帮我构建理论预测"
+  - "这篇 CAR 实验缺少能定方向的理论，帮我补上机制和假设"
 ---
 
 # Theory & Prediction Development (car-theory-development)

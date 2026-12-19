@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmod artifact evaluation for this task
   - Help me apply sigmod artifact evaluation to my current project
-name_zh: "SIGMOD 制品评估"
-description_zh: >-
-  SIGMOD 制品评估：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 产物评估"
+description_zh: "为 SIGMOD 论文的代码与数据准备 ARI 产物计划，涵盖录用后自愿注册、HotCRP 产物登记、Available/Evaluated Reusable/Results Reproduced 徽章、评估标准与最佳产物奖路径。"
 examples_zh:
-  - 使用SIGMOD 制品评估处理此任务
-  - 帮我将SIGMOD 制品评估应用到当前项目中
+  - "SIGMOD 论文录用了，ARI 产物注册和徽章怎么申请？"
+  - "帮我把数据库系统的代码和数据整理成 ARI 可复用产物"
 ---
 
 # SIGMOD Artifact Evaluation

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icml camera ready for this task
   - Help me apply icml camera ready to my current project
-name_zh: "ICML 终稿准备"
-description_zh: >-
-  ICML 终稿准备：面向ICML的学术投稿与评审技能，围绕ICML 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICML 最终版准备"
+description_zh: "为录用的 ICML 论文准备最终版上传、PMLR 协议、公开 OpenReview 记录、通俗摘要、利益冲突披露、注册报告选择、格式检查与会后修订；ICML 会把原始投稿、补充材料、评审、元评审和讨论一并公开。"
 examples_zh:
-  - 使用ICML 终稿准备处理此任务
-  - 帮我将ICML 终稿准备应用到当前项目中
+  - "ICML 录用了，帮我整理 camera-ready 需要的 PMLR 协议、lay summary 和格式检查"
+  - "ICML 会把评审记录公开，我提交 camera-ready 前还有哪些声明要填"
 ---
 
 # ICML Camera-Ready

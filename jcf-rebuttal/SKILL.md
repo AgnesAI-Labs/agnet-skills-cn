@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcf rebuttal for this task
   - Help me apply jcf rebuttal to my current project
-name_zh: "JCF 审稿回复"
-description_zh: >-
-  JCF 审稿回复：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志审稿回复"
+description_zh: "针对 Journal of Corporate Finance 的返修，起草发给至少两位单匿名审稿人和责任编辑的逐条回复信与修回计划，协调彼此冲突的修改要求，避免过度承诺或夸大结论。"
 examples_zh:
-  - 使用JCF 审稿回复处理此任务
-  - 帮我将JCF 审稿回复应用到当前项目中
+  - "JCF 的返修意见里两个审稿人要求完全不同的检验，帮我起草回复信并列出修回计划"
+  - "收到 Journal of Corporate Finance 的小修，逐条回复该怎么写才不显得在应付？"
 ---
 
 # R&R Rebuttal (jcf-rebuttal)

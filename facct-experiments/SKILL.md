@@ -14,12 +14,11 @@ tags:
 examples:
   - Use facct experiments for this task
   - Help me apply facct experiments to my current project
-name_zh: "FACCT 实验"
-description_zh: >-
-  FACCT 实验：面向FAccT的学术投稿与评审技能，围绕FACCT 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 实验设计"
+description_zh: "设计或审核 FAccT 的实证研究：带分组指标的公平性审计与合理基线、带编码与反身性的定性和参与式研究、混合方法、受保护属性与代理变量的处理，以及人类被试的知情同意与 IRB，让证据与公平、问责、透明主张相匹配。"
 examples_zh:
-  - 使用FACCT 实验处理此任务
-  - 帮我将FACCT 实验应用到当前项目中
+  - "我的公平性审计要按什么分组指标报告才符合 FAccT 期待？"
+  - "FAccT 的参与式研究怎么准备 IRB 和知情同意？"
 ---
 
 # FAccT Experiments

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amanthro workflow for this task
   - Help me apply amanthro workflow to my current project
-name_zh: "Amanthro 工作流程"
-description_zh: >-
-  Amanthro 工作流程：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家投稿流程"
+description_zh: "AA 稿件的总入口路由，按论文阶段、子领域（社会文化、考古、生物、语言）和栏目类型（研究论文、专题论坛、世界/公共/多模态人类学、书评文章）指向合适的子技能。"
 examples_zh:
-  - 使用Amanthro 工作流程处理此任务
-  - 帮我将Amanthro 工作流程应用到当前项目中
+  - "我刚写完一篇生物人类学论文准备投 AA，该从哪个技能开始"
+  - "这篇 AA 稿件是继续投研究论文，还是改投 World Anthropologies 栏目"
 ---
 
 # AA Workflow Router (amanthro-workflow)

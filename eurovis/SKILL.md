@@ -13,12 +13,11 @@ tags:
 examples:
   - Use eurovis for this task
   - Help me apply eurovis to my current project
-name_zh: "Eurovis 技能"
-description_zh: >-
-  Eurovis 技能：面向计算机科学会议的学术投稿与评审技能，围绕Eurovis 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroVis 会议匹配"
+description_zh: "评估可视化论文与欧洲可视化会议 EuroVis 的契合程度，涵盖信息可视化、可视分析和科学可视化，重点看专业新颖性与分析价值，并提示投稿周期与桌拒风险。"
 examples_zh:
-  - 使用Eurovis 技能处理此任务
-  - 帮我将Eurovis 技能应用到当前项目中
+  - "这篇可视分析论文投 EuroVis 还是 IEEE VIS 更合适？"
+  - "EuroVis 审稿人最看重可视化的哪部分贡献？"
 ---
 
 # EuroVis (EuroVis)

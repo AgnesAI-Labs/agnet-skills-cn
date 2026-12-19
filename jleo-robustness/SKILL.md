@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jleo robustness for this task
   - Help me apply jleo robustness to my current project
-name_zh: "JLEO 稳健性"
-description_zh: >-
-  JLEO 稳健性：面向Journal of LAW Economics and Organization的学术投稿与评审技能，围绕JLEO 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律经济学与组织杂志稳健性检验"
+description_zh: "按制度与组织威胁组织 JLEO 稳健性检验：治理自选择、改革内生性、制度构念的测量效度、替代机制，避免只罗列 Table A1–A8 而不说明针对什么威胁。"
 examples_zh:
-  - 使用JLEO 稳健性处理此任务
-  - 帮我将JLEO 稳健性应用到当前项目中
+  - "帮我把 JLEO 稳健性部分改成按威胁组织的表格，回应治理自选择和替代机制"
+  - "审稿人质疑资产专用性代理变量效度，帮我设计 JLEO 稳健性检验"
 ---
 
 # Robustness Strategy (jleo-robustness)

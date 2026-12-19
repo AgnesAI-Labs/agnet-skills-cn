@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfe topic selection for this task
   - Help me apply jfe topic selection to my current project
-name_zh: "JFE 选题定位"
-description_zh: >-
-  JFE 选题定位：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志选题定位"
+description_zh: "在投入数据工作前审视《金融经济学杂志》（JFE）选题的契合度与贡献：判断问题是否够硬核、能否一句话说清相对已有金融学论文的新意，以及该投 JFE、JF 还是 RFS。"
 examples_zh:
-  - 使用JFE 选题定位处理此任务
-  - 帮我将JFE 选题定位应用到当前项目中
+  - "手上有数据但还没想清楚经济问题，怎么判断这个题目配不配 JFE？"
+  - "帮我用一句话说清这篇文章相对现有金融学文献新在哪"
 ---
 
 # Topic Selection & Fit (jfe-topic-selection)

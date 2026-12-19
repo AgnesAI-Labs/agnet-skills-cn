@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ppopp related work for this task
   - Help me apply ppopp related work to my current project
-name_zh: "PPOPP 相关工作"
-description_zh: >-
-  PPOPP 相关工作：面向PPoPP的学术投稿与评审技能，围绕PPOPP 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 相关工作"
+description_zh: "撰写或审查 PPoPP 论文的相关工作定位：覆盖并发数据结构、运行时与调度器、GPU 与加速器、内存模型和并行算法等文献脉络，用可度量的差异对比最近竞争者，保持双盲自引，并区分 PPoPP 与 CGO、PLDI、POPL、SC 的工作。"
 examples_zh:
-  - 使用PPOPP 相关工作处理此任务
-  - 帮我将PPOPP 相关工作应用到当前项目中
+  - "帮我按差异优先的写法重写 PPoPP 相关工作，对比最近的并发数据结构"
+  - "这篇论文更像 CGO 的工作，在 PPoPP 里怎么划清相关工作和定位？"
 ---
 
 # PPoPP Related Work

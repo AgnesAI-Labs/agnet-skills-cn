@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing malicious pdf with peepdf for this task
   - Help me apply analyzing malicious pdf with peepdf to my current project
-name_zh: "分析恶意 PDF Peepdf"
-description_zh: >-
-  分析恶意 PDF Peepdf：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "peepdf 恶意 PDF 分析"
+description_zh: "用 peepdf、pdfid 和 pdf-parser 对恶意 PDF 做静态分析，提取内嵌 JavaScript、shellcode 和可疑对象；适用于分诊钓鱼邮件附件、分析 PDF 漏洞利用文档或编写武器化 PDF 的检测签名。"
 examples_zh:
-  - 使用分析恶意 PDF Peepdf处理此任务
-  - 帮我将分析恶意 PDF Peepdf应用到当前项目中
+  - "用 peepdf 打开这个可疑 PDF，看看里面嵌了什么 JS 和 shellcode"
+  - "用 pdfid 先筛一下这封钓鱼邮件附件 PDF 的可疑关键字"
 ---
 
 # Analyzing Malicious PDF with peepdf

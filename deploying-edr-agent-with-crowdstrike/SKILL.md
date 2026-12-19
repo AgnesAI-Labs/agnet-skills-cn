@@ -15,12 +15,11 @@ tags:
 examples:
   - Use deploying edr agent with crowdstrike for this task
   - Help me apply deploying edr agent with crowdstrike to my current project
-name_zh: "部署 EDR 智能体 Crowdstrike"
-description_zh: >-
-  部署 EDR 智能体 Crowdstrike：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CrowdStrike EDR 代理部署"
+description_zh: "在企业终端上部署并配置 CrowdStrike Falcon EDR 代理，开启实时威胁检测、行为分析和自动响应，按终端组配置检测策略，并把 Falcon 遥测接入 Splunk、Elastic、Sentinel 等 SIEM。"
 examples_zh:
-  - 使用部署 EDR 智能体 Crowdstrike处理此任务
-  - 帮我将部署 EDR 智能体 Crowdstrike应用到当前项目中
+  - "帮我通过 Intune 给 Windows 和 macOS 终端批量部署 CrowdStrike Falcon 传感器"
+  - "给服务器组配置 Falcon 的预防和检测策略，并把遥测转发到 Splunk"
 ---
 # Deploying EDR Agent with CrowdStrike
 

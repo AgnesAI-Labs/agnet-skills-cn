@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cvpr submission for this task
   - Help me apply cvpr submission to my current project
-name_zh: "CVPR 投稿"
-description_zh: >-
-  CVPR 投稿：面向CVPR的学术投稿与评审技能，围绕CVPR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CVPR 投稿检查"
+description_zh: "在 OpenReview 截稿前审计 CVPR 投稿：注册论文与作者资料、审稿人配额和互审义务、含图表 8 页限制、强制 LLM Usage Statement、匿名与外部链接禁令、重复投稿声明，以及审稿人职责登记和桌拒风险排查。"
 examples_zh:
-  - 使用CVPR 投稿处理此任务
-  - 帮我将CVPR 投稿应用到当前项目中
+  - "CVPR 截稿前帮我做投稿审计，重点查 8 页限制、匿名和 LLM Usage Statement"
+  - "CVPR 要求登记审稿人义务，我的作者信息、注册和互审配额都符合吗？"
 ---
 
 # CVPR Submission

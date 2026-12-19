@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of the association for information systems for this task
   - Help me apply journal of the association for information systems to my current project
-name_zh: "期刊协会信息系统"
-description_zh: >-
-  期刊协会信息系统：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊协会信息系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAIS 信息系统协会期刊匹配"
+description_zh: "判断信息系统稿件是否适合 AIS 旗舰刊 Journal of the Association for Information Systems，该刊以理论丰富、方法多元著称，欢迎概念与理论构建、行为、经济、设计科学与定性研究，帮助评估理论雄心并完成投稿前检查。"
 examples_zh:
-  - 使用期刊协会信息系统处理此任务
-  - 帮我将期刊协会信息系统应用到当前项目中
+  - "这篇设计科学的信息系统理论稿适合投 JAIS 吗？"
+  - "投 Journal of the Association for Information Systems 前检查理论雄心"
 ---
 
 # Journal of the Association for Information Systems (journal-of-the-association-for-information-systems)

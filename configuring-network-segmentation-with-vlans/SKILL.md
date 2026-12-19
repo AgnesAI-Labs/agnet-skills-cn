@@ -15,12 +15,11 @@ tags:
 examples:
   - Use configuring network segmentation with vlans for this task
   - Help me apply configuring network segmentation with vlans to my current project
-name_zh: "配置网络分段 VLANS"
-description_zh: >-
-  配置网络分段 VLANS：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "VLAN 网络分段配置"
+description_zh: "在受管交换机上设计并实施基于 802.1Q 的 VLAN 分段，隔离办公、服务器、DMZ、访客和 IoT 等安全区域，限制横向移动路径，满足 PCI-DSS、HIPAA、SOC 2 等隔离要求。"
 examples_zh:
-  - 使用配置网络分段 VLANS处理此任务
-  - 帮我将配置网络分段 VLANS应用到当前项目中
+  - "帮我在 Cisco 交换机上规划 VLAN，把办公、服务器、DMZ、访客和 IoT 分段隔离"
+  - "我们的 PCI 环境要求网络隔离，帮我设计 VLAN 划分和三层 ACL 访问控制"
 ---
 # Configuring Network Segmentation with VLANs
 

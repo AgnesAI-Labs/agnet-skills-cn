@@ -16,12 +16,11 @@ tags:
 examples:
   - Use securing agentic ai tool invocation for this task
   - Help me apply securing agentic ai tool invocation to my current project
-name_zh: "加固 Agentic AI TOOL Invocation"
-description_zh: >-
-  加固 Agentic AI TOOL Invocation：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AI 智能体工具调用安全加固"
+description_zh: "在 AI 智能体的工具调用边界实施纵深防御：工具白名单、最小权限身份绑定、NeMo Guardrails 策略、人工审批和审计日志，控制提示注入影响范围并对接 OWASP Agentic AI Top 10 控制项。"
 examples_zh:
-  - 使用加固 Agentic AI TOOL Invocation处理此任务
-  - 帮我将加固 Agentic AI TOOL Invocation应用到当前项目中
+  - "我们的智能体会调用发邮件和写文件工具，帮我设计工具白名单和人工审批机制"
+  - "怎么限制 AI 智能体调用工具时的权限，避免提示注入导致越权操作"
 ---
 # Securing Agentic AI Tool Invocation
 

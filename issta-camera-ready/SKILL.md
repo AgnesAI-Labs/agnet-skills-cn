@@ -15,12 +15,11 @@ tags:
 examples:
   - Use issta camera ready for this task
   - Help me apply issta camera ready to my current project
-name_zh: "ISSTA 终稿准备"
-description_zh: >-
-  ISSTA 终稿准备：面向ISSTA的学术投稿与评审技能，围绕ISSTA 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISSTA 最终版准备"
+description_zh: "准备录用的 ISSTA 论文在 PACMSE 的最终版：完成去匿名，套用不含评审选项的 ACM acmsmall 版式，填写 ACM 版权表并走 ACM OPEN 或 APC 流程拿 DOI，补齐元数据、CCS 概念和产物 DOI 与徽章展示，同时满足注册与报告要求。"
 examples_zh:
-  - 使用ISSTA 终稿准备处理此任务
-  - 帮我将ISSTA 终稿准备应用到当前项目中
+  - "ISSTA 论文录用了，帮我把匿名稿改成 acmsmall 最终版并核对版权流程"
+  - "最终版要展示产物徽章和 DOI，帮我检查 ACM 元数据里都填了没"
 ---
 
 # ISSTA Camera Ready

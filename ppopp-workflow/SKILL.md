@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ppopp workflow for this task
   - Help me apply ppopp workflow to my current project
-name_zh: "PPOPP 工作流程"
-description_zh: >-
-  PPOPP 工作流程：面向PPoPP的学术投稿与评审技能，围绕PPOPP 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 项目流程"
+description_zh: "全程规划 PPoPP 投稿周期：梳理夏季截稿、作者答复期、通知、录用后与 CGO 共享的产物评估、最终版以及 HPCA/CGO/PPoPP/CC 联合周的现场报告，并提示多个日期随 CGO 联动。"
 examples_zh:
-  - 使用PPOPP 工作流程处理此任务
-  - 帮我将PPOPP 工作流程应用到当前项目中
+  - "帮我按 PPoPP 的截稿、rebuttal、产物评估和会议时间排一份计划"
+  - "PPoPP 和 CGO 联合举办，它们的截止日期和产物评估怎么联动？"
 ---
 
 # PPoPP Workflow

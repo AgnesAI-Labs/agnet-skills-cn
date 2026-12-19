@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icassp reproducibility for this task
   - Help me apply icassp reproducibility to my current project
-name_zh: "Icassp 可复现性"
-description_zh: >-
-  Icassp 可复现性：面向ICASSP的学术投稿与评审技能，围绕Icassp 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 可复现性"
+description_zh: "针对 ICASSP 没有评审附录的特点，把论文中的每个数值结论对应到可复核的位置：固定指标与评分器、数据集版本与划分、前端 DSP 参数、随机种子和算力，并规划公开发布。适合投稿前和最终版前检查四页正文能否撑起可复现性。"
 examples_zh:
-  - 使用Icassp 可复现性处理此任务
-  - 帮我将Icassp 可复现性应用到当前项目中
+  - "我的 ICASSP 论文里 WER 的提升总被质疑测不出来，帮我写清评分器和测试集划分该怎么交代"
+  - "ICASSP 没有评审附录，我的训练细节、随机种子和算力该放正文还是公开仓库？"
 ---
 
 # ICASSP Reproducibility

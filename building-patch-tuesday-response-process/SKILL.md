@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building patch tuesday response process for this task
   - Help me apply building patch tuesday response process to my current project
-name_zh: "构建补丁 Tuesday 响应流程"
-description_zh: >-
-  构建补丁 Tuesday 响应流程：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Patch Tuesday 补丁响应流程"
+description_zh: "建立可重复的微软每月 Patch Tuesday 安全更新处置流程，覆盖从 MSRC 公告研判、测试验证到通过 WSUS/SCCM 部署 Windows、Office、Exchange、SQL Server 等补丁，并按风险 SLA 排优先级。"
 examples_zh:
-  - 使用构建补丁 Tuesday 响应流程处理此任务
-  - 帮我将构建补丁 Tuesday 响应流程应用到当前项目中
+  - "这个月 Patch Tuesday 出了几个在野利用的漏洞，帮我排一下修复优先级和测试计划"
+  - "梳理一套从公告评审到 WSUS 灰度发布的月度补丁管理流程"
 ---
 # Building Patch Tuesday Response Process
 

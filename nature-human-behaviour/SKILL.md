@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature human behaviour for this task
   - Help me apply nature human behaviour to my current project
-name_zh: "自然人机 Behaviour"
-description_zh: >-
-  自然人机 Behaviour：面向英文学术期刊的学术投稿与评审技能，围绕自然人机 Behaviour提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·人类行为》期刊匹配"
+description_zh: "人类行为科学稿件是否适合投 Nature Human Behaviour：覆盖心理学、认知神经科学、经济学、社会学、政治学与人类学，强调预注册、注册报告和大样本设计等开放科学实践，并要求结论跨学科可读。"
 examples_zh:
-  - 使用自然人机 Behaviour处理此任务
-  - 帮我将自然人机 Behaviour应用到当前项目中
+  - "我的行为经济学实验没做预注册，投 Nature Human Behaviour 影响大吗？"
+  - "按该刊的开放科学要求评估这篇心理学研究的匹配度"
 ---
 
 # Nature Human Behaviour (nature-human-behaviour)

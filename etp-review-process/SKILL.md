@@ -15,12 +15,11 @@ tags:
 examples:
   - Use etp review process for this task
   - Help me apply etp review process to my current project
-name_zh: "ETP 审稿流程"
-description_zh: >-
-  ETP 审稿流程：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践审稿流程"
+description_zh: "说明 ETP 的评审周期与决策逻辑：编辑初筛拒稿概率、发展性双匿名评审文化、R&R 的投入判断以及收到决定信后如何解读信号，帮助作者校准预期。"
 examples_zh:
-  - 使用ETP 审稿流程处理此任务
-  - 帮我将ETP 审稿流程应用到当前项目中
+  - "ETP 的审稿周期一般多长，R&R 胜算怎么判断？"
+  - "拿到 ETP 的决定信，帮我解读是拒稿、大修还是小修"
 ---
 
 # Review Process (etp-review-process)

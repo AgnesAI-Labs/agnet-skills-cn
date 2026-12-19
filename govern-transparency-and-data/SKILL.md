@@ -15,12 +15,11 @@ tags:
 examples:
   - Use govern transparency and data for this task
   - Help me apply govern transparency and data to my current project
-name_zh: "治理透明度与数据"
-description_zh: >-
-  治理透明度与数据：面向Governance Journal的学术投稿与评审技能，围绕治理透明度与数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 数据透明度"
+description_zh: "为 Governance 稿件准备数据可用性声明与复制材料，说明该刊强制要求声明并鼓励把数据与代码放入可获 DOI 的仓库，但没有 APSR 式的出版前复现核验；只帮助整理声明与材料，不降低要求。"
 examples_zh:
-  - 使用治理透明度与数据处理此任务
-  - 帮我将治理透明度与数据应用到当前项目中
+  - "投 Governance 需要写 Data Availability Statement，我的访谈数据不能公开该怎么措辞？"
+  - "帮我把 Governance 论文的代码和跨国治理指数整理成可复制的仓库材料并写清声明"
 ---
 
 # Transparency & Data (govern-transparency-and-data)

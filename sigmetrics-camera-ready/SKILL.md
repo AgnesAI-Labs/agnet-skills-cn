@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmetrics camera ready for this task
   - Help me apply sigmetrics camera ready to my current project
-name_zh: "Sigmetrics 终稿准备"
-description_zh: >-
-  Sigmetrics 终稿准备：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 最终版准备"
+description_zh: "准备录用 ACM SIGMETRICS 论文的 POMACS 最终版，完成去匿名、acmsmall 模板与 POMACS 期刊元数据（DOI、ORCID、CCS 概念），落实 shepherd 要求的改动而不扩大范围并长期化产物链接。"
 examples_zh:
-  - 使用Sigmetrics 终稿准备处理此任务
-  - 帮我将Sigmetrics 终稿准备应用到当前项目中
+  - "SIGMETRICS 论文录用了，帮我准备 POMACS 最终版和期刊元数据"
+  - "检查 SIGMETRICS camera-ready 的 shepherd 要求和产物链接长期化"
 ---
 
 # SIGMETRICS Camera Ready

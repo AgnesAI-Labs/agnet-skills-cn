@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nature cell biology for this task
   - Help me apply nature cell biology to my current project
-name_zh: "自然细胞生物"
-description_zh: >-
-  自然细胞生物：面向英文学术期刊的学术投稿与评审技能，围绕自然细胞生物提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·细胞生物学》期刊匹配"
+description_zh: "细胞生物学稿件与 Nature Cell Biology 的匹配度如何？该刊看重细胞骨架、细胞器、膜运输、细胞极性、细胞周期或细胞间信号等方向揭示一般性机制，而非只描述单一细胞类型的表型。"
 examples_zh:
-  - 使用自然细胞生物处理此任务
-  - 帮我将自然细胞生物应用到当前项目中
+  - "我的自噬机制研究只做了一个细胞系，够投 Nature Cell Biology 吗？"
+  - "按 Nature Cell Biology 的要求检查稿件的机制深度和概念推进"
 ---
 
 # Nature Cell Biology (nature-cell-biology)

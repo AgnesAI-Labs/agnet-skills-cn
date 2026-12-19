@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobisys review process for this task
   - Help me apply mobisys review process to my current project
-name_zh: "Mobisys 审稿流程"
-description_zh: >-
-  Mobisys 审稿流程：面向MobiSys的学术投稿与评审技能，围绕Mobisys 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiSys 审稿流程"
+description_zh: "讲清 MobiSys 的同行评审：自 2026 年起单盲的 HotCRP 流程、两轮评审与第一轮后的 early reject 截断、第二轮 500 词审稿回复窗口、有条件录用与匿名 shepherd 加一页公开评审、系统与服务领域审稿人池，以及端侧主张的评审标准。"
 examples_zh:
-  - 使用Mobisys 审稿流程处理此任务
-  - 帮我将Mobisys 审稿流程应用到当前项目中
+  - "MobiSys 的审稿是单盲还是双盲？两轮评审分别在什么时间节点？"
+  - "MobiSys 录用后的匿名 shepherd 是什么流程？一页 public review 怎么准备？"
 ---
 
 # MobiSys Review Process

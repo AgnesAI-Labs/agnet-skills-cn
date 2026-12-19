@@ -18,12 +18,11 @@ tags:
 examples:
   - Use ieee international symposium on mixed and augmented reality for this task
   - Help me apply ieee international symposium on mixed and augmented reality to my current project
-name_zh: "IEEE 国际研讨会混合增强现实"
-description_zh: >-
-  IEEE 国际研讨会混合增强现实：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际研讨会混合增强现实提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISMAR 投稿适配"
+description_zh: "判断 AR/MR 论文是否适合投 IEEE 混合与增强现实国际研讨会（ISMAR），涵盖跟踪、感知、交互、显示和沉浸式计算，要求系统证据、用户或感知层面验证以及部署约束分析。"
 examples_zh:
-  - 使用IEEE 国际研讨会混合增强现实处理此任务
-  - 帮我将IEEE 国际研讨会混合增强现实应用到当前项目中
+  - "我的 AR 跟踪算法论文投 ISMAR 合适吗？"
+  - "按 ISMAR 的标准检查我的增强现实显示系统评估"
 ---
 
 # IEEE International Symposium on Mixed and Augmented Reality (ISMAR)

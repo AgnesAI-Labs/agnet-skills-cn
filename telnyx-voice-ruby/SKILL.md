@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx voice ruby for this task
   - Help me apply telnyx voice ruby to my current project
-name_zh: "Telnyx 语音 Ruby"
-description_zh: >-
-  Telnyx 语音 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音呼叫控制（Ruby）"
+description_zh: "Ruby 调用 Telnyx 语音 API 完成呼叫控制，覆盖拨号、来电应答、转接桥接、按键采集和音频流，并接收实时呼叫 Webhook。"
 examples_zh:
-  - 使用Telnyx 语音 Ruby处理此任务
-  - 帮我将Telnyx 语音 Ruby应用到当前项目中
+  - "Ruby 里怎么发起 Telnyx 呼叫"
+  - "用 Ruby SDK 处理来电转接和桥接"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

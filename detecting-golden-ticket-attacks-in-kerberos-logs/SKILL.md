@@ -17,12 +17,11 @@ tags:
 examples:
   - Use detecting golden ticket attacks in kerberos logs for this task
   - Help me apply detecting golden ticket attacks in kerberos logs to my current project
-name_zh: "检测 Golden 工单攻击 Kerberos 日志"
-description_zh: >-
-  检测 Golden 工单攻击 Kerberos 日志：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kerberos 黄金票据检测"
+description_zh: "用 Splunk 和 KQL 查询域控事件日志，通过加密类型不匹配、不可能的票据有效期、不存在账户和伪造 PAC 签名等 Kerberos TGT 异常，发现黄金票据攻击和基于 krbtgt 的持久化（MITRE T1558.001）。"
 examples_zh:
-  - 使用检测 Golden 工单攻击 Kerberos 日志处理此任务
-  - 帮我将检测 Golden 工单攻击 Kerberos 日志应用到当前项目中
+  - "用 Splunk 查域控日志里加密类型异常、票据生命周期离谱的 TGT"
+  - "排查有没有 krbtgt 被用来伪造黄金票据的痕迹"
 ---
 
 # Detecting Golden Ticket Attacks in Kerberos Logs

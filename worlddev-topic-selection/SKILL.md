@@ -15,12 +15,11 @@ tags:
 examples:
   - Use worlddev topic selection for this task
   - Help me apply worlddev topic selection to my current project
-name_zh: "Worlddev 选题定位"
-description_zh: >-
-  Worlddev 选题定位：面向World Development的学术投稿与评审技能，围绕Worlddev 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展选题定位"
+description_zh: "判断一个发展问题是否适合《世界发展》，还是更适合 JDE、WBER、JDS、EDCC 等兄弟刊，检验选题范围、现实发展意义以及跨学科读者是否会关心。"
 examples_zh:
-  - 使用Worlddev 选题定位处理此任务
-  - 帮我将Worlddev 选题定位应用到当前项目中
+  - "这个题目有点小众，帮我判断投 World Development 还是 JDE、WBER 更合适"
+  - "我的单国研究怎么论证它对低收入国家的发展有普遍意义"
 ---
 
 # Topic Selection (worlddev-topic-selection)

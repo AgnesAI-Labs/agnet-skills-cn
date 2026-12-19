@@ -16,11 +16,10 @@ examples:
   - Use icalp related work for this task
   - Help me apply icalp related work to my current project
 name_zh: "ICALP 相关工作"
-description_zh: >-
-  ICALP 相关工作：面向ICALP的学术投稿与评审技能，围绕ICALP 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写 ICALP 理论论文的相关工作与定位：对照理论计算机文献中的最佳已知界，正确引用 STOC/FOCS/SODA/LICS/CCC 及 TCS 期刊上的前作，精确说明改进幅度，并在轻量双盲下用第三人称处理自引。"
 examples_zh:
-  - 使用ICALP 相关工作处理此任务
-  - 帮我将ICALP 相关工作应用到当前项目中
+  - "帮我重写 ICALP 论文的 related work，把我们的界和已知最优界逐项对比清楚"
+  - "审稿人说 related work 没写清和 STOC 最近那篇的差别，帮我精确表述 delta"
 ---
 
 # ICALP Related Work

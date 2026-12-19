@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx webrtc client flutter for this task
   - Help me apply telnyx webrtc client flutter to my current project
-name_zh: "Telnyx WebRTC 客户端 Flutter"
-description_zh: >-
-  Telnyx WebRTC 客户端 Flutter：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC Flutter 客户端"
+description_zh: "基于 telnyx_webrtc Flutter 插件构建跨平台 VoIP 应用（Android、iOS、Web），涉及登录认证、收发呼叫、FCM 与 APNS 推送、通话质量指标和 AI Agent 接入。"
 examples_zh:
-  - 使用Telnyx WebRTC 客户端 Flutter处理此任务
-  - 帮我将Telnyx WebRTC 客户端 Flutter应用到当前项目中
+  - "用 Flutter 和 telnyx_webrtc 插件实现跨平台 VoIP 呼叫"
+  - "Flutter 里怎么配置 APNS 和 FCM 推送并接入 AI Agent"
 ---
 
 # Telnyx WebRTC - Flutter SDK

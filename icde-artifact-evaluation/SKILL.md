@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icde artifact evaluation for this task
   - Help me apply icde artifact evaluation to my current project
-name_zh: "ICDE 制品评估"
-description_zh: >-
-  ICDE 制品评估：面向ICDE的学术投稿与评审技能，围绕ICDE 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDE 产物评估"
+description_zh: "把 ICDE 论文的代码、数据、工作负载生成器和日志整理成补充材料，供审稿人评估其可获得性：ICDE 在评审中会考虑补充材料的可用性，Experiment、Analysis、Benchmark 论文必须提供全部产物，需要让数据系统基准开箱即用并符合单盲要求。"
 examples_zh:
-  - 使用ICDE 制品评估处理此任务
-  - 帮我将ICDE 制品评估应用到当前项目中
+  - "我的 ICDE 基准论文需要提交哪些 artifact 才能满足评审要求？"
+  - "帮我把工作负载生成器和实验日志整理成审稿人能直接运行的补充包"
 ---
 
 # ICDE Artifact Evaluation

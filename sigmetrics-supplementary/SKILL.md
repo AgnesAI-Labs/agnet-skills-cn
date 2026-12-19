@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmetrics supplementary for this task
   - Help me apply sigmetrics supplementary to my current project
-name_zh: "Sigmetrics 补充材料"
-description_zh: >-
-  Sigmetrics 补充材料：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 补充材料"
+description_zh: "划分 ACM SIGMETRICS 论文正文、附录与匿名产物的内容，在20页单栏 acmsmall 预算下把定理陈述、假设和核心验证留在评审页内，完整证明放附录并保持补充材料双盲。"
 examples_zh:
-  - 使用Sigmetrics 补充材料处理此任务
-  - 帮我将Sigmetrics 补充材料应用到当前项目中
+  - "SIGMETRICS 论文的完整证明放正文还是附录？"
+  - "帮我划分20页篇幅，确保定理陈述和核心验证留在评审页内"
 ---
 
 # SIGMETRICS Supplementary

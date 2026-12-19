@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpsp workflow for this task
   - Help me apply jpsp workflow to my current project
-name_zh: "JPSP 工作流程"
-description_zh: >-
-  JPSP 工作流程：面向Journal of Personality and Social Psychology的学术投稿与评审技能，围绕JPSP 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人格与社会心理学杂志项目流程"
+description_zh: "JPSP 投稿的总入口：先根据稿件确定适合的独立编辑栏目 ASC、IRGP 或 PPID，再按选题、理论、设计、分析、写作等阶段路由到对应的 jpsp-* 子技能。只负责分派，不撰写内容。"
 examples_zh:
-  - 使用JPSP 工作流程处理此任务
-  - 帮我将JPSP 工作流程应用到当前项目中
+  - "刚准备写 JPSP 论文，先帮我判断该走哪个栏目和哪个子技能"
+  - "JPSP 稿子改到一半，不确定下一步该用哪个技能"
 ---
 
 # JPSP Workflow Router (jpsp-workflow)

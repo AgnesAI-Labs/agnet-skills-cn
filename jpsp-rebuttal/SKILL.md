@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpsp rebuttal for this task
   - Help me apply jpsp rebuttal to my current project
-name_zh: "JPSP 审稿回复"
-description_zh: >-
-  JPSP 审稿回复：面向Journal of Personality and Social Psychology的学术投稿与评审技能，围绕JPSP 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人格与社会心理学杂志审稿回复"
+description_zh: "回应 JPSP 的返修或小修决定：面对栏目编辑与多位匿名审稿人，判断哪些问题需要新分析、更新内部元分析或补做研究，并写出回复信。只指导应对策略，不代写论文或捏造结果。"
 examples_zh:
-  - 使用JPSP 审稿回复处理此任务
-  - 帮我将JPSP 审稿回复应用到当前项目中
+  - "JPSP 给了 R&R，审稿人要新研究，帮我判断哪些必须补、哪些可以说明"
+  - "帮我起草给 JPSP 栏目编辑和审稿人的逐条回复信"
 ---
 
 # Rebuttal & Response Letter (jpsp-rebuttal)

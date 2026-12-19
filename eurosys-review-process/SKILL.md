@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eurosys review process for this task
   - Help me apply eurosys review process to my current project
-name_zh: "Eurosys 审稿流程"
-description_zh: >-
-  Eurosys 审稿流程：面向EuroSys的学术投稿与评审技能，围绕Eurosys 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 审稿流程"
+description_zh: "理解 EuroSys 的决策机制：每年春秋两轮独立投稿汇入四月会议、HotCRP 双盲评审、accept/revise/reject 三种结果、拒稿后同季不得重投，以及 Shadow PC 等社区机制对评审的影响。"
 examples_zh:
-  - 使用Eurosys 审稿流程处理此任务
-  - 帮我将Eurosys 审稿流程应用到当前项目中
+  - "EuroSys 被拒了以后同一季还能重投吗？"
+  - "EuroSys 的 revise 和重投有什么区别，评审会怎么处理？"
 ---
 
 # EuroSys Review Process

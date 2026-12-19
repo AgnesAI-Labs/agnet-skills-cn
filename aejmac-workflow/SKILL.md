@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aejmac workflow for this task
   - Help me apply aejmac workflow to my current project
-name_zh: "Aejmac 工作流程"
-description_zh: >-
-  Aejmac 工作流程：面向AEJ Macroeconomics的学术投稿与评审技能，围绕Aejmac 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 宏观经济学投稿流程"
+description_zh: "AEJ: Macro 全流程的路由器：按当前阶段（选题、识别、模型、稳健性、图表、写作、投稿、审稿回复、复现包）指出该调用哪个 aejmac-* 子技能，本身不替代专用技能。"
 examples_zh:
-  - 使用Aejmac 工作流程处理此任务
-  - 帮我将Aejmac 工作流程应用到当前项目中
+  - "我的 AEJ Macro 稿子该从哪个技能开始用起？"
+  - "帮我梳理 AEJ Macro 从选题到审稿回复的完整阶段和对应技能"
 ---
 
 # AEJ: Macro Workflow Router (aejmac-workflow)

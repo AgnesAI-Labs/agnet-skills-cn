@@ -14,12 +14,11 @@ tags:
 examples:
   - Use imc experiments for this task
   - Help me apply imc experiments to my current project
-name_zh: "IMC 实验"
-description_zh: >-
-  IMC 实验：面向IMC的学术投稿与评审技能，围绕IMC 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IMC 实验设计"
+description_zh: "设计或审查 ACM IMC 的互联网测量研究：论证观测点代表性、真值依据、面向动态网络的长时窗设计、安全合规的主动测量、覆盖偏差量化与来源固定，让证据强度匹配论文对真实互联网的每个判断。"
 examples_zh:
-  - 使用IMC 实验处理此任务
-  - 帮我将IMC 实验应用到当前项目中
+  - "审稿人质疑我的 IMC 测量只用了两个观测点，帮我检查测量设计能不能支撑结论"
+  - "我打算做跨运营商的可达性测量，按 IMC 规范该怎么设计观测点和伦理方案？"
 ---
 
 # IMC Measurements

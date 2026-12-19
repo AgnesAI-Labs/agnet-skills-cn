@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socc artifact evaluation for this task
   - Help me apply socc artifact evaluation to my current project
-name_zh: "SOCC 制品评估"
-description_zh: >-
-  SOCC 制品评估：面向SoCC的学术投稿与评审技能，围绕SOCC 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SoCC 产物评估"
+description_zh: "为 SoCC 论文准备 ACM 产物评审：覆盖 Artifacts Available、Evaluated Functional/Reusable、Results Reproduced 徽章，说明评审先看什么、如何在测试床复现尾延迟与成本并用 DOI 归档，并先核对当届是否设此环节。"
 examples_zh:
-  - 使用SOCC 制品评估处理此任务
-  - 帮我将SOCC 制品评估应用到当前项目中
+  - "帮我把 SoCC 论文的代码和实验产物打包成 ACM 产物评审材料"
+  - "SoCC 的 artifact 徽章要复现尾延迟和成本数据，帮我列打包清单"
 ---
 
 # SoCC Artifact Evaluation

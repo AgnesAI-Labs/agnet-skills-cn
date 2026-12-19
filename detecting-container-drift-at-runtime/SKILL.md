@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting container drift at runtime for this task
   - Help me apply detecting container drift at runtime to my current project
-name_zh: "检测容器 DRIFT 运行时"
-description_zh: >-
-  检测容器 DRIFT 运行时：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "容器运行时漂移检测"
+description_zh: "用 Falco 和 Microsoft Defender for Containers 监控容器内二进制执行、文件系统变更和配置偏离，发现运行中的容器与原始不可变镜像之间的漂移，适合验证不可变基础设施控制或排查异常装包与写入的二进制。"
 examples_zh:
-  - 使用检测容器 DRIFT 运行时处理此任务
-  - 帮我将检测容器 DRIFT 运行时应用到当前项目中
+  - "检查这个运行中的容器有没有新装的软件包或新写入的可执行文件"
+  - "用 Falco 规则监控容器运行时与镜像不一致的配置漂移"
 ---
 
 # Detecting Container Drift at Runtime

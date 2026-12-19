@@ -15,12 +15,11 @@ tags:
 examples:
   - Use tar theory development for this task
   - Help me apply tar theory development to my current project
-name_zh: "TAR 理论发展"
-description_zh: >-
-  TAR 理论发展：面向THE Accounting Review的学术投稿与评审技能，围绕TAR 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计评论理论构建"
+description_zh: "为《会计评论》（TAR）稿件发展经济机制、解析模型与可检验预测：说清会计效应为何发生，推导模型命题和比较静态，并识别信息不对称、代理成本和实体效应等中介渠道，避免围绕档案结果倒推假设。"
 examples_zh:
-  - 使用TAR 理论发展处理此任务
-  - 帮我将TAR 理论发展应用到当前项目中
+  - "我的预测只写了披露 X 与结果 Y 相关，按 TAR 要求帮我把经济机制和假设推出来"
+  - "这篇 TAR 解析论文的模型还缺均衡和比较静态，帮我补全并写出可检验预测"
 ---
 
 # Mechanism & Model Development (tar-theory-development)

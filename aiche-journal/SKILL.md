@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aiche journal for this task
   - Help me apply aiche journal to my current project
-name_zh: "AICHE 期刊"
-description_zh: >-
-  AICHE 期刊：面向工程与技术期刊的学术投稿与评审技能，围绕AICHE 期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AIChE 期刊匹配"
+description_zh: "评估化学工程稿件是否适合投《AIChE 期刊》（AIChE Journal）：该刊看重可推广的基础化工科学，如传递现象、热力学、反应工程、分离、界面与胶体及过程系统工程，而非单一工艺的案例优化，并提示投稿前复核和退稿雷区。"
 examples_zh:
-  - 使用AICHE 期刊处理此任务
-  - 帮我将AICHE 期刊应用到当前项目中
+  - "我的反应器优化案例研究适合投 AIChE Journal 吗？"
+  - "这个只针对单一工艺的模拟论文为什么会被 AIChE Journal 视为偏应用而退稿？"
 ---
 
 # AIChE Journal (aiche-journal)

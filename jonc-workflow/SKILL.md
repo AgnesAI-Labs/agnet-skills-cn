@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jonc workflow for this task
   - Help me apply jonc workflow to my current project
-name_zh: "JONC 工作流程"
-description_zh: >-
-  JONC 工作流程：面向Journal on Communications的学术投稿与评审技能，围绕JONC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "通信学报项目流程"
+description_zh: "规划一次《通信学报》投稿从选题到见刊的完整时间线与技能调度：给出选题、写作、实验、投稿审计、三审应对、修回、录用定稿各阶段的里程碑、周期和检查点，并指明每一步该用本包哪个具体技能。"
 examples_zh:
-  - 使用JONC 工作流程处理此任务
-  - 帮我将JONC 工作流程应用到当前项目中
+  - "我刚决定投《通信学报》，帮我排一份从选题到见刊八个月的时间线和每步用哪个技能"
+  - "《通信学报》投稿已经修回一次了，帮我重新规划接下来到定稿的流程和卡点"
 ---
 
 # 《通信学报》全流程编排

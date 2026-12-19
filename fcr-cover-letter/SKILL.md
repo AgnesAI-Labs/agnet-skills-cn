@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fcr cover letter for this task
   - Help me apply fcr cover letter to my current project
-name_zh: "FCR 投稿信"
-description_zh: >-
-  FCR 投稿信：面向Field Crops Research的学术投稿与评审技能，围绕FCR 投稿信提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究投稿信"
+description_zh: "写给 Field Crops Research 主编的投稿信：用几句话说明研究是基于大田、多季或多环境、针对大田作物且具有普遍意义，点明新颖贡献与文章类型，并确认原创性与数据可得性。"
 examples_zh:
-  - 使用FCR 投稿信处理此任务
-  - 帮我将FCR 投稿信应用到当前项目中
+  - "帮我给 Field Crops Research 写一封投稿信，突出多环境田间试验"
+  - "FCR 投稿信怎么说明研究符合大田作物的范围要求？"
 ---
 
 # Cover Letter (fcr-cover-letter)

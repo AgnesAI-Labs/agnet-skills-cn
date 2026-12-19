@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigcomm workflow for this task
   - Help me apply sigcomm workflow to my current project
-name_zh: "Sigcomm 工作流程"
-description_zh: >-
-  Sigcomm 工作流程：面向SIGCOMM的学术投稿与评审技能，围绕Sigcomm 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 项目流程"
+description_zh: "围绕 ACM SIGCOMM 每年2月单一截稿规划项目时间线，从选刊、证据锁定、协作评审无回复，到会议/CCR/拒绝决定、shepherd 最终版、TAPS 出版、视频报告与产物评估逐阶段安排。"
 examples_zh:
-  - 使用Sigcomm 工作流程处理此任务
-  - 帮我将Sigcomm 工作流程应用到当前项目中
+  - "帮我围绕 SIGCOMM 2027 年2月截稿倒排项目计划"
+  - "SIGCOMM 从证据锁定到 TAPS 出版和产物评估怎么排期"
 ---
 
 # SIGCOMM Workflow

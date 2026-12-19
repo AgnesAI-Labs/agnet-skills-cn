@@ -17,12 +17,11 @@ tags:
 examples:
   - Use performing mobile app certificate pinning bypass for this task
   - Help me apply performing mobile app certificate pinning bypass to my current project
-name_zh: "执行移动应用证书 Pinning 绕过"
-description_zh: >-
-  执行移动应用证书 Pinning 绕过：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "移动应用证书绑定绕过"
+description_zh: "绕过 Android 和 iOS 应用的 SSL/TLS 证书绑定实现，覆盖 OkHttp、TrustManager、NSURLSession 及第三方绑定库，使用 Frida、Objection 和自定义脚本实现授权评估中的 HTTPS 流量拦截。"
 examples_zh:
-  - 使用执行移动应用证书 Pinning 绕过处理此任务
-  - 帮我将执行移动应用证书 Pinning 绕过应用到当前项目中
+  - "这个 Android App 开了证书绑定，用 Frida 绕过它好让 Burp 抓到包"
+  - "iOS 应用不走代理解码，帮我用 Objection 检查并绕过它的 pinning"
 ---
 # Performing Mobile App Certificate Pinning Bypass
 

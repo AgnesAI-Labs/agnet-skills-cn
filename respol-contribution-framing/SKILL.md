@@ -15,12 +15,11 @@ tags:
 examples:
   - Use respol contribution framing for this task
   - Help me apply respol contribution framing to my current project
-name_zh: "Respol 贡献定位"
-description_zh: >-
-  Respol 贡献定位：面向Research Policy的学术投稿与评审技能，围绕Respol 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究政策贡献凝练"
+description_zh: "帮 Research Policy（RP）稿件把“那又怎样”说清楚：将扎实结果转化为对创新理论或证据的明确推进，并落到政策或管理启示上，避免只陈述显著效应。只凝练贡献主张，机制构建和文字润色分别交给其他 respol 技能。"
 examples_zh:
-  - 使用Respol 贡献定位处理此任务
-  - 帮我将Respol 贡献定位应用到当前项目中
+  - "我的 Research Policy 稿子结果都齐了，但说不清一句话的贡献，帮我提炼"
+  - "审稿人说贡献跟证据不相称，帮我重写贡献主张并加上政策含义"
 ---
 
 # Contribution Framing (respol-contribution-framing)

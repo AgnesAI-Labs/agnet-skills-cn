@@ -14,12 +14,11 @@ tags:
 examples:
   - Use gec writing style for this task
   - Help me apply gec writing style to my current project
-name_zh: "GEC 写作风格"
-description_zh: >-
-  GEC 写作风格：面向Global Environmental Change的学术投稿与评审技能，围绕GEC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球环境变化写作风格"
+description_zh: "打磨 Global Environmental Change 稿件文字，使其在字数与摘要上限内被环境社会科学、治理、经济、地理和自然科学读者读懂，避免术语堆砌并让跨学科读者跟上论证。"
 examples_zh:
-  - 使用GEC 写作风格处理此任务
-  - 帮我将GEC 写作风格应用到当前项目中
+  - "帮我把 GEC 稿件的引言改得不堆术语、让治理和自然科学的审稿人都能读懂"
+  - "这篇 Global Environmental Change 研究论文超了 8000 词，帮我压缩到上限内"
 ---
 
 # Writing Style (gec-writing-style)

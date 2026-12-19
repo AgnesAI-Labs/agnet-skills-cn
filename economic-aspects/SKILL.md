@@ -14,12 +14,11 @@ tags:
 examples:
   - Use economic aspects for this task
   - Help me apply economic aspects to my current project
-name_zh: "经济 Aspects"
-description_zh: >-
-  经济 Aspects：面向中文社会科学期刊的学术投稿与评审技能，围绕经济 Aspects提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济纵横投稿定位"
+description_zh: "为《经济纵横》投稿做的选题定位与匹配判断：覆盖宏观经济、改革开放、产业政策、区域经济与绿色发展等方向，核对免版面费免审稿费政策、摘要关键词体例和约两个月的审稿周期。"
 examples_zh:
-  - 使用经济 Aspects处理此任务
-  - 帮我将经济 Aspects应用到当前项目中
+  - "我这篇写共同富裕与数字经济的论文适合投《经济纵横》吗？"
+  - "按《经济纵横》的摘要和关键词要求检查稿件，并说明它的收费和审稿周期情况"
 ---
 
 # 《经济纵横》投稿（economic-aspects）

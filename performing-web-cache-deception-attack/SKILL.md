@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing web cache deception attack for this task
   - Help me apply performing web cache deception attack to my current project
-name_zh: "执行 Web CACHE 欺骗攻击"
-description_zh: >-
-  执行 Web CACHE 欺骗攻击：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Web 缓存欺骗攻击测试"
+description_zh: "利用 CDN 和反向代理（Cloudflare、Akamai、Varnish、Nginx）与源站之间路径规范化差异，构造请求让缓存层缓存并回传需认证的敏感页面，用于测试缓存键配置错误导致的数据泄露。"
 examples_zh:
-  - 使用执行 Web CACHE 欺骗攻击处理此任务
-  - 帮我将执行 Web CACHE 欺骗攻击应用到当前项目中
+  - "这个站点用了 Cloudflare 缓存，帮我测一下有没有 Web 缓存欺骗导致登录页面被缓存"
+  - "用 Burp 试几种路径后缀变体，看源站和 CDN 对规范化处理是否不一致"
 ---
 
 # Performing Web Cache Deception Attack

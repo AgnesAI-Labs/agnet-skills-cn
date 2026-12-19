@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx verify javascript for this task
   - Help me apply telnyx verify javascript to my current project
-name_zh: "Telnyx 验证 JavaScript"
-description_zh: >-
-  Telnyx 验证 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 号码查询与验证（JavaScript）"
+description_zh: "JavaScript 中接入 Telnyx Verify，查询电话号码归属运营商、类型与主叫姓名，并发起短信或语音 OTP 验证用于注册登录校验。"
 examples_zh:
-  - 使用Telnyx 验证 JavaScript处理此任务
-  - 帮我将Telnyx 验证 JavaScript应用到当前项目中
+  - "用 JavaScript 查这个手机号的运营商和号码类型"
+  - "在 Node.js 里用 Telnyx Verify 发短信验证码并验证"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

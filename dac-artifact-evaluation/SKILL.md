@@ -15,12 +15,11 @@ tags:
 examples:
   - Use dac artifact evaluation for this task
   - Help me apply dac artifact evaluation to my current project
-name_zh: "DAC 制品评估"
-description_zh: >-
-  DAC 制品评估：面向DAC的学术投稿与评审技能，围绕DAC 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "DAC 产物评估"
+description_zh: "打包 DAC Research Manuscript 背后的可信、可复用代码、基准和设计流程。DAC 不设正式的 artifact 评估或徽章机制，因此目标不是拿 ACM 徽章，而是让挑剔的 EDA 审稿人相信你的 QoR 数字，并通过开源 EDA 流程和 DOI 归档的发布让社区能复用与引用。"
 examples_zh:
-  - 使用DAC 制品评估处理此任务
-  - 帮我将DAC 制品评估应用到当前项目中
+  - "DAC 没有 artifact 徽章，我的 OpenROAD 流程和基准脚本该怎么打包才让审稿人信服？"
+  - "帮我把 DAC 论文的评估代码和基准做成 DOI 归档的可复用产物"
 ---
 
 # DAC Artifact Evaluation

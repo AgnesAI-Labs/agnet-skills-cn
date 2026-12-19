@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eacl camera ready for this task
   - Help me apply eacl camera ready to my current project
-name_zh: "EACL 终稿准备"
-description_zh: >-
-  EACL 终稿准备：面向EACL的学术投稿与评审技能，围绕EACL 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EACL 最终版准备"
+description_zh: "EACL 或 Findings of EACL 录用后的 camera-ready 准备：使用额外一页回应审稿意见、去匿名与 AI 使用声明、完成 meta-review 要求的修改、提交 ACL Anthology 元数据与 CC BY 许可，以及注册和公开产物发布。"
 examples_zh:
-  - 使用EACL 终稿准备处理此任务
-  - 帮我将EACL 终稿准备应用到当前项目中
+  - "我的 EACL 论文录用并进入 Findings 了，帮我列出 camera-ready 需要做的去匿名、版权和 Anthology 元数据事项"
+  - "camera-ready 多出来的一页该怎么用，才符合 EACL 对 meta-review 修改的要求？"
 ---
 
 # EACL Camera-Ready

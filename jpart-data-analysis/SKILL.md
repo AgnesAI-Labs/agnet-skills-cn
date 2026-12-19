@@ -16,11 +16,10 @@ examples:
   - Use jpart data analysis for this task
   - Help me apply jpart data analysis to my current project
 name_zh: "JPART 数据分析"
-description_zh: >-
-  JPART 数据分析：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "执行并报告 JPART 稿件的分析以经受专家双盲评审和强制数据代码公开：强调如实呈现不确定性、稳健性，并避开共同方法偏差与选择等公共管理常见陷阱，不捏造结果。"
 examples_zh:
-  - 使用JPART 数据分析处理此任务
-  - 帮我将JPART 数据分析应用到当前项目中
+  - "帮我把 JPART 稿件的稳健性检验和共同方法偏差诊断补全"
+  - "JPART 要求公开数据代码，帮我整理可复现的结果报告"
 ---
 
 # Data Analysis (jpart-data-analysis)

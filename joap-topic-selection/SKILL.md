@@ -15,12 +15,11 @@ tags:
 examples:
   - Use joap topic selection for this task
   - Help me apply joap topic selection to my current project
-name_zh: "JOAP 选题定位"
-description_zh: >-
-  JOAP 选题定位：面向Journal of Applied Psychology的学术投稿与评审技能，围绕JOAP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "应用心理学杂志选题定位"
+description_zh: "测试一个工业与组织心理学或应用心理学项目是否适合投《应用心理学杂志》（JAP）以及该选哪种文章类型；该刊既要对工作与组织现象有真正的理论贡献，也要有扎实的测量与设计，两者缺一不可。"
 examples_zh:
-  - 使用JOAP 选题定位处理此任务
-  - 帮我将JOAP 选题定位应用到当前项目中
+  - "我这个领导力选题对 I-O 理论有新意吗，够不够投 JAP？"
+  - "帮我判断这项研究该按 JAP 的 Feature Article 还是 Research Report 来写"
 ---
 
 # Topic Selection & Fit (joap-topic-selection)

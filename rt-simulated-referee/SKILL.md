@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rt simulated referee for this task
   - Help me apply rt simulated referee to my current project
-name_zh: "RT Simulated 审稿人"
-description_zh: >-
-  RT Simulated 审稿人：面向Research Toolkit的学术投稿与评审技能，围绕RT Simulated 审稿人提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "模拟审稿人预演"
+description_zh: "投稿前按目标期刊或会议的审稿表做同行评审预演：一位校准过的副主编桌筛加 2–3 位独立审稿人，另有核查者剔除不公意见，最后由副主编汇总结论区间和按技能映射的整改清单。"
 examples_zh:
-  - 使用RT Simulated 审稿人处理此任务
-  - 帮我将RT Simulated 审稿人应用到当前项目中
+  - "投稿前帮我按目标期刊的审稿表跑一场模拟审稿"
+  - "帮我模拟两三个审稿人，看看这篇稿子会被从哪里攻击"
 ---
 
 # Simulated Referee Panel (rt-simulated-referee)

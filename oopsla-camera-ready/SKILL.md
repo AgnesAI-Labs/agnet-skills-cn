@@ -15,12 +15,11 @@ tags:
 examples:
   - Use oopsla camera ready for this task
   - Help me apply oopsla camera ready to my current project
-name_zh: "Oopsla 终稿准备"
-description_zh: >-
-  Oopsla 终稿准备：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 最终版准备"
+description_zh: "OOPSLA 录用论文转为 PACMPL 期刊文章的过程：在 25 页修订上限内完成 acmsmall 排版、解除匿名并更新 Data-Availability Statement、完成 ACM 开放获取与版权步骤，赶对应 OOPSLA1（4 月）或 OOPSLA2（10 月）期次，并规划 SPLASH 现场报告。"
 examples_zh:
-  - 使用Oopsla 终稿准备处理此任务
-  - 帮我将Oopsla 终稿准备应用到当前项目中
+  - "OOPSLA 录用了，帮我检查 acmsmall 最终版格式和 PACMPL 期次截止"
+  - "camera-ready 需要解匿、改 Data-Availability Statement，具体有哪些步骤？"
 ---
 
 # OOPSLA Camera-Ready

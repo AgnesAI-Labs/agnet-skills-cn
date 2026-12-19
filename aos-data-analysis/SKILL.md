@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aos data analysis for this task
   - Help me apply aos data analysis to my current project
-name_zh: "AOS 数据分析"
-description_zh: >-
-  AOS 数据分析：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会数据分析"
+description_zh: "分析 AOS 稿件的研究材料：编码与阐释定性田野资料、估计实验和问卷模型，或做承载理论的档案分析，并为每种传统留下可追溯的审计轨迹。"
 examples_zh:
-  - 使用AOS 数据分析处理此任务
-  - 帮我将AOS 数据分析应用到当前项目中
+  - "我把访谈和档案材料编好码了，帮我按 AOS 的定性标准整理成有审计轨迹的发现"
+  - "这篇 AOS 混合方法论文的定性线和定量线对不上，帮我协调报告"
 ---
 
 # Analysis & Evidence Craft (aos-data-analysis)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing second order sql injection for this task
   - Help me apply performing second order sql injection to my current project
-name_zh: "执行 Second ORDER SQL 注入"
-description_zh: >-
-  执行 Second ORDER SQL 注入：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "二次 SQL 注入测试"
+description_zh: "检测并利用二次 SQL 注入漏洞，即恶意输入先被存入数据库，随后在另一个应用操作中未经安全处理进入 SQL 查询并被执行。"
 examples_zh:
-  - 使用执行 Second ORDER SQL 注入处理此任务
-  - 帮我将执行 Second ORDER SQL 注入应用到当前项目中
+  - "注册时输入被转义了，但后台导出功能拼接了这条记录，怀疑有二次注入，帮我验证"
+  - "测试这个评论展示和管理后台处理流程有没有二次 SQL 注入"
 ---
 
 # Performing Second-Order SQL Injection

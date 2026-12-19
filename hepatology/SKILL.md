@@ -13,12 +13,11 @@ tags:
 examples:
   - Use hepatology for this task
   - Help me apply hepatology to my current project
-name_zh: "Hepatology 技能"
-description_zh: >-
-  Hepatology 技能：面向临床医学期刊的学术投稿与评审技能，围绕Hepatology 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "肝病学期刊匹配"
+description_zh: "评估肝脏生物学或肝病研究是否适合 AASLD 旗舰刊 Hepatology，覆盖病毒性肝炎、脂肪性肝病、肝硬化、肝癌与肝移植等方向，梳理基础/转化与临床证据标准、报告指南与注册要求、AASLD 写作体例及初审拒稿风险；不提供临床建议。"
 examples_zh:
-  - 使用Hepatology 技能处理此任务
-  - 帮我将Hepatology 技能应用到当前项目中
+  - "我这篇肝细胞癌机制的动物实验研究适不适合投 Hepatology？"
+  - "Hepatology 对临床研究有注册和报告指南要求，帮我核对稿件还缺哪些材料？"
 ---
 
 # Hepatology (hepatology)

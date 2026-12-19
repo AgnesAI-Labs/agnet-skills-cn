@@ -14,12 +14,11 @@ tags:
 examples:
   - Use webconf experiments for this task
   - Help me apply webconf experiments to my current project
-name_zh: "Webconf 实验"
-description_zh: >-
-  Webconf 实验：面向THE WEB Conference的学术投稿与评审技能，围绕Webconf 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WWW 会议实验设计"
+description_zh: "设计或审查 WWW 论文的实证部分：按论断规模匹配证据、选择有来源与时效性的数据集、阻断时序和流行度泄漏、从同圈子挑诚实基线，并判断何时需要线上平台或用户研究证据。"
 examples_zh:
-  - 使用Webconf 实验处理此任务
-  - 帮我将Webconf 实验应用到当前项目中
+  - "帮我按 WWW 的标准审查实验部分，看证据规模能不能撑住 web-scale 效率的结论"
+  - "论文只用了一个平台的数据却声称普适，我需要补哪些实验或如何限定范围"
 ---
 
 # Web Conference Experiments

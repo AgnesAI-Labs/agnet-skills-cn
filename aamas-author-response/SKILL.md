@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aamas author response for this task
   - Help me apply aamas author response to my current project
-name_zh: "AAMAS 作者回复"
-description_zh: >-
-  AAMAS 作者回复：面向AAMAS的学术投稿与评审技能，围绕AAMAS 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAMAS 审稿回复"
+description_zh: "为 AAMAS 初评撰写审稿回复：在双盲、不新增结果、不交修订稿的规范下，同时回应博弈论、MARL 和系统方向审稿人的质疑，并在短时间内给领域主席一个清晰的接收理由。"
 examples_zh:
-  - 使用AAMAS 作者回复处理此任务
-  - 帮我将AAMAS 作者回复应用到当前项目中
+  - "AAMAS 初评出来了，帮我起草一份不引入新结果的 rebuttal"
+  - "审稿人说我的方法其实只是单智能体方法，AAMAS 回复该怎么举证？"
 ---
 
 # AAMAS Author Response

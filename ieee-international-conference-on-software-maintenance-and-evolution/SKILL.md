@@ -18,12 +18,11 @@ tags:
 examples:
   - Use ieee international conference on software maintenance and evolution for this task
   - Help me apply ieee international conference on software maintenance and evolution to my current project
-name_zh: "IEEE 国际会议软件维护与演进"
-description_zh: >-
-  IEEE 国际会议软件维护与演进：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际会议软件维护与演进提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSME 投稿匹配"
+description_zh: "判断软件维护、演化、程序理解、重构、技术债或实证软件工程论文是否适合投 IEEE ICSME，帮助梳理贡献定位、真实仓库证据、投稿周期与审稿回复策略，并规避选题不合范围导致的直接拒稿。"
 examples_zh:
-  - 使用IEEE 国际会议软件维护与演进处理此任务
-  - 帮我将IEEE 国际会议软件维护与演进应用到当前项目中
+  - "帮我评估这篇技术债论文和 ICSME 的匹配度"
+  - "按 ICSME 的会议要求检查我的仓库挖掘论文是否够格"
 ---
 
 # IEEE International Conference on Software Maintenance and Evolution (ICSME)

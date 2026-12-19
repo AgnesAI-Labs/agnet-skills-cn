@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eurosys reproducibility for this task
   - Help me apply eurosys reproducibility to my current project
-name_zh: "Eurosys 可复现性"
-description_zh: >-
-  Eurosys 可复现性：面向EuroSys的学术投稿与评审技能，围绕Eurosys 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 可复现性"
+description_zh: "强化 EuroSys 论文的可复现性叙事：为每个数字记录硬件与软件来源、用重复运行与离散度报告控制性能波动、给工作负载和 trace 做版本管理，并写出经得起双盲评审与 sysartifacts 评估的可用性声明。"
 examples_zh:
-  - 使用Eurosys 可复现性处理此任务
-  - 帮我将Eurosys 可复现性应用到当前项目中
+  - "EuroSys 实验数据每次跑波动很大，该怎么报告方差和重复次数？"
+  - "帮我整理论文的 artifacts availability 声明，能通过 sysartifacts 那种"
 ---
 
 # EuroSys Reproducibility

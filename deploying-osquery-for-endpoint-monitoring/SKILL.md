@@ -14,12 +14,11 @@ tags:
 examples:
   - Use deploying osquery for endpoint monitoring for this task
   - Help me apply deploying osquery for endpoint monitoring to my current project
-name_zh: "部署 Osquery 端点监控"
-description_zh: >-
-  部署 Osquery 端点监控：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "osquery 终端监控部署"
+description_zh: "部署并配置 osquery 采集端，用 SQL 查询实时检查运行进程、监听端口、已装软件和系统配置，并通过 FleetDM 等实现终端可见性、跨端点威胁狩猎和合规监控。"
 examples_zh:
-  - 使用部署 Osquery 端点监控处理此任务
-  - 帮我将部署 Osquery 端点监控应用到当前项目中
+  - "帮我在 Linux、macOS 和 Windows 终端批量部署 osquery 并接入 FleetDM"
+  - "写几条 osquery SQL 查询，排查全公司端口暴露情况和未授权软件"
 ---
 # Deploying Osquery for Endpoint Monitoring
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use chi topic selection for this task
   - Help me apply chi topic selection to my current project
-name_zh: "CHI 选题定位"
-description_zh: >-
-  CHI 选题定位：面向CHI的学术投稿与评审技能，围绕CHI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 选题定位"
+description_zh: "判断项目是否该投 ACM CHI、属于哪类贡献、应选哪些审稿人匹配 descriptor 以路由到合适专家，或者是否更适合改投 UIST、CSCW、DIS、IUI、ASSETS、IMWUT 或 TOCHI。"
 examples_zh:
-  - 使用CHI 选题定位处理此任务
-  - 帮我将CHI 选题定位应用到当前项目中
+  - "这个交互设计项目投 ACM CHI 还是 UIST、DIS 更合适？"
+  - "帮我判断这篇稿子属于 CHI 的哪种贡献类型，并选好审稿人 descriptor"
 ---
 
 # CHI Topic Selection

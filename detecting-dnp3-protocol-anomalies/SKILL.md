@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting dnp3 protocol anomalies for this task
   - Help me apply detecting dnp3 protocol anomalies to my current project
-name_zh: "检测 Dnp3 协议异常"
-description_zh: >-
-  检测 Dnp3 协议异常：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DNP3 工控协议异常检测"
+description_zh: "面向 SCADA/ICS 中的 DNP3 通信，利用深度包检测和机器学习监控未授权控制命令、固件升级尝试、协议违规和流量基线偏离，适用于电力等 OT 网络防护和基于异常的工控入侵检测。"
 examples_zh:
-  - 使用检测 Dnp3 协议异常处理此任务
-  - 帮我将检测 Dnp3 协议异常应用到当前项目中
+  - "分析这段 DNP3 流量里有没有未授权的控制命令或固件升级尝试"
+  - "为变电站 DNP3 主站和从站通信建立基线并检测异常"
 ---
 
 # Detecting DNP3 Protocol Anomalies

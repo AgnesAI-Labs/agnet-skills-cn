@@ -14,12 +14,11 @@ tags:
 examples:
   - Use journal of finance for this task
   - Help me apply journal of finance to my current project
-name_zh: "期刊金融"
-description_zh: >-
-  期刊金融：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊金融提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JF 金融学期刊匹配"
+description_zh: "评估金融学稿件是否够格投美国金融学会会刊 Journal of Finance（JF），覆盖资产定价、公司金融、银行与家庭金融，强调研究需对整个金融学界有广泛意义，并梳理该刊的框定策略与投稿前检查。"
 examples_zh:
-  - 使用期刊金融处理此任务
-  - 帮我将期刊金融应用到当前项目中
+  - "这篇公司金融论文够不够投 Journal of Finance 的分量？"
+  - "投 JF 前帮我判断贡献是否对整个金融学界有意义"
 ---
 
 # Journal of Finance (journal-of-finance)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use evaluating threat intelligence platforms for this task
   - Help me apply evaluating threat intelligence platforms to my current project
-name_zh: "评估威胁情报 Platforms"
-description_zh: >-
-  评估威胁情报 Platforms：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "威胁情报平台选型评估"
+description_zh: "根据组织的信源集成能力、STIX/TAXII 支持、工作流自动化、分析师界面和总拥有成本需求，评估和选择 ThreatConnect、MISP、OpenCTI、Anomali、EclecticIQ 等威胁情报平台（TIP），适用于采购、迁移或成熟度评估。"
 examples_zh:
-  - 使用评估威胁情报 Platforms处理此任务
-  - 帮我将评估威胁情报 Platforms应用到当前项目中
+  - "我们要采购 TIP，帮我对比 MISP、OpenCTI 和 ThreatConnect 的 STIX/TAXII 支持和成本"
+  - "评估当前用的 TIP 是否满足我们项目的威胁情报成熟度要求"
 ---
 # Evaluating Threat Intelligence Platforms
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ajs literature positioning for this task
   - Help me apply ajs literature positioning to my current project
-name_zh: "AJS 文献定位"
-description_zh: >-
-  AJS 文献定位：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志文献定位"
+description_zh: "帮助把 AJS 稿件放进当下社会学的理论对话中，应对编辑和匿名审稿人依据实质领域与方法分配审稿的机制，理清论文在活跃理论争论中的位置和贡献。"
 examples_zh:
-  - 使用AJS 文献定位处理此任务
-  - 帮我将AJS 文献定位应用到当前项目中
+  - "我的文献综述像流水账，帮我按 AJS 的偏好重构成参与社会学理论争论的定位"
+  - "帮我找出这篇论文属于哪场社会学对话，并说明它相对哪些学者推进了一步"
 ---
 
 # Literature Positioning (ajs-literature-positioning)

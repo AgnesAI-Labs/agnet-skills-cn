@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jppm literature positioning for this task
   - Help me apply jppm literature positioning to my current project
-name_zh: "JPPM 文献定位"
-description_zh: >-
-  JPPM 文献定位：面向Journal of Public Policy and Marketing的学术投稿与评审技能，围绕JPPM 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共政策与营销杂志文献定位"
+description_zh: "把 JPP&M 稿件同时放进营销与公共政策经典文献和监管实践记录两条脉络，并说清为什么适合 JPP&M 而不是 JCP、JM 或政策类期刊。负责文献定位与差距陈述，不负责构建理论框架或设计研究。"
 examples_zh:
-  - 使用JPPM 文献定位处理此任务
-  - 帮我将JPPM 文献定位应用到当前项目中
+  - "我的 JPP&M 稿子只引了消费者行为文献，帮我补上营销与公共政策这条线的定位"
+  - "审稿人问这篇文章和 JCP、JM 上的已有工作有什么区别，帮我写清楚"
 ---
 
 # Literature Positioning (jppm-literature-positioning)

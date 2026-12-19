@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account management go for this task
   - Help me apply telnyx account management go to my current project
-name_zh: "Telnyx 账户管理 Go"
-description_zh: >-
-  Telnyx 账户管理 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 子账户管理（Go）"
+description_zh: "在 Go 项目中用 Telnyx Go SDK 管理经销商与企业子账户，涵盖创建子账户、查看状态和调整子账户配置。"
 examples_zh:
-  - 使用Telnyx 账户管理 Go处理此任务
-  - 帮我将Telnyx 账户管理 Go应用到当前项目中
+  - "用 Go SDK 创建 Telnyx 子账户并打印它的 ID"
+  - "用 Go 查一下经销商子账户的状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

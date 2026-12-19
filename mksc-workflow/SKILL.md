@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mksc workflow for this task
   - Help me apply mksc workflow to my current project
-name_zh: "MKSC 工作流程"
-description_zh: >-
-  MKSC 工作流程：面向Marketing Science的学术投稿与评审技能，围绕MKSC 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销科学项目流程"
+description_zh: "Marketing Science 投稿的流程路由：从以模型为导向的选题定位，到建模、方法、估计、写作、投稿和 R&R 回复，告诉你当前阶段该调用哪个 mksc-* 子技能，默认目标为 INFORMS 旗下的 Marketing Science。"
 examples_zh:
-  - 使用MKSC 工作流程处理此任务
-  - 帮我将MKSC 工作流程应用到当前项目中
+  - "刚开始写 Marketing Science 的稿子，不知道该从选题还是建模入手"
+  - "我的模型估计跑完了，接下来该用哪个 mksc 技能来写贡献和正文？"
 ---
 
 # Marketing Science Workflow (mksc-workflow)

@@ -16,11 +16,10 @@ examples:
   - Use icsme topic selection for this task
   - Help me apply icsme topic selection to my current project
 name_zh: "ICSME 选题定位"
-description_zh: >-
-  ICSME 选题定位：面向ICSME的学术投稿与评审技能，围绕ICSME 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断软件工程论文是否适合投 IEEE ICSME（软件维护、演化、程序理解、技术债、重构、仓库挖掘），还是改投 ICSE、FSE、ASE、MSR、SANER 或 SE 期刊，以及何时考虑 Journal-First、Registered Reports 等轨道。"
 examples_zh:
-  - 使用ICSME 选题定位处理此任务
-  - 帮我将ICSME 选题定位应用到当前项目中
+  - "我的重构研究更适合 ICSME 还是 MSR 或 SANER？"
+  - "ICSME 的 Journal-First 和 RENE 轨道分别适合什么样的论文？"
 ---
 
 # ICSME Topic Selection

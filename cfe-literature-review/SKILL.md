@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cfe literature review for this task
   - Help me apply cfe literature review to my current project
-name_zh: "CFE 文献综述"
-description_zh: >-
-  CFE 文献综述：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究文献综述"
+description_zh: "起草或修改《财经研究》文献综述：采用理论—实证—本文位置的三层结构，平衡中英文文献配比，把罗列式改成对话式，补上经典理论文献，并与本刊近三年同主题文章对话，最后衔接到边际贡献段。"
 examples_zh:
-  - 使用CFE 文献综述处理此任务
-  - 帮我将CFE 文献综述应用到当前项目中
+  - "帮我按理论—实证—本文位置三层结构重写《财经研究》的文献综述"
+  - "综述全是英文文献且没和本刊近三年文章对话，该怎么补？"
 ---
 
 # 财经研究文献综述（cfe-literature-review）

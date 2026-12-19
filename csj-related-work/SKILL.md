@@ -15,12 +15,11 @@ tags:
 examples:
   - Use csj related work for this task
   - Help me apply csj related work to my current project
-name_zh: "CSJ 相关工作"
-description_zh: >-
-  CSJ 相关工作：面向Computer Science Journal的学术投稿与评审技能，围绕CSJ 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机科学相关工作与综述"
+description_zh: "覆盖《计算机科学》研究长文的相关工作与该刊鼓励的综述投稿：长文部分按 delta 优先、按技术路线分组并收束到本文创新点；综述稿则讲范围与检索方法、分类框架、批判性比较和趋势展望，并规范 GB/T 7714—2015 中外文献著录。"
 examples_zh:
-  - 使用CSJ 相关工作处理此任务
-  - 帮我将CSJ 相关工作应用到当前项目中
+  - "帮我把《计算机科学》稿件的相关工作改成按技术路线分组、落到研究缺口的写法"
+  - "我要投《计算机科学》的综述栏目，怎么搭分类框架和检索纳入标准？"
 ---
 
 # 《计算机科学》相关工作与文献综述

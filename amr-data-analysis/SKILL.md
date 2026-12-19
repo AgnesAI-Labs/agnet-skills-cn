@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amr data analysis for this task
   - Help me apply amr data analysis to my current project
-name_zh: "AMR 数据分析"
-description_zh: >-
-  AMR 数据分析：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论论证逻辑检验"
+description_zh: "压力测试 AMR 理论的逻辑：检查逻辑一致性、做思想实验与反事实、处理替代解释和反例、验证每个命题是否真由论证推出；属于论证发展而非数据分析，因为 AMR 不发表实证数据。"
 examples_zh:
-  - 使用AMR 数据分析处理此任务
-  - 帮我将AMR 数据分析应用到当前项目中
+  - "帮我针对这篇 AMR 理论稿做反事实和反例检验，看命题能不能站住"
+  - "审稿人质疑我的命题推导跳跃，帮我逐条检查论证的逻辑链条"
 ---
 
 # Argument Development & Logic Check (amr-data-analysis)

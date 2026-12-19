@@ -14,12 +14,11 @@ tags:
 examples:
   - Use commres submission for this task
   - Help me apply commres submission to my current project
-name_zh: "Commres 投稿"
-description_zh: >-
-  Commres 投稿：面向Communication Research的学术投稿与评审技能，围绕Commres 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播研究投稿检查"
+description_zh: "Communication Research 经 SAGE Track（ScholarOne）的投稿前检查：双匿名准备（正文和补充材料都要匿名）、45 页限制、APA 报告、数据可用性声明、ORCID 和各类声明。"
 examples_zh:
-  - 使用Commres 投稿处理此任务
-  - 帮我将Commres 投稿应用到当前项目中
+  - "明天要投 Communication Research，帮我检查 SAGE Track 需要上传的匿名文件和声明"
+  - "帮我做投稿前预检：45 页限制、双匿名和 ORCID 是否都补齐"
 ---
 
 # Submission Preflight (commres-submission)

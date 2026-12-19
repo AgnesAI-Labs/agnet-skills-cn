@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jos workflow for this task
   - Help me apply jos workflow to my current project
-name_zh: "JOS 工作流程"
-description_zh: >-
-  JOS 工作流程：面向Journal of Software的学术投稿与评审技能，围绕JOS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报项目流程"
+description_zh: "统筹一次《软件学报》投稿从选题到见刊的完整生命周期：串联选题定位、中文写作与实验、在线投稿、初审到主编终审的多轮修回、录用定稿清样等阶段，说明每步该调用哪个技能、如何倒排计划并避开专刊截稿和超期陷阱。"
 examples_zh:
-  - 使用JOS 工作流程处理此任务
-  - 帮我将JOS 工作流程应用到当前项目中
+  - "准备投《软件学报》，帮我排一份从选题到见刊的时间线和每步该用的技能"
+  - "《软件学报》修回拖了两个月，帮我重新倒排计划避免错过录用后的定稿节点"
 ---
 
 # 《软件学报》全流程 (Journal of Software Workflow)

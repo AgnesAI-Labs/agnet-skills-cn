@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jie contribution framing for this task
   - Help me apply jie contribution framing to my current project
-name_zh: "JIE 贡献定位"
-description_zh: >-
-  JIE 贡献定位：面向Journal of International Economics的学术投稿与评审技能，围绕JIE 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际经济学杂志贡献凝练"
+description_zh: "围绕 JIE 的原创性门槛——研究动机或建模结构必须新颖——凝练国际经济学稿件贡献，说清对国际贸易或国际宏观金融新增了什么，帮助说服编辑和审稿人。"
 examples_zh:
-  - 使用JIE 贡献定位处理此任务
-  - 帮我将JIE 贡献定位应用到当前项目中
+  - "审稿人可能会说我的关税数据研究只是增量，帮我按 JIE 标准写清贡献"
+  - "用 JIE 的原创性口径重写引言最后一段，突出建模结构新在哪里"
 ---
 
 # Contribution Framing (jie-contribution-framing)

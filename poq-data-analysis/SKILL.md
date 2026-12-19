@@ -15,12 +15,11 @@ tags:
 examples:
   - Use poq data analysis for this task
   - Help me apply poq data analysis to my current project
-name_zh: "POQ 数据分析"
-description_zh: >-
-  POQ 数据分析：面向Public Opinion Quarterly的学术投稿与评审技能，围绕POQ 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共舆论季刊数据分析"
+description_zh: "《公共舆论季刊》（POQ）稿件的分析执行与报告：采用尊重抽样权重、分层和聚类的基于设计推断，诚实报告不确定性、稳健性与可复现性，并保证代码能精确复现每张表和图。"
 examples_zh:
-  - 使用POQ 数据分析处理此任务
-  - 帮我将POQ 数据分析应用到当前项目中
+  - "帮我按 POQ 要求检查回归的标准误有没有考虑抽样权重和聚类"
+  - "POQ 要求代码精确复现所有图表，帮我整理分析代码和结果对照"
 ---
 
 # Data Analysis (poq-data-analysis)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jibs writing style for this task
   - Help me apply jibs writing style to my current project
-name_zh: "JIBS 写作风格"
-description_zh: >-
-  JIBS 写作风格：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际商务研究杂志写作规范"
+description_zh: "打磨 JIBS 稿件行文：以现象开篇的叙事、明确的国际商务贡献陈述、严谨的跨文化术语，以及含摘要和参考文献的字数预算与 JIBS 体例要求。"
 examples_zh:
-  - 使用JIBS 写作风格处理此任务
-  - 帮我将JIBS 写作风格应用到当前项目中
+  - "按 JIBS 体例润色我的引言，让国际商务现象和贡献在第一页就清楚"
+  - "稿子超过 JIBS 含参考文献的字数上限了，帮我压缩并统一跨文化术语"
 ---
 
 # Writing in JIBS House Style (jibs-writing-style)

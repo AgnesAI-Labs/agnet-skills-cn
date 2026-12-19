@@ -15,12 +15,11 @@ tags:
 examples:
   - Use govern tables figures for this task
   - Help me apply govern tables figures to my current project
-name_zh: "治理表格与图表"
-description_zh: >-
-  治理表格与图表：面向Governance Journal的学术投稿与评审技能，围绕治理表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Governance 图表制作"
+description_zh: "为 Governance 稿件设计跨国比较与制度论证所需的表格和图表，包括跨国表格、回归表、系数与事件研究图及地图，确保图表自明、可访问、灰度打印仍清晰可读；不负责跑分析。"
 examples_zh:
-  - 使用治理表格与图表处理此任务
-  - 帮我将治理表格与图表应用到当前项目中
+  - "我这篇 Governance 论文的回归结果有 12 个模型，表格怎么排版才能让比较制度的主线一目了然？"
+  - "帮我设计一张能同时展示多国政策改革时间线的事件研究图，符合 Governance 的图表规范"
 ---
 
 # Tables & Figures (govern-tables-figures)

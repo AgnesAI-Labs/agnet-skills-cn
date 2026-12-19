@@ -16,12 +16,11 @@ tags:
 examples:
   - Use io transparency and data policy for this task
   - Help me apply io transparency and data policy to my current project
-name_zh: "IO 透明度与数据政策"
-description_zh: >-
-  IO 透明度与数据政策：面向International Organization的学术投稿与评审技能，围绕IO 透明度与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织透明与数据政策"
+description_zh: "《国际组织》（International Organization）在条件录用后要求作者提交数据与代码，编辑部会重跑定量结果并核验形式模型证明，全部确认后才给最终录用；本技能帮助从分析阶段就按 IO Dataverse、DOI 与数据可用性声明的要求打包材料，并处理无法完全共享数据的合规路径。"
 examples_zh:
-  - 使用IO 透明度与数据政策处理此任务
-  - 帮我将IO 透明度与数据政策应用到当前项目中
+  - "我的 IO 稿件拿到条件录用了，编辑部要数据代码，帮我按 IO Dataverse 要求整理复现包"
+  - "论文里用了形式模型，IO 编辑部会核验证明，帮我准备需要提交的证明和材料清单"
 ---
 
 # Transparency & Data Policy (io-transparency-and-data-policy)

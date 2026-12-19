@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx stt python for this task
   - Help me apply telnyx stt python to my current project
-name_zh: "Telnyx STT Python 接口"
-description_zh: >-
-  Telnyx STT Python 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音转文字（Python）"
+description_zh: "调用 OpenAI 兼容的 Telnyx 语音转文字接口，把音频转录为文本，支持多模型、多语言和关键词加权，也能查询可用的转写服务商与业务类型。"
 examples_zh:
-  - 使用Telnyx STT Python 接口处理此任务
-  - 帮我将Telnyx STT Python 接口应用到当前项目中
+  - "用 Python 调 Telnyx 语音转文字接口转写这段音频的 URL"
+  - "查一下 Telnyx 现在支持哪些语音转文字模型和服务商"
 ---
 
 # Telnyx Speech-to-Text - Python

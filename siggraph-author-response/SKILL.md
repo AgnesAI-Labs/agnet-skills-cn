@@ -15,12 +15,11 @@ tags:
 examples:
   - Use siggraph author response for this task
   - Help me apply siggraph author response to my current project
-name_zh: "Siggraph 作者回复"
-description_zh: >-
-  Siggraph 作者回复：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 审稿回复"
+description_zh: "撰写 SIGGRAPH / SIGGRAPH Asia 技术论文回复，在审稿回复窗口提交单篇1000词纯文本作者答复以纠正事实错误并回答具体提问，同时规划有条件录用论文的二阶段修改清单。"
 examples_zh:
-  - 使用Siggraph 作者回复处理此任务
-  - 帮我将Siggraph 作者回复应用到当前项目中
+  - "SIGGRAPH 回复窗口到了，帮我写1000词纯文本 rebuttal"
+  - "有条件录用的 SIGGRAPH 论文，帮我列二阶段修改清单"
 ---
 
 # SIGGRAPH Author Response

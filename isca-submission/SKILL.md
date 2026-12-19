@@ -14,12 +14,11 @@ tags:
 examples:
   - Use isca submission for this task
   - Help me apply isca submission to my current project
-name_zh: "ISCA 投稿"
-description_zh: >-
-  ISCA 投稿：面向ISCA的学术投稿与评审技能，围绕ISCA 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISCA 投稿检查"
+description_zh: "在截止前对 ISCA 投稿做最终核查：相隔一周的摘要与全文两步提交、11 页正文加不限页数参考文献的篇幅规则、模板检查、含 PDF 元数据和匿名产物链接在内的双盲清理，以及 AoE 前填完 HotCRP 表单。"
 examples_zh:
-  - 使用ISCA 投稿处理此任务
-  - 帮我将ISCA 投稿应用到当前项目中
+  - "ISCA 摘要明天截止，帮我把 HotCRP 需要填的信息和全文格式检查一遍"
+  - "帮我扫一下 ISCA 投稿 PDF，看是否还有作者名、致谢或元数据泄露"
 ---
 
 # ISCA Submission

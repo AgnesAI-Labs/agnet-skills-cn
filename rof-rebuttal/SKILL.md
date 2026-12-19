@@ -14,12 +14,11 @@ tags:
 examples:
   - Use rof rebuttal for this task
   - Help me apply rof rebuttal to my current project
-name_zh: "ROF 审稿回复"
-description_zh: >-
-  ROF 审稿回复：面向Review of Finance的学术投稿与评审技能，围绕ROF 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoF 金融评论审稿回复"
+description_zh: "在《金融评论》（RoF）修回后起草逐条回复和修订计划：针对该刊争取两轮内终审的取向，第一轮就要把主要问题一次说透，并应对代码数据条件和 60 页上限约束。"
 examples_zh:
-  - 使用ROF 审稿回复处理此任务
-  - 帮我将ROF 审稿回复应用到当前项目中
+  - "RoF 给了 R&R，帮我起草第一轮回复信，争取第二轮就接受"
+  - "第二轮审稿人又提了新问题，RoF 这种情况我该怎么回应？"
 ---
 
 # Review of Finance Rebuttal

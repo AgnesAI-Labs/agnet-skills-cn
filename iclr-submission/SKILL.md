@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iclr submission for this task
   - Help me apply iclr submission to my current project
-name_zh: "ICLR 投稿"
-description_zh: >-
-  ICLR 投稿：面向ICLR的学术投稿与评审技能，围绕ICLR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICLR 投稿检查"
+description_zh: "ICLR 主会投稿的 OpenReview 就绪审查：双盲匿名、页数限制、互惠审稿义务、大模型使用披露、一稿多投政策、补充材料与直接拒稿风险。"
 examples_zh:
-  - 使用ICLR 投稿处理此任务
-  - 帮我将ICLR 投稿应用到当前项目中
+  - "帮我检查 ICLR 投稿的 OpenReview 表单、匿名和互惠审稿是否都准备好了"
+  - "ICLR 要求披露大模型使用，我的论文里哪些地方需要写这个声明？"
 ---
 
 # ICLR Submission

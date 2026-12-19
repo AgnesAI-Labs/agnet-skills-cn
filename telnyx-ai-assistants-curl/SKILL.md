@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai assistants curl for this task
   - Help me apply telnyx ai assistants curl to my current project
-name_zh: "Telnyx AI 助手 cURL"
-description_zh: >-
-  Telnyx AI 助手 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 语音助手配置（cURL）"
+description_zh: "用 curl 调用 Telnyx REST API 管理 AI 语音助手：创建和更新助手，配置自定义指令、模型、知识库以及工具集成。"
 examples_zh:
-  - 使用Telnyx AI 助手 cURL处理此任务
-  - 帮我将Telnyx AI 助手 cURL应用到当前项目中
+  - "用 curl 创建一个 Telnyx AI 语音助手并设置系统指令"
+  - "用 curl 给现有 AI 助手挂一个新的知识库"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

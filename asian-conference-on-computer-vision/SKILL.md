@@ -16,12 +16,11 @@ tags:
 examples:
   - Use asian conference on computer vision for this task
   - Help me apply asian conference on computer vision to my current project
-name_zh: "ASIAN 会议计算机视觉"
-description_zh: >-
-  ASIAN 会议计算机视觉：面向计算机科学会议的学术投稿与评审技能，围绕ASIAN 会议计算机视觉提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACCV 亚洲计算机视觉会议匹配"
+description_zh: "判断计算机视觉方法与应用研究是否适合投亚洲计算机视觉会议（ACCV）这一具有亚太社区影响力的国际会议，覆盖选会定位、贡献框架、证据门槛、投稿周期核对、审稿回复策略与初审拒稿风险。"
 examples_zh:
-  - 使用ASIAN 会议计算机视觉处理此任务
-  - 帮我将ASIAN 会议计算机视觉应用到当前项目中
+  - "我的视觉算法论文投 ACCV 还是 CVPR/ICCV 更合适？"
+  - "帮我看这篇计算机视觉稿子是否达到 ACCV 的证据和实验标准"
 ---
 
 # Asian Conference on Computer Vision (ACCV)

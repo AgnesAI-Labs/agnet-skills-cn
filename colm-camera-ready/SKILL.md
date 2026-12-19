@@ -15,12 +15,11 @@ tags:
 examples:
   - Use colm camera ready for this task
   - Help me apply colm camera ready to my current project
-name_zh: "COLM 终稿准备"
-description_zh: >-
-  COLM 终稿准备：面向COLM的学术投稿与评审技能，围绕COLM 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLM 最终版准备"
+description_zh: "指导 COLM 录用论文的最终版：在约一个月窗口内完成去匿名、利用额外一页正文和致谢页、把审稿回复承诺写进正文、在 OpenReview 公开、同步发布制品，并规划旧金山会议行程。"
 examples_zh:
-  - 使用COLM 终稿准备处理此任务
-  - 帮我将COLM 终稿准备应用到当前项目中
+  - "COLM 论文录用了，帮我列一份从去匿名到 OpenReview 上传的 camera-ready 清单"
+  - "帮我检查 camera-ready 是否兑现了 rebuttal 里承诺的修改和公开制品"
 ---
 
 # COLM Camera-Ready

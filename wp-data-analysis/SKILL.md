@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wp data analysis for this task
   - Help me apply wp data analysis to my current project
-name_zh: "WP 数据分析"
-description_zh: >-
-  WP 数据分析：面向World Politics的学术投稿与评审技能，围绕WP 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治数据分析"
+description_zh: "指导《世界政治》稿件分析与结果报告规范：如实报告不确定性、稳健性与三角互证，兼顾比较跨国、质性或形式模型实证论文，并满足 Dataverse 复现材料要求。"
 examples_zh:
-  - 使用WP 数据分析处理此任务
-  - 帮我将WP 数据分析应用到当前项目中
+  - "世界政治的审稿人要求补稳健性和异质性，帮我规划主分析和附录分析的呈现方式"
+  - "我要提交 World Politics Dataverse 复现包，帮我检查数值结果的可复现报告写法"
 ---
 
 # Data Analysis (wp-data-analysis)

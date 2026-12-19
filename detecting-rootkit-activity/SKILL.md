@@ -14,12 +14,11 @@ tags:
 examples:
   - Use detecting rootkit activity for this task
   - Help me apply detecting rootkit activity to my current project
-name_zh: "检测 Rootkit 活动"
-description_zh: >-
-  检测 Rootkit 活动：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Rootkit 活动检测"
+description_zh: "当常规工具和 EDR 显示正常但怀疑被入侵时，用 Volatility 内存取证、交叉视图对比以及 GMER、rkhunter、chkrootkit、RootkitRevealer 检测隐藏进程、被 hook 的系统调用、被修改的内核结构和隐蔽网络连接。"
 examples_zh:
-  - 使用检测 Rootkit 活动处理此任务
-  - 帮我将检测 Rootkit 活动应用到当前项目中
+  - "常规工具看不出异常但怀疑机器被 rootkit 控制，用 Volatility 做内存取证"
+  - "用 rkhunter 和 chkrootkit 检查这台 Linux 服务器是否被植入 rootkit"
 ---
 
 # Detecting Rootkit Activity

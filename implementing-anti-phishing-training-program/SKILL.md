@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing anti phishing training program for this task
   - Help me apply implementing anti phishing training program to my current project
-name_zh: "实施 ANTI 钓鱼训练 Program"
-description_zh: >-
-  实施 ANTI 钓鱼训练 Program：钓鱼防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "反钓鱼安全意识培训项目"
+description_zh: "设计、实施并衡量反钓鱼安全意识培训项目，包括基线钓鱼模拟、互动培训模块、即时学习与指标跟踪，可使用 KnowBe4、Proofpoint Security Awareness 或 Cofense 等平台。"
 examples_zh:
-  - 使用实施 ANTI 钓鱼训练 Program处理此任务
-  - 帮我将实施 ANTI 钓鱼训练 Program应用到当前项目中
+  - "用 KnowBe4 设计一套季度钓鱼模拟和培训计划，并给出点击率、上报率等度量指标"
+  - "制定新员工入职反钓鱼培训方案，包含模拟邮件模板和即时学习内容"
 ---
 # Implementing Anti-Phishing Training Program
 

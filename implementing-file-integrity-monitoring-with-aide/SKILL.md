@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing file integrity monitoring with aide for this task
   - Help me apply implementing file integrity monitoring with aide to my current project
-name_zh: "实施文件完整性监控 AIDE"
-description_zh: >-
-  实施文件完整性监控 AIDE：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AIDE 文件完整性监控"
+description_zh: "在 Linux 上配置 AIDE 做主机文件完整性监控：生成配置、初始化基线数据库、通过 cron 定时校验，比对新旧状态以检测未授权的文件改动并告警，满足 FIM 合规要求。"
 examples_zh:
-  - 使用实施文件完整性监控 AIDE处理此任务
-  - 帮我将实施文件完整性监控 AIDE应用到当前项目中
+  - "帮我写一份 AIDE 配置，监控 /etc 和 /usr/bin 并在文件被改时发告警"
+  - "用 AIDE 初始化基线数据库并配置每天凌晨自动跑完整性检查"
 ---
 
 # Implementing File Integrity Monitoring with AIDE

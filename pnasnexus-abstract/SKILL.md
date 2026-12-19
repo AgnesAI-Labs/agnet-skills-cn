@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnasnexus abstract for this task
   - Help me apply pnasnexus abstract to my current project
-name_zh: "Pnasnexus 摘要"
-description_zh: >-
-  Pnasnexus 摘要：面向PNAS Nexus的学术投稿与评审技能，围绕Pnasnexus 摘要提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS Nexus 摘要"
+description_zh: "打磨 PNAS Nexus 的摘要：写成不超过 250 词、无小标题的单段自足文字，结果量化且面向广泛科学读者，并与 50–120 词的意义声明区分开。适合投稿后期的摘要精修。"
 examples_zh:
-  - 使用Pnasnexus 摘要处理此任务
-  - 帮我将Pnasnexus 摘要应用到当前项目中
+  - "帮我把 PNAS Nexus 摘要压到 250 词以内并改成单段无标题"
+  - "我的摘要读起来像方法回顾，能按 PNAS Nexus 要求重写成有结果的摘要吗？"
 ---
 
 # Abstract (pnasnexus-abstract)

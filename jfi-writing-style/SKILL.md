@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfi writing style for this task
   - Help me apply jfi writing style to my current project
-name_zh: "JFI 写作风格"
-description_zh: >-
-  JFI 写作风格：面向Journal of Financial Intermediation的学术投稿与评审技能，围绕JFI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFI 金融中介杂志写作规范"
+description_zh: "按《金融中介杂志》（JFI）的馆内惯例修改稿件：编号章节、Elsevier 著者-年份引用、简洁的独立摘要、中介领域的专业词汇，并先讲清机制再写模型设定。"
 examples_zh:
-  - 使用JFI 写作风格处理此任务
-  - 帮我将JFI 写作风格应用到当前项目中
+  - "帮我把 JFI 稿件改成编号章节并统一成 Elsevier 的作者-年份引用格式"
+  - "我的摘要写得像方法说明，怎么改成像样的独立摘要？"
 ---
 
 # Writing Style (jfi-writing-style)

@@ -16,11 +16,10 @@ examples:
   - Use jais data analysis for this task
   - Help me apply jais data analysis to my current project
 name_zh: "JAIS 数据分析"
-description_zh: >-
-  JAIS 数据分析：面向Journal of the Association for Information Systems的学术投稿与评审技能，围绕JAIS 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "执行并报告《信息系统协会会刊》（JAIS）稿件的实证核心：行为 IS 的 SEM 测量与结构模型、IS 经济学的识别与稳健性、设计科学的产物评估或定性研究的可信度，并整理 JAIS 要求的相关系数或协方差矩阵等材料。"
 examples_zh:
-  - 使用JAIS 数据分析处理此任务
-  - 帮我将JAIS 数据分析应用到当前项目中
+  - "我的 JAIS 问卷数据收完了，帮我报告 SEM 测量模型并整理要求的相关系数矩阵"
+  - "审稿人质疑 JAIS 设计科学产物的有效性，帮我把评估和报告方式补强"
 ---
 
 # Data Analysis & Evidence (jais-data-analysis)

@@ -13,12 +13,11 @@ tags:
 examples:
   - Use the innovation for this task
   - Help me apply the innovation to my current project
-name_zh: "创新"
-description_zh: >-
-  创新：面向英文学术期刊的学术投稿与评审技能，围绕创新提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创新期刊匹配"
+description_zh: "判断跨学科突破性成果是否适合投与 Cell Press 合作出版的综合性期刊 The Innovation：覆盖自然科学、工程与应用科学的交叉突破，强调快速传播和高显示度，评估选题契合、证据门槛、体例和传播要求。"
 examples_zh:
-  - 使用创新处理此任务
-  - 帮我将创新应用到当前项目中
+  - "这篇交叉学科的新材料研究适合投 The Innovation 吗"
+  - "帮我按 The Innovation 的跨学科突破定位评估这篇稿件的创新性和投稿准备"
 ---
 
 # The Innovation (the-innovation)

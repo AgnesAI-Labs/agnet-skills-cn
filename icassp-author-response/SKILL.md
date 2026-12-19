@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icassp author response for this task
   - Help me apply icassp author response to my current project
-name_zh: "Icassp 作者回复"
-description_zh: >-
-  Icassp 作者回复：面向ICASSP的学术投稿与评审技能，围绕Icassp 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 审稿回复"
+description_zh: "起草 ICASSP 的审稿回复或作者回复：面对较短的作者回复窗口和审稿人已知作者身份的单盲评审，在没有修改版 PDF 的情况下基于四页投稿内容回应信号处理审稿人，面向技术委员会的决定而非追求语气。"
 examples_zh:
-  - 使用Icassp 作者回复处理此任务
-  - 帮我将Icassp 作者回复应用到当前项目中
+  - "ICASSP 审稿人质疑我的基线太旧，但没有修改版 PDF，rebuttal 里该怎么回应？"
+  - "ICASSP 作者回复窗口很短，帮我起草一份能说服技术委员会的四页投稿回应"
 ---
 
 # ICASSP Author Response

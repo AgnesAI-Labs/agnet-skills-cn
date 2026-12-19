@@ -14,12 +14,11 @@ tags:
 examples:
   - Use infocom submission for this task
   - Help me apply infocom submission to my current project
-name_zh: "Infocom 投稿"
-description_zh: >-
-  Infocom 投稿：面向INFOCOM的学术投稿与评审技能，围绕Infocom 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 投稿检查"
+description_zh: "对 IEEE INFOCOM 主会 EDAS 投稿做提交前审计：先摘要后全文的两步注册、IEEEtran 双栏 10 页正文至多 9 页的限制、PDF 与元数据双盲匿名、每位作者最多五篇的限额，以及 AoE 截止前的桌拒排查。"
 examples_zh:
-  - 使用Infocom 投稿处理此任务
-  - 帮我将Infocom 投稿应用到当前项目中
+  - "帮我检查 INFOCOM 投稿的 EDAS 两步注册、页数和匿名有没有问题"
+  - "INFOCOM 每位作者最多能投几篇，摘要和全文截稿时间有什么区别？"
 ---
 
 # INFOCOM Submission

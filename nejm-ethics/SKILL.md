@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nejm ethics for this task
   - Help me apply nejm ethics to my current project
-name_zh: "NEJM 伦理"
-description_zh: >-
-  NEJM 伦理：面向NEJM的学术投稿与评审技能，围绕NEJM 伦理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "新英格兰医学杂志伦理合规"
+description_zh: "核对投《新英格兰医学杂志》（NEJM）的临床研究伦理与科研诚信要求：IRB 批准与知情同意、赫尔辛基宣言与 GCP、ICMJE 利益冲突披露和作者资格、资助方角色声明以及数据共享声明。"
 examples_zh:
-  - 使用NEJM 伦理处理此任务
-  - 帮我将NEJM 伦理应用到当前项目中
+  - "投稿前帮我核对 NEJM 要求的伦理审批、知情同意和数据共享声明齐不齐"
+  - "所有作者都要交 ICMJE 利益冲突表吗？帮我检查 NEJM 的伦理材料"
 ---
 
 # Clinical Ethics & Integrity (nejm-ethics)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ajs review process for this task
   - Help me apply ajs review process to my current project
-name_zh: "AJS 审稿流程"
-description_zh: >-
-  AJS 审稿流程：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志审稿流程"
+description_zh: "解释 AJS 独特的双盲评审流程：由芝加哥大学社会学系学生参与审稿分配、编辑委员会的稿件分配板、对脱离当下社会学对话的稿件直接「preject」初筛以及各类决定结果，帮助预判失分点。"
 examples_zh:
-  - 使用AJS 审稿流程处理此任务
-  - 帮我将AJS 审稿流程应用到当前项目中
+  - "AJS 的 preject 初筛主要卡什么，帮我提前排查被拒风险"
+  - "AJS 审稿为什么是学生参与分配，我的稿件大概多久能收到决定"
 ---
 
 # Review Process (ajs-review-process)

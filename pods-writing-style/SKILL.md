@@ -15,11 +15,10 @@ examples:
   - Use pods writing style for this task
   - Help me apply pods writing style to my current project
 name_zh: "PODS 写作风格"
-description_zh: >-
-  PODS 写作风格：面向PODS的学术投稿与评审技能，围绕PODS 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "修改 ACM PODS 论文：第一页给出精确模型与结果，定理陈述准确且界与陈述匹配，证明完整自足（正文加随稿附录），诚实列出假设与开放问题，使用双盲措辞并严格遵守 acmsmall 15 页预算。"
 examples_zh:
-  - 使用PODS 写作风格处理此任务
-  - 帮我将PODS 写作风格应用到当前项目中
+  - "帮我按 PODS 风格重写第一页，把模型和结果说清楚"
+  - "审稿人说定理表述太模糊，帮我逐条改为精确陈述并对应下界"
 ---
 
 # PODS Writing Style

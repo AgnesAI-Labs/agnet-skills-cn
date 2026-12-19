@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing windows prefetch with python for this task
   - Help me apply analyzing windows prefetch with python to my current project
-name_zh: "分析 Windows Prefetch Python"
-description_zh: >-
-  分析 Windows Prefetch Python：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Python 解析 Windows Prefetch"
+description_zh: "用 windowsprefetch Python 库解析 Windows Prefetch（.pf）文件，重建应用执行历史、运行次数和访问过的文件与卷列表；适合调查改名或伪装的可执行文件、核验执行时间线和狩猎可疑执行模式。"
 examples_zh:
-  - 使用分析 Windows Prefetch Python处理此任务
-  - 帮我将分析 Windows Prefetch Python应用到当前项目中
+  - "用 windowsprefetch 解析这些 pf 文件，重点找改名伪装的可执行程序"
+  - "对比 Prefetch 里的程序名和加载的资源，看看有没有可疑文件被执行"
 ---
 # Analyzing Windows Prefetch with Python
 

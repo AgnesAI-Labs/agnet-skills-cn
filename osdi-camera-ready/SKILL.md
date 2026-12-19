@@ -15,12 +15,11 @@ tags:
 examples:
   - Use osdi camera ready for this task
   - Help me apply osdi camera ready to my current project
-name_zh: "OSDI 终稿准备"
-description_zh: >-
-  OSDI 终稿准备：面向OSDI的学术投稿与评审技能，围绕OSDI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OSDI 最终版准备"
+description_zh: "将 OSDI 录用转为正式发表：按 2027 年 6 月 3 日截稿准备 14 页正文加参考文献的最终版，处理附录或 Artifact Appendix、去除匿名并恢复致谢，以及 USENIX 开放获取与巴尔的摩报告义务。"
 examples_zh:
-  - 使用OSDI 终稿准备处理此任务
-  - 帮我将OSDI 终稿准备应用到当前项目中
+  - "我的 OSDI 论文录用了，帮我对照最终版规则检查页数、匿名和致谢"
+  - "帮我规划 OSDI camera-ready 需要提交的文件和 6 月 3 日前的分工"
 ---
 
 # OSDI Camera-Ready

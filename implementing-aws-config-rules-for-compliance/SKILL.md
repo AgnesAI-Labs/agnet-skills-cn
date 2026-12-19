@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing aws config rules for compliance for this task
   - Help me apply implementing aws config rules for compliance to my current project
-name_zh: "实施 AWS 配置规则合规"
-description_zh: >-
-  实施 AWS 配置规则合规：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Config 合规规则实施"
+description_zh: "实施 AWS Config 托管与自定义规则，持续监控 AWS 资源是否符合 CIS 与 PCI DSS 等标准，配置 SSM Automation 自动修复，并通过 AWS Organizations 聚合跨账户合规数据。"
 examples_zh:
-  - 使用实施 AWS 配置规则合规处理此任务
-  - 帮我将实施 AWS 配置规则合规应用到当前项目中
+  - "给所有 AWS 账号开启 Config 规则检查 S3 公开访问和加密，并用 SSM Automation 自动修复"
+  - "在 AWS Organizations 里搭一个跨账号合规仪表盘，持续追踪 CIS 基准的合规状态"
 ---
 
 # Implementing AWS Config Rules for Compliance

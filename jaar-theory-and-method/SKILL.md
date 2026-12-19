@@ -16,11 +16,10 @@ examples:
   - Use jaar theory and method for this task
   - Help me apply jaar theory and method to my current project
 name_zh: "JAAR 理论与方法"
-description_zh: >-
-  JAAR 理论与方法：面向Journal of the American Academy of Religion的学术投稿与评审技能，围绕JAAR 理论与方法提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "阐明 JAAR 论文的理论与方法：该刊看重有方法自觉、反思性和非宗派立场的宗教研究，并专门发表关于宗教研究方法的文章；本技能让理论框架和方法成为论证的承重部分，不负责收集史料。"
 examples_zh:
-  - 使用JAAR 理论与方法处理此任务
-  - 帮我将JAAR 理论与方法应用到当前项目中
+  - "JAAR 审稿人说方法交代不清，帮我写清楚我的理论框架和反思性立场"
+  - "这篇关于仪式研究的论文该用哪种方法论框架，帮我把方法部分补完整"
 ---
 
 # Theory & Method (jaar-theory-and-method)

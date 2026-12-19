@@ -14,12 +14,11 @@ tags:
 examples:
   - Use io theory building for this task
   - Help me apply io theory building to my current project
-name_zh: "IO 理论构建"
-description_zh: >-
-  IO 理论构建：面向International Organization的学术投稿与评审技能，围绕IO 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织理论构建"
+description_zh: "把 International Organization 稿件的论证提升为可推广的国际政治理论：无论是理性主义或形式模型（讨价还价、信号、授权、合作）、建构主义或观念路径，还是带明确国际机制的实证研究，都需要显式机制、范围条件和可观测含义。"
 examples_zh:
-  - 使用IO 理论构建处理此任务
-  - 帮我将IO 理论构建应用到当前项目中
+  - "我的实证结果很强，但 IO 审稿人说是 ad hoc，帮我提炼可推广的国际关系理论"
+  - "帮我把这篇关于国际合作的论文写成带范围和机制的形式理论论证"
 ---
 
 # Theory & Argument Building (io-theory-building)

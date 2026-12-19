@@ -14,12 +14,11 @@ tags:
 examples:
   - Use edbt workflow for this task
   - Help me apply edbt workflow to my current project
-name_zh: "EDBT 工作流程"
-description_zh: >-
-  EDBT 工作流程：面向EDBT的学术投稿与评审技能，围绕EDBT 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EDBT 投稿流程"
+description_zh: "按 EDBT 一年三轮的滚动模型规划投稿时间线：选择证据就绪的投稿轮次，倒推 author-feedback 阶段和同周期 revise-and-resubmit 窗口，并处理录用后顺延到次年会议及 OpenProceedings 开放获取发表。"
 examples_zh:
-  - 使用EDBT 工作流程处理此任务
-  - 帮我将EDBT 工作流程应用到当前项目中
+  - "帮我按 EDBT 一年三轮的滚动周期倒排实验和投稿计划"
+  - "EDBT 这一轮赶不上，下一轮投的话会顺延到哪一年的会议？"
 ---
 
 # EDBT Workflow

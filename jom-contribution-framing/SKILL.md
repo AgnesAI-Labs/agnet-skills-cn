@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jom contribution framing for this task
   - Help me apply jom contribution framing to my current project
-name_zh: "JOM 贡献定位"
-description_zh: >-
-  JOM 贡献定位：面向Journal of Operations Management的学术投稿与评审技能，围绕JOM 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运营管理杂志贡献凝练"
+description_zh: "凝练《运营管理杂志》（JOM）稿件的理论与管理贡献：说明研究贡献了哪些新的运营管理理论、为什么运营是贡献核心，以及对运营管理者意味着什么，用于引言和讨论部分。"
 examples_zh:
-  - 使用JOM 贡献定位处理此任务
-  - 帮我将JOM 贡献定位应用到当前项目中
+  - "审稿人说实证扎实但贡献不清楚，帮我把这篇 JOM 论文的理论和管理贡献写明白"
+  - "帮我把这篇运营管理研究的实践启示从泛泛而谈改成 JOM 审稿人认可的具体贡献"
 ---
 
 # Contribution Framing for JOM (jom-contribution-framing)

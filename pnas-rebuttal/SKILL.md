@@ -15,11 +15,10 @@ examples:
   - Use pnas rebuttal for this task
   - Help me apply pnas rebuttal to my current project
 name_zh: "PNAS 审稿回复"
-description_zh: >-
-  PNAS 审稿回复：面向PNAS的学术投稿与评审技能，围绕PNAS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "PNAS 审稿意见到达后，梳理决定、排定补做实验的优先级，并起草尊重、以证据为先且坦诚交代局限的逐条回复，应在正文实际修改后再写。"
 examples_zh:
-  - 使用PNAS 审稿回复处理此任务
-  - 帮我将PNAS 审稿回复应用到当前项目中
+  - "PNAS 审稿意见回来了，帮我制定回复策略并排一下该补哪些实验"
+  - "帮我起草 PNAS 的逐条审稿回复，语气要尊重并诚实说明局限"
 ---
 
 # Reviewer Rebuttal (pnas-rebuttal)

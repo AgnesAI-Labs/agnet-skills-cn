@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aerj submission for this task
   - Help me apply aerj submission to my current project
-name_zh: "AERJ 投稿"
-description_zh: >-
-  AERJ 投稿：面向American Educational Research Journal的学术投稿与评审技能，围绕AERJ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国教育研究杂志投稿检查"
+description_zh: "通过 ScholarOne 提交《美国教育研究杂志》（AERJ）前的检查：匿名准备、50 页篇幅与摘要限制、APA 第 7 版格式、ORCID 及独立标题页，避免因身份暴露或格式问题被退。"
 examples_zh:
-  - 使用AERJ 投稿处理此任务
-  - 帮我将AERJ 投稿应用到当前项目中
+  - "明天上传 AERJ，帮我检查稿子有没有暴露作者身份的地方"
+  - "按 AERJ 要求核对 APA 第七版格式、摘要字数和独立标题页"
 ---
 
 # Submission Preflight (aerj-submission)

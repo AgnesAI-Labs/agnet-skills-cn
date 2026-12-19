@@ -15,12 +15,11 @@ tags:
 examples:
   - Use asq contribution framing for this task
   - Help me apply asq contribution framing to my current project
-name_zh: "ASQ 贡献定位"
-description_zh: >-
-  ASQ 贡献定位：面向Administrative Science Quarterly的学术投稿与评审技能，围绕ASQ 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "行政科学季刊贡献凝练"
+description_zh: "在结果已定后帮助 Administrative Science Quarterly 稿件凝练理论贡献与“所以呢”的论证，围绕意外发现和机制说明研究如何改变组织理论的问题设定，不负责发展理论或跑分析。"
 examples_zh:
-  - 使用ASQ 贡献定位处理此任务
-  - 帮我将ASQ 贡献定位应用到当前项目中
+  - "我的 ASQ 稿子结果有了，但说不清理论贡献，帮我凝练贡献陈述"
+  - "审稿人说 findings interesting 但 theoretical contribution 不够，引言和讨论怎么改？"
 ---
 
 # Contribution Framing (asq-contribution-framing)

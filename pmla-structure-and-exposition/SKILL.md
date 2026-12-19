@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pmla structure and exposition for this task
   - Help me apply pmla structure and exposition to my current project
-name_zh: "PMLA 结构与阐述"
-description_zh: >-
-  PMLA 结构与阐述：面向PMLA的学术投稿与评审技能，围绕PMLA 结构与阐述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PMLA 结构与展开"
+description_zh: "在 6000 到 9000 词篇幅内组织 PMLA 论文结构：让论证从问题到命题再到意义清晰展开，使通识型读者能跟住细读与论证，避免结构散乱或冗余。"
 examples_zh:
-  - 使用PMLA 结构与阐述处理此任务
-  - 帮我将PMLA 结构与阐述应用到当前项目中
+  - "帮我把 PMLA 论文重新排一下结构，让论证从问题到结论层次清楚"
+  - "我的 PMLA 稿件越写越乱，帮我在 9000 词内重组章节和细读位置"
 ---
 
 # Structure & Exposition (pmla-structure-and-exposition)

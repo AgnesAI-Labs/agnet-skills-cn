@@ -15,12 +15,11 @@ tags:
 examples:
   - Use expecon theory model for this task
   - Help me apply expecon theory model to my current project
-name_zh: "Expecon 理论模型"
-description_zh: >-
-  Expecon 理论模型：面向Experimental Economics的学术投稿与评审技能，围绕Expecon 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "实验经济学理论模型"
+description_zh: "把 ExpEcon 稿件背后的行为或博弈论论证转成预先设定、可检验的预测，区分自利、不平等厌恶、互惠、社会形象、level-k、QRE 等竞争性解释，并给出各处理下的均衡点预测。"
 examples_zh:
-  - 使用Expecon 理论模型处理此任务
-  - 帮我将Expecon 理论模型应用到当前项目中
+  - "我的实验数据能被好几种行为模型解释，怎么写出可区分的预测？"
+  - "审稿人要理论预测，我的稿子只有直觉，帮我补成正式假说"
 ---
 
 # Theory and Hypotheses (expecon-theory-model)

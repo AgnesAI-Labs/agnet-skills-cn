@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jacs referee strategy for this task
   - Help me apply jacs referee strategy to my current project
-name_zh: "JACS 审稿策略"
-description_zh: >-
-  JACS 审稿策略：面向Journal of the American Chemical Society的学术投稿与评审技能，围绕JACS 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JACS 审稿人策略"
+description_zh: "在 JACS 投稿时规划推荐与回避审稿人，并提前预判可能收到的审稿质疑：在 Paragon Plus 系统里挑选能判断相关工作且独立合适的审稿人，像挑剔的审稿人那样压力测试稿件，为修改轮次准备应对。"
 examples_zh:
-  - 使用JACS 审稿策略处理此任务
-  - 帮我将JACS 审稿策略应用到当前项目中
+  - "帮我给 JACS 投稿挑选合适的推荐审稿人并说明回避哪些人"
+  - "站在 JACS 审稿人的角度挑我这篇论文的漏洞，看看会被怎么质疑"
 ---
 
 # Referee Strategy (jacs-referee-strategy)

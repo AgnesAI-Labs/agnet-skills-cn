@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ieeesp review process for this task
   - Help me apply ieeesp review process to my current project
-name_zh: "Ieeesp 审稿流程"
-description_zh: >-
-  Ieeesp 审稿流程：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 审稿流程"
+description_zh: "说明 IEEE S&P（Oakland）的同行评审机制：每轮周期内的多轮评审、早期拒稿通知、第二轮论文的交互式或非交互式审稿回复、录用决定集合、研究伦理委员会、公开 meta-review 与 shepherd，以及一年禁投期。"
 examples_zh:
-  - 使用Ieeesp 审稿流程处理此任务
-  - 帮我将Ieeesp 审稿流程应用到当前项目中
+  - "IEEE S&P 一年内不能重投的禁投期是怎么规定的？"
+  - "我的论文进了第二轮，非交互式和交互式 rebuttal 有什么区别？"
 ---
 
 # IEEE S&P Review Process

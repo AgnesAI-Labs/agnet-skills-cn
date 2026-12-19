@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acl author response for this task
   - Help me apply acl author response to my current project
-name_zh: "ACL 作者回复"
-description_zh: >-
-  ACL 作者回复：面向ACL的学术投稿与评审技能，围绕ACL 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACL 审稿回复"
+description_zh: "在 ACL Rolling Review 周期内起草作者答复：把握 meta-review 前的回复窗口、审稿人讨论动态与提分策略，把评审中的问题向领域主席标注，遵守匿名规则，并权衡本轮回复还是修改后投下一个 ARR 周期。"
 examples_zh:
-  - 使用ACL 作者回复处理此任务
-  - 帮我将ACL 作者回复应用到当前项目中
+  - "ARR 的审稿意见出来了，帮我写一份给领域主席和审稿人的回复"
+  - "两轮 ARR 投稿之间该怎么决定是回复本轮还是改投下一轮？"
 ---
 
 # ACL Author Response

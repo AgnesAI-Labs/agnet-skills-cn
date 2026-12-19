@@ -15,12 +15,11 @@ tags:
 examples:
   - Use oopsla topic selection for this task
   - Help me apply oopsla topic selection to my current project
-name_zh: "Oopsla 选题定位"
-description_zh: >-
-  Oopsla 选题定位：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 选题定位"
+description_zh: "OOPSLA 选题评估：该会覆盖从设计、实现到形式化与实证研究的广泛编程语言贡献，技能测试选题的中心论点，并在 SIGPLAN 家族间分流：理论优先去 POPL、实现性能去 PLDI、函数式去 ICFP、愿景去 Onward!，或考虑 ECOOP 与软件工程会议。"
 examples_zh:
-  - 使用Oopsla 选题定位处理此任务
-  - 帮我将Oopsla 选题定位应用到当前项目中
+  - "我这篇形式化类型系统论文适合投 OOPSLA 还是 POPL？"
+  - "帮我判断这个编程语言工具的贡献在 SIGPLAN 家族里该投哪里"
 ---
 
 # OOPSLA Topic Selection

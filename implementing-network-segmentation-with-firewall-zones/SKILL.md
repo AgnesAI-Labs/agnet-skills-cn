@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing network segmentation with firewall zones for this task
   - Help me apply implementing network segmentation with firewall zones to my current project
-name_zh: "实施网络分段防火墙 ZONES"
-description_zh: >-
-  实施网络分段防火墙 ZONES：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "防火墙安全域网络分段"
+description_zh: "设计并落地基于防火墙安全域、VLAN、域间 ACL 和工作负载级微隔离的网络分段，限制东西向横向移动并执行最小权限访问，满足 PCI DSS、HIPAA、NIST 800-53 和零信任分段要求。"
 examples_zh:
-  - 使用实施网络分段防火墙 ZONES处理此任务
-  - 帮我将实施网络分段防火墙 ZONES应用到当前项目中
+  - "帮我设计一套防火墙安全域，按业务划 VLAN 并写域间 ACL"
+  - "为了满足 PCI DSS 分段要求，如何用安全域隔离持卡人数据环境？"
 ---
 
 # Implementing Network Segmentation with Firewall Zones

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mw tables figures for this task
   - Help me apply mw tables figures to my current project
-name_zh: "MW 表格与图表"
-description_zh: >-
-  MW 表格与图表：面向Journal of Management World的学术投稿与评审技能，围绕MW 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界图表制作"
+description_zh: "把关《管理世界》稿件的回归表和图形：三线表不超过 6 列、聚类标准误置于括号而不用 t 值或 z 值、表注写明聚类层次与显著性定义，图形分辨率不低于 300dpi 且配色克制，贴近本刊已刊论文形态。"
 examples_zh:
-  - 使用MW 表格与图表处理此任务
-  - 帮我将MW 表格与图表应用到当前项目中
+  - "我的主回归表 8 列被审稿人嫌太密，按《管理世界》三线表规范怎么拆？"
+  - "帮我检查《管理世界》稿件的表格注释和图形分辨率，换成双主色配色"
 ---
 
 # 表格与图形（mw-tables-figures）

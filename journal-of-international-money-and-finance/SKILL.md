@@ -16,12 +16,11 @@ tags:
 examples:
   - Use journal of international money and finance for this task
   - Help me apply journal of international money and finance to my current project
-name_zh: "期刊国际 MONEY 金融"
-description_zh: >-
-  期刊国际 MONEY 金融：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊国际 MONEY 金融提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JIMF 国际货币与金融期刊匹配"
+description_zh: "评估汇率、资本流动、国际货币政策、外汇市场与跨境金融联系等国际金融稿件是否适合 Journal of International Money and Finance，定位在强领域期刊档，帮助框定主题、匹配方法证据门槛并完成投稿前复核。"
 examples_zh:
-  - 使用期刊国际 MONEY 金融处理此任务
-  - 帮我将期刊国际 MONEY 金融应用到当前项目中
+  - "这篇跨境资本流动与汇率联动的稿子适合投 JIMF 吗？"
+  - "按 Journal of International Money and Finance 的要求检查投稿前清单"
 ---
 
 # Journal of International Money and Finance (journal-of-international-money-and-finance)

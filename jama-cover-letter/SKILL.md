@@ -16,11 +16,10 @@ examples:
   - Use jama cover letter for this task
   - Help me apply jama cover letter to my current project
 name_zh: "JAMA 投稿信"
-description_zh: >-
-  JAMA 投稿信：面向JAMA的学术投稿与评审技能，围绕JAMA 投稿信提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "起草面向编辑的 JAMA 投稿信，用一页篇幅讲清稿件的总体医学重要性和主要结果（含效应量与 95% 置信区间），并前置声明原创性、注册与利益披露；不写正文和摘要。"
 examples_zh:
-  - 使用JAMA 投稿信处理此任务
-  - 帮我将JAMA 投稿信应用到当前项目中
+  - "稿件写完了，帮我给 JAMA 写一封突出总体医学重要性的投稿信"
+  - "帮我检查 JAMA 投稿信有没有写清注册状态、原创性和利益冲突声明"
 ---
 
 # Cover Letter (jama-cover-letter)

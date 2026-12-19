@@ -17,12 +17,11 @@ tags:
 examples:
   - Use acm sigaccess conference on computers and accessibility for this task
   - Help me apply acm sigaccess conference on computers and accessibility to my current project
-name_zh: "ACM Sigaccess 会议 Computers Accessibility"
-description_zh: >-
-  ACM Sigaccess 会议 Computers Accessibility：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigaccess 会议 Computers Accessibility提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM ASSETS 计算机与无障碍会议匹配"
+description_zh: "无障碍计算、辅助技术、残障研究、包容性设计与以用户为中心的评估论文的 ACM ASSETS 适配分析：强调基于社区的情境框架与符合伦理的评估设计，并覆盖投稿周期核查、审稿回复准备和桌拒风险。"
 examples_zh:
-  - 使用ACM Sigaccess 会议 Computers Accessibility处理此任务
-  - 帮我将ACM Sigaccess 会议 Computers Accessibility应用到当前项目中
+  - "我这篇面向视障用户的屏幕阅读工具研究适合投 ASSETS 吗？"
+  - "帮我按 ASSETS 的伦理和社区参与要求修改这篇辅助技术论文的评估设计"
 ---
 
 # ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)

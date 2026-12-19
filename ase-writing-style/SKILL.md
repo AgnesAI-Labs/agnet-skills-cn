@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ase writing style for this task
   - Help me apply ase writing style to my current project
-name_zh: "ASE 写作风格"
-description_zh: >-
-  ASE 写作风格：面向ASE的学术投稿与评审技能，围绕ASE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASE 写作规范"
+description_zh: "塑造 ASE 研究论文的行文和结构：首页按自动化任务、现状不足、自动化设计展开，精确陈述被自动化的任务，保持工具可运行并考虑模型可替换性测试，把有效性威胁当论证写，并遵守 IEEEtran 模板的 10+2 页纪律。"
 examples_zh:
-  - 使用ASE 写作风格处理此任务
-  - 帮我将ASE 写作风格应用到当前项目中
+  - "帮我把 ASE 论文首页改成先讲清自动化任务、再展开贡献的写法"
+  - "ASE 的威胁有效性部分怎么写才像论证而不是免责声明？"
 ---
 
 # ASE Writing Style

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acl workflow for this task
   - Help me apply acl workflow to my current project
-name_zh: "ACL 工作流程"
-description_zh: >-
-  ACL 工作流程：面向ACL的学术投稿与评审技能，围绕ACL 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACL 投稿流程"
+description_zh: "管理 ACL 项目日历：在 ARR 各周期中选择合适的一轮并对齐会议承诺窗口，从 ARR 截止倒排计划，安排评审—回复—meta-review 时间线、承诺决定、转入后续周期的重投循环，以及从 camera-ready 到 ACL Anthology 出版的收尾。"
 examples_zh:
-  - 使用ACL 工作流程处理此任务
-  - 帮我将ACL 工作流程应用到当前项目中
+  - "帮我倒排一份从 ARR 投稿到 ACL 承诺的完整时间线"
+  - "我这个项目进度赶不上这轮 ARR，下次该选哪个周期、什么时候能承诺到 ACL？"
 ---
 
 # ACL Workflow

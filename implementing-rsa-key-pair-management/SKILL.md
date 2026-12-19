@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing rsa key pair management for this task
   - Help me apply implementing rsa key pair management to my current project
-name_zh: "实施 RSA 密钥 PAIR 管理"
-description_zh: >-
-  实施 RSA 密钥 PAIR 管理：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "RSA 密钥对管理"
+description_zh: "按 NIST SP 800-57 生成、存储、轮换和管理 RSA 密钥对，涵盖 PEM、DER、PKCS#8 序列化格式、口令保护和密钥强度校验，也用于审计现有密钥的存储方式与合规性。"
 examples_zh:
-  - 使用实施 RSA 密钥 PAIR 管理处理此任务
-  - 帮我将实施 RSA 密钥 PAIR 管理应用到当前项目中
+  - "按 NIST SP 800-57 生成 3072 位 RSA 密钥，用 PKCS#8 加密存储并设计轮换周期"
+  - "审计我们服务里的 RSA 密钥，看长度是否合规、私钥有没有加口令保护"
 ---
 # Implementing RSA Key Pair Management
 

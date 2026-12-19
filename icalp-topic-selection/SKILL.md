@@ -16,11 +16,10 @@ examples:
   - Use icalp topic selection for this task
   - Help me apply icalp topic selection to my current project
 name_zh: "ICALP 选题定位"
-description_zh: >-
-  ICALP 选题定位：面向ICALP的学术投稿与评审技能，围绕ICALP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断理论计算机科学成果是否适合投 ICALP，并区分 Track A（算法、复杂性、博弈）与 Track B（自动机、逻辑、语义、程序理论）；根据贡献形态、学术社群和 LIPIcs 开放获取模式与 STOC、FOCS、SODA 及 TCS 期刊区分。"
 examples_zh:
-  - 使用ICALP 选题定位处理此任务
-  - 帮我将ICALP 选题定位应用到当前项目中
+  - "我这个关于自动机逻辑的定理应该投 ICALP Track A 还是 Track B？"
+  - "这篇算法复杂性论文投 ICALP 还是 STOC/FOCS 更合适，理由是什么？"
 ---
 
 # ICALP Topic Selection

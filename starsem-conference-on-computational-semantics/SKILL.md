@@ -16,12 +16,11 @@ tags:
 examples:
   - Use starsem conference on computational semantics for this task
   - Help me apply starsem conference on computational semantics to my current project
-name_zh: "Starsem 会议 Computational Semantics"
-description_zh: >-
-  Starsem 会议 Computational Semantics：面向计算机科学会议的学术投稿与评审技能，围绕Starsem 会议 Computational Semantics提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "StarSem 计算语义学会议匹配"
+description_zh: "判断计算语义学稿件是否适合投 StarSem 计算语义学会议（*SEM）：覆盖语义表示、语义解析、推理与语义评测等方向的会议定位、贡献框定、证据门槛、投稿周期核查和直接拒稿风险，帮助选会与改投重定位。"
 examples_zh:
-  - 使用Starsem 会议 Computational Semantics处理此任务
-  - 帮我将Starsem 会议 Computational Semantics应用到当前项目中
+  - "这篇语义解析和语义表示方向的文章适合投 StarSem *SEM 会议吗"
+  - "按 StarSem 计算语义学会议的标准帮我框定论文贡献，评估有没有桌拒风险"
 ---
 
 # StarSem Conference on Computational Semantics (*SEM)

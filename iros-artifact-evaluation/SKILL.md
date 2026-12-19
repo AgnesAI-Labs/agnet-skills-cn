@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iros artifact evaluation for this task
   - Help me apply iros artifact evaluation to my current project
-name_zh: "IROS 制品评估"
-description_zh: >-
-  IROS 制品评估：面向IROS的学术投稿与评审技能，围绕IROS 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IROS 证据包准备"
+description_zh: "虽然 IROS 没有正式的产物评审赛道，本技能帮作者整理可供怀疑派审稿人核查的机器人证据包：硬件清单、日志、配置、代码和数据，弄清具身系统审稿人最先打开什么，并区分评审期的匿名材料与录用后的公开释放。"
 examples_zh:
-  - 使用IROS 制品评估处理此任务
-  - 帮我将IROS 制品评估应用到当前项目中
+  - "IROS 没有产物评审，但我想给审稿人准备一套可核查的硬件和日志材料，怎么组织？"
+  - "帮我按 IROS 审稿人能读懂的方式整理机器人实验日志、配置和硬件清单"
 ---
 
 # IROS Artifact Evaluation

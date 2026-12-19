@@ -15,12 +15,11 @@ tags:
 examples:
   - Use curranthro tables figures for this task
   - Help me apply curranthro tables figures to my current project
-name_zh: "Curranthro 表格与图表"
-description_zh: >-
-  Curranthro 表格与图表：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学图表与展示材料"
+description_zh: "设计 Current Anthropology 稿件的照片、地图、遗址平面图、器物图像、亲属关系图、转录文本和证据表等展示材料：要求自含、可读、符合各类型的图件数量上限和 TIFF/EPS 单独提交格式，并满足同意、授权和遗产伦理要求，避免在 CA✩ 公开评论中被质疑。"
 examples_zh:
-  - 使用Curranthro 表格与图表处理此任务
-  - 帮我将Curranthro 表格与图表应用到当前项目中
+  - "帮我设计 Current Anthropology 稿件的遗址平面图和亲属图，检查哪些需要授权"
+  - "我的访谈转录文本做成表格放正文还是附录，图件数量和格式有什么限制？"
 ---
 
 # Tables, Figures & Exhibits (curranthro-tables-figures)

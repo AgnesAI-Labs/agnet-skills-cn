@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jcf replication and data policy for this task
   - Help me apply jcf replication and data policy to my current project
-name_zh: "JCF 复现与数据政策"
-description_zh: >-
-  JCF 复现与数据政策：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志复现包与数据政策"
+description_zh: "按 Elsevier Research Data 的 Option C 准备 Journal of Corporate Finance 投稿的数据可用性声明及代码数据归档：在投稿时说明数据能否获取，能共享的入库，不能共享的解释受 vendor 许可等限制的原因。"
 examples_zh:
-  - 使用JCF 复现与数据政策处理此任务
-  - 帮我将JCF 复现与数据政策应用到当前项目中
+  - "我们的 CRSP 和 DealScan 数据有授权限制，Journal of Corporate Finance 的数据可用性声明该怎么写？"
+  - "帮我把这篇 JCF 论文的回归代码和分析数据整理成符合 Option C 的复现归档包"
 ---
 
 # Replication & Data Policy (jcf-replication-and-data-policy)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jbes rebuttal for this task
   - Help me apply jbes rebuttal to my current project
-name_zh: "JBES 审稿回复"
-description_zh: >-
-  JBES 审稿回复：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》审稿回复"
+description_zh: "收到《商业与经济统计杂志》（JBES）修改或大修决定后，为方法论文组织修订与回复策略，优先回应处理副主编的信和审稿专家意见；不负责重跑分析。"
 examples_zh:
-  - 使用JBES 审稿回复处理此任务
-  - 帮我将JBES 审稿回复应用到当前项目中
+  - "收到 JBES 的修改决定，帮我按处理副主编的信排修订策略并起草回复"
+  - "两位 JBES 方法审稿人要求冲突，帮我决定怎么回复和取舍"
 ---
 
 # Rebuttal & Revision (jbes-rebuttal)

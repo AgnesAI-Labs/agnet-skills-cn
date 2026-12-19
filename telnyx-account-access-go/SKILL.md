@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx account access go for this task
   - Help me apply telnyx account access go to my current project
-name_zh: "Telnyx 账户访问 Go"
-description_zh: >-
-  Telnyx 账户访问 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户访问配置（Go）"
+description_zh: "在 Go 项目中用 Telnyx Go SDK 管理账户访问设置，包括地址簿、认证提供商、IP 访问控制、账单分组与集成密钥。"
 examples_zh:
-  - 使用Telnyx 账户访问 Go处理此任务
-  - 帮我将Telnyx 账户访问 Go应用到当前项目中
+  - "用 Go SDK 给 Telnyx 账户添加发货地址并设置 IP 访问白名单"
+  - "在 Go 服务启动时创建 Telnyx 集成密钥"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

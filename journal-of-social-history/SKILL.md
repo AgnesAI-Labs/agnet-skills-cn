@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of social history for this task
   - Help me apply journal of social history to my current project
-name_zh: "期刊社会历史"
-description_zh: >-
-  期刊社会历史：面向英文人文期刊的学术投稿与评审技能，围绕期刊社会历史提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会史杂志期刊匹配"
+description_zh: "评估日常生活、阶级、性别、家庭、劳动、犯罪与边缘群体等社会史稿件是否适合 Journal of Social History，强调方法论自觉、对原始史料的明确解读与社会史学术史立场，并核对芝加哥注释体例与双盲评审要求。"
 examples_zh:
-  - 使用期刊社会历史处理此任务
-  - 帮我将期刊社会历史应用到当前项目中
+  - "这篇研究 19 世纪城市底层生活的社会史稿适合投 Journal of Social History 吗？"
+  - "按该刊的史料解读和芝加哥注释要求检查我的稿子"
 ---
 
 # Journal of Social History (journal-of-social-history)

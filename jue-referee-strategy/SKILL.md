@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jue referee strategy for this task
   - Help me apply jue referee strategy to my current project
-name_zh: "JUE 审稿策略"
-description_zh: >-
-  JUE 审稿策略：面向Journal of Urban Economics的学术投稿与评审技能，围绕JUE 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "城市经济学杂志审稿人策略"
+description_zh: "投稿前预判《城市经济学杂志》（JUE）审稿人会提出的空间类质疑：排序与选择、对照区域溢出、空间尺度和边界定义、空间标准误，并规划在正文还是附录先行回应。只做策略，不跑分析或写回复信。"
 examples_zh:
-  - 使用JUE 审稿策略处理此任务
-  - 帮我将JUE 审稿策略应用到当前项目中
+  - "投 JUE 前帮我模拟审稿人会提的排序、溢出和空间尺度问题"
+  - "哪些质疑该在正文提前回应，哪些可以放到附录"
 ---
 
 # Referee Strategy (jue-referee-strategy)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing sigstore for software signing for this task
   - Help me apply implementing sigstore for software signing to my current project
-name_zh: "实施 Sigstore 软件签名"
-description_zh: >-
-  实施 Sigstore 软件签名：供应链安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Sigstore 无密钥软件签名"
+description_zh: "基于 Cosign 无密钥签名、Rekor 透明日志和 Fulcio 证书颁发机构为容器镜像、二进制和构建产物建立密码学溯源，涵盖 OIDC 身份绑定、CI/CD 集成以及按 Rekor 日志校验签名。"
 examples_zh:
-  - 使用实施 Sigstore 软件签名处理此任务
-  - 帮我将实施 Sigstore 软件签名应用到当前项目中
+  - "用 Cosign 无密钥签名我们的容器镜像，并在部署前验证 Rekor 里的签名记录"
+  - "把 Sigstore 签名校验接入 GitHub Actions 和 K8s 准入控制器"
 ---
 # Implementing Sigstore for Software Signing
 

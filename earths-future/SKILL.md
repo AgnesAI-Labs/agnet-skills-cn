@@ -14,12 +14,11 @@ tags:
 examples:
   - Use earths future for this task
   - Help me apply earths future to my current project
-name_zh: "Earths Future 技能"
-description_zh: >-
-  Earths Future 技能：面向英文学术期刊的学术投稿与评审技能，围绕Earths Future 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球未来期刊匹配"
+description_zh: "评估人类世、地球系统未来与可持续性稿件是否适合投 AGU 开放获取期刊 Earth's Future：涵盖自然科学与人类维度交叉的选题定位、方法与证据门槛、期刊格式规范，以及初审被拒的常见情形。"
 examples_zh:
-  - 使用Earths Future 技能处理此任务
-  - 帮我将Earths Future 技能应用到当前项目中
+  - "这篇研究气候变化下沿海城市韧性的稿子适合投 Earth's Future 吗？"
+  - "按 Earth's Future 的定位检查我的地球系统情景论文，看看选题和证据够不够"
 ---
 
 # Earth's Future (earths-future)

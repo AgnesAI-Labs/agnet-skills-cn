@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amr tables figures for this task
   - Help me apply amr tables figures to my current project
-name_zh: "AMR 表格与图表"
-description_zh: >-
-  AMR 表格与图表：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论概念图表"
+description_zh: "构建 AMR 稿件的概念性展示物：过程模型、2×2 类型学、多层次框架和命题表，让每个方框都是已定义构念、每条箭头对应命题或机制；AMR 没有数据结果图。"
 examples_zh:
-  - 使用AMR 表格与图表处理此任务
-  - 帮我将AMR 表格与图表应用到当前项目中
+  - "帮我给这篇 AMR 论文设计一张过程模型图和 2×2 类型学并配命题表"
+  - "我的概念框架图只是装饰，帮我改成每个箭头都对应命题的图示"
 ---
 
 # Conceptual Figures & Propositions Tables (amr-tables-figures)

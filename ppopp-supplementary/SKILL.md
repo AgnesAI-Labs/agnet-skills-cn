@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ppopp supplementary for this task
   - Help me apply ppopp supplementary to my current project
-name_zh: "PPOPP 补充材料"
-description_zh: >-
-  PPOPP 补充材料：面向PPoPP的学术投稿与评审技能，围绕PPOPP 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PPoPP 补充材料"
+description_zh: "决定 PPoPP 论文哪些内容放进 10 页评审正文、哪些移到产物或附录：按决定重要性拆分，让决定录用的正确性论证、核心扫描和证明留在正文，大批量数据和扩展运行移出。"
 examples_zh:
-  - 使用PPOPP 补充材料处理此任务
-  - 帮我将PPOPP 补充材料应用到当前项目中
+  - "PPoPP 正文只有 10 页，帮我决定哪些数据放正文哪些移到附录或产物"
+  - "我的并发正确性证明很长，PPoPP 里该放正文还是补充附录？"
 ---
 
 # PPoPP Supplementary

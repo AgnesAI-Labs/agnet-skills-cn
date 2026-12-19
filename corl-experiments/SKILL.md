@@ -14,12 +14,11 @@ tags:
 examples:
   - Use corl experiments for this task
   - Help me apply corl experiments to my current project
-name_zh: "CORL 实验"
-description_zh: >-
-  CORL 实验：面向CoRL的学术投稿与评审技能，围绕CORL 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 实验设计"
+description_zh: "设计或审查 CoRL 机器人学习论文的实验：多种子与评测回合数、任务套件广度、真机与仿真证据、sim-to-real gap 衡量、BC/RL/VLA 各系基线的公平性、泛化划分以及成功率统计。"
 examples_zh:
-  - 使用CORL 实验处理此任务
-  - 帮我将CORL 实验应用到当前项目中
+  - "审稿人说我的 CoRL 实验只跑了一个种子，帮我设计多种子和成功率统计"
+  - "帮我审查 CoRL 论文里真机与仿真的证据比例和基线公平性"
 ---
 
 # CoRL Experiments

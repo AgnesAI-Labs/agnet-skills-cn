@@ -15,12 +15,11 @@ tags:
 examples:
   - Use auditing gcp iam permissions for this task
   - Help me apply auditing gcp iam permissions to my current project
-name_zh: "审计 GCP IAM 权限"
-description_zh: >-
-  审计 GCP IAM 权限：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GCP IAM 权限审计"
+description_zh: "使用 gcloud CLI、Policy Analyzer 和 IAM Recommender 审计 Google Cloud Platform 的 IAM 权限，识别过度宽松的绑定、primitive 角色滥用、服务账号密钥泛滥以及跨项目访问风险。"
 examples_zh:
-  - 使用审计 GCP IAM 权限处理此任务
-  - 帮我将审计 GCP IAM 权限应用到当前项目中
+  - "用 gcloud 列出 GCP 项目里所有 primitive role 绑定和持有者过多的服务账号"
+  - "用 IAM Recommender 找出权限过大且长期未使用的服务账号并给出收敛建议"
 ---
 
 # Auditing GCP IAM Permissions

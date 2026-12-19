@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmgmt submission for this task
   - Help me apply jmgmt submission to my current project
-name_zh: "JMGMT 投稿"
-description_zh: >-
-  JMGMT 投稿：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志投稿检查"
+description_zh: "在通过 SAGE/ScholarOne 提交《管理学杂志》（Journal of Management，JOM）稿件前预检：50 页总页数限制、15 词以内的标题、250 词摘要、匿名评审要求、去标识化的数据透明表、JOM 格式指南、不用星号报告显著度、AI 使用披露与必备声明。"
 examples_zh:
-  - 使用JMGMT 投稿处理此任务
-  - 帮我将JMGMT 投稿应用到当前项目中
+  - "明天提交 JOM，帮我检查标题、摘要和 50 页限制是否达标"
+  - "JOM 投稿的匿名数据透明表和 AI 使用披露声明该怎么填？"
 ---
 
 # Submission Preflight (jmgmt-submission)

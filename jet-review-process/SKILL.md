@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jet review process for this task
   - Help me apply jet review process to my current project
-name_zh: "JET 审稿流程"
-description_zh: >-
-  JET 审稿流程：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志审稿流程"
+description_zh: "解读《经济理论杂志》的评审流程：编辑初筛、单盲评审、至少两位独立审稿人、编辑决策，以及审稿环节对生成式 AI 的界限。"
 examples_zh:
-  - 使用JET 审稿流程处理此任务
-  - 帮我将JET 审稿流程应用到当前项目中
+  - "投稿 JET 前想了解它的单盲评审和至少两位审稿人流程"
+  - "收到 JET 的决定信，帮我对照它的实际评审流程来理解"
 ---
 
 # Review Process (jet-review-process)

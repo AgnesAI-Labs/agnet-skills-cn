@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wacv artifact evaluation for this task
   - Help me apply wacv artifact evaluation to my current project
-name_zh: "WACV 制品评估"
-description_zh: >-
-  WACV 制品评估：面向WACV的学术投稿与评审技能，围绕WACV 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WACV 产物评估"
+description_zh: "为 WACV 论文准备两套产物：评审用的封存匿名包与录用后的公开发布。WACV 的应用导向要求产物能复现部署中的主张（延迟、功耗、鲁棒性），而不只是精度；还涉及数据集许可与发布，以及两轮 Revise-and-Resubmit 之间保持产物与论文同步。"
 examples_zh:
-  - 使用WACV 制品评估处理此任务
-  - 帮我将WACV 制品评估应用到当前项目中
+  - "帮我给 WACV 论文准备匿名评审包和录用后的开源版本"
+  - "WACV 应用赛道论文的产物要复现延迟和功耗，我该记录哪些指标？"
 ---
 
 # WACV Artifact Evaluation

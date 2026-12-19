@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cjms model formulation for this task
   - Help me apply cjms model formulation to my current project
-name_zh: "CJMS 模型 Formulation"
-description_zh: >-
-  CJMS 模型 Formulation：面向Chinese Journal of Management Science的学术投稿与评审技能，围绕CJMS 模型 Formulation提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国管理科学模型构建"
+description_zh: "帮《中国管理科学》稿件把真实管理情境翻译成形式化模型：建立情境要素到变量、约束、目标与不确定性的映射表，区分优化、博弈和数据驱动模型族的刻画要点，并对假设逐条编号分类辩护。"
 examples_zh:
-  - 使用CJMS 模型 Formulation处理此任务
-  - 帮我将CJMS 模型 Formulation应用到当前项目中
+  - "我写了管理情境但模型像直接给公式，帮我补一张情境要素到模型的映射表"
+  - "帮我检查中国管理科学模型假设有没有循环假设，并按技术性、实质性、简化性分类辩护"
 ---
 
 # 问题刻画与模型构建（cjms-model-formulation）

@@ -16,11 +16,10 @@ examples:
   - Use jde identification strategy for this task
   - Help me apply jde identification strategy to my current project
 name_zh: "JDE 识别策略"
-description_zh: >-
-  JDE 识别策略：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 识别策略提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "当因果识别成为投 Journal of Development Economics 的瓶颈时，针对中低收入情境下的 RCT 与田野实验、DID、IV、RDD 等设计，按发展经济学实证规范做压力测试，在制表前把识别问题处理干净。"
 examples_zh:
-  - 使用JDE 识别策略处理此任务
-  - 帮我将JDE 识别策略应用到当前项目中
+  - "我的 DID 用了交错时间的双向固定效应，按 Journal of Development Economics 的要求该怎么换现代估计量？"
+  - "这个 RDD 的断点带宽和排他性约束够不够 JDE 的标准，帮我做一次识别压力测试"
 ---
 
 # Identification Strategy (jde-identification-strategy)

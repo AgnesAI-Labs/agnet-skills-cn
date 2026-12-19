@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jppm contribution framing for this task
   - Help me apply jppm contribution framing to my current project
-name_zh: "JPPM 贡献定位"
-description_zh: >-
-  JPPM 贡献定位：面向Journal of Public Policy and Marketing的学术投稿与评审技能，围绕JPPM 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共政策与营销杂志贡献凝练"
+description_zh: "打磨《公共政策与营销杂志》（JPP&M）稿件的政策贡献，重点写好不超过 300 词的政策贡献声明，把结论转成监管者或政策制定者能采取的具体行动，并守住证据与倡导之间的界线。只做贡献框定，不负责估计结果。"
 examples_zh:
-  - 使用JPPM 贡献定位处理此任务
-  - 帮我将JPPM 贡献定位应用到当前项目中
+  - "帮我重写 JPP&M 要求放在开头的那段 300 词政策贡献声明"
+  - "审稿人说我写成了倡议书，帮我把握证据和政策建议的分寸"
 ---
 
 # Contribution Framing (jppm-contribution-framing)

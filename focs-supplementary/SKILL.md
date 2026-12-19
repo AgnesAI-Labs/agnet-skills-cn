@@ -15,11 +15,10 @@ examples:
   - Use focs supplementary for this task
   - Help me apply focs supplementary to my current project
 name_zh: "FOCS 补充材料"
-description_zh: >-
-  FOCS 补充材料：面向FOCS的学术投稿与评审技能，围绕FOCS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "规划 FOCS 投稿中第十页之后的正文组织：该会没有单独补充材料通道，稿件本身就是完整版，需兼顾只读前十页的委员与通读全文的指定专家，安排好证明位置与导航。"
 examples_zh:
-  - 使用FOCS 补充材料处理此任务
-  - 帮我将FOCS 补充材料应用到当前项目中
+  - "FOCS 没有附录上传，第十页之后的证明该怎么组织才能方便审稿人读？"
+  - "帮我把 FOCS 论文的长证明挪到后半部分并加上阅读导航"
 ---
 
 # FOCS Supplementary

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use configuring hsm for key storage for this task
   - Help me apply configuring hsm for key storage to my current project
-name_zh: "配置 HSM 密钥存储"
-description_zh: >-
-  配置 HSM 密钥存储：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "HSM 密钥存储配置"
+description_zh: "通过 PKCS#11 标准接口配置硬件安全模块进行密钥存储，覆盖物理 HSM 和开发用 SoftHSM2 上的密钥生成、签名、加密和密钥管理，保证密钥不离开加固设备边界。"
 examples_zh:
-  - 使用配置 HSM 密钥存储处理此任务
-  - 帮我将配置 HSM 密钥存储应用到当前项目中
+  - "帮我配置 SoftHSM2 作为开发环境 PKCS#11 提供方，并实现密钥生成和签名流程"
+  - "怎么用 PKCS#11 把签名密钥放进 HSM，让应用只通过句柄完成签名和解密"
 ---
 # Configuring HSM for Key Storage
 

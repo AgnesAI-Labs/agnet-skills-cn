@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cn journal workflow for this task
   - Help me apply cn journal workflow to my current project
-name_zh: "CN 期刊工作流"
-description_zh: >-
-  CN 期刊工作流：面向中文社会科学期刊的学术投稿与评审技能，围绕CN 期刊工作流提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中文经管社科期刊工作流"
+description_zh: "中文经管社科期刊的投稿路由：先判断稿件的学科、问题层级、方法形态和读者对象，在中文期刊名单与中国社会科学、社会学研究等刊物之间比较契合度，再转入对应的单刊技能做改写。"
 examples_zh:
-  - 使用CN 期刊工作流处理此任务
-  - 帮我将CN 期刊工作流应用到当前项目中
+  - "我有一篇讲产业政策的实证文章，帮我判断该投哪本中文经管期刊"
+  - "帮我在多个中文社科期刊之间比较这篇稿件的契合度再决定投稿目标"
 ---
 
 # 中文经管社科期刊工作流（cn-journal-workflow）

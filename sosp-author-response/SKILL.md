@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sosp author response for this task
   - Help me apply sosp author response to my current project
-name_zh: "SOSP 作者回复"
-description_zh: >-
-  SOSP 作者回复：面向SOSP的学术投稿与评审技能，围绕SOSP 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SOSP 作者答复"
+description_zh: "在 SOSP 会前审稿回复窗口内起草答复：遵守该会严格章程，只纠正评审中的事实错误并回答审稿人明确提出的问题，控制在约 500 词内，不引入新实验、新数据或未来工作承诺。"
 examples_zh:
-  - 使用SOSP 作者回复处理此任务
-  - 帮我将SOSP 作者回复应用到当前项目中
+  - "帮我写 SOSP 的 author response，只纠正事实错误并控制字数"
+  - "SOSP 审稿人问了一个明确问题，帮我在答复窗口内简短回应"
 ---
 
 # SOSP Author Response

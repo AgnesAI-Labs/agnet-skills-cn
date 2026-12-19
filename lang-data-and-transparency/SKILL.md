@@ -15,12 +15,11 @@ tags:
 examples:
   - Use lang data and transparency for this task
   - Help me apply lang data and transparency to my current project
-name_zh: "LANG 数据与透明度"
-description_zh: >-
-  LANG 数据与透明度：面向Language Linguistic Society的学术投稿与评审技能，围绕LANG 数据与透明度提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Language 数据与透明"
+description_zh: "为《Language》稿件准备数据、标注和可复现材料，包括共享数据集与代码、逐语素标注的语料、录音文件，以及同语言顾问和社区合作的伦理；说明哪些材料该公开、如何保护，也不夸大期刊强制的存档要求。"
 examples_zh:
-  - 使用LANG 数据与透明度处理此任务
-  - 帮我将LANG 数据与透明度应用到当前项目中
+  - "帮我整理论文要共享的注释语料和声学文件，并检查顾问知情同意"
+  - "Language 现在要求公开数据吗，帮我把材料清单和伦理说明写清楚"
 ---
 
 # Data & Transparency (lang-data-and-transparency)

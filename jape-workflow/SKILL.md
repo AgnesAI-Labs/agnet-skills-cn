@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jape workflow for this task
   - Help me apply jape workflow to my current project
-name_zh: "JAPE 工作流程"
-description_zh: >-
-  JAPE 工作流程：面向Journal of Applied Econometrics的学术投稿与评审技能，围绕JAPE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《应用计量经济学杂志》项目流程"
+description_zh: "统筹《应用计量经济学杂志》（Journal of Applied Econometrics）稿件全生命周期：确认应用而非纯理论定位，在 35 页限制内做可复现分析，并安排强制性的 JAE Data Archive 归档；作为编排技能分流到其余十一项。"
 examples_zh:
-  - 使用JAPE 工作流程处理此任务
-  - 帮我将JAPE 工作流程应用到当前项目中
+  - "我准备投 Journal of Applied Econometrics，帮我把从选题到归档的完整路径规划一下"
+  - "这篇应用计量论文现在做到一半，帮我确认下一步该用哪个专项技能"
 ---
 
 # JAE Manuscript Workflow (jape-workflow)

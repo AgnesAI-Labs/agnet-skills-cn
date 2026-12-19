@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing mobile application management for this task
   - Help me apply implementing mobile application management to my current project
-name_zh: "实施移动应用管理"
-description_zh: >-
-  实施移动应用管理：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "移动应用管理"
+description_zh: "通过应用级控制保护托管与非托管移动设备上的企业数据，涵盖移动应用管理（MAM）策略、数据防泄漏、选择性擦除、应用配置和容器化，适用于 BYOD 场景下的 Intune 应用保护策略。"
 examples_zh:
-  - 使用实施移动应用管理处理此任务
-  - 帮我将实施移动应用管理应用到当前项目中
+  - "给员工 BYOD 手机上的 Outlook 配 Intune 应用保护策略，禁止复制公司邮件到个人应用"
+  - "员工离职时怎么只擦除手机上的企业应用数据而不动个人照片？"
 ---
 # Implementing Mobile Application Management
 

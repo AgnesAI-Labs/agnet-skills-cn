@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigir review process for this task
   - Help me apply sigir review process to my current project
-name_zh: "SIGIR 审稿流程"
-description_zh: >-
-  SIGIR 审稿流程：面向SIGIR的学术投稿与评审技能，围绕SIGIR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 审稿流程"
+description_zh: "解释 SIGIR 按轨道的 OpenReview/EasyChair 评审机制、全文双盲与 Resource/Demo 单匿名评审、作者兼审稿义务、IR 审稿人重视评估有效性高于新颖性的评分取向以及最终决定方式。"
 examples_zh:
-  - 使用SIGIR 审稿流程处理此任务
-  - 帮我将SIGIR 审稿流程应用到当前项目中
+  - "SIGIR 的 OpenReview 和 EasyChair 评审是按轨道分开的吗？"
+  - "帮我理解 SIGIR 双盲全文审稿和作者兼审稿人的要求"
 ---
 
 # SIGIR Review Process

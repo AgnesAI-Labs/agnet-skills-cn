@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing false positive reduction in siem for this task
   - Help me apply performing false positive reduction in siem to my current project
-name_zh: "执行 FALSE Positive Reduction SIEM"
-description_zh: >-
-  执行 FALSE Positive Reduction SIEM：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SIEM 误报降噪"
+description_zh: "通过系统化规则调优、阈值调整、关联逻辑优化、白名单与威胁情报富化来降低 SIEM 误报，缓解 SOC 告警疲劳，并可用于季度规则评审。"
 examples_zh:
-  - 使用执行 FALSE Positive Reduction SIEM处理此任务
-  - 帮我将执行 FALSE Positive Reduction SIEM应用到当前项目中
+  - "我们 SIEM 每天几万条告警一半是误报，帮我做一轮规则降噪与阈值调优"
+  - "对这几条误报最多的检测规则做分析，给出白名单和关联逻辑优化建议"
 ---
 
 # Performing False Positive Reduction in SIEM

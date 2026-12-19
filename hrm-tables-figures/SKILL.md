@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hrm tables figures for this task
   - Help me apply hrm tables figures to my current project
-name_zh: "HRM 表格与图表"
-description_zh: >-
-  HRM 表格与图表：面向Human Resource Management的学术投稿与评审技能，围绕HRM 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理图表制作"
+description_zh: "为 Human Resource Management 稿件制作符合管理学期刊规范的图表：含均值、标准差与信度的描述统计与相关表、模型递进表、交互与简单斜率图、理论模型图，以及定性研究的数据结构图；不负责分析。"
 examples_zh:
-  - 使用HRM 表格与图表处理此任务
-  - 帮我将HRM 表格与图表应用到当前项目中
+  - "我的 HRM 相关表缺了均值和信度，回归表也没体现模型递进，帮我重做表格"
+  - "这篇 Human Resource Management 论文有显著交互项但没画图，帮我设计简单斜率图"
 ---
 
 # Tables & Figures (hrm-tables-figures)

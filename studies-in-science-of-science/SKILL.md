@@ -14,12 +14,11 @@ tags:
 examples:
   - Use studies in science of science for this task
   - Help me apply studies in science of science to my current project
-name_zh: "研究科学科学"
-description_zh: >-
-  研究科学科学：面向中文社会科学期刊的学术投稿与评审技能，围绕研究科学科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "科学学研究期刊匹配"
+description_zh: "评估科学学或创新研究稿件是否适合投《科学学研究》：围绕科学计量、知识网络、创新理论、科研评价与科研组织等方向，评估理论和方法贡献、匿名评审要求与期刊定位，并提示直接拒稿风险和改投方向。"
 examples_zh:
-  - 使用研究科学科学处理此任务
-  - 帮我将研究科学科学应用到当前项目中
+  - "这篇用知识网络做科研评价的稿子投《科学学研究》合不合适"
+  - "按《科学学研究》的匿名投稿要求和理论贡献标准帮我改一下选题框架"
 ---
 
 # 《科学学研究》投稿（studies-in-science-of-science）

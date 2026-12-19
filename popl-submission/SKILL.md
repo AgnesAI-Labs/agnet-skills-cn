@@ -14,12 +14,11 @@ tags:
 examples:
   - Use popl submission for this task
   - Help me apply popl submission to my current project
-name_zh: "POPL 投稿"
-description_zh: >-
-  POPL 投稿：面向POPL的学术投稿与评审技能，围绕POPL 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POPL 投稿检查"
+description_zh: "为 POPL 唯一的 7 月 HotCRP 截稿做投稿审计：检查 acmsmall 25 页正文上限、格式不合即直接退回的规则、含公开证明仓库的理论论文如何保持全双盲、重复投稿风险，以及 AoE 截止前的上传顺序。"
 examples_zh:
-  - 使用POPL 投稿处理此任务
-  - 帮我将POPL 投稿应用到当前项目中
+  - "明天是 POPL 截稿，帮我检查 25 页正文和匿名要求"
+  - "我的 POPL 投稿附了公开的 Coq 仓库，怎么处理才不泄露身份？"
 ---
 
 # POPL Submission

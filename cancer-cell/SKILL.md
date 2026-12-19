@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cancer cell for this task
   - Help me apply cancer cell to my current project
-name_zh: "癌症细胞"
-description_zh: >-
-  癌症细胞：面向英文学术期刊的学术投稿与评审技能，围绕癌症细胞提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》期刊匹配"
+description_zh: "评估肿瘤生物学稿件是否契合 Cell Press 旗舰刊 Cancer Cell，要求机制研究（肿瘤起始、进展、耐药、免疫微环境）兼具明确转化或临床意义，并提供贡献框架、证据门槛和拒稿判断。"
 examples_zh:
-  - 使用癌症细胞处理此任务
-  - 帮我将癌症细胞应用到当前项目中
+  - "我这个肿瘤耐药机制研究投 Cancer Cell 够格吗？"
+  - "帮我按 Cancer Cell 的机制加转化定位重新梳理论文卖点"
 ---
 
 # Cancer Cell (cancer-cell)

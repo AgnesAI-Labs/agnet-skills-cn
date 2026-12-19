@@ -16,11 +16,10 @@ examples:
   - Use issta related work for this task
   - Help me apply issta related work to my current project
 name_zh: "ISSTA 相关工作"
-description_zh: >-
-  ISSTA 相关工作：面向ISSTA的学术投稿与评审技能，围绕ISSTA 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "把 ISSTA 投稿放在测试与分析文献中定位：覆盖 ICSE、FSE、ASE、ICST、PLDI、CAV 等邻近会议，以 delta 优先说明与最接近技术的区别，区分最相似的工具基线，在双盲下处理自引，并避免把论文引到错误的会议。"
 examples_zh:
-  - 使用ISSTA 相关工作处理此任务
-  - 帮我将ISSTA 相关工作应用到当前项目中
+  - "帮我写 ISSTA 论文的相关工作，重点区分和最接近的动态分析工具"
+  - "我引用的几篇文献会议名可能写错了，帮我核对相关工作里的引用出处"
 ---
 
 # ISSTA Related Work

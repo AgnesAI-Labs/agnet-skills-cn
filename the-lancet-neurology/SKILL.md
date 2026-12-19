@@ -14,12 +14,11 @@ tags:
 examples:
   - Use the lancet neurology for this task
   - Help me apply the lancet neurology to my current project
-name_zh: "Lancet Neurology 技能"
-description_zh: >-
-  Lancet Neurology 技能：面向英文学术期刊的学术投稿与评审技能，围绕Lancet Neurology 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "柳叶刀神经病学期刊匹配"
+description_zh: "评估临床神经病学稿件是否适合投《柳叶刀神经病学》：偏好改变临床实践的神经病学试验、神经系统疾病负担研究、与临床相关的转化进展和政策分析，评估证据门槛、行文体例以及直接拒稿风险。"
 examples_zh:
-  - 使用Lancet Neurology 技能处理此任务
-  - 帮我将Lancet Neurology 技能应用到当前项目中
+  - "这篇急性卒中二级预防的临床试验适合投 The Lancet Neurology 吗"
+  - "按《柳叶刀神经病学》对改变实践试验的要求帮我评估这篇神经病学稿件"
 ---
 
 # The Lancet Neurology (the-lancet-neurology)

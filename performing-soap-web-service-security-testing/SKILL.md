@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing soap web service security testing for this task
   - Help me apply performing soap web service security testing to my current project
-name_zh: "执行 SOAP Web 服务安全测试"
-description_zh: >-
-  执行 SOAP Web 服务安全测试：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SOAP Web 服务安全测试"
+description_zh: "分析 WSDL 定义并对 SOAP 接口做安全测试，检测 XML 注入、XXE、XPath 注入、XML 炸弹、WS-Security 绕过和 SOAPAction 伪造等与 XML 相关的问题。"
 examples_zh:
-  - 使用执行 SOAP Web 服务安全测试处理此任务
-  - 帮我将执行 SOAP Web 服务安全测试应用到当前项目中
+  - "分析这个 WSDL 并测试 SOAP 接口的 XXE 和 XPath 注入"
+  - "检查这个金融系统的 WS-Security 实现和 SOAPAction 头校验有没有问题"
 ---
 
 # Performing SOAP Web Service Security Testing

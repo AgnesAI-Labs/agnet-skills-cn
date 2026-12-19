@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ipsn workflow for this task
   - Help me apply ipsn workflow to my current project
-name_zh: "IPSN 工作流程"
-description_zh: >-
-  IPSN 工作流程：面向IPSN的学术投稿与评审技能，围绕IPSN 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IPSN 项目流程"
+description_zh: "按 CPS-IoT Week 时间节奏规划 IPSN 脉络项目：从赛道和会议选择、双盲投稿、部署与硬件物流、反驳、最佳研究产物奖到 ACM/IEEE 双出版方最终版，并如实考虑 IPSN 已并入 SenSys 的现状来安排日程。"
 examples_zh:
-  - 使用IPSN 工作流程处理此任务
-  - 帮我将IPSN 工作流程应用到当前项目中
+  - "以 CPS-IoT Week 为节点帮我倒排 IPSN 项目的完整时间线"
+  - "IPSN 已经并入 SenSys 了，帮我按 SenSys 的时间节点重排投稿和硬件部署的准备计划"
 ---
 
 # IPSN Workflow

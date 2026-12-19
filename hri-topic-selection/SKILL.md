@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hri topic selection for this task
   - Help me apply hri topic selection to my current project
-name_zh: "HRI 选题定位"
-description_zh: >-
-  HRI 选题定位：面向HRI的学术投稿与评审技能，围绕HRI 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 选题定位"
+description_zh: "判断人机机器人交互项目该投 ACM/IEEE HRI、CHI、ICRA/IROS 还是 RO-MAN 等，并依据机器人具身性与人在回路测试确定该进 HRI 五个 track（如 User Studies、Technical、Design）中的哪一个，同时结合会期日历看时机。"
 examples_zh:
-  - 使用HRI 选题定位处理此任务
-  - 帮我将HRI 选题定位应用到当前项目中
+  - "我这个机器人社交导航的用户研究应该投 HRI 还是 CHI，选哪个 track 更稳？"
+  - "帮我判断这个 HRI 项目符不符合 User Studies track 的贡献类型"
 ---
 
 # HRI Topic Selection

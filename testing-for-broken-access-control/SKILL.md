@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing for broken access control for this task
   - Help me apply testing for broken access control to my current project
-name_zh: "测试失效访问控制"
-description_zh: >-
-  测试失效访问控制：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "访问控制失效测试"
+description_zh: "按 OWASP A01:2021 系统测试 Web 应用和 API 的访问控制缺陷，包括越权提权、缺少功能级检查、不安全的直接对象引用和多租户数据泄露，配合 Burp Suite 的 Authorize 扩展进行验证。"
 examples_zh:
-  - 使用测试失效访问控制处理此任务
-  - 帮我将测试失效访问控制应用到当前项目中
+  - "帮我在多租户应用里测试不同角色能否越权访问管理接口"
+  - "用 Burp 的 Authorize 插件对比不同账号权限，找出缺少校验的接口"
 ---
 
 # Testing for Broken Access Control

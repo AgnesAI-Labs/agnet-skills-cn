@@ -16,12 +16,11 @@ tags:
 examples:
   - Use monitoring scada modbus traffic anomalies for this task
   - Help me apply monitoring scada modbus traffic anomalies to my current project
-name_zh: "监控 SCADA Modbus 流量异常"
-description_zh: >-
-  监控 SCADA Modbus 流量异常：OT 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SCADA Modbus 流量异常监测"
+description_zh: "用 pymodbus、Scapy 和 Zeek 对 SCADA/ICS 网络中的 Modbus TCP（502 端口）流量做深度包检测，建立 PLC/RTU 正常通信基线，检测异常功能码、未授权寄存器写入和侦察行为，识别针对工控设备的攻击。"
 examples_zh:
-  - 使用监控 SCADA Modbus 流量异常处理此任务
-  - 帮我将监控 SCADA Modbus 流量异常应用到当前项目中
+  - "分析这段 Modbus TCP 抓包，找出异常的寄存器写入和功能码 43 的设备枚举"
+  - "用 Zeek 和 pymodbus 给 SCADA 网络建立正常通信基线并配置异常告警"
 ---
 # Monitoring SCADA Modbus Traffic Anomalies
 

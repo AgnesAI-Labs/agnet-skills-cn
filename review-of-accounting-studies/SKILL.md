@@ -15,12 +15,11 @@ tags:
 examples:
   - Use review of accounting studies for this task
   - Help me apply review of accounting studies to my current project
-name_zh: "评审会计研究"
-description_zh: >-
-  评审会计研究：面向英文社会科学期刊的学术投稿与评审技能，围绕评审会计研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RAST 会计研究评论期刊匹配"
+description_zh: "判断会计学稿件是否契合《会计研究评论》（RAST）的定位：该刊重视估值、披露与会计信息经济学，兼收解析模型和扎实的档案实证，并提示投稿费用与直接拒稿风险。"
 examples_zh:
-  - 使用评审会计研究处理此任务
-  - 帮我将评审会计研究应用到当前项目中
+  - "我这篇披露方向的会计论文适合投 RAST 吗？"
+  - "帮我评估这份稿件和 Review of Accounting Studies 的匹配度，看看有没有被直接拒稿的风险"
 ---
 
 # Review of Accounting Studies (review-of-accounting-studies)

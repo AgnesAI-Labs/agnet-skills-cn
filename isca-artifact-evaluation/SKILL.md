@@ -15,12 +15,11 @@ tags:
 examples:
   - Use isca artifact evaluation for this task
   - Help me apply isca artifact evaluation to my current project
-name_zh: "ISCA 制品评估"
-description_zh: >-
-  ISCA 制品评估：面向ISCA的学术投稿与评审技能，围绕ISCA 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ISCA 产物评估"
+description_zh: "为录用的 ISCA 论文准备 ACM 产物评审与徽章申请：根据评审者时间预算界定哪些结果可复现，打包仿真器为主的工作流方便他人运行，撰写面向评审的附录，并争取会印在论文上的 Artifacts Available、Functional、Reusable 等徽章。"
 examples_zh:
-  - 使用ISCA 制品评估处理此任务
-  - 帮我将ISCA 制品评估应用到当前项目中
+  - "ISCA 论文录用了，帮我按 ACM 徽章要求整理 gem5 仿真产物和评审附录"
+  - "我们的产物依赖自定义仿真器补丁，怎么打包才能让评审者跑起来？"
 ---
 
 # ISCA Artifact Evaluation

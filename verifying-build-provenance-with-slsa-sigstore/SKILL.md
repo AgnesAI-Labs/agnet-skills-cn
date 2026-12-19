@@ -17,12 +17,11 @@ tags:
 examples:
   - Use verifying build provenance with slsa sigstore for this task
   - Help me apply verifying build provenance with slsa sigstore to my current project
-name_zh: "Verifying BUILD Provenance SLSA Sigstore 安全技能"
-description_zh: >-
-  Verifying BUILD Provenance SLSA Sigstore 安全技能：供应链安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SLSA 与 Sigstore 构建来源验证"
+description_zh: "用 Sigstore 的 cosign（verify、verify-attestation、verify-blob-attestation）和 slsa-verifier 校验制品签名与 SLSA 来源证明，核对无密钥 OIDC 构建者身份和源仓库，确保产物确实由可信流水线构建且未被篡改。"
 examples_zh:
-  - 使用Verifying BUILD Provenance SLSA Sigstore 安全技能处理此任务
-  - 帮我将Verifying BUILD Provenance SLSA Sigstore 安全技能应用到当前项目中
+  - "在部署前用 cosign 和 slsa-verifier 验证这个镜像的签名和 SLSA 来源"
+  - "帮我确认这个 release 制品是不是由我们信任的 GitHub Actions 工作流构建的"
 ---
 # Verifying Build Provenance with SLSA and Sigstore
 

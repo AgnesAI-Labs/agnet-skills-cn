@@ -15,12 +15,11 @@ tags:
 examples:
   - Use pmla argument development for this task
   - Help me apply pmla argument development to my current project
-name_zh: "PMLA Argument 发展"
-description_zh: >-
-  PMLA Argument 发展：面向PMLA的学术投稿与评审技能，围绕PMLA Argument 发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PMLA 论证构建"
+description_zh: "把 PMLA 论文的解读发展成文学与语言研究的重要贡献：提炼清晰且有后果的论文命题，把含义充分展开，避免只描述文本而没有立场，让文章成为领域可用得上的论证。"
 examples_zh:
-  - 使用PMLA Argument 发展处理此任务
-  - 帮我将PMLA Argument 发展应用到当前项目中
+  - "我的 PMLA 论文细读很丰富但说不清楚所以然，帮我构建论证和命题"
+  - "帮我检查这篇文学研究论文的论点是否足以构成对领域的贡献"
 ---
 
 # Argument Development (pmla-argument-development)

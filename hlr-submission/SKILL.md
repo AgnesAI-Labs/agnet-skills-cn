@@ -14,12 +14,11 @@ tags:
 examples:
   - Use hlr submission for this task
   - Help me apply hlr submission to my current project
-name_zh: "HLR 投稿"
-description_zh: >-
-  HLR 投稿：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论投稿检查"
+description_zh: "通过哈佛法律评论自有电子投稿系统上传前的最终核查：近终稿完整度、匿名化、篇幅限制、Bluebook 第 22 版脚注、expedite 设置和投稿季时间；只做上传前检查，不规划投稿策略或起草内容。"
 examples_zh:
-  - 使用HLR 投稿处理此任务
-  - 帮我将HLR 投稿应用到当前项目中
+  - "明天要在哈佛法律评论官网系统提交，帮我检查匿名化和 Bluebook 脚注是否齐全"
+  - "HLR 投稿前最后一遍 preflight：篇幅、脚注、expedite 设置还差什么？"
 ---
 
 # Submission Preflight (hlr-submission)

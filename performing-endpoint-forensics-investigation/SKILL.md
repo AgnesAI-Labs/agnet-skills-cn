@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing endpoint forensics investigation for this task
   - Help me apply performing endpoint forensics investigation to my current project
-name_zh: "执行端点取证调查"
-description_zh: >-
-  执行端点取证调查：终端安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "终端取证调查"
+description_zh: "对受感染终端开展内存采集、磁盘镜像、痕迹分析和时间线重建，使用 Volatility 3、KAPE、Autopsy、Zimmerman 工具提取 prefetch、shimcache 等制品，用于事件调查、法务取证与影响面评估。"
 examples_zh:
-  - 使用执行端点取证调查处理此任务
-  - 帮我将执行端点取证调查应用到当前项目中
+  - "这台被入侵的终端需要做完整取证，帮我采集内存和磁盘镜像并重建攻击时间线"
+  - "用 KAPE 收集终端的执行痕迹，分析攻击者横向移动的路径"
 ---
 # Performing Endpoint Forensics Investigation
 

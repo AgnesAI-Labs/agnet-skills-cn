@@ -16,11 +16,10 @@ examples:
   - Use isca topic selection for this task
   - Help me apply isca topic selection to my current project
 name_zh: "ISCA 选题定位"
-description_zh: >-
-  ISCA 选题定位：面向ISCA的学术投稿与评审技能，围绕ISCA 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一个项目是否适合投 ACM/IEEE 体系结构旗舰会议 ISCA：检验硬件本身是不是论文的核心贡献，在 ISCA 的 11 月截稿与 MICRO、HPCA、ASPLOS 的年度日程之间做选择，并衡量主轨与工业轨的取舍。"
 examples_zh:
-  - 使用ISCA 选题定位处理此任务
-  - 帮我将ISCA 选题定位应用到当前项目中
+  - "我这个加速器设计项目投 ISCA 还是 MICRO 更合适？"
+  - "论文的贡献是硬件结构还是软件优化，帮我判断够不够 ISCA 的选题标准"
 ---
 
 # ISCA Topic Selection

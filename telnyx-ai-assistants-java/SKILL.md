@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai assistants java for this task
   - Help me apply telnyx ai assistants java to my current project
-name_zh: "Telnyx AI 助手 Java"
-description_zh: >-
-  Telnyx AI 助手 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 语音助手配置（Java）"
+description_zh: "通过 Telnyx Java SDK 管理 AI 语音助手，调整系统指令、绑定知识库并接入外部工具。"
 examples_zh:
-  - 使用Telnyx AI 助手 Java处理此任务
-  - 帮我将Telnyx AI 助手 Java应用到当前项目中
+  - "用 Java SDK 创建 Telnyx AI 语音助手并绑定知识库"
+  - "用 Java 更新现有助手的指令"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

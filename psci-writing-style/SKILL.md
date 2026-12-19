@@ -14,12 +14,11 @@ tags:
 examples:
   - Use psci writing style for this task
   - Help me apply psci writing style to my current project
-name_zh: "PSCI 写作风格"
-description_zh: >-
-  PSCI 写作风格：面向Psychological Science的学术投稿与评审技能，围绕PSCI 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理科学写作风格"
+description_zh: "按《心理科学》（Psychological Science）独特的字数格式撰写和打磨稿件：引言、讨论、脚注、致谢和附录合计不超过 2000 词（方法与结果不计），配 150 词结构式摘要，全文遵循 APA 第 7 版。技能帮你精简行文与格式，不编造内容。"
 examples_zh:
-  - 使用PSCI 写作风格处理此任务
-  - 帮我将PSCI 写作风格应用到当前项目中
+  - "我的 Psychological Science 引言和讨论超字数了，帮我压缩但保留核心论证"
+  - "帮我按《心理科学》要求写一段 150 词的结构式摘要并检查 APA 第 7 版格式"
 ---
 
 # Writing Style (psci-writing-style)

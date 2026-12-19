@@ -14,12 +14,11 @@ tags:
 examples:
   - Use webconf submission for this task
   - Help me apply webconf submission to my current project
-name_zh: "Webconf 投稿"
-description_zh: >-
-  Webconf 投稿：面向THE WEB Conference的学术投稿与评审技能，围绕Webconf 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WWW 会议投稿检查"
+description_zh: "在 WWW 摘要或全文截止前审查研究 track 投稿：十个 track 的取舍、单 PDF 12 页内正文 8 页加参考文献与附录的页数账、EasyChair 资料完整、作者名单锁定、7 篇投稿上限和双盲自查。"
 examples_zh:
-  - 使用Webconf 投稿处理此任务
-  - 帮我将Webconf 投稿应用到当前项目中
+  - "下周三就是 WWW 摘要截止，帮我查一下作者名单锁定和 12 页页数规则有没有踩线"
+  - "我的论文适合投 WWW 十个研究 track 里的哪一个，另外 7 篇投稿上限怎么算"
 ---
 
 # Web Conference Submission

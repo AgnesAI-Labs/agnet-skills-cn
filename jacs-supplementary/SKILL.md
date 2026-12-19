@@ -15,11 +15,10 @@ examples:
   - Use jacs supplementary for this task
   - Help me apply jacs supplementary to my current project
 name_zh: "JACS 补充材料"
-description_zh: >-
-  JACS 补充材料：面向Journal of the American Chemical Society的学术投稿与评审技能，围绕JACS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 JACS 稿件组装并审查支持信息：完整的实验步骤、全部化合物的表征数据、关键谱图复印件以及晶体学 CIF 与 CCDC 编号，让独立化学家能够复现每个结果、确认每个结构；不决定该做哪些实验。"
 examples_zh:
-  - 使用JACS 补充材料处理此任务
-  - 帮我将JACS 补充材料应用到当前项目中
+  - "帮我按 JACS 要求整理支持信息，包括合成步骤、表征和谱图"
+  - "我的晶体结构还没存 CCDC，帮我梳理支持信息里还缺什么再投稿"
 ---
 
 # Supporting Information (jacs-supplementary)

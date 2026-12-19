@@ -15,12 +15,11 @@ tags:
 examples:
   - Use modern economic science for this task
   - Help me apply modern economic science to my current project
-name_zh: "现代经济科学"
-description_zh: >-
-  现代经济科学：面向中文社会科学期刊的学术投稿与评审技能，围绕现代经济科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代经济科学期刊匹配"
+description_zh: "评估中文经济或金融稿件与《当代经济科学》的匹配度：该刊由教育部主管、西安交通大学主办，是 CSSCI 经济类双月刊，偏好宏观经济、产业组织、金融市场、公司金融、制度经济与高质量发展研究；技能覆盖双向匿名审稿、仅采编系统投稿、摘要 200 字、关键词 3–8 组和标题 20 字以内的体例要求。"
 examples_zh:
-  - 使用现代经济科学处理此任务
-  - 帮我将现代经济科学应用到当前项目中
+  - "帮我看看这篇公司金融的论文适不适合投《当代经济科学》"
+  - "按《当代经济科学》的要求检查我的摘要字数、关键词数量和参考文献格式"
 ---
 
 # 《当代经济科学》投稿（modern-economic-science）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jde workflow for this task
   - Help me apply jde workflow to my current project
-name_zh: "JDE 工作流程"
-description_zh: >-
-  JDE 工作流程：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JDE 项目流程"
+description_zh: "决定下一个该用哪个 jde 子技能，或为 Journal of Development Economics 投稿排版从选题到返修答复的工作顺序；只做路由，不替代专项技能。"
 examples_zh:
-  - 使用JDE 工作流程处理此任务
-  - 帮我将JDE 工作流程应用到当前项目中
+  - "我这篇 JDE 稿件的识别策略定了，按流程下一步该先做分析还是图表？"
+  - "帮我按 Journal of Development Economics 的投稿阶段排一下各技能的使用顺序"
 ---
 
 # JDE Workflow Router (jde-workflow)

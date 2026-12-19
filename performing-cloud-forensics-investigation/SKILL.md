@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing cloud forensics investigation for this task
   - Help me apply performing cloud forensics investigation to my current project
-name_zh: "执行云取证调查"
-description_zh: >-
-  执行云取证调查：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "云环境取证调查"
+description_zh: "用 AWS CLI、Azure CLI 或 gcloud 收集分析云取证证据，包括给磁盘卷打快照、捕获实例元数据和安全组配置，保全 CloudTrail、Activity Log、Audit Log 等云原生日志，用于排查云上失陷和追踪未授权 API 访问。"
 examples_zh:
-  - 使用执行云取证调查处理此任务
-  - 帮我将执行云取证调查应用到当前项目中
+  - "AWS 上发现可疑入侵，帮我给受影响 EC2 卷做快照并保全 CloudTrail 日志"
+  - "调查 Azure 上被入侵的虚拟机，收集活动日志、安全组配置和磁盘证据"
 ---
 
 # Performing Cloud Forensics Investigation

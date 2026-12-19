@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnas track for this task
   - Help me apply pnas track to my current project
-name_zh: "PNAS 追踪"
-description_zh: >-
-  PNAS 追踪：面向PNAS的学术投稿与评审技能，围绕PNAS 追踪提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS 投稿通道选择"
+description_zh: "帮作者在 PNAS 的直接投稿（Direct Submission）和由 NAS 院士推荐的 Contributed 通道之间做选择：讲清两条通道的资格、编辑或推荐院士的角色、已停用的历史通道，以及哪类稿件适合哪条路。适合规划投稿处理路径时使用。"
 examples_zh:
-  - 使用PNAS 追踪处理此任务
-  - 帮我将PNAS 追踪应用到当前项目中
+  - "我们准备投 PNAS，该选 Direct Submission 还是找 NAS 院士走 Contributed？"
+  - "PNAS 文章上写着 Contributed by 和 Edited by，这两个标注分别意味着什么？"
 ---
 
 # Submission Track Selection (pnas-track)

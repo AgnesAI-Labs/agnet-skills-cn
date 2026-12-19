@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aaai author response for this task
   - Help me apply aaai author response to my current project
-name_zh: "AAAI 作者回复"
-description_zh: >-
-  AAAI 作者回复：面向AAAI的学术投稿与评审技能，围绕AAAI 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AAAI 作者答复"
+description_zh: "针对 AAAI 的短篇字符受限作者反馈窗口起草审稿回复，遵守禁止 URL、不引入新结果等规则，并应对 AI 生成审稿意见以及两阶段评审中第二阶段反馈的机制。帮助在有限篇幅内优先纠正影响决定的事实错误。"
 examples_zh:
-  - 使用AAAI 作者回复处理此任务
-  - 帮我将AAAI 作者回复应用到当前项目中
+  - "AAAI 审稿意见出来了，只有 2500 字符，帮我起草一份聚焦关键问题的 rebuttal"
+  - "有一条 AI 生成的审稿意见明显误读了我的实验，回复里该怎么处理？"
 ---
 
 # AAAI Author Response

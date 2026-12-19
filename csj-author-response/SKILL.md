@@ -15,12 +15,11 @@ tags:
 examples:
   - Use csj author response for this task
   - Help me apply csj author response to my current project
-name_zh: "CSJ 作者回复"
-description_zh: >-
-  CSJ 作者回复：面向Computer Science Journal的学术投稿与评审技能，围绕CSJ 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机科学审稿回复"
+description_zh: "《计算机科学》采用期刊式多轮修回（小修/大修），技能帮助准备逐条答复信与修改说明：回应外审和编辑意见、区分小修与大修策略、在正文标注改动页码与图表位置、对不能采纳的意见礼貌给据，并提供中文答复信结构与模板。"
 examples_zh:
-  - 使用CSJ 作者回复处理此任务
-  - 帮我将CSJ 作者回复应用到当前项目中
+  - "收到《计算机科学》的大修意见了，帮我按期刊格式整理逐条答复信"
+  - "小修意见里有两条我不太同意，怎么在回复信里礼貌地说明理由？"
 ---
 
 # 《计算机科学》审稿意见答复与修回说明

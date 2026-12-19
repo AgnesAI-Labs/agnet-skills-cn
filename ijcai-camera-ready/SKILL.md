@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ijcai camera ready for this task
   - Help me apply ijcai camera ready to my current project
-name_zh: "IJCAI 终稿准备"
-description_zh: >-
-  IJCAI 终稿准备：面向IJCAI的学术投稿与评审技能，围绕IJCAI 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJCAI 最终版准备"
+description_zh: "把录用的 IJCAI 或 IJCAI-ECAI 论文准备成最终版：作者去匿名、核对作者顺序、处理版权和论文集元数据、按官方样式做最终排版与源码打包，并确认现场报告义务和产物发布时间。"
 examples_zh:
-  - 使用IJCAI 终稿准备处理此任务
-  - 帮我将IJCAI 终稿准备应用到当前项目中
+  - "IJCAI 录用了，帮我检查最终版的作者信息、版权表单和排版源码"
+  - "IJCAI 最终版可以改作者顺序吗，现场报告有什么要求？"
 ---
 
 # IJCAI Camera Ready

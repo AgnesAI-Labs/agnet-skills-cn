@@ -14,12 +14,11 @@ tags:
 examples:
   - Use implementing microsegmentation with guardicore for this task
   - Help me apply implementing microsegmentation with guardicore to my current project
-name_zh: "实施 Microsegmentation Guardicore"
-description_zh: >-
-  实施 Microsegmentation Guardicore：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Guardicore 微隔离"
+description_zh: "使用 Akamai Guardicore Segmentation 梳理应用依赖、可视化东西向流量，并为虚拟机、容器、裸机和云上资产创建细粒度的最小权限网络策略，阻止横向移动并满足 PCI DSS、HIPAA 分段要求。"
 examples_zh:
-  - 使用实施 Microsegmentation Guardicore处理此任务
-  - 帮我将实施 Microsegmentation Guardicore应用到当前项目中
+  - "用 Guardicore 先画出生产环境的东西向流量图，再按应用依赖建微隔离策略"
+  - "为了过 PCI DSS 的网络分段要求，帮我在 Guardicore 里隔离支付卡数据区"
 ---
 
 # Implementing Microsegmentation with Guardicore

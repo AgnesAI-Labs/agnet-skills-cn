@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amann proposal framing for this task
   - Help me apply amann proposal framing to my current project
-name_zh: "AMANN Proposal 定位"
-description_zh: >-
-  AMANN Proposal 定位：面向Academy of Management Annals的学术投稿与评审技能，围绕AMANN Proposal 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会年鉴提案构思"
+description_zh: "撰写管理学会年鉴的门槛材料——正文不超过 5 页、含四个标题栏目的提案，在每年 4 月 1 日与 10 月 1 日截止前提交，只有提案获邀才会进入完整综述评审。"
 examples_zh:
-  - 使用AMANN Proposal 定位处理此任务
-  - 帮我将AMANN Proposal 定位应用到当前项目中
+  - "帮我按 Annals 的四个标题要求写一份 5 页以内的综述提案"
+  - "10 月 1 日截止前要交 Annals 提案，帮我看这份草稿够不够格"
 ---
 
 # Proposal Framing — the Gate (amann-proposal-framing)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use operations research for this task
   - Help me apply operations research to my current project
-name_zh: "运筹学"
-description_zh: >-
-  运筹学：面向英文社会科学期刊的学术投稿与评审技能，围绕运筹学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运筹学期刊匹配"
+description_zh: "优化、随机模型、排队论或应用数学建模稿件投 INFORMS 方法论旗舰刊 Operations Research 的适配评估：该刊看重运筹学方法本身的深度、正确性与重要性，而非单纯应用；技能检查选题契合、框定、方法与证据门槛、写作风格和初筛风险。"
 examples_zh:
-  - 使用运筹学处理此任务
-  - 帮我将运筹学应用到当前项目中
+  - "我的排队论论文适合投 Operations Research 还是应用型运筹期刊？"
+  - "按 Operations Research 的标准看看我的数学模型贡献够不够分量"
 ---
 
 # Operations Research (operations-research)

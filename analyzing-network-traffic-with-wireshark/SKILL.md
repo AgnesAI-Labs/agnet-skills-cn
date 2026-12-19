@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing network traffic with wireshark for this task
   - Help me apply analyzing network traffic with wireshark to my current project
-name_zh: "分析网络流量 Wireshark"
-description_zh: >-
-  分析网络流量 Wireshark：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Wireshark 网络流量分析"
+description_zh: "用 Wireshark 和 tshark 抓取并分析网络数据包，识别恶意流量模式、排查协议问题、提取文件与凭据等产物，并在授权网段内支持事件响应调查。"
 examples_zh:
-  - 使用分析网络流量 Wireshark处理此任务
-  - 帮我将分析网络流量 Wireshark应用到当前项目中
+  - "用 tshark 从这个 pcap 里导出所有 HTTP 传输的可执行文件和用户名密码"
+  - "这段抓包延迟很高，帮我用 Wireshark 分析重传和分片问题"
 ---
 # Analyzing Network Traffic with Wireshark
 

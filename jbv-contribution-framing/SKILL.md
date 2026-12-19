@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbv contribution framing for this task
   - Help me apply jbv contribution framing to my current project
-name_zh: "JBV 贡献定位"
-description_zh: >-
-  JBV 贡献定位：面向Journal of Business Venturing的学术投稿与评审技能，围绕JBV 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "企业创业杂志贡献凝练"
+description_zh: "把既有结果或理论提炼成 Journal of Business Venturing 要求的明确创业学贡献：论文提出了关于创业现象的什么新理论、边界条件在哪、跨学科意义何在；只凝练主张，不搭建机制也不润色文字。"
 examples_zh:
-  - 使用JBV 贡献定位处理此任务
-  - 帮我将JBV 贡献定位应用到当前项目中
+  - "编辑说我的贡献只是加了一个情境，帮我按 JBV 的标准重写贡献段"
+  - "我这篇创业研究论文的理论贡献怎么写才能过 Journal of Business Venturing 的编辑初审？"
 ---
 
 # Contribution Framing (jbv-contribution-framing)

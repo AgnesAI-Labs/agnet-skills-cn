@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing tls certificate transparency logs for this task
   - Help me apply analyzing tls certificate transparency logs to my current project
-name_zh: "分析 TLS 证书透明度日志"
-description_zh: >-
-  分析 TLS 证书透明度日志：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CT 日志仿冒域名查询"
+description_zh: "通过 crt.sh 和 pycrtsh 查询证书透明度日志，结合 Levenshtein 编辑距离识别抢注域名和品牌仿冒，监测新签发证书中的钓鱼基础设施，用于主动发现钓鱼域名和证书监控。"
 examples_zh:
-  - 使用分析 TLS 证书透明度日志处理此任务
-  - 帮我将分析 TLS 证书透明度日志应用到当前项目中
+  - "查 crt.sh 上最近签发的证书里有没有和我们的域名只差一两个字符的"
+  - "用 pycrtsh 监控品牌仿冒证书，发现新签发就告诉我"
 ---
 
 # Analyzing TLS Certificate Transparency Logs

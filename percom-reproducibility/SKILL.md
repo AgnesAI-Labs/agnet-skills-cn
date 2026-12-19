@@ -14,12 +14,11 @@ tags:
 examples:
   - Use percom reproducibility for this task
   - Help me apply percom reproducibility to my current project
-name_zh: "Percom 可复现性"
-description_zh: >-
-  Percom 可复现性：面向PerCom的学术投稿与评审技能，围绕Percom 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 可复现性"
+description_zh: "强化 IEEE PerCom 面向人类被试传感的可复现性与开放数据证据：撰写数据可用性声明，处理带 IRB 与知情同意的去标识化数据集，记录设备、采样与标注来源，说明跨被试复现的真实程度并保持论文与数据集一致。"
 examples_zh:
-  - 使用Percom 可复现性处理此任务
-  - 帮我将Percom 可复现性应用到当前项目中
+  - "帮我写 PerCom 的数据可用性声明并检查数据集与论文描述是否一致"
+  - "我的 PerCom 传感数据涉及人类被试，帮我在伦理允许范围内整理可复现材料"
 ---
 
 # PerCom Reproducibility

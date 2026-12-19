@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jaar scholarly positioning for this task
   - Help me apply jaar scholarly positioning to my current project
-name_zh: "JAAR Scholarly 定位"
-description_zh: >-
-  JAAR Scholarly 定位：面向Journal of the American Academy of Religion的学术投稿与评审技能，围绕JAAR Scholarly 定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAAR 学术定位"
+description_zh: "把 JAAR 论文放进宗教学界的学术对话中，让文章看起来是对整个宗教研究领域的贡献，而不只是某个子领域的脚注：跨越传统与方法说明介入点与意义，不负责撰写文献综述。"
 examples_zh:
-  - 使用JAAR Scholarly 定位处理此任务
-  - 帮我将JAAR Scholarly 定位应用到当前项目中
+  - "审稿人说我只和本子领域对话，帮我重新写 JAAR 论文引言里的学术定位"
+  - "帮我说明这篇 JAAR 论文对整个宗教研究而不只是佛教研究的价值所在"
 ---
 
 # Scholarly Positioning (jaar-scholarly-positioning)

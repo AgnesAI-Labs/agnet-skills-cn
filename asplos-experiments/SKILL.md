@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asplos experiments for this task
   - Help me apply asplos experiments to my current project
-name_zh: "Asplos 实验"
-description_zh: >-
-  Asplos 实验：面向ASPLOS的学术投稿与评审技能，围绕Asplos 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 实验设计"
+description_zh: "设计或审查 ASPLOS 论文的评估：在真实芯片、FPGA 原型和周期级模拟器之间按误差模型取舍并说明局限，选择跨体系结构、系统和编程语言三个社区都站得住的工作负载与基线，通过消融归因收益，并如实报告能耗、面积和开销。"
 examples_zh:
-  - 使用Asplos 实验处理此任务
-  - 帮我将Asplos 实验应用到当前项目中
+  - "审稿人说我的 ASPLOS 模拟器实验没说明误差，帮我补充实验平台选择和局限说明"
+  - "帮我把 ASPLOS 的消融实验和能耗面积开销报告设计得更完整"
 ---
 
 # ASPLOS Experiments

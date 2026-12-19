@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cte heterogeneity for this task
   - Help me apply cte heterogeneity to my current project
-name_zh: "CTE Heterogeneity 技能"
-description_zh: >-
-  CTE Heterogeneity 技能：面向Finance and Trade Economics的学术投稿与评审技能，围绕CTE Heterogeneity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财贸经济异质性分析"
+description_zh: "设计《财贸经济》稿件的异质性分析：按企业特征、市场与要素约束、财政制度环境、区域城市层级、周期时间窗等财经制度相关维度切分，至少三个维度、每个维度两个子样本，要求理论依据并报告 Chow 检验或交互项的组间差异，避免只切“东中西”。"
 examples_zh:
-  - 使用CTE Heterogeneity 技能处理此任务
-  - 帮我将CTE Heterogeneity 技能应用到当前项目中
+  - "审稿人让我补异质性分析，帮我按《财贸经济》偏好设计几个与财税制度相关的切分维度"
+  - "我只切了东中西和国企民企，怎么补做更有理论依据的异质性检验？"
 ---
 
 # 异质性分析（cte-heterogeneity）

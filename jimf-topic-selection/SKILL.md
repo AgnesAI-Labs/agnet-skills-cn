@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jimf topic selection for this task
   - Help me apply jimf topic selection to my current project
-name_zh: "JIMF 选题定位"
-description_zh: >-
-  JIMF 选题定位：面向Journal of International Money and Finance的学术投稿与评审技能，围绕JIMF 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际货币与金融杂志选题定位"
+description_zh: "判断一个问题是否属于 JIMF 而非 JIE、JME、JMCB 或 JFE，检验国际或跨境维度是否承重，并把国内结果恰当地转成国际货币金融问题。"
 examples_zh:
-  - 使用JIMF 选题定位处理此任务
-  - 帮我将JIMF 选题定位应用到当前项目中
+  - "这个跨境银行流动的题目投 JIMF 还是 JMCB，帮我看国际维度是否够硬"
+  - "我的结果去掉汇率后几乎不剩东西了，帮我判断它还算不算国际货币金融选题"
 ---
 
 # Topic Selection (jimf-topic-selection)

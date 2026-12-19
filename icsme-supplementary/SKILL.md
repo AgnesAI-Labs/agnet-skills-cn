@@ -15,11 +15,10 @@ examples:
   - Use icsme supplementary for this task
   - Help me apply icsme supplementary to my current project
 name_zh: "ICSME 补充材料"
-description_zh: >-
-  ICSME 补充材料：面向ICSME的学术投稿与评审技能，围绕ICSME 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "规划 ICSME 论文哪些内容留在正文、哪些放进匿名产物和附录，说明 IEEEtran 双栏十页内图表与附录都计页、决定结论的关键证据必须留在评审页内，以及如何拆分挖掘或演化论文的正文与复现包。"
 examples_zh:
-  - 使用ICSME 补充材料处理此任务
-  - 帮我将ICSME 补充材料应用到当前项目中
+  - "帮我把 ICSME 这篇演化挖掘论文的正文和复现包内容拆分一下"
+  - "哪些实验结果必须留在 ICSME 正文里，哪些可以放到附录？"
 ---
 
 # ICSME Supplementary

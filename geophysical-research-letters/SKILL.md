@@ -15,12 +15,11 @@ tags:
 examples:
   - Use geophysical research letters for this task
   - Help me apply geophysical research letters to my current project
-name_zh: "Geophysical 研究快报"
-description_zh: >-
-  Geophysical 研究快报：面向英文学术期刊的学术投稿与评审技能，围绕Geophysical 研究快报提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "地球物理研究快报期刊匹配"
+description_zh: "短篇高影响地球与空间科学快报投 AGU 旗下 Wiley 出版的 Geophysical Research Letters 前的契合分析：该刊要求简洁而重要，覆盖大气、海洋、固体地球、水文、冰冻圈、生物地球科学与空间物理。"
 examples_zh:
-  - 使用Geophysical 研究快报处理此任务
-  - 帮我将Geophysical 研究快报应用到当前项目中
+  - "我的大气外强迫研究适合投 Geophysical Research Letters 吗？"
+  - "帮我把这篇海洋学成果提炼成一个 GRL 短篇快报的核心发现"
 ---
 
 # Geophysical Research Letters (geophysical-research-letters)

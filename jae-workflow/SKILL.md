@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jae workflow for this task
   - Help me apply jae workflow to my current project
-name_zh: "JAE 工作流程"
-description_zh: >-
-  JAE 工作流程：面向Journal of Accounting and Economics的学术投稿与评审技能，围绕JAE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《会计与经济学杂志》项目流程"
+description_zh: "充当《会计与经济学杂志》（JAE）稿件的流程路由器，根据当前阶段判断下一步该调用哪个 jae 专项技能，安排从选题到审稿回复的推进顺序；只负责分流，不替代专项技能。"
 examples_zh:
-  - 使用JAE 工作流程处理此任务
-  - 帮我将JAE 工作流程应用到当前项目中
+  - "我在写 JAE 稿件，刚定完题目，接下来该用哪个 jae 技能，按顺序排一下"
+  - "帮我把 JAE 从选题、投稿到审稿回复的整个流程理一遍，现在该做哪步"
 ---
 
 # Journal of Accounting and Economics Workflow (jae-workflow)

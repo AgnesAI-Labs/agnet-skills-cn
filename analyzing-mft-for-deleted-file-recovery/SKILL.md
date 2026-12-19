@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing mft for deleted file recovery for this task
   - Help me apply analyzing mft for deleted file recovery to my current project
-name_zh: "分析 MFT Deleted 文件恢复"
-description_zh: >-
-  分析 MFT Deleted 文件恢复：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "NTFS MFT 删除文件恢复分析"
+description_zh: "用 MFTECmd、analyzeMFT 和 X-Ways 分析 NTFS Master File Table，通过 MFT 记录、$LogFile、$UsnJrnl 和松弛空间恢复删除文件的元数据与内容；适用于恢复删除文件证据、重建 NTFS 文件系统时间线以及检测时间戳篡改。"
 examples_zh:
-  - 使用分析 MFT Deleted 文件恢复处理此任务
-  - 帮我将分析 MFT Deleted 文件恢复应用到当前项目中
+  - "从这块 NTFS 镜像的 $MFT 里恢复被删除文件的元数据和时间线"
+  - "帮我查一下这个分区有没有用时间戳篡改（timestomping）的反取证行为"
 ---
 
 # Analyzing MFT for Deleted File Recovery

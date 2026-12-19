@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing docker bench security assessment for this task
   - Help me apply performing docker bench security assessment to my current project
-name_zh: "执行 Docker 基准安全评估"
-description_zh: >-
-  执行 Docker 基准安全评估：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Docker Bench 安全基线评估"
+description_zh: "运行基于 CIS Docker Benchmark 的开源审计脚本 docker-bench-security，检查宿主配置、守护进程设置、镜像和运行时配置，解读 pass/fail/warn 结果并给出常见失败的修复建议。"
 examples_zh:
-  - 使用执行 Docker 基准安全评估处理此任务
-  - 帮我将执行 Docker 基准安全评估应用到当前项目中
+  - "跑一下 docker-bench-security，帮我解读输出里哪些 FAIL 项需要优先修"
+  - "定期对生产 Docker 主机做 CIS 基线评估并生成合规报告"
 ---
 # Performing Docker Bench Security Assessment
 

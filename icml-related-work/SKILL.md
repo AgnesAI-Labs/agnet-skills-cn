@@ -16,11 +16,10 @@ examples:
   - Use icml related work for this task
   - Help me apply icml related work to my current project
 name_zh: "ICML 相关工作"
-description_zh: >-
-  ICML 相关工作：面向ICML的学术投稿与评审技能，围绕ICML 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在双盲约束下为 ICML 投稿定位相关文献：覆盖最接近的 ML 方法、理论、数据集与基准，NeurIPS、ICLR、AISTATS、UAI、COLT、MLSys、KDD、ACL、CVPR 等邻域会议，以及作者重叠的同期 ICML 投稿（ICML 2027 将其视为先前工作）。"
 examples_zh:
-  - 使用ICML 相关工作处理此任务
-  - 帮我将ICML 相关工作应用到当前项目中
+  - "ICML 把作者重叠的同期投稿当作 prior work，我该怎么引用和附上 PDF？"
+  - "帮我检查 ICML 的相关工作有没有覆盖 NeurIPS 和 ICLR 上最近的强基线"
 ---
 
 # ICML Related Work

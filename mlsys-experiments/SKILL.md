@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mlsys experiments for this task
   - Help me apply mlsys experiments to my current project
-name_zh: "MLSYS 实验"
-description_zh: >-
-  MLSYS 实验：面向MLSys的学术投稿与评审技能，围绕MLSYS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 实验设计"
+description_zh: "设计或审查 MLSys 论文的评估：选有代表性的工作负载和硬件，对称调优基线，同时报告吞吐、延迟尾部分布、内存、成本和模型质量，用消融实验把增益归因到具体机制，并补齐扩展性与敏感性证据。"
 examples_zh:
-  - 使用MLSYS 实验处理此任务
-  - 帮我将MLSYS 实验应用到当前项目中
+  - "审稿人说我们的工作负载不具代表性，按 MLSys 的标准该怎么补实验和基线调优？"
+  - "帮我把这篇 MLSys 的消融实验重新设计，让每个优化机制的增益都能单独归因"
 ---
 
 # MLSys Experiments

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigir workflow for this task
   - Help me apply sigir workflow to my current project
-name_zh: "SIGIR 工作流程"
-description_zh: >-
-  SIGIR 工作流程：面向SIGIR的学术投稿与评审技能，围绕SIGIR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 项目流程"
+description_zh: "从1月摘要和论文截稿倒排 SIGIR 项目日历至7月会议，安排证据冻结、显著性检验与匿名化，协调多轨道决策，并把 ECIR、CIKM、WSDM、SIGIR-AP 备选周期纳入同一计划。"
 examples_zh:
-  - 使用SIGIR 工作流程处理此任务
-  - 帮我将SIGIR 工作流程应用到当前项目中
+  - "帮我从1月截稿倒排 SIGIR 投稿和证据冻结计划"
+  - "SIGIR 被拒后怎么衔接 ECIR 和 WSDM 的备选截稿"
 ---
 
 # SIGIR Workflow

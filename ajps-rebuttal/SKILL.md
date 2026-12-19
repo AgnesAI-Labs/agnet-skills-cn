@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ajps rebuttal for this task
   - Help me apply ajps rebuttal to my current project
-name_zh: "AJPS 审稿回复"
-description_zh: >-
-  AJPS 审稿回复：面向American Journal of Political Science的学术投稿与评审技能，围绕AJPS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学杂志审稿回复"
+description_zh: "撰写《美国政治学杂志》（AJPS）R&R 的回复备忘录：修改稿和答复都需保持双盲匿名，逐条回应审稿人并让编辑相信修改趋同，新增分析还必须让复现包可供第三方核验者重跑。"
 examples_zh:
-  - 使用AJPS 审稿回复处理此任务
-  - 帮我将AJPS 审稿回复应用到当前项目中
+  - "AJPS 给了 R&R，帮我把审稿意见整理成匿名的回复备忘录"
+  - "新增分析会不会影响 AJPS 的第三方复现核验，回复信里该怎么交代？"
 ---
 
 # R&R Rebuttal (ajps-rebuttal)

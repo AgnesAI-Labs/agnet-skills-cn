@@ -15,11 +15,10 @@ examples:
   - Use fast supplementary for this task
   - Help me apply fast supplementary to my current project
 name_zh: "FAST 补充材料"
-description_zh: >-
-  FAST 补充材料：面向FAST的学术投稿与评审技能，围绕FAST 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 FAST 论文正文与产物、附录的分工：USENIX 双栏页数预算不含参考文献，决定结论的存储证据必须留在评审正文中，补充材料需保持双盲，存储论文的正文与软件包要清晰拆分。"
 examples_zh:
-  - 使用FAST 补充材料处理此任务
-  - 帮我将FAST 补充材料应用到当前项目中
+  - "FAST 的 12 页装不下额外实验，哪些能放 artifact 和附录？"
+  - "FAST 补充材料要保持匿名吗，正文和包怎么分？"
 ---
 
 # FAST Supplementary

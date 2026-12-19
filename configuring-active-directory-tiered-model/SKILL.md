@@ -16,12 +16,11 @@ tags:
 examples:
   - Use configuring active directory tiered model for this task
   - Help me apply configuring active directory tiered model to my current project
-name_zh: "配置活动目录 Tiered 模型"
-description_zh: >-
-  配置活动目录 Tiered 模型：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Active Directory 分层管理模式"
+description_zh: "在 Active Directory 中落地微软增强安全管理环境（ESAE）分层管理模式，划分 Tier 0/1/2、部署特权访问工作站（PAW）、设计管理林与认证策略隔离，限制横向移动和凭据窃取。"
 examples_zh:
-  - 使用配置活动目录 Tiered 模型处理此任务
-  - 帮我将配置活动目录 Tiered 模型应用到当前项目中
+  - "帮我把现在的 AD 管理账号按 Tier 0/1/2 分层，并规划特权访问工作站"
+  - "设计一套 ESAE 分层管理架构，隔离域管账号并缓解哈希传递和 Kerberoasting 风险"
 ---
 # Configuring Active Directory Tiered Model
 

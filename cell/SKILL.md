@@ -13,12 +13,11 @@ tags:
 examples:
   - Use cell for this task
   - Help me apply cell to my current project
-name_zh: "细胞"
-description_zh: >-
-  细胞：面向英文学术期刊的学术投稿与评审技能，围绕细胞提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞》期刊定位"
+description_zh: "判断细胞或分子生物学稿件是否适合 Cell 这本旗舰刊：解读该刊的期刊定位、叙事框架、方法与证据门槛、行文体例、官方投稿复核事项和桌拒的常见判据。"
 examples_zh:
-  - 使用细胞处理此任务
-  - 帮我将细胞应用到当前项目中
+  - "这篇分子生物学稿子够不够投 Cell，先帮我做个定位判断"
+  - "按 Cell 的旗舰刊标准检查我的研究框架和证据体量"
 ---
 
 # Cell (cell)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nsdi workflow for this task
   - Help me apply nsdi workflow to my current project
-name_zh: "NSDI 工作流程"
-description_zh: >-
-  NSDI 工作流程：面向NSDI的学术投稿与评审技能，围绕NSDI 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NSDI 项目流程"
+description_zh: "规划 NSDI 跨春季与秋季两轮截止的投稿战役：排序摘要与全文闸门、等待通知、一次性修改窗口、产物评估和五月研讨会，让网络系统项目清楚自己瞄准哪一道年度关口。技能给出当年周期的日期快照和需重新核对的页面。"
 examples_zh:
-  - 使用NSDI 工作流程处理此任务
-  - 帮我将NSDI 工作流程应用到当前项目中
+  - "帮我排一个投 NSDI 秋季截止日的完整时间表"
+  - "NSDI 一年两次截止，我的项目该定春季还是秋季，后续 revision 怎么安排？"
 ---
 
 # NSDI Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jru replication package for this task
   - Help me apply jru replication package to my current project
-name_zh: "JRU 复现包"
-description_zh: >-
-  JRU 复现包：面向Journal of RISK and Uncertainty的学术投稿与评审技能，围绕JRU 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "风险与不确定性杂志复现包"
+description_zh: "组装《风险与不确定性杂志》（JRU）稿件的数据、代码和实验材料并撰写数据可得性声明：整理 z-Tree、oTree、Qualtrics 实验文件与结构估计代码，区分可公开和受人类受试者限制的材料，做成他人可复现的复现包。"
 examples_zh:
-  - 使用JRU 复现包处理此任务
-  - 帮我将JRU 复现包应用到当前项目中
+  - "帮我整理 oTree 实验材料和估计代码，写成 JRU 要求的数据可得性声明"
+  - "实验数据受伦理限制不能公开，JRU 的复现包里该怎么说明"
 ---
 
 # Replication Package (jru-replication-package)

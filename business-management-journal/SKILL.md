@@ -15,12 +15,11 @@ tags:
 examples:
   - Use business management journal for this task
   - Help me apply business management journal to my current project
-name_zh: "商业管理期刊"
-description_zh: >-
-  商业管理期刊：面向中文社会科学期刊的学术投稿与评审技能，围绕商业管理期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济管理选刊定位"
+description_zh: "针对中国社会科学院工业经济研究所主办的《经济管理》月刊，评估工商管理类稿件（企业经济、战略、人力资源、营销、公司金融、旅游等）的选题匹配和改写框架，并提醒不要与《经济与管理研究》混淆。"
 examples_zh:
-  - 使用商业管理期刊处理此任务
-  - 帮我将商业管理期刊应用到当前项目中
+  - "这篇战略管理稿件投《经济管理》合适吗？"
+  - "帮我按《经济管理》的定位和格式要求重新组织论文引言"
 ---
 
 # 《经济管理》投稿（business-management-journal）

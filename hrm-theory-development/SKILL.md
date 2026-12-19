@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hrm theory development for this task
   - Help me apply hrm theory development to my current project
-name_zh: "HRM 理论发展"
-description_zh: >-
-  HRM 理论发展：面向Human Resource Management的学术投稿与评审技能，围绕HRM 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人力资源管理理论构建"
+description_zh: "为 Human Resource Management 稿件构建 HRM/组织行为学理论机制——如 AMO、HR 系统强度、信号理论、社会交换——并据此推导可检验的先验假设，避免只给预测不给机制或按结果倒推假设；不做实证分析。"
 examples_zh:
-  - 使用HRM 理论发展处理此任务
-  - 帮我将HRM 理论发展应用到当前项目中
+  - "我的 HRM 稿子假设只写了 HPWS 与绩效正相关，帮我补上机制论证和理论推导"
+  - "这篇 Human Resource Management 论文的调节假设没有理论依据，帮我用 HR 系统强度重构理论模型"
 ---
 
 # Theory Development (hrm-theory-development)

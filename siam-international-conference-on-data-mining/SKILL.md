@@ -17,12 +17,11 @@ tags:
 examples:
   - Use siam international conference on data mining for this task
   - Help me apply siam international conference on data mining to my current project
-name_zh: "SIAM 国际会议数据挖掘"
-description_zh: >-
-  SIAM 国际会议数据挖掘：面向计算机科学会议的学术投稿与评审技能，围绕SIAM 国际会议数据挖掘提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIAM SDM 数据挖掘会议选题定位"
+description_zh: "面向 SIAM International Conference on Data Mining（SDM）的会议选刊与定位，评估数据挖掘投稿是否具备数学、统计、优化与图计算深度而非产品式分析框架，并提示证据门槛、投稿周期与直接拒稿风险。"
 examples_zh:
-  - 使用SIAM 国际会议数据挖掘处理此任务
-  - 帮我将SIAM 国际会议数据挖掘应用到当前项目中
+  - "这个图神经网络异常检测工作投 SIAM SDM 合适还是 NeurIPS？"
+  - "按 SIAM SDM 的审稿偏好检查论文的理论和方法深度，并列出截稿前要核实的材料"
 ---
 
 # SIAM International Conference on Data Mining (SDM)

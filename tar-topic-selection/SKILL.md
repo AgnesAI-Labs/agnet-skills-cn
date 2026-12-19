@@ -15,12 +15,11 @@ tags:
 examples:
   - Use tar topic selection for this task
   - Help me apply tar topic selection to my current project
-name_zh: "TAR 选题定位"
-description_zh: >-
-  TAR 选题定位：面向THE Accounting Review的学术投稿与评审技能，围绕TAR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计评论选题定位"
+description_zh: "为《会计评论》（TAR）稿件选择并打磨研究问题：判断问题是否由贡献驱动、能否用会计数据识别，以及更适合 TAR 还是 JAR、JAE 或 AAA 分会专刊，可基于 Compustat、CRSP、Audit Analytics、EDGAR 数据与制度冲击找可发表选题。"
 examples_zh:
-  - 使用TAR 选题定位处理此任务
-  - 帮我将TAR 选题定位应用到当前项目中
+  - "我手上有 Compustat 和 EDGAR 数据，帮我想一个能投 TAR 的会计学研究问题"
+  - "这个监管冲击选题适合投 TAR 还是 JAR，帮我判断并重新定位成会计学问题"
 ---
 
 # Topic Selection & TAR Fit (tar-topic-selection)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use academy of management review for this task
   - Help me apply academy of management review to my current project
-name_zh: "Academy 管理评论"
-description_zh: >-
-  Academy 管理评论：面向英文社会科学期刊的学术投稿与评审技能，围绕Academy 管理评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论匹配"
+description_zh: "判断概念性管理论文是否适合投 Academy of Management Review（AMR）：AMR 是管理学会的纯理论旗舰，发表构建、扩展或重新定向管理理论的论文；技能覆盖理论贡献定位、论证与命题标准、体例要求、官方投稿复核及桌拒常见原因。"
 examples_zh:
-  - 使用Academy 管理评论处理此任务
-  - 帮我将Academy 管理评论应用到当前项目中
+  - "我提出新理论框架的管理学概念论文适不适合投 AMR？"
+  - "帮我判断这篇论文的贡献是适合 AMR 的理论构建还是 AMJ 的实证研究"
 ---
 
 # Academy of Management Review (academy-of-management-review)

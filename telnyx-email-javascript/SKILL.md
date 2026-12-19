@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx email javascript for this task
   - Help me apply telnyx email javascript to my current project
-name_zh: "Telnyx 邮件 JavaScript"
-description_zh: >-
-  Telnyx 邮件 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 事务邮件发送（JavaScript）"
+description_zh: "用 Telnyx Node.js SDK 发送事务邮件：单封与批量发送、模板、定时投递、沙箱测试发送、投递状态查询和发信域名配置，适合在 JavaScript/TypeScript 应用中发送欢迎邮件、密码重置、回执和通知。"
 examples_zh:
-  - 使用Telnyx 邮件 JavaScript处理此任务
-  - 帮我将Telnyx 邮件 JavaScript应用到当前项目中
+  - "用 Node SDK 给新注册用户发欢迎邮件"
+  - "在 TypeScript 项目里用 Telnyx 定时批量发通知邮件"
 ---
 
 # Telnyx Email - JavaScript

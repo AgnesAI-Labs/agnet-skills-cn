@@ -15,12 +15,11 @@ tags:
 examples:
   - Use eursr tables figures for this task
   - Help me apply eursr tables figures to my current project
-name_zh: "EURSR 表格与图表"
-description_zh: >-
-  EURSR 表格与图表：面向European Sociological Review的学术投稿与评审技能，围绕EURSR 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲社会学评论图表制作"
+description_zh: "设计 ESR 稿件的表格与图：该刊不把图表计入约 8,000 词字数，但要求图表清晰、自包含，并向比较定量读者呈现效应量级与不确定性。"
 examples_zh:
-  - 使用EURSR 表格与图表处理此任务
-  - 帮我将EURSR 表格与图表应用到当前项目中
+  - "ESR 不计图表字数，帮我设计一张能说清跨国比较的主结果表"
+  - "审稿人说我的图看不出不确定性，怎么改？"
 ---
 
 # Tables & Figures (eursr-tables-figures)

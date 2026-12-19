@@ -14,12 +14,11 @@ tags:
 examples:
   - Use scanning infrastructure with nessus for this task
   - Help me apply scanning infrastructure with nessus to my current project
-name_zh: "扫描基础设施 Nessus"
-description_zh: >-
-  扫描基础设施 Nessus：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Nessus 基础设施漏洞扫描"
+description_zh: "使用 Tenable Nessus 配置扫描策略并对服务器、工作站、网络设备和操作系统执行认证与非认证扫描，解读结果并将其接入持续的漏洞管理工作流。"
 examples_zh:
-  - 使用扫描基础设施 Nessus处理此任务
-  - 帮我将扫描基础设施 Nessus应用到当前项目中
+  - "帮我用 Nessus 建一个覆盖整个服务器网段的扫描策略并定期执行"
+  - "把 Nessus 的扫描结果整理成持续漏洞跟踪的资产清单"
 ---
 # Scanning Infrastructure with Nessus
 

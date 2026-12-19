@@ -17,12 +17,11 @@ tags:
 examples:
   - Use international natural language generation conference for this task
   - Help me apply international natural language generation conference to my current project
-name_zh: "国际自然语言 Generation 会议"
-description_zh: >-
-  国际自然语言 Generation 会议：面向计算机科学会议的学术投稿与评审技能，围绕国际自然语言 Generation 会议提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INLG 会议匹配"
+description_zh: "判断自然语言生成、评估、可控生成、数据到文本、对话和 LLM 生成论文是否适合投 INLG：要求严谨的人工或自动评估与清晰的任务界定，同时梳理投稿周期、rebuttal 条件和桌拒风险。"
 examples_zh:
-  - 使用国际自然语言 Generation 会议处理此任务
-  - 帮我将国际自然语言 Generation 会议应用到当前项目中
+  - "我的数据到文本生成论文适合投 INLG 吗？"
+  - "按 INLG 对生成评估的要求帮我检查这篇可控文本生成工作"
 ---
 
 # International Natural Language Generation Conference (INLG)

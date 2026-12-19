@@ -14,12 +14,11 @@ tags:
 examples:
   - Use oopsla experiments for this task
   - Help me apply oopsla experiments to my current project
-name_zh: "Oopsla 实验"
-description_zh: >-
-  Oopsla 实验：面向OOPSLA的学术投稿与评审技能，围绕Oopsla 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "OOPSLA 实验设计"
+description_zh: "OOPSLA 论文的评估设计或审查：让证据类型匹配论断类型，覆盖基准测试、语料研究、案例研究、用户研究与机器化证明等范式，构建经得起 SIGPLAN 清单检验的基线与负载，并按两轮评审日历控制实验规模。"
 examples_zh:
-  - 使用Oopsla 实验处理此任务
-  - 帮我将Oopsla 实验应用到当前项目中
+  - "我的 OOPSLA 论文说提升表达力，该用什么类型的证据才站得住？"
+  - "审稿人质疑我的基准对比不公平，按 OOPSLA 和 SIGPLAN 指南该怎么改？"
 ---
 
 # OOPSLA Experiments

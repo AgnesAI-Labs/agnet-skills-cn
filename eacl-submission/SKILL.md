@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eacl submission for this task
   - Help me apply eacl submission to my current project
-name_zh: "EACL 投稿"
-description_zh: >-
-  EACL 投稿：面向EACL的学术投稿与评审技能，围绕EACL 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EACL 投稿检查"
+description_zh: "在 EACL 唯一一轮 ARR 截稿前对投稿做完整检查：ACL 模板合规、8 页长文或 4 页短文正文上限、必填 Limitations 章节、Responsible NLP 清单、匿名处理、预印本与再投稿声明，以及错过就无下一轮的日程陷阱。"
 examples_zh:
-  - 使用EACL 投稿处理此任务
-  - 帮我将EACL 投稿应用到当前项目中
+  - "按 EACL 的投稿要求逐项检查我的 ARR 上传：正文页数、Limitations 章节和匿名信息"
+  - "帮我在 ARR 截稿前核对 EACL 投稿需要的预印本声明和 Responsible NLP 清单"
 ---
 
 # EACL Submission

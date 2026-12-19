@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecta robustness for this task
   - Help me apply ecta robustness to my current project
-name_zh: "Econometrica 稳健性"
-description_zh: >-
-  Econometrica 稳健性：面向Econometrica的学术投稿与评审技能，围绕Econometrica 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学稳健性检验"
+description_zh: "给 Econometrica 稿件设计有限样本证据和边界情形检验：蒙特卡洛方案、有限样本表现、正则条件压力测试和退化情形，证明渐近理论在现实中站得住。"
 examples_zh:
-  - 使用Econometrica 稳健性处理此任务
-  - 帮我将Econometrica 稳健性应用到当前项目中
+  - "我的 Econometrica 论文只有渐近理论没有有限样本模拟，帮我设计一组蒙特卡洛实验"
+  - "帮我检查正则条件在哪里失效、方法在极端样本下会怎样，并补上对应的边界测试"
 ---
 
 # Monte Carlo and Finite-Sample Evidence (ecta-robustness)

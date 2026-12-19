@@ -15,12 +15,11 @@ tags:
 examples:
   - Use world economic studies for this task
   - Help me apply world economic studies to my current project
-name_zh: "世界经济研究"
-description_zh: >-
-  世界经济研究：面向中文社会科学期刊的学术投稿与评审技能，围绕世界经济研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济研究投稿匹配"
+description_zh: "面向上海社会科学院《世界经济研究》的选刊与改写工具，帮助判断开放战略、国际贸易投资与国别区域经济稿件是否契合，并提示该刊定位、稿件体例要求和改投方向。"
 examples_zh:
-  - 使用世界经济研究处理此任务
-  - 帮我将世界经济研究应用到当前项目中
+  - "帮我判断这篇关于 RCEP 的稿子投《世界经济研究》合不合适"
+  - "按《世界经济研究》的偏好，把这篇全球价值链论文的框架改一改"
 ---
 
 # 《世界经济研究》投稿（world-economic-studies）

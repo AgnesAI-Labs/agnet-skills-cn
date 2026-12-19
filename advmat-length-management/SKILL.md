@@ -15,12 +15,11 @@ tags:
 examples:
   - Use advmat length management for this task
   - Help me apply advmat length management to my current project
-name_zh: "Advmat Length 管理"
-description_zh: >-
-  Advmat Length 管理：面向Advanced Materials的学术投稿与评审技能，围绕Advmat Length 管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料篇幅管理"
+description_zh: "按 Advanced Materials 的文章类型（Communication 与 Research Article）管理篇幅预算：字数与展示项（图、方案、表）共同计入排版页数上限，帮你在正文与图表之间做取舍。"
 examples_zh:
-  - 使用Advmat Length 管理处理此任务
-  - 帮我将Advmat Length 管理应用到当前项目中
+  - "我的稿子超了 Advanced Materials 的页数，该删文字还是删图？"
+  - "这项工作是投 Communication 还是 Research Article，篇幅怎么安排？"
 ---
 
 # Advanced Materials Length Management (advmat-length-management)

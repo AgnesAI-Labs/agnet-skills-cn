@@ -14,12 +14,11 @@ tags:
 examples:
   - Use performing brand monitoring for impersonation for this task
   - Help me apply performing brand monitoring for impersonation to my current project
-name_zh: "执行 BRAND 监控 Impersonation"
-description_zh: >-
-  执行 BRAND 监控 Impersonation：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "品牌仿冒监控"
+description_zh: "在域名、社交媒体、移动应用和暗网渠道持续监控品牌仿冒，用 dnstwist 等工具检测域名抢注、假社交账号、仿冒 App、盗用 Logo 和钓鱼站点，及时发现针对组织的品牌滥用与钓鱼活动。"
 examples_zh:
-  - 使用执行 BRAND 监控 Impersonation处理此任务
-  - 帮我将执行 BRAND 监控 Impersonation应用到当前项目中
+  - "用 dnstwist 找找和公司域名相似的仿冒域名并接入 Certstream 监控新注册"
+  - "监控社交媒体和 App 商店里有没有仿冒我们品牌的账号和应用"
 ---
 # Performing Brand Monitoring for Impersonation
 

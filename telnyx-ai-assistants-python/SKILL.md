@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai assistants python for this task
   - Help me apply telnyx ai assistants python to my current project
-name_zh: "Telnyx AI 助手 Python"
-description_zh: >-
-  Telnyx AI 助手 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 语音助手配置（Python）"
+description_zh: "使用 Telnyx Python SDK 创建和更新 AI 语音助手，可配置自定义指令、知识库与工具集成。"
 examples_zh:
-  - 使用Telnyx AI 助手 Python处理此任务
-  - 帮我将Telnyx AI 助手 Python应用到当前项目中
+  - "用 Python SDK 创建 Telnyx AI 语音助手并配置自定义指令"
+  - "用 Python 列出账户下的所有 AI 助手"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use asia pacific economic review for this task
   - Help me apply asia pacific economic review to my current project
-name_zh: "ASIA Pacific 经济评论"
-description_zh: >-
-  ASIA Pacific 经济评论：面向中文社会科学期刊的学术投稿与评审技能，围绕ASIA Pacific 经济评论提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "亚太经济期刊匹配"
+description_zh: "判断亚太区域经济研究是否适合投福建社科院主办的《亚太经济》：该刊聚焦亚太区域合作（RCEP、产业链）、国别经济、贸易投资和跨境金融，要求数据可靠、有比较框架且避免时事评论化；涵盖不收版面费政策、写作风格、官方核对和拒稿风险。"
 examples_zh:
-  - 使用ASIA Pacific 经济评论处理此任务
-  - 帮我将ASIA Pacific 经济评论应用到当前项目中
+  - "我这篇 RCEP 产业链重构的稿子投《亚太经济》合不合适，该怎么改成比较分析框架？"
+  - "帮我看这篇中国与东盟贸易投资文章符不符合《亚太经济》的选题和方法偏好"
 ---
 
 # 《亚太经济》投稿（asia-pacific-economic-review）

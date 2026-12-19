@@ -14,12 +14,11 @@ tags:
 examples:
   - Use detecting kerberoasting attacks for this task
   - Help me apply detecting kerberoasting attacks to my current project
-name_zh: "检测 Kerberoasting 攻击"
-description_zh: >-
-  检测 Kerberoasting 攻击：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kerberoasting 攻击检测"
+description_zh: "监控针对带 SPN 服务账号的异常 Kerberos TGS 请求（事件 ID 4769），发现攻击者请求票据后离线破解服务账号密码的 Kerberoasting 活动，服务于 MITRE T1558 凭据访问狩猎。"
 examples_zh:
-  - 使用检测 Kerberoasting 攻击处理此任务
-  - 帮我将检测 Kerberoasting 攻击应用到当前项目中
+  - "查 Active Directory 的 4769 日志里哪个账号被请求了大量 SPN 票据"
+  - "排查是否存在对服务账号的 Kerberoasting 离线破解尝试"
 ---
 
 # Detecting Kerberoasting Attacks

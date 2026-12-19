@@ -14,12 +14,11 @@ tags:
 examples:
   - Use kdd submission for this task
   - Help me apply kdd submission to my current project
-name_zh: "KDD 投稿"
-description_zh: >-
-  KDD 投稿：面向KDD的学术投稿与评审技能，围绕KDD 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "KDD 投稿检查"
+description_zh: "在 KDD 任一投稿周期前核查投稿包，包括选择 Research 或 ADS 轨道、补全 OpenReview 作者档案、核对 ACM sigconf 8 页正文预算、双盲检查、论文内产物引用、重投声明和 KDD 特有的桌拒触发条件。"
 examples_zh:
-  - 使用KDD 投稿处理此任务
-  - 帮我将KDD 投稿应用到当前项目中
+  - "帮我按 KDD 的投稿检查表审一遍终稿 PDF"
+  - "KDD 摘要截止前要先冻结作者名单，帮我逐项检查 OpenReview 资料和双盲"
 ---
 
 # KDD Submission

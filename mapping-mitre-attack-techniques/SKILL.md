@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mapping mitre attack techniques for this task
   - Help me apply mapping mitre attack techniques to my current project
-name_zh: "映射 MITRE 攻击技术"
-description_zh: >-
-  映射 MITRE 攻击技术：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "MITRE ATT&CK 技术映射"
+description_zh: "把观测到的对手行为、安全告警和检测规则映射到 MITRE ATT&CK 技术与子技术，生成 ATT&CK Navigator 覆盖热力图、给 Sigma 规则和 SIEM 用例打技术标签，并量化检测覆盖缺口。"
 examples_zh:
-  - 使用映射 MITRE 攻击技术处理此任务
-  - 帮我将映射 MITRE 攻击技术应用到当前项目中
+  - "给现有 Splunk 检测规则打上 MITRE ATT&CK 技术编号并生成覆盖热力图"
+  - "用 ATT&CK Navigator 分析我们检测覆盖缺口，对照本行业常见攻击组织排序"
 ---
 # Mapping MITRE ATT&CK Techniques
 

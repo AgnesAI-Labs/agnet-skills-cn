@@ -15,12 +15,11 @@ tags:
 examples:
   - Use inquiry into economic issues for this task
   - Help me apply inquiry into economic issues to my current project
-name_zh: "Inquiry 经济 Issues"
-description_zh: >-
-  Inquiry 经济 Issues：面向中文社会科学期刊的学术投稿与评审技能，围绕Inquiry 经济 Issues提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济问题探索投稿定位"
+description_zh: "为《经济问题探索》投稿做选刊与改稿判断：该刊由云南省宏观经济研究院主办、非高校学报，偏好西南开放、边疆经济、产业升级与绿色发展的政策导向研究，并提示摘要四要素、顺序编码制和拒稿风险。"
 examples_zh:
-  - 使用Inquiry 经济 Issues处理此任务
-  - 帮我将Inquiry 经济 Issues应用到当前项目中
+  - "我研究西南边境贸易和区域协同的稿子适合投《经济问题探索》吗？"
+  - "帮我把这篇通用经管稿改成《经济问题探索》更接受的区域政策叙事"
 ---
 
 # 《经济问题探索》投稿（inquiry-into-economic-issues）

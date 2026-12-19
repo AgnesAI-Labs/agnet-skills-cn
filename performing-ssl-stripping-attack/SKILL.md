@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing ssl stripping attack for this task
   - Help me apply performing ssl stripping attack to my current project
-name_zh: "执行 SSL Stripping 攻击"
-description_zh: >-
-  执行 SSL Stripping 攻击：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "SSL 剥离攻击"
+description_zh: "在授权实验环境中使用 sslstrip、Bettercap 和 mitmproxy 模拟 SSL 剥离/HTTPS 降级攻击，测试 HSTS 强制与预加载、证书校验以及 HTTPS 升级机制是否有效。"
 examples_zh:
-  - 使用执行 SSL Stripping 攻击处理此任务
-  - 帮我将执行 SSL Stripping 攻击应用到当前项目中
+  - "用 Bettercap 做一次 SSL 剥离测试，验证目标站点 HSTS 预加载是否生效"
+  - "模拟 HTTPS 降级攻击，看看内部应用和客户端会不会校验证书并拒绝降级"
 ---
 # Performing SSL Stripping Attack
 

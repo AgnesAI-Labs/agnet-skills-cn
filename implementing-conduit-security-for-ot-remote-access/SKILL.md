@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing conduit security for ot remote access for this task
   - Help me apply implementing conduit security for ot remote access to my current project
-name_zh: "实施 Conduit 安全 OT 遥感访问"
-description_zh: >-
-  实施 Conduit 安全 OT 遥感访问：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OT 远程访问通道安全"
+description_zh: "按 IEC 62443 区域与通道模型为 OT 远程访问构建安全通道，部署跳板机、MFA 网关、会话录制和审批流程，管住厂商与工程师对 ICS 的访问，可替代直接连入 OT 网络的 VPN 或整改相关审计发现。"
 examples_zh:
-  - 使用实施 Conduit 安全 OT 遥感访问处理此任务
-  - 帮我将实施 Conduit 安全 OT 遥感访问应用到当前项目中
+  - "把厂商直连 SCADA 的 VPN 换成带 MFA 和会话录制的跳板通道，按 IEC 62443 设计"
+  - "审计说 OT 远程访问没有审批记录，帮我补一套基于审批的远程接入流程"
 ---
 
 # Implementing Conduit Security for OT Remote Access

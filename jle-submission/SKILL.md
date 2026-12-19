@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jle submission for this task
   - Help me apply jle submission to my current project
-name_zh: "JLE 投稿"
-description_zh: >-
-  JLE 投稿：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志投稿检查"
+description_zh: "在 Editorial Manager 上完成 JLE 投稿前最终检查：单盲标题页（需署名而非匿名）、100 美元投稿费、芝加哥作者-年份格式、复现政策准备和披露声明。"
 examples_zh:
-  - 使用JLE 投稿处理此任务
-  - 帮我将JLE 投稿应用到当前项目中
+  - "明天交 JLE，帮我核对 Editorial Manager 需要的标题页、投稿费和披露信息"
+  - "帮我检查 JLE 稿件的芝加哥作者-年份引用和复现政策说明是否就绪"
 ---
 
 # Submission Preflight (jle-submission)

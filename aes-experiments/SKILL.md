@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aes experiments for this task
   - Help me apply aes experiments to my current project
-name_zh: "AES 实验"
-description_zh: >-
-  AES 实验：面向ACTA Electronica Sinica的学术投稿与评审技能，围绕AES 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "电子学报实验设计"
+description_zh: "围绕《电子学报》的电子、信号处理、通信类稿件设计实验与仿真：从每条贡献映射到验证实验，规范数据集、仿真工具、基线公平性、SNR/BER/资源占用等指标、消融、参数敏感性和多次运行统计。"
 examples_zh:
-  - 使用AES 实验处理此任务
-  - 帮我将AES 实验应用到当前项目中
+  - "帮我给《电子学报》的雷达信号处理论文补一套公平的基线对比和消融实验"
+  - "审稿人说实验不充分，怎么按本刊要求设计参数敏感性分析并报告指标？"
 ---
 
 # 《电子学报》实验设计与呈现

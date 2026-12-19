@@ -16,11 +16,10 @@ examples:
   - Use cvpr related work for this task
   - Help me apply cvpr related work to my current project
 name_zh: "CVPR 相关工作"
-description_zh: >-
-  CVPR 相关工作：面向CVPR的学术投稿与评审技能，围绕CVPR 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 CVPR 论文写相关工作与定位：应对 arXiv 每周更新的速度、遵循同期工作的引用礼仪、理清 CVPR/ICCV/ECCV 三兄弟会议关系、在双盲下安全自引、核实所引“CVPR 论文”是否真为 CVPR，并针对最邻近工作说清 delta。"
 examples_zh:
-  - 使用CVPR 相关工作处理此任务
-  - 帮我将CVPR 相关工作应用到当前项目中
+  - "CVPR 审稿人说我漏了同期 arXiv 工作，相关工作该怎么补并写清区别？"
+  - "帮我把 CVPR 论文的相关工作按经典脉络、当前 SOTA 和最邻近工作重组"
 ---
 
 # CVPR Related Work

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ngeo revision for this task
   - Help me apply ngeo revision to my current project
-name_zh: "NGEO 修订"
-description_zh: >-
-  NGEO 修订：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》审稿回复"
+description_zh: "收到 Nature Geoscience 审稿意见或编辑决定后，撰写逐点回复、规划返修与重新投稿，并理清 Nature Portfolio 的申诉路径。技能按修改、拒稿但可重投、编辑直接拒稿等不同决定给出策略，特别处理该刊常见的技术质疑与“广泛兴趣不足”意见。"
 examples_zh:
-  - 使用NGEO 修订处理此任务
-  - 帮我将NGEO 修订应用到当前项目中
+  - "收到 Nature Geoscience 的审稿报告，帮我逐条起草回复和修改计划"
+  - "编辑说工作有趣但不够广泛，该申诉、重投还是改投 Communications Earth & Environment？"
 ---
 
 # Nature Geoscience Revision (ngeo-revision)

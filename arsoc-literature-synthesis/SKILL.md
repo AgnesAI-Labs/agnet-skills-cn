@@ -15,12 +15,11 @@ tags:
 examples:
   - Use arsoc literature synthesis for this task
   - Help me apply arsoc literature synthesis to my current project
-name_zh: "ARSOC 文献 Synthesis"
-description_zh: >-
-  ARSOC 文献 Synthesis：面向Annual Review of Sociology的学术投稿与评审技能，围绕ARSOC 文献 Synthesis提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学年度评论文献综述"
+description_zh: "为《社会学年度评论》综述系统搜集、阅读和综合大量社会学研究，覆盖不同理论传统和方法（定量、定性、计算与理论），用滚雪球等策略避免遗漏重要贡献和整条文献线。"
 examples_zh:
-  - 使用ARSOC 文献 Synthesis处理此任务
-  - 帮我将ARSOC 文献 Synthesis应用到当前项目中
+  - "社会学年度评论的综述怕漏掉定性研究传统，帮我设计系统检索来补全覆盖"
+  - "帮我把这个社会学领域的文献整理成可比较的综合笔记，标出覆盖缺口"
 ---
 
 # Literature Synthesis (arsoc-literature-synthesis)

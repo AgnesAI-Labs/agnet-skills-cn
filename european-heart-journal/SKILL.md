@@ -15,12 +15,11 @@ tags:
 examples:
   - Use european heart journal for this task
   - Help me apply european heart journal to my current project
-name_zh: "欧洲 HEART 期刊"
-description_zh: >-
-  欧洲 HEART 期刊：面向英文学术期刊的学术投稿与评审技能，围绕欧洲 HEART 期刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "欧洲心脏杂志期刊匹配"
+description_zh: "判断心血管稿件是否适合投欧洲心脏病学会旗舰期刊 European Heart Journal，关注能影响 ESC 指南的临床试验、泛欧注册登记分析和大规模流行病学，并检查临床相关性与投稿格式要求。"
 examples_zh:
-  - 使用欧洲 HEART 期刊处理此任务
-  - 帮我将欧洲 HEART 期刊应用到当前项目中
+  - "这篇心血管注册研究投 European Heart Journal 合适吗？"
+  - "EHJ 和 Circulation 怎么选，我的试验数据更匹配哪家？"
 ---
 
 # European Heart Journal (european-heart-journal)

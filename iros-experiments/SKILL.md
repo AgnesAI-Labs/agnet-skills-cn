@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iros experiments for this task
   - Help me apply iros experiments to my current project
-name_zh: "IROS 实验"
-description_zh: >-
-  IROS 实验：面向IROS的学术投稿与评审技能，围绕IROS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IROS 实验设计"
+description_zh: "规划 IROS 的机器人实验：事先定好成功判据，报告真机试验次数、重置流程和失败分类，在匹配硬件上配置公平基线，说明仿真到实机的差距并谨慎处理小样本统计，让证据逐级支撑系统主张。"
 examples_zh:
-  - 使用IROS 实验处理此任务
-  - 帮我将IROS 实验应用到当前项目中
+  - "帮我按 IROS 的要求设计真机抓取实验，包括试验次数和成功判据"
+  - "审稿人说我们只做了 5 次试验，帮我补充失败分类和小样本统计说明"
 ---
 
 # IROS Experiments

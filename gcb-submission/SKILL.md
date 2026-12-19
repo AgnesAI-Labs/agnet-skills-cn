@@ -14,12 +14,11 @@ tags:
 examples:
   - Use gcb submission for this task
   - Help me apply gcb submission to my current project
-name_zh: "GCB 投稿"
-description_zh: >-
-  GCB 投稿：面向Global Change Biology的学术投稿与评审技能，围绕GCB 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球变化生物学投稿检查"
+description_zh: "Global Change Biology 经 ScholarOne 提交前的最终检查，覆盖文章类型、字数与摘要上限、图形摘要、数据可用性声明和必需文件，帮助消除因范围表述或材料缺失导致的编辑拒稿。"
 examples_zh:
-  - 使用GCB 投稿处理此任务
-  - 帮我将GCB 投稿应用到当前项目中
+  - "明天要投 GCB，帮我按 ScholarOne 要求检查图形摘要和文件清单"
+  - "检查我的 Global Change Biology 稿件字数和摘要是否超限"
 ---
 
 # Submission Preflight (gcb-submission)

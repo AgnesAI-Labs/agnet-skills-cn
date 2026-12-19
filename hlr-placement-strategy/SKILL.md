@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hlr placement strategy for this task
   - Help me apply hlr placement strategy to my current project
-name_zh: "HLR Placement 策略"
-description_zh: >-
-  HLR Placement 策略：面向Harvard LAW Review的学术投稿与评审技能，围绕HLR Placement 策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "哈佛法律评论投稿策略"
+description_zh: "规划美国法学期刊的投稿组合与时机：通过 Scholastica 同时投多刊、用已有 offer 向更高排名期刊 expedite，把握 2–3 月和 8 月两个投稿季，并把哈佛法律评论作为冲刺目标安排梯次；不负责最终上传检查。"
 examples_zh:
-  - 使用HLR Placement 策略处理此任务
-  - 帮我将HLR Placement 策略应用到当前项目中
+  - "我手里有另一个法学期刊的 offer，怎么用 expedite 去催哈佛法律评论，时间怎么安排？"
+  - "这篇法学文章该在 2 月季还是 8 月季投，帮我把 Scholastica 投稿梯次排一下"
 ---
 
 # Placement Strategy (hlr-placement-strategy)

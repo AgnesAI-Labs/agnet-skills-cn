@@ -15,11 +15,10 @@ examples:
   - Use uai reproducibility for this task
   - Help me apply uai reproducibility to my current project
 name_zh: "UAI 可复现性"
-description_zh: >-
-  UAI 可复现性：面向UAI的学术投稿与评审技能，围绕UAI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 UAI 论文的可复现证据：种子设置、采样器收敛诊断、ELBO 与校准曲线、数据集和超参数披露、算力报告以及诚实的代码可用性声明。UAI 强烈鼓励公开代码与数据，并由审稿人判断论断是否得到令人信服的支撑。"
 examples_zh:
-  - 使用UAI 可复现性处理此任务
-  - 帮我将UAI 可复现性应用到当前项目中
+  - "按 UAI 的期望帮我检查种子、采样器收敛诊断和算力报告写全了没有"
+  - "帮我给 UAI 论文写一段代码和数据可用性声明，同时补上 ELBO 追踪"
 ---
 
 # UAI Reproducibility

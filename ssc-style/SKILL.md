@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ssc style for this task
   - Help me apply ssc style to my current project
-name_zh: "SSC 风格"
-description_zh: >-
-  SSC 风格：面向Social Sciences in China的学术投稿与评审技能，围绕SSC 风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学学理文风"
+description_zh: "打磨《中国社会科学》稿件的语言与修辞：把政策汇报腔和“具有重要意义”式的空泛套话换成学理判断，保持宏大而克制的语域，确保段首主题句清晰；适合在命题与论证定型后使用。"
 examples_zh:
-  - 使用SSC 风格处理此任务
-  - 帮我将SSC 风格应用到当前项目中
+  - "帮我改掉这篇稿子的政策文件和汇报腔，让它像《中国社会科学》的学理论文"
+  - "检查这篇稿子的段落主题句和空洞价值表述，按学理文风重写"
 ---
 
 # 学理文风（ssc-style）

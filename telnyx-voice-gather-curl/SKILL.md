@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice gather curl for this task
   - Help me apply telnyx voice gather curl to my current project
-name_zh: "Telnyx 语音收集 cURL"
-description_zh: >-
-  Telnyx 语音收集 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音采集（cURL）"
+description_zh: "使用 curl 调用 Telnyx 语音采集接口，通过标准 gather 或 AI 增强 gather 收集呼叫方的 DTMF 按键和语音输入，用于构建交互式语音菜单与 AI 语音助手。"
 examples_zh:
-  - 使用Telnyx 语音收集 cURL处理此任务
-  - 帮我将Telnyx 语音收集 cURL应用到当前项目中
+  - "用 curl 让通话收集用户按下的 DTMF 数字"
+  - "怎么用 curl 配一个 AI gather 收集语音回答"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

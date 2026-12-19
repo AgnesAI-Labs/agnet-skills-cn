@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting api enumeration attacks for this task
   - Help me apply detecting api enumeration attacks to my current project
-name_zh: "检测 API 枚举攻击"
-description_zh: >-
-  检测 API 枚举攻击：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 枚举攻击检测"
+description_zh: "针对 BOLA/IDOR（OWASP API1:2023）检测 API 枚举攻击，编写 SIEM 规则识别顺序或 UUID 标识遍历、参数篡改以及网关与 WAF 日志中混合出现的 200/401/403 响应模式。"
 examples_zh:
-  - 使用检测 API 枚举攻击处理此任务
-  - 帮我将检测 API 枚举攻击应用到当前项目中
+  - "从 API 网关日志里写检测规则，抓出对订单 ID 做顺序遍历的越权探测"
+  - "帮我分析这批 WAF 日志里的 200/403 混合请求，判断是不是 API 枚举攻击"
 ---
 
 # Detecting API Enumeration Attacks

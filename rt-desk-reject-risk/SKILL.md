@@ -16,12 +16,11 @@ tags:
 examples:
   - Use rt desk reject risk for this task
   - Help me apply rt desk reject risk to my current project
-name_zh: "RT DESK Reject 风险"
-description_zh: >-
-  RT DESK Reject 风险：面向Research Toolkit的学术投稿与评审技能，围绕RT DESK Reject 风险提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "投稿桌拒风险评估"
+description_zh: "投稿前对照目标期刊自己的桌拒触发条件给稿件打分，输出按风险排序且可修复的报告，而不是套用通用建议；应在投稿准备度检查通过机械门槛后、正式上传前运行。"
 examples_zh:
-  - 使用RT DESK Reject 风险处理此任务
-  - 帮我将RT DESK Reject 风险应用到当前项目中
+  - "帮我按目标期刊的桌拒规则给这篇稿子打分，看哪些风险最该先改"
+  - "投出去之前帮我评估这篇论文被编辑直接拒稿的概率和原因"
 ---
 
 # Desk-Reject Risk (rt-desk-reject-risk)

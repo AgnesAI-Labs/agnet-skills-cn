@@ -14,12 +14,11 @@ tags:
 examples:
   - Use stoc experiments for this task
   - Help me apply stoc experiments to my current project
-name_zh: "STOC 实验"
-description_zh: >-
-  STOC 实验：面向STOC的学术投稿与评审技能，围绕STOC 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "STOC 计算实验评估"
+description_zh: "判断计算在 STOC（ACM 计算理论研讨会）论文中该不该出现：该会议只凭定理录用、不要求实证评估，若确需计算，应把它定位为可验证的证明计算、构造性搜索或明确标注的示例，而不是基准测试。"
 examples_zh:
-  - 使用STOC 实验处理此任务
-  - 帮我将STOC 实验应用到当前项目中
+  - "STOC 论文根本不要求实验，我这部分计算结果保留在论文里合适吗"
+  - "我的算法证明里用程序验证，按 STOC 的标准该怎么定位这段计算"
 ---
 
 # STOC Experiments

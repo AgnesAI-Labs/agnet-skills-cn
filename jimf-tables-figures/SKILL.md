@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jimf tables figures for this task
   - Help me apply jimf tables figures to my current project
-name_zh: "JIMF 表格与图表"
-description_zh: >-
-  JIMF 表格与图表：面向Journal of International Money and Finance的学术投稿与评审技能，围绕JIMF 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际货币与金融杂志图表制作"
+description_zh: "遵循 Elsevier 金融期刊体例制作 JIMF 图表：跨国面板回归表、高频事件研究与脉冲响应图、国家异质性图，让核心国际效应一眼可见且注释自足。"
 examples_zh:
-  - 使用JIMF 表格与图表处理此任务
-  - 帮我将JIMF 表格与图表应用到当前项目中
+  - "帮我重排这张 JIMF 面板回归表，让主系数一眼能找到并补全注释"
+  - "帮我把国家异质性结果画成 JIMF 风格的分组图和事件研究图"
 ---
 
 # Tables & Figures (jimf-tables-figures)

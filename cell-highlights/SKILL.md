@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cell highlights for this task
   - Help me apply cell highlights to my current project
-name_zh: "细胞 Highlights"
-description_zh: >-
-  细胞 Highlights：面向CELL的学术投稿与评审技能，围绕细胞 Highlights提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞》亮点与图文摘要"
+description_zh: "制作 Cell 特有的三项前置材料：3–4 条每句不超过 85 字符的 Highlights、约 50 词第三人称的 eTOC/In Brief 简介，以及单幅总结性的 Graphical Abstract，属于投稿后期的收尾打磨。"
 examples_zh:
-  - 使用细胞 Highlights处理此任务
-  - 帮我将细胞 Highlights应用到当前项目中
+  - "帮我把 Cell 稿件的 Highlights 压到 4 条且每条 85 字符以内"
+  - "按 Cell 风格写一段 50 词的 eTOC 简介并构思图形摘要"
 ---
 
 # Highlights, eTOC Blurb & Graphical Abstract (cell-highlights)

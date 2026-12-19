@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of public management for this task
   - Help me apply journal of public management to my current project
-name_zh: "期刊公共管理"
-description_zh: >-
-  期刊公共管理：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊公共管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共管理学报期刊匹配"
+description_zh: "判断政府治理、公共政策、行政改革、基层治理、数字政府与绩效管理稿件是否适合《公共管理学报》，该刊为哈工大主办的中文顶级季刊，实行三审制且不收费用，强调理论缺口、机制推演和中国情境解释，并提示体例与拒稿风险。"
 examples_zh:
-  - 使用期刊公共管理处理此任务
-  - 帮我将期刊公共管理应用到当前项目中
+  - "这篇基层数字治理的稿子适合投《公共管理学报》吗？"
+  - "按《公共管理学报》三审制和摘要体例检查稿件"
 ---
 
 # 《公共管理学报》投稿（journal-of-public-management）

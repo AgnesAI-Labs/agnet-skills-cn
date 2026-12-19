@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ajs theory building for this task
   - Help me apply ajs theory building to my current project
-name_zh: "AJS 理论构建"
-description_zh: >-
-  AJS 理论构建：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志理论构建"
+description_zh: "把 AJS 论文的发现提炼为可迁移的学科级理论贡献，明确概念、机制和范围条件，适用于定量、比较历史、民族志或形式研究；AJS 视理论雄心高于单一发现本身。"
 examples_zh:
-  - 使用AJS 理论构建处理此任务
-  - 帮我将AJS 理论构建应用到当前项目中
+  - "审稿人说我的发现只有描述性，帮我从中提炼出可推广到其他问题的社会学理论"
+  - "帮我把这篇定量论文的实证结果上升为 AJS 认可的概念和机制论证"
 ---
 
 # Theory & Argument Building (ajs-theory-building)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai inference python for this task
   - Help me apply telnyx ai inference python to my current project
-name_zh: "Telnyx AI 推理 Python"
-description_zh: >-
-  Telnyx AI 推理 Python：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 推理与通话洞察（Python）"
+description_zh: "使用 Telnyx Python SDK 访问 LLM 推理与 embeddings API，并用 AI 分析产出通话洞察和摘要。"
 examples_zh:
-  - 使用Telnyx AI 推理 Python处理此任务
-  - 帮我将Telnyx AI 推理 Python应用到当前项目中
+  - "用 Python SDK 调 Telnyx LLM 推理并打印回复"
+  - "用 Python 请求通话洞察和摘要"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

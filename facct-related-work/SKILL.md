@@ -15,12 +15,11 @@ tags:
 examples:
   - Use facct related work for this task
   - Help me apply facct related work to my current project
-name_zh: "FACCT 相关工作"
-description_zh: >-
-  FACCT 相关工作：面向FAccT的学术投稿与评审技能，围绕FACCT 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 相关工作"
+description_zh: "把 FAccT 投稿放进算法公平、人机交互、法律政策、STS 与批判理论等跨学科脉络：用差异先行的写法与混合评审池对话，正确引用借用概念的原始出处，双盲处理自引并声明与 workshop、预印本的版本重叠。"
 examples_zh:
-  - 使用FACCT 相关工作处理此任务
-  - 帮我将FACCT 相关工作应用到当前项目中
+  - "FAccT 审稿人来自法学和 STS，我的相关工作该怎么补齐这些文献？"
+  - "帮我按差异先行的写法重写 FAccT 论文的相关工作"
 ---
 
 # FAccT Related Work

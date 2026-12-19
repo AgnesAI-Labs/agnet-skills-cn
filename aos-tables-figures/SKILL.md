@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aos tables figures for this task
   - Help me apply aos tables figures to my current project
-name_zh: "AOS 表格与图表"
-description_zh: >-
-  AOS 表格与图表：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会图表制作"
+description_zh: "为《会计、组织与社会》稿件制作承载论证的图表：定性田野研究的数据清单表与证据表、实验的单元均值与过程检验表，以及具有理论分量的图示，并按 Elsevier 格式要求排好。"
 examples_zh:
-  - 使用AOS 表格与图表处理此任务
-  - 帮我将AOS 表格与图表应用到当前项目中
+  - "我的 AOS 田野论文有很多访谈引文，帮我设计一张能回应数据量够不够质疑的数据清单表"
+  - "AOS 行为实验的结果表怎么排单元均值和对比检验才清楚？"
 ---
 
 # Tables & Figures (aos-tables-figures)

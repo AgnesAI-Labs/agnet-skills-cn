@@ -15,11 +15,10 @@ examples:
   - Use cvpr supplementary for this task
   - Help me apply cvpr supplementary to my current project
 name_zh: "CVPR 补充材料"
-description_zh: >-
-  CVPR 补充材料：面向CVPR的学术投稿与评审技能，围绕CVPR 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 CVPR 的 8 页正文与补充材料各放什么：补充材料截稿晚一周，视觉评审更常查看视频和定性结果。技能帮助安排匿名代码和视频、守住无外链规则，并把决定录用与否的证据留在正文，避免放在审稿人可能不看的材料里。"
 examples_zh:
-  - 使用CVPR 补充材料处理此任务
-  - 帮我将CVPR 补充材料应用到当前项目中
+  - "CVPR 补充材料晚一周截稿，我的定性视频和额外消融该放补充还是正文？"
+  - "帮我按 CVPR 规则整理匿名补充材料并检查是否违反外链禁令"
 ---
 
 # CVPR Supplementary Material

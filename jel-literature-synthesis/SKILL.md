@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jel literature synthesis for this task
   - Help me apply jel literature synthesis to my current project
-name_zh: "JEL 文献 Synthesis"
-description_zh: >-
-  JEL 文献 Synthesis：面向Journal of Economic Literature的学术投稿与评审技能，围绕JEL 文献 Synthesis提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济文献杂志文献综合"
+description_zh: "《经济文献杂志》综述需要系统检索、通读并综合大批经济学文献，用种子文献加前后向滚雪球、关键词与 JEL 代码扫描直到饱和，避免遗漏重要贡献。"
 examples_zh:
-  - 使用JEL 文献 Synthesis处理此任务
-  - 帮我将JEL 文献 Synthesis应用到当前项目中
+  - "我要给 JEL 写综述，帮我设计系统的文献检索与饱和判断流程"
+  - "参考文献太多没法梳理，帮我建立证据矩阵并比较各项发现"
 ---
 
 # Literature Synthesis (jel-literature-synthesis)

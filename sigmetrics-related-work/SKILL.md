@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmetrics related work for this task
   - Help me apply sigmetrics related work to my current project
-name_zh: "Sigmetrics 相关工作"
-description_zh: >-
-  Sigmetrics 相关工作：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 相关工作"
+description_zh: "在性能评估文献中定位 ACM SIGMETRICS 投稿，覆盖 SIGMETRICS/POMACS、Performance Evaluation、QUESTA、TON 及 NSDI、IMC、NeurIPS 等邻近领域，以差异导向对比而非引用清单，并保持自引双盲。"
 examples_zh:
-  - 使用Sigmetrics 相关工作处理此任务
-  - 帮我将Sigmetrics 相关工作应用到当前项目中
+  - "这篇性能评估论文怎么在 SIGMETRICS/POMACS 和 TON 文献中定位？"
+  - "帮我改成差异导向的对比，而不是引用清单"
 ---
 
 # SIGMETRICS Related Work

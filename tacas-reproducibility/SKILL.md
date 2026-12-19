@@ -15,11 +15,10 @@ examples:
   - Use tacas reproducibility for this task
   - Help me apply tacas reproducibility to my current project
 name_zh: "TACAS 可复现性"
-description_zh: >-
-  TACAS 可复现性：面向TACAS的学术投稿与评审技能，围绕TACAS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "提升 TACAS（ETAPS）论文的可复现性：按制品流程准备干净评估虚拟机、锁定依赖并离线运行，建立主张到脚本的映射让每个基准数字可重生，诚实说明可复现程度，并区分类别论文的强制与自愿制品要求。"
 examples_zh:
-  - 使用TACAS 可复现性处理此任务
-  - 帮我将TACAS 可复现性应用到当前项目中
+  - "帮我把 TACAS 的制品做成可离线运行、每个基准数字都能用脚本重新生成的复现包"
+  - "TACAS 审稿人质疑复现性，帮我检查论文数字和制品输出是否一致"
 ---
 
 # TACAS Reproducibility

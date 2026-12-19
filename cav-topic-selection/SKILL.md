@@ -16,11 +16,10 @@ examples:
   - Use cav topic selection for this task
   - Help me apply cav topic selection to my current project
 name_zh: "CAV 选题定位"
-description_zh: >-
-  CAV 选题定位：面向CAV的学术投稿与评审技能，围绕CAV 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断形式化方法项目应投 CAV 还是 TACAS、FMCAD、VMCAI、LPAR/IJCAR、POPL/PLDI/OOPSLA 或相关期刊，并在 CAV 2027 的 Regular、Tool 和应用/工业案例类别中做选择。"
 examples_zh:
-  - 使用CAV 选题定位处理此任务
-  - 帮我将CAV 选题定位应用到当前项目中
+  - "我这个模型检查工具更适合投 CAV 还是 TACAS？"
+  - "帮我判断 CAV 的 Tool Paper 和 Application 类别哪个更合适"
 ---
 
 # CAV Topic Selection

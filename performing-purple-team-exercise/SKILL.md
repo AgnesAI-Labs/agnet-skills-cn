@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing purple team exercise for this task
   - Help me apply performing purple team exercise to my current project
-name_zh: "执行 Purple 团队演练"
-description_zh: >-
-  执行 Purple 团队演练：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "紫队对抗演练"
+description_zh: "协调红队攻击模拟与蓝队检测验证，使用映射到 MITRE ATT&CK 的攻击场景开展实时检测测试和协同复盘，帮助 SOC 验证检测能力、提升分析员技能并补齐检测盲区。"
 examples_zh:
-  - 使用执行 Purple 团队演练处理此任务
-  - 帮我将执行 Purple 团队演练应用到当前项目中
+  - "组织一次紫队演练，用 ATT&CK 场景验证我们的检测规则是否真能触发"
+  - "新 SIEM 刚迁移完，帮我设计一轮红蓝协同的检测覆盖验证演练"
 ---
 # Performing Purple Team Exercise
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amanthro review process for this task
   - Help me apply amanthro review process to my current project
-name_zh: "Amanthro 审稿流程"
-description_zh: >-
-  Amanthro 审稿流程：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家审稿流程"
+description_zh: "解释 AA 如何评审稿件：编辑初筛、秉持关怀伦理的匿名同行评审、四领域编委会、决定类型以及栏目选择如何影响评审路径，帮助预判失分点。"
 examples_zh:
-  - 使用Amanthro 审稿流程处理此任务
-  - 帮我将Amanthro 审稿流程应用到当前项目中
+  - "AA 的匿名评审讲关怀伦理，这对作者意味着什么、我该怎么准备"
+  - "帮我按 AA 的初筛和四领域评审标准压测稿件最可能被质疑之处"
 ---
 
 # Review Process (amanthro-review-process)

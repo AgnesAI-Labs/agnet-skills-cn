@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcf contribution framing for this task
   - Help me apply jcf contribution framing to my current project
-name_zh: "JCF 贡献定位"
-description_zh: >-
-  JCF 贡献定位：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志贡献凝练"
+description_zh: "把 Journal of Corporate Finance 稿件的实证结果提炼成一句话就能说清的新意与意义，让摘要、引言和投稿信的主张经得起该刊的主动桌拒筛查；只做贡献表达，不代跑数据分析。"
 examples_zh:
-  - 使用JCF 贡献定位处理此任务
-  - 帮我将JCF 贡献定位应用到当前项目中
+  - "编辑两分钟扫摘要就可能桌拒，帮我按 Journal of Corporate Finance 的口味重写贡献句"
+  - "这篇杠杆与治理的论文结果有了，但贡献写得很散，帮我凝练成 JCF 投稿信里的 pitch"
 ---
 
 # Contribution Framing (jcf-contribution-framing)

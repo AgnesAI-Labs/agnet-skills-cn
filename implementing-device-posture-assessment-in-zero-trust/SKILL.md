@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing device posture assessment in zero trust for this task
   - Help me apply implementing device posture assessment in zero trust to my current project
-name_zh: "实施设备态势评估零信任"
-description_zh: >-
-  实施设备态势评估零信任：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "零信任设备态势评估"
+description_zh: "将 CrowdStrike ZTA、Microsoft Intune 和 Jamf 的终端健康信号接入条件访问策略，在授予应用访问前强制检查设备合规状态，作为零信任架构中的设备维度控制。"
 examples_zh:
-  - 使用实施设备态势评估零信任处理此任务
-  - 帮我将实施设备态势评估零信任应用到当前项目中
+  - "把 Intune 的设备合规状态接到条件访问里，让不合规的笔记本无法打开企业应用"
+  - "怎么把 CrowdStrike ZTA 的风险评分和 Jamf 设备状态汇总成统一的设备态势检查？"
 ---
 
 # Implementing Device Posture Assessment in Zero Trust

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx ai assistants javascript for this task
   - Help me apply telnyx ai assistants javascript to my current project
-name_zh: "Telnyx AI 助手 JavaScript"
-description_zh: >-
-  Telnyx AI 助手 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx AI 语音助手配置（JavaScript）"
+description_zh: "用 Telnyx Node.js SDK 构建 AI 语音助手，设置自定义指令、挂载知识库并配置工具集成。"
 examples_zh:
-  - 使用Telnyx AI 助手 JavaScript处理此任务
-  - 帮我将Telnyx AI 助手 JavaScript应用到当前项目中
+  - "用 JS SDK 做一个接电话的 Telnyx AI 助手"
+  - "帮我把知识库关联到现有的 AI 助手"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

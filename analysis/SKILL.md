@@ -13,12 +13,11 @@ tags:
 examples:
   - Use analysis for this task
   - Help me apply analysis to my current project
-name_zh: "分析"
-description_zh: >-
-  分析：面向英文人文期刊的学术投稿与评审技能，围绕分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "分析哲学期刊匹配"
+description_zh: "瞄准牛津大学出版社的 Analysis 时，看短小聚焦的哲学论文是否合适；该刊只发数页长的单点论证、反例与回复，技能涵盖论证严谨门槛、简明体例、双盲规范与桌拒判断。"
 examples_zh:
-  - 使用分析处理此任务
-  - 帮我将分析应用到当前项目中
+  - "我写了一个针对某篇论文的反例，这个篇幅和形式适合投 Analysis 吗"
+  - "帮我按 Analysis 的短小单点风格检查这篇哲学小文的论证是否够尖锐"
 ---
 
 # Analysis (analysis)

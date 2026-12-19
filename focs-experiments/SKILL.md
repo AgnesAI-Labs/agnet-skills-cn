@@ -14,12 +14,11 @@ tags:
 examples:
   - Use focs experiments for this task
   - Help me apply focs experiments to my current project
-name_zh: "FOCS 实验"
-description_zh: >-
-  FOCS 实验：面向FOCS的学术投稿与评审技能，围绕FOCS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FOCS 实验设计"
+description_zh: "判断计算在 FOCS 理论论文中应以何种形式出现：该会凭定理录用且不要求实验或评测，技能界定机器验证的算例分析、计算机搜索构造和有节制的示意图表三种用法，避免让论文显得像算法工程投稿。"
 examples_zh:
-  - 使用FOCS 实验处理此任务
-  - 帮我将FOCS 实验应用到当前项目中
+  - "FOCS 理论论文里可以放实验图吗？哪种计算内容会被审稿人接受？"
+  - "我的构造是靠程序搜索出来的，在 FOCS 论文里该怎么呈现才合适？"
 ---
 
 # FOCS Experiments

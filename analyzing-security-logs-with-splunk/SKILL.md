@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing security logs with splunk for this task
   - Help me apply analyzing security logs with splunk to my current project
-name_zh: "分析安全日志 Splunk"
-description_zh: >-
-  分析安全日志 Splunk：事件响应领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Splunk 安全日志调查分析"
+description_zh: "利用 Splunk Enterprise Security 与 SPL 查询语言做日志关联、时间线重建和异常检测，覆盖 Windows 事件日志、防火墙、代理和认证数据，用于跨多源日志的安全事件调查与对手活动狩猎。"
 examples_zh:
-  - 使用分析安全日志 Splunk处理此任务
-  - 帮我将分析安全日志 Splunk应用到当前项目中
+  - "用 SPL 关联认证、防火墙和代理日志，还原这个事件的时间线"
+  - "在 Splunk ES 里查有没有异常登录后横向移动和大量数据外传"
 ---
 
 # Analyzing Security Logs with Splunk

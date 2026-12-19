@@ -13,12 +13,11 @@ tags:
 examples:
   - Use joule for this task
   - Help me apply joule to my current project
-name_zh: "JOULE 技能"
-description_zh: >-
-  JOULE 技能：面向英文学术期刊的学术投稿与评审技能，围绕JOULE 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Joule 期刊匹配"
+description_zh: "瞄准 Joule（Cell Press）投稿时，评估可持续能源稿件与期刊的契合度、框架和证据门槛：要求结果对照真实世界指标、完整器件配置以及技术经济和生命周期分析，对缺乏机理洞见的增量器件记录或缺少稳定性、可扩展性与成本核算的「实用」声明会直接拒稿。"
 examples_zh:
-  - 使用JOULE 技能处理此任务
-  - 帮我将JOULE 技能应用到当前项目中
+  - "我的钙钛矿电池效率破纪录但没做稳定性测试，帮我评估适不适合投 Joule"
+  - "帮我把这篇可持续能源论文按 Joule 要求补齐技术经济分析和真实世界指标再定位"
 ---
 
 # Joule (joule)

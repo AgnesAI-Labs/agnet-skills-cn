@@ -16,11 +16,10 @@ examples:
   - Use isr data analysis for this task
   - Help me apply isr data analysis to my current project
 name_zh: "ISR 数据分析"
-description_zh: >-
-  ISR 数据分析：面向Information Systems Research的学术投稿与评审技能，围绕ISR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "执行并报告 ISR 稿件的数据分析：实证研究重点讲识别策略与构念效度，解析模型强调证明规范与比较静态，设计科学研究关注严谨评估，结果放不下时把溢出内容转入电子附录；不负责研究设计本身。"
 examples_zh:
-  - 使用ISR 数据分析处理此任务
-  - 帮我将ISR 数据分析应用到当前项目中
+  - "帮我检查 ISR 实证论文的识别策略和稳健性检验是否足以支撑因果结论"
+  - "ISR 解析模型需要把比较静态推导写规范，帮我梳理证明和附录分工"
 ---
 
 # Analysis, Identification & Proof (isr-data-analysis)

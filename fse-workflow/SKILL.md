@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fse workflow for this task
   - Help me apply fse workflow to my current project
-name_zh: "FSE 工作流程"
-description_zh: >-
-  FSE 工作流程：面向FSE的学术投稿与评审技能，围绕FSE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM FSE 项目流程"
+description_zh: "从选会对齐、论文注册、投稿、期刊式大修、artifact 评审、PACMSE 最终版到会议报告的 ESEC/FSE 全周期规划，给出实证软件工程论文的倒排节点，并处理一年一截稿周期与跳会策略。"
 examples_zh:
-  - 使用FSE 工作流程处理此任务
-  - 帮我将FSE 工作流程应用到当前项目中
+  - "帮我从 FSE 的 HotCRP 注册截止日倒排这半年的投稿时间表"
+  - "如果 FSE 遇到大修轮次，整个计划和会议行程该怎么安排？"
 ---
 
 # FSE Workflow

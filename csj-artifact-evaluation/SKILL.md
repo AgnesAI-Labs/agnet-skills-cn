@@ -15,12 +15,11 @@ tags:
 examples:
   - Use csj artifact evaluation for this task
   - Help me apply csj artifact evaluation to my current project
-name_zh: "CSJ 制品评估"
-description_zh: >-
-  CSJ 制品评估：面向Computer Science Journal的学术投稿与评审技能，围绕CSJ 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机科学代码与数据可用性"
+description_zh: "《计算机科学》(JSJKX) 稿件代码与数据可用性的作者自查：该刊是期刊而非会议，未见公开的独立 artifact 徽章评审，技能教如何主动提供稳定仓库或 Zenodo 链接、可用性声明、校验和与开源许可，让单盲外审更信任方法并为录用后补充材料做准备。"
 examples_zh:
-  - 使用CSJ 制品评估处理此任务
-  - 帮我将CSJ 制品评估应用到当前项目中
+  - "《计算机科学》投稿没有 artifact 徽章，我的代码可用性声明该怎么写？"
+  - "帮我把论文附带的数据和代码整理成带 DOI、校验和与 MIT 许可的可用性材料"
 ---
 
 # 《计算机科学》代码与数据可用性

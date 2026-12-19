@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cav artifact evaluation for this task
   - Help me apply cav artifact evaluation to my current project
-name_zh: "CAV 制品评估"
-description_zh: >-
-  CAV 制品评估：面向CAV的学术投稿与评审技能，围绕CAV 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CAV 产物评估"
+description_zh: "为 CAV 论文打包供 AEC 评审的产物，争取 Available/Functional/Reusable 三枚徽章，覆盖 2027 年 Tool Paper 必评的两轮流程、审稿人提名、DOI 归档以及求解器与证明见证的打包。"
 examples_zh:
-  - 使用CAV 制品评估处理此任务
-  - 帮我将CAV 制品评估应用到当前项目中
+  - "CAV Tool Paper 的 artifact 是强制评审的，帮我准备两轮评估材料"
+  - "帮我打包 CAV 工具和 benchmark，确保能拿到 Reusable 徽章"
 ---
 
 # CAV Artifact Evaluation

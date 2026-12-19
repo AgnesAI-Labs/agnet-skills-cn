@@ -16,11 +16,10 @@ examples:
   - Use naacl topic selection for this task
   - Help me apply naacl topic selection to my current project
 name_zh: "NAACL 选题定位"
-description_zh: >-
-  NAACL 选题定位：面向NAACL的学术投稿与评审技能，围绕NAACL 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "项目该投 NAACL 还是 ACL、EMNLP、EACL、AACL、LREC-COLING 或 TACL：从 NAACL 的 Nations of the Americas 定位、主题轨道、跳过年份的时间安排以及论文读者是否聚集在该会来权衡。"
 examples_zh:
-  - 使用NAACL 选题定位处理此任务
-  - 帮我将NAACL 选题定位应用到当前项目中
+  - "我这个多语言 NLP 项目投 NAACL 还是 EMNLP 更合适？"
+  - "NAACL 的主题轨道偏爱哪些方向，我的论文属于它的读者群吗？"
 ---
 
 # NAACL Topic Selection

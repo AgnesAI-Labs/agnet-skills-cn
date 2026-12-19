@@ -16,12 +16,11 @@ tags:
 examples:
   - Use nature structural and molecular biology for this task
   - Help me apply nature structural and molecular biology to my current project
-name_zh: "自然结构分子生物"
-description_zh: >-
-  自然结构分子生物：面向英文学术期刊的学术投稿与评审技能，围绕自然结构分子生物提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·结构与分子生物学》期刊匹配"
+description_zh: "结构或分子生物学稿件能否投 Nature Structural & Molecular Biology（NSMB）：要求高分辨率结构照亮机制、构象动力学或生物学过程，而非为结构而结构，并检查结构与功能结合的深度。"
 examples_zh:
-  - 使用自然结构分子生物处理此任务
-  - 帮我将自然结构分子生物应用到当前项目中
+  - "我的冷冻电镜结构只描述了新复合体，投 NSMB 够不够机制深度？"
+  - "按 Nature Structural & Molecular Biology 的要求评估这篇核酸结构论文"
 ---
 
 # Nature Structural & Molecular Biology (nature-structural-and-molecular-biology)

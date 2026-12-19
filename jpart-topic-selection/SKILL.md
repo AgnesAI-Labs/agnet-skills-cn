@@ -16,11 +16,10 @@ examples:
   - Use jpart topic selection for this task
   - Help me apply jpart topic selection to my current project
 name_zh: "JPART 选题定位"
-description_zh: >-
-  JPART 选题定位：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断一个公共管理项目是否适合 JPART 而非 PAR、JPAM 或 Governance：该刊要求对公共管理理论作出严谨检验的贡献，而非孤立的政策发现，帮助在投入前检验选题契合度。"
 examples_zh:
-  - 使用JPART 选题定位处理此任务
-  - 帮我将JPART 选题定位应用到当前项目中
+  - "这个公共管理项目投 JPART 还是 PAR 更合适？"
+  - "审稿人说我的稿子像项目评估不像理论贡献，帮我检查 JPART 契合度"
 ---
 
 # Topic Selection & Fit (jpart-topic-selection)

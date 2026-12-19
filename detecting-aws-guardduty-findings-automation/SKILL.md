@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting aws guardduty findings automation for this task
   - Help me apply detecting aws guardduty findings automation to my current project
-name_zh: "检测 AWS Guardduty Findings 自动化"
-description_zh: >-
-  检测 AWS Guardduty Findings 自动化：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS GuardDuty 告警自动响应"
+description_zh: "用 EventBridge 和 Lambda 构建 AWS GuardDuty 发现项的自动化响应管道，实时触发事件响应流程、自动隔离失陷资源并路由安全通知，覆盖 VPC Flow Logs、CloudTrail、DNS、EKS 和 S3 数据事件。"
 examples_zh:
-  - 使用检测 AWS Guardduty Findings 自动化处理此任务
-  - 帮我将检测 AWS Guardduty Findings 自动化应用到当前项目中
+  - "帮我把 GuardDuty 高危 finding 接到 EventBridge 和 Lambda，自动隔离受感染 EC2"
+  - "配一套 GuardDuty 自动响应：发现异常凭证调用时自动禁用密钥并通知 SOC"
 ---
 
 # Detecting AWS GuardDuty Findings Automation

@@ -16,11 +16,10 @@ examples:
   - Use ijoc topic selection for this task
   - Help me apply ijoc topic selection to my current project
 name_zh: "IJOC 选题定位"
-description_zh: >-
-  IJOC 选题定位：面向INFORMS Journal on Computing的学术投稿与评审技能，围绕IJOC 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否足够以计算为核心、适合投 INFORMS Journal on Computing（IJOC），并在其 10 个技术领域中选定时定位，界定运筹与计算交叉处的贡献，不编造结果或引用。"
 examples_zh:
-  - 使用IJOC 选题定位处理此任务
-  - 帮我将IJOC 选题定位应用到当前项目中
+  - "我的排班算法论文适合投 IJOC 还是 Operations Research？"
+  - "这篇论文该归到 IJOC 的哪个技术领域，计算本身算不算贡献？"
 ---
 
 # Topic Selection (ijoc-topic-selection)

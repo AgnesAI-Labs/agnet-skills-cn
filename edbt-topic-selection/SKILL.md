@@ -16,11 +16,10 @@ examples:
   - Use edbt topic selection for this task
   - Help me apply edbt topic selection to my current project
 name_zh: "EDBT 选题定位"
-description_zh: >-
-  EDBT 选题定位：面向EDBT的学术投稿与评审技能，围绕EDBT 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断数据管理项目是否适合投 EDBT，还是应转向 SIGMOD、VLDB/PVLDB、ICDE、同址 ICDT 或数据库期刊；同时帮选 EDBT 稿件形态（Regular / Experiments & Analysis / Vision）和最接近的投稿周期。"
 examples_zh:
-  - 使用EDBT 选题定位处理此任务
-  - 帮我将EDBT 选题定位应用到当前项目中
+  - "我的数据库系统论文更适合投 EDBT 还是 VLDB，帮我比较两个会的偏好"
+  - "这个偏系统的项目在 EDBT 该按 Regular 还是 Vision 投，选哪个周期？"
 ---
 
 # EDBT Topic Selection

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use amr workflow for this task
   - Help me apply amr workflow to my current project
-name_zh: "AMR 工作流程"
-description_zh: >-
-  AMR 工作流程：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论投稿流程"
+description_zh: "AMR 理论稿件写作的总路由，按从理论困惑定位、文献定位、理论构建、逻辑检验到投稿和回复的阶段，告诉你当前该调用哪个 amr-* 子技能。"
 examples_zh:
-  - 使用AMR 工作流程处理此任务
-  - 帮我将AMR 工作流程应用到当前项目中
+  - "我准备写一篇投 AMR 的理论文章，从选题到投稿该怎么安排步骤"
+  - "AMR 稿件改到一半不知道下一步做什么，帮我选对应的子技能"
 ---
 
 # AMR Theory-Building Workflow (amr-workflow)

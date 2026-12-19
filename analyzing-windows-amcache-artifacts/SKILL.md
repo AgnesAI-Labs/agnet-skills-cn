@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing windows amcache artifacts for this task
   - Help me apply analyzing windows amcache artifacts to my current project
-name_zh: "分析 Windows Amcache 制品"
-description_zh: >-
-  分析 Windows Amcache 制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows Amcache 痕迹分析"
+description_zh: "用 Eric Zimmerman 的 AmcacheParser 和 Timeline Explorer 解析 Windows Amcache.hve 注册表文件，提取程序执行、应用安装与驱动加载证据，关联 SHA-1 哈希做威胁情报比对并重建时间线。"
 examples_zh:
-  - 使用分析 Windows Amcache 制品处理此任务
-  - 帮我将分析 Windows Amcache 制品应用到当前项目中
+  - "用 AmcacheParser 解析这个 Amcache.hve，把可疑程序的 SHA-1 拿出来查情报"
+  - "根据 Amcache 里的安装记录，看这台机器曾经出现过哪些便携应用"
 ---
 
 # Analyzing Windows Amcache Artifacts

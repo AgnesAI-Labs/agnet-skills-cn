@@ -15,12 +15,11 @@ tags:
 examples:
   - Use journal of economic geography for this task
   - Help me apply journal of economic geography to my current project
-name_zh: "期刊经济地理"
-description_zh: >-
-  期刊经济地理：面向英文社会科学期刊的学术投稿与评审技能，围绕期刊经济地理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《经济地理杂志》期刊匹配"
+description_zh: "《经济地理杂志》（JoEG）横跨经济学与地理学，研究集聚、集群、区位、贸易地理和区域发展等经济活动的空间组织，要求论文同时对话正式空间经济建模与制度或质性地理两种传统；该技能用来评估空间经济学或经济地理稿件是否契合。"
 examples_zh:
-  - 使用期刊经济地理处理此任务
-  - 帮我将期刊经济地理应用到当前项目中
+  - "我的产业集群研究适合投 Journal of Economic Geography 吗？帮我评估跨学科契合度"
+  - "帮我把这篇区域发展论文按 JoEG 的空间经济学与地理学双传统重新组织论证"
 ---
 
 # Journal of Economic Geography (journal-of-economic-geography)

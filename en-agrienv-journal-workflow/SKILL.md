@@ -16,12 +16,11 @@ tags:
 examples:
   - Use en agrienv journal workflow for this task
   - Help me apply en agrienv journal workflow to my current project
-name_zh: "EN Agrienv 期刊工作流"
-description_zh: >-
-  EN Agrienv 期刊工作流：面向农业与环境期刊的学术投稿与评审技能，围绕EN Agrienv 期刊工作流提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "英文农业与环境期刊工作流"
+description_zh: "农业与环境方向英文期刊的投稿路由：覆盖 30 本农业与环境期刊路线图，先按子领域（农学、植物、土壤、食品、环境、地球、气候）、贡献类型和证据形态（田间试验、实验室分析、观测调查、模型、数据集）分类，再转入对应单刊技能。"
 examples_zh:
-  - 使用EN Agrienv 期刊工作流处理此任务
-  - 帮我将EN Agrienv 期刊工作流应用到当前项目中
+  - "我这篇土壤重金属的田间试验论文，该从农业与环境期刊里挑哪本投？"
+  - "帮我按子领域和证据形态，在 30 本英文农业环境期刊里找最匹配的几本"
 ---
 
 # Agriculture & environment journal workflow (en-agrienv-journal-workflow)

@@ -16,11 +16,10 @@ examples:
   - Use neurips topic selection for this task
   - Help me apply neurips topic selection to my current project
 name_zh: "NeurIPS 选题定位"
-description_zh: >-
-  NeurIPS 选题定位：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在决定投 NeurIPS 之前判断选题是否匹配：该会真正看重的是能引起评审社区共鸣的机器学习贡献，而非笼统的“好 AI 论文”。技能分析适配信号，帮助在主会与其他 NeurIPS 轨道间做选择、确定贡献类型，或建议改投更合适的 AI/ML 会议。"
 examples_zh:
-  - 使用NeurIPS 选题定位处理此任务
-  - 帮我将NeurIPS 选题定位应用到当前项目中
+  - "我这个课题到底适不适合 NeurIPS，还是该改投 ICML 或 ICLR？"
+  - "这篇负结果论文在 NeurIPS 选哪个贡献类型和 track 比较合适？"
 ---
 
 # NeurIPS Topic Selection

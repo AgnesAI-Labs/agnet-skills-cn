@@ -14,12 +14,11 @@ tags:
 examples:
   - Use inventiones mathematicae for this task
   - Help me apply inventiones mathematicae to my current project
-name_zh: "Inventiones Mathematicae 技能"
-description_zh: >-
-  Inventiones Mathematicae 技能：面向英文学术期刊的学术投稿与评审技能，围绕Inventiones Mathematicae 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数学发明期刊匹配"
+description_zh: "判断纯数学稿件是否适合投 Springer 的 Inventiones Mathematicae：要求新定理具有广泛数学重要性且证明完全严谨，并核对期刊定位、证明标准、写作体例、官方投稿要求和直接拒稿风险。"
 examples_zh:
-  - 使用Inventiones Mathematicae 技能处理此任务
-  - 帮我将Inventiones Mathematicae 技能应用到当前项目中
+  - "我的代数几何新定理适合投 Inventiones Mathematicae 吗？"
+  - "按 Inventiones 的严谨标准帮我评估这篇纯数学论文的贡献和写作"
 ---
 
 # Inventiones Mathematicae (inventiones-mathematicae)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing image provenance verification with cosign for this task
   - Help me apply implementing image provenance verification with cosign to my current project
-name_zh: "实施镜像 Provenance 验证 Cosign"
-description_zh: >-
-  实施镜像 Provenance 验证 Cosign：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Cosign 镜像来源验证"
+description_zh: "使用 Sigstore Cosign 为容器镜像签名并验签，覆盖基于密钥和基于 OIDC 的无密钥签名（Fulcio、Rekor 透明日志）、SLSA 证明附件，以及在 Kubernetes 准入控制中强制只允许已验签镜像。"
 examples_zh:
-  - 使用实施镜像 Provenance 验证 Cosign处理此任务
-  - 帮我将实施镜像 Provenance 验证 Cosign应用到当前项目中
+  - "用 Cosign 无密钥模式给镜像签名并把签名记录到 Rekor，然后在集群准入时验签"
+  - "给 CI 产出的镜像附加 SLSA 证明，并用 Kyverno 策略只允许验证通过的镜像部署"
 ---
 
 # Implementing Image Provenance Verification with Cosign

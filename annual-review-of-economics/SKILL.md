@@ -15,12 +15,11 @@ tags:
 examples:
   - Use annual review of economics for this task
   - Help me apply annual review of economics to my current project
-name_zh: "Annual 评审经济"
-description_zh: >-
-  Annual 评审经济：面向英文社会科学期刊的学术投稿与评审技能，围绕Annual 评审经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学年评匹配"
+description_zh: "综述类稿件该不该投 Annual Review of Economics？该刊发表邀稿性质的权威综述，为广泛专业读者综合经济学子领域现状，看重全面平衡的专家整合而非新实证结果。"
 examples_zh:
-  - 使用Annual 评审经济处理此任务
-  - 帮我将Annual 评审经济应用到当前项目中
+  - "我受邀写一篇行为经济学的领域综述，怎么符合 Annual Review of Economics 的定位"
+  - "帮我判断这份经济学综述提案够不够权威全面，还是只是文献汇总"
 ---
 
 # Annual Review of Economics (annual-review-of-economics)

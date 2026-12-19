@@ -15,12 +15,11 @@ tags:
 examples:
   - Use facct review process for this task
   - Help me apply facct review process to my current project
-name_zh: "FACCT 审稿流程"
-description_zh: >-
-  FACCT 审稿流程：面向FAccT的学术投稿与评审技能，围绕FACCT 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 审稿流程"
+description_zh: "理解 FAccT 的评审机制：由作者选择焦点领域匹配的跨学科评审池、相互匿名评审、领域主席与高级领域主席、Accept/Revise/Reject 决定及合并修改与回复的 Revise 轮次，区别于纯机器学习会议的答复方式。"
 examples_zh:
-  - 使用FACCT 审稿流程处理此任务
-  - 帮我将FACCT 审稿流程应用到当前项目中
+  - "FAccT 的 Revise 是软拒还是真有机会？评审流程怎么走？"
+  - "FAccT 跨学科评审池怎么匹配，我该选哪些焦点领域？"
 ---
 
 # FAccT Review Process

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use defending llms with guardrails for this task
   - Help me apply defending llms with guardrails to my current project
-name_zh: "Defending LLMS 护栏"
-description_zh: >-
-  Defending LLMS 护栏：AI 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "LLM 护栏运行时防护"
+description_zh: "部署 Llama Guard 3 安全分类、NeMo Guardrails 可编程对话护栏和 LLM Guard 输入输出扫描器，作为互补的运行时防线，在提示词和响应进出模型前拦截越狱、提示注入、有害内容和敏感数据泄露。"
 examples_zh:
-  - 使用Defending LLMS 护栏处理此任务
-  - 帮我将Defending LLMS 护栏应用到当前项目中
+  - "帮我在 RAG 应用前后加上 Llama Guard 3 和 LLM Guard，拦截提示注入和敏感信息外泄"
+  - "用 NeMo Guardrails 写一套 Colang 护栏规则，限制客服机器人的输出范围和话题"
 ---
 # Defending LLMs with Guardrails
 

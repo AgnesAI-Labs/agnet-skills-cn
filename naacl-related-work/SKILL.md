@@ -16,11 +16,10 @@ examples:
   - Use naacl related work for this task
   - Help me apply naacl related work to my current project
 name_zh: "NAACL 相关工作"
-description_zh: >-
-  NAACL 相关工作：面向NAACL的学术投稿与评审技能，围绕NAACL 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "投 NAACL 论文的相关工作与定位：覆盖 ACL Anthology 的任务、数据、方法和评测批判脉络，正确引用 Findings、研讨会和区域会议，按 ARR 规则处理重投与同时期预印本，用一句可证伪的话点明增量。"
 examples_zh:
-  - 使用NAACL 相关工作处理此任务
-  - 帮我将NAACL 相关工作应用到当前项目中
+  - "帮我顺着 ACL Anthology 找全我的任务和数据脉络，补写 NAACL 相关工作"
+  - "怎么在相关工作里用一句话说清本文相对已有工作多了什么？"
 ---
 
 # NAACL Related Work

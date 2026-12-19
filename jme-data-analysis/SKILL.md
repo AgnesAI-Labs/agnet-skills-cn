@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jme data analysis for this task
   - Help me apply jme data analysis to my current project
-name_zh: "JME 数据分析"
-description_zh: >-
-  JME 数据分析：面向Journal of Monetary Economics的学术投稿与评审技能，围绕JME 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币经济学杂志数据分析"
+description_zh: "构建并压力测试 JME 的实证与量化分析：VAR/SVAR、局部投影、DSGE 估计、矩匹配、脉冲响应与方差分解，并处理估计选择、推断和稳健性。"
 examples_zh:
-  - 使用JME 数据分析处理此任务
-  - 帮我将JME 数据分析应用到当前项目中
+  - "帮我在 VAR、代理 SVAR 和局部投影之间选一个适合 JME 论文的设定"
+  - "这个 DSGE 估计的收敛和拟合诊断有问题，帮我按 JME 标准检查并补稳健性"
 ---
 
 # Data & Quantitative Analysis (jme-data-analysis)

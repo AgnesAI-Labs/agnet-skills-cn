@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cie tables figures for this task
   - Help me apply cie tables figures to my current project
-name_zh: "CIE 表格与图表"
-description_zh: >-
-  CIE 表格与图表：面向China Industrial Economics的学术投稿与评审技能，围绕CIE 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国工业经济图表规范"
+description_zh: "规范《中国工业经济》稿件的回归表格与图形：三线表、列数不超过 6 列、表注与事件研究图美观，并要求每张主表后写出系数的经济量级及其占均值或标准差的比重，而不是只标显著性星号。"
 examples_zh:
-  - 使用CIE 表格与图表处理此任务
-  - 帮我将CIE 表格与图表应用到当前项目中
+  - "帮我把这张 8 列的回归表改成符合中国工业经济要求的三线表并补经济量级解读"
+  - "我的事件研究图太乱，帮我按期刊规范重画并说明系数对应的实际变化量"
 ---
 
 # 表格与图形（cie-tables-figures）

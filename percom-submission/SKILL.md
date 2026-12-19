@@ -14,12 +14,11 @@ tags:
 examples:
   - Use percom submission for this task
   - Help me apply percom submission to my current project
-name_zh: "Percom 投稿"
-description_zh: >-
-  Percom 投稿：面向PerCom的学术投稿与评审技能，围绕Percom 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 投稿检查"
+description_zh: "审计 IEEE PerCom 研究赛道投稿的 HotCRP 准备情况：强制论文注册、IEEEtran 9+1 双栏页数、双盲匿名、开放数据与人类被试计划、IEEE Xplore 发表要求，以及 AoE 截止前的直接拒稿排查。"
 examples_zh:
-  - 使用Percom 投稿处理此任务
-  - 帮我将Percom 投稿应用到当前项目中
+  - "PerCom 截止前帮我核对注册、页数、双盲和人类被试声明"
+  - "帮我把 PerCom 投稿在 HotCRP 上过一遍，看看有没有直接拒稿的隐患"
 ---
 
 # PerCom Submission

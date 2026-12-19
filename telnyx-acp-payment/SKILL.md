@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx acp payment for this task
   - Help me apply telnyx acp payment to my current project
-name_zh: "Telnyx ACP 支付"
-description_zh: >-
-  Telnyx ACP 支付：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx ACP 账户充值"
+description_zh: "通过 Agentic Commerce Protocol（ACP）给 Telnyx 账户充值美元额度：创建 checkout 会话，用 Stripe Link 代理钱包或 Tempo 上的 USDC 付款并完成结算，再核对订单与账户余额。"
 examples_zh:
-  - 使用Telnyx ACP 支付处理此任务
-  - 帮我将Telnyx ACP 支付应用到当前项目中
+  - "用 ACP 协议给 Telnyx 账户充值 50 美元额度"
+  - "查一下我刚创建的 ACP checkout 订单状态和账户余额"
 ---
 
 # Pay into your Telnyx account with ACP

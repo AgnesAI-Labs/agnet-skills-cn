@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting dll sideloading attacks for this task
   - Help me apply detecting dll sideloading attacks to my current project
-name_zh: "检测 DLL Sideloading 攻击"
-description_zh: >-
-  检测 DLL Sideloading 攻击：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DLL 侧加载攻击检测"
+description_zh: "针对攻击者植入恶意 DLL 让合法签名程序加载的 DLL 侧加载与搜索顺序劫持（MITRE T1574），分析 Sysmon 事件 ID 7 的 DLL 加载事件，比对签名和哈希，并结合 CrowdStrike、MDE 或 SentinelOne 标记路径异常。"
 examples_zh:
-  - 使用检测 DLL Sideloading 攻击处理此任务
-  - 帮我将检测 DLL Sideloading 攻击应用到当前项目中
+  - "分析这份 Sysmon 事件 ID 7 日志，找出被合法程序加载的无签名 DLL"
+  - "排查 EDR 告警里有没有应用目录下出现被篡改的 DLL"
 ---
 
 # Detecting DLL Sideloading Attacks

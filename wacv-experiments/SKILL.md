@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wacv experiments for this task
   - Help me apply wacv experiments to my current project
-name_zh: "WACV 实验"
-description_zh: >-
-  WACV 实验：面向WACV的学术投稿与评审技能，围绕WACV 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WACV 实验设计"
+description_zh: "设计或审计 WACV 实验：应用赛道重延迟、功耗、真实约束下的鲁棒性等系统证据，算法赛道重与匹配基线对比的新颖性；还要在部署条件下做对比评估、报告跨种子和会话的不确定性、补消融实验，并让证据经得起两轮评审。"
 examples_zh:
-  - 使用WACV 实验处理此任务
-  - 帮我将WACV 实验应用到当前项目中
+  - "我的 WACV 论文投应用赛道，实验要怎么测延迟、功耗和真实约束下的鲁棒性？"
+  - "审稿人说 WACV 算法赛道的基线没对齐，帮我检查实验对比是否公平"
 ---
 
 # WACV Experiments

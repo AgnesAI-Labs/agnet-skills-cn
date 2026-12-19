@@ -14,12 +14,11 @@ tags:
 examples:
   - Use dac writing style for this task
   - Help me apply dac writing style to my current project
-name_zh: "DAC 写作风格"
-description_zh: >-
-  DAC 写作风格：面向DAC的学术投稿与评审技能，围绕DAC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "DAC 写作规范"
+description_zh: "起草和收紧 DAC Research Manuscript 的行文：首屏用 QoR 结果前置呈现设计问题和贡献，把设计自动化增量写成可测量的 delta，在六页双栏加一页参考文献内讲完整论证，制作单栏宽度的 EDA 图，并在双盲评审下用第三人称自引。"
 examples_zh:
-  - 使用DAC 写作风格处理此任务
-  - 帮我将DAC 写作风格应用到当前项目中
+  - "帮我按 DAC 的写法改首页，把 QoR 提升和设计问题在首屏讲清楚"
+  - "DAC 只有六页，帮我压缩方法描述并调整 EDA 图的栏宽和标注"
 ---
 
 # DAC Writing Style

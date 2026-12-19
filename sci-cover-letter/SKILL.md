@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sci cover letter for this task
   - Help me apply sci cover letter to my current project
-name_zh: "SCI 投稿信"
-description_zh: >-
-  SCI 投稿信：面向Science的学术投稿与评审技能，围绕SCI 投稿信提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》投稿信"
+description_zh: "撰写 Science（AAAS）给编辑看的投稿信：不是论文摘要，而是两分钟内讲清广泛科学意义的说服性陈述，帮助稿件通过编辑初筛进入外审。"
 examples_zh:
-  - 使用SCI 投稿信处理此任务
-  - 帮我将SCI 投稿信应用到当前项目中
+  - "帮我写一封 Science 投稿信，突出这项工作的广泛意义"
+  - "编辑两分钟内要判断值不值得送审，帮我改一封有说服力的投稿信"
 ---
 
 # Cover Letter & Editor Pitch (sci-cover-letter)

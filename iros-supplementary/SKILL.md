@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iros supplementary for this task
   - Help me apply iros supplementary to my current project
-name_zh: "IROS 补充材料"
-description_zh: >-
-  IROS 补充材料：面向IROS的学术投稿与评审技能，围绕IROS 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IROS 视频附件准备"
+description_zh: "专门准备 IROS 的视频附件：在 60 秒、10 MB 的限制内分镜展示未剪辑的真机试验和有标注的失败案例，如实呈现播放速度，在双盲周期内对画面做匿名处理，并弥补 IROS 不提供补充 PDF 的缺口。"
 examples_zh:
-  - 使用IROS 补充材料处理此任务
-  - 帮我将IROS 补充材料应用到当前项目中
+  - "帮我写一个 60 秒的 IROS 视频分镜脚本，要展示真机试验和失败案例"
+  - "视频里出现了实验室和设备标识，双盲投稿前该怎么匿名处理？"
 ---
 
 # IROS Supplementary

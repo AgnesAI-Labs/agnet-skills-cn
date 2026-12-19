@@ -16,11 +16,10 @@ examples:
   - Use kdd related work for this task
   - Help me apply kdd related work to my current project
 name_zh: "KDD 相关工作"
-description_zh: >-
-  KDD 相关工作：面向KDD的学术投稿与评审技能，围绕KDD 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "围绕 KDD 及其数据挖掘谱系（ICDM、SDM、WSDM、CIKM、WWW）梳理相关工作，避免会议归属错误，处理跨周期重投重叠和同期 arXiv 工作，用机制对比而非数字对比讲清创新点。"
 examples_zh:
-  - 使用KDD 相关工作处理此任务
-  - 帮我将KDD 相关工作应用到当前项目中
+  - "帮我核对 KDD 相关工作里每篇经典论文的会议归属和年份"
+  - "我的方法在 KDD 有没有直接前作，帮我按机制差异重写相关工作"
 ---
 
 # KDD Related Work

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use water research for this task
   - Help me apply water research to my current project
-name_zh: "水研究"
-description_zh: >-
-  水研究：面向英文学术期刊的学术投稿与评审技能，围绕水研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "水研究期刊匹配"
+description_zh: "评估水科学与工程稿件与《水研究》（Water Research）的匹配度。该刊由 Elsevier 与国际水协会（IWA）合办，覆盖处理工艺、水质与废水、污染物迁移归趋、微生物学、再生利用等方向，看重技术深度与严谨证据；技能检查定位框定、方法证据门槛、体例与桌拒风险。"
 examples_zh:
-  - 使用水研究处理此任务
-  - 帮我将水研究应用到当前项目中
+  - "我的污水处理工艺论文适不适合投 Water Research？"
+  - "按 Water Research 的标准检查我的污染物归趋研究的证据深度"
 ---
 
 # Water Research (water-research)

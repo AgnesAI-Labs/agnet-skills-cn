@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing bootkit and rootkit samples for this task
   - Help me apply analyzing bootkit and rootkit samples to my current project
-name_zh: "分析引导程序 Rootkit Samples"
-description_zh: >-
-  分析引导程序 Rootkit Samples：恶意软件分析领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Bootkit 与 Rootkit 样本分析"
+description_zh: "分析感染 MBR、VBR 或 UEFI 固件的高级 bootkit 与 rootkit，覆盖引导扇区检查、UEFI 固件模块提取与反 rootkit 检测；当系统重装后仍失陷，或杀毒与 EDR 查不出异常却已有明显感染迹象时使用。"
 examples_zh:
-  - 使用分析引导程序 Rootkit Samples处理此任务
-  - 帮我将分析引导程序 Rootkit Samples应用到当前项目中
+  - "重装系统后还是检出异常，帮我看看这台机器的 MBR 和 UEFI 固件有没有 bootkit"
+  - "用 UEFITool 和 chipsec 分析这个可疑固件样本里的持久化模块"
 ---
 
 # Analyzing Bootkit and Rootkit Samples

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejpol literature positioning for this task
   - Help me apply aejpol literature positioning to my current project
-name_zh: "Aejpol 文献定位"
-description_zh: >-
-  Aejpol 文献定位：面向AEJ Economic Policy的学术投稿与评审技能，围绕Aejpol 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 经济政策文献定位"
+description_zh: "帮助《美国经济杂志：经济政策》（AEJ: Economic Policy）稿件在政策评估文献中找准贡献：围绕政策设计空白、识别可信度提升和政策启示，把论文定位成对政策问题的更好回答，而非又一个估计值。"
 examples_zh:
-  - 使用Aejpol 文献定位处理此任务
-  - 帮我将Aejpol 文献定位应用到当前项目中
+  - "审稿人说我们只是多估了一个数，怎么在引言里把政策贡献讲清楚？"
+  - "帮我梳理 AEJ Policy 相关文献，给本文找出政策问题上的定位"
 ---
 
 # Literature Positioning & Contribution Framing (aejpol-literature-positioning)

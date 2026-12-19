@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing red team phishing with gophish for this task
   - Help me apply performing red team phishing with gophish to my current project
-name_zh: "执行红队团队钓鱼 Gophish"
-description_zh: >-
-  执行红队团队钓鱼 Gophish：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "GoPhish 红队钓鱼自动化"
+description_zh: "使用 Python gophish 库自动化 GoPhish 钓鱼模拟活动，包括带跟踪像素的邮件模板、SMTP 发信配置、从 CSV 构建目标组、启动活动并统计打开率、点击率和凭据提交情况。"
 examples_zh:
-  - 使用执行红队团队钓鱼 Gophish处理此任务
-  - 帮我将执行红队团队钓鱼 Gophish应用到当前项目中
+  - "用 Python gophish 库批量创建活动，从 CSV 导入目标并统计点击率"
+  - "自动生成带跟踪像素的邮件模板并在 GoPhish 里启动一轮模拟活动"
 ---
 
 

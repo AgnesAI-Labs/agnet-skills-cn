@@ -16,12 +16,11 @@ tags:
 examples:
   - Use usenix annual technical conference for this task
   - Help me apply usenix annual technical conference to my current project
-name_zh: "Usenix Annual Technical 会议"
-description_zh: >-
-  Usenix Annual Technical 会议：面向计算机科学会议的学术投稿与评审技能，围绕Usenix Annual Technical 会议提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX ATC 年度技术会议匹配"
+description_zh: "判断系统研究稿件是否适合投 USENIX ATC：覆盖操作系统、存储、网络、安全、云与实用基础设施，偏好有真实构建产物、清晰评估和可复用经验的工作；技能梳理会议匹配度、贡献框定、证据标准、投稿周期与桌拒风险。"
 examples_zh:
-  - 使用Usenix Annual Technical 会议处理此任务
-  - 帮我将Usenix Annual Technical 会议应用到当前项目中
+  - "我这篇云基础设施论文投 USENIX ATC 还是 OSDI 更合适？"
+  - "按 USENIX ATC 的口味检查我的系统论文有没有可复用经验"
 ---
 
 # USENIX Annual Technical Conference (USENIX ATC)

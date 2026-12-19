@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ijcai artifact evaluation for this task
   - Help me apply ijcai artifact evaluation to my current project
-name_zh: "IJCAI 制品评估"
-description_zh: >-
-  IJCAI 制品评估：面向IJCAI的学术投稿与评审技能，围绕IJCAI 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJCAI 产物评估"
+description_zh: "为 IJCAI 或 IJCAI-ECAI 论文打包代码、数据、证明、模型和附录作为复现证据或补充材料，针对没有独立产物评估徽章的情况，提供评审认可、匿名且赶得上截止时间的打包方案。"
 examples_zh:
-  - 使用IJCAI 制品评估处理此任务
-  - 帮我将IJCAI 制品评估应用到当前项目中
+  - "帮我把 IJCAI 论文的代码、数据和证明附录整理成评审可信的复现材料"
+  - "IJCAI 没有单独的产物评估徽章，补充材料该怎么组织才有说服力？"
 ---
 
 # IJCAI Artifact Evaluation

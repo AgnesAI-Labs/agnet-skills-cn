@@ -15,12 +15,11 @@ tags:
 examples:
   - Use joe review process for this task
   - Help me apply joe review process to my current project
-name_zh: "JOE 审稿流程"
-description_zh: >-
-  JOE 审稿流程：面向Journal of Econometrics的学术投稿与评审技能，围绕JOE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（JoE）审稿流程"
+description_zh: "梳理《计量经济学杂志》（JoE）的编辑与评审机制：单盲评审、编辑初筛后至少送两位审稿人、Regular/Annals/Themed 三类投稿通道及客座副编辑的分工，以及方法论文审稿人重点看什么。"
 examples_zh:
-  - 使用JOE 审稿流程处理此任务
-  - 帮我将JOE 审稿流程应用到当前项目中
+  - "帮我梳理 JoE 的单盲评审流程，以及 Regular、Annals 和 Themed 三类投稿通道怎么选"
+  - "投 Journal of Econometrics 前想知道编辑初筛后送几位审稿人、由谁做最终决定"
 ---
 
 # Review Process (joe-review-process)

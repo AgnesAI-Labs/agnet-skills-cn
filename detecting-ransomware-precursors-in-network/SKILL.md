@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting ransomware precursors in network for this task
   - Help me apply detecting ransomware precursors in network to my current project
-name_zh: "检测勒索软件 Precursors 网络"
-description_zh: >-
-  检测勒索软件 Precursors 网络：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络侧勒索软件前兆检测"
+description_zh: "在加密开始前从网络流量中捕捉勒索软件早期指标，包括初始访问代理活动、C2 信标、凭据收集、侦察扫描和暂存行为，用 Zeek、Suricata、Arkime、SIEM 关联规则和威胁情报识别 Cobalt Strike 信标等前兆。"
 examples_zh:
-  - 使用检测勒索软件 Precursors 网络处理此任务
-  - 帮我将检测勒索软件 Precursors 网络应用到当前项目中
+  - "用 Zeek 和 Suricata 日志排查内网是否出现勒索软件前置的 Cobalt Strike 信标和侦察扫描"
+  - "在 SIEM 里关联 RDP 暴力破解和凭据收集行为，预警勒索软件攻击"
 ---
 # Detecting Ransomware Precursors in Network Traffic
 

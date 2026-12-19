@@ -14,12 +14,11 @@ tags:
 examples:
   - Use smj submission for this task
   - Help me apply smj submission to my current project
-name_zh: "SMJ 投稿"
-description_zh: >-
-  SMJ 投稿：面向Strategic Management Journal的学术投稿与评审技能，围绕SMJ 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SMJ 投稿检查"
+description_zh: "在 Wiley Research Exchange 提交 SMJ 稿件前做最后预检：核对正文格式、匿名化、上传文件与元数据、投稿信和推荐审稿人，并提醒重新核对官网最新作者指南。"
 examples_zh:
-  - 使用SMJ 投稿处理此任务
-  - 帮我将SMJ 投稿应用到当前项目中
+  - "明天就要在 Wiley 系统提交 SMJ 了，帮我做一遍投稿前检查"
+  - "帮我按 SMJ 要求检查匿名化、文件清单和 cover letter"
 ---
 
 # Submission Preflight (smj-submission)

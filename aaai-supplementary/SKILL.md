@@ -15,11 +15,10 @@ examples:
   - Use aaai supplementary for this task
   - Help me apply aaai supplementary to my current project
 name_zh: "AAAI 补充材料"
-description_zh: >-
-  AAAI 补充材料：面向AAAI的学术投稿与评审技能，围绕AAAI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "帮助规划 AAAI 补充材料的组织：哪些内容放正文、技术附录、多媒体附录和代码/数据 ZIP，并确保补充材料与论文同时提交、提交后不可修改、保持双盲匿名且不会把关键证据藏在附录里。"
 examples_zh:
-  - 使用AAAI 补充材料处理此任务
-  - 帮我将AAAI 补充材料应用到当前项目中
+  - "帮我决定这些消融实验和证明该放 AAAI 正文还是技术附录"
+  - "AAAI 补充材料提交后不能改，提交前要怎么检查匿名和文件完整性？"
 ---
 
 # AAAI Supplementary

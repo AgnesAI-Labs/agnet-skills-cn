@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmis contribution framing for this task
   - Help me apply jmis contribution framing to my current project
-name_zh: "JMIS 贡献定位"
-description_zh: >-
-  JMIS 贡献定位：面向Journal of Management Information Systems的学术投稿与评审技能，围绕JMIS 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理信息系统杂志贡献凝练"
+description_zh: "把《管理信息系统杂志》（JMIS）的结果提炼为对信息系统管理与经济学对话的明确推进，写清理论与管理启示，并让引言中的“我们发现”与讨论部分的主张彼此对齐，回应贡献是应用研究或增量研究的质疑。"
 examples_zh:
-  - 使用JMIS 贡献定位处理此任务
-  - 帮我将JMIS 贡献定位应用到当前项目中
+  - "EIC 说我的论文只是把经济学结论放到 IT 情境里，帮我重写贡献陈述和讨论"
+  - "帮我把这篇平台经济研究对 JMIS 信息系统管理对话的推进说清楚"
 ---
 
 # Contribution Framing (jmis-contribution-framing)

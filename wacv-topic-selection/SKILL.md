@@ -16,11 +16,10 @@ examples:
   - Use wacv topic selection for this task
   - Help me apply wacv topic selection to my current project
 name_zh: "WACV 选题定位"
-description_zh: >-
-  WACV 选题定位：面向WACV的学术投稿与评审技能，围绕WACV 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否适合投 WACV 或该分流：考察 WACV 在 CVF 的 CVPR/ICCV/ECCV/WACV 日历中应用优先的定位、Applications 与 Algorithms 赛道选择、两轮制冬季时间是否匹配日程，并给出改投 CVPR、ICCV、ECCV、3DV 或期刊的建议。"
 examples_zh:
-  - 使用WACV 选题定位处理此任务
-  - 帮我将WACV 选题定位应用到当前项目中
+  - "我的机器人视觉应用论文适合投 WACV 的应用赛道还是 CVPR？"
+  - "WACV 的两轮冬季时间线赶不上我的毕业时间，该改投哪里？"
 ---
 
 # WACV Topic Selection

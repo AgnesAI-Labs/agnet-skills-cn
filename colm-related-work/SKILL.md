@@ -16,11 +16,10 @@ examples:
   - Use colm related work for this task
   - Help me apply colm related work to my current project
 name_zh: "COLM 相关工作"
-description_zh: >-
-  COLM 相关工作：面向COLM的学术投稿与评审技能，围绕COLM 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "帮 COLM 论文在变化最快的语言模型领域定位：整理以 arXiv 为主的引用线索、公平对待并行工作、正确引用模型和数据集制品、区分 COLM 三届档案与邻近会议档案，并保持自引双盲安全。"
 examples_zh:
-  - 使用COLM 相关工作处理此任务
-  - 帮我将COLM 相关工作应用到当前项目中
+  - "帮我按 COLM 要求重写相关工作，把 arXiv 预印本和并行工作按时间线说清楚"
+  - "帮我检查 COLM related work 里有没有暴露身份的自引和错误的模型引用"
 ---
 
 # COLM Related Work

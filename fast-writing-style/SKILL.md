@@ -14,12 +14,11 @@ tags:
 examples:
   - Use fast writing style for this task
   - Help me apply fast writing style to my current project
-name_zh: "FAST 写作风格"
-description_zh: >-
-  FAST 写作风格：面向FAST的学术投稿与评审技能，围绕FAST 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAST 写作规范"
+description_zh: "按存储审稿人的阅读习惯修改 FAST 论文：首页点明存储贡献，用清晰的机制叙述，把评估写成改变了哪项存储成本（写放大、尾延迟、耐久、崩溃一致性），遵守 USENIX 双栏页数预算并保持双盲措辞。"
 examples_zh:
-  - 使用FAST 写作风格处理此任务
-  - 帮我将FAST 写作风格应用到当前项目中
+  - "帮我把 FAST 论文的评估改成以存储成本为主线的写法"
+  - "FAST 首页怎么把存储贡献讲清楚而不是像通用系统演示？"
 ---
 
 # FAST Writing Style

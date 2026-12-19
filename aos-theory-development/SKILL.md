@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aos theory development for this task
   - Help me apply aos theory development to my current project
-name_zh: "AOS 理论发展"
-description_zh: >-
-  AOS 理论发展：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会理论构建"
+description_zh: "帮助为《会计、组织与社会》稿件选择和运用社会与组织理论传统（制度理论、治理术、布迪厄、行动者网络理论、实践理论、心理过程理论等），让理论真正生成分析而非点缀，适合田野材料丰富但读起来只是描述、或审稿人说理论框架不足时使用。"
 examples_zh:
-  - 使用AOS 理论发展处理此任务
-  - 帮我将AOS 理论发展应用到当前项目中
+  - "我的 AOS 田野资料很丰富，但审稿人说理论没干活，帮我把制度理论真正用进分析"
+  - "这篇 AOS 稿子的理论框架选治理术还是布迪厄更贴切，怎么防止只引不用？"
 ---
 
 # Theoretical Lens & Theorizing (aos-theory-development)

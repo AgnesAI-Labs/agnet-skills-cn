@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icdt workflow for this task
   - Help me apply icdt workflow to my current project
-name_zh: "ICDT 工作流程"
-description_zh: >-
-  ICDT 工作流程：面向ICDT的学术投稿与评审技能，围绕ICDT 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDT 项目流程"
+description_zh: "端到端规划 ICDT 投稿：每年两个投稿周期，从选定周期的摘要注册、首轮修改轮次、LIPIcs 最终版到同期 EDBT/ICDT 会议报告全程倒排，第一步是先选周期并评估首轮修改选项的价值。"
 examples_zh:
-  - 使用ICDT 工作流程处理此任务
-  - 帮我将ICDT 工作流程应用到当前项目中
+  - "帮我按 ICDT 的周期日历倒排摘要、投稿、修订和 LIPIcs 最终版的时间"
+  - "ICDT 首轮的 revision 选项对我有什么好处？我该选哪个周期"
 ---
 
 # ICDT Workflow

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use usenixsec writing style for this task
   - Help me apply usenixsec writing style to my current project
-name_zh: "Usenixsec 写作风格"
-description_zh: >-
-  Usenixsec 写作风格：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 写作规范"
+description_zh: "修改 USENIX Security 论文的表达：先立威胁模型的结构、校准的安全主张、把负责任的披露过程织入正文、遵守 USENIX 模板下的 13 页篇幅纪律，并使用该程序委员会偏好的平实系统安全文风。"
 examples_zh:
-  - 使用Usenixsec 写作风格处理此任务
-  - 帮我将Usenixsec 写作风格应用到当前项目中
+  - "帮我按威胁模型优先的结构调整 USENIX Security 论文引言和威胁模型"
+  - "我的 USENIX Security 稿件安全主张说得太满，帮我校准措辞并控制 13 页篇幅"
 ---
 
 # USENIX Security Writing Style

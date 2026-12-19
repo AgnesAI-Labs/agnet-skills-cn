@@ -14,12 +14,11 @@ tags:
 examples:
   - Use iros workflow for this task
   - Help me apply iros workflow to my current project
-name_zh: "IROS 工作流程"
-description_zh: >-
-  IROS 工作流程：面向IROS的学术投稿与评审技能，围绕IROS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IROS 项目流程"
+description_zh: "按 IEEE/RSJ 秋季日历规划 IROS 项目时间线：从会议匹配合适、春季论文截止、单独的视频截止、夏季审稿静默、6 月通知、7 月最终版、IEEE Xplore 出版到注册和现场报告，为真机论文倒排各阶段准备量。"
 examples_zh:
-  - 使用IROS 工作流程处理此任务
-  - 帮我将IROS 工作流程应用到当前项目中
+  - "以 IROS 为目标帮我倒排真机论文的时间表，包括视频截止和最终版"
+  - "IROS 6 月才出结果、7 月就交最终版，这段时间要做哪些准备？"
 ---
 
 # IROS Workflow

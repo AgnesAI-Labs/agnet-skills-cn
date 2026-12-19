@@ -13,12 +13,11 @@ tags:
 examples:
   - Use anesthesiology for this task
   - Help me apply anesthesiology to my current project
-name_zh: "Anesthesiology 技能"
-description_zh: >-
-  Anesthesiology 技能：面向临床医学期刊的学术投稿与评审技能，围绕Anesthesiology 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "麻醉学杂志匹配"
+description_zh: "衡量麻醉学、围术期医学、疼痛或重症研究是否适合投美国麻醉医师学会旗舰刊 Anesthesiology；技能考察围术期临床试验与转化证据门槛、报告指南和注册要求、ASA 体例及桌拒风险。"
 examples_zh:
-  - 使用Anesthesiology 技能处理此任务
-  - 帮我将Anesthesiology 技能应用到当前项目中
+  - "我的术后疼痛管理随机试验适不适合投 Anesthesiology"
+  - "帮我按该刊标准检查这篇围术期队列研究的报告指南和证据水平"
 ---
 
 # Anesthesiology (anesthesiology)

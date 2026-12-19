@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aos methods for this task
   - Help me apply aos methods to my current project
-name_zh: "AOS 方法"
-description_zh: >-
-  AOS 方法：面向Accounting Organizations and Society的学术投稿与评审技能，围绕AOS 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会研究设计"
+description_zh: "为《会计、组织与社会》（AOS）稿件设计研究方案，覆盖定性田野研究（田野准入、案例逻辑、访谈与观察）、行为实验、问卷、历史与档案研究以及理论驱动的档案设计，并提醒尽早完成伦理审批、知情同意和站点匿名安排；不负责编码与估计。"
 examples_zh:
-  - 使用AOS 方法处理此任务
-  - 帮我将AOS 方法应用到当前项目中
+  - "我准备投 AOS 的田野研究，帮我看案例选择和访谈观察方案会不会被审稿人质疑"
+  - "AOS 的行为实验要怎么设计操纵和参与者样本，伦理与匿名安排什么时候开始准备？"
 ---
 
 # Research Design & Methods (aos-methods)

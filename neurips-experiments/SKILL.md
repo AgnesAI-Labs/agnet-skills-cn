@@ -14,12 +14,11 @@ tags:
 examples:
   - Use neurips experiments for this task
   - Help me apply neurips experiments to my current project
-name_zh: "NeurIPS 实验"
-description_zh: >-
-  NeurIPS 实验：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NeurIPS 实验设计"
+description_zh: "为 NeurIPS 稿件打磨实验证据链：检查基线是否够强且经过调参、消融是否隔离出机制、数据划分与污染控制是否透明、算力披露是否公平，以及负结果和真实场景应用如何支撑结论。适合投稿前自查实验设计，或在审稿回复阶段验证论点是否站得住。"
 examples_zh:
-  - 使用NeurIPS 实验处理此任务
-  - 帮我将NeurIPS 实验应用到当前项目中
+  - "审稿人说我缺少强 baseline，按 NeurIPS 标准我该补哪些实验？"
+  - "帮我把 NeurIPS 论文的消融、随机种子和算力披露梳理一遍"
 ---
 
 # NeurIPS Experiments

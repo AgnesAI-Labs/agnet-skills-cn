@@ -14,12 +14,11 @@ tags:
 examples:
   - Use popl workflow for this task
   - Help me apply popl workflow to my current project
-name_zh: "POPL 工作流程"
-description_zh: >-
-  POPL 工作流程：面向POPL的学术投稿与评审技能，围绕POPL 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "POPL 项目流程"
+description_zh: "规划 POPL 投稿日历：从 7 月截稿倒排理论与机械化证明工作，10 月通知后进入有条件录用修改和产物评估，1 月参会；若错过 7 月，则给出在 SIGPLAN/PACMPL 截稿轮盘上改投的路径。"
 examples_zh:
-  - 使用POPL 工作流程处理此任务
-  - 帮我将POPL 工作流程应用到当前项目中
+  - "帮我按 7 月截稿倒排一份 POPL 投稿和形式化证明的时间计划"
+  - "POPL 今年赶不上了，按 SIGPLAN 各会议截稿时间帮我规划改投"
 ---
 
 # POPL Workflow

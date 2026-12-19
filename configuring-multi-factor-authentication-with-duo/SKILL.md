@@ -16,12 +16,11 @@ tags:
 examples:
   - Use configuring multi factor authentication with duo for this task
   - Help me apply configuring multi factor authentication with duo to my current project
-name_zh: "配置 MULTI Factor 认证 DUO"
-description_zh: >-
-  配置 MULTI Factor 认证 DUO：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Duo 多因素认证配置"
+description_zh: "在企业应用、VPN、RDP 和 SSH 接入点部署 Cisco Duo 多因素认证，包括 Duo Authentication Proxy、自适应认证策略、设备信任评估，以及符合 NIST 800-63B AAL2/AAL3 的抗钓鱼 WebAuthn/FIDO2。"
 examples_zh:
-  - 使用配置 MULTI Factor 认证 DUO处理此任务
-  - 帮我将配置 MULTI Factor 认证 DUO应用到当前项目中
+  - "帮我给 VPN、RDP 和 SSH 接入统一配上 Cisco Duo 多因素认证"
+  - "把 Duo 的策略改成基于用户、设备和网络上下文的，并启用抗钓鱼的 WebAuthn"
 ---
 # Configuring Multi-Factor Authentication with Duo
 

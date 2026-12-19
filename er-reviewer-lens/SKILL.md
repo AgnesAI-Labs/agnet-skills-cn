@@ -15,12 +15,11 @@ tags:
 examples:
   - Use er reviewer lens for this task
   - Help me apply er reviewer lens to my current project
-name_zh: "ER 审稿人 LENS"
-description_zh: >-
-  ER 审稿人 LENS：面向经济研究期刊的学术投稿与评审技能，围绕ER 审稿人 LENS提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究投稿前审稿自查"
+description_zh: "在投稿前用《经济研究》审稿中反复出现的结构性质疑做自查：按理论定位、识别策略、数据样本、机制异质性、政策含义等环节列出审稿人常见问法，并给出预防或提前在文中回应的办法。"
 examples_zh:
-  - 使用ER 审稿人 LENS处理此任务
-  - 帮我将ER 审稿人 LENS应用到当前项目中
+  - "初稿写完了，投《经济研究》前帮我按高频审稿质疑逐项自查一遍"
+  - "被《经济研究》拒过一次，帮我对照审稿镜清单排查到底踩了哪些雷"
 ---
 
 # 投稿前审稿镜（er-reviewer-lens）

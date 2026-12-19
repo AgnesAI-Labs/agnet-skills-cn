@@ -16,11 +16,10 @@ examples:
   - Use eacl review process for this task
   - Help me apply eacl review process to my current project
 name_zh: "EACL 审稿流程"
-description_zh: >-
-  EACL 审稿流程：面向EACL的学术投稿与评审技能，围绕EACL 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 EACL 依托 ACL Rolling Review 的审稿机制：审稿人与 action editor 的 meta-review、commitment 阶段如何划分主会、Findings 与拒稿、伦理升级与保密规则，以及被审稿件何时适合转投同类 *ACL 会议。"
 examples_zh:
-  - 使用EACL 审稿流程处理此任务
-  - 帮我将EACL 审稿流程应用到当前项目中
+  - "EACL 通过 ARR 审稿后，主会和 Findings 是怎么决定的？我这篇该怎么理解审稿结果"
+  - "我的论文 ARR 分数一般，按 EACL 的审稿流程应该继续冲还是改投其他会议？"
 ---
 
 # EACL Review Process

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing for host header injection for this task
   - Help me apply testing for host header injection to my current project
-name_zh: "测试主机 Header 注入"
-description_zh: >-
-  测试主机 Header 注入：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Host 头注入漏洞测试"
+description_zh: "测试 Web 应用的 HTTP Host 头注入，识别密码找回投毒、Web 缓存投毒、SSRF 和虚拟主机路由操纵风险，也会尝试 X-Forwarded-Host 等替代头与带外探测。"
 examples_zh:
-  - 使用测试主机 Header 注入处理此任务
-  - 帮我将测试主机 Header 注入应用到当前项目中
+  - "帮我测试找回密码功能有没有 Host 头注入导致的重置链接投毒"
+  - "用 X-Forwarded-Host 改 Host 头，看缓存和路由会不会被影响"
 ---
 
 # Testing for Host Header Injection

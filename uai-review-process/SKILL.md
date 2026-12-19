@@ -16,11 +16,10 @@ examples:
   - Use uai review process for this task
   - Help me apply uai review process to my current project
 name_zh: "UAI 审稿流程"
-description_zh: >-
-  UAI 审稿流程：面向UAI的学术投稿与评审技能，围绕UAI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "梳理 UAI 在 OpenReview 上的审稿机制：bidding、按正确性/新颖性/证据支撑/清晰度四项标准的双盲评审、作者答复窗口、随后审稿人与领域主席的讨论、出结果时间、spotlight 与 poster 的区别，以及录用论文的 PMLR 出版安排。"
 examples_zh:
-  - 使用UAI 审稿流程处理此任务
-  - 帮我将UAI 审稿流程应用到当前项目中
+  - "UAI 从投稿到出结果大概是什么流程，作者答复之后还有哪些环节？"
+  - "UAI 的 spotlight 和 poster 有什么区别，什么时候能知道自己的录用类型？"
 ---
 
 # UAI Review Process

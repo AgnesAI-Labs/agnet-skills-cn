@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jm methods for this task
   - Help me apply jm methods to my current project
-name_zh: "JM 方法"
-description_zh: >-
-  JM 方法：面向Journal of Marketing的学术投稿与评审技能，围绕JM 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志研究设计"
+description_zh: "选择和论证 JM 的大帐篷研究设计：实验、田野研究、调查、二手数据或定性方法，匹配实质营销问题并兼顾田野真实性与识别。"
 examples_zh:
-  - 使用JM 方法处理此任务
-  - 帮我将JM 方法应用到当前项目中
+  - "帮我比较做实验室实验还是田野实验更适合这篇 JM 研究，并论证设计"
+  - "我有扫描仪和 CRM 二手数据，帮我为 JM 设计识别策略和因果论证"
 ---
 
 # Research Design, Big-Tent (jm-methods)

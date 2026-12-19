@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice advanced ruby for this task
   - Help me apply telnyx voice advanced ruby to my current project
-name_zh: "Telnyx 语音高级 Ruby"
-description_zh: >-
-  Telnyx 语音高级 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 高级语音控制（Ruby）"
+description_zh: "Ruby 调用 Telnyx 高级呼叫控制接口，处理 DTMF 发送、SIPREC 录音、降噪配置、客户端状态更新及主管监控操作。"
 examples_zh:
-  - 使用Telnyx 语音高级 Ruby处理此任务
-  - 帮我将Telnyx 语音高级 Ruby应用到当前项目中
+  - "Ruby 里怎么向通话发送 DTMF 并做主管干预"
+  - "用 Ruby SDK 配置 SIPREC 录制与噪声抑制"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

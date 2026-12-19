@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ccs review process for this task
   - Help me apply ccs review process to my current project
-name_zh: "CCS 审稿流程"
-description_zh: >-
-  CCS 审稿流程：面向ACM CCS的学术投稿与评审技能，围绕CCS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CCS 审稿流程"
+description_zh: "解释并规划 ACM CCS 的同行评审：一年两轮 HotCRP 周期、包括 minor revision 在内的决定类别、作者答复窗口、对抗性审稿人池、伦理与披露审查、meta-review 机制以及 ACM 论文集出版形式，帮作者判断审稿阶段该做什么。"
 examples_zh:
-  - 使用CCS 审稿流程处理此任务
-  - 帮我将CCS 审稿流程应用到当前项目中
+  - "CCS 两轮 HotCRP 审稿各是什么时间节点，rebuttal 有多长？"
+  - "CCS 的 minor revision 之后还要再审一轮吗？"
 ---
 
 # CCS Review Process

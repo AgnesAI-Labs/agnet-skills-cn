@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing disk image with autopsy for this task
   - Help me apply analyzing disk image with autopsy to my current project
-name_zh: "分析磁盘镜像 Autopsy"
-description_zh: >-
-  分析磁盘镜像 Autopsy：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Autopsy 磁盘映像取证分析"
+description_zh: "用 Autopsy 和 The Sleuth Kit 对 raw（dd）、E01 或 AFF 磁盘映像做全面取证：恢复删除文件、检查元数据与嵌入式痕迹、关键词检索、构建调查时间线并生成可视化报告，适合结构化分析证据盘或向非技术干系人汇报。"
 examples_zh:
-  - 使用分析磁盘镜像 Autopsy处理此任务
-  - 帮我将分析磁盘镜像 Autopsy应用到当前项目中
+  - "用 Autopsy 分析这块 E01 证据盘，恢复被删除的文件并生成时间线"
+  - "给这个 dd 镜像建个调查时间线，重点看文档访问和下载记录"
 ---
 
 # Analyzing Disk Image with Autopsy

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing aws nitro enclave security for this task
   - Help me apply implementing aws nitro enclave security to my current project
-name_zh: "实施 AWS NITRO Enclave 安全"
-description_zh: >-
-  实施 AWS NITRO Enclave 安全：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS Nitro Enclave 安全配置"
+description_zh: "使用 nitro-cli 构建 AWS Nitro Enclave 机密计算环境，创建 enclave 镜像，配置带 PCR 条件键的证明感知 KMS 策略，用 Nitro PKI 根证书验证证明文档，并搭建 vsock/kmstool-enclave-cli 流水线处理 PII、密钥和健康记录。"
 examples_zh:
-  - 使用实施 AWS NITRO Enclave 安全处理此任务
-  - 帮我将实施 AWS NITRO Enclave 安全应用到当前项目中
+  - "用 nitro-cli 打包 enclave 镜像，并配置 KMS 密钥策略只用特定的 PCR 哈希才允许解密"
+  - "帮我验证这份 Nitro Enclave attestation 文档是否由 Nitro PKI 根签发，并打通 vsock 通信"
 ---
 # Implementing AWS Nitro Enclave Security
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use nankai economic studies for this task
   - Help me apply nankai economic studies to my current project
-name_zh: "Nankai 经济研究"
-description_zh: >-
-  Nankai 经济研究：面向中文社会科学期刊的学术投稿与评审技能，围绕Nankai 经济研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "南开经济研究期刊匹配"
+description_zh: "中文经济学稿件适不适合投《南开经济研究》（南开大学经济学院主办的综合性经济学双月刊，CSSCI 与北大核心，不收版面费审稿费）：核对选题方向、叙事框架、300 字摘要与 3–5 个关键词的要求，并提示改投方向。"
 examples_zh:
-  - 使用Nankai 经济研究处理此任务
-  - 帮我将Nankai 经济研究应用到当前项目中
+  - "我的产业组织实证稿投《南开经济研究》合适吗？"
+  - "按《南开经济研究》的要求检查标题字数、摘要和关键词，再列一下拒稿风险"
 ---
 
 # 《南开经济研究》投稿（nankai-economic-studies）

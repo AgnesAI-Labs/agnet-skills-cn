@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jme writing style for this task
   - Help me apply jme writing style to my current project
-name_zh: "JME 写作风格"
-description_zh: >-
-  JME 写作风格：面向Journal of Monetary Economics的学术投稿与评审技能，围绕JME 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "货币经济学杂志写作规范"
+description_zh: "对照《货币经济学杂志》（JME）的投稿体例打磨稿件：摘要不超过 100 词且不能用“This paper”或“We”开头，参考文献用作者—年份并写全刊名，12 磅双倍行距加行号，脚注而非尾注，关键词至多五个并至少给一个 JEL 分类号。"
 examples_zh:
-  - 使用JME 写作风格处理此任务
-  - 帮我将JME 写作风格应用到当前项目中
+  - "帮我把这篇货币经济学论文的摘要压到 100 词以内，开头别用 This paper"
+  - "按 JME 的体例检查参考文献和脚注格式，投 Editorial Manager 前再核对一遍"
 ---
 
 # JME House Style (jme-writing-style)

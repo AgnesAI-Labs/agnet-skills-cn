@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cell stem cell for this task
   - Help me apply cell stem cell to my current project
-name_zh: "细胞 STEM 细胞"
-description_zh: >-
-  细胞 STEM 细胞：面向英文学术期刊的学术投稿与评审技能，围绕细胞 STEM 细胞提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞·干细胞》期刊定位"
+description_zh: "判断干细胞或再生医学稿件是否适合 Cell Stem Cell：解读该刊以干细胞/祖细胞为核心的机制研究定位、框架与证据门槛、行文体例、官方投稿复核与桌拒常见原因。"
 examples_zh:
-  - 使用细胞 STEM 细胞处理此任务
-  - 帮我将细胞 STEM 细胞应用到当前项目中
+  - "这篇重编程和类器官的稿子投 Cell Stem Cell 合适吗？"
+  - "帮我按 Cell Stem Cell 对机制研究的要求检查实验证据"
 ---
 
 # Cell Stem Cell (cell-stem-cell)

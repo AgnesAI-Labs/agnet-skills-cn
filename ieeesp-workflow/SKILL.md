@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ieeesp workflow for this task
   - Help me apply ieeesp workflow to my current project
-name_zh: "Ieeesp 工作流程"
-description_zh: >-
-  Ieeesp 工作流程：面向IEEE SP的学术投稿与评审技能，围绕Ieeesp 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE S&P 项目流程"
+description_zh: "按 IEEE S&P 一年两轮投稿周期规划项目时间表：安排注册与全文截止、早期拒稿、审稿回复与交互式阶段、shepherd 和最终版日期、一年禁投期时钟，并判断项目实际能赶上哪一轮。"
 examples_zh:
-  - 使用Ieeesp 工作流程处理此任务
-  - 帮我将Ieeesp 工作流程应用到当前项目中
+  - "以 IEEE S&P 2027 第二轮为目标，帮我倒排注册、投稿和 rebuttal 的时间表"
+  - "我这个还没做完的实验项目应该赶哪一轮 S&P 周期比较实际？"
 ---
 
 # IEEE S&P Workflow

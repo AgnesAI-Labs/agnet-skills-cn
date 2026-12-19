@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mathfin contribution framing for this task
   - Help me apply mathfin contribution framing to my current project
-name_zh: "Mathfin 贡献定位"
-description_zh: >-
-  Mathfin 贡献定位：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融贡献凝练"
+description_zh: "为数理金融稿件提炼贡献，把定理的方法论新颖性与其对定价、对冲、风险、组合或市场微观结构等金融建模的意义讲清，让编辑和审稿人看到为什么这个定理重要而不只是正确。"
 examples_zh:
-  - 使用Mathfin 贡献定位处理此任务
-  - 帮我将Mathfin 贡献定位应用到当前项目中
+  - "我的定理没错，但引言没说明它对金融建模有什么用，帮我重写贡献段"
+  - "帮我检查论文声称的贡献和定理实际给出的结果是否一致"
 ---
 
 # Contribution Framing (mathfin-contribution-framing)

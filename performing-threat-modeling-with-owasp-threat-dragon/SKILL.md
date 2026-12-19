@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing threat modeling with owasp threat dragon for this task
   - Help me apply performing threat modeling with owasp threat dragon to my current project
-name_zh: "执行威胁建模 OWASP 威胁 Dragon"
-description_zh: >-
-  执行威胁建模 OWASP 威胁 Dragon：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OWASP Threat Dragon 威胁建模"
+description_zh: "使用 OWASP Threat Dragon 绘制数据流图，借助内置规则引擎按 STRIDE、LINDDUN、CIA、DIE 或 PLOT4ai 方法自动识别威胁，并导出 PDF 威胁模型报告，用于安全设计评审和 GRC 合规文档。"
 examples_zh:
-  - 使用执行威胁建模 OWASP 威胁 Dragon处理此任务
-  - 帮我将执行威胁建模 OWASP 威胁 Dragon应用到当前项目中
+  - "帮我把这个系统的架构图在 Threat Dragon 里建成数据流图并跑 STRIDE 威胁识别"
+  - "给这次安全设计评审生成一份 Threat Dragon 的 PDF 威胁模型报告"
 ---
 
 # Performing Threat Modeling with OWASP Threat Dragon

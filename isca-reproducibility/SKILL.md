@@ -15,11 +15,10 @@ examples:
   - Use isca reproducibility for this task
   - Help me apply isca reproducibility to my current project
 name_zh: "ISCA 可复现性"
-description_zh: >-
-  ISCA 可复现性：面向ISCA的学术投稿与评审技能，围绕ISCA 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "让 ISCA 的仿真结果可重新生成：锁定仿真器版本与本地补丁，归档每张图对应的配置清单，记录工作负载来源和采样随机种子，量化真实硬件上的运行波动，并保证二月反驳窗口期间环境仍可恢复。"
 examples_zh:
-  - 使用ISCA 可复现性处理此任务
-  - 帮我将ISCA 可复现性应用到当前项目中
+  - "帮我整理 ISCA 论文每张图对应的仿真配置和补丁版本"
+  - "反驳窗口快到了，我得重新跑出论文里的全部数字，帮我先搭好可复现的环境记录"
 ---
 
 # ISCA Reproducibility

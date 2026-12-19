@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx mpp payment for this task
   - Help me apply telnyx mpp payment to my current project
-name_zh: "Telnyx MPP 支付"
-description_zh: >-
-  Telnyx MPP 支付：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx MPP 账户充值"
+description_zh: "通过 Machine Payment Protocol（MPP）给 Telnyx 账户充值：向 account-credit 接口请求触发 402 Payment Required 后，用 Stripe Link 或 Tempo USDC 完成支付并重试，再核验交易与余额。"
 examples_zh:
-  - 使用Telnyx MPP 支付处理此任务
-  - 帮我将Telnyx MPP 支付应用到当前项目中
+  - "用 Stripe Link 通过 MPP 给 Telnyx 账户充 50 美元"
+  - "MPP 支付后怎么核验交易状态和到账余额"
 ---
 
 # Pay into your Telnyx account with MPP

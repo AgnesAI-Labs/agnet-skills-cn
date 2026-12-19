@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jel proposal and commissioning for this task
   - Help me apply jel proposal and commissioning to my current project
-name_zh: "JEL 提案与委托"
-description_zh: >-
-  JEL 提案与委托：面向Journal of Economic Literature的学术投稿与评审技能，围绕JEL 提案与委托提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济文献杂志选题提案"
+description_zh: "在动笔前向《经济文献杂志》编辑提交约 10 页的综述计划书或先发预提案邮件，了解约稿流程与自投稿件路径，论证该领域值得综述并说明你的写作能力。"
 examples_zh:
-  - 使用JEL 提案与委托处理此任务
-  - 帮我将JEL 提案与委托应用到当前项目中
+  - "我想给 JEL 写一篇综述，帮我起草 10 页左右计划书"
+  - "给 JEL 编辑的预提案邮件怎么写才能试探选题是否受关注"
 ---
 
 # Proposal & Commissioning (jel-proposal-and-commissioning)

@@ -16,11 +16,10 @@ examples:
   - Use jde review process for this task
   - Help me apply jde review process to my current project
 name_zh: "JDE 审稿流程"
-description_zh: >-
-  JDE 审稿流程：面向Journal of Development Economics的学术投稿与评审技能，围绕JDE 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "帮助在 Journal of Development Economics 选择投稿通道并理解评审方式：全长论文、AER Insights 式短论文和预结果评审（注册报告）三条路线、单匿名评审、时间线与投稿数量上限。"
 examples_zh:
-  - 使用JDE 审稿流程处理此任务
-  - 帮我将JDE 审稿流程应用到当前项目中
+  - "我的田野实验还没开始，投 Journal of Development Economics 的预结果评审通道合适吗？"
+  - "JDE 的全长论文和 short paper 审稿周期有什么差别？"
 ---
 
 # Review Process (jde-review-process)

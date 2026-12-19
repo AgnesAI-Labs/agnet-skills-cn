@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmetrics topic selection for this task
   - Help me apply sigmetrics topic selection to my current project
-name_zh: "Sigmetrics 选题定位"
-description_zh: >-
-  Sigmetrics 选题定位：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 选题定位"
+description_zh: "判断计算机系统性能项目是否适合 ACM SIGMETRICS，或在 IMC、SIGCOMM/NSDI/OSDI、INFOCOM、NeurIPS/ICML 及性能期刊间分流，并选择 Theory、Measurement、Learning 或 Operational Systems 轨道。"
 examples_zh:
-  - 使用Sigmetrics 选题定位处理此任务
-  - 帮我将Sigmetrics 选题定位应用到当前项目中
+  - "这个学习型缓存系统适合投 SIGMETRICS 的哪个轨道？"
+  - "帮我判断这个性能测量项目该投 SIGMETRICS 还是 IMC"
 ---
 
 # SIGMETRICS Topic Selection

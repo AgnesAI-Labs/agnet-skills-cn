@@ -14,12 +14,11 @@ tags:
 examples:
   - Use functional ecology for this task
   - Help me apply functional ecology to my current project
-name_zh: "Functional 生态"
-description_zh: >-
-  Functional 生态：面向英文学术期刊的学术投稿与评审技能，围绕Functional 生态提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "功能生态学期刊匹配"
+description_zh: "确认将生物体功能与生态过程相联系的机理研究是否适合 British Ecological Society 的 Functional Ecology，解读该刊对功能机制、生态生理、性状生态、生活史与能量分配等主题的偏好及投稿要求。"
 examples_zh:
-  - 使用Functional 生态处理此任务
-  - 帮我将Functional 生态应用到当前项目中
+  - "我的植物性状与环境响应研究适合投 Functional Ecology 吗？"
+  - "对照 Functional Ecology 的定位检查论文的机理链条是否完整"
 ---
 
 # Functional Ecology (functional-ecology)

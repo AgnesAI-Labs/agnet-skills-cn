@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amr theory development for this task
   - Help me apply amr theory development to my current project
-name_zh: "AMR 理论发展"
-description_zh: >-
-  AMR 理论发展：面向Academy of Management Review的学术投稿与评审技能，围绕AMR 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学会评论理论构建"
+description_zh: "为 AMR 稿件构建核心理论，把已定位的困惑转化为清晰定义的构念、关系、命题和边界条件，按严谨的构建顺序展开；不做逻辑压力测试也不设计数据收集。"
 examples_zh:
-  - 使用AMR 理论发展处理此任务
-  - 帮我将AMR 理论发展应用到当前项目中
+  - "困惑和对话都定好了，帮我按 AMR 的要求构建构念、关系和命题"
+  - "我的命题底下没有定义清楚的构念，帮我补齐理论构建"
 ---
 
 # Theory Development: Constructs, Relationships, Propositions (amr-theory-development)

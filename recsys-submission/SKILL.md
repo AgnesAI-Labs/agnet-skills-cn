@@ -14,12 +14,11 @@ tags:
 examples:
   - Use recsys submission for this task
   - Help me apply recsys submission to my current project
-name_zh: "Recsys 投稿"
-description_zh: >-
-  Recsys 投稿：面向RecSys的学术投稿与评审技能，围绕Recsys 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM RecSys 投稿检查"
+description_zh: "上传 ACM RecSys 投稿系统前的核查：先判断稿件属于 Main、Reproducibility、Industry、Resource 还是 R&P Notes 哪个轨道，再检查 ACM 双栏正文页数预算（附录计入）、推荐论文的双盲匿名、匿名仓库要求以及可能触发直接拒稿的问题。"
 examples_zh:
-  - 使用Recsys 投稿处理此任务
-  - 帮我将Recsys 投稿应用到当前项目中
+  - "明天就要交 RecSys，帮我先判断该投哪个轨道再检查页数和匿名"
+  - "RecSys 的附录算正文页数吗？帮我做一次完整的投稿前检查"
 ---
 
 # RecSys Submission

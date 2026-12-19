@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fcr topic selection for this task
   - Help me apply fcr topic selection to my current project
-name_zh: "FCR 选题定位"
-description_zh: >-
-  FCR 选题定位：面向Field Crops Research的学术投稿与评审技能，围绕FCR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究选题定位"
+description_zh: "判断农学或作物科学课题是否适合投 Field Crops Research 以及应选哪种文章类型，用田间农艺意义和多季多点普适性作为核心标准，排除纯温室、单点单季、园艺木本及重复描述性工作。"
 examples_zh:
-  - 使用FCR 选题定位处理此任务
-  - 帮我将FCR 选题定位应用到当前项目中
+  - "我这个玉米水氮管理试验适合投 Field Crops Research 吗？"
+  - "有篇综述想投 FCR，该选 Review 还是 Short Communication？"
 ---
 
 # Topic Selection & Scope Fit (fcr-topic-selection)

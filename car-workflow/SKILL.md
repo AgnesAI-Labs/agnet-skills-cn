@@ -14,12 +14,11 @@ tags:
 examples:
   - Use car workflow for this task
   - Help me apply car workflow to my current project
-name_zh: "CAR 工作流程"
-description_zh: >-
-  CAR 工作流程：面向Contemporary Accounting Research的学术投稿与评审技能，围绕CAR 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代会计研究投稿流程"
+description_zh: "Contemporary Accounting Research 稿件的流程路由，根据当前阶段告诉作者该调用哪个 car-* 子技能，覆盖从选题、方法、写作、投稿到返修的全程编排。"
 examples_zh:
-  - 使用CAR 工作流程处理此任务
-  - 帮我将CAR 工作流程应用到当前项目中
+  - "刚开始准备 CAR 投稿，该从哪个 car-* 技能开始？"
+  - "CAR 稿子改到一半，帮我判断下一步用什么技能"
 ---
 
 # Contemporary Accounting Research Workflow (car-workflow)

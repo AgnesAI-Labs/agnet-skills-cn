@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing hipaa security rule safeguards for this task
   - Help me apply implementing hipaa security rule safeguards to my current project
-name_zh: "实施 HIPAA 安全规则 Safeguards"
-description_zh: >-
-  实施 HIPAA 安全规则 Safeguards：合规治理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "HIPAA 安全规则合规"
+description_zh: "依据 HIPAA Security Rule（45 CFR Part 164 Subpart C）保护 ePHI：开展风险分析，落实行政、物理和技术保障措施，区分必需与可寻址条款，签署业务伙伴协议（BAA）并建立泄露通知流程，也提示 2025 年 NPRM 拟议变更。"
 examples_zh:
-  - 使用实施 HIPAA 安全规则 Safeguards处理此任务
-  - 帮我将实施 HIPAA 安全规则 Safeguards应用到当前项目中
+  - "帮我们做一次 HIPAA 安全风险分析并对照 §164.308/310/312 列出现有差距"
+  - "准备和云服务商签 HIPAA BAA，需要重点审查哪些条款？"
 ---
 
 # Implementing HIPAA Security Rule Safeguards

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jet replication and data policy for this task
   - Help me apply jet replication and data policy to my current project
-name_zh: "JET 复现与数据政策"
-description_zh: >-
-  JET 复现与数据政策：面向Journal of Economic Theory的学术投稿与评审技能，围绕JET 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济理论杂志数据与复现代码政策"
+description_zh: "处理《经济理论杂志》的数据代码期望：纯理论论文无强制复现档案，但涉及研究数据时按 Elsevier Option C 存入仓库并引用或说明无法共享的原因，同时做好生成式 AI 使用披露。"
 examples_zh:
-  - 使用JET 复现与数据政策处理此任务
-  - 帮我将JET 复现与数据政策应用到当前项目中
+  - "我的 JET 论文有数值模拟，该怎么按 Elsevier Option C 处理数据和代码"
+  - "JET 投稿时的生成式 AI 使用披露该怎么写"
 ---
 
 # Replication & Data Policy (jet-replication-and-data-policy)

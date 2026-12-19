@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing endpoint detection with wazuh for this task
   - Help me apply implementing endpoint detection with wazuh to my current project
-name_zh: "实施端点检测 WAZUH"
-description_zh: >-
-  实施端点检测 WAZUH：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Wazuh 终端检测"
+description_zh: "用 Wazuh SIEM/XDR 做终端检测与响应：管理 agent 注册认证，用 XML 编写自定义解码器和规则并以 wazuh-logtest 测试，通过 REST API 查询和分诊告警，还能触发自动化的主动响应动作。"
 examples_zh:
-  - 使用实施端点检测 WAZUH处理此任务
-  - 帮我将实施端点检测 WAZUH应用到当前项目中
+  - "为我们的 Nginx 日志写一个 Wazuh 自定义解码器和规则，并检测多次登录失败"
+  - "用 Wazuh REST API 拉取最近一小时的告警并按 agent 分诊"
 ---
 # Implementing Endpoint Detection with Wazuh
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joe submission for this task
   - Help me apply joe submission to my current project
-name_zh: "JOE 投稿"
-description_zh: >-
-  JOE 投稿：面向Journal of Econometrics的学术投稿与评审技能，围绕JOE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（JoE）投稿检查"
+description_zh: "通过官方入口向《计量经济学杂志》（JoE）提交前的最后预检：核对投稿门户路由、75 美元投稿费、ScienceDirect 源文件要求、Editorial Express 重新提交规范、250 词摘要和单盲格式等硬性项。"
 examples_zh:
-  - 使用JOE 投稿处理此任务
-  - 帮我将JOE 投稿应用到当前项目中
+  - "明天就要提交 JoE 了，帮我按投稿前检查清单核对门户、费用、摘要字数和文件格式"
+  - "帮我看这篇 Journal of Econometrics 稿件是否符合 ScienceDirect 源文件与单盲格式要求"
 ---
 
 # Submission Preflight (joe-submission)

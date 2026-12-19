@@ -15,12 +15,11 @@ tags:
 examples:
   - Use iros camera ready for this task
   - Help me apply iros camera ready to my current project
-name_zh: "IROS 终稿准备"
-description_zh: >-
-  IROS 终稿准备：面向IROS的学术投稿与评审技能，围绕IROS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IROS 最终版准备"
+description_zh: "把录用的 IROS 论文准备成 IEEE Xplore 最终版：从双盲稿彻底去匿名、落实元评审提出的修改、提交 IEEE 电子版权表，赶在 7 月最终稿截止前完成，并处理作者注册、现场报告以及匿名期无法公开的产物发布。"
 examples_zh:
-  - 使用IROS 终稿准备处理此任务
-  - 帮我将IROS 终稿准备应用到当前项目中
+  - "IROS 录用了，帮我把匿名稿改成 IEEE Xplore 最终版并检查版权表"
+  - "现场报告和作者注册有哪些要求？顺便帮我梳理最终版还要落实哪些审稿意见"
 ---
 
 # IROS Camera Ready

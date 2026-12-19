@@ -14,12 +14,11 @@ tags:
 examples:
   - Use edbt submission for this task
   - Help me apply edbt submission to my current project
-name_zh: "EDBT 投稿"
-description_zh: >-
-  EDBT 投稿：面向EDBT的学术投稿与评审技能，围绕EDBT 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EDBT 投稿检查"
+description_zh: "在周期截稿前审查 EDBT 研究轨道投稿的 Microsoft CMT 就绪度：轮次选择、Regular / Experiments & Analysis / Vision 稿件形态、OpenProceedings 模板与各形态页数上限、12 个月重投禁令、可复现条目和桌拒风险。"
 examples_zh:
-  - 使用EDBT 投稿处理此任务
-  - 帮我将EDBT 投稿应用到当前项目中
+  - "准备投 EDBT 下一个轮次，帮我按 Regular 和 Experiments & Analysis 的页数预算检查稿件"
+  - "EDBT 投稿前帮我做一遍 CMT 检查，看有没有触发桌拒或重投禁令的问题"
 ---
 
 # EDBT Submission

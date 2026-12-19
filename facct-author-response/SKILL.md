@@ -15,12 +15,11 @@ tags:
 examples:
   - Use facct author response for this task
   - Help me apply facct author response to my current project
-name_zh: "FACCT 作者回复"
-description_zh: >-
-  FACCT 作者回复：面向FAccT的学术投稿与评审技能，围绕FACCT 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 审稿回复"
+description_zh: "起草 FAccT 的作者回复，尤其是 2027 年 Revise 阶段随修改稿一同提交的 rebuttal：回应领域主席优先列出的、来自计算机、法律与社会科学混合评审池的关切，逐条对应具体修改并保持相互匿名。"
 examples_zh:
-  - 使用FACCT 作者回复处理此任务
-  - 帮我将FACCT 作者回复应用到当前项目中
+  - "FAccT 给了 Revise，随修改稿提交的 rebuttal 该怎么写？"
+  - "审稿人来自法学和社会科学，他们的意见怎么在回复里逐条对应修改？"
 ---
 
 # FAccT Author Response

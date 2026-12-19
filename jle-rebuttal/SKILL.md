@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jle rebuttal for this task
   - Help me apply jle rebuttal to my current project
-name_zh: "JLE 审稿回复"
-description_zh: >-
-  JLE 审稿回复：面向Journal of LAW and Economics的学术投稿与评审技能，围绕JLE 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "法律与经济学杂志审稿回复"
+description_zh: "JLE 的 R&R 或条件接收决定信到达后，起草审稿人回复信与修改计划：把意见分成必做、可辩和暂缓，并制定重返审稿的策略。"
 examples_zh:
-  - 使用JLE 审稿回复处理此任务
-  - 帮我将JLE 审稿回复应用到当前项目中
+  - "JLE 给了 R&R，帮我给审稿意见分类并起草回复信和修改计划"
+  - "审稿人之间对核心结论意见相反，帮我设计 JLE 回复策略"
 ---
 
 # Rebuttal & Response Letter (jle-rebuttal)

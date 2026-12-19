@@ -14,12 +14,11 @@ tags:
 examples:
   - Use cfe style for this task
   - Help me apply cfe style to my current project
-name_zh: "CFE 风格"
-description_zh: >-
-  CFE 风格：面向Journal of Finance and Economics的学术投稿与评审技能，围绕CFE 风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财经研究语言风格"
+description_zh: "润色《财经研究》稿件的语言与修辞：清除“具有重要意义”“提供新视角”等空泛表达，修正含糊的政策口号，用机制说明替代方法炫技，并使时态、人称和谨慎措辞符合 CSSCI 财经期刊的行文体例。"
 examples_zh:
-  - 使用CFE 风格处理此任务
-  - 帮我将CFE 风格应用到当前项目中
+  - "帮我把《财经研究》稿件里的“具有重要意义”和“加强、完善、推进”套话改掉"
+  - "稿子读起来像政策工作报告，按财经研究的语言风格润色一遍"
 ---
 
 # 语言风格（cfe-style）

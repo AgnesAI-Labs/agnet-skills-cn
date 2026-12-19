@@ -14,12 +14,11 @@ tags:
 examples:
   - Use worlddev identification for this task
   - Help me apply worlddev identification to my current project
-name_zh: "Worlddev 识别"
-description_zh: >-
-  Worlddev 识别：面向World Development的学术投稿与评审技能，围绕Worlddev 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界发展识别策略"
+description_zh: "压测《世界发展》稿件从证据到结论的推断逻辑：无论是计量论文的因果设计，还是质性、混合方法论文的透明推断链，都按该刊多元方法论标准检验，最好在定稿图表前使用。"
 examples_zh:
-  - 使用Worlddev 识别处理此任务
-  - 帮我将Worlddev 识别应用到当前项目中
+  - "审稿人说我的世界发展论文只是 OLS 加控制变量，帮我压测这个因果识别策略"
+  - "我做的是质性访谈研究，怎么把从证据到结论的推断链条写得更透明"
 ---
 
 # Identification & Inference Strategy (worlddev-identification)

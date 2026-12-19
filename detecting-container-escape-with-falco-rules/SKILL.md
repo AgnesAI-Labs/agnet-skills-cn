@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting container escape with falco rules for this task
   - Help me apply detecting container escape with falco rules to my current project
-name_zh: "检测容器逃逸 Falco 规则"
-description_zh: >-
-  检测容器逃逸 Falco 规则：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Falco 容器逃逸规则编写"
+description_zh: "编写和调优检测容器逃逸的 Falco 规则语法，涵盖 condition、macro、list、priority 和 output 字段，针对宿主机文件系统挂载、敏感路径访问、内核模块加载和特权能力滥用，并降低误报。"
 examples_zh:
-  - 使用检测容器逃逸 Falco 规则处理此任务
-  - 帮我将检测容器逃逸 Falco 规则应用到当前项目中
+  - "写一条 Falco 规则检测容器里挂载宿主机根文件系统的行为"
+  - "这条检测内核模块加载的 Falco 告警误报太多，帮我调优规则"
 ---
 
 # Detecting Container Escape with Falco Rules

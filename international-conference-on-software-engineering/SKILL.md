@@ -16,12 +16,11 @@ tags:
 examples:
   - Use international conference on software engineering for this task
   - Help me apply international conference on software engineering to my current project
-name_zh: "国际会议软件工程"
-description_zh: >-
-  国际会议软件工程：面向计算机科学会议的学术投稿与评审技能，围绕国际会议软件工程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICSE 会议匹配"
+description_zh: "判断软件工程方法、工具、实证研究、测试、维护、需求和开发者效率论文是否适合投 ICSE：要求贡献类型清楚、实证设计严谨并具备工具或理论相关性，并覆盖周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
-  - 使用国际会议软件工程处理此任务
-  - 帮我将国际会议软件工程应用到当前项目中
+  - "我的开发者生产力实证论文适合投 ICSE 吗？"
+  - "帮我按 ICSE 的要求检查这篇软件测试工具的贡献类型和实证设计"
 ---
 
 # International Conference on Software Engineering (ICSE)

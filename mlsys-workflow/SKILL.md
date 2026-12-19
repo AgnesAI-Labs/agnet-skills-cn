@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mlsys workflow for this task
   - Help me apply mlsys workflow to my current project
-name_zh: "MLSYS 工作流程"
-description_zh: >-
-  MLSYS 工作流程：面向MLSys的学术投稿与评审技能，围绕MLSYS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 项目流程"
+description_zh: "把 MLSys 投稿周期当作项目管理来做：从选会场与 track、评测冻结、十月截稿、一月四天回复窗口、通知、camera-ready、三月产物评估到五月会议全程倒排，并为有限的 GPU 资源和团队分工留出余量。"
 examples_zh:
-  - 使用MLSYS 工作流程处理此任务
-  - 帮我将MLSYS 工作流程应用到当前项目中
+  - "帮我按 MLSys 的截止日期倒排一份从实验到产出的时间表，GPU 时间很紧"
+  - "MLSys 从投稿到开会中间有哪些关键节点？帮我规划接下来的 timeline"
 ---
 
 # MLSys Workflow

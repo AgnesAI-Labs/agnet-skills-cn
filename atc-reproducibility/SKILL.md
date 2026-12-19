@@ -15,11 +15,10 @@ examples:
   - Use atc reproducibility for this task
   - Help me apply atc reproducibility to my current project
 name_zh: "ATC 可复现性"
-description_zh: >-
-  ATC 可复现性：面向ATC的学术投稿与评审技能，围绕ATC 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 ATC 系统论文构建可复现性方案，固定测试床与软件环境、提供从 artifact 到核心数字的一键复现路径，并准备匿名的可运行评审包以争取 Available/Functional/Reproduced 徽章。"
 examples_zh:
-  - 使用ATC 可复现性处理此任务
-  - 帮我将ATC 可复现性应用到当前项目中
+  - "帮我整理 ATC 论文的复现包，让审稿人拿到就能跑出主结果"
+  - "ATC 论文的测试环境和软件版本该怎么钉死并写进复现说明？"
 ---
 
 # ATC Reproducibility

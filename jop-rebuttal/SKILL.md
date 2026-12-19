@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jop rebuttal for this task
   - Help me apply jop rebuttal to my current project
-name_zh: "JOP 审稿回复"
-description_zh: >-
-  JOP 审稿回复：面向Journal of Politics的学术投稿与评审技能，围绕JOP 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治学杂志审稿回复"
+description_zh: "为《政治学杂志》（JOP）的返修（R&R）起草回复信：在不冒犯编辑、不突破页数预算、保持双盲和可复现性的前提下，逐个说服审稿人，并确保最终能通过 JOP 复现分析员核查。"
 examples_zh:
-  - 使用JOP 审稿回复处理此任务
-  - 帮我将JOP 审稿回复应用到当前项目中
+  - "JOP 给了 R&R，帮我在 35 页限制内起草逐条回复信并保持双盲"
+  - "帮我组织 JOP 修回回复，让每个审稿人都被说服又不超出页数预算"
 ---
 
 # R&R Rebuttal (jop-rebuttal)

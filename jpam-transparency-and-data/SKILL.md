@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpam transparency and data for this task
   - Help me apply jpam transparency and data to my current project
-name_zh: "JPAM 透明度与数据"
-description_zh: >-
-  JPAM 透明度与数据：面向Journal of Policy Analysis and Management的学术投稿与评审技能，围绕JPAM 透明度与数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JPAM 数据与复现"
+description_zh: "为 JPAM 稿件准备透明与复现材料：把支撑结果的数据和代码存入公共仓库并撰写数据可用性声明，同时处理受限行政数据的豁免申请路径。"
 examples_zh:
-  - 使用JPAM 透明度与数据处理此任务
-  - 帮我将JPAM 透明度与数据应用到当前项目中
+  - "帮我为 JPAM 稿件整理公开仓库和受限行政数据的豁免申请"
+  - "JPAM 接收前要交复现包，帮我把数据和代码说明补齐"
 ---
 
 # Transparency & Replication Data (jpam-transparency-and-data)

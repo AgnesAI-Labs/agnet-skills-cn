@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acmmm reproducibility for this task
   - Help me apply acmmm reproducibility to my current project
-name_zh: "ACMMM 可复现性"
-description_zh: >-
-  ACMMM 可复现性：面向ACM MM的学术投稿与评审技能，围绕ACMMM 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 可复现性"
+description_zh: "强化 ACM MM 论文的可复现性并准备可复现性赛道与 ACM 产物徽章：记录环境、媒体数据获取、随机种子和多模态流程，让独立审稿人能重跑结果并达到 Artifacts Evaluated 或 Results Reproduced。"
 examples_zh:
-  - 使用ACMMM 可复现性处理此任务
-  - 帮我将ACMMM 可复现性应用到当前项目中
+  - "我想冲 ACM MM 的 Results Reproduced 徽章，环境配置和媒体数据该怎么打包？"
+  - "审稿人跑不通我的视频处理流程，复现包该补哪些内容？"
 ---
 
 # ACM MM Reproducibility

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icdt writing style for this task
   - Help me apply icdt writing style to my current project
-name_zh: "ICDT 写作风格"
-description_zh: >-
-  ICDT 写作风格：面向ICDT的学术投稿与评审技能，围绕ICDT 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDT 写作规范"
+description_zh: "按 ICDT 偏好塑造论文写作：定理与证明结构、精确陈述数据模型与计算模型、先给出结果及其对数据管理的意义，在 lipics-v2021 的 15 页预算内做到正文给证明梗概、细节进附录，并使用数据库理论审稿人熟悉的记号约定。"
 examples_zh:
-  - 使用ICDT 写作风格处理此任务
-  - 帮我将ICDT 写作风格应用到当前项目中
+  - "帮我把 ICDT 论文的引言改写成先给定理结果再说明数据管理意义"
+  - "我的 ICDT 论文符号太乱，帮我统一数据模型和复杂度记号的写法"
 ---
 
 # ICDT Writing Style

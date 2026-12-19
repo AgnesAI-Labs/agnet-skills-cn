@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arsoc writing style for this task
   - Help me apply arsoc writing style to my current project
-name_zh: "ARSOC 写作风格"
-description_zh: >-
-  ARSOC 写作风格：面向Annual Review of Sociology的学术投稿与评审技能，围绕ARSOC 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学年度评论写作规范"
+description_zh: "按《社会学年度评论》的语体改写综述：权威但让子领域外的社会学家读得懂，结构有路标，开篇有力，结尾给出具体的研究议程而非还需更多研究，摘要采用综述风格。"
 examples_zh:
-  - 使用ARSOC 写作风格处理此任务
-  - 帮我将ARSOC 写作风格应用到当前项目中
+  - "帮我把这篇社会学年度评论综述改成面向全领域读者的综述语体"
+  - "我的社会学年度评论结尾停在需要更多研究，帮我改成一个具体的研究议程"
 ---
 
 # ARSoc Writing Style — the Review Voice (arsoc-writing-style)

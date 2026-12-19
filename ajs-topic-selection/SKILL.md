@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ajs topic selection for this task
   - Help me apply ajs topic selection to my current project
-name_zh: "AJS 选题定位"
-description_zh: >-
-  AJS 选题定位：面向American Journal of Sociology的学术投稿与评审技能，围绕AJS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国社会学杂志选题定位"
+description_zh: "检验社会学项目是否符合 AJS 的定位并打磨问题框架；AJS 是学科历史最久的综合性期刊，看重理论雄心与当下社会学对话，而非子领域内的新颖性。"
 examples_zh:
-  - 使用AJS 选题定位处理此任务
-  - 帮我将AJS 选题定位应用到当前项目中
+  - "我这个社会学选题够不够 AJS 的综合性分量，还是更适合专业子刊"
+  - "帮我按 AJS 的偏好重写研究问题的提法，突出普遍意义和理论回报"
 ---
 
 # Topic Selection & Fit (ajs-topic-selection)

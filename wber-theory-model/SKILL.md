@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wber theory model for this task
   - Help me apply wber theory model to my current project
-name_zh: "WBER 理论模型"
-description_zh: >-
-  WBER 理论模型：面向World BANK Economic Review的学术投稿与评审技能，围绕WBER 理论模型提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界银行经济评论理论模型"
+description_zh: "当 WBER 稿件需要发展模型来解释实证结果或做政策反事实，或需要判断是否真的要有正式模型时，技能会厘清从模型到数据的对应关系和反事实设计，并检查模型是否只是装饰；不代跑估计或撰写正文。"
 examples_zh:
-  - 使用WBER 理论模型处理此任务
-  - 帮我将WBER 理论模型应用到当前项目中
+  - "我的实证结果需要配一个理论模型来解释机制吗，WBER 审稿人会期待什么？"
+  - "帮我检查 WBER 论文里的模型是不是装饰性的，政策反事实该怎么设定？"
 ---
 
 # Theory and Model Craft (wber-theory-model)

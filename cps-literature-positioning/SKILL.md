@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cps literature positioning for this task
   - Help me apply cps literature positioning to my current project
-name_zh: "CPS 文献定位"
-description_zh: >-
-  CPS 文献定位：面向Comparative Political Studies的学术投稿与评审技能，围绕CPS 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "比较政治研究文献定位"
+description_zh: "把 CPS 稿件放进比较政治学争论中定位，讲清研究空白、必须击败的竞争解释和本文增量，深度对接比较政体、制度、行为、族群冲突或政治经济学等对口的文献脉络。"
 examples_zh:
-  - 使用CPS 文献定位处理此任务
-  - 帮我将CPS 文献定位应用到当前项目中
+  - "帮我重写 CPS 论文的文献定位，突出与竞争解释的对话"
+  - "我的文献综述什么都引了一点，按比较政治学争论帮我选对主脉络并收紧"
 ---
 
 # Literature Positioning (cps-literature-positioning)

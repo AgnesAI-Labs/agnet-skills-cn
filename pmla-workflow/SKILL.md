@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pmla workflow for this task
   - Help me apply pmla workflow to my current project
-name_zh: "PMLA 工作流程"
-description_zh: >-
-  PMLA 工作流程：面向PMLA的学术投稿与评审技能，围绕PMLA 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PMLA 项目流程"
+description_zh: "PMLA 稿件总入口路由：根据写作阶段以及要投的是常规盲审论文还是 Theories and Methodologies、The Changing Profession、Criticism in Translation 等特辑，指向对应的 pmla-* 子技能。"
 examples_zh:
-  - 使用PMLA 工作流程处理此任务
-  - 帮我将PMLA 工作流程应用到当前项目中
+  - "我刚准备写 PMLA 论文，应该先做选题还是先做文献定位"
+  - "帮我判断我是投 PMLA 常规论文还是 Criticism in Translation 特辑，并安排步骤"
 ---
 
 # PMLA Workflow Router (pmla-workflow)

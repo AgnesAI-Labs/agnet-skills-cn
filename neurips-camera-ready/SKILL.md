@@ -15,12 +15,11 @@ tags:
 examples:
   - Use neurips camera ready for this task
   - Help me apply neurips camera ready to my current project
-name_zh: "NeurIPS 终稿准备"
-description_zh: >-
-  NeurIPS 终稿准备：面向NeurIPS的学术投稿与评审技能，围绕NeurIPS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NeurIPS 最终版准备"
+description_zh: "论文被 NeurIPS 录用后，处理最终版上传的全套事项：解除匿名、核对官方最终模板与清单、补足允许新增的一页、准备开放获取的代码与数据、填写 OpenReview 元数据和会议注册等录用后义务。这个阶段会把匿名评审材料变成公开学术记录，适合录用后逐项完成。"
 examples_zh:
-  - 使用NeurIPS 终稿准备处理此任务
-  - 帮我将NeurIPS 终稿准备应用到当前项目中
+  - "论文中了 NeurIPS，帮我检查 camera-ready 要解匿和补哪些材料"
+  - "NeurIPS 最终版清单和代码公开分别有什么要求？"
 ---
 
 # NeurIPS Camera-Ready

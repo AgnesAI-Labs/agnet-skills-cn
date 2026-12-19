@@ -15,12 +15,11 @@ tags:
 examples:
   - Use infocom author response for this task
   - Help me apply infocom author response to my current project
-name_zh: "Infocom 作者回复"
-description_zh: >-
-  Infocom 作者回复：面向INFOCOM的学术投稿与评审技能，围绕Infocom 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 审稿回复"
+description_zh: "应对 IEEE INFOCOM 传统上没有作者审稿回复的机制：把防御性论证写进投稿 PDF，解读 early-reject 信号，在最终拒稿后规划改投，并核实当届是否新设了回复窗口。"
 examples_zh:
-  - 使用Infocom 作者回复处理此任务
-  - 帮我将Infocom 作者回复应用到当前项目中
+  - "INFOCOM 没有 rebuttal，投稿前该怎样在正文里提前回应审稿人可能的质疑？"
+  - "被 INFOCOM early reject 了，接下来是改投还是等最终结果？"
 ---
 
 # INFOCOM Author Response

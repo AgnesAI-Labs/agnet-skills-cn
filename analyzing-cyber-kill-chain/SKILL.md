@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing cyber kill chain for this task
   - Help me apply analyzing cyber kill chain to my current project
-name_zh: "分析网络 KILL 链"
-description_zh: >-
-  分析网络 KILL 链：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "网络杀伤链入侵分析"
+description_zh: "对照 Lockheed Martin 网络杀伤链框架分析入侵活动，判定攻击者已完成哪些阶段、防御在何处成功或失败，以及哪些控制措施能在更早阶段中断攻击；适合事后复盘、以阻断为导向构建分层防御和定位检测盲区。"
 examples_zh:
-  - 使用分析网络 KILL 链处理此任务
-  - 帮我将分析网络 KILL 链应用到当前项目中
+  - "复盘这次入侵，按网络杀伤链标出攻击者走到了哪一步、哪一环没拦住"
+  - "用 Kill Chain 框架梳理事件时间线，看看哪些防御控制本可以提前阻断"
 ---
 # Analyzing Cyber Kill Chain
 

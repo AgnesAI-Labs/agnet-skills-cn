@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jpube replication and data policy for this task
   - Help me apply jpube replication and data policy to my current project
-name_zh: "JPUBE 复现与数据政策"
-description_zh: >-
-  JPUBE 复现与数据政策：面向Journal of Public Economics的学术投稿与评审技能，围绕JPUBE 复现与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共经济学杂志复现与数据政策"
+description_zh: "按 Elsevier Option C 数据政策准备 JPubE 的复现材料：数据可得性声明、仓库存储与引用链接、受限行政数据的访问说明，以及可复现分析包。指导组装合规材料，不负责运行分析。"
 examples_zh:
-  - 使用JPUBE 复现与数据政策处理此任务
-  - 帮我将JPUBE 复现与数据政策应用到当前项目中
+  - "用受限税务数据写的 JPubE 论文，数据可得性声明该怎么写"
+  - "帮我把 JPubE 稿子的代码和数据整理成符合 Option C 的可复现包"
 ---
 
 # Replication & Data Policy (jpube-replication-and-data-policy)

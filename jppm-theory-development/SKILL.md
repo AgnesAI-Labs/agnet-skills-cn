@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jppm theory development for this task
   - Help me apply jppm theory development to my current project
-name_zh: "JPPM 理论发展"
-description_zh: >-
-  JPPM 理论发展：面向Journal of Public Policy and Marketing的学术投稿与评审技能，围绕JPPM 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共政策与营销杂志理论构建"
+description_zh: "为 JPP&M 稿件搭建概念框架：解释某项政策工具为何、对谁、通过什么机制改变市场行为，以及可能带来哪些意外后果，如替代效应或信息过载。只构建政策工具的理论，不负责研究设计。"
 examples_zh:
-  - 使用JPPM 理论发展处理此任务
-  - 帮我将JPPM 理论发展应用到当前项目中
+  - "我的稿子只说政策会有效，帮我补上为什么有效、对谁有效的机制框架"
+  - "帮我推导平台或企业会如何回应这项规则，并写成 JPP&M 可接受的理论假设"
 ---
 
 # Theory Development (jppm-theory-development)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use testing cors misconfiguration for this task
   - Help me apply testing cors misconfiguration to my current project
-name_zh: "测试 CORS 错误配置"
-description_zh: >-
-  测试 CORS 错误配置：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "CORS 错误配置测试"
+description_zh: "识别并利用跨源资源共享（CORS）配置错误，测试 Origin 反射、通配符、信用凭据配置是否允许恶意站点跨域读取敏感数据或窃取会话，评估浏览器端数据泄露风险。"
 examples_zh:
-  - 使用测试 CORS 错误配置处理此任务
-  - 帮我将测试 CORS 错误配置应用到当前项目中
+  - "帮我测试这个 API 的 CORS 配置，看能不能从任意 Origin 带凭据读取响应"
+  - "用 Burp 改 Origin 请求头，验证 Access-Control-Allow-Origin 是否会反射"
 ---
 
 # Testing CORS Misconfiguration

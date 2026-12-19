@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmsc proofs for this task
   - Help me apply jmsc proofs to my current project
-name_zh: "JMSC Proofs 技能"
-description_zh: >-
-  JMSC Proofs 技能：面向Journal of Management Sciences in China的学术投稿与评审技能，围绕JMSC Proofs 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理科学学报命题证明"
+description_zh: "陈述并证明《管理科学学报》稿件中的命题与定理：每个结果要有精确陈述、完整证明（放附录）和没有跳跃的逻辑链；该刊不接受有模型却证明不出性质的稿件。"
 examples_zh:
-  - 使用JMSC Proofs 技能处理此任务
-  - 帮我将JMSC Proofs 技能应用到当前项目中
+  - "我的模型有结论但没写成命题，帮我整理成可证伪的命题并补全证明"
+  - "审稿人说我的证明有跳步还漏了边界情形，帮我逐条补全"
 ---
 
 # 命题与证明（jmsc-proofs）

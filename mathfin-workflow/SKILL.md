@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mathfin workflow for this task
   - Help me apply mathfin workflow to my current project
-name_zh: "Mathfin 工作流程"
-description_zh: >-
-  Mathfin 工作流程：面向Mathematical Finance的学术投稿与评审技能，围绕Mathfin 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融项目流程"
+description_zh: "数理金融投稿全生命周期的路由器，从选题、定理构建、写作、数值实验到 Wiley Research Exchange 投稿与修改，根据当前瓶颈把稿件导向对应的 mathfin 子技能。"
 examples_zh:
-  - 使用Mathfin 工作流程处理此任务
-  - 帮我将Mathfin 工作流程应用到当前项目中
+  - "我的数理金融论文写了半年，不知道现在该先补定理还是攻略读"
+  - "帮我梳理投 Mathematical Finance 的完整阶段和当前该用的子技能"
 ---
 
 # Workflow Router (mathfin-workflow)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use demog data analysis for this task
   - Help me apply demog data analysis to my current project
-name_zh: "DEMOG 数据分析"
-description_zh: >-
-  DEMOG 数据分析：面向Demography的学术投稿与评审技能，围绕DEMOG 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口学数据分析"
+description_zh: "执行和报告《人口学》(Demography) 稿件的分析：正确构造率、生命表、分解、事件史、年龄-时期-队列和预测等人口学方法，如实呈现不确定性，并保证结果可由方法学家复核；该刊期待结果背后有可复现代码，分析要经得起专家双盲审查。"
 examples_zh:
-  - 使用DEMOG 数据分析处理此任务
-  - 帮我将DEMOG 数据分析应用到当前项目中
+  - "帮我检查这篇 Demography 稿件的率构造和分解分析，标准误和不确定性报告够不够？"
+  - "审稿人要求补年龄-时期-队列分析，怎么写清楚方法和结果解读？"
 ---
 
 # Data Analysis (demog-data-analysis)

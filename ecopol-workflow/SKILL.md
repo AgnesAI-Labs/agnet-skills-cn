@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecopol workflow for this task
   - Help me apply ecopol workflow to my current project
-name_zh: "Ecopol 工作流程"
-description_zh: >-
-  Ecopol 工作流程：面向Economic Policy的学术投稿与评审技能，围绕Ecopol 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济政策项目流程"
+description_zh: "Economic Policy 投稿全流程的总路由：从选题提案、识别与模型、panel 会议到会后修改发表，根据当前阶段指引使用哪个 ecopol-* 子技能。"
 examples_zh:
-  - 使用Ecopol 工作流程处理此任务
-  - 帮我将Ecopol 工作流程应用到当前项目中
+  - "我准备向 Economic Policy 提案，现在该从哪个子技能开始做？"
+  - "我的 EP 论文已经通过 panel 会议了，接下来按流程该做会后回复还是最终版检查？"
 ---
 
 # Economic Policy Workflow Router (ecopol-workflow)

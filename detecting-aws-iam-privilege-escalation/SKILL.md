@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting aws iam privilege escalation for this task
   - Help me apply detecting aws iam privilege escalation to my current project
-name_zh: "检测 AWS IAM 权限提升"
-description_zh: >-
-  检测 AWS IAM 权限提升：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS IAM 权限提升检测"
+description_zh: "使用 boto3 拉取 AWS 账户授权详情，借助 Cloudsplaining 风格的策略分析找出过度宽松的策略、危险权限组合（如 PassRole 配合 CreateFunction、CreatePolicyVersion、AssumeRole）和违反最小权限原则的配置。"
 examples_zh:
-  - 使用检测 AWS IAM 权限提升处理此任务
-  - 帮我将检测 AWS IAM 权限提升应用到当前项目中
+  - "用 boto3 分析我们 AWS 账户里存在哪些 IAM 提权权限组合"
+  - "检查哪些带通配符资源的 IAM 策略违反了最小权限原则"
 ---
 
 # Detecting AWS IAM Privilege Escalation

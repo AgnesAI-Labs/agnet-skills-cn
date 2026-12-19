@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mis quarterly for this task
   - Help me apply mis quarterly to my current project
-name_zh: "MIS 季刊"
-description_zh: >-
-  MIS 季刊：面向英文社会科学期刊的学术投稿与评审技能，围绕MIS 季刊提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MISQ 期刊匹配"
+description_zh: "判断信息系统行为研究、设计科学或信息经济学稿件是否适合投 MIS Quarterly：该刊是信息系统学科旗舰刊，要求论文提供 IS 理论或知识贡献而非单纯套用方法；技能覆盖期刊定位、贡献与证据门槛、house style、官方投稿复核要点和桌拒风险。"
 examples_zh:
-  - 使用MIS 季刊处理此任务
-  - 帮我将MIS 季刊应用到当前项目中
+  - "我这篇用问卷研究 IT 使用行为的稿子投 MISQ 合适吗？"
+  - "帮我判断这篇算法论文有没有 IS 理论贡献，够不够得上 MIS Quarterly"
 ---
 
 # MIS Quarterly (mis-quarterly)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jhr topic selection for this task
   - Help me apply jhr topic selection to my current project
-name_zh: "JHR 选题定位"
-description_zh: >-
-  JHR 选题定位：面向Journal of Human Resources的学术投稿与评审技能，围绕JHR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHR 人力资源杂志选题定位"
+description_zh: "判断研究问题是否符合《人力资源杂志》（JHR）的范围——有政策相关性、以因果为重点的应用微观经济学，并在交不可退投稿费前排除混淆的“人力资源管理”式选题。"
 examples_zh:
-  - 使用JHR 选题定位处理此任务
-  - 帮我将JHR 选题定位应用到当前项目中
+  - "我这篇研究员工培训的论文投 JHR 合适吗？怕被当成人力资源管理稿"
+  - "帮我判断这个政策相关的微观题目是否在 JHR 的范围内"
 ---
 
 # Topic Selection & Scope Fit (jhr-topic-selection)

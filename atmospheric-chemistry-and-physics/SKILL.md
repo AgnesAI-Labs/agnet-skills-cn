@@ -15,12 +15,11 @@ tags:
 examples:
   - Use atmospheric chemistry and physics for this task
   - Help me apply atmospheric chemistry and physics to my current project
-name_zh: "Atmospheric 化学物理"
-description_zh: >-
-  Atmospheric 化学物理：面向英文学术期刊的学术投稿与评审技能，围绕Atmospheric 化学物理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACP 期刊匹配"
+description_zh: "面向大气化学与物理期刊 Atmospheric Chemistry and Physics 的投稿匹配指导，涵盖 EGU/Copernicus 开放获取与互动同行评审定位、选题框定、方法证据门槛、写作风格和桌拒风险。"
 examples_zh:
-  - 使用Atmospheric 化学物理处理此任务
-  - 帮我将Atmospheric 化学物理应用到当前项目中
+  - "我这项大气气溶胶研究适不适合投 ACP？"
+  - "按 ACP 的开放互动评审要求检查我的稿件和回复准备"
 ---
 
 # Atmospheric Chemistry and Physics (atmospheric-chemistry-and-physics)

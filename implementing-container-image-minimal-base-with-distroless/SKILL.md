@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing container image minimal base with distroless for this task
   - Help me apply implementing container image minimal base with distroless to my current project
-name_zh: "实施容器镜像 Minimal BASE Distroless"
-description_zh: >-
-  实施容器镜像 Minimal BASE Distroless：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Distroless 容器镜像瘦身"
+description_zh: "采用 Google distroless 基础镜像和多阶段构建，只保留应用运行时，去掉 shell、包管理器和系统工具，并配合适配 distroless 的调试与扫描方法，显著缩小容器镜像的攻击面。"
 examples_zh:
-  - 使用实施容器镜像 Minimal BASE Distroless处理此任务
-  - 帮我将实施容器镜像 Minimal BASE Distroless应用到当前项目中
+  - "把我们的 Java 服务镜像改成 distroless 多阶段构建，去掉 curl 和 bash"
+  - "安全评估说基础镜像太臃肿，怎么用 distroless 和 nonroot 标签重构 Dockerfile？"
 ---
 
 # Implementing Container Image Minimal Base with Distroless

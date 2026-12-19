@@ -14,12 +14,11 @@ tags:
 examples:
   - Use er style for this task
   - Help me apply er style to my current project
-name_zh: "ER 风格"
-description_zh: >-
-  ER 风格：面向经济研究期刊的学术投稿与评审技能，围绕ER 风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究语言风格"
+description_zh: "润色《经济研究》稿件的语言与修辞：清除“具有重要意义”“提供新视角”等空洞价值套话，把“加强、完善、推进”式政策话改为有对象的具体含义，用机制解释替代方法炫耀，并对齐 CSSCI 的时态、人称与措辞习惯。"
 examples_zh:
-  - 使用ER 风格处理此任务
-  - 帮我将ER 风格应用到当前项目中
+  - "我的《经济研究》初稿读起来像政策文件，帮我按黑白名单对照表重写措辞"
+  - "帮我通篇检查这段《经济研究》文字里的空洞价值和泛泛建议并给出替换版本"
 ---
 
 # 语言风格（er-style）

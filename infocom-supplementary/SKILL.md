@@ -14,12 +14,11 @@ tags:
 examples:
   - Use infocom supplementary for this task
   - Help me apply infocom supplementary to my current project
-name_zh: "Infocom 补充材料"
-description_zh: >-
-  Infocom 补充材料：面向INFOCOM的学术投稿与评审技能，围绕Infocom 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INFOCOM 补充材料"
+description_zh: "在 IEEE INFOCOM 紧凑的 IEEEtran 篇幅内分配内容：附录计入九页正文预算、评审期没有单独补充材料通道、外部分享材料需保持双盲，并决定解析或系统论文哪些内容留在正文、哪些放到可选外部发布。"
 examples_zh:
-  - 使用Infocom 补充材料处理此任务
-  - 帮我将Infocom 补充材料应用到当前项目中
+  - "INFOCOM 的附录算进九页正文吗？我的实验细节该放正文还是外部链接？"
+  - "评审期不能单独传补充材料，我的 INFOCOM 论文该怎么拆分正文和发布材料？"
 ---
 
 # INFOCOM Supplementary

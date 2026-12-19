@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icdm experiments for this task
   - Help me apply icdm experiments to my current project
-name_zh: "ICDM 实验"
-description_zh: >-
-  ICDM 实验：面向ICDM的学术投稿与评审技能，围绕ICDM 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDM 实验设计"
+description_zh: "设计和审查 ICDM 论文的实证评估：先操作化定义挖掘任务，使用充分调优的强基线、隔离所述机理的消融、检验规模声明的可扩展性曲线，以及区分真实发现与评估假象的发现有效性检查，全部塞进 10 页。"
 examples_zh:
-  - 使用ICDM 实验处理此任务
-  - 帮我将ICDM 实验应用到当前项目中
+  - "审稿人说我只会打榜，帮我给 ICDM 论文补一个能证明发现有效性的实验设计"
+  - "ICDM 只有 10 页含附录，我的基线和消融实验该怎么安排"
 ---
 
 # ICDM Experiments

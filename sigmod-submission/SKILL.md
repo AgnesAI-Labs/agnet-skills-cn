@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmod submission for this task
   - Help me apply sigmod submission to my current project
-name_zh: "SIGMOD 投稿"
-description_zh: >-
-  SIGMOD 投稿：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 投稿检查"
+description_zh: "为 SIGMOD 研究轨道投稿准备 PACMMOD 轮次，核对摘要与利益冲突预注册、Microsoft CMT 操作、12页 ACM 模板上限、双匿名规则、作者10篇与每轮3篇上限、1年禁投及直接拒稿风险。"
 examples_zh:
-  - 使用SIGMOD 投稿处理此任务
-  - 帮我将SIGMOD 投稿应用到当前项目中
+  - "提交前帮我检查 SIGMOD 投稿的12页上限和双重匿名"
+  - "核对 PACMMOD 轮次截止、CMT 操作和作者数量上限"
 ---
 
 # SIGMOD Submission

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use csj topic selection for this task
   - Help me apply csj topic selection to my current project
-name_zh: "CSJ 选题定位"
-description_zh: >-
-  CSJ 选题定位：面向Computer Science Journal的学术投稿与评审技能，围绕CSJ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计算机科学选题定位"
+description_zh: "动笔前判断选题是否契合《计算机科学》：该刊是覆盖面广、专题与综述活跃的计算机全学科中文月刊，技能帮助映射到理论、体系结构、软件、数据库、AI、网络、信息安全等栏目，判断是否对接征稿专题、选研究长文或综述，并与《计算机学报》《软件学报》等兄弟刊比较分工。"
 examples_zh:
-  - 使用CSJ 选题定位处理此任务
-  - 帮我将CSJ 选题定位应用到当前项目中
+  - "我这篇联邦学习综述更适合投《计算机科学》还是《计算机学报》？"
+  - "帮我看这个嵌入式系统选题属于《计算机科学》的哪个栏目，能不能对接正在征稿的专题？"
 ---
 
 # 《计算机科学》选题与栏目定位

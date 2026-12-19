@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx sip go for this task
   - Help me apply telnyx sip go to my current project
-name_zh: "Telnyx SIP Go 接口"
-description_zh: >-
-  Telnyx SIP Go 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx SIP 中继（Go）"
+description_zh: "基于 Telnyx Go SDK，配置 SIP 中继连接和外呼语音配置文件（outbound voice profile），用于对接 PBX 与 SIP 基础设施，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
-  - 使用Telnyx SIP Go 接口处理此任务
-  - 帮我将Telnyx SIP Go 接口应用到当前项目中
+  - "用 Go SDK 创建一个 SIP 中继连接对接公司 PBX"
+  - "用 Go SDK，配置外呼语音配置文件并检查 SIP 连接状态"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -15,11 +15,10 @@ examples:
   - Use soda reproducibility for this task
   - Help me apply soda reproducibility to my current project
 name_zh: "SODA 可复现性"
-description_zh: >-
-  SODA 可复现性：面向SODA的学术投稿与评审技能，围绕SODA 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "加固 SODA 论文的可验证性，该会语境下的可复现指可核查的数学：投稿完整版含全部证明、陈述与证明对应稳定、常数与模型假设写明，任何机器验证步骤都要提供证书。"
 examples_zh:
-  - 使用SODA 可复现性处理此任务
-  - 帮我将SODA 可复现性应用到当前项目中
+  - "帮我检查 SODA 投稿完整版里的定理陈述和证明是否一一对应"
+  - "我的 SODA 论文证明里常数和模型假设写得不全，帮我补齐可验证性"
 ---
 
 # SODA Reproducibility

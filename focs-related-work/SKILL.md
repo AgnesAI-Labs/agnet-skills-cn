@@ -16,11 +16,10 @@ examples:
   - Use focs related work for this task
   - Help me apply focs related work to my current project
 name_zh: "FOCS 相关工作"
-description_zh: >-
-  FOCS 相关工作：面向FOCS的学术投稿与评审技能，围绕FOCS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "构建 FOCS 论文的相关工作与引用体系：沿 FOCS/STOC 脉络梳理结果谱系、为 arXiv 或 ECCC 完整版标注版本、处理同期预印本，并让自引在双盲下安全可查。"
 examples_zh:
-  - 使用FOCS 相关工作处理此任务
-  - 帮我将FOCS 相关工作应用到当前项目中
+  - "帮我把这个定理在 FOCS/STOC 历史上的谱系整理成相关工作表"
+  - "FOCS 双盲投稿里自引怎么引用才不泄露身份？"
 ---
 
 # FOCS Related Work

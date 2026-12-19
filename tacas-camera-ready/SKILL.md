@@ -15,12 +15,11 @@ tags:
 examples:
   - Use tacas camera ready for this task
   - Help me apply tacas camera ready to my current project
-name_zh: "TACAS 终稿准备"
-description_zh: >-
-  TACAS 终稿准备：面向TACAS的学术投稿与评审技能，围绕TACAS 终稿准备提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "TACAS 最终版准备"
+description_zh: "为录用的 TACAS（ETAPS）论文准备 Springer LNCS 最终版：研究论文去匿名、按 llncs.cls 排版并补全 ORCID 与参考文献、填写 Springer 版权表、确认 CC-BY 开放获取、整合审稿意见要求、永久化制品链接并加上 ETAPS 制品徽章。"
 examples_zh:
-  - 使用TACAS 终稿准备处理此任务
-  - 帮我将TACAS 终稿准备应用到当前项目中
+  - "TACAS 录用了，帮我按 Springer LNCS 要求准备 camera-ready 和版权表"
+  - "我的 TACAS 论文拿了制品徽章，怎么在最终版标题页标注并把制品链接固定下来"
 ---
 
 # TACAS Camera Ready

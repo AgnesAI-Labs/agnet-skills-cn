@@ -15,12 +15,11 @@ tags:
 examples:
   - Use hunting for persistence mechanisms in windows for this task
   - Help me apply hunting for persistence mechanisms in windows to my current project
-name_zh: "排查持久化机制 Windows"
-description_zh: >-
-  排查持久化机制 Windows：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows 持久化机制排查"
+description_zh: "系统排查 Windows 端点的持久化机制，覆盖注册表 Run/RunOnce 键、服务、启动文件夹、计划任务和 WMI 事件订阅，适合事件响应期间的全面持久化清扫或构建覆盖 MITRE T1547 的 SIEM 检测。"
 examples_zh:
-  - 使用排查持久化机制 Windows处理此任务
-  - 帮我将排查持久化机制 Windows应用到当前项目中
+  - "应急时给我一份完整的 Windows 持久化排查清单，逐项检查 Run 键、服务、计划任务和 WMI 订阅"
+  - "用 Sysmon 12/13/14 和 4697/4698 构建检测规则，覆盖常见 Windows 持久化手法"
 ---
 
 # Hunting for Persistence Mechanisms in Windows

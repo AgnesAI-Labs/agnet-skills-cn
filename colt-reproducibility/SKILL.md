@@ -15,11 +15,10 @@ examples:
   - Use colt reproducibility for this task
   - Help me apply colt reproducibility to my current project
 name_zh: "COLT 可复现性"
-description_zh: >-
-  COLT 可复现性：面向COLT的学术投稿与评审技能，围绕COLT 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "强化 COLT 论文的可复现性：在该刊语境下复现意味着可重新推导，要求完整证明、显式假设、常数记账、正确引用外部结果、自足记号，以及为数值示意提供种子和脚本。"
 examples_zh:
-  - 使用COLT 可复现性处理此任务
-  - 帮我将COLT 可复现性应用到当前项目中
+  - "帮我审计 COLT 论文的证明附录是否自足可重新推导，假设和常数是否交代清楚"
+  - "帮我整理 COLT 论文的外部定理引用和记号表，确保每个引理都能独立核对"
 ---
 
 # COLT Reproducibility

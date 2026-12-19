@@ -15,11 +15,10 @@ examples:
   - Use jebo rebuttal for this task
   - Help me apply jebo rebuttal to my current project
 name_zh: "JEBO 审稿回复"
-description_zh: >-
-  JEBO 审稿回复：面向Journal of Economic Behavior and Organization的学术投稿与评审技能，围绕JEBO 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "收到 Journal of Economic Behavior & Organization 决定信后规划返修与回复：分诊返修意见，排序哪些让步、哪些据理力争，并在需要时重跑实验；只负责策略与回复信，不代跑新分析。"
 examples_zh:
-  - 使用JEBO 审稿回复处理此任务
-  - 帮我将JEBO 审稿回复应用到当前项目中
+  - "JEBO 的返修意见回来了，两位审稿人分歧很大，帮我把让步和反驳的顺序排出来"
+  - "审稿人要我补一组被试，帮我按 Journal of Economic Behavior & Organization 的返修要求规划回复信"
 ---
 
 # Rebuttal & Revision (jebo-rebuttal)

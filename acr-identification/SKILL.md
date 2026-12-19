@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acr identification for this task
   - Help me apply acr identification to my current project
-name_zh: "ACR 识别"
-description_zh: >-
-  ACR 识别：面向Accounting Research的学术投稿与评审技能，围绕ACR 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究因果识别策略"
+description_zh: "当实证识别成为《会计研究》稿件的瓶颈时检验研究设计：优先使用会计准则或监管变更的事件研究与 DID，比较断点回归、PSM、Heckman 与工具变量的适用性，并提醒平行趋势、安慰剂和异质性处理偏误。"
 examples_zh:
-  - 使用ACR 识别处理此任务
-  - 帮我将ACR 识别应用到当前项目中
+  - "我的会计准则变更 DID 没画平行趋势图，该怎么补？"
+  - "当前只有 OLS 加控制变量，帮我设计一套能过《会计研究》审稿的内生性处理"
 ---
 
 # 因果识别策略（acr-identification）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ssc abstract keywords for this task
   - Help me apply ssc abstract keywords to my current project
-name_zh: "SSC 摘要 Keywords"
-description_zh: >-
-  SSC 摘要 Keywords：面向Social Sciences in China的学术投稿与评审技能，围绕SSC 摘要 Keywords提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国社会科学摘要与关键词"
+description_zh: "针对《中国社会科学》投稿的摘要与关键词环节，写出 300 字以内、先亮出原创命题与贡献（而非背景铺垫）的中文摘要和 3–5 个关键词，并配一份与中文对齐的高质量英文摘要；适合在打磨定稿阶段使用。"
 examples_zh:
-  - 使用SSC 摘要 Keywords处理此任务
-  - 帮我将SSC 摘要 Keywords应用到当前项目中
+  - "帮我把这篇稿子的摘要改成《中国社会科学》要求的 300 字以内，先讲原创命题"
+  - "给我这篇投《中国社会科学》的论文拟 3–5 个关键词，并写一份对应的英文摘要"
 ---
 
 # 摘要与关键词（ssc-abstract-keywords）

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use socs problematic for this task
   - Help me apply socs problematic to my current project
-name_zh: "SOCS Problematic 技能"
-description_zh: >-
-  SOCS Problematic 技能：面向Sociological Studies的学术投稿与评审技能，围绕SOCS Problematic 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究问题意识"
+description_zh: "建立《社会学研究》稿件的社会学问题意识：把变量关系和一堆田野材料抬升为关于社会机制、结构或过程如何运作的问题，按“从结果到机制、从个体到结构、从特例到理论关切”三步写清为什么重要。"
 examples_zh:
-  - 使用SOCS Problematic 技能处理此任务
-  - 帮我将SOCS Problematic 技能应用到当前项目中
+  - "我的论文写成 X 影响 Y，帮我提炼一个社会学问题意识"
+  - "帮我按《社会学研究》的要求把这篇发现抬升成有社会学关切的问题"
 ---
 
 # 社会学问题意识（socs-problematic）

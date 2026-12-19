@@ -15,11 +15,10 @@ examples:
   - Use pnas abstract for this task
   - Help me apply pnas abstract to my current project
 name_zh: "PNAS 摘要"
-description_zh: >-
-  PNAS 摘要：面向PNAS的学术投稿与评审技能，围绕PNAS 摘要提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "撰写 PNAS 摘要：约 250 词、单段落、自包含且量化，能让广泛科学读者读懂，并明确区分于为公众写的 Significance Statement，属于后期定稿环节。"
 examples_zh:
-  - 使用PNAS 摘要处理此任务
-  - 帮我将PNAS 摘要应用到当前项目中
+  - "帮我写一篇符合 PNAS 要求的 250 词单段摘要"
+  - "我的 PNAS 摘要读起来像方法复述，帮我把结果和意义写出来并控制字数"
 ---
 
 # Abstract (pnas-abstract)

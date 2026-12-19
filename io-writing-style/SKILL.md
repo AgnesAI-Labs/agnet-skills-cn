@@ -14,12 +14,11 @@ tags:
 examples:
   - Use io writing style for this task
   - Help me apply io writing style to my current project
-name_zh: "IO 写作风格"
-description_zh: >-
-  IO 写作风格：面向International Organization的学术投稿与评审技能，围绕IO 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际组织写作风格"
+description_zh: "按《国际组织》（International Organization）的写作与格式规范润色稿件：让持不同理论传统的国际关系学者都能读懂，遵守 Research Article 14000 词、Research Note 8000 词、Essay 10000 词的篇幅上限（含图表注释、不含参考文献），并处理双盲自引、短作者-年份脚注、单独提交摘要等要求。"
 examples_zh:
-  - 使用IO 写作风格处理此任务
-  - 帮我将IO 写作风格应用到当前项目中
+  - "帮我把这篇 IO 稿件的引言改到不同流派的国际关系学者都能读懂"
+  - "论文超了 IO 的 14000 词上限，帮我在不丢论证的情况下删减并检查格式"
 ---
 
 # Writing Style (io-writing-style)

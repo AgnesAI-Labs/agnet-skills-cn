@@ -14,12 +14,11 @@ tags:
 examples:
   - Use percom workflow for this task
   - Help me apply percom workflow to my current project
-name_zh: "Percom 工作流程"
-description_zh: >-
-  Percom 工作流程：面向PerCom的学术投稿与评审技能，围绕Percom 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IEEE PerCom 项目流程"
+description_zh: "规划 IEEE PerCom 投稿项目的时间线：从选题定位、论文注册、9 月截稿、早期拒稿关、限定审稿回复、IEEE Xplore 最终版到现场报告，为人类被试传感研究倒排工期并应对一年一次的截稿周期。"
 examples_zh:
-  - 使用Percom 工作流程处理此任务
-  - 帮我将Percom 工作流程应用到当前项目中
+  - "帮我倒排一个 PerCom 投稿时间表，把注册、截稿和 rebuttal 都排进去"
+  - "我的 PerCom 传感实验还没做完，帮我判断能否赶上今年的截稿并安排计划"
 ---
 
 # PerCom Workflow

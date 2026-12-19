@@ -15,12 +15,11 @@ tags:
 examples:
   - Use cell star methods for this task
   - Help me apply cell star methods to my current project
-name_zh: "细胞 STAR 方法"
-description_zh: >-
-  细胞 STAR 方法：面向CELL的学术投稿与评审技能，围绕细胞 STAR 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《细胞》 STAR Methods 写作"
+description_zh: "构建 Cell 强制要求的 STAR Methods 方法部分：按精确顺序写 Key Resources Table、三项 Resource Availability 子节、实验模型与对象详情、方法细节以及定量与统计分析，避免写成自由文本 Methods。"
 examples_zh:
-  - 使用细胞 STAR 方法处理此任务
-  - 帮我将细胞 STAR 方法应用到当前项目中
+  - "帮我把 Cell 稿件的 Methods 改写成规范的 STAR Methods 顺序"
+  - "Key Resources Table 里的抗体和试剂信息该怎么填 RRID 和货号？"
 ---
 
 # STAR Methods (cell-star-methods)

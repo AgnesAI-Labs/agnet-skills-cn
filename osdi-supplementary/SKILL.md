@@ -15,11 +15,10 @@ examples:
   - Use osdi supplementary for this task
   - Help me apply osdi supplementary to my current project
 name_zh: "OSDI 补充材料"
-description_zh: >-
-  OSDI 补充材料：面向OSDI的学术投稿与评审技能，围绕OSDI 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在 OSDI 禁止正文附录的规则下安排材料归属：把内容在三页正文之外的补充文件、12 页评审正文、14 页最终版和公开产物之间分流，明确评审只看正文这一前提。"
 examples_zh:
-  - 使用OSDI 补充材料处理此任务
-  - 帮我将OSDI 补充材料应用到当前项目中
+  - "OSDI 不让在 PDF 里放附录，帮我决定证明和额外数据放正文还是补充文件"
+  - "帮我把 OSDI 论文的材料分配到评审正文和补充文件，避免决定证据流出正文"
 ---
 
 # OSDI Supplementary Material

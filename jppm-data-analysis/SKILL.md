@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jppm data analysis for this task
   - Help me apply jppm data analysis to my current project
-name_zh: "JPPM 数据分析"
-description_zh: >-
-  JPPM 数据分析：面向Journal of Public Policy and Marketing的学术投稿与评审技能，围绕JPPM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共政策与营销杂志数据分析"
+description_zh: "为 JPP&M 稿件执行和检验实证分析：实验处理效应、围绕政策推行的 DiD、RDD、合成控制评估，以及弱势群体的亚组分析，要求结果能按监管者可直接使用的单位来解读。负责跑分析，不负责选设计。"
 examples_zh:
-  - 使用JPPM 数据分析处理此任务
-  - 帮我将JPPM 数据分析应用到当前项目中
+  - "我的 JPP&M 政策评估用了交错 DiD，帮我换成现代估计量并做预趋势检验"
+  - "实验效应显著了，帮我换算成监管者能直接理解的市场规模和影响人群"
 ---
 
 # Data Analysis (jppm-data-analysis)

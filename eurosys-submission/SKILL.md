@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eurosys submission for this task
   - Help me apply eurosys submission to my current project
-name_zh: "Eurosys 投稿"
-description_zh: >-
-  Eurosys 投稿：面向EuroSys的学术投稿与评审技能，围绕Eurosys 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EuroSys 投稿检查"
+description_zh: "在 HotCRP 上传 EuroSys 投稿前的审核：摘要注册与全文两个节点、12 页技术内容加免费参考文献、acmart sigplan 匿名模板、每轮每作者三篇上限、双盲细节、arXiv 标题与系统命名规则以及 ACM 要求的 AI 使用披露。"
 examples_zh:
-  - 使用Eurosys 投稿处理此任务
-  - 帮我将Eurosys 投稿应用到当前项目中
+  - "明天 EuroSys 截稿，帮我检查匿名化和 12 页限制"
+  - "EuroSys 要求摘要注册和全文分开，有什么要注意的？"
 ---
 
 # EuroSys Submission

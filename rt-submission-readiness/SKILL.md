@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rt submission readiness for this task
   - Help me apply rt submission readiness to my current project
-name_zh: "RT 投稿 Readiness"
-description_zh: >-
-  RT 投稿 Readiness：面向Research Toolkit的学术投稿与评审技能，围绕RT 投稿 Readiness提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "投稿准备度检查"
+description_zh: "距离投稿只差一轮修改时，对真实稿件文件做完整提交前打磨：按目标期刊已核实规则做确定性预检、九维准备度评分卡、期刊校准的审稿面板、主张与证据打磨，并生成所需投稿信和声明。"
 examples_zh:
-  - 使用RT 投稿 Readiness处理此任务
-  - 帮我将RT 投稿 Readiness应用到当前项目中
+  - "下周就要投了，帮我在这份稿子上跑一遍投稿准备度检查"
+  - "帮我按目标会议规则预检稿件，并生成需要的投稿信和声明"
 ---
 
 # Submission Readiness — the pre-submission pipeline (rt-submission-readiness)

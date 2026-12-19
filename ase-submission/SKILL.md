@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ase submission for this task
   - Help me apply ase submission to my current project
-name_zh: "ASE 投稿"
-description_zh: >-
-  ASE 投稿：面向ASE的学术投稿与评审技能，围绕ASE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASE 投稿检查"
+description_zh: "在把 ASE 研究轨道稿件上传到 HotCRP 前逐项核对：IEEEtran 会议模板、10+2 页预算、双匿名、数据可用性章节、审稿回复前的早期拒稿阶段，以及截止前的桌面拒稿分诊。"
 examples_zh:
-  - 使用ASE 投稿处理此任务
-  - 帮我将ASE 投稿应用到当前项目中
+  - "帮我按 ASE 2027 的要求核对 10+2 页预算、IEEEtran 模板和双匿名设置"
+  - "ASE 投稿前有哪些常见的桌面拒稿原因需要先排查？"
 ---
 
 # ASE Submission

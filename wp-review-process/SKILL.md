@@ -15,12 +15,11 @@ tags:
 examples:
   - Use wp review process for this task
   - Help me apply wp review process to my current project
-name_zh: "WP 审稿流程"
-description_zh: >-
-  WP 审稿流程：面向World Politics的学术投稿与评审技能，围绕WP 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界政治审稿流程"
+description_zh: "解释《世界政治》的三盲评审如何运作：至少两位非普林斯顿审稿人加编辑、约四个月决定周期、范围初审和 APSA 人类受试者要求，帮助作者预期并规避常见失败点。"
 examples_zh:
-  - 使用WP 审稿流程处理此任务
-  - 帮我将WP 审稿流程应用到当前项目中
+  - "World Politics 的三盲评审是怎么运作的？投前帮我对照范围和方法标准自测"
+  - "帮我理解世界政治的决定信，并确认稿子是否需要 APSA 人类受试者声明"
 ---
 
 # Review Process (wp-review-process)

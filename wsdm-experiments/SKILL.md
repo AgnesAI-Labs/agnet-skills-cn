@@ -14,12 +14,11 @@ tags:
 examples:
   - Use wsdm experiments for this task
   - Help me apply wsdm experiments to my current project
-name_zh: "WSDM 实验"
-description_zh: >-
-  WSDM 实验：面向WSDM的学术投稿与评审技能，围绕WSDM 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "WSDM 会议实验设计"
+description_zh: "设计或审查 WSDM 论文的评估：带偏差控制的离线排序与推荐指标、交互日志的时序划分协议、从近期 WSDM/SIGIR/KDD 挑选基线、隔离机制的消融、效率报告与线上证据的组织方式。"
 examples_zh:
-  - 使用WSDM 实验处理此任务
-  - 帮我将WSDM 实验应用到当前项目中
+  - "帮我审查 WSDM 论文的推荐实验，看有没有时序泄漏和基线过旧的问题"
+  - "WSDM 审稿人一定先质疑点击偏差，帮我补偏差控制和消融实验"
 ---
 
 # WSDM Experiments

@@ -16,11 +16,10 @@ examples:
   - Use dac review process for this task
   - Help me apply dac review process to my current project
 name_zh: "DAC 审稿流程"
-description_zh: >-
-  DAC 审稿流程：面向DAC的学术投稿与评审技能，围绕DAC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 DAC Research Manuscript 的评审机制：双盲 TPC 评审、以新颖性加可测设计质量影响为决定标准、程序委员会讨论、只有录用/拒稿而无大修轮次、约 20–25% 的选择率，以及这种面向工业、一次定生死的流程与体系结构会议加审稿回复和修订轮的区别。"
 examples_zh:
-  - 使用DAC 审稿流程处理此任务
-  - 帮我将DAC 审稿流程应用到当前项目中
+  - "DAC 评审没有大修轮次，被拒后还能通过什么渠道修改再投？"
+  - "帮我理解 DAC 的双盲 TPC 审稿流程和录用标准"
 ---
 
 # DAC Review Process

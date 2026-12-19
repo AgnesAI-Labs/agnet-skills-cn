@@ -16,11 +16,10 @@ examples:
   - Use smr topic selection for this task
   - Help me apply smr topic selection to my current project
 name_zh: "SMR 选题定位"
-description_zh: >-
-  SMR 选题定位：面向Sociological Methods and Research的学术投稿与评审技能，围绕SMR 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "筛查项目能否达到 SMR 门槛：必须是真正的方法论贡献（开发、评估或批判性检视某种方法），而非披着方法外衣的应用研究；先筛查范围契合度，不涉及性质推导或模拟设计。"
 examples_zh:
-  - 使用SMR 选题定位处理此任务
-  - 帮我将SMR 选题定位应用到当前项目中
+  - "我这篇更像方法应用，帮我判断能不能过 SMR 的选题门槛"
+  - "帮我按 SMR 的三种贡献模式评估这个方法的选题是否成立"
 ---
 
 # SMR Topic Selection

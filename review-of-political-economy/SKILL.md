@@ -15,12 +15,11 @@ tags:
 examples:
   - Use review of political economy for this task
   - Help me apply review of political economy to my current project
-name_zh: "评审政治经济"
-description_zh: >-
-  评审政治经济：面向中文社会科学期刊的学术投稿与评审技能，围绕评审政治经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治经济学评论期刊定位"
+description_zh: "判断中文社会科学、经济与管理稿件是否适合《政治经济学评论》（CSSCI 季刊，中国人民大学书报资料中心主办）：侧重理论建构与制度分析，对纯经验政策评估包容度低。"
 examples_zh:
-  - 使用评审政治经济处理此任务
-  - 帮我将评审政治经济应用到当前项目中
+  - "这篇马克思主义政治经济学论文适不适合投《政治经济学评论》？"
+  - "帮我按《政治经济学评论》的理论建构要求改写这篇中文经管稿"
 ---
 
 # 《政治经济学评论》投稿（review-of-political-economy）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use configuring certificate authority with openssl for this task
   - Help me apply configuring certificate authority with openssl to my current project
-name_zh: "配置证书 Authority Openssl"
-description_zh: >-
-  配置证书 Authority Openssl：密码学领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OpenSSL 证书颁发机构配置"
+description_zh: "用 OpenSSL 和 Python cryptography 库搭建离线根 CA 加中间 CA 的两级 PKI 体系，涵盖证书扩展、CRL 分发点、OCSP 响应器配置和证书策略管理，适用于 TLS、代码签名或客户端认证。"
 examples_zh:
-  - 使用配置证书 Authority Openssl处理此任务
-  - 帮我将配置证书 Authority Openssl应用到当前项目中
+  - "帮我用 OpenSSL 搭一套离线 Root CA 加中间 CA 的两级证书体系并配置 CRL"
+  - "给内部服务签发和吊销 X.509 证书，同时配好 OCSP 响应器和证书策略"
 ---
 # Configuring Certificate Authority with OpenSSL
 

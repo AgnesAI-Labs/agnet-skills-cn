@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acr fit positioning for this task
   - Help me apply acr fit positioning to my current project
-name_zh: "ACR 契合度定位"
-description_zh: >-
-  ACR 契合度定位：面向Accounting Research的学术投稿与评审技能，围绕ACR 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计研究会计与金融定位"
+description_zh: "在动笔写《会计研究》稿前判断稿件的落点究竟是会计议题（会计信息、披露、审计、准则）还是公司金融机制：因变量落在会计信息产出端才对口，纯定价或融资机制应改投金融类期刊。"
 examples_zh:
-  - 使用ACR 契合度定位处理此任务
-  - 帮我将ACR 契合度定位应用到当前项目中
+  - "我用上市公司数据跑了个回归，怎么判断它属于会计问题还是公司金融问题？"
+  - "这篇写数字化转型对融资约束影响的稿子能投《会计研究》吗？"
 ---
 
 # 会计 vs 金融定位判断（acr-fit-positioning）

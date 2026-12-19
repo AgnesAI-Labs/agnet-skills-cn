@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acm sigcomm for this task
   - Help me apply acm sigcomm to my current project
-name_zh: "ACM Sigcomm 技能"
-description_zh: >-
-  ACM Sigcomm 技能：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigcomm 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGCOMM 计算机网络会议匹配"
+description_zh: "计算机网络、互联网测量、协议、数据中心、拥塞控制与网络系统论文投 ACM SIGCOMM 的匹配评估：要求清晰的问题定义与可信规模下的测量或实现证据，并提供定位框架、证据标准、投稿周期核查、审稿回复策略与桌拒风险。"
 examples_zh:
-  - 使用ACM Sigcomm 技能处理此任务
-  - 帮我将ACM Sigcomm 技能应用到当前项目中
+  - "我这篇数据中心拥塞控制论文投 SIGCOMM 合适吗？"
+  - "帮我按 SIGCOMM 的标准重构这篇网络系统论文的问题陈述和规模评估"
 ---
 
 # ACM SIGCOMM (SIGCOMM)

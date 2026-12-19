@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ngeo figures for this task
   - Help me apply ngeo figures to my current project
-name_zh: "NGEO 图表"
-description_zh: >-
-  NGEO 图表：面向Nature Geoscience的学术投稿与评审技能，围绕NGEO 图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·地球科学》图表制作"
+description_zh: "设计或审查 Nature Geoscience 稿件的展示项：Article 通常限 4–6 个图表，主图要一眼传达地球系统推进与不确定性，其余每张只讲一个补充论点。技能帮助筛选地图、剖面与时间序列，控制面板密度与图注长度，并在超过上限时合并展示项或移入补充材料。"
 examples_zh:
-  - 使用NGEO 图表处理此任务
-  - 帮我将NGEO 图表应用到当前项目中
+  - "我手上有十几张图和剖面，Nature Geoscience 只能放 4–6 个，帮我挑主图"
+  - "审稿人说我的图在单栏宽度下看不清，按 Nature Geoscience 标准怎么改？"
 ---
 
 # Nature Geoscience Figures (ngeo-figures)

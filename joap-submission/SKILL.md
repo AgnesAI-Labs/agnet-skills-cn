@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joap submission for this task
   - Help me apply joap submission to my current project
-name_zh: "JOAP 投稿"
-description_zh: >-
-  JOAP 投稿：面向Journal of Applied Psychology的学术投稿与评审技能，围绕JOAP 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "应用心理学杂志投稿检查"
+description_zh: "在通过 Editorial Manager 投出《应用心理学杂志》（JAP）稿件前做最终检查：APA 第 7 版格式、APA 投稿与匿名清单、盲审匿名化、结构化摘要、数据可用性与 TOP 声明，以及数据、材料和代码的持久标识符。"
 examples_zh:
-  - 使用JOAP 投稿处理此任务
-  - 帮我将JOAP 投稿应用到当前项目中
+  - "明天投 JAP，帮我按 APA 第 7 版和匿名清单检查稿件"
+  - "JAP 要求数据可用性声明和持久标识符，帮我检查这些材料是否齐全"
 ---
 
 # Submission Preflight (joap-submission)

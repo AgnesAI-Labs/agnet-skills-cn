@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acmmm workflow for this task
   - Help me apply acmmm workflow to my current project
-name_zh: "ACMMM 工作流程"
-description_zh: >-
-  ACMMM 工作流程：面向ACM MM的学术投稿与评审技能，围绕ACMMM 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 投稿流程"
+description_zh: "把 ACM MM 投稿当作日程项目来排期：从主题领域界定与赛道选择，经过四月 OpenReview 摘要/论文/补充材料链、六月匿名反驳、七月决定、八月最终版到十一月里约报告，提示每个阶段该调用哪个子技能。"
 examples_zh:
-  - 使用ACMMM 工作流程处理此任务
-  - 帮我将ACMMM 工作流程应用到当前项目中
+  - "帮我排一份 ACM MM 从选题到最终版申报的完整时间表"
+  - "现在四月刚过摘要截止，下一步该做什么，用哪个技能？"
 ---
 
 # ACM MM Workflow

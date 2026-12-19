@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx account ruby for this task
   - Help me apply telnyx account ruby to my current project
-name_zh: "Telnyx 账户 Ruby"
-description_zh: >-
-  Telnyx 账户 Ruby：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户账单与审计（Ruby）"
+description_zh: "通过 Telnyx Ruby SDK 管理账户余额、付款、发票和 webhook，并拉取审计日志及明细记录。"
 examples_zh:
-  - 使用Telnyx 账户 Ruby处理此任务
-  - 帮我将Telnyx 账户 Ruby应用到当前项目中
+  - "用 Ruby SDK 查账户余额和最近的审计日志"
+  - "用 Ruby 管理 Telnyx 的 webhook 订阅"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

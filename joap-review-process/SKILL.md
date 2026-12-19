@@ -15,12 +15,11 @@ tags:
 examples:
   - Use joap review process for this task
   - Help me apply joap review process to my current project
-name_zh: "JOAP 审稿流程"
-description_zh: >-
-  JOAP 审稿流程：面向Journal of Applied Psychology的学术投稿与评审技能，围绕JOAP 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "应用心理学杂志审稿流程"
+description_zh: "弄清《应用心理学杂志》（JAP）如何评审稿件：匿名同行评审、行动编辑模式、理论贡献与测量/设计严谨性双重关卡，以及常见的直接拒稿模式，适合投稿前压力测试或解读决定信。"
 examples_zh:
-  - 使用JOAP 审稿流程处理此任务
-  - 帮我将JOAP 审稿流程应用到当前项目中
+  - "投稿前想了解 JAP 常见的直接拒稿原因有哪些，帮我对照自查"
+  - "JAP 的行动编辑和匿名审稿人各扮演什么角色，决定信该怎么读？"
 ---
 
 # Review Process (joap-review-process)

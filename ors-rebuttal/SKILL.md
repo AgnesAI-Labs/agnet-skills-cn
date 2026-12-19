@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ors rebuttal for this task
   - Help me apply ors rebuttal to my current project
-name_zh: "ORS 审稿回复"
-description_zh: >-
-  ORS 审稿回复：面向Operations Research的学术投稿与评审技能，围绕ORS 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运筹学审稿回复"
+description_zh: "回应《运筹学》（Operations Research）处理领域编辑的决定信：撰写逐条回复，补上证明缺口、新增基线或实例，并完成 ORJournal 代码数据可复现审核的修订周期。"
 examples_zh:
-  - 使用ORS 审稿回复处理此任务
-  - 帮我将ORS 审稿回复应用到当前项目中
+  - "收到 Operations Research 的大修决定，审稿人指出证明有缺口，帮我起草逐条回复并规划补充实验"
+  - "帮我写 OR 的审稿回复信，标清楚每条修改在正文、定理和附录里的位置"
 ---
 
 # Revision & Response (ors-rebuttal)

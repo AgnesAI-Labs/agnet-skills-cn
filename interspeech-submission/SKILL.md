@@ -14,12 +14,11 @@ tags:
 examples:
   - Use interspeech submission for this task
   - Help me apply interspeech submission to my current project
-name_zh: "Interspeech 投稿"
-description_zh: >-
-  Interspeech 投稿：面向INTERSPEECH的学术投稿与评审技能，围绕Interspeech 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "INTERSPEECH 投稿检查"
+description_zh: "在截稿前审计 INTERSPEECH 投稿：严格的 4 页正文加 2 页格式（Long Paper 为 8+2）、双盲匿名和当届预印本政策、前两位作者篇数限制、科学领域与元数据选择、截稿后更新窗口、双投规则以及格式、AI 代写和虚构引用等桌拒触发条件。"
 examples_zh:
-  - 使用Interspeech 投稿处理此任务
-  - 帮我将Interspeech 投稿应用到当前项目中
+  - "帮我检查 INTERSPEECH 投稿的 4+2 页格式、双盲匿名和作者篇数限制"
+  - "INTERSPEECH 截稿后还有更新窗口吗，常见桌拒触发点有哪些？"
 ---
 
 # INTERSPEECH Submission

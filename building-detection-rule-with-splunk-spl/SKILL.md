@@ -16,12 +16,11 @@ tags:
 examples:
   - Use building detection rule with splunk spl for this task
   - Help me apply building detection rule with splunk spl to my current project
-name_zh: "构建检测规则 Splunk SPL"
-description_zh: >-
-  构建检测规则 Splunk SPL：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Splunk SPL 检测规则编写"
+description_zh: "编写有效的 Splunk SPL 关联搜索检测规则，聚合、关联并富化安全事件，为 SOC 分析师生成可行动的 notable event，并基于 MITRE ATT&CK 技术覆盖缺口设计检测逻辑。"
 examples_zh:
-  - 使用构建检测规则 Splunk SPL处理此任务
-  - 帮我将构建检测规则 Splunk SPL应用到当前项目中
+  - "帮我写一条 Splunk SPL 关联搜索，检测同一账号短时间内异地登录后权限变更"
+  - "用 SPL 把这个可疑进程链写成 ES 的 notable event 检测规则"
 ---
 
 # Building Detection Rules with Splunk SPL

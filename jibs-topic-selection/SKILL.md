@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jibs topic selection for this task
   - Help me apply jibs topic selection to my current project
-name_zh: "JIBS 选题定位"
-description_zh: >-
-  JIBS 选题定位：面向Journal of International Business Studies的学术投稿与评审技能，围绕JIBS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际商务研究杂志选题定位"
+description_zh: "判断一个研究问题是否构成真正的国际商务现象、是否把国家或文化作为分析层次，并比较 JIBS 与 AMJ、SMJ、JWB 等相邻期刊的契合度，从而锁定选题。"
 examples_zh:
-  - 使用JIBS 选题定位处理此任务
-  - 帮我将JIBS 选题定位应用到当前项目中
+  - "帮我判断这个跨国公司子公司选题够不够投 JIBS，还是 JWB 更合适"
+  - "我只做了一个国家的样本，这样算不算国际商务研究，该怎么改成 JIBS 选题"
 ---
 
 # Phenomenon-Driven Topic Selection (jibs-topic-selection)

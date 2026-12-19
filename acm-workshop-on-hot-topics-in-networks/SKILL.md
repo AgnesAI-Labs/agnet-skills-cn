@@ -17,12 +17,11 @@ tags:
 examples:
   - Use acm workshop on hot topics in networks for this task
   - Help me apply acm workshop on hot topics in networks to my current project
-name_zh: "ACM Workshop HOT Topics 网络"
-description_zh: >-
-  ACM Workshop HOT Topics 网络：面向计算机科学会议的学术投稿与评审技能，围绕ACM Workshop HOT Topics 网络提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM HotNets 会议匹配"
+description_zh: "判断早期网络新想法、有争议性的系统方向与简短立场论文是否适合投网络热点研讨会 ACM HotNets，看重鲜明论点与可信的早期证据而非系统成熟度，并提供投稿周期核查与桌拒风险判断。"
 examples_zh:
-  - 使用ACM Workshop HOT Topics 网络处理此任务
-  - 帮我将ACM Workshop HOT Topics 网络应用到当前项目中
+  - "我有个网络架构新想法，够不够投 HotNets？"
+  - "HotNets 的立场论文该怎么组织论点和早期证据？"
 ---
 
 # ACM Workshop on Hot Topics in Networks (HotNets)

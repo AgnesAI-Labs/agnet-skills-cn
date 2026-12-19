@@ -15,11 +15,10 @@ examples:
   - Use iros reproducibility for this task
   - Help me apply iros reproducibility to my current project
 name_zh: "IROS 可复现性"
-description_zh: >-
-  IROS 可复现性：面向IROS的学术投稿与评审技能，围绕IROS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "提升 IROS 可复现性证据：把主张拆成可重跑（代码或仿真）与只能核查（日志和硬件规格）两类，整理硬件规格清单、标定与参数披露、日志记录规范、诚实的代码数据可用性声明以及仿真与真机差异核算，并适应无补充 PDF 的页数限制。"
 examples_zh:
-  - 使用IROS 可复现性处理此任务
-  - 帮我将IROS 可复现性应用到当前项目中
+  - "帮我给 IROS 论文的每条结论标注是可重跑还是只能靠日志核查"
+  - "论文没有补充材料，硬件参数和标定细节该怎么塞进正文？"
 ---
 
 # IROS Reproducibility

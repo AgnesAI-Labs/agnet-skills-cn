@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcp methods for this task
   - Help me apply jcp methods to my current project
-name_zh: "JCP 方法"
-description_zh: >-
-  JCP 方法：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志实验设计"
+description_zh: "设计或压力测试 Journal of Consumer Psychology 的实验：操纵、控制与混淆变量、操纵检验、统计功效、多研究链条和预注册，让研究能检验所提出的心理过程。"
 examples_zh:
-  - 使用JCP 方法处理此任务
-  - 帮我将JCP 方法应用到当前项目中
+  - "我这个 JCP 选题有机制假设了，帮我设计一条能排除替代解释的多研究实验链"
+  - "审稿人质疑我的操纵没有真正启动构念，按 Journal of Consumer Psychology 的要求该怎么补操纵检验和功效分析？"
 ---
 
 # Experimental Design & Methods (jcp-methods)

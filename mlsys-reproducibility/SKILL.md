@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mlsys reproducibility for this task
   - Help me apply mlsys reproducibility to my current project
-name_zh: "MLSYS 可复现性"
-description_zh: >-
-  MLSYS 可复现性：面向MLSys的学术投稿与评审技能，围绕MLSYS 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MLSys 可复现性"
+description_zh: "加固 MLSys 性能结论的可复现性：从驱动到互联固定完整系统栈，区分机器学习随机性与系统噪声，为吞吐和延迟数字选择重复次数与方差报告方式，并披露硬件、工作负载和成本，让别人能重新测量。"
 examples_zh:
-  - 使用MLSYS 可复现性处理此任务
-  - 帮我将MLSYS 可复现性应用到当前项目中
+  - "帮我按 MLSys 的要求整理实验的可复现性报告，把驱动版本、种子和方差都写清楚"
+  - "如何区分我们的性能波动是模型随机性还是机器噪声？给个 MLSys 评审认可的重复测量方案"
 ---
 
 # MLSys Reproducibility

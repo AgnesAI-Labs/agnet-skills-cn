@@ -14,12 +14,11 @@ tags:
 examples:
   - Use asplos supplementary for this task
   - Help me apply asplos supplementary to my current project
-name_zh: "Asplos 补充材料"
-description_zh: >-
-  Asplos 补充材料：面向ASPLOS的学术投稿与评审技能，围绕Asplos 补充材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ASPLOS 补充材料"
+description_zh: "决定 ASPLOS 投稿中哪些内容留在必须自洽的 11 页正文、哪些放进无页数限制的附录和补充材料：审稿人不被要求也不被鼓励阅读正文之外的内容，并可用匿名补充材料处理不可引用的自己工作，为修订和产物阶段铺路。"
 examples_zh:
-  - 使用Asplos 补充材料处理此任务
-  - 帮我将Asplos 补充材料应用到当前项目中
+  - "ASPLOS 正文 11 页放不下，帮我判断哪些内容能移到附录而不影响录用"
+  - "我的 ASPLOS 附录里引用了匿名化的自己工作，这样处理可以吗？"
 ---
 
 # ASPLOS Supplementary Material

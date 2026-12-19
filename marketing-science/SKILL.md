@@ -14,12 +14,11 @@ tags:
 examples:
   - Use marketing science for this task
   - Help me apply marketing science to my current project
-name_zh: "营销科学"
-description_zh: >-
-  营销科学：面向英文社会科学期刊的学术投稿与评审技能，围绕营销科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销科学营销科学选刊定位"
+description_zh: "评估定量营销稿件是否适合 INFORMS 的 Marketing Science，关注解析模型或结构与实证产业组织研究、需求与供给识别以及有管理含义的形式化贡献，并核对体例与桌拒情形。"
 examples_zh:
-  - 使用营销科学处理此任务
-  - 帮我将营销科学应用到当前项目中
+  - "我这个消费者需求结构模型适合投 Marketing Science 吗"
+  - "帮我检查这篇定价实证的识别策略够不够 Marketing Science 的门槛"
 ---
 
 # Marketing Science (marketing-science)

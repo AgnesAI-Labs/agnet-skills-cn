@@ -14,12 +14,11 @@ tags:
 examples:
   - Use molcell highlights for this task
   - Help me apply molcell highlights to my current project
-name_zh: "Molcell Highlights 技能"
-description_zh: >-
-  Molcell Highlights 技能：面向Molecular CELL的学术投稿与评审技能，围绕Molcell Highlights 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《分子细胞》亮点与摘要图"
+description_zh: "制作 Molecular Cell 必备的三件 Cell Press 前置材料：3–4 条每条不超过 85 字符的 Highlights 短句、约 50 词第三人称的 eTOC/In Brief 简介，以及用单幅图概括机制路线的 Graphical Abstract。"
 examples_zh:
-  - 使用Molcell Highlights 技能处理此任务
-  - 帮我将Molcell Highlights 技能应用到当前项目中
+  - "帮我写 Molecular Cell 的 Highlights（每条不超 85 字符）和 50 词的 eTOC 简介"
+  - "帮我把这个机制画成一张单画面的 Graphical Abstract，别做成多面板拼图"
 ---
 
 # Highlights, eTOC Blurb & Graphical Abstract (molcell-highlights)

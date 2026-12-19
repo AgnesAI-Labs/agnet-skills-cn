@@ -16,12 +16,11 @@ tags:
 examples:
   - Use psychbull literature search strategy for this task
   - Help me apply psychbull literature search strategy to my current project
-name_zh: "Psychbull 文献 Search 策略"
-description_zh: >-
-  Psychbull 文献 Search 策略：面向Psychological Bulletin的学术投稿与评审技能，围绕Psychbull 文献 Search 策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "心理学公报文献检索策略"
+description_zh: "为《心理学公报》（Psychological Bulletin）的综述或元分析设计和记录系统文献检索：确定数据库、检索式、灰色文献、去重流程，并按 PRISMA 2020（或 JARS/MARS）报告记录流转，使独立团队能重跑检索得到同一文献池。它不负责筛选与编码研究。"
 examples_zh:
-  - 使用Psychbull 文献 Search 策略处理此任务
-  - 帮我将Psychbull 文献 Search 策略应用到当前项目中
+  - "帮我为这篇 Psychological Bulletin 元分析设计跨数据库检索式并画 PRISMA 记录流转"
+  - "审稿人质疑我的检索不系统，帮我补全灰色文献检索和去重记录"
 ---
 
 # Systematic Search Strategy (psychbull-literature-search-strategy)

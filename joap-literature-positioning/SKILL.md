@@ -15,12 +15,11 @@ tags:
 examples:
   - Use joap literature positioning for this task
   - Help me apply joap literature positioning to my current project
-name_zh: "JOAP 文献定位"
-description_zh: >-
-  JOAP 文献定位：面向Journal of Applied Psychology的学术投稿与评审技能，围绕JOAP 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "应用心理学杂志文献定位"
+description_zh: "把《应用心理学杂志》（JAP）稿件放在工业与组织心理学（I-O）文献中定位，说明研究缺口、最近的已有工作以及本文对 I-O 理论的推进，并与 Personnel Psychology、AMJ、OBHDP、JOB 等姊妹刊区分开。"
 examples_zh:
-  - 使用JOAP 文献定位处理此任务
-  - 帮我将JOAP 文献定位应用到当前项目中
+  - "帮我改写 JAP 引言，明确说出缺口、最接近的已有研究和对 I-O 理论的贡献"
+  - "审稿人问为什么投 JAP 而不是 Personnel Psychology，帮我在定位里说明差别"
 ---
 
 # Literature Positioning (joap-literature-positioning)

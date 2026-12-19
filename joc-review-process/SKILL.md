@@ -15,12 +15,11 @@ tags:
 examples:
   - Use joc review process for this task
   - Help me apply joc review process to my current project
-name_zh: "JOC 审稿流程"
-description_zh: >-
-  JOC 审稿流程：面向Journal of Communication的学术投稿与评审技能，围绕JOC 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播学杂志审稿流程"
+description_zh: "了解《传播学杂志》（JoC）如何评估稿件：双匿名评审、编辑对契合度的初筛、两到三位外审专家评审、决定类型以及编辑的自由裁量空间。"
 examples_zh:
-  - 使用JOC 审稿流程处理此任务
-  - 帮我将JOC 审稿流程应用到当前项目中
+  - "JoC 投稿后会经过哪些环节，编辑初筛主要看什么？"
+  - "收到 JoC 决定信，帮我理解它的决定类型和编辑的裁量含义"
 ---
 
 # Review Process (joc-review-process)

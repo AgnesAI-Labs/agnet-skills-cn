@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rt ladder ev for this task
   - Help me apply rt ladder ev to my current project
-name_zh: "RT Ladder EV 技能"
-description_zh: >-
-  RT Ladder EV 技能：面向Research Toolkit的学术投稿与评审技能，围绕RT Ladder EV 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "投稿阶梯期望值测算"
+description_zh: "在多个投稿顺序之间做选择时，用各期刊自己的审稿周期和桌拒数据，把改投阶梯折算成月数和最终发表概率的成本，帮助判断是否值得先冲顶刊，尤其适合有考核或求职时间压力的情况。"
 examples_zh:
-  - 使用RT Ladder EV 技能处理此任务
-  - 帮我将RT Ladder EV 技能应用到当前项目中
+  - "是先冲顶刊还是直接投低一档，帮我算一下两种投稿顺序的期望值"
+  - "我明年要评职称，帮我按时间成本和发表概率比较这个投稿阶梯"
 ---
 
 # Ladder Expected Value (rt-ladder-ev)

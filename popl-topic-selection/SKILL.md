@@ -16,11 +16,10 @@ examples:
   - Use popl topic selection for this task
   - Help me apply popl topic selection to my current project
 name_zh: "POPL 选题定位"
-description_zh: >-
-  POPL 选题定位：面向POPL的学术投稿与评审技能，围绕POPL 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否属于 POPL 形态，即由定义和定理支撑的编程语言一般原理，还是更适合 PLDI 的实现门槛、OOPSLA 的广度、ICFP 的范式重心，或 LICS、CAV、CPP、ESOP 和期刊，按决定性证据来选会。"
 examples_zh:
-  - 使用POPL 选题定位处理此任务
-  - 帮我将POPL 选题定位应用到当前项目中
+  - "我这个类型系统论文适合投 POPL 还是 OOPSLA？"
+  - "我的项目偏编译器实现，帮我判断够不够 POPL 的原理型贡献"
 ---
 
 # POPL Topic Selection

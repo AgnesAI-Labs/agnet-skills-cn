@@ -16,12 +16,11 @@ tags:
 examples:
   - Use gec policy relevance and implications for this task
   - Help me apply gec policy relevance and implications to my current project
-name_zh: "GEC 政策相关性与启示"
-description_zh: >-
-  GEC 政策相关性与启示：面向Global Environmental Change的学术投稿与评审技能，围绕GEC 政策相关性与启示提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "全球环境变化政策含义"
+description_zh: "阐明 Global Environmental Change 稿件有证据支撑的政策、治理与实践含义，明确相关行动者、政策抓手和适用尺度，让影响推断扎根结果而不是结尾的空泛总结。"
 examples_zh:
-  - 使用GEC 政策相关性与启示处理此任务
-  - 帮我将GEC 政策相关性与启示应用到当前项目中
+  - "审稿人说 GEC 讨论部分政策含义太空泛，帮我根据结果重写"
+  - "帮我把这篇 Global Environmental Change 论文的实践含义落到具体行动者和尺度"
 ---
 
 # Policy Relevance & Implications (gec-policy-relevance-and-implications)

@@ -13,12 +13,11 @@ tags:
 examples:
   - Use pmla for this task
   - Help me apply pmla to my current project
-name_zh: "PMLA 技能"
-description_zh: >-
-  PMLA 技能：面向英文人文期刊的学术投稿与评审技能，围绕PMLA 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PMLA 期刊匹配"
+description_zh: "判断文学或语言研究稿件是否契合 PMLA：该刊是 MLA 的通识旗舰，要求文章能跨越本子领域与整个语言文学学界对话，以细读为根基，同时检查 MLA 格式、双盲规范与直接拒稿风险。"
 examples_zh:
-  - 使用PMLA 技能处理此任务
-  - 帮我将PMLA 技能应用到当前项目中
+  - "我的文学研究论文适不适合投 PMLA"
+  - "帮我按 PMLA 的标准评估这篇论文的广泛读者契合度和直接拒稿风险"
 ---
 
 # PMLA (Publications of the Modern Language Association) (pmla)

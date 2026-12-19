@@ -15,12 +15,11 @@ tags:
 examples:
   - Use er topic selection for this task
   - Help me apply er topic selection to my current project
-name_zh: "ER 选题定位"
-description_zh: >-
-  ER 选题定位：面向经济研究期刊的学术投稿与评审技能，围绕ER 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济研究选题定位"
+description_zh: "在选题阶段判断稿件能否冲《经济研究》：检验理论贡献挂靠、中国问题独特性和可枚举的 3–5 条边际贡献，生成贡献四句式，并比较该投《经济研究》、《管理世界》还是《经济学（季刊）》。"
 examples_zh:
-  - 使用ER 选题定位处理此任务
-  - 帮我将ER 选题定位应用到当前项目中
+  - "我想冲《经济研究》但不确定选题够不够格，帮我做一遍理论贡献自检"
+  - "这个选题只有现象、实证加政策，按《经济研究》的要求缺什么理论落点？"
 ---
 
 # 经济研究选题（er-topic-selection）

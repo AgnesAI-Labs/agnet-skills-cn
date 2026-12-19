@@ -18,12 +18,11 @@ tags:
 examples:
   - Use usenix symposium on operating systems design and implementation for this task
   - Help me apply usenix symposium on operating systems design and implementation to my current project
-name_zh: "Usenix 研讨会操作系统设计与实现"
-description_zh: >-
-  Usenix 研讨会操作系统设计与实现：面向计算机科学会议的学术投稿与评审技能，围绕Usenix 研讨会操作系统设计与实现提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX OSDI 操作系统会议匹配"
+description_zh: "判断操作系统与系统方向稿件是否适合投 USENIX OSDI：覆盖操作系统、分布式系统、存储、云基础设施与实用系统设计，要求设计被真正构建和测量并展示出性能或可靠性改变；技能会审查匹配度、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
-  - 使用Usenix 研讨会操作系统设计与实现处理此任务
-  - 帮我将Usenix 研讨会操作系统设计与实现应用到当前项目中
+  - "帮我判断这篇分布式文件系统论文够不够 OSDI 的门槛"
+  - "OSDI 投稿前该检查哪些格式、匿名和评估证据要求？"
 ---
 
 # USENIX Symposium on Operating Systems Design and Implementation (OSDI)

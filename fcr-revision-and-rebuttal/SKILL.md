@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fcr revision and rebuttal for this task
   - Help me apply fcr revision and rebuttal to my current project
-name_zh: "FCR 修订与回复"
-description_zh: >-
-  FCR 修订与回复：面向Field Crops Research的学术投稿与评审技能，围绕FCR 修订与回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究审稿回复"
+description_zh: "针对 Field Crops Research 的大修或小修决定，梳理逐点回复信的写法与修改策略，重点应对审稿人常问的范围与普适性、统计与 G×E、可复现细节及讨论深度问题，在回应每条意见的同时守住贡献。"
 examples_zh:
-  - 使用FCR 修订与回复处理此任务
-  - 帮我将FCR 修订与回复应用到当前项目中
+  - "FCR 给了大修，审稿人质疑我的结果只适用于单一环境，帮我写回复信框架"
+  - "帮我把 Field Crops Research 的审稿意见逐条整理成 rebuttal 并规划修改"
 ---
 
 # Revision & Rebuttal (fcr-revision-and-rebuttal)

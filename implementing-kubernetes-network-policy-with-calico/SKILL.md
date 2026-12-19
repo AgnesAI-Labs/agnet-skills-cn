@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing kubernetes network policy with calico for this task
   - Help me apply implementing kubernetes network policy with calico to my current project
-name_zh: "实施 Kubernetes 网络政策 Calico"
-description_zh: >-
-  实施 Kubernetes 网络政策 Calico：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Calico Kubernetes 网络策略"
+description_zh: "安装 Calico 作为集群 CNI 并编写标准 Kubernetes NetworkPolicy，建立默认拒绝基线、理解策略顺序与优先级、使用 service account 选择器，并验证策略确实被 Felix 执行。"
 examples_zh:
-  - 使用实施 Kubernetes 网络政策 Calico处理此任务
-  - 帮我将实施 Kubernetes 网络政策 Calico应用到当前项目中
+  - "把 Calico 装成集群 CNI，先建 default-deny 基线再逐步放行必要的服务间流量"
+  - "我写的 NetworkPolicy 在 Calico 集群上好像没生效，帮我排查原因"
 ---
 
 # Implementing Kubernetes Network Policy with Calico

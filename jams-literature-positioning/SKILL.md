@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jams literature positioning for this task
   - Help me apply jams literature positioning to my current project
-name_zh: "JAMS 文献定位"
-description_zh: >-
-  JAMS 文献定位：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》文献定位"
+description_zh: "将《营销科学学会会刊》（JAMS）稿件放到营销学文献的合适脉络中，定位贡献、回应增量或新情境质疑，并引用领域编辑和审稿人期待的实质经典文献。"
 examples_zh:
-  - 使用JAMS 文献定位处理此任务
-  - 帮我将JAMS 文献定位应用到当前项目中
+  - "审稿人可能觉得我的 JAMS 论文是已知发现在新场景，帮我加强文献定位"
+  - "帮我梳理这篇 JAMS 稿件该接的营销学文献脉络，并补上关键经典引用"
 ---
 
 # Literature Positioning (jams-literature-positioning)

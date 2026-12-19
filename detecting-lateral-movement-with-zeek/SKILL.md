@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting lateral movement with zeek for this task
   - Help me apply detecting lateral movement with zeek to my current project
-name_zh: "检测横向移动 Zeek"
-description_zh: >-
-  检测横向移动 Zeek：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Zeek 横向移动检测"
+description_zh: "解析 Zeek 的 conn.log、smb_mapping.log、smb_files.log、dce_rpc.log、kerberos.log 和 ntlm.log，识别 SMB 文件传输、NTLM 账号喷洒、远程服务执行和异常内网连接等横向移动迹象。"
 examples_zh:
-  - 使用检测横向移动 Zeek处理此任务
-  - 帮我将检测横向移动 Zeek应用到当前项目中
+  - "用 Zeek 的 smb_files.log 和 dce_rpc.log 排查内网横向移动"
+  - "分析 dce_rpc 日志找出哪台机器在做远程服务执行"
 ---
 
 # Detecting Lateral Movement with Zeek

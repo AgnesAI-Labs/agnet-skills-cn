@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx messaging profiles curl for this task
   - Help me apply telnyx messaging profiles curl to my current project
-name_zh: "Telnyx 消息配置 cURL"
-description_zh: >-
-  Telnyx 消息配置 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 消息配置文件（cURL）"
+description_zh: "用 cURL 调用 Telnyx REST API 创建和管理消息配置文件，配置号码池、粘性发送（sticky sender）、地理位置匹配（geomatch）和短代码，以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
-  - 使用Telnyx 消息配置 cURL处理此任务
-  - 帮我将Telnyx 消息配置 cURL应用到当前项目中
+  - "用 cURL 调用 REST API 新建一个消息配置文件，配置号码池、粘性发送和地理位置匹配"
+  - "用 cURL 调 REST API，给高量短信活动配置带短代码的 messaging profile 并绑定号码"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

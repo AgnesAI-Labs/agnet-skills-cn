@@ -15,12 +15,11 @@ tags:
 examples:
   - Use est data analysis for this task
   - Help me apply est data analysis to my current project
-name_zh: "EST 数据分析"
-description_zh: >-
-  EST 数据分析：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ES&T 数据分析"
+description_zh: "为 Environmental Science & Technology 稿件执行并报告分析：明确 QA/QC（空白、加标回收、CRM、LOD/LOQ、校准曲线、替代物回收与非检出值处理）、诚实报告不确定度、使用适合环境数据的统计方法并闭合质量平衡。"
 examples_zh:
-  - 使用EST 数据分析处理此任务
-  - 帮我将EST 数据分析应用到当前项目中
+  - "帮我按 ES&T 的 QA/QC 要求整理这批水样数据的空白、回收率和检出限报告"
+  - "审稿人问质量平衡是否闭合，帮我检查 Environmental Science & Technology 分析结果的不确定度和统计方法"
 ---
 
 # Data Analysis (est-data-analysis)

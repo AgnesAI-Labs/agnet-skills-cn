@@ -16,11 +16,10 @@ examples:
   - Use osdi review process for this task
   - Help me apply osdi review process to my current project
 name_zh: "OSDI 审稿流程"
-description_zh: >-
-  OSDI 审稿流程：面向OSDI的学术投稿与评审技能，围绕OSDI 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "理清 OSDI 的评审与决定方式：HotCRP 双盲 PC 流程、没有作者回应期、可能提前评审轮次与资深审稿人提名、两条投稿赛道、带重度 shepherd 的条件录用及各时间节点。"
 examples_zh:
-  - 使用OSDI 审稿流程处理此任务
-  - 帮我将OSDI 审稿流程应用到当前项目中
+  - "帮我模拟 OSDI 的审稿流程，看看我的论文会在哪一环被卡"
+  - "OSDI 的条件录用和 shepherd 是什么意思，我该怎么理解决定信"
 ---
 
 # OSDI Review Process

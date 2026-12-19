@@ -17,12 +17,11 @@ tags:
 examples:
   - Use journal of jiangxi university of finance and economics for this task
   - Help me apply journal of jiangxi university of finance and economics to my current project
-name_zh: "期刊 Jiangxi 大学金融与经济"
-description_zh: >-
-  期刊 Jiangxi 大学金融与经济：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊 Jiangxi 大学金融与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "江西财经大学学报期刊匹配"
+description_zh: "评估财经理论、区域经济、会计金融与管理类稿件是否适合《江西财经大学学报》这一校本综合双月刊，区别于《当代财经》，并说明其双向匿名审稿、不收审稿费与版面费且发放稿酬的政策及投稿前核对要点。"
 examples_zh:
-  - 使用期刊 Jiangxi 大学金融与经济处理此任务
-  - 帮我将期刊 Jiangxi 大学金融与经济应用到当前项目中
+  - "这篇区域金融发展的稿子适合投《江西财经大学学报》吗？"
+  - "帮我看这篇稿子该投《当代财经》还是《江西财经大学学报》"
 ---
 
 # 《江西财经大学学报》投稿（journal-of-jiangxi-university-of-finance-and-economics）

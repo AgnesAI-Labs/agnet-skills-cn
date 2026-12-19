@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ectj workflow for this task
   - Help me apply ectj workflow to my current project
-name_zh: "ECTJ 工作流程"
-description_zh: >-
-  ECTJ 工作流程：面向THE Econometrics Journal的学术投稿与评审技能，围绕ECTJ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（EctJ）投稿流程"
+description_zh: "The Econometrics Journal 投稿全流程的路由器：从期刊匹配、leading-case 凝练、识别策略、Monte Carlo 到实证应用、20 页压缩、投稿、审稿、复现包与回复，指出当前阶段该用哪个 ectj-* 子技能。"
 examples_zh:
-  - 使用ECTJ 工作流程处理此任务
-  - 帮我将ECTJ 工作流程应用到当前项目中
+  - "准备投 EctJ 的稿子现在该先做哪一步？帮我看看工作流"
+  - "The Econometrics Journal 返修阶段该用哪个技能来压缩篇幅和写回复？"
 ---
 
 # EctJ Workflow

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use forum on science and technology in china for this task
   - Help me apply forum on science and technology in china to my current project
-name_zh: "FORUM 科学与技术 CHINA"
-description_zh: >-
-  FORUM 科学与技术 CHINA：面向中文社会科学期刊的学术投稿与评审技能，围绕FORUM 科学与技术 CHINA提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科技论坛期刊定位"
+description_zh: "判断科技政策与创新研究稿件是否适合投《中国科技论坛》，该月刊由中国科学技术发展战略研究院主办，重视问题与政策对策的现实针对性，技能梳理官网在线投稿、匿名初审和拒稿风险。"
 examples_zh:
-  - 使用FORUM 科学与技术 CHINA处理此任务
-  - 帮我将FORUM 科学与技术 CHINA应用到当前项目中
+  - "这篇区域创新体系政策研究适合投《中国科技论坛》吗？"
+  - "按《中国科技论坛》的风格把这篇科技政策论文改得更突出问题导向"
 ---
 
 # 《中国科技论坛》投稿（forum-on-science-and-technology-in-china）

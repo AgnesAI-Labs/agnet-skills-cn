@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm sigplan symposium on principles and practice of parallel programming for this task
   - Help me apply acm sigplan symposium on principles and practice of parallel programming to my current project
-name_zh: "ACM Sigplan 研讨会 Principles 与实践并行 Programming"
-description_zh: >-
-  ACM Sigplan 研讨会 Principles 与实践并行 Programming：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigplan 研讨会 Principles 与实践并行 Programming提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGPLAN PPoPP 会议匹配"
+description_zh: "判断并行编程模型、编译器、运行时、同步机制以及多核/GPU 系统方向的稿件是否适合投 ACM SIGPLAN PPoPP，要求语言或运行时洞见与可量化的扩展性证据，并覆盖投稿流程与审稿回复策略。"
 examples_zh:
-  - 使用ACM Sigplan 研讨会 Principles 与实践并行 Programming处理此任务
-  - 帮我将ACM Sigplan 研讨会 Principles 与实践并行 Programming应用到当前项目中
+  - "我的 GPU 同步原语论文适合 PPoPP 吗？"
+  - "PPoPP 投稿前该补哪些扩展性实验和证据？"
 ---
 
 # ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP)

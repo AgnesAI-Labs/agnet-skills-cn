@@ -14,12 +14,11 @@ tags:
 examples:
   - Use implementing rapid7 insightvm for scanning for this task
   - Help me apply implementing rapid7 insightvm for scanning to my current project
-name_zh: "实施 Rapid7 Insightvm 扫描"
-description_zh: >-
-  实施 Rapid7 Insightvm 扫描：漏洞管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Rapid7 InsightVM 漏洞扫描"
+description_zh: "搭建 Rapid7 InsightVM Security Console 和 Scan Engine，涵盖扫描模板、凭据扫描和 Insight Agent 集成，实现认证与非认证的资产漏洞扫描。"
 examples_zh:
-  - 使用实施 Rapid7 Insightvm 扫描处理此任务
-  - 帮我将实施 Rapid7 Insightvm 扫描应用到当前项目中
+  - "部署 Rapid7 InsightVM 并配置带凭据的 Windows 扫描模板，输出完整的漏洞清单"
+  - "给无法做凭据扫描的 DMZ 网段配置非认证扫描，并在终端上部署 Insight Agent"
 ---
 # Implementing Rapid7 InsightVM for Scanning
 

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use itcs workflow for this task
   - Help me apply itcs workflow to my current project
-name_zh: "ITCS 工作流程"
-description_zh: >-
-  ITCS 工作流程：面向ITCS的学术投稿与评审技能，围绕ITCS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ITCS 项目流程"
+description_zh: "按 ITCS 一年一届的节奏规划全程：从 9 月上旬截稿倒推，经过没有反驳的审稿和 11 月通知、LIPIcs 最终版，到次年 1 月会议及 Graduating Bits 环节；没有第二轮和大修，所以准备重心在截稿之前。"
 examples_zh:
-  - 使用ITCS 工作流程处理此任务
-  - 帮我将ITCS 工作流程应用到当前项目中
+  - "以 ITCS 为目标帮我倒排从 9 月投稿到 1 月参会的完整时间线"
+  - "ITCS 没有反驳和第二轮，帮我规划截稿前要完成的证明和写作检查"
 ---
 
 # ITCS Workflow

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use dac submission for this task
   - Help me apply dac submission to my current project
-name_zh: "DAC 投稿"
-description_zh: >-
-  DAC 投稿：面向DAC的学术投稿与评审技能，围绕DAC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "DAC 投稿检查"
+description_zh: "在 DAC Softconf/START 提交前审计 Research Manuscript：两阶段摘要—全文截止、IEEE 模板 6+1 页双栏（末页仅参考文献）、包含 PDF 元数据在内的双盲去标识扫描、TPC 利益冲突声明和 AI 内容披露，并在 11 月中旬截稿前做桌拒风险排查。"
 examples_zh:
-  - 使用DAC 投稿处理此任务
-  - 帮我将DAC 投稿应用到当前项目中
+  - "DAC 截稿前帮我检查 6+1 页格式、双盲匿名和 PDF 元数据有没有漏作者信息"
+  - "DAC 的两阶段摘要和全文截止分别是什么时候，提交前还要交哪些声明？"
 ---
 
 # DAC Submission

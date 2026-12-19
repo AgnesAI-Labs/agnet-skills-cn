@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aejmac referee strategy for this task
   - Help me apply aejmac referee strategy to my current project
-name_zh: "Aejmac 审稿策略"
-description_zh: >-
-  Aejmac 审稿策略：面向AEJ Macroeconomics的学术投稿与评审技能，围绕Aejmac 审稿策略提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 宏观经济学审稿人策略"
+description_zh: "在投稿前预判 AEJ: Macro 审稿人和副主编会提出的质疑，评估桌拒与修改概率，并决定哪些稳健性检查现在就做、哪些留作储备，同时了解该刊的编辑流程与匿名评审试验。"
 examples_zh:
-  - 使用Aejmac 审稿策略处理此任务
-  - 帮我将Aejmac 审稿策略应用到当前项目中
+  - "投稿 AEJ Macro 前，帮我找找审稿人和副主编可能攻击的漏洞"
+  - "我的宏观论文桌拒风险高吗，哪些检查该提前放进稿子里？"
 ---
 
 # Referee Strategy (aejmac-referee-strategy)

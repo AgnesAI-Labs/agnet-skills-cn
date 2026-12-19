@@ -15,12 +15,11 @@ tags:
 examples:
   - Use crim data analysis for this task
   - Help me apply crim data analysis to my current project
-name_zh: "CRIM 数据分析"
-description_zh: >-
-  CRIM 数据分析：面向Criminology的学术投稿与评审技能，围绕CRIM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "犯罪学数据分析"
+description_zh: "为 ASC/Wiley 的 Criminology 稿件执行并报告分析，要求诚实报告不确定性、稳健性，并匹配犯罪计数、纵向面板、轨迹模型和再犯生存分析等方法，适合撰写结果部分和回应审稿人质疑。"
 examples_zh:
-  - 使用CRIM 数据分析处理此任务
-  - 帮我将CRIM 数据分析应用到当前项目中
+  - "帮我按 Criminology 的要求重做犯罪计数的面板分析和稳健性检验"
+  - "我的再犯生存模型审稿人质疑稳健性，帮我补做敏感性分析"
 ---
 
 # Data Analysis (crim-data-analysis)

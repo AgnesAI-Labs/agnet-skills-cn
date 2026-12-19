@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icassp submission for this task
   - Help me apply icassp submission to my current project
-name_zh: "Icassp 投稿"
-description_zh: >-
-  Icassp 投稿：面向ICASSP的学术投稿与评审技能，围绕Icassp 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 投稿检查"
+description_zh: "针对 ICASSP 在 CMS 门户截止前的投稿审查：IEEE 4+1 页格式、单盲下作者名单必须出现、EDICS 主题选择、伦理合规声明、PDF eXpress 校验、每位作者 9 篇上限与一稿多投政策等直接拒稿触发项。"
 examples_zh:
-  - 使用Icassp 投稿处理此任务
-  - 帮我将Icassp 投稿应用到当前项目中
+  - "帮我按 ICASSP 的 4+1 页格式检查投稿 PDF，看看第 5 页内容是否合规"
+  - "ICASSP 的 EDICS 选错会有影响吗？顺便查一下伦理声明和 PDF eXpress 有没有漏"
 ---
 
 # ICASSP Submission

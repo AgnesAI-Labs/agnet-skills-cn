@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acm siggraph asia for this task
   - Help me apply acm siggraph asia to my current project
-name_zh: "ACM Siggraph ASIA 技能"
-description_zh: >-
-  ACM Siggraph ASIA 技能：面向计算机科学会议的学术投稿与评审技能，围绕ACM Siggraph ASIA 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGGRAPH Asia 亚洲计算机图形学会议匹配"
+description_zh: "图形学、动画、渲染、几何、仿真与视觉计算论文的 ACM SIGGRAPH Asia 投会判断：该亚太区图形学旗舰要求旗舰级新颖性和可复现的视觉证据，技能给出贡献定位、投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
-  - 使用ACM Siggraph ASIA 技能处理此任务
-  - 帮我将ACM Siggraph ASIA 技能应用到当前项目中
+  - "我这篇实时渲染算法论文适合投 SIGGRAPH Asia 吗？"
+  - "帮我按 SIGGRAPH Asia 的要求补强这篇几何处理论文的视觉结果和可复现证据"
 ---
 
 # ACM SIGGRAPH Asia (SIGGRAPH Asia)

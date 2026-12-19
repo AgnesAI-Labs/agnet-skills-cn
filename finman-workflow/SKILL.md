@@ -14,12 +14,11 @@ tags:
 examples:
   - Use finman workflow for this task
   - Help me apply finman workflow to my current project
-name_zh: "Finman 工作流程"
-description_zh: >-
-  Finman 工作流程：面向Financial Management的学术投稿与评审技能，围绕Finman 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "财务管理项目流程"
+description_zh: "Financial Management 投稿的工作流路由，按稿件所处阶段提示应调用哪个 finman 子技能，从选题、识别、稳健性到审稿回复排好顺序。"
 examples_zh:
-  - 使用Finman 工作流程处理此任务
-  - 帮我将Finman 工作流程应用到当前项目中
+  - "我的 Financial Management 稿件刚定好题目，接下来该依次做哪些步骤？"
+  - "帮我规划从选题到 rebuttal 的 FM 投稿流程"
 ---
 
 # FM Workflow Router (finman-workflow)

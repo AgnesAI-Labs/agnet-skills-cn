@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aistats experiments for this task
   - Help me apply aistats experiments to my current project
-name_zh: "Aistats 实验"
-description_zh: >-
-  Aistats 实验：面向AISTATS的学术投稿与评审技能，围绕Aistats 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AISTATS 实验设计"
+description_zh: "设计或审计 AISTATS 论文的实验、模拟、基线、统计检验、不确定性估计、消融、随机种子、超参数和算力报告，强调实验用来验证定理与统计假设，而不是追逐排行榜。"
 examples_zh:
-  - 使用Aistats 实验处理此任务
-  - 帮我将Aistats 实验应用到当前项目中
+  - "帮我把 AISTATS 论文的仿真实验补上重复运行、标准误和配对检验"
+  - "审稿人说实验只追 SOTA 没验证定理，我该怎么重构消融和基线？"
 ---
 
 # AISTATS Experiments

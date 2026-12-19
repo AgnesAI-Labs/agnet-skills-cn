@@ -14,12 +14,11 @@ tags:
 examples:
   - Use etp writing style for this task
   - Help me apply etp writing style to my current project
-name_zh: "ETP 写作风格"
-description_zh: >-
-  ETP 写作风格：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践写作规范"
+description_zh: "调整 ETP 稿件的文风、摘要和引言，使其体现理论与创业实践并重的期刊声音：让创业现象鲜明、贡献尽早呈现，并让实践启示与论文论证紧密衔接。"
 examples_zh:
-  - 使用ETP 写作风格处理此任务
-  - 帮我将ETP 写作风格应用到当前项目中
+  - "我的 ETP 摘要读起来像方法总结，帮我改成贡献陈述"
+  - "审稿人说读起来不像创业论文，怎么把引言改得更有 ETP 味道？"
 ---
 
 # Writing Style (etp-writing-style)

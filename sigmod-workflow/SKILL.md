@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sigmod workflow for this task
   - Help me apply sigmod workflow to my current project
-name_zh: "SIGMOD 工作流程"
-description_zh: >-
-  SIGMOD 工作流程：面向SIGMOD的学术投稿与评审技能，围绕SIGMOD 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMOD 项目流程"
+description_zh: "在 PACMMOD 轮次体系下规划 SIGMOD 项目日历，涵盖轮次选择与跳轮、从摘要和论文截止倒排、反馈与修改窗口、禁投期应急安排，并协调系统研发团队对齐季度截稿。"
 examples_zh:
-  - 使用SIGMOD 工作流程处理此任务
-  - 帮我将SIGMOD 工作流程应用到当前项目中
+  - "帮我按 PACMMOD 轮次规划 SIGMOD 项目的投稿日历"
+  - "SIGMOD 从摘要截止到反馈修改和最终版怎么倒排"
 ---
 
 # SIGMOD Workflow

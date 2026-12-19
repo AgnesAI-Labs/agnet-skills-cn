@@ -15,12 +15,11 @@ tags:
 examples:
   - Use curranthro transparency and data for this task
   - Help me apply curranthro transparency and data to my current project
-name_zh: "Curranthro 透明度与数据"
-description_zh: >-
-  Curranthro 透明度与数据：面向Current Anthropology的学术投稿与评审技能，围绕Curranthro 透明度与数据提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代人类学伦理与数据透明"
+description_zh: "处理 Current Anthropology 稿件的伦理、同意、社区问责与数据透明：知情同意、匿名化、保护脆弱受访者、遗产与归还义务、哪些数据该共享哪些绝不该共享，以及 Wenner-Gren 基金会的版权转让。在 CA，保护人可以优先于共享数据，伦理问题会在公开评论中暴露。"
 examples_zh:
-  - 使用Curranthro 透明度与数据处理此任务
-  - 帮我将Curranthro 透明度与数据应用到当前项目中
+  - "我的 Current Anthropology 稿件涉及脆弱群体访谈，哪些数据和材料不能共享？"
+  - "帮我检查 CA 稿件的知情同意、匿名化和遗产授权是否写清楚"
 ---
 
 # Ethics, Consent & Accountability (curranthro-transparency-and-data)

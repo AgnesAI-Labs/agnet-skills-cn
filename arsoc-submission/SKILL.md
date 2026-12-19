@@ -14,12 +14,11 @@ tags:
 examples:
   - Use arsoc submission for this task
   - Help me apply arsoc submission to my current project
-name_zh: "ARSOC 投稿"
-description_zh: >-
-  ARSOC 投稿：面向Annual Review of Sociology的学术投稿与评审技能，围绕ARSOC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学年度评论交付检查"
+description_zh: "通过 Annual Reviews 制作系统交付《社会学年度评论》约稿综述前的最终核对：披露声明、参考文献与格式合规、图件授权，以及覆盖说明或所包含元分析的透明性要求。"
 examples_zh:
-  - 使用ARSOC 投稿处理此任务
-  - 帮我将ARSOC 投稿应用到当前项目中
+  - "社会学年度评论综述要交付了，帮我检查披露声明、文献格式和图片权限"
+  - "我的社会学综述里做了元分析，交付前要补哪些透明性材料？"
 ---
 
 # Delivery Preflight (arsoc-submission)

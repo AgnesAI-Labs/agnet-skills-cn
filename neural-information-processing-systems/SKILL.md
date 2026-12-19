@@ -16,12 +16,11 @@ tags:
 examples:
   - Use neural information processing systems for this task
   - Help me apply neural information processing systems to my current project
-name_zh: "神经信息处理系统"
-description_zh: >-
-  神经信息处理系统：面向计算机科学会议的学术投稿与评审技能，围绕神经信息处理系统提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NeurIPS 会议匹配"
+description_zh: "机器学习论文投 NeurIPS 前的匹配评估：该会覆盖广泛的机器学习、生成式 AI、优化、统计与交叉 AI 研究，偏好新颖性高且证据能超越单一基准的工作。技能检查会议契合度、贡献框定、证据门槛、投稿周期核查与审稿回复姿态，并提示桌拒风险。"
 examples_zh:
-  - 使用神经信息处理系统处理此任务
-  - 帮我将神经信息处理系统应用到当前项目中
+  - "帮我判断这篇生成式模型论文够不够 NeurIPS 的门槛"
+  - "我的论文更适合 NeurIPS 主会还是其他机器学习会议？"
 ---
 
 # Conference on Neural Information Processing Systems (NeurIPS)

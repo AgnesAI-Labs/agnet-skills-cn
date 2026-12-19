@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice advanced curl for this task
   - Help me apply telnyx voice advanced curl to my current project
-name_zh: "Telnyx 语音高级 cURL"
-description_zh: >-
-  Telnyx 语音高级 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 高级语音控制（cURL）"
+description_zh: "面向 curl 的 Telnyx 高级呼叫控制接口示例，涵盖发送 DTMF 按键、SIPREC 录音、噪声抑制、客户端状态维护以及主管监听/干预等坐席管理操作。"
 examples_zh:
-  - 使用Telnyx 语音高级 cURL处理此任务
-  - 帮我将Telnyx 语音高级 cURL应用到当前项目中
+  - "用 curl 给正在进行的通话发送 DTMF 按键"
+  - "怎么用 curl 开启 SIPREC 录音并调整噪声抑制"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

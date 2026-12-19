@@ -15,12 +15,11 @@ tags:
 examples:
   - Use energy and environmental science for this task
   - Help me apply energy and environmental science to my current project
-name_zh: "能源环境科学"
-description_zh: >-
-  能源环境科学：面向英文学术期刊的学术投稿与评审技能，围绕能源环境科学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "能源与环境科学期刊匹配"
+description_zh: "评估能源与环境交叉研究是否适合 RSC 旗舰刊 Energy & Environmental Science（EES）：从太阳能电池、电池到 CO₂ 捕集和水处理，要求同时具备清晰的环境相关性与真实器件指标、环境影响的定量评估和技术经济意识。"
 examples_zh:
-  - 使用能源环境科学处理此任务
-  - 帮我将能源环境科学应用到当前项目中
+  - "我的钙钛矿电池论文够不够投 Energy & Environmental Science，帮我看看契合度"
+  - "EES 要求能源研究有明确环境意义，帮我重新组织论文的环境相关性论证"
 ---
 
 # Energy & Environmental Science (energy-and-environmental-science)

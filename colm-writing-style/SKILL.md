@@ -14,12 +14,11 @@ tags:
 examples:
   - Use colm writing style for this task
   - Help me apply colm writing style to my current project
-name_zh: "COLM 写作风格"
-description_zh: >-
-  COLM 写作风格：面向COLM的学术投稿与评审技能，围绕COLM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "COLM 写作规范"
+description_zh: "按 COLM 风格修改论文语言：以关于语言模型的发现开篇而非排行榜提升，把主张限定在测试过的模型和规模内，正文写明模型版本，保持 9 页正文自足，并采用测量导向、分析先行的语气。"
 examples_zh:
-  - 使用COLM 写作风格处理此任务
-  - 帮我将COLM 写作风格应用到当前项目中
+  - "帮我按 COLM 的 finding-first 风格重写引言，别以排行榜分数开头"
+  - "帮我检查 COLM 正文是否把结论限定在测试过的模型版本和规模内"
 ---
 
 # COLM Writing Style

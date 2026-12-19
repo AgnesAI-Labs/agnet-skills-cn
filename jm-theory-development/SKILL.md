@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jm theory development for this task
   - Help me apply jm theory development to my current project
-name_zh: "JM 理论发展"
-description_zh: >-
-  JM 理论发展：面向Journal of Marketing的学术投稿与评审技能，围绕JM 理论发展提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销学杂志理论构建"
+description_zh: "从真实营销现象出发为 JM 稿件建立概念逻辑：推导预测、容纳实证先行的研究路径，并说明机制为何发生，而不是硬套通用理论。"
 examples_zh:
-  - 使用JM 理论发展处理此任务
-  - 帮我将JM 理论发展应用到当前项目中
+  - "我有很强的实证结果但缺少解释，帮我按 JM 现象先行的方法补上理论逻辑"
+  - "审稿人问为什么会有这个效应，帮我推导机制和可检验预测"
 ---
 
 # Theory Development, Phenomenon-First (jm-theory-development)

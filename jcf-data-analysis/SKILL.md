@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcf data analysis for this task
   - Help me apply jcf data analysis to my current project
-name_zh: "JCF 数据分析"
-description_zh: >-
-  JCF 数据分析：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志数据分析"
+description_zh: "搭建并运行 Journal of Corporate Finance 论文的实证分析：整合 Compustat、CRSP、SDC、DealScan 等公司面板，构造变量，采用固定效应与聚类标准误估计，并叠加该刊审稿人期待的稳健性检验。"
 examples_zh:
-  - 使用JCF 数据分析处理此任务
-  - 帮我将JCF 数据分析应用到当前项目中
+  - "帮我把 Compustat 和 CRSP 链接后的公司面板做成 Journal of Corporate Finance 标准的变量与回归表"
+  - "JCF 审稿人通常会要哪些稳健性检验？帮我列一份并检查现有分析的聚类设置"
 ---
 
 # Data Analysis (jcf-data-analysis)

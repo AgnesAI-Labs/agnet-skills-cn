@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing wifi password cracking with aircrack for this task
   - Help me apply performing wifi password cracking with aircrack to my current project
-name_zh: "执行 WiFi 密码 Cracking Aircrack"
-description_zh: >-
-  执行 WiFi 密码 Cracking Aircrack：网络安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Aircrack-ng WiFi 密码破解"
+description_zh: "在授权无线评估中捕获 WPA/WPA2 四次握手或 PMKID，用 aircrack-ng、hashcat 配合字典离线破解密码，检验无线口令强度和 WPA/WPA3 配置是否可靠。"
 examples_zh:
-  - 使用执行 WiFi 密码 Cracking Aircrack处理此任务
-  - 帮我将执行 WiFi 密码 Cracking Aircrack应用到当前项目中
+  - "在测试环境用 aircrack-ng 抓一个 WPA2 握手然后用 rockyou 字典跑一下"
+  - "帮我用 hcxdumptool 抓 PMKID 再用 hashcat 验证这个 WiFi 密码强度"
 ---
 # Performing WiFi Password Cracking with Aircrack-ng
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing subdomain enumeration with subfinder for this task
   - Help me apply performing subdomain enumeration with subfinder to my current project
-name_zh: "执行 Subdomain 枚举 Subfinder"
-description_zh: >-
-  执行 Subdomain 枚举 Subfinder：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Subfinder 子域名枚举"
+description_zh: "使用 ProjectDiscovery 的 Subfinder 被动侦察工具枚举目标域名的子域名，配置 Shodan、Censys、VirusTotal 等被动源 API，在渗透测试和资产测绘阶段绘制外部攻击面。"
 examples_zh:
-  - 使用执行 Subdomain 枚举 Subfinder处理此任务
-  - 帮我将执行 Subdomain 枚举 Subfinder应用到当前项目中
+  - "用 subfinder 对 example.com 做一次被动子域名枚举"
+  - "先配好 Shodan 和 Censys 的 key，再跑 subfinder 把目标域名的子域名全列出来"
 ---
 
 # Performing Subdomain Enumeration with Subfinder

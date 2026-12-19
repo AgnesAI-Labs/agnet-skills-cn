@@ -16,12 +16,11 @@ tags:
 examples:
   - Use analyzing windows event logs in splunk for this task
   - Help me apply analyzing windows event logs in splunk to my current project
-name_zh: "分析 Windows 事件日志 Splunk"
-description_zh: >-
-  分析 Windows 事件日志 Splunk：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Splunk Windows 事件日志分析"
+description_zh: "在 Splunk 中分析 Windows Security、System 和 Sysmon 事件日志，用映射到 MITRE ATT&CK 的 SPL 查询检测认证攻击、权限提升、持久化和横向移动；适用于 Windows 终端和域控的取证时间线分析及检测规则编写。"
 examples_zh:
-  - 使用分析 Windows 事件日志 Splunk处理此任务
-  - 帮我将分析 Windows 事件日志 Splunk应用到当前项目中
+  - "在 Splunk 里查 Windows 安全日志有没有暴力破解后成功登录再横向移动"
+  - "用 Sysmon 和 Security 日志写 SPL 检测持久化注册表项和计划任务创建"
 ---
 # Analyzing Windows Event Logs in Splunk
 

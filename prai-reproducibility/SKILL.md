@@ -14,12 +14,11 @@ tags:
 examples:
   - Use prai reproducibility for this task
   - Help me apply prai reproducibility to my current project
-name_zh: "PRAI 可复现性"
-description_zh: >-
-  PRAI 可复现性：面向Pattern Recognition and Artificial Intelligence的学术投稿与评审技能，围绕PRAI 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "模式识别与人工智能可复现性"
+description_zh: "为《模式识别与人工智能》（PR&AI）论文整理可复现材料：固定随机种子、锁定软硬件环境与依赖版本、固定数据划分和预处理、记录预训练权重与大模型版本、组织复现包中的脚本配置和环境文件，并做冒烟自查。让实验能被外审和读者复现；本刊是否强制复现要求以官网当期须知为准。"
 examples_zh:
-  - 使用PRAI 可复现性处理此任务
-  - 帮我将PRAI 可复现性应用到当前项目中
+  - "帮我给这篇投模式识别与人工智能的实验整理复现包目录和随机种子固定方案"
+  - "模型用了预训练权重和多个数据集，PR&AI 复现材料里该怎么记录环境和大模型版本"
 ---
 
 # 《模式识别与人工智能》可复现性与实验可重复

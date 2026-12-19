@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice media curl for this task
   - Help me apply telnyx voice media curl to my current project
-name_zh: "Telnyx 语音媒体 cURL"
-description_zh: >-
-  Telnyx 语音媒体 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 语音媒体播放（cURL）"
+description_zh: "通过 curl 使用 Telnyx Voice 媒体接口，在通话中播放音频文件、合成语音播报以及录制通话内容，适用于 IVR 系统、公告播报和通话录音。"
 examples_zh:
-  - 使用Telnyx 语音媒体 cURL处理此任务
-  - 帮我将Telnyx 语音媒体 cURL应用到当前项目中
+  - "用 curl 在通话中播放一段音频文件"
+  - "怎么用 curl 开启通话录音并做 TTS 播报"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

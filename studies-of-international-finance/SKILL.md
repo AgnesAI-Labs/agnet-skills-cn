@@ -15,12 +15,11 @@ tags:
 examples:
   - Use studies of international finance for this task
   - Help me apply studies of international finance to my current project
-name_zh: "研究国际金融"
-description_zh: >-
-  研究国际金融：面向中文社会科学期刊的学术投稿与评审技能，围绕研究国际金融提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际金融研究期刊匹配"
+description_zh: "衡量中文金融稿件是否适合投《国际金融研究》：强调汇率、跨境资本流动、国际货币体系、全球银行监管与人民币国际化等全球金融视角，评估选题的国际金融属性和识别策略，并给出拒稿风险与改投建议。"
 examples_zh:
-  - 使用研究国际金融处理此任务
-  - 帮我将研究国际金融应用到当前项目中
+  - "这篇人民币国际化相关的实证论文适合投《国际金融研究》吗"
+  - "我的稿子偏国内公司金融，按《国际金融研究》的定位该怎么调整选题"
 ---
 
 # 《国际金融研究》投稿（studies-of-international-finance）

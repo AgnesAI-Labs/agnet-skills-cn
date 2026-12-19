@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jegeo topic selection for this task
   - Help me apply jegeo topic selection to my current project
-name_zh: "JEGEO 选题定位"
-description_zh: >-
-  JEGEO 选题定位：面向Journal of Economic Geography的学术投稿与评审技能，围绕JEGEO 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济地理学杂志选题定位"
+description_zh: "用「双社群测试」判断研究问题是否真正连接地理经济学与人文地理学，避免只是披着 JEG 外衣的城市经济学、贸易或一般应用微观选题，并在动工前校准契合度。"
 examples_zh:
-  - 使用JEGEO 选题定位处理此任务
-  - 帮我将JEGEO 选题定位应用到当前项目中
+  - "我的选题是不是更像 Journal of Urban Economics 而不是 JEG 的论文"
+  - "帮我用双社群标准检验这个集聚选题能不能投 JEG"
 ---
 
 # Topic Selection (jegeo-topic-selection)

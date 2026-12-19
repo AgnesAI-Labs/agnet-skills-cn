@@ -16,11 +16,10 @@ examples:
   - Use kdd topic selection for this task
   - Help me apply kdd topic selection to my current project
 name_zh: "KDD 选题定位"
-description_zh: >-
-  KDD 选题定位：面向KDD的学术投稿与评审技能，围绕KDD 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "判断项目是否属于 KDD，并在 Research、Applied Data Science、Datasets and Benchmarks 与 AI for Sciences 四个轨道间做选择，或改投 ICDM、SDM、WSDM、CIKM、WWW、VLDB 及机器学习主会，涵盖部署证据分叉与数据形态框定。"
 examples_zh:
-  - 使用KDD 选题定位处理此任务
-  - 帮我将KDD 选题定位应用到当前项目中
+  - "我的推荐系统项目适合投 KDD 哪个轨道，还是该转投 WSDM"
+  - "帮我判断这个数据集贡献能不能进 KDD 的 Datasets and Benchmarks 轨道"
 ---
 
 # KDD Topic Selection

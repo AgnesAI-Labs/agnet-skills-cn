@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigmetrics artifact evaluation for this task
   - Help me apply sigmetrics artifact evaluation to my current project
-name_zh: "Sigmetrics 制品评估"
-description_zh: >-
-  Sigmetrics 制品评估：面向SIGMETRICS的学术投稿与评审技能，围绕Sigmetrics 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGMETRICS 产物评估"
+description_zh: "为 ACM SIGMETRICS 论文按 ACM 产物评审与徽章体系打包产物，覆盖 Artifacts Available、Evaluated Functional/Reusable、Results Reproduced，满足仿真重生成图表与 DOI 归档要求，并确认当轮是否设有产物轨道。"
 examples_zh:
-  - 使用Sigmetrics 制品评估处理此任务
-  - 帮我将Sigmetrics 制品评估应用到当前项目中
+  - "帮我把 SIGMETRICS 的仿真器产物整理成 ACM 可评估徽章材料"
+  - "SIGMETRICS 这一轮有产物轨道吗？代码怎么归档出 DOI"
 ---
 
 # SIGMETRICS Artifact Evaluation

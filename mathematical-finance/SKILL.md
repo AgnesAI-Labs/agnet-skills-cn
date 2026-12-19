@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mathematical finance for this task
   - Help me apply mathematical finance to my current project
-name_zh: "Mathematical 金融"
-description_zh: >-
-  Mathematical 金融：面向英文社会科学期刊的学术投稿与评审技能，围绕Mathematical 金融提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "数理金融选刊定位"
+description_zh: "评估量化或数理金融稿件是否适合 Wiley 期刊 Mathematical Finance，考察随机过程、衍生品定价、最优控制与风险度量等方向的数学严谨性、方法论创新与金融建模贡献门槛，以及体例和桌拒情形。"
 examples_zh:
-  - 使用Mathematical 金融处理此任务
-  - 帮我将Mathematical 金融应用到当前项目中
+  - "我这篇随机波动率定价论文适不适合投 Mathematical Finance"
+  - "帮我判断这个风险度量定理够不够 Mathematical Finance 的贡献要求"
 ---
 
 # Mathematical Finance (mathematical-finance)

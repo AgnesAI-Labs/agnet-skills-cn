@@ -14,12 +14,11 @@ tags:
 examples:
   - Use eccv experiments for this task
   - Help me apply eccv experiments to my current project
-name_zh: "ECCV 实验"
-description_zh: >-
-  ECCV 实验：面向ECCV的学术投稿与评审技能，围绕ECCV 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ECCV 实验设计"
+description_zh: "设计或审查 ECCV 论文的实验方案：挑选在 9 月会议时仍不过时的基准、在基础模型时代做匹配基底的公平对比、隔离所声称机制的消融、定性失败案例，以及面向 3 月结果冻结的实验运行顺序。"
 examples_zh:
-  - 使用ECCV 实验处理此任务
-  - 帮我将ECCV 实验应用到当前项目中
+  - "帮我审查这篇 ECCV 投稿的实验部分，6 个月后开会时这些基线会不会过时？"
+  - "在基础模型时代，ECCV 论文该怎么设计匹配算力和数据的公平基线对比？"
 ---
 
 # ECCV Experiments

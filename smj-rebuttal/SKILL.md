@@ -15,11 +15,10 @@ examples:
   - Use smj rebuttal for this task
   - Help me apply smj rebuttal to my current project
 name_zh: "SMJ 审稿回复"
-description_zh: >-
-  SMJ 审稿回复：面向Strategic Management Journal的学术投稿与评审技能，围绕SMJ 审稿回复提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在收到 SMJ 的修改再投决定后，为逐条回复信和修订稿搭建结构：先用 2 至 4 条概括最重要的修改，再针对每条审稿意见说明如何回应，包括对不认同意见的礼貌反驳，前提是修订已实际完成。"
 examples_zh:
-  - 使用SMJ 审稿回复处理此任务
-  - 帮我将SMJ 审稿回复应用到当前项目中
+  - "我收到 SMJ 的大修意见，帮我起草逐条回复信的结构"
+  - "审稿人有一条意见我不同意，帮我写 SMJ 审稿回复里怎么回应"
 ---
 
 # R&R Response & Rebuttal (smj-rebuttal)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature physics for this task
   - Help me apply nature physics to my current project
-name_zh: "自然物理"
-description_zh: >-
-  自然物理：面向英文学术期刊的学术投稿与评审技能，围绕自然物理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·物理学》期刊匹配"
+description_zh: "物理稿件与 Nature Physics 是否匹配：要求各子领域出现真正的概念推进，并能向广泛的物理学读者清楚讲述，强调对非本方向专家的框架表达而非精度上的增量。"
 examples_zh:
-  - 使用自然物理处理此任务
-  - 帮我将自然物理应用到当前项目中
+  - "我的凝聚态实验投 Nature Physics 需要怎样的概念提升？"
+  - "按该刊要求评估这篇量子信息论文的广泛意义和叙事方式"
 ---
 
 # Nature Physics (nature-physics)

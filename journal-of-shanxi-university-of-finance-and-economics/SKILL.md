@@ -17,12 +17,11 @@ tags:
 examples:
   - Use journal of shanxi university of finance and economics for this task
   - Help me apply journal of shanxi university of finance and economics to my current project
-name_zh: "期刊 Shanxi 大学金融与经济"
-description_zh: >-
-  期刊 Shanxi 大学金融与经济：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊 Shanxi 大学金融与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "山西财经大学学报期刊匹配"
+description_zh: "评估中文经管稿件能否跨过《山西财经大学学报》的高门槛：只收规范实证研究，不收世界经济、地方经济、综述、纯方法推导、案例和思辨类，并要求正文不少于 25000 字、作者具博士学位、查重不超过 10%，另附体例核对。"
 examples_zh:
-  - 使用期刊 Shanxi 大学金融与经济处理此任务
-  - 帮我将期刊 Shanxi 大学金融与经济应用到当前项目中
+  - "这篇上市公司实证稿能过《山西财经大学学报》的门槛吗？"
+  - "投稿前检查《山西财经大学学报》作者资质、字数和查重限制"
 ---
 
 # 《山西财经大学学报》投稿（journal-of-shanxi-university-of-finance-and-economics）

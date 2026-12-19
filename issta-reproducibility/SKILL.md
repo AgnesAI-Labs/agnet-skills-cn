@@ -15,11 +15,10 @@ examples:
   - Use issta reproducibility for this task
   - Help me apply issta reproducibility to my current project
 name_zh: "ISSTA 可复现性"
-description_zh: >-
-  ISSTA 可复现性：面向ISSTA的学术投稿与评审技能，围绕ISSTA 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "加强 ISSTA 的可复现与可验证证据：固定被测程序和基准版本、记录随机种子与超时预算、披露模糊测试和分析的非确定性，建立每条主张到证据的可追溯性，给出工具可用性声明，并保持产物与论文表格一致。"
 examples_zh:
-  - 使用ISSTA 可复现性处理此任务
-  - 帮我将ISSTA 可复现性应用到当前项目中
+  - "帮我为主张和实验表格建立对应关系，确保 ISSTA 产物能复现每个数字"
+  - "我们的模糊测试有随机性，ISSTA 投稿里该怎么披露随机种子和多次运行结果？"
 ---
 
 # ISSTA Reproducibility

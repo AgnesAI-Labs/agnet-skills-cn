@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfe submission for this task
   - Help me apply jfe submission to my current project
-name_zh: "JFE 投稿"
-description_zh: >-
-  JFE 投稿：面向Journal of Financial Economics的学术投稿与评审技能，围绕JFE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFE 金融经济学杂志投稿检查"
+description_zh: "向《金融经济学杂志》（JFE）提交前的最终预检：排版、匿名、参考文献、图表、代码与数据存放、Editorial Manager 系统以及 850 美元投稿费等逐项核对。"
 examples_zh:
-  - 使用JFE 投稿处理此任务
-  - 帮我将JFE 投稿应用到当前项目中
+  - "这周要投 JFE，帮我按 Editorial Manager 的要求检查匿名稿和附件文件"
+  - "JFE 的投稿费和代码存放要求是什么？帮我核一遍投稿前清单"
 ---
 
 # Submission Preflight (jfe-submission)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use joe contribution framing for this task
   - Help me apply joe contribution framing to my current project
-name_zh: "JOE 贡献定位"
-description_zh: >-
-  JOE 贡献定位：面向Journal of Econometrics的学术投稿与评审技能，围绕JOE 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学杂志（JoE）贡献凝练"
+description_zh: "当《计量经济学杂志》（JoE）稿件的结果正确却没说清为什么对计量经济学重要时，把方法贡献框定为可推广、可复用的普适推进，而不是一次性的技术修补。"
 examples_zh:
-  - 使用JOE 贡献定位处理此任务
-  - 帮我将JOE 贡献定位应用到当前项目中
+  - "审稿人说我的估计量承认正确但不知道谁会用，帮我重写贡献陈述让它成为通用方法"
+  - "帮我把这个计量方法的小修正提炼成对计量经济学领域有普遍意义的贡献"
 ---
 
 # Contribution Framing (joe-contribution-framing)

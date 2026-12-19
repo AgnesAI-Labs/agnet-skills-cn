@@ -15,12 +15,11 @@ tags:
 examples:
   - Use podc author response for this task
   - Help me apply podc author response to my current project
-name_zh: "PODC 作者回复"
-description_zh: >-
-  PODC 作者回复：面向PODC的学术投稿与评审技能，围绕PODC 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PODC 作者答复"
+description_zh: "为 ACM PODC 撰写作者答复：纠正审稿人对证明的误读、在匿名限制内补上缺失引理或界、优先回应正确性问题，并记住 PODC 没有修改重投轮次，答复机会需先确认是否存在。"
 examples_zh:
-  - 使用PODC 作者回复处理此任务
-  - 帮我将PODC 作者回复应用到当前项目中
+  - "PODC 这届有 rebuttal 吗？如果有该怎么回应审稿人对证明的误读？"
+  - "审稿人指出的引理我正文里其实证了，帮我起草 PODC 作者答复"
 ---
 
 # PODC Author Response

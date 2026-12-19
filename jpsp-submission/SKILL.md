@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpsp submission for this task
   - Help me apply jpsp submission to my current project
-name_zh: "JPSP 投稿"
-description_zh: >-
-  JPSP 投稿：面向Journal of Personality and Social Psychology的学术投稿与评审技能，围绕JPSP 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人格与社会心理学杂志投稿检查"
+description_zh: "JPSP 投稿前最终核对：确认三个栏目中正确的一个及其 Editorial Manager 入口、匿名稿处理、摘要与字数及研究数量上限、JARS 报告和 TOP 二级披露。只做终检，不改正文内容。"
 examples_zh:
-  - 使用JPSP 投稿处理此任务
-  - 帮我将JPSP 投稿应用到当前项目中
+  - "明天要投 JPSP，帮我把匿名稿和 TOP Level 2 披露逐项检查一遍"
+  - "我的稿子该投 ASC、IRGP 还是 PPID？对应的投稿入口和字数上限是什么"
 ---
 
 # Submission Preflight (jpsp-submission)

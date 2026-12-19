@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jams methods for this task
   - Help me apply jams methods to my current project
-name_zh: "JAMS 方法"
-description_zh: >-
-  JAMS 方法：面向Journal of the Academy of Marketing Science的学术投稿与评审技能，围绕JAMS 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《营销科学学会会刊》研究设计"
+description_zh: "让《营销科学学会会刊》（JAMS）稿件的研究设计与主张相匹配，处理构念效度与测量、调查和 SEM 设计、二手数据识别、实验或元分析设计，并压力测试共同方法偏差、内生性和操纵效度等威胁。"
 examples_zh:
-  - 使用JAMS 方法处理此任务
-  - 帮我将JAMS 方法应用到当前项目中
+  - "我的 JAMS 构念量表还没验证效度，帮我完善测量和调查设计"
+  - "我这个 JAMS 论文用横截面问卷下因果结论，帮我改进研究设计并应对共同方法偏差"
 ---
 
 # Research Design, Measurement & Identification (jams-methods)

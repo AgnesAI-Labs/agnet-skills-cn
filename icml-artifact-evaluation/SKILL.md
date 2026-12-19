@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icml artifact evaluation for this task
   - Help me apply icml artifact evaluation to my current project
-name_zh: "ICML 制品评估"
-description_zh: >-
-  ICML 制品评估：面向ICML的学术投稿与评审技能，围绕ICML 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICML 产物评估"
+description_zh: "打包 ICML 产物——代码、数据、模型权重、模拟器、基准、证明脚本、笔记本、匿名仓库和补充代码 ZIP——兼顾双盲评审包与录用后随 PMLR 论文的公开释出，检查匿名性、决策相关性、许可证以及当前规则下 OpenReview 的代码 URL 字段。"
 examples_zh:
-  - 使用ICML 制品评估处理此任务
-  - 帮我将ICML 制品评估应用到当前项目中
+  - "帮我给 ICML 的匿名代码仓库做匿名检查，清理提交记录和本地路径"
+  - "ICML 录用了，OpenReview 的代码 URL 和 PMLR 公开产物该怎么发布"
 ---
 
 # ICML Artifact Evaluation

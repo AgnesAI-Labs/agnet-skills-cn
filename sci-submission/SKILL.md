@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sci submission for this task
   - Help me apply sci submission to my current project
-name_zh: "SCI 投稿"
-description_zh: >-
-  SCI 投稿：面向Science的学术投稿与评审技能，围绕SCI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《科学》投稿检查"
+description_zh: "作为向 Science（AAAS）投稿前的最终闸口，覆盖广泛意义、格式、图表、统计、数据可用性、参考文献和必需提交文件的完整检查清单，并附可直接填写的模板。"
 examples_zh:
-  - 使用SCI 投稿处理此任务
-  - 帮我将SCI 投稿应用到当前项目中
+  - "准备投 Science 了，帮我过一遍投稿前总检查清单"
+  - "帮我检查 Science 投稿文件是否齐全，别被编辑退回"
 ---
 
 # Submission Preflight (sci-submission)

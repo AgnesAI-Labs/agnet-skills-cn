@@ -15,11 +15,10 @@ examples:
   - Use icsme reproducibility for this task
   - Help me apply icsme reproducibility to my current project
 name_zh: "ICSME 可复现性"
-description_zh: >-
-  ICSME 可复现性：面向ICSME的学术投稿与评审技能，围绕ICSME 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "在投稿前和最终版前强化 ICSME 的可复现性与开放科学证据：撰写数据可用性声明、提供匿名但可运行的产物、固定挖掘与 LLM 版本来源、建立论断到证据的映射，并保证论文与产物在 ROSE Festival 徽章评审下保持一致。"
 examples_zh:
-  - 使用ICSME 可复现性处理此任务
-  - 帮我将ICSME 可复现性应用到当前项目中
+  - "帮我写 ICSME 的数据可用性声明并做一份论断到证据的对照表"
+  - "检查我的论文和复现包之间有没有对不上的数字"
 ---
 
 # ICSME Reproducibility

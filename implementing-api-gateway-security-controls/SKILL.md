@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing api gateway security controls for this task
   - Help me apply implementing api gateway security controls to my current project
-name_zh: "实施 API 网关安全控制"
-description_zh: >-
-  实施 API 网关安全控制：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 网关安全控制配置"
+description_zh: "将 Kong、AWS API Gateway、Azure APIM 或 Apigee 配置为集中式安全执行点，覆盖认证校验、限流与配额、按 OpenAPI 做请求校验、IP 白名单、TLS/mTLS 终止以及 WAF 威胁防护。"
 examples_zh:
-  - 使用实施 API 网关安全控制处理此任务
-  - 帮我将实施 API 网关安全控制应用到当前项目中
+  - "在 Kong 上用插件统一给所有微服务接口加上 JWT 校验、限流和 IP 白名单"
+  - "用 OpenAPI 规范在 AWS API Gateway 配置请求校验和请求频率配额"
 ---
 # Implementing API Gateway Security Controls
 

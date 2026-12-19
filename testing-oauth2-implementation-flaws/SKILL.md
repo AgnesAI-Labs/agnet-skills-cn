@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing oauth2 implementation flaws for this task
   - Help me apply testing oauth2 implementation flaws to my current project
-name_zh: "测试 Oauth2 实施 FLAWS"
-description_zh: >-
-  测试 Oauth2 实施 FLAWS：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OAuth 2.0 实现缺陷测试"
+description_zh: "测试 OAuth 2.0 和 OpenID Connect 实现的授权码拦截、redirect_uri 操纵、OAuth 流程 CSRF、令牌泄露、scope 越权和 PKCE 绕过，用 Burp Suite 与 EsPReSSO 扩展探测授权服务器和客户端。"
 examples_zh:
-  - 使用测试 Oauth2 实施 FLAWS处理此任务
-  - 帮我将测试 Oauth2 实施 FLAWS应用到当前项目中
+  - "帮我测试这个 OAuth 授权码流程，看 redirect_uri 校验能不能绕过"
+  - "用 Burp 和 EsPReSSO 检查一下 state 参数和 PKCE 有没有正确实现"
 ---
 # Testing OAuth2 Implementation Flaws
 

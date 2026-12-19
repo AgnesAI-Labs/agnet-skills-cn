@@ -15,11 +15,10 @@ examples:
   - Use icdm supplementary for this task
   - Help me apply icdm supplementary to my current project
 name_zh: "ICDM 补充材料"
-description_zh: >-
-  ICDM 补充材料：面向ICDM的学术投稿与评审技能，围绕ICDM 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "安排 ICDM 论文的补充与附录材料：ICDM 的附录并不算免费空间，10 页 IEEE 双栏上限包含参考文献与附录，需要决定内容留在正文、计入页数的附录，还是放入外部匿名仓库，并准备 Short 论文被缩短时的应急压缩方案。"
 examples_zh:
-  - 使用ICDM 补充材料处理此任务
-  - 帮我将ICDM 补充材料应用到当前项目中
+  - "ICDM 的附录也算在 10 页里，我的证明和额外实验该放哪"
+  - "帮我把 ICDM 的补充材料整理到外部匿名仓库并说明正文该怎么引用"
 ---
 
 # ICDM Supplementary

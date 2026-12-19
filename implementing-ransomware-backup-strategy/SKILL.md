@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing ransomware backup strategy for this task
   - Help me apply implementing ransomware backup strategy to my current project
-name_zh: "实施勒索软件备份策略"
-description_zh: >-
-  实施勒索软件备份策略：勒索软件防护领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件弹性备份策略"
+description_zh: "按 3-2-1-1-0 方法（3 份副本、2 种介质、1 份异地、1 份不可变或气隙、0 恢复错误）设计抵御勒索软件的备份策略，配置与 RPO/RTO 匹配的计划、隔离备份凭据并自动化恢复测试。"
 examples_zh:
-  - 使用实施勒索软件备份策略处理此任务
-  - 帮我将实施勒索软件备份策略应用到当前项目中
+  - "按 3-2-1-1-0 原则帮我设计一套勒索软件打不掉的备份架构，并定好 RPO/RTO"
+  - "怎么隔离备份系统的凭据，并定时自动演练恢复验证 0 错误？"
 ---
 # Implementing Ransomware Backup Strategy
 

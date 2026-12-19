@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting aws cloudtrail anomalies for this task
   - Help me apply detecting aws cloudtrail anomalies to my current project
-name_zh: "检测 AWS Cloudtrail 异常"
-description_zh: >-
-  检测 AWS Cloudtrail 异常：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "AWS CloudTrail 异常检测"
+description_zh: "使用 boto3 查询 AWS CloudTrail 日志，通过统计基线和行为分析识别异常 API 调用模式，发现凭证泄露、权限提升和未授权资源访问。"
 examples_zh:
-  - 使用检测 AWS Cloudtrail 异常处理此任务
-  - 帮我将检测 AWS Cloudtrail 异常应用到当前项目中
+  - "用 boto3 拉取最近的 CloudTrail 事件，建立调用基线并找出异常的 API 调用"
+  - "帮我查 CloudTrail 里有没有新出现的 event source 或异常地域的 API 调用"
 ---
 # Detecting AWS CloudTrail Anomalies
 

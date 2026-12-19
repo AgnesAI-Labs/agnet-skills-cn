@@ -16,11 +16,10 @@ examples:
   - Use smj topic selection for this task
   - Help me apply smj topic selection to my current project
 name_zh: "SMJ 选题定位"
-description_zh: >-
-  SMJ 选题定位：面向Strategic Management Journal的学术投稿与评审技能，围绕SMJ 选题定位提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "检验研究问题是否真正属于战略管理范畴、适合投 SMJ：围绕企业为何不同、为何能维持卓越绩效或竞争优势来检验选题契合度，并打磨问题的战略属性，不负责后续理论或分析。"
 examples_zh:
-  - 使用SMJ 选题定位处理此任务
-  - 帮我将SMJ 选题定位应用到当前项目中
+  - "帮我看看这个研究问题够不够“战略”，适不适合投 SMJ"
+  - "别人说我这篇像管理学而不是战略管理，帮我按 SMJ 选题定位检验一下"
 ---
 
 # Topic Selection & Scope Fit (smj-topic-selection)

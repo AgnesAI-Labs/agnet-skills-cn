@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ijcai experiments for this task
   - Help me apply ijcai experiments to my current project
-name_zh: "IJCAI 实验"
-description_zh: >-
-  IJCAI 实验：面向IJCAI的学术投稿与评审技能，围绕IJCAI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJCAI 实验设计"
+description_zh: "设计或审查 IJCAI、IJCAI-ECAI 论文的实验、基线、消融、统计证据、超参数报告、算力描述、数据集处理、伦理风险和可复现性，把每个主要论断对应到具体图表或证明。"
 examples_zh:
-  - 使用IJCAI 实验处理此任务
-  - 帮我将IJCAI 实验应用到当前项目中
+  - "按 IJCAI 的要求检查我的消融实验和超参数报告够不够完整"
+  - "审稿人嫌基线不够新，帮我按 IJCAI 标准补强实验设计"
 ---
 
 # IJCAI Experiments

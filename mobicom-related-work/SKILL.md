@@ -15,12 +15,11 @@ tags:
 examples:
   - Use mobicom related work for this task
   - Help me apply mobicom related work to my current project
-name_zh: "Mobicom 相关工作"
-description_zh: >-
-  Mobicom 相关工作：面向MobiCom的学术投稿与评审技能，围绕Mobicom 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "MobiCom 相关工作"
+description_zh: "构建或审查 MobiCom 论文的相关工作：扫掠 SIGMOBILE 与网络会议各文献脉络，在 dblp/ACM DL 上核实每篇引用的真实发表 venue 以避免把论文错归到 INFOCOM/SIGCOMM/NSDI，对标当届滚动 cohort，并在双盲约束下自引。"
 examples_zh:
-  - 使用Mobicom 相关工作处理此任务
-  - 帮我将Mobicom 相关工作应用到当前项目中
+  - "帮我按 MobiCom 的 lanes 检查 related work 有没有漏掉最近的 SIGMOBILE 工作"
+  - "这篇引用里把几篇 MobiCom 和 MobiSys 论文搞混了，帮我核对真实发表会议"
 ---
 
 # MobiCom Related Work

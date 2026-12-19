@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfr fit positioning for this task
   - Help me apply jfr fit positioning to my current project
-name_zh: "JFR 契合度定位"
-description_zh: >-
-  JFR 契合度定位：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究期刊匹配"
+description_zh: "判断稿件是否契合《金融研究》并敲定线别：是宏观金融（货币政策、银行、金融稳定、监管）还是微观公司金融，若实质是产业政策、会计或一般管理研究，则建议改投相应期刊。"
 examples_zh:
-  - 使用JFR 契合度定位处理此任务
-  - 帮我将JFR 契合度定位应用到当前项目中
+  - "我这篇讲银行信贷和公司投资的，投《金融研究》算宏观线还是微观线？"
+  - "帮我判断这篇稿子的金融机理够不够《金融研究》的门槛，还是该转投会计或产业期刊？"
 ---
 
 # 匹配度与线别定位（jfr-fit-positioning）

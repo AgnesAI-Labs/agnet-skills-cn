@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ecj tables figures for this task
   - Help me apply ecj tables figures to my current project
-name_zh: "ECJ 表格与图表"
-description_zh: >-
-  ECJ 表格与图表：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志图表规范"
+description_zh: "定稿 The Economic Journal 稿件的表格与图：让每个 exhibit 承载经济学内容、面向通识读者可读且自成一体，规范表注中的单位、样本和设定说明，并决定哪些放正文、哪些放在线附录。"
 examples_zh:
-  - 使用ECJ 表格与图表处理此任务
-  - 帮我将ECJ 表格与图表应用到当前项目中
+  - "帮我精简这篇 EJ 论文的主回归表，只保留读者能一眼看懂经济学含义的列"
+  - "我的 EJ 图表注释太少，按 The Economic Journal 的标准补全单位、样本和设定说明"
 ---
 
 # Tables & Figures (ecj-tables-figures)

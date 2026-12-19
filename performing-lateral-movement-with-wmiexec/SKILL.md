@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing lateral movement with wmiexec for this task
   - Help me apply performing lateral movement with wmiexec to my current project
-name_zh: "执行横向移动 Wmiexec"
-description_zh: >-
-  执行横向移动 Wmiexec：红队评估领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WMIExec 横向移动"
+description_zh: "在授权红队行动中使用 Impacket wmiexec.py、CrackMapExec 和原生 WMI 命令通过 Windows 管理规范远程执行命令，实现不留明显服务痕迹的隐蔽横向移动。"
 examples_zh:
-  - 使用执行横向移动 Wmiexec处理此任务
-  - 帮我将执行横向移动 Wmiexec应用到当前项目中
+  - "用 Impacket wmiexec.py 在域内主机之间做横向移动并执行命令"
+  - "用 CrackMapExec 通过 WMI 批量在目标主机上执行命令并收集输出"
 ---
 # Performing Lateral Movement with WMIExec
 

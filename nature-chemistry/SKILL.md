@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature chemistry for this task
   - Help me apply nature chemistry to my current project
-name_zh: "自然化学"
-description_zh: >-
-  自然化学：面向英文学术期刊的学术投稿与评审技能，围绕自然化学提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·化学》期刊匹配"
+description_zh: "化学稿件是否契合 Nature Chemistry：该刊追求跨化学各领域的观念冲击、新范式或与更广泛科学问题的连接，而非子领域内的常规新颖性，并核对叙事口吻、体例与初筛风险。"
 examples_zh:
-  - 使用自然化学处理此任务
-  - 帮我将自然化学应用到当前项目中
+  - "我的有机合成方法学论文投 Nature Chemistry 需要怎样的概念高度？"
+  - "按 Nature Chemistry 的口吻和体例评估这篇催化研究的匹配度"
 ---
 
 # Nature Chemistry (nature-chemistry)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jse tju topic selection for this task
   - Help me apply jse tju topic selection to my current project
-name_zh: "JSE TJU 选题定位"
-description_zh: >-
-  JSE TJU 选题定位：面向Journal of Systems Engineering的学术投稿与评审技能，围绕JSE TJU 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "系统工程学报选题构造"
+description_zh: "《系统工程学报》的选题与题目收紧：把用某方法研究某行业的想法变成有明确系统边界、互动主体、状态反馈、约束、方法增量、可检验问题和系统级结果的选题。"
 examples_zh:
-  - 使用JSE TJU 选题定位处理此任务
-  - 帮我将JSE TJU 选题定位应用到当前项目中
+  - "我的选题只有方法和行业，帮我按系统六要素收成《系统工程学报》的题目"
+  - "帮我用五句话检查这个选题的系统边界、层级、反馈和可检验问题"
 ---
 
 # 《系统工程学报》选题构造（jse-tju-topic-selection）

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use ectheory literature positioning for this task
   - Help me apply ectheory literature positioning to my current project
-name_zh: "Ectheory 文献定位"
-description_zh: >-
-  Ectheory 文献定位：面向Econometric Theory的学术投稿与评审技能，围绕Ectheory 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "计量经济学理论文献定位"
+description_zh: "把 Econometric Theory 论文的贡献锚定在现有理论前沿：说明你削弱了哪些假设、推广了哪个极限结果、此前什么尚未证明，并按 APA 作者-年份体例在引言中完成定理对定理的定位。"
 examples_zh:
-  - 使用Ectheory 文献定位处理此任务
-  - 帮我将Ectheory 文献定位应用到当前项目中
+  - "帮我写这篇 Econometric Theory 论文的定位段落：我的正则条件比前人弱在哪里"
+  - "审稿人可能说这是某经典结论的特例，帮我按 ET 的 APA 作者-年份引用规范梳理文献对比"
 ---
 
 # Literature Positioning (ectheory-literature-positioning)

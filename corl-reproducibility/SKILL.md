@@ -14,12 +14,11 @@ tags:
 examples:
   - Use corl reproducibility for this task
   - Help me apply corl reproducibility to my current project
-name_zh: "CORL 可复现性"
-description_zh: >-
-  CORL 可复现性：面向CoRL的学术投稿与评审技能，围绕CORL 可复现性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 可复现性"
+description_zh: "提升 CoRL 机器人学习论文的可复现性：固定仿真器和驱动版本、公开训练配置、示教数据与 checkpoint、记录无法复跑的真机硬件配置、说明随机种子策略和评测脚本，并如实声明代码、数据和机器人平台的可用性。"
 examples_zh:
-  - 使用CORL 可复现性处理此任务
-  - 帮我将CORL 可复现性应用到当前项目中
+  - "帮我为 CoRL 论文写清 MuJoCo 版本、种子策略和硬件配置的可复现说明"
+  - "真机实验别人没法复跑，CoRL 的可复现声明该怎么写？"
 ---
 
 # CoRL Reproducibility

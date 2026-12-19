@@ -15,12 +15,11 @@ tags:
 examples:
   - Use fcr literature positioning for this task
   - Help me apply fcr literature positioning to my current project
-name_zh: "FCR 文献定位"
-description_zh: >-
-  FCR 文献定位：面向Field Crops Research的学术投稿与评审技能，围绕FCR 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "大田作物研究文献定位"
+description_zh: "把 Field Crops Research 稿件放进农学与作物科学文献脉络中，论证研究缺口与农艺意义，说明成果具有普适价值而非仅限本地的报告；适合撰写引言、贡献段或回应“已有研究”“重复验证”类审稿意见。"
 examples_zh:
-  - 使用FCR 文献定位处理此任务
-  - 帮我将FCR 文献定位应用到当前项目中
+  - "帮我把这篇小麦田间试验的引言改成面向 FCR 的文献定位，说清研究缺口"
+  - "审稿人说我的研究只是本地重复验证，怎么在文献综述里重新突出贡献？"
 ---
 
 # Literature Positioning (fcr-literature-positioning)

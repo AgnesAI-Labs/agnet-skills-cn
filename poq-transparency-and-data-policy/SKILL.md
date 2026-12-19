@@ -16,12 +16,11 @@ tags:
 examples:
   - Use poq transparency and data policy for this task
   - Help me apply poq transparency and data policy to my current project
-name_zh: "POQ 透明度与数据政策"
-description_zh: >-
-  POQ 透明度与数据政策：面向Public Opinion Quarterly的学术投稿与评审技能，围绕POQ 透明度与数据政策提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公共舆论季刊透明与数据政策"
+description_zh: "准备《公共舆论季刊》（POQ）的透明材料：AAPOR 标准的 Appendix A 披露元素、存入 POQ 哈佛 Dataverse 的复现包和数据可用性声明。该刊要求材料和代码能精确复现所有已发表图表，并在排版前归档。"
 examples_zh:
-  - 使用POQ 透明度与数据政策处理此任务
-  - 帮我将POQ 透明度与数据政策应用到当前项目中
+  - "帮我整理 POQ 的 Appendix A 披露元素和 Dataverse 复现包"
+  - "POQ 要求代码精确复现图表，我的复现包该怎么组织和归档？"
 ---
 
 # Transparency & Data Policy (poq-transparency-and-data-policy)

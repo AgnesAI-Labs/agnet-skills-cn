@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jpsp topic selection for this task
   - Help me apply jpsp topic selection to my current project
-name_zh: "JPSP 选题定位"
-description_zh: >-
-  JPSP 选题定位：面向Journal of Personality and Social Psychology的学术投稿与评审技能，围绕JPSP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人格与社会心理学杂志选题定位"
+description_zh: "判断人格与社会心理学项目是否达到 JPSP 的长篇多研究标准，并选出正确栏目 ASC、IRGP 或 PPID；三个栏目独立编辑，选错栏目容易导致直接改投或拒稿。只做契合度与栏目判断，不负责产出研究点子。"
 examples_zh:
-  - 使用JPSP 选题定位处理此任务
-  - 帮我将JPSP 选题定位应用到当前项目中
+  - "我的社会心理学项目该投 JPSP 的 ASC、IRGP 还是 PPID"
+  - "这个单研究结果够不够 JPSP 的多研究表明标准，还是更适合短报告期刊"
 ---
 
 # Topic Selection & Section Fit (jpsp-topic-selection)

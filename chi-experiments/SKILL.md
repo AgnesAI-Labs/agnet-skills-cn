@@ -14,12 +14,11 @@ tags:
 examples:
   - Use chi experiments for this task
   - Help me apply chi experiments to my current project
-name_zh: "CHI 实验"
-description_zh: >-
-  CHI 实验：面向CHI的学术投稿与评审技能，围绕CHI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM CHI 实验设计"
+description_zh: "设计或审查 ACM CHI 论文背后的人因研究：让证据形式匹配贡献类型、为定量实验做效能分析、让定性研究严谨可审计、规范报告参与者与伦理，并避开 ADR-Data 与 ADR-Method 筛选退稿理由。"
 examples_zh:
-  - 使用CHI 实验处理此任务
-  - 帮我将CHI 实验应用到当前项目中
+  - "帮我审查这篇 CHI 论文的用户实验，是否会让 ADR-Method 筛掉？"
+  - "CHI 的访谈研究怎么报告参与者和伦理信息才够严谨？"
 ---
 
 # CHI Experiments and Studies

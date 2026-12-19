@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nature communications for this task
   - Help me apply nature communications to my current project
-name_zh: "自然 Communications"
-description_zh: >-
-  自然 Communications：面向英文学术期刊的学术投稿与评审技能，围绕自然 Communications提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然·通讯》期刊匹配"
+description_zh: "多学科开放获取稿件是否适合 Nature Communications：该刊定位在 Nature、Science 与专业学会期刊之间，接受扎实完整且对相关学科广泛社区有意义的进展，并说明透明同行评议选项与体例。"
 examples_zh:
-  - 使用自然 Communications处理此任务
-  - 帮我将自然 Communications应用到当前项目中
+  - "我的基因组学论文冲不了 Nature，投 Nature Communications 合适吗？"
+  - "按 Nature Communications 的标准评估这篇论文的完整性、广度和格式"
 ---
 
 # Nature Communications (nature-communications)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use current biology for this task
   - Help me apply current biology to my current project
-name_zh: "Current 生物"
-description_zh: >-
-  Current 生物：面向英文学术期刊的学术投稿与评审技能，围绕Current 生物提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "当代生物学期刊匹配"
+description_zh: "判断一项广义生物学研究是否适合投 Cell Press 的《Current Biology》：该刊覆盖从分子细胞到神经、生态、进化与动物行为，要求给出对专业外生物学家也有吸引力的新颖完整进展，技能梳理选刊定位、框架、方法与证据门槛、体例和桌拒风险。"
 examples_zh:
-  - 使用Current 生物处理此任务
-  - 帮我将Current 生物应用到当前项目中
+  - "我这个跨神经与演化的研究适合投 Current Biology 还是更专门的 Cell Press 子刊？"
+  - "帮我评估这项动物行为研究的新颖性和广度够不够投 Current Biology"
 ---
 
 # Current Biology (current-biology)

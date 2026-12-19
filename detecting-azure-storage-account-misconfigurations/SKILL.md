@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting azure storage account misconfigurations for this task
   - Help me apply detecting azure storage account misconfigurations to my current project
-name_zh: "检测 Azure 存储账户 Misconfigurations"
-description_zh: >-
-  检测 Azure 存储账户 Misconfigurations：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Azure 存储账户配置错误检测"
+description_zh: "使用 azure-mgmt-storage Python SDK 审计 Azure Blob 和 ADLS 存储账户，检查公开访问暴露、弱或长期有效的 SAS 令牌、静态加密缺失、未强制 HTTPS 流量和过期 TLS 版本，并生成带风险评分的报告。"
 examples_zh:
-  - 使用检测 Azure 存储账户 Misconfigurations处理此任务
-  - 帮我将检测 Azure 存储账户 Misconfigurations应用到当前项目中
+  - "审计我订阅下所有 Azure 存储账户的公开访问和 TLS 配置"
+  - "生成一份带风险评分的 Azure Blob 存储配置检查报告"
 ---
 
 # Detecting Azure Storage Account Misconfigurations

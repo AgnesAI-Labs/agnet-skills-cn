@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing access review and certification for this task
   - Help me apply performing access review and certification to my current project
-name_zh: "执行访问评审 Certification"
-description_zh: >-
-  执行访问评审 Certification：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "访问审查与权限认证"
+description_zh: "设计和执行访问审查与认证活动，涵盖审查范围界定、审阅人选择、基于风险的优先级排序、微认证和整改跟踪，验证用户权限与岗位匹配并产出 SOX、HIPAA、PCI DSS 合规证据。"
 examples_zh:
-  - 使用执行访问评审 Certification处理此任务
-  - 帮我将执行访问评审 Certification应用到当前项目中
+  - "帮我设计一套年度访问审查流程，包括审阅人选择和风险分级"
+  - "为 SOX 审计准备访问认证证据，跟踪不恰当权限的整改闭环"
 ---
 # Performing Access Review and Certification
 

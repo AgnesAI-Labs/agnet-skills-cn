@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx video javascript for this task
   - Help me apply telnyx video javascript to my current project
-name_zh: "Telnyx 视频 JavaScript"
-description_zh: >-
-  Telnyx 视频 JavaScript：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 视频会议室（JavaScript）"
+description_zh: "在 JavaScript/Node.js 中通过 Telnyx Video SDK 管理视频房间的创建、查询、更新与移除，支撑浏览器或应用内的实时视频会议。"
 examples_zh:
-  - 使用Telnyx 视频 JavaScript处理此任务
-  - 帮我将Telnyx 视频 JavaScript应用到当前项目中
+  - "用 JavaScript 创建 Telnyx 视频房间并返回加入信息"
+  - "Node.js 里怎么列出和删除 Telnyx 视频会议室"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

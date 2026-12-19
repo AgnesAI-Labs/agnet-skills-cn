@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing api schema validation security for this task
   - Help me apply implementing api schema validation security to my current project
-name_zh: "实施 API 模式校验安全"
-description_zh: >-
-  实施 API 模式校验安全：接口安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "API 模式校验安全实施"
+description_zh: "基于 OpenAPI Specification 与 JSON Schema 在 API 网关运行时和开发阶段（左移）实施请求/响应模式校验，锁定接口契约并拒绝未知字段，防范 SQLi、XSS、XXE 注入，阻断批量赋值与响应数据泄露。"
 examples_zh:
-  - 使用实施 API 模式校验安全处理此任务
-  - 帮我将实施 API 模式校验安全应用到当前项目中
+  - "把这份 OpenAPI 定义接到 API 网关，对请求和响应做 schema 校验并拒绝多余字段"
+  - "在 CI 里加一道 JSON Schema 校验，防止接口接受未定义属性导致批量赋值"
 ---
 
 # Implementing API Schema Validation Security

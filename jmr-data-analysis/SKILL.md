@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jmr data analysis for this task
   - Help me apply jmr data analysis to my current project
-name_zh: "JMR 数据分析"
-description_zh: >-
-  JMR 数据分析：面向Journal of Marketing Research的学术投稿与评审技能，围绕JMR 数据分析提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "营销研究杂志数据分析"
+description_zh: "执行并报告《营销研究杂志》（JMR）稿件的分析：选与设计匹配的估计方法，满足该刊硬性的精确报告要求——精确 p 值、标准误、效应量以及可复现级别的披露。"
 examples_zh:
-  - 使用JMR 数据分析处理此任务
-  - 帮我将JMR 数据分析应用到当前项目中
+  - "JMR 要求表里写精确 p 值、标准误和效应量，帮我把回归结果重新整理"
+  - "审稿人说我的分析支撑不了推断，帮我选对估计方法并补齐复现披露"
 ---
 
 # Data Analysis & Reporting (jmr-data-analysis)

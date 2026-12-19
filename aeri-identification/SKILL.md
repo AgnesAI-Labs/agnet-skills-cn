@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeri identification for this task
   - Help me apply aeri identification to my current project
-name_zh: "AERI 识别"
-description_zh: >-
-  AERI 识别：面向AER Insights的学术投稿与评审技能，围绕AERI 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AER Insights 识别策略"
+description_zh: "强化《美国经济评论：洞察》（AER: Insights）短稿的识别论证：实证设计的因果识别、结构模型的参数识别或实验的处理效应识别，要求用一两句话和一张核心图自洽地辨明可信度，因为短篇幅容不下冗长补救。"
 examples_zh:
-  - 使用AERI 识别处理此任务
-  - 帮我将AERI 识别应用到当前项目中
+  - "AER Insights 篇幅这么短，我的 DID 识别怎么用一张图说清楚？"
+  - "结构模型里这个参数靠什么识别？帮我用审稿人能接受的方式写出来"
 ---
 
 # Identification — Clean Enough to Defend Short (aeri-identification)

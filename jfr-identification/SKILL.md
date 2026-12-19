@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jfr identification for this task
   - Help me apply jfr identification to my current project
-name_zh: "JFR 识别"
-description_zh: >-
-  JFR 识别：面向Journal of Financial Research的学术投稿与评审技能，围绕JFR 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "金融研究识别策略"
+description_zh: "当《金融研究》稿件的因果识别成为瓶颈时，围绕 MPA、资管新规、LPR、注册制等政策冲击、高频货币政策意外、DID、工具变量和断点回归做设计压力测试，并给出该刊偏好的识别优先级。"
 examples_zh:
-  - 使用JFR 识别处理此任务
-  - 帮我将JFR 识别应用到当前项目中
+  - "我的实证只有 OLS 加控制变量，怎么用资管新规做 DID 把因果讲明白？"
+  - "审稿人质疑我的 DID 平行趋势和异质性处理，帮我重做识别设计"
 ---
 
 # 因果识别策略（jfr-identification）

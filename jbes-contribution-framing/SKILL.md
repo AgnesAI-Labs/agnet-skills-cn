@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbes contribution framing for this task
   - Help me apply jbes contribution framing to my current project
-name_zh: "JBES 贡献定位"
-description_zh: >-
-  JBES 贡献定位：面向Journal of Business and Economic Statistics的学术投稿与评审技能，围绕JBES 贡献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《商业与经济统计杂志》贡献凝练"
+description_zh: "将《商业与经济统计杂志》（JBES）方法论文的核心方法贡献收拢成一个兼顾新颖性与实证相关性的明确声明，让处理编辑一眼抓住。"
 examples_zh:
-  - 使用JBES 贡献定位处理此任务
-  - 帮我将JBES 贡献定位应用到当前项目中
+  - "我的 JBES 论文贡献点列了一堆，帮我收拢成一句编辑能抓住的核心贡献"
+  - "审稿人不确定这篇是方法论文还是应用论文，帮我明确 JBES 贡献表述"
 ---
 
 # Contribution Framing (jbes-contribution-framing)

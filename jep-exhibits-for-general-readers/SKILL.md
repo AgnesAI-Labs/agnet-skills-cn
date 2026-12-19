@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jep exhibits for general readers for this task
   - Help me apply jep exhibits for general readers to my current project
-name_zh: "JEP Exhibits General Readers 技能"
-description_zh: >-
-  JEP Exhibits General Readers 技能：面向Journal of Economic Perspectives的学术投稿与评审技能，围绕JEP Exhibits General Readers 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济展望杂志大众图表"
+description_zh: "《经济展望杂志》的图表要面向广泛读者且一目了然：一张图只讲一个论点、图注自足、不用系数表和显著性星号，而是直观展示核心思想。"
 examples_zh:
-  - 使用JEP Exhibits General Readers 技能处理此任务
-  - 帮我将JEP Exhibits General Readers 技能应用到当前项目中
+  - "这张表是从论文里直接搬的回归表，帮我改成 JEP 读者看得懂的图"
+  - "帮我把这些图精简，只保留真正推动文章论点的那几张"
 ---
 
 # Exhibits for General Readers (jep-exhibits-for-general-readers)

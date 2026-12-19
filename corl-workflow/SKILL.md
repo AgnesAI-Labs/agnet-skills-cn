@@ -14,12 +14,11 @@ tags:
 examples:
   - Use corl workflow for this task
   - Help me apply corl workflow to my current project
-name_zh: "CORL 工作流程"
-description_zh: >-
-  CORL 工作流程：面向CoRL的学术投稿与评审技能，围绕CORL 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "CoRL 投稿流程"
+description_zh: "端到端规划 CoRL 投稿周期：5 月底摘要与全文截止、夏季审稿、首轮拒稿风险、8 月单页审稿回复与讨论期、秋季决定、10 月 PMLR camera-ready 到 11 月会议，以及各里程碑之间该做什么。"
 examples_zh:
-  - 使用CORL 工作流程处理此任务
-  - 帮我将CORL 工作流程应用到当前项目中
+  - "帮我按 CoRL 的 5 月截稿到 11 月会议排一份完整时间表"
+  - "CoRL 首轮之后到 rebuttal 之前这段时间该做哪些准备？"
 ---
 
 # CoRL Workflow

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use etp topic selection for this task
   - Help me apply etp topic selection to my current project
-name_zh: "ETP 选题定位"
-description_zh: >-
-  ETP 选题定位：面向Entrepreneurship Theory and Practice的学术投稿与评审技能，围绕ETP 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "创业理论与实践选题定位"
+description_zh: "检验研究问题是否足够「创业核心」以适合 ETP，以及应投 ETP 还是 JBV、SEJ、AMJ 等期刊，看问题是否既关乎新经济活动的创造、又能推进创业理论对话并给出实践启示。"
 examples_zh:
-  - 使用ETP 选题定位处理此任务
-  - 帮我将ETP 选题定位应用到当前项目中
+  - "我这个题目到底是 ETP 论文还是普通管理学期刊的论文？"
+  - "帮我把现在的数据集提炼成 ETP 关心的创业核心问题"
 ---
 
 # Topic Selection (etp-topic-selection)

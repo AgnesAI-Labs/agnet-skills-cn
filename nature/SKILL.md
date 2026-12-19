@@ -13,12 +13,11 @@ tags:
 examples:
   - Use nature for this task
   - Help me apply nature to my current project
-name_zh: "自然"
-description_zh: >-
-  自然：面向英文学术期刊的学术投稿与评审技能，围绕自然提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《自然》期刊匹配"
+description_zh: "稿件能否投 Nature：该刊只选极少数对跨学科科学家都意义非凡的单一决定性突破，几乎全部来稿在送审前被编辑直接拒稿，技能会评估广泛意义门槛、叙事框架与投稿体例。"
 examples_zh:
-  - 使用自然处理此任务
-  - 帮我将自然应用到当前项目中
+  - "导师说这篇论文该冲 Nature，帮我客观评估够不够广泛意义"
+  - "按 Nature 的标准检查这篇稿件的叙事和初筛风险"
 ---
 
 # Nature (nature)

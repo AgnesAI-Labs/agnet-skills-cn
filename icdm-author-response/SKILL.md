@@ -15,12 +15,11 @@ tags:
 examples:
   - Use icdm author response for this task
   - Help me apply icdm author response to my current project
-name_zh: "ICDM 作者回复"
-description_zh: >-
-  ICDM 作者回复：面向ICDM的学术投稿与评审技能，围绕ICDM 作者回复提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDM 审稿回复"
+description_zh: "针对 ICDM 传统上不设 author审稿回复的评审机制做准备：把审稿人可能追问的问题预先回答在提交的 PDF 和引用仓库里，只有在当届开放答复窗口时才起草简短且不破坏匿名的回复。"
 examples_zh:
-  - 使用ICDM 作者回复处理此任务
-  - 帮我将ICDM 作者回复应用到当前项目中
+  - "ICDM 没有 rebuttal，我该怎么在投稿前把审稿人可能问的基线问题写进论文？"
+  - "万一 ICDM 这届开放了作者答复窗口，我该怎么写一份符合匿名要求的简短回复？"
 ---
 
 # ICDM Author Response

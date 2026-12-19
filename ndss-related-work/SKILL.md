@@ -16,11 +16,10 @@ examples:
   - Use ndss related work for this task
   - Help me apply ndss related work to my current project
 name_zh: "NDSS 相关工作"
-description_zh: >-
-  NDSS 相关工作：面向NDSS的学术投稿与评审技能，围绕NDSS 相关工作提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 NDSS 投稿梳理安全文献定位：覆盖安全四大与 PETS、IMC、ACSAC 等专业会议，按机制而非形容词写出与最近邻工作的差异，用 NDSS 开放论文集和 dblp 核实每条引用并在双盲下处理自引。"
 examples_zh:
-  - 使用NDSS 相关工作处理此任务
-  - 帮我将NDSS 相关工作应用到当前项目中
+  - "帮我扫一遍四大安全会议近四年的相关攻击，写清我这篇的差异"
+  - "NDSS 相关工作里自引怎么写才不破坏双盲？顺便核对 dblp 引用"
 ---
 
 # NDSS Related Work

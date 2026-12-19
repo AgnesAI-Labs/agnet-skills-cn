@@ -16,12 +16,11 @@ tags:
 examples:
   - Use earth and planetary science letters for this task
   - Help me apply earth and planetary science letters to my current project
-name_zh: "EARTH Planetary 科学快报"
-description_zh: >-
-  EARTH Planetary 科学快报：面向农业与环境期刊的学术投稿与评审技能，围绕EARTH Planetary 科学快报提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "EPSL 期刊匹配"
+description_zh: "核验地球化学、地球物理、行星过程或古气候等定量固体地球与行星科学稿件是否适合投 Earth and Planetary Science Letters，覆盖过程导向的广泛兴趣门槛、Elsevier 格式规范、投稿前复核与直接拒稿风险。"
 examples_zh:
-  - 使用EARTH Planetary 科学快报处理此任务
-  - 帮我将EARTH Planetary 科学快报应用到当前项目中
+  - "我这篇地幔地球化学定量研究适合投 EPSL 吗？"
+  - "按 Earth and Planetary Science Letters 的要求检查稿件的格式、数据证据和广泛兴趣定位"
 ---
 
 # Earth and Planetary Science Letters (earth-and-planetary-science-letters)

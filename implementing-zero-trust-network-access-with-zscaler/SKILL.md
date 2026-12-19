@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing zero trust network access with zscaler for this task
   - Help me apply implementing zero trust network access with zscaler to my current project
-name_zh: "实施零信任网络访问 Zscaler"
-description_zh: >-
-  实施零信任网络访问 Zscaler：零信任架构领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Zscaler 零信任网络访问"
+description_zh: "用 Zscaler Private Access（ZPA）部署零信任网络访问，通过 App Connector、应用分段和访问策略建立用户到内部应用的按应用连接，并结合身份提供商持续验证，替代传统 VPN。"
 examples_zh:
-  - 使用实施零信任网络访问 Zscaler处理此任务
-  - 帮我将实施零信任网络访问 Zscaler应用到当前项目中
+  - "用 Zscaler ZPA 替换公司的传统 VPN，给内部应用配置按身份访问策略"
+  - "在 ZPA 里部署 App Connector 并配置应用分段和 Okta 身份验证"
 ---
 
 # Implementing Zero Trust Network Access with Zscaler

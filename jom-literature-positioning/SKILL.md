@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jom literature positioning for this task
   - Help me apply jom literature positioning to my current project
-name_zh: "JOM 文献定位"
-description_zh: >-
-  JOM 文献定位：面向Journal of Operations Management的学术投稿与评审技能，围绕JOM 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "运营管理杂志文献定位"
+description_zh: "把《运营管理杂志》（JOM）稿件的文献定位嵌入运营与供应链管理的现实讨论：指出论文参与哪场 OM/SCM 争论、如何区别于解析优化类运营研究，并贴合目标 Department 的使命。"
 examples_zh:
-  - 使用JOM 文献定位处理此任务
-  - 帮我将JOM 文献定位应用到当前项目中
+  - "审稿人问我的 JOM 论文在和什么对话，帮我写一版围绕 OM/SCM 争论的引言"
+  - "我的 JOM 稿件引用偏解析建模文献，帮我把相关工作改为面向实证运营管理对话"
 ---
 
 # Literature Positioning for JOM (jom-literature-positioning)

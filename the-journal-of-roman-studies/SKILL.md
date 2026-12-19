@@ -15,12 +15,11 @@ tags:
 examples:
   - Use the journal of roman studies for this task
   - Help me apply the journal of roman studies to my current project
-name_zh: "期刊 ROMAN 研究"
-description_zh: >-
-  期刊 ROMAN 研究：面向英文人文期刊的学术投稿与评审技能，围绕期刊 ROMAN 研究提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "罗马研究杂志期刊匹配"
+description_zh: "判断罗马史、考古、铭文学、文学与物质文化稿件是否适合投《罗马研究杂志》（JRS）：该刊要求基于一手证据的论证，考察铭文与考古材料、原文语言功底、古典学体例与匿名规范以及投稿前核查事项。"
 examples_zh:
-  - 使用期刊 ROMAN 研究处理此任务
-  - 帮我将期刊 ROMAN 研究应用到当前项目中
+  - "这篇用铭文材料研究罗马帝国行省社会的论文适合投 JRS 吗"
+  - "按《罗马研究杂志》的一手证据要求帮我检查这篇罗马考古稿件的论证"
 ---
 
 # The Journal of Roman Studies (the-journal-of-roman-studies)

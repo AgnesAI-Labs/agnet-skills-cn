@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice advanced java for this task
   - Help me apply telnyx voice advanced java to my current project
-name_zh: "Telnyx 语音高级 Java"
-description_zh: >-
-  Telnyx 语音高级 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 高级语音控制（Java）"
+description_zh: "Java 下使用 Telnyx 高级呼叫控制能力，包括双向 DTMF 发送、SIPREC 录音会话、通话降噪、客户端状态同步和主管控制指令。"
 examples_zh:
-  - 使用Telnyx 语音高级 Java处理此任务
-  - 帮我将Telnyx 语音高级 Java应用到当前项目中
+  - "Java 里怎么向通话发送 DTMF 音和开启降噪"
+  - "用 Java SDK 调 Telnyx 主管控制接口监听坐席通话"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

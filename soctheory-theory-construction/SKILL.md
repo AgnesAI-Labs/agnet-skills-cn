@@ -15,12 +15,11 @@ tags:
 examples:
   - Use soctheory theory construction for this task
   - Help me apply soctheory theory construction to my current project
-name_zh: "Soctheory 理论 Construction"
-description_zh: >-
-  Soctheory 理论 Construction：面向Sociological Theory的学术投稿与评审技能，围绕Soctheory 理论 Construction提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学理论理论构建"
+description_zh: "构建《社会学理论》稿件的理论本身：从已定位的问题出发，转化为界定清楚的概念、明确机制、内部一致的命题与范围条件，让概念之间的关系由机制推出而非直接断言。"
 examples_zh:
-  - 使用Soctheory 理论 Construction处理此任务
-  - 帮我将Soctheory 理论 Construction应用到当前项目中
+  - "帮我把 ST 论文里的命题细化成有概念定义和机制的完整理论"
+  - "我的理论论文有命题但缺少概念界定，按 ST 的构建要求补上"
 ---
 
 # Theory Construction: Concepts, Mechanisms, Propositions (soctheory-theory-construction)

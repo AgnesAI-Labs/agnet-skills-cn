@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing active directory penetration test for this task
   - Help me apply performing active directory penetration test to my current project
-name_zh: "执行活动目录渗透测试"
-description_zh: >-
-  执行活动目录渗透测试：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Active Directory 渗透测试"
+description_zh: "以普通域用户为起点，用 BloodHound、Impacket、Certipy、Rubeus、NetExec 和 Mimikatz 做 Active Directory 渗透测试：枚举域对象、发现攻击路径、利用 Kerberos 弱点、经 ADCS 或 DCSync 提权并演示域控失陷。"
 examples_zh:
-  - 使用执行活动目录渗透测试处理此任务
-  - 帮我将执行活动目录渗透测试应用到当前项目中
+  - "以普通域用户权限对我们公司 AD 做一次授权渗透测试，目标是 Domain Admin"
+  - "用 Certipy 和 Rubeus 检查 ADCS 证书模板和 Kerberos 委派配置问题"
 ---
 
 # Performing Active Directory Penetration Test

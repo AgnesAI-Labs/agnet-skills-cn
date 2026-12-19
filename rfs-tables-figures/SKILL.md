@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rfs tables figures for this task
   - Help me apply rfs tables figures to my current project
-name_zh: "RFS 表格与图表"
-description_zh: >-
-  RFS 表格与图表：面向Review of Financial Studies的学术投稿与评审技能，围绕RFS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RFS 金融研究评论图表制作"
+description_zh: "打磨《金融研究评论》（RFS）正文图表：表格布局、标准误与聚类标注、显著性星号一致性，以及达到发表水准的图形，让每张图表不读正文也能看懂。"
 examples_zh:
-  - 使用RFS 表格与图表处理此任务
-  - 帮我将RFS 表格与图表应用到当前项目中
+  - "帮我改一下 RFS 主表，列太多读不清，标准误和聚类也没标明白"
+  - "这张图太像软件默认输出，帮我按 RFS 发表标准重做"
 ---
 
 # Tables & Figures (rfs-tables-figures)

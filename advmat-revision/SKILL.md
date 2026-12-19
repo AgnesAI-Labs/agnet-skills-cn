@@ -14,12 +14,11 @@ tags:
 examples:
   - Use advmat revision for this task
   - Help me apply advmat revision to my current project
-name_zh: "Advmat 修订"
-description_zh: >-
-  Advmat 修订：面向Advanced Materials的学术投稿与评审技能，围绕Advmat 修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "先进材料审稿回复"
+description_zh: "收到 Advanced Materials 审稿意见和编辑决定后组织逐条回复与稿件修改：区分大修、小修、鼓励重投或转投，优先处理新增表征、对标和稳定性等科学问题，再处理行文表述。"
 examples_zh:
-  - 使用Advmat 修订处理此任务
-  - 帮我将Advmat 修订应用到当前项目中
+  - "Advanced Materials 给了大修，审稿人要求补稳定性和对标数据，回复信怎么组织？"
+  - "编辑拒稿但鼓励重投，我该申诉、重投还是转投其他 Advanced 子刊？"
 ---
 
 # Advanced Materials Revision (advmat-revision)

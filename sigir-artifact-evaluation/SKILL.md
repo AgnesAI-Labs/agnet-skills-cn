@@ -15,12 +15,11 @@ tags:
 examples:
   - Use sigir artifact evaluation for this task
   - Help me apply sigir artifact evaluation to my current project
-name_zh: "SIGIR 制品评估"
-description_zh: >-
-  SIGIR 制品评估：面向SIGIR的学术投稿与评审技能，围绕SIGIR 制品评估提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGIR 产物评估"
+description_zh: "为 SIGIR 投稿打包代码、运行文件、测试集与标注，判断是随全文或短文附带产物还是投 Resources 轨道独立论文，并处理运行文件与 qrels 规范、许可数据表及单双匿名要求。"
 examples_zh:
-  - 使用SIGIR 制品评估处理此任务
-  - 帮我将SIGIR 制品评估应用到当前项目中
+  - "SIGIR 的代码和 qrels 怎么打包？投 Resources 轨道还是放附录？"
+  - "帮我检查检索论文的运行文件和评估脚本是否满足复现要求"
 ---
 
 # SIGIR Artifact Evaluation

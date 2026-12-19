@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ecj writing style for this task
   - Help me apply ecj writing style to my current project
-name_zh: "ECJ 写作风格"
-description_zh: >-
-  ECJ 写作风格：面向THE Economic Journal的学术投稿与评审技能，围绕ECJ 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学杂志写作风格"
+description_zh: "把 The Economic Journal 稿件润色成清晰、通识可读、经济学优先的行文：收紧语气与结构、统一引用与格式惯例，让非本领域的读者也能迅速抓住论证。"
 examples_zh:
-  - 使用ECJ 写作风格处理此任务
-  - 帮我将ECJ 写作风格应用到当前项目中
+  - "帮我把这篇 EJ 稿件的引言改得更简洁直接，先讲清经济学问题再说方法"
+  - "我的 The Economic Journal 草稿太啰嗦、限定词太多，帮我按期刊风格做一轮行文润色"
 ---
 
 # Writing Style & House Conventions (ecj-writing-style)

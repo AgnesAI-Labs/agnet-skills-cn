@@ -18,12 +18,11 @@ tags:
 examples:
   - Use acm siggraph eurographics symposium on computer animation for this task
   - Help me apply acm siggraph eurographics symposium on computer animation to my current project
-name_zh: "ACM Siggraph Eurographics 研讨会计算机动画"
-description_zh: >-
-  ACM Siggraph Eurographics 研讨会计算机动画：面向计算机科学会议的学术投稿与评审技能，围绕ACM Siggraph Eurographics 研讨会计算机动画提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGGRAPH/Eurographics 计算动画会议匹配"
+description_zh: "动画、角色运动、物理仿真、控制、群体与可变形模型方向论文的 SCA 匹配：强调以运动质量和技术机理展示贡献，并覆盖 ACM SIGGRAPH/Eurographics 计算动画研讨会的定位改写、投稿周期核查、审稿回复与桌拒风险。"
 examples_zh:
-  - 使用ACM Siggraph Eurographics 研讨会计算机动画处理此任务
-  - 帮我将ACM Siggraph Eurographics 研讨会计算机动画应用到当前项目中
+  - "我这篇角色运动合成和物理仿真论文适合投 SCA 吗？"
+  - "帮我按 SCA 的口味重写这篇群体动画论文的贡献陈述和运动质量评估"
 ---
 
 # ACM SIGGRAPH/Eurographics Symposium on Computer Animation (SCA)

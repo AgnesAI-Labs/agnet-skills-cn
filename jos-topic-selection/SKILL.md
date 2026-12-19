@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jos topic selection for this task
   - Help me apply jos topic selection to my current project
-name_zh: "JOS 选题定位"
-description_zh: >-
-  JOS 选题定位：面向Journal of Software的学术投稿与评审技能，围绕JOS 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "软件学报选题定位"
+description_zh: "判断研究项目是否契合《软件学报》，还是更适合《计算机学报》《计算机研究与发展》《自动化学报》《电子学报》《计算机科学》或英文会议期刊；给出软件学科定位判据、与兄弟刊的区分测试、栏目与专刊选择及改投信号。"
 examples_zh:
-  - 使用JOS 选题定位处理此任务
-  - 帮我将JOS 选题定位应用到当前项目中
+  - "我的软件工程选题该投《软件学报》还是《计算机研究与发展》，帮我做选刊判断"
+  - "帮我把这个研究项目定位到《软件学报》的软件工程或系统软件栏目，看能不能走专刊"
 ---
 
 # 《软件学报》选题与栏目定位 (Journal of Software Topic Selection)

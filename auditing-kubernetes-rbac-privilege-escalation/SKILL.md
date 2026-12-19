@@ -16,12 +16,11 @@ tags:
 examples:
   - Use auditing kubernetes rbac privilege escalation for this task
   - Help me apply auditing kubernetes rbac privilege escalation to my current project
-name_zh: "审计 Kubernetes RBAC 权限提升"
-description_zh: >-
-  审计 Kubernetes RBAC 权限提升：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes RBAC 提权路径审计"
+description_zh: "用 kubectl auth can-i、rbac-police、kubectl-who-can 和 rakkess 找出 Kubernetes 集群中 RBAC 权限过大的角色和 ServiceAccount 令牌滥用路径，追踪哪些主体可以通过 escalate、bind、impersonate 等权限向 cluster-admin 提权。"
 examples_zh:
-  - 使用审计 Kubernetes RBAC 权限提升处理此任务
-  - 帮我将审计 Kubernetes RBAC 权限提升应用到当前项目中
+  - "用 kubectl auth can-i 和 rbac-police 查哪些 ServiceAccount 能通过 escalate 权限提权到 cluster-admin"
+  - "用 rakkess 列出我有权访问的集群资源，找可利用的 bind 和 impersonate 路径"
 ---
 # Auditing Kubernetes RBAC Privilege Escalation
 

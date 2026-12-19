@@ -14,12 +14,11 @@ tags:
 examples:
   - Use plos biology for this task
   - Help me apply plos biology to my current project
-name_zh: "PLOS 生物"
-description_zh: >-
-  PLOS 生物：面向英文学术期刊的学术投稿与评审技能，围绕PLOS 生物提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PLOS Biology 期刊匹配"
+description_zh: "评估普通生物学稿件是否适合开放获取旗舰刊 PLOS Biology：覆盖从细胞分子到生态、演化、神经和系统生物学，看重科学严谨性、完整性及数据共享与报告透明的编辑文化，并给出定位与直接拒稿风险。"
 examples_zh:
-  - 使用PLOS 生物处理此任务
-  - 帮我将PLOS 生物应用到当前项目中
+  - "我的细胞生物学论文适合投 PLOS Biology 吗"
+  - "帮我按 PLOS Biology 的数据透明和报告规范检查这篇稿件"
 ---
 
 # PLOS Biology (plos-biology)

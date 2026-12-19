@@ -15,11 +15,10 @@ examples:
   - Use pom writing style for this task
   - Help me apply pom writing style to my current project
 name_zh: "POM 写作风格"
-description_zh: >-
-  POM 写作风格：面向Production and Operations Management的学术投稿与评审技能，围绕POM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "修改《生产与运营管理》（POM）稿件行文：把运营问题前置、平衡理论与实践相关性、采用作者—年份引用，并在 32 页上限下规划 e-companion 拆分。只润色文字，不构建模型也不设计图表。"
 examples_zh:
-  - 使用POM 写作风格处理此任务
-  - 帮我将POM 写作风格应用到当前项目中
+  - "我的 POM 论文把运营问题埋太深了，帮我改写成问题前置"
+  - "POM 引用要用 author-year，帮我统一体例并检查 32 页上限"
 ---
 
 # Writing Style (pom-writing-style)

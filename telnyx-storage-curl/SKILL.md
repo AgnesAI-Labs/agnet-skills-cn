@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx storage curl for this task
   - Help me apply telnyx storage curl to my current project
-name_zh: "Telnyx 存储 cURL"
-description_zh: >-
-  Telnyx 存储 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 对象存储（cURL）"
+description_zh: "用 cURL 调用 Telnyx REST API 操作兼容 S3 的 Telnyx Storage API，创建和管理云存储桶（bucket）与对象（object），以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
-  - 使用Telnyx 存储 cURL处理此任务
-  - 帮我将Telnyx 存储 cURL应用到当前项目中
+  - "用 cURL 调用 REST API 创建 Telnyx 对象存储桶并上传一个文件对象"
+  - "用 cURL 调 REST API，列出存储桶里的对象并生成下载链接"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

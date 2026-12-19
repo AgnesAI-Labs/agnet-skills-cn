@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing iec 62443 security zones for this task
   - Help me apply implementing iec 62443 security zones to my current project
-name_zh: "实施 IEC 62443 安全 ZONES"
-description_zh: >-
-  实施 IEC 62443 安全 ZONES：OT/ICS 安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "IEC 62443 安全区域划分"
+description_zh: "按 IEC 62443-3-2 为工业控制系统设计安全区域与通道，包括基于风险的区域划分、目标安全等级（SL-T）分配、通道控制和防火墙微隔离，并用 Purdue 参考模型校验设计。"
 examples_zh:
-  - 使用实施 IEC 62443 安全 ZONES处理此任务
-  - 帮我将实施 IEC 62443 安全 ZONES应用到当前项目中
+  - "按 IEC 62443-3-2 给新建工厂的 OT 网络划分安全区域并分配 SL-T"
+  - "现有 OT 网络是扁平的一张大二层，怎么改造成合规的安全区域和通道？"
 ---
 
 # Implementing IEC 62443 Security Zones

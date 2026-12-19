@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jama peer review revision for this task
   - Help me apply jama peer review revision to my current project
-name_zh: "JAMA 同行评审修订"
-description_zh: >-
-  JAMA 同行评审修订：面向JAMA的学术投稿与评审技能，围绕JAMA 同行评审修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JAMA 审稿意见回复"
+description_zh: "针对 JAMA 修改决定回复编辑与审稿人意见，包括统计审稿人的分析质询，先修改稿件再组织逐条回复和修订说明；不编造新分析，也不夸大改动。"
 examples_zh:
-  - 使用JAMA 同行评审修订处理此任务
-  - 帮我将JAMA 同行评审修订应用到当前项目中
+  - "收到 JAMA 大修决定，帮我先梳理审稿人和统计审稿人的意见再写逐条回复"
+  - "统计审稿人质疑我的亚组分析，帮我起草 JAMA 回复并列出需要重跑的分析"
 ---
 
 # Peer Review & Revision (jama-peer-review-revision)

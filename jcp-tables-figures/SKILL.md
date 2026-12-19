@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcp tables figures for this task
   - Help me apply jcp tables figures to my current project
-name_zh: "JCP 表格与图表"
-description_zh: >-
-  JCP 表格与图表：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志图表制作"
+description_zh: "制作 Journal of Consumer Psychology 稿件的展示材料：各条件均值表、中介与调节路径图、交互效应图，以及按 APA 格式呈现并让心理过程可见的统计报告。"
 examples_zh:
-  - 使用JCP 表格与图表处理此任务
-  - 帮我将JCP 表格与图表应用到当前项目中
+  - "帮我把这篇 JCP 多研究论文的均值表改成带效应量和置信区间的 APA 格式"
+  - "中介结果都写在正文里了，帮我画一张符合 Journal of Consumer Psychology 规范的路径图"
 ---
 
 # Tables & Figures (jcp-tables-figures)

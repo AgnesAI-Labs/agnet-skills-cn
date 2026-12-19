@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ceq workflow for this task
   - Help me apply ceq workflow to my current project
-name_zh: "CEQ 工作流程"
-description_zh: >-
-  CEQ 工作流程：面向China Economic Quarterly的学术投稿与评审技能，围绕CEQ 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "经济学季刊项目流程"
+description_zh: "《经济学(季刊)》稿件写作的路由器：按当前所处阶段（匹配度判断、选题、文献、识别、统计推断、图表、英文摘要、投稿或回复）推荐该用的 ceq-* 子技能，不替代专门技能。"
 examples_zh:
-  - 使用CEQ 工作流程处理此任务
-  - 帮我将CEQ 工作流程应用到当前项目中
+  - "《经济学(季刊)》的稿子不知道该先改识别还是先改英文摘要，下一步做什么？"
+  - "帮我把 CEQ 从选题到回复信的各阶段排个流程"
 ---
 
 # 《经济学(季刊)》工作流（ceq-workflow）

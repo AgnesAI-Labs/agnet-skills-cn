@@ -14,12 +14,11 @@ tags:
 examples:
   - Use nsdi submission for this task
   - Help me apply nsdi submission to my current project
-name_zh: "NSDI 投稿"
-description_zh: >-
-  NSDI 投稿：面向NSDI的学术投稿与评审技能，围绕NSDI 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "NSDI 投稿检查"
+description_zh: "NSDI 上传前的最终审计：对准正确的 HotCRP 站点、美国东部时间 23:59 的摘要与全文截止、正文 12 页上限（参考文献和附录另计）、按轨道执行的匿名要求、每位作者最多 8 篇的限制，以及跨周期重投禁令核查。按不可逆程度排序检查，避免日历和格式失误。"
 examples_zh:
-  - 使用NSDI 投稿处理此任务
-  - 帮我将NSDI 投稿应用到当前项目中
+  - "NSDI 截稿前帮我核对 HotCRP 站点、时区和 12 页格式限制"
+  - "我在 NSDI 八篇作者限额内吗？顺便检查一下双盲和重投规则"
 ---
 
 # NSDI Submission

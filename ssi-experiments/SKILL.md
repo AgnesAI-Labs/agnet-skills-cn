@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ssi experiments for this task
   - Help me apply ssi experiments to my current project
-name_zh: "SSI 实验"
-description_zh: >-
-  SSI 实验：面向Scientia Sinica Informationis的学术投稿与评审技能，围绕SSI 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "中国科学信息科学实验设计"
+description_zh: "为《中国科学：信息科学》（SSI）稿件设计并呈现与主张相称的实验证据，覆盖真实数据与代表性基准、公平对比与统一评测协议、仿真与实测的区分、统计显著性与消融实验，兼顾计算机、控制、通信、微电子等子学科的证据范式。"
 examples_zh:
-  - 使用SSI 实验处理此任务
-  - 帮我将SSI 实验应用到当前项目中
+  - "帮我把这篇 SSI 论文的实验设计过一遍，看证据是否撑得起核心主张"
+  - "投《中国科学：信息科学》的话，对比实验和消融实验该怎么排才能经得起外审"
 ---
 
 # 《中国科学：信息科学》实验设计与呈现（Experiments）

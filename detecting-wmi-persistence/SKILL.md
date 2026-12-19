@@ -14,12 +14,11 @@ tags:
 examples:
   - Use detecting wmi persistence for this task
   - Help me apply detecting wmi persistence to my current project
-name_zh: "检测 WMI 持久化"
-description_zh: >-
-  检测 WMI 持久化：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "WMI 事件订阅持久化检测"
+description_zh: "分析 Sysmon 事件 ID 19、20、21 中恶意的 EventFilter、EventConsumer 与 FilterToConsumerBinding 创建，对照 root\\subscription 和 Autoruns，检测 WMI 事件订阅持久化（T1546.003）。"
 examples_zh:
-  - 使用检测 WMI 持久化处理此任务
-  - 帮我将检测 WMI 持久化应用到当前项目中
+  - "分析 Sysmon 的 19/20/21 事件，找出可疑的 WMI 事件订阅持久化"
+  - "用 Autoruns 和 root\\subscription 命名空间核对有没有恶意的 WMI FilterToConsumerBinding"
 ---
 
 # Detecting WMI Persistence

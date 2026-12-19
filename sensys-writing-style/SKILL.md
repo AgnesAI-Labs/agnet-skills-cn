@@ -14,12 +14,11 @@ tags:
 examples:
   - Use sensys writing style for this task
   - Help me apply sensys writing style to my current project
-name_zh: "Sensys 写作风格"
-description_zh: >-
-  Sensys 写作风格：面向SenSys的学术投稿与评审技能，围绕Sensys 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SenSys 写作风格"
+description_zh: "起草或修订 SenSys 论文的摘要、引言和系统章节，在双栏篇幅内建立从传感痛点、机制到实测行为的叙事，把可构建系统放到首页，用数字而非形容词报告能耗与延迟，并让每条论断对应测量。"
 examples_zh:
-  - 使用Sensys 写作风格处理此任务
-  - 帮我将Sensys 写作风格应用到当前项目中
+  - "按 SenSys 风格帮我重写摘要和引言，突出实测能耗数字"
+  - "这篇嵌入式系统论文的系统和评估章节怎么写出 SenSys 的味道"
 ---
 
 # SenSys Writing Style

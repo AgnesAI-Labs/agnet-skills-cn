@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing ticketing system for incidents for this task
   - Help me apply implementing ticketing system for incidents to my current project
-name_zh: "实施 Ticketing 系统 Incidents"
-description_zh: >-
-  实施 Ticketing 系统 Incidents：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "安全事件工单与 SLA 管理"
+description_zh: "打通 SIEM 告警与 ServiceNow、Jira、TheHive 的事件工单流程，实现自动化建单、分派路由、SLA 跟踪与升级机制，并为合规要求和事后复盘保留结构化的处理记录。"
 examples_zh:
-  - 使用实施 Ticketing 系统 Incidents处理此任务
-  - 帮我将实施 Ticketing 系统 Incidents应用到当前项目中
+  - "把 Splunk 告警按严重级别自动在 ServiceNow 里建事件工单并配置 SLA 升级"
+  - "设计一套安全事件分类分级和工单字段，接到 Jira Service Management"
 ---
 # Implementing Ticketing System for Incidents
 

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use implementing security information sharing with stix2 for this task
   - Help me apply implementing security information sharing with stix2 to my current project
-name_zh: "实施安全信息共享 Stix2"
-description_zh: >-
-  实施安全信息共享 Stix2：威胁情报领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "STIX 2.1 威胁情报共享"
+description_zh: "使用 Python 的 stix2 库创建、校验和共享 STIX 2.1 威胁情报对象（指标、恶意软件、攻击活动、关系和 bundle），并通过 TAXII 2.1 发布或消费，适用于构建结构化 IOC 情报交换与情报平台对接。"
 examples_zh:
-  - 使用实施安全信息共享 Stix2处理此任务
-  - 帮我将实施安全信息共享 Stix2应用到当前项目中
+  - "用 stix2 把一批 IOC 和关联的恶意软件家族打包成 STIX 2.1 bundle"
+  - "把我们的指标通过 TAXII 2.1 发布给合作方，顺便建好关系和攻击活动对象"
 ---
 
 # Implementing Security Information Sharing with STIX 2.1

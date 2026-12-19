@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx tts python for this task
   - Help me apply telnyx tts python to my current project
-name_zh: "Telnyx TTS Python 接口"
-description_zh: >-
-  Telnyx TTS Python 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 文本转语音（Python）"
+description_zh: "用 Python SDK 调用 Telnyx 文本转语音接口，可选用 Telnyx 或 AWS、Azure、ElevenLabs、MiniMax、Resemble、Rime、xAI 等服务商生成语音，返回 base64 音频或二进制流，并可列出各服务商音色。"
 examples_zh:
-  - 使用Telnyx TTS Python 接口处理此任务
-  - 帮我将Telnyx TTS Python 接口应用到当前项目中
+  - "用 Python 调 Telnyx 文本转语音生成一段中文语音并返回 base64 音频"
+  - "列出 ElevenLabs 在 Telnyx 上可用的语音音色"
 ---
 
 # Telnyx Text-to-Speech - Python

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx webrtc python for this task
   - Help me apply telnyx webrtc python to my current project
-name_zh: "Telnyx WebRTC Python 接口"
-description_zh: >-
-  Telnyx WebRTC Python 接口：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx WebRTC 凭据管理（Python）"
+description_zh: "用 Python SDK 管理 Telnyx WebRTC 凭据与移动推送通知设置，包括生成凭据、查询和撤销，用于软电话应用的后端配置。"
 examples_zh:
-  - 使用Telnyx WebRTC Python 接口处理此任务
-  - 帮我将Telnyx WebRTC Python 接口应用到当前项目中
+  - "用 Python SDK 生成 WebRTC 凭据并查看列表"
+  - "Python 里怎么配置 Telnyx 的推送通知设置"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

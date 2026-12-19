@@ -15,12 +15,11 @@ tags:
 examples:
   - Use aaag review process for this task
   - Help me apply aaag review process to my current project
-name_zh: "AAAG 审稿流程"
-description_zh: >-
-  AAAG 审稿流程：面向Annals of the American Association of Geographers的学术投稿与评审技能，围绕AAAG 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国地理学家协会会刊审稿流程"
+description_zh: "说明《美国地理学家协会会刊》如何评审稿件：按四个领域分派学科编辑、双匿名评审、1–3 位审稿人（其中一位为编辑或其代表）、决定类别以及哪些情况会被直接拒稿。适合投稿前预判审稿意见或解释决定信。"
 examples_zh:
-  - 使用AAAG 审稿流程处理此任务
-  - 帮我将AAAG 审稿流程应用到当前项目中
+  - "投稿 Annals 前想了解一下它的双匿名审稿流程和 desk reject 的常见原因"
+  - "我这篇稿子应该选 Annals 的哪个领域，审稿人和决定流程会有什么不同？"
 ---
 
 # Review Process (aaag-review-process)

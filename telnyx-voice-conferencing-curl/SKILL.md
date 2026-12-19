@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice conferencing curl for this task
   - Help me apply telnyx voice conferencing curl to my current project
-name_zh: "Telnyx 语音会议 cURL"
-description_zh: >-
-  Telnyx 语音会议 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 电话会议（cURL）"
+description_zh: "用 curl 调用 Telnyx 会议接口，创建和管理电话会议、呼叫队列与多方会话，适合呼叫中心和多方会议应用。"
 examples_zh:
-  - 使用Telnyx 语音会议 cURL处理此任务
-  - 帮我将Telnyx 语音会议 cURL应用到当前项目中
+  - "用 curl 创建一个多方电话会议并邀请号码加入"
+  - "帮我用 curl 把呼叫排进队列并管理会议参与者"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

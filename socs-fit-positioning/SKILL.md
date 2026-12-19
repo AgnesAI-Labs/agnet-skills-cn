@@ -15,12 +15,11 @@ tags:
 examples:
   - Use socs fit positioning for this task
   - Help me apply socs fit positioning to my current project
-name_zh: "SOCS 契合度定位"
-description_zh: >-
-  SOCS 契合度定位：面向Sociological Studies的学术投稿与评审技能，围绕SOCS 契合度定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "社会学研究匹配定位"
+description_zh: "在动笔前判断稿件是否对口《社会学研究》：区分真正的社会学问题意识与经济学的政策评估写法，把以 CGSS、CFPS、CLDS 数据做净效应、落点是政策建议的稿子识别出来并建议转投经济或跨学科期刊。"
 examples_zh:
-  - 使用SOCS 契合度定位处理此任务
-  - 帮我将SOCS 契合度定位应用到当前项目中
+  - "帮我判断这篇用 CFPS 做的稿子算社会学论文还是政策评估"
+  - "我的落点全是政策建议，帮我看看适不适合投《社会学研究》"
 ---
 
 # 匹配度与定位（socs-fit-positioning）

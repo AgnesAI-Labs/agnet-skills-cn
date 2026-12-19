@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing soar playbook for phishing for this task
   - Help me apply implementing soar playbook for phishing to my current project
-name_zh: "实施 SOAR 手册钓鱼"
-description_zh: >-
-  实施 SOAR 手册钓鱼：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "钓鱼邮件 SOAR 响应剧本"
+description_zh: "通过 Splunk SOAR（Phantom）REST API 自动化钓鱼事件响应：解析可疑邮件的信头与正文，创建 SOAR 容器并挂载发件人、URL、IP、文件哈希等失陷指标，触发调查剧本并轮询处置结果。"
 examples_zh:
-  - 使用实施 SOAR 手册钓鱼处理此任务
-  - 帮我将实施 SOAR 手册钓鱼应用到当前项目中
+  - "用 Splunk SOAR REST API 把用户上报的钓鱼邮件创建成容器并挂上 IOC 触发剧本"
+  - "自动解析钓鱼邮件的发件人、URL 和附件哈希然后交给 SOAR 调查"
 ---
 
 

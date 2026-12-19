@@ -14,12 +14,11 @@ tags:
 examples:
   - Use art history for this task
   - Help me apply art history to my current project
-name_zh: "艺术历史"
-description_zh: >-
-  艺术历史：面向英文人文期刊的学术投稿与评审技能，围绕艺术历史提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "Art History 期刊匹配"
+description_zh: "判断艺术史稿件是否适合投《艺术史》（Art History，英国艺术史协会期刊）：该刊以理论与方法批判性参与为特色，要求原创论证与细致作品分析结合、掌握一手文献；覆盖芝加哥格式、图像版权、投稿前官方核对和初审拒稿提示。"
 examples_zh:
-  - 使用艺术历史处理此任务
-  - 帮我将艺术历史应用到当前项目中
+  - "我这篇社会艺术史文章投 Art History 合不合适，还是只适合更传统的期刊？"
+  - "帮我按 Art History 的定位检查稿件里的理论对话和一手文献够不够"
 ---
 
 # Art History (art-history)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use research and development management for this task
   - Help me apply research and development management to my current project
-name_zh: "研究发展管理"
-description_zh: >-
-  研究发展管理：面向中文社会科学期刊的学术投稿与评审技能，围绕研究发展管理提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "研究与发展管理期刊匹配"
+description_zh: "对接《研究与发展管理》（复旦大学主办的研发与创新管理双月刊）：判断稿件是否契合企业研发、开放式创新、知识管理、创新网络、产学研合作、技术转移或数字化研发等方向，并说明 200 字以上中文摘要、当页脚注、5000 字篇幅和三审三校等要求。"
 examples_zh:
-  - 使用研究发展管理处理此任务
-  - 帮我将研究发展管理应用到当前项目中
+  - "这篇企业开放式创新的稿子适不适合投《研究与发展管理》？"
+  - "按《研究与发展管理》要求把中文摘要补到 200 字以上并加上中图分类号"
 ---
 
 # 《研究与发展管理》投稿（research-and-development-management）

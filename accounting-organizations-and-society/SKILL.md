@@ -15,12 +15,11 @@ tags:
 examples:
   - Use accounting organizations and society for this task
   - Help me apply accounting organizations and society to my current project
-name_zh: "会计组织学会"
-description_zh: >-
-  会计组织学会：面向英文社会科学期刊的学术投稿与评审技能，围绕会计组织学会提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "会计组织与社会期刊匹配"
+description_zh: "判断会计稿件是否适合投 Accounting, Organizations and Society（AOS）：该刊主攻解释性、批判性与行为会计研究，要求把会计放在社会、组织与制度情境中考察而非纯资本市场检验；技能帮助确定契合度、理论框架、证据标准与桌拒风险。"
 examples_zh:
-  - 使用会计组织学会处理此任务
-  - 帮我将会计组织学会应用到当前项目中
+  - "我这篇用批判视角研究会计实践的组织社会学论文适合投 AOS 吗？"
+  - "AOS 审稿偏理论和定性，我这篇档案式实证还值得试吗？"
 ---
 
 # Accounting, Organizations and Society (accounting-organizations-and-society)

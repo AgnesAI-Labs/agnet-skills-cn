@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx account go for this task
   - Help me apply telnyx account go to my current project
-name_zh: "Telnyx 账户 Go"
-description_zh: >-
-  Telnyx 账户 Go：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户账单与审计（Go）"
+description_zh: "用 Telnyx Go SDK 查看账户余额、发起付款、获取发票、管理 webhook，并检索审计日志与明细记录。"
 examples_zh:
-  - 使用Telnyx 账户 Go处理此任务
-  - 帮我将Telnyx 账户 Go应用到当前项目中
+  - "用 Go SDK 查询 Telnyx 账户余额和已付款项"
+  - "在 Go 里把 Telnyx 账户的 webhook 地址改成新域名"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

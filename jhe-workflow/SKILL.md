@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jhe workflow for this task
   - Help me apply jhe workflow to my current project
-name_zh: "JHE 工作流程"
-description_zh: >-
-  JHE 工作流程：面向Journal of Health Economics的学术投稿与评审技能，围绕JHE 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JHE 健康经济学杂志项目流程"
+description_zh: "帮助在《健康经济学杂志》（JHE）投稿各阶段选择下一个 jhe-* 子技能：从选题、识别、模型、稳健性、图表、写作、复现包、投稿到审稿回复的路由。"
 examples_zh:
-  - 使用JHE 工作流程处理此任务
-  - 帮我将JHE 工作流程应用到当前项目中
+  - "目标 JHE，我刚定完选题，接下来该走哪个技能？"
+  - "帮我排一下 JHE 投稿从选题到审稿回复的步骤"
 ---
 
 # JHE Workflow Router (jhe-workflow)

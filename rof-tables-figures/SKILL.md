@@ -15,12 +15,11 @@ tags:
 examples:
   - Use rof tables figures for this task
   - Help me apply rof tables figures to my current project
-name_zh: "ROF 表格与图表"
-description_zh: >-
-  ROF 表格与图表：面向Review of Finance的学术投稿与评审技能，围绕ROF 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RoF 金融评论图表制作"
+description_zh: "在 60 页总篇幅上限内设计《金融评论》（RoF）的图表：实证金融主表、理论图、稳健性表和样本描述表，要求面板自解释、注释完整并兼顾复现友好。"
 examples_zh:
-  - 使用ROF 表格与图表处理此任务
-  - 帮我将ROF 表格与图表应用到当前项目中
+  - "RoF 稿件快到 60 页了，帮我精简并重排图表"
+  - "帮我给 RoF 的实证主表加上完整的标准误和注释，让它不看正文也能读懂"
 ---
 
 # Review of Finance Tables And Figures

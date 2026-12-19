@@ -17,12 +17,11 @@ tags:
 examples:
   - Use implementing azure ad privileged identity management for this task
   - Help me apply implementing azure ad privileged identity management to my current project
-name_zh: "实施 Azure AD 特权身份管理"
-description_zh: >-
-  实施 Azure AD 特权身份管理：身份与访问管理领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Entra 特权身份管理配置"
+description_zh: "配置 Microsoft Entra Privileged Identity Management（PIM），把常驻高权限分配转为需要理由、MFA 和审批的限时激活角色，覆盖 Entra 角色、Azure 资源角色和 PIM for Groups，并配置访问评审。"
 examples_zh:
-  - 使用实施 Azure AD 特权身份管理处理此任务
-  - 帮我将实施 Azure AD 特权身份管理应用到当前项目中
+  - "把全局管理员从永久分配改成 PIM 符合条件角色，要求 MFA、审批和 4 小时时限"
+  - "审计 Azure 订阅的 Owner 角色分配，用 PIM 加上访问评审和到期时间"
 ---
 
 # Implementing Azure AD Privileged Identity Management

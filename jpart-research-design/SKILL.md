@@ -16,11 +16,10 @@ examples:
   - Use jpart research design for this task
   - Help me apply jpart research design to my current project
 name_zh: "JPART 研究设计"
-description_zh: >-
-  JPART 研究设计：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 研究设计提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "为 JPART 稿件辩护研究设计：涵盖针对公职人员与公众的调查、实验室和田野实验，因果观察设计、多层结构与混合方法，需把设计与理论相连并回应最大替代解释和预分析计划要求。"
 examples_zh:
-  - 使用JPART 研究设计处理此任务
-  - 帮我将JPART 研究设计应用到当前项目中
+  - "审稿人质疑我的 JPART 公务员调查实验的外在效度，帮我完善设计"
+  - "帮我为 JPART 稿件准备预分析计划和识别论证"
 ---
 
 # Research Design (jpart-research-design)

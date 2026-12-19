@@ -16,11 +16,10 @@ examples:
   - Use jpart review process for this task
   - Help me apply jpart review process to my current project
 name_zh: "JPART 审稿流程"
-description_zh: >-
-  JPART 审稿流程：面向Journal of Public Administration Research and Theory的学术投稿与评审技能，围绕JPART 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 JPART 如何评审稿件：双盲评审、基于理论与契合度的编辑预审、拒稿或返修或录用的决定类别，以及 PMRA 与牛津大学出版社的编辑背景，帮助预判评审方式并调整稿件。"
 examples_zh:
-  - 使用JPART 审稿流程处理此任务
-  - 帮我将JPART 审稿流程应用到当前项目中
+  - "投 JPART 前想了解它的双盲评审和编辑预审标准"
+  - "JPART 被拒了，帮我看决定信属于哪种拒稿并规划下一步"
 ---
 
 # Review Process (jpart-review-process)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use acmmm writing style for this task
   - Help me apply acmmm writing style to my current project
-name_zh: "ACMMM 写作风格"
-description_zh: >-
-  ACMMM 写作风格：面向ACM MM的学术投稿与评审技能，围绕ACMMM 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 写作规范"
+description_zh: "按 ACM MM 的文风修订稿件：第一页就把跨模态贡献立起来，把图片、视频、音频作为证据而非装饰，让融合机制成为可见主张，并把论证压缩进 6–8 页 sigconf 正文、仅让参考文献溢出。"
 examples_zh:
-  - 使用ACMMM 写作风格处理此任务
-  - 帮我将ACMMM 写作风格应用到当前项目中
+  - "帮我改写 ACM MM 摘要和引言，让第一页就显出多媒体贡献"
+  - "正文只有 8 页，怎么把这段论证压缩又不丢关键证据？"
 ---
 
 # ACM MM Writing Style

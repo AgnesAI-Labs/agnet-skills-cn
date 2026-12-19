@@ -14,12 +14,11 @@ tags:
 examples:
   - Use siggraph experiments for this task
   - Help me apply siggraph experiments to my current project
-name_zh: "Siggraph 实验"
-description_zh: >-
-  Siggraph 实验：面向SIGGRAPH的学术投稿与评审技能，围绕Siggraph 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "SIGGRAPH 实验设计"
+description_zh: "设计或审查 SIGGRAPH / TOG 论文的评估，覆盖与最强前人方法的正面对比、消融、带硬件说明的性能与计时报告、图像几何质量指标和感知用户研究，使证据形态匹配图形学主张。"
 examples_zh:
-  - 使用Siggraph 实验处理此任务
-  - 帮我将Siggraph 实验应用到当前项目中
+  - "帮我审查这篇 SIGGRAPH 评估，对比基线和消融够不够"
+  - "按 SIGGRAPH 的要求补感知用户研究和带硬件说明的计时"
 ---
 
 # SIGGRAPH Experiments

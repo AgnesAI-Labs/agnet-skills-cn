@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jfqa topic selection for this task
   - Help me apply jfqa topic selection to my current project
-name_zh: "JFQA 选题定位"
-description_zh: >-
-  JFQA 选题定位：面向Journal of Financial and Quantitative Analysis的学术投稿与评审技能，围绕JFQA 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "JFQA 金融与定量分析杂志选题定位"
+description_zh: "在花 350 美元投稿费前判断研究问题是否适合《金融与定量分析杂志》（JFQA）：覆盖理论与实证金融经济学，包括公司金融、投资、资本市场、金融机构及定量方法，考察范围契合度与量化证据门槛。"
 examples_zh:
-  - 使用JFQA 选题定位处理此任务
-  - 帮我将JFQA 选题定位应用到当前项目中
+  - "这个题目够不够 JFQA 的定量证据标准，还是换别的期刊更稳妥？"
+  - "我的文章偏理论，投 JFQA 合不合适？帮我看看它的收录范围"
 ---
 
 # JFQA Topic Selection (jfqa-topic-selection)

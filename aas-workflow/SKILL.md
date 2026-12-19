@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aas workflow for this task
   - Help me apply aas workflow to my current project
-name_zh: "AAS 工作流程"
-description_zh: >-
-  AAS 工作流程：面向ACTA Automatica Sinica的学术投稿与评审技能，围绕AAS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "自动化学报投稿流程"
+description_zh: "把《自动化学报》一次完整投稿编排成从选题定位、写作、实验、匿名投稿、双盲三审、多轮退修到录用定稿的流水线，给出各阶段准入准出、里程碑和常见延误点，并指明每个节点该用哪个自动化学报子技能，避免作者承诺漏交、双盲泄露或退修超期。"
 examples_zh:
-  - 使用AAS 工作流程处理此任务
-  - 帮我将AAS 工作流程应用到当前项目中
+  - "帮我排一份投《自动化学报》的完整时间线，从选题到见刊"
+  - "我刚开始准备自动化学报投稿，现在该先做哪一步，后面依次要用哪些技能？"
 ---
 
 # 《自动化学报》投稿全流程编排

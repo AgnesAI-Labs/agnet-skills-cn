@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jbv tables figures for this task
   - Help me apply jbv tables figures to my current project
-name_zh: "JBV 表格与图表"
-description_zh: >-
-  JBV 表格与图表：面向Journal of Business Venturing的学术投稿与评审技能，围绕JBV 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "企业创业杂志图表制作"
+description_zh: "按 Elsevier 体例制作或清理 Journal of Business Venturing 稿件的描述统计表、相关矩阵、生存曲线、交互效应图、过程模型和定性数据结构；属于后期打磨，创业机制或识别尚未定稿时不建议先用。"
 examples_zh:
-  - 使用JBV 表格与图表处理此任务
-  - 帮我将JBV 表格与图表应用到当前项目中
+  - "帮我把这篇 JBV 创业论文的生存曲线和交互图统一成 Elsevier 的图表样式"
+  - "定性访谈材料怎么做成 Journal of Business Venturing 里那种过程模型图？"
 ---
 
 # Tables & Figures (jbv-tables-figures)

@@ -17,12 +17,11 @@ tags:
 examples:
   - Use reverse engineering ios app with frida for this task
   - Help me apply reverse engineering ios app with frida to my current project
-name_zh: "逆向工程 iOS 应用 FRIDA"
-description_zh: >-
-  逆向工程 iOS 应用 FRIDA：移动安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Frida 逆向 iOS 应用"
+description_zh: "用 Frida 动态插桩对 iOS 应用做授权逆向分析，跟踪 Objective-C/Swift 方法调用、提取加密密钥和 API 秘密、绕过越狱检测与反调试，理解混淆逻辑或运行时数据。"
 examples_zh:
-  - 使用逆向工程 iOS 应用 FRIDA处理此任务
-  - 帮我将逆向工程 iOS 应用 FRIDA应用到当前项目中
+  - "用 Frida 在越狱设备上 hook 这个 App 的加密函数，把密钥打印出来"
+  - "帮我写个 Frida 脚本绕过这个 iOS 应用的越狱检测并跟踪网络请求参数"
 ---
 # Reverse Engineering iOS App with Frida
 

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use testing for open redirect vulnerabilities for this task
   - Help me apply testing for open redirect vulnerabilities to my current project
-name_zh: "测试开放 Redirect 漏洞"
-description_zh: >-
-  测试开放 Redirect 漏洞：Web 应用安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "开放重定向漏洞测试"
+description_zh: "识别并利用开放重定向漏洞：分析 next、url、redirect、return、goto 等 URL 参数，尝试各种绕过技巧，并用 Burp Collaborator 验证，可串联钓鱼或令牌窃取利用链。"
 examples_zh:
-  - 使用测试开放 Redirect 漏洞处理此任务
-  - 帮我将测试开放 Redirect 漏洞应用到当前项目中
+  - "检查登录后的跳转参数有没有开放重定向漏洞"
+  - "测试这个 OAuth 接口的 redirect_uri 校验，看能不能跳转到外部域名"
 ---
 
 # Testing for Open Redirect Vulnerabilities

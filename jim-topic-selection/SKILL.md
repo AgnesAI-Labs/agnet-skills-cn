@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jim topic selection for this task
   - Help me apply jim topic selection to my current project
-name_zh: "JIM 选题定位"
-description_zh: >-
-  JIM 选题定位：面向Journal of International Marketing的学术投稿与评审技能，围绕JIM 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "国际营销学杂志选题定位"
+description_zh: "考察研究问题是否把跨国维度作为 JIM 的理论核心而非背景，并比较 JIM 与 JIBS、IMR、JWB、Journal of Marketing 等期刊的契合度。"
 examples_zh:
-  - 使用JIM 选题定位处理此任务
-  - 帮我将JIM 选题定位应用到当前项目中
+  - "这个题目拿掉国家差异后还讲得通，帮我判断它还能不能投 JIM"
+  - "帮我测试这个多国数据集里哪个研究问题才真正达到 JIM 的跨国理论门槛"
 ---
 
 # Topic Selection (jim-topic-selection)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnas submission for this task
   - Help me apply pnas submission to my current project
-name_zh: "PNAS 投稿"
-description_zh: >-
-  PNAS 投稿：面向PNAS的学术投稿与评审技能，围绕PNAS 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS 投稿检查"
+description_zh: "作为投 PNAS 前的最终预检，把意义、投稿赛道、Significance Statement、摘要、分类与关键词、图表、统计、数据、参考文献和必需文件逐项过一遍，附检查清单和 PNAS 投稿信模板，并给出能否提交的结论。"
 examples_zh:
-  - 使用PNAS 投稿处理此任务
-  - 帮我将PNAS 投稿应用到当前项目中
+  - "帮我在上传前对 PNAS 稿件做一遍完整 preflight，并告诉我能不能投"
+  - "帮我检查 PNAS 投稿必需文件是否齐全，并起草投稿信"
 ---
 
 # Submission Preflight (pnas-submission)

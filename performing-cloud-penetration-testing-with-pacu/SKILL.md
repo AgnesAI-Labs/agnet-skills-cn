@@ -15,12 +15,11 @@ tags:
 examples:
   - Use performing cloud penetration testing with pacu for this task
   - Help me apply performing cloud penetration testing with pacu to my current project
-name_zh: "执行云渗透测试 PACU"
-description_zh: >-
-  执行云渗透测试 PACU：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Pacu AWS 云渗透测试"
+description_zh: "在授权 AWS 渗透测试中用开源框架 Pacu 枚举 IAM 配置、扫描权限提升路径、测试数据访问和横向移动，评估被泄露凭据的影响范围并验证 IAM 策略、SCP 和权限边界是否有效。"
 examples_zh:
-  - 使用执行云渗透测试 PACU处理此任务
-  - 帮我将执行云渗透测试 PACU应用到当前项目中
+  - "用 Pacu 以受限测试凭据模拟 AWS 凭据泄露，枚举可提权的路径"
+  - "用 Pacu 评估这组泄露的 AWS 凭据能造成多大影响"
 ---
 
 # Performing Cloud Penetration Testing with Pacu

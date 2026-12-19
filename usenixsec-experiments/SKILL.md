@@ -14,12 +14,11 @@ tags:
 examples:
   - Use usenixsec experiments for this task
   - Help me apply usenixsec experiments to my current project
-name_zh: "Usenixsec 实验"
-description_zh: >-
-  Usenixsec 实验：面向USENIX Security的学术投稿与评审技能，围绕Usenixsec 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "USENIX Security 实验设计"
+description_zh: "设计与审计 USENIX Security 论文的评估：实验要忠于威胁模型，涉及防御时要有自适应攻击者分析，检测与测量研究要严谨处理误报率和观测点差异，在真实系统上的伦理实验需合规，并使用诚实的基线。"
 examples_zh:
-  - 使用Usenixsec 实验处理此任务
-  - 帮我将Usenixsec 实验应用到当前项目中
+  - "审稿人说我的 USENIX Security 防御评估没考虑自适应攻击者，该怎么补实验？"
+  - "帮我检查测量类安全论文的误报率和 vantage point 处理是否够严谨"
 ---
 
 # USENIX Security Experiments

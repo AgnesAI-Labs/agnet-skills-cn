@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm ieee international conference on human robot interaction for this task
   - Help me apply acm ieee international conference on human robot interaction to my current project
-name_zh: "ACM IEEE 国际会议人机 ROBOT 交互"
-description_zh: >-
-  ACM IEEE 国际会议人机 ROBOT 交互：面向计算机科学会议的学术投稿与评审技能，围绕ACM IEEE 国际会议人机 ROBOT 交互提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM/IEEE HRI 人机机器人交互会议匹配"
+description_zh: "判断人机机器人交互、社交机器人、协作机器人与长期交互研究是否适合 ACM/IEEE HRI，涵盖贡献定位、用户研究与机器人系统两类证据标准、投稿周期核查、审稿回复策略及桌拒风险。"
 examples_zh:
-  - 使用ACM IEEE 国际会议人机 ROBOT 交互处理此任务
-  - 帮我将ACM IEEE 国际会议人机 ROBOT 交互应用到当前项目中
+  - "我这篇关于社交机器人陪伴儿童的用户研究适合投 HRI 吗？"
+  - "帮我按 HRI 的评审标准补强这篇协作机器人论文的研究设计和评估指标"
 ---
 
 # ACM/IEEE International Conference on Human-Robot Interaction (HRI)

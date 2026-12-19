@@ -14,12 +14,11 @@ tags:
 examples:
   - Use ajps workflow for this task
   - Help me apply ajps workflow to my current project
-name_zh: "AJPS 工作流程"
-description_zh: >-
-  AJPS 工作流程：面向American Journal of Political Science的学术投稿与评审技能，围绕AJPS 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国政治学杂志投稿流程"
+description_zh: "AJPS 投稿的总入口与导航，按论文所处阶段和投稿类型（Article、Research Note、Correspondence）路由到对应的选题、理论、设计、写作或投稿检查子技能，并提醒尽早按第三方复现核验的要求准备代码与材料。"
 examples_zh:
-  - 使用AJPS 工作流程处理此任务
-  - 帮我将AJPS 工作流程应用到当前项目中
+  - "我刚决定把这篇论文投 AJPS，现在该从哪一步开始准备"
+  - "我的 AJPS 稿件已经到修改阶段，帮我看接下来该用哪份指南"
 ---
 
 # AJPS Workflow Router (ajps-workflow)

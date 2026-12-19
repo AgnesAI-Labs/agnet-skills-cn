@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx twilio migration for this task
   - Help me apply telnyx twilio migration to my current project
-name_zh: "Telnyx Twilio 移民"
-description_zh: >-
-  Telnyx Twilio 移民：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Twilio 迁移至 Telnyx"
+description_zh: "从 Twilio 迁移到 Telnyx 的六阶段流程：发现、规划、环境搭建、代码改造、验证和清理，覆盖 TwiML 转 TeXML 与 Call Control、消息、WebRTC、SIP 中继、Verify、传真、视频、IoT、号码查询和携号转网，含扫描器、校验脚本与集成测试。"
 examples_zh:
-  - 使用Telnyx Twilio 移民处理此任务
-  - 帮我将Telnyx Twilio 移民应用到当前项目中
+  - "帮我评估现有 Twilio 语音应用迁移到 Telnyx 的步骤"
+  - "把 Twilio 的 TwiML 代码和短信调用迁移到 Telnyx TeXML 与消息 API"
 ---
 
 # Twilio to Telnyx Migration

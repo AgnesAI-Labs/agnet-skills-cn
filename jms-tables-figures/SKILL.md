@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jms tables figures for this task
   - Help me apply jms tables figures to my current project
-name_zh: "JMS 表格与图表"
-description_zh: >-
-  JMS 表格与图表：面向Journal of Management Studies的学术投稿与评审技能，围绕JMS 表格与图表提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理研究杂志图表制作"
+description_zh: "制作并审查《管理研究杂志》（JMS）稿件的图表：定量研究的回归/SEM 表与交互图，定性研究的数据结构图、代表性引语展示和过程模型图，并对照 10,000–13,000 词预算进行精简。"
 examples_zh:
-  - 使用JMS 表格与图表处理此任务
-  - 帮我将JMS 表格与图表应用到当前项目中
+  - "我的 JMS 定性论文引语很多但没有数据结构图，帮我设计一张把引语连到构念的图"
+  - "这篇 JMS 稿件的回归表太占字数，帮我精简并突出核心效应"
 ---
 
 # Tables and Figures (jms-tables-figures)

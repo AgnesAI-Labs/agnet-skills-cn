@@ -16,11 +16,10 @@ examples:
   - Use rss review process for this task
   - Help me apply rss review process to my current project
 name_zh: "RSS 审稿流程"
-description_zh: >-
-  RSS 审稿流程：面向RSS的学术投稿与评审技能，围绕RSS 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 RSS（Robotics: Science and Systems）的审稿机制：OpenReview 双盲流程、RSS 2027 两阶段 shepherding 设计（扩展摘要、受邀反驳、扩展章程与终稿）、录用论文署名评审，以及单轨制的选拔标准。"
 examples_zh:
-  - 使用RSS 审稿流程处理此任务
-  - 帮我将RSS 审稿流程应用到当前项目中
+  - "RSS 2027 的两阶段 shepherding 审稿具体怎么走？"
+  - "RSS 的单轨会议录用标准对审稿人预期有什么影响？"
 ---
 
 # RSS Review Process

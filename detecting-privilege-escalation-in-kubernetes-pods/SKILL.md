@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting privilege escalation in kubernetes pods for this task
   - Help me apply detecting privilege escalation in kubernetes pods to my current project
-name_zh: "检测权限提升 Kubernetes PODS"
-description_zh: >-
-  检测权限提升 Kubernetes PODS：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes Pod 提权检测"
+description_zh: "结合准入控制（OPA 策略）、运行时监控（Falco）和审计日志分析，检查安全上下文、Linux 能力与系统调用模式，检测并阻止 Pod 内提权，适用于排查以 root 或特权运行的 Pod。"
 examples_zh:
-  - 使用检测权限提升 Kubernetes PODS处理此任务
-  - 帮我将检测权限提升 Kubernetes PODS应用到当前项目中
+  - "排查集群里有哪些 Pod 设置了 allowPrivilegeEscalation 或以 root 运行"
+  - "用 OPA 准入策略禁止特权容器，并用 Falco 监控 Pod 内异常 syscall"
 ---
 
 # Detecting Privilege Escalation in Kubernetes Pods

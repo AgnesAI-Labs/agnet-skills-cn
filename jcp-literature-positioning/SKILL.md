@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcp literature positioning for this task
   - Help me apply jcp literature positioning to my current project
-name_zh: "JCP 文献定位"
-description_zh: >-
-  JCP 文献定位：面向Journal of Consumer Psychology的学术投稿与评审技能，围绕JCP 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者心理学杂志文献定位"
+description_zh: "把 Journal of Consumer Psychology 稿件与消费者心理文献及其兄弟刊物 JCR、JMR、Marketing Science、Psychological Science 划清边界，论证机制是新的；不负责理论构建或实验设计。"
 examples_zh:
-  - 使用JCP 文献定位处理此任务
-  - 帮我将JCP 文献定位应用到当前项目中
+  - "审稿人问我这跟经典效应有什么区别，帮我按 Journal of Consumer Psychology 的定位写清楚新意"
+  - "这篇 JCP 稿子容易被看成该投 JCR，怎么在引言里占住消费者心理这条线？"
 ---
 
 # Literature Positioning (jcp-literature-positioning)

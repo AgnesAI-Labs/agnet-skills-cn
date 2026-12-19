@@ -15,11 +15,10 @@ examples:
   - Use hpca reproducibility for this task
   - Help me apply hpca reproducibility to my current project
 name_zh: "HPCA 可复现性"
-description_zh: >-
-  HPCA 可复现性：面向HPCA的学术投稿与评审技能，围绕HPCA 可复现性提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "提升 HPCA 论文结果的可复现性：从模拟器 commit 到配置、负载、采样区和统计结果逐环锁定，为每张图建立 manifest，记录真实芯片的运行环境并保证环境可重建，服务 IEEE 产物徽章评审。"
 examples_zh:
-  - 使用HPCA 可复现性处理此任务
-  - 帮我将HPCA 可复现性应用到当前项目中
+  - "帮我给 HPCA 论文的每张图建 manifest，从模拟器 commit 到统计脚本都能追溯"
+  - "我们做的是真实芯片实验，怎么记录机器状态才能让 artifact evaluator 复现？"
 ---
 
 # HPCA Reproducibility

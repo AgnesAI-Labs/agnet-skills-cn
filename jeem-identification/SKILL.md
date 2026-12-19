@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jeem identification for this task
   - Help me apply jeem identification to my current project
-name_zh: "JEEM 识别"
-description_zh: >-
-  JEEM 识别：面向Journal of Environmental Economics and Management的学术投稿与评审技能，围绕JEEM 识别提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境经济学与管理杂志识别策略"
+description_zh: "检验 JEEM 稿件的识别论证是否同时做到因果或偏好可信且参数与福利相关（边际损害、支付意愿、成本转嫁或减排成本），重点应对空间排序、监测站点选择、天气内生性和陈述偏好偏差等环经特有威胁。"
 examples_zh:
-  - 使用JEEM 识别处理此任务
-  - 帮我将JEEM 识别应用到当前项目中
+  - "我的排污权交易研究用交错 DID，帮我按 JEEM 标准检查识别策略"
+  - "陈述偏好调查里的支付意愿可能受假想偏差影响，怎么设计识别与检验"
 ---
 
 # Identification Strategy (jeem-identification)

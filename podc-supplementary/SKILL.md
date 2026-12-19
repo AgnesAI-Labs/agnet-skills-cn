@@ -15,11 +15,10 @@ examples:
   - Use podc supplementary for this task
   - Help me apply podc supplementary to my current project
 name_zh: "PODC 补充材料"
-description_zh: >-
-  PODC 补充材料：面向PODC的学术投稿与评审技能，围绕PODC 补充材料提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "决定 ACM PODC 投稿哪些内容放进保证会被阅读的前 10 页、哪些留给完整版或附录，并在正式论文与 Brief Announcement 之间选择，确保决定录用的关键内容不落在第 10 页之后，延后的证明也仍可查到。"
 examples_zh:
-  - 使用PODC 补充材料处理此任务
-  - 帮我将PODC 补充材料应用到当前项目中
+  - "PODC 审稿只看前 10 页，我该把哪些证明留在正文？"
+  - "帮我判断该投 PODC 正式论文还是 Brief Announcement，内容怎么拆"
 ---
 
 # PODC Supplementary

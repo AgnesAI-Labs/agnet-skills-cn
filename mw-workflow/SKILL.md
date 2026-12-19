@@ -14,12 +14,11 @@ tags:
 examples:
   - Use mw workflow for this task
   - Help me apply mw workflow to my current project
-name_zh: "MW 工作流程"
-description_zh: >-
-  MW 工作流程：面向Journal of Management World的学术投稿与评审技能，围绕MW 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理世界投稿流程"
+description_zh: "《管理世界》稿件的流程路由：按当前症状或写作阶段指出下一步该用哪个 mw-* 子技能，覆盖选题、文献综述、制度背景、因果识别、机制异质性、图表、政策启示到审稿回复的完整推进顺序。"
 examples_zh:
-  - 使用MW 工作流程处理此任务
-  - 帮我将MW 工作流程应用到当前项目中
+  - "我手头这份《管理世界》初稿下一步该做什么？帮我判断当前瓶颈"
+  - "准备投《管理世界》，帮我排一遍从选题到返修回复的完整路线"
 ---
 
 # 管理世界工作流（mw-workflow）

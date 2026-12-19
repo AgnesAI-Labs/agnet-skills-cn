@@ -16,12 +16,11 @@ tags:
 examples:
   - Use jse tju literature review for this task
   - Help me apply jse tju literature review to my current project
-name_zh: "JSE TJU 文献综述"
-description_zh: >-
-  JSE TJU 文献综述：面向Journal of Systems Engineering的学术投稿与评审技能，围绕JSE TJU 文献综述提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "系统工程学报文献综述"
+description_zh: "构建或修改《系统工程学报》的文献综述，把国内系统工程研究、国际理论方法前沿、本刊近年论文和本文的方法相对应用增量串成论证链，而不是按作者或年份排队。"
 examples_zh:
-  - 使用JSE TJU 文献综述处理此任务
-  - 帮我将JSE TJU 文献综述应用到当前项目中
+  - "我的综述按作者排队、没引本刊近年的文章，帮我重写成四条线的综述矩阵"
+  - "帮我把国内外文献和本刊对话线串起来，讲清方法增量和应用增量"
 ---
 
 # 《系统工程学报》文献综述（jse-tju-literature-review）

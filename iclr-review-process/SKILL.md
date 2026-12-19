@@ -16,11 +16,10 @@ examples:
   - Use iclr review process for this task
   - Help me apply iclr review process to my current project
 name_zh: "ICLR 审稿流程"
-description_zh: >-
-  ICLR 审稿流程：面向ICLR的学术投稿与评审技能，围绕ICLR 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释和规划 ICLR 的 OpenReview 公开评审流程：双盲评审、领域主席与高级领域主席角色、审稿人问答、讨论与允许的修订、最终建议和伦理升级处理，帮助决定公开还是私下回复，以及如何处理永久可见的评审讨论串。"
 examples_zh:
-  - 使用ICLR 审稿流程处理此任务
-  - 帮我将ICLR 审稿流程应用到当前项目中
+  - "ICLR 的评审在 OpenReview 上永久公开，审稿人给分很低时我该怎么应对"
+  - "ICLR 讨论期什么时候可以上传修订版？规则在哪里查"
 ---
 
 # ICLR Review Process

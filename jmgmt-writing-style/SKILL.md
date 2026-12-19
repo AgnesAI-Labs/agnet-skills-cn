@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jmgmt writing style for this task
   - Help me apply jmgmt writing style to my current project
-name_zh: "JMGMT 写作风格"
-description_zh: >-
-  JMGMT 写作风格：面向Journal of Management的学术投稿与评审技能，围绕JMGMT 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "管理学杂志写作规范"
+description_zh: "润色《管理学杂志》（Journal of Management，JOM）稿件的文字、引言或摘要：写出理论先行的引言、250 词以内的摘要与 15 词以内的标题，遵循 JOM 格式指南并守住 50 页含全部内容的总上限。"
 examples_zh:
-  - 使用JMGMT 写作风格处理此任务
-  - 帮我将JMGMT 写作风格应用到当前项目中
+  - "帮我把这篇 JOM 稿件的引言改写成先亮出谜题和理论贡献的开头"
+  - "JOM 摘要超过 250 词了，帮我压缩并检查 JOM Style Guide 的格式细节"
 ---
 
 # Writing Style (jmgmt-writing-style)

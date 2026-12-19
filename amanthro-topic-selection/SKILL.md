@@ -15,12 +15,11 @@ tags:
 examples:
   - Use amanthro topic selection for this task
   - Help me apply amanthro topic selection to my current project
-name_zh: "Amanthro 选题定位"
-description_zh: >-
-  Amanthro 选题定位：面向American Anthropologist的学术投稿与评审技能，围绕Amanthro 选题定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "美国人类学家选题定位"
+description_zh: "检验人类学项目是否契合 AA 及其四个领域旗舰定位，并选择合适栏目（研究论文、Vital Topics Forum、World/Public/Multimodal Anthropologies 等），看研究是否对人类学整体有意义。"
 examples_zh:
-  - 使用Amanthro 选题定位处理此任务
-  - 帮我将Amanthro 选题定位应用到当前项目中
+  - "我的文化遗产研究够不够 AA 的四领域分量，还是投子领域期刊更合适"
+  - "这篇多模态或公共人类学作品该投 AA 的哪个栏目"
 ---
 
 # Topic Selection & Fit (amanthro-topic-selection)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use detecting insider threat behaviors for this task
   - Help me apply detecting insider threat behaviors to my current project
-name_zh: "检测内部威胁 Behaviors"
-description_zh: >-
-  检测内部威胁 Behaviors：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "内部威胁行为检测"
+description_zh: "为主动狩猎或调查离职、不满员工的数据窃取行为，检测异常数据访问、非工作时间活动、批量下载文件、权限滥用以及与辞职相关的数据带走等内部威胁行为指标。"
 examples_zh:
-  - 使用检测内部威胁 Behaviors处理此任务
-  - 帮我将检测内部威胁 Behaviors应用到当前项目中
+  - "调查一名即将离职的工程师是否在最近批量下载了客户资料"
+  - "排查有没有账号在非工作时间访问大量无关文件"
 ---
 
 # Detecting Insider Threat Behaviors

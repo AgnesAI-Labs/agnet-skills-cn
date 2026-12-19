@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting insider data exfiltration via dlp for this task
   - Help me apply detecting insider data exfiltration via dlp to my current project
-name_zh: "检测内部数据外泄 DLP"
-description_zh: >-
-  检测内部数据外泄 DLP：安全运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "DLP 内部数据外泄检测"
+description_zh: "结合终端和云日志中的 DLP 策略违规、文件访问模式、上传量异常和下班时段活动，使用 pandas 做行为分析与统计基线，识别内部人员的数据外泄行为。"
 examples_zh:
-  - 使用检测内部数据外泄 DLP处理此任务
-  - 帮我将检测内部数据外泄 DLP应用到当前项目中
+  - "用 pandas 分析 DLP 告警，找出非工作时间大量上传文件的员工"
+  - "建立部门文件访问基线，标记上传量异常偏高的账号"
 ---
 
 # Detecting Insider Data Exfiltration via DLP

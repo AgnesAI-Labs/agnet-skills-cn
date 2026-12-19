@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jcr methods for this task
   - Help me apply jcr methods to my current project
-name_zh: "JCR 方法"
-description_zh: >-
-  JCR 方法：面向Journal of Consumer Research的学术投稿与评审技能，围绕JCR 方法提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "消费者研究杂志研究设计"
+description_zh: "为 Journal of Consumer Research 稿件选择或压力测试研究设计：多研究行为实验、解释型消费文化理论（CCT）田野、混合设计或注册报告，确保证据形态匹配概念主张。"
 examples_zh:
-  - 使用JCR 方法处理此任务
-  - 帮我将JCR 方法应用到当前项目中
+  - "我想研究消费者对可持续消费的理解，投 JCR 该做行为实验还是 CCT 田野？"
+  - "按 Journal of Consumer Research 的多元方法主张，帮我检验这套研究设计能不能支撑过程主张"
 ---
 
 # Methods & Design (jcr-methods)

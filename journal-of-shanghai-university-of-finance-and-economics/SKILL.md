@@ -17,12 +17,11 @@ tags:
 examples:
   - Use journal of shanghai university of finance and economics for this task
   - Help me apply journal of shanghai university of finance and economics to my current project
-name_zh: "期刊 Shanghai 大学金融与经济"
-description_zh: >-
-  期刊 Shanghai 大学金融与经济：面向中文社会科学期刊的学术投稿与评审技能，围绕期刊 Shanghai 大学金融与经济提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "上海财经大学学报期刊匹配"
+description_zh: "判断经济、管理、法学与文史哲交叉稿件是否适合《上海财经大学学报（哲学社会科学版）》，区别于上财主办的《财经研究》，并说明其双向匿名审稿、不收审稿费和版面费、个人信息独立成页等投稿前核对事项。"
 examples_zh:
-  - 使用期刊 Shanghai 大学金融与经济处理此任务
-  - 帮我将期刊 Shanghai 大学金融与经济应用到当前项目中
+  - "这篇法经济学视角的反垄断稿适合投《上海财经大学学报》吗？"
+  - "帮我确认这篇稿子投《财经研究》还是《上海财经大学学报》"
 ---
 
 # 《上海财经大学学报（哲学社会科学版）》投稿（journal-of-shanghai-university-of-finance-and-economics）

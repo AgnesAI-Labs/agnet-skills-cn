@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing ransomware network indicators for this task
   - Help me apply analyzing ransomware network indicators to my current project
-name_zh: "分析勒索软件网络指标"
-description_zh: >-
-  分析勒索软件网络指标：威胁狩猎领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "勒索软件网络指标分析"
+description_zh: "分析 Zeek conn.log 与 NetFlow 数据，识别勒索软件相关的网络指标，包括 C2 回连 beacon、TOR 出口节点连接、大规模外泄流量和加密密钥交换；适用于威胁狩猎或事件响应中排查加密前的数据外传。"
 examples_zh:
-  - 使用分析勒索软件网络指标处理此任务
-  - 帮我将分析勒索软件网络指标应用到当前项目中
+  - "用 Zeek conn.log 找加密开始前有没有大流量外传到可疑地址"
+  - "分析这批 NetFlow 里有没有连接 TOR 出口节点和周期性 C2 回连"
 ---
 
 # Analyzing Ransomware Network Indicators

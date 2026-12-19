@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing infrastructure as code security scanning for this task
   - Help me apply implementing infrastructure as code security scanning to my current project
-name_zh: "实施基础设施代码安全扫描"
-description_zh: >-
-  实施基础设施代码安全扫描：DevSecOps领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "IaC 安全扫描"
+description_zh: "用 Checkov、tfsec 和 KICS 对 Terraform、CloudFormation、Kubernetes 清单和 Helm Chart 做自动化安全扫描，发现配置错误并结合策略治理接入 CI/CD 与 PR 检查。"
 examples_zh:
-  - 使用实施基础设施代码安全扫描处理此任务
-  - 帮我将实施基础设施代码安全扫描应用到当前项目中
+  - "在 PR 里用 Checkov 扫描 Terraform，发现公开 S3 桶或开放安全组就拦住"
+  - "用 tfsec 和 KICS 一起扫我们所有的 CloudFormation 和 Helm Chart，汇总高危项"
 ---
 
 # Implementing Infrastructure as Code Security Scanning

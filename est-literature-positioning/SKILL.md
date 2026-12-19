@@ -15,12 +15,11 @@ tags:
 examples:
   - Use est literature positioning for this task
   - Help me apply est literature positioning to my current project
-name_zh: "EST 文献定位"
-description_zh: >-
-  EST 文献定位：面向Environmental Science and Technology的学术投稿与评审技能，围绕EST 文献定位提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "环境科学与技术文献定位"
+description_zh: "帮助把 ES&T 稿件放到环境化学、工程、毒理学与政策等交叉文献中，明确已有认识、知识缺口以及本文如何回应真实环境问题，适用于撰写引言、Critical Review 或 Perspective 的定位段落。"
 examples_zh:
-  - 使用EST 文献定位处理此任务
-  - 帮我将EST 文献定位应用到当前项目中
+  - "帮我改写 ES&T 稿件的引言，把知识缺口讲清楚"
+  - "写一篇环境毒理学 Critical Review 时该怎么定位文献范围？"
 ---
 
 # Literature Positioning (est-literature-positioning)

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use restat replication package for this task
   - Help me apply restat replication package to my current project
-name_zh: "Restat 复现包"
-description_zh: >-
-  Restat 复现包：面向Review of Economics and Statistics的学术投稿与评审技能，围绕Restat 复现包提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "REStat 经济学与统计学评论复现包"
+description_zh: "按《经济学与统计学评论》（REStat）的数据与代码可用性政策整理复现包：将数据与代码存入 REStat 的 Harvard Dataverse 仓库，编写能让他人一键复现的 README 和主脚本，并规划专有或受限数据的处理。只负责打包，不执行主要分析。"
 examples_zh:
-  - 使用Restat 复现包处理此任务
-  - 帮我将Restat 复现包应用到当前项目中
+  - "论文快被 REStat 录用了，帮我把复现包整理好上传到 REStat Harvard Dataverse"
+  - "我用的是专有数据，REStat 的数据政策该怎么满足？帮我出个方案"
 ---
 
 # Replication Package & Data/Code Policy (restat-replication-package)

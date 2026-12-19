@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx fax curl for this task
   - Help me apply telnyx fax curl to my current project
-name_zh: "Telnyx 传真 cURL"
-description_zh: >-
-  Telnyx 传真 cURL：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 传真收发（cURL）"
+description_zh: "用 curl 调用 Telnyx 传真 REST API 发送和接收传真，管理传真应用（fax applications）与传真媒体文件。"
 examples_zh:
-  - 使用Telnyx 传真 cURL处理此任务
-  - 帮我将Telnyx 传真 cURL应用到当前项目中
+  - "用 curl 发送一份 PDF 传真到客户号码"
+  - "用 curl 查一下最近收到的传真和媒体下载链接"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

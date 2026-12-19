@@ -14,12 +14,11 @@ tags:
 examples:
   - Use joc theory building for this task
   - Help me apply joc theory building to my current project
-name_zh: "JOC 理论构建"
-description_zh: >-
-  JOC 理论构建：面向Journal of Communication的学术投稿与评审技能，围绕JOC 理论构建提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "传播学杂志理论构建"
+description_zh: "把《传播学杂志》（JoC）稿件的论证提升为领域级贡献：无论是机理实证、计算、解释还是批判路径，都要给出清晰的传播学理论机制、范围条件和可观察含义，而不是只报告某个平台上的效应。"
 examples_zh:
-  - 使用JOC 理论构建处理此任务
-  - 帮我将JOC 理论构建应用到当前项目中
+  - "审稿人说我的论文只是报告了某个平台的效应，帮我补上可迁移的传播学理论论证"
+  - "帮我把这项实验的发现提炼成带机制和范围条件的传播学理论贡献"
 ---
 
 # Theory & Argument Building (joc-theory-building)

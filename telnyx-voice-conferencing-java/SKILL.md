@@ -16,12 +16,11 @@ tags:
 examples:
   - Use telnyx voice conferencing java for this task
   - Help me apply telnyx voice conferencing java to my current project
-name_zh: "Telnyx 语音会议 Java"
-description_zh: >-
-  Telnyx 语音会议 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 电话会议（Java）"
+description_zh: "Java 服务接入 Telnyx 会议资源，支持电话会议创建、成员加入与移出、队列管理以及多方会话控制，用于客服中心或会议系统。"
 examples_zh:
-  - 使用Telnyx 语音会议 Java处理此任务
-  - 帮我将Telnyx 语音会议 Java应用到当前项目中
+  - "Java 里怎么用 SDK 创建电话会议"
+  - "用 Java SDK 管理呼叫队列和会议成员"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

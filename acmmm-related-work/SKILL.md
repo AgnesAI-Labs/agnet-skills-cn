@@ -15,12 +15,11 @@ tags:
 examples:
   - Use acmmm related work for this task
   - Help me apply acmmm related work to my current project
-name_zh: "ACMMM 相关工作"
-description_zh: >-
-  ACMMM 相关工作：面向ACM MM的学术投稿与评审技能，围绕ACMMM 相关工作提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM MM 相关工作"
+description_zh: "帮助构建或审查 ACM MM 论文的相关工作：覆盖视觉、音频语音、语言、HCI/QoE 与多媒体系统五类文献，应对 arXiv 快速更新带来的并发、保持引用双盲，并核实所引的「ACM MM 论文」确属 ACM MM 而非 ICMR、CVPR 或 TOMM。"
 examples_zh:
-  - 使用ACMMM 相关工作处理此任务
-  - 帮我将ACMMM 相关工作应用到当前项目中
+  - "帮我补全这篇多模态论文的相关工作，别只引自己领域的文献"
+  - "检查一下我引用的这些「ACM MM 论文」是不是其实来自 ICMR 或 CVPR"
 ---
 
 # ACM MM Related Work

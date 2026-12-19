@@ -15,12 +15,11 @@ tags:
 examples:
   - Use npj computational materials for this task
   - Help me apply npj computational materials to my current project
-name_zh: "NPJ Computational 材料"
-description_zh: >-
-  NPJ Computational 材料：面向英文学术期刊的学术投稿与评审技能，围绕NPJ Computational 材料提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "npj 计算材料期刊匹配"
+description_zh: "计算或数据驱动的材料科学稿件投开放获取期刊 npj Computational Materials 是否合适？该刊关注带来可推广结论、预测能力或材料发现的计算，涵盖第一性原理、分子动力学、多尺度模拟、机器学习与高通量筛选；技能检查方法严谨性、可复现性、FAIR 数据实践和初筛风险。"
 examples_zh:
-  - 使用NPJ Computational 材料处理此任务
-  - 帮我将NPJ Computational 材料应用到当前项目中
+  - "这篇机器学习筛选材料的论文适不适合投 npj Computational Materials？"
+  - "按 npj Computational Materials 的标准，我的计算方法和数据共享够不够扎实？"
 ---
 
 # npj Computational Materials (npj-computational-materials)

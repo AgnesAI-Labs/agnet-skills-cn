@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jpe submission for this task
   - Help me apply jpe submission to my current project
-name_zh: "JPE 投稿"
-description_zh: >-
-  JPE 投稿：面向Journal of Political Economy的学术投稿与评审技能，围绕JPE 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "政治经济学杂志投稿检查"
+description_zh: "《政治经济学杂志》（JPE）经 Editorial Manager 投稿前的最后机械核对：稿件格式、Chicago 作者-年份参考文献、250/125 美元投稿费及减免、单盲评审下无需匿名、图表与补充文件，以及 JPE 本体和 Micro/Macro 子刊的选择。定稿冲刺时用来查漏，不改动经济论证。"
 examples_zh:
-  - 使用JPE 投稿处理此任务
-  - 帮我将JPE 投稿应用到当前项目中
+  - "明天就要投 JPE 了，帮我把 Editorial Manager 的投稿前检查清单过一遍"
+  - "我的 JPE 稿子参考文献是 APA 格式，想确认能不能用 Chicago 作者-年份格式"
 ---
 
 # Submission Preflight (jpe-submission)

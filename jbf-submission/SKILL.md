@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jbf submission for this task
   - Help me apply jbf submission to my current project
-name_zh: "JBF 投稿"
-description_zh: >-
-  JBF 投稿：面向Journal of Banking and Finance的学术投稿与评审技能，围绕JBF 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "银行与金融杂志投稿检查"
+description_zh: "按 Elsevier Editorial Manager 的投递要求逐项核对 Journal of Banking & Finance 稿件：350 美元不可退投稿费、双匿名正文与单独标题页、150 词摘要、关键词、Highlights、SSRN 预印本、数据声明和生成式 AI 声明，提交前查漏。"
 examples_zh:
-  - 使用JBF 投稿处理此任务
-  - 帮我将JBF 投稿应用到当前项目中
+  - "下周要投 Journal of Banking & Finance，帮我按 Editorial Manager 的要求过一遍投稿前清单"
+  - "这篇 JBF 稿件的 Highlight、数据声明和生成式 AI 声明都齐了吗？"
 ---
 
 # Submission Preflight (jbf-submission)

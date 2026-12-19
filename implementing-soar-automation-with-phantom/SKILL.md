@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing soar automation with phantom for this task
   - Help me apply implementing soar automation with phantom to my current project
-name_zh: "实施 SOAR 自动化 Phantom"
-description_zh: >-
-  实施 SOAR 自动化 Phantom：SOC 运营领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Splunk SOAR 编排自动化"
+description_zh: "使用 Splunk SOAR（原 Phantom）编排安全运营工作流，把 SIEM、EDR、防火墙和威胁情报告警串成自动化的告警分诊、IOC 富化、遏制动作与事件响应剧本，并在高风险操作前保留人工审批节点。"
 examples_zh:
-  - 使用实施 SOAR 自动化 Phantom处理此任务
-  - 帮我将实施 SOAR 自动化 Phantom应用到当前项目中
+  - "在 Splunk SOAR 里把 VirusTotal 富化和 CrowdStrike 主机隔离串成一个告警响应剧本"
+  - "给 SOAR 配置 Splunk ES 告警接入和 ServiceNow 工单自动创建"
 ---
 # Implementing SOAR Automation with Phantom
 

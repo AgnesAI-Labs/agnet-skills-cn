@@ -16,12 +16,11 @@ tags:
 examples:
   - Use cc peer review revision for this task
   - Help me apply cc peer review revision to my current project
-name_zh: "CC 同行评审修订"
-description_zh: >-
-  CC 同行评审修订：面向Cancer CELL的学术投稿与评审技能，围绕CC 同行评审修订提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "《癌细胞》审稿回复"
+description_zh: "响应 Cancer Cell（Cell Press）审稿报告，规划补充实验、起草逐点回复并校准修订后的论断强度，不代替实验设计与执行。"
 examples_zh:
-  - 使用CC 同行评审修订处理此任务
-  - 帮我将CC 同行评审修订应用到当前项目中
+  - "Cancer Cell 大修意见回来了，帮我规划补充实验并写逐点回复"
+  - "审稿人要求新增体内验证，怎么在回复里合理安排和表述？"
 ---
 
 # Peer Review & Revision (cc-peer-review-revision)

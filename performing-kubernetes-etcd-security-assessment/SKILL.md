@@ -16,12 +16,11 @@ tags:
 examples:
   - Use performing kubernetes etcd security assessment for this task
   - Help me apply performing kubernetes etcd security assessment to my current project
-name_zh: "执行 Kubernetes ETCD 安全评估"
-description_zh: >-
-  执行 Kubernetes ETCD 安全评估：容器安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Kubernetes etcd 安全评估"
+description_zh: "评估支撑 Kubernetes 的 etcd 集群安全，覆盖静态加密、peer 与客户端 TLS、访问控制、快照备份加密和网络隔离，解决 Secret 默认明文存储带来的控制面风险。"
 examples_zh:
-  - 使用执行 Kubernetes ETCD 安全评估处理此任务
-  - 帮我将执行 Kubernetes ETCD 安全评估应用到当前项目中
+  - "检查我们的 etcd 有没有开启 EncryptionConfiguration 静态加密，Secret 是不是明文存的"
+  - "审计 etcd 的 peer TLS、访问控制和快照备份加密，给出加固建议"
 ---
 
 # Performing Kubernetes etcd Security Assessment

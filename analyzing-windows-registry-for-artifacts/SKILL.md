@@ -15,12 +15,11 @@ tags:
 examples:
   - Use analyzing windows registry for artifacts for this task
   - Help me apply analyzing windows registry for artifacts to my current project
-name_zh: "分析 Windows 注册表制品"
-description_zh: >-
-  分析 Windows 注册表制品：数字取证领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "Windows 注册表取证分析"
+description_zh: "用 RegRipper、Registry Explorer 等工具提取并分析 Windows 注册表 hive（SAM、SYSTEM、SOFTWARE、NTUSER.DAT、UsrClass.dat），还原用户活动、安装软件、自启动与持久化项以及系统失陷痕迹。"
 examples_zh:
-  - 使用分析 Windows 注册表制品处理此任务
-  - 帮我将分析 Windows 注册表制品应用到当前项目中
+  - "用 RegRipper 分析这个 NTUSER.DAT，还原用户最近打开过哪些文件"
+  - "检查 SAM 和 SYSTEM 里的自启动项和服务，找注册表持久化痕迹"
 ---
 
 # Analyzing Windows Registry for Artifacts

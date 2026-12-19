@@ -15,12 +15,11 @@ tags:
 examples:
   - Use jcf review process for this task
   - Help me apply jcf review process to my current project
-name_zh: "JCF 审稿流程"
-description_zh: >-
-  JCF 审稿流程：面向Journal of Corporate Finance的学术投稿与评审技能，围绕JCF 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "公司金融杂志审稿流程"
+description_zh: "说明 Journal of Corporate Finance 的审稿安排：单匿名评审、至少两位审稿人、编辑部主动执行的桌拒政策、决定信如何解读以及 Elsevier 要求的各项声明，用来校准投稿预期与时间规划。"
 examples_zh:
-  - 使用JCF 审稿流程处理此任务
-  - 帮我将JCF 审稿流程应用到当前项目中
+  - "投 Journal of Corporate Finance 是单盲还是双盲？一般几个审稿人、要多久？"
+  - "帮我解读这封 JCF 编辑决定信，看看是礼貌拒稿还是可以考虑返修"
 ---
 
 # Review Process (jcf-review-process)

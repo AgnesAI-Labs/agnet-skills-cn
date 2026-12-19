@@ -19,12 +19,11 @@ tags:
 examples:
   - Use acm sigplan conference on programming language design and implementation for this task
   - Help me apply acm sigplan conference on programming language design and implementation to my current project
-name_zh: "ACM Sigplan 会议 Programming 语言设计与实现"
-description_zh: >-
-  ACM Sigplan 会议 Programming 语言设计与实现：面向计算机科学会议的学术投稿与评审技能，围绕ACM Sigplan 会议 Programming 语言设计与实现提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ACM SIGPLAN PLDI 会议匹配"
+description_zh: "判断程序设计语言、编译器、程序分析、运行时与优化类稿件是否适合投编程语言旗舰会议 ACM SIGPLAN PLDI，要求形式化或实现洞见加稳健评测，并给出投稿检查、定位框定与拒稿风险分析。"
 examples_zh:
-  - 使用ACM Sigplan 会议 Programming 语言设计与实现处理此任务
-  - 帮我将ACM Sigplan 会议 Programming 语言设计与实现应用到当前项目中
+  - "我的编译器优化稿投 PLDI 匹配吗？"
+  - "PLDI 投稿前帮我把实验评测和贡献表述过一遍"
 ---
 
 # ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)

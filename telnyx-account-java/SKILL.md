@@ -15,12 +15,11 @@ tags:
 examples:
   - Use telnyx account java for this task
   - Help me apply telnyx account java to my current project
-name_zh: "Telnyx 账户 Java"
-description_zh: >-
-  Telnyx 账户 Java：Telnyx 平台接口技能，提供 REST API 调用示例、配置步骤与集成说明，帮助开发者快速完成相关功能开发。
+name_zh: "Telnyx 账户账单与审计（Java）"
+description_zh: "借助 Telnyx Java SDK 处理账户余额查询、付款与发票管理、webhook 回调配置，以及审计日志和用量明细查询。"
 examples_zh:
-  - 使用Telnyx 账户 Java处理此任务
-  - 帮我将Telnyx 账户 Java应用到当前项目中
+  - "用 Java SDK 获取 Telnyx 账户发票列表并下载 PDF"
+  - "用 Java 查询账户明细记录来做对账"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

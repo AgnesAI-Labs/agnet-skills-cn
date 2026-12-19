@@ -14,12 +14,11 @@ tags:
 examples:
   - Use atc submission for this task
   - Help me apply atc submission to my current project
-name_zh: "ATC 投稿"
-description_zh: >-
-  ATC 投稿：面向ATC的学术投稿与评审技能，围绕ATC 投稿提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ATC 投稿检查"
+description_zh: "对照 HotCRP 要求审查 ATC 投稿，包括能撑过首轮的前两页、双栏 12/6 页含附录的篇幅预算、每位作者最多两投的限制、双盲匿名排查、ACM Open Access 与投稿截止前的桌拒预判。"
 examples_zh:
-  - 使用ATC 投稿处理此任务
-  - 帮我将ATC 投稿应用到当前项目中
+  - "投稿前帮我按 ATC 2027 规则审查前两页和页数预算"
+  - "检查我的 ATC 稿件有没有双盲泄露，以及作者投稿数是否超限"
 ---
 
 # ATC Submission

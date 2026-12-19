@@ -16,11 +16,10 @@ examples:
   - Use msom data analysis for this task
   - Help me apply msom data analysis to my current project
 name_zh: "MSOM 数据分析"
-description_zh: >-
-  MSOM 数据分析：面向Manufacturing and Service Operations Management的学术投稿与评审技能，围绕MSOM 数据分析提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "执行并报告 MSOM 稿件的分析：分析类工作证明结构性结论并做有信息量的数值研究，实证类工作完成估计并检验识别与稳健性，同时满足 M&SOM 的数据与代码可复现政策。"
 examples_zh:
-  - 使用MSOM 数据分析处理此任务
-  - 帮我将MSOM 数据分析应用到当前项目中
+  - "帮我把这篇 MSOM 分析论文的数值研究设计得更有说服力，并检查证明放补充材料的页数"
+  - "实证审稿人怀疑结果是设定造成的，帮我补稳健性检验并准备 MSOM 要求的数据代码披露"
 ---
 
 # Analysis & Replicability (msom-data-analysis)

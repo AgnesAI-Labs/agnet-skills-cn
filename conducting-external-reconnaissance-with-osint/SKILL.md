@@ -15,12 +15,11 @@ tags:
 examples:
   - Use conducting external reconnaissance with osint for this task
   - Help me apply conducting external reconnaissance with osint to my current project
-name_zh: "开展 External Reconnaissance OSINT"
-description_zh: >-
-  开展 External Reconnaissance OSINT：渗透测试领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "OSINT 外部侦察"
+description_zh: "不触碰目标系统的前提下用 OSINT 技术测绘组织外部攻击面：收集 DNS 记录、证书透明日志、搜索结果、社交媒体、代码仓库和泄露库信息，汇总成目标档案，用于渗透前置信息收集或社工情报。"
 examples_zh:
-  - 使用开展 External Reconnaissance OSINT处理此任务
-  - 帮我将开展 External Reconnaissance OSINT应用到当前项目中
+  - "对这次渗透目标做一轮被动外部侦察，整理子域名、邮箱格式和泄露凭证"
+  - "用 Amass、theHarvester 和证书透明日志梳理这家公司的外部资产清单"
 ---
 # Conducting External Reconnaissance with OSINT
 

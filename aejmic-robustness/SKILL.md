@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aejmic robustness for this task
   - Help me apply aejmic robustness to my current project
-name_zh: "Aejmic 稳健性"
-description_zh: >-
-  Aejmic 稳健性：面向AEJ Microeconomics的学术投稿与评审技能，围绕Aejmic 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 微观经济学稳健性检验"
+description_zh: "梳理《美国经济杂志：微观经济学》（AEJ: Micro）稿件中值得保留的理论拓展与边界情形：哪些放松假设、替代均衡概念、扰动或实证/实验稳健性检验能扩大贡献或守住关键假设，避免堆砌无关验证。适合主结果已证明、需回应审稿人对假设边界质疑时使用。"
 examples_zh:
-  - 使用Aejmic 稳健性处理此任务
-  - 帮我将Aejmic 稳健性应用到当前项目中
+  - "帮我把 AEJ Micro 理论论文里值得放进正文的拓展挑出来"
+  - "审稿人问结论在放松假设后还成不成立，我该补哪些稳健性检验？"
 ---
 
 # Robustness, Extensions & Edge Cases (aejmic-robustness)

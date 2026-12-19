@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icde writing style for this task
   - Help me apply icde writing style to my current project
-name_zh: "ICDE 写作风格"
-description_zh: >-
-  ICDE 写作风格：面向ICDE的学术投稿与评审技能，围绕ICDE 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDE 写作规范"
+description_zh: "按 IEEE ICDE 的写作要求修改论文：首页交代数据工程契约，把机理写到可复现的程度，使用贯穿全文的示例，把性能声明限定在实际测过的工作负载上，用单盲允许的第一人称措辞，并在 IEEE 双栏 12 页内让偏重系统实现的审稿委员会信服。"
 examples_zh:
-  - 使用ICDE 写作风格处理此任务
-  - 帮我将ICDE 写作风格应用到当前项目中
+  - "帮我把 ICDE 论文的引言改成第一页就说清瓶颈、机理和实测证据"
+  - "ICDE 正文只有 12 页，我的相关工作和实验该怎么压缩"
 ---
 
 # ICDE Writing Style

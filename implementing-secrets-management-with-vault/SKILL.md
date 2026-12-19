@@ -15,12 +15,11 @@ tags:
 examples:
   - Use implementing secrets management with vault for this task
   - Help me apply implementing secrets management with vault to my current project
-name_zh: "实施密钥管理 VAULT"
-description_zh: >-
-  实施密钥管理 VAULT：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "HashiCorp Vault 密钥管理部署"
+description_zh: "部署 HashiCorp Vault 集中管理密钥，涵盖数据库与云厂商的动态凭据生成、Transit 加密、PKI 证书签发和 Kubernetes 集成，用于消除代码与 CI/CD 中的硬编码凭据并改造成短期自动轮换的密钥。"
 examples_zh:
-  - 使用实施密钥管理 VAULT处理此任务
-  - 帮我将实施密钥管理 VAULT应用到当前项目中
+  - "用 Vault 的动态数据库凭据替换应用配置里的固定密码"
+  - "配置 Vault Agent Injector 让 K8s Pod 自动获取数据库凭据"
 ---
 
 # Implementing Secrets Management with Vault

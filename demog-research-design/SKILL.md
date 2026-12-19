@@ -15,12 +15,11 @@ tags:
 examples:
   - Use demog research design for this task
   - Help me apply demog research design to my current project
-name_zh: "DEMOG 研究设计"
-description_zh: >-
-  DEMOG 研究设计：面向Demography的学术投稿与评审技能，围绕DEMOG 研究设计提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "人口学研究设计"
+description_zh: "论证《Demography》稿件的研究设计：在生命表、分解、事件史/生存分析、年龄-时期-队列、多状态模型、微观模拟和预测等人口学方法中选择真正回答问题的方案，因果问题需辩护识别策略，并回应审稿人对率构造、识别假设或预测前提的质疑。"
 examples_zh:
-  - 使用DEMOG 研究设计处理此任务
-  - 帮我将DEMOG 研究设计应用到当前项目中
+  - "帮我判断这个死亡不平等研究该用分解还是 APC 模型，并写好设计论证"
+  - "审稿人质疑我的预测假设和识别策略，Demography 研究设计部分怎么补？"
 ---
 
 # Research Design (demog-research-design)

@@ -14,12 +14,11 @@ tags:
 examples:
   - Use facct workflow for this task
   - Help me apply facct workflow to my current project
-name_zh: "FACCT 工作流程"
-description_zh: >-
-  FACCT 工作流程：面向FAccT的学术投稿与评审技能，围绕FACCT 工作流程提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "FAccT 项目流程"
+description_zh: "规划从选会匹配、摘要注册、OpenReview 投稿、Accept/Revise/Reject 决定、修改加回复轮次到最终版与报告的全周期时间线，为跨学科负责任 AI 论文做倒排计划并应对每年一次的单截止日期。"
 examples_zh:
-  - 使用FACCT 工作流程处理此任务
-  - 帮我将FACCT 工作流程应用到当前项目中
+  - "帮我从 FAccT 摘要注册截止日倒排整个投稿时间表"
+  - "FAccT 一年只有一次截止，错过 abstract 注册还能投吗？"
 ---
 
 # FAccT Workflow

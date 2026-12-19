@@ -14,12 +14,11 @@ tags:
 examples:
   - Use jwe heterogeneity for this task
   - Help me apply jwe heterogeneity to my current project
-name_zh: "JWE Heterogeneity 技能"
-description_zh: >-
-  JWE Heterogeneity 技能：面向Journal of World Economy的学术投稿与评审技能，围绕JWE Heterogeneity 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "世界经济异质性分析"
+description_zh: "改善《世界经济》稿件的异质性分析，不再只切东中西部或国企民企，而是按暴露强度、贸易类型、目的国或伙伴国、贸易边际等国际经济学有意义的维度切分。主效应和渠道确立后使用。"
 examples_zh:
-  - 使用JWE Heterogeneity 技能处理此任务
-  - 帮我将JWE Heterogeneity 技能应用到当前项目中
+  - "我的异质性只切了东中西，帮我改按进口渗透和贸易类型切分"
+  - "审稿人问效应在不同贸易边际是否一致，帮我设计扩展与集约边际检验"
 ---
 
 # 异质性分析（jwe-heterogeneity）

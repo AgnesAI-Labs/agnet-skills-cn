@@ -17,12 +17,11 @@ tags:
 examples:
   - Use ieee international conference on data mining for this task
   - Help me apply ieee international conference on data mining to my current project
-name_zh: "IEEE 国际会议数据挖掘"
-description_zh: >-
-  IEEE 国际会议数据挖掘：面向计算机科学会议的学术投稿与评审技能，围绕IEEE 国际会议数据挖掘提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICDM 投稿适配"
+description_zh: "判断数据挖掘论文是否适合 IEEE 数据挖掘国际会议（ICDM），面向挖掘算法、模式发现、图挖掘、异常检测和应用分析，要求基线扎实、发现类论断站得住脚。"
 examples_zh:
-  - 使用IEEE 国际会议数据挖掘处理此任务
-  - 帮我将IEEE 国际会议数据挖掘应用到当前项目中
+  - "我的异常检测论文适合投 ICDM 吗？"
+  - "按 ICDM 的偏好检查我的图挖掘基线和结论是否可靠"
 ---
 
 # IEEE International Conference on Data Mining (ICDM)

@@ -16,11 +16,10 @@ examples:
   - Use isca review process for this task
   - Help me apply isca review process to my current project
 name_zh: "ISCA 审稿流程"
-description_zh: >-
-  ISCA 审稿流程：面向ISCA的学术投稿与评审技能，围绕ISCA 审稿流程提供可执行的操作步骤、写作规范与检查要点。
+description_zh: "解释 ISCA 的评审流程：12 月和 2 月两轮审稿人评审、反驳与修改合并窗口对决定的影响、体系结构旗舰会议程序委员会会议的讨论特点，以及最终结果该如何解读。"
 examples_zh:
-  - 使用ISCA 审稿流程处理此任务
-  - 帮我将ISCA 审稿流程应用到当前项目中
+  - "ISCA 的两轮审稿是怎么安排的，二月份那轮会看修改后的版本吗？"
+  - "收到 ISCA 的审稿意见后，我该怎么判断哪些意见真正影响最终决定？"
 ---
 
 # ISCA Review Process

@@ -15,12 +15,11 @@ tags:
 examples:
   - Use international journal of plasticity for this task
   - Help me apply international journal of plasticity to my current project
-name_zh: "国际期刊 Plasticity"
-description_zh: >-
-  国际期刊 Plasticity：面向工程与技术期刊的学术投稿与评审技能，围绕国际期刊 Plasticity提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "IJP 期刊匹配"
+description_zh: "判断塑性变形建模论文是否适合投 International Journal of Plasticity（IJP）：要求本构模型创新并有实验验证，偏向本构描述而非单纯变形观测，并提示与 JMPS 的分流及官方投稿要求。"
 examples_zh:
-  - 使用国际期刊 Plasticity处理此任务
-  - 帮我将国际期刊 Plasticity应用到当前项目中
+  - "我的晶体塑性本构模型论文适合投 IJP 还是 JMPS？"
+  - "按 IJP 的标准帮我检查这篇塑性损伤耦合工作的本构贡献"
 ---
 
 # International Journal of Plasticity (international-journal-of-plasticity)

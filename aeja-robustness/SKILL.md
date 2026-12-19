@@ -14,12 +14,11 @@ tags:
 examples:
   - Use aeja robustness for this task
   - Help me apply aeja robustness to my current project
-name_zh: "AEJA 稳健性"
-description_zh: >-
-  AEJA 稳健性：面向AEJ Applied Economics的学术投稿与评审技能，围绕AEJA 稳健性提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "AEJ 应用经济学稳健性检验"
+description_zh: "在投稿或 R&R 阶段证明 AEJ: Applied 的核心估计能经受设定、样本和推断选择：针对每个具体设计威胁配一条对应检查，回应带宽、聚类和样本选择等质疑，并提前防范规格搜索的担忧。"
 examples_zh:
-  - 使用AEJA 稳健性处理此任务
-  - 帮我将AEJA 稳健性应用到当前项目中
+  - "审稿人问我结果对聚类层级和带宽是否稳健，帮我设计检验"
+  - "帮我给这篇 AEJ Applied 论文搭一套有针对性的稳健性检验，而不是堆一堆回归"
 ---
 
 # Robustness Suite (aeja-robustness)

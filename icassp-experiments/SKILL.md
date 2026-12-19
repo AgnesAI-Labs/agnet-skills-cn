@@ -14,12 +14,11 @@ tags:
 examples:
   - Use icassp experiments for this task
   - Help me apply icassp experiments to my current project
-name_zh: "Icassp 实验"
-description_zh: >-
-  Icassp 实验：面向ICASSP的学术投稿与评审技能，围绕Icassp 实验提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "ICASSP 实验设计"
+description_zh: "设计或审计 ICASSP 实验：按任务选择信号处理领域标准指标（WER、SI-SDR、PESQ/STOI、EER/minDCF、PSNR/SSIM、BER、RMSE），以当前强方法和标准语料为基线，扫描工作条件，并在四页限制内报告多次运行的波动。"
 examples_zh:
-  - 使用Icassp 实验处理此任务
-  - 帮我将Icassp 实验应用到当前项目中
+  - "帮我检查这篇 ICASSP 语音增强论文的指标、基线和工作条件扫描够不够说服审稿人"
+  - "我的 ICASSP 实验只报了单次结果，四页限制下怎么补上多次运行的方差报告？"
 ---
 
 # ICASSP Experiments

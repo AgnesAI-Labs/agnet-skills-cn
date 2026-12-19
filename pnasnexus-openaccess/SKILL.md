@@ -14,12 +14,11 @@ tags:
 examples:
   - Use pnasnexus openaccess for this task
   - Help me apply pnasnexus openaccess to my current project
-name_zh: "Pnasnexus Openaccess 技能"
-description_zh: >-
-  Pnasnexus Openaccess 技能：面向PNAS Nexus的学术投稿与评审技能，围绕Pnasnexus Openaccess 技能提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "PNAS Nexus 开放获取与费用"
+description_zh: "处理 PNAS Nexus 的金色开放获取决定：确认文章处理费（APC）、低收入国家、Read & Publish 和会员的减免资格、资助方合规，并在 CC BY 与 CC BY-NC 许可证之间选择。该刊没有 PNAS 的 Direct/Contributed 通道之分。"
 examples_zh:
-  - 使用Pnasnexus Openaccess 技能处理此任务
-  - 帮我将Pnasnexus Openaccess 技能应用到当前项目中
+  - "PNAS Nexus 的 APC 大概多少，我所在国家能申请减免吗？"
+  - "我该选 CC BY 还是 CC BY-NC？帮我看资助方的要求"
 ---
 
 # Open Access, APC & License (pnasnexus-openaccess)

@@ -16,12 +16,11 @@ tags:
 examples:
   - Use detecting shadow it cloud usage for this task
   - Help me apply detecting shadow it cloud usage to my current project
-name_zh: "检测影子 IT 云 USAGE"
-description_zh: >-
-  检测影子 IT 云 USAGE：云安全领域的网络安全实践技能，提供实施、检测、分析或防护步骤与检查要点。
+name_zh: "影子 IT 云服务检测"
+description_zh: "用 Python pandas 解析代理访问日志、DNS 查询日志和防火墙/NetFlow 数据，按域名聚合流量并对照已知 SaaS 类别分类，按数据量和用户数评分，发现未授权的 SaaS 与云服务使用。"
 examples_zh:
-  - 使用检测影子 IT 云 USAGE处理此任务
-  - 帮我将检测影子 IT 云 USAGE应用到当前项目中
+  - "分析代理和 DNS 日志，找出员工私自使用的未授权 SaaS 服务"
+  - "按域名聚合流量并给高风险影子 IT 应用生成清理建议报告"
 ---
 
 # Detecting Shadow IT Cloud Usage

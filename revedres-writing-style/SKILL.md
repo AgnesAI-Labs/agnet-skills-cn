@@ -14,12 +14,11 @@ tags:
 examples:
   - Use revedres writing style for this task
   - Help me apply revedres writing style to my current project
-name_zh: "Revedres 写作风格"
-description_zh: >-
-  Revedres 写作风格：面向Review of Educational Research的学术投稿与评审技能，围绕Revedres 写作风格提供可执行的操作步骤、写作规范与检查要点。
+name_zh: "RER 教育研究评论写作风格"
+description_zh: "按《教育研究评论》（RER）的整合性写作语气和 APA 7 规范打磨正文、150 词摘要与引言，让综述面向广泛教育读者综合评述而非逐篇概括。"
 examples_zh:
-  - 使用Revedres 写作风格处理此任务
-  - 帮我将Revedres 写作风格应用到当前项目中
+  - "帮我按 RER 的风格重写摘要和引言，现在读起来像原始研究"
+  - "这篇 RER 草稿还在逐篇总结，帮我改成跨研究综合的写法"
 ---
 
 # Writing Style (revedres-writing-style)
