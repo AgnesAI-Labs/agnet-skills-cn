@@ -7,7 +7,7 @@ category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
 author: agnes
-version: "0.1.1"
+version: "0.1.2"
 tags:
   - 3d
   - architecture
@@ -31,7 +31,7 @@ examples_zh:
 1. 读取 `references/quality-and-design.md`；轻量确认当前宿主、CLI、版本、目标 daemon、权限，参考 `references/host-facts.md`（历史事实，需按当前版本核实）。确认许可与分发条件，见 `references/license-notices.md` 与 `assets/licenses/`。不要将旧包当作可绕过信任的安装渠道。
 2. 将 `assets/plugin-source/` **完整复制**到用户工作区；不要修改内置源码。默认保持 `muta-millennium@1.0.0`。先查同 ID 是否已安装；已有相同插件时可让用户使用已有版本；不得自动覆盖他人版本或用户已修改版本。仅用户要求不同身份/版本时按 `references/reproduction.md` 同步修改。参考 `references/source-sha256.json` 检查分发的源码文件；AGH 安装时会忽略隐藏文件。
 3. 将 `assets/licenses/Apache-2.0.txt`、`assets/licenses/three-MIT.txt` 与许可说明随工程和分发产物保留，确保实际 npm `files` 白名单包含这些文本；不得删改 three.js 原版权声明。官方公开上架前核实源码权属和第三方完整声明。新增许可文件/配置不改变展示逻辑。
-4. 在工作区运行 `node <Skill路径>/scripts/check-references.mjs --dir <工程目录> --prefix mt --version 1.0.0`（实际版本同步），再运行 `node <Skill路径>/scripts/check-panel-assets.mjs --dir <工程目录>`；核对 label/for、动态热点、模型函数、章节及声明。检查无异常后通过当前 CLI 的 `agh plugins pack` 流程重新打包；具体参数查当前 help。历史 tar.gz 仅为回归参照，不默认复用作用户的最终包。
+4. 在工作区运行 `node <Skill路径>/scripts/check-references.mjs --dir <工程目录> --prefix mt --version 1.0.0`（实际版本同步），再运行 `node <Skill路径>/scripts/check-panel-assets.mjs --dir <工程目录>`；核对 label/for、动态热点、模型函数、章节及声明。检查无异常后通过当前 CLI 的 `agh plugins pack` 流程重新打包；具体参数查当前 help。历史安装包已不再随 Skill 分发，最终包须由当前 CLI 重新打包生成。
 5. 在目标 AGH 宿主按官方方式从来源安装，用户明确确认信任/安装/更新；检查目标端源树、名册 revision/integrity、实际资产响应。不要用 CLI 安装状态代替桌面状态。没有宿主时仅交付源码或已实际构建的安装包，注明安装未验证。
 6. 逐项执行 `references/quality-and-design.md` 的专项验收，按 `references/reproduction.md` 处理异常；对照 `assets/verification/fixed-frame*.png`，不能用帧差取代视觉和交互验收。用户目视确认后才宣称还原质量已验收。
 

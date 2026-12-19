@@ -7,7 +7,7 @@ category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
 author: agnes
-version: "0.3.1"
+version: "0.3.2"
 tags:
   - agh
   - plugin
@@ -24,7 +24,7 @@ examples_zh:
   - "排查并修复现有 AGH 插件的布局和资源加载问题"
 ---
 
-# AGH 插件制作（v0.3.1）
+# AGH 插件制作（v0.3.2）
 
 目标：交付能实际使用、符合用户要求、可安装且稳定的插件；不是普通网页、静态演示或伪功能。优先保证功能与设计质量，其次用成熟资产降低重复消耗。所有相对路径均相对于本 Skill 根目录；工作输出放在用户工作区，不改 Skill 原件。
 
