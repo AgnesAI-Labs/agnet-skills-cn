@@ -1,0 +1,133 @@
+---
+name: "jom-submission"
+description: >-
+  Use when preparing a Journal of Operations Management (JOM) submission for the Wiley Research Exchange (ReX) portal — Department routing, the prescriptive cover-letter naming/recommendation protocol, the mandatory submission checklist, double-anonymization, required disclosures, and formatting/similarity compliance.
+author: "brycewang-stanford"
+version: "1.0.0"
+license: MIT
+category: education
+category_name: Education & Research
+category_name_zh: 教育科研
+tags:
+  - jom
+  - submission
+examples:
+  - Use jom submission for this task
+  - Help me apply jom submission to my current project
+name_zh: "运营管理杂志投稿检查"
+description_zh: "在 Wiley Research Exchange（ReX）门户提交《运营管理杂志》（JOM）稿件前准备：选择 Department 并路由、按规范写含推荐人姓名的投稿信、填强制提交清单、完成双盲匿名、披露要求及格式与相似度合规。"
+examples_zh:
+  - "要在 Wiley Research Exchange 提交 JOM，帮我按规则整理投稿信、checklist 和匿名文件"
+  - "帮我在 JOM 投稿时选合适的 Department 并准备推荐审稿人和利益披露"
+---
+
+# Submission Preflight for JOM (jom-submission)
+
+## When to trigger
+
+- The manuscript is written and you are about to submit
+- You need to assemble the cover letter, checklist, and disclosures
+- You must choose Departments and recommend reviewers
+- You are anonymizing files for double-anonymous review
+
+## Where and how
+
+Submit through the **Wiley Research Exchange (ReX)** portal at `wiley.atyponrex.com/journal/JOOM`. There is **no submission fee**; JOM is hybrid open access (subscription publication is free; an APC applies only if you choose CC-BY — amount 待核实, confirm on the Wiley JOM page).
+
+## The cover-letter protocol (prescriptive — do not skip)
+
+JOM's cover letter has unusual, mandatory requirements:
+
+1. **Name 2 Departments, one marked preferred**, from the 12: Healthcare Operations; Innovation and Project Management; Inter-organizational Operations; Intervention Based Research; Operational Systems; Operations Interfaces; Public Policy and Industry Studies; Social Impact; Strategy and Organization; Sustainable Operations; Technology Management; Empirical Research Methods.
+2. **Recommend at least 3 Associate Editors and at least 3 Editorial Review Board (ERB) reviewers** who are free of conflicts of interest.
+3. **Disclose** any AI use, prior dissertation/conference versions, prior use of the data, and any previous "reject and resubmit" decision on this work.
+4. **Justify the similarity score** if overall iThenticate/CrossCheck similarity exceeds 15% (and ensure no single source exceeds ~1% outside quotations).
+
+## The required checklist
+
+A completed **submission checklist** must accompany the manuscript — "Submissions will not be considered in the absence of this checklist." Complete every item before uploading (see `templates/checklist.md`).
+
+## Double-anonymous (asymmetric) anonymization
+
+Review is double-anonymous with an asymmetric rule: author identities are shared with the **Editors-in-Chief and Department Editors** but **not** with reviewers or Associate Editors. Practically: strip author names, affiliations, acknowledgements, and self-identifying citations/file metadata from the manuscript, while supplying full identities in the portal's author fields.
+
+## Format compliance
+
+Double-spaced, single-column, 11-point, one-inch margins, numbered pages, no running headers/footers; **~40-page** guidance (over-long manuscripts are returned for streamlining); **APA** style; Wiley **Data Availability Statement** required for research/synthesis articles; ORCID linked.
+
+## Checklist
+
+- [ ] Submitted via Wiley ReX (JOOM)
+- [ ] 2 Departments named, one marked preferred
+- [ ] ≥3 Associate Editors and ≥3 ERB reviewers recommended, conflict-free
+- [ ] AI / dissertation / prior-data / prior reject-and-resubmit disclosures made
+- [ ] Manuscript fully anonymized (names, affiliations, metadata, self-cites)
+- [ ] Completed JOM submission checklist attached
+- [ ] ~40 pp, double-spaced 11-pt, one-inch margins, APA, no headers/footers
+- [ ] Similarity: single-source <1%, overall <15% (or justified in cover letter)
+- [ ] Data Availability Statement included; ORCID linked
+
+## Submission-package readiness table
+
+A JOM submission is returned without review if mandatory elements are missing. The map below ties each requirement to its failure mode; verify exact current requirements (APC amount, length guidance, similarity policy) against the Wiley/JOM author pages, as several values change.
+
+| Package element | Requirement | Return/desk-reject if absent |
+|-----------------|-------------|-------------------------------|
+| Department routing | Name 2 Departments, one preferred | Misrouting or no routing stated |
+| Reviewer recommendations | ≥3 AEs and ≥3 ERB reviewers, conflict-free | Cover letter incomplete |
+| Disclosures | AI use, prior dissertation/conference, prior data use, prior reject-and-resubmit | Undisclosed prior use surfaces later |
+| Submission checklist | Completed and attached | "Not considered in the absence of this checklist" |
+| Anonymization | Names, affiliations, metadata, self-cites stripped | Identity leak to AEs/reviewers |
+| Similarity | Single-source <1%, overall <15% or justified | Unexplained high similarity |
+
+## Desk-reject and return triggers at the portal
+
+- The mandatory checklist is missing — an automatic non-consideration.
+- The cover letter omits the two-Department naming or the reviewer recommendations.
+- The manuscript exceeds the ~40-page guidance and reads as un-streamlined.
+- Author identity is inferable from un-stripped acknowledgements or file metadata.
+
+## Worked vignette: assembling a clean cover letter
+
+A team submitting an archival operations study marks Inter-organizational Operations preferred and Operational Systems alternate, names three conflict-free AEs and three ERB reviewers, and discloses a prior conference version plus prior, non-overlapping use of the dataset (illustrative). They report an iThenticate score of 12% with no single source above 1%, so no justification paragraph is needed. They confirm double-spaced 12-point with no headers, attach the completed checklist, and include the Wiley Data Availability Statement. That package clears the portal's mechanical gate and routes cleanly to the Department Editor.
+
+## Referee and editor friction points to pre-empt
+
+- *"Routing is unclear"* — state the preferred Department and why the phenomenon fits its mission.
+- *"Prior use not disclosed"* — disclose dissertation, conference, and prior-data use proactively; surprises erode editor trust.
+
+## Automated preflight (run this first)
+
+Before working through this checklist by hand, run the repository's deterministic preflight
+on the actual file (`.tex`, `.md`, `.docx` or `.pdf`):
+
+```bash
+python3 tools/preflight.py paper.pdf --venue jom-skills   # from a clone of the AJS repository
+```
+
+It reports, with a location for each finding:
+
+- this venue's machine-readable limits, review mode and required statements, when the venue has a
+  rules block (`--list-venues`);
+- citations ↔ references;
+- table and figure numbering, cross-references and standard-error notes;
+- abstract numbers traced to the tables;
+- placeholders and tracked changes.
+
+With the Research Toolkit pack installed, `rt-submission-readiness` runs the same check as stage 0
+of the full pre-submission pipeline (scorecard → referee panel → polish → cover letter). Anything
+it lists as *not checked* still needs the manual items below.
+
+## Output format
+
+```
+【Portal】Wiley ReX (JOOM)
+【Departments】preferred ...; alternate ...
+【Reviewer recs】AEs: ...; ERB: ...
+【Disclosures】AI/dissertation/prior-data/reject-resubmit ...
+【Anonymization】pass/issues
+【Checklist attached】yes/no
+【Next step】jom-review-process
+```
+
+See `templates/cover_letter_template.md` and `templates/checklist.md`.
