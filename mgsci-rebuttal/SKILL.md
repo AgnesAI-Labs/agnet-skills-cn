@@ -1,0 +1,93 @@
+---
+name: "mgsci-rebuttal"
+description: >-
+  Use when planning and drafting the revision and point-by-point response for a Management Science (INFORMS) R&R — prioritizing the Department Editor's binding concerns, addressing analytical-proof or empirical-identification objections, preserving double-anonymization, and keeping the revision within the page cap and Data-and-Code-Disclosure requirements. It handles the post-decision response; it does not run a fresh submission (mgsci-submission).
+author: "brycewang-stanford"
+version: "1.0.0"
+license: MIT
+category: education
+category_name: Education & Research
+category_name_zh: 教育科研
+tags:
+  - mgsci
+  - rebuttal
+examples:
+  - Use mgsci rebuttal for this task
+  - Help me apply mgsci rebuttal to my current project
+name_zh: "INFORMS 管理科学审稿回复"
+description_zh: "为 Management Science 修改再投录用决策规划修订与逐点回复，优先处理学系编辑必须解决的关切，回应证明或识别质疑，维持双盲匿名，并把加强后的论文控制在修订页数上限和数据代码披露要求内。"
+examples_zh:
+  - "Management Science 给了 R&R，帮我拆解学系编辑信里哪些是必须回的"
+  - "帮我起草管理科学大修的逐条回复信并控制页数"
+---
+
+# R&R Rebuttal (mgsci-rebuttal)
+
+## When to trigger
+
+- You received a major-revision (R&R) decision from Management Science
+- You have reviewer reports and a Department Editor letter and must plan the response
+- You are unsure which concerns are decisive versus advisory
+- You need to fit a strengthened paper inside the invited-revision page cap
+
+## Read the Department Editor's letter as the map
+
+In Management Science the **Department Editor** synthesizes the reviews and signals which concerns are **binding**. Plan the revision around that letter first: list every point from the DE and each reviewer, mark each binding / important / advisory, and resolve any conflicts between reviewers by deferring to the DE's framing (note the conflict explicitly in your response).
+
+## Address objections in the paper's lane
+
+- **Analytical lane.** If a reviewer questions an assumption, either defend its necessity or show the result survives relaxing it (add an extension/robustness proposition). If a proof step is challenged, tighten the proof and, where useful, add a numerical illustration. Reframe comparative statics to make the managerial intuition unmistakable.
+- **Empirical lane.** If identification is challenged, add the design test the reviewer expects (parallel-trends/event-study, alternative instruments, RDD continuity, placebo/falsification) rather than asserting validity. Add robustness across specs, samples, and measures.
+- **Fit / contribution.** If the concern is cross-department fit or "so what," strengthen the contribution framing (see `mgsci-contribution-framing`) — make the decision relevance and cross-department travel explicit.
+
+## Response-letter mechanics
+
+- One **point-by-point** letter: quote each comment, then state precisely what changed and where (section/page/exhibit).
+- Be **responsive, not defensive** — where you disagree, give evidence/argument and propose a compromise, never dismiss.
+- Provide a **summary of changes** up front so the DE and reviewers see the headline improvements quickly.
+
+## Preserve the rules on resubmission
+
+- **Double-anonymization** still holds — keep the revised manuscript and response letter free of identifying language.
+- **Page cap:** the invited revision must fit **47 pages double-spaced (25 lines/page)** or **32 pages 1.5-spaced (33 lines/page)**, 11-pt, 1-inch margins; **the online appendix is excluded** — move new proofs and secondary robustness there to stay within the limit.
+- **Data and Code Disclosure:** update the replication package so it regenerates **every** main-text result in the revised paper; the Data Editor will verify it before publication.
+- Keep author-year citation style and update references for any new work cited.
+
+## Concern-triage table
+
+The Department Editor's letter ranks concerns; treat each by type, not reviewer order.
+
+| Concern type | Treatment in the revision |
+|--------------|---------------------------|
+| DE-flagged "binding" | Resolve fully; headline it in the summary of changes |
+| Identification / proof correctness | Add the test or tighten the step; never assert |
+| Cross-department fit / "so what" | Strengthen the contribution and travel case |
+| Reviewer-only "advisory" | Address briefly; defer to DE on conflicts |
+
+## Worked micro-example (illustrative): an R&R on a platform field experiment
+
+The DE letter calls one concern binding: a referee argues the retention effect could be a novelty bump that fades. The author leads the response with the binding fix — a pre-registered 12-week follow-up showing the effect persists at roughly 3 points (illustrative) versus 4 at week 4 — placed in the main text, with extended tables moved to the online appendix to protect the page cap. A second referee wanted alternative clustering; the author adds it as a robustness column rather than asserting the original was fine. Each response quotes the comment, states the change, and gives section and exhibit. The structure (binding first, evidence not assertion, appendix offload) is the point.
+
+## Referee-pushback patterns and the venue-specific fix
+
+- **"You did not address the Department Editor's main concern."** Reorder the response so the binding DE point is resolved first and visibly.
+- **"You asserted robustness instead of showing it."** Add the actual test (placebo, alternative spec, follow-up wave) the referee named.
+- **"The revision is over the page cap."** Move new proofs and secondary tables to the online appendix, which is excluded from the count; confirm the current cap in the author guidelines.
+
+## Anti-patterns
+
+- Answering reviewers but ignoring the Department Editor's prioritization.
+- Asserting robustness instead of adding the test the reviewer asked for.
+- Letting the strengthened paper blow past the page cap by stuffing the counted body.
+- A response letter that argues without showing the corresponding manuscript change.
+
+## Output format
+
+```
+【DE binding concerns】[ranked]
+【Per-comment plan】comment → change → location (section/page/exhibit)
+【Lane fixes】proofs/assumptions OR identification/robustness added
+【Fit/contribution】strengthened: yes/no
+【Constraints】anonymized; within page cap; disclosure package updated: yes/no
+【Next step】resubmit via ScholarOne (mgsci-submission for portal mechanics)
+```
