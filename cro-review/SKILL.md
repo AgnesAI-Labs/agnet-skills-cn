@@ -15,11 +15,12 @@ tags:
 examples:
   - Use cro review for this task
   - Help me apply cro review to my current project
-name_zh: CRO营收评审
-description_zh: 质询业绩预测数据、赢单率下滑原因或销售团队扩招计划。
+name_zh: "CRO 营收评审"
+description_zh: >-
+  以 CRO 视角用六个问题审视收入预测、赢单率下滑或销售招聘决策，从管道覆盖、赢单率趋势、NRR 拆解、新人爬坡、折扣纪律和管道来源结构逐项压力测试。
 examples_zh:
-  - 使用 CRO 营收评审完成此任务
-  - 帮我审查当前项目的销售预测与赢单率情况
+  - "我们准备下季度招五个销售，帮我用 CRO 视角评审一下这个决定"
+  - "下季度收入目标比现在高 40%，帮我检查管道覆盖和赢单率撑不撑得住"
 ---
 
 # /c-level-agents:cro-review — CRO Forcing Questions

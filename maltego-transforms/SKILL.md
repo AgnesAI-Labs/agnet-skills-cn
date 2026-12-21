@@ -21,11 +21,12 @@ tags:
 examples:
   - Use maltego transforms for this task
   - Help me apply maltego transforms to my current project
-name_zh: Maltego 转换
-description_zh: 使用 Python maltego-transforms SDK 开发自定义关联图谱转换节点，适用于域名/IP 溯源及 OSINT 情报分析。
+name_zh: "Maltego 自定义转换"
+description_zh: >-
+  用 maltego-transforms Python SDK 构建自定义 Maltego 转换，把任意 API 或数据源接入链接分析图，适用于 OSINT 与威胁情报或旧库迁移。
 examples_zh:
-  - 使用 Maltego Transforms 完成此任务
-  - 帮我将 Maltego Transforms 应用到当前项目中
+  - "写一个 Maltego 转换，从域名查出证书透明日志里的子域名"
+  - "把旧的 maltego-trx 项目迁移到 maltego-transforms SDK"
 ---
 
 # Maltego Transforms

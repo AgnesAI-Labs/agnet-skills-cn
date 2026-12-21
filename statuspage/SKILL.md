@@ -23,13 +23,12 @@ tags:
 examples:
   - Use statuspage for this task
   - Help me apply statuspage to my current project
-name_zh: 状态页面
+name_zh: "Statuspage 状态页管理"
 description_zh: >-
-  Atlassian Statuspage 是一种托管状态页面服务，具有用于组件、事件和计划维护的 REST
-  API。使用此技能可以列出和更新组件状态，打开、更新和解决事件，安排维护时段，并通过使用curl或Python监控警报来自动化所有这些操作。当有人说“更新我们的状态”时使用
+  通过 Atlassian Statuspage 的 REST API 管理托管状态页，包括列出和更新组件状态、创建与解决故障、安排计划维护，并可从监控告警用 curl 或 Python 自动发布事件。
 examples_zh:
-  - 使用状态页执行此任务
-  - 帮助我将状态页面应用到我当前的项目
+  - "支付服务出故障了，帮我在 Statuspage 上发一条故障公告并更新组件状态"
+  - "下周六要升级数据库，帮我提前在状态页安排维护窗口"
 ---
 
 # Statuspage

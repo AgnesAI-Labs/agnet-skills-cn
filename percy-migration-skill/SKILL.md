@@ -22,11 +22,12 @@ tags:
 examples:
   - Use percy migration skill for this task
   - Help me apply percy migration skill to my current project
-name_zh: Percy 视觉迁移
-description_zh: 将 BrowserStack Percy（Web/App/Storybook）视觉回归测试迁移至 TestMu AI SmartUI。
+name_zh: "Percy 迁移到 SmartUI"
+description_zh: >-
+  PentAGI 是自托管的自主 AI 渗透测试平台，多智能体在隔离 Docker 容器中运行 nmap、sqlmap 等安全工具并生成漏洞报告。适用于自动化安全测试、部署 AI 驱动的漏洞扫描平台或通过 API 触发授权渗透流程。
 examples_zh:
-  - 请使用 Percy 视觉迁移完成此任务
-  - 帮我将 Percy 视觉迁移应用到当前项目中
+  - "把我们的 Cypress 项目从 Percy 迁移到 SmartUI"
+  - "percy exec 在 SmartUI 里对应什么命令？"
 ---
 
 # Percy to TestMu AI SmartUI migration

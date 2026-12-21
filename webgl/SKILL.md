@@ -21,11 +21,12 @@ tags:
 examples:
   - Use webgl for this task
   - Help me apply webgl to my current project
-name_zh: WebGL 3D 渲染
-description_zh: 在浏览器中使用 WebGL 渲染 3D 图形，涵盖渲染管线搭建、GLSL 着色器编写、缓冲区与纹理管理及交互场景。
+name_zh: "WebGL 3D 渲染"
+description_zh: >-
+  在浏览器中用 WebGL 渲染 3D 图形，搭建渲染管线、编写 GLSL 顶点与片元着色器、管理缓冲区纹理、处理相机变换并构建交互式 3D 场景。
 examples_zh:
-  - 使用 webgl 完成此任务
-  - 帮我将 webgl 应用到当前项目
+  - "用 WebGL2 写一个带纹理的旋转立方体页面"
+  - "这个 WebGL 画布一片黑，帮我排查着色器哪里出错了"
 ---
 
 # WebGL

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use hypothesis generation for this task
   - Help me apply hypothesis generation to my current project
-name_zh: 科学假设构建
-description_zh: 将初步观察转化为可检验的科学问题、候选假设、竞争性解释及可预注册的分析计划。
+name_zh: "科研假设构建"
+description_zh: >-
+  把观察或初步发现转化为证据边界清晰、可检验的科学研究计划，包括研究问题、候选假设、竞争性解释、区分性预测、测量方案和预注册分析计划，避免把假设当成事实。
 examples_zh:
-  - 使用科学假设构建能力完成此任务
-  - 帮我将科学假设构建方法应用到当前项目中
+  - "根据这组初步实验数据，帮我提出几个可证伪的假设和对应的验证设计"
+  - "把这篇论文的观察整理成一份带竞争性解释和预注册计划的科研方案"
 ---
 
 # Scientific Hypothesis Generation

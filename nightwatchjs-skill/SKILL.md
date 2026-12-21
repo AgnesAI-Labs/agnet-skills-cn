@@ -17,11 +17,12 @@ tags:
 examples:
   - Use nightwatchjs skill for this task
   - Help me apply nightwatchjs skill to my current project
-name_zh: Nightwatch测试
-description_zh: 生成集成 Selenium WebDriver、内置断言与页面对象的 JavaScript NightwatchJS E2E 测试。
+name_zh: "NightwatchJS 端到端测试"
+description_zh: >-
+  生成 JavaScript 编写的 NightwatchJS 端到端测试，NightwatchJS 集成 Selenium WebDriver、内置断言和页面对象，可用 nightwatch.conf.js 配置，也支持对接 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 NightwatchJS 测试完成此任务
-  - 帮我将 NightwatchJS 测试应用到当前项目中
+  - "用 NightwatchJS 写一个页面对象的登录流程端到端测试"
+  - "配置 nightwatch.conf.js 的 lambdatest 环境并运行测试"
 ---
 
 # NightwatchJS Automation Skill

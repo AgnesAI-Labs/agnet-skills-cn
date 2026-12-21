@@ -17,11 +17,12 @@ tags:
 examples:
   - Use openapi spec generation for this task
   - Help me apply openapi spec generation to my current project
-name_zh: OpenAPI 规范
-description_zh: 通过代码生成或设计先行方式维护 OpenAPI 3.1 规范，助力 API 文档生成、SDK 构建与契约校验。
+name_zh: "OpenAPI 规范生成与维护"
+description_zh: >-
+  从代码、设计先行文档或现有规范生成并维护 OpenAPI 3.1 接口定义，涵盖文档编写、SDK 生成、契约校验和最佳实践。
 examples_zh:
-  - 使用 OpenAPI 规范处理此任务
-  - 帮我将 OpenAPI 规范应用到当前项目
+  - "根据这个 Express 路由代码生成一份完整的 OpenAPI 3.1 规范。"
+  - "帮我评审并补全这份 OpenAPI 文档里的错误响应和安全方案。"
 ---
 
 # OpenAPI Spec Generation

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use excalidraw for this task
   - Help me apply excalidraw to my current project
-name_zh: exalidraw
+name_zh: "Excalidraw 白板"
 description_zh: >-
-  Excalidraw 是一个开源虚拟白板，作为 React 组件提供，用于手绘风格的图表。使用它可以在 React 或 Next.js
-  应用程序中嵌入白板、从代码或 Mermaid 文本生成图表、导出 PNG/SVG/.excalidraw 文件或连接协作。触发器 - “将
-  Excalidraw 添加到我的应用程序”、“生成架构图”、“exp
+  将 Excalidraw 手绘风格虚拟白板嵌入 React 或 Next.js 应用，或用代码和 Mermaid 生成图表、导出 PNG/SVG/.excalidraw 文件并接入协作。
 examples_zh:
-  - 使用 excalidraw 执行此任务
-  - 帮助我将 excalidraw 应用到我当前的项目中
+  - "在我的 Next.js 应用里加一个 Excalidraw 白板页面"
+  - "把这份 Mermaid 流程图转成 Excalidraw 图并导出 SVG"
 ---
 
 # Excalidraw — Hand-Drawn Whiteboard SDK

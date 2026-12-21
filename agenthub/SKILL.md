@@ -16,11 +16,12 @@ tags:
 examples:
   - Use agenthub for this task
   - Help me apply agenthub to my current project
-name_zh: Agent并发竞优
-description_zh: 在独立 git worktree 中并行启动多个 Agent 尝试同一任务，评分对比并合并最优方案。
+name_zh: "AgentHub 多方案竞优"
+description_zh: >-
+  在同一个任务上并行启动多个智能体各自在独立 git worktree 中尝试，由协调者评估结果并合并最优方案。适用于比较多种实现、生成多版本文案或探索不同研究角度。
 examples_zh:
-  - 对当前任务使用 Agent 并发竞优
-  - 帮我在当前项目中运行 Agent 并发竞优
+  - "让三个智能体分别实现这个页面，比较后合并最好的那一版"
+  - "并行生成五版营销文案，我看看哪一版效果最好"
 ---
 
 # AgentHub — Multi-Agent Collaboration

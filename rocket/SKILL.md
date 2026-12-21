@@ -21,14 +21,12 @@ tags:
 examples:
   - Use rocket for this task
   - Help me apply rocket to my current project
-name_zh: 火箭
+name_zh: "Rocket Web 框架"
 description_zh: >-
-  Rocket 是一个 Rust Web 框架，用于构建类型安全的 HTTP API 和具有属性宏路由、请求防护、JSON 和表单处理、托管状态和整流罩的
-  Web 应用程序。当用户想要使用 Rocket 0.5 编写 Rust REST API、通过请求防护添加身份验证、共享数据库池、配置
-  Rocket.toml 或 unit-tes 时，请使用此技能
+  Rocket 是基于 Rust 的类型安全 Web 框架，支持属性宏路由、请求守卫、JSON 与表单处理、托管状态和 fairings，适用于构建 Rust REST API 和 Web 应用。
 examples_zh:
-  - 使用火箭来完成此任务
-  - 帮助我将火箭应用到我当前的项目中
+  - "用 Rocket 0.5 写一个带 API Key 请求守卫的订单接口"
+  - "给 Rocket 项目配置 rocket_db_pools 连接 SQLite 并写路由测试"
 ---
 
 # Rocket — Type-Safe Rust Web Framework

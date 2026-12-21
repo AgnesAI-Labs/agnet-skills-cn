@@ -23,11 +23,12 @@ tags:
 examples:
   - Use mintlify for this task
   - Help me apply mintlify to my current project
-name_zh: Mintlify 文档
-description_zh: 基于 Git 仓库 MDX 与 docs.json 的开发者文档托管平台，内置搜索、OpenAPI 交互调试台及 AI 助手。
+name_zh: "Mintlify 文档站点"
+description_zh: >-
+  Mintlify 托管文档平台使用指南，基于 Git 仓库中的 MDX 文件和 docs.json 构建文档站，支持搜索、OpenAPI API 参考、本地预览和部署。
 examples_zh:
-  - 使用 Mintlify 完成此任务
-  - 帮我将 Mintlify 应用到当前项目中
+  - "用 Mintlify 从 OpenAPI 规范生成 API 参考文档站"
+  - "把旧的 mint.json 项目迁移到 docs.json 并配置本地预览"
 ---
 
 # Mintlify

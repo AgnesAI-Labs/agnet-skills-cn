@@ -23,14 +23,12 @@ tags:
 examples:
   - Use calendar integration for this task
   - Help me apply calendar integration to my current project
-name_zh: 日历集成
+name_zh: "日历集成"
 description_zh: >-
-  与 Google 日历和 Microsoft Outlook
-  日历集成，以进行日程安排、事件管理和可用性跟踪。当有人要求“创建日历事件”、“检查空闲时间”、“安排会议”、“同步日历”、“Google 日历
-  API”、“Outlook 日历 API”、“预订系统”、“查找空闲时段”或“管理重复事件”时使用。 C
+  集成 Google Calendar API v3 和 Microsoft Outlook Calendar（Graph API），实现日程创建与修改、忙闲查询、重复事件和 webhook 通知，用于构建预约系统、会议协调等调度功能。
 examples_zh:
-  - 使用日历集成来执行此任务
-  - 帮助我将日历集成应用到我当前的项目中
+  - "帮我写个脚本查询团队几个人的共同空闲时间并安排周会"
+  - "用 Microsoft Graph 创建每天早上的站会重复日程并同步到日历"
 ---
 
 # Calendar Integration

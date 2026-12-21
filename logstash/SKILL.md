@@ -20,11 +20,12 @@ tags:
 examples:
   - Use logstash for this task
   - Help me apply logstash to my current project
-name_zh: Logstash 管道
-description_zh: 配置 Logstash 日志采集、解析与转换管道，编写 Grok 模式解析非结构化日志并输出至 Elasticsearch。
+name_zh: "Logstash 日志管道"
+description_zh: >-
+  配置 Logstash 完成日志采集、解析、转换和输出，编写 Grok 模式、解析非结构化日志、丰富事件，并搭建多管道部署。
 examples_zh:
-  - 使用 Logstash 完成此任务
-  - 帮我将 Logstash 应用到当前项目中
+  - "用 Grok 解析 nginx 访问日志并输出到 Elasticsearch"
+  - "按来源把日志拆成几条独立的 Logstash 管道"
 ---
 
 # Logstash

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use design qa for this task
   - Help me apply design qa to my current project
-name_zh: UI 设计走查
-description_zh: 在 UI 页面或组件交付前对实际渲染效果做质量门禁，排查无效控件、占位文案、焦点丢失、缺失状态及对比度问题。
+name_zh: "UI 质量走查"
+description_zh: >-
+  在界面交付前检查实际渲染结果，发现无响应控件、占位文案、缺失的加载/空/错误状态、对比度不足、过小点击目标和布局错乱等客观缺陷。
 examples_zh:
-  - 使用 UI 设计走查完成此任务
-  - 帮我将 UI 设计走查应用到当前项目
+  - "上线前帮我走查这个页面，看看有没有点不动的按钮和缺失的空状态。"
+  - "这个界面看起来半成品，帮我检查焦点样式、对比度和响应式布局。"
 ---
 
 # Design QA

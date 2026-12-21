@@ -19,11 +19,12 @@ tags:
 examples:
   - Use readme polish for this task
   - Help me apply readme polish to my current project
-name_zh: README美化
-description_zh: 审计并升级现有 README，对标同类顶级仓库重构首屏、信息层级及徽章与 Mermaid 展示。
+name_zh: "README 优化升级"
+description_zh: >-
+  对已有 README 做信息层级梳理和可扫描性优化，添加徽章、Mermaid 图、提示块和折叠区，对标同生态头部仓库并执行确定性 lint 检查。
 examples_zh:
-  - 使用 README 美化处理此任务
-  - 帮我将 README 美化应用到当前项目中
+  - "帮我优化这个项目的 README，首屏太空了，加上徽章和一张 Mermaid 架构图"
+  - "看看我们仓库的 README 和同类头部项目比还差什么，帮我重写结构"
 ---
 
 # README Polish

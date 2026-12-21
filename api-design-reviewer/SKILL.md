@@ -17,11 +17,12 @@ tags:
 examples:
   - Use api design reviewer for this task
   - Help me apply api design reviewer to my current project
-name_zh: API设计评审
-description_zh: 评审新增或变更 REST API 的 PR 与规范，校验命名规范、检测破坏性变更并生成设计评分。
+name_zh: "API 设计评审"
+description_zh: >-
+  审查新增或修改 REST 接口的 PR 与规范，通过 api_linter.py、breaking_change_detector.py 和 api_scorecard.py 检查约定、识别破坏性变更并给出设计评分。
 examples_zh:
-  - 使用 API 设计评审处理此任务
-  - 帮我将 API 设计评审应用到当前项目中
+  - "这个 PR 新增了三个 REST 接口，帮我做一下 API 设计评审，重点看有没有破坏性变更"
+  - "帮我用 api_scorecard.py 给这份接口规范打分，并列出需要修改的 lint 问题"
 ---
 
 # API Design Reviewer

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use xcuitest skill for this task
   - Help me apply xcuitest skill to my current project
-name_zh: XCUITest 测试
-description_zh: 生成 Swift 语言的 iOS/iPadOS 原生 XCUITest UI 测试，支持本地模拟器与 TestMu AI 云真机。
+name_zh: "XCUITest 界面测试"
+description_zh: >-
+  生成 Swift 编写的 iOS/iPadOS XCUITest 界面自动化测试，涵盖元素查询、操作断言、系统弹窗处理、页面对象模式，支持本地模拟器和 TestMu AI 云真机。
 examples_zh:
-  - 请使用 XCUITest 测试完成此任务
-  - 帮我将 XCUITest 测试应用到当前项目中
+  - "给这个 iOS 登录流程写一组 XCUITest 界面测试"
+  - "在 XCUITest 里处理相机权限系统弹窗并断言跳转结果"
 ---
 
 # XCUITest Automation Skill

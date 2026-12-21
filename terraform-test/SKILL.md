@@ -18,11 +18,12 @@ tags:
 examples:
   - Use terraform test for this task
   - Help me apply terraform test to my current project
-name_zh: Terraform测试
-description_zh: 编写和运行.tftest.hcl测试文件，含run块场景、断言校验、Provider模拟与故障排查。
+name_zh: "Terraform 测试编写"
+description_zh: >-
+  编写和运行 Terraform 内置测试，覆盖 .tftest.hcl 文件结构、run 块与断言、provider 和 data source mock、模块输出验证及测试语法排错。
 examples_zh:
-  - 使用 Terraform 测试完成此任务
-  - 帮我为当前项目编写和运行 Terraform 测试
+  - "帮我给这个 VPC 模块写一份 Terraform 测试，验证输出和资源数量"
+  - "我的 .tftest.hcl 运行失败，帮我检查断言和 mock provider 配置"
 ---
 
 # Terraform Test

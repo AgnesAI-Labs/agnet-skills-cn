@@ -20,11 +20,12 @@ tags:
 examples:
   - Use product launch war room for this task
   - Help me apply product launch war room to my current project
-name_zh: 产品发布作战室
-description_zh: 模拟多方专家与客户视角辩论产品发布方案，识别致命风险并输出Go/No-Go决策与计划。
+name_zh: "产品发布作战室"
+description_zh: >-
+  为新品发布、重新定位或调价召开上市作战室，组织对立视角的专家与客户画像辩论方案、做发布前预演，给出 go/no-go 结论以及分阶段上线计划、负责人和止损条件。
 examples_zh:
-  - 使用产品发布作战室完成此任务
-  - 帮我将产品发布作战室应用到当前项目中
+  - "下个月要上线新版本，帮我开一次发布作战室评审风险和上线节奏"
+  - "我们准备调整价格，帮我做发布前风险推演并给出分阶段上线方案"
 ---
 
 # Product Launch War Room

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use memory status for this task
   - Help me apply memory status to my current project
-name_zh: 记忆健康检查
-description_zh: 检查 Agent 自动记忆的行数、主题文件、容量、过期条目及可清理项。
+name_zh: "记忆状态检查"
+description_zh: >-
+  检查智能体自动记忆的健康状态，报告行数占用、主题文件、容量预警和过期条目，提示需要清理的内容。
 examples_zh:
-  - 对当前任务使用记忆健康检查
-  - 帮我在当前项目中检查记忆健康状态
+  - "看看我的自动记忆现在用了多少行，是不是快满了"
+  - "检查记忆目录里有没有引用已删除文件的过期条目"
 ---
 
 # /si:memory-status — Memory Health Dashboard

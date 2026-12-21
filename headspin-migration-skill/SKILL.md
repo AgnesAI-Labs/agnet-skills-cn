@@ -25,13 +25,12 @@ tags:
 examples:
   - Use headspin migration skill for this task
   - Help me apply headspin migration skill to my current project
-name_zh: HeadSpin 迁移
+name_zh: "HeadSpin 迁移至 TestMu AI"
 description_zh: >-
-  将 HeadSpin Appium/Selenium 端点、User Flows 及 Playwright/Puppeteer 测试迁移至 TestMu
-  AI。
+  将任意语言或框架的自动化测试从 HeadSpin 迁移到 TestMu AI（原 LambdaTest），涵盖设备端点、headspin 能力项、User Flows、automation-config API 和 hs connect browser 的替换方案。
 examples_zh:
-  - 请使用 HeadSpin 迁移助手完成此任务
-  - 帮我将 HeadSpin 迁移助手应用到当前项目中
+  - "把这个仓库里 HeadSpin 的 Appium 端点配置迁移到 TestMu AI"
+  - "列出 HeadSpin capabilities 对应的 TestMu AI 写法并生成迁移清单"
 ---
 
 # HeadSpin to TestMu AI migration

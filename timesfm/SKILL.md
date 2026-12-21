@@ -19,13 +19,12 @@ tags:
 examples:
   - Use timesfm for this task
   - Help me apply timesfm to my current project
-name_zh: 次调频
+name_zh: "TimesFM 零样本预测"
 description_zh: >-
-  使用 Google 预训练的 TimesFM
-  基础模型预测时间序列，零样本且无训练步骤。当用户要求预测销售或需求、预测服务器指标、获取预测间隔、添加协变量或针对预测标记异常而不构建自定义模型时使用。
+  使用 Google Research 的预训练 TimesFM 基础模型直接预测时间序列，无需训练即可零样本输出点预测和分位数，适用于销售与需求预测、服务器指标预测、预测区间和异常标记。
 examples_zh:
-  - 使用 timesfm 执行此任务
-  - 帮助我将 timesfm 应用到我当前的项目中
+  - "用 TimesFM 预测我们下个月的日活走势，并给出预测区间"
+  - "不训练模型，直接拿 TimesFM 对这段服务器 CPU 指标做异常检测"
 ---
 
 # TimesFM

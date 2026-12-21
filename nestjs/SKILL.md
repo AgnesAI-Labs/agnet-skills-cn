@@ -20,11 +20,12 @@ tags:
 examples:
   - Use nestjs for this task
   - Help me apply nestjs to my current project
-name_zh: NestJS 后端框架
-description_zh: 基于 TypeScript 的 Node.js 服务端框架，支持模块化、依赖注入、REST API、JWT 守卫、TypeORM 与版本升级。
+name_zh: "NestJS 后端框架"
+description_zh: >-
+  基于 TypeScript 的服务端框架，采用模块、依赖注入、控制器、守卫和管道组织代码，适合构建 REST API、接入校验、JWT 鉴权、TypeORM 和测试，也覆盖从 v11 升级到 v12。
 examples_zh:
-  - 使用 NestJS 处理此任务
-  - 帮我将 NestJS 应用到当前项目中
+  - "用 NestJS 新建一个带 JWT 登录保护和 DTO 校验的文章接口"
+  - "把我的 NestJS 11 服务升级到 12，需要处理 ESM 和配置哪些改动？"
 ---
 
 # NestJS

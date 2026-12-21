@@ -17,11 +17,12 @@ tags:
 examples:
   - Use marketing skills for this task
   - Help me apply marketing skills to my current project
-name_zh: 营销技能导航
-description_zh: 按业务分组检索全部 44 项营销技能并路由至最匹配的一项，本身不直接执行具体营销工作。
+name_zh: "营销技能索引"
+description_zh: >-
+  营销插件中的索引技能，按分组列出 44 个营销专业技能并路由到最合适的一个，本身不执行营销工作。
 examples_zh:
-  - 使用营销技能导航处理此任务
-  - 帮我将营销技能导航应用到当前项目中
+  - "我想做 SEO 相关的营销，该用哪个技能"
+  - "列出营销插件里和转化率优化有关的技能"
 ---
 
 # Marketing Skills — Directory + Router

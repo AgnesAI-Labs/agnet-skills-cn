@@ -16,11 +16,12 @@ tags:
 examples:
   - Use self eval for this task
   - Help me apply self eval to my current project
-name_zh: 工作诚实自评
-description_zh: 通过双维度评估与反方质询防止虚高打分，对已完成的工作输出客观诚实的自我复盘评分。
+name_zh: "工作自评"
+description_zh: >-
+  用双维度评分模型诚实地评估已完成的工作，分别衡量任务难度与执行质量，并通过强制反方论证抑制评分虚高，适合任务复盘和自我审查。
 examples_zh:
-  - 使用工作诚实自评处理此任务
-  - 帮我将工作诚实自评应用到当前项目中
+  - "诚实地评价一下我们刚才完成的这个功能实现，给出评分和理由"
+  - "帮我复盘这次 Bug 修复，指出哪里做得好、哪里还能改进"
 ---
 
 # Self-Eval: Honest Work Evaluation

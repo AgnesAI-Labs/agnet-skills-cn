@@ -18,11 +18,12 @@ tags:
 examples:
   - Use nextjs app router patterns for this task
   - Help me apply nextjs app router patterns to my current project
-name_zh: Next.js 路由
-description_zh: 掌握 Next.js 14+ App Router 架构，涵盖 Server Components、流式渲染、并行路由与 SSR/SSG 优化。
+name_zh: "Next.js App Router 模式"
+description_zh: >-
+  讲解 Next.js 14+ App Router 的核心模式，包括服务端组件、流式渲染、并行与拦截路由、数据获取与缓存，以及从 Pages Router 迁移和 Server Actions 实践。
 examples_zh:
-  - 使用 Next.js 路由处理此任务
-  - 帮我将 Next.js 路由应用到当前项目
+  - "用 App Router 的并行路由和流式加载做一个仪表板页面"
+  - "把现有的 Pages Router 项目迁移到 App Router，服务端组件该怎么拆分？"
 ---
 
 # Next.js App Router Patterns

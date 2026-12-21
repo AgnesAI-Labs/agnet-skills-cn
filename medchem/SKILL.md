@@ -15,11 +15,12 @@ tags:
 examples:
   - Use medchem for this task
   - Help me apply medchem to my current project
-name_zh: 药物化学分子筛选
-description_zh: 应用类药性规则（Lipinski、Veber）与 PAINS 等结构警报目录，通过 medchem 进行化合物分诊筛选。
+name_zh: "药物化学筛选"
+description_zh: >-
+  使用药物化学过滤器对化合物库进行优先级筛选，涵盖类药性规则、PAINS 等结构警示目录、分子复杂度指标和 medchem 查询语言。
 examples_zh:
-  - 使用 medchem 完成此任务
-  - 帮我将 medchem 应用到当前项目中
+  - "用 Lipinski 和 PAINS 规则过滤这批化合物库，筛出候选分子"
+  - "按类药性和结构警示对 CSV 里的 SMILES 列表做初步筛选"
 ---
 
 # Medchem

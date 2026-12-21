@@ -21,13 +21,12 @@ tags:
 examples:
   - Use cypress for this task
   - Help me apply cypress to my current project
-name_zh: 柏树
+name_zh: "Cypress 端到端测试"
 description_zh: >-
-  使用 Cypress 协助进行 Web 应用程序的端到端测试。在编写 E2E 测试、设置组件测试、使用并行化配置 CI
-  管道或构建自定义测试命令时使用。触发词：cypress、e2e 测试、端到端、cypress run、cy.get、集成测试、浏览器测试。
+  使用 Cypress 16 为 Web 应用编写端到端测试和组件测试，覆盖安装配置、测试编写、网络拦截、并行 CI 流水线和自定义命令，测试直接在浏览器中运行。
 examples_zh:
-  - 使用 cypress 执行此任务
-  - 帮助我将 cypress 应用到我当前的项目中
+  - "给结算流程写 Cypress 端到端测试，覆盖填写地址和支付成功两种路径"
+  - "配置 Cypress 并行 CI 并录制测试视频，Node 22 环境"
 ---
 
 # Cypress

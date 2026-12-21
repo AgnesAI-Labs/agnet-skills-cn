@@ -22,11 +22,12 @@ tags:
 examples:
   - Use pact for this task
   - Help me apply pact to my current project
-name_zh: Pact 契约测试
-description_zh: 使用 Pact JS 搭建消费者驱动的契约测试，包含契约生成、提供方验证及集成 Pact Broker/PactFlow 的 CI 部署检查。
+name_zh: "Pact 契约测试"
+description_zh: >-
+  使用 Pact JS 搭建消费者驱动的契约测试，包括写入 pact 文件的消费者测试、回放验证的提供方测试，以及用 Pact Broker 或 PactFlow 配合 can-i-deploy 在 CI 中控制部署。
 examples_zh:
-  - 使用 Pact 处理此任务
-  - 帮我将 Pact 应用到当前项目中
+  - "帮我在订单服务和支付服务之间搭一套 Pact 契约测试"
+  - "在 CI 里配置 Pact Broker 和 can-i-deploy，防止提供方改字段后破坏调用方"
 ---
 
 # Pact Contract Testing (Pact JS)

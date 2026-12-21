@@ -20,11 +20,12 @@ tags:
 examples:
   - Use linkedin sales navigator alt for this task
   - Help me apply linkedin sales navigator alt to my current project
-name_zh: 领英潜客挖掘器
-description_zh: 分析领英档案提取职位与公司信息，识别决策人、追踪跳槽动态并补全精准潜客名单。
+name_zh: "领英潜客名单挖掘"
+description_zh: >-
+  仅利用公开信息在 LinkedIn 上构建精准潜在客户名单：分析主页提取职位、公司、地区和近期动态，识别决策者、追踪职位变动并补充联系方式，用于销售开发和线索挖掘。
 examples_zh:
-  - 使用领英潜客挖掘器完成此任务
-  - 帮我将领英潜客挖掘器应用到当前项目中
+  - "根据这份理想客户画像，帮我整理一批目标公司的决策者领英名单"
+  - "找出这批目标客户里最近换了新职位的人，作为暖场触达对象"
 ---
 
 # LinkedIn Sales Navigator Alternative

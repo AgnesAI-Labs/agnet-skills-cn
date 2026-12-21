@@ -21,13 +21,12 @@ tags:
 examples:
   - Use nextjs for this task
   - Help me apply nextjs to my current project
-name_zh: Next.js 开发
+name_zh: "Next.js 开发"
 description_zh: >-
-  使用 Next.js 16 构建生产级 React 应用，涵盖 App Router、Server Components、Server Actions
-  及部署。
+  基于 Next.js 16 构建生产级 React 应用，覆盖 App Router、Server Components、Server Actions、proxy 文件、Cache Components 和 Vercel 或自托管部署。
 examples_zh:
-  - 使用 Next.js 处理此任务
-  - 帮我将 Next.js 应用到当前项目中
+  - "用 Next.js 16 的商品详情页做一个带缓存外壳和实时库存的页面"
+  - "帮我把 Next.js 14 项目升级到 16，处理 middleware 改名和 params 异步访问"
 ---
 
 # Next.js

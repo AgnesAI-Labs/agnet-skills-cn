@@ -18,11 +18,12 @@ tags:
 examples:
   - Use arquiteto de empresa for this task
   - Help me apply arquiteto de empresa to my current project
-name_zh: 企业架构文档化
-description_zh: 通过12阶段访谈将公司业务体系代码化为版本受控的Markdown知识库(OKF包)并自动校验。
+name_zh: "公司架构文档化"
+description_zh: >-
+  以版本可控的 Markdown 把整家公司文档化为 OKF 知识包，通过 12 阶段访谈逐步梳理战略、财务、市场与运营，并生成可被 AI 智能体阅读的公司知识图谱。
 examples_zh:
-  - 使用企业架构文档化完成此任务
-  - 帮我将当前公司或项目梳理为版本化知识库
+  - "帮我把公司愿景、业务和财务整理成一份可版本管理的公司文档"
+  - "按 12 阶段访谈的方式，帮我搭建一份 AI 能读懂的公司知识库"
 ---
 
 # Company Architect

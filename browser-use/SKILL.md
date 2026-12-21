@@ -22,13 +22,12 @@ tags:
 examples:
   - Use browser use for this task
   - Help me apply browser use to my current project
-name_zh: 浏览器使用
+name_zh: "Browser Use 浏览器自动化"
 description_zh: >-
-  Browser Use 是一个开源 Python 库，可让 LLM 代理驱动真正的浏览器来导航网站、填写表单、单击并从简单的英语任务中提取数据。当用户希望
-  AI 代理自动化网站、抓取需要点击或登录的页面、从网络返回结构化数据、向编码代理添加浏览器工具或运行时使用
+  Browser Use 是开源 Python 库，让大语言模型智能体根据自然语言任务操作真实浏览器，完成导航、填表、点击和结构化数据提取，可用于需要登录或点击的网页抓取、为编码智能体增加浏览器工具等场景。
 examples_zh:
-  - 使用浏览器执行此任务
-  - 帮助我将浏览器的使用应用到我当前的项目
+  - "用 Browser Use 写个脚本抓取 Hacker News 首页前 5 条帖子并输出 JSON"
+  - "帮我用 Browser Use 登录后台查一下订单状态，在 CI 里无头运行"
 ---
 
 # Browser Use — AI Browser Automation Agent

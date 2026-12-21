@@ -21,11 +21,12 @@ tags:
 examples:
   - Use lm studio subagents for this task
   - Help me apply lm studio subagents to my current project
-name_zh: LMStudio本地代理
-description_zh: 通过 LM Studio 将摘要、分类或批处理子任务卸载到本地 LLM 执行，降低 API 调用成本并实现本地推理。
+name_zh: "LM Studio 本地模型子代理"
+description_zh: >-
+  通过 LM Studio 把摘要、分类、数据提取等任务交给本地大语言模型处理，节省 API 成本并保护隐私，支持创建专用子代理和批量处理。
 examples_zh:
-  - 使用 LM Studio 子代理完成此任务
-  - 帮我将 LM Studio 子代理应用到当前项目中
+  - "用 LM Studio 本地模型把这 500 条客服工单批量总结一下"
+  - "把邮件分类交给本地模型，帮我配一个专用子代理"
 ---
 
 # LM Studio Subagents

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use dagster for this task
   - Help me apply dagster to my current project
-name_zh: 匕首
-description_zh: Dagster 是一个围绕软件定义资产概念构建的数据管道编排器。学习定义资产、操作、作业、计划、传感器和资源以构建可维护的数据平台。
+name_zh: "Dagster 数据编排"
+description_zh: >-
+  Dagster 是围绕软件定义资产的数据管道编排器，用 Python 声明资产及其血缘，支持资源、调度与传感器、分区资产和 Dagster UI，适合构建可增量计算的数据管道。
 examples_zh:
-  - 使用 dagster 执行此任务
-  - 帮助我将 dagster 应用到我当前的项目中
+  - "用 Dagster 写一条每日营收的资产管道，按日期分区并接上定时调度"
+  - "监听某个目录的新文件落地，触发 Dagster 资产重新计算"
 ---
 
 # Dagster

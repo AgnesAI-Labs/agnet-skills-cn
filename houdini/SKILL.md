@@ -24,14 +24,12 @@ tags:
 examples:
   - Use houdini for this task
   - Help me apply houdini to my current project
-name_zh: 胡迪尼
+name_zh: "SideFX Houdini 程序化"
 description_zh: >-
-  SideFX Houdini 是一个基于节点的 3D 应用程序，用于程序建模、模拟、视觉效果和 USD 场景组装，使用 VEX 和 Python（hou
-  模块）编写脚本。当用户要求“编写 VEX wrangle”、“使用 Python 编写 Houdini 脚本”、“从命令行运行 hython”、“使用
-  husk 渲染 USD 文件”、“设置 Pyro、FLIP、Vellum 或 RBD”时使用
+  SideFX Houdini 是基于节点的 3D 软件，用于程序化建模、模拟、视效和 USD 场景组装，可通过 VEX 和 Python 的 hou 模块编写脚本，覆盖 Houdini 22 的网络类型、PDG 与数字资产。
 examples_zh:
-  - 使用 houdini 执行此任务
-  - 帮我将houdini应用到我当前的项目中
+  - "帮我写一段 VEX 代码给 wrangle 节点做点属性计算"
+  - "用 hython 批量渲染这些 USD 文件并配置 Solaris 场景"
 ---
 
 # SideFX Houdini — Procedural 3D & VFX

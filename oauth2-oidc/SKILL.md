@@ -22,11 +22,12 @@ tags:
 examples:
   - Use oauth2 oidc for this task
   - Help me apply oauth2 oidc to my current project
-name_zh: OAuth2与OIDC
-description_zh: 实施 OAuth 2.0 与 OpenID Connect 安全认证授权，涵盖授权流程、Token 校验、PKCE 及社交登录配置。
+name_zh: "OAuth 2.0 与 OIDC 认证"
+description_zh: >-
+  指导实现 OAuth 2.0 与 OpenID Connect 的认证授权流程，包括授权码加 PKCE、JWT 令牌校验、刷新令牌轮换、社交登录和单点登录集成。
 examples_zh:
-  - 使用 OAuth2/OIDC 处理此任务
-  - 帮我将 OAuth2/OIDC 应用到当前项目中
+  - "给这个 Next.js 应用加上 Google 社交登录，用授权码加 PKCE 流程。"
+  - "帮我写一个校验 JWT 的中间件，保护这个 REST API 的接口。"
 ---
 
 # OAuth 2.0 / OpenID Connect

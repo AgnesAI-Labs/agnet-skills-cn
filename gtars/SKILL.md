@@ -15,11 +15,12 @@ tags:
 examples:
   - Use gtars for this task
   - Help me apply gtars to my current project
-name_zh: Gtars 基因组区间
-description_zh: 使用 Gtars 进行基因组区间集合运算、重叠计数、覆盖度计算、分词及 BEDbase 规划。
+name_zh: "Gtars 基因组区间"
+description_zh: >-
+  Gtars 提供 Rust 原生实现、Python 绑定和 CLI，用于基因组区间与参考序列的集合运算、重叠计数、共识覆盖、分词和片段处理。
 examples_zh:
-  - 使用 gtars 完成此任务
-  - 帮我将 gtars 应用到当前项目中
+  - "用 gtars 计算两个 BED 区间集合的重叠与覆盖度"
+  - "用 Python 绑定把基因组区间做 tokenization 并统计片段"
 ---
 
 # Gtars

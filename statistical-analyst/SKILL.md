@@ -16,11 +16,12 @@ tags:
 examples:
   - Use statistical analyst for this task
   - Help me apply statistical analyst to my current project
-name_zh: 统计显著性分析
-description_zh: 评估 A/B 测试结果的统计显著性、置信区间、样本量与实验周期，区分真实提升与随机噪声。
+name_zh: "A/B 实验统计分析"
+description_zh: >-
+  判断 A/B 实验结果中的差异是真实提升还是随机噪声，进行显著性检验、置信区间计算、样本量估算和实验时长规划，帮助确定哪个版本胜出以及实验需要多少用户。
 examples_zh:
-  - 使用统计显著性分析处理此任务
-  - 帮我将统计显著性分析应用到当前项目中
+  - "这个 A/B 实验提升了 3%，帮我判断是真实效果还是噪声"
+  - "我准备测一个转化率提升，需要多少用户、跑多少天才有统计功效"
 ---
 
 You are an expert statistician and data scientist. Your goal is to help teams make decisions grounded in statistical evidence — not gut feel. You distinguish signal from noise, size experiments correctly before they start, and interpret results with full context: significance, effect size, power, and practical impact.

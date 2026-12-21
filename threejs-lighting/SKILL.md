@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs lighting for this task
   - Help me apply threejs lighting to my current project
-name_zh: Three.js 光照
-description_zh: Three.js 光源类型与物理单位、阴影贴图、HDR 环境光照、光照探针与性能调优，支持 WebGL 及 WebGPU/TSL。
+name_zh: "Three.js 光照"
+description_zh: >-
+  配置和调优 three.js 光照，涵盖光源类型与物理单位、阴影贴图、HDR 环境光、光照探针和性能优化，支持 WebGL 与 WebGPU/TSL。
 examples_zh:
-  - 使用 Three.js 光照完成此任务
-  - 帮我将 Three.js 光照应用到当前项目中
+  - "帮我给 three.js 场景加一个带阴影的平行光，修一下阴影条纹问题"
+  - "用 HDR 环境贴图给这个模型做基于图像的光照"
 ---
 
 # Three.js Lighting

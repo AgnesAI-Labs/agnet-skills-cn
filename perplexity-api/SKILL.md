@@ -21,13 +21,12 @@ tags:
 examples:
   - Use perplexity api for this task
   - Help me apply perplexity api to my current project
-name_zh: 困惑 api
+name_zh: "Perplexity API 联网问答"
 description_zh: >-
-  Perplexity API
-  提供基于实时网络搜索的法学硕士答案，并附有引用的来源。当您需要人工智能响应、研究助理、事实核查、时事报道或任何需要超出法学硕士培训截止范围的知识的任务时使用。返回引用的来源以及答案。
+  调用 Perplexity API 获得基于实时联网搜索并附带引用来源的大语言模型回答。适用于需要最新信息的 AI 响应、研究助手、事实核查、时事报道等超出模型训练截止时间的任务。
 examples_zh:
-  - 使用 perplexity api 执行此任务
-  - 帮助我将 perplexity api 应用到我当前的项目中
+  - "用 Perplexity API 写一个带引用来源的研究助手"
+  - "调用 Perplexity 搜索今天的行业新闻并返回来源链接"
 ---
 
 # Perplexity API

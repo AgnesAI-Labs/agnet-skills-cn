@@ -19,11 +19,12 @@ tags:
 examples:
   - Use squad agents for this task
   - Help me apply squad agents to my current project
-name_zh: 小队特工
-description_zh: 使用 Squad 框架构建可在项目上进行协作的 AI 代理团队。使用场合：编排多个专业代理、构建协作式 AI 工作流程、跨代理团队委派复杂任务。
+name_zh: "Squad 智能体团队"
+description_zh: >-
+  基于 Squad 框架在 GitHub Copilot 中搭建协作式 AI 开发团队，把前端、后端、测试等角色以文件形式放进仓库，每个成员在独立上下文中运行、跨会话持久化并互相通信。
 examples_zh:
-  - 使用小队特工执行此任务
-  - 帮助我将小队代理应用到我当前的项目中
+  - "用 Squad 给我的仓库搭一个包含前端、后端和测试的 AI 开发团队"
+  - "初始化 Squad 并配置 GitHub 认证，然后启动团队做 issue 分诊"
 ---
 
 # Squad Agents

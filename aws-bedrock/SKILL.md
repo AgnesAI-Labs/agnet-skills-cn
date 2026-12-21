@@ -20,13 +20,12 @@ tags:
 examples:
   - Use aws bedrock for this task
   - Help me apply aws bedrock to my current project
-name_zh: aws 基岩
+name_zh: "Amazon Bedrock 模型服务"
 description_zh: >-
-  AWS Bedrock — AWS 基础设施上的完全托管基础模型。在 AWS 原生环境中部署 AI、需要企业合规性（SOC2、HIPAA）、在 AWS
-  上运行 Claude 或 Llama、利用 RAG 知识库或应用 Guardrails 来确保内容安全时使用。
+  AWS 全托管的基础模型服务，通过统一 API 调用 Claude、Llama 等模型，支持 Converse API、流式输出、工具调用、Knowledge Bases 检索增强与 Guardrails 内容安全。
 examples_zh:
-  - 使用 aws bedrock 执行此任务
-  - 帮助我将 aws bedrock 应用到我当前的项目中
+  - "用 Python 调用 Bedrock 上的 Claude 模型并开启流式输出"
+  - "在 Bedrock 上建一个 Knowledge Base 做文档问答"
 ---
 
 # AWS Bedrock

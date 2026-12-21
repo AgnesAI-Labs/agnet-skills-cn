@@ -23,14 +23,12 @@ tags:
 examples:
   - Use gemini cli for this task
   - Help me apply gemini cli to my current project
-name_zh: 双子座 cli
+name_zh: "Gemini CLI 终端智能体"
 description_zh: >-
-  Gemini CLI 是 Google 的终端开源 AI 代理：它读取和编辑代码、运行 shell 命令并使用 Gemini 模型连接到 MCP
-  服务器。当有人要求“安装 Gemini CLI”、“在脚本中运行 Gemini”、“设置 GEMINI.md”、“将 MCP 服务器添加到 Gemini
-  CLI”、“沙箱 Gemini CLI”或“登录到 Gemini CLI”时使用。覆盖电流 i
+  Google 开源终端 AI 代理，使用 Gemini 模型读写代码、执行 shell 命令并连接 MCP 服务器，支持 GEMINI.md 项目上下文、无头模式、认证和沙箱。
 examples_zh:
-  - 使用 gemini cli 执行此任务
-  - 帮助我将gemini cli应用到我当前的项目中
+  - "帮我安装并登录 Gemini CLI，顺便配置 GEMINI.md 和沙箱模式"
+  - "在 CI 里用 Gemini CLI 无头模式每晚生成依赖更新报告"
 ---
 
 # Gemini CLI — Google's AI Coding Agent for the Terminal

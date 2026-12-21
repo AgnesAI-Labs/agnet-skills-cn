@@ -22,11 +22,12 @@ tags:
 examples:
   - Use provider framework migration for this task
   - Help me apply provider framework migration to my current project
-name_zh: Provider框架迁移
-description_zh: 将Terraform Provider从Plugin SDKv2迁移至Plugin Framework，含混合复用及Schema映射。
+name_zh: "Terraform Provider 框架迁移"
+description_zh: >-
+  将 Terraform provider 的资源与数据源从 Plugin SDKv2 逐步迁移到 Plugin Framework，涵盖 terraform-plugin-mux 双栈共存、逐资源迁移流程、schema 映射以及迁移后的状态兼容性验证。
 examples_zh:
-  - 使用 Provider 框架迁移完成此任务
-  - 帮我将当前项目的 Provider 迁移至新框架
+  - "帮我把这个 SDKv2 的 S3 资源迁移到 Plugin Framework，并保证 state 兼容"
+  - "provider 里想同时用 terraform-plugin-mux 跑 SDKv2 和 Framework，怎么配"
 ---
 
 # Migrating from Plugin SDKv2 to the Plugin Framework

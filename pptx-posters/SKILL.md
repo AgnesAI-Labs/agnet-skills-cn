@@ -17,11 +17,12 @@ tags:
 examples:
   - Use pptx posters for this task
   - Help me apply pptx posters to my current project
-name_zh: 学术海报 PPT 生成
-description_zh: 基于本地审核素材制作无宏 PowerPoint (.pptx) 学术会议海报，并执行打印规范、可访问性与安全审计。
+name_zh: "PPTX 学术海报生成与审查"
+description_zh: >-
+  基于作者确认的本地内容和素材，生成并审查可编辑、无宏的 PowerPoint 科研或会议海报，并执行尺寸、打印、无障碍、来源追溯和文件包安全等严格检查。
 examples_zh:
-  - 使用学术海报 PPT 工具完成此任务
-  - 帮我将学术海报 PPT 制作能力应用到当前项目中
+  - "帮我把这份研究摘要做成 A0 尺寸的学术会议海报 PPTX"
+  - "检查这张学术海报的字体可读性、印刷尺寸和素材授权是否符合要求"
 ---
 
 # PPTX posters

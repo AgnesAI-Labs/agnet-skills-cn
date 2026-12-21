@@ -17,11 +17,12 @@ tags:
 examples:
   - Use css animation creator for this task
   - Help me apply css animation creator to my current project
-name_zh: CSS 动效生成
-description_zh: 打造专业 CSS 动画、过渡效果与微交互，适用于悬停反馈、加载态、页面切换与滚动动效。
+name_zh: "CSS 动效设计"
+description_zh: >-
+  用 CSS、Tailwind 和 Framer Motion 制作生产级的网页动效，包括过渡、微交互、加载状态、页面转场和滚动动画，兼顾可访问性与 GPU 性能。
 examples_zh:
-  - 使用 CSS 动效生成完成此任务
-  - 帮我将 CSS 动效生成应用到当前项目
+  - "给这个按钮加一个自然的悬停微交互和点击反馈，用 CSS transition 实现"
+  - "帮我设计一个卡片列表滚动进入时的渐显动画，并确保只动画 transform 和 opacity"
 ---
 
 # CSS Animation Creator

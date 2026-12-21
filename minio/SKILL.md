@@ -23,11 +23,12 @@ tags:
 examples:
   - Use minio for this task
   - Help me apply minio to my current project
-name_zh: MinIO 对象存储
-description_zh: 自托管兼容 S3 的分布式对象存储服务，适用于私有云文件存储、静态资源托管、备份存储及存储桶权限管理。
+name_zh: "MinIO 对象存储"
+description_zh: >-
+  自托管 S3 兼容对象存储 MinIO 的部署与使用，涵盖单节点部署、桶管理、预签名 URL、生命周期策略以及与应用的 S3 API 集成。
 examples_zh:
-  - 使用 MinIO 完成此任务
-  - 帮我将 MinIO 应用到当前项目中
+  - "在服务器上用 MinIO 搭建私有对象存储并创建用于上传的存储桶"
+  - "给网站配置 MinIO 预签名直传和生命周期自动清理规则"
 ---
 
 # MinIO

@@ -24,11 +24,12 @@ tags:
 examples:
   - Use paper lookup for this task
   - Help me apply paper lookup to my current project
-name_zh: 学术论文跨库检索
-description_zh: 检索 PubMed、arXiv、OpenAlex 等 18 个学术 API，获取论文、预印本、引文与 OA 状态并保留溯源。
+name_zh: "学术论文跨库检索"
+description_zh: >-
+  跨 18 个学术 API 检索论文、预印本、引用关系、开放获取全文和机构记录，覆盖 PubMed、arXiv、OpenAlex、Crossref、Semantic Scholar、Unpaywall、Zenodo 等，并返回可复现的检索来源。
 examples_zh:
-  - 使用学术论文跨库检索能力完成此任务
-  - 帮我将学术论文跨库检索应用到当前项目中
+  - "帮我检索近三年关于蛋白质结构预测的论文，附上 DOI 和摘要"
+  - "查一下这篇论文被哪些文献引用，并找一下它的开放获取 PDF"
 ---
 
 # Paper Lookup

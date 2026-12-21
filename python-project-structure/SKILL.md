@@ -17,11 +17,12 @@ tags:
 examples:
   - Use python project structure for this task
   - Help me apply python project structure to my current project
-name_zh: Python 项目架构
-description_zh: 规划 Python 项目目录结构、模块划分与 __all__ 公共 API 设计，适用于新项目初始化与架构整理。
+name_zh: "Python 项目结构"
+description_zh: >-
+  规划 Python 项目组织方式、模块架构和公共 API 设计，涵盖模块内聚、__all__ 显式接口、扁平目录结构以及测试文件组织约定。
 examples_zh:
-  - 在当前任务中使用 Python 项目架构
-  - 帮我将 Python 项目架构应用到当前项目中
+  - "帮我重新规划这个 Python 项目的目录结构，按功能拆分模块并定义 __all__"
+  - "新项目刚开始，给我一个清晰的模块划分和测试目录组织方案"
 ---
 
 # Python Project Structure & Module Architecture

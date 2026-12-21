@@ -21,11 +21,12 @@ tags:
 examples:
   - Use velero for this task
   - Help me apply velero to my current project
-name_zh: Velero 备份
-description_zh: 开源 Kubernetes 备份恢复工具，用于安装 Velero、定时备份集群与持久卷、故障恢复及跨集群迁移。
+name_zh: "Velero K8s 备份恢复"
+description_zh: >-
+  Velero 是开源的 Kubernetes 备份恢复工具，可将集群资源和持久卷备份到对象存储，支持定时备份、故障后恢复、卷快照或文件系统备份以及跨集群应用迁移。
 examples_zh:
-  - 使用 velero 完成此任务
-  - 帮我将 velero 应用到当前项目
+  - "给生产集群配置每晚一次、保留 30 天的 Velero 定时备份"
+  - "用 Velero 把某个 namespace 恢复成一个并行副本，方便对比验证"
 ---
 
 # Velero

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use scout pro for this task
   - Help me apply scout pro to my current project
-name_zh: 技能导航Pro
-description_zh: 增强型技能导航器，映射对话历史并推荐多技能组合链路，基于过往效果实现工作流编排。
+name_zh: "技能导航 Pro"
+description_zh: >-
+  增强版技能导航器，会通读完整对话历史，梳理目标与卡点，推荐可组合的多技能工作流，并从过往使用和会话结果中总结有效模式与经验日志。
 examples_zh:
-  - 使用技能导航Pro完成此任务
-  - 帮我将技能导航Pro应用到当前项目中
+  - "根据我们刚才讨论的内容，推荐一套适合从零搭建 API 服务的技能组合流程"
+  - "回顾这次会话的经历，总结哪些技能搭配最有效并记进学习日志"
 ---
 
 # Scout Pro

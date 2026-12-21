@@ -19,11 +19,12 @@ tags:
 examples:
   - Use startup financial modeling for this task
   - Help me apply startup financial modeling to my current project
-name_zh: 初创财务建模
-description_zh: 为早期初创公司构建 3-5 年财务模型，涵盖收入预测、现金流、资金消耗率与融资情景分析。
+name_zh: "初创企业财务建模"
+description_zh: >-
+  为早期初创公司搭建 3 至 5 年的财务模型，包含收入预测、成本结构、现金流分析、人员规划和三种情景推演，适用于计算烧钱率与跑道、模拟融资方案及准备种子轮或 A 轮路演材料。
 examples_zh:
-  - 在当前任务中使用初创财务建模
-  - 帮我将初创财务建模应用到当前项目中
+  - "帮我给这个 SaaS 初创做一份 3 年财务模型，包含烧钱率和跑道测算"
+  - "准备 A 轮融资，帮我建一个三种情景下的收入与现金流预测表"
 ---
 
 # Startup Financial Modeling

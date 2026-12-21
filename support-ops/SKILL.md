@@ -20,11 +20,12 @@ tags:
 examples:
   - Use support ops for this task
   - Help me apply support ops to my current project
-name_zh: 客服运营管理
-description_zh: 解决客服运营难题：SLA达标与超时预警、基于Erlang C的多渠道排班预测及工单积压分析。
+name_zh: "客服运营分析"
+description_zh: >-
+  基于客服工单导出数据用标准库脚本计算 SLA 达成率与违约风险，用 Erlang C 测算电话、聊天、邮件排队所需人力，并区分可用帮助文章分流或需产品修复的工单主题。
 examples_zh:
-  - 使用客服运营管理完成此任务
-  - 帮我分析当前项目的客服 SLA 与排班需求
+  - "分析这份工单导出，看看哪些高优先级工单即将超出 SLA"
+  - "根据每小时来电量和平均处理时长，计算下周日班需要排多少客服"
 ---
 
 # Support Ops

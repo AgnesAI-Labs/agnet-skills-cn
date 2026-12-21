@@ -18,11 +18,12 @@ tags:
 examples:
   - Use auth implementation patterns for this task
   - Help me apply auth implementation patterns to my current project
-name_zh: 认证授权模式
-description_zh: 掌握 JWT、OAuth2、会话管理与 RBAC 等认证授权模式，构建安全可扩展的 API 与访问控制系统。
+name_zh: "认证授权设计模式"
+description_zh: >-
+  讲解并实现 JWT、OAuth2、会话管理与 RBAC 等认证授权模式，用于构建安全可扩展的访问控制系统、保护 API 或排查鉴权问题。
 examples_zh:
-  - 使用认证授权模式处理此任务
-  - 帮我将认证授权模式应用到当前项目
+  - "帮我给这个 REST API 设计一套基于 JWT 和 RBAC 的权限方案"
+  - "我们的 OAuth2 登录流程存在什么问题，帮我检查一下"
 ---
 
 # Authentication & Authorization Implementation Patterns

@@ -28,11 +28,12 @@ tags:
 examples:
   - Use aws device farm migration skill for this task
   - Help me apply aws device farm migration skill to my current project
-name_zh: AWS 设备云迁移
-description_zh: 将 AWS Device Farm 桌面浏览器及移动端自动化测试（Appium/Espresso/XCUITest）迁移至 TestMu AI。
+name_zh: "AWS Device Farm 迁移"
+description_zh: >-
+  把自动化测试从 AWS Device Farm 迁移到 TestMu AI（原 LambdaTest），覆盖浏览器测试与移动端 Appium、Espresso、XCUITest 运行配置、环境变量与设备池。
 examples_zh:
-  - 请使用 AWS 设备云迁移完成此任务
-  - 帮我将 AWS 设备云迁移应用到当前项目中
+  - "帮我把这个仓库的 Device Farm 测试配置迁移到 TestMu AI"
+  - "AWS Device Farm 的 test spec YAML 在 TestMu AI 里对应什么配置"
 ---
 
 # AWS Device Farm to TestMu AI migration

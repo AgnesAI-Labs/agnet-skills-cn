@@ -21,11 +21,12 @@ tags:
 examples:
   - Use msgpack for this task
   - Help me apply msgpack to my current project
-name_zh: MessagePack
-description_zh: 紧凑型二进制序列化格式 MessagePack，兼容 JSON 类型并支持原始字节与时间戳，适用于 JS/TS/Python/Go。
+name_zh: "MessagePack 序列化"
+description_zh: >-
+  在 JavaScript、TypeScript、Python 和 Go 中编码与解码 MessagePack 二进制格式，支持 JSON 数据类型外加原始字节、扩展类型和时间戳，适用于 WebSocket、Redis 缓存与流式传输。
 examples_zh:
-  - 使用 MessagePack 完成此任务
-  - 帮我将 MessagePack 应用到当前项目中
+  - "把 WebSocket 里的 JSON 消息换成 MessagePack 编码，TypeScript 客户端和服务端都改"
+  - "在 Python 里用 msgpack 把缓存对象存进 Redis 并支持流式解码"
 ---
 
 # MessagePack

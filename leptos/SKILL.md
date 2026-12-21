@@ -25,11 +25,12 @@ tags:
 examples:
   - Use leptos for this task
   - Help me apply leptos to my current project
-name_zh: Leptos 框架
-description_zh: 编译为 WebAssembly 的 Rust 响应式 Web 框架，支持纯前端或基于 Axum/Actix 的 SSR、水合及服务端函数。
+name_zh: "Leptos 框架"
+description_zh: >-
+  Leptos 是基于 Rust 的响应式 Web 框架，可将界面编译为 WebAssembly，既支持 Trunk 客户端渲染，也支持基于 Axum 或 Actix 的全栈 SSR 与 hydration，涵盖信号、view 宏、服务端函数、路由和岛屿架构。
 examples_zh:
-  - 使用 Leptos 完成此任务
-  - 帮我将 Leptos 应用到当前项目中
+  - "用 Leptos 0.8 和 cargo-leptos 搭一个带服务端渲染的全栈应用"
+  - "Leptos 项目升到 0.7 后编译不过，帮我修一下 signal 和 resource 写法"
 ---
 
 # Leptos — Full-Stack Rust Web Framework

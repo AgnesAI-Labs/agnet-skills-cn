@@ -23,14 +23,12 @@ tags:
 examples:
   - Use slack bot builder for this task
   - Help me apply slack bot builder to my current project
-name_zh: 松弛机器人构建器
+name_zh: "Slack 机器人开发"
 description_zh: >-
-  使用 Slack API（Bolt 框架）构建 Slack 机器人和集成。当用户想要创建 Slack 机器人、构建斜线命令、处理 Slack
-  事件、向通道发送消息、构建交互式模式/块、创建 Slack 工作流程或将服务与 Slack 集成时使用。触发词：slack bot、slack
-  集成、slash 命令、slack 应用程序
+  基于 Bolt 框架和 Slack API 构建生产级 Slack 机器人及集成，涵盖应用配置、事件订阅、斜杠命令、Block Kit 交互组件、模态框、Socket Mode 或 HTTP 部署。
 examples_zh:
-  - 使用 slack bot 构建器来执行此任务
-  - 帮助我将 slack bot 构建器应用到我当前的项目中
+  - "用 Bolt 写一个每天早上提醒站会的 Slack 机器人"
+  - "给这个 Slack 机器人加一个带模态框的斜杠命令来提交工单"
 ---
 
 # Slack Bot Builder

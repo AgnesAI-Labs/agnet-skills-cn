@@ -22,13 +22,12 @@ tags:
 examples:
   - Use pydantic for this task
   - Help me apply pydantic to my current project
-name_zh: 饰物
+name_zh: "Pydantic 数据校验"
 description_zh: >-
-  Pydantic 使用类型提示验证和序列化 Python 数据：定义一个模型类，它解析、强制和检查输入，然后将其转储回字典或 JSON。当用户要求验证
-  API 请求主体、解析 JSON、从环境变量加载类型化设置、定义数据模型、编写自定义验证器、解析事件的标记联合时使用
+  基于 Python 类型注解校验和序列化数据，可定义模型解析请求体、环境变量配置、JSON 与联合类型，编写自定义校验器，并支持从 Pydantic v1 迁移到 v2。
 examples_zh:
-  - 使用 pydantic 执行此任务
-  - 帮助我将 pydantic 应用到我当前的项目中
+  - "用 Pydantic 定义一个订单模型，校验 JSON 请求体并支持自定义校验器"
+  - "把这段代码从 Pydantic v1 迁移到 v2，并改成从环境变量加载配置"
 ---
 
 # Pydantic

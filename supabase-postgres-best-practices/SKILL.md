@@ -26,11 +26,12 @@ tags:
 examples:
   - Use supabase postgres best practices for this task
   - Help me apply supabase postgres best practices to my current project
-name_zh: Postgres最佳实践
-description_zh: Supabase维护的Postgres规范，涵盖建表、数据类型选择、Schema迁移、RLS策略与索引设计。
+name_zh: "Supabase Postgres 最佳实践"
+description_zh: >-
+  Supabase 维护的 Postgres 通用最佳实践，覆盖表结构与列类型设计、迁移、RLS 策略、索引、队列与定时任务、pgvector 语义搜索及慢查询诊断。
 examples_zh:
-  - 使用 Postgres 最佳实践完成此任务
-  - 帮我按 Postgres 最佳实践优化当前项目数据库
+  - "帮我按 Supabase 最佳实践设计 users 表的 RLS 策略"
+  - "这条 Postgres 查询很慢，用 EXPLAIN 分析并给出索引优化建议"
 ---
 
 # Supabase Postgres Best Practices

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use webinar marketing for this task
   - Help me apply webinar marketing to my current project
-name_zh: 网络研讨会营销
-description_zh: 用于策划、推广或优化网络研讨会及线上活动，覆盖报名、到场、跟进与转化，并评估各漏斗阶段流失情况。
+name_zh: "网络研讨会营销策划"
+description_zh: >-
+  规划、推广和优化网络研讨会或线上活动，覆盖报名、出席、现场互动与跟进转化，并用漏斗评分脚本定位流失环节。
 examples_zh:
-  - 使用网络研讨会营销完成此任务
-  - 帮我将网络研讨会营销应用到当前项目
+  - "帮我从零策划一场下月的线上产品发布会研讨会"
+  - "研讨会报名不少但到场率很低，分析一下漏斗哪里漏了"
 ---
 
 # Webinar & Virtual Event Marketing

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ty for this task
   - Help me apply ty to my current project
-name_zh: ty
+name_zh: "ty Python 类型检查"
 description_zh: >-
-  使用 ty 检查 Python 代码中的类型错误，ty 是 Astral 的快速类型检查器和用 Rust 编写的语言服务器。当用户要求对 Python
-  项目进行类型检查、将 ty 添加到 pyproject.toml 或 CI、沉默或基线现有类型错误、在 VS Code、Neovim、Zed 或
-  PyCharm 中设置类型检查语言服务器，或者从 mypy 或 Pyright 迁移时使用。覆盖范围
+  ty 是 Astral 用 Rust 编写的 Python 类型检查器与语言服务器，可检查类型错误、配置规则级别、抑制诊断并在 CI 和 VS Code、Neovim 等编辑器中接入。
 examples_zh:
-  - 使用 ty 执行此任务
-  - 帮助我将ty应用到我当前的项目中
+  - "用 ty 检查这个 Python 项目有哪些类型错误，并生成 CI 用的配置"
+  - "把项目从 mypy 迁移到 ty，先忽略存量报错再逐步修复"
 ---
 
 # ty — fast Python type checker and language server

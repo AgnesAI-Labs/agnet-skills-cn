@@ -21,11 +21,12 @@ tags:
 examples:
   - Use verl rl training for this task
   - Help me apply verl rl training to my current project
-name_zh: verl强化学习
-description_zh: 提供基于火山引擎veRL的LLM强化学习训练指导，支持灵活底层后端及大规模RLHF、GRPO、PPO等后训练算法。
+name_zh: "verl 强化学习训练"
+description_zh: >-
+  基于 verl 库对大语言模型做强化学习后训练，支持 RLHF、GRPO、PPO、RLOO、DAPO 等算法，可灵活切换 FSDP、Megatron-LM、vLLM、SGLang 等后端并扩展到超大规模模型。
 examples_zh:
-  - 在这个任务中使用 verl 强化学习训练
-  - 帮我将 verl 强化学习训练应用到当前项目中
+  - "用 verl 配一个 GRPO 训练任务，在数学推理数据集上微调 7B 模型"
+  - "想把训练后端从 FSDP 换成 Megatron-LM，verl 配置该怎么改"
 ---
 
 # verl: Volcano Engine Reinforcement Learning for LLMs

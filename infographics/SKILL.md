@@ -17,11 +17,12 @@ tags:
 examples:
   - Use infographics for this task
   - Help me apply infographics to my current project
-name_zh: 信息图生成与评审
-description_zh: 通过 OpenRouter 调用 Nano Banana 2 制作与评审信息图，支持统计摘要、时间线与流程对比。
+name_zh: "信息图生成与评审"
+description_zh: >-
+  通过 OpenRouter 调用 Nano Banana 2 生成并评审信息图，适合统计摘要、时间线、对比和流程说明，支持十种布局、八种风格预设、参考图、无障碍配色以及可选的 Sonar 联网调研。
 examples_zh:
-  - 使用信息图生成工具完成此任务
-  - 帮我将信息图生成能力应用到当前项目中
+  - "根据这份季度销售数据生成一张对比不同渠道增长的信息图"
+  - "把公司发展历程做成一条带关键里程碑的时间线信息图，配色要色盲友好"
 ---
 
 # Infographics

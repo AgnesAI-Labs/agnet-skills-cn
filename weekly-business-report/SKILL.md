@@ -18,11 +18,12 @@ tags:
 examples:
   - Use weekly business report for this task
   - Help me apply weekly business report to my current project
-name_zh: 业务周报自动生成
-description_zh: 汇总Supabase分析、CRM、财务表与邮件数据自动生成高管级KPI周报与趋势看板。
+name_zh: "业务周报自动生成"
+description_zh: >-
+  自动从 Supabase 分析数据、CRM、财务表格和邮件指标等多个数据源汇总生成周度 KPI 报告，包含仪表盘、趋势、亮点、风险与行动项。
 examples_zh:
-  - 使用业务周报自动生成完成此任务
-  - 帮我将业务周报自动生成应用到当前项目中
+  - "根据 Supabase 和 CRM 数据生成本周业务 KPI 周报"
+  - "配置一份每周一自动生成并包含趋势对比的高管周报"
 ---
 
 # Weekly Business Report Generator

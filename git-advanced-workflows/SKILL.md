@@ -18,11 +18,12 @@ tags:
 examples:
   - Use git advanced workflows for this task
   - Help me apply git advanced workflows to my current project
-name_zh: Git 高阶工作流
-description_zh: 掌握 rebase、cherry-pick、bisect、worktree 与 reflog 等高阶 Git 工作流，维护整洁历史并恢复异常。
+name_zh: "Git 高阶工作流"
+description_zh: >-
+  掌握交互式 rebase、cherry-pick、bisect、worktree 和 reflog 等高级 Git 技巧，用于清理提交历史、跨分支移植提交、定位引入缺陷的提交、并行开发以及找回丢失的提交。
 examples_zh:
-  - 使用 Git 高阶工作流处理此任务
-  - 帮我将 Git 高阶工作流应用到当前项目
+  - "把这个分支上杂乱的提交用交互式 rebase 整理成干净的 PR。"
+  - "有个功能在某个提交后开始报错，用 git bisect 定位是哪次提交引入的。"
 ---
 
 # Git Advanced Workflows

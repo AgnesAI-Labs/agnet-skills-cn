@@ -24,11 +24,12 @@ tags:
 examples:
   - Use macos menubar tuist app for this task
   - Help me apply macos menubar tuist app to my current project
-name_zh: macOS 菜单栏应用
-description_zh: 使用 Tuist 与 SwiftUI MenuBarExtra 构建和维护 macOS 菜单栏应用，涵盖弹窗选型、登录自启及测试流程。
+name_zh: "macOS 菜单栏应用开发"
+description_zh: >-
+  用 Tuist 生成 Xcode 项目的 macOS 菜单栏应用开发流程，涵盖 SwiftUI MenuBarExtra、隐藏 Dock 图标、Swift 清单、登录启动和终端重建重启循环。
 examples_zh:
-  - 使用 macOS 菜单栏应用方案完成此任务
-  - 帮我将 macOS 菜单栏应用方案应用到当前项目中
+  - "帮我用 Tuist 搭一个没有 Dock 图标的 macOS 菜单栏工具"
+  - "给菜单栏应用加上开机自启动和设置菜单项"
 ---
 
 # macOS Menu Bar App with Tuist

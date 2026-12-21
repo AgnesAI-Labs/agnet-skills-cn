@@ -17,11 +17,12 @@ tags:
 examples:
   - Use python code style for this task
   - Help me apply python code style to my current project
-name_zh: Python 代码规范
-description_zh: 涵盖 Python 代码风格、Lint 检查、格式化、命名规范与文档字符串标准，用于代码评审与规范落地。
+name_zh: "Python 代码风格规范"
+description_zh: >-
+  介绍 Python 代码风格与规范，涵盖 ruff 格式化和 lint、PEP 8 命名约定、类型注解、Google 风格 docstring 以及项目级静态检查配置。
 examples_zh:
-  - 在当前任务中使用 Python 代码规范
-  - 帮我将 Python 代码规范应用到当前项目中
+  - "帮我配置这个项目的 ruff 和 mypy，并统一代码风格"
+  - "给这些函数补充符合 Google 风格的 docstring 和类型注解"
 ---
 
 # Python Code Style & Documentation

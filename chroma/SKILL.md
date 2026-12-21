@@ -22,11 +22,12 @@ tags:
 examples:
   - Use chroma for this task
   - Help me apply chroma to my current project
-name_zh: Chroma 向量库
-description_zh: 开源 AI 嵌入数据库，提供简洁的 4 函数 API，支持向量检索、全文搜索及元数据过滤。
+name_zh: "Chroma 向量数据库"
+description_zh: >-
+  面向 AI 应用的开源向量数据库，存储嵌入和元数据并支持向量与全文检索、元数据过滤，适合 RAG、语义搜索和本地开发。
 examples_zh:
-  - 使用 Chroma 完成此任务
-  - 帮我将 Chroma 应用到当前项目中
+  - "用 Chroma 搭一个文档问答的 RAG 检索层，支持按来源过滤"
+  - "帮我把这批文章向量化存入 Chroma，并做相似度查询"
 ---
 
 # Chroma - Open-Source Embedding Database

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pufferlib for this task
   - Help me apply pufferlib to my current project
-name_zh: PufferLib 训练
-description_zh: 提供版本感知的 PufferLib 强化学习环境、向量化、PuffeRL 训练及安全检查点评审指南。
+name_zh: "PufferLib 强化学习"
+description_zh: >-
+  面向 PufferLib 强化学习环境的版本感知指南，覆盖环境适配与向量化、策略、PuffeRL 训练、评估和安全检查点审查，区分原生 5.0、3.0.0 与 4.0 等不同 API。
 examples_zh:
-  - 使用 pufferlib 完成此任务
-  - 帮我将 pufferlib 应用到当前项目中
+  - "用 PufferLib 5.0 的原生环境 API 写一个向量化训练脚本"
+  - "帮我检查一下这个 PufferLib 3.0 的策略加载代码，评估能不能用于训练"
 ---
 
 # PufferLib

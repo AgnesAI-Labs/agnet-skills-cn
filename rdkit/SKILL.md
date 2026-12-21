@@ -17,11 +17,12 @@ tags:
 examples:
   - Use rdkit for this task
   - Help me apply rdkit to my current project
-name_zh: RDKit化学信息学
-description_zh: 精细化分子控制化学信息学工具包，支持SMILES/SDF解析、分子描述符、指纹、子结构搜索、2D/3D构象生成与反应模拟。
+name_zh: "RDKit 化学信息学"
+description_zh: >-
+  RDKit 化学信息学工具包，支持 SMILES/SDF 解析、分子描述符、指纹、子结构检索、2D/3D 坐标生成、相似性计算和化学反应处理。
 examples_zh:
-  - 在这个任务中使用 rdkit
-  - 帮我将 rdkit 应用到当前项目中
+  - "用 RDKit 计算这批分子的分子量、LogP 和 TPSA 描述符"
+  - "帮我做子结构检索，找出包含苯环和羧基的化合物"
 ---
 
 # RDKit Cheminformatics Toolkit

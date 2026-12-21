@@ -21,13 +21,12 @@ tags:
 examples:
   - Use ccpa compliance for this task
   - Help me apply ccpa compliance to my current project
-name_zh: ccpa 合规性
+name_zh: "CCPA 合规"
 description_zh: >-
-  构建《加州消费者隐私法》（CCPA，经 CPRA
-  修订）合规功能：消费者请求处理、选择退出销售/共享、全球隐私控制检测和隐私通知内容。在为加州用户提供服务、构建隐私功能、实施消费者数据权利或响应数据主体请求时使用。
+  为面向加州用户的产品构建 CCPA/CPRA 合规功能，包括消费者数据权利请求处理、出售与共享退出、GPC 信号识别和隐私声明内容。
 examples_zh:
-  - 使用 ccpa 合规性来执行此任务
-  - 帮助我将 ccpa 合规性应用到我当前的项目中
+  - "给网站加一个 Do Not Sell or Share 链接并支持 GPC 信号识别"
+  - "帮我搭一个处理加州用户数据访问和删除请求的 API"
 ---
 
 # CCPA / CPRA Compliance

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use mcp client for this task
   - Help me apply mcp client to my current project
-name_zh: MCP 客户端开发
-description_zh: 在应用或 AI Agent 中连接并调用 MCP Server，实现工具调用、资源读取及 MCP 服务端集成测试。
+name_zh: "MCP 客户端接入"
+description_zh: >-
+  在应用中连接并调用 MCP 服务器，发现其工具、资源与提示词，适用于为 AI 智能体接入工具、测试自建 MCP 服务或读取服务器资源。
 examples_zh:
-  - 使用 MCP 客户端开发完成此任务
-  - 帮我将 MCP 客户端开发应用到当前项目中
+  - "在 Python 应用里连接本地 MCP 服务器并列出可用工具"
+  - "给智能体接入远程 MCP 服务，实现工具调用和资源读取"
 ---
 
 # MCP Client

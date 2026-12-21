@@ -22,14 +22,12 @@ tags:
 examples:
   - Use starship for this task
   - Help me apply starship to my current project
-name_zh: 星舰
+name_zh: "Starship 终端提示符"
 description_zh: >-
-  Starship 是一种用 Rust 编写的快速跨 shell 提示符，它显示 git 状态、语言版本、云和 Kubernetes
-  上下文、命令持续时间和来自一个 TOML 文件的自定义模块，在 Bash、Zsh、Fish、PowerShell 和其他 shell
-  中也是如此。当用户要求安装 Starship、自定义或主题化其终端提示、编写或调试 Starship 时使用
+  Starship 是用 Rust 编写的跨 shell 提示符工具，通过单个 TOML 配置在 Bash、Zsh、Fish、PowerShell 等中一致显示 git 状态、语言版本、云与 Kubernetes 上下文、命令耗时和自定义模块。
 examples_zh:
-  - 使用星际飞船执行此任务
-  - 帮助我将 starship 应用到我当前的项目中
+  - "帮我安装并配置 Starship，让终端提示符显示 git 分支和 Node 版本"
+  - "我的 Starship 提示符响应很慢，帮我排查是哪个模块拖慢的"
 ---
 
 # Starship — Cross-Shell Prompt

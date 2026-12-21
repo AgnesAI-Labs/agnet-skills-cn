@@ -15,11 +15,12 @@ tags:
 examples:
   - Use gc review for this task
   - Help me apply gc review to my current project
-name_zh: 法务合规审查
-description_zh: 用于在签署前审查 Term Sheet、客户 MSA、IP 转让协议或监管合规风险。
+name_zh: "法务合同风险审查"
+description_zh: >-
+  以总法律顾问视角，在签署条款清单、客户主服务协议、知识产权转让或涉及监管风险的承诺前，提出六项关键审查问题并列出需外部律师处理的事项。
 examples_zh:
-  - 对当前任务使用法务合规审查
-  - 帮我在当前项目中进行法务合规审查
+  - "这份客户 MSA 签之前帮我审一下知识产权归属、责任限制和数据处理条款"
+  - "要签一份股权激励和 IP 转让协议，帮我列出需要重点问律师的问题"
 ---
 
 # /c-level-agents:gc-review — General Counsel Forcing Questions

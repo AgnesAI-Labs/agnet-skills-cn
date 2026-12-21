@@ -23,13 +23,12 @@ tags:
 examples:
   - Use prd to issues for this task
   - Help me apply prd to issues to my current project
-name_zh: 问题
+name_zh: "PRD 拆解为 GitHub Issues"
 description_zh: >-
-  将产品需求文档转换为经过审查的一组 GitHub 问题：针对一个拉取请求调整大小的端到端增量，每个增量都具有可检查的验收标准，可追溯到 PRD
-  的需求，并作为具有阻塞关系的子问题链接。当用户说“将此 PRD 分解为问题”、“从 PRD 创建票证”、“t
+  把产品需求文档拆解成经评审的 GitHub issues 集合，每个增量适配单个 PR 并带可校验的验收标准，可追溯回 PRD 需求，并建立子 issue 与阻塞关系。
 examples_zh:
-  - 使用 prd 来执行此任务
-  - 帮助我将 prd 应用于当前项目的问题
+  - "把这份 PRD 拆成一组 GitHub issues，并标好依赖顺序"
+  - "根据这个需求文档生成任务清单，看看哪些部分可以并行开发"
 ---
 
 # PRD to Issues

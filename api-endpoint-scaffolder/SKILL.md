@@ -16,11 +16,12 @@ tags:
 examples:
   - Use api endpoint scaffolder for this task
   - Help me apply api endpoint scaffolder to my current project
-name_zh: API 接口脚手架
-description_zh: 生成结构规范、含参数校验、错误处理及类型定义的 REST API 端点代码，加速新建 API 路由与后端服务。
+name_zh: "API 端点脚手架"
+description_zh: >-
+  按最佳实践生成 REST API 端点代码，包含输入校验、错误处理、类型定义和正确的 HTTP 状态码，支持 Next.js App Router、Express、FastAPI 等框架。
 examples_zh:
-  - 使用 API 接口脚手架完成此任务
-  - 帮我将 API 接口脚手架应用到当前项目中
+  - "在 Express 里给商品模块新增一个带 Zod 校验的 POST 创建接口"
+  - "用 Next.js App Router 搭一个用户查询端点，包含错误处理和类型定义"
 ---
 
 # API Endpoint Scaffolder

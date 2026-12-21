@@ -24,11 +24,12 @@ tags:
 examples:
   - Use newman script helper for this task
   - Help me apply newman script helper to my current project
-name_zh: Newman 命令助手
-description_zh: 生成带完整参数与配置选项的 Newman CLI 运行命令，用于执行 Postman 集合与报告输出。
+name_zh: "Newman 命令生成"
+description_zh: >-
+  根据 Postman 集合、环境和报告需求生成完整的 Newman 命令行，涵盖 HTML/JUnit/JSON 报告器、环境变量、指定文件夹、迭代数据文件、超时和失败即停等参数。
 examples_zh:
-  - 请使用 Newman 命令助手完成此任务
-  - 帮我将 Newman 命令助手应用到当前项目中
+  - "帮我写一条 newman run 命令，用环境文件跑集合并同时生成 HTML 和 JUnit 报告"
+  - "用 CSV 数据驱动跑 Postman 集合，每次迭代一行并指定只跑某个文件夹"
 ---
 
 # Newman Script Generator

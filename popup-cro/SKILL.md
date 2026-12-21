@@ -16,11 +16,12 @@ tags:
 examples:
   - Use popup cro for this task
   - Help me apply popup cro to my current project
-name_zh: 弹窗转化优化
-description_zh: 用于创建或优化高转化弹窗、模态框、退出挽留、侧滑栏或横幅，合理设置触发时机、频次、优惠与文案，避免破坏页面体验。
+name_zh: "弹窗转化率优化"
+description_zh: >-
+  用于创建或优化弹窗、模态框、退出意图提示、滑入面板和横幅，制定触发时机、展示频率、优惠方案与文案规则，在不打扰用户、不损害品牌的前提下提升转化率。
 examples_zh:
-  - 使用弹窗转化优化完成此任务
-  - 帮我将弹窗转化优化应用到当前项目
+  - "帮我设计一个退出意图弹窗，提升 Newsletter 订阅转化"
+  - "这个电商网站的弹窗跳出率太高了，帮我检查触发频率和文案并给优化建议"
 ---
 
 # Popup CRO

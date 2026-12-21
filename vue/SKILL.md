@@ -22,11 +22,12 @@ tags:
 examples:
   - Use vue for this task
   - Help me apply vue to my current project
-name_zh: Vue.js 开发
-description_zh: 渐进式前端框架 Vue 3 开发指南，涵盖 script setup、组合式 API、响应式状态、Pinia 与 Vue Router。
+name_zh: "Vue.js 开发"
+description_zh: >-
+  使用 Vue 3 构建 Web 界面，涵盖单文件组件、Composition API、ref/computed/watch 响应式、props 与 emits、Pinia 状态管理、Vue Router 路由守卫以及组合式函数。
 examples_zh:
-  - 使用 vue 完成此任务
-  - 帮我将 vue 应用到当前项目
+  - "写一个 Vue 3 的可搜索文章列表组件，用 script setup 和 computed 过滤"
+  - "给后台管理区加一个路由守卫，未登录用户跳转到登录页"
 ---
 
 # Vue

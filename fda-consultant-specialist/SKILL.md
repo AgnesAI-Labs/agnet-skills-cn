@@ -18,11 +18,12 @@ tags:
 examples:
   - Use fda consultant specialist for this task
   - Help me apply fda consultant specialist to my current project
-name_zh: FDA 医疗器械顾问
-description_zh: 解答 FDA 510(k)/De Novo/PMA 申报路径、实质等同对比、QMSR（21 CFR 820）、HIPAA 及器械网络安全合规问题。
+name_zh: "FDA 医疗器械顾问"
+description_zh: >-
+  解答 FDA 医疗器械合规问题，涵盖 510(k)、De Novo、PMA 路径选择、实质等同、QMSR 质量管理体系、HIPAA 和设备网络安全。
 examples_zh:
-  - 使用 FDA 医疗器械顾问完成此任务
-  - 帮我将 FDA 医疗器械顾问应用到当前项目
+  - "我们这个二类医疗器械该走 510(k) 还是 De Novo，帮我分析一下"
+  - "帮我检查质量管理体系文件是否符合 21 CFR 820 的 QMSR 要求"
 ---
 
 # FDA Consultant Specialist

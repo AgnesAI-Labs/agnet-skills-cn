@@ -21,11 +21,12 @@ tags:
 examples:
   - Use xero accounting for this task
   - Help me apply xero accounting to my current project
-name_zh: Xero 财务集成
-description_zh: 集成 Xero 会计 API，自动同步发票、费用、银行流水与联系人，并按程序化方式生成损益表和资产负债表等财务报表。
+name_zh: "Xero 财务 API 集成"
+description_zh: >-
+  对接 Xero 会计 API 同步发票、费用、银行交易和联系人，并以编程方式生成损益表、资产负债表等财务报表。
 examples_zh:
-  - 使用 Xero 财务集成完成此任务
-  - 帮我将 Xero 财务集成应用到当前项目
+  - "对接 Xero API 把本月发票和银行流水同步到我们的系统"
+  - "用 Xero API 拉取上季度损益表和资产负债表生成报告"
 ---
 
 # Xero Accounting

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use eslint for this task
   - Help me apply eslint to my current project
-name_zh: eslint
+name_zh: "ESLint 代码检查"
 description_zh: >-
-  ESLint 是 JavaScript 和 TypeScript 项目的标准 linting
-  工具。它静态分析您的代码以发现问题、强制执行编码约定并在错误进入生产环境之前捕获错误。扁平配置（`eslint.config.js`）是 ESLint 10
-  中唯一的配置格式；遗留的“.eslintrc”系统已经消失。用于设置 linting、迁移
+  配置和使用 ESLint 对 JavaScript 与 TypeScript 代码做静态检查，涵盖 flat config、React 与 TS 规则、自定义规则、自动修复及 CI 集成。
 examples_zh:
-  - 使用 eslint 执行此任务
-  - 帮助我将 eslint 应用到我当前的项目中
+  - "给这个 Vite + React + TypeScript 项目配好 ESLint flat config"
+  - "把旧的 .eslintrc 迁移到 eslint.config.mjs，并帮我处理迁移后的报错"
 ---
 
 # ESLint — JavaScript and TypeScript Linting

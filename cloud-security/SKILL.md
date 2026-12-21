@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cloud security for this task
   - Help me apply cloud security to my current project
-name_zh: 云安全态势检查
-description_zh: 排查 AWS、Azure 或 GCP 的 IAM 提权、公网存储桶等配置缺陷并映射 ATT&CK。
+name_zh: "云安全配置检查"
+description_zh: >-
+  检查 AWS、Azure 或 GCP 的安全配置错误，包括 IAM 权限提升、公开存储桶、开放安全组和 IaC 缺口，并用脚本把发现映射到 MITRE ATT&CK。
 examples_zh:
-  - 对当前任务使用云安全态势检查
-  - 帮我在当前项目中检查云安全态势
+  - "检查我们的 AWS IAM 策略，看看有没有权限提升路径"
+  - "排查 GCP 上有没有公开的存储桶和放开的防火墙规则"
 ---
 
 # Cloud Security

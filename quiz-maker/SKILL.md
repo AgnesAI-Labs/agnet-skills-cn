@@ -15,11 +15,12 @@ tags:
 examples:
   - Use quiz maker for this task
   - Help me apply quiz maker to my current project
-name_zh: 测验题库生成
-description_zh: 创建单选、判断、填空与匹配题并自动生成干扰项，支持即时评分与解析。
+name_zh: "测验题生成"
+description_zh: >-
+  生成单选、多选、判断、填空和匹配题等测验，自动设计合理的干扰项，并提供即时评分与逐题答案解析。
 examples_zh:
-  - 使用测验题库生成完成此任务
-  - 帮我将测验题库生成应用到当前项目中
+  - "根据这篇关于光合作用的文章出一套 10 道题的随堂测验，附答案解析"
+  - "给我做一份英语不规则动词的填空和匹配练习，带评分标准"
 ---
 
 # Quiz Maker

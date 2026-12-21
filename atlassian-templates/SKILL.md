@@ -15,11 +15,12 @@ tags:
 examples:
   - Use atlassian templates for this task
   - Help me apply atlassian templates to my current project
-name_zh: Atlassian 模板
-description_zh: 用于创建或调整可跨组织复用的 Jira 与 Confluence 模板、蓝图及页面布局脚手架。
+name_zh: "Atlassian 模板管理"
+description_zh: >-
+  为 Jira 和 Confluence 创建、修改可复用的模板、蓝图与页面布局，包含宏与占位符设计，帮助团队统一内容结构。
 examples_zh:
-  - 使用 Atlassian 模板完成此任务
-  - 帮我将 Atlassian 模板应用到当前项目
+  - "帮我做一个 Confluence 会议纪要模板，带参会人和行动项表格"
+  - "给 Jira 建一个缺陷单模板，预置复现步骤和严重级别字段"
 ---
 
 # Atlassian Template & Files Creator Expert

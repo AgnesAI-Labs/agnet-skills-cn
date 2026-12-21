@@ -20,13 +20,12 @@ tags:
 examples:
   - Use chromadb for this task
   - Help me apply chromadb to my current project
-name_zh: chromadb
+name_zh: "ChromaDB 向量检索"
 description_zh: >-
-  使用 ChromaDB 协助存储、搜索和管理矢量嵌入。在构建 RAG
-  管道、语义搜索引擎或推荐系统时使用。触发词：chromadb、色度、矢量数据库、嵌入、语义搜索、相似性搜索、矢量存储、rag。
+  使用 ChromaDB 的 Python 或 JavaScript 客户端存储、检索和管理向量嵌入，支持元数据过滤和本地持久化，适合构建语义搜索和 RAG 管线。
 examples_zh:
-  - 使用 chromadb 执行此任务
-  - 帮助我将 chromadb 应用到我当前的项目中
+  - "用 ChromaDB 写一个带元数据过滤的语义搜索示例"
+  - "帮我把现有文档入库到 ChromaDB 并实现增量更新"
 ---
 
 # ChromaDB

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use tweet draft reviewer for this task
   - Help me apply tweet draft reviewer to my current project
-name_zh: 推文草案审阅者
-description_zh: 根据 8 条语音规则审查 Claude Code 中的推文草稿。得分为 1-10，打破每条规则，并重写得分低于 7 的任何内容。
+name_zh: "推文草稿审阅"
+description_zh: >-
+  按 8 条语气规则审阅推文草稿，给出 1 到 10 分的评分和逐条规则拆解，对低于 7 分的草稿自动重写，帮助避免机器人腔，适用于发推前的快速质量检查或批量扫描草稿文件夹。
 examples_zh:
-  - 使用推文草稿审阅器执行此任务
-  - 帮助我将推文草稿审阅器应用到我当前的项目中
+  - "帮我审一下这条推文草稿，打个分并指出哪些地方读起来像 AI 写的"
+  - "批量扫描这个文件夹里的推文草稿，低于 7 分的给我重写版本"
 ---
 
 # Tweet Draft Reviewer

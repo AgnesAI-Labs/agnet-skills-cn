@@ -19,11 +19,12 @@ tags:
 examples:
   - Use seo roast for this task
   - Help me apply seo roast to my current project
-name_zh: SEO 深度诊断
-description_zh: 以营收为导向深度拆解网站与代码的 SEO 致命阻塞，直接提交修复 PR 并输出按收益排序的路线图及演示文稿。
+name_zh: "SEO 深度诊断"
+description_zh: >-
+  对站点和代码库做收入优先的激进 SEO 拆解，定位爬虫、程序化页面、布局、权威度和 AI 可见性等致命阻塞项，直接在修复 PR 中解决并输出按收益排序的路线图。
 examples_zh:
-  - 使用 SEO 深度诊断完成此任务
-  - 帮我将 SEO 深度诊断应用到当前项目中
+  - "帮我给我们的站点做一次 SEO 深度诊断，看看为什么流量和注册量一直起不来"
+  - "审计这个站点，找出阻止收录的致命问题并直接提修复 PR"
 ---
 
 # SEO Roast: Revenue-First Teardown That Ends in a Merged PR

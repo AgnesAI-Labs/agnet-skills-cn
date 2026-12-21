@@ -15,11 +15,12 @@ tags:
 examples:
   - Use compliance readiness for this task
   - Help me apply compliance readiness to my current project
-name_zh: 合规就绪度评估
-description_zh: 用于新增合规框架前或制定年度审计日历时的合规就绪度检查。
+name_zh: "合规就绪度评估"
+description_zh: >-
+  在引入新合规框架或规划年度审计日历前，用六个问题压力测试现有合规项目，评估框架范围、跨框架重叠和证据复用效率。
 examples_zh:
-  - 将合规就绪度评估用于当前任务
-  - 帮我在当前项目中应用合规就绪度评估
+  - "我们打算明年新增 HIPAA 合规，帮我评估现在的合规项目准备度"
+  - "帮我规划年度审计日历，并检查审计员独立性是否满足要求"
 ---
 
 # /compliance-os:compliance-readiness — Compliance Officer Forcing Questions

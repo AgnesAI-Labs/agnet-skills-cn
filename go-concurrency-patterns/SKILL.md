@@ -17,11 +17,12 @@ tags:
 examples:
   - Use go concurrency patterns for this task
   - Help me apply go concurrency patterns to my current project
-name_zh: Go 并发模式
-description_zh: 掌握 Go goroutine、channel、sync 原语与 context，构建高并发服务与排查竞态条件。
+name_zh: "Go 并发模式"
+description_zh: >-
+  讲解 Go 并发编程中的 goroutine、channel、同步原语和 context，覆盖 worker 池、流水线、生命周期管理、竞态调试和优雅关闭。
 examples_zh:
-  - 在当前任务中使用 Go 并发模式
-  - 帮我将 Go 并发模式应用到当前项目中
+  - "用 goroutine 和 channel 实现一个带 context 取消的 worker 池。"
+  - "我的 Go 程序用 go test -race 检测到数据竞争，看看怎么修。"
 ---
 
 # Go Concurrency Patterns

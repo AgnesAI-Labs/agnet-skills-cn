@@ -21,13 +21,12 @@ tags:
 examples:
   - Use ragas for this task
   - Help me apply ragas to my current project
-name_zh: 拉格斯
+name_zh: "Ragas RAG 评估"
 description_zh: >-
-  Ragas 是一个开源 Python 框架，用于通过忠实度、响应相关性、上下文精确度和上下文召回等指标来评估 RAG 管道和 LLM
-  应用程序。当被要求评估或评分 RAG 系统、从文档生成综合测试集、将 RAG 质量检查添加到 CI 或编写自定义 LLM 判断指标时使用。
+  使用开源 Python 框架 Ragas 评估 RAG 管线和大语言模型应用，计算忠实度、回答相关性、上下文精确率和召回率等指标，还可从文档生成合成测试集。
 examples_zh:
-  - 使用 ragas 执行此任务
-  - 帮助我将 ragas 应用到我当前的项目中
+  - "用 Ragas 给我们的 RAG 系统打分，重点看忠实度和上下文召回率"
+  - "从这批知识库文档生成合成测试集，并把 RAG 质量检查接入 CI"
 ---
 
 # Ragas — RAG Evaluation Framework

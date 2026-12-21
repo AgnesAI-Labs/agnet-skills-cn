@@ -18,11 +18,12 @@ tags:
 examples:
   - Use jest skill for this task
   - Help me apply jest skill to my current project
-name_zh: Jest 测试
-description_zh: 生成 JavaScript/TypeScript Jest 单元与集成测试，涵盖 Mock、快照、异步及 React 组件测试。
+name_zh: "Jest 单元测试生成"
+description_zh: >-
+  为 JavaScript 或 TypeScript 项目生成 Jest 单元测试和集成测试，覆盖 Mock、快照、异步测试和 React 组件测试。
 examples_zh:
-  - 请使用 Jest 测试完成此任务
-  - 帮我将 Jest 测试应用到当前项目中
+  - "给这个工具函数写 Jest 单元测试并覆盖边界情况"
+  - "用 jest.mock 模拟接口，测试这个数据请求模块"
 ---
 
 # Jest Testing Skill

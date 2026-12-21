@@ -21,11 +21,12 @@ tags:
 examples:
   - Use new relic for this task
   - Help me apply new relic to my current project
-name_zh: New Relic 监控
-description_zh: 配置与管理 New Relic 全栈可观测性，涵盖 APM、浏览器与基础设施监控、NRQL 查询、仪表盘及告警策略。
+name_zh: "New Relic 可观测性"
+description_zh: >-
+  配置和管理 New Relic 全栈可观测性，包括 APM 应用性能、浏览器监控、基础设施监控与告警策略，涵盖各语言 Agent 安装、NRQL 查询、仪表板和 NerdGraph 配置。
 examples_zh:
-  - 使用 New Relic 处理此任务
-  - 帮我将 New Relic 应用到当前项目中
+  - "给 Node.js 服务接入 New Relic APM，并写一条 NRQL 查最近一小时错误率"
+  - "在 New Relic 里配置告警策略，当 payment-service 错误率超过 5% 时通知我"
 ---
 
 # New Relic

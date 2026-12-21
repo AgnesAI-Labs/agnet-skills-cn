@@ -18,11 +18,12 @@ tags:
 examples:
   - Use post game press conference simulator for this task
   - Help me apply post game press conference simulator to my current project
-name_zh: 赛后发布会模拟
-description_zh: 模拟胜负、争议或伤病场景下的真实教练与球员采访发言，还原地道赛后回应风格。
+name_zh: "赛后发布会模拟"
+description_zh: >-
+  模拟教练和球员在赛后发布会上的采访回答，覆盖胜负、争议判罚和伤病话题，还原教练套话、球员个性以及严肃或幽默的不同语气。
 examples_zh:
-  - 使用赛后发布会模拟完成此任务
-  - 帮我将赛后发布会模拟应用到当前项目中
+  - "模拟一场赛后发布会，球队刚输掉季后赛，教练怎么回应记者关于战术的质疑"
+  - "用幽默语气写一段球员赢球后的采访，聊聊更衣室氛围"
 ---
 
 # Post Game Press Conference Simulator

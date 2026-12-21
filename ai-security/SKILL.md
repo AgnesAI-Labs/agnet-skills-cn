@@ -16,11 +16,12 @@ tags:
 examples:
   - Use ai security for this task
   - Help me apply ai security to my current project
-name_zh: AI安全评估
-description_zh: 评估 AI/LLM 系统的提示词注入、越狱、数据投毒及工具滥用风险并映射 MITRE ATLAS。
+name_zh: "AI 系统安全评估"
+description_zh: >-
+  针对 AI/ML 系统和 LLM 代理评估提示注入、越狱、模型反演、数据投毒与工具滥用风险，结合 MITRE ATLAS 映射和 ai_threat_scanner.py 评分，适用于上线前的专项安全评估。
 examples_zh:
-  - 对当前任务进行 AI 安全评估
-  - 帮我在当前项目中应用 AI 安全评估
+  - "对我们要上线的 LLM 代理做一次安全评估，检查提示注入和工具滥用风险"
+  - "用 ai_threat_scanner.py 扫描这套提示词，按 MITRE ATLAS 给出加固建议"
 ---
 
 # AI Security

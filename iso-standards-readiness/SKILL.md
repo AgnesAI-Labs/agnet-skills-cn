@@ -24,11 +24,12 @@ tags:
 examples:
   - Use iso standards readiness for this task
   - Help me apply iso standards readiness to my current project
-name_zh: ISO 体系合规审查
-description_zh: 梳理与审查 ISO 13485、14971、17025 及 15189 体系与实验室资质的就绪证据。
+name_zh: "ISO 标准就绪证据整理"
+description_zh: >-
+  针对 ISO 13485、ISO 14971、ISO/IEC 17025 和 ISO 15189 等管理体系与实验室能力标准，整理并结构化审查范围、受控文件、风险管理文件、CAPA 与可追溯性等就绪证据。
 examples_zh:
-  - 使用 ISO 标准就绪审查能力完成此任务
-  - 帮我将 ISO 标准就绪审查应用到当前项目中
+  - "帮我把 ISO 13485 的受控文件和风险管理文件整理成就绪证据清单"
+  - "为 ISO/IEC 17025 实验室认可准备可追溯性证据清单"
 ---
 
 # ISO Standards Readiness Evidence Preparation

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use hypogenic for this task
   - Help me apply hypogenic to my current project
-name_zh: HypoGeniC 助手
-description_zh: 规划并审计基于标注文本数据集的 HypoGeniC/HypoRefine LLM 辅助科学假设生成。
+name_zh: "HypoGeniC 假设生成"
+description_zh: >-
+  规划并审查 ChicagoHAI HypoGeniC 和 HypoRefine 在带标签文本数据集上的大语言模型辅助假设生成，涵盖 hypogenic 包、任务配置、假设库和 HypoBench 数据集，不涉及人工假设构建或科学验证。
 examples_zh:
-  - 使用 hypogenic 完成此任务
-  - 帮我将 hypogenic 应用到当前项目中
+  - "帮我用 hypogenic 在一份带标签的评论数据集上跑 HypoGeniC 并检查生成的假设库"
+  - "审查这次 HypoRefine 实验的配置和输出，确认成本和隐私边界是否合规"
 ---
 
 # HypoGeniC

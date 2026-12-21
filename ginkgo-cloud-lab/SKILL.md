@@ -20,11 +20,12 @@ tags:
 examples:
   - Use ginkgo cloud lab for this task
   - Help me apply ginkgo cloud lab to my current project
-name_zh: Ginkgo 云实验室
-description_zh: 指导 Ginkgo Bioworks 云实验室的实验方案选择、输入准备、报价核对与在线下单。
+name_zh: "Ginkgo Cloud Lab 实验下单"
+description_zh: >-
+  指导在 Ginkgo Bioworks Cloud Lab 上选择实验方案、准备输入文件、核对价格并下单，覆盖无细胞、大肠杆菌和毕赤酵母表达及多种检测方法。
 examples_zh:
-  - 使用 ginkgo cloud lab 完成此任务
-  - 帮我将 ginkgo cloud lab 应用到当前项目中
+  - "帮我在 Ginkgo Cloud Lab 上给这个蛋白表达实验选方案并估算价格"
+  - "准备一份 IVT mRNA 合成的实验输入，看看有哪些可用协议"
 ---
 
 # Ginkgo Cloud Lab

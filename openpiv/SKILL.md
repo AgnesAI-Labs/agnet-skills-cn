@@ -17,11 +17,12 @@ tags:
 examples:
   - Use openpiv for this task
   - Help me apply openpiv to my current project
-name_zh: OpenPIV 粒子测速
-description_zh: 使用 OpenPIV 进行粒子图像测速（PIV）分析，提取速度场、互相关计算并统计涡量与湍流特征。
+name_zh: "OpenPIV 粒子图像测速"
+description_zh: >-
+  使用 OpenPIV 对粒子图像测速（PIV）图像对做分析并提取流场速度矢量，支持互相关计算、异常矢量校验替换、平滑，以及涡量、应变率和湍流统计量计算。
 examples_zh:
-  - 使用 openpiv 完成此任务
-  - 帮我将 openpiv 应用到当前项目中
+  - "用 OpenPIV 从这两张 PIV 图像对里提取速度场并绘制流线"
+  - "帮我校验并替换 OpenPIV 结果里的异常矢量，再计算涡量"
 ---
 
 # OpenPIV

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use wireshark for this task
   - Help me apply wireshark to my current project
-name_zh: Wireshark 抓包
-description_zh: 使用 Wireshark 与 tshark 抓包及分析网络流量，用于协议调试、提取 PCAP 文件、检查 TLS 握手及排查网络延迟。
+name_zh: "Wireshark 抓包分析"
+description_zh: >-
+  使用 Wireshark 和命令行工具 tshark 捕获并分析网络流量，支持协议解码、显示过滤器、从 PCAP 提取文件、检查 TLS 握手和排查网络延迟。
 examples_zh:
-  - 使用 wireshark 完成此任务
-  - 帮我将 wireshark 应用到当前项目
+  - "用 tshark 分析这个 PCAP，找出慢 API 请求的 TCP 重传"
+  - "帮我从 CTF 的 PCAP 文件里提取传输的文件"
 ---
 
 # Wireshark

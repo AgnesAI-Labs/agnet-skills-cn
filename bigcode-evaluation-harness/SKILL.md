@@ -22,12 +22,12 @@ tags:
 examples:
   - Use evaluating code models for this task
   - Help me apply evaluating code models to my current project
-name_zh: 代码模型基准评测
+name_zh: "代码模型基准评测"
 description_zh: >-
-  在HumanEval、MBPP、MultiPL-E等15+基准上以pass@k指标评测代码生成模型，是HuggingFace榜单采用的BigCode标准工具。
+  基于 BigCode Evaluation Harness 在 HumanEval、MBPP、MultiPL-E 等 15 个以上基准上评测代码生成模型，计算 pass@k 指标，支持多语言对比。
 examples_zh:
-  - 在这个任务中使用代码模型评测工具
-  - 帮我将代码模型评测工具应用到当前项目中
+  - "用 HumanEval 和 MBPP 评测我微调的代码模型，输出 pass@1 和 pass@10"
+  - "对比两个模型在 MultiPL-E 多语言基准上的表现"
 ---
 
 # BigCode Evaluation Harness - Code Model Benchmarking

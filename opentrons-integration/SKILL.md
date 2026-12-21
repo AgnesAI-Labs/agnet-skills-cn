@@ -18,11 +18,12 @@ tags:
 examples:
   - Use opentrons integration for this task
   - Help me apply opentrons integration to my current project
-name_zh: Opentrons 协议
-description_zh: 编写、模拟与排查 Flex 和 OT-2 机器人的 Opentrons Python Protocol API v2 移液协议。
+name_zh: "Opentrons 移液协议"
+description_zh: >-
+  为 Opentrons Flex 和 OT-2 机器人编写、审查、迁移、模拟和排查 Python Protocol API v2 协议，涵盖甲板与耗材配置、移液器、模块控制、运行参数及液体处理。
 examples_zh:
-  - 使用 opentrons 集成工具完成此任务
-  - 帮我将 opentrons 集成能力应用到当前项目中
+  - "帮我给 Flex 写一个 Python 协议，配置 96 孔板做梯度稀释"
+  - "模拟运行这个 OT-2 协议，检查移液器吸头和甲板布局"
 ---
 
 # Opentrons Integration

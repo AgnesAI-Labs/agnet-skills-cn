@@ -22,11 +22,12 @@ tags:
 examples:
   - Use load balancer for this task
   - Help me apply load balancer to my current project
-name_zh: 负载均衡与反代
-description_zh: 配置 Nginx 与 HAProxy 负载均衡及反向代理，涵盖上游池、HTTPS 终止、健康检查、限流与 WebSocket 代理。
+name_zh: "Nginx 与 HAProxy 负载均衡"
+description_zh: >-
+  配置 Nginx 和 HAProxy 的负载均衡与反向代理，涵盖上游池、最少连接算法、HTTPS 终止、健康检查、限流、会话保持和 WebSocket 代理。
 examples_zh:
-  - 使用负载均衡与反代完成此任务
-  - 帮我将负载均衡与反代应用到当前项目中
+  - "给 Node.js API 配一个带 SSL 的 Nginx 反向代理"
+  - "用 HAProxy 做主动健康检查并开一个统计页面"
 ---
 
 # Load Balancer

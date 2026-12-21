@@ -16,11 +16,12 @@ tags:
 examples:
   - Use coo advisor for this task
   - Help me apply coo advisor to my current project
-name_zh: COO运营顾问
-description_zh: 运营领导力支持：流程设计、OKR执行追踪、运营节奏把控、效率分析及规模化扩张标准剧本。
+name_zh: "COO 运营顾问"
+description_zh: >-
+  面向运营负责人的决策支持，覆盖流程设计、OKR 执行与运营节奏、瓶颈诊断和规模化打法，并附带 OKR 跟踪与运营效率分析脚本。
 examples_zh:
-  - 使用 COO 运营顾问完成此任务
-  - 帮我优化当前项目的运营流程与 OKR 执行效率
+  - "帮我把公司年度目标拆解成季度 OKR 并制定每周运营节奏"
+  - "分析我们团队目前的流程瓶颈，给出可落地的改进方案"
 ---
 
 # COO Advisor

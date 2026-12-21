@@ -21,11 +21,12 @@ tags:
 examples:
   - Use deal desk for this task
   - Help me apply deal desk to my current project
-name_zh: 交易台审核
-description_zh: 在超权限折扣、MSA 修改或单笔经济效益不明的交易成交前评分并标记风险条款。
+name_zh: "交易台审核"
+description_zh: >-
+  在成交前审核需要超出销售权限折扣、MSA 有红线修改或单笔经济性不清的交易，用脚本为利润和风险打分、按规则路由到指定审批人并标出有风险的合同条款，从不自动批准。
 examples_zh:
-  - 将交易台审核用于当前任务
-  - 帮我在当前项目中应用交易台审核
+  - "这个单子销售申请 30% 折扣，帮我打分并找出应该由谁审批"
+  - "客户把 MSA 改得面目全非，帮我标出有风险的条款并给出审核意见"
 ---
 
 # deal-desk

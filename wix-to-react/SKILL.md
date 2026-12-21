@@ -25,11 +25,12 @@ tags:
 examples:
   - Use wix to react for this task
   - Help me apply wix to react to my current project
-name_zh: Wix 迁移 React
-description_zh: 将 Wix 站点迁移并重构为 React 或 Next.js 应用，涵盖站点资产盘点、内容与样式提取及前端项目脚手架搭建。
+name_zh: "Wix 迁移到 React"
+description_zh: >-
+  将 Wix 网站迁移重建为 React 或 Next.js 应用，包括盘点站点、提取内容与设计资源、导出 CMS/商店/博客数据、重建页面组件，也可保留 Wix 作为无头后端。
 examples_zh:
-  - 使用 Wix 转 React 完成此任务
-  - 帮我将 Wix 转 React 应用到当前项目
+  - "把这个 Wix 官网导出内容并重建为 Next.js 站点"
+  - "迁移 Wix 商店数据并接入 @wix/sdk 做无头后端"
 ---
 
 # Wix to React

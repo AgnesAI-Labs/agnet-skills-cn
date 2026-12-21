@@ -19,11 +19,12 @@ tags:
 examples:
   - Use scientific critical thinking for this task
   - Help me apply scientific critical thinking to my current project
-name_zh: 科学批判性思维
-description_zh: 评估科学论断与证据质量，适用于实验设计效度、偏倚与混杂因素分析、统计解释及GRADE/Cochrane偏倚风险证据分级。
+name_zh: "科学批判性思维"
+description_zh: >-
+  系统评估科学论断与证据质量，涵盖实验设计有效性、偏差与混杂因素、统计解读，以及 GRADE、Cochrane 偏倚风险等证据分级框架，适合文献审读与科研教学。
 examples_zh:
-  - 在这个任务中使用科学批判性思维
-  - 帮我将科学批判性思维应用到当前项目中
+  - "帮我按 GRADE 框架评估这篇临床研究结论的证据等级和主要局限"
+  - "检查这个实验设计是否存在选择偏差和未控制的混杂变量"
 ---
 
 # Scientific Critical Thinking

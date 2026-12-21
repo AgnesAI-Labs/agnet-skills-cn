@@ -18,11 +18,12 @@ tags:
 examples:
   - Use error handling patterns for this task
   - Help me apply error handling patterns to my current project
-name_zh: 错误处理模式
-description_zh: 掌握跨语言的异常、Result 类型、错误传播与优雅降级模式，提升 API 设计与系统可靠性。
+name_zh: "错误处理模式"
+description_zh: >-
+  讲解异常、Result 类型、错误码与优雅降级等跨语言错误处理模式，帮助设计容错 API 和重试、熔断等可靠性机制。
 examples_zh:
-  - 使用错误处理模式处理此任务
-  - 帮我将错误处理模式应用到当前项目
+  - "帮我给这个 Python 服务设计一套统一的错误处理和重试策略"
+  - "对比异常和 Result 类型，说明 Go 里哪种方式更适合 API 层"
 ---
 
 # Error Handling Patterns

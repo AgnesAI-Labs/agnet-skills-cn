@@ -23,14 +23,12 @@ tags:
 examples:
   - Use sendgrid for this task
   - Help me apply sendgrid to my current project
-name_zh: 发送网格
+name_zh: "SendGrid 邮件发送"
 description_zh: >-
-  SendGrid（由 Twilio 提供）通过 HTTP API 或 SMTP
-  发送事务和营销电子邮件。当用户要求以编程方式发送电子邮件、设置事务性电子邮件传送、使用动态模板发送批量电子邮件、验证事件 Webhook
-  签名、跟踪打开、点击和退回邮件、处理取消订阅或设置 SPF 和 DKIM 域身份验证时使用
+  通过 HTTP API 或 SMTP 使用 SendGrid 发送事务邮件和营销邮件，支持动态模板、批量个性化发送、事件 Webhook 签名校验以及 SPF/DKIM 域名认证。
 examples_zh:
-  - 使用 sendgrid 执行此任务
-  - 帮助我将 sendgrid 应用到我当前的项目中
+  - "帮我用 SendGrid 给新注册用户发送欢迎邮件和密码重置邮件"
+  - "给 4200 位客户批量发送价格调整通知，并按事件回调统计送达和退信"
 ---
 
 # SendGrid

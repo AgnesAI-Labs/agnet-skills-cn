@@ -22,11 +22,12 @@ tags:
 examples:
   - Use zed for this task
   - Help me apply zed to my current project
-name_zh: Zed 编辑器配置
-description_zh: Rust 编写的 GPU 加速代码编辑器，支持配置 settings.json、快捷键、格式化工具、AI 模型接入及实时协作。
+name_zh: "Zed 编辑器配置"
+description_zh: >-
+  Zed 是用 Rust 编写的 GPU 加速代码编辑器，内置 AI Agent、编辑预测、实时协作、Vim 模式和 WebAssembly 扩展。适用于安装与配置 Zed、编辑 settings.json 与 keymap.json、配置格式化器和 AI 提供商或编写扩展。
 examples_zh:
-  - 使用 zed 完成此任务
-  - 帮我将 zed 应用到当前项目
+  - "帮我配置 Zed，让 TypeScript 项目用 Prettier 格式化并开启 Vim 键位"
+  - "在 Zed 里接入本地 Ollama 模型作为 Agent，并关闭敏感文件的自动补全"
 ---
 
 # Zed — High-Performance Code Editor

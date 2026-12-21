@@ -14,11 +14,12 @@ tags:
 examples:
   - Use postmortem for this task
   - Help me apply postmortem to my current project
-name_zh: 无指责复盘
-description_zh: 针对发布失败、季度未达标或用人失误，开展不追究个人责任的5-Whys根因复盘并登记改进项。
+name_zh: "业务失败无指责复盘"
+description_zh: >-
+  在发布失败、未达成季度目标或招聘失误后进行无指责复盘，通过规范的 5 Whys 区分根因与促成因素，回顾被忽视的预警信号，并建立变更登记表和验证日期。
 examples_zh:
-  - 使用无指责复盘完成此任务
-  - 帮我对当前项目的问题开展 5-Whys 复盘
+  - "这次新品发布效果很差，帮我做一次无指责复盘，找出根因"
+  - "这个季度业绩没达标，帮我梳理当时忽略的预警信号和改进清单"
 ---
 
 # /executive-mentor:postmortem — Honest Analysis of What Went Wrong

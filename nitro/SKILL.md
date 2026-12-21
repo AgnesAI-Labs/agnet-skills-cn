@@ -22,13 +22,12 @@ tags:
 examples:
   - Use nitro for this task
   - Help me apply nitro to my current project
-name_zh: Nitro 服务端引擎
+name_zh: "Nitro 服务端引擎"
 description_zh: >-
-  Nuxt 底层服务端引擎，一次构建即可部署至 Node.js、Bun、Deno、Cloudflare、Vercel、Netlify 或 AWS
-  Lambda。
+  基于 h3 的服务端框架，用文件路由编写一次即可通过预设部署到 Node.js、Bun、Deno、Cloudflare、Vercel、Netlify 或 AWS Lambda，是 Nuxt 的服务端层，支持中间件、存储、缓存和定时任务。
 examples_zh:
-  - 使用 Nitro 处理此任务
-  - 帮我将 Nitro 应用到当前项目中
+  - "用 Nitro 写一个带缓存和定时刷新任务的商品 API 服务"
+  - "把 Nitro 项目部署到 Cloudflare Workers，preset 该怎么配置？"
 ---
 
 # Nitro

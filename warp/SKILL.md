@@ -21,11 +21,12 @@ tags:
 examples:
   - Use warp for this task
   - Help me apply warp to my current project
-name_zh: Warp 终端配置
-description_zh: 内置 AI 代理的现代化终端，支持编写参数化 Warp Workflows、通过 Warp Drive 共享及配置主题和启动项。
+name_zh: "Warp 终端配置"
+description_zh: >-
+  Warp 是带命令块和内置编码智能体的终端，讲解如何编写参数化 Warp Workflows、通过 Warp Drive 共享、配置主题、标签页和启动配置，以及使用 Blocks 和 Notebooks。
 examples_zh:
-  - 使用 warp 完成此任务
-  - 帮我将 warp 应用到当前项目
+  - "帮我写一个 Warp Workflow，把部署命令做成可复用、可填参数的模板"
+  - "给 Warp 终端配一套自定义主题和标签页布局，并同步到 Warp Drive"
 ---
 
 # Warp — Modern Terminal & Workflow Automation

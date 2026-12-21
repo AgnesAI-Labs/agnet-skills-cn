@@ -17,11 +17,12 @@ tags:
 examples:
   - Use python resilience for this task
   - Help me apply python resilience to my current project
-name_zh: Python 弹性容错
-description_zh: 提供自动重试、指数退避、超时控制与容错装饰器等 Python 弹性模式，应对瞬时故障。
+name_zh: "Python 容错与重试"
+description_zh: >-
+  介绍 Python 弹性容错模式，涵盖自动重试、指数退避与抖动、超时控制、熔断以及区分瞬时故障和永久错误，适用于构建容错服务。
 examples_zh:
-  - 在当前任务中使用 Python 弹性容错模式
-  - 帮我将 Python 弹性容错模式应用到当前项目中
+  - "给这个外部 API 调用加上重试、指数退避和抖动，用 Tenacity 实现"
+  - "帮我区分哪些错误该重试，并给这个微服务加上超时和熔断"
 ---
 
 # Python Resilience Patterns

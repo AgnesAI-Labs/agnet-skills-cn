@@ -23,14 +23,12 @@ tags:
 examples:
   - Use axios for this task
   - Help me apply axios to my current project
-name_zh: axios
+name_zh: "Axios HTTP 客户端"
 description_zh: >-
-  Axios 是一个基于 Promise 的 HTTP 客户端，适用于 Node.js 和浏览器，用于发送请求、解析 JSON
-  并拒绝错误状态代码。当被要求“从 Node 调用 REST API”、“为每个请求添加基本 URL 和身份验证标头”、“重试
-  503”、“取消请求”、“设置超时”、“处理 axios 错误”或“由于安全广告而升级 axios”时，请使用它
+  Axios 是 Node.js 和浏览器的 Promise HTTP 客户端，支持实例配置、请求与响应拦截器、AbortController 取消、超时设置和错误处理，并提供 fetch 适配器。
 examples_zh:
-  - 使用 axios 执行此任务
-  - 帮我将 axios 应用到我当前的项目中
+  - "帮我给所有 Axios 请求统一加上 baseURL 和认证请求头"
+  - "用 Axios 写一个遇到 503 自动重试并带超时的请求封装"
 ---
 
 # Axios — promise-based HTTP client

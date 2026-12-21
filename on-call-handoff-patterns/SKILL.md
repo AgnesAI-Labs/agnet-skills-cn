@@ -24,11 +24,12 @@ tags:
 examples:
   - Use on call handoff patterns for this task
   - Help me apply on call handoff patterns to my current project
-name_zh: On-Call 交接
-description_zh: 规范 On-Call 轮班交接流程，确保上下文完整传递、升级链路清晰与值班摘要编写，保障值班无缝衔接。
+name_zh: "On-Call 值班交接"
+description_zh: >-
+  整理值班交接的模式与模板，确保上下文传递、升级流程和文档完整，涵盖班次总结、事件中途交接以及新人首次加入值班轮换。
 examples_zh:
-  - 使用 On-Call 交接处理此任务
-  - 帮我将 On-Call 交接应用到当前项目
+  - "帮我写一份今晚值班的交接摘要，列出进行中的故障和近期变更。"
+  - "我在处理一个线上事故，怎么把值班负责人角色交接给同事还不丢上下文？"
 ---
 
 # On-Call Handoff Patterns

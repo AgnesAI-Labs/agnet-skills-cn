@@ -23,11 +23,12 @@ tags:
 examples:
   - Use webflow for this task
   - Help me apply webflow to my current project
-name_zh: Webflow 建站
-description_zh: 可视化建站平台与 CMS，支持通过 Data API v2 脚本更新内容、发布条目、配置 Webhook 及同步站点数据。
+name_zh: "Webflow 建站与 CMS"
+description_zh: >-
+  Webflow 是可视化建站工具，内置 CMS 与托管，并提供 Data API v2 用代码管理内容。涵盖站点令牌、CMS 条目发布、带签名校验的 Webhook、MCP 服务器和代码组件。
 examples_zh:
-  - 使用 webflow 完成此任务
-  - 帮我将 webflow 应用到当前项目
+  - "用 Data API v2 把博客文章同步到 Webflow CMS 并发布"
+  - "配置 Webflow 表单提交的签名校验 Webhook 并推送到 Slack"
 ---
 
 # Webflow

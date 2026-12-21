@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ibis for this task
   - Help me apply ibis to my current project
-name_zh: 宜必思酒店
+name_zh: "Ibis 数据框查询"
 description_zh: >-
-  Ibis 是一个 Python 数据框架库，其类似 pandas 的表达式编译为 SQL
-  并在保存数据的引擎上运行：DuckDB、PostgreSQL、BigQuery、Snowflake、Spark、Polars
-  等大约二十个。当要求编写一次分析并在多个数据库上运行时，使用此技能，将 pandas 风格的代码推送到仓库而不是加载它
+  Ibis 是 Python 数据框库，用类似 pandas 的表达式编写分析并编译成 SQL，在 DuckDB、PostgreSQL、BigQuery、Snowflake、Spark 等二十多种后端上执行，实现一次编写多库运行。
 examples_zh:
-  - 使用 ibis 执行此任务
-  - 帮助我将 ibis 应用到我当前的项目中
+  - "把这段 pandas 用户留存分析改写成 Ibis，下推到 BigQuery 执行"
+  - "帮我用 Ibis 写一个在本地 DuckDB 开发、上线切到 Snowflake 的通用查询模块"
 ---
 
 # Ibis — Portable Python Analytics

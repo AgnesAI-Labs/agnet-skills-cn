@@ -22,13 +22,12 @@ tags:
 examples:
   - Use mlx vlm for this task
   - Help me apply mlx vlm to my current project
-name_zh: MLX-VLM 视觉
+name_zh: "MLX-VLM 视觉语言模型"
 description_zh: >-
-  在 Apple Silicon Mac 上基于 MLX 本地运行和 LoRA 微调多模态视觉语言模型，支持 CLI、Python API 及 HTTP
-  服务。
+  在 Apple Silicon Mac 上通过 MLX 本地运行和微调视觉语言模型，支持图像、音频、视频与文本输入，提供 CLI、Python API 和 OpenAI 兼容服务，并可量化和 LoRA 微调。
 examples_zh:
-  - 使用 mlx-vlm 完成此任务
-  - 帮我将 mlx-vlm 应用到当前项目中
+  - "在 M 系列 Mac 上用 mlx-vlm 批量描述文件夹里的商品图片并导出 CSV"
+  - "给本地脚本搭一个 OpenAI 兼容的视觉模型服务，离线识别发票文字"
 ---
 
 # MLX-VLM — Vision Language Models on Apple Silicon

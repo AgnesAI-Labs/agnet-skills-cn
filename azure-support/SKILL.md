@@ -20,11 +20,12 @@ tags:
 examples:
   - Use azure support for this task
   - Help me apply azure support to my current project
-name_zh: Azure支持诊断
-description_zh: 执行Azure故障排查与支持流程：检查服务与资源健康状态、协同诊断并生成微软官方支持工单。
+name_zh: "Azure 支持工单诊断"
+description_zh: >-
+  运行结构化的 Azure 支持会话，检查服务健康与资源健康、诊断故障、判断是否只能由微软解决，并整理记录和准备支持请求。
 examples_zh:
-  - 使用 Azure 支持诊断完成此任务
-  - 帮我排查当前项目的 Azure 服务问题
+  - "帮我确认这次服务中断是不是 Azure 平台故障"
+  - "故障排查卡住了，帮我整理证据并准备提交微软支持工单"
 ---
 
 # Azure Support

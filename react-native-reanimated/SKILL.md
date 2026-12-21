@@ -24,14 +24,12 @@ tags:
 examples:
   - Use react native reanimated for this task
   - Help me apply react native reanimated to my current project
-name_zh: 反应原生复活
+name_zh: "React Native Reanimated 动画"
 description_zh: >-
-  React Native Reanimated 是 React Native 的一个动画库，它通过工作集和共享值在 UI 线程上运行动画，因此它们在
-  JavaScript 线程繁忙时保持流畅。当有人要求“在 React Native
-  中制作动画”、“重新动画”、“平滑移动动画”、“手势动画”、“共享元素过渡”、“60fps R”时使用
+  React Native Reanimated 动画库，通过 worklets 和共享值在 UI 线程运行动画，覆盖 Reanimated 4 的布局动画、CSS 过渡、手势动画和滚动驱动效果。
 examples_zh:
-  - 使用 React Native Reanimated 来完成此任务
-  - 帮助我将 React Native Reanimated 应用到我当前的项目中
+  - "用 Reanimated 4 实现一个滚动时渐变的头部视差效果"
+  - "这个列表项的布局动画用 Reanimated 写，要保持 60fps"
 ---
 
 # React Native Reanimated

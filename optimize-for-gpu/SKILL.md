@@ -22,11 +22,12 @@ tags:
 examples:
   - Use optimize for gpu for this task
   - Help me apply optimize for gpu to my current project
-name_zh: GPU 科研计算加速
-description_zh: 在 NVIDIA 硬件上通过 CuPy、cuDF、cuML 等库加速科学 Python 计算并验证加速与正确性。
+name_zh: "GPU 科学计算加速"
+description_zh: >-
+  面向 NVIDIA GPU 加速科学计算 Python 代码，使用 CuPy、RAPIDS、Numba-CUDA 等工具优化 NumPy、pandas、scikit-learn 等负载，并通过基准测试验证结果正确且确实更快。
 examples_zh:
-  - 使用 GPU 科研计算加速能力完成此任务
-  - 帮我将 GPU 科研计算加速应用到当前项目中
+  - "这段 NumPy 向量检索代码太慢，帮我评估并改写成 CuPy GPU 版本"
+  - "帮我分析这个 pandas 数据处理流程的 GPU 加速瓶颈并做基准测试"
 ---
 
 # GPU Optimization for Python with NVIDIA

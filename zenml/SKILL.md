@@ -24,11 +24,12 @@ tags:
 examples:
   - Use zenml for this task
   - Help me apply zenml to my current project
-name_zh: ZenML 机器学习流
-description_zh: 开源 Python ML 流水线框架，自动版本化步骤输入输出与产物，支持在本地、K8s、Airflow 或 SageMaker 运行。
+name_zh: "ZenML 机器学习流水线"
+description_zh: >-
+  ZenML 是开源 Python 框架，用带类型标注的 step 编写机器学习流水线，自动对输入输出做版本管理，并可在本地或 Kubernetes、Airflow、SageMaker 等后端运行同一份代码。适用于构建 ML 流水线、追踪训练产物与模型、提升实验可复现性。
 examples_zh:
-  - 使用 zenml 完成此任务
-  - 帮我将 zenml 应用到当前项目
+  - "把我的流失预测训练脚本改写成 ZenML 的 step 和 pipeline，并记录每次运行的产物"
+  - "用 ZenML 把同一套训练流水线从本地切换到远程 stack 上运行"
 ---
 
 # ZenML — ML pipelines with automatic artifact and model versioning

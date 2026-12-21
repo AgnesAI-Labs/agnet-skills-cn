@@ -17,11 +17,12 @@ tags:
 examples:
   - Use interview mapper for this task
   - Help me apply interview mapper to my current project
-name_zh: 访谈逐字稿编码
-description_zh: 对客户、JTBD、专家或可用性访谈逐字稿进行编码分析，提取原话佐证的核心片段、校验引语并验证跨轮次分析一致性。
+name_zh: "访谈逐字稿编码分析"
+description_zh: >-
+  将单份访谈逐字稿编码成结构化映射，用脚本提取并核验逐字引文，多次运行检查结论一致性，并对跨访谈模式做三角验证。
 examples_zh:
-  - 使用访谈逐字稿编码完成此任务
-  - 帮我将访谈逐字稿编码应用到当前项目
+  - "帮我把这份用户访谈逐字稿编码出关键发现并核对引文"
+  - "用脚本验证这份 JTBD 访谈的结论在多次分析中是否稳定"
 ---
 
 # Interview Mapper

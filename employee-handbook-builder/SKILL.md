@@ -18,11 +18,12 @@ tags:
 examples:
   - Use employee handbook builder for this task
   - Help me apply employee handbook builder to my current project
-name_zh: 员工手册生成
-description_zh: 面向无专职 HR 的中小企业，通过访谈起草通俗易懂的员工手册，并标注需核查的属地法规项。
+name_zh: "员工手册编写"
+description_zh: >-
+  为没有 HR 部门的小企业编写或更新员工手册，通过访谈了解实际做法，用通俗语言起草核心政策，并标出需要当地核实的州级法规要求。
 examples_zh:
-  - 使用员工手册生成完成此任务
-  - 帮我将员工手册生成应用到当前项目
+  - "帮我给 20 人的小公司写一份员工手册，包含考勤、休假和薪酬政策"
+  - "我们公司想更新员工手册，先帮我梳理现有做法和需要补充的条款"
 ---
 
 # Employee Handbook Builder

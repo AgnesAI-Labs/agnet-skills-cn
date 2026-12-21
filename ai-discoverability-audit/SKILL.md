@@ -19,11 +19,12 @@ tags:
 examples:
   - Use ai discoverability audit for this task
   - Help me apply ai discoverability audit to my current project
-name_zh: AI 搜索可见性审计
-description_zh: 审计品牌在 ChatGPT、Perplexity、Claude、Gemini 等 AI 搜索（GEO/AI SEO）中的可见度。
+name_zh: "AI 搜索可见性审计"
+description_zh: >-
+  评估品牌在 ChatGPT、Perplexity、Claude、Gemini 等 AI 搜索与回答中的可见度，从实体清晰度、内容信号、结构化数据和引用来源等维度给出评分与改进建议，不涉及传统 Google SEO。
 examples_zh:
-  - 请使用 AI 搜索可见性审计完成此任务
-  - 帮我将 AI 搜索可见性审计应用到当前项目中
+  - "帮我审计一下我们的品牌在 ChatGPT 和 Perplexity 里能不能被搜到，并给个改进清单"
+  - "做一次 AI 搜索可见性深度分析，对比我们和主要竞品被引用的差距"
 ---
 
 # AI Discoverability Audit — The Signal Audit

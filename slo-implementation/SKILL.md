@@ -17,11 +17,12 @@ tags:
 examples:
   - Use slo implementation for this task
   - Help me apply slo implementation to my current project
-name_zh: SLO 可靠性实践
-description_zh: 定义并落地 SLI 与 SLO 指标，配置错误预算与告警以建立服务可靠性目标。
+name_zh: "SLO 可靠性目标实践"
+description_zh: >-
+  定义并落地 SLI、SLO 与错误预算，配套 Prometheus 记录规则和 SLO 告警，用于制定可靠性目标、实施 SRE 实践以及衡量服务性能。
 examples_zh:
-  - 在当前任务中使用 SLO 可靠性实践
-  - 帮我将 SLO 可靠性实践应用到当前项目中
+  - "帮我把订单服务的可用性目标拆成 SLI 和 SLO，并算出错误预算"
+  - "给核心支付接口写一套基于 Prometheus 的 SLO 告警规则"
 ---
 
 # SLO Implementation

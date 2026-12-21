@@ -23,13 +23,12 @@ tags:
 examples:
   - Use cua for this task
   - Help me apply cua to my current project
-name_zh: 铜
+name_zh: "Cua 沙箱桌面"
 description_zh: >-
-  Cua 为 AI 代理提供了一台自己的计算机：机器上的一次性 Linux、Windows 或 macOS 沙箱，代理可以通过“cua”命令行或 Python
-  SDK 在其中运行命令、截取屏幕截图以及使用鼠标和键盘进行驱动。当有人要求“为我的代理提供沙盒桌面”、“在隔离的容器或虚拟机中运行命令”时使用，
+  Cua 为 AI 智能体提供本机上的临时 Linux、Windows 或 macOS 沙箱，通过 cua 命令行或 Python SDK 运行命令、截图并用鼠标键盘操作桌面，无需账号。
 examples_zh:
-  - 使用 cua 执行此任务
-  - 帮助我将cua应用到我当前的项目中
+  - "用 Cua 起一个干净的 Linux 沙箱，跑一下这个脚本并保留截图"
+  - "在隔离的 macOS 虚拟机里执行这条命令并看看结果"
 ---
 
 # Cua — disposable computers for AI agents

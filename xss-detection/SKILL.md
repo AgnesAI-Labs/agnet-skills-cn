@@ -22,11 +22,12 @@ tags:
 examples:
   - Use xss detection for this task
   - Help me apply xss detection to my current project
-name_zh: XSS 漏洞检测
-description_zh: 检测与防御 Web 应用跨站脚本（XSS）漏洞，支持 dalfox 授权扫描、DOM 危险汇聚点审计、CSP 配置与输出编码。
+name_zh: "XSS 漏洞检测与防护"
+description_zh: >-
+  检测和防范 Web 应用中的反射型、存储型和 DOM 型跨站脚本（XSS）漏洞，包括手工测试、dalfox 扫描、危险 DOM 汇点审查、CSP 和输出编码修复。
 examples_zh:
-  - 使用 XSS 检测完成此任务
-  - 帮我将 XSS 检测应用到当前项目
+  - "用 dalfox 扫描这个已授权的测试站点是否存在 XSS"
+  - "检查这段前端代码里可能导致 DOM 型 XSS 的写入位置并修复"
 ---
 
 # XSS Detection

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use jev for this task
   - Help me apply jev to my current project
-name_zh: jev
+name_zh: "Jev 类型化决策"
 description_zh: >-
-  调用 Jev，TypeSafe AI
-  的“系统一”模型，该模型返回具有校准概率而不是生成文本的键入决策（选择、分数或是/否概率）。当用户要求对工单、消息或文档进行分类或路由、对线索或紧急情况进行评分、根据是/否检查来控制代理操作、在操作之前添加置信度阈值时使用
+  调用 TypeSafe AI 的 System One 模型 Jev，返回带校准概率的类型化决策（选项、分数或是否概率），适合工单分类、线索评分和智能体动作门控。
 examples_zh:
-  - 使用 jev 执行此任务
-  - 帮助我将 jev 应用到我当前的项目中
+  - "用 Jev 给这条客服工单分类，不确定时升级给人工"
+  - "给销售线索打个意向分，并返回置信度"
 ---
 
 # Jev

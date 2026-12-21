@@ -22,15 +22,12 @@ tags:
 examples:
   - Use google ai studio for this task
   - Help me apply google ai studio to my current project
-name_zh: 谷歌人工智能工作室
+name_zh: "Google AI Studio 开发"
 description_zh: >-
-  Google AI Studio 和 Gemini API 提供对 Gemini
-  模型的编程访问，以实现多模式（文本、图像、视频、音频、PDF）生成、长上下文、结构化 JSON 输出、函数调用和 Google 搜索基础。当被要求“从
-  Python 或 Node 调用 Gemini”、“获取 Gemini API 密钥”、“使用 Gemini 分析 PDF 或图像”、“返回
-  JSON”时使用
+  通过 Google AI Studio 和 Gemini API 调用 Gemini 模型，支持多模态输入、长上下文、流式输出、结构化 JSON、函数调用、Google 搜索接地和嵌入，并提供新旧 SDK 迁移指引。
 examples_zh:
-  - 使用 google ai studio 完成此任务
-  - 帮助我将 google ai studio 应用到我当前的项目中
+  - "用 Python 的 google-genai SDK 调用 Gemini 分析这份 PDF 并输出 JSON。"
+  - "把项目里旧的 google-generativeai 代码迁移到 google-genai。"
 ---
 
 # Google AI Studio — Gemini API

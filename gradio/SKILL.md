@@ -21,14 +21,12 @@ tags:
 examples:
   - Use gradio for this task
   - Help me apply gradio to my current project
-name_zh: 渐变
+name_zh: "Gradio 界面演示"
 description_zh: >-
-  Gradio 是一个 Python 库，可将函数转换为 Web UI 和 API，用于机器学习演示。当用户要求为模型构建演示、制作聊天机器人
-  UI、接受图像、音频或文件输入、通过临时公共链接共享原型、从代码调用 Gradio 应用程序或将演示部署到 Hugging Face Spaces
-  时，请使用它。
+  Gradio 是 Python 库，可把函数包装成浏览器界面和 HTTP API，支持聊天界面、图像音频文件输入、临时公网分享链接以及部署到 Hugging Face Spaces。
 examples_zh:
-  - 使用 gradio 执行此任务
-  - 帮助我将 gradio 应用到我当前的项目中
+  - "用 Gradio 给我这个模型写一个上传图片就能看分类结果的演示页面。"
+  - "把这段函数做成带流式输出的 ChatInterface，并生成一个临时分享链接。"
 ---
 
 # Gradio

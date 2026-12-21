@@ -22,11 +22,12 @@ tags:
 examples:
   - Use ai based api for this task
   - Help me apply ai based api to my current project
-name_zh: AI驱动API设计
-description_zh: 设计AI驱动API、LLM函数调用Schema、MCP工具定义、自然语言转API及Agentic工作流。
+name_zh: "AI 工具调用与 API 设计"
+description_zh: >-
+  设计面向大语言模型的 API 能力，包括工具与函数定义、MCP 服务器工具 Schema、自然语言到 API 调用的映射以及智能体工作流，适用于让 Claude、OpenAI 等模型安全调用自有 API。
 examples_zh:
-  - 使用AI驱动API设计完成此任务
-  - 帮我将AI驱动API设计应用到当前项目中
+  - "为我们的订单查询接口写一份 Anthropic 工具调用 Schema，包含参数说明和枚举值"
+  - "把客服意图转成 API 调用的映射表，再封装成一个可被 Claude 调用的 MCP 工具"
 ---
 
 # AI-Augmented API Skill

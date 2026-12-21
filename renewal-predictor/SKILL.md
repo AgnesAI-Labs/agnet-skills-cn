@@ -18,11 +18,12 @@ tags:
 examples:
   - Use renewal predictor for this task
   - Help me apply renewal predictor to my current project
-name_zh: 续约风险预测
-description_zh: 基于互动、支持、使用率等多维数据计算健康度评分，预测客户续约风险并生成挽留方案。
+name_zh: "续约风险预测"
+description_zh: >-
+  根据参与度、支持工单、产品采用、满意度、账单和用量等信号计算 0 到 100 的健康分，预测客户续约可能性、划分风险等级并生成带预警信号的挽留行动计划。
 examples_zh:
-  - 使用续约风险预测完成此任务
-  - 帮我将续约风险预测应用到当前项目中
+  - "帮我评估这几个企业客户的续约风险并排出优先跟进顺序"
+  - "根据这份客户健康数据生成续约预测和挽留策略"
 ---
 
 # Renewal Predictor

@@ -21,15 +21,12 @@ tags:
 examples:
   - Use direnv for this task
   - Help me apply direnv to my current project
-name_zh: |-
-  目录
-  当您进入和离开目录时，
+name_zh: "direnv 环境变量管理"
 description_zh: >-
-  direnv 使用每个项目的 .envrc 文件自动加载和卸载环境变量。当用户要求管理每个项目的环境变量、自动切换配置、避免手动获取 .env 文件、设置
-  .envrc、将 dotenv 与 direnv 结合使用或为每个目录选择 Python 或 Node 版本时使用。
+  direnv 在进入和离开目录时自动加载或卸载环境变量，通过项目内的 .envrc 文件切换配置、管理各项目工具链版本并共享分层配置。
 examples_zh:
-  - 使用 direnv 执行此任务
-  - 帮助我将 direnv 应用到我当前的项目
+  - "帮我配置 direnv，让这个项目进入目录时自动加载 .envrc 里的环境变量。"
+  - "我想让不同仓库自动切换到各自的 Python 版本，用 direnv 怎么实现？"
 ---
 
 # direnv

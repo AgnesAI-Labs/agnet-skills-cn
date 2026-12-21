@@ -22,11 +22,12 @@ tags:
 examples:
   - Use session handoff for this task
   - Help me apply session handoff to my current project
-name_zh: 会话交接文档
-description_zh: 在结束会话、切换设备或上下文将满时生成交接文档，记录目标、现状、决策、下一步及所需技能，并在保存前脱敏密钥。
+name_zh: "会话交接与密钥脱敏"
+description_zh: >-
+  生成交接文档，让新会话或另一个智能体准确接续工作：包含目标、当前状态、关键决策、下一步和应加载的技能，引用已有文件而非复制内容，并在保存前脱敏密钥。
 examples_zh:
-  - 使用会话交接文档完成此任务
-  - 帮我将会话交接文档应用到当前项目
+  - "我要结束这次会话了，写一份交接文档方便明天继续"
+  - "把当前进度整理成交接摘要，标出下一步该做什么"
 ---
 
 # Handoff

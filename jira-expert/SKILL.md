@@ -16,11 +16,12 @@ tags:
 examples:
   - Use jira expert for this task
   - Help me apply jira expert to my current project
-name_zh: Jira 配置与查询
-description_zh: 用于 Jira 系统配置与查询，包括 JQL 检索、过滤器、工作流修复、自定义字段、自动化规则与仪表盘搭建。
+name_zh: "Jira 配置与查询"
+description_zh: >-
+  精通 Jira 配置与查询，包括 JQL 搜索、工作流设计、自定义字段、自动化规则、仪表板和权限设置。
 examples_zh:
-  - 使用 Jira 配置与查询完成此任务
-  - 帮我将 Jira 配置与查询应用到当前项目
+  - "帮我写一条 JQL 查询出两周内未更新的高优先级缺陷"
+  - "给这个项目设计一套从待办到上线的 Jira 工作流"
 ---
 
 # Atlassian Jira Expert

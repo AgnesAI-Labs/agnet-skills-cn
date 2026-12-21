@@ -22,14 +22,12 @@ tags:
 examples:
   - Use rabbitmq for this task
   - Help me apply rabbitmq to my current project
-name_zh: 兔子MQ
+name_zh: "RabbitMQ 消息队列"
 description_zh: >-
-  RabbitMQ
-  是一个开源消息代理：发布者将消息发送到交换器，交换器将消息路由到消费者读取和确认的队列中。当任务涉及任务队列、后台作业处理、服务间通信、发布/订阅扇出、主题路由、死信队列、带回退的重试、延迟消息、优先级队列、r
-  时使用
+  RabbitMQ 消息代理的实践指南，覆盖交换机类型、任务队列、发布订阅、主题路由、死信队列、延迟消息、优先级队列、RPC 以及确认和发布者确认机制。
 examples_zh:
-  - 使用rabbitmq来完成此任务
-  - 帮我将rabbitmq应用到我当前的项目中
+  - "帮我用 RabbitMQ 死信队列设计一个订单超时自动取消的延迟消息方案"
+  - "消费者处理失败时需要重试并退避，RabbitMQ 这边该怎么配置"
 ---
 
 # RabbitMQ

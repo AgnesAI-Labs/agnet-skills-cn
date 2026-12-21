@@ -20,11 +20,12 @@ tags:
 examples:
   - Use mlflow for this task
   - Help me apply mlflow to my current project
-name_zh: MLflow实验追踪
-description_zh: 框架无关的ML全生命周期平台MLflow，用于追踪机器学习实验、管理模型版本注册表、部署生产模型并实现实验复现。
+name_zh: "MLflow 实验追踪"
+description_zh: >-
+  框架无关的机器学习生命周期平台，用于追踪实验参数、指标和产物，管理带版本与阶段流转的模型注册表，部署模型到生产环境并复现实验。
 examples_zh:
-  - 在这个任务中使用 mlflow
-  - 帮我将 mlflow 应用到当前项目中
+  - "用 MLflow 记录这组实验的超参数、指标和模型产物并对比结果"
+  - "在 MLflow 模型注册表里把 v3 模型从 Staging 推进到 Production"
 ---
 
 # MLflow: ML Lifecycle Management Platform

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use bull mq for this task
   - Help me apply bull mq to my current project
-name_zh: 公牛 mq
+name_zh: "BullMQ 后台任务队列"
 description_zh: >-
-  使用 BullMQ 在 Node.js 中运行后台作业，BullMQ 是一个由 Redis（或自 v6 起的
-  PostgreSQL）支持的作业队列库：延迟和优先作业、带回退的重试、速率限制、cron
-  式作业调度程序、父子流和并发控制。当用户要求添加后台工作人员、对电子邮件或 Webhook 进行排队、安排重复作业、重试时使用
+  在 Node.js 中用基于 Redis（v6 起也支持 PostgreSQL）的 BullMQ 运行后台任务，支持延迟与优先级任务、退避重试、限流、cron 定时调度、父子任务流和并发控制，也涵盖从 Bull 或 BullMQ 5 的迁移。
 examples_zh:
-  - 使用 bull mq 来完成此任务
-  - 帮助我将 bull mq 应用到我当前的项目中
+  - "用 BullMQ 把注册欢迎邮件放到后台队列里异步发送，失败自动重试"
+  - "把项目里 BullMQ 5 的 repeatable jobs 迁移成新的 job scheduler 写法"
 ---
 
 # BullMQ — Redis-Based Job Queue for Node.js

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs performance for this task
   - Help me apply threejs performance to my current project
-name_zh: Three.js 性能
-description_zh: 测量与优化 Three.js 渲染性能：统计监控、减少 Draw Call、LOD、填充率、阴影、CPU 开销及 GPU 粒子计算。
+name_zh: "Three.js 性能"
+description_zh: >-
+  测量和优化 three.js 渲染性能，涵盖渲染统计、内存计数、合并实例化批处理与 LOD 减少绘制调用、填充率、阴影、每帧 CPU 开销、着色器编译卡顿和 GPU 计算，支持 WebGL 与 WebGPU。
 examples_zh:
-  - 使用 Three.js 性能优化完成此任务
-  - 帮我将 Three.js 性能优化应用到当前项目中
+  - "我的 three.js 场景卡顿严重，帮我看看 renderer.info 找出瓶颈"
+  - "帮我用实例化和 LOD 优化场景里大量重复物体的绘制调用"
 ---
 
 # Three.js Performance

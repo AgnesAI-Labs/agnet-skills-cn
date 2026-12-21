@@ -22,14 +22,12 @@ tags:
 examples:
   - Use cline for this task
   - Help me apply cline to my current project
-name_zh: 斜线
+name_zh: "Cline 编程代理"
 description_zh: >-
-  Cline 是一种开源自主编码代理，可在 VS Code、JetBrains IDE、终端（npm
-  包“cline”）和桌面应用程序中运行，并在您批准的情况下编辑文件、运行命令和使用 MCP 工具。当用户要求设置 Cline、在 CI
-  中无头运行它、选择模型提供程序、编写 .clinerules、连接 MCP 服务器、在两者之间切换时使用
+  开源自主编程代理 Cline，支持 VS Code、JetBrains、终端 CLI 和桌面端，可在批准下读写文件、执行命令并调用 MCP 工具，支持 Plan/Act 模式和 .clinerules 项目规则。
 examples_zh:
-  - 使用 cline 执行此任务
-  - 帮助我将 cline 应用到我当前的项目中
+  - "在 CI 里用 Cline CLI 无头模式审查这个 PR 并给出修改建议"
+  - "配置 Cline 的 .clinerules 和 MCP 服务器，用 Plan 模式重构这个模块"
 ---
 
 # Cline

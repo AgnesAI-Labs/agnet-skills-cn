@@ -22,14 +22,12 @@ tags:
 examples:
   - Use tinybase for this task
   - Help me apply tinybase to my current project
-name_zh: 小基地
+name_zh: "TinyBase 响应式数据存储"
 description_zh: >-
-  TinyBase 是一种反应式内存数据存储，适用于本地优先的 JavaScript 和 TypeScript 应用程序，具有表、键值数据、查询、持久性和
-  CRDT 同步。当用户要求构建支持离线或本地优先的应用程序、将应用程序状态保存在 TinyBase 存储中、将其保存到
-  localStorage、IndexedDB、SQLite 或 Postgres、在设备之间同步数据或
+  TinyBase 是面向本地优先 JavaScript/TypeScript 应用的响应式内存数据存储，支持表、键值、查询、持久化与 CRDT 同步，适用于离线可用应用、跨设备或跨标签页同步以及用 tinybase/ui-react 绑定 React。
 examples_zh:
-  - 使用tinybase 执行此任务
-  - 帮我将tinybase应用到我当前的项目中
+  - "用 TinyBase 做一个刷新后数据还在的离线待办应用，持久化到 localStorage"
+  - "用 MergeableStore 和 WebSocket 让两台设备的购物清单实时同步"
 ---
 
 # TinyBase — Reactive Data Store for Local-First Apps

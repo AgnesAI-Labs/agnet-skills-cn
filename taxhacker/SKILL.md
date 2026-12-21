@@ -20,11 +20,12 @@ tags:
 examples:
   - Use taxhacker for this task
   - Help me apply taxhacker to my current project
-name_zh: 税务黑客
-description_zh: 自托管人工智能会计工具，使用法学硕士分析收据、发票和银行交易。使用场合：自动化个人/企业记账、使用人工智能对费用进行分类、准备税务文件、构建自托管财务工具。
+name_zh: "TaxHacker 智能记账"
+description_zh: >-
+  自托管 AI 记账工具 TaxHacker，用大语言模型识别收据、发票和银行流水并自动分类，支持多币种汇率和历史税务报表导出。
 examples_zh:
-  - 使用taxhacker 完成此任务
-  - 帮助我将taxhacker应用到我当前的项目中
+  - "用 Docker 部署 TaxHacker 并配置 OpenAI 作为 AI 提供方"
+  - "上传这一季度的发票和银行流水，生成可交给会计的报表"
 ---
 
 # TaxHacker

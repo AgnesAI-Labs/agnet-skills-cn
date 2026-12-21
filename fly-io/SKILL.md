@@ -21,14 +21,12 @@ tags:
 examples:
   - Use fly io for this task
   - Help me apply fly io to my current project
-name_zh: 飞io
+name_zh: "Fly.io 边缘部署"
 description_zh: >-
-  协助在 Fly.io 边缘基础设施上全球部署应用程序。在部署基于 Docker
-  的应用程序、配置多区域计算机、设置持久存储或管理全局数据库时使用。触发词：fly.io、fly deploy、fly machine、fly
-  launch、多区域、边缘部署、flyctl。
+  在 Fly.io 边缘基础设施上全局部署应用，覆盖 Docker 应用发布、多区域 Machines 配置、持久卷存储、Tigris 对象存储、WireGuard 内网和 flyctl 日常管理。
 examples_zh:
-  - 使用 Fly io 执行此任务
-  - 帮我将fly io应用到我当前的项目中
+  - "帮我把这个 Docker 应用部署到 Fly.io，并在美国和新加坡开两个区域"
+  - "怎么给 Fly.io 上的服务加持久卷并配置自动扩缩容"
 ---
 
 # Fly.io

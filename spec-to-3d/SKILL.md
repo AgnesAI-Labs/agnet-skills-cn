@@ -21,13 +21,12 @@ tags:
 examples:
   - Use spec to 3d for this task
   - Help me apply spec to 3d to my current project
-name_zh: 规格转 3d
+name_zh: "建筑规格转 3D 体量模型"
 description_zh: >-
-  根据建筑规范、解析的图纸或建筑规范数据生成 3D 建筑体量模型。生成简单的 Building3D JSON 和 Three.js 组，并将结果交给
-  Pascal 编辑器进行细化。使用场合：将平面图转换为 3D、构建规范驱动的 3D 模型、从结构化数据生成建筑可视化
+  根据建筑规格、解析后的图纸或建筑规范数据生成 3D 建筑体量模型，输出 Building3D JSON 和 Three.js Group，可交给 Pascal Editor 继续细化。
 examples_zh:
-  - 使用 3d 规范来完成此任务
-  - 帮助我将 3d 规范应用到我当前的项目
+  - "把这份三层公寓楼的建筑规格转成 3D 体量模型"
+  - "从解析好的平面图数据生成 Three.js 可查看的建筑模型"
 ---
 
 # Spec to 3D -- Building Model Generator

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use pandera for this task
   - Help me apply pandera to my current project
-name_zh: Pandera 数据校验
-description_zh: Python DataFrame 模式校验库，支持 pandas/Polars/PySpark 等声明式列类型约束、数据契约与失败行定位。
+name_zh: "Pandera 数据校验"
+description_zh: >-
+  Pandera 用声明式模式校验 pandas、Polars、PySpark、Dask 等 DataFrame，定义列类型、约束和自定义检查，可集成到数据管道和 pytest 中报告失败行。
 examples_zh:
-  - 使用 Pandera 处理此任务
-  - 帮我将 Pandera 应用到当前项目中
+  - "用 Pandera 校验 orders.csv，列出所有不合格的行而不是只报第一条"
+  - "给 Polars 用户表写一份数据契约，并在 CI 里做校验"
 ---
 
 # Pandera — Data Validation for DataFrames

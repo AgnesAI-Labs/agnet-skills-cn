@@ -16,11 +16,12 @@ tags:
 examples:
   - Use scikit survival for this task
   - Help me apply scikit survival to my current project
-name_zh: Sksurv生存分析
-description_zh: 使用scikit-survival构建、评估与审计右删失或竞争风险生存分析工作流，包含防泄露预处理、模型选择及删失感知指标。
+name_zh: "scikit-survival 生存分析"
+description_zh: >-
+  用 scikit-survival 构建、评估和审查右删失或竞争风险的生存分析流程，包括防泄漏预处理、模型选择、概率预测及删失感知的评估指标，支持 Cox、生存森林和 boosting 等模型。
 examples_zh:
-  - 在这个任务中使用 scikit-survival
-  - 帮我将 scikit-survival 应用到当前项目中
+  - "用 scikit-survival 对这批患者数据训练 Cox 模型并计算时间依赖的 AUC"
+  - "检查我的生存分析流水线是否存在特征泄漏，并改用合适的校准指标评估"
 ---
 
 # scikit-survival

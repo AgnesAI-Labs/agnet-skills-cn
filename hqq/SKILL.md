@@ -21,11 +21,12 @@ tags:
 examples:
   - Use hqq quantization for this task
   - Help me apply hqq quantization to my current project
-name_zh: HQQ无校准量化
-description_zh: 无需校准数据集的半二次量化（HQQ），支持快速将LLM量化至4/3/2-bit精度，并与vLLM及HuggingFace Transformers无缝部署。
+name_zh: "HQQ 无校准量化"
+description_zh: >-
+  HQQ（Half-Quadratic Quantization）是无需校准数据的模型量化方法，支持 8/4/3/2/1 位精度和多种优化后端，可快速量化并配合 vLLM、HuggingFace Transformers 部署。
 examples_zh:
-  - 在这个任务中使用 HQQ 量化
-  - 帮我将 HQQ 量化应用到当前项目中
+  - "用 HQQ 把 Llama 模型量化到 4 位，不需要校准数据集"
+  - "加载预量化的 HQQ 模型并用 LoRA 做微调"
 ---
 
 # HQQ - Half-Quadratic Quantization

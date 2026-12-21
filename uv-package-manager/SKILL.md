@@ -18,11 +18,12 @@ tags:
 examples:
   - Use uv package manager for this task
   - Help me apply uv package manager to my current project
-name_zh: uv 包管理器
-description_zh: 掌握 uv 包管理器以高速管理 Python 依赖、虚拟环境及现代化项目开发工作流。
+name_zh: "uv Python 包管理"
+description_zh: >-
+  讲解 uv 这个 Rust 编写的极速 Python 包管理与依赖解析工具，涵盖虚拟环境、依赖安装、解释器管理、锁文件以及与 pip、poetry 等工具的迁移对比。
 examples_zh:
-  - 在当前任务中使用 uv 包管理器
-  - 帮我将 uv 包管理器应用到当前项目中
+  - "帮我用 uv 初始化一个新 Python 项目，安装 fastapi 并生成锁文件"
+  - "把项目的 requirements.txt 迁移到 uv，并对比一下安装速度"
 ---
 
 # UV Package Manager

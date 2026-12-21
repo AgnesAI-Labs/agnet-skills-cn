@@ -17,11 +17,12 @@ tags:
 examples:
   - Use jasmine skill for this task
   - Help me apply jasmine skill to my current project
-name_zh: Jasmine 测试
-description_zh: 生成支持 Spy 与异步测试的 JavaScript Jasmine BDD 风格单元测试代码。
+name_zh: "Jasmine 测试"
+description_zh: >-
+  为 JavaScript 项目生成 Jasmine 测试，覆盖 BDD 风格用例、Spy 监视、匹配器和异步测试。
 examples_zh:
-  - 请使用 Jasmine 测试完成此任务
-  - 帮我将 Jasmine 测试应用到当前项目中
+  - "帮我给这个计算器模块写一组 Jasmine 测试"
+  - "用 jasmine.createSpy 测试这个服务是否被正确调用"
 ---
 
 # Jasmine Testing Skill

@@ -24,14 +24,12 @@ tags:
 examples:
   - Use fabric for this task
   - Help me apply fabric to my current project
-name_zh: 面料
+name_zh: "Fabric 提示词模式"
 description_zh: >-
-  Fabric 是一个命令行工具，它在您输入的任何文本上运行可重用的 AI 提示（称为模式）库，例如 summarise、extract_wisdom
-  或analyze_claims。使用它来总结文章、从 YouTube
-  演讲和播客中提取关键想法、事实检查声明、编写自定义提示模式或将模式链接到工作流程中，并与 OpenAI、Anth 一起使用
+  使用 Fabric 命令行工具运行可复用的 AI 提示词模式，对文本做摘要、提取要点、事实核查等，支持管道输入、YouTube 转录和自定义模式链。
 examples_zh:
-  - 使用结构来完成此任务
-  - 帮助我将 Fabric 应用到我当前的项目中
+  - "用 fabric 总结这篇长文章，并提取最核心的五条观点"
+  - "把这个 YouTube 演讲的字幕交给 fabric 分析，判断值不值得看"
 ---
 
 # Fabric — Reusable AI Prompt Patterns in the Terminal

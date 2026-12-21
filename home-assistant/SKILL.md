@@ -23,14 +23,12 @@ tags:
 examples:
   - Use home assistant for this task
   - Help me apply home assistant to my current project
-name_zh: 家庭助理
+name_zh: "Home Assistant 智能家居"
 description_zh: >-
-  Home Assistant是一款开源家庭自动化服务器，可以在本地控制灯光、传感器、恒温器和其他智能设备，无需云帐户。当用户要求使用 Docker 安装
-  Home Assistant、编辑 configuration.yaml、编写或调试 YAML 自动化、重新启动前检查配置、调用 Home
-  Assistant REST API 时使用
+  Home Assistant 是本地运行的开源家庭自动化服务器，可控制灯光、传感器和温控器等设备；本技能涵盖 Docker 安装、configuration.yaml、YAML 自动化、REST 与 WebSocket API 和 ha 命令。
 examples_zh:
-  - 使用家庭助理来完成此任务
-  - 帮助我将家庭助理应用到我当前的项目中
+  - "帮我写一个 Home Assistant 自动化，冰箱温度过高时发通知"
+  - "用 REST API 查询客厅温度传感器最近一小时的历史数据"
 ---
 
 # Home Assistant — Local smart home control from the terminal

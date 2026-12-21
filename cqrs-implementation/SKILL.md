@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cqrs implementation for this task
   - Help me apply cqrs implementation to my current project
-name_zh: CQRS 架构实现
-description_zh: 实现命令查询职责分离（CQRS），分离读写模型、优化查询性能并支撑事件溯源系统。
+name_zh: "CQRS 架构实现"
+description_zh: >-
+  讲解并实现 CQRS（命令查询职责分离）模式：拆分读写模型、独立扩展读端、构建事件溯源系统、优化复杂查询，并给出实现模板与实践建议。
 examples_zh:
-  - 使用 CQRS 架构实现处理此任务
-  - 帮我将 CQRS 架构实现应用到当前项目
+  - "帮我把这个订单系统的读写模型拆开，设计一套 CQRS 架构"
+  - "我们报表查询越来越慢，用 CQRS 优化读模型并给出实现模板"
 ---
 
 # CQRS Implementation

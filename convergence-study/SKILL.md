@@ -21,13 +21,12 @@ tags:
 examples:
   - Use convergence study for this task
   - Help me apply convergence study to my current project
-name_zh: 收敛研究
+name_zh: "数值解收敛性验证"
 description_zh: >-
-  执行空间和时间收敛分析以验证解决方案 - 根据网格或时间步细化研究计算观察到的收敛阶，应用理查森外推法来估计离散化误差，并根据 ASME V&V 20
-  标准计算网格收敛指数 (GCI)。在验证数值解是否收敛时使用
+  面向数值求解的网格与时间步长收敛分析，计算观测收敛阶、用 Richardson 外推估算离散误差，并按 ASME V&V 20 计算网格收敛指数 GCI，判断网格是否处于渐近区且足够细。
 examples_zh:
-  - 使用收敛研究来完成此任务
-  - 帮助我将收敛研究应用到我当前的项目中
+  - "我这套网格加密三次后观测收敛阶是 1.8，帮我算一下 GCI 和离散误差"
+  - "帮我检查网格是否处于渐近区，并整理一份正式的验证报告"
 ---
 
 # Convergence Study

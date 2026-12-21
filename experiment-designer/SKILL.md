@@ -16,11 +16,12 @@ tags:
 examples:
   - Use experiment designer for this task
   - Help me apply experiment designer to my current project
-name_zh: 产品实验设计
-description_zh: 规划 A/B 测试与产品实验，包括假设制定、样本量计算、实验优先级排序与结果显著性解读。
+name_zh: "产品实验设计"
+description_zh: >-
+  规划 A/B 测试和产品实验，涵盖假设撰写、样本量与最小可检测效应计算、ICE 优先级排序以及结果统计解读。
 examples_zh:
-  - 使用产品实验设计完成此任务
-  - 帮我将产品实验设计应用到当前项目
+  - "帮我给新版结算页设计一个 A/B 测试，写清假设和成功指标"
+  - "这个测试才跑一周就显著了，帮我判断样本量够不够、能不能下结论"
 ---
 
 # Experiment Designer

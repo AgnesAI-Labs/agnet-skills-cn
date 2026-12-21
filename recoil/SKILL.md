@@ -22,14 +22,12 @@ tags:
 examples:
   - Use recoil for this task
   - Help me apply recoil to my current project
-name_zh: 后坐力
+name_zh: "Recoil 状态管理"
 description_zh: >-
-  Recoil 是 Meta 的 React 原子和选择器状态管理库。该存储库于 2025 年 1 月存档，并且该库不在 React 19
-  上运行，因此请使用此技能来维护现有的 React 18 或更旧的应用程序。当用户有带有原子、选择器、useRecoilState 或 RecoilRoot
-  的代码时使用，询问 Recoil 原子、选择器和系列如何工作，
+  Meta 的 React 原子与选择器状态管理库，仓库已归档且不兼容 React 19，适用于维护现有 React 18 及以下项目或规划迁移方案。
 examples_zh:
-  - 使用反冲来完成此任务
-  - 帮助我将反冲力应用到我当前的项目中
+  - "这个老项目用的是 Recoil 的 atom 和 selector，帮我解释现有状态结构"
+  - "我们想把 Recoil 迁移到 Zustand，帮我评估需要改哪些地方"
 ---
 
 # Recoil

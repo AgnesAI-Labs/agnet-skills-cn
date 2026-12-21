@@ -16,11 +16,12 @@ tags:
 examples:
   - Use sms text optimizer for this task
   - Help me apply sms text optimizer to my current project
-name_zh: 短信文案精简
-description_zh: 在保留原意和语气的前提下剔除冗余词汇，将消息内容精简至160字符以内。
+name_zh: "短信文案精简"
+description_zh: >-
+  在保留原意和语气的前提下精简短信文案，将信息压缩到 160 个字符以内，去掉冗余表达，适合营销短信、通知和验证消息。
 examples_zh:
-  - 使用短信文案精简完成此任务
-  - 帮我将短信文案精简应用到当前项目中
+  - "把这段 220 字的促销文案压缩到 160 个字符以内，语气别变"
+  - "帮我精简这条物流通知短信，保留取件码和截止时间"
 ---
 
 # Sms Text Optimizer

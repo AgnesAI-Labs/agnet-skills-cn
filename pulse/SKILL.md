@@ -15,11 +15,12 @@ tags:
 examples:
   - Use pulse for this task
   - Help me apply pulse to my current project
-name_zh: 全网舆情速览
-description_zh: 聚合近期 Reddit、Hacker News 及全网关于特定主题的讨论、情绪倾向、吐槽与工具对比，输出附带互动指标与引用的简报。
+name_zh: "全网舆情速览"
+description_zh: >-
+  汇总近期 Reddit、Hacker News 与全网关于某个话题的讨论，输出带引用的简报，包含热度信号、情绪倾向、工具对比和跨平台模式分析。
 examples_zh:
-  - 使用全网舆情速览完成此任务
-  - 帮我将全网舆情速览应用到当前项目
+  - "最近一周 Reddit 和 Hacker News 上怎么评价 Cursor 和 Windsurf"
+  - "帮我看看最近网上对这款新发布的开源数据库有什么吐槽和好评"
 ---
 
 # Pulse — Multi-Source Recency Research

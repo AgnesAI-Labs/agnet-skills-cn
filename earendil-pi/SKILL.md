@@ -22,14 +22,12 @@ tags:
 examples:
   - Use earendil pi for this task
   - Help me apply earendil pi to my current project
-name_zh: 耳仁迪尔 pi
+name_zh: "Pi 终端编程智能体"
 description_zh: >-
-  Pi 是 Earendil Works 的一款最小的开源终端编码代理，它与许多模型提供商合作，并通过扩展、技能和提示模板进行定制。当用户要求安装
-  Pi、在存储库中运行“pi”、登录到提供程序、使用“--print”或“--mode json”编写 Pi 脚本、将其指向本地 Ollama 模型、添加
-  MCP 服务时使用
+  Pi 是 Earendil Works 开源的极简终端编程智能体，支持多家模型提供商和扩展机制，可用脚本模式、本地 Ollama 模型和 MCP 服务器。
 examples_zh:
-  - 使用earendil pi 执行此任务
-  - 帮助我将earendil pi应用到我当前的项目中
+  - "帮我安装 Pi 并接入本地 Ollama 模型，作为私有编程助手"
+  - "在 CI 里用 pi --print 每晚自动审查分支改动"
 ---
 
 # Pi — a minimal terminal coding agent with any model provider

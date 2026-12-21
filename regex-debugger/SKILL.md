@@ -16,11 +16,12 @@ tags:
 examples:
   - Use regex debugger for this task
   - Help me apply regex debugger to my current project
-name_zh: 正则调试助手
-description_zh: 可视化拆解正则表达式并提供通俗解释、测试用例生成与多语言语法转换。
+name_zh: "正则表达式调试"
+description_zh: >-
+  调试正则表达式，提供结构可视化拆解、通俗解释、测试用例生成以及不同语言方言之间的转换，帮助定位匹配失败的原因并给出改进建议。
 examples_zh:
-  - 使用正则调试助手完成此任务
-  - 帮我将正则调试助手应用到当前项目中
+  - "帮我看看这个正则为什么匹配不到带空格的中文邮箱"
+  - "把这个 Python 正则转换成 JavaScript 版本并生成测试用例"
 ---
 
 # Regex Visual Debugger

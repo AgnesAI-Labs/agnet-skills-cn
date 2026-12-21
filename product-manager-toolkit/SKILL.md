@@ -17,11 +17,12 @@ tags:
 examples:
   - Use product manager toolkit for this task
   - Help me apply product manager toolkit to my current project
-name_zh: 产品经理工具箱
-description_zh: 提供 RICE 优先级排序、用户访谈提炼、PRD 撰写与 GTM 规划工具，辅助决策下一步开发内容与功能排序。
+name_zh: "产品经理工具箱"
+description_zh: >-
+  面向产品经理的实用工具集，覆盖 RICE 需求优先级排序、客户访谈纪要汇总、PRD 撰写模板和上市计划，适合判断下一步做什么、排功能优先级和整理用户反馈。
 examples_zh:
-  - 使用产品经理工具箱完成此任务
-  - 帮我将产品经理工具箱应用到当前项目
+  - "把这批需求用 RICE 模型排个优先级"
+  - "根据这份客户访谈记录帮我写一份 PRD 草稿"
 ---
 
 # Product Manager Toolkit

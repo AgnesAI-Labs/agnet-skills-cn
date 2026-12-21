@@ -17,11 +17,12 @@ tags:
 examples:
   - Use overnight repo auditor for this task
   - Help me apply overnight repo auditor to my current project
-name_zh: 夜间代码库审计
-description_zh: 利用托管Agent长时运行能力通宵全面审计代码库安全、性能、无障碍与依赖风险并出报告。
+name_zh: "夜间代码库审计"
+description_zh: >-
+  利用托管智能体的长时运行能力整夜自主审计代码库，覆盖安全、性能、无障碍、依赖和代码质量，按严重程度汇总成一份报告。
 examples_zh:
-  - 使用夜间代码库审计完成此任务
-  - 帮我将夜间代码库审计应用到当前项目中
+  - "帮我整夜审计这个仓库，明早给出一份按严重程度分级的报告"
+  - "用夜间审计任务检查项目里的安全漏洞和依赖问题"
 ---
 
 # Overnight Repo Auditor

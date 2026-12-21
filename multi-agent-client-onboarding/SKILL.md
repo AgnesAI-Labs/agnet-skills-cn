@@ -18,11 +18,12 @@ tags:
 examples:
   - Use multi agent client onboarding for this task
   - Help me apply multi agent client onboarding to my current project
-name_zh: 多Agent客户交付
-description_zh: 利用Agent SDK并行部署工作流审计、技术栈映射与策略起草3个Agent完成客户评估。
+name_zh: "多智能体客户入职评估"
+description_zh: >-
+  用 Agent SDK 并行调度三个智能体，分别审计客户工作流、梳理技术栈并起草策略，最终汇总成咨询级别的完整客户入职评估报告。
 examples_zh:
-  - 使用多Agent客户交付完成此任务
-  - 帮我将多Agent客户交付应用到当前项目中
+  - "用 Agent SDK 并行跑三个智能体，给这家新客户出一份完整入职评估报告"
+  - "帮我审计客户现有工作流、梳理技术栈并起草合作策略，最后汇总成一份文档"
 ---
 
 # Multi-Agent Client Onboarding System

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use opencv for this task
   - Help me apply opencv to my current project
-name_zh: OpenCV 视觉库
-description_zh: 开源计算机视觉库，提供 Python/C++/JS 绑定，用于图像滤波边缘检测、轮廓识别、视频读写、相机标定与 ONNX 推理。
+name_zh: "OpenCV 视觉库"
+description_zh: >-
+  OpenCV 是开源计算机视觉库，涵盖图像处理、视频分析、特征检测、相机标定和 DNN 推理，提供 Python、C++ 和 JavaScript 绑定。
 examples_zh:
-  - 使用 OpenCV 处理此任务
-  - 帮我将 OpenCV 应用到当前项目中
+  - "用 OpenCV 批量读取这些图片，做缩放、阈值处理和轮廓检测。"
+  - "帮我把 YOLOv8 导出成 ONNX，并用 OpenCV 的 DNN 模块做目标检测。"
 ---
 
 # OpenCV — Computer Vision Library

@@ -21,13 +21,12 @@ tags:
 examples:
   - Use template engine for this task
   - Help me apply template engine to my current project
-name_zh: 模板引擎
+name_zh: "文档模板批量填充"
 description_zh: >-
-  使用数据自动填充文档模板。当用户要求创建邮件合并、用数据填充模板、从模板生成文档、填充占位符、批量生成信件或发票或从电子表格自动填写表单时使用。支持任何文档格式，包括
-  DOCX、PDF、HTML 和纯文本。
+  用电子表格、数据库或 JSON 数据自动填充文档模板，实现 DOCX、PDF、HTML、Markdown 和纯文本的邮件合并，支持 Jinja2 占位符与循环条件，适合批量生成信函、发票和通知。
 examples_zh:
-  - 使用模板引擎执行此任务
-  - 帮助我将模板引擎应用到我当前的项目中
+  - "根据这份 CSV 名单批量生成每个人的录用通知书 DOCX 文件"
+  - "用这个 Jinja2 模板和 JSON 数据批量生成发票 PDF"
 ---
 
 # Template Engine

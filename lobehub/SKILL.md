@@ -22,11 +22,12 @@ tags:
 examples:
   - Use lobehub for this task
   - Help me apply lobehub to my current project
-name_zh: LobeHub 部署
-description_zh: 自托管开源 AI 对话与智能体工作区 LobeHub（原 LobeChat），支持 Docker、Postgres、S3 存储及多模型接入。
+name_zh: "LobeHub 自托管部署"
+description_zh: >-
+  部署和配置开源 AI 对话工作区 LobeHub（原 LobeChat），包括 PostgreSQL、S3 存储、Better Auth 账号、模型提供商密钥和注册控制。
 examples_zh:
-  - 使用 LobeHub 完成此任务
-  - 帮我将 LobeHub 应用到当前项目中
+  - "帮我在一台服务器上用 Docker Compose 自托管 LobeHub"
+  - "升级前先起一个 LobeHub 新版本实例做冒烟测试"
 ---
 
 # LobeHub — Self-Hosted AI Chat and Agent Workspace

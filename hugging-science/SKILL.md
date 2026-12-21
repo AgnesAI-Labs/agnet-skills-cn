@@ -19,11 +19,12 @@ tags:
 examples:
   - Use hugging science for this task
   - Help me apply hugging science to my current project
-name_zh: 科学 AI 资源发现
-description_zh: 通过 Hugging Science 目录发掘并评估生物、化学、材料与物理等领域的科学数据集与模型。
+name_zh: "Hugging Science 资源发现"
+description_zh: >-
+  通过 Hugging Science 目录发现和评估科学数据集、模型、方法文章与 Spaces，覆盖生物、化学、基因组、材料、气候、物理、天文和医学等领域，并核查实际接口。
 examples_zh:
-  - 使用 hugging science 完成此任务
-  - 帮我将 hugging science 应用到当前项目中
+  - "帮我从 Hugging Science 找几个蛋白质设计方向可用的数据集和模型"
+  - "在气候科学领域筛选可运行的科学模型并核实其 Gradio 演示"
 ---
 
 # Hugging Science

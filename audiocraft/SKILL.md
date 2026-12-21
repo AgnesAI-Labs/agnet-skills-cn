@@ -20,11 +20,12 @@ tags:
 examples:
   - Use audiocraft audio generation for this task
   - Help me apply audiocraft audio generation to my current project
-name_zh: AudioCraft生成
-description_zh: 基于 PyTorch 的音频生成库，集成 MusicGen 与 AudioGen，支持文本生成音乐、音效与旋律控制。
+name_zh: "AudioCraft 音频生成"
+description_zh: >-
+  Meta 的 PyTorch 音频生成库，包含 MusicGen 文生音乐、AudioGen 文生音效和 EnCodec 编解码，支持旋律条件生成与风格迁移。
 examples_zh:
-  - 使用 AudioCraft 音频生成完成此任务
-  - 帮我将 AudioCraft 音频生成应用到当前项目中
+  - "用 MusicGen 根据文字描述生成一段轻快的钢琴背景音乐"
+  - "给这个游戏场景生成几段可循环的环境音效"
 ---
 
 # AudioCraft: Audio Generation

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use gcp cloud architect for this task
   - Help me apply gcp cloud architect to my current project
-name_zh: GCP架构师
-description_zh: 设计、部署并优化 Google Cloud 架构（Cloud Run、GKE、BigQuery）与账单成本。
+name_zh: "Google Cloud 架构设计"
+description_zh: >-
+  为 Google Cloud 项目设计架构、生成基础设施即代码和 CI/CD 配置，并分析成本给出优化建议，覆盖 Cloud Run、GKE、Cloud SQL、BigQuery 等。
 examples_zh:
-  - 对当前任务使用 GCP 架构师
-  - 帮我在当前项目中应用 GCP 架构设计
+  - "帮我给一个日活一万的 SaaS 设计 GCP 架构并估算月成本"
+  - "这个 GCP 账单太高了，帮我分析哪里能省，顺便给出 Terraform 配置"
 ---
 
 # GCP Cloud Architect

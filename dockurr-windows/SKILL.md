@@ -23,14 +23,12 @@ tags:
 examples:
   - Use dockurr windows for this task
   - Help me apply dockurr windows to my current project
-name_zh: 窗口
+name_zh: "dockurr/windows 容器运行 Windows"
 description_zh: >-
-  使用 KVM 的 Linux 主机上的 Docker 容器内运行真正的 Windows 桌面或服务器，使用自行安装并可在浏览器中或通过 RDP 查看的
-  QEMU 虚拟机。当有人要求“在 Docker 中运行 Windows”、“启动一次性 Windows 11 测试机”、“从 Linux 测试
-  Windows 安装程序”、“使用 RDP 获取 Windows VM”、“文档”时使用
+  在 Linux 主机通过 Docker 与 KVM 启动 QEMU 虚拟机运行真实 Windows 桌面或服务器，支持无人值守安装、浏览器查看和 RDP 远程访问。
 examples_zh:
-  - 使用 dokurr 窗口执行此任务
-  - 帮助我将dockurr windows应用到我当前的项目中
+  - "帮我在 Docker 里起一台 Windows 11 测试机，用 RDP 连接"
+  - "用 compose 文件无人值守安装 Windows Server，并配置共享文件夹"
 ---
 
 # dockurr/windows — Windows in a Docker container

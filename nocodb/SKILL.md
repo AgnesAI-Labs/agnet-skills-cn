@@ -21,11 +21,12 @@ tags:
 examples:
   - Use nocodb for this task
   - Help me apply nocodb to my current project
-name_zh: NocoDB 无代码库
-description_zh: 开源 Airtable 替代方案，将 PostgreSQL/MySQL 数据库转化为网格、看板、表单等视图并支持 Webhook 与 REST API。
+name_zh: "NocoDB 数据库表格化"
+description_zh: >-
+  开源 Airtable 替代品，把 PostgreSQL、MySQL 等数据库变成带网格、看板、画廊、日历和表单视图的表格应用，并提供 REST API 和 Webhook，可 Docker 自托管。
 examples_zh:
-  - 使用 NocoDB 处理此任务
-  - 帮我将 NocoDB 应用到当前项目中
+  - "用 Docker 自托管 NocoDB 并连接我们现有的 Postgres 订单库"
+  - "在 NocoDB 里做一个公开表单收集工单，提交后通过 Webhook 推送到 Slack"
 ---
 
 # NocoDB — Open-Source Airtable Alternative

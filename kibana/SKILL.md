@@ -20,13 +20,12 @@ tags:
 examples:
   - Use kibana for this task
   - Help me apply kibana to my current project
-name_zh: 基巴纳
+name_zh: "Kibana 数据可视化"
 description_zh: >-
-  配置和使用 Kibana 进行 Elasticsearch 数据可视化、仪表板创建和日志探索。当用户需要使用 Lens 构建仪表板、编写 KQL
-  查询、设置数据视图、创建可视化或配置 Kibana 空间和基于角色的访问时使用。
+  配置和使用 Kibana 可视化 Elasticsearch 数据，涵盖数据视图、KQL 与 ES|QL 查询、Lens 图表、仪表盘、告警规则和基于角色的访问控制。
 examples_zh:
-  - 使用 kibana 执行此任务
-  - 帮助我将 kibana 应用到我当前的项目中
+  - "在 Kibana 里查最近一小时的支付错误，并做成按错误码分组的 Lens 图表"
+  - "把这个支付仪表盘从预发环境导出再导入生产，顺便配好告警规则"
 ---
 
 # Kibana

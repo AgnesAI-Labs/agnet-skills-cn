@@ -24,13 +24,12 @@ tags:
 examples:
   - Use post processing for this task
   - Help me apply post processing to my current project
-name_zh: 后处理
+name_zh: "仿真结果后处理分析"
 description_zh: >-
-  提取、分析和汇总仿真输出数据 —
-  在特定时间步长提取空间场，计算时间序列趋势并检测稳态，提取整个域的线轮廓，生成统计摘要和分布，计算派生量（梯度、通量、体积分数、界面面积），再次比较结果
+  对仿真输出数据做提取与分析，按时间步提取空间场、计算时间序列趋势并判断稳态、提取线剖面、统计分布、计算梯度与通量等派生量，并与解析解或实验数据对比生成报告。
 examples_zh:
-  - 使用后处理执行此任务
-  - 帮助我将后期处理应用于我当前的项目
+  - "帮我分析这批仿真结果，看看温度场是否达到稳态并画出时间曲线"
+  - "对比两套网格的仿真输出，检查质量守恒并生成分析报告"
 ---
 
 # Post-Processing Skill

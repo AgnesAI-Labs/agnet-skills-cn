@@ -20,14 +20,12 @@ tags:
 examples:
   - Use gcp cloud sql for this task
   - Help me apply gcp cloud sql to my current project
-name_zh: gcp云sql
+name_zh: "Cloud SQL 托管数据库"
 description_zh: >-
-  在 Google Cloud 上预配和管理 MySQL、PostgreSQL 和 SQL Server 的 Cloud SQL
-  实例。配置高可用性、只读副本、自动备份、IAM 数据库身份验证、Cloud SQL 身份验证代理和 Terraform 部署。用于 GCP
-  上的托管关系数据库。
+  在 Google Cloud 上创建和管理 MySQL、PostgreSQL、SQL Server 的 Cloud SQL 实例，配置高可用、只读副本、自动备份、IAM 认证和 Auth Proxy 连接。
 examples_zh:
-  - 使用 gcp cloud sql 执行此任务
-  - 帮助我将 gcp cloud sql 应用到我当前的项目中
+  - "帮我把自建 Postgres 迁移到 Cloud SQL 并开启高可用"
+  - "给欧洲用户加一个跨区域只读副本，并配置 Cloud SQL Auth Proxy 连接"
 ---
 
 # GCP Cloud SQL

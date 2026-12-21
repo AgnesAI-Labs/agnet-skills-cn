@@ -21,14 +21,12 @@ tags:
 examples:
   - Use gcp alloydb for this task
   - Help me apply gcp alloydb to my current project
-name_zh: gcp 合金db
+name_zh: "AlloyDB 集群管理"
 description_zh: >-
-  在 Google Cloud 上配置和管理 AlloyDB for PostgreSQL 集群和实例，这是一个与 PostgreSQL
-  兼容的托管数据库，具有分类计算/存储、列式引擎和用于矢量搜索和自然语言查询的 AlloyDB AI。用于 HA 集群、读取池、IAM 数据库身份验证和
-  Terraform 管理的 AlloyDB 部署。
+  在 Google Cloud 上部署和管理兼容 PostgreSQL 的 AlloyDB 集群与实例，支持高可用、只读池、跨区域灾备、IAM 数据库认证和 AlloyDB AI 向量检索。
 examples_zh:
-  - 使用 gcployaldb 执行此任务
-  - 帮助我将 gcployaldb 应用到我当前的项目中
+  - "帮我给生产环境建一个 AlloyDB 高可用集群并加一个只读池"
+  - "给现有 PostgreSQL 应用加上 AlloyDB AI 的向量语义搜索"
 ---
 
 # GCP AlloyDB

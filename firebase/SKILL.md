@@ -20,13 +20,12 @@ tags:
 examples:
   - Use firebase for this task
   - Help me apply firebase to my current project
-name_zh: 火力基地
+name_zh: "Firebase 应用开发"
 description_zh: >-
-  Firebase（Google 用于构建和扩展 Web 和移动应用程序的平台）的专家指南。帮助开发人员使用 Firebase 的 SDK 和 CLI
-  设置身份验证、Firestore/实时数据库、云功能、托管、存储和分析。
+  围绕 Google Firebase 平台构建和扩展 Web 与移动应用，涵盖身份认证、Firestore 与 Realtime Database、安全规则、Cloud Functions、托管、存储和分析的 SDK 与 CLI 用法。
 examples_zh:
-  - 使用 firebase 执行此任务
-  - 帮助我将 firebase 应用到我当前的项目中
+  - "帮我给这个应用接入 Firebase 认证，并写一份 Firestore 安全规则"
+  - "用 Firebase 云函数实现一个点赞帖子的可调用接口"
 ---
 
 # Firebase — Google's Backend-as-a-Service

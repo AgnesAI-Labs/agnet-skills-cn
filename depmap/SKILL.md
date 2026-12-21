@@ -17,11 +17,12 @@ tags:
 examples:
   - Use depmap for this task
   - Help me apply depmap to my current project
-name_zh: DepMap 依赖分析
-description_zh: 检索与分析 DepMap 癌症依赖图谱数据，涵盖 CRISPR 基因效应与药物敏感性。
+name_zh: "DepMap 癌症依赖分析"
+description_zh: >-
+  获取并分析癌症依赖图谱 DepMap 的发布数据，包括 CRISPR Chronos 基因效应、癌细胞模型注释、组学标志物和 PRISM 药物敏感性，支持癌症选择性依赖、共必需性和合成致死分析。
 examples_zh:
-  - 使用 depmap 完成此任务
-  - 帮我将 depmap 应用到当前项目中
+  - "用 DepMap 最新数据找出这个癌细胞模型中排名靠前的选择性依赖基因。"
+  - "帮我对比两个生物标志物分组在 PRISM 药物敏感性上的差异。"
 ---
 
 # DepMap — Cancer Dependency Map

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use ag2 for this task
   - Help me apply ag2 to my current project
-name_zh: ag2
+name_zh: "AG2 多智能体框架"
 description_zh: >-
-  AG2（以前称为 AutoGen）是一个开源 Python 框架，用于构建使用工具、人工审批和结构化对话的 AI
-  代理和多代理系统。当您需要调用函数、在群聊中协作、执行代码的代理时，或者当您将 AutoGen 或 pyautogen 代码迁移到 AG2 v1 或
-  ag2-classic 时，请使用它。
+  AG2 是 AutoGen 的社区延续版，一个开源 Python 框架，用于构建能调用工具、请求人工审批并进行结构化对话的 AI 智能体与多智能体系统，支持从旧版 AutoGen 或 pyautogen 迁移到 v1 与 ag2-classic。
 examples_zh:
-  - 使用 ag2 执行此任务
-  - 帮我将ag2应用到我当前的项目中
+  - "用 AG2 写一个能调用函数工具的智能体，并加人工审批步骤"
+  - "把这段旧的 AutoGen 群聊代码迁移到 AG2 v1 的异步写法"
 ---
 
 # AG2 (AutoGen) — Multi-Agent Conversation Framework

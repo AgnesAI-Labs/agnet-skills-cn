@@ -21,13 +21,12 @@ tags:
 examples:
   - Use polar for this task
   - Help me apply polar to my current project
-name_zh: 极性
+name_zh: "Polar 订阅计费"
 description_zh: >-
-  Polar 是一个软件记录商家计费平台：它销售产品、订阅、许可证密钥和基于使用的计划，并处理国际销售税。当开发人员要求使用 Polar
-  添加付款或订阅、创建结账会话、处理 Polar webhook、验证许可证密钥或在 Polar 沙箱中进行测试时使用。
+  Polar 是面向软件商户的销售税代缴计费平台，支持一次性购买、订阅、许可证密钥和按量计费，处理全球增值税与销售税，涵盖 checkout 会话、webhook、密钥校验和沙箱测试。
 examples_zh:
-  - 使用极地执行此任务
-  - 帮助我将 Polar 应用到我当前的项目中
+  - "用 Polar 给 Next.js 应用加上 Pro 订阅，并接入 webhook 开通权限"
+  - "帮我用 Polar 的许可证密钥给命令行工具加上付费授权校验"
 ---
 
 # Polar — Monetization for Developers

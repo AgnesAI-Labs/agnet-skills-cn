@@ -21,11 +21,12 @@ tags:
 examples:
   - Use markdown writer for this task
   - Help me apply markdown writer to my current project
-name_zh: Markdown 写作
-description_zh: 按技术文档最佳实践生成结构清晰的 Markdown 内容，适用于 README、API 文档、操作指南、更新日志与项目 Wiki。
+name_zh: "Markdown 技术文档写作"
+description_zh: >-
+  按文档最佳实践生成结构清晰的 Markdown 技术文档，包括 README、API 文档、操作指南、变更日志和项目 wiki。
 examples_zh:
-  - 使用 Markdown 写作完成此任务
-  - 帮我将 Markdown 写作应用到当前项目中
+  - "给这个项目写一份 README，包含安装、用法和示例"
+  - "根据代码生成 API 文档和一份更新日志"
 ---
 
 # Markdown Writer

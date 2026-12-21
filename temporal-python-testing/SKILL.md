@@ -18,11 +18,12 @@ tags:
 examples:
   - Use temporal python testing for this task
   - Help me apply temporal python testing to my current project
-name_zh: Temporal 测试
-description_zh: 使用 pytest、时间快进与 Mock 策略测试 Temporal 工作流，覆盖单测、集成、重放测试与本地搭建。
+name_zh: "Temporal Python 测试"
+description_zh: >-
+  使用 pytest、时间跳过和 mock 策略测试 Temporal 工作流，覆盖单元测试、集成测试、重放测试和本地开发环境搭建，帮助调试工作流测试失败。
 examples_zh:
-  - 使用 Temporal 测试处理此任务
-  - 帮我将 Temporal 测试应用到当前项目
+  - "帮我给这个 Temporal 工作流写一套带时间跳过的 pytest 单元测试"
+  - "我的 Temporal 工作流重放测试报错了，帮我排查确定性问题"
 ---
 
 # Temporal Python Testing Strategies

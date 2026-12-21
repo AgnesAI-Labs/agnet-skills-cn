@@ -22,11 +22,12 @@ tags:
 examples:
   - Use serving llms vllm for this task
   - Help me apply serving llms vllm to my current project
-name_zh: vLLM高吞吐服务
-description_zh: 借助vLLM的PagedAttention与连续批处理部署高吞吐LLM API，提供OpenAI兼容接口，支持GPTQ/AWQ/FP8量化与张量并行。
+name_zh: "vLLM 高吞吐推理服务"
+description_zh: >-
+  使用 vLLM 的 PagedAttention 和连续批处理高吞吐部署大语言模型推理服务，支持 OpenAI 兼容接口、GPTQ/AWQ/FP8 量化、张量并行以及离线批量推理。
 examples_zh:
-  - 在这个任务中使用 vLLM 服务
-  - 帮我将 vLLM 服务应用到当前项目中
+  - "用 vLLM 起一个 OpenAI 兼容的推理服务，开张量并行跑 70B 模型"
+  - "显存只有 24GB，帮我用 AWQ 量化部署这个模型并做一下压测"
 ---
 
 # vLLM - High-Performance LLM Serving

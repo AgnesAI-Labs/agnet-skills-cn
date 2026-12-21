@@ -18,11 +18,12 @@ tags:
 examples:
   - Use regulatory affairs head for this task
   - Help me apply regulatory affairs head to my current project
-name_zh: 医疗器械注册策略
-description_zh: 制定医疗器械全球准入策略，包括 FDA 510(k)/De Novo/PMA 申报、MDR CE 认证、预沟通会议及官方发补回复。
+name_zh: "医疗器械法规事务"
+description_zh: >-
+  制定医疗器械市场准入与注册策略，涵盖 FDA 510(k)、De Novo、PMA、欧盟 MDR CE 认证、预提交会议、发补回复和多市场申报跟踪。
 examples_zh:
-  - 使用医疗器械注册策略完成此任务
-  - 帮我将医疗器械注册策略应用到当前项目
+  - "帮我们评估这款二类医疗器械走 FDA 510(k) 还是 De Novo 更合适"
+  - "整理一份欧盟 MDR 技术文档和公告机构选择方案"
 ---
 
 # Head of Regulatory Affairs

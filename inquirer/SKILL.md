@@ -19,11 +19,12 @@ tags:
 examples:
   - Use inquirer for this task
   - Help me apply inquirer to my current project
-name_zh: 查询者
-description_zh: 使用 Inquirer.js 构建交互式 CLI 提示。在创建交互式终端 UI、多步骤向导、类似表单的 CLI 输入或带有用户输入的配置生成器时使用。
+name_zh: "Inquirer.js 命令行交互"
+description_zh: >-
+  用 Inquirer.js 构建交互式命令行提示，支持文本输入、确认、列表、多选、密码和编辑器，适合多步骤向导、表单式终端输入和配置生成器，也可处理中断和超时。
 examples_zh:
-  - 使用查询器执行此任务
-  - 帮助我将查询器应用到我当前的项目
+  - "帮我用 Inquirer 写一个创建项目时的交互式向导，让用户选择框架和包管理器"
+  - "这个 CLI 向导要在 CI 里也能跑，帮我处理 Ctrl+C 和非交互模式"
 ---
 
 # Inquirer.js

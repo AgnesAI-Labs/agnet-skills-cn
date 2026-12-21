@@ -17,11 +17,12 @@ tags:
 examples:
   - Use event store design for this task
   - Help me apply event store design to my current project
-name_zh: 事件存储设计
-description_zh: 为事件溯源系统设计与实现 Event Store，涵盖存储选型、基础设施搭建与事件持久化模式。
+name_zh: "事件存储设计"
+description_zh: >-
+  设计并实现事件溯源系统的事件存储，涵盖存储架构、技术选型、事件模式、幂等与并发控制、索引和扩展性。
 examples_zh:
-  - 使用事件存储设计处理此任务
-  - 帮我将事件存储设计应用到当前项目
+  - "帮我为订单系统设计事件存储，流 ID 要带聚合类型并支持幂等"
+  - "对比 Kafka、EventStoreDB 和 PostgreSQL 作为事件存储的适用场景"
 ---
 
 # Event Store Design

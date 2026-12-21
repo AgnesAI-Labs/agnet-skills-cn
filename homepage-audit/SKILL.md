@@ -17,11 +17,12 @@ tags:
 examples:
   - Use homepage audit for this task
   - Help me apply homepage audit to my current project
-name_zh: 官网首页审计
-description_zh: 对官网首页或落地页进行全面转化率审计与营销反馈分析（执行前需提供 URL 或页面截图）。
+name_zh: "官网首页转化审计"
+description_zh: >-
+  对任意首页或落地页做完整转化审计，先判断页面类型再按首屏、价值主张、社会证明、文案清晰度和 CTA 等维度打分，输出按影响力排序的改进方案和具体改写。
 examples_zh:
-  - 请使用官网首页审计完成此任务
-  - 帮我将官网首页审计应用到当前项目中
+  - "帮我审计这个 SaaS 官网首页为什么转化率低"
+  - "给这个落地页打分并给出按优先级排序的文案修改建议"
 ---
 
 # Homepage Audit

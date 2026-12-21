@@ -21,11 +21,12 @@ tags:
 examples:
   - Use context driven development for this task
   - Help me apply context driven development to my current project
-name_zh: 上下文驱动开发
-description_zh: 在 conductor/ 目录创建并维护产品、技术栈与工作流等上下文文档，随项目演进保持规范一致性。
+name_zh: "上下文驱动开发"
+description_zh: >-
+  在 conductor 目录中创建和维护产品、技术栈、工作流和任务追踪等项目上下文文档，支持新项目脚手架、从现有代码库提取上下文以及文档一致性校验。
 examples_zh:
-  - 使用上下文驱动开发处理此任务
-  - 帮我将上下文驱动开发应用到当前项目
+  - "帮我给这个新项目初始化 conductor 目录和产品上下文文档"
+  - "从现有代码库提取技术栈和工作流，生成项目上下文"
 ---
 
 # Context-Driven Development

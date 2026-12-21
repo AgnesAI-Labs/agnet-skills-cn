@@ -20,11 +20,12 @@ tags:
 examples:
   - Use research finance for this task
   - Help me apply research finance to my current project
-name_zh: 研发项目财务管理
-description_zh: 管理研发项目资金，包含含间接费用分摊的多期预算规划、对照里程碑追踪资金消耗与跑道，以及研发支出的资本化与费用化判定。
+name_zh: "研发项目财务管理"
+description_zh: >-
+  管理内部研发项目与组合的财务，包括含间接费用分摊的多周期预算、消耗率与资金跑道跟踪，以及资本化与费用化处理路径，并附带假设说明。
 examples_zh:
-  - 使用研发项目财务管理完成此任务
-  - 帮我将研发项目财务管理应用到当前项目
+  - "帮我给这个研发项目做一份含间接费用分摊的年度预算"
+  - "根据目前的支出速度测算研发项目的 burn rate 和 runway"
 ---
 
 # research-finance

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use a11y audit for this task
   - Help me apply a11y audit to my current project
-name_zh: 无障碍合规审计
-description_zh: 对 React、Vue 等前端执行 WCAG 2.2 无障碍与色彩对比度扫描、修复并复验。
+name_zh: "无障碍扫描修复"
+description_zh: >-
+  面向 React、Next.js、Vue、Angular、Svelte 和 HTML 项目的 WCAG 2.2 A/AA 无障碍审计与修复，按扫描、修复、验证三阶段流程定位问题，给出对应框架的修改前后代码，并生成合规报告。
 examples_zh:
-  - 对当前任务运行无障碍合规审计
-  - 帮我在当前项目中进行无障碍合规审计
+  - "扫描这个 React 项目里的无障碍问题，按严重程度列出来并给出修复代码"
+  - "检查我们页面的颜色对比度是否满足 WCAG AA，并生成一份合规报告"
 ---
 
 # Accessibility Audit

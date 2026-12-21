@@ -21,13 +21,12 @@ tags:
 examples:
   - Use blender grease pencil for this task
   - Help me apply blender grease pencil to my current project
-name_zh: 搅拌机油脂铅笔
+name_zh: "Blender Grease Pencil 二维动画"
 description_zh: >-
-  使用蜡笔和 Python 在 Blender 中创建 2D 艺术和动画。当用户想要以编程方式绘制笔画、创建 2D 动画、从代码构建蜡笔对象、管理 GP
-  图层和框架、应用 GP 修改器、设置绘图指南或在 Blender 中编写任何蜡笔工作流程时使用。
+  在 Blender 中用 Grease Pencil 和 Python 创作二维绘画与动画，支持用代码绘制笔画、管理图层与帧、添加修改器和绘图参考线。
 examples_zh:
-  - 使用搅拌机油脂笔完成此任务
-  - 帮助我将搅拌机油脂铅笔应用到我当前的项目中
+  - "用脚本生成一个漫画分镜面板和对话气泡的 Grease Pencil 对象"
+  - "用 Build 修改器做一段手写文字逐渐显现的二维动画"
 ---
 
 # Blender Grease Pencil

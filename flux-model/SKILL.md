@@ -22,14 +22,12 @@ tags:
 examples:
   - Use flux model for this task
   - Help me apply flux model to my current project
-name_zh: 通量模型
+name_zh: "FLUX 图像生成"
 description_zh: >-
-  FLUX 是 Black Forest Labs 的图像生成模型系列（FLUX.2、FLUX 3 Image 和较旧的 FLUX.1 Dev、Schnell
-  和 Pro），可通过 BFL API、fal.ai 和 Replicate
-  获取。在生成照片级真实感或产品图像、文本较多的图形、精确的品牌颜色、带参考的图像编辑、快速批量生成或具有以下功能的 LoRA 样式时使用
+  使用 Black Forest Labs 的 FLUX 图像生成模型（FLUX.2、FLUX 3 Image 及 FLUX.1 Dev/Schnell/Pro），通过 BFL API、fal.ai 或 Replicate 生成写实或商品图、精确品牌色图形、参考图编辑和 LoRA 风格。
 examples_zh:
-  - 使用通量模型执行此任务
-  - 帮助我将通量模型应用到我当前的项目中
+  - "用 FLUX 生成一组商品图，背景色必须精确匹配品牌色号"
+  - "我想用 FLUX.1 Dev 训练一个特定画风的 LoRA，怎么调接口"
 ---
 
 # FLUX Image Generation Models

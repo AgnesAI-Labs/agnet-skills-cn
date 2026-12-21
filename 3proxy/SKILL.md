@@ -22,14 +22,12 @@ tags:
 examples:
   - Use 3proxy for this task
   - Help me apply 3proxy to my current project
-name_zh: 3代理
+name_zh: "3proxy 代理服务"
 description_zh: >-
-  3proxy 是一款小型开源代理服务器，可从一个配置文件运行 HTTP/HTTPS、SOCKS4/5、SNI 和 TCP/UDP
-  端口映射代理。当用户要求设置 HTTP 或 SOCKS5 代理、添加代理用户和密码、编写 3proxy
-  访问规则、链接或轮换上游（父）代理、限制每个用户的带宽、连接或每月流量时使用
+  3proxy 是轻量开源代理服务器，可用单个配置文件同时提供 HTTP/HTTPS、SOCKS4/5、SNI 和 TCP/UDP 端口映射代理。涵盖用户认证、访问规则、上游代理链与轮换、带宽和流量限制以及 Docker 部署。
 examples_zh:
-  - 使用 3proxy 执行此任务
-  - 帮我将 3proxy 应用到我当前的项目中
+  - "帮我用 3proxy 搭一个带账号密码的 HTTP 和 SOCKS5 代理，给团队几个人用"
+  - "配置 3proxy 把出站流量轮流转发到三个上游 SOCKS5 代理"
 ---
 
 # 3proxy

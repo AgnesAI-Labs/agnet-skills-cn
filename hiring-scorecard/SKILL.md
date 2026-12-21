@@ -17,11 +17,12 @@ tags:
 examples:
   - Use hiring scorecard for this task
   - Help me apply hiring scorecard to my current project
-name_zh: 招聘评分卡生成
-description_zh: 按岗位与团队背景生成结构化招聘评分卡，含加权维度、能力面试题、红绿灯指标与背调清单。
+name_zh: "招聘评分卡"
+description_zh: >-
+  根据岗位名称、要求和团队背景生成结构化招聘评分卡，包含加权评分细则、各能力项的面试问题、评估矩阵、红旗与绿灯信号和背景调查问题。
 examples_zh:
-  - 使用招聘评分卡生成完成此任务
-  - 帮我将招聘评分卡生成应用到当前项目
+  - "帮我给高级后端工程师岗位做一份面试评分卡"
+  - "为这个产品经理岗位设计加权评分标准和面试问题"
 ---
 
 # Hiring Scorecard Generator

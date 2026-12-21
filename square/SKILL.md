@@ -21,14 +21,12 @@ tags:
 examples:
   - Use square for this task
   - Help me apply square to my current project
-name_zh: 方形
+name_zh: "Square 支付平台"
 description_zh: >-
-  Square 是一个支付和商务平台，具有 REST API 和 SDK，用于在线卡支付、面对面
-  POS、目录、库存、订阅、发票和客户。当用户要求接受面对面和在线支付、处理信用卡、管理库存、处理订阅、验证 Square webhook 或构建 POS
-  集成时使用。
+  Square 是支付与商务平台，提供 REST API 和 SDK，覆盖线上刷卡、线下 POS、商品目录、库存、订阅、发票和客户管理，以及 Webhook 验签与 POS 集成开发。
 examples_zh:
-  - 使用正方形来完成此任务
-  - 帮助我将 square 应用到我当前的项目中
+  - "帮我用 Square Node SDK 接入线上信用卡支付和退款"
+  - "我想做一个 POS 集成，同步 Square 的商品目录和库存"
 ---
 
 # Square

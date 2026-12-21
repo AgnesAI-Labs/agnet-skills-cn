@@ -21,13 +21,12 @@ tags:
 examples:
   - Use docker helper for this task
   - Help me apply docker helper to my current project
-name_zh: 泊坞窗助手
+name_zh: "Docker 配置助手"
 description_zh: >-
-  构建、调试和优化 Docker 配置。当用户要求创建 Dockerfile、修复 Docker 构建错误、优化映像大小、编写 docker-compose
-  文件、调试容器问题、设置多阶段构建或排除容器之间的网络故障时使用。涵盖 Dockerfile 最佳实践和组合编排。
+  编写和调试 Dockerfile、compose 文件，创建多阶段构建、排查容器重启和网络问题，并优化镜像体积与构建速度。
 examples_zh:
-  - 使用 docker helper 来完成此任务
-  - 帮助我将 docker helper 应用到我当前的项目中
+  - "帮我给这个 Python FastAPI 项目写一个多阶段构建的 Dockerfile"
+  - "容器一直反复重启，帮我查一下是什么原因"
 ---
 
 # Docker Helper

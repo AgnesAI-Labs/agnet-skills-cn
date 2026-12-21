@@ -17,11 +17,12 @@ tags:
 examples:
   - Use landing page optimizer for this task
   - Help me apply landing page optimizer to my current project
-name_zh: 落地页优化器
-description_zh: 全面优化落地页的转化率、加载性能与SEO表现，适用于页面改版与效果提升。
+name_zh: "落地页转化优化"
+description_zh: >-
+  从转化率、页面性能和 SEO 三个维度审计并优化落地页，涵盖首屏优化、CTA 设计、图片与 CSS 性能、Core Web Vitals、结构化数据和跟踪配置。
 examples_zh:
-  - 使用落地页优化器完成此任务
-  - 帮我将落地页优化器应用到当前项目中
+  - "帮我审计这个落地页的首屏和转化元素，列出优先改进项"
+  - "这个落地页 LCP 太慢，优化图片和 CSS 并检查 SEO 元标签"
 ---
 
 # Landing Page Optimizer

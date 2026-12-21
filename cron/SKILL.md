@@ -19,11 +19,12 @@ tags:
 examples:
   - Use cron for this task
   - Help me apply cron to my current project
-name_zh: 计划任务
-description_zh: 在 Linux/macOS 上使用 cron 安排重复任务。当用户要求按计划运行脚本、设置自动备份、计划数据处理或在服务器上配置定期任务时使用。
+name_zh: "cron 定时任务"
+description_zh: >-
+  在 Linux 和 macOS 上用 cron 配置周期性任务，编写 cron 表达式，设置定时备份、日志轮转、数据同步和健康检查，并处理并发锁与日志输出。
 examples_zh:
-  - 使用 cron 执行此任务
-  - 帮助我将 cron 应用到我当前的项目中
+  - "帮我写一个每晚两点备份 MySQL 并把日志写到文件的 cron 任务"
+  - "配置一个每十分钟执行一次的健康检查脚本，失败时发送告警"
 ---
 
 # cron

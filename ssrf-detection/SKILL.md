@@ -22,13 +22,12 @@ tags:
 examples:
   - Use ssrf detection for this task
   - Help me apply ssrf detection to my current project
-name_zh: ssrf检测
+name_zh: "SSRF 漏洞检测与修复"
 description_zh: >-
-  在获取用户提供的 URL 的代码中查找服务器端请求伪造 (SSRF) 风险，并使用经过测试的 URL 验证防护（方案白名单、针对私有/链接本地范围的 DNS
-  解析、连接到解析的 IP 以缩小 DNS 重新绑定差距）修复该风险。在查看 Webhook、链接预览、图像导入、PDF 生成器或任何功能时使用
+  在服务端获取用户提供 URL 的代码中查找 SSRF 风险，并用经过测试的 URL 校验防护修复，包括协议白名单、解析 DNS 后拦截内网与链路本地地址、直连已解析 IP 防止 DNS 重绑定，以及加固云元数据访问。
 examples_zh:
-  - 使用 ssrf 检测来执行此任务
-  - 帮助我将 ssrf 检测应用到我当前的项目中
+  - "审查我们的链接预览功能有没有 SSRF 风险，并给出修复方案"
+  - "帮我加固图片导入功能，阻止它访问 169.254.169.254 等内网地址"
 ---
 
 # SSRF Detection

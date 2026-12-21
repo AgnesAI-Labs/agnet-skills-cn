@@ -24,14 +24,12 @@ tags:
 examples:
   - Use continue dev for this task
   - Help me apply continue dev to my current project
-name_zh: 继续开发
+name_zh: "Continue 编码助手"
 description_zh: >-
-  Continue 是一款适用于 VS Code、JetBrains 和终端（cn CLI）的开源 AI 代码助手，适用于任何
-  LLM：Claude、GPT、Gemini、Ollama 和其他本地模型。当用户要求配置继续使用
-  config.yaml、添加聊天或选项卡自动完成模型、编写规则或自定义提示、连接 MCP 服务器、在脚本中无头运行 cn headless 时使用
+  Continue 是开源的 AI 代码助手，支持 VS Code、JetBrains 和终端 cn CLI，可接入 Claude、GPT、Gemini、Ollama 等任意模型，用本地 config.yaml 配置规则、提示词和 MCP。
 examples_zh:
-  - 使用 continue dev 执行此任务
-  - 帮助我将 continue dev 应用到我当前的项目
+  - "帮我给团队仓库配置 Continue 的 config.yaml，接入本地 Ollama 模型"
+  - "用 cn CLI 在脚本里生成一条 git 提交信息"
 ---
 
 # Continue — Open-Source AI Code Assistant for IDEs

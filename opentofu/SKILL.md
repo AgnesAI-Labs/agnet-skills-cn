@@ -22,11 +22,12 @@ tags:
 examples:
   - Use opentofu for this task
   - Help me apply opentofu to my current project
-name_zh: OpenTofu IaC
-description_zh: Linux 基金会开源 Terraform 分支，兼容现有 HCL 配置、Provider 与状态文件，支持状态加密及平滑迁移。
+name_zh: "OpenTofu 基础设施管理"
+description_zh: >-
+  OpenTofu 是 Terraform 的开源分支，通过 tofu 命令用 HCL 文件配置云基础设施，兼容现有 Terraform 配置、Provider 和状态，并额外支持状态文件加密、测试和远程状态锁定。
 examples_zh:
-  - 使用 OpenTofu 处理此任务
-  - 帮我将 OpenTofu 应用到当前项目中
+  - "把现有的 Terraform 项目迁移到 OpenTofu，并加密 state 文件"
+  - "给这套 OpenTofu 模块加上测试和 CI 校验"
 ---
 
 # OpenTofu

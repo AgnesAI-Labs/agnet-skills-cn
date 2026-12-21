@@ -20,13 +20,12 @@ tags:
 examples:
   - Use gdpr compliance for this task
   - Help me apply gdpr compliance to my current project
-name_zh: GDPR 合规性
+name_zh: "GDPR 网页应用合规"
 description_zh: >-
-  自动化 Web 应用程序的 GDPR 和隐私合规性。当有人要求“使应用程序符合 GDPR 要求”、“添加 cookie 同意”、“处理数据删除请求”、“审核
-  PII”、“数据主体访问请求”或“隐私策略生成器”时使用。涵盖 PII 审核、同意管理、数据主体请求端点、保留策略和隐私
+  为 Web 应用落实 GDPR 隐私合规，包括扫描数据库和日志中的 PII、实现 Cookie 同意管理、数据主体访问与删除接口、保留策略和隐私政策生成。
 examples_zh:
-  - 使用 gdpr 合规性来执行此任务
-  - 帮助我将 GDPR 合规性应用到我当前的项目中
+  - "检查我的 Prisma schema 里哪些字段属于个人数据，并加上删除请求接口"
+  - "给这个网站加上 Cookie 同意弹窗和隐私政策页面"
 ---
 
 # GDPR Compliance

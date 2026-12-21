@@ -18,11 +18,12 @@ tags:
 examples:
   - Use gitlab ci patterns for this task
   - Help me apply gitlab ci patterns to my current project
-name_zh: GitLab CI 模式
-description_zh: 构建包含多阶段工作流、缓存与分布式 Runner 的 GitLab CI/CD 流水线，优化自动化测试与部署效率。
+name_zh: "GitLab CI 流水线模式"
+description_zh: >-
+  构建多阶段 GitLab CI/CD 流水线，包含依赖缓存、制品、分布式 Runner、Docker 构建推送、Terraform 与 Kubernetes 部署、动态子流水线和安全扫描。
 examples_zh:
-  - 使用 GitLab CI 模式处理此任务
-  - 帮我将 GitLab CI 模式应用到当前项目
+  - "给这个项目写一个多阶段 GitLab CI 流水线，测试通过后部署到 Kubernetes。"
+  - "优化现有 .gitlab-ci.yml 的缓存和制品配置，让流水线跑得更快。"
 ---
 
 # GitLab CI Patterns

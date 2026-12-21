@@ -27,11 +27,12 @@ tags:
 examples:
   - Use statement extract and prove for this task
   - Help me apply statement extract and prove to my current project
-name_zh: 账单提取与勾稽
-description_zh: 将银行账单与发票PDF转为CSV或Excel，并逐笔校验期初期末余额与页合计勾稽关系。
+name_zh: "对账单提取与校验"
+description_zh: >-
+  把银行、信用卡和券商对账单 PDF、发票及供应商价目表转换成干净的 CSV 或 Excel，并用期初余额加交易等于期末余额、逐行余额衔接、页面合计与行数核对来证明提取完整准确；可识别需先 OCR 的扫描件。
 examples_zh:
-  - 使用账单提取与勾稽完成此任务
-  - 帮我将账单提取与勾稽应用到当前项目中
+  - "把这个银行对账单 PDF 转成 Excel，并验证所有金额能勾稽对上"
+  - "转换后的信用卡账单余额不平、好像少了几行，帮我定位问题"
 ---
 
 # Statement Extract and Prove

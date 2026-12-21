@@ -25,11 +25,12 @@ tags:
 examples:
   - Use minimalist review for this task
   - Help me apply minimalist review to my current project
-name_zh: 极简商业评审
-description_zh: 依据极简与盈利原则评审商业或产品方案，输出精简版清单、十项评分卡、盈亏平衡测算及最小可行试错版本与止损条件。
+name_zh: "极简商业评审"
+description_zh: >-
+  按简洁性和盈利能力评审商业或产品计划，给出单句复述、保留替换删除清单、十项评分、盈亏平衡与回本测算以及最小可行版本建议。
 examples_zh:
-  - 使用极简商业评审完成此任务
-  - 帮我将极简商业评审应用到当前项目中
+  - "帮我评审这份商业计划，哪些功能可以砍掉"
+  - "这个路线图是不是太复杂了，给我一个更精简的版本和结论"
 ---
 
 # Minimalist Review

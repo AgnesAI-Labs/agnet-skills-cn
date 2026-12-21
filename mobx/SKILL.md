@@ -22,11 +22,12 @@ tags:
 examples:
   - Use mobx for this task
   - Help me apply mobx to my current project
-name_zh: MobX 状态管理
-description_zh: JavaScript/React 响应式状态管理库，通过 makeAutoObservable 与 observer 实现计算属性和组件自动更新。
+name_zh: "MobX 状态管理"
+description_zh: >-
+  基于响应式编程的 JavaScript 与 React 状态管理库，让状态可观察并自动驱动计算值和组件更新，涵盖 makeAutoObservable、observer、computed、actions、reactions、flow 及 MobX 6 到 7 迁移。
 examples_zh:
-  - 使用 MobX 完成此任务
-  - 帮我将 MobX 应用到当前项目中
+  - "给这个 React 购物车加上 MobX，用 makeAutoObservable 建一个 store"
+  - "升级到 MobX 7 后组件不重新渲染了，帮我检查 observer 和装饰器写法"
 ---
 
 # MobX — Reactive State Management

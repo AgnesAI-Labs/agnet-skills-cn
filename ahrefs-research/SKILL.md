@@ -19,11 +19,12 @@ tags:
 examples:
   - Use ahrefs research for this task
   - Help me apply ahrefs research to my current project
-name_zh: Ahrefs 竞品研究
-description_zh: 通过官方 MCP 或 API v3 拉取 Ahrefs 数据，交付竞品差距看板、外链复制 CSV、Reddit 选题及精准插链目标 URL。
+name_zh: "Ahrefs 竞品与外链研究"
+description_zh: >-
+  通过 Ahrefs 官方 MCP 服务器或 API v3 拉取数据，产出竞品内容差距看板、外链复刻 CSV、Reddit 话题挖掘清单以及精确的外链插入目标页面 URL，适用于竞品调研、外链审计和内容选题。
 examples_zh:
-  - 使用 Ahrefs 竞品研究完成此任务
-  - 帮我将 Ahrefs 竞品研究应用到当前项目中
+  - "用 Ahrefs 对比我们和竞品的前 100 热门页面，找出内容差距并整理成看板"
+  - "帮我审计这批外链的 DR 是不是虚高，并找几个适合插入外链的目标页面"
 ---
 
 # Ahrefs Research for Coding Agents

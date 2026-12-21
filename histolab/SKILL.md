@@ -16,11 +16,12 @@ tags:
 examples:
   - Use histolab for this task
   - Help me apply histolab to my current project
-name_zh: Histolab 切片
-description_zh: 使用 Histolab 提取并预处理全视野病理切片图块，支持组织掩膜与 H&E 染色归一化。
+name_zh: "Histolab 病理切片处理"
+description_zh: >-
+  用 Histolab 检查和预处理全切片病理图像，支持组织掩膜、随机/网格/评分式瓦片提取和 H&E 染色归一化，用于准备切片数据集。
 examples_zh:
-  - 使用 histolab 完成此任务
-  - 帮我将 histolab 应用到当前项目中
+  - "用 Histolab 从这张 WSI 里提取组织区域的瓦片"
+  - "把一批 H&E 切片做染色归一化并生成瓦片数据集"
 ---
 
 # Histolab

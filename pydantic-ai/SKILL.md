@@ -21,14 +21,12 @@ tags:
 examples:
   - Use pydantic ai for this task
   - Help me apply pydantic ai to my current project
-name_zh: pydantic ai
+name_zh: "PydanticAI 智能体框架"
 description_zh: >-
-  使用 PydanticAI（Pydantic 团队的代理框架）在 Python 中构建类型安全的 AI 代理。当用户要求创建具有经过验证的结构化输出的
-  LLM 代理、添加具有依赖项注入、流响应的工具、在 OpenAI、Anthropic、Gemini 或 Ollama
-  模型之间切换，或者在不调用真实模型的情况下测试代理时使用。
+  使用 PydanticAI 在 Python 中构建类型安全的 AI 智能体，支持经校验的结构化输出、带依赖注入的工具、流式响应、多模型切换以及不调用真实模型的离线测试。
 examples_zh:
-  - 使用 pydantic ai 完成此任务
-  - 帮助我将 pydantic ai 应用到我当前的项目中
+  - "用 PydanticAI 写一个从发票文本提取结构化数据的智能体，输出用 Pydantic 模型校验"
+  - "帮我给这个 PydanticAI 智能体加一个数据库查询工具，并在离线状态下测试"
 ---
 
 # PydanticAI — Agent Framework by Pydantic Team

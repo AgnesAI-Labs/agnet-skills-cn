@@ -22,13 +22,12 @@ tags:
 examples:
   - Use restate for this task
   - Help me apply restate to my current project
-name_zh: 重述
+name_zh: "Restate 持久执行"
 description_zh: >-
-  Restate 是一种持久执行引擎，可让分布式应用程序代码能够抵御崩溃，并提供适用于 TypeScript、Java、Go 等的
-  SDK。当有人要求“持久执行”、“重述”、“弹性工作流程”、“分布式事务”、“传奇模式”、“容错服务”或“用更轻的东西替换 Temporal”时使用。覆盖d
+  Restate 是持久执行引擎，让分布式应用在崩溃后从断点继续执行而不丢失状态或重复副作用，支持 TypeScript、Java、Go 等 SDK 的持久处理器、虚拟对象、工作流和 Saga。
 examples_zh:
-  - 对此任务使用重述
-  - 帮助我将重述应用于当前项目
+  - "用 Restate 写一个崩溃后可恢复的支付处理服务"
+  - "帮我在电商下单流程里用 Saga 模式实现分布式补偿"
 ---
 
 # Restate

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use product skills for this task
   - Help me apply product skills to my current project
-name_zh: 产品团队技能路由
-description_zh: 面向优先级、OKR、UX 研究、实验、探索与路线图等产品需求进行技能路由，并驱动持续探索闭环与 OST 校验。
+name_zh: "产品技能路由与探索循环"
+description_zh: >-
+  产品领域编排器，把产品需求路由到优先级、OKR、UX 研究、实验、探索、路线图等 16 个产品团队技能之一，并用脚本检查持续探索循环的节奏和机会解决方案树结构。
 examples_zh:
-  - 使用产品团队技能路由完成此任务
-  - 帮我将产品团队技能路由应用到当前项目
+  - "我提了一个产品需求，帮我判断该交给产品团队里哪个技能处理"
+  - "帮我检查本周的持续探索循环是否达标，并修复机会解决方案树的问题"
 ---
 
 # Product Team — Domain Orchestrator & Discovery Loop

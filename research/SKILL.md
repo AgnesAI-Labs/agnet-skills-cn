@@ -16,11 +16,12 @@ tags:
 examples:
   - Use research for this task
   - Help me apply research to my current project
-name_zh: 通用研究路由
-description_zh: 处理泛研究需求，智能路由至 pulse/grants/litreview/syllabus/patent/dossier/deepread 或直接检索。
+name_zh: "通用研究路由"
+description_zh: >-
+  面向通用研究请求的运行时编排器，通过分类器把问题路由到 pulse、grants、litreview、syllabus、patent、dossier 或 deepread 等专家技能，或自行执行带引用的搜索流程。
 examples_zh:
-  - 使用通用研究路由完成此任务
-  - 帮我将通用研究路由应用到当前项目
+  - "帮我研究一下固态电池最近的商业化进展"
+  - "我想了解某项专利的技术路线，帮我找到合适的调研流程"
 ---
 
 # Research — Hybrid Router + Fallback

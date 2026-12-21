@@ -21,13 +21,12 @@ tags:
 examples:
   - Use cv builder for this task
   - Help me apply cv builder to my current project
-name_zh: 简历生成器
+name_zh: "简历生成器"
 description_zh: >-
-  使用 rendercv 从结构化 YAML 数据生成专业简历和简历。当用户要求创建简历、构建简历、生成 PDF
-  简历、格式化简历、根据自己的经验制作专业简历或将职业数据转换为精美的简历文档时使用。支持多种模板和PDF输出。
+  基于 RenderCV 从结构化 YAML 生成排版专业的 PDF 简历，支持九种内置主题和自定义主题，适合新建简历、更新工作经历或切换模板。
 examples_zh:
-  - 使用 cv builder 执行此任务
-  - 帮助我将简历生成器应用到我当前的项目中
+  - "根据我的工作经历和技能生成一份 PDF 简历，用经典主题"
+  - "帮我更新现有简历，加上刚入职的新公司和项目经历"
 ---
 
 # CV Builder

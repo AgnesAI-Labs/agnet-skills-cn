@@ -21,11 +21,12 @@ tags:
 examples:
   - Use llamaguard for this task
   - Help me apply llamaguard to my current project
-name_zh: LlamaGuard审核
-description_zh: Meta开发的7-8B专用LLM输入输出安全审核模型，覆盖6大安全类别且准确率达94-95%，支持vLLM部署及NeMo Guardrails集成。
+name_zh: "LlamaGuard 内容审核"
+description_zh: >-
+  Meta 的 7 到 8B 内容安全审核模型，用于过滤大语言模型的输入提示和输出回复，覆盖暴力仇恨、色情、武器、违禁物质、自残和犯罪计划六类安全分类，可通过 vLLM、HuggingFace 或 SageMaker 部署。
 examples_zh:
-  - 在这个任务中使用 llamaguard
-  - 帮我将 llamaguard 应用到当前项目中
+  - "用 LlamaGuard 在调用大模型前过滤用户输入，拦截暴力和自残类请求"
+  - "把 LlamaGuard 部署成 FastAPI 审核接口，并接入 NeMo Guardrails"
 ---
 
 # LlamaGuard - AI Content Moderation

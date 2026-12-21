@@ -22,14 +22,12 @@ tags:
 examples:
   - Use appium for this task
   - Help me apply appium to my current project
-name_zh: 应用程序
+name_zh: "Appium 移动测试框架"
 description_zh: >-
-  Appium 是一个开源框架，可通过 WebDriver 协议在 iOS 和 Android 上自动化本机、混合和移动 Web 应用程序。当用户想要设置
-  Appium 3、用 JavaScript (WebdriverIO) 或 Python 编写移动 UI
-  测试、选择功能、运行手势或修复“appium”、“XCUITest”、“UiAutomator2”、“移动自动化”问题时使用。 F
+  Appium 开源移动自动化框架的使用指南，介绍 Appium 3 的安装、能力配置、WebdriverIO 与 Python 测试编写、手势操作及 UiAutomator2 和 XCUITest 驱动问题排查。
 examples_zh:
-  - 使用 appium 执行此任务
-  - 帮我将appium应用到我当前的项目中
+  - "帮我配置 Appium 3 和 WebdriverIO，写一个 Android 登录界面的 UI 测试"
+  - "Python 写的 Appium 测试在 iOS 上滑动列表失败，帮我排查一下"
 ---
 
 # Appium

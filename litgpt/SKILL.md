@@ -22,13 +22,12 @@ tags:
 examples:
   - Use implementing llms litgpt for this task
   - Help me apply implementing llms litgpt to my current project
-name_zh: LitGPT模型训练
+name_zh: "LitGPT 模型训练"
 description_zh: >-
-  基于Lightning
-  AI的LitGPT实现和训练20+种预训练LLM架构（Llama/Gemma/Qwen等），单文件无冗余抽象，支持LoRA/QLoRA微调。
+  使用 Lightning AI 的 LitGPT 实现和训练大语言模型，内置 Llama、Gemma、Phi、Qwen、Mistral 等 20 多种架构的单文件实现，支持 LoRA/QLoRA 微调、从头预训练以及模型转换与部署。
 examples_zh:
-  - 在这个任务中使用 LitGPT
-  - 帮我将 LitGPT 应用到当前项目中
+  - "用 LitGPT 在单张 GPU 上做 Llama 3 的 LoRA 微调，数据用 Alpaca 格式"
+  - "帮我用 LitGPT 把 Qwen 模型下载下来，并转换成可部署的格式"
 ---
 
 # LitGPT - Clean LLM Implementations

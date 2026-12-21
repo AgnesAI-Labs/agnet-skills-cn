@@ -19,11 +19,12 @@ tags:
 examples:
   - Use trace to training data for this task
   - Help me apply trace to training data to my current project
-name_zh: 追踪日志转训练数据
-description_zh: 将评测追踪与生产日志转为 SFT 样本和 DPO 偏好对，支持拒绝采样与正负样本配对构建。
+name_zh: "评估轨迹转训练数据"
+description_zh: >-
+  将评估轨迹和生产日志转换为 SFT 样本与偏好对，涵盖从已评分的 trace 生成 messages 格式数据、对模型输出做拒绝采样，以及用通过和失败的运行构建 DPO 偏好数据对。
 examples_zh:
-  - 在当前任务中使用追踪日志转训练数据
-  - 帮我将追踪日志转训练数据应用到当前项目中
+  - "把 runs 目录下已评分的评估轨迹转成 SFT 的 messages 训练数据"
+  - "基于通过和失败的运行记录构建 DPO 偏好对，并注意数据清洗"
 ---
 
 # Trace To Training Data

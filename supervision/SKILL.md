@@ -24,14 +24,12 @@ tags:
 examples:
   - Use supervision for this task
   - Help me apply supervision to my current project
-name_zh: 监督
+name_zh: "Supervision 视觉工具库"
 description_zh: >-
-  Supervision 是一个可重用计算机视觉实用程序的 Python
-  库：它将检测结果包装在一个Detections对象中，在帧上绘制框、标签、掩模和热图，对区域内或跨线的对象进行计数，通过回调运行视频，以及在 YOLO 和
-  COCO 格式之间转换数据集。当用户说“在 vi 上注释检测”时使用
+  Python 计算机视觉工具库 Supervision，把检测结果统一封装为 Detections 对象，支持绘制标注、区域与越线计数、视频处理、切片推理及 YOLO 与 COCO 数据集转换。
 examples_zh:
-  - 对此任务使用监督
-  - 帮助我对当前项目应用监督
+  - "用 supervision 统计停车场摄像头左侧区域内的车辆数量"
+  - "把这份 YOLO 数据集转换为 COCO 格式并留出 20% 验证集"
 ---
 
 # Supervision — model-agnostic utilities for detection, annotation, zones and datasets

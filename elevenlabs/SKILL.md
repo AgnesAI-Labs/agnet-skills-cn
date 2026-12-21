@@ -19,13 +19,12 @@ tags:
 examples:
   - Use elevenlabs for this task
   - Help me apply elevenlabs to my current project
-name_zh: 十一实验室
+name_zh: "ElevenLabs 语音"
 description_zh: >-
-  使用 ElevenLabs API 及其 Python 和 Node.js SDK 生成逼真的语音。当用户要求将文本转换为语音、流式传输音频、克隆语音、选择
-  TTS 模型或使用 ElevenLabs 构建语音代理时使用。
+  使用 ElevenLabs API 及 Python、Node.js SDK 生成逼真语音，支持文本转语音、音频流式输出、声音克隆和语音智能体构建。
 examples_zh:
-  - 使用elevenlabs 完成此任务
-  - 帮助我将十一实验室应用到我当前的项目中
+  - "用 ElevenLabs 把这段文案转成语音，并以流式方式播放"
+  - "帮我用几段干净录音克隆一个音色，再搭一个语音客服智能体"
 ---
 
 # ElevenLabs — AI Voice Synthesis & Cloning

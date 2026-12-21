@@ -21,13 +21,12 @@ tags:
 examples:
   - Use faker for this task
   - Help me apply faker to my current project
-name_zh: 伪造者
+name_zh: "Faker 测试数据生成"
 description_zh: >-
-  使用 @faker-js/faker
-  生成真实的、可重复的测试数据：类型化工厂、种子输出、区域设置感知名称和地址、相关记录和数据库种子脚本。当用户请求“假数据”、“faker”、“种子数据”、“模拟数据”、“测试数据工厂”、“随机但可重现的测试数据”或需要填充开发数据库或固定装置时使用
+  使用 @faker-js/faker 生成逼真且可复现的测试数据，支持带类型工厂、固定种子、多语言姓名地址、关联记录和数据库填充脚本。
 examples_zh:
-  - 使用 faker 来完成此任务
-  - 帮我将faker应用到我当前的项目中
+  - "用 faker 写一个用户工厂，固定种子保证每次测试数据一致"
+  - "帮我生成一批波兰和德国客户的模拟数据，填充开发数据库"
 ---
 
 # Realistic Test Data with Faker

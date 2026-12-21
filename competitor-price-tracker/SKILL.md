@@ -16,11 +16,12 @@ tags:
 examples:
   - Use competitor price tracker for this task
   - Help me apply competitor price tracker to my current project
-name_zh: 竞品价格追踪
-description_zh: 监控竞品定价页面并在调价时发出告警，追踪其折扣规律、促销周期及定价策略变化。
+name_zh: "竞品价格追踪"
+description_zh: >-
+  监控竞品定价页面并在价格变动时发出提醒，追踪折扣模式、促销周期和定价策略变化，为定价决策提供依据。
 examples_zh:
-  - 使用竞品价格追踪完成此任务
-  - 帮我将竞品价格追踪应用到当前项目
+  - "帮我盯着竞品的定价页，价格一变就通知我"
+  - "分析竞品过去半年的折扣和促销规律"
 ---
 
 # Competitor Price Tracker

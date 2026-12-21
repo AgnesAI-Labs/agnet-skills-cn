@@ -21,11 +21,12 @@ tags:
 examples:
   - Use tech due diligence for this task
   - Help me apply tech due diligence to my current project
-name_zh: 技术尽职调查
-description_zh: 针对并购与投资阅读目标代码库，输出含架构、技术债、安全、测试与开源协议风险的尽调报告。
+name_zh: "技术尽职调查"
+description_zh: >-
+  面向并购、投资和收购的技术尽职调查，通读目标公司代码库并输出类似投资备忘录的 tech-dd-report.md，涵盖架构、技术债量化、可扩展性、安全态势、团队能力、构建与测试质量及开源许可证风险，并给出风险评级和 go/no-go 建议。
 examples_zh:
-  - 使用技术尽职调查完成此任务
-  - 帮我将技术尽职调查应用到当前项目中
+  - "我们要收购一家公司，帮我审一下他们的代码库并出一份技术尽调报告"
+  - "给投资委员会准备技术尽职调查，重点评估技术债和迁移成本"
 ---
 
 # Technical Due Diligence Agent

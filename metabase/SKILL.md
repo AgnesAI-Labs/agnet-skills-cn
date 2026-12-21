@@ -23,11 +23,12 @@ tags:
 examples:
   - Use metabase for this task
   - Help me apply metabase to my current project
-name_zh: Metabase BI
-description_zh: 开源商业智能（BI）与数据可视化工具，涵盖 Docker 部署、数据库连接、问答与仪表盘构建、嵌入式分析及 API 使用。
+name_zh: "Metabase BI"
+description_zh: >-
+  Metabase 开源商业智能工具的使用与部署，连接数据库创建问题和图表仪表板，支持嵌入、API 认证、定时导出和告警订阅。
 examples_zh:
-  - 使用 Metabase 完成此任务
-  - 帮我将 Metabase 应用到当前项目中
+  - "在本机用 Docker 启动 Metabase 并连接我们的 Postgres 数据库"
+  - "每晚定时把上个月营收报表从 Metabase 导出为 CSV"
 ---
 
 # Metabase

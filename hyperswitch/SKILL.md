@@ -22,14 +22,12 @@ tags:
 examples:
   - Use hyperswitch for this task
   - Help me apply hyperswitch to my current project
-name_zh: 超级开关
+name_zh: "Hyperswitch 支付路由"
 description_zh: >-
-  Hyperswitch 是一种用 Rust 编写的开源支付交换机，它将一个 API 置于许多支付处理器（例如 Stripe、Adyen 和
-  PayPal）之前，具有路由、重试和仪表板。当用户要求使用 Docker Compose 在本地运行 Hyperswitch、连接测试处理器、通过 REST
-  API 创建并确认测试付款、拆分流量时使用
+  Hyperswitch 是用 Rust 编写的开源支付交换机，用一个 REST API 统一对接 Stripe、Adyen、PayPal 等多家支付处理商，支持路由规则、流量拆分、重试和退款，适合本地测试与集成验证。
 examples_zh:
-  - 使用超级开关执行此任务
-  - 帮助我将超级开关应用到我当前的项目中
+  - "用 Docker Compose 在本地启动 Hyperswitch，并跑一笔测试支付确认流程"
+  - "给 Hyperswitch 配置 70/30 的流量拆分，把支付在两个测试处理商之间灰度"
 ---
 
 # Hyperswitch — one payments API in front of many processors

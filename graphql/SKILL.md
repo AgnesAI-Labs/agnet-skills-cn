@@ -23,14 +23,12 @@ tags:
 examples:
   - Use graphql for this task
   - Help me apply graphql to my current project
-name_zh: 图ql
+name_zh: "GraphQL API 开发"
 description_zh: >-
-  构建和使用 GraphQL API。当用户要求创建 GraphQL 服务器、编写 GraphQL 模式、实现解析器、设置订阅、构建 GraphQL
-  API、向 GraphQL 添加身份验证、使用 DataLoader 优化查询、实现分页、处理文件上传、从模式生成类型、使用 GraphQL 端点或从 RE
-  迁移时使用
+  设计和实现 GraphQL API，涵盖 schema 设计、resolver、实时订阅、认证、DataLoader 优化、游标分页、文件上传、联邦以及 Apollo Server 和 Apollo Client 用法。
 examples_zh:
-  - 使用 graphql 完成此任务
-  - 帮助我将 graphql 应用到我当前的项目中
+  - "用 Apollo Server 搭一个带游标分页的博客 GraphQL API。"
+  - "给 React 应用加上 Apollo Client 订阅，实现新文章实时通知。"
 ---
 
 # GraphQL

@@ -21,15 +21,12 @@ tags:
 examples:
   - Use rolldown for this task
   - Help me apply rolldown to my current project
-name_zh: 向下滚动
+name_zh: "Rolldown 打包工具"
 description_zh: >-
-  Bundle JavaScript with Rolldown, the Rust-based Rollup-compatible bundler that
-  powers Vite 8. Use when someone asks for "Rolldown", "Rust Rollup", "fast
-  Rollup alternative", "Vite 8 bundler", or "OXC bundler".涵盖配置、CLI、库构建、内置
-  TypeScript 和 CommonJS 处理以及从 Rollup 的迁移。
+  Rolldown 是用 Rust 编写、兼容 Rollup 的 JavaScript 打包器，也是 Vite 8 的底层打包引擎，支持配置与 CLI、库构建、内置 TypeScript 和 CommonJS 处理以及从 Rollup 迁移。
 examples_zh:
-  - 使用 rolldown 执行此任务
-  - 帮助我将rolldown应用到我当前的项目
+  - "把我们的 Rollup 库构建迁移到 Rolldown 并输出 ESM 和 CJS 两种格式"
+  - "用 Rolldown 打包一个带 CommonJS 依赖的脚本，不写配置文件"
 ---
 
 # Rolldown

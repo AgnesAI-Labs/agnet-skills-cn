@@ -17,11 +17,12 @@ tags:
 examples:
   - Use senior frontend for this task
   - Help me apply senior frontend to my current project
-name_zh: 资深前端工程师
-description_zh: 开发与审查 React、Next.js、TypeScript 与 Tailwind 前端，优化性能与打包体积。
+name_zh: "资深前端工程师"
+description_zh: >-
+  构建和审查 React、Next.js、TypeScript 与 Tailwind 前端项目，覆盖组件生成、项目脚手架、性能优化、打包体积分析和代码评审。
 examples_zh:
-  - 对当前任务调用资深前端工程师
-  - 帮我在当前项目中应用资深前端规范
+  - "帮我用 Next.js 和 Tailwind 搭一个带侧边栏的后台管理页面"
+  - "这个 React 应用首屏加载太慢，帮我分析打包体积并优化"
 ---
 
 # Senior Frontend

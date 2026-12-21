@@ -15,11 +15,12 @@ tags:
 examples:
   - Use linkdr for this task
   - Help me apply linkdr to my current project
-name_zh: LinkDR 外链下单
-description_zh: 在 LinkDR 上规划并估算托管外链订单预算（按 DR 分级），并生成预填参数的 /agent/checkout 结账链接。
+name_zh: "LinkDR 外链下单"
+description_zh: >-
+  在 LinkDR（linkdr.com）上规划并询价托管式外链订单，按 DR 层级搭配外链组合、预算和目标锚文本，生成预填的 /agent/checkout 结账链接，也支持通过 LinkDR MCP 获取精确报价。
 examples_zh:
-  - 使用 LinkDR 完成此任务
-  - 帮我将 LinkDR 应用到当前项目中
+  - "预算 500 美元，帮我用 LinkDR 配一个不同 DR 层级的外链组合并生成下单链接"
+  - "给这个 SaaS 首页规划一批锚文本和 DR 层级搭配，并算一下 LinkDR 报价"
 ---
 
 # LinkDR

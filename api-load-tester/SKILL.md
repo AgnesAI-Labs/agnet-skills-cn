@@ -18,11 +18,12 @@ tags:
 examples:
   - Use api load tester for this task
   - Help me apply api load tester to my current project
-name_zh: API 压力测试
-description_zh: 以渐进式并发对 API 端点进行压测，采集响应时间、错误率与吞吐量并定位瓶颈，输出延迟分位报告与性能优化建议。
+name_zh: "API 负载测试"
+description_zh: >-
+  对 HTTP 端点做递进并发的负载与压力测试，统计响应时间、错误率、吞吐量和性能拐点，输出延迟分位数、吞吐曲线与瓶颈优化建议报告。
 examples_zh:
-  - 使用 API 压力测试完成此任务
-  - 帮我将 API 压力测试应用到当前项目中
+  - "对登录接口做一次压力测试，从 10 并发逐步加到 200，看什么时候出错"
+  - "帮我压测这个订单查询接口，并生成延迟分位数和瓶颈分析报告"
 ---
 
 # API Load Tester

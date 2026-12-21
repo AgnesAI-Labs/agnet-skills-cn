@@ -16,11 +16,12 @@ tags:
 examples:
   - Use quota setting calculator for this task
   - Help me apply quota setting calculator to my current project
-name_zh: 销售配额测算
-description_zh: 结合自上而下与自下而上模型、历史达成率、爬坡期与区域复杂度科学制定销售配额。
+name_zh: "销售配额测算"
+description_zh: >-
+  对比自上而下与自下而上的销售配额模型，结合历史达成率、市场增长假设、新人爬坡期和区域复杂度，设计公平可执行的配额分配方案。
 examples_zh:
-  - 使用销售配额测算完成此任务
-  - 帮我将销售配额测算应用到当前项目中
+  - "基于去年的达成率帮我做一份明年销售团队的配额分配方案"
+  - "新招的销售有三个月爬坡期，配额该怎么调整才合理"
 ---
 
 # Quota Setting Calculator

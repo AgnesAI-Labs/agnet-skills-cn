@@ -14,11 +14,12 @@ tags:
 examples:
   - Use merge for this task
   - Help me apply merge to my current project
-name_zh: 优胜分支合并
-description_zh: 将 AgentHub 中胜出的分支合并落地，归档其余分支并清理临时 git worktree。
+name_zh: "优胜分支合并"
+description_zh: >-
+  把 AgentHub 中胜出的智能体分支合并到基准分支，用 git 标签归档落选分支并清理对应工作树，保留历史提交。
 examples_zh:
-  - 使用优胜分支合并当前任务
-  - 帮我在当前项目中合并优胜分支
+  - "把 AgentHub 评估排名第一的分支合并到主分支并归档其他分支"
+  - "合并胜出分支后清理多余的工作树并生成合并摘要"
 ---
 
 # /agenthub:merge — Merge Winner

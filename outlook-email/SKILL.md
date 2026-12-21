@@ -22,11 +22,12 @@ tags:
 examples:
   - Use outlook email for this task
   - Help me apply outlook email to my current project
-name_zh: Outlook 邮件
-description_zh: 通过 Microsoft Graph API 收发与管理 Outlook 邮件，支持纯文本/HTML 邮件发送、收件箱读取、搜索与文件夹自动化。
+name_zh: "Outlook 邮件自动化"
+description_zh: >-
+  通过 Microsoft Graph API 发送、读取、搜索和管理 Outlook 邮件，支持纯文本、HTML、附件、文件夹、收件箱规则、自动回复和邮件通知 Webhook。
 examples_zh:
-  - 使用 Outlook 邮件处理此任务
-  - 帮我将 Outlook 邮件应用到当前项目中
+  - "用 Outlook 给团队发一份带附件的周报邮件"
+  - "帮我建一条收件箱规则，把客户邮件自动归档到对应文件夹"
 ---
 
 # Outlook Email

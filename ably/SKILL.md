@@ -24,13 +24,12 @@ tags:
 examples:
   - Use ably for this task
   - Help me apply ably to my current project
-name_zh: 巧妙
+name_zh: "Ably 实时消息"
 description_zh: >-
-  Ably 是一种托管实时消息传递服务：客户端通过 WebSocket
-  发布和订阅命名通道、查看谁在场、重播消息历史记录以及在连接断开后恢复。当用户要求“添加实时更新”、“向浏览器推送实时通知”、“显示谁在线”、“添加带有输入指示器的聊天室”、“推送”时使用
+  Ably 是托管实时消息平台，客户端通过 WebSocket 订阅频道、感知在线状态、回放历史消息并在断线后恢复。涵盖 ably 2.x JavaScript SDK、JWT 鉴权、presence、批量发布以及 @ably/chat 聊天 SDK。
 examples_zh:
-  - 巧妙地完成此任务
-  - 帮助我巧妙地应用于我当前的项目
+  - "用 Ably 给订单页面加实时状态推送，不要在前端暴露 API key"
+  - "用 @ably/chat 做一个带输入提示和表情回应的聊天室"
 ---
 
 # Ably — Realtime Infrastructure as a Service

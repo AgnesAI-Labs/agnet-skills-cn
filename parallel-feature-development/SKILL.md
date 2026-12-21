@@ -23,11 +23,12 @@ tags:
 examples:
   - Use parallel feature development for this task
   - Help me apply parallel feature development to my current project
-name_zh: 并行功能开发
-description_zh: 通过文件所有权划分、防冲突规则与集成模式，协调多 Agent 并行开发大型功能与不同系统层。
+name_zh: "并行功能开发"
+description_zh: >-
+  协调多智能体并行实现功能，按目录、模块或分层划分文件所有权以避免合并冲突，并设计接口契约和集成策略。
 examples_zh:
-  - 使用并行功能开发处理此任务
-  - 帮我将并行功能开发应用到当前项目
+  - "把这个全栈功能拆成几个并行工作流，并给每个智能体分配文件所有权"
+  - "两个智能体要同时实现前后端，帮我设计接口契约和分支管理方式"
 ---
 
 # Parallel Feature Development

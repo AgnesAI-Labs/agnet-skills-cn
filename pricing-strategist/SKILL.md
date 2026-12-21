@@ -21,11 +21,12 @@ tags:
 examples:
   - Use pricing strategist for this task
   - Help me apply pricing strategist to my current project
-name_zh: 定价策略师
-description_zh: 设计或调整按席位、用量、价值等定价模型，做 WTP 分析与套餐分层并给出区间。
+name_zh: "定价模型与套餐设计"
+description_zh: >-
+  在新产品或成熟产品定价时选择订阅席位、按量、价值定价、免费增值或混合模式，用 Van Westendorp 价格敏感度分析测算付费意愿，并设计 Good/Better/Best 套餐分层，输出价格区间而非单一数字。
 examples_zh:
-  - 将定价策略师用于当前任务
-  - 帮我在当前项目中应用定价策略师
+  - "新 SaaS 产品该用按席位还是按用量的定价模型？帮我测算价格区间"
+  - "我有一份 Van Westendorp 调研数据，帮我分析客户可接受的价格范围"
 ---
 
 # pricing-strategist

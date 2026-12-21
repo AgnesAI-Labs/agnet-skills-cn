@@ -22,14 +22,12 @@ tags:
 examples:
   - Use azure cosmos db for this task
   - Help me apply azure cosmos db to my current project
-name_zh: 蔚蓝宇宙db
+name_zh: "Azure Cosmos DB 数据库"
 description_zh: >-
-  Azure Cosmos DB 是 Microsoft 的全球分布式 NoSQL 数据库服务。当有人要求“设置 Cosmos
-  DB”、“使用分区键创建容器”、“使用 Python SDK 查询 Cosmos DB”、“选择一致性级别”、“添加区域”、“处理更改源”或“降低 RU
-  成本”时使用。涵盖 NoSQL API：az CLI 设置、Entra ID acce
+  使用 Azure Cosmos DB 分布式 NoSQL 数据库，涵盖 NoSQL API 的账户与容器创建、分区键设计、SQL 查询、一致性级别、更改源和吞吐量管理。
 examples_zh:
-  - 使用 azure cosmos db 执行此任务
-  - 帮助我将 azure cosmos db 应用到我当前的项目中
+  - "帮我用 Python SDK 给商店创建一个按分区键查询的订单容器"
+  - "Cosmos DB 的 RU 消耗太高，帮我看看怎么优化查询和吞吐量"
 ---
 
 # Azure Cosmos DB

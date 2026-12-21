@@ -20,13 +20,12 @@ tags:
 examples:
   - Use dvc for this task
   - Help me apply dvc to my current project
-name_zh: dvc
+name_zh: "DVC 数据版本控制"
 description_zh: >-
-  DVC（数据版本控制）跟踪 Git 旁边的大型数据集和模型，构建可重现的 ML 管道并比较实验。当用户说“版本我的数据集”、“dvc add”、“dvc
-  repro”、“跟踪 ML 实验”、“将数据推送到 S3 或 GCS”或想要从 Git 提交重现模型时使用。
+  DVC 在 Git 旁管理大型数据集和模型，构建可复现的机器学习流水线并对比实验，支持将数据推送到 S3、GCS 等远程存储。
 examples_zh:
-  - 使用 dvc 执行此任务
-  - 帮助我将 dvc 应用到我当前的项目中
+  - "用 DVC 给我的 5GB 图片数据集做版本管理，并推到 S3 给团队共享"
+  - "帮我跑三组不同学习率的 DVC 实验，比较指标后保留最好的"
 ---
 
 # DVC (Data Version Control)

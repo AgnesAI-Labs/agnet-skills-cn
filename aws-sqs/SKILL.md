@@ -21,13 +21,12 @@ tags:
 examples:
   - Use aws sqs for this task
   - Help me apply aws sqs to my current project
-name_zh: aws sqs
+name_zh: "Amazon SQS 消息队列"
 description_zh: >-
-  Amazon SQS 是 AWS 的用于解耦服务的托管消息队列。在创建标准或 FIFO 队列、添加死信队列并重新驱动失败的消息、使用 AWS CLI 或
-  boto3 批量发送和接收消息、调整可见性超时和长轮询或编写幂等队列使用者时使用。
+  使用 Amazon SQS 解耦服务，创建标准队列或 FIFO 队列、配置死信队列与重投递、批量收发消息、调整可见性超时与长轮询，并编写幂等消费者。
 examples_zh:
-  - 使用 aws sqs 执行此任务
-  - 帮助我将 aws sqs 应用到我当前的项目中
+  - "帮我建一个 FIFO 队列，保证同一客户的订单消息按顺序处理"
+  - "写一个 SQS 消费者，只有处理成功才删除消息"
 ---
 
 # AWS SQS

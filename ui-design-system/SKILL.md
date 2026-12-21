@@ -16,11 +16,12 @@ tags:
 examples:
   - Use ui design system for this task
   - Help me apply ui design system to my current project
-name_zh: UI 设计系统
-description_zh: 用于构建设计系统，包含 Design Token 生成、组件文档、响应式规范及研发交付文档。
+name_zh: "UI 设计系统搭建"
+description_zh: >-
+  搭建 UI 设计系统，包括生成设计令牌和配色、计算字体与间距比例、建立组件体系、规划响应式设计并产出开发者交接文档。
 examples_zh:
-  - 使用 UI 设计系统完成此任务
-  - 帮我将 UI 设计系统应用到当前项目
+  - "帮我生成一套包含主色阶和间距的 CSS 变量设计令牌"
+  - "给这个组件库做一份响应式规范和开发交接文档"
 ---
 
 # UI Design System

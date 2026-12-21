@@ -16,11 +16,12 @@ tags:
 examples:
   - Use rag architect for this task
   - Help me apply rag architect to my current project
-name_zh: RAG架构设计
-description_zh: 设计 RAG 检索增强流水线，确定分块大小、Embedding 模型、向量数据库与检索质量指标。
+name_zh: "RAG 管线架构设计"
+description_zh: >-
+  设计并评估生产级 RAG 管线，确定分块大小、嵌入模型层级、向量数据库和检索质量指标，强调基于真实语料和评测工具验证，而不是凭直觉选型。
 examples_zh:
-  - 使用 RAG 架构设计处理此任务
-  - 帮我将 RAG 架构设计应用到当前项目中
+  - "帮我为这批产品文档设计 RAG 管线，并评估分块大小和检索召回率"
+  - "我们准备换向量数据库，帮我比较几种方案并给出评测指标"
 ---
 
 # RAG Architect

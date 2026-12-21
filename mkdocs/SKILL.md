@@ -22,11 +22,12 @@ tags:
 examples:
   - Use mkdocs for this task
   - Help me apply mkdocs to my current project
-name_zh: MkDocs 文档站
-description_zh: 基于 Python 与 Markdown 的静态文档站生成器，配合 Material 主题配置导航搜索、GitHub Pages 部署及版本管理。
+name_zh: "MkDocs 文档站"
+description_zh: >-
+  用 Python 的 MkDocs 从 Markdown 文件和一份 mkdocs.yml 构建静态文档站点，常搭配 Material for MkDocs 主题，涵盖主题与搜索导航配置、Markdown 扩展、GitHub Pages 部署和 mike 多版本管理。
 examples_zh:
-  - 使用 MkDocs 完成此任务
-  - 帮我将 MkDocs 应用到当前项目中
+  - "帮我把 docs 目录用 MkDocs 和 Material 主题生成一个带搜索导航的文档站"
+  - "用 mike 给 MkDocs 文档配置多版本并部署到 GitHub Pages"
 ---
 
 # MkDocs — Python Documentation Generator

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use accessibility auditor for this task
   - Help me apply accessibility auditor to my current project
-name_zh: 无障碍合规审计
-description_zh: 全面审计网站无障碍（a11y）问题与 WCAG 合规性，定位并指导修复屏幕阅读器、对比度及键盘导航缺陷。
+name_zh: "网站无障碍审计"
+description_zh: >-
+  审计网站的无障碍缺陷并推动达到 WCAG 2.1 AA 合规，涵盖自动化扫描（CLI、jest-axe、Playwright）、键盘操作测试、NVDA/VoiceOver 读屏验证以及 ARIA 模式与常见修复方法。
 examples_zh:
-  - 使用无障碍合规审计完成此任务
-  - 帮我将无障碍合规审计应用到当前项目中
+  - "审计我们的官网，找出 WCAG 2.1 AA 不达标的地方并给出修复建议"
+  - "用键盘走一遍这个表单页面，检查焦点顺序和焦点陷阱问题"
 ---
 
 # Accessibility Auditor

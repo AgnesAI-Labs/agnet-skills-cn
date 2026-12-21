@@ -22,11 +22,12 @@ tags:
 examples:
   - Use folklore variant evidence for this task
   - Help me apply folklore variant evidence to my current project
-name_zh: 变异临床证据检索
-description_zh: 通过 Folklore MCP 查询 ClinGen 基因-疾病有效性断言及 GRCh38 变异文献证据。
+name_zh: "Folklore 变异证据检索"
+description_zh: >-
+  通过 Folklore Clinical Variant Interpretation MCP 检索 ClinGen 基因-疾病有效性断言，并针对单个 GRCh38 生殖系核 SNV 或简单 indel 汇总带来源的公开证据与文献，严格限定公开标识符并保留证据溯源。
 examples_zh:
-  - 使用变异临床证据检索能力完成此任务
-  - 帮我将变异临床证据检索应用到当前项目中
+  - "查一下 BRCA1 和乳腺癌的 ClinGen 基因-疾病有效性断言"
+  - "帮我检索这个 GRCh38 位点变异的公开证据和相关文献，并标明来源"
 ---
 
 # Folklore Variant Evidence

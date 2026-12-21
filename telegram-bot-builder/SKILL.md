@@ -23,14 +23,12 @@ tags:
 examples:
   - Use telegram bot builder for this task
   - Help me apply telegram bot builder to my current project
-name_zh: 电报机器人构建器
+name_zh: "Telegram 机器人开发"
 description_zh: >-
-  使用 Bot API (grammy/telegraf/python-telegram-bot) 构建 Telegram 机器人。当用户想要创建
-  Telegram 机器人、处理命令、构建内联键盘、处理回调、发送媒体、构建对话流、处理付款（Telegram
-  Stars）或创建迷你应用程序时使用。触发词：电报机器人、电报集成、电报命令
+  使用 Telegram Bot API 构建可上线的 Telegram 机器人，支持命令处理、内联键盘、回调查询、媒体发送、对话状态机、Telegram Stars 支付和 Mini Apps，推荐 grammY、python-telegram-bot 等框架。
 examples_zh:
-  - 使用电报机器人构建器来完成此任务
-  - 帮助我将电报机器人构建器应用到我当前的项目中
+  - "帮我用 grammY 写一个 Telegram 任务管理机器人，支持内联键盘和回调"
+  - "给我的 Telegram 机器人加上发送图片和群管理功能，用 webhook 部署"
 ---
 
 # Telegram Bot Builder

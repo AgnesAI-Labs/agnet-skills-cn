@@ -21,11 +21,12 @@ tags:
 examples:
   - Use stage launch for this task
   - Help me apply stage launch to my current project
-name_zh: Agent发布准备
-description_zh: 生成并校验托管Agent的API请求载荷，输出支持断点续传及自有密钥的curl启动脚本。
+name_zh: "托管 Agent 上线发布"
+description_zh: >-
+  当托管智能体的构建清单准备就绪时，生成并校验 API 载荷，并写出可中断续跑的 curl 启动脚本；脚本按顺序创建环境、智能体和会话，运行时读取用户自己的 API Key，不在聊天或文件中暴露密钥。
 examples_zh:
-  - 使用 Agent 发布准备完成此任务
-  - 帮我生成当前项目 Agent 的发布脚本与载荷
+  - "构建清单已经确认好了，帮我生成启动脚本并校验 API 载荷"
+  - "帮我检查发布前的 API Key 是否安全，然后写一份可续跑的 launch.sh"
 ---
 
 # Phase 2 — Stage → Launch

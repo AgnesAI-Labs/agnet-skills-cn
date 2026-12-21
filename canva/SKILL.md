@@ -24,14 +24,12 @@ tags:
 examples:
   - Use canva for this task
   - Help me apply canva to my current project
-name_zh: 画布
+name_zh: "Canva 设计自动化"
 description_zh: >-
-  从代理自动化 Canva — 通过 AI Connector MCP 服务器（以自然语言生成、查找、编辑、导出设计）或 Connect REST
-  API（OAuth 2.0 + PKCE、品牌模板自动填充、资产上传、导出、文件夹、评论）。使用场合：将代理连接到
-  Canva，从品牌模板和电子表格批量生成社交帖子或平台
+  通过 Canva AI Connector MCP 服务器或 Connect REST API（OAuth 2.0 + PKCE）自动化设计，支持按品牌模板批量生成、查找、编辑、导出设计，上传素材和管理文件夹、评论，适用于批量制作社媒图或演示文稿。
 examples_zh:
-  - 使用canva执行此任务
-  - 帮助我将canva应用到我当前的项目中
+  - "用 Canva 品牌模板和一份表格批量生成 240 张本地化社媒海报"
+  - "把这份设计导出成 PPTX，并把新素材上传到 Canva 账号"
 ---
 
 # Canva — Design Automation via MCP and the Connect API

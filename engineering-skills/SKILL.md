@@ -20,11 +20,12 @@ tags:
 examples:
   - Use engineering skills for this task
   - Help me apply engineering skills to my current project
-name_zh: 工程技能路由
-description_zh: 根据架构、前后端、QA、DevOps、安全、AI 或云任务匹配并加载最合适的工程技能。
+name_zh: "工程技能路由"
+description_zh: >-
+  根据任务类型找到合适的工程技能，覆盖架构、前端、后端、测试、DevOps、安全、AI/ML、数据和云，按需只加载匹配的一项。
 examples_zh:
-  - 对当前任务使用工程技能路由
-  - 帮我在当前项目中匹配工程技能
+  - "我不确定该用哪个技能来审查前端性能，帮我推荐一个"
+  - "有个后端 API 需要做安全审计，应该加载哪个工程技能"
 ---
 
 # Engineering Team Skills

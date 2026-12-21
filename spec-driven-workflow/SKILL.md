@@ -17,11 +17,12 @@ tags:
 examples:
   - Use spec driven workflow for this task
   - Help me apply spec driven workflow to my current project
-name_zh: 规范驱动开发
-description_zh: 推行先写规范后编码的流程，自动编写并校验功能 Spec、验收标准并从中提取测试用例。
+name_zh: "规格先行工作流"
+description_zh: >-
+  强制执行先写规格再编码的六阶段工作流，用 spec_generator.py 生成规格、spec_validator.py 校验，并从验收标准提取测试，保证代码可追溯到需求。
 examples_zh:
-  - 使用规范驱动开发处理此任务
-  - 帮我将规范驱动开发应用到当前项目中
+  - "这个功能先写规格再实现，帮我生成规格并校验一下"
+  - "从这份规格里提取验收测试，并检查需求是否都有覆盖"
 ---
 
 # Spec-Driven Workflow — POWERFUL

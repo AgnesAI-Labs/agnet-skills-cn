@@ -17,11 +17,12 @@ tags:
 examples:
   - Use parallel debugging for this task
   - Help me apply parallel debugging to my current project
-name_zh: 并行假设调试
-description_zh: 基于竞争性假设开展并行排查与证据收集，通过根因裁决高效定位多诱因复杂 Bug。
+name_zh: "并行假设调试"
+description_zh: >-
+  采用竞争性假设分析（ACH）方法并行调查复杂 bug 的多种可能根因，覆盖逻辑错误、数据问题、状态、集成、资源和环境等类别，收集证据并仲裁结论。
 examples_zh:
-  - 使用并行假设调试处理此任务
-  - 帮我将并行假设调试应用到当前项目
+  - "这个偶发故障有好几种可能原因，帮我并行排查并给出根因判断"
+  - "用竞争假设的方法分析这个跨模块问题，列出证据和置信度"
 ---
 
 # Parallel Debugging

@@ -20,13 +20,12 @@ tags:
 examples:
   - Use solidity for this task
   - Help me apply solidity to my current project
-name_zh: 坚固性
+name_zh: "Solidity 智能合约"
 description_zh: >-
-  Solidity 是以太坊和其他 EVM 链上智能合约的编程语言。该技能涵盖合约、ERC-20 代币、Harhat 和
-  Foundry。当用户要求创建智能合约、构建 ERC-20 代币、部署到以太坊、编写 NFT 合约或开发 DeFi 协议时使用。
+  Solidity 是以太坊和 EVM 兼容链的智能合约语言，涵盖合约结构、ERC-20 和 ERC-721 代币、安全模式，以及用 Hardhat 3 或 Foundry 构建、测试和部署。
 examples_zh:
-  - 使用 Solidity 来完成此任务
-  - 帮助我将 Solidity 应用于我当前的项目
+  - "写一个 ERC-20 代币合约并用 Hardhat 3 部署到 Sepolia"
+  - "用 Foundry 给这个 NFT 合约写测试并编译"
 ---
 
 # Solidity

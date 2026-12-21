@@ -17,11 +17,12 @@ tags:
 examples:
   - Use linkedin skills for this task
   - Help me apply linkedin skills to my current project
-name_zh: 领英增长工具集
-description_zh: 统一路由各类 LinkedIn 自然增长需求（策略、主页、内容、频率、外联与分析），先过平台合规校验，严禁自动化或爬虫。
+name_zh: "领英增长工具集"
+description_zh: >-
+  处理各类自然增长的 LinkedIn 运营请求，覆盖策略、主页、内容、发布节奏、互动和数据复盘；先按 LinkedIn 规则做合规检查再路由到对应方向，不进行自动化操作或爬取。
 examples_zh:
-  - 使用领英增长工具集完成此任务
-  - 帮我将领英增长工具集应用到当前项目
+  - "我想在 LinkedIn 上稳定涨粉，帮我判断该从主页、内容还是策略入手"
+  - "帮我检查这个领英增长计划有没有违反平台规则"
 ---
 
 # LinkedIn — Organic Presence Orchestrator

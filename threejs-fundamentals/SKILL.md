@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs fundamentals for this task
   - Help me apply threejs fundamentals to my current project
-name_zh: Three.js 基础
-description_zh: Three.js 场景搭建：场景与雾效、相机、渲染器与色调映射、动画循环、层级变换、数学计算及资源清理（支持 WebGL/WebGPU）。
+name_zh: "Three.js 基础"
+description_zh: >-
+  three.js 场景基础配置，涵盖场景与雾、透视和正交相机、渲染器与色调映射、动画循环、对象层级、变换、核心数学和资源清理，支持 WebGL 与 WebGPU/TSL。
 examples_zh:
-  - 使用 Three.js 基础完成此任务
-  - 帮我将 Three.js 基础应用到当前项目中
+  - "帮我从零搭一个 three.js 场景，配置相机、渲染器和自适应窗口大小"
+  - "three.js 渲染颜色发灰，帮我检查渲染器的色调映射设置"
 ---
 
 # Three.js Fundamentals

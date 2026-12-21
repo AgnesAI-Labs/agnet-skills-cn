@@ -22,14 +22,12 @@ tags:
 examples:
   - Use spline for this task
   - Help me apply spline to my current project
-name_zh: 样条
+name_zh: "Spline 3D 交互设计"
 description_zh: >-
-  Spline 是一种基于浏览器的 3D 设计工具，用于构建交互式场景并将其作为嵌入、Web 组件或 React、Next.js 和普通 JavaScript
-  代码发布到 Web。当用户要求将样条线场景添加到站点、嵌入 3D 英雄或产品展示、使用 @splinetool/react-spline 或
-  @splinetool/ 代码控制样条线场景时使用
+  Spline 是基于浏览器的 3D 设计工具，可将交互式 3D 场景导出为网页嵌入、Web Component 或 React、Next.js 和原生 JavaScript 代码，并通过运行时 API 控制场景。
 examples_zh:
-  - 使用样条线执行此任务
-  - 帮助我将样条曲线应用到我当前的项目中
+  - "把导出的 Spline 场景以懒加载方式嵌进 React 页面并支持点击交互"
+  - "在静态网页里嵌入 spline-viewer，加载完成后隐藏骨架屏"
 ---
 
 # Spline — 3D Design Tool for the Web

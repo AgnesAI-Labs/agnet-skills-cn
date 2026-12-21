@@ -21,11 +21,12 @@ tags:
 examples:
   - Use torchforge rl training for this task
   - Help me apply torchforge rl training to my current project
-name_zh: TorchForge训练
-description_zh: Meta开源的PyTorch原生智能体RL库，将基础设施与算法解耦，结合Monarch与TorchTitan实现清晰抽象与可扩展算法实验。
+name_zh: "TorchForge 强化学习训练"
+description_zh: >-
+  介绍 Meta 的 PyTorch 原生智能体强化学习库 torchforge，它把基础设施与算法解耦，支持 GRPO、DAPO、SAPO 等算法实验，并可结合 Monarch 与 TorchTitan 进行可扩展的分布式训练。
 examples_zh:
-  - 在这个任务中使用 torchforge 强化学习训练
-  - 帮我将 torchforge 强化学习训练应用到当前项目中
+  - "用 torchforge 写一个 GRPO 训练配置，并自定义奖励函数"
+  - "想用 torchforge 做 SFT 和 GRPO 训练，多卡环境该怎么搭？"
 ---
 
 # torchforge: PyTorch-Native Agentic RL Library

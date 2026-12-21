@@ -23,11 +23,12 @@ tags:
 examples:
   - Use nuclei scanner for this task
   - Help me apply nuclei scanner to my current project
-name_zh: Nuclei 漏洞扫描
-description_zh: 基于模板的 Web 与基础设施安全扫描器，用于在授权系统中自动化检测 CVE 漏洞、错误配置及安全风险。
+name_zh: "Nuclei 漏洞扫描"
+description_zh: >-
+  使用模板驱动的安全扫描器 Nuclei 检测 Web 应用和基础设施漏洞，支持自定义 YAML 模板、CI 集成与按严重级别输出报告，仅用于已授权目标。
 examples_zh:
-  - 使用 Nuclei 扫描器处理此任务
-  - 帮我将 Nuclei 扫描器应用到当前项目中
+  - "部署前用 Nuclei 扫一下 staging 环境有没有已知漏洞和配置错误。"
+  - "帮我写一个 Nuclei 自定义模板，检测内部 API 的未授权访问。"
 ---
 
 # Nuclei Scanner

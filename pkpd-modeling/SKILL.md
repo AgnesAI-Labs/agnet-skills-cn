@@ -27,11 +27,12 @@ tags:
 examples:
   - Use pkpd modeling for this task
   - Help me apply pkpd modeling to my current project
-name_zh: 药代/药效动力学建模
-description_zh: 开展药代动力学与药效动力学（PK/PD）建模仿真，覆盖房室模型、群体 PK、PBPK 与首次人体剂量估算。
+name_zh: "药代/药效动力学建模"
+description_zh: >-
+  药代动力学与药效动力学建模与模拟，涵盖非房室分析、房室模型与群体 PK、PK/PD 暴露-效应、TMDD、PBPK、生物等效性、异速缩放、首次人体剂量、药物相互作用预测和贝叶斯治疗药物监测。适用于分析浓度-时间数据、拟合模型和评估给药方案。
 examples_zh:
-  - 使用 PK/PD 建模能力完成此任务
-  - 帮我将 PK/PD 建模应用到当前项目中
+  - "对这份浓度-时间数据做非房室分析，算出 AUC 和半衰期"
+  - "用 Emax 模型拟合这份暴露-效应数据并估算 EC50"
 ---
 
 # Pharmacokinetic and Pharmacodynamic Modelling

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use blip 2 vision language for this task
   - Help me apply blip 2 vision language to my current project
-name_zh: BLIP-2 视觉语言
-description_zh: 连接冻结图像编码器与 LLM 的视觉语言预训练框架，支持零样本图像描述、视觉问答与图文检索。
+name_zh: "BLIP-2 视觉语言"
+description_zh: >-
+  介绍 Salesforce 的 BLIP-2 视觉语言预训练框架，结合冻结的图像编码器与大语言模型，实现图像描述、视觉问答和图文检索等零样本任务。
 examples_zh:
-  - 使用 BLIP-2 视觉语言完成此任务
-  - 帮我将 BLIP-2 视觉语言应用到当前项目中
+  - "用 BLIP-2 给这批商品图片自动生成自然语言描述"
+  - "搭建一个基于 BLIP-2 的视觉问答脚本，回答图片里有什么物体"
 ---
 
 # BLIP-2: Vision-Language Pre-training

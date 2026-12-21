@@ -18,11 +18,12 @@ tags:
 examples:
   - Use inbound lead qualifier for this task
   - Help me apply inbound lead qualifier to my current project
-name_zh: 进线线索评估
-description_zh: 基于 ICP 契合度、意向与紧迫度为表单及演示申请线索打分，自动匹配销售并生成首触建议。
+name_zh: "进线线索资格评估"
+description_zh: >-
+  分析表单填写和预约演示等进线线索，按 ICP 匹配度、意向和紧迫度打分，自动生成资格确认问题、推荐负责人并给出个性化的首次触达话术。
 examples_zh:
-  - 使用进线线索评估完成此任务
-  - 帮我将进线线索评估应用到当前项目
+  - "帮我给这批刚提交演示申请的线索打分分级，并分配给合适的销售"
+  - "根据这条表单线索生成几个资格确认问题和第一封跟进邮件"
 ---
 
 # Inbound Lead Qualifier & Router

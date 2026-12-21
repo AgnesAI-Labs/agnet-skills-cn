@@ -18,11 +18,12 @@ tags:
 examples:
   - Use full codebase migrator for this task
   - Help me apply full codebase migrator to my current project
-name_zh: 全库迁移规划
-description_zh: 利用百万上下文通读整个代码库，输出含依赖图、迁移顺序、工作量与风险评估的逐文件迁移方案。
+name_zh: "全代码库迁移规划"
+description_zh: >-
+  利用大上下文窗口通读整个代码库，生成逐文件的迁移计划，涵盖文件清单、依赖图、迁移顺序、具体改动、工作量估算和风险评估。
 examples_zh:
-  - 使用全库迁移规划完成此任务
-  - 帮我将全库迁移规划应用到当前项目
+  - "把这个 JavaScript 项目迁移到 TypeScript，先出一份逐文件迁移计划"
+  - "我们要从旧框架迁到新框架，帮我梳理依赖顺序和风险点写成 migration-plan.md"
 ---
 
 # Full Codebase Migrator

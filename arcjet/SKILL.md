@@ -20,13 +20,12 @@ tags:
 examples:
   - Use arcjet for this task
   - Help me apply arcjet to my current project
-name_zh: arcjet
+name_zh: "Arcjet 安全防护"
 description_zh: >-
-  Arcjet 的专家指南，这是开发人员优先的安全平台，作为代码优先的 SDK 提供速率限制、机器人保护、电子邮件验证和攻击检测。帮助开发人员向
-  Next.js、Node.js 和其他 JavaScript/TypeScript 应用程序添加安全层，而无需管理基础设施。
+  为 Next.js、Node.js 等 JavaScript/TypeScript 应用接入 Arcjet 安全 SDK，提供限流、机器人防护、邮箱验证和攻击检测，无需自建基础设施。
 examples_zh:
-  - 使用 arcjet 执行此任务
-  - 帮助我将 arcjet 应用到我当前的项目中
+  - "帮我在 Next.js 注册接口上接入 Arcjet 限流和机器人防护"
+  - "用 Arcjet 给这个 Express API 按 API Key 做限流，并校验用户邮箱"
 ---
 
 # Arcjet — Application Security Layer

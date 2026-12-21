@@ -16,11 +16,12 @@ tags:
 examples:
   - Use meeting analyzer for this task
   - Help me apply meeting analyzer to my current project
-name_zh: 会议发言分析
-description_zh: 分析 .vtt/.srt/.txt 或 Zoom 等会议逐字稿，统计发言占比、口头禅与回避模式并提供沟通改进辅导。
+name_zh: "会议发言分析"
+description_zh: >-
+  分析会议转录文本，统计发言占比、口头禅和回避模式，并给出沟通表达、领导力与人际互动方面的具体反馈和辅导建议。
 examples_zh:
-  - 使用会议发言分析完成此任务
-  - 帮我将会议发言分析应用到当前项目
+  - "分析我上周的 Zoom 会议记录，看看我的发言占比和口头禅"
+  - "帮我评估我在这次会议中的表达直接性和引导能力"
 ---
 
 # Meeting Insights Analyzer

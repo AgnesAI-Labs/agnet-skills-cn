@@ -23,11 +23,12 @@ tags:
 examples:
   - Use ms access for this task
   - Help me apply ms access to my current project
-name_zh: Access 数据库
-description_zh: 构建与管理 Microsoft Access 数据库、查询、窗体、报表与 VBA 宏，支持 .accdb 读取及向 Web/SQL Server 迁移。
+name_zh: "Microsoft Access 数据库"
+description_zh: >-
+  构建和管理 Microsoft Access 数据库、查询、窗体、报表和 VBA 自动化，涵盖表设计与关系、Access SQL、读取 .accdb/.mdb 文件，以及迁移到 SQL Server、Dataverse 或其他数据库。
 examples_zh:
-  - 使用 Microsoft Access 完成此任务
-  - 帮我将 Microsoft Access 应用到当前项目中
+  - "帮我用 Access 设计一个订单管理数据库，包含表关系、查询和录入窗体"
+  - "写个 VBA 宏按月生成销售报表并导出 PDF"
 ---
 
 # Microsoft Access

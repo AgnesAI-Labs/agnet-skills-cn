@@ -21,11 +21,12 @@ tags:
 examples:
   - Use zabbix for this task
   - Help me apply zabbix to my current project
-name_zh: Zabbix 监控
-description_zh: 企业级开源基础设施监控平台，涵盖 Zabbix Server 部署、主机监控、自定义模板、触发器表达式及 JSON-RPC API。
+name_zh: "Zabbix 基础设施监控"
+description_zh: >-
+  Zabbix 是开源企业级基础设施监控平台，支持通过模板、触发器、低级别发现规则和 JSON-RPC API 配置监控。适用于部署 Zabbix Server、安装 Agent 2、编写自定义模板与触发器表达式以及主机自动发现和注册。
 examples_zh:
-  - 使用 zabbix 完成此任务
-  - 帮我将 zabbix 应用到当前项目
+  - "帮我用 Docker 部署 Zabbix Server 和 Agent 2，并接入一台新主机"
+  - "通过 Zabbix API 创建自定义模板和触发器，主机宕机超过 5 分钟就告警"
 ---
 
 # Zabbix

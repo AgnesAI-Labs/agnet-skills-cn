@@ -18,11 +18,12 @@ tags:
 examples:
   - Use aeon for this task
   - Help me apply aeon to my current project
-name_zh: aeon 时序机器学习
-description_zh: 使用 aeon 处理时间序列分类、回归、聚类、预测、异常检测、分割与相似性搜索等机器学习任务。
+name_zh: "Aeon 时序机器学习"
+description_zh: >-
+  Aeon 是兼容 scikit-learn 的 Python 时间序列机器学习工具包，覆盖分类、回归、聚类、预测、异常检测、分段和相似性搜索，以及特征提取、距离度量与基准评测。适用于单变量和多变量时序分析。
 examples_zh:
-  - 在当前任务中使用 aeon 时序机器学习
-  - 帮我将 aeon 时序机器学习应用到当前项目中
+  - "用 Aeon 对这批传感器时间序列做分类，并比较几种算法的准确率"
+  - "帮我用 Aeon 做时间序列异常检测，标出设备数据里的异常片段"
 ---
 
 # Aeon Time Series Machine Learning

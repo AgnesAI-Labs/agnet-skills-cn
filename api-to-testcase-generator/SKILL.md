@@ -27,11 +27,12 @@ tags:
 examples:
   - Use api to testcase generator for this task
   - Help me apply api to testcase generator to my current project
-name_zh: API 测试生成
-description_zh: 根据 OpenAPI/Swagger、Postman 集合或 HTTP 请求示例自动生成全面的 REST API 测试用例。
+name_zh: "API 转测试用例"
+description_zh: >-
+  根据 OpenAPI/Swagger 规范、Postman 集合或接口描述自动生成测试用例，覆盖正常路径、边界值、错误处理和鉴权场景，支持 pytest、Jest、JUnit、Newman、k6 等框架。
 examples_zh:
-  - 请使用 API 测试生成完成此任务
-  - 帮我将 API 测试生成应用到当前项目中
+  - "把这份 Swagger 文档转成 pytest 测试用例，覆盖正常和异常参数"
+  - "根据这个 Postman 集合生成 Jest 接口测试，包括边界值和鉴权测试"
 ---
 
 # API-to-Test Case Generator

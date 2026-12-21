@@ -17,11 +17,12 @@ tags:
 examples:
   - Use epic design for this task
   - Help me apply epic design to my current project
-name_zh: 电影级动效设计
-description_zh: 在编码前为着陆页或滚动交互设计视差、叙事滚动与 Apple 风格 2.5D 动效方案。
+name_zh: "电影级网页动效设计"
+description_zh: >-
+  为落地页、首屏和滚动驱动网页设计电影感视觉，使用视差、滚动叙事、层叠分区和文字显现等 2.5D 技巧，纯 CSS 与 JS 实现，无需 WebGL。
 examples_zh:
-  - 对当前任务使用电影级动效设计
-  - 帮我在当前项目中应用电影级动效设计
+  - "帮我给这个产品落地页做电影级的滚动动效，包含视差和文字渐显"
+  - "用现有图片素材做一个类似 Apple 产品页的沉浸式首屏"
 ---
 
 # Epic Design Skill

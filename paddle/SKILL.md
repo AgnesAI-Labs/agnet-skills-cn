@@ -22,11 +22,12 @@ tags:
 examples:
   - Use paddle for this task
   - Help me apply paddle to my current project
-name_zh: Paddle 订阅支付
-description_zh: SaaS 代收付（MoR）支付平台，自动处理全球收款、订阅计费、增值税与发票合规，支持 Checkout 与 Webhook 集成。
+name_zh: "Paddle 订阅计费"
+description_zh: >-
+  Paddle 是记录商户模式的支付平台，代为处理结账、订阅、税费和发票，可用于接入 Paddle Checkout、处理 Webhook 并构建 SaaS 订阅计费系统。
 examples_zh:
-  - 使用 Paddle 处理此任务
-  - 帮我将 Paddle 应用到当前项目中
+  - "在 Next.js 应用里用 Paddle Billing 卖 Pro 订阅，先在沙箱测试"
+  - "帮我接入 Paddle Webhook，同步用户订阅状态并生成客户门户管理链接"
 ---
 
 # Paddle

@@ -24,12 +24,12 @@ tags:
 examples:
   - Use tdd for this task
   - Help me apply tdd to my current project
-name_zh: tdd
+name_zh: "测试驱动开发"
 description_zh: >-
-  指南使用红绿重构循环构建功能或修复错误测试优先：同意一系列行为，编写一个失败的测试，用最少的代码使其通过，在绿色时进行整理，重复。涵盖通过失败的测试重现错误、在更改之前确定未经测试的遗留代码以及选择用测试替身替换的内容。
+  按红-绿-重构循环以测试先行方式开发功能或修复缺陷，涵盖编写失败测试、最小实现通过、重构清理，以及为遗留代码补测试和选择测试替身。
 examples_zh:
-  - 使用 tdd 执行此任务
-  - 帮助我将 tdd 应用到我当前的项目中
+  - "用 TDD 方式实现这个价格计算函数，先写失败的测试"
+  - "修复这个 bug 之前先写一个能复现问题的回归测试"
 ---
 
 # Test-Driven Development

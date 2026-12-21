@@ -22,11 +22,12 @@ tags:
 examples:
   - Use awq quantization for this task
   - Help me apply awq quantization to my current project
-name_zh: AWQ 4位量化
-description_zh: 激活感知权重量化（AWQ），实现4-bit LLM压缩与3倍推理加速且几乎无损，适用于显存受限下部署7B-70B指令微调或多模态模型。
+name_zh: "AWQ 4 位量化"
+description_zh: >-
+  激活感知权重量化方法，可在几乎不损失精度的前提下将大语言模型压缩到 4 位并提升约 3 倍推理速度，适合显存受限的 7B 到 70B 模型部署。
 examples_zh:
-  - 在这个任务中使用 AWQ 量化
-  - 帮我将 AWQ 量化应用到当前项目中
+  - "帮我把这个 13B 模型用 AWQ 量化成 4 位，部署到 24G 显存的卡上"
+  - "用 vLLM 加载 AWQ 量化模型时应该选哪个 kernel 后端"
 ---
 
 # AWQ (Activation-aware Weight Quantization)

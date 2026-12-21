@@ -16,11 +16,12 @@ tags:
 examples:
   - Use contract analyzer for this task
   - Help me apply contract analyzer to my current project
-name_zh: 合同条款分析
-description_zh: 审阅合同以识别风险条款、提取核心条件并对比标准条款，标记异常约定。
+name_zh: "合同条款分析"
+description_zh: >-
+  审查合同中的风险条款，提取关键条款并与标准条款对比，标记异常约定并给出谈判建议，适用于各类协议评估。
 examples_zh:
-  - 使用合同条款分析完成此任务
-  - 帮我将合同条款分析应用到当前项目
+  - "帮我看看这份 NDA 里有没有对我不利的条款"
+  - "分析一下这份自由职业合同，重点看知识产权和终止条款"
 ---
 
 # Contract Analyzer

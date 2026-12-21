@@ -23,14 +23,12 @@ tags:
 examples:
   - Use convex for this task
   - Help me apply convex to my current project
-name_zh: 凸面
+name_zh: "Convex 响应式后端"
 description_zh: >-
-  Convex 是一个反应式后端，其中数据库、服务器功能和文件存储都是用 TypeScript 编写的，查询结果在每个连接的客户端中实时更新。构建
-  Convex 应用程序时使用：架构和索引、查询、突变和操作、React 中的 useQuery 和
-  useMutation、身份验证、分页、文件上传、计划函数和 cron 作业
+  Convex 是响应式后端平台，数据库、服务端函数和文件存储都用 TypeScript 编写，查询结果实时更新到所有客户端。覆盖 schema 与索引、query/mutation/action、React 集成、认证、分页、文件上传、定时任务和全文与向量搜索。
 examples_zh:
-  - 使用凸函数来完成此任务
-  - 帮助我将凸应用到我当前的项目中
+  - "帮我在 Convex 里建一个带索引的聊天消息表，并写一个实时更新的 useQuery 列表"
+  - "用 Convex 实现一个支持全文搜索的客服文章检索，给出 schema 和查询函数"
 ---
 
 # Convex

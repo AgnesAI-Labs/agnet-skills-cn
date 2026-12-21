@@ -16,11 +16,12 @@ tags:
 examples:
   - Use puppeteer skill for this task
   - Help me apply puppeteer skill to my current project
-name_zh: Puppeteer 测试
-description_zh: 生成用于浏览器自动化、网页抓取及 PDF 生成的 Puppeteer 脚本。
+name_zh: "Puppeteer 脚本生成"
+description_zh: >-
+  生成用于浏览器自动化、网页抓取和 PDF 导出的 Puppeteer 脚本，涵盖页面导航、等待策略、截图与 PDF、网络拦截以及云端运行模式。
 examples_zh:
-  - 请使用 Puppeteer 测试完成此任务
-  - 帮我将 Puppeteer 测试应用到当前项目中
+  - "生成一个 Puppeteer 脚本，登录后台后把订单页导出成 PDF"
+  - "写个 Puppeteer 脚本抓取这个列表页，并拦截图片请求加快速度"
 ---
 
 # Puppeteer Automation Skill

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use qiime2 amplicon for this task
   - Help me apply qiime2 amplicon to my current project
-name_zh: QIIME2扩增子分析
-description_zh: 将双端16S扩增子测序数据转为QIIME 2 ASV与物种分类并保留溯源，检查FASTQ清单、引物方向、序列重叠与分类器选型。
+name_zh: "QIIME 2 扩增子分析"
+description_zh: >-
+  将双端 16S 扩增子测序数据导入 QIIME 2，用 DADA2 去噪生成 ASV 表和物种分类结果并保留产物溯源，同时检查引物方向、修剪后重叠预测、样本 ID 和运行版本，指导选择兼容的分类器。
 examples_zh:
-  - 在这个任务中使用 QIIME 2 扩增子分析
-  - 帮我将 QIIME 2 扩增子分析应用到当前项目中
+  - "帮我把这批双端 16S FASTQ 导入 QIIME 2，用 DADA2 去噪并生成 ASV 表"
+  - "这批样本的引物已经切掉了，还能直接用这个流程跑吗"
 ---
 
 # QIIME 2 paired-end 16S amplicons

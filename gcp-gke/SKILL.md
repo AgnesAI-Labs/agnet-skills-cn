@@ -21,14 +21,12 @@ tags:
 examples:
   - Use gcp gke for this task
   - Help me apply gcp gke to my current project
-name_zh: gcp gke
+name_zh: "GKE Kubernetes 集群运维"
 description_zh: >-
-  使用 Autopilot 作为黄金路径来配置和操作生产就绪的 Google Kubernetes Engine (GKE) 集群。涵盖 Autopilot
-  与标准、私有集群、工作负载身份、自动扩展、用于 AI 推理的 GPU/TPU 节点池、Spot VM 的成本优化以及通过托管 Prometheus
-  进行的可观察性。
+  创建和运维生产级 Google Kubernetes Engine 集群，优先使用 Autopilot，覆盖私有集群、Workload Identity、自动扩缩、GPU/TPU 节点池和成本优化。
 examples_zh:
-  - 使用 gcp gke 执行此任务
-  - 帮助我将 gcp gke 应用到我当前的项目中
+  - "帮我用 Autopilot 建一个生产 GKE 私有集群并配置 Workload Identity"
+  - "在 Spot L4 节点上部署一个 vLLM 推理服务，顺便开启托管 Prometheus 监控"
 ---
 
 # GCP Google Kubernetes Engine (GKE)

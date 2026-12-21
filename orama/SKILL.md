@@ -23,11 +23,12 @@ tags:
 examples:
   - Use orama for this task
   - Help me apply orama to my current project
-name_zh: Orama 搜索引擎
-description_zh: 进程内 JS/TS 搜索引擎，无需外部服务即可在浏览器、服务端或边缘节点实现全文、向量及混合检索与拼写容错。
+name_zh: "Orama 进程内搜索引擎"
+description_zh: >-
+  Orama 是面向 JavaScript 和 TypeScript 的进程内搜索引擎，零依赖，支持全文检索、向量检索和混合检索，可直接运行在浏览器、服务端或边缘环境，无需外部搜索服务。
 examples_zh:
-  - 使用 Orama 处理此任务
-  - 帮我将 Orama 应用到当前项目中
+  - "给文档站加上 Orama 客户端全文搜索，要支持拼写容错和分面筛选"
+  - "用 Orama 实现不依赖数据库的向量检索，并支持把索引保存到文件"
 ---
 
 # Orama — Full-Text & Vector Search Engine

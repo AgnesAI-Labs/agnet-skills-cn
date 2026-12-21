@@ -17,11 +17,12 @@ tags:
 examples:
   - Use compliance os for this task
   - Help me apply compliance os to my current project
-name_zh: 多框架合规统筹
-description_zh: 同时推进多项合规框架时使用，识别适用框架、控制重叠点并生成模拟审计与证据清单。
+name_zh: "多框架合规统筹"
+description_zh: >-
+  同时管理多个合规框架时使用，判断哪些框架适用、控制项在哪里重叠，并生成模拟审计、统一证据清单和审计日历。
 examples_zh:
-  - 将多框架合规统筹用于当前任务
-  - 帮我在当前项目中应用多框架合规统筹
+  - "我们准备同时做 SOC2 和 ISO 27001，帮我看看哪些控制项可以复用"
+  - "帮我生成一份多框架统一的证据收集清单"
 ---
 
 # Compliance OS — Meta-Orchestrator

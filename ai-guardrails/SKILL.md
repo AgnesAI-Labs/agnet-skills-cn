@@ -22,13 +22,12 @@ tags:
 examples:
   - Use ai guardrails for this task
   - Help me apply ai guardrails to my current project
-name_zh: 人工智能护栏
+name_zh: "LLM 应用安全护栏"
 description_zh: >-
-  为 Python 中的 LLM 应用程序添加安全护栏：提示注入检查、用于系统提示泄漏的金丝雀令牌、OpenAI 审核、PII 编辑、Pydantic
-  输出验证、速率和令牌限制以及 RAG 答案的接地检查。在向聊天机器人添加安全层、检测提示注入、过滤有害内容、验证时使用
+  为 Python 大语言模型应用添加安全层，包括提示注入检测、系统提示泄露金丝雀令牌、OpenAI 内容审核、PII 脱敏、Pydantic 输出校验、速率与 token 限制以及 RAG 回答的依据核验。
 examples_zh:
-  - 使用人工智能护栏来完成此任务
-  - 帮我将人工智能护栏应用到我当前的项目中
+  - "给这个客服聊天机器人加上提示注入检测、敏感信息脱敏和输出 Schema 校验"
+  - "检查我们的 RAG 回答有没有脱离检索资料胡编，并配一个金丝雀令牌防系统提示泄露"
 ---
 
 # AI Guardrails

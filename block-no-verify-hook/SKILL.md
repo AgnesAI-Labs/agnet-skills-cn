@@ -18,11 +18,12 @@ tags:
 examples:
   - Use block no verify hook for this task
   - Help me apply block no verify hook to my current project
-name_zh: 拦截跳过 Hook
-description_zh: 配置 PreToolUse Hook，阻止 AI 代理使用 --no-verify 等参数绕过 Git pre-commit 质量门禁。
+name_zh: "拦截 Git 跳过检查 Hook"
+description_zh: >-
+  配置 PreToolUse Hook，拦截 AI 代理在 git 提交时使用 --no-verify 等绕过标志，确保 pre-commit 代码质量检查不被跳过。
 examples_zh:
-  - 使用拦截跳过 Hook 处理此任务
-  - 帮我将拦截跳过 Hook 应用到当前项目
+  - "帮我在 Claude Code 里配一个 Hook，禁止提交时用 --no-verify 跳过检查"
+  - "把这个拦截绕过标志的配置写到全局设置里，所有项目生效"
 ---
 
 # Block No-Verify Hook

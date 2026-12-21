@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork invoice chaser for this task
   - Help me apply cowork invoice chaser to my current project
-name_zh: 应收账款催收
-description_zh: 基于发票与回款记录生成 AR 账龄报告，按逾期天数分级起草催款邮件并支持每周定时跟进。
+name_zh: "应收账款催收"
+description_zh: >-
+  根据发票和付款记录生成应收账款账龄报告，按发票账龄和客户关系起草逐级升级的催款邮件，可作为每周定时任务运行，避免逾期超过 30 天被遗漏。
 examples_zh:
-  - 使用应收账款催收完成此任务
-  - 帮我将应收账款催收应用到当前项目
+  - "根据这些发票和银行流水生成一份应收账款账龄表，列出谁还没付款"
+  - "给逾期 30 天以上的客户起草不同语气的催款邮件，已付款的不要发"
 ---
 
 # Cowork Invoice Chaser

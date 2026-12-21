@@ -23,13 +23,12 @@ tags:
 examples:
   - Use job queue for this task
   - Help me apply job queue to my current project
-name_zh: 作业队列
+name_zh: "作业队列"
 description_zh: >-
-  使用 BullMQ、Celery 或 Sidekiq 构建作业队列和后台工作系统。当您需要从请求处理程序中卸载缓慢的任务时使用 - 电子邮件发送、PDF
-  生成、图像处理、数据导出或任何需要超过几百毫秒的工作。涵盖作业优先级、并发控制、计划作业、进度跟踪、
+  使用 BullMQ、Celery 或 Sidekiq 构建后台任务队列和 Worker 系统，支持任务优先级、并发控制、定时任务、进度追踪和优雅关闭。
 examples_zh:
-  - 使用作业队列执行此任务
-  - 帮助我将作业队列应用到我当前的项目
+  - "帮我用 BullMQ 搭一个 PDF 报告生成的后台任务队列"
+  - "用 Celery 实现图片处理流水线，支持重试和并发控制"
 ---
 
 # Job Queue

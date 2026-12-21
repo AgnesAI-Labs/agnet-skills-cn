@@ -22,13 +22,12 @@ tags:
 examples:
   - Use differentiation schemes for this task
   - Help me apply differentiation schemes to my current project
-name_zh: 差异化方案
+name_zh: "数值微分格式选择"
 description_zh: >-
-  选择并应用 PDE 和 ODE 离散化的数值微分方案 - 以任意阶数和精度生成有限差分模板，在中心法、逆风法、紧凑 (Pade)
-  和谱方法之间进行选择，处理边界模板并估计截断误差缩放。在离散空间导数时使用，选择一个方案
+  为 PDE 和 ODE 离散化选择和生成数值微分格式，包括任意阶精度有限差分模板、中心/迎风/紧致/谱方法比较、边界模板处理以及截断误差阶估计。
 examples_zh:
-  - 使用微分方案来完成此任务
-  - 帮助我将微分方案应用到我当前的项目中
+  - "扩散方程要离散二阶导数，帮我选一个合适的差分格式并生成模板。"
+  - "我的对流方程数值解太耗散了，帮我比较几种格式的色散和耗散特性。"
 ---
 
 # Differentiation Schemes

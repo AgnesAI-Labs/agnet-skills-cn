@@ -23,14 +23,12 @@ tags:
 examples:
   - Use copilotkit for this task
   - Help me apply copilotkit to my current project
-name_zh: 副驾驶套件
+name_zh: "CopilotKit 应用内 AI 助手"
 description_zh: >-
-  CopilotKit 是一个开源框架，用于将 AI 代理放入 React
-  应用程序中：聊天侧边栏或弹出窗口、代理可以在浏览器或服务器上调用的工具、与代理共享的应用程序状态以及人机交互批准。当用户要求将 AI 助手或聊天侧边栏添加到
-  React 或 Next.js 应用程序时使用，让代理读取应用程序状态或三
+  CopilotKit 是开源框架，用于在 React 应用中嵌入 AI 智能体：聊天侧边栏或弹窗、浏览器端与服务端工具调用、共享应用状态和人工审批，可接入 LangGraph 等 AG-UI 智能体，并支持从 v1 迁移到 v2 API。
 examples_zh:
-  - 使用 copilotkit 执行此任务
-  - 帮助我将 copilotkit 应用到我当前的项目中
+  - "给这个 Next.js 应用加一个能读取当前页面数据并创建任务的 CopilotKit 聊天侧边栏"
+  - "帮我把 CopilotKit v1 的 useCopilotAction 代码迁移到 v2 API"
 ---
 
 # CopilotKit — In-App AI Copilots for React

@@ -24,11 +24,12 @@ tags:
 examples:
   - Use medusa for this task
   - Help me apply medusa to my current project
-name_zh: Medusa 电商
-description_zh: 基于 Node.js、TypeScript 与 PostgreSQL 的开源无头电商平台，通过 REST API 提供商品、购物车、订单及支付管理。
+name_zh: "Medusa 电商后端"
+description_zh: >-
+  Medusa 开源无头电商平台开发指南，基于 Node.js 与 PostgreSQL，覆盖商品、购物车、结账、Stripe 支付、自定义 API 路由和 Next.js 店面。
 examples_zh:
-  - 使用 Medusa 完成此任务
-  - 帮我将 Medusa 应用到当前项目中
+  - "用 Medusa v2 搭建电商后端并接入 Stripe 支付"
+  - "从 Shopify 迁移到自托管的 Medusa 商城，包括商品和订单数据"
 ---
 
 # Medusa

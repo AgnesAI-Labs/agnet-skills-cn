@@ -16,11 +16,12 @@ tags:
 examples:
   - Use sow generator for this task
   - Help me apply sow generator to my current project
-name_zh: 工作说明书生成
-description_zh: 根据项目简报生成专业SOW工作说明书，明确项目范围、交付物与里程碑节点。
+name_zh: "工作说明书生成"
+description_zh: >-
+  根据项目简报生成面向客户的专业工作说明书（SOW），包含项目范围、交付物、里程碑、定价模式和法律条款等完整章节，可直接用于评审。
 examples_zh:
-  - 使用工作说明书生成完成此任务
-  - 帮我将工作说明书生成应用到当前项目中
+  - "根据这份项目简报生成一份面向客户的工作说明书"
+  - "帮我把咨询项目的范围、交付物、里程碑和报价整理成 SOW"
 ---
 
 # Statement of Work Generator

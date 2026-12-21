@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pymoo for this task
   - Help me apply pymoo to my current project
-name_zh: pymoo 多目标优化
-description_zh: 使用 pymoo 求解与验证单目标、多目标及超多目标优化问题，支持 NSGA-II/III 与 Pareto 前沿分析。
+name_zh: "pymoo 多目标优化"
+description_zh: >-
+  使用 pymoo 求解单目标、多目标和超多目标优化问题，涵盖 NSGA-II/III、MOEA/D、约束处理、Pareto 前沿近似、参考方向及 ZDT/DTLZ 基准测试。
 examples_zh:
-  - 使用 pymoo 完成此任务
-  - 帮我将 pymoo 应用到当前项目中
+  - "用 pymoo 的 NSGA-II 求解这个带约束的双目标优化问题"
+  - "帮我选一个适合 4 个以上目标的 pymoo 算法并画出 Pareto 前沿"
 ---
 
 # Pymoo - Multi-Objective Optimization in Python

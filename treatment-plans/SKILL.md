@@ -18,11 +18,12 @@ tags:
 examples:
   - Use treatment plans for this task
   - Help me apply treatment plans to my current project
-name_zh: 治疗计划文档规范
-description_zh: 在授权医师确认临床决策后，对本地治疗计划文档进行格式化与结构化校验，支持来源溯源、干预记录、目标检查点与发布门禁。
+name_zh: "治疗计划文档格式化"
+description_zh: >-
+  仅对已由持证专业人员作出并核验的临床决策进行本地治疗计划文档的格式化与结构校验，涵盖来源追溯、干预记录、目标与检查点、共同决策记录和发布门槛，不用于任何临床决策或诊断建议。
 examples_zh:
-  - 在这个任务中使用治疗计划文档规范
-  - 帮我将治疗计划文档规范应用到当前项目中
+  - "把医生已确认的这份治疗方案按规范整理成带来源追溯的文档"
+  - "检查我整理的治疗计划文档结构是否完整，是否符合发布前校验要求"
 ---
 
 # Treatment-Plan Documentation

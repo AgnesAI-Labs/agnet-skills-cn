@@ -21,14 +21,12 @@ tags:
 examples:
   - Use hoppscotch for this task
   - Help me apply hoppscotch to my current project
-name_zh: 跳房子
+name_zh: "Hoppscotch API 测试"
 description_zh: >-
-  Hoppscotch 是一个开源 API 客户端，用于从浏览器、桌面应用程序或自托管服务器发送和测试
-  REST、GraphQL、WebSocket、SSE、Socket.IO 和 MQTT 请求。当用户要求测试或调试 API
-  端点、将请求组织到集合中、使用hopp CLI 在 CI 中运行 API 测试、自托管 Hoppscotch 或查找开源时使用
+  Hoppscotch 是开源 API 客户端，可在浏览器、桌面端或自托管服务器上发送和测试 REST、GraphQL、WebSocket、SSE、Socket.IO 和 MQTT 请求，并支持集合、环境与 CLI 自动化。
 examples_zh:
-  - 使用跳房子来完成此任务
-  - 帮助我将跳房子应用到我当前的项目中
+  - "用 hopp CLI 在每次部署前对订单接口做冒烟测试"
+  - "帮我们在自己的服务器上部署 Hoppscotch 供团队使用"
 ---
 
 # Hoppscotch

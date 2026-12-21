@@ -21,14 +21,12 @@ tags:
 examples:
   - Use jest for this task
   - Help me apply jest to my current project
-name_zh: 开玩笑
+name_zh: "Jest 测试框架"
 description_zh: >-
-  Jest 是 OpenJS 基金会的一种 JavaScript 和 TypeScript
-  测试框架，它将测试运行器、断言、模拟、快照和代码覆盖率捆绑在一个包中。当您需要编写单元测试、模拟模块或计时器、测试异步代码、强制覆盖率阈值、在监视模式下运行测试或将
-  Jest 连接到 Node.js、React 的 CI 时，请使用它
+  Jest 是 OpenJS 基金会维护的 JavaScript 和 TypeScript 测试框架，集成测试运行器、断言、Mock、快照和覆盖率统计，可用于 Node.js、React 或 TypeScript 项目。
 examples_zh:
-  - 使用 jest 执行此任务
-  - 帮助我将笑话应用到我当前的项目中
+  - "给我的 TypeScript API 配置 Jest，覆盖率低于 80% 时让 CI 失败"
+  - "帮我测试一个使用了 setTimeout 的函数，不想真的等待"
 ---
 
 # Jest — JavaScript Testing Framework

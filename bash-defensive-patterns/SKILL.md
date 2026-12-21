@@ -17,11 +17,12 @@ tags:
 examples:
   - Use bash defensive patterns for this task
   - Help me apply bash defensive patterns to my current project
-name_zh: Bash 防御式编程
-description_zh: 掌握生产级防御式 Bash 编程技巧，编写高容错、安全可靠的 Shell 脚本与 CI/CD 流水线。
+name_zh: "Bash 防御式编程"
+description_zh: >-
+  讲解防御式 Bash 编程模式，涵盖错误处理、安全最佳实践和容错设计，适合编写生产级 shell 脚本、CI/CD 流水线和系统运维工具。
 examples_zh:
-  - 在当前任务中使用 Bash 防御式编程
-  - 帮我将 Bash 防御式编程应用到当前项目中
+  - "帮我写一个部署脚本，出错就立即停止并清理临时文件"
+  - "我的 CI 脚本遇到空变量会误删文件，怎么加上安全防护"
 ---
 
 # Bash Defensive Patterns

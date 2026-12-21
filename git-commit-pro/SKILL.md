@@ -20,13 +20,12 @@ tags:
 examples:
   - Use git commit pro for this task
   - Help me apply git commit pro to my current project
-name_zh: git 提交专业版
+name_zh: "Git 规范提交信息"
 description_zh: >-
-  按照传统提交标准编写结构良好的 git
-  提交消息。当用户要求提交更改、编写提交消息、暂存和提交、改进提交消息或遵循提交约定时使用。分析差异以生成准确、有意义的提交消息。
+  分析暂存区的实际改动，按 Conventional Commits 规范生成提交信息，准确说明改了什么以及为什么改，并指导如何挑选文件、执行提交和验证结果。
 examples_zh:
-  - 使用 git commit pro 完成此任务
-  - 帮助我将 git commit pro 应用到我当前的项目中
+  - "根据暂存区的改动写一条规范的 Conventional Commits 提交信息并提交。"
+  - "这条提交信息太含糊了，改成符合规范、说清改动和原因的写法。"
 ---
 
 # Git Commit Pro

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use microsoft word for this task
   - Help me apply microsoft word to my current project
-name_zh: Word 文档处理
-description_zh: 使用 python-docx 和 docxtpl 以编程方式生成和编辑 .docx 文档，支持模板填充、邮件合并、表格插入及文本提取。
+name_zh: "Word 文档生成"
+description_zh: >-
+  使用 python-docx、docxtpl 和 Microsoft Graph API 以编程方式创建、编辑 Word 文档，支持模板填充、邮件合并和文本表格提取。
 examples_zh:
-  - 使用 Word 文档处理完成此任务
-  - 帮我将 Word 文档处理应用到当前项目中
+  - "用 python-docx 生成一份带表格和图表的季度业务报告"
+  - "根据 CSV 名单批量填充 Word 模板，生成个性化录用通知"
 ---
 
 # Microsoft Word

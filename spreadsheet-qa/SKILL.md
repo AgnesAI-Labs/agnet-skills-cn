@@ -26,11 +26,12 @@ tags:
 examples:
   - Use spreadsheet qa for this task
   - Help me apply spreadsheet qa to my current project
-name_zh: 表格数据问答
-description_zh: 针对CSV/XLSX等业务导出数据提供可审计问答，自动排查重复键、文本数字与日期异常。
+name_zh: "表格数据问答"
+description_zh: >-
+  针对用户自己的 CSV、TSV 或 XLSX 数据导出准确回答业务问题，先剖析数据特征再明确指标口径，用 SQL 或 pandas 计算并核对总数，附上查询和筛选证据。
 examples_zh:
-  - 使用表格数据问答完成此任务
-  - 帮我将表格数据问答应用到当前项目中
+  - "这个 Shopify 导出表里上个月的总销售额是多少"
+  - "按客户统计这份 CRM 导出数据的订单数，并说明口径和筛选条件"
 ---
 
 # Spreadsheet QA

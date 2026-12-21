@@ -25,13 +25,12 @@ tags:
 examples:
   - Use swiftui ui patterns for this task
   - Help me apply swiftui ui patterns to my current project
-name_zh: swiftui ui 模式
+name_zh: "SwiftUI 界面模式"
 description_zh: >-
-  从一小组经过验证的模式构建 SwiftUI 屏幕和应用程序结构：谁拥有每个状态、选项卡和导航堆栈应用程序
-  shell、枚举驱动的路线和工作表、具有显式阶段的异步加载、可搜索列表、表单和每个状态的预览。说明每个 API 的最低操作系统，并给出较旧目标的后备方案。
+  用一组经过验证的模式搭建 SwiftUI 界面与应用结构，包括状态归属、TabView 与 NavigationStack 导航、枚举路由与弹窗、异步加载阶段、搜索列表和预览。
 examples_zh:
-  - 使用 swiftui ui 模式来完成此任务
-  - 帮助我将 swiftui ui 模式应用到我当前的项目中
+  - "用 SwiftUI 搭一个带 TabView 和 NavigationStack 的应用外壳"
+  - "列表里点击一行弹出 sheet，并处理加载和错误状态"
 ---
 
 # SwiftUI UI Patterns

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use shadcn ui for this task
   - Help me apply shadcn ui to my current project
-name_zh: shadcn ui
+name_zh: "shadcn/ui 组件库"
 description_zh: >-
-  shadcn/ui 是可访问的 React 组件的集合（基于 Radix UI 或 Base UI 和 Tailwind CSS 构建），您可以使用 CLI
-  将其作为源代码添加到项目中，而不是作为依赖项安装。当用户要求“添加 shadcn”、“设置 shadcn/ui”、“添加 shadcn
-  对话框、表单、数据表、命令面板或 toast”、“自定义 shadcn 组件”时使用
+  shadcn/ui 是以源码形式添加到项目中的无障碍 React 组件集合，基于 Radix UI 或 Base UI 与 Tailwind CSS，通过 CLI 安装 dialog、表单、数据表格、命令面板等组件并按需定制。
 examples_zh:
-  - 使用 shadcn ui 执行此任务
-  - 帮助我将 shadcn ui 应用到我当前的项目中
+  - "给这个 Next.js 项目初始化 shadcn/ui 并添加一个确认对话框"
+  - "用 shadcn 的 Data Table 组件实现带排序和筛选的用户列表"
 ---
 
 # shadcn/ui

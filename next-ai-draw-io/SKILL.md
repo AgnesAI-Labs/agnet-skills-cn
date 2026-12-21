@@ -23,11 +23,12 @@ tags:
 examples:
   - Use next ai draw io for this task
   - Help me apply next ai draw io to my current project
-name_zh: Draw.io AI绘图
-description_zh: 让 AI 在实时浏览器画布中绘制与编辑 draw.io 图表，支持手动调整、版本撤销及导出 .drawio、PNG 与 SVG。
+name_zh: "Next AI Draw.io 绘图"
+description_zh: >-
+  让 AI 智能体在实时浏览器画布上绘制和编辑 draw.io 图表，支持人工手动调整、版本与撤销，并可导出为 .drawio、PNG 或 SVG，也可为编码代理安装对应 MCP 服务器。
 examples_zh:
-  - 使用 next-ai-draw-io 处理此任务
-  - 帮我将 next-ai-draw-io 应用到当前项目中
+  - "用 draw.io 画出这个仓库的整体架构图并导出成 PNG"
+  - "把 @next-ai-drawio/mcp-server 加到 Claude Code 里，让我能在画布上手动改图"
 ---
 
 # Next AI Draw.io — draw and edit draw.io diagrams with an AI

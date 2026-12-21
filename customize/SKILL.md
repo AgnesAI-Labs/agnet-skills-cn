@@ -20,11 +20,12 @@ tags:
 examples:
   - Use customize for this task
   - Help me apply customize to my current project
-name_zh: 模型自定义部署
-description_zh: 交互式引导Azure OpenAI模型自定义部署，逐步配置版本、SKU、容量、RAI策略及高级配额选项。
+name_zh: "Azure OpenAI 自定义部署"
+description_zh: >-
+  交互式引导完成 Azure OpenAI 模型部署，逐步选择模型版本、SKU（GlobalStandard、Standard 或 ProvisionedManaged）、容量、RAI 内容过滤策略以及动态配额、优先级处理、溢出等高级选项。
 examples_zh:
-  - 使用模型自定义部署完成此任务
-  - 帮我引导配置当前项目的自定义模型部署
+  - "帮我用自定义流程部署一个 Azure OpenAI 模型，我要指定 PTU 容量和内容过滤策略"
+  - "选一个非最新的模型版本，按 GlobalStandard SKU 配好容量再部署"
 ---
 
 # Customize Model Deployment

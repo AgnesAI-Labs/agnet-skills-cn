@@ -17,11 +17,12 @@ tags:
 examples:
   - Use context engine for this task
   - Help me apply context engine to my current project
-name_zh: 公司上下文引擎
-description_zh: 启动高管顾问会话前加载并丰富company-context.md，检查信息时效性并在外发前自动脱敏。
+name_zh: "公司上下文引擎"
+description_zh: >-
+  高管顾问会话的记忆层，负责加载并补全 ~/.claude/company-context.md，检查上下文是否缺失或过期，并在调用外部服务前执行匿名化规则。
 examples_zh:
-  - 使用公司上下文引擎完成此任务
-  - 帮我加载并脱敏处理当前项目的公司上下文
+  - "开始高管顾问会话前，先加载我的公司上下文"
+  - "这份公司资料要发给外部服务，先帮我做匿名化处理"
 ---
 
 # Company Context Engine

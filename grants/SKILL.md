@@ -16,11 +16,12 @@ tags:
 examples:
   - Use grants for this task
   - Help me apply grants to my current project
-name_zh: NIH 科研基金申请
-description_zh: 专用于 NIH 科研经费申请，通过 RePORTER 匹配研究所、评审组、NOSI 与资助机制，并生成 .docx 申报策略。
+name_zh: "NIH 基金申请策略"
+description_zh: >-
+  面向 NIH 资助的科研基金策略工具，把研究想法映射到对应研究所、评审组和 NOSI，匹配资助机制并生成可编辑的 .docx 策略文档。
 examples_zh:
-  - 使用 NIH 科研基金申请完成此任务
-  - 帮我将 NIH 科研基金申请应用到当前项目
+  - "我有个关于肿瘤免疫的研究想法，找一下合适的 NIH 研究所和资助机制。"
+  - "根据我的职业阶段和前期数据，生成一份 NIH 基金申请策略文档。"
 ---
 
 # Grants — NIH Funding Intelligence

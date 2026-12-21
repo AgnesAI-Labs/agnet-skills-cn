@@ -18,11 +18,12 @@ tags:
 examples:
   - Use pipeline health analyzer for this task
   - Help me apply pipeline health analyzer to my current project
-name_zh: 商机管道诊断
-description_zh: 分析销售管道健康度，识别停滞商机、预测赢单概率并提供推进建议，防止营收流失。
+name_zh: "销售管道健康分析"
+description_zh: >-
+  分析销售管道健康状况，识别停滞商机、预测成交概率并给出推进建议，提升预测准确性并减少收入流失。适用于商机卡住或销售预测不准时。
 examples_zh:
-  - 使用商机管道诊断完成此任务
-  - 帮我将商机管道诊断应用到当前项目中
+  - "根据这份商机导出表找出停滞超过 30 天的交易"
+  - "帮我分析销售管道并预测本季度成交金额"
 ---
 
 # Pipeline Health Analyzer

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use mongodb for this task
   - Help me apply mongodb to my current project
-name_zh: MongoDB 数据库
-description_zh: MongoDB 文档数据库设计与运维助手，涵盖文档 Schema 设计、聚合管道、索引优化、集群扩展及 Atlas 向量检索。
+name_zh: "MongoDB 数据库"
+description_zh: >-
+  MongoDB 文档数据库的设计与运维指导，涵盖文档模式设计、聚合管道、各类索引管理、分片扩展、事务以及 Atlas Search 全文搜索和向量搜索。
 examples_zh:
-  - 使用 MongoDB 完成此任务
-  - 帮我将 MongoDB 应用到当前项目中
+  - "帮我设计一个电商商品目录的 MongoDB 文档结构，并写聚合管道统计销量"
+  - "在 MongoDB Atlas 上配置全文搜索索引，实现商品关键词检索"
 ---
 
 # MongoDB

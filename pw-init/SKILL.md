@@ -15,11 +15,12 @@ tags:
 examples:
   - Use pw init for this task
   - Help me apply pw init to my current project
-name_zh: E2E测试初始化
-description_zh: 在项目中初始化并配置 Playwright E2E 测试环境与基础架构。
+name_zh: "Playwright 测试环境初始化"
+description_zh: >-
+  为项目搭建可投入生产的 Playwright 端到端测试环境，自动识别前端框架，生成配置文件、目录结构、示例测试、CI 工作流和 npm 脚本。
 examples_zh:
-  - 对当前任务使用 E2E 测试初始化
-  - 帮我在当前项目中初始化 Playwright 测试
+  - "给这个 Next.js 项目初始化 Playwright 端到端测试，顺便生成 CI 配置"
+  - "帮我在这个 Vite 项目里配好 Playwright，包括示例测试和目录结构"
 ---
 
 # Initialize Playwright Project

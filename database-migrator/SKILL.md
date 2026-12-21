@@ -18,11 +18,12 @@ tags:
 examples:
   - Use database migrator for this task
   - Help me apply database migrator to my current project
-name_zh: 数据库迁移
-description_zh: 支持 Postgres、MySQL 与 MongoDB 等跨库迁移，生成迁移脚本、映射类型并通过校验和验证。
+name_zh: "跨数据库迁移"
+description_zh: >-
+  在 Postgres、MySQL、Supabase、PlanetScale、MongoDB 等数据库提供商之间迁移 schema、数据和逻辑，处理类型映射、外键顺序、序列、触发器与存储过程转换，并用行数和校验和验证，生成迁移计划与回滚步骤。
 examples_zh:
-  - 使用数据库迁移完成此任务
-  - 帮我将数据库迁移应用到当前项目
+  - "帮我把 Supabase 上的数据库迁移到自建 Postgres，生成迁移脚本和校验方案"
+  - "把 MongoDB 的集合结构迁移到 MySQL，处理好外键顺序和类型映射"
 ---
 
 # Database Migrator

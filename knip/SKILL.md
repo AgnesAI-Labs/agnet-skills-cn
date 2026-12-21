@@ -22,14 +22,12 @@ tags:
 examples:
   - Use knip for this task
   - Help me apply knip to my current project
-name_zh: 刀
+name_zh: "Knip 未使用代码清理"
 description_zh: >-
-  使用 Knip 查找并删除 JavaScript/TypeScript
-  项目中未使用的文件、依赖项和导出。当有人要求“查找未使用的代码”、“清理依赖项”、“删除无效代码”、“查找未使用的导出”、“Knip”、“通过删除未使用的文件来减少包大小”或“审核
-  npm 依赖项”时使用。涵盖未使用的文件、依赖项、导出、类型、a
+  在整个 JavaScript 或 TypeScript 项目中找出未使用的文件、依赖、导出和类型，支持框架入口识别、CI 集成与修复模式，帮助清理死代码和缩减包体积。
 examples_zh:
-  - 使用 knip 执行此任务
-  - 帮助我将 knip 应用到我当前的项目中
+  - "用 Knip 审计这个老项目里没人用的依赖和导出文件"
+  - "把 Knip 加进 CI，有新增未使用导出就让构建失败"
 ---
 
 # Knip

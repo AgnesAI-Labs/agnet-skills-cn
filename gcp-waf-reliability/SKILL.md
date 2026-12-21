@@ -26,13 +26,12 @@ tags:
 examples:
   - Use gcp waf reliability for this task
   - Help me apply gcp waf reliability to my current project
-name_zh: gcp waf 可靠性
+name_zh: "Google Cloud 可靠性架构"
 description_zh: >-
-  应用 Google Cloud 架构完善框架的可靠性支柱 — 定义以用户为中心的
-  SLO、通过多区域/区域冗余消除单点故障、配置水平自动扩展、通过云监控实现可观察性、优雅的降级模式、DR 测试和无过错事后分析。用于生产准备情况审查和
+  应用 Google Cloud Well-Architected Framework 的可靠性支柱，定义 SLI 与 SLO、设计多可用区多区域冗余和自动扩缩，并做备份恢复与故障演练。
 examples_zh:
-  - 使用 gcp waf 可靠性来执行此任务
-  - 帮助我将 gcp waf 可靠性应用到我当前的项目中
+  - "新服务上线前帮我做一次生产就绪可靠性评审，补全 SLO 和健康检查"
+  - "监控面板全是绿的但用户说下单失败，帮我从可靠性角度排查问题"
 ---
 
 # GCP Well-Architected Framework — Reliability

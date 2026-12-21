@@ -16,11 +16,12 @@ tags:
 examples:
   - Use testcafe skill for this task
   - Help me apply testcafe skill to my current project
-name_zh: TestCafe 测试
-description_zh: 生成支持本地与 TestMu AI 云端运行的 JavaScript/TypeScript TestCafe 自动化测试。
+name_zh: "TestCafe 自动化测试"
+description_zh: >-
+  用 JavaScript 或 TypeScript 生成 TestCafe 自动化测试，支持本地运行和 TestMu AI 云端，涵盖选择器、Page Model、fixture 与 test 等核心模式。
 examples_zh:
-  - 请使用 TestCafe 测试完成此任务
-  - 帮我将 TestCafe 测试应用到当前项目中
+  - "帮我用 TestCafe 写一个登录页面的端到端测试，用 Page Model 组织"
+  - "把这段 TestCafe 测试配置成在 TestMu AI 云端并行运行"
 ---
 
 # TestCafe Automation Skill

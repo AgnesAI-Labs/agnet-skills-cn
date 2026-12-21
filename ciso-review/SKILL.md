@@ -15,11 +15,12 @@ tags:
 examples:
   - Use ciso review for this task
   - Help me apply ciso review to my current project
-name_zh: CISO安全评审
-description_zh: 质询涉及客户敏感数据、合规审计或生产环境访问权限的方案。
+name_zh: "CISO 安全评审"
+description_zh: >-
+  从 CISO 视角审视涉及客户数据、合规或生产权限的变更方案，围绕威胁模型、影响范围、检测、响应、监管窗口和供应链六个问题做风险评估。
 examples_zh:
-  - 使用 CISO 安全评审完成此任务
-  - 帮我审查当前项目的数据安全与生产访问方案
+  - "上线前帮我用 CISO 视角审一下这个涉及客户 PII 的新系统方案"
+  - "我们要引入一家能访问生产数据的供应商，先做一次安全风险评审"
 ---
 
 # /c-level-agents:ciso-review — CISO Forcing Questions

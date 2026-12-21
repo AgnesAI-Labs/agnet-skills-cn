@@ -29,11 +29,12 @@ tags:
 examples:
   - Use selfhosted grid migration skill for this task
   - Help me apply selfhosted grid migration skill to my current project
-name_zh: 自建 Grid 迁移
-description_zh: 将自建 Selenium Grid、docker-selenium、Selenoid、Moon、Zalenium 及本地测试迁移至 TestMu AI。
+name_zh: "自建测试网格迁移"
+description_zh: >-
+  把自建 Selenium Grid、docker-selenium、Selenoid、Aerokube Moon、Zalenium 或本地 Playwright/Puppeteer/Cypress/TestCafe/Appium 测试迁移到 TestMu AI，涵盖配置转换、迁移计划与验证。
 examples_zh:
-  - 请使用自建 Grid 迁移完成此任务
-  - 帮我将自建 Grid 迁移应用到当前项目中
+  - "帮我把这个项目里指向 localhost:4444 的 Selenium 测试迁移到 TestMu AI"
+  - "我们还在用 Selenoid 和 moon:options，帮我制定一份完整的迁移计划和检查清单"
 ---
 
 # Self-hosted grids and local runners to TestMu AI migration

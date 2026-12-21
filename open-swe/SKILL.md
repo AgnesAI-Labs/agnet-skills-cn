@@ -22,11 +22,12 @@ tags:
 examples:
   - Use open swe for this task
   - Help me apply open swe to my current project
-name_zh: Open SWE 代理
-description_zh: LangChain 开源异步编程 Agent，可自托管并从 GitHub、Slack 或 Linear 接单，在隔离沙盒中完成开发并提交 PR。
+name_zh: "Open SWE 异步编码代理"
+description_zh: >-
+  部署 LangChain 开源异步编码代理 Open SWE，它从仪表板、GitHub、Slack 或 Linear 接收任务，在隔离沙箱中执行并提交 PR，支持 GitHub App、Slack 机器人和 oswe CLI。
 examples_zh:
-  - 使用 Open SWE 处理此任务
-  - 帮我将 Open SWE 应用到当前项目中
+  - "帮我把 Open SWE 部署起来，配上 GitHub App 和 Slack 机器人。"
+  - "在 CI 里用 oswe CLI 让 Open SWE 回答一个判断性问题。"
 ---
 
 # Open SWE

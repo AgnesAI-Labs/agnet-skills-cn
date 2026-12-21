@@ -23,11 +23,12 @@ tags:
 examples:
   - Use webpack for this task
   - Help me apply webpack to my current project
-name_zh: Webpack 打包
-description_zh: 前端模块打包器 Webpack 配置指南，涵盖代码分割、产物体积分析、内容哈希缓存及开发服务器调试。
+name_zh: "webpack 打包配置"
+description_zh: >-
+  webpack 模块打包工具，将 JavaScript、CSS、图片及依赖打包为浏览器可用的优化静态文件，涵盖配置、loader、代码分割、缓存与包体积分析。
 examples_zh:
-  - 使用 webpack 完成此任务
-  - 帮我将 webpack 应用到当前项目
+  - "帮我写一份 webpack 5 配置，支持 CSS 提取和代码分割"
+  - "打包产物太大，分析一下哪些模块让 bundle 膨胀了"
 ---
 
 # webpack — bundle JavaScript, CSS and assets for the browser

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use reflect for this task
   - Help me apply reflect to my current project
-name_zh: 方向校准复盘
-description_zh: 在陷入细节或需要阶段性自检时跳出局部视角，从五个维度重新审视工作方向、核心假设与认知偏差。
+name_zh: "方向校准复盘"
+description_zh: >-
+  在讨论陷入细节时暂停下来，从宏观视角、差距分析、反思性提问、偏见检查和上下文对齐五个维度重新评估方向与假设，并给出继续、转向或暂停的明确建议。
 examples_zh:
-  - 使用方向校准复盘完成此任务
-  - 帮我将方向校准复盘应用到当前项目
+  - "我们是不是有点钻牛角尖了，帮我退一步看看整体方向对不对"
+  - "暂停一下做个 sanity check，评估当前方案有没有遗漏的前提"
 ---
 
 # Reflect — Mid-Conversation Reassessment

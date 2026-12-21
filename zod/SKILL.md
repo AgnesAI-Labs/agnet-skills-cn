@@ -22,11 +22,12 @@ tags:
 examples:
   - Use zod for this task
   - Help me apply zod to my current project
-name_zh: Zod 类型校验
-description_zh: TypeScript 优先的 Schema 运行时校验与类型推导库，涵盖 z.object、safeParse、类型转换及 Zod 4 迁移。
+name_zh: "Zod 类型校验"
+description_zh: >-
+  Zod 是 TypeScript 优先的模式校验库，用同一份 schema 同时完成运行时校验和静态类型推断。适用于校验 API 请求体、表单输入、环境变量和配置文件，解析不可信 JSON，以及从 Zod 3 迁移到 Zod 4。
 examples_zh:
-  - 使用 zod 完成此任务
-  - 帮我将 zod 应用到当前项目
+  - "用 Zod 4 给注册接口的请求体写 schema，并用 z.infer 导出类型"
+  - "在启动时校验环境变量，缺失或格式错误就立即报错退出"
 ---
 
 # Zod

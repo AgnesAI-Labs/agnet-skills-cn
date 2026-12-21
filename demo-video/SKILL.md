@@ -16,11 +16,12 @@ tags:
 examples:
   - Use demo video for this task
   - Help me apply demo video to my current project
-name_zh: 演示视频生成
-description_zh: 基于截图或场景描述，编排 Playwright、FFmpeg 和 edge-tts 生成产品演示视频或 GIF。
+name_zh: "演示视频生成"
+description_zh: >-
+  结合 Playwright 浏览器渲染、edge-tts 配音和 ffmpeg 合成，把截图或场景描述制作成带旁白的演示视频或 GIF，适合产品走查、功能展示和宣传短片。
 examples_zh:
-  - 使用演示视频生成处理此任务
-  - 帮我将演示视频生成应用到当前项目中
+  - "把这几个页面截图做成一段 30 秒的产品演示视频，配上中文旁白。"
+  - "帮我给新功能做一个带动画和字幕的发布预告 GIF。"
 ---
 
 # Demo Video

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use slime rl training for this task
   - Help me apply slime rl training to my current project
-name_zh: Slime强化学习
-description_zh: 基于Megatron+SGLang框架的slime LLM后训练RL指导，适用于GLM模型训练、自定义数据生成流及Megatron-LM大规模扩展。
+name_zh: "slime 强化学习训练"
+description_zh: >-
+  介绍基于 slime 框架的 LLM 强化学习后训练，slime 结合 Megatron-LM 训练与 SGLang 高吞吐推理，适用于 GLM、Qwen3、DeepSeek V3、Llama 3 等模型的 GRPO 训练和自定义数据生成流程。
 examples_zh:
-  - 在这个任务中使用 slime 强化学习训练
-  - 帮我将 slime 强化学习训练应用到当前项目中
+  - "用 slime 配置一个 GLM 模型的 GRPO 强化学习训练任务"
+  - "想自定义数据生成流程，用 slime 做异步训练应该怎么改配置"
 ---
 
 # slime: LLM Post-Training Framework for RL Scaling

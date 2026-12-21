@@ -23,11 +23,12 @@ tags:
 examples:
   - Use red green proof for this task
   - Help me apply red green proof to my current project
-name_zh: 红绿复现验证
-description_zh: 通过先写失败测试、修复通过后再回滚验证变红，严格证实疑似 Bug 的真实根因。
+name_zh: "红绿复现验证"
+description_zh: >-
+  把疑似缺陷变成经过证实的缺陷：先核对根因，写一个在当前代码上会失败的测试，修复后确认通过，再撤销修复确认测试重新变红，证明测试确实与缺陷绑定。
 examples_zh:
-  - 对当前任务使用红绿复现验证
-  - 帮我在当前项目中执行红绿复现验证
+  - "这个 bug 我修好了，帮我走一遍红绿流程确认测试真的能复现它"
+  - "帮我把这个偶发失败的测试改成先失败后通过的证明流程"
 ---
 
 # Red-Green-Proof

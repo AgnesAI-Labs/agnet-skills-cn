@@ -24,13 +24,12 @@ tags:
 examples:
   - Use golang for this task
   - Help me apply golang to my current project
-name_zh: golang
+name_zh: "Go 语言开发"
 description_zh: >-
-  Go 是 Google 的开源编程语言，其工具链将程序编译为单个静态二进制文件，并附带内置模块、测试、模糊测试、竞争检测和交叉编译。当用户要求设置 Go
-  项目、添加或升级 Go 依赖项、运行 go 测试、go vet 或基准测试、修复数据争用、编写通用 Go 代码时使用
+  Go 是 Google 的开源编程语言，工具链支持单文件静态二进制构建、模块依赖管理、测试、模糊测试、竞态检测、泛型、多模块工作区和跨平台交叉编译。
 examples_zh:
-  - 使用 golang 执行此任务
-  - 帮助我将golang应用到我当前的项目中
+  - "初始化一个 Go 模块，添加依赖并跑一遍 go test 和竞态检测。"
+  - "给这个 Go CLI 交叉编译出 Linux、macOS 和 Windows 的发布二进制。"
 ---
 
 # Go — Toolchain for Modules, Tests and Static Binaries

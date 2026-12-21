@@ -21,11 +21,12 @@ tags:
 examples:
   - Use next safe action for this task
   - Help me apply next safe action to my current project
-name_zh: Next安全Action
-description_zh: 类型安全的 Next.js Server Actions 库，支持 Zod 输入校验、中间件认证、类型化错误处理及客户端 Hook 调用。
+name_zh: "next-safe-action 服务端动作"
+description_zh: >-
+  为 Next.js Server Actions 提供类型安全的封装，可挂接 Zod 输入校验、中间件和类型化错误，返回 data、validationErrors 或 serverError，并支持客户端组件用 hook 调用。
 examples_zh:
-  - 使用 next-safe-action 处理此任务
-  - 帮我将 next-safe-action 应用到当前项目中
+  - "用 next-safe-action 和 Zod 定义一个带登录校验的归档动作"
+  - "Next.js 生产环境里 server action 报 serverError，帮我排查 next-safe-action 的配置"
 ---
 
 # next-safe-action

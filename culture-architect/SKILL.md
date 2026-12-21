@@ -16,11 +16,12 @@ tags:
 examples:
   - Use culture architect for this task
   - Help me apply culture architect to my current project
-name_zh: 企业文化设计
-description_zh: 提炼公司价值观并转化为可执行行为准则，诊断文化健康度与设计团队仪式，拒绝空洞口号。
+name_zh: "企业文化体系设计"
+description_zh: >-
+  把企业文化当作可运营的体系来设计，帮助定义使命愿景价值观、将价值观翻译为可观察的行为、编写 culture code、评估文化健康度并设计仪式，避免价值观只停留在墙上海报。
 examples_zh:
-  - 使用企业文化设计完成此任务
-  - 帮我梳理并落地当前团队的文化价值观与行为规范
+  - "帮我把公司的价值观从口号拆解成各岗位可观察的具体行为"
+  - "设计一套季度文化健康度评估问卷和对应的团队仪式"
 ---
 
 # Culture Architect

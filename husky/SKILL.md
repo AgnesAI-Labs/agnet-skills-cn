@@ -20,14 +20,12 @@ tags:
 examples:
   - Use husky for this task
   - Help me apply husky to my current project
-name_zh: 哈士奇
+name_zh: "Husky Git 钩子管理"
 description_zh: >-
-  使用 Husky 在项目存储库的 Git 挂钩上运行脚本，因此在每次提交或推送之前都会运行
-  linter、格式化程序、测试和提交消息检查。当用户要求在提交之前运行 linter、验证提交消息、在推送之前运行测试、为团队设置 Git 挂钩或在 CI
-  中跳过 Husky 挂钩时使用。
+  Husky 把 Git 钩子以仓库内的 shell 脚本形式统一管理，让每次提交和推送前自动运行 lint、格式化、测试和提交信息校验，适合团队统一钩子配置以及在 CI 中跳过钩子等场景。
 examples_zh:
-  - 使用哈士奇来完成此任务
-  - 帮我将哈士奇应用到我当前的项目中
+  - "配置 Husky，在每次提交前对暂存文件运行 ESLint 和 Prettier"
+  - "我的 package.json 在 frontend 目录但 Git 根目录在上一级，Husky 钩子该怎么配"
 ---
 
 # Husky

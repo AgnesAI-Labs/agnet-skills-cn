@@ -20,11 +20,12 @@ tags:
 examples:
   - Use gguf quantization for this task
   - Help me apply gguf quantization to my current project
-name_zh: GGUF模型量化
-description_zh: 面向高效CPU/GPU推理的GGUF格式与llama.cpp量化方案，支持2-8 bit灵活量化，适用于消费级硬件与Apple Silicon本地部署。
+name_zh: "GGUF 模型量化"
+description_zh: >-
+  使用 llama.cpp 将模型转换为 GGUF 格式并做 2 到 8 位量化，以便在消费级硬件、Apple Silicon 或 CPU 上高效推理，支持 K-quant 方法和重要性矩阵。
 examples_zh:
-  - 在这个任务中使用 GGUF 量化
-  - 帮我将 GGUF 量化应用到当前项目中
+  - "把这个 HuggingFace 模型转成 GGUF 并量化到 Q4_K_M，方便在 Mac 上跑"
+  - "用重要性矩阵重新量化这个模型，对比 Q4 和 Q8 的显存占用"
 ---
 
 # GGUF - Quantization Format for llama.cpp

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use ai seo report for this task
   - Help me apply ai seo report to my current project
-name_zh: AI SEO 报告简报
-description_zh: 基于实时 MCP 数据撰写 AI SEO Tracker 报告简报，生成 AI 搜索可见度摘要或周报，排查 ChatGPT 未收录原因。
+name_zh: "AI SEO 报告简报"
+description_zh: >-
+  基于 AI SEO Tracker 的实时 MCP 数据撰写 AI 搜索可见性简报，总结品牌在 ChatGPT、Gemini、Perplexity、Copilot 和 AI Overviews 中的提及情况与缺失原因，适用于周报或 TL;DR。
 examples_zh:
-  - 使用 AI SEO 报告简报完成此任务
-  - 帮我将 AI SEO 报告简报应用到当前项目中
+  - "根据 AI SEO Tracker 的实时数据给我一份本周 AI 搜索可见性简报"
+  - "为什么我们的品牌在 ChatGPT 里没被提到，帮我拉数据并总结原因"
 ---
 
 # AI SEO report brief

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use liteparse for this task
   - Help me apply liteparse to my current project
-name_zh: LiteParse 解析
-description_zh: 本地解析 PDF、Office 文档与图像，输出带空间边界框文本、OCR 结果及适用于 RAG 的 JSON。
+name_zh: "LiteParse 文档解析"
+description_zh: >-
+  LiteParse 是开源本地文档解析器，可对 PDF、DOCX、Office 文件和图片做保留版式的文本抽取与 OCR，输出带边界框的 JSON、Markdown 或页面截图，适合为 RAG 准备数据、批量解析论文和供多模态智能体使用。
 examples_zh:
-  - 使用 liteparse 完成此任务
-  - 帮我将 liteparse 应用到当前项目中
+  - "用 LiteParse 把这批 PDF 论文解析成带边界框的 JSON，方便做 RAG"
+  - "扫描件 PDF 提取不出文字，帮我用 LiteParse 跑 OCR 并输出 Markdown"
 ---
 
 # LiteParse — Local Document Parsing

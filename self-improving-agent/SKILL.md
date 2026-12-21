@@ -22,11 +22,12 @@ tags:
 examples:
   - Use self improving agent for this task
   - Help me apply self improving agent to my current project
-name_zh: Agent自我进化
-description_zh: 整理并沉淀 Agent 学习成果至项目长期记忆，晋升规则、记录教训并清理冗余。
+name_zh: "Agent 自我改进"
+description_zh: >-
+  把 Claude 自动记忆中的经验整理为长期项目知识，审查 MEMORY.md 并筛选值得保留的内容，提升为 CLAUDE.md 或项目规则，清理过期条目并把反复出现的修复沉淀为技能。
 examples_zh:
-  - 对当前任务启用 Agent 自我进化
-  - 帮我在当前项目中应用 Agent 自我进化
+  - "帮我整理 MEMORY.md 里关于这个项目的记忆，把可靠的约定提升为项目规则"
+  - "审查一下自动记忆，删掉过期重复的条目，并把反复遇到的修复步骤做成技能"
 ---
 
 # Self-Improving Agent

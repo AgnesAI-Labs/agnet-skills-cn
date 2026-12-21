@@ -22,14 +22,12 @@ tags:
 examples:
   - Use telegram export for this task
   - Help me apply telegram export to my current project
-name_zh: 电报导出
+name_zh: "Telegram 聊天导出"
 description_zh: >-
-  导出和下载 Telegram 聊天、媒体和频道内容。当用户要求导出 Telegram 聊天历史记录、从 Telegram 频道或群组下载媒体、存档
-  Telegram 对话、备份 Telegram 消息、从 Telegram 提取图像、视频或链接、从 Telegram 频道批量下载或迁移 Telegram
-  数据时使用。封面电报
+  导出和下载 Telegram 聊天记录、媒体与频道内容，支持 Telegram Desktop 内置导出和基于 Telethon 的 Python 脚本，用于聊天归档、频道媒体批量下载和数据迁移。
 examples_zh:
-  - 使用电报导出来执行此任务
-  - 帮助我将电报导出应用到我当前的项目
+  - "把整个 Telegram 频道的历史消息和图片都导出到本地归档"
+  - "用 Telethon 把群聊里分享过的所有链接提取出来做研究"
 ---
 
 # telegram-export

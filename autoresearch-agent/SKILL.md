@@ -17,11 +17,12 @@ tags:
 examples:
   - Use autoresearch agent for this task
   - Help me apply autoresearch agent to my current project
-name_zh: 自动研究优化器
-description_zh: 依据 Eval 命令量化指标反复试验优化目标文件：留存胜出修改、回退负向改动。
+name_zh: "指标驱动自动调优"
+description_zh: >-
+  受 Karpathy autoresearch 启发的自主实验循环，围绕评估指标反复修改文件、保留改进并回退失败，用于优化代码速度、包体积、通过率或提示词得分。
 examples_zh:
-  - 使用自动研究优化器处理当前任务
-  - 帮我在当前项目中应用自动研究优化
+  - "帮我不断调整这个模块，把打包体积降到 200KB 以下"
+  - "有个测试通过率可以继续提升，帮我跑实验循环优化到 95%"
 ---
 
 # Autoresearch Agent

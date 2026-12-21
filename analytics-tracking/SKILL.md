@@ -17,11 +17,12 @@ tags:
 examples:
   - Use analytics tracking for this task
   - Help me apply analytics tracking to my current project
-name_zh: 埋点与转化追踪
-description_zh: 在配置 GA4、GTM 事件或转化追踪前生成事件分类体系与埋点方案，支持埋点审计与故障排查。
+name_zh: "GA4 埋点与转化追踪"
+description_zh: >-
+  负责 GA4、Google Tag Manager 的事件埋点与转化追踪，包括从零设计事件分类和追踪方案、审计现有埋点、排查失效事件，并借助脚本生成追踪计划。
 examples_zh:
-  - 使用埋点与转化追踪处理此任务
-  - 帮我将埋点与转化追踪应用到当前项目中
+  - "帮我们为 SaaS 产品设计一套 GA4 事件命名规范和转化追踪方案"
+  - "最近注册转化在 GA4 里对不上，帮我排查是哪个 GTM 标签配置错了"
 ---
 
 # Analytics Tracking

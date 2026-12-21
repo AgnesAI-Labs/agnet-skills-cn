@@ -21,14 +21,12 @@ tags:
 examples:
   - Use upstash for this task
   - Help me apply upstash to my current project
-name_zh: upstash
+name_zh: "Upstash 无服务器数据平台"
 description_zh: >-
-  Upstash 是一个无服务器数据平台，具有基于 HTTP 的 Redis、速率限制、QStash 消息传递和持久功能的工作流。在向无法保持持久连接的
-  Vercel、Next.js、Cloudflare Workers 或 AWS Lambda 应用程序添加缓存、会话、速率限制、延迟作业、cron
-  计划或多步骤后台工作流程时使用。
+  Upstash 提供基于 HTTP 的无服务器数据服务，包括 Redis 缓存与会话、限流、QStash 消息投递和 Workflow 持久化函数，适合 Vercel、Cloudflare Workers、AWS Lambda 等无常驻连接的场景。
 examples_zh:
-  - 使用 upstash 执行此任务
-  - 帮助我将 upstash 应用到我当前的项目中
+  - "用 Upstash Redis 和 Ratelimit 给这个 Next.js API 路由加上限流"
+  - "用 QStash 实现用户注册 24 小时后自动发送提醒邮件"
 ---
 
 # Upstash: Serverless Redis, QStash and Workflow

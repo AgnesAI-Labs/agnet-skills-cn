@@ -17,11 +17,12 @@ tags:
 examples:
   - Use unittest skill for this task
   - Help me apply unittest skill to my current project
-name_zh: unittest 测试
-description_zh: 生成基于 Python 内置 unittest 框架的单元测试，包含 TestCase、前置后置钩子与断言。
+name_zh: "unittest 单元测试"
+description_zh: >-
+  生成 Python 标准库 unittest 测试，涵盖 TestCase 写法、setUp 与 tearDown 生命周期、各类断言、子测试参数化和 Mock 用法，以及测试发现与运行命令。
 examples_zh:
-  - 请使用 unittest 测试完成此任务
-  - 帮我将 unittest 测试应用到当前项目中
+  - "帮我给这个订单计算模块写一组 unittest 测试，覆盖正常和异常情况"
+  - "用 unittest 的 subTest 把这个函数的多个参数组合都测一遍"
 ---
 
 # Python unittest Skill

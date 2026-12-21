@@ -24,14 +24,12 @@ tags:
 examples:
   - Use jenkins pipelines for this task
   - Help me apply jenkins pipelines to my current project
-name_zh: 詹金斯管道
+name_zh: "Jenkins 流水线"
 description_zh: >-
-  Jenkins 是一个开源自动化服务器，运行在 Jenkinsfile 中定义为代码的 CI/CD 管道。当用户想要编写或修复
-  Jenkinsfile（声明式或脚本式）、设置多分支管道、在 Docker 或 Kubernetes
-  代理中运行阶段、创建共享库、绑定凭据和机密、并行运行阶段、控制部署时使用
+  编写和管理 Jenkins 声明式与脚本式流水线，涵盖 Jenkinsfile、多分支流水线、共享库、Docker 和 Kubernetes 代理、凭据管理及并行执行。
 examples_zh:
-  - 使用 jenkins 管道来完成此任务
-  - 帮助我将詹金斯管道应用到我当前的项目中
+  - "帮我写一个多分支 Jenkinsfile，只构建 monorepo 里改动的服务"
+  - "用 Jenkins 共享库封装部署步骤并加入人工审批"
 ---
 
 # Jenkins Pipelines

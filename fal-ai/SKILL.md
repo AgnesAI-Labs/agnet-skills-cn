@@ -20,13 +20,12 @@ tags:
 examples:
   - Use fal ai for this task
   - Help me apply fal ai to my current project
-name_zh: 法爱
+name_zh: "fal.ai 模型推理"
 description_zh: >-
-  使用 JavaScript 或 Python 客户端通过 fal.ai API 运行托管图像、视频和音频 AI 模型。在使用 Flux 或 LoRA
-  生成图像、将图像动画转换为视频、使用 Whisper 转录音频、使用 Webhooks 通过队列运行推理或构建 AI 媒体功能时使用。
+  通过 fal.ai API 调用托管的图像、视频和音频生成模型，涵盖 Flux 出图、LoRA、图生视频、Whisper 转写以及队列和 Webhook 回调。
 examples_zh:
-  - 使用 fal ai 执行此任务
-  - 帮助我将 fal ai 应用到我当前的项目中
+  - "用 fal.ai 的 Flux 模型为商品目录批量生成白底产品图"
+  - "提交一个播客音频转写任务，用 Webhook 在后台接收结果"
 ---
 
 # fal.ai

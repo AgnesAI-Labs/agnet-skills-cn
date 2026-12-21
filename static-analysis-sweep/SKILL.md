@@ -18,11 +18,12 @@ tags:
 examples:
   - Use static analysis sweep for this task
   - Help me apply static analysis sweep to my current project
-name_zh: 静态安全扫描
-description_zh: 发布前通过Semgrep、CodeQL、密钥扫描与依赖漏洞检测对代码进行静态分析并分拣告警。
+name_zh: "静态分析安全扫描"
+description_zh: >-
+  在发布或合并 PR 前对代码差异或仓库运行 Semgrep、CodeQL、密钥扫描和依赖 CVE 检查，并把结果分诊为必须立即修复、后续修复、已审查非问题等类别，避免直接甩出原始扫描报告。
 examples_zh:
-  - 使用静态安全扫描完成此任务
-  - 帮我将静态安全扫描应用到当前项目中
+  - "发版前帮我跑一遍静态分析和密钥扫描，并分诊哪些必须马上修"
+  - "审查这个分支的 diff 有没有安全漏洞和泄露的密钥"
 ---
 
 # Static Analysis Sweep

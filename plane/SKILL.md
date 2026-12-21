@@ -24,13 +24,12 @@ tags:
 examples:
   - Use plane for this task
   - Help me apply plane to my current project
-name_zh: 飞机
+name_zh: "Plane 项目管理"
 description_zh: >-
-  Plane 是一个开源项目管理工具（工作项、周期、模块、页面），可以在您自己的服务器或 Plane Cloud 中运行，作为 Jira 或 Linear
-  的替代品。使用此技能通过 Docker 自托管社区版，使用个人访问令牌调用 REST API，从脚本创建和更新工作项，或通过连接代理
+  Plane 是开源项目管理工具，支持工作项、周期、模块和页面，可自托管或使用 Plane Cloud，作为 Jira 或 Linear 的替代。适用于用 Docker 自托管社区版、通过 REST API 或 MCP 服务器批量管理工作项。
 examples_zh:
-  - 使用平面执行此任务
-  - 帮助我将平面应用到我当前的项目中
+  - "用 Docker Compose 在 VPS 上自托管 Plane 社区版"
+  - "用 Plane REST API 把这份 CSV 里的 Bug 批量导入成工作项"
 ---
 
 # Plane — open-source project management you can host yourself

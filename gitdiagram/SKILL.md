@@ -23,13 +23,12 @@ tags:
 examples:
   - Use gitdiagram for this task
   - Help me apply gitdiagram to my current project
-name_zh: gitdiagram
+name_zh: "GitDiagram 仓库架构图"
 description_zh: >-
-  展示了如何构建公共 GitHub 存储库：带有书面说明的 AI 制作的架构图、主要组件及其源路径以及 Mermaid
-  源代码。当用户询问“所有者/存储库的结构如何？”、想要在阅读其代码之前了解开源项目的架构概述、需要存储库的 Mermaid 源代码或
+  读取公开 GitHub 仓库的目录结构、README 和源码样本，生成带文字说明和 Mermaid 源码的 AI 架构图，可通过网页、Markdown 端点或 MCP 服务器供智能体使用。
 examples_zh:
-  - 使用 gitdiagram 完成此任务
-  - 帮我将 gitdiagram 应用到我当前的项目中
+  - "看看 vercel/next.js 这个仓库是怎么组织的，画一张架构图。"
+  - "把 redis/redis 的架构图 Mermaid 源码保存到我的笔记旁边。"
 ---
 
 # GitDiagram — architecture diagrams for GitHub repositories

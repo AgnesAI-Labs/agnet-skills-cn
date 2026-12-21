@@ -18,11 +18,12 @@ tags:
 examples:
   - Use agent run forensics for this task
   - Help me apply agent run forensics to my current project
-name_zh: Agent运行取证
-description_zh: 基于完整执行记录而非记忆追溯历史会话改动、验证测试是否真实通过及核查总结。
+name_zh: "智能体运行取证"
+description_zh: >-
+  回答智能体为什么做了某件事、过去会话或运行改了什么、测试是否真的通过等问题，从记录下来的 transcript 而非记忆出发，用 trace_finder.py、trace_timeline.py 和 claim_checker.py 核对时间线与声明。
 examples_zh:
-  - 对当前任务使用 Agent 运行取证
-  - 帮我在当前项目中进行运行取证分析
+  - "查一下上个会话里是什么时候把 config.yaml 改掉的，并还原改动过程"
+  - "核对这次会话总结里说的测试全部通过是否属实"
 ---
 
 # Agent Run Forensics

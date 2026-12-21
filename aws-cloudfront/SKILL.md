@@ -19,13 +19,12 @@ tags:
 examples:
   - Use aws cloudfront for this task
   - Help me apply aws cloudfront to my current project
-name_zh: aws 云前端
+name_zh: "Amazon CloudFront 内容分发"
 description_zh: >-
-  配置 Amazon CloudFront 以进行全球内容交付。设置具有 S3 和 ALB 源的分配，定义缓存行为和 TTL，使缓存内容无效，并使用
-  Lambda@Edge 在边缘进行请求/响应操作。
+  配置 Amazon CloudFront 全球 CDN，设置 S3 与 ALB 源站、缓存行为与 TTL、缓存失效，并用 Lambda@Edge 在边缘处理请求和响应。
 examples_zh:
-  - 使用 aws cloudfront 执行此任务
-  - 帮助我将 aws cloudfront 应用到我当前的项目
+  - "把私有 S3 网站放到 CloudFront 后面，并配置 Origin Access Control"
+  - "前端发版后帮我写脚本清理 CloudFront 的缓存"
 ---
 
 # AWS CloudFront

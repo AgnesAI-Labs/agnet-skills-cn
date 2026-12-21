@@ -21,11 +21,12 @@ tags:
 examples:
   - Use rwkv architecture for this task
   - Help me apply rwkv architecture to my current project
-name_zh: RWKV线性架构
-description_zh: 结合RNN与Transformer的混合架构，支持O(n)线性时间推理与无限上下文且无需KV缓存，可并行训练、串行推理（含RWKV-7）。
+name_zh: "RWKV 线性架构"
+description_zh: >-
+  介绍 RWKV 这种结合 RNN 与 Transformer 的混合架构，支持线性时间推理、无限上下文且无需 KV 缓存，涵盖文本生成、长上下文处理、微调以及与 Transformer 的对比。
 examples_zh:
-  - 在这个任务中使用 RWKV 架构
-  - 帮我将 RWKV 架构应用到当前项目中
+  - "用 RWKV 处理一份百万 token 的长文档并总结"
+  - "比较 RWKV 和 Transformer 在长上下文推理时的内存占用"
 ---
 
 # RWKV - Receptance Weighted Key Value

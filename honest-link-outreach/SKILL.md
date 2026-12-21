@@ -20,11 +20,12 @@ tags:
 examples:
   - Use honest link outreach for this task
   - Help me apply honest link outreach to my current project
-name_zh: 外链拓展邮件
-description_zh: 生成经过筛选的外链拓展批次表，包含 SEND/CUT 评估、目标排名 URL 及面向合作伙伴、客户和博主的多样化纯文本邮件草稿。
+name_zh: "外链拓展邮件"
+description_zh: >-
+  生成经过筛选的外链拓展批次（seo/outreach-batch-日期.md），包含 SEND/CUT 名单、目标排名页 URL 和结构多样的纯文本邮件草稿，用于向合作伙伴、客户和垂类博主争取外链。
 examples_zh:
-  - 使用外链拓展邮件完成此任务
-  - 帮我将外链拓展邮件应用到当前项目中
+  - "帮我为这个 SEO 项目起草一批发给集成合作伙伴的外链拓展邮件"
+  - "审查这份外链名单，去掉流量太低的页面并写三封不同结构的邮件"
 ---
 
 # Honest link outreach

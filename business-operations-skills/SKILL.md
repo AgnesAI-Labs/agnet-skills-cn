@@ -20,11 +20,12 @@ tags:
 examples:
   - Use business operations skills for this task
   - Help me apply business operations skills to my current project
-name_zh: 商业运营技能路由
-description_zh: 将内部运营需求精准路由至流程、供应商、产能、内部沟通、SOP或采购等商业运营技能。
+name_zh: "商业运营技能路由"
+description_zh: >-
+  把内部运营问题路由到合适的 BizOps 子技能，覆盖流程、供应商、产能、内部沟通、SOP 和采购，适用于排查瓶颈、评估供应商健康度等场景。
 examples_zh:
-  - 使用商业运营技能路由完成此任务
-  - 帮我将当前项目的运营问题路由至对应技能
+  - "我们交付流程老卡住，帮我找出瓶颈并路由到对应的运营技能"
+  - "帮我评估一下几个核心供应商的健康度和风险"
 ---
 
 # Business Operations — Domain Orchestrator

@@ -23,14 +23,12 @@ tags:
 examples:
   - Use react bits for this task
   - Help me apply react bits to my current project
-name_zh: 反应位
+name_zh: "React Bits 动效组件"
 description_zh: >-
-  通过 shadcn CLI 或 jsrepo 复制源代码，将 React Bits 库中的动画交互式 React
-  组件（分割文本效果、着色器和极光背景、光标效果、动画卡和微交互）添加到项目中。当用户想要“添加动画背景”、“使英雄文本具有动画效果”、“使用 React
-  B”时使用
+  通过 shadcn CLI 或 jsrepo 将 React Bits 的动画交互组件源码复制到项目中，包括文字动画、着色器背景、光标特效和动画卡片等 215 个以上免费组件。
 examples_zh:
-  - 使用反应位执行此任务
-  - 帮助我将反应位应用到我当前的项目中
+  - "给首页 hero 区域加一个 React Bits 的 SplitText 文字动画"
+  - "我想要一个极光着色器背景和光标跟随效果，帮我选组件并装上"
 ---
 
 # React Bits — copy-in animated React components

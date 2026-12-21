@@ -15,11 +15,12 @@ tags:
 examples:
   - Use hivemind for this task
   - Help me apply hivemind to my current project
-name_zh: OpenCode蜂群
-description_zh: 将繁琐编码工作委派给免费 OpenCode Worker 或 Worktree 协同蜂群，节省主力模型 Token。
+name_zh: "Hivemind OpenCode 协作"
+description_zh: >-
+  Hivemind 是 Claude Code 的轻量编排层，把杂活分派给免费的 opencode 工作智能体，支持单 worker 或 scout、coder、tester 多智能体在 worktree 中协作。
 examples_zh:
-  - 使用 OpenCode 蜂群处理此任务
-  - 帮我将 OpenCode 蜂群应用到当前项目中
+  - "用 Hivemind 启动一个 scout 和 coder 组合来处理这个重构"
+  - "把这段重复性的测试工作分派给免费的 opencode worker"
 ---
 
 # Hivemind: Claude Code as Orchestrator, opencode as Free Worker Swarm

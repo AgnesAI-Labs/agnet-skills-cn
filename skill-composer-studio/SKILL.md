@@ -17,11 +17,12 @@ tags:
 examples:
   - Use skill composer studio for this task
   - Help me apply skill composer studio to my current project
-name_zh: 技能编排工作室
-description_zh: 将多个现有技能串联为多步骤工作流，支持自动交接与条件分支，构建复合技能。
+name_zh: "技能组合编排"
+description_zh: >-
+  把多个现有技能串联成自定义多步工作流，支持步骤间自动交接、条件分支和数据处理，将输出从一个步骤传给下一步并生成完整的复合技能定义。
 examples_zh:
-  - 使用技能编排工作室完成此任务
-  - 帮我将技能编排工作室应用到当前项目中
+  - "把竞品调研、数据分析和报告生成三个技能串成一条自动工作流"
+  - "设计一个带条件判断的多步技能组合，先筛选数据再生成简报"
 ---
 
 # Skill Composer Studio

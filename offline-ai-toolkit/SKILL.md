@@ -20,11 +20,12 @@ tags:
 examples:
   - Use offline ai toolkit for this task
   - Help me apply offline ai toolkit to my current project
-name_zh: 离线 AI 工具包
-description_zh: 构建无网可用的离线 AI 系统，集成本地模型与嵌入式知识库，适用于物理隔离或离线环境下的 AI 部署。
+name_zh: "离线 AI 工具包"
+description_zh: >-
+  用本地模型和嵌入式向量库构建完全离线的 AI 系统，基于 Ollama、SQLite 和离线知识库，适合现场作业、气隙环境或隐私优先场景。
 examples_zh:
-  - 使用离线 AI 工具包处理此任务
-  - 帮我将离线 AI 工具包应用到当前项目中
+  - "帮我搭一个完全离线运行的田野调查知识助手，用本地模型做检索问答。"
+  - "在内网隔离环境部署一套开发者文档问答服务，不能访问互联网。"
 ---
 
 # Offline AI Toolkit — Self-Contained AI Systems

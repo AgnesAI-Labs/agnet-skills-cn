@@ -21,13 +21,12 @@ tags:
 examples:
   - Use design md for this task
   - Help me apply design md to my current project
-name_zh: 设计MD
+name_zh: "DESIGN.md 设计规范"
 description_zh: >-
-  使用 DESIGN.md 文件为 AI 代理提供完整的纯文本设计系统。将 DESIGN.md 放入项目根目录中，任何 AI
-  编码代理都会生成与该设计匹配的一致、像素完美的 UI。使用场合：使用 AI 代理构建 UI、保持 AI 生成的组件之间的设计一致性、重新创建现有网站的外观。
+  用纯文本 DESIGN.md 文件把完整设计系统交给 AI 智能体，记录配色、字体、组件、间距和布局原则，让 AI 生成的界面与设计规范保持一致。
 examples_zh:
-  - 使用设计 MD 来完成此任务
-  - 帮助我将设计MD应用到我当前的项目中
+  - "帮我在项目根目录创建一份 DESIGN.md，描述这套品牌视觉规范。"
+  - "按照项目里的 DESIGN.md 重新生成首页，保证风格和现有设计一致。"
 ---
 
 # DESIGN.md

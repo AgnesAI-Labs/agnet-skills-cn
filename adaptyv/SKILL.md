@@ -18,11 +18,12 @@ tags:
 examples:
   - Use adaptyv for this task
   - Help me apply adaptyv to my current project
-name_zh: Adaptyv 生物铸造
-description_zh: 通过 Adaptyv Bio Foundry API 与 Python SDK 设计蛋白表征实验、估算成本并获取结果。
+name_zh: "Adaptyv 蛋白实验平台"
+description_zh: >-
+  通过 Adaptyv Bio Foundry 的 API 和 Python SDK 设计蛋白质表征实验，估算费用、提交序列、跟踪实验室进度并取回结果，支持结合筛选、亲和力、热稳定性、表达、荧光、表位分组和酶活等工作流。
 examples_zh:
-  - 在当前任务中使用 Adaptyv 生物实验工作流
-  - 帮我将 Adaptyv 生物实验工作流应用到当前项目中
+  - "把这批候选蛋白序列提交到 Adaptyv 做结合筛选，先帮我估算费用"
+  - "查询之前在 Adaptyv 提交的亲和力实验进度，并取回全部结果"
 ---
 
 # Adaptyv Bio Foundry API

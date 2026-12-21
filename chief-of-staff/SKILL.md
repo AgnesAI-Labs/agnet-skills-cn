@@ -17,11 +17,12 @@ tags:
 examples:
   - Use chief of staff for this task
   - Help me apply chief of staff to my current project
-name_zh: 幕僚长协同
-description_zh: 将创始人问题分派至对应C-suite顾问或召集跨部门模拟董事会，汇总公司上下文并追踪决策落地。
+name_zh: "幕僚长协同"
+description_zh: >-
+  连接创始人与各位 C 级顾问的调度层，把问题路由给合适的高管角色、组织跨部门决策会议并汇总结论、记录决策。
 examples_zh:
-  - 使用幕僚长协同完成此任务
-  - 帮我协调跨部门视角梳理当前项目的核心决策
+  - "我有个跨部门的定价问题，帮我召集 CFO、CCO 和 CDO 一起讨论并汇总建议"
+  - "把刚才关于明年招聘的决策记录下来"
 ---
 
 # Chief of Staff

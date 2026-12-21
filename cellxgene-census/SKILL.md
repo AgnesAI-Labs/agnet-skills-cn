@@ -20,11 +20,12 @@ tags:
 examples:
   - Use cellxgene census for this task
   - Help me apply cellxgene census to my current project
-name_zh: 单细胞图谱数据库
-description_zh: 通过编程查询 CZ CELLxGENE Census 公开单细胞与空间转录组数据、基因表达切片及图谱对比。
+name_zh: "CELLxGENE Census 单细胞查询"
+description_zh: >-
+  通过编程方式查询 CZ CELLxGENE Census 的版本化公共单细胞与空间转录组数据，支持元数据筛选、基因表达切片、嵌入和来源 H5AD 下载。
 examples_zh:
-  - 使用 cellxgene census 完成此任务
-  - 帮我将 cellxgene census 应用到当前项目中
+  - "从 CELLxGENE Census 查人类肝脏的细胞类型计数和基因表达切片"
+  - "比较不同组织里某基因的细胞表达，并导出对应数据集信息"
 ---
 
 # CZ CELLxGENE Census

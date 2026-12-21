@@ -22,11 +22,12 @@ tags:
 examples:
   - Use technical writer for this task
   - Help me apply technical writer to my current project
-name_zh: 技术文档撰写
-description_zh: 基于真实代码撰写并重构README、指南、架构文档与SOP，尽可能验证所有命令与示例。
+name_zh: "技术文档撰写"
+description_zh: >-
+  基于真实代码或产品撰写和重构各类技术文档，包括 README、教程、操作指南、架构文档、上手文档、运维手册、故障排查和发布说明，尽量核实命令与示例。
 examples_zh:
-  - 使用技术文档撰写完成此任务
-  - 帮我将技术文档撰写应用到当前项目中
+  - "帮我给这个项目写一份清晰的 README，把安装和快速开始放前面"
+  - "把这些零散的部署笔记整理成一份新人也能照着做的运维手册"
 ---
 
 # Technical Writer

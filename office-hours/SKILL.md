@@ -15,11 +15,12 @@ tags:
 examples:
   - Use office hours for this task
   - Help me apply office hours to my current project
-name_zh: 创始人答疑
-description_zh: 通过六个 YC 风格问题提供创始人建议，适合创始人迷茫或不知如何提问时使用。
+name_zh: "创始人 Office Hours 问诊"
+description_zh: >-
+  模拟 YC Office Hours，要求创始人在获得任何建议前先书面回答六个问题，覆盖问题、客户、分发、壁垒、资本和创始人契合度。
 examples_zh:
-  - 对当前任务使用创始人答疑
-  - 帮我在当前项目中应用创始人答疑
+  - "我准备启动一个新项目，帮我用 YC office hours 的六个问题过一遍。"
+  - "融资前帮我压力测试一下商业模式，别急着给方案。"
 ---
 
 # /c-level-agents:office-hours — Six-Question Founder Interrogation

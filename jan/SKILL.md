@@ -23,14 +23,12 @@ tags:
 examples:
   - Use jan for this task
   - Help me apply jan to my current project
-name_zh: 一月
+name_zh: "Jan 本地大模型运行"
 description_zh: >-
-  Jan 是一款开源桌面应用程序，可在您自己的计算机上运行 LLM，并通过兼容 OpenAI 和 Anthropic 的本地 API
-  为它们提供服务。使用此技能安装 Jan，启动并保护其本地 API 服务器 (127.0.0.1:1337)，从curl 或 OpenAI SDK
-  调用它，并检查数据文件夹中的模型和线程文件。它还标记了哪些步骤
+  Jan 是开源的桌面应用，可在本地运行大语言模型，并通过兼容 OpenAI 与 Anthropic 的本地 API 对外提供服务。
 examples_zh:
-  - 使用 jan 执行此任务
-  - 帮助我将 jan 应用到我当前的项目中
+  - "帮我把 Jan 装好并启动本地 API 服务，给脚本调用"
+  - "查一下 Jan 数据目录里已下载了哪些模型、占用多大空间"
 ---
 
 # Jan — a local ChatGPT-style app with a built-in API server

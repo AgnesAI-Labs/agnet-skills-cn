@@ -18,11 +18,12 @@ tags:
 examples:
   - Use nodejs backend patterns for this task
   - Help me apply nodejs backend patterns to my current project
-name_zh: Node 后端模式
-description_zh: 使用 Express/Fastify 构建生产级 Node.js 后端服务，落地中间件、错误处理、鉴权、数据库集成与 API 规范。
+name_zh: "Node.js 后端模式"
+description_zh: >-
+  用 Express 或 Fastify 构建生产级 Node.js 后端，涵盖中间件模式、错误处理、认证授权、数据库集成、REST/GraphQL API 设计、微服务和后台任务。
 examples_zh:
-  - 使用 Node 后端模式处理此任务
-  - 帮我将 Node 后端模式应用到当前项目
+  - "用 Fastify 搭一个带 JWT 认证和统一错误处理的 REST API"
+  - "给 Node.js 后端设计中间件和数据库访问分层，方便后续扩展"
 ---
 
 # Node.js Backend Patterns

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use landing page copywriter for this task
   - Help me apply landing page copywriter to my current project
-name_zh: 落地页文案撰写
-description_zh: 运用PAS、AIDA等框架撰写高转化落地页文案，涵盖标题、卖点、FAQ及CTA按钮。
+name_zh: "落地页文案撰写"
+description_zh: >-
+  撰写以转化为目标的落地页文案，包括标题、副标题、价值主张、功能卖点、社会证明、FAQ 和 CTA，运用 PAS、AIDA 或 StoryBrand 框架。
 examples_zh:
-  - 使用落地页文案撰写完成此任务
-  - 帮我将落地页文案撰写应用到当前项目中
+  - "给我们的新 SaaS 产品写一版落地页文案，用 PAS 框架突出痛点"
+  - "帮我写 5 个 A/B 测试用的主标题和 CTA 按钮文案变体"
 ---
 
 # Landing Page Copywriter

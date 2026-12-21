@@ -17,11 +17,12 @@ tags:
 examples:
   - Use sports podcast outline generator for this task
   - Help me apply sports podcast outline generator to my current project
-name_zh: 体育播客大纲
-description_zh: 设计结构化体育播客单集大纲，规划环节时长、辩论议题、热评、听众问答与广告口播。
+name_zh: "体育播客大纲"
+description_zh: >-
+  生成结构化的体育播客单集大纲，规划各环节时长、辩论话题、犀利观点、听众提问和广告插入位置，并准备嘉宾访谈提纲。
 examples_zh:
-  - 使用体育播客大纲完成此任务
-  - 帮我将体育播客大纲应用到当前项目中
+  - "帮我策划一期 45 分钟的足球播客大纲，含各环节时长和广告位"
+  - "这期要聊 NBA 交易截止日，设计几个辩论话题和听众提问"
 ---
 
 # Sports Podcast Outline Generator

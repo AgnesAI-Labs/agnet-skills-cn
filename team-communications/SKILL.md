@@ -16,11 +16,12 @@ tags:
 examples:
   - Use team communications for this task
   - Help me apply team communications to my current project
-name_zh: 团队内部沟通写作
-description_zh: 按目标受众格式起草各类内部沟通材料，包括 3P 进展、周报/状态报告、内刊、FAQ、事故报告及管理层汇报。
+name_zh: "团队内部沟通写作"
+description_zh: >-
+  起草各类内部沟通内容，包括 3P 更新、周报与状态报告、内部通讯、FAQ、事故报告和面向管理层的更新，并按受众匹配合适格式。
 examples_zh:
-  - 使用团队内部沟通写作完成此任务
-  - 帮我将团队内部沟通写作应用到当前项目
+  - "帮我写一份本周的 3P 进展更新发给团队"
+  - "根据这次线上事故的经过写一份事故复盘报告"
 ---
 
 # Internal Comms

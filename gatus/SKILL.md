@@ -21,14 +21,12 @@ tags:
 examples:
   - Use gatus for this task
   - Help me apply gatus to my current project
-name_zh: 盖图斯
+name_zh: "Gatus 健康检查与状态页"
 description_zh: >-
-  Gatus 是一个用 Go 编写的自托管运行状况检查和状态页面工具，通过单个 YAML 文件进行配置。当用户要求监视 HTTP、TCP、DNS、ICMP 或
-  TLS 端点、定义状态代码、响应时间或 JSON 正文的通过/失败条件、发送 Slack、PagerDuty
-  或电子邮件警报、发布状态页面或运行无数据的正常运行时间监视器时使用
+  用单个 YAML 文件配置的自托管健康检查与状态页工具，可监控 HTTP、TCP、DNS、ICMP 和 TLS 端点，按状态码、响应时间或响应体判定并触发告警。
 examples_zh:
-  - 使用 gatus 执行此任务
-  - 帮助我将 gatus 应用到我当前的项目中
+  - "帮我写一份 Gatus 配置，监控 Node.js API 和前端并设置连续失败时发 Slack 告警"
+  - "Gatus 改完条件后启动不了，帮我看看 YAML 里条件语法哪里写错了"
 ---
 
 # Gatus — Lightweight Health Check Dashboard

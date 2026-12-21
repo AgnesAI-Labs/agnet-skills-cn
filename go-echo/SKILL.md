@@ -21,14 +21,12 @@ tags:
 examples:
   - Use go echo for this task
   - Help me apply go echo to my current project
-name_zh: 回显
+name_zh: "Go Echo Web 框架"
 description_zh: >-
-  Echo 是一个用于 REST API 的极简、高性能 Go Web 框架，具有快速路由器、路由组、中间件、请求绑定和验证以及集中式错误处理。当要求使用
-  Echo 构建 Go API、向 Echo 应用程序添加 JWT 身份验证、CORS、速率限制或请求日志记录、绑定和验证 JSON 或将 Echo v4
-  代码迁移到 v5 时使用。
+  Echo 是轻量高性能的 Go Web 框架，提供路由、路由组、中间件、请求绑定校验和集中错误处理，涵盖 JWT 认证、CORS、限流以及 v4 到 v5 的迁移。
 examples_zh:
-  - 使用 go echo 来完成此任务
-  - 帮助我将 go echo 应用到我当前的项目中
+  - "用 Echo v5 写一个分页用户列表接口，绑定并校验 JSON 请求体。"
+  - "给 /api/v1 下的路由加 JWT 认证中间件，/health 保持公开。"
 ---
 
 # Echo — High-Performance Go Web Framework

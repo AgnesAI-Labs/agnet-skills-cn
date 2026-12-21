@@ -23,11 +23,12 @@ tags:
 examples:
   - Use langflow for this task
   - Help me apply langflow to my current project
-name_zh: Langflow 编排
-description_zh: AI Agent 可视化工作流构建器，支持将流程发布为 REST API 与 MCP 工具，以及 Docker 部署与流程导入导出。
+name_zh: "Langflow 可视化编排"
+description_zh: >-
+  在浏览器画布上可视化搭建 AI 智能体和工作流，把每个流程发布为 REST API 端点或 MCP 工具，涵盖 Docker 部署、API 调用、流程导入导出和 lfx 本地运行。
 examples_zh:
-  - 使用 Langflow 完成此任务
-  - 帮我将 Langflow 应用到当前项目中
+  - "用 Docker Compose 部署 Langflow 加 PostgreSQL，并创建一个 API Key"
+  - "用 lfx 无服务器运行这个流程 JSON 文件，传入 tweaks 参数测试输出"
 ---
 
 # Langflow — Visual agent flows served as APIs and MCP tools

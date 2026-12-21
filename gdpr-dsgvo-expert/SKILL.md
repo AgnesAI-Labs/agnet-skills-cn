@@ -18,11 +18,12 @@ tags:
 examples:
   - Use gdpr dsgvo expert for this task
   - Help me apply gdpr dsgvo expert to my current project
-name_zh: GDPR 隐私合规专家
-description_zh: 用于 GDPR/DSGVO 隐私合规，扫描代码库隐私风险、编写 DPIA 评估报告并追踪第 12(3) 条数据主体请求处理时限。
+name_zh: "GDPR 与 DSGVO 合规专家"
+description_zh: >-
+  面向 GDPR 与德国 BDSG 合规，扫描代码库中的隐私风险，生成 DPIA 影响评估，并按第 12(3) 条期限跟踪数据主体请求。
 examples_zh:
-  - 使用 GDPR 隐私合规专家完成此任务
-  - 帮我将 GDPR 隐私合规专家应用到当前项目
+  - "扫描这个代码库，看看有没有在日志里打印邮箱和手机号等隐私风险"
+  - "为这个高风险处理活动生成一份 DPIA 文档并跟踪待处理的数据主体请求"
 ---
 
 # GDPR/DSGVO Expert

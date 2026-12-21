@@ -18,11 +18,12 @@ tags:
 examples:
   - Use gdpr data handling for this task
   - Help me apply gdpr data handling to my current project
-name_zh: GDPR 数据合规
-description_zh: 落地符合 GDPR 的数据处理方案，涵盖授权管理、数据主体权利与隐私保护设计，满足欧盟个人数据合规要求。
+name_zh: "GDPR 数据处理实践"
+description_zh: >-
+  提供符合 GDPR 的数据处理实现指南，涵盖个人数据分类、合法性基础、数据主体权利、同意管理和隐私优先架构设计。
 examples_zh:
-  - 使用 GDPR 数据合规处理此任务
-  - 帮我将 GDPR 数据合规应用到当前项目
+  - "帮我给用户数据表设计 GDPR 合规的保留期限和匿名化方案"
+  - "这个系统要处理欧盟用户数据，帮我审查数据处理协议和同意流程"
 ---
 
 # GDPR Data Handling

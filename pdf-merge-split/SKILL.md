@@ -20,11 +20,12 @@ tags:
 examples:
   - Use pdf merge split for this task
   - Help me apply pdf merge split to my current project
-name_zh: PDF 合并拆分
-description_zh: 将多个 PDF 合并为一个文档，或按指定页码范围与自定义顺序将 PDF 拆分为独立文件与提取指定页面。
+name_zh: "PDF 合并拆分"
+description_zh: >-
+  按指定顺序合并多个 PDF、按页码拆分、提取指定页面，并可为每个合并文件添加书签，同时处理加密输入。适用于把多份报告合成一份、按章节拆分或抽取特定页面。
 examples_zh:
-  - 使用 PDF 合并拆分处理此任务
-  - 帮我将 PDF 合并拆分应用到当前项目中
+  - "把这三份季度报告按顺序合并成一个 PDF"
+  - "把这个 200 页的 PDF 按章节拆分成多个文件"
 ---
 
 # PDF Merge & Split

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use jev eval for this task
   - Help me apply jev eval to my current project
-name_zh: Jev 模型评测调优
-description_zh: 为 Jev、Von 等分类决策模型构建标注评测集并扫描阈值与话术，上线前验证分类可靠性。
+name_zh: "Jev 模型评测调优"
+description_zh: >-
+  为 Jev、Von 等 System One 模型构建带标注的评测集，扫描不同的判定标准措辞和阈值，产出措辞准确率矩阵和校准后的阈值。
 examples_zh:
-  - 使用 Jev 模型评测调优完成此任务
-  - 帮我将 Jev 模型评测调优应用到当前项目
+  - "帮我给 Jev 的工单分类建一套标注评测集并测试不同提示词"
+  - "这个 Von 分类结果不稳定，帮我扫描阈值找出最佳配置"
 ---
 
 # Evaluating a typed-decision config

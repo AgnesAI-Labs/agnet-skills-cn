@@ -22,11 +22,12 @@ tags:
 examples:
   - Use 13c metabolic flux for this task
   - Help me apply 13c metabolic flux to my current project
-name_zh: 13C 代谢流分析
-description_zh: 基于碳-13 同位素示踪与 mfapy 模拟估算细胞内代谢通量，支持 MDV/MID 与通量诊断。
+name_zh: "13C 代谢流分析"
+description_zh: >-
+  基于稳态碳-13 同位素示踪数据估算胞内代谢通量，使用经校验的原子映射、mfapy 同位素模拟与带约束的多起点拟合，并提供通量剖面诊断，判断标记数据能否约束特定通路通量。适用于 13C-MFA、平行示踪实验与质量同位素分布分析。
 examples_zh:
-  - 在当前任务中使用 13C 代谢流分析
-  - 帮我将 13C 代谢流分析应用到当前项目中
+  - "用这批 13C 标记实验的 MDV 数据，估算中心碳代谢的通量分布"
+  - "帮我判断现有标记测量是否足以约束这条支路的通量分裂"
 ---
 
 # Carbon-13 metabolic flux inference

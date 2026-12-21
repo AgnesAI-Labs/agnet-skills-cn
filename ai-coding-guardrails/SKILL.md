@@ -20,11 +20,12 @@ tags:
 examples:
   - Use ai coding guardrails for this task
   - Help me apply ai coding guardrails to my current project
-name_zh: AI 编程护栏
-description_zh: 在 AI 编程智能体编写或重构生产代码时约束其常见失误，防止过度设计、范围蔓延、虚构 API、未验证即汇报完成或删改测试。
+name_zh: "AI 编程防错护栏"
+description_zh: >-
+  在 AI 编程代理编写或重构生产代码时约束常见失误，如过度设计、悄悄扩大改动范围、臆造 API、未验证就宣称完成以及删测试凑通过，适用于要求严谨、可审查代码的场景。
 examples_zh:
-  - 使用 AI 编程护栏完成此任务
-  - 帮我将 AI 编程护栏应用到当前项目中
+  - "按生产级标准重构这个支付模块，改完前逐条检查有没有臆造的 API 或遗漏的测试"
+  - "上次那个代理说已经修好了，帮我复查它的改动是否偷偷改了范围或删了测试"
 ---
 
 # AI Coding Guardrails

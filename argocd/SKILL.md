@@ -21,13 +21,12 @@ tags:
 examples:
   - Use argocd for this task
   - Help me apply argocd to my current project
-name_zh: argocd
+name_zh: "Argo CD GitOps 部署"
 description_zh: >-
-  Argo CD 是一种声明式 GitOps 持续交付工具，可让 Kubernetes 集群与 Git 中存储的清单保持同步。当用户要求安装 Argo
-  CD、定义应用程序或应用程序集资源、配置同步策略和 Wave、使用 AppProjects 限制团队、回滚部署或使用 argocd CLI 时使用。
+  使用声明式 GitOps 工具 Argo CD 保持 Kubernetes 集群与 Git 中的清单同步，涵盖 Application 与 ApplicationSet 定义、同步策略与波次、项目权限和版本回滚。
 examples_zh:
-  - 使用 argocd 执行此任务
-  - 帮助我将 argocd 应用到我当前的项目中
+  - "帮我写一个 Argo CD Application，自动同步这个 Kustomize 应用"
+  - "上次发布有问题，帮我用 Argo CD 回滚到上一个版本"
 ---
 
 # Argo CD

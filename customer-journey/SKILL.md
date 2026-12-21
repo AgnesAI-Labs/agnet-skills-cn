@@ -18,11 +18,12 @@ tags:
 examples:
   - Use customer journey for this task
   - Help me apply customer journey to my current project
-name_zh: 客户旅程映射
-description_zh: 基于五阶段认知旅程绘制客户在 Google、AI 聊天机器人及社交平台上的发现、评估与选择路径，指导内容规划。
+name_zh: "买家认知旅程分析"
+description_zh: >-
+  按五阶段认知模型梳理买家在 Google、ChatGPT、Claude、Perplexity 和社交平台上如何发现、比较和选择产品，给出各阶段搜索意图、AI 提示词和内容策略建议。
 examples_zh:
-  - 使用客户旅程映射完成此任务
-  - 帮我将客户旅程映射应用到当前项目中
+  - "按五阶段认知旅程分析我们的关键词列表，给出每个阶段该做什么内容"
+  - "看看买家在 ChatGPT 里会怎么搜我们的产品，以及各阶段的内容策略"
 ---
 
 # Customer journey

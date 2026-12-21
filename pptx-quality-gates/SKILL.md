@@ -17,11 +17,12 @@ tags:
 examples:
   - Use pptx quality gates for this task
   - Help me apply pptx quality gates to my current project
-name_zh: PPTX 质量门禁
-description_zh: 校验与修复可编辑 PPTX 文稿的版面几何、无障碍性、原生可编辑性及 OOXML 包完整性。
+name_zh: "PPTX 质量门禁校验"
+description_zh: >-
+  在交付前校验或修复可编辑 PPTX 演示文稿，检查几何布局、无障碍阅读顺序、原生可编辑性、来源追溯以及 OOXML 文件包完整性，确保满足确定性通过标准。
 examples_zh:
-  - 在当前任务中使用 PPTX 质量门禁
-  - 帮我将 PPTX 质量门禁应用到当前项目中
+  - "交付前帮我检查这个 PPTX 的布局越界和 OOXML 包完整性问题"
+  - "修复这份演示文稿的无障碍阅读顺序和隐藏幻灯片问题"
 ---
 
 # PPTX Quality Gates

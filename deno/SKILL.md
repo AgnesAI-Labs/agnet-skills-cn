@@ -21,14 +21,12 @@ tags:
 examples:
   - Use deno for this task
   - Help me apply deno to my current project
-name_zh: 德诺
+name_zh: "Deno 运行时"
 description_zh: >-
-  协助使用 Deno 运行时构建安全的 JavaScript 和 TypeScript 应用程序。在使用 Deno 的内置工具、权限模型、npm 兼容性和
-  Web 标准 API 创建服务器、CLI 工具或脚本时使用。触发词： deno、 deno 部署、 deno 服务、 deno kv、 deno 权限、
-  安全运行时、 jsr。
+  使用 Deno 运行时构建安全的 JavaScript 和 TypeScript 应用，涵盖原生 TypeScript 执行、权限模型、npm 兼容、Web 标准 API、内置测试与格式化工具以及 Deno KV 等服务端能力。
 examples_zh:
-  - 使用 deno 执行此任务
-  - 帮助我将 eno 应用到我当前的项目中
+  - "用 Deno 写一个带权限控制的命令行工具，并编译成可执行文件。"
+  - "帮我把这个 Node 项目迁移到 Deno，尽量用内置的测试和格式化工具。"
 ---
 
 # Deno

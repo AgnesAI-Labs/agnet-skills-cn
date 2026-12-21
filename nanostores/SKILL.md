@@ -22,11 +22,12 @@ tags:
 examples:
   - Use nanostores for this task
   - Help me apply nanostores to my current project
-name_zh: Nano Stores
-description_zh: 轻量级跨框架原子状态管理库，支持 React、Vue、Svelte 等多框架及 Astro 孤岛间状态共享与异步派生。
+name_zh: "Nano Stores 状态管理"
+description_zh: >-
+  极轻量、框架无关的状态管理库，用 atoms、maps、computed 等原子 store 组合共享状态，支持 React、Vue、Svelte、Solid、Astro 等并带惰性订阅。
 examples_zh:
-  - 使用 Nano Stores 处理此任务
-  - 帮我将 Nano Stores 应用到当前项目中
+  - "用 nanostores 让 React 和 Vue 两个 island 共享同一个购物车状态"
+  - "我想从 Zustand 迁移到 nanostores，派生 store 和异步数据该怎么写？"
 ---
 
 # Nanostores — Tiny State Manager

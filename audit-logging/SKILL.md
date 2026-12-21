@@ -22,13 +22,12 @@ tags:
 examples:
   - Use audit logging for this task
   - Help me apply audit logging to my current project
-name_zh: 审核日志记录
+name_zh: "合规审计日志"
 description_zh: >-
-  构建防篡改审核日志以确保合规性（SOC 2、HIPAA、PCI DSS）：仅附加 PostgreSQL 表，其中包含在数据库内计算的哈希链、验证查询以及
-  AWS CloudTrail 加 S3 对象锁存档。在构建合规性审计跟踪、跟踪谁在何时做了什么或实现满足以下要求的不可变事件日志时使用
+  基于 PostgreSQL 构建防篡改的合规审计日志，通过库内哈希链、只追加表和 CloudTrail 加 S3 Object Lock 归档，满足 SOC 2、HIPAA 与 PCI DSS 留存要求。
 examples_zh:
-  - 为此任务使用审核日志记录
-  - 帮助我将审核日志记录应用到我当前的项目
+  - "帮我设计一张防篡改的患者访问审计日志表并附上校验查询"
+  - "写一个查询证明没人改过上周的访问记录"
 ---
 
 # Audit Logging

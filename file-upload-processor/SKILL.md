@@ -22,13 +22,12 @@ tags:
 examples:
   - Use file upload processor for this task
   - Help me apply file upload processor to my current project
-name_zh: 文件上传处理器
+name_zh: "Web 文件上传功能开发"
 description_zh: >-
-  当用户需要为 Web 应用程序构建文件上传功能时。当用户提到“文件上传”、“图像上传”、“上传端点”、“分段上传”、“预签名 URL”、“S3
-  上传”、“文件验证”、“上传到云存储”或“接受用户文件”时使用。处理上传端点、文件验证（类型、大小、魔字节）、云
+  为 Web 应用构建安全的文件上传功能，处理分片表单上传、大文件预签名 URL、基于魔数的文件类型校验、大小限制、S3/GCS/R2 云存储集成以及上传状态跟踪。
 examples_zh:
-  - 使用文件上传处理器执行此任务
-  - 帮助我将文件上传处理器应用到我当前的项目中
+  - "给这个 Express 接口加上图片上传，要校验文件头而不只看扩展名"
+  - "大视频上传老是超时，帮我改成客户端直接传到 S3 的预签名上传"
 ---
 
 # File Upload Processor

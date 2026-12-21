@@ -25,11 +25,12 @@ tags:
 examples:
   - Use devils advocate for this task
   - Help me apply devils advocate to my current project
-name_zh: 魔鬼代言人辩手
-description_zh: 站在对立面给出最坦诚有力的反驳，梳理三大核心隐患、开展事前验尸并明确方案成立的前提。
+name_zh: "魔鬼代言人反驳"
+description_zh: >-
+  对用户倾向的决策、计划或观点提出最强有力的诚实反方论证，按后果排出最多三条反对意见，做简短事前验尸，并说明选择成立需要满足哪些条件，支持不同强度。
 examples_zh:
-  - 使用魔鬼代言人辩手完成此任务
-  - 帮我将魔鬼代言人辩手应用到当前项目
+  - "我打算把产品价格上调 20%，请当魔鬼代言人狠狠反驳我。"
+  - "帮我压力测试一下这个招聘决定，看看我可能忽略了什么风险。"
 ---
 
 # Devil's Advocate

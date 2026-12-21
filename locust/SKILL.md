@@ -22,11 +22,12 @@ tags:
 examples:
   - Use locust for this task
   - Help me apply locust to my current project
-name_zh: Locust 压测
-description_zh: 开源 Python 负载测试框架，通过编写 Python 代码定义用户行为，支持 Web UI 实时监控与分布式并发压测。
+name_zh: "Locust 负载测试"
+description_zh: >-
+  用开源 Python 框架 Locust 编写用户行为脚本，通过 Web 界面或无头模式在 CI 中对 API 做并发压测，支持分布式和自定义负载曲线。
 examples_zh:
-  - 使用 Locust 完成此任务
-  - 帮我将 Locust 应用到当前项目中
+  - "写一个 locustfile.py 模拟 2000 个并发用户压测登录接口"
+  - "在 CI 里无头运行 Locust，错误率超标就让构建失败"
 ---
 
 # Locust

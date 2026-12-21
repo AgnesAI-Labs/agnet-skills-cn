@@ -20,11 +20,12 @@ tags:
 examples:
   - Use access lifecycle for this task
   - Help me apply access lifecycle to my current project
-name_zh: 用户权限生命周期
-description_zh: 开展用户权限复核，比对 HR 花名册与账号列表，排查离职未销号及无主服务账号，满足 SOC 2、ISO 27001 等审计要求。
+name_zh: "用户权限生命周期"
+description_zh: >-
+  用于准备或执行用户权限复核，核对离职人员账号是否已停用、找出无主或孤立账号，并应对 SOC 2、ISO 27001、PCI DSS、HIPAA 或 NIST 800-53 的审计要求。将 HR 花名册与账号导出比对，检验复核活动的覆盖与撤销执行情况。
 examples_zh:
-  - 使用用户权限生命周期完成此任务
-  - 帮我将用户权限生命周期应用到当前项目
+  - "把这份 HR 离职名单和账号导出对一下，找出还没停用的账号"
+  - "帮我们做一次季度权限复核，检查有没有人审批了自己的权限"
 ---
 
 # Access Lifecycle

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use webinar content repurposer for this task
   - Help me apply webinar content repurposer to my current project
-name_zh: 网络研讨会内容复用
-description_zh: 将网络研讨会录像转化为系列博客、社媒片段、信息图创意、邮件序列与销售单页。
+name_zh: "网络研讨会内容复用"
+description_zh: >-
+  将网络研讨会录像转化为博客系列、社交媒体片段、信息图创意、邮件序列和销售单页等多种内容资产，提炼关键时刻、金句与洞察。
 examples_zh:
-  - 使用网络研讨会内容复用完成此任务
-  - 帮我将网络研讨会内容复用应用到当前项目中
+  - "把这期网络研讨会的逐字稿拆成博客系列和几条社媒短帖"
+  - "从研讨会录像里提炼 10 句金句和一份邮件序列大纲"
 ---
 
 # Webinar Content Repurposer

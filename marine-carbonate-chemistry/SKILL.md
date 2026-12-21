@@ -21,11 +21,12 @@ tags:
 examples:
   - Use marine carbonate chemistry for this task
   - Help me apply marine carbonate chemistry to my current project
-name_zh: 海洋碳酸盐化学计算
-description_zh: 使用 PyCO2SYS 求解海水碳酸盐化学体系，计算碱度、pH、pCO2 与文石/方解石饱和度。
+name_zh: "海洋碳酸盐化学计算"
+description_zh: >-
+  用 PyCO2SYS 计算海水碳酸盐化学，处理总碱度、溶解无机碳、pH、pCO2、矿物饱和度、Revelle 因子、温压校正及不确定度传播。
 examples_zh:
-  - 使用海洋碳酸盐化学计算能力完成此任务
-  - 帮我将海洋碳酸盐化学计算应用到当前项目中
+  - "用 PyCO2SYS 算一下这批瓶装海水的文石饱和度"
+  - "把实验室测的总碱度和 DIC 换算成现场条件下的 pH 和 pCO2"
 ---
 
 # Marine Carbonate Chemistry

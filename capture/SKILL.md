@@ -16,11 +16,12 @@ tags:
 examples:
   - Use capture for this task
   - Help me apply capture to my current project
-name_zh: 灵感碎片整理
-description_zh: 将杂乱的想法、任务、计划或长段速记自动归类整理为清晰的项目、待办与关联关系，确保无信息遗漏。
+name_zh: "灵感碎片整理"
+description_zh: >-
+  将用户倾倒的大段混乱想法、任务和计划整理成项目、任务、关联和可协助事项四个部分的结构化清单，借助 dump_classifier.py 分类，确保不丢失任何信息。
 examples_zh:
-  - 使用灵感碎片整理完成此任务
-  - 帮我将灵感碎片整理应用到当前项目
+  - "我脑子里现在一堆事情，帮我整理一下：先记下周末要买的东西，还有三个项目想法"
+  - "帮我整理这段乱糟糟的备忘录，把里面的任务和想法分开列清楚"
 ---
 
 # Capture — Brain-Dump Organizer

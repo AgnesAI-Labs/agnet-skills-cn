@@ -15,11 +15,12 @@ tags:
 examples:
   - Use intl expansion for this task
   - Help me apply intl expansion to my current project
-name_zh: 国际市场扩张
-description_zh: 规划海外市场拓展：目标国家筛选、准入模式选择、本地化适配、合规监管及区域市场推广策略。
+name_zh: "国际市场扩张"
+description_zh: >-
+  提供进入新市场的框架，涵盖市场选择、进入模式、本地化清单、监管评估和区域市场推广策略。
 examples_zh:
-  - 使用国际市场扩张完成此任务
-  - 帮我制定当前项目的海外市场准入与推广计划
+  - "我们想把 SaaS 产品拓展到日本市场，帮我做进入策略分析"
+  - "帮我评估进入德国市场的模式选择和本地化清单"
 ---
 
 # International Expansion

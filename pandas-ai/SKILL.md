@@ -20,11 +20,12 @@ tags:
 examples:
   - Use pandas ai for this task
   - Help me apply pandas ai to my current project
-name_zh: PandasAI 分析
-description_zh: 使用自然语言向 pandas DataFrame 与 CSV 提问，由 LLM 自动生成并执行分析代码与图表，支持 OpenAI 与本地 Ollama。
+name_zh: "PandasAI 对话式分析"
+description_zh: >-
+  PandasAI 让用户用自然语言向 pandas DataFrame 和 CSV 提问，由大语言模型生成并执行分析代码，返回文本、数字、表格或图表，支持多个数据表联合查询和本地 Ollama 模型。
 examples_zh:
-  - 使用 PandasAI 处理此任务
-  - 帮我将 PandasAI 应用到当前项目中
+  - "帮我用 PandasAI 分析这份销售 CSV，按地区统计月度趋势并画图"
+  - "配置 PandasAI 3 使用本地 Ollama 模型，然后查询用户表里的流失情况"
 ---
 
 # PandasAI

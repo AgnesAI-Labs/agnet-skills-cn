@@ -21,12 +21,12 @@ tags:
 examples:
   - Use alert optimizer for this task
   - Help me apply alert optimizer to my current project
-name_zh: 警报优化器
+name_zh: "告警规则与值班优化"
 description_zh: >-
-  重构和优化监控平台（Sentry、PagerDuty、Datadog、OpsGenie）的警报规则。当有人要求“减少警报噪音”、“修复警报疲劳”、“创建警报规则”、“设置升级策略”、“调整警报阈值”或“创建待命运行手册”时使用。生成特定于平台的警报配置和分层升级
+  根据错误监控数据重构告警规则，划分严重等级、设计升级策略并生成值班手册，支持 Sentry、PagerDuty、Datadog 和 OpsGenie，适用于降低告警噪音和缓解告警疲劳。
 examples_zh:
-  - 使用警报优化器执行此任务
-  - 帮助我将警报优化器应用到我当前的项目中
+  - "我们的 Sentry 告警太吵了，帮我按严重等级重写规则并配置升级策略"
+  - "给数据库死锁告警写一份值班处理手册，包含诊断步骤和升级路径"
 ---
 
 # Alert Optimizer

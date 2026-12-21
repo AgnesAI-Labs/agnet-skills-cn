@@ -22,14 +22,12 @@ tags:
 examples:
   - Use val town for this task
   - Help me apply val town to my current project
-name_zh: 瓦尔镇
+name_zh: "Val Town 无服务器函数"
 description_zh: >-
-  使用 Val Town 立即编写和部署服务器端 TypeScript 函数。当有人要求“快速部署函数”、“无服务器 TypeScript”、“快速 API
-  端点”、“webhook 处理程序”、“云中的 cron 作业”、“Val Town”、“无需基础设施的即时 API”或“无需服务器部署脚本”时使用。涵盖
-  HTTP、cron 和电子邮件触发器、SQL
+  使用 Val Town 编写并即时部署 TypeScript 或 JavaScript 服务端函数，支持 HTTP、定时和邮件触发器、SQLite 存储、环境变量以及 vt CLI 本地开发。
 examples_zh:
-  - 使用 val 镇来执行此任务
-  - 帮助我将 val Town 应用到我当前的项目中
+  - "在 Val Town 上写一个定时函数，每小时检查服务状态并记录到 SQLite"
+  - "帮我做一个接收 GitHub Webhook 并转发到 Slack 的 Val Town 函数"
 ---
 
 # Val Town

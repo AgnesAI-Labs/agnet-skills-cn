@@ -22,11 +22,12 @@ tags:
 examples:
   - Use pinecone for this task
   - Help me apply pinecone to my current project
-name_zh: Pinecone 向量库
-description_zh: 全托管生产级向量数据库，支持自动扩缩容、混合检索、元数据过滤与低延迟 RAG 查询。
+name_zh: "Pinecone 向量数据库"
+description_zh: >-
+  Pinecone 是全托管、自动扩缩容的向量数据库，支持稠密加稀疏混合检索、元数据过滤和命名空间，适用于生产级 RAG、推荐系统和规模化语义搜索。
 examples_zh:
-  - 使用 Pinecone 完成此任务
-  - 帮我将 Pinecone 应用到当前项目中
+  - "用 Pinecone 搭建一个生产级 RAG 知识库检索"
+  - "在 Pinecone 里建索引并做带元数据过滤的混合搜索"
 ---
 
 # Pinecone - Managed Vector Database

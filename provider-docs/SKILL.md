@@ -19,11 +19,12 @@ tags:
 examples:
   - Use provider docs for this task
   - Help me apply provider docs to my current project
-name_zh: Provider文档生成
-description_zh: 按HashiCorp规范及tfplugindocs模板编写、更新与校验Terraform Registry Provider文档。
+name_zh: "Terraform Provider 文档生成"
+description_zh: >-
+  为 Terraform Registry 创建、更新和审查 provider 文档，遵循 HashiCorp 推荐模式，使用 tfplugindocs 模板和 schema 描述，覆盖资源、数据源、函数、Action 和指南等文档。
 examples_zh:
-  - 使用 Provider 文档生成完成此任务
-  - 帮我为当前项目生成或校验 Provider 文档
+  - "帮我给新加的 resource 补充 schema 描述并生成 Terraform Registry 文档"
+  - "检查这个 provider 的 tfplugindocs 模板，修复 Registry 上缺失或错误的文档"
 ---
 
 # Terraform Provider Docs

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use capacitor for this task
   - Help me apply capacitor to my current project
-name_zh: 电容器
+name_zh: "Capacitor 混合移动应用"
 description_zh: >-
-  Capacitor 是一个运行时，它将 Web 应用程序打包为本机 iOS 和 Android 应用程序，并向 JavaScript 公开本机设备
-  API。当有人要求“将我的网站转换为移动应用程序”、“电容器”、“网络到本机应用程序”、“从 JavaScript 访问摄像头”、“将网络应用程序部署到
-  App Store”、“混合移动应用程序”或“离子电容器”时使用。涵盖本机 API acc
+  Capacitor 可将 Web 应用打包成原生 iOS 和 Android 应用，并向 JavaScript 暴露相机、文件系统、推送、生物识别等原生 API，支持插件体系和应用商店发布，适用于把现有网页应用转成移动端。
 examples_zh:
-  - 使用电容器来完成此任务
-  - 帮我将电容器应用到我当前的项目中
+  - "把这个 React 网站用 Capacitor 打包成 iOS 和 Android 应用"
+  - "在 Capacitor 项目里接入相机插件，实现拍照上传功能"
 ---
 
 # Capacitor

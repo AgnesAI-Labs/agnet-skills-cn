@@ -18,11 +18,12 @@ tags:
 examples:
   - Use scvelo for this task
   - Help me apply scvelo to my current project
-name_zh: scVelo RNA速率
-description_zh: 基于剪接与未剪接单细胞RNA计数利用scVelo分析RNA速率，拟合动力学模型、绘制相图、构建速率图并估计潜在时间。
+name_zh: "scVelo RNA 速率分析"
+description_zh: >-
+  用 scVelo 基于剪接与未剪接单细胞 RNA 计数做 RNA 速率分析，拟合稳态或动力学模型，查看基因相图、构建速率图并估计潜在时间，需配合 Scanpy 使用。
 examples_zh:
-  - 在这个任务中使用 scvelo
-  - 帮我将 scvelo 应用到当前项目中
+  - "用 scVelo 对这份单细胞数据做动力学 RNA 速率分析并画出 UMAP 速率箭头图"
+  - "帮我检查这几个基因的相图，判断它们的转录动力学是否合理"
 ---
 
 # scVelo RNA Velocity

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use xano for this task
   - Help me apply xano to my current project
-name_zh: Xano 无代码后端
-description_zh: 无代码/低代码后端平台，无需编写服务端代码即可构建 REST API、PostgreSQL 数据库、用户鉴权及 XanoScript 逻辑。
+name_zh: "Xano 无代码后端"
+description_zh: >-
+  使用 Xano 无代码/低代码平台搭建 REST API、PostgreSQL 数据库和用户认证，支持数据表、接口、后台任务、Webhook 以及 CLI 和 MCP 集成。
 examples_zh:
-  - 使用 xano 完成此任务
-  - 帮我将 xano 应用到当前项目
+  - "在 Xano 里建一个带登录注册和商品表的 REST API"
+  - "用 Xano CLI 把前端应用连接到后端的用户认证接口"
 ---
 
 # Xano — No-Code Backend Builder

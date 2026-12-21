@@ -22,14 +22,12 @@ tags:
 examples:
   - Use simulation orchestrator for this task
   - Help me apply simulation orchestrator to my current project
-name_zh: 模拟协调器
+name_zh: "多仿真任务编排"
 description_zh: >-
-  编排多重模拟活动 - 生成参数扫描配置（网格、linspace
-  或拉丁超立方体采样），初始化和跟踪批量作业活动，监控作业完成状态，并通过所有运行的汇总统计数据汇总结果。在跨 dt、kappa 或其他模拟输入、manag
-  运行参数研究时使用
+  编排多仿真实验活动：生成网格、linspace 或拉丁超立方参数扫描配置，初始化并跟踪批量作业，汇总各次运行结果并计算统计指标以找出最佳参数组合。
 examples_zh:
-  - 使用模拟协调器执行此任务
-  - 帮助我将模拟协调器应用到我当前的项目中
+  - "给 dt 和 kappa 生成一组参数扫描并启动批量仿真任务"
+  - "把已完成的几十个仿真结果汇总，统计哪组参数效果最好"
 ---
 
 # Simulation Orchestrator

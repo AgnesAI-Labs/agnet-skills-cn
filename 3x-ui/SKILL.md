@@ -22,14 +22,12 @@ tags:
 examples:
   - Use 3x ui for this task
   - Help me apply 3x ui to my current project
-name_zh: 3x 用户界面
+name_zh: "3x-ui 代理面板"
 description_zh: >-
-  部署和操作 3x-ui，这是一个用于 Xray 核心代理服务器的 Web 控制面板，并通过其 REST API 编写脚本：创建入站、添加具有流量配额、过期和
-  IP 限制的客户端、读取使用情况以及重新启动 Xray。当被要求“安装 3x-ui”、“在 Docker 中运行 Xray 面板”、“添加具有 50 GB
-  限制的代理用户”、“使用其 API 自动执行 3x-ui”时使用
+  部署并运维 Xray-core 的 Web 管理面板 3x-ui，并通过 REST API 自动化操作，如创建入站、添加带流量配额和到期时间的客户端、读取用量和重启 Xray。适用于安装面板、Docker 部署与凭据重置等场景。
 examples_zh:
-  - 使用 3x ui 执行此任务
-  - 帮助我将 3x ui 应用到我当前的项目中
+  - "在一台新 VPS 上安装 3x-ui，改掉默认账号密码并开启 HTTPS"
+  - "用 3x-ui 的 API 给外包同事开一个 50GB 流量的 VLESS 客户端"
 ---
 
 # 3x-ui — web panel and API for Xray-core servers

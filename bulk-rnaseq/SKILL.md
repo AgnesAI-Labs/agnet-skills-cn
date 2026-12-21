@@ -20,11 +20,12 @@ tags:
 examples:
   - Use bulk rnaseq for this task
   - Help me apply bulk rnaseq to my current project
-name_zh: RNA-seq 差异定量
-description_zh: 处理 bulk RNA-seq FASTQ、Salmon 或 STAR 输出以构建计数矩阵，对接 PyDESeq2 差异表达分析。
+name_zh: "Bulk RNA-seq 计数准备"
+description_zh: >-
+  为 bulk RNA-seq 基因水平差异表达分析准备数据，涵盖 nf-core/rnaseq 流程或独立的 STAR/Salmon 定量、生物学重复、链特异性、参考基因组溯源、计数矩阵组装以及交接给 PyDESeq2。
 examples_zh:
-  - 在当前任务中使用 Bulk RNA-seq 差异定量流程
-  - 帮我将 Bulk RNA-seq 差异定量流程应用到当前项目中
+  - "从这批 FASTQ 文件出发，用 nf-core/rnaseq 跑定量并组装成 DESeq2 可用的计数矩阵"
+  - "帮我检查 Salmon 定量结果和样本元数据，确认链特异性和重复设置正确"
 ---
 
 # Bulk RNA-seq

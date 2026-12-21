@@ -16,11 +16,12 @@ tags:
 examples:
   - Use agent protocol for this task
   - Help me apply agent protocol to my current project
-name_zh: 高管Agent协同协议
-description_zh: 规范C-suite顾问Agent间的互相调用与多角色会议机制，定义调用语法、防死循环与响应格式。
+name_zh: "高管智能体协同协议"
+description_zh: >-
+  定义 C 级高管顾问智能体之间的调用语法、响应格式、循环防护、隔离规则和冲突解决方式，用于多角色会议与跨智能体咨询。包含调用链深度限制、禁止自调用和环形调用等硬性规则。
 examples_zh:
-  - 使用高管 Agent 协同协议完成此任务
-  - 帮我在当前项目中配置多角色 Agent 协同协议
+  - "让 CFO 智能体和 CTO 智能体就这个预算方案各出独立分析，再开一次评审会"
+  - "帮我检查这组高管智能体的调用链会不会形成循环调用"
 ---
 
 # Inter-Agent Protocol

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use llm evaluation for this task
   - Help me apply llm evaluation to my current project
-name_zh: LLM 效果评估
-description_zh: 结合自动化指标、人工反馈与基准测试构建全面的 LLM 应用评估策略，量化 AI 应用质量。
+name_zh: "LLM 应用评估"
+description_zh: >-
+  为大模型应用建立完整评估体系，涵盖 BLEU、ROUGE、BERTScore 等自动指标、人工评估、LLM-as-Judge 和 A/B 测试，用于比较模型与提示词、检测效果回退并跟踪上线后的质量变化。
 examples_zh:
-  - 使用 LLM 效果评估处理此任务
-  - 帮我将 LLM 效果评估应用到当前项目
+  - "帮我给这个 RAG 问答系统设计一套自动指标加人工评估的评测方案"
+  - "我想比较两个提示词版本哪个效果更好，帮我搭一个 LLM-as-Judge 评测"
 ---
 
 # LLM Evaluation

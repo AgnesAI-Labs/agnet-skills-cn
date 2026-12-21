@@ -18,11 +18,12 @@ tags:
 examples:
   - Use podcast content suite for this task
   - Help me apply podcast content suite to my current project
-name_zh: 播客内容套件
-description_zh: 将播客逐字稿转化为博客、社媒帖文、Newsletter、SEO文章及时间戳等内容资产。
+name_zh: "播客内容营销套件"
+description_zh: >-
+  把播客文字稿转化为整套内容营销素材，包括 SEO 优化博客文章、社交媒体文案、新闻通讯、节目笔记、音频片段和时间戳，适合一期节目多渠道分发。
 examples_zh:
-  - 使用播客内容套件完成此任务
-  - 帮我将播客内容套件应用到当前项目中
+  - "这是我这期播客的逐字稿，帮我整理成一篇 SEO 博客加三条推特文案"
+  - "根据这期访谈生成节目笔记、Newsletter 和带时间戳的要点摘要"
 ---
 
 # Podcast to Content Suite

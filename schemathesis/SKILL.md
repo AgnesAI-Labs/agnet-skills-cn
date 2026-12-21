@@ -22,14 +22,12 @@ tags:
 examples:
   - Use schemathesis for this task
   - Help me apply schemathesis to my current project
-name_zh: 方案
+name_zh: "Schemathesis API 模糊测试"
 description_zh: >-
-  Schemathesis 通过从 OpenAPI 或 GraphQL 模式生成测试用例来自动测试 API。当任务涉及 API 模糊测试、查找 REST 或
-  GraphQL API 中的边缘情况、测试架构合规性、根据 API 规范生成基于属性的测试、查找崩溃和 500 错误或验证 API
-  合同时使用。架构生成数千个
+  Schemathesis 根据 OpenAPI 或 GraphQL 规范自动生成测试用例对 API 做模糊测试，发现边界值、异常类型、畸形载荷导致的崩溃和 500 错误，并验证接口契约。
 examples_zh:
-  - 使用架构来完成此任务
-  - 帮助我将架构应用到我当前的项目中
+  - "用 Schemathesis 对这个 OpenAPI 接口做模糊测试，找出 500 错误"
+  - "把 API 模糊测试加进 CI 流水线，失败时输出 JUnit 报告"
 ---
 
 # Schemathesis

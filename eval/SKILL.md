@@ -14,11 +14,12 @@ tags:
 examples:
   - Use eval for this task
   - Help me apply eval to my current project
-name_zh: Agent结果评测
-description_zh: 按指标或评审规则对已完成的 AgentHub 竞争 Agent 进行排序，确定优胜方案。
+name_zh: "Agent 结果排名评测"
+description_zh: >-
+  按指标命令或 LLM 评审对所有 Agent 结果排名，支持指标、评审与混合模式，对比各分支差异并给出胜出者。
 examples_zh:
-  - 对当前任务进行 Agent 结果评测
-  - 帮我在当前项目中评测各 Agent 结果
+  - "把这轮所有 agent 的产出按正确性和简洁度排个名"
+  - "用 LLM 评审对比这几个 agent 的 diff，选出最好的实现"
 ---
 
 # /agenthub:eval — Evaluate Agent Results

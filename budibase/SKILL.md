@@ -22,13 +22,12 @@ tags:
 examples:
   - Use budibase for this task
   - Help me apply budibase to my current project
-name_zh: 布迪基地
+name_zh: "Budibase 低代码内部工具"
 description_zh: >-
-  Budibase 是一个开源平台，用于在您自己的数据库之上构建内部工具、工作流程自动化和 AI 代理，并具有可视化构建器和 REST API。当用户要求使用
-  Docker 自托管 Budibase、设置其机密、获取 API 密钥、通过公共 API 创建表和行、从脚本搜索或发布工作区时使用
+  Budibase 是开源低代码平台，可用可视化构建器搭建内部工具、工作流自动化和 AI 智能体并连接自有数据库，智能体可自托管 Docker 部署、配置密钥，以及通过 REST API 管理表、行和工作区。
 examples_zh:
-  - 使用 budibase 执行此任务
-  - 帮助我将 budibase 应用到我当前的项目中
+  - "帮我用 Docker 自托管一套 Budibase，并创建第一个管理员账号"
+  - "用 Budibase 公共 API 脚本创建 Refunds 表并批量写入几条记录"
 ---
 
 # Budibase — self-hosted internal tools, automations and agents

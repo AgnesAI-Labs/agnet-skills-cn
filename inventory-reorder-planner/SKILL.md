@@ -18,11 +18,12 @@ tags:
 examples:
   - Use inventory reorder planner for this task
   - Help me apply inventory reorder planner to my current project
-name_zh: 库存补货规划
-description_zh: 结合销售历史与库存数据计算再订货点及本周采购清单，兼顾季节性、交期与滞销清理。
+name_zh: "库存补货规划"
+description_zh: >-
+  根据销售历史和当前库存计算各 SKU 的补货点、订货量和本周采购清单，处理季节性、供应商交期和滞销库存清理。
 examples_zh:
-  - 使用库存补货规划完成此任务
-  - 帮我将库存补货规划应用到当前项目
+  - "根据上季度销售数据算出下周该补哪些货"
+  - "帮我分析库存里哪些 SKU 积压需要清仓"
 ---
 
 # Inventory Reorder Planner

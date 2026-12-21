@@ -20,11 +20,12 @@ tags:
 examples:
   - Use zipkin for this task
   - Help me apply zipkin to my current project
-name_zh: Zipkin 链路追踪
-description_zh: 部署与配置分布式链路追踪系统 Zipkin，支持链路采集、Java/Spring 服务埋点、服务依赖分析及存储后端配置。
+name_zh: "Zipkin 链路追踪"
+description_zh: >-
+  部署和配置 Zipkin 分布式追踪系统以可视化跨服务请求流，支持 Spring Boot 与 OpenTelemetry 埋点、MySQL 等存储后端配置、通过 API 查询链路以及服务依赖分析。适用于搭建链路收集和排查请求链路问题。
 examples_zh:
-  - 使用 zipkin 完成此任务
-  - 帮我将 zipkin 应用到当前项目
+  - "本地启动 Zipkin，并让我的 Python 服务把 span 上报过去"
+  - "帮我查出最近一小时失败的结账请求的完整调用链路"
 ---
 
 # Zipkin

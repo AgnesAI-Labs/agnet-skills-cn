@@ -19,11 +19,12 @@ tags:
 examples:
   - Use detox skill for this task
   - Help me apply detox skill to my current project
-name_zh: Detox 移动测试
-description_zh: 生成 JavaScript React Native 应用的 Detox E2E 灰盒测试，支持本地模拟器与 TestMu AI 云端。
+name_zh: "Detox 测试生成"
+description_zh: >-
+  为 React Native 应用生成 JavaScript 编写的 Detox 端到端测试，支持 element(by.id()) 等定位器、设备控制和本地模拟器或 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 Detox 移动测试完成此任务
-  - 帮我将 Detox 移动测试应用到当前项目中
+  - "帮我给登录页生成 Detox 测试，用 element(by.id()) 定位输入框和按钮。"
+  - "我要在 TestMu AI 云端跑这个 React Native 应用的 Detox 测试，怎么写配置？"
 ---
 
 # Detox Automation Skill

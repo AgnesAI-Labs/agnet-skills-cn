@@ -23,11 +23,12 @@ tags:
 examples:
   - Use node for this task
   - Help me apply node to my current project
-name_zh: Node.js 运行时
-description_zh: JavaScript 服务端运行时指南，涵盖版本选择、node --test 测试、--watch 热重载、.env 加载及直接运行 TS。
+name_zh: "Node.js 运行时"
+description_zh: >-
+  Node.js JavaScript 运行时，覆盖版本选择、内置测试运行器、--watch 监听、.env 加载、直接运行 TypeScript、权限模型和调试等内置能力，以及替代常见 npm 包的内置模块。
 examples_zh:
-  - 使用 Node.js 处理此任务
-  - 帮我将 Node.js 应用到当前项目中
+  - "项目想不用 Jest 和 dotenv，直接用 Node.js 内置测试运行器和 --env-file"
+  - "帮我在 Node.js 里不经过编译直接运行一个 TypeScript 文件"
 ---
 
 # Node.js — run JavaScript and TypeScript with the batteries included

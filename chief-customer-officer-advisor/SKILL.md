@@ -19,11 +19,12 @@ tags:
 examples:
   - Use chief customer officer advisor for this task
   - Help me apply chief customer officer advisor to my current project
-name_zh: 首席客户官顾问
-description_zh: 提供客户留存战略建议：分析GRR/NRR与流失根因、设计客户分层及测算CS团队配比。
+name_zh: "首席客户官顾问"
+description_zh: >-
+  面向首席客户官的客户战略支持，涵盖留存拆解、客户分层设计、CS 团队覆盖模型和招聘顺序，帮助判断毛留存与 NRR 是否真实健康。
 examples_zh:
-  - 使用首席客户官顾问完成此任务
-  - 帮我制定当前项目的客户留存与分层策略
+  - "帮我拆解一下我们的留存数据，看看 GRR 和 NRR 差距背后的流失原因"
+  - "客户越来越多，帮我们设计分层方案并算算需要多少客户成功经理"
 ---
 
 # Chief Customer Officer Advisor

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ag ui for this task
   - Help me apply ag ui to my current project
-name_zh: ag ui
+name_zh: "AG-UI 智能体界面协议"
 description_zh: >-
-  AG-UI（代理-用户交互协议）是一种开放的、基于事件的协议，可通过 HTTP 和服务器发送的事件将 AI
-  代理的文本、工具调用、状态和生命周期事件流式传输到前端。当用户想要构建 AG-UI
-  服务器、将代理或框架（LangGraph、Mastra、CrewAI、Pydantic AI）连接到 React 或自定义 UI、流代理时使用
+  AG-UI 是基于事件的开放协议，通过 HTTP 和 Server-Sent Events 把智能体的文本、工具调用、状态和生命周期事件流式推送到前端，适合连接 LangGraph、Mastra、CrewAI 等框架与 React 界面或配合 CopilotKit。
 examples_zh:
-  - 使用 ag ui 执行此任务
-  - 帮助我将 ag ui 应用到我当前的项目中
+  - "把我的 LangGraph 智能体通过 AG-UI 接到 React 聊天界面上，实时显示进度"
+  - "实现一个 AG-UI 服务端，把智能体的工具调用和状态变化流式发给前端"
 ---
 
 # AG-UI — Agent-User Interaction Protocol

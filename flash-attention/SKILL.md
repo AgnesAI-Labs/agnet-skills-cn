@@ -22,13 +22,12 @@ tags:
 examples:
   - Use optimizing attention flash for this task
   - Help me apply optimizing attention flash to my current project
-name_zh: Flash注意力优化
+name_zh: "Flash Attention 注意力优化"
 description_zh: >-
-  利用Flash Attention优化Transformer注意力，实现2-4倍提速与10-20倍显存缩减，支持长序列、SDPA、H100
-  FP8与滑动窗口。
+  用 Flash Attention 优化 Transformer 注意力计算，实现 2 到 4 倍加速和 10 到 20 倍显存降低，支持 PyTorch 原生 SDPA、flash-attn 库、H100 FP8 和滑动窗口注意力，适合长序列训练和推理。
 examples_zh:
-  - 在这个任务中使用 Flash Attention 优化
-  - 帮我将 Flash Attention 优化应用到当前项目中
+  - "我的模型序列长度 4K，注意力层显存爆了，怎么启用 Flash Attention"
+  - "帮我把现有 PyTorch 模型的注意力换成 flash-attn 并验证精度一致"
 ---
 
 # Flash Attention - Fast Memory-Efficient Attention

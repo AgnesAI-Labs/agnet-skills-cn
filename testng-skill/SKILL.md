@@ -17,11 +17,12 @@ tags:
 examples:
   - Use testng skill for this task
   - Help me apply testng skill to my current project
-name_zh: TestNG 测试
-description_zh: 生成 Java TestNG 测试，涵盖分组、DataProvider、并行执行、XML 套件配置及监听器。
+name_zh: "TestNG 测试"
+description_zh: >-
+  生成 Java 的 TestNG 测试，支持测试分组、@DataProvider、并行执行、testng.xml 套件配置、监听器和软断言。
 examples_zh:
-  - 请使用 TestNG 测试完成此任务
-  - 帮我将 TestNG 测试应用到当前项目中
+  - "帮我用 TestNG 写一组带分组的登录接口测试，并用 DataProvider 提供多组数据"
+  - "配置 testng.xml 让这些测试并行执行，再加一个失败时截图的监听器"
 ---
 
 # TestNG Testing Skill

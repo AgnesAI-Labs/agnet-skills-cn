@@ -19,11 +19,12 @@ tags:
 examples:
   - Use job post writer for this task
   - Help me apply job post writer to my current project
-name_zh: 招聘启事撰稿
-description_zh: 撰写清晰坦诚的招聘启事，明确岗位卖点、薪资区间与真实胜任条件，吸引高匹配度候选人。
+name_zh: "招聘启事撰写"
+description_zh: >-
+  撰写能吸引合适候选人的招聘启事，讲清岗位真实工作内容、薪酬范围，并精简真正影响胜任力的要求。
 examples_zh:
-  - 使用招聘启事撰稿完成此任务
-  - 帮我将招聘启事撰稿应用到当前项目
+  - "帮我给这个咖啡店店长岗位写一份诚实的招聘启事，要写明薪资范围"
+  - "优化我们现有的招聘帖，去掉那些会把好候选人筛掉的要求"
 ---
 
 # Job Post Writer

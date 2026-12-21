@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cold outreach sequence for this task
   - Help me apply cold outreach sequence to my current project
-name_zh: 冷开发信序列
-description_zh: 打造个性化 LinkedIn 与邮件冷触达序列，覆盖潜在客户调研、建联请求、跟进与转化流程。
+name_zh: "冷启动外联序列"
+description_zh: >-
+  为 LinkedIn 和邮件构建个性化的冷启动外联序列，覆盖潜客调研、加好友请求、多轮跟进与转化设计，适合系统化开拓新客户。
 examples_zh:
-  - 请使用冷开发信序列完成此任务
-  - 帮我将冷开发信序列应用到当前项目中
+  - "帮我给这 20 个 SaaS 采购负责人写一套 LinkedIn 加好友和邮件外联序列"
+  - "针对已经通过好友的潜在客户，设计 21 天内 4 次跟进的话术"
 ---
 
 # Cold Outreach Sequence

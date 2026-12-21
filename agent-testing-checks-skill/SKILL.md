@@ -24,11 +24,12 @@ tags:
 examples:
   - Use agent testing checks skill for this task
   - Help me apply agent testing checks skill to my current project
-name_zh: Agent测试检查表
-description_zh: AI Agent测试覆盖清单与评审规范，涵盖工具调用、多轮对话、提示词注入与非确定性断言。
+name_zh: "智能体测试检查清单"
+description_zh: >-
+  测试聊天机器人、客服助手、语音智能体或工具调用智能体时的覆盖清单与评审规则，涵盖依据事实、工具调用、副作用、多轮对话、提示注入和数据处理，并说明如何对非确定性输出做断言与解读结果。
 examples_zh:
-  - 使用Agent测试检查表完成此任务
-  - 帮我将Agent测试检查表应用到当前项目中
+  - "上线前我这个客服智能体应该测哪些方面，帮我按检查清单梳理"
+  - "怎么测试智能体的工具调用和提示注入防护，输出不稳定时怎么判定通过"
 ---
 
 # Agent testing checks

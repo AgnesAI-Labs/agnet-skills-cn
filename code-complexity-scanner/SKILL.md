@@ -22,12 +22,12 @@ tags:
 examples:
   - Use code complexity scanner for this task
   - Help me apply code complexity scanner to my current project
-name_zh: 代码复杂性扫描器
+name_zh: "代码复杂度扫描"
 description_zh: >-
-  跨代码库测量圈复杂度、认知复杂度和函数长度，以识别维护热点。当有人询问代码复杂性、函数长度分析、可维护性指标或需要查找代码库中最复杂的部分时使用。触发词：复杂性、圈数、认知复杂性、长函数
+  测量代码库的圈复杂度、认知复杂度和函数长度，找出最难维护、最容易藏 bug 的热点函数和文件并输出报告。
 examples_zh:
-  - 使用代码复杂性扫描器来执行此任务
-  - 帮助我将代码复杂性扫描器应用到我当前的项目中
+  - "扫描这个 TypeScript 项目，列出复杂度最高的函数和文件"
+  - "分析这个 Python 仓库的函数长度分布，找出需要重构的热点模块"
 ---
 
 # Code Complexity Scanner

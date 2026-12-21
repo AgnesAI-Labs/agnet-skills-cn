@@ -20,11 +20,12 @@ tags:
 examples:
   - Use icp deep scanner for this task
   - Help me apply icp deep scanner to my current project
-name_zh: ICP 深度扫描
-description_zh: 只读扫描 CRM、邮件、工单与账单等系统，基于真实数据构建理想客户画像（ICP）与买家角色库。
+name_zh: "ICP 客户画像深度扫描"
+description_zh: >-
+  深度扫描已连接的 CRM、邮件、客服、评价、分析、账单等工具，基于真实数据反推出理想客户画像 ICP 和可复用的买家角色库，默认只读，可衔接客户专家小组等下游技能。
 examples_zh:
-  - 使用 ICP 深度扫描完成此任务
-  - 帮我将 ICP 深度扫描应用到当前项目
+  - "基于我们的 CRM 和赢单数据，重新梳理一份有证据支撑的 ICP"
+  - "从客服工单和评价里提取买家的真实用语，帮我建立买家角色库"
 ---
 
 # ICP Deep Scanner

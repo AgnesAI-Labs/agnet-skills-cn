@@ -18,11 +18,12 @@ tags:
 examples:
   - Use spinning up deep rl for this task
   - Help me apply spinning up deep rl to my current project
-name_zh: 深度强化学习
-description_zh: 基于 OpenAI Spinning Up 学习或应用策略梯度、PPO、SAC 等深度强化学习算法，排查训练不收敛。
+name_zh: "深度强化学习"
+description_zh: >-
+  基于 OpenAI Spinning Up 学习与应用深度强化学习，涵盖策略梯度、VPG、PPO、SAC、TD3、DDPG、TRPO 等算法，并帮助排查智能体不学习、奖励不上升等问题。
 examples_zh:
-  - 使用深度强化学习处理此任务
-  - 帮我将深度强化学习应用到当前项目中
+  - "我的 PPO 智能体奖励一直不涨，帮我看看哪里出了问题"
+  - "讲讲 SAC 和 TD3 的区别，以及 PPO 的策略梯度是怎么工作的"
 ---
 
 # Spinning Up in Deep RL

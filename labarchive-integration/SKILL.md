@@ -17,11 +17,12 @@ tags:
 examples:
   - Use labarchive integration for this task
   - Help me apply labarchive integration to my current project
-name_zh: 电子实验记录本集成
-description_zh: 集成官方 LabArchives ELN API 与库存 API v1，支持签名请求、区域端点与容器校验。
+name_zh: "LabArchives 电子实验记录集成"
+description_zh: >-
+  对接 LabArchives 官方 ELN API 与 Inventory API v1，涵盖区域端点选择、签名请求构造、用户授权、本地容器校验与集成工作流。
 examples_zh:
-  - 使用 labarchive 集成工具完成此任务
-  - 帮我将 labarchive 集成能力应用到当前项目中
+  - "用 LabArchives ELN API 读取这个笔记本的实验条目和附件"
+  - "帮我构造带签名的 LabArchives API 请求，查询库存里的存储位置"
 ---
 
 # LabArchives Integration

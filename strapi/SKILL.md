@@ -21,13 +21,12 @@ tags:
 examples:
   - Use strapi for this task
   - Help me apply strapi to my current project
-name_zh: 绑带
+name_zh: "Strapi 无头 CMS"
 description_zh: >-
-  Strapi 是一个基于 Node.js 构建的开源无头 CMS，可将您在管理面板中建模的内容类型转换为 REST 和 GraphQL
-  API，并具有角色、媒体库和插件。在设置 Strapi 5 项目、建模内容类型、从 Next.js 或其他前端查询 REST API、自定义控制器和路由或从
+  Strapi 是基于 Node.js 的开源无头 CMS，在管理面板中建模内容类型即可生成 REST 和 GraphQL API，支持角色权限、媒体库和插件，涵盖 Strapi 5 项目搭建、内容建模、前端查询及从 4 迁移。
 examples_zh:
-  - 使用 Strapi 执行此任务
-  - 帮助我将 Strapi 应用到我当前的项目中
+  - "用 Strapi 5 搭一个博客后端，并定义文章和分类内容类型"
+  - "从 Strapi 4 升级到 5 后前端接口报错，帮我迁移查询逻辑"
 ---
 
 # Strapi — Open-Source Headless CMS

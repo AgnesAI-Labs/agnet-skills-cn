@@ -17,11 +17,12 @@ tags:
 examples:
   - Use neurokit2 for this task
   - Help me apply neurokit2 to my current project
-name_zh: NeuroKit2 信号
-description_zh: 构建并审计可复现的 NeuroKit2 生理时间序列处理、事件分析、变异性与复杂度研究流程。
+name_zh: "NeuroKit2 生理信号分析"
+description_zh: >-
+  基于 NeuroKit2 构建可复现的生理时间序列研究流程，涵盖 ECG、EDA 等信号的预处理、事件与区间分析、多模态对齐、心率变异性及复杂度计算，不用于诊断。
 examples_zh:
-  - 使用 neurokit2 完成此任务
-  - 帮我将 neurokit2 应用到当前项目中
+  - "用 NeuroKit2 处理一段 ECG 数据，检测 R 峰并计算 HRV 指标"
+  - "写一个可复现的 NeuroKit2 流程，对 EDA 信号做分解和基线校正"
 ---
 
 # NeuroKit2

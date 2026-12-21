@@ -17,11 +17,12 @@ tags:
 examples:
   - Use weak signal synthesizer for this task
   - Help me apply weak signal synthesizer to my current project
-name_zh: 弱信号趋势研判
-description_zh: 跨社区、论文、GitHub、专利与投融资关联弱信号，提前3-6个月预判新兴技术趋势。
+name_zh: "弱信号趋势研判"
+description_zh: >-
+  从细分社区、学术预印本、GitHub 趋势、专利、融资和监管变化等互不相关的来源中捕捉弱信号，串联线索并预测未来 3 到 6 个月可能兴起的趋势。
 examples_zh:
-  - 使用弱信号趋势研判完成此任务
-  - 帮我将弱信号趋势研判应用到当前项目中
+  - "综合最近的开源趋势、论文和融资动态，研判 6 个月后可能火起来的技术方向"
+  - "帮我把这些小众社区和监管政策里的弱信号串起来，输出一份趋势预测报告"
 ---
 
 # Weak Signal Synthesizer

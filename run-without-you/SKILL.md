@@ -20,11 +20,12 @@ tags:
 examples:
   - Use run without you for this task
   - Help me apply run without you to my current project
-name_zh: Agent无人值守调度
-description_zh: 为已评分的托管Agent配置定时、事件触发或按需运行方案，校验Cron表达式并生成部署配置。
+name_zh: "智能体无人值守调度"
+description_zh: >-
+  将可评分的托管智能体部署为定时、事件触发或按需运行，校验 cron 表达式并生成带评分 rubric 的部署配置，让智能体在无人值守时反复执行并自我评分。
 examples_zh:
-  - 使用 Agent 无人值守调度完成此任务
-  - 帮我为当前项目的 Agent 配置自动化调度
+  - "帮我设置一个每天早上 8 点运行的智能体任务"
+  - "把这个评审智能体配成定时触发，每次运行自动打分"
 ---
 
 # Phase 4 — Run Without You (the recurring loop)

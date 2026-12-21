@@ -20,11 +20,12 @@ tags:
 examples:
   - Use spec to repo for this task
   - Help me apply spec to repo to my current project
-name_zh: 需求文档生成仓库
-description_zh: 将自然语言项目需求或规格说明直接构建为完整可运行的代码仓库，支持 Next.js、FastAPI 等多种技术栈。
+name_zh: "需求文档生成仓库"
+description_zh: >-
+  将自然语言项目规格或 PRD 转化为完整可运行的起始代码仓库，不限定技术栈，支持 Next.js、FastAPI、Rails、Go、Rust、Flutter 等。
 examples_zh:
-  - 使用需求文档生成仓库完成此任务
-  - 帮我将需求文档生成仓库应用到当前项目
+  - "根据这份需求文档帮我搭一个可运行的 FastAPI 项目"
+  - "把这个记账应用的想法做成一个完整的 Next.js 起始仓库"
 ---
 
 # Spec to Repo

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pylabrobot for this task
   - Help me apply pylabrobot to my current project
-name_zh: 实验室自动化控制
-description_zh: 开发与审查 PyLabRobot 液体处理方案、离线仿真及设备集成，物理执行需经安全闸门确认。
+name_zh: "PyLabRobot 实验室自动化"
+description_zh: >-
+  开发和审查 PyLabRobot 实验室自动化资源、移液计划、离线仿真与设备后端集成，支持协议与 API 问题排查，物理执行须经过显式的操作员安全确认。
 examples_zh:
-  - 使用 pylabrobot 完成此任务
-  - 帮我将 pylabrobot 应用到当前项目中
+  - "用 PyLabRobot 写一个移液流程并先用离线 chatterbox 后端模拟验证"
+  - "帮我审查这段 PyLabRobot 液体处理脚本，确认资源树和设备后端用法正确"
 ---
 
 # PyLabRobot

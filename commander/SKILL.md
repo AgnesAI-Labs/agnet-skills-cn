@@ -19,11 +19,12 @@ tags:
 examples:
   - Use commander for this task
   - Help me apply commander to my current project
-name_zh: 指挥官
-description_zh: 使用 Commander.js 构建 CLI 工具。在创建命令行应用程序、解析参数、实现子命令或使用标志和选项构建开发人员工具时使用。
+name_zh: "Commander.js CLI 开发"
+description_zh: >-
+  用 Commander.js 构建命令行工具，解析参数和选项、定义子命令、生成 --help 与 --version 输出，并在用法错误时返回非零退出码。
 examples_zh:
-  - 使用指挥官执行此任务
-  - 帮助我将 Commander 应用到我当前的项目中
+  - "帮我用 Commander.js 写一个带子命令和 --env 选项的 CLI 工具"
+  - "怎么在 Commander 里把 --output 选项设置成必填？"
 ---
 
 # Commander.js

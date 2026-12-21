@@ -21,11 +21,12 @@ tags:
 examples:
   - Use constitutional ai for this task
   - Help me apply constitutional ai to my current project
-name_zh: 宪法AI安全对齐
-description_zh: Anthropic提出的AI自我改进安全对齐方法，分自我批判监督微调与RLAIF两阶段，无需人工标注即可降低模型有害输出。
+name_zh: "Constitutional AI 安全对齐"
+description_zh: >-
+  介绍 Anthropic 的 Constitutional AI 方法，通过自我批评与修订的监督学习加 RLAIF 强化学习两阶段训练无害模型，减少有害输出且无需人工标注。
 examples_zh:
-  - 在这个任务中使用宪法 AI
-  - 帮我将宪法 AI 应用到当前项目中
+  - "给我讲讲 Constitutional AI 的两个训练阶段分别是怎么做的"
+  - "如何用一套原则让模型自己批评和修改有害回答？"
 ---
 
 # Constitutional AI - Harmlessness from AI Feedback

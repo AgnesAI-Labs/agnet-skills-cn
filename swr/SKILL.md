@@ -22,14 +22,12 @@ tags:
 examples:
   - Use swr for this task
   - Help me apply swr to my current project
-name_zh: 开关
+name_zh: "SWR 数据请求"
 description_zh: >-
-  在 React 中使用 SWR 获取、缓存和重新验证数据 — Vercel 的 stale-while-revalidate 数据获取库。当有人要求“在
-  React 中获取数据”、“SWR”、“数据获取钩子”、“缓存 API 调用”、“重新验证时失效”、“自动刷新数据”或“不使用 Redux 进行 React
-  数据获取”时使用。涵盖数据获取、缓存、重新验证、突变、p
+  使用 Vercel 的 React 数据请求库 SWR 实现缓存、后台重新验证、轮询、分页、无限加载和乐观更新，并处理焦点重验证与错误重试。
 examples_zh:
-  - 使用 swr 执行此任务
-  - 帮我将 swr 应用到我当前的项目中
+  - "用 SWR 写一个自动刷新的仪表板数据请求 hook"
+  - "用 SWR 实现待办事项的乐观更新，删除后立即从列表消失"
 ---
 
 # SWR

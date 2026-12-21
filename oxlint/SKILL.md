@@ -21,11 +21,12 @@ tags:
 examples:
   - Use oxlint for this task
   - Help me apply oxlint to my current project
-name_zh: Oxlint 极速检查
-description_zh: 基于 Rust 的 JS/TS 代码检查器，速度比 ESLint 快 50-100 倍，涵盖规则配置、ESLint 迁移与 CI 加速集成。
+name_zh: "oxlint 代码检查"
+description_zh: >-
+  oxlint 是用 Rust 编写的 JavaScript/TypeScript 代码检查工具，比 ESLint 快 50 到 100 倍，无需 Node.js 运行，支持规则配置、ESLint 迁移和 CI 集成。
 examples_zh:
-  - 使用 oxlint 处理此任务
-  - 帮我将 oxlint 应用到当前项目中
+  - "我们 CI 里 ESLint 要跑 45 秒，帮我换成 oxlint 加速"
+  - "给新项目配置 oxlint，并迁移现有的 ESLint 规则"
 ---
 
 # oxlint

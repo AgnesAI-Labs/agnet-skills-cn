@@ -20,11 +20,12 @@ tags:
 examples:
   - Use what if oracle for this task
   - Help me apply what if oracle to my current project
-name_zh: 情景假设推演
-description_zh: 为科研规划、实验应急与项目决策提供结构化What-If情景分析，探索有利、基准、不利、黑天鹅及二阶情景以压力测试研究计划。
+name_zh: "情景假设推演"
+description_zh: >-
+  为科研规划、实验备选方案和科学决策提供结构化的假设情景分析，探索有利、基准、不利、意外、逆向和二阶情景，并明确假设、证据与决策触发条件。
 examples_zh:
-  - 在这个任务中使用情景假设推演
-  - 帮我将情景假设推演应用到当前项目中
+  - "如果实验样本流失率比预期高，帮我推演几种应对情景"
+  - "对这个研究方案做一次压力测试，列出不利和意外情景的触发信号"
 ---
 
 # What-If Oracle — Research Scenario Planning

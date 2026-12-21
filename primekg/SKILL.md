@@ -17,11 +17,12 @@ tags:
 examples:
   - Use primekg for this task
   - Help me apply primekg to my current project
-name_zh: PrimeKG 医学图谱
-description_zh: 查询指定版本的 PrimeKG 精准医学知识图谱，检索基因、药物、疾病关联及一跳/两跳路径。
+name_zh: "PrimeKG 知识图谱查询"
+description_zh: >-
+  查询固定版本的精准医学知识图谱 PrimeKG CSV，检索基因、药物、疾病、表型等类型化节点及其直接关联、疾病上下文和一至两跳路径，保留关系与数据来源，适合复现分析与生物关联检索。
 examples_zh:
-  - 使用 primekg 完成此任务
-  - 帮我将 primekg 应用到当前项目中
+  - "在 PrimeKG 里查一下 BRCA1 和哪些药物、疾病存在直接关联"
+  - "帮我从固定版本的 PrimeKG 中找一条从某个基因到某个疾病的二跳路径并标注来源"
 ---
 
 # PrimeKG Knowledge Graph

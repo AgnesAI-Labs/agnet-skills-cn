@@ -21,14 +21,12 @@ tags:
 examples:
   - Use graphql yoga for this task
   - Help me apply graphql yoga to my current project
-name_zh: graphql 瑜伽
+name_zh: "GraphQL Yoga 服务端"
 description_zh: >-
-  GraphQL Yoga 是 The Guild 推出的功能齐全的 GraphQL 服务器，可在任何 JavaScript
-  运行时（Node.js、Bun、Deno、Cloudflare Workers、AWS Lambda）上运行。当被要求使用 graphql-yoga 构建
-  GraphQL API、添加订阅、文件上传、响应缓存、深度限制、速率限制或错误屏蔽，或从 Apollo Server 迁移到 Yo 时，请使用此技能
+  GraphQL Yoga 是 The Guild 的全功能 GraphQL 服务器，可在 Node.js、Bun、Deno、Cloudflare Workers 等运行时运行，支持 SSE 订阅、文件上传、缓存、限流和错误屏蔽。
 examples_zh:
-  - 使用 graphql Yoga 完成此任务
-  - 帮助我将 graphql Yoga 应用到我当前的项目中
+  - "用 GraphQL Yoga v5 写一个用户 API，加上 SSE 订阅和错误屏蔽。"
+  - "给 Yoga 服务器加响应缓存和查询深度限制，并写一个不联网的测试。"
 ---
 
 # GraphQL Yoga

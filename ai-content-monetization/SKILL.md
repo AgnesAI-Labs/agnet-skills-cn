@@ -20,13 +20,12 @@ tags:
 examples:
   - Use ai content monetization for this task
   - Help me apply ai content monetization to my current project
-name_zh: 人工智能内容货币化
+name_zh: "AI 内容变现自动化"
 description_zh: >-
-  利用 AI 自动化在线内容创建和货币化 —
-  博客文章、视频、社交媒体、联属网络营销和数字产品。使用场合：利用人工智能构建被动收入流、自动化内容营销、扩大内容生产。
+  用 AI 搭建内容创作与变现流水线，覆盖 SEO 博客、视频、社交媒体分发、订阅邮件和联盟营销，从选题生成到广告、赞助与数字产品销售形成可复用流程，发布前保留人工审核。
 examples_zh:
-  - 使用人工智能内容货币化来完成此任务
-  - 帮助我将人工智能内容货币化应用到我当前的项目中
+  - "帮我规划一个居家办公设备主题的联盟营销博客，列出选题、文章结构和变现方式"
+  - "搭一套每周 AI 工具订阅邮件的自动化流程，包含选题、撰写和赞助位安排"
 ---
 
 # AI Content Monetization — Passive Income with AI

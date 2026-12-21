@@ -18,11 +18,12 @@ tags:
 examples:
   - Use game universe studio for this task
   - Help me apply game universe studio to my current project
-name_zh: 游戏原型工坊
-description_zh: 打造浏览器游戏原型及角色三视图、精灵图、Web Audio 音效与展示卡，并校验资源清单。
+name_zh: "浏览器游戏原型与素材规划"
+description_zh: >-
+  规划小型浏览器游戏的原型与素材清单，包括角色三视图、精灵动画、程序化 Web Audio 音效和展示卡，并用校验脚本检查资源清单。
 examples_zh:
-  - 使用游戏原型工坊处理此任务
-  - 帮我将游戏原型工坊应用到当前项目中
+  - "我要做一个 Canvas 小游戏，先帮我写素材清单 JSON 并生成角色三视图的绘制提示"
+  - "用 Three.js 做原型前，检查一下我的角色和音效清单有没有冲突"
 ---
 
 # Game Universe Studio

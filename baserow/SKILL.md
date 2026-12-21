@@ -20,13 +20,12 @@ tags:
 examples:
   - Use baserow for this task
   - Help me apply baserow to my current project
-name_zh: 基行
+name_zh: "Baserow 无代码数据库"
 description_zh: >-
-  使用开源无代码数据库 Baserow 构建数据库驱动的应用程序。当用户要求创建电子表格数据库、构建 API 连接的工作流程、管理关系数据或自托管
-  Baserow 作为 Airtable 替代方案时使用。
+  Baserow 是开源无代码数据库平台，可作为 Airtable 的替代方案，提供表格界面、REST API、表单和工作流自动化，适合搭建关系型数据应用、连接 API 流程或自托管部署。
 examples_zh:
-  - 使用 baserow 执行此任务
-  - 帮助我将 baserow 应用到我当前的项目
+  - "帮我在服务器上自托管 Baserow，并写个脚本把新线索自动推送进表格"
+  - "用 Baserow 建一个客户管理数据库，给关联表加一个汇总字段"
 ---
 
 # Baserow — Open-Source No-Code Database

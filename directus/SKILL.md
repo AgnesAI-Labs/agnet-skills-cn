@@ -22,13 +22,12 @@ tags:
 examples:
   - Use directus for this task
   - Help me apply directus to my current project
-name_zh: 直达
+name_zh: "Directus 无头 CMS"
 description_zh: >-
-  使用 Directus 无头 CMS 构建后端和 API。当用户要求创建无头 CMS、无需编码即可构建内容 API、设置后端管理面板、从数据库创建 REST
-  或 GraphQL API、使用角色和权限管理内容、使用自动生成的 API 构建数据平台或用无头解决方案替换传统 CMS 时使用
+  用 Directus 开源无头 CMS 和数据平台构建后端与 API，可直接对接现有 SQL 数据库自动生成 REST/GraphQL 接口，并带可视化管理后台、角色权限、文件存储和自动化流程。
 examples_zh:
-  - 使用 directus 执行此任务
-  - 帮助我将 directus 应用到我当前的项目中
+  - "帮我用 Directus 连接现有的 Postgres 数据库，自动生成内容管理 API。"
+  - "给这个内部工具配置 Directus 的角色权限和文件存储，并搭一个自动化流程。"
 ---
 
 # Directus

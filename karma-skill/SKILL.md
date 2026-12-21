@@ -17,11 +17,12 @@ tags:
 examples:
   - Use karma skill for this task
   - Help me apply karma skill to my current project
-name_zh: Karma 测试运行器
-description_zh: 生成基于浏览器的 JavaScript Karma 测试运行器配置，支持 Jasmine、Mocha 或 QUnit。
+name_zh: "Karma 浏览器测试配置"
+description_zh: >-
+  生成 Karma 测试运行器配置，用于浏览器端 JavaScript 测试，兼容 Jasmine、Mocha 和 QUnit，并支持 Angular 集成与代码覆盖率。
 examples_zh:
-  - 请使用 Karma 测试运行器完成此任务
-  - 帮我将 Karma 测试运行器应用到当前项目中
+  - "给这个 Angular 项目写一份 karma.conf.js，用 Jasmine 跑 Chrome 无头测试"
+  - "帮我配置 Karma 单次运行并生成覆盖率报告"
 ---
 
 # Karma Testing Skill

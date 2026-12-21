@@ -22,11 +22,12 @@ tags:
 examples:
   - Use nats messaging for this task
   - Help me apply nats messaging to my current project
-name_zh: NATS 消息系统
-description_zh: 基于 NATS 构建分布式消息系统，支持发布/订阅、请求/响应、JetStream 持久化及 KV 存储。
+name_zh: "NATS 消息系统"
+description_zh: >-
+  轻量高性能的分布式消息系统，支持发布订阅、请求响应、JetStream 持久化消息、键值存储和对象存储，适合微服务通信与事件驱动架构。
 examples_zh:
-  - 使用 NATS 消息系统处理此任务
-  - 帮我将 NATS 消息系统应用到当前项目中
+  - "用 NATS JetStream 搭一个微服务之间的事件驱动消息队列"
+  - "把会话数据从 Redis 迁移到 NATS 的 KV 存储"
 ---
 
 # NATS Messaging

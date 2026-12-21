@@ -16,11 +16,12 @@ tags:
 examples:
   - Use observability designer for this task
   - Help me apply observability designer to my current project
-name_zh: 可观测性设计
-description_zh: 为服务设计指标、日志与链路追踪，定义 SLI、优化告警噪音并生成监控仪表盘。
+name_zh: "可观测性方案设计"
+description_zh: >-
+  为生产服务设计可观测性方案，生成指标、日志和追踪的仪表板，优化告警噪音，并搭建 SLI 与 SLO 框架。
 examples_zh:
-  - 使用可观测性设计处理此任务
-  - 帮我将可观测性设计应用到当前项目中
+  - "帮我给这个订单服务设计一套 Grafana 仪表板和告警规则。"
+  - "我们的告警太吵了，帮我优化一下哪些告警该保留、阈值怎么设。"
 ---
 
 # Observability Designer (POWERFUL)

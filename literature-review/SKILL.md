@@ -19,11 +19,12 @@ tags:
 examples:
   - Use literature review for this task
   - Help me apply literature review to my current project
-name_zh: 科研文献综述
-description_zh: 基于 PubMed、arXiv 等数据源开展系统性与范围文献综述，追踪检索覆盖度、引用核验与证据局限。
+name_zh: "科研文献综述"
+description_zh: >-
+  基于 PubMed、arXiv、bioRxiv、Semantic Scholar 等数据库开展系统综述、范围综述和叙述性综述，支持可复现检索、筛选、引文核查和 Markdown/PDF 报告撰写，并记录检索覆盖范围与证据局限。
 examples_zh:
-  - 使用科研文献综述能力完成此任务
-  - 帮我将科研文献综述流程应用到当前项目中
+  - "帮我做一个关于大模型辅助诊断的系统综述，按 PRISMA 流程筛选文献"
+  - "检索近五年关于肠道菌群与抑郁的研究，核实引用并整理成综述报告"
 ---
 
 # Literature Review

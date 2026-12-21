@@ -18,11 +18,12 @@ tags:
 examples:
   - Use quality manager qms iso13485 for this task
   - Help me apply quality manager qms iso13485 to my current project
-name_zh: 医疗器械 QMS
-description_zh: 建立与维护 ISO 13485 医疗器械质量管理体系，覆盖体系设计、质量程序文件编写、CAPA 流程及认证审核迎检。
+name_zh: "医疗器械 ISO 13485 QMS"
+description_zh: >-
+  为医疗器械企业建立或维护 ISO 13485:2016 质量管理体系，覆盖差距分析、体系设计、文件控制、CAPA、过程验证、供应商管理和认证审核准备。
 examples_zh:
-  - 使用医疗器械 QMS 完成此任务
-  - 帮我将医疗器械 QMS 应用到当前项目
+  - "我们是一家初创医疗器械公司，帮我从差距分析开始搭建 ISO 13485 体系"
+  - "下个月要做 13485 认证审核，帮我梳理需要准备的质量程序和记录"
 ---
 
 # Quality Manager - QMS ISO 13485 Specialist

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use domain migration for this task
   - Help me apply domain migration to my current project
-name_zh: 域名无损迁移
-description_zh: '执行域名换标、子域合并或博客路径整合且零排名损失，输出 1:1 重定向配置、校验脚本、Canonical 切换与外链邮件草稿。'
+name_zh: "域名迁移与 SEO 保排名"
+description_zh: >-
+  执行域名更换、子域名并入子目录或博客 URL 整合，生成 1 对 1 重定向配置、验证脚本、canonical 与结构化数据切换以及外链迁移邮件草稿。
 examples_zh:
-  - 使用域名无损迁移完成此任务
-  - 帮我将域名无损迁移应用到当前项目中
+  - "我们准备把 blog.example.com 迁到 /blog，帮我做一份不掉排名的迁移方案"
+  - "公司要从旧域名换成新品牌域名，生成重定向配置和外链联系邮件"
 ---
 
 # Domain Migration

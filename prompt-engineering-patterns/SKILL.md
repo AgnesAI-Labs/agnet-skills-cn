@@ -19,11 +19,12 @@ tags:
 examples:
   - Use prompt engineering patterns for this task
   - Help me apply prompt engineering patterns to my current project
-name_zh: 提示词工程模式
-description_zh: 优化提示词性能、设计模板并应用思维链、结构化提示与少样本学习等进阶 Prompt 工程模式。
+name_zh: "提示词工程模式"
+description_zh: >-
+  覆盖面向生产级大语言模型应用的高级提示词工程模式，包括少样本学习、思维链、结构化输出、模板系统、系统提示词设计和提示词优化调试。
 examples_zh:
-  - 使用提示词工程模式处理此任务
-  - 帮我将提示词工程模式应用到当前项目
+  - "帮我用少样本加思维链模式优化这个分类提示词"
+  - "设计一套带变量插值的可复用提示词模板，并改成 JSON 结构化输出"
 ---
 
 # Prompt Engineering Patterns

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use pci dss compliance for this task
   - Help me apply pci dss compliance to my current project
-name_zh: PCI DSS 合规
-description_zh: 实现支付卡数据处理的 PCI DSS 合规，涵盖范围界定、安全控制要求、SAQ 问卷选型及电商支付安全建设。
+name_zh: "PCI DSS 合规与 SAQ 选型"
+description_zh: >-
+  指导商户实现 PCI DSS v4.0.1 合规，重点在确定持卡人数据环境范围、12 项控制要求以及选择合适的 SAQ 自评问卷。适用于存储、处理或传输支付卡数据的场景，以及电商支付安全合规。
 examples_zh:
-  - 使用 PCI DSS 合规指南处理此任务
-  - 帮我将 PCI DSS 合规应用到当前项目中
+  - "我们使用 Stripe 托管支付页，应该填哪种 SAQ？"
+  - "帮我划定信用卡数据环境的合规范围并列出要做哪些控制项"
 ---
 
 # PCI DSS Compliance

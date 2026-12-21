@@ -23,13 +23,12 @@ tags:
 examples:
   - Use symfony for this task
   - Help me apply symfony to my current project
-name_zh: symfony
+name_zh: "Symfony 框架开发"
 description_zh: >-
-  Symfony 是一个 PHP 框架，用于从可重用组件构建 Web 应用程序和 API：路由和控制器、依赖项注入、Doctrine ORM、验证、安全性和
-  Messenger 队列。当用户要求创建或升级 Symfony 项目、编写控制器、实体或迁移、验证请求负载、运行后台作业时使用
+  使用 PHP 框架 Symfony 构建 Web 应用与 API，涵盖路由控制器、依赖注入、Doctrine ORM、验证、安全、Messenger 队列以及 API Platform。
 examples_zh:
-  - 使用 symfony 完成此任务
-  - 帮助我将 symfony 应用到我当前的项目中
+  - "用 Symfony 写一个带请求体校验的 JSON 接口"
+  - "把欢迎邮件的发送放到 Messenger 后台队列里处理"
 ---
 
 # Symfony — Enterprise PHP Framework

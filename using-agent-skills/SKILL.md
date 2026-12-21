@@ -23,14 +23,12 @@ tags:
 examples:
   - Use using agent skills for this task
   - Help me apply using agent skills to my current project
-name_zh: 使用代理技能
+name_zh: "Agent 技能使用与安装"
 description_zh: >-
-  解释如何在 Claude Code、Codex、Gemini CLI 和 Cursor 中查找、选择、安装和调用代理技能（遵循代理技能规范的
-  SKILL.md
-  文件夹），每个技能都有其自己的记录机制。当用户询问“我应该使用哪种技能”、“我有什么技能”、“安装此技能”、“让一项技能在我的所有代理中工作”时使用
+  说明如何在 Claude Code、Codex、Gemini CLI 和 Cursor 中查找、选择、安装与调用符合 Agent Skills 规范的技能，并排查技能不触发和跨工具共享等问题。
 examples_zh:
-  - 使用代理技能执行此任务
-  - 帮助我将代理技能应用到我当前的项目中
+  - "我这个任务该用哪个技能，帮我看看已安装的技能里哪个合适"
+  - "为什么我装的技能在 Claude Code 里一直不触发，帮我排查一下"
 ---
 
 # Using Agent Skills

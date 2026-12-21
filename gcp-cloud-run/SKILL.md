@@ -21,14 +21,12 @@ tags:
 examples:
   - Use gcp cloud run for this task
   - Help me apply gcp cloud run to my current project
-name_zh: gcp 云运行
+name_zh: "Cloud Run 无服务器容器部署"
 description_zh: >-
-  在 Google Cloud Run 上部署无服务器容器 - 用于 HTTP
-  流量的服务、用于批处理和计划任务的作业以及用于始终开启的基于拉取的后台处理的工作池。构建和推送容器映像、配置从零开始的自动扩展、分割金丝雀部署的流量，以及使用托管
-  TLS 设置自定义域。
+  在 Google Cloud Run 上部署无服务器容器，涵盖 HTTP 服务、批处理作业和常驻 worker pool，支持自动扩缩到零、金丝雀流量拆分和自定义域名。
 examples_zh:
-  - 使用 gcp cloud run 执行此任务
-  - 帮助我将 gcp cloud run 应用到我当前的项目中
+  - "把这个 Docker 服务部署到 Cloud Run，先切 10% 流量做金丝雀发布"
+  - "把自建 Kafka 消费者改造成 Cloud Run worker pool 运行"
 ---
 
 # GCP Cloud Run

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use visual design foundations for this task
   - Help me apply visual design foundations to my current project
-name_zh: 视觉设计基础
-description_zh: 运用排版、色彩理论、间距体系与图标规范建立视觉层次，打造一致和谐的界面视觉体系。
+name_zh: "视觉设计基础"
+description_zh: >-
+  运用字体排印、色彩理论、间距系统和图标设计原则构建协调的视觉体系，适用于建立设计令牌、编写样式指南、改善视觉层级以及落地暗色模式。
 examples_zh:
-  - 在当前任务中使用视觉设计基础规范
-  - 帮我将视觉设计基础规范应用到当前项目中
+  - "给这个新项目定一套设计令牌，包括字体比例、8 点间距和语义化颜色"
+  - "帮我检查这个页面的色彩对比度是否满足 WCAG，并给出暗色模式配色建议"
 ---
 
 # Visual Design Foundations

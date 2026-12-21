@@ -16,11 +16,12 @@ tags:
 examples:
   - Use marketing ops for this task
   - Help me apply marketing ops to my current project
-name_zh: 营销协同调度
-description_zh: 当营销需求横跨内容、SEO、CRO 与多渠道时，负责技能路由、任务编排与活动执行进度追踪。
+name_zh: "营销运营编排"
+description_zh: >-
+  当营销需求跨越内容、SEO、CRO 和渠道等多个技能时，负责路由、排序和协调执行，并用追踪脚本记录营销活动进度。
 examples_zh:
-  - 使用营销协同调度处理此任务
-  - 帮我将营销协同调度应用到当前项目中
+  - "我们要做一次新品发布营销，帮我把内容、SEO 和投放排个顺序"
+  - "这个营销问题该用哪个技能，帮我判断一下并安排流程"
 ---
 
 # Marketing Ops

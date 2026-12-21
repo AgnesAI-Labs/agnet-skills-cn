@@ -23,13 +23,12 @@ tags:
 examples:
   - Use hunter io for this task
   - Help me apply hunter io to my current project
-name_zh: 猎人 io
+name_zh: "Hunter.io 邮箱查找"
 description_zh: >-
-  Hunter.io 是一种具有 REST API
-  的电子邮件查找和验证服务：列出公司域的公共电子邮件地址、查找某人的工作电子邮件、检查地址是否可送达以及检测公司的电子邮件模式。当被要求“查找某个域的电子邮件”、“查找公司人员的电子邮件”、“验证电子邮件地址”时使用
+  通过 Hunter.io 的 REST API 按公司域名查找公开邮箱、定位某人的工作邮箱、校验邮箱是否可送达并识别公司的邮箱命名规律，适合线索挖掘和授权范围内的信息搜集。
 examples_zh:
-  - 使用 Hunter io 执行此任务
-  - 帮我将 Hunter io 应用到我当前的项目中
+  - "用 Hunter.io 查一下 example.com 这个域名下的公开邮箱和邮箱命名规则"
+  - "帮我批量校验这份开发信线索列表里的邮箱是否真实可达"
 ---
 
 # Hunter.io

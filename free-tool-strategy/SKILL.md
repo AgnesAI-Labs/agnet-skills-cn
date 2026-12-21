@@ -17,11 +17,12 @@ tags:
 examples:
   - Use free tool strategy for this task
   - Help me apply free tool strategy to my current project
-name_zh: 免费引流工具策略
-description_zh: 评估将免费计算器、评分或检测工具作为营销资产的可行性，测算流量、线索 ROI 与搜索需求。
+name_zh: "免费工具引流策略"
+description_zh: >-
+  在动手开发免费计算器、评分器、检测器或生成器等营销工具前，评估其搜索需求、引流潜力和投入产出比，并指导工具设计、上线与效果衡量。
 examples_zh:
-  - 使用免费引流工具策略处理此任务
-  - 帮我将免费引流工具策略应用到当前项目中
+  - "我想做个免费的房贷计算器给网站引流，先帮我评估值不值得做"
+  - "用 tool_roi_estimator.py 估算一下这个免费检测工具能带来多少线索"
 ---
 
 # Free Tool Strategy

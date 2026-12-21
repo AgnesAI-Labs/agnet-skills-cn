@@ -21,14 +21,12 @@ tags:
 examples:
   - Use rails for this task
   - Help me apply rails to my current project
-name_zh: 导轨
+name_zh: "Ruby on Rails 开发"
 description_zh: >-
-  Ruby on Rails 是一个全栈 Web 框架，具有 ActiveRecord ORM、控制器、视图、Active Job、Action Cable
-  和内置身份验证。当有人要求“创建 Rails 应用程序”、“添加模型和迁移”、“构建 Rails API 端点”、“添加 Rails
-  登录信息”、“运行后台作业”、“编写 Rails 测试”或“升级到 Rails 8”时使用。
+  Ruby on Rails 全栈 Web 框架开发指南，覆盖 ActiveRecord 模型与迁移、路由与控制器、视图、后台任务、Action Cable 以及 Rails 8 内置认证和部署配置。
 examples_zh:
-  - 使用导轨执行此任务
-  - 帮助我将 Rails 应用到我当前的项目中
+  - "帮我用 Rails 8 建一个带登录功能的博客应用，生成模型和迁移"
+  - "把这个后台任务改成 Solid Queue，并补上对应的测试"
 ---
 
 # Ruby on Rails

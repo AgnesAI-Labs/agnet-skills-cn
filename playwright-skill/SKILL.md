@@ -21,11 +21,12 @@ tags:
 examples:
   - Use playwright skill for this task
   - Help me apply playwright skill to my current project
-name_zh: Playwright测试
-description_zh: 生成支持 TS/JS/Python/Java/C# 的生产级 Playwright E2E 脚本，适配本地与 TestMu AI 云端。
+name_zh: "Playwright 自动化测试脚本"
+description_zh: >-
+  生成可用于生产的 Playwright 自动化脚本和端到端测试，支持 TypeScript、JavaScript、Python、Java 与 C#，可在本地或 TestMu AI 云端的 3000 多种浏览器与系统组合及真机上运行。
 examples_zh:
-  - 请使用 Playwright 测试完成此任务
-  - 帮我将 Playwright 测试应用到当前项目中
+  - "帮我用 TypeScript 写一套 Playwright 登录流程的端到端测试"
+  - "把这个测试放到 TestMu AI 云端，在真实 iPhone 上跑一遍"
 ---
 
 # Playwright Test Automation

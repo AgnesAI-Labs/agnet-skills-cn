@@ -23,14 +23,12 @@ tags:
 examples:
   - Use prefect for this task
   - Help me apply prefect to my current project
-name_zh: 完美
+name_zh: "Prefect 工作流编排"
 description_zh: >-
-  Prefect 是一个 Python 工作流编排框架，可将函数转变为可观察、可重试、可调度的数据管道。当被要求“编排 Python 管道”、“使用 cron
-  安排流程”、“向任务添加重试和缓存”、“部署 Prefect 流程”、“运行工作线程”或“流程失败时发出警报”时使用。涵盖 Prefect 3.x
-  流程和任务
+  Prefect 是 Python 工作流编排框架，能把普通函数变成可观测、可重试、可调度的数据管道，覆盖 Prefect 3.x 的 flow 与 task、缓存策略、work pool、部署 CLI 和失败告警。
 examples_zh:
-  - 使用 prefect 来完成此任务
-  - 帮助我将 prefect 应用到我当前的项目中
+  - "用 Prefect 给这个 ETL 流程加上每 30 分钟调度和 API 失败重试"
+  - "把夜间任务部署成 Prefect flow，失败时给团队发告警"
 ---
 
 # Prefect

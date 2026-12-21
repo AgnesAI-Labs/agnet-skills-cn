@@ -24,11 +24,12 @@ tags:
 examples:
   - Use librechat for this task
   - Help me apply librechat to my current project
-name_zh: LibreChat 部署
-description_zh: 自托管多模型 AI 对话平台，统一接入 OpenAI、Anthropic、Ollama 等模型，支持 Agent、MCP 工具及 Docker 部署。
+name_zh: "LibreChat 自托管部署"
+description_zh: >-
+  部署和配置自托管的 ChatGPT 风格聊天平台 LibreChat，把 OpenAI、Anthropic、Google、Ollama 等多家模型接入同一登录入口，支持智能体、MCP 工具、文件检索、用户预算，以及 Docker Compose、SSO 和版本更新。
 examples_zh:
-  - 使用 LibreChat 完成此任务
-  - 帮我将 LibreChat 应用到当前项目中
+  - "用 Docker Compose 搭个 LibreChat，让团队在同一界面用 Claude 和 GPT"
+  - "帮我修改 librechat.yaml 接入 OpenRouter，并连上一个 MCP 服务器"
 ---
 
 # LibreChat — Self-Hosted Chat UI for Many Model Providers

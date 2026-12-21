@@ -21,11 +21,12 @@ tags:
 examples:
   - Use pdf analyzer for this task
   - Help me apply pdf analyzer to my current project
-name_zh: PDF 内容解析
-description_zh: 从单页或多页 PDF 提取文本、无边框表格、元数据及结构化 JSON/CSV 数据，并支持识别需 OCR 处理的扫描件。
+name_zh: "PDF 内容解析"
+description_zh: >-
+  从 PDF 文件中提取文本、表格、元数据和结构化数据，可转换为 JSON 或 CSV 等格式。支持单页与多页文档、无边框表格和加密 PDF，遇到扫描版 PDF 会提示需要 OCR。
 examples_zh:
-  - 使用 PDF 内容解析处理此任务
-  - 帮我将 PDF 内容解析应用到当前项目中
+  - "把这份发票 PDF 里的所有表格提取成 CSV"
+  - "帮我解析这篇论文 PDF，提取摘要和关键数据"
 ---
 
 # PDF Analyzer

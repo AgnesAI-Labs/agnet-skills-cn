@@ -21,14 +21,12 @@ tags:
 examples:
   - Use raycast for this task
   - Help me apply raycast to my current project
-name_zh: 光线投射
+name_zh: "Raycast 扩展开发"
 description_zh: >-
-  Raycast 是一款适用于 macOS 和 Windows 的键盘驱动启动器，您可以使用 React 和 TypeScript
-  命令进行扩展。使用此技能构建 Raycast 扩展 - 列表、详细信息和表单视图、菜单栏命令、首选项、缓存 - 使用 @raycast/api 和
-  @raycast/utils，使用“npm run dev”测试它们，并将它们提交到 Raycast Store。
+  使用 React 和 TypeScript 开发 Raycast 扩展，覆盖列表、详情和表单视图、菜单栏命令、偏好设置与缓存，并通过 @raycast/api 本地调试和提交到 Raycast Store。
 examples_zh:
-  - 使用光线投射执行此任务
-  - 帮助我将光线投射应用到我当前的项目中
+  - "帮我写一个 Raycast 扩展，可以在启动器里搜索我的 GitHub 仓库"
+  - "做一个 Raycast 菜单栏命令，显示今天的待办数量"
 ---
 
 # Raycast — Launcher Extension Development

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use unusual whales api for this task
   - Help me apply unusual whales api to my current project
-name_zh: 不寻常的鲸鱼 api
+name_zh: "Unusual Whales 行情 API"
 description_zh: >-
-  查询 Unusual Whales API
-  以获取异常期权流、暗池打印、市场潮汐情绪、伽马暴露、国会交易和股票希腊语。当有人询问“异常期权活动”、“鲸鱼交易”、“暗池交易”、“市场情绪”、“伽玛暴露”、“GEX”、“国会交易”、“内幕交易”或需要实时信息时使用
+  查询 Unusual Whales API 获取异常期权流、暗池成交、市场情绪、Gamma 敞口、国会议员交易和个股 Greeks 等数据，适用于交易分析、市场监控和 AI 智能体接入。
 examples_zh:
-  - 使用不寻常的鲸鱼 API 来完成此任务
-  - 帮助我将不寻常的鲸鱼 api 应用到我当前的项目中
+  - "查一下今天英伟达的异常期权大单和暗池成交情况"
+  - "拉取本周国会议员的股票交易记录，并看看整体市场情绪指标"
 ---
 
 # Unusual Whales API

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork expense audit for this task
   - Help me apply cowork expense audit to my current project
-name_zh: 报销票据审计
-description_zh: 批量核查收据、对账单与费用导出文件，完成流水归类、票据匹配与违规标记并输出审计报告。
+name_zh: "报销票据审计"
+description_zh: >-
+  扫描收据、银行流水和报销导出文件，对每笔交易分类，把收据与流水逐笔匹配，标记违规和异常支出，最终输出清晰的费用报告和问题备忘录。
 examples_zh:
-  - 使用报销票据审计完成此任务
-  - 帮我将报销票据审计应用到当前项目
+  - "帮我核对这个文件夹里的收据和信用卡账单，找出缺票据和超标的报销"
+  - "把这些费用导出按类别整理成一份报销报告，并标出异常交易"
 ---
 
 # Cowork Expense Audit

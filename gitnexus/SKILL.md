@@ -24,14 +24,12 @@ tags:
 examples:
   - Use gitnexus for this task
   - Help me apply gitnexus to my current project
-name_zh: gitnexus
+name_zh: "GitNexus 代码知识图谱"
 description_zh: >-
-  GitNexus 将代码库索引到符号、调用、导入、集群和执行流的本地知识图谱中，并通过 MCP 服务器和 CLI 将其提供给 AI 编码代理。当用户要求使用
-  GitNexus 索引存储库时使用，为 Claude Code、Cursor 或 Codex 设置 GitNexus MCP
-  服务器，在更改函数之前检查哪些问题（影响）
+  用 Tree-sitter 把代码库索引成本地知识图谱，记录符号、调用、导入、聚类和执行流，并通过 MCP 服务器与 CLI 供智能体查询影响范围、功能路径和未提交改动的风险。
 examples_zh:
-  - 使用 gitnexus 执行此任务
-  - 帮助我将 gitnexus 应用到我当前的项目中
+  - "用 GitNexus 索引这个仓库，然后告诉我改这个函数会影响哪些地方。"
+  - "查一下这个请求从入口到数据库的执行路径，以及未提交改动的风险。"
 ---
 
 # GitNexus

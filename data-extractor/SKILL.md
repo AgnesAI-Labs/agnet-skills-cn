@@ -20,13 +20,12 @@ tags:
 examples:
   - Use data extractor for this task
   - Help me apply data extractor to my current project
-name_zh: 数据提取器
+name_zh: "数据提取器"
 description_zh: >-
-  使用统一文档处理从任何文档格式中提取结构化数据。当用户要求从文档中提取数据、解析 PDF、从文件中提取结构化数据、将文档转换为 JSON 或
-  CSV、从发票或表单中提取字段或从文档中抓取数据时使用。
+  用 pdfplumber、PyMuPDF、python-docx、BeautifulSoup、Tesseract OCR 等库从 PDF、DOCX、HTML、TXT、图片等文档提取结构化数据，清洗后输出 JSON 或 CSV，适用于发票、表单和报告解析。
 examples_zh:
-  - 使用数据提取器执行此任务
-  - 帮助我将数据提取器应用到我当前的项目中
+  - "从这个 PDF 发票里提取发票号、金额和日期，输出成 JSON"
+  - "批量解析这个目录下的 DOCX 文档，把联系人姓名和邮箱整理成 CSV"
 ---
 
 # Data Extractor

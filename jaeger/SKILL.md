@@ -21,13 +21,12 @@ tags:
 examples:
   - Use jaeger for this task
   - Help me apply jaeger to my current project
-name_zh: 杰格
+name_zh: "Jaeger 分布式追踪"
 description_zh: >-
-  使用 Jaeger v2 收集、存储和可视化分布式跟踪，以便您可以跨微服务跟踪请求并查找延迟瓶颈。当用户需要部署 Jaeger、向其发送
-  OpenTelemetry 跟踪、选择 Elasticsearch 或 OpenSearch 等存储后端、配置采样或通过 API 查询跟踪时使用。
+  使用 Jaeger v2 收集、存储和可视化分布式追踪数据，支持 OpenTelemetry 接入、Elasticsearch 或 OpenSearch 存储、采样配置和 API 查询，帮助定位微服务延迟瓶颈。
 examples_zh:
-  - 使用 jaeger 执行此任务
-  - 帮助我将 jaeger 应用到我当前的项目中
+  - "帮我部署 Jaeger v2 并接入 OpenTelemetry 追踪"
+  - "用 Jaeger 查询最近慢的结账请求，找出延迟瓶颈"
 ---
 
 # Jaeger

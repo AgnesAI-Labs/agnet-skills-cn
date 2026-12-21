@@ -22,11 +22,12 @@ tags:
 examples:
   - Use knowledge distillation for this task
   - Help me apply knowledge distillation to my current project
-name_zh: 大模型知识蒸馏
-description_zh: 将教师模型能力蒸馏至轻量学生模型以降低推理成本，涵盖温度缩放、软标签、反向 KLD 及 MiniLLM。
+name_zh: "大模型知识蒸馏"
+description_zh: >-
+  用教师模型到学生模型的知识蒸馏压缩大语言模型，涵盖温度缩放、软目标、反向 KL、logit 蒸馏与 MiniLLM 策略，用于小模型部署降本和能力迁移。
 examples_zh:
-  - 使用大模型知识蒸馏完成此任务
-  - 帮我将大模型知识蒸馏应用到当前项目中
+  - "用 GPT-4 的输出蒸馏一个开源小模型，保留领域问答能力"
+  - "帮我实现 MiniLLM 的反向 KL 蒸馏训练脚本，把 70B 压到 7B"
 ---
 
 # Knowledge Distillation: Compressing LLMs

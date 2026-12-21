@@ -19,11 +19,12 @@ tags:
 examples:
   - Use segment anything model for this task
   - Help me apply segment anything model to my current project
-name_zh: SAM 图像分割模型
-description_zh: 支持零样本迁移的基础图像分割模型，可通过点、框或掩码提示分割任意对象或自动生成全图掩码。
+name_zh: "SAM 图像分割模型"
+description_zh: >-
+  基于 Meta 的 Segment Anything 模型做零样本图像分割，支持点、框或掩码提示，也能自动生成图像中所有对象掩码，覆盖 ViT-B/L/H 多种规格和 ONNX 部署。
 examples_zh:
-  - 使用图像分割模型完成此任务
-  - 帮我将图像分割模型应用到当前项目中
+  - "用 SAM 通过点提示把这张图里的每只动物单独分割出来"
+  - "帮我自动生成这批医学图像的候选掩码，并导出为训练数据"
 ---
 
 # Segment Anything Model (SAM)

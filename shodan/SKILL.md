@@ -22,14 +22,12 @@ tags:
 examples:
   - Use shodan for this task
   - Help me apply shodan to my current project
-name_zh: 初始阶段
+name_zh: "Shodan 网络资产搜索"
 description_zh: >-
-  Shodan 是一个用于互联网连接设备的搜索引擎：它为每个公共 IP
-  的开放端口、服务横幅、证书和已知漏洞建立索引。使用场合：绘制您有权评估的组织的攻击面，按端口、产品或 CVE 查找暴露的服务，检查可疑 IP
-  暴露的内容，或监控您
+  Shodan 是联网设备搜索引擎，索引公开 IP 的开放端口、服务横幅、证书和已知漏洞，可用于授权范围内的攻击面测绘、暴露服务发现、可疑 IP 排查和自有网段监控。
 examples_zh:
-  - 使用 shodan 执行此任务
-  - 帮助我将 shodan 应用于我当前的项目
+  - "用 Shodan 查一下我们公司网段有没有暴露的远程访问服务"
+  - "防火墙日志里这个可疑 IP 都开放了哪些端口和服务"
 ---
 
 # Shodan

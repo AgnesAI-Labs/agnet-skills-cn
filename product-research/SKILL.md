@@ -21,11 +21,12 @@ tags:
 examples:
   - Use product research for this task
   - Help me apply product research to my current project
-name_zh: 产品用户研究
-description_zh: 规划与综合用户研究，选择研究方法、确定样本人数，并将编码笔记合成为多源佐证的可靠产品洞察。
+name_zh: "产品用户研究"
+description_zh: >-
+  规划和综合用户研究，包括按研究目标选择方法、估算样本量与饱和度，并把编码后的访谈笔记提炼为跨参与者复现的可靠洞察，拒绝单条引语式结论。
 examples_zh:
-  - 使用产品用户研究完成此任务
-  - 帮我将产品用户研究应用到当前项目
+  - "我要验证一个新功能的需求，帮我选研究方法并定好访谈样本量"
+  - "把这些编码后的访谈笔记综合成有依据的用户洞察"
 ---
 
 # product-research

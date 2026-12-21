@@ -16,11 +16,12 @@ tags:
 examples:
   - Use content production for this task
   - Help me apply content production to my current project
-name_zh: 长文全流程创作
-description_zh: 端到端完成博客、深度文章或指南创作，涵盖选题调研、大纲拟定、初稿撰写、SEO 优化与质量把关。
+name_zh: "长文全流程创作"
+description_zh: >-
+  端到端写出一篇博客、文章或指南，覆盖竞品调研、内容简报、大纲、初稿、SEO 优化和质量检查全流程。
 examples_zh:
-  - 使用长文全流程创作处理此任务
-  - 帮我将长文全流程创作应用到当前项目中
+  - "帮我写一篇关于 AI 代码评审的博客，目标关键词是 AI code review"
+  - "把我这份会议笔记扩写成一篇完整的指南文章"
 ---
 
 # Content Production

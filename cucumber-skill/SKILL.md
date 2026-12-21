@@ -17,11 +17,12 @@ tags:
 examples:
   - Use cucumber skill for this task
   - Help me apply cucumber skill to my current project
-name_zh: Cucumber 测试
-description_zh: 使用 Java、JavaScript 或 Ruby 生成包含 Gherkin 特性文件与步骤定义的 Cucumber BDD 测试。
+name_zh: "Cucumber 多语言 BDD 测试"
+description_zh: >-
+  按 Gherkin 语法生成 Cucumber BDD 测试的 feature 文件与步骤定义，支持 Java、JavaScript 和 Ruby，并可在 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 Cucumber 测试完成此任务
-  - 帮我将 Cucumber 测试应用到当前项目中
+  - "用 Java 给用户登录场景写一份 Gherkin feature 文件和对应的步骤定义"
+  - "帮我给购物车结算的 Cucumber 测试加上标签，并在 TestMu AI 云端跑起来"
 ---
 
 # Cucumber BDD Skill

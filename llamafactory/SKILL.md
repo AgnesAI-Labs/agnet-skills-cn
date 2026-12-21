@@ -24,11 +24,12 @@ tags:
 examples:
   - Use llamafactory for this task
   - Help me apply llamafactory to my current project
-name_zh: LLaMAFactory
-description_zh: 通过 YAML 配置与 CLI 对开源大模型和视觉语言模型进行 LoRA、QLoRA 或全量微调、权重合并及 API 部署。
+name_zh: "LLaMA-Factory 命令行微调"
+description_zh: >-
+  通过 llamafactory-cli 和 YAML 配置文件微调开源大语言模型与视觉语言模型，支持 LoRA、QLoRA 或全量训练，并提供对话、合并适配器、导出和 OpenAI 兼容 API 服务等命令。
 examples_zh:
-  - 使用 LLaMA-Factory 完成此任务
-  - 帮我将 LLaMA-Factory 应用到当前项目中
+  - "写一份 llamafactory-cli 的 YAML 配置，用 LoRA 微调 Qwen 数据集"
+  - "微调完的 LoRA 适配器怎么合并回原模型并用 API 对外提供服务？"
 ---
 
 # LlamaFactory — Config-driven fine-tuning for 100+ LLMs and VLMs

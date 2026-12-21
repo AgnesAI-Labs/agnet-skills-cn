@@ -21,13 +21,12 @@ tags:
 examples:
   - Use realtime analytics for this task
   - Help me apply realtime analytics to my current project
-name_zh: 实时分析
+name_zh: "实时分析管线"
 description_zh: >-
-  从头开始构建实时分析管道。当有人要求“设置分析”、“构建仪表板”、“实时跟踪事件”、“ClickHouse
-  分析”、“事件摄取管道”或“实时指标”时使用。涵盖事件模式设计、批处理摄取服务、ClickHouse 表优化、聚合查询和仪表板连接
+  从零搭建自托管实时分析管线，涵盖事件 schema 设计、批量摄入服务、ClickHouse 表优化、聚合查询和仪表板接口。
 examples_zh:
-  - 使用实时分析来执行此任务
-  - 帮助我将实时分析应用到我当前的项目中
+  - "帮我设计一套事件埋点 schema，用 ClickHouse 搭建实时分析管线"
+  - "做一个实时看板，统计今天各页面的 PV 和转化率"
 ---
 
 # Real-Time Analytics

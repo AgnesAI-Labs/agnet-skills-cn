@@ -17,11 +17,12 @@ tags:
 examples:
   - Use webdriverio skill for this task
   - Help me apply webdriverio skill to my current project
-name_zh: WDIO 自动化测试
-description_zh: 生成支持本地及 TestMu AI 云端的 JavaScript/TypeScript WebdriverIO（WDIO）自动化测试。
+name_zh: "WebdriverIO 自动化测试"
+description_zh: >-
+  生成 JavaScript 或 TypeScript 的 WebdriverIO（WDIO）自动化测试，覆盖选择器、页面对象、等待策略等模式，支持本地和 TestMu AI 云执行。
 examples_zh:
-  - 请使用 WebdriverIO 测试完成此任务
-  - 帮我将 WebdriverIO 测试应用到当前项目中
+  - "给这个购物车页面写一组 WebdriverIO 端到端测试"
+  - "把本地 wdio.conf.js 改成在 TestMu AI 云上运行测试"
 ---
 
 # WebdriverIO Automation Skill

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use threat detection for this task
   - Help me apply threat detection to my current project
-name_zh: 威胁检测分析
-description_zh: 在日志与遥测数据中狩猎威胁、排查 IOC 与异常信号，并按 ATT&CK 映射排序告警。
+name_zh: "威胁检测分析"
+description_zh: >-
+  通过假设驱动的威胁狩猎、IOC 分析和行为异常检测主动发现攻击者活动，对 ATT&CK 映射信号和 z-score 异常进行排序，适用于日志与遥测排查。
 examples_zh:
-  - 对当前任务使用威胁检测分析
-  - 帮我在当前项目中执行威胁检测分析
+  - "帮我用这个威胁检测技能扫描一批日志，找出可疑的 IOC 命中"
+  - "根据这些遥测事件做异常检测，按 ATT&CK 信号排个优先级"
 ---
 
 # Threat Detection

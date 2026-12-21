@@ -16,11 +16,12 @@ tags:
 examples:
   - Use internal email composer for this task
   - Help me apply internal email composer to my current project
-name_zh: 内部邮件撰写
-description_zh: 以轻松且专业的风格撰写团队内部邮件，贴合企业常用术语并采用易于扫读的排版结构。
+name_zh: "内部邮件撰写"
+description_zh: >-
+  以轻松而专业的语气撰写团队内部沟通邮件，使用公司术语，结构清晰便于快速浏览，适合通知、协作与进度同步。
 examples_zh:
-  - 使用内部邮件撰写完成此任务
-  - 帮我将内部邮件撰写应用到当前项目
+  - "帮我写一封通知团队下周上线延期的内部邮件"
+  - "给全组写一封周末值班安排的内部邮件"
 ---
 
 # Internal Email Composer

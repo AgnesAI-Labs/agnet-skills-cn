@@ -21,14 +21,12 @@ tags:
 examples:
   - Use gleam for this task
   - Help me apply gleam to my current project
-name_zh: 闪光
+name_zh: "Gleam 函数式语言"
 description_zh: >-
-  Gleam 是一种静态类型函数语言，可编译为 Erlang (BEAM) 或 JavaScript。在创建 Gleam 项目、编写自定义类型和模式匹配、使用
-  Wisp 和 Mist 构建 Web 服务器、运行 OTP Actor 或使用 gleam add 添加依赖项时使用。涵盖 Gleam 1.x 和当前包
-  API。
+  Gleam 是静态类型函数式语言，可编译到 Erlang BEAM 或 JavaScript，涵盖自定义类型、模式匹配、JSON 编解码、基于 Wisp 和 Mist 的 Web 服务以及 OTP Actor。
 examples_zh:
-  - 使用 gleam 执行此任务
-  - 帮助我将 gleam 应用到我当前的项目中
+  - "用 Gleam 写一个 JSON 接口，并用自定义类型替换字符串状态。"
+  - "在 Gleam 项目里用 Wisp 和 Mist 起一个 Web 服务，把状态放进 OTP actor。"
 ---
 
 # Gleam — Type-Safe Language for the BEAM

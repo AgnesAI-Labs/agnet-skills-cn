@@ -20,11 +20,12 @@ tags:
 examples:
   - Use reddit serp for this task
   - Help me apply reddit serp to my current project
-name_zh: Reddit SERP
-description_zh: 挖掘 Google 首页排名或被 AI 引用的未锁定 Reddit 帖子，生成含版规说明与合规专业回复的 queue 文档。
+name_zh: "Reddit SEO 获客"
+description_zh: >-
+  找出已在 Google 首页排名或被 AI Overviews 与 ChatGPT 引用的 Reddit 帖子，按购买意图关键词排序，生成符合版规且能通过审核的回复队列。
 examples_zh:
-  - 使用 Reddit SERP 完成此任务
-  - 帮我将 Reddit SERP 应用到当前项目中
+  - "找 best invoicing software 相关的 Reddit 高排名帖子并写回复"
+  - "整理一份 Reddit SEO 帖子回复队列，包含子版块版规注意事项"
 ---
 
 # Reddit SERP

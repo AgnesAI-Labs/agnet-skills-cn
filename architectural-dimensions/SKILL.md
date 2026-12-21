@@ -20,11 +20,12 @@ tags:
 examples:
   - Use architectural dimensions for this task
   - Help me apply architectural dimensions to my current project
-name_zh: 建筑尺寸
-description_zh: AI 生成的 3D/2D 模型的建筑尺寸、比例和建筑规范的参考。使用场合：生成平面图、创建 3D 建筑、验证建筑设计、确保模型中正确的人体比例。
+name_zh: "建筑尺寸与比例参考"
+description_zh: >-
+  为 AI 生成或校验 2D/3D 建筑模型提供建筑尺寸、比例和规范参考，包括层高、墙厚、门窗、楼梯、房间面积及人体尺度标准。
 examples_zh:
-  - 使用架构尺寸来执行此任务
-  - 帮助我将建筑尺寸应用到我当前的项目中
+  - "检查一下这个住宅平面图的层高、门宽和楼梯尺寸是否符合规范"
+  - "我要生成一栋两层住宅的 3D 模型，给我一份默认的建筑尺寸参数"
 ---
 
 # Architectural Dimensions Reference

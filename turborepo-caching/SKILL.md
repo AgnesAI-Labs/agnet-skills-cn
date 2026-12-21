@@ -16,11 +16,12 @@ tags:
 examples:
   - Use turborepo caching for this task
   - Help me apply turborepo caching to my current project
-name_zh: Turbo 缓存配置
-description_zh: 配置 Turborepo 本地与远程缓存以加速 Monorepo 构建，优化构建流水线与分布式缓存。
+name_zh: "Turborepo 缓存配置"
+description_zh: >-
+  配置 Turborepo 以优化 monorepo 构建，涵盖 turbo.json 流水线定义、显式输入、本地与远程缓存、按包过滤和 CI 提速，也包含缓存未命中排查和常见最佳实践。
 examples_zh:
-  - 使用 Turbo 缓存配置处理此任务
-  - 帮我将 Turbo 缓存配置应用到当前项目
+  - "帮我配置 turbo.json 的构建流水线，并启用 Vercel 远程缓存"
+  - "CI 里总是缓存未命中，帮我排查 Turborepo 的 inputs 和输出配置"
 ---
 
 # Turborepo Caching

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use deepspot m for this task
   - Help me apply deepspot m to my current project
-name_zh: 虚拟空间转录组预测
-description_zh: 基于 DeepSpot-M 从 H&E 组织切片图像预测全转录组虚拟空间表达谱。
+name_zh: "DeepSpot-M 空间转录组预测"
+description_zh: >-
+  利用 DeepSpot-M 从 H&E 组织切片图像生成全转录组虚拟空间表达谱，支持按基因符号查询约 1.9 万个蛋白编码基因，并可用 histolab 做分辨率感知切块后进行全切片预测。
 examples_zh:
-  - 使用 deepspot-m 完成此任务
-  - 帮我将 deepspot-m 应用到当前项目中
+  - "用 DeepSpot-M 预测这张 H&E 切片的 log1p-CPM 空间基因表达。"
+  - "帮我把整张组织切片切块后跑一遍 DeepSpot-M 全切片预测。"
 ---
 
 # DeepSpot-M

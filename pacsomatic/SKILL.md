@@ -18,11 +18,12 @@ tags:
 examples:
   - Use pacsomatic for this task
   - Help me apply pacsomatic to my current project
-name_zh: PacBio 体细胞突变
-description_zh: 筹备并启动 nf-core/pacsomatic 肿瘤-正常配对 PacBio HiFi 基因组流程与 HPC 作业提交。
+name_zh: "PacBio 体细胞变异分析"
+description_zh: >-
+  为 nf-core/pacsomatic 准备并启动配对的肿瘤-正常 PacBio HiFi 基因组分析流程，支持生成 samplesheet、固定版本启动产物、本地检查以及 LSF、Slurm、PBS Pro、SGE 调度器提交。
 examples_zh:
-  - 使用 pacsomatic 完成此任务
-  - 帮我将 pacsomatic 应用到当前项目中
+  - "帮我准备一组肿瘤和正常 PacBio HiFi BAM，生成 samplesheet 并提交到 Slurm"
+  - "检查这个 pacsomatic 流程的输入和启动参数，生成本地运行脚本"
 ---
 
 # pacsomatic

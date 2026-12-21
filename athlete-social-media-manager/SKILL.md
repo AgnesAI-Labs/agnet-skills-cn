@@ -17,11 +17,12 @@ tags:
 examples:
   - Use athlete social media manager for this task
   - Help me apply athlete social media manager to my current project
-name_zh: 运动员社媒运营
-description_zh: 为运动员打造安全合规的品牌内容，涵盖个人品牌策略、互动率优化、危机公关处理及赞助商商业植入。
+name_zh: "运动员社媒运营"
+description_zh: >-
+  为运动员策划品牌安全的内容，涵盖个人品牌定位、互动增长、危机公关话术与赞助商整合，并输出适配各平台的内容日历。
 examples_zh:
-  - 使用运动员社媒运营完成此任务
-  - 帮我将运动员社媒运营应用到当前项目中
+  - "帮我给这位网球运动员写一份下个月的 Instagram 内容日历"
+  - "运动员发了争议言论，帮我拟一份危机公关回应文案"
 ---
 
 # Athlete Social Media Manager

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use langtrace for this task
   - Help me apply langtrace to my current project
-name_zh: Langtrace 追踪
-description_zh: 基于 OpenTelemetry 的开源 LLM 可观测平台，追踪大模型、向量数据库和框架调用的链路、Token 消耗与延迟。
+name_zh: "Langtrace LLM 追踪"
+description_zh: >-
+  基于 OpenTelemetry 的开源 LLM 可观测平台，记录大语言模型、向量数据库和框架调用的链路、token 用量、成本与延迟，支持自托管。
 examples_zh:
-  - 使用 Langtrace 完成此任务
-  - 帮我将 Langtrace 应用到当前项目中
+  - "用 Langtrace 追踪这个 Anthropic 调用链，按用户等级分组查看耗时"
+  - "本地自托管 Langtrace，调试一个响应很慢的 RAG 管线"
 ---
 
 # Langtrace — Open-Source LLM Observability

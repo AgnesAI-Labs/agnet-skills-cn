@@ -17,11 +17,12 @@ tags:
 examples:
   - Use linkedin engagement for this task
   - Help me apply linkedin engagement to my current project
-name_zh: 领英互动拓客
-description_zh: 用于撰写 LinkedIn 评论、好友附言、私信及外联计划，规划互动目标并校验发送频次安全性。
+name_zh: "领英互动拓客"
+description_zh: >-
+  规划 LinkedIn 评论、好友验证语、私信和触达方案，通过脚本挑选评论目标账号、起草消息并检查每日互动量是否安全，不涉及任何自动发送或爬取操作。
 examples_zh:
-  - 使用领英互动拓客完成此任务
-  - 帮我将领英互动拓客应用到当前项目
+  - "帮我列一份值得互动的领英账号清单，并规划一周的评论节奏"
+  - "给我写几条加行业同行的连接请求附言，顺便看看我每天的触达量会不会超限"
 ---
 
 # LinkedIn Engagement — comments first, outreach second

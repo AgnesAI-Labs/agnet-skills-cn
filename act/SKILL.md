@@ -20,13 +20,12 @@ tags:
 examples:
   - Use act for this task
   - Help me apply act to my current project
-name_zh: 行为
+name_zh: "act 本地运行 GitHub Actions"
 description_zh: >-
-  使用 act 在您自己的计算机上的 Docker 容器中运行 GitHub Actions 工作流程，因此无需推送即可测试 CI。当用户要求在本地测试
-  GitHub Actions 工作流程、调试失败的 CI 管道、将机密或输入传递到本地运行或离线运行工作流程时使用。
+  使用 act 在本机 Docker 容器中运行 GitHub Actions 工作流，无需推送即可测试 CI，支持传入密钥和输入参数、离线运行以及调试失败任务。适合在推送前验证工作流修改或把 workflow 当作本地任务运行器。
 examples_zh:
-  - 使用 act 执行此任务
-  - 帮助我将法案应用到我当前的项目中
+  - "用 act 在本地跑一下这个失败的 CI 工作流，看哪一步报错"
+  - "用 act 执行 deploy 工作流并传入版本号参数，但不要触发真实部署"
 ---
 
 # Act

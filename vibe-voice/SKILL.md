@@ -21,11 +21,12 @@ tags:
 examples:
   - Use vibe voice for this task
   - Help me apply vibe voice to my current project
-name_zh: VibeVoice
-description_zh: 运行微软开源语音 AI VibeVoice，支持带说话人标签和时间戳的长音频识别、实时 TTS 及 vLLM 部署。
+name_zh: "VibeVoice 语音模型"
+description_zh: >-
+  运行微软开源的 VibeVoice 语音模型系列，支持带说话人分离和时间戳的长音频语音识别、流式转写与自定义热词，以及基于 0.5B 模型的实时语音合成。
 examples_zh:
-  - 使用 VibeVoice 完成此任务
-  - 帮我将 VibeVoice 应用到当前项目
+  - "用 VibeVoice 把这小时的会议录音转成带说话人标注和时间戳的文字"
+  - "搭一个语音助手，用 VibeVoice-Realtime 实现低延迟的流式朗读"
 ---
 
 # VibeVoice

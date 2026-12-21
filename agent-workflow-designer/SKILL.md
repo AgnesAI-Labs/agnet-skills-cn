@@ -17,11 +17,12 @@ tags:
 examples:
   - Use agent workflow designer for this task
   - Help me apply agent workflow designer to my current project
-name_zh: 智能体工作流
-description_zh: 架构多步骤 LLM 或 Agent 流水线，权衡单多智能体选型，修复上下文膨胀与交接失败。
+name_zh: "智能体工作流设计"
+description_zh: >-
+  架构多步骤 LLM 或智能体流水线，判断何时用单智能体或多智能体，生成工作流骨架、交接契约和失败处理策略，并解决上下文膨胀与交接中断问题。适合实现前先确定工作流结构。
 examples_zh:
-  - 使用智能体工作流处理此任务
-  - 帮我将智能体工作流应用到当前项目中
+  - "帮我设计一个多步骤的文档处理工作流，明确各阶段交接和重试策略"
+  - "这个长流程上下文越跑越满，帮我换成多智能体结构并生成配置骨架"
 ---
 
 # Agent Workflow Designer

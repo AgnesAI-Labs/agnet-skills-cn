@@ -23,14 +23,12 @@ tags:
 examples:
   - Use sst for this task
   - Help me apply sst to my current project
-name_zh: 不锈钢
+name_zh: "SST 无服务器部署"
 description_zh: >-
-  使用 SST（v3 及更高版本，基于 Pulumi 构建）在 AWS 上构建和部署全栈应用程序，定义 Lambda 函数、API 网关路由、DynamoDB
-  表、S3 存储桶以及 sst.config.ts 中的 Next.js、Remix 或 Astro 站点。当用户想要将无服务器应用程序部署到 AWS、运行
-  sst dev、将资源链接到函数、管理机密或设置 pe 时使用
+  使用基于 Pulumi 的 SST v3 在自有 AWS 账户上构建和部署全栈应用，在 sst.config.ts 中声明 Lambda 函数、API Gateway 路由、DynamoDB 表、S3 桶以及 Next.js、Remix 或 Astro 站点。
 examples_zh:
-  - 使用 sst 执行此任务
-  - 帮助我将 sst 应用到我当前的项目中
+  - "用 SST 在 AWS 上部署一个 Notes API，包含 API Gateway 和 DynamoDB"
+  - "给这个 Next.js 项目配置 SST，每个 PR 自动生成预览环境"
 ---
 
 # SST

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use challenge for this task
   - Help me apply challenge to my current project
-name_zh: 方案事前验尸
-description_zh: 执行计划事前验尸：假设12个月后失败，倒推核心假设、依赖项与执行风险，防止盲目乐观。
+name_zh: "方案事前验尸"
+description_zh: >-
+  用事前验尸法审视计划，假设 12 个月后计划已经失败，倒推核心假设、依赖链和执行风险，适合重大资源投入前使用。
 examples_zh:
-  - 使用方案事前验尸完成此任务
-  - 帮我对当前项目方案进行风险倒推与质询
+  - "帮我给这份产品路线图做一次事前验尸，找出最可能失败的假设"
+  - "团队对这个上市计划一致叫好，帮我挑挑毛病和隐藏依赖"
 ---
 
 # /executive-mentor:challenge — Pre-Mortem Plan Analysis

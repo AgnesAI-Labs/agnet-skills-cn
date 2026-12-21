@@ -16,11 +16,12 @@ tags:
 examples:
   - Use deal review framework for this task
   - Help me apply deal review framework to my current project
-name_zh: 商机复盘框架
-description_zh: 运用 MEDDIC 与 BANT 框架对商机进行结构化评估，涵盖风险打分、阶段举证与红旗预警。
+name_zh: "商机评审框架"
+description_zh: >-
+  用 MEDDIC 和 BANT 方法对销售商机做结构化评估，给出风险评分、各阶段所需证据清单、危险信号识别和销售辅导要点。
 examples_zh:
-  - 使用商机复盘框架完成此任务
-  - 帮我将商机复盘框架应用到当前项目
+  - "用 MEDDIC 帮我评审这个 30 万的 SaaS 商机，看看哪些证据还缺。"
+  - "这个单子卡在谈判阶段，帮我做一次风险评分并给出辅导建议。"
 ---
 
 # Deal Review Framework

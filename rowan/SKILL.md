@@ -19,11 +19,12 @@ tags:
 examples:
   - Use rowan for this task
   - Help me apply rowan to my current project
-name_zh: Rowan分子建模
-description_zh: 基于Python API的云原生分子建模与药物化学平台，支持pKa预测、构象与互变异构体集合、分子对接、蛋白共折叠与动力学模拟。
+name_zh: "Rowan 分子建模"
+description_zh: >-
+  Rowan 是云端分子建模与药物化学工作流平台，提供 Python API，用于 pKa 预测、构象与互变异构体枚举、分子对接、蛋白-配体共折叠、分子动力学和性质预测等任务。
 examples_zh:
-  - 在这个任务中使用 rowan
-  - 帮我将 rowan 应用到当前项目中
+  - "用 Rowan 对这批 SMILES 分子批量预测 pKa"
+  - "在 Rowan 里跑一个蛋白-配体共折叠任务并查看结果"
 ---
 
 # Rowan: Cloud-Native Molecular-Modeling and Drug-Design Workflows

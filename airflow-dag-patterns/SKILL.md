@@ -17,11 +17,12 @@ tags:
 examples:
   - Use airflow dag patterns for this task
   - Help me apply airflow dag patterns to my current project
-name_zh: Airflow DAG
-description_zh: 遵循算子、传感器、测试与部署最佳实践构建生产级 Apache Airflow DAG，编排批处理数据管道。
+name_zh: "Airflow DAG 最佳实践"
+description_zh: >-
+  提供生产级 Apache Airflow DAG 的编写模式与最佳实践，涵盖 TaskFlow API、操作符与传感器、依赖设计、本地测试、超时和幂等性等要点，适用于搭建数据管道与批处理调度。
 examples_zh:
-  - 使用 Airflow DAG 处理此任务
-  - 帮我将 Airflow DAG 应用到当前项目
+  - "帮我按最佳实践设计一个从 S3 抽取订单数据到数仓的 Airflow DAG"
+  - "检查这个 Airflow DAG 有没有用 depends_on_past 或硬编码日期之类的问题"
 ---
 
 # Apache Airflow DAG Patterns

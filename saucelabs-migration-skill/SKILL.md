@@ -26,11 +26,12 @@ tags:
 examples:
   - Use saucelabs migration skill for this task
   - Help me apply saucelabs migration skill to my current project
-name_zh: SauceLabs 迁移
-description_zh: 将 Sauce Labs Selenium/Appium、saucectl、Sauce Connect 及视觉测试迁移至 TestMu AI。
+name_zh: "Sauce Labs 迁移 TestMu AI"
+description_zh: >-
+  将 Selenium、Appium、saucectl、Sauce Connect、Sauce Storage 等测试自动化从 Sauce Labs 迁移到 TestMu AI（原 LambdaTest），提供配置映射、迁移计划、预估和验证步骤。
 examples_zh:
-  - 请使用 Sauce Labs 迁移助手完成此任务
-  - 帮我将 Sauce Labs 迁移助手应用到当前项目中
+  - "帮我把这个用 saucectl 跑 Playwright 的仓库迁移到 TestMu AI"
+  - "Sauce Connect 4 在 TestMu AI 里对应的替代方案是什么"
 ---
 
 # Sauce Labs to TestMu AI migration

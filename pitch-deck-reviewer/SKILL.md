@@ -21,11 +21,12 @@ tags:
 examples:
   - Use pitch deck reviewer for this task
   - Help me apply pitch deck reviewer to my current project
-name_zh: 融资BP评审
-description_zh: 逐页评估融资BP的叙事逻辑、市场测算与财务预测，输出评分报告与投资人异议预判。
+name_zh: "融资路演材料评审"
+description_zh: >-
+  以投资人视角评审融资路演 PPT，逐页分析叙事结构、问题与方案清晰度、市场规模、竞争定位、财务预测、团队可信度和融资诉求，输出带评分的评审报告与投资人质疑预测。
 examples_zh:
-  - 使用融资BP评审完成此任务
-  - 帮我将融资BP评审应用到当前项目中
+  - "帮我评审这份 A 轮融资路演 PPT 并给出改进建议"
+  - "模拟投资人视角，指出这份商业计划书可能被质疑的地方"
 ---
 
 # Pitch Deck Reviewer

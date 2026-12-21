@@ -19,13 +19,12 @@ tags:
 examples:
   - Use fail2ban for this task
   - Help me apply fail2ban to my current project
-name_zh: 失败2禁止
+name_zh: "Fail2Ban 防暴力破解"
 description_zh: >-
-  使用 Fail2Ban 保护服务器免受暴力攻击。当用户要求阻止重复失败的登录尝试、保护 SSH、保护 Web 服务器免遭暴力破解或自动禁止恶意 IP
-  时使用。
+  使用 Fail2Ban 监控日志中的登录失败并自动封禁恶意 IP，保护 SSH、Nginx、Apache 等服务，支持自定义过滤规则和告警监控。
 examples_zh:
-  - 使用fail2ban 执行此任务
-  - 帮助我将fail2ban应用到我当前的项目中
+  - "我的 VPS 的 SSH 总被暴力尝试登录，帮我配置 Fail2Ban 自动封禁"
+  - "上线前测试这个自定义过滤规则，确认能匹配攻击日志再启用 jail"
 ---
 
 # Fail2Ban

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use commercial lease analyzer for this task
   - Help me apply commercial lease analyzer to my current project
-name_zh: 商业租约分析
-description_zh: 签约前拆解商业租约真实总成本（基础租金与 NNN/CAM 费用），识别高风险条款并给出谈判要点。
+name_zh: "商业租约分析"
+description_zh: >-
+  签约或续约前解析商业租约，计算含基础租金、NNN/CAM 费用和逐年递增的真实总占用成本，识别对小租户不利的条款并给出常见谈判诉求。
 examples_zh:
-  - 使用商业租约分析完成此任务
-  - 帮我将商业租约分析应用到当前项目
+  - "帮我读一下这份商铺租约 PDF，算算每年的实际占用成本是多少"
+  - "这个租约里有个人担保和恢复原状条款，我该怎么跟房东谈？"
 ---
 
 # Commercial Lease Analyzer

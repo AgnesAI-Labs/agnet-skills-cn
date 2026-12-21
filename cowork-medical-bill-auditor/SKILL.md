@@ -19,11 +19,12 @@ tags:
 examples:
   - Use cowork medical bill auditor for this task
   - Help me apply cowork medical bill auditor to my current project
-name_zh: 医疗账单核查
-description_zh: 将医疗账单与保险理赔说明（EOB）逐项比对，揪出重复计费或漏保项并起草申诉函与通话脚本。
+name_zh: "医疗账单核查"
+description_zh: >-
+  把医疗账单与保险福利说明（EOB）逐笔配对，找出重复收费、余额转嫁和忽略保险的账单错误，并起草争议信和电话沟通话术。
 examples_zh:
-  - 使用医疗账单核查完成此任务
-  - 帮我将医疗账单核查应用到当前项目
+  - "帮我把这些医院账单和保险 EOB 对一遍，找出多收和重复收费的项目"
+  - "根据核查结果给保险公司起草一封争议信，说明账单金额和 EOB 不符"
 ---
 
 # Cowork Medical Bill Auditor

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use expo for this task
   - Help me apply expo to my current project
-name_zh: 展览
+name_zh: "Expo 移动应用开发"
 description_zh: >-
-  使用 Expo 构建、部署和更新 React Native 应用程序。涵盖使用 Expo Router
-  进行基于文件的路由（堆栈、选项卡、抽屉、深度链接）、EAS 构建和提交、无线更新以及用于摄像头、位置、通知的 50 多个 SDK 模块。在设置
-  Expo、添加导航、配置构建或集成本机设备 API 时使用。触发词
+  使用 Expo 构建、部署和更新 React Native 应用，涵盖 Expo Router 文件路由、EAS Build/Submit、OTA 更新及相机、定位、通知等 SDK 模块。
 examples_zh:
-  - 使用 expo 执行此任务
-  - 帮助我将 expo 应用到我当前的项目中
+  - "用 Expo Router 给这个 React Native 应用加上底部标签页和详情页路由"
+  - "配置 EAS Build，并推一个 OTA 更新紧急修复登录 bug"
 ---
 
 # Expo

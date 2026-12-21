@@ -19,11 +19,12 @@ tags:
 examples:
   - Use google search console for this task
   - Help me apply google search console to my current project
-name_zh: GSC 搜索控制台
-description_zh: 通过 LinkDR 托管 MCP 免费查询 Google Search Console，获取点击、展示、CTR、索引状态、站点地图及潜力词。
+name_zh: "Google Search Console 查询"
+description_zh: >-
+  通过 LinkDR 托管的只读 MCP 工具查询 Google Search Console 数据，覆盖搜索分析、网址检查和站点地图，用于分析点击、展示、CTR、排名、索引和关键词蚕食问题。
 examples_zh:
-  - 使用 Google Search Console 完成此任务
-  - 帮我将 Google Search Console 应用到当前项目中
+  - "查一下这些页面的点击和展示数据，找出排名在第 5 到 20 名的提升机会。"
+  - "检查网站有没有索引问题，并对比 sitemap 里哪些页面还没被收录。"
 ---
 
 # Google Search Console

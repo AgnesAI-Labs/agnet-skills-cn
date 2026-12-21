@@ -21,13 +21,12 @@ tags:
 examples:
   - Use censys for this task
   - Help me apply censys to my current project
-name_zh: censys
+name_zh: "Censys 网络资产搜索"
 description_zh: >-
-  用于连接互联网的主机、TLS 证书和 Web 属性的 Censys 搜索引擎。使用场合：证书透明度监控、通过证书指纹查找主机、替代 Shodan 进行
-  TLS/SSL 分析、发现运行特定服务的主机或通过证书颁发跟踪基础设施更改。
+  使用 Censys 搜索互联网主机、TLS 证书和 Web 资产，基于证书透明度和证书指纹发现目标基础设施，适合安全侦察与 TLS 分析。
 examples_zh:
-  - 使用 censys 执行此任务
-  - 帮助我将 censys 应用到我当前的项目中
+  - "用 Censys 找出所有为 beacontowersecurity.com 提供 TLS 证书的 IP，包括子域名"
+  - "统计我们 ASN 里运行 nginx 的主机主要分布在哪些国家"
 ---
 
 # Censys

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use boost asio pro for this task
   - Help me apply boost asio pro to my current project
-name_zh: Asio异步网络
-description_zh: 针对 C++ Boost.Asio 与独立 Asio 网络编程，严格应用生命周期、Strand 与取消规范。
+name_zh: "Boost.Asio 异步网络编程"
+description_zh: >-
+  用于编写和审查基于 Boost.Asio 或独立 Asio 的 C++ 异步网络代码，覆盖 TCP/UDP、SSL、定时器、strand、io_context、协程与完成回调，并按目标工具链版本套用生命周期、并发和取消规则。
 examples_zh:
-  - 使用 Asio 异步网络规范处理当前任务
-  - 帮我在当前项目中应用 Asio 异步网络规范
+  - "帮我用 Boost.Asio 写一个带超时和自动重连的 TCP 客户端，项目用的是 Boost 1.70"
+  - "审查这段 Asio 协程代码，看看 io_context 生命周期和取消处理有没有问题"
 ---
 
 # Boost.Asio / standalone Asio

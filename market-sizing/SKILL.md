@@ -19,11 +19,12 @@ tags:
 examples:
   - Use market sizing for this task
   - Help me apply market sizing to my current project
-name_zh: 市场规模测算
-description_zh: 结合深度调研测算TAM/SAM/SOM，输出含自上而下与自下而上估算的完整报告。
+name_zh: "TAM/SAM/SOM 市场测算"
+description_zh: >-
+  结合宏观行业数据与自下而上单位经济模型做 TAM/SAM/SOM 测算，产出带方法论、数据来源、假设、敏感性区间和竞争格局的市场规模报告。
 examples_zh:
-  - 使用市场规模测算完成此任务
-  - 帮我将市场规模测算应用到当前项目中
+  - "写一份投资人级 TAM/SAM/SOM 分析，附数据来源和敏感性区间"
+  - "评估我们新产品线的可寻址市场规模并做三角验证"
 ---
 
 # Market Sizing Agent

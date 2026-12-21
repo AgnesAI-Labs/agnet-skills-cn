@@ -20,13 +20,12 @@ tags:
 examples:
   - Use data masking for this task
   - Help me apply data masking to my current project
-name_zh: 数据屏蔽
+name_zh: "数据脱敏与匿名化"
 description_zh: >-
-  对数据库、日志和 API 中的敏感数据（PII、PCI、PHI）进行屏蔽、编辑和匿名处理。在保护开发/登台环境中的
-  PII、编辑日志中的敏感数据、匿名化数据以进行分析或应用 k-匿名和差异隐私以实现符合 GDPR 的数据共享时使用。
+  在数据库、日志和 API 中屏蔽、脱敏并匿名化 PII、PCI、PHI 等敏感数据，覆盖开发测试环境安全副本、日志清洗、分析用匿名化和基于 k-匿名与差分隐私的合规共享。
 examples_zh:
-  - 对此任务使用数据屏蔽
-  - 帮助我将数据脱敏应用到我当前的项目中
+  - "把生产库脱敏后同步一份到测试环境，邮箱和手机号保留格式但换成假数据"
+  - "写一个日志中间件，自动清洗掉里面的身份证号和信用卡号"
 ---
 
 # Data Masking

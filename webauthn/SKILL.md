@@ -22,11 +22,12 @@ tags:
 examples:
   - Use webauthn for this task
   - Help me apply webauthn to my current project
-name_zh: WebAuthn 认证
-description_zh: 基于公钥凭证实现通行密钥（Passkey）与生物识别无密码登录，支持 FIDO2 认证及 SimpleWebAuthn 验签。
+name_zh: "WebAuthn 通行密钥认证"
+description_zh: >-
+  通过通行密钥、Face ID、Touch ID、Windows Hello 或安全密钥替代密码登录，由服务端校验公钥凭证。适合接入 FIDO2、替换密码表单，可用 SimpleWebAuthn、py_webauthn 或 WebAuthn4J 实现。
 examples_zh:
-  - 使用 webauthn 完成此任务
-  - 帮我将 webauthn 应用到当前项目
+  - "在登录页的密码框旁边加上 Face ID 通行密钥登录"
+  - "用 SimpleWebAuthn 实现服务端的注册和登录凭证校验"
 ---
 
 # WebAuthn / Passkeys

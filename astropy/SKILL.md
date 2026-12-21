@@ -16,11 +16,12 @@ tags:
 examples:
   - Use astropy for this task
   - Help me apply astropy to my current project
-name_zh: Astropy 天文计算
-description_zh: 使用 Astropy API 处理天体物理工作流，涵盖单位换算、坐标系统、FITS 读写、WCS 与宇宙学计算。
+name_zh: "Astropy 天文数据分析"
+description_zh: >-
+  使用 Python 天文学核心库 Astropy 完成单位换算、坐标变换、FITS 文件读写、时间处理、WCS 和宇宙学计算等天文数据分析任务。
 examples_zh:
-  - 在当前任务中使用 Astropy 天文数据分析
-  - 帮我将 Astropy 天文数据分析应用到当前项目中
+  - "用 Astropy 把赤经赤纬从 ICRS 转换到银道坐标系"
+  - "帮我读取这个 FITS 文件里的图像数据，做坐标换算和源表筛选"
 ---
 
 # Astropy

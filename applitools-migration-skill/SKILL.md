@@ -23,11 +23,12 @@ tags:
 examples:
   - Use applitools migration skill for this task
   - Help me apply applitools migration skill to my current project
-name_zh: Applitools迁移
-description_zh: 将 Applitools Eyes 视觉测试从 Playwright、Cypress、Selenium 等框架迁移至 TestMu AI SmartUI。
+name_zh: "Applitools 迁移到 SmartUI"
+description_zh: >-
+  将 Applitools Eyes 的视觉测试迁移到 TestMu AI SmartUI，覆盖 Playwright、Cypress、Selenium、WebdriverIO、Appium、Storybook 等框架，完成 API 调用、配置、匹配级别和基线转换。
 examples_zh:
-  - 请使用 Applitools 迁移助手完成此任务
-  - 帮我将 Applitools 迁移助手应用到当前项目中
+  - "把我们的 Playwright 视觉测试从 Applitools Eyes 迁移到 SmartUI"
+  - "帮我找出项目里所有 eyes.check 调用并替换成 SmartUI 的等价写法"
 ---
 
 # Applitools Eyes to TestMu AI SmartUI migration

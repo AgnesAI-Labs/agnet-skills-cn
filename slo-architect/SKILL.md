@@ -21,11 +21,12 @@ tags:
 examples:
   - Use slo architect for this task
   - Help me apply slo architect to my current project
-name_zh: SLO架构师
-description_zh: 定义与评审 SLO、SLI、错误预算及多窗口消耗率告警阈值，并排查常见 SLO 配置误区。
+name_zh: "SLO 设计与审查"
+description_zh: >-
+  定义或审查 SLO、SLI、错误预算与燃烧率告警，用脚本设计 SLO、计算错误预算和多窗口燃烧率阈值，并检查常见的 SLO 设计缺陷。
 examples_zh:
-  - 使用 SLO 架构师处理此任务
-  - 帮我将 SLO 架构师应用到当前项目中
+  - "给这个订单服务设计 SLO，选合适的 SLI 并算一下错误预算"
+  - "审查现有的 SLO 定义，看看有哪些常见错误和燃烧率告警问题"
 ---
 
 # SLO Architect

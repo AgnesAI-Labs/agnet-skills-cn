@@ -28,11 +28,12 @@ tags:
 examples:
   - Use analytical method validation for this task
   - Help me apply analytical method validation to my current project
-name_zh: 分析方法学验证
-description_zh: 依据 ICH Q2/Q14、USP 及 ISO 17025 规范规划、执行并记录分析方法的验证与转移。
+name_zh: "分析方法验证与转移"
+description_zh: >-
+  按 ICH Q2(R2)、Q14、USP、ICH M10、CLSI 或 ISO/IEC 17025 等框架规划、执行并记录分析方法验证、确认与方法转移，覆盖线性、精密度、准确度、检出限、定量限等指标。
 examples_zh:
-  - 在当前任务中使用分析方法学验证
-  - 帮我将分析方法学验证应用到当前项目中
+  - "帮我们按 ICH Q2(R2) 为这个 HPLC 含量测定方法设计一份验证方案和接受标准"
+  - "把这家实验室的 LC-MS/MS 方法转移到另一台仪器，需要做哪些验证和对比"
 ---
 
 # Analytical Method Validation

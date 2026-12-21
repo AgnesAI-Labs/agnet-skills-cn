@@ -16,11 +16,12 @@ tags:
 examples:
   - Use aws ami builder for this task
   - Help me apply aws ami builder to my current project
-name_zh: AWS镜像构建
-description_zh: 使用Packer及amazon-ebs构建器为EC2实例创建自定义Amazon机器镜像(AMI)。
+name_zh: "AWS AMI 镜像构建"
+description_zh: >-
+  使用 Packer 的 amazon-ebs builder 构建 Amazon Machine Image（AMI），可自定义基础镜像、配置多区域构建与认证，用于创建 EC2 实例镜像。
 examples_zh:
-  - 使用 AWS 镜像构建完成此任务
-  - 帮我用 Packer 为当前项目构建 AWS AMI
+  - "用 Packer 写一个基于 Ubuntu 22.04 的 AMI 构建模板"
+  - "帮我把现有镜像构建改成同时发布到两个 AWS 区域"
 ---
 
 # AWS AMI Builder

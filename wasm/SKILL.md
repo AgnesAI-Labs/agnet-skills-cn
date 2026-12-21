@@ -22,11 +22,12 @@ tags:
 examples:
   - Use wasm for this task
   - Help me apply wasm to my current project
-name_zh: WASM 编译开发
-description_zh: 将 Rust、C/C++、Go 等编译为 WASM，实现浏览器端高性能计算、WASI 独立运行及边缘/Serverless 部署。
+name_zh: "WebAssembly 编译开发"
+description_zh: >-
+  把 Rust、C/C++、Go 或 AssemblyScript 编译成 WebAssembly，用于浏览器、边缘函数和无服务器运行时的近原生性能场景，也支持用 WASI 在浏览器外运行。
 examples_zh:
-  - 使用 wasm 完成此任务
-  - 帮我将 wasm 应用到当前项目
+  - "浏览器里的图片滤镜用 JavaScript 太慢了，帮我改写成 Rust 编译成 WASM"
+  - "想用 WASI 在 Node 后端和 Cloudflare Worker 里复用同一份 WASM 校验模块"
 ---
 
 # WebAssembly (WASM)

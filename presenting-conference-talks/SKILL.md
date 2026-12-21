@@ -21,11 +21,12 @@ tags:
 examples:
   - Use presenting conference talks for this task
   - Help me apply presenting conference talks to my current project
-name_zh: 顶会演讲 PPT 生成
-description_zh: 基于已编译论文自动生成顶会演示文稿（Beamer LaTeX PDF 与可编辑 PPTX），并附带演讲备注与逐字稿。
+name_zh: "会议演讲幻灯片生成"
+description_zh: >-
+  基于编译好的论文生成 ML 与系统类会议的演讲幻灯片，同时输出 Beamer LaTeX PDF 和可编辑 PPTX，附带讲者备注与讲稿，覆盖 poster、spotlight、oral 和特邀报告等时长。
 examples_zh:
-  - 使用顶会演讲 PPT 生成完成此任务
-  - 帮我将顶会演讲 PPT 生成应用到当前项目中
+  - "根据这篇 OSDI 论文生成一套 15 分钟的 oral 演讲幻灯片和讲稿"
+  - "帮我把论文做成 spotlight 报告用的 Beamer 和可编辑 PPTX，并写好每页讲者备注"
 ---
 
 # Presenting Conference Talks: From Paper to Slides

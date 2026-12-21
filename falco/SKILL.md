@@ -22,13 +22,12 @@ tags:
 examples:
   - Use falco for this task
   - Help me apply falco to my current project
-name_zh: 隼
+name_zh: "Falco 运行时安全"
 description_zh: >-
-  Falco 是 CNCF 运行时安全工具，用于监视 Linux 系统调用和 Kubernetes 审核事件，并针对容器和主机中的可疑行为发出警报。使用
-  Helm、Docker 或 apt 安装 Falco、编写或调整自定义检测规则（容器中的 shell、敏感文件读取、意外出站连接、加密矿工）、路由
+  使用 Falco 监控 Linux 系统调用和 Kubernetes 审计事件，检测容器与主机中的可疑行为，编写自定义规则并通过 Falcosidekick 转发告警。
 examples_zh:
-  - 使用 falco 执行此任务
-  - 帮助我将 falco 应用到我当前的项目中
+  - "用 Helm 安装 Falco，并在生产 Pod 里有人启动 shell 时告警"
+  - "我加了自定义规则后 Falco 一直重启，帮我检查规则语法和加载错误"
 ---
 
 # Falco — Runtime Threat Detection

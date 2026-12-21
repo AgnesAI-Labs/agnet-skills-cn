@@ -22,13 +22,12 @@ tags:
 examples:
   - Use ad campaign optimization for this task
   - Help me apply ad campaign optimization to my current project
-name_zh: 广告活动优化
+name_zh: "付费广告投放优化"
 description_zh: >-
-  优化 Google Ads、Meta、TikTok、LinkedIn 和其他平台上的付费广告活动。当任务涉及出价优化、受众群体定位、创意测试、ROAS
-  改进、归因建模、预算分配、营销活动结构、重定向策略、相似受众群体或降低客户获取成本时使用。覆盖米
+  优化 Google Ads、Meta、TikTok、LinkedIn 等平台的付费广告投放，涵盖出价策略、受众定向、创意测试、预算分配、归因建模、再营销与类似受众，目标提升 ROAS 并降低获客成本。
 examples_zh:
-  - 使用广告活动优化来执行此任务
-  - 帮助我将广告系列优化应用到我当前的项目中
+  - "帮我看下 Meta 广告最近 ROAS 下滑的原因，给出调整预算和受众的方案"
+  - "给电商新品上线设计一套跨 Google Ads 和 TikTok 的投放结构"
 ---
 
 # Ad Campaign Optimization

@@ -23,14 +23,12 @@ tags:
 examples:
   - Use graphrag for this task
   - Help me apply graphrag to my current project
-name_zh: 图表
+name_zh: "GraphRAG 知识图谱问答"
 description_zh: >-
-  GraphRAG 是 Microsoft 的管道，它将文本文件夹转换为带有社区摘要的知识图，然后回答有关它的问题。将其用于普通向量 RAG
-  遗漏的语料库范围的问题，例如“这 500 个文档的主要主题是什么”。触发短语 - “graphrag 索引”、“graphrag
-  查询”、“全局搜索与本地搜索”
+  Microsoft GraphRAG 的流水线，用大语言模型从文本中抽取实体关系、构建分层社区摘要并回答全语料库层面的问题，弥补普通向量 RAG 的不足。
 examples_zh:
-  - 使用 graphrag 执行此任务
-  - 帮助我将 graphrag 应用到我当前的项目中
+  - "用 graphrag 索引这 500 篇文档，总结一下全库的主要主题。"
+  - "对比 GraphRAG 的全局搜索和向量检索基线在回答质量上的差别。"
 ---
 
 # GraphRAG — knowledge-graph RAG for whole-corpus questions

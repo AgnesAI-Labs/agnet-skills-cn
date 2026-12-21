@@ -22,11 +22,12 @@ tags:
 examples:
   - Use whatweb for this task
   - Help me apply whatweb to my current project
-name_zh: WhatWeb 指纹识别
-description_zh: 识别目标网站的技术栈、CMS 版本、Web 服务器、JS 框架及 WAF 防护，用于 Web 技术指纹测绘与资产梳理。
+name_zh: "WhatWeb 指纹识别"
+description_zh: >-
+  识别目标网站的 Web 技术栈、框架、CMS 平台（WordPress、Drupal、Joomla）、Web 服务器、JavaScript 库和 WAF，用于侦察与资产测绘。
 examples_zh:
-  - 使用 whatweb 完成此任务
-  - 帮我将 whatweb 应用到当前项目
+  - "用 WhatWeb 扫一下目标域名的所有子域并识别 CMS 版本"
+  - "检测这个站点用了什么 Web 服务器和 WAF"
 ---
 
 # WhatWeb

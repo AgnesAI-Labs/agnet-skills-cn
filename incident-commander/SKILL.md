@@ -17,11 +17,12 @@ tags:
 examples:
   - Use incident commander for this task
   - Help me apply incident commander to my current project
-name_zh: 生产故障指挥官
-description_zh: 用于生产故障应急响应与定级、时间线重建及事后复盘报告（PIR）撰写。
+name_zh: "生产事故指挥"
+description_zh: >-
+  用于声明和指挥生产环境可用性或稳定性事故，包括按影响分级（SEV1 到 SEV4）、重建事故时间线和生成事后复盘报告，安全事件请改用 incident-response。
 examples_zh:
-  - 对当前任务启用生产故障指挥官
-  - 帮我在当前项目中应用生产故障指挥
+  - "线上支付服务出现大面积超时，帮我宣布事故并分级、整理时间线"
+  - "这次部署回滚故障结束了，帮我生成一份事后复盘报告"
 ---
 
 # Incident Commander Skill

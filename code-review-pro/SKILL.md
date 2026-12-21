@@ -21,11 +21,12 @@ tags:
 examples:
   - Use code review pro for this task
   - Help me apply code review pro to my current project
-name_zh: 深度代码审查
-description_zh: '对照 OWASP Top 10:2025 深度审查代码安全漏洞、逻辑缺陷、性能与可维护性，按严重度输出修复方案。'
+name_zh: "深度代码审查"
+description_zh: >-
+  对文件、模块、diff 或分支做深度审查，发现安全漏洞（映射 OWASP Top 10:2025）、正确性 bug、性能和维护性问题，输出按严重程度排序并附证据与具体修复方案的发现。
 examples_zh:
-  - 使用深度代码审查完成此任务
-  - 帮我将深度代码审查应用到当前项目
+  - "上线前帮我深度审查这个分支的 diff，重点看安全漏洞和性能问题"
+  - "审计这几个 API 文件，找出可能的 SQL 注入和并发 bug"
 ---
 
 # Code Review Pro

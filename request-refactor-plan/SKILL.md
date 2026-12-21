@@ -23,13 +23,12 @@ tags:
 examples:
   - Use request refactor plan for this task
   - Help me apply request refactor plan to my current project
-name_zh: 请求重构计划
+name_zh: "重构计划与提案"
 description_zh: >-
-  生成重构计划并将其作为 GitHub
-  问题归档以供审查：与用户面谈痛点和限制，检查针对代码的每项声明，权衡替代方案，确定不得更改的行为，并将工作安排为一系列小提交，每个提交都保持构建和测试通过。当用户说“计划”时使用
+  通过访谈用户、核对代码事实、权衡方案和明确不可变行为，把重构需求整理成一份 GitHub Issue 形式的计划，并拆分为每个提交都能保持构建和测试通过的小步骤。
 examples_zh:
-  - 使用请求重构计划执行此任务
-  - 帮助我将请求重构计划应用于我当前的项目
+  - "帮我把订单服务里定价逻辑的重构写成一份 GitHub Issue 提案"
+  - "这个模块太乱了，帮我规划一个分小步提交的安全重构方案"
 ---
 
 # Request Refactor Plan

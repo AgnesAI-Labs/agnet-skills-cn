@@ -21,11 +21,12 @@ tags:
 examples:
   - Use vibe coding for this task
   - Help me apply vibe coding to my current project
-name_zh: AI 氛围编程
-description_zh: AI 辅助自然语言编程工作流与最佳实践，助力高效配置并发挥 Claude Code、Cursor 等工具的产出。
+name_zh: "AI 辅助编程工作流"
+description_zh: >-
+  面向 AI 辅助开发的实践方法与工作流，指导为 AI 编码智能体组织项目结构、编写有效提示词、管理上下文并采用规格先行流程，充分发挥 Claude Code、Cursor 等工具的作用。
 examples_zh:
-  - 使用 Vibe Coding 完成此任务
-  - 帮我将 Vibe Coding 应用到当前项目
+  - "帮我梳理一个适合 AI 编码代理长期维护的项目结构和 CLAUDE.md 规范"
+  - "给发票 PDF 导出功能写一份规格说明，再按规格驱动的方式实现"
 ---
 
 # Vibe Coding

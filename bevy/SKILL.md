@@ -22,14 +22,12 @@ tags:
 examples:
   - Use bevy for this task
   - Help me apply bevy to my current project
-name_zh: 群
+name_zh: "Bevy 游戏引擎"
 description_zh: >-
-  Bevy 是一个基于实体组件系统 (ECS) 构建的 Rust 数据驱动游戏引擎，适用于桌面和其他平台上的 2D 和 3D 游戏。当被要求“用 Rust
-  制作游戏”、“设置 Bevy 项目”、“编写 Bevy 系统”、“升级后修复 Bevy 编译错误”、“向 Bevy 游戏添加键盘输入或状态”或“加快
-  Bevy 编译时间”时使用
+  Bevy 是基于实体组件系统（ECS）的 Rust 游戏引擎，面向 2D 和 3D 游戏开发，涵盖项目搭建、系统编写、状态与输入处理及编译提速。
 examples_zh:
-  - 使用 bevy 执行此任务
-  - 帮助我将 bevy 应用到我当前的项目中
+  - "用 Bevy 0.20 搭一个躲避小游戏的骨架，包含玩家移动和碰撞"
+  - "升级 Bevy 后编译报错，帮我按迁移指南修复 Event 和 Bundle 的用法"
 ---
 
 # Bevy — a data-driven game engine for Rust

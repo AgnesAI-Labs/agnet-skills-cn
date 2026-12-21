@@ -16,11 +16,12 @@ tags:
 examples:
   - Use docker debugger for this task
   - Help me apply docker debugger to my current project
-name_zh: Docker 调试
-description_zh: 排查 Docker 容器与 docker-compose 故障，修复 Dockerfile 问题并优化镜像构建体积。
+name_zh: "Docker 容器调试"
+description_zh: >-
+  排查 Docker 容器启动失败、构建报错、网络不通和卷权限问题，分析日志并给出修复方案，同时提供 Dockerfile 与 docker-compose 优化建议。
 examples_zh:
-  - 使用 Docker 调试完成此任务
-  - 帮我将 Docker 调试应用到当前项目
+  - "我的容器一启动就退出了，帮我看看日志找原因"
+  - "docker-compose 里两个服务互相访问不到，帮我排查网络配置"
 ---
 
 # Docker Debugger

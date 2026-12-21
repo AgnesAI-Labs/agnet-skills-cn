@@ -16,11 +16,12 @@ tags:
 examples:
   - Use sports meme creator for this task
   - Help me apply sports meme creator to my current project
-name_zh: 体育梗图生成
-description_zh: 结合比赛热点、流行模板与球队球员内梗，快速创作体育主题趣味表情包文案。
+name_zh: "体育梗图生成"
+description_zh: >-
+  围绕体育赛事和热点瞬间生成贴合时效的体育梗图创意，包含热门模板、球队和球员专属梗以及 Twitter、Instagram、Reddit 平台适配。
 examples_zh:
-  - 使用体育梗图生成完成此任务
-  - 帮我将体育梗图生成应用到当前项目中
+  - "昨晚那场绝杀太燃了，帮我想几个适合发 X 的体育梗图创意"
+  - "围绕这周英超的争议判罚，生成几条 Reddit 风格的球队内部梗"
 ---
 
 # Sports Meme Creator

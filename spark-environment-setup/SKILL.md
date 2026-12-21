@@ -18,11 +18,12 @@ tags:
 examples:
   - Use spark environment setup for this task
   - Help me apply spark environment setup to my current project
-name_zh: DGX Spark 环境
-description_zh: 在 NVIDIA DGX Spark（GB10/aarch64/CUDA 13）搭建 ML 训练推理环境，排查依赖与镜像选型。
+name_zh: "DGX Spark 环境配置"
+description_zh: >-
+  在 NVIDIA DGX Spark（GB10、aarch64、CUDA 13）上搭建可用的机器学习训练与推理环境，安装 PyTorch、Unsloth、TRL、vLLM，并处理 ABI 和 wheel 兼容问题。
 examples_zh:
-  - 使用 DGX Spark 环境处理此任务
-  - 帮我将 DGX Spark 环境应用到当前项目
+  - "在 DGX Spark 上用 NGC 容器还是 pip 装 PyTorch 更稳"
+  - "装 vLLM 时报 libcudart 相关错误，帮我排查 aarch64 的 wheel 兼容问题"
 ---
 
 # Spark Environment Setup

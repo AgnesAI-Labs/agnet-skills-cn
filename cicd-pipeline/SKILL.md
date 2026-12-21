@@ -21,14 +21,12 @@ tags:
 examples:
   - Use cicd pipeline for this task
   - Help me apply cicd pipeline to my current project
-name_zh: CICD 管道
+name_zh: "GitLab CI 与 CircleCI 流水线"
 description_zh: >-
-  为 GitLab CI 和 CircleCI 生成和优化 CI/CD 管道。当用户要求设置 GitLab CI、创建 CircleCI 管道、为
-  GitLab 构建 CI 管道、使用 CircleCI 自动化部署、向 GitLab 添加测试自动化或在非 GitHub 平台上配置持续集成时使用。对于
-  GitHub Actions 管道，请使用 github-actions
+  为 GitLab CI 和 CircleCI 生成并优化用于测试、构建和部署的流水线配置，包含缓存、矩阵测试和环境分离；GitHub Actions 请用对应技能。
 examples_zh:
-  - 使用 CICD 管道执行此任务
-  - 帮助我将 CICD 管道应用到我当前的项目中
+  - "给这个 Django API 写一份带 Docker 部署的 GitLab CI 配置"
+  - "为我们的 Node.js monorepo 设计一条 CircleCI 流水线，包含矩阵测试"
 ---
 
 # CI/CD Pipeline (GitLab CI & CircleCI)

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use blender animation for this task
   - Help me apply blender animation to my current project
-name_zh: 搅拌机动画
+name_zh: "Blender 动画制作"
 description_zh: >-
-  使用 Python (bpy) 在 Blender 中制作 3D 对象和角色动画：关键帧、骨架和 IK 装备、形状键、F 曲线、NLA
-  编辑器和驱动程序。当用户想要对属性进行关键帧设置、创建骨架和装备、设置 IK/FK 链、为面部动画设置形状关键帧、编辑函数曲线、将动作与 NLA
-  条混合、添加驱动程序或 sc 时使用
+  用 Python（bpy）在 Blender 中制作 3D 动画，包括关键帧、骨骼与 IK 绑定、形态键、F-Curve、NLA 和驱动器。
 examples_zh:
-  - 使用搅拌器动画执行此任务
-  - 帮助我将搅拌机动画应用到我当前的项目中
+  - "用脚本在 Blender 里给球体做带挤压拉伸的弹跳动画"
+  - "帮我搭建一个带 IK 的手臂骨骼，并给骨骼姿态打关键帧"
 ---
 
 # Blender Animation

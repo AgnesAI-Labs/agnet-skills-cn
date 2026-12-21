@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ghost for this task
   - Help me apply ghost to my current project
-name_zh: 幽灵
+name_zh: "Ghost 内容发布平台"
 description_zh: >-
-  Ghost 是一个开源 Node.js 发布平台，适用于博客、新闻通讯和付费会员网站。使用此技能通过 Docker 或 Ghost-cli 运行
-  Ghost，从 Content API 读取无头 Next.js 前端的帖子和标签，通过 Admin API 管理成员，或使用 Stripe
-  设置付费新闻通讯。触发词：Ghost CMS、Ghost 博客、Ghos
+  Ghost 是基于 Node.js 的开源博客、邮件通讯和付费会员发布平台，可通过 Docker 或 ghost-cli 运行，用 Content API 对接无头前端并用 Admin API 管理会员和 Stripe 订阅。
 examples_zh:
-  - 使用 Ghost 执行此任务
-  - 帮我将 Ghost 应用到我当前的项目中
+  - "帮我把 Ghost 用 Docker 部署起来，再用 Content API 给 Next.js 前端取文章"
+  - "写个脚本通过 Admin API 把付费会员同步到我的 CRM"
 ---
 
 # Ghost — Professional Publishing Platform

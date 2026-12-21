@@ -15,11 +15,12 @@ tags:
 examples:
   - Use ar status for this task
   - Help me apply ar status to my current project
-name_zh: 自动研究进度
-description_zh: 展示自动研究（autoresearch）实验的历史结果、指标变化与当前推进状态。
+name_zh: "自动研究进度查看"
+description_zh: >-
+  查看自动研究实验的结果、活跃循环和整体进展，支持单实验、领域视图、完整仪表板和导出结果。
 examples_zh:
-  - 使用自动研究进度查看当前任务
-  - 帮我在当前项目中查看自动研究进度
+  - "看看现在自动研究实验都跑到哪一步了，有哪些还在循环中"
+  - "导出一份所有自动研究实验的结果汇总给我"
 ---
 
 # /ar-status — Experiment Dashboard

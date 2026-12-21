@@ -21,13 +21,12 @@ tags:
 examples:
   - Use echarts for this task
   - Help me apply echarts to my current project
-name_zh: 图表
+name_zh: "Apache ECharts 可视化"
 description_zh: >-
-  使用开源 JavaScript 图表库 Apache ECharts 创建交互式数据可视化。当用户要求在 React、Vue 或普通 JavaScript
-  应用程序中使用 ECharts 构建图表、仪表板或数据驱动图形、在服务器上将图表渲染为 SVG 或从 ECharts 5 升级到 6 时使用。
+  使用 Apache ECharts 创建交互式数据可视化，支持在 React、Vue 或原生 JS 中绘制图表和仪表板，也能在服务端渲染 SVG，并覆盖 5 到 6 的升级。
 examples_zh:
-  - 使用 echarts 完成此任务
-  - 帮我将echarts应用到我当前的项目中
+  - "用 ECharts 画一张上周注册量的折线图，服务端直接输出 SVG 给邮件报告"
+  - "帮我用 ECharts 渲染 20 万条传感器数据，页面不能卡顿"
 ---
 
 # ECharts — Enterprise Data Visualization

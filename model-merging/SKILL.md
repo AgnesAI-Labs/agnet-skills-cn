@@ -23,11 +23,12 @@ tags:
 examples:
   - Use model merging for this task
   - Help me apply model merging to my current project
-name_zh: 免训练模型融合
-description_zh: 使用 mergekit 融合多个微调模型以组合多领域能力，涵盖 SLERP、TIES-Merging、DARE 与任务算术。
+name_zh: "模型合并"
+description_zh: >-
+  用 mergekit 合并多个微调模型，无需重新训练即可组合能力，覆盖 SLERP、TIES-Merging、DARE、Task Arithmetic 和线性合并等方法，并给出部署策略。
 examples_zh:
-  - 使用模型融合完成此任务
-  - 帮我将模型融合应用到当前项目中
+  - "用 mergekit 把数学和代码两个微调模型做 SLERP 合并，看能否兼顾两种能力"
+  - "帮我写一份 TIES-Merging 配置，把三个领域模型合成一个模型"
 ---
 
 # Model Merging: Combining Pre-trained Models

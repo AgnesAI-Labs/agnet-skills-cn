@@ -16,11 +16,12 @@ tags:
 examples:
   - Use changelog automation for this task
   - Help me apply changelog automation to my current project
-name_zh: 变更日志自动化
-description_zh: 遵循 Keep a Changelog 格式从提交与 PR 自动生成变更日志，规范提交约定与版本发布说明流程。
+name_zh: "变更日志自动化"
+description_zh: >-
+  按 Keep a Changelog 规范从提交、PR 和发布记录自动生成变更日志与发布说明，并支持 Conventional Commits 规范和语义化版本管理。
 examples_zh:
-  - 使用变更日志自动化处理此任务
-  - 帮我将变更日志自动化应用到当前项目
+  - "帮我按 Keep a Changelog 格式配置从提交记录自动生成更新日志的流程"
+  - "制定团队的 Conventional Commits 规范并配置发布说明工作流"
 ---
 
 # Changelog Automation

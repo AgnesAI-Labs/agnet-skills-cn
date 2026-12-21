@@ -22,14 +22,12 @@ tags:
 examples:
   - Use intercom for this task
   - Help me apply intercom to my current project
-name_zh: 对讲机
+name_zh: "Intercom 客户消息集成"
 description_zh: >-
-  通过 Intercom 将客户消息传递和支持添加到产品中：Messenger 聊天小部件、用户识别、产品导览、帮助中心以及用于联系人和消息的 REST
-  API。当用户要求添加应用内聊天、在 React 或 Next.js 应用中安装 Intercom、使用 JWT 保护
-  Messenger、跟踪目标事件、将用户同步到 Interco 时使用
+  在 React、Next.js 等应用中集成 Intercom 客户消息平台，覆盖 Messenger 聊天组件、JWT 身份校验、事件追踪、产品导览和 REST API 同步。
 examples_zh:
-  - 使用对讲机执行此任务
-  - 帮助我将对讲应用到我当前的项目中
+  - "在 Next.js 应用里接入 Intercom Messenger 聊天窗口"
+  - "用 JWT 校验登录用户身份并把用户数据同步到 Intercom"
 ---
 
 # Intercom

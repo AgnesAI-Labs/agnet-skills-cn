@@ -21,14 +21,12 @@ tags:
 examples:
   - Use serverless debugger for this task
   - Help me apply serverless debugger to my current project
-name_zh: 无服务器调试器
+name_zh: "Serverless 函数调试"
 description_zh: >-
-  调试和优化无服务器函数（AWS Lambda、Vercel Functions、Cloudflare Workers）。当有人要求“调试
-  Lambda”、“跟踪无服务器请求”、“修复冷启动”、“分析 CloudWatch 日志”、“优化 Lambda
-  性能”、“减少初始化持续时间”或“排除函数超时问题”时使用。跨调用关联日志并生成修复
+  调试并优化 AWS Lambda、Vercel Functions 和 Cloudflare Workers 等无服务器函数，关联跨调用的日志追踪请求、定位冷启动和超时根因，并生成优化配置。
 examples_zh:
-  - 使用无服务器调试器执行此任务
-  - 帮助我将无服务器调试器应用到我当前的项目中
+  - "分析 CloudWatch 日志，追查这个 Lambda 请求为什么超时"
+  - "这个函数冷启动太慢，帮我定位初始化瓶颈并优化配置"
 ---
 
 # Serverless Debugger

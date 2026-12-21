@@ -20,11 +20,12 @@ tags:
 examples:
   - Use md slides for this task
   - Help me apply md slides to my current project
-name_zh: MD转HTML幻灯片
-description_zh: 将 Markdown 或笔记转换为支持键盘翻页、演讲者备注及导出 PDF 的单文件 HTML 演示文稿。
+name_zh: "Markdown 转幻灯片"
+description_zh: >-
+  把 Markdown 文件转换成单文件 HTML 幻灯片，支持键盘导航、演讲者备注、进度条、URL 定位和打印导出 PDF。
 examples_zh:
-  - 使用 MD 转 HTML 幻灯片处理此任务
-  - 帮我将 MD 转 HTML 幻灯片应用到当前项目中
+  - "把这份产品介绍 Markdown 做成可键盘翻页的 HTML 幻灯片"
+  - "用我的演讲笔记生成带演讲者模式和备注的演示文稿"
 ---
 
 # md-slides — Markdown deck → single-file HTML presentation

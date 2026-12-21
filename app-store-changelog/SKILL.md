@@ -24,14 +24,12 @@ tags:
 examples:
   - Use app store changelog for this task
   - Help me apply app store changelog to my current project
-name_zh: 应用商店变更日志
+name_zh: "App Store 更新说明"
 description_zh: >-
-  从存储库的提交历史记录中为应用程序更新编写 App
-  Store“此版本中的新增功能”文本：查找自上次发布版本以来的范围，将用户可以注意到的更改与内部工作分开，在 Apple 的 4,000
-  字符限制和审查指南内起草纯文本注释，并将每个句子的跟踪返回到其
+  根据 Git 提交历史撰写 App Store 版本更新说明，区分用户可感知的变化与内部工作，在 4,000 字符限制内生成纯文本文案并附逐句提交溯源，也可压缩为 Google Play 的 500 字符版本。
 examples_zh:
-  - 使用应用商店变更日志来执行此任务
-  - 帮助我将应用商店变更日志应用到我当前的项目
+  - "根据 v2.3.0 以来的提交记录，帮我写一版 App Store 更新说明"
+  - "把这些 git 提交总结成 Google Play 商店的 500 字符更新日志"
 ---
 
 # App Store Changelog

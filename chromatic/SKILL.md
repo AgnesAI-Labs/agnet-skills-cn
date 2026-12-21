@@ -22,14 +22,12 @@ tags:
 examples:
   - Use chromatic for this task
   - Help me apply chromatic to my current project
-name_zh: 半音阶
+name_zh: "Chromatic 视觉测试"
 description_zh: >-
-  Chromatic 是来自 Storybook
-  团队的一项视觉测试服务，它可以在云浏览器中拍摄每个故事的快照，并显示视觉差异以供对每个拉取请求进行审查。当用户想要使用 Storybook
-  进行视觉回归测试，或提到“色彩”、“视觉回归”、“Storybook 测试”、“UI 审查”、“视觉差异”或“组件快照测试”时使用
+  Storybook 团队提供的视觉回归测试服务，在云端浏览器中为每个 story 截图并与基线对比，在 PR 中展示视觉差异供审查。
 examples_zh:
-  - 使用半音阶执行此任务
-  - 帮助我将半音阶应用到我当前的项目中
+  - "帮我接入 Chromatic，在 CI 里为按钮组件各主题和尺寸生成视觉快照"
+  - "把 Chromatic 加到 GitHub Actions，提交 PR 时自动展示视觉差异"
 ---
 
 # Chromatic

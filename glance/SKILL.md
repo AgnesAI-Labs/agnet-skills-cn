@@ -23,14 +23,12 @@ tags:
 examples:
   - Use glance for this task
   - Help me apply glance to my current project
-name_zh: 一目了然
+name_zh: "Glance 自托管仪表板"
 description_zh: >-
-  Glance 是一个轻量级的自托管仪表板，可在一个页面上显示 RSS 源、黑客新闻、Reddit、发布跟踪器、服务正常运行时间等，完全在 YAML
-  中配置。使用此技能安装单个 Go 二进制文件或 Docker 映像、编写和验证lance.yml、添加密码身份验证、连接小部件（例如
-  rss、监视器和发布）以及 k
+  Glance 是轻量级自托管仪表板，用 YAML 配置即可在一个页面展示 RSS、Hacker News、服务可用性、版本追踪等小组件，支持密码认证和环境变量管理密钥。
 examples_zh:
-  - 使用概览执行此任务
-  - 帮助我将概览应用到我当前的项目
+  - "用 Docker 装一个 Glance，首页展示我的 RSS 订阅和几个服务的在线状态。"
+  - "我的 glance.yml 启动报错了，检查配置并校验一下哪里写错。"
 ---
 
 # Glance — a YAML-configured dashboard for feeds, releases and service status

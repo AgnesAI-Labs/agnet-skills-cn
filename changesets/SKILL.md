@@ -21,13 +21,12 @@ tags:
 examples:
   - Use changesets for this task
   - Help me apply changesets to my current project
-name_zh: 变更集
+name_zh: "Changesets 版本管理"
 description_zh: >-
-  Changesets 管理 JavaScript/TypeScript 包和 monorepos 的版本和更改日志，并在代码更改时提交小型 Markdown
-  文件。在自动化语义版本控制、从 PR 生成更改日志、协调多包版本或发布到 npm 时使用。触发词：变更集、版本控制、变更日志、npm 发布、mon
+  用随代码提交的小型 Markdown 文件管理 JavaScript/TypeScript 包和 monorepo 的版本与变更日志，支持语义化版本、多包协调发布和 npm 发布。
 examples_zh:
-  - 使用变更集执行此任务
-  - 帮助我将变更集应用到我当前的项目
+  - "帮我的 pnpm monorepo 配置 Changesets 自动发布流程"
+  - "这次改了一个包的接口，帮我在所有相关包里添加 changeset 并协调版本号"
 ---
 
 # Changesets

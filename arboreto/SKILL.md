@@ -16,11 +16,12 @@ tags:
 examples:
   - Use arboreto for this task
   - Help me apply arboreto to my current project
-name_zh: Arboreto 调控网
-description_zh: 使用 Arboreto GRNBoost2 与 GENIE3 从表达数据推断候选基因调控网络及转录因子关联。
+name_zh: "Arboreto 基因调控网络"
+description_zh: >-
+  使用 Arboreto 的 GRNBoost2 和 GENIE3 从批量或单细胞表达数据推断候选基因调控网络，支持转录因子-靶基因关联排序、Dask 并行和网络稳定性检查。
 examples_zh:
-  - 在当前任务中使用 Arboreto 基因调控网络推断
-  - 帮我将 Arboreto 基因调控网络推断应用到当前项目中
+  - "用 Arboreto 的 GRNBoost2 对这份单细胞表达数据做调控网络推断"
+  - "帮我比较 GRNBoost2 和 GENIE3 在这个数据集上的网络稳定性"
 ---
 
 # Arboreto

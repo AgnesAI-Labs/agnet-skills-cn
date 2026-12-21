@@ -20,12 +20,12 @@ tags:
 examples:
   - Use applicant screening for this task
   - Help me apply applicant screening to my current project
-name_zh: 申请人筛选
+name_zh: "求职者简历筛选"
 description_zh: >-
-  根据要求筛选职位申请并对候选人进行客观评分。当用户要求审核申请、评估候选人、筛选简历、对申请人进行排名、根据职位描述评估资格、列出候选人名单或建立招聘记分卡时使用。
+  根据职位要求建立加权评分标准，客观评估每份简历并生成带依据的候选人排名与入围名单，通过统一标准减少招聘偏见。
 examples_zh:
-  - 使用申请人筛选来执行此任务
-  - 帮助我将申请人筛选应用于我当前的项目
+  - "这是前端工程师的岗位描述和 20 份简历，帮我打分并排出面试名单"
+  - "按这个岗位要求制定一份简历评分表，再重新评估之前的候选人"
 ---
 
 # Applicant Screening

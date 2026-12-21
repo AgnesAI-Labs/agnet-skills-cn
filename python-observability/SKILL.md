@@ -16,11 +16,12 @@ tags:
 examples:
   - Use python observability for this task
   - Help me apply python observability to my current project
-name_zh: Python 可观测性
-description_zh: 实现 Python 结构化日志、指标采集与分布式链路追踪，助力生产系统排障与监控。
+name_zh: "Python 可观测性"
+description_zh: >-
+  为 Python 应用添加结构化日志、Prometheus 指标和分布式追踪，涵盖关联 ID 传播、日志字段规范与基数控制，便于排查生产环境问题。
 examples_zh:
-  - 在当前任务中使用 Python 可观测性实践
-  - 帮我将 Python 可观测性实践应用到当前项目中
+  - "给这个 FastAPI 服务加上 Structlog 结构化日志和关联 ID 传播"
+  - "帮我用 Prometheus 指标和分布式追踪给订单服务加上可观测性"
 ---
 
 # Python Observability

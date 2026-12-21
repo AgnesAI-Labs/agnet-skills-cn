@@ -22,14 +22,12 @@ tags:
 examples:
   - Use sap for this task
   - Help me apply sap to my current project
-name_zh: 汁液
+name_zh: "SAP 系统集成与 CAP 开发"
 description_zh: >-
-  连接到 SAP S/4HANA (OData API)、SAP Business One（服务层）并使用 Node.js 在 SAP BTP 上构建 SAP
-  CAP 应用程序。当用户要求在 S/4HANA 中读取或创建业务合作伙伴、销售订单或采购订单、自动化 Business One 文档、构建 CAP 服务或将
-  SAP 与 Shopify 或其他外部系统同步时使用。涵盖 OAuth
+  连接 SAP S/4HANA 的 OData API 和 SAP Business One 的 Service Layer，处理 OAuth 与 CSRF 认证、读写业务伙伴和销售采购订单，并用 CAP 在 SAP BTP 上构建 Node.js 服务。
 examples_zh:
-  - 使用 sap 执行此任务
-  - 帮我将 sap 应用到我当前的项目中
+  - "帮我通过 OData API 在 S/4HANA 里创建一个采购订单"
+  - "用 SAP CAP 搭一个服务把 Shopify 订单同步成 S/4HANA 销售订单"
 ---
 
 # SAP

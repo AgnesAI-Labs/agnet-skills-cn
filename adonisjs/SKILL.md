@@ -22,14 +22,12 @@ tags:
 examples:
   - Use adonisjs for this task
   - Help me apply adonisjs to my current project
-name_zh: 阿多尼斯
+name_zh: "AdonisJS 全栈框架"
 description_zh: >-
-  使用 AdonisJS 构建全栈 Web 应用程序 — AdonisJS 是一个内置电池的 Node.js 框架，内置
-  ORM、身份验证、验证和邮件程序。当有人要求“使用 Node.js 构建 Web 应用程序”、“Laravel for Node.js”、“全栈 Node
-  框架”、“AdonisJS”、“包含电池的后端”或“具有内置 ORM 和身份验证的 Node.js”时使用。涵盖 Lucid ORM，一个
+  使用 AdonisJS 构建全栈 Web 应用，这个 Node.js 框架内置 Lucid ORM、认证、VineJS 校验、邮件和队列，类似 Node.js 版的 Laravel。涵盖路由控制器、模型迁移、令牌认证与部署。
 examples_zh:
-  - 使用 adonisjs 完成此任务
-  - 帮助我将adonisjs应用到我当前的项目中
+  - "用 AdonisJS 7 搭一个带登录注册的全栈 Web 应用，用 Lucid ORM 建表"
+  - "给这个 AdonisJS 项目加基于令牌的 REST API 认证"
 ---
 
 # AdonisJS

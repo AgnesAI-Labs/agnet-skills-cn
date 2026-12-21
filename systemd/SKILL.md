@@ -21,14 +21,12 @@ tags:
 examples:
   - Use systemd for this task
   - Help me apply systemd to my current project
-name_zh: 系统
+name_zh: "systemd 服务管理"
 description_zh: >-
-  使用 systemd 管理 Linux 服务：写入单元文件、在启动时运行应用程序、在崩溃时重新启动应用程序、使用 Journalctl
-  读取其日志以及使用计时器而不是 cron 来安排作业。当用户要求创建 systemd 服务、在启动时运行后台进程、设置 systemd
-  计时器、配置依赖项或自动重启或强化服务时使用。
+  使用 systemd 编写 unit 文件管理 Linux 服务，实现开机启动、崩溃重启、journalctl 日志查看、定时器替代 cron 以及依赖与安全加固配置。
 examples_zh:
-  - 使用 systemd 执行此任务
-  - 帮助我将 systemd 应用到我当前的项目中
+  - "帮我给这个 Node 服务写一个 systemd unit 文件并设置开机启动"
+  - "用 systemd timer 每天早上六点执行备份脚本"
 ---
 
 # systemd

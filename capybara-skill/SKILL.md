@@ -17,11 +17,12 @@ tags:
 examples:
   - Use capybara skill for this task
   - Help me apply capybara skill to my current project
-name_zh: Capybara 测试
-description_zh: 生成集成 RSpec 的 Ruby Capybara Web 应用端到端验收测试（DSL）。
+name_zh: "Capybara 测试"
+description_zh: >-
+  用 Ruby 和 Capybara 结合 RSpec 编写 Web 应用的端到端验收测试，涵盖 visit、fill_in、click_button、have_content 等 DSL 用法，并支持接入 TestMu AI 云端浏览器运行。
 examples_zh:
-  - 请使用 Capybara 测试完成此任务
-  - 帮我将 Capybara 测试应用到当前项目中
+  - "用 Capybara 和 RSpec 给用户登录流程写一个 E2E 测试"
+  - "帮我用 Capybara 的 fill_in 和 click_button 写一个注册表单的验收测试并跑起来"
 ---
 
 # Capybara Automation Skill

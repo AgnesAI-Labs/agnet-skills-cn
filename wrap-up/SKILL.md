@@ -21,11 +21,12 @@ tags:
 examples:
   - Use wrap up for this task
   - Help me apply wrap up to my current project
-name_zh: Agent上线收尾
-description_zh: 对已启动的托管Agent进行收尾盘点：清点原语资产、更新概览页并给出后续升级建议。
+name_zh: "托管智能体上线收尾"
+description_zh: >-
+  在托管智能体上线后进行收尾盘点，清点已配置的基础能力、重新生成总览页面并给出下一步升级建议。
 examples_zh:
-  - 使用 Agent 上线收尾完成此任务
-  - 帮我完成当前项目 Agent 的上线盘点与收尾
+  - "这个托管智能体刚上线，帮我做一次收尾盘点我目前拥有什么"
+  - "重新生成智能体总览页面，并建议接下来该升级哪些能力"
 ---
 
 # Wrap-up — close it out

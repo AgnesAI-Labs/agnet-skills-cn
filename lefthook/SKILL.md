@@ -19,11 +19,12 @@ tags:
 examples:
   - Use lefthook for this task
   - Help me apply lefthook to my current project
-name_zh: Lefthook 钩子
-description_zh: 基于 Go 的高性能 Git Hooks 管理工具，无需 Node.js 依赖即可并行执行提交前检查，可替代 Husky。
+name_zh: "Lefthook Git 钩子"
+description_zh: >-
+  Lefthook 是用 Go 编写的快速多语言 Git 钩子管理器，单个二进制即可运行、无需 Node.js，支持并行执行钩子任务和按 glob 过滤文件，可作为 Husky 的轻量替代。
 examples_zh:
-  - 使用 Lefthook 完成此任务
-  - 帮我将 Lefthook 应用到当前项目中
+  - "把项目里的 Husky 换成 Lefthook，提交前并行跑 lint 和格式检查"
+  - "帮我写一份 lefthook.yml，在 pre-commit 时只对改动的 Python 文件跑检查"
 ---
 
 # Lefthook

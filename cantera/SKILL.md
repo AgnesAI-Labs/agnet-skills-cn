@@ -17,11 +17,12 @@ tags:
 examples:
   - Use cantera for this task
   - Help me apply cantera to my current project
-name_zh: Cantera 燃烧模拟
-description_zh: 运行 Cantera 均相化学反应器模拟，评估点火延迟、守恒校验与燃烧动力学。
+name_zh: "Cantera 燃烧模拟"
+description_zh: >-
+  用 Cantera 运行封闭绝热均相理想气体反应器，评估点火延迟，涵盖机理来源、守恒检查和数值细化，适用于燃烧动力学、定容或定压点火、温度历程和不同机理的点火延迟对比。
 examples_zh:
-  - 使用 cantera 完成此任务
-  - 帮我将 cantera 应用到当前项目中
+  - "用 Cantera 算一下甲烷在 1200K 下的定容绝热点火延迟"
+  - "对比两个详细机理在相同工况下的点火延迟差异，并检查能量守恒"
 ---
 
 # Cantera: homogeneous ignition calculations

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use pino for this task
   - Help me apply pino to my current project
-name_zh: 皮诺
+name_zh: "Pino 结构化日志"
 description_zh: >-
-  Pino 是一款快速 Node.js 记录器，可写入结构化 JSON，每行一个对象。当用户要求添加结构化日志记录、替换
-  console.log、配置日志级别、编辑日志中的机密、在 Express 或 Fastify 中记录 HTTP 请求、在开发中漂亮打印日志或将日志发送到
-  Datadog、Loki 或 Elasticsearch 时使用。
+  Pino 是高性能的 Node.js 日志库，按行输出结构化 JSON 日志，支持日志级别、敏感信息脱敏、Express/Fastify 请求日志和输出到 Datadog、Loki 等平台。适用于替换 console.log、接入结构化日志。
 examples_zh:
-  - 使用 pino 执行此任务
-  - 帮助我将 pino 应用到我当前的项目中
+  - "把这个 Express 项目里的 console.log 换成 Pino 结构化日志"
+  - "配置 Pino 在日志里隐藏密码和 token 字段"
 ---
 
 # Pino

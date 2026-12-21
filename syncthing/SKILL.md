@@ -23,14 +23,12 @@ tags:
 examples:
   - Use syncthing for this task
   - Help me apply syncthing to my current project
-name_zh: 同步
+name_zh: "Syncthing 文件同步"
 description_zh: >-
-  Syncthing
-  通过加密的点对点连接使您自己的计算机和服务器上的文件夹保持相同，无需云帐户或中央服务器。当用户想要“在两台计算机之间同步文件夹”、“用自托管的东西替换
-  Dropbox”、“将笔记本电脑文件夹备份到服务器”、“从命令行添加设备或文件夹”时使用
+  使用点对点文件同步工具 Syncthing 在自有设备间加密同步文件夹，支持命令行配对设备与共享文件夹、状态检查、忽略规则、文件版本控制和 REST API。
 examples_zh:
-  - 使用syncthing来执行此任务
-  - 帮助我将同步应用到我当前的项目
+  - "用 syncthing CLI 把两台机器配对并共享 Projects 文件夹"
+  - "检查远端设备是否已经完成同步，并忽略 node_modules 目录"
 ---
 
 # Syncthing — continuous peer-to-peer folder sync

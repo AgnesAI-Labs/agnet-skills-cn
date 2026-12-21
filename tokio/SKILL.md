@@ -22,14 +22,12 @@ tags:
 examples:
   - Use tokio for this task
   - Help me apply tokio to my current project
-name_zh: 东京
+name_zh: "Tokio 异步运行时"
 description_zh: >-
-  Tokio 是 Rust 的异步运行时：任务调度程序、异步 TCP/UDP、计时器、通道和同步原语，大多数异步 Rust
-  包（axum、hyper、reqwest、tonic）都在其上运行。当要求编写异步 Rust、生成并发任务、构建 TCP 服务器、使用 mpsc
-  或广播通道、添加超时、使用 semap 限制并发时使用它
+  Tokio 是 Rust 的异步运行时，提供任务调度、异步 TCP/UDP、定时器、通道和同步原语，是 axum、hyper、reqwest、tonic 等生态的基础；技能涵盖异步 Rust 编写、并发任务、TCP 服务、超时与信号量限流以及优雅停机。
 examples_zh:
-  - 使用 tokio 执行此任务
-  - 帮助我将 tokio 应用到我当前的项目中
+  - "用 Tokio 并发抓取 200 个 URL，但把并发数限制在 20"
+  - "我的异步处理函数一阻塞整个服务就卡住了，怎么用 spawn_blocking 改造？"
 ---
 
 # Tokio — Async Runtime for Rust

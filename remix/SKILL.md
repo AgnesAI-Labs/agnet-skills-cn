@@ -22,14 +22,12 @@ tags:
 examples:
   - Use remix for this task
   - Help me apply remix to my current project
-name_zh: 混音
+name_zh: "Remix 全栈框架"
 description_zh: >-
-  协助使用 Remix v2 及其后继者 React Router 框架模式构建全栈 React Web
-  应用程序。在创建具有嵌套路由、加载器/操作模式、渐进增强的应用程序或部署到 Node.js、Cloudflare Workers 或其他适配器时，或者在将
-  Remix v2 迁移到 React Router v7 时使用。触发词：混音、混音
+  使用 Remix v2 及其后继 React Router framework mode 构建全栈 React 应用，涵盖嵌套路由、loader/action 数据模式、渐进增强以及向 React Router v7 迁移。
 examples_zh:
-  - 使用 remix 执行此任务
-  - 帮助我将混音应用到我当前的项目
+  - "用 Remix 写一个带嵌套路由和表单渐进增强的任务管理应用"
+  - "帮我把 Remix v2 项目迁移到 React Router v7 的 framework mode"
 ---
 
 # Remix

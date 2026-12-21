@@ -21,11 +21,12 @@ tags:
 examples:
   - Use pm skills for this task
   - Help me apply pm skills to my current project
-name_zh: 项目管理技能路由
-description_zh: 面向冲刺、项目组合健康度、Jira/Confluence 与干系人沟通等需求路由至对应 PM 技能，并支持执行交付闭环。
+name_zh: "项目管理技能路由"
+description_zh: >-
+  项目管理技能的路由编排器，能根据交付请求匹配冲刺、项目组合健康度、Jira、Confluence、干系人沟通等 8 个子技能，还可运行交付循环，通过 Atlassian MCP 拉取实时 Jira 数据并用脚本校验每一步。
 examples_zh:
-  - 使用项目管理技能路由完成此任务
-  - 帮我将项目管理技能路由应用到当前项目
+  - "我这个季度要做项目组合健康度评估，该用哪个项目管理技能"
+  - "帮我启动一轮交付循环，从 Jira 拉取当前冲刺数据并做分析"
 ---
 
 # Project Management — Domain Orchestrator & Delivery Loop

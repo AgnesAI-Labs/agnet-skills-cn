@@ -22,11 +22,12 @@ tags:
 examples:
   - Use nuxt for this task
   - Help me apply nuxt to my current project
-name_zh: Nuxt 全栈框架
-description_zh: Vue 全栈框架，支持 SSR/ISR/SPA 混合渲染、自动导入、文件路由、useFetch 数据获取及 Nitro API 接口。
+name_zh: "Nuxt 全栈框架"
+description_zh: >-
+  Nuxt 是基于 Vue 的全栈框架，提供服务端渲染、自动导入、文件路由和 Nitro 服务端 API，支持按路由配置 SSR、预渲染、ISR 与 SPA。
 examples_zh:
-  - 使用 Nuxt 处理此任务
-  - 帮我将 Nuxt 应用到当前项目中
+  - "用 Nuxt 4 建一个博客站点，首页预渲染，管理后台用 SPA。"
+  - "在这个 Nuxt 项目里写一个 server/api 接口，用 useFetch 拉取数据。"
 ---
 
 # Nuxt

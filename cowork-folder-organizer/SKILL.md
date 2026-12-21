@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork folder organizer for this task
   - Help me apply cowork folder organizer to my current project
-name_zh: 文件夹智能整理
-description_zh: 清理杂乱目录或共享盘，自动分类文件、统一命名规范、去重并生成索引文档。
+name_zh: "文件夹智能整理"
+description_zh: >-
+  整理杂乱文件夹或团队共享盘，对每个文件分类、提出目标目录结构、按统一规则重命名并去重，最后生成索引，所有移动可追溯、可撤销。
 examples_zh:
-  - 使用文件夹智能整理完成此任务
-  - 帮我将文件夹智能整理应用到当前项目
+  - "帮我把下载文件夹整理一下，按项目和时间重新分类并去重"
+  - "整理这个客户文件夹，统一文件命名规范并生成一份目录索引"
 ---
 
 # Cowork Folder Organizer

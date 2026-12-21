@@ -23,14 +23,12 @@ tags:
 examples:
   - Use chartjs for this task
   - Help me apply chartjs to my current project
-name_zh: 图表js
+name_zh: "Chart.js 图表绘制"
 description_zh: >-
-  Chart.js 从纯 JavaScript 配置对象在 HTML
-  画布上绘制条形图、折线图、饼图、圆环图、雷达图、散点图和气泡图。当用户要求“向页面添加图表”、“使用 Chart.js
-  绘制此数据”、“实时更新图表”、“使图表响应”、“为较小的包注册 Chart.js 组件”或“在 React 中使用 Chart.js”时使用。冠状病毒
+  用 Chart.js 在 HTML canvas 上绘制柱状图、折线图、饼图、雷达图等图表，覆盖 v4 按需注册、响应式布局、实时更新和导出 PNG。
 examples_zh:
-  - 使用 Chartjs 完成此任务
-  - 帮助我将chartjs应用到我当前的项目中
+  - "用 Chart.js 在页面上画一个展示月收入的柱状图，尽量减小打包体积"
+  - "做一个实时延迟折线图，只保留最近 60 个数据点"
 ---
 
 # Chart.js — canvas charts from a config object

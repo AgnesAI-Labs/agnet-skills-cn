@@ -22,11 +22,12 @@ tags:
 examples:
   - Use faiss for this task
   - Help me apply faiss to my current project
-name_zh: FAISS 向量检索
-description_zh: Facebook 开源的高效稠密向量相似度检索与聚类库，支持十亿级向量与 GPU 加速。
+name_zh: "FAISS 向量检索"
+description_zh: >-
+  使用 Facebook 的 FAISS 库做稠密向量的相似度搜索和聚类，支持十亿级向量、GPU 加速和 Flat、IVF、HNSW、PQ 等多种索引。
 examples_zh:
-  - 使用 FAISS 完成此任务
-  - 帮我将 FAISS 应用到当前项目中
+  - "用 FAISS 给这批文档向量建一个 HNSW 索引，做快速近邻检索"
+  - "数据量很大，帮我用 IVF 索引和 GPU 加速搭建相似度搜索"
 ---
 
 # FAISS - Efficient Similarity Search

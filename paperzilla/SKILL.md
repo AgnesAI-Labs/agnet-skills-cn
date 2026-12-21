@@ -16,11 +16,12 @@ tags:
 examples:
   - Use paperzilla for this task
   - Help me apply paperzilla to my current project
-name_zh: Paperzilla订阅
-description_zh: 通过 pz CLI 读取 Paperzilla 项目订阅源，检索推荐论文、Markdown 摘要与 Atom 订阅链接。
+name_zh: "Paperzilla 论文推荐"
+description_zh: >-
+  通过 pz 命令行访问 Paperzilla 的项目、项目信息流和论文推荐，查看最新推荐、论文详情、Markdown 摘要，提交推荐反馈并导出 JSON 或 Atom 订阅。
 examples_zh:
-  - 使用 paperzilla 完成此任务
-  - 帮我将 paperzilla 应用到当前项目中
+  - "用 pz 拉取项目里的最新论文推荐，并把其中一篇转成 Markdown 总结"
+  - "帮我搜索项目信息流里关于强化学习的论文，并导出为 JSON"
 ---
 
 # Paperzilla

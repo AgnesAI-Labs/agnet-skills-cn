@@ -16,11 +16,12 @@ tags:
 examples:
   - Use rook skill for this task
   - Help me apply rook skill to my current project
-name_zh: Rook 智能体评测
-description_zh: 使用 Rook 对自研 AI Agent 进行测试、评估、红队演练与回归检查，或解读已保存的 Rook 结果。
+name_zh: "Rook 智能体评测"
+description_zh: >-
+  用 Rook 对自有 AI 智能体进行测试、评估、红队对抗或回归检查，也能解读已保存的 Rook 结果；不适用于普通单元测试或无智能体被测的浏览器自动化。
 examples_zh:
-  - 请使用 Rook 智能体评测完成此任务
-  - 帮我将 Rook 智能体评测应用到当前项目中
+  - "用 Rook 帮我给这个客服智能体生成测试场景并跑一轮评估"
+  - "分析这份保存的 Rook 评测结果，总结主要失败原因"
 ---
 
 # Test agents with Rook

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use qutip for this task
   - Help me apply qutip to my current project
-name_zh: QuTiP量子动力学
-description_zh: 使用QuTiP 5模拟和审计封闭与开放量子系统模型，涵盖确定性演化、量子轨迹、稳态、光谱与相空间工作流。
+name_zh: "QuTiP 量子动力学"
+description_zh: >-
+  使用 QuTiP 5 模拟和分析封闭与开放量子系统，涵盖确定性求解、量子轨迹、稳态、谱分析和相空间方法，强调物理假设、维度与数值收敛的明确性。
 examples_zh:
-  - 在这个任务中使用 qutip
-  - 帮我将 qutip 应用到当前项目中
+  - "用 QuTiP 建模一个二能级原子的 Lindblad 耗散过程并求解稳态"
+  - "比较这个开放量子系统在确定性求解器和蒙特卡洛轨迹下的结果"
 ---
 
 # QuTiP 5

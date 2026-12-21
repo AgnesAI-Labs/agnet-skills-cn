@@ -21,14 +21,12 @@ tags:
 examples:
   - Use centrifugo for this task
   - Help me apply centrifugo to my current project
-name_zh: 离心机
+name_zh: "Centrifugo 实时消息服务器"
 description_zh: >-
-  Centrifugo 是一个自托管的实时消息服务器：您的后端通过 HTTP 或 gRPC API 发布，浏览器或移动应用程序通过 WebSocket、SSE
-  或 HTTP 流接收消息。当用户想要聊天、实时通知、在线状态（“谁在线”）、可恢复的消息历史记录或任何 WebSocket
-  发布/订阅（无需编写套接字服务）时使用
+  自托管实时消息服务器，后端通过 HTTP 或 gRPC API 发布消息，客户端经 WebSocket、SSE 或 HTTP 流接收，支持聊天、在线状态、消息历史和断线恢复。
 examples_zh:
-  - 使用离心机执行此任务
-  - 帮助我将 centrifugo 应用到我当前的项目中
+  - "帮我在本地部署 Centrifugo 并用它实现订单状态实时推送"
+  - "用 Centrifugo 做一个带在线成员列表和消息历史的聊天室"
 ---
 
 # Centrifugo — Scalable Real-Time Messaging Server

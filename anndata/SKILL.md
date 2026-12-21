@@ -16,11 +16,12 @@ tags:
 examples:
   - Use anndata for this task
   - Help me apply anndata to my current project
-name_zh: AnnData 单细胞数据
-description_zh: 处理单细胞分析中的注释矩阵、.h5ad 与 Zarr 文件，并与 scverse 生态工具无缝集成。
+name_zh: "AnnData 单细胞数据"
+description_zh: >-
+  AnnData 是 Python 中处理带注释数据矩阵的包，用于单细胞分析中读写 .h5ad 与 Zarr 文件，管理 X、obs、var 等多维注释，并可与 Scanpy 和 scverse 生态集成。
 examples_zh:
-  - 在当前任务中使用 AnnData 数据格式处理
-  - 帮我将 AnnData 数据格式处理应用到当前项目中
+  - "帮我把这几个单细胞样本读进 AnnData 并拼接成一个合并对象保存为 h5ad"
+  - "用 AnnData 的 backed 模式处理这个内存装不下的稀疏矩阵并查看 obs 元数据"
 ---
 
 # AnnData

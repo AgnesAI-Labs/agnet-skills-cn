@@ -17,11 +17,12 @@ tags:
 examples:
   - Use nemojs skill for this task
   - Help me apply nemojs skill to my current project
-name_zh: Nemo.js 测试
-description_zh: 生成基于 PayPal Selenium Node.js 框架的 JavaScript Nemo.js 自动化测试。
+name_zh: "Nemo.js 自动化测试"
+description_zh: >-
+  生成 JavaScript 编写的 Nemo.js 自动化测试，Nemo.js 是 PayPal 基于 Selenium 的 Node.js 测试框架，支持 Mocha 用例、页面定位器和 nemo.config.json 配置，也可对接 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 Nemo.js 测试完成此任务
-  - 帮我将 Nemo.js 测试应用到当前项目中
+  - "帮我用 Nemo.js 写一个登录页面的 Mocha 自动化测试"
+  - "配置 nemo.config.json，把 Nemo.js 测试放到 TestMu AI 云端运行"
 ---
 
 # Nemo.js Automation Skill

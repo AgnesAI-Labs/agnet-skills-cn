@@ -20,13 +20,12 @@ tags:
 examples:
   - Use quickbooks online for this task
   - Help me apply quickbooks online to my current project
-name_zh: 在线快速手册
+name_zh: "QuickBooks Online 集成"
 description_zh: >-
-  通过 OAuth2 与 QuickBooks Online API 集成，以管理发票、账单、费用、客户、供应商并提取财务报告。使用场合：将 SaaS
-  应用程序连接到 QuickBooks、自动化财务数据管道、同步交易或为小型企业客户构建会计集成。
+  通过 OAuth2 对接 QuickBooks Online REST API，管理发票、账单、费用、客户和供应商，拉取财务报表，适合 SaaS 记账集成、财务数据管道和交易同步。
 examples_zh:
-  - 使用在线快速手册来完成此任务
-  - 帮助我将在线快速手册应用到我当前的项目中
+  - "帮我用 OAuth2 连接 QuickBooks Online 沙盒，创建一笔客户发票"
+  - "把每月的费用和账单从 QuickBooks 同步到我们的数据仓库"
 ---
 
 # QuickBooks Online

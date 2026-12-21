@@ -22,14 +22,12 @@ tags:
 examples:
   - Use cache strategy for this task
   - Help me apply cache strategy to my current project
-name_zh: 缓存策略
+name_zh: "缓存策略"
 description_zh: >-
-  使用 Redis 或 Memcached 设计和实现 API 和 Web
-  应用程序的缓存层。当您需要减少数据库负载、缩短响应时间或处理流量峰值时使用。涵盖缓存旁路、直写和后写模式、TTL
-  策略、缓存失效和踩踏预防。触发词：缓存、Redis、Memcached、TT
+  为 API 和 Web 应用设计并实现 Redis 或 Memcached 缓存层，涵盖 cache-aside、write-through、write-behind 模式、TTL 策略、缓存失效和缓存击穿防护，用于降低数据库负载和应对流量峰值。
 examples_zh:
-  - 对此任务使用缓存策略
-  - 帮助我将缓存策略应用到我当前的项目中
+  - "给这个 Express 接口加 Redis 缓存，目录数据很少变，要求响应在 10ms 内"
+  - "我的热门缓存 key 过期时数据库会被打满，帮我设计防击穿和失效方案"
 ---
 
 # Cache Strategy

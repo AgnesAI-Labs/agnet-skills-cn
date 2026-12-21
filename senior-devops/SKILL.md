@@ -16,11 +16,12 @@ tags:
 examples:
   - Use senior devops for this task
   - Help me apply senior devops to my current project
-name_zh: 资深DevOps
-description_zh: 配置 CI/CD 流水线、Terraform IaC、Docker 容器化及 AWS/GCP/Azure 云端发布。
+name_zh: "资深 DevOps 工程师"
+description_zh: >-
+  搭建 CI/CD 流水线、基础设施即代码、容器和云上部署，覆盖 GitHub Actions、CircleCI、Terraform/OpenTofu、Docker 以及蓝绿和滚动发布方案。
 examples_zh:
-  - 对当前任务调用资深 DevOps 工程师
-  - 帮我在当前项目中完善 DevOps 流水线
+  - "帮我为这个项目生成 GitHub Actions 构建测试和部署流水线"
+  - "用 Terraform 写一个 AWS ECS 服务模块，并给出蓝绿发布和回滚步骤"
 ---
 
 # Senior Devops

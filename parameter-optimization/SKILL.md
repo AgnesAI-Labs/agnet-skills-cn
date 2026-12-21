@@ -23,13 +23,12 @@ tags:
 examples:
   - Use parameter optimization for this task
   - Help me apply parameter optimization to my current project
-name_zh: 参数优化
+name_zh: "仿真参数优化"
 description_zh: >-
-  通过实验设计 (DOE)、灵敏度分析和优化器选择来探索和优化模拟参数 —
-  生成拉丁超立方、准随机或因子样本计划，使用灵敏度分数对参数影响进行排序，基于维度和预算推荐贝叶斯优化、CMA-ES 或基于梯度的方法，并拟合
+  通过实验设计（DOE）、敏感性分析和优化器选择来探索并优化仿真参数，生成拉丁超立方或因子采样方案，排序参数影响并推荐贝叶斯优化、CMA-ES 或梯度方法。
 examples_zh:
-  - 对此任务使用参数优化
-  - 帮助我将参数优化应用到我当前的项目中
+  - "帮我设计一组拉丁超立方采样，找出材料仿真里影响最大的参数"
+  - "只有 50 次评估预算，帮我选择优化策略并拟合代理模型"
 ---
 
 # Parameter Optimization

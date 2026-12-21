@@ -22,14 +22,12 @@ tags:
 examples:
   - Use redis om for this task
   - Help me apply redis om to my current project
-name_zh: redis om
+name_zh: "Redis OM 对象映射"
 description_zh: >-
-  Redis OM 将 JavaScript 或 Python 对象映射到 Redis JSON 文档或哈希，并从架构构建 RediSearch
-  索引，因此您无需原始 Redis 命令即可保存、获取和搜索实体。当您需要在 Redis 中对数据进行建模作为主数据库，向 Redis
-  数据添加全文、标签、数字或地理搜索，或者在 Node.js 中设置 redis-om（典型值）时使用
+  Redis OM 将 JavaScript 或 Python 对象映射为 Redis JSON 文档或哈希，并根据 schema 自动构建 RediSearch 索引，无需手写原始 Redis 命令即可保存、读取和检索实体。
 examples_zh:
-  - 使用 redis om 执行此任务
-  - 帮我将redis om应用到我当前的项目中
+  - "用 Redis OM 给 Node.js 项目做一个商品目录搜索接口"
+  - "在 FastAPI 里用 redis-om 定义模型并支持全文和地理检索"
 ---
 
 # Redis OM

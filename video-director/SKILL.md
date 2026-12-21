@@ -18,11 +18,12 @@ tags:
 examples:
   - Use video director for this task
   - Help me apply video director to my current project
-name_zh: 视频制片导演
-description_zh: 从创意、简报或更新日志出发统筹制作完整视频，先锁定片长与画幅预算，再串联分镜、动效与成片流程。
+name_zh: "视频导演制作流程"
+description_zh: >-
+  从创意、需求简报、更新日志或数据出发统筹整条视频制作流程，先锁定时长、画幅和旁白预算，再依次完成节拍分镜、代码预演、可选 AI 镜头和成片封装。
 examples_zh:
-  - 使用视频制片导演处理此任务
-  - 帮我将视频制片导演应用到当前项目
+  - "以这个产品更新日志为素材，帮我策划并制作一条 30 秒发布预告视频"
+  - "从零开始做一条介绍公司新功能的 60 秒解说视频，先出预演版本"
 ---
 
 # Video Director

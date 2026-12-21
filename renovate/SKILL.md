@@ -23,15 +23,12 @@ tags:
 examples:
   - Use renovate for this task
   - Help me apply renovate to my current project
-name_zh: 翻新
+name_zh: "Renovate 依赖更新"
 description_zh: >-
-  Renovate
-  是一个机器人，它扫描存储库中的依赖文件并打开更新它们的拉取请求：npm、pip、Docker、Go、Cargo、Terraform、GitHub
-  Actions 和 100 多个其他包管理器。在编写或修复 renovate.json
-  时使用：配置预设、包规则、计划、自动合并、分组、最短发布期限、漏洞警报或何时
+  Renovate 自动扫描仓库中的依赖文件并为 npm、pip、Docker、Go、Terraform、GitHub Actions 等上百种包管理器创建更新 PR，可配置预设、分组、定时、自动合并和安全策略。
 examples_zh:
-  - 使用 renovate 执行此任务
-  - 帮助我将翻新申请到我当前的项目
+  - "帮我写一份 renovate.json，实现每周批量更新并安全自动合并补丁版本"
+  - "检查一下我们的 Renovate 配置为什么没有给 Docker 基础镜像开 PR"
 ---
 
 # Renovate

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use local seo manager for this task
   - Help me apply local seo manager to my current project
-name_zh: 本地SEO管理
-description_zh: 管理本地商户 Google 商家资料、地图排名与服务区域页面，检查 NAP 一致性并生成结构化数据。
+name_zh: "本地商家 SEO 管理"
+description_zh: >-
+  面向本地服务商家的 Google Business Profile、地图排名、服务区域页面、引文和评价回复，检查 NAP 一致性并生成 LocalBusiness 结构化数据。
 examples_zh:
-  - 使用本地 SEO 管理处理此任务
-  - 帮我将本地 SEO 管理应用到当前项目中
+  - "帮我审计这家空调维修店的 Google Business Profile"
+  - "检查公司名称地址电话在各目录里是否一致"
 ---
 
 # Local SEO Manager

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use soc2 compliance for this task
   - Help me apply soc2 compliance to my current project
-name_zh: SOC 2 审计合规
-description_zh: 协助备战 SOC 2 审计，映射信任服务准则、搭建控制矩阵、收集审计证据、开展差距分析并评估 Type I 与 Type II 就绪度。
+name_zh: "SOC 2 合规"
+description_zh: >-
+  为 SaaS 企业准备 SOC 2 Type I 和 Type II 审计，涵盖 Trust Service Criteria 映射、控制矩阵生成、证据收集、差距分析和审计就绪评估。
 examples_zh:
-  - 使用 SOC 2 审计合规完成此任务
-  - 帮我将 SOC 2 审计合规应用到当前项目
+  - "帮我们 SaaS 产品梳理 SOC 2 的 Trust Service Criteria 范围"
+  - "生成一份 SOC 2 控制矩阵，并做一次差距分析"
 ---
 
 # SOC 2 Compliance

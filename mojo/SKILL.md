@@ -21,11 +21,12 @@ tags:
 examples:
   - Use mojo for this task
   - Help me apply mojo to my current project
-name_zh: Mojo 编程语言
-description_zh: Modular 推出的类 Python 编译型语言，具备静态类型、SIMD 向量化加速及直接调用 NumPy 等 Python 互操作能力。
+name_zh: "Mojo 编程语言"
+description_zh: >-
+  Modular 推出的编译型语言 Mojo，语法类似 Python，支持静态类型、SIMD 向量和直接调用 Python，涵盖安装运行、结构体、Python 互操作以及旧版语法迁移。
 examples_zh:
-  - 使用 Mojo 完成此任务
-  - 帮我将 Mojo 应用到当前项目中
+  - "用 Mojo 重写这段很慢的 Python 热点循环，用 SIMD 向量化提速"
+  - "帮我把这段用 let 和 fn 的旧 Mojo 代码迁移到 1.x 写法"
 ---
 
 # Mojo

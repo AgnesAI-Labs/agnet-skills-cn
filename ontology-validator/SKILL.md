@@ -23,14 +23,12 @@ tags:
 examples:
   - Use ontology validator for this task
   - Help me apply ontology validator to my current project
-name_zh: 本体验证器
+name_zh: "本体验证器"
 description_zh: >-
-  根据本体约束验证材料样本注释 -
-  检查本体中是否存在类名称和属性名称，验证对象属性关系的域和范围一致性，评估注释完整性（必需、推荐和可选属性），并标记未知或拼写错误的术语。验证 CMS
-  时使用
+  依据本体约束校验材料样品标注，检查类和属性是否存在、对象属性的定义域与值域是否一致、必需属性是否齐全，并标出拼写错误或未知术语。
 examples_zh:
-  - 使用本体验证器来完成此任务
-  - 帮助我将本体验证器应用到我当前的项目中
+  - "检查这份 Crystal Structure 标注有没有缺必需属性，是否正确。"
+  - "帮我校验这组样品注释里的类名和属性关系符不符合 CMSO 约束。"
 ---
 
 # Ontology Validator

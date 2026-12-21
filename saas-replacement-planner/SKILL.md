@@ -19,11 +19,12 @@ tags:
 examples:
   - Use saas replacement planner for this task
   - Help me apply saas replacement planner to my current project
-name_zh: SaaS替代规划
-description_zh: 评估现有SaaS工具用AI Agent替代的可行性与ROI，输出Claude+MCP替代方案与排期。
+name_zh: "SaaS 替代评估规划"
+description_zh: >-
+  评估哪些 SaaS 工具可以用 AI 智能体替代，结合订阅成本分析替换可行性、自建与采购的经济性，并生成含优先级矩阵、ROI 分析和实施时间线的替换计划。
 examples_zh:
-  - 使用SaaS替代规划完成此任务
-  - 帮我将SaaS替代规划应用到当前项目中
+  - "盘点我们现在的 SaaS 订阅，评估哪些能用 Claude 加 MCP 替代"
+  - "帮我出一份从 SaaS 工具迁移到 AI 智能体的成本收益计划"
 ---
 
 # SaaS Replacement Planner

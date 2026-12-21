@@ -16,11 +16,12 @@ tags:
 examples:
   - Use soc2 audit prep for this task
   - Help me apply soc2 audit prep to my current project
-name_zh: SOC2审计准备
-description_zh: 用于 SOC 2 Type II 审计观察期开始前或观察期内的合规准备与检查。
+name_zh: "SOC 2 审计准备"
+description_zh: >-
+  在 SOC 2 Type II 观察期开始前或进行中，围绕审计范围、控制周期、变更管理证据、异常日志、样本证据和 ISO 27001 对照等六个关键问题做审计准备。
 examples_zh:
-  - 将 SOC 2 审计准备用于当前任务
-  - 帮我在当前项目中应用 SOC 2 审计准备
+  - "我们的 SOC 2 Type II 观察期还有三个月开始，先帮我过一遍六个问题"
+  - "观察期中期控制措施有变更，帮我整理变更管理证据清单"
 ---
 
 # /compliance-os:soc2-audit-prep — SOC 2 Type II Forcing Questions

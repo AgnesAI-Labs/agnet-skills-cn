@@ -15,11 +15,12 @@ tags:
 examples:
   - Use ar loop for this task
   - Help me apply ar loop to my current project
-name_zh: 定时自动研究
-description_zh: 通过 Cron 定时调度自动研究实验，支持每 10 分钟至每月的周期性迭代优化。
+name_zh: "自动研究循环调度"
+description_zh: >-
+  通过 /ar-loop 命令按指定周期（10 分钟到每月）创建自动研究实验的循环任务，基于 CronCreate 调度，并支持停止循环与管理循环元数据。
 examples_zh:
-  - 使用定时自动研究处理当前任务
-  - 帮我在当前项目中开启定时自动研究
+  - "帮我给这个自动研究实验设置每 30 分钟运行一次的循环任务"
+  - "停止订单预测实验的自动循环，并告诉我已经完成了多少轮实验"
 ---
 
 # /ar-loop — Autonomous Experiment Loop

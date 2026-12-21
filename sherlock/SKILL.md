@@ -18,11 +18,12 @@ tags:
 examples:
   - Use sherlock for this task
   - Help me apply sherlock to my current project
-name_zh: 夏洛克
-description_zh: 使用 Sherlock 在 400 多个平台上按用户名搜索社交媒体帐户。使用场合：开源情报调查、通过用户名查找在线存在、数字足迹分析、跨社交平台的品牌监控。
+name_zh: "Sherlock 用户名追踪"
+description_zh: >-
+  使用 Sherlock 在 400 多个社交网络和网站上按用户名搜索账号，用于 OSINT 调查、网络足迹分析和品牌监测，结果需人工核实。
 examples_zh:
-  - 使用 sherlock 执行此任务
-  - 帮助我将 sherlock 应用到我当前的项目中
+  - "用 Sherlock 查一下这个用户名在哪些社交平台上有账号"
+  - "做品牌监测，看看有没有人冒用这个用户名注册账号"
 ---
 
 # Sherlock

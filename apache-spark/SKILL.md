@@ -20,14 +20,12 @@ tags:
 examples:
   - Use apache spark for this task
   - Help me apply apache spark to my current project
-name_zh: 阿帕奇火花
+name_zh: "Apache Spark 分布式计算"
 description_zh: >-
-  Apache Spark 是一种用于批处理、SQL 和流数据处理的分布式引擎，通过 PySpark 从 Python
-  使用。当用户要求处理大数据、运行分布式计算、构建 ETL 管道、大规模分析数据、从 S3 读取 Parquet 或使用 PySpark 从 Kafka
-  进行流传输时使用。
+  Apache Spark 是分布式批处理、SQL 和流处理引擎，本技能通过 PySpark 覆盖本地与集群运行、DataFrame 操作、SQL 查询以及从 Kafka 读取的 Structured Streaming。
 examples_zh:
-  - 使用 apache Spark 执行此任务
-  - 帮助我将apache Spark应用到我当前的项目中
+  - "用 PySpark 把 S3 上的原始购买日志加工成每日营收表并写出 Parquet"
+  - "帮我写一个 Structured Streaming 任务，按 5 分钟窗口统计 Kafka 事件里的注册数"
 ---
 
 # Apache Spark

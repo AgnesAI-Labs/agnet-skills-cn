@@ -17,11 +17,12 @@ tags:
 examples:
   - Use rspec skill for this task
   - Help me apply rspec skill to my current project
-name_zh: RSpec 测试
-description_zh: 生成包含 describe/context/it 块、Matcher、钩子函数及 Mock 的 Ruby RSpec 测试。
+name_zh: "RSpec 测试"
+description_zh: >-
+  使用 describe、context、it 块、匹配器、let 和 before 钩子以及 mock 生成 Ruby RSpec 测试，覆盖单元测试、共享示例和常见反模式。
 examples_zh:
-  - 请使用 RSpec 测试完成此任务
-  - 帮我将 RSpec 测试应用到当前项目中
+  - "给 User 模型写一份 RSpec 测试，包含验证和回调"
+  - "用 RSpec 的 stub 和 shared_examples 重构这个订单测试"
 ---
 
 # RSpec Testing Skill

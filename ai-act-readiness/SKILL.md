@@ -16,11 +16,12 @@ tags:
 examples:
   - Use ai act readiness for this task
   - Help me apply ai act readiness to my current project
-name_zh: 欧盟AI法案就绪
-description_zh: 评估欧盟 AI Act 风险等级、合规义务与截止日期，适用于在欧盟上线 AI 服务。
+name_zh: "欧盟 AI 法案合规评估"
+description_zh: >-
+  依据欧盟《人工智能法案》的条款逐项评估 AI 系统的风险等级、角色义务、透明度要求与合规截止时间，适用于系统上线欧盟前的准入审查、符合性声明签署和年度合规复核。
 examples_zh:
-  - 对当前任务使用欧盟 AI 法案就绪评估
-  - 帮我在当前项目中应用欧盟 AI 法案就绪评估
+  - "我们的客服 AI 系统准备上线欧盟，帮我判断它属于哪一档风险以及要履行哪些义务"
+  - "按 AI 法案第 6 条和第 50 条检查我们的模型，列出高风险的合规缺口"
 ---
 
 # /compliance-os:ai-act-readiness — EU AI Act Forcing Questions

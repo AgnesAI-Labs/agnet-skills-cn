@@ -23,13 +23,12 @@ tags:
 examples:
   - Use understand chat for this task
   - Help me apply understand chat to my current project
-name_zh: 懂聊天
+name_zh: "代码知识图谱问答"
 description_zh: >-
-  回答有关由开源 Understanding-Anything
-  插件构建的知识图谱的代码库的问题，并介绍安装插件和生成该图。当有人询问“此存储库中结账如何工作”、“什么调用此功能”、“在哪里处理速率限制”、“什么取决于此模块”、“运行/理解聊天”时使用
+  基于 Understand-Anything 插件生成的知识图谱回答代码库问题，可定位函数调用链、依赖关系和限流等逻辑的实现位置，并给出带文件路径和行号的结论。
 examples_zh:
-  - 使用理解聊天来完成此任务
-  - 帮助我将理解聊天应用到我当前的项目中
+  - "这个仓库里结账流程是怎么走的，涉及哪些文件"
+  - "谁调用了 toCents 这个函数，改动它会影响什么"
 ---
 
 # /understand-chat: Codebase Questions with Understand-Anything

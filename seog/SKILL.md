@@ -25,14 +25,12 @@ tags:
 examples:
   - Use seog for this task
   - Help me apply seog to my current project
-name_zh: SEOG
+name_zh: "SEOG 本地 SEO"
 description_zh: >-
-  通过 SEOG MCP 服务器从您的终端运行本地 SEO - Google Business Profile 管理、地图包排名跟踪和地理网格扫描、发布到
-  Google 的评论同步和回复、竞争对手情报、AI 可见性和引文检查、网站 + Search Console 审核、GBP 帖子和 PDF
-  报告。使用场合：将代理连接到 seog.ai、trac
+  通过 SEOG MCP 服务在终端执行本地 SEO 工作，包括 Google Business Profile 管理、地图排名追踪与地理网格扫描、Google 评论同步与回复、竞品监测、AI 可见性检查、网站与 Search Console 审计和 PDF 报告。
 examples_zh:
-  - 使用 seog 执行此任务
-  - 帮助我将SEOG应用到我当前的项目中
+  - "用 SEOG 查一下这家门店在地图包里的排名和周边竞品"
+  - "同步一下 Google 评论，并帮我起草几条专业回复"
 ---
 
 # SEOG — Local SEO via MCP

@@ -21,13 +21,12 @@ tags:
 examples:
   - Use just for this task
   - Help me apply just to my current project
-name_zh: 只是
+name_zh: "just 命令运行器"
 description_zh: >-
-  只是一个命令运行程序，它将项目命令保存在 just 文件中，并使用“just <recipe>”运行它们，就像没有构建系统包袱的 make
-  一样。当用户要求定义项目命令、替换 Makefile、创建命令运行程序、标准化开发脚本、添加配方参数、加载 .env 文件或将配方拆分为模块时使用。
+  just 是轻量的命令运行器，把项目常用命令写进 justfile 并用 just 执行，类似 make 但不跟踪文件时间戳，支持参数、.env 加载和模块拆分。
 examples_zh:
-  - 仅用于此任务
-  - 帮助我仅应用于我当前的项目
+  - "帮我把这个 Node 项目的 Makefile 改写成 justfile"
+  - "给 justfile 加一个带确认提示的部署命令"
 ---
 
 # just

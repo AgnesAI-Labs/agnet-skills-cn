@@ -21,14 +21,12 @@ tags:
 examples:
   - Use cloudflare for this task
   - Help me apply cloudflare to my current project
-name_zh: cloudflare
+name_zh: "Cloudflare 站点与网络管理"
 description_zh: >-
-  Cloudflare 是一个全球网络，位于网站或 API 前面，提供 DNS、CDN 缓存、DDoS 保护、TLS 和 WAF，并在边缘与 Workers
-  一起运行无服务器代码。当用户要求将站点置于 Cloudflare 后面、创建或编写 DNS 记录脚本、选择 SSL/TLS 加密模式、使用
-  Terraform 管理 Cloudflare 或 dep 时，请使用此技能
+  Cloudflare 全球网络提供 DNS、CDN 缓存、DDoS 防护、TLS、WAF 和 Workers 边缘计算，本技能覆盖 DNS 记录、SSL/TLS 模式、Terraform 管理和 Worker 部署。
 examples_zh:
-  - 使用 cloudflare 执行此任务
-  - 帮助我将 cloudflare 应用到我当前的项目中
+  - "帮我把新域名接入 Cloudflare，配好 DNS 记录和 SSL/TLS 加密模式"
+  - "用 Terraform 管理 Cloudflare 的 DNS 记录和 WAF 规则"
 ---
 
 # Cloudflare

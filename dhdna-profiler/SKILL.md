@@ -18,11 +18,12 @@ tags:
 examples:
   - Use dhdna profiler for this task
   - Help me apply dhdna profiler to my current project
-name_zh: DHDNA 思维画像
-description_zh: 应用 DHDNA 框架对文本中的推理与写作模式进行探索性评估与认知风格分析。
+name_zh: "DHDNA 文本思维画像"
+description_zh: >-
+  以 DHDNA 框架作为探索性评分标准，分析给定文本中的推理和写作模式，生成思维风格画像或对比不同文本的推理特征；评分仅描述样本证据，不代表经过验证的心理特质。
 examples_zh:
-  - 使用 dhdna profiler 完成此任务
-  - 帮我将 dhdna profiler 应用到当前项目中
+  - "帮我用 DHDNA 框架分析这篇文章的推理模式和写作风格。"
+  - "对比这两份报告在论证方式上的思维特征差异。"
 ---
 
 # DHDNA Profiler — Text Pattern Annotation

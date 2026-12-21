@@ -19,11 +19,12 @@ tags:
 examples:
   - Use customer review aggregator for this task
   - Help me apply customer review aggregator to my current project
-name_zh: 客户评价聚合
-description_zh: 聚合 G2、Trustpilot 与 App Store 等平台评价，开展情感分析、痛点提取与竞品口碑对比。
+name_zh: "客户评价聚合分析"
+description_zh: >-
+  从 G2、Capterra、Trustpilot、App Store 等平台汇总客户评价，进行情感分析、痛点聚类、功能反馈提取和竞品评价对比，还可提炼可用于营销的卖点。
 examples_zh:
-  - 使用客户评价聚合完成此任务
-  - 帮我将客户评价聚合应用到当前项目
+  - "把我们产品在 G2 和 Trustpilot 上的评价汇总，分析用户最常抱怨的三个痛点"
+  - "对比我们和竞品在 Capterra 上的评价，提炼可以写进官网的卖点"
 ---
 
 # Customer Review Aggregator & Analyzer

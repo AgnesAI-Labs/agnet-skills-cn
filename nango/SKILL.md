@@ -23,11 +23,12 @@ tags:
 examples:
   - Use nango for this task
   - Help me apply nango to my current project
-name_zh: Nango 集成平台
-description_zh: 第三方 API 集成平台，统一处理 1000+ 应用的 OAuth 授权、密钥存储与 Token 刷新，并提供 TypeScript 同步与动作运行时。
+name_zh: "Nango 集成平台"
+description_zh: >-
+  Nango 集成平台为 1000 多个第三方 API 处理 OAuth、API Key 存储、令牌刷新和鉴权调用，并提供 TypeScript 运行时编写同步与动作函数，无需为每个服务商单独实现认证代码。
 examples_zh:
-  - 使用 Nango 完成此任务
-  - 帮我将 Nango 应用到当前项目中
+  - "让我的用户能连接他们的 HubSpot 账号并列出联系人，不用自己写 OAuth"
+  - "帮我用 Nango 代理请求，在客户的 GitHub 仓库里创建 issue"
 ---
 
 # Nango — managed auth, proxy and functions for product integrations

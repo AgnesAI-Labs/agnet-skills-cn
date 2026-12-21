@@ -17,11 +17,12 @@ tags:
 examples:
   - Use fable goal for this task
   - Help me apply fable goal to my current project
-name_zh: 目标提示词生成
-description_zh: 将用户的零散想法提炼为一条可直接复制执行的 /goal 提示词并完成自检，而非直接动手开发。
+name_zh: "目标提示词生成"
+description_zh: >-
+  将用户零散的需求描述整理成一条可直接粘贴的 /goal 提示词，补齐关键默认值并用自检脚本验证完整性。
 examples_zh:
-  - 使用目标提示词生成完成此任务
-  - 帮我将目标提示词生成应用到当前项目
+  - "把我刚才这段零散想法写成一个可以直接粘贴给新会话的 /goal 提示词"
+  - "帮我为这个项目写一条高质量的 goal prompt，而不是直接开始写代码"
 ---
 
 # Fable Goal Prompt Writer

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use git pr reviewer for this task
   - Help me apply git pr reviewer to my current project
-name_zh: Git PR 审查
-description_zh: 在合并前全面审查 PR 变更与 diff，排查代码质量、安全隐患与工程最佳实践。
+name_zh: "Git PR 代码审查"
+description_zh: >-
+  审查 pull request 中的代码质量、安全漏洞、性能问题和测试覆盖，按检查清单逐项核对并输出问题汇总与审批建议。
 examples_zh:
-  - 使用 Git PR 审查完成此任务
-  - 帮我将 Git PR 审查应用到当前项目
+  - "审查当前分支相对 main 的改动，重点看安全问题和测试覆盖。"
+  - "合并前检查这个 PR 有没有 SQL 注入、硬编码密钥之类的隐患。"
 ---
 
 # Git PR Reviewer

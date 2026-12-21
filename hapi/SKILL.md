@@ -23,14 +23,12 @@ tags:
 examples:
   - Use hapi for this task
   - Help me apply hapi to my current project
-name_zh: 哈皮
+name_zh: "hapi Node 框架"
 description_zh: >-
-  hapi 是一个 Node.js Web 框架，用于通过配置构建 HTTP API：路由声明其验证、身份验证、缓存和 CORS
-  规则，框架在处理程序运行之前强制执行它们。当用户要求构建或修复 hapi 服务器、使用 Joi 验证请求负载或响应、通过 @hapi/jwt 使用 JWT
-  保护路由时使用
+  hapi 是配置驱动的 Node.js Web 框架，路由中声明校验、认证、缓存与 CORS 规则并由框架在执行前强制；支持 Joi 校验、JWT 鉴权、插件拆分、生命周期钩子和 server.inject() 测试。
 examples_zh:
-  - 使用 hapi 执行此任务
-  - 帮助我将 hapi 应用到我当前的项目中
+  - "帮我用 hapi 写一个带 JWT 鉴权的用户 API"
+  - "给这个 hapi 路由加上 Joi 参数校验并用 server.inject 测试"
 ---
 
 # Hapi — Enterprise Node.js Framework

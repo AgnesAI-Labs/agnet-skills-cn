@@ -16,11 +16,12 @@ tags:
 examples:
   - Use docker development for this task
   - Help me apply docker development to my current project
-name_zh: Docker开发优化
-description_zh: 编写或评审 Dockerfile 与 docker-compose，检查构建层、缓存、镜像体积与安全性。
+name_zh: "Docker 构建优化与安全审计"
+description_zh: >-
+  审查和优化 Dockerfile 与 docker-compose，检查分层缓存、镜像体积和容器安全，提供多阶段构建模式，并用脚本校验 compose 配置。
 examples_zh:
-  - 使用 Docker 开发优化处理此任务
-  - 帮我将 Docker 开发优化应用到当前项目中
+  - "帮我优化这个 Dockerfile，减少镜像体积并加快构建速度"
+  - "检查一下我的 Dockerfile 有没有安全隐患，顺便验证 compose 文件"
 ---
 
 # Docker Development

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use ipfs for this task
   - Help me apply ipfs to my current project
-name_zh: ipfs
-description_zh: 在 IPFS（星际文件系统）上存储和检索文件。当用户要求以去中心化方式存储文件、将内容固定在 IPFS 上、上传 NFT 元数据或使用内容寻址存储时使用。
+name_zh: "IPFS 去中心化存储"
+description_zh: >-
+  在 IPFS 去中心化文件系统上存储和检索文件，支持通过 Pinata 上传固定、发布 NFT 元数据、按内容寻址读取及使用 Kubo 运行节点。
 examples_zh:
-  - 使用 ipfs 执行此任务
-  - 帮我将 ipfs 应用到我当前的项目中
+  - "把这张 NFT 集合图片上传到 IPFS 并生成 metadata"
+  - "帮我在本地 Kubo 节点发布一个静态网站文件夹"
 ---
 
 # IPFS

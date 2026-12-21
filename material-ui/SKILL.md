@@ -25,11 +25,12 @@ tags:
 examples:
   - Use material ui for this task
   - Help me apply material ui to my current project
-name_zh: Material UI
-description_zh: 在 React 或 Next.js 项目中集成 @mui/material 组件库，通过 createTheme 定制品牌主题并使用 sx 属性编写样式。
+name_zh: "Material UI 组件库"
+description_zh: >-
+  基于 React 的 Material UI 组件库使用与定制指南，涵盖组件使用、createTheme 主题配置、sx 样式、暗色模式及从 v5 到 v9 的升级迁移。
 examples_zh:
-  - 使用 Material UI 完成此任务
-  - 帮我将 Material UI 应用到当前项目中
+  - "在 Next.js App Router 项目里接入 Material UI 并配置公司品牌主题色"
+  - "把项目里的 Material UI 从 v5 升级到 v9 并修复 InputProps 报错"
 ---
 
 # Material UI — React components that implement Material Design

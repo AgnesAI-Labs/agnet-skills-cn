@@ -17,11 +17,12 @@ tags:
 examples:
   - Use competitor alternatives for this task
   - Help me apply competitor alternatives to my current project
-name_zh: 竞品对比页生成
-description_zh: 构建「X vs Y」或替代方案对比页，生成客观对比矩阵并匹配四种经验证的高转化页面结构。
+name_zh: "竞品对比页生成"
+description_zh: >-
+  撰写 X vs Y 或竞品替代方案对比页面前，构建对比矩阵并选择四种页面结构之一，保证内容公平、有来源引用且利于搜索排名。
 examples_zh:
-  - 使用竞品对比页生成处理此任务
-  - 帮我将竞品对比页生成应用到当前项目中
+  - "帮我写一篇我们产品 vs Notion 的对比页面"
+  - "写一篇 Notion alternatives 文章，要公平对比并引用数据来源"
 ---
 
 # Competitor & Alternative Pages

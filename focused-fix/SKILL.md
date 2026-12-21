@@ -16,11 +16,12 @@ tags:
 examples:
   - Use focused fix for this task
   - Help me apply focused fix to my current project
-name_zh: 模块端到端修复
-description_zh: 针对整体失效的功能或模块，先梳理全部关联文件与依赖拓扑，再实施端到端系统修复。
+name_zh: "模块端到端修复"
+description_zh: >-
+  当整个功能或模块出问题时，先梳理该区域的所有文件和内外依赖，再逐项诊断问题、系统性修复并验证，适用于让某个功能整体恢复可用，而非零散的单点小修复。
 examples_zh:
-  - 使用模块端到端修复处理此任务
-  - 帮我将模块端到端修复应用到当前项目中
+  - "整个支付模块现在都用不了，帮我从头到尾查一遍并修好"
+  - "让通知功能完整跑通，涉及的依赖和测试都要检查"
 ---
 
 # Focused Fix — Deep-Dive Feature Repair

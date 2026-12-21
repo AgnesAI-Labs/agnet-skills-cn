@@ -17,11 +17,12 @@ tags:
 examples:
   - Use debugging strategies for this task
   - Help me apply debugging strategies to my current project
-name_zh: 系统化调试策略
-description_zh: 掌握系统化调试技巧、性能剖析工具与根因分析方法，跨技术栈高效排查 Bug、性能瓶颈与异常行为。
+name_zh: "系统化调试策略"
+description_zh: >-
+  掌握系统化调试技巧、性能分析工具和根因分析方法，快速定位任意代码库或技术栈中的缺陷，适用于排查 bug、性能问题和异常行为。
 examples_zh:
-  - 使用系统化调试策略处理此任务
-  - 帮我将系统化调试策略应用到当前项目
+  - "线上接口偶尔超时，帮我用系统化方法定位根因。"
+  - "这个测试时好时坏，带我用假设验证的方式排查一下。"
 ---
 
 # Debugging Strategies

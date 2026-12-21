@@ -22,13 +22,12 @@ tags:
 examples:
   - Use schema versioning for this task
   - Help me apply schema versioning to my current project
-name_zh: 架构版本控制
+name_zh: "数据库 Schema 版本控制"
 description_zh: >-
-  使用迁移文件、自动回滚功能和 CI/CD
-  集成设置和管理数据库架构版本控制。当您需要对数据库更改进行版本控制、从架构差异生成迁移文件、安全回滚失败的部署或审核架构历史记录时使用。触发词：迁移、架构更改、回滚、数据库版本控制、AL
+  建立数据库 Schema 版本管理工作流，生成时间戳迁移文件、用影子数据库测试、集成 CI/CD，并支持安全回滚和审计迁移历史，兼容 Prisma、Knex、Flyway 等工具。
 examples_zh:
-  - 对此任务使用架构版本控制
-  - 帮助我将架构版本控制应用到我当前的项目
+  - "给这个项目配置 Prisma Migrate 并生成一个添加字段的迁移文件"
+  - "帮我写一个可安全回滚的加列并回填数据的迁移方案"
 ---
 
 # Schema Versioning

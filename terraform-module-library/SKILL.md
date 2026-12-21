@@ -18,11 +18,12 @@ tags:
 examples:
   - Use terraform module library for this task
   - Help me apply terraform module library to my current project
-name_zh: Terraform 模块
-description_zh: 遵循 IaC 最佳实践为 AWS、Azure、GCP 与 OCI 构建可复用 Terraform 模块，标准化云资源编排。
+name_zh: "Terraform 模块库"
+description_zh: >-
+  遵循基础设施即代码最佳实践，为 AWS、Azure、GCP 和 OCI 构建可复用的 Terraform 模块，包含模块结构、版本管理、输入校验、示例和 Terratest 测试。
 examples_zh:
-  - 使用 Terraform 模块处理此任务
-  - 帮我将 Terraform 模块应用到当前项目
+  - "帮我写一个标准的 Terraform VPC 模块，带变量校验和示例"
+  - "把这段重复的云资源配置整理成可复用的模块并加上版本约束"
 ---
 
 # Terraform Module Library

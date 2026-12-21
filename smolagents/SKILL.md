@@ -23,14 +23,12 @@ tags:
 examples:
   - Use smolagents for this task
   - Help me apply smolagents to my current project
-name_zh: 麻醉剂
+name_zh: "smolagents 智能体框架"
 description_zh: >-
-  smolagents 是 Hugging Face 的小型 Python 库，用于构建 AI 代理，通过编写和运行调用您的工具的 Python
-  代码来解决任务。当用户要求使用 smolagents 构建代理、创建 CodeAgent 或 ToolCallingAgent、使用 @tool
-  装饰器编写工具、将代理连接到 MCP 服务器或 Hub 工具、设置管理器时使用
+  Hugging Face 的轻量 Python 智能体库，让模型通过编写并执行调用工具的 Python 代码来完成任务，支持 CodeAgent、ToolCallingAgent、MCP 工具、多级管理智能体和沙箱运行。
 examples_zh:
-  - 使用 smolagents 来完成此任务
-  - 帮助我将 smolagents 应用到我当前的项目中
+  - "用 smolagents 写一个能分析 CSV 的 CodeAgent，用 pandas 做统计"
+  - "给 smolagents 接一个 MCP 服务器上的搜索工具，并放到 Docker 沙箱里运行"
 ---
 
 # smolagents — Hugging Face Lightweight Agent Framework

@@ -24,14 +24,12 @@ tags:
 examples:
   - Use swift for this task
   - Help me apply swift to my current project
-name_zh: 迅速
+name_zh: "Swift 工具链"
 description_zh: >-
-  Swift 是 Apple 编译的内存安全编程语言，其工具链（swift build、swift test、swift run、Swift Package
-  Manager）在 Linux 和 macOS 上构建命令行工具和服务器以及应用程序。当有人要求“在 Linux 上安装 Swift”、“创建 Swift
-  包”、“向 Package.swift 添加依赖项”、“运行 Swift 测试”、“bui”时使用
+  在 Linux 和 macOS 终端使用 Swift 工具链和 Swift Package Manager 创建包、管理依赖、构建测试，并用 swiftly 安装版本、Static Linux SDK 打包静态二进制。
 examples_zh:
-  - 使用 swift 来完成此任务
-  - 帮助我将 swift 应用到我当前的项目中
+  - "在 Ubuntu 上用 swiftly 安装 Swift 并创建第一个可执行包"
+  - "写一个带依赖和单元测试的 Swift 命令行工具并打包成静态 Linux 二进制"
 ---
 
 # Swift — toolchain and Swift Package Manager for command-line and server code

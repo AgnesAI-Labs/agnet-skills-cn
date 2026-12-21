@@ -22,13 +22,12 @@ tags:
 examples:
   - Use ffuf for this task
   - Help me apply ffuf to my current project
-name_zh: ffuf
+name_zh: "ffuf Web 内容发现"
 description_zh: >-
-  使用 ffuf（最快的 Web 模糊器）发现隐藏内容、目录、子域和 API 端点。当有人要求“查找隐藏目录”、“模糊 URL”、“发现 API
-  端点”、“子域枚举”、“内容发现”、“ffuf”、“暴力路径”或“查找网站上的隐藏文件”时使用。涵盖目录模糊测试、参数模糊测试
+  用 Go 编写的高速 Web 模糊测试工具 ffuf 发现隐藏文件、目录、子域名和 API 端点，支持 URL、请求头、POST 体和 Cookie 多位置注入、响应过滤、自动校准和递归扫描，适合授权渗透测试与漏洞赏金侦察。
 examples_zh:
-  - 使用 ffuf 执行此任务
-  - 帮我将 ffuf 应用到我当前的项目中
+  - "帮我用 ffuf 对测试环境的站点做一次目录和隐藏文件枚举"
+  - "用 ffuf 配合字典找出这个 API 里未公开的端点和参数"
 ---
 
 # ffuf (Fuzz Faster U Fool)

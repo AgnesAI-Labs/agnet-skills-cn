@@ -18,11 +18,12 @@ tags:
 examples:
   - Use google workspace cli for this task
   - Help me apply google workspace cli to my current project
-name_zh: GWS CLI助手
-description_zh: 通过 gws CLI 管理或自动化 Google Workspace，覆盖认证、诊断与安全审计。
+name_zh: "Google Workspace CLI 管理"
+description_zh: >-
+  使用开源 gws CLI 管理 Google Workspace，涵盖 Gmail、Drive、Sheets、Calendar、Docs、Chat 和 Tasks，附带认证配置、诊断、配方执行和安全审计脚本。
 examples_zh:
-  - 对当前任务使用 GWS CLI 助手
-  - 帮我在当前项目中应用 GWS CLI 助手
+  - "用 gws CLI 给团队发一封邮件，并列出 Drive 里最近修改的文件。"
+  - "配置 gws 的 OAuth 认证，然后做一次 Workspace 安全审计。"
 ---
 
 # Google Workspace CLI

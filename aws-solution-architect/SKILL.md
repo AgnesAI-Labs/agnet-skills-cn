@@ -18,11 +18,12 @@ tags:
 examples:
   - Use aws solution architect for this task
   - Help me apply aws solution architect to my current project
-name_zh: AWS架构师
-description_zh: 设计并核算 AWS 架构（Lambda、ECS、DynamoDB 等），生成模板并优化云成本。
+name_zh: "AWS 架构设计"
+description_zh: >-
+  设计和估算 AWS 架构成本，覆盖无服务器、微服务、三层架构与迁移方案，生成 CloudFormation 或 SAM 基础设施代码并给出节省建议。
 examples_zh:
-  - 对当前任务使用 AWS 架构师
-  - 帮我在当前项目中应用 AWS 架构设计
+  - "帮我设计一个创业公司的无服务器 Web 架构并估算每月成本"
+  - "根据这些需求推荐 AWS 架构模式并生成 CloudFormation 模板"
 ---
 
 # AWS Solution Architect

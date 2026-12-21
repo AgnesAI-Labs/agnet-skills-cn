@@ -22,14 +22,12 @@ tags:
 examples:
   - Use instagram marketing for this task
   - Help me apply instagram marketing to my current project
-name_zh: Instagram 营销
+name_zh: "Instagram 营销"
 description_zh: >-
-  创建、优化和自动化 Instagram 内容，包括卷轴、故事、轮播和摘要帖子。当有人要求“在 Instagram 上成长”、“创建 Instagram
-  Reels”、“Instagram 内容策略”、“Instagram API 集成”、“自动化 Instagram 发帖”、“Instagram
-  分析”或“Ins​​tagram 营销”时使用。涵盖卷轴优先策略、内容
+  规划、优化并自动化 Instagram 内容，包括 Reels、快拍、轮播图和图文帖子，覆盖内容策略、格式限制、Instagram Graph API 发布与数据洞察以及增长方法。
 examples_zh:
-  - 使用 Instagram 营销来完成此任务
-  - 帮助我将 Instagram 营销应用到我当前的项目中
+  - "给一个健身教练账号制定一份以 Reels 为主的 Instagram 内容计划"
+  - "帮我把这组轮播图通过 Instagram Graph API 发布出去并查询互动数据"
 ---
 
 # Instagram Marketing

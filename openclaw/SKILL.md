@@ -23,11 +23,12 @@ tags:
 examples:
   - Use openclaw for this task
   - Help me apply openclaw to my current project
-name_zh: OpenClaw 网关
-description_zh: 部署与管理自托管网关 OpenClaw，将 WhatsApp、Telegram、Discord 等消息平台桥接至 AI 编程代理并支持多路由与定时任务。
+name_zh: "OpenClaw 消息网关"
+description_zh: >-
+  部署和管理自托管网关 OpenClaw，把 WhatsApp、Telegram、Discord、Slack 等消息平台接入 AI 智能体，支持多智能体路由、定时任务、Webhook 和子代理。
 examples_zh:
-  - 使用 OpenClaw 处理此任务
-  - 帮我将 OpenClaw 应用到当前项目中
+  - "帮我配置 OpenClaw，把 Telegram 接到一个个人 AI 助手并开启心跳。"
+  - "在 OpenClaw 里设两个智能体按 Discord 频道分流，再加个每日站会定时任务。"
 ---
 
 # OpenClaw

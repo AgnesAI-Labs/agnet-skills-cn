@@ -22,14 +22,12 @@ tags:
 examples:
   - Use twitter x marketing for this task
   - Help me apply twitter x marketing to my current project
-name_zh: 推特 x 营销
+name_zh: "X 平台内容营销"
 description_zh: >-
-  使用 X API v2 创建、优化和自动化 Twitter/X 内容，包括推文、话题、民意调查和 API 自动化。当有人要求“写推文”、“创建
-  Twitter 线程”、“在 X 上成长”、“Twitter API 集成”、“自动发推文”、“Twitter 分析”、“Twitter 机器人”或“X
-  内容策略”时使用。涵盖特定于平台的格式
+  面向 Twitter/X 平台的内容创作与运营，包括推文和长串推文撰写、投票、媒体上传以及基于 X API v2 的发布、指标读取和增长策略。
 examples_zh:
-  - 使用 twitter x marketing 来完成此任务
-  - 帮助我将 twitter x 营销应用到我当前的项目中
+  - "帮我写一条关于开发者效率的 Twitter 长串推文，控制在 6 条以内"
+  - "用 X API v2 把 CSV 里的排期推文批量发布出去"
 ---
 
 # Twitter/X Marketing

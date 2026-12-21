@@ -20,11 +20,12 @@ tags:
 examples:
   - Use guidance for this task
   - Help me apply guidance to my current project
-name_zh: Guidance结构化
-description_zh: 微软研究院推出的受控生成框架，用正则与语法约束 LLM 输出，确保生成合法 JSON/XML/代码。
+name_zh: "Guidance 约束生成"
+description_zh: >-
+  Guidance 是微软研究院的约束生成框架，通过正则和语法控制大语言模型输出，保证 JSON、XML 和代码格式合法，并可用 Python 式流程编排多步任务。
 examples_zh:
-  - 使用 Guidance 完成此任务
-  - 帮我将 Guidance 应用到当前项目中
+  - "用 Guidance 让模型按正则只输出合法的订单号"
+  - "保证模型返回严格符合 schema 的 JSON 并接入 Python 流程"
 ---
 
 # Guidance: Constrained LLM Generation

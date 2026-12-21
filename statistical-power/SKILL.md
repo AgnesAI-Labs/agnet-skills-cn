@@ -25,11 +25,12 @@ tags:
 examples:
   - Use statistical power for this task
   - Help me apply statistical power to my current project
-name_zh: 统计功效与样本量
-description_zh: 为研究设计计算样本量与统计功效，支持先验功效分析、最小可检测效应（MDE）、功效曲线绘制及t检验/方差分析样本量论证。
+name_zh: "统计功效与样本量"
+description_zh: >-
+  为研究规划计算所需样本量和统计功效，支持先验功效分析、最小可检测效应、功效曲线，涵盖 t 检验、方差分析、比例、相关、卡方、回归的闭式计算以及复杂设计的蒙特卡洛模拟，可用于基金申请、伦理审查和预注册。
 examples_zh:
-  - 在这个任务中使用统计功效分析
-  - 帮我将统计功效分析应用到当前项目中
+  - "我准备做两独立样本 t 检验，检测中等效应需要多少受试者"
+  - "帮我算一下这个实验的最小可检测效应，并画出功效曲线"
 ---
 
 # Statistical Power & Sample Size

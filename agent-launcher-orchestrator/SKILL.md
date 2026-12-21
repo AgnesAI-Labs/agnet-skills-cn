@@ -21,11 +21,12 @@ tags:
 examples:
   - Use agent launcher orchestrator for this task
   - Help me apply agent launcher orchestrator to my current project
-name_zh: 托管Agent编排器
-description_zh: 在Anthropic账户中构建、启动、评分或定时调度Claude托管Agent，解析目标并编译循环。
+name_zh: "Claude 托管智能体编排"
+description_zh: >-
+  在用户自己的 Anthropic 账户中构建、启动、评分和调度 Claude Managed Agent，读取会话目标后用路由脚本确定阶段，并把目标编译成循环或工作流，支持定时任务和预检门禁。
 examples_zh:
-  - 使用托管 Agent 编排器完成此任务
-  - 帮我在当前项目中构建并编排托管 Agent
+  - "帮我在我的 Anthropic 账号里创建一个每天夜间运行的巡检托管智能体"
+  - "把这个会话目标编译成一个循环流程，并检查是否满足启动前条件"
 ---
 
 # agent-launcher — Domain Orchestrator

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use planetscale for this task
   - Help me apply planetscale to my current project
-name_zh: 行星刻度
+name_zh: "PlanetScale 数据库"
 description_zh: >-
-  PlanetScale 是一个托管数据库平台，运行 Vitess（兼容 MySQL）、Postgres 和 Neki（分片 Postgres），具有类似
-  Git 的数据库分支、部署非阻塞架构更改请求和查询见解。当被要求“设置 PlanetScale”、“创建 PlanetScale
-  分支”、“运行部署请求”、“使用 pscale CLI”、“连接到 Pla”时使用
+  PlanetScale 托管 Vitess（兼容 MySQL）、Postgres 和 Neki 数据库，提供类似 Git 的数据库分支、无锁表结构的 deploy request 以及查询洞察。适用于创建分支、执行 schema 变更、用 pscale CLI 管理以及排查慢查询。
 examples_zh:
-  - 使用 Planetscale 执行此任务
-  - 帮助我将 Planetscale 应用到我当前的项目中
+  - "在 PlanetScale 上开一个分支给 orders 表加字段再发起 deploy request"
+  - "用 pscale CLI 查一下生产库最近的慢查询"
 ---
 
 # PlanetScale

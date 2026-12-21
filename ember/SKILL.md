@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ember for this task
   - Help me apply ember to my current project
-name_zh: 余烬
+name_zh: "Ember.js 框架"
 description_zh: >-
-  Ember.js 是一个针对大型单页 Web 应用程序的固定 JavaScript 框架，基于约定优于配置而构建：Glimmer
-  组件、跟踪状态、嵌套路由、服务、Ember 数据 (WarpDrive) 和 ember-cli 构建工具。当有人要求“构建 Ember 应用程序”、“创建
-  Ember 组件或路由”、“升级 Ember”、“使用 Ember Dat”时使用
+  Ember.js 是面向大型单页应用的 JavaScript 框架，基于约定优于配置，涵盖 Glimmer 组件、tracked 状态、嵌套路由、服务和 Ember Data。
 examples_zh:
-  - 使用 ember 执行此任务
-  - 帮助我将 ember 应用到我当前的项目中
+  - "帮我用 Ember.js 创建一个带嵌套路由的页面，并写一个模板标签组件"
+  - "把现有 Ember 经典组件迁移成 .gjs 格式"
 ---
 
 # Ember.js — Convention-Over-Configuration Frontend Framework

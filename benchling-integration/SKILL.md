@@ -16,11 +16,12 @@ tags:
 examples:
   - Use benchling integration for this task
   - Help me apply benchling integration to my current project
-name_zh: Benchling 集成
-description_zh: 通过 Benchling Python SDK 与 REST API 自动化操作登记实体、库存、ELN 记录及工作流。
+name_zh: "Benchling 集成"
+description_zh: >-
+  通过 Benchling Python SDK 和 REST API 操作注册实体、库存、ELN 条目、工作流和 Data Warehouse，适用于实验室数据自动化与序列导入。
 examples_zh:
-  - 在当前任务中使用 Benchling 平台集成
-  - 帮我将 Benchling 平台集成应用到当前项目中
+  - "用 benchling-sdk 把一份 FASTA 序列导入 Benchling 并创建注册实体"
+  - "查询某个库存位置下的所有样本，导出成表格方便审计"
 ---
 
 # Benchling Integration

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use vision sft for this task
   - Help me apply vision sft to my current project
-name_zh: 视觉语言模型微调
-description_zh: 使用图文数据对 VLM 进行有监督微调，支持视觉领域适配、冻结视觉塔 LoRA 配置及训练不收敛排查。
+name_zh: "视觉语言模型微调"
+description_zh: >-
+  在图像加文本数据上用监督学习微调视觉语言模型，指导冻结视觉塔与投影层、只对语言模型施加 LoRA 等配置，并排查训练不收敛的问题。
 examples_zh:
-  - 在当前任务中使用视觉语言模型微调
-  - 帮我将视觉语言模型微调应用到当前项目中
+  - "帮我给这个医疗影像数据集配一套 VLM 微调方案，视觉塔冻结、LoRA 只加在 LLM 上"
+  - "视觉语言模型微调跑了几轮 loss 都不降，帮我检查是不是哪里配错了"
 ---
 
 # Vision-Language SFT

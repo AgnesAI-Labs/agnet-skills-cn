@@ -20,11 +20,12 @@ tags:
 examples:
   - Use vs and alternatives for this task
   - Help me apply vs and alternatives to my current project
-name_zh: 竞品对比替代页
-description_zh: 构建 /vs/ 竞品对比页、替代方案页与人群推荐榜单，结合公开切换诱因、席位定价测算、迁移步骤及导航内链。
+name_zh: "竞品对比替代页"
+description_zh: >-
+  在网站中生成 vs 竞品对比页、替代方案页和按人群划分的推荐榜单，基于公开的切换动机、真实的按席位定价计算和迁移步骤，并接入站内导航和页脚链接。
 examples_zh:
-  - 使用竞品对比替代页完成此任务
-  - 帮我将竞品对比替代页应用到当前项目中
+  - "给我们的项目管理工具做几页对比页，包括 vs Linear 和 Notion 替代方案"
+  - "帮我生成面向初创 CTO 的最佳工单系统榜单页，并接到网站导航里"
 ---
 
 # VS and Alternatives

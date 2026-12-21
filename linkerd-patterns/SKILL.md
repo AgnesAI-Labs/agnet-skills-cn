@@ -16,11 +16,12 @@ tags:
 examples:
   - Use linkerd patterns for this task
   - Help me apply linkerd patterns to my current project
-name_zh: Linkerd 网格
-description_zh: 落地轻量级、注重安全的 Linkerd 服务网格模式，以极低开销配置流量策略与零信任网络通信。
+name_zh: "Linkerd 网格模式"
+description_zh: >-
+  面向生产环境的 Linkerd 服务网格实践模式，涵盖安装、命名空间注入、自动 mTLS、ServiceProfile 重试、金丝雀流量切分、授权策略、多集群部署和监控排障模板。
 examples_zh:
-  - 使用 Linkerd 网格处理此任务
-  - 帮我将 Linkerd 网格应用到当前项目
+  - "给我一套 Linkerd 金丝雀发布的配置模板，按 10% 流量切分"
+  - "怎么用 Linkerd 的 Server 授权策略限制只有网关能调用订单服务？"
 ---
 
 # Linkerd Patterns

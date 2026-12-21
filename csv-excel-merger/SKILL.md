@@ -22,11 +22,12 @@ tags:
 examples:
   - Use csv excel merger for this task
   - Help me apply csv excel merger to my current project
-name_zh: 表格合并清洗
-description_zh: 使用 pandas 合并、关联并去重多个 CSV/TSV/Excel 文件，对齐字段、溯源行数据并校验行数。
+name_zh: "CSV 与 Excel 合并清洗"
+description_zh: >-
+  用 pandas 合并、追加、关联和去重多个 CSV、TSV 和 Excel 文件（含多工作表），统一不一致的列名、规范化键、处理冲突值、记录每行来源并核对行数。
 examples_zh:
-  - 使用表格合并清洗完成此任务
-  - 帮我将表格合并清洗应用到当前项目
+  - "把这一年的 12 份月度销售 CSV 合并成一个文件并去重，保留来源月份"
+  - "按邮箱字段把客户表和订单表关联起来，顺便统一两边不一致的列名"
 ---
 
 # CSV/Excel Merger

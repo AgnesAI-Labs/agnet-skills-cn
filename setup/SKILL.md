@@ -14,11 +14,12 @@ tags:
 examples:
   - Use setup for this task
   - Help me apply setup to my current project
-name_zh: 研究实验配置
-description_zh: 初始化新的自动研究实验：设置目标文件、Eval 命令、指标、优化方向与评估器。
+name_zh: "autoresearch 实验初始化"
+description_zh: >-
+  用于 /autoresearch-agent:setup，初始化一个新的 autoresearch 实验，收集领域、实验名称、目标文件、评测命令、指标、优化方向、评测器和存储范围等配置并生成实验。
 examples_zh:
-  - 使用研究实验配置处理当前任务
-  - 帮我在当前项目中配置自动研究实验
+  - "初始化一个新的 autoresearch 实验，目标文件是 API 路由，指标是 p50 延迟"
+  - "用交互方式配置一个营销文案优化实验，评测命令用 python evaluate.py"
 ---
 
 # /autoresearch-agent:setup — Create New Experiment

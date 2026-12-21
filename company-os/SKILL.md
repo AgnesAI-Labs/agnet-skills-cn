@@ -15,11 +15,12 @@ tags:
 examples:
   - Use company os for this task
   - Help me apply company os to my current project
-name_zh: 公司运营系统
-description_zh: 选型并搭建公司运作体系（EOS、Scaling Up或OKRs），配置权责表、计分卡与会议节奏。
+name_zh: "公司运营体系设计"
+description_zh: >-
+  选择或搭建公司运营体系，覆盖 EOS、Scaling Up 和 OKR 等框架，以及责任分工表、记分卡、会议节奏和季度目标等核心机制。
 examples_zh:
-  - 使用公司运营系统完成此任务
-  - 帮我为当前团队搭建适用的运营管理体系
+  - "我们团队每周都在重复讨论同样的问题，帮我设计一套 EOS 运营节奏"
+  - "帮我搭建 OKR 体系，包括季度目标、周记分卡和会议安排"
 ---
 
 # Company Operating System

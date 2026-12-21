@@ -21,14 +21,12 @@ tags:
 examples:
   - Use elixir for this task
   - Help me apply elixir to my current project
-name_zh: elixir
+name_zh: "Elixir 语言"
 description_zh: >-
-  Elixir 是 Erlang VM (BEAM) 上的一种函数式语言，用于并发、容错和分布式系统。当有人要求“编写 Elixir”、“构建 Phoenix
-  应用程序”、“Phoenix LiveView”、“GenServer”、“监督树”、“Ecto
-  架构或变更集”、“混合项目”，或需要轻量级流程、“让它崩溃”可靠性和实时 Web U 时使用
+  Elixir 是运行在 Erlang VM 上的函数式语言，适合并发、容错和分布式系统，覆盖 GenServer、监督树、Phoenix LiveView 和 Ecto。
 examples_zh:
-  - 使用 Elixir 完成此任务
-  - 帮助我将 Elixir 应用到我当前的项目中
+  - "用 Elixir 写一个 GenServer 限流器，崩溃后能被监督树自动重启"
+  - "用 Phoenix LiveView 做一个不写 JavaScript 的实时仪表板"
 ---
 
 # Elixir — Functional Language for Scalable Applications

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pptx slide specification for this task
   - Help me apply pptx slide specification to my current project
-name_zh: PPTX 幻灯片规范
-description_zh: 用于编写或修复可编辑 PPTX 演示文稿中显式坐标的 JSON 结构规范。
+name_zh: "PPTX 幻灯片坐标规范"
+description_zh: >-
+  编写或修复可编辑 PPTX 演示文稿的坐标显式 JSON 规范，直接在 layout_tree 中定义每页的稳定 ID、以信息为核心的标题、无障碍阅读顺序、分组对象和最终坐标。
 examples_zh:
-  - 在当前任务中使用 PPTX 幻灯片规范
-  - 帮我将 PPTX 幻灯片规范应用到当前项目中
+  - "帮我写一份幻灯片 JSON 规范，明确每页的布局树和元素坐标"
+  - "修复这个 PPTX 规范文件，补全缺失的阅读顺序和分组定义"
 ---
 
 # PPTX Slide Specification

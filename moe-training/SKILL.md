@@ -23,11 +23,12 @@ tags:
 examples:
   - Use moe training for this task
   - Help me apply moe training to my current project
-name_zh: MoE 混合专家训练
-description_zh: 使用 DeepSpeed 或 HuggingFace 训练混合专家模型，以更低算力扩展模型容量，涵盖路由与负载均衡。
+name_zh: "MoE 混合专家训练"
+description_zh: >-
+  使用 DeepSpeed 或 HuggingFace 训练混合专家（MoE）模型，涵盖 Mixtral、DeepSeek-V3 等稀疏架构、路由机制、负载均衡、专家并行、训练配置和推理优化。
 examples_zh:
-  - 使用 MoE 训练完成此任务
-  - 帮我将 MoE 训练应用到当前项目中
+  - "用 DeepSpeed 训练一个 Mixtral 风格的 MoE 模型，帮我配置专家并行和负载均衡"
+  - "算力有限，帮我评估用 MoE 架构替代稠密模型能省多少训练成本"
 ---
 
 # MoE Training: Mixture of Experts

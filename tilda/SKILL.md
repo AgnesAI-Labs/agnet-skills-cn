@@ -22,14 +22,12 @@ tags:
 examples:
   - Use tilda for this task
   - Help me apply tilda to my current project
-name_zh: 蒂尔达
+name_zh: "Tilda 建站"
 description_zh: >-
-  使用 Tilda 构建和定制网站 - 具有高级定制功能的零代码网站构建器。当有人要求“使用 Tilda 构建网站”、“Tilda
-  Publishing”、“自定义 Tilda 网站”、“Tilda API”、“登陆页面构建器”、“无代码网站”、“Tilda 自定义代码”或“将
-  Tilda 与外部服务集成”时使用。涵盖基于街区的建筑、客户
+  使用无代码建站平台 Tilda 搭建和定制网站，涵盖区块式页面搭建、自定义 HTML/CSS/JS、Zero Block、Tilda API、表单与 Webhook、电商店铺以及 SEO 和分析配置，适合营销站与落地页。
 examples_zh:
-  - 使用 tilda 执行此任务
-  - 帮助我将 tilda 应用到我当前的项目中
+  - "用 Tilda 搭一个营销落地页，并在区块里加入自定义 HTML 动画"
+  - "把 Tilda 表单提交的数据通过 Webhook 接到我们的 CRM"
 ---
 
 # Tilda Publishing

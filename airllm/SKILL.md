@@ -23,14 +23,12 @@ tags:
 examples:
   - Use airllm for this task
   - Help me apply airllm to my current project
-name_zh: 航空
+name_zh: "AirLLM 低显存推理"
 description_zh: >-
-  AirLLM 在小型 GPU（或
-  CPU）上运行非常大的开放语言模型，方法是从磁盘一次加载一层模型，而不是将其全部保存在内存中，但代价是生成缓慢。当用户想要使用 4-12 GB VRAM
-  在本地运行 70B 或更大的 Hugging Face 模型时使用，询问如何适应不适合 GPU 内存的模型，或者说
+  AirLLM 通过将大模型权重按层拆分到磁盘、推理时逐层加载进显存的方式，让 70B 甚至更大的 Hugging Face 模型能在 4–12GB 显存或 CPU 上运行，代价是生成速度较慢。
 examples_zh:
-  - 使用airllm 执行此任务
-  - 帮助我将airllm应用到我当前的项目中
+  - "帮我用 AirLLM 在 8GB 显存的显卡上本地跑 Llama 70B 做离线批量分类"
+  - "先用一个小模型测试 AirLLM 的逐层推理环境是否正常，再换大模型"
 ---
 
 # AirLLM — run models bigger than your GPU, one layer at a time

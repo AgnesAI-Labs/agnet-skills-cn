@@ -22,14 +22,12 @@ tags:
 examples:
   - Use traefik for this task
   - Help me apply traefik to my current project
-name_zh: traefik
+name_zh: "Traefik 反向代理"
 description_zh: >-
-  使用 Traefik 反向代理路由流量并管理 TLS。当用户要求设置反向代理、将流量路由到 Docker 容器、使用 Let's Encrypt 自动配置
-  SSL 证书、设置负载平衡、为多个服务配置 HTTPS、为 Docker 使用 nginx 的现代替代方案、设置基于路径或基于主机的路由、添加 midd
-  时使用
+  使用 Traefik 反向代理路由流量并管理 TLS，支持从 Docker 标签自动发现服务、通过 Let's Encrypt 自动签发证书、按路径或域名路由、负载均衡以及限流和鉴权等中间件，适合容器化环境的入口管理。
 examples_zh:
-  - 使用 traefik 执行此任务
-  - 帮助我将 traefik 应用到我当前的项目中
+  - "用 Traefik 给同一台服务器上的 4 个 Docker 服务自动配置 HTTPS 路由"
+  - "在 Traefik 里配置按路径的路由和限流中间件，并设置健康检查负载均衡"
 ---
 
 # Traefik

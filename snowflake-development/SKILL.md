@@ -16,11 +16,12 @@ tags:
 examples:
   - Use snowflake development for this task
   - Help me apply snowflake development to my current project
-name_zh: Snowflake开发
-description_zh: 支持 Snowflake SQL、动态表、Streams/Tasks、Cortex AI、Snowpark Python 与 dbt 开发。
+name_zh: "Snowflake 开发"
+description_zh: >-
+  面向 Snowflake 的开发指导，覆盖 SQL 规范、半结构化数据、MERGE 更新、Dynamic Tables、Streams 与 Tasks、Cortex AI 函数与智能体、Snowpark Python 及 dbt。
 examples_zh:
-  - 对当前任务使用 Snowflake 开发助手
-  - 帮我在当前项目中推进 Snowflake 开发
+  - "帮我写一条 Snowflake SQL 用 MERGE 把订单增量 upsert 到目标表"
+  - "Streams 和 Tasks 怎么配合做动态表管道的增量更新"
 ---
 
 # Snowflake Development

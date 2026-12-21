@@ -18,11 +18,12 @@ tags:
 examples:
   - Use prompts chat for this task
   - Help me apply prompts chat to my current project
-name_zh: 提示聊天
-description_zh: 浏览、搜索和自行托管包含 1000 多个精选提示的社区提示库。使用时机：寻找针对特定任务的经过验证的提示、构建团队提示库、从社区测试的示例中学习提示模式。
+name_zh: "Prompts.chat 提示词库"
+description_zh: >-
+  浏览、搜索或自托管 Prompts.chat 社区提示词库，内含 1000 多条按分类整理的精选提示词，也适合为团队搭建私有提示词库。
 examples_zh:
-  - 使用提示聊天来执行此任务
-  - 帮助我将提示聊天应用到我当前的项目
+  - "从 Prompts.chat 里找几个适合写周报的提示词"
+  - "帮我把 Prompts.chat 私有部署到团队内网，建一个自己的提示词库"
 ---
 
 # Prompts.chat

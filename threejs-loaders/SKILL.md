@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs loaders for this task
   - Help me apply threejs loaders to my current project
-name_zh: Three.js 加载器
-description_zh: 加载 Three.js 资产：Draco/meshopt/KTX2 压缩的 glTF、纹理、HDR/EXR 环境贴图，以及加载进度、缓存与释放。
+name_zh: "Three.js 加载器"
+description_zh: >-
+  加载 three.js 资产，涵盖带 Draco、meshopt、KTX2 压缩的 glTF、其他模型格式、纹理、HDR 和 EXR 环境贴图，以及加载进度、缓存、克隆和释放。
 examples_zh:
-  - 使用 Three.js 加载器完成此任务
-  - 帮我将 Three.js 加载器应用到当前项目中
+  - "帮我用 three.js 加载这个带 Draco 压缩的 glTF 模型并显示加载进度"
+  - "把 HDR 环境贴图加载进场景，并在切换页面时正确释放资源"
 ---
 
 # Three.js Loaders

@@ -20,13 +20,12 @@ tags:
 examples:
   - Use blender render automation for this task
   - Help me apply blender render automation to my current project
-name_zh: 混合器渲染自动化
+name_zh: "Blender 渲染自动化"
 description_zh: >-
-  从命令行自动进行 Blender 渲染。当用户想要设置渲染、批量渲染场景、配置 Cycles 或
-  EEVEE、设置相机和灯光、渲染动画、创建材质和着色器或使用 Blender Python 脚本构建渲染管道时使用。
+  从命令行自动化 Blender 渲染流程，配置 Cycles 或 EEVEE 引擎、相机灯光和材质，批量渲染多机位画面与动画序列。
 examples_zh:
-  - 使用搅拌器渲染自动化来完成此任务
-  - 帮助我将搅拌机渲染自动化应用到我当前的项目中
+  - "写个脚本用 Cycles 批量渲染这个场景的三个机位产品图"
+  - "用命令行无头渲染一段转台动画并输出 MP4"
 ---
 
 # Blender Render Automation

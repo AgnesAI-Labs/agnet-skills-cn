@@ -18,11 +18,12 @@ tags:
 examples:
   - Use intent signal aggregator for this task
   - Help me apply intent signal aggregator to my current project
-name_zh: 采购意向信号聚合
-description_zh: 监测全网招聘、技术栈变动、融资与高管履新等信号，及时预警高意向“热点”客户以便精准触达。
+name_zh: "采购意向信号聚合"
+description_zh: >-
+  监测招聘信息、技术栈变化、融资轮次和领导层变动等公开买家意向信号，在潜在客户出现购买信号时提醒，并按紧迫程度优先排序热账户。
 examples_zh:
-  - 使用采购意向信号聚合完成此任务
-  - 帮我将采购意向信号聚合应用到当前项目
+  - "帮我监控这批目标客户最近的融资和招聘信号，找出最可能近期采购的"
+  - "根据这周抓到的意向信号，整理一份热账户优先级清单"
 ---
 
 # Intent Signal Aggregator

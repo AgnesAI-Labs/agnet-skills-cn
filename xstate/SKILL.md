@@ -19,11 +19,12 @@ tags:
 examples:
   - Use xstate for this task
   - Help me apply xstate to my current project
-name_zh: XState 状态机
-description_zh: 使用 XState 有限状态机建模复杂前端交互逻辑，管理多步骤向导、表单与鉴权流，有效避免非法状态。
+name_zh: "XState 状态机建模"
+description_zh: >-
+  使用 XState 状态机建模复杂 UI 逻辑，管理多步骤流程和向导、表单、认证等有状态界面，避免不可能状态，可在 JavaScript 中实现有限状态机。
 examples_zh:
-  - 使用 xstate 完成此任务
-  - 帮我将 xstate 应用到当前项目
+  - "用 XState 给多步骤结账向导建模，避免出现不可能的状态"
+  - "把这个登录认证流程改成 XState 状态机并在 React 里使用"
 ---
 
 # XState

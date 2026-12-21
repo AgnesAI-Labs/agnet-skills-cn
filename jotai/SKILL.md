@@ -20,13 +20,12 @@ tags:
 examples:
   - Use jotai for this task
   - Help me apply jotai to my current project
-name_zh: 乔泰
+name_zh: "Jotai 状态管理"
 description_zh: >-
-  Jotai 是一个基于原子构建的小型 React 状态管理库：组件单独订阅的状态片段，因此只有读取更改的原子的组件才会重新渲染。当要求添加 Jotai、替换
-  useState 属性钻探或 Context、使用原子构建派生或异步状态、使用atomWithStorage 或 migr 保留首选项时使用它
+  Jotai 是 React 的原子化状态管理库，组件可只订阅自己用到的 atom 以减少重渲染，支持派生状态、异步状态、持久化存储和 v2 到 v3 升级。
 examples_zh:
-  - 使用 jotai 执行此任务
-  - 帮助我将 jotai 应用到我当前的项目中
+  - "帮我用 Jotai 替换主题切换里的 prop drilling 并持久化选择"
+  - "用 atom 实现购物车状态，让加购按钮不会因每次购物车变化而重渲染"
 ---
 
 # Jotai — Atomic State Management for React

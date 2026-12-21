@@ -20,11 +20,12 @@ tags:
 examples:
   - Use motherduck for this task
   - Help me apply motherduck to my current project
-name_zh: MotherDuck
-description_zh: 基于 DuckDB 构建的 Serverless 数据分析平台，支持本地与云端混合 SQL 分析执行及数据集共享管道。
+name_zh: "MotherDuck 分析平台"
+description_zh: >-
+  基于 DuckDB 的无服务器分析平台使用指南，结合本地与云端查询执行，帮助开发者对云端数据运行 SQL 分析、共享数据集并构建本地与云端混合的数据管道。
 examples_zh:
-  - 使用 MotherDuck 完成此任务
-  - 帮我将 MotherDuck 应用到当前项目中
+  - "用 MotherDuck 查询本地 Parquet 文件和云端数据做混合分析"
+  - "把这份财务报表数据库共享给财务团队，让他们直接查 SQL"
 ---
 
 # MotherDuck — Serverless DuckDB in the Cloud

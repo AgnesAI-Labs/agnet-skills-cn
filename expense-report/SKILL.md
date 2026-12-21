@@ -21,13 +21,12 @@ tags:
 examples:
   - Use expense report for this task
   - Help me apply expense report to my current project
-name_zh: 费用报告
+name_zh: "费用报销汇总"
 description_zh: >-
-  组织、分类和汇总业务费用以进行报销和税务准备。当用户要求创建费用报告、整理收据、对费用进行分类、汇总支出、准备报销费用或编制报税业务费用时使用。处理收据、CSV
-  数据和手动输入。
+  整理、分类和汇总商务费用，从收据、CSV 或手工录入中提取数据，计算总额并生成适用于报销或报税的规范报告。
 examples_zh:
-  - 使用此任务的费用报告
-  - 帮助我将费用报告应用于我当前的项目
+  - "把这趟出差的收据整理成一份费用报销报告，按类别汇总"
+  - "从这份月度消费 CSV 生成年度报税用的费用汇总表"
 ---
 
 # Expense Report

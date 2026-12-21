@@ -23,13 +23,12 @@ tags:
 examples:
   - Use dbt for this task
   - Help me apply dbt to my current project
-name_zh: dbt
+name_zh: "dbt 数据转换"
 description_zh: >-
-  dbt（数据构建工具）使用 SQL SELECT 语句转换仓库中的数据。了解项目设置、模型、测试、文档、增量实现以及与
-  PostgreSQL、BigQuery 和 Snowflake 等数据仓库的集成。
+  dbt 让你用 SQL SELECT 语句在数据仓库中转换数据，自动处理物化、测试、文档和血缘追踪，覆盖项目结构、staging 与 mart 模型、schema 测试、CLI 命令和宏。
 examples_zh:
-  - 使用 dbt 执行此任务
-  - 帮助我将 dbt 应用到我当前的项目中
+  - "在我们的 dbt 项目里新增一张每日营收表，包含 staging 和 mart 模型"
+  - "dbt 报了一个关于 test 参数的弃用警告，帮我查清楚怎么改"
 ---
 
 # dbt

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use mongoose for this task
   - Help me apply mongoose to my current project
-name_zh: Mongoose ODM
-description_zh: Node.js 下的 MongoDB 对象模型库（ODM），支持 Schema 校验、类型化查询、中间件钩子、引用填充及数据库事务。
+name_zh: "Mongoose ODM"
+description_zh: >-
+  Node.js 中用于 MongoDB 的对象建模库，通过 Schema 声明字段、校验、默认值和中间件钩子，支持带类型的查询、关联填充、事务以及 TypeScript 类型推导，并覆盖 Mongoose 9 升级改动。
 examples_zh:
-  - 使用 Mongoose 完成此任务
-  - 帮我将 Mongoose 应用到当前项目中
+  - "给这个 Node.js 项目定义 Post 模型，关联用户并查询最新五篇文章带作者名"
+  - "升级到 Mongoose 9 后保存报错 next is not a function，帮我修中间件写法"
 ---
 
 # Mongoose — MongoDB ODM for Node.js

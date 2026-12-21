@@ -21,11 +21,12 @@ tags:
 examples:
   - Use nmap recon for this task
   - Help me apply nmap recon to my current project
-name_zh: Nmap 网络探测
-description_zh: 开源网络扫描工具 Nmap，用于发现存活主机、开放端口、服务版本与操作系统，支持 NSE 脚本及 XML 报告导出。
+name_zh: "Nmap 网络探测"
+description_zh: >-
+  开源网络扫描器，用于发现存活主机、开放端口、服务版本和操作系统，支持 NSE 脚本检查和 XML 等格式输出，适合在获授权范围内做渗透测试前期侦察。
 examples_zh:
-  - 使用 Nmap 侦察处理此任务
-  - 帮我将 Nmap 侦察应用到当前项目中
+  - "用 Nmap 扫描我负责的实验室网段，列出存活主机和开放端口并存成 XML"
+  - "帮我检查自己这台电脑对外开放了哪些端口和服务"
 ---
 
 # Nmap Reconnaissance

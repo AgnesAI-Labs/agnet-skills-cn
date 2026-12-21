@@ -23,11 +23,12 @@ tags:
 examples:
   - Use youtube marketing for this task
   - Help me apply youtube marketing to my current project
-name_zh: YouTube 运营
-description_zh: YouTube 内容创作、SEO 优化与频道增长指南，涵盖 Shorts 策略、API 自动上传、数据分析及缩略图优化。
+name_zh: "YouTube 内容运营"
+description_zh: >-
+  帮助规划与优化 YouTube 长视频和 Shorts，涵盖标题、描述、章节、缩略图设计、SEO、增长策略与变现，并可用 YouTube Data API v3 和 Analytics API 自动化上传及分析频道表现。
 examples_zh:
-  - 使用 YouTube 营销完成此任务
-  - 帮我将 YouTube 营销应用到当前项目
+  - "帮我优化这个教程视频的标题和描述，并安排发布时间"
+  - "用 YouTube Analytics 分析我频道近 30 天的播放和留存表现"
 ---
 
 # YouTube Marketing

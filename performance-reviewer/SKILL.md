@@ -21,14 +21,12 @@ tags:
 examples:
   - Use performance reviewer for this task
   - Help me apply performance reviewer to my current project
-name_zh: 绩效审核员
+name_zh: "代码性能审查"
 description_zh: >-
-  检查代码中的性能问题和优化机会。当有人需要检查 N+1
-  查询、不必要的重新渲染、内存泄漏、低效算法、缺失索引或包大小回归时使用。触发词：性能审查、慢查询、N+1、内存泄漏、包大小、延迟、优化、重新渲染、Big
-  O。
+  审查代码改动中的性能问题与优化机会，识别 N+1 查询、React 不必要的重渲染、内存泄漏、缺失索引、低效算法和包体积回退。适用于 PR 或 diff 的性能评审。
 examples_zh:
-  - 使用绩效审核员执行此任务
-  - 帮助我将绩效审核器应用到我当前的项目中
+  - "审一下这个 PR 有没有 N+1 查询和缺失索引"
+  - "检查这次 React 改动是否会导致组件重复渲染"
 ---
 
 # Performance Reviewer

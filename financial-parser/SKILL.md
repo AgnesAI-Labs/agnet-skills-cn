@@ -16,11 +16,12 @@ tags:
 examples:
   - Use financial parser for this task
   - Help me apply financial parser to my current project
-name_zh: 财务单据解析
-description_zh: 从发票、收据与银行对账单 PDF 或图片中提取并归类消费数据，识别周期性扣款并生成报表。
+name_zh: "财务单据解析"
+description_zh: >-
+  从发票、收据、银行对账单等财务 PDF 或图片中提取结构化数据，自动识别单据类型和明细行，完成费用分类、周期性扣费跟踪并生成费用报告。
 examples_zh:
-  - 使用财务单据解析完成此任务
-  - 帮我将财务单据解析应用到当前项目
+  - "帮我解析这张发票，把明细、税额和总额都提取出来"
+  - "把这几张银行对账单汇总一下，按类别统计每月支出"
 ---
 
 # Financial Document Parser

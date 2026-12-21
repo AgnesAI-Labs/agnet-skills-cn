@@ -23,13 +23,12 @@ tags:
 examples:
   - Use numerical integration for this task
   - Help me apply numerical integration to my current project
-name_zh: 数值积分
+name_zh: "数值积分与时间步进"
 description_zh: >-
-  选择和配置 ODE 和 PDE 模拟的时间积分方法 - 在显式 Runge-Kutta、BDF、Rosenbrock 和 Adams
-  系列中进行选择，设置相对和绝对误差容限，使用 P/PI 步长控制器实现自适应步长控制，规划混合刚性和非刚性项的 IMEX 算子分裂，并估计分裂
+  为 ODE 和 PDE 仿真选择时间积分方法，配置相对与绝对误差容限、自适应步长和 IMEX 算子分裂，并诊断步长被拒或收敛问题。
 examples_zh:
-  - 使用数值积分执行此任务
-  - 帮助我将数值积分应用到我当前的项目中
+  - "我的 Allen-Cahn 方程求解器总在拒绝步长，该换哪种 ODE 积分器？"
+  - "帮我把这个反应扩散问题拆成 IMEX 算子分裂并设置误差容限。"
 ---
 
 # Numerical Integration

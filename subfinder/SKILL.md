@@ -22,13 +22,12 @@ tags:
 examples:
   - Use subfinder for this task
   - Help me apply subfinder to my current project
-name_zh: 副寻像器
+name_zh: "Subfinder 子域名枚举"
 description_zh: >-
-  使用被动和主动枚举技术发现目标域的子域。当任务涉及子域枚举、攻击面映射、DNS 侦察、查找隐藏服务、识别被遗忘的子域或扩大安全评估范围时使用。
-  Subfinder 使用被动源（证书透明度日志、D
+  通过证书透明度日志、DNS 数据集和搜索引擎等被动来源枚举目标域名的子域名，也可结合主动探测，适合攻击面测绘与 DNS 侦察。
 examples_zh:
-  - 使用子查找器执行此任务
-  - 帮助我将 subfinder 应用到我当前的项目中
+  - "用 subfinder 枚举 example.com 的子域名并去重输出"
+  - "帮我配置 subfinder 的 API Key 以获取更多子域名结果"
 ---
 
 # Subfinder

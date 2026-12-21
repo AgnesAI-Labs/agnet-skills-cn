@@ -26,14 +26,12 @@ tags:
 examples:
   - Use swiftui view refactor for this task
   - Help me apply swiftui view refactor to my current project
-name_zh: swiftui 视图重构
+name_zh: "SwiftUI 视图重构"
 description_zh: >-
-  在不改变用户看到的内容的情况下重构现有的 SwiftUI
-  视图：将超大主体拆分为具有狭窄输入的小型视图类型，将操作和业务逻辑移出视图，替换类型擦除和重复分支，修复状态所有权，并将 ObservableObject
-  模型迁移到 Observable 宏。分小步进行，
+  在不改变界面表现的前提下重构 SwiftUI 视图，拆分过大的 body、把逻辑移出视图、修复状态归属并将 ObservableObject 迁移到 @Observable 宏，小步修改并逐步构建。
 examples_zh:
-  - 使用 swiftui 视图重构来完成此任务
-  - 帮助我将 swiftui 视图重构应用到我当前的项目中
+  - "这个 SwiftUI 视图的 body 有 300 行，帮我拆分成子视图"
+  - "把这个 ObservableObject 设置模型迁移到 @Observable 宏"
 ---
 
 # SwiftUI View Refactor

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use marimo for this task
   - Help me apply marimo to my current project
-name_zh: marimo 笔记本
-description_zh: 以纯 .py 文件存储的响应式 Python 笔记本，天然兼容 Git Diff，可一键转换为交互式 Web 应用或命令行脚本。
+name_zh: "marimo 响应式笔记本"
+description_zh: >-
+  使用存储为纯 .py 文件的响应式 Python 笔记本 marimo，支持依赖图自动重算、SQL 单元格、UI 组件、导出 HTML 以及作为脚本或 Web 应用运行。
 examples_zh:
-  - 使用 marimo 完成此任务
-  - 帮我将 marimo 应用到当前项目中
+  - "把这份 Jupyter 笔记本转成 marimo，方便在 PR 里审阅"
+  - "写个 marimo 应用，用滑块交互查询数据并导出 HTML"
 ---
 
 # marimo — reactive Python notebooks stored as plain .py files

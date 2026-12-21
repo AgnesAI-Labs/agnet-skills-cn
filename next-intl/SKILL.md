@@ -21,11 +21,12 @@ tags:
 examples:
   - Use next intl for this task
   - Help me apply next intl to my current project
-name_zh: Next 国际化
-description_zh: 为 Next.js App Router 提供国际化支持，涵盖语言前缀路由、ICU 消息翻译及服务端与客户端日期数字本地化。
+name_zh: "next-intl 国际化"
+description_zh: >-
+  为 Next.js App Router 添加国际化支持，包括带语言前缀的路由、ICU 消息翻译，以及在服务端和客户端组件中按语言格式化日期、数字和列表。
 examples_zh:
-  - 使用 next-intl 处理此任务
-  - 帮我将 next-intl 应用到当前项目中
+  - "给 Next.js 应用加上 next-intl，支持 /de 和 /fr 路由并切换语言"
+  - "用 next-intl 按语言格式化日期和复数文案，服务端组件里怎么取翻译？"
 ---
 
 # next-intl

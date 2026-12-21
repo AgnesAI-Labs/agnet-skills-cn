@@ -21,14 +21,12 @@ tags:
 examples:
   - Use ionic for this task
   - Help me apply ionic to my current project
-name_zh: 离子
+name_zh: "Ionic 跨平台应用开发"
 description_zh: >-
-  Ionic 是一个开源框架，用于使用 Web 技术（HTML、CSS、JavaScript/TypeScript）构建跨平台移动、桌面和渐进式 Web
-  应用程序。在使用 Ionic 的 UI 组件构建应用程序、通过 Capacitor 集成本机设备 API 或从单个代码库部署到 iOS、Android 和
-  Web 时使用。
+  Ionic 是基于 Web 技术构建跨平台移动、桌面和渐进式 Web 应用的开源框架，通过 Capacitor 访问原生设备 API。
 examples_zh:
-  - 使用 ionic 执行此任务
-  - 帮助我将 ionic 应用到我当前的项目中
+  - "用 Ionic 加 React 搭一个带底部标签栏的应用并本地预览"
+  - "在 Ionic 应用里通过 Capacitor 调用相机"
 ---
 
 # Ionic — Cross-Platform Apps with Web Technologies

@@ -21,12 +21,12 @@ tags:
 examples:
   - Use contract review for this task
   - Help me apply contract review to my current project
-name_zh: 合同审查
+name_zh: "合同审查"
 description_zh: >-
-  分析合同风险、检查完整性并提供可行的建议。当用户要求查看合同、检查协议是否存在危险信号、分析合同条款、查找有风险的条款、查看保密协议、评估服务协议或审核雇佣合同条款时使用。支持雇佣合同、保密协议、服务协议、
+  分析合同中的风险、检查条款完整性并给出可执行的修改建议，支持劳动合同、NDA、服务协议和供应商合同等多种类型。
 examples_zh:
-  - 对此任务使用合同审查
-  - 帮助我将合同审查应用于我当前的项目
+  - "帮我审查这份 SaaS 服务协议，看看有哪些风险条款"
+  - "检查这份劳动合同的竞业限制和终止条款是否合理"
 ---
 
 # Contract Review

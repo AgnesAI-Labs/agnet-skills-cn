@@ -16,11 +16,12 @@ tags:
 examples:
   - Use content humanizer for this task
   - Help me apply content humanizer to my current project
-name_zh: 内容去AI味润色
-description_zh: 消除文案中的 ChatGPT 腔与刻板表达，通过节奏感、具体细节、个性与品牌语调让文本更自然真实。
+name_zh: "内容去 AI 味润色"
+description_zh: >-
+  让草稿听起来不像 AI 写的，通过调整节奏、加入具体细节、个性和品牌口吻，去除空泛机械的表达，适用于文案生硬或缺乏人味的场景。
 examples_zh:
-  - 使用内容去 AI 味润色处理此任务
-  - 帮我将内容去 AI 味润色应用到当前项目中
+  - "这段文案读起来太像 ChatGPT 了，帮我改得自然一点"
+  - "把这篇产品介绍润色成我们品牌的口吻，别那么模板化"
 ---
 
 # Content Humanizer

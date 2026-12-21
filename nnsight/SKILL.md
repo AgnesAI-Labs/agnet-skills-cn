@@ -20,11 +20,12 @@ tags:
 examples:
   - Use nnsight remote interpretability for this task
   - Help me apply nnsight remote interpretability to my current project
-name_zh: NNsight远程解释
-description_zh: 使用nnsight与可选NDIF远程执行来解释和干预神经网络内部状态，无需本地高端GPU即可对70B+大模型开展可解释性实验。
+name_zh: "nnsight 模型内部解释"
+description_zh: >-
+  用 nnsight 检查并干预 PyTorch 模型内部激活，支持激活分析和激活修补实验，并可借助 NDIF 远程在 70B 以上大模型上运行同一份代码。
 examples_zh:
-  - 在这个任务中使用 nnsight 远程可解释性工具
-  - 帮我将 nnsight 远程可解释性工具应用到当前项目中
+  - "用 nnsight 写一个对 GPT-2 中间层激活做分析的实验"
+  - "本地没有 GPU，怎么通过 NDIF 远程对 70B 模型做激活修补？"
 ---
 
 # nnsight: Transparent Access to Neural Network Internals

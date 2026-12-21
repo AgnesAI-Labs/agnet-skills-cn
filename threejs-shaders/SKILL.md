@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs shaders for this task
   - Help me apply threejs shaders to my current project
-name_zh: Three.js 着色器
-description_zh: 编写自定义 GLSL 顶点/片元着色器，扩展内置材质与实例化属性，并将 GLSL 效果移植为 WebGPU 的 TSL 节点材质。
+name_zh: "Three.js 着色器"
+description_zh: >-
+  编写自定义 GLSL 顶点与片元着色器，涵盖 uniform、varying、shader chunk、扩展内置材质和实例化属性，并讲解 WebGPU 下等价的 TSL 节点材质写法，适合制作溶解、菲涅尔、顶点位移等自定义效果。
 examples_zh:
-  - 使用 Three.js 着色器完成此任务
-  - 帮我将 Three.js 着色器应用到当前项目中
+  - "写一个 GLSL 顶点着色器实现波浪位移效果，并说明怎么传递 uniform"
+  - "把这段 GLSL 菲涅尔着色器改写成 WebGPU 的 TSL 节点材质"
 ---
 
 # Three.js Shaders

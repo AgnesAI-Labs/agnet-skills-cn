@@ -22,11 +22,12 @@ tags:
 examples:
   - Use openviking for this task
   - Help me apply openviking to my current project
-name_zh: OpenViking
-description_zh: 'AI Agent 开源上下文数据库，以 viking:// 虚拟文件系统统一管理知识、记忆与技能，支持摘要生成与语义检索。'
+name_zh: "OpenViking 智能体记忆库"
+description_zh: >-
+  OpenViking 是面向 AI 智能体的开源上下文数据库，以 viking:// 虚拟文件系统统一存放知识、记忆和技能，自动生成摘要并支持语义检索，可为 Claude Code、Codex、Cursor 提供跨会话持久记忆。
 examples_zh:
-  - 使用 OpenViking 处理此任务
-  - 帮我将 OpenViking 应用到当前项目中
+  - "把我们的 API 文档导入 OpenViking，让智能体能按语义搜索"
+  - "让 Claude Code 通过共享记忆服务跨会话记住我的偏好设置"
 ---
 
 # OpenViking

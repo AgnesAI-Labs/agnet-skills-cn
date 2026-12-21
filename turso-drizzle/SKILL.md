@@ -22,14 +22,12 @@ tags:
 examples:
   - Use turso drizzle for this task
   - Help me apply turso drizzle to my current project
-name_zh: 特索毛毛雨
+name_zh: "Turso 与 Drizzle ORM"
 description_zh: >-
-  Turso 是一个托管的 SQLite 兼容 (libSQL) 数据库，Drizzle ORM 是一个类型安全的 TypeScript
-  查询构建器；它们一起在生产中提供类型化的 SQLite。在使用 Drizzle 设置 Turso、定义 Drizzle SQLite 架构、针对 Turso
-  数据库运行 drizzle-kit 迁移、从 Cloudflare Workers 或其他边缘运行时连接时使用，或者
+  Turso 是兼容 SQLite 的托管数据库（libSQL），Drizzle ORM 是类型安全的 TypeScript 查询构建器；技能涵盖定义 Drizzle SQLite schema、用 drizzle-kit 迁移 Turso 数据库、在 Cloudflare Workers 等边缘运行时连接以及读取嵌入式副本。
 examples_zh:
-  - 使用 turso drizzle 来完成此任务
-  - 帮助我将 turso drizzle 应用到我当前的项目中
+  - "给现有的 Hono API 接入 Turso 和 Drizzle ORM，并定义用户表 schema"
+  - "用 drizzle-kit 生成迁移并应用到 Turso 数据库，再在 Worker 里查询"
 ---
 
 # Turso + Drizzle ORM

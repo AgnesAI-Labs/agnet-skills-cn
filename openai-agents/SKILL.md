@@ -22,11 +22,12 @@ tags:
 examples:
   - Use openai agents for this task
   - Help me apply openai agents to my current project
-name_zh: OpenAI 智能体
-description_zh: OpenAI Python 智能体框架，支持工具调用、多 Agent 任务交接（handoffs）、护栏校验、流式输出、追踪与 MCP 集成。
+name_zh: "OpenAI Agents SDK 智能体"
+description_zh: >-
+  OpenAI Agents SDK 是构建智能体的 Python 框架，支持函数工具、智能体间交接、护栏、会话、流式输出、追踪和 MCP，是 Swarm 的正式后继。
 examples_zh:
-  - 使用 OpenAI Agents 处理此任务
-  - 帮我将 OpenAI Agents 应用到当前项目中
+  - "用 OpenAI Agents SDK 写一个分诊代理，把账单问题交给专门代理。"
+  - "给这个智能体加一个输入护栏，拦截与业务无关的提问。"
 ---
 
 # OpenAI Agents SDK

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use sentencepiece for this task
   - Help me apply sentencepiece to my current project
-name_zh: SP无监督分词
-description_zh: 将文本视为原始Unicode的语言无关分词器，支持BPE与Unigram算法，轻量高速且词表确定，适合多语言与中日韩文分词。
+name_zh: "SentencePiece 分词器"
+description_zh: >-
+  语言无关的无监督分词器，将文本视为原始 Unicode，支持 BPE 和 Unigram 算法，适合多语言、中日韩文本和可复现的分词，被 T5、ALBERT、XLNet、mBART 等模型采用。
 examples_zh:
-  - 在这个任务中使用 sentencepiece
-  - 帮我将 sentencepiece 应用到当前项目中
+  - "用 SentencePiece 在中文语料上训练一个 BPE 分词模型"
+  - "帮我比较 Unigram 和 BPE 两种分词方案对日文文本的效果"
 ---
 
 # SentencePiece - Language-Independent Tokenization

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use solana for this task
   - Help me apply solana to my current project
-name_zh: 索拉纳
+name_zh: "Solana 链上开发"
 description_zh: >-
-  Solana 是一个高吞吐量区块链，具有 400 毫秒的时隙和亚美分的费用。使用此技能使用 Anchor 框架在 Rust 中编写链上程序，使用
-  @solana/kit 从 TypeScript 与网络通信，使用 Solana CLI 创建 SPL 令牌，以及测试和部署到
-  devnet。触发词：solana、锚定、智能合约、spl代币、程序衍生
+  使用 Rust 和 Anchor 编写 Solana 链上程序，用 @solana/kit 在 TypeScript 中与网络交互，用 Solana CLI 创建 SPL 代币，并测试和部署到 devnet。
 examples_zh:
-  - 使用 solana 执行此任务
-  - 帮助我将 solana 应用到我当前的项目中
+  - "用 Anchor 写一个计数器程序并部署到 devnet"
+  - "用 @solana/kit 写个脚本给钱包发送 0.001 SOL"
 ---
 
 # Solana

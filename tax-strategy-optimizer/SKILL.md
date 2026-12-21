@@ -16,11 +16,12 @@ tags:
 examples:
   - Use tax strategy optimizer for this task
   - Help me apply tax strategy optimizer to my current project
-name_zh: 税务策略优化
-description_zh: 提供税前与Roth账户对比、慈善抵扣、资本利得时机及减免规划，不能替代CPA专业意见。
+name_zh: "税务策略优化"
+description_zh: >-
+  提供税前与 Roth 账户对比、慈善捐赠优化、资本利得时机安排和扣除项最大化等税务策略建议，并提示需咨询注册会计师。
 examples_zh:
-  - 使用税务策略优化完成此任务
-  - 帮我将税务策略优化应用到当前项目中
+  - "帮我比较 401k 税前和 Roth 哪种更适合我现在的收入"
+  - "今年有一笔股票收益，帮我规划卖出时机以减少税负"
 ---
 
 # Tax Strategy Optimizer

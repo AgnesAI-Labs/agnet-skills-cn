@@ -16,11 +16,12 @@ tags:
 examples:
   - Use python packaging for this task
   - Help me apply python packaging to my current project
-name_zh: Python 打包发布
-description_zh: 规范 Python 工程结构与 pyproject.toml 配置，打包并发布可分发的库或 CLI 工具至 PyPI。
+name_zh: "Python 打包发布"
+description_zh: >-
+  使用 pyproject.toml 等现代工具创建和分发 Python 包，涵盖 src 与扁平目录布局、构建后端、wheel 与源码分发、命令行入口以及发布到 PyPI。
 examples_zh:
-  - 在当前任务中使用 Python 打包发布
-  - 帮我将 Python 打包发布应用到当前项目中
+  - "帮我用 pyproject.toml 把这个库打包并发布到 PyPI"
+  - "给这个 Python 项目配置 src 目录布局和命令行入口，生成 wheel 包"
 ---
 
 # Python Packaging

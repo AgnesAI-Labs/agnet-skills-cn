@@ -17,11 +17,12 @@ tags:
 examples:
   - Use social media manager for this task
   - Help me apply social media manager to my current project
-name_zh: 社媒运营规划
-description_zh: 规划社交媒体策略、内容日历、社群运营与粉丝增长，解决发什么、何时发及如何涨粉问题；单篇帖文创作请用 social-content。
+name_zh: "社媒运营规划"
+description_zh: >-
+  制定社交媒体运营策略、内容日历、社区管理和涨粉计划，覆盖从零搭建、审计优化和规模化三种模式，帮助把社媒流量转化为业务结果。
 examples_zh:
-  - 使用社媒运营规划完成此任务
-  - 帮我将社媒运营规划应用到当前项目
+  - "帮我制定下个月的社媒内容日历，目标是给产品官网引流"
+  - "账号涨粉停滞了，帮我做一次现状审计并给出增长策略"
 ---
 
 # Social Media Manager

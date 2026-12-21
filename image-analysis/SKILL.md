@@ -23,13 +23,12 @@ tags:
 examples:
   - Use image analysis for this task
   - Help me apply image analysis to my current project
-name_zh: 图像分析
+name_zh: "图像分析"
 description_zh: >-
-  将图像转化为代理可以构建的事实：文件属性、带有每种颜色覆盖区域的调色板、单个元素的颜色和大小以及布局和样式的结构化描述。当有人要求“从这张截图中提取颜色”、“从这张照片中获取调色板”、“将我的
-  CSS 与此模型匹配”、“什么”时使用
+  把图片转成可量化的事实：文件属性、各颜色覆盖面积占比、元素颜色与尺寸，以及布局和风格的文字描述，可输出 CSS 变量、Tailwind 主题或设计简报。
 examples_zh:
-  - 使用图像分析执行此任务
-  - 帮助我将图像分析应用到我当前的项目中
+  - "从这张截图里提取配色和元素尺寸，生成一份 CSS 变量"
+  - "帮我看一下这张产品图的主色调，做一份 Tailwind 主题配置"
 ---
 
 # Image Analysis

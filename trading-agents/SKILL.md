@@ -22,14 +22,12 @@ tags:
 examples:
   - Use trading agents for this task
   - Help me apply trading agents to my current project
-name_zh: 贸易代理
+name_zh: "TradingAgents 多智能体分析"
 description_zh: >-
-  TradingAgents 是一个开源多代理 LLM
-  框架，可与分析师、牛市/熊市研究员、交易员、风险和投资组合经理代理一起分析股票或加密货币行情，并返回评级交易决策。从 CLI 或 Python API 运行
-  TradingAgents、配置其 LLM 提供商和数据供应商、回溯其过去的决策时使用
+  TradingAgents 是开源的多智能体大语言模型框架，由分析师、多空研究员、交易员、风控和组合经理等角色共同分析股票或加密货币代码并给出带评级的交易决策，支持配置模型与数据源、回测历史决策以及基于 LangGraph 自建流水线。
 examples_zh:
-  - 使用交易代理来执行此任务
-  - 帮助我将贸易代理应用到我当前的项目中
+  - "用 TradingAgents 跑一次对 NVDA 的每日分析，输出交易评级"
+  - "想用本地模型降低 TradingAgents 的成本，怎么配置模型提供商？"
 ---
 
 # TradingAgents — Multi-Agent LLM Financial Trading Framework

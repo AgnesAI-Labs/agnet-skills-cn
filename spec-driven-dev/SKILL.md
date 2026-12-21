@@ -23,14 +23,12 @@ tags:
 examples:
   - Use spec driven dev for this task
   - Help me apply spec driven dev to my current project
-name_zh: 规范驱动开发
+name_zh: "规范驱动开发"
 description_zh: >-
-  在代码之前编写规范 -
-  代理创建详细的技术规范，验证它们，然后实施。当有人要求“先编写规范”、“编码前计划”、“创建技术设计文档”、“规范驱动的开发”、“Kiro
-  式开发”、“在构建之前验证我的想法”、“编写 RFC”或“创建架构”时使用
+  在编码前编写并验证详细技术规格，再按规格实现，覆盖需求提取、技术规格模板、校验清单、实现计划以及 RFC 和架构文档。
 examples_zh:
-  - 使用规范驱动的开发来完成此任务
-  - 帮助我将规范驱动的开发应用到我当前的项目中
+  - "在写代码之前先帮我写一份技术规格并验证一下"
+  - "给这个新功能写一份 RFC 和实现计划，再按规格开始编码"
 ---
 
 # Spec-Driven Development

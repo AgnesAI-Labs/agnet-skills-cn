@@ -25,12 +25,12 @@ tags:
 examples:
   - Use project skill audit for this task
   - Help me apply project skill audit to my current project
-name_zh: 项目技能审核
+name_zh: "项目技能审计"
 description_zh: >-
-  审核存储库以决定其应具有哪些代理技能：清点已存在的技能和指令文件，挖掘会话历史记录、内存、脚本和提交不断重复的过程，并返回要创建、更新、合并或淘汰的技能排名列表，每个技能都有证据支持。还说了什么应该是一个仪器
+  审计仓库现有技能与指令文件，结合会话历史、记忆、脚本和提交记录挖掘反复出现的工作流程，输出应新建、更新、合并或淘汰的技能清单及证据，并判断哪些内容更适合写成规则、钩子或脚本。
 examples_zh:
-  - 对此任务使用项目技能审核
-  - 帮助我将项目技能审核应用到我当前的项目中
+  - "看看这个项目应该有哪些技能，顺便审计现有技能是否过时"
+  - "帮我分析哪些重复手动流程应该沉淀成 agent 技能"
 ---
 
 # Project Skill Audit

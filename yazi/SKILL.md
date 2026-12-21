@@ -23,11 +23,12 @@ tags:
 examples:
   - Use yazi for this task
   - Help me apply yazi to my current project
-name_zh: Yazi 终端文件管理
-description_zh: Rust 编写的高性能异步终端文件管理器，支持文件预览、多标签、批量选择、Lua 插件及退出时切换 Shell 目录。
+name_zh: "Yazi 终端文件管理器"
+description_zh: >-
+  Yazi 是 Rust 编写的高速终端文件管理器，支持异步 I/O、文件预览、标签页、批量选择和 Lua 插件。适合安装配置 Yazi 与 ya、编写 yazi.toml 和 keymap.toml、通过 ya pkg 管理插件，以及让退出后 shell 自动跟随目录。
 examples_zh:
-  - 使用 yazi 完成此任务
-  - 帮我将 yazi 应用到当前项目
+  - "帮我在新装的 Ubuntu 上装好 Yazi，并配置退出后 shell 自动切换目录"
+  - "在 yazi.toml 里开启自然排序和隐藏文件显示，再加一个 Downloads 快捷入口"
 ---
 
 # Yazi — terminal file manager with previews and plugins

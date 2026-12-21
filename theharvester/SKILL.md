@@ -22,13 +22,12 @@ tags:
 examples:
   - Use theharvester for this task
   - Help me apply theharvester to my current project
-name_zh: 收割机
+name_zh: "theHarvester OSINT 收集"
 description_zh: >-
-  theHarvester 是一款开源 OSINT 工具，可从证书透明度日志、搜索引擎和威胁情报 API 等公共来源收集域的子域、电子邮件地址、IP 地址和
-  URL。将其用于被动参与前侦察、子域枚举、查找暴露的员工电子邮件和攻击面
+  theHarvester 是开源 OSINT 工具，从证书透明度日志、搜索引擎和威胁情报 API 等公开来源收集域名的子域名、邮箱、IP 和 URL，适用于被动侦察和授权范围内的攻击面排查。
 examples_zh:
-  - 使用 theharvester 执行此任务
-  - 帮助我将 theharvester 应用到我当前的项目中
+  - "帮我用 theHarvester 对这个域名做被动侦察，收集子域名和邮箱"
+  - "对这个已授权的目标域名做一次攻击面检查，找出暴露的员工邮箱"
 ---
 
 # theHarvester

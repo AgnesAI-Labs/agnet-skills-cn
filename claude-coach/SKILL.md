@@ -17,11 +17,12 @@ tags:
 examples:
   - Use claude coach for this task
   - Help me apply claude coach to my current project
-name_zh: Claude使用教练
-description_zh: 为用户的 Prompt 评分并在每轮对话中提供一条高阶技巧，帮助成为资深用户。
+name_zh: "Claude 使用教练"
+description_zh: >-
+  在对话中伴随式指导用户更高效地使用 Claude，激活后用 prompt_rater.py 给提示词打分，并在每轮最多给出一条相关的进阶技巧。
 examples_zh:
-  - 对当前任务启用 Claude 使用教练
-  - 帮我在当前项目中开启 Claude 使用指导
+  - "教我怎么把 Claude 用得更高效，带我入门进阶技巧"
+  - "帮我给刚才这条提示词打个分，看看哪里还能改进"
 ---
 
 # Claude Coach — Your Power-User Companion

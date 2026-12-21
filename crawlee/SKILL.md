@@ -22,14 +22,12 @@ tags:
 examples:
   - Use crawlee for this task
   - Help me apply crawlee to my current project
-name_zh: 爬行者
+name_zh: "Crawlee 网页爬虫框架"
 description_zh: >-
-  使用 Crawlee（Apify
-  的结构化网络抓取开源框架）构建可靠的网络抓取工具和爬虫。当有人要求“抓取网站”、“构建爬虫”、“Crawlee”、“大规模网页抓取”、“抓取
-  JavaScript 渲染的页面”、“使用 Playwright/Puppeteer 抓取”或“可靠地从网站提取数据”时使用。涵盖HTTP爬行，
+  用 Apify 开源的 Crawlee 构建可靠的网页爬虫，支持 HTTP 抓取与 Playwright/Puppeteer 浏览器抓取、请求队列、代理轮换、重试和数据集导出，可扩展到百万级 URL。
 examples_zh:
-  - 使用crawlee来完成此任务
-  - 帮助我将crawlee应用到我当前的项目中
+  - "用 Crawlee 写一个爬虫，抓取这个电商网站的商品名称和价格并导出 CSV"
+  - "帮我搭一个监控竞品价格的爬虫，用代理轮换处理 JavaScript 渲染的页面"
 ---
 
 # Crawlee

@@ -24,11 +24,12 @@ tags:
 examples:
   - Use provider test patterns for this task
   - Help me apply provider test patterns to my current project
-name_zh: Provider测试模式
-description_zh: 使用terraform-plugin-testing编写Provider验收测试，含状态检查、导入测试与清理器。
+name_zh: "Terraform Provider 验收测试"
+description_zh: >-
+  介绍基于 terraform-plugin-testing 和 Plugin Framework 的 Terraform provider 验收测试写法，包括 TestCase/TestStep 结构、状态与计划检查、导入测试、sweeper 清理以及临时资源测试模式。
 examples_zh:
-  - 使用 Provider 测试模式完成此任务
-  - 帮我为当前项目编写 Terraform Provider 验收测试
+  - "帮我给这个资源补验收测试，用 ConfigStateChecks 校验状态并加一个导入测试"
+  - "provider 测试里的 ExpectError 和 CheckDestroy 该怎么写"
 ---
 
 # Provider Acceptance Test Patterns

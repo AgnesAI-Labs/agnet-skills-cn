@@ -21,13 +21,12 @@ tags:
 examples:
   - Use distributed llm pretraining torchtitan for this task
   - Help me apply distributed llm pretraining torchtitan to my current project
-name_zh: TorchTitan训练
+name_zh: "TorchTitan 分布式预训练"
 description_zh: >-
-  提供基于torchtitan的PyTorch原生分布式LLM预训练方案，支持4D并行（FSDP2/TP/PP/CP）、Float8与torch.compile，可扩展至512+
-  GPU。
+  使用 PyTorch 官方的 torchtitan 进行原生分布式大语言模型预训练，支持 FSDP2、张量并行、流水线并行和上下文并行组成的 4D 并行，可从 8 卡扩展到 512 卡以上，涵盖 Float8、torch.compile 和分布式检查点。
 examples_zh:
-  - 在这个任务中使用 torchtitan 分布式预训练
-  - 帮我将 torchtitan 分布式预训练应用到当前项目中
+  - "用 torchtitan 在 8 张 H100 上预训练 Llama 3.1 8B，并开启 Float8"
+  - "怎么在 SLURM 多节点上用 torchtitan 跑 405B 模型的 4D 并行训练？"
 ---
 
 # TorchTitan - PyTorch Native Distributed LLM Pretraining

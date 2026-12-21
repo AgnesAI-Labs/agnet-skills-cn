@@ -24,14 +24,12 @@ tags:
 examples:
   - Use generative engine optimization for this task
   - Help me apply generative engine optimization to my current project
-name_zh: 生成引擎优化
+name_zh: "生成式引擎优化 GEO"
 description_zh: >-
-  审核并改进 AI 答案引擎（Google AI 概述和 AI 模式、ChatGPT
-  搜索、Perplexity、Claude、Copilot）发现和引用网站的方式。用于生成引擎优化（GEO、AEO、“AI SEO”）：“被 ChatGPT
-  引用”、“AI 爬虫是否被阻止”、“AI 概述可见性”、“llms.txt”、“AI 机器人会看到我的网站”。检查爬行器ac
+  审查并改进网站在 Google AI Overviews、ChatGPT、Perplexity 等 AI 答案引擎中的可见性与引用，检查爬虫访问、服务端渲染内容、实体标记和 llms.txt。
 examples_zh:
-  - 对此任务使用生成引擎优化
-  - 帮助我将生成式引擎优化应用到我当前的项目中
+  - "为什么我的网站在 ChatGPT 里搜不到，帮我检查 robots.txt 和 AI 爬虫权限"
+  - "给这个文档站做一次 GEO 审计，看看 AI Overviews 可见性和 llms.txt 怎么改"
 ---
 
 # Generative Engine Optimization (GEO)

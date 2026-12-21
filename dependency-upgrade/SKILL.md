@@ -16,11 +16,12 @@ tags:
 examples:
   - Use dependency upgrade for this task
   - Help me apply dependency upgrade to my current project
-name_zh: 主版本依赖升级
-description_zh: 统筹框架与库的主版本依赖升级，涵盖兼容性分析、分阶段灰度发布、破坏性变更处理与全面回归测试。
+name_zh: "主版本依赖升级"
+description_zh: >-
+  管理依赖的主版本升级，包括兼容性分析、分阶段灰度升级和全面测试，适合升级框架大版本、处理库的破坏性变更或解决依赖冲突时使用。
 examples_zh:
-  - 使用主版本依赖升级处理此任务
-  - 帮我将主版本依赖升级应用到当前项目
+  - "帮我把这个项目从 React 18 升级到 19，先分析兼容性再分阶段改。"
+  - "这个库的主版本升级有破坏性变更，帮我制定验证和回滚方案。"
 ---
 
 # Dependency Upgrade

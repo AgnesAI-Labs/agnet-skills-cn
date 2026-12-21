@@ -15,11 +15,12 @@ tags:
 examples:
   - Use roadmap communicator for this task
   - Help me apply roadmap communicator to my current project
-name_zh: 路线图沟通写作
-description_zh: 撰写产品路线图叙事、版本发布说明、Changelog 及干系人进展同步，面向高管、研发或客户清晰传达规划。
+name_zh: "路线图沟通写作"
+description_zh: >-
+  撰写路线图叙事、发布说明、变更日志和利益相关者更新，面向高管、工程师或客户清晰传达产品计划与进展，也支持从 git 历史生成变更日志。
 examples_zh:
-  - 使用路线图沟通写作完成此任务
-  - 帮我将路线图沟通写作应用到当前项目
+  - "根据这份季度计划写一份给高管看的路线图说明"
+  - "把最近的 git 提交整理成面向用户的发布说明"
 ---
 
 # Roadmap Communicator

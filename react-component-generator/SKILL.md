@@ -17,11 +17,12 @@ tags:
 examples:
   - Use react component generator for this task
   - Help me apply react component generator to my current project
-name_zh: React组件生成
-description_zh: 使用TypeScript生成规范的React组件，完善Props、Hooks与无障碍支持。
+name_zh: "React 组件生成"
+description_zh: >-
+  生成带 TypeScript 类型、合理 props、hooks 和无障碍属性的 React 组件，支持客户端组件、服务端组件和表单组件等模板。
 examples_zh:
-  - 使用React组件生成完成此任务
-  - 帮我将React组件生成应用到当前项目中
+  - "帮我生成一个带加载和错误状态的搜索输入组件，用 TypeScript 写"
+  - "把这段老的类组件改写成函数组件，并补上 aria 属性"
 ---
 
 # React Component Generator

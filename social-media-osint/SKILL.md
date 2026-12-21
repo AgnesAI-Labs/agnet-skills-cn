@@ -21,13 +21,12 @@ tags:
 examples:
   - Use social media osint for this task
   - Help me apply social media osint to my current project
-name_zh: 社交媒体 osint
+name_zh: "社媒 OSINT 情报"
 description_zh: >-
-  社交媒体 OSINT 技术和工具，用于从 Twitter/X、LinkedIn、Instagram 和 Facebook
-  的公共资料中收集情报。使用场合：调查个人或公司、查找社交足迹、跨平台关联用户名、绘制专业网络或识别员工及其公共活动。
+  利用 Sherlock、Instaloader、搜索引擎语法和 Wayback Machine 等工具，从 Twitter/X、LinkedIn、Instagram、Facebook 等公开资料中收集、关联和分析社媒情报。
 examples_zh:
-  - 使用社交媒体 osint 来完成此任务
-  - 帮助我将社交媒体 osint 应用到我当前的项目中
+  - "用 Sherlock 查一下这个用户名在哪些社交平台有账号"
+  - "帮我把这家公司高管在 LinkedIn 和 X 上的公开足迹整理成报告"
 ---
 
 # Social Media OSINT

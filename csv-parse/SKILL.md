@@ -20,13 +20,12 @@ tags:
 examples:
   - Use csv parse for this task
   - Help me apply csv parse to my current project
-name_zh: csv 解析
+name_zh: "CSV 解析处理"
 description_zh: >-
-  使用 csv 包解析和生成 CSV 文件 — 流式传输大型文件、处理自定义分隔符、转换记录、验证数据以及从对象生成 CSV
-  输出。当任务涉及数据导入/导出、ETL 管道、处理上传的 CSV 文件或生成可下载报告时使用。
+  使用 Node.js 的 csv 包解析和生成 CSV，支持流式处理大文件、自定义分隔符、记录转换、数据校验以及从对象生成 CSV 输出，适用于数据导入导出和 ETL 流程。
 examples_zh:
-  - 使用 csv 解析执行此任务
-  - 帮助我将 csv 解析应用到我当前的项目中
+  - "帮我用 csv-parse 流式读取这个 2GB 的订单 CSV 并筛选出指定日期范围"
+  - "写一个 Node 脚本把查询结果对象生成可下载的 CSV 报告，并处理字段里的逗号和引号"
 ---
 
 # csv-parse

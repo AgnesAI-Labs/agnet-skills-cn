@@ -16,11 +16,12 @@ tags:
 examples:
   - Use strategic alignment for this task
   - Help me apply strategic alignment to my current project
-name_zh: 战略对齐检查
-description_zh: 解决团队方向分散、OKR脱节及部门本位主义问题，绘制战略级联图并识别孤立目标与信息孤岛。
+name_zh: "战略对齐检查"
+description_zh: >-
+  当团队方向不一致、OKR 无法衔接或各部门各自为政时，梳理战略逐层分解路径，找出孤立目标和部门壁垒，分析沟通缺口并给出重新对齐的方案，还附带对齐评分检查脚本。
 examples_zh:
-  - 使用战略对齐检查完成此任务
-  - 帮我检查当前项目各团队目标的战略对齐度
+  - "我们的 OKR 各部门各定各的，帮我找出孤立目标和脱节的地方"
+  - "帮我检查一下公司战略从 CEO 到一线是否对齐，并给出整改建议"
 ---
 
 # Strategic Alignment Engine

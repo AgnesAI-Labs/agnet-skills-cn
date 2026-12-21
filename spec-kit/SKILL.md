@@ -25,14 +25,12 @@ tags:
 examples:
   - Use spec kit for this task
   - Help me apply spec kit to my current project
-name_zh: 规格套件
+name_zh: "Spec Kit 规范驱动工具"
 description_zh: >-
-  规范套件是 GitHub
-  的开源工具包，它将一组代理命令安装到项目中，以便编码代理根据书面规范构建功能：指定、计划、任务、实施，然后根据规范进行收敛。它还提供了用于错误修复和评估想法的可选流程。当有人要求“设置
-  Spec Kit”、“运行 spe”时使用
+  GitHub 开源的 Spec Kit 工具包，向项目安装 specify、plan、tasks、implement 等智能体命令，让编码智能体依据书面规格分步开发功能，也支持缺陷修复和想法评估流程。
 examples_zh:
-  - 使用规格套件执行此任务
-  - 帮助我将规格套件应用到我当前的项目中
+  - "在这个仓库里初始化 Spec Kit，用规范驱动开发加一个新功能"
+  - "用 Spec Kit 的缺陷修复流程，记录诊断结论后再改这个 bug"
 ---
 
 # Spec Kit — Spec-driven development commands for coding agents

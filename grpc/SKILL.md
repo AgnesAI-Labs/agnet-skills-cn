@@ -24,13 +24,12 @@ tags:
 examples:
   - Use grpc for this task
   - Help me apply grpc to my current project
-name_zh: grpc
+name_zh: "gRPC 服务开发"
 description_zh: >-
-  使用 gRPC 和 Protocol Buffers 构建高性能 RPC 服务。当用户要求创建 gRPC 服务、定义 protobuf 模式、实现流式
-  RPC、构建微服务通信、设置服务到服务调用、实现双向流、向 gRPC 添加拦截器/中间件、生成客户端存根、处理 gRPC 错误、imp 时使用
+  使用 gRPC 和 Protocol Buffers 构建高性能 RPC 服务，涵盖 proto 定义、一元与各类流式 RPC、拦截器、截止时间、元数据、健康检查、负载均衡和 gRPC-Web。
 examples_zh:
-  - 使用 grpc 执行此任务
-  - 帮助我将 grpc 应用到我当前的项目中
+  - "用 Node.js 写一个 gRPC 用户服务，包含 CRUD 和客户端流式批量导入。"
+  - "给 gRPC 服务加认证拦截器和健康检查，并用 grpcurl 测试。"
 ---
 
 # gRPC

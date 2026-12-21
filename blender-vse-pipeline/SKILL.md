@@ -20,14 +20,12 @@ tags:
 examples:
   - Use blender vse pipeline for this task
   - Help me apply blender vse pipeline to my current project
-name_zh: 搅拌机 vse 管道
+name_zh: "Blender VSE 视频剪辑自动化"
 description_zh: >-
-  使用 Python 在 Blender
-  的视频序列编辑器中自动进行视频编辑。当用户想要添加视频、图像或音频片段、创建过渡、应用效果、构建编辑时间线、批量组装素材、估计渲染时间或从命令行编写任何
-  VSE 工作流程时使用。
+  用 Python 自动化 Blender 视频序列编辑器（VSE），添加视频、图片、音频片段，制作转场特效、拼接剪辑时间线并渲染成片。
 examples_zh:
-  - 使用 Blender vse 管道来完成此任务
-  - 帮助我将 Blender vse pipeline 应用到我当前的项目中
+  - "按这份镜头清单用脚本在 Blender VSE 里自动拼出剪辑时间线"
+  - "批量给视频片段加上片头文字并渲染最终成片"
 ---
 
 # Blender VSE Pipeline

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use evidence for this task
   - Help me apply evidence to my current project
-name_zh: 证据
+name_zh: "Evidence 数据报表"
 description_zh: >-
-  Evidence 是一个 BI 框架，它通过 SQL 和 Markdown 构建交互式数据报告和仪表板，并在 Git 中以代码形式开发。在创建或编辑
-  Evidence 报告、在 Markdown 中编写 SQL 块和图表、连接仓库、运行 Evidence CLI、自托管项目或迁移较旧的 Evidence
-  项目（npm、Svelte 风格）时使用
+  使用 Evidence 基于 SQL 和 Markdown 以代码方式构建交互式数据报表和仪表板，连接数据仓库、运行 CLI 并支持自托管与旧版项目迁移。
 examples_zh:
-  - 使用此任务的证据
-  - 帮助我将证据应用到我当前的项目中
+  - "在 Evidence 项目里新增一个每周订单报表页面，用 SQL 代码块和折线图展示"
+  - "把旧的 Evidence 模板项目迁移到新版 CLI 和 Markdoc 语法"
 ---
 
 # Evidence — Code-Driven BI Reports

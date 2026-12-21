@@ -19,11 +19,12 @@ tags:
 examples:
   - Use expansion revenue finder for this task
   - Help me apply expansion revenue finder to my current project
-name_zh: 存量增购挖掘
-description_zh: 分析客户产品用量、功能缺口与团队增长，识别高潜力增购与交叉销售机会并输出转化剧本。
+name_zh: "存量客户增购挖掘"
+description_zh: >-
+  分析现有客户的产品使用、功能缺口、团队增长和行业基准，识别增购与交叉销售机会并按潜力、投入和成功率排序，生成扩展销售手册。
 examples_zh:
-  - 使用存量增购挖掘完成此任务
-  - 帮我将存量增购挖掘应用到当前项目
+  - "分析这批存量客户数据，找出最值得做增购和交叉销售的机会"
+  - "生成一份按客户逐一列出增购建议和切入时机的扩展销售手册"
 ---
 
 # Expansion Revenue Finder

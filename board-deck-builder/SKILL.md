@@ -16,11 +16,12 @@ tags:
 examples:
   - Use board deck builder for this task
   - Help me apply board deck builder to my current project
-name_zh: 董事会PPT构建
-description_zh: 整合高管团队多维视角制作董事会汇报、投资人更新或QBR材料，梳理叙事逻辑及坏消息沟通方式。
+name_zh: "董事会汇报材料构建"
+description_zh: >-
+  从 CEO、CFO、COO 等高管视角构建董事会汇报材料、投资人更新和季度经营回顾，组织叙事结构并给出坏消息的呈现方式。
 examples_zh:
-  - 使用董事会 PPT 构建完成此任务
-  - 帮我整合各方视角制作当前项目的董事会材料
+  - "我们是 A 轮公司，帮我搭一份季度董事会汇报的框架和每页要点"
+  - "这次营收没达标，帮我设计董事会材料里如实说明问题的叙述方式"
 ---
 
 # Board Deck Builder

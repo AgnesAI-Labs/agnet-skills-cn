@@ -23,13 +23,12 @@ tags:
 examples:
   - Use review swarm for this task
   - Help me apply review swarm to my current project
-name_zh: 评论群
+name_zh: "多智能体并行代码评审"
 description_zh: >-
-  使用同时运行的多个独立只读审核代理来审核差异，每个审核代理都通过一个镜头（正确性、安全性、数据、并发性、兼容性、测试）进行检查，然后根据代码检查每一项声明，并将幸存者合并到一份优先报告中。当用户说“review
-  swarm”、“review thisbranch with par”时使用
+  用多个只读评审代理并行审查同一份 diff，分别从正确性、安全、数据、并发、兼容性和测试等视角检查，再核对每条结论并合并成按优先级排序的报告。
 examples_zh:
-  - 使用评审群来完成此任务
-  - 帮助我将 review swarm 应用于我当前的项目
+  - "用多个代理并行评审我这个分支的改动，重点看安全和并发问题"
+  - "提交前帮我对这份 diff 做一次深度多视角代码评审"
 ---
 
 # Review Swarm

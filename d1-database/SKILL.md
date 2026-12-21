@@ -20,14 +20,12 @@ tags:
 examples:
   - Use d1 database for this task
   - Help me apply d1 database to my current project
-name_zh: d1 数据库
+name_zh: "Cloudflare D1 数据库"
 description_zh: >-
-  Cloudflare D1 是适用于 Cloudflare Workers 的无服务器 SQLite 数据库。当有人请求“Cloudflare
-  D1”、“边缘 SQLite”、“Workers 数据库”、“无服务器 SQL”或“D1 迁移”时使用。涵盖 Wrangler 设置、SQL
-  迁移、Worker 查询、Drizzle ORM、读取复制和限制。
+  Cloudflare D1 是面向 Workers 的无服务器 SQLite 数据库，通过绑定访问，涵盖 wrangler 配置、SQL 迁移、Worker 查询、Drizzle ORM、只读副本和容量限制，适合博客、内容站和按租户拆分的读多写少应用。
 examples_zh:
-  - 使用 d1 数据库执行此任务
-  - 帮助我将 d1 数据库应用到我当前的项目中
+  - "帮我用 wrangler 给 D1 写一个博客文章的建表迁移，并在 Worker 里查询"
+  - "把原型里的数据库层迁移到 Drizzle ORM，连接 Cloudflare D1"
 ---
 
 # Cloudflare D1

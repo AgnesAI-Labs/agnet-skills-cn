@@ -14,11 +14,12 @@ tags:
 examples:
   - Use decide for this task
   - Help me apply decide to my current project
-name_zh: 正式决策归档
-description_zh: 在创始人批准董事会备忘录后，将审议结论正式记录为长期可追溯的决策档案。
+name_zh: "创始人决策归档"
+description_zh: >-
+  在创始人批准董事会备忘录后，把决议记录为长期保留的公司决策，并将原始会议记录与已批准决策分层存储，供后续会议调用。
 examples_zh:
-  - 使用正式决策归档完成此任务
-  - 帮我将当前项目的审批结论归档为正式决策
+  - "创始人刚批准了这份董事会备忘录，帮我把它归档为正式决策。"
+  - "查一下之前归档的定价决策，确认当时的结论和保留的异议。"
 ---
 
 # /c-level-agents:decide — Log the Decision

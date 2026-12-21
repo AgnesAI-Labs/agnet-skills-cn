@@ -22,14 +22,12 @@ tags:
 examples:
   - Use electric sql for this task
   - Help me apply electric sql to my current project
-name_zh: 电动sql
+name_zh: "ElectricSQL 本地优先同步"
 description_zh: >-
-  Build local-first applications with ElectricSQL — sync Postgres data to client
-  devices in real-time.当有人要求“将数据库同步到客户端”、“本地优先应用程序”、“ElectricSQL”、“离线优先同步”、“实时
-  Postgres 同步”、“将 Postgres 同步到 SQLite”或“构建离线工作的应用程序”时使用。涵盖基于形状的同步、实时订阅、
+  使用 ElectricSQL 将 Postgres 数据实时同步到客户端设备，定义 shape 订阅数据，支持离线使用和重连后自动同步，适合本地优先应用。
 examples_zh:
-  - 使用电动 SQL 执行此任务
-  - 帮我将 electric sql 应用到我当前的项目中
+  - "用 ElectricSQL 做一个断网也能用、恢复网络后自动同步的任务管理应用"
+  - "帮我把 Postgres 里的数据实时同步到浏览器，做一个实时仪表板"
 ---
 
 # ElectricSQL

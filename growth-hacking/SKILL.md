@@ -22,13 +22,12 @@ tags:
 examples:
   - Use growth hacking for this task
   - Help me apply growth hacking to my current project
-name_zh: 增长黑客
+name_zh: "增长黑客"
 description_zh: >-
-  设计和执行增长实验以快速获取和保留用户。当任务涉及病毒循环、推荐计划、转化漏斗优化、A/B 测试策略、CAC/LTV
-  分析、产品主导的增长、激活率提高、群组分析或通过数据驱动的实验扩大用户增长时使用。覆盖全
+  设计并执行用户增长实验，覆盖激活、留存、获客、变现和推荐，包括病毒循环、漏斗优化、A/B 测试、CAC/LTV 分析和 cohort 分析。
 examples_zh:
-  - 使用增长黑客来完成此任务
-  - 帮助我将增长黑客应用到我当前的项目中
+  - "给这个 SaaS 产品设计一个带双向激励的推荐计划，并算算病毒系数。"
+  - "分析我们的注册转化漏斗，找出流失最严重的环节并提出 A/B 测试方案。"
 ---
 
 # Growth Hacking

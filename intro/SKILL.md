@@ -16,11 +16,12 @@ tags:
 examples:
   - Use intro for this task
   - Help me apply intro to my current project
-name_zh: 博客引言撰写
-description_zh: 撰写简短的 Semrush 风格博客引言，兼顾阅读预期引导、实用相关性与读者意图匹配，适合文章开头与导语。
+name_zh: "博客引言撰写"
+description_zh: >-
+  以 Semrush 风格撰写简短的博客开篇段落，结合内容旅程预告、实用性和搜索意图匹配，适用于列表文、指南、定义类文章等。
 examples_zh:
-  - 使用博客引言撰写完成此任务
-  - 帮我将博客引言撰写应用到当前项目中
+  - "给这篇「21 个最佳搜索引擎」列表文写一段吸引人的开头"
+  - "帮我的反向图片搜索教程写个导入段落"
 ---
 
 # Blog intro writer

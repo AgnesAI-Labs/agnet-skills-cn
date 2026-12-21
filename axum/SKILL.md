@@ -21,15 +21,12 @@ tags:
 examples:
   - Use axum for this task
   - Help me apply axum to my current project
-name_zh: 阿克苏姆
+name_zh: "Axum Rust Web 框架"
 description_zh: >-
-  使用 Axum 在 Rust 中构建 HTTP API 和 Web 服务，Axum 是 Tokio 团队在 Tokio、Hyper 和 Tower 之上的
-  Web 框架。当用户要求创建 Rust REST API、添加路由、提取器、JSON
-  处理程序、共享状态、中间件、错误处理、WebSockets、正常关闭或使用 Axum 进行测试，或者迁移较旧的 Axum 代码（0.6/0.7
-  路径语法）时使用
+  用 Rust 的 Axum 框架（基于 Tokio、Hyper 和 Tower）构建 HTTP API，涵盖路由、提取器、共享状态、中间件、错误处理、WebSocket 与测试。
 examples_zh:
-  - 使用 axum 执行此任务
-  - 帮助我将 axum 应用到我当前的项目中
+  - "用 Axum 写一个带 JSON 处理函数和共享状态的 Rust REST API"
+  - "帮我把这段 Axum 0.6 的路由代码升级到 0.8 写法"
 ---
 
 # Axum — Ergonomic Rust Web Framework

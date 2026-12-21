@@ -23,14 +23,12 @@ tags:
 examples:
   - Use aws dynamodb for this task
   - Help me apply aws dynamodb to my current project
-name_zh: aws dynamodb
+name_zh: "Amazon DynamoDB 数据库"
 description_zh: >-
-  Amazon DynamoDB 是完全托管的 NoSQL
-  键值和文档数据库，具有个位数毫秒的读取和写入能力。使用此技能设计具有分区和排序键的表、添加全局和本地二级索引、使用 AWS CLI 和 boto3
-  写入和查询项目、使用条件写入和事务、启用流和 TTL 以及应用 si
+  设计和管理 DynamoDB 表，包括分区键与排序键、二级索引、单表设计、条件写入、事务、Streams 与 TTL，并用 AWS CLI 或 boto3 读写查询。
 examples_zh:
-  - 使用 aws dynamodb 执行此任务
-  - 帮助我将 aws dynamodb 应用到我当前的项目
+  - "帮我给订单表设计分区键和排序键，并加一个按用户查询的 GSI"
+  - "写一个 DynamoDB 事务，库存充足时才扣减并同时创建订单"
 ---
 
 # AWS DynamoDB

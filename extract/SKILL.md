@@ -15,11 +15,12 @@ tags:
 examples:
   - Use extract for this task
   - Help me apply extract to my current project
-name_zh: 技能沉淀提取
-description_zh: 将反复出现的修复方案或模式封装为含 SKILL.md 与示例的可复用技能。
+name_zh: "技能沉淀提取"
+description_zh: >-
+  把反复出现的修复或解决方案沉淀为可复用的技能，生成 SKILL.md、参考文档和示例，并整理适用场景与替代方案。
 examples_zh:
-  - 对当前任务使用技能沉淀提取
-  - 帮我在当前项目中提取沉淀技能
+  - "把刚才这个排查内存泄漏的流程沉淀成一个可复用的技能"
+  - "这个部署问题我们遇到好几次了，帮我整理成带示例的 SKILL.md"
 ---
 
 # /si:extract — Create Skills from Patterns

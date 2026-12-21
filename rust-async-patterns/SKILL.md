@@ -17,11 +17,12 @@ tags:
 examples:
   - Use rust async patterns for this task
   - Help me apply rust async patterns to my current project
-name_zh: Rust 异步编程
-description_zh: 掌握基于 Tokio 的 Rust 异步编程、异步 Trait、错误处理与高并发任务调试。
+name_zh: "Rust 异步编程"
+description_zh: >-
+  讲解基于 Tokio 的 Rust 异步编程模式，涵盖任务、通道、流、async trait、错误处理和并发控制，适合构建异步网络服务或调试异步代码。
 examples_zh:
-  - 在当前任务中使用 Rust 异步编程模式
-  - 帮我将 Rust 异步编程模式应用到当前项目中
+  - "帮我用 Tokio 写一个并发抓取多个 URL 的异步程序"
+  - "这段 async 代码用 tokio::select! 改写并处理取消"
 ---
 
 # Rust Async Patterns

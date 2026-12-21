@@ -21,11 +21,12 @@ tags:
 examples:
   - Use marko for this task
   - Help me apply marko to my current project
-name_zh: Marko 框架
-description_zh: eBay 开源的 HTML 优先 UI 框架，支持流式 SSR、细粒度响应式及自动部分水合，涵盖新语法迁移与 Vite 配置。
+name_zh: "Marko 框架"
+description_zh: >-
+  使用 eBay 的 HTML 风格 UI 框架 Marko 开发应用，支持流式服务端渲染、细粒度响应式和自动局部水合，涵盖 .marko 组件、Marko Run 与版本升级。
 examples_zh:
-  - 使用 Marko 完成此任务
-  - 帮我将 Marko 应用到当前项目中
+  - "写一个带购物车计数器的 Marko 组件并用在页面上"
+  - "把项目从 Marko 5 升级到 Marko 6，需要改哪些写法"
 ---
 
 # Marko — HTML-First UI Framework

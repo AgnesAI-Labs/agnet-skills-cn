@@ -21,13 +21,12 @@ tags:
 examples:
   - Use solid js for this task
   - Help me apply solid js to my current project
-name_zh: 固体 js
+name_zh: "SolidJS 响应式前端"
 description_zh: >-
-  SolidJS — 没有虚拟 DOM 的细粒度反应式 UI 库。在构建高性能 UI、选择具有更好反应原语的 React 替代方案或使用 SolidStart
-  构建具有 SSR 和服务器功能的全栈应用程序时使用。涵盖 React 中的信号、效果、备忘录、存储和迁移模式。
+  SolidJS 是无虚拟 DOM 的细粒度响应式 UI 库，将 JSX 编译为真实 DOM 操作，涵盖 signals、effects、memos、stores 以及带 SSR 的 SolidStart 全栈开发。
 examples_zh:
-  - 使用 Solid js 来完成此任务
-  - 帮助我将solid js应用到我当前的项目中
+  - "帮我把这个 React 组件迁移成 SolidJS，改用 signals"
+  - "用 SolidStart 搭一个带 SSR 和路由的全栈应用"
 ---
 
 # SolidJS

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use react native architecture for this task
   - Help me apply react native architecture to my current project
-name_zh: RN 移动架构
-description_zh: 基于 Expo、路由导航、原生模块与离线同步构建生产级 React Native 跨平台移动应用架构。
+name_zh: "React Native 应用架构"
+description_zh: >-
+  使用 Expo 构建生产级 React Native 应用的架构模式，涵盖导航、状态管理、原生模块、离线同步、性能优化和移动端 CI/CD。
 examples_zh:
-  - 使用 RN 移动架构处理此任务
-  - 帮我将 RN 移动架构应用到当前项目
+  - "帮我规划一个用 Expo 的 React Native 项目目录结构和导航方案"
+  - "这个 App 要做离线优先，本地数据同步该怎么设计"
 ---
 
 # React Native Architecture

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use training llms megatron for this task
   - Help me apply training llms megatron to my current project
-name_zh: Megatron大模型
-description_zh: 基于NVIDIA Megatron-Core训练2B-462B超大语言模型，支持张量/流水线/序列/上下文/专家并行策略，实现极致GPU算力利用率。
+name_zh: "Megatron-Core 大模型训练"
+description_zh: >-
+  使用 NVIDIA Megatron-Core 训练 2B 到 462B 参数的大语言模型，配置张量并行、流水线并行、序列并行和专家并行等策略。
 examples_zh:
-  - 在这个任务中使用 Megatron 训练 LLM
-  - 帮我将 Megatron 训练 LLM 应用到当前项目中
+  - "用 Megatron-Core 配置 3D 并行来训练一个 70B 的 LLaMA 风格模型"
+  - "给 Mixtral 这类 MoE 模型设置专家并行并优化 H100 吞吐"
 ---
 
 # Megatron-Core - Large-Scale LLM Training

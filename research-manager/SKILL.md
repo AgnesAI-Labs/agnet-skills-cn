@@ -23,11 +23,12 @@ tags:
 examples:
   - Use ara research manager for this task
   - Help me apply ara research manager to my current project
-name_zh: ARA 研究溯源
-description_zh: 在编码或科研会话结束时扫描对话记录，提取决策、实验、死胡同与论断并打上人机溯源标签写入 ara/ 目录。
+name_zh: "ARA 研究过程记录"
+description_zh: >-
+  在编码或研究任务完成后扫描对话历史，提取决策、实验、失败路径、结论和启发式，带用户与 AI 溯源标签写入 ara/ 目录，留下可审计的研究演化记录。
 examples_zh:
-  - 使用 ARA 研究管理完成此任务
-  - 帮我将 ARA 研究管理应用到当前项目中
+  - "这次实验做完了，帮我把关键决策和走过的弯路记到 ara 里"
+  - "把本次研究会话的结论和探索树补录成 ARA 记录"
 ---
 
 # Live Research Project Manager (Live PM)

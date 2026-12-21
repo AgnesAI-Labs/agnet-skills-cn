@@ -22,11 +22,12 @@ tags:
 examples:
   - Use openai realtime for this task
   - Help me apply openai realtime to my current project
-name_zh: OpenAI 实时语音
-description_zh: 基于 OpenAI Realtime API 构建语音交互 Agent，通过 WebRTC、WebSocket 或 SIP 实现低延迟流式对话与打断处理。
+name_zh: "OpenAI Realtime 实时语音"
+description_zh: >-
+  使用 OpenAI Realtime API 构建语音智能体，通过 WebRTC、WebSocket 或 SIP 收发音频，支持打断、工具调用、轮次检测和临时密钥。
 examples_zh:
-  - 使用 OpenAI Realtime 处理此任务
-  - 帮我将 OpenAI Realtime 应用到当前项目中
+  - "帮我用 Realtime API 做一个语音助手，能打断并调用查天气工具。"
+  - "接入 SIP，让 Realtime 语音智能体自动接听客服电话。"
 ---
 
 # OpenAI Realtime API — Voice-Native AI Conversations

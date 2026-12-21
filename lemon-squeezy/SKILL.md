@@ -22,11 +22,12 @@ tags:
 examples:
   - Use lemon squeezy for this task
   - Help me apply lemon squeezy to my current project
-name_zh: LemonSqueezy
-description_zh: 面向软件和数字产品的全球收款平台，自动处理 VAT/销售税、发票、许可证密钥，支持 SDK 结账与 Webhook 验签。
+name_zh: "Lemon Squeezy 支付集成"
+description_zh: >-
+  Lemon Squeezy 是软件、订阅和数字产品的支付平台，作为记录商户代缴增值税与销售税、开具发票、管理许可证密钥和客户门户；该技能涵盖 SDK 创建结账、校验 webhook 签名、跟踪订阅状态和激活许可证。
 examples_zh:
-  - 使用 Lemon Squeezy 完成此任务
-  - 帮我将 Lemon Squeezy 应用到当前项目中
+  - "用 @lemonsqueezy/lemonsqueezy.js 给已登录用户生成一个订阅结账链接"
+  - "用 Express 写接口验证 Lemon Squeezy webhook 签名并更新订阅状态"
 ---
 
 # Lemon Squeezy

@@ -24,13 +24,12 @@ tags:
 examples:
   - Use a2a protocol for this task
   - Help me apply a2a protocol to my current project
-name_zh: a2a 协议
+name_zh: "A2A 智能体协议"
 description_zh: >-
-  构建 Agent2Agent (A2A) 服务器和客户端，这是一种开放协议（最初来自 Google，现在隶属于 Linux 基金会），允许来自不同框架的
-  AI 代理相互调用。当用户想要创建符合 A2A 标准的代理、构建代理卡、实现任务管理、跨框架连接代理、设置代理发现等时使用
+  基于 Linux 基金会维护的 Agent2Agent 协议构建 A2A 服务端与客户端，实现 Agent Card、任务管理、流式响应、推送通知、智能体发现与跨框架多智能体编排。适用于不同框架的 AI 智能体互相调用。
 examples_zh:
-  - 使用 a2a 协议执行此任务
-  - 帮助我将a2a协议应用到我当前的项目中
+  - "给这个客服智能体加一个 A2A 服务端，并生成标准的 Agent Card"
+  - "把 LangGraph 和 CrewAI 两边的智能体通过 A2A 协议连起来做任务编排"
 ---
 
 # A2A Protocol

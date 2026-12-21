@@ -19,11 +19,12 @@ tags:
 examples:
   - Use jev audit for this task
   - Help me apply jev audit to my current project
-name_zh: Jev 推理成本审计
-description_zh: 审计代码库中实为分类任务的 LLM 调用，输出改用 Jev 等小模型的成本与延迟优化方案。
+name_zh: "Jev 推理成本审计"
+description_zh: >-
+  审计代码库中本质是分类任务的 LLM 调用，找出可用 System One 模型替换的候选点，并产出带实测延迟和费用差值的替换方案排名表。
 examples_zh:
-  - 使用 Jev 推理成本审计完成此任务
-  - 帮我将 Jev 推理成本审计应用到当前项目
+  - "帮我们排查代码里哪些 LLM 调用其实只是分类，算一下换成 Jev 能省多少"
+  - "这个智能体循环感觉太慢，分析一下哪些调用可以改用 Jev"
 ---
 
 # Inference-cost audit

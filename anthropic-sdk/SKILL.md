@@ -22,14 +22,12 @@ tags:
 examples:
   - Use anthropic sdk for this task
   - Help me apply anthropic sdk to my current project
-name_zh: 人类sdk
+name_zh: "Anthropic SDK 调用 Claude"
 description_zh: >-
-  Anthropic SDK（Python `anthropic`、TypeScript `@anthropic-ai/sdk`）通过消息 API 调用
-  Claude 模型。当用户要求将 Claude 添加到应用程序、构建聊天机器人、流式传输 Claude 响应、为 Claude
-  提供工具（函数调用）、发送图像或 PDF、打开自适应思维、计算令牌或选择当前的 Claude 模型 ID 时使用。涵盖cli
+  Anthropic 官方 SDK（Python 的 anthropic 和 TypeScript 的 @anthropic-ai/sdk）通过 Messages API 调用 Claude 模型，覆盖流式输出、工具调用、图片与 PDF 输入、思考模式和当前模型 ID。
 examples_zh:
-  - 使用 anthropic sdk 执行此任务
-  - 帮我将anthropic sdk应用到我当前的项目中
+  - "用 Anthropic Python SDK 写一个流式输出的 Claude 聊天示例，并支持工具调用"
+  - "帮我确认现在该用哪个 Claude 模型 ID，并给客户端加上图片和 PDF 输入"
 ---
 
 # Anthropic SDK

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use ncats arax for this task
   - Help me apply ncats arax to my current project
-name_zh: ARAX 生物知识图谱
-description_zh: 查询 NCATS Translator ARAX API，执行受 Biolink 约束的生物医学知识图谱一跳与两跳关系检索。
+name_zh: "ARAX 生物知识图谱"
+description_zh: >-
+  调用 NCATS Translator 的 ARAX 生产 API，按 Biolink 类型执行受限的一跳或端点固定两跳生物医学知识图谱查询，返回带来源溯源的 TRAPI 结果，不用于推断或临床指导。
 examples_zh:
-  - 使用 ncats arax 完成此任务
-  - 帮我将 ncats arax 应用到当前项目中
+  - "用 ARAX 查询某个基因和疾病之间的一跳关系，并保留 TRAPI 溯源信息"
+  - "帮我用指定的 provider 集合在 ARAX 里做端点固定的两跳知识图谱查询"
 ---
 
 # NCATS ARAX

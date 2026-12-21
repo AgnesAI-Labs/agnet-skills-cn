@@ -18,11 +18,12 @@ tags:
 examples:
   - Use multi cloud architecture for this task
   - Help me apply multi cloud architecture to my current project
-name_zh: 多云架构设计
-description_zh: 运用决策框架跨 AWS、Azure、GCP 和 OCI 设计多云架构，避免厂商锁定并整合各云平台优势服务。
+name_zh: "多云架构设计"
+description_zh: >-
+  提供在 AWS、Azure、GCP 和 OCI 之间选择与整合服务的决策框架和架构模式，用于设计多云系统、避免厂商锁定或组合各云厂商的最佳服务。
 examples_zh:
-  - 使用多云架构设计处理此任务
-  - 帮我将多云架构设计应用到当前项目
+  - "帮我设计一个跨 AWS 和 GCP 的多云架构，避免被单一厂商锁定"
+  - "对比 AWS、Azure、GCP 的数据库服务，为这个业务选型并说明理由"
 ---
 
 # Multi-Cloud Architecture

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use cmmc readiness for this task
   - Help me apply cmmc readiness to my current project
-name_zh: CMMC 合规就绪
-description_zh: 协助国防承包商备战 CMMC 2.0 评估，依据 NIST 800-171 测算 SPRS 得分、规划 POA&M 并界定 CUI 范围。
+name_zh: "CMMC 2.0 合规就绪"
+description_zh: >-
+  帮助国防承包商准备 CMMC 2.0 Level 2 自评或 C3PAO 评估，按 NIST SP 800-171 Rev 2 核算 SPRS 分数、判断哪些缺口可放入 POA&M、跟踪整改期限并划定 CUI 资产范围。
 examples_zh:
-  - 使用 CMMC 合规就绪完成此任务
-  - 帮我将 CMMC 合规就绪应用到当前项目
+  - "按 32 CFR 170.24 权重帮我们核算这 110 项 CMMC 要求的 SPRS 分数"
+  - "整理 CUI 资产清单并划分 CMMC 资产类别，标出不能延期的缺口"
 ---
 
 # CMMC Readiness

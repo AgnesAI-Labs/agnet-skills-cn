@@ -19,11 +19,12 @@ tags:
 examples:
   - Use react aria for this task
   - Help me apply react aria to my current project
-name_zh: 反应咏叹调
-description_zh: 使用 React Aria 构建可访问的 UI 组件。在创建可访问的表单控件、实施 ARIA 模式、构建设计系统或修复可访问性问题时使用。
+name_zh: "React Aria 无障碍组件"
+description_zh: >-
+  使用 React Aria 构建无障碍 React UI 组件，提供表单控件、ARIA 模式、焦点管理、键盘导航和国际化支持，可搭配自定义样式构建设计系统。
 examples_zh:
-  - 使用 React aria 完成此任务
-  - 帮助我将 React aria 应用到我当前的项目中
+  - "用 React Aria 写一个支持键盘操作和屏幕阅读器的无障碍日期选择器"
+  - "基于 react-aria-components 搭一套自定义主题的表单组件"
 ---
 
 # React Aria

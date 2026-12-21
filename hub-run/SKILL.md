@@ -15,11 +15,12 @@ tags:
 examples:
   - Use hub run for this task
   - Help me apply hub run to my current project
-name_zh: 全流程竞优运行
-description_zh: 端到端运行完整的 AgentHub 竞争流程：初始化、基线、派生、评测与合并。
+name_zh: "AgentHub 全流程运行"
+description_zh: >-
+  一条命令跑完 AgentHub 竞优全流程，依次完成会话初始化、基线采集、派发多个智能体、等待监控、评估结果并合并胜出分支。
 examples_zh:
-  - 使用全流程竞优运行当前任务
-  - 帮我在当前项目中运行全流程竞优
+  - "用 /hub-run 端到端跑一次 AgentHub 竞优并合并胜者"
+  - "帮我启动完整的 AgentHub 流程，评估指标取测试耗时"
 ---
 
 # /hub-run — One-Shot Lifecycle

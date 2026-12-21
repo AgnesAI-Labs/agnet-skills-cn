@@ -19,13 +19,12 @@ tags:
 examples:
   - Use burp suite for this task
   - Help me apply burp suite to my current project
-name_zh: 打嗝套件
+name_zh: "Burp Suite Web 安全测试"
 description_zh: >-
-  使用 Burp Suite 测试 Web 应用程序安全性。当用户要求拦截 HTTP 流量、测试 Web 漏洞、模糊 API 端点、分析身份验证流或执行手动
-  Web 应用程序渗透测试时使用。
+  使用 PortSwigger 的 Burp Suite 进行 Web 应用安全测试，涵盖代理拦截 HTTP/HTTPS 流量、Repeater 手动改包、Intruder 参数模糊测试、Scanner 自动扫描和扩展自动化，适用于漏洞验证和渗透测试。
 examples_zh:
-  - 使用 burp 套件来完成此任务
-  - 帮助我将burp suite应用到我当前的项目中
+  - "帮我用 Burp Suite 测一下这个订单接口有没有 IDOR 越权漏洞"
+  - "在登录接口上用 Intruder 找隐藏参数并做一轮参数模糊测试"
 ---
 
 # Burp Suite

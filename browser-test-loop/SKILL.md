@@ -19,11 +19,12 @@ tags:
 examples:
   - Use browser test loop for this task
   - Help me apply browser test loop to my current project
-name_zh: 浏览器实测循环
-description_zh: 在真实浏览器中点击流程、捕获控制台错误并验证表单提交，用实测结果确认页面修复。
+name_zh: "浏览器实测验证"
+description_zh: >-
+  用 Playwright 在真实浏览器中跑通网页改动：点击流程、捕获控制台报错、验证表单提交和修复效果，以实际渲染结果为准，适用于 UI 改动需要证据或仅浏览器可复现的 bug。
 examples_zh:
-  - 使用浏览器实测循环完成此任务
-  - 帮我将浏览器实测循环应用到当前项目
+  - "在真实浏览器里测一下注册流程，确认提交表单后没有控制台报错"
+  - "这个 bug 只有浏览器里能复现，帮我写个 Playwright 脚本跑一遍并截图确认修复"
 ---
 
 # Browser Test Loop

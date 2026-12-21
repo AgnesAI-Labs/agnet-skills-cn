@@ -15,11 +15,12 @@ tags:
 examples:
   - Use post mortem for this task
   - Help me apply post mortem to my current project
-name_zh: 决策复盘评估
-description_zh: 当决策到达 90 天复盘节点或触发终止条件时使用，对照原始假设与异议评分。
+name_zh: "决策复盘评估"
+description_zh: >-
+  在决策到达 90 天复盘节点或触发止损条件时进行复盘，对照决策前写下的成功与终止标准打分，重新审视当时保留的反对意见并审计关键假设，输出复盘记录和后续行动。
 examples_zh:
-  - 对当前任务使用决策复盘评估
-  - 帮我在当前项目中应用决策复盘评估
+  - "这个决策到 90 天复盘节点了，帮我对照当初设定的标准做一次复盘"
+  - "上季度的定价调整被叫停了，帮我审计当时的假设并总结经验"
 ---
 
 # /c-level-agents:post-mortem — Honest Retrospective

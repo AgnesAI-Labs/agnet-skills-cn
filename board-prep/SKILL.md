@@ -16,11 +16,12 @@ tags:
 examples:
   - Use board prep for this task
   - Help me apply board prep to my current project
-name_zh: 董事会备战
-description_zh: 董事会、投资人沟通或融资路演前的实战演练：严查核心数据、预判尖锐提问并打磨坦诚叙事。
+name_zh: "董事会会议备战"
+description_zh: >-
+  在董事会会议、投资人更新或融资路演前做准备，把关键数字练熟、预判尖锐问题，并打磨承认弱点又不失信任的叙述。
 examples_zh:
-  - 使用董事会备战完成此任务
-  - 帮我为当前项目的董事会或融资汇报做演练
+  - "下周要开董事会，帮我把可能被追问的财务数字和刁钻问题都过一遍"
+  - "融资路演前模拟董事们的对抗性提问，帮我准备好回答"
 ---
 
 # /executive-mentor:board-prep — Board Meeting Preparation

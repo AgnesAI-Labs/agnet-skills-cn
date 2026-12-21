@@ -21,14 +21,12 @@ tags:
 examples:
   - Use clerk auth for this task
   - Help me apply clerk auth to my current project
-name_zh: 职员授权
+name_zh: "Clerk 身份认证"
 description_zh: >-
-  Clerk 是一种托管身份验证和用户管理服务，具有嵌入式 UI 组件、社交登录、电子邮件/密码、组织、RBAC 和 Webhooks。在向
-  Next.js、React 或 Express 应用程序添加登录、使用 clerkMiddleware 保护路由、设置多租户组织和角色或将 Clerk
-  用户同步到您自己的数据库时使用。
+  Clerk 是托管身份认证与用户管理服务，提供现成登录组件、社交登录、多租户组织、RBAC 和 Webhook，适用于 Next.js、React、Express 应用的登录与路由保护。
 examples_zh:
-  - 使用 clerk auth 执行此任务
-  - 帮助我将 clerk auth 应用到我当前的项目
+  - "用 Clerk 给这个 Next.js 应用加上登录，保护 /dashboard 下的所有路由"
+  - "配置 Clerk 组织角色，只允许管理员创建项目并把用户同步到 Postgres"
 ---
 
 # Clerk Authentication

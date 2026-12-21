@@ -17,11 +17,12 @@ tags:
 examples:
   - Use competitor intel agent for this task
   - Help me apply competitor intel agent to my current project
-name_zh: 竞品情报代理
-description_zh: 持续监控竞品官网、定价、内容、招聘与产品更新，保留历史轨迹并生成趋势研判报告。
+name_zh: "竞品情报监测"
+description_zh: >-
+  持续监控竞品网站、定价、内容更新、招聘动向和产品动态，生成带战略解读与趋势分析的情报报告，并保存历史记录用于长期跟踪。
 examples_zh:
-  - 使用竞品情报代理完成此任务
-  - 帮我将竞品情报代理应用到当前项目
+  - "帮我设置竞品监测，每周检查它们的定价页和招聘信息有什么变化"
+  - "对比这次抓取的竞品快照和上个月的，有哪些重要变化？"
 ---
 
 # Competitor Intelligence Agent

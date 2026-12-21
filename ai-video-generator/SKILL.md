@@ -20,13 +20,12 @@ tags:
 examples:
   - Use ai video generator for this task
   - Help me apply ai video generator to my current project
-name_zh: 人工智能视频生成器
+name_zh: "AI 短视频生成"
 description_zh: >-
-  使用 AI 生成短片视频 — 脚本编写、文本转语音旁白、素材选择、字幕生成和视频组装。使用场合：创建 TikTok/YouTube Shorts/Reels
-  内容、自动化视频制作、构建内容管道。
+  自动化生成 TikTok、YouTube Shorts 和 Reels 短视频，涵盖脚本撰写、文本转语音配音、素材库画面匹配、字幕生成和 FFmpeg 合成，适合批量内容生产。
 examples_zh:
-  - 使用人工智能视频生成器来完成此任务
-  - 帮我将人工智能视频生成器应用到我当前的项目中
+  - "帮我批量生成 5 条科技冷知识 TikTok 短视频，自动配旁白和字幕"
+  - "做一个每日财经 Shorts 的自动流水线，从选题脚本到成片一次跑完"
 ---
 
 # AI Video Generator — Short-Form Content Pipeline

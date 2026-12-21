@@ -16,11 +16,12 @@ tags:
 examples:
   - Use database schema designer for this task
   - Help me apply database schema designer to my current project
-name_zh: 表结构与ERD
-description_zh: 根据需求生成数据库 ERD 实体关系图、规范化 DDL 语句以及分步 Schema 迁移方案。
+name_zh: "表结构与 ERD"
+description_zh: >-
+  从需求出发设计关系型数据库 schema，生成规范化 DDL、Mermaid ERD、迁移步骤、TypeScript/Python 类型、种子数据和行级安全策略，支持多租户、软删除、审计追踪和版本管理。
 examples_zh:
-  - 使用表结构与 ERD 设计处理此任务
-  - 帮我将表结构与 ERD 设计应用到当前项目中
+  - "根据这个任务管理 SaaS 的需求，画出 ERD 并生成带 RLS 策略的建表语句"
+  - "给现有表结构补一份 Drizzle 迁移，加上审计字段和索引"
 ---
 
 # Database Schema Designer

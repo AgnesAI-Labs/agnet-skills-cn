@@ -20,11 +20,12 @@ tags:
 examples:
   - Use onyx ai for this task
   - Help me apply onyx ai to my current project
-name_zh: Onyx 企业 AI
-description_zh: 部署配置自托管 AI 聊天平台 Onyx，内置 RAG 与 25+ 数据连接器，连接 Confluence、Slack 与网盘文档。
+name_zh: "Onyx 企业 AI 平台"
+description_zh: >-
+  部署和配置 Onyx 自托管 AI 聊天平台，接入 Confluence、Slack、Google Drive 等 25 种以上数据源，基于 RAG 构建企业私有问答助手。
 examples_zh:
-  - 使用 Onyx AI 处理此任务
-  - 帮我将 Onyx AI 应用到当前项目中
+  - "用 Docker Compose 部署 Onyx，把公司的 Confluence 和 Slack 接进去。"
+  - "给团队搭一个私有 ChatGPT 替代品，能检索公司内部文档。"
 ---
 
 # Onyx AI

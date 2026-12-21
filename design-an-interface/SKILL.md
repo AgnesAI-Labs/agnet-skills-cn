@@ -24,13 +24,12 @@ tags:
 examples:
   - Use design an interface for this task
   - Help me apply design an interface to my current project
-name_zh: 设计界面
+name_zh: "模块接口设计"
 description_zh: >-
-  在任何实现存在之前设计模块的公共接口：首先编写调用者场景，生成具有真正不同形状的三个候选者，根据场景对每个候选者进行类型检查，根据可衡量的标准对它们进行评分并记录决策。当有人说“为这个模块设计
-  API”、“这个模块应该做什么”时使用
+  在写实现之前设计模块的公共接口：先写调用方场景，再给出三个形态差异明显的候选方案，逐个做类型检查和评分比较，并记录最终决策。
 examples_zh:
-  - 使用为此任务设计一个界面
-  - 帮助我将设计界面应用到我当前的项目中
+  - "帮我为这个通知模块设计 API，先对比几种不同的函数签名方案。"
+  - "这个函数调用起来很别扭，帮我看看接口怎么重新设计更合理。"
 ---
 
 # Design an Interface

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use knowledge base builder for this task
   - Help me apply knowledge base builder to my current project
-name_zh: 知识库构建器
-description_zh: 从工单提取FAQ、创建分步教程与脚本指南、优化搜索并追踪自助分流效果。
+name_zh: "知识库文章构建"
+description_zh: >-
+  从客服工单中识别高频问题并撰写 FAQ、分步教程和视频脚本，优化搜索可见性，跟踪自助解决率以降低工单量。
 examples_zh:
-  - 使用知识库构建器完成此任务
-  - 帮我将知识库构建器应用到当前项目中
+  - "分析这批客服工单，整理出常见问题并写成 FAQ 和分步教程"
+  - "根据这些工单写一份知识库文章，附上截图位置和视频脚本建议"
 ---
 
 # Knowledge Base Builder

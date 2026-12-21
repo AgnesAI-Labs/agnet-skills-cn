@@ -17,11 +17,12 @@ tags:
 examples:
   - Use senior data engineer for this task
   - Help me apply senior data engineer to my current project
-name_zh: 资深数据工程师
-description_zh: 构建与排障 Airflow DAG、Spark、dbt、Kafka 等 ETL/ELT 数据管道与质量校验。
+name_zh: "资深数据工程师"
+description_zh: >-
+  构建生产级数据管道，覆盖 Airflow DAG、Spark、dbt、Kafka 和 ETL/ELT 设计，以及数据质量校验、批流架构选型和故障排查。
 examples_zh:
-  - 对当前任务调用资深数据工程师
-  - 帮我在当前项目中优化数据工程管道
+  - "帮我设计一条从 Kafka 到数据仓库的实时数仓管道，并加入数据质量检查"
+  - "这个 Airflow DAG 总是超时失败，帮我排查瓶颈并优化调度"
 ---
 
 # Senior Data Engineer

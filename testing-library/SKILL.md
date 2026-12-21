@@ -22,13 +22,12 @@ tags:
 examples:
   - Use testing library for this task
   - Help me apply testing library to my current project
-name_zh: testing library
+name_zh: "Testing Library 组件测试"
 description_zh: >-
-  使用测试库测试用户与 UI 组件交互的方式 — 按角色、文本和标签而不是实现细节进行查询。当有人要求“测试 React
-  组件”、“测试库”、“以用户为中心的测试”、“测试可访问性”、“没有实现细节的测试”或“在测试中渲染和查询组件”时使用。覆盖反应
+  使用 Testing Library 从用户视角测试 UI 组件，按角色、文本和标签查询而非实现细节，覆盖 React Testing Library、用户事件、异步测试和无障碍断言。
 examples_zh:
-  - 使用测试库来完成此任务
-  - 帮助我将测试库应用到我当前的项目中
+  - "帮我用 React Testing Library 给这个表单组件写测试，按 label 查询元素"
+  - "这个组件测试依赖 test id，帮我改成基于角色和文本的查询方式"
 ---
 
 # Testing Library

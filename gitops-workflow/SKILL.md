@@ -17,11 +17,12 @@ tags:
 examples:
   - Use gitops workflow for this task
   - Help me apply gitops workflow to my current project
-name_zh: GitOps 工作流
-description_zh: 基于 ArgoCD 与 Flux 落地 GitOps 工作流，实现持续调谐的声明式 Kubernetes 自动化部署与基础设施管理。
+name_zh: "GitOps 工作流"
+description_zh: >-
+  基于 ArgoCD 或 Flux CD 实现声明式、以 Git 为源的 Kubernetes 持续交付与自动同步，遵循 OpenGitOps 原则，支持多集群、渐进式发布和密钥管理。
 examples_zh:
-  - 使用 GitOps 工作流处理此任务
-  - 帮我将 GitOps 工作流应用到当前项目
+  - "用 ArgoCD 搭一套 GitOps 流程，把应用部署从 Git 仓库自动同步到集群。"
+  - "给 Flux CD 配置自动同步策略，让 Kustomization 变更后自动应用。"
 ---
 
 # GitOps Workflow

@@ -24,14 +24,12 @@ tags:
 examples:
   - Use amqplib for this task
   - Help me apply amqplib to my current project
-name_zh: amqplib
+name_zh: "amqplib 消息队列开发"
 description_zh: >-
-  amqplib 是用于 RabbitMQ 和其他 AMQP 0-9-1 代理的 Node.js 客户端库。使用它来发布和使用来自 JavaScript 或
-  TypeScript 的消息：工作队列、主题交换、死信队列、发布者确认、手动确认、预取限制和自动重新连接。当有人要求“将 Node.js 连接到
-  RabbitMQ”、“发送
+  amqplib 是 Node.js 下的 RabbitMQ 与 AMQP 0-9-1 客户端库，用于发布和消费消息，覆盖工作队列、主题交换机、死信队列、发布确认、手动确认、预取限制和自动重连。
 examples_zh:
-  - 使用 amqplib 执行此任务
-  - 帮助我将 amqplib 应用到我当前的项目中
+  - "用 amqplib 在 Node.js 里写一个带死信队列和重试的订单任务消费者"
+  - "帮我把这个 TypeScript 消息消费者加上发布确认和断线自动重连"
 ---
 
 # amqplib

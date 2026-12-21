@@ -17,11 +17,12 @@ tags:
 examples:
   - Use datamol for this task
   - Help me apply datamol to my current project
-name_zh: Datamol 分子处理
-description_zh: 基于 RDKit 的 Python 药物发现封装，简化 SMILES 解析、描述符与构象处理。
+name_zh: "Datamol 分子处理"
+description_zh: >-
+  Datamol 是 RDKit 的 Pythonic 封装，提供简洁接口和合理默认值，适合 SMILES 解析、标准化、描述符、指纹、聚类、3D 构象生成和并行处理，返回原生 rdkit.Chem.Mol 对象。
 examples_zh:
-  - 使用 datamol 完成此任务
-  - 帮我将 datamol 应用到当前项目中
+  - "用 Datamol 解析这批 SMILES，做标准化并计算分子指纹和描述符"
+  - "对这组分子生成 3D 构象并做聚类，输出相似性分组"
 ---
 
 # Datamol Cheminformatics Skill

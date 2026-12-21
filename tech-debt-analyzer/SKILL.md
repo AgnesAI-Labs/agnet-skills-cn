@@ -22,13 +22,12 @@ tags:
 examples:
   - Use tech debt analyzer for this task
   - Help me apply tech debt analyzer to my current project
-name_zh: 技术债务分析仪
+name_zh: "技术债务影响分析"
 description_zh: >-
-  扫描代码库中的技术债务信号，并根据业务影响对它们进行优先级排序。查找 TODO/FIXME/HACK 注释、过时的依赖项、代码重复，并与 git
-  历史记录关联以识别高流失率债务热点。当有人询问技术债务、代码质量审计、重构优先级或可维护性评估时使用。三角函数
+  扫描代码库中的技术债信号，结合静态分析与 git 历史，找出 TODO/FIXME/HACK 注释、过时依赖和重复代码，并按业务影响排序高变更热点，适合制定重构优先级与可维护性评估。
 examples_zh:
-  - 使用技术债务分析器执行此任务
-  - 帮助我将技术债务分析器应用到我当前的项目中
+  - "帮我扫描这个仓库的技术债，按业务影响排出最该先重构的模块"
+  - "统计代码里的 TODO 和 FIXME，结合提交频率看看哪些文件风险最高"
 ---
 
 # Technical Debt Analyzer

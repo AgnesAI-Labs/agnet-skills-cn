@@ -20,13 +20,12 @@ tags:
 examples:
   - Use prompt engineering for this task
   - Help me apply prompt engineering to my current project
-name_zh: 提示工程
+name_zh: "提示词工程技巧"
 description_zh: >-
-  法学硕士的提示工程技术 - 零样本、少样本、思维链、ReAct 和结构化提示。在设计 AI 功能提示、提高 LLM 输出质量、构建可靠的 AI
-  管道或从语言模型获得一致的结构化响应时使用。
+  面向大语言模型的提示词工程技巧，涵盖零样本、少样本、思维链、思维树、ReAct、自洽性和结构化提示，适用于设计 AI 功能提示词和稳定获取结构化输出。
 examples_zh:
-  - 使用即时工程来完成此任务
-  - 帮助我将即时工程应用到我当前的项目中
+  - "帮我用 ReAct 模式写一个会调用工具的智能体系统提示词"
+  - "这个提示词输出总是漂移，帮我用结构化提示词改造得更稳定"
 ---
 
 # Prompt Engineering

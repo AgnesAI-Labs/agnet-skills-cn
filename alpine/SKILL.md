@@ -23,13 +23,12 @@ tags:
 examples:
   - Use alpine for this task
   - Help me apply alpine to my current project
-name_zh: 高山
+name_zh: "Alpine.js 前端交互"
 description_zh: >-
-  Alpine.js 是一个轻量级 JavaScript 框架，用于向 HTML 标记添加交互性。它通过 HTML 属性提供响应式数据、事件处理和 DOM
-  操作——就像使用声明性语法的现代 jQuery 替代品一样。
+  Alpine.js 是轻量级 JavaScript 框架，通过 x- 属性在 HTML 标记中直接添加响应式交互，无需构建步骤或单页框架，适合给服务端渲染页面增强交互，也可配合 htmx 使用。
 examples_zh:
-  - 使用 alpine 执行此任务
-  - 帮助我将 alpine 应用到我当前的项目中
+  - "用 Alpine.js 给这个服务端渲染的页面加一个可折叠菜单和表单联动"
+  - "把这个购物车组件改用 Alpine.js 的 x-data 和 Alpine.store 管理状态"
 ---
 
 # Alpine.js

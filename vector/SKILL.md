@@ -22,14 +22,12 @@ tags:
 examples:
   - Use vector for this task
   - Help me apply vector to my current project
-name_zh: 矢量
+name_zh: "Vector 可观测数据管道"
 description_zh: >-
-  Vector 是一个用 Rust 编写并由 Datadog 维护的高性能可观测数据管道。它使用 TOML 或 YAML 配置以及 VRL
-  重映射语言收集、转换和路由日志、指标和跟踪，从任何源到任何目的地。用它来替换 Logstash、Fluentd 或
-  Filebeat、过滤和采样噪声日志、存档到 S3 或写入
+  Vector 是用 Rust 编写、由 Datadog 维护的高性能可观测性数据管道，通过 TOML 或 YAML 配置和 VRL 语言采集、转换并路由日志、指标与链路数据，可替代 Logstash、Fluentd 或 Filebeat。
 examples_zh:
-  - 使用向量执行此任务
-  - 帮助我将矢量应用到我当前的项目
+  - "写一份 vector.toml，把 Node.js 服务的日志过滤采样后归档到 S3"
+  - "这段 VRL remap 转换一直报错，帮我调试并补上 vector test 单元测试"
 ---
 
 # Vector — High-Performance Observability Data Pipeline

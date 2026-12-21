@@ -22,11 +22,12 @@ tags:
 examples:
   - Use academic plotting for this task
   - Help me apply academic plotting to my current project
-name_zh: 学术论文绘图
-description_zh: 根据论文上下文与实验数据生成出版级 ML 配图，支持 Gemini 绘制架构图及 matplotlib/seaborn 统计图表。
+name_zh: "学术论文绘图"
+description_zh: >-
+  为机器学习论文生成出版级图表，根据论文段落或描述提取系统组件与关系并用 Gemini 绘制架构图，或根据实验数据自动选择图表类型并用 matplotlib/seaborn 生成数据图。适用于会议论文插图制作。
 examples_zh:
-  - 使用学术论文绘图完成此任务
-  - 帮我将学术论文绘图应用到当前项目中
+  - "根据这段方法描述，画一张模型整体架构图用于论文插图"
+  - "把这些消融实验数据做成适合 NeurIPS 排版的折线图"
 ---
 
 # Academic Plotting for ML Papers

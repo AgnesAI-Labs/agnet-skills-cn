@@ -15,11 +15,12 @@ tags:
 examples:
   - Use deeptools for this task
   - Help me apply deeptools to my current project
-name_zh: deepTools 分析
-description_zh: NGS 分析工具包，支持 BAM 转 bigWig、质控及 ChIP/RNA/ATAC-seq 热图绘制。
+name_zh: "deepTools 测序分析"
+description_zh: >-
+  面向高通量测序数据的分析工具集，支持 BAM 转 bigWig、相关性/PCA/指纹等质控分析，以及 TSS 和峰区域的热图与分布曲线，常用于 ChIP-seq、RNA-seq、ATAC-seq 可视化和归一化。
 examples_zh:
-  - 使用 deeptools 完成此任务
-  - 帮我将 deeptools 应用到当前项目中
+  - "帮我把这批 ChIP-seq 的 BAM 文件转成归一化 bigWig 并做相关性质控。"
+  - "用 deepTools 在 TSS 附近画一组样本的热图，比较处理组和对照组。"
 ---
 
 # deepTools: NGS Data Analysis Toolkit

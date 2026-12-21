@@ -20,11 +20,12 @@ tags:
 examples:
   - Use tensorboard for this task
   - Help me apply tensorboard to my current project
-name_zh: TensorBoard
-description_zh: Google的机器学习可视化工具TensorBoard，用于可视化训练指标、直方图调试、多实验对比、模型计算图展示与性能剖析。
+name_zh: "TensorBoard 训练可视化"
+description_zh: >-
+  使用 Google 的 TensorBoard 可视化训练指标、通过直方图调试模型、对比多次实验、查看模型计算图、分析性能瓶颈，并把高维嵌入投影到二维或三维空间。
 examples_zh:
-  - 在这个任务中使用 tensorboard
-  - 帮我将 tensorboard 应用到当前项目中
+  - "帮我在训练脚本里接入 TensorBoard，记录 loss 和准确率曲线"
+  - "用 TensorBoard 对比这几组超参实验，并把 embedding 投影出来看看"
 ---
 
 # TensorBoard: Visualization Toolkit for ML

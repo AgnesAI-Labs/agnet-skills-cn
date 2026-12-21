@@ -16,11 +16,12 @@ tags:
 examples:
   - Use data storytelling for this task
   - Help me apply data storytelling to my current project
-name_zh: 数据叙事呈现
-description_zh: 结合数据可视化、业务上下文与说服结构将数据转化为有影响力的叙事，适用于管理层汇报与分析报告。
+name_zh: "数据叙事"
+description_zh: >-
+  把数据分析结果转化为有说服力的叙事，结合可视化、上下文和结构设计，适合向高管汇报分析结论、制作季度业务复盘、撰写数据报告和投资者演示。
 examples_zh:
-  - 使用数据叙事呈现处理此任务
-  - 帮我将数据叙事呈现应用到当前项目
+  - "把这份季度分析整理成面向管理层的叙事型汇报，突出核心结论"
+  - "帮我写一份数据驱动的报告，让非技术读者也能看懂并接受建议"
 ---
 
 # Data Storytelling

@@ -14,11 +14,12 @@ tags:
 examples:
   - Use geopandas for this task
   - Help me apply geopandas to my current project
-name_zh: GeoPandas 分析
-description_zh: 针对 Python 中直接使用 GeoPandas 矢量数据结构与空间操作的指南及本地审计工具。
+name_zh: "GeoPandas 矢量数据分析"
+description_zh: >-
+  针对 GeoPandas 1.2.0 的 Python 矢量数据处理指南与本地审计工具，涵盖 GeoDataFrame 空间操作、CRS 与反子午线处理、几何有效性以及文件读写。
 examples_zh:
-  - 使用 geopandas 完成此任务
-  - 帮我将 geopandas 应用到当前项目中
+  - "帮我检查这个 GeoDataFrame 的几何有效性并修复无效多边形"
+  - "把这两个图层做空间连接和裁剪，注意坐标系是否一致"
 ---
 
 # GeoPandas

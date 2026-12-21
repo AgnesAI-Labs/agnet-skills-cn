@@ -17,11 +17,12 @@ tags:
 examples:
   - Use matplotlib for this task
   - Help me apply matplotlib to my current project
-name_zh: Matplotlib绘图
-description_zh: 使用 Matplotlib 创建与精细定制科学图表，支持多种新颖图形并导出 PNG/PDF/SVG 用于出版。
+name_zh: "Matplotlib 科学绘图"
+description_zh: >-
+  使用 Matplotlib 创建和定制科学图表，精细控制图形元素、多子图排版与 3D 绘图，并导出 PNG、PDF、SVG 等出版级格式。
 examples_zh:
-  - 使用 matplotlib 完成此任务
-  - 帮我将 matplotlib 应用到当前项目中
+  - "用 Matplotlib 画一张带误差棒和双纵轴的论文配图并导出为 PDF"
+  - "把四组实验结果整理成 2x2 子图面板，统一字体和配色"
 ---
 
 # Matplotlib

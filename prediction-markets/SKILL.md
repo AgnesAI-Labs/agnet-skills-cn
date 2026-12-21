@@ -21,14 +21,12 @@ tags:
 examples:
   - Use prediction markets for this task
   - Help me apply prediction markets to my current project
-name_zh: 预测市场
+name_zh: "预测市场数据分析"
 description_zh: >-
-  为预测市场构建工具和仪表板 - Polymarket、Manifold、Kalshi 和
-  Metaculus。当任务涉及获取预测市场数据、构建概率仪表板、分析市场流动性、为预测市场创建交易机器人、可视化事件概率或跟踪预测准确性时使用。涵盖 API
-  集成
+  面向 Polymarket、Kalshi、Manifold、Metaculus 等预测市场平台的数据工具，覆盖行情抓取、流动性分析、概率看板、预测准确度追踪与交易策略实现。
 examples_zh:
-  - 使用预测市场来完成此任务
-  - 帮助我将预测市场应用到我当前的项目中
+  - "帮我用 Polymarket API 拉数据做一个事件概率看板"
+  - "对比 Kalshi 和 Polymarket 上同一个事件的定价，找出可能被低估的市场"
 ---
 
 # Prediction Markets
