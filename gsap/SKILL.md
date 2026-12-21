@@ -20,13 +20,12 @@ tags:
 examples:
   - Use gsap for this task
   - Help me apply gsap to my current project
-name_zh: gsap
+name_zh: "GSAP 网页动画"
 description_zh: >-
-  GSAP 是一个 JavaScript 动画库，用于补间、时间线、滚动驱动动画 (ScrollTrigger)、SVG
-  变形和文本分割。在构建复杂的时间线、滚动链接动画、SVG 变形、文本动画或超出 CSS 功能的高性能 Web 动画时使用它。
+  GSAP 是 JavaScript 动画库，支持补间、时间线、ScrollTrigger 滚动驱动动画、SVG 变形与文字拆分，适合制作超出 CSS 能力的复杂、高性能网页动效。
 examples_zh:
-  - 使用 gsap 执行此任务
-  - 帮助我将 gsap 应用到我当前的项目中
+  - "用 GSAP 时间线做一个首页英雄区的入场动画"
+  - "在 React 项目里给滚动进入的区块加淡入效果"
 ---
 
 # GSAP

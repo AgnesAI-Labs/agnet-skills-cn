@@ -23,14 +23,12 @@ tags:
 examples:
   - Use tailwindcss for this task
   - Help me apply tailwindcss to my current project
-name_zh: 顺风CSS
+name_zh: "Tailwind CSS 样式"
 description_zh: >-
-  Tailwind CSS 是一个实用程序优先的 CSS 框架：您可以在标记中使用小类设计页面，并仅发布您使用的 CSS。涵盖 Tailwind v4（带有
-  @theme、@import“tailwindcss”、Vite 和 PostCSS 插件的 CSS 优先配置）、响应式布局、深色模式、自定义动画以及 v3
-  到 v4 重命名。当有人要求“使用 Tailwind 进行设计”时使用，
+  使用工具类优先的 CSS 框架 Tailwind CSS v4 编写页面样式，涵盖 @theme 配置、响应式布局、暗色模式、自定义动画以及 v3 到 v4 升级。
 examples_zh:
-  - 使用 tailwindcss 执行此任务
-  - 帮助我将 tailwindcss 应用到我当前的项目中
+  - "在 Vite React 项目里安装配置 Tailwind v4"
+  - "升级到 Tailwind v4 后部分类名失效了，帮我修复"
 ---
 
 # Tailwind CSS — Utility-First CSS Framework

@@ -19,13 +19,12 @@ tags:
 examples:
   - Use api versioning for this task
   - Help me apply api versioning to my current project
-name_zh: API 版本控制
+name_zh: "API 版本控制"
 description_zh: >-
-  版本 REST 和 GraphQL API。当用户要求对 API 进行版本控制、处理重大更改、实施 API 弃用、管理多个 API 版本或设计 API
-  演进策略时使用。
+  讲解 REST 与 GraphQL API 的版本控制方法，包括 URL 路径版本、向后兼容变更、废弃响应头和变更日志，以及 GraphQL 的 @deprecated 演进策略。
 examples_zh:
-  - 对此任务使用 api 版本控制
-  - 帮助我将 api 版本控制应用到我当前的项目
+  - "我想给接口加分页但不想影响老客户端，帮我设计一个向后兼容的方案"
+  - "帮我写一份 API 版本变更日志，列出哪些改动需要升级大版本"
 ---
 
 # API Versioning

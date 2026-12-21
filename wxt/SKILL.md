@@ -22,11 +22,12 @@ tags:
 examples:
   - Use wxt for this task
   - Help me apply wxt to my current project
-name_zh: WXT 浏览器扩展
-description_zh: 基于 Vite 的跨浏览器扩展开发框架，一套代码支持 Chrome、Firefox、Safari 和 Edge 的 MV3 扩展。
+name_zh: "WXT 浏览器扩展开发"
+description_zh: >-
+  使用基于 Vite 的 WXT 框架从同一套代码构建 Chrome、Firefox、Safari 和 Edge 浏览器扩展，涵盖内容脚本、后台服务、弹窗页面、存储、消息通信和发布。
 examples_zh:
-  - 使用 wxt 完成此任务
-  - 帮我将 wxt 应用到当前项目
+  - "用 WXT 和 React 写一个跨 Chrome 与 Firefox 的标签页管理扩展"
+  - "给 WXT 扩展添加内容脚本和后台 service worker 的消息通信"
 ---
 
 # WXT

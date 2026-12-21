@@ -21,14 +21,12 @@ tags:
 examples:
   - Use automatic1111 for this task
   - Help me apply automatic1111 to my current project
-name_zh: 自动1111
+name_zh: "AUTOMATIC1111 图像生成"
 description_zh: >-
-  AUTOMATIC1111 Stable Diffusion WebUI 是一个自托管浏览器界面和 REST API，用于在您自己的 GPU 上生成具有
-  Stable Diffusion 模型的图像。使用此技能安装和启动它，从脚本调用 /sdapi/v1/txt2img 和 img2img、修复、应用
-  LoRA、添加 ControlNet 等扩展或批量生成图像。
+  自托管的 Stable Diffusion 浏览器界面与 REST API，可在本地 GPU 上文生图、图生图、局部重绘、加载 LoRA 与 ControlNet 扩展，并支持批量生成。
 examples_zh:
-  - 使用automatic1111执行此任务
-  - 帮助我将automatic1111应用到我当前的项目中
+  - "帮我启动 AUTOMATIC1111 并用 sdapi 的 txt2img 接口生成一张赛博朋克城市图"
+  - "给我写个脚本批量调用 WebUI API 生成 50 张商品图"
 ---
 
 # Automatic1111 (Stable Diffusion WebUI)

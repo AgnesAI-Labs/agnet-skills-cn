@@ -26,13 +26,12 @@ tags:
 examples:
   - Use trademark clearance for this task
   - Help me apply trademark clearance to my current project
-name_zh: 商标清关
+name_zh: "商标检索筛查"
 description_zh: >-
-  在启动或提交之前筛选拟议品牌、产品或公司名称是否存在商标冲突：为 USPTO 商标搜索系统构建精确的语音和拼写变体搜索，检查 TSDR 中的每个命中，通过
-  TMview 和 WIPO 全球品牌数据库涵盖外国注册，查找未注册（普通法）使用和域名、费率
+  在上线或申请注册前筛查品牌、产品或公司名称的商标冲突，构建精确、发音和拼写变体检索 USPTO 商标库并核对 TSDR 记录，同时覆盖 TMview 与 WIPO 全球品牌库、未注册商标使用和域名，按 du Pont 混淆可能性因素评估风险并出具报告。
 examples_zh:
-  - 使用商标许可来完成此任务
-  - 帮助我为我当前的项目申请商标许可
+  - "我们想给新产品起名叫 Lightbeam，上线前帮我查一下有没有商标冲突"
+  - "帮我做一次商标 knockout 检索，评估这个名称被 USPTO 驳回的风险"
 ---
 
 # Trademark Clearance

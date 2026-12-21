@@ -23,11 +23,12 @@ tags:
 examples:
   - Use open webui for this task
   - Help me apply open webui to my current project
-name_zh: Open WebUI
-description_zh: 自托管大模型 Web 聊天界面，支持通过 Docker 或 pip 部署并对接 Ollama、vLLM、llama.cpp 及 OpenAI 兼容 API。
+name_zh: "Open WebUI 自托管聊天界面"
+description_zh: >-
+  部署和使用自托管的 Open WebUI 聊天界面，连接 Ollama 或 OpenAI 兼容后端，管理用户、知识库 RAG、自定义模型，并可通过 HTTP API 调用。
 examples_zh:
-  - 使用 Open WebUI 处理此任务
-  - 帮我将 Open WebUI 应用到当前项目中
+  - "用 Docker 部署 Open WebUI 并连上本机的 Ollama。"
+  - "通过 Open WebUI 的 API 上传这份 PDF 到知识库，再基于它提问。"
 ---
 
 # Open WebUI — Self-hosted chat interface for local and cloud models

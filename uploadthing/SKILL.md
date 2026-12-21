@@ -20,13 +20,12 @@ tags:
 examples:
   - Use uploadthing for this task
   - Help me apply uploadthing to my current project
-name_zh: 上传内容
+name_zh: "UploadThing 文件上传"
 description_zh: >-
-  使用托管文件上传和存储服务 UploadThing 将类型安全的文件上传添加到 TypeScript 应用程序。当用户要求实现文件上传、在 Next.js
-  中处理图像上传、添加拖放文件上传或集成 S3 支持的文件存储而不管理基础设施时使用。
+  在 TypeScript 应用中接入 UploadThing 托管文件上传服务，定义类型安全的文件路由、限制文件类型与大小、在 Next.js 中使用拖拽上传组件并实现服务端文件管理。
 examples_zh:
-  - 使用 uploadthing 执行此任务
-  - 帮助我将 uploadthing 应用到我当前的项目
+  - "给 Next.js 的头像上传功能加上类型校验和 2MB 大小限制"
+  - "帮我做一个支持多文件拖拽上传 PDF 的 UploadThing 组件"
 ---
 
 # UploadThing

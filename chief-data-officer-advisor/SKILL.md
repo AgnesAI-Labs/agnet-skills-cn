@@ -19,11 +19,12 @@ tags:
 examples:
   - Use chief data officer advisor for this task
   - Help me apply chief data officer advisor to my current project
-name_zh: 首席数据官顾问
-description_zh: 提供数据战略决策：客户数据训练合规审计、数仓/湖仓/数据网格选型、数据资产估值及招聘规划。
+name_zh: "首席数据官顾问"
+description_zh: >-
+  面向首席数据官的策略支持，覆盖能否用客户数据训练模型、数仓与湖仓架构选择、数据资产估值以及数据团队招聘规划。
 examples_zh:
-  - 使用首席数据官顾问完成此任务
-  - 帮我评估当前项目的数据架构与资产价值
+  - "我们打算用历史客户数据训练推荐模型，先帮我梳理数据来源和授权风险"
+  - "准备融资，帮我估算一下公司客户数据的资产价值"
 ---
 
 # Chief Data Officer Advisor

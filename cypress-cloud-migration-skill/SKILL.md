@@ -26,11 +26,12 @@ tags:
 examples:
   - Use cypress cloud migration skill for this task
   - Help me apply cypress cloud migration skill to my current project
-name_zh: Cypress云迁移
-description_zh: 将 Cypress Cloud 并行编排、录制配置及 GitHub Action 测试任务迁移至 TestMu AI。
+name_zh: "Cypress Cloud 迁移 TestMu AI"
+description_zh: >-
+  将任意语言或框架的测试自动化从 Cypress Cloud 迁移到 TestMu AI（原 LambdaTest），涵盖 --record 录制、projectId、并行分组编排、GitHub Action 录制模式以及 Test Replay 和报表分析的对应方案。
 examples_zh:
-  - 请使用 Cypress Cloud 迁移助手完成此任务
-  - 帮我将 Cypress Cloud 迁移助手应用到当前项目中
+  - "仓库现在用 Cypress Cloud 跑并行测试，帮我出一份迁移到 TestMu AI 的方案"
+  - "cypress run --record 在 TestMu AI 里对应什么配置"
 ---
 
 # Cypress Cloud to TestMu AI migration

@@ -23,14 +23,12 @@ tags:
 examples:
   - Use contrast check for this task
   - Help me apply contrast check to my current project
-name_zh: 对比检查
+name_zh: "WCAG 色彩对比度检查"
 description_zh: >-
-  计算两种颜色之间的 WCAG 2.x 对比度，根据正文、大文本和非文本 UI 部分的 AA 和 AAA
-  阈值对其进行评分，并找到最接近的通过颜色。当有人要求“检查对比度”、“此文本在此背景下可读吗”、“我们的调色板是否符合 WCAG
-  AA”、“修复低对比度文本”、“aud”时使用
+  计算两种颜色之间的 WCAG 2.x 对比度，按 AA 和 AAA 阈值评估正文、大字与非文本 UI 元素，并找出最接近的合规色值。适合检查文字可读性、审计设计令牌、修复低对比度问题或在 CI 中设置门禁。
 examples_zh:
-  - 对此任务使用对比度检查
-  - 帮助我对当前项目应用对比检查
+  - "帮我算一下 #767676 在白色背景上的 WCAG 对比度够不够 AA"
+  - "检查我们整套深色主题设计令牌的对比度，并给出最接近的合规色值"
 ---
 
 # Contrast Check

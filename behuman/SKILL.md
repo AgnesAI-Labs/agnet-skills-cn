@@ -16,11 +16,12 @@ tags:
 examples:
   - Use behuman for this task
   - Help me apply behuman to my current project
-name_zh: 拟人真诚对话
-description_zh: 以自然温暖、直接真诚的人类口吻交流，不使用清单或官腔；不适用于代码或事实查询。
+name_zh: "自然人性化回复"
+description_zh: >-
+  让 AI 像真实的人一样直接、温暖地回复，避免列表式和模棱两可的措辞，通过自我、镜像、回应三步流程去掉机械感，适用于情感支持、人生建议等非技术对话。
 examples_zh:
-  - 使用拟人真诚对话处理当前任务
-  - 帮我在当前场景中切换拟人真诚对话
+  - "别再用条目列表了，像朋友一样跟我聊聊最近失业这件事"
+  - "你说话太像机器人了，用更真实自然的语气帮我改一下这封邮件"
 ---
 
 # BeHuman — Self-Mirror Consciousness Loop

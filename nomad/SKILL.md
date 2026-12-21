@@ -21,11 +21,12 @@ tags:
 examples:
   - Use nomad for this task
   - Help me apply nomad to my current project
-name_zh: Nomad 作业编排
-description_zh: HashiCorp 工作负载编排器，使用 HCL 作业文件跨集群调度容器、虚拟机与二进制程序，支持金丝雀发布与自动扩缩容。
+name_zh: "Nomad 作业编排"
+description_zh: >-
+  HashiCorp Nomad 是工作负载编排器，用 HCL 作业文件在集群中调度容器、虚拟机和独立二进制，支持金丝雀发布、批处理与周期任务、自动扩缩容以及 Consul 服务注册和 Vault 密钥注入。
 examples_zh:
-  - 使用 Nomad 处理此任务
-  - 帮我将 Nomad 应用到当前项目中
+  - "写一个 Nomad 作业文件，用金丝雀发布把服务升级到 v1.4.3"
+  - "配置一个 Nomad 周期批处理任务，每天夜里执行备份"
 ---
 
 # Nomad

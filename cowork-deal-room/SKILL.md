@@ -17,11 +17,12 @@ tags:
 examples:
   - Use cowork deal room for this task
   - Help me apply cowork deal room to my current project
-name_zh: 交易资料室分析
-description_zh: 采用多步协作流程处理交易资料室中的合同、财务与组织架构文件，输出风险评估与谈判建议。
+name_zh: "交易资料室尽调"
+description_zh: >-
+  按 Cowork 多步协作方式处理交易资料室中的合同、财务和架构文件，从法律、财务、组织等角度产出风险评估、条款对比、关键发现和谈判建议。
 examples_zh:
-  - 使用交易资料室分析完成此任务
-  - 帮我将交易资料室分析应用到当前项目
+  - "帮我分析这个并购资料室里的合同和财务报表，出一份尽调风险报告和谈判建议"
+  - "对比资料室里几份供应商合同的条款差异，标出对我们不利的条款"
 ---
 
 # Cowork Deal Room Analyzer

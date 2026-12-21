@@ -19,11 +19,12 @@ tags:
 examples:
   - Use imaging data commons for this task
   - Help me apply imaging data commons to my current project
-name_zh: NCI 癌症影像库
-description_zh: 从 NCI 影像数据共享库检索与下载 DICOM、放射及病理 AI 数据集，支持元数据 SQL 查询。
+name_zh: "NCI 癌症影像数据查询"
+description_zh: >-
+  查询和下载美国国家癌症研究所 Imaging Data Commons 的公开癌症影像数据，支持集合发现、DICOM 下载、放射与病理 AI 数据集、元数据 SQL 查询和可视化，公开路由无需认证。
 examples_zh:
-  - 使用 imaging data commons 完成此任务
-  - 帮我将 imaging data commons 应用到当前项目中
+  - "在 IDC 里找一批肺癌 CT 影像数据集，并下载其中的 DICOM 文件"
+  - "用 SQL 查询 IDC 元数据，列出所有包含病理切片的集合"
 ---
 
 # Imaging Data Commons

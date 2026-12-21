@@ -23,13 +23,12 @@ tags:
 examples:
   - Use ssr migration for this task
   - Help me apply ssr migration to my current project
-name_zh: ssr 迁移
+name_zh: "SSR 服务端渲染迁移"
 description_zh: >-
-  使用 Next.js、Nuxt 或 Astro 将客户端渲染 (CSR) React/Vue 应用程序迁移到服务器端渲染 (SSR) 或静态站点生成
-  (SSG)。当您需要改进 SEO、减少首字节时间、修复爬虫的空白页问题或改进 Core Web Vitals 时使用。涵盖增量采用、数据获取模式、水合调试、
+  指导把客户端渲染的 React 或 Vue 单页应用渐进迁移到服务端渲染或静态生成，使用 Next.js、Nuxt 或 Astro。涵盖逐页渲染策略分类、水合不一致修复、数据获取改造与部署配置。
 examples_zh:
-  - 使用 ssr 迁移来执行此任务
-  - 帮助我将 ssr 迁移应用到我当前的项目
+  - "帮我把现有的 Vite 营销站点迁移到 Next.js，提升 SEO 和首字节时间"
+  - "这个仪表盘页面出现 hydration mismatch 报错，帮我排查修复"
 ---
 
 # SSR Migration

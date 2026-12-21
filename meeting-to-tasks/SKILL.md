@@ -18,11 +18,12 @@ tags:
 examples:
   - Use meeting to tasks for this task
   - Help me apply meeting to tasks to my current project
-name_zh: 会议转任务
-description_zh: 从会议纪要提取带负责人与截止期的行动项和隐性承诺，导出适配Linear等工具的任务。
+name_zh: "会议转任务"
+description_zh: >-
+  从会议转录中提取决策、行动项、负责人和截止日期，识别隐含承诺，并生成兼容 Linear 与 GitHub Issues 的任务文件。
 examples_zh:
-  - 使用会议转任务完成此任务
-  - 帮我将会议转任务应用到当前项目中
+  - "把这份会议记录拆成 Linear 任务，标出负责人和截止时间"
+  - "从团队周会转录里找出所有隐含承诺并生成任务清单"
 ---
 
 # Meeting to Tasks

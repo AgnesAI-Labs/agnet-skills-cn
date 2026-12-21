@@ -17,11 +17,12 @@ tags:
 examples:
   - Use marketing strategy pmm for this task
   - Help me apply marketing strategy pmm to my current project
-name_zh: 产品定位与PMM
-description_zh: 应用 April Dunford 定位法完成产品定位、ICP 梳理，并产出定位陈述、竞品作战卡与上市计划。
+name_zh: "产品营销定位与 GTM"
+description_zh: >-
+  按 April Dunford 的定位方法开展产品定位、ICP 定义、竞品对比卡和上市计划，产出定位声明、销售对战卡和发布方案。
 examples_zh:
-  - 使用产品定位与 PMM 处理此任务
-  - 帮我将产品定位与 PMM 应用到当前项目中
+  - "用 April Dunford 的方法帮我们写一份产品定位声明"
+  - "做一份竞品对比卡，再规划新版本上市的 GTM 计划"
 ---
 
 # Marketing Strategy & PMM

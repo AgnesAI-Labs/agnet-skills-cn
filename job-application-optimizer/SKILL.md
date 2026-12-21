@@ -19,11 +19,12 @@ tags:
 examples:
   - Use job application optimizer for this task
   - Help me apply job application optimizer to my current project
-name_zh: 求职申请优化
-description_zh: 对照职位描述定制简历、撰写求职信并准备针对性面试题，精准突出相关技能与经验。
+name_zh: "求职申请优化"
+description_zh: >-
+  根据职位描述优化求职材料，定制简历和求职信，并生成针对该岗位的面试问题与技能差距分析。
 examples_zh:
-  - 使用求职申请优化完成此任务
-  - 帮我将求职申请优化应用到当前项目
+  - "把这份简历按招聘启事的要求重新定制，突出相关经验"
+  - "根据这个岗位 JD 帮我准备面试问题和自我介绍"
 ---
 
 # Job Application Optimizer

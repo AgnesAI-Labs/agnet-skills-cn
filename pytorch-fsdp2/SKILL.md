@@ -21,11 +21,12 @@ tags:
 examples:
   - Use pytorch fsdp2 for this task
   - Help me apply pytorch fsdp2 to my current project
-name_zh: FSDP2分布式分片
-description_zh: 为训练脚本接入PyTorch FSDP2（fully_shard），规范初始化、分片、混合精度/卸载及分布式检查点配置，突破单卡显存限制。
+name_zh: "PyTorch FSDP2 分片训练"
+description_zh: >-
+  为 PyTorch 训练脚本接入 FSDP2（fully_shard），涵盖正确初始化、参数分片、混合精度与 offload 配置、DTensor 与 DeviceMesh 使用及分布式检查点保存。
 examples_zh:
-  - 在这个任务中使用 pytorch-fsdp2
-  - 帮我将 pytorch-fsdp2 应用到当前项目中
+  - "帮我把这个训练脚本改造成 FSDP2，用 fully_shard 做参数分片"
+  - "模型单卡放不下，帮我配置 FSDP2 的混合精度和 offload，并改用分布式检查点"
 ---
 
 # Skill: Use PyTorch FSDP2 (`fully_shard`) correctly in a training script

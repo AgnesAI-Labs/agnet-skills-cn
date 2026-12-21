@@ -20,13 +20,12 @@ tags:
 examples:
   - Use ethers js for this task
   - Help me apply ethers js to my current project
-name_zh: 以太 js
+name_zh: "ethers.js 以太坊开发"
 description_zh: >-
-  ethers.js 是一个 JavaScript/TypeScript 库，用于读取以太坊和 EVM
-  链、签署和发送交易以及调用智能合约。当用户请求连接到以太坊、读取区块链数据、发送交易、与智能合约交互或构建 dApp 前端时使用。
+  使用 ethers.js 读取以太坊及 EVM 链数据、签名发送交易、调用智能合约，或构建 dApp 前端。
 examples_zh:
-  - 使用 ethers js 完成此任务
-  - 帮助我将 ethers js 应用到我当前的项目中
+  - "用 ethers.js v6 查一下这个钱包地址的 ETH 和 USDC 余额"
+  - "监听某合约的 USDC 转入事件，收到转账时打印出来"
 ---
 
 # ethers.js

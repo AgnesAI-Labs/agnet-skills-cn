@@ -16,11 +16,12 @@ tags:
 examples:
   - Use windows builder for this task
   - Help me apply windows builder to my current project
-name_zh: Windows镜像构建
-description_zh: 使用Packer配合WinRM和PowerShell构建Windows镜像，支持AMI、Azure及VMware模板。
+name_zh: "Windows 镜像构建"
+description_zh: >-
+  使用 Packer 配合 WinRM 通信器和 PowerShell provisioner 构建 Windows 镜像，适用于制作 Windows AMI、Azure 镜像或 VMware 模板。
 examples_zh:
-  - 使用 Windows 镜像构建完成此任务
-  - 帮我为当前项目构建 Windows 系统镜像
+  - "用 Packer 写一个 Windows Server AMI 构建模板并安装软件"
+  - "构建 Azure Windows 镜像时 WinRM 连接超时，帮我排查配置"
 ---
 
 # Windows Builder

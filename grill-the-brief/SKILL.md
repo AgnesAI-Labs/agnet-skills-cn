@@ -18,11 +18,12 @@ tags:
 examples:
   - Use grill the brief for this task
   - Help me apply grill the brief to my current project
-name_zh: 需求深度拷问
-description_zh: 在动手写代码前针对模糊需求展开追问，厘清歧义、边界条件与核心目标，避免返工。
+name_zh: "需求拷问澄清"
+description_zh: >-
+  在动手开发前拷问模糊的需求，一次性提出 3 到 6 个真正影响实现的关键问题并给出默认假设，避免因理解偏差造成返工。
 examples_zh:
-  - 使用需求深度拷问完成此任务
-  - 帮我将需求深度拷问应用到当前项目
+  - "我想做一个团队协作工具，先帮我拷问一下需求，别急着写代码。"
+  - "这个需求描述有点模糊，把会影响实现的问题一次性列出来。"
 ---
 
 # Grill the Brief

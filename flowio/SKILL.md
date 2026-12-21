@@ -17,11 +17,12 @@ tags:
 examples:
   - Use flowio for this task
   - Help me apply flowio to my current project
-name_zh: FlowIO 数据读写
-description_zh: 使用 FlowIO 读取、检查与写入 FCS 2.0/3.0/3.1 流式细胞术标准文件。
+name_zh: "FlowIO FCS 文件读写"
+description_zh: >-
+  用 FlowIO 读写流式细胞术标准 FCS 2.0、3.0、3.1 文件，支持查看 HEADER、TEXT 和通道元数据、以 NumPy 数组提取事件数据、处理多数据集文件、导出表格和创建 FCS 3.1 文件。
 examples_zh:
-  - 使用 flowio 完成此任务
-  - 帮我将 flowio 应用到当前项目中
+  - "帮我读取这个 FCS 文件的通道元数据并把事件数据导出成表格"
+  - "这个 FCS 3.1 文件里有多个数据集，怎么逐个检查并提取"
 ---
 
 # FlowIO

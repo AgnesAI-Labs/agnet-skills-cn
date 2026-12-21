@@ -21,13 +21,12 @@ tags:
 examples:
   - Use artillery for this task
   - Help me apply artillery to my current project
-name_zh: 火炮
+name_zh: "Artillery 负载测试"
 description_zh: >-
-  当用户想要使用基于 YAML 的场景定义的 Artillery 执行负载测试或性能测试时。当用户提及“大炮”、“YAML 负载测试”、“WebSocket
-  测试”、“Socket.io 负载测试”、“基于场景的负载测试”或“大炮运行”时也可使用。对于基于 JavaScript 的负载测试，请参阅 k6。
+  使用 Artillery 编写 YAML 场景定义进行负载和性能测试，支持 HTTP API、WebSocket、Socket.io、gRPC 以及自定义 JavaScript 流程，并生成 HTML 报告和集成 CI。
 examples_zh:
-  - 使用火炮来完成此任务
-  - 帮助我将大炮应用到我当前的项目中
+  - "帮我写一个 Artillery YAML 压测脚本，模拟 100 用户逐步下单的流程"
+  - "给这个 Socket.io 聊天服务做负载测试，并生成 HTML 报告"
 ---
 
 # Artillery

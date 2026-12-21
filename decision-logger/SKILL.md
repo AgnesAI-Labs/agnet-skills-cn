@@ -16,11 +16,12 @@ tags:
 examples:
   - Use decision logger for this task
   - Help me apply decision logger to my current project
-name_zh: 决策记录追踪
-description_zh: 记录董事会决议、回顾历史决策并追踪逾期行动项，使用decision_tracker.py分离原始记录与正式决议。
+name_zh: "决策日志管理"
+description_zh: >-
+  董事会会议后记录决策、回顾历史决议或检查逾期行动项，借助 decision_tracker.py 将原始会议记录与已批准决策分开管理。
 examples_zh:
-  - 使用决策记录追踪完成此任务
-  - 帮我记录并追踪当前项目的关键决策与待办事项
+  - "把今天董事会通过的决议记进决策日志，并列出待办行动项。"
+  - "帮我查一下有哪些逾期的决策行动项还没完成。"
 ---
 
 # Decision Logger

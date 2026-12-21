@@ -20,13 +20,12 @@ tags:
 examples:
   - Use building spec for this task
   - Help me apply building spec to my current project
-name_zh: 建筑规格
+name_zh: "建筑规格文件应用"
 description_zh: >-
-  在生成任何建筑元素之前，读取并应用特定于项目的 BUILDING_SPEC.md 或 DIMENSIONS.md 文件。使用场合：生成平面图、3D
-  建筑或项目已定义自定义尺寸、房间要求或设计标准的任何空间设计。
+  在生成平面图、3D 建筑或任何空间设计前，查找并解析项目根目录的 BUILDING_SPEC.md 或 DIMENSIONS.md，将自定义的层高、墙厚、门窗尺寸和房间要求等约束应用到生成结果中并逐项校验。
 examples_zh:
-  - 使用建筑规范执行此任务
-  - 帮助我将建筑规范应用到我当前的项目中
+  - "生成这栋住宅的平面图前，先读取项目里的 BUILDING_SPEC.md 并按规格来"
+  - "帮我检查刚生成的 3D 建筑模型，层高和墙厚是否符合 DIMENSIONS.md"
 ---
 
 # Building Spec

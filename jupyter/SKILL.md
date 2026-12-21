@@ -21,13 +21,12 @@ tags:
 examples:
   - Use jupyter for this task
   - Help me apply jupyter to my current project
-name_zh: jupyter
+name_zh: "Jupyter 笔记本"
 description_zh: >-
-  使用 Jupyter
-  笔记本协助交互式数据分析、可视化和可重复研究。在构建将代码与丰富输出相结合的笔记本、管理内核、转换为报告或参数化笔记本以进行批量执行时使用。触发词：jupyter、notebook、jupyterlab、ipynb、nbconvert、papermill。
+  使用 Jupyter 笔记本进行交互式数据分析、可视化和可复现研究，支持多内核、富输出、nbconvert 报告转换和 papermill 参数化批量执行。
 examples_zh:
-  - 使用 jupyter 执行此任务
-  - 帮助我将 jupyter 应用到我当前的项目中
+  - "帮我建一个分析销售数据的 Jupyter 笔记本，画出趋势图"
+  - "用 papermill 把这份周报笔记本参数化，每周自动生成"
 ---
 
 # Jupyter

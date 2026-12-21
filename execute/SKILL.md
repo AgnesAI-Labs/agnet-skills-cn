@@ -14,11 +14,12 @@ tags:
 examples:
   - Use execute for this task
   - Help me apply execute to my current project
-name_zh: 90天执行规划
-description_zh: 将已批准的决策转化为包含每周里程碑和明确责任人的90天落地执行计划。
+name_zh: "90 天执行规划"
+description_zh: >-
+  将已批准的决策拆解为 90 天执行计划，包含 3 到 6 条工作流、每周里程碑、负责人和检查节奏，并附风险清单。
 examples_zh:
-  - 使用 90 天执行规划完成此任务
-  - 帮我将当前项目的决策拆解为 90 天执行计划
+  - "把这个已批准的决策拆成 90 天计划，列出每周里程碑和负责人"
+  - "根据决定记录帮我生成执行计划，并标明 30/60/90 天的检查点"
 ---
 
 # /c-level-agents:execute — 90-Day Execution Plan

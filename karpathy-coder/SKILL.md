@@ -21,11 +21,12 @@ tags:
 examples:
   - Use karpathy coder for this task
   - Help me apply karpathy coder to my current project
-name_zh: 极简编码审查
-description_zh: 基于 Karpathy 四原则检查代码 Diff 中的隐含假设、过度抽象、非精准改动与未验证目标。
+name_zh: "Karpathy 极简编码审查"
+description_zh: >-
+  依据 Andrej Karpathy 的四条原则审查代码差异，识别隐含假设、多余抽象、非手术式改动和未验证目标，附带检测脚本、审查代理与 pre-commit 钩子。
 examples_zh:
-  - 使用极简编码审查处理此任务
-  - 帮我将极简编码审查应用到当前项目中
+  - "提交前帮我按 Karpathy 原则检查这次 diff，看有没有过度设计和多余抽象"
+  - "这段代码我是不是写复杂了？用四条原则审一下并给出精简建议"
 ---
 
 # Karpathy Coder — Active Coding Discipline

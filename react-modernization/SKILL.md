@@ -16,11 +16,12 @@ tags:
 examples:
   - Use react modernization for this task
   - Help me apply react modernization to my current project
-name_zh: React 现代化
-description_zh: 将 React 应用升级至最新版本，把 Class 组件迁移为 Hooks 并引入并发特性以完成代码库现代化改造。
+name_zh: "React 现代化升级"
+description_zh: >-
+  升级 React 应用版本、将类组件迁移到 hooks、采用并发特性，涵盖 React 16 到 19 的破坏性变更、状态管理改造和 codemod 自动化迁移。
 examples_zh:
-  - 使用 React 现代化处理此任务
-  - 帮我将 React 现代化应用到当前项目
+  - "帮我把这个 React 16 项目升级到 React 19，并处理破坏性变更"
+  - "这些类组件帮我迁移成函数组件加 hooks"
 ---
 
 # React Modernization

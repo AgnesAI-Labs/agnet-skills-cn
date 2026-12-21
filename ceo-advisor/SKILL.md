@@ -16,11 +16,12 @@ tags:
 examples:
   - Use ceo advisor for this task
   - Help me apply ceo advisor to my current project
-name_zh: CEO战略顾问
-description_zh: 为CEO与创始人提供公司级决策建议：董事会关系、融资或降本、战略押注、组织架构与企业文化。
+name_zh: "CEO 战略顾问"
+description_zh: >-
+  面向 CEO 和创始人的公司经营决策建议，涵盖董事会与投资人关系、融资或收缩、战略押注、组织与文化等议题。
 examples_zh:
-  - 使用 CEO 战略顾问完成此任务
-  - 帮我从 CEO 视角评估当前项目的战略决策
+  - "董事会对我这季度的增长放缓有质疑，帮我梳理汇报思路"
+  - "公司现金只够撑八个月，该融资还是裁员，帮我分析一下"
 ---
 
 # CEO Advisor

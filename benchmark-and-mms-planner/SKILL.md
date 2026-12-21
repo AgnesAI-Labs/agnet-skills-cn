@@ -20,12 +20,12 @@ tags:
 examples:
   - Use benchmark and mms planner for this task
   - Help me apply benchmark and mms planner to my current project
-name_zh: 基准和 mms 规划器
+name_zh: "仿真验证与基准规划"
 description_zh: >-
-  使用制造的解决方案、规范基准问题、网格/时间细化、不确定性传播和通过/失败验收标准规划模拟代码的验证和确认活动。当代理需要证明求解器、模型或结果是可信的而不仅仅是看似合理时使用。
+  为仿真代码制定验证与确认方案，结合制造解（MMS）、标准基准算例、网格与时间步细化、不确定性传播和通过失败判据，证明求解结果可信。
 examples_zh:
-  - 使用基准测试和 mms 规划器来执行此任务
-  - 帮助我将基准测试和 mms planner 应用到我当前的项目中
+  - "我在写一个 CFD 求解器，帮我设计一套制造解测试和网格收敛验证计划"
+  - "给这个热传导仿真案例制定基准算例和验收判据"
 ---
 
 # Benchmark And MMS Planner

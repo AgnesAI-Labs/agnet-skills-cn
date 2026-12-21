@@ -22,11 +22,12 @@ tags:
 examples:
   - Use model pruning for this task
   - Help me apply model pruning to my current project
-name_zh: 大模型剪枝压缩
-description_zh: '采用 Wanda、SparseGPT 等剪枝技术压缩 LLM 并加速推理，支持 50% 稀疏度、N:M 及一次性剪枝。'
+name_zh: "大模型剪枝压缩"
+description_zh: >-
+  使用 Wanda、SparseGPT 等剪枝技术压缩大语言模型并加速推理，无需重新训练即可实现高稀疏度，涵盖非结构化与结构化剪枝、N:M 稀疏、幅度剪枝和一次性剪枝方法。
 examples_zh:
-  - 使用模型剪枝完成此任务
-  - 帮我将模型剪枝应用到当前项目中
+  - "用 Wanda 对这个 7B 模型做 50% 稀疏剪枝，不重新训练"
+  - "帮我评估 N:M 结构化剪枝能不能让这个模型在推理加速卡上更快"
 ---
 
 # Model Pruning: Compressing LLMs

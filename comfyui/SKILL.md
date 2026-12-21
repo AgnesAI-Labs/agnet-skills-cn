@@ -21,14 +21,12 @@ tags:
 examples:
   - Use comfyui for this task
   - Help me apply comfyui to my current project
-name_zh: 舒适
+name_zh: "ComfyUI 图像生成工作流"
 description_zh: >-
-  ComfyUI 是一个基于节点的界面和 HTTP 服务器，用于将稳定扩散和其他扩散模型作为图形工作流程运行。当用户要求安装 ComfyUI、通过
-  ComfyUI API 从脚本生成图像、对工作流 JSON 进行排队、添加 ControlNet 或 LoRA 节点、使用 ComfyUI-Manager
-  安装自定义节点或轮询结果并下载时使用
+  ComfyUI 是基于节点图的 Stable Diffusion 等扩散模型运行界面和 HTTP 服务，支持自定义节点、ControlNet、LoRA，可通过 API 提交工作流 JSON 并下载生成的图片。
 examples_zh:
-  - 使用 comfyui 执行此任务
-  - 帮助我将 comfyui 应用到我当前的项目中
+  - "用 ComfyUI API 跑这个工作流，批量生成 5 张不同种子的图片"
+  - "帮我在 ComfyUI 里安装 ControlNet 自定义节点，并说明模型该放哪"
 ---
 
 # ComfyUI

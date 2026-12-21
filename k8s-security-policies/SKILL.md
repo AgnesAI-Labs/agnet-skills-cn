@@ -18,11 +18,12 @@ tags:
 examples:
   - Use k8s security policies for this task
   - Help me apply k8s security policies to my current project
-name_zh: K8s 安全策略
-description_zh: 落地 NetworkPolicy、PodSecurityPolicy 与 RBAC 等 Kubernetes 安全策略，实现网络隔离与生产级集群防护。
+name_zh: "Kubernetes 安全策略"
+description_zh: >-
+  为 Kubernetes 集群配置 NetworkPolicy、Pod 安全标准、RBAC 和准入控制，实现网络隔离与最小权限访问，满足生产级安全与合规要求。
 examples_zh:
-  - 使用 K8s 安全策略处理此任务
-  - 帮我将 K8s 安全策略应用到当前项目
+  - "按 Restricted 标准给 prod 命名空间加上 Pod 安全策略"
+  - "配置 NetworkPolicy，只允许前端访问后端和 DNS"
 ---
 
 # Kubernetes Security Policies

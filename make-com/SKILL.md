@@ -22,11 +22,12 @@ tags:
 examples:
   - Use make com for this task
   - Help me apply make com to my current project
-name_zh: Make 自动化
-description_zh: 无代码可视化自动化平台 Make.com（原 Integromat），支持模块路由编排、HTTP API 调用、Webhook 触发与错误处理。
+name_zh: "Make.com 自动化流程"
+description_zh: >-
+  在 Make.com（原 Integromat）中用模块、路由、迭代器和聚合器搭建无代码可视化自动化场景，支持数据映射、HTTP 调用、Webhook 触发与错误处理。
 examples_zh:
-  - 使用 Make.com 完成此任务
-  - 帮我将 Make.com 应用到当前项目中
+  - "在 Make.com 里搭一条发票审批自动化流程"
+  - "帮我调试这个 Make 场景，为什么 Webhook 触发后数据没往下传"
 ---
 
 # Make.com — Visual Workflow Automation Platform

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use leaflet for this task
   - Help me apply leaflet to my current project
-name_zh: Leaflet 地图
-description_zh: 开源 JavaScript 交互式地图库，支持瓦片图层、标记点、弹窗、矢量图形绘制及 Web 应用地理定位集成。
+name_zh: "Leaflet 交互地图"
+description_zh: >-
+  使用开源 JavaScript 库 Leaflet.js 构建交互式地图，支持瓦片图层、标记、弹窗、矢量图形、GeoJSON 和地理定位，可在普通网页、React（react-leaflet）和 Next.js 应用中集成。
 examples_zh:
-  - 使用 Leaflet 完成此任务
-  - 帮我将 Leaflet 应用到当前项目中
+  - "在纯 HTML 页面里用 Leaflet 标出我们五个办公室的位置和弹窗介绍"
+  - "用 react-leaflet 做一个地图，点击就能落标记并带定位到我当前位置的按钮"
 ---
 
 # Leaflet — Lightweight Open-Source Maps

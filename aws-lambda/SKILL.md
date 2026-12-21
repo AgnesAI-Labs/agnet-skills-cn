@@ -22,14 +22,12 @@ tags:
 examples:
   - Use aws lambda for this task
   - Help me apply aws lambda to my current project
-name_zh: aws lambda
+name_zh: "AWS Lambda 无服务器"
 description_zh: >-
-  AWS Lambda 按需运行您的代码，无需服务器，可从零扩展到数千个并发执行，并按调用计费。使用此技能在 API Gateway、S3、SQS 或
-  DynamoDB 触发器后面的 Node.js 或 Python 中构建 Lambda 函数，使用 AWS SAM
-  定义它们，在本地部署和测试它们，或者当询问“无服务器函数”时，“L
+  用 Node.js 或 Python 编写和部署 AWS Lambda 函数，接入 API Gateway、S3、SQS、DynamoDB 等触发器，使用 AWS SAM 定义基础设施并在本地测试。
 examples_zh:
-  - 使用 aws lambda 执行此任务
-  - 帮助我将 aws lambda 应用到我当前的项目中
+  - "用 SAM 写一个处理图片上传并生成缩略图的 Lambda"
+  - "帮我排查这个 Lambda 函数的冷启动时间为什么这么长"
 ---
 
 # AWS Lambda — Serverless Functions

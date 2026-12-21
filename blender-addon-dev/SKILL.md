@@ -20,13 +20,12 @@ tags:
 examples:
   - Use blender addon dev for this task
   - Help me apply blender addon dev to my current project
-name_zh: 搅拌机插件开发
+name_zh: "Blender 插件开发"
 description_zh: >-
-  使用 Python 构建自定义 Blender 插件。当用户想要创建 Blender 附加组件、注册操作员、构建 UI
-  面板、添加自定义属性、创建菜单、打包附加组件以进行分发或使用自定义工具和工作流程扩展 Blender 时使用。
+  用 Python 开发 Blender 插件，涵盖自定义操作器、UI 面板、属性、菜单与快捷键，以及 Blender 4.2 以上扩展的打包发布。
 examples_zh:
-  - 使用搅拌机插件开发来完成此任务
-  - 帮助我将搅拌机插件开发应用到我当前的项目中
+  - "帮我写一个 Blender 插件，加一个批量导出 FBX 的菜单按钮"
+  - "用 Python 创建一个带参数的 UI 面板来自定义物体重命名"
 ---
 
 # Blender Add-on Development

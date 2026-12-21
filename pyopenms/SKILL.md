@@ -17,11 +17,12 @@ tags:
 examples:
   - Use pyopenms for this task
   - Help me apply pyopenms to my current project
-name_zh: pyOpenMS 分析
-description_zh: 使用 pyOpenMS 处理蛋白质组学与代谢组学质谱数据，支持特征检测、肽段鉴定与 LC-MS/MS 流水线。
+name_zh: "pyOpenMS 质谱分析"
+description_zh: >-
+  使用 pyOpenMS 处理质谱数据，支持蛋白质组学和代谢组学流程，包括特征检测、肽段与蛋白鉴定、无标记定量、加合物注释以及完整的 LC-MS/MS 分析管线。
 examples_zh:
-  - 使用 pyopenms 完成此任务
-  - 帮我将 pyopenms 应用到当前项目中
+  - "用 pyOpenMS 处理这批 mzML 文件，做特征检测和无标记定量"
+  - "帮我用 pyOpenMS 跑一个完整的 LC-MS/MS 肽段鉴定流程并检查结果置信度"
 ---
 
 # PyOpenMS

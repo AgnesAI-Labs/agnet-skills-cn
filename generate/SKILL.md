@@ -14,11 +14,12 @@ tags:
 examples:
   - Use generate for this task
   - Help me apply generate to my current project
-name_zh: E2E测试生成
-description_zh: 为指定页面、组件或功能编写 Playwright 端到端（E2E）测试用例。
+name_zh: "Playwright E2E 测试生成"
+description_zh: >-
+  根据用户故事、URL、组件路径或功能描述生成生产级 Playwright 端到端测试，并遵循项目已有的测试配置和夹具约定。
 examples_zh:
-  - 使用 E2E 测试生成完成当前任务
-  - 帮我在当前项目中生成 E2E 测试
+  - "给结账流程写一组 Playwright 端到端测试，覆盖成功支付和优惠码失败"
+  - "给 UserProfile 组件生成测试，先看看现有测试的写法保持风格一致"
 ---
 
 # Generate Playwright Tests

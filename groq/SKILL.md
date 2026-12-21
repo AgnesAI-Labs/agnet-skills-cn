@@ -21,13 +21,12 @@ tags:
 examples:
   - Use groq for this task
   - Help me apply groq to my current project
-name_zh: groq
+name_zh: "Groq 推理 API"
 description_zh: >-
-  Groq 的专家指南，LLM 推理平台提供最快的令牌生成速度，由定制 LPU（语言处理单元）硬件提供支持。帮助开发人员将 Groq 的 API
-  集成到延迟很重要的实时 AI 应用程序（聊天机器人、代码完成和流响应）。
+  接入 Groq 大语言模型推理平台，利用其 LPU 硬件实现低延迟的流式生成，涵盖聊天补全、JSON 结构化输出、Whisper 语音转录和模型选择。
 examples_zh:
-  - 使用 groq 执行此任务
-  - 帮助我将 groq 应用到我当前的项目中
+  - "把 Groq API 接进聊天应用，实现低延迟的流式回复。"
+  - "用 Groq 的 Whisper 接口转写这段音频，并让模型返回 JSON 结构化结果。"
 ---
 
 # Groq — Ultra-Fast LLM Inference

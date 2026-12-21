@@ -16,11 +16,12 @@ tags:
 examples:
   - Use polars for this task
   - Help me apply polars to my current project
-name_zh: Polars 高性能数据框
-description_zh: 高性能 Python DataFrame 库，支持惰性查询优化、并行流式处理、Arrow 互通及 pandas 迁移。
+name_zh: "Polars 高性能数据框"
+description_zh: >-
+  高性能列式 DataFrame 库，面向 Python ETL、数据分析与 pandas 迁移，支持表达式 API、惰性查询优化、并行执行、流式外存处理、Arrow 互操作以及可选的 GPU 加速。
 examples_zh:
-  - 使用 polars 完成此任务
-  - 帮我将 polars 应用到当前项目中
+  - "帮我把这段 pandas 代码迁移成 Polars，并用 lazy 模式优化查询"
+  - "用 Polars 流式处理这个 50GB 的 CSV，做分组聚合和窗口计算"
 ---
 
 # Polars

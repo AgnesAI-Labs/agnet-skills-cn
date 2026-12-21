@@ -17,11 +17,12 @@ tags:
 examples:
   - Use istio traffic management for this task
   - Help me apply istio traffic management to my current project
-name_zh: Istio 流量管理
-description_zh: 配置 Istio 服务网格流量治理策略，涵盖路由分发、负载均衡、熔断器与金丝雀渐进式发布。
+name_zh: "Istio 流量管理"
+description_zh: >-
+  配置 Istio 流量管理，包括服务路由、负载均衡、熔断、重试超时、流量镜像、故障注入和金丝雀发布。
 examples_zh:
-  - 使用 Istio 流量管理处理此任务
-  - 帮我将 Istio 流量管理应用到当前项目
+  - "帮我给订单服务配置 Istio 金丝雀发布，先切 10% 流量"
+  - "给这个微服务加上超时、重试和熔断策略"
 ---
 
 # Istio Traffic Management

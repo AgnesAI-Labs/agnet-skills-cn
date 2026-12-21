@@ -15,11 +15,12 @@ tags:
 examples:
   - Use ar run for this task
   - Help me apply ar run to my current project
-name_zh: 单轮自动研究
-description_zh: 手动执行一轮自动研究迭代：修改代码或配置、评测指标，保留改进或丢弃回退。
+name_zh: "单轮自动研究执行"
+description_zh: >-
+  通过 /ar-run 执行一轮手动自动研究迭代，回顾历史结果后只做一次修改、提交并评估，决定保留或丢弃，并根据轮次逐步提升探索策略。
 examples_zh:
-  - 使用单轮自动研究处理当前任务
-  - 帮我在当前项目中运行一轮自动研究
+  - "帮我跑一轮自动研究迭代，基于历史结果提出一个改动并评估效果"
+  - "对这个推荐模型做一次单轮实验，修改后提交看看指标有没有提升"
 ---
 
 # /ar-run — Single Experiment Iteration

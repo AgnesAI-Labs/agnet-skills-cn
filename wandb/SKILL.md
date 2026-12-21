@@ -22,11 +22,12 @@ tags:
 examples:
   - Use wandb for this task
   - Help me apply wandb to my current project
-name_zh: W&B 实验追踪
-description_zh: Weights & Biases 机器学习实验追踪与优化平台，用于记录指标、可视化训练过程、超参数调优及版本管理。
+name_zh: "W&B 实验追踪"
+description_zh: >-
+  使用 Weights & Biases 平台跟踪机器学习实验，记录训练配置、指标、系统资源和媒体文件，比较不同运行，进行超参数搜索，并对数据集和模型做版本管理。
 examples_zh:
-  - 使用 wandb 完成此任务
-  - 帮我将 wandb 应用到当前项目
+  - "给现有的 PyTorch 训练脚本接入 wandb，记录 loss 和系统资源指标"
+  - "帮我配置一个超参数 sweep，自动搜索学习率和 batch size 的最优组合"
 ---
 
 # Weights & Biases (W&B)

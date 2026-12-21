@@ -21,13 +21,12 @@ tags:
 examples:
   - Use koyeb for this task
   - Help me apply koyeb to my current project
-name_zh: 科耶布
+name_zh: "Koyeb 无服务器部署"
 description_zh: >-
-  Koyeb 是一个无服务器云平台，可从 Git 存储库或 Docker 映像运行 Web 服务、工作人员和数据库，并具有自动扩展、多区域部署和托管
-  Postgres 功能。当用户要求将应用程序部署到 Koyeb、使用 koyeb CLI、设置机密和环境变量、添加运行状况检查、自定义域或扩展服务时使用
+  在 Koyeb 无服务器云平台从 Git 仓库或 Docker 镜像部署 Web 服务、worker 和数据库，支持自动扩缩容、多区域、密钥管理、健康检查和托管 Postgres。
 examples_zh:
-  - 使用 koyeb 执行此任务
-  - 帮助我将 koyeb 应用到我当前的项目中
+  - "用 koyeb CLI 把这个 Node API 部署上线，配置密钥和健康检查"
+  - "把这个 Koyeb 服务扩到三个区域并设置自动扩缩容范围"
 ---
 
 # Koyeb — Global Serverless Platform

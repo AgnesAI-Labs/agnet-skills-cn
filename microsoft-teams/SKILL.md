@@ -23,11 +23,12 @@ tags:
 examples:
   - Use microsoft teams for this task
   - Help me apply microsoft teams to my current project
-name_zh: Teams 集成
-description_zh: 通过 Microsoft Graph API 与 Workflows Webhook 开发 Teams 机器人、自动化消息通知、频道及会议管理。
+name_zh: "Microsoft Teams 集成"
+description_zh: >-
+  通过 Microsoft Graph API 和 Teams SDK 构建机器人、自动化工作流和消息通知，管理 Teams 频道与会议，涵盖 Workflows Webhook 等最新集成方式。
 examples_zh:
-  - 使用 Microsoft Teams 完成此任务
-  - 帮我将 Microsoft Teams 应用到当前项目中
+  - "在 Teams 里建一个部署通知机器人，通过 Workflows Webhook 推送到 DevOps 频道"
+  - "用 Graph API 自动创建团队频道并安排会议"
 ---
 
 # Microsoft Teams

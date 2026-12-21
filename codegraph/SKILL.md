@@ -24,13 +24,12 @@ tags:
 examples:
   - Use codegraph for this task
   - Help me apply codegraph to my current project
-name_zh: 代码图
+name_zh: "CodeGraph 代码知识图谱"
 description_zh: >-
-  CodeGraph 将源树索引到符号、调用和导入的本地 SQLite 知识图中，并通过 MCP 和 CLI 将其提供给编码代理。当代理刻录工具调用 grep
-  和文件读取来理解代码库时，或者当您需要调用者、被调用者、爆炸半径或符号的受影响测试时，请使用它。涵盖安装、`codegraph init`、
+  CodeGraph 用 tree-sitter 把源码索引成本地 SQLite 知识图谱，记录符号、调用和导入关系，通过 MCP 和 CLI 向编程代理提供调用方、被调用方、影响范围和受影响测试查询。
 examples_zh:
-  - 使用代码图执行此任务
-  - 帮助我将代码图应用到我当前的项目中
+  - "给这个仓库跑 codegraph 索引，查一下谁在调用 parseConfig"
+  - "用 CodeGraph 算出这次改动的影响范围，只跑受影响的测试"
 ---
 
 # CodeGraph — a local code knowledge graph for coding agents

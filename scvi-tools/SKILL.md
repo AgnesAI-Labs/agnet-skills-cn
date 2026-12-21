@@ -18,11 +18,12 @@ tags:
 examples:
   - Use scvi tools for this task
   - Help me apply scvi tools to my current project
-name_zh: scvi单细胞建模
-description_zh: 拟合单细胞组学概率模型，支持scVI批次整合、scANVI注释、totalVI、MultiVI多模态整合与后验差异表达分析。
+name_zh: "scvi-tools 单细胞建模"
+description_zh: >-
+  为单细胞组学数据拟合概率生成模型，覆盖 scVI 批次整合、scANVI 注释、totalVI CITE-seq、MultiVI RNA/ATAC 整合以及后验差异表达分析。
 examples_zh:
-  - 在这个任务中使用 scvi-tools
-  - 帮我将 scvi-tools 应用到当前项目中
+  - "用 scVI 整合这几个批次的单细胞 RNA 数据并去除批次效应"
+  - "用 scANVI 把我的参考数据集标签迁移到新样本上，并输出细胞类型注释"
 ---
 
 # scvi-tools

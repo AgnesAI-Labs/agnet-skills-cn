@@ -18,11 +18,12 @@ tags:
 examples:
   - Use gillby water for this task
   - Help me apply gillby water to my current project
-name_zh: 佛州水上出行规划
-description_zh: 依托 Gillby 海洋预报与潮汐数据规划佛罗里达划船、垂钓及海滩行程，并支持热带气旋查询。
+name_zh: "Gillby 佛州水上活动规划"
+description_zh: >-
+  基于 Gillby 的海洋预报、潮汐、沿海地点和船只数据，规划佛罗里达州的划船、钓鱼、桨板、冲浪和海滩出行，并查询活跃飓风与历史路径。
 examples_zh:
-  - 使用佛州水上出行规划完成此任务
-  - 帮我将佛州水上出行规划应用到当前项目
+  - "周六想带船从坦帕出发去钓鱼，帮我对比两个出海时段和潮汐条件"
+  - "查一下佛罗里达附近现在有没有活跃飓风，以及 2000 年以来的路径记录"
 ---
 
 # Gillby water planning

@@ -23,14 +23,12 @@ tags:
 examples:
   - Use sharepoint for this task
   - Help me apply sharepoint to my current project
-name_zh: 分享点
+name_zh: "SharePoint 集成开发"
 description_zh: >-
-  构建与 SharePoint Online 的集成，以实现文档管理、网站自动化和 Intranet 开发。当有人要求“与 SharePoint
-  集成”、“将文件上传到 SharePoint”、“管理 SharePoint 列表”、“创建 SharePoint 网站”、“自动化
-  SharePoint”、“搜索 SharePoint 文档”、“SharePoint API”或“SharePoint 权限”时使用。钴
+  构建 SharePoint Online 集成，实现文档管理、站点自动化、列表操作和内部网站开发，覆盖 Microsoft Graph API、SharePoint REST API、搜索、权限管理和 SPFx 开发。
 examples_zh:
-  - 使用共享点执行此任务
-  - 帮助我将共享点应用到我当前的项目
+  - "写个脚本每月把生成的 PDF 报告上传到 SharePoint 的 Reports 文档库"
+  - "用 SharePoint 列表搭一个项目跟踪器并配置访问权限"
 ---
 
 # SharePoint

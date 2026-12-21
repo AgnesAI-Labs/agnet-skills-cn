@@ -17,11 +17,12 @@ tags:
 examples:
   - Use schema markup for this task
   - Help me apply schema markup to my current project
-name_zh: 结构化数据标记
-description_zh: 用于处理 JSON-LD、schema.org、富媒体搜索结果或结构化数据需求，依据 Google 必填属性校验标记，避免手写遗漏。
+name_zh: "结构化数据标记"
+description_zh: >-
+  处理 JSON-LD、schema.org 结构化数据和富媒体搜索结果标记，支持审计现有标记、实现新 Schema，并按 Google 必填属性校验以避免错误。
 examples_zh:
-  - 使用结构化数据标记完成此任务
-  - 帮我将结构化数据标记应用到当前项目
+  - "给这个产品页添加 Product 类型的 JSON-LD 结构化数据"
+  - "检查我网站现有的 schema 标记有没有 Google 富结果要求的错误"
 ---
 
 # Schema Markup Implementation

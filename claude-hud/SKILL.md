@@ -20,14 +20,12 @@ tags:
 examples:
   - Use claude hud for this task
   - Help me apply claude hud to my current project
-name_zh: 克劳德·哈德
+name_zh: "Claude HUD 监控面板"
 description_zh: >-
-  Build heads-up display (HUD) dashboards for AI coding agents — show context
-  usage, active tools, running sub-agents, and task progress in
-  real-time.使用场合：监控 AI 代理活动、构建用于 AI 辅助编码的开发人员工具、为代理工作流程创建状态仪表板。
+  为 AI 编程代理构建实时 HUD 仪表板，展示上下文窗口用量、工具调用、子代理状态、任务进度和成本，可渲染在终端或网页界面。
 examples_zh:
-  - 使用 claude hud 执行此任务
-  - 帮助我将 claude hud 应用到我当前的项目中
+  - "给 Claude Code 做一个终端 HUD，实时显示上下文用量和正在运行的工具"
+  - "帮我搭一个多代理工作流监控面板，用 WebSocket 推送状态"
 ---
 
 # Claude HUD — AI Agent Dashboard

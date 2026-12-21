@@ -23,11 +23,12 @@ tags:
 examples:
   - Use postman openapi converter for this task
   - Help me apply postman openapi converter to my current project
-name_zh: OpenAPI 转集合
-description_zh: 将 YAML 或 JSON 格式的 OpenAPI 3.x/Swagger 2.0 规范转换为可导入的 Postman Collection v2.1。
+name_zh: "OpenAPI 转 Postman 集合"
+description_zh: >-
+  把 OpenAPI 3.x 或 Swagger 2.0 规范（YAML 或 JSON）转换为可直接导入的 Postman Collection v2.1 JSON，自动生成请求示例、鉴权配置和环境文件，适合已有规范文件的场景。
 examples_zh:
-  - 请使用 OpenAPI 转集合完成此任务
-  - 帮我将 OpenAPI 转集合应用到当前项目中
+  - "把这个 openapi.yaml 转成 Postman 集合并生成环境变量文件"
+  - "帮我把 Swagger 2.0 的 swagger.json 导入成 Postman 集合"
 ---
 
 # OpenAPI → Postman Collection Converter

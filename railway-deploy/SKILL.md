@@ -22,14 +22,12 @@ tags:
 examples:
   - Use railway deploy for this task
   - Help me apply railway deploy to my current project
-name_zh: 铁路部署
+name_zh: "Railway 部署"
 description_zh: >-
-  使用 Railway CLI 在 Railway 上部署和管理应用程序：项目设置、部署、服务、数据库、环境变量、日志和扩展。当用户要求部署到
-  Railway、检查部署状态、在 Railway 上设置环境变量、查看 Railway 日志、链接 Railway 项目、在 Railway
-  上添加数据库、扩展 Railway 服务、管理
+  使用 Railway CLI 在 Railway 平台上部署和管理应用，涵盖项目关联、部署发布、服务与数据库、环境变量、日志查看和扩缩容。
 examples_zh:
-  - 使用铁路部署来执行此任务
-  - 帮助我将铁路部署应用到我当前的项目中
+  - "帮我把这个 Node 项目部署到 Railway，并加上一个 PostgreSQL 数据库"
+  - "查看 Railway 上这个服务的最近日志，看看部署为什么失败"
 ---
 
 # Railway Deploy

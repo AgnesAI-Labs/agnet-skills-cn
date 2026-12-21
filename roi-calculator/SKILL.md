@@ -18,11 +18,12 @@ tags:
 examples:
   - Use roi calculator for this task
   - Help me apply roi calculator to my current project
-name_zh: AI投资回报计算
-description_zh: 测算AI实施项目的ROI，结合人工耗时与成本生成成本效益表、盈亏平衡期及敏感性分析。
+name_zh: "AI 投资回报计算"
+description_zh: >-
+  根据当前成本、人工流程耗时、团队规模和时薪计算 AI 实施项目的 ROI，生成包含执行摘要、成本收益表、敏感性分析、回本周期和对比方案的 roi-analysis.md。
 examples_zh:
-  - 使用AI投资回报计算完成此任务
-  - 帮我将AI投资回报计算应用到当前项目中
+  - "帮我算一下客服自动化项目投入 50 万能不能回本"
+  - "根据这些成本和工时数据生成一份 AI 投资回报分析报告"
 ---
 
 # AI Implementation ROI Calculator

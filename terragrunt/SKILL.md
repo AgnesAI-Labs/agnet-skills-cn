@@ -23,14 +23,12 @@ tags:
 examples:
   - Use terragrunt for this task
   - Help me apply terragrunt to my current project
-name_zh: 地形
+name_zh: "Terragrunt 配置管理"
 description_zh: >-
-  Terragrunt 是 OpenTofu 和 Terraform
-  的一个薄包装器，它保持配置干燥，生成远程状态后端和提供程序，并按依赖顺序运行许多模块。当用户询问如何跨环境或 AWS
-  帐户共享后端和提供商设置、如何在具有依赖项块的模块之间连接输出、运行计划或 ap 时，请使用它
+  Terragrunt 是 OpenTofu 和 Terraform 的轻量封装，用于保持配置 DRY、生成远程状态后端和 Provider、按依赖顺序批量运行模块，支持跨环境共享配置和 1.x CLI 新用法。
 examples_zh:
-  - 使用 terragrunt 执行此任务
-  - 帮助我将 terragrunt 应用到我当前的项目中
+  - "帮我用 Terragrunt 加一个 staging 环境，复用生产环境的模块配置"
+  - "升级 Terragrunt 后 run-all 报参数错误，帮我迁移到 1.x 的 run --all"
 ---
 
 # Terragrunt — DRY Terraform/OpenTofu Wrapper

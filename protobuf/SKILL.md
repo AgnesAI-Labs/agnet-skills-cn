@@ -22,14 +22,12 @@ tags:
 examples:
   - Use protobuf for this task
   - Help me apply protobuf to my current project
-name_zh: 协议缓冲区
+name_zh: "Protocol Buffers 协议定义"
 description_zh: >-
-  使用 Protocol Buffers (protobuf)（Google 的语言中立二进制序列化格式）定义数据模式，并为
-  TypeScript、Go、Python 和其他语言生成类型化代码。当用户询问“.proto 文件”、“protobuf 架构”、“gRPC
-  服务定义”、“buf 生成”、“协议”、“二进制序列化”或如何更改架构时使用
+  使用 Protocol Buffers 定义跨语言数据结构并生成 TypeScript、Go、Python 等代码，涵盖 .proto 编写、gRPC 服务定义、buf/protoc 生成，以及通过字段编号和保留字段安全演进 schema。
 examples_zh:
-  - 使用 protobuf 执行此任务
-  - 帮我将protobuf应用到我当前的项目中
+  - "帮我写一个 proto3 schema，并用 buf 生成 TypeScript 代码"
+  - "我想给已上线的消息新增一个字段，怎么改才不会破坏老客户端？"
 ---
 
 # Protocol Buffers — Efficient Binary Serialization

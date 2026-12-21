@@ -24,14 +24,12 @@ tags:
 examples:
   - Use react for this task
   - Help me apply react to my current project
-name_zh: 反应
+name_zh: "React 前端开发"
 description_zh: >-
-  构建和调试 React 用户界面：组件、状态、效果、表单和数据加载，按照 React 19 期望的方式编写。当有人要求“创建 React 应用程序”、“构建
-  React 组件”、“修复 useEffect 错误”、“停止不必要的重新渲染”、“升级到 React 19”、“打开 React
-  编译器”、“使用服务器组件”、“处理表单”时使用
+  按照 React 19 编写和调试用户界面，覆盖组件、状态、effect、表单与数据加载，包括 Actions、Server Components、React Compiler、Suspense 和 Vite 项目搭建。
 examples_zh:
-  - 使用 React 来完成此任务
-  - 帮助我将 React 应用到我当前的项目中
+  - "帮我用 React 19 的 Actions 写一个带提交状态和乐观更新的表单"
+  - "这个组件总是重复渲染，帮我用 React Compiler 和正确的 effect 写法优化"
 ---
 
 # React — Components, State and Effects for React 19

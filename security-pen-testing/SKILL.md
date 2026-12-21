@@ -18,11 +18,12 @@ tags:
 examples:
   - Use security pen testing for this task
   - Help me apply security pen testing to my current project
-name_zh: 安全渗透测试
-description_zh: 对应用或 API 执行授权渗透测试，涵盖漏洞扫描、OWASP Top 10 检查及依赖审计。
+name_zh: "安全渗透测试"
+description_zh: >-
+  面向已授权目标的渗透测试流程，覆盖 OWASP Top 10 系统审计、静态分析、依赖与密钥扫描、API 与 Web 漏洞测试，并生成渗透测试报告。
 examples_zh:
-  - 对当前任务进行安全渗透测试
-  - 帮我在当前项目中执行安全渗透测试
+  - "在已获得授权的前提下，对我的测试环境 API 做一轮漏洞扫描并出报告"
+  - "帮我检查这个登录接口是否存在认证绕过和限流缺失问题"
 ---
 
 # Security Penetration Testing

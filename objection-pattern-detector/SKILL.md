@@ -16,11 +16,12 @@ tags:
 examples:
   - Use objection pattern detector for this task
   - Help me apply objection pattern detector to my current project
-name_zh: 异议模式识别
-description_zh: 挖掘丢单记录识别高频客户异议模式，并结合赢单经验生成标准化异议应对手册。
+name_zh: "销售异议模式识别"
+description_zh: >-
+  从丢单记录中挖掘客户异议的重复模式，并从赢单案例提炼可复用的异议应对话术手册。
 examples_zh:
-  - 使用异议模式识别完成此任务
-  - 帮我将异议模式识别应用到当前项目中
+  - "分析这批输掉的销售记录，总结客户最常见的几个异议。"
+  - "根据成交的客户记录，整理一份针对价格异议的应对话术手册。"
 ---
 
 # Objection Pattern Detector

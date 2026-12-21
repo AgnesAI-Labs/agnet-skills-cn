@@ -21,11 +21,12 @@ tags:
 examples:
   - Use llamafile for this task
   - Help me apply llamafile to my current project
-name_zh: llamafile
-description_zh: 将大模型权重与 llama.cpp 运行时打包为跨平台单文件可执行程序，支持离线运行与本地 OpenAI 兼容 API。
+name_zh: "llamafile 单文件运行"
+description_zh: >-
+  llamafile 把大语言模型和 llama.cpp 运行时打包成单个可执行文件，在 Linux、macOS、Windows 和 BSD 上无需安装即可离线运行，支持本地 OpenAI 或 Anthropic 兼容 API、--cli 单次提示以及用 zipalign 打包 GGUF 模型。
 examples_zh:
-  - 使用 llamafile 完成此任务
-  - 帮我将 llamafile 应用到当前项目中
+  - "用 llamafile 离线批量总结这个文件夹里的所有报告"
+  - "把我的 GGUF 模型和 llamafile 打包成一个同事双击就能聊天的单文件"
 ---
 
 # llamafile — Single-File LLM Executables

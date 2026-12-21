@@ -19,11 +19,12 @@ tags:
 examples:
   - Use finetuning method selection for this task
   - Help me apply finetuning method selection to my current project
-name_zh: 微调方法选型
-description_zh: 评估是否需要微调，对比 RAG 与提示词方案，并在 SFT、DPO/ORPO/KTO、GRPO 等方法间选型。
+name_zh: "微调方法选型"
+description_zh: >-
+  判断是否真的需要微调，并路由到合适的方法（SFT、DPO/ORPO/KTO、GRPO/RLVR、继续预训练）和基座模型规模；当不确定 RAG 或提示词是否够用，或在偏好优化与强化学习方法间犹豫时使用。
 examples_zh:
-  - 在当前任务中使用微调方法选型
-  - 帮我将微调方法选型应用到当前项目中
+  - "我的场景到底该做微调还是用 RAG 加提示词就够了"
+  - "要在 DPO 和 GRPO 之间选一个，帮我分析这个任务更适合哪种"
 ---
 
 # Fine-Tuning Method Selection

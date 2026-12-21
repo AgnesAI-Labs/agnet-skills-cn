@@ -21,11 +21,12 @@ tags:
 examples:
   - Use otel js for this task
   - Help me apply otel js to my current project
-name_zh: Node.js 遥测
-description_zh: 为 Node.js 服务接入 OpenTelemetry 分布式追踪与指标采集，通过 OTLP 导出 HTTP 与数据库观测数据。
+name_zh: "OpenTelemetry Node.js 遥测"
+description_zh: >-
+  为 Node.js 服务接入 OpenTelemetry，自动埋点采集分布式追踪和指标并通过 OTLP 导出到任意后端，可追踪 HTTP 请求、Express 路由和数据库查询。
 examples_zh:
-  - 使用 OpenTelemetry JS 处理此任务
-  - 帮我将 OpenTelemetry JS 应用到当前项目中
+  - "给订单 API 加上 OpenTelemetry 追踪，发送到 4318 端口的 Collector"
+  - "帮我给 Express 服务配置 OTel 指标并导出到 Grafana Tempo"
 ---
 
 # OpenTelemetry for Node.js

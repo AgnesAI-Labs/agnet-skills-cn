@@ -24,11 +24,12 @@ tags:
 examples:
   - Use postman to newman for this task
   - Help me apply postman to newman to my current project
-name_zh: 集合转 Newman
-description_zh: 生成用于在 CI/CD 或本地运行 Postman 集合的 Newman CLI 命令、配置文件与 Jenkins 脚本。
+name_zh: "Postman 集合转 Newman"
+description_zh: >-
+  生成 Newman CLI 命令、配置文件和 Jenkins 流水线脚本，用于在本地或 CI/CD 中运行 Postman 集合，支持数据驱动运行、环境变量覆盖以及 HTML 和 JUnit 报告。
 examples_zh:
-  - 请使用集合转 Newman 完成此任务
-  - 帮我将集合转 Newman 应用到当前项目中
+  - "帮我写一个 Newman 命令，用 CSV 数据驱动跑完整个 Postman 集合"
+  - "生成一个 Jenkinsfile，在流水线里执行 Postman 集合测试并输出 HTML 报告"
 ---
 
 # Postman Newman Automation

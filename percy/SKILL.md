@@ -21,11 +21,12 @@ tags:
 examples:
   - Use percy for this task
   - Help me apply percy to my current project
-name_zh: Percy 视觉测试
-description_zh: BrowserStack 旗下自动化截图对比与视觉回归测试工具，用于检测 UI 视觉差异并支持快照比对。
+name_zh: "Percy 视觉测试"
+description_zh: >-
+  使用 BrowserStack Percy 做自动化截图对比的视觉测试，支持 Cypress、Playwright、Selenium 和 Storybook 集成，可配置响应式宽度、管理视觉基线并接入 CI 检查。适用于前端页面和组件的视觉回归测试。
 examples_zh:
-  - 使用 Percy 处理此任务
-  - 帮我将 Percy 应用到当前项目中
+  - "给 Playwright 测试接入 Percy 做页面截图对比"
+  - "配置 Percy 在多宽度的响应式视口下截图"
 ---
 
 # Percy

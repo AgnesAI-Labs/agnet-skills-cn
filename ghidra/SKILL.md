@@ -24,13 +24,12 @@ tags:
 examples:
   - Use ghidra for this task
   - Help me apply ghidra to my current project
-name_zh: 吉德拉
+name_zh: "Ghidra 逆向分析"
 description_zh: >-
-  Ghidra 是 NSA 的开源逆向工程套件，可反汇编和反编译已编译的程序，以便可以读取其行为并编写脚本。当用户要求从命令行使用 Ghidra
-  分析二进制文件、运行analyzeHeadless、将固件或恶意软件样本批量导入 Ghidra 项目、将函数反编译为 C、写入时使用
+  使用 NSA 开源逆向工具 Ghidra 反汇编和反编译二进制程序，支持 analyzeHeadless 无头分析、批量导入固件、反编译为 C 代码以及用 Java 或 Python 脚本自动化。
 examples_zh:
-  - 使用 ghidra 执行此任务
-  - 帮助我将 ghidra 应用到我当前的项目中
+  - "用 Ghidra 无头模式分析这个固件，列出所有识别到的函数"
+  - "把这个 CTF 二进制反编译成 C 代码，并写个 Ghidra 脚本导出函数列表"
 ---
 
 # Ghidra — Scriptable reverse engineering from the command line

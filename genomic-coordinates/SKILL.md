@@ -26,11 +26,12 @@ tags:
 examples:
   - Use genomic coordinates for this task
   - Help me apply genomic coordinates to my current project
-name_zh: 基因组坐标转换
-description_zh: 转换 BED、GFF/GTF、VCF、BAM 等格式的基因组区间坐标，标准化变异并检测参考序列不匹配。
+name_zh: "基因组坐标转换与校验"
+description_zh: >-
+  在不同坐标约定和格式间转换基因组区间，规范化并比较变异表示，并在 BED、GFF、VCF 等格式或 GRCh37 与 GRCh38 组装之间发现差一错误和构建不匹配。
 examples_zh:
-  - 使用基因组坐标转换工具完成此任务
-  - 帮我将基因组坐标转换应用到当前项目中
+  - "这个 BED 文件是 0-based 半开区间，帮我转成 1-based 闭区间并检查有没有差一错误"
+  - "这两个 VCF 一个用 GRCh37 一个用 GRCh38，帮我确认 REF 是否一致并做 liftover"
 ---
 
 # Genomic Coordinates

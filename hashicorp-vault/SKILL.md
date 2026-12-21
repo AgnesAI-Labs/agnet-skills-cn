@@ -22,13 +22,12 @@ tags:
 examples:
   - Use hashicorp vault for this task
   - Help me apply hashicorp vault to my current project
-name_zh: hashcorp 金库
+name_zh: "HashiCorp Vault 密钥管理"
 description_zh: >-
-  使用 HashiCorp Vault 协助管理机密、加密密钥和动态凭证。在配置秘密引擎、设置动态数据库凭据、实施访问策略、与 Kubernetes
-  集成或使用 Transit 进行加密即服务时使用。触发词：保险库、秘密管理、动态秘密、传输引擎
+  管理 HashiCorp Vault 中的密钥、加密密钥和动态凭证，涵盖 KV v2、策略与 AppRole、Transit 加密服务、动态数据库凭证、Kubernetes 认证和审计配置。
 examples_zh:
-  - 使用 hashicorpVault 执行此任务
-  - 帮助我将 hashcorpVault 应用到我当前的项目中
+  - "用 Vault 给 API 服务配置短生命周期的 PostgreSQL 动态凭证"
+  - "用 Transit 引擎加密客户数据并配置对应的访问策略"
 ---
 
 # HashiCorp Vault

@@ -23,14 +23,12 @@ tags:
 examples:
   - Use browserbase for this task
   - Help me apply browserbase to my current project
-name_zh: 浏览器库
+name_zh: "Browserbase 云端浏览器"
 description_zh: >-
-  Browserbase 在云中运行托管的无头 Chromium 会话，因此浏览器自动化、AI
-  代理和抓取作业不需要自己的浏览器基础设施。当有人要求“在云中运行 Playwright”、“Browserbase
-  会话”、“大规模无头浏览器”、“使用代理抓取和验证码解决”、“跨浏览器会话保持登录”时使用
+  Browserbase 提供托管的云端无头 Chromium 会话，可通过 REST API 或 Node SDK 创建会话并用 Playwright、Puppeteer、Selenium 驱动，内置代理、验证码识别、会话录制和持久上下文，适用于大规模浏览器自动化和 AI 智能体。
 examples_zh:
-  - 使用 browserbase 执行此任务
-  - 帮助我将 browserbase 应用到我当前的项目中
+  - "帮我在 Browserbase 上开一个云端会话，用 Playwright 抓取会拦截机房 IP 的页面"
+  - "怎么在 Browserbase 里持久保存登录上下文，下次直接复用已登录会话"
 ---
 
 # BrowserBase — Cloud Browser Infrastructure for AI Agents

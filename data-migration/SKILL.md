@@ -23,13 +23,12 @@ tags:
 examples:
   - Use data migration for this task
   - Help me apply data migration to my current project
-name_zh: 数据迁移
+name_zh: "数据迁移"
 description_zh: >-
-  规划和编写 SQL 数据库之间的数据迁移脚本：架构映射、类型转换、批量和可恢复加载、验证和切换。当用户提及“数据迁移”、“数据库迁移”、“从 MySQL
-  迁移到 PostgreSQL”、“架构迁移”、“ETL 管道”、“数据传输”、“数据库整合”、“旧版迁移”或
+  规划和编写 SQL 数据库之间的数据迁移脚本，涵盖 schema 分析映射、类型转换、按依赖顺序批量加载、断点续传、迁移后校验和切换计划，可先在预发环境试运行。
 examples_zh:
-  - 使用数据迁移执行此任务
-  - 帮助我将数据迁移应用到我当前的项目中
+  - "帮我规划一份从 MySQL 迁移到 PostgreSQL 的方案，包括字段映射和批量加载脚本"
+  - "把两个老库合并成一个，生成迁移脚本并做行数和校验和验证"
 ---
 
 # Data Migration

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use internal narrative for this task
   - Help me apply internal narrative to my current project
-name_zh: 企业叙事统一
-description_zh: 筹备全员大会、投资人更新、招聘宣讲或危机公关，保持公司对外叙事一致并及时发现表述矛盾。
+name_zh: "企业叙事统一"
+description_zh: >-
+  为全员大会、投资人更新、招聘宣讲或危机沟通建立统一的公司叙事，按不同受众转换表达视角，并检测相互矛盾的说法。
 examples_zh:
-  - 使用企业叙事统一完成此任务
-  - 帮我统一当前项目的内部宣讲与对外沟通口径
+  - "帮我梳理一份面向员工和投资人的统一公司叙事"
+  - "检查我最近的全员大会和投资人邮件有没有说法矛盾"
 ---
 
 # Internal Narrative Builder

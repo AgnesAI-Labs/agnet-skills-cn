@@ -21,11 +21,12 @@ tags:
 examples:
   - Use statistical analysis for this task
   - Help me apply statistical analysis to my current project
-name_zh: 研究统计分析
-description_zh: 提供科研数据统计分析指导，涵盖检验方法选择、前提假设检查、效应量、功效分析、贝叶斯替代方案及APA格式报告撰写。
+name_zh: "科研统计分析"
+description_zh: >-
+  面向研究数据的统计分析指导，涵盖检验方法选择、前提假设检查、效应量与功效分析、贝叶斯替代方案和 APA 格式报告，支持 t 检验、方差分析、卡方、相关与回归等方法。
 examples_zh:
-  - 在这个任务中使用统计分析助手
-  - 帮我将统计分析助手应用到当前项目中
+  - "帮我比较两组实验数据有没有显著差异，并检查前提假设"
+  - "这批问卷数据该用哪种统计检验，结果怎么写 APA 格式报告"
 ---
 
 # Statistical Analysis

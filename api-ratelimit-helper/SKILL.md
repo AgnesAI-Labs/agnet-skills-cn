@@ -22,11 +22,12 @@ tags:
 examples:
   - Use api ratelimit helper for this task
   - Help me apply api ratelimit helper to my current project
-name_zh: API 限流助手
-description_zh: 设计 API 限流策略、配额系统、429 响应处理、重试逻辑及指数退避方案。
+name_zh: "API 限流策略"
+description_zh: >-
+  设计 API 限流、配额与重试方案，涵盖令牌桶、漏桶、滑动窗口算法、分层配额、429 响应、指数退避和熔断模式。
 examples_zh:
-  - 请使用 API 限流助手完成此任务
-  - 帮我将 API 限流助手应用到当前项目中
+  - "帮我给开放接口设计分层限流，免费版和付费版的每分钟配额不一样"
+  - "接口老是返回 429，帮我设计带抖动退避的重试和熔断策略"
 ---
 
 # API Rate Limiting Skill

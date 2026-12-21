@@ -25,11 +25,12 @@ tags:
 examples:
   - Use api inference from files for this task
   - Help me apply api inference from files to my current project
-name_zh: 文件推断 API
-description_zh: 根据文件名或项目目录结构自动推断并列出可构建的 REST API 端点与路由清单。
+name_zh: "从文件结构推断 API"
+description_zh: >-
+  根据文件名列表或项目目录结构推断可构建的 REST API 端点，按约定将控制器、路由、模型文件映射为 CRUD 路由并输出简洁清单。
 examples_zh:
-  - 请使用文件推断 API 助手完成此任务
-  - 帮我将文件推断 API 应用到当前项目中
+  - "这是我项目的目录树，帮我推断里面有哪些 REST API 端点"
+  - "我把后端文件名列出来了，看看能整理出哪些 CRUD 接口"
 ---
 
 # API Endpoint Inferrer

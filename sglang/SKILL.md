@@ -21,11 +21,12 @@ tags:
 examples:
   - Use sglang for this task
   - Help me apply sglang to my current project
-name_zh: SGLang结构化生成
-description_zh: 基于RadixAttention前缀缓存的高速LLM结构化生成与服务引擎，支持JSON/正则约束解码与工具调用，前缀共享场景较vLLM快5倍。
+name_zh: "SGLang 结构化推理服务"
+description_zh: >-
+  基于 RadixAttention 前缀缓存的大语言模型与视觉语言模型高性能推理框架，支持 JSON、正则和语法约束的结构化输出、函数调用智能体工作流，适合共享前缀的高吞吐服务场景。
 examples_zh:
-  - 在这个任务中使用 sglang
-  - 帮我将 sglang 应用到当前项目中
+  - "用 SGLang 部署一个支持 JSON Schema 约束输出的 Qwen 推理服务"
+  - "帮我用 SGLang 搭建带函数调用的智能体服务并开启前缀缓存"
 ---
 
 # SGLang

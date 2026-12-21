@@ -17,11 +17,12 @@ tags:
 examples:
   - Use pennylane for this task
   - Help me apply pennylane to my current project
-name_zh: PennyLane 量子
-description_zh: 构建可微分的 PennyLane 量子电路与 PyTorch/JAX 混合模型，支持 VQE、QAOA 与量子机器学习。
+name_zh: "PennyLane 量子计算"
+description_zh: >-
+  使用 PennyLane 构建并求导量子线路、混合量子-经典 PyTorch 或 JAX 模型，以及分子 VQE 和 QAOA 工作流。适用于变分量子算法、量子机器学习、模拟器验证，以及将验证过的线路迁移到硬件厂商插件。
 examples_zh:
-  - 使用 pennylane 完成此任务
-  - 帮我将 pennylane 应用到当前项目中
+  - "用 PennyLane 搭一个 VQE 线路计算氢分子基态能量"
+  - "构建量子-经典混合模型并用 PyTorch 优化参数"
 ---
 
 # PennyLane

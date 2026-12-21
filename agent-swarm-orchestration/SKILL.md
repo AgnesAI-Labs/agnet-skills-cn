@@ -23,12 +23,12 @@ tags:
 examples:
   - Use agent swarm orchestration for this task
   - Help me apply agent swarm orchestration to my current project
-name_zh: 代理群编排
+name_zh: "多智能体协同编排"
 description_zh: >-
-  协调多个人工智能代理共同完成复杂的任务——路由、切换、共识、内存共享和质量门。当任务涉及构建多代理系统、协调管道中的专业代理、实现代理间通信、设计群架构、设置代理编排框架或
+  协调多个 AI 智能体协作完成复杂任务，涵盖任务路由、交接、共识、共享记忆和质量门禁，支持层级式、网状和流水线拓扑。适用于构建多智能体系统、专家流水线和带监督的自主智能体团队。
 examples_zh:
-  - 使用代理群编排来执行此任务
-  - 帮助我将代理群编排应用到我当前的项目中
+  - "帮我设计一个代码审查多智能体流水线，写完后由质量门禁把关再合并"
+  - "搭一个研究智能体集群，用网状拓扑共享资料并汇总结论"
 ---
 
 # Agent Swarm Orchestration

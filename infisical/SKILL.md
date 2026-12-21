@@ -22,14 +22,12 @@ tags:
 examples:
   - Use infisical for this task
   - Help me apply infisical to my current project
-name_zh: 财政
+name_zh: "Infisical 密钥管理"
 description_zh: >-
-  Infisical 是一个开源机密管理平台，可集中存储 API 密钥、数据库 URL 和其他机密，并将其传送到应用程序、CI/CD 管道和
-  Kubernetes。当有人要求“管理机密”、“Infisical”、“集中环境变量”、“机密管理器”、“替换 .env 文件”、“轮换 API
-  密钥”、“扫描泄露的密码”时使用
+  Infisical 是开源密钥管理平台，集中存储和分发 API 密钥、数据库连接串等敏感信息到应用、CI/CD 和 Kubernetes，支持轮换、泄露扫描、机器身份认证和自托管。
 examples_zh:
-  - 使用 infisical 执行此任务
-  - 帮助我将 infisical 应用到我当前的项目中
+  - "帮我把仓库里的 .env 文件迁移到 Infisical 集中管理"
+  - "在 Infisical 里配置 API 密钥的自动轮换，并同步到 CI/CD 流水线"
 ---
 
 # Infisical

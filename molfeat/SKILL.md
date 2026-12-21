@@ -16,11 +16,12 @@ tags:
 examples:
   - Use molfeat for this task
   - Help me apply molfeat to my current project
-name_zh: Molfeat 特征工程
-description_zh: 利用 Molfeat 提取小分子 ECFP/MACCS 指纹、RDKit 描述符与预训练嵌入，用于 QSAR 建模。
+name_zh: "Molfeat 分子特征化"
+description_zh: >-
+  用 Molfeat 将 SMILES 或 RDKit 小分子转换为指纹、描述符、药效团或预训练嵌入，服务于 QSAR/QSPR、化学相似性、虚拟筛选和分子机器学习，涵盖 ECFP、MACCS、RDKit 描述符与配置持久化。
 examples_zh:
-  - 使用 molfeat 完成此任务
-  - 帮我将 molfeat 应用到当前项目中
+  - "用 Molfeat 把这批 SMILES 转成 ECFP 指纹和 RDKit 描述符，做 QSAR 建模"
+  - "对比几种分子表示在同一组活性数据上的表现，保存配置方便复现"
 ---
 
 # Molfeat — Small-molecule featurization

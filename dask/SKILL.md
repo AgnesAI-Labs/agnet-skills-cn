@@ -17,11 +17,12 @@ tags:
 examples:
   - Use dask for this task
   - Help me apply dask to my current project
-name_zh: Dask 并行计算
-description_zh: 利用 Dask 将 pandas、NumPy 及 Python 科研流程扩展至超内存与集群并行。
+name_zh: "Dask 并行计算"
+description_zh: >-
+  用 Dask 把 pandas、NumPy 和自定义 Python 工作流扩展到内存之外或跨集群运行，覆盖 DataFrame、Array、Bag、Futures、分块、调度器和分布式诊断，适合大文件分区处理和科学数组计算。
 examples_zh:
-  - 使用 dask 完成此任务
-  - 帮我将 dask 应用到当前项目中
+  - "这份数据比内存大，用 Dask DataFrame 分块处理并做聚合统计"
+  - "用 Dask 把 NumPy 数组计算并行化，在多台机器上跑分布式调度"
 ---
 
 # Dask

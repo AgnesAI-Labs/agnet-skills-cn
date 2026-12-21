@@ -17,11 +17,12 @@ tags:
 examples:
   - Use helm chart builder for this task
   - Help me apply helm chart builder to my current project
-name_zh: HelmChart构建
-description_zh: 创建、评审或加固 Helm Chart（values.yaml、模板、RBAC 与 Pod 安全），分析结构并校验配置。
+name_zh: "Helm Chart 构建与审查"
+description_zh: >-
+  用于创建、审查或加固 Helm Chart，覆盖 values.yaml、模板、子 Chart、RBAC 与 Pod 安全，提供 chart_analyzer.py 分析和 values_validator.py 校验，产出可维护的生产级 Chart。
 examples_zh:
-  - 使用 Helm Chart 构建处理此任务
-  - 帮我将 Helm Chart 构建应用到当前项目中
+  - "帮我为这个服务生成一份生产可用的 Helm Chart"
+  - "审查现有 Chart 的安全配置并找出 Pod 安全问题"
 ---
 
 # Helm Chart Builder

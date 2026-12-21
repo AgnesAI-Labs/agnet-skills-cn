@@ -18,11 +18,12 @@ tags:
 examples:
   - Use passive deal screener for this task
   - Help me apply passive deal screener to my current project
-name_zh: 被动投资筛查
-description_zh: 从 LP 视角评估私募联合投资、优先股或私募信贷项目，开展压力测试、费率损耗测算与条款对标。
+name_zh: "私募交易初筛"
+description_zh: >-
+  面向被动有限合伙人（LP）的私募交易初筛工具，对联合投资、优先股、过桥基金、私募信贷等交易进行压力测试，计算费用拖累并对比基准条款，判断是否值得进一步尽调。筛选结论不构成投资建议。
 examples_zh:
-  - 使用被动投资筛查处理此任务
-  - 帮我将被动投资筛查应用到当前项目中
+  - "帮我初筛这份房地产联合投资交易的条款和费用结构"
+  - "对比一下这个优先股项目和行业基准的条款差异"
 ---
 
 # Passive Deal Screener

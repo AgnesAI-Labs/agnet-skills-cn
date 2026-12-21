@@ -16,11 +16,12 @@ tags:
 examples:
   - Use daily briefing builder for this task
   - Help me apply daily briefing builder to my current project
-name_zh: 每日简报生成
-description_zh: 在 Claude Code 中生成清爽的晨间简报，从知识库拉取今日优先级、待发布内容及天气信息。
+name_zh: "每日简报生成"
+description_zh: >-
+  在 Claude Code 会话中读取 Obsidian 仓库里当天的行动文件、扫描未发布内容并获取天气，生成简洁的晨间简报，支持精简、标准和深度三种模式，无需外部 API。
 examples_zh:
-  - 请使用每日简报生成完成此任务
-  - 帮我将每日简报生成应用到当前项目中
+  - "读一下我 Obsidian 仓库里今天的待办，生成一份晨间简报，顺便带上天气"
+  - "周一了，帮我出一份深度版每日简报，看看上周有哪些事拖延了"
 ---
 
 # Daily Briefing Builder

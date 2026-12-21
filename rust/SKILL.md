@@ -25,14 +25,12 @@ tags:
 examples:
   - Use rust for this task
   - Help me apply rust to my current project
-name_zh: 铁锈
+name_zh: "Rust 开发与工具链"
 description_zh: >-
-  Rust 是一种编译的、内存安全的系统编程语言，其工具链（rustup、rustc、Cargo、Clippy、rustfmt）用于构建、测试、lint
-  和打包代码。使用此技能安装或固定 Rust 工具链、启动 crate 或多 crate Cargo 工作区、添加依赖项、修复借用检查器错误、使用
-  Result 设计错误处理、在 cli 上设置 CI
+  介绍 Rust 语言及其工具链（rustup、rustc、Cargo、Clippy、rustfmt），涵盖安装与版本固定、crate 与 workspace 管理、借用检查器报错修复、错误处理、CI 检查以及迁移到 2024 edition。
 examples_zh:
-  - 使用 Rust 来完成此任务
-  - 帮助我将 Rust 应用到我当前的项目中
+  - "用 cargo 新建一个多 crate 的 Rust workspace 并配置 CI 检查"
+  - "帮我修复这个 borrow of moved value 的借用检查错误"
 ---
 
 # Rust — Memory-Safe Systems Language and Cargo Toolchain

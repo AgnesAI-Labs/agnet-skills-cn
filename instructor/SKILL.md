@@ -21,11 +21,12 @@ tags:
 examples:
   - Use instructor for this task
   - Help me apply instructor to my current project
-name_zh: Instructor提取
-description_zh: 结合 Pydantic 校验从 LLM 响应中提取类型安全的结构化数据，支持失败自动重试与流式解析。
+name_zh: "Instructor 结构化输出"
+description_zh: >-
+  用 Instructor 从大语言模型响应中提取结构化数据，借助 Pydantic 自动校验、失败时自动重试、支持复杂 JSON 类型安全解析和流式返回部分结果，兼容 OpenAI、Anthropic、Ollama 等多家模型。
 examples_zh:
-  - 使用 Instructor 完成此任务
-  - 帮我将 Instructor 应用到当前项目中
+  - "用 Instructor 和 Pydantic 从这段客户反馈里提取结构化字段"
+  - "帮我把这个 LLM 调用改成自动校验失败重试，并支持流式返回结果"
 ---
 
 # Instructor: Structured LLM Outputs

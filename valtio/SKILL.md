@@ -23,14 +23,12 @@ tags:
 examples:
   - Use valtio for this task
   - Help me apply valtio to my current project
-name_zh: 瓦尔蒂奥
+name_zh: "Valtio 状态管理"
 description_zh: >-
-  Valtio 是一个基于代理的 React 状态库：将对象包装在 proxy() 中，像普通 JavaScript 一样改变它，并且通过
-  useSnapshot 读取它的组件仅重新渲染它们使用的属性。当有人询问“简单的 React 状态管理”、“Valtio”、“代理状态”、“React
-  中的可变状态”、“Zustand/Redux 的替代方案”或“st”时使用
+  Valtio 是基于 Proxy 的 React 状态库，用 proxy() 包裹对象后可直接修改，通过 useSnapshot 读取的组件只在所用属性变化时重渲染，无需 reducer 或 action 样板代码。
 examples_zh:
-  - 使用 valtio 执行此任务
-  - 帮助我将 valtio 应用到我当前的项目中
+  - "用 Valtio 写一个购物车状态，加减数量时只重渲染相关组件"
+  - "把主题和布局偏好做成 Valtio 的 proxy 状态并支持本地持久化"
 ---
 
 # Valtio

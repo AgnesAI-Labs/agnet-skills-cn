@@ -20,11 +20,12 @@ tags:
 examples:
   - Use localai for this task
   - Help me apply localai to my current project
-name_zh: LocalAI 本地模型
-description_zh: 开源本地 OpenAI API 替代方案，支持纯 CPU 离线私有部署大语言模型、生图、语音转录与语音合成服务。
+name_zh: "LocalAI 本地推理"
+description_zh: >-
+  指导部署开源的 LocalAI，用兼容 OpenAI 的本地 API 运行大语言模型、图像生成、语音转写和文本转语音，无需 GPU 且完全离线。
 examples_zh:
-  - 使用 LocalAI 完成此任务
-  - 帮我将 LocalAI 应用到当前项目中
+  - "怎么用 Docker 起一个 LocalAI 服务，给现有应用提供 OpenAI 兼容接口"
+  - "在本地跑一个 embedding 模型给 RAG 管道用"
 ---
 
 # LocalAI — Self-Hosted OpenAI Alternative

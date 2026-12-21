@@ -22,11 +22,12 @@ tags:
 examples:
   - Use okr planning for this task
   - Help me apply okr planning to my current project
-name_zh: OKR 目标规划
-description_zh: 指导 OKR 规划全流程：撰写有挑战性的目标与可量化关键结果、团队对齐、季度复盘及结果评分。
+name_zh: "OKR 目标规划"
+description_zh: >-
+  指导 OKR 规划的完整流程，包括撰写有挑战的目标和可衡量的关键结果、团队对齐、季度规划节奏以及结果评分与复盘，融合 Doerr 和 Wodtke 等方法论。
 examples_zh:
-  - 使用 OKR 规划处理此任务
-  - 帮我将 OKR 规划应用到当前项目中
+  - "帮我们把这几条年度目标改写成符合 OKR 规范的关键结果。"
+  - "下季度 OKR 规划怎么排？给我一份从准备到对齐的时间表。"
 ---
 
 # OKR Planning — Objectives and Key Results

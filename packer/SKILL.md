@@ -21,11 +21,12 @@ tags:
 examples:
   - Use packer for this task
   - Help me apply packer to my current project
-name_zh: Packer 镜像构建
-description_zh: HashiCorp 镜像构建工具，通过单一 HCL 模板构建 AWS AMI、GCP 镜像与 Docker 镜像，涵盖插件与模板排错。
+name_zh: "Packer 镜像构建"
+description_zh: >-
+  使用 HashiCorp Packer 从一份 HCL 模板构建一致的机器镜像（AWS AMI、Google Compute 镜像、Docker 镜像等），通过 provisioner 配置镜像并支持多平台插件。
 examples_zh:
-  - 使用 Packer 处理此任务
-  - 帮我将 Packer 应用到当前项目中
+  - "写一个 Packer 模板，构建带 Nginx 的 Ubuntu 24.04 AMI"
+  - "帮我修复 packer init 和 validate 的报错，再构建 Docker 镜像"
 ---
 
 # Packer

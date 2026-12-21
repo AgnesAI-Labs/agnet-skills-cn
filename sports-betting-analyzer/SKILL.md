@@ -16,11 +16,12 @@ tags:
 examples:
   - Use sports betting analyzer for this task
   - Help me apply sports betting analyzer to my current project
-name_zh: 体育盘口分析
-description_zh: 分析让分盘、大小分与球员数据盘口的历史趋势与情境统计，仅供娱乐与学习参考。
+name_zh: "体育盘口分析"
+description_zh: >-
+  分析体育博彩的让分盘、大小球和球员专项盘口，结合历史趋势和情境数据识别价值投注方向，仅供娱乐和学习参考。
 examples_zh:
-  - 使用体育盘口分析完成此任务
-  - 帮我将体育盘口分析应用到当前项目中
+  - "帮我分析这场 NBA 比赛的让分盘和大小球，找出有价值的方向"
+  - "看看这两支球队历史交锋数据，评估这个球员得分盘口"
 ---
 
 # Sports Betting Analyzer

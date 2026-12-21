@@ -23,14 +23,12 @@ tags:
 examples:
   - Use scrapy for this task
   - Help me apply scrapy to my current project
-name_zh: scrapy
+name_zh: "Scrapy 爬虫框架"
 description_zh: >-
-  Scrapy 是标准的 Python 框架，用于爬行网站并将结构化数据提取到项目、文件或数据库中。当用户要求“编写 Scrapy
-  蜘蛛”、“抓取整个站点”、“遵循分页并导出到 JSON 或 CSV”、“使用 CSS 选择器抓取”、“限制或服从
-  robots.txt”或“清理管道中抓取的项目”时，请使用它。钴
+  用 Scrapy 异步爬取网站并把结构化数据导出为 JSON、CSV 或写入数据库，覆盖项目脚手架、爬虫、Item Pipeline、分页跟进、限速和 robots.txt 合规配置。
 examples_zh:
-  - 使用 scrapy 来完成此任务
-  - 帮助我将scrapy应用到我当前的项目中
+  - "用 Scrapy 写一个爬虫，抓取图书网站所有书籍的标题、价格和评分并导出 CSV"
+  - "我的 Scrapy 选择器返回空结果，帮我在 scrapy shell 里调试定位问题"
 ---
 
 # Scrapy — crawl sites and extract structured data in Python

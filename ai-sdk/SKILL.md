@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ai sdk for this task
   - Help me apply ai sdk to my current project
-name_zh: ai sdk
+name_zh: "Vercel AI SDK 开发"
 description_zh: >-
-  Vercel AI SDK 是一款 TypeScript 工具包，用于通过一个 API 从 Node.js、Next.js、Nuxt、SvelteKit
-  和边缘运行时调用 LLM。它涵盖文本生成、流式传输、Zod 的结构化输出、工具调用、代理 (ToolLoopAgent) 和 useChat 的聊天
-  UI。当被要求“将 AI 添加到我的 Next.js 应用程序”、“流式传输聊天响应”、“输入 JSON”时使用
+  Vercel AI SDK 是用于在 Node.js、Next.js、Nuxt、SvelteKit 和边缘运行时中调用大语言模型的 TypeScript 工具包，覆盖流式输出、Zod 结构化结果、工具调用、代理和聊天界面。
 examples_zh:
-  - 使用 ai sdk 执行此任务
-  - 帮我将ai sdk应用到我当前的项目中
+  - "用 Vercel AI SDK 给 Next.js 应用加流式聊天和工具调用"
+  - "帮我把客服工单分类改成调用大语言模型并返回带类型的 Zod JSON 结构"
 ---
 
 # Vercel AI SDK — Build AI-Powered Apps in TypeScript

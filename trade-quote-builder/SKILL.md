@@ -27,11 +27,12 @@ tags:
 examples:
   - Use trade quote builder for this task
   - Help me apply trade quote builder to my current project
-name_zh: 工程报价生成
-description_zh: 为暖通、水电、装修等现场服务生成精细工程报价单，涵盖损耗、工时、辅材、分包与税费。
+name_zh: "工程报价单生成"
+description_zh: >-
+  为 HVAC、水管、电工、屋顶、装修等工程服务业务生成估价、报价单和投标文件，用脚本按损耗率、人工负担、材料、设备、许可、管理费和利润确定性地计算行项目，输出带公式的客户 xlsx、PDF 和内部成本表。
 examples_zh:
-  - 使用工程报价生成完成此任务
-  - 帮我将工程报价生成应用到当前项目中
+  - "帮我给一个 120 平米屋顶翻新项目出一份包含材料、人工和利润的报价单"
+  - "30% 的加价率实际对应多少利润率？帮我核对这份电工报价的毛利"
 ---
 
 # Trade Quote Builder

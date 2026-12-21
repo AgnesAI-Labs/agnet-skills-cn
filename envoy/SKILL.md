@@ -22,13 +22,12 @@ tags:
 examples:
   - Use envoy for this task
   - Help me apply envoy to my current project
-name_zh: 特使
+name_zh: "Envoy 服务代理配置"
 description_zh: >-
-  将高性能 C++ 边缘和服务代理 Envoy 配置为 API 网关、负载均衡器或服务网格边车，具有 L4/L7 路由、重试、熔断、速率限制、TLS
-  和可观察性。当用户要求设置 Envoy、编写 envoy.yaml、将流量路由到后端、添加运行状况检查或速率限制、执行金丝雀分割、重新
+  配置高性能 C++ 代理 Envoy，用作 API 网关、负载均衡器或服务网格边车，支持 L4/L7 路由、重试、熔断、限流、TLS 和可观测性。
 examples_zh:
-  - 使用 envoy 执行此任务
-  - 帮助我将 Envoy 应用于我当前的项目
+  - "写一份 envoy.yaml，把 /api 流量路由到后端并加上限流和健康检查"
+  - "帮我用 Envoy 把 10% 的 /api/users 流量灰度切到新版本"
 ---
 
 # Envoy Proxy — Cloud-Native Edge and Service Proxy

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use smartui skill for this task
   - Help me apply smartui skill to my current project
-name_zh: SmartUI 视觉测试
-description_zh: 在 TestMu AI 云端配置 SmartUI 视觉回归测试，支持接入 Playwright/Selenium/Cypress 或纯 URL 列表。
+name_zh: "SmartUI 视觉回归测试"
+description_zh: >-
+  在 TestMu AI 云上配置 SmartUI 视觉回归测试，为 Playwright、Selenium、Cypress、Puppeteer 等现有测试添加截图快照，对比不同浏览器和视口下的像素差异。
 examples_zh:
-  - 请使用 SmartUI 视觉测试完成此任务
-  - 帮我将 SmartUI 视觉测试应用到当前项目中
+  - "给现有的 Playwright 测试加上 SmartUI 截图快照，在多个视口下对比"
+  - "帮我在 TestMu AI 上配置 SmartUI 视觉回归，并接进 CI 流水线"
 ---
 
 # SmartUI Visual Regression Skill

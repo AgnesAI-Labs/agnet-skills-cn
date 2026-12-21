@@ -17,11 +17,12 @@ tags:
 examples:
   - Use nextflow for this task
   - Help me apply nextflow to my current project
-name_zh: Nextflow 流水线
-description_zh: 开发、运行与调试 Nextflow DSL2 及 nf-core 流程，支持容器配置与 HPC/SLURM 或云端部署。
+name_zh: "Nextflow 流水线"
+description_zh: >-
+  构建、运行和调试 Nextflow DSL2 流水线与 nf-core 工作流，涵盖 process、channel、模块、samplesheet、nf-test、容器与执行器配置，以及 HPC/Slurm 和云部署。
 examples_zh:
-  - 使用 nextflow 完成此任务
-  - 帮我将 nextflow 应用到当前项目中
+  - "帮我写一个 Nextflow DSL2 流水线，用 samplesheet 并行处理测序样本"
+  - "在 SLURM 集群上运行 nf-core/rnaseq，从失败处继续执行"
 ---
 
 # Nextflow

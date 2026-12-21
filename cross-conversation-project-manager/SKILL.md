@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cross conversation project manager for this task
   - Help me apply cross conversation project manager to my current project
-name_zh: 跨会话项目管理
-description_zh: 在多轮跨天会话中持续维护项目状态，跟踪任务、决策与阻塞项，自动更新并生成进度汇报。
+name_zh: "跨会话项目管理"
+description_zh: >-
+  跨多次对话长期维护项目状态，跟踪任务、决策、阻塞项和资源，在对话提到项目时自动更新，并生成状态报告和主动提醒。
 examples_zh:
-  - 使用跨会话项目管理完成此任务
-  - 帮我将跨会话项目管理应用到当前项目
+  - "帮我记录这个项目的进度、已做决策和待解决问题，下次聊到时自动更新"
+  - "汇总这周几次对话里关于项目 A 的进展，生成一份状态报告"
 ---
 
 # Cross Conversation Project Manager

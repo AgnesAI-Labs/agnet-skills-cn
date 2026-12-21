@@ -24,11 +24,12 @@ tags:
 examples:
   - Use provider configuration for this task
   - Help me apply provider configuration to my current project
-name_zh: Provider配置与鉴权
-description_zh: 基于Plugin Framework实现Terraform Provider配置、敏感凭证Schema、环境变量回退与未知值保护。
+name_zh: "Terraform Provider 配置与鉴权"
+description_zh: >-
+  用 Terraform Plugin Framework 实现 provider 的配置与认证，包括凭据 schema、环境变量回退、凭据提供链、敏感信息脱敏、配置时校验和清晰诊断信息，解决无有效凭据类报错。
 examples_zh:
-  - 使用 Provider 配置与鉴权完成此任务
-  - 帮我为当前项目实现 Terraform Provider 配置
+  - "帮我的 Terraform provider 实现一套凭据链，依次从配置、环境变量和共享凭据文件读取"
+  - "用户总报找不到有效凭据，帮我改进 Configure 方法的诊断信息"
 ---
 
 # Terraform Provider Configuration and Authentication

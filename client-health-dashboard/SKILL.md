@@ -18,11 +18,12 @@ tags:
 examples:
   - Use client health dashboard for this task
   - Help me apply client health dashboard to my current project
-name_zh: 客户健康度看板
-description_zh: 汇总 CRM、工单、用量与账单数据计算客户健康评分与 RAG 状态，输出按风险排序的行动报告。
+name_zh: "客户健康度看板"
+description_zh: >-
+  汇总 CRM、工单、使用指标、账单和互动日志，为每个客户计算加权健康分、趋势和 RAG 状态，输出按风险排序并附行动建议的报告。
 examples_zh:
-  - 使用客户健康度看板完成此任务
-  - 帮我将客户健康度看板应用到当前项目
+  - "汇总所有客户的健康度，按风险排序生成一份带 RAG 状态的报告"
+  - "结合支持工单和产品使用数据，找出流失风险最高的客户并给出挽回建议"
 ---
 
 # Client Health Dashboard

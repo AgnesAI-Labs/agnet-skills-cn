@@ -22,14 +22,12 @@ tags:
 examples:
   - Use coolify for this task
   - Help me apply coolify to my current project
-name_zh: 冷却
+name_zh: "Coolify 应用部署"
 description_zh: >-
-  在 Coolify 上部署和管理应用程序、数据库和服务。当用户要求将应用程序部署到 Coolify、管理 Coolify
-  部署、检查部署日志、同步环境变量、在 Coolify 上创建或管理数据库、触发部署、管理 Coolify 服务器或解决 Coolify 问题时使用。涵盖
-  Coolify CLI 和 REST API。
+  通过 Coolify CLI 与 REST API 部署和管理应用、数据库与服务，查看部署日志、同步环境变量、触发部署并管理服务器资源，支持 CI/CD 集成。Coolify 是可自托管的开源 PaaS，以 Docker 容器方式部署到自有服务器。
 examples_zh:
-  - 使用coolify 来完成此任务
-  - 帮助我将coolify应用到我当前的项目中
+  - "帮我把这个 Next.js 应用部署到 Coolify，并同步一下环境变量"
+  - "在 Coolify 上建一个带自动备份的 PostgreSQL 数据库，并查看最近一次部署日志"
 ---
 
 # Coolify

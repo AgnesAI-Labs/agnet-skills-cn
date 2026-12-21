@@ -20,11 +20,12 @@ tags:
 examples:
   - Use ra qm skills for this task
   - Help me apply ra qm skills to my current project
-name_zh: 法规质量技能路由
-description_zh: 针对 ISO 13485、MDR、FDA、14971、CAPA、27001/42001、GDPR 与 SOC 2 等合规需求做技能路由。
+name_zh: "法规质量技能路由"
+description_zh: >-
+  医疗科技与健康科技组织的合规技能路由，根据请求分发到 ISO 13485、MDR、FDA、ISO 14971、CAPA、ISO 27001、EU AI Act、GDPR、SOC 2 等 15 个合规技能之一。
 examples_zh:
-  - 使用法规质量技能路由完成此任务
-  - 帮我将法规质量技能路由应用到当前项目
+  - "我们要把 AI 医疗器械卖到欧盟，应该先看哪些合规要求"
+  - "这个请求同时涉及 GDPR 和 ISO 27001，帮我判断该用哪个合规技能"
 ---
 
 # Regulatory Affairs & Quality Management Skills — Router

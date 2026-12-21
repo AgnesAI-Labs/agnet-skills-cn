@@ -18,11 +18,12 @@ tags:
 examples:
   - Use scientific writing for this task
   - Help me apply scientific writing to my current project
-name_zh: 科学论文写作
-description_zh: 起草、修改和审计科研手稿与报告，确保证据溯源明确、遵循报告规范、权责清晰并完成本地一致性校验，助力投稿准备。
+name_zh: "科学论文写作"
+description_zh: >-
+  起草、修订和审查科学论文或报告，要求证据可溯源、覆盖报告规范、明确作者责任，并做保密控制与本地一致性检查，适合稿件章节、参考文献、声明和投稿准备。
 examples_zh:
-  - 在这个任务中使用科学论文写作
-  - 帮我将科学论文写作应用到当前项目中
+  - "帮我根据实验记录起草方法部分的初稿，每个数据都要对应到原始来源"
+  - "审查这份投稿稿件的统计报告是否符合 CONSORT 规范"
 ---
 
 # Scientific Writing

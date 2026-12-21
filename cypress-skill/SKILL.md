@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cypress skill for this task
   - Help me apply cypress skill to my current project
-name_zh: Cypress 测试
-description_zh: 生成 JavaScript/TypeScript 生产级 Cypress E2E 与组件测试，支持本地与 TestMu AI 云执行。
+name_zh: "Cypress 测试生成"
+description_zh: >-
+  生成生产级 Cypress 端到端测试和组件测试（JavaScript/TypeScript），遵循命令链、data-cy 选择器和网络拦截等最佳实践，支持本地运行与 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 Cypress 测试完成此任务
-  - 帮我将 Cypress 测试应用到当前项目中
+  - "用 Cypress 给登录页写一组端到端测试，用 cy.intercept 模拟接口返回"
+  - "给这个 React 组件写 Cypress 组件测试，并在 TestMu AI 云端跑"
 ---
 
 # Cypress Automation Skill

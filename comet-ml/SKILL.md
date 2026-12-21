@@ -22,13 +22,12 @@ tags:
 examples:
   - Use comet ml for this task
   - Help me apply comet ml to my current project
-name_zh: 彗星毫升
+name_zh: "Comet ML 实验追踪"
 description_zh: >-
-  Comet ML 是一个用于跟踪机器学习实验、管理注册模型和比较运行的平台。在记录实验、超参数和指标、注册模型版本或比较训练运行时使用；
-  LLM追踪通过Comet的Opik。帮助开发人员记录实验、比较模型版本并构建可重现的 M
+  Comet ML 是机器学习实验追踪平台，用于记录超参数、指标和代码版本，管理模型版本并对比训练运行；LLM 追踪与评估由 Opik 负责。
 examples_zh:
-  - 使用 comet ml 执行此任务
-  - 帮助我将 comet ml 应用到我当前的项目中
+  - "帮我把这个 PyTorch 训练脚本接入 Comet ML，记录每次实验的超参数和 F1"
+  - "对比最近几个训练 run，找出效果最好的那组配置"
 ---
 
 # Comet ML — ML Experiment Tracking & Model Management

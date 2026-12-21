@@ -22,11 +22,12 @@ tags:
 examples:
   - Use speculative decoding for this task
   - Help me apply speculative decoding to my current project
-name_zh: 投机解码加速
-description_zh: 通过投机解码、Medusa 多头与前瞻解码将 LLM 推理提速 1.5-3.6 倍，降低实时应用延迟。
+name_zh: "投机解码加速"
+description_zh: >-
+  介绍并应用投机解码、Medusa 多头和 Lookahead 解码等 LLM 推理加速技术，可在不损失质量的前提下提速 1.5 到 3.6 倍，降低实时应用延迟。
 examples_zh:
-  - 使用投机解码完成此任务
-  - 帮我将投机解码应用到当前项目中
+  - "怎么用草稿模型做投机解码把 LLM 推理速度提上去"
+  - "帮我在有限显卡上部署带 Medusa 头的模型，降低生成延迟"
 ---
 
 # Speculative Decoding: Accelerating LLM Inference

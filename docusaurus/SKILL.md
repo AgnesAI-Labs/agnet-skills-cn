@@ -22,14 +22,12 @@ tags:
 examples:
   - Use docusaurus for this task
   - Help me apply docusaurus to my current project
-name_zh: 记录龙
+name_zh: "Docusaurus 文档站点"
 description_zh: >-
-  使用 Docusaurus 构建文档网站。当用户要求创建文档网站、构建开发人员门户、设置 API
-  文档、创建知识库、添加版本化文档、构建带搜索的静态文档网站、创建博客和文档或从 ​​GitBook 或 ReadTheDocs
-  迁移时使用。涵盖项目设置、文档结构、版本
+  使用 Docusaurus 搭建文档网站，覆盖项目初始化、侧边栏导航、版本化文档、博客、Algolia 搜索、MDX 组件与部署。
 examples_zh:
-  - 使用 docusaurus 执行此任务
-  - 帮助我将 docusaurus 应用到我当前的项目中
+  - "帮我给这个开源库搭一个 Docusaurus 文档站，带版本管理和搜索"
+  - "从 GitBook 迁移到 Docusaurus，保留原来的目录结构"
 ---
 
 # Docusaurus

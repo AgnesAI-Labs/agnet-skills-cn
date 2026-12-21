@@ -14,11 +14,12 @@ tags:
 examples:
   - Use brief for this task
   - Help me apply brief to my current project
-name_zh: 战略简报撰写
-description_zh: 在正式审议前将战略议题（含备选方案、核心假设与成功标准）提炼为一页纸战略简报。
+name_zh: "战略简报撰写"
+description_zh: >-
+  将原始议题或 office-hours 访谈结果整理成一页式战略简报，列明问题、备选方案、假设、约束、受影响角色及成功与终止标准，供决策会议讨论。
 examples_zh:
-  - 使用战略简报撰写完成此任务
-  - 帮我将当前项目的战略议题整理为一页纸简报
+  - "把我们要不要进入东南亚市场的想法整理成一页战略简报"
+  - "根据刚做完的 office-hours 问答，帮我起草一份可供董事会讨论的简报"
 ---
 
 # /c-level-agents:brief — One-Page Strategy Brief

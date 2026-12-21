@@ -17,11 +17,12 @@ tags:
 examples:
   - Use database migration for this task
   - Help me apply database migration to my current project
-name_zh: 数据库迁移
-description_zh: 跨 ORM 与数据库平台执行架构变更与数据转换，落实零停机迁移策略与安全回滚流程。
+name_zh: "数据库迁移"
+description_zh: >-
+  跨 Sequelize、TypeORM、Prisma 等 ORM 和平台执行数据库迁移，包含零停机策略、数据转换、重命名列、修改列类型以及基于事务和检查点的回滚方案。
 examples_zh:
-  - 使用数据库迁移处理此任务
-  - 帮我将数据库迁移应用到当前项目
+  - "用 Prisma 写一个零停机的迁移，把 users 表的 nickname 列重命名"
+  - "从 Sequelize 迁移到 TypeORM，并准备回滚方案"
 ---
 
 # Database Migration

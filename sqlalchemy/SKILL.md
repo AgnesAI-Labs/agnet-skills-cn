@@ -22,14 +22,12 @@ tags:
 examples:
   - Use sqlalchemy for this task
   - Help me apply sqlalchemy to my current project
-name_zh: sqlalchemy
+name_zh: "SQLAlchemy ORM 开发"
 description_zh: >-
-  SQLAlchemy 是 Python SQL 工具包和 ORM：表被声明为类型化 Python 类，并在同步或异步引擎上使用 select()
-  语句进行查询。当用户要求设置 Python ORM、定义数据库模型、编写异步数据库查询、修复 MissingGreenlet 或 N+1 问题、使用
-  Alembic 管理迁移、升级到 SQLAlchemy 2.1 时使用
+  SQLAlchemy 是 Python 的 SQL 工具包与 ORM，用带类型注解的类声明模型并以 select() 查询同步或异步引擎。涵盖异步配置、模型定义、Alembic 迁移、MissingGreenlet 与 N+1 排查以及 2.1 升级要点。
 examples_zh:
-  - 使用 sqlalchemy 执行此任务
-  - 帮助我将 sqlalchemy 应用到我当前的项目中
+  - "帮我用 SQLAlchemy 2.1 异步模式建一个项目跟踪器的模型和首次 Alembic 迁移"
+  - "查询关系属性时报 MissingGreenlet 错误，帮我定位并修复"
 ---
 
 # SQLAlchemy

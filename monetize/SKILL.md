@@ -18,11 +18,12 @@ tags:
 examples:
   - Use monetize for this task
   - Help me apply monetize to my current project
-name_zh: 个人技能变现
-description_zh: 结合个人履历与隐藏技能盘点副业机会、产品化路径、杠杆行动与薪资突破方案，制定个人增收变现计划。
+name_zh: "个人副业变现规划"
+description_zh: >-
+  根据个人真实履历制定副业增收方案，包含隐性技能盘点、机会扫描、产品化、单一杠杆行动、薪资天花板分析和 AI 起步包，所有数字注明来源或标注，并输出可核查的报告。
 examples_zh:
-  - 使用个人技能变现完成此任务
-  - 帮我将个人技能变现应用到当前项目
+  - "帮我看看我的简历，盘点有哪些技能可以做成副业并给出本周就能开始的一步"
+  - "我一直在做副业但收入上不去，帮我分析薪资天花板和变现路径"
 ---
 
 # Monetize

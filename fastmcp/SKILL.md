@@ -25,14 +25,12 @@ tags:
 examples:
   - Use fastmcp for this task
   - Help me apply fastmcp to my current project
-name_zh: fastmcp
+name_zh: "FastMCP 服务开发"
 description_zh: >-
-  FastMCP 是一个用于构建模型上下文协议 (MCP) 服务器和客户端的 Python 框架：经过修饰的 Python 函数成为 AI
-  代理可以调用的工具、资源或提示，并具有从类型提示生成的模式。当有人要求“用 Python 构建 MCP 服务器”、“创建 FastMCP
-  服务器”、“将此函数作为 to 向 Claude 公开”时使用
+  使用 FastMCP 框架构建 MCP 服务器和客户端，把 Python 函数暴露为 AI 智能体可调用的工具、资源或提示词，支持 stdio、HTTP 传输和 OpenAPI 生成。
 examples_zh:
-  - 使用 fastmcp 执行此任务
-  - 帮助我将 fastmcp 应用到我当前的项目中
+  - "用 FastMCP 写一个 MCP 服务器，把仓库库存查询函数暴露成工具"
+  - "把这个 REST API 的只读接口转成 MCP 工具，并安装到 Claude Code 里"
 ---
 
 # FastMCP — Build MCP servers and clients in Python

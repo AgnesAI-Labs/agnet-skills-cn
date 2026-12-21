@@ -21,11 +21,12 @@ tags:
 examples:
   - Use lightrag for this task
   - Help me apply lightrag to my current project
-name_zh: LightRAG 检索
-description_zh: 基于知识图谱的 RAG 库与服务端，从文档抽取实体和关系，支持局部、全局及混合模式检索问答。
+name_zh: "LightRAG 图谱检索"
+description_zh: >-
+  LightRAG 是基于图的 RAG 库与服务：从文档中抽取实体和关系构建知识图谱，同时建立向量索引，支持 local、global、hybrid 和 mix 四种检索模式，可启动带 Web 界面和 API 的 lightrag-server。
 examples_zh:
-  - 使用 LightRAG 完成此任务
-  - 帮我将 LightRAG 应用到当前项目中
+  - "帮我把这批会议纪要导入 LightRAG，用 hybrid 模式查询几个项目的关联"
+  - "部署一个带 API key 的 lightrag-server，上传文档后用 curl 查询"
 ---
 
 # LightRAG — graph-based retrieval over your documents

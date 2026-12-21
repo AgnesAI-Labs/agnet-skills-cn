@@ -22,14 +22,12 @@ tags:
 examples:
   - Use airtable for this task
   - Help me apply airtable to my current project
-name_zh: 空气台
+name_zh: "Airtable 数据表操作"
 description_zh: >-
-  Airtable 是一个托管电子表格数据库；其 Web API 通过 REST 读取和写入记录、表架构、附件和 Webhooks。当任务涉及读取或写入
-  Airtable 数据、从 CSV 或其他系统导入或更新插入行、将外部源与 Airtable 库同步、使用 Webhooks
-  对记录更改做出反应、连接用户时使用
+  通过 Airtable Web API 读写记录、表结构、附件和 Webhook，支持公式筛选、CSV 导入与 upsert、OAuth 授权和限流重试，适用于同步外部数据源到 Airtable 或排查 422/429 接口错误。
 examples_zh:
-  - 使用airtable 执行此任务
-  - 帮助我将airtable应用到我当前的项目中
+  - "帮我把这个 CSV 导入 Airtable 并按邮箱去重，避免重复记录"
+  - "写一个脚本查询 Airtable 里所有逾期任务，处理一下 429 限流重试"
 ---
 
 # Airtable API Integration

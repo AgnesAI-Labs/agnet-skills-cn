@@ -20,11 +20,12 @@ tags:
 examples:
   - Use commercial skills for this task
   - Help me apply commercial skills to my current project
-name_zh: 商业技能路由
-description_zh: 当商业请求需要路由（定价、交易审查、折扣、渠道、政策、RFP、预测）时分流。
+name_zh: "商业技能路由"
+description_zh: >-
+  商业类请求的分发入口，根据定价、交易评审、折扣、合作伙伴、渠道、政策和 RFP 等信号，将请求路由到对应的商业子技能并返回摘要。
 examples_zh:
-  - 将商业技能路由用于当前任务
-  - 帮我在当前项目中应用商业技能路由
+  - "帮我看看这个客户要的折扣该不该批"
+  - "我要 review 一个企业客户的报价方案，应该走哪个商业技能？"
 ---
 
 # Commercial — Domain Orchestrator

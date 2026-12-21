@@ -16,11 +16,12 @@ tags:
 examples:
   - Use fastapi templates for this task
   - Help me apply fastapi templates to my current project
-name_zh: FastAPI 模板
-description_zh: 使用异步模式、依赖注入与完善错误处理构建生产级 FastAPI 应用及后端 API 项目。
+name_zh: "FastAPI 项目模板"
+description_zh: >-
+  搭建生产级 FastAPI 项目结构与模板，涵盖异步模式、依赖注入、中间件、错误处理、数据库集成和测试规范。
 examples_zh:
-  - 使用 FastAPI 模板处理此任务
-  - 帮我将 FastAPI 模板应用到当前项目
+  - "帮我从零搭一个 FastAPI 后端项目，用异步 SQLAlchemy 和依赖注入"
+  - "给这个 FastAPI 项目补上规范的项目目录结构和测试示例"
 ---
 
 # FastAPI Project Templates

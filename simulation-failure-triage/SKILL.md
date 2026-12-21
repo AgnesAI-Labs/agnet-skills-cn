@@ -23,14 +23,12 @@ tags:
 examples:
   - Use simulation failure triage for this task
   - Help me apply simulation failure triage to my current project
-name_zh: 模拟故障分类
+name_zh: "仿真失败应急分诊"
 description_zh: >-
-  跨代码 (LAMMPS/VASP/QE/MOOSE)
-  模拟故障的第一响应分类：对故障特征进行分类（不收敛、NaN/Inf、爆炸能量、不稳定的时间步长、压力爆炸、丢失电势/赝电势、内存耗尽、进程崩溃/段错误、损坏的输出、不完整的运行）并提出
-  SAFE一次改变一个
+  针对 LAMMPS、VASP、QE、MOOSE 等计算仿真失败的首次分诊，识别不收敛、NaN/Inf、能量发散、时间步不稳定、内存耗尽、段错误等故障特征，并给出安全的一次一变更重试阶梯和停止条件。
 examples_zh:
-  - 使用模拟故障分类来执行此任务
-  - 帮助我将模拟故障分类应用于我当前的项目
+  - "我的 VASP 计算突然报 NaN，帮我分析失败原因和下一步重试方案"
+  - "LAMMPS 跑着跑着就内存耗尽了，先保留证据并做故障分诊"
 ---
 
 # Simulation Failure Triage

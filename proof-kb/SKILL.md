@@ -20,11 +20,12 @@ tags:
 examples:
   - Use proof kb for this task
   - Help me apply proof kb to my current project
-name_zh: 一手实证知识库
-description_zh: 在仓库 seo/kb/ 构建原子化一手实证知识库，以共识加实证卡片升级文章，并将新基准数据自动同步至相关页面。
+name_zh: "一手实证知识库"
+description_zh: >-
+  在仓库中搭建并维护原子化的一手实证知识库（seo/kb/），用共识与 Proof Card 结构起草和升级页面，并把新的基准数据或事实通过 route-fact 同步到所有相关页面。
 examples_zh:
-  - 使用一手实证知识库完成此任务
-  - 帮我将一手实证知识库应用到当前项目中
+  - "帮我在这个仓库初始化 seo/kb 知识库，并把创始人的访谈内容整理成实证卡片"
+  - "我们刚测出一组新的性能数据，帮我同步更新到所有相关对比页和博客"
 ---
 
 # First-hand proof knowledge base (`seo/kb/`)

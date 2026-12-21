@@ -21,11 +21,12 @@ tags:
 examples:
   - Use qdrant vector search for this task
   - Help me apply qdrant vector search to my current project
-name_zh: Qdrant 向量引擎
-description_zh: 基于 Rust 的高性能向量相似度搜索引擎，适用于带过滤的混合检索与大规模生产级 RAG。
+name_zh: "Qdrant 向量检索"
+description_zh: >-
+  使用 Qdrant 高性能向量数据库构建 RAG 和语义搜索系统，支持近邻检索、带元数据过滤的混合搜索、多向量存储、量化和分布式扩展。
 examples_zh:
-  - 使用 Qdrant 向量检索完成此任务
-  - 帮我将 Qdrant 向量检索应用到当前项目中
+  - "用 Qdrant 建一个向量集合，存论文摘要并支持带元数据过滤的混合检索"
+  - "帮我用 Qdrant 和 sentence-transformers 搭建一个 RAG 检索层"
 ---
 
 # Qdrant - Vector Similarity Search Engine

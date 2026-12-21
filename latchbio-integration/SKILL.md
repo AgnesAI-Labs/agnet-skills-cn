@@ -18,11 +18,12 @@ tags:
 examples:
   - Use latchbio integration for this task
   - Help me apply latchbio integration to my current project
-name_zh: Latch 生信平台集成
-description_zh: 利用 Latch SDK、CLI 与 MCP 在 Latch 平台开发、调试与运行 Nextflow/Snakemake 生信流程。
+name_zh: "Latch 生信工作流集成"
+description_zh: >-
+  在 Latch 平台上编写、注册、调试并运行生物信息学工作流，涵盖 Python SDK、CLI、Latch Data 与 Registry、Nextflow、Snakemake 以及 Latch MCP，适用于工作流部署、资源配置、数据搬运和运行监控。
 examples_zh:
-  - 使用 latchbio 集成工具完成此任务
-  - 帮我将 latchbio 集成能力应用到当前项目中
+  - "帮我把这个 Nextflow 流程注册到 Latch 并配置好运行资源"
+  - "用 Latch SDK 写一个处理 FASTQ 的 Python 工作流并试运行"
 ---
 
 # LatchBio Integration

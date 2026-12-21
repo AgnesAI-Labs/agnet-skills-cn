@@ -18,11 +18,12 @@ tags:
 examples:
   - Use spark training gotchas for this task
   - Help me apply spark training gotchas to my current project
-name_zh: Spark 训练避坑
-description_zh: 预检并诊断 NVIDIA DGX Spark 训练的十大常见故障，排查启动失败、128GB 内 OOM 与中途降速问题。
+name_zh: "DGX Spark 训练避坑"
+description_zh: >-
+  在 NVIDIA DGX Spark 上训练前预检并诊断十类已知故障模式，包括 CUDA ABI 不匹配、flash-attn 构建、UMA OOM、热降频和带宽上限等。
 examples_zh:
-  - 使用 Spark 训练避坑处理此任务
-  - 帮我将 Spark 训练避坑应用到当前项目
+  - "DGX Spark 上的训练一启动就段错误，帮我对照十个已知问题排查"
+  - "长时间训练中途变慢，检查是不是热降频或带宽上限"
 ---
 
 # Spark Training Gotchas

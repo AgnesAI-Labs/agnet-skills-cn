@@ -29,11 +29,12 @@ tags:
 examples:
   - Use azure playwright migration skill for this task
   - Help me apply azure playwright migration skill to my current project
-name_zh: Azure PW 迁移
-description_zh: 将 Azure Playwright Workspaces 测试配置与服务从微软云迁移至 TestMu AI 平台。
+name_zh: "Azure Playwright 迁移"
+description_zh: >-
+  把测试自动化从 Azure Playwright Workspaces 迁移到 TestMu AI（原 LambdaTest），涵盖 playwright.service.config 配置、认证方式、网络暴露和报告器替换。
 examples_zh:
-  - 请使用 Azure PW 迁移完成此任务
-  - 帮我将 Azure PW 迁移应用到当前项目中
+  - "帮我把 playwright.service.config.ts 的配置迁移到 TestMu AI"
+  - "Azure Playwright 的 createAzurePlaywrightConfig 在 LambdaTest 里怎么对应"
 ---
 
 # Azure Playwright Workspaces to TestMu AI migration

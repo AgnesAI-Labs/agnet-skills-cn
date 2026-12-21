@@ -17,11 +17,12 @@ tags:
 examples:
   - Use human gate for this task
   - Help me apply human gate to my current project
-name_zh: 人工审批门禁
-description_zh: 在发布需人工签字确认的方案、迁移或高危操作前生成评审页，存在阻塞项或未指定评审人则拦截。
+name_zh: "人工审核门禁"
+description_zh: >-
+  在发布需要人工签字的方案、规格、报告、页面或迁移之前，生成带批注锚点的评审页面并运行门禁脚本，若仍有未关闭的阻塞项或未指定审核人则拒绝放行。
 examples_zh:
-  - 使用人工审批门禁处理此任务
-  - 帮我将人工审批门禁应用到当前项目中
+  - "这份上线方案准备发给团队评审，帮我生成审核页面并确认审核人已指定"
+  - "发布前跑一遍人工门禁，检查评审意见里的阻塞项是否都关闭了"
 ---
 
 # Human Gate

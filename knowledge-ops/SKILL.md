@@ -21,11 +21,12 @@ tags:
 examples:
   - Use knowledge ops for this task
   - Help me apply knowledge ops to my current project
-name_zh: 知识库与SOP运维
-description_zh: 编写、检查并清理SOP与运维手册：自动生成文档、校验5W2H完整性并导入现有知识库。
+name_zh: "SOP 与 Runbook 运维"
+description_zh: >-
+  撰写和校验公司 SOP 与内部 Runbook，用脚本生成文档、检查 5W2H 完整性、验证链接，并导入既有知识库做健康度检查。
 examples_zh:
-  - 使用知识库与 SOP 运维完成此任务
-  - 帮我生成或校验当前项目的 SOP 与运行手册
+  - "用 sop_generator.py 给新员工入职流程生成一份 SOP 文档"
+  - "检查这份 Runbook 的 5W2H 是否齐全，并找出失效的链接"
 ---
 
 # knowledge-ops

@@ -23,14 +23,12 @@ tags:
 examples:
   - Use conform for this task
   - Help me apply conform to my current project
-name_zh: 符合
+name_zh: "Conform 表单验证"
 description_zh: >-
-  Conform 是一个 React 表单验证库，可逐步增强本机 HTML 表单：它根据服务器上以及客户端上的 Zod、Valibot 或 Yup 架构验证
-  FormData，因此表单在 JavaScript 加载之前即可运行。当用户要求使用 Conform 构建表单、验证 Next.js 服务器操作或
-  React Router / Remix acti 时使用
+  Conform 是 React 渐进增强表单验证库，用 Zod、Valibot 或 Yup schema 在服务端和客户端校验原生 FormData，让表单在 JavaScript 加载前也能正常工作。
 examples_zh:
-  - 使用符合此任务
-  - 帮助我申请符合我当前的项目
+  - "用 Conform 写一个在服务端和浏览器都能校验的联系表单"
+  - "帮我用 Conform 实现一个可以增删行的发票表单"
 ---
 
 # Conform

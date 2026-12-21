@@ -17,11 +17,12 @@ tags:
 examples:
   - Use lettuce skill for this task
   - Help me apply lettuce skill to my current project
-name_zh: Lettuce 测试
-description_zh: 生成含特性文件与步骤定义的 Python Lettuce BDD 测试（注：已停止维护，新项目建议用 Behave）。
+name_zh: "Lettuce BDD 测试"
+description_zh: >-
+  为 Python 项目生成 Lettuce BDD 测试，包括 feature 特性文件和步骤定义，并支持在 TestMu AI 云端执行；注意 Lettuce 已基本停止维护，新项目建议改用 Behave。
 examples_zh:
-  - 请使用 Lettuce 测试完成此任务
-  - 帮我将 Lettuce 测试应用到当前项目中
+  - "用 Lettuce 给登录功能写一个 feature 文件和对应的步骤定义"
+  - "把现有的 Lettuce 测试迁移成 Behave，步骤定义应该怎么改？"
 ---
 
 # Lettuce BDD Skill (Legacy)

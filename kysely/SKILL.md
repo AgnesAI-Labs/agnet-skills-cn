@@ -19,13 +19,12 @@ tags:
 examples:
   - Use kysely for this task
   - Help me apply kysely to my current project
-name_zh: 凯瑟利
+name_zh: "Kysely 类型安全 SQL"
 description_zh: >-
-  使用 Kysely 查询生成器编写类型安全的 SQL。当用户要求使用 TypeScript 安全性编写原始 SQL、构建没有 ORM 的查询、使用轻量级
-  SQL 构建器或从具有类型安全性的 Knex 迁移时使用。
+  Kysely 是 TypeScript 类型安全的 SQL 查询构建器，不隐藏 SQL，提供编译期查询校验、自动补全和迁移支持，适合不引入 ORM 或从 Knex 迁移。
 examples_zh:
-  - 使用 kysely 执行此任务
-  - 帮助我将 kysely 应用到我当前的项目中
+  - "用 Kysely 写一个带分页和作者名的帖子查询，保证类型安全"
+  - "把这段 Knex 查询改写成 Kysely，并补上表类型定义"
 ---
 
 # Kysely

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use koa for this task
   - Help me apply koa to my current project
-name_zh: 相思木
+name_zh: "Koa Web 框架"
 description_zh: >-
-  Koa 是来自 Express 背后团队的极简 Node.js Web 框架，围绕 async/await 中间件和单个上下文对象构建。当用户要求使用
-  Koa 构建 REST API 或 Web 服务、向 Koa 应用程序添加路由、正文解析、CORS 或错误处理、编写自定义中间件或从 Express 或从
-  Koa 2 迁移到 Koa 3 时使用。
+  基于 async/await 中间件和单一上下文对象的极简 Node.js Web 框架，可用于构建 REST API、编写自定义中间件，以及从 Express 或 Koa 2 迁移到 Koa 3。
 examples_zh:
-  - 使用 koa 完成此任务
-  - 帮我将 koa 应用到我当前的项目中
+  - "用 Koa 写个 REST API，加上路由、请求体解析、CORS 和统一错误处理"
+  - "把这段 Express 处理函数迁移成 Koa 3 中间件"
 ---
 
 # Koa — Next-Generation Node.js Web Framework

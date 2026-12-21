@@ -17,11 +17,12 @@ tags:
 examples:
   - Use email template builder for this task
   - Help me apply email template builder to my current project
-name_zh: 邮件模板构建
-description_zh: 端到端构建事务性邮件系统，支持 React Email、暗黑模式、多语言及主流发信商集成。
+name_zh: "事务邮件模板构建"
+description_zh: >-
+  端到端搭建事务邮件系统，使用 React Email 或 MJML 编写模板，接入 Resend、Postmark、SendGrid 或 SES，支持预览、国际化、暗色模式和送达率优化。
 examples_zh:
-  - 对当前任务使用邮件模板构建
-  - 帮我在当前项目中构建事务邮件模板
+  - "用 React Email 写欢迎、验证和账单邮件模板，并接入 Resend 发送"
+  - "帮我给现有邮件模板加上多语言支持和本地预览服务器"
 ---
 
 # Email Template Builder

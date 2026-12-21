@@ -20,11 +20,12 @@ tags:
 examples:
   - Use recsys pipeline architect for this task
   - Help me apply recsys pipeline architect to my current project
-name_zh: 推荐排序管线架构
-description_zh: 基于六阶段推荐框架设计可组合排序与信息流管线，适用于内容分发、搜索排序及 RAG 重排。
+name_zh: "推荐管线架构"
+description_zh: >-
+  用 Source 到 SideEffect 的六阶段框架设计可组合的推荐、排序和 feed 管线，适用于内容流、搜索排序、RAG 重排、任务优先级和通知筛选等选出 top K 的场景。
 examples_zh:
-  - 在当前任务中使用推荐排序管线架构
-  - 帮我将推荐排序管线架构应用到当前项目中
+  - "帮我用六阶段框架设计一个内容推荐 feed 管线，选出用户最感兴趣的前 K 条"
+  - "我们的搜索排序结果怎么接进这套推荐管线，Scorer 阶段该怎么设计"
 ---
 
 # Recsys Pipeline Architect

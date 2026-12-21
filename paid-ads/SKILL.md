@@ -17,11 +17,12 @@ tags:
 examples:
   - Use paid ads for this task
   - Help me apply paid ads to my current project
-name_zh: 付费广告投放
-description_zh: 制定 Google、Meta、LinkedIn 或 X 付费广告策略，涵盖账户架构、定向出价、再营销与 ROAS 建模。
+name_zh: "付费广告策略与账户优化"
+description_zh: >-
+  制定和优化 Google、Meta、LinkedIn、X 平台的付费广告策略，涵盖账户结构、受众定向、出价、再营销和预算分配，并可评估账户健康度和建模 ROAS。
 examples_zh:
-  - 使用付费广告投放处理此任务
-  - 帮我将付费广告投放应用到当前项目中
+  - "帮我给 Google 和 Meta 广告账户做一次健康度评分，并给出预算分配建议"
+  - "这个季度的 ROAS 不理想，帮我重新设计受众定向和再营销策略"
 ---
 
 # Paid Ads

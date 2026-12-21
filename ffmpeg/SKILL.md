@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ffmpeg for this task
   - Help me apply ffmpeg to my current project
-name_zh: ffmpeg
+name_zh: "FFmpeg 音视频处理"
 description_zh: >-
-  使用 FFmpeg 转码、转换、编辑和处理音频和视频。当用户要求转换视频格式（webm 到 mp4、mkv 到
-  mp4）、从视频中提取音频、压缩视频文件、修剪或剪切剪辑、连接视频、添加字幕、创建缩略图、应用滤镜、更改分辨率或比特率、重新编码媒体、从视频创建
-  GIF、添加
+  使用 FFmpeg 转码、转换、剪辑和处理音视频，涵盖格式转换、提取音频、压缩体积、裁剪拼接、添加字幕、生成缩略图、应用滤镜、调整分辨率和码率、制作 GIF、加水印与音频响度标准化。
 examples_zh:
-  - 使用 ffmpeg 执行此任务
-  - 帮我将 ffmpeg 应用到我当前的项目中
+  - "把这个 WebM 视频转成 iPhone 能播放的 MP4，顺便压缩到 20MB 以内"
+  - "从这段视频里每 10 秒截一张缩略图，再把背景音乐提取成 MP3"
 ---
 
 # FFmpeg

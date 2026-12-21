@@ -16,11 +16,12 @@ tags:
 examples:
   - Use slack message formatter for this task
   - Help me apply slack message formatter to my current project
-name_zh: Slack消息排版
-description_zh: 将长文本转换为适配Slack的格式，自动添加Emoji、列表、代码块与串回复建议。
+name_zh: "Slack 消息排版"
+description_zh: >-
+  将长文本转换成适合 Slack 发送的格式，使用表情、项目符号、代码块和分线程建议，让消息更清晰易读、互动性更强。
 examples_zh:
-  - 使用Slack消息排版完成此任务
-  - 帮我将Slack消息排版应用到当前项目中
+  - "把这段长周报整理成适合发在 Slack 频道里的格式"
+  - "把发布说明转成 Slack 消息，加上代码块和分线程建议"
 ---
 
 # Slack Message Formatter

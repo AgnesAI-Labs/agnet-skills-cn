@@ -19,13 +19,12 @@ tags:
 examples:
   - Use sqlmap for this task
   - Help me apply sqlmap to my current project
-name_zh: sqlmap
+name_zh: "sqlmap SQL 注入检测"
 description_zh: >-
-  使用 sqlmap 检测和利用 SQL 注入。当用户要求测试 SQL 注入、提取数据库内容、通过 SQLi
-  绕过身份验证、自动注入测试或转储数据库架构时使用。
+  sqlmap 自动检测并利用 SQL 注入漏洞，支持 MySQL、PostgreSQL、MSSQL、Oracle、SQLite 等数据库与多种注入技术，可枚举数据库、导出表数据、读写服务器文件并通过注入执行系统命令。
 examples_zh:
-  - 使用 sqlmap 执行此任务
-  - 帮我将sqlmap应用到我当前的项目中
+  - "帮我确认登录表单的 username 参数是否存在 SQL 注入，并导出 users 表"
+  - "用 sqlmap 爬取整个站点，检查所有表单和参数是否有注入点"
 ---
 
 # sqlmap

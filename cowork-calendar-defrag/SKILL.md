@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork calendar defrag for this task
   - Help me apply cowork calendar defrag to my current project
-name_zh: 日程碎片整理
-description_zh: 借助 Cowork 日历工具审计会议负载与碎片化情况，规划专注时段并起草协调话术以夺回时间。
+name_zh: "日程碎片整理"
+description_zh: >-
+  用 Cowork 日历工具审计日程，统计会议负荷与碎片化程度，评估哪些周期性会议值得保留，提出合并方案与专注时段建议，并起草礼貌的沟通消息来夺回整块时间。
 examples_zh:
-  - 使用日程碎片整理完成此任务
-  - 帮我将日程碎片整理应用到当前项目
+  - "分析我过去四周和下周的日历，看看会议碎片化有多严重，并建议合并哪些重复会议"
+  - "帮我把周三下午清出一块两小时的专注时段，并起草婉拒不必要会议的消息"
 ---
 
 # Cowork Calendar Defrag

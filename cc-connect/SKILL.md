@@ -20,14 +20,12 @@ tags:
 examples:
   - Use cc connect for this task
   - Help me apply cc connect to my current project
-name_zh: cc 连接
+name_zh: "cc-connect 聊天桥接"
 description_zh: >-
-  将本地 AI 编码代理（Claude Code、Cursor、Gemini
-  CLI、Codex）桥接到消息平台（Slack、Telegram、Discord）。使用场合：通过团队聊天控制 AI 代理、通过
-  Slack/Telegram 发送编码任务、构建团队可访问的 AI 工作流程。
+  把本机的 Claude Code、Codex、Cursor、Gemini CLI 等 AI 编码代理接入 Slack、Telegram、Discord、飞书等聊天平台，在团队聊天中直接收发编码任务。
 examples_zh:
-  - 使用 cc connect 执行此任务
-  - 帮助我将 cc 连接应用到我当前的项目
+  - "把本机的 Claude Code 接到 Slack，让我在频道里直接发编码任务"
+  - "配置 cc-connect 让 Telegram 能接收 AI 代理的回复"
 ---
 
 # CC-Connect

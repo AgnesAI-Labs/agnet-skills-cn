@@ -23,11 +23,12 @@ tags:
 examples:
   - Use long context for this task
   - Help me apply long context to my current project
-name_zh: 长上下文扩展
-description_zh: 利用 RoPE、YaRN、ALiBi 与位置插值扩展 Transformer 上下文窗口，支持 32k-128k+ 长文档处理。
+name_zh: "长上下文扩展"
+description_zh: >-
+  用 RoPE、YaRN、ALiBi 和位置插值等技术扩展 Transformer 模型的上下文窗口，处理 32k 至 128k 以上的长文档或微调预训练模型。
 examples_zh:
-  - 使用长上下文扩展完成此任务
-  - 帮我将长上下文扩展应用到当前项目中
+  - "怎么用 YaRN 把 Llama 的上下文窗口从 4k 扩到 64k"
+  - "对比一下 RoPE 和 ALiBi 在长序列上的实现差异"
 ---
 
 # Long Context: Extending Transformer Context Windows

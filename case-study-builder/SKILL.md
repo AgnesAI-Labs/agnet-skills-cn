@@ -17,11 +17,12 @@ tags:
 examples:
   - Use case study builder for this task
   - Help me apply case study builder to my current project
-name_zh: 客户案例生成
-description_zh: 将客户成功案例转化为结构化案例研究，用于商业提案、社会证明及销售沟通。
+name_zh: "客户案例生成"
+description_zh: >-
+  把客户成功项目转化为提案、社交媒体背书和销售对话可用的案例文案，支持两句话短版、故事版和完整案例三种格式。
 examples_zh:
-  - 请使用客户案例生成完成此任务
-  - 帮我将客户案例生成应用到当前项目中
+  - "帮我把这个客户项目整理成一份提案用的两句话案例"
+  - "把上季度的客户成果写成一篇可以放到官网的完整案例"
 ---
 
 # Case Study Builder

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use red team for this task
   - Help me apply red team to my current project
-name_zh: 授权红队演练
-description_zh: 规划和执行授权红队演练与攻击路径分析，结合 MITRE ATT&CK 评估杀伤链与风险。
+name_zh: "授权红队演练"
+description_zh: >-
+  用于已授权的红队演练规划与攻击路径分析，借助 engagement_planner.py 规划杀伤链、MITRE ATT&CK 技术、关键卡点、OPSEC 风险与核心资产目标。
 examples_zh:
-  - 对当前任务使用授权红队演练
-  - 帮我在当前项目中规划红队演练
+  - "帮我规划一次授权红队演练的杀伤链和关键卡点"
+  - "评估这次演练的 OPSEC 风险并给 MITRE ATT&CK 技术排优先级"
 ---
 
 # Red Team

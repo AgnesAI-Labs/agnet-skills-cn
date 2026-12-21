@@ -22,11 +22,12 @@ tags:
 examples:
   - Use ray train for this task
   - Help me apply ray train to my current project
-name_zh: RayTrain集群训练
-description_zh: 跨集群分布式训练编排框架，将PyTorch/TensorFlow扩展至数千节点，内置Ray Tune超参调优、容错机制与弹性伸缩能力。
+name_zh: "Ray Train 分布式训练"
+description_zh: >-
+  跨集群分布式训练编排，支持将 PyTorch、TensorFlow、HuggingFace 从单机扩展到数千节点，内置 Ray Tune 超参搜索、容错与弹性扩缩容。
 examples_zh:
-  - 在这个任务中使用 ray-train
-  - 帮我将 ray-train 应用到当前项目中
+  - "把这段单卡 PyTorch 训练代码改成 Ray Train 多节点分布式训练"
+  - "在 Ray 集群上跑一轮超参数搜索，要带断点续训和故障恢复"
 ---
 
 # Ray Train - Distributed Training Orchestration

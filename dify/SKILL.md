@@ -23,14 +23,12 @@ tags:
 examples:
   - Use dify for this task
   - Help me apply dify to my current project
-name_zh: 修改
+name_zh: "Dify 应用平台"
 description_zh: >-
-  Dify 是一个开源平台，用于构建 LLM 应用程序（例如聊天机器人、代理、工作流程和 RAG 知识库），并将每个已发布的应用程序公开为 REST
-  API。当用户要求使用 Docker Compose 自托管 Dify、配置 Dify 环境变量、调用 Dify 应用程序或工作流 API、将文档上传到
-  Dify 知识库、导出或导出时使用
+  Dify 是开源 LLM 应用平台，可构建聊天机器人、智能体、工作流和 RAG 知识库，并把每个已发布应用暴露为 REST API；技能涵盖 Docker Compose 自托管、环境变量配置、知识库管理、DSL 导入导出和升级备份。
 examples_zh:
-  - 使用 dify 执行此任务
-  - 帮助我将 dify 应用到我当前的项目中
+  - "帮我用 Docker Compose 自托管一套 Dify，并配置好模型密钥。"
+  - "用 difyctl 把这份 DSL 文件导入到另一个实例并运行这个工作流。"
 ---
 
 # Dify — Self-hosted LLM app platform with a REST API

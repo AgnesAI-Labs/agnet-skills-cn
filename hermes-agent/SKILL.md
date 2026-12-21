@@ -23,14 +23,12 @@ tags:
 examples:
   - Use hermes agent for this task
   - Help me apply hermes agent to my current project
-name_zh: 爱马仕代理
+name_zh: "Hermes Agent 智能体"
 description_zh: >-
-  Hermes Agent 是 Nous Research 的开源自我改进 AI
-  代理：一个终端和消息网关代理，可以保存记忆、根据经验编写和修补自己的技能，并搜索过去的会话。当用户要求安装或配置 Hermes
-  Agent、选择其模型提供程序、检查或门控其所学内容（内存、技能、背景知识）时使用
+  Hermes Agent 是 Nous Research 开源的自我改进 AI 智能体，可在终端和消息网关中运行，能保存记忆、从经验中编写和修补技能并检索历史会话，也可嵌入 Python 使用。
 examples_zh:
-  - 使用 Hermes 代理执行此任务
-  - 帮我将hermes代理应用到我当前的项目中
+  - "帮我安装 Hermes Agent 并选择模型提供商"
+  - "查看 Hermes Agent 最近学到了哪些记忆和技能，哪些需要审核"
 ---
 
 # Hermes Agent — Self-Improving AI Agents

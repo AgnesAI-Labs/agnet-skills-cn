@@ -21,11 +21,12 @@ tags:
 examples:
   - Use letsencrypt for this task
   - Help me apply letsencrypt to my current project
-name_zh: SSL 证书配置
-description_zh: 使用 Let's Encrypt 与 Certbot 免费签发和自动续期 TLS/SSL 证书，涵盖 HTTPS、通配符证书及 Docker 配置。
+name_zh: "Let's Encrypt 证书配置"
+description_zh: >-
+  通过 Let's Encrypt 免费自动化证书颁发机构及其官方 ACME 客户端 Certbot 获取和续期 TLS 证书，支持 HTTP-01 与 DNS-01 验证、通配符证书、自动续期，以及在 Docker 中配合 Traefik 自动签发。
 examples_zh:
-  - 使用 Let's Encrypt 完成此任务
-  - 帮我将 Let's Encrypt 应用到当前项目中
+  - "帮我的 Nginx 站点用 Certbot 申请 Let's Encrypt 证书并开启 HTTPS"
+  - "想给 *.example.com 签发通配符证书，并排查为什么自动续期失败了"
 ---
 
 # Let's Encrypt

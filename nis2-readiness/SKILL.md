@@ -21,11 +21,12 @@ tags:
 examples:
   - Use nis2 readiness for this task
   - Help me apply nis2 readiness to my current project
-name_zh: 欧盟 NIS2 合规
-description_zh: 协助医院、能源、交通及数字基础设施等企业应对 NIS2 与德国 BSIG，界定重要实体并把控 24h 预警、72h 通报及月度终报。
+name_zh: "NIS2 合规准备"
+description_zh: >-
+  依据欧盟 NIS2 指令（2022/2555）和德国 NIS2UmsuCG/BSIG，帮助医院、能源、交通等实体完成 24 小时预警、72 小时通报等事件上报，以及实体分级、BSI 注册和条款差距分析。
 examples_zh:
-  - 使用欧盟 NIS2 合规完成此任务
-  - 帮我将欧盟 NIS2 合规应用到当前项目
+  - "医院遭遇勒索软件攻击，按 NIS2 的 24 小时预警和 72 小时通报该怎么准备材料？"
+  - "帮我们判断公司是否属于 NIS2 关键实体，并做第 21 条措施的差距分析"
 ---
 
 # NIS2 Readiness

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use terraform patterns for this task
   - Help me apply terraform patterns to my current project
-name_zh: Terraform模式
-description_zh: 在编辑 .tf 文件前审查 Terraform 模块、State Backend、Provider 配置与 IaC 安全合规性。
+name_zh: "Terraform 模式与安全审查"
+description_zh: >-
+  面向模块设计、远程状态后端、Provider 配置和 IaC 安全审查的 Terraform 工作流，使用脚本分析模块结构并扫描错误配置，输出可执行的评审和加固建议。
 examples_zh:
-  - 使用 Terraform 模式处理此任务
-  - 帮我将 Terraform 模式应用到当前项目中
+  - "帮我审查这份 Terraform 代码，看看模块结构和状态后端有没有问题"
+  - "给这个 Terraform 项目做一次安全审计，找出配置风险"
 ---
 
 # Terraform Patterns

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use pysam for this task
   - Help me apply pysam to my current project
-name_zh: Pysam基因组工具
-description_zh: 提供基于Python/HTSlib的基因组文件工作流，支持读写、查询和过滤SAM/BAM/CRAM、VCF/BCF、FASTA/FASTQ及tabix数据。
+name_zh: "pysam 基因组文件处理"
+description_zh: >-
+  使用 pysam 读写和查询 SAM/BAM/CRAM、VCF/BCF、FASTA/FASTQ 及 tabix 索引文件，涵盖 pileup、覆盖度统计、索引构建、CRAM 参考序列和 samtools/bcftools 封装调用。
 examples_zh:
-  - 在这个任务中使用 pysam
-  - 帮我将 pysam 应用到当前项目中
+  - "用 pysam 读取这个 BAM 文件，统计每个外显子的覆盖度"
+  - "帮我用 pysam 过滤 VCF 里的低质量变异并重新建索引"
 ---
 
 # pysam

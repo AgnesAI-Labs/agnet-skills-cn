@@ -17,11 +17,12 @@ tags:
 examples:
   - Use senior fullstack for this task
   - Help me apply senior fullstack to my current project
-name_zh: 资深全栈工程师
-description_zh: 协助全栈项目技术栈选型（Next.js、FastAPI、Django 等）、脚手架搭建与代码质量审计。
+name_zh: "资深全栈工程师"
+description_zh: >-
+  启动全栈项目或审计现有代码库，帮助选择 Next.js、FastAPI、MERN、Django 等技术栈，生成项目脚手架并评估代码质量。
 examples_zh:
-  - 对当前任务调用资深全栈工程师
-  - 帮我在当前项目中应用全栈架构指导
+  - "我想做一个团队任务管理应用，帮我选个技术栈并生成项目脚手架"
+  - "帮我全面检查这个现有代码库的结构和代码质量，列出需要改进的地方"
 ---
 
 # Senior Fullstack

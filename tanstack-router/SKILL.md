@@ -22,14 +22,12 @@ tags:
 examples:
   - Use tanstack router for this task
   - Help me apply tanstack router to my current project
-name_zh: tanstack 路由器
+name_zh: "TanStack Router 路由"
 description_zh: >-
-  React 的类型安全路由，具有基于文件的路由、经过验证的搜索参数、加载器和自动代码分割。当有人要求“为 React
-  设置路由”、“类型安全路由器”、“TanStack Router”、“基于文件的路由”、“搜索参数验证”、“用类型安全的内容替换 React
-  Router”或“添加路由级数据加载”时使用。覆盖 f
+  为 React 应用配置类型安全的 TanStack Router，支持文件路由、Zod 校验的搜索参数、路由 loader、布局和自动代码分割。
 examples_zh:
-  - 使用 tanstack 路由器执行此任务
-  - 帮助我将 tanstack 路由器应用到我当前的项目中
+  - "用 TanStack Router 的文件路由搭一个带筛选参数校验的仪表板"
+  - "把项目从 React Router 迁移到类型安全的 TanStack Router"
 ---
 
 # TanStack Router

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use scribiz for this task
   - Help me apply scribiz to my current project
-name_zh: Scribiz音视频
-description_zh: 使用 Scribiz 提取音视频转录文本、画面文字、摘要与章节，支持生成 SRT/VTT 字幕及改写博客或社媒贴。
+name_zh: "Scribiz 音视频转录"
+description_zh: >-
+  通过 Scribiz 获取任意视频或音频的逐字稿、屏幕文字、摘要和章节，支持 YouTube、TikTok、播客和本地文件，可生成 SRT/VTT 字幕并基于内容问答。
 examples_zh:
-  - 使用 Scribiz 完成此任务
-  - 帮我将 Scribiz 应用到当前项目中
+  - "用 Scribiz 把这条 YouTube 访谈视频转成带时间戳的字幕和摘要"
+  - "帮我总结这个播客单集的核心观点，并列出可以写进博客的要点"
 ---
 
 # Scribiz

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use refactor module for this task
   - Help me apply refactor module to my current project
-name_zh: 模块架构重构
-description_zh: 遵循HashiCorp模块设计原则与最佳实践，将单体Terraform配置重构为可复用的标准模块。
+name_zh: "Terraform 模块化重构"
+description_zh: >-
+  按照 HashiCorp 模块设计原则和社区最佳实践，把单体 Terraform 配置重构为可复用、易维护的模块，并处理变量输出接口、状态迁移和模块文档。
 examples_zh:
-  - 使用模块架构重构完成此任务
-  - 帮我将当前项目的 Terraform 配置重构为模块
+  - "把我们这个单体 Terraform 配置拆成可复用的模块"
+  - "帮我把现有 Terraform 资源迁移到新模块并规划 state mv"
 ---
 
 # Skill: Refactor Module

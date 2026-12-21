@@ -21,13 +21,12 @@ tags:
 examples:
   - Use activepieces for this task
   - Help me apply activepieces to my current project
-name_zh: 活动件
+name_zh: "Activepieces 工作流自动化"
 description_zh: >-
-  Activepieces 是一个开源工作流程自动化平台，具有可视化构建器、400 多个集成（“片段”）、代码步骤、分支、循环和
-  Webhooks。当用户要求自行托管 Zapier 或 n8n 替代方案、使用无代码构建器自动化工作流程、构建自定义集成块或设置开源业务自动化时使用。
+  Activepieces 是开源工作流自动化平台，提供可视化流程构建器、400 多个集成组件、代码步骤、分支循环和 webhook，支持 Docker Compose 自托管。适用于替代 Zapier 或 n8n，以及开发自定义集成组件。
 examples_zh:
-  - 使用活动件执行此任务
-  - 帮助我将 activepieces 应用到我当前的项目中
+  - "用 Docker Compose 把 Activepieces 部署到我们团队服务器上"
+  - "在 Activepieces 里做一个流程，大额订单进来时自动通知 Slack"
 ---
 
 # Activepieces

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use rag implementation for this task
   - Help me apply rag implementation to my current project
-name_zh: RAG 系统实现
-description_zh: 结合向量数据库与语义检索构建检索增强生成（RAG）系统，用于文档问答与 LLM 外部知识库集成。
+name_zh: "RAG 系统实现"
+description_zh: >-
+  为大语言模型应用实现检索增强生成系统，涵盖向量数据库、嵌入模型、检索策略、重排序和 LangGraph 集成，适用于文档问答和知识库助手。
 examples_zh:
-  - 使用 RAG 系统实现处理此任务
-  - 帮我将 RAG 系统实现应用到当前项目
+  - "帮我用 LangGraph 搭一个基于公司文档的问答系统，回答要带来源引用"
+  - "这个 RAG 检索召回不准，帮我加上重排序和混合检索"
 ---
 
 # RAG Implementation

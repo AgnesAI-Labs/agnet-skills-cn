@@ -18,11 +18,12 @@ tags:
 examples:
   - Use pyzotero for this task
   - Help me apply pyzotero to my current project
-name_zh: PyZotero文献管理
-description_zh: 使用pyzotero客户端通过Zotero Web API v3或本地API管理文献库，支持条目、分类、标签、附件的增删改查与引用导出。
+name_zh: "PyZotero 文献库管理"
+description_zh: >-
+  使用 pyzotero 通过 Zotero Web API v3 或本地 API 管理文献库，支持检索、创建、更新和删除条目、分类、标签与附件，以及导出 BibTeX 引用。
 examples_zh:
-  - 在这个任务中使用 pyzotero
-  - 帮我将 pyzotero 应用到当前项目中
+  - "用 pyzotero 把这篇论文添加到 Zotero 的指定分类，并导出 BibTeX"
+  - "帮我搜索 Zotero 文献库里关于 transformer 的条目并列出标签"
 ---
 
 # Pyzotero

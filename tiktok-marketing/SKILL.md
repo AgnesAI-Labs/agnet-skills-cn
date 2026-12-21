@@ -22,14 +22,12 @@ tags:
 examples:
   - Use tiktok marketing for this task
   - Help me apply tiktok marketing to my current project
-name_zh: 抖音营销
+name_zh: "TikTok 营销"
 description_zh: >-
-  创建、优化和自动化 TikTok 内容，以提高品牌知名度、受众增长和转化。当有人要求“在 TikTok 上成长”、“创建 TikTok
-  内容”、“TikTok 营销策略”、“TikTok API 集成”、“自动化 TikTok 发布”、“TikTok 分析”或“TikTok
-  商业版”时使用。涵盖短视频策略、流行声音、Ti
+  帮助创建、优化并自动化 TikTok 内容，覆盖短视频策略、热门音频、推荐算法机制、文案与话题标签、Content Posting API 以及账号增长方法，适用于品牌曝光、涨粉和转化等营销场景。
 examples_zh:
-  - 使用抖音营销来完成此任务
-  - 帮我将抖音营销应用到我当前的项目中
+  - "帮我给一家咖啡烘焙店做一份 TikTok 内容发布计划"
+  - "写一段调用 TikTok Content Posting API 自动发布视频的代码"
 ---
 
 # TikTok Marketing

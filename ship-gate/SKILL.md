@@ -17,11 +17,12 @@ tags:
 examples:
   - Use ship gate for this task
   - Help me apply ship gate to my current project
-name_zh: 上线发布门禁
-description_zh: 在部署上线前从安全、数据库、部署、AI、依赖与可观测性六个维度扫描代码库，拦截严重隐患。
+name_zh: "上线前发布门禁"
+description_zh: >-
+  在部署或上线前扫描代码库，覆盖安全、数据库、部署、AI、依赖和可观测性等类别，输出通过、失败或人工确认结果，并在关键项未通过时拦截发布。
 examples_zh:
-  - 使用上线发布门禁处理此任务
-  - 帮我将上线发布门禁应用到当前项目中
+  - "我要发布到生产了，先跑一遍上线门禁检查"
+  - "部署前审计一下这个项目的安全、数据库迁移和依赖风险"
 ---
 
 # Ship Gate

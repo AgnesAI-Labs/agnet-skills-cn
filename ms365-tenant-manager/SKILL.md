@@ -18,11 +18,12 @@ tags:
 examples:
   - Use ms365 tenant manager for this task
   - Help me apply ms365 tenant manager to my current project
-name_zh: M365租户管理
-description_zh: 管理 Microsoft 365 租户，包括 Entra ID、Exchange、Teams、权限及 PowerShell 生成。
+name_zh: "Microsoft 365 租户管理"
+description_zh: >-
+  面向 Microsoft 365 全局管理员，管理 Entra ID 用户、Exchange Online、Teams、许可证、条件访问与合规报告，并提供脚本工具生成 PowerShell 完成租户初始化、安全加固和用户离职流程。
 examples_zh:
-  - 对当前任务使用 M365 租户管理
-  - 帮我在当前项目中管理 M365 租户
+  - "帮我规划新 Microsoft 365 租户的初始化，并生成对应的 PowerShell 脚本"
+  - "从 CSV 批量开通 Entra ID 用户并给管理员配置要求 MFA 的条件访问策略"
 ---
 
 # Microsoft 365 Tenant Manager

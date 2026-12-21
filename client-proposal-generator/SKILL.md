@@ -19,11 +19,12 @@ tags:
 examples:
   - Use client proposal generator for this task
   - Help me apply client proposal generator to my current project
-name_zh: 客户提案生成器
-description_zh: 根据客户背景与需求范围生成专业咨询提案 proposal.md，涵盖方案、排期、团队及多档报价。
+name_zh: "客户提案生成器"
+description_zh: >-
+  根据客户名称、问题描述和大致范围生成完整咨询提案，包含执行摘要、问题陈述、方法、时间线、团队、分级报价和条款，并调研客户公司做个性化。
 examples_zh:
-  - 使用客户提案生成器完成此任务
-  - 帮我将客户提案生成器应用到当前项目
+  - "根据这个客户简报生成一份完整的咨询提案，含三档报价和时间线"
+  - "帮我为这家公司写一份数字化转型项目提案，先调研下他们的业务"
 ---
 
 # Client Proposal Generator

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use swarm intelligence for this task
   - Help me apply swarm intelligence to my current project
-name_zh: 群体智能
-description_zh: 构建群体智能系统，多个 AI 代理协作进行预测并解决复杂问题。使用时机：实施整体人工智能预测、构建基于共识的决策系统、创建多智能体预测市场。
+name_zh: "群体智能编排"
+description_zh: >-
+  构建多个 AI 智能体协作预测与决策的系统，包含投票聚合的预测群、多轮辩论收敛群和分工专家群，并提醒大语言模型集成的收益需实测验证。
 examples_zh:
-  - 使用群体智能来完成此任务
-  - 帮助我将群体智能应用到我当前的项目中
+  - "用多个不同角色的智能体对下季度市场趋势投票预测"
+  - "搭一个辩论群让智能体多轮讨论后给出商业分析结论"
 ---
 
 # Swarm Intelligence

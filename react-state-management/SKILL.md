@@ -17,11 +17,12 @@ tags:
 examples:
   - Use react state management for this task
   - Help me apply react state management to my current project
-name_zh: React 状态管理
-description_zh: 掌握 Redux Toolkit、Zustand、Jotai 与 React Query，规范全局状态、服务端状态管理与方案选型。
+name_zh: "React 状态管理"
+description_zh: >-
+  现代 React 状态管理方案指南，覆盖 Redux Toolkit、Zustand、Jotai 和 React Query，帮助在全局状态、服务端状态和数据同步之间做选型。
 examples_zh:
-  - 使用 React 状态管理处理此任务
-  - 帮我将 React 状态管理应用到当前项目
+  - "我们这个 React 项目该用 Zustand 还是 Redux Toolkit，帮我分析一下"
+  - "用 React Query 管理接口数据并实现乐观更新"
 ---
 
 # React State Management

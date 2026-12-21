@@ -21,11 +21,12 @@ tags:
 examples:
   - Use chaos engineering for this task
   - Help me apply chaos engineering to my current project
-name_zh: 混沌工程实验
-description_zh: 在故障注入或 GameDay 前设计稳态与熔断标准、测算爆炸半径并生成事后复盘报告。
+name_zh: "混沌工程实验"
+description_zh: >-
+  规划生产环境混沌实验与故障注入，定义稳态指标和中止条件、评估爆炸半径，并撰写实验复盘报告。
 examples_zh:
-  - 对当前任务使用混沌工程实验
-  - 帮我在当前项目中设计混沌工程实验
+  - "帮我设计一个生产环境的 Redis 故障注入实验，并定好中止条件"
+  - "算一下这次混沌实验的爆炸半径，评估是否安全"
 ---
 
 # Chaos Engineering

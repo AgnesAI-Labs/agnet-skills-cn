@@ -21,15 +21,12 @@ tags:
 examples:
   - Use resume tailor for this task
   - Help me apply resume tailor to my current project
-name_zh: 简历裁缝
+name_zh: "简历定制优化"
 description_zh: >-
-  通过匹配关键字并突出显示相关经验，针对特定工作申请优化您的简历。 Use when a user asks to tailor a resume,
-  optimize a CV for a job, match a resume to a job description, improve ATS
-  compatibility, customize a resume for a specific role, or align experience
-  with job requirements.
+  针对具体职位描述优化简历，分析关键词差距、重排内容顺序并重写经历要点，提高 ATS 兼容性和面试邀约率。
 examples_zh:
-  - 使用简历裁缝来完成此任务
-  - 帮助我将简历定制应用到我当前的项目中
+  - "帮我按这份数据工程师的 JD 定制优化我的简历"
+  - "检查我的简历和这个岗位描述的关键词匹配度，给出修改建议"
 ---
 
 # Resume Tailor

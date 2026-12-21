@@ -19,11 +19,12 @@ tags:
 examples:
   - Use investor update writer for this task
   - Help me apply investor update writer to my current project
-name_zh: 投资人月报撰写
-description_zh: 基于 KPI、里程碑与财务数据撰写专业投资人进展汇报，支持从种子轮到 B 轮的多种沟通语气。
+name_zh: "投资人更新撰写"
+description_zh: >-
+  根据 KPI、里程碑、挑战和财务数据生成月度或季度投资人更新，涵盖亮点、指标面板、产品进展、团队动态与后续需求。
 examples_zh:
-  - 使用投资人月报撰写完成此任务
-  - 帮我将投资人月报撰写应用到当前项目
+  - "根据这些 KPI 帮我写一份给天使投资人的季度更新"
+  - "整理本月营收和烧钱率，生成投资人月报"
 ---
 
 # Investor Update Writer

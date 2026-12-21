@@ -18,11 +18,12 @@ tags:
 examples:
   - Use gmail to crm pipeline for this task
   - Help me apply gmail to crm pipeline to my current project
-name_zh: 邮件线索入库
-description_zh: 通过 MCP 连接器读取 Gmail 进线线索，按 ICP 匹配度评分、拟定回复并将合格线索写入 CRM。
+name_zh: "Gmail 邮件线索转 CRM"
+description_zh: >-
+  通过 MCP 连接器读取 Gmail 收件箱中的潜在客户邮件，按理想客户画像评分、起草个性化回复，并把合格线索和联系人信息写入 CRM 数据库。
 examples_zh:
-  - 使用邮件线索入库完成此任务
-  - 帮我将邮件线索入库应用到当前项目
+  - "把今天 Gmail 里没读的询价邮件筛选出来，按 ICP 打分后写入 CRM。"
+  - "给符合画像的潜在客户起草回复草稿，并把联系人和公司信息录入 Supabase。"
 ---
 
 # Gmail-to-CRM Pipeline

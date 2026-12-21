@@ -16,11 +16,12 @@ tags:
 examples:
   - Use email sequence for this task
   - Help me apply email sequence to my current project
-name_zh: 自动化邮件序列
-description_zh: 为已订阅用户规划欢迎、引导、培育或召回邮件序列，设计发送时机、触发与退出条件并评分优化。
+name_zh: "邮件培育序列设计"
+description_zh: >-
+  为欢迎、引导、培育、唤回等邮件序列规划发送时机、触发条件和退出规则，并用 sequence_analyzer.py 对序列进行评分分析。
 examples_zh:
-  - 使用自动化邮件序列处理此任务
-  - 帮我将自动化邮件序列应用到当前项目中
+  - "帮我设计一个 5 封的新用户欢迎引导邮件序列，包含发送间隔和退出条件"
+  - "给 30 天没登录的用户做一个唤回邮件序列，并评估效果指标"
 ---
 
 # Email Sequence Design

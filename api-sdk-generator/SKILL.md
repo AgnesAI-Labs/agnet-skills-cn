@@ -23,11 +23,12 @@ tags:
 examples:
   - Use api sdk generator for this task
   - Help me apply api sdk generator to my current project
-name_zh: API SDK 生成
-description_zh: 为 REST API 生成多语言客户端 SDK 代码、请求响应模型及封装库（如 TypeScript、Python）。
+name_zh: "API SDK 生成"
+description_zh: >-
+  为任意 REST API 生成客户端 SDK 代码、封装库、请求响应模型和分页辅助类，支持 Python、TypeScript 等语言的类型化模型与重试逻辑。
 examples_zh:
-  - 请使用 API SDK 生成器完成此任务
-  - 帮我将 API SDK 生成器应用到当前项目中
+  - "根据这份接口定义帮我生成一个 Python 客户端 SDK，包含重试和分页"
+  - "用 TypeScript 给我们的 API 写一套带类型定义和错误类的 SDK"
 ---
 
 # API SDK & Codegen Skill

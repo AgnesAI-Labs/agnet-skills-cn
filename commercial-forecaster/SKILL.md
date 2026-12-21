@@ -21,11 +21,12 @@ tags:
 examples:
   - Use commercial forecaster for this task
   - Help me apply commercial forecaster to my current project
-name_zh: 商业收入预测
-description_zh: 构建 Bookings、ARR、Pipeline 或 NRR 预测，展示各阶段转化假设与置信度。
+name_zh: "商业收入预测"
+description_zh: >-
+  面向销售与财务负责人的收入预测工具，生成 commit、best-case 和 pipe-only 三档 bookings 预测，按 cohort 投影 ARR，并评估各漏斗阶段的转化置信度。
 examples_zh:
-  - 将商业收入预测用于当前任务
-  - 帮我在当前项目中应用商业收入预测
+  - "帮我做下季度 bookings 预测，分 commit、best-case 和 pipe-only 三档"
+  - "按 cohort 投影未来 8 个季度的 ARR，看看新客户流失是否被整体 NRR 掩盖"
 ---
 
 # commercial-forecaster

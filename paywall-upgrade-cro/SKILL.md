@@ -17,11 +17,12 @@ tags:
 examples:
   - Use paywall upgrade cro for this task
   - Help me apply paywall upgrade cro to my current project
-name_zh: 付费墙转化优化
-description_zh: 用于设计或优化应用内付费墙、升级弹窗、功能限制与试用到期页，针对已感知价值的用户提升升级转化；公开定价页请用 page-cro。
+name_zh: "付费墙转化优化"
+description_zh: >-
+  设计或优化应用内付费墙、升级弹窗、功能锁和试用到期页面的转化策略，在用户已获得价值时触发升级引导。适用于订阅产品的付费墙文案、触发时机与升级流程改进。
 examples_zh:
-  - 使用付费墙转化优化完成此任务
-  - 帮我将付费墙转化优化应用到当前项目
+  - "帮我优化试用到期弹窗，提高付费转化率"
+  - "设计一个功能锁付费墙，在用户用到第三次时触发升级"
 ---
 
 # Paywall and Upgrade Screen CRO

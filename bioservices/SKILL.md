@@ -16,11 +16,12 @@ tags:
 examples:
   - Use bioservices for this task
   - Help me apply bioservices to my current project
-name_zh: BioServices
-description_zh: 通过 BioServices Python 接口访问 UniProt、KEGG、ChEMBL 等数据库，实现跨库注释与通路检索。
+name_zh: "BioServices 生物数据接口"
+description_zh: >-
+  通过 BioServices 的 Python 接口访问 UniProt、KEGG、ChEMBL、Reactome、QuickGO 等生信服务，用于跨库蛋白注释、通路检索和化合物标识映射。
 examples_zh:
-  - 在当前任务中使用 BioServices 数据接口
-  - 帮我将 BioServices 数据接口应用到当前项目中
+  - "用 BioServices 查 TP53 在 UniProt 的序列，并映射到 KEGG 通路"
+  - "把一批化合物的 PubChem ID 通过 UniChem 转换成 ChEMBL ID"
 ---
 
 # BioServices

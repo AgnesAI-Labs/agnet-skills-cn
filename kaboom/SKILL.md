@@ -21,14 +21,12 @@ tags:
 examples:
   - Use kaboom for this task
   - Help me apply kaboom to my current project
-name_zh: 卡布姆
+name_zh: "Kaboom 2D 游戏开发"
 description_zh: >-
-  使用 Kaboom.js 在 JavaScript 中构建 2D 浏览器游戏，其维护的继承者是 KAPLAY。提供实体组件系统、内置物理、精灵动画、场景和
-  ASCII 地图级别。当用户需要快速浏览器游戏、game-jam 原型、平台游戏或 Kaboom/Kaplay 项目，或者想要将 Kaboom 游戏迁移到
-  KAPLAY 时使用。
+  用 Kaboom.js 及其维护中的后继 KAPLAY 在浏览器里构建 2D 游戏，涵盖实体组件、内置物理、精灵动画、场景和 ASCII 地图关卡，也支持从 Kaboom 迁移到 KAPLAY。
 examples_zh:
-  - 使用 kaboom 执行此任务
-  - 帮助我将 kaboom 应用到我当前的项目中
+  - "用 KAPLAY 写个平台跳跃小游戏原型，带金币收集和碰撞检测"
+  - "帮我把这个 Kaboom 项目迁移到 KAPLAY 并更新导入语句"
 ---
 
 # Kaboom (Kaplay)

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use checkly for this task
   - Help me apply checkly to my current project
-name_zh: 检查
+name_zh: "Checkly 合成监控"
 description_zh: >-
-  Checkly 是一个综合监控平台，可从全球各地运行 API 检查和 Playwright 浏览器检查，并允许您使用 Checkly CLI
-  将它们定义为代码。当开发人员要求将监控设置为代码、编写 API 或浏览器检查、配置 Slack 或电子邮件警报、部署后在 CI 中运行检查或转向
-  Playwright 测试时使用
+  用 Checkly 编写 API 检查和 Playwright 浏览器检查并全球定时运行，支持监控即代码、Slack 告警以及在部署后于 CI 中执行检查。
 examples_zh:
-  - 使用 checkly 执行此任务
-  - 帮我检查一下我当前的项目
+  - "帮我用 Checkly CLI 每分钟检查一次公开 API，失败时发 Slack 告警"
+  - "把现有的 Playwright 测试接入 Checkly 作为生产环境监控"
 ---
 
 # Checkly — Synthetic Monitoring and Testing

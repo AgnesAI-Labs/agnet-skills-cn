@@ -17,11 +17,12 @@ tags:
 examples:
   - Use interview system designer for this task
   - Help me apply interview system designer to my current project
-name_zh: 面试体系设计
-description_zh: 设计招聘面试流程、胜任力矩阵、评分标准与题库，按岗位规划面试轮次并校准面试官尺度。
+name_zh: "面试体系设计"
+description_zh: >-
+  按岗位和职级设计结构化面试流程、胜任力矩阵、评分标准和题库，并检查面试官的评分校准与流程一致性。
 examples_zh:
-  - 使用面试体系设计处理此任务
-  - 帮我将面试体系设计应用到当前项目中
+  - "帮我为高级后端工程师设计一套完整的面试轮次和评分表"
+  - "检查我们现有面试题库和评分标准是否一致"
 ---
 
 # Interview System Designer

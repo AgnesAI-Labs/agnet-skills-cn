@@ -20,14 +20,12 @@ tags:
 examples:
   - Use bun for this task
   - Help me apply bun to my current project
-name_zh: 面包
+name_zh: "Bun JavaScript 运行时"
 description_zh: >-
-  协助使用 Bun 作为一体化 JavaScript/TypeScript 运行时、包管理器、捆绑器和测试运行器。在构建 HTTP
-  服务器、管理包、运行测试或从 Node.js
-  迁移时使用。触发词：bun、bunserve、buninstall、buntest、bunbuild、javascriptruntime、bunruntime。
+  Bun 是集 JavaScript/TypeScript 运行时、包管理器、打包器和测试运行器于一体的工具，支持直接运行 .ts 文件、内置 HTTP 服务器和 SQLite 等能力，适用于搭建服务、管理依赖、运行测试或从 Node.js 迁移。
 examples_zh:
-  - 使用面包来完成此任务
-  - 帮助我将bun应用到我当前的项目中
+  - "用 Bun 内置的 Bun.serve 写一个简单的 HTTP API 服务"
+  - "帮我把这个 Express 项目从 Node.js 迁移到 Bun，并跑一遍测试"
 ---
 
 # Bun

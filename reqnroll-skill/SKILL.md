@@ -21,11 +21,12 @@ tags:
 examples:
   - Use reqnroll skill for this task
   - Help me apply reqnroll skill to my current project
-name_zh: Reqnroll 测试
-description_zh: 生成 C# 生产级 Reqnroll BDD 脚本（Selenium/Appium），支持 NUnit 本地并行及 SpecFlow 迁移。
+name_zh: "Reqnroll BDD 自动化"
+description_zh: >-
+  为 C# 编写生产级 Reqnroll BDD 自动化测试，覆盖基于 Selenium 3/4 的 Web 测试和基于 Appium 2 的移动测试，支持 NUnit 并行执行、TestMu AI 云端运行及从 SpecFlow 迁移。
 examples_zh:
-  - 请使用 Reqnroll 测试完成此任务
-  - 帮我将 Reqnroll 测试应用到当前项目中
+  - "帮我用 Reqnroll 写一个登录功能的 Gherkin 场景和步骤定义"
+  - "把现有 SpecFlow 项目迁移到 Reqnroll 并接入 TestMu 云端跑浏览器测试"
 ---
 
 ## Overview

@@ -23,13 +23,12 @@ tags:
 examples:
   - Use hotjar for this task
   - Help me apply hotjar to my current project
-name_zh: 热罐
+name_zh: "Hotjar 行为分析"
 description_zh: >-
-  Hotjar 将热图、会话记录、调查和反馈小部件添加到网站中，以便您可以了解访问者实际如何使用它。涵盖安装跟踪片段或 @hotjar/browser
-  包、识别用户、发送事件、SPA 页面更改、CSP 随机数、隐私元素抑制以及将会话链接到 Google Analytics。当出现以下情况时使用
+  Hotjar 为网站添加热力图、会话录制、问卷和反馈组件，本技能涵盖跟踪脚本或 @hotjar/browser 的安装、用户识别、事件发送、SPA 页面切换、CSP 配置和敏感字段屏蔽。
 examples_zh:
-  - 使用 hotjar 执行此任务
-  - 帮助我将 hotjar 应用到我当前的项目中
+  - "在 Next.js 商店里只对生产环境接入 Hotjar"
+  - "结账完成后弹出 Hotjar 问卷，并给这些会话打上标签"
 ---
 
 # Hotjar

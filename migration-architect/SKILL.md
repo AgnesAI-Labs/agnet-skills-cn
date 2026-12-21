@@ -17,11 +17,12 @@ tags:
 examples:
   - Use migration architect for this task
   - Help me apply migration architect to my current project
-name_zh: 零停机迁移架构
-description_zh: 为数据库、表结构与服务设计零停机分阶段迁移方案，包含兼容性检查与回滚脚本。
+name_zh: "零停机迁移架构"
+description_zh: >-
+  为表结构、数据库和服务变更规划零停机或低停机迁移，提供分阶段方案、兼容性检查和回滚脚本生成。
 examples_zh:
-  - 使用零停机迁移架构处理此任务
-  - 帮我将零停机迁移架构应用到当前项目中
+  - "我们需要在线修改订单表结构，帮我规划一个零停机迁移方案"
+  - "设计数据库从 MySQL 迁移到 PostgreSQL 的分阶段方案和回滚脚本"
 ---
 
 # Migration Architect

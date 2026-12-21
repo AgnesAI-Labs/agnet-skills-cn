@@ -23,14 +23,12 @@ tags:
 examples:
   - Use structured output for this task
   - Help me apply structured output to my current project
-name_zh: 结构化输出
+name_zh: "结构化输出"
 description_zh: >-
-  强制 LLM 返回类型化、经过验证的 JSON — 而不是自由文本。当有人要求“从 LLM 获取结构化数据”、“将 LLM 响应解析为 JSON”、“使
-  AI 返回类型化输出”、“验证 LLM 输出”、“使用 AI 提取结构化数据”、“使用 OpenAI 的讲师”或“从 Claude/GPT 获取可靠的
-  JSON”时使用。涵盖 OpenAI 结构化输出、Anthropic
+  让大语言模型返回符合指定 schema 的类型化 JSON，而不是自由文本，覆盖 OpenAI Structured Outputs、Anthropic JSON outputs、Instructor 库、Zod 与 Pydantic 校验以及格式错误时的重试策略。
 examples_zh:
-  - 使用结构化输出执行此任务
-  - 帮助我将结构化输出应用到我当前的项目中
+  - "帮我让 Claude 把这张发票提取成固定字段的 JSON 并做校验"
+  - "用 OpenAI Structured Outputs 写一个能稳定返回结构化数据的接口"
 ---
 
 # Structured Output

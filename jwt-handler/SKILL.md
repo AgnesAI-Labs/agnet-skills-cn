@@ -21,14 +21,12 @@ tags:
 examples:
   - Use jwt handler for this task
   - Help me apply jwt handler to my current project
-name_zh: jwt 处理程序
+name_zh: "JWT 令牌处理"
 description_zh: >-
-  当用户需要生成、验证、刷新或调试 JSON Web
-  令牌时。当用户提及“JWT”、“访问令牌”、“刷新令牌”、“令牌轮换”、“令牌过期”、“令牌验证”、“不记名令牌”或“解码
-  JWT”时使用。处理安全令牌生命周期，包括签名、验证、刷新轮换和撤销。对于完整的授权系统
+  处理 JSON Web Token 的生成、校验、刷新轮换、吊销和调试，覆盖短效访问令牌、一次性刷新令牌和密钥管理等安全最佳实践。
 examples_zh:
-  - 使用 jwt 处理程序执行此任务
-  - 帮助我将 jwt 处理程序应用到我当前的项目
+  - "帮我实现 Node.js 的 JWT 签发与刷新令牌轮换逻辑"
+  - "解码这个 JWT 看看里面有什么，为什么总是过期"
 ---
 
 # JWT Handler

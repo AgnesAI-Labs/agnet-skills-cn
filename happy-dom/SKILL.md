@@ -21,14 +21,12 @@ tags:
 examples:
   - Use happy dom for this task
   - Help me apply happy dom to my current project
-name_zh: 快乐 dom
+name_zh: "Happy DOM 测试环境"
 description_zh: >-
-  使用 Happy DOM（快速 JavaScript DOM 实现）无需浏览器即可运行 DOM 测试。当有人要求“不使用浏览器进行测试”、“Happy
-  DOM”、“用于测试的快速 DOM 环境”、“替换 jsdom”、“Vitest DOM 环境”或“服务器端
-  DOM”时使用。涵盖测试环境设置、Vitest/Jest 集成、SSR 测试以及与
+  Happy DOM 是无需浏览器的 JavaScript DOM 实现，可在 Node.js 或 Bun 中为 Vitest、Jest 提供快速 DOM 测试环境，也适合服务端渲染、HTML 解析与邮件模板生成。
 examples_zh:
-  - 使用 happy dom 来完成此任务
-  - 帮助我将 happy dom 应用到我当前的项目中
+  - "把 Vitest 的测试环境换成 Happy DOM 来提升速度"
+  - "用 Happy DOM 在服务端渲染并解析邮件模板"
 ---
 
 # Happy DOM

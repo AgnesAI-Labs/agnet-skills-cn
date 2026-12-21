@@ -21,11 +21,12 @@ tags:
 examples:
   - Use commercial policy for this task
   - Help me apply commercial policy to my current project
-name_zh: 商业折扣政策
-description_zh: 编写或修订折扣规则、审批阈值、例外流程及销售交易框架并校验策略。
+name_zh: "折扣政策设计"
+description_zh: >-
+  制定或修订折扣规则，包括折扣矩阵、审批人阈值、例外流程和交易框架，配套矩阵构建、例外路由和政策检查脚本。
 examples_zh:
-  - 将商业折扣政策用于当前任务
-  - 帮我在当前项目中应用商业折扣政策
+  - "帮我设计一套按 ARR 档位、合同期限和付款条件划分的折扣审批矩阵"
+  - "这个客户要 30% 折扣超出了矩阵，该走什么例外审批流程？"
 ---
 
 # commercial-policy

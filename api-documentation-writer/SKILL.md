@@ -19,11 +19,12 @@ tags:
 examples:
   - Use api documentation writer for this task
   - Help me apply api documentation writer to my current project
-name_zh: API 文档撰写
-description_zh: 生成全面的 API 文档，涵盖接口说明、请求响应示例、鉴权指南、错误码与 SDK，支持输出 OpenAPI/Swagger 规范。
+name_zh: "API 文档编写"
+description_zh: >-
+  生成完整的 API 文档，包括端点说明、请求响应示例、鉴权指南、错误码与 SDK 用法，支持 OpenAPI/Swagger 规范、REST 接口文档和技术参考手册。
 examples_zh:
-  - 使用 API 文档撰写完成此任务
-  - 帮我将 API 文档撰写应用到当前项目中
+  - "根据这份 OpenAPI 文件写一套开发者 API 文档，包含鉴权说明和错误码表"
+  - "帮我给用户服务接口写技术文档，每个端点都要有请求响应示例"
 ---
 
 # API Documentation Writer

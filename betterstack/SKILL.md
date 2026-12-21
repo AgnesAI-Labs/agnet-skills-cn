@@ -22,14 +22,12 @@ tags:
 examples:
   - Use betterstack for this task
   - Help me apply betterstack to my current project
-name_zh: betterstack
+name_zh: "Better Stack 可观测性"
 description_zh: >-
-  Better Stack（以前称为 Better Uptime +
-  Logtail）是一个可观察性平台，它将正常运行时间监控、日志管理、事件响应与待命升级和状态页面结合在一起。当用户要求为 cron
-  作业设置正常运行时间监视器或心跳监控、创建升级策略、使用 @logtail/node 或 Pino transpor 发送日志时使用
+  Better Stack 可观测性平台，整合正常运行时间监控、日志管理、带值班升级的事件响应和状态页，支持 API 与 Terraform 管理。
 examples_zh:
-  - 使用 betterstack 来完成此任务
-  - 帮助我将 betterstack 应用到我当前的项目中
+  - "给 API 和每晚的定时任务配置 uptime 监控与心跳检测"
+  - "用 @logtail/node 把 Node.js 日志接入 Better Stack 并配置告警"
 ---
 
 # Better Stack — Uptime, Logs, and Incident Management

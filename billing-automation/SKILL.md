@@ -17,11 +17,12 @@ tags:
 examples:
   - Use billing automation for this task
   - Help me apply billing automation to my current project
-name_zh: 自动化计费系统
-description_zh: 构建周期性扣费、发票开具、订阅生命周期与催款管理的自动化计费系统。
+name_zh: "自动化计费系统"
+description_zh: >-
+  构建自动化计费系统，覆盖周期扣费、发票生成、订阅生命周期、催缴重试、按比例计费和税费计算，适用于 SaaS 订阅计费场景。
 examples_zh:
-  - 在当前任务中使用自动化计费系统
-  - 帮我将自动化计费系统应用到当前项目中
+  - "帮我设计一个 SaaS 订阅计费流程，包括升级套餐时的按比例计费"
+  - "实现扣款失败后的催缴重试和宽限期通知逻辑"
 ---
 
 # Billing Automation

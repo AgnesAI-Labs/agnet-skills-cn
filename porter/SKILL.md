@@ -22,14 +22,12 @@ tags:
 examples:
   - Use porter for this task
   - Help me apply porter to my current project
-name_zh: 搬运工
+name_zh: "Porter 应用部署"
 description_zh: >-
-  Porter 是一个平台即服务，可在您自己的 AWS、GCP 或 Azure 帐户上提供 Heroku 式的部署体验，并在它为您提供的托管
-  Kubernetes 集群上运行应用程序。当有人要求在 Porter 上部署应用程序时使用，编写 porter.yaml，运行“porter
-  apply”，跟踪日志，运行一次性命令，设置环境组，添加 Postgres 或
+  Porter 是运行在自有 AWS、GCP 或 Azure 账户上的 PaaS 平台，底层托管 Kubernetes 集群，支持编写 porter.yaml、用 CLI 部署应用、查看日志、配置环境变量组、添加 Postgres 或 Redis 以及预览环境。
 examples_zh:
-  - 使用 porter 执行此任务
-  - 帮助我将 porter 应用到我当前的项目中
+  - "帮我写一份 porter.yaml，部署一个 Node API 服务加定时任务"
+  - "Porter 上的服务一直崩溃重启，帮我拉日志排查原因"
 ---
 
 # Porter — PaaS on Your Own Cloud

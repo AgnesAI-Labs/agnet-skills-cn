@@ -21,14 +21,12 @@ tags:
 examples:
   - Use twenty crm for this task
   - Help me apply twenty crm to my current project
-name_zh: 二十厘米
+name_zh: "Twenty CRM"
 description_zh: >-
-  使用 Twenty（Salesforce 的开源 CRM 替代方案）构建自定义 CRM 工作流程。当有人要求“设置 CRM”、“二十个 CRM”、“开源
-  Salesforce 替代方案”、“客户关系管理”、“自托管 CRM”或“具有 API 访问权限的
-  CRM”时使用。涵盖联系人、公司、管道、自定义对象、自动化和 API 集成。
+  Twenty 是开源的客户关系管理系统，可替代 Salesforce 和 HubSpot，支持联系人、公司、可定制销售管道、自定义对象、自动化以及 GraphQL/REST API，适合搭建自托管或需要 API 集成的 CRM 工作流。
 examples_zh:
-  - 使用 20 个 crm 来完成此任务
-  - 帮助我将二十个crm应用到我当前的项目中
+  - "用 Docker Compose 自托管 Twenty CRM，并给销售团队配置销售管道"
+  - "通过 Twenty 的 GraphQL API 把现有系统的客户数据同步进 CRM"
 ---
 
 # Twenty CRM

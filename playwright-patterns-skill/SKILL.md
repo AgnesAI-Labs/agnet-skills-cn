@@ -21,11 +21,12 @@ tags:
 examples:
   - Use playwright patterns skill for this task
   - Help me apply playwright patterns skill to my current project
-name_zh: Playwright规范
-description_zh: 审查并加固 Playwright 测试：涵盖定位器优先级、Web 优先断言、测试隔离、网络 Mock 及合并前清单。
+name_zh: "Playwright 测试规范与加固"
+description_zh: >-
+  用于审查和加固现有 Playwright 测试的规则集，覆盖定位器优先级、web-first 断言、测试隔离、网络 mock、配置以及合并前检查清单，帮助排查超时和严格模式报错。
 examples_zh:
-  - 请使用 Playwright 规范完成此任务
-  - 帮我将 Playwright 规范应用到当前项目中
+  - "帮我审查一下这个 Playwright 测试文件，为什么一直超时"
+  - "这个 locator 触发了 strict mode violation，帮我按最佳实践改一下"
 ---
 
 # Playwright patterns

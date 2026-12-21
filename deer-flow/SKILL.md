@@ -24,14 +24,12 @@ tags:
 examples:
   - Use deer flow for this task
   - Help me apply deer flow to my current project
-name_zh: 鹿流
+name_zh: "DeerFlow 智能体框架"
 description_zh: >-
-  安装并运行 DeerFlow
-  2.0，字节跳动的开源“超级代理工具”，为首席代理子代理、长期记忆、用于运行代码的沙箱以及用于深入研究、报告和幻灯片的技能库提供支持。当用户想要使用
-  Docker 或本地设置 DeerFlow 时使用，在 config.yaml 中配置模型，选择沙箱模式，c
+  安装和运行字节开源的 DeerFlow 2.0 超级智能体框架，主智能体可调用子智能体、长期记忆和代码沙箱，并加载深度研究、数据分析、PPT 生成等技能，支持 Docker 或本地部署及 Python 客户端调用。
 examples_zh:
-  - 使用鹿流执行此任务
-  - 帮我将鹿流应用到我当前的项目中
+  - "帮我在本机用 Docker 把 DeerFlow 2.0 跑起来，并配置好模型。"
+  - "用 DeerFlowClient 写个脚本，对指定主题跑一次深度研究并导出报告。"
 ---
 
 # DeerFlow — a super agent harness for long research and build tasks

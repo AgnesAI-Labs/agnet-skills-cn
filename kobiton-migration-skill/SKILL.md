@@ -24,11 +24,12 @@ tags:
 examples:
   - Use kobiton migration skill for this task
   - Help me apply kobiton migration skill to my current project
-name_zh: Kobiton 迁移
-description_zh: 将 Kobiton 真机 Appium 云端测试、应用仓库配置及 NOVA 脚本导出迁移至 TestMu AI。
+name_zh: "Kobiton 测试迁移"
+description_zh: >-
+  把任意语言和框架的自动化测试从 Kobiton 迁移到 TestMu AI（原 LambdaTest），覆盖 Appium 云能力映射、kobiton 前缀的 capabilities、应用仓库引用和迁移计划。
 examples_zh:
-  - 请使用 Kobiton 迁移助手完成此任务
-  - 帮我将 Kobiton 迁移助手应用到当前项目中
+  - "把这个仓库里 Kobiton 的 Appium 测试迁到 TestMu AI，列出需要替换的 capabilities"
+  - "帮我评估从 Kobiton 切到 LambdaTest 的改动量并出迁移清单"
 ---
 
 # Kobiton to TestMu AI migration

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use podcast studio for this task
   - Help me apply podcast studio to my current project
-name_zh: 播客制作工作室
-description_zh: 从文本生成播客脚本，并借助Tone.js与Howler.js制作片头片尾音乐及音效混音。
+name_zh: "播客脚本与音频制作"
+description_zh: >-
+  把文字内容改编为播客脚本，标注音频时长、音乐提示、音效和制作说明，并可用 Tone.js 与 Howler.js 完成片头片尾音乐、转场与音效混音。
 examples_zh:
-  - 使用播客制作工作室完成此任务
-  - 帮我将播客制作工作室应用到当前项目中
+  - "把这篇公众号文章改写成 15 分钟的播客脚本，加上开场白和转场音效"
+  - "帮我给这期播客设计片头音乐和片尾曲的混音方案"
 ---
 
 # Podcast Studio

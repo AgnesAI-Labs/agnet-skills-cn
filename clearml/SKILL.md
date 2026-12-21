@@ -23,13 +23,12 @@ tags:
 examples:
   - Use clearml for this task
   - Help me apply clearml to my current project
-name_zh: 清除ml
+name_zh: "ClearML MLOps 平台"
 description_zh: >-
-  ClearML 是一个开源 MLOps 平台，可记录机器学习实验、版本数据集、将任务链接到管道中并通过代理和队列在远程计算机上运行它们。当用户要求“使用
-  ClearML 跟踪实验”、“记录指标、工件和模型”、“版本数据集”、“使用 ClearML 在远程 GPU 上运行训练时使用”
+  开源 MLOps 平台 ClearML 用于记录机器学习实验、版本化数据集、把任务串成流水线，并通过 agent 和队列在远程 GPU 上运行训练与超参优化。
 examples_zh:
-  - 使用clearml 执行此任务
-  - 帮助我将clearml应用到我当前的项目中
+  - "给这个 PyTorch 训练脚本加上 ClearML 实验追踪，记录指标和模型"
+  - "用 ClearML 建一条流水线，把数据预处理和训练串起来并跑超参搜索"
 ---
 
 # ClearML — Open-Source ML Operations

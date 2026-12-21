@@ -23,16 +23,12 @@ tags:
 examples:
   - Use prd to plan for this task
   - Help me apply prd to plan to my current project
-name_zh: 计划
+name_zh: "PRD 转分阶段实施计划"
 description_zh: >-
-  Turns a product requirements document into a phased implementation plan saved
-  as a Markdown file in the repository: a requirement ledger, the decisions
-  every phase depends on, and an ordered list of phases that each end in
-  something demonstrable, with checks and verification commands.当用户说“根据此 PR
-  制定实施计划”时使用
+  读取 PRD 和相关代码，在仓库中生成一份分阶段实施计划 Markdown 文件，包含需求台账、各阶段依赖的关键决策、可演示的阶段划分以及验证命令和检查项。
 examples_zh:
-  - 使用 prd 计划此任务
-  - 帮助我应用 prd 来规划我当前的项目
+  - "根据这份 PRD 写一份分阶段实施计划，保存成仓库里的 Markdown 文件"
+  - "帮我把这个功能拆成几个可演示的阶段，并列出每阶段的验证命令"
 ---
 
 # PRD to Plan

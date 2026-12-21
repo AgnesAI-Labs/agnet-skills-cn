@@ -17,11 +17,12 @@ tags:
 examples:
   - Use senior backend for this task
   - Help me apply senior backend to my current project
-name_zh: 资深后端工程师
-description_zh: 构建和修复 REST/GraphQL API、鉴权、微服务、PostgreSQL 查询、迁移与压测。
+name_zh: "资深后端工程师"
+description_zh: >-
+  构建和修复后端服务，覆盖 REST/GraphQL API、认证、微服务、PostgreSQL 查询优化与迁移、接口负载测试以及服务脚手架生成。
 examples_zh:
-  - 对当前任务调用资深后端工程师
-  - 帮我在当前项目中解决后端开发问题
+  - "帮我用 Express 搭一个带 JWT 认证和参数校验的用户服务接口"
+  - "这个订单查询接口很慢，帮我分析并优化 PostgreSQL 查询和索引"
 ---
 
 # Senior Backend Engineer

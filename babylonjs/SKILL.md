@@ -22,14 +22,12 @@ tags:
 examples:
   - Use babylonjs for this task
   - Help me apply babylonjs to my current project
-name_zh: babylonjs
+name_zh: "Babylon.js 3D 引擎"
 description_zh: >-
-  Babylon.js 是一个用于浏览器的开源 3D 引擎，使用 WebGL 或 WebGPU 进行渲染，包括场景图、PBR 材质、glTF 加载、Havok
-  物理、GUI 层和 WebXR。当用户要求使用 Babylon.js 构建 3D 场景、游戏、产品配置器或 VR/AR 体验、加载 glTF/GLB
-  模型、添加物理或场景内 UI、切换到
+  Babylon.js 是浏览器端开源 3D 引擎，支持 WebGL 与 WebGPU 渲染，包含场景图、PBR 材质、glTF 加载、Havok 物理、GUI 和 WebXR，可构建 3D 场景、游戏和 VR 体验。
 examples_zh:
-  - 使用babylonjs 完成此任务
-  - 帮助我将babylonjs应用到我当前的项目中
+  - "用 Babylon.js 做一个可以旋转查看的 3D 产品模型展示页"
+  - "帮我给这个 Babylon.js 场景加上 Havok 物理碰撞"
 ---
 
 # Babylon.js — Professional 3D Engine for the Web

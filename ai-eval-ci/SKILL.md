@@ -23,13 +23,12 @@ tags:
 examples:
   - Use ai eval ci for this task
   - Help me apply ai eval ci to my current project
-name_zh: ai 评估 ci
+name_zh: "AI 评估与 CI 质量门禁"
 description_zh: >-
-  在 CI/CD 管道中运行 AI 代理和 LLM 评估 — 自动质量门，当 AI 输出质量下降时，构建会失败。当有人要求“测试我的 AI 代理”、“向 CI
-  添加评估”、“捕获提示回归”、“比较模型”、“评估 LLM 输出质量”、“设置 AI 质量门”或“在部署之前对我的代理进行基准测试”时使用。涵盖评估
+  把 AI 代理和大语言模型输出评估接入 CI/CD，用 Promptfoo、Braintrust 等框架、LLM 评审打分和阈值断言做自动化质量门禁，在提示词回归或模型切换导致质量下降时让构建失败。
 examples_zh:
-  - 使用 ai eval ci 执行此任务
-  - 帮助我将 ai eval ci 应用到我当前的项目中
+  - "给我们的 RAG 客服机器人加上 CI 评估，回答质量低于基线就阻断部署"
+  - "帮我用 Promptfoo 对比 GPT-4o 和 Claude Sonnet 在同一组测试用例上的表现"
 ---
 
 # AI Eval in CI

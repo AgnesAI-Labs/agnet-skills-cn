@@ -19,11 +19,12 @@ tags:
 examples:
   - Use cloudinary for this task
   - Help me apply cloudinary to my current project
-name_zh: 云端
-description_zh: 使用 Cloudinary 管理图像和视频。当用户要求优化图像、添加图像转换、实现响应式图像、上传媒体或从 CDN 提供优化资产时使用。
+name_zh: "Cloudinary 媒体管理"
+description_zh: >-
+  Cloudinary 媒体管理平台，支持上传、通过 URL 参数实时变换和优化图片与视频、响应式图片和 CDN 分发，并提供 Next.js 集成与浏览器签名上传。
 examples_zh:
-  - 使用 cloudinary 执行此任务
-  - 帮助我将cloudinary应用到我当前的项目中
+  - "把商品图统一转成 800x600 智能裁剪并输出最佳格式"
+  - "实现用户头像上传到 Cloudinary，用签名上传避免暴露 API secret"
 ---
 
 # Cloudinary

@@ -24,14 +24,12 @@ tags:
 examples:
   - Use code server for this task
   - Help me apply code server to my current project
-name_zh: 代码服务器
+name_zh: "code-server 远程 VS Code"
 description_zh: >-
-  代码服务器在远程计算机上运行 VS Code 并将其提供给任何 Web
-  浏览器，因此您可以从笔记本电脑、平板电脑或瘦客户端进行编码，而文件、终端和计算保留在服务器上。使用此技能从发布存档或包安装代码服务器，使用密码身份验证配置
-  ~/.config/code-server/config.yaml，将其保留在本地主机上
+  code-server 把 VS Code 打包成 Web 服务跑在远程服务器上，通过浏览器即可获得完整编辑器、终端和扩展，本技能覆盖安装、密码认证配置、SSH 隧道或 TLS 反代和扩展安装。
 examples_zh:
-  - 使用代码服务器执行此任务
-  - 帮助我将代码服务器应用到我当前的项目中
+  - "在远程 Linux 服务器上安装 code-server，并配置成只允许通过 SSH 隧道访问"
+  - "帮我用 HTTPS 在 iPad 浏览器里访问服务器上的 code-server"
 ---
 
 # code-server — VS Code in the browser on your own server

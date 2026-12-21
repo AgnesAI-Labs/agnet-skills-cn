@@ -18,11 +18,12 @@ tags:
 examples:
   - Use design system patterns for this task
   - Help me apply design system patterns to my current project
-name_zh: 设计系统架构
-description_zh: 基于 Design Tokens、主题架构与组件模式构建可扩展设计系统，规范组件库研发。
+name_zh: "设计系统架构"
+description_zh: >-
+  讲解可扩展设计系统的架构模式，包括 design token 层级、主题切换基础设施、组件库 API 设计、Figma token 到代码的工作流等，适用于搭建多品牌和明暗主题体系。
 examples_zh:
-  - 在当前任务中使用设计系统架构模式
-  - 帮我将设计系统架构模式应用到当前项目中
+  - "帮我设计一套支持明暗切换和多品牌主题的 design token 架构。"
+  - "我们要建组件库，帮我梳理 token 分级和组件 API 的规范。"
 ---
 
 # Design System Patterns

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use nginx for this task
   - Help me apply nginx to my current project
-name_zh: Nginx 服务配置
-description_zh: 配置 Nginx 作为 Web 服务器、反向代理与负载均衡器，涵盖静态托管、TLS 终结、缓存、限流及安全请求头。
+name_zh: "Nginx 配置"
+description_zh: >-
+  配置 Nginx 作为 Web 服务器、反向代理和负载均衡器，覆盖静态文件服务、代理应用服务、TLS 终止、缓存、限流和安全响应头。
 examples_zh:
-  - 使用 Nginx 处理此任务
-  - 帮我将 Nginx 应用到当前项目中
+  - "写一份 Nginx 配置，把 Node.js 应用反向代理并开启 HTTPS"
+  - "给 Nginx 配置后端健康检查和负载均衡，再加一个限流规则"
 ---
 
 # Nginx

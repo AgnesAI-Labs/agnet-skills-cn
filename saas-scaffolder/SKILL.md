@@ -16,11 +16,12 @@ tags:
 examples:
   - Use saas scaffolder for this task
   - Help me apply saas scaffolder to my current project
-name_zh: SaaS 脚手架
-description_zh: 快速搭建含鉴权、数据库、Stripe 计费与后台的 SaaS 应用（Next.js/TS/Tailwind/shadcn/ui/Drizzle）。
+name_zh: "SaaS 应用脚手架"
+description_zh: >-
+  用 Next.js App Router、TypeScript、Tailwind、shadcn/ui 和 Drizzle 搭建新 SaaS 应用骨架，集成认证、数据库和 Stripe 计费与仪表盘，按阶段完成项目初始化。
 examples_zh:
-  - 使用 SaaS 脚手架完成此任务
-  - 帮我将 SaaS 脚手架应用到当前项目
+  - "帮我用 Next.js 加 Stripe 搭一个新 SaaS 项目的完整脚手架"
+  - "生成一个带 NextAuth 登录和 Drizzle 数据库配置的 SaaS 初始项目"
 ---
 
 # SaaS Scaffolder

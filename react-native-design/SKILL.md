@@ -17,11 +17,12 @@ tags:
 examples:
   - Use react native design for this task
   - Help me apply react native design to my current project
-name_zh: RN 跨端界面设计
-description_zh: 掌握 React Native 样式、路由导航与 Reanimated 动画，构建高性能跨端移动应用。
+name_zh: "React Native 界面与动画"
+description_zh: >-
+  React Native 样式、导航和 Reanimated 3 动画实践，涵盖 StyleSheet 与 styled-components 布局、响应式适配、iOS 和 Android 平台差异以及手势交互。
 examples_zh:
-  - 在当前任务中使用 React Native 设计模式
-  - 帮我将 React Native 设计模式应用到当前项目中
+  - "帮我用 Reanimated 3 做一个可拖拽的手势卡片动画"
+  - "这个页面在 iPhone SE 和 iPad 上布局错乱，帮我调整响应式样式"
 ---
 
 # React Native Design

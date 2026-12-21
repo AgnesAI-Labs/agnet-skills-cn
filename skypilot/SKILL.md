@@ -21,11 +21,12 @@ tags:
 examples:
   - Use skypilot multi cloud orchestration for this task
   - Help me apply skypilot multi cloud orchestration to my current project
-name_zh: SkyPilot多云编排
-description_zh: 具备自动成本优化的多云ML负载编排平台，支持跨云运行训练或批处理任务、竞价实例自动恢复及GPU资源成本优化。
+name_zh: "SkyPilot 多云编排"
+description_zh: >-
+  用 SkyPilot 在多云环境编排机器学习负载并自动优化成本，支持跨云训练与批处理作业、抢占式实例自动恢复、多节点分布式训练和统一管理 20 多家云厂商。
 examples_zh:
-  - 在这个任务中使用 SkyPilot 多云编排
-  - 帮我将 SkyPilot 多云编排应用到当前项目中
+  - "用 SkyPilot 在 AWS 和 GCP 之间自动选最便宜的 GPU 跑训练"
+  - "写一个 SkyPilot 任务配置，用抢占实例跑批处理并开启自动恢复"
 ---
 
 # SkyPilot Multi-Cloud Orchestration

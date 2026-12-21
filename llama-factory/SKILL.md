@@ -19,11 +19,12 @@ tags:
 examples:
   - Use llama factory for this task
   - Help me apply llama factory to my current project
-name_zh: LLaMA微调工厂
-description_zh: 提供LLaMA-Factory大模型微调专家指导，支持WebUI零代码操作、100+主流模型、2至8-bit QLoRA量化及多模态微调。
+name_zh: "LLaMA-Factory 微调指南"
+description_zh: >-
+  基于 LLaMA-Factory 官方文档提供微调大模型的指导，支持 WebUI 无代码操作、100 多种模型、2 到 8 位 QLoRA 以及多模态训练，适合查询功能、配置方法和排查问题。
 examples_zh:
-  - 在这个任务中使用 LLaMA-Factory
-  - 帮我将 LLaMA-Factory 应用到当前项目中
+  - "用 LLaMA-Factory 的 WebUI 配置一次 Qwen 的 4 位 QLoRA 微调"
+  - "LLaMA-Factory 里怎么用 LLaMA Board 启动多模态模型训练？"
 ---
 
 # Llama-Factory Skill

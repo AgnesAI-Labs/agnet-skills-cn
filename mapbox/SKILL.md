@@ -20,11 +20,12 @@ tags:
 examples:
   - Use mapbox for this task
   - Help me apply mapbox to my current project
-name_zh: Mapbox 地图
-description_zh: 使用 Mapbox GL JS v3 构建交互式 Web 地图，实现自定义图层、地理编码、路线导航及地理空间数据可视化。
+name_zh: "Mapbox 交互地图"
+description_zh: >-
+  使用 Mapbox 平台和 Mapbox GL JS v3 创建交互式 Web 地图，添加自定义图层、地理编码、路线导航和地理空间数据可视化。
 examples_zh:
-  - 使用 Mapbox 完成此任务
-  - 帮我将 Mapbox 应用到当前项目中
+  - "用 Mapbox 做一个面包店连锁门店查询地图"
+  - "输入地址后在地图上画出驾车路线"
 ---
 
 # Mapbox — Custom Interactive Maps

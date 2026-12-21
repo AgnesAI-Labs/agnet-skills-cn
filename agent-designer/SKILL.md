@@ -16,11 +16,12 @@ tags:
 examples:
   - Use agent designer for this task
   - Help me apply agent designer to my current project
-name_zh: 多智能体设计
-description_zh: 设计多 Agent 协作架构（监管、蜂群、流水线）与工具 Schema，并从运行日志中定位性能瓶颈。
+name_zh: "多智能体设计"
+description_zh: >-
+  设计多智能体系统架构（主管、蜂群、流水线）并生成工具 schema，同时分析执行日志找出延迟和成本瓶颈。适合在智能体需要拆分任务或运行缓慢、开销过高时使用。
 examples_zh:
-  - 使用多智能体设计处理此任务
-  - 帮我将多智能体设计应用到当前项目中
+  - "根据这些需求帮我选一个多智能体架构，并生成 Anthropic 格式的工具 schema"
+  - "分析这份智能体运行日志，找出成功率和延迟的瓶颈在哪里"
 ---
 
 # Agent Designer — Multi-Agent System Architecture

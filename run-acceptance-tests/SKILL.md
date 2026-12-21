@@ -18,11 +18,12 @@ tags:
 examples:
   - Use run acceptance tests for this task
   - Help me apply run acceptance tests to my current project
-name_zh: 运行验收测试
-description_zh: 指导运行Terraform Provider的TestAcc验收测试，排查环境变量缺失及测试异常。
+name_zh: "Terraform 验收测试运行"
+description_zh: >-
+  指导运行 Terraform provider 的验收测试（TestAcc 前缀的 Go 测试），处理缺失环境变量、确认测试凭据指向测试账号，并诊断失败或异常通过的测试。
 examples_zh:
-  - 使用运行验收测试完成此任务
-  - 帮我运行并诊断当前项目的验收测试
+  - "帮我跑一下 TestAccFeatureHappyPath 这个验收测试"
+  - "验收测试报缺少环境变量，帮我排查该怎么配置"
 ---
 
 An acceptance test is a Go test function with the prefix `TestAcc`.

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use named persona adversarial review for this task
   - Help me apply named persona adversarial review to my current project
-name_zh: 大师视角评审
-description_zh: 以 Torvalds、Carmack、Jobs 等知名工程大师的公开理念深度批判评审 PR。
+name_zh: "具名工程师视角评审"
+description_zh: >-
+  针对有架构或 UX 影响的 PR，以 Torvalds、Thompson、Carmack、Beck、Jobs、Cagan 等具名工程师公开记录的观点进行对抗式评审，每条批评都注明来源。
 examples_zh:
-  - 对当前任务使用大师视角评审
-  - 帮我在当前项目中进行大师视角代码评审
+  - "用 Torvalds 和 Carmack 的真实观点评审这个 PR，指出架构上的问题"
+  - "自动评审结果太泛了，换用具名工程师的视角做一次对抗式评审并标出处"
 ---
 
 # Named-Persona Adversarial Review

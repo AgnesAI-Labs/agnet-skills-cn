@@ -18,11 +18,12 @@ tags:
 examples:
   - Use pptx reference deck analysis for this task
   - Help me apply pptx reference deck analysis to my current project
-name_zh: PPTX 参考文稿分析
-description_zh: 对参考 PPTX 进行只读结构、主题字体、版式节奏及 OOXML 安全检查与模板分析。
+name_zh: "PPTX 参考文稿分析"
+description_zh: >-
+  只读分析参考 PPTX 的结构、主题、字体排版、版式节奏和诊断信息，提取派生模板目录并安全检视 OOXML 文件包，绝不复制或修改源文件。
 examples_zh:
-  - 在当前任务中使用 PPTX 参考文稿分析
-  - 帮我将 PPTX 参考文稿分析应用到当前项目中
+  - "分析这份参考 PPTX 的配色、字体和版式节奏，给我新文稿做参考"
+  - "只读检查这个参考演示文稿的模板结构和品牌视觉元素"
 ---
 
 # PPTX Reference Deck Analysis

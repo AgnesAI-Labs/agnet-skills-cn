@@ -21,11 +21,12 @@ tags:
 examples:
   - Use mastra for this task
   - Help me apply mastra to my current project
-name_zh: Mastra 框架
-description_zh: TypeScript AI Agent 开发框架，支持工具调用、分支工作流、对话记忆、RAG 检索管道及本地 Studio 调试。
+name_zh: "Mastra 智能体框架"
+description_zh: >-
+  用 TypeScript 框架 Mastra 构建 AI 智能体、工具、带分支的多步工作流、对话记忆和 RAG 管道，并通过本地 Studio 测试调试。
 examples_zh:
-  - 使用 Mastra 完成此任务
-  - 帮我将 Mastra 应用到当前项目中
+  - "用 Mastra 在 Node.js 里搭一个带工具的客服智能体"
+  - "给工作流加一个条件分支，再用 mastra dev 本地测试"
 ---
 
 # Mastra

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use cal com for this task
   - Help me apply cal com to my current project
-name_zh: 校准计算机
+name_zh: "Cal.com 预约调度"
 description_zh: >-
-  Cal.com 是一个开源调度平台，用于预订页面、可用性和日历同步，具有嵌入、REST API v2 和 webhooks。当用户想要将预订小部件添加到
-  React 或普通网站、创建事件类型、列出空闲时段、通过 Cal.com API 创建、取消或重新安排预订、验证预订 Webhooks、设置轮次时使用
+  Cal.com 是开源预约调度平台，支持预约页面、可用时间和日历同步，提供 React 嵌入组件、REST API v2 和 webhook，可用于创建事件类型、查询空闲时段、管理预约和自托管社区版 Cal.diy。
 examples_zh:
-  - 使用 cal com 执行此任务
-  - 帮助我将 cal com 应用到我当前的项目中
+  - "在定价页加一个 Cal.com 预约组件，用户点选时间就能约演示"
+  - "用 Cal.com API v2 查询下周的空闲时段并创建一条预约"
 ---
 
 # Cal.com — Scheduling Infrastructure

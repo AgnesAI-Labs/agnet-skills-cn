@@ -17,11 +17,12 @@ tags:
 examples:
   - Use bats testing patterns for this task
   - Help me apply bats testing patterns to my current project
-name_zh: Bats 脚本测试
-description_zh: 掌握 Bats 测试框架开展 Shell 脚本自动化测试，支撑脚本 TDD 与 CI/CD 验证。
+name_zh: "Bats 脚本测试"
+description_zh: >-
+  介绍用 Bats（Bash Automated Testing System）为 shell 脚本编写单元测试的模式，覆盖测试夹具、边界条件、多 shell 兼容和 CI/CD 集成。
 examples_zh:
-  - 在当前任务中使用 Bats 脚本测试
-  - 帮我将 Bats 脚本测试应用到当前项目中
+  - "给这个备份脚本写一套 Bats 测试，覆盖文件不存在和权限不足的情况"
+  - "把 Bats 测试接入 GitHub Actions，每次提交自动运行"
 ---
 
 # Bats Testing Patterns

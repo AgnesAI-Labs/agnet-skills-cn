@@ -23,14 +23,12 @@ tags:
 examples:
   - Use imgui for this task
   - Help me apply imgui to my current project
-name_zh: 图像
+name_zh: "Dear ImGui 即时模式界面"
 description_zh: >-
-  Dear ImGui 是一个 C++ 即时模式 GUI 库，用于在游戏、模拟和其他实时应用程序中构建调试面板、工具和编辑器。当被要求“将调试 UI
-  添加到我的 C++ 应用程序”、“将 Dear ImGui 与 GLFW 和 OpenGL 集成”、“将滑块和实时图形添加到我的渲染器”、“修复 ImGui
-  小部件 ID 冲突”或“在版本中使用 ImGui 字体”时使用
+  Dear ImGui 是 C++ 即时模式 GUI 库，用于在游戏、模拟器等实时程序中快速搭建调试面板、工具和编辑器，涵盖 GLFW 与 OpenGL 后端接入、每帧循环、常用控件和字体配置。
 examples_zh:
-  - 使用 imgui 执行此任务
-  - 帮助我将imgui应用到我当前的项目中
+  - "给我的 C++ 渲染器加一个 Dear ImGui 调试面板，实时调节粒子参数"
+  - "ImGui 列表里的按钮全都一起响应点击，帮我排查控件 ID 冲突"
 ---
 
 # Dear ImGui — immediate-mode GUI for C++ tools and debug panels

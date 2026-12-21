@@ -27,11 +27,12 @@ tags:
 examples:
   - Use template deck builder for this task
   - Help me apply template deck builder to my current project
-name_zh: 模板PPT构建
-description_zh: 基于企业.pptx/.potx模板构建咨询级PPT，沿用母版占位符并开展视觉质检。
+name_zh: "企业模板 PPT 制作"
+description_zh: >-
+  基于公司自有 .pptx 或 .potx 模板制作和编辑 PowerPoint 演示文稿，先规划咨询级故事线与行动标题，再填入模板占位符、原生图表和表格，最后渲染成图片检查排版与主题合规。
 examples_zh:
-  - 使用模板PPT构建完成此任务
-  - 帮我将模板PPT构建应用到当前项目中
+  - "用我们公司的品牌模板做一份季度董事会汇报，先给我故事线"
+  - "帮我修复这份 deck 的格式问题，文字溢出和字体颜色都不统一"
 ---
 
 # Template Deck Builder

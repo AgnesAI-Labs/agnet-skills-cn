@@ -16,11 +16,12 @@ tags:
 examples:
   - Use track management for this task
   - Help me apply track management to my current project
-name_zh: Track 任务管理
-description_zh: 创建并管理 Conductor 中用于功能、缺陷与重构的 Track 工作单元，覆盖 spec.md、plan.md 与生命周期。
+name_zh: "Conductor Track 管理"
+description_zh: >-
+  用于创建、管理和推进 Conductor 中的 track，即组织功能、缺陷修复和重构的逻辑工作单元，涵盖编写与审阅 spec.md、维护 plan.md、跟踪生命周期状态标记以及更新 tracks.md 注册表。
 examples_zh:
-  - 使用 Track 任务管理处理此任务
-  - 帮我将 Track 任务管理应用到当前项目
+  - "帮我为这次重构新建一个 Conductor track，并写出对应的 spec.md"
+  - "这个功能 track 的 plan.md 该更新了，帮我补上实施步骤并标记状态"
 ---
 
 # Track Management

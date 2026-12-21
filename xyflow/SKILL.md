@@ -23,11 +23,12 @@ tags:
 examples:
   - Use xyflow for this task
   - Help me apply xyflow to my current project
-name_zh: xyflow 节点图
-description_zh: React Flow 与 Svelte Flow 背后的节点编辑器库，用于构建可拖拽节点、连线、缩放平移的流程图与工作流画布。
+name_zh: "xyflow 节点编辑器"
+description_zh: >-
+  使用 React Flow（@xyflow/react）和 Svelte Flow 背后的 xyflow 库族构建节点式编辑器，实现可拖拽节点、可连接边、缩放平移、自定义节点与状态持久化。
 examples_zh:
-  - 使用 xyflow 完成此任务
-  - 帮我将 xyflow 应用到当前项目
+  - "用 React Flow 做一个可拖拽节点的审批流程编辑器"
+  - "给这个 xyflow 画布添加带多个连接点的自定义节点并支持保存恢复"
 ---
 
 # xyflow — node-based editors for React and Svelte

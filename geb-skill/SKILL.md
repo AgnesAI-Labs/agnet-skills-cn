@@ -17,11 +17,12 @@ tags:
 examples:
   - Use geb skill for this task
   - Help me apply geb skill to my current project
-name_zh: Geb 浏览器测试
-description_zh: 生成集成 Spock 的 Groovy Geb 浏览器自动化测试，采用类 jQuery DSL 与页面对象模式。
+name_zh: "Geb 浏览器自动化测试"
+description_zh: >-
+  用 Groovy 和 Spock 编写 Geb 浏览器自动化测试，采用类 jQuery 的内容 DSL 和页面对象模式，支持本地运行及 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 Geb 浏览器测试完成此任务
-  - 帮我将 Geb 浏览器测试应用到当前项目中
+  - "写一个 GebSpec 测试，验证用户登录后能跳转到个人主页"
+  - "帮我给登录页建一个页面对象，并用 Gradle 配置 geb-spock 依赖"
 ---
 
 # Geb Automation Skill

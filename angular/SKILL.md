@@ -22,13 +22,12 @@ tags:
 examples:
   - Use angular for this task
   - Help me apply angular to my current project
-name_zh: 角
+name_zh: "Angular 应用开发"
 description_zh: >-
-  Angular 是 Google 的 TypeScript 框架，用于使用组件、信号、依赖项注入、路由、表单、HTTP 客户端和 ng CLI 构建单页
-  Web 应用程序。当用户想要创建 Angular 应用程序、编写独立组件、使用信号、设置延迟路由、防护、拦截器或反应式表单，或者升级旧版本时使用
+  Angular 是 Google 的 TypeScript 单页应用框架，本技能覆盖独立组件、signals、依赖注入、路由、表单、HTTP 客户端和 ng CLI，面向 Angular 22 项目创建、功能开发和旧项目升级。
 examples_zh:
-  - 使用角度来完成此任务
-  - 帮助我将 Angular 应用到我当前的项目中
+  - "用 Angular 22 的 signals 写一个带搜索过滤的文章列表组件"
+  - "帮我给 Angular 项目配置懒加载路由、路由守卫和带 token 的 HTTP 拦截器"
 ---
 
 # Angular

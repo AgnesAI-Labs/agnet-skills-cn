@@ -17,11 +17,12 @@ tags:
 examples:
   - Use email subject line optimizer for this task
   - Help me apply email subject line optimizer to my current project
-name_zh: 邮件标题优化
-description_zh: 基于成熟文案框架生成多组邮件主题 A/B 测试变体，并结合历史表现预估打开率。
+name_zh: "邮件标题优化"
+description_zh: >-
+  基于成熟文案框架生成邮件标题变体并做 A/B 测试建议，根据历史表现预测打开率。
 examples_zh:
-  - 使用邮件标题优化完成此任务
-  - 帮我将邮件标题优化应用到当前项目
+  - "帮我给新品发布的邮件写 5 个标题变体，并预测打开率做 A/B 测试"
+  - "这条营销邮件标题打开率太低，帮我优化并说明理由"
 ---
 
 # Email Subject Line Optimizer

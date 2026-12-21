@@ -23,11 +23,12 @@ tags:
 examples:
   - Use xray for this task
   - Help me apply xray to my current project
-name_zh: Xray 代理配置
-description_zh: 部署与配置 Xray 代理服务，支持 VLESS/VMess/Trojan/Shadowsocks、Reality/TLS 传输、分流规则及订阅生成。
+name_zh: "Xray 代理部署配置"
+description_zh: >-
+  部署和配置 Xray 代理服务器，支持 VLESS、VMess、Trojan、Shadowsocks 协议以及 Reality、TLS、XTLS、回落路由、多用户、CDN 隧道和订阅链接。
 examples_zh:
-  - 使用 xray 完成此任务
-  - 帮我将 xray 应用到当前项目
+  - "搭一个 VLESS + Reality 的 Xray 服务端并生成客户端订阅链接"
+  - "配置 Xray 分流规则，让国内流量直连其余走代理"
 ---
 
 # Xray

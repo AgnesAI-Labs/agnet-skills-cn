@@ -23,13 +23,12 @@ tags:
 examples:
   - Use contentful for this task
   - Help me apply contentful to my current project
-name_zh: 内容丰富
+name_zh: "Contentful 无头 CMS"
 description_zh: >-
-  Contentful 是 API 优先的无头 CMS：内容存在于类型化内容模型中，并通过内容交付 API（发布、CDN）、内容预览 API（草稿）和内容管理
-  API（写入）提供服务。当用户想要获取网站或应用程序中的 Contentful 条目、在 TypeScript 中键入它们、呈现富文本、解析链接的条目时使用
+  Contentful 是 API 优先的无头 CMS，通过 Delivery、Preview 和 Management API 读写类型化内容，支持 TypeScript 类型、富文本渲染、关联资源解析和草稿预览。
 examples_zh:
-  - 使用 contentful 来完成此任务
-  - 帮助我将 contentful 应用到我当前的项目中
+  - "帮我在首页显示最新的 5 篇文章和作者名，数据从 Contentful 取"
+  - "怎么用 Contentful 渲染文章正文里的嵌入图片？"
 ---
 
 # Contentful

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use pascal editor for this task
   - Help me apply pascal editor to my current project
-name_zh: Pascal 3D编辑
-description_zh: 基于 React Three Fiber 与 WebGPU 的开源 3D 建筑编辑器，支持 Zustand 节点状态管理与代码或 AI 生成平面图。
+name_zh: "Pascal Editor 3D 建筑编辑"
+description_zh: >-
+  Pascal Editor 是开源的 React Three Fiber 与 WebGPU 三维建筑编辑器，场景用扁平的 Zustand 节点存储组织场地、建筑、楼层、墙体、门窗等构件。适用于开发三维建筑设计或类 BIM 编辑器、用代码或 AI 智能体生成平面图、编写自定义节点插件或运行其 MCP 服务器。
 examples_zh:
-  - 使用 Pascal Editor 处理此任务
-  - 帮我将 Pascal Editor 应用到当前项目中
+  - "用 Pascal Editor 脚本生成一个 10m x 8m 的底层平面图"
+  - "让 Claude Code 通过 MCP 编辑 Pascal 的建筑模型"
 ---
 
 # Pascal Editor Integration

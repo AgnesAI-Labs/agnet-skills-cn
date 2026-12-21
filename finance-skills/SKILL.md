@@ -19,11 +19,12 @@ tags:
 examples:
   - Use finance skills for this task
   - Help me apply finance skills to my current project
-name_zh: 财务技能路由
-description_zh: 当财务需求尚不明确时，快速路由至财务比率与 DCF、SaaS 指标或月末结账等对应专项技能。
+name_zh: "财务技能路由"
+description_zh: >-
+  财务类请求不明确时，把问题路由到合适的财务技能：比率分析和 DCF 估值、滚动预测交给 financial-analyst，ARR、流失率、CAC、LTV 交给 saas-metrics-coach，也可导向月末结账等流程。
 examples_zh:
-  - 使用财务技能路由处理此任务
-  - 帮我将财务技能路由应用到当前项目中
+  - "帮我看下公司财务情况怎么样，但我也说不清具体该分析什么"
+  - "我这个 SaaS 业务该做财报分析还是看运营指标，帮我判断一下"
 ---
 
 # Finance Skills — Router

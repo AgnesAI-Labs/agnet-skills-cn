@@ -16,11 +16,12 @@ tags:
 examples:
   - Use product strategist for this task
   - Help me apply product strategist to my current project
-name_zh: 产品战略规划
-description_zh: 以产品负责人视角制定公司级到团队级的季度 OKR 拆解、产品愿景、路线图及团队架构对齐方案。
+name_zh: "产品战略与 OKR 级联"
+description_zh: >-
+  面向产品负责人的战略工具，把公司季度 OKR 逐级分解到团队，制定产品愿景和路线图、规划团队结构，并用对齐度评分检查各团队目标是否协调。
 examples_zh:
-  - 使用产品战略规划完成此任务
-  - 帮我将产品战略规划应用到当前项目
+  - "把公司这季度的 OKR 级联分解到各产品团队，并算出对齐度评分"
+  - "帮我制定下个季度的产品愿景、路线图和团队分工"
 ---
 
 # Product Strategist

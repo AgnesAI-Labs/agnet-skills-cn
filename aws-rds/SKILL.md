@@ -23,14 +23,12 @@ tags:
 examples:
   - Use aws rds for this task
   - Help me apply aws rds to my current project
-name_zh: aws rds
+name_zh: "Amazon RDS 数据库"
 description_zh: >-
-  Amazon RDS 是 AWS 的托管关系数据库服务：它提供 MySQL、PostgreSQL、MariaDB、Oracle、SQL Server 和
-  Aurora 数据库，并处理备份、修补和故障转移。将此技能与 AWS CLI 结合使用来创建多可用区实例、Aurora Serverless v2
-  集群、只读副本、快照和时间点恢复、参数组、
+  通过 AWS CLI 管理 RDS 关系型数据库，创建多可用区实例、Aurora Serverless v2 集群、只读副本与快照，配置参数组、时间点恢复和 Secrets Manager 密码。
 examples_zh:
-  - 使用 aws rds 执行此任务
-  - 帮助我将 aws rds 应用到我当前的项目
+  - "帮我用 AWS CLI 创建一个多可用区的生产 PostgreSQL 实例"
+  - "给现有的 RDS 实例加一个只读副本并配置自动备份"
 ---
 
 # AWS RDS

@@ -17,13 +17,12 @@ tags:
 examples:
   - Use voice extractor for this task
   - Help me apply voice extractor to my current project
-name_zh: 语音提取器
+name_zh: "个人写作风格提取"
 description_zh: >-
-  从样本中提取并记录某人的真实写作声音。当有人需要“语音指南”、想要捕捉他们的写作 DNA
-  或需要训练人工智能以他们的风格写作时使用。对于代笔、品牌声音文档或入职作家也很有用。
+  从写作样本中提取某人真实的表达风格与语言习惯，产出经过验证的 Voice Guide，记录核心语气、常用句式、信心区间和反模式，可用于代笔、品牌语气文档和培训写作者。
 examples_zh:
-  - 使用语音提取器执行此任务
-  - 帮助我将语音提取器应用到我当前的项目中
+  - "根据我过去十篇文章提取我的写作风格，生成一份 Voice Guide"
+  - "给品牌官网文案定一套语气指南，让 AI 后续按这个风格写内容"
 ---
 
 # Voice Extractor

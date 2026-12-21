@@ -17,11 +17,12 @@ tags:
 examples:
   - Use sub agent orchestrator for this task
   - Help me apply sub agent orchestrator to my current project
-name_zh: 子Agent编排器
-description_zh: 管理父子Agent任务委派与结果聚合，支持串行、并行、条件路由、重试与YAML流程定义。
+name_zh: "子智能体工作流编排"
+description_zh: >-
+  管理父子智能体的任务委派与结果汇总，支持顺序链、并行扇出、条件路由、重试与超时处理，可用 YAML 定义包含角色、依赖和交接的异构多智能体流水线。
 examples_zh:
-  - 使用子Agent编排器完成此任务
-  - 帮我将子Agent编排器应用到当前项目中
+  - "帮我用 YAML 定义一个先调研再写作最后审核的子智能体流水线"
+  - "设计一个并行调用多个子智能体并汇总结果、失败时自动重试的流程"
 ---
 
 # Sub-Agent Orchestrator

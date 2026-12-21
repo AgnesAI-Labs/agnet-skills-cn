@@ -22,13 +22,12 @@ tags:
 examples:
   - Use caddy for this task
   - Help me apply caddy to my current project
-name_zh: 球童
+name_zh: "Caddy Web 服务器"
 description_zh: >-
-  Caddy 是一个 Web 服务器和反向代理，可自动获取和续订 HTTPS 证书。涵盖反向代理、负载平衡、文件服务、重定向、标头、速率限制和通过管理 API
-  进行配置。当任务涉及提供网站、代理后端服务、自动 TLS 证书管理或替换时使用
+  Caddy 是自动获取并续期 HTTPS 证书的 Web 服务器和反向代理，涵盖反向代理、负载均衡、静态文件服务、重定向、安全头、限流和 admin API 配置，适合替代 Nginx 的简单部署。
 examples_zh:
-  - 使用球童执行此任务
-  - 帮助我将 caddy 应用到我当前的项目中
+  - "用 Caddy 把前端和 API 两个服务反代出去，自动配置 HTTPS"
+  - "帮我用 Caddyfile 给本地开发服务器加 HTTPS，并设置安全响应头"
 ---
 
 # Caddy

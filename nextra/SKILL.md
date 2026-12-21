@@ -19,11 +19,12 @@ tags:
 examples:
   - Use nextra for this task
   - Help me apply nextra to my current project
-name_zh: Nextra 文档站
-description_zh: 基于 Next.js 的静态文档与内容站点生成器，支持主题配置、MDX 内容编写、全文搜索及项目部署。
+name_zh: "Nextra 文档站"
+description_zh: >-
+  基于 Next.js 的静态站点生成器，用 Markdown/MDX 构建文档或博客站点，自动生成侧边栏、目录、语法高亮、暗色模式、多语言和全文搜索。
 examples_zh:
-  - 使用 Nextra 处理此任务
-  - 帮我将 Nextra 应用到当前项目中
+  - "用 Nextra 4 搭一个带自动侧边栏和全文搜索的文档站"
+  - "给现有 Nextra 项目加一个自定义主题和 MDX 组件"
 ---
 
 # Nextra — Next.js Documentation Framework

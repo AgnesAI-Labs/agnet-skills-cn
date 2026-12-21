@@ -21,14 +21,12 @@ tags:
 examples:
   - Use turbopack for this task
   - Help me apply turbopack to my current project
-name_zh: 涡轮机组
+name_zh: "Turbopack 打包器"
 description_zh: >-
-  Turbopack 是 Next.js 中内置的基于 Rust 的增量捆绑器，是 Next.js 16 以来下一个开发和下一个构建的默认设置。当有人要求配置
-  Turbopack、将 webpack 配置或加载器迁移到 next.config 中的 Turbopack 选项、修复 Turbopack 构建错误或使用
-  --webpack 切换回 webpack 时使用。
+  Turbopack 是 Next.js 内置的 Rust 增量打包器，自 Next.js 16 起成为 next dev 和 next build 的默认选项；技能涵盖配置 turbopack 选项、从 webpack 配置和 loader 迁移、排查构建错误以及用 --webpack 切回。
 examples_zh:
-  - 使用turbopack执行此任务
-  - 帮助我将turbopack应用到我当前的项目中
+  - "把项目里的 webpack loader 迁移到 next.config 的 turbopack 配置"
+  - "Turbopack 构建时报了个不支持的 webpack 特性，帮我排查或切回 webpack"
 ---
 
 # Turbopack — Rust-Powered Bundler for Next.js

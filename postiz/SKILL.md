@@ -23,14 +23,12 @@ tags:
 examples:
   - Use postiz for this task
   - Help me apply postiz to my current project
-name_zh: 帖子
+name_zh: "Postiz 社交媒体排期"
 description_zh: >-
-  Postiz 是一款开源社交媒体调度程序，可通过一个日历向数十个网络（X、LinkedIn、Bluesky、Instagram、YouTube、Reddit
-  等）发布和调度帖子，并具有公共 REST API 和命令行客户端。使用此技能通过 Docker Compose 自托管
-  Postiz、连接频道以及从脚本或代理安排帖子
+  Postiz 是开源的社交媒体排期工具，可在统一日历中向 X、LinkedIn、Bluesky、Instagram、YouTube、Reddit 等平台发布和定时发帖，并提供 REST API 与命令行客户端，支持 Docker Compose 自托管。
 examples_zh:
-  - 使用 postiz 执行此任务
-  - 帮助我将 postiz 应用到我当前的项目中
+  - "帮我用 Docker Compose 自托管 Postiz 并接入 Bluesky 账号"
+  - "从这份表格读取一周的内容，用 Postiz API 定时发布到 X 和 LinkedIn"
 ---
 
 # Postiz — open-source social media scheduling

@@ -20,12 +20,12 @@ tags:
 examples:
   - Use content writer for this task
   - Help me apply content writer to my current project
-name_zh: 内容作家
+name_zh: "内容写作"
 description_zh: >-
-  研究主题并撰写博客文章、文章和营销文案等内容。当用户要求撰写博客文章、创建文章、起草营销文案、撰写网站内容、创建新闻通讯、制作思想领导力内容或撰写任何长格式或短格式文案时使用。
+  研究选题并撰写博客、文章、营销文案、落地页、新闻通讯等各类长短文案，根据受众、目的和品牌口吻调整风格。
 examples_zh:
-  - 使用内容编写器执行此任务
-  - 帮助我将内容编写器应用到我当前的项目中
+  - "帮我写一篇介绍我们新产品的营销文案"
+  - "给我们的周报写一篇关于远程办公的专栏文章"
 ---
 
 # Content Writer

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use python error handling for this task
   - Help me apply python error handling to my current project
-name_zh: Python 错误处理
-description_zh: 涵盖输入校验、异常体系设计及部分失败处理等 Python 容错模式，构建健壮的批处理与 API 服务。
+name_zh: "Python 错误处理"
+description_zh: >-
+  介绍 Python 错误处理模式，涵盖输入校验、异常层次设计、部分失败处理和错误上下文保留，适用于构建健壮 API 和批量处理任务。
 examples_zh:
-  - 在当前任务中使用 Python 错误处理模式
-  - 帮我将 Python 错误处理模式应用到当前项目中
+  - "帮我设计这个应用的异常层次，并规范输入校验和错误信息"
+  - "这个批量处理脚本遇到一条失败就全停了，怎么改成能处理部分失败"
 ---
 
 # Python Error Handling

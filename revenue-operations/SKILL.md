@@ -16,11 +16,12 @@ tags:
 examples:
   - Use revenue operations for this task
   - Help me apply revenue operations to my current project
-name_zh: 营收运营分析
-description_zh: 检查销售漏斗与业绩预测，分析管道覆盖率、预测准确度、魔术数字及CAC回收周期。
+name_zh: "营收运营分析"
+description_zh: >-
+  检查销售管道与预测质量，计算管道覆盖率、阶段转化率、预测准确度、magic number 和 CAC 回收期，用于周度管道复盘与 GTM 效率审计。
 examples_zh:
-  - 使用营收运营分析完成此任务
-  - 帮我评估当前项目的销售漏斗与营收预测
+  - "帮我分析这个季度的销售管道覆盖率够不够支撑目标"
+  - "计算一下我们最近的 CAC 回收期和 magic number"
 ---
 
 # Revenue Operations

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use k8s cost optimizer for this task
   - Help me apply k8s cost optimizer to my current project
-name_zh: k8s 成本优化器
+name_zh: "Kubernetes 成本优化"
 description_zh: >-
-  分析 Kubernetes 集群资源分配与实际使用情况，以发现浪费并生成适当规模的建议。当有人询问 Kubernetes 成本、过度配置的
-  pod、资源请求/限制调整、集群效率或 K8s 工作负载的云账单减少时使用。触发词：k8s 成本、pod 资源、合适大小、overprov
+  对比 Kubernetes 集群的资源请求与实际用量，识别僵尸部署和过度配置的工作负载，并生成带安全缓冲、兼容 kustomize 的 right-sizing 补丁和汇总报告。
 examples_zh:
-  - 使用 k8s 成本优化器来完成此任务
-  - 帮助我将 k8s 成本优化器应用到我当前的项目中
+  - "审计 prod 命名空间的 CPU 和内存浪费，给出合理的 requests 和 limits 建议"
+  - "找出集群里长期空跑的僵尸 Deployment 并生成缩容补丁"
 ---
 
 # Kubernetes Cost Optimizer

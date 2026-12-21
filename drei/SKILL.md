@@ -22,14 +22,12 @@ tags:
 examples:
   - Use drei for this task
   - Help me apply drei to my current project
-name_zh: 德雷
+name_zh: "drei 3D 组件库"
 description_zh: >-
-  Drei (@react-third/drei) 是 React Three Fiber 的帮助程序库，具有现成的 3D
-  组件：轨道控制、环境照明、文本、HTML 覆盖、模型和纹理加载器、实例化和性能工具。当有人要求“添加 OrbitControls”、“在 React
-  Three Fiber 中加载 GLTF 模型”、“添加 HDR 环境”、“放置 HTML 标签时使用
+  drei 是 React Three Fiber 的辅助库，提供轨道控制、环境光照、3D 文字、HTML 叠加、模型加载和性能工具等现成组件与 Hook。
 examples_zh:
-  - 使用 drei 执行此任务
-  - 帮助我将 drei 应用到我当前的项目中
+  - "在 React Three Fiber 里用 drei 加载 sneaker.glb 模型，加 OrbitControls 和柔和光照"
+  - "给 3D 场景里的物体加上 HTML 标签，并优化大量实例的渲染性能"
 ---
 
 # Drei — Essential Helpers for React Three Fiber

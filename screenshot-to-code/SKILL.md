@@ -21,11 +21,12 @@ tags:
 examples:
   - Use screenshot to code for this task
   - Help me apply screenshot to code to my current project
-name_zh: 截图转前端代码
-description_zh: 将UI截图或Figma导出图转为React+Tailwind等前端代码，并渲染比对修正视觉偏差。
+name_zh: "截图转前端代码"
+description_zh: >-
+  把截图、设计稿、Figma 导出或界面照片还原成可运行的前端代码，默认 React 加 Tailwind CSS v4，也可用 Next.js、Vue 或纯 HTML/CSS，并渲染对比原图修正视觉偏差。
 examples_zh:
-  - 使用截图转前端代码完成此任务
-  - 帮我将截图转前端代码应用到当前项目中
+  - "根据这张仪表盘截图生成 React 和 Tailwind 页面，布局和配色尽量还原"
+  - "把这个登录页设计稿转成响应式 HTML 和 CSS，并对照原图检查间距"
 ---
 
 # Screenshot to Code

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use pageindex for this task
   - Help me apply pageindex to my current project
-name_zh: PageIndex
-description_zh: 无需向量数据库的长 PDF 问答方案，为文档构建目录树并由 LLM 推理定位页码，实现无切片、可溯源的精准文档检索。
+name_zh: "PageIndex 无向量 RAG"
+description_zh: >-
+  PageIndex 不依赖向量数据库，为长 PDF 构建目录树索引，让大语言模型沿树定位相关章节并作答，附带页码级引用，适合年报、合同和手册等结构化长文档。
 examples_zh:
-  - 使用 PageIndex 处理此任务
-  - 帮我将 PageIndex 应用到当前项目中
+  - "用 PageIndex 给这份 10-K 年报建树索引，并回答关于营收的问题"
+  - "把这份合同的章节树导出成 JSON，方便审查"
 ---
 
 # PageIndex — Vectorless, reasoning-based RAG over long documents

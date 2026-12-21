@@ -21,14 +21,12 @@ tags:
 examples:
   - Use pulumi for this task
   - Help me apply pulumi to my current project
-name_zh: 普鲁米
+name_zh: "Pulumi 基础设施即代码"
 description_zh: >-
-  使用 Pulumi 和 TypeScript、Python、Go 或 C# 协助定义和管理云基础设施。使用真实编程语言而不是 HCL 预置
-  AWS、GCP、Azure 或 Kubernetes 资源时使用。触发词：pulumi、基础设施即代码、iac、pulumi up、pulumi
-  堆栈、云基础设施、组件资源。
+  使用 Pulumi 以 TypeScript、Python、Go 或 C# 等通用编程语言定义和管理 AWS、GCP、Azure、Kubernetes 等云基础设施，构建可复用、可测试的组件资源。
 examples_zh:
-  - 使用 pulumi 执行此任务
-  - 帮助我将 pulumi 应用到我当前的项目中
+  - "用 Pulumi 的 TypeScript 写一个可复用的 AWS VPC 组件资源"
+  - "帮我给现有的 Pulumi stack 加上加密配置并做一次单元测试"
 ---
 
 # Pulumi

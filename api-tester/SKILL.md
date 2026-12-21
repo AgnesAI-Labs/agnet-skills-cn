@@ -21,13 +21,12 @@ tags:
 examples:
   - Use api tester for this task
   - Help me apply api tester to my current project
-name_zh: API 测试仪
+name_zh: "API 接口测试"
 description_zh: >-
-  使用结构化断言和报告测试 REST 和 GraphQL API 端点。当用户要求测试 API、访问端点、检查 API 是否正常工作、验证响应、调试 API
-  调用、测试身份验证流程或验证 API 合约时使用。支持 GET、POST、PUT、PATCH、DELETE 以及标头、正文、身份验证和响应验证。
+  发送 HTTP 请求测试 REST 和 GraphQL 端点，校验状态码、响应头和返回内容，支持鉴权、自定义请求体与结构化断言，适合调试接口调用和验证接口契约。
 examples_zh:
-  - 使用 api 测试器执行此任务
-  - 帮助我将 api 测试器应用到我当前的项目中
+  - "帮我调一下这个创建订单的接口，看看返回 401 是不是 token 有问题"
+  - "测试一下登录接口的完整 CRUD 流程，并逐项校验响应字段"
 ---
 
 # API Tester

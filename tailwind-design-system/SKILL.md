@@ -17,11 +17,12 @@ tags:
 examples:
   - Use tailwind design system for this task
   - Help me apply tailwind design system to my current project
-name_zh: Tailwind 设计
-description_zh: 基于 Tailwind CSS v4、设计 Token 与响应式模式构建可扩展组件库与标准化 UI 设计系统。
+name_zh: "Tailwind 设计系统"
+description_zh: >-
+  使用 Tailwind CSS v4 构建设计系统，包括 CSS 优先配置、设计令牌、组件变体、响应式模式和无障碍，适用于组件库和统一 UI 规范。
 examples_zh:
-  - 使用 Tailwind 设计处理此任务
-  - 帮我将 Tailwind 设计应用到当前项目
+  - "用 Tailwind v4 的 @theme 定义一套颜色和间距设计令牌"
+  - "帮我从 Tailwind v3 迁移到 v4 并统一组件样式"
 ---
 
 # Tailwind Design System (v4)

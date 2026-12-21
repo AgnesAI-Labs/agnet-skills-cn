@@ -22,14 +22,12 @@ tags:
 examples:
   - Use hasura for this task
   - Help me apply hasura to my current project
-name_zh: 哈苏拉
+name_zh: "Hasura GraphQL 引擎"
 description_zh: >-
-  Hasura GraphQL Engine v2 通过 PostgreSQL 和其他数据库生成实时 GraphQL
-  API（查询、突变、订阅），每个角色具有行级权限。当用户要求使用 Docker 设置或自托管
-  Hasura、编写权限规则、为业务逻辑添加操作或事件触发器，或者使用以下命令管理迁移和元数据时使用
+  Hasura GraphQL Engine v2 可为 PostgreSQL 等数据库自动生成带查询、变更和订阅的实时 GraphQL API，支持按角色的行级权限、Actions、事件触发器与迁移管理。
 examples_zh:
-  - 使用 hasura 执行此任务
-  - 帮助我将 hasura 应用到我当前的项目中
+  - "用 Docker 自托管 Hasura v2，让每个用户只能看到自己的订单"
+  - "给 Hasura 写权限规则，允许用户取消订单但不能标记已支付"
 ---
 
 # Hasura — Instant GraphQL API on PostgreSQL

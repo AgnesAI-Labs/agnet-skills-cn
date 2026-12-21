@@ -21,11 +21,12 @@ tags:
 examples:
   - Use mixpanel for this task
   - Help me apply mixpanel to my current project
-name_zh: Mixpanel 分析
-description_zh: 产品分析服务 Mixpanel，支持 Web 与服务端事件埋点、用户识别、漏斗与留存分析、企业分群及数据导出查询。
+name_zh: "Mixpanel 产品分析"
+description_zh: >-
+  Mixpanel 产品分析服务的使用，涵盖浏览器与服务器端事件埋点、用户识别、企业级分组分析、历史数据导入以及 Query 和 Export API 取数。
 examples_zh:
-  - 使用 Mixpanel 完成此任务
-  - 帮我将 Mixpanel 应用到当前项目中
+  - "给 Web 应用接入 Mixpanel 埋点，追踪注册转化漏斗"
+  - "用 Mixpanel 导出 API 拉取上周每天的注册用户数"
 ---
 
 # Mixpanel

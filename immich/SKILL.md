@@ -23,14 +23,12 @@ tags:
 examples:
   - Use immich for this task
   - Help me apply immich to my current project
-name_zh: 米米奇
+name_zh: "Immich 自托管相册"
 description_zh: >-
-  Immich 是一个自托管照片和视频库，具有 Web 应用程序、移动备份、面部和对象搜索以及 REST API。使用此技能通过 Docker Compose
-  部署 Immich、使用 immich CLI 批量导入现有照片存档、创建作用域 API 密钥、从脚本调用 API 以及备份数据库和媒体。触发器：“自行托管
-  Google Photo
+  Immich 是自托管的照片和视频库，提供网页端、移动端自动备份、人脸和物体搜索及 REST API，可用 Docker Compose 部署、CLI 批量导入、创建 API 密钥并备份数据库和媒体。
 examples_zh:
-  - 使用 immich 执行此任务
-  - 帮助我将 immich 应用到我当前的项目中
+  - "用 Docker Compose 部署 Immich，并把这个 40GB 的旧照片库批量导入"
+  - "帮我给 Immich 配置每天夜间把数据库和媒体备份到异地"
 ---
 
 # Immich — self-hosted photo and video library

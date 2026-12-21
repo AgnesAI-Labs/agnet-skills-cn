@@ -22,14 +22,12 @@ tags:
 examples:
   - Use fast check for this task
   - Help me apply fast check to my current project
-name_zh: 快速检查
+name_zh: "fast-check 属性测试"
 description_zh: >-
-  使用快速检查通过基于属性的测试查找边缘情况错误 -
-  自动生成数千个随机输入。当有人要求“查找边缘情况”、“快速检查”、“基于属性的测试”、“TypeScript
-  中的模糊测试”、“生成随机测试数据”、“JavaScript 快速检查”或“使用随机输入进行测试”时使用。涵盖属性定义、
+  使用 fast-check 做属性测试，通过描述应始终成立的属性自动生成数千个随机输入来发现边界缺陷，并自动缩小失败用例。
 examples_zh:
-  - 使用快速检查执行此任务
-  - 帮助我对当前项目应用快速检查
+  - "用 fast-check 给这个解析器写属性测试，找出边界输入导致的 bug"
+  - "给定价计算逻辑写 roundtrip 属性测试，并接入 Vitest"
 ---
 
 # fast-check

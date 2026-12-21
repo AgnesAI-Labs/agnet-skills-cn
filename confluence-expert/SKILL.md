@@ -16,11 +16,12 @@ tags:
 examples:
   - Use confluence expert for this task
   - Help me apply confluence expert to my current project
-name_zh: Confluence空间
-description_zh: 用于搭建或重构 Confluence 知识空间，涵盖页面层级设计、权限规划、模板、Jira 宏及内容健康度审计。
+name_zh: "Confluence 空间搭建"
+description_zh: >-
+  搭建或重构 Confluence 空间，设计页面层级、权限、模板和 Jira 宏，支持内容审计，配套空间结构生成与内容审计脚本。
 examples_zh:
-  - 使用 Confluence空间完成此任务
-  - 帮我将 Confluence空间应用到当前项目
+  - "帮我把这个 Confluence 空间的页面层级重新整理一下"
+  - "给工程团队设计一套 Confluence 文档模板和权限方案"
 ---
 
 # Atlassian Confluence Expert

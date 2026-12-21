@@ -21,13 +21,12 @@ tags:
 examples:
   - Use gcp waf security for this task
   - Help me apply gcp waf security to my current project
-name_zh: gcp waf 安全
+name_zh: "Google Cloud 安全架构"
 description_zh: >-
-  应用 Google Cloud 架构完善框架的安全支柱 — 设计安全、对 IAP 和 BeyondCorp 的零信任、CI/CD
-  中的左移扫描、二进制授权、VPC 服务控制、Cloud Armor、敏感数据保护和安全指挥中心。用于安全架构审查、强化检查表和合规性评估
+  应用 Google Cloud Well-Architected Framework 的安全支柱，涵盖零信任与 IAP、CI/CD 左移扫描、Binary Authorization、VPC Service Controls、Cloud Armor 和敏感数据保护。
 examples_zh:
-  - 使用 gcp waf 安全来执行此任务
-  - 帮助我将 gcp waf 安全性应用到我当前的项目
+  - "帮我给 Cloud Run 服务做一次安全加固评审，重点看 IAP 和 VPC Service Controls"
+  - "配置部署时策略，阻止未扫描镜像进入生产环境"
 ---
 
 # GCP Well-Architected Framework — Security

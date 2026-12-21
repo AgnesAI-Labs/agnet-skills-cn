@@ -16,11 +16,12 @@ tags:
 examples:
   - Use langchain architecture for this task
   - Help me apply langchain architecture to my current project
-name_zh: LangChain 架构
-description_zh: 基于 LangChain 1.x 与 LangGraph 设计 LLM 应用，涵盖 Agent 编排、记忆管理、工具集成与复杂工作流。
+name_zh: "LangChain 架构设计"
+description_zh: >-
+  使用 LangChain 1.x 和 LangGraph 设计大语言模型应用，涵盖智能体、状态管理、记忆系统、工具集成、文档处理与回调追踪，适合构建多步骤 LLM 工作流。
 examples_zh:
-  - 使用 LangChain 架构处理此任务
-  - 帮我将 LangChain 架构应用到当前项目
+  - "用 LangGraph 设计一个带状态和记忆的多步骤研究智能体架构"
+  - "帮我规划一个 LangChain 1.x 应用的包结构，包含工具调用和文档处理管线"
 ---
 
 # LangChain & LangGraph Architecture

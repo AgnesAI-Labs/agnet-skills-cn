@@ -19,11 +19,12 @@ tags:
 examples:
   - Use lead scoring model for this task
   - Help me apply lead scoring model to my current project
-name_zh: 线索评分模型
-description_zh: 基于ICP与历史赢单/丢单数据构建定制线索评分模型，输出评分维度与CRM实施指南。
+name_zh: "线索评分模型"
+description_zh: >-
+  基于企业理想客户画像、历史赢单输单数据和 CRM 导出，构建数据驱动的自定义线索评分模型，输出评分维度、分值、阈值、CRM 落地指南和验证方法，也可批量给现有线索打分。
 examples_zh:
-  - 使用线索评分模型完成此任务
-  - 帮我将线索评分模型应用到当前项目中
+  - "用我们过去两年的赢单和丢单数据，帮我建一套线索评分模型"
+  - "把这 200 条新线索按刚生成的评分模型批量打分并分级"
 ---
 
 # Lead Scoring Model Builder

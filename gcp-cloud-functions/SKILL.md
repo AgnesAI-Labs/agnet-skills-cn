@@ -23,13 +23,12 @@ tags:
 examples:
   - Use gcp cloud functions for this task
   - Help me apply gcp cloud functions to my current project
-name_zh: gcp 云函数
+name_zh: "Cloud Run functions 无服务器函数"
 description_zh: >-
-  在 Google Cloud Functions 上构建无服务器函数。部署由 Pub/Sub、Cloud Storage 和 Firestore 触发的
-  HTTP 和事件驱动函数。配置运行时设置、管理依赖项并连接到其他 GCP 服务。
+  在 Google Cloud Functions（现名 Cloud Run functions）上构建无服务器函数，支持 HTTP 触发以及 Pub/Sub、Cloud Storage、Firestore 等事件触发，含本地开发。
 examples_zh:
-  - 使用 gcp 云函数执行此任务
-  - 帮助我将 gcp 云函数应用到我当前的项目中
+  - "写一个 Cloud Run 函数，监听 Pub/Sub 消息并写入数据库"
+  - "部署一个 HTTP 函数处理上传回调，并说明本地用 Functions Framework 调试"
 ---
 
 # GCP Cloud Functions

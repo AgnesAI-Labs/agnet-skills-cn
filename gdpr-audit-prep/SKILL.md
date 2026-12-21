@@ -16,11 +16,12 @@ tags:
 examples:
   - Use gdpr audit prep for this task
   - Help me apply gdpr audit prep to my current project
-name_zh: GDPR审计准备
-description_zh: 用于 GDPR 合规审查、数据泄露后审计或 DPA 调查前的准备工作。
+name_zh: "GDPR 审计准备"
+description_zh: >-
+  在 GDPR 内部审计、数据泄露后审查或 DPA 调查前，按 GDPR 条款用六个 DPO 视角问题压力测试隐私合规工作并整理所需证据。
 examples_zh:
-  - 将 GDPR 审计准备用于当前任务
-  - 帮我在当前项目中应用 GDPR 审计准备
+  - "年度 GDPR 内部审计前，帮我检查第 30 条处理活动记录是否完整"
+  - "数据泄露事件后要应对监管调查，帮我梳理泄露日志和响应时间线"
 ---
 
 # /compliance-os:gdpr-audit-prep — GDPR DPO Forcing Questions

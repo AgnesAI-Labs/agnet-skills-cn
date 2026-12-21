@@ -23,14 +23,12 @@ tags:
 examples:
   - Use ppt master for this task
   - Help me apply ppt master to my current project
-name_zh: PPT母版
+name_zh: "PPT Master 可编辑演示文稿生成"
 description_zh: >-
-  PPT Master 通过在编码代理内运行工作流程，将 PDF、Word 文件、网页或粘贴的文本转换为本地可编辑的 PowerPoint (.pptx)
-  幻灯片，其中包含真实形状、幻灯片母版、可选动画和演讲者注释旁白。当有人说“根据此报告制作 PPT”、“根据此 PDF 构建宣传材料”、“用 wi
-  填充此品牌宣传材料时使用”
+  PPT Master 通过编码智能体把 PDF、Word、网页或文本转成原生可编辑的 PowerPoint 演示文稿，包含真实形状、幻灯片母版、可选动画和演讲者旁白，并支持复用公司品牌模板。
 examples_zh:
-  - 使用 ppt master 执行此任务
-  - 帮助我将 ppt master 应用到我当前的项目中
+  - "把这份 PDF 报告做成一份可编辑的董事会汇报 PPT"
+  - "把上季度的品牌模板拿来，替换成今年的新数据生成新演示文稿"
 ---
 
 # PPT Master — editable PowerPoint decks from documents, driven by your agent

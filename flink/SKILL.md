@@ -19,11 +19,12 @@ tags:
 examples:
   - Use flink for this task
   - Help me apply flink to my current project
-name_zh: flink
-description_zh: 使用 Apache Flink 处理实时数据流。当用户要求构建实时分析、低延迟处理事件流、实现复杂事件处理或大规模运行有状态流处理时使用。
+name_zh: "Apache Flink 流处理"
+description_zh: >-
+  使用 Apache Flink 处理实时数据流，构建低延迟实时分析、复杂事件处理和有状态流计算，覆盖 PyFlink 开发、Flink SQL、事件时间窗口和集群提交。
 examples_zh:
-  - 使用 flink 来完成此任务
-  - 帮助我将flink应用到我当前的项目中
+  - "用 Flink SQL 统计每个 URL 每五分钟的页面浏览量"
+  - "帮我写一个 PyFlink 作业做有状态的实时事件流处理"
 ---
 
 # Apache Flink

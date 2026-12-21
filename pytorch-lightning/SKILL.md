@@ -18,11 +18,12 @@ tags:
 examples:
   - Use pytorch lightning for this task
   - Help me apply pytorch lightning to my current project
-name_zh: PyTorch闪电框架
-description_zh: 深度学习框架，将PyTorch代码组织为LightningModule，配置多GPU/TPU训练器、数据管道、回调、日志及DDP/FSDP分布式训练。
+name_zh: "PyTorch Lightning 训练框架"
+description_zh: >-
+  使用 PyTorch Lightning 组织深度学习代码，将模型封装为 LightningModule，通过 Trainer 管理多 GPU/TPU 训练、数据模块、回调、日志记录以及 DDP、FSDP、DeepSpeed 等分布式策略。
 examples_zh:
-  - 在这个任务中使用 PyTorch Lightning
-  - 帮我将 PyTorch Lightning 应用到当前项目中
+  - "帮我把这个 PyTorch 脚本重构成 LightningModule，用 Trainer 跑多卡训练"
+  - "用 Lightning 配置 TensorBoard 日志和回调，实现早停和检查点保存"
 ---
 
 # PyTorch Lightning

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use last30days skill for this task
   - Help me apply last30days skill to my current project
-name_zh: 近30天社区调研
-description_zh: 安装并运行 last30days 开源调研引擎，检索近30天 Reddit、X、YouTube、HN、GitHub 等社区热议与观点。
+name_zh: "近30天社区舆情调研"
+description_zh: >-
+  安装并运行开源调研引擎 last30days，在近期时间窗内搜索 Reddit、X、YouTube、Hacker News、Polymarket、GitHub 和网页，按受众反应排序并输出带引用的简报。
 examples_zh:
-  - 使用 last30days 完成此任务
-  - 帮我将 last30days 应用到当前项目中
+  - "看看最近 30 天社区对这两个 AI 编程工具的评价和讨论"
+  - "调研这家公司这个月有什么动静，给我一份带来源引用的简报"
 ---
 
 # Last 30 Days Research with last30days

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use cloud finops for this task
   - Help me apply cloud finops to my current project
-name_zh: 云财务成本优化
-description_zh: 解决 AWS、Azure、GCP 云账单激增、异常告警、标签清理及预留折扣利用率分析。
+name_zh: "云 FinOps 成本分析"
+description_zh: >-
+  基于 FOCUS 标准账单导出，用本地脚本分析 AWS、Azure、GCP 云成本问题，包括费用突增、异常告警阈值、未打标签支出、预留实例与节省计划利用率以及单位成本恶化。
 examples_zh:
-  - 对当前任务使用云财务成本优化
-  - 帮我在当前项目中开展云成本 FinOps 分析
+  - "这个月 AWS 账单突然涨了，帮我分析是哪个服务引起的"
+  - "分析我们的 Savings Plans 覆盖率和使用率，判断该不该追加购买"
 ---
 
 # Cloud FinOps

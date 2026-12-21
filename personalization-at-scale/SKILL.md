@@ -18,11 +18,12 @@ tags:
 examples:
   - Use personalization at scale for this task
   - Help me apply personalization at scale to my current project
-name_zh: 批量个性化触达
-description_zh: 结合公司动态、领英活动与共同人脉为数百潜客批量生成专属开场白，大幅节省调研时间。
+name_zh: "批量个性化外联"
+description_zh: >-
+  基于公司新闻、LinkedIn 动态和共同人脉，为数百名潜在客户批量生成独一无二的个性化开场白，用于规模化冷邮件外联。适用于需要大批量个性化触达的销售场景。
 examples_zh:
-  - 使用批量个性化触达完成此任务
-  - 帮我将批量个性化触达应用到当前项目中
+  - "根据这 200 个潜在客户的 LinkedIn 动态写个性化开场白"
+  - "给这批目标客户生成基于公司近期新闻的冷邮件第一句"
 ---
 
 # Personalization at Scale

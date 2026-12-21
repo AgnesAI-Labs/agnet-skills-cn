@@ -16,11 +16,12 @@ tags:
 examples:
   - Use changelog generator for this task
   - Help me apply changelog generator to my current project
-name_zh: 更新日志生成
-description_zh: 根据提交记录生成发版说明与 CHANGELOG.md，规范提交信息并推导下一个 Semver 版本号。
+name_zh: "更新日志生成"
+description_zh: >-
+  根据 Conventional Commits 提交记录生成发布说明并更新 CHANGELOG.md，计算下一个 semver 版本号，还能在合并前校验提交格式。
 examples_zh:
-  - 使用更新日志生成处理此任务
-  - 帮我将更新日志生成应用到当前项目中
+  - "根据上次发布以来的提交生成 CHANGELOG.md 条目，并告诉我该升到哪个版本"
+  - "检查一下这批提交是否符合 Conventional Commits 规范"
 ---
 
 # Changelog Generator

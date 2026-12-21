@@ -17,11 +17,12 @@ tags:
 examples:
   - Use python anti patterns for this task
   - Help me apply python anti patterns to my current project
-name_zh: Python 反模式审查
-description_zh: 用于审查 Python 代码中的常见反模式，在定稿或排错前作为清单排查不良编码习惯。
+name_zh: "Python 反模式清单"
+description_zh: >-
+  以清单形式汇总 Python 常见反模式，涵盖超时重试逻辑、硬编码配置、错误处理、资源泄漏和内部类型暴露等问题，用于代码审查、提交前自查和排错。
 examples_zh:
-  - 在当前任务中使用 Python 反模式审查
-  - 帮我将 Python 反模式审查应用到当前项目中
+  - "审查这个 Python 模块，按反模式清单找出超时重试和资源泄漏的问题"
+  - "提交前帮我过一遍这段代码，看看有没有常见反模式"
 ---
 
 # Python Anti-Patterns Checklist

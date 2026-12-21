@@ -27,11 +27,12 @@ tags:
 examples:
   - Use design export repair for this task
   - Help me apply design export repair to my current project
-name_zh: 设计导出修复
-description_zh: 修复 AI 演示文稿导出的 .pptx 或 PDF 文件中的文字截断、字体替换及包结构损坏问题。
+name_zh: "设计导出修复"
+description_zh: >-
+  修复从 Claude Design 等 AI 演示文稿工具导出的 .pptx 或 PDF 中的文字截断、字体替换和包结构损坏等问题，输出可编辑的 .pptx、干净的 PDF 以及缺陷说明报告。
 examples_zh:
-  - 使用设计导出修复完成此任务
-  - 帮我将设计导出修复应用到当前项目
+  - "从 Claude Design 导出的 PPT 转成 PDF 后文字被截断了，帮我修一下。"
+  - "这份 AI 生成的幻灯片打开后字体不对、排版错乱，帮我检查并修复。"
 ---
 
 # Design export repair

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use passport js for this task
   - Help me apply passport js to my current project
-name_zh: Passport 认证
-description_zh: Express 与 Node.js 认证中间件，支持本地密码、Google/GitHub 社交登录、OAuth 与会话管理策略。
+name_zh: "Passport.js 认证中间件"
+description_zh: >-
+  Passport.js 是 Express 等 Node.js 框架的认证中间件，提供本地密码、Google、GitHub 等 480 多种认证策略。适用于实现邮箱密码登录、OAuth、会话认证和第三方社交登录。
 examples_zh:
-  - 使用 Passport.js 处理此任务
-  - 帮我将 Passport.js 应用到当前项目中
+  - "给我的 Express 应用加上邮箱密码登录"
+  - "用 Passport.js 接入 Google OAuth 登录"
 ---
 
 # Passport.js

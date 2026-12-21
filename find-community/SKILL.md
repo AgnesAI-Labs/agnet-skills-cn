@@ -24,13 +24,12 @@ tags:
 examples:
   - Use find community for this task
   - Help me apply find community to my current project
-name_zh: 查找社区
+name_zh: "客户社区发现与参与"
 description_zh: >-
-  查找已定义的一组客户已经相互交谈的位置，测量每个位置的活动、目标问题出现的频率、购买信号和发布规则，并返回带有 30
-  天参与计划的排名社区地图。当有人询问“我的客户在哪里闲逛”、“我应该为哪个社区构建”时使用，
+  找出目标客户已经聚集的论坛、subreddit、群组、行业协会等社区，评估各社区的活跃度、目标问题出现频率、购买信号和发帖规则，输出排名社区地图和 30 天参与计划。
 examples_zh:
-  - 使用查找社区来执行此任务
-  - 帮助我将查找社区应用到我当前的项目
+  - "我的产品是给理疗诊所老板用的，帮找找他们都混在哪些社区"
+  - "想为开发者工具找推广社区，怎么参与才不像发广告"
 ---
 
 # Find Community

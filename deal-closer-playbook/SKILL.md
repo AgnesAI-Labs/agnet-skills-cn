@@ -18,11 +18,12 @@ tags:
 examples:
   - Use deal closer playbook for this task
   - Help me apply deal closer playbook to my current project
-name_zh: 成单攻坚手册
-description_zh: 分析推进中的商机，绘制采购决策链、制定异议应对与竞品话术，输出可执行的成单推进计划。
+name_zh: "成单攻坚手册"
+description_zh: >-
+  针对进行中的销售商机生成完整成交策略，研究目标公司、绘制采购决策委员会、准备异议应对和竞争定位，输出包含下一步行动和双方成交计划的 deal-playbook.md。
 examples_zh:
-  - 使用成单攻坚手册完成此任务
-  - 帮我将成单攻坚手册应用到当前项目
+  - "这个客户已经进入谈判阶段，帮我出一份成单策略手册，包括关键决策人和异议应对"
+  - "研究一下这家目标公司的组织架构，画出采购委员会并给出下一步行动建议"
 ---
 
 # Deal Closer Playbook

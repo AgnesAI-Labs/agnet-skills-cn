@@ -17,11 +17,12 @@ tags:
 examples:
   - Use behave skill for this task
   - Help me apply behave skill to my current project
-name_zh: Behave 测试
-description_zh: 生成包含 Gherkin 特性文件与步骤实现的 Python Behave BDD 自动化测试。
+name_zh: "Behave BDD 测试"
+description_zh: >-
+  为 Python 项目生成 Behave BDD 测试，包括 Gherkin 特性文件、步骤定义和环境钩子，适合用行为驱动方式测试 Python 应用。
 examples_zh:
-  - 请使用 Behave 测试完成此任务
-  - 帮我将 Behave 测试应用到当前项目中
+  - "用 Behave 给用户注册流程写特性文件和步骤定义"
+  - "帮我配置 Behave 把测试报告输出为 JSON 格式"
 ---
 
 # Behave BDD Skill

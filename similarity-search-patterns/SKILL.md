@@ -17,11 +17,12 @@ tags:
 examples:
   - Use similarity search patterns for this task
   - Help me apply similarity search patterns to my current project
-name_zh: 向量相似性搜索
-description_zh: 基于向量数据库实现高效相似性搜索，适用于语义检索、最近邻查询与检索性能优化。
+name_zh: "向量相似搜索模式"
+description_zh: >-
+  介绍在生产系统中实现高效向量相似搜索的模式，涵盖距离度量、HNSW 等索引类型、混合检索、召回率评估，适用于语义搜索、RAG 检索和推荐系统。
 examples_zh:
-  - 在当前任务中使用向量相似性搜索模式
-  - 帮我将向量相似性搜索模式应用到当前项目中
+  - "为 RAG 系统设计一个基于 HNSW 的向量检索索引"
+  - "语义搜索延迟太高，帮我分析索引参数并平衡召回率和速度"
 ---
 
 # Similarity Search Patterns

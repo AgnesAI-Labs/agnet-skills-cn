@@ -22,13 +22,12 @@ tags:
 examples:
   - Use aws sns for this task
   - Help me apply aws sns to my current project
-name_zh: aws sns
+name_zh: "Amazon SNS 消息通知"
 description_zh: >-
-  使用 Amazon SNS
-  进行发布/订阅消息传递和通知。跨协议（SQS、Lambda、HTTP、电子邮件、SMS）创建主题并管理订阅。配置消息过滤、移动推送通知和扇出架构。
+  使用 Amazon SNS 进行发布订阅消息和通知，创建主题与订阅、按属性过滤消息，并通过 SQS、Lambda、HTTP、邮件、短信或移动推送接收。
 examples_zh:
-  - 使用 aws sns 执行此任务
-  - 帮助我将 aws sns 应用到我当前的项目
+  - "帮我建一个 SNS 主题，把消息扇出到两个 SQS 队列"
+  - "在 SNS 主题上配置消息过滤策略，只推送高优先级告警"
 ---
 
 # AWS SNS

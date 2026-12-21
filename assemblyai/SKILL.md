@@ -22,13 +22,12 @@ tags:
 examples:
   - Use assemblyai for this task
   - Help me apply assemblyai to my current project
-name_zh: 装配ai
+name_zh: "AssemblyAI 语音转写"
 description_zh: >-
-  AssemblyAI 是一个托管的语音转文本 API，可转录音频和视频文件或直播流，并添加演讲者标签、情绪、实体检测、PII 编辑和转录的 LLM
-  分析。当用户要求转录录音、标记谁说了什么、分析通话情绪、编辑个人数据、流式传输实时转录或汇总时使用
+  使用 AssemblyAI 语音转文本 API 转写音视频文件或实时流，支持说话人分离、情感分析、实体识别、PII 脱敏，以及基于 LLM Gateway 的摘要和问答。
 examples_zh:
-  - 使用 assemblyai 完成此任务
-  - 帮助我将 assemblyai 应用到我当前的项目中
+  - "帮我用 AssemblyAI 把这期播客转成带说话人标注的文字稿和摘要"
+  - "把这段客服通话转写并去掉客户个人信息，再分析一下情绪"
 ---
 
 # AssemblyAI

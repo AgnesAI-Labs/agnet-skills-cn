@@ -19,11 +19,12 @@ tags:
 examples:
   - Use contract redliner for this task
   - Help me apply contract redliner to my current project
-name_zh: 合同修订标红
-description_zh: 逐条审阅合同并生成修订建议与替代表述，识别责任、IP、自动续约等陷阱并输出谈判话术。
+name_zh: "合同修订标红"
+description_zh: >-
+  阅读合同并生成带替换措辞的修订建议，识别不利条款、缺失保护、歧义表述、责任风险、知识产权问题和自动续约陷阱，输出逐条分析和谈判要点。
 examples_zh:
-  - 使用合同修订标红完成此任务
-  - 帮我将合同修订标红应用到当前项目
+  - "帮我把这份服务合同里不公平的条款标出来，并给出替换措辞"
+  - "这份合同有自动续约陷阱，帮我写几条谈判要点"
 ---
 
 # Contract Redliner

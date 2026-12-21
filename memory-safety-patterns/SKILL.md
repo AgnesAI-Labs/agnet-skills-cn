@@ -17,11 +17,12 @@ tags:
 examples:
   - Use memory safety patterns for this task
   - Help me apply memory safety patterns to my current project
-name_zh: 内存安全编程模式
-description_zh: 在 Rust、C++ 与 C 中实践 RAII、所有权与智能指针等内存安全模式，防范内存缺陷。
+name_zh: "内存安全编程模式"
+description_zh: >-
+  跨 Rust、C++ 和 C 的内存安全编程模式，涵盖 RAII、所有权、智能指针和资源管理，防止释放后使用与内存泄漏。
 examples_zh:
-  - 在当前任务中使用内存安全编程模式
-  - 帮我将内存安全编程模式应用到当前项目中
+  - "用 RAII 和智能指针改写这段 C++ 代码，避免内存泄漏"
+  - "审查这段 Rust FFI 代码的内存安全风险并给出改进方案"
 ---
 
 # Memory Safety Patterns

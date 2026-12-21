@@ -18,11 +18,12 @@ tags:
 examples:
   - Use workflow automator for this task
   - Help me apply workflow automator to my current project
-name_zh: 工作流自动化设计
-description_zh: 将人工业务流程梳理为含触发器、条件、动作与异常处理的自动化方案，附前后对比图与省时测算。
+name_zh: "业务流程自动化设计"
+description_zh: >-
+  根据手动业务流程描述设计自动化方案，梳理现有步骤、交接、决策点和瓶颈，并给出触发器、条件、动作与异常处理设计及前后对比图。
 examples_zh:
-  - 使用工作流自动化设计完成此任务
-  - 帮我将工作流自动化设计应用到当前项目中
+  - "把这个报销审批的手动流程设计成自动化工作流"
+  - "分析我们客户入驻流程的瓶颈并给出自动化方案和耗时预估"
 ---
 
 # Workflow Automator

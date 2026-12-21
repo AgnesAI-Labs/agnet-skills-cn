@@ -16,11 +16,12 @@ tags:
 examples:
   - Use ux researcher designer for this task
   - Help me apply ux researcher designer to my current project
-name_zh: UX 用户研究设计
-description_zh: 开展用户画像构建、用户旅程地图绘制、可用性测试规划与洞察提炼，定位用户群体与体验痛点。
+name_zh: "UX 用户研究与设计"
+description_zh: >-
+  生成用户画像、绘制用户旅程图、规划可用性测试，并将研究结果综合为可执行的设计建议。
 examples_zh:
-  - 使用 UX 用户研究设计完成此任务
-  - 帮我将 UX 用户研究设计应用到当前项目
+  - "根据这些调研数据帮我生成两个核心用户画像"
+  - "给我们的注册流程画一张用户旅程图，标出痛点环节"
 ---
 
 # UX Researcher & Designer

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use full page screenshot for this task
   - Help me apply full page screenshot to my current project
-name_zh: 网页长截图
-description_zh: 基于 Chrome DevTools Protocol 零依赖捕获包含 SPA 滚动容器与懒加载图片的超长网页截图。
+name_zh: "网页长截图"
+description_zh: >-
+  通过 Chrome DevTools Protocol 抓取网页整页长截图，能处理单页应用的滚动容器、懒加载图片和超长页面，仅依赖 Node.js 与 Chrome。
 examples_zh:
-  - 使用网页长截图处理此任务
-  - 帮我将网页长截图应用到当前项目中
+  - "帮我把这个已登录的页面截一张完整长图，包括需要滚动才加载的内容"
+  - "给这个落地页 URL 截整页截图，保存成 PNG"
 ---
 
 # Full Page Screenshot

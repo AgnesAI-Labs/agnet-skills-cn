@@ -17,11 +17,12 @@ tags:
 examples:
   - Use xunit skill for this task
   - Help me apply xunit skill to my current project
-name_zh: xUnit 测试
-description_zh: 生成 C# xUnit.net 测试，涵盖 Fact/Theory、构造函数注入、IClassFixture 与 FluentAssertions。
+name_zh: "xUnit.net 单元测试"
+description_zh: >-
+  生成 C# 的 xUnit.net 测试，覆盖 Fact/Theory、构造函数注入、IClassFixture 共享上下文、断言和 FluentAssertions。
 examples_zh:
-  - 请使用 xUnit 测试完成此任务
-  - 帮我将 xUnit 测试应用到当前项目中
+  - "给这个 C# 订单服务写一组带 Theory 参数化用例的 xUnit 测试"
+  - "用 IClassFixture 共享数据库上下文并改写这些 xUnit 断言"
 ---
 
 # xUnit.net Testing Skill

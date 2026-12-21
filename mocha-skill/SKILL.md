@@ -16,11 +16,12 @@ tags:
 examples:
   - Use mocha skill for this task
   - Help me apply mocha skill to my current project
-name_zh: Mocha 测试
-description_zh: 生成结合 Chai 断言与 Sinon 模拟的 JavaScript Mocha 自动化测试代码。
+name_zh: "Mocha 测试编写"
+description_zh: >-
+  生成 JavaScript 的 Mocha 测试代码，搭配 Chai 断言与 Sinon 模拟，覆盖基础用例、异步测试、生命周期和常见反模式。
 examples_zh:
-  - 请使用 Mocha 测试完成此任务
-  - 帮我将 Mocha 测试应用到当前项目中
+  - "给这个工具函数写一组 Mocha 测试，用 Chai 断言和 Sinon 模拟依赖"
+  - "这个异步模块需要测试错误分支，帮我补上 describe/it 用例"
 ---
 
 # Mocha Testing Skill

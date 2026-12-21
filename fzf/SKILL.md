@@ -24,14 +24,12 @@ tags:
 examples:
   - Use fzf for this task
   - Help me apply fzf to my current project
-name_zh: fzf
+name_zh: "fzf 模糊查找"
 description_zh: >-
-  fzf 是一个命令行模糊查找器，可以在您键入和打印选择时过滤任何行列表，例如文件、git
-  分支、进程或命令历史记录。当用户要求“使用模糊搜索选择文件”、“添加 Ctrl-R 模糊历史记录”、“搜索时预览文件”、“交互选择 git 分支”、“设置
-  fzf 键绑定”时使用它
+  命令行模糊查找工具，可边输入边过滤文件、git 分支、进程或命令历史并输出选中项，也能用 --filter 在脚本里做非交互式匹配。
 examples_zh:
-  - 使用 fzf 执行此任务
-  - 帮助我将 fzf 应用到我当前的项目中
+  - "帮我在 zsh 里配置 Ctrl-R 模糊搜索历史命令，并加上文件预览"
+  - "写个脚本用 fzf --filter 从日志列表里筛出匹配的关键字"
 ---
 
 # fzf — fuzzy finder for any list in the terminal

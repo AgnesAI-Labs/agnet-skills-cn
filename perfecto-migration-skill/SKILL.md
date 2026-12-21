@@ -26,11 +26,12 @@ tags:
 examples:
   - Use perfecto migration skill for this task
   - Help me apply perfecto migration skill to my current project
-name_zh: Perfecto 迁移
-description_zh: 将 Perfecto 移动与 Web 云测、Reportium SDK 及 Quantum 框架测试迁移至 TestMu AI。
+name_zh: "Perfecto 迁移到 TestMu AI"
+description_zh: >-
+  使用 BrowserStack Percy 做自动化截图对比的视觉测试，支持 Cypress、Playwright、Selenium 和 Storybook，可配置响应式宽度、管理视觉基线并接入 CI 检查。适用于前端页面和组件的视觉回归测试。
 examples_zh:
-  - 请使用 Perfecto 迁移助手完成此任务
-  - 帮我将 Perfecto 迁移助手应用到当前项目中
+  - "Perfecto 的 securityToken 认证怎么迁移到 TestMu AI"
+  - "Perfecto 的 ReportiumClient 在 LambdaTest 里怎么替代？"
 ---
 
 # Perfecto to TestMu AI migration

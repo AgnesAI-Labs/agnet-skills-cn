@@ -18,11 +18,12 @@ tags:
 examples:
   - Use business name fit for this task
   - Help me apply business name fit to my current project
-name_zh: 商业命名适配
-description_zh: 在敲定公司、品牌或产品名称前，评估其在目标海外市场的发音、文化歧义与信任度并提供备选建议。
+name_zh: "品牌命名跨文化适配"
+description_zh: >-
+  为公司、品牌或产品命名，或在定名之前检查现有名称在目标市场是否合适，从发音、歧义、不良含义和信任度等角度做跨文化校验，并给出替代名称建议。
 examples_zh:
-  - 使用商业命名适配处理此任务
-  - 帮我将商业命名适配应用到当前项目中
+  - "我想给出口欧洲的茶饮品牌起名，帮我检查几个候选名在当地有没有不好的含义"
+  - "我们已有的品牌名要在日本推广，帮我评估发音和接受度并给替代方案"
 ---
 
 # Business Name Fit

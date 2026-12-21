@@ -17,11 +17,12 @@ tags:
 examples:
   - Use skill tester for this task
   - Help me apply skill tester to my current project
-name_zh: 技能质量检测
-description_zh: 在发布前校验 Skill 结构规范、运行配套脚本，并对其质量与安全性进行全面打分审计。
+name_zh: "技能质量检测"
+description_zh: >-
+  在技能发布前校验、测试和评分：用校验脚本检查结构与文档规范，测试脚本语法和运行结果，并从质量和安全两个维度给出评级。
 examples_zh:
-  - 使用技能质量检测处理此任务
-  - 帮我将技能质量检测应用到当前项目中
+  - "检测这个新技能的结构和脚本，看看质量和安全评分如何"
+  - "发布前跑一遍技能校验，确认 SKILL.md 和脚本都符合规范"
 ---
 
 # Skill Tester

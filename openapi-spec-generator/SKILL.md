@@ -25,11 +25,12 @@ tags:
 examples:
   - Use openapi spec generator for this task
   - Help me apply openapi spec generator to my current project
-name_zh: OpenAPI 生成
-description_zh: 根据自然语言描述、代码或部分规范生成生产级 OpenAPI 3.x 和 Swagger 2.0 文档。
+name_zh: "OpenAPI 与 Swagger 规范生成"
+description_zh: >-
+  从自然语言描述、代码或部分规范生成完整可用的 OpenAPI 3.x 和 Swagger 2.0 规范，包含完整 schema、示例和安全定义，可直接用于文档或校验。
 examples_zh:
-  - 请使用 OpenAPI 生成完成此任务
-  - 帮我将 OpenAPI 生成应用到当前项目中
+  - "根据这段 FastAPI 代码生成一份带示例的 openapi.json。"
+  - "帮我写一个 swagger.yaml 描述用户注册和登录接口，包含安全定义。"
 ---
 
 # OpenAPI / Swagger Specification Generator

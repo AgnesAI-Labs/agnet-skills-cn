@@ -21,14 +21,12 @@ tags:
 examples:
   - Use render for this task
   - Help me apply render to my current project
-name_zh: 渲染
+name_zh: "Render 云平台部署"
 description_zh: >-
-  在 Render（通过 render.yaml 蓝图配置的云平台）上部署 Web 应用程序、API、静态站点、工作人员、cron 作业和
-  Postgres。当用户要求在 Render 上托管应用程序、编写或修复 render.yaml、在服务之间连接环境变量、从 Git
-  设置自动部署、自动缩放、添加自定义域或使用以下命令触发部署时使用
+  在 Render 云平台部署 Web 应用、API、静态站点、后台任务、定时任务和 Postgres，通过 render.yaml Blueprint 配置服务、环境变量、自动部署、扩缩容和自定义域名。
 examples_zh:
-  - 使用渲染来执行此任务
-  - 帮助我将渲染应用到我当前的项目
+  - "帮我把这个 Node 后端、React 前端和 Postgres 部署到 Render 上"
+  - "Render 部署报 no open ports detected，帮我检查 render.yaml"
 ---
 
 # Render — Cloud Application Platform

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use wiremock for this task
   - Help me apply wiremock to my current project
-name_zh: WireMock 模拟
-description_zh: 使用 WireMock 创建 HTTP Mock 服务器，支持精细请求匹配、桩数据（Stub）响应、流量录制与代理转发。
+name_zh: "WireMock HTTP 模拟"
+description_zh: >-
+  用 WireMock 搭建 HTTP 模拟服务，支持精确请求匹配、录制回放真实 API 流量、响应模板、故障注入和有状态场景，可独立运行或嵌入测试。
 examples_zh:
-  - 使用 wiremock 完成此任务
-  - 帮我将 wiremock 应用到当前项目
+  - "用 WireMock 模拟支付接口，匹配特定 JSON 请求体并返回自定义响应"
+  - "录制真实第三方 API 的请求响应，生成 WireMock stub 映射"
 ---
 
 # WireMock

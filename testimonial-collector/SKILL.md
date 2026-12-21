@@ -16,11 +16,12 @@ tags:
 examples:
   - Use testimonial collector for this task
   - Help me apply testimonial collector to my current project
-name_zh: 客户证言收集
-description_zh: 系统化收集、评分并整理客户好评与证言，帮助将满意客户转化为公开品牌背书。
+name_zh: "客户证言收集"
+description_zh: >-
+  系统化收集、评分和整理客户证言，提供索要证言的请求模板、质量评分框架、草稿撰写以及短句和长文等多种输出格式，帮助把满意客户转化为公开推荐。
 examples_zh:
-  - 请使用客户证言收集完成此任务
-  - 帮我将客户证言收集应用到当前项目中
+  - "帮我给几个满意的客户写一封索要证言的邮件，语气要自然"
+  - "把这些客户反馈整理成几条可以直接放官网的推荐语"
 ---
 
 # Testimonial Collector

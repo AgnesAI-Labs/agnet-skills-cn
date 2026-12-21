@@ -21,13 +21,12 @@ tags:
 examples:
   - Use istio for this task
   - Help me apply istio to my current project
-name_zh: istio
+name_zh: "Istio 服务网格"
 description_zh: >-
-  Istio 是一个开源服务网格，它通过 sidecar 代理或环境模式为 Kubernetes 工作负载添加流量管理、mTLS
-  安全性和可观察性。当用户需要安装 Istio、配置流量路由和金丝雀版本、mTLS、授权策略、熔断、故障注入、入口网关或跟踪时使用
+  Istio 是面向 Kubernetes 的开源服务网格，通过 Sidecar 代理或 ambient 模式提供流量管理、mTLS 安全、授权策略和可观测性。
 examples_zh:
-  - 使用 istio 完成此任务
-  - 帮助我将 istio 应用到我当前的项目中
+  - "帮我在 Kubernetes 集群安装 Istio 并配置入口网关"
+  - "把 web-app 的 Istio 金丝雀发布按 10% 流量配置好"
 ---
 
 # Istio

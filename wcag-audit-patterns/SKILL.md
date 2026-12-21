@@ -18,11 +18,12 @@ tags:
 examples:
   - Use wcag audit patterns for this task
   - Help me apply wcag audit patterns to my current project
-name_zh: WCAG 无障碍审计
-description_zh: 结合自动化测试与人工核验执行 WCAG 2.2 无障碍审计，修复违规项并落地无障碍设计模式。
+name_zh: "WCAG 无障碍审计"
+description_zh: >-
+  依据 WCAG 2.2 标准开展网站无障碍审计，结合自动化检测、人工验证和整改建议，覆盖合规等级、POUR 原则和常见违规修复模式。
 examples_zh:
-  - 使用 WCAG 无障碍审计处理此任务
-  - 帮我将 WCAG 无障碍审计应用到当前项目
+  - "按 WCAG 2.2 AA 标准审计这个网站，列出所有高影响的无障碍违规项"
+  - "帮我修复表单页面的对比度和键盘焦点问题，让它通过无障碍检查"
 ---
 
 # WCAG Audit Patterns

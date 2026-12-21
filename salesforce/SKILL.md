@@ -23,14 +23,12 @@ tags:
 examples:
   - Use salesforce for this task
   - Help me apply salesforce to my current project
-name_zh: 销售人员
+name_zh: "Salesforce 集成与自动化"
 description_zh: >-
-  与 Salesforce 构建集成和自动化。当用户要求使用 Salesforce CRM、管理潜在客户、联系人、机会和帐户、构建 SOQL/SOSL
-  查询、创建 Apex 触发器和类、配置流、通过 REST/SOAP/Bulk API 集成、构建 Lightning Web 组件、设置
-  Salesforce DX 项目、管理部署等时使用
+  构建 Salesforce CRM 的集成与自动化，涵盖线索、联系人和商机管理，SOQL/SOSL 查询、Apex 触发器、Flow、REST/Bulk API、LWC、SFDX 部署和平台事件。
 examples_zh:
-  - 使用 salesforce 执行此任务
-  - 帮助我将 salesforce 应用于我当前的项目
+  - "写一条 SOQL 查询找出本季度所有未关闭的商机"
+  - "帮我写一个 Apex 触发器，在商机阶段变化时自动创建跟进任务"
 ---
 
 # Salesforce

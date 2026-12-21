@@ -21,11 +21,12 @@ tags:
 examples:
   - Use wagmi for this task
   - Help me apply wagmi to my current project
-name_zh: Wagmi Web3
-description_zh: 基于 viem 的以太坊 React Hooks 库，用于在 React/Next.js 中连接钱包、读写合约、发送交易与切换链。
+name_zh: "wagmi 钱包交互开发"
+description_zh: >-
+  基于 viem 的以太坊 React Hooks 库 wagmi，用于连接钱包、读取合约、发送交易和切换链，每个读写 Hook 都集成 TanStack Query 状态，并支持从 v2 升级到 v3。
 examples_zh:
-  - 使用 wagmi 完成此任务
-  - 帮我将 wagmi 应用到当前项目
+  - "在 Next.js 应用里用 wagmi 加一个连接 MetaMask 的钱包登录按钮"
+  - "这个项目还在用 wagmi v2，帮我升级到 v3 并改掉不兼容的 Hook"
 ---
 
 # wagmi

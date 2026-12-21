@@ -22,14 +22,12 @@ tags:
 examples:
   - Use stripe billing for this task
   - Help me apply stripe billing to my current project
-name_zh: 条带计费
+name_zh: "Stripe Billing 订阅计费"
 description_zh: >-
-  Stripe Billing 是 Stripe 的 SaaS 订阅和发票产品：循环计划、免费试用、基于使用量的计费表定价、按比例分配、托管客户门户和
-  Webhook 驱动的生命周期处理。当有人要求“使用 Stripe 添加订阅”、“按 API
-  调用计费”、“设置计量或基于使用情况的计费”、“添加免费服务”时使用
+  Stripe Billing 是面向 SaaS 的订阅和开票产品，涵盖定期套餐、免费试用、基于计量的用量定价、按比例计费、托管客户门户以及基于 Webhook 的生命周期处理，也涉及旧版用量记录 API 的迁移。
 examples_zh:
-  - 对此任务使用条带计费
-  - 帮助我将条带计费应用到我当前的项目中
+  - "帮我用 Stripe 给 API 做按调用次数计费，前 1000 次免费"
+  - "createUsageRecord 报错用不了了，帮我迁移到 Billing Meters"
 ---
 
 # Stripe Billing — SaaS Subscription & Usage-Based Billing

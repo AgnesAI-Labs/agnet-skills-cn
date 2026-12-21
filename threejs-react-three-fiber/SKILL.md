@@ -19,13 +19,12 @@ tags:
 examples:
   - Use threejs react three fiber for this task
   - Help me apply threejs react three fiber to my current project
-name_zh: R3F React 3D
+name_zh: "React Three Fiber 3D 场景"
 description_zh: >-
-  使用 React Three Fiber 与 drei 在 React 中声明式构建 Three.js 场景，涵盖帧循环、加载
-  Hook、指针事件与自适应性能。
+  使用 React Three Fiber 与 drei 在 React 中构建 Three.js 场景，涵盖渲染器初始化、JSX 场景图、帧循环、状态与加载钩子、指针事件以及自适应性能，支持 WebGL 和 WebGPU/TSL。
 examples_zh:
-  - 使用 React Three Fiber 完成此任务
-  - 帮我将 React Three Fiber 应用到当前项目中
+  - "用 React Three Fiber 写一个可旋转的产品展示组件，并加上环境光"
+  - "在 R3F 里加载 GLB 模型并显示加载进度，同时处理组件卸载时的资源释放"
 ---
 
 # Three.js React Three Fiber

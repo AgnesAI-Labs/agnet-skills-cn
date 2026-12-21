@@ -19,11 +19,12 @@ tags:
 examples:
   - Use chief ai officer advisor for this task
   - Help me apply chief ai officer advisor to my current project
-name_zh: 首席AI官顾问
-description_zh: 提供AI战略决策支持：API/微调/自研对比、欧美AI合规风险分级、自托管经济性与招聘顺序。
+name_zh: "首席 AI 官顾问"
+description_zh: >-
+  面向创业公司首席 AI 官或创始人的 AI 战略决策支持，覆盖自建还是调用 API、监管风险分类、自托管成本拐点和 AI 团队招聘顺序。
 examples_zh:
-  - 使用首席 AI 官顾问完成此任务
-  - 帮我评估当前项目的 AI 技术选型与成本风险
+  - "我们的 AI 功能应该直接调 API 还是自己微调部署，帮我算算三年总成本"
+  - "这个客服 AI 用例在欧盟 AI 法案下属于什么风险等级，该怎么治理"
 ---
 
 # Chief AI Officer Advisor

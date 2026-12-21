@@ -23,14 +23,12 @@ tags:
 examples:
   - Use clickhouse for this task
   - Help me apply clickhouse to my current project
-name_zh: clickhouse
+name_zh: "ClickHouse 列式分析数据库"
 description_zh: >-
-  ClickHouse 是一个列式 OLAP 数据库，用于对数十亿行进行实时分析查询。它使用 SQL，将数据存储在 MergeTree
-  表中，并在插入时使用物化视图汇总数据。当用户想要在 Docker 中运行 ClickHouse、设计 MergeTree
-  表、加载事件或日志、编写聚合或保留查询、构建滚动时使用
+  ClickHouse 是列式 OLAP 数据库，擅长对数十亿行数据做实时分析查询，支持 SQL、MergeTree 表和在写入时通过物化视图预聚合。
 examples_zh:
-  - 使用 clickhouse 执行此任务
-  - 帮我将clickhouse应用到我当前的项目中
+  - "用 Docker 起一个 ClickHouse，设计事件表并查询每日活跃用户"
+  - "帮我写一条 ClickHouse 查询，按小时汇总去重用户和 7 日留存"
 ---
 
 # ClickHouse

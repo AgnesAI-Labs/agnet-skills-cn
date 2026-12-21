@@ -19,13 +19,12 @@ tags:
 examples:
   - Use md analysis planner for this task
   - Help me apply md analysis planner to my current project
-name_zh: md 分析规划器
+name_zh: "分子动力学分析规划"
 description_zh: >-
-  规划材料模拟的分子动力学后处理，包括 RDF、MSD 和扩散、VACF/VDOS、配位数、键角分布、应力应变曲线、平衡检测、PBC
-  展开和轨迹格式选择。在编写 MD 分析脚本或信任轨迹导出结果之前使用。
+  为材料模拟的分子动力学后处理做规划，确定 RDF、MSD 扩散、VACF/VDOS、配位数、键角分布和应力应变等分析及轨迹前置条件。
 examples_zh:
-  - 使用 md 分析规划器执行此任务
-  - 帮助我将 md 分析规划器应用到我当前的项目中
+  - "我准备分析这批 MD 轨迹的扩散系数，先帮我规划需要哪些后处理"
+  - "判断我的轨迹是否适合计算 VACF 和 VDOS，并列出所需输入"
 ---
 
 # MD Analysis Planner

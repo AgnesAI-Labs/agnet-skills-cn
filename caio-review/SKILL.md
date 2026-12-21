@@ -15,11 +15,12 @@ tags:
 examples:
   - Use caio review for this task
   - Help me apply caio review to my current project
-name_zh: CAIO方案评审
-description_zh: 质询AI相关项目方案，重点审查评测集缺失、API/微调/自托管选型及欧盟AI法案合规分级。
+name_zh: "CAIO AI 方案评审"
+description_zh: >-
+  以首席 AI 官视角用六个问题审视任何涉及 AI 的计划：评估标准、错误率与降级方案、EU AI Act 风险等级、API 与微调或自建选择、12 个月成本轨迹和关键岗位。适用于 AI 功能上线、供应商签约和团队扩张前。
 examples_zh:
-  - 使用 CAIO 方案评审完成此任务
-  - 帮我对当前项目的 AI 方案进行质询与合规评审
+  - "我们准备上线一个 AI 客服功能，帮我用 CAIO 六问做一次评审"
+  - "这个 AI 项目打算微调自研模型，帮我评估 EU AI Act 风险等级和成本"
 ---
 
 # /c-level-agents:caio-review — CAIO Forcing Questions

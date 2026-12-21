@@ -21,14 +21,12 @@ tags:
 examples:
   - Use electron for this task
   - Help me apply electron to my current project
-name_zh: 电子
+name_zh: "Electron 桌面应用"
 description_zh: >-
-  Assists with building cross-platform desktop applications using
-  Electron.在设计主/渲染器进程通信、配置安全上下文、实现自动更新或打包适用于 Windows、macOS 和 Linux
-  的应用程序时使用。触发词：电子、桌面应用程序、浏览器窗口、IPC、自动更新、电子构建器。
+  使用 Electron 构建跨平台桌面应用，涵盖主进程与渲染进程通信、安全上下文、预加载脚本、自动更新以及 Windows、macOS、Linux 打包。
 examples_zh:
-  - 使用电子来完成此任务
-  - 帮助我将 Electron 应用到我当前的项目中
+  - "帮我搭一个 Electron 应用，用 contextBridge 安全暴露文件选择接口"
+  - "给 Electron 应用加上分阶段发布的自动更新功能"
 ---
 
 # Electron

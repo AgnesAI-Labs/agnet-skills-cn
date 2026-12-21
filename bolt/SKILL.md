@@ -22,14 +22,12 @@ tags:
 examples:
   - Use bolt for this task
   - Help me apply bolt to my current project
-name_zh: 螺栓
+name_zh: "Bolt AI 应用构建"
 description_zh: >-
-  Bolt（bolt.new，由 StackBlitz 开发）是一款 AI 应用程序构建器，可将文本提示转换为可运行的 Web
-  或移动应用程序，并具有内置数据库、托管和域。当被要求根据 Bolt 中的提示对应用程序进行原型设计时使用，编写更好的 Bolt
-  提示，使用计划模式进行规划，花费更少的代币，连接 GitHub、Supabase、Stripe 或 Netlify，发布 Bolt 项目，
+  Bolt（bolt.new）是 StackBlitz 推出的 AI 应用构建器，通过文字提示生成可运行的 Web 或移动应用，内置数据库、托管和域名，也支持开源版 bolt.diy。
 examples_zh:
-  - 使用螺栓执行此任务
-  - 帮助我将 Bolt 应用于我当前的项目
+  - "帮我在 Bolt 里做一个跟踪设备借用的内部工具，先出个可用版本"
+  - "我的落地页消耗了 40% 的月度 token，怎么优化提示词更省 token"
 ---
 
 # Bolt — AI App Builder

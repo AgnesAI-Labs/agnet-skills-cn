@@ -19,11 +19,12 @@ tags:
 examples:
   - Use networkx for this task
   - Help me apply networkx to my current project
-name_zh: NetworkX 图分析
-description_zh: 在 Python 中使用 NetworkX 构建、分析与可视化复杂网络，计算中心性、社区发现与图算法。
+name_zh: "NetworkX 图分析"
+description_zh: >-
+  Python 复杂网络与图分析库，用于创建和操作图结构、计算最短路径、中心性、聚类等算法、检测社区、生成随机或小世界网络，并读写多种图格式和可视化。
 examples_zh:
-  - 使用 networkx 完成此任务
-  - 帮我将 networkx 应用到当前项目中
+  - "用 NetworkX 读入边列表，计算每个节点的介数中心性和社区划分"
+  - "生成一个 1000 节点的无标度网络并画出拓扑图"
 ---
 
 # NetworkX

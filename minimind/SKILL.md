@@ -21,11 +21,12 @@ tags:
 examples:
   - Use minimind for this task
   - Help me apply minimind to my current project
-name_zh: MiniMind 训练
-description_zh: 基于 PyTorch 从零训练 64M 参数 GPT 语言模型的开源项目，支持单卡预训练、LoRA/DPO/GRPO 微调及 API 部署。
+name_zh: "MiniMind 模型训练"
+description_zh: >-
+  MiniMind 开源 PyTorch 项目，可在单张消费级 GPU 上约两小时从零训练 64M 参数的 GPT 风格语言模型，支持 SFT、LoRA、DPO 和 PPO/GRPO。
 examples_zh:
-  - 使用 MiniMind 完成此任务
-  - 帮我将 MiniMind 应用到当前项目中
+  - "在一张 GPU 上从零训练一个 MiniMind 小模型并跑通对话"
+  - "用自己的问答数据对 MiniMind 做 LoRA 微调并部署成 API"
 ---
 
 # MiniMind

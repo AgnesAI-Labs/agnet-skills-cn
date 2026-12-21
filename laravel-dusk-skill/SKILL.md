@@ -18,11 +18,12 @@ tags:
 examples:
   - Use laravel dusk skill for this task
   - Help me apply laravel dusk skill to my current project
-name_zh: Dusk 浏览器测试
-description_zh: 生成适用于 Laravel 应用的 PHP Laravel Dusk Chrome 端到端浏览器自动化测试。
+name_zh: "Laravel Dusk 浏览器测试"
+description_zh: >-
+  为 Laravel 应用生成基于 Chrome 的 Dusk 端到端浏览器测试，用 PHP 编写页面访问、表单交互和断言，也支持 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 Laravel Dusk 测试完成此任务
-  - 帮我将 Laravel Dusk 测试应用到当前项目中
+  - "给登录页写一个 Laravel Dusk 测试，验证输入正确密码后跳转到首页"
+  - "用 $browser->visit 写个注册流程的 Dusk 测试并配置页面对象"
 ---
 
 # Laravel Dusk Skill

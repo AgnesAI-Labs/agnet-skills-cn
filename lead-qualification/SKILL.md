@@ -20,11 +20,12 @@ tags:
 examples:
   - Use lead qualification for this task
   - Help me apply lead qualification to my current project
-name_zh: 销售线索评估
-description_zh: 基于 BANT、MEDDIC 或自定义评分模型对销售线索进行评估、打分与优先级排序，辅助判断高匹配潜在客户。
+name_zh: "销售线索评估"
+description_zh: >-
+  按 BANT、MEDDIC、公司匹配度和互动信号等标准为销售线索打分、分级和排序，输出带评分、推荐理由和下一步建议的线索列表，用于优先跟进高价值商机。
 examples_zh:
-  - 使用销售线索评估完成此任务
-  - 帮我将销售线索评估应用到当前项目中
+  - "把这批官网表单进来的线索按 BANT 标准打分并排出优先级"
+  - "按我们的理想客户画像给这份 CRM 线索列表评估质量，标出最该先联系的"
 ---
 
 # Lead Qualification

@@ -20,13 +20,12 @@ tags:
 examples:
   - Use azure cli for this task
   - Help me apply azure cli to my current project
-name_zh: 天蓝色 cli
+name_zh: "Azure CLI 管理"
 description_zh: >-
-  Azure CLI (`az`) 从终端管理 Microsoft Azure 资源。当用户需要登录 Azure、创建资源组、VM、存储帐户、Function
-  应用、AKS 群集或虚拟网络、使用 JMESPath 查询资源或在 CI 中编写 Azure 操作脚本时使用。
+  使用 Azure CLI（az）在终端管理 Azure 资源，包括登录、创建资源组、虚拟机、存储账户、Function 应用、AKS 集群与虚拟网络，并支持 JMESPath 查询和 CI 脚本。
 examples_zh:
-  - 使用 azure cli 执行此任务
-  - 帮助我将 azure cli 应用到我当前的项目中
+  - "用 az 命令创建一台开放 HTTPS 端口的 Web 虚拟机"
+  - "帮我写个 Azure CLI 脚本查询所有资源组里的虚拟机状态"
 ---
 
 # Azure CLI

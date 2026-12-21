@@ -22,11 +22,12 @@ tags:
 examples:
   - Use peft fine tuning for this task
   - Help me apply peft fine tuning to my current project
-name_zh: PEFT高效微调
-description_zh: 使用LoRA、QLoRA等25+种参数高效微调方法训练大语言模型，在有限显存下仅训练不到1%参数即可适配7B-70B模型与多适配器部署。
+name_zh: "Hugging Face PEFT 微调"
+description_zh: >-
+  基于 Hugging Face PEFT 库的参数高效微调，通过 LoRA、QLoRA 等 25 种以上适配器方法只训练不到 1% 的参数，支持多适配器部署。适用于显存受限时微调 7B 到 70B 模型并保留接近全量微调的效果。
 examples_zh:
-  - 在这个任务中使用 PEFT 微调
-  - 帮我将 PEFT 微调应用到当前项目中
+  - "用 Hugging Face PEFT 给 70B 模型加 LoRA 适配器，显存只有 48G"
+  - "同一个基座模型怎么同时部署多个任务的 LoRA 适配器"
 ---
 
 # PEFT (Parameter-Efficient Fine-Tuning)

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use dependency updater for this task
   - Help me apply dependency updater to my current project
-name_zh: 依赖项更新程序
+name_zh: "依赖审计与升级"
 description_zh: >-
-  审核项目依赖项是否有过时的包、安全漏洞和重大更改。当有人要求“检查过时的软件包”、“审核依赖项”、“查找易受攻击的依赖项”、“计划依赖项升级”、“检测重大更改”或“安全更新
-  npm 软件包”时使用。分析 package.json/lock 文件，交叉引用 cha
+  审计项目依赖中的过期包、安全漏洞和破坏性变更，分析 package.json、lock 文件、requirements.txt 或 go.mod，交叉核对更新日志并生成按风险排序的升级计划。
 examples_zh:
-  - 使用依赖项更新程序执行此任务
-  - 帮助我将依赖项更新程序应用到我当前的项目
+  - "帮我检查这个项目的 npm 依赖有没有过期包和高危漏洞。"
+  - "整理一份依赖升级计划，标出哪些主版本升级有破坏性变更。"
 ---
 
 # Dependency Updater

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use vaex for this task
   - Help me apply vaex to my current project
-name_zh: Vaex大数据分析
-description_zh: 使用Vaex表达式、过滤视图、流式统计与分箱可视化处理超内存大型表格数据，支持HDF5/Arrow/CSV/Parquet分析与虚拟特征工程。
+name_zh: "Vaex 大数据分析"
+description_zh: >-
+  使用 Vaex 处理超过内存容量的大型表格科学数据，包括表达式与虚拟列、过滤视图、流式统计、分箱可视化和文件格式转换。
 examples_zh:
-  - 在这个任务中使用 vaex
-  - 帮我将 vaex 应用到当前项目中
+  - "这份 50GB 的 Parquet 数据内存放不下，帮我用 Vaex 统计各分类的均值"
+  - "用 Vaex 对 HDF5 数据做分箱直方图并导出为 Arrow 文件"
 ---
 
 # Vaex

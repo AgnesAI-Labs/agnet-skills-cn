@@ -22,13 +22,12 @@ tags:
 examples:
   - Use hindsight for this task
   - Help me apply hindsight to my current project
-name_zh: 事后诸葛亮
+name_zh: "Hindsight 智能体记忆服务"
 description_zh: >-
-  Hindsight
-  是一个自托管代理内存服务器：代理通过保留来存储事实，通过召回来搜索它们，并通过反射来询问它们的合理答案，每个独立的内存库。当代理或聊天机器人必须跨会话记住用户和项目时，或者当被要求“设置事后诸葛亮”、“保留和回忆记忆”、“添加每个用户”时使用
+  Hindsight 是自托管的智能体记忆服务器，按隔离的记忆库提供 retain 存储、recall 检索和 reflect 推理回答，让智能体或聊天机器人跨会话记住用户与项目。
 examples_zh:
-  - 使用事后诸葛亮来完成此任务
-  - 帮助我将事后诸葛亮应用到我当前的项目中
+  - "用 Docker 启动 Hindsight 服务并为每个用户建独立记忆库"
+  - "把 MCP 客户端连到 Hindsight，实现跨会话记忆"
 ---
 
 # Hindsight — Memory Server for Agents That Learn

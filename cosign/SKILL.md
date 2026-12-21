@@ -21,13 +21,12 @@ tags:
 examples:
   - Use cosign for this task
   - Help me apply cosign to my current project
-name_zh: 联合签名
+name_zh: "Cosign 镜像签名验证"
 description_zh: >-
-  使用 Cosign（Sigstore 工具）对容器映像和其他 OCI 工件进行签名、验证和证明。当用户要求在 CI 中签署映像、在部署前验证签名、使用
-  GitHub OIDC 进行无密钥签名、附加 SBOM 或出处证明，或使用 Kyverno 在 Kubernetes 中强制执行签名映像时使用。
+  用 Sigstore 的 Cosign 对容器镜像和其他 OCI 制品进行签名、验证与证明，支持密钥对和无密钥的 GitHub OIDC 签名、SBOM 与来源证明，以及用 Kyverno 在 Kubernetes 中强制只允许已签名镜像。
 examples_zh:
-  - 使用 cosign 执行此任务
-  - 帮助我将 cosign 应用于我当前的项目
+  - "帮我在 GitHub Actions 里用 Cosign 无密钥签名每次构建的镜像，并在部署前验证"
+  - "用 Kyverno 配置一条策略，阻止集群部署未签名的镜像"
 ---
 
 # Cosign — Container Image Signing and Verification

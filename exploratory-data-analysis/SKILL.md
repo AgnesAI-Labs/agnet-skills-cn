@@ -20,11 +20,12 @@ tags:
 examples:
   - Use exploratory data analysis for this task
   - Help me apply exploratory data analysis to my current project
-name_zh: 探索性数据分析
-description_zh: 对本地科学数据文件执行受限探索性分析，支持缺失/泄漏审计、异常值检测与 EDA 报告。
+name_zh: "探索性数据分析"
+description_zh: >-
+  对本地受支持的科学数据文件做有边界的探索性分析，包括 CSV/TSV/JSON 概况、缺失与泄漏审计、异常值和变换敏感性检查及报告框架。
 examples_zh:
-  - 使用探索性数据分析能力完成此任务
-  - 帮我将探索性数据分析应用到当前项目中
+  - "对这份实验数据 CSV 做探索性分析，检查缺失值和潜在的数据泄漏"
+  - "检查这个 HDF5 文件的字段结构和异常值，生成一份 EDA 报告框架"
 ---
 
 # Exploratory Data Analysis

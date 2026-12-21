@@ -20,13 +20,12 @@ tags:
 examples:
   - Use hpc runtime doctor for this task
   - Help me apply hpc runtime doctor to my current project
-name_zh: HPC 运行时医生
+name_zh: "HPC 运行时诊断"
 description_zh: >-
-  诊断材料模拟的 HPC 运行时和调度程序问题，包括 MPI/OpenMP/GPU 布局、模块、CUDA/Kokkos
-  提示、暂存路径、walltime、作业数组、重启策略、调度程序可移植性和资源不匹配。当已提交的作业失败、运行缓慢、被终止或在集群上与在工作上表现不同时使用
+  诊断材料模拟等 HPC 作业的运行时与调度问题，包括 MPI/OpenMP/GPU 资源布局、模块环境、CUDA/Kokkos、临时目录、walltime、作业数组、重启策略和集群资源不匹配。
 examples_zh:
-  - 使用 HPC Runtime Doctor 执行此任务
-  - 帮助我将 HPC Runtime Doctor 应用到我当前的项目中
+  - "这个已提交的 SLURM 作业在集群上突然变慢，帮我诊断原因"
+  - "作业被杀掉了，帮我检查 GPU 资源布局和重启文件是否齐全"
 ---
 
 # HPC Runtime Doctor

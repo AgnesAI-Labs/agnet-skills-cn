@@ -19,11 +19,12 @@ tags:
 examples:
   - Use kafka for this task
   - Help me apply kafka to my current project
-name_zh: 卡夫卡
-description_zh: 使用 Apache Kafka 构建事件驱动系统。当用户要求设置消息流、实施事件源、构建发布/订阅系统、处理实时数据流或通过异步消息传递连接微服务时使用。
+name_zh: "Kafka 事件流"
+description_zh: >-
+  基于 Apache Kafka 搭建事件驱动系统，覆盖消息流、发布订阅、事件溯源、实时数据管道和微服务异步通信，含本地 broker 与 Node.js、Python 生产消费示例。
 examples_zh:
-  - 使用 kafka 执行此任务
-  - 帮我将kafka应用到我当前的项目中
+  - "用 Docker 起一个单节点 Kafka，然后写个 Node.js 生产者发布订单事件"
+  - "两个微服务要读同一个订单流，帮我写 Kafka 消费者代码"
 ---
 
 # Apache Kafka

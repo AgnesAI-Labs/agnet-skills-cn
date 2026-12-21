@@ -15,11 +15,12 @@ tags:
 examples:
   - Use hub init for this task
   - Help me apply hub init to my current project
-name_zh: 竞优会话初始化
-description_zh: 初始化 AgentHub 竞争任务，设定任务目标、参与 Agent 数量及评测标准。
+name_zh: "AgentHub 会话初始化"
+description_zh: >-
+  初始化 AgentHub 多智能体协作会话，创建 .agenthub 目录结构、生成会话 ID，并配置任务、智能体数量、评估命令、指标和基线分支等参数。
 examples_zh:
-  - 使用竞优会话初始化当前任务
-  - 帮我在当前项目中初始化竞优会话
+  - "用 /hub-init 启动一个 3 个智能体并行的 AgentHub 竞优会话"
+  - "初始化 AgentHub 会话，任务是比较几种排序算法的性能"
 ---
 
 # /hub-init — Create New Session

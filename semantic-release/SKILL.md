@@ -21,13 +21,12 @@ tags:
 examples:
   - Use semantic release for this task
   - Help me apply semantic release to my current project
-name_zh: 语义发布
+name_zh: "semantic-release 自动发布"
 description_zh: >-
-  自动化版本控制和发布：读取提交消息，选择下一个语义版本，编写发行说明和变更日志，标记提交，发布到 npm 并创建 GitHub 版本。当用户要求自动执行
-  npm 发布、在 GitHub Actions 中设置语义发布、生成变更日志或停止手动更改版本时使用。
+  自动完成版本号管理和发布流程，根据提交信息判断下一个语义化版本，生成发布说明与变更日志、打标签、发布到 npm 并创建 GitHub Release。
 examples_zh:
-  - 对此任务使用语义释放
-  - 帮助我将语义发布应用到我当前的项目中
+  - "帮我在 GitHub Actions 里配置 semantic-release，推送后自动发 npm 包"
+  - "把这个仓库的版本发布改成自动生成 CHANGELOG 和 GitHub Release"
 ---
 
 # semantic-release

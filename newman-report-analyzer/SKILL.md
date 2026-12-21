@@ -25,11 +25,12 @@ tags:
 examples:
   - Use newman report analyzer for this task
   - Help me apply newman report analyzer to my current project
-name_zh: Newman 报告分析
-description_zh: 分析 Newman 测试输出、JSON 报告与 JUnit XML 结果，定位失败根因、慢请求并提供修复建议。
+name_zh: "Newman 报告分析"
+description_zh: >-
+  解析 Newman 测试运行的终端输出、JSON 报告或 JUnit XML，汇总通过失败情况、定位失败用例和请求级错误、找出慢请求并给出修复建议。
 examples_zh:
-  - 请使用 Newman 报告分析完成此任务
-  - 帮我将 Newman 报告分析应用到当前项目中
+  - "这是我 Newman 跑出来的 JSON 报告，帮我总结哪些测试失败以及原因"
+  - "分析这份 Newman 输出，找出响应最慢的接口和连接超时的请求"
 ---
 
 # Newman Report Analyzer

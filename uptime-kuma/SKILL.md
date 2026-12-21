@@ -21,14 +21,12 @@ tags:
 examples:
   - Use uptime kuma for this task
   - Help me apply uptime kuma to my current project
-name_zh: 正常运行时间 kuma
+name_zh: "Uptime Kuma 服务监控"
 description_zh: >-
-  使用 Uptime Kuma 监控服务正常运行时间 — HTTP、TCP、DNS、Docker
-  和关键字检查、多渠道警报（Slack、电子邮件、webhook、Telegram、Discord）、状态页面、维护窗口和 API
-  自动化。当任务涉及监控网站或服务可用性、设置警报、创建公共状态页面或跟踪 SLA 指标时使用。
+  使用自托管的 Uptime Kuma 监控服务可用性，支持 HTTP、TCP、DNS、Docker 和关键字检查，以及 Slack、邮件、Webhook 等多渠道告警、状态页和 API 自动化。
 examples_zh:
-  - 使用 uptime kuma 执行此任务
-  - 帮助我将正常运行时间 kuma 应用到我当前的项目中
+  - "用 Docker 部署 Uptime Kuma，监控官网和 Redis 并配置 Slack 告警"
+  - "给这个 API 配置关键字监控，响应里没有 expected 内容就告警"
 ---
 
 # Uptime Kuma

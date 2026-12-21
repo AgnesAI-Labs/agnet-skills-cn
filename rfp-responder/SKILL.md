@@ -21,11 +21,12 @@ tags:
 examples:
   - Use rfp responder for this task
   - Help me apply rfp responder to my current project
-name_zh: RFP应答助手
-description_zh: 处理 RFP、RFI、RFQ 或安全问卷，解析需求、起草证明答复并预测中标率。
+name_zh: "RFP 投标应答"
+description_zh: >-
+  处理 RFP、RFI、RFQ 和安全问卷，解析强制性与加权需求，基于案例和资质起草有证据的应答，并估算中标概率辅助投标决策。
 examples_zh:
-  - 将 RFP 应答助手用于当前任务
-  - 帮我在当前项目中应用 RFP 应答助手
+  - "解析这份 RFP，列出所有强制要求和评分标准"
+  - "根据我们的案例资质起草应答并估算这个项目的胜率"
 ---
 
 # rfp-responder

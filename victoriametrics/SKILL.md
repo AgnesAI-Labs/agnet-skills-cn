@@ -21,11 +21,12 @@ tags:
 examples:
   - Use victoriametrics for this task
   - Help me apply victoriametrics to my current project
-name_zh: VM 时序数据库
-description_zh: 部署和配置高性能时序数据库 VictoriaMetrics，支持 Prometheus 长期存储、MetricsQL 查询及集群扩展。
+name_zh: "VictoriaMetrics 时序数据库"
+description_zh: >-
+  部署和配置 VictoriaMetrics 作为高性能时序数据库，兼容 Prometheus 生态，支持单节点与集群模式、vmagent 指标采集、MetricsQL 查询以及 vmalert 告警规则。
 examples_zh:
-  - 使用 VictoriaMetrics 完成此任务
-  - 帮我将 VictoriaMetrics 应用到当前项目
+  - "把 Prometheus 的长期存储换成 VictoriaMetrics，保留 90 天且不改现有采集配置"
+  - "用 MetricsQL 写个查询，统计各服务最近 5 分钟的错误率"
 ---
 
 # VictoriaMetrics

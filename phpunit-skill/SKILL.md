@@ -17,11 +17,12 @@ tags:
 examples:
   - Use phpunit skill for this task
   - Help me apply phpunit skill to my current project
-name_zh: PHPUnit 测试
-description_zh: 生成 PHP PHPUnit 测试，涵盖断言、数据提供器（Data Provider）、Mock 与测试替身。
+name_zh: "PHPUnit 测试"
+description_zh: >-
+  生成 PHP 的 PHPUnit 测试代码，覆盖断言、数据提供器、Mock 和测试替身，并给出 composer 安装、运行与 phpunit.xml 配置方式。适用于编写或完善 PHP 单元测试。
 examples_zh:
-  - 请使用 PHPUnit 测试完成此任务
-  - 帮我将 PHPUnit 测试应用到当前项目中
+  - "给这个 PHP 类写一组带数据提供器的 PHPUnit 测试"
+  - "用 PHPUnit mock 掉这个依赖并测试异常分支"
 ---
 
 # PHPUnit Testing Skill

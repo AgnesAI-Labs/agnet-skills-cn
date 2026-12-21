@@ -21,11 +21,12 @@ tags:
 examples:
   - Use simpo training for this task
   - Help me apply simpo training to my current project
-name_zh: SimPO偏好对齐
-description_zh: 简单偏好优化算法，作为无需参考模型的DPO替代方案，兼具更高训练效率与更优对齐效果，适合快速完成LLM偏好对齐。
+name_zh: "SimPO 偏好对齐训练"
+description_zh: >-
+  SimPO 是无参考模型的 LLM 偏好优化方法，性能优于 DPO 且训练更简单高效，适合有 chosen 和 rejected 偏好数据、算力有限的偏好对齐训练场景。
 examples_zh:
-  - 在这个任务中使用 SimPO 训练
-  - 帮我将 SimPO 训练应用到当前项目中
+  - "用 SimPO 在 Mistral 7B 上做偏好对齐训练，配置一个训练脚本"
+  - "我有一批偏好对数据，比较一下 SimPO 和 DPO 哪个更适合单机训练"
 ---
 
 # SimPO - Simple Preference Optimization

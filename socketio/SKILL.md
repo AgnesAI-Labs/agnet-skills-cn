@@ -23,13 +23,12 @@ tags:
 examples:
   - Use socketio for this task
   - Help me apply socketio to my current project
-name_zh: 插座
+name_zh: "Socket.IO 实时通信"
 description_zh: >-
-  Socket.IO 是一个 Node.js 库，用于在浏览器（或其他客户端）和服务器之间进行基于事件的双向实时通信，具有 WebSocket 传输、HTTP
-  长轮询回退、自动重新连接、房间和命名空间。当用户要求构建聊天、实时通知、实时仪表板、状态指示器、协作时使用
+  Socket.IO 是 Node.js 的双向事件驱动实时通信库，支持 WebSocket 与 HTTP 长轮询回退、房间、命名空间和自动重连，可用于聊天、实时通知、在线状态和协作编辑。
 examples_zh:
-  - 使用 socketio 执行此任务
-  - 帮助我将socketio应用到我当前的项目中
+  - "用 Socket.IO 和 Express 写一个支持房间的群聊服务，带 JWT 鉴权"
+  - "Socket.IO 怎么用 Redis 适配器在多台服务器间扩展并显示在线状态"
 ---
 
 # Socket.IO

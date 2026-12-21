@@ -16,11 +16,12 @@ tags:
 examples:
   - Use agent to agent for this task
   - Help me apply agent to agent to my current project
-name_zh: A2A 智能体通信
-description_zh: 实现 Agent-to-Agent（A2A）通信协议，连接多个 Claude 智能体以传递消息、共享上下文与记忆，并完成结构化任务交接。
+name_zh: "Claude 智能体间通信"
+description_zh: >-
+  为多个 Claude 智能体建立点对点通信协议，通过共享上下文文件实现消息传递、上下文共享、任务委派和结构化交接，支持请求响应、流水线、扇出扇入和主管模式。
 examples_zh:
-  - 使用 A2A 智能体通信完成此任务
-  - 帮我将 A2A 智能体通信应用到当前项目中
+  - "让研究智能体把查到的资料通过共享上下文交给写作智能体继续处理"
+  - "搭一个两个 Claude 智能体的流水线，第一个分析代码，第二个写修复方案"
 ---
 
 # Agent-to-Agent (A2A) Communication Protocol

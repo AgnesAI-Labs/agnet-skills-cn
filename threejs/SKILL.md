@@ -21,14 +21,12 @@ tags:
 examples:
   - Use threejs for this task
   - Help me apply threejs to my current project
-name_zh: 三人组
+name_zh: "Three.js 3D 图形"
 description_zh: >-
-  Three.js 是一个 JavaScript 库，用于使用 WebGL 和 WebGPU 在浏览器中构建交互式 3D 图形。将其用于 3D
-  产品配置器、数据可视化、游戏和创意站点：场景、相机、照明、glTF 模型加载、性能调整和 React Three Fiber。触发词：
-  Threejs、Three.js、3D、WebGL、WebGPU、React Three Fib
+  Three.js 是用于在浏览器中创建交互式 3D 图形的 JavaScript 库，支持 WebGL 和 WebGPU；本技能涵盖场景、相机、光照、glTF 模型加载、性能调优以及 React Three Fiber 的用法，适用于 3D 产品配置器、数据可视化和创意网站。
 examples_zh:
-  - 使用 Threejs 来完成此任务
-  - 帮我将 Threejs 应用到我当前的项目中
+  - "用 Three.js 搭一个 3D 产品配置器，可以切换材质和颜色"
+  - "在浏览器里做一个可旋转的 3D 地球数据可视化，并把帧率优化到 60"
 ---
 
 # Three.js

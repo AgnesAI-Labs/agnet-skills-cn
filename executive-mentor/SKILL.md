@@ -17,11 +17,12 @@ tags:
 examples:
   - Use executive mentor for this task
   - Help me apply executive mentor to my current project
-name_zh: 高管决策导师
-description_zh: 创始人与高管的对抗式思维伙伴，对棘手决策、董事会准备与诚实复盘进行多维评分与利益方映射。
+name_zh: "高管决策导师"
+description_zh: >-
+  作为创始人和高管的对抗式思考伙伴，对计划做压力测试、辅助艰难决策、准备董事会汇报，并给出诚实的事后复盘和决策评分。
 examples_zh:
-  - 使用高管决策导师完成此任务
-  - 帮我对当前项目的重大决策进行压力测试
+  - "帮我压力测试这个融资后的扩张计划，找出最致命的假设"
+  - "下周要开董事会，帮我准备议程里最难回答的几个问题"
 ---
 
 # Executive Mentor

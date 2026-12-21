@@ -22,11 +22,12 @@ tags:
 examples:
   - Use payload cms for this task
   - Help me apply payload cms to my current project
-name_zh: Payload CMS
-description_zh: 运行在 Next.js 内的开源代码优先无头 CMS，支持用 TypeScript 定义集合、配置访问控制及定制管理后台。
+name_zh: "Payload CMS"
+description_zh: >-
+  Payload 是代码优先的开源无头 CMS 与应用框架，运行在 Next.js 应用内，用 TypeScript 定义集合和字段，自动生成管理后台、REST/GraphQL API 和类型。适用于定义集合、配置访问控制、定制后台面板以及与 Next.js 集成。
 examples_zh:
-  - 使用 Payload CMS 处理此任务
-  - 帮我将 Payload CMS 应用到当前项目中
+  - "用 Payload CMS 和 Next.js 搭一个博客的内容模型"
+  - "在 Payload 里配置多角色的内容审核权限"
 ---
 
 # Payload CMS

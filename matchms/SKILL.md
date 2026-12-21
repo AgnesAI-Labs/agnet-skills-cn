@@ -17,11 +17,12 @@ tags:
 examples:
   - Use matchms for this task
   - Help me apply matchms to my current project
-name_zh: matchms 质谱分析
-description_zh: 使用 matchms 处理、清洗与比对串联质谱图，支持 MS/MS 读写、谱库匹配与分子相似网络。
+name_zh: "matchms 质谱分析"
+description_zh: >-
+  基于 matchms 处理、清洗和检索串联质谱数据，支持 MS/MS 文件读写、元数据统一、峰过滤、谱图相似度计算、谱库匹配与分子相似性网络。
 examples_zh:
-  - 使用 matchms 完成此任务
-  - 帮我将 matchms 应用到当前项目中
+  - "用 matchms 清洗这批 MGF 谱图并按余弦相似度匹配参考谱库"
+  - "帮我构建 200 张谱图的相似度矩阵并提取每个查询的最佳匹配"
 ---
 
 # Matchms

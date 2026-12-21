@@ -18,11 +18,12 @@ tags:
 examples:
   - Use clinical decision support for this task
   - Help me apply clinical decision support to my current project
-name_zh: 临床决策支持研究
-description_zh: 准备并校验研究用途的临床决策支持评估、证据画像、队列及治理文档（非真实诊疗）。
+name_zh: "临床决策支持研究"
+description_zh: >-
+  生成并校验仅用于研究的临床决策支持评估、证据档案、队列、生存分析、生物标志物与模型、隐私和治理文档，仅支持聚合或合成数据，不涉及患者诊疗。
 examples_zh:
-  - 使用临床决策支持研究工具完成此任务
-  - 帮我将临床决策支持能力应用到当前项目中
+  - "为这个临床决策模型生成一份仅用于研究的评估方案和证据档案"
+  - "整理一份合成队列的生存分析研究文档，附隐私与治理说明"
 ---
 
 # Clinical Decision-Support Research and Evaluation

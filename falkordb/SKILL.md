@@ -22,14 +22,12 @@ tags:
 examples:
   - Use falkordb for this task
   - Help me apply falkordb to my current project
-name_zh: falkordb
+name_zh: "FalkorDB 图数据库"
 description_zh: >-
-  FalkorDB 是一个图形数据库，作为 Redis 模块运行并回答 openCypher
-  查询。使用它来存储知识图、代理内存或连接数据，并在图遍历旁边运行向量相似性搜索。触发短语 - “运行 FalkorDB”、“GRAPH.QUERY”、“在
-  FalkorDB 中存储知识图”、“falkordb Python 客户端”、“grap 上的向量索引”
+  使用运行在 Redis 上的 FalkorDB 图数据库执行 openCypher 查询，存储知识图谱或智能体记忆，并在图遍历旁做向量相似度检索。
 examples_zh:
-  - 使用 falkordb 执行此任务
-  - 帮助我将 falkordb 应用到我当前的项目中
+  - "用 FalkorDB 建一个供应链知识图谱，写几条 openCypher 查询"
+  - "把文档切片和向量嵌入存进 FalkorDB，做 GraphRAG 混合检索"
 ---
 
 # FalkorDB — a Redis-module graph database with Cypher and vector search

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use blitz copy for this task
   - Help me apply blitz copy to my current project
-name_zh: 高转化闪电文案
-description_zh: 运用 Hook-Spike-Payoff 文案体系撰写高转化落地页、首屏标题、冷启动邮件与 SERP 标题，告别平淡说教。
+name_zh: "高转化文案写作"
+description_zh: >-
+  运用 Hook、Spike、Payoff 文案体系，撰写高转化的落地页、主标题、冷启动外联邮件、社交媒体钩子和 SERP 标题，适合改写平铺直叙的营销文案。
 examples_zh:
-  - 使用高转化闪电文案完成此任务
-  - 帮我将高转化闪电文案应用到当前项目中
+  - "帮我把这段只讲功能的落地页文案改写得更有吸引力"
+  - "写一封冷启动外联邮件，开头三句就要抓住收件人的注意力"
 ---
 
 # Blitz Copy: hook, spike, payoff

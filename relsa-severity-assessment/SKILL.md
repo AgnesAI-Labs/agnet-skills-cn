@@ -26,11 +26,12 @@ tags:
 examples:
   - Use relsa severity assessment for this task
   - Help me apply relsa severity assessment to my current project
-name_zh: RELSA严重度评估
-description_zh: 利用RELSA评分与ARIMA预测支持实验动物研究的多变量严重度评估，综合体重、体温、临床评分及生物标志物等福利指标。
+name_zh: "RELSA 严重度评估"
+description_zh: >-
+  基于 RELSA 评分和 ARIMA foRcast 预测，把体重、体温、临床评分、活动量等动物福利指标合成为每只动物每日的严重度评分，并预测未来观察时间的终点风险与警戒区。
 examples_zh:
-  - 在这个任务中使用 RELSA 严重度评估
-  - 帮我将 RELSA 严重度评估应用到当前项目中
+  - "把这些小鼠的体重和体温数据算成每天的 RELSA 严重度评分"
+  - "预测哪些动物在未来 24 小时可能达到人道终点并设定警戒阈值"
 ---
 
 # RELSA severity assessment and exploratory score forecasting

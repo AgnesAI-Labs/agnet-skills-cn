@@ -20,11 +20,12 @@ tags:
 examples:
   - Use interview for this task
   - Help me apply interview to my current project
-name_zh: Agent需求访谈
-description_zh: 在启动Agent前引导梳理核心需求并生成构建清单，自动校验原语完整性，无需API密钥。
+name_zh: "智能体需求访谈"
+description_zh: >-
+  通过六步访谈梳理用户的智能体想法，明确核心任务并生成构建规格表，用脚本校验基础原语，全程无需 API 密钥。
 examples_zh:
-  - 使用 Agent 需求访谈完成此任务
-  - 帮我通过访谈梳理当前项目的 Agent 需求
+  - "帮我梳理一个客服智能体想法，输出可执行的构建规格表"
+  - "我想做一个自动整理邮件的智能体，先帮我做需求访谈"
 ---
 
 # Phase 1 — Interview → Plan

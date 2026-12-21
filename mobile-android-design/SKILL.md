@@ -17,11 +17,12 @@ tags:
 examples:
   - Use mobile android design for this task
   - Help me apply mobile android design to my current project
-name_zh: Android 界面设计
-description_zh: 掌握 Material Design 3 与 Jetpack Compose 模式，构建符合规范的原生 Android 界面。
+name_zh: "Android 界面设计"
+description_zh: >-
+  掌握 Material Design 3 与 Jetpack Compose 模式来构建原生 Android 应用，涵盖主题与动态取色、Navigation Compose 导航、适配手机平板和折叠屏的自适应布局以及无障碍设计。
 examples_zh:
-  - 在当前任务中使用 Android 界面设计
-  - 帮我将 Android 界面设计应用到当前项目中
+  - "按 Material Design 3 设计一个 Android 记账应用的首页和配色"
+  - "用 Jetpack Compose 写一个适配折叠屏的自适应设置页面"
 ---
 
 # Android Mobile Design

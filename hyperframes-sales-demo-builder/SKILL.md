@@ -20,11 +20,12 @@ tags:
 examples:
   - Use hyperframes sales demo builder for this task
   - Help me apply hyperframes sales demo builder to my current project
-name_zh: 定制销售演示视频
-description_zh: 在 HyperFrames 中为特定客户打造品牌化定制产品演示视频，助力外呼破冰、跟进与成单加速。
+name_zh: "HyperFrames 定制销售演示视频"
+description_zh: >-
+  针对特定潜客或客户账户，在 HyperFrames 中制作带品牌定制的产品演示或销售讲解视频，逐屏配旁白并给出明确的下一步行动，适合外呼、跟进和推进商机。
 examples_zh:
-  - 使用定制销售演示视频完成此任务
-  - 帮我将定制销售演示视频应用到当前项目
+  - "给 Acme 公司做一个定制化的产品演示视频，突出他们关心的审批流程"
+  - "第一次沟通后给客户发一支带他们公司名的两分钟讲解视频"
 ---
 
 # HyperFrames Sales Demo Builder

@@ -23,13 +23,12 @@ tags:
 examples:
   - Use a2ui for this task
   - Help me apply a2ui to my current project
-name_zh: a2ui
+name_zh: "A2UI 声明式界面协议"
 description_zh: >-
-  让 AI 代理将用户界面描述为客户端使用其自己的可信组件呈现的声明性 JSON。当用户要求从代理生成表单、卡片或仪表板、希望代理返回 UI 而不是文本、询问
-  A2UI 协议、createSurface 或 updateComponents 消息、目录、数据绑定或 Lit、An 时使用
+  A2UI 是让智能体用声明式 JSON 描述界面的开放协议，客户端用受信任组件渲染表单、卡片或仪表板。涵盖 v0.9 消息格式、createSurface 与 updateComponents、数据绑定、载荷校验和 Lit、Angular、React、Flutter 渲染器。
 examples_zh:
-  - 使用 a2ui 执行此任务
-  - 帮助我将a2ui应用到我当前的项目中
+  - "让这个订票智能体返回 A2UI 消息，在客户端渲染出可交互的预订表单"
+  - "帮我写一个 A2UI 载荷，先更新输入框的值，再清空整个界面"
 ---
 
 # A2UI — agent-to-user interface protocol

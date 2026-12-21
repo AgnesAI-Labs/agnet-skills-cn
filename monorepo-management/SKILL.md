@@ -17,11 +17,12 @@ tags:
 examples:
   - Use monorepo management for this task
   - Help me apply monorepo management to my current project
-name_zh: Monorepo 管理
-description_zh: 掌握 Turborepo、Nx 与 pnpm workspaces 的 Monorepo 管理，优化多包仓库构建与共享依赖治理。
+name_zh: "Monorepo 工程管理"
+description_zh: >-
+  使用 Turborepo、Nx 和 pnpm workspaces 搭建可扩展的多包 monorepo，涵盖初始化、共享代码与依赖管理、构建测试优化、包发布以及 CI/CD 配置。
 examples_zh:
-  - 使用 Monorepo 管理处理此任务
-  - 帮我将 Monorepo 管理应用到当前项目
+  - "帮我用 pnpm workspaces 和 Turborepo 搭建一个多包前端 monorepo"
+  - "这个 monorepo 构建太慢，帮我优化 Turborepo 缓存和任务依赖"
 ---
 
 # Monorepo Management

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use mdr 745 specialist for this task
   - Help me apply mdr 745 specialist to my current project
-name_zh: 欧盟 MDR 合规专家
-description_zh: 处理欧盟 MDR 2017/745 事务，涵盖附录 VIII 器械分类、技术文档差距分析、临床评价、PMS/PSUR 周期及公告机构迎审。
+name_zh: "欧盟 MDR 合规"
+description_zh: >-
+  面向欧盟医疗器械法规 MDR 2017/745 的合规支持，涵盖器械分类、技术文档差距分析、临床评价、上市后监督与公告机构审核准备。
 examples_zh:
-  - 使用欧盟 MDR 合规专家完成此任务
-  - 帮我将欧盟 MDR 合规专家应用到当前项目
+  - "按 MDR 附录 VIII 判断这款软件医疗器械的分类"
+  - "用 mdr_gap_analyzer.py 检查我们的技术文档还缺哪些内容"
 ---
 
 # MDR 2017/745 Specialist

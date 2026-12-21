@@ -16,11 +16,12 @@ tags:
 examples:
   - Use shellcheck configuration for this task
   - Help me apply shellcheck configuration to my current project
-name_zh: ShellCheck配置
-description_zh: 配置并应用 ShellCheck 静态分析工具，保障 Shell 脚本代码质量、规范与跨平台可移植性。
+name_zh: "ShellCheck 配置与使用"
+description_zh: >-
+  指导配置和使用 ShellCheck 静态分析来提升 Shell 脚本质量，涵盖 CI/CD 集成、错误码解读、按目标 Shell 配置规则、误报抑制和可移植性检查。
 examples_zh:
-  - 在当前任务中使用 ShellCheck 配置
-  - 帮我将 ShellCheck 配置应用到当前项目中
+  - "给项目配置 ShellCheck，让 CI 在合并前检查所有 shell 脚本"
+  - "这条 ShellCheck 警告是什么意思，应该怎么修复"
 ---
 
 # ShellCheck Configuration and Static Analysis

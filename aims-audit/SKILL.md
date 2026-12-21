@@ -15,11 +15,12 @@ tags:
 examples:
   - Use aims audit for this task
   - Help me apply aims audit to my current project
-name_zh: ISO42001审计
-description_zh: 执行 ISO 42001 AI 管理体系就绪检查，适用于一阶段审核或内部审计前。
+name_zh: "ISO 42001 AI 管理体系审计"
+description_zh: >-
+  按 ISO 42001 人工智能管理体系要求做六项关键问题核查，覆盖范围声明、AI 政策、风险登记册、内部审核计划与体系融合，适用于第一阶段认证审核或年度内审前自查。
 examples_zh:
-  - 对当前任务使用 ISO 42001 审计检查
-  - 帮我在当前项目中应用 ISO 42001 审计检查
+  - "我们准备做 ISO 42001 第一阶段认证审核，先帮我按六项问题做一次差距检查"
+  - "检查我们的 AI 风险登记册和 Clause 9.2 内审计划，看看有哪些不符合项"
 ---
 
 # /compliance-os:aims-audit — AIMS ISO 42001 Forcing Questions

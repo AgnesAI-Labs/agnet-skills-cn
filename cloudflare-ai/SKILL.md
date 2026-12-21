@@ -22,14 +22,12 @@ tags:
 examples:
   - Use cloudflare ai for this task
   - Help me apply cloudflare ai to my current project
-name_zh: cloudflare ai
+name_zh: "Cloudflare Workers AI"
 description_zh: >-
-  Cloudflare Workers AI 在 Cloudflare 的 GPU 网络上运行开源 AI
-  模型（LLM、嵌入、图像生成、语音转文本、翻译），并从 Worker 绑定、REST API 或 OpenAI 兼容端点调用它们。当用户要求向 Worker
-  添加无服务器 AI 推理、调用 env.AI.run、使用 Vectorize 构建 RAG、流式传输 LLM 输出时使用
+  Cloudflare Workers AI 在边缘 GPU 网络上运行开源大语言模型、向量嵌入、图像生成、语音转文字和翻译，可通过 Worker 绑定、REST API 或兼容 OpenAI 的接口调用。
 examples_zh:
-  - 使用 cloudflare ai 执行此任务
-  - 帮助我将 cloudflare ai 应用到我当前的项目中
+  - "在 Worker 里用 env.AI.run 调用一个开源模型实现流式聊天接口"
+  - "用 Workers AI 和 Vectorize 搭一个帮助中心文档问答的 RAG"
 ---
 
 # Cloudflare Workers AI

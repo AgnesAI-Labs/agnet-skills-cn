@@ -16,11 +16,12 @@ tags:
 examples:
   - Use linkedin post optimizer for this task
   - Help me apply linkedin post optimizer to my current project
-name_zh: 领英帖文优化器
-description_zh: 打造专业叙事风格领英帖文，优化换行排版、标签策略及前两行吸睛钩子防折叠。
+name_zh: "领英帖文优化器"
+description_zh: >-
+  以专业叙事风格优化 LinkedIn 帖子，包括合理分段、前两行设置吸引眼球的钩子以防折叠截断、话题标签策略，并给出可直接套用的写法和改进建议。
 examples_zh:
-  - 使用领英帖文优化器完成此任务
-  - 帮我将领英帖文优化器应用到当前项目中
+  - "帮我优化这条领英帖子的开头两行，别让预览被截断"
+  - "给这篇产品复盘帖加上合适的话题标签和分段，让它更易读"
 ---
 
 # Linkedin Post Optimizer

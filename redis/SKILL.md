@@ -21,13 +21,12 @@ tags:
 examples:
   - Use redis for this task
   - Help me apply redis to my current project
-name_zh: 雷迪斯
+name_zh: "Redis 内存数据存储"
 description_zh: >-
-  Redis 是一种内存数据存储，用作缓存、会话存储、消息代理和计数器服务。在添加缓存层、存储会话、限制 API 速率、与消费者组运行 pub/sub 或
-  Streams、获取分布式锁、构建排行榜或配置 Redis 进行生产（持久性、最大内存、驱逐）时使用。
+  Redis 是内存数据存储，常用作缓存、会话存储、消息代理和计数器服务，也支持限流、分布式锁、排行榜、Streams 消费组以及生产环境持久化配置。
 examples_zh:
-  - 使用 redis 执行此任务
-  - 帮我将redis应用到我当前的项目中
+  - "给我的 API 加一层 Redis 缓存并实现滑动窗口限流"
+  - "用 Redis 写一个排行榜和带消费者组的 Streams 队列"
 ---
 
 # Redis

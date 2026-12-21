@@ -23,14 +23,12 @@ tags:
 examples:
   - Use react email for this task
   - Help me apply react email to my current project
-name_zh: 回复电子邮件
+name_zh: "React Email 邮件模板"
 description_zh: >-
-  React Email 是一个开源库，用于从 React 组件构建 HTML 电子邮件，具有实时预览服务器和输出电子邮件安全 HTML
-  和纯文本的渲染功能。当被要求“使用 React 构建电子邮件模板”、“设置 React Email”、“渲染 React 组件以发送 HTML
-  电子邮件”、“在本地预览电子邮件”或“使用 Ta 设计电子邮件样式”时使用
+  用 React 组件构建 HTML 邮件，提供实时预览服务器和渲染函数，输出兼容 Gmail、Outlook 等客户端的 HTML 与纯文本，可配合 Resend、SendGrid 等发送。
 examples_zh:
-  - 使用反应电子邮件执行此任务
-  - 帮助我将反应电子邮件应用到我当前的项目
+  - "帮我用 React Email 做一个带 Tailwind 样式的欢迎邮件模板并本地预览"
+  - "把这个邀请邮件模板渲染成 HTML，通过 Resend 发送出去"
 ---
 
 # React Email

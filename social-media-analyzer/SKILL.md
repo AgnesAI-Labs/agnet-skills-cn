@@ -17,11 +17,12 @@ tags:
 examples:
   - Use social media analyzer for this task
   - Help me apply social media analyzer to my current project
-name_zh: 社媒数据分析
-description_zh: 评估社交媒体互动率、触达量、各平台 ROI 及行业基准表现，用于分析平台效果、帖文成效与多平台数据对比。
+name_zh: "社媒数据分析"
+description_zh: >-
+  分析社交媒体活动表现，计算互动率、触达和 ROI，并与各平台基准对比，找出表现最好和最差的帖子并给出优化建议。
 examples_zh:
-  - 使用社媒数据分析完成此任务
-  - 帮我将社媒数据分析应用到当前项目
+  - "这是我们上个月三个平台的互动数据，帮我算互动率和 ROI 并对比基准"
+  - "哪个平台表现最好，哪些帖子拉低了整体互动率"
 ---
 
 # Social Media Analyzer

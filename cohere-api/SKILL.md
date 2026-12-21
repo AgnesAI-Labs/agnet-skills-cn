@@ -21,13 +21,12 @@ tags:
 examples:
   - Use cohere api for this task
   - Help me apply cohere api to my current project
-name_zh: 一致 api
+name_zh: "Cohere API 企业 NLP"
 description_zh: >-
-  用于企业 NLP 的 Cohere API — 嵌入、重新排名、RAG 和文本生成。在构建 RAG 管道、语义搜索、文档重新排名或企业 NLP
-  应用程序时使用。 Command A 模型处理工具使用和带引文的检索增强生成；嵌入和重新排序模型可提高搜索质量。
+  Cohere API 提供企业级 NLP 模型，包括 Command A 文本生成与工具调用、Embed 向量嵌入和 Rerank 重排序，适合构建带引用的 RAG、语义搜索和文档排序。
 examples_zh:
-  - 使用 cohere api 执行此任务
-  - 帮助我将 cohere api 应用到我当前的项目中
+  - "用 Cohere 的 Embed 和 Rerank 搭一条带引用的 RAG 问答流水线"
+  - "调用 Cohere Command A 模型做文档问答，并返回引用来源"
 ---
 
 # Cohere API

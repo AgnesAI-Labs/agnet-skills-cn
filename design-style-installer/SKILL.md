@@ -19,11 +19,12 @@ tags:
 examples:
   - Use design style installer for this task
   - Help me apply design style installer to my current project
-name_zh: 设计风格一键装
-description_zh: 将标准设计令牌主题或本地 tokens.json 接入 Tailwind/CSS，并一次性重绘现有组件风格。
+name_zh: "设计风格安装"
+description_zh: >-
+  将完整的 design token 主题一键接入项目，从 Open Agent Stack 的预设风格或本地 tokens.json 读取样式，接入 Tailwind 或 CSS，并把现有组件重新配色。
 examples_zh:
-  - 使用设计风格一键装完成此任务
-  - 帮我将设计风格一键装应用到当前项目
+  - "帮我给这个项目套用 liquid-glass 风格主题，并改好现有的按钮和卡片。"
+  - "把本地这份 tokens.json 接入 Tailwind 配置，同时更新组件的颜色和字体。"
 ---
 
 # Design Style Installer

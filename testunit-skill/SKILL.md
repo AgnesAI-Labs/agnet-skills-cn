@@ -17,11 +17,12 @@ tags:
 examples:
   - Use testunit skill for this task
   - Help me apply testunit skill to my current project
-name_zh: TestUnit 测试
-description_zh: '生成经典 xUnit 风格的 Ruby Test::Unit 单元测试代码，涵盖断言方法与测试用例类。'
+name_zh: "Ruby TestUnit 测试"
+description_zh: >-
+  生成 Ruby 的 Test::Unit 测试，采用经典 xUnit 风格的 assert 断言和测试用例类，涵盖夹具与测试组织，不适用于 RSpec。
 examples_zh:
-  - '请使用 Test::Unit 测试完成此任务'
-  - '帮我将 Test::Unit 测试应用到当前项目中'
+  - "帮我用 Ruby 的 Test::Unit 给这个计算器类写测试，用 assert_equal 断言"
+  - "把这个 RSpec 测试改写成 Test::Unit 风格"
 ---
 
 # Test::Unit Ruby Skill

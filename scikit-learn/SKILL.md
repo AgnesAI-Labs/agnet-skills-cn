@@ -19,11 +19,12 @@ tags:
 examples:
   - Use scikit learn for this task
   - Help me apply scikit learn to my current project
-name_zh: Sklearn机器学习
-description_zh: 基于scikit-learn的Python机器学习工具，涵盖监督与无监督学习、模型评估、超参调优、数据预处理及ML Pipeline构建。
+name_zh: "scikit-learn 机器学习"
+description_zh: >-
+  在 Python 中使用 scikit-learn 完成监督学习分类与回归、无监督聚类与降维、数据预处理、模型评估和超参数调优，并搭建可复用的机器学习流水线。
 examples_zh:
-  - 在这个任务中使用 scikit-learn
-  - 帮我将 scikit-learn 应用到当前项目中
+  - "用 scikit-learn 对这份房价数据做回归建模，对比随机森林和梯度提升的效果"
+  - "帮我搭一条包含缺失值填充、标准化和网格搜索的分类流水线"
 ---
 
 # Scikit-learn

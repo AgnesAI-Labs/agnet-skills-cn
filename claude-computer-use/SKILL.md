@@ -21,13 +21,12 @@ tags:
 examples:
   - Use claude computer use for this task
   - Help me apply claude computer use to my current project
-name_zh: 克劳德电脑使用
+name_zh: "Claude 计算机操作"
 description_zh: >-
-  克劳德计算机使用是一个 Anthropic API 工具，可以让克劳德通过屏幕截图看到桌面并用鼠标和键盘进行操作。在自动化 GUI 工作流程、无需 CSS
-  选择器的浏览器自动化、桌面应用程序测试或任何需要查看图形界面并与之交互的任务时使用。
+  Anthropic Claude API 的 computer use 工具，通过截图观察桌面并用鼠标键盘操作，适合无 CSS 选择器的浏览器自动化、旧版 GUI 应用测试等图形界面任务。
 examples_zh:
-  - 使用克劳德计算机来执行此任务
-  - 帮助我将克劳德计算机的使用应用到我当前的项目中
+  - "用 computer use 自动填写这个没有 API 的老旧网页表单"
+  - "帮我写个脚本让 Claude 操作桌面软件，把里面的数据导出来"
 ---
 
 # Claude Computer Use

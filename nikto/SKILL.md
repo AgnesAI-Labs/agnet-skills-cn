@@ -22,11 +22,12 @@ tags:
 examples:
   - Use nikto for this task
   - Help me apply nikto to my current project
-name_zh: Nikto 漏洞扫描
-description_zh: 开源 Perl Web 服务器漏洞扫描器，用于检测危险文件、过时服务端软件、高危 HTTP 配置及缺失安全请求头。
+name_zh: "Nikto Web 漏洞扫描"
+description_zh: >-
+  开源 Perl 编写的 Web 服务器扫描器，检查危险或默认文件、过时的服务器组件、不安全的 HTTP 设置、缺失安全响应头和目录索引等配置问题，需在获授权的目标上运行。
 examples_zh:
-  - 使用 Nikto 处理此任务
-  - 帮我将 Nikto 应用到当前项目中
+  - "用 Nikto 对测试环境的站点做一次快速安全扫描并导出报告"
+  - "扫描这个获授权网段内的 Web 服务器，检查过时软件和暴露文件"
 ---
 
 # Nikto

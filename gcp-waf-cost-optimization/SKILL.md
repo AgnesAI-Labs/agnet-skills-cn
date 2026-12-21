@@ -21,13 +21,12 @@ tags:
 examples:
   - Use gcp waf cost optimization for this task
   - Help me apply gcp waf cost optimization to my current project
-name_zh: gcp waf 成本优化
+name_zh: "Google Cloud 成本优化"
 description_zh: >-
-  应用 Google Cloud 架构完善框架的成本优化支柱来评估工作负载并推荐 FinOps 实践 - 计费出口、预算、通过 Active Assist
-  调整规模、Spot VM、承诺使用折扣、存储生命周期策略和无服务器采用。用于云成本审查、每月账单分析和架构合作
+  应用 Google Cloud Well-Architected Framework 的成本优化支柱评估工作负载，涵盖账单导出、预算告警、Active Assist 合理配置、Spot 虚拟机、承诺使用折扣和存储生命周期。
 examples_zh:
-  - 对此任务使用 gcp waf 成本优化
-  - 帮助我将 gcp waf 成本优化应用到我当前的项目中
+  - "帮我做一次月度云成本复盘，看看预算告警和闲置资源怎么优化"
+  - "评估这个新服务该用常驻虚拟机还是 Cloud Run 更省钱"
 ---
 
 # GCP Well-Architected Framework — Cost Optimization

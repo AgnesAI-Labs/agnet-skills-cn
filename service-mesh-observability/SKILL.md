@@ -17,11 +17,12 @@ tags:
 examples:
   - Use service mesh observability for this task
   - Help me apply service mesh observability to my current project
-name_zh: 服务网格可观测性
-description_zh: 构建涵盖分布式链路追踪、指标采集与可视化的服务网格可观测体系，助力延迟排障与 SLO 落地。
+name_zh: "服务网格可观测性"
+description_zh: >-
+  为 Istio、Linkerd 等服务网格落地可观测性，包括分布式追踪、指标与仪表盘、延迟和错误排查、服务依赖可视化以及服务间通信的 SLO 定义。
 examples_zh:
-  - 使用服务网格可观测性处理此任务
-  - 帮我将服务网格可观测性应用到当前项目
+  - "给 Istio 服务网格搭建分布式追踪和延迟监控面板"
+  - "服务间调用延迟波动很大，帮我排查并定义通信 SLO"
 ---
 
 # Service Mesh Observability

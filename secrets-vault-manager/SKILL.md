@@ -18,11 +18,12 @@ tags:
 examples:
   - Use secrets vault manager for this task
   - Help me apply secrets vault manager to my current project
-name_zh: 密钥库管理
-description_zh: 配置 HashiCorp Vault 及云厂商 Secrets Manager，生成配置、规划密钥轮换并分析审计日志。
+name_zh: "Vault 密钥库管理"
+description_zh: >-
+  面向生产环境的密钥基础设施管理，覆盖 HashiCorp Vault 集群搭建、认证方式与策略设计、云原生密钥存储集成、自动轮换、动态密钥和审计日志分析。
 examples_zh:
-  - 使用密钥库管理处理此任务
-  - 帮我将密钥库管理应用到当前项目中
+  - "帮我设计一套 Vault 策略，让不同服务只能读取自己路径下的数据库凭据"
+  - "规划数据库凭据的双账号轮换流程，并生成配置和审计方案"
 ---
 
 # Secrets Vault Manager

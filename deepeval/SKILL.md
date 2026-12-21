@@ -20,14 +20,12 @@ tags:
 examples:
   - Use deepeval for this task
   - Help me apply deepeval to my current project
-name_zh: 深度评估
+name_zh: "DeepEval LLM 评测"
 description_zh: >-
-  DeepEval 是一个开源 Python 框架，它使用 pytest 风格的测试用例和 LLM 作为评判指标对 LLM
-  应用程序进行单元测试。当用户要求评估 RAG 聊天机器人、测试 LLM 答案的相关性、忠实性或幻觉、编写自定义指标或在 CI 中运行 LLM
-  质量检查时使用。
+  DeepEval 是开源 Python 框架，用 pytest 风格测试用例和 LLM-as-a-judge 指标对 LLM 应用做单元测试，适合评估 RAG 聊天机器人、检查回答相关性、忠实度和幻觉，或在 CI 中运行质量检查。
 examples_zh:
-  - 使用 deepeval 执行此任务
-  - 帮助我将 deepeval 应用到我当前的项目中
+  - "帮我用 DeepEval 给这个 RAG 问答应用写一组忠实度和相关性测试。"
+  - "我想在 CI 里跑 LLM 回答质量检查，顺便对比两个提示词的效果。"
 ---
 
 # DeepEval — LLM Testing & Evaluation Framework

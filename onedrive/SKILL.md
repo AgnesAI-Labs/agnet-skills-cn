@@ -22,11 +22,12 @@ tags:
 examples:
   - Use onedrive for this task
   - Help me apply onedrive to my current project
-name_zh: OneDrive 管理
-description_zh: 通过 Microsoft Graph API 管理 OneDrive 个人与商业版文件，支持上传、同步、共享、文件夹管理及搜索自动化。
+name_zh: "OneDrive 文件管理"
+description_zh: >-
+  通过 Microsoft Graph API 管理个人版和商业版 OneDrive 的文件与文件夹，涵盖上传下载、分享权限、搜索、缩略图、大文件断点续传和 delta 变更同步。
 examples_zh:
-  - 使用 OneDrive 处理此任务
-  - 帮我将 OneDrive 应用到当前项目中
+  - "把本地这个文件夹上传到 OneDrive 并生成一个给外部合作伙伴的分享链接。"
+  - "用 delta 查询同步 OneDrive 里的文件变更到本地目录。"
 ---
 
 # OneDrive

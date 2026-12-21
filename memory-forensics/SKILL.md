@@ -17,11 +17,12 @@ tags:
 examples:
   - Use memory forensics for this task
   - Help me apply memory forensics to my current project
-name_zh: 内存取证分析
-description_zh: 运用 Volatility 等工具开展内存获取、进程分析与痕迹提取，适用于内存转储与安全事件调查。
+name_zh: "内存取证分析"
+description_zh: >-
+  使用 Volatility 等工具获取和分析内存转储，提取进程、注入代码、网络连接等痕迹，用于事件响应和恶意软件分析。
 examples_zh:
-  - 在当前任务中使用内存取证分析
-  - 帮我将内存取证分析应用到当前项目中
+  - "用 Volatility 3 分析这个内存转储，找出可疑进程和网络连接"
+  - "从这台 Windows 机器的内存镜像中提取凭据和进程注入痕迹"
 ---
 
 # Memory Forensics

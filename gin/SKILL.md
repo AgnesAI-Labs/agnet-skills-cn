@@ -21,13 +21,12 @@ tags:
 examples:
   - Use gin for this task
   - Help me apply gin to my current project
-name_zh: 杜松子酒
+name_zh: "Gin Go Web 框架"
 description_zh: >-
-  Gin 是一个 Go Web 框架，具有类似 Martini 的 API 和零分配路由器。使用它来构建需要路由、中间件、请求绑定/验证、JSON
-  响应和优雅关闭且每个请求开销较低的 HTTP API。当用户请求构建 Go HTTP API、添加路由组或中间件、验证请求正文或关闭 G 时使用
+  使用 Gin 构建 Go HTTP API，提供路由分组、中间件、请求绑定校验、JSON 响应和优雅关停，请求开销低且兼容 net/http。
 examples_zh:
-  - 使用杜松子酒完成此任务
-  - 帮我将杜松子酒应用到我当前的项目中
+  - "给这个 Gin 服务加一个 /api/v1 路由组，带 JWT 中间件和请求参数校验"
+  - "让 Gin 服务器在收到 SIGTERM 时优雅关闭，避免 Kubernetes 滚动更新丢请求"
 ---
 
 # Gin — High-Performance Go Web Framework

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use moviepy for this task
   - Help me apply moviepy to my current project
-name_zh: MoviePy 视频编辑
-description_zh: 使用 Python MoviePy 进行编程式视频剪辑与合成，支持多片段拼接、字幕叠加、特效转场、音频提取及 GIF 导出。
+name_zh: "MoviePy 视频编辑"
+description_zh: >-
+  用 Python 的 MoviePy 以代码方式剪辑和合成视频，支持片段拼接、文字叠加、音频处理、特效、转 GIF 和批量生成，适合自动化视频管线与模板化社交媒体内容制作。
 examples_zh:
-  - 使用 MoviePy 完成此任务
-  - 帮我将 MoviePy 应用到当前项目中
+  - "用 MoviePy 把十段采访素材拼成带标题卡和背景音乐的成片"
+  - "读取 JSON 配置批量生成 30 条 Instagram 故事视频并加上文字叠加"
 ---
 
 # MoviePy

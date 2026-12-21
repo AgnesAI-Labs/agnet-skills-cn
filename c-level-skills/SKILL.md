@@ -15,11 +15,12 @@ tags:
 examples:
   - Use c level skills for this task
   - Help me apply c level skills to my current project
-name_zh: 高管技能导航
-description_zh: 覆盖14类C-suite高管角色、董事会、文化与并购场景，帮助快速匹配最合适的高管顾问技能。
+name_zh: "高管技能导航"
+description_zh: >-
+  高管顾问技能包的索引，说明 14 个 C-suite 角色、董事会会议、文化与并购等 33 个技能分别解决什么问题，帮助用户找到该用哪位顾问。
 examples_zh:
-  - 使用高管技能导航完成此任务
-  - 帮我为当前项目问题匹配合适的高管顾问技能
+  - "我有个关于企业文化的问题，应该找哪个高管顾问技能"
+  - "帮我看一下这个技能包里有没有适合做并购评估的顾问"
 ---
 
 # C-Level Advisory Bundle — Index

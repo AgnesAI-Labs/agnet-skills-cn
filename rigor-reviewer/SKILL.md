@@ -24,11 +24,12 @@ tags:
 examples:
   - Use ara rigor reviewer for this task
   - Help me apply ara rigor reviewer to my current project
-name_zh: ARA 严谨性评审
-description_zh: 对 ARA 产物执行 Level 2 语义认知评审，从证据相关性、可证伪性等六维度评分并输出分级修改建议。
+name_zh: "ARA 研究严谨性评审"
+description_zh: >-
+  对 Agent-Native Research Artifacts 执行 ARA Seal Level 2 语义认识论评审，从证据相关性、可证伪性、范围校准、论证一致性、探索完整性和方法严谨性六个维度打分并输出分级报告。
 examples_zh:
-  - 使用 ARA 严谨性评审完成此任务
-  - 帮我将 ARA 严谨性评审应用到当前项目中
+  - "帮我给这个 ARA 做 Level 2 严谨性评审并给出是否接收的建议"
+  - "从证据相关性和可证伪性角度挑一下这份研究产物的毛病"
 ---
 
 # ARA Seal Level 2: Semantic Epistemic Review

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use mikro orm for this task
   - Help me apply mikro orm to my current project
-name_zh: MikroORM
-description_zh: 基于 Data Mapper 与工作单元模式的 Node.js TypeScript ORM，支持装饰器实体、自动变更追踪、迁移及主流数据库。
+name_zh: "MikroORM 数据库工具"
+description_zh: >-
+  MikroORM 是面向 Node.js 的 TypeScript ORM，基于 Data Mapper 和 Unit of Work 模式，支持 PostgreSQL、MySQL、SQLite 和 MongoDB。
 examples_zh:
-  - 使用 MikroORM 完成此任务
-  - 帮我将 MikroORM 应用到当前项目中
+  - "用 MikroORM 定义用户和订单实体并配置自动变更跟踪"
+  - "给 Express API 添加请求级 EntityManager 和软删除过滤器"
 ---
 
 # MikroORM — TypeScript ORM with Unit of Work

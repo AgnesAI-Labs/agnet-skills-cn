@@ -19,11 +19,12 @@ tags:
 examples:
   - Use formik for this task
   - Help me apply formik to my current project
-name_zh: 福米克
-description_zh: 使用 Formik 在 React 中构建表单。在创建带有验证的复杂表单、多步骤表单、动态表单字段或处理带有错误状态的表单提交时使用。
+name_zh: "Formik React 表单"
+description_zh: >-
+  使用 Formik 在 React 中管理表单状态、校验、触达状态和提交，支持多步骤表单、动态字段数组、Yup 与 Zod 校验集成以及服务端错误展示。
 examples_zh:
-  - 使用 formik 完成此任务
-  - 帮助我将formik应用到我当前的项目中
+  - "用 Formik 写一个注册表单，服务端返回邮箱重复时要显示错误"
+  - "帮我用 Formik 做一个可以动态增删团队成员的多步骤表单"
 ---
 
 # Formik

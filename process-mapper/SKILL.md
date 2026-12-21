@@ -21,11 +21,12 @@ tags:
 examples:
   - Use process mapper for this task
   - Help me apply process mapper to my current project
-name_zh: 业务流程梳理
-description_zh: 梳理端到端业务流程（采购、入职、交接），绘制流程图、测算各阶段周期并定位阻塞瓶颈。
+name_zh: "业务流程梳理与瓶颈分析"
+description_zh: >-
+  梳理端到端业务流程（采购、入职、交接等），用 BPMN 风格记录流程、测算各阶段周期时间并定位等待与瓶颈所在，帮助内部运营团队找到真正的约束环节。
 examples_zh:
-  - 使用业务流程梳理完成此任务
-  - 帮我梳理当前项目的业务流程并排查瓶颈
+  - "帮我把公司采购到付款的完整流程整理成 BPMN 文档并找出卡点"
+  - "分析员工入职流程各阶段耗时，看看时间主要浪费在哪里"
 ---
 
 # process-mapper

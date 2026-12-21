@@ -19,11 +19,12 @@ tags:
 examples:
   - Use metasploit for this task
   - Help me apply metasploit to my current project
-name_zh: Metasploit
-description_zh: 在渗透测试中使用 Metasploit 框架验证已知 CVE 漏洞、生成 Payload、执行后渗透操作及构建内网横向移动链路。
+name_zh: "Metasploit 渗透测试"
+description_zh: >-
+  使用 Metasploit Framework 验证漏洞利用、生成 payload、执行后渗透、网络横向移动和构建利用链，适用于授权渗透测试。
 examples_zh:
-  - 使用 Metasploit 完成此任务
-  - 帮我将 Metasploit 应用到当前项目中
+  - "验证扫描器报告的 Apache CVE 在 192.168.1.100 上是否可利用"
+  - "生成一个 Linux 反向 shell payload 并监听回连"
 ---
 
 # Metasploit Framework

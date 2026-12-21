@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork inbox triage for this task
   - Help me apply cowork inbox triage to my current project
-name_zh: 收件箱智能分诊
-description_zh: 通过 Microsoft 365 或 Gmail 工具每日自动分类未读邮件、拟定个人风格草稿并标记待决事项。
+name_zh: "收件箱智能分诊"
+description_zh: >-
+  使用 Cowork 的邮件读写工具（Microsoft 365 或 Gmail）做每日收件箱分诊：给未读邮件分类、按用户口吻起草回复、标出需要决策的邮件并安排跟进，可作为定时任务定期运行。
 examples_zh:
-  - 使用收件箱智能分诊完成此任务
-  - 帮我将收件箱智能分诊应用到当前项目
+  - "帮我分类今天的未读邮件，草拟回复，并列出需要我本人决定的事项"
+  - "按我平时的语气回复这些客户邮件，回复先存为草稿不要直接发送"
 ---
 
 # Cowork Inbox Triage

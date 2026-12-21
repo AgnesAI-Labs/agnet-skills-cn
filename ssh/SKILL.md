@@ -21,13 +21,12 @@ tags:
 examples:
   - Use ssh for this task
   - Help me apply ssh to my current project
-name_zh: ssh
+name_zh: "OpenSSH 远程连接"
 description_zh: >-
-  OpenSSH 提供机器之间加密的远程登录、文件传输和端口转发。当用户要求连接到远程服务器、生成或安装 SSH 密钥、写入 ~/.ssh/config、使用
-  ProxyJump 通过堡垒到达主机、创建本地、远程或 SOCKS 隧道、强化 sshd 或修复权限被拒绝和主机密钥错误时使用。
+  OpenSSH 提供加密远程登录、文件传输和端口转发。覆盖密钥生成与配置、~/.ssh/config 编写、ProxyJump 堡垒机跳转、本地与远程及 SOCKS 隧道、sshd 加固以及权限拒绝和主机密钥错误排查。
 examples_zh:
-  - 使用 ssh 执行此任务
-  - 帮我将 ssh 应用到我当前的项目中
+  - "帮我写 ~/.ssh/config，通过堡垒机 ProxyJump 连接内网数据库服务器"
+  - "新服务器要加固 sshd 配置，但别让我把自己锁在外面"
 ---
 
 # SSH

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use rclone for this task
   - Help me apply rclone to my current project
-name_zh: rclone
+name_zh: "Rclone 云存储同步"
 description_zh: >-
-  Rclone 是一个命令行工具，可以跨 70 多个存储后端复制、同步、检查、加密、装载和提供文件服务，包括 S3 兼容的对象存储、Google
-  Drive、Dropbox、SFTP、WebDAV 和本地磁盘。当被要求“将文件夹同步到存储桶”、“将文件从一个云迁移到另一个云”、“备份到
-  Backblaze 或 Cloudf 时，请使用它
+  使用 rclone 在 70 多种存储后端之间复制、同步、校验、加密、挂载和提供文件服务，包括 S3 兼容对象存储、Google Drive、Dropbox、SFTP 和本地磁盘。
 examples_zh:
-  - 使用 rclone 执行此任务
-  - 帮助我将 rclone 应用到我当前的项目中
+  - "用 rclone 把本地文件夹同步到 Cloudflare R2，并校验两边一致"
+  - "把 Google Drive 里的一个目录迁移到 S3 桶，中途不要落本地盘"
 ---
 
 # rclone — rsync for cloud storage

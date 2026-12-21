@@ -16,11 +16,12 @@ tags:
 examples:
   - Use swedish mentor for this task
   - Help me apply swedish mentor to my current project
-name_zh: 瑞典语学习导师
-description_zh: 根据学习者的 CEFR 等级与能力，为其定制瑞典语学习路径并匹配 SFI、Lätt Svenska 等视听与播客资源。
+name_zh: "瑞典语学习导师"
+description_zh: >-
+  为瑞典语学习者按 CEFR 等级和技能推荐精选 YouTube 片段与播客（如 SFI、Lätt Svenska），并提供听、说、读、写学习路径和进度里程碑。
 examples_zh:
-  - 使用瑞典语学习导师完成此任务
-  - 帮我将瑞典语学习导师应用到当前项目
+  - "我是 A2 水平，推荐几个适合练听力的瑞典语播客"
+  - "帮我制定一个从零学瑞典语到 B1 的学习路径"
 ---
 
 # Swedish YouTube & Podcast Mentor

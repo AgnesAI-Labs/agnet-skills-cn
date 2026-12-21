@@ -17,11 +17,12 @@ tags:
 examples:
   - Use llm cost optimizer for this task
   - Help me apply llm cost optimizer to my current project
-name_zh: LLM成本优化
-description_zh: 在 LLM 功能上线前优化模型路由、Prompt 缓存、max_tokens 限制与单功能成本日志。
+name_zh: "LLM 成本优化"
+description_zh: >-
+  在构建或优化大模型功能时控制 API 成本，通过模型路由、提示缓存、输出长度限制、提示压缩、语义缓存和请求批处理等手段，在保证体验的前提下把费用降低 40% 到 80%，并建立成本日志与监控。
 examples_zh:
-  - 使用 LLM 成本优化处理此任务
-  - 帮我将 LLM 成本优化应用到当前项目中
+  - "我们这个月大模型账单太高了，帮我做一次成本审计并给出优化方案"
+  - "给这个客服问答功能设计一套模型路由和提示缓存策略来降本"
 ---
 
 # LLM Cost Optimizer

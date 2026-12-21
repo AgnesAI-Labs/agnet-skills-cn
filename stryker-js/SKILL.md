@@ -22,14 +22,12 @@ tags:
 examples:
   - Use stryker js for this task
   - Help me apply stryker js to my current project
-name_zh: 史赛克 js
+name_zh: "StrykerJS 变异测试"
 description_zh: >-
-  StrykerJS 是一个针对 JavaScript 和 TypeScript
-  的突变测试工具：它对源代码进行小的有意更改并检查测试是否失败，这显示了测试真正保护代码的程度。当被要求“运行突变测试”、“检查测试质量”、“查找薄弱测试”、“提高突变分数”、“设置
-  Stryker”或
+  StrykerJS 是面向 JavaScript 和 TypeScript 的变异测试工具，通过对源码做小的刻意改动并检查测试是否失败来评估测试质量，找出薄弱断言，还支持增量模式和在 CI 中用变异分数把关。
 examples_zh:
-  - 使用 stryker js 执行此任务
-  - 帮助我将stryker js应用到我当前的项目中
+  - "帮我给这个定价函数跑 StrykerJS 变异测试，看看测试够不够扎实"
+  - "在 CI 里配置变异分数阈值，测试质量下降就让 PR 失败"
 ---
 
 # StrykerJS — mutation testing for JavaScript and TypeScript

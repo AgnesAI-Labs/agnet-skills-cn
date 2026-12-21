@@ -20,13 +20,12 @@ tags:
 examples:
   - Use dexter finance for this task
   - Help me apply dexter finance to my current project
-name_zh: 德克斯特金融
+name_zh: "Dexter 金融研究"
 description_zh: >-
-  建立自主金融研究代理，分析股票、SEC
-  文件、财报电话会议和市场数据以生成投资报告。使用场合：自动化投资研究、构建人工智能驱动的股票分析、创建财务尽职调查代理。
+  基于 Dexter 智能体框架构建自主金融研究流程，分析股票、SEC 文件、财报电话会和市场数据，生成投资备忘录和每日市场简报。
 examples_zh:
-  - 使用 dexter Finance 来完成此任务
-  - 帮助我将 dexter Finance 应用到我当前的项目中
+  - "用 Dexter 对 META 做一次完整研究，输出投资备忘录。"
+  - "帮我搭一个每日市场简报流程，跟踪我自选股列表的最新动态。"
 ---
 
 # Dexter Finance

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use session guard for this task
   - Help me apply session guard to my current project
-name_zh: 长会话守卫
-description_zh: 在多步骤长会话或上下文压缩后强化规则遵循，防止规范漂移、记忆丢失与输出质量退化。
+name_zh: "长会话防漂移守卫"
+description_zh: >-
+  针对 40 次以上工具调用的复杂长会话，通过行为自律协议防止规则遗忘、约定漂移和输出质量下降，并在上下文压缩前后锚定关键约束以避免失忆。
 examples_zh:
-  - 在当前任务中使用长会话守卫
-  - 帮我将长会话守卫应用到当前项目中
+  - "这次任务已经跑了很久，帮我检查会话状态并重新锚定关键规则"
+  - "上下文刚被压缩过，帮我把之前定下的命名和测试约定恢复出来"
 ---
 
 # Session Guard

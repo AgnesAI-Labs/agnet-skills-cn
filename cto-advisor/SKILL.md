@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cto advisor for this task
   - Help me apply cto advisor to my current project
-name_zh: CTO技术顾问
-description_zh: CTO技术决策：技术债治理、架构演进方向、研发团队扩张、技术选型评估及DORA研发效能指标。
+name_zh: "CTO 技术顾问"
+description_zh: >-
+  面向 CTO 的技术决策支持：技术债评估、架构方向、研发团队扩张、技术选型、构建还是采购以及 DORA 指标分析。
 examples_zh:
-  - 使用 CTO 技术顾问完成此任务
-  - 帮我评估当前项目的技术架构、技术债与选型
+  - "我们这套老系统是该重写还是逐步重构，帮我从技术债和成本角度评估"
+  - "研发团队明年要从 20 人扩到 60 人，帮我规划组织架构和关键技术选型"
 ---
 
 # CTO Advisor

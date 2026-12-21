@@ -16,11 +16,12 @@ tags:
 examples:
   - Use founder coach for this task
   - Help me apply founder coach to my current project
-name_zh: 创始人教练
-description_zh: 帮助身处瓶颈、难以授权或面临倦怠的创始人完成向CEO的角色跃迁，涵盖授权、日程审计与盲点排查。
+name_zh: "创始人成长教练"
+description_zh: >-
+  帮助创始人突破自身瓶颈：处理授权困难、倦怠和从一线执行者向 CEO 的转型，涵盖授权框架、精力与日历审计、盲点识别和接班规划。
 examples_zh:
-  - 使用创始人教练完成此任务
-  - 帮我梳理当前阶段的授权管理与精力分配方案
+  - "什么事都还得我自己拍板，帮我梳理哪些可以交给团队"
+  - "最近感觉快燃尽了，帮我做个精力和日历审计找找问题"
 ---
 
 # Founder Development Coach

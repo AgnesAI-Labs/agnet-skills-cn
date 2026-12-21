@@ -15,11 +15,12 @@ tags:
 examples:
   - Use promote for this task
   - Help me apply promote to my current project
-name_zh: 记忆规则晋升
-description_zh: 将经过验证的自动记忆模式（MEMORY.md）晋升至 CLAUDE.md 或规则文件永久生效。
+name_zh: "记忆规则晋升"
+description_zh: >-
+  把自动记忆（MEMORY.md）中已经验证有效的模式提炼成规则，写入 CLAUDE.md 或 .claude/rules/ 成为长期强制执行的指令，并清理对应的记忆条目。
 examples_zh:
-  - 对当前任务使用记忆规则晋升
-  - 帮我在当前项目中晋升沉淀规则
+  - "把这个项目必须用 pnpm 的习惯从自动记忆提升为 CLAUDE.md 规则"
+  - "把这条学到的经验转成 .claude/rules 下的永久规则并清理记忆"
 ---
 
 # /si:promote — Graduate Learnings to Rules

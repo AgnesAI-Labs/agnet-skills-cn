@@ -22,11 +22,12 @@ tags:
 examples:
   - Use zeabur for this task
   - Help me apply zeabur to my current project
-name_zh: Zeabur 云部署
-description_zh: 自动化云部署平台，自动识别项目框架并用 zbpack 构建运行，支持一键数据库、模板市场及 CLI 脚本部署。
+name_zh: "Zeabur 云部署"
+description_zh: >-
+  Zeabur 是云部署平台，可自动识别项目框架，通过 zbpack 构建镜像并以托管服务运行，提供一键数据库和模板市场应用。支持用 zeabur CLI 或 GraphQL API 部署 Next.js、Node.js、Python、Go、Docker 应用并管理变量与域名。
 examples_zh:
-  - 使用 zeabur 完成此任务
-  - 帮我将 zeabur 应用到当前项目
+  - "用 zeabur CLI 把我本地的 Next.js 应用部署上线，并配置自定义域名"
+  - "帮我在 Zeabur 的 pnpm monorepo 里只部署其中一个服务并设置环境变量"
 ---
 
 # Zeabur

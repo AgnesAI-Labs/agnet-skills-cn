@@ -24,13 +24,12 @@ tags:
 examples:
   - Use understand onboard for this task
   - Help me apply understand onboard to my current project
-name_zh: 船上了解
+name_zh: "新人代码库上手指南"
 description_zh: >-
-  为加入代码库的人编写入门指南，该指南是根据 Understanding-Anything
-  插件的知识图构建的，并对照存储库进行检查：如何运行项目、其层的映射、阅读路线、一切依赖的文件以及有风险的文件。当有人说“为此存储库编写入门指南”、“一个新的开发人员”时使用
+  根据 Understand-Anything 知识图谱并核对仓库实际内容，为新加入的开发者编写上手指南，包含项目运行方式、架构分层地图、推荐阅读顺序、核心依赖文件和风险文件。
 examples_zh:
-  - 使用船上的理解来完成此任务
-  - 帮助我将船上的理解应用到我当前的项目中
+  - "给下周入职的后端新人写一份这个仓库的上手文档"
+  - "帮我整理这个项目的架构地图和推荐阅读路径，输出到 docs/UA_ONBOARDING.md"
 ---
 
 # /understand-onboard: Onboarding Guide from an Understand-Anything Graph

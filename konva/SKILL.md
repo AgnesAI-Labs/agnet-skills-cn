@@ -21,13 +21,12 @@ tags:
 examples:
   - Use konva for this task
   - Help me apply konva to my current project
-name_zh: 康瓦
+name_zh: "Konva 2D 画布开发"
 description_zh: >-
-  使用 Konva 构建交互式 2D 画布应用程序，Konva 是一个 JavaScript 库，可通过图层、事件和拖放在 HTML5 Canvas
-  上绘制形状、文本和图像。当用户要求使用 Konva 或 React-konva 创建绘图工具、图像编辑器、交互式图形、拖放界面或基于画布的 UI 时使用。
+  使用 Konva 和 react-konva 构建交互式 2D 画布应用，涵盖图层、事件、拖拽、变换、动画和导出，适合绘图工具、图片标注和流程图编辑器。
 examples_zh:
-  - 使用 konva 执行此任务
-  - 帮助我将 konva 应用到我当前的项目中
+  - "用 react-konva 做一个支持缩放平移和拖拽节点的白板"
+  - "用 Konva 在服务端把标注后的图片导出成 PNG"
 ---
 
 # Konva — 2D Canvas Graphics Framework

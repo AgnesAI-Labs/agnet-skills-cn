@@ -21,14 +21,12 @@ tags:
 examples:
   - Use prd writing for this task
   - Help me apply prd writing to my current project
-name_zh: prd 写入
+name_zh: "PRD 撰写"
 description_zh: >-
-  一种编写产品需求文档 (PRD)
-  的方法，这是一个简短的规范，说明问题、成功指标、范围、带有验收标准的用户故事、边缘案例和启动标准，但不指定实施。当用户要求编写、构建或审查
-  PRD、产品规格、功能简介或用户故事和验收标准时使用
+  提供撰写产品需求文档的方法和模板，涵盖问题陈述、成功指标、范围与非目标、带验收标准的用户故事、边界情况和分阶段发布计划，同时不限定具体实现方式。
 examples_zh:
-  - 使用 prd 写入执行此任务
-  - 帮助我将 prd 写作应用到我当前的项目中
+  - "帮我按模板写一份用户邀请功能的产品需求文档"
+  - "帮我评审这份 PRD，看看验收标准和边界情况有没有遗漏"
 ---
 
 # PRD Writing — Product Requirements Documents

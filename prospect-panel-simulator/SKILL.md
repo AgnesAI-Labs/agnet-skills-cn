@@ -20,11 +20,12 @@ tags:
 examples:
   - Use prospect panel simulator for this task
   - Help me apply prospect panel simulator to my current project
-name_zh: 潜客评审模拟器
-description_zh: 模拟真实目标买家评审团对冷邮件、BP或落地页进行压力测试，预演异议与反馈。
+name_zh: "潜在客户评审模拟"
+description_zh: >-
+  模拟真实潜客和买家组成的评审小组，在冷邮件、路演 PPT、落地页、定价页和销售脚本发出前进行压力测试，以角色身份提出真实异议并预测对方会回复、预约还是无视。
 examples_zh:
-  - 使用潜客评审模拟器完成此任务
-  - 帮我将潜客评审模拟器应用到当前项目中
+  - "把这封冷邮件发给潜客评审团，看看他们会不会回复以及会提什么异议"
+  - "上线前帮我用潜在客户视角压测这个定价页，找出让人流失的地方"
 ---
 
 # Prospect Panel Simulator

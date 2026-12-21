@@ -22,11 +22,12 @@ tags:
 examples:
   - Use api mocking for this task
   - Help me apply api mocking to my current project
-name_zh: API 模拟助手
-description_zh: 为任意 API 生成 Mock 服务定义、沙箱环境配置、WireMock/Prism/MSW 桩及测试夹具数据。
+name_zh: "API 模拟与桩"
+description_zh: >-
+  为 API 生成 Mock 服务器定义、沙箱环境规范、WireMock 桩、MSW 处理程序和测试夹具数据，支持错误场景模拟和基于 OpenAPI 的本地模拟。
 examples_zh:
-  - 请使用 API 模拟助手完成此任务
-  - 帮我将 API 模拟助手应用到当前项目中
+  - "帮我用 WireMock 给用户接口造一套 mock 桩，包含 401 和 500 错误场景"
+  - "前端联调还没好后端，帮我用 MSW 模拟订单列表接口并生成测试数据"
 ---
 
 # API Mock & Sandbox Skill

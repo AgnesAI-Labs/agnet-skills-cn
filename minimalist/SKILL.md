@@ -15,11 +15,12 @@ tags:
 examples:
   - Use minimalist for this task
   - Help me apply minimalist to my current project
-name_zh: 极简代码准则
-description_zh: 以最少代码和最少依赖实现需求，遵循 YAGNI、复用、标准库与原生能力优先级梯队。
+name_zh: "极简代码准则"
+description_zh: >-
+  倡导用最少的代码解决问题，按 YAGNI、复用、标准库、平台原生能力、现有依赖的顺序逐级判断，避免过度工程和多余依赖。
 examples_zh:
-  - 使用极简代码准则处理此任务
-  - 帮我将极简代码准则应用到当前项目中
+  - "这段工具函数能不能用标准库替代，别引入新依赖"
+  - "帮我简化这段代码，去掉过度设计和没必要的抽象"
 ---
 
 # Minimalist

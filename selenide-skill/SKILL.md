@@ -17,11 +17,12 @@ tags:
 examples:
   - Use selenide skill for this task
   - Help me apply selenide skill to my current project
-name_zh: Selenide 测试
-description_zh: 生成基于 Selenium、具备自动等待与流式 API 的简洁 Java Selenide UI 测试。
+name_zh: "Selenide 测试"
+description_zh: >-
+  用 Java 编写 Selenide 界面测试，基于 Selenium 封装自动等待和流式 API，支持选择器、条件断言以及 Maven 运行和云端执行。
 examples_zh:
-  - 请使用 Selenide 测试完成此任务
-  - 帮我将 Selenide 测试应用到当前项目中
+  - "帮我用 Selenide 写一个登录页面的测试，验证登录成功后跳转到首页"
+  - "给这个 Selenide 测试补上元素可见性断言和等待逻辑"
 ---
 
 # Selenide Automation Skill

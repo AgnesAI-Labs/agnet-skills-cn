@@ -21,11 +21,12 @@ tags:
 examples:
   - Use nagios for this task
   - Help me apply nagios to my current project
-name_zh: Nagios 监控
-description_zh: 自托管监控系统 Nagios Core，用于安装配置主机与服务检查项、编写自定义插件、通过 NRPE 监控远程服务器及配置告警通知。
+name_zh: "Nagios 监控"
+description_zh: >-
+  自托管的 Nagios Core 监控系统，通过检查插件监控主机和服务并在状态变化时告警，涵盖主机与服务定义、检查命令、NRPE 远程监控、通知联系人和自定义插件编写。
 examples_zh:
-  - 使用 Nagios 完成此任务
-  - 帮我将 Nagios 应用到当前项目中
+  - "帮我安装 Nagios Core 并监控两台 Web 服务器的 HTTP 状态和证书到期时间"
+  - "订单接口响应变慢时要告警，帮我写一个自定义检查插件和联系人配置"
 ---
 
 # Nagios

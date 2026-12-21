@@ -16,11 +16,12 @@ tags:
 examples:
   - Use linkedin content for this task
   - Help me apply linkedin content to my current project
-name_zh: 领英内容创作
-description_zh: 撰写、编辑或评审 LinkedIn 帖文（故事、教程、轮播图、视频脚本或投票），也可将博客或演讲改写为帖文。
+name_zh: "领英内容创作"
+description_zh: >-
+  撰写、修改或审阅 LinkedIn 帖子，覆盖故事、教程、轮播、视频脚本和投票等格式，也能把博客或演讲内容改写成帖子，并检查格式问题和内容重复。
 examples_zh:
-  - 使用领英内容创作完成此任务
-  - 帮我将领英内容创作应用到当前项目
+  - "帮我把这篇关于远程协作的博客改写成三条 LinkedIn 帖子"
+  - "我写了一段领英草稿，帮我看看开头能不能留住人，并润色一下"
 ---
 
 # LinkedIn Content — format, draft, lint

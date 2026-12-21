@@ -21,13 +21,12 @@ tags:
 examples:
   - Use report generator for this task
   - Help me apply report generator to my current project
-name_zh: 报告生成器
+name_zh: "专业报告生成"
 description_zh: >-
-  生成带有图表、表格、可视化和结构化叙述的专业报告。涵盖数据驱动的 PDF/HTML
-  报告、每周状态报告、执行摘要和定期团队更新。当用户要求创建报告、生成数据报告、构建仪表板报告、编写每周报告、创建状态更新或生成报告时使用
+  生成带图表、表格、可视化和结构化叙述的专业报告，支持从 CSV 或数据库生成 HTML/PDF 数据报告，以及 Markdown 格式的周报、团队进度和执行摘要。
 examples_zh:
-  - 使用报告生成器执行此任务
-  - 帮助我将报告生成器应用到我当前的项目中
+  - "根据这份销售数据生成一份带图表的 HTML 周报"
+  - "把这周的工程进展整理成包含风险和下周计划的团队报告"
 ---
 
 # Report Generator

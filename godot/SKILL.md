@@ -21,13 +21,12 @@ tags:
 examples:
   - Use godot for this task
   - Help me apply godot to my current project
-name_zh: 戈多
+name_zh: "Godot 游戏引擎"
 description_zh: >-
-  Godot 是一款免费的开源 2D 和 3D 游戏引擎，围绕场景和节点构建，并使用 GDScript 或 C# 编写脚本。当用户要求在 Godot 4
-  中构建游戏、为玩家移动、信号或状态机编写 GDScript、编写 Godot 着色器、从命令行检查或测试无头项目或导出桌面、移动和
+  Godot 是免费开源的 2D 和 3D 游戏引擎，基于场景和节点，使用 GDScript 或 C# 编写脚本，支持着色器、无头命令行测试以及在 CI 中导出桌面、移动端和 Web 构建。
 examples_zh:
-  - 使用 godot 来完成此任务
-  - 帮助我将 godot 应用到我当前的项目中
+  - "用 Godot 4 写一段玩家移动和跳跃的 GDScript 脚本。"
+  - "在 GitHub Actions 里用 Godot 无头模式跑脚本检查并导出 Linux 和 Web 版本。"
 ---
 
 # Godot Engine — Open-Source Game Engine

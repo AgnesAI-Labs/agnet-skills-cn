@@ -24,11 +24,12 @@ tags:
 examples:
   - Use autoresearch for this task
   - Help me apply autoresearch to my current project
-name_zh: 自主AI科研编排
-description_zh: 采用双循环架构编排端到端自主AI科研项目：内循环快速迭代优化实验，外循环综合结果并引导方向，支持路由至各领域技能执行。
+name_zh: "自主科研编排"
+description_zh: >-
+  用双循环架构编排端到端的自主 AI 科研项目，内循环快速迭代实验，外循环汇总结果并调整研究方向，支持调用领域技能执行，并能产出演示文稿与论文。适合启动科研项目、运行自主实验或管理多假设研究。
 examples_zh:
-  - 在这个任务中使用 autoresearch
-  - 帮我将 autoresearch 应用到当前项目中
+  - "帮我启动一个关于图神经网络剪枝的自主研究项目，先做文献调研再设计实验"
+  - "用自主科研模式跑一轮超参数优化实验，并把结果整理成研究演示文稿"
 ---
 
 # Autoresearch

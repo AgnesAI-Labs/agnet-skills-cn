@@ -20,11 +20,12 @@ tags:
 examples:
   - Use value based selling for this task
   - Help me apply value based selling to my current project
-name_zh: 基于价值的销售
-description_zh: 掌握基于价值的销售技巧 - 基于客户价值的价格，减少购买障碍，并通过教育而不是压力来达成交易。使用场合：设定产品/服务的价格、提高转化率、培训销售团队。
+name_zh: "价值导向销售"
+description_zh: >-
+  掌握基于价值的销售方法，按客户获得的价值定价、通过教育而非施压促成成交、消除购买障碍并设计风险逆转，适用于产品定价和提升转化率。
 examples_zh:
-  - 对此任务使用基于价值的销售
-  - 帮助我将基于价值的销售应用于我当前的项目
+  - "帮我给这款 B2B SaaS 产品设计一套基于客户价值的定价方案"
+  - "客户觉得价格太高，帮我想几个风险逆转和消除购买障碍的话术"
 ---
 
 # Value-Based Selling

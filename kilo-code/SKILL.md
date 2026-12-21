@@ -23,14 +23,12 @@ tags:
 examples:
   - Use kilo code for this task
   - Help me apply kilo code to my current project
-name_zh: 公斤代码
+name_zh: "Kilo Code 编程智能体"
 description_zh: >-
-  Kilo Code 是一种开源 AI 编码代理，可在终端、VS Code 和 JetBrains
-  中运行，读取和编辑代码库、运行命令，并可与来自任何提供商（包括本地 Ollama）的 500 多个模型配合使用。使用它来编写“kilo” CLI
-  脚本：一次性“kilo run”任务、带有“--auto”的 CI 作业、“kilo.jsonc”中的提供程序和模型设置、权限规则、
+  Kilo Code 是开源 AI 编程代理，可在终端、VS Code 和 JetBrains 中读写代码、执行命令，支持 500 多种模型包括本地 Ollama，涵盖 kilo CLI、CI 自动化和自定义代理配置。
 examples_zh:
-  - 使用千代码执行此任务
-  - 帮助我将 kilo 代码应用到我当前的项目中
+  - "配置 Kilo Code 用本地 Ollama 模型，离线帮我重构这个模块"
+  - "在 GitHub Actions 里用 kilo run --auto 自动修复失败的测试"
 ---
 
 # Kilo Code — open-source coding agent for the terminal and the IDE

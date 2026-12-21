@@ -23,13 +23,12 @@ tags:
 examples:
   - Use restic for this task
   - Help me apply restic to my current project
-name_zh: 休息
+name_zh: "Restic 加密备份"
 description_zh: >-
-  使用 Restic 备份和恢复数据。当用户要求设置备份、创建加密备份、备份到 S3
-  或云存储、实施备份策略、从备份恢复文件、删除重复备份存储、安排自动备份、备份数据库或服务器或设置异地备份时使用。涵盖存储库初始化、备份/休息
+  使用 Restic 进行加密且块级去重的备份与恢复，支持本地磁盘、S3、SFTP、Azure、GCS 等后端，涵盖仓库初始化、快照管理、保留策略和自动化定时备份。
 examples_zh:
-  - 使用 Restic 执行此任务
-  - 帮助我将 Restic 应用到我当前的项目中
+  - "帮我配置每天定时用 Restic 加密备份到 S3 并保留最近 30 天"
+  - "从昨天的快照里恢复误删的那个配置文件"
 ---
 
 # Restic

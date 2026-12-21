@@ -25,11 +25,12 @@ tags:
 examples:
   - Use lucia auth for this task
   - Help me apply lucia auth to my current project
-name_zh: Lucia 会话认证
-description_zh: 针对已废弃的 TypeScript 会话认证库 Lucia，提供平滑迁移及参考级自建数据库会话认证实现方案。
+name_zh: "Lucia 会话认证迁移"
+description_zh: >-
+  处理已弃用的 Lucia TypeScript 会话认证库，说明当前状态，手写会话模块实现创建、校验、失效、Cookie 和 CSRF，或迁移到替代方案。
 examples_zh:
-  - 使用 Lucia Auth 完成此任务
-  - 帮我将 Lucia Auth 应用到当前项目中
+  - "项目里还在用 lucia 包，帮我写一个会话认证模块替换它"
+  - "从 Lucia v3 迁移出去，同时保证现有用户不被强制登出"
 ---
 
 # Lucia Auth — Session Authentication Without the Library

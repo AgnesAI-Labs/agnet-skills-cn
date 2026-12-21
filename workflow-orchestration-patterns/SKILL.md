@@ -18,11 +18,12 @@ tags:
 examples:
   - Use workflow orchestration patterns for this task
   - Help me apply workflow orchestration patterns to my current project
-name_zh: 工作流编排模式
-description_zh: 基于 Temporal 设计持久化分布式工作流，涵盖 Workflow 与 Activity 拆分、Saga、状态管理与确定性约束。
+name_zh: "Temporal 工作流编排模式"
+description_zh: >-
+  用 Temporal 为分布式系统设计持久化工作流，讲解工作流与活动分离、Saga 模式、状态管理和确定性约束，适用于长时运行流程与分布式事务。
 examples_zh:
-  - 使用工作流编排模式处理此任务
-  - 帮我将工作流编排模式应用到当前项目
+  - "用 Temporal 设计一个带补偿操作的订单 Saga 工作流"
+  - "检查我这个 Temporal 工作流里的非确定性代码问题"
 ---
 
 # Workflow Orchestration Patterns

@@ -26,11 +26,12 @@ tags:
 examples:
   - Use sec filing puller for this task
   - Help me apply sec filing puller to my current project
-name_zh: SEC财报拉取
-description_zh: 直连SEC EDGAR官方XBRL API拉取美股财报数据，输出带精准来源与链接的财务表格。
+name_zh: "SEC EDGAR 财报拉取"
+description_zh: >-
+  通过 SEC EDGAR 官方免费 XBRL API 拉取美国上市公司财报数据，每个数值都附带申报编号、表格类型、财年和来源链接，支持季度、年初至今、TTM 及重述处理。
 examples_zh:
-  - 使用SEC财报拉取完成此任务
-  - 帮我将SEC财报拉取应用到当前项目中
+  - "拉取苹果和微软最近三年的营业收入、净利润和资本开支做对比表"
+  - "帮我从 10-K 里提取这家公司过去五年的自由现金流，并附上来源链接"
 ---
 
 # SEC Filing Puller

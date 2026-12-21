@@ -21,14 +21,12 @@ tags:
 examples:
   - Use kestra for this task
   - Help me apply kestra to my current project
-name_zh: 凯斯特拉
+name_zh: "Kestra 工作流编排"
 description_zh: >-
-  Kestra 是一个开源工作流编排器，其中管道是带有任务、计划、Webhooks、重试和 Web UI 的声明性 YAML 流。当被要求“使用 Kestra
-  编排数据管道”、“编写 Kestra 流”、“在 Kestra 中使用 cron 安排作业”、“按计划运行 Python 脚本”、“从 Webhook
-  触发流”或“部署 fl”时使用
+  用声明式 YAML 编排数据管道与定时任务，支持任务、调度、Webhook、重试和 Web 界面，并可通过 kestractl 管理流程，含本地运行与部署示例。
 examples_zh:
-  - 使用 kestra 执行此任务
-  - 帮助我将 kestra 应用到我当前的项目中
+  - "写一个 Kestra flow，每小时跑一次健康检查并在异常时发告警"
+  - "用 kestractl 验证并部署这个从部署钩子触发的流水线"
 ---
 
 # Kestra — Declarative workflow orchestration in YAML

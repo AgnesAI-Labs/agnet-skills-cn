@@ -22,14 +22,12 @@ tags:
 examples:
   - Use tiled for this task
   - Help me apply tiled to my current project
-name_zh: 平铺
+name_zh: "Tiled 关卡编辑器"
 description_zh: >-
-  Tiled 是一款免费的开源 2D 关卡编辑器，用于构建图块地图、放置游戏对象和设计关卡，并导出到 JSON (.tmj) 或 TMX (.tmx)，适用于
-  Phaser、Godot 和 Unity
-  等引擎。当用户想要设计基于图块的游戏关卡、设置图块和对象层、构建自动平铺地形画笔、为图块设置动画、附加自定义道具时使用
+  Tiled 是免费开源的 2D 关卡编辑器，用于制作瓦片地图、放置游戏对象并设计关卡，可导出 TMX 或 JSON 供 Phaser、Godot、Unity 等引擎读取；技能涵盖图层结构、地形自动拼接、瓦片动画和自定义属性。
 examples_zh:
-  - 使用平铺完成此任务
-  - 帮助我将平铺应用到我当前的项目
+  - "帮我在 Tiled 里设计一个带碰撞层和宝箱的地牢关卡，并导出成 tmj"
+  - "如何用地形集配置自动拼接的草地边缘，并在 Phaser 里加载这张地图"
 ---
 
 # Tiled — 2D Level Editor for Game Maps

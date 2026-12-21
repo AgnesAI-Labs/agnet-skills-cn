@@ -20,11 +20,12 @@ tags:
 examples:
   - Use opentype js for this task
   - Help me apply opentype js to my current project
-name_zh: Opentype字体
-description_zh: 使用 opentype.js 解析与操作 OpenType/TrueType 字体，读取字形轮廓、测量文本、生成字体子集并导出 SVG 路径。
+name_zh: "opentype.js 字体处理"
+description_zh: >-
+  使用 opentype.js 解析和操作 OpenType/TrueType 字体，可读取字体元数据、访问字形轮廓、测量文本宽度、生成字体子集，并把文字渲染成 SVG 路径。
 examples_zh:
-  - 使用 opentype.js 处理此任务
-  - 帮我将 opentype.js 应用到当前项目中
+  - "用 opentype.js 把标题文字转成 SVG 路径，页面就不用加载字体"
+  - "只保留数字和美元符号，给这个字体生成一个子集文件"
 ---
 
 # opentype.js

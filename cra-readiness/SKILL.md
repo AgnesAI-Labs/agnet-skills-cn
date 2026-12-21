@@ -20,11 +20,12 @@ tags:
 examples:
   - Use cra readiness for this task
   - Help me apply cra readiness to my current project
-name_zh: 欧盟 CRA 合规就绪
-description_zh: 评估在欧销售软件及联网设备是否适用 CRA（2024/2847），完成产品分类并应对第 14 条 24h/72h 漏洞与事件强制上报。
+name_zh: "欧盟 CRA 合规就绪"
+description_zh: >-
+  帮助在欧盟销售软件、联网设备或固件的企业判断《网络弹性法案》（CRA，法规 2024/2847）是否适用，处理第 14 条漏洞与事件上报、产品重要或关键分类、合格评定路径、支持期和 SBOM 检查，直至 2027 年 12 月 CE 标志要求。
 examples_zh:
-  - 使用欧盟 CRA 合规就绪完成此任务
-  - 帮我将欧盟 CRA 合规就绪应用到当前项目
+  - "我们一款联网设备卖到欧盟，帮我判断 CRA 是否适用以及要按重要还是关键产品分类"
+  - "我们发现了正在被利用的漏洞，帮我梳理 CRA 第 14 条 24 小时和 72 小时的上报流程"
 ---
 
 # CRA Readiness

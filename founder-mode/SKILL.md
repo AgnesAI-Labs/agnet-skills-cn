@@ -16,11 +16,12 @@ tags:
 examples:
   - Use founder mode for this task
   - Help me apply founder mode to my current project
-name_zh: 创始人模式
-description_zh: 用于处理未分流的高层战略问题，将问题路由至合适的 C-suite 顾问或董事会。
+name_zh: "创始人 C-level 路由"
+description_zh: >-
+  把创始人的战略问题自动路由到合适的 C-level 顾问角色，多角色问题则触发董事会模式，无需记住各个斜杠命令，直接用自然语言提问即可。
 examples_zh:
-  - 将创始人模式用于当前任务
-  - 帮我在当前项目中应用创始人模式
+  - "我想讨论融资节奏的问题，但不知道该找哪个顾问，帮我转一下"
+  - "同时涉及产品和财务的定价决策，帮我召集董事会讨论"
 ---
 
 # /c-level-agents:founder-mode — The Auto-Router

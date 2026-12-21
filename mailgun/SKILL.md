@@ -21,11 +21,12 @@ tags:
 examples:
   - Use mailgun for this task
   - Help me apply mailgun to my current project
-name_zh: Mailgun 邮件
-description_zh: 通过 Mailgun API 收发与追踪事务及批量邮件，支持模板变量、入站路由、邮箱校验及投递 Webhook 验签。
+name_zh: "Mailgun 邮件 API"
+description_zh: >-
+  使用 Mailgun 发送、接收和追踪事务性及批量邮件，涵盖收件人变量批量发送、入站路由、邮箱地址校验，以及送达、打开、点击和退信 Webhook 验签。
 examples_zh:
-  - 使用 Mailgun 完成此任务
-  - 帮我将 Mailgun 应用到当前项目中
+  - "在 Node 应用里用 Mailgun 给订单发货后发一封通知邮件"
+  - "配置 Mailgun 入站路由，把收到的邮件转发到我的接口"
 ---
 
 # Mailgun

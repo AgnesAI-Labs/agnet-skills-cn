@@ -24,13 +24,12 @@ tags:
 examples:
   - Use bug hunt swarm for this task
   - Help me apply bug hunt swarm to my current project
-name_zh: 错误狩猎群
+name_zh: "多智能体并行排查 Bug"
 description_zh: >-
-  通过并行运行多个只读子代理来查找硬错误的原因，每个子代理从不同的角度（更改历史记录、代码路径、数据和状态、环境、再现）对其进行攻击，然后检查其证据，对假设进行排名并命名一个将确认领导者的实验。它只能诊断但不能修复。当
-  s 时使用
+  同时派出多个只读子智能体从变更历史、代码路径、数据状态、环境和复现等角度并行调查疑难 bug，再交叉核验证据、排序假设并指出最关键的验证实验，只做诊断不改代码。
 examples_zh:
-  - 使用错误搜寻群来完成此任务
-  - 帮助我将 Bug Hunt Swarm 应用于我当前的项目
+  - "这个回归问题查了半天没头绪，派几个智能体并行找根因"
+  - "这个测试只在 CI 里偶发失败，帮我并行排查可能的原因并给出验证实验"
 ---
 
 # Bug Hunt Swarm

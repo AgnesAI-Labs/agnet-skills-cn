@@ -22,11 +22,12 @@ tags:
 examples:
   - Use mem0 for this task
   - Help me apply mem0 to my current project
-name_zh: Mem0 记忆层
-description_zh: 开源 AI 长时记忆层，自动从对话中提取用户偏好并存入向量数据库，实现聊天机器人和 Agent 跨会话个性化记忆。
+name_zh: "Mem0 长期记忆"
+description_zh: >-
+  为 LLM 应用和智能体接入 Mem0 开源记忆层，从对话中提取事实存入向量库，并在后续会话中检索、更新或删除用户记忆。
 examples_zh:
-  - 使用 Mem0 完成此任务
-  - 帮我将 Mem0 应用到当前项目中
+  - "给客服机器人加上跨会话记忆，记住每个客户的偏好"
+  - "按用户搜索并删除 Mem0 里过期的偏好记录"
 ---
 
 # Mem0 — Memory Layer for AI Agents

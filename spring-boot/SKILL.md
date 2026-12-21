@@ -26,14 +26,12 @@ tags:
 examples:
   - Use spring boot for this task
   - Help me apply spring boot to my current project
-name_zh: 弹簧靴
+name_zh: "Spring Boot 应用开发"
 description_zh: >-
-  Spring Boot 是一个用于构建生产就绪应用程序的 Java 框架：自动配置、嵌入式服务器和 REST API 的固定默认值、JPA
-  数据访问、Spring Security 和 Actuator 监控。当用户要求创建 Spring Boot 项目、使用 JPA 和 Flyway 构建
-  REST API、使用 JWT 保护它或编写 MockMvc 测试时使用。冠状病毒
+  Spring Boot 是基于 Java 的生产级应用框架，可自动配置并从内嵌服务器启动。涵盖 Spring Initializr 生成项目、JPA 实体与数据库迁移、REST 控制器、安全配置、测试，以及升级到 Spring Boot 4 后的模块变更。
 examples_zh:
-  - 使用 spring boot 来完成此任务
-  - 帮助我将 spring boot 应用到我当前的项目中
+  - "帮我用 Spring Boot 和 PostgreSQL 创建一个文章管理的 REST API"
+  - "升级到 Spring Boot 4 后旧测试编译不过了，帮我排查修复"
 ---
 
 # Spring Boot

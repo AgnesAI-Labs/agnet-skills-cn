@@ -21,12 +21,12 @@ tags:
 examples:
   - Use huggingface accelerate for this task
   - Help me apply huggingface accelerate to my current project
-name_zh: HF分布式加速
+name_zh: "Accelerate 分布式训练"
 description_zh: >-
-  极简PyTorch分布式训练API，仅需4行代码即可接入DeepSpeed/FSDP/Megatron/DDP，支持自动设备分配与FP16/BF16/FP8混合精度。
+  Hugging Face Accelerate 用极少代码为 PyTorch 脚本加上分布式训练支持，统一封装 DeepSpeed、FSDP、Megatron 与 DDP，提供自动设备放置、混合精度和梯度累积，适合从单卡扩展到多卡。
 examples_zh:
-  - 在这个任务中使用 huggingface-accelerate
-  - 帮我将 huggingface-accelerate 应用到当前项目中
+  - "帮我把这个单卡 PyTorch 训练脚本改成 Accelerate 多卡启动"
+  - "用 Accelerate 开启 BF16 混合精度和梯度累积，等效 batch size 调到 64"
 ---
 
 # HuggingFace Accelerate - Unified Distributed Training

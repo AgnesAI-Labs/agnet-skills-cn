@@ -19,11 +19,12 @@ tags:
 examples:
   - Use typescript advanced types for this task
   - Help me apply typescript advanced types to my current project
-name_zh: TS 高级类型
-description_zh: 掌握泛型、条件类型、映射类型、模板字面量与工具类型等 TypeScript 高级类型系统，实现编译期类型安全。
+name_zh: "TypeScript 高级类型"
+description_zh: >-
+  深入讲解 TypeScript 高级类型系统，包括泛型、条件类型、映射类型、模板字面量类型和工具类型，用于编写类型安全的复杂类型逻辑与可复用类型工具。
 examples_zh:
-  - 使用 TS 高级类型处理此任务
-  - 帮我将 TS 高级类型应用到当前项目
+  - "帮我用条件类型和映射类型写一个能把嵌套对象所有字段变成可选的工具类型"
+  - "这个泛型函数的类型推断有问题，帮我检查并优化类型定义"
 ---
 
 # TypeScript Advanced Types

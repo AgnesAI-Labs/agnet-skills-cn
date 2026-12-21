@@ -17,11 +17,12 @@ tags:
 examples:
   - Use employment contract templates for this task
   - Help me apply employment contract templates to my current project
-name_zh: 雇佣合同模板
-description_zh: 遵循法律最佳实践起草雇佣合同、录用通知书与 HR 制度文件，实现人事文档标准化。
+name_zh: "雇佣合同模板"
+description_zh: >-
+  按照法律最佳实践起草雇佣合同、录用通知书和 HR 政策文档，提供可复用的模板结构，并提示需由律师审核的注意事项。
 examples_zh:
-  - 使用雇佣合同模板处理此任务
-  - 帮我将雇佣合同模板应用到当前项目
+  - "帮我起草一份全职员工的雇佣合同，包含竞业限制和保密条款"
+  - "生成一份标准的录用通知书模板，并附上需要注意的法律要点"
 ---
 
 # Employment Contract Templates

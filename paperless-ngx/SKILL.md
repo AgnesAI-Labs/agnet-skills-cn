@@ -24,11 +24,12 @@ tags:
 examples:
   - Use paperless ngx for this task
   - Help me apply paperless ngx to my current project
-name_zh: Paperless文档库
-description_zh: 自托管电子文档归档系统，支持扫描件与 PDF 的 OCR 文本识别、全文索引以及基于标签、往来方与自定义字段的高效管理。
+name_zh: "Paperless-ngx 文档归档"
+description_zh: >-
+  Paperless-ngx 是自托管的文档归档系统，对扫描件和 PDF 做 OCR 并建立全文索引，支持按标签、通信方和自定义字段整理，可通过 Docker Compose 部署和 REST API 自动化管理。
 examples_zh:
-  - 使用 Paperless-ngx 处理此任务
-  - 帮我将 Paperless-ngx 应用到当前项目中
+  - "用 Docker Compose 部署 Paperless-ngx，并把这张电费扫描件上传归档"
+  - "通过 API 搜索归档里某供应商的发票，导出这个月的文件列表"
 ---
 
 # Paperless-ngx — self-hosted, OCR-searchable document archive

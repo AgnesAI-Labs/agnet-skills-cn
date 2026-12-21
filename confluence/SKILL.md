@@ -22,13 +22,12 @@ tags:
 examples:
   - Use confluence for this task
   - Help me apply confluence to my current project
-name_zh: 汇合
+name_zh: "Confluence API 管理"
 description_zh: >-
-  通过 Confluence Cloud 的 REST API 管理文档和知识库。当用户要求创建 Confluence 空间或页面、构建页面树、更新页面、使用
-  CQL 搜索、添加标签、上传附件、限制谁可以查看或编辑页面、嵌入 Jira 问题或从脚本自动生成文档时使用。涵盖 REST API v2、rem
+  通过 REST API 管理 Confluence Cloud 的文档和知识库，创建空间与页面、构建页面树、用 CQL 搜索、管理标签、附件、权限并嵌入 Jira 问题。
 examples_zh:
-  - 使用 confluence 来完成此任务
-  - 帮助我将 confluence 应用于我当前的项目
+  - "用 Confluence API 给工程团队建一个带页面树的知识库"
+  - "帮我写脚本把每周状态报告自动更新到 Confluence 页面"
 ---
 
 # Confluence

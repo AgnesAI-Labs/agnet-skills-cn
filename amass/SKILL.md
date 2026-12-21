@@ -22,13 +22,12 @@ tags:
 examples:
   - Use amass for this task
   - Help me apply amass to my current project
-name_zh: 积累
+name_zh: "OWASP Amass 攻击面测绘"
 description_zh: >-
-  OWASP Amass 映射组织的外部攻击面：它从被动来源和主动 DNS 技术查找子域、IP 地址、网络块和
-  ASN，并将它们存储在资产数据库中。使用场合：全面的子域枚举、攻击面发现、在渗透测试之前查找被遗忘的主机、跟踪新出现的资产、构建
+  使用 OWASP Amass v5 从被动情报源和主动 DNS、TLS 探测中发现子域名、IP、网段与 ASN，并存入资产数据库持续跟踪新增资产，适用于渗透测试前的攻击面发现。
 examples_zh:
-  - 使用 amass 执行此任务
-  - 帮助我将 amass 应用到我当前的项目中
+  - "渗透测试开始前，用 Amass 把我们主域名下的所有子域名和 IP 段都找出来"
+  - "对比上个月的结果，看看 Amass 数据库里新出现了哪些主机资产"
 ---
 
 # OWASP Amass

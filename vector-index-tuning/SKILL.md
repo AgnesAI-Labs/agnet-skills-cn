@@ -17,11 +17,12 @@ tags:
 examples:
   - Use vector index tuning for this task
   - Help me apply vector index tuning to my current project
-name_zh: 向量索引调优
-description_zh: 优化向量索引的延迟、召回率与内存占用，适用于 HNSW 调参、量化选型及检索扩容。
+name_zh: "向量索引调优"
+description_zh: >-
+  针对向量检索的延迟、召回率和内存占用优化索引，涵盖索引类型选择、HNSW 参数调优、量化策略选择以及扩展到十亿级向量时的最佳实践。
 examples_zh:
-  - 在当前任务中使用向量索引调优
-  - 帮我将向量索引调优应用到当前项目中
+  - "帮我调整 HNSW 的 M 和 ef_search 参数，在召回率和延迟之间找平衡"
+  - "十亿级向量的向量库该选哪种量化方案来显著降低内存占用"
 ---
 
 # Vector Index Tuning

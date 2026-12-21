@@ -17,11 +17,12 @@ tags:
 examples:
   - Use scrum master for this task
   - Help me apply scrum master to my current project
-name_zh: Scrum 敏捷教练
-description_zh: 用于冲刺与团队效能分析，含蒙特卡洛速率预测、Sprint 健康度评分、燃尽图阻塞排查及复盘行动项跟踪。
+name_zh: "Scrum 敏捷教练"
+description_zh: >-
+  面向 Sprint 与团队分析，提供速度预测、Sprint 健康度评分和回顾会行动项追踪，内置蒙特卡洛预测、趋势检测等 Python 脚本，并给出团队改进建议。
 examples_zh:
-  - 使用 Scrum 敏捷教练完成此任务
-  - 帮我将 Scrum 敏捷教练应用到当前项目
+  - "根据过去六个迭代的数据，用蒙特卡洛预测下个 Sprint 的交付范围"
+  - "给这个 Sprint 做健康度评分，并整理回顾会的行动项和负责人"
 ---
 
 # Scrum Master Expert

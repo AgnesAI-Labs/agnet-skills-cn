@@ -21,14 +21,12 @@ tags:
 examples:
   - Use promptfoo for this task
   - Help me apply promptfoo to my current project
-name_zh: 提示foo
+name_zh: "Promptfoo 提示词评测"
 description_zh: >-
-  Promptfoo 是一个开源框架，可以系统地测试和评估 LLM 提示。当有人要求“测试我的提示”、“评估 LLM
-  输出”、“Promptfoo”、“提示回归测试”、“比较 LLM 模型”、“LLM
-  评估框架”或“针对测试用例的基准提示”时使用。涵盖测试用例、断言、模型比较、红队
+  Promptfoo 是开源的 LLM 提示词测试与评估框架，可定义测试用例、对输出做断言、并排比较不同模型、做红队攻击测试，并集成到 CI 流程。
 examples_zh:
-  - 使用promptfoo 执行此任务
-  - 帮助我将promptfoo应用到我当前的项目
+  - "用 Promptfoo 给客服聊天机器人写一组测试用例并加断言"
+  - "比较 GPT 和 Claude 在我这个场景下的表现，用 Promptfoo 跑一轮评测"
 ---
 
 # Promptfoo

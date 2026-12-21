@@ -20,11 +20,12 @@ tags:
 examples:
   - Use mistral api for this task
   - Help me apply mistral api to my current project
-name_zh: Mistral API
-description_zh: 接入 Mistral AI 对话、代码补全（Codestral）、向量嵌入、OCR 与语音模型，支持流式输出、函数调用及欧盟节点推理。
+name_zh: "Mistral API"
+description_zh: >-
+  调用 Mistral AI API 使用聊天、代码、嵌入、OCR 和语音模型，支持流式输出、函数调用、JSON 模式、Codestral 补全以及欧盟区域推理。
 examples_zh:
-  - 使用 Mistral API 完成此任务
-  - 帮我将 Mistral API 应用到当前项目中
+  - "用 Mistral API 的法语模型总结这批客服工单并走欧盟区域"
+  - "用 Codestral 给这个 Python 函数补全中间部分"
 ---
 
 # Mistral AI API

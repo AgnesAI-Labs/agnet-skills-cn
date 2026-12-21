@@ -17,11 +17,12 @@ tags:
 examples:
   - Use churn autopsy for this task
   - Help me apply churn autopsy to my current project
-name_zh: 客户流失复盘
-description_zh: 综合历史记录、工单、使用日志与流失反馈，输出含根因分类、衰退时间线与预防措施的复盘报告。
+name_zh: "客户流失复盘"
+description_zh: >-
+  客户流失后结合历史记录、互动数据、工单、使用日志和退出反馈做全面复盘，归类流失根因、还原衰退时间线并给出预防措施。
 examples_zh:
-  - 使用客户流失复盘完成此任务
-  - 帮我将客户流失复盘应用到当前项目
+  - "大客户 Acme 刚解约，帮我根据这些数据做一份流失复盘报告"
+  - "分析这个客户过去半年的使用下滑轨迹，找出真正原因"
 ---
 
 # Churn Autopsy

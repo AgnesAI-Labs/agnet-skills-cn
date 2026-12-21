@@ -21,14 +21,12 @@ tags:
 examples:
   - Use influxdb for this task
   - Help me apply influxdb to my current project
-name_zh: influxdb
+name_zh: "InfluxDB 时序数据库"
 description_zh: >-
-  InfluxDB 是一个用于指标、事件和传感器数据的开源时间序列数据库。当用户需要运行 InfluxDB 2 或 InfluxDB 3
-  Core、创建存储桶、数据库和 API 令牌、编写行协议、使用 Flux、SQL 或 InfluxQL
-  查询、设置保留期、使用任务对数据进行下采样或阈值警报时使用。
+  InfluxDB 是开源的时序数据库，用于存储指标、事件和传感器数据；支持 InfluxDB 2 和 3 Core 的桶与数据库管理、行协议写入、Flux/SQL/InfluxQL 查询、保留策略、降采样任务和阈值告警。
 examples_zh:
-  - 使用 influxdb 执行此任务
-  - 帮助我将 influxdb 应用到我当前的项目中
+  - "在 InfluxDB 2 里建一个指标桶，原始数据保留 30 天、小时聚合保留一年"
+  - "帮我用 SQL 在 InfluxDB 3 Core 上查询最近一小时的传感器数据"
 ---
 
 # InfluxDB

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use review response writer for this task
   - Help me apply review response writer to my current project
-name_zh: 客户评价回复
-description_zh: 以店主口吻撰写Google、Yelp等平台评价回复，妥善应对差评、恶意评价及合规风险。
+name_zh: "商户评价回复撰写"
+description_zh: >-
+  以商家老板的口吻回复 Google、Yelp 等行业评价，妥善处理五星好评、愤怒顾客、不实差评和涉及法律或健康问题的评价，并为后续潜在客户留下好印象。
 examples_zh:
-  - 使用客户评价回复完成此任务
-  - 帮我将客户评价回复应用到当前项目中
+  - "帮我以店主口吻回复这条愤怒的一星差评"
+  - "这条评价提到食品安全问题，帮我起草回复并标出需要升级处理的点"
 ---
 
 # Review Response Writer

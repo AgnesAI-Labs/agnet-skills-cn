@@ -18,11 +18,12 @@ tags:
 examples:
   - Use ci cd pipeline builder for this task
   - Help me apply ci cd pipeline builder to my current project
-name_zh: CICD流水线
-description_zh: 基于仓库技术栈自动生成包含 lint、测试、构建与部署的 CI/CD 工作流配置。
+name_zh: "CI/CD 流水线生成"
+description_zh: >-
+  根据仓库检测到的技术栈自动生成包含 lint、测试、构建和部署的 CI/CD 工作流，支持 GitHub Actions 和 GitLab CI。
 examples_zh:
-  - 使用 CI/CD 流水线构建处理此任务
-  - 帮我将 CI/CD 流水线构建应用到当前项目中
+  - "这个仓库还没有 CI，帮我按项目技术栈生成一条测试加部署的 GitHub Actions 流水线"
+  - "给现有仓库生成一份带缓存和矩阵测试的 GitLab CI 配置"
 ---
 
 # CI/CD Pipeline Builder

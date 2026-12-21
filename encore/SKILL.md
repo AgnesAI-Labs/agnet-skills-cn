@@ -22,13 +22,12 @@ tags:
 examples:
   - Use encore for this task
   - Help me apply encore to my current project
-name_zh: 安可
+name_zh: "Encore 云后端框架"
 description_zh: >-
-  使用 Encore（具有内置基础设施的类型安全后端框架）构建云后端应用程序。当有人要求“构建后端”、“Encore”、“类型安全 API
-  框架”、“内置基础设施的后端”、“自动配置云资源”或“内置数据库的后端框架”时使用。涵盖 API 定义、数据库、发布/订阅、cron、
+  使用 Encore 构建类型安全的云后端，在代码中声明 API、数据库、Pub/Sub 和定时任务，由框架自动在本地运行并预置云资源。
 examples_zh:
-  - 使用 encore 执行此任务
-  - 帮助我将 encore 应用到我当前的项目中
+  - "用 Encore 写一个带 Postgres 数据库和定时任务的 SaaS 后端 API"
+  - "帮我用 Encore 把单体应用拆成几个互相调用的服务"
 ---
 
 # Encore

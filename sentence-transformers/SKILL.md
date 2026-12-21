@@ -22,11 +22,12 @@ tags:
 examples:
   - Use sentence transformers for this task
   - Help me apply sentence transformers to my current project
-name_zh: 句向量嵌入框架
-description_zh: 提供 5000+ 预训练模型，用于生成文本与图像 Embedding，支持多语言、聚类与语义检索。
+name_zh: "Sentence Transformers 嵌入模型"
+description_zh: >-
+  基于 transformers 的 Python 句向量框架，提供 5000 多个预训练模型，用于生成句子、文本和图像嵌入，支持语义相似度、聚类、检索、RAG 和多语言场景。
 examples_zh:
-  - 使用 Sentence Transformers 完成此任务
-  - 帮我将 Sentence Transformers 应用到当前项目中
+  - "帮我用 Sentence Transformers 生成这批文档的向量，用于 RAG 检索"
+  - "比较几个预训练模型在中文语义相似度任务上的效果"
 ---
 
 # Sentence Transformers - State-of-the-Art Embeddings

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use zoho for this task
   - Help me apply zoho to my current project
-name_zh: Zoho 生态集成
-description_zh: 集成与自动化 Zoho CRM、Books、Desk、Projects 等产品，支持 API 对接、Deluge 脚本及客户线索与账单同步。
+name_zh: "Zoho 生态集成"
+description_zh: >-
+  集成并自动化 Zoho CRM、Books、Desk、Projects、Creator 等产品，涵盖 OAuth2 认证、CRM 线索与商机管理、Books 发票记账、Desk 工单、Deluge 脚本、Webhook 及跨产品数据同步。
 examples_zh:
-  - 使用 zoho 完成此任务
-  - 帮我将 zoho 应用到当前项目
+  - "帮我把 Zoho CRM 里的成交线索自动同步到 Zoho Books 生成发票"
+  - "用 Zoho Desk 的 API 统计各渠道工单数量，并给超时工单自动升级"
 ---
 
 # Zoho

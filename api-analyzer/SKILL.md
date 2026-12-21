@@ -21,11 +21,12 @@ tags:
 examples:
   - Use api analyzer for this task
   - Help me apply api analyzer to my current project
-name_zh: API请求校验器
-description_zh: 基于方法、URL、请求头、鉴权与参数校验API请求或curl命令是否正确，辅助排查调用失败。
+name_zh: "API 请求校验分析"
+description_zh: >-
+  根据请求方法、URL、请求头、请求体、认证和查询参数判断一个 API 调用是否正确，给出简短结论和修复建议，适用于粘贴 curl 命令或接口详情后的快速审查。
 examples_zh:
-  - 使用API请求校验器完成此任务
-  - 帮我将API请求校验器应用到当前项目中
+  - "帮我看看这个 curl 请求对不对：POST 到 /orders 但没有 Authorization 头"
+  - "这个接口返回 400，帮我检查请求头和参数哪里配错了"
 ---
 
 # API Analyzer

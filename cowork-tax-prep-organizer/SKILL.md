@@ -19,11 +19,12 @@ tags:
 examples:
   - Use cowork tax prep organizer for this task
   - Help me apply cowork tax prep organizer to my current project
-name_zh: 报税资料整理
-description_zh: 扫描文件夹中的税务单据并按税表分类重命名，生成缺漏追查清单与待咨询会计师的标记项。
+name_zh: "报税资料整理"
+description_zh: >-
+  扫描文件夹和下载目录，收集报税文件并按表单类型建立清单，统一重命名整理成可直接交给注册会计师的资料包，附缺失文件催办清单和值得咨询会计师的问题项。
 examples_zh:
-  - 使用报税资料整理完成此任务
-  - 帮我将报税资料整理应用到当前项目
+  - "帮我把下载文件夹里的报税文件按 W-2、1099 等类型整理成 CPA 可直接用的资料包"
+  - "根据去年的报税表列出今年应该有哪些报税文件，并找出还缺哪些"
 ---
 
 # Cowork Tax Prep Organizer

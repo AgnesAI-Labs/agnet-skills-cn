@@ -16,11 +16,12 @@ tags:
 examples:
   - Use org health diagnostic for this task
   - Help me apply org health diagnostic to my current project
-name_zh: 组织健康诊断
-description_zh: 董事会审查前或部门出现风险时开展全公司体检，基于8大维度输出红黄绿灯健康度评分。
+name_zh: "组织健康诊断"
+description_zh: >-
+  在董事会评审前或业务职能出现风险时对公司做整体健康体检，从财务、营收、产品、工程、人员、运营、安全和市场 8 个维度打分，并用红绿灯标出风险。
 examples_zh:
-  - 使用组织健康诊断完成此任务
-  - 帮我对当前团队开展 8 维度的组织健康度体检
+  - "下周要开董事会，帮我做一次公司组织健康检查并输出风险仪表盘"
+  - "帮我们给工程和人员两个维度打分，看看哪些指标亮红灯"
 ---
 
 # Org Health Diagnostic

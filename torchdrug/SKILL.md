@@ -17,11 +17,12 @@ tags:
 examples:
   - Use torchdrug for this task
   - Help me apply torchdrug to my current project
-name_zh: TorchDrug药物
-description_zh: 构建并排查TorchDrug 0.2.1工作流，支持分子图、性质预测、自监督预训练、分子生成、逆合成、蛋白表征及知识图谱推理。
+name_zh: "TorchDrug 分子图学习"
+description_zh: >-
+  基于 TorchDrug 0.2.1 构建和排查分子图工作流，涵盖分子属性预测、自监督预训练、分子生成、逆合成、蛋白质表示学习和知识图谱推理，并提供数据集、模型、任务和 Engine 的用法指导。
 examples_zh:
-  - 在这个任务中使用 torchdrug
-  - 帮我将 torchdrug 应用到当前项目中
+  - "用 TorchDrug 0.2.1 搭一个分子溶解度预测流程，从数据集到 Engine 训练"
+  - "我的 TorchDrug 代码报特征维度不匹配，帮我排查模型和任务配置"
 ---
 
 # TorchDrug

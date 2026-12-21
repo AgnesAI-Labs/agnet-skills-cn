@@ -16,11 +16,12 @@ tags:
 examples:
   - Use page cro for this task
   - Help me apply page cro to my current project
-name_zh: 页面转化率优化
-description_zh: 针对注册、购买或点击偏低的首页、落地页、定价页或功能页进行逐区块审计，按影响力排序给出修复方案。
+name_zh: "页面转化率优化"
+description_zh: >-
+  针对注册、购买或点击量低的首页、落地页、定价页和功能页，逐区块审计价值主张、标题、CTA、信任信号和摩擦点，并给出按影响排序的改进建议。
 examples_zh:
-  - 使用页面转化率优化处理此任务
-  - 帮我将页面转化率优化应用到当前项目中
+  - "我们的落地页注册量很低，帮我逐块审计并给出高影响的改动建议"
+  - "分析这个定价页的标题和 CTA，列出可以马上测试的优化方案"
 ---
 
 # Page Conversion Rate Optimization (CRO)

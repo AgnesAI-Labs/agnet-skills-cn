@@ -25,11 +25,12 @@ tags:
 examples:
   - Use worktrunk for this task
   - Help me apply worktrunk to my current project
-name_zh: Worktrunk 并行
-description_zh: 配置并使用 Worktrunk (wt CLI) 管理多个 Git worktree，支持多人或多 AI 代理在独立分支上并行开发及钩子配置。
+name_zh: "Worktrunk 多工作树并行"
+description_zh: >-
+  配置并使用 Worktrunk（wt CLI），让多个分支各自在独立 git worktree 中并行开发，支持切换、合并、清理和 hook，并可启动 AI 编码智能体。
 examples_zh:
-  - 使用 worktrunk 完成此任务
-  - 帮我将 worktrunk 应用到当前项目
+  - "用 Worktrunk 给三个并行任务各建一个 git worktree 并启动智能体"
+  - "wt switch 切换分支后目录没变，帮我排查 Worktrunk 配置"
 ---
 
 # Worktrunk

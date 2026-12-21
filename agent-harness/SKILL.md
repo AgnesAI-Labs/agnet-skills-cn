@@ -17,11 +17,12 @@ tags:
 examples:
   - Use agent harness for this task
   - Help me apply agent harness to my current project
-name_zh: Agent执行框架
-description_zh: 将目标编译为任务计划并通过循环控制器推进执行，逐项验证、限制重试并按需升级处理。
+name_zh: "智能体目标执行框架"
+description_zh: >-
+  让智能体把目标驱动到经过验证的完成状态，先用 goal_compiler.py 将目标编译成带校验的任务计划，再由 loop_controller.py 逐个执行、验证、限制重试并在失败时升级处理。适合需要可验证交付的自动化工作。
 examples_zh:
-  - 对当前任务使用 Agent 执行框架
-  - 帮我在当前项目中应用 Agent 执行框架
+  - "把这个需求编译成带验收检查的任务计划，并按控制器流程逐项执行"
+  - "用执行框架推进这个重构目标，任务失败时自动重试并记录状态"
 ---
 
 # Agent Harness

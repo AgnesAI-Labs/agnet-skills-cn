@@ -21,14 +21,12 @@ tags:
 examples:
   - Use crawl4ai for this task
   - Help me apply crawl4ai to my current project
-name_zh: 爬行4ai
+name_zh: "Crawl4AI 网页抓取"
 description_zh: >-
-  Crawl4AI 是一个开源 Python 网络爬虫，可将网页转换为干净的 Markdown 和结构化数据，供法学硕士使用。当被要求为 RAG
-  管道抓取网站、将页面转换为 markdown、渲染 JavaScript 页面、使用 CSS 选择器或 LLM 提取
-  JSON，或者通过会话和深度爬网爬取许多页面或整个网站时，请使用它。
+  Crawl4AI 是开源 Python 网页爬虫，能把网页转成干净的 Markdown 和结构化数据供大语言模型使用，支持渲染 JavaScript 页面、用 CSS 选择器或 LLM 提取 JSON、会话管理与深度爬取。
 examples_zh:
-  - 使用crawl4ai执行此任务
-  - 帮助我将crawl4ai应用到我当前的项目中
+  - "用 Crawl4AI 把这份 Python 文档抓成 Markdown 文件，用于我的 RAG 索引"
+  - "帮我把这个商品列表页渲染后抓取价格，用 CSS 选择器提取成 JSON，不用 LLM"
 ---
 
 # Crawl4AI — LLM-Friendly Web Crawler

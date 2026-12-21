@@ -21,11 +21,12 @@ tags:
 examples:
   - Use windsurf rules for this task
   - Help me apply windsurf rules to my current project
-name_zh: Windsurf 规则
-description_zh: 编写与配置 Windsurf IDE (Devin Desktop) 的 .windsurfrules 与作用域规则，规范 AI 编码风格与架构。
+name_zh: "Windsurf 规则配置"
+description_zh: >-
+  编写 Windsurf IDE 中 Cascade 智能体的 Markdown 规则文件，约定项目技术栈、代码风格、架构和禁区，支持全局与工作区规则、文件范围限定和激活模式。
 examples_zh:
-  - 使用 Windsurf 规则完成此任务
-  - 帮我将 Windsurf 规则应用到当前项目
+  - "给这个 FastAPI 项目写一份工作区级 Windsurf 规则"
+  - "把旧的 .windsurfrules 拆成按文件范围激活的 .windsurf/rules 文件"
 ---
 
 # Windsurf Rules

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use company announcement writer for this task
   - Help me apply company announcement writer to my current project
-name_zh: 全员公告撰稿
-description_zh: 以高管沟通风格撰写全员信与公司公告，在信息透明与表达分寸间取得平衡。
+name_zh: "全员公告撰写"
+description_zh: >-
+  以高管沟通风格起草全员邮件和公司公告，在信息透明与恰当措辞之间取得平衡，适用于组织调整、业务进展等对内沟通。
 examples_zh:
-  - 使用全员公告撰稿完成此任务
-  - 帮我将全员公告撰稿应用到当前项目
+  - "帮我写一封全员邮件，宣布下季度要调整组织架构"
+  - "起草一份公司融资成功的全员公告，既要透明又不要过度承诺"
 ---
 
 # Company Announcement Writer

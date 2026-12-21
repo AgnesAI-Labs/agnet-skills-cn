@@ -21,11 +21,12 @@ tags:
 examples:
   - Use vertex media generation for this task
   - Help me apply vertex media generation to my current project
-name_zh: Vertex 媒体生成
-description_zh: 通过 Vercel AI SDK 调用 Google Vertex 的 Gemini 图像模型与 Veo 3.1 生成或编辑图片和视频。
+name_zh: "Vertex 图像视频生成"
+description_zh: >-
+  通过 Vercel AI SDK 的 Google Vertex 提供方调用 Gemini 图像模型和 Veo 3.1，实现文生图、无蒙版图像编辑、带音频的视频生成，并帮助从已停用的 Imagen 模型迁移。
 examples_zh:
-  - 使用 Vertex 媒体生成完成此任务
-  - 帮我将 Vertex 媒体生成应用到当前项目
+  - "用 @ai-sdk/google-vertex 写个生成商品主图的接口，支持 3:4 比例"
+  - "用 Veo 3.1 生成一段带旁白音频的 15 秒产品广告视频"
 ---
 
 # Vertex Media Generation

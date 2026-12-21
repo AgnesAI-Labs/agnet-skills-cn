@@ -22,11 +22,12 @@ tags:
 examples:
   - Use libsql for this task
   - Help me apply libsql to my current project
-name_zh: libSQL 数据库
-description_zh: 使用 @libsql/client SDK 在 JS/TS 应用中连接本地、内存、Turso 远程或嵌入式副本 SQLite 数据库。
+name_zh: "libSQL 数据库"
+description_zh: >-
+  使用 @libsql/client 将 JavaScript 和 TypeScript 应用连接到 Turso 背后的开源 SQLite 分支 libSQL，支持本地文件、内存数据库、远程 libSQL 数据库以及从云端同步的嵌入式副本，涵盖批量操作、事务和参数化查询。
 examples_zh:
-  - 使用 libSQL 完成此任务
-  - 帮我将 libSQL 应用到当前项目中
+  - "给这个 Next.js 项目接入 Turso 数据库，用 @libsql/client 查询用户表"
+  - "用 libSQL 嵌入式副本实现本地读取、云端同步，顺便演示一下事务写法"
 ---
 
 # libSQL

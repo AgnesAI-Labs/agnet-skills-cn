@@ -23,14 +23,12 @@ tags:
 examples:
   - Use postgres js for this task
   - Help me apply postgres js to my current project
-name_zh: postgres js
+name_zh: "Postgres.js 数据库客户端"
 description_zh: >-
-  Postgres.js 是 Node.js、Bun 和 Deno 的 PostgreSQL 客户端，可从标记的模板文字构建安全的参数化查询。当被要求“将
-  Node 连接到 Postgres”、“从 TypeScript 运行 SQL 查询”、“使用 postgres.js 插入行”、“使用事务”、“监听
-  Postgres 通知”、“使用游标传输大结果集”或“时，请使用它”
+  Postgres.js 是适用于 Node.js、Bun 和 Deno 的 PostgreSQL 客户端，通过标签模板字面量生成安全的参数化查询，支持连接池、事务、游标、LISTEN/NOTIFY、超时取消与 TLS 配置。
 examples_zh:
-  - 使用 postgres js 完成此任务
-  - 帮助我将 postgres js 应用到我当前的项目中
+  - "用 postgres.js 在 TypeScript 里连接数据库，写一个带条件过滤的查询"
+  - "帮我用 postgres.js 监听某个表的变更通知，并处理慢查询的超时取消"
 ---
 
 # Postgres.js — PostgreSQL client with tagged template queries

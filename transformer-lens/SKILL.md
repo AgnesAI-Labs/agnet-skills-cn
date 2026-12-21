@@ -20,11 +20,12 @@ tags:
 examples:
   - Use transformer lens interpretability for this task
   - Help me apply transformer lens interpretability to my current project
-name_zh: TL机制可解释性
-description_zh: 使用TransformerLens通过HookPoints与激活缓存开展机制可解释性研究，支持模型算法逆向工程、注意力模式分析及激活修补。
+name_zh: "TransformerLens 机制可解释性"
+description_zh: >-
+  使用 TransformerLens 进行机制可解释性研究，通过 HookPoint 和激活缓存检查和操纵 Transformer 内部状态，适用于逆向分析模型学到的算法、研究注意力模式以及开展激活修补（因果追踪）实验。
 examples_zh:
-  - 在这个任务中使用 TransformerLens 可解释性工具
-  - 帮我将 TransformerLens 可解释性工具应用到当前项目中
+  - "用 TransformerLens 对 GPT-2 做激活修补，找出影响代词预测的注意力头"
+  - "帮我用 HookPoint 缓存中间激活，分析这个模型的归纳头模式"
 ---
 
 # TransformerLens: Mechanistic Interpretability for Transformers

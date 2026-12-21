@@ -27,11 +27,12 @@ tags:
 examples:
   - Use experimental design for this task
   - Help me apply experimental design to my current project
-name_zh: 科研实验设计
-description_zh: 在数据采集前规划实验方案，设计随机化、区组、分层与因子处理组合以保障可解释性。
+name_zh: "科研实验设计"
+description_zh: >-
+  在收集数据前设计实验方案，包括随机化、区组、分层、对照、析因与部分析因设计、响应面优化、交叉设计和顺序设计等，确保结果可解释。
 examples_zh:
-  - 使用科研实验设计能力完成此任务
-  - 帮我将科研实验设计方法应用到当前项目中
+  - "我要比较 6 个因素对产量的影响，该用什么析因设计并怎么分配实验单元"
+  - "帮我给这批小鼠设计随机分组和区组方案，避免混杂"
 ---
 
 # Experimental Design

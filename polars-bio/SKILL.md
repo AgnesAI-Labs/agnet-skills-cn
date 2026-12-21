@@ -18,11 +18,12 @@ tags:
 examples:
   - Use polars bio for this task
   - Help me apply polars bio to my current project
-name_zh: Polars 基因组分析
-description_zh: 在 Polars DataFrame 上执行基因组区间重叠、覆盖度计算与 SQL 查询，高效读写 BED/VCF/BAM。
+name_zh: "polars-bio 基因组区间分析"
+description_zh: >-
+  基于 Polars DataFrame 做基因组区间运算，包括区间重叠、最近邻、合并、覆盖度、补集和差集，并读写 BED、VCF、BCF、BAM、CRAM、GFF、GTF、FASTA、FASTQ 等生信格式。
 examples_zh:
-  - 使用 polars bio 完成此任务
-  - 帮我将 polars bio 应用到当前项目中
+  - "用 polars-bio 计算两个 BED 文件里基因区间与峰区的重叠"
+  - "从 BAM 文件统计测序深度，并按坐标和注释区间做关联分析"
 ---
 
 # polars-bio

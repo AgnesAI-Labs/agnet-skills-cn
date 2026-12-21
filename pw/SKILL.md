@@ -15,11 +15,12 @@ tags:
 examples:
   - Use pw for this task
   - Help me apply pw to my current project
-name_zh: E2E测试总控
-description_zh: 处理 Playwright E2E 测试全流程，包括编写、修复、迁移、CI 及 TestRail 集成。
+name_zh: "Playwright 测试工具集"
+description_zh: >-
+  面向 Playwright 端到端浏览器测试的综合工具集，覆盖用例编写、不稳定测试修复、从 Cypress 或 Selenium 迁移、CI 配置以及 TestRail 和 BrowserStack 集成。
 examples_zh:
-  - 对当前任务使用 E2E 测试总控
-  - 帮我在当前项目中应用 E2E 测试总控
+  - "帮我把现有的 Cypress 测试迁移到 Playwright，并对比迁移前后的覆盖率"
+  - "这个 Playwright 用例在 CI 上老是不稳定，帮我修复并重跑整个测试集"
 ---
 
 # Playwright Pro

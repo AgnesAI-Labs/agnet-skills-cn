@@ -20,11 +20,12 @@ tags:
 examples:
   - Use opa for this task
   - Help me apply opa to my current project
-name_zh: OPA 策略引擎
-description_zh: CNCF 统一策略引擎 OPA 专家指南，协助编写 Rego 策略以实现 K8s 准入控制、API 鉴权、IaC 校验与数据过滤。
+name_zh: "OPA 策略引擎"
+description_zh: >-
+  指导使用 CNCF 策略引擎 Open Policy Agent 编写 Rego 策略，实现 Kubernetes 准入控制、API 授权、IaC 校验和数据过滤，把安全策略写成代码。
 examples_zh:
-  - 使用 OPA 处理此任务
-  - 帮我将 OPA 应用到当前项目中
+  - "帮我写一个 Rego 策略，只允许经理审批超过 500 美元的报销。"
+  - "用 Gatekeeper 拦截 Terraform 计划里超出允许规格的实例类型。"
 ---
 
 # OPA — Open Policy Agent

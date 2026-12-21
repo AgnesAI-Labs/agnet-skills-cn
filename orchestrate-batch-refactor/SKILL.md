@@ -25,11 +25,12 @@ tags:
 examples:
   - Use orchestrate batch refactor for this task
   - Help me apply orchestrate batch refactor to my current project
-name_zh: 批量重构编排
-description_zh: 将跨文件大型重构或迁移拆分为无冲突单元，通过只读子代理调研后按依赖顺序分派执行，并在主会话统一验收。
+name_zh: "批量重构编排"
+description_zh: >-
+  将涉及大量文件的重构或迁移拆分为互不冲突的单元，先用只读子智能体摸清代码，再按依赖顺序分派工作智能体，最后在主会话中集成验证并汇报结果。
 examples_zh:
-  - 使用批量重构编排处理此任务
-  - 帮我将批量重构编排应用到当前项目中
+  - "这个重构要改一百多个文件，帮我拆分给子智能体并行执行"
+  - "把整个仓库的 fetchJson 调用点迁移到 http.get，按依赖顺序分批做"
 ---
 
 # Orchestrate Batch Refactor

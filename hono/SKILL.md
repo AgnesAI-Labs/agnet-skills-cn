@@ -21,14 +21,12 @@ tags:
 examples:
   - Use hono for this task
   - Help me apply hono to my current project
-name_zh: 荣誉
+name_zh: "Hono Web 框架"
 description_zh: >-
-  Hono 是一个基于 Web 标准（请求/响应）构建的小型 Web 框架，无需更改即可在 Cloudflare
-  Workers、Deno、Bun、Node.js、AWS Lambda 和 Vercel 上运行。当用户要求构建 Hono API、添加 Zod
-  验证、JWT 身份验证、CORS 或中间件、使用类型安全的 RPC 客户端 (hc)、渲染 JSX、流式响应或部署一个代码库来解决问题时，请使用它
+  Hono 是基于 Web 标准 Request/Response 的轻量 Web 框架，同一份代码可运行在 Cloudflare Workers、Deno、Bun、Node.js、AWS Lambda 和 Vercel，内置中间件、JSX 渲染和 RPC 客户端。
 examples_zh:
-  - 使用 hono 执行此任务
-  - 帮助我将 hono 应用到我当前的项目
+  - "用 Hono 给我的 API 加一个带 JWT 鉴权的受保护路由"
+  - "给注册接口加 Zod 校验，并把应用部署到 Cloudflare Workers"
 ---
 
 # Hono — Ultrafast Web Framework

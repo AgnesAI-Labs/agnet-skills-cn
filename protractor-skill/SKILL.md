@@ -18,11 +18,12 @@ tags:
 examples:
   - Use protractor skill for this task
   - Help me apply protractor skill to my current project
-name_zh: Protractor测试
-description_zh: 生成 Angular/AngularJS JS/TS Protractor E2E 测试（注：官方已弃用，建议改用 Playwright/Cypress）。
+name_zh: "Protractor E2E 测试"
+description_zh: >-
+  为 Angular/AngularJS 应用生成 Protractor 端到端测试（JS/TS），包含定位器、Page Object 和配置模板；注意 Protractor 已停止维护，新项目建议改用 Playwright 或 Cypress。
 examples_zh:
-  - 请使用 Protractor 测试完成此任务
-  - 帮我将 Protractor 测试应用到当前项目中
+  - "给这个 Angular 页面写几个 Protractor E2E 测试用例"
+  - "把现有的 Protractor 测试迁移到 Playwright 该怎么改？"
 ---
 
 # Protractor Automation Skill (Deprecated)

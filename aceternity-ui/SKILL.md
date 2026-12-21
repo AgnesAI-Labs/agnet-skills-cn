@@ -22,14 +22,12 @@ tags:
 examples:
   - Use aceternity ui for this task
   - Help me apply aceternity ui to my current project
-name_zh: aceternity ui
+name_zh: "Aceternity UI 动效组件"
 description_zh: >-
-  Aceternity UI 是使用 Tailwind CSS 和运动库构建的动画 React 组件（3D
-  卡、聚光灯、背景光束、移动边框、波浪背景）的集合，通过 shadcn CLI
-  作为源安装到您的项目中。当有人要求“动画英雄部分”、“3D倾斜卡”、“聚光灯效果”、“移动边框按钮”时使用
+  Aceternity UI 是用 Tailwind CSS 和 motion 库构建的动画 React 组件集合，如 3D 卡片、聚光灯、背景光束、移动边框等，可通过 shadcn CLI 以源码形式装入项目，适用于 React 与 Next.js 动效页面。
 examples_zh:
-  - 使用 aceternity ui 执行此任务
-  - 帮助我将 aceternity ui 应用到我当前的项目中
+  - "用 Aceternity UI 做一个带背景光束和聚光灯效果的首页 hero 区域"
+  - "给定价卡片加上鼠标悬停时的 3D 倾斜动效"
 ---
 
 # Aceternity UI

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use memory review for this task
   - Help me apply memory review to my current project
-name_zh: 记忆条目审查
-description_zh: 审查 Agent 自动记忆中的学习内容，筛选晋升规则、清理过期项并合并重复项。
+name_zh: "自动记忆审查"
+description_zh: >-
+  审查 Claude Code 自动记忆内容，识别应升级为长期规则的条目、过期条目和重复条目，给出整理与清理建议。
 examples_zh:
-  - 对当前任务使用记忆条目审查
-  - 帮我在当前项目中审查 Agent 记忆
+  - "帮我审查一下 MEMORY.md 里哪些条目该保留、哪些已经过期"
+  - "检查我的自动记忆有没有重复内容，整理成精简规则"
 ---
 
 # /si:memory-review — Analyze Auto-Memory

@@ -23,13 +23,12 @@ tags:
 examples:
   - Use htmx for this task
   - Help me apply htmx to my current project
-name_zh: htmx
+name_zh: "htmx 超媒体"
 description_zh: >-
-  htmx 使您可以使用属性直接在 HTML 中访问 AJAX、CSS 转换、WebSocket 和服务器发送事件。它允许任何元素发出 HTTP
-  请求并将内容交换到 DOM，从而无需编写 JavaScript 即可实现动态 Web UI。
+  htmx 通过 hx-get、hx-post、hx-swap 等 HTML 属性让任意元素发起 HTTP 请求并替换页面片段，服务端返回 HTML 而非 JSON，适合无需前端框架的局部更新、搜索联想和实时流。
 examples_zh:
-  - 使用 htmx 执行此任务
-  - 帮助我将 htmx 应用到我当前的项目中
+  - "用 htmx 在 Django 页面里实现输入即搜索的局部更新"
+  - "给列表页加上 htmx 无限滚动和轮询刷新"
 ---
 
 # htmx

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use kamal for this task
   - Help me apply kamal to my current project
-name_zh: 卡迈勒
+name_zh: "Kamal 容器部署"
 description_zh: >-
-  使用 Kamal 将 Web 应用程序部署到任何服务器 — 无需 Kubernetes 的零停机 Docker 部署。当有人要求“部署到 VPS”、“不使用
-  Kubernetes 部署”、“Kamal 部署”、“简单 Docker 部署”、“将 Rails/Node/Python
-  部署到服务器”、“零停机部署到裸机”或“用 VPS 替换 Heroku”时使用。涵盖 Docker-b
+  用 Kamal 把容器化 Web 应用零停机部署到任意 VPS 或裸机服务器，无需 Kubernetes，支持 kamal-proxy、多机部署、密钥管理和附属服务。
 examples_zh:
-  - 使用 kamal 执行此任务
-  - 帮助我将 kamal 应用到我当前的项目中
+  - "用 Kamal 把这个 Next.js 应用零停机部署到 Hetzner 服务器"
+  - "给 Rails 应用配一个 web 服务加后台 worker 的 Kamal 部署配置"
 ---
 
 # Kamal

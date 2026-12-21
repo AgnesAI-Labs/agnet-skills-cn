@@ -17,11 +17,12 @@ tags:
 examples:
   - Use campaign analytics for this task
   - Help me apply campaign analytics to my current project
-name_zh: 营销投放归因分析
-description_zh: 基于投放数据剖析 ROAS、CPA、ROI、多触点归因与漏斗流失，定位高效渠道、预算浪费及转化下滑原因。
+name_zh: "营销活动归因分析"
+description_zh: >-
+  基于用户提供的投放数据计算 ROAS、CPA、ROI，做多触点归因和漏斗转化流失分析，找出有效渠道、浪费的预算和转化下降的原因，内置三个 Python 分析脚本。
 examples_zh:
-  - 使用营销投放归因分析处理此任务
-  - 帮我将营销投放归因分析应用到当前项目中
+  - "这是上个月各渠道的投放数据，帮我算 ROAS 和 CPA，看看哪个渠道在烧钱"
+  - "转化率突然下降，帮我做漏斗分析找出流失最多的环节"
 ---
 
 # Campaign Analytics

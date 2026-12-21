@@ -23,14 +23,12 @@ tags:
 examples:
   - Use revealjs for this task
   - Help me apply revealjs to my current project
-name_zh: Revealjs
+name_zh: "reveal.js 幻灯片"
 description_zh: >-
-  Reveal.js 是一个开源框架，可将 HTML 或 Markdown 转换为基于浏览器的幻灯片，其中包含嵌套幻灯片、片段、演讲者注释、代码突出显示和
-  PDF 导出。当用户要求“将幻灯片构建为网页”、“用 Markdown
-  编写演示文稿”、“使用代码演练制作幻灯片”、“添加演讲者备注”或“导出重新演示文稿”时，请使用它
+  reveal.js 是把 HTML 或 Markdown 转成浏览器幻灯片演示文稿的开源框架，支持嵌套幻灯片、fragments、演讲者备注、代码高亮和 PDF 导出。
 examples_zh:
-  - 使用revealjs 完成此任务
-  - 帮助我将revealjs应用到我当前的项目中
+  - "把这份提纲做成一个带演讲者备注的 reveal.js 网页演示文稿"
+  - "帮我把这个 reveal.js 演示导出成 PDF 发邮件"
 ---
 
 # reveal.js — HTML and Markdown presentations that run in the browser

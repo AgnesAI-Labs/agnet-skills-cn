@@ -21,11 +21,12 @@ tags:
 examples:
   - Use channel economics for this task
   - Help me apply channel economics to my current project
-name_zh: 渠道经济分析
-description_zh: 评估直销与合作伙伴渠道的全成本、渠道 ROI 及约束下的最优渠道组合。
+name_zh: "渠道经济分析"
+description_zh: >-
+  评估直销与合作伙伴渠道的全成本服务、渠道 ROI 和受限条件下的最佳渠道组合，附带成本计算与渠道组合优化脚本。
 examples_zh:
-  - 将渠道经济分析用于当前任务
-  - 帮我在当前项目中应用渠道经济分析
+  - "帮我算一下直销和代理商两条渠道各自的完整服务成本和 ROI"
+  - "在合作伙伴占比不超过 40% 的约束下，优化明年的渠道投入组合"
 ---
 
 # channel-economics

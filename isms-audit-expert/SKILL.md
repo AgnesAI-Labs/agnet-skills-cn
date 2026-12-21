@@ -17,11 +17,12 @@ tags:
 examples:
   - Use isms audit expert for this task
   - Help me apply isms audit expert to my current project
-name_zh: ISMS 体系内审专家
-description_zh: 开展 ISO 27001 内审与监督审核，涵盖附录 A 证据梳理、适用性声明、不符合项管理及一二阶段迎审规划。
+name_zh: "ISMS 内审专家"
+description_zh: >-
+  面向 ISO 27001 审核工作，覆盖内审与监督审核、附录 A 控制证据、适用性声明、不符合项及第一二阶段认证准备，并规划基于风险的审核计划。
 examples_zh:
-  - 使用 ISMS 体系内审专家完成此任务
-  - 帮我将 ISMS 体系内审专家应用到当前项目
+  - "帮我制定下一年度 ISO 27001 基于风险的审核计划"
+  - "准备监督审核需要的附录 A 控制证据和不符合项清单"
 ---
 
 # ISMS Audit Expert

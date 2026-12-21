@@ -18,11 +18,12 @@ tags:
 examples:
   - Use data pipeline builder for this task
   - Help me apply data pipeline builder to my current project
-name_zh: 数据管道构建
-description_zh: 设计并实现 ETL/ELT 数据管道，生成 Python/SQL 代码、调度配置、监控告警与数据质量校验。
+name_zh: "ETL 数据管道构建"
+description_zh: >-
+  根据数据源、目标端和转换需求设计并实现生产级 ETL/ELT 管道，产出 Python/SQL 代码、调度配置、错误处理、监控和数据质量检查，并输出 data-pipeline-spec.md 及实现文件。
 examples_zh:
-  - 使用数据管道构建完成此任务
-  - 帮我将数据管道构建应用到当前项目
+  - "设计一条从订单库到数据仓库的 ETL 管道，包含调度和重试策略"
+  - "帮我生成 Airflow DAG 和配套的数据质量检查代码，接入这些 CSV 源"
 ---
 
 # Data Pipeline Builder

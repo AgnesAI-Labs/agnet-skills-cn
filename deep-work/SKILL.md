@@ -20,11 +20,12 @@ tags:
 examples:
   - Use deep work for this task
   - Help me apply deep work to my current project
-name_zh: 深度工作时间管理
-description_zh: 区分深度与浅层任务，按精力曲线规划时间块日程、削减低价值事务、保护专注时段并追踪专注周期与收工复盘。
+name_zh: "深度工作规划"
+description_zh: >-
+  将任务区分为深度与浅层工作，按精力优先编排时间块日程，把浅层工作批量集中处理，并记录专注时长和连续天数，帮助保护专注时段。
 examples_zh:
-  - 使用深度工作时间管理完成此任务
-  - 帮我将深度工作时间管理应用到当前项目
+  - "帮我给今天的任务清单排个时间块，深度工作别超过 4 小时。"
+  - "这周专注时长还差多少？帮我规划明天并记录一次深度工作。"
 ---
 
 # Deep Work — Time-Block the Day, Budget the Shallow

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use powerpoint for this task
   - Help me apply powerpoint to my current project
-name_zh: 幻灯片
+name_zh: "PowerPoint 文件处理"
 description_zh: >-
-  使用 python-pptx 库以编程方式创建、编辑和读取 PowerPoint (.pptx) 文件。当用户要求生成
-  PPTX、修改幻灯片、从演示文稿中提取文本、将图表或表格添加到 PowerPoint、从数据构建幻灯片、将内容转换为 PPTX 或自动创建
-  PowerPoint 文件时使用。
+  使用 python-pptx 以编程方式创建、读取和编辑 PowerPoint 文件，支持幻灯片、文本格式、图片、表格、图表、形状、版式和演讲者备注，无需安装 PowerPoint 即可直接操作 Open XML。
 examples_zh:
-  - 使用 powerpoint 执行此任务
-  - 帮助我将 powerpoint 应用到我当前的项目中
+  - "用 python-pptx 根据这份 JSON 销售数据生成一份 PPTX 报告"
+  - "批量更新这批 PPTX 模板里的公司 Logo 和字体样式"
 ---
 
 # PowerPoint

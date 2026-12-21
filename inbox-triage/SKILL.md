@@ -16,11 +16,12 @@ tags:
 examples:
   - Use inbox triage for this task
   - Help me apply inbox triage to my current project
-name_zh: 收件箱智能分拣
-description_zh: 依据知识库对近期邮件进行分类汇总，并安全起草回复草稿（绝不自动发送），最后输出处理报告。
+name_zh: "收件箱智能分拣"
+description_zh: >-
+  依据 inbox-setup 生成的知识库对近期邮件进行分类、研究新发件人、给出处理建议并起草回复（只起草不发送），最后输出报告并回写知识库，可定时或按需运行。
 examples_zh:
-  - 使用收件箱智能分拣完成此任务
-  - 帮我将收件箱智能分拣应用到当前项目
+  - "帮我处理一下收件箱，把重要邮件挑出来并起草回复"
+  - "看看今天有什么新邮件，哪些需要我马上处理"
 ---
 
 # Inbox-Triage — Recurring Email Triage

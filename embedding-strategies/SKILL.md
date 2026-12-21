@@ -16,11 +16,12 @@ tags:
 examples:
   - Use embedding strategies for this task
   - Help me apply embedding strategies to my current project
-name_zh: 向量嵌入策略
-description_zh: 为语义检索与 RAG 应用选型并优化 Embedding 模型，涵盖文本分块策略设计与领域嵌入质量调优。
+name_zh: "向量嵌入策略"
+description_zh: >-
+  为语义搜索和 RAG 应用选择与优化嵌入模型，涵盖分块策略、维度压缩、多语言内容处理以及不同领域模型的对比。
 examples_zh:
-  - 使用向量嵌入策略处理此任务
-  - 帮我将向量嵌入策略应用到当前项目
+  - "帮我给 RAG 项目选一个合适的嵌入模型，并设计文档分块策略"
+  - "代码搜索场景用哪个 embedding 模型效果更好，维度怎么压缩"
 ---
 
 # Embedding Strategies

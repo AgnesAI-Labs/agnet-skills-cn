@@ -19,11 +19,12 @@ tags:
 examples:
   - Use crisp for this task
   - Help me apply crisp to my current project
-name_zh: 清脆
-description_zh: 使用 Crisp 添加实时聊天和客户支持。当用户要求添加聊天小部件、实施实时客户支持、设置帮助台、创建知识库或向网站添加聊天机器人时使用。
+name_zh: "Crisp 在线客服"
+description_zh: >-
+  接入 Crisp 的一体化客户消息平台，添加网站实时聊天组件、共享收件箱、知识库和聊天机器人，支持 React 集成与 API 自动化回复。
 examples_zh:
-  - 使用清晰来完成此任务
-  - 帮助我将清晰应用到我当前的项目中
+  - "帮我给官网加上 Crisp 聊天组件，用户登录后自动带上他们的套餐信息"
+  - "用 Crisp API 从脚本里回复最近的客户对话，并把对话关联到对应用户"
 ---
 
 # Crisp

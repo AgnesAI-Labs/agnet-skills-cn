@@ -20,11 +20,12 @@ tags:
 examples:
   - Use spreadsheet model auditor for this task
   - Help me apply spreadsheet model auditor to my current project
-name_zh: 电子表格模型审计
-description_zh: 审计Excel预算、预测与定价模型的结构错误，借助脚本定位公式硬编码并给出修复说明。
+name_zh: "电子表格模型审计"
+description_zh: >-
+  审计预算、预测、定价、佣金计算等业务电子表格模型，通过 openpyxl 脚本查找公式中的硬编码数值、被数值覆盖的公式和行列公式不一致等结构错误，并给出修复说明。
 examples_zh:
-  - 使用电子表格模型审计完成此任务
-  - 帮我将电子表格模型审计应用到当前项目中
+  - "帮我审计这份预算模型 xlsx，看看有没有公式被硬编码数值覆盖"
+  - "检查这个定价模型表格里的结构错误，并解释每个问题怎么修"
 ---
 
 # Spreadsheet Model Auditor

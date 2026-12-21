@@ -24,11 +24,12 @@ tags:
 examples:
   - Use nixpacks for this task
   - Help me apply nixpacks to my current project
-name_zh: Nixpacks 构建
-description_zh: 无需 Dockerfile 直接从源码目录构建 OCI 容器镜像（已进入维护期，官方推荐新项目使用 Railpack）。
+name_zh: "Nixpacks 镜像构建"
+description_zh: >-
+  无需 Dockerfile 即可从源码目录构建容器镜像，自动识别语言、用 Nix 安装依赖并通过 Docker 生成 OCI 镜像；项目已进入维护模式，官方建议新项目转向 Railpack。
 examples_zh:
-  - 使用 Nixpacks 处理此任务
-  - 帮我将 Nixpacks 应用到当前项目中
+  - "这个用 Nixpacks 部署在 Railway 上的 Node 服务需要 ffmpeg，nixpacks.toml 怎么写？"
+  - "Nixpacks 构建时 Node 版本不对，怎么在 nixpacks.toml 里固定版本？"
 ---
 
 # Nixpacks — App Source to Docker Image

@@ -20,13 +20,12 @@ tags:
 examples:
   - Use stripe connect for this task
   - Help me apply stripe connect to my current project
-name_zh: 条带连接
+name_zh: "Stripe Connect 平台支付"
 description_zh: >-
-  使用 Stripe Connect
-  构建市场和平台支付流程。使用场合：构建双向市场、在买家和卖家之间分摊付款、让卖家/提供商接受付款、处理平台费用和付款，或管理平台的关联账户。
+  使用 Stripe Connect 搭建市场平台支付流程，覆盖双向市场、买卖双方分账、卖家入驻与 KYC、平台佣金和打款，以及连接账户管理，采用推荐的 Accounts v2 API。
 examples_zh:
-  - 使用条带连接执行此任务
-  - 帮助我将 stripe connect 应用到我当前的项目
+  - "帮我用 Stripe Connect 给自由职业者做入驻，并抽 15% 平台费"
+  - "想让平台先托管货款，等服务完成后再打款给卖家"
 ---
 
 # Stripe Connect

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use ml training recipes for this task
   - Help me apply ml training recipes to my current project
-name_zh: ML训练实战配方
-description_zh: 覆盖LLM、视觉、扩散、医疗影像与生命科学的PyTorch实战训练配方，涵盖训练循环、AdamW/Muon优化器、混合精度与Loss异常调试。
+name_zh: "PyTorch 训练配方"
+description_zh: >-
+  面向大语言模型、视觉、扩散模型、医学影像和生物医药等领域的 PyTorch 训练实战经验，涵盖训练循环、优化器选择、学习率调度、混合精度、显存优化和 loss 异常排查。
 examples_zh:
-  - 在这个任务中使用 ml-training-recipes
-  - 帮我将 ml-training-recipes 应用到当前项目中
+  - "训练 Transformer 时 loss 突然飙升，帮我排查原因和调参方案"
+  - "我的训练显存一直 OOM，帮我优化混合精度和 GPU 吞吐"
 ---
 
 

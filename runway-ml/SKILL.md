@@ -21,14 +21,12 @@ tags:
 examples:
   - Use runway ml for this task
   - Help me apply runway ml to my current project
-name_zh: 跑道 毫升
+name_zh: "Runway 视频生成"
 description_zh: >-
-  Runway ML API 从文本、图像或视频生成和编辑 AI 视频和图像，模型包括 Gen-4.5、Gen-4 Turbo 和 Aleph
-  2.0。在从提示或静态图像生成视频、使用视频到视频编辑剪辑、自动化 B 卷或产品广告管道或从 Python 或 Node.js 轮询 Runway
-  任务时使用。
+  通过 Runway ML API 用文本、图像或视频生成和编辑 AI 视频与图片，支持 Gen-4.5、Gen-4 Turbo、Aleph 2.0 等模型，可用 Python 或 Node.js 轮询任务结果。
 examples_zh:
-  - 使用跑道 ml 执行此任务
-  - 帮助我将 runway ml 应用到我当前的项目中
+  - "用 Runway 把这张产品照片生成一段广告视频"
+  - "用 Aleph 2.0 把这个视频片段做一次视频转视频编辑"
 ---
 
 # Runway ML API

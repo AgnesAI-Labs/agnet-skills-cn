@@ -21,14 +21,12 @@ tags:
 examples:
   - Use pytest for this task
   - Help me apply pytest to my current project
-name_zh: pytest
+name_zh: "pytest 单元测试"
 description_zh: >-
-  pytest 是标准的 Python
-  测试框架：简单的断言语句、用于设置和拆卸的固定装置、参数化测试和大型插件生态系统。当用户要求编写单元测试、设置测试装置、模拟依赖项、运行异步测试、测量覆盖率、并行运行测试或在
-  Python 中练习测试驱动开发时使用。
+  使用 pytest 编写和运行 Python 测试，涵盖普通 assert 断言、fixture 初始化和清理、参数化测试、mock 依赖、异步测试、覆盖率统计、并行运行及测试驱动开发。
 examples_zh:
-  - 使用 pytest 执行此任务
-  - 帮助我将 pytest 应用到我当前的项目中
+  - "用 pytest 给这个定价函数写单元测试，用参数化覆盖边界情况"
+  - "pytest 跑异步测试报错说 async def 不受支持，帮我配好 pytest-asyncio"
 ---
 
 # pytest

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use get available resources for this task
   - Help me apply get available resources to my current project
-name_zh: 主机算力资源检测
-description_zh: 在调度资源敏感任务前检测主机 CPU、内存、磁盘、容器与加速器上限，输出脱敏 JSON 快照。
+name_zh: "主机可用资源检测"
+description_zh: >-
+  检测当前进程可用的 CPU、内存、磁盘、调度器、容器限制和加速器，生成脱敏的 JSON 快照并给出保守的资源规划建议，不做压力测试。
 examples_zh:
-  - 使用主机算力资源检测能力完成此任务
-  - 帮我将主机算力资源检测应用到当前项目中
+  - "跑这个模型之前先查一下容器里实际能用的 CPU、内存和 GPU 数量"
+  - "帮我对比两次资源快照，看看作业分到的内存有没有变化"
 ---
 
 # Get Available Resources

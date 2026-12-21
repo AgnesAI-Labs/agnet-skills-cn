@@ -23,11 +23,12 @@ tags:
 examples:
   - Use ollama for this task
   - Help me apply ollama to my current project
-name_zh: Ollama 本地模型
-description_zh: 使用 Ollama 在本地运行与自托管 Gemma、Qwen、Llama 等大模型，构建离线隐私对话与零 API 成本推理服务。
+name_zh: "Ollama 本地大模型部署"
+description_zh: >-
+  在本机运行 Ollama 托管开源大语言模型，覆盖模型管理、原生与 OpenAI 兼容 API、结构化输出、嵌入、Modelfile 定制以及上下文长度和 GPU 配置。
 examples_zh:
-  - 使用 Ollama 处理此任务
-  - 帮我将 Ollama 应用到当前项目中
+  - "帮我在本机用 Ollama 跑一个 Qwen 模型，并写段 Python 调用它。"
+  - "不想把数据发到云端，给我搭一个本地私有聊天助手。"
 ---
 
 # Ollama

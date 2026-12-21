@@ -18,11 +18,12 @@ tags:
 examples:
   - Use handoff for this task
   - Help me apply handoff to my current project
-name_zh: 会话交接文档
-description_zh: 将当前会话压缩为交接文档，按路径或 URL 引用已有 PRD、计划、ADR 与提交，便于新 Agent 接手。
+name_zh: "会话交接文档"
+description_zh: >-
+  将当前对话压缩成一份交接文档供下一个智能体接手，已有 PRD、计划、ADR、issue、提交和差异等产物只按路径或 URL 引用而不重复。
 examples_zh:
-  - 使用会话交接文档处理此任务
-  - 帮我将会话交接文档应用到当前项目中
+  - "把当前进度整理成交接文档，方便新会话接着做"
+  - "我要结束这次会话了，帮我总结状态、决策和下一步"
 ---
 
 # Handoff

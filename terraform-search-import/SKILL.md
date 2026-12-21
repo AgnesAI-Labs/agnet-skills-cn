@@ -18,11 +18,12 @@ tags:
 examples:
   - Use terraform search import for this task
   - Help me apply terraform search import to my current project
-name_zh: 云资源搜索导入
-description_zh: 通过Terraform Search查询发现现有云资源并批量导入IaC管理，适合存量审计与迁移。
+name_zh: "Terraform 搜索导入"
+description_zh: >-
+  使用 Terraform Search 的声明式 list 查询发现已有云资源，并批量导入 Terraform 状态管理，适合把未纳管的资源纳入管控、审计云上资产或迁移到 IaC。
 examples_zh:
-  - 使用云资源搜索导入完成此任务
-  - 帮我将当前环境的存量云资源导入 Terraform
+  - "帮我把账号里还没纳管的 S3 桶搜索出来并批量导入 Terraform"
+  - "用 Terraform Search 查一下多个区域的 EC2 实例，生成导入配置"
 ---
 
 # Terraform Search and Bulk Import

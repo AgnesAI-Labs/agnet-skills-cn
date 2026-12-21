@@ -22,11 +22,12 @@ tags:
 examples:
   - Use lazygit for this task
   - Help me apply lazygit to my current project
-name_zh: Lazygit 终端
-description_zh: 键盘驱动的 Git 终端界面，支持单行暂存、交互式 Rebase、Cherry-pick、二分定位、撤销操作及 delta 差异渲染配置。
+name_zh: "Lazygit 终端界面"
+description_zh: >-
+  lazygit 是键盘驱动的终端 Git 界面，能快速完成单行暂存、交互式变基、cherry-pick、二分查找和撤销操作；该技能可协助安装、编写 config.yml、添加自定义命令与快捷键，并说明具体按键操作。
 examples_zh:
-  - 使用 lazygit 完成此任务
-  - 帮我将 lazygit 应用到当前项目中
+  - "帮我在 macOS 上安装 lazygit 并配置 delta 作为 diff 渲染器"
+  - "lazygit 里想把最近三个提交压缩成一个，该按哪些键？"
 ---
 
 # lazygit — Terminal UI for everyday and advanced Git

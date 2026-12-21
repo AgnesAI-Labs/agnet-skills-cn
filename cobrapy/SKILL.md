@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cobrapy for this task
   - Help me apply cobrapy to my current project
-name_zh: COBRApy 代谢建模
-description_zh: 基于 COBRApy 进行约束代谢建模，支持 FBA/FVA、基因敲除与通量采样。
+name_zh: "COBRApy 代谢建模"
+description_zh: >-
+  用 COBRApy 做基于约束的代谢网络建模，支持 FBA、pFBA、FVA、基因敲除、通量采样、培养基设计、生产包络、gap filling 和 SBML 模型校验。
 examples_zh:
-  - 使用 cobrapy 完成此任务
-  - 帮我将 cobrapy 应用到当前项目中
+  - "加载这个 SBML 代谢模型，跑 FBA 和 pFBA 比较最优通量"
+  - "做一次单基因敲除筛选，找出影响目标产物通量的基因"
 ---
 
 # COBRApy - Constraint-Based Reconstruction and Analysis

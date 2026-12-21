@@ -15,11 +15,12 @@ tags:
 examples:
   - Use boardroom for this task
   - Help me apply boardroom to my current project
-name_zh: 高管董事会
-description_zh: 针对跨多高管领域的重大决策（如调价、融资或降本），运行6阶段C-suite审议并生成董事会备忘录。
+name_zh: "高管圆桌决策"
+description_zh: >-
+  面向跨多个高管领域的重大决策（如调价、融资还是削减开支），运行六阶段高管审议流程并输出董事会备忘录。
 examples_zh:
-  - 使用高管董事会完成此任务
-  - 帮我针对当前项目的重大决策召开高管合议并输出备忘录
+  - "公司现金只够撑八个月，帮我组织高管圆桌讨论该融资还是裁员"
+  - "我们要调整定价，跑一遍高管审议流程并输出决策备忘录"
 ---
 
 # /c-level-agents:boardroom — Multi-Role Boardroom Deliberation

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use dalle api for this task
   - Help me apply dalle api to my current project
-name_zh: 达勒 api
+name_zh: "OpenAI Images 图像生成"
 description_zh: >-
-  DALL-E API 后继者：带有 gpt-image 模型的 OpenAI Images API，取代了 DALL-E 2 和 DALL-E 3（于
-  2026 年 5 月 12 日关闭）。涵盖文本到图像的生成、使用蒙版和多个参考图像进行编辑、大小、质量、输出格式、base64 处理和审核。使用
-  OpenAI 生成或编辑图像、迁移旧的 dall-e-3 时使用
+  使用 OpenAI Images API 的 gpt-image 模型生成和编辑图像（DALL-E 2/3 已下线），支持文生图、带蒙版和多参考图的编辑、尺寸与质量选项、base64 处理和内容审核，也可迁移旧 dall-e-3 代码。
 examples_zh:
-  - 使用 dalle api 执行此任务
-  - 帮助我将 dalle api 应用到我当前的项目中
+  - "用 gpt-image 模型给电动车落地页生成一张主视觉图"
+  - "把产品照片的背景换成海滩，顺便把旧的 dall-e-3 代码迁移过来"
 ---
 
 # DALL-E API (gpt-image models)

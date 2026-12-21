@@ -22,14 +22,12 @@ tags:
 examples:
   - Use triton for this task
   - Help me apply triton to my current project
-name_zh: 海卫一
+name_zh: "NVIDIA Triton 推理服务"
 description_zh: >-
-  通过 NVIDIA Triton 推理服务器通过 HTTP 和 gRPC 提供经过训练的机器学习模型：一台用于
-  ONNX、TensorRT、PyTorch、TensorFlow、OpenVINO 和 Python 模型的服务器，在 GPU 或 CPU
-  上具有动态批处理、模型集成、版本控制和 Prometheus 指标。当用户要求部署模型进行生产推理时使用，编写 config.pbtxt
+  使用 NVIDIA Triton Inference Server 通过 HTTP 和 gRPC 部署训练好的模型，一个服务可同时托管 ONNX、TensorRT、PyTorch、TensorFlow、OpenVINO 和 Python 模型，支持动态批处理、模型集成、版本管理和 Prometheus 指标。
 examples_zh:
-  - 使用 triton 执行此任务
-  - 帮助我将 triton 应用到我当前的项目中
+  - "用 Triton 在一张 GPU 上部署导出的 ONNX 模型，并写 config.pbtxt"
+  - "在 Triton 里把预处理和后处理串成模型集成，并开启动态批处理提升吞吐"
 ---
 
 # NVIDIA Triton Inference Server

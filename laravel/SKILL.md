@@ -21,11 +21,12 @@ tags:
 examples:
   - Use laravel for this task
   - Help me apply laravel to my current project
-name_zh: Laravel 框架
-description_zh: PHP 全栈 Web 与 JSON API 框架，提供 Eloquent ORM、Blade 模板、Artisan CLI、队列及 Sanctum 认证。
+name_zh: "Laravel 框架"
+description_zh: >-
+  Laravel 是全栈 PHP Web 框架，涵盖 Eloquent ORM、Blade 模板、Artisan CLI、队列、事件和 Sanctum 认证，可用于构建 Web 应用和 JSON API 及从 12 升级到 13。
 examples_zh:
-  - 使用 Laravel 完成此任务
-  - 帮我将 Laravel 应用到当前项目中
+  - "用 Laravel 写一个受 Sanctum token 保护的订单 API，带表单验证"
+  - "把 PDF 发票生成改造成队列任务，避免阻塞请求"
 ---
 
 # Laravel — The PHP Framework for Web Artisans

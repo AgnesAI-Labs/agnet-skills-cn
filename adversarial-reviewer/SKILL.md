@@ -16,11 +16,12 @@ tags:
 examples:
   - Use adversarial reviewer for this task
   - Help me apply adversarial reviewer to my current project
-name_zh: 对抗式代码审查
-description_zh: 在合并前以严苛挑剔的审查者视角深度拆解 diff 或 PR，揪出隐蔽盲区。
+name_zh: "对抗式代码审查"
+description_zh: >-
+  合并前用三种敌意审查者角色（破坏者、新人、安全审计员）对 diff 或 PR 做严苛审查，强制每人至少找出一个问题，按严重程度分级并在多个角色同时命中时升级等级，避免走过场的审查。
 examples_zh:
-  - 对当前任务使用对抗式代码审查
-  - 帮我在当前项目中进行对抗式代码审查
+  - "帮我把这个 PR 往死里审一遍，找出合并前必须修的问题"
+  - "我的自审总觉得没问题，用对抗式审查从安全和可维护性角度挑刺"
 ---
 
 # Adversarial Code Reviewer

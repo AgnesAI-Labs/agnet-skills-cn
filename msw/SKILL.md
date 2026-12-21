@@ -21,11 +21,12 @@ tags:
 examples:
   - Use msw for this task
   - Help me apply msw to my current project
-name_zh: MSW 接口模拟
-description_zh: 使用 MSW 拦截网络请求，无需改代码或起服务即可 Mock REST、GraphQL、SSE 与 WebSocket API。
+name_zh: "MSW 接口模拟"
+description_zh: >-
+  使用 Mock Service Worker 在网络层拦截请求，模拟 REST、GraphQL、SSE 和 WebSocket 接口，同一套处理器可用于单元测试、集成测试、Storybook 和本地开发，无需修改应用代码或启动模拟服务器。
 examples_zh:
-  - 使用 MSW 完成此任务
-  - 帮我将 MSW 应用到当前项目中
+  - "用 MSW 给 Vitest 组件测试模拟一个 REST API，别改业务代码"
+  - "本地开发时用 MSW 拦截 GraphQL 请求，返回模拟数据"
 ---
 
 # MSW (Mock Service Worker)

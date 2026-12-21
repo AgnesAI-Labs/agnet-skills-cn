@@ -24,14 +24,12 @@ tags:
 examples:
   - Use ant design for this task
   - Help me apply ant design to my current project
-name_zh: 蚂蚁设计
+name_zh: "Ant Design 企业级组件开发"
 description_zh: >-
-  Ant Design (antd) 是一个 React 组件库，包含 70 多个企业 UI 组件（表格、表单、日期选择器、模式、菜单），通过
-  ConfigProvider
-  提供设计令牌主题。使用它来构建管理面板、后台工具和数据密集型仪表板：带有过滤器和批量操作的服务器分页表、经过验证的表单、深色或品牌主题以及
+  Ant Design 是基于 React 的企业级 UI 组件库，提供 70 多个组件和基于设计令牌的 ConfigProvider 主题定制，适用于后台管理、数据密集表格、复杂表单和暗色主题界面开发。
 examples_zh:
-  - 使用 ant design 来完成此任务
-  - 帮助我将 ant design 应用到我当前的项目中
+  - "用 Ant Design 的 Table 做一个带服务端分页、筛选和批量停用的客户列表"
+  - "帮我把 antd 项目换成品牌色暗色主题，并检查升级到 v6 需要注意什么"
 ---
 
 # Ant Design — Enterprise React Components for Data-Heavy Apps

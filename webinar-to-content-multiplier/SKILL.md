@@ -17,11 +17,12 @@ tags:
 examples:
   - Use webinar to content multiplier for this task
   - Help me apply webinar to content multiplier to my current project
-name_zh: 研讨会内容裂变
-description_zh: 将研讨会录像转为博客文章、社媒短文与系列邮件，自动提炼金句、统计数据与精彩观点。
+name_zh: "研讨会内容多格式改写"
+description_zh: >-
+  将研讨会录制内容改写为博客文章、社交媒体短帖和邮件系列，并提取关键引语、统计数据与精彩片段。
 examples_zh:
-  - 使用研讨会内容裂变完成此任务
-  - 帮我将研讨会内容裂变应用到当前项目中
+  - "把这段研讨会录音转成一篇博客文章和三条社交媒体短帖"
+  - "从研讨会内容里挑出适合做邮件的引语和统计数据"
 ---
 
 # Webinar To Content Multiplier

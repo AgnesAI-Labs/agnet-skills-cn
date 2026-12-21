@@ -21,11 +21,12 @@ tags:
 examples:
   - Use customer panel of experts for this task
   - Help me apply customer panel of experts to my current project
-name_zh: 虚拟客户评审团
-description_zh: 基于真实数据构建买家画像评审团，对发布、调价或定位变更展开结构化辩论并提炼核心异议。
+name_zh: "虚拟客户评审团"
+description_zh: >-
+  基于真实买家画像组建评审团，就涨价、新品发布、定位调整、功能取舍等高风险决策展开结构化辩论，输出各画像投票、最强反对意见和明确建议。
 examples_zh:
-  - 使用虚拟客户评审团完成此任务
-  - 帮我将虚拟客户评审团应用到当前项目
+  - "我们打算把订阅价格提高 20%，让客户评审团模拟一下各客户群体会怎么反应"
+  - "下个月要上线新品牌定位，帮我组织客户画像辩论并给出建议"
 ---
 
 # Customer Panel of Experts

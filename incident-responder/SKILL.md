@@ -18,11 +18,12 @@ tags:
 examples:
   - Use incident responder for this task
   - Help me apply incident responder to my current project
-name_zh: 线上故障响应
-description_zh: 自动化辅助生产故障排查，结合日志与近期发布定位根因，分级（SEV1-4）并生成故障复盘报告。
+name_zh: "生产故障响应"
+description_zh: >-
+  自动化处理生产故障：读取日志、检查最近部署、定位根因、提出修复建议、起草面向不同受众的事故通报，并生成包含时间线、影响评估和预防措施的事后报告。
 examples_zh:
-  - 使用线上故障响应完成此任务
-  - 帮我将线上故障响应应用到当前项目
+  - "服务从半小时前开始报错，帮我查日志和最近部署找出根因"
+  - "帮我起草这次 SEV2 故障的对外状态页更新和复盘报告"
 ---
 
 # Incident Responder

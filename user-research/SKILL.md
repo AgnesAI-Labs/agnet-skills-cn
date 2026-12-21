@@ -21,12 +21,12 @@ tags:
 examples:
   - Use user research for this task
   - Help me apply user research to my current project
-name_zh: 用户研究
+name_zh: "用户研究"
 description_zh: >-
-  用户研究专家指导，帮助产品团队进行访谈、创建人物角色、设计调查、运行可用性测试并将发现综合为可行的见解。应用定性方法（访谈、情境调查）和定量方法（调查、分析）来深入了解用户需求、行为和
+  用户研究方法指导，帮助产品团队开展用户访谈、创建用户画像、设计问卷、执行可用性测试，并将定性与定量发现综合为可执行的洞察。
 examples_zh:
-  - 使用用户研究来完成此任务
-  - 帮助我将用户研究应用到我当前的项目中
+  - "帮我设计一份面向新用户的访谈提纲，重点了解他们为什么流失"
+  - "根据这些访谈记录整理出三个用户画像和关键洞察"
 ---
 
 # User Research — Understanding Users Through Evidence

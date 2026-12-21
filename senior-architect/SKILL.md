@@ -17,11 +17,12 @@ tags:
 examples:
   - Use senior architect for this task
   - Help me apply senior architect to my current project
-name_zh: 资深系统架构师
-description_zh: 产出带论证的系统架构决策：单体与微服务选型、数据库、扩展瓶颈、ADR 与 Mermaid 图。
+name_zh: "资深系统架构师"
+description_zh: >-
+  辅助系统架构决策并记录论证依据，覆盖单体与微服务取舍、数据库选型、扩展性评估、ADR 撰写以及 Mermaid 架构图生成。
 examples_zh:
-  - 对当前任务咨询资深系统架构师
-  - 帮我在当前项目中应用资深架构设计
+  - "我们该不该把单体拆成微服务？帮我分析利弊并写一份架构决策记录"
+  - "这个订单系统预估要支撑十倍流量，帮我评估数据库选型和扩展瓶颈"
 ---
 
 # Senior Architect

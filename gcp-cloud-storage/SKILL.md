@@ -23,13 +23,12 @@ tags:
 examples:
   - Use gcp cloud storage for this task
   - Help me apply gcp cloud storage to my current project
-name_zh: gcp云存储
+name_zh: "Cloud Storage 对象存储"
 description_zh: >-
-  管理 Google Cloud Storage 以实现可扩展的对象存储。创建和配置存储桶、上传和组织对象、生成用于安全临时访问的签名
-  URL、设置用于成本优化的生命周期规则以及配置访问控制。
+  管理 Google Cloud Storage 的存储桶和对象，包括签名 URL、生命周期规则、静态网站托管、事件通知、CORS 和访问控制配置。
 examples_zh:
-  - 使用 gcp 云存储来执行此任务
-  - 帮助我将 gcp 云存储应用到我当前的项目中
+  - "创建一个存储桶并配置 30 天后自动转入 Nearline 的生命周期规则"
+  - "生成一个 10 分钟内有效的签名 URL，让外部用户上传文件"
 ---
 
 # GCP Cloud Storage

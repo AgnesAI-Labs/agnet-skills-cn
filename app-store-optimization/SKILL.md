@@ -18,11 +18,12 @@ tags:
 examples:
   - Use app store optimization for this task
   - Help me apply app store optimization to my current project
-name_zh: 应用商店ASO优化
-description_zh: 在撰写应用商店元数据前，对 App Store 与 Google Play 应用页进行评分、关键词分析及字符限制检查。
+name_zh: "应用商店 ASO 优化"
+description_zh: >-
+  为 App Store 和 Google Play 提供关键词研究、元数据优化、竞品分析和评分检查，配套 8 个 ASO 脚本与 aso_scorer.py 评估列表质量。
 examples_zh:
-  - 使用应用商店 ASO 优化处理此任务
-  - 帮我将应用商店 ASO 优化应用到当前项目中
+  - "帮我给这款记账 App 做 ASO 关键词研究，并优化标题和副标题"
+  - "对比一下我们和竞品的应用商店列表，看看关键词还缺什么"
 ---
 
 # App Store Optimization (ASO)

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use prompt governance for this task
   - Help me apply prompt governance to my current project
-name_zh: Prompt治理
-description_zh: 为生产环境 Prompt 建立版本管理、注册中心、A/B 测试、回归校验与评测流水线。
+name_zh: "提示词治理"
+description_zh: >-
+  为生产环境中的提示词建立版本管理、注册表、A/B 测试、回归检查和评测流水线，把提示词当作代码一样发布和迭代，防止质量回退。
 examples_zh:
-  - 使用 Prompt 治理处理此任务
-  - 帮我将 Prompt 治理应用到当前项目中
+  - "我们有很多线上提示词，帮我搭建一个带版本记录的提示词注册表"
+  - "给这套提示词设计评测流水线和黄金数据集，防止改动导致效果回退"
 ---
 
 # Prompt Governance

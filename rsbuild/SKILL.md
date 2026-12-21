@@ -22,14 +22,12 @@ tags:
 examples:
   - Use rsbuild for this task
   - Help me apply rsbuild to my current project
-name_zh: rsbuild
+name_zh: "Rsbuild 构建工具"
 description_zh: >-
-  Rsbuild 是一个基于 Rspack 的 Web 应用程序构建工具，具有内置开发服务器、TypeScript、CSS 和资产支持，并且构建速度比
-  webpack 快 5 到 10 倍。当开发人员要求为 React、Vue、Svelte 或 vanilla 项目设置 Rsbuild、从 webpack
-  迁移、创建 React App 或 Vite、配置开发服务器代理、代码拆分时使用
+  Rsbuild 是基于 Rspack 的 Web 应用构建工具，内置开发服务器、TypeScript、CSS 与静态资源支持，构建速度比 webpack 快 5 到 10 倍，适合从 webpack、CRA 或 Vite 迁移。
 examples_zh:
-  - 使用 rsbuild 执行此任务
-  - 帮助我将 rsbuild 应用到我当前的项目中
+  - "把我们的 Create React App 项目迁移到 Rsbuild"
+  - "配置 Rsbuild 开发服务器代理并开启模块联邦"
 ---
 
 # Rsbuild — Rspack-Powered Build Tool

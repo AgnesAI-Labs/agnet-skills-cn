@@ -24,14 +24,12 @@ tags:
 examples:
   - Use rest api for this task
   - Help me apply rest api to my current project
-name_zh: rest api
+name_zh: "REST API 设计"
 description_zh: >-
-  设计和构建 RESTful API。当用户要求创建 REST API、设计 API 端点、实现 CRUD 操作、向 API
-  添加身份验证、处理分页和过滤、设置 API 版本控制、生成 OpenAPI/Swagger 文档、实施速率限制、构建中间件、处理文件上传、添加
-  CORS、实现 HATEOAS 或构建 E 时使用
+  设计和实现生产级 RESTful API，涵盖资源建模、HTTP 方法与状态码、认证、校验、分页过滤、版本管理、OpenAPI 文档、限流以及 Express 和 FastAPI 示例。
 examples_zh:
-  - 使用 REST API 执行此任务
-  - 帮助我将rest api应用到我当前的项目中
+  - "帮我给项目管理应用设计一套带分页和鉴权的 REST API"
+  - "用 FastAPI 实现这些接口并自动生成 OpenAPI 文档"
 ---
 
 # REST API

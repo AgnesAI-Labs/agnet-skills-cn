@@ -23,13 +23,12 @@ tags:
 examples:
   - Use ray for this task
   - Help me apply ray to my current project
-name_zh: 射线
+name_zh: "Ray 分布式计算"
 description_zh: >-
-  用于将 Python 应用程序从笔记本电脑扩展到集群的框架。包括用于分布式计算的 Ray Core、用于模型服务的 Ray Serve、用于超参数优化的
-  Ray Tune 和用于分布式数据处理的 Ray Data。
+  将 Python 应用从笔记本扩展到集群的分布式计算框架，包含 Ray Core 任务与 Actor、Ray Serve 模型服务、Ray Tune 超参优化和 Ray Data 数据处理。
 examples_zh:
-  - 使用射线来完成此任务
-  - 帮助我将 ray 应用到我当前的项目中
+  - "用 Ray Core 把这批并行计算任务分发到集群上跑"
+  - "用 Ray Serve 部署一个多模型推理管线"
 ---
 
 # Ray

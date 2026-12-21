@@ -20,13 +20,12 @@ tags:
 examples:
   - Use john the ripper for this task
   - Help me apply john the ripper to my current project
-name_zh: 开膛手约翰
+name_zh: "John the Ripper 密码破解"
 description_zh: >-
-  使用 John the Ripper 离线破解密码哈希。当用户要求识别未知的哈希格式、从本地数据库或 ZIP 文件恢复忘记的密码、运行 CTF
-  哈希挑战或审核其拥有的系统的哈希强度时使用。
+  使用 John the Ripper 离线破解密码哈希，识别哈希格式、转换 ZIP、PDF、SSH 密钥等文件格式并运行字典、规则和暴力攻击，适用于自有系统的密码审计和 CTF。
 examples_zh:
-  - 使用开膛手约翰来完成此任务
-  - 帮助我将开膛手约翰应用到我当前的项目中
+  - "帮我识别这个哈希是什么格式，并尝试用字典破解"
+  - "这是 CTF 里的一个 ZIP 压缩包，帮我用 John 恢复密码"
 ---
 
 # John the Ripper

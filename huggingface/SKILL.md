@@ -26,14 +26,12 @@ tags:
 examples:
   - Use huggingface for this task
   - Help me apply huggingface to my current project
-name_zh: 拥抱脸
+name_zh: "Hugging Face 模型中心"
 description_zh: >-
-  Hugging Face 是用于下载、运行、微调和发布机器学习模型的集线器和 Python
-  库（transformers、datasets、peft、huggingface_hub）。当用户要求“从 Hugging Face 加载模型”、“运行
-  Transformers 管道”、“微调 BERT”、“LoRA 微调 LLM”、“将模型或数据集推送到 Hub”、“下载
+  Hugging Face 是模型、数据集与 Spaces 的中心，本技能涵盖用 transformers、datasets、peft 和 huggingface_hub 下载模型、推理、微调、LoRA 和发布，基于 transformers 5.x。
 examples_zh:
-  - 使用 Huggingface 执行此任务
-  - 帮助我将huggingface应用到我当前的项目中
+  - "用 transformers 加载一个文本生成模型并做一次推理"
+  - "用 PEFT 对数据集做 LoRA 微调并上传到 Hugging Face Hub"
 ---
 
 # Hugging Face

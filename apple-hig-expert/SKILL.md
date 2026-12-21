@@ -17,11 +17,12 @@ tags:
 examples:
   - Use apple hig expert for this task
   - Help me apply apple hig expert to my current project
-name_zh: 苹果 HIG 规范
-description_zh: 依据 Apple HIG 规范设计或评审 iOS/macOS/watchOS/visionOS 界面，涵盖 Liquid Glass、对比度与点击区域。
+name_zh: "Apple HIG 设计规范"
+description_zh: >-
+  依据 Apple 人机界面指南设计和审查 iOS、macOS、watchOS、visionOS 界面，涵盖 Liquid Glass 设计语言、对比度与点击区域，并可用 hig_checker.py 检查合规性。
 examples_zh:
-  - 使用苹果 HIG 规范完成此任务
-  - 帮我将苹果 HIG 规范应用到当前项目
+  - "帮我按 Apple HIG 审查这个 iOS 设置页设计，检查点击区域和对比度"
+  - "我要做一个 visionOS 新界面，先讲一下 Liquid Glass 的设计要点"
 ---
 
 # Apple HIG Expert

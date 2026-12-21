@@ -21,14 +21,12 @@ tags:
 examples:
   - Use trpc for this task
   - Help me apply trpc to my current project
-name_zh: trpc
+name_zh: "tRPC 类型安全 API"
 description_zh: >-
-  tRPC 构建端到端类型安全的 TypeScript API，无需模式或代码生成：服务器定义过程，客户端通过完整类型推断调用它们。当有人要求“添加
-  tRPC”、“设置 tRPC 路由器”、“使用类型安全调用我的 API”、“将 tRPC 与 React Query 或 Next.js 结合使用”或将
-  tRPC v10 应用程序迁移到 v11 时使用。
+  tRPC 让 TypeScript 服务端与客户端共享类型，无需 schema、OpenAPI 或代码生成即可端到端类型安全地调用 API；技能涵盖定义 router、服务端适配、客户端调用、React Query 集成以及从 v10 迁移到 v11。
 examples_zh:
-  - 使用 trpc 执行此任务
-  - 帮助我将 trpc 应用到我当前的项目中
+  - "给这个 Next.js 项目加上 tRPC，并定义一个需要登录鉴权的接口"
+  - "在 React 里用 tRPC 加 TanStack Query 调用后端查询，并实现分页"
 ---
 
 # tRPC — End-to-End Type-Safe APIs

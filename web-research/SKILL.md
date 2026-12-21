@@ -21,11 +21,12 @@ tags:
 examples:
   - Use web research for this task
   - Help me apply web research to my current project
-name_zh: 网页深度研究
-description_zh: 基于 Brave Search API 进行全网深度检索，多源查证并提取网页内容，梳理整理为结构化研究报告。
+name_zh: "网页深度研究"
+description_zh: >-
+  借助 Brave Search API 进行深度网络调研，规划检索问题、抓取并提取网页内容、交叉核对多个来源，最终整理出带引用和知识缺口的结构化研究报告。
 examples_zh:
-  - 使用网页深度研究完成此任务
-  - 帮我将网页深度研究应用到当前项目
+  - "帮我调研 2026 年主流向量数据库的优缺点，输出一份带来源引用的报告"
+  - "对这个行业做一次深度调研，把互相矛盾的数据和来源都列出来"
 ---
 
 # Web Research

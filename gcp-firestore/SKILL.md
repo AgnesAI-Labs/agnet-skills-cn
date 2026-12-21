@@ -20,13 +20,12 @@ tags:
 examples:
   - Use gcp firestore for this task
   - Help me apply gcp firestore to my current project
-name_zh: gcp firestore
+name_zh: "Firestore 实时数据库"
 description_zh: >-
-  使用 Google Cloud Firestore
-  构建实时应用程序。使用集合和文档对数据进行建模，使用复合索引执行查询，设置实时更新的实时侦听器，启用离线持久性，并为客户端访问控制编写安全规则。
+  使用 Google Cloud Firestore 构建实时应用，包括集合与文档建模、复合索引查询、实时监听、离线持久化和客户端安全规则。
 examples_zh:
-  - 使用 gcp firestore 执行此任务
-  - 帮助我将 gcp firestore 应用到我当前的项目中
+  - "给这个聊天应用设计 Firestore 集合结构并写好安全规则"
+  - "帮我写一个监听订单文档变化的实时更新代码，支持离线缓存"
 ---
 
 # GCP Firestore

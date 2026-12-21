@@ -17,11 +17,12 @@ tags:
 examples:
   - Use hybrid search implementation for this task
   - Help me apply hybrid search implementation to my current project
-name_zh: 混合检索实现
-description_zh: 融合向量检索与关键词检索以提升召回率，适用于构建 RAG 系统、搜索引擎及单一检索不足的场景。
+name_zh: "混合检索实现"
+description_zh: >-
+  结合向量相似度与关键词检索提升召回，适合构建 RAG 系统和搜索引擎；涵盖混合检索架构、RRF 等融合方法、权重调优、重排序和效果评估等实现要点。
 examples_zh:
-  - 使用混合检索实现处理此任务
-  - 帮我将混合检索实现应用到当前项目
+  - "在 RAG 系统里实现向量加关键词的混合检索，并用 RRF 融合两路结果"
+  - "纯向量检索总是漏掉产品型号这类精确词，怎么改成混合检索并加一层重排"
 ---
 
 # Hybrid Search Implementation

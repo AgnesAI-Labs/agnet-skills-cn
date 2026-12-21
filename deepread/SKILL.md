@@ -16,11 +16,12 @@ tags:
 examples:
   - Use deepread for this task
   - Help me apply deepread to my current project
-name_zh: 深度精读助手
-description_zh: 用于深度精读书籍、文章、PDF 或文档集，提取核心论点与证据、构建知识图谱，并支持速读、深读、导图及费曼复述模式。
+name_zh: "深度精读分析"
+description_zh: >-
+  面向书籍、文章、PDF 和文档集的深度阅读方法，支持快速、精读、知识地图、费曼讲解和整本书等模式，提炼论点与证据、构建论证树并生成复习问题。
 examples_zh:
-  - 使用深度精读助手完成此任务
-  - 帮我将深度精读助手应用到当前项目
+  - "帮我精读这篇文章，梳理作者的核心论点、证据链和论证漏洞。"
+  - "读完这本书后，帮我做一张知识地图并出几道费曼式复述题。"
 ---
 
 # DeepRead

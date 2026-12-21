@@ -22,14 +22,12 @@ tags:
 examples:
   - Use keycloak for this task
   - Help me apply keycloak to my current project
-name_zh: 钥匙斗篷
+name_zh: "Keycloak 身份认证"
 description_zh: >-
-  Keycloak 是一款开源身份和访问管理服务器，可为应用程序提供 OAuth 2.0、OpenID Connect 和 SAML 2.0
-  的单点登录。当用户要求设置或自托管 Keycloak、添加 SSO 或社交登录、创建领域或客户端、连接 LDAP 或 Active Directory、需要
-  MFA、使用 Keycloak 登录 Next.js 应用程序或管理时使用
+  部署和配置开源身份与访问管理服务 Keycloak，实现 OAuth 2.0、OIDC 和 SAML 单点登录，涵盖 Realm、客户端、LDAP 联邦、多因素认证与 Admin API。
 examples_zh:
-  - 使用 keycloak 执行此任务
-  - 帮助我将 keycloak 应用到我当前的项目中
+  - "帮我把 Keycloak 跑起来，建一个 realm 让 Next.js 应用接入 SSO"
+  - "给这个 Keycloak 配置 LDAP 联邦和强制 MFA，并写脚本用 Admin API 批量建用户"
 ---
 
 # Keycloak — Open-Source Identity and Access Management

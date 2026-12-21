@@ -16,11 +16,12 @@ tags:
 examples:
   - Use trash talk generator for this task
   - Help me apply trash talk generator to my current project
-name_zh: 趣味垃圾话生成
-description_zh: 结合宿敌典故、历史梗与表情包元素生成机智且不冒犯的趣味垃圾话，活跃赛场气氛。
+name_zh: "友好垃圾话生成"
+description_zh: >-
+  生成机智且不冒犯的赛场垃圾话，包含对手恩怨、历史梗和网络热梗等素材，风格幽默友善而非攻击性，适合体育观赛、朋友间的友好竞争和赛前调侃。
 examples_zh:
-  - 使用趣味垃圾话生成完成此任务
-  - 帮我将趣味垃圾话生成应用到当前项目中
+  - "周末和死党打球，帮我准备几句关于上次输球的幽默垃圾话"
+  - "给一场篮球德比写几条带球队历史梗的轻松调侃"
 ---
 
 # Trash Talk Generator

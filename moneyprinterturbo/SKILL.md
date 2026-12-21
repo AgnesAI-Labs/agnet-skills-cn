@@ -23,11 +23,12 @@ tags:
 examples:
   - Use moneyprinterturbo for this task
   - Help me apply moneyprinterturbo to my current project
-name_zh: AI 短视频生成
-description_zh: 根据关键词或主题自动生成短视频，完成文案撰写、素材匹配、配音、字幕与背景音乐合成并渲染高清成片。
+name_zh: "MoneyPrinterTurbo 短视频生成"
+description_zh: >-
+  根据主题或关键词自动生成短视频，自动撰写脚本、挑选素材、合成配音字幕和背景音乐并渲染高清成片，支持 pip 和 Docker 安装、CLI 批量模式与 REST API。
 examples_zh:
-  - 使用 MoneyPrinterTurbo 完成此任务
-  - 帮我将 MoneyPrinterTurbo 应用到当前项目中
+  - "用 MoneyPrinterTurbo 按这个主题生成一条竖屏 9:16 的 YouTube Shorts"
+  - "把这周的十个选题写成批量清单，先出脚本再批量渲染短视频"
 ---
 
 # MoneyPrinterTurbo — topic in, finished short video out

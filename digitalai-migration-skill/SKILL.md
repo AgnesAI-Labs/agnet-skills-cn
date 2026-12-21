@@ -26,11 +26,12 @@ tags:
 examples:
   - Use digitalai migration skill for this task
   - Help me apply digitalai migration skill to my current project
-name_zh: DigitalAI 迁移
-description_zh: 将 Digital.ai Continuous Testing（SeeTest/Experitest）自动化测试迁移至 TestMu AI。
+name_zh: "Digital.ai 测试迁移"
+description_zh: >-
+  将任意语言或框架的测试自动化从 Digital.ai Continuous Testing（Experitest/SeeTest）迁移到 TestMu AI（原 LambdaTest），覆盖访问密钥认证、定位器、云应用引用和迁移计划。
 examples_zh:
-  - 请使用 Digital.ai 迁移助手完成此任务
-  - 帮我将 Digital.ai 迁移助手应用到当前项目中
+  - "帮我把这个还在用 seetest:client 的仓库迁移到 TestMu AI 的 LT:Options 配置。"
+  - "列出 Digital.ai 的 deviceQuery 写法在 TestMu AI 里对应的替代方案。"
 ---
 
 # Digital.ai Continuous Testing to TestMu AI migration

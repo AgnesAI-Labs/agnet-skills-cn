@@ -18,11 +18,12 @@ tags:
 examples:
   - Use scientific schematics for this task
   - Help me apply scientific schematics to my current project
-name_zh: 科研示意图生成
-description_zh: 结合Nano Banana 2 AI与Gemini 3.7 Flash迭代生成并质检科研配图，专攻神经网络架构图、系统框图、流程图与生物通路图。
+name_zh: "科研示意图生成"
+description_zh: >-
+  用 Nano Banana 2 根据自然语言描述生成科研示意图草稿，并由 Gemini 3.7 Flash 评审质量，最多迭代两轮，擅长神经网络架构、系统图、流程图和生物通路图。
 examples_zh:
-  - 在这个任务中使用科研示意图生成
-  - 帮我将科研示意图生成应用到当前项目中
+  - "帮我画一张 Transformer 编码器-解码器结构示意图，用于论文插图"
+  - "生成一张细胞凋亡信号通路流程图，标注关键分子和调控关系"
 ---
 
 # Scientific Schematics and Diagrams

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use deepgram for this task
   - Help me apply deepgram to my current project
-name_zh: 深度图
+name_zh: "Deepgram 语音识别"
 description_zh: >-
-  使用 Deepgram API
-  转录和分析语音：预先录制的音频、实时流、文本转语音和语音代理。当用户要求将语音转换为文本、实现实时转录、向录音添加说话者标签或摘要、检测语言、构建具有转弯检测功能的语音代理或集成
-  Deepgram SDK (Jav
+  通过 Deepgram API 完成预录音频转写、实时流式识别、语音合成和语音智能体开发，支持说话人分离、摘要、语种检测和对话轮次检测，可集成 JavaScript 或 Python SDK。
 examples_zh:
-  - 使用 deepgram 执行此任务
-  - 帮助我将 deepgram 应用到我当前的项目中
+  - "帮我把这段客服通话转成文字并加上说话人标签。"
+  - "用 Deepgram 做一个实时麦克风字幕，要求用 Nova-3 模型。"
 ---
 
 # Deepgram — Speech-to-Text and Voice API

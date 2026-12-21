@@ -18,11 +18,12 @@ tags:
 examples:
   - Use arbor for this task
   - Help me apply arbor to my current project
-name_zh: Arbor 假设树优化
-description_zh: 应用 Arbor 假设树细化研究产物，通过持久化假设、隔离实验与留出对比开展多轮实验优化。
+name_zh: "Arbor 假设树优化"
+description_zh: >-
+  将 Arbor 假设树细化方法应用于模型训练、智能体框架、数据合成和基准优化等研究任务，用持久假设、隔离实验、证据传播和留出对比组织多轮自动优化。
 examples_zh:
-  - 在当前任务中使用 Arbor 假设树优化
-  - 帮我将 Arbor 假设树优化应用到当前项目中
+  - "帮我用 Arbor 假设树方法优化这个模型训练流程，组织多轮实验迭代"
+  - "给这个基准优化任务搭建持久假设树，追踪每个假设的实验证据"
 ---
 
 # Arbor — Autonomous Optimization via Hypothesis Tree Refinement

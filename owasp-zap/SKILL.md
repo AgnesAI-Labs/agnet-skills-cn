@@ -24,11 +24,12 @@ tags:
 examples:
   - Use owasp zap for this task
   - Help me apply owasp zap to my current project
-name_zh: OWASP ZAP 扫描
-description_zh: 开源 Web 应用安全扫描器，自动爬取并探测 XSS、SQL 注入等 OWASP Top 10 漏洞，支持 baseline/full/api 扫描集成。
+name_zh: "OWASP ZAP 安全扫描"
+description_zh: >-
+  使用开源 Web 安全扫描器 OWASP ZAP 抓取站点、被动分析流量并按需主动攻击，发现 XSS、SQL 注入和缺失安全响应头等 OWASP Top 10 问题，可集成到 CI/CD。
 examples_zh:
-  - 使用 OWASP ZAP 处理此任务
-  - 帮我将 OWASP ZAP 应用到当前项目中
+  - "给每个 PR 配置 zap-baseline 扫描，只在发现高危问题时阻断构建"
+  - "上线前对 staging 环境的 API 跑一次完整安全扫描"
 ---
 
 # OWASP ZAP

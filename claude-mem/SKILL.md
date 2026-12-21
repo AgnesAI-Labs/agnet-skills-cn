@@ -21,14 +21,12 @@ tags:
 examples:
   - Use claude mem for this task
   - Help me apply claude mem to my current project
-name_zh: 克劳德内存
+name_zh: "Claude 跨会话记忆"
 description_zh: >-
-  向 Claude Code 添加持久内存，以便跨会话保存。使用时机：保持 Claude Code
-  会话的连续性、构建具有持久项目内存的代理、避免重复的上下文设置。涵盖 claude-mem（AI 压缩会话日志）和 Claude Subcious（基于
-  Letta 的后台代理）。
+  为 Claude Code 增加跨会话持久记忆，介绍 claude-mem 插件和 Claude Subconscious 两种方案，自动捕获并压缩会话内容，下次打开时注入相关上下文。
 examples_zh:
-  - 使用 claude mem 执行此任务
-  - 帮助我将 claude mem 应用到我当前的项目中
+  - "给 Claude Code 装上 claude-mem，让新会话记得上次的改动"
+  - "帮我对比 claude-mem 和 Claude Subconscious，选一个做项目记忆"
 ---
 
 # Claude Code Persistent Memory

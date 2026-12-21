@@ -21,11 +21,12 @@ tags:
 examples:
   - Use openrouter for this task
   - Help me apply openrouter to my current project
-name_zh: OpenRouter
-description_zh: 统一大模型 API 网关，通过单一 Key 与 OpenAI 兼容接口调用数百家厂商模型，支持故障回退、低成本路由与模型比价。
+name_zh: "OpenRouter 模型网关"
+description_zh: >-
+  OpenRouter 是统一的 LLM API 网关，用一个兼容 OpenAI 的端点和一个 API Key 即可调用 OpenAI、Anthropic、Google、Meta 等数百个模型，支持模型回退、按价格或延迟路由和消费上限。
 examples_zh:
-  - 使用 OpenRouter 处理此任务
-  - 帮我将 OpenRouter 应用到当前项目中
+  - "给客服机器人加上模型回退，防止某个提供商故障时中断"
+  - "帮我比较几个模型在 OpenRouter 上的价格和延迟，并设置每个 key 的消费上限"
 ---
 
 # OpenRouter — Unified LLM API Gateway

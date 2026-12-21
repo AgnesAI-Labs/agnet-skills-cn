@@ -23,14 +23,12 @@ tags:
 examples:
   - Use dagger for this task
   - Help me apply dagger to my current project
-name_zh: 匕首
+name_zh: "Dagger CI/CD 流水线"
 description_zh: >-
-  使用 Dagger 将 CI/CD 管道编写为代码 — 可移植、可缓存、基于容器的管道，可在本地和任何 CI 系统中运行。当有人要求“用
-  TypeScript 编写 CI 管道”、“便携式 CI/CD”、“在本地运行 GitHub Actions”、“Dagger 管道”、“CI
-  作为代码”、“容器化构建管道”或“在推送之前在本地测试我的 CI”时使用。封面
+  用 Dagger 以 TypeScript、Python 或 Go 编写容器化的 CI/CD 流水线，在本地和 GitHub Actions、GitLab CI、Jenkins 中行为一致，支持完整缓存、密钥管理和多阶段构建。
 examples_zh:
-  - 使用匕首执行此任务
-  - 帮助我将 dagger 应用到我当前的项目中
+  - "用 Dagger 的 TypeScript SDK 给这个仓库写一条可本地运行的 CI 流水线"
+  - "帮我把现有的 GitHub Actions YAML 改写成 Dagger 流水线，推之前先在本地测一遍"
 ---
 
 # Dagger

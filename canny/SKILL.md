@@ -21,13 +21,12 @@ tags:
 examples:
   - Use canny for this task
   - Help me apply canny to my current project
-name_zh: 精明
+name_zh: "Canny 产品反馈管理"
 description_zh: >-
-  Canny 是一个托管产品反馈工具，具有功能请求板、投票、公共路线图和变更日志。当用户要求设置功能请求板、识别 Canny
-  中的登录用户、嵌入反馈小部件、通过 Canny API 创建或列出帖子、更改帖子状态或验证 Canny webhooks 时使用。
+  Canny 是托管的产品反馈工具，提供功能需求看板、投票、公开路线图和更新日志，支持嵌入反馈组件、通过 REST API 创建和查询帖子、修改状态以及校验 webhook。
 examples_zh:
-  - 使用 canny 来完成此任务
-  - 帮助我将canny应用到我当前的项目中
+  - "把客服工单里的功能需求同步到 Canny 看板里"
+  - "功能上线后，帮我用 Canny API 把相关帖子的状态改成已完成并回复用户"
 ---
 
 # Canny

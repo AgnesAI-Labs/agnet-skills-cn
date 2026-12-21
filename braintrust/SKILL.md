@@ -23,14 +23,12 @@ tags:
 examples:
   - Use braintrust for this task
   - Help me apply braintrust to my current project
-name_zh: 智囊团
+name_zh: "Braintrust 评测与追踪"
 description_zh: >-
-  Braintrust 是一个用于评估和跟踪 LLM
-  应用程序的托管平台：它在数据集上运行任务，对输出进行评分，将每次运行存储为实验并记录生产跟踪。当用户要求编写或运行 Braintrust
-  评估、使用自动评估对 LLM 输出进行评分、将提示或模型版本作为实验进行比较、在 CI 和 fa 中运行评估时使用
+  Braintrust 是托管的大语言模型应用评测与追踪平台，可对数据集运行任务并用 autoevals 打分、将每次运行存为实验以比较提示词或模型版本、记录生产追踪，并支持在 CI 中运行评测，配套 bt CLI 和 TypeScript/Python SDK。
 examples_zh:
-  - 使用智囊团来完成此任务
-  - 帮助我将智囊团应用到我当前的项目中
+  - "用 Braintrust 写一个评测，对比新旧两版提示词在测试集上的得分"
+  - "给我们的 Python RAG 服务接入 Braintrust 追踪，并在 CI 里对回归自动报错"
 ---
 
 # Braintrust — AI Evaluation and Observability

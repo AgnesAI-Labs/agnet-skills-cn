@@ -21,13 +21,12 @@ tags:
 examples:
   - Use axiom for this task
   - Help me apply axiom to my current project
-name_zh: 公理
+name_zh: "Axiom 日志分析"
 description_zh: >-
-  Axiom 是一个云日志管理和分析平台，用于提取日志、跟踪和事件并使用 APL（Axiom 处理语言）查询它们。从 Node.js、Pino 或
-  Next.js 向 Axiom 发送应用程序日志、编写 APL 查询、使用 axiom CLI 跟踪数据集或设置监视器和警报时使用。
+  Axiom 是云日志管理与分析平台，用于接入日志、追踪和事件并用 APL 查询，支持从 Node.js、Pino、Next.js 发送日志、CLI 实时查看以及配置监控告警。
 examples_zh:
-  - 使用 axiom 执行此任务
-  - 帮助我将公理应用到我当前的项目中
+  - "帮我把 Express 应用的 Pino 日志接入 Axiom"
+  - "用 APL 查一下过去一小时最慢的几个 API 接口"
 ---
 
 # Axiom — Serverless Log Analytics

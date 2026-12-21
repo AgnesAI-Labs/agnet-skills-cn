@@ -22,11 +22,12 @@ tags:
 examples:
   - Use vitest for this task
   - Help me apply vitest to my current project
-name_zh: Vitest 测试框架
-description_zh: 基于 Vite 的 JS/TS 测试运行器，兼容 Jest API，支持 vi.mock 模块模拟、快照测试与覆盖率阈值配置。
+name_zh: "Vitest 测试框架"
+description_zh: >-
+  配置并运行基于 Vite 的 Vitest 测试框架，完成单元测试、集成测试和组件测试，支持 Jest 兼容 API、内置模拟与覆盖率，并指导从 Jest 迁移或升级到 Vitest 5。
 examples_zh:
-  - 使用 vitest 完成此任务
-  - 帮我将 vitest 应用到当前项目
+  - "给这个 TypeScript 项目配置 Vitest 和覆盖率门槛，低于 80% 就让 CI 失败"
+  - "把这个 monorepo 从 Vitest 3 升级到 Vitest 5，列出需要改的默认行为"
 ---
 
 # Vitest — Blazing Fast Unit Testing

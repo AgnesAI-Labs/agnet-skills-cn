@@ -17,11 +17,12 @@ tags:
 examples:
   - Use diff marketing for this task
   - Help me apply diff marketing to my current project
-name_zh: Git 变更转营销
-description_zh: 根据近期 git 提交、合并的 PR 与已发布功能生成以客户为中心的营销内容，如博客、推文、更新日志和邮件。
+name_zh: "变更营销文案"
+description_zh: >-
+  根据近期的 git 提交、合并的 PR 和已上线功能生成面向客户的营销内容，包括博客文章、推文、更新日志、邮件和新闻稿。
 examples_zh:
-  - 使用 Git 变更转营销完成此任务
-  - 帮我将 Git 变更转营销应用到当前项目中
+  - "看看这周合入的功能，帮我写一篇发布博客和一条推文。"
+  - "根据最近一周的提交记录生成一份产品更新日志邮件。"
 ---
 
 # Diff marketing

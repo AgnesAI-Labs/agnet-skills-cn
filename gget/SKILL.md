@@ -18,11 +18,12 @@ tags:
 examples:
   - Use gget for this task
   - Help me apply gget to my current project
-name_zh: gget 生信快速查询
-description_zh: 通过 CLI/Python 查询 20+ 生信数据库，支持基因信息、BLAST、PDB 结构与富集分析。
+name_zh: "gget 生信资源查询"
+description_zh: >-
+  通过命令行或 Python 查询 20 多个生物信息学资源，包括基因信息、BLAST/BLAT、病毒序列、PDB 结构、富集分析和表达数据，适合交互式简单查询。
 examples_zh:
-  - 使用 gget 完成此任务
-  - 帮我将 gget 应用到当前项目中
+  - "用 gget 查一下 TP53 的基因信息并下载对应的蛋白结构"
+  - "帮我对这段序列做一次 BLAST，看看和哪些物种匹配"
 ---
 
 # gget

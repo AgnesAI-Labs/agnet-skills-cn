@@ -19,11 +19,12 @@ tags:
 examples:
   - Use loops for this task
   - Help me apply loops to my current project
-name_zh: Loops 邮件营销
-description_zh: 面向 SaaS 与初创公司的营销及事务性邮件发送平台，支持自动化培育邮件序列与产品更新推送。
+name_zh: "Loops 邮件营销"
+description_zh: >-
+  使用 Loops 为 SaaS 产品发送事务性邮件、事件触发的工作流邮件、一次性营销活动和联系人管理，通过 REST API 或官方 JavaScript SDK 集成。
 examples_zh:
-  - 使用 Loops 完成此任务
-  - 帮我将 Loops 应用到当前项目中
+  - "用户注册后自动发一封欢迎邮件，用 Loops 配一下"
+  - "写个脚本通过 Loops API 给新注册用户发升级引导序列"
 ---
 
 # Loops

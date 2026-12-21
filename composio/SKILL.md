@@ -22,14 +22,12 @@ tags:
 examples:
   - Use composio for this task
   - Help me apply composio to my current project
-name_zh: 组合
+name_zh: "Composio 智能体集成"
 description_zh: >-
-  Composio 将 AI 代理连接到 1,000 多个外部应用程序（GitHub、Slack、Gmail、Notion、Linear 等），并为它们处理
-  OAuth、令牌存储和每用户连接。当有人要求“授予我的代理访问 Gmail 或 GitHub 的权限”、“将 Composio
-  添加到我的代理”、“将用户的帐户连接到 AI 代理”、“将 Composio 与 OpenAI 代理结合使用时使用”，Claude Age
+  Composio 将 AI 智能体连接到 GitHub、Slack、Gmail、Notion、Linear 等 1000 多个外部应用，并代为处理 OAuth、令牌存储和按用户管理连接。
 examples_zh:
-  - 使用 composio 执行此任务
-  - 帮助我将 Composio 应用到我当前的项目中
+  - "用 Composio 给我的智能体接入 Gmail 和 GitHub 工具"
+  - "帮我修复项目里的 Composio 代码，它还在用旧的 composio-core"
 ---
 
 # Composio — Tool Platform for AI Agents

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use research ops skills for this task
   - Help me apply research ops skills to my current project
-name_zh: 科研运营技能路由
-description_zh: 对临床试验设计、研发财务、市场规模测算及用户研究等企业级研究请求进行分流，路由至对应专业技能。
+name_zh: "科研运营技能路由"
+description_zh: >-
+  企业研究请求的统一路由入口，覆盖临床研究设计、研发财务、市场研究和产品研究四条工作线，根据问题信号将需求分发到对应子技能并返回摘要。
 examples_zh:
-  - 使用科研运营技能路由完成此任务
-  - 帮我将科研运营技能路由应用到当前项目
+  - "临床研究样本量该怎么算，帮我找对应的分析工具"
+  - "我们研发预算这块该用哪个技能来规划，帮我路由一下"
 ---
 
 # Research Operations — Domain Orchestrator

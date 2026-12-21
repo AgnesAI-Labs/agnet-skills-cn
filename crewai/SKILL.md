@@ -22,11 +22,12 @@ tags:
 examples:
   - Use crewai multi agent for this task
   - Help me apply crewai multi agent to my current project
-name_zh: CrewAI多智能体
-description_zh: 无 LangChain 依赖的多智能体编排框架，支持角色分工、记忆协作与顺序/层级生产工作流。
+name_zh: "CrewAI 多智能体"
+description_zh: >-
+  CrewAI 多智能体编排框架，用于构建分工明确的 AI 智能体团队协作完成复杂任务，支持角色设定、记忆、工具调用以及顺序或层级执行流程，且不依赖 LangChain。
 examples_zh:
-  - 使用 CrewAI 多智能体完成此任务
-  - 帮我将 CrewAI 多智能体应用到当前项目中
+  - "用 CrewAI 搭一个由研究员、写手和审核员组成的团队，协作完成一份行业报告"
+  - "帮我用 CrewAI 写一个带记忆和工具调用的多智能体工作流，采用层级执行模式"
 ---
 
 # CrewAI - Multi-Agent Orchestration Framework

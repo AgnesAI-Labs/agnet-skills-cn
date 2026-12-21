@@ -24,11 +24,12 @@ tags:
 examples:
   - Use api health monitoring for this task
   - Help me apply api health monitoring to my current project
-name_zh: API 健康监控
-description_zh: 设计 API 健康检查端点、SLA/SLO/SLI、告警规则、Prometheus/Grafana 监控及日志与链路追踪策略。
+name_zh: "API 健康监控"
+description_zh: >-
+  为 API 设计健康检查端点、SLI/SLO/SLA 定义、告警规则、Prometheus 指标、Grafana 仪表板和分布式追踪方案，适用于可观测性建设与排障规划。
 examples_zh:
-  - 请使用 API 健康监控完成此任务
-  - 帮我将 API 健康监控应用到当前项目中
+  - "帮我给订单 API 设计健康检查端点和 Prometheus 指标，区分存活与就绪探针"
+  - "给我一份 Grafana 仪表板方案，监控接口延迟、错误率和上游依赖状态"
 ---
 
 # API Monitoring Skill

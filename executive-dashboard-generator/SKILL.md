@@ -18,11 +18,12 @@ tags:
 examples:
   - Use executive dashboard generator for this task
   - Help me apply executive dashboard generator to my current project
-name_zh: 高管汇报看板
-description_zh: 将 CSV、Google Sheets 或数据库原始数据转化为含图表、核心指标与趋势解读的高管汇报。
+name_zh: "高管汇报看板生成"
+description_zh: >-
+  将 CSV、Google Sheets 或数据库中的原始数据转化为面向高管的汇报看板，包含可视化、关键指标、趋势分析和可执行建议。
 examples_zh:
-  - 使用高管汇报看板完成此任务
-  - 帮我将高管汇报看板应用到当前项目
+  - "根据这份季度销售 CSV 生成一份给董事会看的高管汇报看板"
+  - "把这些运营数据做成管理层月度汇报，突出关键指标和趋势"
 ---
 
 # Executive Dashboard Generator

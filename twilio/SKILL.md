@@ -22,13 +22,12 @@ tags:
 examples:
   - Use twilio for this task
   - Help me apply twilio to my current project
-name_zh: twilio
+name_zh: "Twilio 通信集成"
 description_zh: >-
-  使用 Twilio 添加短信、语音通话和 WhatsApp 消息传递。当用户要求发送短信、以编程方式拨打电话、通过短信添加双因素身份验证、发送
-  WhatsApp 消息、构建 IVR 系统、设置电话号码验证、接收传入短信或在应用程序中构建通信功能时使用。涵盖短信、彩信、WhatsApp、Ve
+  集成 Twilio 云通信平台，涵盖短信与彩信、WhatsApp 消息、语音通话、Verify 短信双因素验证以及通过 Webhook 接收来信，适用于在应用中构建通知、号码验证和 IVR 等通信功能。
 examples_zh:
-  - 使用 twilio 执行此任务
-  - 帮助我将 twilio 应用到我当前的项目中
+  - "帮我给下单用户发送带物流单号的短信通知，并处理发货状态回调"
+  - "在我们的注册流程里加上手机号验证码校验，用 Twilio Verify 实现"
 ---
 
 # Twilio

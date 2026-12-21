@@ -21,14 +21,12 @@ tags:
 examples:
   - Use iptables for this task
   - Help me apply iptables to my current project
-name_zh: iptables
+name_zh: "iptables 防火墙配置"
 description_zh: >-
-  iptables 和 nftables 是 Linux 内核数据包过滤工具，用于构建主机防火墙、打开或阻止端口以及设置 NAT。当用户要求在 Linux
-  服务器上设置防火墙、阻止或允许端口或 IP、限制 SSH、配置伪装或端口转发、重新启动后保留规则、从 iptables 迁移到 nftables 或修复 D
-  时使用
+  使用 iptables 和 nftables 配置 Linux 主机防火墙，包括开放或封禁端口、限制 SSH、设置 NAT、持久化规则以及从 iptables 迁移到 nftables。
 examples_zh:
-  - 使用 iptables 执行此任务
-  - 帮助我将 iptables 应用到我当前的项目中
+  - "帮我给新服务器配防火墙，只允许办公室 IP 访问 SSH"
+  - "用 nftables 配置端口转发，把内网 VPN 子网接入服务器"
 ---
 
 # iptables / nftables

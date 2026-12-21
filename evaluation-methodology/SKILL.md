@@ -19,11 +19,12 @@ tags:
 examples:
   - Use evaluation methodology for this task
   - Help me apply evaluation methodology to my current project
-name_zh: 插件质量评估方法
-description_zh: 阐释 PluginEval 质量评估的维度、评分标准与公式，用于诊断低分项与优化触发准确率。
+name_zh: "PluginEval 质量评估方法"
+description_zh: >-
+  介绍 PluginEval 的插件质量评估方法，涵盖静态检查、LLM 评审与蒙特卡洛三层评分、维度权重和徽章等级，帮助解读低分与设定阈值。
 examples_zh:
-  - 在当前任务中使用插件质量评估方法
-  - 帮我将插件质量评估方法应用到当前项目中
+  - "我的技能在触发准确率这一维度得分很低，看看怎么提升"
+  - "解释一下 PluginEval 的 0 到 100 综合评分和徽章等级是怎么算的"
 ---
 
 # Evaluation methodology

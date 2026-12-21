@@ -17,11 +17,12 @@ tags:
 examples:
   - Use statsmodels for this task
   - Help me apply statsmodels to my current project
-name_zh: Statsmodels
-description_zh: 拟合与诊断Python统计模型（OLS、GLM、离散与混合模型、ARIMA/SARIMAX），支持系数推断、边际效应与时间序列预测。
+name_zh: "Statsmodels 统计建模"
+description_zh: >-
+  使用 Python 的 statsmodels 拟合和诊断统计模型，包括 OLS、GLM、离散与混合模型、ARIMA 和 SARIMAX，支持系数推断、边际效应、模型比较和时间序列预测，适用于计量经济学与统计建模。
 examples_zh:
-  - 在这个任务中使用 statsmodels
-  - 帮我将 statsmodels 应用到当前项目中
+  - "用 statsmodels 对这份销售数据做 OLS 回归并输出系数和诊断结果"
+  - "帮我用 SARIMAX 拟合月度销量数据并预测未来 6 个月"
 ---
 
 # Statsmodels: Statistical Modeling and Econometrics

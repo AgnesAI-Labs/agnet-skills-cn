@@ -22,11 +22,12 @@ tags:
 examples:
   - Use memos for this task
   - Help me apply memos to my current project
-name_zh: Memos 笔记
-description_zh: 基于单文件 SQLite 的自托管轻量 Markdown 闪念笔记服务，支持 Docker 部署、标签检索及通过 REST API 写入。
+name_zh: "Memos 笔记服务"
+description_zh: >-
+  Memos 自托管笔记服务的部署与使用，基于 SQLite 存储的短笔记时间线，支持标签、搜索、REST API，可用 Docker 部署并用脚本读写笔记。
 examples_zh:
-  - 使用 Memos 完成此任务
-  - 帮我将 Memos 应用到当前项目中
+  - "用 Docker 部署一个 Memos 服务并创建第一个用户和访问令牌"
+  - "写个脚本把每天的总结发布到 Memos 并支持按标签搜索"
 ---
 
 # Memos — a self-hosted timeline of short Markdown notes

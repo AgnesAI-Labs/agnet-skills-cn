@@ -21,13 +21,12 @@ tags:
 examples:
   - Use spiderfoot for this task
   - Help me apply spiderfoot to my current project
-name_zh: 蜘蛛足
+name_zh: "SpiderFoot OSINT 情报"
 description_zh: >-
-  SpiderFoot 是一款开源 OSINT 自动化工具，其 200 多个模块可分析来自公共来源的域、IP
-  地址、电子邮件地址、用户名或名称。使用场合：对目标运行自动 OSINT 调查、关联多个来源的数据、构建威胁情报配置文件或映射实体之间的连接。
+  SpiderFoot 是开源 OSINT 自动化工具，内置 200 多个模块，从 DNS、Whois、证书透明日志、威胁情报等公开来源对域名、IP、邮箱或用户名做画像和关联分析。
 examples_zh:
-  - 使用 Spiderfoot 执行此任务
-  - 帮助我将spiderfoot应用到我当前的项目中
+  - "用 SpiderFoot 对自有域名做一次被动信息收集扫描"
+  - "用 SpiderFoot 命令行对目标 IP 做 OSINT 画像并解析 JSON 结果"
 ---
 
 # SpiderFoot

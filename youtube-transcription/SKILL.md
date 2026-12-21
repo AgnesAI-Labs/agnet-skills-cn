@@ -20,11 +20,12 @@ tags:
 examples:
   - Use youtube transcription for this task
   - Help me apply youtube transcription to my current project
-name_zh: YouTube 字幕提取
-description_zh: 结合 OpenAI Whisper 与 yt-dlp 将 YouTube 视频语音转录为文本，生成 SRT/VTT 字幕并提取口播内容。
+name_zh: "YouTube 视频转写"
+description_zh: >-
+  使用 OpenAI Whisper 和 yt-dlp 下载 YouTube 音频并转写为文本，支持 txt、srt、vtt、json 等输出格式，可按精度与速度选择模型，适合提取视频口播内容或生成字幕。
 examples_zh:
-  - 使用 YouTube 转录完成此任务
-  - 帮我将 YouTube 转录应用到当前项目
+  - "把这个 YouTube 视频转成带时间戳的 SRT 字幕"
+  - "下载这段讲座的音频，用 Whisper 转写成文字稿"
 ---
 
 # YouTube Video Transcription

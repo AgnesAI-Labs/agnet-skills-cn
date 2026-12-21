@@ -23,14 +23,12 @@ tags:
 examples:
   - Use understand diff for this task
   - Help me apply understand diff to my current project
-name_zh: 了解差异
+name_zh: "代码变更影响分析"
 description_zh: >-
-  使用 Understanding-Anything
-  插件构建的知识图来计算出分支、拉取请求或未提交的变更涉及哪些内容以及谁依赖于它，然后将覆盖文件写入其仪表板突出显示的内容。当有人说“此差异会影响什么”、“查看此
-  PR 的影响”、“此更改可能会破坏什么”、“我应该进行哪些测试”时使用
+  借助 Understand-Anything 知识图谱分析分支、PR 或未提交改动涉及哪些节点以及谁依赖它们，评估风险等级并生成仪表板高亮的差异叠加文件和影响说明。
 examples_zh:
-  - 使用了解差异来完成此任务
-  - 帮助我将理解差异应用到我当前的项目中
+  - "分析这个 PR 的改动会影响哪些模块，该跑哪些测试"
+  - "帮我看下这个分支的改动风险，输出一份影响评估说明"
 ---
 
 # /understand-diff: Impact of a Change with Understand-Anything

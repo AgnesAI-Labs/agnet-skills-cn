@@ -20,13 +20,12 @@ tags:
 examples:
   - Use recharts for this task
   - Help me apply recharts to my current project
-name_zh: 重新图表
+name_zh: "Recharts 图表组件"
 description_zh: >-
-  Recharts 是 React 的可组合图表库，可呈现响应式 SVG 图表。当用户要求使用 Recharts
-  组件库创建折线图、条形图、面积图、饼图或组合仪表板可视化效果时使用。
+  基于 React 的可组合图表库，用组件树方式渲染响应式 SVG 图表，支持折线图、柱状图、面积图、饼图、散点图和混合图表。
 examples_zh:
-  - 使用重新图表执行此任务
-  - 帮助我将重新图表应用到我当前的项目
+  - "用 Recharts 画一个实际营收对比目标的柱状图，并加一条目标线"
+  - "这个 Recharts 图表的 tooltip 太丑，帮我自定义样式"
 ---
 
 # Recharts — React Charting Library

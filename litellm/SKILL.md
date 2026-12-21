@@ -23,11 +23,12 @@ tags:
 examples:
   - Use litellm for this task
   - Help me apply litellm to my current project
-name_zh: LiteLLM 代理
-description_zh: 开源 Python SDK 与自托管 LLM 网关，通过统一的 OpenAI 兼容 API 调用 100+ 模型并支持负载均衡。
+name_zh: "LiteLLM 模型网关"
+description_zh: >-
+  LiteLLM 是 Python SDK 和自托管代理，用统一的 OpenAI 兼容接口调用 100 多家大语言模型提供商，支持模型路由与负载均衡、回退、虚拟密钥、预算控制和花费统计。
 examples_zh:
-  - 使用 LiteLLM 完成此任务
-  - 帮我将 LiteLLM 应用到当前项目中
+  - "用 LiteLLM 写一个调用函数，主用 Claude，失败时自动回退到 GPT"
+  - "搭一个 LiteLLM 代理网关，给团队分配虚拟密钥并设置每月预算"
 ---
 
 # LiteLLM

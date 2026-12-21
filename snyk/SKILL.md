@@ -21,13 +21,12 @@ tags:
 examples:
   - Use snyk for this task
   - Help me apply snyk to my current project
-name_zh: 斯尼克
+name_zh: "Snyk 安全漏洞扫描"
 description_zh: >-
-  Snyk 是一款开发人员安全扫描器，可查找开源依赖项、容器映像、基础设施即代码文件和源代码中的已知漏洞。当用户要求扫描漏洞、审核 npm 或 pip
-  包、检查 Docker 映像中的 CVE、扫描 Terraform 或 Kubernetes 文件或向 CI/CD 添加安全门时使用。
+  开发者安全扫描工具，检测开源依赖、容器镜像、基础设施即代码文件和源码中的已知漏洞，可接入 CI/CD 作为安全门禁并持续监控。
 examples_zh:
-  - 使用 snyk 执行此任务
-  - 帮助我将 snyk 应用到我当前的项目中
+  - "扫描一下这个项目的 npm 依赖有没有已知漏洞"
+  - "在 GitHub Actions 里用 Snyk 给 Docker 镜像加一道安全门禁"
 ---
 
 # Snyk

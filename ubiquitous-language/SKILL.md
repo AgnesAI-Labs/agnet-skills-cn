@@ -25,13 +25,12 @@ tags:
 examples:
   - Use ubiquitous language for this task
   - Help me apply ubiquitous language to my current project
-name_zh: 普遍语言
+name_zh: "统一领域语言词典"
 description_zh: >-
-  根据团队所说的内容和代码命名的内容，构建并维护一种通用语言，即来自领域驱动设计的共享领域术语表。当有人说“定义我们的领域术语”、“构建词汇表”、“我们使用三个单词来表示同一件事”、“我们预订的实际含义是什么”、“创建一种普遍存在的语言”或开始
-  D 时使用
+  基于领域驱动设计构建并维护团队统一语言词典，从对话、文档和代码中收集候选术语、消除同义词和歧义、撰写带示例的定义并生成术语表文件。
 examples_zh:
-  - 使用通用语言来完成此任务
-  - 帮助我将通用语言应用到我当前的项目中
+  - "我们团队对预约这件事用了 booking、appointment 好几个词，帮我统一并整理成领域术语表"
+  - "帮我梳理这个系统的核心领域概念，写一份包含定义和待确认问题的统一语言文档"
 ---
 
 # Ubiquitous Language

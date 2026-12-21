@@ -19,11 +19,12 @@ tags:
 examples:
   - Use javascript testing patterns for this task
   - Help me apply javascript testing patterns to my current project
-name_zh: JS/TS 测试模式
-description_zh: 使用 Jest、Vitest 与 Testing Library 落地单测、集成测试与 E2E 测试，覆盖 Mock、Fixture 与 TDD。
+name_zh: "JavaScript 测试模式"
+description_zh: >-
+  使用 Jest、Vitest 和 Testing Library 实现单元测试、集成测试和端到端测试，涵盖 Mock、夹具和 TDD/BDD 工作流。
 examples_zh:
-  - 使用 JS/TS 测试模式处理此任务
-  - 帮我将 JS/TS 测试模式应用到当前项目
+  - "帮我给这个 React 组件补上 Testing Library 集成测试"
+  - "用 Jest 为这个异步服务写单元测试并 Mock 外部 API"
 ---
 
 # JavaScript Testing Patterns

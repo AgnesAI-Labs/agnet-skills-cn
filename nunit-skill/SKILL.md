@@ -17,11 +17,12 @@ tags:
 examples:
   - Use nunit skill for this task
   - Help me apply nunit skill to my current project
-name_zh: NUnit 3 测试
-description_zh: 生成 C# NUnit 3 测试，涵盖 Assert.That 约束模型、参数化测试及 Moq 模拟。
+name_zh: "NUnit 3 单元测试"
+description_zh: >-
+  生成 C# 的 NUnit 3 单元测试，涵盖 Assert.That 约束模型、参数化测试、setup/teardown 生命周期以及 Moq 模拟。
 examples_zh:
-  - 请使用 NUnit 3 测试完成此任务
-  - 帮我将 NUnit 3 测试应用到当前项目中
+  - "给这个 C# 服务类写一套 NUnit 3 单元测试，用 Assert.That 约束断言。"
+  - "用 Moq 模拟依赖仓库，为订单处理逻辑写参数化测试。"
 ---
 
 # NUnit 3 Testing Skill

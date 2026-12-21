@@ -16,11 +16,12 @@ tags:
 examples:
   - Use provider actions for this task
   - Help me apply provider actions to my current project
-name_zh: Provider生命周期动作
-description_zh: 使用Terraform Plugin Framework实现Provider生命周期事件前后的命令式操作。
+name_zh: "Terraform Provider Actions 开发"
+description_zh: >-
+  使用 Terraform Plugin Framework 实现 Provider Actions，在创建、更新、销毁等生命周期事件前后执行命令式操作，涵盖 Action schema 定义、进度上报、超时与错误处理。
 examples_zh:
-  - 使用 Provider 生命周期动作完成此任务
-  - 帮我在当前项目中实现 Terraform Provider 动作
+  - "帮我在 Terraform provider 里新增一个创建前执行的 Action 并定义 schema"
+  - "这个 provider action 报错超时，帮我检查调用方法和超时处理"
 ---
 
 # Terraform Provider Actions Implementation Guide

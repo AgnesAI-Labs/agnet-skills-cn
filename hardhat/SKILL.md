@@ -21,13 +21,12 @@ tags:
 examples:
   - Use hardhat for this task
   - Help me apply hardhat to my current project
-name_zh: 安全帽
+name_zh: "Hardhat 智能合约开发"
 description_zh: >-
-  Hardhat 3 是以太坊智能合约的开发环境：它编译 Solidity，在内置模拟链上运行测试，使用 Ignition
-  进行部署并在区块浏览器上进行验证。当用户要求设置 Solidity 项目、测试或部署智能合约、分叉主网或检查 Gas 和覆盖范围时使用。
+  Hardhat 3 是以太坊智能合约开发环境，可编译 Solidity、在内置模拟链上测试、用 Ignition 部署并在区块浏览器验证，支持主网分叉、gas 与覆盖率检查。
 examples_zh:
-  - 使用安全帽执行此任务
-  - 帮助我将安全帽应用到我当前的项目中
+  - "用 Hardhat 初始化 Solidity 项目并测试我的 ERC-20 合约"
+  - "把合约部署到 Sepolia 并在 Etherscan 上验证"
 ---
 
 # Hardhat

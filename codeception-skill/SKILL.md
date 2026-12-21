@@ -17,11 +17,12 @@ tags:
 examples:
   - Use codeception skill for this task
   - Help me apply codeception skill to my current project
-name_zh: Codecept 测试
-description_zh: 生成覆盖验收、功能与单元测试的 PHP Codeception BDD 风格测试（Actor 模式）。
+name_zh: "Codeception 测试"
+description_zh: >-
+  生成 PHP 的 Codeception 测试，覆盖验收、功能和单元测试，采用 BDD 风格和 Actor 模式，支持 Cest、Page Objects 及 TestMu AI 云测试配置。
 examples_zh:
-  - 请使用 Codeception 测试完成此任务
-  - 帮我将 Codeception 测试应用到当前项目中
+  - "用 Codeception 给登录流程写一个 Cest 验收测试"
+  - "给这个 Codeception 项目配置 acceptance.suite.yml 并接上云端 WebDriver"
 ---
 
 # Codeception Testing Skill

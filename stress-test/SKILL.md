@@ -15,11 +15,12 @@ tags:
 examples:
   - Use stress test for this task
   - Help me apply stress test to my current project
-name_zh: 假设压力测试
-description_zh: 对建立在未经验证假设（如爆发式增长模型或长周期试点）上的计划进行全面抗压测试。
+name_zh: "假设压力测试"
+description_zh: >-
+  针对建立在未经检验假设上的商业计划做压力测试，涵盖收入预测、市场规模、竞争壁垒、招聘速度和客户留存，逐步隔离假设、寻找反证、推演下行情景并计算敏感性，给出对冲建议。
 examples_zh:
-  - 使用假设压力测试完成此任务
-  - 帮我对当前项目计划的关键假设进行压力测试
+  - "我的收入模型假设三年翻五倍，帮我做一次假设压力测试"
+  - "帮我推演一下如果获客成本翻倍，这个商业计划的现金流会怎样"
 ---
 
 # /executive-mentor:stress-test — Business Assumption Stress Testing

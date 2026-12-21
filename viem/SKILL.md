@@ -21,11 +21,12 @@ tags:
 examples:
   - Use viem for this task
   - Help me apply viem to my current project
-name_zh: Viem 以太坊库
-description_zh: 使用类型安全的 TypeScript 以太坊库 Viem 读取链上数据、调用或模拟智能合约、发送交易、监听事件及解析 ENS。
+name_zh: "Viem 以太坊库"
+description_zh: >-
+  在 TypeScript 中用类型安全的 Viem 库读取区块链数据、发送交易和调用智能合约，支持 ABI 类型推断、ENS 解析、事件监听、multicall 批量读取以及从 ethers.js 迁移。
 examples_zh:
-  - 使用 viem 完成此任务
-  - 帮我将 viem 应用到当前项目
+  - "用 Viem 查一下这个钱包地址的 USDC 余额，顺便读下合约的 decimals"
+  - "在 Sepolia 上用 Viem 发送一笔 ERC-20 转账，发送前先模拟校验"
 ---
 
 # Viem — Type-Safe Ethereum Interactions for TypeScript

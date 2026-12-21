@@ -23,14 +23,12 @@ tags:
 examples:
   - Use pipedream for this task
   - Help me apply pipedream to my current project
-name_zh: 白日梦
+name_zh: "Pipedream 工作流"
 description_zh: >-
-  Pipedream 是一个以开发人员为中心的集成平台：从 Node.js 或 Python 代码步骤构建事件驱动的工作流程，并为 3,000
-  多个应用程序托管 OAuth。其工作流程产品于 2027 年 3 月 31 日关闭，因此该技能涵盖维护或导出现有工作流程以及迁移到 Pipedream
-  Connect（托管身份验证、MCP 服务器）。当用户询问时使用
+  Pipedream 是面向开发者的集成平台，用 Node.js 或 Python 代码步骤和管理式 OAuth 构建事件驱动工作流。其 Workflows 产品将于 2027 年 3 月停服，技能侧重维护或导出既有工作流，并迁移到 Pipedream Connect 的托管认证与 MCP 服务器。
 examples_zh:
-  - 使用 Pipedream 执行此任务
-  - 帮助我将 Pipedream 应用到我当前的项目中
+  - "我的 Pipedream 工作流重复发送 Slack 告警，帮我排查"
+  - "Pipedream Workflows 停服前我们该怎么导出迁移？"
 ---
 
 # Pipedream — Developer-First Workflow Automation

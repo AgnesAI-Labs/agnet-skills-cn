@@ -15,11 +15,12 @@ tags:
 examples:
   - Use expert panel for this task
   - Help me apply expert panel to my current project
-name_zh: 多领域专家会诊
-description_zh: 组建 2-3 位互补领域的专家角色协同分析复杂议题，从多维专业视角交叉探讨。
+name_zh: "多领域专家会诊"
+description_zh: >-
+  组织 2 到 3 位互补领域的专家协作分析同一问题，经过独立分析、观点交叉和综合，输出整合后的建议。
 examples_zh:
-  - 使用多领域专家会诊完成此任务
-  - 帮我将多领域专家会诊应用到当前项目
+  - "请组织产品、技术和法律三位专家一起评估这个新功能的可行性"
+  - "从增长和数据两个角度会诊我们的留存下降问题，给出综合建议"
 ---
 
 # Expert Panel

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use vinxi for this task
   - Help me apply vinxi to my current project
-name_zh: Vinxi 全栈框架
-description_zh: 基于 Vite 和 Nitro 的全栈 JavaScript SDK，用于维护现有 Vinxi 应用，配置各类路由、createApp 及 CLI。
+name_zh: "Vinxi 全栈框架"
+description_zh: >-
+  Vinxi 是构建在 Vite 和 Nitro 之上的 JavaScript SDK，通过 static、http、spa、client 等路由器组合全栈应用和元框架，适合维护已有 Vinxi 项目或排查其配置。
 examples_zh:
-  - 使用 vinxi 完成此任务
-  - 帮我将 vinxi 应用到当前项目
+  - "这个老项目还在用 SolidStart 1.x 和 Vinxi，帮我理清 app.config.ts 里的路由配置"
+  - "用 Vinxi 配一个带 API 路由和 SSR 的 React 应用"
 ---
 
 # Vinxi — Full-Stack JavaScript SDK

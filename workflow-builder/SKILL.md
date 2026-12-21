@@ -17,11 +17,12 @@ tags:
 examples:
   - Use workflow builder for this task
   - Help me apply workflow builder to my current project
-name_zh: 工作流脚本构建
-description_zh: 收集需求、生成脚手架并校验 .claude/workflows/ 下的扇出、流水线或评审团子 Agent 脚本。
+name_zh: "Claude Code 工作流脚本"
+description_zh: >-
+  编写和运行 Claude Code Workflow 工具脚本（.claude/workflows 下的 .js 文件），实现子智能体并行分发、流水线、循环和评审团模式，含意图收集、脚手架与校验。
 examples_zh:
-  - 使用工作流脚本构建处理此任务
-  - 帮我将工作流脚本构建应用到当前项目中
+  - "写一个 Workflow 脚本，把代码审查任务并行分发给 4 个子智能体"
+  - "用 judge-panel 模式让多个子智能体评审方案后汇总结果"
 ---
 
 # Workflow Builder

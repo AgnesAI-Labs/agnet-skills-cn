@@ -19,11 +19,12 @@ tags:
 examples:
   - Use livekit for this task
   - Help me apply livekit to my current project
-name_zh: LiveKit 音视频
-description_zh: 基于 LiveKit SDK 构建实时音视频应用，实现 WebRTC 房间、视频会议、直播推流与屏幕共享功能。
+name_zh: "LiveKit 实时音视频"
+description_zh: >-
+  使用 LiveKit 构建实时音视频应用，支持 WebRTC 房间、视频会议、直播、屏幕共享、SIP 电话桥接以及基于 Agents 框架的语音 AI 智能体。
 examples_zh:
-  - 使用 LiveKit 完成此任务
-  - 帮我将 LiveKit 应用到当前项目中
+  - "用 LiveKit Agents 做一个能接电话预约牙科的门店语音助手"
+  - "给我们的 React 应用加上 LiveKit 视频通话房间和屏幕共享"
 ---
 
 # LiveKit — Real-Time Voice & Video Infrastructure

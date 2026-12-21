@@ -20,11 +20,12 @@ tags:
 examples:
   - Use job description for this task
   - Help me apply job description to my current project
-name_zh: 职位描述
-description_zh: 创建具有要求、职责和资格的引人注目的职位发布。当用户要求编写职位描述、创建职位发布、起草职位列表、构建角色规范、定义职位要求或撰写职位招聘广告时使用。
+name_zh: "职位描述撰写"
+description_zh: >-
+  撰写清晰有吸引力的职位描述，包含岗位职责、任职要求和公司介绍，并针对招聘搜索和包容性语言进行优化。
 examples_zh:
-  - 使用此任务的职位描述
-  - 帮助我将职位描述应用到我当前的项目中
+  - "帮我写一份高级后端工程师的职位描述"
+  - "把这个岗位的职责和要求整理成一份招聘启事"
 ---
 
 # Job Description

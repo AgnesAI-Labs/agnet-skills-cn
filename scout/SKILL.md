@@ -15,11 +15,12 @@ tags:
 examples:
   - Use scout for this task
   - Help me apply scout to my current project
-name_zh: 技能导航助手
-description_zh: 分析当前对话上下文并主动推荐最匹配的技能与子Agent，快速确定合适工具。
+name_zh: "技能导航 Scout"
+description_zh: >-
+  分析当前对话上下文，为手头任务推荐最合适的技能和子智能体，并说明推荐理由和组合使用方式，适合不确定该调用哪个工具时使用。
 examples_zh:
-  - 使用技能导航助手完成此任务
-  - 帮我将技能导航助手应用到当前项目中
+  - "我现在要做前端代码审查，应该用哪个技能或子智能体比较合适"
+  - "帮我看看当前任务适合哪些技能组合，并给出执行步骤"
 ---
 
 # Scout Agent

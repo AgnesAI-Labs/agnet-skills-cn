@@ -19,11 +19,12 @@ tags:
 examples:
   - Use markdown mermaid writing for this task
   - Help me apply markdown mermaid writing to my current project
-name_zh: 科研文档与图表编写
-description_zh: 撰写科学 Markdown 文档及工作流、时序与架构 Mermaid 图表，提供语法模板与可访问性检查。
+name_zh: "Markdown 与 Mermaid 文档"
+description_zh: >-
+  编写科学 Markdown 文档和 Mermaid 结构图，覆盖流程图、关系图、时间线和模式图，提供语法参考、模板、无障碍指引和渲染版本检查。
 examples_zh:
-  - 使用科研文档与 Mermaid 编写能力完成此任务
-  - 帮我将科研文档与 Mermaid 编写应用到当前项目中
+  - "用 Mermaid 画一个数据处理流程的时序图，写进 Markdown 文档"
+  - "把这段工作流整理成带 Mermaid 关系图的技术说明"
 ---
 
 # Markdown and Mermaid Writing

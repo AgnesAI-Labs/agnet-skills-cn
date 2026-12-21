@@ -23,14 +23,12 @@ tags:
 examples:
   - Use foundry for this task
   - Help me apply foundry to my current project
-name_zh: 代工厂
+name_zh: "Foundry 智能合约开发"
 description_zh: >-
-  Foundry 是用于以太坊智能合约开发的命令行工具包：forge 编译、测试、模糊测试和部署 Solidity 合约，cast
-  调用合约并发送交易，anvil 运行本地节点，chisel 是 Solidity REPL。当用户要求设置 Foundry 项目、编写 Solidity
-  单元或模糊测试、在测试中分叉主网、dep 时使用
+  使用 Foundry 工具链开发以太坊智能合约：forge 编译、测试、模糊测试、部署和验证，cast 调用合约与查询链上状态，anvil 启动本地节点，chisel 提供 Solidity REPL。
 examples_zh:
-  - 使用代工来完成此任务
-  - 帮助我将 Foundry 应用到我当前的项目中
+  - "用 Foundry 初始化一个 Solidity 项目，并给代币合约写单元测试和模糊测试"
+  - "在本地 anvil 节点 fork 主网，用 cast 读取某个合约的状态"
 ---
 
 # Foundry — Blazing Fast Ethereum Development Toolkit

@@ -27,11 +27,12 @@ tags:
 examples:
   - Use api designer for this task
   - Help me apply api designer to my current project
-name_zh: REST API设计器
-description_zh: 根据业务场景生成生产级REST API端点规范，合理规划资源路径、请求方式与接口结构。
+name_zh: "REST API 端点设计"
+description_zh: >-
+  根据描述的系统或业务领域生成完整的 REST API 端点规范，包含资源、HTTP 方法、请求响应结构、状态码、分页与鉴权模式，适合电商、预订、金融等各类系统。
 examples_zh:
-  - 使用REST API设计器完成此任务
-  - 帮我将REST API设计器应用到当前项目中
+  - "帮我设计一个图书借阅系统的 REST API 端点，要覆盖借书、还书和查询"
+  - "给这个电商订单系统列出完整接口，包含请求体、状态码和分页格式"
 ---
 
 # API Designer Skill

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use storybook for this task
   - Help me apply storybook to my current project
-name_zh: 故事书
+name_zh: "Storybook 组件开发"
 description_zh: >-
-  Storybook 是一个用于独立构建、记录和测试 UI 组件的研讨会。在编写组件故事 (CSF)、设置 Storybook
-  10、添加交互、可访问性或可视化测试、生成自动文档或移除旧的测试运行程序时，请使用此技能。触发词：故事书、故事、csf、播放功能、故事书测试、vite
+  Storybook 是在隔离环境中构建、记录和测试 UI 组件的工作台，覆盖 CSF 组件故事编写、Storybook 10 配置、交互测试、无障碍检查、视觉回归测试和自动文档生成。
 examples_zh:
-  - 使用故事书完成此任务
-  - 帮助我将故事书应用到我当前的项目中
+  - "帮我给这个 React + Vite 组件库搭建 Storybook 并写组件故事"
+  - "把现有的 stories 接入测试，在 CI 里跑交互和无障碍检查"
 ---
 
 # Storybook

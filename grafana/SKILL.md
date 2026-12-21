@@ -21,13 +21,12 @@ tags:
 examples:
   - Use grafana for this task
   - Help me apply grafana to my current project
-name_zh: 格拉法纳
+name_zh: "Grafana 可视化平台"
 description_zh: >-
-  Grafana 是一个开源可视化和仪表板平台，可连接到数十个数据源，包括 Prometheus、PostgreSQL、ClickHouse 和
-  Elasticsearch。它允许您构建带有面板的交互式仪表板，设置警报规则，并通过 JSON 仪表板定义和配置配置以代码形式管理所有内容。
+  Grafana 是开源可视化与仪表板平台，可连接 Prometheus、PostgreSQL、ClickHouse、Elasticsearch 等数据源，构建面板和告警规则，并通过 JSON 与 YAML 配置以代码方式管理。
 examples_zh:
-  - 使用 grafana 执行此任务
-  - 帮我将grafana应用到我当前的项目中
+  - "用 Docker 起一个 Grafana，接入 Prometheus 并配置错误率告警。"
+  - "把我在界面上建好的仪表板导出成 JSON 放进 git 管理。"
 ---
 
 # Grafana

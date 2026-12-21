@@ -20,13 +20,12 @@ tags:
 examples:
   - Use gptzero for this task
   - Help me apply gptzero to my current project
-name_zh: gptzero
+name_zh: "GPTZero AI 内容检测"
 description_zh: >-
-  集成了用于 AI 内容检测的 GPTZero API：一个托管检测器，可将文本分类为人类编写的、AI 生成的或混合的，并具有每个句子的概率分数 -
-  文本扫描、文件上传、批处理。使用场合：程序化人工智能内容扫描、学术诚信工具、内容审核管道。
+  接入 GPTZero API 检测文本是人工、AI 生成还是混合内容，提供逐句概率分数，支持单文本分析、文件上传和批量处理。
 examples_zh:
-  - 使用 gptzero 执行此任务
-  - 帮助我将 gptzero 应用到我当前的项目中
+  - "用 GPTZero API 检测这篇学生作文，看看哪些句子疑似 AI 生成。"
+  - "批量扫描这批稿件，把 AI 生成概率高的段落标出来。"
 ---
 
 # GPTZero API Integration

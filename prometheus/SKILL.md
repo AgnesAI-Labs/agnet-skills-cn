@@ -24,13 +24,12 @@ tags:
 examples:
   - Use prometheus for this task
   - Help me apply prometheus to my current project
-name_zh: 普罗米修斯
+name_zh: "Prometheus 监控与 PromQL"
 description_zh: >-
-  Prometheus 是一个开源监控服务器，它通过 HTTP 从您的服务中抓取指标，将其存储为时间序列，并评估 PromQL 查询和警报规则。使用此技能编写
-  prometheus.yml 抓取配置和服务发现、添加记录和警报规则、使用 promtool 验证它们、单元测试警报、查询 HTTP AP
+  Prometheus 开源监控服务器技能，涵盖抓取配置与服务发现、recording 与告警规则编写、用 promtool 校验和单元测试告警、HTTP 查询 API 以及数据保留设置。
 examples_zh:
-  - 使用 prometheus 执行此任务
-  - 帮我将prometheus应用到我当前的项目中
+  - "帮我写一条 PromQL 查询过去 5 分钟的错误率并配成告警规则"
+  - "用 promtool 校验我的 Prometheus 配置并给告警规则写单元测试"
 ---
 
 # Prometheus — metrics collection, PromQL and alerting rules

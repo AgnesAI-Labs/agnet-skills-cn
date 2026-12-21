@@ -22,13 +22,12 @@ tags:
 examples:
   - Use algo trading for this task
   - Help me apply algo trading to my current project
-name_zh: 算法交易
+name_zh: "算法交易系统开发"
 description_zh: >-
-  构建算法交易系统——回溯测试、策略开发、实时执行和风险管理。当任务涉及回测交易策略、连接交易所 API（Binance、Alpaca、Interactive
-  Brokers）、实施技术指标、投资组合优化、订单执行、风险管理规则、市场数据处理时使用
+  构建算法交易系统，覆盖行情数据接入、策略开发、含手续费与滑点的回测、仓位与风控规则以及通过交易所 API 实盘执行，支持加密货币和传统市场。
 examples_zh:
-  - 使用算法交易来完成此任务
-  - 帮助我将算法交易应用到我当前的项目中
+  - "帮我用 CCXT 写一个加密货币动量策略，并完成包含手续费和滑点的回测"
+  - "搭一个带止损和仓位限制的实盘交易机器人，先跑模拟盘验证"
 ---
 
 # Algorithmic Trading

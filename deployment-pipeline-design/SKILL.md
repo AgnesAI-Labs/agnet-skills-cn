@@ -19,11 +19,12 @@ tags:
 examples:
   - Use deployment pipeline design for this task
   - Help me apply deployment pipeline design to my current project
-name_zh: 部署流水线设计
-description_zh: 设计带审批门禁、安全检查与发布编排的多阶段 CI/CD 流水线，支持零停机部署与金丝雀灰度发布。
+name_zh: "部署流水线设计"
+description_zh: >-
+  设计带审批门禁、安全检查和多环境晋升流程的多阶段 CI/CD 流水线，覆盖零停机部署、金丝雀发布、蓝绿部署以及流水线门禁失败排查。
 examples_zh:
-  - 使用部署流水线设计处理此任务
-  - 帮我将部署流水线设计应用到当前项目
+  - "帮我设计一条从测试到生产的 CI/CD 流水线，带审批和灰度发布。"
+  - "我们的金丝雀发布一直没有晋升到 100%，帮我排查流水线配置。"
 ---
 
 # Deployment Pipeline Design

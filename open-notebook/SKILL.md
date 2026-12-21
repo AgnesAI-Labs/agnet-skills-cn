@@ -19,11 +19,12 @@ tags:
 examples:
   - Use open notebook for this task
   - Help me apply open notebook to my current project
-name_zh: 开源科研笔记本
-description_zh: 自托管 Open Notebook（NotebookLM 替代品），支持多格式资料摄入、引文问答与播客生成。
+name_zh: "Open Notebook 科研笔记本"
+description_zh: >-
+  管理自托管的 Open Notebook 研究平台，支持导入 PDF、网页、音视频和 Office 文档，提供带引用的文档问答、文本与向量搜索、笔记、转换和播客生成。
 examples_zh:
-  - 使用 open notebook 完成此任务
-  - 帮我将 open notebook 应用到当前项目中
+  - "帮我把这几篇 PDF 论文和网页导入 Open Notebook，做成一个研究笔记本。"
+  - "配置 Open Notebook 使用本地 Ollama 模型，并生成一期双人播客。"
 ---
 
 # Open Notebook

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use change management for this task
   - Help me apply change management to my current project
-name_zh: 组织变革管理
-description_zh: 规划组织重组、业务转型、工具切换、高管变动或产品下线，结合ADKAR模型提供沟通模板与阻力应对。
+name_zh: "组织变革管理"
+description_zh: >-
+  用 ADKAR 模型规划重组、战略转型、工具切换、领导层变动或产品下线，提供沟通模板和阻力应对策略。
 examples_zh:
-  - 使用组织变革管理完成此任务
-  - 帮我为当前项目的业务或组织变革制定落地方案
+  - "下个月公司要换成新的 CRM，帮我制定一套变革沟通计划"
+  - "团队要重组并拆分小组，用 ADKAR 模型帮我评估员工的阻力点"
 ---
 
 # Change Management Playbook

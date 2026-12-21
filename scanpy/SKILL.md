@@ -18,11 +18,12 @@ tags:
 examples:
   - Use scanpy for this task
   - Help me apply scanpy to my current project
-name_zh: Scanpy单细胞分析
-description_zh: 执行Scanpy单细胞RNA-seq质控、归一化、高变基因筛选、PCA/UMAP降维、聚类、标记基因排序、拟批量处理及RDS转h5ad。
+name_zh: "Scanpy 单细胞分析"
+description_zh: >-
+  使用 Scanpy 完成单细胞 RNA-seq 分析，包括质控、归一化、高变基因筛选、降维、聚类、标记基因排序、可视化以及 Seurat 对象转 h5ad。
 examples_zh:
-  - 在这个任务中使用 scanpy
-  - 帮我将 scanpy 应用到当前项目中
+  - "用 Scanpy 对这份单细胞数据做质控、PCA 和 Leiden 聚类"
+  - "把这个 Seurat 的 RDS 文件转成 h5ad 并跑 UMAP 可视化"
 ---
 
 # Scanpy: Single-Cell Analysis

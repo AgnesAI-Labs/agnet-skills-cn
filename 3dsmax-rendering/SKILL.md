@@ -22,13 +22,12 @@ tags:
 examples:
   - Use 3dsmax rendering for this task
   - Help me apply 3dsmax rendering to my current project
-name_zh: 3dsmax 渲染
+name_zh: "3ds Max 渲染配置"
 description_zh: >-
-  使用 V-Ray 和 Corona 渲染器在 Autodesk 3ds Max
-  中编写和配置生产渲染：输出大小和文件、渲染元素、去噪、灯光混合、批处理和命令行渲染以及网络渲染。当用户要求设置生产渲染、批量渲染多个摄像机、从命令行或在渲染上渲染时使用
+  在 Autodesk 3ds Max 中脚本化配置 V-Ray 与 Corona 的生产渲染，包括输出尺寸与文件、渲染元素、降噪、灯光混合、多相机批量渲染、命令行渲染和网络渲染。适合建筑可视化与产品渲染的出图流程优化。
 examples_zh:
-  - 使用 3dsmax 渲染执行此任务
-  - 帮助我将 3dsmax 渲染应用到我当前的项目
+  - "把场景里所有相机排进一个 4K 批量渲染任务，今晚通宵出图"
+  - "用 3dsmaxcmd 从命令行渲染漫游动画，并加上降噪通道"
 ---
 
 # 3ds Max Rendering

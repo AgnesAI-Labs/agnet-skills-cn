@@ -20,11 +20,12 @@ tags:
 examples:
   - Use procurement optimizer for this task
   - Help me apply procurement optimizer to my current project
-name_zh: 采购支出优化
-description_zh: 削减软件与供应商开支：开展SaaS审计、品类支出审查、压缩采购周期及整合供应商。
+name_zh: "采购支出优化"
+description_zh: >-
+  面向软件和供应商支出的优化分析，包括 SaaS 工具审计、按 UNSPSC 分类梳理支出、采购周期瓶颈分析和风险均衡的供应商整合建议，帮助判断该砍哪些工具、钱花在哪里。
 examples_zh:
-  - 使用采购支出优化完成此任务
-  - 帮我审计当前项目的软件与供应商采购成本
+  - "帮我审计一下公司所有 SaaS 订阅，找出功能重复可以砍掉的工具"
+  - "梳理今年采购支出分类，看看哪些品类占了 80% 的成本"
 ---
 
 # Procurement Optimizer — Spend Categorization + Supplier Rationalization

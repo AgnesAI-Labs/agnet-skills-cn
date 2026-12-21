@@ -22,13 +22,12 @@ tags:
 examples:
   - Use e2b for this task
   - Help me apply e2b to my current project
-name_zh: e2b
+name_zh: "E2B 代码执行沙箱"
 description_zh: >-
-  E2B 是一个云平台，为 AI 代理提供安全、隔离的沙箱（具有文件系统、包管理器和互联网访问的临时 Linux VM），以安全地运行 AI
-  生成的代码。当用户希望代理执行 Python 或 JavaScript、安装包、读/写文件或运行长进程而不给主机带来风险时，或者想要
+  E2B 为 AI 智能体提供云端隔离沙箱，在临时 Linux 虚拟机里安全运行 AI 生成的 Python 或 JavaScript 代码、安装依赖和读写文件。
 examples_zh:
-  - 使用 e2b 执行此任务
-  - 帮助我将 e2b 应用到我当前的项目中
+  - "让智能体在 E2B 沙箱里分析这份 CSV 并返回 matplotlib 图表"
+  - "给 LangChain 智能体接一个 E2B 代码执行工具"
 ---
 
 # E2B — Sandboxed Code Execution for AI

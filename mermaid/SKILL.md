@@ -21,11 +21,12 @@ tags:
 examples:
   - Use mermaid for this task
   - Help me apply mermaid to my current project
-name_zh: Mermaid 图表
-description_zh: 使用纯文本语法绘制流程图、时序图、ER 图、状态图及 C4 架构图，无缝渲染于 GitHub、GitLab 及 Markdown 文档中。
+name_zh: "Mermaid 图表绘制"
+description_zh: >-
+  用 Mermaid 文本语法绘制流程图、时序图、ER 图、状态图、甘特图和架构图，可嵌入 Markdown 并在 GitHub、GitLab 等平台渲染。
 examples_zh:
-  - 使用 Mermaid 完成此任务
-  - 帮我将 Mermaid 应用到当前项目中
+  - "用 Mermaid 画一张订单支付流程的时序图放进 README"
+  - "根据这份数据库表结构生成 ER 图并导出为 SVG"
 ---
 
 # Mermaid — Diagrams as Code in Markdown

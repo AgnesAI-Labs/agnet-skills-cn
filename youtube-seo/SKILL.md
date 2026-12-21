@@ -20,13 +20,12 @@ tags:
 examples:
   - Use youtube seo for this task
   - Help me apply youtube seo to my current project
-name_zh: YouTube SEO
+name_zh: "YouTube SEO 优化"
 description_zh: >-
-  将产品演示或教程录屏转化为 2 个 YouTube 标题、带 00:00 章节的简介、X/LinkedIn 推广贴及 VideoObject
-  JSON-LD。
+  把产品演示、教程或审计录像的转录稿加工成 2 个 YouTube 标题备选、带 00:00 章节时间戳且按可搜索子步骤撰写的 Key Moments 描述、配套 X 与 LinkedIn 发布帖，并在对应博客文章中嵌入 VideoObject JSON-LD。
 examples_zh:
-  - 使用 YouTube SEO 完成此任务
-  - 帮我将 YouTube SEO 应用到当前项目中
+  - "根据这个产品演示视频的转录稿，写出两个 YouTube 标题和带章节时间戳的描述"
+  - "帮我把这个视频的 SEO 元数据写进仓库，并在对应博客文章里加上 VideoObject 结构化数据"
 ---
 
 # YouTube SEO

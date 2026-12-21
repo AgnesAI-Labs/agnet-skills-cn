@@ -15,11 +15,12 @@ tags:
 examples:
   - Use hard call for this task
   - Help me apply hard call to my current project
-name_zh: 艰难抉择框架
-description_zh: 针对全盘皆痛的艰难抉择（如裁员、降价融资或砍掉核心产品），运行10/10/10与遗憾最小化模型。
+name_zh: "艰难决策框架"
+description_zh: >-
+  面向每个选项都有代价的重大决策，如裁员、关停产品、转型或关闭业务，提供可逆性检验、10/10/10、后悔最小化、利益相关者影响映射和沟通计划等分析框架。
 examples_zh:
-  - 使用艰难抉择框架完成此任务
-  - 帮我用决策模型权衡当前项目的艰难选择
+  - "团队要裁掉 20% 的人，帮我用艰难决策框架理清思路"
+  - "是否关停一个用户喜欢但不赚钱的产品，帮我做决策分析"
 ---
 
 # /executive-mentor:hard-call — Framework for Decisions With No Good Options

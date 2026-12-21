@@ -23,14 +23,12 @@ tags:
 examples:
   - Use jellyfin for this task
   - Help me apply jellyfin to my current project
-name_zh: 水母
+name_zh: "Jellyfin 媒体服务器"
 description_zh: >-
-  Jellyfin 是一款免费的开源媒体服务器，可将个人电影、节目、音乐和书籍库流式传输到浏览器、电视和手机，并具有用于自动化的 REST
-  API。使用此技能使用 Docker Compose 部署 Jellyfin，通过 API 完成启动向导、创建 API
-  密钥、添加库、触发扫描以及从脚本中列出或搜索项目
+  Jellyfin 是免费开源的媒体服务器，可将个人电影、剧集、音乐和书籍串流到浏览器、电视和手机，并提供 REST API 用于自动化管理。
 examples_zh:
-  - 使用 jellyfin 执行此任务
-  - 帮助我将 jellyfin 应用到我当前的项目中
+  - "帮我用 Docker Compose 部署 Jellyfin 并完成初始化向导"
+  - "通过 Jellyfin API 扫描媒体库并列出缺失封面的影片"
 ---
 
 # Jellyfin — self-hosted media server for your own movies, shows and music

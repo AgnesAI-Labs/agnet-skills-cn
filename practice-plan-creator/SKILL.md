@@ -16,11 +16,12 @@ tags:
 examples:
   - Use practice plan creator for this task
   - Help me apply practice plan creator to my current project
-name_zh: 训练计划生成
-description_zh: 按运动项目、水平与时长设计专项训练课表，涵盖热身、技术练习、对抗与放松环节。
+name_zh: "运动训练计划生成"
+description_zh: >-
+  按运动项目设计训练课，根据技能水平和可用时间安排热身、技术练习、对抗赛和放松环节，并给出合理的训练节奏和进阶方案。
 examples_zh:
-  - 使用训练计划生成完成此任务
-  - 帮我将训练计划生成应用到当前项目中
+  - "帮我设计一节 90 分钟的青少年篮球训练课，包含热身和对抗练习"
+  - "给周末的足球训练安排一套适合初学者的带球和传球练习"
 ---
 
 # Practice Plan Creator

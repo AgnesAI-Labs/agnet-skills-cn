@@ -18,11 +18,12 @@ tags:
 examples:
   - Use local seo optimizer for this task
   - Help me apply local seo optimizer to my current project
-name_zh: 本地SEO优化
-description_zh: 审计并优化Google商家资料、本地排名要素、评价增速与门店页，提升本地搜索曝光。
+name_zh: "本地商家地图 SEO 优化"
+description_zh: >-
+  针对「附近」类搜索场景，审计并优化 Google Business Profile、本地地图包排名因素、评价增长、目录 NAP 一致性和地区页面。
 examples_zh:
-  - 使用本地SEO优化完成此任务
-  - 帮我将本地SEO优化应用到当前项目中
+  - "我们水管工生意在本地地图包排不到前三，该怎么优化"
+  - "整理一份评价增长和 NAP 一致性的修复清单"
 ---
 
 # Local SEO Optimizer

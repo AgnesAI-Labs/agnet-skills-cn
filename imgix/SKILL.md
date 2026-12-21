@@ -20,13 +20,12 @@ tags:
 examples:
   - Use imgix for this task
   - Help me apply imgix to my current project
-name_zh: imgix
+name_zh: "imgix 图片 CDN"
 description_zh: >-
-  使用 imgix 优化和转换图像，imgix 是由 URL 参数驱动的实时图像 CDN。在提供响应式图像、实施图像 CDN、签署图像
-  URL、添加实时转换、提取视频缩略图或通过图像交付优化 Core Web Vitals 时使用。
+  imgix 是实时的图片处理 CDN，通过 URL 参数完成裁剪、缩放、格式转换和签名，无需预处理，还支持从视频提取缩略图，适合响应式图片和优化网页性能指标。
 examples_zh:
-  - 使用 imgix 执行此任务
-  - 帮助我将 imgix 应用到我当前的项目中
+  - "用 imgix 给博客文章生成一张 1200x630 的 Open Graph 图片链接"
+  - "帮我给商品列表写一套基于 srcset 的 imgix 响应式图片代码"
 ---
 
 # imgix

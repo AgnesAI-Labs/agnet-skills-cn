@@ -20,14 +20,12 @@ tags:
 examples:
   - Use cursor ai for this task
   - Help me apply cursor ai to my current project
-name_zh: 光标 ai
+name_zh: "Cursor AI 编码"
 description_zh: >-
-  使用 Cursor（人工智能驱动的代码编辑器）构建软件。当用户要求配置 Cursor
-  规则、编写项目规则（.cursor/rules、AGENTS.md）、使用 Agent（以前称为 Composer）进行多文件编辑、集成​​ MCP
-  服务器或优化 AI 辅助编码工作流程时使用。
+  围绕 AI 代码编辑器 Cursor 配置仓库级规则（.cursor/rules、AGENTS.md）、MCP 服务器，并用 Agent 模式完成多文件修改与 AI 辅助编码工作流优化。
 examples_zh:
-  - 使用光标 ai 执行此任务
-  - 帮助我将光标ai应用到我当前的项目中
+  - "给这个仓库写一份 Cursor 规则文件，规定 API 路由的代码风格"
+  - "在 .cursor/mcp.json 里配置一个 MCP 服务器，并说明怎么让 Agent 批量改文件"
 ---
 
 # Cursor — AI-First Code Editor

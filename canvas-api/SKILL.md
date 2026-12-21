@@ -20,13 +20,12 @@ tags:
 examples:
   - Use canvas api for this task
   - Help me apply canvas api to my current project
-name_zh: 画布 api
+name_zh: "Canvas 2D 绘图 API"
 description_zh: >-
-  使用 HTML5 Canvas API 绘制 2D 图形 —
-  形状、文本、图像、渐变、转换、像素操作和离屏渲染。当任务涉及生成图像服务器端（使用节点画布）、创建图表、图像合成、水印或基于浏览器的绘图应用程序时使用。
+  使用 HTML5 Canvas API 绘制二维图形，涵盖形状、文字、图片、渐变、变换和像素操作，并支持在 Node.js 中用 node-canvas 服务端生成图片、图表、水印和合成图像。
 examples_zh:
-  - 使用 canvas api 执行此任务
-  - 帮助我将canvas api应用到我当前的项目中
+  - "用 Canvas API 在 Node.js 里给一批图片批量加文字水印"
+  - "帮我在浏览器里用 Canvas 画一个带渐变和坐标轴的柱状图"
 ---
 
 # Canvas API

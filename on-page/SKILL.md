@@ -17,11 +17,12 @@ tags:
 examples:
   - Use on page for this task
   - Help me apply on page to my current project
-name_zh: 站内页面 SEO
-description_zh: 执行快速技术与站内 SEO 检查并落地结构修复，涵盖 SSR HTML、可索引性、标题、H1、问答 H2、表格及 AI 引用就绪度。
+name_zh: "站内页面 SEO 检查"
+description_zh: >-
+  对单个页面或模板做技术与站内 SEO 快速审计，并直接落地结构修复，包括 SSR HTML、可索引性、标题、H1、导语、问答式 H2 和 HTML 表格。
 examples_zh:
-  - 使用站内页面 SEO 完成此任务
-  - 帮我将站内页面 SEO 应用到当前项目中
+  - "帮我检查一下这个产品页的站内 SEO，把标题和 H1 结构改对。"
+  - "这个 MDX 博客文章的 SSR 和可索引性有问题吗？直接帮我修。"
 ---
 
 # On-page & technical SEO check

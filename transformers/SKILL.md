@@ -16,13 +16,12 @@ tags:
 examples:
   - Use transformers for this task
   - Help me apply transformers to my current project
-name_zh: Transformers
+name_zh: "Hugging Face Transformers"
 description_zh: >-
-  利用Hugging Face
-  Transformers加载Hub模型、运行pipeline推理、文本生成及Trainer微调，覆盖NLP、视觉、音频与多模态任务。
+  使用 Hugging Face Transformers 加载 Hub 预训练模型，运行 pipeline 推理、文本生成以及基于 Trainer 的微调，覆盖 NLP、视觉、音频和多模态任务，适用于 AutoModel、tokenizer、生成配置和 TrainingArguments 相关开发。
 examples_zh:
-  - 在这个任务中使用 transformers
-  - 帮我将 transformers 应用到当前项目中
+  - "用 Transformers 的 pipeline 对这批中文评论做情感分类"
+  - "用 Trainer 在自己的数据集上微调一个文本分类模型，并配置 TrainingArguments"
 ---
 
 # Transformers

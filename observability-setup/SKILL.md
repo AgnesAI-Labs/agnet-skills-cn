@@ -22,11 +22,12 @@ tags:
 examples:
   - Use observability setup for this task
   - Help me apply observability setup to my current project
-name_zh: 微服务可观测性
-description_zh: 搭建微服务端到端可观测性体系，涵盖 OpenTelemetry 埋点、Collector 配置、分布式链路追踪及 Grafana LGTM 栈。
+name_zh: "微服务可观测性搭建"
+description_zh: >-
+  为微服务搭建端到端可观测性，使用 OpenTelemetry 埋点采集追踪、指标和结构化日志，并部署 Grafana LGTM 栈配置仪表板与告警规则。
 examples_zh:
-  - 使用可观测性配置处理此任务
-  - 帮我将可观测性配置应用到当前项目中
+  - "给这个 Express 微服务接入 OpenTelemetry，把链路追踪发到 Tempo。"
+  - "在本地用 Docker 起一套 Grafana、Loki、Tempo、Mimir 做开发环境。"
 ---
 
 # Observability Setup

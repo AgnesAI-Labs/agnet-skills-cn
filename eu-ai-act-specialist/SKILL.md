@@ -20,11 +20,12 @@ tags:
 examples:
   - Use eu ai act specialist for this task
   - Help me apply eu ai act specialist to my current project
-name_zh: 欧盟 AI 法案合规
-description_zh: 依据 EU AI Act（法规 2024/1689）判定 AI 系统风险等级、规划第 43 条合格评定路径及附件 IV 文件并列出各方义务。
+name_zh: "欧盟 AI 法案合规"
+description_zh: >-
+  依据欧盟 AI 法案（Regulation 2024/1689）对 AI 系统做风险分级、规划第 43 条合格评定路径与 Annex IV 技术文档，并按角色列出合规义务。
 examples_zh:
-  - 使用欧盟 AI 法案合规完成此任务
-  - 帮我将欧盟 AI 法案合规应用到当前项目
+  - "判断我们这个招聘筛选 AI 系统属于欧盟 AI 法案的哪个风险等级"
+  - "帮高风险系统准备 Annex IV 技术文档清单和各角色义务对照表"
 ---
 
 # EU AI Act Compliance Specialist

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use update swiftui apis for this task
   - Help me apply update swiftui apis to my current project
-name_zh: SwiftUI接口更新
-description_zh: 扫描苹果 SwiftUI 官方文档中的废弃 API，并借助 Sosumi MCP 将最新替代方案同步至 SwiftUI 专家技能。
+name_zh: "SwiftUI API 弃用更新"
+description_zh: >-
+  通过 Sosumi MCP 扫描 Apple 官方 SwiftUI 文档，找出已弃用 API 及现代替代写法，并更新 SwiftUI Expert 技能中的 latest-apis.md 参考文件。
 examples_zh:
-  - 使用更新 SwiftUI API 完成此任务
-  - 帮我将更新 SwiftUI API 应用到当前项目中
+  - "扫描一下 Apple 文档，看看 iOS 新版本有哪些 SwiftUI API 被弃用了"
+  - "帮我检查 SwiftUI 技能里的 latest-apis.md 有没有过时，并更新到最新"
 ---
 
 # Update SwiftUI APIs

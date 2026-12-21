@@ -22,14 +22,12 @@ tags:
 examples:
   - Use dlt for this task
   - Help me apply dlt to my current project
-name_zh: dlt
+name_zh: "dlt 数据加载"
 description_zh: >-
-  dlt（数据加载工具）是一个开源 Python 库，可将数据从 API、文件和数据库加载到仓库和湖中，为您推断架构并跟踪增量状态。当用户要求在 Python
-  中构建数据管道、将 REST API 加载到 DuckDB、BigQuery、Snowflake 或 Postgres、设置增量或合并加载、enfor
-  时使用
+  dlt 是开源的 Python 数据加载库，可从 API、文件和数据库向数据仓库或数据湖加载数据，自动推断模式并跟踪增量状态，适合构建增量或合并加载的数据管道。
 examples_zh:
-  - 使用 dlt 执行此任务
-  - 帮助我将 dlt 应用到我当前的项目中
+  - "用 dlt 写一个从 REST API 加载数据到 DuckDB 并保持增量同步的管道。"
+  - "帮我给这个 dlt 管道加上数据契约，API 新增字段时自动报错。"
 ---
 
 # dlt (Data Load Tool) — Python-First Data Ingestion

@@ -19,13 +19,12 @@ tags:
 examples:
   - Use uvicorn for this task
   - Help me apply uvicorn to my current project
-name_zh: 独角兽
+name_zh: "Uvicorn ASGI 服务器"
 description_zh: >-
-  使用 Uvicorn 部署 Python ASGI 应用程序。当用户要求在生产中运行 FastAPI、配置 ASGI 服务器、使用 Uvicorn
-  工作程序设置 Gunicorn 或优化 Python Web 服务器性能时使用。
+  使用 Uvicorn 部署 Python ASGI 应用，涵盖 FastAPI 生产环境运行、多进程 worker 配置、Gunicorn 配合 uvicorn-worker 以及 Docker 部署和性能优化。
 examples_zh:
-  - 使用 uvicorn 执行此任务
-  - 帮助我将 uvicorn 应用到我当前的项目中
+  - "帮我把这个 FastAPI 应用以 4 个 worker 的生产配置跑起来"
+  - "把 Gunicorn 的旧 UvicornWorker 换成 uvicorn-worker 包并更新启动命令"
 ---
 
 # Uvicorn

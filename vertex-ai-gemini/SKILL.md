@@ -21,11 +21,12 @@ tags:
 examples:
   - Use vertex ai gemini for this task
   - Help me apply vertex ai gemini to my current project
-name_zh: Vertex AI
-description_zh: 在 Google Cloud Vertex AI 上运行 Gemini 模型，支持企业级 IAM 控制、VPC 隔离、微调与批量预测流水线。
+name_zh: "Vertex AI Gemini 服务"
+description_zh: >-
+  在 Google Cloud 的 Vertex AI（现更名为 Gemini Enterprise Agent Platform）上运行 Gemini 模型，支持 Google Cloud IAM 鉴权、监督微调、批量预测、VPC 隔离和企业级 ML 流水线。
 examples_zh:
-  - 使用 Vertex AI Gemini 完成此任务
-  - 帮我将 Vertex AI Gemini 应用到当前项目
+  - "在 GCP 上用 google-genai SDK 调用 Gemini 做流式对话，并配好 IAM 权限"
+  - "把 500 万条商品标题的翻译任务提交到 Vertex AI 批量推理"
 ---
 
 # Vertex AI — Gemini on Google Cloud

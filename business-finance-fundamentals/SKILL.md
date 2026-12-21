@@ -20,13 +20,12 @@ tags:
 examples:
   - Use business finance fundamentals for this task
   - Help me apply business finance fundamentals to my current project
-name_zh: 企业财务基础知识
+name_zh: "企业财务基础知识"
 description_zh: >-
-  了解基本的企业财务 — 利润率、单位经济效益、现金流、LTV/CAC 以及增加收入的 4 种方法。使用场合：分析业务盈利能力、制定定价决策、评估 SaaS
-  单位经济效益、财务规划。
+  讲解企业财务的核心概念：利润率、单位经济模型、现金流、LTV/CAC 和增加收入的四种方法，适用于分析盈利能力、制定定价策略和评估 SaaS 单位经济模型。
 examples_zh:
-  - 使用商业财务基础知识来完成此任务
-  - 帮助我将商业财务基础知识应用到我当前的项目中
+  - "帮我算一下这个 SaaS 产品的 LTV/CAC 和回收期，看看健康度如何"
+  - "如果涨价 15%，用单位经济模型分析一下对收入和流失的影响"
 ---
 
 # Business Finance Fundamentals

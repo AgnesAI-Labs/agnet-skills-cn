@@ -21,11 +21,12 @@ tags:
 examples:
   - Use market evaluation for this task
   - Help me apply market evaluation to my current project
-name_zh: 商业与市场评估
-description_zh: 在立项前基于《个人 MBA》十项指标对商业想法与市场进行打分，评估需求紧迫性、市场规模、定价与获客成本。
+name_zh: "市场机会评估"
+description_zh: >-
+  依据 Josh Kaufman《个人MBA》的十项市场评估因素（紧迫性、市场规模、定价、获客成本等）给商业想法打分，判断是否值得投入。
 examples_zh:
-  - 使用商业与市场评估完成此任务
-  - 帮我将商业与市场评估应用到当前项目中
+  - "用十因素模型给这个 SaaS 想法打个分，看看值不值得做"
+  - "比较三个创业点子，哪个市场更有机会"
 ---
 
 # Market Evaluation

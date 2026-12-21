@@ -22,11 +22,12 @@ tags:
 examples:
   - Use openvpn for this task
   - Help me apply openvpn to my current project
-name_zh: OpenVPN 搭建
-description_zh: 开源 TLS VPN 服务，用于搭建远程接入与站点互联加密隧道，涵盖证书签发、EasyRSA PKI、分流路由与安全加固。
+name_zh: "OpenVPN 服务部署"
+description_zh: >-
+  OpenVPN 是开源的 VPN 守护进程，通过 TLS 加密隧道实现远程访问和站点间互联，覆盖 EasyRSA PKI 搭建、客户端证书管理、分流、站点互联、MFA、吊销与监控。
 examples_zh:
-  - 使用 OpenVPN 处理此任务
-  - 帮我将 OpenVPN 应用到当前项目中
+  - "帮我搭建 OpenVPN 服务器，并用 EasyRSA 签发客户端证书"
+  - "给现有 OpenVPN 服务加上 TOTP 双因素认证，并吊销一个客户端"
 ---
 
 # OpenVPN

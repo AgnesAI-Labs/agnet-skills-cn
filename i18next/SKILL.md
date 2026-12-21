@@ -20,14 +20,12 @@ tags:
 examples:
   - Use i18next for this task
   - Help me apply i18next to my current project
-name_zh: i18next
+name_zh: "i18next 国际化"
 description_zh: >-
-  使用 i18next（react-i18next 背后的翻译框架）国际化 JavaScript
-  应用程序。在添加翻译、处理复数、格式化数字和货币、按命名空间加载语言环境文件、检测用户的语言或 React、Node.js 和 vanilla JS 的
-  i18n 时使用。
+  用 i18next 为 JavaScript 应用做国际化，支持翻译文件、复数规则、数字与货币格式化、命名空间懒加载和语言检测，适用于 React、Node.js 和原生 JS。
 examples_zh:
-  - 使用 i18next 执行此任务
-  - 帮助我将 i18next 应用到我当前的项目中
+  - "帮我在 React 项目里接入 react-i18next，并新增德语翻译"
+  - "在 Node 脚本里用 i18next 处理俄语复数形式和货币格式化"
 ---
 
 # i18next

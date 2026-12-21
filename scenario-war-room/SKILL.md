@@ -17,11 +17,12 @@ tags:
 examples:
   - Use scenario war room for this task
   - Help me apply scenario war room to my current project
-name_zh: 复合风险推演室
-description_zh: 应对跨部门重大连带风险的复合假设问题（如X与Y同时发生），通过场景建模推演级联影响。
+name_zh: "复合风险推演室"
+description_zh: >-
+  针对 X 和 Y 同时发生这类复合假设问题，建模跨业务职能的级联影响、严重程度矩阵、预警触发点和对冲策略，适合危机规划和压力测试。
 examples_zh:
-  - 使用复合风险推演室完成此任务
-  - 帮我推演当前项目在多重不利情景下的连锁影响
+  - "如果失去最大客户又错过 Q3 融资，会对公司造成什么连锁影响"
+  - "推演一下三名核心工程师离职叠加交付节点临近的风险"
 ---
 
 # Scenario War Room

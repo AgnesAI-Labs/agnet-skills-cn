@@ -23,14 +23,12 @@ tags:
 examples:
   - Use fastapi for this task
   - Help me apply fastapi to my current project
-name_zh: fastapi
+name_zh: "FastAPI Web 框架"
 description_zh: >-
-  FastAPI 是一个 Python Web 框架，用于从类型注释函数构建 HTTP 和 WebSocket API，并由 Pydantic
-  进行请求验证，并在 /docs 上自动提供 OpenAPI 文档。使用此技能创建 FastAPI 项目，定义路由和 Pydantic 模式，使用
-  Depends 依赖注入和带注释的参数，添加身份验证标头、后台任务，
+  使用 FastAPI 基于类型注解构建 HTTP 和 WebSocket API，涵盖 Pydantic 校验、自动 OpenAPI 文档、依赖注入、后台任务、中间件和测试。
 examples_zh:
-  - 使用 fastapi 执行此任务
-  - 帮助我将fastapi应用到我当前的项目中
+  - "用 FastAPI 写一个产品 CRUD 接口，定义 Pydantic 模型并自动生成文档"
+  - "给这些路由加一个 API Key 依赖来做鉴权，并补充 TestClient 测试"
 ---
 
 # FastAPI

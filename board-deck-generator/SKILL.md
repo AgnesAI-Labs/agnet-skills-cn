@@ -19,11 +19,12 @@ tags:
 examples:
   - Use board deck generator for this task
   - Help me apply board deck generator to my current project
-name_zh: 董事会汇报生成
-description_zh: 生成专业董事会汇报文档（board-deck.md），涵盖高管摘要、财务数据、产品进展、GTM 指标及战略决策，适配各融资阶段。
+name_zh: "董事会汇报文档生成"
+description_zh: >-
+  生成专业董事会会议汇报文档 board-deck.md，包含执行摘要、财务、产品更新、GTM 指标、团队招聘和战略决策，支持早期、成长期和 IPO 前模板。
 examples_zh:
-  - 使用董事会汇报生成完成此任务
-  - 帮我将董事会汇报生成应用到当前项目中
+  - "根据我提供的这些数据生成一份完整的季度董事会汇报文档"
+  - "按成长期公司的格式，写一份包含财务和招聘情况的董事会材料"
 ---
 
 # Board Deck Generator

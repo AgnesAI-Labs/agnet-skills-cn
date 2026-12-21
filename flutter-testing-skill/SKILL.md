@@ -19,11 +19,12 @@ tags:
 examples:
   - Use flutter testing skill for this task
   - Help me apply flutter testing skill to my current project
-name_zh: Flutter 测试
-description_zh: 生成 Dart 语言的 Flutter 组件测试、集成测试与 Golden 测试，支持本地与 TestMu AI 云真机。
+name_zh: "Flutter 测试编写"
+description_zh: >-
+  用 Dart 编写 Flutter 组件测试、集成测试和黄金测试（golden test），覆盖 WidgetTester 常用模式、查找器策略、依赖模拟，并支持本地执行和 TestMu AI 云端真机测试。
 examples_zh:
-  - 请使用 Flutter 测试完成此任务
-  - 帮我将 Flutter 测试应用到当前项目中
+  - "帮我给这个登录页写一组 Flutter widget 测试"
+  - "这个组件需要做黄金测试防视觉回归，顺便接上 TestMu AI 云端真机跑"
 ---
 
 # Flutter Testing Skill

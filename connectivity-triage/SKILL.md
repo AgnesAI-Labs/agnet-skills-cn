@@ -18,11 +18,12 @@ tags:
 examples:
   - Use connectivity triage for this task
   - Help me apply connectivity triage to my current project
-name_zh: macOS 网络排查
-description_zh: 针对 macOS 网络故障进行无损排查，定位 API/MCP 超时、DNS 解析异常与视频丢包，隔离局域网与远端故障域。
+name_zh: "macOS 网络故障排查"
+description_zh: >-
+  排查 macOS 上的活跃连接故障，如 API 或 MCP 超时、DNS 解析失败、视频通话丢包或延迟，用内置无损工具定位本地网络、DNS、上游链路和远端服务故障域。
 examples_zh:
-  - 使用 macOS 网络排查处理此任务
-  - 帮我将 macOS 网络排查应用到当前项目
+  - "我的 Mac 访问某个 API 一直超时，帮我排查是本地网络还是上游的问题"
+  - "DNS 解析时好时坏，帮我定位问题出在配置还是链路"
 ---
 
 # Connectivity Triage

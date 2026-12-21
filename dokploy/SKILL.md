@@ -24,14 +24,12 @@ tags:
 examples:
   - Use dokploy for this task
   - Help me apply dokploy to my current project
-name_zh: dokploy
+name_zh: "Dokploy 自托管部署平台"
 description_zh: >-
-  Dokploy 是一个开源、自托管平台（Heroku、Vercel 和 Netlify 的替代品），它使用 Docker Swarm 和
-  Traefik、Web 仪表板、自动 Let's Encrypt 证书和 HTTP API 在您自己的服务器上部署应用程序、Docker Compose
-  堆栈和数据库。当用户要求“在 VPS 上安装 Dokploy”、“部署应用程序”时使用
+  Dokploy 是开源自托管部署平台，基于 Docker Swarm 和 Traefik 在自有服务器上部署应用、Compose 栈和数据库，提供 Web 面板、自动 HTTPS 和 HTTP API。
 examples_zh:
-  - 使用 dokploy 执行此任务
-  - 帮助我将 dokploy 应用到我当前的项目中
+  - "帮我在新 VPS 上安装 Dokploy 并部署一个 Node.js API"
+  - "配置 GitHub Actions 在镜像推送后自动触发 Dokploy 部署"
 ---
 
 # Dokploy — Self-Hosted PaaS

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use ray data for this task
   - Help me apply ray data to my current project
-name_zh: RayData分布式
-description_zh: 面向ML工作负载的可扩展数据处理引擎，支持跨CPU/GPU流式执行与百节点扩展，适用于批量推理、多模态加载与分布式ETL。
+name_zh: "Ray Data 分布式数据处理"
+description_zh: >-
+  面向机器学习的分布式数据处理库，支持流式执行、CPU/GPU 加速、Parquet/CSV/JSON 与多模态数据加载，可与 Ray Train、PyTorch、TensorFlow 集成。
 examples_zh:
-  - 在这个任务中使用 ray-data
-  - 帮我将 ray-data 应用到当前项目中
+  - "用 Ray Data 在集群上对 200GB 的 Parquet 数据做预处理并接入训练"
+  - "帮我写一个批量推理管线，用 GPU 处理大量图片数据"
 ---
 
 # Ray Data - Scalable ML Data Processing

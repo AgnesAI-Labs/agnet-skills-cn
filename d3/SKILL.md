@@ -21,13 +21,12 @@ tags:
 examples:
   - Use d3 for this task
   - Help me apply d3 to my current project
-name_zh: d3
+name_zh: "D3.js 数据可视化"
 description_zh: >-
-  协助使用 D3.js
-  构建自定义交互式数据可视化。在创建图表、图表、地图、力布局或层次图时使用，这些图表、图表、地图、力布局或层次图需要超出图表库提供的细粒度控制。触发词：d3、数据可视化、图表、svg、尺度、力图、树形图、choropleth。
+  使用 D3.js 构建自定义交互式数据可视化，通过数据绑定 DOM、比例尺、坐标轴、地理投影、力导向布局和层级布局实现细粒度控制，可配合 React 使用。
 examples_zh:
-  - 使用 d3 执行此任务
-  - 帮我将 d3 应用到我当前的项目中
+  - "用 D3.js 做一个力导向的关系网络图，节点能拖拽高亮"
+  - "写一个实时更新的多图表仪表板，用 D3 的 scale 和坐标轴"
 ---
 
 # D3.js

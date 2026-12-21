@@ -22,14 +22,12 @@ tags:
 examples:
   - Use express for this task
   - Help me apply express to my current project
-name_zh: 快递
+name_zh: "Express Web 框架"
 description_zh: >-
-  Express 是 Node.js 的最小 Web 框架：路由、中间件、用于对端点进行分组的路由器以及 res.json 等帮助程序。当用户请求“使用
-  Express 构建 REST API”、“添加路由或中间件”、“解析 JSON 主体”、“处理 Express
-  中的错误”、“提供静态文件”、“编写包罗万象的路由”或“从 Express 4 升级到 5”时使用。塔
+  使用 Express 5 构建 Node.js Web 服务和 REST API，涵盖路由、中间件、Router、错误处理、静态文件及从 Express 4 升级的破坏性变更。
 examples_zh:
-  - 使用快递来完成此任务
-  - 帮我将express应用到我当前的项目中
+  - "用 Express 5 写一个带 JSON 校验和统一错误处理的 REST API"
+  - "帮我从 Express 4 升级到 5，修复通配路由和可选参数写法"
 ---
 
 # Express — minimal web framework for Node.js

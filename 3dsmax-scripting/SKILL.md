@@ -22,14 +22,12 @@ tags:
 examples:
   - Use 3dsmax scripting for this task
   - Help me apply 3dsmax scripting to my current project
-name_zh: 3dsmax 脚本
+name_zh: "3ds Max 脚本开发"
 description_zh: >-
-  涵盖使用 MAXScript 和 Python (pymxs) 编写 Autodesk 3ds Max（3D
-  建模和渲染应用程序）脚本：场景操作、对象创建、材质分配、相机和灯光设置、批处理操作以及文件 I/O。当任务涉及自动化重复的 3ds Max
-  工作流程、批处理场景、使用 3dsm 无头运行脚本时使用
+  用 MAXScript 和 Python pymxs 为 Autodesk 3ds Max 编写脚本，涵盖场景操作、对象创建、材质赋予、相机灯光设置、批量处理与文件读写。适用于自动化重复流程、无界面批处理场景或开发自定义工具。
 examples_zh:
-  - 使用 3dsmax 脚本执行此任务
-  - 帮助我将 3dsmax 脚本应用到我当前的项目
+  - "写个 MAXScript 把文件夹里所有 max 场景批量导出成 FBX"
+  - "提交渲染农场前用脚本检查场景里的缺失贴图和面数"
 ---
 
 # 3ds Max Scripting

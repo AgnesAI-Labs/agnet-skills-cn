@@ -21,14 +21,12 @@ tags:
 examples:
   - Use react three fiber for this task
   - Help me apply react three fiber to my current project
-name_zh: 反应三纤
+name_zh: "React Three Fiber 3D"
 description_zh: >-
-  使用 React Three Fiber (R3F) 在 React 中构建 3D 场景，R3F 是 Three.js 的 React
-  渲染器，其中网格、灯光和相机是 JSX 组件。当用户要求将 3D 场景添加到 React 或 Next.js 站点、构建产品配置器、加载 GLTF
-  模型、使用 useFrame 制作动画、处理 3D 对象上的单击和悬停或加速缓慢的 R3F 场景时使用。
+  使用 React Three Fiber 在 React 中构建 3D 场景，把 Three.js 的网格、灯光和相机写成 JSX 组件，涵盖 GLTF 模型加载、useFrame 动画和 3D 事件交互。
 examples_zh:
-  - 使用 React 三纤维来完成此任务
-  - 帮助我将React三纤维应用到我当前的项目中
+  - "帮我用 React Three Fiber 做一个可旋转的 3D 产品展示模型"
+  - "这个 R3F 场景帧率很低，帮我排查渲染性能问题"
 ---
 
 # React Three Fiber — Declarative Three.js for React

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use vault cleanup auditor for this task
   - Help me apply vault cleanup auditor to my current project
-name_zh: 金库清理审核员
-description_zh: 在 Claude Code 中审核您的黑曜石保险库 — 查找过时的草稿、空文件夹、重复的文件名和不完整的文件。保存一份注明日期的报告。
+name_zh: "Obsidian 笔记库清理审计"
+description_zh: >-
+  在 Claude Code 中审计 Obsidian 笔记库，找出超过 30 天未发布的陈旧草稿、空文件夹、重复文件名和无标题的不完整文件，并生成按优先级排序的日期报告。
 examples_zh:
-  - 使用保管库清理审核员执行此任务
-  - 帮助我将库清理审核员应用到我当前的项目中
+  - "帮我给这个 Obsidian 笔记库做一次全面体检，生成今天的审计报告"
+  - "看看笔记库里有哪些超过一个月没更新的草稿和空文件夹，并给出清理计划"
 ---
 
 # Vault Cleanup Auditor

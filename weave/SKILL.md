@@ -20,11 +20,12 @@ tags:
 examples:
   - Use weave for this task
   - Help me apply weave to my current project
-name_zh: Weave 评估追踪
-description_zh: W&B 推出的 LLM 应用与智能体追踪评估工具，用于追踪模型调用、记录运行日志、评分评估及对比提示词版本。
+name_zh: "Weave 评估追踪"
+description_zh: >-
+  Weave 是 Weights & Biases 的 LLM 应用与 AI 智能体追踪评估工具，可记录 OpenAI、Anthropic 调用和智能体运行轨迹，用评估给输出打分，比较提示词与模型版本并在仪表板中调试。
 examples_zh:
-  - 使用 weave 完成此任务
-  - 帮我将 weave 应用到当前项目
+  - "给这个基于 Claude 的问答应用接入 Weave，追踪每次调用的耗时和成本"
+  - "用 Weave 的评估功能对比两个版本的提示词，看哪个准确率更高"
 ---
 
 # Weave — AI Application Tracking by Weights & Biases

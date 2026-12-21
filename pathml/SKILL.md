@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pathml for this task
   - Help me apply pathml to my current project
-name_zh: PathML 计算病理学
-description_zh: 使用 PathML 开展本地计算病理学研究，支持全视野切片加载、多重成像量化与空间图建模。
+name_zh: "PathML 计算病理学"
+description_zh: >-
+  基于 PathML 的本地计算病理学研究流程，支持全切片加载与切块、预处理与质控、h5path 存储、多重免疫定量、空间图构建和模型推理。适用于 H&E、CODEX、Vectra、Mesmer、HoVer-Net、HACTNet 等分析，不用于临床诊断。
 examples_zh:
-  - 使用 pathml 完成此任务
-  - 帮我将 pathml 应用到当前项目中
+  - "用 PathML 把这几张 H&E 全切片切块并做质控"
+  - "对 CODEX 数据做多重蛋白定量和空间图分析"
 ---
 
 # PathML

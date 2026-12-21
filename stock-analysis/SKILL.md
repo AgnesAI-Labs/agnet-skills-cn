@@ -16,11 +16,12 @@ tags:
 examples:
   - Use stock analysis for this task
   - Help me apply stock analysis to my current project
-name_zh: 股票研究估值
-description_zh: 基于核验数据、财务比率、综合评分与估值模型，分析美股、全球及印度市场上市公司的投资价值。
+name_zh: "股票研究与估值"
+description_zh: >-
+  基于可核验的数据对上市公司或股票进行基本面分析和估值，覆盖美股、全球市场以及印度 NSE、BSE，输出对标同行的研究报告与评分卡，并给出买入判断参考，强调区分分析与投资建议。
 examples_zh:
-  - 使用股票研究估值处理此任务
-  - 帮我将股票研究估值应用到当前项目中
+  - "帮我分析一下英伟达的财报和估值，现在值不值得买入"
+  - "给这家印度上市公司做一份同行对比的基本面研究报告"
 ---
 
 # Stock Analysis

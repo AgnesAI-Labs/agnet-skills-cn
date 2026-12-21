@@ -18,11 +18,12 @@ tags:
 examples:
   - Use azure cloud architect for this task
   - Help me apply azure cloud architect to my current project
-name_zh: Azure架构师
-description_zh: 设计并核算 Azure 架构（AKS、Functions、Cosmos DB），生成 Bicep 并优化成本。
+name_zh: "Azure 架构设计"
+description_zh: >-
+  设计和估算 Azure 架构成本，覆盖 AKS、App Service、Functions、Cosmos DB 等方案，生成 Bicep 基础设施代码并给出成本优化建议。
 examples_zh:
-  - 对当前任务使用 Azure 架构师
-  - 帮我在当前项目中应用 Azure 架构设计
+  - "帮我为创业公司设计一个基于 AKS 的微服务架构并估算成本"
+  - "根据需求推荐 Azure 架构模式并生成对应的 Bicep 模板"
 ---
 
 # Azure Cloud Architect

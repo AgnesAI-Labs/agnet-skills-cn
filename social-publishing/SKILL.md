@@ -18,11 +18,12 @@ tags:
 examples:
   - Use social publishing for this task
   - Help me apply social publishing to my current project
-name_zh: 社媒多平台发布
-description_zh: 通过 SocialClaw API 在 X、LinkedIn、TikTok 等 13 个社媒平台定时发布与管理内容。
+name_zh: "社媒多平台发布"
+description_zh: >-
+  通过 SocialClaw API 在 X、LinkedIn、Instagram、TikTok、YouTube、Reddit 等 13 个平台发布或定时发布内容，支持上传媒体、内容日历和互动数据分析。
 examples_zh:
-  - 在当前任务中使用社媒多平台发布
-  - 帮我将社媒多平台发布应用到当前项目中
+  - "把这条新品消息同时发到 X、LinkedIn 和 Telegram，并安排在明早九点"
+  - "上传这张海报，通过 SocialClaw 发布到 Instagram 和 Facebook 主页"
 ---
 
 # Social Publishing

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use markdown new for this task
   - Help me apply markdown new to my current project
-name_zh: 网页转Markdown
-description_zh: 通过 markdown.new 服务将任意公开网页 URL 转换为干净、适配 LLM 读取的 Markdown，助力 RAG 与文档归档。
+name_zh: "网页转 Markdown"
+description_zh: >-
+  借助 markdown.new 服务把任意公开 URL 转成干净的、适合 LLM 使用的 Markdown，去除导航和广告，用于内容提取、RAG 摄入、文章摘要和网页归档。
 examples_zh:
-  - 使用 markdown.new 完成此任务
-  - 帮我将 markdown.new 应用到当前项目中
+  - "用 markdown.new 把这个网页转成 Markdown 再帮我总结"
+  - "批量把这几个文章链接转成干净文本做 RAG 入库"
 ---
 
 # markdown-new

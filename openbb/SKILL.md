@@ -21,11 +21,12 @@ tags:
 examples:
   - Use openbb for this task
   - Help me apply openbb to my current project
-name_zh: OpenBB 金融数据
-description_zh: 开源金融数据 Python 库、REST API 与 MCP 服务，统一获取股票、ETF、加密资产、外汇、宏观经济与 SEC 财报数据。
+name_zh: "OpenBB 金融数据"
+description_zh: >-
+  OpenBB Platform 是开源金融数据平台，提供统一的 Python 库、REST API 和 MCP 服务器接口，覆盖股票、ETF、加密货币、外汇、宏观经济和 SEC 文件。
 examples_zh:
-  - 使用 OpenBB 处理此任务
-  - 帮我将 OpenBB 应用到当前项目中
+  - "用 OpenBB 拉取这只股票的最新快照和基本面数据，供 AI 智能体使用。"
+  - "不申请付费 key 的情况下，用 OpenBB 对比美国通胀和利率数据。"
 ---
 
 # OpenBB

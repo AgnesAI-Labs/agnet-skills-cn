@@ -21,11 +21,12 @@ tags:
 examples:
   - Use month end close for this task
   - Help me apply month end close to my current project
-name_zh: 月末财务结账
-description_zh: 规划或加速月末及季末结账流程，构建结账清单、执行银企与总账对账、撰写波动分析并优化关键路径。
+name_zh: "月末结账管理"
+description_zh: >-
+  规划并加速月末或季末结账，包括编排结账清单与日程、按依赖排序找出关键路径、核对银行对账单和明细账与总账、撰写差异原因说明，并追踪未清项目。
 examples_zh:
-  - 使用月末财务结账处理此任务
-  - 帮我将月末财务结账应用到当前项目中
+  - "帮我整理一份月末结账清单和日历，按依赖排出关键路径"
+  - "核对这份银行对账单和总账的差异，帮我写变动原因说明"
 ---
 
 # Month-End Close

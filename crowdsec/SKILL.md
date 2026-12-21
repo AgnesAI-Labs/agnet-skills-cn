@@ -20,13 +20,12 @@ tags:
 examples:
   - Use crowdsec for this task
   - Help me apply crowdsec to my current project
-name_zh: 众秒
+name_zh: "CrowdSec 入侵检测封禁"
 description_zh: >-
-  从服务器日志中检测攻击并使用 CrowdSec（fail2ban 的开源众包替代方案）阻止恶意 IP。当用户要求阻止暴力尝试、保护 SSH 或 Web
-  服务器、设置社区阻止列表防火墙、添加 WAF 或使用 Docker 安装 CrowdSec 时使用。
+  用 CrowdSec 分析服务器日志检测攻击并封禁恶意 IP，是 fail2ban 的开源众包替代方案，支持 SSH 与 Web 防护、社区黑名单防火墙、WAF 和 Docker 部署。
 examples_zh:
-  - 使用crowdsec来完成此任务
-  - 帮助我将crowsec应用到我当前的项目中
+  - "帮我在 Ubuntu 服务器上安装 CrowdSec，拦截 SSH 暴力破解并接入社区黑名单"
+  - "在 Docker 里部署 CrowdSec 引擎并给 nginx 加上 bouncer 自动封禁恶意 IP"
 ---
 
 # CrowdSec

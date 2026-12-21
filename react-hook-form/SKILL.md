@@ -21,14 +21,12 @@ tags:
 examples:
   - Use react hook form for this task
   - Help me apply react hook form to my current project
-name_zh: 反应钩形式
+name_zh: "React Hook Form 表单"
 description_zh: >-
-  React Hook Form 是一个 React 库，用于构建具有不受控制输入的表单，因此键入不会重新渲染整个表单。当用户想要在 React 或
-  Next.js 中进行表单验证、使用 Zod 进行注册或结帐表单、使用 useFieldArray
-  进行动态字段列表、映射到字段的服务器端错误或减少从监视中重新渲染时使用。
+  使用 React Hook Form 构建非受控输入表单以减少重渲染，支持 Zod 校验、useFieldArray 动态字段、服务端错误映射和 Next.js Server Actions。
 examples_zh:
-  - 使用反应钩子形式来完成此任务
-  - 帮助我将反应钩子形式应用到我当前的项目中
+  - "帮我用 React Hook Form 和 Zod 写一个注册表单，带校验和错误提示"
+  - "这个表单有动态增删的收货地址字段，用 useFieldArray 实现"
 ---
 
 # React Hook Form

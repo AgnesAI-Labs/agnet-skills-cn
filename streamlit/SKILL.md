@@ -21,14 +21,12 @@ tags:
 examples:
   - Use streamlit for this task
   - Help me apply streamlit to my current project
-name_zh: 流线型
+name_zh: "Streamlit 数据应用"
 description_zh: >-
-  Streamlit 是一个 Python 框架，可将脚本转换为交互式 Web 应用程序。使用它以纯 Python 构建数据仪表板、ML
-  模型演示、聊天界面和内部工具，无需前端代码。触发器：“构建 Streamlit 应用程序”、“Python
-  仪表板”、“st.cache_data”、“streamlit 运行”、“部署 Streamlit 应用程序”。
+  Streamlit 是把 Python 脚本变成交互式 Web 应用的框架，用纯 Python 快速构建数据仪表盘、机器学习模型演示、聊天界面和内部工具，无需写前端代码，并支持缓存、会话状态和多页面应用。
 examples_zh:
-  - 使用 Streamlit 执行此任务
-  - 帮助我将streamlit应用到我当前的项目中
+  - "帮我用 Streamlit 把这个 CSV 做成一个可筛选的数据仪表盘"
+  - "用 Streamlit 写一个带历史记录的聊天机器人界面"
 ---
 
 # Streamlit — Python Data Apps

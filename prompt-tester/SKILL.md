@@ -22,13 +22,12 @@ tags:
 examples:
   - Use prompt tester for this task
   - Help me apply prompt tester to my current project
-name_zh: 提示测试仪
+name_zh: "提示词测试评估"
 description_zh: >-
-  使用结构化评估标准系统地设计、测试和迭代 AI 提示。在构建 AI
-  功能、优化代理指令、比较提示变量或跨边缘情况评估输出质量时使用。触发词：提示工程、提示测试、评估、LLM评估、提示比较、A/B测试提示、提示选择
+  系统地设计、测试和迭代 AI 提示词，包括制定评估标准与评分表、构建边界用例、对比多个提示词变体并量化结果，选出表现最好的版本。
 examples_zh:
-  - 使用提示测试器执行此任务
-  - 帮助我将提示测试器应用到我当前的项目中
+  - "帮我给客服分类提示词设计评分表，并对比两个版本的测试结果"
+  - "构建一套包含边界情况的测试用例，评估这个摘要提示词的质量"
 ---
 
 # Prompt Tester

@@ -20,13 +20,12 @@ tags:
 examples:
   - Use heygen api for this task
   - Help me apply heygen api to my current project
-name_zh: heygen api
+name_zh: "HeyGen API 视频生成"
 description_zh: >-
-  用于 AI 视频生成的 HeyGen API — 会说话的头像视频、口型同步和视频翻译。在大规模创建个性化视频、用于营销的 AI
-  化身、自动化视频内容管道或任何语言的口型同步视频本地化时使用。
+  使用 HeyGen API 生成 AI 数字人播报视频、声音克隆、带唇形同步的视频翻译和实时虚拟人会话，适合批量个性化营销视频与多语言视频本地化。
 examples_zh:
-  - 使用 heygen api 执行此任务
-  - 帮助我将 heygen api 应用到我当前的项目中
+  - "用 HeyGen API 批量生成带不同名字的个性化销售开场视频"
+  - "把这段英文产品视频翻译成中文并做唇形同步"
 ---
 
 # HeyGen API

@@ -23,14 +23,12 @@ tags:
 examples:
   - Use plotly for this task
   - Help me apply plotly to my current project
-name_zh: 情节
+name_zh: "Plotly 交互式图表"
 description_zh: >-
-  Plotly 是一个开源图表库，可以使用plotly.py 和Plotly Express 从Python
-  中绘制交互式图表（悬停、缩放、平移、导出），或者使用plotly.js 在浏览器中绘制交互式图表。当用户要求使用 Plotly
-  绘制数据、制作散点图、折线图、条形图、热图、分区统计图、3D 图表或子图网格、将图表导出为 HTML 或 PN 时使用
+  Plotly 是开源的交互式绘图库，可通过 plotly.py 与 Plotly Express 在 Python 中，或用 plotly.js 在浏览器里绘制散点图、折线图、热力图、地图和 3D 图，还能导出 HTML 或 PNG 并接入 Dash 仪表板与 React 应用。
 examples_zh:
-  - 使用plotly 完成此任务
-  - 帮助我将情节应用到我当前的项目中
+  - "用 Plotly Express 把这份销售数据画成折线图，并导出成 HTML 和 PNG"
+  - "升级到 plotly.js 4 后图表的标题不见了，帮我排查修复"
 ---
 
 # Plotly — Interactive Scientific Visualization

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use nx for this task
   - Help me apply nx to my current project
-name_zh: Nx Monorepo
-description_zh: JS/TS Monorepo 构建系统，提供任务缓存、项目依赖图、代码生成器及 CI 增量受影响测试（affected）能力。
+name_zh: "Nx Monorepo 构建系统"
+description_zh: >-
+  Nx 是面向 JavaScript 和 TypeScript monorepo 的构建系统，提供任务缓存、项目依赖图、代码生成器和 affected 命令，可按依赖顺序执行并只跑受影响的测试。
 examples_zh:
-  - 使用 Nx 处理此任务
-  - 帮我将 Nx 应用到当前项目中
+  - "用 Nx 建一个 TypeScript monorepo，包含一个共享库和两个应用。"
+  - "配置 Nx 缓存，让 PR 里只测试改动影响到的项目。"
 ---
 
 # Nx

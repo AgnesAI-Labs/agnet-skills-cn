@@ -16,11 +16,12 @@ tags:
 examples:
   - Use biopython for this task
   - Help me apply biopython to my current project
-name_zh: Biopython 生信
-description_zh: 提供基于 Biopython 的序列处理、FASTA/GenBank/PDB 解析、系统发育及 NCBI/PubMed 访问。
+name_zh: "Biopython 生物信息"
+description_zh: >-
+  提供 Biopython 生信工作流，涵盖序列操作、FASTA/GenBank/PDB 解析、系统发育分析和通过 Bio.Entrez 访问 NCBI 数据库，支持 BLAST 与结构分析。
 examples_zh:
-  - 在当前任务中使用 Biopython 生信工作流
-  - 帮我将 Biopython 生信工作流应用到当前项目中
+  - "用 Biopython 读取一个 GenBank 文件，提取所有 CDS 序列并翻译成蛋白"
+  - "通过 Bio.Entrez 批量下载 PubMed 上关于 CRISPR 的文献摘要"
 ---
 
 # Biopython: Computational Molecular Biology in Python

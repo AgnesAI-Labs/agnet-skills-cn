@@ -21,14 +21,12 @@ tags:
 examples:
   - Use drizzle studio for this task
   - Help me apply drizzle studio to my current project
-name_zh: 细雨工作室
+name_zh: "Drizzle Studio 数据库浏览"
 description_zh: >-
-  使用 Drizzle Studio 探索和管理数据库。当用户要求直观地浏览数据库内容、检查表和数据、运行即席查询、通过 GUI
-  管理数据库记录、调试数据库问题或使用 pgAdmin 或 DBeaver 的轻量级替代方案时使用。涵盖 Drizzle ORM
-  的设置、独立使用、数据浏览、过滤和
+  在浏览器中可视化浏览和管理数据库，查看表结构与数据、筛选、内联编辑记录、运行 SQL 查询，是 pgAdmin 或 DBeaver 的轻量替代。
 examples_zh:
-  - 使用 drizzle studio 完成此任务
-  - 帮我将 drizzle studio 应用到我当前的项目中
+  - "启动 Drizzle Studio 看一下本地 SQLite 数据库里的表和数据"
+  - "在生产数据库里查一下这个用户为什么没显示订单"
 ---
 
 # Drizzle Studio

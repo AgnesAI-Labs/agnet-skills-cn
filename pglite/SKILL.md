@@ -23,14 +23,12 @@ tags:
 examples:
   - Use pglite for this task
   - Help me apply pglite to my current project
-name_zh: pglite
+name_zh: "PGlite 嵌入式 Postgres"
 description_zh: >-
-  PGlite 是 Postgres 编译为 WebAssembly：一个真正的 Postgres 18 数据库，在浏览器、Node.js、Bun 或
-  Deno 中运行，没有服务器，在内存中或持久保存到 IndexedDB 或文件夹中。当有人要求“在浏览器中运行 Postgres”、“在应用程序中嵌入
-  Postgres”、“使用 PGlite”、“本地优先数据库”、“Postgres 用于不使用 Docker 的测试”或
+  基于公司新闻、LinkedIn 动态和共同人脉，为数百名潜在客户批量生成个性化开场白，用于规模化冷邮件外联。适用于需要大批量个性化触达的销售场景。
 examples_zh:
-  - 使用 pglite 执行此任务
-  - 帮助我将 pglite 应用到我当前的项目中
+  - "在浏览器里用 PGlite 跑一个离线笔记应用并支持全文搜索"
+  - "单元测试里用 PGlite 替代 Docker 启动 Postgres"
 ---
 
 # PGlite — Postgres in the Browser

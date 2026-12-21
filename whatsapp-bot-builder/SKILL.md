@@ -23,11 +23,12 @@ tags:
 examples:
   - Use whatsapp bot builder for this task
   - Help me apply whatsapp bot builder to my current project
-name_zh: WhatsApp 机器人
-description_zh: 基于 WhatsApp Business Cloud API 构建机器人与集成，支持发送模板消息、交互按钮列表、媒体处理及自动客服。
+name_zh: "WhatsApp 机器人开发"
+description_zh: >-
+  基于官方 WhatsApp Business Cloud API 构建聊天机器人与集成，涵盖账号与 Webhook 配置、模板消息、交互按钮与列表、媒体处理和客户沟通自动化。
 examples_zh:
-  - 使用 WhatsApp 机器人完成此任务
-  - 帮我将 WhatsApp 机器人应用到当前项目
+  - "用 WhatsApp Cloud API 做一个处理客户咨询并发送模板消息的机器人"
+  - "配置 WhatsApp Webhook 接收用户消息并返回带按钮的交互回复"
 ---
 
 # WhatsApp Bot Builder

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use plan in files for this task
   - Help me apply plan in files to my current project
-name_zh: 文件化任务规划
-description_zh: 针对跨文件重构或长周期复杂任务将计划落盘保存，防止上下文重置或中断导致进度丢失。
+name_zh: "文件化任务规划"
+description_zh: >-
+  将多步骤、跨文件或跨会话的任务计划写入磁盘文件（如 PLAN.md），随进度持续更新，使计划在上下文重置或崩溃后仍可恢复。适用于重构、迁移、多文件功能等复杂任务。
 examples_zh:
-  - 使用文件化任务规划完成此任务
-  - 帮我将文件化任务规划应用到当前项目中
+  - "这次数据库迁移跨好几天，先把计划写进 PLAN.md 方便断点续做"
+  - "帮我建一份文件化的重构计划并记录每步进度"
 ---
 
 # Plan in Files

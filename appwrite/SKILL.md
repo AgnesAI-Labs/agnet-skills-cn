@@ -22,14 +22,12 @@ tags:
 examples:
   - Use appwrite for this task
   - Help me apply appwrite to my current project
-name_zh: 应用写入
+name_zh: "Appwrite 后端服务"
 description_zh: >-
-  使用 Appwrite 构建后端 -
-  开源后端即服务。当用户要求设置用户身份验证、在不编写后端代码的情况下管理数据库、处理文件存储和上传、添加实时订阅、设置云功能、构建移动或 Web
-  应用程序后端、用开源替代方案替换 Firebase 或自行托管应用程序时使用
+  使用开源 Backend-as-a-Service 平台 Appwrite 搭建应用后端，涵盖自托管部署、用户认证、数据库操作、文件存储、云函数和实时订阅，可作为 Firebase 的开源替代。
 examples_zh:
-  - 使用 appwrite 执行此任务
-  - 帮助我将 appwrite 应用到我当前的项目中
+  - "帮我用 Appwrite 给这个移动应用配置用户注册登录和头像上传"
+  - "我想把项目的 Firebase 认证和数据库换成自托管的 Appwrite"
 ---
 
 # Appwrite

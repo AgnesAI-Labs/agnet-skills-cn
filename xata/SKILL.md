@@ -22,11 +22,12 @@ tags:
 examples:
   - Use xata for this task
   - Help me apply xata to my current project
-name_zh: Xata 托管库
-description_zh: 托管 PostgreSQL 平台，支持写时复制数据库分支、pgroll 零停机迁移、数据脱敏及缩容至零，适合 PR 隔离环境。
+name_zh: "Xata 托管 PostgreSQL"
+description_zh: >-
+  Xata 托管 PostgreSQL 平台，支持即时写时复制的数据库分支、pgroll 零停机迁移、数据匿名化和缩容到零，可为智能体或 PR 提供独立数据库。
 examples_zh:
-  - 使用 xata 完成此任务
-  - 帮我将 xata 应用到当前项目
+  - "在 Xata 里为这个 PR 创建一个独立数据库分支并获取连接串"
+  - "用 xata roll 给生产数据库做一次零停机字段迁移"
 ---
 
 # Xata — Branching PostgreSQL Platform

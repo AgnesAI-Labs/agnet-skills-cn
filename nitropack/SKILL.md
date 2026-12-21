@@ -22,11 +22,12 @@ tags:
 examples:
   - Use nitropack for this task
   - Help me apply nitropack to my current project
-name_zh: Nitropack 引擎
-description_zh: 使用 Nitro (nitropack) 构建可移植服务端应用，支持文件路由、中间件、存储层、响应缓存及定时任务。
+name_zh: "Nitropack 应用构建"
+description_zh: >-
+  用 Nitro（npm 包 nitropack）构建可移植的服务端应用，提供文件路由、中间件、存储层、响应缓存、定时任务，一次构建可部署到 Node.js、Bun、Deno、Cloudflare、Vercel、Netlify 和 AWS，并覆盖 Nitro 2 到 3 的迁移。
 examples_zh:
-  - 使用 Nitropack 处理此任务
-  - 帮我将 Nitropack 应用到当前项目中
+  - "用 nitropack 创建一个带键值存储 API 的服务并部署到 Node.js"
+  - "给 Nitro 项目加一个每天夜里预计算慢报表的定时任务"
 ---
 
 # Nitro — Universal Server Engine

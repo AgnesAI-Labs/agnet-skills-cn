@@ -21,14 +21,12 @@ tags:
 examples:
   - Use routerbase gateway for this task
   - Help me apply routerbase gateway to my current project
-name_zh: 路由器基础网关
+name_zh: "RouterBase 网关集成"
 description_zh: >-
-  Integrate AI applications with RouterBase as an OpenAI-compatible
-  gateway.当用户想要将 OpenAI SDK 调用迁移到 RouterBase、配置 ROUTERBASE_API_KEY、选择模型
-  ID、设计模型回退路由、呼叫聊天完成、流响应、使用工具调用或 JSON 模式，或通过 RouterBase 生成图像、视频或音频媒体时使用
+  把 AI 应用接入 RouterBase 的 OpenAI 兼容网关，支持迁移 OpenAI SDK 调用、配置 API Key、选择模型、设计回退路由，以及聊天补全、流式响应、工具调用和图像视频音频生成。
 examples_zh:
-  - 使用 routerbase 网关来完成此任务
-  - 帮我将routerbase gateway应用到我当前的项目中
+  - "把项目里的 OpenAI SDK 调用改成走 RouterBase 网关"
+  - "帮我给 RouterBase 设计主备模型回退路由"
 ---
 
 # RouterBase Gateway

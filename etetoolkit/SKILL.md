@@ -19,11 +19,12 @@ tags:
 examples:
   - Use etetoolkit for this task
   - Help me apply etetoolkit to my current project
-name_zh: ETE 进化树分析
-description_zh: 基于 ETE 4 分析、编辑、注释和可视化系统发育树，支持 Newick/Nexus 与分类学。
+name_zh: "ETE 进化树分析"
+description_zh: >-
+  用 ETE 4 读取、编辑、比较、注释和可视化系统发育树，支持 Newick/Nexus、拓扑比对、基因树事件、NCBI/GTDB 分类查询和出版级渲染。
 examples_zh:
-  - 使用 etetoolkit 完成此任务
-  - 帮我将 etetoolkit 应用到当前项目中
+  - "用 ETE 4 读取这棵 Newick 树，剪掉低支持度分支并输出 PDF"
+  - "比较两棵树的拓扑差异，计算 Robinson-Foulds 距离"
 ---
 
 # ETE Toolkit 4

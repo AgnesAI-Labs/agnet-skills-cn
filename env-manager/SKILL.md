@@ -22,13 +22,12 @@ tags:
 examples:
   - Use env manager for this task
   - Help me apply env manager to my current project
-name_zh: 环境管理器
+name_zh: "环境变量管理"
 description_zh: >-
-  跨开发、登台和生产环境管理环境变量和机密。当有人需要审核环境变量、在环境之间同步机密、检测丢失或不匹配的变量、轮换凭据或从现有环境设置新环境时使用。触发词：env
-  vars、环境变量、秘密、.env fi
+  管理开发、预发和生产环境的环境变量与密钥，审计缺失或不一致的变量，检测暴露的密钥，并在不中断服务的前提下轮换凭证。
 examples_zh:
-  - 使用环境管理器执行此任务
-  - 帮助我将环境管理器应用到我当前的项目中
+  - "帮我审计代码里引用的环境变量，找出 .env.example 里缺失的项"
+  - "对比一下 staging 和 production 的环境变量差异并同步"
 ---
 
 # Environment Manager

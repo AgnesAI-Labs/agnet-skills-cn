@@ -14,11 +14,12 @@ tags:
 examples:
   - Use spawn for this task
   - Help me apply spawn to my current project
-name_zh: 派生竞争Agent
-description_zh: 在 AgentHub 会话就绪后，于隔离的 git worktree 中启动各竞争 Agent。
+name_zh: "AgentHub 并行竞争智能体"
+description_zh: >-
+  在隔离的 git worktree 中启动多个子智能体并行处理同一任务，各自采用不同策略，并把任务分配写入 AgentHub 看板，用于最大化并行探索的价值。
 examples_zh:
-  - 使用派生竞争 Agent 处理当前任务
-  - 帮我在当前项目中派生竞争 Agent
+  - "在 AgentHub 会话里启动 4 个竞争子智能体，各自用不同策略解决这个问题"
+  - "帮我按模板派生几个并行智能体，并写好看板任务分配"
 ---
 
 # /agenthub:spawn — Launch Parallel Agents

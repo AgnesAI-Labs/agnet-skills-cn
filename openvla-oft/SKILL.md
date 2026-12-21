@@ -23,11 +23,12 @@ tags:
 examples:
   - Use fine tuning openvla oft for this task
   - Help me apply fine tuning openvla oft to my current project
-name_zh: OpenVLA微调
-description_zh: 微调与评测 OpenVLA-OFT 机器人动作策略，支持连续动作头、LoRA/FiLM 适配及真机服务端推理。
+name_zh: "OpenVLA-OFT 机器人微调"
+description_zh: >-
+  基于 OpenVLA-OFT 与 OpenVLA-OFT+ 微调和评估机器人动作生成策略，支持连续动作头、LoRA 适配和 FiLM 条件化，适用于 LIBERO 仿真与 ALOHA 真实场景。
 examples_zh:
-  - 使用 OpenVLA-OFT 微调完成此任务
-  - 帮我将 OpenVLA-OFT 微调应用到当前项目中
+  - "在 LIBERO 上复现 OpenVLA-OFT 的论文结果并评估检查点"
+  - "帮我用 LoRA 微调 OpenVLA-OFT+，并在 ALOHA 上部署推理服务"
 ---
 
 # OpenVLA-OFT

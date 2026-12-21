@@ -17,11 +17,12 @@ tags:
 examples:
   - Use scholar evaluation for this task
   - Help me apply scholar evaluation to my current project
-name_zh: 学术成果评审
-description_zh: 提供定性优先、证据可追溯的学术论文发展性评审，并审计低风险研究评估量表，不可用于人员排名或重大决策。
+name_zh: "学术成果评审"
+description_zh: >-
+  对论文、研究方案、文献综述等学术成果提供定性的、证据可追溯的发展性评审，并可审计低风险研究评估量规，严禁用于人员排名或重大决策。
 examples_zh:
-  - 在这个任务中使用学术成果评审
-  - 帮我将学术成果评审应用到当前项目中
+  - "帮我评审这篇论文初稿，指出论证和数据证据上的薄弱点"
+  - "审核这份研究评估量规是否记录了评分标准和证据来源"
 ---
 
 # Scholar Evaluation

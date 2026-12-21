@@ -20,13 +20,12 @@ tags:
 examples:
   - Use code documenter for this task
   - Help me apply code documenter to my current project
-name_zh: 代码记录器
+name_zh: "代码文档生成"
 description_zh: >-
-  为未记录或记录不充分的代码库生成全面的文档。当用户要求记录代码、添加 JSDoc/docstrings、创建 README
-  文件、生成架构文档、解释代码库的作用、生成入门指南或记录内部 API 时使用。适用于任何语言。
+  为缺少文档的代码库生成准确、结合上下文的文档，包括行内注释、JSDoc 或 docstring、模块说明、README、架构文档、内部 API 文档和新人上手指南，支持任意语言。
 examples_zh:
-  - 使用代码记录器执行此任务
-  - 帮助我将代码文档管理器应用到我当前的项目中
+  - "给这个 Python 模块补全函数 docstring 和用法示例"
+  - "根据这个仓库的代码生成一份架构总览和新人上手指南"
 ---
 
 # Code Documenter

@@ -21,13 +21,12 @@ tags:
 examples:
   - Use commitlint for this task
   - Help me apply commitlint to my current project
-name_zh: commitlint
+name_zh: "commitlint 提交规范检查"
 description_zh: >-
-  commitlint 检查 Git 提交消息是否遵循常规提交格式（类型（范围）：主题），如果不遵循则失败。当用户要求标准化提交消息、使用 husky
-  commit-msg 挂钩强制提交约定、CI 中的 lint 提交或 PR 提交、自定义规则或准备自动更改日志和语义的提交时使用
+  检查 Git 提交信息是否符合 Conventional Commits 格式，可在 husky commit-msg 钩子和 CI 中强制校验，支持自定义规则以配合自动生成 changelog 和语义化版本。
 examples_zh:
-  - 使用 commitlint 执行此任务
-  - 帮助我将 commitlint 应用于我当前的项目
+  - "给这个仓库配上 husky 和 commitlint，规范提交信息格式"
+  - "怎么把 commitlint 的 scope 限制成 monorepo 里的包名？"
 ---
 
 # commitlint

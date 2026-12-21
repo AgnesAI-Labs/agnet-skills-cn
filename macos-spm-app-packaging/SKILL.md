@@ -24,11 +24,12 @@ tags:
 examples:
   - Use macos spm app packaging for this task
   - Help me apply macos spm app packaging to my current project
-name_zh: macOS 应用打包
-description_zh: 无需 Xcode 工程即可将 SPM 可执行文件打包为标准 macOS .app，完成代码签名、公证及 DMG/ZIP 分发。
+name_zh: "macOS SwiftPM 应用打包"
+description_zh: >-
+  将 Swift Package Manager 可执行文件打包成真正的 macOS .app，涵盖构建、组装 bundle 与 Info.plist、签名、公证与装订，以及 zip 或 DMG 分发。
 examples_zh:
-  - 使用 macOS SPM 打包方案完成此任务
-  - 帮我将 macOS SPM 打包方案应用到当前项目中
+  - "把我的 SwiftPM 可执行文件打成 .app 并做签名和公证"
+  - "没有 Xcode 项目，怎么生成通用二进制并打包成 DMG"
 ---
 
 # macOS SwiftPM App Packaging

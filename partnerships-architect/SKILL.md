@@ -20,11 +20,12 @@ tags:
 examples:
   - Use partnerships architect for this task
   - Help me apply partnerships architect to my current project
-name_zh: 合作伙伴架构
-description_zh: 评估是否签约合作伙伴及层级（推荐、转售、OEM、SI 等），规划联合 GTM 与分成。
+name_zh: "合作伙伴架构设计"
+description_zh: >-
+  评估是否与潜在合作伙伴签约、应选择推荐、分销、OEM、SI 还是战略联盟层级，并生成 90 天联合 GTM 计划和收益分成模型及明确的止损条件。
 examples_zh:
-  - 将合作伙伴架构用于当前任务
-  - 帮我在当前项目中应用合作伙伴架构
+  - "有个潜在伙伴来谈 OEM 合作，帮我评估该给什么层级和分成比例"
+  - "帮我给现有渠道伙伴设计新的层级结构和 90 天联合推广计划"
 ---
 
 # partnerships-architect

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use cobra for this task
   - Help me apply cobra to my current project
-name_zh: 眼镜蛇
+name_zh: "Cobra Go 命令行框架"
 description_zh: >-
-  使用 Cobra（kubectl、Hugo 和 GitHub CLI 背后的库）在 Go 中构建命令行工具：子命令、标志、参数验证、生成的帮助和 shell
-  补全。当用户要求创建 Go CLI、添加子命令或标志、验证参数、使用 Viper 将标志绑定到配置文件和环境变量或生成 bash、zsh、
+  Cobra 是 Go 命令行框架，被 kubectl、Hugo 和 GitHub CLI 使用，支持子命令、flag、参数校验、自动生成帮助和 Shell 补全，并可与 Viper 绑定配置与环境变量。
 examples_zh:
-  - 使用 cobra 执行此任务
-  - 帮助我将 cobra 应用到我当前的项目中
+  - "用 Cobra 给这个 Go 工具加一个 status 子命令并支持服务名补全"
+  - "用 Viper 让 Cobra 的 flag 可以从配置文件和环境变量读取"
 ---
 
 # Cobra — Go CLI Framework

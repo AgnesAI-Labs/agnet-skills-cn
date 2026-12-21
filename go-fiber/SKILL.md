@@ -22,14 +22,12 @@ tags:
 examples:
   - Use go fiber for this task
   - Help me apply go fiber to my current project
-name_zh: 光纤
+name_zh: "Go Fiber Web 框架"
 description_zh: >-
-  Fiber 是一个受 Express.js 启发的 Go Web 框架，构建在 Fasthttp 上。当用户要求“使用 Fiber 在 Go 中构建
-  REST API”、“向 Fiber 应用程序添加中间件或速率限制”、“在 Fiber 中绑定和验证 JSON”、“将 Fiber v2 迁移到
-  v3”或“使用组构建路由”时，请使用它。涵盖设置、处理程序、请求绑定、中间件、错误处理
+  Fiber 是基于 Fasthttp、风格类似 Express 的 Go Web 框架，用于构建 REST API，支持路由分组、请求绑定校验、中间件、限流和优雅关闭，并说明 v2 到 v3 的差异。
 examples_zh:
-  - 使用光纤来完成此任务
-  - 帮助我将 go Fiber 应用到我当前的项目中
+  - "用 Fiber v3 写一个带 Bearer Token 鉴权和限流的用户 REST API。"
+  - "我的 Fiber 代码从 v2 升到 v3 后处理函数编译不过，帮我迁移。"
 ---
 
 # Fiber

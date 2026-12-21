@@ -19,11 +19,12 @@ tags:
 examples:
   - Use devcontainers for this task
   - Help me apply devcontainers to my current project
-name_zh: 开发容器
-description_zh: 使用开发容器定义可重复的开发环境。当用户要求标准化开发环境、设置 VS Code 远程容器、创建可重复的开发设置或更快地加入开发人员时使用。
+name_zh: "Dev Containers 开发环境"
+description_zh: >-
+  用 Dev Containers 定义可复现的开发环境，通过 .devcontainer/devcontainer.json 预装工具、扩展和数据库，让团队成员在 VS Code 或 Codespaces 中一键获得一致环境。
 examples_zh:
-  - 使用 devcontainers 执行此任务
-  - 帮助我将 devcontainers 应用到我当前的项目中
+  - "帮我们写一份 devcontainer 配置，包含 Node 22、Postgres 和常用 CLI 工具。"
+  - "新同事入职要装一整天环境，帮我用 Dev Containers 把这套开发环境标准化。"
 ---
 
 # Dev Containers

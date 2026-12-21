@@ -20,11 +20,12 @@ tags:
 examples:
   - Use startup metrics framework for this task
   - Help me apply startup metrics framework to my current project
-name_zh: 初创指标体系
-description_zh: 追踪并优化 SaaS 与 B2B 等初创核心指标，涵盖单位经济模型、CAC/LTV 与增长效率。
+name_zh: "初创企业指标体系"
+description_zh: >-
+  针对 SaaS、交易平台、消费和 B2B 初创公司，梳理种子轮到 A 轮应追踪的关键指标，涵盖单位经济模型、增长效率与现金管理，如 CAC、LTV、burn multiple、GMV、留存曲线等，并用于对标和投资人仪表盘。
 examples_zh:
-  - 在当前任务中使用初创指标体系
-  - 帮我将初创指标体系应用到当前项目中
+  - "帮我给公司定一套从种子轮到 A 轮的指标框架，算清 CAC 和 LTV"
+  - "准备董事会汇报，帮我整理 SaaS 和交易平台各自该展示的核心指标"
 ---
 
 # Startup Metrics Framework

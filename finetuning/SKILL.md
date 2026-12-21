@@ -20,11 +20,12 @@ tags:
 examples:
   - Use finetuning for this task
   - Help me apply finetuning to my current project
-name_zh: 模型微调与部署
-description_zh: 在Microsoft Foundry通过SFT、DPO或RFT微调模型，涵盖数据准备、训练提交、评估及部署。
+name_zh: "Microsoft Foundry 模型微调"
+description_zh: >-
+  在 Microsoft Foundry 上用 SFT 监督微调、DPO 偏好优化或带评分器的 RFT 强化学习微调模型，覆盖训练数据准备、训练任务提交与监控、评分器校准、模型部署和效果评估。
 examples_zh:
-  - 使用模型微调与部署功能完成此任务
-  - 帮我在当前项目中应用模型微调流程
+  - "帮我在 Microsoft Foundry 上准备 SFT 训练数据并提交微调任务"
+  - "微调好的模型要怎么部署和评估，给我一套完整流程"
 ---
 
 # Fine-Tuning on Microsoft Foundry

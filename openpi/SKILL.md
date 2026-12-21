@@ -22,11 +22,12 @@ tags:
 examples:
   - Use fine tuning serving openpi for this task
   - Help me apply fine tuning serving openpi to my current project
-name_zh: OpenPI微调部署
-description_zh: 基于 JAX/PyTorch 微调与部署 Physical Intelligence OpenPI（pi0 系列）机器人策略模型。
+name_zh: "OpenPI 机器人策略微调"
+description_zh: >-
+  使用 JAX 或 PyTorch 后端微调并部署 Physical Intelligence 的 OpenPI 模型（pi0、pi0-fast、pi0.5），用于 ALOHA、DROID、LIBERO 等环境的机器人策略推理，涵盖检查点转换与推理服务。
 examples_zh:
-  - 使用 OpenPI 微调与部署完成此任务
-  - 帮我将 OpenPI 微调与部署应用到当前项目中
+  - "帮我把 pi0 模型微调到自定义机器人数据集上"
+  - "把 JAX 检查点转成 PyTorch，并启动策略推理服务"
 ---
 
 # OpenPI Fine-Tuning and Serving

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use competitor content analyzer for this task
   - Help me apply competitor content analyzer to my current project
-name_zh: 竞品内容分析
-description_zh: 追踪竞争对手的博客、白皮书与内容策略，识别自身内容布局中的空白与机会。
+name_zh: "竞品内容分析"
+description_zh: >-
+  追踪竞品的博客文章、白皮书和内容策略，识别自身内容体系中的选题缺口与机会，并给出可执行的策略建议。
 examples_zh:
-  - 使用竞品内容分析完成此任务
-  - 帮我将竞品内容分析应用到当前项目
+  - "分析一下竞品最近三个月发的博客，看看我们缺哪些选题"
+  - "帮我追踪竞品的内容更新节奏，做一份内容差距报告"
 ---
 
 # Competitor Content Analyzer

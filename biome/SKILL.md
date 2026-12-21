@@ -21,14 +21,12 @@ tags:
 examples:
   - Use biome for this task
   - Help me apply biome to my current project
-name_zh: 生物群落
+name_zh: "Biome 代码检查格式化"
 description_zh: >-
-  Biome 是一个基于 Rust 的工具，可以格式化代码并检查 JavaScript、TypeScript、JSX、JSON 和
-  CSS，并对导入进行排序，作为 ESLint 加 Prettier 的更快替代品。当用户想要设置 biome.json、替换 ESLint 或
-  Prettier、迁移其配置、在 CI 或预提交中运行 lint 和格式或配置 VS Code 扩展时使用。
+  Biome 是用 Rust 编写的代码格式化与检查工具，统一处理 JavaScript、TypeScript、JSON 和 CSS 的格式化、lint 与导入排序，可替代 ESLint 加 Prettier。
 examples_zh:
-  - 使用生物群系执行此任务
-  - 帮助我将生物群落应用到我当前的项目中
+  - "帮我把项目的 ESLint 和 Prettier 配置迁移到 biome.json"
+  - "在 pre-commit 里接入 Biome，提交前自动格式化和检查代码"
 ---
 
 # Biome — Fast Linter and Formatter (ESLint + Prettier Replacement)

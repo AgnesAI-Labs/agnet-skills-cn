@@ -22,13 +22,12 @@ tags:
 examples:
   - Use db backup for this task
   - Help me apply db backup to my current project
-name_zh: 数据库备份
+name_zh: "数据库备份与容灾"
 description_zh: >-
-  为 PostgreSQL、MySQL、MongoDB 和 Redis
-  设置自动数据库备份、还原和灾难恢复过程。当您需要实施备份计划、时间点恢复、跨区域复制、备份验证或灾难恢复操作手册时使用。触发词：数据库备份、pg_dump、mysqldump、mongodump、灾难恢复
+  为 PostgreSQL、MySQL、MongoDB 和 Redis 搭建自动备份、恢复与容灾流程，覆盖备份调度、时间点恢复、WAL 归档、跨区域复制、备份校验和灾难恢复手册，依据 RPO/RTO 制定策略。
 examples_zh:
-  - 使用数据库备份执行此任务
-  - 帮助我将数据库备份应用到我当前的项目
+  - "给 PostgreSQL 设计一套每日备份到 S3 并自动校验可恢复性的方案"
+  - "帮我写一份 MySQL 误删库后的灾难恢复手册，包含恢复步骤"
 ---
 
 # Database Backup

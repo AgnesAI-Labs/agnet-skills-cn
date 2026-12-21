@@ -22,15 +22,12 @@ tags:
 examples:
   - Use rspack for this task
   - Help me apply rspack to my current project
-name_zh: rspack
+name_zh: "Rspack 打包工具"
 description_zh: >-
-  Rspack 是一个基于 Rust 的 JavaScript 捆绑器，具有与 webpack 兼容的配置、加载器和插件 API，专为更快的构建而构建。
-  Use when someone asks to "speed up webpack", "migrate from webpack to Rspack",
-  "set up Rspack", "fast bundler for React and TypeScript", or "replace
-  babel-loader and css-loader".涵盖安装 Rspack 2、转换 w
+  Rspack 是用 Rust 编写、兼容 webpack 配置与 loader 和插件 API 的 JavaScript 打包器，内置 SWC 转译和 CSS 支持，适合加速 webpack 构建或迁移现有项目。
 examples_zh:
-  - 使用 rspack 执行此任务
-  - 帮助我将 rspack 应用到我当前的项目中
+  - "帮我把这个要 60 秒的 webpack 构建迁移到 Rspack"
+  - "从零搭建一个用 Rspack 打包的 React 和 TypeScript 项目"
 ---
 
 # Rspack

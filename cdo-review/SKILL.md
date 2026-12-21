@@ -15,11 +15,12 @@ tags:
 examples:
   - Use cdo review for this task
   - Help me apply cdo review to my current project
-name_zh: CDO数据评审
-description_zh: 质询涉及训练数据版权、数据架构设计或数据变现路径的规划方案。
+name_zh: "CDO 数据战略评审"
+description_zh: >-
+  从首席数据官视角审视涉及训练数据授权、数据架构或数据变现的计划，用六个关键问题检验相关决策是否成立。
 examples_zh:
-  - 使用 CDO 数据评审完成此任务
-  - 帮我审查当前项目的数据架构与训练数据合规性
+  - "帮我用 CDO 视角挑战这份用客户数据训练模型的计划"
+  - "数据架构选 Snowflake 还是 Databricks，先按 CDO 六问审一遍"
 ---
 
 # /c-level-agents:cdo-review — CDO Forcing Questions

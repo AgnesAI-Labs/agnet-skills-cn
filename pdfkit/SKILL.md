@@ -21,11 +21,12 @@ tags:
 examples:
   - Use pdfkit for this task
   - Help me apply pdfkit to my current project
-name_zh: PDFKit 生成PDF
-description_zh: 在 Node.js 与浏览器中生成 PDF 的 JS 库，支持文本、图片、矢量图形、表格、自定义字体及 Express 流式输出。
+name_zh: "PDFKit 生成 PDF"
+description_zh: >-
+  PDFKit 是用于 Node.js 和浏览器的 JavaScript PDF 生成库，支持文本、图片、矢量图形、表格、自定义字体和流式输出。适用于用代码生成发票、报表、带页码的文档，或从 Express 路由直接流式输出 PDF。
 examples_zh:
-  - 使用 PDFKit 处理此任务
-  - 帮我将 PDFKit 应用到当前项目中
+  - "用 Node 和 PDFKit 生成一张带明细表格的发票 PDF"
+  - "给这份长报告 PDF 加上第 X 页 共 Y 页的页码"
 ---
 
 # PDFKit

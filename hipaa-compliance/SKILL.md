@@ -23,14 +23,12 @@ tags:
 examples:
   - Use hipaa compliance for this task
   - Help me apply hipaa compliance to my current project
-name_zh: hipaa 合规性
+name_zh: "HIPAA 合规"
 description_zh: >-
-  处理受保护健康信息 (PHI) 的软件的 HIPAA 合规性：哪些数据算作
-  PHI、安全规则对加密、访问控制、审核控制和注销的要求、业务伙伴协议如何运作以及违规通知规则截止日期。当有人要求“使此应用程序符合 HIPAA
-  要求”、“加密 PHI”时使用
+  面向处理受保护健康信息（PHI）的软件，说明哪些数据属于 PHI，以及安全规则对加密、访问控制、审计和 BAA 的要求与数据泄露通知期限。
 examples_zh:
-  - 使用 hipaa 合规性来执行此任务
-  - 帮助我将 hipaa 合规性应用到我当前的项目中
+  - "我们是一个检验结果 SaaS，帮我评估 HIPAA 合规差距"
+  - "给患者记录加审计日志并加密 PHI，需要做哪些改动"
 ---
 
 # HIPAA Compliance

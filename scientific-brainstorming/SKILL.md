@@ -19,11 +19,12 @@ tags:
 examples:
   - Use scientific brainstorming for this task
   - Help me apply scientific brainstorming to my current project
-name_zh: 科学头脑风暴
-description_zh: 以证据为导向促进科研创意生成，支持独立构思、结构化讨论、显式假设梳理、对抗性审查与决策日志记录，用于早期方向筛选。
+name_zh: "科研头脑风暴"
+description_zh: >-
+  用于早期科研选题与方向优先排序，通过独立发散、结构化讨论、显式假设、对抗式评审和决策记录，产出有证据意识的候选研究方向，而非验证结论。
 examples_zh:
-  - 在这个任务中使用科学头脑风暴
-  - 帮我将科学头脑风暴应用到当前项目中
+  - "帮我围绕肿瘤早筛的液体活检方向做一轮头脑风暴，列出几个值得探索的候选课题"
+  - "把团队提出的三个研究方向按可行性和证据强度排序，并记录取舍理由"
 ---
 
 # Scientific Brainstorming

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork rfp response for this task
   - Help me apply cowork rfp response to my current project
-name_zh: RFP 标书应答
-description_zh: 结合 RFP 需求与历史方案库生成逐条合规矩阵及应答草稿，提前识别否决项与无法满足的条件。
+name_zh: "RFP 标书应答"
+description_zh: >-
+  把 RFP 与公司过往方案、案例和能力文档结合，生成逐条需求的合规矩阵和应答草稿，并在投入写作前标出废标项和无法满足的要求。
 examples_zh:
-  - 使用 RFP 标书应答完成此任务
-  - 帮我将 RFP 标书应答应用到当前项目
+  - "帮我拆解这份 RFP 的所有需求，做成合规矩阵并判断值不值得投标"
+  - "根据我们以前的标书和案例，起草这份 RFP 的应答初稿，标出无法满足的条款"
 ---
 
 # Cowork RFP Response

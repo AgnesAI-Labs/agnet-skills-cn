@@ -22,11 +22,12 @@ tags:
 examples:
   - Use orpc for this task
   - Help me apply orpc to my current project
-name_zh: oRPC 类型安全API
-description_zh: 端到端类型安全的 TypeScript API 框架，基于 Zod 编写服务端过程即可零代码生成强类型客户端、REST 接口与 OpenAPI。
+name_zh: "oRPC 类型安全 API"
+description_zh: >-
+  oRPC 是 TypeScript 端到端类型安全 API 框架，用 Zod 定义服务端过程即可自动得到类型化客户端、RPC 端点、REST 端点和 OpenAPI 文档，无需代码生成。
 examples_zh:
-  - 使用 oRPC 处理此任务
-  - 帮我将 oRPC 应用到当前项目中
+  - "给现有的 Node 服务用 oRPC 搭一套类型安全的 API"
+  - "从这个 oRPC 路由生成 OpenAPI 文档给合作方团队"
 ---
 
 # oRPC — Type-safe APIs with typed client and OpenAPI

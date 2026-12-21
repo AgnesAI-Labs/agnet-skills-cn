@@ -19,11 +19,12 @@ tags:
 examples:
   - Use brand voice analyzer for this task
   - Help me apply brand voice analyzer to my current project
-name_zh: 品牌语调分析器
-description_zh: 分析网站、博客、邮件和社媒文案以提炼品牌语调，生成风格指南并审核新内容一致性。
+name_zh: "品牌语态分析"
+description_zh: >-
+  读取公司官网文案、博客、邮件和社交媒体内容，提炼语气、用词习惯、句式、个性特征与偏好词汇，生成品牌语态指南 brand-voice-guide.md，并可按该指南审阅新内容。
 examples_zh:
-  - 使用品牌语调分析器完成此任务
-  - 帮我将品牌语调分析器应用到当前项目
+  - "分析我们官网和博客的文案，整理一份品牌语态指南"
+  - "按现有的品牌语态指南，给这篇新品公告打分并指出不符合的地方"
 ---
 
 # Brand Voice Analyzer

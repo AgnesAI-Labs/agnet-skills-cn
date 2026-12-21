@@ -21,11 +21,12 @@ tags:
 examples:
   - Use nemo guardrails for this task
   - Help me apply nemo guardrails to my current project
-name_zh: NeMo安全护栏
-description_zh: NVIDIA的LLM应用运行时安全框架，基于Colang 2.0提供越狱检测、输入输出校验、事实核查、幻觉识别、PII过滤与毒性检测。
+name_zh: "NeMo Guardrails 安全护栏"
+description_zh: >-
+  NVIDIA 的运行时安全框架，用 Colang 2.0 DSL 为大语言模型应用配置可编程护栏，提供越狱检测、输入输出校验、事实核查、幻觉检测、PII 过滤和毒性检测。
 examples_zh:
-  - 在这个任务中使用 nemo-guardrails
-  - 帮我将 nemo-guardrails 应用到当前项目中
+  - "给我们的客服机器人加上 NeMo Guardrails 的越狱检测和 PII 过滤"
+  - "用 NeMo Guardrails 写一套输入输出自检规则，拦住提示注入攻击"
 ---
 
 # NeMo Guardrails - Programmable Safety for LLMs

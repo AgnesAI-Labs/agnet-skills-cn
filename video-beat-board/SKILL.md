@@ -19,11 +19,12 @@ tags:
 examples:
   - Use video beat board for this task
   - Help me apply video beat board to my current project
-name_zh: 视频节拍分镜
-description_zh: 按语速与阅读速度精确测算视频旁白时长，将脚本拆分为定时分镜表，超时则提示需删减的精确字数。
+name_zh: "视频节拍分镜"
+description_zh: >-
+  把视频脚本拆成带时间轴的镜头节拍表，按语音 150 词每分钟、阅读 180 词每分钟估算每段时长，脚本超时直接拒绝并精确给出需要删减的词数。
 examples_zh:
-  - 使用视频节拍分镜处理此任务
-  - 帮我将视频节拍分镜应用到当前项目
+  - "帮我把这段 30 秒口播脚本排成节拍表，看看旁白是否塞得下"
+  - "这条宣传片脚本太长了，算一下要砍掉多少词才能压进 45 秒"
 ---
 
 # Video Beat Board

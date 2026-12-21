@@ -20,11 +20,12 @@ tags:
 examples:
   - Use saga orchestration for this task
   - Help me apply saga orchestration to my current project
-name_zh: Saga 事务编排
-description_zh: 实现分布式事务与跨聚合工作流的 Saga 模式，设计跨微服务失败补偿动作与事件驱动协调器。
+name_zh: "Saga 分布式事务编排"
+description_zh: >-
+  实现分布式事务的 Saga 模式，为跨微服务的订单、支付、库存等流程设计补偿动作和编排或编舞协调器，并排查生产环境中的补偿卡住问题。
 examples_zh:
-  - 使用 Saga 事务编排处理此任务
-  - 帮我将 Saga 事务编排应用到当前项目
+  - "帮我给下单流程设计一套跨库存、支付和物流的 Saga 补偿逻辑"
+  - "生产环境有 Saga 卡在 COMPENSATING 状态，帮我排查原因"
 ---
 
 # Saga Orchestration

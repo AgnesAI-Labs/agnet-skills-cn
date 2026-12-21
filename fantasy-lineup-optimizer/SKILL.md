@@ -16,11 +16,12 @@ tags:
 examples:
   - Use fantasy lineup optimizer for this task
   - Help me apply fantasy lineup optimizer to my current project
-name_zh: 梦幻体育阵容优化
-description_zh: 综合对阵、伤病、天气与盘口数据，为 NFL、NBA、MLB 等梦幻联赛给出含置信度的首发建议。
+name_zh: "梦幻体育阵容优化"
+description_zh: >-
+  结合对阵、伤病、天气和赔率分析，为 NFL、NBA、MLB、NHL 和足球的梦幻体育提供带置信度的首发与替补建议。
 examples_zh:
-  - 使用梦幻体育阵容优化完成此任务
-  - 帮我将梦幻体育阵容优化应用到当前项目
+  - "帮我决定这周 NBA 梦幻阵容里该首发谁、该把谁放替补"
+  - "分析本周 NFL 对阵和伤病情况，给出带置信度的阵容调整建议"
 ---
 
 # Fantasy Lineup Optimizer

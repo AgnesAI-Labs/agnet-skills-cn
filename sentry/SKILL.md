@@ -22,13 +22,12 @@ tags:
 examples:
   - Use sentry for this task
   - Help me apply sentry to my current project
-name_zh: 哨兵
+name_zh: "Sentry 错误监控"
 description_zh: >-
-  Sentry 捕获应用程序错误、跟踪性能、记录会话重播并跟踪发布运行状况。在集成 Sentry
-  SDK、配置警报、分析堆栈跟踪、上传源映射或跟踪生产中的发布运行状况时，请使用此技能。触发词：哨兵、错误监控、错误跟踪、性能监控、源
+  Sentry 是应用错误监控与性能追踪平台，捕获未处理异常、跟踪 Web Vitals 性能、记录会话回放并监测版本健康度，支持 JavaScript、Python、Go 及移动端 SDK 集成与告警配置。
 examples_zh:
-  - 使用哨兵执行此任务
-  - 帮助我将哨兵应用到我当前的项目中
+  - "帮我给这个 Next.js 项目接入 Sentry 并配置 source map 上传"
+  - "分析这条 Sentry 报错堆栈，看看生产环境为什么频繁抛异常"
 ---
 
 # Sentry

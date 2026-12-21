@@ -17,11 +17,12 @@ tags:
 examples:
   - Use terraform style guide for this task
   - Help me apply terraform style guide to my current project
-name_zh: HCL编码规范
-description_zh: 遵循HashiCorp官方样式指南与最佳实践，生成并审查规范的Terraform HCL代码。
+name_zh: "Terraform HCL 风格指南"
+description_zh: >-
+  按照 HashiCorp 官方风格约定生成和审查 Terraform HCL 代码，涵盖文件组织、缩进对齐、命名规范、变量输出、for_each 动态资源、版本锁定和安全实践。
 examples_zh:
-  - 使用 HCL 编码规范完成此任务
-  - 帮我按规范编写或审查当前项目的 Terraform 代码
+  - "帮我按 HashiCorp 官方风格重写这份 Terraform 配置，统一命名和格式"
+  - "这段 HCL 用了 count 创建资源，帮我改成更推荐的 for_each 写法"
 ---
 
 # Terraform Style Guide

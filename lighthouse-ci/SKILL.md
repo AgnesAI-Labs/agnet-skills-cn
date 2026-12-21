@@ -21,11 +21,12 @@ tags:
 examples:
   - Use lighthouse ci for this task
   - Help me apply lighthouse ci to my current project
-name_zh: LighthouseCI
-description_zh: 在每次 PR 中自动运行 Lighthouse 审计，校验 Core Web Vitals、无障碍及性能预算并上传报告。
+name_zh: "Lighthouse CI 性能审计"
+description_zh: >-
+  Lighthouse CI（lhci）在每次拉取请求上运行 Google Lighthouse 审计，对照断言或性能预算检查分数与核心指标，并上传报告，用于在 CI 中追踪 Core Web Vitals、防止性能回退和做无障碍审计。
 examples_zh:
-  - 使用 Lighthouse CI 完成此任务
-  - 帮我将 Lighthouse CI 应用到当前项目中
+  - "给定价页配置 Lighthouse CI 性能预算，让它变慢时直接拦截 PR"
+  - "在 GitHub Actions 里加上每页 lhci 审计，并检查脚本资源体积预算"
 ---
 
 # Lighthouse CI

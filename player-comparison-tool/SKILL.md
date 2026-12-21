@@ -16,11 +16,12 @@ tags:
 examples:
   - Use player comparison tool for this task
   - Help me apply player comparison tool to my current project
-name_zh: 球员数据对比
-description_zh: 结合时代、比赛节奏与联赛差异进行球员横向数据对比，并用通俗语言解读高阶指标。
+name_zh: "球员数据对比"
+description_zh: >-
+  跨时代、跨联赛并排对比球员数据，结合比赛节奏与联盟差异做背景校正，并用通俗语言解释进阶高阶指标，适合体育数据分析与球迷讨论。
 examples_zh:
-  - 使用球员数据对比完成此任务
-  - 帮我将球员数据对比应用到当前项目中
+  - "对比乔丹和詹姆斯巅峰期的得分效率，按时代节奏做校正"
+  - "帮我比较梅西和C罗的联赛进球数据，解释一下 xG 这类高阶指标"
 ---
 
 # Player Comparison Tool

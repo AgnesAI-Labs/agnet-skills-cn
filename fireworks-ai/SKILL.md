@@ -21,14 +21,12 @@ tags:
 examples:
   - Use fireworks ai for this task
   - Help me apply fireworks ai to my current project
-name_zh: 烟花ai
+name_zh: "Fireworks AI 推理集成"
 description_zh: >-
-  Fireworks AI 通过兼容 OpenAI 的无服务器 API 和专用部署运行开放权重
-  LLM（Kimi、GLM、DeepSeek、Qwen、gpt-oss 等）。在集成 Fireworks 推理、流式聊天、工具调用、JSON
-  架构结构化输出、提示缓存、批量推理或使用 firectl 微调模型并提供结果时使用。
+  通过 Fireworks AI 的 OpenAI 兼容接口调用 Kimi、GLM、DeepSeek、Qwen 等开源权重模型，支持流式对话、工具调用、JSON Schema 结构化输出、提示缓存、批量推理，以及用 firectl 微调并部署模型。
 examples_zh:
-  - 使用烟花 ai 来完成此任务
-  - 帮助我将烟花人工智能应用到我当前的项目中
+  - "帮我把应用里的聊天接口接到 Fireworks AI 上，要支持流式输出"
+  - "用 Fireworks 的 firectl 微调一个分类模型并部署成专用实例"
 ---
 
 # Fireworks AI — Fast Open-Source Model Inference

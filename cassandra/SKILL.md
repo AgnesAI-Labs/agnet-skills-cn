@@ -23,13 +23,12 @@ tags:
 examples:
   - Use cassandra for this task
   - Help me apply cassandra to my current project
-name_zh: 卡桑德拉
+name_zh: "Apache Cassandra 分布式数据库"
 description_zh: >-
-  Apache Cassandra 是一种分布式 NoSQL 数据库，专为高可用性和线性可扩展性而设计。学习 CQL（Cassandra
-  查询语言）、使用分区键的数据建模、复制策略以及使用 DataStax 驱动程序与 Node.js 集成。
+  Apache Cassandra 分布式 NoSQL 数据库的建模、CQL 操作与运维指南，覆盖本地节点启动、副本与一致性配置以及 Node.js 和 Python 驱动用法。
 examples_zh:
-  - 使用 cassandra 执行此任务
-  - 帮助我将 cassandra 应用到我当前的项目中
+  - "帮我在本地用 Docker 起一个 Cassandra 节点并建好 users 和 posts 表"
+  - "用 Node.js 驱动写一段查询用户最新帖子的代码"
 ---
 
 # Cassandra

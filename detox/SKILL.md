@@ -24,14 +24,12 @@ tags:
 examples:
   - Use detox for this task
   - Help me apply detox to my current project
-name_zh: 排毒
+name_zh: "Detox 测试框架"
 description_zh: >-
-  Detox 是一个针对 React Native 应用程序的灰盒端到端测试框架：它在 iOS 模拟器或 Android 模拟器上针对应用程序运行 Jest
-  测试，并在每个步骤之前等待应用程序空闲。当用户想要设置 Detox、编写或修复 React Native E2E 测试、调试挂起或找不到元素的测试或在 CI
-  中运行 Detox 时使用。阿尔斯
+  Detox 是 Wix 开源的 React Native 灰盒端到端测试框架，用 Jest 驱动真实应用在 iOS 模拟器或 Android 模拟器上运行，每步等待应用空闲以减少时序不稳定，适合搭建、调试和 CI 集成。
 examples_zh:
-  - 使用排毒来完成此任务
-  - 帮助我将排毒应用到我当前的项目中
+  - "帮我给现有 React Native 项目配置 Detox，并在 iOS 模拟器上跑通登录测试。"
+  - "这个 Detox 测试卡在带加载圈的页面不动了，帮我排查原因。"
 ---
 
 # Detox

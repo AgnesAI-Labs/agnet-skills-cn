@@ -21,14 +21,12 @@ tags:
 examples:
   - Use anything llm for this task
   - Help me apply anything llm to my current project
-name_zh: 任何 llm
+name_zh: "AnythingLLM 私有文档问答"
 description_zh: >-
-  一体化私人 AI 应用程序，可使用任何本地或托管的 LLM、内置矢量数据库和开发人员 REST API 在工作区中与您自己的文档聊天。当有人要求“在
-  Docker 中运行 AnythingLLM”、“私下与我的 PDF 聊天”、“创建工作区并通过 API 上传文档”、“生成 AnythingLLM API
-  密钥”或“连接”时使用
+  AnythingLLM 是一体化私有 AI 应用，把文档上传到工作区后分块向量化，支持任意本地或托管大语言模型、内置向量数据库和开发者 REST API，适用于私有文档问答与 Docker 部署。
 examples_zh:
-  - 使用任何 llm 来完成此任务
-  - 帮助我将 llm 的任何内容应用到我当前的项目中
+  - "帮我在本地用 Docker 跑起 AnythingLLM，并连接 Ollama 做私有 PDF 问答"
+  - "通过 AnythingLLM 的 API 创建一个工作区，上传员工手册并生成 API Key"
 ---
 
 # AnythingLLM — private document chat with workspaces

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use internal linking for this task
   - Help me apply internal linking to my current project
-name_zh: 反向内链导流
-description_zh: 在代码库中实施反向内链导流，编辑高流量科普文章为 /pricing、/use-cases、/vs 及工具页注入上下文链接。
+name_zh: "内链导流优化"
+description_zh: >-
+  在仓库中执行反向内链优化，直接编辑高流量资讯文章，向定价页、用例页、对比页和工具页注入上下文链接与产品引导，并输出前后入链对比表。
 examples_zh:
-  - 使用反向内链导流完成此任务
-  - 帮我将反向内链导流应用到当前项目中
+  - "帮我检查博客里的孤儿页面并把流量导向定价页"
+  - "给这几篇高流量文章加上指向 /vs 对比页的内链"
 ---
 
 # Internal Linking

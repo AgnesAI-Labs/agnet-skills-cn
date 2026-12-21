@@ -20,13 +20,12 @@ tags:
 examples:
   - Use aircrack ng for this task
   - Help me apply aircrack ng to my current project
-name_zh: 气裂纹
+name_zh: "aircrack-ng 无线安全审计"
 description_zh: >-
-  使用 Aircrack-ng 套件审核 Wi-Fi 网络。当用户要求测试自己的无线网络、捕获 WPA2
-  握手、离线破解捕获的握手、将适配器置于监控模式或在授权参与下执行无线渗透测试时使用。
+  使用 aircrack-ng 套件审计 Wi-Fi 网络，包括将网卡切换到监听模式、扫描周边网络、捕获 WPA/WPA2 四次握手并在离线状态用字典破解，仅限自有或已获书面授权的网络。
 examples_zh:
-  - 使用aircrack ng 执行此任务
-  - 帮助我将aircrack ng应用到我当前的项目中
+  - "帮我把网卡切到监听模式，扫描我家 Wi-Fi 并抓取一个 WPA2 握手包"
+  - "对已授权的测试网络抓包后用 Hashcat 做 GPU 加速离线破解"
 ---
 
 # Aircrack-ng

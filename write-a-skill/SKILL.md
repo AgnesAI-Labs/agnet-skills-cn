@@ -16,11 +16,12 @@ tags:
 examples:
   - Use write a skill for this task
   - Help me apply write a skill to my current project
-name_zh: 编写新技能
-description_zh: 按照规范目录结构、渐进式披露原则及配套资源模板，从零编写并构建新的 Agent Skill。
+name_zh: "编写智能体技能"
+description_zh: >-
+  按规范结构创建新的智能体技能，包含渐进式信息披露、SKILL.md 模板、脚本与捆绑资源，并说明何时添加脚本和写好触发描述。
 examples_zh:
-  - 使用编写新技能处理此任务
-  - 帮我将编写新技能应用到当前项目中
+  - "帮我新建一个技能，用来把会议记录整理成行动项"
+  - "检查这个技能的 SKILL.md 结构是否符合渐进式披露规范"
 ---
 
 # Writing Skills

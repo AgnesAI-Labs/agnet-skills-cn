@@ -17,11 +17,12 @@ tags:
 examples:
   - Use skill retro for this task
   - Help me apply skill retro to my current project
-name_zh: 技能复盘评分
-description_zh: 基于真实会话历史采集数据，按双维度评分标准评估已安装 Skill 的实效并把关修订。
+name_zh: "技能复盘评分"
+description_zh: >-
+  基于本地真实会话历史给技能打分，收集 Claude Code 和 Codex 会话记录，按两套评分标准评估技能使用效果，并用聚合脚本把关技能修改建议，全程本地运行并脱敏。
 examples_zh:
-  - 使用技能复盘评分处理此任务
-  - 帮我将技能复盘评分应用到当前项目中
+  - "根据最近的会话记录给已安装的技能打个分，看看哪些真正有用"
+  - "我想修改几个技能，先看历史会话里的使用证据再给建议"
 ---
 
 # skill-retro — grade the agent setup from real sessions

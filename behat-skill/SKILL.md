@@ -17,11 +17,12 @@ tags:
 examples:
   - Use behat skill for this task
   - Help me apply behat skill to my current project
-name_zh: Behat 测试
-description_zh: 生成基于 Gherkin 特性文件与 MinkContext 的 PHP Behat BDD 浏览器自动化测试。
+name_zh: "Behat BDD 测试"
+description_zh: >-
+  为 PHP 项目生成 Behat BDD 测试，包括 Gherkin 特性文件、MinkContext 浏览器测试和自定义上下文，适用于 PHP 行为驱动开发。
 examples_zh:
-  - 请使用 Behat 测试完成此任务
-  - 帮我将 Behat 测试应用到当前项目中
+  - "帮我给 PHP 登录功能写一个 Behat 特性文件，并用 Mink 跑浏览器场景"
+  - "配置 behat.yml 让 Behat 连接 Selenium 做端到端测试"
 ---
 
 # Behat BDD Skill

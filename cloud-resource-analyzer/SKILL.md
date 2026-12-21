@@ -21,13 +21,12 @@ tags:
 examples:
   - Use cloud resource analyzer for this task
   - Help me apply cloud resource analyzer to my current project
-name_zh: 云资源分析仪
+name_zh: "云资源闲置分析"
 description_zh: >-
-  跨 AWS、GCP 或 Azure 帐户查找孤立、闲置和未充分利用的云资源。当有人需要审核云支出、查找未使用的 EBS 卷、过时的快照、未附加的
-  IP、空闲的负载均衡器或超大的 RDS 实例时使用。触发词：云浪费、孤立资源、未使用的卷、云审计、基础设施清理、cl
+  扫描 AWS、GCP 或 Azure 账号，找出孤立、闲置或配置过大的资源，如未挂载 EBS 卷、过期快照、未绑定 IP、空闲负载均衡和过大 RDS 实例，并生成清理报告和删除脚本。
 examples_zh:
-  - 使用云资源分析器执行此任务
-  - 帮助我将云资源分析器应用到我当前的项目中
+  - "扫描我们的 AWS 账号，找出没挂载的 EBS 卷和过期快照，估算能省多少"
+  - "审计 GCP 上闲置的负载均衡和未绑定 IP，生成安全的清理脚本"
 ---
 
 # Cloud Resource Analyzer

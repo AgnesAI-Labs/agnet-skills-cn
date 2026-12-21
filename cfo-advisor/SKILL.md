@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cfo advisor for this task
   - Help me apply cfo advisor to my current project
-name_zh: CFO财务顾问
-description_zh: 创业公司财务分析：现金流跑道与烧钱率、单位经济效益(LTV/CAC/回本周期)、融资与股权稀释。
+name_zh: "CFO 财务顾问"
+description_zh: >-
+  面向创业公司 CFO 的财务决策框架，围绕现金跑道、单位经济模型（LTV、CAC、回本周期）、融资与股权稀释等问题给出建议。
 examples_zh:
-  - 使用 CFO 财务顾问完成此任务
-  - 帮我分析当前项目的现金流、烧钱率与单位经济效益
+  - "帮我算算按现在的烧钱速度还能撑多久，需要什么时候启动融资"
+  - "看看我们的 LTV、CAC 和回本周期是否健康"
 ---
 
 # CFO Advisor

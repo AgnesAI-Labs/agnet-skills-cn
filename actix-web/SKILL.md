@@ -21,14 +21,12 @@ tags:
 examples:
   - Use actix web for this task
   - Help me apply actix web to my current project
-name_zh: actix 网络
+name_zh: "Actix Web 框架"
 description_zh: >-
-  Actix Web 是 Rust 的高性能异步 Web 框架。它提供类型安全的提取器、路由、中间件和内置测试工具，用于构建快速、内存安全的 HTTP
-  API。当用户要求构建 Rust REST API、添加 Actix 处理程序或中间件、使用 ResponseError 处理错误、共享数据库池或测试
-  Actix 服务时使用
+  Actix Web 是 Rust 的高性能异步 Web 框架，提供类型安全提取器、路由、中间件和内置测试工具，适合构建快速且内存安全的 HTTP API。涵盖处理器、错误处理、数据库连接池和测试写法。
 examples_zh:
-  - 使用 actix web 执行此任务
-  - 帮助我将 actix web 应用到我当前的项目中
+  - "用 Actix Web 写一个 Rust 的文章 REST API，接入 PostgreSQL"
+  - "给这个 Actix 服务加一个鉴权中间件，并写集成测试验证返回 401"
 ---
 
 # Actix Web

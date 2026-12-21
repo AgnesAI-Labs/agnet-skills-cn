@@ -22,11 +22,12 @@ tags:
 examples:
   - Use worldmonitor for this task
   - Help me apply worldmonitor to my current project
-name_zh: 全球情报监控
-description_zh: 开源实时全球情报面板，聚合新闻、冲突、市场与基建数据，支持通过 MCP、REST API、CLI 与 SDK 查询风险简报。
+name_zh: "World Monitor 情报监控"
+description_zh: >-
+  World Monitor 开源实时全球情报看板，聚合新闻、冲突、市场、海运、航空、网络和基础设施数据，可通过 MCP 服务器、REST API、CLI 和 SDK 查询。
 examples_zh:
-  - 使用 worldmonitor 完成此任务
-  - 帮我将 worldmonitor 应用到当前项目
+  - "通过 World Monitor 的 MCP 服务器查某个国家的风险评分"
+  - "从 World Monitor 拉取最新的冲突和网络攻击情报数据"
 ---
 
 # World Monitor

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use radix ui for this task
   - Help me apply radix ui to my current project
-name_zh: 基数 ui
-description_zh: 使用 Radix UI 构建可访问的 UI 基元。在创建可访问的下拉菜单、对话框、弹出窗口、选项卡、工具提示或使用无样式的可组合组件构建设计系统时使用。
+name_zh: "Radix UI 无障碍组件"
+description_zh: >-
+  用 Radix UI 构建无样式、可组合的无障碍 React 基础组件，如下拉菜单、对话框、弹出层、标签页和提示框，自带键盘导航、焦点管理和 ARIA 支持。
 examples_zh:
-  - 使用 radix ui 执行此任务
-  - 帮助我将 radix ui 应用到我当前的项目中
+  - "用 Radix UI 做一个支持键盘导航的无障碍下拉菜单"
+  - "基于 Radix 原语搭一套自定义样式的设计系统组件"
 ---
 
 # Radix UI

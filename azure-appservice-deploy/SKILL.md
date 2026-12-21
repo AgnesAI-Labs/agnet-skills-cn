@@ -17,11 +17,12 @@ tags:
 examples:
   - Use azure appservice deploy for this task
   - Help me apply azure appservice deploy to my current project
-name_zh: Azure应用部署
-description_zh: 将Python、Node.js、.NET、Java、PHP代码部署至Linux版Azure App Service，不涉及Bicep或IaC。
+name_zh: "Azure App Service 部署"
+description_zh: >-
+  把 Python、Node.js、.NET、Java 或 PHP 代码直接部署到 Linux Azure App Service，自动创建资源组、应用服务计划和 Web 应用，不涉及 Bicep 或 Terraform 等 IaC。
 examples_zh:
-  - 使用 Azure 应用部署完成此任务
-  - 帮我将 Azure 应用部署应用到当前项目
+  - "帮我把这个 Flask 应用部署到 Azure App Service Linux"
+  - "把这个 Spring Boot 项目部署到 Azure，并返回可访问的地址"
 ---
 
 # Azure App Service — Code Deploy

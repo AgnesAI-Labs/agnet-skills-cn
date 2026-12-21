@@ -17,11 +17,12 @@ tags:
 examples:
   - Use database lookup for this task
   - Help me apply database lookup to my current project
-name_zh: 数据库 API 查询
-description_zh: 通过明确的端点、过滤条件与分页参数查询公开数据库 API，确保检索可复现溯源。
+name_zh: "数据库 API 查询"
+description_zh: >-
+  查询有公开 API 的科研、监管、金融等数据库，明确端点、过滤条件、分页和来源溯源，确保结果可复现，而不是凭通用知识猜测。
 examples_zh:
-  - 使用数据库查询能力完成此任务
-  - 帮我将数据库查询能力应用到当前项目中
+  - "在 ChEMBL 里查这个化合物的靶点信息，给出可复现的 API 查询步骤"
+  - "从 ClinVar 查这个变异的致病性记录，标明数据来源和查询日期"
 ---
 
 # Database Lookup

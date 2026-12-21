@@ -22,11 +22,12 @@ tags:
 examples:
   - Use magicui for this task
   - Help me apply magicui to my current project
-name_zh: Magic UI 组件
-description_zh: 基于 Tailwind CSS 和 shadcn/ui 的动效 React 组件库，提供跑马灯、数字滚动、炫光按钮等落地页特效。
+name_zh: "Magic UI 动画组件"
+description_zh: >-
+  基于 Tailwind CSS 和 shadcn/ui 的 Magic UI 源码复制式动画 React 组件库，提供跑马灯、数字滚动、闪耀按钮、彩带、地球和光束等落地页效果。
 examples_zh:
-  - 使用 Magic UI 完成此任务
-  - 帮我将 Magic UI 应用到当前项目中
+  - "给落地页首屏加一个客户 logo 跑马灯，用 Magic UI 的 Marquee"
+  - "做一个数字滚动递增的统计栏和彩带庆祝效果"
 ---
 
 # Magic UI

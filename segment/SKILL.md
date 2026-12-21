@@ -22,14 +22,12 @@ tags:
 examples:
   - Use segment for this task
   - Help me apply segment to my current project
-name_zh: 段
+name_zh: "Segment 客户数据平台"
 description_zh: >-
-  Segment 是一个客户数据平台
-  (CDP)，可从您的网站、应用程序和服务器收集事件一次，并将其路由到分析、营销和仓库目的地。当有人要求“跨工具跟踪用户事件”、“设置细分”、“将事件发送到
-  Mixpanel、Amplitude 或 BigQuery”、“统一分析”或需要识别、跟踪、分页时使用
+  用 Segment 客户数据平台统一采集网站、应用和服务端的用户事件，再路由到 Mixpanel、Amplitude、BigQuery 等目标，支持 identify、track、page、group 和 alias 调用。
 examples_zh:
-  - 使用段执行此任务
-  - 帮助我将分段应用到我当前的项目
+  - "帮我在 React 应用里接入 Segment，追踪注册和下单事件并同步到 Amplitude"
+  - "用 Segment 替换项目里的多个分析 SDK，统一发送用户行为事件"
 ---
 
 # Segment

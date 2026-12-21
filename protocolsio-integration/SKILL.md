@@ -18,11 +18,12 @@ tags:
 examples:
   - Use protocolsio integration for this task
   - Help me apply protocolsio integration to my current project
-name_zh: 实验方案平台集成
-description_zh: 依据官方 REST/MCP 契约安全读取、校验和导出 protocols.io 实验方案数据，或生成非执行变更计划。
+name_zh: "protocols.io 实验方案集成"
+description_zh: >-
+  按照官方 REST 与 MCP 接口读取、校验并安全导出 protocols.io 的实验方案数据，或生成不执行的修改计划；只有在显式加 --execute 时才向官方主机发起受限的 GET 请求。
 examples_zh:
-  - 使用 protocols.io 集成工具完成此任务
-  - 帮我将 protocols.io 集成能力应用到当前项目中
+  - "帮我从 protocols.io 读取这个实验方案版本并导出成 JSON"
+  - "检查这份 protocols.io 方案数据是否合规，并生成修改计划先别提交"
 ---
 
 # protocols.io Integration

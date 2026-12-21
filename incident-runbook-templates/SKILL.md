@@ -21,11 +21,12 @@ tags:
 examples:
   - Use incident runbook templates for this task
   - Help me apply incident runbook templates to my current project
-name_zh: 故障应急手册
-description_zh: 编写结构化故障响应手册，明确排查步骤、升级路径与恢复操作，覆盖支付中断、数据库告警与值班新人培训。
+name_zh: "故障应急手册模板"
+description_zh: >-
+  生成结构化的故障应急手册，包含检测、分诊、缓解、恢复和沟通步骤、升级路径及回滚操作，适合支付系统、数据库等服务的值班手册和团队升级矩阵。
 examples_zh:
-  - 使用故障应急手册处理此任务
-  - 帮我将故障应急手册应用到当前项目
+  - "给支付系统写一份服务中断应急手册，包含升级路径和回滚步骤"
+  - "帮新入职的值班工程师整理数据库连接池耗尽的恢复操作步骤"
 ---
 
 # Incident Runbook Templates

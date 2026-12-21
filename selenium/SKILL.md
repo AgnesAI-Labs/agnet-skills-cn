@@ -20,14 +20,12 @@ tags:
 examples:
   - Use selenium for this task
   - Help me apply selenium to my current project
-name_zh: 硒
+name_zh: "Selenium 浏览器自动化"
 description_zh: >-
-  当用户想要使用 Selenium WebDriver
-  跨多个浏览器自动进行浏览器测试时。当用户提及“selenium”、“WebDriver”、“浏览器自动化”、“跨浏览器测试”、“浏览器测试”、“无头
-  Chrome 测试”或“Selenium Grid”时也可使用。对于移动测试，请参阅 appium。
+  用 Selenium WebDriver 编写跨浏览器自动化测试，支持 JavaScript、Python、Java 和 C#，涵盖页面对象模式、等待处理、Selenium Grid 并行执行和 CI 集成。
 examples_zh:
-  - 使用 selenium 执行此任务
-  - 帮助我将selenium应用到我当前的项目中
+  - "用 Python 和 pytest 写一套 Chrome 与 Firefox 的跨浏览器登录测试"
+  - "帮我用 Docker 搭建 Selenium Grid，让测试在多个浏览器上并行运行"
 ---
 
 # Selenium

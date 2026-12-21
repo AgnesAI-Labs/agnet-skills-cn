@@ -22,14 +22,12 @@ tags:
 examples:
   - Use helicone for this task
   - Help me apply helicone to my current project
-name_zh: 螺旋
+name_zh: "Helicone LLM 可观测性"
 description_zh: >-
-  Helicone 是一个 LLM 可观测性平台和代理，位于您的应用程序和 OpenAI 和 Anthropic
-  等提供商之间，记录每个请求的成本、延迟和用户元数据，并通过 HTTP 标头添加缓存、速率限制和重试。当被要求“添加 Helicone”、“记录 LLM
-  请求”、“跟踪每个用户的 LLM 成本”、“缓存 OpenAI 响应”时使用
+  Helicone 是位于应用与 OpenAI、Anthropic 等模型之间的 LLM 可观测代理，记录每次请求的成本、延迟与用户信息，并通过请求头开启缓存、限流和重试；项目已进入维护模式。
 examples_zh:
-  - 使用 helicone 执行此任务
-  - 帮助我将 helicone 应用到我当前的项目中
+  - "给应用接入 Helicone，按用户和功能标签记录 LLM 调用成本"
+  - "在 Helicone 代理上配置响应缓存和限流重试"
 ---
 
 # Helicone

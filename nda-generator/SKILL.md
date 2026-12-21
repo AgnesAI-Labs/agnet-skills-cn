@@ -20,11 +20,12 @@ tags:
 examples:
   - Use nda generator for this task
   - Help me apply nda generator to my current project
-name_zh: NDA 协议生成
-description_zh: 生成适用于会议、合作与雇佣场景的专业保密协议（NDA），支持单方与双方互惠保密协议起草。
+name_zh: "NDA 协议生成"
+description_zh: >-
+  按会议、合作、雇佣、承包商等场景生成结构完整的保密协议，支持双向和单向 NDA，涵盖保密条款、义务、期限、例外和救济方式。
 examples_zh:
-  - 使用 NDA 协议生成工具处理此任务
-  - 帮我将 NDA 协议生成应用到当前项目中
+  - "帮我起草一份两家公司合作时用的双向保密协议"
+  - "给新入职的工程师准备一份单向 NDA，保护公司技术资料"
 ---
 
 # NDA Generator

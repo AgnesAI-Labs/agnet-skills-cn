@@ -23,11 +23,12 @@ tags:
 examples:
   - Use notification system for this task
   - Help me apply notification system to my current project
-name_zh: 多渠道通知系统
-description_zh: 设计与实现支持邮件、推送及应用内消息的多渠道通知系统，涵盖用户偏好设置、投递流水线、失败重试与多端路由。
+name_zh: "多渠道通知系统"
+description_zh: >-
+  设计和实现覆盖邮件、推送与应用内消息的多渠道通知系统，包含渠道路由、用户偏好设置、模板渲染、投递追踪、失败重试与退订合规。
 examples_zh:
-  - 使用多渠道通知系统处理此任务
-  - 帮我将多渠道通知系统应用到当前项目中
+  - "帮我设计一套支持邮件、短信和站内信的通知服务，带重试和退订功能。"
+  - "给用户加一个通知偏好设置，能按通知类型分别开关邮件和推送。"
 ---
 
 # Notification System

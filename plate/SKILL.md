@@ -23,14 +23,12 @@ tags:
 examples:
   - Use plate for this task
   - Help me apply plate to my current project
-name_zh: 板
+name_zh: "Plate 富文本编辑器"
 description_zh: >-
-  Plate 是一个基于插件的 React 富文本编辑器框架，基于 Slate 构建，具有可选的 shadcn/ui 组件、Markdown 导入/导出和
-  Yjs 实时协作。当用户要求“向 React 应用程序添加富文本编辑器”、“使用 Plate 构建 Notion 风格的编辑器”、“将 Plate
-  内容序列化为 Markdown”、“向 Plate e 添加协作”时，请使用它
+  Plate 是基于 Slate 的 React 插件化富文本编辑器框架，可选 shadcn/ui 组件，支持 Markdown 导入导出和 Yjs 实时协作。适用于在 React 应用中构建类似 Notion 的编辑器、自定义节点组件和迁移旧版 @udecode/plate 包。
 examples_zh:
-  - 使用板执行此任务
-  - 帮我将板应用到我当前的项目中
+  - "用 Plate 在 React 里搭一个支持 Markdown 导入导出的编辑器"
+  - "把项目里旧的 @udecode/plate-* 包迁移到 platejs"
 ---
 
 # Plate — plugin-based rich-text editor for React

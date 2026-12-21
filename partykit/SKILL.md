@@ -22,11 +22,12 @@ tags:
 examples:
   - Use partykit for this task
   - Help me apply partykit to my current project
-name_zh: PartyKit 协作
-description_zh: 基于 Cloudflare Durable Objects 构建实时多人协作应用，为实时光标、聊天室、协同编辑与投票提供 WebSocket 房间服务。
+name_zh: "PartyKit 实时协作"
+description_zh: >-
+  PartyKit 及其继任者 PartyServer 是基于 Cloudflare Durable Objects 的实时多人协作库，每个房间作为独立服务器实例处理 WebSocket 连接、广播和存储。适用于实时光标、聊天室、协同编辑、实时投票及从托管 PartyKit 平台迁移。
 examples_zh:
-  - 使用 PartyKit 处理此任务
-  - 帮我将 PartyKit 应用到当前项目中
+  - "用 PartyKit 给共享画布加上实时多人光标"
+  - "我们的 PartyKit 项目要迁到 PartyServer，该怎么改？"
 ---
 
 # PartyKit and PartyServer

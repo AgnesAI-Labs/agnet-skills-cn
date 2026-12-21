@@ -21,14 +21,12 @@ tags:
 examples:
   - Use aws ec2 for this task
   - Help me apply aws ec2 to my current project
-name_zh: aws ec2
+name_zh: "Amazon EC2 实例管理"
 description_zh: >-
-  Amazon EC2 在 AWS 上提供可调整大小的虚拟服务器。使用此技能通过 AWS CLI 启动和管理 EC2 实例：选择当前 AMI、设置安全组、实施
-  IMDSv2、附加 EBS 卷、构建启动模板和 Auto Scaling 组以及运行 Spot 实例。当有人说“启动 EC2
-  实例”、“调整我的实例大小”、“创建实例”时使用
+  用 AWS CLI 启动和管理 EC2 虚拟服务器，涵盖选择 AMI、配置安全组、启用 IMDSv2、挂载 EBS、创建启动模板与 Auto Scaling 组以及使用 Spot 实例。
 examples_zh:
-  - 使用 aws ec2 执行此任务
-  - 帮助我将 aws ec2 应用到我当前的项目
+  - "帮我启动一台只能通过 SSM 访问的小型 Web 服务器"
+  - "写个启动模板让应用在 CPU 高时自动在 2 到 10 台之间扩容"
 ---
 
 # AWS EC2

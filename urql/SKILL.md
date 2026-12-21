@@ -22,14 +22,12 @@ tags:
 examples:
   - Use urql for this task
   - Help me apply urql to my current project
-name_zh: urql
+name_zh: "urql GraphQL 客户端"
 description_zh: >-
-  urql 是一个小型、可扩展的 GraphQL 客户端，适用于 React、Preact、Vue、Svelte、Solid 和纯
-  JavaScript，用于发送查询、突变和订阅并缓存结果。当用户要求将 GraphQL 客户端添加到前端、使用 useQuery 或 useMutation
-  获取数据、使用 Graphcache 设置规范化缓存、添加身份验证、重试或订阅时使用
+  urql 是轻量可扩展的 GraphQL 客户端，支持 React、Vue、Svelte 等框架的查询、变更与订阅，可通过 Graphcache 实现规范化缓存，并支持认证、重试等 exchange 扩展。
 examples_zh:
-  - 使用 urql 执行此任务
-  - 帮我将urql应用到我当前的项目中
+  - "帮我在这个 React 项目里接入 urql，用 useQuery 拉取文章列表"
+  - "用 Graphcache 配置规范化缓存，让修改文章后列表自动同步"
 ---
 
 # urql — Lightweight GraphQL Client

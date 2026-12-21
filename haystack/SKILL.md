@@ -22,13 +22,12 @@ tags:
 examples:
   - Use haystack for this task
   - Help me apply haystack to my current project
-name_zh: 干草堆
+name_zh: "Haystack RAG 框架"
 description_zh: >-
-  Haystack 是 Deepset 的一个开源 Python 框架，用于从可组合组件（文档存储、检索器、提示生成器、聊天生成器、代理）构建 RAG
-  管道、搜索系统和 LLM 代理。当用户想要构建或调试 Haystack 管道、编写自定义组件、索引文档以进行检索、构建代理时使用
+  Haystack 是 deepset 开源的 Python 框架，用可组合组件搭建 RAG 管线、搜索系统和带工具的 LLM 智能体，支持自定义组件、文档索引及 2.x 到 3.x 迁移。
 examples_zh:
-  - 使用 haystack 完成此任务
-  - 帮助我将 haystack 应用到我当前的项目中
+  - "用 Haystack 搭一个基于发布说明文档的 RAG 问答管线"
+  - "写一个自定义 Haystack 过滤组件，不调用 API 也能测试"
 ---
 
 # Haystack — LLM Application Framework by deepset

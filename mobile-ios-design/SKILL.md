@@ -17,11 +17,12 @@ tags:
 examples:
   - Use mobile ios design for this task
   - Help me apply mobile ios design to my current project
-name_zh: iOS 界面设计
-description_zh: 掌握 iOS 人机界面指南与 SwiftUI 模式，打造符合 Apple 设计规范的原生 iOS 应用。
+name_zh: "iOS 界面设计"
+description_zh: >-
+  遵循 iOS Human Interface Guidelines 与 SwiftUI 模式构建原生 iOS 应用，涵盖 SwiftUI 布局、NavigationStack 和 TabView 导航、SF Symbols、Dynamic Type、深色模式及无障碍支持。
 examples_zh:
-  - 在当前任务中使用 iOS 界面设计
-  - 帮我将 iOS 界面设计应用到当前项目中
+  - "按 Apple HIG 规范设计一个 iOS 健身应用的导航和标签栏结构"
+  - "用 SwiftUI 写一个支持 Dynamic Type 和深色模式的个人资料页"
 ---
 
 # iOS Mobile Design

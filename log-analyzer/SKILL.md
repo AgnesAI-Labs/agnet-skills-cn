@@ -21,11 +21,12 @@ tags:
 examples:
   - Use log analyzer for this task
   - Help me apply log analyzer to my current project
-name_zh: 日志分析排障
-description_zh: 分析应用日志、服务日志与错误堆栈，快速定位生产故障根因、异常飙升模式与跨日志源关联事件。
+name_zh: "日志分析与故障定位"
+description_zh: >-
+  解析应用日志、服务器日志和错误堆栈，识别根因、模式和异常，支持 JSON、syslog 和多行堆栈，用于生产故障排查和错误激增调查。
 examples_zh:
-  - 使用日志分析排障完成此任务
-  - 帮我将日志分析排障应用到当前项目中
+  - "分析这批 Nginx 错误日志，找出 500 报错的根因"
+  - "把这半小时的日志按时间线串起来，总结故障经过"
 ---
 
 # Log Analyzer

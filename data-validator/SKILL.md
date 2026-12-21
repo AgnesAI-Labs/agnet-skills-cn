@@ -22,13 +22,12 @@ tags:
 examples:
   - Use data validator for this task
   - Help me apply data validator to my current project
-name_zh: 数据验证器
+name_zh: "数据验证器"
 description_zh: >-
-  通过检查缺失值、类型不匹配、重复、异常值和架构违规来验证 CSV、JSON 和数据库导出中的数据质量。在构建 ETL
-  管道、审核数据导入、检查数据新鲜度或确保团队之间的数据合同时使用。触发词：数据质量、验证、空值、重复、模式检查
+  对 CSV、JSON 和数据库导出数据做全面质量校验，检查缺失值、类型不匹配、重复记录、异常值和 schema 违规，并生成通过/失败报告与修复建议，适合 ETL 管道和数据导入审计。
 examples_zh:
-  - 使用数据验证器执行此任务
-  - 帮助我将数据验证器应用到我当前的项目中
+  - "校验这份 customers_export.csv，看看有没有重复和空值并出报告"
+  - "在数据导入前跑一遍校验，检查字段类型和 schema 是否匹配"
 ---
 
 # Data Validator

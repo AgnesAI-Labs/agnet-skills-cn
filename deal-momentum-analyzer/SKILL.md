@@ -16,11 +16,12 @@ tags:
 examples:
   - Use deal momentum analyzer for this task
   - Help me apply deal momentum analyzer to my current project
-name_zh: 商机推进力分析
-description_zh: 依据邮件响应速度、会议频次与干系人参与度评估商机动能，预测商机成交或停滞风险。
+name_zh: "商机推进力分析"
+description_zh: >-
+  根据邮件回复速度、会议频率和关键人参与度给商机推进速度打分，预测哪些交易会成交、哪些会停滞，并给出针对性的跟进建议。
 examples_zh:
-  - 使用商机推进力分析完成此任务
-  - 帮我将商机推进力分析应用到当前项目
+  - "分析这批商机的邮件回复和会议记录，打分预测哪些会近期成交"
+  - "看看这个停滞的商机问题出在哪，给出下一步跟进建议"
 ---
 
 # Deal Momentum Analyzer

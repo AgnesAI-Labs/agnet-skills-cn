@@ -21,11 +21,12 @@ tags:
 examples:
   - Use fine tuning with trl for this task
   - Help me apply fine tuning with trl to my current project
-name_zh: TRL强化学习微调
-description_zh: 使用TRL结合强化学习微调LLM，涵盖SFT指令微调、DPO偏好对齐、PPO/GRPO奖励优化及奖励模型训练，无缝集成Transformers。
+name_zh: "TRL 强化学习微调"
+description_zh: >-
+  使用 TRL 对大语言模型进行强化学习后训练，涵盖指令微调 SFT、偏好对齐 DPO、奖励优化的 PPO/GRPO 以及奖励模型训练，适合 RLHF 和基于人类反馈的对齐任务，兼容 Hugging Face Transformers。
 examples_zh:
-  - 在这个任务中使用 TRL 微调
-  - 帮我将 TRL 微调应用到当前项目中
+  - "用 TRL 对基础模型做 SFT 指令微调，再用 DPO 做偏好对齐"
+  - "想用 GRPO 做显存友好的在线强化学习，帮我搭好训练配置"
 ---
 
 # TRL - Transformer Reinforcement Learning

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use agile product owner for this task
   - Help me apply agile product owner to my current project
-name_zh: 敏捷产品负责人
-description_zh: 用于敏捷待办列表管理，包括编写用户故事与验收标准、拆分史诗任务、工作量估算及 Sprint 优先级排序。
+name_zh: "敏捷产品负责人"
+description_zh: >-
+  面向产品负责人的需求池与迭代管理工具，涵盖用户故事编写、验收标准、史诗拆分、迭代容量估算和优先级排序，并可用脚本生成用户故事。适用于敏捷团队的需求梳理与冲刺规划。
 examples_zh:
-  - 使用敏捷产品负责人完成此任务
-  - 帮我将敏捷产品负责人应用到当前项目
+  - "帮我根据这个功能需求写三条用户故事，并补上 Given-When-Then 验收标准"
+  - "这个史诗太大了，帮我拆成两个迭代能完成的故事并估算工作量"
 ---
 
 # Agile Product Owner

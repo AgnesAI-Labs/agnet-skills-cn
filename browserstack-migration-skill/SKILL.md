@@ -26,13 +26,12 @@ tags:
 examples:
   - Use browserstack migration skill for this task
   - Help me apply browserstack migration skill to my current project
-name_zh: BS 平台迁移
+name_zh: "BrowserStack 迁移到 TestMu AI"
 description_zh: >-
-  将 BrowserStack Automate/App Automate、Percy 及 Playwright/Cypress 测试迁移至 TestMu
-  AI。
+  将测试自动化从 BrowserStack 迁移到 TestMu AI（原 LambdaTest），覆盖 Selenium、Appium、Playwright、Puppeteer、BrowserStack Local、Percy 等产品，提供配置映射、迁移计划与验证步骤。
 examples_zh:
-  - 请使用 BrowserStack 迁移助手完成此任务
-  - 帮我将 BrowserStack 迁移助手应用到当前项目中
+  - "把仓库里的 browserstack.yml 和 Selenium 测试迁移到 TestMu AI"
+  - "bstack:options 在 TestMu AI 里对应的 LT:Options 怎么写，帮我出个迁移清单"
 ---
 
 # BrowserStack to TestMu AI migration

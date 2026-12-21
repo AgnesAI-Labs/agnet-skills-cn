@@ -17,11 +17,12 @@ tags:
 examples:
   - Use vitest skill for this task
   - Help me apply vitest skill to my current project
-name_zh: Vitest 测试
-description_zh: 生成具备 Vite 原生速度、兼容 Jest API 并支持 ESM 与 HMR 的 JS/TS Vitest 测试。
+name_zh: "Vitest 测试用例编写"
+description_zh: >-
+  用 Vitest 为 JavaScript 和 TypeScript 项目编写测试，涵盖基础断言、用 vi.mock 和 vi.fn 做模块与函数模拟、快照测试、源码内测试以及 React 组件测试。
 examples_zh:
-  - 请使用 Vitest 测试完成此任务
-  - 帮我将 Vitest 测试应用到当前项目中
+  - "给这个工具函数模块写一组 Vitest 单元测试，并用 vi.mock 隔离网络请求"
+  - "帮我把这几个 React 组件的测试从 Jest 写法改成 Vitest 的 vi.fn"
 ---
 
 # Vitest Testing Skill

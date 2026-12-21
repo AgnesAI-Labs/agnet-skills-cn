@@ -19,11 +19,12 @@ tags:
 examples:
   - Use woocommerce for this task
   - Help me apply woocommerce to my current project
-name_zh: WooCommerce
-description_zh: 基于 WordPress 与 WooCommerce 构建在线商城，涵盖商品与订单管理、结账页定制及支付网关集成。
+name_zh: "WooCommerce 商城开发"
+description_zh: >-
+  基于 WooCommerce 为 WordPress 搭建电商站点，管理商品与订单、定制结账流程、接入支付网关，可通过 REST API、PHP hooks 和 Webhook 扩展。
 examples_zh:
-  - 使用 woocommerce 完成此任务
-  - 帮我将 woocommerce 应用到当前项目
+  - "通过 WooCommerce REST API 把所有咖啡商品价格上调 5%"
+  - "在结账页加一个礼品留言字段并接入自定义支付网关"
 ---
 
 # WooCommerce

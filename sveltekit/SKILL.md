@@ -22,14 +22,12 @@ tags:
 examples:
   - Use sveltekit for this task
   - Help me apply sveltekit to my current project
-name_zh: sveltekit
+name_zh: "SvelteKit 全栈开发"
 description_zh: >-
-  使用 SvelteKit 协助构建全栈 Web 应用程序，Svelte 框架具有基于文件的路由、服务器端渲染、表单操作和 API 端点。在创建或升级
-  SvelteKit 应用程序、编写加载函数、表单操作、挂钩或 +server.ts
-  端点或选择适配器时使用。触发词：sveltekit、svelte、svelte r
+  使用 SvelteKit 3 构建全栈 Web 应用，涵盖文件路由、load 函数、表单 action、hooks、+server.ts 接口、SSR 与部署适配器选择。
 examples_zh:
-  - 使用 sveltekit 执行此任务
-  - 帮助我将 sveltekit 应用到我当前的项目中
+  - "用 SvelteKit 3 的表单 action 实现一个带校验的增删改查页面"
+  - "帮我为 SvelteKit 应用配置适配器并部署到 Node 服务器"
 ---
 
 # SvelteKit

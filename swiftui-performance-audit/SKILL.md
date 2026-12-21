@@ -24,13 +24,12 @@ tags:
 examples:
   - Use swiftui performance audit for this task
   - Help me apply swiftui performance audit to my current project
-name_zh: swiftui 绩效审计
+name_zh: "SwiftUI 性能审计"
 description_zh: >-
-  找出 SwiftUI 屏幕缓慢的原因以及需要更改的内容：将症状分类为挂起、故障或过度更新，审核代码以查找常见原因，读取仪器证据（SwiftUI
-  工具、时间分析器、挂起、故障），提出有针对性的修复方案并通过第二次测量进行检查。当用户说“我的列表滚动
+  定位 SwiftUI 界面卡顿原因，将症状归类为卡死、掉帧或过度刷新，审计常见代码问题并结合 Instruments 证据提出针对性修复，再用二次测量验证。
 examples_zh:
-  - 使用 swiftui 性能审核执行此任务
-  - 帮助我将 swiftui 性能审计应用到我当前的项目中
+  - "我的 SwiftUI 列表滚动很卡，帮我分析原因并修复"
+  - "这个视图重新渲染太频繁，用 Instruments 数据帮我定位依赖"
 ---
 
 # SwiftUI Performance Audit

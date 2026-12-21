@@ -17,11 +17,12 @@ tags:
 examples:
   - Use sast configuration for this task
   - Help me apply sast configuration to my current project
-name_zh: SAST 扫描配置
-description_zh: 配置静态应用安全测试（SAST）工具实现自动化漏洞检测，支撑 DevSecOps 流水线。
+name_zh: "SAST 安全扫描配置"
+description_zh: >-
+  配置 Semgrep、SonarQube、CodeQL 等静态应用安全测试工具，编写自定义安全规则并接入 CI/CD 流水线，实现自动化的代码漏洞检测和合规质量门禁。
 examples_zh:
-  - 在当前任务中使用 SAST 扫描配置
-  - 帮我将 SAST 扫描配置应用到当前项目中
+  - "帮我在 CI 里配置 Semgrep 扫描并自定义一条 Python 安全规则"
+  - "给这个项目接入 SonarQube 质量门禁和 CodeQL 分析"
 ---
 
 # SAST Configuration

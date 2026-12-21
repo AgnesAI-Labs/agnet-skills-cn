@@ -23,13 +23,12 @@ tags:
 examples:
   - Use understand explain for this task
   - Help me apply understand explain to my current project
-name_zh: 明白解释一下
+name_zh: "代码深度讲解"
 description_zh: >-
-  深入解释代码库的一个文件、函数、类、表或文件夹，从 Understanding-Anything
-  插件构建的知识图开始，并确认源代码中的每一条语句。当有人说“解释这个文件”、“这个函数是如何工作的”、“带我了解调度程序模块”、“这个类的用途以及谁使用它”时使用
+  基于 Understand-Anything 知识图谱对单个文件、函数、类、数据表或目录做深入讲解，结合图谱上下文和源码逐行确认，说明其用途、调用方和修改影响。
 examples_zh:
-  - 使用理解解释来完成此任务
-  - 帮助我将理解解释应用到我当前的项目中
+  - "详细讲讲 src/services/scheduler.ts 里的 bookSlot 函数是做什么的"
+  - "这个订单表在系统里被哪些功能用到，帮我写份讲解"
 ---
 
 # /understand-explain: Deep Dive on a File or Function with Understand-Anything

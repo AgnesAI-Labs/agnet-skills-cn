@@ -22,14 +22,12 @@ tags:
 examples:
   - Use gobuster for this task
   - Help me apply gobuster to my current project
-name_zh: 大块头
+name_zh: "Gobuster 目录爆破"
 description_zh: >-
-  Gobuster 是一个快速的命令行暴力破解器，可以从单词列表中查找 Web 服务器、DNS
-  子域、虚拟主机和开放云存储桶上的隐藏目录和文件。当用户要求发现隐藏端点、枚举子域、查找备份文件、在授权渗透测试期间运行内容发现或修复 gobuster
-  时使用
+  Gobuster 是 Go 编写的高并发命令行爆破工具，可按字典发现 Web 隐藏目录文件、DNS 子域、虚拟主机和云存储桶，仅应用于获得授权的安全测试。
 examples_zh:
-  - 使用 gobuster 执行此任务
-  - 帮助我将 gobuster 应用到我当前的项目中
+  - "在授权的测试环境里用 gobuster 扫描这个站点的隐藏目录和备份文件。"
+  - "枚举这个域名的 DNS 子域，并解释 gobuster 的 -s 和 -b 参数。"
 ---
 
 # Gobuster

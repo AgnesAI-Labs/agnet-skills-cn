@@ -16,11 +16,12 @@ tags:
 examples:
   - Use competitive intel for this task
   - Help me apply competitive intel to my current project
-name_zh: 竞争情报分析
-description_zh: 开展竞品分析、制作销售攻防卡、赢单/丢单复盘与差异化定位，建立反哺产品与销售的情报系统。
+name_zh: "竞争情报分析"
+description_zh: >-
+  系统化追踪竞争对手，构建情报体系支撑市场定位、销售和产品路线图，覆盖竞品识别、分析框架、battlecard 和 win/loss 复盘。
 examples_zh:
-  - 使用竞争情报分析完成此任务
-  - 帮我梳理当前项目的竞品情报与差异化定位
+  - "帮我给竞品 A 做一张销售能直接用的 battlecard"
+  - "最近丢的几个单子帮我做个 win/loss 复盘，找出失败原因"
 ---
 
 # Competitive Intelligence

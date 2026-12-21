@@ -23,11 +23,12 @@ tags:
 examples:
   - Use openai sdk for this task
   - Help me apply openai sdk to my current project
-name_zh: OpenAI SDK
-description_zh: 将 OpenAI API 集成至应用中，涵盖对话生成、推理模型、向量嵌入、函数调用、流式结构化 JSON 及音频图像能力。
+name_zh: "OpenAI API 应用集成"
+description_zh: >-
+  在应用中集成 OpenAI API，覆盖 Responses API、文本生成、流式输出、函数调用、结构化输出、视觉、嵌入、内容审核、图像生成和语音转写。
 examples_zh:
-  - 使用 OpenAI SDK 处理此任务
-  - 帮我将 OpenAI SDK 应用到当前项目中
+  - "用 Responses API 给客服机器人加上工具调用和流式回复。"
+  - "把这份扫描合同转成结构化 JSON，用 OpenAI 的视觉和结构化输出。"
 ---
 
 # OpenAI SDK

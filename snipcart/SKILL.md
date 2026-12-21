@@ -22,13 +22,12 @@ tags:
 examples:
   - Use snipcart for this task
   - Help me apply snipcart to my current project
-name_zh: 剪片车
+name_zh: "Snipcart 购物车"
 description_zh: >-
-  Snipcart 是一个托管购物车和结帐工具，您可以使用脚本和 HTML 数据属性将其添加到任何网站，无需后端。当用户要求将购物车添加到静态站点、从
-  JAMstack 或 Astro/Next.js 站点销售产品、添加“添加到购物车”按钮、使用 JSON 爬虫验证价格、侦听购物车事件或管理购物车时使用
+  Snipcart 是托管式购物车和结账服务，只需引入脚本并在 HTML 中添加 data 属性，就能为静态站点或 JAMstack 网站提供购物车、结账、税费、运费和库存管理，无需后端。
 examples_zh:
-  - 使用 snipcart 执行此任务
-  - 帮我将 snipcart 应用到我当前的项目中
+  - "我想给静态博客加上 Snipcart 购物车，购买按钮该怎么写"
+  - "用 Snipcart 的 JavaScript SDK 监听购物车添加事件并上报埋点"
 ---
 
 # Snipcart

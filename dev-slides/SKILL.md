@@ -20,13 +20,12 @@ tags:
 examples:
   - Use dev slides for this task
   - Help me apply dev slides to my current project
-name_zh: 开发幻灯片
+name_zh: "Slidev 技术演示"
 description_zh: >-
-  使用 Slidev 创建开发人员友好的演示文稿。使用实时代码执行、语法突出显示和图表构建 Vue
-  支持的幻灯片。当用户要求创建演示文稿、构建幻灯片、进行技术讲座、创建幻灯片或准备开发人员演示文稿时使用。
+  使用基于 Markdown 和 Vue 的 Slidev 制作开发者演示文稿，支持代码高亮、实时运行、Mermaid 图表、LaTeX 公式和演讲者备注，适合技术分享和会议演讲。
 examples_zh:
-  - 使用开发幻灯片执行此任务
-  - 帮助我将开发幻灯片应用到我当前的项目中
+  - "帮我用 Slidev 做一份介绍新 API 的技术分享幻灯片，带代码示例和架构图。"
+  - "把这份技术方案整理成 Slidev 演示文稿并导出为 PDF。"
 ---
 
 # Dev Slides

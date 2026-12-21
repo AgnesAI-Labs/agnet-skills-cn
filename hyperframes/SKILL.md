@@ -24,14 +24,12 @@ tags:
 examples:
   - Use hyperframes for this task
   - Help me apply hyperframes to my current project
-name_zh: 超框架
+name_zh: "HyperFrames 视频渲染"
 description_zh: >-
-  使用 HeyGen 的 HyperFrames 框架从 HTML、CSS、媒体和可搜索动画生成确定性 MP4 视频。当有人要求“将 HTML
-  渲染为视频”、“使用 HyperFrames 制作视频”、“创建程序化视频”、“将动画转换为 MP4”、“从 HTML 构建发布/产品视频”、“将
-  GSAP/Lottie/Three.js 渲染为视频”或设置时使用
+  使用 HeyGen 的 HyperFrames 框架，把 HTML、CSS、媒体和可定位动画确定性地渲染成 MP4 视频，支持 GSAP、Lottie、Three.js 等动画，并覆盖项目脚手架、预览、组件目录和命令行流程。
 examples_zh:
-  - 使用超帧执行此任务
-  - 帮助我将超帧应用到我当前的项目中
+  - "帮我把这个 HTML 动画用 HyperFrames 渲染成 MP4 视频"
+  - "搭一个 HyperFrames 项目，做一个产品发布片并加上 GSAP 标题动画"
 ---
 
 # HyperFrames

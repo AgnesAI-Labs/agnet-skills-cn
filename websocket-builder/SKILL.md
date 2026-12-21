@@ -22,11 +22,12 @@ tags:
 examples:
   - Use websocket builder for this task
   - Help me apply websocket builder to my current project
-name_zh: WebSocket 构建
-description_zh: 使用 WebSocket 构建实时双向通信功能，涵盖服务端搭建、房间管理、鉴权、断线重连及 Redis Pub/Sub 扩展。
+name_zh: "WebSocket 实时服务构建"
+description_zh: >-
+  构建生产级 WebSocket 服务，实现聊天、实时看板、协同编辑和推送通知，涵盖握手鉴权、房间频道管理、断线重连及 Redis 发布订阅横向扩展。
 examples_zh:
-  - 使用 WebSocket 构建完成此任务
-  - 帮我将 WebSocket 构建应用到当前项目
+  - "用 Node.js 的 ws 库搭一个支持房间和断线重连的聊天服务"
+  - "多台服务器部署的 WebSocket 实时看板怎么用 Redis 做消息广播"
 ---
 
 # WebSocket Builder

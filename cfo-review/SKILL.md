@@ -15,11 +15,12 @@ tags:
 examples:
   - Use cfo review for this task
   - Help me apply cfo review to my current project
-name_zh: CFO预算评审
-description_zh: 质询涉及真实资金支出的方案，包括大规模招聘、融资计划及各渠道营销预算。
+name_zh: "CFO 支出评审"
+description_zh: >-
+  用 CFO 的审慎视角质疑大额支出计划，如招聘扩张、融资或渠道预算，从现金跑道、单位经济、稀释和熊市情景生存等六方面评估。
 examples_zh:
-  - 使用 CFO 预算评审完成此任务
-  - 帮我审查当前项目的资金支出与预算方案
+  - "我们打算明年扩招 20 人，帮我用 CFO 视角审一下这笔支出"
+  - "准备签一份三年期的云服务合同，先做一次 CFO 评审"
 ---
 
 # /c-level-agents:cfo-review — CFO Forcing Questions

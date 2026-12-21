@@ -15,11 +15,12 @@ tags:
 examples:
   - Use pw review for this task
   - Help me apply pw review to my current project
-name_zh: PW测试审查
-description_zh: 按 Playwright 最佳实践审计现有测试代码质量并提出改进建议。
+name_zh: "Playwright 测试审查"
+description_zh: >-
+  系统审查 Playwright 测试文件，按反模式清单检查等待超时、非 web-first 断言、硬编码 URL、选择器与共享状态等问题，逐文件评分并给出修复建议。
 examples_zh:
-  - 对当前任务使用 PW 测试审查
-  - 帮我在当前项目中审查 Playwright 测试
+  - "审查一下 tests/e2e 目录下的 Playwright 测试，看看有没有反模式和缺失的断言"
+  - "给这个 Playwright 测试文件打分，重点检查 waitForTimeout 和选择器用法"
 ---
 
 # Review Playwright Tests

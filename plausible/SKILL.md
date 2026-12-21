@@ -22,14 +22,12 @@ tags:
 examples:
   - Use plausible for this task
   - Help me apply plausible to my current project
-name_zh: 合理
+name_zh: "Plausible 网站分析"
 description_zh: >-
-  Plausible 是一项隐私优先、无 cookie 的 Web 分析服务，您可以自行托管（社区版）或用作 Plausible
-  Cloud。涵盖跟踪片段、自定义事件目标、Next.js 集成、第一方代理、使用 Docker Compose 进行自托管以及 Stats API
-  v2。当用户想要没有 cookie 横幅的网站分析时使用，
+  Plausible 是注重隐私、无 Cookie 的网站分析工具，可自托管社区版或使用 Plausible Cloud，涵盖统计脚本、自定义事件目标、Next.js 集成、第一方代理和 Stats API v2。适用于替代 Google Analytics 或通过 API 拉取流量数据。
 examples_zh:
-  - 使用合理的方式完成此任务
-  - 帮助我将其合理地应用到我当前的项目中
+  - "用 Plausible 替换网站的 Google Analytics 并去掉 Cookie 横幅"
+  - "通过 Plausible Stats API 拉取上周的访问量数据"
 ---
 
 # Plausible Analytics

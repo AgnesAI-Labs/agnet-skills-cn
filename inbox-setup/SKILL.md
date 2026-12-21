@@ -16,11 +16,12 @@ tags:
 examples:
   - Use inbox setup for this task
   - Help me apply inbox setup to my current project
-name_zh: 邮箱分拣配置
-description_zh: 首次启用或优先级变更时逐题访谈用户，生成并校验供收件箱分拣使用的优先级知识库。
+name_zh: "邮箱分拣配置"
+description_zh: >-
+  首次设置邮件分拣或业务优先级变化时使用，通过逐题访谈了解用户的邮件模式、业务背景、回复风格和优先级，生成 inbox-triage 读取的 7 个知识库文件并校验。
 examples_zh:
-  - 使用邮箱分拣配置完成此任务
-  - 帮我将邮箱分拣配置应用到当前项目
+  - "帮我配置邮件分拣系统，先访谈一下我的业务和回复习惯"
+  - "我要重新调整收件箱的优先级规则，帮我更新邮件知识库"
 ---
 
 # Inbox-Setup — Email Triage Onboarding

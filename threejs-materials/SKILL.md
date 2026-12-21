@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs materials for this task
   - Help me apply threejs materials to my current project
-name_zh: Three.js 材质
-description_zh: 选用与配置 Three.js 材质（无光、漫反射、高光、PBR、卡通、点线等），涵盖混合模板属性及 WebGPU TSL 节点材质。
+name_zh: "Three.js 材质"
+description_zh: >-
+  选择和配置 three.js 材质，包括无光照、漫反射、高光、PBR、卡通、点和线条材质，以及混合、模板、环境反射等通用属性与 WebGPU 节点材质。
 examples_zh:
-  - 使用 Three.js 材质完成此任务
-  - 帮我将 Three.js 材质应用到当前项目中
+  - "帮我把这个模型换成 MeshStandardMaterial 并调整粗糙度和金属度"
+  - "three.js 里贴图颜色发白，帮我检查材质和纹理的色彩空间设置"
 ---
 
 # Three.js Materials

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use fastlane for this task
   - Help me apply fastlane to my current project
-name_zh: 快车道
+name_zh: "Fastlane 移动端发布"
 description_zh: >-
-  使用 Fastlane — 适用于 iOS 和 Android 的 CI/CD 自动化移动应用程序构建、签名和部署。当有人要求“自动化 App Store
-  部署”、“Fastlane”、“自动化 iOS 构建”、“移动 CI/CD”、“自动化 Play
-  商店上传”、“代码签名自动化”或“移动发布管道”时使用。涵盖构建自动化、代码签名、TestFlight、Play
+  使用 Fastlane 自动化 iOS 和 Android 应用的构建、签名与发布，涵盖 Match 证书管理、TestFlight、Play Store 上传、截图和 CI 集成。
 examples_zh:
-  - 使用 fastlane 执行此任务
-  - 帮助我将 fastlane 应用于我当前的项目
+  - "帮我配置 fastlane 一条命令完成 iOS 构建、签名并上传 TestFlight"
+  - "用 fastlane 自动生成各尺寸的 App Store 截图并接入 CI"
 ---
 
 # Fastlane

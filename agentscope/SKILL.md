@@ -21,14 +21,12 @@ tags:
 examples:
   - Use agentscope for this task
   - Help me apply agentscope to my current project
-name_zh: 代理范围
+name_zh: "AgentScope 智能体框架"
 description_zh: >-
-  使用 AgentScope 在 Python 中构建和跟踪 AI 代理，AgentScope 是一个开源代理框架，具有 ReAct
-  循环、工具、中间件、团队管道和 OpenTelemetry
-  跟踪。在构建需要可观察性的生产代理、调试代理的模型和工具调用、限制每次回复的令牌支出或协调领导者与专业代理时使用。
+  用 Python 框架 AgentScope 构建和追踪 AI 智能体，基于 ReAct 循环并支持工具、中间件、团队流水线和 OpenTelemetry 追踪，适合需要可观测性、调试模型与工具调用或限制单次回复 token 开销的场景。
 examples_zh:
-  - 使用 agentscope 执行此任务
-  - 帮助我将agentscope应用到我当前的项目中
+  - "用 AgentScope 写一个客服智能体，并把模型和工具调用链路追踪到本地 Jaeger"
+  - "给这个研究员加写手的团队设置每次回复的 token 花费上限"
 ---
 
 # AgentScope

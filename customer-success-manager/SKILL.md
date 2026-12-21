@@ -17,11 +17,12 @@ tags:
 examples:
   - Use customer success manager for this task
   - Help me apply customer success manager to my current project
-name_zh: 客户成功经理
-description_zh: 评估客户健康度、流失风险与增购机会，内置健康评分、流失分析与扩展潜力计算器。
+name_zh: "客户成功健康度分析"
+description_zh: >-
+  用三个 Python 命令行脚本对客户账户做多维健康评分、流失风险预测和增购机会评估，输入 JSON 客户数据即可得到可重复的分析结果，无需外部依赖或调用接口。
 examples_zh:
-  - 使用客户成功经理完成此任务
-  - 帮我分析当前项目的客户健康度与流失风险
+  - "用这份客户数据算一下各账户的健康分和流失风险"
+  - "帮我评估现有客户里哪些有增购扩展的机会，给出优先级"
 ---
 
 # Customer Success Manager

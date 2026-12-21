@@ -22,14 +22,12 @@ tags:
 examples:
   - Use coderabbit for this task
   - Help me apply coderabbit to my current project
-name_zh: 码兔
+name_zh: "CodeRabbit PR 审查"
 description_zh: >-
-  CodeRabbit 在 GitHub、GitLab、Azure DevOps 和 Bitbucket 上使用 AI 审查拉取请求，并在推送之前通过 CLI
-  审查本地更改。当用户要求设置自动 PR 审查、编写或验证 .coderabbit.yaml、添加特定于路径的审查指令、使用 @coderabbitai
-  命令控制审查或运行 coderabbit 审查时使用
+  CodeRabbit 是基于 AI 的代码审查服务，可在 GitHub、GitLab、Azure DevOps 和 Bitbucket 上自动审查 PR，也可用 CLI 在推送前审查本地改动，并通过 .coderabbit.yaml 配置规则。
 examples_zh:
-  - 使用 coderabbit 执行此任务
-  - 帮助我将 coderabbit 应用到我当前的项目中
+  - "帮我写一份 .coderabbit.yaml，为不同目录配置专属审查规则"
+  - "推送前用 coderabbit CLI 审查本地改动，看看有没有问题"
 ---
 
 # CodeRabbit — AI-Powered Code Review

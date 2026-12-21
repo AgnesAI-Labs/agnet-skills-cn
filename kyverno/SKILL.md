@@ -22,14 +22,12 @@ tags:
 examples:
   - Use kyverno for this task
   - Help me apply kyverno to my current project
-name_zh: 基弗诺
+name_zh: "Kyverno 策略引擎"
 description_zh: >-
-  Kyverno 是 Kubernetes 原生策略引擎，可使用 YAML 策略验证、变异和生成资源并验证图像签名（无需
-  Rego）。当用户要求通过准入策略强制 Pod 安全或资源限制、注入默认值、创建每个命名空间的 NetworkPolicies 或配额、验证联合签名、测试
-  p 时使用
+  Kyverno 是 Kubernetes 原生策略引擎，用 YAML 策略校验、变更和生成资源并验证镜像签名，无需 Rego，涵盖安全基线、NetworkPolicy 生成和 1.20 迁移。
 examples_zh:
-  - 使用 kyverno 执行此任务
-  - 帮助我将 kyverno 应用到我当前的项目中
+  - "写个 Kyverno 策略，禁止 latest 标签并要求 Pod 设置资源限制"
+  - "把旧的 ClusterPolicy 迁移成 CEL 的 ValidatingPolicy，赶在升级 1.20 前完成"
 ---
 
 # Kyverno — Kubernetes Native Policy Engine

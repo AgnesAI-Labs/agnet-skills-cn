@@ -16,11 +16,12 @@ tags:
 examples:
   - Use paypal integration for this task
   - Help me apply paypal integration to my current project
-name_zh: PayPal 支付集成
-description_zh: 集成 PayPal 支付处理，支持快捷结账、订阅续费及退款管理等电商支付流程。
+name_zh: "PayPal 支付集成"
+description_zh: >-
+  集成 PayPal 支付能力，覆盖快捷结账、订阅与定期扣款、退款和争议处理以及 IPN 回调。适用于接入 PayPal 支付、处理在线交易和搭建电商结账流程。
 examples_zh:
-  - 在当前任务中使用 PayPal 支付集成
-  - 帮我将 PayPal 支付集成应用到当前项目中
+  - "在我的电商网站接入 PayPal 快捷结账"
+  - "实现 PayPal 订阅续费和退款流程"
 ---
 
 # PayPal Integration

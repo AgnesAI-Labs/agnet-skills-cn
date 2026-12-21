@@ -21,11 +21,12 @@ tags:
 examples:
   - Use pandas for this task
   - Help me apply pandas to my current project
-name_zh: Pandas 数据分析
-description_zh: 使用 pandas 加载、清洗与分析表格数据，涵盖 CSV/Excel/SQL 导入、缺失值处理、分组聚合、数据合并与时间序列。
+name_zh: "Pandas 数据分析"
+description_zh: >-
+  使用 pandas 加载、清洗、转换和分析表格数据，支持 CSV、Excel、SQL、Parquet 等格式，以及缺失值处理、groupby 聚合、数据集合并和时间序列分析。
 examples_zh:
-  - 使用 pandas 处理此任务
-  - 帮我将 pandas 应用到当前项目中
+  - "用 pandas 清洗这份销售数据，处理缺失值后按产品做月度聚合"
+  - "帮我把多个来源的客户数据合并，并补全重复和格式不统一的字段"
 ---
 
 # Pandas

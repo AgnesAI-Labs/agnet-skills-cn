@@ -23,11 +23,12 @@ tags:
 examples:
   - Use replicate for this task
   - Help me apply replicate to my current project
-name_zh: 复制
-description_zh: 通过 API 在云中运行机器学习模型。访问数千个用于图像生成、语言、音频和视频的开源模型。根据自定义数据微调模型并使用 Cog 打包格式部署自定义模型。
+name_zh: "Replicate 模型调用"
+description_zh: >-
+  通过统一 HTTP API 在云端运行数千个开源和商用机器学习模型，覆盖图像、视频、音频与语言模型，支持 FLUX 微调、Webhook 通知和用 Cog 部署自定义模型。
 examples_zh:
-  - 使用复制来执行此任务
-  - 帮助我将复制应用到我当前的项目
+  - "用 Replicate 生成一批商品图并保存到本地"
+  - "帮我微调一个 FLUX 模型并用 Webhook 接收推理完成通知"
 ---
 
 # Replicate

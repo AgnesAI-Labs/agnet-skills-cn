@@ -20,11 +20,12 @@ tags:
 examples:
   - Use outlines for this task
   - Help me apply outlines to my current project
-name_zh: Outlines结构输出
-description_zh: 在生成阶段基于 Pydantic 约束保证合法 JSON/XML/代码输出，兼容本地模型并提升推理速度。
+name_zh: "Outlines 结构化生成"
+description_zh: >-
+  使用 Outlines 在生成阶段保证输出符合 JSON、XML 或代码结构，支持 Pydantic 模型和 Transformers、vLLM、llama.cpp 等本地模型后端，并通过受限 token 采样加速生成。
 examples_zh:
-  - 使用 Outlines 完成此任务
-  - 帮我将 Outlines 应用到当前项目中
+  - "用 Outlines 约束本地模型输出，确保返回合法的 JSON"
+  - "结合 Pydantic 模型从这段文本里抽取结构化数据"
 ---
 
 # Outlines: Structured Text Generation

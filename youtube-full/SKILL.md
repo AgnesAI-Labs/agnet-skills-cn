@@ -17,11 +17,12 @@ tags:
 examples:
   - Use youtube full for this task
   - Help me apply youtube full to my current project
-name_zh: YouTube 助手
-description_zh: 处理 YouTube 链接、视频 ID 或频道句柄，无需 API Key 即可获取字幕、搜索视频、频道、播放列表及新视频监控（不下载音视频）。
+name_zh: "YouTube 内容抓取"
+description_zh: >-
+  无需 API key，借助 yt-dlp、youtube-transcript-api 和公开 RSS 获取 YouTube 字幕、视频元数据、搜索结果、频道上传、播放列表及新上传监控，不下载音视频文件。
 examples_zh:
-  - 使用 YouTube 助手完成此任务
-  - 帮我将 YouTube 助手应用到当前项目
+  - "把这条 YouTube 链接的字幕提取出来，整理成 Markdown 笔记"
+  - "监控这个频道的 RSS，有新上传时告诉我视频标题和发布时间"
 ---
 
 # youtube-full — YouTube Transcripts, Search, and Channel Data

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use rate limiter for this task
   - Help me apply rate limiter to my current project
-name_zh: 速率限制器
+name_zh: "API 限流与防滥用"
 description_zh: >-
-  设计和实现 API 速率限制中间件和滥用保护。当您需要添加请求限制、每用户配额、基于 IP 的阻止、滑动窗口或令牌桶算法、Redis 支持的分布式计数器或
-  429 响应处理时使用。触发词：速率限制、节流、API滥用、请求过多、请求配额、DDoS保护
+  设计和实现 API 限流中间件与防滥用保护，涵盖请求节流、按用户配额、IP 封禁、滑动窗口与令牌桶算法、Redis 分布式计数和 429 响应处理。
 examples_zh:
-  - 对此任务使用速率限制器
-  - 帮助我将速率限制器应用到我当前的项目
+  - "给我们的登录接口加上基于 IP 的限流和暴力破解防护"
+  - "用 Redis 实现令牌桶限流中间件，并返回标准的限流响应头"
 ---
 
 # Rate Limiter

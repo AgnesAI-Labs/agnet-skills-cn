@@ -22,14 +22,12 @@ tags:
 examples:
   - Use docx for this task
   - Help me apply docx to my current project
-name_zh: 文档
+name_zh: "docx 生成 Word 文档"
 description_zh: >-
-  docx 库从 Node.js 或浏览器以代码形式生成 Word (.docx) 文件，无需安装
-  Word：段落、表格、图像、页眉、页脚、页码以及编号或项目符号列表。当有人要求“从数据生成 Word 文档”、“在 Node 中创建 .docx
-  报告”、“将合同或提案构建为 docx”或“添加页面”时使用
+  在 Node.js 或浏览器中用 docx 库以代码生成 Word 文档，支持段落、表格、图片、页眉页脚、页码和列表，无需安装 Word。
 examples_zh:
-  - 使用 docx 执行此任务
-  - 帮助我将 docx 应用到我当前的项目中
+  - "用 docx 库生成一份带表格和页码的月度报告"
+  - "帮我写段代码，给生成的 Word 文件加上公司 logo 和保密页眉"
 ---
 
 # docx
