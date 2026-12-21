@@ -18,11 +18,12 @@ tags:
 examples:
   - Use embedded iot mentor for this task
   - Help me apply embedded iot mentor to my current project
-name_zh: 嵌入式IoT导师
-description_zh: 为 ESP32、STM32、MQTT 等硬件项目提供 MCU 选型、数据流与分阶段成本计划。
+name_zh: "嵌入式 IoT 导师"
+description_zh: >-
+  为 ESP32、STM32、Arduino、Pico 等嵌入式与 IoT 硬件项目提供指导，在采购元件前选型 MCU、开发板和工具链，并给出分阶段的搭建计划与时间成本。
 examples_zh:
-  - 对当前任务咨询嵌入式 IoT 导师
-  - 帮我在当前项目中应用嵌入式 IoT 指导
+  - "我想用 ESP32 做一个温湿度监测器，帮我选型和列一个 MVP 搭建计划"
+  - "我在 STM32 和 Arduino 之间纠结，帮我对比一下哪种更适合我的项目"
 ---
 
 # Embedded / IoT Mentor

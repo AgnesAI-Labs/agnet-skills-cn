@@ -21,14 +21,12 @@ tags:
 examples:
   - Use tanstack start for this task
   - Help me apply tanstack start to my current project
-name_zh: tanstack启动
+name_zh: "TanStack Start 全栈"
 description_zh: >-
-  使用 TanStack Start 构建全栈 React 应用程序。当用户要求创建具有类型安全服务器功能的全栈 React 应用程序、使用
-  SSR/SSG/SPA 模式设置基于文件的路由、使用中间件和验证构建 API、使用 TanStack Router 实现服务器端数据获取或部署到
-  Cloudflare/Netlify/Vercel/Node 时使用。
+  使用 TanStack Start 构建全栈 React 应用，涵盖类型安全的 server function、文件路由与 loader、中间件、HTTP 服务路由、SSR、SSG、SPA 渲染模式及多云部署。
 examples_zh:
-  - 使用 tanstack start 执行此任务
-  - 帮助我将 tanstack start 应用到我当前的项目中
+  - "用 TanStack Start 建一个带受保护创建操作的全栈博客"
+  - "写一个 TanStack Start server function 并加上输入校验中间件"
 ---
 
 # TanStack Start

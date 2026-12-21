@@ -17,11 +17,12 @@ tags:
 examples:
   - Use social card gen for this task
   - Help me apply social card gen to my current project
-name_zh: 社交帖文生成
-description_zh: 从单一内容源生成适配 Twitter/X、LinkedIn 与 Reddit 的多平台帖文变体及质量审查。
+name_zh: "多平台社媒帖文生成"
+description_zh: >-
+  将一条核心信息改写成适配 Twitter/X、LinkedIn、Reddit 等平台的社媒帖文，内置平台风格规则、质量自检和防跨平台刷屏护栏，支持脚本或手动生成。
 examples_zh:
-  - 请使用社交帖文生成完成此任务
-  - 帮我将社交帖文生成应用到当前项目中
+  - "把这篇产品发布公告改写成 Twitter/X、LinkedIn 和 Reddit 三个版本的帖文"
+  - "我有一份活动总结，帮我生成各平台的变体并做质量自检"
 ---
 
 # Social Card Generator

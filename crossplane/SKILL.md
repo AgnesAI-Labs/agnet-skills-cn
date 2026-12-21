@@ -19,13 +19,12 @@ tags:
 examples:
   - Use crossplane for this task
   - Help me apply crossplane to my current project
-name_zh: 十字面
+name_zh: "Crossplane 基础设施即代码"
 description_zh: >-
-  使用 Kubernetes CRD 的基础设施即代码 Crossplane。当用户需要通过 Kubernetes API
-  以声明方式配置和管理云资源、构建自定义基础设施抽象或构建内部平台时使用。
+  用 Crossplane 通过 Kubernetes CRD 声明式地创建和管理云资源，组合自定义基础设施抽象并构建内部平台，支持 AWS 等云厂商以及 v2 的命名空间级复合资源。
 examples_zh:
-  - 使用交叉平面执行此任务
-  - 帮助我将交叉平面应用到我当前的项目中
+  - "用 Crossplane 给订单团队做一个自助申请 S3 桶的抽象，不让他们直接写 provider YAML"
+  - "帮我排查这个 Crossplane 托管资源为什么一直卡在 READY 之前"
 ---
 
 # Crossplane

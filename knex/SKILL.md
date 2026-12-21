@@ -21,14 +21,12 @@ tags:
 examples:
   - Use knex for this task
   - Help me apply knex to my current project
-name_zh: 膝盖
+name_zh: "Knex.js 查询构建器"
 description_zh: >-
-  Knex.js 是 Node.js 的 SQL 查询构建器，具有可链接的 API、模式迁移、PostgreSQL、MySQL、MariaDB、SQLite
-  和 MSSQL 的种子和事务。在编写没有完整 ORM 的查询、设置 knexfile.js 和迁移、运行 knex
-  migrate:latest、构建联接、子查询和事务或使用 TypeScript 输入结果时使用。
+  Knex.js 是 Node.js 的 SQL 查询构建器，提供链式 API、模式迁移、种子数据和事务，支持 PostgreSQL、MySQL、SQLite 与 MSSQL，可不引入完整 ORM 编写查询。
 examples_zh:
-  - 使用 knex 执行此任务
-  - 帮助我将 knex 应用到我当前的项目中
+  - "用 Knex 写个迁移给 users 表加 email 字段，并执行 knex migrate:latest"
+  - "用 Knex 事务实现两个账户之间的原子转账"
 ---
 
 # Knex.js — SQL Query Builder for Node.js

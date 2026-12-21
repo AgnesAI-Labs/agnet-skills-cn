@@ -18,11 +18,12 @@ tags:
 examples:
   - Use agent team builder for this task
   - Help me apply agent team builder to my current project
-name_zh: 智能体团队构建
-description_zh: 针对特定业务流程设计与部署定制化智能体团队，通过交互式流程梳理生成角色分工、工具权限、通信协议与交接规则配置。
+name_zh: "智能体团队构建"
+description_zh: >-
+  通过交互式需求调研梳理业务流程，为特定业务场景生成完整的智能体团队配置，包括专业角色、工具权限、通信协议和交接规则。只生成配置文件，不直接部署或执行智能体。
 examples_zh:
-  - 使用智能体团队构建完成此任务
-  - 帮我将智能体团队构建应用到当前项目中
+  - "帮我为售后工单流程设计一套智能体团队配置，先了解下我们的处理环节"
+  - "生成一个包含销售和客服角色的智能体团队配置，并写好交接规则"
 ---
 
 # Agent Team Builder

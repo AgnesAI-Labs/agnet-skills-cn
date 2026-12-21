@@ -22,13 +22,12 @@ tags:
 examples:
   - Use cookie consent for this task
   - Help me apply cookie consent to my current project
-name_zh: cookie 同意
+name_zh: "Cookie 同意合规"
 description_zh: >-
-  实施符合 GDPR 和 ePrivacy 的 cookie 同意：具有相同接受和拒绝按钮、按类别选择、存储同意记录、使用 Google 同意模式 v2
-  进行同意门控分析以及全球隐私控制的横幅。在添加 cookie 横幅、管理营销同意、实现欧盟用户的 GDPR 合规性或集成同意时使用
+  实现符合 GDPR 与 ePrivacy 的 cookie 同意机制，包括接受与拒绝按钮对等的横幅、按类别授权、同意记录存储、Google Consent Mode v2 的同意门控分析以及 Global Privacy Control 支持。
 examples_zh:
-  - 对此任务使用 cookie 同意
-  - 帮助我将 cookie 同意应用到我当前的项目
+  - "给 Next.js 网站加一个 GDPR 合规的 cookie 横幅，拒绝按钮要和接受一样明显"
+  - "把我们的 GA4 分析配置成默认拒绝，只在用户同意后才加载，并记录同意日志"
 ---
 
 # Cookie Consent

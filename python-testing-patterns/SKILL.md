@@ -17,11 +17,12 @@ tags:
 examples:
   - Use python testing patterns for this task
   - Help me apply python testing patterns to my current project
-name_zh: Python 测试模式
-description_zh: 利用 pytest、Fixture、Mock 与 TDD 构建完善的 Python 测试套件与测试规范。
+name_zh: "Python 测试策略"
+description_zh: >-
+  系统介绍 Python 测试策略，涵盖单元测试与集成测试、AAA 结构、测试隔离、mock 与参数化、覆盖率以及测试驱动开发实践。
 examples_zh:
-  - 在当前任务中使用 Python 测试模式
-  - 帮我将 Python 测试模式应用到当前项目中
+  - "帮我给这个模块搭一套测试，覆盖单元测试、集成测试和 mock 外部服务"
+  - "这个项目还没测试，按 AAA 结构和测试隔离原则给我一个测试方案"
 ---
 
 # Python Testing Patterns

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use lab hardware cad for this task
   - Help me apply lab hardware cad to my current project
-name_zh: 实验硬件 CAD 设计
-description_zh: 使用 build123d 参数化设计微流控芯片、光机支架与试管架等实验硬件，导出 STEP/STL/DXF。
+name_zh: "实验室硬件 CAD 设计"
+description_zh: >-
+  用参数化 build123d 模型设计定制实验室硬件，导出 STEP、STL 和 DXF 加工文件，涵盖微流控芯片、光机支架、孔板夹具和 3D 打印仪器固定件。
 examples_zh:
-  - 使用实验硬件 CAD 设计能力完成此任务
-  - 帮我将实验硬件 CAD 设计应用到当前项目中
+  - "给标准微孔板设计一个 3D 打印夹具，导出 STEP 和 STL 文件"
+  - "做一个匹配光学面包板 25mm 孔距的镜架转接件，参数化建模"
 ---
 
 # Lab Hardware CAD

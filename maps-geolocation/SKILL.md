@@ -23,11 +23,12 @@ tags:
 examples:
   - Use maps geolocation for this task
   - Help me apply maps geolocation to my current project
-name_zh: 地图与地理定位
-description_zh: 基于 Google Maps、Mapbox 或 Leaflet 构建地理位置功能，涵盖地理编码、路径规划、电子围栏、GeoJSON 与配送追踪。
+name_zh: "地图与地理定位"
+description_zh: >-
+  集成 Google Maps Platform、Mapbox、Leaflet 和 OpenStreetMap/Nominatim，实现地理编码、路线规划、围栏、门店查询、热力图和地址自动补全。
 examples_zh:
-  - 使用地图与地理定位完成此任务
-  - 帮我将地图与地理定位应用到当前项目中
+  - "给咖啡连锁做一个带地址搜索的门店查询页"
+  - "给配送车队做路线优化并加上地理围栏告警"
 ---
 
 # Maps & Geolocation

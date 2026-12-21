@@ -23,13 +23,12 @@ tags:
 examples:
   - Use puppeteer for this task
   - Help me apply puppeteer to my current project
-name_zh: 木偶师
+name_zh: "Puppeteer 浏览器自动化"
 description_zh: >-
-  使用 Puppeteer 自动化浏览器并抓取动态网站。当用户要求抓取 JavaScript 渲染的页面、自动化浏览器交互、截取网页屏幕截图、从 URL 生成
-  PDF、测试 Web UI、以编程方式填写表单、抓取 SPA、从动态站点提取数据、自动化登录流程或构建需要的 Web 抓取工具时使用
+  使用 Puppeteer 控制无头 Chrome 完成浏览器自动化，抓取由 JavaScript 渲染的动态页面，自动填表登录、截图、生成 PDF，并支持分页爬取和网络请求拦截。
 examples_zh:
-  - 使用 puppeteer 执行此任务
-  - 帮助我将 puppeteer 应用到我当前的项目中
+  - "用 Puppeteer 抓取这个 React 商品页的价格，页面数据是 JS 异步加载的"
+  - "帮我写个 Puppeteer 脚本自动登录并填写这张表单，再截图保存结果"
 ---
 
 # Puppeteer

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use quality documentation manager for this task
   - Help me apply quality documentation manager to my current project
-name_zh: QMS 质量文档控制
-description_zh: 用于 QMS 质量体系受控文件管理，涵盖文档编号、版本控制、变更流程及 21 CFR Part 11 电子签名合规校验。
+name_zh: "QMS 文档控制"
+description_zh: >-
+  设计和管理 ISO 13485 质量体系的文档控制流程，包括文件编号规则、版本管理、变更控制、审批流转以及 21 CFR Part 11 电子签名合规。
 examples_zh:
-  - 使用 QMS 质量文档控制完成此任务
-  - 帮我将 QMS 质量文档控制应用到当前项目
+  - "设计一套 QMS 文件编号规则，涵盖程序文件、作业指导书和记录表单"
+  - "这份 SOP 要从 A 版升到 B 版，帮我走一遍变更控制和审批流程"
 ---
 
 # Quality Documentation Manager

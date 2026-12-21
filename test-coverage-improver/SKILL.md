@@ -16,11 +16,12 @@ tags:
 examples:
   - Use test coverage improver for this task
   - Help me apply test coverage improver to my current project
-name_zh: 测试覆盖率提升
-description_zh: 分析测试覆盖率缺口与未覆盖代码路径，自动补充编写缺失的测试用例。
+name_zh: "测试覆盖率提升"
+description_zh: >-
+  分析测试覆盖率报告并找出未被测试的代码，优先为关键和复杂路径生成测试，覆盖分支、异常处理和边界情况，验证覆盖率提升。
 examples_zh:
-  - 使用测试覆盖率提升完成此任务
-  - 帮我将测试覆盖率提升应用到当前项目中
+  - "帮我看看这个项目的测试覆盖率，给没覆盖到的分支补上单元测试"
+  - "生成覆盖率报告并针对未测试的核心模块写 Jest 测试"
 ---
 
 # Test Coverage Improver

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use architecture patterns for this task
   - Help me apply architecture patterns to my current project
-name_zh: 后端架构模式
-description_zh: 落地 Clean Architecture、六边形架构与 DDD 模式，用于微服务设计与单体按限界上下文重构。
+name_zh: "后端架构模式"
+description_zh: >-
+  实现 Clean Architecture、六边形架构和领域驱动设计等成熟后端架构模式，涵盖分层依赖规则、端口适配器、限界上下文和可测试性设计。
 examples_zh:
-  - 使用后端架构模式处理此任务
-  - 帮我将后端架构模式应用到当前项目
+  - "帮我用六边形架构设计这个新微服务的分层和端口接口"
+  - "这个单体应用业务逻辑和 ORM 混在一起了，帮我按 DDD 拆分限界上下文"
 ---
 
 # Architecture Patterns

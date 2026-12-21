@@ -18,11 +18,12 @@ tags:
 examples:
   - Use contract and proposal writer for this task
   - Help me apply contract and proposal writer to my current project
-name_zh: 合同与方案撰写
-description_zh: 起草适用美/欧/英/德语区的自由职业合同、提案、SOW、NDA及MSA，输出Markdown并支持转docx。
+name_zh: "合同与方案撰写"
+description_zh: >-
+  针对美国、欧盟、英国和 DACH 法域起草自由职业合同、项目提案、SOW、NDA 和 MSA，输出结构化 Markdown 并附带转 DOCX 步骤，不构成法律意见。
 examples_zh:
-  - 使用合同与方案撰写完成此任务
-  - 帮我为当前项目起草结构化合同或提案文档
+  - "帮我起草一份面向德国客户的自由职业开发合同"
+  - "写一份带交付物清单和时间线的项目 SOW"
 ---
 
 # Contract & Proposal Writer

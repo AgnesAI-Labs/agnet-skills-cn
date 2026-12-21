@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs postprocessing for this task
   - Help me apply threejs postprocessing to my current project
-name_zh: Three.js 后处理
-description_zh: Three.js 后处理管线：合成器通道链、内置效果及 WebGPU/TSL 节点流程，实现泛光、景深、环境光遮蔽与自定义屏幕着色器。
+name_zh: "Three.js 后处理"
+description_zh: >-
+  讲解 Three.js 后处理管线，包括 composer 通道链、内置渲染器特效和 WebGPU/TSL 节点管线，涵盖泛光、景深、环境光遮蔽与自定义屏幕特效，适合在 WebGL 或 WebGPU 场景中添加视觉效果和色彩分级。
 examples_zh:
-  - 使用 Three.js 后处理完成此任务
-  - 帮我将 Three.js 后处理应用到当前项目中
+  - "给 Three.js 场景加上泛光和景深，并说明各个后处理 pass 的正确顺序"
+  - "我想把现有的屏幕特效改成 WebGPU 下的 TSL 节点材质，该怎么迁移"
 ---
 
 # Three.js Post-Processing

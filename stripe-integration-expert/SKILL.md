@@ -17,11 +17,12 @@ tags:
 examples:
   - Use stripe integration expert for this task
   - Help me apply stripe integration expert to my current project
-name_zh: Stripe集成专家
-description_zh: 实现订阅、试用、按量计费、Webhook 幂等处理及客户门户等 Stripe 支付集成与排障。
+name_zh: "Stripe 集成专家"
+description_zh: >-
+  处理各类 Stripe 集成需求，包括订阅与试用、按比例计费、Checkout、用量计费、Webhook、客户门户和发票，支持 Next.js、Express 和 Django，可编写幂等的 Webhook 处理程序并排查投递失败。
 examples_zh:
-  - 对当前任务调用 Stripe 集成专家
-  - 帮我在当前项目中完善 Stripe 支付集成
+  - "在 Next.js 里帮我实现带试用和升降级的 Stripe 订阅流程"
+  - "Stripe Webhook 老是重复投递，帮我写一个幂等的处理程序"
 ---
 
 # Stripe Integration Expert

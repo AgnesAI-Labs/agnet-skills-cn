@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cs onboard for this task
   - Help me apply cs onboard to my current project
-name_zh: 高管顾问初始化
-description_zh: 首次启用或公司重大变动后，围绕7大维度访谈创始人并生成~/.claude/company-context.md。
+name_zh: "高管顾问上下文初始化"
+description_zh: >-
+  首次启用 C-suite 顾问时，通过覆盖七个维度的结构化访谈采集公司信息，写入 ~/.claude/company-context.md，并支持季度更新以保持上下文新鲜。
 examples_zh:
-  - 使用高管顾问初始化完成此任务
-  - 帮我通过访谈初始化当前项目的公司背景档案
+  - "第一次用高管顾问，帮我开始公司背景访谈，问题一个一个来"
+  - "公司刚完成融资，帮我更新一下公司上下文文件里的阶段和团队信息"
 ---
 
 # C-Suite Onboarding

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use senior data scientist for this task
   - Help me apply senior data scientist to my current project
-name_zh: 资深数据科学家
-description_zh: 设计 A/B 实验、因果推断、特征工程与模型评估，分析结构化表格数据与指标提升。
+name_zh: "资深数据科学家"
+description_zh: >-
+  设计和分析实验与表格数据，覆盖 A/B 测试、因果推断、特征工程和模型评估，帮助判断改动是否带来提升以及模型效果如何。
 examples_zh:
-  - 对当前任务调用资深数据科学家
-  - 帮我在当前项目中应用数据科学分析
+  - "帮我设计一个 A/B 测试来验证新结账流程能否提升转化率"
+  - "用双重差分方法分析这次改版是否真的带来了销售增长"
 ---
 
 # Senior Data Scientist

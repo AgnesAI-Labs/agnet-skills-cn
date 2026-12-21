@@ -21,14 +21,12 @@ tags:
 examples:
   - Use search engine setup for this task
   - Help me apply search engine setup to my current project
-name_zh: 搜索引擎设置
+name_zh: "搜索引擎集成配置"
 description_zh: >-
-  设置和优化应用程序的搜索引擎。当有人要求“将搜索添加到我的应用程序”、“设置 Elasticsearch”、“配置
-  Algolia”、“修复搜索相关性”、“添加自动完成”、“模糊搜索”或“分面过滤”时使用。涵盖索引设计、数据同步、搜索
-  API、自动完成、相关性调整和查询分析。
+  为应用搭建和优化搜索引擎，涵盖 Elasticsearch 与 Algolia 的索引设计、数据同步、搜索 API、自动补全、相关性调优和查询分析。
 examples_zh:
-  - 使用搜索引擎设置来执行此任务
-  - 帮助我将搜索引擎设置应用到我当前的项目
+  - "帮我为博客搭建 Elasticsearch 索引，支持标题加权搜索和自动补全"
+  - "我们电商搜索的相关性太差，帮我调整字段权重和同义词配置"
 ---
 
 # Search Engine Setup

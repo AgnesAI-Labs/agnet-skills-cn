@@ -21,14 +21,12 @@ tags:
 examples:
   - Use unity for this task
   - Help me apply unity to my current project
-name_zh: 统一
+name_zh: "Unity 游戏开发"
 description_zh: >-
-  Unity 是一款适用于 2D、3D、AR 和 VR 游戏的跨平台游戏引擎，采用 C# 脚本编写，具有组件系统、通用渲染管道、UI
-  工具包、Addressables 和 DOTS。当用户要求编写 Unity C# 脚本、构建玩家控制器、使用 ScriptableObjects 或
-  Addressables、设置输入、在 CI 中运行无头构建或选择 Unity 版本时使用
+  Unity 跨平台游戏引擎开发，涵盖 C# 脚本编写、角色控制器、ScriptableObject、Addressables、输入系统和 CI 无头构建，支持 2D、3D、AR 和 VR 项目。
 examples_zh:
-  - 使用 unity 来完成此任务
-  - 帮助我将 Unity 应用到我当前的项目中
+  - "用新版 Input System 给我的角色加一个跳跃功能"
+  - "配置 Addressables，让关卡资源从 CDN 加载并支持热更新"
 ---
 
 # Unity

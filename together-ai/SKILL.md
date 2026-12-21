@@ -22,14 +22,12 @@ tags:
 examples:
   - Use together ai for this task
   - Help me apply together ai to my current project
-name_zh: 一起艾
+name_zh: "Together AI 模型推理"
 description_zh: >-
-  Together AI 是一个云平台，在 API 后面运行开源 AI 模型：聊天和推理 LLM、图像生成以及对您自己的数据进行微调。当用户想要通过
-  OpenAI 兼容的 API 调用开放模型（例如 GLM、DeepSeek、Qwen 或 gpt-oss）、流式聊天输出、获取与模式匹配的
-  JSON、生成图像或微调时使用
+  Together AI 是提供开源模型 API 的云平台，支持聊天与推理大语言模型、图像生成以及基于自有数据的微调，可通过 OpenAI 兼容接口调用 GLM、DeepSeek、Qwen 等模型，实现流式输出、结构化 JSON 和图像生成。
 examples_zh:
-  - 一起使用 ai 来完成此任务
-  - 帮助我将人工智能应用到我当前的项目中
+  - "用 Together AI 的 OpenAI 兼容接口调用 DeepSeek 模型，并开启流式输出"
+  - "用 Together 的 Python SDK 拿一份问答数据微调 Qwen 模型"
 ---
 
 # Together AI

@@ -24,13 +24,12 @@ tags:
 examples:
   - Use terraform iac for this task
   - Help me apply terraform iac to my current project
-name_zh: 地形 iac
+name_zh: "Terraform 基础设施即代码"
 description_zh: >-
-  使用 Terraform（和 OpenTofu）管理云基础设施。当用户想要编写 Terraform
-  配置、配置云资源、管理状态、创建模块、设置多环境部署、导入现有基础设施、调试计划/应用错误、在提供商之间迁移或实施 IaC 最佳实践时使用。触发词：ter
+  使用 Terraform 或 OpenTofu 管理云基础设施，涵盖配置编写、资源开通、状态管理、模块设计、多环境部署、存量资源导入、plan/apply 报错排查和 IaC 最佳实践。
 examples_zh:
-  - 使用 terraform iac 执行此任务
-  - 帮助我将 terraform iac 应用到我当前的项目中
+  - "帮我写一套 Terraform 配置，在 AWS 上创建 VPC 和 ECS 集群"
+  - "我的 terraform apply 报错了，帮我看看状态文件是不是有问题"
 ---
 
 # Terraform IaC

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use caveman for this task
   - Help me apply caveman to my current project
-name_zh: 极简省流模式
-description_zh: 去除客套与冗余废话、保留技术准确性的极简回复模式，约可节省 75% 的 Token。
+name_zh: "极简省流模式"
+description_zh: >-
+  极简回复模式，去掉填充词、冠词和客套话，只保留技术要点，token 用量可减少约 75%，触发后持续生效。
 examples_zh:
-  - 对当前任务启用极简省流模式
-  - 帮我在当前项目中开启极简省流模式
+  - "切到 caveman 模式，后面回答都尽量简短省 token"
+  - "用最少的字说明这个报错的原因，不要客套话"
 ---
 
 # Caveman Mode

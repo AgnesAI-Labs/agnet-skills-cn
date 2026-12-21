@@ -16,11 +16,12 @@ tags:
 examples:
   - Use onboarding checklist for this task
   - Help me apply onboarding checklist to my current project
-name_zh: 客户入驻清单
-description_zh: 生成分阶段客户交付清单，包含责任人、依赖关系、验收标准与邮件模板，适配SaaS等模式。
+name_zh: "客户入驻清单"
+description_zh: >-
+  按咨询、SaaS 或代理服务模式生成定制化的客户入驻清单，包含分阶段任务、负责人、依赖关系、验收标准以及配套邮件模板。
 examples_zh:
-  - 使用客户入驻清单完成此任务
-  - 帮我将客户入驻清单应用到当前项目中
+  - "给这个新签的 SaaS 客户生成一份分阶段的入驻清单，带负责人和验收标准。"
+  - "我们是咨询公司，帮我做一份客户启动清单，再配上开场邮件模板。"
 ---
 
 # Onboarding Checklist Generator

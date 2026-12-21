@@ -23,14 +23,12 @@ tags:
 examples:
   - Use nonlinear solvers for this task
   - Help me apply nonlinear solvers to my current project
-name_zh: 非线性求解器
+name_zh: "非线性求解器"
 description_zh: >-
-  选择和配置非线性求解器，用于求根 f(x)=0、优化 min F(x) 和最小二乘问题 -
-  在牛顿法、牛顿-克雷洛夫法、拟牛顿法（BFGS、L-BFGS）、布罗伊登法、安德森加速法和 Levenberg-Marquardt
-  方法中进行选择，配置线搜索或置信域全球化，诊断收敛速度（二次、线性、停滞）
+  为求根 f(x)=0、优化和最小二乘问题选择并配置非线性求解器，涵盖牛顿法、拟牛顿法、Broyden、Anderson 加速和 Levenberg-Marquardt，诊断收敛速度与雅可比条件数。
 examples_zh:
-  - 使用非线性求解器来完成此任务
-  - 帮助我将非线性求解器应用到我当前的项目中
+  - "我的牛顿迭代收敛很慢还偶尔发散，应该用线搜索还是信赖域？"
+  - "给大规模无约束优化问题在 L-BFGS 和 Newton-Krylov 之间选一个求解器"
 ---
 
 # Nonlinear Solvers

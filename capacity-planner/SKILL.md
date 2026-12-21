@@ -20,11 +20,12 @@ tags:
 examples:
   - Use capacity planner for this task
   - Help me apply capacity planner to my current project
-name_zh: 团队产能规划
-description_zh: 规划运营或客服团队人力配置：运用Erlang C队列模型评估过载风险并排定招聘优先级。
+name_zh: "客服与运营团队产能规划"
+description_zh: >-
+  基于 Erlang C 排队模型、Little's Law 等理论为处理排队工单的运营、客服和支持团队测算所需人力，评估利用率风险，按 P50/P90/P99 需求给出招聘顺序和 SLA 违约概率。
 examples_zh:
-  - 使用团队产能规划完成此任务
-  - 帮我测算当前项目所需的人员编制与招聘顺序
+  - "我们客服团队现在 88% 利用率，SLA 开始下滑，需要加多少人"
+  - "帮我用 Erlang C 算一下支撑每天 5000 个工单需要多少坐席，按 P90 峰值"
 ---
 
 # capacity-planner

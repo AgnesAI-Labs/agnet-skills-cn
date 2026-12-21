@@ -21,12 +21,12 @@ tags:
 examples:
   - Use quantizing models bitsandbytes for this task
   - Help me apply quantizing models bitsandbytes to my current project
-name_zh: BNB模型量化
+name_zh: "bitsandbytes 模型量化"
 description_zh: >-
-  将LLM量化为8-bit或4-bit以减少50-75%显存占用，支持INT8/NF4/FP4格式、QLoRA训练及8-bit优化器，兼容Transformers。
+  用 bitsandbytes 将大语言模型量化为 8 位或 4 位，内存占用减少 50% 至 75% 且精度损失很小，支持 QLoRA 微调和 8 位优化器。
 examples_zh:
-  - 在这个任务中使用 bitsandbytes 模型量化
-  - 帮我将 bitsandbytes 模型量化应用到当前项目中
+  - "显存不够加载 70B 模型，帮我用 4 位量化加载它"
+  - "用 QLoRA 在消费级显卡上微调一个 7B 模型"
 ---
 
 # bitsandbytes - LLM Quantization

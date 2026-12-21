@@ -22,13 +22,12 @@ tags:
 examples:
   - Use airbyte for this task
   - Help me apply airbyte to my current project
-name_zh: 空气字节
+name_zh: "Airbyte 数据集成"
 description_zh: >-
-  Airbyte 是一个开源数据集成平台，可使用现成的连接器将数据从 SaaS 工具、数据库和 API 复制到仓库和数据湖中。当用户要求使用 abctl
-  在本地安装 Airbyte、通过 Airbyte API 创建源、目标和连接、配置增量或重复数据删除同步、处理架构时使用它
+  Airbyte 是开源数据集成平台，用现成连接器把 SaaS 工具、数据库和 API 的数据同步到数据仓库或数据湖，本技能覆盖 abctl 本地安装、API 创建源与目标、增量同步和自定义连接器开发。
 examples_zh:
-  - 使用airbyte 执行此任务
-  - 帮助我将airbyte应用到我当前的项目中
+  - "用 Airbyte 每两小时把 Stripe 订阅数据同步到 BigQuery，配置好增量去重"
+  - "通过 Airbyte API 创建一个 Postgres 到 S3 的同步任务并监控运行状态"
 ---
 
 # Airbyte — Open-Source Data Integration Platform

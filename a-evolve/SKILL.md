@@ -21,11 +21,12 @@ tags:
 examples:
   - Use evolving ai agents for this task
   - Help me apply evolving ai agents to my current project
-name_zh: AI智能体演化
-description_zh: 提供基于LLM驱动演化算法的AI智能体自动优化指导，适用于构建自我改进智能体、面向基准优化提示词与技能以及自动评估闭环。
+name_zh: "A-Evolve 智能体演化"
+description_zh: >-
+  基于 LLM 驱动的演化算法自动优化任意领域的 AI 智能体，把提示词、技能、记忆和工具表示为文件，通过求解-观察-演化循环在基准测试上迭代提升表现，支持自动门禁与回滚。
 examples_zh:
-  - 在这个任务中使用 AI 智能体演化框架
-  - 帮我将 AI 智能体演化框架应用到当前项目中
+  - "用 A-Evolve 在 SWE-bench 上演化我的编码智能体提示词和技能"
+  - "帮我搭一个能自我改进的客服智能体，并保留每次演化的版本历史"
 ---
 
 # Evolving AI Agents with A-Evolve

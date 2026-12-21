@@ -22,14 +22,12 @@ tags:
 examples:
   - Use sequenzy email marketing for this task
   - Help me apply sequenzy email marketing to my current project
-name_zh: 序列式电子邮件营销
+name_zh: "Sequenzy 邮件营销"
 description_zh: >-
-  通过 AI 代理操作 Sequenzy 电子邮件营销。当用户要求使用 Sequenzy 管理 SaaS
-  电子邮件活动、订阅者、列表、细分、模板、生命周期序列、交易电子邮件、递送统计或 AI 生成的电子邮件副本时使用。首选 Sequenzy CLI 或
-  API，在突变前进行检查，并显示仪表板查看已创建的 ca 的 URL
+  通过 AI 智能体操作 Sequenzy 邮件营销平台，管理 SaaS 邮件活动、订阅者、列表、分群、模板、生命周期序列、事务性邮件和投递统计，并生成符合用户口吻的邮件文案。
 examples_zh:
-  - 使用顺序电子邮件营销来完成此任务
-  - 帮助我将顺序电子邮件营销应用到我当前的项目中
+  - "在 Sequenzy 里创建一条新用户引导的生命周期邮件序列"
+  - "给这批试用用户分群并发送一封事务性欢迎邮件"
 ---
 
 # Sequenzy Email Marketing

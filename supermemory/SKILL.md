@@ -22,14 +22,12 @@ tags:
 examples:
   - Use supermemory for this task
   - Help me apply supermemory to my current project
-name_zh: 超级内存
+name_zh: "Supermemory 记忆 API"
 description_zh: >-
-  Supermemory 是用于 AI 代理的托管内存和上下文
-  API：它从对话和文档中提取事实，保留每个用户的个人资料，并通过搜索返回正确的上下文。在构建跨会话记住用户的助手、向聊天机器人添加长期记忆、将超级记忆连接到
-  Claude Code 或其他 MCP 客户端时使用，
+  面向 AI 智能体的托管记忆与上下文 API，可从对话和文档中提取事实、维护用户画像，并通过搜索返回相关上下文，支持接入 MCP 与 Notion 等数据源。
 examples_zh:
-  - 使用超级内存执行此任务
-  - 帮助我将超级内存应用到我当前的项目中
+  - "把 Supermemory 接入客服机器人，让它记住每位用户的历史对话"
+  - "把团队的 Notion 文档同步到 Supermemory 以便检索"
 ---
 
 # Supermemory

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use github actions for this task
   - Help me apply github actions to my current project
-name_zh: github 操作
+name_zh: "GitHub Actions CI/CD"
 description_zh: >-
-  GitHub Actions 在 GitHub 存储库中运行定义为 YAML 工作流的 CI/CD 管道。当有人要求“设置 CI”、“添加 GitHub
-  Actions 工作流程”、“对每个拉取请求运行测试”、“缓存依赖项”、“构建矩阵”、“从 Actions 部署”、“将 Docker 映像推送到
-  ghcr.io”或“重用工作流程”，或者需要触发器、秘密、环境时使用
+  在 GitHub 仓库中编写和配置 YAML 工作流实现 CI/CD，涵盖触发条件、依赖缓存、矩阵构建、密钥与环境、制品、权限以及推送到 GitHub Container Registry。
 examples_zh:
-  - 使用 github 操作来执行此任务
-  - 帮助我将 github 操作应用到我当前的项目
+  - "给仓库加一个 CI 工作流，每次 PR 跑 lint 和测试，main 分支自动部署。"
+  - "把测试结果以评论形式发到 PR 上，并缓存依赖加快构建。"
 ---
 
 # GitHub Actions

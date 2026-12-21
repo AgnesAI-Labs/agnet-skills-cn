@@ -21,11 +21,12 @@ tags:
 examples:
   - Use mamba architecture for this task
   - Help me apply mamba architecture to my current project
-name_zh: Mamba状态空间
-description_zh: 具备O(n)复杂度的状态空间模型，推理提速5倍且无需KV缓存，支持百万Token长序列；涵盖硬件感知Mamba-1与Mamba-2架构。
+name_zh: "Mamba 状态空间模型"
+description_zh: >-
+  介绍状态空间模型架构 Mamba，以 O(n) 复杂度实现线性序列建模，支持百万 token 序列且无需 KV 缓存，覆盖 Mamba-1/2 与 HuggingFace 预训练模型用法。
 examples_zh:
-  - 在这个任务中使用 Mamba 架构
-  - 帮我将 Mamba 架构应用到当前项目中
+  - "用 Mamba-2 搭一个语言模型并加载 HuggingFace 上的预训练权重"
+  - "对比 Mamba 和 Transformer 的推理速度与显存占用"
 ---
 
 # Mamba - Selective State Space Models

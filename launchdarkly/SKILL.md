@@ -21,11 +21,12 @@ tags:
 examples:
   - Use launchdarkly for this task
   - Help me apply launchdarkly to my current project
-name_zh: LaunchDarkly
-description_zh: 托管式功能开关服务，支持渐进式灰度发布、用户分群定向、A/B 测试及无需重新部署的紧急熔断开关。
+name_zh: "LaunchDarkly 功能开关"
+description_zh: >-
+  通过 LaunchDarkly 托管功能开关服务在应用中评估开关，实现渐进式发布、按用户分群定向、A/B 测试和无需重新部署即可关闭功能的紧急开关，支持 Node.js 与 React SDK。
 examples_zh:
-  - 使用 LaunchDarkly 完成此任务
-  - 帮我将 LaunchDarkly 应用到当前项目中
+  - "用 LaunchDarkly 的 React SDK 接入功能开关，给新界面做按用户分群灰度"
+  - "帮我用 LaunchDarkly 给支付流程加一个一键关闭的开关"
 ---
 
 # LaunchDarkly

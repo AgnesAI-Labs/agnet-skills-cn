@@ -17,11 +17,12 @@ tags:
 examples:
   - Use godot gdscript patterns for this task
   - Help me apply godot gdscript patterns to my current project
-name_zh: Godot 脚本模式
-description_zh: 掌握 Godot 4 GDScript 开发模式，涵盖信号机制、场景树、状态机设计及游戏系统性能优化。
+name_zh: "Godot GDScript 模式"
+description_zh: >-
+  面向 Godot 4 的 GDScript 生产实践，涵盖场景与节点架构、信号、状态机和性能优化，适合开发游戏系统与学习最佳实践。
 examples_zh:
-  - 使用 Godot 脚本模式处理此任务
-  - 帮我将 Godot 脚本模式应用到当前项目
+  - "用 GDScript 在 Godot 4 里实现一个基于状态机的玩家控制器。"
+  - "用信号解耦敌人和 UI 的血量更新，顺便看看这段 GDScript 的性能问题。"
 ---
 
 # Godot GDScript Patterns

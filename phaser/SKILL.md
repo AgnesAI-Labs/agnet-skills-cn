@@ -22,14 +22,12 @@ tags:
 examples:
   - Use phaser for this task
   - Help me apply phaser to my current project
-name_zh: 移相器
+name_zh: "Phaser 2D 游戏开发"
 description_zh: >-
-  Phaser 是一个用于 2D 浏览器游戏的开源 HTML5 框架，具有场景、Arcade 和 Matter.js
-  物理、精灵动画、图块贴图、补间、粒子和输入处理，使用 WebGL 渲染。当用户要求“制作浏览器游戏”、“用 JavaScript/TypeScript
-  构建平台游戏或街机游戏”、“使用 Vite 设置 Phaser”、“添加图块地图、物理
+  pgvector 是 PostgreSQL 的向量扩展，可在普通表中存储嵌入向量并按相似度检索，无需单独向量库。涵盖向量列类型、HNSW 与 IVFFlat 索引、过滤检索以及 Node.js 和 Drizzle ORM 用法。
 examples_zh:
-  - 使用移相器执行此任务
-  - 帮助我将 Phaser 应用到我当前的项目中
+  - "用 Phaser 和 Vite 做一个收集金币的平台跳跃游戏原型"
+  - "把 Phaser 3 的旧教程代码升级到 Phaser 4"
 ---
 
 # Phaser

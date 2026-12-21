@@ -21,11 +21,12 @@ tags:
 examples:
   - Use gptq for this task
   - Help me apply gptq to my current project
-name_zh: GPTQ后训练量化
-description_zh: 极低精度损失的LLM 4-bit训练后量化方案，实现4倍显存缩减与3-4倍推理提速，支持在消费级GPU部署70B/405B模型并兼容PEFT。
+name_zh: "GPTQ 大模型量化"
+description_zh: >-
+  对大语言模型做训练后 4-bit 分组量化，以不到 2% 的困惑度损失换取约 4 倍显存节省和 3 到 4 倍推理加速，可与 transformers、PEFT 配合做 QLoRA 微调。
 examples_zh:
-  - 在这个任务中使用 gptq
-  - 帮我将 gptq 应用到当前项目中
+  - "把这个 70B 模型用 GPTQ 量化成 4-bit，好在 4090 上跑起来。"
+  - "用 transformers 加载一个预量化的 GPTQ 模型，并说明 ExLlamaV2 和 Marlin 内核怎么选。"
 ---
 
 # GPTQ (Generative Pre-trained Transformer Quantization)

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use flowkit for this task
   - Help me apply flowkit to my current project
-name_zh: FlowKit 流式分析
-description_zh: 使用 FlowKit 进行流式细胞术补偿、双指数变换、层级设门与 FlowJo 流程复现。
+name_zh: "FlowKit 流式细胞分析"
+description_zh: >-
+  用 FlowKit 分析流式细胞数据，支持溢出补偿、logicle 与双指数变换、层级门控、GatingML 策略和受支持的 FlowJo 10 工作区，适合可复现的门控计数和群体比例计算。
 examples_zh:
-  - 使用 flowkit 完成此任务
-  - 帮我将 flowkit 应用到当前项目中
+  - "帮我在 Python 里复现这个 FlowJo 工作区的门控分析"
+  - "对这批 FCS 样本做溢出补偿和门控，算出各群体占比"
 ---
 
 # FlowKit

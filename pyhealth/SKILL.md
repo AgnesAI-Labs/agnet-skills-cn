@@ -17,11 +17,12 @@ tags:
 examples:
   - Use pyhealth for this task
   - Help me apply pyhealth to my current project
-name_zh: PyHealth 建模
-description_zh: 构建与验证 PyHealth 临床机器学习流程，支持 EHR、MIMIC 数据集加载及死亡率/再入院预测。
+name_zh: "PyHealth 临床建模"
+description_zh: >-
+  构建和验证 PyHealth 临床机器学习流水线，用于 EHR、生理信号、影像和医学编码任务，涵盖 MIMIC、eICU 数据集加载、患者级评估、用药推荐、睡眠分期及 ICD/ATC 等编码映射。
 examples_zh:
-  - 使用 pyhealth 完成此任务
-  - 帮我将 pyhealth 应用到当前项目中
+  - "用 PyHealth 在 MIMIC-IV 上搭建一个再入院预测任务的完整流水线"
+  - "帮我用 PyHealth 做睡眠分期模型训练，并做患者级的数据划分评估"
 ---
 
 # PyHealth

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use hyperframes explainer builder for this task
   - Help me apply hyperframes explainer builder to my current project
-name_zh: 产品解说视频生成
-description_zh: 将网站或产品文档转化为 60-90 秒 HyperFrames 动画解说视频，含痛点叙事、演示与配音。
+name_zh: "HyperFrames 产品解说视频"
+description_zh: >-
+  把网站链接、产品文档或创始人口述整理成 60 到 90 秒的产品解说视频，包含问题与解决方案叙事、动画演示场景、字幕和配音，适合首页主视觉、销售邮件和用户引导。
 examples_zh:
-  - 使用产品解说视频生成完成此任务
-  - 帮我将产品解说视频生成应用到当前项目
+  - "根据我们的官网和产品文档，做一支 75 秒的产品解说视频放到首页"
+  - "把这段产品介绍整理成带配音和字幕的 HyperFrames 解说片"
 ---
 
 # HyperFrames Explainer Builder

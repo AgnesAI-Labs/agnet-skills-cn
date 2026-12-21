@@ -17,11 +17,12 @@ tags:
 examples:
   - Use usfiscaldata for this task
   - Help me apply usfiscaldata to my current project
-name_zh: 美国财政数据查询
-description_zh: 免API Key查询美国财政部Fiscal Data REST API，获取国债、每日/每月财政报表、国债拍卖、利率、汇率及政府收支统计。
+name_zh: "美国财政部数据查询"
+description_zh: >-
+  通过美国财政部 Fiscal Data 开放 REST API 查询联邦财务数据，无需密钥，涵盖国债、每日与每月财政报表、国债拍卖、利率与汇率、储蓄债券及政府收支统计。
 examples_zh:
-  - 在这个任务中使用 usfiscaldata
-  - 帮我将 usfiscaldata 应用到当前项目中
+  - "查一下最新的美国国债总额和最近一个月的每日财政报表"
+  - "拉取最近几次 10 年期国债拍卖的结果，用 pandas 整理成表格"
 ---
 
 # U.S. Treasury Fiscal Data API

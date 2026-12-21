@@ -18,11 +18,12 @@ tags:
 examples:
   - Use github actions templates for this task
   - Help me apply github actions templates to my current project
-name_zh: Actions 模板
-description_zh: 创建生产级 GitHub Actions 工作流，实现自动化测试、构建、部署与可复用 CI/CD 模板编排。
+name_zh: "GitHub Actions 模板"
+description_zh: >-
+  提供可直接用于生产的 GitHub Actions 工作流模板，覆盖自动化测试、构建并推送 Docker 镜像、部署到 Kubernetes、矩阵构建、安全扫描和审批门禁。
 examples_zh:
-  - 使用 Actions 模板处理此任务
-  - 帮我将 Actions 模板应用到当前项目
+  - "写一个在每次 PR 时运行测试的 GitHub Actions 工作流模板。"
+  - "给这个项目配一个构建 Docker 镜像并推送到镜像仓库的 workflow。"
 ---
 
 # GitHub Actions Templates

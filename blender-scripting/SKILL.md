@@ -21,14 +21,12 @@ tags:
 examples:
   - Use blender scripting for this task
   - Help me apply blender scripting to my current project
-name_zh: 搅拌机脚本
+name_zh: "Blender Python 脚本"
 description_zh: >-
-  编写和运行 Blender Python 脚本以实现 3D 自动化和程序建模。当用户想要自动化 Blender 任务、从代码创建 3D
-  模型、运行无头脚本、操作场景、批处理 .blend 文件、使用 bmesh 构建几何体、应用修改器、生成程序形状或使用 bpy API 导入/导出 3D
-  模型时使用。
+  用 Python 和 bpy API 编写运行 Blender 脚本，实现 3D 自动化与程序化建模，包括场景操作、bmesh 网格编辑、修改器、导入导出和批量处理 .blend 文件。
 examples_zh:
-  - 使用搅拌器脚本执行此任务
-  - 帮助我将搅拌机脚本应用到我当前的项目中
+  - "用 bpy 写脚本程序化生成一个螺旋楼梯并导出为 OBJ"
+  - "批量处理文件夹里所有 .blend 文件，给每个场景添加一个相机"
 ---
 
 # Blender Scripting

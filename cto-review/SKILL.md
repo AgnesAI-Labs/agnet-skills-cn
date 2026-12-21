@@ -15,11 +15,12 @@ tags:
 examples:
   - Use cto review for this task
   - Help me apply cto review to my current project
-name_zh: CTO技术评审
-description_zh: 质询架构技术押注、10倍规模扩容方案以及自研重构与外购之间的权衡。
+name_zh: "CTO 架构评审"
+description_zh: >-
+  从 CTO 视角对架构押注、十倍扩容计划和自建与采购决策进行压力测试，用六个关键问题提前暴露扩容瓶颈、技术债、团队扩展、可靠性 SLO 与安全合规风险。
 examples_zh:
-  - 使用 CTO 技术评审完成此任务
-  - 帮我审查当前项目的技术架构与扩容方案
+  - "评审一下我们准备把单体拆成微服务的方案，十倍流量下瓶颈在哪"
+  - "我们考虑花 20 万美元自建搜索平台，帮我从 CTO 视角对比自建和采购的总成本"
 ---
 
 # /c-level-agents:cto-review — CTO Forcing Questions

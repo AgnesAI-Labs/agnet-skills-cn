@@ -23,11 +23,12 @@ tags:
 examples:
   - Use vikunja for this task
   - Help me apply vikunja to my current project
-name_zh: Vikunja 待办
-description_zh: 自托管待办与项目管理应用，支持看板、甘特图与 REST API，可通过 Go 二进制或 Docker 部署并用脚本管理任务。
+name_zh: "Vikunja 待办管理"
+description_zh: >-
+  Vikunja 是自托管的待办与项目管理应用，提供列表、看板、甘特图视图和完整 REST API，可通过 Go 单二进制或 Docker 部署，适合用脚本或智能体管理项目和任务。
 examples_zh:
-  - 使用 vikunja 完成此任务
-  - 帮我将 vikunja 应用到当前项目
+  - "用 Docker 部署一个自托管的 Vikunja，注册账号并创建用于自动化的 API token"
+  - "把这个客户验收清单批量导入 Vikunja 的对应项目，带上截止日期和标签"
 ---
 
 # Vikunja — self-hosted tasks and projects with an API

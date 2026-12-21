@@ -21,13 +21,12 @@ tags:
 examples:
   - Use remotion video toolkit for this task
   - Help me apply remotion video toolkit to my current project
-name_zh: 远程视频工具包
+name_zh: "Remotion 代码视频制作"
 description_zh: >-
-  使用 Remotion 通过 React 进行编程视频创建。当用户要求使用代码创建视频、生成个性化视频、构建动画数据可视化、添加 TikTok
-  风格的字幕、以编程方式渲染视频或自动化视频制作时使用。支持 CLI 渲染、AWS Lambda 和 Google Cloud Run 部署。
+  使用 React 和 Remotion 以代码方式制作视频，支持复用组件模板、个性化视频生成、动画数据可视化和 TikTok 风格字幕，可通过 CLI、AWS Lambda 或 Cloud Run 渲染。
 examples_zh:
-  - 使用远程视频工具包执行此任务
-  - 帮助我将远程视频工具包应用到我当前的项目中
+  - "用 Remotion 做一个带动态字幕的短视频模板并渲染成 MP4"
+  - "帮我用 React 组件生成一批个性化的欢迎视频"
 ---
 
 # Remotion Video Toolkit

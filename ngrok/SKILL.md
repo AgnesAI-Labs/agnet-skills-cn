@@ -20,11 +20,12 @@ tags:
 examples:
   - Use ngrok for this task
   - Help me apply ngrok to my current project
-name_zh: ngrok 内网穿透
-description_zh: 通过 ngrok 隧道将本地服务暴露至公网，用于分享开发服务器、本地调试 Webhook、客户演示及请求重放。
+name_zh: "ngrok 内网穿透"
+description_zh: >-
+  通过 ngrok 隧道把本地端口暴露为公网 URL，支持分享开发服务器、本地调试 Webhook、请求检查与重放，以及用 Traffic Policy 配置鉴权和限流。
 examples_zh:
-  - 使用 ngrok 处理此任务
-  - 帮我将 ngrok 应用到当前项目中
+  - "用 ngrok 把本地的 3000 端口暴露出去，让我给客户演示"
+  - "用 ngrok 接收 Stripe 的 Webhook 到本地并查看请求内容"
 ---
 
 # ngrok

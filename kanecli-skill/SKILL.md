@@ -28,11 +28,12 @@ tags:
 examples:
   - Use kanecli skill for this task
   - Help me apply kanecli skill to my current project
-name_zh: KaneCLI 测试
-description_zh: 通过 kane-cli 实现浏览器自动化与 AI 测试编写，支持从 PRD 设计测试套件并输出可运行用例。
+name_zh: "KaneCLI 浏览器自动化测试"
+description_zh: >-
+  通过 kane-cli 驱动真实浏览器完成导航、点击、填表和截图，并能从描述或需求文档生成测试场景与覆盖可追踪的测试套件，也支持模拟器上的移动端测试。
 examples_zh:
-  - 请使用 KaneCLI 测试完成此任务
-  - 帮我将 KaneCLI 测试应用到当前项目中
+  - "用 kane-cli 跑一遍结账流程，验证下单后能看到订单确认页"
+  - "根据这份 PRD 生成带需求关联的测试套件，并保存为可运行的测试文件"
 ---
 
 # Kane CLI — Browser Automation Skill

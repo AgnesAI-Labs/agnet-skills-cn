@@ -16,11 +16,12 @@ tags:
 examples:
   - Use highlight reel scripter for this task
   - Help me apply highlight reel scripter to my current project
-name_zh: 集锦脚本策划
-description_zh: 为高光集锦视频编制分镜清单，标注关键节点、配乐提示与节奏，适配 TikTok 和 YouTube 剪辑。
+name_zh: "精彩集锦脚本策划"
+description_zh: >-
+  为体育精彩集锦视频制作分镜清单，标出关键时刻时间点，给出音乐提示和节奏建议，并按 TikTok、YouTube 等平台生成不同剪辑版本。
 examples_zh:
-  - 使用集锦脚本策划完成此任务
-  - 帮我将集锦脚本策划应用到当前项目
+  - "根据这场足球比赛帮我写一份 90 秒集锦的分镜时间表"
+  - "把这段篮球集锦改成适合 TikTok 的 30 秒版本"
 ---
 
 # Highlight Reel Scripter

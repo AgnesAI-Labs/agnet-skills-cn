@@ -17,11 +17,12 @@ tags:
 examples:
   - Use bids for this task
   - Help me apply bids to my current project
-name_zh: BIDS 脑影像数据标准
-description_zh: 组织、查询、校验及转换 BIDS 脑影像数据集，支持 MRI/EEG/MEG 等多模态神经科学数据与 DICOM 转换。
+name_zh: "BIDS 脑影像数据标准"
+description_zh: >-
+  组织、查询、校验和转换脑影像数据结构（BIDS）数据集，覆盖 MRI、EEG、MEG、PET 等多种模态，支持 DICOM 转 BIDS、元数据侧车文件与衍生数据集。
 examples_zh:
-  - 在当前任务中使用 BIDS 脑影像数据标准
-  - 帮我将 BIDS 脑影像数据标准应用到当前项目中
+  - "把我们的 DICOM 原始数据整理成符合 BIDS 规范的目录结构"
+  - "用 BIDS 校验器检查这个数据集，并修复 subject 命名不一致的警告"
 ---
 
 # Brain Imaging Data Structure (BIDS)

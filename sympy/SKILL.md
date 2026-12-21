@@ -16,11 +16,12 @@ tags:
 examples:
   - Use sympy for this task
   - Help me apply sympy to my current project
-name_zh: SymPy符号计算
-description_zh: 使用SymPy执行精确符号数学运算，涵盖代数、微积分、方程求解、符号线性代数、物理推导及lambdify/LaTeX代码生成。
+name_zh: "SymPy 符号计算"
+description_zh: >-
+  使用 Python 库 SymPy 进行精确符号数学计算，包括代数、微积分、方程求解、符号线性代数和物理计算，以及 lambdify 与 LaTeX 代码生成。
 examples_zh:
-  - 在这个任务中使用 sympy
-  - 帮我将 sympy 应用到当前项目中
+  - "用 SymPy 求这个积分并化简结果"
+  - "解这个带参数的方程组，并导出 LaTeX 表达式"
 ---
 
 # SymPy - Symbolic Mathematics in Python

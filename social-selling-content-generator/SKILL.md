@@ -19,11 +19,12 @@ tags:
 examples:
   - Use social selling content generator for this task
   - Help me apply social selling content generator to my current project
-name_zh: 社交获客内容生成
-description_zh: 批量生成30+吸引目标客户的领英帖文，涵盖行业洞察、思想领导力与互动评论策略。
+name_zh: "社交获客内容生成"
+description_zh: >-
+  生成 30 天 LinkedIn 内容日历和互动策略，围绕行业洞察、思想领导力和评论引导，帮助打造个人品牌并获取 B2B 潜在客户。
 examples_zh:
-  - 使用社交获客内容生成完成此任务
-  - 帮我将社交获客内容生成应用到当前项目中
+  - "帮我生成 30 天的 LinkedIn 内容日历，目标是吸引 B2B 潜在客户"
+  - "我卖的是数据分析 SaaS，给我一套吸引销售总监的帖子和评论策略"
 ---
 
 # Social Selling Content Generator

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use training log analyzer for this task
   - Help me apply training log analyzer to my current project
-name_zh: 训练日志分析
-description_zh: 追踪长期训练数据与进步曲线，识别瓶颈期、恢复需求、巅峰状态窗口与伤病风险。
+name_zh: "运动训练日志分析"
+description_zh: >-
+  分析运动训练日志与统计，识别长期进步趋势、平台期、休息与恢复需求、状态峰值窗口和受伤风险指标，并给出基于数据的训练调整建议，适合健身、跑步等训练复盘。
 examples_zh:
-  - 使用训练日志分析完成此任务
-  - 帮我将训练日志分析应用到当前项目中
+  - "分析我过去三个月的跑步训练日志，看看有没有平台期和恢复不足"
+  - "帮我根据这份力量训练记录判断受伤风险，并给出下周的训练调整建议"
 ---
 
 # Training Log Analyzer

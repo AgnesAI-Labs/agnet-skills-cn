@@ -21,11 +21,12 @@ tags:
 examples:
   - Use windmill for this task
   - Help me apply windmill to my current project
-name_zh: Windmill 自动化
-description_zh: 开源脚本转内部工具与工作流平台，自动生成管理后台 UI 并支持定时任务、Webhook 编排，可自托管替代 Retool/Zapier。
+name_zh: "Windmill 自动化平台"
+description_zh: >-
+  Windmill 开源平台把 TypeScript、Python、Go、SQL 等脚本自动变成内部工具、工作流、Webhook 和带表单的界面，可自托管替代 Retool、Zapier 或 Airflow。
 examples_zh:
-  - 使用 windmill 完成此任务
-  - 帮我将 windmill 应用到当前项目
+  - "用 Windmill 把退款处理脚本做成带表单的自助内部工具"
+  - "自托管 Windmill 并配置每晚检查任务失败时发 Slack 告警"
 ---
 
 # Windmill

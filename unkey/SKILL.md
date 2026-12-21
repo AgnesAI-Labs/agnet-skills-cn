@@ -21,13 +21,12 @@ tags:
 examples:
   - Use unkey for this task
   - Help me apply unkey to my current project
-name_zh: 解锁
+name_zh: "Unkey API 密钥管理"
 description_zh: >-
-  Unkey 是一项开源 API 密钥管理服务：它发布、验证和撤销具有内置速率限制、使用积分、到期时间、角色和权限的 API 密钥。当用户想要向 API 添加
-  API 密钥身份验证、向客户颁发密钥、每个密钥的速率限制、仪表使用、轮换密钥或自托管密钥基础设施而不是构建时使用
+  Unkey 是开源 API 密钥管理服务，可签发、校验和吊销密钥，内置按密钥限流、用量额度、过期时间以及角色权限，适用于给 API 增加密钥认证或给客户发放密钥。
 examples_zh:
-  - 使用 unkey 执行此任务
-  - 帮助我将 unkey 应用到我当前的项目
+  - "给客户 42 签发一个生产环境 API 密钥，限制每分钟 100 次、总量 1 万次"
+  - "帮我给 API 路由接入 Unkey 校验，正确返回 401、403 和 429"
 ---
 
 # Unkey — API Key Management

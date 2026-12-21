@@ -22,14 +22,12 @@ tags:
 examples:
   - Use test generator for this task
   - Help me apply test generator to my current project
-name_zh: 测试发生器
+name_zh: "测试代码生成"
 description_zh: >-
-  为现有代码生成单元、集成和端到端测试。当用户要求编写测试、添加测试覆盖率、创建单元测试、生成集成测试、构建 e2e
-  测试、提高代码覆盖率、编写规范或向项目添加测试时使用。支持 Jest、Vitest、Pytest、Playwright、React 测试库和
-  Cypress。分析代码以p
+  为现有代码生成单元测试、集成测试和端到端测试，支持 Jest、Vitest、Pytest、Playwright、React Testing Library 和 Cypress，自动分析代码并产出有意义的断言、边界用例和 mock 设置。
 examples_zh:
-  - 使用测试生成器执行此任务
-  - 帮助我将测试生成器应用到我当前的项目中
+  - "帮我给这个工具函数模块生成完整的 Jest 单元测试"
+  - "为这个登录流程生成 Playwright 端到端测试，覆盖异常情况"
 ---
 
 # Test Generator

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use flask for this task
   - Help me apply flask to my current project
-name_zh: 烧瓶
+name_zh: "Flask Web 开发"
 description_zh: >-
-  Flask 是一个基于 Werkzeug 和 Jinja2 构建的轻量级 Python Web
-  框架；它为您提供路由、请求、模板和测试客户端，并将其余部分留给扩展。当用户想要构建 Flask 应用程序或 JSON API、使用蓝图设置应用程序工厂、添加
-  Flask-SQLAlchemy、Flask-Migrate 或 Flask-Login、编写 pytest 时，请使用此技能
+  使用轻量级 Python Web 框架 Flask 构建应用和 JSON API，涵盖应用工厂与蓝图组织、Flask-SQLAlchemy、Flask-Migrate、Flask-Login 集成、pytest 测试以及用 flask CLI 和 gunicorn 运行。
 examples_zh:
-  - 使用烧瓶执行此任务
-  - 帮我将flask应用到我当前的项目中
+  - "帮我搭一个用应用工厂和蓝图组织的 Flask 项目结构"
+  - "给这个 Flask 应用加上 SQLAlchemy 模型和登录功能，并补上 pytest 测试"
 ---
 
 # Flask

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use hatchet for this task
   - Help me apply hatchet to my current project
-name_zh: 斧头
+name_zh: "Hatchet 工作流编排"
 description_zh: >-
-  使用 Hatchet（具有 DAG
-  工作流程的开源分布式任务队列）编排后台作业和工作流程。当有人要求“运行后台作业”、“Hatchet”、“工作流编排”、“分布式任务队列”、“持久执行”、“替换
-  Celery/Bull”或“DAG 工作流引擎”时使用。涵盖工作流定义、步骤函数、重试、浓缩
+  Hatchet 是基于 Postgres 的开源分布式任务队列与工作流引擎，支持 DAG 工作流、重试退避、超时、基于 CEL 的并发与限流控制，以及事件和定时触发。
 examples_zh:
-  - 使用斧头完成此任务
-  - 帮助我将Hatchet应用到我当前的项目中
+  - "用 Hatchet 搭一条订单处理流水线，失败步骤自动重试"
+  - "给 AI 推理流水线配置按租户的速率限制"
 ---
 
 # Hatchet

@@ -27,11 +27,12 @@ tags:
 examples:
   - Use pathway enrichment for this task
   - Help me apply pathway enrichment to my current project
-name_zh: 基因通路富集分析
-description_zh: 对差异基因列表或排序基因数据执行生物通路与 GO 术语富集分析，并解读富集结果。
+name_zh: "基因通路富集分析"
+description_zh: >-
+  查询 GenSpectrum LAPIS 公开数据开展病原体基因组监测，获取当前谱系命名、每周序列占比、报告延迟和突变频率。适用于 SARS-CoV-2、流感/H5N1、RSV、mpox、麻疹、登革热等变异监测与 Pango 谱系核验。
 examples_zh:
-  - 使用基因通路富集分析能力完成此任务
-  - 帮我将基因通路富集分析应用到当前项目中
+  - "对这批 PyDESeq2 差异表达基因做 KEGG 和 GO 富集分析"
+  - "用 preranked GSEA 分析我的 RNA-seq 排序结果"
 ---
 
 # Pathway Enrichment

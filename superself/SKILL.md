@@ -17,11 +17,12 @@ tags:
 examples:
   - Use superself for this task
   - Help me apply superself to my current project
-name_zh: Superself 协同
-description_zh: 在接入 Superself 的项目中读取上下文、关联工作单元、带证据汇报并持久化已确认决策。
+name_zh: "Superself 状态管理"
+description_zh: >-
+  通过 self CLI 读写 Superself 的项目状态事件日志，在会话开始时读取上下文、把工作挂到工作单元、提交带证据的报告并记录已确认的决策。
 examples_zh:
-  - 在当前任务中使用 Superself 协同
-  - 帮我将 Superself 协同应用到当前项目中
+  - "会话开始时用 self context 读取项目当前状态"
+  - "把这次修复挂到对应工作单元并提交带测试证据的报告"
 ---
 
 # Superself

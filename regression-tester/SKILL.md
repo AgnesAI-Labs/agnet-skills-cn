@@ -21,13 +21,12 @@ tags:
 examples:
   - Use regression tester for this task
   - Help me apply regression tester to my current project
-name_zh: 回归测试仪
+name_zh: "重构回归测试"
 description_zh: >-
-  在代码重构后生成并运行回归测试以验证行为是否得到保留。当某人重构了代码并需要确认没有任何问题时使用 -
-  特别是当现有的测试覆盖率不足时。触发词：回归测试、重构验证、行为保留、测试前/后、我破坏了什么吗、重构
+  在代码重构后分析变更范围、识别公共接口和行为契约并生成针对性回归测试，对照新旧实现验证行为保持一致，弥补现有测试覆盖的不足。
 examples_zh:
-  - 使用回归测试器执行此任务
-  - 帮助我将回归测试器应用到我当前的项目中
+  - "我刚重构了支付模块，帮我生成回归测试确认行为没变"
+  - "提取服务层之后原有测试不够用，补一套新旧对比回归测试"
 ---
 
 # Regression Tester

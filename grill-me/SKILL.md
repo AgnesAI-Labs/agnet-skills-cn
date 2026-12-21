@@ -16,11 +16,12 @@ tags:
 examples:
   - Use grill me for this task
   - Help me apply grill me to my current project
-name_zh: 深度方案拷问
-description_zh: 围绕方案或设计对用户进行深度追问，逐一厘清决策树分支，直至达成清晰共识。
+name_zh: "方案深度拷问"
+description_zh: >-
+  像面试官一样就方案或设计的每个分支逐一追问，每次只问一个问题并给出推荐答案，直到双方对方案达成一致理解。
 examples_zh:
-  - 使用深度方案拷问处理此任务
-  - 帮我将深度方案拷问应用到当前项目中
+  - "对我的这个架构方案 grill me，把每个决策分支都问透。"
+  - "压力测试一下这个产品设计，逐个指出还没想清楚的地方。"
 ---
 
 # Grill Me

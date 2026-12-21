@@ -18,13 +18,12 @@ tags:
 examples:
   - Use torch geometric for this task
   - Help me apply torch geometric to my current project
-name_zh: PyG图神经网络
+name_zh: "PyTorch Geometric 图神经网络"
 description_zh: >-
-  支持PyTorch
-  Geometric（PyG）图神经网络开发，涵盖节点/边/图分类、消息传递（GCN/GAT/GraphSAGE/GIN）、异构图与邻居采样。
+  支持基于 PyTorch 的图神经网络库 PyTorch Geometric（PyG），涵盖节点、链接和图分类，消息传递层（GCN、GAT、GraphSAGE、GIN）、异构图、邻居采样和自定义数据集，适用于使用 torch_geometric 的图学习任务。
 examples_zh:
-  - 在这个任务中使用 PyTorch Geometric
-  - 帮我将 PyTorch Geometric 应用到当前项目中
+  - "用 PyG 搭一个 GCN 做 Cora 数据集的节点分类"
+  - "在 PyTorch Geometric 里处理异构图书图，并开启邻居采样训练"
 ---
 
 # PyTorch Geometric (PyG)

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use vercel for this task
   - Help me apply vercel to my current project
-name_zh: Vercel 部署
-description_zh: 使用 Vercel CLI 部署网站、Web 应用和 Serverless 函数，管理环境变量、域名、预览部署与回滚。
+name_zh: "Vercel 部署"
+description_zh: >-
+  通过 Vercel CLI 从终端或 CI 部署网站、Web 应用和无服务器函数，管理环境变量、域名和日志，并支持预览部署、生产发布、回滚以及 GitHub Actions 自动化部署。
 examples_zh:
-  - 使用 vercel 完成此任务
-  - 帮我将 vercel 应用到当前项目
+  - "用 vercel CLI 把当前项目部署一个预览版本，把链接发给我"
+  - "把 Vercel 生产环境的 API_KEY 环境变量拉取到本地 .env 文件"
 ---
 
 # Vercel CLI — Deploy, preview and ship from the terminal

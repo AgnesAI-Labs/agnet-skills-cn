@@ -16,12 +16,12 @@ tags:
 examples:
   - Use umap learn for this task
   - Help me apply umap learn to my current project
-name_zh: UMAP非线性降维
+name_zh: "UMAP 降维分析"
 description_zh: >-
-  应用UMAP-learn进行非线性降维、2D/3D嵌入可视化、聚类预处理，支持有监督/半监督UMAP、DensMAP、AlignedUMAP及参数化UMAP。
+  使用 umap-learn 进行非线性降维，包括生成 2D 或 3D 嵌入、聚类预处理、有监督和半监督降维以及 DensMAP、AlignedUMAP 和 Parametric UMAP 等工作流。
 examples_zh:
-  - 在这个任务中使用 umap-learn
-  - 帮我将 umap-learn 应用到当前项目中
+  - "帮我对这份高维特征做 UMAP 降维并画出 2D 散点图，看看聚类效果"
+  - "用有监督 UMAP 按标签投影数据，并调整 n_neighbors 和 min_dist 参数"
 ---
 
 # UMAP-Learn

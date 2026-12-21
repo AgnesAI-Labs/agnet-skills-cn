@@ -22,14 +22,12 @@ tags:
 examples:
   - Use github copilot for this task
   - Help me apply github copilot to my current project
-name_zh: github 副驾驶
+name_zh: "GitHub Copilot 使用"
 description_zh: >-
-  GitHub Copilot 是 VS Code 的 AI 编码助手和终端，可内联建议代码、回答聊天中的问题以及跨项目运行代理任务。当用户要求设置
-  Copilot、为 Copilot 聊天编写更好的提示、使用斜杠命令或 #codebase 上下文、使用 /tests 生成测试或从退休的 gh
-  copilot 转移时使用它
+  指导在 VS Code 和终端中高效使用 GitHub Copilot，包括内联代码补全、Chat 提问、斜杠命令、#codebase 上下文和智能体任务，以及从旧版 gh copilot 扩展迁移到 Copilot CLI。
 examples_zh:
-  - 使用 github copilot 执行此任务
-  - 帮助我将 github copilot 应用到我当前的项目中
+  - "在 VS Code 里怎么配置 GitHub Copilot，让内联建议更准确？"
+  - "把旧的 gh copilot 命令换成新的 GitHub Copilot CLI 用法。"
 ---
 
 # GitHub Copilot — AI Pair Programming

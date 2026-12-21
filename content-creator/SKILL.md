@@ -15,13 +15,12 @@ tags:
 examples:
   - Use content creator for this task
   - Help me apply content creator to my current project
-name_zh: 内容创作旧别名
+name_zh: "内容创作（已弃用别名）"
 description_zh: >-
-  「content creator」的兼容别名，已将实际写作与内容规划分别交由 content-production 与 content-strategy
-  处理。
+  已弃用的旧别名技能，原 content-creator 已拆分为 content-production 和 content-strategy，根据用户意图把请求转交给对应的新技能。
 examples_zh:
-  - 使用内容创作旧别名处理此任务
-  - 帮我将内容创作旧别名应用到当前项目中
+  - "我想写一篇内容，用 content creator"
+  - "帮我做个内容规划，应该走哪个技能？"
 ---
 
 # Content Creator → Redirected

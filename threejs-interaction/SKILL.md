@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs interaction for this task
   - Help me apply threejs interaction to my current project
-name_zh: Three.js 交互
-description_zh: 基于射线拾取、相机控制、变换控件、拖拽、悬停及框选实现 Three.js 场景交互，WebGL 与 WebGPU 下用法一致。
+name_zh: "Three.js 交互"
+description_zh: >-
+  为 three.js 实现射线拾取、相机控制器、变换手柄、拖拽、悬停和框选交互，在 WebGL 与 WebGPU 下行为一致，适合处理鼠标、触摸和键盘输入。
 examples_zh:
-  - 使用 Three.js 交互完成此任务
-  - 帮我将 Three.js 交互应用到当前项目中
+  - "帮我用 three.js 的 Raycaster 实现点击 3D 物体时高亮"
+  - "给这个场景加上 OrbitControls，并支持拖动对象沿地面移动"
 ---
 
 # Three.js Interaction

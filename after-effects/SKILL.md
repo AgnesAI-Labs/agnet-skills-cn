@@ -23,14 +23,12 @@ tags:
 examples:
   - Use after effects for this task
   - Help me apply after effects to my current project
-name_zh: 后期效果
+name_zh: "After Effects 自动化"
 description_zh: >-
-  自动化 Adobe After Effects 工作流程。当用户要求使用 ExtendScript 或 CEP 编写 After Effects
-  脚本、批量渲染合成、自动化运动图形模板 (MOGRT)、使用 aerender
-  构建渲染管道、创建动画表达式、以编程方式管理项目文件、自动替换模板中的文本和图像、构建
+  自动化 Adobe After Effects 工作流，包括 ExtendScript 脚本、CEP 面板、表达式动画、aerender 命令行批量渲染、MOGRT 模板和数据驱动图形，适合批量生成社交媒体素材、栏目包装与 VFX 管线集成。
 examples_zh:
-  - 使用 After Effects 执行此任务
-  - 帮助我将 After Effects 应用到我当前的项目中
+  - "写个脚本把表格里的 50 条文案批量生成 After Effects 社交媒体卡片"
+  - "用 aerender 搭一个每晚自动渲染并输出成片的流水线"
 ---
 
 # After Effects

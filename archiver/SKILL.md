@@ -21,14 +21,12 @@ tags:
 examples:
   - Use archiver for this task
   - Help me apply archiver to my current project
-name_zh: 存档器
+name_zh: "Archiver 压缩归档"
 description_zh: >-
-  Archiver 是一个 Node.js 库，它将 ZIP 和 TAR（可选 gzip
-  压缩）存档构建为来自文件、目录、glob、字符串和缓冲区的流。当任务涉及在 Node 中压缩文件、生成可下载包、将目录备份到 .tar.gz、构建部署包或在
-  HTTP 响应中无临时性地流式传输 ZIP 时使用
+  使用 Node.js 的 Archiver 库以流式方式生成 ZIP 和 TAR（可 gzip）归档，支持从文件、目录、glob、字符串和缓冲区打包，可直接流式写入 HTTP 响应。
 examples_zh:
-  - 使用存档器执行此任务
-  - 帮助我将存档器应用到我当前的项目
+  - "用 Archiver 把 build 目录打包成 ZIP 供用户下载"
+  - "帮我把 uploads 文件夹流式备份成 tar.gz，并显示打包进度"
 ---
 
 # Archiver

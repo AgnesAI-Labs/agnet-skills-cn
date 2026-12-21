@@ -19,11 +19,12 @@ tags:
 examples:
   - Use terraform stacks for this task
   - Help me apply terraform stacks to my current project
-name_zh: Terraform栈配置
-description_zh: 编写和校验Terraform Stacks配置(.tfcomponent.hcl/.tfdeploy.hcl)，管理多区域多环境部署。
+name_zh: "Terraform Stacks 配置"
+description_zh: >-
+  HashiCorp Terraform Stacks 使用指南，涵盖 .tfcomponent.hcl 与 .tfdeploy.hcl 配置、组件和部署定义、多区域多环境编排以及语法排错。
 examples_zh:
-  - 使用 Terraform 栈配置完成此任务
-  - 帮我在当前项目中配置和管理 Terraform Stacks
+  - "帮我用 Terraform Stacks 配置一套跨 dev、staging、prod 的部署"
+  - "这个 tfcomponent.hcl 一直校验报错，帮我看看组件和变量写法"
 ---
 
 # Terraform Stacks

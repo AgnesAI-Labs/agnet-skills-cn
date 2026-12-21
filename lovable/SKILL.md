@@ -22,11 +22,12 @@ tags:
 examples:
   - Use lovable for this task
   - Help me apply lovable to my current project
-name_zh: Lovable 应用构建
-description_zh: 浏览器端 AI 全栈应用构建器，通过自然语言生成包含后端、认证、数据库及 Supabase/GitHub 集成的 Web 应用。
+name_zh: "Lovable 应用构建"
+description_zh: >-
+  用浏览器端 AI 应用构建器 Lovable 把自然语言描述变成全栈 Web 应用，涵盖提示词编写、Supabase 与 GitHub 连接、安全规则审查和代码迁移。
 examples_zh:
-  - 使用 Lovable 完成此任务
-  - 帮我将 Lovable 应用到当前项目中
+  - "用 Lovable 做一个带邀请奖励的候补名单页面"
+  - "帮我审查一下 Lovable 生成项目的 Supabase 安全规则"
 ---
 
 # Lovable — AI Full-Stack App Generator

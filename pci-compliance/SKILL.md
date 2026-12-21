@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pci compliance for this task
   - Help me apply pci compliance to my current project
-name_zh: PCI DSS 合规实践
-description_zh: 落地 PCI DSS 合规要求以安全处理银行卡数据，适用于支付系统安全加固与合规建设。
+name_zh: "PCI DSS 合规实施"
+description_zh: >-
+  落实 PCI DSS 支付卡数据安全标准要求，覆盖 12 项核心要求、合规等级、数据最小化、令牌化和加密。适用于支付系统安全建设、处理信用卡信息、缩小合规范围和准备 PCI DSS 评估。
 examples_zh:
-  - 在当前任务中使用 PCI DSS 合规实践
-  - 帮我将 PCI DSS 合规实践应用到当前项目中
+  - "帮我们梳理处理信用卡数据的系统要满足哪些 PCI DSS 要求"
+  - "如何用支付服务商令牌化来缩小 PCI 合规范围"
 ---
 
 # PCI Compliance

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use compliance checker for this task
   - Help me apply compliance checker to my current project
-name_zh: 合规审计助手
-description_zh: 对照 GDPR、HIPAA、SOC2、CCPA 与 PCI-DSS 审计代码及流程，输出差距分析与整改报告。
+name_zh: "合规审计检查"
+description_zh: >-
+  依据 GDPR、HIPAA、SOC2、CCPA 和 PCI-DSS 审计代码库或业务流程，扫描 PII 处理、数据留存、加密、访问控制、审计日志等问题，输出结构化合规报告与整改步骤。
 examples_zh:
-  - 使用合规审计助手完成此任务
-  - 帮我将合规审计助手应用到当前项目
+  - "帮我按 GDPR 和 SOC2 扫描这个代码库，看看有什么合规缺口"
+  - "检查我们的用户数据处理流程是否符合 HIPAA"
 ---
 
 # Compliance Checker

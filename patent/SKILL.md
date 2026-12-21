@@ -16,11 +16,12 @@ tags:
 examples:
   - Use patent for this task
   - Help me apply patent to my current project
-name_zh: 专利检索与分析
-description_zh: 用于现有技术检索、FTO 分析、专利全景与尽调，检索 Google Patents/Espacenet/USPTO 并输出 .docx。
+name_zh: "专利检索与分析"
+description_zh: >-
+  面向现有技术检索、自由实施（FTO）、专利全景、收购尽调和诉讼现有技术的专利分析工具，检索 Google Patents、Espacenet 和 USPTO 并生成 docx 报告。输出为检索信号，不构成法律意见。
 examples_zh:
-  - 使用专利检索与分析完成此任务
-  - 帮我将专利检索与分析应用到当前项目
+  - "帮我做一份这个产品的 FTO 自由实施专利检索"
+  - "检索这个技术方向的现有专利并生成全景分析报告"
 ---
 
 # Patent — Prior-Art + Landscape Intelligence

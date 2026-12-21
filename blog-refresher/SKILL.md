@@ -17,11 +17,12 @@ tags:
 examples:
   - Use blog refresher for this task
   - Help me apply blog refresher to my current project
-name_zh: 旧博客翻新优化
-description_zh: 通过六阶段内容审计与 SERP 差距分析翻新优化既有博客文章，弥补排名下滑并超越竞争对手。
+name_zh: "旧博客翻新优化"
+description_zh: >-
+  通过六阶段内容审计和 SERP 差距分析翻新已有博客文章，找出与排名靠前竞品的差距并改写，以恢复或提升搜索排名。
 examples_zh:
-  - 使用旧博客翻新优化完成此任务
-  - 帮我将旧博客翻新优化应用到当前项目中
+  - "这篇教程排名掉到第三页了，帮我分析竞品并给出一份翻新方案"
+  - "对照搜索前五的文章，找出我博客文章缺少的内容并改写补充"
 ---
 
 # Blog Refresher

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use runbook generator for this task
   - Help me apply runbook generator to my current project
-name_zh: 运维手册生成
-description_zh: 在服务上线前按环境生成覆盖部署、故障应急响应、日常维护与回滚的标准化 Runbook。
+name_zh: "运维手册生成"
+description_zh: >-
+  根据服务名称快速生成部署、事件响应、维护和回滚场景的运维手册，包含启停、健康检查、升级路径等标准章节，并支持按环境定制。
 examples_zh:
-  - 使用运维手册生成处理此任务
-  - 帮我将运维手册生成应用到当前项目中
+  - "给支付服务生成一套包含部署和回滚步骤的运维手册"
+  - "帮我写一份数据库故障的事件响应 runbook"
 ---
 
 # Runbook Generator

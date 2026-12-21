@@ -21,13 +21,12 @@ tags:
 examples:
   - Use bookkeeping automation for this task
   - Help me apply bookkeeping automation to my current project
-name_zh: 簿记自动化
+name_zh: "簿记自动化"
 description_zh: >-
-  通过解析银行对账单 (CSV/OFX/QIF)、使用规则或 LLM
-  对交易进行分类、核对帐户、生成费用报告和检测重复项来自动化簿记工作流程。使用场合：自动交易分类、构建对账管道、处理银行导出或无需人工生成费用摘要
+  自动化簿记流程，解析 CSV、OFX、QIF 银行对账单，按规则或用大语言模型对交易分类，完成对账、去重并生成费用报告。
 examples_zh:
-  - 使用簿记自动化来完成此任务
-  - 帮助我将簿记自动化应用到我当前的项目中
+  - "把这份三月的银行 CSV 对账单分类并生成费用汇总"
+  - "帮我用 OFX 对账单和账面记录做一次余额对账"
 ---
 
 # Bookkeeping Automation

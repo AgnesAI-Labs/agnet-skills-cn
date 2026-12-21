@@ -22,13 +22,12 @@ tags:
 examples:
   - Use sox for this task
   - Help me apply sox to my current project
-name_zh: 袜
+name_zh: "SoX 音频处理"
 description_zh: >-
-  使用 SoX (Sound eXchange)
-  处理音频文件。当用户要求应用音频效果、混合和组合音轨、转换音频格式、批处理音频文件、标准化音量、修剪静音、添加混响或回声、更改速度或音调、分割音频文件、创建频谱图、生成测试音、重新采样音频或构建音频处理时使用
+  使用 SoX（Sound eXchange）处理音频，支持格式转换、混音合并、音量归一化、静音裁剪、混响回声均衡等效果、变调变速、频谱图和批量处理。
 examples_zh:
-  - 使用 sox 执行此任务
-  - 帮助我将 sox 应用到我当前的项目中
+  - "把这 12 集播客原始录音批量裁剪静音并统一音量"
+  - "用 SoX 把这段音频转成 16kHz 单声道 wav 并加一点混响"
 ---
 
 # SoX (Sound eXchange)

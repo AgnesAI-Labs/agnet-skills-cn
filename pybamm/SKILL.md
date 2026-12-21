@@ -17,11 +17,12 @@ tags:
 examples:
   - Use pybamm for this task
   - Help me apply pybamm to my current project
-name_zh: PyBaMM 电池仿真
-description_zh: 使用 PyBaMM 仿真锂离子电池充放电实验，校验网格/求解器灵敏度并对比实测电压曲线。
+name_zh: "PyBaMM 电池仿真"
+description_zh: >-
+  使用 PyBaMM 模拟锂离子电池的充放电与静置实验，记录参数集来源，检查网格与求解器敏感性，并将 SPM 或 DFN 模型预测的电压曲线与实测循环数据对比。
 examples_zh:
-  - 使用 pybamm 完成此任务
-  - 帮我将 pybamm 应用到当前项目中
+  - "用 PyBaMM 跑一个 Chen2020 参数集的 0.5C 充放电循环仿真，并检查网格敏感性"
+  - "把 SPM 模型预测的电压曲线和我实测的循环数据做对比"
 ---
 
 # PyBaMM battery experiments

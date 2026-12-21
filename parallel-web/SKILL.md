@@ -17,11 +17,12 @@ tags:
 examples:
   - Use parallel web for this task
   - Help me apply parallel web to my current project
-name_zh: Parallel 深研
-description_zh: 使用 Parallel CLI 进行实时网页搜索、URL 提取、深度调研、实体丰富与定期网页变更监控。
+name_zh: "Parallel 网络研究"
+description_zh: >-
+  使用 Parallel CLI 做网络搜索、URL 内容提取、深度研究、结构化数据补全、实体发现和周期性网页监控，适合需要实时网络证据或持续追踪变化的查询。
 examples_zh:
-  - 使用 parallel web 完成此任务
-  - 帮我将 parallel web 应用到当前项目中
+  - "用 Parallel 深度研究一下这个行业最近的监管变化，给出带引用的报告"
+  - "帮我提取这个公开 URL 和其中 PDF 的内容，补全我表格里的公司信息"
 ---
 
 # Parallel Web Toolkit

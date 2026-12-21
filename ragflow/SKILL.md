@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ragflow for this task
   - Help me apply ragflow to my current project
-name_zh: 拉格流
+name_zh: "RAGFlow 知识库引擎"
 description_zh: >-
-  自托管 RAG 引擎，可将复杂文档（PDF、Office 文件、扫描件、表格）解析为可搜索块，并通过 Web UI、HTTP API 和 Python
-  SDK 提供服务。当有人要求“部署 RAGFlow”、“在我们的 PDF 上构建知识库”、“在我的文档上创建聊天助手”、“通过 RAGFlow AP
-  上传和解析文件”时使用
+  自托管 RAG 引擎，将 PDF、Office 文件、扫描件和表格解析为保留结构的分块，并通过 Web 界面、HTTP API 和 Python SDK 提供检索与对话问答。
 examples_zh:
-  - 使用 ragflow 执行此任务
-  - 帮助我将 ragflow 应用到我当前的项目中
+  - "用 Docker Compose 部署 RAGFlow，再把公司的 PDF 手册上传建知识库"
+  - "用 ragflow-sdk 调用接口上传文档并检索相关片段"
 ---
 
 # RAGFlow — document-aware RAG engine you host yourself

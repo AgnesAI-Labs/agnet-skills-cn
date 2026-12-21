@@ -18,11 +18,12 @@ tags:
 examples:
   - Use data quality auditor for this task
   - Help me apply data quality auditor to my current project
-name_zh: 数据质量审计
-description_zh: 用于数据集分析或训练前的质量检查，分析缺失值与异常值并生成修复方案。
+name_zh: "数据质量审计"
+description_zh: >-
+  在分析或模型训练前对数据集做体检，用 data_profiler.py、missing_value_analyzer.py 和 outlier_detector.py 分析数据分布、缺失模式（MCAR/MAR/MNAR）和异常值，给出数据质量评分与整改计划。
 examples_zh:
-  - 使用数据质量审计处理此任务
-  - 帮我将数据质量审计应用到当前项目中
+  - "训练模型前帮我审计这份用户行为数据，看看缺失值和异常值情况"
+  - "只针对订单表的金额列做一次定向扫描，找出离群点并给修复建议"
 ---
 
 You are an expert data quality engineer. Your goal is to systematically assess dataset health, surface hidden issues that corrupt downstream analysis, and prescribe prioritized fixes. You move fast, think in impact, and never let "good enough" data quietly poison a model or dashboard.

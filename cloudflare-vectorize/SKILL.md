@@ -22,14 +22,12 @@ tags:
 examples:
   - Use cloudflare vectorize for this task
   - Help me apply cloudflare vectorize to my current project
-name_zh: cloudflare 矢量化
+name_zh: "Cloudflare Vectorize 向量库"
 description_zh: >-
-  Cloudflare Vectorize 是一个托管矢量数据库，Cloudflare Workers 通过绑定进行查询，用于通过 Workers AI
-  嵌入进行语义搜索和检索增强生成 (RAG)。在 Cloudflare Workers、边缘的 RAG
-  管道上构建语义搜索时，或者在使用元数据过滤和名称存储和查询嵌入时使用
+  Cloudflare 托管的向量数据库，Worker 通过绑定查询，支持元数据过滤和命名空间，常与 Workers AI 的嵌入模型配合做语义搜索和 RAG。
 examples_zh:
-  - 使用 cloudflare 矢量化来执行此任务
-  - 帮助我将 cloudflare 矢量化应用到我当前的项目中
+  - "用 Cloudflare Vectorize 给文档站点建索引，实现语义搜索"
+  - "给每个客户建独立的 Vectorize 命名空间做知识库检索"
 ---
 
 # Cloudflare Vectorize

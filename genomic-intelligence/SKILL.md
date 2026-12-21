@@ -23,11 +23,12 @@ tags:
 examples:
   - Use genomic intelligence for this task
   - Help me apply genomic intelligence to my current project
-name_zh: DNA 调控序列预测
-description_zh: 通过 REST API 与托管 MCP 调用 DNA 语言模型，预测启动子、剪接位点与染色质状态。
+name_zh: "Genomic Intelligence 序列预测"
+description_zh: >-
+  通过 Genomic Intelligence 托管的 DNA 语言模型服务预测调控元件、剪接位点、增强子活性、染色质状态和表达水平，并进行从头基因注释，无需本地 GPU。
 examples_zh:
-  - 使用 genomic intelligence 完成此任务
-  - 帮我将 genomic intelligence 应用到当前项目中
+  - "用 Genomic Intelligence 预测这段启动子序列的增强子活性和染色质状态"
+  - "给我这个基因符号的序列做剪接供体和受体位点预测"
 ---
 
 # Genomic Intelligence — DNA Sequence Models

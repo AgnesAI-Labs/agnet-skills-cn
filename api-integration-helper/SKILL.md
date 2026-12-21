@@ -24,11 +24,12 @@ tags:
 examples:
   - Use api integration helper for this task
   - Help me apply api integration helper to my current project
-name_zh: API 集成助手
-description_zh: 设计事件驱动架构、Webhook、API 编排、Pub/Sub、Kafka 及 API 到数据库的 ETL 集成方案。
+name_zh: "API 集成设计"
+description_zh: >-
+  设计服务间的集成方案，包括 Webhook 流程、事件驱动架构、API 编排链路、ETL 管道，以及 Saga、Outbox、幂等重试等可靠性模式。
 examples_zh:
-  - 请使用 API 集成助手完成此任务
-  - 帮我将 API 集成助手应用到当前项目中
+  - "我要把支付系统和订单系统打通，帮我设计 webhook 和事件重试方案"
+  - "用户注册后要同步到 CRM 和邮件服务，帮我设计一条 API 串联流程"
 ---
 
 # API Integration Skill

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use firecrawl for this task
   - Help me apply firecrawl to my current project
-name_zh: 火爬行
+name_zh: "Firecrawl 网页抓取"
 description_zh: >-
-  使用 Firecrawl（API 优先的网络抓取服务）将任何网站转换为干净的结构化数据。当有人要求“将网站变成 Markdown”、“抓取 LLM
-  网站”、“Firecrawl”、“将网站内容提取为纯文本”、“抓取并转换为结构化数据”或“抓取 RAG 网站”时使用。涵盖单页抓取、全站抓取
+  使用 Firecrawl 把任意网站转换为适合大语言模型的干净数据，支持单页抓取、整站爬取、结构化提取、搜索和批量抓取，可渲染 JavaScript、处理代理与反爬，并解析在线 PDF 和 DOCX。
 examples_zh:
-  - 使用 firecrawl 执行此任务
-  - 帮助我将 firecrawl 应用到我当前的项目中
+  - "用 Firecrawl 把这个产品文档站点整站爬成 Markdown 做知识库"
+  - "帮我写段脚本定时抓取竞争对手定价页的结构化数据"
 ---
 
 # Firecrawl

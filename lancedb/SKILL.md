@@ -22,14 +22,12 @@ tags:
 examples:
   - Use lancedb for this task
   - Help me apply lancedb to my current project
-name_zh: lancedb
+name_zh: "LanceDB 向量数据库"
 description_zh: >-
-  LanceDB 是一种嵌入式无服务器矢量数据库，它使用 Node.js、Python 和 Rust 客户端以 Lance
-  列式格式将数据存储在本地磁盘或对象存储上。当有人要求“无需服务器的矢量搜索”、“嵌入式矢量数据库”、“LanceDB”、“本地矢量搜索”、“文件中的矢量搜索”或“轻量级
-  RAG 存储”时使用。钴
+  LanceDB 是嵌入式无服务器向量数据库，用 Lance 列存格式把数据存在本地或对象存储，支持向量检索、过滤、全文与混合搜索和自动嵌入。
 examples_zh:
-  - 使用 lancedb 执行此任务
-  - 帮助我将lancedb应用到我当前的项目中
+  - "用 LanceDB 给本地笔记做个语义搜索 CLI，不需要外部服务"
+  - "建个 LanceDB 表存文档向量，实现带过滤条件的混合检索加重排序"
 ---
 
 # LanceDB

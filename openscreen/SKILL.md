@@ -20,11 +20,12 @@ tags:
 examples:
   - Use openscreen for this task
   - Help me apply openscreen to my current project
-name_zh: OpenScreen
-description_zh: 免费开源、无水印且可商用的屏幕录制工具，适用于制作带后期特效的产品演示视频、教程录屏与营销内容。
+name_zh: "OpenScreen 录屏演示"
+description_zh: >-
+  OpenScreen 是开源无水印的屏幕录制与产品演示工具，免费商用，支持缩放、光标样式、背景、动态模糊和字幕等后期效果，适合制作产品演示和教程视频。
 examples_zh:
-  - 使用 OpenScreen 处理此任务
-  - 帮我将 OpenScreen 应用到当前项目中
+  - "用 OpenScreen 录一段产品功能演示，加上自动缩放和背景"
+  - "帮我把这段录屏做成带字幕的社交媒体宣传视频"
 ---
 
 # OpenScreen

@@ -21,13 +21,12 @@ tags:
 examples:
   - Use excalibur for this task
   - Help me apply excalibur to my current project
-name_zh: 神剑
+name_zh: "Excalibur.js 游戏引擎"
 description_zh: >-
-  Excalibur.js 是一个适用于浏览器的 TypeScript 优先 2D 游戏引擎，具有演员、场景、碰撞物理、动画、声音、输入和 Tiled
-  地图插件。当用户想要使用 Excalibur 构建或调试浏览器游戏、加载平铺地图、动画精灵表、处理键盘或指针输入或管理场景和摄像机时使用。
+  使用 Excalibur.js 这个 TypeScript 2D 游戏引擎开发浏览器游戏，涵盖场景、Actor、碰撞物理、动画、输入、相机及 Tiled 地图插件。
 examples_zh:
-  - 使用 excalibur 执行此任务
-  - 帮助我将 excalibur 应用到我当前的项目中
+  - "用 Excalibur 搭一个 2D 平台跳跃游戏，先让一个方块能左右移动和跳跃"
+  - "加载我的 Tiled 关卡地图，英雄碰到金币时让金币消失"
 ---
 
 # Excalibur.js — TypeScript-First 2D Game Engine

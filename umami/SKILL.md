@@ -23,14 +23,12 @@ tags:
 examples:
   - Use umami for this task
   - Help me apply umami to my current project
-name_zh: 鲜味
+name_zh: "Umami 网站分析"
 description_zh: >-
-  Umami 是一个开源、无 cookie 的 Web 分析平台：Google Analytics 的替代品，通过 Docker 和 PostgreSQL
-  自托管或用作 Umami Cloud。当有人要求“跟踪网站分析”、“鲜味”、“隐私友好型分析”、“自托管分析”、“GDPR 分析”、“替换 Google
-  Analytics”或“网站流量跟踪”时使用
+  Umami 是开源、无 Cookie 的网站分析平台，可自托管或使用 Umami Cloud，支持页面访问与自定义事件统计、会话识别和统计 API，适合注重隐私且不想弹 Cookie 提示的场景。
 examples_zh:
-  - 使用鲜味来完成此任务
-  - 帮助我将鲜味应用到我当前的项目中
+  - "帮我把 Umami 部署到 Docker，并给官网加上统计脚本"
+  - "用 Umami 的 API 拉取上周的访问量和自定义事件数据做周报"
 ---
 
 # Umami

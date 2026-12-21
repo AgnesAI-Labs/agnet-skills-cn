@@ -21,14 +21,12 @@ tags:
 examples:
   - Use tinybird for this task
   - Help me apply tinybird to my current project
-name_zh: 小鸟
+name_zh: "Tinybird 实时分析 API"
 description_zh: >-
-  使用 Tinybird 构建实时分析 API — 摄取数百万个事件并使用 SQL over HTTP 进行查询。当有人要求“构建分析
-  API”、“Tinybird”、“实时分析”、“事件分析”、“ClickHouse 即服务”、“使用情况计量”或“产品分析后端”时使用。涵盖数据摄取、SQL
-  管道、API 端点和实时 dashb
+  使用 Tinybird 构建实时分析 API，通过 HTTP 摄取海量事件并用 SQL 在 Pipes 中查询，将管道发布为带鉴权的 HTTP 端点，适用于产品分析、用量计费、实时仪表盘和大规模事件聚合。
 examples_zh:
-  - 使用tinybird 完成此任务
-  - 帮我将tinybird应用到我当前的项目中
+  - "用 Tinybird 为 SaaS 产品搭一个事件分析接口，按天统计活跃用户"
+  - "在 Tinybird 里写一个 Pipe 把 API 调用量按客户聚合，用作计费数据源"
 ---
 
 # Tinybird

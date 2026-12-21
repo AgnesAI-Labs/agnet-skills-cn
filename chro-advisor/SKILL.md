@@ -16,11 +16,12 @@ tags:
 examples:
   - Use chro advisor for this task
   - Help me apply chro advisor to my current project
-name_zh: CHRO人力顾问
-description_zh: 制定人才战略：招聘规划、薪酬带宽、组织架构设计、绩效考核与人才保留，解答用人与留人难题。
+name_zh: "CHRO 人力资源顾问"
+description_zh: >-
+  面向 CHRO 的人员战略框架，涵盖招聘计划、薪酬带宽、组织架构、绩效管理和员工留存，帮助把业务目标转化为组织需求。
 examples_zh:
-  - 使用 CHRO 人力顾问完成此任务
-  - 帮我规划当前项目的招聘、薪酬与团队架构
+  - "帮我设计明年的招聘计划和预算，匹配业务增长目标"
+  - "技术团队离职率偏高，帮我分析原因并设计一套薪酬带宽和职级体系"
 ---
 
 # CHRO Advisor

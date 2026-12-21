@@ -22,13 +22,12 @@ tags:
 examples:
   - Use scrapling for this task
   - Help me apply scrapling to my current project
-name_zh: 刮擦
+name_zh: "Scrapling 网页抓取"
 description_zh: >-
-  使用 Python 获取网页并从中提取结构化数据，从单个 HTTP 请求到完整的爬网，包括由 JavaScript
-  呈现的页面和在网站重新设计后继续工作的选择器。当用户要求抓取网站、构建爬虫或蜘蛛、提取产品或列表数据、跟踪分页、抓取 JavaScript-r 时使用
+  用 Python 抓取网页并提取结构化数据，支持从单次 HTTP 请求到完整爬虫、JavaScript 渲染页面，以及网站改版后仍能定位元素的持久化选择器。
 examples_zh:
-  - 使用抓取来完成此任务
-  - 帮助我将剪贴应用到我当前的项目中
+  - "用 Scrapling 抓取这个电商列表页的商品名称和价格，并自动翻页"
+  - "这个商品页面是 JavaScript 渲染的，帮我用浏览器模式提取规格表并保存为 Markdown"
 ---
 
 # Scrapling — Adaptive web scraping and crawling

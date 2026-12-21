@@ -29,13 +29,12 @@ tags:
 examples:
   - Use label studio for this task
   - Help me apply label studio to my current project
-name_zh: 标签工作室
+name_zh: "Label Studio 数据标注"
 description_zh: >-
-  用于 ML 项目的开源数据标记和注释平台。支持文本、图像、音频、视频和时间序列数据。具有可配置的标签界面、ML 辅助标签、团队协作以及用于自动化工作流程的
-  API 集成。当用户要求“标记数据”、“注释图像或文本”、“设置 Label Studio”、“展览”时使用
+  开源数据标注平台 Label Studio 的安装、配置与使用，涵盖标注模板、文本图像等数据标注、REST API 与 Python SDK、导入导出以及 ML 后端预标注。
 examples_zh:
-  - 使用 label studio 执行此任务
-  - 帮助我将 label studio 应用到我当前的项目中
+  - "用 Docker 部署 Label Studio 并连上 PostgreSQL，导入客户评论做情感标注"
+  - "配置一个 ML 后端先给图片预标注，然后人工修正后导出训练数据"
 ---
 
 # Label Studio

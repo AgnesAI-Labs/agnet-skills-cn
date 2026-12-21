@@ -21,14 +21,12 @@ tags:
 examples:
   - Use chandra ocr for this task
   - Help me apply chandra ocr to my current project
-name_zh: 钱德拉 ocr
+name_zh: "Chandra OCR 文档识别"
 description_zh: >-
-  Chandra OCR 2 是 Datalab 的开放权重模型，可将页面图像和 PDF 转换为 Markdown、HTML 或 JSON
-  布局块，保留表格、数学、带有复选框和手写的表格。当用户要求 OCR 扫描的 PDF、从图像中提取表格、阅读手写表格或使用 chand 运行本地或 vLLM
-  提供的文档 OCR 模型时使用
+  使用 Datalab 的开源模型 Chandra OCR 2 将扫描 PDF 和页面图像转换为 Markdown、HTML 或 JSON，保留表格、数学公式、手写内容和复选框表单。
 examples_zh:
-  - 使用 chandra ocr 执行此任务
-  - 帮我将 chandra ocr 应用到我当前的项目中
+  - "把这份 40 页的扫描合同转成 Markdown"
+  - "从这批发票扫描件里提取明细行并导出为 CSV"
 ---
 
 # Chandra OCR

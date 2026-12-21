@@ -21,11 +21,12 @@ tags:
 examples:
   - Use miles rl training for this task
   - Help me apply miles rl training to my current project
-name_zh: Miles强化学习
-description_zh: 基于slime企业级分支miles的RL训练指导，适用于FP8/INT4大型MoE模型训练、训推对齐及高吞吐投机式强化学习。
+name_zh: "Miles 强化学习训练"
+description_zh: >-
+  使用 miles 进行企业级强化学习训练，这是 slime 的生产级分支，支持大规模 MoE 模型的 FP8/INT4 低精度训练、训推对齐和投机式 RL。
 examples_zh:
-  - 在这个任务中使用 miles 强化学习训练
-  - 帮我将 miles 强化学习训练应用到当前项目中
+  - "用 miles 训练 DeepSeek V3 规模 MoE 模型，开启 FP8 低精度"
+  - "配置训推一致对齐并启用投机式强化学习提升吞吐"
 ---
 
 # miles: Enterprise-Grade RL for Large-Scale Model Training

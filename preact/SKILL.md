@@ -22,14 +22,12 @@ tags:
 examples:
   - Use preact for this task
   - Help me apply preact to my current project
-name_zh: 预反应
+name_zh: "Preact 轻量前端框架"
 description_zh: >-
-  Preact 是 React 的 3kB 替代品，具有相同的现代 API（组件、钩子和
-  JSX）以及通过“@preact/signals”提供的一流的细粒度反应性。当用户想要使用比 React 更小的包构建性能关键型 Web
-  应用程序、嵌入式小部件或移动优先网站、想要添加反应信号状态或想要重用时使用
+  Preact 是约 3kB 的 React 替代方案，API 与 React 一致，支持组件、Hooks、JSX 和 @preact/signals 细粒度响应式，并可通过 preact/compat 复用 React 组件库，适合对包体积敏感的 Web 应用。
 examples_zh:
-  - 使用 preact 执行此任务
-  - 帮助我将 preact 应用到我当前的项目中
+  - "帮我用 Preact 搭一个包体积很小的移动端落地页"
+  - "在现有 Preact 项目里用 @preact/signals 做一个细粒度响应式计数器"
 ---
 
 # Preact — Fast 3kB Alternative to React

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use stable baselines3 for this task
   - Help me apply stable baselines3 to my current project
-name_zh: SB3强化学习
-description_zh: 利用Stable Baselines3训练和评估单智能体强化学习（PPO/SAC/DQN/TD3等），支持Gymnasium自定义环境与向量化采样。
+name_zh: "Stable Baselines3 强化学习"
+description_zh: >-
+  使用 Stable Baselines3 训练和评估单智能体强化学习模型，支持 PPO、SAC、DQN、TD3、DDPG、A2C 等算法，以及 Gymnasium 自定义环境、向量化环境、回调与模型保存评估。
 examples_zh:
-  - 在这个任务中使用 Stable Baselines3
-  - 帮我将 Stable Baselines3 应用到当前项目中
+  - "用 Stable Baselines3 的 PPO 在自定义 Gymnasium 环境里训练一个智能体"
+  - "帮我给 SB3 训练加上回调，定期保存 checkpoint 并记录评估指标"
 ---
 
 # Stable Baselines3

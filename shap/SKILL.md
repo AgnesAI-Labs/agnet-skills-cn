@@ -16,11 +16,12 @@ tags:
 examples:
   - Use shap for this task
   - Help me apply shap to my current project
-name_zh: SHAP模型解释
-description_zh: 利用SHAP解释和审计机器学习预测结果，支持解释器选型、特征归因计算与验证、多输出解释及局部/全局可视化。
+name_zh: "SHAP 模型可解释性"
+description_zh: >-
+  用 SHAP 解释和审计机器学习模型预测：选择解释器与 masker、计算并校验特征归因、处理多输出模型，以及生成局部和全局可视化结果。
 examples_zh:
-  - 在这个任务中使用 shap
-  - 帮我将 shap 应用到当前项目中
+  - "用 SHAP 解释这个 XGBoost 模型的特征重要性并画出摘要图"
+  - "分析一下信贷模型对不同人群的 SHAP 归因是否公平"
 ---
 
 # SHAP

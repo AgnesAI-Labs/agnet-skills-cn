@@ -23,13 +23,12 @@ tags:
 examples:
   - Use inngest for this task
   - Help me apply inngest to my current project
-name_zh: 摄取
+name_zh: "Inngest 工作流引擎"
 description_zh: >-
-  Inngest 是 TypeScript 的持久工作流引擎：函数被分成可重试的步骤，其结果被保存，因此失败会从停止的地方恢复。当用户请求后台作业、计划
-  (cron) 作业、多步骤工作流程、延迟或滴注电子邮件、扇出/扇入处理、去抖或速率限制或事件驱动功能时使用它
+  Inngest 是面向 TypeScript 的持久化工作流引擎，函数拆分为可重试的步骤并保存结果，失败后从断点继续，适合后台任务、定时任务、多步骤流程、延迟邮件、扇出扇入和限流防抖。
 examples_zh:
-  - 使用 inngest 执行此任务
-  - 帮助我将 Ingers 应用到我当前的项目中
+  - "用 Inngest 写一个流程：新用户注册后发欢迎邮件，一天后未激活再提醒一次"
+  - "给 CRM 联系人同步加防抖和每小时最多 100 次的限流"
 ---
 
 # Inngest — Durable Workflow Engine for TypeScript

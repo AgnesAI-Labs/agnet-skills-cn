@@ -21,13 +21,12 @@ tags:
 examples:
   - Use architectural drawing parser for this task
   - Help me apply architectural drawing parser to my current project
-name_zh: 建筑绘图解析器
+name_zh: "建筑图纸解析"
 description_zh: >-
-  使用 Vision AI 解析建筑图纸、平面图和建筑规范合规性文档。提取建筑类型、占用率、建筑面积、房间布局、尺寸和代码参数。使用场合：阅读 PDF
-  平面图、分析建筑图纸、从图像或扫描文档中提取建筑数据。
+  使用视觉 AI 解析建筑图纸、平面图和规范合规文件，提取建筑类型、使用类别、面积、房间布局、尺寸和规范参数并输出结构化 JSON。
 examples_zh:
-  - 使用建筑绘图解析器执行此任务
-  - 帮助我将建筑绘图解析器应用到我当前的项目中
+  - "帮我解析这份 PDF 平面图，提取房间布局、建筑面积和门窗尺寸"
+  - "从这张建筑合规图纸里读出使用类别、耐火等级和疏散数据"
 ---
 
 # Architectural Drawing Parser

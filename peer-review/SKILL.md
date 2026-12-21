@@ -18,11 +18,12 @@ tags:
 examples:
   - Use peer review for this task
   - Help me apply peer review to my current project
-name_zh: 学术同行评审草稿
-description_zh: 起草循证且具建设性的学术手稿同行评审意见，核查论断与证据、方法学、统计与可复现性。
+name_zh: "学术同行评审草稿"
+description_zh: >-
+  为科学论文、预印本、研究方案或研究计划撰写有证据边界的建设性同行评审草稿和结构化稿件评估，涵盖报告规范选择、论点与证据核对、方法统计审查、可复现性与伦理审查。仅限获授权的评审，最终结论由人类评审者负责。
 examples_zh:
-  - 使用学术同行评审能力完成此任务
-  - 帮我将学术同行评审流程应用到当前项目中
+  - "帮我把这篇审稿意见整理成条理清晰的评审草稿"
+  - "检查这篇稿件的方法和统计部分有哪些证据支撑不足"
 ---
 
 # Peer Review

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use raise negotiation prep for this task
   - Help me apply raise negotiation prep to my current project
-name_zh: 涨薪谈判准备
-description_zh: 提供市场薪酬调研、业绩量化、谈判话术、总包分析与时机策略，助力薪资沟通。
+name_zh: "涨薪谈判准备"
+description_zh: >-
+  为薪资谈判做准备，包括市场薪酬调研、工作成果量化、谈判话术、总薪酬分析和谈判时机策略。
 examples_zh:
-  - 使用涨薪谈判准备完成此任务
-  - 帮我将涨薪谈判准备应用到当前项目中
+  - "我准备和老板谈涨薪，帮我调研同岗位市场薪资并整理成果清单"
+  - "给我准备一段谈加薪的话术，顺便算一下总包怎么对比"
 ---
 
 # Raise Negotiation Prep

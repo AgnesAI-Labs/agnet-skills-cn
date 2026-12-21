@@ -20,11 +20,12 @@ tags:
 examples:
   - Use md review for this task
   - Help me apply md review to my current project
-name_zh: MD转评审页面
-description_zh: 将含 Diff 块与严重级别批注的 Markdown 代码评审转换为双栏 HTML 页面，需指定评审人。
+name_zh: "Markdown 评审转页面"
+description_zh: >-
+  将包含 diff 代码块和严重程度标注的 Markdown 代码评审转换为双栏 HTML 评审页，支持跳转导航、diff 与批注对照及署名评审人。
 examples_zh:
-  - 使用 MD 转评审页面处理此任务
-  - 帮我将 MD 转评审页面应用到当前项目中
+  - "把这份 PR 评审 Markdown 转成带 diff 双栏对照的 HTML 页面"
+  - "生成一份可点击跳转批注的代码评审网页，署名评审人为张三"
 ---
 
 # md-review — Code-review markdown → 2-column HTML

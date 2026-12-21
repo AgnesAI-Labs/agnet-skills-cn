@@ -16,11 +16,12 @@ tags:
 examples:
   - Use azure image builder for this task
   - Help me apply azure image builder to my current project
-name_zh: Azure镜像构建
-description_zh: 使用Packer构建Azure托管镜像及Azure Compute Gallery虚拟机自定义镜像。
+name_zh: "Azure 镜像构建"
+description_zh: >-
+  使用 Packer 的 azure-arm builder 构建 Azure 托管镜像和 Azure Compute Gallery 镜像，可配置服务主体或托管标识认证，用于自定义 Azure 虚拟机镜像。
 examples_zh:
-  - 使用 Azure 镜像构建完成此任务
-  - 帮我用 Packer 为当前项目构建 Azure 镜像
+  - "用 Packer 写一个构建 Azure 托管镜像的模板"
+  - "帮我把自定义镜像同时发布到 Azure Compute Gallery"
 ---
 
 # Azure Image Builder

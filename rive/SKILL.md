@@ -21,13 +21,12 @@ tags:
 examples:
   - Use rive for this task
   - Help me apply rive to my current project
-name_zh: 河
+name_zh: "Rive 交互动画"
 description_zh: >-
-  使用 Rive 构建交互式动画 — 加载 .riv 文件、控制状态机、响应用户输入以及在 Web 和移动应用程序中嵌入运行时动画。当任务涉及交互式 UI
-  动画、具有状态逻辑的角色动画、具有悬停/单击状态的动画图标或生产应用程序中类似游戏的交互时使用。
+  使用 Rive 构建交互动画：加载 .riv 文件，通过状态机输入控制动画并响应用户操作，在 Web 和移动应用中嵌入运行时动画，适合 UI 动效、角色动画和带悬停点击状态的图标等场景。
 examples_zh:
-  - 使用 rive 执行此任务
-  - 帮助我将 rive 应用到我当前的项目中
+  - "帮我用 Rive 做一个鼠标移入时播放悬停动画的图标"
+  - "在 React 项目里加载 .riv 文件并绑定状态机输入控制按钮动画"
 ---
 
 # Rive

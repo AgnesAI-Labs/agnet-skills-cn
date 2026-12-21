@@ -16,11 +16,12 @@ tags:
 examples:
   - Use utm parameter generator for this task
   - Help me apply utm parameter generator to my current project
-name_zh: UTM参数规范
-description_zh: 为各营销活动创建标准化UTM追踪参数，统一团队命名规范并生成追踪分析报表。
+name_zh: "UTM 参数规范"
+description_zh: >-
+  为营销活动创建标准化的 UTM 跟踪参数，统一团队命名约定并生成跟踪报告和最佳实践建议。
 examples_zh:
-  - 使用UTM参数规范完成此任务
-  - 帮我将UTM参数规范应用到当前项目中
+  - "帮我给双十二邮件活动生成一套 UTM 参数，source 和 medium 按团队规范命名"
+  - "把我们这次多渠道投放的 UTM 参数整理成一份跟踪报告"
 ---
 
 # Utm Parameter Generator

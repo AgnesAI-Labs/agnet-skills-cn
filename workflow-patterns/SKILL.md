@@ -16,11 +16,12 @@ tags:
 examples:
   - Use workflow patterns for this task
   - Help me apply workflow patterns to my current project
-name_zh: TDD 工作流规范
-description_zh: 按 Conductor 的 TDD 工作流执行任务，规范阶段检查点、任务级 Git 提交管理与验证协议。
+name_zh: "Conductor TDD 工作流"
+description_zh: >-
+  按 Conductor 的测试驱动开发工作流推进任务，处理阶段检查点、为每个任务管理 git 提交并遵循验证协议。
 examples_zh:
-  - 使用 TDD 工作流规范处理此任务
-  - 帮我将 TDD 工作流规范应用到当前项目
+  - "按 Conductor 的 TDD 流程实现这个新功能并处理阶段检查点"
+  - "这个任务完成后该怎么提交 git 并通过验证协议"
 ---
 
 # Workflow Patterns

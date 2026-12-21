@@ -17,11 +17,12 @@ tags:
 examples:
   - Use design system generator for this task
   - Help me apply design system generator to my current project
-name_zh: 设计系统生成
-description_zh: 生成包含设计令牌、基础组件与规范文档的设计系统，助力快速搭建统一组件库。
+name_zh: "设计系统生成器"
+description_zh: >-
+  生成以 design token 驱动的设计系统，包括颜色、字体、间距、阴影等 token 文件、基础组件实现、构建配置和配套文档。
 examples_zh:
-  - 使用设计系统生成完成此任务
-  - 帮我将设计系统生成应用到当前项目
+  - "帮我为新项目搭一套设计系统，先生成 token 和 Button、Input、Card 组件。"
+  - "根据我们的品牌色生成 tokens 目录和对应的 Tailwind 配置。"
 ---
 
 # Design System Generator

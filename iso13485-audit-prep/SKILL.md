@@ -16,11 +16,12 @@ tags:
 examples:
   - Use iso13485 audit prep for this task
   - Help me apply iso13485 audit prep to my current project
-name_zh: ISO13485准备
-description_zh: 用于 ISO 13485 医疗器械质量体系内审或 DHF 归档关闭前的准备。
+name_zh: "ISO 13485 审核准备"
+description_zh: >-
+  在 ISO 13485 内审或 DHF 归档前，用六个关键问题压力测试医疗器械 QMS，覆盖设计验证与确认、CAPA、过程确认、风险管理、上市后监督和管理评审。
 examples_zh:
-  - 将 ISO 13485 审计准备用于当前任务
-  - 帮我在当前项目中应用 ISO 13485 审计准备
+  - "帮我抽查三个 DHF，检查设计验证和确认证据是否齐全"
+  - "准备 ISO 13485 内审，检查最近 5 个 CAPA 的有效性验证"
 ---
 
 # /compliance-os:iso13485-audit-prep — ISO 13485 QMS Forcing Questions

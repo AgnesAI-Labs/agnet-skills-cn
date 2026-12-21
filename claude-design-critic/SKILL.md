@@ -20,11 +20,12 @@ tags:
 examples:
   - Use claude design critic for this task
   - Help me apply claude design critic to my current project
-name_zh: UI 设计去 AI 化评审
-description_zh: 审计网站或 UI 的模板化与 AI 感问题，从布局、色彩、排版、动效与文案给出高优先级优化建议。
+name_zh: "UI 设计去 AI 化评审"
+description_zh: >-
+  审查网站或 UI 的设计与文案，找出让页面显得像模板生成的模式，并从布局、配色、字体、间距、动效、无障碍和文案维度给出按优先级排序的改进建议。
 examples_zh:
-  - 使用 UI 设计去 AI 化评审完成此任务
-  - 帮我将 UI 设计去 AI 化评审应用到当前项目
+  - "这个落地页看起来还行但很平庸，帮我找出哪里像 AI 生成的"
+  - "把生成的首页做一次去 AI 化评审，重点看看文案和排版"
 ---
 
 # Claude Design Critic

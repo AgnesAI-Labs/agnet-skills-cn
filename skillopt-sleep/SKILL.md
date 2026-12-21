@@ -21,11 +21,12 @@ tags:
 examples:
   - Use skillopt sleep for this task
   - Help me apply skillopt sleep to my current project
-name_zh: 离线休眠进化
-description_zh: 通过夜间或离线休眠周期回顾历史会话，沉淀用户偏好并持续优化 Agent 记忆与 Skill。
+name_zh: "技能离线自优化"
+description_zh: >-
+  驱动 SkillOpt-Sleep 休眠周期：采集历史会话、挖掘重复任务、离线重放，并通过留出集验证门槛把有效改进沉淀到 CLAUDE.md 记忆和 SKILL.md 技能中，无需训练模型权重。
 examples_zh:
-  - 使用离线休眠进化处理此任务
-  - 帮我将离线休眠进化应用到当前项目中
+  - "跑一次 sleep 周期，从最近会话里整理出该记住的偏好和技能改进"
+  - "配置每晚自动运行离线自优化，把常用工作习惯写进 CLAUDE.md"
 ---
 
 # SkillOpt-Sleep: offline self-evolution for a local Claude agent

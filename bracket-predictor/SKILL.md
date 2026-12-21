@@ -15,11 +15,12 @@ tags:
 examples:
   - Use bracket predictor for this task
   - Help me apply bracket predictor to my current project
-name_zh: 锦标赛对阵预测
-description_zh: 分析疯狂三月、季后赛及锦标赛淘汰赛对阵，评估爆冷潜力、热门与冷门策略、历史走势及各轮次置信度。
+name_zh: "锦标赛对阵预测"
+description_zh: >-
+  为 NCAA 疯狂三月、季后赛等赛事做数据驱动的对阵预测，分析爆冷可能、稳健派与逆向选法、历史趋势，并给出每场比赛选择的信心水平和依据。
 examples_zh:
-  - 使用锦标赛对阵预测完成此任务
-  - 帮我将锦标赛对阵预测应用到当前项目中
+  - "帮我预测今年疯狂三月的四强，分析哪些比赛可能爆冷"
+  - "对比一下季后赛首轮的稳健选法和逆向选法，给每场标出信心等级"
 ---
 
 # Bracket Predictor

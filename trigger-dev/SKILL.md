@@ -22,13 +22,12 @@ tags:
 examples:
   - Use trigger dev for this task
   - Help me apply trigger dev to my current project
-name_zh: 触发开发
+name_zh: "Trigger.dev 后台任务"
 description_zh: >-
-  Trigger.dev 是 TypeScript 的开源后台作业平台：长时间运行的任务，无超时、自动重试、cron 计划、持久等待、队列和并发限制，部署到
-  Trigger.dev Cloud 或自托管。当用户想要在 TypeScript 中运行后台作业、计划任务或 cron 时使用，将工作从请求手中移开
+  Trigger.dev 是面向 TypeScript 的开源后台任务平台，支持无超时长的长任务、自动重试、cron 定时、持久化等待、队列与并发限制，可部署到 Trigger.dev Cloud 或自托管，适合把工作移出请求处理流程和替换 BullMQ。
 examples_zh:
-  - 使用触发器开发来执行此任务
-  - 帮助我将触发器开发应用到我当前的项目
+  - "用 Trigger.dev 写一个每天定时执行的 TypeScript 任务，失败自动重试"
+  - "把这段耗时的 API 调用从接口里挪到 Trigger.dev 后台任务，并等待外部回调"
 ---
 
 # Trigger.dev

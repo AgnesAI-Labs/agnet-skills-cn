@@ -23,14 +23,12 @@ tags:
 examples:
   - Use jira for this task
   - Help me apply jira to my current project
-name_zh: 吉拉
+name_zh: "Jira Cloud 项目管理"
 description_zh: >-
-  使用 Jira Cloud 管理项目、问题和工作流程。当用户要求设置 Jira 项目、创建和管理问题、配置工作流程、构建 Jira
-  集成、自动问题转换、设置板（Scrum/看板）、管理冲刺、使用 Jira REST API v3、创建 Webhooks、构建自定义 JQL
-  查询、配置权限和方案等时使用
+  使用 Jira Cloud 管理项目、事务和工作流，支持 REST API v3 自动化、JQL 查询、Scrum 与看板、冲刺、Webhook 及 Forge 应用开发。
 examples_zh:
-  - 使用 jira 执行此任务
-  - 帮助我将 jira 应用到我当前的项目中
+  - "帮我用 Jira API 创建一个新的 Scrum 项目并配置两周冲刺"
+  - "生成一份本周长期未更新事务的周报"
 ---
 
 # Jira

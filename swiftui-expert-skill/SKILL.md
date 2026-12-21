@@ -26,11 +26,12 @@ tags:
 examples:
   - Use swiftui expert skill for this task
   - Help me apply swiftui expert skill to my current project
-name_zh: SwiftUI 专家技能
-description_zh: 编写、审查或重构 iOS/macOS SwiftUI 代码，涵盖 @Observable 状态流、布局、性能、动画、Liquid Glass 及大屏适配。
+name_zh: "SwiftUI 综合开发"
+description_zh: >-
+  面向 iOS 与 macOS 的 SwiftUI 编码、评审和重构指南，涵盖 @Observable 数据流、视图组合、布局、Liquid Glass、可折叠屏适配以及 Instruments 跟踪分析。
 examples_zh:
-  - 使用 SwiftUI 专家技能完成此任务
-  - 帮我将 SwiftUI 专家技能应用到当前项目中
+  - "评审这段 SwiftUI 代码的状态管理和视图组合是否合理"
+  - "帮我在大屏和折叠屏设备上实现 NavigationSplitView 与双栏布局"
 ---
 
 # SwiftUI Expert Skill

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use strict api for this task
   - Help me apply strict api to my current project
-name_zh: 严格API核验
-description_zh: 杜绝 API 幻觉：编码前强制核验所依赖库已安装版本中确实存在对应方法、导入与变量。
+name_zh: "API 真实性核验"
+description_zh: >-
+  在写代码前强制核验每个方法、导入和变量确实存在于当前安装的库版本中，要求提供证据，避免凭空编造不存在的函数和 API，适用于依赖版本不确定或用户要求不得幻觉的场景。
 examples_zh:
-  - 使用严格 API 核验处理此任务
-  - 帮我将严格 API 核验应用到当前项目中
+  - "不许编造函数，先确认这个库的当前版本里有没有这个方法再用"
+  - "帮我核对代码里调用的 API 在已安装版本中是否真实存在"
 ---
 
 # Strict API Verification

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use linkedin profile for this task
   - Help me apply linkedin profile to my current project
-name_zh: 领英主页优化
-description_zh: 诊断并改写 LinkedIn 个人资料（头衔、关于我、经历与精选栏），对头衔评分并检查资料完整度。
+name_zh: "领英主页审计优化"
+description_zh: >-
+  审计并改写 LinkedIn 个人主页，覆盖标题、About、工作经历和精选内容；用脚本给标题打分、检查资料完整度、起草 About，并区分主页面向的三类读者。
 examples_zh:
-  - 使用领英主页优化完成此任务
-  - 帮我将领英主页优化应用到当前项目
+  - "用脚本给我的领英标题打分，看看够不够吸引人"
+  - "帮我检查 LinkedIn 主页还缺哪些板块，并按优先级给出一小时能改完的清单"
 ---
 
 # LinkedIn Profile — audit, then rewrite the parts that pay

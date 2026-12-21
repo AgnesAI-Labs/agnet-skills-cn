@@ -21,14 +21,12 @@ tags:
 examples:
   - Use gcp auth for this task
   - Help me apply gcp auth to my current project
-name_zh: gcp 身份验证
+name_zh: "Google Cloud 认证与授权"
 description_zh: >-
-  配置 Google Cloud 的身份验证和授权 - 应用程序默认凭证 (ADC)、服务帐户模拟、GKE
-  和外部云的工作负载联合身份验证以及用于服务间身份验证的 OIDC ID 令牌。在设置本地开发访问权限、部署到 Cloud Run / Cloud
-  Functions / GKE 或调用私有 Google 时使用
+  配置 Google Cloud 的身份认证与授权，包括应用默认凭据、服务账号模拟、GKE 与外部云的工作负载身份联合，以及服务间调用的 OIDC ID 令牌。
 examples_zh:
-  - 使用 gcp auth 执行此任务
-  - 帮助我将 gcp auth 应用于我当前的项目
+  - "帮我给新同事配置本地开发访问 BigQuery 的 ADC 凭据"
+  - "把 GKE 工作负载从挂载 JSON 密钥改成 Workload Identity Federation"
 ---
 
 # GCP Authentication & Authorization

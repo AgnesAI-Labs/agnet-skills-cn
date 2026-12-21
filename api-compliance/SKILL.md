@@ -23,11 +23,12 @@ tags:
 examples:
   - Use api compliance for this task
   - Help me apply api compliance to my current project
-name_zh: API合规设计
-description_zh: 设计符合GDPR、PCI-DSS、SOC2与HIPAA规范的API模式、审计日志及数据隐私合规检查表。
+name_zh: "API 合规设计"
+description_zh: >-
+  为 API 设计 GDPR、PCI-DSS、HIPAA、SOC2 等合规模式，包括数据主体权利端点、敏感字段脱敏、审计日志 Schema、数据保留策略和合规检查清单，适用于隐私与监管需求落地。
 examples_zh:
-  - 使用API合规设计完成此任务
-  - 帮我将API合规设计应用到当前项目中
+  - "帮我给用户服务设计 GDPR 数据删除和数据导出接口，包含同意记录管理"
+  - "给支付 API 加上 PCI-DSS 字段脱敏规则和不可篡改的 SOC2 审计日志"
 ---
 
 # API Compliance & Audit Skill

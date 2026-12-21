@@ -19,13 +19,12 @@ tags:
 examples:
   - Use ai content detection for this task
   - Help me apply ai content detection to my current project
-name_zh: ai内容检测
+name_zh: "AI 生成内容检测"
 description_zh: >-
-  使用基于规则的分析、LLM 作为评判评分和可选的外部 API 检测 AI 生成的文本。使用场合：审核人工智能作者内容、学术诚信检查、编辑审查、SEO
-  内容审核。
+  结合规则分析、统计信号、大语言模型评审以及可选的 GPTZero、Originality.ai 外部接口，判断文本是否由 AI 生成，适用于内容审核、学术诚信检查和编辑审稿。
 examples_zh:
-  - 使用 ai 内容检测来执行此任务
-  - 帮助我将人工智能内容检测应用到我当前的项目中
+  - "帮我检查这篇博客文章是不是 AI 写的，给出语言规律和统计特征上的依据"
+  - "对这批投稿做学术诚信筛查，标出 AI 生成嫌疑较高的段落"
 ---
 
 # AI Content Detection

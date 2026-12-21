@@ -24,11 +24,12 @@ tags:
 examples:
   - Use openhands for this task
   - Help me apply openhands to my current project
-name_zh: OpenHands 代理
-description_zh: 开源自主编程 Agent，模型无关且支持自托管，可通过终端 UI、无头 CI、Web 控制台或 Python SDK 执行多步研发任务。
+name_zh: "OpenHands 自主编码代理"
+description_zh: >-
+  OpenHands 是开源自主编码智能体，能读写文件、执行 shell 命令并完成多步软件开发任务，兼容任意大语言模型，提供终端界面、无头 CI 模式、自托管 Web 控制台和 Python SDK。
 examples_zh:
-  - 使用 OpenHands 处理此任务
-  - 帮我将 OpenHands 应用到当前项目中
+  - "用 OpenHands headless 在 CI 里修复这个 bug"
+  - "帮我用本地 Ollama 模型配置 OpenHands，并在当前仓库运行"
 ---
 
 # OpenHands — Open-Source Autonomous Coding Agent

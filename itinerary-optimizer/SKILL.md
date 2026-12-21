@@ -16,11 +16,12 @@ tags:
 examples:
   - Use itinerary optimizer for this task
   - Help me apply itinerary optimizer to my current project
-name_zh: 行程路线优化
-description_zh: 高效规划多站出行路线与时间表，涵盖交通接驳、餐饮活动预约及灵活机动缓冲时段。
+name_zh: "行程路线优化"
+description_zh: >-
+  为多站点行程优化路线与时间安排，规划交通、餐厅和活动预订时间线，并预留弹性缓冲和备选方案。
 examples_zh:
-  - 使用行程路线优化完成此任务
-  - 帮我将行程路线优化应用到当前项目
+  - "帮我规划东京三天行程，优化路线并留出自由活动时间"
+  - "安排一次五城自驾路线，标出餐厅预订和交通时间"
 ---
 
 # Itinerary Optimizer

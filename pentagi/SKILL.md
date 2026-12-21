@@ -23,11 +23,12 @@ tags:
 examples:
   - Use pentagi for this task
   - Help me apply pentagi to my current project
-name_zh: PentAGI 渗透测试
-description_zh: 自托管自主 AI 渗透测试系统，由 LLM 代理在 Docker 沙盒中编排运行 nmap、sqlmap 等工具并生成漏洞报告。
+name_zh: "PentAGI 渗透测试"
+description_zh: >-
+  PentAGI 是自托管的自主 AI 渗透测试平台，多智能体在隔离 Docker 容器中规划并运行 nmap、sqlmap 等安全工具，最终生成漏洞报告。适用于自动化安全测试、部署 AI 驱动的漏洞扫描平台或通过 API 触发授权渗透流程。
 examples_zh:
-  - 使用 PentAGI 处理此任务
-  - 帮我将 PentAGI 应用到当前项目中
+  - "用 Docker Compose 部署一套 PentAGI 对测试环境做授权扫描"
+  - "通过 PentAGI API 从 CI 触发一次渗透测试流程"
 ---
 
 # PentAGI

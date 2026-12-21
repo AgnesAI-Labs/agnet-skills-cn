@@ -24,14 +24,12 @@ tags:
 examples:
   - Use swiftui liquid glass for this task
   - Help me apply swiftui liquid glass to my current project
-name_zh: swiftui 液体玻璃
+name_zh: "SwiftUI Liquid Glass"
 description_zh: >-
-  在 SwiftUI 应用程序中应用和评论 Liquid Glass：决定哪些视图应该获取材质，哪些不应该获取材质，正确使用
-  glassEffect、GlassEffectContainer、玻璃按钮样式和变形过渡，清理与系统外观不相符的条形图和背景，并为 26
-  之前的操作系统版本添加后备。当用户说“采用 Liq”时使用
+  在 SwiftUI 应用中正确采用和评审 Liquid Glass 材质，决定哪些视图使用玻璃效果、使用 glassEffect 与 GlassEffectContainer 实现形变过渡，并为 iOS 26 以下版本提供兼容回退。
 examples_zh:
-  - 使用 swiftui 液体玻璃完成此任务
-  - 帮助我将 swiftui 液体玻璃应用到我当前的项目中
+  - "帮我把这个地图控制按钮组改成 Liquid Glass 玻璃效果"
+  - "检查我的 Liquid Glass 用法，glassEffect 为什么没有形变动画"
 ---
 
 # SwiftUI Liquid Glass

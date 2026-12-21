@@ -21,13 +21,12 @@ tags:
 examples:
   - Use duckdb for this task
   - Help me apply duckdb to my current project
-name_zh: 鸭数据库
+name_zh: "DuckDB 分析数据库"
 description_zh: >-
-  DuckDB 是一个进程内分析数据库，它嵌入在应用程序内部运行，外部依赖性为零。它可以直接查询 CSV、Parquet 和 JSON
-  文件，而无需先将它们加载到表中，这使其成为本地数据探索、ETL 管道和分析工作负载的理想选择，在这些工作负载中，启动服务器是多余的。
+  DuckDB 是进程内嵌的分析型 SQL 数据库，无需服务器，可直接用 SQL 查询 CSV、Parquet 和 JSON 文件，适合本地数据探索、ETL 和分析负载。
 examples_zh:
-  - 使用 duckdb 执行此任务
-  - 帮助我将 duckdb 应用到我当前的项目中
+  - "用 DuckDB 直接查询这个 Parquet 文件，按月份统计销售额"
+  - "帮我把多个 CSV 文件合并导出成分区 Parquet，并查看元数据"
 ---
 
 # DuckDB

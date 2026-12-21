@@ -24,14 +24,12 @@ tags:
 examples:
   - Use impeccable for this task
   - Help me apply impeccable to my current project
-name_zh: 无可挑剔
+name_zh: "Impeccable 界面设计审查"
 description_zh: >-
-  Impeccable 是一款针对 AI 编码代理的设计技能包：一项/无可挑剔的技能，包含 24
-  个命令（初始化、审核、批评、润色、排版、布局等），以及一个可扫描 HTML、CSS、JSX 和实时 URL 的 CLI，以查找 AI 生成的 UI 的 61
-  种确定性反模式。当用户说“我的 AI 生成的 UI 看起来很普通”、“安装完美”、“运行 /impecc”时使用
+  Impeccable 是面向 AI 编码代理的设计技能包，提供 24 个设计命令和检测 61 种 AI 生成界面反模式的命令行工具，可审查 HTML、CSS、JSX 和线上 URL，并接入 CI 或代理钩子。
 examples_zh:
-  - 使用 impeccable 来完成此任务
-  - 帮助我将无可挑剔的应用到我当前的项目中
+  - "我刚生成的定价页看起来很有 AI 味，用 impeccable 审查并优化一下"
+  - "把 impeccable 检测接入 CI，拦截紫色渐变和过扁的字号层级"
 ---
 
 # Impeccable — design vocabulary and anti-pattern detector for AI coding agents

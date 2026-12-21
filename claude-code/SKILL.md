@@ -21,14 +21,12 @@ tags:
 examples:
   - Use claude code for this task
   - Help me apply claude code to my current project
-name_zh: 克劳德代码
+name_zh: "Claude Code 配置与使用"
 description_zh: >-
-  Claude Code 是 Anthropic 的 AI 编码代理，适用于终端、IDE、桌面和
-  Web：它读取代码库、编辑文件、运行命令和测试以及迭代。当用户要求安装或设置 Claude Code、编写 CLAUDE.md 或规则、设置权限、添加
-  MCP 服务器、创建挂钩或在脚本和 CI 中运行 claude -p 时使用。
+  Anthropic 的终端与 IDE AI 编程代理，能读代码库、改文件、跑命令和测试；本技能讲解安装、CLAUDE.md 规则、权限控制、MCP 服务器、hooks 以及脚本和 CI 中的非交互用法。
 examples_zh:
-  - 使用克劳德代码执行此任务
-  - 帮助我将克劳德代码应用到我当前的项目中
+  - "帮我安装 Claude Code 并生成项目的 CLAUDE.md"
+  - "在 CI 里用 claude -p 跑自动化代码检查，顺便配好权限"
 ---
 
 # Claude Code — Terminal AI Coding Agent

@@ -21,11 +21,12 @@ tags:
 examples:
   - Use langsmith observability for this task
   - Help me apply langsmith observability to my current project
-name_zh: LangSmith可观测
-description_zh: LLM 可观测性平台，用于链路追踪、数据集评测与生产监控，助力 AI 应用调试与系统化测试。
+name_zh: "LangSmith LLM 可观测"
+description_zh: >-
+  用于大语言模型应用追踪、评估和监控的可观测平台，支持调试提示词与链、按数据集评估输出、监控生产系统并分析延迟、token 用量和成本。
 examples_zh:
-  - 使用 LangSmith 可观测性完成此任务
-  - 帮我将 LangSmith 可观测性应用到当前项目中
+  - "用 LangSmith 追踪这个链的输入输出，看看哪一步延迟最高"
+  - "在 LangSmith 上建一个评估数据集，用自定义评估器跑回归测试"
 ---
 
 # LangSmith - LLM Observability Platform

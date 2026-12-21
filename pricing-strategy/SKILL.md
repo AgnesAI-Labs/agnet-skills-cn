@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pricing strategy for this task
   - Help me apply pricing strategy to my current project
-name_zh: SaaS 定价策略
-description_zh: 用于规划 SaaS 定价层级、价值度量、打包方案、定价页或调价策略，在确定价格前建模测算各档营收表现。
+name_zh: "SaaS 定价策略"
+description_zh: >-
+  设计 SaaS 定价方案与套餐分层，确定价值指标和 Good-Better-Best 结构，优化定价页或规划涨价，并在给出具体数字前用 pricing_modeler.py 模拟各档位收入。
 examples_zh:
-  - 使用 SaaS 定价策略完成此任务
-  - 帮我将 SaaS 定价策略应用到当前项目
+  - "帮我从零设计一套 SaaS 三档定价和定价页文案"
+  - "现有套餐转化率不行，帮我重新挑选价值指标和分层结构"
 ---
 
 # Pricing Strategy

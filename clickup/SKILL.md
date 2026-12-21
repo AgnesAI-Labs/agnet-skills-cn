@@ -22,14 +22,12 @@ tags:
 examples:
   - Use clickup for this task
   - Help me apply clickup to my current project
-name_zh: 点击
+name_zh: "ClickUp 任务管理自动化"
 description_zh: >-
-  自动化并与 ClickUp 集成。当用户要求通过 ClickUp API 管理任务、列表和空间、构建自动化和
-  Webhook、创建自定义字段、设置时间跟踪、管理冲刺和目标、将 ClickUp 与外部工具集成、构建仪表板、自动任务分配、与 GitHub 或 Slack
-  同步或扩展 ClickUp 时使用
+  通过 ClickUp API v2 管理空间、列表和任务，支持自定义字段、时间追踪、目标、Webhook 和批量操作，可与 Slack、GitHub 等外部工具集成实现工作流自动化。
 examples_zh:
-  - 使用 clickup 执行此任务
-  - 帮助我将 clickup 应用到我当前的项目
+  - "用 ClickUp API 自动创建本周迭代的列表和任务并分配负责人"
+  - "写一个 Webhook 脚本，把新 bug 任务同步到 Slack 告警"
 ---
 
 # ClickUp

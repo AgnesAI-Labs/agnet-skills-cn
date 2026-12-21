@@ -21,14 +21,12 @@ tags:
 examples:
   - Use htop for this task
   - Help me apply htop to my current project
-name_zh: htop
+name_zh: "htop 进程监控"
 description_zh: >-
-  htop 是一款适用于 Linux、macOS 和 BSD 的交互式进程查看器，可实时显示
-  CPU、内存和每个进程的使用情况，并可通过键盘进行过滤、树视图和终止/重新启动。当用户要求检查 CPU
-  或内存使用情况、查找资源匮乏的进程、监视服务器性能或诊断系统瓶颈时与 vmstat、iostat、ss 一起使用
+  htop 是 Linux、macOS 和 BSD 上的交互式进程查看器，实时显示 CPU、内存和进程占用，支持过滤、树状视图和键盘发送信号，适合排查系统性能瓶颈。
 examples_zh:
-  - 使用 htop 执行此任务
-  - 帮助我将 htop 应用到我当前的项目中
+  - "服务器变慢，帮我用 htop 找出占用 CPU 最高的进程"
+  - "解释一下 htop 里 D 状态和 RES 列的含义，并检查当前内存占用"
 ---
 
 # htop / System Monitoring

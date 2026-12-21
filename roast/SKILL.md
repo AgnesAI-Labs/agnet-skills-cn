@@ -18,11 +18,12 @@ tags:
 examples:
   - Use roast for this task
   - Help me apply roast to my current project
-name_zh: 商业创意毒舌评审
-description_zh: 从批判者、支持者、分析师、调查员和客户五视角压力测试商业想法，最终给出继续、重塑或放弃结论及最低成本验证方案。
+name_zh: "商业创意毒舌评审"
+description_zh: >-
+  组建由评论者、拥护者、分析师、调查员和客户组成的五方评审团，从多个角度拆解商业创意，再由裁判给出 GO、RESHAPE 或 KILL 的结论以及最低成本的风险验证测试。
 examples_zh:
-  - 使用商业创意毒舌评审完成此任务
-  - 帮我将商业创意毒舌评审应用到当前项目
+  - "帮我毒舌评审一下这个会员制咖啡订阅的创业点子"
+  - "上线前给这个 AI 笔记产品来个残酷的第二意见"
 ---
 
 # Roast — 5-Angle Idea Panel → One Verdict

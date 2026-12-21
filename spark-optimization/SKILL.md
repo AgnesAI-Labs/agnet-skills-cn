@@ -16,11 +16,12 @@ tags:
 examples:
   - Use spark optimization for this task
   - Help me apply spark optimization to my current project
-name_zh: Spark 性能优化
-description_zh: 通过分区设计、缓存策略、Shuffle 优化与内存调优提升 Apache Spark 作业性能，排查慢任务瓶颈。
+name_zh: "Apache Spark 性能优化"
+description_zh: >-
+  优化 Apache Spark 作业，涵盖分区策略、缓存、shuffle 优化、内存与执行器调优，以及处理数据倾斜和大规模数据处理管道。
 examples_zh:
-  - 使用 Spark 性能优化处理此任务
-  - 帮我将 Spark 性能优化应用到当前项目
+  - "这个 Spark 作业 shuffle 特别慢，帮我优化分区和内存配置"
+  - "数据倾斜严重，Spark 作业耗时翻倍，该怎么调优"
 ---
 
 # Apache Spark Optimization

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use product analytics for this task
   - Help me apply product analytics to my current project
-name_zh: 产品数据分析
-description_zh: 用于定义产品 KPI、搭建指标看板、开展留存与同期群分析，并解读各阶段的功能采纳趋势。
+name_zh: "产品数据分析"
+description_zh: >-
+  定义和解读产品指标，覆盖 AARRR、North Star、HEART 等指标框架，按产品阶段设计 KPI、搭建指标看板、做留存与同期群分析，并解读功能采用率和漏斗表现。
 examples_zh:
-  - 使用产品数据分析完成此任务
-  - 帮我将产品数据分析应用到当前项目
+  - "帮我给这个早期产品选一套指标框架并定义上线前的核心 KPI"
+  - "这份留存曲线一直很平，帮我做同期群分析看看问题出在哪"
 ---
 
 # Product Analytics

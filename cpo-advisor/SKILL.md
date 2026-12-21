@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cpo advisor for this task
   - Help me apply cpo advisor to my current project
-name_zh: CPO产品顾问
-description_zh: 产品领导力：PMF验证度量、产品愿景规划、产品组合资源分配、产品团队架构及董事会产品汇报。
+name_zh: "CPO 产品顾问"
+description_zh: >-
+  面向首席产品官的战略决策支持：产品市场匹配度 PMF 评估、产品愿景、产品组合投资分配、产品组织设计和董事会产品汇报。
 examples_zh:
-  - 使用 CPO 产品顾问完成此任务
-  - 帮我评估当前项目的 PMF 与产品投资分配
+  - "帮我从留存、参与度、满意度和增长几个维度评估我们的 PMF 处于什么水平"
+  - "我们有四条产品线，帮我分析该怎么分配研发投入，哪些该加大哪些该收缩"
 ---
 
 # CPO Advisor

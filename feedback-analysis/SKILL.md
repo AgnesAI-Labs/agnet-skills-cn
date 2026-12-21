@@ -22,13 +22,12 @@ tags:
 examples:
   - Use feedback analysis for this task
   - Help me apply feedback analysis to my current project
-name_zh: 反馈分析
+name_zh: "用户反馈分析"
 description_zh: >-
-  从多个渠道收集、分类和综合用户反馈，形成可操作的产品见解。当任务涉及分析支持票证、应用程序商店评论、NPS
-  调查响应、社交媒体提及、用户访谈、功能请求优先级、情绪分析、根据反馈模式进行流失预测或构建语音时使用
+  从客服工单、应用商店评论、NPS 问卷、社交媒体和用户访谈等多渠道收集并归类用户反馈，进行情感分析与主题提取，形成按权重排序的反馈报告，支持流失归因和功能需求优先级排序。
 examples_zh:
-  - 对此任务使用反馈分析
-  - 帮助我将反馈分析应用到我当前的项目中
+  - "把上季度的应用商店评论和 NPS 问卷汇总一下，找出用户最集中的三个痛点"
+  - "分析最近半年的客服工单，看看哪些主题和用户流失相关"
 ---
 
 # Feedback Analysis

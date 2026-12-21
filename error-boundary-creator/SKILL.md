@@ -17,11 +17,12 @@ tags:
 examples:
   - Use error boundary creator for this task
   - Help me apply error boundary creator to my current project
-name_zh: 错误边界构建
-description_zh: 为 React 应用实现错误边界、异常捕获、降级回退 UI 及前端错误上报机制。
+name_zh: "React 错误边界创建"
+description_zh: >-
+  为 React 与 Next.js 应用创建错误边界、兜底界面和异步错误处理，并接入统一的错误上报流程。
 examples_zh:
-  - 使用错误边界构建完成此任务
-  - 帮我将错误边界构建应用到当前项目
+  - "给我的 React 应用加一个错误边界，出错时显示可重置的兜底页面"
+  - "Next.js App Router 项目里补上 error.tsx 和全局错误页，并把错误上报到 Sentry"
 ---
 
 # Error Boundary Creator

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use svix for this task
   - Help me apply svix to my current project
-name_zh: svix
+name_zh: "Svix Webhook 服务"
 description_zh: >-
-  Svix 是一种 Webhook 发送服务（开源和托管），可将 Webhook
-  签名、交付和重试到客户的端点，并为他们提供包含交付日志的门户。在向产品添加传出 Webhooks、验证传入 Svix 或标准 Webhooks
-  签名、管理客户端点和事件类型或嵌入 Svix 应用程序时使用
+  使用 Svix 发送、签名和重试 Webhook，验证 Standard Webhooks 签名，管理客户端点与事件类型，并嵌入交付日志门户。
 examples_zh:
-  - 使用 svix 执行此任务
-  - 帮我将 svix 应用到我当前的项目中
+  - "用 Svix Node SDK 给某个客户发送订单创建事件"
+  - "在 Express 里验证来自 Svix 的 Webhook 签名"
 ---
 
 # Svix

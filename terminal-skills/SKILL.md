@@ -23,14 +23,12 @@ tags:
 examples:
   - Use terminal skills for this task
   - Help me apply terminal skills to my current project
-name_zh: 终端技巧
+name_zh: "Terminal Skills 技能目录"
 description_zh: >-
-  从 Terminalskills.io 发现并安装 AI 代理技能。当用户请求代理尚不具备的技能时使用 -
-  按关键字、类别或标签搜索目录；安装前检查技能；为当前代理安装（Claude Code、Codex、Gemini CLI、Cursor）；或通过公共 REST
-  API 或 MCP 服务器浏览
+  从 terminalskills.io 目录发现、查看并安装 AI 智能体技能，可按关键词、分类或标签搜索，支持 CLI、REST API 和 MCP 三种方式，为 Claude Code、Codex、Gemini CLI 或 Cursor 扩展能力。
 examples_zh:
-  - 使用终端技能执行此任务
-  - 帮助我将终端技能应用到我当前的项目中
+  - "帮我找一个部署到 Coolify 的技能并安装到当前环境"
+  - "在技能目录里搜索做无障碍审查的技能，先看看它的内容再装"
 ---
 
 # Terminal Skills

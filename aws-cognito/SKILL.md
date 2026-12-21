@@ -24,13 +24,12 @@ tags:
 examples:
   - Use aws cognito for this task
   - Help me apply aws cognito to my current project
-name_zh: aws 认知
+name_zh: "Amazon Cognito 用户认证"
 description_zh: >-
-  Amazon Cognito 是 AWS 的托管用户目录和登录服务。使用它来创建用于注册和登录的用户池、配置用于 AWS 访问的身份池、处理 JWT
-  令牌、与 Google 和 Facebook 建立社交联盟以及与 Cognito 授权者保护 API 的安全。
+  Amazon Cognito 是 AWS 托管的用户目录与登录服务，用于搭建用户池注册登录、验证 JWT、接入 Google 社交登录、身份池及 Lambda 触发器。
 examples_zh:
-  - 使用 aws cognito 执行此任务
-  - 帮助我将 aws cognito 应用到我当前的项目中
+  - "帮我用 Cognito 用户池给应用加上邮箱注册和 JWT 校验"
+  - "在 Cognito 里配置 Google 联邦登录并拿到临时 AWS 凭证"
 ---
 
 # AWS Cognito

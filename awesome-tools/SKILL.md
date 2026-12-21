@@ -15,11 +15,12 @@ tags:
 examples:
   - Use awesome tools for this task
   - Help me apply awesome tools to my current project
-name_zh: Awesome工具提交
-description_zh: 通过 JSON API 或浏览器 WebMCP 工具向 Awesome Tools 提交软件工具，完成免费外链申请或查看付费收录方案。
+name_zh: "Awesome Tools 提交"
+description_zh: >-
+  通过 JSON API 或浏览器 WebMCP 工具把软件提交到 Awesome Tools 目录，完成免费外链收录流程，或查看付费收录选项。
 examples_zh:
-  - 使用 Awesome Tools 提交完成此任务
-  - 帮我将 Awesome Tools 提交应用到当前项目中
+  - "帮我把我们的开源工具提交到 Awesome Tools 目录"
+  - "帮我准备 Awesome Tools 的提交材料，并确认免费收录要挂的链接"
 ---
 
 # Submit a tool to Awesome Tools

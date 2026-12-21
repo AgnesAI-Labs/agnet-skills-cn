@@ -17,11 +17,12 @@ tags:
 examples:
   - Use angular migration for this task
   - Help me apply angular migration to my current project
-name_zh: Angular 迁移
-description_zh: 通过混合模式、组件渐进重写与依赖注入更新将 AngularJS 迁移至 Angular，实现老旧前端架构升级。
+name_zh: "AngularJS 迁移至 Angular"
+description_zh: >-
+  指导将 AngularJS 1.x 应用迁移到 Angular 2+，覆盖混合应用模式、渐进式组件重写、依赖注入改造和路由迁移，适用于大型遗留前端框架升级规划。
 examples_zh:
-  - 使用 Angular 迁移处理此任务
-  - 帮我将 Angular 迁移应用到当前项目
+  - "我们有一个 AngularJS 1.x 大项目，帮我制定一个渐进式迁移到 Angular 的方案"
+  - "把这个 AngularJS 控制器和指令改写成 Angular 独立组件，并处理依赖注入"
 ---
 
 # Angular Migration

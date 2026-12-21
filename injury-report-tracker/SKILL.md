@@ -16,11 +16,12 @@ tags:
 examples:
   - Use injury report tracker for this task
   - Help me apply injury report tracker to my current project
-name_zh: 球员伤病追踪
-description_zh: 监控各体育联赛伤病动态，提供梦幻联赛影响评估、替补球员分析与预计复出时间。
+name_zh: "体育伤病追踪"
+description_zh: >-
+  追踪各联赛的伤病新闻，分析对梦幻体育阵容的影响、评估替补球员表现并预测伤员回归时间线。
 examples_zh:
-  - 使用球员伤病追踪完成此任务
-  - 帮我将球员伤病追踪应用到当前项目
+  - "查一下这周 NBA 有哪些球员受伤，对梦幻阵容有什么影响"
+  - "主队首发控卫受伤了，帮我分析替补球员数据并估计回归时间"
 ---
 
 # Injury Report Tracker

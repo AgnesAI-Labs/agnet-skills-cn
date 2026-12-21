@@ -19,11 +19,12 @@ tags:
 examples:
   - Use email template generator for this task
   - Help me apply email template generator to my current project
-name_zh: 商务邮件模板
-description_zh: 为销售外呼、客服、内部沟通与致歉等场景生成个性化专业邮件模板，含主题行与得体语气。
+name_zh: "商务邮件模板生成"
+description_zh: >-
+  针对销售外联、客户支持、跟进、致歉和内部沟通等场景生成专业邮件模板，包含主题行、正文和可替换变量，并根据对象调整语气。
 examples_zh:
-  - 使用商务邮件模板完成此任务
-  - 帮我将商务邮件模板应用到当前项目
+  - "帮我写一封向客户道歉并说明补偿方案的服务补救邮件"
+  - "生成一套销售冷启动外联邮件模板，语气专业但不过于正式"
 ---
 
 # Email Template Generator

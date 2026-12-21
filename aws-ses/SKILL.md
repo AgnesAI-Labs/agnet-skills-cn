@@ -34,13 +34,12 @@ tags:
 examples:
   - Use aws ses for this task
   - Help me apply aws ses to my current project
-name_zh: AWS 服务
+name_zh: "Amazon SES 邮件服务"
 description_zh: >-
-  Amazon SES（简单电子邮件服务）通过 AWS 发送和接收电子邮件：交易和营销邮件、模板、退回邮件和投诉跟踪以及入站邮件处理。当用户要求使用 SES
-  发送电子邮件、验证域或设置 DKIM、将 SES 帐户移出沙箱、创建或批量发送电子邮件模板、添加附件时使用
+  使用 Amazon SES 收发事务、营销和通知邮件，涵盖域名验证、沙箱与配额、邮件模板、退信和投诉处理以及将收信转交 S3、SNS 或 Lambda。
 examples_zh:
-  - 使用 aws ses 执行此任务
-  - 帮助我将 aws ses 应用到我当前的项目中
+  - "帮我用 SES 发送一封带 PDF 发票的订单确认邮件"
+  - "域名刚验证完还在沙箱里，帮我写个脚本测试退信处理"
 ---
 
 # AWS SES

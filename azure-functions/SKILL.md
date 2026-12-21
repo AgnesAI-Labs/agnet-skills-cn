@@ -21,13 +21,12 @@ tags:
 examples:
   - Use azure functions for this task
   - Help me apply azure functions to my current project
-name_zh: 天蓝色函数
+name_zh: "Azure Functions 无服务器"
 description_zh: >-
-  使用 Azure Functions 构建无服务器应用程序。使用输入/输出绑定创建 HTTP 和事件驱动函数，配置队列、计时器和 Blob
-  存储的触发器。使用 Durable Functions 进行有状态的编排工作流程。
+  构建基于 Azure Functions 的无服务器应用，创建 HTTP 和事件驱动函数，使用触发器与输入输出绑定，并实现 Durable Functions 有状态工作流。
 examples_zh:
-  - 使用 azure 函数执行此任务
-  - 帮助我将 azure 函数应用到我当前的项目中
+  - "帮我写一个接收 Webhook 并把消息写入队列的 Azure Function"
+  - "用 Durable Functions 实现一个订单处理的有状态工作流"
 ---
 
 # Azure Functions

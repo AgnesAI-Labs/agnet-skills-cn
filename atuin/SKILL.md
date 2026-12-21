@@ -22,14 +22,12 @@ tags:
 examples:
   - Use atuin for this task
   - Help me apply atuin to my current project
-name_zh: 阿图因
+name_zh: "Atuin Shell 历史管理"
 description_zh: >-
-  Atuin 用可搜索的 SQLite 数据库替换您的 shell
-  历史文件，该数据库记录每个命令的目录、退出代码、持续时间和主机，并可以在计算机之间进行端到端加密同步。当用户要求“搜索 shell 历史记录”、“替换
-  Ctrl+R”、“跨机器同步历史记录”、“查找我在此目录中运行的命令”、“导入”时使用
+  Atuin 用可搜索的 SQLite 数据库替代 shell 历史记录，保存每条命令的目录、退出码与耗时，并支持端到端加密的多机同步。
 examples_zh:
-  - 使用 atuin 执行此任务
-  - 帮助我将atuin应用到我当前的项目中
+  - "帮我搜一下上周在项目目录里执行过的那个构建命令"
+  - "把我在两台机器上的 zsh 历史用 Atuin 同步起来"
 ---
 
 # Atuin

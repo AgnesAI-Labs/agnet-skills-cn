@@ -18,11 +18,12 @@ tags:
 examples:
   - Use general counsel advisor for this task
   - Help me apply general counsel advisor to my current project
-name_zh: 总法律顾问
-description_zh: 审查MSA、SaaS、NDA、DPA及雇佣合同条款，评估IP与合规风险（非执业律师正式意见）。
+name_zh: "总法律顾问审查顾问"
+description_zh: >-
+  为初创公司创始人和总法律顾问提供合同与条款清单审查、知识产权策略及 HIPAA、GDPR 等监管风险评估，帮助识别陷阱但不可替代执业律师。
 examples_zh:
-  - 使用总法律顾问完成此任务
-  - 帮我审查当前项目合同与条款的潜在风险
+  - "帮我审一下这份 SaaS 合同，看看责任限制和终止条款有什么风险"
+  - "解读这份融资条款清单里的清算优先权和反稀释条款"
 ---
 
 # General Counsel Advisor

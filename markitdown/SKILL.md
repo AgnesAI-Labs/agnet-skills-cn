@@ -16,11 +16,12 @@ tags:
 examples:
   - Use markitdown for this task
   - Help me apply markitdown to my current project
-name_zh: 文档转 Markdown
-description_zh: 利用微软 MarkItDown 将 Office、PDF 等异构文档安全转为 Markdown，适配搜索与 RAG。
+name_zh: "MarkItDown 文档转换"
+description_zh: >-
+  使用微软 MarkItDown 把 Office、PDF、数据文件等各类文档和 URI 转成保留结构的 Markdown，支持批量转换、插件、OCR 和 MCP 服务。
 examples_zh:
-  - 使用 markitdown 完成此任务
-  - 帮我将 markitdown 应用到当前项目中
+  - "用 MarkItDown 把这批 PDF 和 Word 文档批量转成 Markdown"
+  - "把这份 Excel 和 PPTX 转成 Markdown 给 RAG 入库"
 ---
 
 # MarkItDown

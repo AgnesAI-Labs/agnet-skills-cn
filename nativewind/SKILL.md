@@ -21,11 +21,12 @@ tags:
 examples:
   - Use nativewind for this task
   - Help me apply nativewind to my current project
-name_zh: NativeWind
-description_zh: 在 React Native 中使用 Tailwind CSS，通过 className 编写响应式、深色模式、动画及跨平台样式。
+name_zh: "NativeWind 样式方案"
+description_zh: >-
+  在 React Native 中直接用 Tailwind CSS 的 className 编写样式，构建时编译为原生样式，支持暗色模式、响应式断点、动画和平台专属样式。
 examples_zh:
-  - 使用 NativeWind 处理此任务
-  - 帮我将 NativeWind 应用到当前项目中
+  - "用 NativeWind 给这个 Expo 应用写一个带圆角卡片和底部导航的页面"
+  - "给现有的 React Native 应用加上跟随系统的暗色模式"
 ---
 
 # NativeWind

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use k6 for this task
   - Help me apply k6 to my current project
-name_zh: k6
+name_zh: "k6 负载测试"
 description_zh: >-
-  k6 是 Grafana 的开源负载测试工具：测试是 JavaScript 或 TypeScript 中的脚本，模拟虚拟用户访问 API
-  和网站并在阈值上通过或失败。当用户要求使用 k6 进行负载测试、压力测试、尖峰测试、浸泡测试、性能测试、阈值、虚拟用户 (VU) 或到达率场景，或想要 k
-  时使用
+  k6 是 Grafana 开源的负载测试工具，用 JavaScript 或 TypeScript 脚本模拟虚拟用户压测 API 和网站，并按阈值判定通过或失败。适合负载、压力、尖峰、浸泡测试以及接入 CI。
 examples_zh:
-  - 使用 k6 执行此任务
-  - 帮助我将 k6 应用到我当前的项目中
+  - "用 k6 给我的订单 API 写压测脚本，验证能扛住每秒 200 请求持续 5 分钟"
+  - "把 k6 冒烟测试接进 CI，阈值失败时让流水线直接报错"
 ---
 
 # k6

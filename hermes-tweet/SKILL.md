@@ -20,11 +20,12 @@ tags:
 examples:
   - Use hermes tweet for this task
   - Help me apply hermes tweet to my current project
-name_zh: X/Twitter 研究
-description_zh: 安装并操作 Hermes Tweet 插件，用于 X/Twitter 账号调研、时间线阅读、推文分析及需审批的受控操作。
+name_zh: "Hermes Tweet X 研究"
+description_zh: >-
+  Hermes Tweet 是 Hermes Agent 的 X/Twitter 插件，用于账号研究、时间线阅读、推文分析、发布信号监控和抽奖核查，私密或改变状态的操作需显式审批。
 examples_zh:
-  - 使用 X/Twitter 研究处理此任务
-  - 帮我将 X/Twitter 研究应用到当前项目
+  - "用 Hermes Tweet 监控几个竞品账号最近发布的新品信号"
+  - "梳理这条推文下的所有提及并总结舆情"
 ---
 
 # Hermes Tweet

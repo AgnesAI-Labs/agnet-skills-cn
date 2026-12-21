@@ -16,11 +16,12 @@ tags:
 examples:
   - Use linkedin strategy for this task
   - Help me apply linkedin strategy to my current project
-name_zh: 领英增长策略
-description_zh: 制定 LinkedIn 整体运营规划，明确内容支柱、账号定位、可持续发布频率及是否开设 Newsletter。
+name_zh: "领英增长策略"
+description_zh: >-
+  制定 LinkedIn 整体增长方案而非单条帖子，包括定位与编辑方针、2 到 4 个内容支柱、可持续的发帖节奏，以及是否值得开 newsletter，并给出可衡量的 90 天目标。
 examples_zh:
-  - 使用领英增长策略完成此任务
-  - 帮我将领英增长策略应用到当前项目
+  - "我想把 LinkedIn 做成获客渠道，帮我定内容支柱和每周发帖节奏"
+  - "我在考虑要不要开领英 newsletter，先帮我做一份整体内容策略"
 ---
 
 # LinkedIn Strategy — brief, cadence, newsletter

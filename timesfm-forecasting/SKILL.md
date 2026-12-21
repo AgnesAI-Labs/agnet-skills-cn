@@ -18,11 +18,12 @@ tags:
 examples:
   - Use timesfm forecasting for this task
   - Help me apply timesfm forecasting to my current project
-name_zh: TimesFM时序预测
-description_zh: 使用Google TimesFM进行零样本时间序列预测，支持规整网格CSV准备、分位数预测、XReg协变量及TimesFM 2.5/3.0 API。
+name_zh: "TimesFM 时序预测工作流"
+description_zh: >-
+  使用 Google 的 TimesFM 基础模型做零样本时间序列预测，涵盖规则网格 CSV 准备、分位数预测、XReg 协变量和留出集评估，默认使用 Apache 许可的 TimesFM 2.5 权重并说明 3.0 的差异。
 examples_zh:
-  - 在这个任务中使用 TimesFM 预测
-  - 帮我将 TimesFM 预测应用到当前项目中
+  - "用 TimesFM 2.5 对这份每日销量 CSV 做零样本预测，输出 90% 置信区间"
+  - "想用 TimesFM 3.0 的多变量接口并加入外部协变量，有哪些许可和 API 注意事项？"
 ---
 
 # TimesFM Forecasting

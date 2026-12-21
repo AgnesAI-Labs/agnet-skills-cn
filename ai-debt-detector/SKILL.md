@@ -19,11 +19,12 @@ tags:
 examples:
   - Use ai debt detector for this task
   - Help me apply ai debt detector to my current project
-name_zh: AI 代码债检测
-description_zh: 排查 AI 生成代码中的隐性技术债，识别脆弱逻辑、薄弱错误处理与遗漏资源清理等问题。
+name_zh: "AI 代码债检测"
+description_zh: >-
+  在 AI 生成代码或采纳 AI 建议后做定向审计，排查缺少错误处理、资源泄漏、失败模式被忽略、臆造依赖包和架构悄悄漂移等 AI 代理特有的技术债，适用于合并 AI 代码前的检查。
 examples_zh:
-  - 在当前任务中使用 AI 代码债检测
-  - 帮我将 AI 代码债检测应用到当前项目中
+  - "这段是 AI 刚生成的同步代码，帮我检查有没有缺失的错误处理和未关闭的连接"
+  - "合并这个 AI 写的模块前做一次代码债扫描，重点看孤儿资源和被吞掉的异常"
 ---
 
 # AI Debt Detector

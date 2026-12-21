@@ -17,11 +17,12 @@ tags:
 examples:
   - Use mstest skill for this task
   - Help me apply mstest skill to my current project
-name_zh: MSTest 测试
-description_zh: 生成基于微软 .NET 内置测试框架的 C# MSTest 单元测试代码。
+name_zh: "MSTest 单元测试"
+description_zh: >-
+  生成 C# 的 MSTest 测试代码，这是 .NET 内置的测试框架，覆盖测试类、数据驱动测试、断言、生命周期和测试分类。
 examples_zh:
-  - 请使用 MSTest 测试完成此任务
-  - 帮我将 MSTest 测试应用到当前项目中
+  - "给这个 C# 服务写一组 MSTest 单元测试，包含数据驱动用例和断言"
+  - "用 TestCategory 给 MSTest 用例分组，只跑冒烟测试"
 ---
 
 # MSTest Testing Skill

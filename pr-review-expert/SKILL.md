@@ -17,11 +17,12 @@ tags:
 examples:
   - Use pr review expert for this task
   - Help me apply pr review expert to my current project
-name_zh: PR审查专家
-description_zh: 在合并前逐文件审查 Pull Request 或代码 Diff 的缺陷、安全漏洞与代码质量，给出合并结论。
+name_zh: "PR 审查专家"
+description_zh: >-
+  逐文件审查 GitHub PR 或 GitLab MR，覆盖缺陷、安全风险、破坏性变更、测试覆盖率变化和性能影响，给出带优先级和合并结论的评审报告。
 examples_zh:
-  - 使用 PR 审查专家处理此任务
-  - 帮我将 PR 审查专家应用到当前项目中
+  - "帮我审查这个 PR 的改动，重点看有没有安全漏洞和破坏性变更"
+  - "合并前帮我检查一下这次 diff 的影响范围和测试覆盖情况"
 ---
 
 # PR Review Expert

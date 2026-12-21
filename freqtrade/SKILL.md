@@ -24,14 +24,12 @@ tags:
 examples:
   - Use freqtrade for this task
   - Help me apply freqtrade to my current project
-name_zh: 频率贸易
+name_zh: "Freqtrade 加密交易机器人"
 description_zh: >-
-  Freqtrade 是一个用 Python
-  编写的免费开源加密货币交易机器人：您编写一个策略类，下载交易蜡烛，对其进行回测，然后在冒资金风险之前以试运行模式（模拟订单）运行它。当用户说“回测加密策略”、“下载
-  freqtrade 的历史蜡烛”、“编写 freqtrade 策略”、“运行交易”时使用
+  用 Python 编写策略类并下载交易所历史 K 线做回测，默认以 dry-run 模拟盘运行，也可配置 FreqUI 和 REST API，全程不处理交易所密钥。
 examples_zh:
-  - 使用 freqtrade 执行此任务
-  - 帮助我将 freqtrade 应用到我当前的项目中
+  - "帮我写一个 EMA 12/26 金叉的 Freqtrade 策略，用 BTC 和 ETH 两个月数据回测"
+  - "给这个策略配置 dry-run 模式跑几天，不要动用真实资金"
 ---
 
 # Freqtrade — write, backtest and dry-run crypto trading strategies

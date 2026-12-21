@@ -24,14 +24,12 @@ tags:
 examples:
   - Use dokku for this task
   - Help me apply dokku to my current project
-name_zh: 多库
+name_zh: "Dokku 自托管 PaaS"
 description_zh: >-
-  Dokku 是一种开源、单服务器平台即服务：它通过 git Push（buildpacks 或 Dockerfile）构建应用程序，在 nginx 后面的
-  Docker 容器中运行它，并通过一个 CLI 管理域、TLS、配置和数据存储。当用户要求“自行托管 Heroku 替代方案”、“在 VPS 上设置 git
-  Push 部署”、“使用 Dok 部署我的应用程序时使用
+  Dokku 是单服务器开源 PaaS，通过 git push 构建并部署应用，用 nginx 和 Docker 运行，一条 CLI 管理域名、TLS、环境变量和数据库插件。
 examples_zh:
-  - 使用 dokku 执行此任务
-  - 帮助我将 dokku 应用到我当前的项目中
+  - "帮我在 VPS 上装 Dokku，然后部署一个 Node.js 应用并配置 Let's Encrypt 证书"
+  - "给 Dokku 应用加一个 PostgreSQL 插件，顺便配好自定义域名"
 ---
 
 # Dokku

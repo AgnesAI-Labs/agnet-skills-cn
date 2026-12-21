@@ -17,11 +17,12 @@ tags:
 examples:
   - Use azure verified modules for this task
   - Help me apply azure verified modules to my current project
-name_zh: Azure认证模块
-description_zh: 依据Azure Verified Modules(AVM)规范与最佳实践，开发或评审认证Terraform模块。
+name_zh: "Azure Verified Modules 规范"
+description_zh: >-
+  介绍 Azure Verified Modules（AVM）认证要求与最佳实践，涵盖模块交叉引用、Azure provider 配置、代码风格与资源排序，用于开发和审查通过认证的 Terraform 模块。
 examples_zh:
-  - 使用 Azure 认证模块规范完成此任务
-  - 帮我按 AVM 标准开发或检查当前模块
+  - "帮我按 AVM 规范检查这个 Azure Terraform 模块的代码风格"
+  - "这个模块要申请 Azure Verified Modules 认证，还缺哪些要求"
 ---
 
 # Azure Verified Modules (AVM) Requirements

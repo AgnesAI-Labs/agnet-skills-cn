@@ -16,11 +16,12 @@ tags:
 examples:
   - Use esm for this task
   - Help me apply esm to my current project
-name_zh: ESM 蛋白生成与折叠
-description_zh: 调用 Biohub esm SDK 进行 ESM3 蛋白生成、ESMC 嵌入与 ESMFold2 结构折叠。
+name_zh: "ESM3 蛋白生成与折叠"
+description_zh: >-
+  使用 Biohub 的 esm Python SDK 做 ESM3 蛋白质生成、ESMC 序列嵌入和 ESMFold2 全原子折叠预测，适用于本地推理与托管客户端。
 examples_zh:
-  - 使用 esm 完成此任务
-  - 帮我将 esm 应用到当前项目中
+  - "用 ESM3 补全这段蛋白质序列并预测它的三维结构"
+  - "计算这条序列的 ESMC 嵌入，注意按正确的残基池化方式处理"
 ---
 
 # ESM: protein generation, embeddings, and folding

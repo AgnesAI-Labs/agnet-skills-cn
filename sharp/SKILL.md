@@ -22,14 +22,12 @@ tags:
 examples:
   - Use sharp for this task
   - Help me apply sharp to my current project
-name_zh: 锐利
+name_zh: "Sharp 图像处理"
 description_zh: >-
-  使用 Sharp for Node.js
-  处理和转换图像。当用户要求调整图像大小、转换图像格式（WebP、AVIF、PNG、JPEG）、压缩图像、裁剪或旋转照片、生成缩略图、添加水印、优化 Web
-  图像、批处理图像、创建响应式图像变体、提取图像元数据或构建图像处理 pip 时使用
+  用 Sharp 在 Node.js 中处理和转换图像，支持缩放、WebP 与 AVIF 格式转换、压缩、裁剪旋转、缩略图、水印合成、元数据提取和批量处理管道。
 examples_zh:
-  - 使用 Sharp 执行此任务
-  - 帮助我将 Sharp 应用到我当前的项目中
+  - "用 Sharp 给用户上传的头像生成 200x200 缩略图并转成 WebP"
+  - "写一个批量压缩图片并生成多尺寸响应式变体的脚本"
 ---
 
 # Sharp

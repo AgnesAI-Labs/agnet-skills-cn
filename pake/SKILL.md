@@ -23,11 +23,12 @@ tags:
 examples:
   - Use pake for this task
   - Help me apply pake to my current project
-name_zh: Pake 网页转桌面
-description_zh: 基于 Tauri 与系统 WebView 将网站或静态构建打包为不到 10 MB 的轻量级 Mac/Windows/Linux 原生桌面应用。
+name_zh: "Pake 网页转桌面应用"
+description_zh: >-
+  Pake 基于 Tauri 和系统 WebView 把网站或静态前端构建打包成体积很小的原生桌面应用，支持 macOS、Windows、Linux 安装包，无需内置 Chromium。
 examples_zh:
-  - 使用 Pake 处理此任务
-  - 帮我将 Pake 应用到当前项目中
+  - "把公司内部状态看板用 Pake 打包成 Mac 桌面应用"
+  - "帮我把这个静态前端 dist 目录打包成 Windows 和 Linux 安装包"
 ---
 
 # Pake — Turn any website into a lightweight desktop app

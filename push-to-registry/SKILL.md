@@ -17,11 +17,12 @@ tags:
 examples:
   - Use push to registry for this task
   - Help me apply push to registry to my current project
-name_zh: 推送镜像至注册表
-description_zh: 将Packer构建元数据推送至HCP Packer注册表，实现镜像版本控制、追踪与生命周期管理。
+name_zh: "HCP Packer 镜像元数据推送"
+description_zh: >-
+  配置 Packer 模板将构建元数据推送到 HCP Packer registry，用于镜像版本跟踪和生命周期治理，包含服务主体认证、bucket 配置和 GitHub Actions 集成。
 examples_zh:
-  - 使用推送镜像至注册表完成此任务
-  - 帮我将当前项目的 Packer 构建推送至注册表
+  - "在 Packer 模板里把构建元数据推到 HCP Packer registry，用 GitHub Actions 跑"
+  - "帮我排查 Packer 构建推送 HCP Packer 时的认证失败问题"
 ---
 
 # Push to HCP Packer Registry

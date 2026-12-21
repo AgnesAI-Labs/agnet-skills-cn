@@ -21,14 +21,12 @@ tags:
 examples:
   - Use arktype for this task
   - Help me apply arktype to my current project
-name_zh: 柜式
+name_zh: "ArkType 运行时类型校验"
 description_zh: >-
-  使用 ArkType 定义运行时验证的类型 — TypeScript 的 1:1 验证器。当有人要求“在 TypeScript
-  中验证数据”、“运行时类型检查”、“ArkType”、“类型安全验证”、“Zod 的替代方案”、“更快的验证库”或“使用 TypeScript
-  语法进行验证”时使用。涵盖类型定义、验证、变形（转换）、范围和 c
+  使用 ArkType 以 TypeScript 原生语法定义运行时校验器，覆盖基本类型、嵌套数组、数据转换和可复用作用域，可作为 Zod 的高性能替代。
 examples_zh:
-  - 使用 arktype 执行此任务
-  - 帮助我将arktype应用到我当前的项目中
+  - "帮我把这个接口的 Zod 校验改成 ArkType，保持类型定义一致"
+  - "用 ArkType 写一个请求体校验，包含邮箱格式和嵌套数组字段"
 ---
 
 # ArkType

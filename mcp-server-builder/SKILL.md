@@ -17,11 +17,12 @@ tags:
 examples:
   - Use mcp server builder for this task
   - Help me apply mcp server builder to my current project
-name_zh: MCP服务构建
-description_zh: 基于 Python 或 TypeScript 从 OpenAPI 规范生成并校验 MCP Server 工具接口。
+name_zh: "MCP 服务构建"
+description_zh: >-
+  从 OpenAPI 接口生成 MCP 服务器脚手架和工具定义，支持 Python 与 TypeScript，并提供清单校验和版本兼容性检查，替代手写工具封装。
 examples_zh:
-  - 使用 MCP 服务构建处理此任务
-  - 帮我将 MCP 服务构建应用到当前项目中
+  - "根据这份 OpenAPI 文档生成一个 TypeScript MCP 服务器脚手架"
+  - "把公司内部的 REST API 暴露成 MCP 工具并校验工具定义"
 ---
 
 # MCP Server Builder

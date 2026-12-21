@@ -20,12 +20,12 @@ tags:
 examples:
   - Use blog article design for this task
   - Help me apply blog article design to my current project
-name_zh: 博客文章设计
+name_zh: "博客文章页面设计"
 description_zh: >-
-  使用专业的排版、间距和视觉层次结构设计和实现高质量的博客文章和文章页面布局。在构建博客页面、文章模板、技术文档阅读器、用例页面或长格式内容布局时使用。涵盖深色和浅色主题。
+  设计并实现高质量博客文章和长文页面布局，涵盖排版比例、间距、视觉层级、代码块和表格样式，并适配深浅主题。
 examples_zh:
-  - 使用博客文章设计来完成此任务
-  - 帮助我将博客文章设计应用到我当前的项目中
+  - "帮我给技术博客文章页设计一套排版样式，正文行宽控制在 60 到 70 个字符"
+  - "用 Tailwind 实现深色主题下的文章模板，包含面包屑和元信息"
 ---
 
 # Blog & Article Design

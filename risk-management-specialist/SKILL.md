@@ -17,11 +17,12 @@ tags:
 examples:
   - Use risk management specialist for this task
   - Help me apply risk management specialist to my current project
-name_zh: 14971 风险管理
-description_zh: 开展 ISO 14971 医疗器械风险管理，包括危害分析、FMEA、故障树分析、风险控制、受益-风险评估及剩余风险矩阵计算。
+name_zh: "ISO 14971 医疗器械风险管理"
+description_zh: >-
+  面向医疗器械全生命周期的 ISO 14971 风险管理，涵盖危害分析、FMEA、故障树、风险控制、剩余风险和收益风险评价，并提供风险矩阵计算工具。
 examples_zh:
-  - 使用 14971 风险管理完成此任务
-  - 帮我将 14971 风险管理应用到当前项目
+  - "帮我按 ISO 14971 给这款器械做一份风险管理计划和 FMEA 分析"
+  - "计算这些风险项的可接受性等级并给出控制措施建议"
 ---
 
 # Risk Management Specialist

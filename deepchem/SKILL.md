@@ -17,11 +17,12 @@ tags:
 examples:
   - Use deepchem for this task
   - Help me apply deepchem to my current project
-name_zh: DeepChem 预测
-description_zh: 使用 DeepChem 构建分子性质预测与 MoleculeNet 流程，用于 ADMET 与毒性建模。
+name_zh: "DeepChem 分子性质预测"
+description_zh: >-
+  基于 DeepChem 构建分子性质预测和 MoleculeNet 工作流，涵盖 SMILES 特征化、支架或分组留出、掩码标签、图模型和预训练编码器迁移，适用于 ADMET、毒性、溶解度等化学机器学习任务。
 examples_zh:
-  - 使用 deepchem 完成此任务
-  - 帮我将 deepchem 应用到当前项目中
+  - "用 DeepChem 搭一个预测分子水溶性的流程，注意按支架划分数据集。"
+  - "帮我检查这个 MoleculeNet 任务的掩码标签和验证方式是否规范。"
 ---
 
 # DeepChem

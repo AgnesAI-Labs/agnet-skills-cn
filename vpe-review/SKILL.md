@@ -15,11 +15,12 @@ tags:
 examples:
   - Use vpe review for this task
   - Help me apply vpe review to my current project
-name_zh: 工程副总裁评审
-description_zh: 从交付速度、工程招聘、团队架构或 On-call 角度质疑并评审方案。
+name_zh: "工程副总裁方案评审"
+description_zh: >-
+  从交付速度、工程招聘、团队结构和线上值班等角度对计划进行严格质询，用六个关键问题在承诺交付、扩招或重组前挑出风险。
 examples_zh:
-  - 对当前任务使用工程副总裁评审
-  - 帮我在当前项目中应用工程副总裁评审
+  - "下季度交付承诺之前，用 VPE 视角挑战一下这份研发计划"
+  - "我们准备扩大招聘，帮我审视这个工程招聘计划有没有漏洞"
 ---
 
 # /c-level-agents:vpe-review — VPE Forcing Questions

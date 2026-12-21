@@ -21,13 +21,12 @@ tags:
 examples:
   - Use tensorrt llm for this task
   - Help me apply tensorrt llm to my current project
-name_zh: TensorRT-LLM
+name_zh: "TensorRT-LLM 推理优化"
 description_zh: >-
-  基于NVIDIA TensorRT优化A100/H100上的LLM推理吞吐与延迟，支持FP8/INT4量化、Flight
-  Batching及多卡扩展，提速达10-100倍。
+  使用 NVIDIA TensorRT 优化大语言模型推理，在 A100、H100 等 GPU 上获得最高吞吐和最低延迟，支持 FP8、INT4、FP4 量化、连续批处理和跨多 GPU 扩展部署。
 examples_zh:
-  - 在这个任务中使用 tensorrt-llm
-  - 帮我将 tensorrt-llm 应用到当前项目中
+  - "帮我把这个 Llama 模型用 TensorRT-LLM 做 FP8 量化，在 H100 上部署服务"
+  - "我需要高吞吐的 LLM 推理服务，用 TensorRT-LLM 配置多卡并行"
 ---
 
 # TensorRT-LLM

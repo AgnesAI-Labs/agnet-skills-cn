@@ -16,11 +16,12 @@ tags:
 examples:
   - Use research summarizer for this task
   - Help me apply research summarizer to my current project
-name_zh: 研究报告摘要
-description_zh: 用于总结论文、文章或研报，对比多份资料观点并提取引用文献生成简报。
+name_zh: "研究资料摘要与引用"
+description_zh: >-
+  将已有的论文、文章或报告压缩成结构化摘要，支持多来源对比和引用信息提取，并可格式化输出为便于决策的简报。
 examples_zh:
-  - 使用研究报告摘要完成此任务
-  - 帮我将研究报告摘要应用到当前项目
+  - "帮我把这篇论文总结成一页要点并提取所有引用"
+  - "对比这三份行业报告的核心结论和差异"
 ---
 
 # Research Summarizer

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use pymatgen for this task
   - Help me apply pymatgen to my current project
-name_zh: 材料结构计算分析
-description_zh: 使用 pymatgen 分析、校验与转换材料晶体结构、相图及电子结构 I/O，支持受限 Materials Project 查询。
+name_zh: "pymatgen 材料计算分析"
+description_zh: >-
+  使用 pymatgen 分析、校验、转换和变换材料结构与计算数据，涵盖相图、对称性、电子结构文件读写以及有边界的 Materials Project 查询。
 examples_zh:
-  - 使用 pymatgen 完成此任务
-  - 帮我将 pymatgen 应用到当前项目中
+  - "用 pymatgen 计算这个晶体结构的对称性和电子能带结构"
+  - "帮我用 pymatgen 生成本地相图并转换这个 VASP 计算目录"
 ---
 
 # pymatgen

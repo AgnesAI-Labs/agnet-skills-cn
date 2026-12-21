@@ -21,11 +21,12 @@ tags:
 examples:
   - Use provider ephemeral resources for this task
   - Help me apply provider ephemeral resources to my current project
-name_zh: Provider临时资源
-description_zh: 使用Plugin Framework实现Terraform临时资源生命周期、凭证续期及只写属性密钥传递。
+name_zh: "Terraform Provider 临时资源"
+description_zh: >-
+  在 Terraform Plugin Framework 中实现临时资源（ephemeral resources），用于生成和续期令牌、密码、短期证书等敏感值，且不会写入 state 或 plan，并说明如何将它们接入 write-only 属性与 provider 配置。
 examples_zh:
-  - 使用 Provider 临时资源完成此任务
-  - 帮我在当前项目中实现 Terraform 临时资源
+  - "给这个 Terraform provider 加一个临时资源，用来签发不落盘的短期访问令牌"
+  - "我想把生成的一次性数据库密码传给另一个 provider 的配置，怎么用临时资源实现"
 ---
 
 # Terraform Provider Ephemeral Resources

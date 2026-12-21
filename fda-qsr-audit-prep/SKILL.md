@@ -17,11 +17,12 @@ tags:
 examples:
   - Use fda qsr audit prep for this task
   - Help me apply fda qsr audit prep to my current project
-name_zh: FDA审计准备
-description_zh: 用于 FDA 检查、QMSR 内部审计或 Form 483 回复前的合规准备。
+name_zh: "FDA QSR 审计准备"
+description_zh: >-
+  面向美国医疗器械 FDA QSR/QMSR 合规的审计准备工具，围绕投诉与 MDR 报告、过程验证、DHR、CAPA、标签审查和 Form 483 闭环六大问题逐项核查，适用于内部审计、FDA 检查前自查、警告信回复与召回决策。
 examples_zh:
-  - 将 FDA 审计准备用于当前任务
-  - 帮我在当前项目中应用 FDA 审计准备
+  - "下个月要做 FDA 检查，帮我按六大 QSR 问题先做一次内部审计自查"
+  - "收到 Form 483 观察项了，帮我梳理整改和回复需要的证据清单"
 ---
 
 # /compliance-os:fda-qsr-audit-prep — FDA QSR Forcing Questions

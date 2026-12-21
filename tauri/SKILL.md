@@ -24,14 +24,12 @@ tags:
 examples:
   - Use tauri for this task
   - Help me apply tauri to my current project
-name_zh: 金牛座
+name_zh: "Tauri 桌面应用"
 description_zh: >-
-  Tauri 从 Web 前端和 Rust 后端构建桌面和移动应用程序，在操作系统的 Web 视图而不是捆绑的 Chromium 中渲染 UI。创建或扩展
-  Tauri v2 应用程序时使用：使用 create-tauri-app 搭建脚手架、编写 Rust 命令并使用 invoke
-  调用它们、将事件或通道数据推送到前端、添加 pl
+  使用 Tauri v2 以 Web 前端加 Rust 后端构建桌面和移动应用，涵盖 create-tauri-app 脚手架、Rust 命令与 invoke、事件通道、插件权限配置、打包签名与自动更新。
 examples_zh:
-  - 使用 tauri 执行此任务
-  - 帮助我将 tauri 应用到我当前的项目中
+  - "用 Tauri v2 建一个应用，前端调用 Rust 命令保存笔记"
+  - "导出时报 fs.write_text_file not allowed，帮我配置 capabilities 权限"
 ---
 
 # Tauri

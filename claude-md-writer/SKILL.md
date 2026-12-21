@@ -19,11 +19,12 @@ tags:
 examples:
   - Use claude md writer for this task
   - Help me apply claude md writer to my current project
-name_zh: 项目代理规范编写
-description_zh: 编写或清理仓库的 CLAUDE.md / AGENTS.md，明确命令、规范、架构与避坑指南，助编码代理快速上手。
+name_zh: "CLAUDE.md 编写"
+description_zh: >-
+  创建或整理 CLAUDE.md / AGENTS.md 项目指令文件，向编码代理说明命令、约定、架构和常见坑，控制在百行以内以免浪费上下文。
 examples_zh:
-  - 使用项目代理规范编写完成此任务
-  - 帮我将项目代理规范编写应用到当前项目
+  - "帮我给这个仓库写一份 CLAUDE.md，写清常用命令和架构"
+  - "代理总是重复犯同一个错，帮我更新 AGENTS.md 把这条约定写进去"
 ---
 
 # CLAUDE.md Writer

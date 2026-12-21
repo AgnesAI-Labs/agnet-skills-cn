@@ -18,11 +18,12 @@ tags:
 examples:
   - Use bgpt paper search for this task
   - Help me apply bgpt paper search to my current project
-name_zh: BGPT 文献证据检索
-description_zh: 按主题或 DOI 检索 BGPT 科学论文并提取全文声明级实验证据、统计指标与溯源信息。
+name_zh: "BGPT 文献证据检索"
+description_zh: >-
+  通过 BGPT 按主题或 DOI 检索科学论文，提取全文中的论断级证据，包括实验、统计数据、适用范围和局限性，适合文献综述与证据综合。
 examples_zh:
-  - 在当前任务中使用 BGPT 文献证据检索
-  - 帮我将 BGPT 文献证据检索应用到当前项目中
+  - "帮我用 BGPT 查一下关于 mRNA 疫苗免疫持久性的论文，整理成证据表"
+  - "根据这个 DOI 找出论文里关键实验数据和适用条件的原文证据"
 ---
 
 # BGPT Paper Search

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use authjs for this task
   - Help me apply authjs to my current project
-name_zh: 授权
+name_zh: "Auth.js 认证集成"
 description_zh: >-
-  Auth.js（以前称为 NextAuth.js）是一个开源身份验证库，它将 OAuth 登录、魔术链接、凭据和 WebAuthn 添加到
-  Next.js、SvelteKit、Express 和其他框架。当用户要求添加 Google 或 GitHub 登录、设置 NextAuth
-  v5、使用中间件或代理保护路由、向会话添加角色或连接数据库时使用
+  Auth.js（原 NextAuth.js）是开源认证库，为 Next.js、SvelteKit、Express 等框架提供 OAuth 登录、魔法链接、凭据与 WebAuthn，并支持 Drizzle、Prisma 等数据库适配器。
 examples_zh:
-  - 使用 authjs 执行此任务
-  - 帮助我将 authjs 应用到我当前的项目中
+  - "帮我给 Next.js 15 项目加上 GitHub 登录并保护后台路由"
+  - "在 SvelteKit 里用 Auth.js 配置邮箱魔法链接登录"
 ---
 
 # Auth.js (NextAuth) — Authentication for the Web

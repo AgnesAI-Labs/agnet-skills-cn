@@ -17,11 +17,12 @@ tags:
 examples:
   - Use checkpoint promotion for this task
   - Help me apply checkpoint promotion to my current project
-name_zh: 模型检查点晋级门禁
-description_zh: 在微调模型上线前执行漂移预算、配对对比与遗忘检查，辅助模型晋级或黄金集复测决策。
+name_zh: "模型检查点晋级门禁"
+description_zh: >-
+  在微调模型上线前对检查点做四阶段门禁评估，包括漂移预算、成对比较和灾难性遗忘检查，输出 PROMOTE 或 REJECT 结论。
 examples_zh:
-  - 在当前任务中使用模型检查点晋级门禁
-  - 帮我将模型检查点晋级门禁应用到当前项目中
+  - "训练跑完了，帮我按四阶段门禁评估这个检查点能不能上线"
+  - "用更新后的黄金集重新评审这个已晋级模型的漂移和遗忘情况"
 ---
 
 # Checkpoint Promotion

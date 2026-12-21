@@ -22,11 +22,12 @@ tags:
 examples:
   - Use monorepo manager for this task
   - Help me apply monorepo manager to my current project
-name_zh: Monorepo 管理
-description_zh: 使用 npm/pnpm/Yarn 工作区、Turborepo 或 Nx 管理 Monorepo，同步跨包依赖版本、解决冲突并配置构建编排。
+name_zh: "Monorepo 依赖管理"
+description_zh: >-
+  分析并维护 monorepo 的依赖图和跨包关系，检测版本不一致、同步共享依赖、解决工作区冲突并配置构建编排，支持 npm workspaces、pnpm、Yarn、Turborepo 和 Nx。
 examples_zh:
-  - 使用 Monorepo 管理工具完成此任务
-  - 帮我将 Monorepo 管理工具应用到当前项目中
+  - "帮我检查 monorepo 里各个包用的 React 版本不一致的问题并统一"
+  - "分析这个 pnpm workspace 的内部依赖图，找出循环依赖和版本冲突"
 ---
 
 # Monorepo Manager

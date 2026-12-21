@@ -28,11 +28,12 @@ tags:
 examples:
   - Use ontology term resolution for this task
   - Help me apply ontology term resolution to my current project
-name_zh: 本体术语解析校验
-description_zh: 通过 EBI OLS4、Bioregistry 与 Identifiers.org 将科学文本标签解析为标准本体术语 ID。
+name_zh: "本体术语解析校验"
+description_zh: >-
+  将自由文本的科学标签解析为本体术语 ID，并用 EBI OLS4 校验 CURIE，同时支持 Bioregistry 前缀查询、Identifiers.org 解析和 ZOOMA 缩写映射。
 examples_zh:
-  - 使用本体术语解析能力完成此任务
-  - 帮我将本体术语解析应用到当前项目中
+  - "帮我把这个组织类型的标签解析成 UBERON 术语 ID 并校验一下。"
+  - "检查这份元数据表里的 CL 和 MONDO 术语 ID 是否还有效、有没有被废弃。"
 ---
 
 # Ontology Term Resolution

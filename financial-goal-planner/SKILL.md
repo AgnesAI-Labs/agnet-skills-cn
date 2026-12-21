@@ -16,11 +16,12 @@ tags:
 examples:
   - Use financial goal planner for this task
   - Help me apply financial goal planner to my current project
-name_zh: 财务目标规划
-description_zh: 围绕购房首付、养老或教育金制定储蓄时间表，明确月度存钱目标、投资策略与里程碑。
+name_zh: "个人财务目标规划"
+description_zh: >-
+  为购房首付、退休、子女教育基金等财务目标制定可行时间表和月度储蓄目标，给出投资策略建议并跟踪里程碑进度，输出具体可执行的规划方案。
 examples_zh:
-  - 使用财务目标规划完成此任务
-  - 帮我将财务目标规划应用到当前项目
+  - "我计划五年内攒够 80 万首付，帮我倒推每月要存多少钱"
+  - "还有 20 年退休，帮我做个养老储蓄和投资配置计划"
 ---
 
 # Financial Goal Planner

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cmo advisor for this task
   - Help me apply cmo advisor to my current project
-name_zh: CMO营销顾问
-description_zh: 市场营销领导力：品牌定位、PLG/SLG/社区增长模式选择、各渠道预算分配及市场团队架构设计。
+name_zh: "CMO 营销战略顾问"
+description_zh: >-
+  提供营销领导层层面的战略建议，包括品牌定位、产品驱动、销售驱动或社区驱动增长模式选择、渠道预算分配和营销团队设计。
 examples_zh:
-  - 使用 CMO 营销顾问完成此任务
-  - 帮我规划当前项目的市场定位与增长渠道策略
+  - "我们产品刚过 PMF，应该走 PLG 还是销售驱动增长"
+  - "帮我把明年营销预算按渠道拆一下，并设计营销团队结构"
 ---
 
 # CMO Advisor

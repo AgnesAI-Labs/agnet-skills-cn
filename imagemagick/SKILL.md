@@ -21,14 +21,12 @@ tags:
 examples:
   - Use imagemagick for this task
   - Help me apply imagemagick to my current project
-name_zh: imagemagick
+name_zh: "ImageMagick 图像处理"
 description_zh: >-
-  ImageMagick 是一个命令行工具包，用于转换、调整大小、裁剪、合成和检查 200 多种格式的图像。使用它批量调整照片大小、将 PNG 或 SVG
-  转换为 WebP、生成缩略图、添加水印、构建联系表和动画 GIF，或使用“magick”、“magick mogrify”和“magick
-  recognize”读取图像元数据。
+  ImageMagick 是命令行图像处理工具集，支持 200 多种格式的转换、缩放、裁剪、合成和信息读取，适合批量生成缩略图、转 WebP、加水印、制作拼图和 GIF。
 examples_zh:
-  - 使用 imagemagick 执行此任务
-  - 帮助我将 imagemagick 应用到我当前的项目中
+  - "把 uploads 目录里的所有照片批量生成 300 像素的 WebP 缩略图"
+  - "帮我给这篇博客文章做一张 1200x630 的分享卡片图"
 ---
 
 # ImageMagick — Command-Line Image Processing

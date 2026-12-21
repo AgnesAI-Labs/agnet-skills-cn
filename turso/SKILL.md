@@ -22,14 +22,12 @@ tags:
 examples:
   - Use turso for this task
   - Help me apply turso to my current project
-name_zh: 图索
+name_zh: "Turso 数据库"
 description_zh: >-
-  Turso 是一个基于 libSQL 构建的托管 SQLite 兼容数据库平台 (Turso Cloud)，具有 HTTP/WebSocket
-  API、嵌入式副本、本机矢量搜索和数据库分支。使用此技能将 TypeScript 应用程序与 @libsql/client 连接，使用 turso CLI
-  创建数据库和令牌，运行批量事务，添加矢量相似性搜索，使用
+  Turso 是构建在 libSQL 上的托管 SQLite 兼容数据库平台，提供 HTTP/WebSocket API、嵌入式副本、原生向量搜索和数据库分支；技能涵盖用 @libsql/client 连接 TypeScript 应用、创建数据库与令牌、批量事务、向量检索以及 Drizzle 集成。
 examples_zh:
-  - 使用 turso 执行此任务
-  - 帮助我将 turso 应用到我当前的项目中
+  - "用 Turso 在两个账户之间做一个原子转账事务，确保不会丢钱"
+  - "在 Turso 里建表存储支持文章向量，并做语义相似度搜索"
 ---
 
 # Turso

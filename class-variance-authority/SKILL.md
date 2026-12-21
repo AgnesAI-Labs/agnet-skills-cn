@@ -21,13 +21,12 @@ tags:
 examples:
   - Use class variance authority for this task
   - Help me apply class variance authority to my current project
-name_zh: 类别差异权限
+name_zh: "CVA 组件变体管理"
 description_zh: >-
-  类变体权威 (CVA) 是一个小型 TypeScript 库，它将基类字符串加上命名变体转换为返回类名的类型化函数。在构建具有大小、意图或状态等变体的
-  Tailwind 组件、编写 shadcn/ui 样式的 Button 或 Badge、替换条件 className 三元组或输入组件 prop 时使用
+  Class Variance Authority（CVA）是 TypeScript 库，用基础类名加命名变体生成带类型的类名函数，适合构建 Tailwind 组件变体、shadcn/ui 风格按钮和 VariantProps 类型。
 examples_zh:
-  - 使用类别差异权限执行此任务
-  - 帮助我将类差异权限应用到我当前的项目
+  - "用 CVA 给这个 Button 组件定义 size 和 intent 变体"
+  - "把这段条件拼接 className 的三元表达式改成 cva 写法"
 ---
 
 # Class Variance Authority (CVA)

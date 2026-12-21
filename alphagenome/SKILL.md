@@ -24,11 +24,12 @@ tags:
 examples:
   - Use alphagenome for this task
   - Help me apply alphagenome to my current project
-name_zh: AlphaGenome
-description_zh: 查询 GRCh38 单核苷酸变异的 AlphaGenome 图谱效应（AVI 评分、SHAP 归因及多组学轨道）。
+name_zh: "AlphaGenome 变异效应分析"
+description_zh: >-
+  查询 AlphaGenome Atlas 预计算的 GRCh38 单核苷酸变异效应（AVI 评分与 18 项 SHAP 归因），或用 AlphaGenome 模型按需打分和预测人类与小鼠的调控、剪接及染色质轨道，仅用于科研。
 examples_zh:
-  - 在当前任务中使用 AlphaGenome 变异分析
-  - 帮我将 AlphaGenome 变异分析应用到当前项目中
+  - "帮我用 AlphaGenome Atlas 查这个 VCF 里非编码区 SNV 的 AVI 评分并排序"
+  - "对候选变异集做计算机模拟突变，预测它们对剪接和增强子轨道的影响"
 ---
 
 # AlphaGenome and the AlphaGenome Atlas

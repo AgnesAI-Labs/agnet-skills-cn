@@ -20,11 +20,12 @@ tags:
 examples:
   - Use creative thinking for research for this task
   - Help me apply creative thinking for research to my current project
-name_zh: 科研创新思维框架
-description_zh: 将认知科学创造力框架应用于 CS 与 AI 科研构思，借助组合创新、类比推理与约束变换发掘原创方向。
+name_zh: "科研创新思维框架"
+description_zh: >-
+  将认知科学中的八种创造性思维框架（组合式创造、问题重构、类比推理、约束操作、否定与反转、抽象阶梯等）用于计算机和 AI 研究方向构思，帮助产生真正新颖的研究课题。
 examples_zh:
-  - 使用科研创新思维框架完成此任务
-  - 帮我将科研创新思维框架应用到当前项目中
+  - "我卡在这个子领域很久了，用类比推理和问题重构帮我找几个新的研究方向"
+  - "用这八种创造性思维框架对我的研究课题做一轮系统发散，筛出值得深入的线索"
 ---
 
 # Creative Thinking for Research

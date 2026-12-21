@@ -22,14 +22,12 @@ tags:
 examples:
   - Use formbricks for this task
   - Help me apply formbricks to my current project
-name_zh: 模砖
+name_zh: "Formbricks 应用内调研"
 description_zh: >-
-  Formbricks
-  是一个开源调查和体验管理平台，可向目标用户显示应用内和网站调查并收集他们的反馈。当有人要求“向我的应用程序添加调查”、“Formbricks”、“应用程序内反馈”、“NPS
-  调查”、“用户研究”、“产品反馈工具”或“开源 Typeform 替代方案”时使用。涵盖 JavaS
+  使用开源调研与体验管理平台 Formbricks 在应用内和网站定向展示问卷，基于用户行为触发并收集反馈，涵盖 JavaScript SDK、用户识别、管理 API、webhook 和自托管部署。
 examples_zh:
-  - 使用 formbricks 完成此任务
-  - 帮助我将 formbricks 应用到我当前的项目中
+  - "帮我在应用结账成功后弹出一个 NPS 调研问卷"
+  - "用 Formbricks 的自定义事件触发功能，用户首次使用某功能时收集反馈"
 ---
 
 # Formbricks

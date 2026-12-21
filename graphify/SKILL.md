@@ -23,13 +23,12 @@ tags:
 examples:
   - Use graphify for this task
   - Help me apply graphify to my current project
-name_zh: 图形化
+name_zh: "graphify 代码知识图谱"
 description_zh: >-
-  将代码、文档、PDF
-  和图像的文件夹转换为知识图，编码代理可以从命令行查询，而不用重新读取文件。当用户要求映射代码库、构建存储库及其文档的图表、查找依赖于函数的内容、跟踪两个概念之间的路径、削减代理探索项目所花费的令牌时使用，
+  把代码、文档、PDF 和图片文件夹构建成知识图谱，让编码智能体用命令行查询依赖、路径和受影响范围，减少重复读文件消耗的 token，并可用 git hook 保持更新。
 examples_zh:
-  - 使用 graphify 执行此任务
-  - 帮助我将 graphify 应用到我当前的项目中
+  - "用 graphify 给这个仓库和设计文档建图谱，查一下改 VAT 逻辑会影响哪些模块。"
+  - "在每次提交后自动更新 graphify 图谱，并解释 graph.json 里这条边的依据。"
 ---
 
 # graphify — a queryable knowledge graph of your code and docs

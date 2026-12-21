@@ -21,11 +21,12 @@ tags:
 examples:
   - Use opendataloader pdf for this task
   - Help me apply opendataloader pdf to my current project
-name_zh: PDF 数据解析器
-description_zh: 本地 PDF 解析工具，支持将 PDF 转为带坐标的 Markdown/JSON/HTML，提取表格标题并支持扫描件 OCR 与无障碍标签。
+name_zh: "OpenDataLoader PDF 解析"
+description_zh: >-
+  OpenDataLoader PDF 在本地把 PDF 转换为 Markdown、带坐标的 JSON、HTML 或纯文本，还能为无标签 PDF 添加无障碍标签，支持 CLI 以及 Python、Node.js、Java API，适合 RAG 解析、表格提取和扫描件 OCR。
 examples_zh:
-  - 使用 OpenDataLoader PDF 处理此任务
-  - 帮我将 OpenDataLoader PDF 应用到当前项目中
+  - "把这份扫描版 PDF 转成 Markdown，表格要保留结构"
+  - "用 OpenDataLoader 解析这批 PDF，输出带页面坐标的 JSON 供 RAG 引用"
 ---
 
 # OpenDataLoader PDF — AI-Ready Document Parsing

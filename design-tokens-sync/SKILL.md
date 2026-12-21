@@ -18,11 +18,12 @@ tags:
 examples:
   - Use design tokens sync for this task
   - Help me apply design tokens sync to my current project
-name_zh: 设计令牌同步
-description_zh: 审计并同步 tokens.json 或 Figma 变量与 Tailwind/CSS 代码，消除硬编码与令牌漂移。
+name_zh: "设计令牌同步"
+description_zh: >-
+  审计并同步 design token 的真实来源（tokens.json、Figma 变量导出）与代码消费端（Tailwind 配置、CSS 变量、主题文件）之间的偏差，找出硬编码值、孤立 token 和过期副本并修正。
 examples_zh:
-  - 使用设计令牌同步完成此任务
-  - 帮我将设计令牌同步应用到当前项目
+  - "检查一下 tokens.json 和 Tailwind 配置有没有不一致的地方并帮我同步。"
+  - "项目里有些颜色写死了，帮我找出偏离设计 token 的地方并统一。"
 ---
 
 # Design Tokens Sync

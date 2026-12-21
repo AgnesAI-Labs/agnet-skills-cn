@@ -23,11 +23,12 @@ tags:
 examples:
   - Use test framework migration skill for this task
   - Help me apply test framework migration skill to my current project
-name_zh: 测试框架互迁
-description_zh: 在 Selenium、Playwright、Puppeteer 和 Cypress 之间转换与迁移自动化测试脚本。
+name_zh: "测试框架迁移"
+description_zh: >-
+  在 Selenium、Playwright、Puppeteer 和 Cypress 之间迁移和转换自动化测试脚本，应用 API 映射、生命周期变化和模式转换，并给出验证流程。
 examples_zh:
-  - 请使用测试框架互迁完成此任务
-  - 帮我将测试框架互迁应用到当前项目中
+  - "把我们用 Selenium 写的登录测试全部迁移到 Playwright"
+  - "把这些 Puppeteer 脚本改写成 Cypress 测试，保持原有断言"
 ---
 
 # Test Framework Migration Skill

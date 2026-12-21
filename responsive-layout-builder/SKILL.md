@@ -17,11 +17,12 @@ tags:
 examples:
   - Use responsive layout builder for this task
   - Help me apply responsive layout builder to my current project
-name_zh: 响应式布局构建
-description_zh: 运用CSS Grid、Flexbox与容器查询构建移动优先的响应式页面布局并修复错位。
+name_zh: "响应式布局实现"
+description_zh: >-
+  使用 CSS Grid、Flexbox 和容器查询搭建响应式布局，提供圣杯布局、卡片网格、侧边栏、吸顶导航等常见模式及多视口测试清单。
 examples_zh:
-  - 使用响应式布局构建完成此任务
-  - 帮我将响应式布局构建应用到当前项目中
+  - "用 CSS Grid 给我写一个响应式的圣杯布局页面"
+  - "帮我修一下这个三栏布局在 768px 下的错位问题"
 ---
 
 # Responsive Layout Builder

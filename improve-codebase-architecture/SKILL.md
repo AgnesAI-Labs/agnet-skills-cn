@@ -24,12 +24,12 @@ tags:
 examples:
   - Use improve codebase architecture for this task
   - Help me apply improve codebase architecture to my current project
-name_zh: 改进代码库架构
+name_zh: "代码库架构改进"
 description_zh: >-
-  调查结构性问题的真实存储库，并将调查结果转化为分阶段计划：测量流失、规模、导入周期、耦合和共同变化，找到浅层模块（不隐藏任何内容的包装）和纠结的集群，根据证据对一些候选者进行排名，设计新的边界，并提出由小的可逆步骤来保护的变化。
+  扫描真实仓库的架构问题，统计变更频率、文件规模、循环依赖、耦合和共同变更，找出浅模块与纠缠模块，给出带证据的候选清单和分阶段、可回滚的重构方案。
 examples_zh:
-  - 使用改进的代码库架构来完成此任务
-  - 帮助我将改进的代码库架构应用到我当前的项目中
+  - "帮我在这个代码库里找出最该重构的模块，并给出分阶段的改造计划"
+  - "这个 TypeScript 后端的依赖太乱了，梳理一下纠缠的模块并设计新边界"
 ---
 
 # Improve Codebase Architecture

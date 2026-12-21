@@ -20,11 +20,12 @@ tags:
 examples:
   - Use appium skill for this task
   - Help me apply appium skill to my current project
-name_zh: Appium 移动测试
-description_zh: 生成适用于 Android 和 iOS 的生产级 Appium 自动化脚本（Java/Python/JS），支持本地与 TestMu AI 云真机。
+name_zh: "Appium 移动自动化测试"
+description_zh: >-
+  为 Android 和 iOS 生成生产级 Appium 自动化脚本，支持 Java、Python、JavaScript，可在本地模拟器或 TestMu AI 云端真机设备上运行。
 examples_zh:
-  - 请使用 Appium 移动测试完成此任务
-  - 帮我将 Appium 移动测试应用到当前项目中
+  - "帮我用 Python 写一个 Appium 测试，在 Android 模拟器上验证登录流程"
+  - "给这个 iOS 应用生成 Appium 脚本，用 XCUITest 驱动在真机上跑"
 ---
 
 # Appium Automation Skill

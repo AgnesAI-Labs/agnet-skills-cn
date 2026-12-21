@@ -21,11 +21,12 @@ tags:
 examples:
   - Use neon for this task
   - Help me apply neon to my current project
-name_zh: Neon 无服务数据库
-description_zh: Serverless PostgreSQL 平台，支持缩容至零、数据库分支工作流、边缘运行时及 Prisma/Drizzle 集成。
+name_zh: "Neon 无服务器数据库"
+description_zh: >-
+  无服务器 PostgreSQL 服务，计算可缩容到零并支持写时复制的数据库分支，提供适配边缘运行时的 HTTP 驱动和 pgvector 等扩展，可与 Prisma、Drizzle 集成。
 examples_zh:
-  - 使用 Neon 处理此任务
-  - 帮我将 Neon 应用到当前项目中
+  - "用 Neon 给每个 Pull Request 自动创建一个独立的数据库分支"
+  - "在 Next.js 路由里用 Drizzle 连接 Neon 的无服务器驱动，连接串该怎么选？"
 ---
 
 # Neon

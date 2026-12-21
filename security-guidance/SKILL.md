@@ -17,11 +17,12 @@ tags:
 examples:
   - Use security guidance for this task
   - Help me apply security guidance to my current project
-name_zh: 安全编码提醒
-description_zh: 配置或调优 PreToolUse 安全钩子，在写入命令注入、XSS、SQL 注入等隐患代码前触发提醒。
+name_zh: "安全编码提醒"
+description_zh: >-
+  提供 PreToolUse 安全钩子，在 Claude 写入命令注入、XSS、SQL 注入、不安全反序列化、eval 或 GitHub Actions 注入等危险模式前发出警告并拦截。
 examples_zh:
-  - 使用安全编码提醒处理此任务
-  - 帮我将安全编码提醒应用到当前项目中
+  - "帮我安装并配置这个安全钩子，让 Claude 写代码时自动拦截常见注入风险"
+  - "我想调整钩子规则列表，让它额外拦截硬编码的数据库连接字符串"
 ---
 
 # Security Guidance Hook

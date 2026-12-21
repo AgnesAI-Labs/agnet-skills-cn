@@ -15,11 +15,12 @@ tags:
 examples:
   - Use cross eval for this task
   - Help me apply cross eval to my current project
-name_zh: 多模型交叉评估
-description_zh: 在提交董事会审议前，调用多个独立模型对高风险决策备忘录进行交叉评审。
+name_zh: "多模型交叉评估"
+description_zh: >-
+  把同一份备忘录交给多个模型独立评审并汇总分歧，适用于并购、融资、裁员、战略转向等高风险不可逆决策，在进入董事会前发现单一模型的偏见。
 examples_zh:
-  - 使用多模型交叉评估完成此任务
-  - 帮我用多个模型交叉评审当前项目的高风险备忘录
+  - "这份裁员方案风险很高，帮我用多个模型分别评审并汇总共识和分歧"
+  - "把这份并购备忘录跑一遍多模型交叉评估，列出各模型都担心的风险点"
 ---
 
 # /c-level-agents:cross-eval — Multi-Model Consensus

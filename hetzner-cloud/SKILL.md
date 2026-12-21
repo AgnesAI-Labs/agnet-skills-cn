@@ -21,14 +21,12 @@ tags:
 examples:
   - Use hetzner cloud for this task
   - Help me apply hetzner cloud to my current project
-name_zh: 海茨纳云
+name_zh: "Hetzner Cloud 云服务器管理"
 description_zh: >-
-  从终端管理 Hetzner 云基础设施。当用户要求在 Hetzner 上创建 Hetzner 服务器、管理 VPS
-  实例、设置防火墙、配置网络、管理卷、创建快照、处理 SSH 密钥或配置基础设施时使用。涵盖所有资源类型的 hcloud CLI。用于在 Hetzner
-  serv 之上部署应用程序
+  通过 hcloud CLI 在终端管理 Hetzner Cloud 基础设施，包括云服务器、网络、防火墙、卷、快照、SSH 密钥和负载均衡器的创建与配置。
 examples_zh:
-  - 使用 hetzner 云执行此任务
-  - 帮助我将hetzner云应用到我当前的项目中
+  - "用 hcloud 创建一台带防火墙和卷的生产服务器"
+  - "在升级前给这台 Hetzner 服务器打一个快照"
 ---
 
 # Hetzner Cloud

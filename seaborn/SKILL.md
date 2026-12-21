@@ -18,11 +18,12 @@ tags:
 examples:
   - Use seaborn for this task
   - Help me apply seaborn to my current project
-name_zh: Seaborn统计绘图
-description_zh: 结合pandas创建Seaborn统计可视化图表，涵盖分布、关系、分类对比、回归图、成对图和热图，支持聚合统计与缺失值处理。
+name_zh: "Seaborn 统计绘图"
+description_zh: >-
+  用 Seaborn 结合 pandas 绘制统计可视化图表，包括分布图、关系图、分类比较、回归图和热力图，支持函数式与面向对象两种接口，适合静态探索性分析。
 examples_zh:
-  - 在这个任务中使用 seaborn
-  - 帮我将 seaborn 应用到当前项目中
+  - "用 Seaborn 画出各产品类别的销售额分布和箱线图，并标注异常值"
+  - "帮我用 seaborn 生成一张相关性热力图，并设置合适的调色板"
 ---
 
 # Seaborn Statistical Visualization

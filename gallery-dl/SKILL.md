@@ -22,14 +22,12 @@ tags:
 examples:
   - Use gallery dl for this task
   - Help me apply gallery dl to my current project
-name_zh: 画廊 dl
+name_zh: "gallery-dl 图库下载"
 description_zh: >-
-  使用 gallery-dl 从网站下载图像和媒体库。当用户要求从
-  Instagram、Twitter/X、Reddit、Pixiv、DeviantArt、Danbooru、Tumblr、Flickr、ArtStation
-  或其他图像托管网站下载图像、批量下载图像库、存档艺术家作品集、使用元数据抓取图像、从图像板下载、保存 e 时使用
+  从 Instagram、Twitter/X、Reddit、Pixiv 等上百个站点批量下载图片与图库，支持登录认证、元数据提取、模板命名、过滤和归档去重。
 examples_zh:
-  - 使用 gallery dl 执行此任务
-  - 帮我将 gallery dl 应用到我当前的项目中
+  - "用 gallery-dl 把这位画师在 Pixiv 和 Twitter 上的作品全部下载并按作者归档"
+  - "批量抓取 Reddit 某个版块的图片，带上元数据保存到本地"
 ---
 
 # gallery-dl

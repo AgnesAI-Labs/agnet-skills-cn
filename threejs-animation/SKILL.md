@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs animation for this task
   - Help me apply threejs animation to my current project
-name_zh: Three.js 动画
-description_zh: 在 WebGL 或 WebGPU/TSL 中实现关键帧、骨骼与变形目标动画、程序化运动、glTF 动画播放及动作混合过渡。
+name_zh: "Three.js 动画"
+description_zh: >-
+  面向 three.js 的关键帧、骨骼和变形目标动画，以及程序化运动和动画片段混合，支持 WebGL 与 WebGPU/TSL，适合驱动 glTF 动画、骨骼姿势和片段交叉淡入淡出。
 examples_zh:
-  - 使用 Three.js 动画完成此任务
-  - 帮我将 Three.js 动画应用到当前项目中
+  - "帮我用 three.js 的 AnimationMixer 播放这个 glTF 模型的行走动画"
+  - "在 three.js 里实现两个动画片段之间的平滑交叉淡入淡出"
 ---
 
 # Three.js Animation

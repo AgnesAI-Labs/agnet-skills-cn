@@ -17,11 +17,12 @@ tags:
 examples:
   - Use seo keyword cluster builder for this task
   - Help me apply seo keyword cluster builder to my current project
-name_zh: SEO关键词聚类
-description_zh: 将关联关键词聚合成主题集群，输出内容中心架构建议与站内内链优化策略。
+name_zh: "SEO 关键词聚类"
+description_zh: >-
+  将相关关键词归组为主题聚类，规划支柱内容与内容枢纽架构，并设计站内链接策略以提升搜索可见度。
 examples_zh:
-  - 使用SEO关键词聚类完成此任务
-  - 帮我将SEO关键词聚类应用到当前项目中
+  - "把这批关于 CRM 的关键词整理成主题聚类，并规划支柱页面"
+  - "根据关键词聚类设计一套站内链接和内链策略"
 ---
 
 # Seo Keyword Cluster Builder

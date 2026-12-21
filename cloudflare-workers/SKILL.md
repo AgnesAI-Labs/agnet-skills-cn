@@ -21,14 +21,12 @@ tags:
 examples:
   - Use cloudflare workers for this task
   - Help me apply cloudflare workers to my current project
-name_zh: cloudflare 工作人员
+name_zh: "Cloudflare Workers 边缘计算"
 description_zh: >-
-  Cloudflare Workers 是一个边缘计算平台，用于在靠近全球用户的地方运行 JavaScript、TypeScript 和
-  WebAssembly，并具有亚毫秒级冷启动。在使用 Workers 运行时、Wrangler CLI、KV、D1、R2、持久对象、队列或
-  Hyperdrive 时，或者在用户要求构建和部署边缘功能时使用。
+  基于 V8 isolate 的边缘计算平台，可在全球节点运行 JavaScript、TypeScript 和 WebAssembly，配合 Wrangler CLI 使用 KV、D1、R2、Durable Objects 和 Queues 等服务。
 examples_zh:
-  - 使用 cloudflare 工作人员执行此任务
-  - 帮助我将 Cloudflare Workers 应用到我当前的项目中
+  - "用 Wrangler 写一个边缘 API，把响应缓存在 KV 里"
+  - "搭一个定时 Worker，用 Queues 把数据同步到 D1 数据库"
 ---
 
 # Cloudflare Workers

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use cert manager for this task
   - Help me apply cert manager to my current project
-name_zh: 证书经理
+name_zh: "cert-manager 证书管理"
 description_zh: >-
-  证书管理器在 Kubernetes 内自动从 Let's Encrypt (ACME) 或私有 CA 颁发并续订 TLS 证书。当有人要求“在我的
-  Kubernetes 入口上获取 HTTPS”、“在集群中设置 Let's Encrypt”、“创建
-  ClusterIssuer”、“颁发通配符证书”、“续订证书”或“调试陷入挂起状态的证书”时使用。
+  在 Kubernetes 中自动签发和续期 TLS 证书，支持 Let's Encrypt ACME、私有 CA 和 DNS-01 通配符证书，适合为 Ingress 启用 HTTPS 和排查证书卡住问题。
 examples_zh:
-  - 使用证书管理器执行此任务
-  - 帮助我将证书管理器应用到我当前的项目
+  - "给 app.northwind-shop.io 的 Kubernetes Ingress 配上 Let's Encrypt HTTPS"
+  - "有个 Certificate 一直卡在 Pending 二十分钟了，帮我排查原因"
 ---
 
 # cert-manager

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use prospect research compiler for this task
   - Help me apply prospect research compiler to my current project
-name_zh: 潜客情报汇总
-description_zh: 从新闻、社交媒体、企业官网与财务数据等多渠道聚合潜客背景情报。
+name_zh: "潜客背景调研汇总"
+description_zh: >-
+  汇总来自新闻、社交媒体、公司官网和财务数据等多来源的潜客情报，整理成完整的潜客画像和可执行的触达洞察。
 examples_zh:
-  - 使用潜客情报汇总完成此任务
-  - 帮我将潜客情报汇总应用到当前项目中
+  - "帮我调研这家目标公司的业务、近期新闻和关键决策人，整理成潜客画像"
+  - "根据公开财务数据和社交媒体动态，汇总这个潜在客户适合的切入话术"
 ---
 
 # Prospect Research Compiler

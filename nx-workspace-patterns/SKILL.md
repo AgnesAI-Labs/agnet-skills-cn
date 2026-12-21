@@ -17,11 +17,12 @@ tags:
 examples:
   - Use nx workspace patterns for this task
   - Help me apply nx workspace patterns to my current project
-name_zh: Nx 工作区模式
-description_zh: 配置并优化 Nx Monorepo 工作区，涵盖项目边界约束、构建缓存优化及 affected 增量命令落地。
+name_zh: "Nx 工作区模式"
+description_zh: >-
+  配置和优化 Nx monorepo 工作区的工程模式，涵盖项目边界标签、构建缓存优化、affected 命令以及项目间依赖管理。
 examples_zh:
-  - 使用 Nx 工作区模式处理此任务
-  - 帮我将 Nx 工作区模式应用到当前项目
+  - "给这个 Nx 工作区配置模块边界规则，禁止应用直接引用内部库。"
+  - "帮我把 Nx 的 affected 命令接进 CI，只构建和测试受影响的包。"
 ---
 
 # Nx Workspace Patterns

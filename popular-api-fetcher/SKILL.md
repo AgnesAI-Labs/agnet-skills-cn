@@ -24,11 +24,12 @@ tags:
 examples:
   - Use popular api fetcher for this task
   - Help me apply popular api fetcher to my current project
-name_zh: 热门 API 示例
-description_zh: 提供 Stripe、GitHub、Twilio、Slack 等知名平台及领域系统的真实 API 端点示例与规范。
+name_zh: "常见平台 API 示例"
+description_zh: >-
+  提供知名平台和垂直领域的真实 API 端点示例与规范，覆盖支付、物流、通信、地图、身份认证及 TestMu AI 的 Selenium 与 HyperExecute 测试 API，便于参照行业标准设计接口。
 examples_zh:
-  - 请使用热门 API 示例完成此任务
-  - 帮我将热门 API 示例应用到当前项目中
+  - "Stripe 的支付 API 一般怎么设计，给我几个真实的端点示例"
+  - "我要对接酒店预订和物流查询，参考主流平台的 API 规范列一下接口"
 ---
 
 # Domain-Specific API Skill

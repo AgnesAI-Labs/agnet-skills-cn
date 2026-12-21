@@ -18,11 +18,12 @@ tags:
 examples:
   - Use tech stack evaluator for this task
   - Help me apply tech stack evaluator to my current project
-name_zh: 技术栈评估师
-description_zh: 在选型前横向对比框架与技术栈，从评分、TCO、生态健康度与迁移风险给出决策依据。
+name_zh: "技术栈对比评估"
+description_zh: >-
+  在选型定案前横向对比框架与技术栈，提供加权评分、多年总拥有成本测算、生态健康度和迁移风险分析，帮助判断该选哪个框架、是否值得切换。
 examples_zh:
-  - 对当前任务使用技术栈评估师
-  - 帮我在当前项目中评估技术栈选型
+  - "Next.js 和 Remix 我该选哪个？帮我做个带权重的对比分析"
+  - "我们想把后端从 Django 迁移到 FastAPI，帮我算算总成本和迁移风险"
 ---
 
 # Technology Stack Evaluator

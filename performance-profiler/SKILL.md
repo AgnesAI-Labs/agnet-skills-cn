@@ -16,11 +16,12 @@ tags:
 examples:
   - Use performance profiler for this task
   - Help me apply performance profiler to my current project
-name_zh: 性能剖析调优
-description_zh: 针对 Node.js、Python 或 Go 的慢接口、内存泄漏与 CPU 尖峰，使用火焰图与 k6 压测前后对比。
+name_zh: "性能剖析调优"
+description_zh: >-
+  对 Node.js、Python 和 Go 应用做系统性能剖析，定位 CPU、内存和 I/O 瓶颈，生成火焰图、分析包体积、优化数据库查询并用 k6 做负载测试。强调先测量再优化，对比优化前后数据。
 examples_zh:
-  - 使用性能剖析调优处理此任务
-  - 帮我将性能剖析调优应用到当前项目中
+  - "这个 Node.js 接口响应很慢，帮我做 CPU 火焰图分析"
+  - "排查 Python 服务的内存泄漏并用 k6 压测验证"
 ---
 
 # Performance Profiler

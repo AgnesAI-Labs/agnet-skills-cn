@@ -22,14 +22,12 @@ tags:
 examples:
   - Use stripe testing for this task
   - Help me apply stripe testing to my current project
-name_zh: 条带测试
+name_zh: "Stripe CLI 测试调试"
 description_zh: >-
-  使用 Stripe CLI 从终端测试和调试 Stripe 支付集成。当有人需要验证 Webhook
-  处理、模拟支付流程、调试失败的费用、使用测试时钟验证订阅生命周期或排除 Stripe API 错误时使用。触发词：stripe、支付测试、webhook
-  调试、stripe Listen、stripe trigg
+  使用 Stripe CLI 在终端测试和调试支付集成，覆盖 stripe listen 转发与验签 Webhook、stripe trigger 模拟事件、用测试卡诊断扣款失败以及用 test clock 验证订阅生命周期。
 examples_zh:
-  - 使用条带测试执行此任务
-  - 帮助我将条带测试应用到我当前的项目中
+  - "帮我用 stripe listen 验证本地 Webhook 处理程序能不能正确验签"
+  - "订阅续费失败了，帮我用 Stripe CLI 和 test clock 复现调试"
 ---
 
 # Stripe Testing

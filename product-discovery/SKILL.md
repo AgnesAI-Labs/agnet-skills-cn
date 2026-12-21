@@ -15,11 +15,12 @@ tags:
 examples:
   - Use product discovery for this task
   - Help me apply product discovery to my current project
-name_zh: 产品需求探索
-description_zh: 用于验证产品创意是否值得投入，梳理关键假设、规划探索冲刺并验证问题与方案的匹配度。
+name_zh: "产品需求探索"
+description_zh: >-
+  用结构化方法验证产品想法，包括机会解决方案树、假设映射、问题验证访谈、方案原型测试和探索冲刺规划，判断一个想法是否值得投入开发。
 examples_zh:
-  - 使用产品需求探索完成此任务
-  - 帮我将产品需求探索应用到当前项目
+  - "我有个新产品想法，帮我梳理假设映射并规划一次探索冲刺"
+  - "帮我把用户访谈整理进机会解决方案树，判断哪些机会值得验证"
 ---
 
 # Product Discovery

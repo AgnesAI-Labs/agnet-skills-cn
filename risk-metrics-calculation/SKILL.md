@@ -17,11 +17,12 @@ tags:
 examples:
   - Use risk metrics calculation for this task
   - Help me apply risk metrics calculation to my current project
-name_zh: 投资组合风险指标
-description_zh: 计算 VaR、CVaR、Sharpe、Sortino 与最大回撤等组合风险指标，支撑风控限额与监控。
+name_zh: "投资组合风险指标"
+description_zh: >-
+  计算投资组合的风险指标，包括 VaR、CVaR、Sharpe、Sortino 和回撤分析，适用于风险限额设置、风险监控仪表盘和风险调整收益评估。
 examples_zh:
-  - 在当前任务中使用投资组合风险指标计算
-  - 帮我将投资组合风险指标计算应用到当前项目中
+  - "帮我计算这个投资组合的 VaR、CVaR 和最大回撤"
+  - "根据这份持仓数据算一下 Sharpe 和 Sortino 比率"
 ---
 
 # Risk Metrics Calculation

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use python design patterns for this task
   - Help me apply python design patterns to my current project
-name_zh: Python 设计模式
-description_zh: 应用 KISS、关注点分离、单一职责与组合优于继承等 Python 设计原则，指导服务分层与模块重构。
+name_zh: "Python 设计模式"
+description_zh: >-
+  介绍 Python 设计原则与模式，包括 KISS、单一职责、关注点分离和组合优于继承，帮助设计新组件、重构复杂代码并判断何时引入抽象。
 examples_zh:
-  - 在当前任务中使用 Python 设计模式
-  - 帮我将 Python 设计模式应用到当前项目中
+  - "这个类太臃肿了，帮我按单一职责原则拆分并判断要不要引入新抽象"
+  - "帮我评审这个 PR 的结构设计，看看耦合和继承用法是否合理"
 ---
 
 # Python Design Patterns

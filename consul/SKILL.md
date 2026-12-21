@@ -20,13 +20,12 @@ tags:
 examples:
   - Use consul for this task
   - Help me apply consul to my current project
-name_zh: 领事
+name_zh: "Consul 服务发现"
 description_zh: >-
-  HashiCorp Consul，用于服务发现、运行状况检查和服务网格。当用户需要注册服务、执行运行状况检查、在 KV 存储中存储配置或设置 Connect
-  以实现安全的服务到服务通信时使用。
+  使用 HashiCorp Consul 实现服务发现、健康检查、KV 配置存储和 Connect 服务网格，支持服务注册、ACL 配置和安全的服务间通信。
 examples_zh:
-  - 使用 consul 执行此任务
-  - 帮助我将 consul 应用到我当前的项目中
+  - "帮我把端口 8080 的 storefront API 注册到 Consul，并加上健康检查"
+  - "怎么用 Consul Connect 限制服务之间的访问？"
 ---
 
 # Consul

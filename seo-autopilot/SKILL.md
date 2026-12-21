@@ -19,11 +19,12 @@ tags:
 examples:
   - Use seo autopilot for this task
   - Help me apply seo autopilot to my current project
-name_zh: SEO 自动驾驶
-description_zh: 在代码库中以 seo/ 持久化状态每日自动运行端到端 SEO，覆盖健康检查、提交核查、次页冲首页、AI 引用追踪与内容生成。
+name_zh: "SEO 自动化运营"
+description_zh: >-
+  在仓库内为产品持续执行端到端 SEO 工作，状态保存在 seo/ 目录，覆盖站点健康检查、提交记录事实核查、关键词排名推进、AI 答案追踪、竞品 sitemap 对比以及内容与内链草稿。
 examples_zh:
-  - 使用 SEO 自动驾驶完成此任务
-  - 帮我将 SEO 自动驾驶应用到当前项目中
+  - "给营销站点配置每天自动运行的 SEO 巡检，并生成改动 PR"
+  - "查看当前 seo/ 目录状态，按周计划补一批对比页和关键词地图"
 ---
 
 # SEO autopilot

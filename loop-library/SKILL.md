@@ -21,11 +21,12 @@ tags:
 examples:
   - Use loop library for this task
   - Help me apply loop library to my current project
-name_zh: 智能体循环库
-description_zh: 从代码库或编码历史中挖掘重复工程任务，设计并审计具备触发、校验、停止条件与护栏的 Agent 循环。
+name_zh: "智能体循环库"
+description_zh: >-
+  发现、查找、审计和设计可重复的 AI 智能体循环，明确触发条件、动作、验证、停止条件和防护措施，把重复工程工作转成有界自动化。
 examples_zh:
-  - 使用智能体循环库处理此任务
-  - 帮我将智能体循环库应用到当前项目中
+  - "翻一下这个仓库的代码，看看哪些重复工作可以做成智能体循环"
+  - "审计我现有的自动循环，检查停止条件是否可靠"
 ---
 
 # Loop Library

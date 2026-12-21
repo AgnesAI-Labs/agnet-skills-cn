@@ -22,14 +22,12 @@ tags:
 examples:
   - Use mesh generation for this task
   - Help me apply mesh generation to my current project
-name_zh: 网格生成
+name_zh: "网格生成规划"
 description_zh: >-
-  规划和评估数值模拟的网格生成 -
-  根据物理尺度（界面宽度、边界层、波长）估计网格分辨率，根据质量阈值检查纵横比和偏度，在结构化、非结构化和自适应网格细化策略之间进行选择，并计算
-  1D/2D/3D 域的网格大小。使用 w
+  为数值模拟规划和评估网格生成，根据物理尺度估算分辨率、检查长宽比和偏斜度、选择结构化或非结构化网格及自适应加密策略。
 examples_zh:
-  - 使用网格生成来执行此任务
-  - 帮助我将网格生成应用到我当前的项目中
+  - "相场模拟的界面宽度是 0.01，帮我估算需要多细的网格"
+  - "求解器收敛很差，帮我检查是不是网格质量或分辨率的问题"
 ---
 
 # Mesh Generation

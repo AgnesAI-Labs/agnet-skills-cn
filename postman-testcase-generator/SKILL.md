@@ -24,11 +24,12 @@ tags:
 examples:
   - Use postman testcase generator for this task
   - Help me apply postman testcase generator to my current project
-name_zh: Postman 用例生成
-description_zh: 编写用于前置脚本与响应断言的 Postman JavaScript 测试脚本，并直接嵌入 Postman 集合。
+name_zh: "Postman 测试脚本生成"
+description_zh: >-
+  编写 Postman 的 JavaScript 前置脚本和后置断言脚本并嵌入集合，覆盖状态码校验、字段存在性、响应时间、请求串联传递 token、动态变量和 schema 验证。
 examples_zh:
-  - 请使用 Postman 用例生成完成此任务
-  - 帮我将 Postman 用例生成应用到当前项目中
+  - "帮我给这个 Postman 集合里的登录接口加测试脚本，把 token 传给下一个请求"
+  - "给这几个接口加上 pm.test 断言，检查状态码和返回字段"
 ---
 
 # Postman Test Script Writer

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use keystonejs for this task
   - Help me apply keystonejs to my current project
-name_zh: keystonejs
+name_zh: "Keystone 无头 CMS"
 description_zh: >-
-  Keystone 是一个开源无头 CMS 和 Node.js 应用程序框架，可将 TypeScript 架构转换为 GraphQL API、Prisma
-  数据库层和管理 UI。使用它来定义内容模式、添加会话和基于角色的访问控制、编写生命周期挂钩、扩展 GraphQL API 或将 Keystone 6
-  项目升级到 @keystone-6/core 8 (
+  基于 TypeScript schema 的 Node.js 开源无头 CMS 与框架，自动生成 GraphQL API、Prisma 数据层和管理界面，支持会话、RBAC、生命周期钩子和文件存储。
 examples_zh:
-  - 使用 keystonejs 执行此任务
-  - 帮助我将 keystonejs 应用到我当前的项目中
+  - "用 Keystone 定义一个带角色权限的博客内容模型，自动生成后台和 GraphQL 接口"
+  - "把这个 Keystone 6 项目升级到 @keystone-6/core 8 并处理 Prisma 7 适配器改动"
 ---
 
 # KeystoneJS — Headless CMS & Application Framework

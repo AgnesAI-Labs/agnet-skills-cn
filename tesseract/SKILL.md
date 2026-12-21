@@ -24,14 +24,12 @@ tags:
 examples:
   - Use tesseract for this task
   - Help me apply tesseract to my current project
-name_zh: 超正方体
+name_zh: "Tesseract OCR 识别"
 description_zh: >-
-  Tesseract 是一款开源 OCR 引擎，可以从图像（PNG、JPEG、TIFF）中读取打印文本并写入纯文本、可搜索 PDF、hOCR、TSV 或
-  ALTO XML。当有人要求“从图像中提取文本”、“OCR 扫描”、“使扫描的 PDF
-  可搜索”、“从照片中读取收据或序列号”、“获取文字边界框和置信度”时使用
+  Tesseract 是开源 OCR 引擎，可从 PNG、JPEG、TIFF 等图片中识别印刷文字并输出纯文本、可搜索 PDF、hOCR、TSV 或 ALTO XML，支持语言数据、页面分割模式和 OpenCV 预处理，也有 pytesseract 与 tesseract.js 封装。
 examples_zh:
-  - 使用 tesseract 来完成此任务
-  - 帮助我将 tesseract 应用到我当前的项目中
+  - "帮我把这张收据图片里的文字识别出来，顺便给出每个词的置信度"
+  - "用 Tesseract 把这个扫描版 PDF 转成可搜索文本，中文和英文都要识别"
 ---
 
 # Tesseract — Open-Source OCR Engine

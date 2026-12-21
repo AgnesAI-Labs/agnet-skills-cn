@@ -22,13 +22,12 @@ tags:
 examples:
   - Use security audit for this task
   - Help me apply security audit to my current project
-name_zh: 安全审核
+name_zh: "代码安全审计"
 description_zh: >-
-  扫描代码以查找安全漏洞、错误配置和暴露的秘密。当用户要求审核安全性、查找漏洞、检查 OWASP 问题、扫描机密、检查 CVE 依赖项、检测 SQL
-  注入、查找 XSS 漏洞或强化应用程序时使用。涵盖 OWASP Top 10 (2025)、依赖性审计、秘密 d
+  扫描代码库中的安全漏洞、配置错误和泄露密钥，覆盖 OWASP Top 10 2025、依赖 CVE 检查和硬编码凭据检测，并输出带严重级别的修复建议。
 examples_zh:
-  - 对此任务使用安全审核
-  - 帮助我对当前项目应用安全审核
+  - "对这个 Express 项目做一次完整安全审计，重点检查 SQL 注入和 XSS"
+  - "帮我扫描仓库里是否泄露了 API 密钥，并检查依赖包有哪些已知漏洞"
 ---
 
 # Security Audit

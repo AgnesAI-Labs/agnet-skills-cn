@@ -20,13 +20,12 @@ tags:
 examples:
   - Use hydra for this task
   - Help me apply hydra to my current project
-name_zh: 九头蛇
+name_zh: "Hydra 登录爆破测试"
 description_zh: >-
-  使用 THC Hydra 运行在线登录暴力破解和密码喷射。当用户要求测试他们拥有的 SSH/FTP/HTTP/SMB/RDP
-  服务的登录强度、在授权参与期间针对目标验证凭据列表或运行 CTF 登录暴力挑战时使用。
+  使用 THC Hydra 对自有或已获授权的 SSH、FTP、HTTP 表单、SMB、RDP 等服务进行在线登录爆破与密码喷洒测试，验证口令强度，也适用于 CTF 登录题。
 examples_zh:
-  - 使用 Hydra 执行此任务
-  - 帮助我将 Hydra 应用到我当前的项目中
+  - "这是我有授权的测试环境，用 Hydra 对这台 SSH 堡垒机做一次弱口令审计"
+  - "帮我写一个 Hydra 命令对 CTF 的 HTTP 登录表单做密码喷洒"
 ---
 
 # THC Hydra

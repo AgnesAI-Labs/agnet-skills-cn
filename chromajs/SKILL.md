@@ -21,13 +21,12 @@ tags:
 examples:
   - Use chromajs for this task
   - Help me apply chromajs to my current project
-name_zh: 颜色
+name_zh: "chroma.js 颜色工具"
 description_zh: >-
-  使用 chroma.js 操作颜色 —
-  在颜色空间（RGB、HSL、LAB、LCH）之间进行转换、生成调色板和比例、混合颜色、检查对比度以及构建可访问的颜色系统。当任务涉及创建调色板、主题、可访问性检查或数据可视化色标时使用。
+  用 chroma.js 在不同颜色空间之间转换、生成调色板和色阶、混合颜色并检查 WCAG 对比度，适合主题配色和无障碍设计。
 examples_zh:
-  - 使用 chromajs 执行此任务
-  - 帮助我将 chromajs 应用到我当前的项目中
+  - "用 chroma.js 生成一套从浅到深的品牌色阶"
+  - "检查这个灰色文字在白底上的对比度是否达到 AA 标准，并给出改进色值"
 ---
 
 # chroma.js

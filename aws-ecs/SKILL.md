@@ -22,14 +22,12 @@ tags:
 examples:
   - Use aws ecs for this task
   - Help me apply aws ecs to my current project
-name_zh: aws ecs
+name_zh: "Amazon ECS 容器编排"
 description_zh: >-
-  Amazon ECS 是 AWS 的托管容器编排器，可在 Fargate 或 EC2 上运行 Docker
-  容器。使用此技能创建集群、编写任务定义、在应用程序负载均衡器后面部署服务、回滚失败的部署、自动缩放、将映像推送到 ECR、运行一次性任务以及使用 ECS
-  Exec 打开 shell。当有人说“部署
+  使用 Amazon ECS 在 Fargate 或 EC2 上运行容器，涵盖创建集群、编写任务定义、ALB 后部署服务、失败回滚、自动扩缩容、ECR 推送与 ECS Exec。
 examples_zh:
-  - 使用 aws ecs 执行此任务
-  - 帮助我将 aws ecs 应用到我当前的项目
+  - "帮我把这个容器服务部署到 ECS Fargate 并挂上负载均衡器"
+  - "ECS 服务一直不稳定，帮我排查任务为什么反复停止"
 ---
 
 # AWS ECS

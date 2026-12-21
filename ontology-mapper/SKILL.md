@@ -24,13 +24,12 @@ tags:
 examples:
   - Use ontology mapper for this task
   - Help me apply ontology mapper to my current project
-name_zh: 本体映射器
+name_zh: "材料本体映射"
 description_zh: >-
-  将材料科学术语、晶体结构和样本描述映射到标准化本体类和属性 -
-  将自然语言概念解析为具有置信度分数的本体条目，将布拉维晶格类型、空间群和晶格常数转换为符合本体的注释，并从结构生成完整的样本元数据
+  将材料科学术语、晶体结构和样品描述映射到标准本体类与属性，翻译布拉维格子、空间群和晶格常数并给出置信度，支持 CMSO、ASMO 等注册本体。
 examples_zh:
-  - 使用本体映射器来完成此任务
-  - 帮助我将本体映射器应用到我当前的项目中
+  - "帮我把 FCC copper 这个描述映射成 CMSO 的本体类与属性标注。"
+  - "根据这个样品的晶格常数和空间群，生成一份机器可读的样品元数据。"
 ---
 
 # Ontology Mapper

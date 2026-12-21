@@ -18,11 +18,12 @@ tags:
 examples:
   - Use python background jobs for this task
   - Help me apply python background jobs to my current project
-name_zh: Python 后台任务
-description_zh: 提供任务队列、Worker 与事件驱动等 Python 后台任务模式，实现耗时操作异步解耦。
+name_zh: "Python 后台任务"
+description_zh: >-
+  介绍 Python 后台任务设计模式，涵盖任务队列、worker、幂等性、任务状态机与至少一次投递，用于把耗时或不可靠的操作从请求响应周期中解耦。
 examples_zh:
-  - 在当前任务中使用 Python 后台任务模式
-  - 帮我将 Python 后台任务模式应用到当前项目中
+  - "这个导出报表接口太慢了，帮我改成 Celery 后台任务并立即返回任务 ID"
+  - "帮我设计一个幂等的后台任务状态机，处理任务重试和失败"
 ---
 
 # Python Background Jobs & Task Queues

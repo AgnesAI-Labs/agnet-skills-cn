@@ -20,14 +20,12 @@ tags:
 examples:
   - Use fluentd for this task
   - Help me apply fluentd to my current project
-name_zh: 流利
+name_zh: "Fluentd 日志采集"
 description_zh: >-
-  配置 Fluentd
-  以实现跨分布式系统的统一日志收集、路由、过滤和转发。当用户需要聚合来自多个源的日志、使用过滤器转换日志数据、将日志路由到不同的目的地或将 Fluentd
-  设置为 Kubernetes 日志收集器时使用。
+  配置 Fluentd 作为统一日志采集层，从应用、容器和基础设施收集、解析、过滤、转换并转发日志到多种后端，涵盖插件配置、多路路由、缓冲策略和 Kubernetes DaemonSet 部署。
 examples_zh:
-  - 使用 fluidd 执行此任务
-  - 帮助我将 Fluentd 应用到我当前的项目中
+  - "帮我写一份 Fluentd 配置，把 Nginx 日志过滤后分别发到 Elasticsearch 和 S3"
+  - "在 Kubernetes 里用 DaemonSet 部署 Fluentd 收集所有节点日志"
 ---
 
 # Fluentd

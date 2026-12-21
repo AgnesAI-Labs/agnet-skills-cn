@@ -18,11 +18,12 @@ tags:
 examples:
   - Use zero hallucination coder for this task
   - Help me apply zero hallucination coder to my current project
-name_zh: 零幻觉编码
-description_zh: 面向高风险或多文件核心开发，执行讨论、测绘、拆解、实现与核验闭环，确保导入与 API 真实存在。
+name_zh: "零幻觉严谨编码"
+description_zh: >-
+  面向高风险或多文件编码任务（认证、数据库、迁移等）的严谨编码流程，依次执行讨论、梳理、分解、实现与验证，逐一核对每个导入和 API 真实存在，避免编造不存在的接口。不适用于简单修改。
 examples_zh:
-  - 使用零幻觉编码处理此任务
-  - 帮我将零幻觉编码应用到当前项目中
+  - "这次要做数据库迁移和权限改造，请按零幻觉流程先梳理代码再动手，别编造 API"
+  - "帮我重构认证模块，涉及多个文件，请严格核对每个导入和函数是否真实存在"
 ---
 
 # Zero-Hallucination Coder

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use stirling pdf for this task
   - Help me apply stirling pdf to my current project
-name_zh: 斯特林 pdf
+name_zh: "Stirling PDF 文档处理"
 description_zh: >-
-  Stirling PDF 是一个自托管 Web 应用程序，具有 HTTP API，可在您自己的服务器上合并、分割、压缩、转换、OCR、水印和密码保护 PDF
-  文件。当用户要求使用 Docker 部署 Stirling PDF、使用环境变量或 settings.yml
-  配置它、从curl或Python调用Stirling PDF API、批处理时使用
+  Stirling PDF 是自托管的 PDF 工具集，提供网页界面和 HTTP API，可在自有服务器上合并、拆分、压缩、转换、OCR、加水印和加密 PDF，支持 Docker 部署、环境变量配置以及通过 curl 或 Python 批量处理。
 examples_zh:
-  - 使用斯特林 pdf 执行此任务
-  - 帮助我将斯特林 pdf 应用到我当前的项目中
+  - "用 Docker 部署 Stirling PDF，并合并这批发票后加密"
+  - "帮我把文件夹里的扫描件批量 OCR 并压缩，调用 Stirling PDF 的 API"
 ---
 
 # Stirling PDF — Self-hosted PDF processing with an HTTP API

@@ -18,13 +18,12 @@ tags:
 examples:
   - Use threejs asset pipeline for this task
   - Help me apply threejs asset pipeline to my current project
-name_zh: Three.js 资产
+name_zh: "Three.js 资产优化"
 description_zh: >-
-  使用 gltf-transform 压缩与校验 Three.js 的 glTF 模型，涵盖 Draco/meshopt 量化、KTX2/WebP 纹理及
-  React gltfjsx。
+  使用 gltf-transform 压缩和优化 three.js 的 glTF 资产，包括检查与校验、Draco、meshopt 和量化、KTX2、WebP、AVIF 纹理压缩、对应加载器配置以及 React 的 gltfjsx。
 examples_zh:
-  - 使用 Three.js 资产管线完成此任务
-  - 帮我将 Three.js 资产管线应用到当前项目中
+  - "帮我把这个 3D 模型用 gltf-transform 压缩，开启 Draco 和 WebP 纹理"
+  - "优化这个 glb 文件前先 inspect 一下，看看体积主要花在哪"
 ---
 
 # Three.js Asset Pipeline

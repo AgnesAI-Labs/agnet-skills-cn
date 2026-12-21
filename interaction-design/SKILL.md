@@ -16,11 +16,12 @@ tags:
 examples:
   - Use interaction design for this task
   - Help me apply interaction design to my current project
-name_zh: 交互与动效设计
-description_zh: 设计与实现微交互、动效过渡、加载状态与用户反馈模式，打磨流畅直观的界面体验。
+name_zh: "交互与动效设计"
+description_zh: >-
+  设计和实现微交互、动效、状态过渡与用户反馈模式，用于打磨界面交互、实现加载状态和骨架屏、手势交互及滚动触发动画。
 examples_zh:
-  - 在当前任务中使用交互与动效设计
-  - 帮我将交互与动效设计应用到当前项目中
+  - "给登录按钮加上点击反馈和加载状态"
+  - "为页面切换设计平滑的过渡动效"
 ---
 
 # Interaction Design

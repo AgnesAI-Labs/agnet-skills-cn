@@ -20,14 +20,12 @@ tags:
 examples:
   - Use qwik for this task
   - Help me apply qwik to my current project
-name_zh: qwik
+name_zh: "Qwik 可恢复 Web 框架"
 description_zh: >-
-  Qwik 是一个可恢复的 Web 框架，通过消除水合作用来提供即时加载应用程序。构建 Qwik City
-  应用程序时使用：组件、信号、routeLoader$、routeAction$ 表单、布局、中间件、部署适配器，或在 Qwik 1.x 和 2.0
-  候选版本之间做出决定。
+  Qwik 通过将应用状态序列化进 HTML 消除 hydration 实现即时加载，本技能覆盖 Qwik City 组件、signals、routeLoader$、表单 Action、布局、中间件与部署适配器。
 examples_zh:
-  - 使用 qwik 执行此任务
-  - 帮助我将 qwik 应用到我当前的项目中
+  - "用 Qwik City 建一个带 routeLoader$ 数据加载的商品列表页"
+  - "这个 Qwik 项目要部署到 Cloudflare Pages，怎么配置适配器"
 ---
 
 # Qwik

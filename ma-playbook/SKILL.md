@@ -15,11 +15,12 @@ tags:
 examples:
   - Use ma playbook for this task
   - Help me apply ma playbook to my current project
-name_zh: 并购与退出剧本
-description_zh: 指导公司收购或出售全流程：尽职调查、估值测算、交易条款谈判及投后业务整合。
+name_zh: "并购与退出策略"
+description_zh: >-
+  覆盖收购公司与被收购双方的并购流程，包括尽职调查、估值方法、交易条款、LOI 与 earnout，以及投后整合框架。
 examples_zh:
-  - 使用并购与退出剧本完成此任务
-  - 帮我梳理当前项目的并购尽调、估值或整合方案
+  - "我们在考虑收购一家小公司，帮我列一份尽职调查清单"
+  - "准备卖掉公司，评估一下出售前的准备和谈判要点"
 ---
 
 # M&A Playbook

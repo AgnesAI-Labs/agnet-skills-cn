@@ -16,11 +16,12 @@ tags:
 examples:
   - Use launch strategy for this task
   - Help me apply launch strategy to my current project
-name_zh: 产品发布策略
-description_zh: 规划产品或功能发布、Product Hunt 冲榜、内测或候补名单活动，评估就绪度并制定分渠道计划。
+name_zh: "产品发布策略"
+description_zh: >-
+  为产品或功能发布制定分阶段计划，按渠道给出就绪度评分和行动清单，适合上线前夕、Product Hunt 发布日、Beta 测试或候补名单等场景。
 examples_zh:
-  - 使用产品发布策略处理此任务
-  - 帮我将产品发布策略应用到当前项目中
+  - "下周要在 Product Hunt 上线，帮我做一个发布计划和预热节奏"
+  - "这个新功能快上线了，给我评估一下发布准备度并列出各渠道动作"
 ---
 
 # Launch Strategy

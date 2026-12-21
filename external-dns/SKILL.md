@@ -22,14 +22,12 @@ tags:
 examples:
   - Use external dns for this task
   - Help me apply external dns to my current project
-name_zh: 外部 dns
+name_zh: "ExternalDNS 域名同步"
 description_zh: >-
-  ExternalDNS 自动为 Route 53、Cloud DNS 和 Cloudflare 等提供商中的 Kubernetes
-  服务、Ingress、网关 API 路由和 Istio 资源创建和更新 DNS 记录。当有人要求“自动将主机名指向我的 Kubernetes 服务”、“使用
-  Helm 安装外部 dns”、“将 Ingress 主机同步到 Route 53 或 Cloudfl 时使用
+  在 Kubernetes 集群中部署 ExternalDNS，根据 Service、Ingress、Gateway API 等资源自动在 Route 53、Cloud DNS、Cloudflare 中创建和更新 DNS 记录。
 examples_zh:
-  - 使用外部 dns 执行此任务
-  - 帮助我将外部dns应用到我当前的项目中
+  - "用 Helm 安装 external-dns，把 Ingress 的主机名自动同步到 Route 53"
+  - "升级后 external-dns 不再创建记录，帮我排查权限和注解前缀"
 ---
 
 # ExternalDNS

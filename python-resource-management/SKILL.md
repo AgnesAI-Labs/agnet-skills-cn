@@ -17,11 +17,12 @@ tags:
 examples:
   - Use python resource management for this task
   - Help me apply python resource management to my current project
-name_zh: Python 资源管理
-description_zh: 基于上下文管理器与资源清理模式管理 Python 连接、文件句柄及有状态的流式响应。
+name_zh: "Python 资源管理"
+description_zh: >-
+  使用上下文管理器确定性地释放数据库连接、文件句柄和网络套接字，涵盖同步与异步上下文管理器、@contextmanager 装饰器以及异常时的无条件清理。
 examples_zh:
-  - 在当前任务中使用 Python 资源管理
-  - 帮我将 Python 资源管理应用到当前项目中
+  - "帮我把这个数据库连接改成上下文管理器，确保异常时也会释放"
+  - "写一个异步上下文管理器来管理网络套接字，并处理嵌套清理"
 ---
 
 # Python Resource Management

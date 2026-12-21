@@ -17,11 +17,12 @@ tags:
 examples:
   - Use api design principles for this task
   - Help me apply api design principles to my current project
-name_zh: API 设计原则
-description_zh: 掌握 REST 与 GraphQL API 设计原则，构建直观、可扩展且易维护的 API 规范。
+name_zh: "API 设计原则"
+description_zh: >-
+  讲解 REST 与 GraphQL API 的设计原则，涵盖资源建模、HTTP 方法语义、版本策略与常见陷阱，适用于新 API 设计、规范评审和团队标准制定。
 examples_zh:
-  - 使用 API 设计原则处理此任务
-  - 帮我将 API 设计原则应用到当前项目
+  - "帮我评审一下这个订单服务的 REST API 设计，看看资源命名和状态码有没有问题"
+  - "我要给团队定一套 GraphQL API 设计规范，先列出核心原则和示例"
 ---
 
 # API Design Principles

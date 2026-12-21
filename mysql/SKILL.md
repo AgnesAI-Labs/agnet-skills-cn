@@ -23,11 +23,12 @@ tags:
 examples:
   - Use mysql for this task
   - Help me apply mysql to my current project
-name_zh: MySQL 数据库
-description_zh: 开源关系型数据库 MySQL 使用指南，涵盖安装部署、表结构与索引设计、SQL 查询、主从复制、备份及 Node.js/Python 连接。
+name_zh: "MySQL 数据库管理"
+description_zh: >-
+  MySQL 开源关系数据库的安装与使用指南，涵盖 CLI 基础、模式设计与索引策略、Node.js 和 Python 客户端、主从复制、备份维护以及 LTS 版本选择。
 examples_zh:
-  - 使用 MySQL 完成此任务
-  - 帮我将 MySQL 应用到当前项目中
+  - "帮我在 Ubuntu 上安装 MySQL 9.7 LTS，并建一个带索引的订单表"
+  - "用 Node.js 的 mysql2 连接 MySQL，配置主从复制并做定时备份"
 ---
 
 # MySQL

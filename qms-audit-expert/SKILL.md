@@ -17,11 +17,12 @@ tags:
 examples:
   - Use qms audit expert for this task
   - Help me apply qms audit expert to my current project
-name_zh: ISO 13485 审核
-description_zh: 用于 ISO 13485 内审与外审准备，包含年度审核方案规划、现场审核执行、发现项分级及审核排期优化。
+name_zh: "ISO 13485 内部审核"
+description_zh: >-
+  面向医疗器械 ISO 13485 质量管理体系的内部审核方法，涵盖年度审核计划、按风险确定审核频次、按条款确定范围、审核执行与证据收集、不符合项分级和外部审核准备。
 examples_zh:
-  - 使用 ISO 13485 审核完成此任务
-  - 帮我将 ISO 13485 审核应用到当前项目
+  - "帮我制定明年的 ISO 13485 内部审核计划，按风险等级安排频次"
+  - "按 8.5 条款列出这次内审的提问清单和不合格项分级标准"
 ---
 
 # QMS Audit Expert

@@ -24,11 +24,12 @@ tags:
 examples:
   - Use nvm for this task
   - Help me apply nvm to my current project
-name_zh: NVM 版本管理
-description_zh: Node.js 版本管理工具，可在用户目录并行安装多个 Node 版本，通过 .nvmrc 或命令行按项目或会话随时切换。
+name_zh: "nvm Node 版本管理"
+description_zh: >-
+  nvm 通过 shell 脚本在用户目录并排安装多个 Node.js 版本并按会话或项目切换，支持 .nvmrc 锁定版本、升级 LTS 并保留全局 npm 包。
 examples_zh:
-  - 使用 NVM 处理此任务
-  - 帮我将 NVM 应用到当前项目中
+  - "打开这个老项目时自动切到 .nvmrc 里指定的 Node 版本。"
+  - "把本机的 Node 升到最新 LTS，同时保留之前全局装的 npm 工具。"
 ---
 
 # nvm — install and switch Node.js versions per project

@@ -25,14 +25,12 @@ tags:
 examples:
   - Use typescript for this task
   - Help me apply typescript to my current project
-name_zh: 打字稿
+name_zh: "TypeScript 项目配置"
 description_zh: >-
-  设置和修复 TypeScript 项目：为 Node.js 服务、npm 库或捆绑的 Web 应用程序选择 tsconfig.json 设置，在 CI
-  中运行类型检查，并用编译器可以验证的类型替换“any”和不安全的强制转换。当有人要求“设置 TypeScript”、“修复此 tsconfig”、“修复
-  TypeScript 错误”、“升级到 TypeScript 6 或 7”时使用
+  配置和修复 TypeScript 项目，包括为 Node.js 服务、npm 库或打包 Web 应用选择 tsconfig 设置、在 CI 中做类型检查、用可验证的类型替换 any 与不安全断言，并涵盖 TypeScript 6.0 与 7.0 的默认值变化。
 examples_zh:
-  - 使用打字稿执行此任务
-  - 帮助我将打字稿应用到我当前的项目中
+  - "帮我给这个 Node.js 服务配一份严格的 tsconfig.json 并加上 CI 类型检查"
+  - "项目从 TypeScript 5.9 升级到 7.0 后编译报了一堆错，帮我修一下"
 ---
 
 # TypeScript — Configure, Type-Check and Migrate

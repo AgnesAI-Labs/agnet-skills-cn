@@ -22,11 +22,12 @@ tags:
 examples:
   - Use team composition patterns for this task
   - Help me apply team composition patterns to my current project
-name_zh: Agent 团队编组
-description_zh: 结合规模估算与预设配置设计最优 Agent 团队编组，按评审、开发或调试场景匹配角色与工具。
+name_zh: "智能体团队编组"
+description_zh: >-
+  为多智能体协作设计团队编组方案，包括规模启发式、评审、调试、功能、研究等预设团队、子代理类型选择及显示模式配置。
 examples_zh:
-  - 使用 Agent 团队编组处理此任务
-  - 帮我将 Agent 团队编组应用到当前项目
+  - "这次代码改动需要多维评审，帮我编组一个评审团队"
+  - "给一个安全审计任务设计合适的智能体团队和角色分工"
 ---
 
 # Team Composition Patterns

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use marketing demand acquisition for this task
   - Help me apply marketing demand acquisition to my current project
-name_zh: 需求生成与获客
-description_zh: 规划需求生成、Google/LinkedIn/Meta 付费获客与预算分配，测算分渠道 CAC 与 MQL 转 SQL 流程。
+name_zh: "需求生成与付费获客"
+description_zh: >-
+  规划需求生成、Google、LinkedIn 和 Meta 付费获客及营销预算，计算混合及各渠道 CAC，并设计 MQL 到 SQL 的交接流程。
 examples_zh:
-  - 使用需求生成与获客处理此任务
-  - 帮我将需求生成与获客应用到当前项目中
+  - "帮我规划下个月 Google 和 LinkedIn 的付费获客预算分配"
+  - "算一下各渠道的 CAC 和 MQL 到 SQL 转化率"
 ---
 
 # Marketing Demand & Acquisition

@@ -14,11 +14,12 @@ tags:
 examples:
   - Use migrate for this task
   - Help me apply migrate to my current project
-name_zh: 测试框架迁移
-description_zh: 将现有 Cypress 或 Selenium 测试用例迁移转换为 Playwright 测试。
+name_zh: "测试迁移到 Playwright"
+description_zh: >-
+  将 Cypress 或 Selenium 测试套件逐个文件迁移到 Playwright，包括定位器升级、自定义命令转换和迁移后验证。
 examples_zh:
-  - 对当前任务使用测试框架迁移
-  - 帮我在当前项目中迁移测试框架
+  - "把我们的 Cypress 测试套件迁移到 Playwright"
+  - "把这个 Selenium 测试文件转换成 Playwright 并升级定位器"
 ---
 
 # Migrate to Playwright

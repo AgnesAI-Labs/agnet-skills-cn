@@ -20,11 +20,12 @@ tags:
 examples:
   - Use systems thinking for this task
   - Help me apply systems thinking to my current project
-name_zh: 系统思考
-description_zh: 将系统思维应用于业务问题 - 识别约束、了解反馈循环、预测二阶效应并改进流程。使用场合：诊断业务流程中断的原因、优化操作、了解复杂的系统行为。
+name_zh: "系统思考"
+description_zh: >-
+  将系统思考框架应用于商业问题，包括识别瓶颈约束、分析反馈回路、预判二阶效应、自动化悖论与韧性权衡，用于诊断流程故障和优化运营。
 examples_zh:
-  - 使用系统思维来完成此任务
-  - 帮助我将系统思维应用到我当前的项目中
+  - "我们公司的审批流程总是卡住，用约束理论分析瓶颈在哪"
+  - "帮我画出这个双边市场的反馈回路并预测改动的二阶影响"
 ---
 
 # Systems Thinking

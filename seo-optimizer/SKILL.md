@@ -17,11 +17,12 @@ tags:
 examples:
   - Use seo optimizer for this task
   - Help me apply seo optimizer to my current project
-name_zh: SEO内容优化
-description_zh: 通过关键词分析、可读性评分、Meta描述撰写与竞品对比全面提升内容搜索排名。
+name_zh: "SEO 内容优化"
+description_zh: >-
+  从关键词布局、标题层级、可读性评分、元描述和竞品对比等维度分析并优化网页内容，给出可执行的 SEO 改进建议和综合评分。
 examples_zh:
-  - 使用SEO内容优化完成此任务
-  - 帮我将SEO内容优化应用到当前项目中
+  - "优化这篇博客的关键词密度、标题层级和元描述"
+  - "分析这个落地页的 SEO 问题，并和竞品对比一下还差什么"
 ---
 
 # SEO Content Optimizer

@@ -22,12 +22,12 @@ tags:
 examples:
   - Use evaluating llms harness for this task
   - Help me apply evaluating llms harness to my current project
-name_zh: LLM学术基准评测
+name_zh: "lm-evaluation-harness 基准评测"
 description_zh: >-
-  在MMLU、HumanEval、GSM8K等60+学术基准上评测大语言模型质量，被EleutherAI与HuggingFace广泛采用，支持vLLM与API。
+  使用 EleutherAI 的 lm-evaluation-harness 在 MMLU、HumanEval、GSM8K、TruthfulQA 等 60 多个学术基准上评测大模型，支持 HuggingFace、vLLM 和 API 模型，用于对比模型质量、跟踪训练进展和报告学术结果。
 examples_zh:
-  - 在这个任务中使用 lm-evaluation-harness
-  - 帮我将 lm-evaluation-harness 应用到当前项目中
+  - "用 lm-evaluation-harness 给 Qwen 7B 跑 MMLU 和 GSM8K 基准"
+  - "帮我用 vLLM 加速评测这个微调后的模型，和基座模型做个对比"
 ---
 
 # lm-evaluation-harness - LLM Benchmarking

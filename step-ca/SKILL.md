@@ -21,13 +21,12 @@ tags:
 examples:
   - Use step ca for this task
   - Help me apply step ca to my current project
-name_zh: 步进卡
+name_zh: "step-ca 私有证书颁发"
 description_zh: >-
-  使用 Smallstep 的 step-ca 运行私有证书颁发机构，为内部服务颁发短期 TLS 证书。当用户要求颁发内部 TLS 证书、在服务之间设置
-  mTLS、创建私有 PKI 或内部 CA、自动续订证书或将 ACME 客户端指向私有 CA 时使用。
+  使用 Smallstep 的 step-ca 运行私有证书颁发机构，为内部服务签发短有效期 TLS 证书，支持 mTLS、自动续期与吊销，并可通过 step 命令行或 ACME 客户端接入，相当于内网的 Let's Encrypt。
 examples_zh:
-  - 使用步骤 ca 执行此任务
-  - 帮助我将步骤 ca 应用到我当前的项目中
+  - "帮我用 step-ca 搭一个团队内部 CA，给内网服务签发 TLS 证书"
+  - "给这两个微服务配置基于 step-ca 的 mTLS 和证书自动续期"
 ---
 
 # step-ca (Smallstep)

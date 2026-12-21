@@ -20,13 +20,12 @@ tags:
 examples:
   - Use aws cli for this task
   - Help me apply aws cli to my current project
-name_zh: AWS cli
+name_zh: "AWS CLI 管理"
 description_zh: >-
-  AWS 命令行界面 (v2) 从终端管理 Amazon Web Services。当用户需要运行 S3、EC2、Lambda、CloudWatch、IAM
-  或其他 AWS 命令​​、使用 SSO 或短期凭证登录、编写 AWS 自动化脚本或调试“aws”命令及其输出时使用。
+  使用 AWS CLI v2 在终端管理 S3、EC2、Lambda、CloudWatch、IAM 等 AWS 服务，支持 SSO 登录、短期凭证、自动化脚本编写与命令排错。
 examples_zh:
-  - 使用 aws cli 执行此任务
-  - 帮助我将 aws cli 应用到我当前的项目
+  - "帮我列出生产环境所有正在运行的 EC2 实例和它们的 IP"
+  - "写个 AWS CLI 脚本把本地目录增量同步到 S3 并排除日志文件"
 ---
 
 # AWS CLI

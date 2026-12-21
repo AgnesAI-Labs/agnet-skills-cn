@@ -21,11 +21,12 @@ tags:
 examples:
   - Use loki for this task
   - Help me apply loki to my current project
-name_zh: Loki 日志聚合
-description_zh: Grafana 开源水平扩展日志聚合系统，仅索引元数据标签以降低存储成本，支持 Docker 日志采集与 LogQL 查询。
+name_zh: "Grafana Loki 日志聚合"
+description_zh: >-
+  使用 Grafana Labs 的水平扩展日志聚合系统 Loki，部署单节点 Docker 环境、用 Grafana Alloy 采集日志、编写 LogQL 查询并接入 Grafana。
 examples_zh:
-  - 使用 Loki 完成此任务
-  - 帮我将 Loki 应用到当前项目中
+  - "用 Docker Compose 搭一套 Loki 和 Alloy，把容器日志收进来"
+  - "帮我写一条 LogQL 查询，找出报错最多的服务"
 ---
 
 # Loki

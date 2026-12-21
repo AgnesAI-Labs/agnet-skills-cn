@@ -26,14 +26,12 @@ tags:
 examples:
   - Use airflow for this task
   - Help me apply airflow to my current project
-name_zh: 气流
+name_zh: "Apache Airflow 工作流编排"
 description_zh: >-
-  Apache Airflow 是一个用于以 Python DAG 形式编写、调度和监控工作流程的平台。当用户想要编写 DAG、安排 ETL 或数据管道、使用
-  TaskFlow API、添加连接和变量、在本地或使用 Docker Compose 运行 Airflow，或者将 DAG 从 Airflow 2 升级到
-  Airflow 3 时使用。
+  Apache Airflow 是用 Python DAG 编写、调度和监控工作流的平台，本技能基于 Airflow 3.x 覆盖本地与 Docker 部署、TaskFlow API、动态任务映射、Provider 操作符以及常见版本差异。
 examples_zh:
-  - 使用气流执行此任务
-  - 帮助我将气流应用到我当前的项目中
+  - "用 Airflow 3 写一个带动态任务映射的 DAG，把每日日志文件逐个处理"
+  - "帮我在本地用 Docker Compose 启动 Airflow 3 并配置一个 Postgres 查询任务"
 ---
 
 # Airflow

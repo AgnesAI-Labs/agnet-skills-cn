@@ -16,11 +16,12 @@ tags:
 examples:
   - Use incident response for this task
   - Help me apply incident response to my current project
-name_zh: 安全事件响应
-description_zh: 按 NIST SP 800-61 处理疑似安全入侵：分诊定级、升级上报与取证留存。
+name_zh: "安全事件响应"
+description_zh: >-
+  按 NIST SP 800-61 处理疑似安全入侵，包括初步分诊、SEV1 到 SEV4 分级、升级路径、取证证据收集和监管通报义务，适用于怀疑被黑、发现异常活动或密钥泄露的场景。
 examples_zh:
-  - 对当前任务启动安全事件响应
-  - 帮我在当前项目中应用安全事件响应
+  - "我们怀疑数据库被入侵了，帮我按 NIST 流程做初步分诊和分级"
+  - "发现一个 API 密钥泄露，需要收集取证证据并判断要通知谁"
 ---
 
 # Incident Response

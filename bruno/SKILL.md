@@ -21,13 +21,12 @@ tags:
 examples:
   - Use bruno for this task
   - Help me apply bruno to my current project
-name_zh: 布鲁诺
+name_zh: "Bruno API 测试"
 description_zh: >-
-  使用 Bruno 测试和调试 API，Bruno 是开源 API 客户端，可将集合作为纯文件保存在 Git 存储库中。当用户要求创建 API
-  请求、组织集合、编写测试脚本、使用环境和变量、使用 bru CLI 从终端或 CI 运行集合或协作处理存储在 Git 中的 API 工作流时使用。
+  Bruno 是开源 API 客户端，把接口集合以纯文本文件保存在 Git 仓库中，支持创建请求、编写测试脚本、管理环境和变量，并可用 bru CLI 在终端或 CI 中运行集合。
 examples_zh:
-  - 使用 bruno 执行此任务
-  - 帮助我将 bruno 应用到我当前的项目中
+  - "用 Bruno 新建一个带 Bearer Token 的订单查询请求，并加上断言脚本"
+  - "帮我在 GitHub Actions 里用 bru CLI 跑 Bruno 集合测试 staging 环境"
 ---
 
 # Bruno — Git-Friendly API Client

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use gcloud for this task
   - Help me apply gcloud to my current project
-name_zh: gcloud
+name_zh: "Google Cloud CLI 管理"
 description_zh: >-
-  Google Cloud CLI (gcloud) 从终端管理 Google Cloud 资源。当用户要求创建虚拟机、上传到存储桶、部署 Cloud Run
-  功能、授予 IAM 角色、创建 GKE 集群或切换 GCP 项目，或者需要用于计算引擎、Cloud Storage、IAM、Cloud SQL 或
-  Pub/Sub 的 gcloud 命令时使用。
+  通过 gcloud 命令行管理 Google Cloud 资源，包括创建虚拟机、上传存储桶、部署 Cloud Run 函数、授予 IAM 角色、创建 GKE 集群和切换项目。
 examples_zh:
-  - 使用 gcloud 执行此任务
-  - 帮助我将 gcloud 应用到我当前的项目中
+  - "列出 staging 项目里正在运行的虚拟机及它们的 IP 地址"
+  - "给应用授予导出存储桶的读取权限，不要下载密钥文件"
 ---
 
 # Google Cloud CLI

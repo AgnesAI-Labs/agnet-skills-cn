@@ -19,11 +19,12 @@ tags:
 examples:
   - Use mantine for this task
   - Help me apply mantine to my current project
-name_zh: Mantine UI
-description_zh: 使用 Mantine React 组件库定制主题、实现带校验的表单、通知提示及基于 Hooks 的响应式页面布局。
+name_zh: "Mantine UI 组件库"
+description_zh: >-
+  使用 TypeScript 编写的 Mantine React 组件库构建应用，涵盖 120 多个组件、70 多个 hooks、主题定制、表单校验、通知和响应式布局，面向 Mantine 9。
 examples_zh:
-  - 使用 Mantine 完成此任务
-  - 帮我将 Mantine 应用到当前项目中
+  - "在 Vite 项目里接入 Mantine 并加一个深色模式切换"
+  - "用 Mantine 的 useForm 写一个带校验的注册表单"
 ---
 
 # Mantine — Full-Featured React Component Library

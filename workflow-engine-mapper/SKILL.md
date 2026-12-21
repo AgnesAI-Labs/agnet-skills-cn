@@ -18,13 +18,12 @@ tags:
 examples:
   - Use workflow engine mapper for this task
   - Help me apply workflow engine mapper to my current project
-name_zh: 工作流引擎映射器
+name_zh: "工作流引擎选型映射"
 description_zh: >-
-  将计算材料任务映射到工作流引擎上，例如atomate2、jobflow、AiiDA、pyiron
-  或简单的一次性脚本。在决定如何构建可重复的活动、DAG、重启策略、来源记录、存储布局或从临时脚本到托管工作流程的迁移路径时使用。
+  将计算材料学任务映射到 atomate2、jobflow、AiiDA、pyiron 或一次性脚本等工作流引擎，帮助确定可复现实验的组织方式、DAG、重启策略和来源记录。
 examples_zh:
-  - 使用工作流引擎映射器执行此任务
-  - 帮助我将工作流引擎映射器应用到我当前的项目中
+  - "这批第一性原理计算任务该用 atomate2 还是 AiiDA，帮我选型"
+  - "把零散的 VASP 脚本整理成可复现的工作流和 DAG 结构"
 ---
 
 # Workflow Engine Mapper

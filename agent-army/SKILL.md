@@ -21,11 +21,12 @@ tags:
 examples:
   - Use agent army for this task
   - Help me apply agent army to my current project
-name_zh: 双层智能体军团
-description_zh: 部署双层并行智能体架构应对大型重构、多文件迁移与全库审计，支持自定义算力档位按层编排 Opus/Sonnet/Haiku 协同。
+name_zh: "双层智能体军团"
+description_zh: >-
+  部署两层并行智能体层级结构处理大型可并行任务，如大规模重构、多文件迁移和全代码库审计。顶层指挥官负责侦察、组队与验收，用户可选算力档位决定各层 Opus/Sonnet/Haiku 模型配比，每个一级智能体拥有独立完整上下文窗口。
 examples_zh:
-  - 使用双层智能体军团完成此任务
-  - 帮我将双层智能体军团应用到当前项目中
+  - "用智能体军团把整个仓库的旧 API 调用批量迁移到新接口"
+  - "对这套代码库做一次全面审计，按最高算力档位并行展开"
 ---
 
 # Agent Army

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use llava for this task
   - Help me apply llava to my current project
-name_zh: LLaVA 多模态助手
-description_zh: 结合 CLIP 视觉编码器与 Vicuna/LLaMA 的大语言视觉助手，支持多轮图像对话与视觉指令微调。
+name_zh: "LLaVA 视觉对话"
+description_zh: >-
+  LLaVA 是开源的视觉语言模型，结合 CLIP 视觉编码器与 Vicuna/LLaMA 语言模型，支持多轮图像对话、视觉问答、图像描述和文档理解，适合构建多模态聊天机器人和图像分析应用。
 examples_zh:
-  - 使用 LLaVA 完成此任务
-  - 帮我将 LLaVA 应用到当前项目中
+  - "用 LLaVA 7B 做一个能多轮聊天的图片理解助手，帮我描述这张产品图"
+  - "用 LLaVA 识别这张收据里的金额和日期并整理成结构化数据"
 ---
 
 # LLaVA - Large Language and Vision Assistant

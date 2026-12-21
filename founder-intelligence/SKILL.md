@@ -17,11 +17,12 @@ tags:
 examples:
   - Use founder intelligence for this task
   - Help me apply founder intelligence to my current project
-name_zh: 创始人决策智库
-description_zh: 针对战略决策、权衡与约束提供高判断力商业建议，通过创始人与操盘手视角给出具体行动方案。
+name_zh: "创始人决策顾问"
+description_zh: >-
+  针对真实的战略决策、取舍或约束，用特定创始人和操盘手的视角给出有明确立场的建议，输出核心取舍、最大假设和第一步行动，而不是泛泛的创业鸡汤。
 examples_zh:
-  - 请使用创始人决策智库完成此任务
-  - 帮我将创始人决策智库应用到当前项目中
+  - "我们在纠结要不要涨价 30%，帮我从创始人视角分析利弊"
+  - "现在该先做产品深度还是先拓渠道，给我一个明确建议"
 ---
 
 # Founder Intelligence

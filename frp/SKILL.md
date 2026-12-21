@@ -23,14 +23,12 @@ tags:
 examples:
   - Use frp for this task
   - Help me apply frp to my current project
-name_zh: 玻璃钢
+name_zh: "frp 内网穿透"
 description_zh: >-
-  frp 是一种反向代理，可让您通过具有公共 IP 的服务器发布在 NAT
-  或防火墙后面运行的服务。服务器（frps）和客户端（frpc）在TOML中配置。使用此技能从您自己的计算机公开本地 Web 应用程序、SSH 或任何
-  TCP/UDP 端口，使用令牌和 TLS 保护隧道，并检查 das 上的代理状态
+  通过公网服务器上的 frps 与内网客户端 frpc 暴露 NAT 或防火墙后的服务，支持 TCP、UDP、HTTP 等代理、token 与 TLS 加密及状态面板。
 examples_zh:
-  - 使用 frp 执行此任务
-  - 帮我将frp应用到我当前的项目中
+  - "帮我把本地 3000 端口的开发站点通过 frp 临时暴露给客户看"
+  - "写一份 frps 和 frpc 的 TOML 配置，让我能从外网 SSH 回家里的服务器"
 ---
 
 # frp — self-hosted reverse proxy for services behind NAT

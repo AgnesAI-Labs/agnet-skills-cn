@@ -17,11 +17,12 @@ tags:
 examples:
   - Use senior secops for this task
   - Help me apply senior secops to my current project
-name_zh: 资深安全运维
-description_zh: 排查应用安全问题：安全评审、CVE 修复、密钥与认证加固及 SOC 2/GDPR 等合规检查。
+name_zh: "安全运维与合规审计"
+description_zh: >-
+  面向应用安全运维的全套工具与流程，涵盖安全代码扫描、漏洞评估与 CVE 修复、密钥和认证加固，并对照 SOC 2、PCI-DSS、HIPAA、GDPR 开展合规检查。
 examples_zh:
-  - 对当前任务调用资深安全运维
-  - 帮我在当前项目中加强安全运维
+  - "帮我扫描代码里的硬编码密钥和 SQL 注入风险并给出修复方案"
+  - "我们要准备 SOC 2 审计，检查一下应用还缺哪些安全控制"
 ---
 
 # Senior SecOps Engineer

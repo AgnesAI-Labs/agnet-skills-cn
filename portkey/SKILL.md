@@ -21,14 +21,12 @@ tags:
 examples:
   - Use portkey for this task
   - Help me apply portkey to my current project
-name_zh: 端口钥匙
+name_zh: "Portkey AI 网关"
 description_zh: >-
-  Portkey 是一种位于应用程序和 LLM 提供商之间的 AI 网关，在 OpenAI 兼容 API
-  后面添加后备、负载平衡、重试、缓存、护栏和请求可观察性。当有人要求“在 OpenAI 和 Anthropic 之间添加后备”、“缓存 LLM
-  响应”、“负载平衡 LLM 提供商”、“记录 LLM 成本和延迟”或“se
+  Portkey 是位于应用与大语言模型供应商之间的 AI 网关，用统一的 OpenAI 兼容接口提供故障回退、负载均衡、重试、缓存、护栏和请求可观测性，支持 40 多家供应商的 250 多个模型。
 examples_zh:
-  - 使用端口密钥执行此任务
-  - 帮助我将 portkey 应用到我当前的项目中
+  - "帮我用 Portkey 在 OpenAI 和 Anthropic 之间配置故障回退，避免单点故障"
+  - "在 Portkey 里开启响应缓存并记录每次调用的大语言模型成本和延迟"
 ---
 
 # Portkey — AI Gateway for Production LLM Apps

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use reddit insights for this task
   - Help me apply reddit insights to my current project
-name_zh: Reddit 见解
+name_zh: "Reddit 洞察调研"
 description_zh: >-
-  在 Reddit 上进行语义搜索，以查找痛点、验证想法、发现利基市场并分析情绪。当用户要求研究 Reddit、查找有关某个主题的 Reddit 讨论、分析
-  Reddit 情绪、发现人们在 Reddit 上抱怨的内容、验证 Reddit 上的商业想法、查找子 Reddit 中的痛点或挖掘 Reddit
-  的问题时使用
+  通过 Reddit 官方 OAuth API 做语义检索，挖掘用户痛点、验证产品想法、发现细分市场机会并分析情绪，最后生成可执行的研究报告。
 examples_zh:
-  - 使用 reddit 见解来完成此任务
-  - 帮助我将 reddit 见解应用到我当前的项目中
+  - "帮我调研 Reddit 上关于远程团队协作工具的吐槽和痛点"
+  - "在 r/SaaS 里验证一下我这个记账产品有没有真实需求"
 ---
 
 # Reddit Insights

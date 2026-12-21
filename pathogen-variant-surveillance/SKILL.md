@@ -22,11 +22,12 @@ tags:
 examples:
   - Use pathogen variant surveillance for this task
   - Help me apply pathogen variant surveillance to my current project
-name_zh: 病原体变异监测
-description_zh: 查询 GenSpectrum LAPIS 公开数据，追踪病原体基因组谱系命名、每周序列占比与突变频率。
+name_zh: "病原体变异监测"
+description_zh: >-
+  查询 GenSpectrum LAPIS 公开数据开展病原体基因组监测，获取当前谱系命名、每周序列占比、报告延迟和突变频率描述。适用于 SARS-CoV-2、流感/H5N1、RSV、mpox、麻疹、登革热等变异监测与 Pango 谱系核验。
 examples_zh:
-  - 使用病原体变异监测能力完成此任务
-  - 帮我将病原体变异监测应用到当前项目中
+  - "查一下最近几周 SARS-CoV-2 各 Pango 谱系在提交序列中的占比"
+  - "核对一下 H5N1 当前的分支命名和 Nextclade 分型"
 ---
 
 # Pathogen Variant Surveillance

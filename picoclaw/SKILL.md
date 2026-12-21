@@ -23,13 +23,12 @@ tags:
 examples:
   - Use picoclaw for this task
   - Help me apply picoclaw to my current project
-name_zh: 皮爪
+name_zh: "PicoClaw 轻量 AI 助手"
 description_zh: >-
-  设置、配置和管理 PicoClaw — Go 中内置的超轻量级个人 AI 助手。当用户提到“picoclaw”、“pico 爪”、“轻量级 AI
-  助手”或想要在低资源硬件（Raspberry Pi、RISC-V 板）上部署个人 AI 代理时使用。涵盖安装、LLM 提供商配置、消息网关设置（Tele
+  PicoClaw 是 Go 编写的超轻量个人 AI 助手，可在树莓派、RISC-V 等低资源硬件上以单个二进制运行。涵盖安装、LLM 提供商配置、Telegram/Discord/Slack 等消息网关、定时任务、MCP 与技能、安全沙箱和 Docker 部署。
 examples_zh:
-  - 使用 picoclaw 执行此任务
-  - 帮助我将picoclaw应用到我当前的项目中
+  - "在树莓派上部署 PicoClaw 并接入 Telegram 机器人"
+  - "给 PicoClaw 配置 DeepSeek 模型和每天的定时任务"
 ---
 
 # PicoClaw

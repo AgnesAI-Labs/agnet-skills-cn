@@ -23,14 +23,12 @@ tags:
 examples:
   - Use vaultwarden for this task
   - Help me apply vaultwarden to my current project
-name_zh: 保管库管理员
+name_zh: "Vaultwarden 自托管密码库"
 description_zh: >-
-  部署和强化 Vaultwarden，这是一个轻量级自托管服务器，与官方 Bitwarden
-  应用程序和浏览器扩展兼容，因此个人、家庭或小团队可以运行自己的密码管理器。当用户要求“自托管 Bitwarden”、“使用 Docker 设置
-  Vaultwarden”、“哈希 ADMIN_TOKEN”、“禁用注册”、“放置 Vaultward”时使用
+  部署并加固 Vaultwarden 这个兼容官方 Bitwarden 客户端的轻量自托管服务器，涵盖 Docker 容器、管理员令牌哈希、关闭注册、HTTPS 反向代理、SMTP 邮件、备份和升级。
 examples_zh:
-  - 使用Vaultwarden执行此任务
-  - 帮助我将Vaultwarden应用到我当前的项目中
+  - "用 Docker 部署 Vaultwarden，关闭公开注册并配置 Caddy 的 HTTPS 反向代理"
+  - "帮我给 Vaultwarden 写一个每晚加密备份到对象存储的脚本"
 ---
 
 # Vaultwarden — a self-hosted Bitwarden-compatible password server

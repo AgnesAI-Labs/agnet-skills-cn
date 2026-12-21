@@ -20,13 +20,12 @@ tags:
 examples:
   - Use tailscale for this task
   - Help me apply tailscale to my current project
-name_zh: 尾秤
+name_zh: "Tailscale 组网"
 description_zh: >-
-  使用 Tailscale 构建零信任网络 — 网状 VPN 设置、ACL、出口节点、子网路由、MagicDNS、Funnel、SSH 和 API
-  自动化。当任务涉及连接远程计算机、保护内部服务、替换传统 VPN 或将本地服务公开到 Internet 时使用。
+  使用 Tailscale 构建零信任网状 VPN，涵盖 ACL 访问控制、子网路由、出口节点、MagicDNS、Funnel 和 SSH 及 API 自动化。
 examples_zh:
-  - 使用 tailscale 执行此任务
-  - 帮助我将 tailscale 应用到我当前的项目中
+  - "把四台 API 服务器加入我们的 tailnet 并配置访问策略"
+  - "用 tailscale funnel 把本地开发服务暴露成 HTTPS 地址"
 ---
 
 # Tailscale

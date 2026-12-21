@@ -22,14 +22,12 @@ tags:
 examples:
   - Use step functions for this task
   - Help me apply step functions to my current project
-name_zh: 步进函数
+name_zh: "AWS Step Functions 工作流"
 description_zh: >-
-  AWS Step Functions 运行以 Amazon States Language (ASL) 定义为状态机的无服务器工作流程：Lambda 和直接
-  AWS 服务调用，包括分支、并行和映射步骤、重试、错误捕获和人工批准回调。当用户想要编排 Lambda 函数、构建 AWS
-  工作流程或传奇、添加重试和错误处理时使用
+  使用 AWS Step Functions 以 Amazon States Language 定义无服务器状态机工作流，编排 Lambda 与 AWS 服务调用，支持分支、并行、Map、重试、错误捕获和人工审批回调。
 examples_zh:
-  - 使用步骤函数执行此任务
-  - 帮助我将步骤函数应用到我当前的项目中
+  - "帮我给这个不稳定的 Lambda 步骤加上重试和错误捕获"
+  - "用 Step Functions 写一个退款前需要人工审批的工作流"
 ---
 
 # AWS Step Functions

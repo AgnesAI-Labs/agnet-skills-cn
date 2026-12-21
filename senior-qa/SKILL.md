@@ -17,11 +17,12 @@ tags:
 examples:
   - Use senior qa for this task
   - Help me apply senior qa to my current project
-name_zh: 资深QA工程师
-description_zh: 为 React/Next.js 编写并完善 Jest、RTL、MSW Mock 与 Playwright E2E 测试以提升覆盖率。
+name_zh: "React 测试与覆盖率"
+description_zh: >-
+  为 React 和 Next.js 应用编写与完善测试，覆盖 Jest、React Testing Library、MSW 接口模拟和 Playwright 端到端测试，生成测试骨架并分析覆盖率缺口。
 examples_zh:
-  - 对当前任务调用资深 QA 工程师
-  - 帮我在当前项目中提升测试质量
+  - "给这个 React 表单组件补上 Jest 和 React Testing Library 测试"
+  - "用 MSW 模拟接口并给 Next.js 页面写 Playwright 端到端测试"
 ---
 
 # Senior QA Engineer

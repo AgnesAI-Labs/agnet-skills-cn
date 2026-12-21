@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pptx deck context for this task
   - Help me apply pptx deck context to my current project
-name_zh: PPTX 演示文稿语境
-description_zh: 用于为新建可编辑 PPTX 演示文稿梳理叙事主线、参考来源与设计背景。
+name_zh: "PPTX 演示文稿叙事规划"
+description_zh: >-
+  在生成可编辑 PPTX 之前准备业务叙事、来源脉络和设计约束，确认受众、决策目标、页数、语言、素材来源和品牌要求，并选定叙事框架。
 examples_zh:
-  - 在当前任务中使用 PPTX 演示文稿语境
-  - 帮我将 PPTX 演示文稿语境应用到当前项目中
+  - "帮我为这份新演示文稿确定受众、叙事框架和每页的核心信息"
+  - "准备一份面向投资人的 PPT 叙事大纲，用 SCQA 框架梳理来源和结构"
 ---
 
 # PPTX Deck Context

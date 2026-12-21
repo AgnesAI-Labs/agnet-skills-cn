@@ -17,11 +17,12 @@ tags:
 examples:
   - Use env setup wizard for this task
   - Help me apply env setup wizard to my current project
-name_zh: 环境变量向导
-description_zh: 配置应用环境变量、创建 .env 文件并建立规范的多环境配置管理方案。
+name_zh: "环境配置初始化"
+description_zh: >-
+  配置环境变量、.env 文件和类型安全的应用配置，生成 .env.example 模板，使用 Zod 或 T3 Env 做启动校验，并遵循安全最佳实践。
 examples_zh:
-  - 使用环境变量向导完成此任务
-  - 帮我将环境变量向导应用到当前项目
+  - "帮我给这个 Next.js 项目配置环境变量，用 Zod 做类型校验"
+  - "生成一份 .env.example 和 .gitignore 规则，确保密钥不会被提交"
 ---
 
 # Environment Setup Wizard

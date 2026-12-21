@@ -27,13 +27,12 @@ tags:
 examples:
   - Use bi measure builder for this task
   - Help me apply bi measure builder to my current project
-name_zh: BI 度量指标构建
+name_zh: "BI 度量指标构建"
 description_zh: >-
-  编写、解读、调试并优化 BI 计算指标，支持 Power BI/Fabric DAX 度量值、Tableau LOD 计算字段及 Looker
-  LookML。
+  编写、调试和优化 Power BI 与 Fabric 的 DAX 度量、Tableau 计算字段与 LOD 表达式、Looker LookML 指标，擅长排查筛选上下文错误、总计不对和性能慢等问题。
 examples_zh:
-  - 使用 BI 度量指标构建完成此任务
-  - 帮我将 BI 度量指标构建应用到当前项目中
+  - "这个 Power BI 的同比度量每行都显示同一个值，帮我看看筛选上下文哪里错了"
+  - "用 Tableau 写一个滚动 12 个月销售额的计算字段"
 ---
 
 # BI Measure Builder

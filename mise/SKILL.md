@@ -22,11 +22,12 @@ tags:
 examples:
   - Use mise for this task
   - Help me apply mise to my current project
-name_zh: mise 环境管理
-description_zh: 通过单文件 mise.toml 管理项目级多语言版本（Node.js、Python、Go 等）、环境变量与任务，替代 nvm/pyenv/asdf。
+name_zh: "mise 环境管理"
+description_zh: >-
+  mise 单一二进制工具，通过 mise.toml 按项目管理 Node.js、Python、Go 等工具版本、环境变量和任务，可替代 nvm、pyenv、rbenv 和 asdf。
 examples_zh:
-  - 使用 mise 完成此任务
-  - 帮我将 mise 应用到当前项目中
+  - "用 mise 给这个仓库固定 Node.js 和 Python 版本并共享给团队"
+  - "把项目里的 nvm 配置迁移到 mise.toml，并定义常用任务"
 ---
 
 # mise

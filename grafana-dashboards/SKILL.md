@@ -16,11 +16,12 @@ tags:
 examples:
   - Use grafana dashboards for this task
   - Help me apply grafana dashboards to my current project
-name_zh: Grafana 监控看板
-description_zh: 创建并管理生产级 Grafana 监控看板，实时可视化系统与应用指标以支撑运维可观测性。
+name_zh: "Grafana 监控看板"
+description_zh: >-
+  设计和维护生产级 Grafana 监控仪表板，用 RED 和 USE 方法组织面板，实时展示应用、基础设施和业务指标，支持变量与 SLO 看板。
 examples_zh:
-  - 在当前任务中使用 Grafana 监控看板
-  - 帮我将 Grafana 监控看板应用到当前项目中
+  - "设计一个 Grafana 应用监控看板，包含请求速率、错误率和延迟面板。"
+  - "给这个 Kubernetes 集群做个资源监控看板，按节点展示 CPU、内存和磁盘 IO。"
 ---
 
 # Grafana Dashboards

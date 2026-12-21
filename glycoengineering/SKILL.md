@@ -17,11 +17,12 @@ tags:
 examples:
   - Use glycoengineering for this task
   - Help me apply glycoengineering to my current project
-name_zh: 蛋白质糖基化工程
-description_zh: 扫描蛋白 N-糖基化位点与富 S/T 区域，核验糖链证据并筹备 NetNGlyc 等工程流程。
+name_zh: "糖基化工程分析"
+description_zh: >-
+  扫描经典 N-糖基化序列并描述富含丝氨酸和苏氨酸的区域，结合数据库糖基化证据以及 NetNGlyc、NetOGlyc、GlycoSHIELD 流程分析抗体 Fc 糖基化和聚糖屏蔽。
 examples_zh:
-  - 使用蛋白质糖基化工程能力完成此任务
-  - 帮我将蛋白质糖基化工程应用到当前项目中
+  - "分析这个抗体序列的 N-糖基化位点，并比较不同糖型的屏蔽效果。"
+  - "检查这条蛋白序列的 S/T 富集区域，判断哪些位点值得做 O-GalNAc 预测。"
 ---
 
 # Glycoengineering

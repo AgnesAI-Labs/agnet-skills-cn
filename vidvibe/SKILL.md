@@ -24,11 +24,12 @@ tags:
 examples:
   - Use vidvibe for this task
   - Help me apply vidvibe to my current project
-name_zh: VidVibe 视频
-description_zh: 通过 VidVibe MCP 在终端用 AI 制作视频，支持角色口型同步、流程画布编辑及发布到 YouTube 和 TikTok。
+name_zh: "VidVibe 视频生成"
+description_zh: >-
+  通过 VidVibe 远程 MCP 服务在终端制作 AI 视频，可估算和启动 flow、生成视频与图像、创建对口型角色、编辑画布、管理品牌与风格，并发布成片到 YouTube 和 TikTok。
 examples_zh:
-  - 使用 vidvibe 完成此任务
-  - 帮我将 vidvibe 应用到当前项目
+  - "用 VidVibe 的 flow 批量生成 5 条品牌短视频，先估一下要花多少 credits"
+  - "在 VidVibe 里建一个对口型角色，把这段文案做成口播视频并发布到 YouTube"
 ---
 
 # VidVibe — AI Video Production via MCP

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use marketing principles for this task
   - Help me apply marketing principles to my current project
-name_zh: 营销第一性原理
-description_zh: 将经久不衰的营销与商业原则应用于具体问题，提供第一性原理思维框架以辅助营销决策。
+name_zh: "营销决策原则"
+description_zh: >-
+  运用 Drucker、Ogilvy、Godin 等大师的经典营销与商业原则分析问题，提供战略思考框架和系统化的营销决策方法。
 examples_zh:
-  - 请使用营销第一性原理完成此任务
-  - 帮我将营销第一性原理应用到当前项目中
+  - "这个营销决策拿不准，用第一性原理帮我分析一下"
+  - "从定位和差异化角度评估我要不要做这个新渠道"
 ---
 
 # Marketing Principles

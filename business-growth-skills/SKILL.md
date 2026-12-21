@@ -19,11 +19,12 @@ tags:
 examples:
   - Use business growth skills for this task
   - Help me apply business growth skills to my current project
-name_zh: 业务增长技能路由
-description_zh: 将业务增长需求路由至客户成功、售前工程、营收运营、合同撰写或客服运营等专属技能。
+name_zh: "业务增长技能路由"
+description_zh: >-
+  增长类需求的路由入口，根据请求分发到客户成功经理、销售工程师、营收运营、合同与方案撰写、支持运营五个子技能，并说明各自适用场景与调用规则。
 examples_zh:
-  - 使用业务增长技能路由完成此任务
-  - 帮我将当前项目的增长需求分配给合适的技能
+  - "我们续约率在下降，应该用哪个技能来诊断客户成功问题"
+  - "有客户要报价合同，帮我路由到合同与方案撰写相关的技能"
 ---
 
 # Business & Growth Skills — Router

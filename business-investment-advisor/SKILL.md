@@ -17,11 +17,12 @@ tags:
 examples:
   - Use business investment advisor for this task
   - Help me apply business investment advisor to my current project
-name_zh: 商业投资决策
-description_zh: 评估设备、地产、并购、招聘或技术等资本性支出，分析 ROI、IRR、NPV、回收期与自建或外购。
+name_zh: "企业投资回报评估"
+description_zh: >-
+  评估设备采购、房产、收购、招聘或技术投入等企业资本支出是否值得，计算 ROI、IRR、NPV 和回收期，并支持多方案对比及自建还是购买、租赁还是购置等决策分析。
 examples_zh:
-  - 使用商业投资决策处理此任务
-  - 帮我将商业投资决策应用到当前项目中
+  - "公司要花 50 万买一台新设备，帮我算一下 ROI 和回收期值不值得投"
+  - "比较一下自建团队和采购现成方案，用 NPV 和 IRR 给出建议"
 ---
 
 # Business Investment Advisor

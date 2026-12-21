@@ -21,13 +21,12 @@ tags:
 examples:
   - Use team leadership for this task
   - Help me apply team leadership to my current project
-name_zh: 团队领导
+name_zh: "团队领导力"
 description_zh: >-
-  个人 MBA
-  中的六个团队领导框架（指挥官的意图、沟通开销、黄金三连胜、赢得尊重、强制职能、旁观者冷漠），用于协调团队、减少会议负担和分配明确的所有权。使用场合：管理团队、改善团队协作、设定目标和责任。
+  运用《个人MBA》中的六种领导力框架，包括指挥官意图、沟通开销、黄金三要素、赢得尊重、强制机制和旁观者效应，帮助对齐团队目标与责任。
 examples_zh:
-  - 使用团队领导来完成此任务
-  - 帮助我将团队领导力应用到我当前的项目中
+  - "用指挥官意图为这次数据库迁移项目写一段目标说明"
+  - "团队越来越大会议太多，用沟通开销框架帮我精简会议"
 ---
 
 # Team Leadership

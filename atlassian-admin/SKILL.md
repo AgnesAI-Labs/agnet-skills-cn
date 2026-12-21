@@ -16,11 +16,12 @@ tags:
 examples:
   - Use atlassian admin for this task
   - Help me apply atlassian admin to my current project
-name_zh: Atlassian 管理
-description_zh: 用于 Atlassian 组织管理，涵盖 Jira 与 Confluence 用户组、权限审计、SSO、应用市场及安全策略配置。
+name_zh: "Atlassian 组织管理"
+description_zh: >-
+  管理 Atlassian 组织后台，包括 Jira 与 Confluence 的用户和用户组、权限方案、SSO、Marketplace 应用与安全策略，并可用脚本审计权限配置。
 examples_zh:
-  - 使用 Atlassian 管理完成此任务
-  - 帮我将 Atlassian 管理应用到当前项目
+  - "帮我把新入职的 5 名员工加入 Jira 和 Confluence 的研发组"
+  - "审计一下我们 Jira 项目里哪些用户组权限过宽"
 ---
 
 # Atlassian Administrator Expert

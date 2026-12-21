@@ -18,11 +18,12 @@ tags:
 examples:
   - Use task coordination strategies for this task
   - Help me apply task coordination strategies to my current project
-name_zh: 多 Agent 任务协调
-description_zh: 拆解复杂任务并设计依赖关系图，通过规范任务描述与负载均衡协调多 Agent 团队协作。
+name_zh: "多智能体任务协调"
+description_zh: >-
+  将复杂任务拆解为可并行的工作单元，设计依赖关系图，编写含明确验收标准的任务描述，并监控和平衡智能体团队的工作量。
 examples_zh:
-  - 使用多 Agent 任务协调处理此任务
-  - 帮我将多 Agent 任务协调应用到当前项目
+  - "把这次全栈功能开发拆成可并行且带依赖关系的任务列表"
+  - "团队里有个智能体任务积压太多，帮我重新平衡工作量"
 ---
 
 # Task Coordination Strategies

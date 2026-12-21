@@ -23,13 +23,12 @@ tags:
 examples:
   - Use fallow for this task
   - Help me apply fallow to my current project
-name_zh: 休耕
+name_zh: "Fallow 代码健康检查"
 description_zh: >-
-  Fallow 是一个针对 TypeScript 和 JavaScript
-  存储库的快速静态分析器，它可以查找未使用的文件、导出和依赖项、循环导入、复制粘贴代码和过于复杂的函数，并且仅对更改引入的问题进行拉取请求。当被要求“查找死代码”、“清理未使用的依赖项”、“检查代码运行状况”时使用它
+  使用 Fallow 静态分析 TypeScript 和 JavaScript 仓库，找出未使用文件与依赖、循环引用、重复代码和复杂函数，并只拦截本次改动引入的问题。
 examples_zh:
-  - 使用休耕来执行此任务
-  - 帮助我将休耕申请到我当前的项目
+  - "用 Fallow 扫一下这个 TypeScript 仓库，找出没用到的文件和依赖"
+  - "合并前检查这个 PR 有没有引入死代码或复杂度过高的函数"
 ---
 
 # Fallow — dead code, duplication and complexity analysis for JS/TS

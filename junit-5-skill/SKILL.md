@@ -18,11 +18,12 @@ tags:
 examples:
   - Use junit 5 skill for this task
   - Help me apply junit 5 skill to my current project
-name_zh: JUnit 5 测试
-description_zh: 生成生产级 Java JUnit 5 单元与集成测试，涵盖断言、参数化测试、生命周期钩子及 Mockito 模拟。
+name_zh: "JUnit 5 测试"
+description_zh: >-
+  为 Java 项目生成 JUnit 5 单元测试和集成测试，覆盖断言、参数化测试、生命周期钩子、Mockito Mock 和嵌套测试。
 examples_zh:
-  - 请使用 JUnit 5 测试完成此任务
-  - 帮我将 JUnit 5 测试应用到当前项目中
+  - "帮我给这个 Java 服务类写 JUnit 5 单元测试并用 Mockito 模拟依赖"
+  - "用参数化测试覆盖这个金额计算方法的多种输入"
 ---
 
 # JUnit 5 Testing Skill

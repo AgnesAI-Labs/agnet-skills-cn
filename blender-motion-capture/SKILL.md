@@ -20,13 +20,12 @@ tags:
 examples:
   - Use blender motion capture for this task
   - Help me apply blender motion capture to my current project
-name_zh: 搅拌机动作捕捉
+name_zh: "Blender 动作捕捉处理"
 description_zh: >-
-  使用 Python 在 Blender 中自动化运动捕捉和跟踪工作流程。当用户想要导入 BVH 或 FBX
-  动作捕捉数据、将运动重新定位到骨架、跟踪视频中的摄像机或对象运动、解决摄像机运动、清理运动捕捉数据或在 Blender 中编写任何跟踪管道的脚本时使用。
+  用 Python 自动化 Blender 动作捕捉与跟踪流程，包括导入 BVH/FBX 动作数据、动作重定向到骨骼、清理动画、视频运动跟踪和摄像机反求。
 examples_zh:
-  - 使用搅拌机动作捕捉来完成此任务
-  - 帮助我将搅拌机运动捕捉应用到我当前的项目中
+  - "把一批 BVH 动作捕捉文件批量导入 Blender 并重定向到角色骨骼"
+  - "根据这段视频跟踪摄像机运动并反求 3D 相机路径"
 ---
 
 # Blender Motion Capture

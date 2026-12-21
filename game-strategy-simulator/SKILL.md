@@ -16,11 +16,12 @@ tags:
 examples:
   - Use game strategy simulator for this task
   - Help me apply game strategy simulator to my current project
-name_zh: 赛事战术推演
-description_zh: 面向体育赛事的假设推演分析工具，提供战术选择、时钟管理、轮换策略与风险收益测算。
+name_zh: "体育战术情景推演"
+description_zh: >-
+  面向体育比赛的假设情景分析，提供战术选择建议、比赛时间管理、换人模式以及风险收益与概率化结果推演。
 examples_zh:
-  - 使用赛事战术推演完成此任务
-  - 帮我将赛事战术推演应用到当前项目
+  - "第四节落后 6 分还剩两分钟，帮我推演几种战术选择和对应的胜率"
+  - "对比一下这场比赛最后阶段该暂停还是继续快攻，分析时钟管理"
 ---
 
 # Game Strategy Simulator

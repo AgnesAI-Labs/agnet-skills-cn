@@ -17,11 +17,12 @@ tags:
 examples:
   - Use agent memory for this task
   - Help me apply agent memory to my current project
-name_zh: Agent记忆治理
-description_zh: 解决重复纠错与 CLAUDE.md 膨胀问题，按跨会话复现规律将记忆分层晋升与溯源。
+name_zh: "智能体记忆治理"
+description_zh: >-
+  解决智能体反复忘记同一纠错、CLAUDE.md 越长越难读的问题，按跨会话和跨天重复出现的频率把事实逐级提升到四个层级，最后一步由人工确认，并可追溯每条记忆规则的来源。
 examples_zh:
-  - 对当前任务使用 Agent 记忆治理
-  - 帮我在当前项目中治理 Agent 记忆
+  - "帮我梳理这个项目的 CLAUDE.md，把重复出现的规则按层级归档并精简"
+  - "查一下这条记忆规则是什么时候、从哪次会话里来的"
 ---
 
 # Agent Memory — promotion is earned, not asserted

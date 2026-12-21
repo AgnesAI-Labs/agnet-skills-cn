@@ -22,11 +22,12 @@ tags:
 examples:
   - Use media buying for this task
   - Help me apply media buying to my current project
-name_zh: 媒介投放策略
-description_zh: 规划与执行数字及传统渠道媒介采买，涵盖程序化广告、DSP 设置、RTB 竞价、预算分配与 CPM/CPC/CPA 优化。
+name_zh: "媒介投放策略"
+description_zh: >-
+  规划并执行数字与传统渠道的媒介投放，涵盖程序化广告、DSP 平台、实时竞价、预算分配、跨渠道优化和直接采购谈判。
 examples_zh:
-  - 使用媒介投放策略完成此任务
-  - 帮我将媒介投放策略应用到当前项目中
+  - "帮我制定一份 Q2 跨渠道媒介投放计划和预算分配"
+  - "优化程序化广告的 CPM 和 CPA，给出跨渠道预算调整建议"
 ---
 
 # Media Buying

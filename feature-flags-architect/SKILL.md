@@ -21,11 +21,12 @@ tags:
 examples:
   - Use feature flags architect for this task
   - Help me apply feature flags architect to my current project
-name_zh: 特性开关架构
-description_zh: 在新增、灰度发布或下线 Feature Flag 前规划发布策略，扫描过期开关并审计熔断开关。
+name_zh: "特性开关治理"
+description_zh: >-
+  把特性开关当作完整生命周期来管理：用 rollout_planner.py 规划发布节奏，用 flag_debt_scanner.py 找出陈旧或孤儿开关，用 kill_switch_audit.py 审计紧急关闭开关，并帮助在 LaunchDarkly、GrowthBook、Unleash 等方案间选型。
 examples_zh:
-  - 使用特性开关架构处理此任务
-  - 帮我将特性开关架构应用到当前项目中
+  - "发版冻结前帮我扫一遍代码库里已经过期的特性开关"
+  - "给这个高风险功能设计一条可靠的 kill switch 应急关闭路径"
 ---
 
 # Feature Flags Architect

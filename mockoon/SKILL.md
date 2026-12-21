@@ -23,11 +23,12 @@ tags:
 examples:
   - Use mockoon for this task
   - Help me apply mockoon to my current project
-name_zh: Mockoon 模拟
-description_zh: 本地 REST API 模拟工具，通过桌面端设计 JSON 环境配置或由 CLI 在 CI/Docker 中运行动态响应与 OpenAPI Mock 服务。
+name_zh: "Mockoon API 模拟"
+description_zh: >-
+  通过 JSON 环境文件在本机运行模拟 REST API，桌面应用负责设计，CLI 可无界面启动，支持导入 OpenAPI、模板与响应规则、内存数据桶，适合前端联调、CI 和 Docker。
 examples_zh:
-  - 使用 Mockoon 完成此任务
-  - 帮我将 Mockoon 应用到当前项目中
+  - "帮我用 Mockoon 搭一个商品目录的模拟后端，方便前端先联调"
+  - "导入这份 OpenAPI 文档，用规则让接口在特定参数下返回 500 错误"
 ---
 
 # Mockoon

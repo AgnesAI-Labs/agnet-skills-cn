@@ -24,13 +24,12 @@ tags:
 examples:
   - Use slurm job script generator for this task
   - Help me apply slurm job script generator to my current project
-name_zh: slurm 作业脚本生成器
+name_zh: "SLURM 作业脚本生成器"
 description_zh: >-
-  生成正确的、可复制粘贴的 SLURM 批处理作业脚本和健全性检查 HPC 资源请求 - 配置节点、MPI 任务、OpenMP 线程、内存（每个节点或每个
-  CPU）、GPU、walltime、分区、模块和环境变量，并自动检测冲突指令和超额订阅。准备 SLURM 提交 sc 时使用
+  为 HPC 集群生成可直接提交的 SLURM sbatch 作业脚本，配置节点、MPI 任务、OpenMP 线程、内存、GPU、时限和分区，并自动检测指令冲突与资源超配。
 examples_zh:
-  - 使用 slurm 作业脚本生成器执行此任务
-  - 帮助我将 slurm 作业脚本生成器应用到我当前的项目中
+  - "帮我写一个提交到 GPU 分区的 SLURM 作业脚本，申请 2 块 GPU 和 64G 内存"
+  - "我的混合 MPI 加 OpenMP 作业总是启动就挂，看看 sbatch 指令哪里冲突了"
 ---
 
 # SLURM Job Script Generator

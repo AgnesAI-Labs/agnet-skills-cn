@@ -22,11 +22,12 @@ tags:
 examples:
   - Use flaky test fixes skill for this task
   - Help me apply flaky test fixes skill to my current project
-name_zh: 不稳定测试修复
-description_zh: 面向 Playwright、Selenium、Cypress、Jest、pytest 等套件的诊断优先流程，定位并根治偶发失败测试。
+name_zh: "不稳定测试诊断修复"
+description_zh: >-
+  面向任意 UI 或集成测试套件（Playwright、Selenium、Cypress、Jest、pytest 等）的不稳定测试诊断流程：先复现并量化失败率，再分类根因、修复根因并证明修复有效，避免靠加重试或延长超时掩盖问题。
 examples_zh:
-  - 请使用不稳定测试修复完成此任务
-  - 帮我将不稳定测试修复应用到当前项目中
+  - "这个用例重试就过，帮我找出真正的不稳定原因"
+  - "有个测试只在并行跑全量套件时才挂，该怎么诊断"
 ---
 
 # Flaky test fixes

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use spark memory thermal ops for this task
   - Help me apply spark memory thermal ops to my current project
-name_zh: Spark 内存温控
-description_zh: 管理 NVIDIA DGX Spark 长时训练的统一内存与散热，规划 GB10 内存余量、排查 OOM 并监控温功耗。
+name_zh: "DGX Spark 内存温控"
+description_zh: >-
+  在 NVIDIA DGX Spark 上管理长时间机器学习任务的统一内存和散热，规划 128GB 内存余量、排查 OOM，并监控温度和功耗。
 examples_zh:
-  - 使用 Spark 内存温控处理此任务
-  - 帮我将 Spark 内存温控应用到当前项目
+  - "这个 70B QLoRA 训练在 DGX Spark 的 128GB 统一内存上放得下吗"
+  - "训练跑到一半就 OOM 了，帮我规划内存余量并看看温度"
 ---
 
 # Spark Memory & Thermal Ops

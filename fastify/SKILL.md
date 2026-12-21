@@ -21,14 +21,12 @@ tags:
 examples:
   - Use fastify for this task
   - Help me apply fastify to my current project
-name_zh: 快速
+name_zh: "Fastify Web 框架"
 description_zh: >-
-  Fastify 是一个快速 Node.js Web 框架，用于构建 JSON API，具有 JSON
-  模式验证和序列化、封装的插件系统和生命周期挂钩。当用户想要构建或测试 Fastify 5 REST API、添加架构验证、JWT
-  身份验证、数据库插件、CORS、挂钩或错误处理，或询问 Fastify 项目结构时使用
+  使用 Fastify 5 构建 Node.js JSON API，涵盖 JSON Schema 校验与序列化、插件封装、生命周期钩子、JWT 认证和错误处理。
 examples_zh:
-  - 使用 fastify 执行此任务
-  - 帮助我将 fastify 应用到我当前的项目中
+  - "用 Fastify 5 加一个带 JSON Schema 校验的分页列表接口"
+  - "帮我配置 Fastify 插件封装和钩子，统一处理鉴权和错误"
 ---
 
 # Fastify

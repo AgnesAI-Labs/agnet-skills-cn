@@ -23,11 +23,12 @@ tags:
 examples:
   - Use api versioning helper for this task
   - Help me apply api versioning helper to my current project
-name_zh: API 版本管理
-description_zh: 提供 API 版本控制策略建议、弃用下线流程设计、破坏性变更识别及迁移指南生成。
+name_zh: "API 版本管理策略"
+description_zh: >-
+  提供 API 版本策略建议，区分破坏性与非破坏性变更，设计废弃流程、迁移指南和版本协商中间件，帮助在不影响现有客户端的前提下演进接口。
 examples_zh:
-  - 请使用 API 版本管理完成此任务
-  - 帮我将 API 版本管理应用到当前项目中
+  - "我们准备从 v1 升级到 v2，帮我判断哪些改动算破坏性变更并写迁移指南"
+  - "帮我设计 API 废弃流程，包括 Sunset 响应头和旧版本下线通知"
 ---
 
 # API Versioning Skill

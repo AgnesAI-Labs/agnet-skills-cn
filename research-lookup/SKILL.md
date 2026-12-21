@@ -19,11 +19,12 @@ tags:
 examples:
   - Use research lookup for this task
   - Help me apply research lookup to my current project
-name_zh: 学术文献检索
-description_zh: 为科研论文或研究简报汇总最新学术证据，支持检索文献、背景资料、竞争性发现及整理手稿研究资料包。
+name_zh: "学术文献检索"
+description_zh: >-
+  为科学论文或研究简报系统检索当前学术证据，默认通过 Parallel Search 与 Extract 整理约 60 篇经核验的参考文献，并支持深度研究、批量模式和可选的 Perplexity 回退。
 examples_zh:
-  - 在这个任务中使用学术文献检索
-  - 帮我将学术文献检索应用到当前项目中
+  - "帮我为这篇综述论文收集并核验 60 篇相关参考文献"
+  - "围绕这个研究主题整理一份带来源证据的文献包"
 ---
 
 # Research Lookup

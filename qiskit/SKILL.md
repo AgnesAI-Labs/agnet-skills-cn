@@ -17,11 +17,12 @@ tags:
 examples:
   - Use qiskit for this task
   - Help me apply qiskit to my current project
-name_zh: Qiskit量子计算
-description_zh: 使用Qiskit和IBM Quantum Runtime构建、模拟、转译并执行量子电路，支持Qiskit 2.x、V2原语、噪声模拟与误差缓解。
+name_zh: "Qiskit 量子计算"
+description_zh: >-
+  使用 Qiskit 2.x 构建、模拟、转译和执行量子电路，覆盖 V2 Sampler 与 Estimator 原语、面向目标硬件的转译、本地噪声模拟、IBM QPU 运行以及误差缓解。
 examples_zh:
-  - 在这个任务中使用 qiskit
-  - 帮我将 qiskit 应用到当前项目中
+  - "用 Qiskit 写一个 Bell 态电路，并在本地模拟器上测采样结果"
+  - "把这段电路转译成 IBM QPU 支持的 ISA 电路，再提交 Estimator 任务"
 ---
 
 # Qiskit

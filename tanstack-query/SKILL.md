@@ -21,14 +21,12 @@ tags:
 examples:
   - Use tanstack query for this task
   - Help me apply tanstack query to my current project
-name_zh: tanstack查询
+name_zh: "TanStack Query 数据缓存"
 description_zh: >-
-  TanStack Query（以前称为 React Query）在 React 应用程序中获取、缓存和更新服务器数据，取代了手写的 useEffect +
-  useState 获取。当用户需要缓存、后台重新获取、乐观更新突变、无限滚动、使用 v5 挂钩（例如 useQuery、useMutation 和
-  useIn）预取 Suspense 或 Next.js 服务器时使用它
+  使用 TanStack Query v5 在 React 中获取、缓存和更新服务端数据，涵盖查询缓存、后台重新获取、乐观更新、无限滚动和 Next.js 预取。
 examples_zh:
-  - 使用 tanstack 查询执行此任务
-  - 帮助我将 tanstack 查询应用到我当前的项目
+  - "用 useQuery 和 useMutation 重写这个页面的数据请求逻辑"
+  - "用 useInfiniteQuery 实现一个滚动加载的订单列表"
 ---
 
 # TanStack Query

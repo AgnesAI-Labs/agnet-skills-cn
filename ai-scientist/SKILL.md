@@ -21,13 +21,12 @@ tags:
 examples:
   - Use ai scientist for this task
   - Help me apply ai scientist to my current project
-name_zh: 人工智能科学家
+name_zh: "AI Scientist 自动化科研"
 description_zh: >-
-  AI Scientist-v2 是 Sakana AI 的开源研究代理，它将主题描述转化为研究想法，通过代理树搜索运行机器学习实验，并撰写带有引用的
-  LaTeX 论文。当有人想要自动化 ML 研究、生成和测试假设、运行“AI Scientist”或“AI-Scientist-v2”或研究自动学习时使用
+  使用 Sakana AI 开源的 AI Scientist-v2 代理，从主题描述生成研究想法、通过代理树搜索自动运行机器学习实验，并撰写带引用的 LaTeX 论文，适用于自动化科研与假设验证探索。
 examples_zh:
-  - 使用人工智能科学家来完成此任务
-  - 帮助我将人工智能科学家应用到我当前的项目中
+  - "用 AI Scientist-v2 围绕扩散模型加速这个主题生成研究想法并跑一个实验"
+  - "帮我把 AI Scientist-v2 装好，用一个低预算配置跑完一个想法并输出论文 PDF"
 ---
 
 # AI Scientist

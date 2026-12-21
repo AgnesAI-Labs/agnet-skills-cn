@@ -21,11 +21,12 @@ tags:
 examples:
   - Use lightpanda browser for this task
   - Help me apply lightpanda browser to my current project
-name_zh: Lightpanda
-description_zh: 基于 Zig 编写的轻量级无头浏览器，内置 V8 引擎、CDP 服务、Markdown 抓取及 MCP 服务，专为 AI Agent 打造。
+name_zh: "Lightpanda 无头浏览器"
+description_zh: >-
+  Lightpanda 是用 Zig 编写的无头浏览器，专为 AI 智能体和网页抓取设计：不进行渲染、内置 V8 引擎，提供兼容 Puppeteer 和 Playwright 的 CDP 服务、将页面转成 Markdown 的 fetch 命令以及内置 MCP 服务器。
 examples_zh:
-  - 使用 Lightpanda 完成此任务
-  - 帮我将 Lightpanda 应用到当前项目中
+  - "用 lightpanda fetch 把这个文档页面抓成 Markdown 喂给大模型"
+  - "让 Puppeteer 通过 CDP 连接到 Lightpanda，抓取页面上的所有链接"
 ---
 
 # Lightpanda Browser

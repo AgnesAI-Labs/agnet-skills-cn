@@ -24,14 +24,12 @@ tags:
 examples:
   - Use scrcpy for this task
   - Help me apply scrcpy to my current project
-name_zh: scrcpy
+name_zh: "scrcpy 安卓投屏控制"
 description_zh: >-
-  scrcpy 在计算机上显示 Android 手机或平板电脑屏幕，让您通过 USB 或 Wi-Fi 使用键盘和鼠标控制它，设备上没有应用程序，也无需
-  root。当用户要求“镜像我的 Android 手机”、“录制 Android 屏幕”、“从我的电脑控制手机”、“通过 Wi-Fi 连接到手机”、“录制 m
-  的演示”时，请使用它。
+  通过 USB 或 Wi-Fi 把 Android 手机或平板画面投到电脑，并用键盘鼠标控制设备，无需在手机上安装应用或 root，支持录屏、音频、摄像头镜像和无窗口模式。
 examples_zh:
-  - 使用 scrcpy 执行此任务
-  - 帮助我将 scrcpy 应用到我当前的项目中
+  - "用 scrcpy 连上我的安卓手机，录一段 60 秒的 Bug 复现视频"
+  - "帮我通过 Wi-Fi 投屏安卓平板并调整码率让画面更流畅"
 ---
 
 # scrcpy — mirror, control and record an Android device

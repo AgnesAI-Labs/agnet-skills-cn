@@ -19,11 +19,12 @@ tags:
 examples:
   - Use hyperframes testimonial builder for this task
   - Help me apply hyperframes testimonial builder to my current project
-name_zh: 客户证言视频生成
-description_zh: 将真实客户评价与案例数据制作为 HyperFrames 社会认同视频，支持多画幅、字幕与配音。
+name_zh: "HyperFrames 客户证言视频"
+description_zh: >-
+  把真实客户评价、引言和案例数据制作成精美的 HyperFrames 社交证明视频，包括单条证言短片、评价墙合集和数据驱动的成果短片，支持竖版、方形和横版并配字幕与配音。
 examples_zh:
-  - 使用客户证言视频生成完成此任务
-  - 帮我将客户证言视频生成应用到当前项目
+  - "把这几条 Google 好评做成一支评价墙风格的竖版视频"
+  - "用这个案例里的续约率数据做一支 20 秒的客户成果短片"
 ---
 
 # HyperFrames Testimonial Builder

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use team communication protocols for this task
   - Help me apply team communication protocols to my current project
-name_zh: 团队通信协议
-description_zh: 规范 Agent 团队结构化消息协议，涵盖消息选型、方案审批、关停流程及常见反模式。
+name_zh: "智能体团队通信协议"
+description_zh: >-
+  定义智能体团队之间的消息协议，包括直接消息与广播的选择、计划审批流程、优雅关闭流程以及需要避免的通信反模式。
 examples_zh:
-  - 使用团队通信协议处理此任务
-  - 帮我将团队通信协议应用到当前项目
+  - "给这个新建的智能体团队定一套消息发送和计划审批规范"
+  - "所有任务完成后怎么优雅地关闭团队成员，写出关闭流程"
 ---
 
 # Team Communication Protocols

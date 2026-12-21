@@ -17,11 +17,12 @@ tags:
 examples:
   - Use postgresql table design for this task
   - Help me apply postgresql table design to my current project
-name_zh: PG 表结构设计
-description_zh: 设计与评审 PostgreSQL 专用表结构，覆盖最佳实践、数据类型、索引设计、约束与高性能进阶特性。
+name_zh: "PostgreSQL 表结构设计"
+description_zh: >-
+  面向 PostgreSQL 的表结构设计与评审指南，涵盖数据类型选择、约束、索引策略、性能模式、分区以及半结构化数据存储等高级特性，也适用于线上库的无停机改表规划。
 examples_zh:
-  - 使用 PG 表结构设计处理此任务
-  - 帮我将 PG 表结构设计应用到当前项目
+  - "帮我评审这个 PostgreSQL 表结构，看看字段类型和索引有没有问题"
+  - "这张订单表数据量很大，帮我设计按时间分区的方案"
 ---
 
 # PostgreSQL Table Design

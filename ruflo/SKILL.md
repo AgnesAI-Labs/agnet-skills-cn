@@ -23,16 +23,12 @@ tags:
 examples:
   - Use ruflo for this task
   - Help me apply ruflo to my current project
-name_zh: 鲁弗洛
+name_zh: "Ruflo 智能体编排"
 description_zh: >-
-  Adds an agent-orchestration layer to Claude Code (and Codex) projects: a CLI
-  plus an MCP server that track swarms, agents, tasks and a searchable project
-  memory, and an init step that writes agent definitions, slash commands, skills
-  and hooks into the repository.当用户要求设置 ruflo 或 claude-flow 时使用，运行“ruflo
-  init”，注册 cl
+  Ruflo（原 claude-flow）为 Claude Code 和 Codex 项目增加智能体编排层，通过 CLI 和 MCP 服务器管理 swarm、智能体、任务与可搜索的项目记忆，并初始化相关技能和钩子。
 examples_zh:
-  - 使用 ruflo 执行此任务
-  - 帮助我将 ruflo 应用到我当前的项目中
+  - "在这个 API 仓库里初始化 ruflo 并注册 MCP 服务器"
+  - "用 ruflo 创建一个 swarm 和任务列表来协调多个 Claude Code 智能体"
 ---
 
 # Ruflo — Orchestration Layer for Claude Code Agent Teams

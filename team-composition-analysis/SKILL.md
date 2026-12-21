@@ -19,11 +19,12 @@ tags:
 examples:
   - Use team composition analysis for this task
   - Help me apply team composition analysis to my current project
-name_zh: 初创团队架构规划
-description_zh: 规划种子轮至 A 轮初创团队结构、招聘计划、薪酬体系与股权分配方案，对齐融资里程碑。
+name_zh: "初创团队架构规划"
+description_zh: >-
+  为 pre-seed 到 A 轮初创公司设计团队结构、招聘计划、薪酬策略和股权分配，依据收入里程碑与市场基准规划岗位。
 examples_zh:
-  - 在当前任务中使用初创团队架构规划
-  - 帮我将初创团队架构规划应用到当前项目中
+  - "我们刚完成种子轮融资，帮我规划下一阶段的招聘岗位和预算"
+  - "设计一份从 pre-seed 到 A 轮的股权池和薪酬区间方案"
 ---
 
 # Team Composition Analysis

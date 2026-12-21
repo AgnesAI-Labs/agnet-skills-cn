@@ -19,11 +19,12 @@ tags:
 examples:
   - Use linkedin profile optimizer for this task
   - Help me apply linkedin profile optimizer to my current project
-name_zh: 领英主页优化
-description_zh: 审计并重写 LinkedIn 个人资料（标题与简介），附带 AI 搜索可见性清单，吸引目标受众。
+name_zh: "领英主页诊断改写"
+description_zh: >-
+  对 LinkedIn 个人主页逐项打分并重写，包括标题和 About 自我介绍，并提供 AI 可见性清单，帮助你在 ChatGPT、Perplexity 和 Claude 搜索中更容易被找到。
 examples_zh:
-  - 请使用领英主页优化完成此任务
-  - 帮我将领英主页优化应用到当前项目中
+  - "帮我诊断我的领英主页，重写标题和 About，让目标客户更容易找到我"
+  - "怎么让我的 LinkedIn 主页出现在 ChatGPT 和 Perplexity 的搜索结果里？"
 ---
 
 # LinkedIn Profile Optimizer

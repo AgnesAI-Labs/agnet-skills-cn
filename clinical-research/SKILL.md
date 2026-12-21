@@ -21,11 +21,12 @@ tags:
 examples:
   - Use clinical research for this task
   - Help me apply clinical research to my current project
-name_zh: 临床研究方案设计
-description_zh: 设计前瞻性临床研究，选择主要与次要终点、估算样本量与检验效能并评估可行性，估算结果需由生物统计师最终确认。
+name_zh: "临床研究方案设计"
+description_zh: >-
+  面向前瞻性临床研究设计，辅助选择主要和次要终点、估算样本量与检验效能、评估阶段门控可行性，并说明估算假设，结果需由生物统计学家确认。
 examples_zh:
-  - 使用临床研究方案设计完成此任务
-  - 帮我将临床研究方案设计应用到当前项目
+  - "我要设计一项双盲试验，帮我选主次终点并估算样本量"
+  - "评估这个临床研究方案的可行性和阶段门控得分，列出需要确认的假设"
 ---
 
 # clinical-research

@@ -15,11 +15,12 @@ tags:
 examples:
   - Use browserstack for this task
   - Help me apply browserstack to my current project
-name_zh: 跨浏览器测试
-description_zh: 用于在 BrowserStack 或多浏览器矩阵（如 Safari、Firefox）上运行 Playwright 测试。
+name_zh: "BrowserStack 跨浏览器测试"
+description_zh: >-
+  在 BrowserStack 云网格上运行 Playwright 测试，实现跨浏览器、跨设备兼容性验证，涵盖环境配置、测试执行、构建结果查询、可用浏览器检查和本地测试。
 examples_zh:
-  - 对当前任务使用跨浏览器测试
-  - 帮我在当前项目中应用跨浏览器测试
+  - "用 BrowserStack 跑 Playwright 测试，确认 Safari 和 Firefox 兼容"
+  - "帮我配置 BrowserStack 环境变量，把跨浏览器测试的构建结果拉下来"
 ---
 
 # BrowserStack Integration

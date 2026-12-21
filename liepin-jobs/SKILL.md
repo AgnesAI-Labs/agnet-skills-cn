@@ -22,11 +22,12 @@ tags:
 examples:
   - Use liepin jobs for this task
   - Help me apply liepin jobs to my current project
-name_zh: 猎聘求职 MCP
-description_zh: 将 AI 编码助手接入猎聘官方 MCP 服务，实现搜索职位、读写简历并在用户明确授权后投递岗位。
+name_zh: "猎聘求职 MCP"
+description_zh: >-
+  将 AI 编码助手连接到猎聘官方 MCP 服务器，用于搜索职位、查看和修改简历，并在用户明确同意后投递岗位；涵盖在 Claude Code、Codex、Gemini CLI 和 Cursor 中添加服务器及令牌的环境变量配置。
 examples_zh:
-  - 使用猎聘求职 MCP 完成此任务
-  - 帮我将猎聘求职 MCP 应用到当前项目中
+  - "在 Claude Code 里配置猎聘 MCP，然后帮我搜一下上海的中高级后端岗位"
+  - "根据这份前端 JD 检查我的猎聘简历还有哪些地方可以改，先别投递"
 ---
 
 # Liepin Jobs (猎聘求职): search, resume and applications through the official MCP server

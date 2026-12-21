@@ -25,13 +25,12 @@ tags:
 examples:
   - Use swift concurrency expert for this task
   - Help me apply swift concurrency expert to my current project
-name_zh: Swift并发专家
+name_zh: "Swift 并发诊断"
 description_zh: >-
-  诊断并修复 Swift 并发问题：Swift 6 语言模式中的数据争用安全错误、参与者隔离、可发送、将工作移出主参与者以及将回调 API
-  包装在异步函数中。首先读取目标的构建设置，因为默认隔离和 Swift 6.2“可接近的并发”功能改变了相同的内容
+  诊断并修复 Swift 6 并发问题，包括数据竞争安全报错、actor 隔离、Sendable、主线程任务迁移和把回调 API 封装为 async 函数，并结合构建设置给出最小改动方案。
 examples_zh:
-  - 使用 swift 并发专家来完成此任务
-  - 帮助我将 swift Concurrency Expert 应用到我当前的项目中
+  - "帮我修复这些 Swift 6 报出的 sending risks causing data races 错误"
+  - "这个共享缓存有数据竞争，改写成线程安全的 actor"
 ---
 
 # Swift Concurrency Expert

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use capacity for this task
   - Help me apply capacity to my current project
-name_zh: 模型配额查询
-description_zh: 跨区域和项目查询Azure OpenAI可用模型容量与配额限制，对比可用性并推荐最佳部署区域。
+name_zh: "Azure OpenAI 容量发现"
+description_zh: >-
+  发现可访问的 Azure OpenAI 模型在各区域和项目中的可用容量，分析配额限制、对比可用性，并根据容量需求推荐最佳部署区域，不负责实际部署或配额申请。
 examples_zh:
-  - 使用模型配额查询完成此任务
-  - 帮我查询当前项目可用的模型部署容量
+  - "帮我查一下哪些区域有 10K TPM 的 gpt-4o 容量可以部署"
+  - "gpt-4o 部署时报配额不足，帮我找还有容量的区域和项目"
 ---
 
 # Capacity Discovery

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use senior computer vision for this task
   - Help me apply senior computer vision to my current project
-name_zh: 资深计算机视觉
-description_zh: 开发与优化目标检测、分割及推理部署模型（YOLO、DETR、SAM、ONNX、TensorRT）。
+name_zh: "资深计算机视觉工程师"
+description_zh: >-
+  面向生产环境的计算机视觉工程，覆盖目标检测、图像分割、自定义数据集训练、模型评估以及 ONNX/TensorRT 推理优化与部署。
 examples_zh:
-  - 对当前任务调用资深计算机视觉专家
-  - 帮我在当前项目中应用计算机视觉开发
+  - "用 YOLO 在我自己标注的缺陷图片上训练一个目标检测模型"
+  - "这个视觉模型推理太慢，帮我用 ONNX 或 TensorRT 优化并给出基准对比"
 ---
 
 # Senior Computer Vision Engineer

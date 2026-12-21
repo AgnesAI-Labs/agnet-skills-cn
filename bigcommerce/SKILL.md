@@ -21,14 +21,12 @@ tags:
 examples:
   - Use bigcommerce for this task
   - Help me apply bigcommerce to my current project
-name_zh: 大商务
+name_zh: "BigCommerce 电商平台"
 description_zh: >-
-  BigCommerce 是一个托管电子商务平台，具有适用于无头店面的 REST 和 GraphQL API。当用户要求建立大型在线商店、使用
-  Storefront GraphQL API 或 Catalyst Next.js 店面构建无头商店、通过 REST API 管理产品和订单或从
-  Shopify 迁移到 API 更友好的平台时使用
+  BigCommerce 托管式电商平台，提供 REST 和 GraphQL API，适合搭建无头商店、管理商品订单以及从 Shopify 迁移。
 examples_zh:
-  - 使用 bigcommerce 执行此任务
-  - 帮助我将bigcommerce应用到我当前的项目中
+  - "用 Storefront GraphQL API 在无头页面上展示最新商品"
+  - "通过 BigCommerce REST API 新增一个商品，并查出待发货订单"
 ---
 
 # BigCommerce

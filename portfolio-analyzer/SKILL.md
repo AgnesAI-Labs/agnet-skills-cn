@@ -15,11 +15,12 @@ tags:
 examples:
   - Use portfolio analyzer for this task
   - Help me apply portfolio analyzer to my current project
-name_zh: 投资组合分析
-description_zh: 评估投资组合的风险、分散度与费率，提供资产配置、税收亏损收割及再平衡建议。
+name_zh: "投资组合分析"
+description_zh: >-
+  评估投资组合的风险、分散程度与费用，给出资产配置建议、税损收割和再平衡方案，并在分析中附带适当的风险提示。
 examples_zh:
-  - 使用投资组合分析完成此任务
-  - 帮我将投资组合分析应用到当前项目中
+  - "帮我分析这份持仓的风险和行业集中度，给出再平衡建议"
+  - "我的组合里债券和股票比例失衡，帮我看看怎么调仓并考虑税损收割"
 ---
 
 # Portfolio Analyzer

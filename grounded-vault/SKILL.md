@@ -18,11 +18,12 @@ tags:
 examples:
   - Use grounded vault for this task
   - Help me apply grounded vault to my current project
-name_zh: 溯源知识库
-description_zh: 维护由 Agent 编译的持久化 Markdown 知识库，通过 raw/wiki/archive 结构与 Git 指纹确保数据可溯源及漂移检测。
+name_zh: "溯源知识库"
+description_zh: >-
+  维护分层的 Markdown 知识库，让每条编译出的结论都能追溯到不可变来源，并用 git 指纹低成本检测页面相对代码是否过期。
 examples_zh:
-  - 使用溯源知识库处理此任务
-  - 帮我将溯源知识库应用到当前项目
+  - "按 raw/wiki/archive 三层结构建一个可溯源的 Markdown 知识库。"
+  - "检查这些 wiki 页面的引用来源是否过期，有变化就归档并更新。"
 ---
 
 # Grounded Vault

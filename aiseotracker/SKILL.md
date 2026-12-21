@@ -17,11 +17,12 @@ tags:
 examples:
   - Use aiseotracker for this task
   - Help me apply aiseotracker to my current project
-name_zh: AI SEO 追踪配置
-description_zh: AI SEO Tracker 配置技能，用于监控 ChatGPT 或 Perplexity 中的品牌排名、引用追踪与 MCP 连接引导。
+name_zh: "AI SEO Tracker 接入配置"
+description_zh: >-
+  指导接入 AI SEO Tracker 的 MCP 服务并配置项目与提示词，用于追踪 ChatGPT、Perplexity、Gemini、Copilot 和 Google AI Overviews 中的品牌提及、引用来源和竞品表现。
 examples_zh:
-  - 使用 AI SEO Tracker 完成此任务
-  - 帮我将 AI SEO Tracker 应用到当前项目中
+  - "帮我把 AI SEO Tracker 的 MCP 连到 Claude Code，并创建项目追踪品牌提及"
+  - "在 AI SEO Tracker 里为我们的产品添加一批提示词，看看 ChatGPT 怎么排名"
 ---
 
 # AI SEO Tracker: agent setup skill

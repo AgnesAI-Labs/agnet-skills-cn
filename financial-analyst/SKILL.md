@@ -16,11 +16,12 @@ tags:
 examples:
   - Use financial analyst for this task
   - Help me apply financial analyst to my current project
-name_zh: 财务分析估值
-description_zh: 分析财务报表、通过 DCF 对企业估值、解释预算偏差原因并构建滚动财务预测模型。
+name_zh: "财务分析与 DCF 估值"
+description_zh: >-
+  分析财务报表、用 DCF 评估公司价值、解释预算差异并构建滚动预测，内置比率计算、DCF 估值、预算差异分析和预测构建脚本，适用于财务建模、管理报告和投资分析。
 examples_zh:
-  - 使用财务分析估值处理此任务
-  - 帮我将财务分析估值应用到当前项目中
+  - "根据这三张报表帮我算一下公司的盈利和偿债比率"
+  - "用 DCF 模型估一下这家公司值多少钱，WACC 按 10% 算"
 ---
 
 # Financial Analyst Skill

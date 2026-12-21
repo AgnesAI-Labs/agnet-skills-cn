@@ -22,11 +22,12 @@ tags:
 examples:
   - Use nemo evaluator sdk for this task
   - Help me apply nemo evaluator sdk to my current project
-name_zh: NeMo多后端评测
-description_zh: NVIDIA企业级容器化评测平台，支持在本地Docker、Slurm集群或云平台上跨100+基准与18+评测框架对LLM和VLM开展可复现评估。
+name_zh: "NeMo Evaluator 评测"
+description_zh: >-
+  基于容器化架构的大模型评测 SDK，可在 100 多个基准和 18 个以上评测框架上运行 MMLU、HumanEval、GSM8K 及安全与多模态评测，支持本地 Docker、Slurm HPC 和云端多后端执行。
 examples_zh:
-  - 在这个任务中使用 nemo-evaluator-sdk
-  - 帮我将 nemo-evaluator-sdk 应用到当前项目中
+  - "用 NeMo Evaluator 在 vLLM 部署的模型上跑一遍 MMLU 和 GSM8K"
+  - "帮我在 Slurm 集群上配置 NeMo Evaluator 做大规模模型评测"
 ---
 
 # NeMo Evaluator SDK - Enterprise LLM Benchmarking

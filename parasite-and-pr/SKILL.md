@@ -21,11 +21,12 @@ tags:
 examples:
   - Use parasite and pr for this task
   - Help me apply parasite and pr to my current project
-name_zh: 第三方分发与公关
-description_zh: 生成可直接发布的第三方联合分发内容包，含隐私审查通稿、带规范链接的技术拆解及适配 AI 爬虫的 LinkedIn 长文。
+name_zh: "第三方分发与公关"
+description_zh: >-
+  为产品发布、原创数据研究或竞品替代类文章生成一整套第三方分发素材，包括经隐私审查的新闻稿、Dev.to/Hashnode 深度文章和面向 AI 爬虫优化的 LinkedIn 文章。
 examples_zh:
-  - 使用第三方分发与公关完成此任务
-  - 帮我将第三方分发与公关应用到当前项目中
+  - "准备一套产品发布的分发素材，包含新闻稿和 Dev.to 文章"
+  - "帮我写一篇竞品替代主题的第三方文章，适合被 ChatGPT 和 Perplexity 引用"
 ---
 
 # Parasite SEO and press release distribution

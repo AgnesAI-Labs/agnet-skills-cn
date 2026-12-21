@@ -17,11 +17,12 @@ tags:
 examples:
   - Use sales comp plan designer for this task
   - Help me apply sales comp plan designer to my current project
-name_zh: 销售薪酬方案设计
-description_zh: 设计底薪与绩效比例、提成加速/减速机制、配额核销规则及SPIF激励，控制销售成本。
+name_zh: "销售薪酬方案设计"
+description_zh: >-
+  设计销售薪酬方案，涵盖固定与浮动薪资比例、加速器与减速器、配额退休方式、SPIF 激励和销售成本跟踪，让激励与业务目标对齐。
 examples_zh:
-  - 使用销售薪酬方案设计完成此任务
-  - 帮我将销售薪酬方案设计应用到当前项目中
+  - "帮我给企业版销售团队设计一套底薪加提成的薪酬方案"
+  - "评估这个提成方案里的加速器和销售成本是否合理"
 ---
 
 # Sales Comp Plan Designer

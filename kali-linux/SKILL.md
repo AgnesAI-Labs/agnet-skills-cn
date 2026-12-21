@@ -20,13 +20,12 @@ tags:
 examples:
   - Use kali linux for this task
   - Help me apply kali linux to my current project
-name_zh: kali linux
+name_zh: "Kali Linux 渗透测试"
 description_zh: >-
-  使用 Kali Linux 进行授权渗透测试、安全研究和 CTF 工作。当用户询问安装 Kali、设置渗透测试实验室、从 Kali 工具链中选择工具、在
-  WSL/Docker/VM 中使用 Kali 或更新发行版时使用。
+  围绕 Kali Linux 开展授权渗透测试、安全研究与 CTF，涵盖安装、按需安装工具集、在 WSL、Docker 或虚拟机中搭建隔离靶场以及日常使用流程。
 examples_zh:
-  - 使用 kali linux 执行此任务
-  - 帮我将kali linux应用到我当前的项目中
+  - "帮我起一个用完即删的 Kali Docker 容器，装好 Web 渗透常用工具"
+  - "准备一套 Kali 实验环境，用于 Web 应用授权渗透评估"
 ---
 
 # Kali Linux

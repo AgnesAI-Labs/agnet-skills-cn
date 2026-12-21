@@ -16,11 +16,12 @@ tags:
 examples:
   - Use competitive teardown for this task
   - Help me apply competitive teardown to my current project
-name_zh: 深度竞品拆解
-description_zh: 从定价、评价、招聘、SEO 与 UX 等 12 个维度深度拆解竞品，输出 SWOT 与定位图，辅助制定竞争应对策略。
+name_zh: "深度竞品拆解"
+description_zh: >-
+  从定价、用户评价、招聘、SEO 和用户体验等 12 个维度深度拆解竞品，输出评分、SWOT 和定位图，用于对比分析或应对竞品动作。
 examples_zh:
-  - 使用深度竞品拆解完成此任务
-  - 帮我将深度竞品拆解应用到当前项目
+  - "帮我深度拆解竞品 X，重点看定价和 App Store 用户评价"
+  - "竞争对手刚发布新功能，帮我分析该怎么应对"
 ---
 
 # Competitive Teardown

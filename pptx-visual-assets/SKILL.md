@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pptx visual assets for this task
   - Help me apply pptx visual assets to my current project
-name_zh: PPTX 视觉素材编排
-description_zh: 用于在可编辑 PPTX 演示文稿中挑选与摆放图标、图片、SVG 及信息图表。
+name_zh: "PPTX 视觉素材编排"
+description_zh: >-
+  在可编辑 PPTX 演示文稿中挑选并放置已获授权的图标、图片、SVG、示意图和信息图，确认素材来源、使用权限和替代文本，确保视觉素材辅助信息传达而非替代可编辑内容。
 examples_zh:
-  - 在当前任务中使用 PPTX 视觉素材编排
-  - 帮我将 PPTX 视觉素材编排应用到当前项目中
+  - "帮我把这些已授权的产品截图和图标放进 PPTX 的对应页面"
+  - "给这页幻灯片挑选合适的示意图，并补上简洁的替代文本"
 ---
 
 # PPTX Visual Assets

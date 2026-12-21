@@ -24,14 +24,12 @@ tags:
 examples:
   - Use harper for this task
   - Help me apply harper to my current project
-name_zh: 哈珀
+name_zh: "Harper 英文语法检查"
 description_zh: >-
-  使用 Harper 命令行 linter (harper-cli) 和语言服务器 (harper-ls)
-  在本地以毫秒为单位检查英语拼写和语法，无需将文本发送到任何服务器。当用户想要离线校对 Markdown、文档、代码注释或提交消息、向 CI
-  或预提交挂钩添加语法检查、将 harper-ls 连接到 Neovim 时使用，
+  Harper 是本地运行的英文拼写与语法检查工具，通过 harper-cli 和 harper-ls 毫秒级检查且不上传文本，可接入编辑器、CI 和提交钩子，适合注重隐私的写作校对。
 examples_zh:
-  - 使用 harper 执行此任务
-  - 帮助我将 harper 应用到我当前的项目中
+  - "用 Harper 检查发布说明里的拼写和语法错误"
+  - "在 CI 里加一步，文档出现英文语法问题就让 PR 失败"
 ---
 
 # Harper — private, instant grammar checking for docs and code comments

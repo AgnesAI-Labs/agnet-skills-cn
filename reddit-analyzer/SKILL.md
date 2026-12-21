@@ -17,11 +17,12 @@ tags:
 examples:
   - Use reddit analyzer for this task
   - Help me apply reddit analyzer to my current project
-name_zh: Reddit舆情分析
-description_zh: 分析Reddit帖子情绪倾向、主流共识、核心论点与讨论模式，洞察社区真实观点。
+name_zh: "Reddit 舆情分析"
+description_zh: >-
+  分析 Reddit 帖子与评论的整体情绪、社区共识、主要正反观点和争议话题，并提取讨论模式，输出结构化的社区舆论分析结果。
 examples_zh:
-  - 使用Reddit舆情分析完成此任务
-  - 帮我将Reddit舆情分析应用到当前项目中
+  - "帮我分析这个 Reddit 帖子里大家的情绪和主要争议点"
+  - "总结这个 subreddit 讨论中支持者和反对者的核心论点"
 ---
 
 # Reddit Thread Analyzer

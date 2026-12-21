@@ -17,11 +17,12 @@ tags:
 examples:
   - Use git worktree manager for this task
   - Help me apply git worktree manager to my current project
-name_zh: Worktree管理
-description_zh: 在同一仓库并行多分支或多 Agent 开发时，创建端口与环境隔离的 Git Worktree 并清理旧工作树。
+name_zh: "Git Worktree 管理"
+description_zh: >-
+  在同一个仓库并行开发多个分支或运行多个智能体时，用脚本创建带隔离端口和环境变量的 worktree，并在清理前检测过期分支和未提交改动。
 examples_zh:
-  - 使用 Git Worktree 管理处理此任务
-  - 帮我将 Git Worktree 管理应用到当前项目中
+  - "给这个仓库新开一个 worktree 跑功能分支，自动分配不冲突的端口并复制 .env。"
+  - "检查有哪些已合并的 worktree，安全清理掉并提醒其中的未提交改动。"
 ---
 
 # Git Worktree Manager

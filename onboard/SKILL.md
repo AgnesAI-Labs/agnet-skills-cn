@@ -14,11 +14,12 @@ tags:
 examples:
   - Use onboard for this task
   - Help me apply onboard to my current project
-name_zh: 公司背景初始化
-description_zh: 当虚拟高管团队缺乏公司背景时使用，通过访谈创始人生成 company-context.md。
+name_zh: "公司背景访谈初始化"
+description_zh: >-
+  通过 12 个问题的创始人访谈收集公司基本情况、商业模式、财务状况和战略背景，生成供虚拟高管顾问读取的 ~/.claude/company-context.md。
 examples_zh:
-  - 对当前任务使用公司背景初始化
-  - 帮我在当前项目中完成公司背景初始化
+  - "我刚装上 c-level-agents，先帮我做一次公司背景访谈并生成上下文文件。"
+  - "把公司的阶段、人数、收入模式和 ICP 整理进 company-context.md。"
 ---
 
 # /cs-onboard — Founder Interview

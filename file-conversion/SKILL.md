@@ -16,11 +16,12 @@ tags:
 examples:
   - Use file conversion for this task
   - Help me apply file conversion to my current project
-name_zh: 本地文件格式转换
-description_zh: 在本地完成图片、音频、视频、文档或数据文件的常见格式转换，自动选用工具、保留原文件并校验输出。
+name_zh: "本地文件格式转换"
+description_zh: >-
+  在用户本机完成图片、音频、视频、文档和数据文件之间的格式转换，自动选择已安装工具，保留原始文件并校验输出结果，全程不把文件上传到任何在线转换服务。
 examples_zh:
-  - 使用本地文件格式转换处理此任务
-  - 帮我将本地文件格式转换应用到当前项目
+  - "把这几张 HEIC 照片批量转成 JPG，保留原图"
+  - "把这个 PDF 转成 Markdown，输出后确认内容没有缺失"
 ---
 
 # Local file conversion

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use ai decision authority for this task
   - Help me apply ai decision authority to my current project
-name_zh: AI决策权限分级
-description_zh: 按业务风险与可逆性，将营销或 GTM 工作流划分为 AI 主导、人机协同或人工主导三级审批策略。
+name_zh: "AI 决策权限分级"
+description_zh: >-
+  按风险高低和可逆性把营销与 GTM 工作流划分为 AI 主导、人机协作和人工主导三档，判断哪些 AI 产出必须经人审核，适用于制定 AI 审核政策或上线前评估单个决策。
 examples_zh:
-  - 使用 AI 决策权限分级处理此任务
-  - 帮我将 AI 决策权限分级应用到当前项目中
+  - "帮我判断邮件标题批量生成和对外披露审批这两件事，哪些可以全交给 AI"
+  - "给我们的营销团队写一份 AI 审核政策，按风险把 30 个流程分到三个权限区"
 ---
 
 # AI Decision Authority

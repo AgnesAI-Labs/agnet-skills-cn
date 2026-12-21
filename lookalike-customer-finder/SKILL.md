@@ -18,11 +18,12 @@ tags:
 examples:
   - Use lookalike customer finder for this task
   - Help me apply lookalike customer finder to my current project
-name_zh: 相似客户挖掘
-description_zh: 基于优质客户特征与技术栈、增长信号分析，匹配100+相似企业以拓展目标客户名单。
+name_zh: "相似客户挖掘"
+description_zh: >-
+  根据现有最佳客户的特征，结合企业画像、技术栈和增长信号做相似度评分，挖掘 100 家以上高匹配度的目标客户并生成分级名单。
 examples_zh:
-  - 使用相似客户挖掘完成此任务
-  - 帮我将相似客户挖掘应用到当前项目中
+  - "以我们签下的 10 家大客户为样本，找一批相似的公司"
+  - "帮我生成一份带相似度评分的 B2B 目标客户名单"
 ---
 
 # Lookalike Customer Finder

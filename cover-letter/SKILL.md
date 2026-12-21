@@ -20,11 +20,12 @@ tags:
 examples:
   - Use cover letter for this task
   - Help me apply cover letter to my current project
-name_zh: 求职信
-description_zh: 创建引人注目的个性化求职信，帮助您在求职申请中脱颖而出。当用户要求撰写求职信、起草工作申请信、创建兴趣信、撰写动机信或针对特定公司和职位个性化申请时使用。
+name_zh: "求职信撰写"
+description_zh: >-
+  针对具体职位与公司撰写个性化求职信，分析岗位描述、把候选人经历与岗位要求逐项对应，输出有说服力的申请信，也支持改写或针对新职位润色现有求职信。
 examples_zh:
-  - 使用求职信来完成此任务
-  - 帮助我将求职信应用于我当前的项目
+  - "根据这份后端工程师岗位 JD 和我的简历，帮我写一封求职信"
+  - "我想转行做产品经理，帮我把之前的求职信改得更贴合这个新岗位"
 ---
 
 # Cover Letter

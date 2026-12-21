@@ -23,13 +23,12 @@ tags:
 examples:
   - Use react doctor for this task
   - Help me apply react doctor to my current project
-name_zh: 反应医生
+name_zh: "React Doctor 代码扫描"
 description_zh: >-
-  React Doctor 使用确定性规则扫描 React 代码库，并报告错误、效果和状态错误、性能问题、可访问性错误、安全问题和可维护性热点。当用户要求审核
-  React、Next.js、Vite、Expo 或 React Native 项目时使用，检查 AI 代理为 React 错误、门拉请求编写的内容
+  React Doctor 使用确定性规则扫描 React 代码库，报告 bug、effect 与状态错误、性能问题、无障碍错误、安全问题和可维护性隐患，可用于 PR 门禁。
 examples_zh:
-  - 使用 React doctor 来完成此任务
-  - 帮助我将React Doctor应用到我当前的项目中
+  - "帮我扫一下这个 React 项目，看看有哪些 useEffect 和状态管理问题"
+  - "把 react-doctor 接进 CI，只在新增改动上检查并阻断阻塞性问题"
 ---
 
 # React Doctor — deterministic health check for React code

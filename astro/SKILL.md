@@ -21,13 +21,12 @@ tags:
 examples:
   - Use astro for this task
   - Help me apply astro to my current project
-name_zh: 天文
+name_zh: "Astro 内容站点构建"
 description_zh: >-
-  使用 Astro 的岛屿架构协助构建内容驱动的网站。在创建默认情况下附带零 JavaScript
-  的静态网站、博客、文档或营销页面时使用。触发词：astro、静态站点、岛屿架构、内容集合、SSG、混合渲染、astro 组件。
+  使用 Astro 的岛屿架构构建内容型网站，默认零 JavaScript，适合博客、文档站和营销页，支持内容集合、静态生成与按需混合渲染。
 examples_zh:
-  - 使用 astro 执行此任务
-  - 帮助我将 astro 应用到我当前的项目中
+  - "用 Astro 的 Content Collections 帮我搭一个带分类的博客站点"
+  - "在这个 Astro 静态站点里给评论区加一个可交互的 React 组件"
 ---
 
 # Astro

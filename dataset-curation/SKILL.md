@@ -17,11 +17,12 @@ tags:
 examples:
   - Use dataset curation for this task
   - Help me apply dataset curation to my current project
-name_zh: 微调数据集构建
-description_zh: 整理、格式化并校验 SFT 与偏好训练数据集，涵盖对话模板、序列打包、合成数据与数据卡编写。
+name_zh: "微调数据集构建"
+description_zh: >-
+  为监督微调和偏好训练准备、格式化并校验数据集，覆盖训练格式选择、聊天模板与损失掩码、序列打包、合成数据配比规则以及训练前撰写 dataset card。
 examples_zh:
-  - 在当前任务中使用微调数据集构建
-  - 帮我将微调数据集构建应用到当前项目中
+  - "把这份原始问答数据转成 SFT 训练格式，套用聊天模板并做序列打包"
+  - "给这批偏好数据配比一部分合成数据，并写一份 dataset card"
 ---
 
 # Dataset Curation

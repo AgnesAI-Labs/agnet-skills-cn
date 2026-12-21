@@ -18,11 +18,12 @@ tags:
 examples:
   - Use brand positioning audit for this task
   - Help me apply brand positioning audit to my current project
-name_zh: 品牌定位审计
-description_zh: 诊断品牌定位问题（ICP 清晰度、差异化与背书），适用于表达不清或定位同质化场景（非文案撰写）。
+name_zh: "品牌定位审计"
+description_zh: >-
+  从理想客户清晰度、价值主张、差异化、证据可信度、信息市场匹配和竞争区隔六个维度诊断品牌定位问题，找出根本症结并给出可直接使用的改写文案。
 examples_zh:
-  - 请使用品牌定位审计完成此任务
-  - 帮我将品牌定位审计应用到当前项目中
+  - "客户总觉得我们的介绍很空泛，帮我做一次品牌定位审计"
+  - "我们和同行看起来差不多，帮我分析定位问题并重写核心价值主张"
 ---
 
 > **Optimized for Claude Code, Cursor, and any AI that accepts markdown instructions.**

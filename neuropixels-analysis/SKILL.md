@@ -19,11 +19,12 @@ tags:
 examples:
   - Use neuropixels analysis for this task
   - Help me apply neuropixels analysis to my current project
-name_zh: 神经像素记录分析
-description_zh: 使用 SpikeInterface 端到端分析 Neuropixels 细胞外记录，涵盖漂移校正、Kilosort4 分选与质控。
+name_zh: "Neuropixels 记录分析"
+description_zh: >-
+  基于 SpikeInterface 端到端分析 Neuropixels 细胞外电生理记录，覆盖 SpikeGLX、Open Ephys、NWB 数据加载、预处理、漂移校正、Kilosort4 峰电位分选、质量指标和单元筛选。
 examples_zh:
-  - 使用神经像素记录分析能力完成此任务
-  - 帮我将神经像素记录分析应用到当前项目中
+  - "用 SpikeInterface 处理一份 Neuropixels 2.0 记录，跑 Kilosort4 分选并做单元筛选"
+  - "帮我加载 SpikeGLX 数据，检查并校正电极漂移后计算质量指标"
 ---
 
 # Neuropixels Data Analysis

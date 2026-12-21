@@ -18,11 +18,12 @@ tags:
 examples:
   - Use ml pipeline workflow for this task
   - Help me apply ml pipeline workflow to my current project
-name_zh: MLOps 流水线编排
-description_zh: 构建从数据准备、模型训练、验证到生产部署的端到端 MLOps 流水线与自动化工作流。
+name_zh: "MLOps 流水线编排"
+description_zh: >-
+  搭建从数据准备、模型训练、验证到生产部署的端到端机器学习流水线，覆盖 Airflow、Dagster、Kubeflow 等 DAG 编排、数据校验、可复现训练与部署监控策略。
 examples_zh:
-  - 在当前任务中使用 MLOps 流水线编排
-  - 帮我将 MLOps 流水线编排应用到当前项目中
+  - "帮我设计一条从数据清洗、训练到上线部署的 MLOps 流水线"
+  - "用 Airflow 编排特征工程、模型训练和验证的 DAG 流程"
 ---
 
 # ML Pipeline Workflow

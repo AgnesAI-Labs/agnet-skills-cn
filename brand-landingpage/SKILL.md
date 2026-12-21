@@ -20,11 +20,12 @@ tags:
 examples:
   - Use brand landingpage for this task
   - Help me apply brand landingpage to my current project
-name_zh: 品牌落地页设计
-description_zh: 品牌优先的落地页设计助手，先调研配色与字体等品牌调性，再通过 Stitch 生成并迭代可部署的 HTML 页面。
+name_zh: "品牌落地页设计"
+description_zh: >-
+  先通过品牌访谈明确配色、字体和形状语言等视觉方向，再借助 Stitch 生成并迭代产品落地页或营销页，最终交付可直接部署的 HTML，适用于尚无既定视觉方向的单页落地页设计。
 examples_zh:
-  - 使用品牌落地页设计处理此任务
-  - 帮我将品牌落地页设计应用到当前项目
+  - "我的 SaaS 产品还没有视觉方向，帮我做品牌访谈并设计一个落地页"
+  - "基于刚才定的品牌色和字体，用 Stitch 做一版落地页并迭代到能直接部署"
 ---
 
 # Brand Landing Page Designer

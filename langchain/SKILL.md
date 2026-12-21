@@ -22,11 +22,12 @@ tags:
 examples:
   - Use langchain for this task
   - Help me apply langchain to my current project
-name_zh: LangChain开发
-description_zh: 用 Agent、Chain 和 RAG 构建 LLM 应用，支持多模型、ReAct、工具调用及向量检索。
+name_zh: "LangChain 应用开发"
+description_zh: >-
+  使用 LangChain 框架构建大语言模型应用，涵盖模型抽象、链、ReAct 智能体、工具调用、记忆和 RAG，支持 OpenAI、Anthropic、Google 等多家提供商。
 examples_zh:
-  - 使用 LangChain 完成此任务
-  - 帮我将 LangChain 应用到当前项目中
+  - "用 LangChain 搭一个带对话记忆的客服聊天机器人"
+  - "写一条 RAG 管线，用 LangChain 做向量检索并接入 OpenAI 生成回答"
 ---
 
 # LangChain - Build LLM Applications with Agents & RAG

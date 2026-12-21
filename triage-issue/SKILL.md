@@ -24,12 +24,12 @@ tags:
 examples:
   - Use triage issue for this task
   - Help me apply triage issue to my current project
-name_zh: 分类问题
+name_zh: "缺陷分诊建单"
 description_zh: >-
-  调查报告的错误并将其转变为其他人可以发现的跟踪器问题：检查重复项、重现问题、在代码中追踪其原因、评估严重性并编写测试优先的修复计划。当有人说“对这个错误进行分类”、“调查这个错误并提出问题”、“为什么会失败，把它写下来”、“用户
+  调查报告的缺陷并整理成他人可直接跟进的 issue，包括查重、复现问题、在代码中追踪根因、评估严重程度以及编写测试先行的修复计划，可通过 gh CLI 提交到 GitHub 或输出到文件。
 examples_zh:
-  - 使用分类问题执行此任务
-  - 帮助我将分类问题应用到我当前的项目中
+  - "用户反馈登录时偶发 500，帮我排查根因并整理成一个 GitHub issue"
+  - "这段 CI 失败的堆栈信息帮我分诊，评估严重级别并给出测试先行的修复方案"
 ---
 
 # Triage Issue

@@ -19,13 +19,12 @@ tags:
 examples:
   - Use better auth for this task
   - Help me apply better auth to my current project
-name_zh: 更好的身份验证
+name_zh: "Better Auth 身份认证"
 description_zh: >-
-  使用 Better Auth 将身份验证添加到任何框架。当用户要求实现身份验证、设置登录/注册、添加 OAuth 提供程序、实现会话管理或在
-  TypeScript 应用程序的身份验证库之间进行选择时使用。
+  基于 Better Auth 的 TypeScript 身份认证方案，支持邮箱密码、OAuth 登录、魔法链接、双因素认证、会话和组织管理，适配任意框架与数据库。
 examples_zh:
-  - 对此任务使用更好的身份验证
-  - 帮助我对当前项目应用更好的身份验证
+  - "给这个 Next.js 应用加上邮箱登录和 GitHub 登录"
+  - "用 Better Auth 配合 Drizzle 和 Postgres 实现会话管理和受保护路由"
 ---
 
 # Better Auth

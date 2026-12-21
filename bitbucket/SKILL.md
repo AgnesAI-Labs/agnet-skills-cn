@@ -23,14 +23,12 @@ tags:
 examples:
   - Use bitbucket for this task
   - Help me apply bitbucket to my current project
-name_zh: 位桶
+name_zh: "Bitbucket 代码托管"
 description_zh: >-
-  使用 Bitbucket Cloud 管理存储库、管道和代码审查。当用户要求设置 Bitbucket 存储库、为 CI/CD 配置 Bitbucket
-  Pipelines、管理拉取请求、设置分支权限、使用 Bitbucket REST API 2.0、创建
-  Webhook、管理部署环境、设置代码审查工作流程、与 Jira 集成、配置
+  管理 Bitbucket Cloud 的仓库、Pipelines CI/CD、拉取请求、分支权限、部署环境和 Webhook，并支持 REST API 2.0 与 Jira 集成。
 examples_zh:
-  - 使用 bitbucket 执行此任务
-  - 帮助我将 bitbucket 应用到我当前的项目中
+  - "在 FINTECH 工作区新建一个私有仓库，配置 CI 流水线和分支保护"
+  - "帮我把 Bitbucket 的合并检查配成需要两个审批，并关联 Jira 问题"
 ---
 
 # Bitbucket

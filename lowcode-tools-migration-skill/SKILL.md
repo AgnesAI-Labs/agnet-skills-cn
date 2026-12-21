@@ -28,11 +28,12 @@ tags:
 examples:
   - Use lowcode tools migration skill for this task
   - Help me apply lowcode tools migration skill to my current project
-name_zh: 低代码测试迁移
-description_zh: 将 mabl、Testim、Momentic、QA Wolf、Functionize 等低代码托管测试迁移至 TestMu AI。
+name_zh: "低代码测试迁移至 TestMu AI"
+description_zh: >-
+  将 mabl、Testim、Momentic、QA Wolf、Functionize 等低代码或托管测试服务中的自动化测试迁移到 TestMu AI（原 LambdaTest），生成迁移计划并转换脚本。
 examples_zh:
-  - 请使用低代码测试迁移完成此任务
-  - 帮我将低代码测试迁移应用到当前项目中
+  - "我们用的是 mabl，想把测试迁到 TestMu AI，先给个迁移计划"
+  - "把 QA Wolf 里的 Playwright 测试仓库迁到 LambdaTest 要改哪些配置"
 ---
 
 # Low-code and managed test tools to TestMu AI migration

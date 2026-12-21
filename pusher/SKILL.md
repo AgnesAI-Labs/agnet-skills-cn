@@ -22,14 +22,12 @@ tags:
 examples:
   - Use pusher for this task
   - Help me apply pusher to my current project
-name_zh: 推杆
+name_zh: "Pusher 实时消息"
 description_zh: >-
-  Pusher Channels 是一种托管的实时消息传递服务：您的服务器通过 HTTP 触发事件，浏览器通过 WebSocket
-  接收事件，无需运行套接字基础设施。当用户想要使用 Pusher / Pusher-js
-  添加实时通知、仪表板、聊天、输入指示器或在线状态列表、授权私有和存在时，请使用此技能
+  基于 Pusher Channels 托管服务实现实时消息推送，服务端通过 HTTP 触发事件、浏览器经 WebSocket 接收，涵盖私有与 presence 频道鉴权、批量触发和 webhook 校验。
 examples_zh:
-  - 使用推送器执行此任务
-  - 帮助我将 Pusher 应用到我当前的项目中
+  - "给这个聊天页面加上 Pusher 的在线状态列表和输入中提示"
+  - "用 pusher-js 订阅私有频道并写一个服务端鉴权接口"
 ---
 
 # Pusher

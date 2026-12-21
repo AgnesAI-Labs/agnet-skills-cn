@@ -20,11 +20,12 @@ tags:
 examples:
   - Use sparse autoencoder training for this task
   - Help me apply sparse autoencoder training to my current project
-name_zh: 稀疏自编码器训练
-description_zh: 利用SAELens训练和分析稀疏自编码器（SAE），将神经网络激活分解为可解释特征，用于发现单语义表征与分析特征叠加现象。
+name_zh: "SAELens 稀疏自编码器"
+description_zh: >-
+  使用 SAELens 训练和分析稀疏自编码器，将神经网络的激活分解为可解释特征，涵盖加载预训练 SAE、自定义训练、超参数与评估指标，适合机制可解释性研究。
 examples_zh:
-  - 在这个任务中使用稀疏自编码器训练
-  - 帮我将稀疏自编码器训练应用到当前项目中
+  - "用 SAELens 加载预训练的 SAE 并分析这个语言模型的激活特征"
+  - "帮我在这个模型上训练一个自定义稀疏自编码器并评估重构效果"
 ---
 
 # SAELens: Sparse Autoencoders for Mechanistic Interpretability

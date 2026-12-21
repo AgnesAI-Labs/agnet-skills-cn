@@ -21,11 +21,12 @@ tags:
 examples:
   - Use stable diffusion image generation for this task
   - Help me apply stable diffusion image generation to my current project
-name_zh: SD 文生图模型
-description_zh: 基于 HuggingFace Diffusers 的 Stable Diffusion 图像生成，支持文生图、图生图、局部重绘与定制管线。
+name_zh: "Stable Diffusion 图像生成"
+description_zh: >-
+  通过 HuggingFace Diffusers 使用 Stable Diffusion 系列模型进行文生图、图生图、局部重绘、扩图与变体生成，支持 SD 1.5、SDXL、SD 3.0、Flux、ControlNet 与 LoRA，也可构建自定义扩散管线。
 examples_zh:
-  - 使用 Stable Diffusion 图像生成完成此任务
-  - 帮我将 Stable Diffusion 图像生成应用到当前项目中
+  - "帮我用 Stable Diffusion 和 Diffusers 写一个文生图脚本"
+  - "用 ControlNet 根据这张线稿生成一张彩色插画"
 ---
 
 # Stable Diffusion Image Generation

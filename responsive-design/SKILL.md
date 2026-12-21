@@ -17,11 +17,12 @@ tags:
 examples:
   - Use responsive design for this task
   - Help me apply responsive design to my current project
-name_zh: 现代响应式设计
-description_zh: 运用容器查询、流式排版、CSS Grid 与移动优先断点实现自适应布局与组件级响应。
+name_zh: "现代响应式设计"
+description_zh: >-
+  使用容器查询、流式排版、CSS Grid 和移动优先断点策略实现现代响应式布局，覆盖自适应界面、组件级响应行为和响应式图片等实践。
 examples_zh:
-  - 在当前任务中使用现代响应式设计
-  - 帮我将现代响应式设计应用到当前项目中
+  - "帮我把这个卡片组件改成用容器查询实现响应式布局"
+  - "给我设计一套移动优先的流式字号和断点方案"
 ---
 
 # Responsive Design

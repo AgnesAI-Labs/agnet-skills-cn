@@ -18,11 +18,12 @@ tags:
 examples:
   - Use hybrid cloud networking for this task
   - Help me apply hybrid cloud networking to my current project
-name_zh: 混合云网络架构
-description_zh: 通过 VPN 与专线配置本地基础设施与云平台间的高性能安全连接，助力构建混合云与跨云互联架构。
+name_zh: "混合云网络连接"
+description_zh: >-
+  配置本地数据中心与 AWS、Azure、GCP、OCI 等云平台之间的安全高速连接，涵盖 IPSec VPN、专线接入、BGP 路由，以及 Hub-and-Spoke、多区域和多云等混合网络模式。
 examples_zh:
-  - 使用混合云网络架构处理此任务
-  - 帮我将混合云网络架构应用到当前项目
+  - "设计一套把公司机房通过 IPSec VPN 接入 AWS 的混合云网络方案"
+  - "帮我对比用 Azure ExpressRoute 专线和 VPN 连接本地机房的成本与延迟"
 ---
 
 # Hybrid Cloud Networking

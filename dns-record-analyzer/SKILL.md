@@ -22,14 +22,12 @@ tags:
 examples:
   - Use dns record analyzer for this task
   - Help me apply dns record analyzer to my current project
-name_zh: dns记录分析器
+name_zh: "DNS 记录审计分析"
 description_zh: >-
-  审核域的 DNS 记录并进行故障排除，包括 A、AAAA、CNAME、MX、TXT、SPF、DKIM、DMARC、CAA 和 NS 记录。当有人需要验证
-  DNS 配置、调试 DNS 传播问题、检查电子邮件身份验证记录或审核域安全时使用。触发词：DNS
-  记录、dig、nslookup、SPF、DKIM、DMARC、MX 记录、DNS propag
+  审计并排查域名 DNS 记录，覆盖 A、AAAA、CNAME、MX、TXT、SPF、DKIM、DMARC、CAA 和 NS，校验邮件认证配置与安全最佳实践，诊断解析传播问题并生成审计报告。
 examples_zh:
-  - 使用 dns 记录分析器执行此任务
-  - 帮助我将 dns 记录分析器应用到我当前的项目中
+  - "帮我检查 example.com 的 SPF、DKIM 和 DMARC 记录是否配置正确"
+  - "我的邮件总进垃圾箱，查一下域名的 DNS 解析和 MX 记录有没有问题"
 ---
 
 # DNS Record Analyzer

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use serenity bdd skill for this task
   - Help me apply serenity bdd skill to my current project
-name_zh: Serenity 测试
-description_zh: 生成采用 Screenplay 模式、富文本报告并集成 Cucumber 的 Java Serenity BDD 测试。
+name_zh: "Serenity BDD 测试"
+description_zh: >-
+  用 Java 生成 Serenity BDD 测试，采用 Screenplay 模式、@Steps 步骤库、Cucumber 集成和丰富的活文档报告，并支持在 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 Serenity BDD 测试完成此任务
-  - 帮我将 Serenity BDD 测试应用到当前项目中
+  - "用 Screenplay 模式写一个登录流程的 Serenity BDD 测试"
+  - "把现有的 Cucumber 用例改写成带 @Steps 的 Serenity 测试"
 ---
 
 # Serenity BDD Skill

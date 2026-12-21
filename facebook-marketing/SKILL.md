@@ -21,14 +21,12 @@ tags:
 examples:
   - Use facebook marketing for this task
   - Help me apply facebook marketing to my current project
-name_zh: 脸书营销
+name_zh: "Facebook 营销"
 description_zh: >-
-  为页面、群组和广告创建、优化和自动化 Facebook 内容。当有人要求“扩展 Facebook 页面”、“创建 Facebook 广告”、“管理
-  Facebook 群组”、“Facebook API 集成”、“自动化 Facebook 发帖”、“Facebook 分析”或“Facebook
-  营销策略”时使用。涵盖页面、群组、图形 API 发布、广告管理器 API、Messe
+  为 Facebook 主页、群组和广告创建内容与增长策略，涵盖 Graph API 发布、Ads Manager API、Messenger 机器人和数据分析。
 examples_zh:
-  - 使用 Facebook 营销来完成此任务
-  - 帮助我将 Facebook 营销应用到我当前的项目中
+  - "给我们的 SaaS 社区制定一份 Facebook 群组互动和增长策略"
+  - "用 Graph API 写一个自动定时发布 Facebook 主页帖子的脚本"
 ---
 
 # Facebook Marketing

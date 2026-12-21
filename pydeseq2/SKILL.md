@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pydeseq2 for this task
   - Help me apply pydeseq2 to my current project
-name_zh: PyDESeq2 分析
-description_zh: 使用 PyDESeq2 进行批量 RNA-seq 差异表达分析，涵盖计数校验、Wald 检验与 FDR 校正。
+name_zh: "PyDESeq2 差异表达分析"
+description_zh: >-
+  使用 PyDESeq2 对批量 RNA-seq 数据进行差异表达分析，涵盖计数校验、公式设计、显式对比、Wald 检验、FDR 校正、系数匹配的 LFC 收缩以及结果可视化。
 examples_zh:
-  - 使用 pydeseq2 完成此任务
-  - 帮我将 pydeseq2 应用到当前项目中
+  - "用 PyDESeq2 对这份 RNA-seq 计数矩阵做差异表达分析，指定对照组和实验组对比"
+  - "帮我检查这个 PyDESeq2 分析的公式设计和 LFC 收缩设置是否合理"
 ---
 
 # PyDESeq2

@@ -20,13 +20,12 @@ tags:
 examples:
   - Use flutter for this task
   - Help me apply flutter to my current project
-name_zh: 颤动
+name_zh: "Flutter 跨平台开发"
 description_zh: >-
-  Flutter 的专家指南，Flutter 是 Google 的 UI 工具包，用于从单个 Dart 代码库构建针对移动、Web
-  和桌面的本机编译应用程序。帮助开发人员使用自定义小部件、状态管理、平台通道和生产部署构建高性能的跨平台应用程序。
+  使用 Google 的 Flutter 工具包，从单一 Dart 代码库构建移动、Web 和桌面端的原生编译应用，涵盖自定义组件、Riverpod 状态管理、GoRouter 导航、Dio 网络请求、平台通道与发布部署。
 examples_zh:
-  - 使用 flutter 来完成此任务
-  - 帮助我将 flutter 应用到我当前的项目中
+  - "帮我用 Flutter 和 Riverpod 搭一个跨平台应用的基础结构"
+  - "怎么通过平台通道在 Flutter 里调用原生 Android 代码"
 ---
 
 # Flutter — Cross-Platform UI Framework

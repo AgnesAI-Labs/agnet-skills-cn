@@ -17,11 +17,12 @@ tags:
 examples:
   - Use protect mcp setup for this task
   - Help me apply protect mcp setup to my current project
-name_zh: MCP 安全审计配置
-description_zh: 为 Claude Code 工具调用配置 Cedar 策略管控与 Ed25519 签名回执，构建可审计证据链。
+name_zh: "MCP 工具调用审计配置"
+description_zh: >-
+  为 Claude Code 的工具调用配置 Cedar 策略执行和 Ed25519 签名回执，让每次 Bash、Edit、Write 等调用都经过策略校验并留下可离线验证的审计证据，满足合规需求。
 examples_zh:
-  - 在当前任务中使用 MCP 安全审计配置
-  - 帮我将 MCP 安全审计配置应用到当前项目中
+  - "帮我给 Claude Code 配置 Cedar 策略和 Ed25519 签名回执，记录所有工具调用"
+  - "设置工具调用前的策略拦截，拒绝危险操作并生成可离线验证的审计记录"
 ---
 
 # protect-mcp — Policy Enforcement + Signed Receipts

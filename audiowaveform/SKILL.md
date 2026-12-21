@@ -22,13 +22,12 @@ tags:
 examples:
   - Use audiowaveform for this task
   - Help me apply audiowaveform to my current project
-name_zh: 音频波形
+name_zh: "audiowaveform 音频波形"
 description_zh: >-
-  从音频文件生成波形可视化。当用户要求创建波形图像、构建音频播放器可视化、为网络播放器生成波形数据、创建播客剧集预览、构建音频缩略图、为社交媒体渲染波形
-  PNG、提取峰值数据为 JSON 或将波形生成集成到音频处理中时使用
+  基于 BBC 的 audiowaveform 工具从音频文件生成波形 PNG 图片，或导出 JSON 与二进制峰值数据，供播客播放器、音乐平台和社交媒体预览使用。
 examples_zh:
-  - 使用音频波形来执行此任务
-  - 帮助我将音频波形应用到我当前的项目中
+  - "给这期播客生成一张 1200 像素宽的波形预览图"
+  - "把这段音频转成 JSON 峰值数据，接进网页播放器"
 ---
 
 # Audiowaveform

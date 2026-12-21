@@ -20,13 +20,12 @@ tags:
 examples:
   - Use sql optimizer for this task
   - Help me apply sql optimizer to my current project
-name_zh: SQL优化器
+name_zh: "SQL 查询优化器"
 description_zh: >-
-  分析和优化 SQL 查询以提高性能。当用户要求优化查询、加速慢速查询、分析查询计划、添加索引、修复 N+1 查询、减少查询时间、调整数据库性能或重写 SQL
-  以提高效率时使用。支持 PostgreSQL、MySQL 和 SQLite。
+  针对 PostgreSQL、MySQL 和 SQLite 分析 SQL 查询的性能问题，重写低效语句、推荐合适索引、解读执行计划并修复 ORM 中的 N+1 查询，输出优化后的 SQL 与改动说明。
 examples_zh:
-  - 使用 sql 优化器执行此任务
-  - 帮助我将sql优化器应用到我当前的项目中
+  - "帮我优化这条 SQL 报表查询，现在要跑 20 秒，目标 1 秒内"
+  - "Django ORM 列表页触发了 N+1 查询，帮我找出并重写"
 ---
 
 # SQL Optimizer

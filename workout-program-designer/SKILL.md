@@ -17,11 +17,12 @@ tags:
 examples:
   - Use workout program designer for this task
   - Help me apply workout program designer to my current project
-name_zh: 健身训练方案设计
-description_zh: 按增肌、有氧或柔韧目标定制训练计划，包含渐进超负荷、休息日与减载周及居家/健身房适配。
+name_zh: "健身训练计划设计"
+description_zh: >-
+  按增肌力量、心肺耐力或柔韧性目标定制训练计划，包含渐进超负荷编排、休息日优化、居家与健身房适配和减量周安排。
 examples_zh:
-  - 使用健身训练方案设计完成此任务
-  - 帮我将健身训练方案设计应用到当前项目中
+  - "帮我制定一份每周四练的力量增肌计划，家里只有哑铃"
+  - "我最近训练停滞了，安排一个减量周并调整渐进超负荷"
 ---
 
 # Workout Program Designer

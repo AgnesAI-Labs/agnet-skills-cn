@@ -17,11 +17,12 @@ tags:
 examples:
   - Use prompt engineer toolkit for this task
   - Help me apply prompt engineer toolkit to my current project
-name_zh: 提示词工程工具箱
-description_zh: 用于营销团队 AI Prompt 的测试、版本管理与治理，上线前基于用例做 A/B 测试并追踪版本差异。
+name_zh: "提示词测试与版本治理"
+description_zh: >-
+  面向营销团队的提示词治理工具，用结构化用例做 A/B 测试和量化评分，用带 diff 的版本管理跟踪提示词变更，并建立回归检查，在提示词上线前把控质量。
 examples_zh:
-  - 使用提示词工程工具箱完成此任务
-  - 帮我将提示词工程工具箱应用到当前项目
+  - "帮我对这版营销文案提示词做 A/B 测试，看看哪个效果更好"
+  - "把这几个提示词变体纳入版本管理，并跑一遍回归测试"
 ---
 
 # Prompt Engineer Toolkit

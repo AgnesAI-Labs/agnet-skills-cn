@@ -21,14 +21,12 @@ tags:
 examples:
   - Use iron session for this task
   - Help me apply iron session to my current project
-name_zh: 铁赛
+name_zh: "iron-session 会话管理"
 description_zh: >-
-  使用 Iron-Session 将登录会话存储在加密、签名的 Cookie 中，因此 Next.js 或 Node.js
-  应用程序不需要会话数据库。当用户请求基于 cookie 的会话身份验证、无状态会话、App Router
-  的登录和注销流程、使用会话保护页面、轮换会话密码或将 Iron-Session 从 v8 升级到 v9 时使用。
+  使用 iron-session 将登录会话保存在加密签名的 Cookie 中，让 Next.js 或 Node.js 应用无需会话数据库即可实现无状态登录认证。
 examples_zh:
-  - 使用铁会话来执行此任务
-  - 帮助我将 Iron 会话应用到我当前的项目中
+  - "帮我给 Next.js 16 应用加上基于 iron-session 的登录和退出流程"
+  - "把项目里的 iron-session 从 v8 升级到 v9，排查用户被登出的问题"
 ---
 
 # iron-session

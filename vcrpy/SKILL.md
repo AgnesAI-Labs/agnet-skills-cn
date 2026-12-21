@@ -22,14 +22,12 @@ tags:
 examples:
   - Use vcrpy for this task
   - Help me apply vcrpy to my current project
-name_zh: vcrpy
+name_zh: "VCR.py HTTP 录制回放"
 description_zh: >-
-  VCR.py 将 Python 测试进行的 HTTP 调用记录到盒式文件中，并在以后运行时重播它们，因此依赖第三方 API
-  的测试变得快速、离线和确定性。当用户要求停止测试真实的 API、在 pytest 中记录或重播 HTTP、修复不稳定的网络测试、将 API
-  密钥保留在记录的固定装置之外、重新记录时使用
+  VCR.py 把 Python 测试发出的 HTTP 请求录制到 cassette 文件并在后续运行中回放，让依赖第三方 API 的测试快速、离线且结果稳定，支持 pytest-recording 插件、记录模式、请求匹配控制和敏感信息脱敏。
 examples_zh:
-  - 使用 vcrpy 执行此任务
-  - 帮助我将 vcrpy 应用到我当前的项目中
+  - "让计费测试不要再请求真实汇率 API，用 cassette 录制一次后离线回放"
+  - "把 pytest 里的外部 HTTP 交互录下来，避免 CI 因第三方接口不稳定而失败"
 ---
 
 # VCR.py — record and replay HTTP in Python tests

@@ -22,15 +22,12 @@ tags:
 examples:
   - Use checkov for this task
   - Help me apply checkov to my current project
-name_zh: 检查
+name_zh: "Checkov 基础设施扫描"
 description_zh: >-
-  Checkov
-  是一款开源静态分析工具，可扫描基础设施即代码（Terraform、CloudFormation、Kubernetes、Helm、Dockerfile、ARM、Bicep
-  等）是否存在安全错误配置和合规性违规。使用它在部署前扫描 Terraform 或 Kubernetes 清单，使用 SARIF 输出向 CI/CD
-  添加安全门，抑制发现结果
+  用开源工具 Checkov 对 Terraform、CloudFormation、Kubernetes、Helm、Dockerfile 等基础设施代码做静态安全与合规扫描，可接入 CI 并编写自定义策略。
 examples_zh:
-  - 使用 checkov 执行此任务
-  - 帮助我将 checkov 应用到我当前的项目
+  - "给我们的 Terraform 仓库加一道 Checkov 安全门禁，先不阻塞所有人的合并"
+  - "Checkov 报了我们 Deployment 的几条问题，帮我看看该改哪些"
 ---
 
 # Checkov — Infrastructure as Code Security Scanner

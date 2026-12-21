@@ -19,13 +19,12 @@ tags:
 examples:
   - Use gcp bigquery for this task
   - Help me apply gcp bigquery to my current project
-name_zh: gcp bigquery
+name_zh: "BigQuery 数据仓库分析"
 description_zh: >-
-  使用 Google BigQuery 分析海量数据集。对 PB 级数据运行 SQL 查询，实时加载和流式传输数据，创建具体化视图，并直接在 SQL 中使用
-  BigQuery ML 构建机器学习模型。
+  使用 Google BigQuery 对海量数据运行 SQL 查询，支持数据加载与实时流式写入、物化视图、BigQuery ML 以及 SQL 中的 Gemini 函数。
 examples_zh:
-  - 使用 gcp bigquery 执行此任务
-  - 帮助我将 gcp bigquery 应用到我当前的项目中
+  - "建一张按日期分区的埋点事件表，并写一个聚合查询给看板用"
+  - "用 BigQuery ML 在 SQL 里训练一个预测用户流失的模型"
 ---
 
 # GCP BigQuery

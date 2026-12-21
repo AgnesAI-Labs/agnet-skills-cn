@@ -21,14 +21,12 @@ tags:
 examples:
   - Use deno deploy for this task
   - Help me apply deno deploy to my current project
-name_zh: de 部署
+name_zh: "Deno Deploy 部署"
 description_zh: >-
-  Deno Deploy 是一个无服务器平台，可在 Deno 上运行 JavaScript 和 TypeScript 应用程序，并具有集成构建、Deno KV
-  数据库、cron 作业和预览 URL。在将 Deno、Node 或框架应用程序部署到 console.deno.com、使用“deno
-  deploy”命令、设置每个上下文的环境变量、附加 Deno KV 或迁移 Deploy Cla 时使用
+  在 Deno Deploy 无服务器平台上部署 JavaScript 和 TypeScript 应用，支持自动构建、Deno KV 数据库、定时任务和预览链接，也可迁移旧版 Deploy Classic 项目。
 examples_zh:
-  - 使用 deno 部署来执行此任务
-  - 帮助我将 eno 部署应用到我当前的项目
+  - "帮我把这个 Deno 应用部署到 Deno Deploy，并挂载一个 Deno KV 数据库。"
+  - "这个项目还在用 deployctl，帮我迁移到新版 Deno Deploy 控制台。"
 ---
 
 # Deno Deploy

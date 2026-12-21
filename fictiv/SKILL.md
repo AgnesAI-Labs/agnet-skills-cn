@@ -24,11 +24,12 @@ tags:
 examples:
   - Use fictiv for this task
   - Help me apply fictiv to my current project
-name_zh: Fictiv 制造下单
-description_zh: 在浏览器端全流程操作 Fictiv 制造平台，完成 CAD 上传、报价、DFM 审查与下单。
+name_zh: "Fictiv 在线制造下单"
+description_zh: >-
+  在浏览器中端到端操作 Fictiv 按需制造平台：上传 CAD 零件，配置工艺、材料、表面处理、螺纹、公差和检验要求，获取即时或人工报价，处理 DFM 反馈，选择交期和地区，下单支付并跟踪订单与返单。
 examples_zh:
-  - 使用 fictiv 完成此任务
-  - 帮我将 fictiv 应用到当前项目中
+  - "帮我把这个 STEP 文件上传到 Fictiv 报个 CNC 加工的价"
+  - "查一下我在 Fictiv 上那个订单的交期状态，顺便看看 DFM 警告怎么改"
 ---
 
 # Fictiv: quote, order and troubleshoot custom parts

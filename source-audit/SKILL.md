@@ -20,11 +20,12 @@ tags:
 examples:
   - Use source audit for this task
   - Help me apply source audit to my current project
-name_zh: 信源核查审稿
-description_zh: 在发布带引用链接的稿件前逐条核验论点是否获来源支持，适用于审稿、fact-check 与对比评测，输出每条论点的核查结论。
+name_zh: "信源核查审稿"
+description_zh: >-
+  在发布前逐条核查稿件中引用的链接是否真正支持对应论断，给出 supported、partial、contradicted 等判定及原文引用证据，只做信源核实不做文字润色。
 examples_zh:
-  - 使用信源核查审稿完成此任务
-  - 帮我将信源核查审稿应用到当前项目
+  - "这篇对比文章里引用了十几个链接，发布前帮我逐条核查信源"
+  - "审一下这份工具推荐稿，看看哪些论断其实原文并没有支持"
 ---
 
 # Source Audit

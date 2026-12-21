@@ -19,11 +19,12 @@ tags:
 examples:
   - Use consciousness council for this task
   - Help me apply consciousness council to my current project
-name_zh: 多视角思维议会
-description_zh: 组织多视角思维议会，模拟不同思考原型、分离事实与假设并综合给出决策建议。
+name_zh: "多视角思维议会"
+description_zh: >-
+  组织多视角议会式推演，模拟不同思维原型对决策、研究取舍或创意难题展开辩论，区分事实、假设与价值判断并给出有条件的建议。
 examples_zh:
-  - 使用多视角思维议会完成此任务
-  - 帮我将多视角思维议会应用到当前项目中
+  - "针对这个研究方案，帮我组织一次多视角议会，看看各方会怎么论证"
+  - "这个艰难的选择我想听听不同角度的意见，包括唱反调的一方"
 ---
 
 # Consciousness Council

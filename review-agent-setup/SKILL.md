@@ -18,11 +18,12 @@ tags:
 examples:
   - Use review agent setup for this task
   - Help me apply review agent setup to my current project
-name_zh: AI 评审门禁配置
-description_zh: 为 Claude Code 评审智能体配置人工审批门禁与 Cedar 审计轨迹，管控 PR 评论与合并。
+name_zh: "AI 评审人工审批门禁"
+description_zh: >-
+  在 Claude Code 中为 AI 代理的 PR 评审、评论、合并和 CI 修改等操作配置人工审批门禁，用 Cedar 策略强制拦截并生成 Ed25519 签名的可审计回执。
 examples_zh:
-  - 在当前任务中使用 AI 评审门禁配置
-  - 帮我将 AI 评审门禁配置应用到当前项目中
+  - "给这个项目配置 AI 代理评审门禁，合并 PR 前必须人工批准"
+  - "帮我验证一下这些审批回执的签名是否完整"
 ---
 
 # review-agent-governance — Setup

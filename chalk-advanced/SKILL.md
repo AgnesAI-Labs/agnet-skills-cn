@@ -20,13 +20,12 @@ tags:
 examples:
   - Use chalk advanced for this task
   - Help me apply chalk advanced to my current project
-name_zh: 粉笔高级
+name_zh: "Chalk 终端配色"
 description_zh: >-
-  使用 Node.js 的可链接 API 在终端中粉笔颜色和样式文本（粗体、下划线、16/256/truecolor、背景）。在向 CLI
-  输出添加颜色、格式化日志消息、设置错误和警告样式、遵守 --no-color 和 FORCE_COLOR 或构建具有可读输出的开发人员工具时使用。
+  使用 Chalk 在 Node.js 终端中给文本加颜色、加粗和下划线，支持链式样式、256 色与真彩色，并正确处理 --no-color 和 FORCE_COLOR。
 examples_zh:
-  - 使用高级粉笔来完成此任务
-  - 帮助我将粉笔高级应用到我当前的项目中
+  - "给我的 CLI 测试结果输出加上绿红配色，并支持 --no-color"
+  - "用 Chalk 给日志里的错误和警告加不同颜色样式"
 ---
 
 # Chalk

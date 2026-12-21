@@ -19,11 +19,12 @@ tags:
 examples:
   - Use autoskill for this task
   - Help me apply autoskill to my current project
-name_zh: AutoSkill 归纳
-description_zh: 分析本地 Screenpipe 历史以识别重复科研工作流，匹配已有技能或生成新技能草稿。
+name_zh: "AutoSkill 技能发现"
+description_zh: >-
+  分析 Screenpipe 记录的近期工作窗口，识别重复出现的研究流程，匹配已有技能并生成新技能草稿或组合方案供审阅，检测与向量计算均在本地完成。
 examples_zh:
-  - 在当前任务中使用 AutoSkill 工作流归纳
-  - 帮我将 AutoSkill 工作流归纳应用到当前项目中
+  - "根据我最近一周的屏幕记录，看看有哪些重复流程可以沉淀成技能"
+  - "分析我这几天的工作轨迹，推荐几个适合固化成技能的流程"
 ---
 
 # autoskill

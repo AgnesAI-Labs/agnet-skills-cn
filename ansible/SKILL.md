@@ -20,13 +20,12 @@ tags:
 examples:
   - Use ansible for this task
   - Help me apply ansible to my current project
-name_zh: ansible
+name_zh: "Ansible 自动化运维"
 description_zh: >-
-  Ansible 是一种无代理自动化工具，可通过 SSH 从 YAML playbook
-  配置服务器并部署应用程序。当用户需要编写剧本、管理清单、创建角色、使用 Ansible Vault 保护机密或跨环境运行滚动多服务器部署时使用。
+  Ansible 是无代理自动化工具，通过 SSH 和 YAML playbook 配置服务器、部署应用，本技能覆盖 inventory、角色、Ansible Vault 加密和跨环境滚动部署。
 examples_zh:
-  - 使用 ansible 执行此任务
-  - 帮助我将ansible应用到我当前的项目中
+  - "写一个 Ansible playbook 给我两台 Web 服务器安装并配置 nginx"
+  - "帮我们做一次滚动发布，每次只更新两台服务器到 2.1.0 版本"
 ---
 
 # Ansible

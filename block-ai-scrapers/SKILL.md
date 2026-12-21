@@ -21,11 +21,12 @@ tags:
 examples:
   - Use block ai scrapers for this task
   - Help me apply block ai scrapers to my current project
-name_zh: 屏蔽 AI 爬虫
-description_zh: 拦截 AI 编程助手、WebFetch、CLI 爬虫及无头浏览器抓取网站或 API，同时保留 Googlebot 正常 SEO 收录。
+name_zh: "屏蔽 AI 爬虫"
+description_zh: >-
+  搭建并验证网站防护规则，阻止 Claude Code、Cursor、WebFetch、curl 和无头浏览器等抓取内容或消耗 API 额度，同时保留 Googlebot 正常索引。
 examples_zh:
-  - 使用屏蔽 AI 爬虫完成此任务
-  - 帮我将屏蔽 AI 爬虫应用到当前项目中
+  - "给官网加一套规则，阻止 AI 爬虫抓取付费数据集页面但别影响 Google 收录"
+  - "怎么防止别人用 Playwright 批量抓取我们 API 的数据"
 ---
 
 # Block AI scrapers and coding agents

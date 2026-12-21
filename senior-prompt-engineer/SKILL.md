@@ -17,11 +17,12 @@ tags:
 examples:
   - Use senior prompt engineer for this task
   - Help me apply senior prompt engineer to my current project
-name_zh: 资深提示词工程
-description_zh: 优化不稳定 Prompt、构建评估集、评测 RAG 检索质量并检查 Agent 工具配置。
+name_zh: "提示词工程与 LLM 评测"
+description_zh: >-
+  以评测驱动的方式优化提示词并衡量大语言模型质量：先建立基线评测集，再对比迭代效果、评分 RAG 检索与回答质量，并审查智能体工具配置，适用于提示词、聊天机器人或 RAG 回答不稳定的场景。
 examples_zh:
-  - 对当前任务调用资深提示词工程师
-  - 帮我在当前项目中优化提示词工程
+  - "我的 RAG 机器人回答经常不一致，帮我建立评测集并对比优化提示词"
+  - "帮我审查这个智能体的工具配置，找出导致回答不稳定的问题"
 ---
 
 # Senior Prompt Engineer

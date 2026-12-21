@@ -19,13 +19,12 @@ tags:
 examples:
   - Use refine for this task
   - Help me apply refine to my current project
-name_zh: 精炼
+name_zh: "Refine 管理后台框架"
 description_zh: >-
-  使用 Refine 构建数据密集型 React 应用程序。当用户要求使用 Refine 结合 REST、GraphQL 或自定义数据提供程序以及 Ant
-  Design 或 Material UI 创建管理面板、仪表板或 CRUD 界面时使用。
+  使用 Refine 开源 React 框架构建管理后台、仪表盘和 CRUD 等数据密集型应用，支持 REST、GraphQL 等数据源以及 Ant Design、Material UI 等界面库。
 examples_zh:
-  - 使用精炼执行此任务
-  - 帮助我将细化应用到我当前的项目中
+  - "用 Refine 和 Ant Design 搭一个订单管理后台的 CRUD 页面"
+  - "帮我把 Refine 4 的项目升级到 v5 并接上 GraphQL 数据源"
 ---
 
 # Refine — React Framework for Admin Panels

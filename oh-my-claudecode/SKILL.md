@@ -20,11 +20,12 @@ tags:
 examples:
   - Use oh my claudecode for this task
   - Help me apply oh my claudecode to my current project
-name_zh: Claude多代理协同
-description_zh: 编排多智能体 Claude Code 团队，支持角色分配、并行任务协调、上下文共享及复杂多 Agent 编程工作流。
+name_zh: "oh-my-claudecode 多代理编排"
+description_zh: >-
+  在 Claude Code 中编排多智能体团队，为并行代理分配角色、共享上下文并协调计划、执行、验证、修复的流水线，可混用 Claude、Codex、Gemini 等模型。
 examples_zh:
-  - 使用 oh-my-claudecode 处理此任务
-  - 帮我将 oh-my-claudecode 应用到当前项目中
+  - "用 oh-my-claudecode 开一个团队模式，并行完成这个重构任务。"
+  - "配置多个 Claude Code 代理分工做前端和后端，并自动合并冲突。"
 ---
 
 # oh-my-claudecode

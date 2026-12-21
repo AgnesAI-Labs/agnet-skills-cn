@@ -25,12 +25,12 @@ tags:
 examples:
   - Use product marketing context for this task
   - Help me apply product marketing context to my current project
-name_zh: 产品营销背景
+name_zh: "产品营销背景文档"
 description_zh: >-
-  创建并维护“.claude/product-marketing-context.md”，这是一个记录产品是什么、谁购买、他们使用什么、每项声明背后的证据、客户措辞、定价和目标的源文件，以便以后的营销任务读取事实，而不是再次询问或猜测。从存储库和站点起草它，采访用户以获取
+  创建并维护 .claude/product-marketing-context.md 这一带来源标注的上下文文件，记录产品定位、目标买家、替代方案、证据、客户原话、定价与目标，供后续文案、SEO、投放等营销任务直接引用事实。
 examples_zh:
-  - 使用产品营销环境来执行此任务
-  - 帮助我将产品营销环境应用到我当前的项目中
+  - "先帮这个项目建立产品营销背景文档，作为后续文案任务的依据"
+  - "我们重新定位了产品，请更新营销背景文件里的定位和受众信息"
 ---
 
 # Product Marketing Context

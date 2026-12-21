@@ -25,13 +25,12 @@ tags:
 examples:
   - Use azure blob storage for this task
   - Help me apply azure blob storage to my current project
-name_zh: 天蓝色 blob 存储
+name_zh: "Azure Blob 存储"
 description_zh: >-
-  使用 Azure Blob 存储存储和管理非结构化数据。创建容器、上传和组织 blob、配置访问层（热、冷、存档）以优化成本，生成 SAS
-  令牌以实现安全临时访问，并设置生命周期管理策略。
+  使用 Azure Blob Storage 存储和管理非结构化数据，涵盖存储账户、容器与 Blob 操作、SAS 令牌、生命周期管理和 AzCopy 批量传输。
 examples_zh:
-  - 使用天蓝色 blob 存储来执行此任务
-  - 帮助我将 azure blob 存储应用到我当前的项目
+  - "帮我生成一个一小时后失效的 SAS 链接来分享季度报告"
+  - "写段 Python SDK 代码把本地图片批量上传到 Blob 容器"
 ---
 
 # Azure Blob Storage

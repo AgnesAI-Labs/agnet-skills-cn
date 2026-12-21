@@ -22,15 +22,12 @@ tags:
 examples:
   - Use pgvector for this task
   - Help me apply pgvector to my current project
-name_zh: pg向量
+name_zh: "pgvector 向量检索"
 description_zh: >-
-  pgvector 是一个 PostgreSQL
-  扩展，它将向量嵌入存储在普通表中并通过相似性搜索它们，因此不需要单独的向量数据库。当有人询问“Postgres
-  中的向量搜索”、“存储嵌入”、“pgvector”、“相似性搜索”、“使用 Postgres 进行 RAG”、“现有数据库中的语义搜索”或“HNSW 与
-  IVFFlat”时使用
+  pgvector 是 PostgreSQL 的向量扩展，可在普通表中存储嵌入向量并按相似度检索，无需单独的向量数据库。涵盖向量列类型、HNSW 与 IVFFlat 索引、过滤检索以及 Node.js 和 Drizzle ORM 用法。
 examples_zh:
-  - 使用 pgvector 执行此任务
-  - 帮我将 pgvector 应用到我当前的项目中
+  - "给现有文章表加 pgvector 列做语义搜索"
+  - "pgvector 的 HNSW 和 IVFFlat 索引该怎么选？"
 ---
 
 # pgvector

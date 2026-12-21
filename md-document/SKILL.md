@@ -21,11 +21,12 @@ tags:
 examples:
   - Use md document for this task
   - Help me apply md document to my current project
-name_zh: MD转交互文档
-description_zh: 将长篇规格说明、RFC 或报告转换为带悬浮目录、站内搜索与代码复制功能的单文件 HTML 页面。
+name_zh: "Markdown 转网页文档"
+description_zh: >-
+  把长篇 Markdown 文档转换为单文件 HTML 页面，带固定目录、搜索过滤、滚动定位和代码复制，适合规格书、RFC、报告和方案文档。
 examples_zh:
-  - 使用 MD 转交互文档处理此任务
-  - 帮我将 MD 转交互文档应用到当前项目中
+  - "把这份 RFC 文档转成带侧边目录和搜索功能的单文件 HTML"
+  - "把产品方案 Markdown 渲染成可直接分享的网页文档"
 ---
 
 # md-document — Long-form Markdown to HTML

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use mvp case builder for this task
   - Help me apply mvp case builder to my current project
-name_zh: MVP评选论证
-description_zh: 围绕MVP及奖项评选构建数据化论证材料，涵盖叙事框架、历届对比与反驳论点。
+name_zh: "MVP 奖项论证"
+description_zh: >-
+  为体育赛事 MVP 或各类奖项构建统计分析论证，包括叙事框架、与历届获奖者对比、高阶数据指标解释以及反驳对手观点的论据。
 examples_zh:
-  - 使用MVP评选论证完成此任务
-  - 帮我将MVP评选论证应用到当前项目中
+  - "帮我为这位球员写一份 MVP 论证，结合高阶数据和历届获奖者对比"
+  - "反驳一下对手球迷的论点，用统计数据和叙事框架说明他为什么该拿 MVP"
 ---
 
 # Mvp Case Builder

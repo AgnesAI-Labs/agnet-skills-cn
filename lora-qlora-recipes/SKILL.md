@@ -18,11 +18,12 @@ tags:
 examples:
   - Use lora qlora recipes for this task
   - Help me apply lora qlora recipes to my current project
-name_zh: LoRA/QLoRA配置
-description_zh: 配置 LoRA 与 QLoRA 有监督微调超参数，指导 rank、alpha、目标模块选择及全量微调对比。
+name_zh: "LoRA 与 QLoRA 微调配置"
+description_zh: >-
+  为 LoRA 和 QLoRA 监督微调配置当前最佳实践超参数，包括目标模块、rank 与 alpha、学习率选择，以及 LoRA、QLoRA 与全量微调的取舍。
 examples_zh:
-  - 在当前任务中使用 LoRA/QLoRA 配置
-  - 帮我将 LoRA/QLoRA 配置应用到当前项目中
+  - "帮我审一下这份 LoRA 训练配置，rank 和 alpha 设得合不合理"
+  - "7B 模型做 SFT，该选 LoRA 还是 QLoRA"
 ---
 
 # LoRA & QLoRA Recipes

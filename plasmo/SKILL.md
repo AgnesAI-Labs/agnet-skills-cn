@@ -22,14 +22,12 @@ tags:
 examples:
   - Use plasmo for this task
   - Help me apply plasmo to my current project
-name_zh: 等离子体
+name_zh: "Plasmo 浏览器扩展开发"
 description_zh: >-
-  Plasmo 是一个使用 React 和 TypeScript 构建浏览器扩展的框架：它从您的代码生成 Manifest V3
-  文件，捆绑弹出窗口、内容脚本、后台工作人员和选项页面，并为您提供热重载。当用户要求“构建 Chrome 扩展”、“使用 React
-  创建浏览器扩展”、“添加内容脚本 UI”、“u
+  Plasmo 是用 React 和 TypeScript 开发浏览器扩展的框架，按文件名约定自动生成 Manifest V3、打包弹窗、内容脚本、后台 worker 和选项页，并支持热重载。适用于开发 Chrome/Firefox 扩展及接入其存储和消息通信。
 examples_zh:
-  - 使用 plasmo 执行此任务
-  - 帮助我将 Plasmo 应用到我当前的项目中
+  - "用 Plasmo 做一个点击图标高亮网页关键词的 Chrome 扩展"
+  - "给这个 Plasmo 扩展加上右键菜单保存选中文本的功能"
 ---
 
 # Plasmo

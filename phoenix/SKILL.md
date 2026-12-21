@@ -21,11 +21,12 @@ tags:
 examples:
   - Use phoenix observability for this task
   - Help me apply phoenix observability to my current project
-name_zh: Phoenix 可观测性
-description_zh: 开源 AI 可观测性平台，支持 LLM 链路追踪、数据集评估及生产系统的实时监控分析。
+name_zh: "Phoenix 可观测性"
+description_zh: >-
+  Phoenix 是开源的 AI 可观测与评估平台，为 LLM 应用提供基于 OpenTelemetry 的追踪、数据集评估、实验对比和实时监控。适用于调试 LLM 应用链路、用 LLM-as-judge 做质量评估，以及自托管的生产 AI 监控。
 examples_zh:
-  - 使用 Phoenix 可观测性完成此任务
-  - 帮我将 Phoenix 可观测性应用到当前项目中
+  - "用 Phoenix 追踪这个 LangChain 应用的调用链路并排查问题"
+  - "在 Phoenix 里建一个数据集做提示词版本对比实验"
 ---
 
 # Phoenix - AI Observability Platform

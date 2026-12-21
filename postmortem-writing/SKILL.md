@@ -16,11 +16,12 @@ tags:
 examples:
   - Use postmortem writing for this task
   - Help me apply postmortem writing to my current project
-name_zh: 故障复盘文档
-description_zh: 撰写高效的无指责故障复盘报告，涵盖根因分析、事件时间线与改进行动项，持续优化事故响应机制。
+name_zh: "无指责故障复盘文档"
+description_zh: >-
+  指导撰写有效的无指责事后复盘文档，包含根因分析、事件时间线、影响评估和可执行的行动项，适用于事故复盘会议和改进应急响应流程。
 examples_zh:
-  - 使用故障复盘文档处理此任务
-  - 帮我将故障复盘文档应用到当前项目
+  - "帮我写一份线上故障复盘文档，包括时间线和 5 Whys 根因分析"
+  - "主持这次事故复盘会，帮我整理出可落地的改进项"
 ---
 
 # Postmortem Writing

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use weights and biases for this task
   - Help me apply weights and biases to my current project
-name_zh: W&B实验管理
-description_zh: 协作式MLOps平台W&B，支持自动记录实验日志、实时可视化训练曲线、超参数Sweeps寻优及模型注册表管理。
+name_zh: "Weights & Biases 实验管理"
+description_zh: >-
+  使用 Weights & Biases（W&B）记录和对比机器学习实验、实时可视化训练过程、用 sweep 调优超参数，并管理模型注册表与数据血缘。
 examples_zh:
-  - 在这个任务中使用 weights-and-biases
-  - 帮我将 weights-and-biases 应用到当前项目中
+  - "用 W&B 记录 PyTorch 训练的损失和指标，并对比几组超参数"
+  - "帮我定义一个 W&B sweep 自动搜索学习率和 batch size"
 ---
 
 # Weights & Biases: ML Experiment Tracking & MLOps

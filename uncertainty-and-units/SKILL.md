@@ -26,11 +26,12 @@ tags:
 examples:
   - Use uncertainty and units for this task
   - Help me apply uncertainty and units to my current project
-name_zh: 物理单位与不确定度
-description_zh: 利用pint和uncertainties追踪物理单位并传播测量不确定度，支持单位换算、量纲检查、GUM不确定度预算及蒙特卡洛传播。
+name_zh: "物理单位与不确定度"
+description_zh: >-
+  在科学计算中跟踪物理单位并传播测量不确定度，使用 pint 和 uncertainties 完成单位换算、量纲检查、GUM 不确定度预算、覆盖因子与蒙特卡洛传播、有效数字报告以及数量级合理性校验。
 examples_zh:
-  - 在这个任务中使用物理单位与不确定度工具
-  - 帮我将物理单位与不确定度工具应用到当前项目中
+  - "帮我检查这个公式里的单位换算有没有问题，并计算结果的合成不确定度"
+  - "根据这份校准证书生成 GUM 不确定度预算，给出 k=2 的扩展不确定度"
 ---
 
 # Uncertainty and units

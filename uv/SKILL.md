@@ -22,14 +22,12 @@ tags:
 examples:
   - Use uv for this task
   - Help me apply uv to my current project
-name_zh: 紫外线
+name_zh: "uv Python 工具链"
 description_zh: >-
-  使用一种快速命令行工具来安装 Python 软件包、创建虚拟环境、锁定依赖项并管理 Python 版本，该工具可替代
-  pip、pip-tools、pipx、poetry、pyenv 和 virtualenv。当用户要求设置 Python
-  项目、添加或升级依赖项、创建锁定文件、从requirements.txt 迁移、使用 inl 运行脚本时使用
+  使用 uv 这个单文件命令行工具完成 Python 包安装、虚拟环境创建、依赖锁定和 Python 版本管理，可替代 pip、pip-tools、pipx、poetry、pyenv 和 virtualenv。
 examples_zh:
-  - 使用 uv 执行此任务
-  - 帮我将 uv 应用到我当前的项目中
+  - "用 uv 建一个带 lockfile 的项目，把 requirements.txt 的依赖迁过来"
+  - "写一个带内联依赖的单文件脚本，用 uv run 直接跑起来"
 ---
 
 # uv — Fast Python package and project manager

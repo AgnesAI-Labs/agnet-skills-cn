@@ -18,11 +18,12 @@ tags:
 examples:
   - Use sales methodology implementer for this task
   - Help me apply sales methodology implementer to my current project
-name_zh: 销售方法论落地
-description_zh: 在团队落地MEDDIC、BANT、SPIN等销售方法论，生成对应话术、商机评分并规范筛选。
+name_zh: "销售方法论落地"
+description_zh: >-
+  在团队中落地 MEDDIC、BANT、Sandler、Challenger、SPIN 等销售方法论，生成框架专属问题、商机评分卡、销售培训和 30/60/90 推进计划。
 examples_zh:
-  - 使用销售方法论落地完成此任务
-  - 帮我将销售方法论落地应用到当前项目中
+  - "帮我们用 MEDDIC 给这个商机打分并列出下一步动作"
+  - "给团队设计一套落地 BANT 资格评估的培训计划"
 ---
 
 # Sales Methodology Implementer

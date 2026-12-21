@@ -18,11 +18,12 @@ tags:
 examples:
   - Use seo title optimization for this task
   - Help me apply seo title optimization to my current project
-name_zh: SEO 标题优化
-description_zh: 批量审计并重写 SEO 页面标题、title 标签、MDX 前置标题及 H1 对齐，优化 SERP 点击率并避免标题截断。
+name_zh: "SEO 标题优化"
+description_zh: >-
+  重写和审查页面标题、title 标签、MDX frontmatter 标题与 H1 一致性，围绕目标搜索词提升排名和点击率，支持批量优化整站标题。
 examples_zh:
-  - 使用 SEO 标题优化完成此任务
-  - 帮我将 SEO 标题优化应用到当前项目中
+  - "把这 20 个页面的 SEO 标题重写一遍，避免搜索结果被截断"
+  - "检查博客文章的 title 和 H1 是否一致，并给出优化后的标题"
 ---
 
 # SEO title optimization

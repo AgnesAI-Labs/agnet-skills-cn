@@ -22,14 +22,12 @@ tags:
 examples:
   - Use sanity for this task
   - Help me apply sanity to my current project
-name_zh: 理智
+name_zh: "Sanity 无头 CMS"
 description_zh: >-
-  Sanity 是一种无头 CMS，它将结构化内容存储在托管的内容湖中，在基于 React 的 Studio 中进行编辑并使用 GROQ 进行查询。在定义
-  Sanity 模式、编写 GROQ 查询、配置 Sanity Studio、渲染可移植文本或使用 next-sanity、草稿模式和可视化编辑将
-  Sanity 连接到 Next.js 时使用。触发词：理智、groq
+  Sanity 是托管在 Content Lake 上的无头 CMS，用 React Studio 编辑内容、用 GROQ 查询，支持 Schema 定义、Portable Text 渲染和 next-sanity 可视化编辑。
 examples_zh:
-  - 保持理智来完成此任务
-  - 帮助我将理智应用到我当前的项目中
+  - "给这个博客项目定义一个 Sanity 的 post 文档类型并在 Next.js 里列出文章"
+  - "写一条 GROQ 查询取出所有带图片的文章摘要"
 ---
 
 # Sanity

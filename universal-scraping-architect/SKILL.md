@@ -17,11 +17,12 @@ tags:
 examples:
   - Use universal scraping architect for this task
   - Help me apply universal scraping architect to my current project
-name_zh: 通用爬虫架构
-description_zh: 基于 Firecrawl 或本地 Python 构建网页、PDF 或分页 API 数据抓取器，并校验提取字段。
+name_zh: "通用数据抓取架构"
+description_zh: >-
+  为网站、PDF 或分页 API 设计稳健的数据抽取流水线，支持 Firecrawl API、本地 Python 和混合三种模式，并包含字段校验、路由选择和 token 预算控制。
 examples_zh:
-  - 使用通用爬虫架构处理此任务
-  - 帮我将通用爬虫架构应用到当前项目中
+  - "帮我设计一个抓取电商商品页价格和库存的流水线，带字段校验"
+  - "这个 PDF 报表解析脚本坏了，帮我改成更稳健的本地抽取流程"
 ---
 
 # Universal Scraping Architect

@@ -21,13 +21,12 @@ tags:
 examples:
   - Use llama cpp for this task
   - Help me apply llama cpp to my current project
-name_zh: llama.cpp推理
+name_zh: "llama.cpp 本地推理"
 description_zh: >-
-  在无NVIDIA显卡的CPU、Apple Silicon（M1/M2/M3）或消费级GPU上运行LLM推理，支持1.5-8 bit
-  GGUF量化，速度较PyTorch快4-10倍。
+  在没有 NVIDIA 硬件的 CPU、Apple Silicon 和消费级 GPU 上运行大模型推理，支持 GGUF 量化（1.5 到 8 位）以降低内存占用并提速，适合边缘部署、Mac 和 AMD/Intel 显卡场景。
 examples_zh:
-  - 在这个任务中使用 llama-cpp
-  - 帮我将 llama-cpp 应用到当前项目中
+  - "在 M3 Mac 上用 llama.cpp 跑量化后的 Qwen 模型，并开一个本地服务"
+  - "没有 CUDA 的 AMD 显卡怎么用 llama.cpp 做推理加速？"
 ---
 
 # llama.cpp

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use dnanexus integration for this task
   - Help me apply dnanexus integration to my current project
-name_zh: DNAnexus 集成
-description_zh: 使用 dx CLI、dxpy 与 Nextflow 在 DNAnexus 构建和运行可复现基因组流程。
+name_zh: "DNAnexus 基因组平台"
+description_zh: >-
+  使用 dx CLI、dxpy、applet、原生工作流、dxCompiler 和 Nextflow 在 DNAnexus 上构建和运行可复现的基因组学任务，涵盖数据传输、dxapp.json 开发、作业监控和项目自动化。
 examples_zh:
-  - 使用 dnanexus 集成工具完成此任务
-  - 帮我将 dnanexus 集成能力应用到当前项目中
+  - "帮我把这批测序文件传到 DNAnexus 并启动一个分析工作流。"
+  - "用 dxpy 写脚本批量监控 DNAnexus 上的作业状态和成本。"
 ---
 
 # DNAnexus Integration

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use lottie for this task
   - Help me apply lottie to my current project
-name_zh: Lottie 动效
-description_zh: 在 Web 应用中集成 lottie-web 播放 AE 导出的 JSON 或 .lottie 矢量动画，支持播放控制与事件监听。
+name_zh: "Lottie 动画播放"
+description_zh: >-
+  在网页中通过 lottie-web 播放 After Effects 导出的 JSON 或 dotLottie 矢量动画，支持播放控制、事件监听、运行时改色以及 React、Vue 集成。
 examples_zh:
-  - 使用 Lottie 完成此任务
-  - 帮我将 Lottie 应用到当前项目中
+  - "表单提交时用 Lottie 放一个加载动画"
+  - "把这段 Lottie 动画在 React 里改成品牌色，成功后播放一次"
 ---
 
 # Lottie

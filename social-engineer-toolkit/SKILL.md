@@ -20,13 +20,12 @@ tags:
 examples:
   - Use social engineer toolkit for this task
   - Help me apply social engineer toolkit to my current project
-name_zh: 社会工程师工具包
+name_zh: "Social Engineer Toolkit 社工测试"
 description_zh: >-
-  使用社会工程师工具包 (SET)
-  运行授权的红队社会工程评估。当用户要求模拟网络钓鱼活动以进行安全意识培训、克隆登录页面以进行批准的练习或在签署的协议下测试组织的人性化防御时使用。
+  基于 TrustedSec 开源的 Social Engineer Toolkit 开展经授权的红队社会工程评估，包括钓鱼邮件模拟、登录页克隆、二维码生成和载荷投递，强调授权范围与事后复盘。
 examples_zh:
-  - 使用社会工程师工具包完成此任务
-  - 帮助我将社会工程师工具包应用到我当前的项目中
+  - "我们签了授权的内部演练，帮我规划一次钓鱼邮件模拟"
+  - "在这次红队评估里克隆一个登录页做凭证收集演示"
 ---
 
 # Social Engineer Toolkit (SET)

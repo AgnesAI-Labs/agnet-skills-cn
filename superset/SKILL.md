@@ -22,13 +22,12 @@ tags:
 examples:
   - Use superset for this task
   - Help me apply superset to my current project
-name_zh: 超集
+name_zh: "Apache Superset 数据可视化"
 description_zh: >-
-  Apache Superset 是一个开源数据探索和可视化平台。了解 Docker 部署、数据库连接、图表创建、仪表板构建、SQL Lab 使用以及通过
-  REST API 进行编程访问。
+  基于 Apache Superset 搭建本地或单机 BI 环境，包括 Docker Compose 安装、连接数据库、SQL Lab 查询、通过 API 创建图表与仪表板及权限管理。
 examples_zh:
-  - 使用超集执行此任务
-  - 帮助我将超集应用到我当前的项目中
+  - "用 Docker Compose 在本机部署一个 Apache Superset 实例"
+  - "通过 Superset REST API 创建一张销售趋势图表并加入仪表板"
 ---
 
 # Superset

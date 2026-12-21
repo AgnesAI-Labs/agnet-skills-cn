@@ -16,11 +16,12 @@ tags:
 examples:
   - Use c level agents for this task
   - Help me apply c level agents to my current project
-name_zh: 虚拟高管团队
-description_zh: 组建虚拟高管决策团队，集成13位C-suite顾问与21个指令，统一路由并协调多角色决策。
+name_zh: "虚拟高管团队"
+description_zh: >-
+  通过斜杠命令和角色智能体组成虚拟高管团队，提供 13 个 C-suite 角色与 21 个命令，覆盖董事会会议、CFO/CMO/CPO 评审、office hours 和跨角色决策路由。
 examples_zh:
-  - 使用虚拟高管团队完成此任务
-  - 帮我在当前项目中调用虚拟高管团队进行决策
+  - "用虚拟高管团队开一次董事会，讨论要不要裁掉某条产品线"
+  - "让 CFO 视角评审一下我们的单位经济和现金流跑道"
 ---
 
 # c-level-agents — Founder-Mode Executive Team

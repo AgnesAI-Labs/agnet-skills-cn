@@ -14,11 +14,12 @@ tags:
 examples:
   - Use freeze for this task
   - Help me apply freeze to my current project
-name_zh: 决策冷静锁
-description_zh: 用于在高压下做出不可逆决策前设置冷静期锁定，防止仓促决定。
+name_zh: "决策冷静期锁定"
+description_zh: >-
+  针对融资、裁员、市场进入等不可逆或高成本决策设定一段冷静锁定期，期间除非触发预设终止条件，否则不得重新推翻或重新争论该决定。
 examples_zh:
-  - 将决策冷静锁用于当前任务
-  - 帮我在当前项目中应用决策冷静锁
+  - "我刚决定裁员，帮我给这个决定设置两周的冷静锁，防止之后反复改主意"
+  - "董事会对市场进入方案投票分歧很大，锁定这次决议，别让后续讨论再推翻"
 ---
 
 # /c-level-agents:freeze — Cooldown Lock on a Decision

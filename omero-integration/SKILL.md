@@ -17,11 +17,12 @@ tags:
 examples:
   - Use omero integration for this task
   - Help me apply omero integration to my current project
-name_zh: OMERO 显微数据集成
-description_zh: 通过 omero-py 与 OMERO CLI 审查和自动化显微镜数据工作流，管理元数据、ROI 与渲染。
+name_zh: "OMERO 显微数据集成"
+description_zh: >-
+  使用 omero-py、BlitzGateway 和 OMERO CLI 检查并自动化 OMERO.server 上的显微数据工作流，涵盖表格、注释、ROI、渲染以及受控的写入操作。
 examples_zh:
-  - 使用 omero 集成工具完成此任务
-  - 帮我将 omero 集成能力应用到当前项目中
+  - "帮我把这批显微图像的元数据从 OMERO 导出成表格。"
+  - "在 OMERO 里给这些图像批量添加注释和 ROI 标记。"
 ---
 
 # OMERO Integration

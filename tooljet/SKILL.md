@@ -22,14 +22,12 @@ tags:
 examples:
   - Use tooljet for this task
   - Help me apply tooljet to my current project
-name_zh: 工具喷射机
+name_zh: "ToolJet 低代码内部工具"
 description_zh: >-
-  ToolJet 是一个开源 (AGPL-3.0) 低代码平台，用于使用拖放构建器、SQL 和 REST 查询以及 JavaScript 或 Python
-  构建管理面板、仪表板和 CRUD 应用程序等内部工具。当用户要求构建内部工具或管理仪表板、将数据库或 API 连接到可视化应用程序、编写 ToolJet
-  查询和事件时使用
+  ToolJet 是开源的（AGPL-3.0）低代码平台，用拖拽构建器、SQL 与 REST 查询以及 JavaScript 或 Python 搭建管理面板、仪表盘和 CRUD 应用，支持连接 80 多种数据源，并可用 Docker 或 Helm 自托管。
 examples_zh:
-  - 使用 tooljet 执行此任务
-  - 帮助我将 tooljet 应用到我当前的项目中
+  - "用 ToolJet 搭一个订单管理后台，表格里能一键退款"
+  - "用 Docker Compose 在内部服务器自托管 ToolJet 并接入 Postgres"
 ---
 
 # ToolJet — Open-Source Low-Code App Builder

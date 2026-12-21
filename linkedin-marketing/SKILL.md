@@ -23,11 +23,12 @@ tags:
 examples:
   - Use linkedin marketing for this task
   - Help me apply linkedin marketing to my current project
-name_zh: LinkedIn 营销
-description_zh: 面向个人品牌、潜客获取与 B2B 营销的 LinkedIn 内容创作、轮播图排版、数据分析及 API 自动发布指南。
+name_zh: "领英营销与内容发布"
+description_zh: >-
+  撰写、优化并自动化发布 LinkedIn 内容，用于个人品牌、获客和 B2B 营销，涵盖帖子格式规范、LinkedIn Posts API 的图片与文档上传、公司主页发帖、OAuth 配置、数据分析和增长策略。
 examples_zh:
-  - 使用 LinkedIn 营销完成此任务
-  - 帮我将 LinkedIn 营销应用到当前项目中
+  - "写一条介绍新产品上线的 LinkedIn 帖子，并说明配图规格"
+  - "帮我用 LinkedIn Posts API 写脚本，每周自动给公司主页发一条动态"
 ---
 
 # LinkedIn Marketing

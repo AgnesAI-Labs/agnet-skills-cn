@@ -23,11 +23,12 @@ tags:
 examples:
   - Use orca for this task
   - Help me apply orca to my current project
-name_zh: Orca 多代理工作台
-description_zh: 开源桌面端多 Agent 调度工具，在独立 git worktree 中并行运行 Claude Code、Codex 等终端代理并支持 CLI 编排。
+name_zh: "Orca 多智能体工作台"
+description_zh: >-
+  Orca 是开源桌面应用，让 Claude Code、Codex、OpenCode 等终端编码智能体各自在独立 git worktree 中并行运行，并通过 CLI 脚本化管理 worktree、终端、diff 和智能体状态。
 examples_zh:
-  - 使用 Orca 处理此任务
-  - 帮我将 Orca 应用到当前项目中
+  - "用 Orca 让 Claude Code 和 Codex 在同一个 bug 上各跑一个 worktree，比较结果"
+  - "帮我在新 worktree 里启动一个智能体处理这个旁支任务"
 ---
 
 # Orca — run coding agents side by side in separate git worktrees

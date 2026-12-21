@@ -21,11 +21,12 @@ tags:
 examples:
   - Use provider resources for this task
   - Help me apply provider resources to my current project
-name_zh: Provider资源开发
-description_zh: 基于Plugin Framework开发Terraform资源与数据源，含CRUD、计划修改器、等待器及验收测试。
+name_zh: "Terraform Provider 资源开发"
+description_zh: >-
+  使用 Terraform Plugin Framework 开发 provider 的资源与数据源，涵盖 CRUD、schema 设计、计划修饰器与校验器、最终一致性等待、导入支持及验收测试覆盖要求。
 examples_zh:
-  - 使用 Provider 资源开发完成此任务
-  - 帮我在当前项目中开发 Terraform 资源与数据源
+  - "用 Plugin Framework 给这个 provider 加个资源，带导入和最终一致性等待"
+  - "审一下我刚写的这个资源实现，看看 schema、计划修饰器和错误处理有没有问题"
 ---
 
 # Terraform Provider Resources Implementation Guide

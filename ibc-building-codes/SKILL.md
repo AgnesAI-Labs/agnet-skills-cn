@@ -21,13 +21,12 @@ tags:
 examples:
   - Use ibc building codes for this task
   - Help me apply ibc building codes to my current project
-name_zh: IBC 建筑规范
+name_zh: "IBC 建筑规范"
 description_zh: >-
-  美国国际建筑规范 (IBC 2024) 参考：居住组别、建筑类型、高度和楼层限制、出口方式、居住负荷和住宅单元最小值，以 R-2
-  公寓楼为工作案例。在生成符合美国标准的建筑模型、根据 IBC 检查设计或解释占用类别时使用
+  美国国际建筑规范 IBC 2024 的参考，涵盖使用类别、建筑类型、高度与层数限制、疏散方式、人员荷载和住宅单元最低要求，可用于生成符合美国规范的建筑模型或校验设计。
 examples_zh:
-  - 使用 ibc 建筑规范执行此任务
-  - 帮助我将 ibc 建筑规范应用到我当前的项目中
+  - "这套底层餐厅、上面公寓的建筑该归为哪类使用类别，按 IBC 怎么算疏散人数"
+  - "帮我核对这栋三层 V-B 型公寓楼是否满足 IBC 2024 的高度和层数限制"
 ---
 
 # IBC Building Codes Reference

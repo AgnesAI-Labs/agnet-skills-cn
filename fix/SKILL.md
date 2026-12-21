@@ -14,11 +14,12 @@ tags:
 examples:
   - Use fix for this task
   - Help me apply fix to my current project
-name_zh: 用例稳定性修复
-description_zh: 诊断并修复失败或偶发抖动（flaky）的 Playwright 测试用例。
+name_zh: "Playwright 测试修复"
+description_zh: >-
+  诊断并修复失败或不稳定的 Playwright 测试，通过复现、抓取 trace、按分类定位根因，再实施针对性修复并验证，同时给出防复发建议。
 examples_zh:
-  - 对当前任务使用用例稳定性修复
-  - 帮我在当前项目中修复不稳定的测试
+  - "这个 checkout 测试在 CI 上失败但本地能过，帮我查一下原因"
+  - "登录测试偶尔失败，帮我抓 trace 定位并修掉"
 ---
 
 # Fix Failing or Flaky Tests

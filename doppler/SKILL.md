@@ -22,14 +22,12 @@ tags:
 examples:
   - Use doppler for this task
   - Help me apply doppler to my current project
-name_zh: 多普勒
+name_zh: "Doppler 密钥管理"
 description_zh: >-
-  使用 Doppler CLI 管理机密和环境变量。当用户想要设置
-  Doppler、将机密注入流程、管理项目和配置、上传或下载机密、创建服务令牌、使用机密模板或将 Doppler 与 Docker、Kubernetes 或
-  CI/CD 管道集成时使用。触发词：多普勒、秘密管理器、env
+  通过 Doppler CLI 管理密钥和环境变量，包括项目与配置管理、进程注入、批量导入导出、服务令牌和 Docker、Kubernetes、CI/CD 集成。
 examples_zh:
-  - 使用多普勒执行此任务
-  - 帮助我将多普勒应用到我当前的项目中
+  - "帮我用 doppler run 把密钥注入到本地开发进程里"
+  - "在 CI 里创建 Doppler 服务令牌，只读访问生产配置"
 ---
 
 # Doppler

@@ -22,13 +22,12 @@ tags:
 examples:
   - Use unreal engine for this task
   - Help me apply unreal engine to my current project
-name_zh: 虚幻引擎
+name_zh: "Unreal Engine 开发"
 description_zh: >-
-  虚幻引擎是 Epic Games 的实时 3D 引擎，用于游戏、建筑可视化、电影和模拟，使用蓝图（可视化脚本）或 C++ 进行编程。当用户要求编写
-  Unreal C++ 游戏类、向蓝图公开代码、设置增强输入、启用 Nanite、Lumen 或 World Partition、从
+  使用 Unreal Engine 开发实时 3D 项目，涵盖 C++ 玩法类、Blueprint 暴露、Enhanced Input、Nanite、Lumen、World Partition 等渲染特性以及命令行打包和 UnrealBuildTool 报错排查。
 examples_zh:
-  - 使用虚幻引擎执行此任务
-  - 帮助我将虚幻引擎应用到我当前的项目中
+  - "写一个 C++ 生命值组件，并把扣血接口暴露给 Blueprint 给策划使用"
+  - "CI 上打包 Unreal 项目时 UnrealBuildTool 编译失败，帮我看看原因"
 ---
 
 # Unreal Engine — AAA Game Engine

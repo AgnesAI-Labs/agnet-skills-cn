@@ -21,12 +21,12 @@ tags:
 examples:
   - Use batch processor for this task
   - Help me apply batch processor to my current project
-name_zh: 批处理器
+name_zh: "批量文件并行处理"
 description_zh: >-
-  通过并行执行批量处理多个文档。当用户要求批处理文件、一次转换多个文档、运行并行文件操作、批量重命名、批量转换或同时处理文件目录时使用。涵盖并行执行、错误处理和进度跟踪。
+  并行批量处理大量文档和文件，支持格式转换、数据提取、批量重命名与校验，提供并发控制、错误恢复和进度跟踪。
 examples_zh:
-  - 使用批处理器执行此任务
-  - 帮助我将批处理处理器应用到我当前的项目中
+  - "把 docs 目录下 200 个 Markdown 文件全部转成 PDF，限制同时跑 4 个"
+  - "批量给几百张图片提取文字，汇总成一份 CSV 表格"
 ---
 
 # Batch Processor

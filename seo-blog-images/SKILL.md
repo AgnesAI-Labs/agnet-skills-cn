@@ -20,11 +20,12 @@ tags:
 examples:
   - Use seo blog images for this task
   - Help me apply seo blog images to my current project
-name_zh: SEO 博客配图
-description_zh: 为 MDX/Astro/Next.js 等博客规划、生成、压缩并接入高点击率封面图与行内配图，执行严格图片 SEO 检查。
+name_zh: "SEO 博客配图"
+description_zh: >-
+  为博客文章规划、生成、压缩、校验并接入高点击率封面图和内联配图，支持 MDX、Astro、Next.js、Hugo 等，并检查图片 alt、文件名和 Core Web Vitals 属性。
 examples_zh:
-  - 使用 SEO 博客配图完成此任务
-  - 帮我将 SEO 博客配图应用到当前项目中
+  - "给这篇博客生成一张封面图，并补全 alt 文本和宽高属性"
+  - "审计博客里所有图片的文件名和 alt 是否符合 SEO 要求"
 ---
 
 # Blog images and image SEO

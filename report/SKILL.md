@@ -14,11 +14,12 @@ tags:
 examples:
   - Use report for this task
   - Help me apply report to my current project
-name_zh: 测试报告汇总
-description_zh: 汇总 Playwright 测试执行结果、状态与通过情况，生成清晰报告。
+name_zh: "Playwright 测试报告"
+description_zh: >-
+  汇总 Playwright 测试结果，解析 JSON 报告统计通过、失败、跳过和 flaky 用例及耗时，并生成 Markdown 报告、按需推送到 TestRail 或做历史趋势分析。
 examples_zh:
-  - 对当前任务生成测试报告汇总
-  - 帮我在当前项目中汇总测试报告
+  - "跑一下测试然后给我一份 Playwright 测试报告"
+  - "对比最近几次测试报告，看看哪些用例最近开始变得不稳定"
 ---
 
 # Smart Test Reporting

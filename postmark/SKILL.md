@@ -21,14 +21,12 @@ tags:
 examples:
   - Use postmark for this task
   - Help me apply postmark to my current project
-name_zh: 邮戳
+name_zh: "Postmark 事务邮件"
 description_zh: >-
-  Postmark 是一种用于交易邮件（例如密码重置、收据和通知）的电子邮件传送
-  API。当用户要求发送可靠的交易电子邮件、提高电子邮件送达率、使用带变量的电子邮件模板、批量发送、通过 Webhook 接收入站电子邮件或为 SaaS
-  应用程序设置电子邮件发送时使用。
+  Postmark 是专注事务邮件的邮件投递 API，用于发送密码重置、收据和通知等邮件，支持模板变量、批量发送、退信与投诉处理、入站邮件 webhook 以及提升送达率。
 examples_zh:
-  - 使用邮戳执行此任务
-  - 帮助我将邮戳应用于我当前的项目
+  - "用 Postmark 给 SaaS 应用发密码重置邮件，并使用带变量的模板"
+  - "帮我用 Postmark 批量发送一批收据邮件，并配置入站邮件 webhook"
 ---
 
 # Postmark

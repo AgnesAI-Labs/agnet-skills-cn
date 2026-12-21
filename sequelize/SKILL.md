@@ -21,14 +21,12 @@ tags:
 examples:
   - Use sequelize for this task
   - Help me apply sequelize to my current project
-name_zh: 续集
+name_zh: "Sequelize ORM 开发"
 description_zh: >-
-  Sequelize 是一个基于 Promise 的 Node.js ORM，支持 PostgreSQL、MySQL、MariaDB、SQLite 和 MS
-  SQL。当用户要求定义 Sequelize 模型、编写具有关联和预加载的查询、使用sequelize-cli 创建或运行迁移、使用事务或在 Node.js
-  或 TypeScript 后端调整连接池时使用。
+  Sequelize 是 Node.js 的 Promise 风格 ORM，支持 PostgreSQL、MySQL、MariaDB、SQLite 和 MSSQL，适用于定义模型、关联查询与预加载、用 sequelize-cli 执行迁移、事务处理和连接池调优。
 examples_zh:
-  - 使用sequelize 执行此任务
-  - 帮助我将sequelize应用到我当前的项目中
+  - "用 Sequelize 定义用户和文章模型，查询最新 10 个用户及其已发布文章"
+  - "写一个 sequelize-cli 迁移，安全地给表新增一列"
 ---
 
 # Sequelize — Node.js SQL ORM

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use clip for this task
   - Help me apply clip to my current project
-name_zh: CLIP 图文匹配
-description_zh: OpenAI 视觉语言模型，基于 4 亿图文对训练，支持零样本图像分类、图文匹配与跨模态检索。
+name_zh: "CLIP 图文模型"
+description_zh: >-
+  OpenAI 的视觉-语言模型，基于 4 亿图文对训练，支持零样本图像分类、图文相似度匹配和跨模态检索，适合图像搜索与内容审核。
 examples_zh:
-  - 使用 CLIP 完成此任务
-  - 帮我将 CLIP 应用到当前项目中
+  - "用 CLIP 对这批商品图片做零样本分类，不需要训练数据"
+  - "写个脚本用 CLIP 计算图片和文本的相似度，实现语义图片搜索"
 ---
 
 # CLIP - Contrastive Language-Image Pre-Training

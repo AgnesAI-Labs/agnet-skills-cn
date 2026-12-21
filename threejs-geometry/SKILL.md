@@ -17,11 +17,12 @@ tags:
 examples:
   - Use threejs geometry for this task
   - Help me apply threejs geometry to my current project
-name_zh: Three.js 几何体
-description_zh: 创建与塑形 Three.js 几何体：内置形状、3D 文字、顶点缓冲属性、合并、实例化、合批渲染、点云及线段。
+name_zh: "Three.js 几何体"
+description_zh: >-
+  创建和处理 three.js 几何体，包括内置形状、3D 文字、顶点缓冲与属性、合并、实例化、批处理、点云和线条，支持 WebGL 与 WebGPU/TSL。
 examples_zh:
-  - 使用 Three.js 几何体完成此任务
-  - 帮我将 Three.js 几何体应用到当前项目中
+  - "帮我用 three.js 的 BufferGeometry 自定义一个顶点数据的网格"
+  - "场景里要渲染几千棵树，帮我把几何体改成实例化网格"
 ---
 
 # Three.js Geometry

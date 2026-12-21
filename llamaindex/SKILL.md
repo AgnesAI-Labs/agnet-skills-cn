@@ -22,11 +22,12 @@ tags:
 examples:
   - Use llamaindex for this task
   - Help me apply llamaindex to my current project
-name_zh: LlamaIndex框架
-description_zh: 面向 RAG 的数据框架，擅长文档接入、索引构建与查询，适合文档问答与知识检索应用。
+name_zh: "LlamaIndex RAG 框架"
+description_zh: >-
+  LlamaIndex 是面向 RAG 的大模型应用数据框架，提供 300 多种数据连接器、向量索引和查询引擎，以及智能体、聊天引擎和多模态支持，适合文档问答、知识库检索和企业聊天机器人。
 examples_zh:
-  - 使用 LlamaIndex 完成此任务
-  - 帮我将 LlamaIndex 应用到当前项目中
+  - "用 LlamaIndex 搭一个能回答公司内部文档问题的 RAG 问答机器人"
+  - "把本地 PDF 和 Notion 数据用 LlamaIndex 建索引，再写一个带工具的查询代理"
 ---
 
 # LlamaIndex - Data Framework for LLM Applications

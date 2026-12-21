@@ -18,11 +18,12 @@ tags:
 examples:
   - Use ab test setup for this task
   - Help me apply ab test setup to my current project
-name_zh: AB测试方案设计
-description_zh: 在启动 A/B 或多变量测试前计算样本量，预先确定实验假设、核心指标与停止规则，避免被噪声误导。
+name_zh: "A/B 测试设计"
+description_zh: >-
+  在规划或上线 A/B、分流和多变量测试前确定假设、主指标与停止规则，并用样本量计算工具评估所需流量，避免因过早查看数据而误判显著性。也适用于判断已有实验结果是否显著。
 examples_zh:
-  - 使用 A/B 测试方案设计处理此任务
-  - 帮我将 A/B 测试方案设计应用到当前项目中
+  - "我打算把注册按钮改成绿色，帮我设计一个规范的 A/B 测试方案"
+  - "这个实验的转化率提升了 2%，样本量够不够，结果显著吗"
 ---
 
 # A/B Test Setup

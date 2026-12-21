@@ -16,11 +16,12 @@ tags:
 examples:
   - Use x twitter growth for this task
   - Help me apply x twitter growth to my current project
-name_zh: X 平台增长运营
-description_zh: 用于 X/Twitter 账号增长，覆盖推文、串推撰写、主页诊断、竞品分析及发帖规划。
+name_zh: "X 账号增长运营"
+description_zh: >-
+  帮助运营和增长 X（Twitter）账号，审计个人资料、分析竞争对手、规划发帖节奏并起草推文与长推文串。
 examples_zh:
-  - 使用 X 平台增长运营完成此任务
-  - 帮我将 X 平台增长运营应用到当前项目
+  - "帮我审计一下我的 X 个人资料和最近 30 条推文，给出改进建议"
+  - "针对我的开发者账号规划一周的发帖计划并起草几条推文"
 ---
 
 # X/Twitter Growth Engine

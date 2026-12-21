@@ -22,12 +22,12 @@ tags:
 examples:
   - Use realtime database for this task
   - Help me apply realtime database to my current project
-name_zh: 实时数据库
+name_zh: "实时应用数据库设计"
 description_zh: >-
-  当用户需要设计针对实时应用程序优化的数据库模式和查询时。当用户提到“聊天数据库”、“消息存储”、“实时同步”、“消息历史记录”、“未读计数”、“光标分页”、“事件源”或“实时数据”时使用。处理消息传递、活动源、通知和协作的架构设计
+  面向聊天、动态流、通知和协同编辑等实时应用的数据库 schema 与查询优化，涵盖消息存储、游标分页、未读计数和重连同步。
 examples_zh:
-  - 使用实时数据库执行此任务
-  - 帮助我将实时数据库应用到我当前的项目中
+  - "帮我设计一个聊天系统的消息表，历史记录用游标分页查询"
+  - "未读消息计数总是对不上，帮我设计可靠的未读统计方案"
 ---
 
 # Real-Time Database

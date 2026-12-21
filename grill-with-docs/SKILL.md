@@ -18,11 +18,12 @@ tags:
 examples:
   - Use grill with docs for this task
   - Help me apply grill with docs to my current project
-name_zh: 文档对齐拷问
-description_zh: 结合项目术语表与 ADR 决策文档对方案进行压力测试，并在决策敲定后同步更新文档。
+name_zh: "文档对齐方案拷问"
+description_zh: >-
+  用项目自己的 CONTEXT.md 术语表和 ADR 决策记录来拷问方案，扫描并核对文档与代码是否一致，在讨论过程中同步更新术语和决策记录。
 examples_zh:
-  - 使用文档对齐拷问处理此任务
-  - 帮我将文档对齐拷问应用到当前项目中
+  - "结合项目的 CONTEXT.md 和 ADR，拷问一下这个新方案是否和既有决策冲突。"
+  - "检查这份方案里的术语和术语表是否一致，把定下来的决策补进文档。"
 ---
 
 # Grill with Docs

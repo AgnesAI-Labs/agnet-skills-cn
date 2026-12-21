@@ -17,11 +17,12 @@ tags:
 examples:
   - Use stride analysis patterns for this task
   - Help me apply stride analysis patterns to my current project
-name_zh: STRIDE 威胁分析
-description_zh: 应用 STRIDE 方法论系统化识别安全威胁，适用于系统安全分析、威胁建模与安全文档编写。
+name_zh: "STRIDE 威胁分析"
+description_zh: >-
+  应用 STRIDE 方法论系统识别安全威胁，覆盖六类威胁分类和威胁分析矩阵，适用于系统架构安全评审、威胁建模会议、安全设计决策以及合规审计文档准备。
 examples_zh:
-  - 在当前任务中使用 STRIDE 威胁分析
-  - 帮我将 STRIDE 威胁分析应用到当前项目中
+  - "帮我用 STRIDE 对这套支付系统的架构做一次威胁建模"
+  - "给我们的微服务设计写一份 STRIDE 威胁分析文档"
 ---
 
 # STRIDE Analysis Patterns

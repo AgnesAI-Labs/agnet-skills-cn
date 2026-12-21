@@ -18,11 +18,12 @@ tags:
 examples:
   - Use grpo rlvr training for this task
   - Help me apply grpo rlvr training to my current project
-name_zh: GRPO 强化微调
-description_zh: 使用 GRPO 与 RLVR 训练推理及可验证任务，适用于数学、代码、工具调用与奖励函数设计调优。
+name_zh: "GRPO 可验证奖励训练"
+description_zh: >-
+  在任务成功与否可算法校验（数学、代码、工具调用、结构化输出）时，用 GRPO 和可验证奖励强化学习训练模型，并提供奖励检查门禁和变体选择。
 examples_zh:
-  - 在当前任务中使用 GRPO 强化微调
-  - 帮我将 GRPO 强化微调应用到当前项目中
+  - "这个数学推理任务有单元测试可以判分，配置一套 GRPO RLVR 训练。"
+  - "GRPO 训练出现奖励作弊或发散，检查奖励函数并选择合适的 GRPO 变体。"
 ---
 
 # GRPO & RLVR Training

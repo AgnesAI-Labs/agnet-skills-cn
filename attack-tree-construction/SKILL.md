@@ -17,11 +17,12 @@ tags:
 examples:
   - Use attack tree construction for this task
   - Help me apply attack tree construction to my current project
-name_zh: 攻击树构建
-description_zh: 构建全面攻击树以可视化威胁路径，用于梳理攻击场景、识别防御缺口与沟通安全风险。
+name_zh: "攻击树构建"
+description_zh: >-
+  构建完整的攻击树来可视化威胁路径，分析攻击场景、识别防御缺口，并用于渗透测试规划和向利益相关方沟通安全风险。
 examples_zh:
-  - 在当前任务中使用攻击树构建
-  - 帮我将攻击树构建应用到当前项目中
+  - "为我们的 Web 登录系统画一棵攻击树，列出主要攻击路径"
+  - "根据这棵攻击树找出防御薄弱环节并排出加固优先级"
 ---
 
 # Attack Tree Construction

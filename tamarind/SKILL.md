@@ -23,13 +23,12 @@ tags:
 examples:
   - Use tamarind for this task
   - Help me apply tamarind to my current project
-name_zh: Tamarind生信
+name_zh: "Tamarind 分子设计"
 description_zh: >-
-  通过REST API或MCP服务器调用Tamarind
-  Bio上的开源分子设计与结构生物学模型（AlphaFold、Boltz、RFdiffusion等），无需本地GPU。
+  通过 Tamarind Bio 的 REST API 或 MCP 云端运行 AlphaFold、RFdiffusion、ProteinMPNN、DiffDock 等开源分子设计与结构生物学工具，无需本地 GPU。
 examples_zh:
-  - 在这个任务中使用 tamarind
-  - 帮我将 tamarind 应用到当前项目中
+  - "用 Tamarind 的 API 提交一批蛋白序列做结构预测"
+  - "在 Tamarind 上用 DiffDock 做蛋白配体对接并查看结果"
 ---
 
 # Tamarind Bio

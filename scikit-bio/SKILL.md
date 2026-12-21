@@ -16,11 +16,12 @@ tags:
 examples:
   - Use scikit bio for this task
   - Help me apply scikit bio to my current project
-name_zh: Scikit-bio生信
-description_zh: 生物数据分析工具包，提供序列分析、比对、系统发育树、alpha/beta/UniFrac多样性指标、PCoA排序、PERMANOVA及FASTA读写。
+name_zh: "scikit-bio 生物信息分析"
+description_zh: >-
+  基于 scikit-bio 的生物数据分析工具，覆盖序列操作与比对、系统发育树、alpha/beta 多样性和 UniFrac 距离、PCoA 排序、PERMANOVA 检验以及 FASTA/Newick 读写，常用于微生物组研究。
 examples_zh:
-  - 在这个任务中使用 scikit-bio
-  - 帮我将 scikit-bio 应用到当前项目中
+  - "计算这组肠道菌群样本的 beta 多样性和 UniFrac 距离并做 PCoA 分析"
+  - "读取我的 FASTA 和 Newick 文件，构建系统发育树并计算 alpha 多样性"
 ---
 
 # scikit-bio

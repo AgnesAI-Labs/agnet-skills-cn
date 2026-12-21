@@ -21,11 +21,12 @@ tags:
 examples:
   - Use wordpress for this task
   - Help me apply wordpress to my current project
-name_zh: WordPress 开发
-description_zh: 开源内容管理系统 WordPress 开发与运维，支持 WP-CLI 脚本化、区块主题开发、REST API 扩展及无头架构。
+name_zh: "WordPress 开发"
+description_zh: >-
+  WordPress 开源 CMS 的安装、主题与插件开发，涵盖 WP-CLI 脚本、基于 theme.json 的区块主题、自定义文章类型与 REST 路由、无头前端集成。
 examples_zh:
-  - 使用 wordpress 完成此任务
-  - 帮我将 wordpress 应用到当前项目
+  - "用 WP-CLI 脚本批量注册自定义文章类型和 REST 路由"
+  - "基于 theme.json 开发一个区块主题并接到 Next.js 前端"
 ---
 
 # WordPress

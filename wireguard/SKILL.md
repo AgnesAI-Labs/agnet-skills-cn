@@ -22,11 +22,12 @@ tags:
 examples:
   - Use wireguard for this task
   - Help me apply wireguard to my current project
-name_zh: WireGuard 组网
-description_zh: 部署与管理 WireGuard VPN 隧道，支持服务端配置、Peer 密钥自动化、Mesh 组网、分流路由及点对点内网互联。
+name_zh: "WireGuard VPN 组网"
+description_zh: >-
+  部署和管理 WireGuard VPN 隧道，包括服务端配置、对端管理与自动签发、网状网络、分流、站点互联、DNS 集成和监控。
 examples_zh:
-  - 使用 wireguard 完成此任务
-  - 帮我将 wireguard 应用到当前项目
+  - "搭一个 WireGuard 服务端，并给 5 位同事生成客户端配置和二维码"
+  - "用 WireGuard 把两个办公室内网通过站点到站点隧道连起来"
 ---
 
 # WireGuard

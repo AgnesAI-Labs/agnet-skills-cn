@@ -20,13 +20,12 @@ tags:
 examples:
   - Use prometheus alertmanager for this task
   - Help me apply prometheus alertmanager to my current project
-name_zh: 普罗米修斯警报管理器
+name_zh: "Prometheus Alertmanager 告警路由"
 description_zh: >-
-  配置 Prometheus Alertmanager
-  以进行警报路由、分组、静默和通知传递。当用户需要设置警报接收器（Slack、PagerDuty、电子邮件）、定义路由树、管理静默和抑制规则或对警报传送管道进行故障排除时使用。
+  配置 Prometheus Alertmanager 实现告警路由、分组、静默和通知投递，包括 Slack、PagerDuty、邮件接收器配置、路由树、抑制规则以及高可用和故障排查。
 examples_zh:
-  - 使用 prometheus Alertmanager 执行此任务
-  - 帮助我将 prometheus Alertmanager 应用到我当前的项目中
+  - "配置 Alertmanager，支付故障才打电话，其他告警发 Slack"
+  - "web-02 要打补丁，帮我静默它两小时的告警"
 ---
 
 # Prometheus Alertmanager

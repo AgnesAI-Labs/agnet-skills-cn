@@ -21,15 +21,12 @@ tags:
 examples:
   - Use testcontainers for this task
   - Help me apply testcontainers to my current project
-name_zh: testcontainers
+name_zh: "Testcontainers 集成测试"
 description_zh: >-
-  当用户想要使用由 Testcontainers 管理的 Docker 容器运行具有真实依赖项的集成测试时。 Also use when the user
-  mentions "testcontainers," "integration testing with Docker," "database
-  integration tests," "containerized tests," or "test with real
-  database."对于没有容器的 API 模拟，请参阅mockoon 或wiremock。
+  使用 Testcontainers 管理的一次性 Docker 容器运行依赖真实服务的集成测试，可启动 PostgreSQL、MySQL、MongoDB、Kafka、RabbitMQ 等，支持 Node.js、Java、Python、Go 和 .NET。
 examples_zh:
-  - 使用测试容器来完成此任务
-  - 帮助我将测试容器应用到我当前的项目中
+  - "帮我用 Testcontainers 给这个服务写一个连接真实 PostgreSQL 的集成测试"
+  - "用 Testcontainers 在 Java 项目里启动 Kafka 容器测试消息消费"
 ---
 
 # Testcontainers

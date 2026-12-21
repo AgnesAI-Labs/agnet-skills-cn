@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pymc for this task
   - Help me apply pymc to my current project
-name_zh: PyMC 贝叶斯建模
-description_zh: 使用 PyMC 构建与检查贝叶斯概率模型，支持层级模型、NUTS 采样、后验预测检验与 PSIS-LOO 比较。
+name_zh: "PyMC 贝叶斯建模"
+description_zh: >-
+  使用 PyMC 构建和检验贝叶斯模型，涵盖层次模型、NUTS MCMC 采样、变分推断、后验预测检查、诊断以及 PSIS-LOO 模型比较。
 examples_zh:
-  - 使用 pymc 完成此任务
-  - 帮我将 pymc 应用到当前项目中
+  - "用 PyMC 构建一个分层贝叶斯模型，跑 NUTS 采样并做后验预测检查"
+  - "帮我用 PSIS-LOO 比较这两个 PyMC 模型的拟合效果"
 ---
 
 # PyMC Bayesian Modeling

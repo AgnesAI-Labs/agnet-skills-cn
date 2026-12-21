@@ -17,11 +17,12 @@ tags:
 examples:
   - Use solidity security for this task
   - Help me apply solidity security to my current project
-name_zh: Solidity 安全
-description_zh: 掌握智能合约安全最佳实践，防范常见漏洞并在区块链开发中落地安全的 Solidity 编码模式。
+name_zh: "Solidity 安全"
+description_zh: >-
+  智能合约安全最佳实践，涵盖重入、整数溢出、访问控制等常见漏洞的防范、安全的 DeFi 模式、Gas 优化以及合约审计准备。
 examples_zh:
-  - 使用 Solidity 安全处理此任务
-  - 帮我将 Solidity 安全应用到当前项目
+  - "帮我审计这份 Solidity 合约，重点看重入和访问控制漏洞"
+  - "写一个安全的 DeFi 质押合约，避免重入和整数溢出"
 ---
 
 # Solidity Security

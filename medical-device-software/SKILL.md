@@ -20,11 +20,12 @@ tags:
 examples:
   - Use medical device software for this task
   - Help me apply medical device software to my current project
-name_zh: 医疗器械软件合规
-description_zh: 解答医疗器械软件与 SaMD 的 IEC 62304 分级、SOUP/SBOM、追溯矩阵、IEC 81001-5-1 及 FDA 文档问题。
+name_zh: "医疗器械软件合规"
+description_zh: >-
+  针对医疗器械软件、SaMD 和受监管健康应用，评估 IEC 62304 安全等级、SOUP 与 SBOM 记录、追溯矩阵、IEC 81001-5-1 安全及 FDA 文档要求。
 examples_zh:
-  - 使用医疗器械软件合规完成此任务
-  - 帮我将医疗器械软件合规应用到当前项目
+  - "判断这款 SaMD 属于 IEC 62304 的哪个安全等级并列出所需文档"
+  - "检查我们的 SOUP 清单和追溯矩阵是否符合 IEC 62304 要求"
 ---
 
 # Medical Device Software

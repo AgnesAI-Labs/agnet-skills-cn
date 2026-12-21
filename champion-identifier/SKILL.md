@@ -17,11 +17,12 @@ tags:
 examples:
   - Use champion identifier for this task
   - Help me apply champion identifier to my current project
-name_zh: 内部支持者识别
-description_zh: 分析目标客户 LinkedIn 资料，从职位、履历与共同人脉评估潜在内部推动者并定制触达策略。
+name_zh: "内部支持者识别"
+description_zh: >-
+  分析目标客户的 LinkedIn 资料，从职位、职业路径、共同人脉和兴趣等维度评估并识别最可能支持你方案的内部拥护者，并给出沟通建议。
 examples_zh:
-  - 使用内部支持者识别完成此任务
-  - 帮我将内部支持者识别应用到当前项目
+  - "帮我分析 Acme 公司的几位负责人，找出谁最可能成为内部支持者"
+  - "根据这个 LinkedIn 资料判断对方是否是关键决策影响者，并给开场话术"
 ---
 
 # Champion Identifier

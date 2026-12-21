@@ -16,11 +16,12 @@ tags:
 examples:
   - Use presentation design enhancer for this task
   - Help me apply presentation design enhancer to my current project
-name_zh: PPT视觉优化
-description_zh: 将文字堆砌的幻灯片转化为视觉化故事，提供排版布局、图标搭配与数据可视化建议。
+name_zh: "PPT 视觉优化"
+description_zh: >-
+  把文字堆砌的幻灯片改造成有视觉叙事的演示文稿，针对布局调整、图标运用和数据可视化给出具体、可执行的改进建议。
 examples_zh:
-  - 使用PPT视觉优化完成此任务
-  - 帮我将PPT视觉优化应用到当前项目中
+  - "我这页 PPT 全是文字，帮我重新排版并建议用哪些图标"
+  - "把这份季度汇报里的数据改成更直观的图表展示"
 ---
 
 # Presentation Design Enhancer

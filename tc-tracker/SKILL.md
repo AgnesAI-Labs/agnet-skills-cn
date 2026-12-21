@@ -16,11 +16,12 @@ tags:
 examples:
   - Use tc tracker for this task
   - Help me apply tc tracker to my current project
-name_zh: 技术变更追踪
-description_zh: 以结构化变更记录跟踪技术修改，支持创建、更新与校验记录，方便跨 AI 会话交接工作。
+name_zh: "技术变更追踪"
+description_zh: >-
+  用结构化 JSON 记录代码变更，通过脚本创建、更新和校验技术变更记录，包含状态机与跨 AI 会话交接格式，便于追溯和续接工作。
 examples_zh:
-  - 使用技术变更追踪处理此任务
-  - 帮我将技术变更追踪应用到当前项目中
+  - "为这次接口重构创建一条技术变更记录并写明测试情况"
+  - "校验 docs/TC 目录下所有变更记录是否符合规范"
 ---
 
 # TC Tracker

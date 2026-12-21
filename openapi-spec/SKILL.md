@@ -22,11 +22,12 @@ tags:
 examples:
   - Use openapi spec for this task
   - Help me apply openapi spec to my current project
-name_zh: OpenAPI 规范
-description_zh: 编写与校验 OpenAPI 3.1 YAML/JSON 接口规范，使用 Redocly CLI 检查、生成 TS 类型与客户端并构建文档。
+name_zh: "OpenAPI 3.1 规范编写"
+description_zh: >-
+  编写 OpenAPI 3.1 规范并用 Redocly CLI 校验，再生成 TypeScript 类型、带类型的 fetch 客户端和 HTML 文档，保持规范持续有效。
 examples_zh:
-  - 使用 OpenAPI 规范处理此任务
-  - 帮我将 OpenAPI 规范应用到当前项目中
+  - "在 openapi.yaml 里新增一个归档项目的接口，并跑一遍 Redocly 校验。"
+  - "用 openapi-typescript 从这份规范生成 TypeScript 类型和客户端。"
 ---
 
 # OpenAPI Specification

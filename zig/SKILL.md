@@ -22,11 +22,12 @@ tags:
 examples:
   - Use zig for this task
   - Help me apply zig to my current project
-name_zh: Zig 系统编程
-description_zh: Zig 系统编程语言开发与构建指南，涵盖编译期求值、C 语言互操作、zig build、C 项目移植及新版本迁移适配。
+name_zh: "Zig 系统编程"
+description_zh: >-
+  Zig 是支持编译期求值、无缝 C 互操作、无隐藏控制流和垃圾回收的系统编程语言。适用于编写、构建、测试和交叉编译 Zig 代码，移植 C 项目，或修复因 Zig 版本升级（如 std.Io、Writergate）而编译失败的代码。
 examples_zh:
-  - 使用 zig 完成此任务
-  - 帮我将 zig 应用到当前项目
+  - "帮我修复这段 Zig 代码，升级到 0.17 后 std.io 相关 API 编译不过了"
+  - "在 Mac 上用 Zig 交叉编译出 Linux 和 Windows 的可执行文件"
 ---
 
 # Zig — Modern Systems Programming Language

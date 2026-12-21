@@ -23,11 +23,12 @@ tags:
 examples:
   - Use liveblocks for this task
   - Help me apply liveblocks to my current project
-name_zh: Liveblocks
-description_zh: 托管式实时协同平台，为 React/Next.js 应用提供实时光标、在线状态、共享存储、评论通知及协同文本编辑能力。
+name_zh: "Liveblocks 实时协作"
+description_zh: >-
+  使用 Liveblocks 为 React 或 Next.js 应用添加实时协作功能，包括实时光标、在线状态、共享存储、评论线程、通知和协同文本编辑器，涵盖 Provider 配置、hooks 使用和服务端鉴权接口。
 examples_zh:
-  - 使用 Liveblocks 完成此任务
-  - 帮我将 Liveblocks 应用到当前项目中
+  - "用 Liveblocks 给这个 React 白板加上实时光标和多人同步的形状"
+  - "帮我用 @liveblocks/node 写一个 Next.js 鉴权接口，并接入评论线程"
 ---
 
 # Liveblocks — Real-Time Collaboration SDK

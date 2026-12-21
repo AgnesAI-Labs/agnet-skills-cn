@@ -20,13 +20,12 @@ tags:
 examples:
   - Use excel processor for this task
   - Help me apply excel processor to my current project
-name_zh: Excel 处理器
+name_zh: "Excel 表格处理"
 description_zh: >-
-  读取、转换、分析和生成 Excel 和 CSV 文件。当用户要求打开电子表格、处理 Excel 数据、合并 CSV、创建数据透视表、清理数据、在 Excel
-  和 CSV 之间转换、添加公式、筛选行或从表格数据生成报告时使用。处理 .xlsx、.xls 和 .csv。
+  用 Python 读取、清洗、转换、分析并生成 Excel 与 CSV 文件，支持筛选、聚合、透视表、公式和报表导出，处理 .xlsx、.xls、.csv。
 examples_zh:
-  - 使用 Excel 处理器执行此任务
-  - 帮助我将 Excel 处理器应用到我当前的项目中
+  - "帮我清洗 customers.xlsx，按邮箱去重并把电话格式统一"
+  - "把这几份月度 CSV 合并，生成按区域汇总的透视表"
 ---
 
 # Excel Processor

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use nemo curator for this task
   - Help me apply nemo curator to my current project
-name_zh: NeMo数据清洗
-description_zh: 基于RAPIDS的多GPU加速LLM训练数据清洗工具，支持文本/图像/音视频处理，具备模糊与语义去重、质量过滤、PII脱敏与NSFW检测。
+name_zh: "NeMo Curator 数据清洗"
+description_zh: >-
+  NVIDIA 的 GPU 加速数据整理工具，面向大语言模型训练数据准备，支持文本、图像、视频、音频的模糊去重、质量过滤、PII 脱敏和 NSFW 检测，可跨 GPU 集群扩展。
 examples_zh:
-  - 在这个任务中使用 nemo-curator
-  - 帮我将 nemo-curator 应用到当前项目中
+  - "用 NeMo Curator 清洗一批 Common Crawl 网页数据并做模糊去重"
+  - "准备多模态训练集时，怎么用 NeMo Curator 过滤低质量图片和敏感内容？"
 ---
 
 # NeMo Curator - GPU-Accelerated Data Curation

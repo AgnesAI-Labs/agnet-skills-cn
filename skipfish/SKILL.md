@@ -22,13 +22,12 @@ tags:
 examples:
   - Use skipfish for this task
   - Help me apply skipfish to my current project
-name_zh: 跳鱼
+name_zh: "Skipfish 主动扫描"
 description_zh: >-
-  使用 SkipFish 爬网并探测 Web 应用程序，SkipFish 是一种快速主动安全扫描器，可以从字典中暴力破解路径、测试注入点并编写 HTML
-  报告。当用户要求扫描他们拥有的 Web 应用程序以查找隐藏目录、备份文件、XSS、SQL 注入或错误配置，或者想要快速执行字典驱动的第一遍时使用
+  使用 SkipFish 主动安全扫描器爬取并探测 Web 应用，通过字典爆破路径、测试注入点并输出 HTML 报告，适合自有站点的隐藏目录、备份文件、XSS 和 SQL 注入初步排查。
 examples_zh:
-  - 使用skipfish 执行此任务
-  - 帮助我将skipfish应用到我当前的项目中
+  - "用 SkipFish 扫一下我们自己的测试环境，找找隐藏目录和备份文件"
+  - "用字典驱动的方式快速初筛这个老系统的注入点，之后再手工验证"
 ---
 
 # SkipFish

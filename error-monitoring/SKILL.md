@@ -22,13 +22,12 @@ tags:
 examples:
   - Use error monitoring for this task
   - Help me apply error monitoring to my current project
-name_zh: 错误监控
+name_zh: "错误监控分析"
 description_zh: >-
-  分析应用程序错误日志并监控平台导出（Sentry、Datadog、Rollbar）以识别错误模式、重复项和严重性。当有人要求“审核错误”、“分析异常”、“查找噪音警报”、“删除重复错误组”或“分类生产错误”时使用。解析
-  JSON/CSV 错误导出并生成分类报告
+  解析 Sentry、Datadog、Rollbar 等平台导出的错误日志或 JSON、CSV，按根因归类去重、评估影响并输出分诊报告。
 examples_zh:
-  - 为此任务使用错误监视
-  - 帮助我将错误监控应用到我当前的项目中
+  - "分析这份 Sentry 导出的错误 JSON，找出重复告警和最严重的异常"
+  - "把这份 Datadog CSV 日志按根因分组，给我一份生产错误分诊报告"
 ---
 
 # Error Monitoring

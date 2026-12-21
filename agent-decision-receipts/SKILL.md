@@ -18,11 +18,12 @@ tags:
 examples:
   - Use agent decision receipts for this task
   - Help me apply agent decision receipts to my current project
-name_zh: Agent 决策存证
-description_zh: 在自主 Agent 执行部署、删除、支付或授权等有副作用操作时生成并校验防篡改签名凭证，满足 EU AI Act 第 12 条留痕要求。
+name_zh: "Agent 决策存证"
+description_zh: >-
+  当自主智能体执行部署、删除、付款、授权等会产生副作用的操作时，生成防篡改的签名凭证并在事后独立验证，也适用于欧盟 AI 法案第 12 条的记录留存要求。凭证记录操作者、内容和依据策略。
 examples_zh:
-  - 使用 Agent 决策存证完成此任务
-  - 帮我将 Agent 决策存证应用到当前项目
+  - "给这次生产环境部署生成一份可事后验证的决策凭证"
+  - "检查上周删除数据库的那次智能体操作凭证是否被篡改"
 ---
 
 # Agent Decision Receipts

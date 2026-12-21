@@ -21,11 +21,12 @@ tags:
 examples:
   - Use prompt guard for this task
   - Help me apply prompt guard to my current project
-name_zh: 提示词注入防护
-description_zh: Meta开发的86M提示词注入与越狱检测模型，支持8种语言、GPU推理低于2ms且召回率超99%，适用于RAG系统与恶意提示过滤。
+name_zh: "Prompt Guard 注入检测"
+description_zh: >-
+  Meta 的 86M 参数提示词注入与越狱检测模型，可过滤用户输入、第三方数据和 RAG 检索文档，支持多语言，延迟低于 2 毫秒，可用 HuggingFace 或批量处理方式部署。
 examples_zh:
-  - 在这个任务中使用 prompt-guard
-  - 帮我将 prompt-guard 应用到当前项目中
+  - "帮我用 Prompt Guard 过滤用户输入里的越狱尝试"
+  - "给 RAG 流程加一层批量检测，拦截检索文档中夹带的指令注入"
 ---
 
 # Prompt Guard - Prompt Injection & Jailbreak Detection

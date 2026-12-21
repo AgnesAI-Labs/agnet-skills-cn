@@ -19,11 +19,12 @@ tags:
 examples:
   - Use cowork contract renewal radar for this task
   - Help me apply cowork contract renewal radar to my current project
-name_zh: 合同续约雷达
-description_zh: 扫描合同文件夹提取续约日、自动续约及通知窗口，并通过 Cowork 自动创建提前提醒日历。
+name_zh: "合同续约雷达"
+description_zh: >-
+  扫描合同文件夹，提取每份合同的续约日期、自动续约条款、通知窗口和涨价条款，汇总成续约日历，并通过 Cowork 日历写入工具在通知截止日前创建提醒。
 examples_zh:
-  - 使用合同续约雷达完成此任务
-  - 帮我将合同续约雷达应用到当前项目
+  - "扫描这个合同文件夹，把所有自动续约和通知截止日整理成一张续约日历"
+  - "帮我给这些供应商合同的通知截止日前一周创建日历提醒"
 ---
 
 # Cowork Contract Renewal Radar

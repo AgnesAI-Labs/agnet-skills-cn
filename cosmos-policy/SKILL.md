@@ -21,11 +21,12 @@ tags:
 examples:
   - Use evaluating cosmos policy for this task
   - Help me apply evaluating cosmos policy to my current project
-name_zh: Cosmos策略评测
-description_zh: 在 LIBERO 和 RoboCasa 仿真环境中评测 NVIDIA Cosmos Policy，支持无头 EGL 渲染与推理延迟分析。
+name_zh: "NVIDIA Cosmos Policy 评测"
+description_zh: >-
+  在 LIBERO 和 RoboCasa 仿真环境中评测 NVIDIA Cosmos Policy 视觉-语言-动作模型，涵盖机器人操作评测的环境搭建、无头 GPU 渲染运行，以及在集群或本地 GPU 上分析推理延迟。
 examples_zh:
-  - 使用 Cosmos Policy 评测完成此任务
-  - 帮我将 Cosmos Policy 评测应用到当前项目中
+  - "帮我在 LIBERO 仿真环境里跑一轮 Cosmos Policy 的机器人操作评测"
+  - "统计 Cosmos Policy 在本机 GPU 上的推理延迟，并对比 RoboCasa 的基准表现"
 ---
 
 # Cosmos Policy Evaluation

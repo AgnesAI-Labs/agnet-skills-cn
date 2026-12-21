@@ -22,14 +22,12 @@ tags:
 examples:
   - Use thanos for this task
   - Help me apply thanos to my current project
-name_zh: thanos
+name_zh: "Thanos 指标长期存储"
 description_zh: >-
-  Thanos 通过对象存储中的长期指标存储、跨多个 Prometheus 服务器的全局查询视图、HA 对的下采样和重复数据删除来扩展
-  Prometheus。当要求将 Prometheus 指标保留数月或数年、从一个位置查询多个集群、以高可用性运行 Prometheus 或设置 Thanos
-  sidecar、查询、存储 g 时使用
+  Thanos 为 Prometheus 扩展对象存储中的长期指标存储、跨多个 Prometheus 的全局查询视图，以及高可用实例的下采样和去重，涵盖 sidecar、querier、store gateway、compactor 和 ruler 组件。
 examples_zh:
-  - 使用 Thanos 执行此任务
-  - 帮助我将thanos应用到我当前的项目中
+  - "帮我把 Prometheus 的指标保留两年，用 Thanos 上传到对象存储"
+  - "我有多个集群的 Prometheus，想用一个 Thanos Querier 统一查询"
 ---
 
 # Thanos

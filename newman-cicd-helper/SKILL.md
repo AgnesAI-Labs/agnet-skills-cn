@@ -25,11 +25,12 @@ tags:
 examples:
   - Use newman cicd helper for this task
   - Help me apply newman cicd helper to my current project
-name_zh: Newman CI/CD
-description_zh: 生成安装并运行 Newman 的 CI/CD 流水线配置，支持 GitHub Actions、GitLab CI、Jenkins 等。
+name_zh: "Newman CI/CD 流水线"
+description_zh: >-
+  生成可直接使用的 CI/CD 流水线配置，在 GitHub Actions、GitLab CI、Jenkins、Azure DevOps、CircleCI 或 Bitbucket 中安装并运行 Newman 执行 Postman 集合测试，支持输出 JUnit/HTML 报告和失败阻断。
 examples_zh:
-  - 请使用 Newman CI/CD 助手完成此任务
-  - 帮我将 Newman CI/CD 助手应用到当前项目中
+  - "帮我写一份 GitHub Actions 配置，每次 push 时用 Newman 跑 Postman 集合并上传 JUnit 报告"
+  - "在 Jenkins 声明式流水线里运行 Newman 测试，测试失败就中止构建"
 ---
 
 # Newman CI/CD Integration Generator

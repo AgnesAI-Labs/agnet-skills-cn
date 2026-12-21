@@ -21,11 +21,12 @@ tags:
 examples:
   - Use vite for this task
   - Help me apply vite to my current project
-name_zh: Vite 构建工具
-description_zh: 配置与使用前端构建工具 Vite，涵盖开发服务器、HMR 热更新、生产构建优化、插件配置及从 Webpack 迁移。
+name_zh: "Vite 构建工具"
+description_zh: >-
+  配置和使用 Vite 作为现代 Web 应用的前端构建工具，涵盖开发服务器、生产构建优化、插件配置、HMR 以及从 Webpack 或 Create React App 迁移。
 examples_zh:
-  - 使用 vite 完成此任务
-  - 帮我将 vite 应用到当前项目
+  - "把这个 Create React App 项目迁移到 Vite，保留原有的代理和路径别名配置"
+  - "帮我优化 Vite 的生产构建，拆分 vendor chunk 并开启 gzip 压缩"
 ---
 
 # Vite

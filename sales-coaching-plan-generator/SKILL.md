@@ -17,11 +17,12 @@ tags:
 examples:
   - Use sales coaching plan generator for this task
   - Help me apply sales coaching plan generator to my current project
-name_zh: 销售辅导计划
-description_zh: 针对销售薄弱环节制定个性化成长方案，含能力评估、通话复盘、陪访清单与认证追踪。
+name_zh: "销售辅导计划"
+description_zh: >-
+  根据销售人员的弱点制定个性化培养计划，涵盖技能评估、通话复盘、陪访检查清单、认证进度跟踪和阶段性里程碑。
 examples_zh:
-  - 使用销售辅导计划完成此任务
-  - 帮我将销售辅导计划应用到当前项目中
+  - "给这个新销售按成交率低的弱点制定一份 90 天辅导计划"
+  - "帮我设计一份销售陪访检查清单和通话复盘表"
 ---
 
 # Sales Coaching Plan Generator

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use claude landing composer for this task
   - Help me apply claude landing composer to my current project
-name_zh: 落地页分步构建
-description_zh: 基于 Next.js、Tailwind 与 Motion 分区块打造高级动效落地页，兼顾编辑级文案与质感。
+name_zh: "落地页分步构建"
+description_zh: >-
+  用 Next.js、Tailwind 和 Motion（Framer Motion）基于设计系统逐段搭建高端动态落地页，含编辑感文案和有意图的动效，避免模板化的 AI 生成感。
 examples_zh:
-  - 使用落地页分步构建完成此任务
-  - 帮我将落地页分步构建应用到当前项目
+  - "用 Next.js 和 Tailwind 帮我逐段搭一个产品落地页，包含 hero、功能和定价"
+  - "重写这个营销页的 hero 和 CTA 区块，让它看起来不像 AI 生成的"
 ---
 
 # Claude Landing Composer

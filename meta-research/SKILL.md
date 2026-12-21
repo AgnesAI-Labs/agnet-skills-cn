@@ -17,11 +17,12 @@ tags:
 examples:
   - Use meta research for this task
   - Help me apply meta research to my current project
-name_zh: 多源交叉研究
-description_zh: 用于高试错成本的战略研究、多产品对比或外部数据假设验证，通过多子任务并行检索并跨 3 个以上信源三角验证保存引文。
+name_zh: "多源交叉研究"
+description_zh: >-
+  针对决策代价高的研究任务，展开多路搜索与子智能体调查，对每条结论用三个以上来源交叉验证并保留来源引用，产出可复用的调研目录。
 examples_zh:
-  - 使用多源交叉研究完成此任务
-  - 帮我将多源交叉研究应用到当前项目
+  - "对比三家竞品的定价策略，每个结论都要有多个来源佐证"
+  - "验证这个市场假设，用外部数据交叉核对并保存所有引用来源"
 ---
 
 # Meta-Research — Disciplined Multi-Source Research

@@ -21,15 +21,12 @@ tags:
 examples:
   - Use rsync for this task
   - Help me apply rsync to my current project
-name_zh: rsync
+name_zh: "rsync 文件同步"
 description_zh: >-
-  rsync 在本地或通过 SSH 复制和同步文件，仅发送更改的部分。 Use when someone asks to "copy files to a
-  server", "sync two directories", "mirror a folder", "make incremental backups
-  with hard links", "deploy a build to a remote host", "resume a big transfer"
-  or "exclude node_modules when copying".
+  rsync 可在本地或通过 SSH 复制和同步文件，只传输变化的部分，支持镜像目录、排除规则、断点续传和硬链接增量备份，常用于部署与定时备份。
 examples_zh:
-  - 使用 rsync 执行此任务
-  - 帮助我将 rsync 应用到我当前的项目
+  - "把 dist 构建目录同步到服务器，但不要动 uploads 文件夹"
+  - "写一个保留 14 天快照的每日 rsync 备份脚本"
 ---
 
 # rsync

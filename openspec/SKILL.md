@@ -23,11 +23,12 @@ tags:
 examples:
   - Use openspec for this task
   - Help me apply openspec to my current project
-name_zh: OpenSpec 规范流
-description_zh: 规范驱动开发工具，让 AI 编程前先生成含提案、需求场景、设计与任务清单的可评审方案，再执行代码变更。
+name_zh: "OpenSpec 规范驱动开发"
+description_zh: >-
+  OpenSpec 提供命令行工具和斜杠命令，让 AI 编码代理在修改代码前先写出可评审的提案、带场景的需求、设计文档和任务清单，并把规范与变更保存在仓库中供 Claude Code、Codex 等工具共享。
 examples_zh:
-  - 使用 OpenSpec 处理此任务
-  - 帮我将 OpenSpec 应用到当前项目中
+  - "初始化 OpenSpec，并给登录限流功能提一个变更提案"
+  - "帮我校验并归档这个 OpenSpec 变更，把增量规范合并进主规范"
 ---
 
 # OpenSpec — Agree on the spec before the agent writes code

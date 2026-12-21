@@ -17,11 +17,12 @@ tags:
 examples:
   - Use backtesting frameworks for this task
   - Help me apply backtesting frameworks to my current project
-name_zh: 量化回测框架
-description_zh: 构建稳健的交易策略回测系统，妥善处理前视偏差、幸存者偏差及交易成本建模。
+name_zh: "量化回测框架"
+description_zh: >-
+  构建稳健的交易策略回测系统，正确处理前视偏差、幸存者偏差和交易成本，支持样本外滚动分析与策略对比验证。
 examples_zh:
-  - 在当前任务中使用量化回测框架
-  - 帮我将量化回测框架应用到当前项目中
+  - "帮我搭一个回测框架，避免前视偏差并计入手续费和滑点"
+  - "用滚动窗口分析验证这个均线策略在样本外是否有效"
 ---
 
 # Backtesting Frameworks

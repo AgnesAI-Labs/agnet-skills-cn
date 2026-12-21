@@ -22,11 +22,12 @@ tags:
 examples:
   - Use netdata for this task
   - Help me apply netdata to my current project
-name_zh: Netdata 监控
-description_zh: 实时主机与容器监控代理，零配置每秒采集数千指标，内置海量告警、仪表盘及本地 REST API。
+name_zh: "Netdata 监控"
+description_zh: >-
+  实时主机与容器监控代理，开箱即用采集每秒级指标，内置数百条告警规则，并在本地提供仪表板和 REST API，可导出指标到 Prometheus。
 examples_zh:
-  - 使用 Netdata 处理此任务
-  - 帮我将 Netdata 应用到当前项目中
+  - "在 VPS 上装 Netdata 并加一条内存使用率超过 90% 的告警"
+  - "通过 Netdata 的 REST API 查一下这台服务器现在 CPU 忙不忙"
 ---
 
 # Netdata — per-second monitoring with alerts out of the box

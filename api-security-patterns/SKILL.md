@@ -23,11 +23,12 @@ tags:
 examples:
   - Use api security patterns for this task
   - Help me apply api security patterns to my current project
-name_zh: API 安全模式
-description_zh: 设计并记录 API 认证授权与安全模式，涵盖 OAuth 2.0、JWT、RBAC/ABAC、CORS 及 OWASP 安全规范。
+name_zh: "API 安全模式"
+description_zh: >-
+  为 API 设计鉴权、授权与安全模式，涵盖 OAuth 2.0、JWT、API Key、RBAC/ABAC、CORS、多租户隔离和 OWASP API 安全清单。
 examples_zh:
-  - 请使用 API 安全模式完成此任务
-  - 帮我将 API 安全模式应用到当前项目中
+  - "帮我给这个 SaaS 接口设计 OAuth 2.0 和 RBAC 权限模型"
+  - "检查一下我当前的 JWT 方案，按 OWASP API 安全清单给出加固建议"
 ---
 
 # API Security & Auth Skill

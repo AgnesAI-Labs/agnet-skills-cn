@@ -20,11 +20,12 @@ tags:
 examples:
   - Use pricing change strategist for this task
   - Help me apply pricing change strategist to my current project
-name_zh: 调价策略顾问
-description_zh: 设计低流失率的涨价或套餐调整方案，测算营收与流失模型并产出全套客户沟通物料。
+name_zh: "涨价与调价策略"
+description_zh: >-
+  规划涨价或套餐调整并避免引发流失，按价格敏感度划分客户群、测算收入与流失情景、决定老客户保护与通知策略，并产出客户邮件、应用内通知、销售话术和客服 FAQ 全套沟通材料。
 examples_zh:
-  - 使用调价策略顾问完成此任务
-  - 帮我将调价策略顾问应用到当前项目中
+  - "我们准备把 Pro 套餐涨价 20%，帮我设计分群、老客户保留策略和通知方案"
+  - "整理一份涨价公告邮件和客服应对话术，尽量降低老客户流失"
 ---
 
 # Pricing Change Strategist

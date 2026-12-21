@@ -17,11 +17,12 @@ tags:
 examples:
   - Use data quality frameworks for this task
   - Help me apply data quality frameworks to my current project
-name_zh: 数据质量框架
-description_zh: 基于 Great Expectations、dbt tests 与数据契约落地数据质量校验，构建规范的数据验证规则。
+name_zh: "数据质量框架"
+description_zh: >-
+  用 Great Expectations、dbt tests 和数据契约实现数据质量校验，覆盖质量维度、测试金字塔、CI/CD 自动校验和监控，适合构建可靠的数据管道。
 examples_zh:
-  - 使用数据质量框架处理此任务
-  - 帮我将数据质量框架应用到当前项目
+  - "用 Great Expectations 给这张用户表写一套校验规则并生成报告"
+  - "在 dbt 里补全测试套件，并给上下游团队定义一份数据契约"
 ---
 
 # Data Quality Frameworks

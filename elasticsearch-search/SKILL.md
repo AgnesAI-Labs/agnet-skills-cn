@@ -20,13 +20,12 @@ tags:
 examples:
   - Use elasticsearch search for this task
   - Help me apply elasticsearch search to my current project
-name_zh: 弹性搜索搜索
+name_zh: "Elasticsearch 搜索"
 description_zh: >-
-  配置并使用 Elasticsearch
-  进行全文搜索、自定义分析器、聚合和索引管理。当用户需要设计搜索映射、编写复杂查询、构建聚合管道、调整相关性评分或优化搜索工作负载的索引性能时使用。
+  配置和使用 Elasticsearch 做全文搜索，涵盖索引映射、自定义分词器、聚合查询、相关性调优、搜索模板和索引生命周期管理。
 examples_zh:
-  - 使用elasticsearch搜索此任务
-  - 帮助我将elasticsearch搜索应用到我当前的项目中
+  - "帮我给商品索引设计映射和分词器，实现按关键词搜索和价格过滤"
+  - "用 Elasticsearch 聚合查询统计上周每小时错误率"
 ---
 
 # Elasticsearch Search

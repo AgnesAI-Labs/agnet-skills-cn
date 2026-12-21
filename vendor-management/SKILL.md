@@ -20,11 +20,12 @@ tags:
 examples:
   - Use vendor management for this task
   - Help me apply vendor management to my current project
-name_zh: 供应商管理
-description_zh: 评估与审计供应商：制定评分卡、追踪SLA合规与服务赔偿，以及评定第三方风险等级。
+name_zh: "供应商管理"
+description_zh: >-
+  面向 BizOps、IT 和供应商管理团队的持续供应商绩效评估方法，用脚本给供应商多维打分、跟踪 SLA 合规与服务水平抵扣、划分第三方风险等级，并给出保留、审查或替换建议。
 examples_zh:
-  - 使用供应商管理完成此任务
-  - 帮我对当前项目的供应商进行评分与合规审计
+  - "帮我给这 120 家 SaaS 供应商做一份季度记分卡，按 SLA 合规度排名"
+  - "一级供应商最近频繁出故障，用风险评估脚本判断该续约还是替换"
 ---
 
 # Vendor Management — Operational Third-Party Performance

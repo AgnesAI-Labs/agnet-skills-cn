@@ -21,14 +21,12 @@ tags:
 examples:
   - Use function calling for this task
   - Help me apply function calling to my current project
-name_zh: 函数调用
+name_zh: "函数调用与工具使用"
 description_zh: >-
-  函数调用（工具使用）允许 LLM 请求调用您自己的函数，同时您的代码运行它们并在循环中返回结果。涵盖 OpenAI Responses
-  API、Anthropic Messages API、并行调用、tool_choice、严格模式和错误处理。使用工具构建 AI 代理、让法学硕士查询 API
-  或数据库，或者创建
+  讲解如何让大语言模型通过工具调用请求执行自定义函数并回传结果，涵盖 OpenAI Responses API、Anthropic Messages API、并行调用、严格 schema 和错误处理。
 examples_zh:
-  - 使用函数调用执行此任务
-  - 帮助我将函数调用应用到我当前的项目
+  - "用 OpenAI Responses API 写一个能查询天气和数据库的智能体工具调用循环"
+  - "给这个 Claude Messages 接口加上并行工具调用和参数校验"
 ---
 
 # Function Calling

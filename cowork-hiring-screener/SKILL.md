@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork hiring screener for this task
   - Help me apply cowork hiring screener to my current project
-name_zh: 简历初筛助手
-description_zh: 对照职位描述批量筛选简历目录，输出带依据的候选人排序名单、邀约/婉拒邮件与面试包。
+name_zh: "简历初筛助手"
+description_zh: >-
+  给一份职位描述和一批简历，按实际要求逐项筛选候选人，给出带证据的排序名单，起草推进或拒绝邮件，并为入围者准备面试材料。
 examples_zh:
-  - 使用简历初筛助手完成此任务
-  - 帮我将简历初筛助手应用到当前项目
+  - "这是产品经理的 JD 和一堆简历，帮我筛出前五名并说明匹配依据"
+  - "根据筛选结果给通过和不通过的候选人分别起草通知邮件"
 ---
 
 # Cowork Hiring Screener

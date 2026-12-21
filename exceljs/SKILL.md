@@ -21,14 +21,12 @@ tags:
 examples:
   - Use exceljs for this task
   - Help me apply exceljs to my current project
-name_zh: exceljs
+name_zh: "ExcelJS 表格读写"
 description_zh: >-
-  使用 ExcelJS 生成和解析 Excel 电子表格 —
-  创建包含多个工作表、样式单元格、公式、图表、图像和条件格式的工作簿。当任务涉及将应用程序数据导出到
-  .xlsx、构建财务报告、解析上传的电子表格或创建数据导入/导出管道时使用。
+  使用 ExcelJS 在 Node.js 或浏览器中读写 .xlsx 文件，支持多工作表、样式、公式、图表、图片、条件格式及大文件流式处理。
 examples_zh:
-  - 使用 exceljs 完成此任务
-  - 帮助我将exceljs应用到我当前的项目中
+  - "用 ExcelJS 导出带多工作表和条件格式的财务报表 xlsx"
+  - "解析用户上传的 xlsx，读取公式计算结果并生成导入数据"
 ---
 
 # ExcelJS

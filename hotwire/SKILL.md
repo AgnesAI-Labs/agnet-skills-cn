@@ -22,14 +22,12 @@ tags:
 examples:
   - Use hotwire for this task
   - Help me apply hotwire to my current project
-name_zh: 热线
+name_zh: "Hotwire 服务端渲染"
 description_zh: >-
-  使用 Hotwire 构建类似于 SPA 的服务器渲染 Web 应用程序，Hotwire 是由 Turbo（驱动器、框架、流、页面刷新变形）和
-  Stimulus 控制器组成的 HTML 在线工具包。当用户要求“添加 Turbo”、“使用 Hotwire”、“更新页面的一部分而不完全重新加载”、“使用
-  Turbo Streams 进行实时更新”、“编写 Stimulus 控制器”或
+  Hotwire 是用服务端 HTML 打造类 SPA 体验的工具集，包含 Turbo（Drive、Frames、Streams、页面变形刷新）和 Stimulus 控制器，无需前端框架即可实现局部更新。
 examples_zh:
-  - 使用热线执行此任务
-  - 帮助我将 hotwire 应用到我当前的项目中
+  - "用 Turbo Streams 提交评论后局部刷新列表，不整页重载"
+  - "写一个 Stimulus 控制器实现框架内联编辑"
 ---
 
 # Hotwire — HTML Over the Wire

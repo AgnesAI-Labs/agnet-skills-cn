@@ -19,11 +19,12 @@ tags:
 examples:
   - Use hyperexecute skill for this task
   - Help me apply hyperexecute skill to my current project
-name_zh: HyperExec 助手
-description_zh: 端到端操作 TestMu AI HyperExecute 云端测试编排，涵盖 YAML 生成、本地校验、CLI 运行与故障排查。
+name_zh: "HyperExecute 云测试编排"
+description_zh: >-
+  端到端操作 TestMu AI（LambdaTest）的 HyperExecute 云测试执行：分析项目、生成并本地校验 hyperexecute.yaml、运行 CLI 作业、排查失败并接入 CI，支持自动拆分和矩阵执行。
 examples_zh:
-  - 请使用 HyperExecute 助手完成此任务
-  - 帮我将 HyperExecute 助手应用到当前项目中
+  - "帮我把现有的 Playwright 测试迁移到 HyperExecute，并生成可用的 hyperexecute.yaml"
+  - "我的 HyperExecute 云端作业失败了，帮我拉取日志和报告定位原因"
 ---
 
 # HyperExecute Operator

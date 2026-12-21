@@ -24,11 +24,12 @@ tags:
 examples:
   - Use bookkeeping close for this task
   - Help me apply bookkeeping close to my current project
-name_zh: 中小企业月结记账
-description_zh: 执行中小企业日常记账与月结关账，按会计科目归类银行流水、核对账簿，支持 QuickBooks、Xero、CSV/OFX 与 Mercury 导出。
+name_zh: "中小企业月结记账"
+description_zh: >-
+  面向中小企业完成日常记账与月末结账：把银行和信用卡交易分类到会计科目，核对银行或信用卡对账单与账簿，按结账清单检查并产出交给会计的结账包，支持 QuickBooks Online、Xero、Mercury 及 CSV/OFX 导出。
 examples_zh:
-  - 使用中小企业月结记账完成此任务
-  - 帮我将中小企业月结记账应用到当前项目中
+  - "帮我核对这个月的 Chase 信用卡对账单和账簿，找出差异出在哪笔交易"
+  - "这些 Xero 导出的交易还没分类，按会计科目整理好并生成月末结账包"
 ---
 
 # Bookkeeping Close

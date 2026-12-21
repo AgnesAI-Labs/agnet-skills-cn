@@ -26,13 +26,12 @@ tags:
 examples:
   - Use django for this task
   - Help me apply django to my current project
-name_zh: Django
+name_zh: "Django 开发"
 description_zh: >-
-  Django 是一个包含电池的 Python Web 框架，具有 ORM、管理站点、身份验证、表单和模板。当被要求启动 Django
-  项目、编写模型、视图、URL 或管理、使用 Django REST 框架添加 REST API、运行迁移、配置生产设置或编写 Django 测试时使用。
+  Django 是功能齐全的 Python Web 框架，内置 ORM、迁移、管理后台、表单、模板、认证和安全中间件，支持使用 Django REST framework 快速构建 API。
 examples_zh:
-  - 使用 django 完成此任务
-  - 帮我将 django 应用到我当前的项目中
+  - "帮我用 Django 建一个带用户认证和后台管理的博客系统。"
+  - "给这个 Django 项目写一个基于 Django REST framework 的商品接口和测试。"
 ---
 
 # Django

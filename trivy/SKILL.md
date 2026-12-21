@@ -22,14 +22,12 @@ tags:
 examples:
   - Use trivy for this task
   - Help me apply trivy to my current project
-name_zh: 琐事
+name_zh: "Trivy 安全扫描"
 description_zh: >-
-  Trivy 是 Aqua Security 的一款开源扫描器，可查找容器映像、文件系统、git 存储库和 IaC
-  文件中的漏洞、暴露的秘密、错误配置和许可证问题。当用户要求扫描 Docker 映像中的 CVE、审核存储库是否泄露机密、检查 Terraform 或
-  Kubernetes 清单是否存在错误配置、一般情况时使用
+  Trivy 是 Aqua Security 的开源扫描器，用于发现容器镜像、文件系统、Git 仓库和 IaC 文件中的漏洞、泄露密钥、错误配置和许可证问题，支持生成 SBOM 并接入 CI 做安全门禁。
 examples_zh:
-  - 使用 trivy 执行此任务
-  - 帮助我将 trivy 应用到我当前的项目中
+  - "用 Trivy 扫描这个 Docker 镜像里的高危 CVE，并生成 SBOM"
+  - "检查仓库里有没有硬编码密钥，顺便审计一下 Terraform 配置的错误配置"
 ---
 
 # Trivy

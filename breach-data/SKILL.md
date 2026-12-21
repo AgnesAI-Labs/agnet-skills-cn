@@ -21,13 +21,12 @@ tags:
 examples:
   - Use breach data for this task
   - Help me apply breach data to my current project
-name_zh: 泄露数据
+name_zh: "凭据泄露核查"
 description_zh: >-
-  使用 Have I Been Pwned (HIBP) API v3 和 Pwned Passwords range API
-  检查电子邮件地址、域和密码是否出现在已知数据泄露中。在审核您自己组织的凭据暴露、根据违规语料库检查密码、检查已验证域上的违规帐户或确定授权网络钓鱼的范围时使用
+  通过 Have I Been Pwned（HIBP）API v3 和 Pwned Passwords 范围查询，检查邮箱、域名和密码是否出现在已知数据泄露中，适用于自查组织凭据暴露、审核已验证域名下的泄露账户和评估钓鱼演练范围。
 examples_zh:
-  - 使用违规数据执行此任务
-  - 帮助我将违规数据应用到我当前的项目中
+  - "用 HIBP 查一下我们已验证域名 meridianfreight.io 下有哪些账号泄露"
+  - "帮我检查这个密码是否出现在已知泄露库中，全程用 k-匿名方式"
 ---
 
 # Breach Data

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use code migration for this task
   - Help me apply code migration to my current project
-name_zh: 代码迁移
+name_zh: "代码迁移升级"
 description_zh: >-
-  在框架、语言和 API 版本之间迁移代码库。当用户要求将 JavaScript 转换为 TypeScript、将 React 类组件迁移到 hooks、将
-  Vue 2 升级到 Vue 3、将 Python 2 迁移到 3、更新已弃用的 API、切换 ORM、将 Express 转换为 Fastify
-  或现代化遗留代码时使用。使用落后的 co 处理增量迁移
+  在框架、语言和 API 版本之间迁移代码库，如 JavaScript 转 TypeScript、React 类组件转 hooks、Vue 2 升 Vue 3、Express 换 Fastify 等，支持分阶段增量迁移并保持向后兼容。
 examples_zh:
-  - 使用代码迁移来执行此任务
-  - 帮助我将代码迁移应用到我当前的项目
+  - "把这个 Express 项目从 JavaScript 迁移到 TypeScript，分阶段来"
+  - "帮我制定 React Router v5 升级到 v6 的迁移计划并逐文件改造"
 ---
 
 # Code Migration

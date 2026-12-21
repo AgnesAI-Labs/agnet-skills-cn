@@ -20,13 +20,12 @@ tags:
 examples:
   - Use appsmith for this task
   - Help me apply appsmith to my current project
-name_zh: 应用史密斯
+name_zh: "Appsmith 内部工具开发"
 description_zh: >-
-  Appsmith 是一个开源低代码平台，用于构建内部工具、管理面板和仪表板。当用户要求创建 CRUD 接口、使用拖放小部件连接到数据库或
-  API、为业务逻辑编写 JSObject 或使用 Docker 或 Kubernetes 自托管 Appsmith 时使用。
+  使用开源低代码平台 Appsmith 构建内部工具、管理后台和仪表板，涵盖数据库与 API 查询、JSObjects 业务逻辑、Docker 或 Kubernetes 自托管及 Git 同步。
 examples_zh:
-  - 使用 appsmith 执行此任务
-  - 帮助我将 appsmith 应用到我当前的项目中
+  - "帮我用 Appsmith 搭一个订单管理后台，包含退款操作和权限校验"
+  - "我想在团队服务器上用 Docker 自托管 Appsmith，该怎么做"
 ---
 
 # Appsmith — Open-Source Internal Tool Builder

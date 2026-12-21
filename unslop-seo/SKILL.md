@@ -18,11 +18,12 @@ tags:
 examples:
   - Use unslop seo for this task
   - Help me apply unslop seo to my current project
-name_zh: SEO 去水与GEO优化
-description_zh: 对 MDX 博客、落地页和文档进行就地去 AI 腔优化与 GEO 结构改造，以代码库事实替代空洞营销词并提升大模型引用率。
+name_zh: "内容去 AI 味与答案引擎优化"
+description_zh: >-
+  对 MDX 博客、落地页和文档做原地编辑：先用代码库事实校准营销文案，再优化标题和开头段落以便被 ChatGPT、Perplexity 等答案引擎引用，并清除破折号、浮夸措辞等 AI 腔。
 examples_zh:
-  - 使用 SEO 去水与 GEO 优化完成此任务
-  - 帮我将 SEO 去水与 GEO 优化应用到当前项目中
+  - "把这篇 AI 写的博客草稿去掉套话和破折号，让开头 40 字直接给出答案"
+  - "帮我把这个落地页的标题和首段改成适合被 Perplexity 引用的结构"
 ---
 
 # Unslop SEO and answer-engine pass

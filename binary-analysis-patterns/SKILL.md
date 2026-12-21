@@ -17,11 +17,12 @@ tags:
 examples:
   - Use binary analysis patterns for this task
   - Help me apply binary analysis patterns to my current project
-name_zh: 二进制分析模式
-description_zh: 掌握反汇编、反编译、控制流分析与代码模式识别，高效开展可执行文件静态分析。
+name_zh: "二进制分析模式"
+description_zh: >-
+  掌握二进制分析模式，包括反汇编、反编译、控制流分析和常见代码结构识别，适合分析可执行文件、理解编译产物和做静态分析。
 examples_zh:
-  - 在当前任务中使用二进制分析模式
-  - 帮我将二进制分析模式应用到当前项目中
+  - "用 Ghidra 分析这个未知可执行文件，先梳理导入表和主控制流"
+  - "帮我在反汇编里识别这个 switch 语句对应的跳转表"
 ---
 
 # Binary Analysis Patterns

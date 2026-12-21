@@ -22,11 +22,12 @@ tags:
 examples:
   - Use deploy model for this task
   - Help me apply deploy model to my current project
-name_zh: Azure模型部署
-description_zh: Azure OpenAI模型统一部署路由，支持预设快速部署、全参数自定义部署及跨区域配额容量查询。
+name_zh: "Azure OpenAI 模型部署"
+description_zh: >-
+  统一的 Azure OpenAI 模型部署技能，可根据意图路由到预设部署、自定义版本/SKU/容量/RAI 策略配置，以及跨区域和项目的容量查询。
 examples_zh:
-  - 使用 Azure 模型部署完成此任务
-  - 帮我为当前项目配置 Azure OpenAI 模型部署
+  - "帮我在 East US 2 部署一个 gpt-4o 模型，先查一下还有多少可用容量。"
+  - "我想自定义部署参数，帮我选个合适的区域并创建模型部署。"
 ---
 
 # Deploy Model

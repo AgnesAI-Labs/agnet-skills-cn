@@ -22,13 +22,12 @@ tags:
 examples:
   - Use hono rpc for this task
   - Help me apply hono rpc to my current project
-name_zh: 荣誉 RPC
+name_zh: "Hono RPC 类型安全"
 description_zh: >-
-  Hono RPC 与类型化获取客户端 (hc) 共享 Hono 服务器的路由类型，为 REST API 提供端到端类型安全性，无需生成代码或模式文件。在使用
-  Hono 构建类型安全的 API、在前端和后端之间共享 API 类型、使用 Zod 验证输入并获取客户端上的类型或使用纯 REST 替换 tRPC 时使用
+  Hono RPC 把服务端路由类型共享给 hc 类型化客户端，无需代码生成即可实现 REST API 的端到端类型安全，支持 Zod 校验，可运行于 Cloudflare Workers、Deno、Bun 和 Node.js。
 examples_zh:
-  - 使用hono rpc执行此任务
-  - 帮助我将hono rpc应用到我当前的项目中
+  - "帮我用 Hono RPC 写一个前后端共享类型的安全 API"
+  - "用 Zod 校验请求体并在 hc 客户端自动获得类型提示"
 ---
 
 # Hono RPC

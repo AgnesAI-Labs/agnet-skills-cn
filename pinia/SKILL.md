@@ -20,13 +20,12 @@ tags:
 examples:
   - Use pinia for this task
   - Help me apply pinia to my current project
-name_zh: 松果
+name_zh: "Pinia 状态管理"
 description_zh: >-
-  Pinia 是 Vue.js 的官方状态管理库：具有 getter、操作、插件、SSR 支持和 Vue DevTools 集成的类型安全存储。当 Vue 或
-  Nuxt 应用程序需要共享状态时，从 Vuex 迁移时，或者当要求定义、测试、持久化或补充 Pinia 存储时使用。
+  Pinia 是 Vue.js 官方状态管理库，提供类型安全的 store、getter、action、插件、SSR 支持和 Vue DevTools 集成。适用于 Vue 或 Nuxt 应用共享状态、从 Vuex 迁移，以及定义、测试、持久化或水合 Pinia store。
 examples_zh:
-  - 使用 pinia 执行此任务
-  - 帮助我将 pinia 应用到我当前的项目中
+  - "用 Pinia 让购物车数据在页面刷新后保留"
+  - "用 Vitest 给这个 Pinia store 写单元测试"
 ---
 
 # Pinia — Official Vue.js State Management

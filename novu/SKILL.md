@@ -22,11 +22,12 @@ tags:
 examples:
   - Use novu for this task
   - Help me apply novu to my current project
-name_zh: Novu 通知基建
-description_zh: 开源通知基础设施，通过单一工作流发送邮件、短信、推送与站内信，支持消息聚合、延迟、偏好设置及开箱即用 React 收件箱。
+name_zh: "Novu 通知工作流"
+description_zh: >-
+  Novu 开源通知基础设施，通过一个工作流向邮件、短信、推送、应用内和聊天渠道发送消息，支持延迟、摘要、订阅者偏好和 React Inbox 组件。
 examples_zh:
-  - 使用 Novu 处理此任务
-  - 帮我将 Novu 应用到当前项目中
+  - "用 Novu 给订单状态更新做一套应用内、邮件和短信通知。"
+  - "把频繁的评论提醒合并成摘要，用 Novu 工作流按小时批量发送。"
 ---
 
 # Novu

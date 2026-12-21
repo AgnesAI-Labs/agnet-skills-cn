@@ -19,11 +19,12 @@ tags:
 examples:
   - Use robot framework skill for this task
   - Help me apply robot framework skill to my current project
-name_zh: RF 关键字测试
-description_zh: 生成 Python Robot Framework 关键字驱动测试，支持 SeleniumLibrary、RequestsLibrary 与自定义关键字。
+name_zh: "Robot Framework 关键字测试"
+description_zh: >-
+  使用关键字驱动语法和 Python 生成 Robot Framework 测试，支持 SeleniumLibrary、RequestsLibrary 和自定义关键字，适用于 Web UI 与 API 自动化测试。
 examples_zh:
-  - 请使用 Robot Framework 测试完成此任务
-  - 帮我将 Robot Framework 测试应用到当前项目中
+  - "写一个 .robot 测试文件，用 SeleniumLibrary 验证登录流程"
+  - "用 Robot Framework 给这个订单接口写数据驱动测试"
 ---
 
 # Robot Framework Skill

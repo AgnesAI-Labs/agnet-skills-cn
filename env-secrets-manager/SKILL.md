@@ -17,11 +17,12 @@ tags:
 examples:
   - Use env secrets manager for this task
   - Help me apply env secrets manager to my current project
-name_zh: 环境变量密钥管理
-description_zh: 审计 .env 文件、规划密钥轮换、排查线上缺失环境变量并扫描仓库中的泄露密钥。
+name_zh: "环境密钥安全审计"
+description_zh: >-
+  审计 .env 文件和仓库中的密钥泄露，检查环境变量漂移，提供凭证轮换与应急处置建议，用 env_auditor.py 生成分级报告。
 examples_zh:
-  - 使用环境变量密钥管理处理此任务
-  - 帮我将环境变量密钥管理应用到当前项目中
+  - "提交前帮我扫描仓库里有没有硬编码的密钥或令牌"
+  - "生产环境少了一个环境变量，帮我排查 .env 文件并评估是否需要轮换密钥"
 ---
 
 # Env & Secrets Manager

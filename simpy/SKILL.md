@@ -16,11 +16,12 @@ tags:
 examples:
   - Use simpy for this task
   - Help me apply simpy to my current project
-name_zh: SimPy离散仿真
-description_zh: 使用SimPy构建、检查与分析基于进程的离散事件仿真，支持事件调度、资源队列、中断处理、监控及可复现输出分析。
+name_zh: "SimPy 离散事件仿真"
+description_zh: >-
+  使用 SimPy 构建、检查、测试和分析有界的过程式离散事件仿真，涵盖事件调度、资源队列、中断、监控、独立重复实验、预热期和可复现的输出分析。
 examples_zh:
-  - 在这个任务中使用 simpy
-  - 帮我将 simpy 应用到当前项目中
+  - "用 SimPy 建一个银行柜员排队模型，分析不同窗口数下的等待时间"
+  - "给这个仿真模型设置预热期并跑多次独立重复实验"
 ---
 
 # SimPy

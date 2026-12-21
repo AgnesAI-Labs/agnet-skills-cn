@@ -21,11 +21,12 @@ tags:
 examples:
   - Use xquik twitter for this task
   - Help me apply xquik twitter to my current project
-name_zh: Xquik 推特检索
-description_zh: 为 Hermes Agent 提供只读 X/Twitter 工作流，支持推文检索、回复读取、粉丝导出及账号与关键词舆情监控。
+name_zh: "Xquik 推文检索"
+description_zh: >-
+  通过 Hermes Tweet 为 Hermes Agent 提供基于 Xquik 的 X/Twitter 检索流程，支持搜索推文、读取回复、查询用户、导出粉丝和监控关键词，仅只读不发布。
 examples_zh:
-  - 使用 Xquik Twitter 完成此任务
-  - 帮我将 Xquik Twitter 应用到当前项目
+  - "用 Xquik 搜一下最近关于某个开源项目的推文和回复"
+  - "导出这个 X 账号的粉丝列表并监控相关关键词提及"
 ---
 
 # Xquik Twitter

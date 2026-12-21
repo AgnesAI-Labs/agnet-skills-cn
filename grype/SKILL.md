@@ -20,13 +20,12 @@ tags:
 examples:
   - Use grype for this task
   - Help me apply grype to my current project
-name_zh: 格莱普
+name_zh: "Grype 漏洞扫描"
 description_zh: >-
-  Grype 是 Anchore 的开源漏洞扫描器，可在容器映像、目录和 SBOM 中查找已知的 CVE。使用它来扫描 CI/CD
-  中的图像、根据严重性失败构建、分类并抑制误报、将 SARIF 上传到 GitHub 代码扫描或扫描 Syft 生成的 SBOM。
+  Grype 是 Anchore 开源的漏洞扫描器，用于在容器镜像、目录和 SBOM 中检测已知 CVE，支持在 CI/CD 中按严重级别拦截构建、治理误报以及上传 SARIF 到 GitHub 代码扫描。
 examples_zh:
-  - 使用 grype 执行此任务
-  - 帮助我将 grype 应用到我当前的项目中
+  - "用 Grype 扫描刚构建的 Node.js 镜像，高危漏洞直接让 CI 失败"
+  - "把 Syft 生成的 SBOM 交给 Grype 扫描并导出 JSON 报告"
 ---
 
 # Grype — Container Vulnerability Scanner

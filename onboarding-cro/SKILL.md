@@ -16,11 +16,12 @@ tags:
 examples:
   - Use onboarding cro for this task
   - Help me apply onboarding cro to my current project
-name_zh: 新用户激活优化
-description_zh: 分析注册后的激活漏斗流失节点，优化首次使用体验与实现价值时间（TTV），提升新用户激活率。
+name_zh: "新用户激活优化"
+description_zh: >-
+  优化注册后的用户激活与首次使用体验，定位激活漏斗中的流失点，围绕最短价值路径设计引导流程、清单、空状态和工具提示。
 examples_zh:
-  - 使用新用户激活优化处理此任务
-  - 帮我将新用户激活优化应用到当前项目中
+  - "我们的新用户注册后总是不激活，帮我分析激活漏斗的流失点。"
+  - "帮我重新设计产品的首次使用引导，让用户尽快到达 aha moment。"
 ---
 
 # Onboarding CRO

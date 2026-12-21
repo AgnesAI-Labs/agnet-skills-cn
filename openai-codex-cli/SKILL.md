@@ -21,11 +21,12 @@ tags:
 examples:
   - Use openai codex cli for this task
   - Help me apply openai codex cli to my current project
-name_zh: Codex CLI 代理
-description_zh: OpenAI 开源终端编程 Agent，在系统级沙盒中读写代码库并执行命令，支持 CI 运行、AGENTS.md 配置与 Diff 审查。
+name_zh: "OpenAI Codex CLI 编码代理"
+description_zh: >-
+  OpenAI Codex CLI 是终端编码智能体，在操作系统级沙箱中读取仓库、修改文件并执行命令，支持审批策略、AGENTS.md 项目说明、codex exec 非交互模式和 MCP。
 examples_zh:
-  - 使用 OpenAI Codex CLI 处理此任务
-  - 帮我将 OpenAI Codex CLI 应用到当前项目中
+  - "帮我在这个仓库里跑 codex，让它修复失败的单元测试。"
+  - "写一个 CI 任务，用 codex exec 在夜间自动审查改动。"
 ---
 
 # OpenAI Codex CLI — AI Coding Agent in Your Terminal

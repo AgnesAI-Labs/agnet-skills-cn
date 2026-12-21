@@ -22,11 +22,12 @@ tags:
 examples:
   - Use malloy for this task
   - Help me apply malloy to my current project
-name_zh: Malloy 语义建模
-description_zh: 开源语义建模与查询语言，编译为 SQL 并在 DuckDB、BigQuery、Snowflake 等数据引擎上运行分析查询。
+name_zh: "Malloy 语义建模"
+description_zh: >-
+  用开源语义建模与查询语言 Malloy 编写 source、维度、度量、连接和嵌套查询，编译为 SQL 运行在 DuckDB、BigQuery、Snowflake、PostgreSQL 等引擎上。
 examples_zh:
-  - 使用 Malloy 完成此任务
-  - 帮我将 Malloy 应用到当前项目中
+  - "把这个 SQL 报表改写成可复用的 Malloy view"
+  - "写个 Malloy 模型查询订单表，按地区统计销售额"
 ---
 
 # Malloy — Semantic Data Language

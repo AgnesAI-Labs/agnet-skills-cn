@@ -16,11 +16,12 @@ tags:
 examples:
   - Use brand consistency checker for this task
   - Help me apply brand consistency checker to my current project
-name_zh: 品牌一致性检查
-description_zh: 扫描文档和幻灯片中的非品牌配色、字体与 Logo，对照品牌规范校验并给出修正建议。
+name_zh: "品牌一致性检查"
+description_zh: >-
+  扫描文档和幻灯片，找出偏离品牌规范的配色、字体和标志，对照品牌指南逐项校验并给出具体修改建议。
 examples_zh:
-  - 使用品牌一致性检查完成此任务
-  - 帮我将品牌一致性检查应用到当前项目
+  - "检查这份产品发布 PPT，看看哪些页面的颜色和字体不符合我们的品牌规范"
+  - "帮我把这份宣传册里用错的 logo 和色值都标出来，并给出正确写法"
 ---
 
 # Brand Consistency Checker

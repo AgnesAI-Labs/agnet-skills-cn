@@ -21,14 +21,12 @@ tags:
 examples:
   - Use react native for this task
   - Help me apply react native to my current project
-name_zh: 原生反应
+name_zh: "React Native 移动开发"
 description_zh: >-
-  协助使用 React Native 从单个 TypeScript 代码库构建 iOS 和 Android 应用程序。在实现移动 UI 组件、导航、本机设备
-  API、性能优化或为移动应用程序设置测试和 CI 管道时使用。触发词：React
-  Native、移动应用、iOS、Android、FlatList、Reanimated。
+  使用 React Native 从单一 TypeScript 代码库构建 iOS 和 Android 应用，涵盖移动 UI 组件、导航、原生设备 API、性能优化以及测试和 CI 配置。
 examples_zh:
-  - 使用本机反应来完成此任务
-  - 帮助我将 React Native 应用到我当前的项目中
+  - "帮我用 React Native 写一个带无限滚动信息流的页面"
+  - "这个 RN 应用要接入指纹登录，用 Expo 的原生模块怎么做"
 ---
 
 # React Native

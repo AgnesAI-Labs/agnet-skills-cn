@@ -23,14 +23,12 @@ tags:
 examples:
   - Use auth system setup for this task
   - Help me apply auth system setup to my current project
-name_zh: 身份验证系统设置
+name_zh: "Web 认证系统搭建"
 description_zh: >-
-  当用户想要为 Web
-  应用程序设置身份验证和授权时。当用户提到“身份验证”、“登录”、“OAuth”、“SSO”、“单点登录”、“基于角色的访问”、“RBAC”、“权限”、“用户角色”、“访问控制”、“身份验证”或“授权”时使用。涵盖
-  OAuth 2.0 提供商集成、会话管理和角色/权限
+  为 Web 应用设计和实现完整的认证授权体系，涵盖 OAuth 2.0 接入（Google、GitHub、Microsoft）、会话与令牌管理、RBAC 及权限架构，并生成迁移与测试代码。
 examples_zh:
-  - 使用身份验证系统设置来执行此任务
-  - 帮助我将身份验证系统设置应用到我当前的项目
+  - "给这个 Express 加 PostgreSQL 项目接上 Google OAuth 登录"
+  - "帮我给多租户 Django 应用设计基于角色的权限模型"
 ---
 
 # Auth System Setup

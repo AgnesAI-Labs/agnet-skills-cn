@@ -18,11 +18,12 @@ tags:
 examples:
   - Use competitor intel brief for this task
   - Help me apply competitor intel brief to my current project
-name_zh: 竞品情报简报
-description_zh: 对具体竞品进行结构化拆解，挖掘定位缺口、定价信号、渠道规律、弱点及明确的切入突破角度。
+name_zh: "竞品情报简报"
+description_zh: >-
+  针对指定竞品输出结构化拆解简报，分析其定位、定价信号、渠道模式、护城河与漏洞，并给出一个可执行的差异化攻击角度。
 examples_zh:
-  - 请使用竞品情报简报完成此任务
-  - 帮我将竞品情报简报应用到当前项目中
+  - "帮我给竞品 B 做一份情报简报，融资路演时要用"
+  - "分析这个竞品的定价和内容渠道，找出我们可以切入的漏洞"
 ---
 
 # Competitor Intel Brief

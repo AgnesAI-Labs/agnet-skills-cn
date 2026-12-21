@@ -19,11 +19,12 @@ tags:
 examples:
   - Use deep live cam for this task
   - Help me apply deep live cam to my current project
-name_zh: 深直播凸轮
-description_zh: 使用单个源图像的实时面部交换和视频深度伪造。使用场合：构建换脸应用程序、实时视频效果、虚拟试戴功能、AI 视频效果管道。
+name_zh: "Deep-Live-Cam 实时换脸"
+description_zh: >-
+  使用单张源图片实现实时人脸替换和视频深度伪造，支持摄像头、视频文件和流媒体，并带 GPU 加速，适合开发换脸应用、实时视频特效等场景。
 examples_zh:
-  - 使用深度实时摄像头执行此任务
-  - 帮助我将深度实时摄像头应用到我当前的项目中
+  - "帮我把这段会议录像里的人脸换成指定的照片。"
+  - "搭一个带嘴部遮罩的实时摄像头换脸演示，用 Deep-Live-Cam。"
 ---
 
 # Deep-Live-Cam — Real-Time Face Swap

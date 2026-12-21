@@ -19,11 +19,12 @@ tags:
 examples:
   - Use deepspeed for this task
   - Help me apply deepspeed to my current project
-name_zh: DeepSpeed训练
-description_zh: 提供DeepSpeed分布式训练专家指导，涵盖ZeRO优化阶段、流水线并行、FP16/BF16/FP8混合精度、1-bit Adam及稀疏注意力。
+name_zh: "DeepSpeed 分布式训练"
+description_zh: >-
+  提供 DeepSpeed 分布式训练的实践指导，涵盖 ZeRO 优化阶段、流水线并行、FP16/BF16/FP8 混合精度、1-bit Adam 和稀疏注意力等配置与调优。
 examples_zh:
-  - 在这个任务中使用 deepspeed
-  - 帮我将 deepspeed 应用到当前项目中
+  - "帮我给这个 70B 模型配置 DeepSpeed ZeRO-3 训练脚本。"
+  - "训练时显存不够，帮我看看用 DeepSpeed 的哪些优化手段能省显存。"
 ---
 
 # Deepspeed Skill

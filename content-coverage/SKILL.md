@@ -18,11 +18,12 @@ tags:
 examples:
   - Use content coverage for this task
   - Help me apply content coverage to my current project
-name_zh: AI 搜索内容补全
-description_zh: 基于实时 MCP 数据规划并撰写博客，覆盖缺失的 AI 搜索提示词、引用榜单、竞品信源及内容推广战役。
+name_zh: "AI 搜索内容补全"
+description_zh: >-
+  结合 AI SEO Tracker 的 MCP 数据，找出 AI 搜索中尚未被覆盖的提问，规划并撰写博客文章补齐内容缺口，发布后再复查效果。
 examples_zh:
-  - 使用 AI 搜索内容补全完成此任务
-  - 帮我将 AI 搜索内容补全应用到当前项目中
+  - "帮我看下 AI 搜索里有哪些问题我们还没内容覆盖，列个写作计划"
+  - "根据 AI SEO Tracker 的缺口数据，写两篇补全文章"
 ---
 
 # AI SEO content coverage

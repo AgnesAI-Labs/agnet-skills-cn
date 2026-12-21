@@ -21,13 +21,12 @@ tags:
 examples:
   - Use pytorch for this task
   - Help me apply pytorch to my current project
-name_zh: 火炬
+name_zh: "PyTorch 深度学习"
 description_zh: >-
-  协助使用 PyTorch 构建、训练和部署神经网络。在设计计算机视觉、NLP
-  或表格数据的架构、使用混合精度和分布式策略优化训练或导出用于生产推理的模型时使用。触发词：pytorch、torch、神经网络、深度学习、训练循环、cuda
+  使用 PyTorch 构建、训练和部署神经网络，涵盖计算机视觉、NLP 与表格数据的模型设计、混合精度和分布式训练以及导出为生产推理格式。
 examples_zh:
-  - 使用 pytorch 来完成此任务
-  - 帮我将pytorch应用到我当前的项目中
+  - "用 PyTorch 微调一个 ResNet 做图像分类，并用混合精度加速训练"
+  - "帮我用 PyTorch 写一个 Transformer 情感分类训练循环，并导出成 ONNX"
 ---
 
 # PyTorch

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use defi protocol templates for this task
   - Help me apply defi protocol templates to my current project
-name_zh: DeFi 协议模板
-description_zh: 提供质押、AMM、治理与闪电贷等生产级 DeFi 协议模板，助力去中心化金融与智能合约开发。
+name_zh: "DeFi 协议模板"
+description_zh: >-
+  提供质押、AMM、治理和闪电贷等常见 DeFi 协议的生产级智能合约模板，适合构建去中心化金融应用和智能合约协议时参考和复用。
 examples_zh:
-  - 使用 DeFi 协议模板处理此任务
-  - 帮我将 DeFi 协议模板应用到当前项目
+  - "帮我照着模板写一个带奖励分配的质押合约。"
+  - "我要实现一个简单的 AMM 和一个治理代币系统，有什么现成模板可用？"
 ---
 
 # DeFi Protocol Templates

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use chi for this task
   - Help me apply chi to my current project
-name_zh: 志
+name_zh: "Chi Go HTTP 路由"
 description_zh: >-
-  Chi 是一个基于 net/http 构建的轻量级 Go HTTP 路由器，具有可组合的中间件、路由组、URL 参数和子路由器。在 Go 中构建 REST
-  API 或 Web 服务、添加中间件（日志记录、超时、身份验证、CORS、客户端 IP）、在 /api 下嵌套路由、将资源加载到请求上下文中或从
-  gorilla/mux 或
+  基于 Go 标准库 net/http 的轻量路由器，支持可组合中间件、路由分组、URL 参数和子路由，适合构建 REST API 或从 gorilla/mux 迁移。
 examples_zh:
-  - 使用 chi 来完成此任务
-  - 帮助我将“气”应用到我当前的项目中
+  - "用 chi 给 Go 服务加一个带认证中间件和上下文加载的 users API"
+  - "帮我把这个项目从 gorilla/mux 迁移到 chi 路由器"
 ---
 
 # Chi - Lightweight Go HTTP Router

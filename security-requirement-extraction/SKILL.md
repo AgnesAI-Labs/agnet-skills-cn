@@ -17,11 +17,12 @@ tags:
 examples:
   - Use security requirement extraction for this task
   - Help me apply security requirement extraction to my current project
-name_zh: 安全需求提取
-description_zh: 从威胁模型与业务场景中提炼安全需求，将其转化为可执行规范、安全用户故事与测试用例。
+name_zh: "安全需求提取"
+description_zh: >-
+  把威胁模型和业务背景转化为可执行的安全需求，生成安全用户故事、验收标准和测试用例，并映射到合规框架。
 examples_zh:
-  - 在当前任务中使用安全需求提取
-  - 帮我将安全需求提取应用到当前项目中
+  - "根据这份威胁模型，提炼出对应的安全需求和可验证的验收标准"
+  - "帮我把这些安全控制点写成用户故事，并补充对应的测试用例"
 ---
 
 # Security Requirement Extraction

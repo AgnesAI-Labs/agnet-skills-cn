@@ -23,14 +23,12 @@ tags:
 examples:
   - Use figma api for this task
   - Help me apply figma api to my current project
-name_zh: Figma api
+name_zh: "Figma REST API 集成"
 description_zh: >-
-  Figma REST API 以 JSON
-  形式返回设计文件并将节点渲染为图像。使用它来读取文件、导出图标和图像、列出已发布的组件、提取颜色和文本样式作为设计标记，以及在文件更改时接收
-  Webhooks。当用户要求自动交付设计、将 Figma 样式同步到代码、从 Figma 导出资源到 scr 时使用
+  通过 Figma REST API 读取设计文件 JSON、将节点渲染为图片、列出已发布组件和样式、提取颜色与文字样式作为设计 token，并通过 webhook 监听文件变更，适合自动化设计交接和构建流水线集成。
 examples_zh:
-  - 使用 Figma api 执行此任务
-  - 帮我将figma api应用到我当前的项目中
+  - "用 Figma API 把这个文件里的颜色和文字样式导出成设计 token"
+  - "写个脚本从 Figma 导出所有图标为 SVG，放进构建流程里"
 ---
 
 # Figma API

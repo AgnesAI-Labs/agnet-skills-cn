@@ -23,11 +23,12 @@ tags:
 examples:
   - Use graphql grpc helper for this task
   - Help me apply graphql grpc helper to my current project
-name_zh: GraphQL/gRPC
-description_zh: 设计 GraphQL Schema、Resolver、订阅模式以及 gRPC 服务的 Protobuf 定义。
+name_zh: "GraphQL 与 gRPC 设计"
+description_zh: >-
+  设计 GraphQL schema、resolver、查询变更订阅模式以及 gRPC 的 protobuf 定义，涵盖 DataLoader 解决 N+1、流式 RPC 和 GraphQL、REST、gRPC 选型对比。
 examples_zh:
-  - 请使用 GraphQL/gRPC 助手完成此任务
-  - 帮我将 GraphQL/gRPC 助手应用到当前项目中
+  - "设计一个用户服务的 GraphQL schema，并用 DataLoader 解决 N+1 问题。"
+  - "写一个带服务端流式 RPC 的 proto3 定义，并说明这里该用 GraphQL 还是 gRPC。"
 ---
 
 # GraphQL & gRPC Skill

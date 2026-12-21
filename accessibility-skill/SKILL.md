@@ -19,11 +19,12 @@ tags:
 examples:
   - Use accessibility skill for this task
   - Help me apply accessibility skill to my current project
-name_zh: 无障碍测试集成
-description_zh: 在TestMu AI云端通过驱动配置为Selenium、Playwright和Cypress接入WCAG自动化无障碍扫描。
+name_zh: "TestMu AI 无障碍测试"
+description_zh: >-
+  在 TestMu AI 云平台上为现有自动化测试套件开启无障碍扫描，通过 driver 能力调用 WCAG 检查，兼容 Selenium、Playwright、Cypress 和 Appium，结果展示在 Accessibility 仪表板，便于集成到 CI。
 examples_zh:
-  - 使用无障碍测试集成完成此任务
-  - 帮我将无障碍测试集成应用到当前项目中
+  - "在 Playwright 测试里开启 TestMu AI 的无障碍扫描，并处理返回的报告"
+  - "帮我在 Selenium 测试套件里加 WCAG 合规检查，覆盖桌面和移动端"
 ---
 
 # Accessibility Testing Skill

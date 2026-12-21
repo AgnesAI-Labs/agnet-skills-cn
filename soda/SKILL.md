@@ -22,14 +22,12 @@ tags:
 examples:
   - Use soda for this task
   - Help me apply soda to my current project
-name_zh: 苏打水
+name_zh: "Soda Core 数据质量校验"
 description_zh: >-
-  Soda Core 是一个开源数据质量引擎，可根据仓库表验证数据契约、检查的 YAML
-  文件（行数、新鲜度、缺失、重复、无效、架构、失败行）。当用户要求测试数据质量、编写 Soda 检查或合同、在仪表板或 ML 使用之前验证表、运行“Soda
-  合同验证”时使用
+  Soda Core 是开源数据质量引擎，通过 YAML 数据契约校验数仓表的行数、新鲜度、缺失、重复、格式和 schema 等问题，可在 CI 中执行 soda contract verify。
 examples_zh:
-  - 使用苏打水完成此任务
-  - 帮我将苏打水应用到我当前的项目中
+  - "帮我给刚加载完的 orders 表写一份 Soda 数据契约，检查行数和重复"
+  - "在 CI 里跑 soda contract verify 校验表的新鲜度，失败就中断构建"
 ---
 
 # Soda

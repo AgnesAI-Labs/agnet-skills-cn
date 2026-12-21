@@ -17,11 +17,12 @@ tags:
 examples:
   - Use animate for this task
   - Help me apply animate to my current project
-name_zh: React 动效生成
-description_zh: 根据自然语言描述生成动画视频与动态图形，创建基于 Vite + React 与 Framer Motion 的独立项目，可在浏览器自动播放。
+name_zh: "AI 动效视频生成"
+description_zh: >-
+  根据自然语言描述生成动画视频与动态图形，输出独立的 Vite + React + Framer Motion 项目，包含 3 到 7 个自动播放的场景，适用于视频片头、动画演示和产品展示。
 examples_zh:
-  - 使用动效生成完成此任务
-  - 帮我将动效生成应用到当前项目中
+  - "帮我做一个 15 秒的产品发布开场动画，包含标题、问题、功能和结尾四个场景"
+  - "用 Framer Motion 生成一个介绍我们数据可视化产品的动态演示页面"
 ---
 
 # Animation Generator

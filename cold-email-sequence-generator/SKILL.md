@@ -19,11 +19,12 @@ tags:
 examples:
   - Use cold email sequence generator for this task
   - Help me apply cold email sequence generator to my current project
-name_zh: 冷邮件序列生成
-description_zh: 生成 7-14 封个性化外呼冷邮件序列，含 A/B 测试主题行、跟进节奏与客户背书以提升回复率。
+name_zh: "冷邮件序列生成"
+description_zh: >-
+  生成 7 到 14 封个性化冷邮件序列，附带 A/B 测试主题行、跟进时间建议和嵌入式社会证明，打造以提升回复率为目标的多触点外呼活动。
 examples_zh:
-  - 使用冷邮件序列生成完成此任务
-  - 帮我将冷邮件序列生成应用到当前项目
+  - "给这批 SaaS 决策人生成一套 10 封的冷邮件序列，含主题行 A/B 测试"
+  - "帮我写一个 7 天跟进节奏的外呼邮件序列，突出客户案例"
 ---
 
 # Cold Email Sequence Generator

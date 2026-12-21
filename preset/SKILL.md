@@ -20,11 +20,12 @@ tags:
 examples:
   - Use preset for this task
   - Help me apply preset to my current project
-name_zh: 模型预设部署
-description_zh: 分析所有可用区域容量并智能部署Azure OpenAI模型至最优区域，优先检查当前区域并提供备选。
+name_zh: "Azure OpenAI 区域容量部署"
+description_zh: >-
+  分析各可用区域的容量，把 Azure OpenAI 模型自动部署到当前或最优区域，支持多区域容量检查、高可用部署，以及必要时新建 Microsoft Foundry 项目。
 examples_zh:
-  - 使用模型预设部署完成此任务
-  - 帮我用预设方案快速部署模型到当前项目
+  - "帮我把 gpt-4o 部署到 Azure OpenAI 当前容量最充足的最佳区域"
+  - "检查一下我订阅里哪些区域能部署这个 Azure OpenAI 模型"
 ---
 
 # Deploy Model to Optimal Region

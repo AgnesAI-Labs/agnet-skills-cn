@@ -22,14 +22,12 @@ tags:
 examples:
   - Use cheerio for this task
   - Help me apply cheerio to my current project
-name_zh: 欢呼
+name_zh: "Cheerio HTML 解析"
 description_zh: >-
-  使用 Cheerio 解析并提取 HTML 中的数据。当用户要求抓取静态网页、解析 HTML 文件、从 HTML 中提取数据、为服务器呈现的页面构建 Web
-  抓取工具、从 HTML 文档中提取文本或链接、解析 RSS/XML 源、转换 HTML 内容或处理 HTML 电子邮件时使用。涵盖 jQuery
-  风格的选择器、DOM 遍历、文本扩展
+  用 Node.js 的 Cheerio 解析 HTML 和 XML，借助类 jQuery 选择器提取文本、链接和表格数据，适合爬取服务端渲染页面和转换 HTML。
 examples_zh:
-  - 使用cheerio 执行此任务
-  - 帮助我将cheerio应用到我当前的项目中
+  - "用 Cheerio 写一个抓取商品价格的脚本，从静态 HTML 页面提取名称和价格"
+  - "帮我把这些 HTML 里的文章正文和所有链接提取出来并清理格式"
 ---
 
 # Cheerio

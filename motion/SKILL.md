@@ -21,11 +21,12 @@ tags:
 examples:
   - Use motion for this task
   - Help me apply motion to my current project
-name_zh: Motion 动画库
-description_zh: React 声明式动画库（原 Framer Motion），支持悬停点击、AnimatePresence 退场、布局过渡及滚动触发动效。
+name_zh: "Motion 动画库"
+description_zh: >-
+  React 动画库 Motion（原 Framer Motion），通过声明式属性实现淡入、悬停与点击、退出动画、布局与共享元素过渡、滚动联动和列表错峰效果，并支持从 framer-motion 迁移。
 examples_zh:
-  - 使用 Motion 完成此任务
-  - 帮我将 Motion 应用到当前项目中
+  - "给这个通知列表加上 Motion 的入场和退出动画，用 AnimatePresence"
+  - "把项目里的 framer-motion 迁移到 motion 包，并加一个滚动进度条"
 ---
 
 # Motion (formerly Framer Motion) — Animation for React

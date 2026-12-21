@@ -22,11 +22,12 @@ tags:
 examples:
   - Use selenium patterns skill for this task
   - Help me apply selenium patterns skill to my current project
-name_zh: Selenium 规范
-description_zh: 审查并加固 Selenium WebDriver 测试：显式等待、定位器优先级、驱动生命周期、POM 及常见异常处理。
+name_zh: "Selenium 测试规范"
+description_zh: >-
+  审查和加固 Selenium WebDriver 测试的规则集，覆盖显式等待、定位器优先级、驱动生命周期、页面对象模式以及常见失败异常的排查。
 examples_zh:
-  - 请使用 Selenium 规范完成此任务
-  - 帮我将 Selenium 规范应用到当前项目中
+  - "帮我审查这个 Selenium 页面对象，找出隐式等待和 Thread.sleep 的问题"
+  - "这个测试经常报 StaleElementReferenceException，帮我按规范重构等待逻辑"
 ---
 
 # Selenium patterns

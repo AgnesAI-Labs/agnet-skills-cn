@@ -21,13 +21,12 @@ tags:
 examples:
   - Use figma to code for this task
   - Help me apply figma to code to my current project
-name_zh: Figma 编码
+name_zh: "Figma 设计转代码"
 description_zh: >-
-  将 Figma 设计转换为生产就绪的前端代码。当有人共享 Figma URL、设计屏幕截图或导出的设计令牌并且需要 React/Vue/HTML
-  组件、响应式布局或设计系统代码时使用。触发词：Figma、设计到代码、模型、线框、UI 实现、像素完美、设计交接、设计组件
+  把 Figma 设计稿转换为可上线的前端代码，可从 Figma 链接、设计截图或导出的设计 token 中提取布局、间距、字体、颜色和交互状态，生成符合团队技术栈与设计系统的响应式 React、Vue 或 HTML 组件。
 examples_zh:
-  - 使用figma为此任务编写代码
-  - 帮助我将Figma应用到我当前项目的代码中
+  - "这是计费页的 Figma 链接，帮我生成对应的 React 定价卡片组件"
+  - "照着这张仪表盘截图还原成响应式页面，保留原有的间距和配色"
 ---
 
 # Figma to Code

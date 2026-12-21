@@ -17,11 +17,12 @@ tags:
 examples:
   - Use pytest skill for this task
   - Help me apply pytest skill to my current project
-name_zh: pytest 测试
-description_zh: 生成包含 Fixture、参数化、Marker、Mock 及 conftest 模式的生产级 Python pytest 测试。
+name_zh: "pytest 测试生成"
+description_zh: >-
+  为 Python 项目生成生产级 pytest 测试，涵盖 fixture、parametrize 参数化、marker 标记、mock 模拟、断言写法和 conftest 组织模式。
 examples_zh:
-  - 请使用 pytest 测试完成此任务
-  - 帮我将 pytest 测试应用到当前项目中
+  - "帮我给这个用户服务模块生成 pytest 测试，覆盖 fixture 和参数化场景"
+  - "生成一份带 conftest 和 mock 的 pytest 测试文件，按项目约定组织"
 ---
 
 # Pytest Testing Skill

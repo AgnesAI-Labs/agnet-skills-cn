@@ -17,11 +17,12 @@ tags:
 examples:
   - Use specflow skill for this task
   - Help me apply specflow skill to my current project
-name_zh: SpecFlow 测试
-description_zh: 生成面向 C#/.NET 的 SpecFlow BDD 测试，包含 Gherkin 特性文件与步骤绑定。
+name_zh: "SpecFlow BDD 测试"
+description_zh: >-
+  为 C#/.NET 生成 SpecFlow BDD 测试，包括 Gherkin feature 文件、step 绑定和 Hooks，支持 NUnit 或 xUnit 运行以及 TestMu AI 云端执行。
 examples_zh:
-  - 请使用 SpecFlow 测试完成此任务
-  - 帮我将 SpecFlow 测试应用到当前项目中
+  - "给 .NET 登录功能写 SpecFlow feature 文件和 step 绑定"
+  - "用 SpecFlow 和 NUnit 写 C# BDD 测试，并接入 TestMu AI 云端执行"
 ---
 
 # SpecFlow BDD Skill

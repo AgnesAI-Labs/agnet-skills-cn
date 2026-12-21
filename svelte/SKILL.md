@@ -22,15 +22,12 @@ tags:
 examples:
   - Use svelte for this task
   - Help me apply svelte to my current project
-name_zh: 苗条
+name_zh: "Svelte 前端框架"
 description_zh: >-
-  Svelte 是一个基于编译器的 UI 框架，它将组件转换为最小的普通 JavaScript，没有虚拟 DOM； SvelteKit 添加了路由、SSR
-  和部署适配器。涵盖 Svelte 5
-  符文（$state、$衍生、$effect、$props、$bindable、$inspect）、片段、存储、转换和操作，以及 SvelteKit 3
-  设置。构建 Svelte 应用程序时使用，migr
+  介绍编译型 UI 框架 Svelte 与 SvelteKit，覆盖 Svelte 5 的 runes（$state、$derived、$effect 等）、snippets、stores、过渡动画以及从 Svelte 4 迁移。
 examples_zh:
-  - 使用 svelte 执行此任务
-  - 帮助我将 svelte 应用到我当前的项目中
+  - "用 Svelte 5 runes 重写这个购物车组件的状态逻辑"
+  - "帮我把项目里的 Svelte 4 store 迁移到 runes 写法"
 ---
 
 # Svelte — Compile-Time Reactive UI Framework

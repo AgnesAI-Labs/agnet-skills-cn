@@ -19,11 +19,12 @@ tags:
 examples:
   - Use yup for this task
   - Help me apply yup to my current project
-name_zh: Yup 数据校验
-description_zh: 使用 Yup Schema 进行 JS/TS 数据校验，适用于表单验证、API 请求体校验、配置检查及类型安全校验管线。
+name_zh: "Yup 数据校验"
+description_zh: >-
+  Yup 是 JavaScript/TypeScript 的声明式模式校验库，可定义表单、API 请求和配置校验规则并生成详细错误信息，支持自定义校验、条件校验与类型推断，兼容 Formik 和 react-hook-form。
 examples_zh:
-  - 使用 yup 完成此任务
-  - 帮我将 yup 应用到当前项目
+  - "用 Yup 给 Express 注册接口的请求体写校验，并返回 422 错误详情"
+  - "只在用户选择电话联系方式时，才要求填写手机号"
 ---
 
 # Yup

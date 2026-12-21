@@ -22,11 +22,12 @@ tags:
 examples:
   - Use lean canvas for this task
   - Help me apply lean canvas to my current project
-name_zh: 精益画布分析
-description_zh: 使用精益画布（Lean Canvas）九宫格梳理初创产品商业模式，识别最核心风险假设并辅助 SWOT 分析。
+name_zh: "精益画布分析"
+description_zh: >-
+  用 Ash Maurya 提出的精益画布一页梳理创业商业模式，识别最关键的风险假设，也覆盖商业模式画布和 SWOT 分析，适合创始人和产品团队快速验证想法。
 examples_zh:
-  - 使用精益画布分析完成此任务
-  - 帮我将精益画布分析应用到当前项目中
+  - "帮我用精益画布把我们的宠物用品订阅项目整理成一页商业模式"
+  - "针对这个新业务做一份 SWOT 分析，并列出最需要优先验证的假设"
 ---
 
 # Lean Canvas — One-Page Business Model

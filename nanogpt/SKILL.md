@@ -21,13 +21,12 @@ tags:
 examples:
   - Use nanogpt for this task
   - Help me apply nanogpt to my current project
-name_zh: NanoGPT教学实现
+name_zh: "nanoGPT 教学实现"
 description_zh: >-
-  Andrej
-  Karpathy打造的约300行极简教学版GPT实现，可在OpenWebText上复现GPT-2（124M），适合从零理解Transformer架构。
+  用约 300 行简洁 PyTorch 代码实现的 GPT 教学项目，复现 GPT-2（124M）并可在 Shakespeare 或 OpenWebText 上训练，适合从零理解 transformer 架构。
 examples_zh:
-  - 在这个任务中使用 nanogpt
-  - 帮我将 nanogpt 应用到当前项目中
+  - "帮我把 nanoGPT 跑起来，先在 CPU 上用 Shakespeare 数据集训练一个字符级模型"
+  - "怎么用 nanoGPT 在 OpenWebText 上复现 GPT-2 124M，大概需要多少张 A100？"
 ---
 
 # nanoGPT - Minimalist GPT Training

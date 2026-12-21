@@ -16,11 +16,12 @@ tags:
 examples:
   - Use sales engineer for this task
   - Help me apply sales engineer to my current project
-name_zh: 售前解决方案
-description_zh: 支持售前工作：分析RFP覆盖缺口、构建竞品功能对比矩阵及规划评分POC验证方案。
+name_zh: "售前解决方案工程师"
+description_zh: >-
+  支持售前工作，分析 RFP 响应缺口、制作竞品功能对比矩阵、规划并评分概念验证（POC），涵盖需求调研、方案设计和提案流程。
 examples_zh:
-  - 使用售前解决方案完成此任务
-  - 帮我为当前项目制定 POC 方案或竞品对比矩阵
+  - "分析这份 RFP 文档，找出我们的响应缺口"
+  - "帮我规划一个针对这家客户的 POC 并制定评分标准"
 ---
 
 # Sales Engineer Skill

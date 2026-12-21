@@ -20,11 +20,12 @@ tags:
 examples:
   - Use pyvene interventions for this task
   - Help me apply pyvene interventions to my current project
-name_zh: Pyvene因果干预
-description_zh: 基于pyvene声明式干预框架对PyTorch模型执行因果干预，支持因果追踪、激活修补、交换干预训练及模型行为因果假设验证。
+name_zh: "pyvene 因果干预"
+description_zh: >-
+  使用 pyvene 的声明式干预框架对 PyTorch 模型进行因果干预，支持因果追踪、激活修补、互换干预训练以及模型行为的因果假设检验。
 examples_zh:
-  - 在这个任务中使用 pyvene 因果干预
-  - 帮我将 pyvene 因果干预应用到当前项目中
+  - "用 pyvene 对这个 GPT 模型做激活修补实验，定位某个行为的因果电路"
+  - "帮我用 pyvene 的互换干预训练（IIT）复现这个因果追踪实验"
 ---
 
 # pyvene: Causal Interventions for Neural Networks

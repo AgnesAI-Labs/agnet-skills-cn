@@ -23,13 +23,12 @@ tags:
 examples:
   - Use blender compositing for this task
   - Help me apply blender compositing to my current project
-name_zh: 搅拌机合成
+name_zh: "Blender 合成器节点"
 description_zh: >-
-  Blender 的合成器使用节点图进行后处理渲染，并且此技能从 Blender 5.x 中的 Python (bpy)
-  编写脚本。当用户想要设置合成器节点、添加后处理效果、校正渲染颜色、组合渲染通道、应用模糊或眩光、抠绿屏、将通道写入多层 EXR 或移植合成脚本时使用
+  用 Python 脚本操作 Blender 5.x 合成器节点图，搭建后期处理管线，包括渲染通道合成、模糊、眩光、调色、绿幕抠像和多层 EXR 输出。
 examples_zh:
-  - 使用搅拌机合成来完成此任务
-  - 帮助我将搅拌机合成应用到我当前的项目中
+  - "帮我写脚本搭一个电影感调色的合成器节点组，输出多层 EXR"
+  - "把渲染结果叠到一张实拍背景照片上并做绿幕抠像"
 ---
 
 # Blender Compositing

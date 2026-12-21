@@ -21,14 +21,12 @@ tags:
 examples:
   - Use apollo client for this task
   - Help me apply apollo client to my current project
-name_zh: 阿波罗客户端
+name_zh: "Apollo Client 集成"
 description_zh: >-
-  Apollo 客户端是带有规范化内存缓存的 React GraphQL 客户端。当有人要求“设置 Apollo 客户端”、“在 React 中获取
-  GraphQL 数据”、“使用 fetchMore 添加分页”、“使用 useMutation 进行乐观更新”、“使用 Apollo
-  发送身份验证标头”、“处理 GraphQL 错误”或“将 Apollo 客户端 3 迁移到 4”时使用。
+  面向 React 的 GraphQL 客户端配置与使用指南，涵盖类型化查询、fetchMore 分页、乐观更新、鉴权请求头和 GraphQL 错误处理，并说明从 3.x 迁移到 4.x 的改动。
 examples_zh:
-  - 使用 apollo 客户端执行此任务
-  - 帮我将apollo客户端应用到我当前的项目中
+  - "帮我在 Vite React 项目里接入 Apollo Client 4，并配置鉴权请求头"
+  - "这个 React 页面用 useMutation 做乐观更新，帮我加上错误回滚处理"
 ---
 
 # Apollo Client — GraphQL Client for React

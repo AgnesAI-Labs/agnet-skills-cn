@@ -17,11 +17,12 @@ tags:
 examples:
   - Use preference optimization for this task
   - Help me apply preference optimization to my current project
-name_zh: 模型偏好对齐优化
-description_zh: 基于 DPO、ORPO、KTO 或 SimPO 对微调模型进行偏好对齐，适用于偏好对数据与训练调试。
+name_zh: "偏好优化对齐"
+description_zh: >-
+  用 DPO、ORPO、KTO、SimPO 等方法基于偏好数据对齐微调后的模型，帮助在成对偏好或点赞点踩反馈之间选择方法，并为 DPO 训练提供超参数配置与调试建议。
 examples_zh:
-  - 在当前任务中使用模型偏好对齐优化
-  - 帮我将模型偏好对齐优化应用到当前项目中
+  - "我有一批点赞点踩反馈，应该选 DPO 还是 KTO 来对齐模型？"
+  - "帮我给这个 DPO 训练配一套学习率和 beta 超参数"
 ---
 
 # Preference Optimization

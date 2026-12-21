@@ -16,11 +16,12 @@ tags:
 examples:
   - Use font pairing suggester for this task
   - Help me apply font pairing suggester to my current project
-name_zh: 字体搭配推荐
-description_zh: 针对不同场景推荐字体组合方案，提供高级字体的 Google Fonts 免费替代与层级示例。
+name_zh: "字体搭配推荐"
+description_zh: >-
+  针对不同使用场景推荐和谐的字体组合，提供商用字体的 Google Fonts 免费替代方案，并给出标题、正文等层级的排版示例。
 examples_zh:
-  - 使用字体搭配推荐完成此任务
-  - 帮我将字体搭配推荐应用到当前项目
+  - "给一家精品咖啡店的网站推荐一组主标题和正文字体搭配"
+  - "我想用一款付费衬线字体，有免费的 Google Fonts 替代吗"
 ---
 
 # Font Pairing Suggester

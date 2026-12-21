@@ -19,11 +19,12 @@ tags:
 examples:
   - Use cors for this task
   - Help me apply cors to my current project
-name_zh: 科尔斯
-description_zh: 为 Web API 配置 CORS。当用户要求修复 CORS 错误、允许跨源请求、配置 CORS 标头、处理预检请求或保护来自不同域的 API 访问时使用。
+name_zh: "CORS 跨域配置"
+description_zh: >-
+  配置 Web API 的跨域资源共享，修复 CORS 报错、设置允许来源与预检响应头，并给出 Express、Next.js 等框架的安全配置方式，避免过严或过宽。
 examples_zh:
-  - 使用 cors 执行此任务
-  - 帮助我将 cors 应用到我当前的项目中
+  - "我们的 React 前端调用 Express API 被 CORS 拦了，帮我配置允许来源并保留凭证"
+  - "Next.js API 路由在 Postman 能调通但浏览器不行，帮我排查并修好 CORS 头"
 ---
 
 # CORS (Cross-Origin Resource Sharing)

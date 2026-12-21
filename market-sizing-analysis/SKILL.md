@@ -18,11 +18,12 @@ tags:
 examples:
   - Use market sizing analysis for this task
   - Help me apply market sizing analysis to my current project
-name_zh: 市场规模测算
-description_zh: 采用自上而下、自下而上与价值理论法测算 TAM/SAM/SOM，评估商业计划市场空间。
+name_zh: "市场规模测算 TAM/SAM/SOM"
+description_zh: >-
+  用自上而下、自下而上和价值理论三种方法计算 TAM、SAM、SOM，评估可寻址收入并为创业融资和商业计划准备投资人级市场分析。
 examples_zh:
-  - 在当前任务中使用市场规模测算
-  - 帮我将市场规模测算应用到当前项目中
+  - "用自下而上方法估算我们产品的 TAM 和 SOM"
+  - "帮我为融资路演准备一份市场规模分析"
 ---
 
 # Market Sizing Analysis

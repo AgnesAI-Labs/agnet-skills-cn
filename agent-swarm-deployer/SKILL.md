@@ -19,11 +19,12 @@ tags:
 examples:
   - Use agent swarm deployer for this task
   - Help me apply agent swarm deployer to my current project
-name_zh: 数据并行蜂群部署
-description_zh: 部署子智能体蜂群执行大规模并行数据处理任务（如处理千份文档、分析数据集与批量生成内容），支持任务分发、聚合与容错恢复。
+name_zh: "并行智能体集群部署"
+description_zh: >-
+  部署大量并行子智能体处理数据密集型任务，如批量处理上千份文档、分析数据集和批量生成内容，支持配置集群规模、任务分发、结果汇总、进度跟踪和失败恢复。适合数据任务而非代码改动。
 examples_zh:
-  - 使用数据并行蜂群部署完成此任务
-  - 帮我将数据并行蜂群部署应用到当前项目中
+  - "派一组智能体并行处理这 1000 份用户访谈文档，最后汇总成一份主题报告"
+  - "用集群模式对这份 CSV 做批量情感分析，出错时自动重试并输出 JSON"
 ---
 
 # Agent Swarm Deployer

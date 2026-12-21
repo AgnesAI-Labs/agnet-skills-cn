@@ -16,11 +16,12 @@ tags:
 examples:
   - Use relion for this task
   - Help me apply relion to my current project
-name_zh: RELION冷冻电镜
-description_zh: 验证并执行RELION单颗粒冷冻电镜精修与半图后处理，支持STAR光学参数校验、颗粒堆栈一致性检查、FSC诊断与重启指导。
+name_zh: "RELION 冷冻电镜"
+description_zh: >-
+  验证并执行 RELION 单颗粒冷冻电镜精修和 half-map 后处理，包括 STAR 光学与采集检查、颗粒栈一致性、金标准 half set、软掩膜验证和 FSC 诊断。
 examples_zh:
-  - 在这个任务中使用 relion
-  - 帮我将 relion 应用到当前项目中
+  - "检查这个 RELION 项目的 STAR 采集参数和颗粒栈是否一致"
+  - "帮我对金标准 half-map 做软掩膜后处理并检查 FSC 曲线"
 ---
 
 # RELION single-particle refinement

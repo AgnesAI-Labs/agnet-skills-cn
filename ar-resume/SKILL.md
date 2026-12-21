@@ -15,11 +15,12 @@ tags:
 examples:
   - Use ar resume for this task
   - Help me apply ar resume to my current project
-name_zh: 恢复自动研究
-description_zh: 从已有分支和历史实验结果恢复此前暂停的自动研究（autoresearch）实验。
+name_zh: "恢复自动研究实验"
+description_zh: >-
+  通过 /ar-resume 从分支和结果历史中恢复已暂停或中断的自动研究实验，读取全部历史并汇总当前状态，再选择继续循环或单轮执行。
 examples_zh:
-  - 使用恢复自动研究处理当前任务
-  - 帮我在当前项目中恢复自动研究实验
+  - "上次自动研究实验中断了，帮我恢复并看看现在的进度"
+  - "列出所有自动研究实验的状态，我要继续跑昨天暂停的那个"
 ---
 
 # /ar-resume — Resume Experiment

@@ -19,13 +19,12 @@ tags:
 examples:
   - Use poetry for this task
   - Help me apply poetry to my current project
-name_zh: 诗
+name_zh: "Poetry Python 依赖管理"
 description_zh: >-
-  使用 Poetry 管理 Python 项目。当用户要求管理 Python 依赖项、创建虚拟环境、将包发布到 PyPI、处理依赖项解析或设置 Python
-  项目结构时使用。
+  使用 Poetry 管理 Python 项目，包括创建虚拟环境、解析依赖并生成锁文件、按 PEP 621 配置 pyproject.toml、搭建项目结构以及发布包到 PyPI。
 examples_zh:
-  - 使用诗歌来完成此任务
-  - 帮助我将诗歌应用到我当前的项目中
+  - "用 Poetry 新建一个 FastAPI 项目，并添加 dev 依赖组"
+  - "帮我用 Poetry 打包并发布这个库到 PyPI，顺便构建一个不含 Poetry 的瘦身 Docker 镜像"
 ---
 
 # Poetry

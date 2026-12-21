@@ -16,11 +16,12 @@ tags:
 examples:
   - Use fluidsim for this task
   - Help me apply fluidsim to my current project
-name_zh: FluidSim 仿真
-description_zh: 规划、配置、重启与分析 FluidSim 计算流体力学仿真，支持数值有效性与 HPC 安全检查。
+name_zh: "FluidSim 计算流体仿真"
+description_zh: >-
+  规划、配置、检查和重启 FluidSim 计算流体力学仿真，覆盖求解器选择、参数审查、FFT/MPI 设置、输出诊断和重启兼容性，并显式检查数值有效性和 HPC 安全性。
 examples_zh:
-  - 使用 fluidsim 完成此任务
-  - 帮我将 fluidsim 应用到当前项目中
+  - "帮我检查这个 FluidSim 伪谱求解器的参数设置是否合理"
+  - "上次仿真跑到一半中断了，看看能不能从输出文件重启"
 ---
 
 # FluidSim

@@ -22,14 +22,12 @@ tags:
 examples:
   - Use prettier for this task
   - Help me apply prettier to my current project
-name_zh: 更漂亮
+name_zh: "Prettier 代码格式化"
 description_zh: >-
-  Prettier 是一种固执己见的代码格式化程序，可以在整个代码库中强制执行一致的风格。与标记问题供您修复的 linter 不同，Prettier
-  会自动重写您的代码。它支持 JavaScript、TypeScript、HTML、CSS、JSON、Markdown、YAML
-  和许多其他语言。通过从代码审查中消除风格争论，Prettier 让
+  Prettier 是固执己见的代码格式化工具，按固定规则自动重写 JavaScript、TypeScript、HTML、CSS、JSON、Markdown、YAML 等代码，统一团队风格，并可与 ESLint 集成、在 CI 中强制执行。
 examples_zh:
-  - 使用 prettier 执行此任务
-  - 帮助我将 prettier 应用到我当前的项目中
+  - "帮我在现有仓库里接入 Prettier 并配好 ESLint 集成"
+  - "ESLint 和 Prettier 规则冲突了，帮我调整配置让它们不打架"
 ---
 
 # Prettier — Code Formatting

@@ -24,13 +24,12 @@ tags:
 examples:
   - Use pywinauto for this task
   - Help me apply pywinauto to my current project
-name_zh: pywinauto
+name_zh: "pywinauto Windows 桌面自动化"
 description_zh: >-
-  通过查找窗口和控件并通过 Win32 或 UI 自动化后端单击、键入和读取它们，从 Python 驱动 Windows 桌面应用程序。当有人要求“自动化没有
-  API 的 Windows 应用程序”、“单击桌面程序中的按钮”、“从脚本填写旧表单”、“从对话框中读取文本”、“脚本记事本”时使用
+  通过 Win32 或 UI Automation 后端从 Python 驱动 Windows 桌面应用，查找窗口和控件并执行点击、输入、读取文本等操作，适合无 API 的旧式客户端自动化。
 examples_zh:
-  - 使用 pywinauto 执行此任务
-  - 帮我将 pywinauto 应用到我当前的项目中
+  - "用 pywinauto 自动操作这个没有 API 的旧版 ERP 客户端，导出周报"
+  - "帮我读取这个已打开程序对话框里的文本内容"
 ---
 
 # pywinauto — Scripted control of Windows desktop apps

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use n8n for this task
   - Help me apply n8n to my current project
-name_zh: n8n 工作流
-description_zh: 可视化工作流自动化平台，支持 Webhook 与定时触发、JS/Python 代码节点及 1500+ 应用集成，支持自托管与云端。
+name_zh: "n8n 工作流自动化"
+description_zh: >-
+  n8n 是可视化的公平代码工作流自动化平台，支持 Webhook 和定时触发、JavaScript 与 Python 代码节点及 1500 多个集成，可自托管或使用 n8n Cloud，用于连接 API、自动化业务流程和搭建数据管道。
 examples_zh:
-  - 使用 n8n 完成此任务
-  - 帮我将 n8n 应用到当前项目中
+  - "用 n8n 搭一个工作流，把大额订单同时推到 Slack 和表格"
+  - "建一个每晚定时运行的数据清理工作流，用 Code 节点处理数据"
 ---
 
 # n8n

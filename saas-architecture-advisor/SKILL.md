@@ -22,13 +22,12 @@ tags:
 examples:
   - Use saas architecture advisor for this task
   - Help me apply saas architecture advisor to my current project
-name_zh: saas 架构顾问
+name_zh: "SaaS 多租户架构顾问"
 description_zh: >-
-  就多租户 SaaS 架构决策提供建议，包括租户模型、数据隔离策略、租户路由和扩展模式。当有人构建 SaaS
-  产品、将单租户转换为多租户或评估隔离策略时使用。触发词：多租户、SaaS架构、租户隔离、共享数据库、p
+  为多租户 SaaS 架构决策提供建议，包括租户隔离模型、数据隔离策略、租户路由和扩展模式，帮助在成本、合规和规模之间做权衡。
 examples_zh:
-  - 使用 saas 架构顾问来完成此任务
-  - 帮助我将 saas 架构顾问应用到我当前的项目中
+  - "我们在做医疗 SaaS，需要满足 HIPAA，该选共享库还是每租户独立数据库"
+  - "帮我设计一个从单租户迁移到多租户的租户路由方案"
 ---
 
 # SaaS Architecture Advisor

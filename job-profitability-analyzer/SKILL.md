@@ -18,11 +18,12 @@ tags:
 examples:
   - Use job profitability analyzer for this task
   - Help me apply job profitability analyzer to my current project
-name_zh: 项目盈利分析
-description_zh: 将工时、物料、外包与管理成本分摊至各项目及账单，按真实利润率排序识别高价值客户。
+name_zh: "项目盈利分析"
+description_zh: >-
+  把人工工时、材料、分包和管理费用分摊到每笔订单，计算每个项目和客户的真实利润率并排名，找出看似重要实则亏损的客户。
 examples_zh:
-  - 使用项目盈利分析完成此任务
-  - 帮我将项目盈利分析应用到当前项目
+  - "根据工时记录和发票算出每个客户的真实利润率"
+  - "分析我们代理公司哪些项目在亏钱，按利润排序"
 ---
 
 # Job Profitability Analyzer

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use cowork data room builder for this task
   - Help me apply cowork data room builder to my current project
-name_zh: 资料室构建助手
-description_zh: 为融资、并购或银行尽调筹备资料室，生成阶段清单、盘点缺口并按投资人规范整理目录。
+name_zh: "融资资料室准备"
+description_zh: >-
+  为融资、并购或银行尽调准备卖方资料室：按交易类型和阶段生成资料清单，扫描现有文件夹找出已有和缺失文件，输出缺口报告，并按投资人和买方期望的结构整理。
 examples_zh:
-  - 使用资料室构建助手完成此任务
-  - 帮我将资料室构建助手应用到当前项目
+  - "我们准备做 A 轮融资，帮我把公司文件夹整理成投资人尽调资料室并列出缺失文件"
+  - "根据这次并购交易类型生成尽调清单，看看我们已有的资料还缺哪些"
 ---
 
 # Cowork Data Room Builder

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use autogpt agents for this task
   - Help me apply autogpt agents to my current project
-name_zh: AutoGPT智能体
-description_zh: 用于构建和部署持续运行智能体的自主AI平台，支持创建可视化工作流智能体、部署持久化自主智能体及复杂多步AI自动化系统。
+name_zh: "AutoGPT 智能体平台"
+description_zh: >-
+  用于构建和部署持续运行的自主 AI 智能体，支持可视化工作流编排、Webhook 与定时触发，以及多步骤自动化管线。
 examples_zh:
-  - 在这个任务中使用 AutoGPT 智能体
-  - 帮我将 AutoGPT 智能体应用到当前项目中
+  - "用 AutoGPT 搭一个每天早上汇总行业新闻并发送邮件的智能体"
+  - "帮我用可视化节点创建一个监听 Webhook 自动处理工单的流程"
 ---
 
 # AutoGPT - Autonomous AI Agent Platform

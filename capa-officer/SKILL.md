@@ -17,11 +17,12 @@ tags:
 examples:
   - Use capa officer for this task
   - Help me apply capa officer to my current project
-name_zh: 医疗 CAPA 质量官
-description_zh: 处理医疗器械 QMS 中的 CAPA 事务，涵盖 5-Why 与鱼骨图根因分析、纠正预防措施计划、有效性验证及指标追踪。
+name_zh: "医疗 CAPA 质量官"
+description_zh: >-
+  面向医疗器械质量管理体系（QMS）的 CAPA 工作，涵盖 5-Why 和鱼骨图根因分析、纠正措施计划、有效性验证和 CAPA 指标，并配套 capa_tracker.py 与 root_cause_analyzer.py 工具。
 examples_zh:
-  - 使用医疗 CAPA 质量官完成此任务
-  - 帮我将医疗 CAPA 质量官应用到当前项目
+  - "帮我针对这次产品召回做一份 CAPA 根因分析，用 5-Why 和鱼骨图"
+  - "检查这条 CAPA 的纠正措施是否有效，并更新 CAPA 跟踪表"
 ---
 
 # CAPA Officer

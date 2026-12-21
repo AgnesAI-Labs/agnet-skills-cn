@@ -21,14 +21,12 @@ tags:
 examples:
   - Use tensorflow for this task
   - Help me apply tensorflow to my current project
-name_zh: 张量流
+name_zh: "TensorFlow 深度学习"
 description_zh: >-
-  TensorFlow 是 Google 的开源机器学习框架，用于使用 Keras 3 构建、训练和部署神经网络。当用户要求使用 Keras
-  训练模型、编写自定义训练循环、安装具有 GPU 支持的 TensorFlow、导出 TensorFlow Serving 的 SavedModel
-  或将模型转换为适用于移动和边缘设备的 TFLite 时，可以使用该框架。
+  TensorFlow 是 Google 的开源机器学习框架，基于 Keras 3 构建、训练和部署神经网络，支持自定义训练循环、导出 SavedModel 用于 TensorFlow Serving，以及转换为 TFLite 部署到移动端和边缘设备。
 examples_zh:
-  - 使用张量流来完成此任务
-  - 帮助我将tensorflow应用到我当前的项目中
+  - "帮我用 Keras 写一个 MNIST 分类器并保存验证集上最好的 checkpoint"
+  - "把这个模型导出为 TFLite 并部署到安卓手机上"
 ---
 
 # TensorFlow — Deep Learning Framework

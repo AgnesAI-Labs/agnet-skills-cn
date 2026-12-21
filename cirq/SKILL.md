@@ -17,11 +17,12 @@ tags:
 examples:
   - Use cirq for this task
   - Help me apply cirq to my current project
-name_zh: Cirq 量子计算
-description_zh: Google 量子计算框架，用于构建噪声感知电路、表征实验与量子硬件开发。
+name_zh: "Cirq 量子计算"
+description_zh: >-
+  Google Quantum AI 的开源量子计算框架，用于构建、模拟和运行量子线路，支持噪声建模、参数化线路和 Google 量子处理器任务提交。
 examples_zh:
-  - 使用 cirq 完成此任务
-  - 帮我将 cirq 应用到当前项目中
+  - "用 Cirq 写一个带参数扫描的量子线路并模拟结果"
+  - "帮我给这段电路加上噪声模型，评估在 Google 量子处理器上的表现"
 ---
 
 # Cirq - Quantum Computing with Python

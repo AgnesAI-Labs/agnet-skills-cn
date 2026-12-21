@@ -21,14 +21,12 @@ tags:
 examples:
   - Use eventbridge for this task
   - Help me apply eventbridge to my current project
-name_zh: 事件桥
+name_zh: "Amazon EventBridge 事件总线"
 description_zh: >-
-  Amazon EventBridge 是 AWS 的无服务器事件总线：它使用模式匹配规则将事件从 AWS 服务、SaaS
-  应用程序和您自己的代码路由到目标。当用户想要发布自定义事件、编写事件模式、添加死信队列或输入转换器、重播存档或按计划运行某些内容时使用（EventBridge
-  Scheduler）。
+  使用 Amazon EventBridge 无服务器事件总线，发布自定义事件、编写匹配规则、配置死信队列和输入转换、重放归档，或用 Scheduler 定时触发任务。
 examples_zh:
-  - 使用 eventbridge 执行此任务
-  - 帮助我将 eventbridge 应用到我当前的项目中
+  - "订单金额超过 1000 时通过 EventBridge 发一条告警事件"
+  - "修复 bug 后帮我重放上周归档的 EventBridge 事件"
 ---
 
 # Amazon EventBridge — Serverless Event Bus

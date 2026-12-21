@@ -23,13 +23,12 @@ tags:
 examples:
   - Use structlog python for this task
   - Help me apply structlog python to my current project
-name_zh: 结构日志 python
+name_zh: "structlog 结构化日志"
 description_zh: >-
-  使用 structlog 将结构化日志记录添加到 Python：在生产中呈现为 JSON 的键值事件或在开发中以彩色控制台行呈现、通过
-  contextvars 请求范围内的上下文以及标准库集成，以便第三方库日志共享相同的格式。当用户要求实现结构化日志记录、添加请求 ID 或上下文时使用
+  为 Python 项目接入 structlog 结构化日志，把键值事件渲染为生产环境 JSON 或开发环境彩色控制台输出，通过 contextvars 传递请求级上下文，并让标准库 logging 的第三方日志统一格式。
 examples_zh:
-  - 使用 structlog python 执行此任务
-  - 帮助我将 structlog python 应用到我当前的项目中
+  - "帮我把 FastAPI 服务的日志改成 JSON 格式并带上 request ID"
+  - "有个第三方库用标准 logging 打日志，怎么让它也带上请求上下文"
 ---
 
 # structlog

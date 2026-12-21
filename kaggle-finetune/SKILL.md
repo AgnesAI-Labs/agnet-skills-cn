@@ -21,13 +21,12 @@ tags:
 examples:
   - Use kaggle finetune for this task
   - Help me apply kaggle finetune to my current project
-name_zh: kaggle 微调
+name_zh: "Kaggle 数据集微调"
 description_zh: >-
-  使用 Kaggle 数据集微调 LLM 的端到端工作流程。从 Kaggle 下载数据集进行模型训练、为聊天机器人微调准备对话/客户服务数据或构建特定领域的
-  AI 助手时使用。涵盖数据集发现、下载、预处理为聊天格式以及与 PEFT/LoRA 训练的集成。
+  端到端流程，从 Kaggle 搜索下载数据集，预处理成对话格式，再用 PEFT 或 LoRA 微调大语言模型，适合构建客服、医疗问答等垂直领域助手。
 examples_zh:
-  - 使用 kagglefinetune 完成此任务
-  - 帮助我将kagglefinetune应用到我当前的项目中
+  - "从 Kaggle 下载客服对话数据集，清洗成 chat 格式后用 LoRA 微调客服机器人"
+  - "用 Kaggle 上的心理健康问答数据训练一个医疗 FAQ 助手"
 ---
 
 # Kaggle Fine-Tuning Workflow

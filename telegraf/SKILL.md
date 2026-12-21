@@ -20,13 +20,12 @@ tags:
 examples:
   - Use telegraf for this task
   - Help me apply telegraf to my current project
-name_zh: 电报
+name_zh: "Telegraf 指标采集"
 description_zh: >-
-  将 Telegraf 配置为用于基础设施和应用程序监控的指标收集代理。当用户需要收集系统指标、为数据库和服务设置输入插件、配置输出到 InfluxDB 或
-  Prometheus 或构建自定义指标管道时使用。
+  配置 Telegraf 作为基础设施与应用监控的指标采集代理，涵盖系统指标采集、数据库和服务输入插件、输出到 InfluxDB 或 Prometheus，以及过滤、聚合与自定义指标管道。
 examples_zh:
-  - 使用 telegraf 执行此任务
-  - 帮助我将 telegraf 应用到我当前的项目中
+  - "帮我把这台虚拟机的系统指标通过 Telegraf 发到 InfluxDB，先检查一下配置"
+  - "给现有的 Prometheus 暴露 Postgres 和 Redis 的指标，用 Telegraf 采集"
 ---
 
 # Telegraf

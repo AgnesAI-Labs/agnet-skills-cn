@@ -20,11 +20,12 @@ tags:
 examples:
   - Use dataforseo serp for this task
   - Help me apply dataforseo serp to my current project
-name_zh: DataForSEO分析
-description_zh: 从 DataForSEO 拉取实时 Google SERP、搜索量与 CPC、AI 概览及 LLM 引用，输出关键词聚类与内容地图。
+name_zh: "DataForSEO SERP 分析"
+description_zh: >-
+  通过 DataForSEO（MCP 或 REST v3）拉取实时 Google SERP、关键词搜索量、CPC、AI Overview 引用和 LLM 回答引文，产出关键词聚类、内容地图、免费工具选型、引文缺口和页面意图锁定方案。
 examples_zh:
-  - 使用 DataForSEO SERP 完成此任务
-  - 帮我将 DataForSEO SERP 应用到当前项目中
+  - "用 DataForSEO 把这批关键词按 SERP 重合度聚类，避免内容互相蚕食"
+  - "查一下这些查询词在 AI Overview 和 ChatGPT 里都引用了哪些网站"
 ---
 
 # DataForSEO SERP Workflows

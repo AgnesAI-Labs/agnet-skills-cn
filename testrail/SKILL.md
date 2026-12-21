@@ -14,11 +14,12 @@ tags:
 examples:
   - Use testrail for this task
   - Help me apply testrail to my current project
-name_zh: TestRail同步
-description_zh: 将 Playwright 测试用例及执行结果与 TestRail 平台进行双向同步。
+name_zh: "TestRail 测试同步"
+description_zh: >-
+  在 Playwright 测试与 TestRail 测试管理平台之间双向同步，支持从 TestRail 导入用例生成测试、推送执行结果、创建测试运行和更新用例状态。
 examples_zh:
-  - 对当前任务使用 TestRail 同步
-  - 帮我在当前项目中同步 TestRail 测试
+  - "把 TestRail 里的登录用例导入，生成对应的 Playwright 测试"
+  - "把这些 Playwright 测试的执行结果推送到 TestRail 并更新状态"
 ---
 
 # TestRail Integration

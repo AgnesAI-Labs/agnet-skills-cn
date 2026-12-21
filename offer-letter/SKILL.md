@@ -20,11 +20,12 @@ tags:
 examples:
   - Use offer letter for this task
   - Help me apply offer letter to my current project
-name_zh: 录用通知书生成
-description_zh: 起草包含薪酬明细与雇佣条款的正式录用通知书（Offer Letter），适用于候选人聘用与入职确认。
+name_zh: "录用通知书生成"
+description_zh: >-
+  生成正式的录用通知书，包含职位信息、薪酬结构、福利、入职日期、附条件条款和雇佣条款，并按公司语气调整详略。
 examples_zh:
-  - 使用录用通知书生成工具处理此任务
-  - 帮我将录用通知书生成应用到当前项目中
+  - "帮我给一位高级软件工程师候选人写一份正式录用通知书。"
+  - "把这份 offer 的薪资、股权和签字奖金细节整理成规范的录用函。"
 ---
 
 # Offer Letter

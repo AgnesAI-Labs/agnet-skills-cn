@@ -24,11 +24,12 @@ tags:
 examples:
   - Use zustand for this task
   - Help me apply zustand to my current project
-name_zh: Zustand 状态管理
-description_zh: 轻量级 React 状态管理库，无需 Provider 即可通过 Hook 与选择器订阅状态切片，支持持久化存储与版本升级排错。
+name_zh: "Zustand 状态管理"
+description_zh: >-
+  Zustand 是轻量的 React 状态管理库，用 hook 形式的 store 配合选择器订阅局部状态，无需 Context Provider，并支持 persist、devtools、immer 等中间件。适用于添加全局 store、持久化状态、修复 v5 升级后的无限渲染问题以及 Next.js 按请求创建 store。
 examples_zh:
-  - 使用 zustand 完成此任务
-  - 帮我将 zustand 应用到当前项目
+  - "用 Zustand 写一个购物车 store，并持久化到 localStorage"
+  - "升级到 Zustand v5 后报 Maximum update depth exceeded，帮我修选择器"
 ---
 
 # Zustand — Minimal React State Management

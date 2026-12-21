@@ -21,14 +21,12 @@ tags:
 examples:
   - Use resend for this task
   - Help me apply resend to my current project
-name_zh: 重新发送
+name_zh: "Resend 邮件发送"
 description_zh: >-
-  Resend 是面向开发人员的电子邮件 API：从 Node.js、Python 和其他 SDK 发送交易和营销电子邮件，使用 React
-  电子邮件模板、用于交付事件的 Webhook、批量发送和联系人广播。当有人要求“通过重新发送发送电子邮件”、“设置重新发送 webhooks”、“构建
-  React 电子邮件模板”、“发送一批电子邮件”或
+  通过 REST API 和官方 SDK 发送事务性与营销邮件，支持 React Email 模板、投递事件 Webhook、批量发送和联系人群发，可用于从 SendGrid 或 Mailgun 迁移。
 examples_zh:
-  - 对此任务使用重新发送
-  - 帮助我将重新发送应用于我当前的项目
+  - "用 Resend 给用户发送带 PDF 发票的邮件并加上标签"
+  - "帮我配置 Resend 的 Webhook，在邮件退信时自动停止发送"
 ---
 
 # Resend — Modern Email API for Developers

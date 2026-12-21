@@ -19,11 +19,12 @@ tags:
 examples:
   - Use vitepress for this task
   - Help me apply vitepress to my current project
-name_zh: VitePress 建站
-description_zh: 基于 Vite 的静态文档站生成器，用于创建文档站、配置主题、扩展 Vue 组件及部署至 GitHub Pages。
+name_zh: "VitePress 文档站"
+description_zh: >-
+  使用基于 Vite 的静态站点生成器 VitePress 搭建文档网站，支持默认主题定制、自定义页面、Markdown 扩展、在 Markdown 中嵌入 Vue 组件并部署到 GitHub Pages。
 examples_zh:
-  - 使用 vitepress 完成此任务
-  - 帮我将 vitepress 应用到当前项目
+  - "用 VitePress 给这个 SDK 搭一个文档站，配置侧边栏导航并部署到 GitHub Pages"
+  - "在 VitePress 文档里加一个自定义容器和可交互的 Vue 组件示例"
 ---
 
 # VitePress — Vite-Powered Documentation Site

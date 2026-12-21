@@ -16,11 +16,12 @@ tags:
 examples:
   - Use prometheus configuration for this task
   - Help me apply prometheus configuration to my current project
-name_zh: Prometheus配置
-description_zh: 配置 Prometheus 实现基础设施与应用的指标采集、存储、监控及告警规则体系。
+name_zh: "Prometheus 监控配置"
+description_zh: >-
+  搭建 Prometheus 实现基础设施和应用的指标采集、存储与监控，涵盖抓取配置、服务发现、recording rules 和告警规则设计等实践。
 examples_zh:
-  - 在当前任务中使用 Prometheus 配置
-  - 帮我将 Prometheus 配置应用到当前项目中
+  - "帮我写一份 prometheus.yml 抓取配置，监控新上的三台服务器"
+  - "给 Prometheus 设计一组 recording rules 和告警规则，并检查命名规范"
 ---
 
 # Prometheus Configuration

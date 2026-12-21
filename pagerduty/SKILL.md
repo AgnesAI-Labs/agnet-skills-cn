@@ -20,11 +20,12 @@ tags:
 examples:
   - Use pagerduty for this task
   - Help me apply pagerduty to my current project
-name_zh: PagerDuty 应急
-description_zh: 配置 PagerDuty 事件响应、值班排班、告警路由与升级策略，集成监控工具并实现故障应急处理自动化。
+name_zh: "PagerDuty 事件响应"
+description_zh: >-
+  配置 PagerDuty 的事件管理、值班排班、告警路由和升级策略，可通过 Events API 发送告警、通过 REST API 自动化事件流程并对接监控工具。
 examples_zh:
-  - 使用 PagerDuty 处理此任务
-  - 帮我将 PagerDuty 应用到当前项目中
+  - "支付服务挂了，帮我触发 PagerDuty 告警通知值班工程师"
+  - "查一下现在 PagerDuty 上是谁值班，并创建一个新的升级策略"
 ---
 
 # PagerDuty

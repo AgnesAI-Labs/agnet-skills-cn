@@ -22,11 +22,12 @@ tags:
 examples:
   - Use weaviate for this task
   - Help me apply weaviate to my current project
-name_zh: Weaviate 向量库
-description_zh: 开源向量数据库，支持用 Docker 运行、定义向量集合、批量导入数据、语义/BM25 混合检索、RAG 及本地备份。
+name_zh: "Weaviate 向量数据库"
+description_zh: >-
+  Weaviate 是开源向量数据库，存储带嵌入向量的对象并支持语义搜索、BM25 关键词搜索和混合检索，本技能涵盖 Docker 部署、集合定义、批量导入、RAG 和备份。
 examples_zh:
-  - 使用 weaviate 完成此任务
-  - 帮我将 weaviate 应用到当前项目
+  - "用 Docker 起一个 Weaviate 实例，建个带 text2vec 向量化器的集合并批量导入文档"
+  - "在 Weaviate 里写一个带过滤条件的混合检索查询，再结合生成模块做 RAG"
 ---
 
 # Weaviate

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use cro advisor for this task
   - Help me apply cro advisor to my current project
-name_zh: CRO营收顾问
-description_zh: B2B营收管理：业绩预测建模、销售配额设定、销售模式、NRR与流失分析、定价及销售产能规划。
+name_zh: "CRO 营收顾问"
+description_zh: >-
+  面向 B2B 营收负责人的决策支持，覆盖收入预测、配额设计、销售模式、净收入留存与流失、定价和销售人力规划，并附带收入预测模型与流失分析脚本。
 examples_zh:
-  - 使用 CRO 营收顾问完成此任务
-  - 帮我为当前项目建立营收预测与销售配额模型
+  - "根据我们的商机管道和历史赢单率，帮我做一份下季度的收入预测"
+  - "分析我们的 NRR 和流失数据，看看哪个客户群流失最严重，给出挽回建议"
 ---
 
 # CRO Advisor

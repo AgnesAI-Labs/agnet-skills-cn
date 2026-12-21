@@ -21,13 +21,12 @@ tags:
 examples:
   - Use gcp networking observability for this task
   - Help me apply gcp networking observability to my current project
-name_zh: gcp 网络可观测性
+name_zh: "Google Cloud 网络可观测性排查"
 description_zh: >-
-  通过分析 VPC 流日志、防火墙日志、Cloud NAT 日志、威胁日志和网络指标来调查 Google Cloud
-  网络问题。运行连接测试以进行路径诊断，并使用 BigQuery 链接数据集进行大流量分析。在对连接故障、延迟、数据包丢失或最大通话者进行故障排除时使用。
+  利用 VPC Flow Logs、防火墙日志、Cloud NAT 日志、威胁日志和网络指标排查 GCP 网络问题，并用 Connectivity Tests 和 BigQuery 分析高流量路径。
 examples_zh:
-  - 使用 gcp 网络可观察性来执行此任务
-  - 帮助我将 gcp 网络可观察性应用到我当前的项目中
+  - "我们的应用连不上第三方 API，帮我用 Connectivity Test 和防火墙日志排查"
+  - "这个月出口流量费用异常，用 VPC Flow Logs 找出 top talkers"
 ---
 
 # GCP Networking Observability

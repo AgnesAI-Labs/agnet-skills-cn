@@ -21,11 +21,12 @@ tags:
 examples:
   - Use dora readiness for this task
   - Help me apply dora readiness to my current project
-name_zh: 欧盟 DORA 合规
-description_zh: 辅助欧盟金融机构应对 DORA（2022/2554），界定重大 ICT 故障或网络事件并把控 4h/24h 初报、72h 中报及终报时限。
+name_zh: "DORA 合规就绪评估"
+description_zh: >-
+  面向欧盟金融机构，依据 DORA 法规判断 ICT 事故是否构成重大事件、计算 4h/24h/72h 报告时限，并检查信息登记册与 ICT 云合同条款。
 examples_zh:
-  - 使用欧盟 DORA 合规完成此任务
-  - 帮我将欧盟 DORA 合规应用到当前项目
+  - "我们银行发生了云服务中断，帮我判断是否属于 DORA 重大 ICT 事故"
+  - "检查我们和云厂商的合同是否满足 DORA 第 30 条的审计权和退出计划要求"
 ---
 
 # DORA Readiness

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use product strategy for this task
   - Help me apply product strategy to my current project
-name_zh: 产品策略
+name_zh: "产品策略与定位"
 description_zh: >-
-  产品战略专家指导，帮助产品领导者定义产品愿景、制定定位、分析竞争格局、选择定价模型并构建结果驱动的路线图。应用 Marty Cagan
-  (Empowered)、April Dunford (Obviously Awesome)、Gibson Biddle (DHM Model) 和
-  Reforge 的框架。
+  产品策略指导，帮助产品负责人定义产品愿景、用 April Dunford 框架做市场定位、分析竞争格局、选择定价模式并制定结果导向的路线图，融合 Marty Cagan、Gibson Biddle 等框架。
 examples_zh:
-  - 使用产品策略来完成此任务
-  - 帮助我将产品策略应用到我当前的项目中
+  - "帮我用 April Dunford 框架给这款产品写一份定位陈述"
+  - "分析一下我们的直接和间接竞争对手，给出差异化的产品策略"
 ---
 
 # Product Strategy — Vision, Positioning, and Roadmap

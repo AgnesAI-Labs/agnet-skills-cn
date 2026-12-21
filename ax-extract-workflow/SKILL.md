@@ -22,13 +22,12 @@ tags:
 examples:
   - Use ax extract workflow for this task
   - Help me apply ax extract workflow to my current project
-name_zh: 斧头提取工作流程
+name_zh: "ax 历史工作流回溯"
 description_zh: >-
-  通过 ax CLI 读取本地 ax 历史图（会话、提交、子代理）来重建过去的功能、修复或发布的方式。当被问到“我们如何构建 X”、“是什么让 Y
-  工作”、“引导我完成提交 <sha> 的工作”或“此功能的配方”时使用。查找锚点提交或日期，检查其周围的会话并回答
+  通过 ax CLI 读取本地 ax 历史图谱（会话、提交与子代理记录），还原某个功能、修复或发布是如何完成的，并按时间顺序给出有证据支撑的过程叙述。
 examples_zh:
-  - 使用斧头提取工作流程执行此任务
-  - 帮助我将斧头提取工作流程应用到我当前的项目中
+  - "我们当初是怎么做出这个登录功能的，帮我回顾一下过程"
+  - "围绕提交 a1b2c3 的工作过程整理成一份有证据的时间线"
 ---
 
 # Reconstruct a Past Workflow with ax

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use nwb conversion for this task
   - Help me apply nwb conversion to my current project
-name_zh: NWB 神经数据转换
-description_zh: 使用 NeuroConv 与 PyNWB 将神经科学采集数据转为 NWB 格式，保留时钟对齐并验证 Schema。
+name_zh: "NWB 神经数据转换"
+description_zh: >-
+  使用 NeuroConv 和 PyNWB 将双光子 TIFF 成像与带时间戳的行为位置 CSV 转换为 NWB 神经数据文件，保留元数据与时间基准，并做时钟对齐、模式校验和往返验证。
 examples_zh:
-  - 使用 NWB 数据转换能力完成此任务
-  - 帮我将 NWB 数据转换应用到当前项目中
+  - "把这次双光子 TIFF 成像和带时间戳的行为位置 CSV 转成 NWB 文件。"
+  - "帮我检查这份 NWB 文件的 schema 校验和 NWB Inspector 结果是否通过。"
 ---
 
 # Validated NWB conversion

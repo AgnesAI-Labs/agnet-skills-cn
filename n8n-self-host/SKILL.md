@@ -22,11 +22,12 @@ tags:
 examples:
   - Use n8n self host for this task
   - Help me apply n8n self host to my current project
-name_zh: n8n 自托管
-description_zh: 自托管部署、配置与扩展 n8n 实例，涵盖 Docker 部署、PostgreSQL 配置、Worker 集群扩展、备份恢复与 CLI/API 管理。
+name_zh: "n8n 自托管部署"
+description_zh: >-
+  自托管、配置、扩展和运维 n8n 实例，涵盖 Docker Compose 生产部署、环境变量、队列模式与 worker 扩展、备份恢复、CLI 与 REST API 管理、PostgreSQL 和反向代理配置。
 examples_zh:
-  - 使用 n8n 自托管方案完成此任务
-  - 帮我将 n8n 自托管方案应用到当前项目中
+  - "帮我用 Docker Compose 部署一个带 PostgreSQL 的生产环境 n8n"
+  - "n8n 任务积压了，帮我配置 Redis 队列模式和多个 worker 来扩容"
 ---
 
 # n8n Self-Host

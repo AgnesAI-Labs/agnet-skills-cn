@@ -17,11 +17,12 @@ tags:
 examples:
   - Use memory engineering for this task
   - Help me apply memory engineering to my current project
-name_zh: Agent记忆工程
-description_zh: 为 Agent 设计长上下文、RAG 或图谱记忆方案，评估存储成本并强制校验遗忘淘汰策略。
+name_zh: "智能体记忆工程"
+description_zh: >-
+  在设计智能体记忆系统前评估长期上下文、RAG、图谱和智能体记忆等方案，量化存储成本并要求定义遗忘策略。
 examples_zh:
-  - 使用 Agent 记忆工程处理此任务
-  - 帮我将 Agent 记忆工程应用到当前项目中
+  - "我的智能体记忆库越来越臃肿，帮我设计一套遗忘和过期策略"
+  - "对比长上下文、RAG 和图记忆三种方案的成本，选一个合适的"
 ---
 
 # Memory Engineering — engineer the forgetting, not just the remembering

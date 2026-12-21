@@ -23,14 +23,12 @@ tags:
 examples:
   - Use cucumber for this task
   - Help me apply cucumber to my current project
-name_zh: 黄瓜
+name_zh: "Cucumber BDD 测试"
 description_zh: >-
-  Cucumber 运行以简单语言 Gherkin 功能文件编写的行为驱动 (BDD)
-  测试，并将每个给定/何时/然后步骤与代码相匹配。当用户想要编写功能文件、使用 cucumber-js 在 JavaScript 或 TypeScript
-  中实现步骤定义、通过 World 共享状态、添加挂钩、标签和配置文件或在 CI 中运行 BDD 场景时使用。还有
+  用 cucumber-js 编写并运行行为驱动开发测试，把 Gherkin 的 Given/When/Then 步骤映射到 TypeScript 代码，支持 World 共享状态、钩子、标签过滤、profiles 与 CI 集成。
 examples_zh:
-  - 使用黄瓜来完成此任务
-  - 帮我将黄瓜应用到我当前的项目中
+  - "给这个 TypeScript 项目补一套登录流程的 Cucumber BDD 测试"
+  - "把产品经理写的结算场景转成 Gherkin 步骤桩，并加上 CI profile"
 ---
 
 # Cucumber

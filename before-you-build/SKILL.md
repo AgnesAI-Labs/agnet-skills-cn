@@ -19,11 +19,12 @@ tags:
 examples:
   - Use before you build for this task
   - Help me apply before you build to my current project
-name_zh: 构建前风险评估
-description_zh: 面向产品与 AI 构建者的立项前风险评审，在开发 MVP 或重要功能前核查需求、定位、变现、留存与分发风险。
+name_zh: "构建前风险评估"
+description_zh: >-
+  面向创始人、产品经理和 AI 辅助开发者，在动手前快速做一次产品风险预审，检查需求、定位、变现、留存、信任和分发等关键假设。
 examples_zh:
-  - 使用构建前风险评估处理此任务
-  - 帮我将构建前风险评估应用到当前项目
+  - "我准备做一个面向独立设计师的 SaaS 工具，上线前帮我评估最大的风险假设"
+  - "这个 MVP 该先验证什么，帮我列一份最小验证步骤清单"
 ---
 
 # Before You Build

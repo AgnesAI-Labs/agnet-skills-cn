@@ -16,11 +16,12 @@ tags:
 examples:
   - Use skill navigator for this task
   - Help me apply skill navigator to my current project
-name_zh: 全能技能导航
-description_zh: 智能技能向导，为任意任务推荐最佳技能及组合方案，帮助发掘隐藏能力。
+name_zh: "技能库导航助手"
+description_zh: >-
+  根据用户描述的目标，从技能库中推荐最合适的技能、说明触发方式、给出组合方案和示例提示词，帮助发现尚未用到的能力。
 examples_zh:
-  - 使用全能技能导航完成此任务
-  - 帮我将全能技能导航应用到当前项目中
+  - "我想分析一批客户反馈并生成图表，应该用哪些技能"
+  - "这个任务需要多个技能配合，推荐一套技能组合和示例提示词"
 ---
 
 # Skill Navigator

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use meetings for this task
   - Help me apply meetings to my current project
-name_zh: 高效会议决策
-description_zh: 通过成本门禁判断会议是否有必要召开（异步/暂缓/开会），制定带目标产出的限时议程，或将会议纪要转化为明确行动项。
+name_zh: "会议价值决策"
+description_zh: >-
+  评估一场会议是否值得召开并估算其成本，生成以决策为先的限时议程，或把杂乱会议记录整理成带负责人和截止日期的行动清单。
 examples_zh:
-  - 使用高效会议决策完成此任务
-  - 帮我将高效会议决策应用到当前项目
+  - "这个需求讨论到底该开会还是直接发邮件？帮我评估一下"
+  - "把这份会议记录整理成有负责人和截止日期的行动清单"
 ---
 
 # Meetings — Cost Gate → Timeboxed Agenda → Owned Actions

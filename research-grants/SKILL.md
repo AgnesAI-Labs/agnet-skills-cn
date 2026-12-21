@@ -18,11 +18,12 @@ tags:
 examples:
   - Use research grants for this task
   - Help me apply research grants to my current project
-name_zh: 科研基金申报
-description_zh: 辅助NSF、NIH、DOE、DARPA等科研项目申请书撰写与评审，涵盖研究目标、评审标准、预算编制、合规矩阵与修改建议。
+name_zh: "科研基金申报"
+description_zh: >-
+  支持面向 NSF、NIH、DOE、DARPA 和台湾 NSTC 的科研项目申报书撰写与评审准备，涵盖机构要求、研究目标、评审标准、预算、broader impacts、表格和重投修改。
 examples_zh:
-  - 在这个任务中使用科研基金申报助手
-  - 帮我将科研基金申报助手应用到当前项目中
+  - "帮我按 NSF 的要求起草一份课题申请的研究目标和 broader impacts"
+  - "评审一下这份 NIH 申请书，列出常见问题和合规性缺口"
 ---
 
 # Research Grant Writing

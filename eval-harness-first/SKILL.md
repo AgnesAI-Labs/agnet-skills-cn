@@ -18,11 +18,12 @@ tags:
 examples:
   - Use eval harness first for this task
   - Help me apply eval harness first to my current project
-name_zh: 微调评测基座构建
-description_zh: 构建微调前必需的评测框架，涵盖黄金测试集、分失效模式评分器、裁判校准与基座模型基线。
+name_zh: "微调评测基座构建"
+description_zh: >-
+  在开始微调前搭建评测基座，包括黄金测试集、按失败模式划分的评分器、评审校准与基座模型基线，用评测门槛把关每次训练。
 examples_zh:
-  - 在当前任务中使用微调评测基座构建
-  - 帮我将微调评测基座构建应用到当前项目中
+  - "我要开始微调一个客服模型，先帮我设计黄金测试集和评分器"
+  - "把这些线上对话 trace 转成评测集，并校准 LLM 评审和人工标注的一致性"
 ---
 
 # Eval Harness First

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use mageck for this task
   - Help me apply mageck to my current project
-name_zh: MAGeCK 筛选分析
-description_zh: 使用 MAGeCK 分析混合 CRISPR 筛选 FASTQ 与计数矩阵，完成文库质控与基因富集排序。
+name_zh: "MAGeCK CRISPR 筛选分析"
+description_zh: >-
+  用 MAGeCK 分析混合 CRISPR 筛选的 FASTQ 读段和 guide 计数矩阵，校验文库与对照、评估重复样本 QC，并输出基因命中排名、效应量和 FDR。
 examples_zh:
-  - 使用 mageck 完成此任务
-  - 帮我将 mageck 应用到当前项目中
+  - "用 MAGeCK 跑一遍这份 CRISPR knockout 筛选数据，给出基因排名"
+  - "帮我检查这次筛选的 guide library 和重复样本 QC 是否合格"
 ---
 
 # MAGeCK pooled-screen analysis

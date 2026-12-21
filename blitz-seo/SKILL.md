@@ -18,11 +18,12 @@ tags:
 examples:
   - Use blitz seo for this task
   - Help me apply blitz seo to my current project
-name_zh: 30天SEO冲刺
-description_zh: 开展聚焦 30 天的 SEO 冲刺，集中优化搜索意图、内链权重、一手实证与定向外链，助推高价值页面冲进前 3 名。
+name_zh: "30 天 SEO 冲刺"
+description_zh: >-
+  用 30 天 SEO 冲刺把单个高价值页面的一个核心关键词推上搜索前三，集中搜索意图对齐、内链权重、一手证据和定向外链。
 examples_zh:
-  - 使用 30 天 SEO 冲刺完成此任务
-  - 帮我将 30 天 SEO 冲刺应用到当前项目中
+  - "我的核心产品页卡在搜索结果第二页，帮我规划 30 天冲刺方案"
+  - "选一个最有商业价值的关键词，列出每天要做的页面优化动作"
 ---
 
 # Blitz SEO: a 30-day sprint to rank one page

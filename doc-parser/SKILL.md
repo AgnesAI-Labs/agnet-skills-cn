@@ -22,13 +22,12 @@ tags:
 examples:
   - Use doc parser for this task
   - Help me apply doc parser to my current project
-name_zh: 文档解析器
+name_zh: "Docling 文档解析"
 description_zh: >-
-  使用 IBM 的开源 Docling 库解析复杂文档，该库将 PDF 和 Office 文件转换为结构化 Markdown 或
-  JSON。当用户要求解析带有表格的文档、从文档中提取数字、处理多列布局、将复杂的 PDF 转换为结构化数据、从学术论文中提取内容或处理文档时使用
+  使用 IBM 开源的 Docling 库解析 PDF 与 Office 文档，识别表格、图片、多栏布局和页眉页脚，按阅读顺序转换为结构化 Markdown 或 JSON。
 examples_zh:
-  - 使用文档解析器执行此任务
-  - 帮助我将文档解析器应用到我当前的项目中
+  - "用 Docling 把这篇双栏排版的学术论文解析成 Markdown，保留表格"
+  - "把这个带表格和图表的财务报告 PDF 转成结构化 JSON"
 ---
 
 # Document Parser

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use espresso skill for this task
   - Help me apply espresso skill to my current project
-name_zh: Espresso 测试
-description_zh: 生成 Kotlin 或 Java 的 Android Espresso UI 测试，支持本地与 TestMu AI 云端真机。
+name_zh: "Espresso Android UI 测试"
+description_zh: >-
+  为 Android 应用生成 Kotlin 或 Java 的 Espresso UI 测试，覆盖 ViewMatchers、ViewActions、异步等待及本地与 TestMu AI 云真机执行。
 examples_zh:
-  - 请使用 Espresso 测试完成此任务
-  - 帮我将 Espresso 测试应用到当前项目中
+  - "给登录页写一个 Espresso 测试，输入账号密码后验证跳转到首页"
+  - "帮我排查这个 Espresso 用例偶发失败，加个 IdlingResource 等网络请求完成"
 ---
 
 # Espresso Automation Skill

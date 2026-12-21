@@ -17,11 +17,12 @@ tags:
 examples:
   - Use screen reader testing for this task
   - Help me apply screen reader testing to my current project
-name_zh: 读屏软件测试
-description_zh: 使用 VoiceOver、NVDA 和 JAWS 测试 Web 应用，验证读屏兼容性与辅助技术无障碍支持。
+name_zh: "读屏软件测试"
+description_zh: >-
+  用 VoiceOver、NVDA、JAWS 等真实读屏软件测试网页应用，验证 ARIA 实现、表单、动态内容播报和键盘导航，排查辅助技术兼容问题。
 examples_zh:
-  - 使用读屏软件测试处理此任务
-  - 帮我将读屏软件测试应用到当前项目
+  - "帮我用 VoiceOver 测试这个模态对话框的焦点管理和关闭行为"
+  - "这个页面的 live region 在 NVDA 下不播报，帮我排查并给出修复建议"
 ---
 
 # Screen Reader Testing

@@ -24,14 +24,12 @@ tags:
 examples:
   - Use ios debugger agent for this task
   - Help me apply ios debugger agent to my current project
-name_zh: ios调试器代理
+name_zh: "iOS 模拟器调试"
 description_zh: >-
-  构建 iOS 应用程序，在模拟器上安装并启动它，然后收集有关运行时问题的证据：统一日志、控制台输出、屏幕截图、可访问性树、崩溃报告和 LLDB 会话。可与
-  Apple 的命令行工具（xcodebuild、simctl、devicectl、lldb）配合使用，并在连接时与 Xcode 自己的 MCP
-  服务器配合使用。当t时使用
+  构建 iOS 应用并在模拟器上安装启动，采集统一日志、控制台输出、截图、无障碍树、崩溃报告和 LLDB 调试会话，以定位运行时问题。
 examples_zh:
-  - 使用 ios 调试器代理来执行此任务
-  - 帮助我将 ios 调试器代理应用到我当前的项目
+  - "帮我把这个 iOS 应用跑到模拟器上，看看为什么启动就崩溃"
+  - "在模拟器里点一遍结算流程并截图告诉我发生了什么"
 ---
 
 # iOS Debugger Agent

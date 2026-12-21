@@ -17,11 +17,12 @@ tags:
 examples:
   - Use sql database assistant for this task
   - Help me apply sql database assistant to my current project
-name_zh: SQL数据库助手
-description_zh: 编写、修复并优化 SQL 慢查询，分析 EXPLAIN 执行计划、设计索引及 ORM 迁移脚本。
+name_zh: "SQL 数据库助手"
+description_zh: >-
+  日常 SQL 编写与排障助手，能把需求转成 SQL、分析 EXPLAIN 执行计划、给出索引建议、检测 N+1 问题，并生成 Prisma、Drizzle、SQLAlchemy 等 ORM 的迁移脚本。
 examples_zh:
-  - 使用 SQL 数据库助手处理此任务
-  - 帮我将 SQL 数据库助手应用到当前项目中
+  - "帮我写一条 SQL，统计每个客户最近 30 天的订单总金额"
+  - "这个查询在 PostgreSQL 上很慢，帮我看看 EXPLAIN 计划并优化"
 ---
 
 # SQL Database Assistant - POWERFUL Tier Skill

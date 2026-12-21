@@ -19,11 +19,12 @@ tags:
 examples:
   - Use ora for this task
   - Help me apply ora to my current project
-name_zh: Ora 终端加载动画
-description_zh: 使用 Ora 为 Node.js 命令行工具添加优雅的终端加载旋转器，在异步任务执行期间提供清晰的状态与进度反馈。
+name_zh: "Ora 终端加载动画"
+description_zh: >-
+  使用 Ora 为命令行工具添加优雅的终端加载动画，在异步操作期间显示进度并用成功或失败状态收尾，支持多步骤任务、Promise 封装和静默模式。
 examples_zh:
-  - 使用 Ora 处理此任务
-  - 帮我将 Ora 应用到当前项目中
+  - "复制构建产物时加个 Ora 加载动画，别把日志弄乱"
+  - "给这个 CLI 的异步请求加 spinner，完成后显示成功提示"
 ---
 
 # Ora

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use plunk for this task
   - Help me apply plunk to my current project
-name_zh: 砰
-description_zh: 使用 Plunk 发送交易和营销电子邮件。当用户要求从应用程序发送电子邮件、设置电子邮件自动化、创建水滴营销活动或使用简单的开源电子邮件平台时使用。
+name_zh: "Plunk 邮件发送"
+description_zh: >-
+  使用开源的 Plunk 邮件平台发送事务邮件和营销邮件，支持事件触发的工作流、滴灌序列、群发活动、联系人管理以及通过 Docker 自托管，后端基于 Amazon SES。
 examples_zh:
-  - 使用 plunk 执行此任务
-  - 帮助我将 plunk 应用到我当前的项目中
+  - "用户 Stripe 付款成功后，用 Plunk 自动发一封收据邮件"
+  - "在 Plunk 里设计一个包含三封邮件的用户引导序列，并按事件触发"
 ---
 
 # Plunk

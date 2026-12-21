@@ -20,13 +20,12 @@ tags:
 examples:
   - Use apache arrow for this task
   - Help me apply apache arrow to my current project
-name_zh: 阿帕奇箭头
+name_zh: "Apache Arrow 列式数据"
 description_zh: >-
-  Apache Arrow 的专家指南，这是一种用于分析工作负载的跨语言列式内存格式。帮助开发人员使用 Arrow 在 Python (PyArrow) 和
-  JavaScript (Arrow JS) 中实现系统之间的高性能数据交换、零拷贝读取以及高效的列式处理。
+  Apache Arrow 是面向分析负载的跨语言列式内存格式，本技能帮助开发者在 Python 的 PyArrow 和 JavaScript 的 Arrow JS 中使用零拷贝读取、Arrow IPC 传输和高效列式处理。
 examples_zh:
-  - 使用 apache arrow 执行此任务
-  - 帮助我将 apache arrow 应用到我当前的项目中
+  - "用 PyArrow 只读取这个大型 Parquet 文件的几列并做过滤聚合，避免全部载入内存"
+  - "帮我把 Python 服务里的表用 Arrow IPC 发给浏览器端，并用 Arrow JS 解析"
 ---
 
 # Apache Arrow — Columnar Data Format

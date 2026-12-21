@@ -23,11 +23,12 @@ tags:
 examples:
   - Use supabase for this task
   - Help me apply supabase to my current project
-name_zh: Supabase全栈开发
-description_zh: 处理Supabase全线产品任务，含数据库、Auth鉴权、Edge Functions、实时订阅、存储及SSR集成。
+name_zh: "Supabase 全栈开发"
+description_zh: >-
+  涵盖 Supabase 数据库、Auth、Edge Functions、Realtime、Storage 与 CLI、MCP，以及 supabase-js 集成、迁移、RLS 和项目排错。
 examples_zh:
-  - 使用 Supabase 全栈开发完成此任务
-  - 帮我在当前项目中集成和调试 Supabase
+  - "用 supabase-js 在 Next.js 里实现邮箱登录和会话刷新"
+  - "帮我排查 Supabase 项目里 RLS 导致的 permission denied 报错"
 ---
 
 # Supabase

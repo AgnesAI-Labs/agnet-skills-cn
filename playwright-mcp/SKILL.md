@@ -25,14 +25,12 @@ tags:
 examples:
   - Use playwright mcp for this task
   - Help me apply playwright mcp to my current project
-name_zh: 剧作家 mcp
+name_zh: "Playwright MCP 浏览器自动化"
 description_zh: >-
-  Playwright MCP 是一个模型上下文协议服务器，可让 AI
-  代理驱动真正的浏览器：它将每个页面读取为结构化可访问性快照，并通过元素引用单击、键入和填写表单，而不是猜测像素。当有人要求“让代理使用浏览器”、“添加
-  Playwright MCP 服务器”、“打开站点并检查”时使用
+  Playwright MCP 是让 AI 智能体直接驱动真实浏览器的 MCP 服务，通过无障碍快照和元素引用完成点击、输入与填表，无需视觉模型，涵盖客户端配置、登录态复用及 headless 与 Docker 运行。
 examples_zh:
-  - 使用剧作家 mcp 来完成此任务
-  - 帮助我将剧作家 mcp 应用到我当前的项目中
+  - "帮我把 Playwright MCP 配到 Claude Desktop 里，让智能体能操作浏览器"
+  - "在本地打开登录页，输入账号密码后提交表单，并确认页面没有报错"
 ---
 
 # Playwright MCP — Browser control for AI agents through accessibility snapshots

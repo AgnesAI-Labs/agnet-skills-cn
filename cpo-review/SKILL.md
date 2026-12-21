@@ -15,11 +15,12 @@ tags:
 examples:
   - Use cpo review for this task
   - Help me apply cpo review to my current project
-name_zh: CPO产品评审
-description_zh: 质询产品路线图、PMF达成论断或功能砍掉决策。
+name_zh: "CPO 产品评审"
+description_zh: >-
+  以 CPO 视角用六个问题挑战路线图、PMF 主张或砍功能决策，从 JTBD、北极星指标、PMF 信号、RICE 评分、机会成本和终止标准逐项审视。
 examples_zh:
-  - 使用 CPO 产品评审完成此任务
-  - 帮我审查当前项目的产品路线图与 PMF 依据
+  - "我们准备下季度在路线图里加五个新功能，帮我用 CPO 视角挑战一下值不值得做"
+  - "我们的留存一直上不去，帮我评审一下现在的 PMF 说法站不站得住脚"
 ---
 
 # /c-level-agents:cpo-review — CPO Forcing Questions

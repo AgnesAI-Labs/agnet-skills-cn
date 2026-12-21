@@ -22,14 +22,12 @@ tags:
 examples:
   - Use ecc for this task
   - Help me apply ecc to my current project
-name_zh: ecc
+name_zh: "Everything Claude Code 工具包"
 description_zh: >-
-  ECC（Everything Claude Code）是一个开源工具包，它向 Claude Code 和 Codex
-  等编码代理添加了代理、技能、斜杠命令、规则、挂钩和共享内存库。当用户要求“安装 ECC”、“设置 ecc-universal”、“向 Claude Code
-  添加计划、TDD 和代码审查工作流程”、“在 Claude 和 Code 之间共享内存”时使用它
+  ECC 是开源编码智能体工具包，为 Claude Code 和 Codex 增加智能体、技能、斜杠命令、规则、钩子和共享记忆库，并提供配置扫描与修复。
 examples_zh:
-  - 使用 ecc 执行此任务
-  - 帮助我将 ecc 应用到我当前的项目中
+  - "帮我给 Claude Code 安装 ECC，加上规划、TDD 和代码评审工作流"
+  - "在 Claude 和 Codex 之间共享记忆，把当前任务交接给另一个智能体"
 ---
 
 # ECC — a workflow toolkit for coding agents

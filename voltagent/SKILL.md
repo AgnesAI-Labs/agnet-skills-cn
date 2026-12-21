@@ -23,11 +23,12 @@ tags:
 examples:
   - Use voltagent for this task
   - Help me apply voltagent to my current project
-name_zh: VoltAgent 框架
-description_zh: 开源 TypeScript AI 智能体框架，支持类型化工具、持久记忆、多智能体编排、MCP 工具、安全护栏与工作流。
+name_zh: "VoltAgent 智能体框架"
+description_zh: >-
+  VoltAgent 是开源的 TypeScript AI 智能体框架，支持类型化工具、持久记忆、主管与子智能体协作、MCP 工具、护栏和可暂停的人工审批工作流，并通过本地 HTTP API 提供服务。
 examples_zh:
-  - 使用 voltagent 完成此任务
-  - 帮我将 voltagent 应用到当前项目
+  - "用 VoltAgent 在 TypeScript 里搭一个带订单查询工具和记忆的客服智能体"
+  - "配置一个退款审批工作流，遇到大额退款时暂停等待主管确认"
 ---
 
 # VoltAgent — TypeScript Framework for AI Agents and Workflows

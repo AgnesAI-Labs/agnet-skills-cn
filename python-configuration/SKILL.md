@@ -16,11 +16,12 @@ tags:
 examples:
   - Use python configuration for this task
   - Help me apply python configuration to my current project
-name_zh: Python 配置管理
-description_zh: 通过环境变量与类型化配置管理 Python 参数，适用于 pydantic-settings、密钥及多环境配置。
+name_zh: "Python 配置管理"
+description_zh: >-
+  通过环境变量和类型化设置管理 Python 配置，涵盖 pydantic-settings 用法、密钥与敏感值处理、启动时快速失败校验以及按环境区分的配置。
 examples_zh:
-  - 在当前任务中使用 Python 配置管理
-  - 帮我将 Python 配置管理应用到当前项目中
+  - "把这个服务里硬编码的配置项迁移到环境变量，用 pydantic-settings 管理"
+  - "帮我实现启动时校验必需配置项，缺失时快速失败并给出清晰提示"
 ---
 
 # Python Configuration Management

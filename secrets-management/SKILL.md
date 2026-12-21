@@ -16,11 +16,12 @@ tags:
 examples:
   - Use secrets management for this task
   - Help me apply secrets management to my current project
-name_zh: 密钥安全管理
-description_zh: 基于 Vault、AWS Secrets Manager 或平台原生方案实现 CI/CD 密钥管理、敏感凭据保护与密钥轮换。
+name_zh: "密钥安全管理"
+description_zh: >-
+  为 CI/CD 流水线实现安全的密钥管理，覆盖 Vault、AWS Secrets Manager、Azure Key Vault 和 Google Secret Manager 的接入、密钥轮换、最小权限与审计日志。
 examples_zh:
-  - 使用密钥安全管理处理此任务
-  - 帮我将密钥安全管理应用到当前项目
+  - "帮我在 GitHub Actions 中接入 HashiCorp Vault，避免把数据库密码写进仓库"
+  - "设计一套 API 密钥自动轮换方案，并配置最小权限访问策略"
 ---
 
 # Secrets Management

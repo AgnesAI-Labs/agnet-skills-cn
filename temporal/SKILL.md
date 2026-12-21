@@ -21,13 +21,12 @@ tags:
 examples:
   - Use temporal for this task
   - Help me apply temporal to my current project
-name_zh: 时间
+name_zh: "Temporal 工作流编排"
 description_zh: >-
-  Temporal
-  是一个持久的执行平台：您将工作流程编写为普通代码，服务器在崩溃后重播它们，因此长时间运行的进程可以在重新启动后继续存在。当用户要求编排微服务、构建带补偿的传奇、运行长期或预定的工作流程、向后台作业添加可靠的重试或等待信号时使用它
+  Temporal 是持久化执行平台，用普通代码编写工作流并在崩溃后自动重放，适合编排微服务、实现带补偿的 Saga、运行长时或定时工作流，以及为后台任务添加可靠重试、信号与定时器。
 examples_zh:
-  - 使用时间来执行此任务
-  - 帮助我将时间应用到我当前的项目
+  - "帮我用 Temporal 设计一个下单 Saga，扣款失败时自动补偿退款"
+  - "给这个后台任务加上 Temporal 工作流和可靠重试"
 ---
 
 # Temporal

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use color palette extractor for this task
   - Help me apply color palette extractor to my current project
-name_zh: 配色方案提取器
-description_zh: 从图片、网页或设计稿提取主色与互补配色，支持导出 HEX、RGB、HSL、Tailwind 及 CSS 变量。
+name_zh: "配色方案提取"
+description_zh: >-
+  从图片、网站或设计稿中提取主色并生成配色方案，识别主色、推导互补配色，支持导出 HEX、RGB、HSL、Tailwind 和 CSS 变量等格式。
 examples_zh:
-  - 使用配色方案提取器完成此任务
-  - 帮我将配色方案提取器应用到当前项目
+  - "从这张产品截图里提取配色，生成一套可以直接用的 Tailwind 色板"
+  - "分析这个网站的 CSS，告诉我它的品牌主色和辅助色是什么"
 ---
 
 # Color Palette Extractor

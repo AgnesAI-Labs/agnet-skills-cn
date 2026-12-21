@@ -17,11 +17,12 @@ tags:
 examples:
   - Use content idea generator for this task
   - Help me apply content idea generator to my current project
-name_zh: 内容选题生成
-description_zh: 基于品牌定位生成博客与 LinkedIn 等内容选题，解决不知发布什么的创作瓶颈。
+name_zh: "内容选题生成"
+description_zh: >-
+  基于清晰定位生成内容选题，覆盖痛点指出、反主流观点、幕后故事、资源清单等角度，并对每个选题做质量筛选。
 examples_zh:
-  - 请使用内容选题生成完成此任务
-  - 帮我将内容选题生成应用到当前项目中
+  - "帮我给 LinkedIn 想 10 个选题，要围绕我们的定位"
+  - "我下周不知道发什么，帮我出几个博客选题"
 ---
 
 # Content Idea Generator

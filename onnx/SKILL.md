@@ -21,11 +21,12 @@ tags:
 examples:
   - Use onnx for this task
   - Help me apply onnx to my current project
-name_zh: ONNX 模型推理
-description_zh: 跨框架模型格式 ONNX 与推理引擎 ONNX Runtime，支持 PyTorch/HF 模型导出、量化简化、校验及跨端推理。
+name_zh: "ONNX 模型推理"
+description_zh: >-
+  介绍 ONNX 通用模型格式与 ONNX Runtime 推理引擎，涵盖从 PyTorch 或 Hugging Face 导出模型、运行推理、简化、量化以及部署到移动端。
 examples_zh:
-  - 使用 ONNX 处理此任务
-  - 帮我将 ONNX 应用到当前项目中
+  - "把我的 PyTorch 分类器导出成 ONNX，并验证推理结果和原来一致。"
+  - "帮我量化这个模型，让它能在 CPU 服务器上跑得更快更省内存。"
 ---
 
 # ONNX

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use meeting prep for this task
   - Help me apply meeting prep to my current project
-name_zh: 会前准备简报
-description_zh: 在 Claude Code 中生成会前准备简报，调研参会人员、提取知识库背景、制定议程并提炼关键问题。
+name_zh: "会前准备简报"
+description_zh: >-
+  结合 Obsidian 笔记库生成会前准备简报，调研参会者背景、梳理历史会议记录与未完成承诺，并输出议程和关键问题。
 examples_zh:
-  - 请使用会前准备简报完成此任务
-  - 帮我将会前准备简报应用到当前项目中
+  - "我明天要和某客户开会，帮我准备一份会议简报"
+  - "根据笔记库里之前的沟通记录，整理这次合作的议程和提问"
 ---
 
 # Meeting Prep

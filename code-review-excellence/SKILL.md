@@ -18,11 +18,12 @@ tags:
 examples:
   - Use code review excellence for this task
   - Help me apply code review excellence to my current project
-name_zh: 高效代码评审
-description_zh: 掌握高效代码评审实践，提供建设性反馈、尽早捕获 Bug、促进知识共享并制定团队评审规范。
+name_zh: "高效代码评审"
+description_zh: >-
+  系统化的代码评审实践，覆盖评审心态、反馈方式、评审范围与分阶段流程，帮助在发现 bug 的同时促进知识共享和团队氛围。
 examples_zh:
-  - 使用高效代码评审处理此任务
-  - 帮我将高效代码评审应用到当前项目
+  - "帮我制定团队的代码评审标准和检查清单"
+  - "审一下这个 PR，给出有建设性的反馈而不是只挑毛病"
 ---
 
 # Code Review Excellence

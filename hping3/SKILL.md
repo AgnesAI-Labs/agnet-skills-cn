@@ -20,13 +20,12 @@ tags:
 examples:
   - Use hping3 for this task
   - Help me apply hping3 to my current project
-name_zh: hping3
+name_zh: "hping3 数据包构造"
 description_zh: >-
-  使用 hping3 制作自定义 TCP/UDP/ICMP 数据包。当用户要求测试防火墙规则、使用非默认标志探测服务、测量 TCP 端口的 RTT、映射
-  ICMP 阻止主机后面的开放端口或模拟数据包模式以在其控制的系统上进行网络故障排除时使用。
+  hping3 是命令行 TCP/IP 数据包构造工具，可发送自定义标志位和载荷的 TCP、UDP、ICMP 数据包，用于测试防火墙规则、探测过滤 ICMP 的主机端口和精确测量 RTT。
 examples_zh:
-  - 使用 hping3 执行此任务
-  - 帮助我将 hping3 应用到我当前的项目中
+  - "用 hping3 测试新加的防火墙规则是否按预期放行"
+  - "对这台屏蔽 ICMP 的服务器扫描开放端口并测量 TCP RTT"
 ---
 
 # hping3

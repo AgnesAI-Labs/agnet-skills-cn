@@ -23,14 +23,12 @@ tags:
 examples:
   - Use thirdweb for this task
   - Help me apply thirdweb to my current project
-name_zh: 第三网
+name_zh: "thirdweb Web3 开发"
 description_zh: >-
-  thirdweb 是一个 web3 开发平台：一个 TypeScript 和 React SDK，用于连接钱包、读取和写入智能合约、部署预构建的
-  ERC-20、ERC-721、ERC-1155
-  和市场合约、应用内（电子邮件和社交登录）钱包、用于后端交易的服务器钱包以及法币到加密货币购买小部件。当有人要求投放广告时使用它
+  thirdweb 是 Web3 开发平台，提供 TypeScript 和 React SDK，用于连接钱包、读写智能合约、部署 ERC-20、ERC-721、ERC-1155 与市场合约，支持邮箱社交登录钱包、服务端钱包和法币购买组件。
 examples_zh:
-  - 使用thirdweb 执行此任务
-  - 帮助我将thirdweb应用到我当前的项目中
+  - "帮我在 React 页面加一个 thirdweb 连接钱包按钮，支持邮箱和社交登录"
+  - "用 thirdweb 部署一个 NFT 合约，再从后端服务端钱包铸造"
 ---
 
 # thirdweb

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use moonrepo for this task
   - Help me apply moonrepo to my current project
-name_zh: moonrepo 构建
-description_zh: 基于 Rust 的 Monorepo 构建与任务缓存系统，通过依赖图编排任务、跳过未变更工作、锁定工具链并加速 CI。
+name_zh: "moonrepo 任务构建"
+description_zh: >-
+  使用 Rust 编写的 moon 构建系统在 monorepo 中运行和缓存任务，读取项目依赖图按序执行、跳过未变更工作、通过 proto 固定 Node.js 和 pnpm 等工具链，并在 CI 中只运行受影响任务。
 examples_zh:
-  - 使用 moonrepo 完成此任务
-  - 帮我将 moonrepo 应用到当前项目中
+  - "帮我用 moonrepo 初始化这个 monorepo，固定 Node.js 和 pnpm 工具链版本"
+  - "把这个项目从 Turborepo 迁移到 moon，配置任务缓存和 CI 只跑受影响任务"
 ---
 
 # moonrepo

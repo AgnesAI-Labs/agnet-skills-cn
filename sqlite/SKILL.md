@@ -21,14 +21,12 @@ tags:
 examples:
   - Use sqlite for this task
   - Help me apply sqlite to my current project
-name_zh: sqlite
+name_zh: "SQLite 嵌入式数据库"
 description_zh: >-
-  SQLite 是一种无服务器、零配置的嵌入式 SQL 数据库，它将整个数据库保存在一个文件中。在使用 sqlite3 shell 创建或查询 .db
-  文件、导入 CSV、使用 Node.js (better-sqlite3) 或 Python (sqlite3) 中的 SQLite、打开 WAL
-  模式和外键、添加 FTS5 全文搜索或进行安全备份时使用。
+  SQLite 是无需服务器、零配置的嵌入式关系数据库，整个库保存在单个文件中。涵盖 sqlite3 命令行、CSV 导入、WAL 模式与外键、FTS5 全文检索、Node.js 的 better-sqlite3 与 Python 用法及安全备份。
 examples_zh:
-  - 使用 sqlite 执行此任务
-  - 帮助我将 sqlite 应用到我当前的项目中
+  - "用 sqlite3 把 customers.csv 导入新建的 .db 文件并建好表"
+  - "给这个 SQLite 数据库开启 WAL 模式和外键，并加上 FTS5 全文搜索"
 ---
 
 # SQLite

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use stock photo finder for this task
   - Help me apply stock photo finder to my current project
-name_zh: 免费图库搜索
-description_zh: 同步检索多个免费商用图库网站，支持按授权协议、横竖构图与配色方案筛选素材。
+name_zh: "免费图库搜索"
+description_zh: >-
+  同时搜索多个免费图库网站，按许可类型、横竖构图和配色筛选高质量照片，确保版权合规并匹配视觉风格，适合为文章、网页或演示文稿挑选配图。
 examples_zh:
-  - 使用免费图库搜索完成此任务
-  - 帮我将免费图库搜索应用到当前项目中
+  - "帮我找几张可商用、横版、蓝色调的办公场景免费配图"
+  - "给这篇关于咖啡的文章从多个免费图库找几张高清照片并比较授权"
 ---
 
 # Stock Photo Finder

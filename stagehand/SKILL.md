@@ -23,13 +23,12 @@ tags:
 examples:
   - Use stagehand for this task
   - Help me apply stagehand to my current project
-name_zh: 舞台工作人员
+name_zh: "Stagehand 浏览器自动化"
 description_zh: >-
-  Stagehand 是 Browserbase 的浏览器代理开源 SDK。它在通过 TypeScript、Python 或 Go 驱动的 Chrome
-  浏览器之上添加了三个自然语言调用（act、extract、observe）。使用此技能可以自动化经常更改的站点，从动态页面中提取经过架构验证的数据，登录而不向模型发送凭据，然后运行
+  Stagehand 是 Browserbase 开源的浏览器智能体 SDK，在 Chrome 上提供 act、extract、observe 三个自然语言调用，可用 TypeScript、Python 或 Go 自动化多变的网站、提取带 schema 校验的数据，并支持本地或 Browserbase 云端运行。
 examples_zh:
-  - 使用舞台工作人员执行此任务
-  - 帮助我将舞台工作人员应用到我当前的项目中
+  - "帮我用 Stagehand 把计费门户里的发票表格每周一自动提取出来"
+  - "我的 Playwright 脚本一改版就失效，想换成 Stagehand 的自然语言操作"
 ---
 
 # Stagehand

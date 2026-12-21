@@ -21,13 +21,12 @@ tags:
 examples:
   - Use datadog for this task
   - Help me apply datadog to my current project
-name_zh: 数据狗
+name_zh: "Datadog 可观测性"
 description_zh: >-
-  Datadog 是一个托管的可观察性平台，用于基础设施监控、应用程序性能监控 (APM)、日志管理和警报。当用户需要设置 Datadog
-  代理、创建仪表板、配置监视器和警报、集成服务或通过 Datadog 的 API 查询指标和日志时使用。
+  配置和管理 Datadog 全栈可观测性，包括安装 Agent、配置集成、创建监控告警与仪表盘、接入 APM 链路追踪、日志采集管道以及通过 API 查询指标和日志。
 examples_zh:
-  - 使用 datadog 执行此任务
-  - 帮助我将datadog应用到我当前的项目中
+  - "帮我在这些主机上装 Datadog Agent，并给 CPU 使用率配一个告警"
+  - "用 Datadog API 查一下过去一小时 error 日志里的高频错误"
 ---
 
 # Datadog

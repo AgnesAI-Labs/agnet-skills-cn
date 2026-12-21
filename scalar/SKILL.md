@@ -21,14 +21,12 @@ tags:
 examples:
   - Use scalar for this task
   - Help me apply scalar to my current project
-name_zh: 标量
+name_zh: "Scalar API 文档"
 description_zh: >-
-  Scalar 将 OpenAPI 文档呈现为具有内置请求客户端的交互式 API 文档，并提供 CLI 来验证、lint、捆绑、模拟和预览规范。当被要求“将
-  API 文档添加到我的 Express/Fastify/Hono 应用程序”、“替换 Swagger UI”、“预览我的
-  openapi.yaml”、“lint OpenAPI 文件”、“模拟规范中的 API”或“提供推荐人”时使用
+  Scalar 将 OpenAPI 文档渲染为可交互的 API 文档页面并内置请求客户端，同时提供 CLI 校验、lint、打包、mock 和本地预览，可挂载到 Express、Fastify、Hono 等框架。
 examples_zh:
-  - 使用标量执行此任务
-  - 帮助我将标量应用到我当前的项目
+  - "给这个 Express 服务加上 Scalar 交互式 API 文档页面"
+  - "用 Scalar CLI 校验 openapi.yaml 并 mock 这个接口给前端联调"
 ---
 
 # Scalar — Interactive API reference and OpenAPI CLI

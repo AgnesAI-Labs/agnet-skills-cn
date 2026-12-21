@@ -20,13 +20,12 @@ tags:
 examples:
   - Use go to market for this task
   - Help me apply go to market to my current project
-name_zh: 上市
+name_zh: "Go-to-Market 上市策略"
 description_zh: >-
-  进入市场策略的专家指导，帮助产品团队计划发布、选择分销渠道、设计增长循环、定义理想的客户档案并执行 GTM 动议。应用产品主导型增长
-  (PLG)、销售主导型增长、社区主导型增长和病毒式循环的框架。
+  为产品团队制定上市策略，包括发布规划、分发渠道选择、增长循环设计、理想客户画像定义，以及 PLG、销售驱动、社区驱动和病毒循环等增长模式。
 examples_zh:
-  - 使用进入市场来执行此任务
-  - 帮助我将上市申请应用于我当前的项目
+  - "给一款新 SaaS 产品制定上市策略，选合适的渠道并定义理想客户画像。"
+  - "评估我们现有的 GTM 计划，看看 ICP 够不够具体、渠道和定价是否匹配。"
 ---
 
 # Go-to-Market — Launch, Distribute, and Grow

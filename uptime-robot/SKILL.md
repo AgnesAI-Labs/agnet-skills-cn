@@ -19,13 +19,12 @@ tags:
 examples:
   - Use uptime robot for this task
   - Help me apply uptime robot to my current project
-name_zh: 正常运行机器人
+name_zh: "UptimeRobot 可用性监控"
 description_zh: >-
-  使用 UptimeRobot 监控网站正常运行时间。当用户要求监控网站可用性、在网站出现故障时获取警报、创建公共状态页面或设置
-  HTTP/ping/端口监控时使用。
+  使用 UptimeRobot 托管服务定时检查网站、API 和服务器可用性，支持 HTTP、关键字、Ping、端口、心跳、SSL 到期等监控类型，并提供多渠道告警和公开状态页。
 examples_zh:
-  - 使用正常运行时间机器人执行此任务
-  - 帮助我将正常运行时间机器人应用到我当前的项目中
+  - "帮我用 UptimeRobot 监控新上线的 API，宕机时发邮件和 Slack 告警"
+  - "给官网创建一个公开状态页，并添加每分钟检查一次的 HTTP 监控"
 ---
 
 # UptimeRobot

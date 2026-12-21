@@ -18,11 +18,12 @@ tags:
 examples:
   - Use web component design for this task
   - Help me apply web component design to my current project
-name_zh: Web 组件架构设计
-description_zh: 掌握 React、Vue 与 Svelte 组件模式、CSS-in-JS 与组合策略，设计可复用组件库 API。
+name_zh: "Web 组件架构设计"
+description_zh: >-
+  掌握 React、Vue 和 Svelte 的组件设计模式，包括组件组合策略、CSS-in-JS 方案和可复用组件 API 设计，适合构建组件库和前端设计系统。
 examples_zh:
-  - 在当前任务中使用 Web 组件架构设计
-  - 帮我将 Web 组件架构设计应用到当前项目中
+  - "帮我设计一个 React 复合组件形式的 Tabs 组件，API 要清晰易用"
+  - "在 Vue 3 和 Svelte 5 之间统一组件的命名和状态管理模式，方便跨项目复用"
 ---
 
 # Web Component Design

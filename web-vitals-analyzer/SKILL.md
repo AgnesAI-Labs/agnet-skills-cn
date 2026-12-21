@@ -21,11 +21,12 @@ tags:
 examples:
   - Use web vitals analyzer for this task
   - Help me apply web vitals analyzer to my current project
-name_zh: 网页性能分析
-description_zh: 分析并优化 Core Web Vitals (LCP/CLS/INP) 与前端性能，涵盖图片优化、代码分割及阻塞资源治理。
+name_zh: "Core Web Vitals 分析"
+description_zh: >-
+  诊断并优化 Core Web Vitals（LCP、CLS、INP）和前端性能，分析 Lighthouse 报告、图片优化、代码分割、字体加载和阻塞渲染资源，给出按优先级排序的修复建议。
 examples_zh:
-  - 使用网页性能分析完成此任务
-  - 帮我将网页性能分析应用到当前项目
+  - "这个营销落地页的 LCP 超过 4 秒了，帮我找出瓶颈并给出优化方案"
+  - "分析这份 Lighthouse 报告，按收益排序列出该先修哪些性能问题"
 ---
 
 # Web Vitals Analyzer

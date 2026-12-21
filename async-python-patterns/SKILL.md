@@ -17,11 +17,12 @@ tags:
 examples:
   - Use async python patterns for this task
   - Help me apply async python patterns to my current project
-name_zh: Python 异步编程
-description_zh: 掌握 Python asyncio、并发编程与 async/await 模式，构建高性能非阻塞异步 API 与 I/O 密集系统。
+name_zh: "Python 异步编程"
+description_zh: >-
+  基于 asyncio 与 async/await 编写高并发、非阻塞的 Python 应用，涵盖事件循环、协程、任务管理与同步异步取舍，适用于异步 API、网络爬虫和 I/O 密集型系统。
 examples_zh:
-  - 在当前任务中使用 Python 异步编程模式
-  - 帮我将 Python 异步编程模式应用到当前项目中
+  - "用 asyncio.gather 并发抓取 20 个网页，并把结果汇总成 CSV"
+  - "帮我把这个 FastAPI 接口里的阻塞数据库调用改成异步写法"
 ---
 
 # Async Python Patterns

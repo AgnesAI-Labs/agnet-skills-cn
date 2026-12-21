@@ -20,13 +20,12 @@ tags:
 examples:
   - Use alembic for this task
   - Help me apply alembic to my current project
-name_zh: 蒸馏器
+name_zh: "Alembic 数据库迁移"
 description_zh: >-
-  使用 Alembic 管理 SQLAlchemy 的数据库迁移。当用户要求对数据库模式进行版本控制、从模型自动生成迁移脚本、运行或回滚迁移、设置异步
-  SQLAlchemy 迁移或在生产中安全处理模式更改时使用。
+  用 Alembic 管理 SQLAlchemy 数据库迁移，包括根据模型自动生成迁移脚本、执行或回滚迁移、编写数据迁移以及配置异步 SQLAlchemy 环境，适用于生产环境的表结构版本管理。
 examples_zh:
-  - 使用 alembic 执行此任务
-  - 帮助我将 alembic 应用到我当前的项目中
+  - "帮我给这个 SQLAlchemy 项目初始化 Alembic，并自动生成新增字段的迁移脚本"
+  - "在生产库执行迁移前，先输出要运行的 SQL 让我审核，并准备好回滚脚本"
 ---
 
 # Alembic

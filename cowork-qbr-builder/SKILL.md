@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork qbr builder for this task
   - Help me apply cowork qbr builder to my current project
-name_zh: 季度业务复盘
-description_zh: 汇总客户目录中的报告、用量与工单记录，提炼交付价值、预警风险并起草 QBR 报告与增购方案。
+name_zh: "客户季度业务复盘"
+description_zh: >-
+  根据客户文件夹中的报告、用量导出、工单、会议纪要和邮件，构建季度业务复盘 QBR：用具体交付物证明已创造的价值，提前暴露风险，并起草 QBR 叙述和增购提案。
 examples_zh:
-  - 使用季度业务复盘完成此任务
-  - 帮我将季度业务复盘应用到当前项目
+  - "根据这个季度的客户报告和工单，帮我写一份 QBR 的叙述内容和增购建议"
+  - "整理这个客户本季度的交付成果和用量数据，找出需要提前沟通的风险"
 ---
 
 # Cowork QBR Builder

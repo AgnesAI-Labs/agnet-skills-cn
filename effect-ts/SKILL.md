@@ -22,14 +22,12 @@ tags:
 examples:
   - Use effect ts for this task
   - Help me apply effect ts to my current project
-name_zh: 效果 ts
+name_zh: "Effect TypeScript 开发"
 description_zh: >-
-  Effect 是一个 TypeScript 库，用于类型错误、依赖注入、结构化并发、重试、流和模式验证。当有人要求“不使用 try-catch
-  处理错误”、“TypeScript 中的类型安全错误处理”、“不使用类的依赖注入”、“使用退避重试”、“并发
-  TypeScript”、“效果库”或“repla”时使用
+  Effect 是 TypeScript 库，提供类型化错误、依赖注入、结构化并发、重试、流和 Schema 校验，适用于编写可靠且可测试的业务逻辑。
 examples_zh:
-  - 使用效果 ts 执行此任务
-  - 帮助我将效果ts应用到我当前的项目中
+  - "用 Effect 写一个支付流程，区分拒付、欺诈和超时三种类型化错误"
+  - "帮我用 Effect 的 Layer 做依赖注入，让业务逻辑测试不依赖数据库"
 ---
 
 # Effect-TS

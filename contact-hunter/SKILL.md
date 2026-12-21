@@ -18,11 +18,12 @@ tags:
 examples:
   - Use contact hunter for this task
   - Help me apply contact hunter to my current project
-name_zh: 联系人挖掘
-description_zh: 多源检索并补全个人及企业联系信息（姓名、电话、邮箱、职位与 LinkedIn），助力线索拓展。
+name_zh: "联系人信息查找"
+description_zh: >-
+  从多个公开来源搜索并补充个人或公司的联系方式，包括姓名、电话、邮箱、职位和 LinkedIn 资料，并附完整来源标注。
 examples_zh:
-  - 使用联系人挖掘完成此任务
-  - 帮我将联系人挖掘应用到当前项目
+  - "帮我找一下这家公司 CTO 的邮箱和 LinkedIn"
+  - "把这批潜在客户名单补全联系人和职位信息"
 ---
 
 # Contact Hunter

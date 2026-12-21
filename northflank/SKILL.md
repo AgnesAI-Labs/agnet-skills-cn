@@ -21,11 +21,12 @@ tags:
 examples:
   - Use northflank for this task
   - Help me apply northflank to my current project
-name_zh: Northflank
-description_zh: 云端容器部署平台，支持从 Git 或镜像仓库部署服务、托管 Postgres/Redis、定时任务、预览环境及 CLI 自动化。
+name_zh: "Northflank 部署"
+description_zh: >-
+  基于 Kubernetes 的云平台，可从 Git 或镜像仓库部署容器服务，提供托管数据库、定时任务和预览环境，支持通过 CLI、API 或 JSON 模板管理。
 examples_zh:
-  - 使用 Northflank 处理此任务
-  - 帮我将 Northflank 应用到当前项目中
+  - "在 Northflank 上从 GitHub 部署 orders-api，两个副本并加健康检查"
+  - "给 Northflank 的服务加一个托管 Postgres 并把连接串注入环境变量"
 ---
 
 # Northflank — Full-Stack Cloud Platform

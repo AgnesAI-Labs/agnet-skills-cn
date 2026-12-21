@@ -22,14 +22,12 @@ tags:
 examples:
   - Use celery for this task
   - Help me apply celery to my current project
-name_zh: 芹菜
+name_zh: "Celery 分布式任务队列"
 description_zh: >-
-  Celery 是一个 Python 分布式任务队列：Web 代码将作业放在代理（Redis 或
-  RabbitMQ）上，并由单独的工作进程运行它们，并具有重试、计划、速率限制和结果存储。当用户要求异步处理任务、安排定期作业、运行后台工作程序、在
-  Python 中构建任务队列或卸载繁重的处理时使用
+  Python 分布式任务队列，用 Redis 或 RabbitMQ 作为 broker，支持异步任务、定时调度、重试、限流和结果存储，适用于 Django、Flask 或 FastAPI 项目。
 examples_zh:
-  - 使用 celery 完成此任务
-  - 帮我将 celery 应用到我当前的项目中
+  - "用 Celery 把订单邮件发送放到后台任务，并加上失败重试"
+  - "给 Django 项目配置 Celery beat，每晚生成销售报表"
 ---
 
 # Celery

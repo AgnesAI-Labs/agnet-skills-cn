@@ -15,11 +15,12 @@ tags:
 examples:
   - Use cmo review for this task
   - Help me apply cmo review to my current project
-name_zh: CMO市场评审
-description_zh: 在产品发布前质询并审查市场定位、理想客户画像(ICP)、核心话术及渠道组合。
+name_zh: "CMO 营销方案评审"
+description_zh: >-
+  以 CMO 视角在发布前挑战营销方案，围绕 ICP、JTBD、定位陈述、分发渠道、CAC 回收期和品牌壁垒六个问题压测定位与渠道组合。
 examples_zh:
-  - 使用 CMO 市场评审完成此任务
-  - 帮我审查当前项目发布前的市场定位与渠道策略
+  - "新品发布前帮我用 CMO 视角审一下定位和渠道组合"
+  - "我们的 CAC 回收期越来越长，帮我复盘一下渠道预算分配"
 ---
 
 # /c-level-agents:cmo-review — CMO Forcing Questions

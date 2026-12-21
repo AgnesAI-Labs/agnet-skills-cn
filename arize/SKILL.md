@@ -21,14 +21,12 @@ tags:
 examples:
   - Use arize for this task
   - Help me apply arize to my current project
-name_zh: 阿里兹
+name_zh: "Arize 与 Phoenix 可观测性"
 description_zh: >-
-  Arize是一个AI可观测平台，Phoenix是其针对LLM应用程序的开源跟踪和评估工具。当用户想要跟踪 OpenAI 或 LangChain
-  调用、运行本地 Phoenix 服务器、对 RAG 答案的真实性进行评分、调试缓慢或错误的 LLM 响应或将 OpenTelemetry 跟踪发送到
-  Arize 进行生产监控时，请使用此技能
+  使用 Arize Phoenix 追踪和评估 LLM 应用，记录模型调用、检索与工具步骤，用 LLM 评判器给 RAG 回答打分，并可把 OpenTelemetry 追踪发送到 Arize 做生产监控。
 examples_zh:
-  - 使用 arize 执行此任务
-  - 帮助我将 arize 应用到我当前的项目中
+  - "帮我在本地启动 Phoenix，追踪这个 RAG 应用的模型调用和检索步骤"
+  - "检查这些 RAG 回答是否有幻觉，用 Phoenix 评估一下忠实度"
 ---
 
 # Arize (Phoenix) — AI Observability Platform

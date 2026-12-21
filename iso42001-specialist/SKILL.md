@@ -17,11 +17,12 @@ tags:
 examples:
   - Use iso42001 specialist for this task
   - Help me apply iso42001 specialist to my current project
-name_zh: ISO 42001 合规
-description_zh: 开展 ISO/IEC 42001 AI 管理体系合规工作，涵盖第 4-10 条差距分析、AI 风险登记册、附录 A 控制项及内审计划。
+name_zh: "ISO 42001 AI 管理体系"
+description_zh: >-
+  面向 ISO/IEC 42001 人工智能管理体系的落地，执行第 4 到 10 条差距分析、构建 AI 风险登记册与附录 A 控制映射，并制定第 9.2 条内部审核计划。
 examples_zh:
-  - 使用 ISO 42001 合规完成此任务
-  - 帮我将 ISO 42001 合规应用到当前项目
+  - "帮我们做 ISO 42001 差距分析并列出整改优先级"
+  - "建立 AI 风险登记册并映射到附录 A 控制措施"
 ---
 
 # ISO/IEC 42001 AI Management System Specialist

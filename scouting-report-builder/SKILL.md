@@ -16,11 +16,12 @@ tags:
 examples:
   - Use scouting report builder for this task
   - Help me apply scouting report builder to my current project
-name_zh: 球探报告生成
-description_zh: 生成球员与球队球探报告，涵盖优劣势分析、战术习惯、录像拆解及对位优势。
+name_zh: "球探报告生成"
+description_zh: >-
+  生成球员与球队的球探报告，涵盖优势、短板、战术倾向、录像拆解和对位优势，并给出具体可执行的战术建议。
 examples_zh:
-  - 使用球探报告生成完成此任务
-  - 帮我将球探报告生成应用到当前项目中
+  - "帮我给这名控球后卫写一份球探报告，重点分析他的挡拆习惯和防守弱点"
+  - "根据最近五场比赛录像，生成对手球队的战术倾向和针对性对位建议"
 ---
 
 # Scouting Report Builder

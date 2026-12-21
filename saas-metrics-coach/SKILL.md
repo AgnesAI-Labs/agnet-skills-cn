@@ -17,11 +17,12 @@ tags:
 examples:
   - Use saas metrics coach for this task
   - Help me apply saas metrics coach to my current project
-name_zh: SaaS指标教练
-description_zh: 测算并解读 SaaS 业务的 ARR、MRR、流失率、LTV、CAC、NRR、速动比与单位经济效益。
+name_zh: "SaaS 指标教练"
+description_zh: >-
+  扮演资深 SaaS CFO 顾问，根据营收与客户数据计算 ARR、MRR、流失率、LTV、CAC、NRR 等指标，对标行业基准并给出按优先级排序的经营建议。
 examples_zh:
-  - 使用 SaaS 指标教练处理此任务
-  - 帮我将 SaaS 指标教练应用到当前项目中
+  - "这是本月的 MRR、流失和获客成本，帮我看看 SaaS 健康状况"
+  - "帮我算一下 NRR 和 LTV/CAC，并和行业基准对比"
 ---
 
 # SaaS Metrics Coach

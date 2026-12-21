@@ -22,14 +22,12 @@ tags:
 examples:
   - Use trafilatura for this task
   - Help me apply trafilatura to my current project
-name_zh: trafilatura
+name_zh: "Trafilatura 网页正文提取"
 description_zh: >-
-  下载网页并以纯文本、Markdown、JSON、CSV 或 XML
-  形式提取主要文章文本和元数据（标题、作者、日期），无需菜单、广告、页脚或其他样板。当用户要求从 URL 中提取文章文本、从 HTML
-  中获取干净文本、将网页转换为 LLM 的 Markdown、从网站构建文本语料库、列出 URL 时使用
+  Trafilatura 是 Python 包和命令行工具，可从网页 HTML 中提取正文和元数据（标题、作者、日期），去除导航、广告和页脚等样板内容，输出纯文本、Markdown、JSON、CSV 或 XML，并支持从 sitemap 和 RSS 发现 URL 及批量抓取。
 examples_zh:
-  - 使用 trafilatura 执行此任务
-  - 帮助我将 trafilatura 应用到我当前的项目中
+  - "用 Trafilatura 把这个博客链接的正文和发布日期提取成 Markdown"
+  - "从站点的 sitemap 发现全部文章 URL，批量抓取并生成 JSON 语料库"
 ---
 
 # Trafilatura — Clean text and metadata from web pages

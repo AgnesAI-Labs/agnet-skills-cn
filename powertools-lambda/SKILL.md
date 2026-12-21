@@ -23,14 +23,12 @@ tags:
 examples:
   - Use powertools lambda for this task
   - Help me apply powertools lambda to my current project
-name_zh: 电动工具 lambda
+name_zh: "AWS Lambda Powertools"
 description_zh: >-
-  Powertools for AWS Lambda 是一个开源工具包，它向 Python、TypeScript、Java 和 .NET 中的 Lambda
-  函数添加了结构化 JSON 日志记录、X-Ray 跟踪、CloudWatch 指标 (EMF)、幂等性、批处理、参数获取和 API
-  事件处理程序。当用户想要更好的 Lambda 可观测性、重试安全处理程序、SQS 部分批处理时使用
+  Powertools for AWS Lambda 是 AWS 维护的开源工具集，为 Python、TypeScript、Java 和 .NET 的 Lambda 函数提供结构化 JSON 日志、X-Ray 追踪、CloudWatch 指标、幂等性、批处理与参数获取等能力。
 examples_zh:
-  - 使用 powertools lambda 执行此任务
-  - 帮助我将 powertools lambda 应用到我当前的项目中
+  - "帮我给现有的 Python Lambda 函数加上 Powertools 的结构化日志和指标"
+  - "用 Lambda 幂等性工具避免 SQS 重试导致重复扣款"
 ---
 
 # Powertools for AWS Lambda

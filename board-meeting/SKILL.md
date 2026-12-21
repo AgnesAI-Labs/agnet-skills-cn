@@ -16,11 +16,12 @@ tags:
 examples:
   - Use board meeting for this task
   - Help me apply board meeting to my current project
-name_zh: 模拟董事会审议
-description_zh: 运行六阶段高管集体审议流程（背景、独立观点、质疑、综合、创始人审阅与决策），解决战略难题。
+name_zh: "多高管战略审议"
+description_zh: >-
+  针对需要结构化多高管讨论的战略问题，运行六阶段流程，依次完成背景收集、独立高管观点、批评分析、综合、创始人审阅和决策提取，避免群体思维。
 examples_zh:
-  - 使用模拟董事会审议完成此任务
-  - 帮我针对当前项目的战略问题召开模拟董事会
+  - "我们第三季度要不要进军西班牙市场，组织一场高管审议帮我决策"
+  - "关于涨价还是缩减成本，让各位高管分别给出独立观点再综合分析"
 ---
 
 # Board Meeting Protocol

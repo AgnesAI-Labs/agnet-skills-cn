@@ -16,11 +16,12 @@ tags:
 examples:
   - Use dossier for this task
   - Help me apply dossier to my current project
-name_zh: 人物与公司尽调
-description_zh: 面向特定公司、人物或组织开展尽职调查与会前背调，以正反证据均衡检验预设假设并输出 .docx 尽调报告。
+name_zh: "人物与公司尽调"
+description_zh: >-
+  为特定公司、人物或机构做尽职调查与会议准备，围绕用户提出的假设收集正反证据，并生成 .docx 格式的调研档案。
 examples_zh:
-  - 使用人物与公司尽调完成此任务
-  - 帮我将人物与公司尽调应用到当前项目
+  - "我周二要见这家公司的 CEO，假设他们在把 AI 预算集中到自研平台，帮我验证并准备三个话题"
+  - "帮我调查这个投资人背景，重点关注过往投资和公开争议"
 ---
 
 # Dossier — Decision-Grade Entity Research

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use video content strategist for this task
   - Help me apply video content strategist to my current project
-name_zh: 视频内容策略
-description_zh: 制定视频策略、脚本结构、YouTube SEO 及短视频流水线（Reels/TikTok/Shorts），或将长内容拆解为多平台视频。
+name_zh: "视频内容策略"
+description_zh: >-
+  制定视频内容策略与频道规划，涵盖细分定位、内容支柱、YouTube SEO 关键词、开场钩子与脚本结构，以及把长内容拆解为 Reels、TikTok、Shorts 等平台短视频的复用流程。
 examples_zh:
-  - 使用视频内容策略完成此任务
-  - 帮我将视频内容策略应用到当前项目
+  - "帮我给一个编程教学频道做 90 天启动计划，包括内容支柱和 YouTube 关键词"
+  - "把这期 20 分钟的播客拆成 5 条短视频，分别设计开场钩子"
 ---
 
 # Video Content Strategist

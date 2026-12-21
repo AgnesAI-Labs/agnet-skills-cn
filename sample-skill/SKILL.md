@@ -17,11 +17,12 @@ tags:
 examples:
   - Use sample text processor for this task
   - Help me apply sample text processor to my current project
-name_zh: 示例文本处理
-description_zh: 用于 skill-tester 测试的基准基础级 Skill 夹具，提供字数统计与基础文本转换，非生产用途。
+name_zh: "示例文本处理器"
+description_zh: >-
+  供 skill-tester 使用的参考级基础技能，演示计数单词字符和基础文本转换，用于验证技能测试工具或作为最小可用技能模板，不是生产技能。
 examples_zh:
-  - 使用示例文本处理处理此任务
-  - 帮我将示例文本处理应用到当前项目中
+  - "用示例文本处理器统计这段文字的字数和词数"
+  - "把这个文本转成大写并输出 JSON 格式的统计结果"
 ---
 
 # Sample Text Processor

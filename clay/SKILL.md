@@ -22,14 +22,12 @@ tags:
 examples:
   - Use clay for this task
   - Help me apply clay to my current project
-name_zh: 粘土
+name_zh: "Clay 销售线索数据平台"
 description_zh: >-
-  Clay 是一个进入市场的数据平台，可以找到公司和人员，通过许多数据提供商（瀑布）丰富他们，通过 AI 获得潜在客户并将其同步到 CRM
-  或排序器。当有人要求“使用 Clay 丰富潜在客户”、“构建潜在客户列表”、“设置 Clay 表”、“将数据发送到 Clay Webhook”、“调用
-  Clay API”、“使用 Clay”时使用
+  Clay 是面向 B2B 销售的表格化数据平台，通过多个数据供应商瀑布式补全公司与联系人信息，用 AI 按 ICP 给线索打分，可同步到 CRM 或通过 API、Webhook 和 CLI 集成。
 examples_zh:
-  - 使用粘土来完成此任务
-  - 帮助我将粘土应用到我当前的项目中
+  - "用 Clay 建一张表，把这批公司按我们的 ICP 打分排序"
+  - "把网站表单线索通过 webhook 推送到 Clay 并补全工作邮箱"
 ---
 
 # Clay

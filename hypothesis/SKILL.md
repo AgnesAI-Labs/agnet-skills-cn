@@ -23,14 +23,12 @@ tags:
 examples:
   - Use hypothesis for this task
   - Help me apply hypothesis to my current project
-name_zh: 假设
+name_zh: "Hypothesis 属性测试"
 description_zh: >-
-  Hypothesis 是一个用于基于属性的测试的 Python 库：测试规定一条必须适用于所有输入的规则，Hypothesis
-  生成数百个输入，包括边缘情况，然后报告违反规则的最简单的输入。当用户要求编写基于属性的测试、模糊 Python 函数、查找边缘情况、测试往返（例如
-  e）时使用
+  Hypothesis 是 Python 的属性测试库，通过策略自动生成数百个输入（含边界情况）并收缩出最小反例，支持 pytest 集成、有状态测试和设置配置，适合纯函数、解析器和序列化等场景。
 examples_zh:
-  - 使用假设来完成此任务
-  - 帮助我将假设应用到我当前的项目中
+  - "用 Hypothesis 给这个分期金额拆分函数写属性测试，找出舍入问题"
+  - "帮我给编码和解码的往返逻辑写一个属性测试，并保证失败用例可复现"
 ---
 
 # Hypothesis — Property-based testing for Python

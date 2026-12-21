@@ -19,13 +19,12 @@ tags:
 examples:
   - Use ruff for this task
   - Help me apply ruff to my current project
-name_zh: 领子
+name_zh: "Ruff 代码检查与格式化"
 description_zh: >-
-  使用 Ruff 对 Python 进行 Lint 和格式化。当用户要求设置 Python linting、替换
-  flake8/black/isort、配置代码质量规则或加速 Python 代码格式化时使用。
+  Ruff 是用 Rust 编写的极速 Python 代码检查与格式化工具，可替代 flake8、black、isort 等工具，支持规则配置、pre-commit 钩子和 CI 集成。
 examples_zh:
-  - 使用 ruff 执行此任务
-  - 帮助我将 ruff 应用到我当前的项目中
+  - "把项目里的 flake8、isort 和 black 全部换成 Ruff"
+  - "给这个老项目配置 Ruff 并开启自动修复和 pre-commit"
 ---
 
 # Ruff

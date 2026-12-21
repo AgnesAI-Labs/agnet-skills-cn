@@ -17,11 +17,12 @@ tags:
 examples:
   - Use tech debt tracker for this task
   - Help me apply tech debt tracker to my current project
-name_zh: 技术债追踪
-description_zh: 在代码库中识别、排序并跟踪技术债务，辅助制定重构优先级、清理迭代计划与遗留代码现代化。
+name_zh: "技术债务追踪"
+description_zh: >-
+  发现、排序并持续追踪代码库中的技术债，覆盖架构捷径、缺失测试、过时依赖与文档缺口，帮助规划清理冲刺、推进遗留代码现代化并判断代码健康度。
 examples_zh:
-  - 使用技术债追踪处理此任务
-  - 帮我将技术债追踪应用到当前项目中
+  - "我想安排一次技术债清理冲刺，帮我列出优先级最高的待办清单"
+  - "把这个老项目的技术债做一份趋势看板，看看近几个月有没有改善"
 ---
 
 # Tech Debt Tracker

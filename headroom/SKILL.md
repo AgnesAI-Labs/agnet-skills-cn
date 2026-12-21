@@ -23,14 +23,12 @@ tags:
 examples:
   - Use headroom for this task
   - Help me apply headroom to my current project
-name_zh: 净空
+name_zh: "Headroom 上下文压缩"
 description_zh: >-
-  Headroom 是一个本地压缩层，可在工具输出、日志、JSON、文件和 RAG 块到达 LLM 之前缩小它们，因此较长的代理会话花费更少的令牌。它作为
-  Python 或 TypeScript 库、HTTP 代理、编码代理的包装器或 MCP 服务器运行。当用户要求“减少令牌使用”、“压缩工具输出”、“减少
-  m”时使用它
+  Headroom 是本地压缩层，在工具输出、日志、JSON、文件和 RAG 片段送入大语言模型前进行压缩以节省 token，可作库、HTTP 代理、编码智能体包装器或 MCP 服务器使用。
 examples_zh:
-  - 使用余量执行此任务
-  - 帮助我将空间应用到我当前的项目
+  - "用 Headroom 代理包住 Claude Code，看看能省多少 token"
+  - "对这条超长的工具输出调用 compress() 再发给模型"
 ---
 
 # Headroom — compress what your agent reads before the model sees it

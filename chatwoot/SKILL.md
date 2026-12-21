@@ -20,13 +20,12 @@ tags:
 examples:
   - Use chatwoot for this task
   - Help me apply chatwoot to my current project
-name_zh: 查特伍德
+name_zh: "Chatwoot 客服系统部署"
 description_zh: >-
-  部署和集成 Chatwoot，这是一个具有实时聊天和共享多渠道收件箱功能的开源客户支持平台。当用户要求设置开源客户支持、添加无需 SaaS
-  成本的实时聊天、构建多渠道收件箱或部署免费的 Intercom 替代方案时使用。
+  部署并集成开源客服平台 Chatwoot，支持网站实时聊天、多渠道共享收件箱、帮助中心和 AI 客服，可作为 Intercom 的自托管替代。
 examples_zh:
-  - 使用 chatwoot 执行此任务
-  - 帮助我将 chatwoot 应用到我当前的项目中
+  - "帮我在自己的服务器上用 Docker 部署 Chatwoot 并接入网站聊天窗口"
+  - "把新注册用户同步到 Chatwoot，并验证聊天组件的身份签名"
 ---
 
 # Chatwoot

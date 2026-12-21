@@ -22,14 +22,12 @@ tags:
 examples:
   - Use cerebras for this task
   - Help me apply cerebras to my current project
-name_zh: 大脑
+name_zh: "Cerebras Inference 推理 API"
 description_zh: >-
-  Cerebras Inference 是一个托管的 LLM API，它通过 OpenAI 兼容端点在 Cerebras
-  晶圆级芯片上以每秒数千个令牌的速度运行开放模型。当用户想要最低延迟的聊天、代码完成或代理循环、询问如何调用 Cerebras API 或
-  SDK、需要流式传输、工具调用、严格的 JSON 模式输出或原因时使用
+  调用 Cerebras Inference 托管的大语言模型 API，兼容 OpenAI 接口，支持流式输出、工具调用、严格 JSON 输出和推理控制，适合低延迟对话与智能体场景。
 examples_zh:
-  - 使用大脑来完成此任务
-  - 帮助我将大脑应用到我当前的项目中
+  - "把项目里已下线的 Cerebras 模型 ID 换成当前可用的模型"
+  - "用 Cerebras API 搭一个低延迟的工单分类接口，要求返回 JSON"
 ---
 
 # Cerebras — Wafer-Scale LLM Inference

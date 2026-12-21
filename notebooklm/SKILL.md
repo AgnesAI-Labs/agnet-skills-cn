@@ -15,11 +15,12 @@ tags:
 examples:
   - Use notebooklm for this task
   - Help me apply notebooklm to my current project
-name_zh: NotebookLM
-description_zh: 通过浏览器自动化操作 Google NotebookLM，完成笔记本问答、添加信源，以及生成音视频概览、报告、闪卡和幻灯片。
+name_zh: "NotebookLM 笔记助手"
+description_zh: >-
+  操作 Google NotebookLM，通过浏览器自动化查询笔记本、添加资料，生成音频或视频概览、报告、闪卡和幻灯片。
 examples_zh:
-  - 使用 NotebookLM 完成此任务
-  - 帮我将 NotebookLM 应用到当前项目
+  - "在 NotebookLM 里把这几份 PDF 加进笔记本并生成一个音频概览"
+  - "用 NotebookLM 根据现有资料生成一组闪卡和一份学习报告"
 ---
 
 # NotebookLM — Browser Automation

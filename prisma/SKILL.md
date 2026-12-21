@@ -22,15 +22,12 @@ tags:
 examples:
   - Use prisma for this task
   - Help me apply prisma to my current project
-name_zh: 棱镜
+name_zh: "Prisma ORM 数据库工具"
 description_zh: >-
-  Prisma ORM 是一个 TypeScript 数据库工具包，具有声明性模式、生成的类型安全客户端以及
-  PostgreSQL、MySQL/MariaDB、SQLite、SQL Server、CockroachDB 和 MongoDB
-  的迁移系统。当有人要求“设置 Prisma”、“编写 Prisma 架构”、“运行 Prisma 迁移”、“使用 Prisma 客户端查询”、“修复
-  Prisma 7 适配器错误”时使用
+  Prisma ORM 是面向 TypeScript 的数据库工具包，通过声明式 schema 生成类型安全的查询客户端和 SQL 迁移，支持 PostgreSQL、MySQL、SQLite、MongoDB 等，覆盖 Prisma 7 的驱动适配器与升级问题。
 examples_zh:
-  - 使用 prisma 执行此任务
-  - 帮助我将 prisma 应用到我当前的项目中
+  - "帮我用 Prisma 7 初始化一个 SQLite 项目并写好 schema"
+  - "升级后报错说 PrismaClient 需要 adapter，帮我修复这个配置"
 ---
 
 # Prisma — TypeScript ORM

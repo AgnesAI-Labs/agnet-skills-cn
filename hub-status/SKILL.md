@@ -15,11 +15,12 @@ tags:
 examples:
   - Use hub status for this task
   - Help me apply hub status to my current project
-name_zh: 竞优状态查询
-description_zh: 查看 AgentHub 各竞争 Agent 的执行进度、分支情况及任务 DAG 状态。
+name_zh: "AgentHub 状态查询"
+description_zh: >-
+  查看 AgentHub 会话当前状态，包括各智能体分支、提交数量、前沿进展和看板更新，并给出评估或继续等待等下一步建议。
 examples_zh:
-  - 使用竞优状态查询当前任务
-  - 帮我在当前项目中查看竞优进度状态
+  - "用 /hub-status 看看各个智能体分支的进度和提交数"
+  - "所有智能体都跑完了吗，帮我查一下 AgentHub 会话状态"
 ---
 
 # /hub-status — Session Status

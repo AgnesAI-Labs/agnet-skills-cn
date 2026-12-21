@@ -16,11 +16,12 @@ tags:
 examples:
   - Use nft standards for this task
   - Help me apply nft standards to my current project
-name_zh: NFT 合约标准
-description_zh: 实现 ERC-721 与 ERC-1155 等 NFT 标准，规范元数据管理、铸造策略与交易市场集成。
+name_zh: "NFT 合约标准"
+description_zh: >-
+  实现 ERC-721 与 ERC-1155 标准，涵盖链上和 IPFS 链下元数据、铸造策略、市场集成、EIP-2981 版税和灵魂绑定等扩展模式。
 examples_zh:
-  - 使用 NFT 合约标准处理此任务
-  - 帮我将 NFT 合约标准应用到当前项目
+  - "帮我写一个符合 ERC-721 的 NFT 合约，元数据存到 IPFS 并支持 EIP-2981 版税"
+  - "设计一个 ERC-1155 游戏道具合约，支持批量铸造和可交易与不可交易道具"
 ---
 
 # NFT Standards

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use playwright testing for this task
   - Help me apply playwright testing to my current project
-name_zh: 剧作家测试
+name_zh: "Playwright 端到端测试"
 description_zh: >-
-  使用 Playwright 编写和维护端到端测试。当有人要求“添加 e2e 测试”、“测试我的 Web 应用程序”、“设置
-  Playwright”、“编写浏览器测试”、“测试登录流程”、“视觉回归测试”、“跨浏览器测试”或“自动化 UI
-  测试”时使用。涵盖测试设置、页面对象、身份验证、API 模拟、视觉比较和 CI 集成
+  系统讲解并协助编写 Playwright 端到端测试，涵盖项目初始化、自动等待定位器、页面对象模式、登录认证、API mock、视觉回归、无障碍检查与 CI 集成。
 examples_zh:
-  - 使用剧作家测试来完成此任务
-  - 帮助我将剧作家测试应用到我当前的项目中
+  - "给我们的登录页加上 Playwright 端到端测试，覆盖成功、密码错误和表单校验"
+  - "帮我 mock 接口返回错误和空列表，测试页面的异常状态"
 ---
 
 # Playwright Testing

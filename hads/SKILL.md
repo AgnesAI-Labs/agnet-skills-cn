@@ -15,11 +15,12 @@ tags:
 examples:
   - Use hads for this task
   - Help me apply hads to my current project
-name_zh: HADS 技术文档
-description_zh: 编写兼顾人类可读性与 AI 模型解析的技术文档，支持转换与校验 HADS 格式以优化 Token 消耗效率。
+name_zh: "HADS 技术文档规范"
+description_zh: >-
+  HADS（Human-AI Document Standard）是面向人类与大语言模型共读的 Markdown 技术文档规范，本技能指导按规范编写、转换和校验 HADS 文档，提升 AI 读取时的 token 效率。
 examples_zh:
-  - 使用 HADS 技术文档处理此任务
-  - 帮我将 HADS 技术文档应用到当前项目
+  - "把这份架构文档改写成符合 HADS 规范的格式"
+  - "检查我的 README 是否满足 HADS 文档结构要求"
 ---
 
 # HADS Claude Skill

@@ -22,11 +22,12 @@ tags:
 examples:
   - Use langgraph for this task
   - Help me apply langgraph to my current project
-name_zh: LangGraph 编排
-description_zh: 基于 LangGraph 构建有状态的多步 AI Agent 与工作流，支持多智能体协作、人工介入、状态机及 Agentic RAG。
+name_zh: "LangGraph 智能体编排"
+description_zh: >-
+  使用 LangGraph 构建有状态、多步骤的 AI 智能体和工作流，支持循环、分支、持久化、人工介入、多智能体协作和流式输出，适合复杂代理式应用。
 examples_zh:
-  - 使用 LangGraph 完成此任务
-  - 帮我将 LangGraph 应用到当前项目中
+  - "用 LangGraph 做一个带人工审批环节的多智能体研究流程"
+  - "实现一个支持循环重试和状态持久化的工具调用智能体"
 ---
 
 # LangGraph

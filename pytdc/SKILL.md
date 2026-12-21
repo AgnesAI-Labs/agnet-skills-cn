@@ -16,11 +16,12 @@ tags:
 examples:
   - Use pytdc for this task
   - Help me apply pytdc to my current project
-name_zh: PyTDC治疗数据
-description_zh: 通过PyTDC提供Therapeutics Data Commons工作流，支持数据集获取、任务划分、评估指标、基准测试与分子评分。
+name_zh: "PyTDC 治疗学数据"
+description_zh: >-
+  通过 PyTDC 访问 Therapeutics Data Commons，涵盖任务发现、数据集加载、按任务划分数据、评估指标、基准分组以及有边界的分子 oracle 打分。
 examples_zh:
-  - 在这个任务中使用 pytdc
-  - 帮我将 pytdc 应用到当前项目中
+  - "用 PyTDC 加载这个治疗学数据集，按任务要求划分训练测试集并计算评估指标"
+  - "帮我用 PyTDC 的分子 oracle 给这批候选分子打分并查看基准分组"
 ---
 
 # PyTDC (Therapeutics Data Commons)

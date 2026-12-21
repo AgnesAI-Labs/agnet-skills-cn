@@ -19,11 +19,12 @@ tags:
 examples:
   - Use engineering advanced skills for this task
   - Help me apply engineering advanced skills to my current project
-name_zh: 高阶工程技能路由
-description_zh: 在 Agent、RAG、MCP、CI/CD、数据库、可观测性与发布领域中匹配最合适的高阶工程技能。
+name_zh: "高级工程技能路由"
+description_zh: >-
+  根据任务需求选择合适的高级工程技能，涵盖智能体、RAG、MCP、CI/CD、数据库、可观测性和发布管理，仅在需要时加载对应技能。
 examples_zh:
-  - 使用高阶工程技能路由处理此任务
-  - 帮我将高阶工程技能路由应用到当前项目中
+  - "我该用哪个技能来做 RAG 系统的可观测性监控"
+  - "这个项目要搭 CI/CD 和发布流程，推荐适合的高级工程技能"
 ---
 
 # Engineering Advanced Skills (POWERFUL Tier)

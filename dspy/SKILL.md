@@ -20,11 +20,12 @@ tags:
 examples:
   - Use dspy for this task
   - Help me apply dspy to my current project
-name_zh: DSPy 声明式编程
-description_zh: 斯坦福 NLP 推出的系统化 LM 编程框架，通过声明式编程自动优化 Prompt 与模块化 RAG。
+name_zh: "DSPy 声明式 LM 编程"
+description_zh: >-
+  使用斯坦福 NLP 的 DSPy 框架以声明式方式构建大语言模型系统，定义签名和模块，自动优化提示词，搭建模块化 RAG、智能体和分类器。
 examples_zh:
-  - 使用 DSPy 完成此任务
-  - 帮我将 DSPy 应用到当前项目中
+  - "用 DSPy 把这个问答任务改写成声明式流水线，并用数据自动优化提示词"
+  - "帮我用 DSPy 搭一个模块化 RAG 系统，接本地 Ollama 模型"
 ---
 
 # DSPy: Declarative Language Model Programming

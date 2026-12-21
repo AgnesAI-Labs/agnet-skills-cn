@@ -24,14 +24,12 @@ tags:
 examples:
   - Use astrbot for this task
   - Help me apply astrbot to my current project
-name_zh: astrbot
+name_zh: "AstrBot 聊天机器人部署"
 description_zh: >-
-  AstrBot 是一个自托管的 AI 聊天机器人平台，可将一名 LLM 助手连接到 Discord、Slack、Telegram、LINE 和
-  Mattermost 等消息传递应用程序，并提供一个用于提供商、平台和插件的 Web 面板。使用此技能使用 uv 或 Docker
-  安装它，将面板保留在本地主机上，设置管理员密码，重置它，使用 `astrbot conf 进行脚本设置
+  自托管 AstrBot 聊天机器人平台，把一个 LLM 助手接入 Discord、Slack、Telegram、LINE、QQ 等消息平台，支持 Web 面板管理、插件系统和本地 Ollama 模型。
 examples_zh:
-  - 使用 astrbot 执行此任务
-  - 帮助我将 astrbot 应用到我当前的项目中
+  - "帮我在服务器上用 Docker 部署 AstrBot，接入 Discord 和本地 Ollama 模型"
+  - "AstrBot 管理面板密码忘了，帮我重置一下管理员密码"
 ---
 
 # AstrBot — one self-hosted LLM assistant for many chat apps

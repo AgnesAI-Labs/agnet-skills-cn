@@ -20,11 +20,12 @@ tags:
 examples:
   - Use originality ai for this task
   - Help me apply originality ai to my current project
-name_zh: AI 原创度检测
-description_zh: 调用 Originality.ai API 检测文本的 AI 生成概率与抄袭查重，适用于 SEO 内容审计、外包稿件核验与编辑审核。
+name_zh: "Originality.ai 原创度检测"
+description_zh: >-
+  调用 Originality.ai API 为文本打分，检测 AI 生成内容和抄袭情况，适合审核 SEO 内容、核验外包投稿和搭建编辑审核队列。
 examples_zh:
-  - 使用 Originality.ai 处理此任务
-  - 帮我将 Originality.ai 应用到当前项目中
+  - "用 Originality.ai 查一下这篇博客是不是 AI 写的"
+  - "帮我批量扫描已发布的文章，标出抄袭风险高的内容"
 ---
 
 # Originality.ai API Integration

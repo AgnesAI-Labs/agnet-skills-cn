@@ -21,14 +21,12 @@ tags:
 examples:
   - Use tsup for this task
   - Help me apply tsup to my current project
-name_zh: tsup
+name_zh: "tsup 库打包"
 description_zh: >-
-  将 TypeScript 库与 tsup 捆绑在一起 — 零配置，由 esbuild 提供支持。当有人要求“捆绑 TypeScript 库”、“构建 npm
-  包”、“tsup”、“将 TypeScript 发布到 npm”、“构建 ESM 和 CJS”、“与 esbuild 捆绑”或“零配置的库捆绑”时使用。涵盖
-  ESM/CJS 双输出、声明文件、tree-shaking 和 npm 发布
+  使用基于 esbuild 的 tsup 零配置打包 TypeScript 库，支持 ESM/CJS 双格式输出、生成 .d.ts 声明文件、tree-shaking 和多入口构建，适合发布 npm 包和构建 React 组件库。
 examples_zh:
-  - 使用 tsup 执行此任务
-  - 帮助我将 tsup 应用到我当前的项目中
+  - "用 tsup 把这个 TypeScript 工具库打包成 ESM 和 CJS 两种格式并生成类型声明"
+  - "帮我配置 tsup 多入口构建一个 React 组件库，并发布到 npm"
 ---
 
 # tsup

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use jev integrate for this task
   - Help me apply jev integrate to my current project
-name_zh: Jev 决策模型集成
-description_zh: 将 Jev 或 Von 等轻量决策模型接入路由、护栏与评分流程，在托管 API 与本地模型间选型落地。
+name_zh: "Jev 决策模型集成"
+description_zh: >-
+  将 Jev 或 Von 等 System One 模型集成到路由、护栏、打分、分类等产品功能中，涵盖问题设计、评测集优先流程、阈值校准和置信度门控。
 examples_zh:
-  - 使用 Jev 决策模型集成完成此任务
-  - 帮我将 Jev 决策模型集成应用到当前项目
+  - "帮我用 Jev 替换客服工单路由里那次返回标签的 LLM 调用"
+  - "给智能体的发邮件操作加一个 Jev 布尔门控和置信度阈值"
 ---
 
 # Wiring a System One model into a feature

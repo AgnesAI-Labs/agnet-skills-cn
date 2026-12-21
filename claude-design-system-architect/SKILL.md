@@ -21,11 +21,12 @@ tags:
 examples:
   - Use claude design system architect for this task
   - Help me apply claude design system architect to my current project
-name_zh: 设计系统架构师
-description_zh: 根据品牌简报或现有站点生成完整设计系统，导出 Tailwind 配置、CSS 变量与组件规范文档。
+name_zh: "设计系统架构师"
+description_zh: >-
+  根据品牌简报或现有网站生成完整设计系统，包括颜色 token、字号阶梯、间距与圆角、动效语言和组件规范，并导出为 Tailwind 配置、CSS 变量和使用文档。
 examples_zh:
-  - 使用设计系统架构师完成此任务
-  - 帮我将设计系统架构师应用到当前项目
+  - "根据我们的品牌简报搭一套设计系统，输出 Tailwind 配置和 CSS 变量"
+  - "把现在风格不统一的 UI 梳理成可复用的设计 token"
 ---
 
 # Claude Design System Architect

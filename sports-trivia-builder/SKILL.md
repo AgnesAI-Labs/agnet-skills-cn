@@ -16,11 +16,12 @@ tags:
 examples:
   - Use sports trivia builder for this task
   - Help me apply sports trivia builder to my current project
-name_zh: 体育冷知识出题
-description_zh: 按项目、年代与难度生成多种题型的体育冷知识问答，收录冷门数据与趣味史料。
+name_zh: "体育冷知识出题"
+description_zh: >-
+  按运动项目、年代和难度生成体育知识竞猜题，包含选择题、判断题、填空题、冷门数据和答案解析，适合酒吧问答活动。
 examples_zh:
-  - 使用体育冷知识出题完成此任务
-  - 帮我将体育冷知识出题应用到当前项目中
+  - "出一套 20 题的 NBA 冷知识问答，中等难度，带答案解析"
+  - "帮我准备酒吧问答用的足球年代题，混合选择题和判断题"
 ---
 
 # Sports Trivia Builder

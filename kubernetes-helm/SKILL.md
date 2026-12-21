@@ -23,14 +23,12 @@ tags:
 examples:
   - Use kubernetes helm for this task
   - Help me apply kubernetes helm to my current project
-name_zh: Kubernetes 舵
+name_zh: "Kubernetes 与 Helm"
 description_zh: >-
-  管理 Kubernetes 集群和 Helm 图表。当用户想要编写 Kubernetes 清单、创建 Helm 图表、部署应用程序、调试
-  Pod、配置网络（服务、入口）、设置自动缩放、管理机密和配置映射、编写操作员、解决集群问题或实施 GitOps
-  工作流程时使用。触发词：kubernetes、
+  编写 Kubernetes 清单和 Helm Chart，部署管理应用，调试 Pod，配置网络、存储、自动扩缩容、密钥以及 ArgoCD GitOps 工作流。
 examples_zh:
-  - 使用 kubernetes helm 执行此任务
-  - 帮助我将 kubernetes helm 应用到我当前的项目中
+  - "帮我写一套 Deployment、Service、Ingress 和 HPA 的 Kubernetes 清单"
+  - "为多租户 SaaS 做一个带 values 分环境的 Helm Chart"
 ---
 
 # Kubernetes & Helm

@@ -21,13 +21,12 @@ tags:
 examples:
   - Use cube for this task
   - Help me apply cube to my current project
-name_zh: 立方体
+name_zh: "Cube 语义层"
 description_zh: >-
-  Cube 是一个开源语义层，位于数据仓库和分析应用程序之间，并通过 REST、GraphQL 和 SQL API
-  提供受治理的指标。当用户要求定义多维数据集、度量和维度、添加预聚合、构建指标 API 或嵌入式分析、设置多租户行级安全性或从 Re 查询多维数据集时使用
+  Cube 是位于数据仓库与分析应用之间的开源语义层，用代码定义 cube、度量和维度，通过 REST、GraphQL 和兼容 SQL 的 API 提供受管控的指标查询，支持预聚合、缓存与多租户行级安全。
 examples_zh:
-  - 使用立方体执行此任务
-  - 帮助我将立方体应用到我当前的项目中
+  - "在 Cube 里给 orders 表定义 cube，加上月度营收度量和按区域的预聚合"
+  - "让 Cube 的指标 API 支持多租户，每个客户只能看到自己的数据"
 ---
 
 # Cube — Semantic Layer for Analytics

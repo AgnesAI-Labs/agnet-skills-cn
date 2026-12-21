@@ -17,11 +17,12 @@ tags:
 examples:
   - Use sales call prep assistant for this task
   - Help me apply sales call prep assistant to my current project
-name_zh: 销售拜访准备
-description_zh: 生成会前客户简报，包含公司动态、关键干系人背景与定制化需求挖掘问题清单。
+name_zh: "销售拜访准备"
+description_zh: >-
+  生成拜访前的研究简报，包含客户公司动态、关键决策人背景和定制化需求挖掘问题清单，并给出销售对话策略建议。
 examples_zh:
-  - 使用销售拜访准备完成此任务
-  - 帮我将销售拜访准备应用到当前项目中
+  - "我明天要拜访这家客户，帮我准备一份包含公司新闻和决策人背景的简报"
+  - "针对这个潜在客户生成一套需求挖掘问题清单"
 ---
 
 # Sales Call Prep Assistant

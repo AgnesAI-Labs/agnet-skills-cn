@@ -19,11 +19,12 @@ tags:
 examples:
   - Use modern javascript patterns for this task
   - Help me apply modern javascript patterns to my current project
-name_zh: 现代 JS 模式
-description_zh: 掌握 ES6+ 异步、解构、Promise、模块化、生成器与函数式编程模式，用于重构旧代码与优化 JS 应用。
+name_zh: "现代 JavaScript 模式"
+description_zh: >-
+  掌握 ES6+ 特性与函数式编程模式，包括 async/await、解构、展开运算符、箭头函数、Promise、模块、迭代器和生成器，用于重构旧代码并写出简洁高效的 JavaScript。
 examples_zh:
-  - 使用现代 JS 模式处理此任务
-  - 帮我将现代 JS 模式应用到当前项目
+  - "把这段回调风格的老代码重构为 async/await 和 Promise"
+  - "帮我用解构、展开运算符和生成器重写这个数据处理函数"
 ---
 
 # Modern JavaScript Patterns

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use hyperframes ad director for this task
   - Help me apply hyperframes ad director to my current project
-name_zh: 视频广告编导
-description_zh: 在 HyperFrames 中将营销简报转化为可渲染短视频广告，含分镜、HTML 场景、配音与多比例成片。
+name_zh: "HyperFrames 广告片导演"
+description_zh: >-
+  把营销简报或产品卖点变成完整的 HyperFrames 短视频广告，涵盖吸睛开场、脚本、逐镜头分镜、HTML 场景编排、字幕与配音，并输出竖版 9:16、方形和 16:9 等平台版本。
 examples_zh:
-  - 使用视频广告编导完成此任务
-  - 帮我将视频广告编导应用到当前项目
+  - "给这款新上线的记账 App 做一支 30 秒竖版投放广告，包含脚本、分镜和配音"
+  - "按这份产品发布简报生成竖版和横版两套 HyperFrames 广告片"
 ---
 
 # HyperFrames Ad Director

@@ -25,11 +25,12 @@ tags:
 examples:
   - Use crm data cleanup for this task
   - Help me apply crm data cleanup to my current project
-name_zh: CRM 数据清洗
-description_zh: 清洗 HubSpot、Salesforce 等 CRM 导出数据，模糊去重、标准化 E.164 电话并修复关联异常。
+name_zh: "CRM 数据清洗"
+description_zh: >-
+  清洗 HubSpot、Salesforce、Pipedrive 等 CRM 导出的 CSV 数据，用模糊匹配找出重复联系人和公司，规范化邮箱、电话、名称与域名，标记失效或测试记录，并生成可审核的合并方案和可导入文件，不改动线上 CRM。
 examples_zh:
-  - 使用 CRM 数据清洗完成此任务
-  - 帮我将 CRM 数据清洗应用到当前项目
+  - "这是我们的 Salesforce 导出，帮我找出重复联系人和公司并给出合并方案"
+  - "清洗这份 CRM 导出里的电话、邮箱和公司名格式，标出无效和测试记录"
 ---
 
 # CRM Data Cleanup

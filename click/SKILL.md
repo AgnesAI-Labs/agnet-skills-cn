@@ -23,13 +23,12 @@ tags:
 examples:
   - Use click for this task
   - Help me apply click to my current project
-name_zh: 点击
+name_zh: "Click 命令行框架"
 description_zh: >-
-  Click 是用于从修饰函数构建命令行工具的 Python 库：它解析选项和参数、验证类型、提示缺失值并编写 --help 页面。当用户要求“构建
-  Python CLI”、“添加子命令”、“添加带有环境变量回退的选项”、“提示输入密码”、“测试 cli”时使用
+  Click 是 Python 命令行库，用装饰器声明选项和参数，自动解析、校验类型、交互提示缺失值并生成 --help，支持子命令组、环境变量回退、Shell 补全和 CliRunner 测试。
 examples_zh:
-  - 使用单击执行此任务
-  - 帮助我将点击应用到我当前的项目
+  - "用 Click 给这个 Python 工具加一个带 --token 选项的子命令"
+  - "用 CliRunner 给这个 click 命令写测试，覆盖密码提示和错误退出码"
 ---
 
 # Click — Python command-line interfaces from decorated functions

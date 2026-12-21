@@ -18,11 +18,12 @@ tags:
 examples:
   - Use dark mode converter for this task
   - Help me apply dark mode converter to my current project
-name_zh: 深色模式改造
-description_zh: 为浅色站点或应用构建语义化深色模式，重构层级表面与阴影，适配 Tailwind 与无闪烁切换。
+name_zh: "深色模式改造"
+description_zh: >-
+  把只支持浅色的网站或应用改造成真正的深色模式，按语义令牌映射、基于层级的表面、重新校准阴影和图像，并处理切换开关、偏好持久化和首屏无闪烁，支持 Tailwind、CSS 变量和 styled-components。
 examples_zh:
-  - 使用深色模式改造完成此任务
-  - 帮我将深色模式改造应用到当前项目
+  - "把我们这个只做了浅色的官网改成深色模式，用语义 token 管理颜色"
+  - "给 Tailwind 项目加上深色模式切换按钮，刷新后保持选择且首屏不闪白"
 ---
 
 # Dark Mode Converter

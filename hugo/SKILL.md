@@ -22,13 +22,12 @@ tags:
 examples:
   - Use hugo for this task
   - Help me apply hugo to my current project
-name_zh: 雨果
+name_zh: "Hugo 静态站点生成器"
 description_zh: >-
-  Hugo 是一个静态站点生成器，可以在几秒钟内将 Markdown 内容和模板转换为完整的 HTML 网站，无需数据库或服务器运行时。当用户要求创建
-  Hugo 网站或博客、添加主题、撰写带有前题的帖子、使用 Hugo 服务器预览、配置 Hugo.toml、构建用于生产的网站、查找未发布的草稿时使用
+  Hugo 是静态网站生成器，能把 Markdown 内容和模板在几秒内生成完整 HTML 网站，无需数据库或服务端运行时；支持主题、front matter 写作、本地预览、生产构建以及部署到 GitHub Pages 或云存储桶。
 examples_zh:
-  - 使用hugo 执行此任务
-  - 帮助我将hugo应用到我当前的项目中
+  - "帮我用 Hugo 建一个个人博客，配上主题和第一篇文章并本地预览"
+  - "把当前 Hugo 站点构建出来部署到 GitHub Pages，顺便列出还没发布的草稿"
 ---
 
 # Hugo — Static sites from Markdown and templates

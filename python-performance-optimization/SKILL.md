@@ -17,11 +17,12 @@ tags:
 examples:
   - Use python performance optimization for this task
   - Help me apply python performance optimization to my current project
-name_zh: Python 性能优化
-description_zh: 使用 cProfile 与内存分析器排查 Python 性能瓶颈，优化慢代码与系统运行效率。
+name_zh: "Python 性能优化"
+description_zh: >-
+  使用 cProfile、内存分析器等工具定位和优化 Python 性能瓶颈，涵盖 CPU 与内存分析、I/O 与数据库查询优化以及高性能实现建议。
 examples_zh:
-  - 在当前任务中使用 Python 性能优化
-  - 帮我将 Python 性能优化应用到当前项目中
+  - "这个 Python 脚本跑得太慢，用 cProfile 找出瓶颈并优化"
+  - "帮我分析这个服务的内存占用，找出泄漏点并减少内存消耗"
 ---
 
 # Python Performance Optimization

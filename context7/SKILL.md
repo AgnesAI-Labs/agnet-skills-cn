@@ -24,14 +24,12 @@ tags:
 examples:
   - Use context7 for this task
   - Help me apply context7 to my current project
-name_zh: 上下文7
+name_zh: "Context7 文档查询"
 description_zh: >-
-  Context7 获取软件库的当前版本特定文档和代码示例，并将它们交给 AI
-  编码代理，因此生成的代码与正在使用的库版本匹配，而不是陈旧的训练数据。当有人说“使用 context7”、“获取此库的最新文档”、“查找当前
-  API”、“代理不断使用
+  Context7 为软件库提供最新且版本特定的文档和代码示例，通过 ctx7 CLI、MCP 服务器或 REST API 交给 AI 编码智能体，让生成的代码匹配当前使用的库版本。
 examples_zh:
-  - 使用 context7 执行此任务
-  - 帮助我将 context7 应用到我当前的项目中
+  - "帮我查一下 Next.js 最新版本的中间件 API 怎么写"
+  - "在 Claude Code 里配置 Context7 MCP 服务器"
 ---
 
 # Context7 — Current library documentation for AI coding agents

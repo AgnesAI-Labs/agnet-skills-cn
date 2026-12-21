@@ -24,11 +24,12 @@ tags:
 examples:
   - Use ara compiler for this task
   - Help me apply ara compiler to my current project
-name_zh: ARA 研究编译
-description_zh: 将论文 PDF、GitHub 仓库、实验日志或笔记编译为包含认知层、物理层与证据链的 ARA 研究产物。
+name_zh: "ARA 研究知识编译"
+description_zh: >-
+  把 PDF 论文、GitHub 仓库、实验日志、代码目录或原始笔记等任意研究输入，编译成完整的 Agent-Native Research Artifact，包含认知层、物理层、探索图和带出处的证据。
 examples_zh:
-  - 使用 ARA 编译器完成此任务
-  - 帮我将 ARA 编译器应用到当前项目中
+  - "把这篇 arXiv 论文编译成一个 ARA 研究制品"
+  - "把这个 GitHub 仓库转成可供智能体查阅的研究知识包"
 ---
 
 # Universal ARA Compiler

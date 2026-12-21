@@ -25,14 +25,12 @@ tags:
 examples:
   - Use stitch mcp for this task
   - Help me apply stitch mcp to my current project
-name_zh: 缝合 mcp
+name_zh: "Stitch MCP 设计转代码"
 description_zh: >-
-  通过stitch-mcp CLI和MCP代理将编码代理连接到Google
-  Stitch，因此代理可以读取屏幕的HTML和屏幕截图，并在项目自己的框架中重建它。当用户说“实现此 Stitch 屏幕”、“将 Stitch 挂接到
-  Claude Code/Cursor/Codex”、“添加 Stitch MCP 服务器”、“将我的 Stitch 项目变成站点时使用”
+  通过 stitch-mcp 命令行和 MCP 代理把编码智能体连接到 Google Stitch，让智能体读取界面 HTML 与截图并在项目所用框架中还原实现，也支持配置认证方式、注册到 Claude Code 或 Cursor 以及本地预览和导出。
 examples_zh:
-  - 使用stitch mcp 执行此任务
-  - 帮助我将stitch mcp应用到我当前的项目中
+  - "把这个 Google Stitch 界面在现有的 Next.js 项目里实现出来"
+  - "帮我把 Stitch MCP 服务器注册到 Claude Code，并排查认证报错"
 ---
 
 # Stitch MCP

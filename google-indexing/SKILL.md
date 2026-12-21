@@ -22,14 +22,12 @@ tags:
 examples:
   - Use google indexing for this task
   - Help me apply google indexing to my current project
-name_zh: 谷歌索引
+name_zh: "Google 索引提交"
 description_zh: >-
-  使用 Google Indexing API 将 URL 提交给 Google 进行索引，并从站点地图批量提交。当用户要求在 Google
-  上对页面建立索引、向 Google Search Console 提交网址、加速 Google
-  索引编制、请求抓取、批量索引页面、提交站点地图的网址进行索引或检查索引状态时使用。当用户提及“Google Ind
+  通过 Google Indexing API 和批量从站点地图提交 URL 请求 Google 收录，检查提交状态，并提示哪些页面类型才符合该 API 的使用范围。
 examples_zh:
-  - 使用 google 索引来完成此任务
-  - 帮助我将 google 索引应用到我当前的项目
+  - "把这个 sitemap 里的所有 URL 批量提交给 Google 请求收录。"
+  - "查一下这几个页面在 Google 的索引状态，哪些还没被收录？"
 ---
 
 # Google Indexing

@@ -23,14 +23,12 @@ tags:
 examples:
   - Use sql js for this task
   - Help me apply sql js to my current project
-name_zh: sql js
+name_zh: "sql.js 浏览器 SQLite"
 description_zh: >-
-  sql.js 是 SQLite 编译为 WebAssembly，因此浏览器页面或 Node.js 脚本可以创建、加载、查询和导出真正的 SQLite
-  数据库，无需服务器和本机模块。当用户想要“在浏览器中打开 .sqlite 文件”、“在客户端上运行 SQL”、“在没有本机绑定的 Node 中查询
-  SQLite”、“将数据库导出到文件”或“添加
+  sql.js 是把 SQLite 编译为 WebAssembly 的库，可在浏览器页面或 Node.js 脚本中直接创建、加载、查询和导出 SQLite 数据库，无需服务器和原生模块。涵盖 initSqlJs、预处理语句、export 以及持久化处理方式。
 examples_zh:
-  - 使用 sql js 执行此任务
-  - 帮我将sql js应用到我当前的项目中
+  - "帮我在浏览器页面里打开用户上传的 .sqlite 文件并查询前 10 条记录"
+  - "在 Node.js 里用 sql.js 跑内存 SQLite 并导出成文件，不想装原生依赖"
 ---
 
 # sql.js — SQLite in WebAssembly for the browser and Node.js

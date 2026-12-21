@@ -23,15 +23,12 @@ tags:
 examples:
   - Use typeorm for this task
   - Help me apply typeorm to my current project
-name_zh: 类型
+name_zh: "TypeORM 数据持久化"
 description_zh: >-
-  TypeORM 是一个用于 TypeScript 和 JavaScript 的 ORM，它将修饰类映射到
-  PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、Oracle
-  和其他数据库中的表。当用户要求定义实体和关系、使用存储库或 QueryBuilder 进行查询、设置数据源、生成并运行迁移或从 TypeORM 0.3
-  升级项目时使用
+  TypeORM 是面向 TypeScript 和 JavaScript 的 ORM，支持通过装饰器定义实体与关联、用 Repository 或 QueryBuilder 查询、生成执行迁移，并覆盖从 0.3 到 1.x 的升级。
 examples_zh:
-  - 使用 typeorm 执行此任务
-  - 帮助我将 typeorm 应用到我当前的项目中
+  - "帮我给 User 实体加一个 avatar 字段，并生成对应的 TypeORM 迁移文件"
+  - "这个项目从 TypeORM 0.3 升到 1.x 后 findOneBy 报错，帮我排查并改完"
 ---
 
 # TypeORM — TypeScript ORM for SQL Databases

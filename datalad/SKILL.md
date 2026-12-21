@@ -21,11 +21,12 @@ tags:
 examples:
   - Use datalad for this task
   - Help me apply datalad to my current project
-name_zh: DataLad 数据管理
-description_zh: 使用 DataLad 和 git-annex 获取、版本化与发布科学数据集并记录计算溯源。
+name_zh: "DataLad 数据管理"
+description_zh: >-
+  用 DataLad 和 git-annex 获取、版本管理和发布科研数据集，从 OpenNeuro、DANDI 等克隆数据，用 datalad run 记录计算来源以便复现，并处理指针文件、子数据集和存储发布。
 examples_zh:
-  - 使用 datalad 完成此任务
-  - 帮我将 datalad 应用到当前项目中
+  - "用 DataLad 克隆 OpenNeuro 上的这个数据集，并检查哪些文件只是指针"
+  - "用 datalad run 重新跑一遍分析流程，记录每个输出是怎么生成的"
 ---
 
 # DataLad

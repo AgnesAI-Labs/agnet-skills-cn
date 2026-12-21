@@ -20,13 +20,12 @@ tags:
 examples:
   - Use hashcat for this task
   - Help me apply hashcat to my current project
-name_zh: 哈希猫
+name_zh: "Hashcat 密码哈希恢复"
 description_zh: >-
-  使用 hashcat 进行 GPU 加速的密码哈希恢复。当用户要求破解 NTLM/bcrypt/MD5/SHA/WPA
-  哈希值、运行基于掩码或基于规则的攻击、将 PCAP 转换为可破解哈希值或在自己的硬件上对哈希破解吞吐量进行基准测试时使用。
+  Hashcat 是 GPU 加速的密码哈希恢复工具，支持 300 多种哈希模式以及字典、规则、掩码和混合攻击，可用于评估自有系统密码强度、吞吐基准测试或授权渗透测试。
 examples_zh:
-  - 使用 hashcat 执行此任务
-  - 帮助我将 hashcat 应用到我当前的项目中
+  - "用 Hashcat 掩码攻击测试我们自己的 NTLM 哈希强度"
+  - "把这台设备的 WPA2 握手包转成可破解格式并跑字典"
 ---
 
 # Hashcat

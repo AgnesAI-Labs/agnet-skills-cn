@@ -18,11 +18,12 @@ tags:
 examples:
   - Use k8s manifest generator for this task
   - Help me apply k8s manifest generator to my current project
-name_zh: K8s 清单生成
-description_zh: 遵循安全规范与最佳实践生成 Deployment、Service、ConfigMap 与 Secret 等生产级 Kubernetes YAML 清单。
+name_zh: "Kubernetes 清单生成"
+description_zh: >-
+  按云原生最佳实践生成生产级 Kubernetes YAML 清单，覆盖 Deployment、Service、ConfigMap、Secret 和 PVC，包含资源限制、健康检查与命名规范。
 examples_zh:
-  - 使用 K8s 清单生成处理此任务
-  - 帮我将 K8s 清单生成应用到当前项目
+  - "帮我写一份带健康检查和资源限制的 Deployment 加 Service 清单"
+  - "给这个应用生成 ConfigMap 和 Secret，并配好 PersistentVolumeClaim"
 ---
 
 # Kubernetes Manifest Generator

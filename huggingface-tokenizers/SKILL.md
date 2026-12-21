@@ -22,11 +22,12 @@ tags:
 examples:
   - Use huggingface tokenizers for this task
   - Help me apply huggingface tokenizers to my current project
-name_zh: HF高速分词器
-description_zh: Rust实现的高性能分词器，20秒内可处理1GB文本，支持BPE/WordPiece/Unigram算法，适用于自定义词表训练与对齐追踪。
+name_zh: "HuggingFace Tokenizers"
+description_zh: >-
+  HuggingFace Tokenizers 是高性能分词库，Rust 核心可在 20 秒内处理 1GB 文本，支持 BPE、WordPiece 和 Unigram，可训练自定义词表、追踪对齐并集成 transformers。
 examples_zh:
-  - 在这个任务中使用 huggingface-tokenizers
-  - 帮我将 huggingface-tokenizers 应用到当前项目中
+  - "用 HuggingFace Tokenizers 在自有语料上训练一个 BPE 分词器"
+  - "批量编码文本并保留 token 到原文字符的对齐信息"
 ---
 
 # HuggingFace Tokenizers - Fast Tokenization for NLP

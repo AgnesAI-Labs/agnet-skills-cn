@@ -22,14 +22,12 @@ tags:
 examples:
   - Use drizzle orm for this task
   - Help me apply drizzle orm to my current project
-name_zh: 毛毛雨
+name_zh: "Drizzle ORM 开发"
 description_zh: >-
-  Drizzle ORM 是一种轻量级、类型安全的 TypeScript ORM，其查询生成器直接映射到 SQL，并带有生成和应用迁移的配套 CLI
-  (drizzle-kit)。当用户要求在 TypeScript 中定义数据库架构、编写类型化 Postgres、MySQL 或 SQLite 查询、运行
-  drizzle-kit 生成、迁移或推送，或将 Drizzle 连接到 Neo 时使用
+  Drizzle ORM 是轻量级类型安全 TypeScript ORM，查询构建器直接映射 SQL，配合 drizzle-kit 生成和执行迁移，支持 Postgres、MySQL、SQLite 等。
 examples_zh:
-  - 使用 drizzle orm 来完成此任务
-  - 帮助我将 drizzle orm 应用到我当前的项目中
+  - "用 Drizzle 定义用户表 schema，然后生成并执行数据库迁移"
+  - "帮我写一个类型安全的 Drizzle 查询，联表统计仪表盘数据"
 ---
 
 # Drizzle ORM — TypeScript SQL That Feels Like SQL

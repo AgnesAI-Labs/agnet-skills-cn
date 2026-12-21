@@ -18,11 +18,12 @@ tags:
 examples:
   - Use book to skill for this task
   - Help me apply book to skill to my current project
-name_zh: 书籍转技能
-description_zh: 将 PDF、EPUB、DOCX、HTML 或 Markdown 书籍与文档集合编译提取并校验为 Agent 技能。
+name_zh: "书籍转技能"
+description_zh: >-
+  把书籍、文档文件夹或规范集（PDF、EPUB、DOCX、HTML、Markdown）提取结构并编译为 AI 技能，生成章节文件、术语表和速查表，并带版权校验。
 examples_zh:
-  - 使用书籍转技能处理当前任务
-  - 帮我将当前项目的文档转化为技能
+  - "把这本书的 EPUB 转成一个可按章节加载的技能，别只做摘要"
+  - "用这个文档文件夹生成一个带术语表和速查表的 agent skill"
 ---
 
 # Book-to-Skill Converter

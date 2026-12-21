@@ -21,11 +21,12 @@ tags:
 examples:
   - Use linkerd for this task
   - Help me apply linkerd to my current project
-name_zh: Linkerd 网格
-description_zh: 轻量级 Kubernetes 服务网格，无需修改业务代码即可提供自动 mTLS、重试超时、灰度分流、授权策略及指标观测。
+name_zh: "Linkerd 服务网格"
+description_zh: >-
+  Linkerd 是面向 Kubernetes 的轻量服务网格，无需改代码即可提供自动 mTLS、重试、超时、流量切分、授权策略和金指标可观测性，适用于安装、命名空间接入、金丝雀发布和多集群互联。
 examples_zh:
-  - 使用 Linkerd 完成此任务
-  - 帮我将 Linkerd 应用到当前项目中
+  - "帮我把订单服务的命名空间接入 Linkerd，并确认 mTLS 已经生效"
+  - "用 Linkerd 的 HTTPRoute 给新版支付服务做 10% 的金丝雀流量"
 ---
 
 # Linkerd

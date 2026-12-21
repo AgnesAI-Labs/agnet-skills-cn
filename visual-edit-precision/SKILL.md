@@ -19,11 +19,12 @@ tags:
 examples:
   - Use visual edit precision for this task
   - Help me apply visual edit precision to my current project
-name_zh: 精准视觉编辑
-description_zh: 结合视觉选区、标注、截图与 DOM 空间上下文信息，精准完成前端 UI 界面修改。
+name_zh: "视觉上下文精准编辑"
+description_zh: >-
+  当用户通过框选元素、画批注或提供截图提出界面修改需求时，只针对被指出的元素做最小化 CSS 或模板改动，保留其余样式与逻辑，避免过度重构。
 examples_zh:
-  - 在当前任务中使用精准视觉编辑
-  - 帮我将精准视觉编辑应用到当前项目中
+  - "我圈出来的这个按钮颜色太浅了，只改它的样式，别动其他组件"
+  - "按这张截图把侧边栏标题字号调小一点，其他布局保持不变"
 ---
 
 # Visual Edit Precision

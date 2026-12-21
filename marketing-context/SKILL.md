@@ -16,11 +16,12 @@ tags:
 examples:
   - Use marketing context for this task
   - Help me apply marketing context to my current project
-name_zh: 营销上下文构建
-description_zh: 在营销项目启动或缺失 ICP、定位与品牌语调时，编写并校验供其他营销技能共享的上下文文档。
+name_zh: "营销上下文构建"
+description_zh: >-
+  在营销项目开始时梳理产品定位、目标受众、用户画像、痛点和品牌调性，生成所有其他营销技能共用的上下文文件并校验。
 examples_zh:
-  - 使用营销上下文构建处理此任务
-  - 帮我将营销上下文构建应用到当前项目中
+  - "开始做营销前，先根据这个仓库整理一份产品营销上下文"
+  - "通过问答帮我补齐 ICP、定位和品牌语调"
 ---
 
 # Marketing Context

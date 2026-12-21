@@ -21,14 +21,12 @@ tags:
 examples:
   - Use pocketbase for this task
   - Help me apply pocketbase to my current project
-name_zh: 口袋底座
+name_zh: "PocketBase 后端开发"
 description_zh: >-
-  使用 PocketBase 协助构建后端，PocketBase 是一个具有嵌入式 SQLite、实时订阅、文件存储和身份验证功能的单二进制后端。在创建
-  MVP、原型 API、配置集合和 API 规则、编写 pb_hooks
-  或设置身份验证流程时使用。触发词：pocketbase、backend、sqlite、real-time、single binary、c
+  基于单二进制后端 PocketBase 构建应用后端，内置 SQLite 数据库、实时订阅、文件存储和认证，支持配置集合与 API 规则、编写 pb_hooks 服务端 JavaScript 以及搭建认证流程。
 examples_zh:
-  - 使用 pocketbase 完成此任务
-  - 帮助我将 pocketbase 应用到我当前的项目中
+  - "用 PocketBase 给这个 MVP 建一个带用户注册登录和 posts 集合的后端"
+  - "在 PocketBase 里配置集合权限，让登录用户只能读写自己的记录"
 ---
 
 # PocketBase

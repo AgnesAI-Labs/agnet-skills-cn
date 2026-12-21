@@ -20,11 +20,12 @@ tags:
 examples:
   - Use peft fine tuning for this task
   - Help me apply peft fine tuning to my current project
-name_zh: PEFT 高效微调
-description_zh: 使用 LoRA、QLoRA 等 25+ 参数高效微调方法训练 7B-70B 级大语言模型，支持在消费级 GPU 上完成模型定制。
+name_zh: "LoRA 模型微调"
+description_zh: >-
+  使用 LoRA、QLoRA 等 25 种以上 PEFT 方法对 7B 到 70B 参数的大语言模型做参数高效微调，覆盖环境搭建、自定义数据集准备、适配器训练与合并导出。适合在消费级显卡上微调 Llama、Mistral 等模型。
 examples_zh:
-  - 使用 PEFT 高效微调处理此任务
-  - 帮我将 PEFT 高效微调应用到当前项目中
+  - "用 QLoRA 在单张 24G 显卡上微调 Llama 3.1 8B 做客服问答"
+  - "帮我把微调好的 LoRA 适配器合并导出成完整模型"
 ---
 
 # PEFT Fine-Tuning

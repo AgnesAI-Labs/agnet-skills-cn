@@ -16,11 +16,12 @@ tags:
 examples:
   - Use diffdock for this task
   - Help me apply diffdock to my current project
-name_zh: DiffDock 对接
-description_zh: 使用 DiffDock 与 DiffDock-L 预测蛋白质与小分子的结合构象，支持批量对接。
+name_zh: "DiffDock 分子对接"
+description_zh: >-
+  用 DiffDock 和 DiffDock-L 从 PDB 或序列加 SMILES/SDF/MOL2 预测蛋白与小分子的结合姿态，支持批量对接、姿态筛选和置信度解读，用于虚拟筛选的姿态生成而非结合亲和力预测。
 examples_zh:
-  - 使用 diffdock 完成此任务
-  - 帮我将 diffdock 应用到当前项目中
+  - "用 DiffDock 预测这个靶点蛋白和候选配体的结合姿态并排序。"
+  - "帮我批量跑一批 SMILES 分子的对接，并按模型置信度筛出值得看的姿态。"
 ---
 
 # DiffDock: protein-small-molecule docking

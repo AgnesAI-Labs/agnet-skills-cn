@@ -18,11 +18,12 @@ tags:
 examples:
   - Use understand customers for this task
   - Help me apply understand customers to my current project
-name_zh: 客户心理洞察
-description_zh: 撰写文案前先构建买家心理研究简报，梳理客户痛点、切换动机、顾虑、内心独白与原话表达，助力精准定位 ICP。
+name_zh: "客户心理洞察"
+description_zh: >-
+  在写文案前构建买家心理研究简报，涵盖客户痛点、转换触发因素、常见异议、内心独白和原话表达，适合在写落地页或广告文案前研究目标客户画像。
 examples_zh:
-  - 使用客户心理洞察完成此任务
-  - 帮我将客户心理洞察应用到当前项目中
+  - "我要给一款 AI 外链工具写落地页，先帮我分析目标客户的痛点和内心想法"
+  - "整理一下 SaaS 创始人在内容营销上最常见的顾虑和原话"
 ---
 
 For my product/service, [Briefly describe your product/service, e.g., "an AI-powered link building tool"], help me create Blitz Copy by first deeply understanding my ideal user. Answer these questions:

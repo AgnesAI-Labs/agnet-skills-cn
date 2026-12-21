@@ -16,11 +16,12 @@ tags:
 examples:
   - Use referral program for this task
   - Help me apply referral program to my current project
-name_zh: 推荐裂变计划
-description_zh: 用于设计或优化推荐、联盟或大使推广计划，在设定奖励前测算返佣支出与 ROI，并完成端到端机制设计。
+name_zh: "推荐与联盟计划设计"
+description_zh: >-
+  设计或优化推荐、联盟与大使计划，覆盖触发时机、分享动作、转化奖励等环节，并用 referral_roi_calculator.py 测算奖励支出与投资回报。
 examples_zh:
-  - 使用推荐裂变计划完成此任务
-  - 帮我将推荐裂变计划应用到当前项目
+  - "帮我设计一个 SaaS 产品的推荐返利计划，先算下 ROI"
+  - "现有推荐计划转化率很低，帮我优化奖励机制和触发时机"
 ---
 
 # Referral Program

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use api documentation for this task
   - Help me apply api documentation to my current project
-name_zh: API文档生成
-description_zh: 基于接口设计、OpenAPI/Swagger规范或路由定义生成专业完整的API参考文档。
+name_zh: "API 文档生成"
+description_zh: >-
+  从 OpenAPI/Swagger 规范、路由定义、控制器代码或原始端点描述生成结构清晰的 API 文档，涵盖概览、鉴权、端点、数据模型、错误参考和限流说明，支持 REST、GraphQL、gRPC 等格式。
 examples_zh:
-  - 使用API文档生成完成此任务
-  - 帮我将API文档生成应用到当前项目中
+  - "我把 FastAPI 的路由代码贴给你，帮我生成一份完整的 API 文档"
+  - "把这份 Postman 集合转成带鉴权和错误说明的 REST API 参考文档"
 ---
 
 # API Documentation Skill

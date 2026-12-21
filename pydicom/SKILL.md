@@ -15,11 +15,12 @@ tags:
 examples:
   - Use pydicom for this task
   - Help me apply pydicom to my current project
-name_zh: pydicom 医学影像
-description_zh: 读取、检查、转换与预检本地 DICOM 医学影像及像素数据，支持元数据、压缩插件与受限脱敏审查。
+name_zh: "pydicom 医学影像处理"
+description_zh: >-
+  读写、检查和转换本地 DICOM 数据集与像素数据，支持元数据、传输语法、压缩插件、多帧图像、私有元素和 JSON，并提供有边界的去标识化审查流程。
 examples_zh:
-  - 使用 pydicom 完成此任务
-  - 帮我将 pydicom 应用到当前项目中
+  - "读取这个 CT 文件夹里的 DICOM 元数据，列出序列和传输语法信息"
+  - "写个脚本对这批 DICOM 文件做去标识化，去掉患者隐私字段并生成审查报告"
 ---
 
 # pydicom

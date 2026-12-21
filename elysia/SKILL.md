@@ -23,15 +23,12 @@ tags:
 examples:
   - Use elysia for this task
   - Help me apply elysia to my current project
-name_zh: elysia
+name_zh: "Elysia 框架"
 description_zh: >-
-  使用 Elysia 构建类型化 HTTP 和 WebSocket API，Elysia 是一个针对 Bun 进行优化的 TypeScript Web
-  框架，也可以在 Node.js 上运行。当有人要求“使用 Bun 创建 API”、“使用 Elysia 构建 REST API”、“在 Bun 上设置
-  WebSocket 服务器”、“使用 Eden 条约的类型安全 API”、“Elysia 插件”或“最快的 TypeScript HTTP 框架”时使用。
-  Covers REST routes, W
+  使用面向 Bun 优化的 TypeScript 框架 Elysia 构建类型安全的 HTTP 和 WebSocket API，支持 TypeBox 校验、Eden Treaty 客户端、插件和 OpenAPI 文档。
 examples_zh:
-  - 使用 elysia 执行此任务
-  - 帮助我将 elysia 应用到我当前的项目中
+  - "用 Elysia 和 Bun 写一个带鉴权的 CRUD REST API"
+  - "帮我用 Elysia 搭一个实时聊天 WebSocket 服务，客户端用 Eden Treaty"
 ---
 
 # Elysia

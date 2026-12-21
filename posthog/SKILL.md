@@ -23,13 +23,12 @@ tags:
 examples:
   - Use posthog for this task
   - Help me apply posthog to my current project
-name_zh: 邮差
+name_zh: "PostHog 产品分析"
 description_zh: >-
-  PostHog 是一个开源产品分析平台：事件跟踪、渠道、保留、会话重播、功能标志和实验在一个工具中，在 PostHog
-  云上或自托管。当有人要求“添加产品分析”、“使用 PostHog 跟踪事件”、“设置会话重播”、“推出功能标志”、“构建漏斗”或“发送后端 ev”时使用
+  PostHog 是开源产品分析平台，集成事件追踪、漏斗、留存、会话回放、功能开关和 A/B 实验，涵盖 JavaScript 与 Python SDK、隐私脱敏、服务端开关以及通过 API 查询数据。
 examples_zh:
-  - 使用 posthog 执行此任务
-  - 帮助我将 posthog 应用到我当前的项目中
+  - "用 PostHog 追踪注册到创建首个项目的转化漏斗"
+  - "帮我给新功能加一个服务端 feature flag，按比例灰度发布"
 ---
 
 # PostHog

@@ -18,11 +18,12 @@ tags:
 examples:
   - Use cowork vendor comparison for this task
   - Help me apply cowork vendor comparison to my current project
-name_zh: 供应商比价评估
-description_zh: 将多份供应商报价、方案与 SOW 统一至对比矩阵，核算真实总拥有成本并挖掘隐藏条款与议价点。
+name_zh: "供应商报价对比"
+description_zh: >-
+  把多份供应商报价、方案和 SOW 整理成统一对比矩阵，计算全周期总拥有成本，挖出各家藏在条款里的条件，并给出谈判筹码和客户背调问题。
 examples_zh:
-  - 使用供应商比价评估完成此任务
-  - 帮我将供应商比价评估应用到当前项目
+  - "帮我对比这三家供应商的报价，换算成三年总拥有成本并标出隐藏条款"
+  - "整理这份供应商方案对比表，列出各家在 SLA 和退出条款上的差异和谈判要点"
 ---
 
 # Cowork Vendor Comparison

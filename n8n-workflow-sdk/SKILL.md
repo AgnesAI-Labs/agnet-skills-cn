@@ -21,11 +21,12 @@ tags:
 examples:
   - Use n8n workflow sdk for this task
   - Help me apply n8n workflow sdk to my current project
-name_zh: n8n SDK 编排
-description_zh: 使用官方 @n8n/workflow-sdk 以 TypeScript 代码定义、校验并生成 n8n 工作流 JSON，支持版本控制与一键推送部署。
+name_zh: "n8n 工作流 SDK"
+description_zh: >-
+  使用官方 @n8n/workflow-sdk 以 TypeScript 代码构建 n8n 工作流，定义节点与连接、校验工作流、在 JSON 与代码之间转换并推送到 n8n 实例，适合版本化管理和让 AI 智能体生成工作流。
 examples_zh:
-  - 使用 n8n Workflow SDK 完成此任务
-  - 帮我将 n8n Workflow SDK 应用到当前项目中
+  - "用 @n8n/workflow-sdk 写一个 Webhook 工作流，把高意向线索路由给销售"
+  - "把我们导出的 n8n 工作流 JSON 转成 TypeScript 代码纳入 Git 版本管理"
 ---
 
 # n8n Workflow SDK

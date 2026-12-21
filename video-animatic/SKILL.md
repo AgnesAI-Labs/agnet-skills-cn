@@ -18,11 +18,12 @@ tags:
 examples:
   - Use video animatic for this task
   - Help me apply video animatic to my current project
-name_zh: 代码动画渲染
-description_zh: 用代码制作动画、动态图形与数据动效并逐帧渲染为 MP4，支持 HTML 时间轴校验与 Playwright 导出关键帧。
+name_zh: "代码动画渲染"
+description_zh: >-
+  用代码制作动画、动态图形、动态文字或数据图表并逐帧精确渲染为 MP4，把 scene.v1 JSON 编译成可定位的 HTML 时间线，自动检查可读性、闪烁与对比度，并导出干净的关键帧。
 examples_zh:
-  - 使用代码动画渲染处理此任务
-  - 帮我将代码动画渲染应用到当前项目
+  - "根据这份 scene.json 渲染一段 1080p 动画，并检查字幕是否超出安全区"
+  - "把这个季度营收数据做成 30 秒的动态柱状图动画并导出关键帧"
 ---
 
 # Video Animatic

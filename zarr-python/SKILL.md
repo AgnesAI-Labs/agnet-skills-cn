@@ -17,11 +17,12 @@ tags:
 examples:
   - Use zarr python for this task
   - Help me apply zarr python to my current project
-name_zh: Zarr多维数组
-description_zh: 使用Zarr-Python 3存储与查询分块N维科学数组，支持编解码器、分片、S3/GCS云存储以及NumPy/Dask/Xarray集成与格式迁移。
+name_zh: "Zarr 分块数组存储"
+description_zh: >-
+  使用 Zarr-Python 3 存储和查询分块 N 维科学数组，涵盖编解码器、分片、S3/GCS 对象存储以及与 NumPy、Dask、Xarray 的互操作，适合数组布局设计、受限 I/O、格式迁移和科学元数据保留。
 examples_zh:
-  - 在这个任务中使用 zarr-python
-  - 帮我将 zarr-python 应用到当前项目中
+  - "用 Zarr-Python 创建一个分块三维数组，写入数据后从 S3 按切片读取"
+  - "把现有的 NetCDF 数据集迁移成 Zarr 格式，保留属性和编解码器配置"
 ---
 
 # Zarr Python

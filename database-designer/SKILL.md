@@ -16,11 +16,12 @@ tags:
 examples:
   - Use database designer for this task
   - Help me apply database designer to my current project
-name_zh: 数据库架构设计
-description_zh: 设计数据库表结构、关系、索引与范式，权衡 SQL 与 NoSQL 选型并制定迁移计划。
+name_zh: "数据库架构设计"
+description_zh: >-
+  设计数据库 schema，包括表、关系、索引、范式与反范式、SQL 与 NoSQL 选型以及迁移计划，使用工具分析现有 schema、按真实查询优化索引并生成迁移，适合在写 DDL 之前做架构决策。
 examples_zh:
-  - 使用数据库架构设计处理此任务
-  - 帮我将数据库架构设计应用到当前项目中
+  - "帮我设计一个多租户 SaaS 的数据库表结构和索引"
+  - "分析现有的 schema，根据这些查询语句优化索引并生成迁移"
 ---
 
 # Database Designer - POWERFUL Tier Skill

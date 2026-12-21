@@ -19,13 +19,12 @@ tags:
 examples:
   - Use cicd pipeline skill for this task
   - Help me apply cicd pipeline skill to my current project
-name_zh: 测试 CI/CD 配置
+name_zh: "CI/CD 测试流水线"
 description_zh: >-
-  生成 GitHub Actions、Jenkins、GitLab CI 与 Azure DevOps 的自动化测试 CI/CD 流水线，集成 TestMu
-  AI。
+  为自动化测试生成 CI/CD 流水线配置，支持 GitHub Actions、Jenkins、GitLab CI 和 Azure DevOps，并包含 TestMu AI 云端集成。
 examples_zh:
-  - 请使用测试 CI/CD 配置完成此任务
-  - 帮我将测试 CI/CD 配置应用到当前项目中
+  - "帮我写一个在 GitHub Actions 里运行自动化测试的流水线配置"
+  - "生成一份 Jenkinsfile，在拉取请求时执行测试并归档报告"
 ---
 
 # CI/CD Pipeline Skill

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use ciso advisor for this task
   - Help me apply ciso advisor to my current project
-name_zh: CISO安全顾问
-description_zh: 支持安全治理决策：制定安全规划、量化预算投入、规划SOC 2/ISO 27001/HIPAA合规路线。
+name_zh: "CISO 安全顾问"
+description_zh: >-
+  面向成长型公司 CISO 的安全领导框架，覆盖风险量化、SOC 2 与 ISO 27001 等合规路线图、安全预算论证和董事会汇报。
 examples_zh:
-  - 使用 CISO 安全顾问完成此任务
-  - 帮我制定当前项目的安全规划与合规路线图
+  - "帮我向董事会解释为什么需要增加安全预算，并用金额量化风险"
+  - "我们要做 SOC 2 和 ISO 27001 认证，帮我排一下合规路线图"
 ---
 
 # CISO Advisor

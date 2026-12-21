@@ -23,11 +23,12 @@ tags:
 examples:
   - Use obra superpowers for this task
   - Help me apply obra superpowers to my current project
-name_zh: Superpowers
-description_zh: 为编程 Agent 注入完整软件工程方法论插件，包含头脑风暴、书面计划、TDD 实施、子代理执行与代码审查门禁。
+name_zh: "Superpowers 开发工作流"
+description_zh: >-
+  Superpowers 是编码智能体插件，以可组合技能强制需求澄清、书面计划、测试先行、子代理执行和代码审查的完整软件开发流程。
 examples_zh:
-  - 使用 Obra Superpowers 处理此任务
-  - 帮我将 Obra Superpowers 应用到当前项目中
+  - "帮我在 Claude Code 里安装 Superpowers 插件并验证它已生效。"
+  - "用 Superpowers 的流程把这个新功能从头脑风暴做到提交 PR。"
 ---
 
 # Superpowers — a development method that the agent follows by itself

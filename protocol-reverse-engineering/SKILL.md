@@ -18,11 +18,12 @@ tags:
 examples:
   - Use protocol reverse engineering for this task
   - Help me apply protocol reverse engineering to my current project
-name_zh: 网络协议逆向
-description_zh: 掌握抓包分析、协议解析与私有协议逆向工程技术，用于分析网络流量与排查通信故障。
+name_zh: "网络协议逆向分析"
+description_zh: >-
+  掌握网络协议逆向工程技术，包括 Wireshark/tcpdump 抓包、协议解析、私有协议识别与结构推断，并输出自定义协议文档，适用于流量分析、互操作研究和网络调试。
 examples_zh:
-  - 在当前任务中使用网络协议逆向
-  - 帮我将网络协议逆向应用到当前项目中
+  - "抓一份这个私有协议的流量包，帮我分析消息结构和字段边界"
+  - "用 Wireshark 解析这个自定义二进制协议，并整理成协议规范文档"
 ---
 
 # Protocol Reverse Engineering

@@ -21,14 +21,12 @@ tags:
 examples:
   - Use imcp for this task
   - Help me apply imcp to my current project
-name_zh: imcp
+name_zh: "iMCP 苹果数据桥接"
 description_zh: >-
-  iMCP 是一款 macOS 菜单栏应用程序，可通过本地 MCP 服务器向 AI
-  客户端公开消息、联系人、日历、提醒、位置、地图、天气、电话、语音邮件和快捷方式。使用场合：将 Claude Desktop、Claude Code 或
-  Cursor 连接到 Apple 数据、从 AI 助手查询联系人/提醒、将 macOS 应用程序与 AI 代理集成。
+  iMCP 是 macOS 菜单栏应用，通过本地 MCP 服务器把信息、通讯录、日历、提醒事项、地图、天气、电话等 Apple 数据开放给 Claude Desktop、Claude Code、Cursor 等 AI 客户端。
 examples_zh:
-  - 使用 imcp 执行此任务
-  - 帮助我将 imcp 应用到我当前的项目中
+  - "把 iMCP 连到 Claude Code，让我能查询日历和提醒事项"
+  - "帮我通过 iMCP 读取今天的日历和未完成提醒，整理今日计划"
 ---
 
 # iMCP

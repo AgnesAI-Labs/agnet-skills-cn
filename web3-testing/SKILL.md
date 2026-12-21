@@ -16,11 +16,12 @@ tags:
 examples:
   - Use web3 testing for this task
   - Help me apply web3 testing to my current project
-name_zh: Web3 合约测试
-description_zh: 使用 Hardhat 与 Foundry 对智能合约进行单元测试、集成测试及主网分叉测试，全面验证 DeFi 协议。
+name_zh: "Web3 合约测试"
+description_zh: >-
+  使用 Hardhat 和 Foundry 全面测试智能合约，涵盖单元测试、集成测试、模糊测试、gas 优化、主网分叉和覆盖率报告，适合验证 Solidity 合约和 DeFi 协议。
 examples_zh:
-  - 使用 Web3 合约测试处理此任务
-  - 帮我将 Web3 合约测试应用到当前项目
+  - "给这个 ERC-20 合约用 Foundry 写单元测试和模糊测试，覆盖转账边界情况"
+  - "用 Hardhat 分叉以太坊主网，测试我们的借贷合约对接 Uniswap 的集成流程"
 ---
 
 # Web3 Smart Contract Testing

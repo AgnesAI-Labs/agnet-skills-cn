@@ -21,11 +21,12 @@ tags:
 examples:
   - Use figure view for this task
   - Help me apply figure view to my current project
-name_zh: 图表渲染预览
-description_zh: 将 HTML、SVG、PNG 等图表渲染为高清预览图核验，并以支持缩放的本地链接交付。
+name_zh: "图表渲染与预览"
+description_zh: >-
+  把 HTML、SVG、PNG、JPG、GIF、WebP 等图表渲染成 PNG 让智能体先自检再交付，支持用带浏览器缩放控制的 file:// 链接输出，以及在 Kitty 图形终端中放大、平移和适配查看。
 examples_zh:
-  - 使用图表渲染预览处理此任务
-  - 帮我将图表渲染预览应用到当前项目中
+  - "把我生成的这张架构图渲染成 PNG，确认排版没问题再交给我"
+  - "在终端里把这个 SVG 图表放大显示，我要看看坐标轴标签有没有重叠"
 ---
 
 # Figure View

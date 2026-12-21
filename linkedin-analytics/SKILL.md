@@ -17,11 +17,12 @@ tags:
 examples:
   - Use linkedin analytics for this task
   - Help me apply linkedin analytics to my current project
-name_zh: 领英数据分析
-description_zh: 诊断 LinkedIn 触达下降原因、识别高表现帖文、挖掘内容规律并规划测试实验以验证结论。
+name_zh: "领英数据分析"
+description_zh: >-
+  分析用户自己导出的 LinkedIn 数据，判断触达下降原因、哪些帖子表现好、某个规律是否真实以及如何设计验证实验，通过脚本计算中位数、离散度和异常值，并规划可执行的测试。
 examples_zh:
-  - 使用领英数据分析完成此任务
-  - 帮我将领英数据分析应用到当前项目
+  - "为什么我最近领英帖子的触达掉了一半？这是导出的数据，帮我分析下"
+  - "我觉得轮播图比普通帖效果好，帮我用数据验证并设计一个测试方案"
 ---
 
 # LinkedIn Analytics — describe honestly, then refuse to over-conclude

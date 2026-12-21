@@ -20,13 +20,12 @@ tags:
 examples:
   - Use caprover for this task
   - Help me apply caprover to my current project
-name_zh: 盖子
+name_zh: "CapRover 自托管部署"
 description_zh: >-
-  CapRover 的专家指南，CapRover 是一种开源 PaaS，可将任何 Linux 服务器转变为类似 Heroku 的平台，具有自动
-  HTTPS、一键式应用程序部署和基于 Docker 的容器化。帮助开发人员部署应用程序、配置自定义域和管理 CapRover 集群。
+  CapRover 是开源 PaaS，可把任意 Linux 服务器变成类 Heroku 平台，支持自动 HTTPS、一键应用部署和 Docker 容器化，涵盖 CLI 部署、自定义域名、持久存储和多机集群管理。
 examples_zh:
-  - 使用 caprover 执行此任务
-  - 帮助我将 caprover 应用到我当前的项目中
+  - "用 CapRover 把这套 Node.js API 和 React 前端分别部署成两个应用"
+  - "帮我排查 CapRover 上部署失败的原因，看看 captain-definition 有没有写错"
 ---
 
 # CapRover — Self-Hosted PaaS with One-Click Apps

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use ai readiness assessment for this task
   - Help me apply ai readiness assessment to my current project
-name_zh: AI 就绪度评估
-description_zh: 从数据成熟度、技术栈、团队技能、流程文档、预算与文化六个维度评估企业 AI 落地就绪度，生成评分、差距分析与起步建议报告。
+name_zh: "AI 就绪度评估"
+description_zh: >-
+  从数据成熟度、技术栈、团队技能、流程文档、预算和文化六个维度评估企业采用 AI 的就绪程度，输出包含评分、差距分析和优先行动建议的 ai-readiness-report.md 报告。
 examples_zh:
-  - 使用 AI 就绪度评估完成此任务
-  - 帮我将 AI 就绪度评估应用到当前项目中
+  - "帮我们公司做一次 AI 就绪度评估，重点看数据成熟度和团队技能并给出评分"
+  - "根据这份访谈和代码库情况生成 ai-readiness-report.md，列出最该先做的三件事"
 ---
 
 # AI Readiness Assessment Skill

@@ -19,11 +19,12 @@ tags:
 examples:
   - Use scan for this task
   - Help me apply scan to my current project
-name_zh: 代码库文档扫描
-description_zh: 扫描代码库以生成或增量更新 project-doc.md 与 AGENTS.md，检测架构变更与文档漂移。
+name_zh: "代码库文档扫描"
+description_zh: >-
+  扫描代码库生成 project-doc.md 和 AGENTS.md，首次做完整扫描、之后做增量差异扫描，分析技术栈、架构、目录结构和代码规范，仅在检测到架构变更并经确认时更新 AGENTS.md。
 examples_zh:
-  - 在当前任务中使用代码库文档扫描
-  - 帮我将代码库文档扫描应用到当前项目中
+  - "扫描这个新仓库，生成 project-doc.md 和 AGENTS.md"
+  - "项目架构刚改过，帮我做一次增量扫描看看文档有没有过时"
 ---
 
 # Codebase Scanner

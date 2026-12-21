@@ -21,11 +21,12 @@ tags:
 examples:
   - Use mobile release for this task
   - Help me apply mobile release to my current project
-name_zh: 移动应用发布
-description_zh: 处理 iOS App Store 与 Google Play 发版就绪检查及审核拒审排查（隐私清单、API 级别、16KB 页等）。
+name_zh: "移动应用上架检查"
+description_zh: >-
+  面向 App Store 和 Google Play 发布前的检查与决策，排查隐私清单、required reason API、权限描述、target API 级别、16 KB 页大小和 Data safety 等拒审项，并依据崩溃率和 ANR 判断分阶段发布是否调整。
 examples_zh:
-  - 使用移动应用发布处理此任务
-  - 帮我将移动应用发布应用到当前项目中
+  - "帮我检查这个 Android 项目能否通过 Google Play 审核，重点看 targetSdk 和权限"
+  - "iOS 构建被拒 ITMS-91053 了，帮我核对隐私清单和 required reason API"
 ---
 
 # Mobile Release

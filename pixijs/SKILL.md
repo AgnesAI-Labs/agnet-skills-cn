@@ -21,13 +21,12 @@ tags:
 examples:
   - Use pixijs for this task
   - Help me apply pixijs to my current project
-name_zh: pixijs
+name_zh: "PixiJS 2D 渲染"
 description_zh: >-
-  使用 PixiJS 8 在浏览器中渲染快速 2D 图形，PixiJS 8 是一个用于精灵、文本、滤镜、蒙版和粒子的 WebGL 和 WebGPU
-  引擎。当用户要求构建 2D 游戏、交互式可视化、动画横幅、精灵表中的精灵动画、粒子效果或加速包含数千个对象的画布场景时使用。
+  PixiJS 8 是基于 WebGL 和 WebGPU 的高性能浏览器 2D 渲染引擎，支持精灵、文本、滤镜、遮罩和粒子系统。适用于开发 2D 游戏、交互式可视化、动态横幅、序列帧动画，以及加速包含成千上万对象的画布场景。
 examples_zh:
-  - 使用 pixij 完成此任务
-  - 帮我将pixijs应用到我当前的项目中
+  - "用 PixiJS 8 做一个雨滴粒子效果，屏幕上有十万个粒子"
+  - "从 spritesheet 播放角色奔跑动画并加一个发光滤镜"
 ---
 
 # PixiJS — High-Performance 2D WebGL Renderer

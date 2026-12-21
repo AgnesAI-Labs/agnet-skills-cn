@@ -18,11 +18,12 @@ tags:
 examples:
   - Use code to prd for this task
   - Help me apply code to prd to my current project
-name_zh: 代码逆向生成 PRD
-description_zh: 从现有代码库逆向推导需求并撰写 PRD 或产品规格书，全面梳理页面、字段、路由与 API 端点。
+name_zh: "代码反向生成 PRD"
+description_zh: >-
+  从现有代码库逆向分析路由、页面、字段、模型和接口，生成业务可读、工程可还原的完整产品需求文档，支持 React、Vue、Django、Next.js 等前后端技术栈。
 examples_zh:
-  - 使用代码逆向生成 PRD 完成此任务
-  - 帮我将代码逆向生成 PRD 应用到当前项目
+  - "根据这个 React 项目的代码逆向写一份完整 PRD，覆盖所有页面和接口"
+  - "把这个 Django 后端分析成产品规格文档，列出模型和 API 端点"
 ---
 
 ## Name

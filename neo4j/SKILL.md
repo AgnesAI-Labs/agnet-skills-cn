@@ -22,11 +22,12 @@ tags:
 examples:
   - Use neo4j for this task
   - Help me apply neo4j to my current project
-name_zh: Neo4j 图数据库
-description_zh: 图数据库 Neo4j 与 Cypher 查询指南，涵盖关联建模、最短路径推荐、索引约束及 Docker 与驱动集成。
+name_zh: "Neo4j 图数据库"
+description_zh: >-
+  以节点和关系存储数据、用 Cypher 查询的图数据库，适合社交关系、反欺诈、知识图谱等场景，覆盖本地 Docker 启动、索引约束、Node.js 与 Python 驱动和向量检索。
 examples_zh:
-  - 使用 Neo4j 处理此任务
-  - 帮我将 Neo4j 应用到当前项目中
+  - "用 Cypher 给 Neo4j 里的用户关系查二度好友推荐"
+  - "用 Node.js 官方驱动连接 Neo4j，导入用户并给 email 建唯一约束"
 ---
 
 # Neo4j

@@ -24,11 +24,12 @@ tags:
 examples:
   - Use opencode for this task
   - Help me apply opencode to my current project
-name_zh: OpenCode 代理
-description_zh: 开源终端 AI 编程代理，支持 75+ 模型提供商与本地模型，涵盖 opencode.json 配置、权限控制、自定义指令与 MCP。
+name_zh: "OpenCode 终端编码代理"
+description_zh: >-
+  OpenCode 是运行在终端的开源 AI 编码智能体，读取代码库、修改文件并执行命令，支持 75 种以上模型提供商或本地模型，可配置权限、自定义代理和 MCP。
 examples_zh:
-  - 使用 OpenCode 处理此任务
-  - 帮我将 OpenCode 应用到当前项目中
+  - "帮我在这个项目里配置 OpenCode 使用本地 Ollama 模型。"
+  - "写一个 CI 任务，用 opencode run 每晚跑依赖审计。"
 ---
 
 # OpenCode — Open-Source Terminal Coding Agent

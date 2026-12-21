@@ -22,13 +22,12 @@ tags:
 examples:
   - Use tldraw for this task
   - Help me apply tldraw to my current project
-name_zh: tldraw
+name_zh: "tldraw 无限画布"
 description_zh: >-
-  tldraw 是一个 React SDK，用于构建无限画布应用程序 - 白板、图表编辑器和可视化工具 - 具有形状系统、相机控制、快照和实时多人游戏。在
-  React 应用程序中嵌入协作画布或白板、定义自定义形状、以编程方式驱动编辑器、将画布导出到图像时使用，
+  tldraw 是用于构建无限画布应用的 React SDK，可做白板、图表编辑器和可视化工具，提供图形系统、相机控制、快照和实时多人协作，适用于在 React 应用中嵌入画布、自定义图形、导出图片或接入同步。
 examples_zh:
-  - 使用 tldraw 执行此任务
-  - 帮我将 tldraw 应用到我当前的项目中
+  - "在 React 应用里嵌入 tldraw 白板，并定义一个可缩放的便签图形"
+  - "用 tldraw 的 Editor API 把当前画板导出成 PNG 图片"
 ---
 
 # tldraw — Infinite Canvas SDK

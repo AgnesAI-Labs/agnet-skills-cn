@@ -23,14 +23,12 @@ tags:
 examples:
   - Use shopify for this task
   - Help me apply shopify to my current project
-name_zh: 商店
+name_zh: "Shopify 商店开发"
 description_zh: >-
-  构建和自定义 Shopify 商店 - 使用 Liquid、Storefront API、自定义应用程序和 Hydrogen
-  进行无头商务的主题。当有人要求“构建 Shopify 商店”、“Shopify 主题”、“Liquid 模板”、“Shopify API”、“Shopify
-  应用程序”、“headless Shopify”、“Hydrogen 店面”、“自定义 Shopify”、“Shopify 产品管理”或“电子商务”时使用
+  构建和定制 Shopify 商店，涵盖 Liquid 主题开发、Storefront API 与 Admin API、自定义应用、结账扩展，以及基于 Hydrogen 的 React 无头电商前端。
 examples_zh:
-  - 使用 shopify 执行此任务
-  - 帮助我将shopify应用到我当前的项目中
+  - "用 Liquid 开发一个自定义 Shopify 主题的首页和产品页"
+  - "用 Hydrogen 搭一个 React 无头 Shopify 店面并接入 Storefront API"
 ---
 
 # Shopify

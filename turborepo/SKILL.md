@@ -21,14 +21,12 @@ tags:
 examples:
   - Use turborepo for this task
   - Help me apply turborepo to my current project
-name_zh: 涡轮回购
+name_zh: "Turborepo 单仓库构建"
 description_zh: >-
-  Turborepo 是 JavaScript/TypeScript monorepos
-  的构建系统，它缓存任务输出并按依赖顺序运行任务。在配置构建管道、设置缓存、修剪 Docker 工作区或优化 monorepo 项目的 CI/CD
-  时使用。触发词：turborepo、turbo、monorepo、管道、工作区、远程缓存、turbo.json。
+  Turborepo 是面向 JavaScript/TypeScript monorepo 的构建系统，按依赖顺序执行任务并缓存输出，支持 npm、yarn、pnpm 工作区，适用于配置构建流水线、远程缓存、Docker 部署裁剪以及 CI/CD 优化。
 examples_zh:
-  - 使用turborepo 执行此任务
-  - 帮助我将turborepo应用到我当前的项目中
+  - "帮我搭一个 Turborepo monorepo，包含 web 应用和共享 UI 包"
+  - "用 turbo prune 把其中一个服务构建成精简的 Docker 镜像"
 ---
 
 # Turborepo

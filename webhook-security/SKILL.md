@@ -20,11 +20,12 @@ tags:
 examples:
   - Use webhook security for this task
   - Help me apply webhook security to my current project
-name_zh: Webhook 安全
-description_zh: 校验 Webhook 请求签名、防范重放攻击并去重重试请求，适用于 Stripe、GitHub、Slack 等 HMAC 验签场景。
+name_zh: "Webhook 签名安全"
+description_zh: >-
+  校验 Webhook 请求签名、阻止重放攻击并对重试请求去重，覆盖 Stripe、GitHub、Slack 等使用 HMAC 签名的服务商，帮助构建安全的回调端点。
 examples_zh:
-  - 使用 Webhook 安全完成此任务
-  - 帮我将 Webhook 安全应用到当前项目
+  - "Stripe Webhook 总是返回 400，帮我检查签名校验和原始请求体处理"
+  - "给 GitHub Webhook 加上防重放和幂等去重逻辑"
 ---
 
 # Webhook Security

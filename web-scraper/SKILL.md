@@ -22,11 +22,12 @@ tags:
 examples:
   - Use web scraper for this task
   - Help me apply web scraper to my current project
-name_zh: 网页数据抓取
-description_zh: 从静态 HTML 或 JS 渲染网页提取结构化数据并入库，用于网站爬取、价格采集、ETL 流水线与自动化数据收集。
+name_zh: "网页数据抓取"
+description_zh: >-
+  从网页提取结构化数据并入库，支持静态 HTML、JavaScript 渲染页面、CSS 选择器提取、分页处理、反爬代理（Bright Data）、去重和写入数据库。
 examples_zh:
-  - 使用网页爬虫完成此任务
-  - 帮我将网页爬虫应用到当前项目
+  - "抓取这个电商网站的商品列表和价格，分页全部翻完导出成 CSV"
+  - "写个脚本每天抓取竞品定价页并把变化写入 PostgreSQL"
 ---
 
 # Web Scraper

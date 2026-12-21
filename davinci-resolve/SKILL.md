@@ -23,14 +23,12 @@ tags:
 examples:
   - Use davinci resolve for this task
   - Help me apply davinci resolve to my current project
-name_zh: 达芬奇决心
+name_zh: "DaVinci Resolve 脚本自动化"
 description_zh: >-
-  自动化 DaVinci Resolve 工作流程并编写脚本。当用户要求通过 Python/Lua API 编写 DaVinci Resolve
-  脚本、自动化颜色分级、批量渲染项目、以编程方式管理时间线、自动化媒体导入、构建渲染队列、通过脚本创建 Fusion 合成、自动化 Fairlight
-  音频处理、管理项目数据库、构建 cu 时使用
+  通过 Python/Lua 脚本 API 自动化 DaVinci Resolve 工作流，包括项目管理、时间线操作、批量调色、媒体导入、渲染队列、Fusion 合成脚本和 Fairlight 音频处理。
 examples_zh:
-  - 使用 davinci 解决此任务
-  - 帮助我将 davinci 解析应用到我当前的项目中
+  - "写个脚本把项目库里所有时间线批量导出为 ProRes 422 HQ"
+  - "用 Resolve 脚本给第一条视频轨的所有片段套用同一个 LUT 并调色"
 ---
 
 # DaVinci Resolve

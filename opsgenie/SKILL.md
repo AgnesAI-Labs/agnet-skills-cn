@@ -20,11 +20,12 @@ tags:
 examples:
   - Use opsgenie for this task
   - Help me apply opsgenie to my current project
-name_zh: Opsgenie 告警
-description_zh: Atlassian 告警与值班管理服务，基于 REST API v2 配置告警路由、升级策略、值班排班及 2027 年停服迁移规划。
+name_zh: "Opsgenie 告警值班"
+description_zh: >-
+  Opsgenie 是 Atlassian 的告警与值班管理服务，通过 REST API v2 配置告警路由、升级策略、值班轮换和 Alertmanager 集成，也可用于规划 2027 年 4 月停止支持前的迁移。
 examples_zh:
-  - 使用 Opsgenie 处理此任务
-  - 帮我将 Opsgenie 应用到当前项目中
+  - "在 Opsgenie 里建一个支付告警路由，出错时通知平台组值班"
+  - "帮我查一下现在谁在值班，并创建一条升级策略"
 ---
 
 # Opsgenie

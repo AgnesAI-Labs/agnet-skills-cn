@@ -24,15 +24,12 @@ tags:
 examples:
   - Use fig for this task
   - Help me apply fig to my current project
-name_zh: 无花果
+name_zh: "Fig 终端补全规范"
 description_zh: >-
-  Fig 是一个 macOS 终端应用程序，它显示了 CLI 命令的 IDE 风格自动完成功能。它于 2024 年 9 月 1 日关闭；它的自动完成功能转移到
-  Amazon Q Developer CLI 中，后者于 2025 年 11 月成为闭源 Kiro
-  CLI。开放完成规范格式（Fig.Spec，withfig/autocomplete 存储库）仍然驱动 Kiro CLI，Microsoft
-  inshellisen
+  介绍已停服的 Fig 终端补全应用的现状与替代方案（Kiro CLI、inshellisense 等），并指导编写 Fig.Spec 补全规范，为自研 CLI 添加终端自动补全，或从 Amazon Q CLI 迁移到 Kiro CLI。
 examples_zh:
-  - 使用Fig 完成此任务
-  - 帮我将Fig应用到我当前的项目中
+  - "Fig 已经停服了，现在终端命令补全该用什么替代"
+  - "帮我给公司内部 CLI 工具写一份 Fig 补全规范并加载到 inshellisense"
 ---
 
 # Amazon Q (formerly Fig) — Terminal Autocomplete & CLI Tools

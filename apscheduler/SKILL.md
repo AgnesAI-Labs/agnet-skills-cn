@@ -22,14 +22,12 @@ tags:
 examples:
   - Use apscheduler for this task
   - Help me apply apscheduler to my current project
-name_zh: apscheduler
+name_zh: "APScheduler 定时任务"
 description_zh: >-
-  APScheduler 是一个 Python 库，它使用 cron
-  表达式、固定间隔或一次性日期在您自己的进程内按计划运行函数，并且可以将其作业保留在数据库中，以便它们在重新启动后仍能生存。当用户想要“每晚运行一个
-  Python 函数”、“替换 crontab 脚本”、“在 Flask 或 FastAPI 中安排后台作业”、“p
+  在 Python 进程内用 APScheduler 调度任务，支持 cron 表达式、固定间隔和一次性执行，可将任务持久化到数据库并在重启后恢复，适用于 Flask、FastAPI 后台任务。
 examples_zh:
-  - 使用 apscheduler 执行此任务
-  - 帮助我将 apscheduler 应用到我当前的项目中
+  - "帮我把 crontab 里每天凌晨备份的三条任务改成 APScheduler 定时任务"
+  - "在 FastAPI 里用 APScheduler 实现用户自定义提醒，并持久化到 SQLite"
 ---
 
 # APScheduler — schedule Python functions in-process

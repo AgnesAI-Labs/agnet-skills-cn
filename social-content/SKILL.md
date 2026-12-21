@@ -16,11 +16,12 @@ tags:
 examples:
   - Use social content for this task
   - Help me apply social content to my current project
-name_zh: 社媒内容创作
-description_zh: 按 LinkedIn、X、Instagram、TikTok 或 Facebook 各平台风格、钩子与篇幅撰写帖文，或将同一创意适配多平台。
+name_zh: "社媒内容创作"
+description_zh: >-
+  按各平台特点撰写 LinkedIn 帖子、X 推文串及 Instagram、TikTok、Facebook 内容，包含吸引注意的开头、合适篇幅与格式，并可一稿多平台改写。
 examples_zh:
-  - 使用社媒内容创作完成此任务
-  - 帮我将社媒内容创作应用到当前项目
+  - "写一条 LinkedIn 帖子，介绍我们新上线的团队协作功能"
+  - "把这个想法扩写成一条 X 推文串和一条 Instagram 配文"
 ---
 
 # Social Content

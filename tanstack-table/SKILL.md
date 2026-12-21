@@ -22,14 +22,12 @@ tags:
 examples:
   - Use tanstack table for this task
   - Help me apply tanstack table to my current project
-name_zh: tanstack 表
+name_zh: "TanStack Table 表格"
 description_zh: >-
-  TanStack Table 是一个适用于 React、Vue、Svelte、Solid、Angular 和 Lit
-  的无头表库，可在您编写标记时处理排序、过滤、分页、行选择和列状态。当有人要求“构建数据表”、“TanStack
-  表”、“可排序表”、“可过滤数据网格”、“分页表”、“服务器端分页”、“Rea”时使用
+  使用无头表格库 TanStack Table 管理排序、筛选、分页、行选择和列状态，自行渲染标记，支持 React、Vue、Svelte 等框架及 v9 新 API。
 examples_zh:
-  - 使用 tanstack 表执行此任务
-  - 帮助我将 tanstack 表应用到我当前的项目中
+  - "用 TanStack Table 做一个带搜索、排序和分页的用户管理表格"
+  - "实现服务端分页和排序的订单表格，并把代码从 v8 迁移到 v9"
 ---
 
 # TanStack Table

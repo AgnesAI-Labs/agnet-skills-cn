@@ -23,11 +23,12 @@ tags:
 examples:
   - Use monaco editor for this task
   - Help me apply monaco editor to my current project
-name_zh: Monaco 编辑器
-description_zh: VS Code 同款浏览器代码编辑器组件，支持语法高亮、智能补全、JSON/YAML 校验、Diff 对比视图及 Web Worker 配置。
+name_zh: "Monaco 编辑器"
+description_zh: >-
+  VS Code 背后的代码编辑器核心，以浏览器组件形式提供语法高亮、智能补全、诊断和 diff 视图，涵盖打包配置、web workers、模型与语言服务、自定义标记以及 React 集成。
 examples_zh:
-  - 使用 Monaco Editor 完成此任务
-  - 帮我将 Monaco Editor 应用到当前项目中
+  - "在 Vite 项目里嵌入 Monaco 编辑器，做一个带 JSON 校验的设置面板"
+  - "用 @monaco-editor/react 做一个对比两个配置版本的 diff 查看页"
 ---
 
 # Monaco Editor — the VS Code editor in the browser

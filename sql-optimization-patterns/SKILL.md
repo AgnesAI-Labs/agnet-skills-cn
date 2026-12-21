@@ -18,11 +18,12 @@ tags:
 examples:
   - Use sql optimization patterns for this task
   - Help me apply sql optimization patterns to my current project
-name_zh: SQL 优化模式
-description_zh: 掌握 SQL 查询优化、索引策略与 EXPLAIN 执行计划分析，定位慢查询并全面提升数据库性能。
+name_zh: "SQL 查询优化模式"
+description_zh: >-
+  系统讲解 SQL 查询优化、索引策略与 EXPLAIN 执行计划分析，覆盖常见优化模式、反模式、N+1 问题和监控方法，帮助排查慢查询并提升数据库性能。
 examples_zh:
-  - 使用 SQL 优化模式处理此任务
-  - 帮我将 SQL 优化模式应用到当前项目
+  - "这个报表查询跑了几十秒，帮我从执行计划和索引两方面优化"
+  - "帮我设计订单表的索引策略，减少列表查询的全表扫描"
 ---
 
 # SQL Optimization Patterns

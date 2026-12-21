@@ -24,11 +24,12 @@ tags:
 examples:
   - Use mvp for this task
   - Help me apply mvp to my current project
-name_zh: MVP 最小可行产品
-description_zh: 规划最小可行产品（MVP），明确首版验证目标、选择低成本实现形态、按人天分配预算与优先级并定义上线达标线。
+name_zh: "最小可行产品规划"
+description_zh: >-
+  规划最小可行产品：明确首个版本要验证的假设，选择成本最低的发布形式，按人日预算容量，把范围按投入划分为必做、应做、可做和暂不做，并定义上线后的衡量指标与通过线。
 examples_zh:
-  - 使用 MVP 规划完成此任务
-  - 帮我将 MVP 规划应用到当前项目中
+  - "我们只有两周时间上线，帮我规划第一版 MVP 的范围和预算"
+  - "帮我把这份功能清单砍成 must、should、could 和暂不做，并定好上线后的验收指标"
 ---
 
 # MVP: Scope and Ship the First Version

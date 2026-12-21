@@ -22,14 +22,12 @@ tags:
 examples:
   - Use typesense for this task
   - Help me apply typesense to my current project
-name_zh: 类型感知
+name_zh: "Typesense 搜索引擎"
 description_zh: >-
-  Typesense 是一个开源、可容错的搜索引擎，用于即时搜索：不到 50 毫秒的查询、过滤器、构面、地理搜索和同义词，可自托管或在 Typesense
-  Cloud 中。当用户想要使用 Docker 运行 Typesense、定义集合架构、索引文档、从 Node.js 或 Python
-  搜索、添加同义词或固定结果、创建仅搜索时使用
+  Typesense 是开源、容错的即时搜索引擎，支持亚 50 毫秒查询、筛选、分面、地理位置搜索、同义词和结果置顶，可自托管或使用 Typesense Cloud，适用于站点搜索和替代 Algolia 或 Elasticsearch。
 examples_zh:
-  - 使用 typesense 执行此任务
-  - 帮助我将 typesense 应用到我当前的项目中
+  - "用 Docker 起一个 Typesense，给商品建集合，实现拼写容错的站内搜索"
+  - "给笔记本搜索结果配置同义词，把最畅销的那款置顶到 best laptop 查询里"
 ---
 
 # Typesense

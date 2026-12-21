@@ -20,11 +20,12 @@ tags:
 examples:
   - Use signed audit trails recipe for this task
   - Help me apply signed audit trails recipe to my current project
-name_zh: 签名审计轨迹指南
-description_zh: 分步指导为 Claude Code 工具调用配置签名审计轨迹，涵盖 Cedar、Ed25519 回执与离线验证。
+name_zh: "签名审计轨迹指南"
+description_zh: >-
+  为 Claude Code 工具调用配置密码学签名审计轨迹的实操教程，涵盖 Cedar 策略、Ed25519 收据、离线验证、篡改检测、CI/CD 集成和 SLSA 来源证明组合。
 examples_zh:
-  - 在当前任务中使用签名审计轨迹指南
-  - 帮我将签名审计轨迹指南应用到当前项目中
+  - "演示一下怎么给 Claude Code 的每次工具调用生成可离线验证的签名收据"
+  - "写一条 Cedar 策略并演示如何检测审计记录被篡改"
 ---
 
 # Signed Audit Trails for Claude Code Tool Calls

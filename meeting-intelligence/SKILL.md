@@ -17,11 +17,12 @@ tags:
 examples:
   - Use meeting intelligence for this task
   - Help me apply meeting intelligence to my current project
-name_zh: 会议智能分析
-description_zh: 分析会议记录与录音文本，提取关键决策、行动项、阻碍与情绪倾向，并生成跟进邮件。
+name_zh: "会议纪要提炼"
+description_zh: >-
+  从会议转录中提取决策、行动项、阻碍和情绪，生成结构化摘要与跟进邮件，适合会议记录整理和待办跟踪。
 examples_zh:
-  - 使用会议智能分析完成此任务
-  - 帮我将会议智能分析应用到当前项目中
+  - "把这份会议转录整理成摘要、决策和行动项清单"
+  - "根据今天的会议记录起草一封跟进邮件并列出负责人"
 ---
 
 # Meeting Intelligence System

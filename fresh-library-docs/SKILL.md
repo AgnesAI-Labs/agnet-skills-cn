@@ -19,11 +19,12 @@ tags:
 examples:
   - Use fresh library docs for this task
   - Help me apply fresh library docs to my current project
-name_zh: 新版库文档核查
-description_zh: 在编写依赖快速迭代库或 API 的代码前核实最新文档，排查导入失败、废弃警告与参数变更。
+name_zh: "依赖库新版本文档核查"
+description_zh: >-
+  在按某个库、SDK 或框架写代码前，先确认项目实际安装的版本并阅读本地源码与对应版本官方文档，避免凭旧记忆写出不存在的 API。
 examples_zh:
-  - 使用新版库文档核查完成此任务
-  - 帮我将新版库文档核查应用到当前项目
+  - "这个项目里的 SDK 报方法不存在，先确认装的是哪个版本再改代码"
+  - "我要用这个框架写功能，先查一下项目实际版本对应的 API 文档"
 ---
 
 # Fresh Library Docs

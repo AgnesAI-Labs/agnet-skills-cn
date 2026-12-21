@@ -18,11 +18,12 @@ tags:
 examples:
   - Use multi reviewer patterns for this task
   - Help me apply multi reviewer patterns to my current project
-name_zh: 多维代码评审
-description_zh: 统筹多维度并行代码评审，完成问题去重、严重度校准并输出汇总评审报告。
+name_zh: "多评审员并行代码评审"
+description_zh: >-
+  协调多个评审员按不同质量维度并行审查代码，对发现的问题去重、校准严重程度分级，并生成统一的汇总评审报告。
 examples_zh:
-  - 使用多维代码评审处理此任务
-  - 帮我将多维代码评审应用到当前项目
+  - "组织一次多维度的代码评审，按安全、性能和可维护性并行审查并汇总"
+  - "把几个评审员发现的问题去重并统一严重程度分级"
 ---
 
 # Multi-Reviewer Patterns

@@ -16,11 +16,12 @@ tags:
 examples:
   - Use conversation archaeologist for this task
   - Help me apply conversation archaeologist to my current project
-name_zh: 历史对话挖掘
-description_zh: 挖掘过往全部对话提炼个人写作风格、业务背景与偏好，构建动态“个人使用手册”赋能其他技能。
+name_zh: "历史对话画像挖掘"
+description_zh: >-
+  挖掘过去大量 Claude 对话记录，提取写作风格、业务背景、目标、偏好与决策模式，构建一份持续更新的个人使用手册，让其他技能的输出更贴合用户。
 examples_zh:
-  - 使用历史对话挖掘完成此任务
-  - 帮我将历史对话挖掘应用到当前项目
+  - "翻一遍我过去所有的对话，总结我的写作风格和常用偏好，存成一份个人手册"
+  - "根据我最近的对话更新我的个人画像，看看我的工作重点有什么变化"
 ---
 
 # Conversation Archaeologist

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use brand voice extractor for this task
   - Help me apply brand voice extractor to my current project
-name_zh: 品牌语调提炼
-description_zh: 从现有内容提取或从零构建品牌语调档案，输出人格特质、语气光谱、词汇指南与句式规范供 AI 使用。
+name_zh: "品牌语态提炼"
+description_zh: >-
+  提炼或从零构建 AI 可用的品牌语态档案，包含个性特征、语气光谱、词汇指南、节奏模式和示例短语，支持从已有内容中提取或全新构建两种模式，供后续内容创作保持一致风格。
 examples_zh:
-  - 请使用品牌语调提炼完成此任务
-  - 帮我将品牌语调提炼应用到当前项目中
+  - "从我写得最满意的几篇文章里提取我们的品牌语态档案"
+  - "我们还没有固定风格，帮我从零构建一套适合科技公司的品牌语态"
 ---
 
 # Brand Voice Extractor

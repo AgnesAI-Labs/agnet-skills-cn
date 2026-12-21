@@ -21,14 +21,12 @@ tags:
 examples:
   - Use azure openai for this task
   - Help me apply azure openai to my current project
-name_zh: 天蓝色开放
+name_zh: "Azure OpenAI 模型服务"
 description_zh: >-
-  Azure OpenAI 是 Microsoft 针对 Azure 基础架构上的 OpenAI
-  模型（GPT、gpt-image、Whisper、嵌入）提供的托管服务。通过 Azure 调用 OpenAI 模型、使用托管身份或 Entra ID
-  进行身份验证、设置内容过滤器或通过企业合规性、区域数据驻留或专用网络进行部署时使用。
+  在 Azure 上托管 OpenAI 模型（GPT、gpt-image、Whisper、嵌入模型），支持 Entra ID 与托管标识认证、内容过滤、私有网络及区域数据驻留。
 examples_zh:
-  - 使用 azure openai 执行此任务
-  - 帮助我将 azure openai 应用到我当前的项目中
+  - "帮我把现有的 OpenAI 调用改成 Azure OpenAI 的 v1 API"
+  - "用托管标识认证在 Azure OpenAI 上部署一个聊天补全接口"
 ---
 
 # Azure OpenAI Service

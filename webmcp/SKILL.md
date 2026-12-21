@@ -20,11 +20,12 @@ tags:
 examples:
   - Use webmcp for this task
   - Help me apply webmcp to my current project
-name_zh: WebMCP 浏览器工具
-description_zh: 通过 W3C 浏览器草案 API (document.modelContext) 将网页功能注册为可调用工具，供 AI 智能体直接交互。
+name_zh: "WebMCP 浏览器工具"
+description_zh: >-
+  通过 W3C WebMCP 草案浏览器 API（document.modelContext）把网页功能注册为 AI 智能体可直接调用的工具，让浏览器内智能体搜索、添加条目而无需模拟点击。
 examples_zh:
-  - 使用 webmcp 完成此任务
-  - 帮我将 webmcp 应用到当前项目
+  - "给这个待办事项网页注册添加和列出任务的 WebMCP 工具"
+  - "在 Chrome 里测试 document.modelContext.registerTool 能否被智能体发现"
 ---
 
 # WebMCP

@@ -23,11 +23,12 @@ tags:
 examples:
   - Use yt dlp for this task
   - Help me apply yt dlp to my current project
-name_zh: yt-dlp 下载器
-description_zh: 使用 yt-dlp 从 YouTube 及社交平台下载音视频、播放列表与字幕，支持指定画质、批量归档及提取元数据与封面。
+name_zh: "yt-dlp 媒体下载"
+description_zh: >-
+  基于 yt-dlp 从 YouTube 及上千个站点下载视频和音频，支持格式与画质选择、音频提取、播放列表与频道归档、字幕下载、元数据提取、缩略图嵌入及批量自动化处理。
 examples_zh:
-  - 使用 yt-dlp 完成此任务
-  - 帮我将 yt-dlp 应用到当前项目
+  - "把这条 YouTube 播放列表里的视频都下载成 1080p MP4"
+  - "从这个视频里提取 MP3 音频并嵌入封面图"
 ---
 
 # yt-dlp

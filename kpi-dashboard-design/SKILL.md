@@ -21,11 +21,12 @@ tags:
 examples:
   - Use kpi dashboard design for this task
   - Help me apply kpi dashboard design to my current project
-name_zh: KPI 看板设计
-description_zh: 设计高效的 KPI 指标看板，涵盖指标选取、可视化最佳实践与实时监控，适用于 SaaS 指标、运维监控与留存分析。
+name_zh: "KPI 仪表盘设计"
+description_zh: >-
+  设计有效的 KPI 仪表盘，涵盖指标选择、可视化最佳实践和实时监控模式，覆盖高管 SaaS 指标、运维监控和留存分析，并解决指标口径不一致问题。
 examples_zh:
-  - 使用 KPI 看板设计处理此任务
-  - 帮我将 KPI 看板设计应用到当前项目
+  - "帮我设计一个给管理层看的 SaaS 指标看板，跟踪 MRR、流失率和 LTV/CAC"
+  - "这个看板上的 MRR 和财务口径对不上，帮我排查计算方式并重构布局"
 ---
 
 # KPI Dashboard Design

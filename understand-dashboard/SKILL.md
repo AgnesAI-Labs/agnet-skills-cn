@@ -22,14 +22,12 @@ tags:
 examples:
   - Use understand dashboard for this task
   - Help me apply understand dashboard to my current project
-name_zh: 了解仪表板
+name_zh: "知识图谱仪表板"
 description_zh: >-
-  打开项目知识图的 Understanding-Anything
-  仪表板，并解释如何阅读它：图层、搜索、导游、路径查找器、差异覆盖和导出。当有人说“打开仪表板”、“向我展示此存储库的架构”、“运行/理解仪表板”、“可视化知识图”、“在没有
-  Claude Cod 的情况下查看图”时使用
+  启动 Understand-Anything 知识图谱仪表板并说明如何解读图层、搜索、导览、路径查找、差异叠加和导出等功能，支持在远程机器或端口占用时访问。
 examples_zh:
-  - 使用了解仪表板来执行此任务
-  - 帮助我将理解仪表板应用到我当前的项目中
+  - "打开这个仓库的知识图谱仪表板，我想看看整体架构分层"
+  - "仪表板提示需要访问令牌，帮我把链接和令牌给我"
 ---
 
 # /understand-dashboard: View a Codebase Knowledge Graph

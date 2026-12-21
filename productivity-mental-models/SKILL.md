@@ -20,12 +20,12 @@ tags:
 examples:
   - Use productivity mental models for this task
   - Help me apply productivity mental models to my current project
-name_zh: 生产力心理模型
+name_zh: "生产力思维模型"
 description_zh: >-
-  应用经过验证的思维模型来提高个人和团队的生产力——专注技巧、决策框架和任务管理原则。使用场合：提高个人生产力、更快地做出更好的决策、指导团队养成有效的工作习惯。
+  运用经过验证的思维模型提升个人与团队效率，包括克服知行差距、单任务专注、降低认知切换成本、最重要任务法、五问法和外化等方法。
 examples_zh:
-  - 使用生产力思维模型来完成此任务
-  - 帮助我将生产力思维模型应用到我当前的项目中
+  - "帮我把每天的日程按最重要任务法重新设计一下"
+  - "团队反复出现同一个问题，用五问法帮我做根因分析"
 ---
 
 # Productivity Mental Models

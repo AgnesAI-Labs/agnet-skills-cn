@@ -16,11 +16,12 @@ tags:
 examples:
   - Use landing for this task
   - Help me apply landing to my current project
-name_zh: 3D 落地页生成
-description_zh: 构建具备 3D CSS、GSAP 滚动动效与视差效果的高品质单文件 HTML 落地页，先锁定定位并校验配色与 HTML 输出。
+name_zh: "3D 动效落地页"
+description_zh: >-
+  生成单文件 HTML 落地页，内联 CSS 与 JS，使用 3D CSS、GSAP 滚动动效和视差效果，打造有高级视觉体验的动画页面。
 examples_zh:
-  - 使用 3D 落地页生成完成此任务
-  - 帮我将 3D 落地页生成应用到当前项目
+  - "做一个单文件 HTML 落地页，带 GSAP 滚动视差和 3D 卡片动效"
+  - "给这个产品生成一个高级感的深色风格 HTML 落地页，所有样式内联"
 ---
 
 # Landing — Premium HTML Landing Page Generator

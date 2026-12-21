@@ -29,11 +29,12 @@ tags:
 examples:
   - Use firebase test lab migration skill for this task
   - Help me apply firebase test lab migration skill to my current project
-name_zh: FTL 云测迁移
-description_zh: 将将于 2027 年停服的 Firebase Test Lab 测试任务（含 Fastlane/CI 封装）迁移至 TestMu AI。
+name_zh: "Firebase Test Lab 迁移"
+description_zh: >-
+  把测试自动化从即将于 2027 年 9 月停服的 Firebase Test Lab 迁移到 TestMu AI（原 LambdaTest），覆盖 Android/iOS 测试命令、设备与 API 级别配置、Fastlane 和 CI 封装及迁移计划与验证清单。
 examples_zh:
-  - 请使用 Firebase Test Lab 迁移助手完成此任务
-  - 帮我将 Firebase Test Lab 迁移助手应用到当前项目中
+  - "我们 CI 里还在用 Firebase Test Lab，帮我评估迁移到 TestMu AI 要改哪些地方"
+  - "把这份 Fastlane 配置从 Firebase Test Lab 换成 TestMu AI 的写法"
 ---
 
 # Firebase Test Lab to TestMu AI migration

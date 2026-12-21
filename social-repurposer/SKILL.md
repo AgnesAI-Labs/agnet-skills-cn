@@ -16,11 +16,12 @@ tags:
 examples:
   - Use social repurposer for this task
   - Help me apply social repurposer to my current project
-name_zh: 社媒内容改写
-description_zh: 将博客或文章跨平台改写为Twitter串或领英帖文等，精准匹配各平台格式与调性。
+name_zh: "社媒内容改写"
+description_zh: >-
+  将博客、文章等内容改写为适配各平台的版本，如 Twitter/X 推文串、LinkedIn 帖子、Instagram 配文和 TikTok 脚本，并按平台优化格式、语气和标签。
 examples_zh:
-  - 使用社媒内容改写完成此任务
-  - 帮我将社媒内容改写应用到当前项目中
+  - "把这篇博客文章改写成一条 10 段的 Twitter/X 推文串"
+  - "把这篇文章改写成 LinkedIn 帖子，并给出合适的标签"
 ---
 
 # Social Media Content Repurposer

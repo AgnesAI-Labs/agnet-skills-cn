@@ -21,12 +21,12 @@ tags:
 examples:
   - Use openrlhf training for this task
   - Help me apply openrlhf training to my current project
-name_zh: OpenRLHF训练
+name_zh: "OpenRLHF 强化学习训练"
 description_zh: >-
-  基于Ray+vLLM与ZeRO-3加速的高性能RLHF框架，支持7B-70B+模型的PPO、GRPO、RLOO与DPO训练，速度达DeepSpeedChat两倍。
+  基于 Ray 与 vLLM 加速的高性能 RLHF 训练框架，支持 PPO、GRPO、RLOO、DPO 等算法，适合 7B 到 70B 以上大模型的后训练与分布式 GPU 资源调度。
 examples_zh:
-  - 在这个任务中使用 OpenRLHF 训练
-  - 帮我将 OpenRLHF 训练应用到当前项目中
+  - "用 OpenRLHF 跑一个 7B 模型的 GRPO 训练任务"
+  - "帮我搭建从 SFT 到奖励模型再到 PPO 的完整 RLHF 流程"
 ---
 
 # OpenRLHF - High-Performance RLHF Training

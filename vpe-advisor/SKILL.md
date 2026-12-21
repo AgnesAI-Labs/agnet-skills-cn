@@ -17,11 +17,12 @@ tags:
 examples:
   - Use vpe advisor for this task
   - Help me apply vpe advisor to my current project
-name_zh: 研发VP顾问
-description_zh: 解决交付变慢、研发招聘受阻或团队架构不清问题，分析DORA吞吐量、招聘漏斗并设计工程架构。
+name_zh: "研发 VP 运营顾问"
+description_zh: >-
+  面向创业公司研发副总裁和创始人的工程运营决策助手，用脚本分析 DORA 交付吞吐指标、工程招聘漏斗、团队结构以及生产纪律成熟度，给出诊断和行动建议。
 examples_zh:
-  - 使用研发 VP 顾问完成此任务
-  - 帮我诊断当前项目的研发交付效率与团队架构
+  - "我们交付速度最近变慢了，帮我用 DORA 指标分析瓶颈出在哪里"
+  - "团队 40 人还没有技术经理，用团队结构设计脚本评估现在该不该加管理层"
 ---
 
 # VP of Engineering Advisor

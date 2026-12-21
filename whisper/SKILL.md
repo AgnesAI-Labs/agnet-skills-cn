@@ -22,11 +22,12 @@ tags:
 examples:
   - Use whisper for this task
   - Help me apply whisper to my current project
-name_zh: Whisper 语音识别
-description_zh: OpenAI 通用语音识别模型，提供 6 种尺寸（39M-1550M），支持 99 种语言转录、语种识别与英译。
+name_zh: "Whisper 语音识别"
+description_zh: >-
+  OpenAI 开源的多语言语音识别模型，支持 99 种语言转写、翻译为英文和语种识别，覆盖从 tiny 到 large 六种模型尺寸，适合播客、会议和嘈杂音频转写。
 examples_zh:
-  - 使用 Whisper 完成此任务
-  - 帮我将 Whisper 应用到当前项目中
+  - "用 Whisper 把这期播客转写成带时间戳的文本"
+  - "帮我把这段中文会议录音转成英文并标注语种"
 ---
 
 # Whisper - Robust Speech Recognition

@@ -17,11 +17,12 @@ tags:
 examples:
   - Use distributed tracing for this task
   - Help me apply distributed tracing to my current project
-name_zh: 分布式链路追踪
-description_zh: 使用 Jaeger 与 Tempo 实现分布式链路追踪，定位微服务请求流转与性能瓶颈。
+name_zh: "分布式链路追踪"
+description_zh: >-
+  使用 Jaeger 和 Tempo 实现分布式链路追踪，跨微服务跟踪请求流转、分析延迟和依赖关系、定位性能瓶颈和错误传播路径，并给出采样和上下文传播等最佳实践。
 examples_zh:
-  - 在当前任务中使用分布式链路追踪
-  - 帮我将分布式链路追踪应用到当前项目中
+  - "帮我给微服务接入 Jaeger，追踪订单接口跨服务的延迟瓶颈。"
+  - "我们想把链路追踪数据接到 Tempo，并让日志和 trace ID 关联起来。"
 ---
 
 # Distributed Tracing

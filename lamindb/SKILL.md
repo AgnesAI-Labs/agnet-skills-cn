@@ -16,11 +16,12 @@ tags:
 examples:
   - Use lamindb for this task
   - Help me apply lamindb to my current project
-name_zh: LaminDB 数据湖
-description_zh: 使用 LaminDB 管理生物数据集与模型，支持产物注册、血缘追踪、Schema 校验与本体标注。
+name_zh: "LaminDB 生物数据管理"
+description_zh: >-
+  使用 LaminDB 管理生物数据集和模型，涵盖数据注册、血缘追踪、schema 校验、Bionty 本体注释、查询检索、集合分支与存储集成。
 examples_zh:
-  - 使用 lamindb 完成此任务
-  - 帮我将 lamindb 应用到当前项目中
+  - "用 LaminDB 注册这批单细胞 AnnData 数据，并加上 Bionty 本体注释"
+  - "查询 LaminDB 里所有带标记的产物，追踪某个分析脚本的输入输出血缘"
 ---
 
 # LaminDB

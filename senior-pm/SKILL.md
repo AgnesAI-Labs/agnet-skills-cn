@@ -16,11 +16,12 @@ tags:
 examples:
   - Use senior pm for this task
   - Help me apply senior pm to my current project
-name_zh: 高级项目组合管理
-description_zh: 面向多工作流项目的统筹管理，提供项目计划、进度报告、风险登记册、资源容量分析及高管汇报。
+name_zh: "项目组合管理"
+description_zh: >-
+  面向多工作流项目的项目与组合管理，覆盖计划制定、状态报告、风险登记、资源产能规划和面向管理层的汇报，帮助跟踪项目进展和识别风险。
 examples_zh:
-  - 使用高级项目组合管理完成此任务
-  - 帮我将高级项目组合管理应用到当前项目
+  - "帮我汇总这三个项目的当前进度，生成一份面向管理层的状态报告"
+  - "下季度要启动两个新项目，帮我评估团队产能并列出主要风险"
 ---
 
 # Senior Project Management Expert

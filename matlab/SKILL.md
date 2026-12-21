@@ -15,11 +15,12 @@ tags:
 examples:
   - Use matlab for this task
   - Help me apply matlab to my current project
-name_zh: MATLAB 数值计算
-description_zh: 构建、审查与迁移 MATLAB 或 GNU Octave 数值计算流程，涵盖矩阵、绘图、MAT 文件与 Python 互操作。
+name_zh: "MATLAB 数值计算"
+description_zh: >-
+  编写、审查和迁移 MATLAB 或 GNU Octave 数值计算流程，覆盖数组、表格与时间序列、测试、图形、MAT 文件以及 Python 互操作。
 examples_zh:
-  - 使用 matlab 完成此任务
-  - 帮我将 matlab 应用到当前项目中
+  - "审查这段 MATLAB 代码的数组索引和缺失值处理"
+  - "把项目从 MATLAB R2024a 迁移到 R2026b 并检查工具箱兼容性"
 ---
 
 # MATLAB and GNU Octave

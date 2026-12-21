@@ -23,11 +23,12 @@ tags:
 examples:
   - Use wails for this task
   - Help me apply wails to my current project
-name_zh: Wails 桌面应用
-description_zh: 用 Go 与 Web 前端构建桌面应用的框架，支持通过自动生成的 TypeScript 绑定从 JS 调用 Go 后端方法。
+name_zh: "Wails 桌面应用"
+description_zh: >-
+  用 Go 和任意 Web 前端框架（React、Vue、Svelte）构建轻量桌面应用，界面运行在系统 WebView 中，Go 方法通过自动生成的 TypeScript 绑定供前端调用。
 examples_zh:
-  - 使用 wails 完成此任务
-  - 帮我将 wails 应用到当前项目
+  - "用 Wails 搭一个笔记应用，点击导出时弹出系统原生保存对话框"
+  - "在 Ubuntu 上构建 Wails 应用并交叉编译出 Windows 版本"
 ---
 
 # Wails — Desktop Apps with Go and Web Frontend

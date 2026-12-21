@@ -21,14 +21,12 @@ tags:
 examples:
   - Use tinacms for this task
   - Help me apply tinacms to my current project
-name_zh: tinacms
+name_zh: "TinaCMS 内容管理"
 description_zh: >-
-  TinaCMS 是一款开源无头 CMS，它将内容以 Markdown、MDX 或 JSON 文件形式保存在 Git
-  存储库中，并为编辑者提供可视化编辑界面。当您需要在 Next.js 站点中设置 TinaCMS、在 tina/config.ts
-  中定义集合和字段、使用生成的 GraphQL 客户端查询内容或为博客添加实时可视化编辑时使用
+  TinaCMS 是开源无头 CMS，把内容以 Markdown、MDX 或 JSON 存放在 Git 仓库中并提供可视化编辑界面；技能涵盖在 Next.js 项目中配置 tina/config.ts、定义集合与字段、用生成的 GraphQL 客户端查询内容以及实时可视化编辑。
 examples_zh:
-  - 使用 tinacms 执行此任务
-  - 帮助我将tinacms应用到我当前的项目中
+  - "给现有的 Next.js 博客接入 TinaCMS，并配置文章集合和字段"
+  - "在 TinaCMS 里用 GraphQL 客户端只查询首页需要的教程列表"
 ---
 
 # TinaCMS

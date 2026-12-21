@@ -25,12 +25,12 @@ tags:
 examples:
   - Use clone website for this task
   - Help me apply clone website to my current project
-name_zh: 克隆网站
+name_zh: "网站克隆重建"
 description_zh: >-
-  将现有网站重建为一个干净的新代码库，其外观和行为与原始代码库相似：使用浏览器工具捕获页面、断点、设计标记、资产和交互状态，规划构建，逐节重建，并使用像素差异来对照捕获来证明每个网站。当用户说“克隆此网站”、“重建我的网站”时使用
+  用浏览器工具抓取目标站点的页面、断点、设计 token、素材和交互状态，再在现代技术栈中逐区块重建并用像素对比验证，支持自有或获授权站点，也支持参考式借鉴布局。
 examples_zh:
-  - 使用克隆网站执行此任务
-  - 帮助我将克隆网站应用到我当前的项目中
+  - "把这个我自己的 WordPress 网站克隆重建为 Astro 代码，保证样式一致"
+  - "以这个页面为参考重建一个 Next.js 版本，但不要照搬品牌和内容"
 ---
 
 # Clone Website

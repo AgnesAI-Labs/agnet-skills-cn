@@ -23,11 +23,12 @@ tags:
 examples:
   - Use postman collection generator for this task
   - Help me apply postman collection generator to my current project
-name_zh: Postman 集合生成
-description_zh: 根据自然语言描述或 cURL 命令生成可直接导入的 Postman Collection v2.1 JSON 文件。
+name_zh: "Postman 集合生成"
+description_zh: >-
+  根据自然语言描述的 API 或 cURL 命令，生成可直接导入的 Postman Collection v2.1 JSON，包含请求、分组、环境变量和示例，适合快速为接口搭建可调试的集合。
 examples_zh:
-  - 请使用 Postman 集合生成完成此任务
-  - 帮我将 Postman 集合生成应用到当前项目中
+  - "这是我的一段 cURL 命令，帮我转成 Postman 集合"
+  - "我描述一下这个 REST API 的增删改查接口，帮我生成完整的 Postman 集合"
 ---
 
 # Postman Collection Generator

@@ -20,11 +20,12 @@ tags:
 examples:
   - Use experiment tracking swanlab for this task
   - Help me apply experiment tracking swanlab to my current project
-name_zh: SwanLab实验追踪
-description_zh: 提供SwanLab实验追踪指导，适用于开源运行记录、本地或自托管看板以及ML工作流中的轻量级多媒体日志记录。
+name_zh: "SwanLab 实验追踪"
+description_zh: >-
+  使用开源实验追踪工具 SwanLab 记录机器学习实验的指标、配置和媒体，支持本地或自托管仪表板，并与 PyTorch、Transformers、PyTorch Lightning 集成。
 examples_zh:
-  - 在这个任务中使用 SwanLab 实验追踪
-  - 帮我将 SwanLab 实验追踪应用到当前项目中
+  - "用 SwanLab 记录这次 PyTorch 训练的 loss 和图像输出"
+  - "在本地启动 SwanLab 仪表板并比较几组超参数实验"
 ---
 
 # SwanLab: Open-Source Experiment Tracking

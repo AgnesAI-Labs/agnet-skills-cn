@@ -24,11 +24,12 @@ tags:
 examples:
   - Use neovim for this task
   - Help me apply neovim to my current project
-name_zh: Neovim 编辑器
-description_zh: 基于 Lua 配置的终端文本编辑器，涵盖 init.lua 编写、内置 LSP、Treesitter、插件管理及无头脚本运行。
+name_zh: "Neovim 编辑器"
+description_zh: >-
+  终端文本编辑器，使用 Lua 配置，内置 LSP 客户端、Treesitter 解析和 vim.pack 插件管理，可安装、编写 init.lua、配置语言服务器、保存时格式化，也能无头模式执行脚本化编辑。
 examples_zh:
-  - 使用 Neovim 处理此任务
-  - 帮我将 Neovim 应用到当前项目中
+  - "帮我把 Neovim 的 init.lua 配好 Python 的 LSP 和保存自动格式化"
+  - "用 nvim --headless 批量重命名一个目录里的类名"
 ---
 
 # Neovim — Lua-configured terminal editor with built-in LSP

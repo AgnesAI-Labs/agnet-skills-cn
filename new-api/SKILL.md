@@ -22,11 +22,12 @@ tags:
 examples:
   - Use new api for this task
   - Help me apply new api to my current project
-name_zh: New API 网关
-description_zh: 自托管 AI 网关，将多家大模型整合为统一 OpenAI 兼容端点，提供渠道、API Key、配额与日志控制台。
+name_zh: "New API 大模型网关"
+description_zh: >-
+  自托管的大模型 API 网关，将 OpenAI、Anthropic、Gemini 等多家上游渠道统一到一个 OpenAI 兼容端点，带网页控制台管理渠道、密钥、配额、分组和用量日志，支持故障切换。
 examples_zh:
-  - 使用 New API 处理此任务
-  - 帮我将 New API 应用到当前项目中
+  - "部署一个 New API 网关，把 OpenAI 和 DeepSeek 渠道配好并给团队发各自的密钥"
+  - "给 New API 里的某个 API Key 设置每月额度上限和渠道重试"
 ---
 
 # New API — a self-hosted gateway for your LLM providers

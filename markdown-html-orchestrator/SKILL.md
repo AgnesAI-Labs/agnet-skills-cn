@@ -20,11 +20,12 @@ tags:
 examples:
   - Use markdown html orchestrator for this task
   - Help me apply markdown html orchestrator to my current project
-name_zh: MD转HTML路由
-description_zh: 识别 Markdown 文档类型并路由至文档、代码评审或幻灯片模板，生成单文件交互式 HTML。
+name_zh: "Markdown 转 HTML 编排"
+description_zh: >-
+  把 Markdown 文件转成单文件交互式 HTML 页面，先用分类脚本判定是文档、代码评审还是幻灯片，再路由到对应的转换子技能。
 examples_zh:
-  - 使用 MD 转 HTML 路由处理此任务
-  - 帮我将 MD 转 HTML 路由应用到当前项目中
+  - "把这份设计文档转成单文件交互式 HTML 页面"
+  - "这份代码评审 Markdown 适合转成网页还是幻灯片"
 ---
 
 # Markdown → HTML — Domain Orchestrator

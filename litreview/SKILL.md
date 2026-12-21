@@ -16,13 +16,12 @@ tags:
 examples:
   - Use litreview for this task
   - Help me apply litreview to my current project
-name_zh: 学术文献综述
+name_zh: "学术文献综述"
 description_zh: >-
-  用于启动文献综述项目，推荐 PICO/SPIDER 检索框架、检索 PubMed 与 OpenAlex 并输出 .docx
-  文献综述指南；单篇检索可直接查询。
+  在开始文献综述或基于文献的研究项目时使用：用 PICO、SPIDER 等框架规划检索，通过免费 API 查询 PubMed 和 OpenAlex，并生成一份 docx 入门指南，帮助快速熟悉陌生领域。
 examples_zh:
-  - 使用学术文献综述完成此任务
-  - 帮我将学术文献综述应用到当前项目
+  - "我要入门研究老年痴呆的早期筛查，帮我规划检索框架并生成一份入门指南"
+  - "用 PICO 框架帮我把这个研究问题拆成 PubMed 检索式，再查一下 OpenAlex"
 ---
 
 # Litreview — Academic Literature Orientation

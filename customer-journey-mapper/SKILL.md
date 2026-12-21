@@ -19,11 +19,12 @@ tags:
 examples:
   - Use customer journey mapper for this task
   - Help me apply customer journey mapper to my current project
-name_zh: 客户旅程绘制
-description_zh: 绘制从首次触达到忠诚推荐的全生命周期旅程图，输出含触点、痛点与 Mermaid 图表的分析文档。
+name_zh: "客户旅程地图绘制"
+description_zh: >-
+  梳理从首次接触到成为忠实拥护者的完整客户旅程，生成包含各阶段、触点、情绪、痛点、机会、Mermaid 图和指标的 customer-journey.md，用于体验优化、入职流程设计和流失风险识别。
 examples_zh:
-  - 使用客户旅程绘制完成此任务
-  - 帮我将客户旅程绘制应用到当前项目
+  - "帮我给这款 SaaS 产品画一份从认知到续费的完整客户旅程地图"
+  - "梳理新用户注册引导流程的触点，找出可能流失的环节"
 ---
 
 # Customer Journey Mapper
