@@ -16,7 +16,7 @@ tags:
 examples:
   - Use conference on lifelong learning agents for this task
   - Help me apply conference on lifelong learning agents to my current project
-name_zh: "CoLLAs 终身学习智能体会议匹配"
+name_zh: "CoLLAs 会议匹配"
 description_zh: "判断持续学习、终身智能体、适应、迁移、记忆与非平稳学习论文是否适合投 Conference on Lifelong Learning Agents（CoLLAs），强调跨时间、跨任务和分布偏移的评测证据；覆盖会议契合、框架、投稿周期与桌拒风险。"
 examples_zh:
   - "我做持续学习抗遗忘方法的论文适合投 CoLLAs 吗？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use research and development management for this task
   - Help me apply research and development management to my current project
-name_zh: "研究与发展管理期刊匹配"
+name_zh: "《研究与发展管理》期刊匹配"
 description_zh: "对接《研究与发展管理》（复旦大学主办的研发与创新管理双月刊）：判断稿件是否契合企业研发、开放式创新、知识管理、创新网络、产学研合作、技术转移或数字化研发等方向，并说明 200 字以上中文摘要、当页脚注、5000 字篇幅和三审三校等要求。"
 examples_zh:
   - "这篇企业开放式创新的稿子适不适合投《研究与发展管理》？"

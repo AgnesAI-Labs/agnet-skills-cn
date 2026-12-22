@@ -14,7 +14,7 @@ tags:
 examples:
   - Use humrel submission for this task
   - Help me apply humrel submission to my current project
-name_zh: "Human Relations 投稿检查"
+name_zh: "《Human Relations》投稿检查"
 description_zh: "通过 ScholarOne 提交 Human Relations 前的最终核对：匿名化、13000 词篇幅上限、SAGE Harvard 引注格式、摘要与关键词，以及 AI 使用和数据透明度声明；只做检查，不撰写内容。"
 examples_zh:
   - "明天要在 ScholarOne 投 Human Relations，帮我检查 13000 词上限、匿名化和 SAGE Harvard 格式"

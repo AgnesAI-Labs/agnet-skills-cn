@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jue topic selection for this task
   - Help me apply jue topic selection to my current project
-name_zh: "城市经济学杂志选题定位"
-description_zh: "判断一个研究问题是否真正具有空间性并属于《城市经济学杂志》（JUE），还是只用地理数据的劳动或公共经济学论文；同时厘清与 RSUE、Journal of Regional Science、JEG、JPubE 的边界和 JUE: Insights 的选择。"
+name_zh: "《Journal of Urban Economics》选题定位"
+description_zh: "判断一个研究问题是否真正具有空间性并属于《Journal of Urban Economics》（JUE），还是只用地理数据的劳动或公共经济学论文；同时厘清与 RSUE、Journal of Regional Science、JEG、JPubE 的边界和 JUE: Insights 的选择。"
 examples_zh:
   - "我的题目只是用了城市层面的数据，算不算 JUE 意义上的空间经济学问题"
   - "这篇稿子该投 JUE、RSUE 还是 Journal of Regional Science"

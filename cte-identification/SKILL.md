@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cte identification for this task
   - Help me apply cte identification to my current project
-name_zh: "财贸经济因果识别"
+name_zh: "《财贸经济》因果识别"
 description_zh: "当实证识别成为《财贸经济》稿件的瓶颈时，强化财税、金融、贸易政策冲击的准实验设计：DID（含交错与连续处理）、RDD、IV、双重机器学习 DML、合成控制与 OLS 的优先级排序，并专项压力测试政策内生、反向因果和预期效应等财经数据常见问题。"
 examples_zh:
   - "我的《财贸经济》稿件只有 OLS 加控制变量，怎么用增值税留抵退税的分批推行构造 DID？"

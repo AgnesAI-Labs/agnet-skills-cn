@@ -15,7 +15,7 @@ tags:
 examples:
   - Use anmath scope fit for this task
   - Help me apply anmath scope fit to my current project
-name_zh: "数学年刊期刊匹配"
+name_zh: "《Annals of Mathematics》期刊匹配"
 description_zh: "在投入框架写作或投稿前，判断纯数学结果是否越过 Annals of Mathematics 的重要性与原创性门槛并属于该刊范围；只评估匹配度与意义，不负责判断证明是否正确。"
 examples_zh:
   - "我这个结果够不够 Annals of Mathematics 的级别，还是投子领域顶刊更现实"

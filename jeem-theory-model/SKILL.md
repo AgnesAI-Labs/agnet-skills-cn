@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jeem theory model for this task
   - Help me apply jeem theory model to my current project
-name_zh: "环境经济学与管理杂志理论模型"
+name_zh: "《Journal of Environmental Economics and Management》理论模型"
 description_zh: "让 JEEM 稿件中的污染控制或动态资源模型真正干活：给出可检验的比较静态、把简化式估计转成福利或最优政策表达式，或揭示泄漏、规避与动态调整等机制。"
 examples_zh:
   - "审稿人问模型有什么用，帮我强化渔业动态模型的比较静态和福利含义"

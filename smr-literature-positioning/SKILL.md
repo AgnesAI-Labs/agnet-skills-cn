@@ -15,7 +15,7 @@ tags:
 examples:
   - Use smr literature positioning for this task
   - Help me apply smr literature positioning to my current project
-name_zh: "SMR 文献定位"
+name_zh: "《Sociological Methods & Research》文献定位"
 description_zh: "将 SMR 稿件放到方法学文献中定位，覆盖社会学、统计学、计量经济学、心理测量与计算社会科学，厘清最接近的既有方法与贡献差异，避免遗漏前人推导或误引邻近学科期刊。"
 examples_zh:
   - "帮我按方法文献给这篇 SMR 投稿梳理一篇小的方法定位综述"

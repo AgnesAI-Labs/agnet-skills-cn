@@ -13,8 +13,8 @@ tags:
 examples:
   - Use the bmj for this task
   - Help me apply the bmj to my current project
-name_zh: "BMJ 期刊匹配"
-description_zh: "判断临床医学或循证医学稿件是否适合投《英国医学杂志》（The BMJ）：强调以患者为中心、方法透明、开放数据和患者参与，覆盖临床研究、卫生政策与研究诚信等主题，评估契合度与报告规范。"
+name_zh: "《The BMJ》期刊匹配"
+description_zh: "判断临床医学或循证医学稿件是否适合投《The BMJ》：强调以患者为中心、方法透明、开放数据和患者参与，覆盖临床研究、卫生政策与研究诚信等主题，评估契合度与报告规范。"
 examples_zh:
   - "这篇临床研究适合投 The BMJ 吗，它的患者参与和研究透明度够不够"
   - "按 BMJ 的开放数据和报告规范帮我评估这篇循证医学稿件"

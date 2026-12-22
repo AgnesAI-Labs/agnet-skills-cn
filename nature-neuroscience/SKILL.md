@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature neuroscience for this task
   - Help me apply nature neuroscience to my current project
-name_zh: "《自然·神经科学》期刊匹配"
+name_zh: "《Nature Neuroscience》期刊匹配"
 description_zh: "神经科学稿件是否适合投 Nature Neuroscience：要求从分子、突触到环路、系统和行为层面带来概念推进，结论不能局限于模式动物、脑区或技术细分，并体现 Nature 系严格的编辑初筛。"
 examples_zh:
   - "我的小鼠突触研究意义只限于本领域，投 Nature Neuroscience 合适吗？"

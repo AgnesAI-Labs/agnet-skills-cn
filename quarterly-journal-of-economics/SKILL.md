@@ -15,8 +15,8 @@ tags:
 examples:
   - Use quarterly journal of economics for this task
   - Help me apply quarterly journal of economics to my current project
-name_zh: "QJE 经济学季刊期刊匹配"
-description_zh: "判断经济学稿件是否适合投《经济学季刊》（QJE）：梳理这本哈佛编辑的 top-5 广义期刊的定位与偏好、贡献框定方式、方法证据门槛和写作体例，并提示官方投稿复核要点与直接拒稿风险。用于选刊、改投重定位和投稿前的整体匹配评估。"
+name_zh: "《Quarterly Journal of Economics》期刊匹配"
+description_zh: "判断经济学稿件是否适合投《Quarterly Journal of Economics》（QJE）：梳理这本哈佛编辑的 top-5 广义期刊的定位与偏好、贡献框定方式、方法证据门槛和写作体例，并提示官方投稿复核要点与直接拒稿风险。用于选刊、改投重定位和投稿前的整体匹配评估。"
 examples_zh:
   - "这篇经济学稿件适不适合投 Quarterly Journal of Economics？帮我做整体匹配评估"
   - "从 QJE 的定位看，我这个选题应该怎么改框架再投？"

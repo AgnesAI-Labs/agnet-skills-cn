@@ -16,7 +16,7 @@ tags:
 examples:
   - Use nature reviews drug discovery for this task
   - Help me apply nature reviews drug discovery to my current project
-name_zh: "《自然综述·药物发现》期刊匹配"
+name_zh: "《Nature Reviews Drug Discovery》期刊匹配"
 description_zh: "药物发现综述与分析稿件能否投 Nature Reviews Drug Discovery：该刊以编辑约稿为主、不发原创研究，看重对治疗领域、靶点类别或研发范式的权威综合，整合机制、临床证据、管线与监管背景。"
 examples_zh:
   - "我的小分子靶点综述适合投 Nature Reviews Drug Discovery 吗？"

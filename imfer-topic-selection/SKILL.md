@@ -15,7 +15,7 @@ tags:
 examples:
   - Use imfer topic selection for this task
   - Help me apply imfer topic selection to my current project
-name_zh: "IMF Economic Review 选题定位"
+name_zh: "《IMF Economic Review》选题定位"
 description_zh: "判断一个问题是否适合投 IMF Economic Review：要求国际宏观金融问题兼具真实政策相关性和 IMF 项目或全球机构受众，能在汇率资本流动、全球失衡、主权债务、危机传染等主题上说出政策意义。"
 examples_zh:
   - "我的研究是干净的国别实证，但不确定够不够投 IMF Economic Review，帮我评估选题"

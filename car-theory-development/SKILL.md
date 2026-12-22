@@ -15,7 +15,7 @@ tags:
 examples:
   - Use car theory development for this task
   - Help me apply car theory development to my current project
-name_zh: "当代会计研究理论构建"
+name_zh: "《Contemporary Accounting Research》理论构建"
 description_zh: "为 Contemporary Accounting Research 稿件构建概念引擎，依据档案、实验、分析或定性传统发展经济/行为机制、预测假设或形式模型，避免没有机制的相关性陈述。"
 examples_zh:
   - "我的 CAR 档案研究只有关联没有机制，帮我构建理论预测"

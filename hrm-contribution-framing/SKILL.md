@@ -15,7 +15,7 @@ tags:
 examples:
   - Use hrm contribution framing for this task
   - Help me apply hrm contribution framing to my current project
-name_zh: "人力资源管理贡献凝练"
+name_zh: "《Human Resource Management》贡献凝练"
 description_zh: "为 Wiley 期刊 Human Resource Management 稿件打磨一句话核心主张，同时呈现该刊要求的双重贡献：学术推进与对劳动力政策或 HRM 实践的明确启示，适用于理论贡献清晰但实践意义缺位或反之的情形；不负责搭建理论。"
 examples_zh:
   - "我的 HRM 稿子审稿人说学术贡献有了但实践意义太虚，帮我重写贡献陈述"

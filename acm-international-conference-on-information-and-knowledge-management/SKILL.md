@@ -18,7 +18,7 @@ tags:
 examples:
   - Use acm international conference on information and knowledge management for this task
   - Help me apply acm international conference on information and knowledge management to my current project
-name_zh: "ACM CIKM 信息与知识管理会议匹配"
+name_zh: "ACM CIKM 会议匹配"
 description_zh: "位于信息检索、数据与知识边界的论文（知识管理、数据库、数据挖掘、知识图谱）投 ACM CIKM 是否合适？技能给出贡献定位、实用评估的证据标准、投稿周期检查、审稿回复与桌拒风险分析。"
 examples_zh:
   - "我这篇结合知识图谱的检索增强论文适合投 CIKM 吗？"

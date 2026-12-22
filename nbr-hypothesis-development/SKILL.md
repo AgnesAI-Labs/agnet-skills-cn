@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nbr hypothesis development for this task
   - Help me apply nbr hypothesis development to my current project
-name_zh: "南开管理评论假设推演"
+name_zh: "《南开管理评论》假设推演"
 description_zh: "推演《南开管理评论》稿件的假设：每条假设都要讲清可命名的理论机制，主效应、中介、调节和被调节的中介各有推演要求，并核对假设集与引言所用理论是否一致。"
 examples_zh:
   - "我的假设只写了 X 与 Y 正相关，按《南开管理评论》要求怎么补机制链？"

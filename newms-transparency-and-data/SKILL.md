@@ -15,8 +15,8 @@ tags:
 examples:
   - Use newms transparency and data for this task
   - Help me apply newms transparency and data to my current project
-name_zh: "新媒体与社会研究伦理与数据"
-description_zh: "处理《新媒体与社会》（New Media & Society）稿件的科研伦理、透明度与数据共享：知情同意与匿名化、抓取平台数据时的使用条款与公私界限、质性分析的透明记录以及量化数据与代码的共享方式。帮助把伦理与文档做到位，又不过度拔高复制要求。"
+name_zh: "《New Media & Society》研究伦理与数据"
+description_zh: "处理《New Media & Society》稿件的科研伦理、透明度与数据共享：知情同意与匿名化、抓取平台数据时的使用条款与公私界限、质性分析的透明记录以及量化数据与代码的共享方式。帮助把伦理与文档做到位，又不过度拔高复制要求。"
 examples_zh:
   - "我抓取了平台公开帖子，NM&S 会怎么看待同意和使用条款问题？"
   - "帮我按 New Media & Society 的要求整理匿名化说明和数据可用性声明"

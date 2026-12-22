@@ -14,7 +14,7 @@ tags:
 examples:
   - Use anmath submission for this task
   - Help me apply anmath submission to my current project
-name_zh: "数学年刊投稿检查"
+name_zh: "《Annals of Mathematics》投稿检查"
 description_zh: "对 Annals of Mathematics 稿件做提交前检查：AMS-LaTeX 编译、定理环境、摘要与 MSC 分类、参考文献、arXiv、图形以及投稿系统流程和所需元数据。"
 examples_zh:
   - "明天要投 Annals of Mathematics，帮我检查 LaTeX 编译、定理环境和 MSC 分类是否齐全"

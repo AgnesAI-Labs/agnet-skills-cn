@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jmsc notation style for this task
   - Help me apply jmsc notation style to my current project
-name_zh: "管理科学学报记号与文风"
+name_zh: "《管理科学学报》记号与文风"
 description_zh: "统一《管理科学学报》稿件的记号并收紧数学表述：一个符号只表示一个含义，假设集中显式列出，定理和命题在正文严谨陈述而把完整证明移到附录，保持正文可读。"
 examples_zh:
   - "全文记号乱套了，同一个量出现两种符号，帮我统一并整理一份符号表"

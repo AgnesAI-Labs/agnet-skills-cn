@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of power sources for this task
   - Help me apply journal of power sources to my current project
-name_zh: "电源杂志期刊匹配"
+name_zh: "《Journal of Power Sources》期刊匹配"
 description_zh: "判断电化学电源器件稿件是否适合 Journal of Power Sources，聚焦电池、燃料电池与超级电容器的器件与电化学层面，要求围绕电极、电解质、界面或电芯结构解释容量、倍率、寿命等表现，并提示与材料类期刊的分流。"
 examples_zh:
   - "这篇锂离子电池热失控诊断的稿子适合投 Journal of Power Sources 吗？"

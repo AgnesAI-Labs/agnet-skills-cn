@@ -15,8 +15,8 @@ tags:
 examples:
   - Use spq data and transparency for this task
   - Help me apply spq data and transparency to my current project
-name_zh: "SPQ 数据与透明度"
-description_zh: "准备《社会心理学季刊》（SPQ）的数据、材料和透明度安排：该刊鼓励但不强制共享，是否公开分享不影响录用，遵循 ASA 数据共享规范和伦理准则，分别处理定量与定性材料的保密与匿名。"
+name_zh: "《Social Psychology Quarterly》数据与透明度"
+description_zh: "准备《Social Psychology Quarterly》（SPQ）的数据、材料和透明度安排：该刊鼓励但不强制共享，是否公开分享不影响录用，遵循 ASA 数据共享规范和伦理准则，分别处理定量与定性材料的保密与匿名。"
 examples_zh:
   - "SPQ 不强制公开数据，帮我写一份合适的数据与材料可用性声明"
   - "帮我检查定性访谈材料的匿名和保密安排是否符合 SPQ 透明度要求"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jet writing style for this task
   - Help me apply jet writing style to my current project
-name_zh: "经济理论杂志写作风格"
-description_zh: "按《经济理论杂志》的 Elsevier elsarticle 定理—证明体例写稿：定义、假设、命题、引理、定理、推论、证明环境，记号规范，摘要中列全参考文献，250 词摘要与 1–7 个关键词。"
+name_zh: "《Journal of Economic Theory》写作风格"
+description_zh: "按《Journal of Economic Theory》的 Elsevier elsarticle 定理—证明体例写稿：定义、假设、命题、引理、定理、推论、证明环境，记号规范，摘要中列全参考文献，250 词摘要与 1–7 个关键词。"
 examples_zh:
   - "帮我把工作论文改成 JET 的 elsarticle 定理—证明格式"
   - "帮我统一 JET 稿件的符号体系并检查定理环境的写法"

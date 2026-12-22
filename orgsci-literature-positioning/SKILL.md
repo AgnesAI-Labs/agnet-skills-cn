@@ -15,7 +15,7 @@ tags:
 examples:
   - Use orgsci literature positioning for this task
   - Help me apply orgsci literature positioning to my current project
-name_zh: "组织科学文献定位"
+name_zh: "《Organization Science》文献定位"
 description_zh: "把 Organization Science 稿件放进组织理论研究脉络：从“填补空白”转向问题化，挑战现有文献的隐含假设并说明研究如何修正它，同时整合组织理论、战略、社会学、经济学与心理学等跨学科对话。适合引言被指“没人研究过 X”或审稿人说定位不准时重构文献部分。"
 examples_zh:
   - "我的引言只是在填补空白，帮我按 Organization Science 的标准做问题化定位"

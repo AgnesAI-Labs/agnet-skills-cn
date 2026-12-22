@@ -16,7 +16,7 @@ tags:
 examples:
   - Use china sport science and technology for this task
   - Help me apply china sport science and technology to my current project
-name_zh: "中国体育科技期刊定位"
+name_zh: "《中国体育科技》期刊定位"
 description_zh: "判断应用或竞技体育科学稿件是否适合《中国体育科技》：该刊由国家体育总局体育科学研究所主办，偏竞技体育、训练实战、选材、体能与技战术分析、负荷监控和反兴奋剂，要求面向训练备战真问题的可落地证据，并给出定位与投稿复核建议。"
 examples_zh:
   - "这篇运动员训练负荷监控研究适合投《中国体育科技》吗？"

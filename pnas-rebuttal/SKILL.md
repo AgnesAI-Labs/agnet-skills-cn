@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas rebuttal for this task
   - Help me apply pnas rebuttal to my current project
-name_zh: "PNAS 审稿回复"
+name_zh: "《Proceedings of the National Academy of Sciences》审稿回复"
 description_zh: "PNAS 审稿意见到达后，梳理决定、排定补做实验的优先级，并起草尊重、以证据为先且坦诚交代局限的逐条回复，应在正文实际修改后再写。"
 examples_zh:
   - "PNAS 审稿意见回来了，帮我制定回复策略并排一下该补哪些实验"

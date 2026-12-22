@@ -13,8 +13,8 @@ tags:
 examples:
   - Use pnas for this task
   - Help me apply pnas to my current project
-name_zh: "PNAS 期刊概况与投稿策略"
-description_zh: "评估多学科稿件是否适合投《美国科学院院刊》（PNAS）：覆盖期刊定位、贡献框定、方法与证据门槛、社内写作风格、官方投稿复核以及直接拒稿的常见判断依据。"
+name_zh: "《Proceedings of the National Academy of Sciences》期刊概况与投稿策略"
+description_zh: "评估多学科稿件是否适合投《Proceedings of the National Academy of Sciences》（PNAS）：覆盖期刊定位、贡献框定、方法与证据门槛、社内写作风格、官方投稿复核以及直接拒稿的常见判断依据。"
 examples_zh:
   - "我这篇跨学科研究够不够 PNAS 的广泛意义门槛？"
   - "投 PNAS 前帮我按官方要求过一遍投稿检查和桌拒风险"

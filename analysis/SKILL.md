@@ -13,7 +13,7 @@ tags:
 examples:
   - Use analysis for this task
   - Help me apply analysis to my current project
-name_zh: "分析哲学期刊匹配"
+name_zh: "《Analysis》期刊匹配"
 description_zh: "瞄准牛津大学出版社的 Analysis 时，看短小聚焦的哲学论文是否合适；该刊只发数页长的单点论证、反例与回复，技能涵盖论证严谨门槛、简明体例、双盲规范与桌拒判断。"
 examples_zh:
   - "我写了一个针对某篇论文的反例，这个篇幅和形式适合投 Analysis 吗"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use asq writing style for this task
   - Help me apply asq writing style to my current project
-name_zh: "行政科学季刊写作规范"
+name_zh: "《Administrative Science Quarterly》写作规范"
 description_zh: "打磨 Administrative Science Quarterly 全文行文与叙事风格，塑造声音、结构和 ASQ 著称的故事性，让过程研究摆脱呆板方差语言，同时不改动理论与分析。"
 examples_zh:
   - "我的 ASQ 论文写得像实验报告，帮我改出叙事张力"

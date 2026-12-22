@@ -17,7 +17,7 @@ tags:
 examples:
   - Use monthly notices of the royal astronomical society for this task
   - Help me apply monthly notices of the royal astronomical society to my current project
-name_zh: "MNRAS 期刊匹配"
+name_zh: "《Monthly Notices of the Royal Astronomical Society》期刊匹配"
 description_zh: "判断天文学稿件是否适合投牛津大学出版社代表皇家天文学会出版的 Monthly Notices of the Royal Astronomical Society（MNRAS）：该刊是覆盖观测、理论与计算的全领域档案型期刊，看重完整性、方法严谨性和误差刻画，而非叙事新颖性。"
 examples_zh:
   - "我这篇星系巡天观测论文投 MNRAS 还是 ApJ 更合适？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use humrel literature positioning for this task
   - Help me apply humrel literature positioning to my current project
-name_zh: "Human Relations 文献定位"
+name_zh: "《Human Relations》文献定位"
 description_zh: "为 Human Relations 稿件在相关学术对话与相邻期刊（Organization Studies、JMS、AMJ、Work, Employment and Society）之间确立贡献，把文献综述改写成有论证、能引出研究空缺的对话式定位；不负责发展理论或分析。"
 examples_zh:
   - "我的 Human Relations 稿件文献部分像带注释的书目，帮我重写成能立住贡献的对话"

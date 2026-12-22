@@ -15,7 +15,7 @@ tags:
 examples:
   - Use fcr figures and tables for this task
   - Help me apply fcr figures and tables to my current project
-name_zh: "大田作物研究图表制作"
+name_zh: "《Field Crops Research》图表制作"
 description_zh: "为 FCR 稿件设计自包含、定量完整且具农学信息量的图表：产量与响应曲线、AMMI/GGE 双标图、观测与模拟对比图、天气与物候序列，并注明单位、误差（SED/LSD）和样本结构。"
 examples_zh:
   - "帮我画一张 FCR 认可的 AMMI 双标图，标清 SED 和单位"

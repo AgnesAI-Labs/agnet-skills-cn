@@ -15,7 +15,7 @@ tags:
 examples:
   - Use astrophysical journal letters for this task
   - Help me apply astrophysical journal letters to my current project
-name_zh: "ApJL 期刊匹配"
+name_zh: "《The Astrophysical Journal Letters》期刊匹配"
 description_zh: "判断天体物理稿件是否适合 The Astrophysical Journal Letters 这一 AAS 快速短格式高影响期刊，涵盖时效性与重要性要求、框架塑造、方法证据门槛、期刊风格与桌拒风险。"
 examples_zh:
   - "我这个新瞬变源的发现适合投 ApJL 吗？"

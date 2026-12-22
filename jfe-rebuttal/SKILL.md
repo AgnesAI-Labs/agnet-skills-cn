@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jfe rebuttal for this task
   - Help me apply jfe rebuttal to my current project
-name_zh: "JFE 金融经济学杂志审稿回复"
-description_zh: "收到《金融经济学杂志》（JFE）修回后起草回复信、逐点答复和修订记录。该刊往往经历多轮审稿，回复信几乎和论文一样被细读，要求每条意见都认真回应、该补的分析真的补上。"
+name_zh: "《Journal of Financial Economics》审稿回复"
+description_zh: "收到《Journal of Financial Economics》（JFE）修回后起草回复信、逐点答复和修订记录。该刊往往经历多轮审稿，回复信几乎和论文一样被细读，要求每条意见都认真回应、该补的分析真的补上。"
 examples_zh:
   - "刚拿到 JFE 的 R&R，审稿人提了六条意见，帮我起草逐条回复信"
   - "两位审稿人的要求互相矛盾，回复信里怎么处理并请编辑裁决？"

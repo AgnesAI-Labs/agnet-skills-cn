@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aeja replication package for this task
   - Help me apply aeja replication package to my current project
-name_zh: "AEJ 应用经济学复现包"
+name_zh: "《American Economic Journal: Applied Economics》复现包"
 description_zh: "为 AEJ: Applied 稿件整理数据与代码复现包以满足 AEA 数据与代码可用性政策及 AEA 数据编辑的出版前可复现检查：搭建 openICPSR 仓库与 README，并规划受限数据的存放方式。"
 examples_zh:
   - "AEJ Applied 录用了，帮我按 AEA 数据编辑要求准备 openICPSR 复现包和 README"

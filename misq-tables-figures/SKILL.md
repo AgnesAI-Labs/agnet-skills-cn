@@ -15,7 +15,7 @@ tags:
 examples:
   - Use misq tables figures for this task
   - Help me apply misq tables figures to my current project
-name_zh: "MISQ 表格图表"
+name_zh: "《MIS Quarterly》表格图表"
 description_zh: "设计 MISQ 稿件的图表：行为研究放测量/相关表与结构模型表，信息经济学放回归与稳健性表，设计科学放产物架构与评估结果，质性研究用 Gioia 式数据结构；注意 MISQ 页数上限把图表计入其中，属于贡献和评估定稿后的后期打磨。"
 examples_zh:
   - "MISQ 的页数把表格都算进去了，帮我把这篇行为研究的图表精简合并到限制内"

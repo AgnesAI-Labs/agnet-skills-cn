@@ -15,7 +15,7 @@ tags:
 examples:
   - Use global biogeochemical cycles for this task
   - Help me apply global biogeochemical cycles to my current project
-name_zh: "全球生物地球化学循环期刊匹配"
+name_zh: "《Global Biogeochemical Cycles》期刊匹配"
 description_zh: "以碳、营养元素循环的系统尺度定量进展为标尺，判断稿件是否适合 AGU 的 Global Biogeochemical Cycles，考察通量、收支与反馈的证据强度，以及 FAIR 数据存档、写作体例和投稿核查要求。"
 examples_zh:
   - "我的海洋碳通量收支研究适合投 Global Biogeochemical Cycles 吗？"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use psychrev writing style for this task
   - Help me apply psychrev writing style to my current project
-name_zh: "心理学评论写作风格"
-description_zh: "把《心理学评论》（Psychological Review）稿件打磨成 APA 风格的理论论文语体：机制优先的论述、清晰的模型术语，避免实证报告式表述。属于后期润色，不构建理论，也不推导预测。"
+name_zh: "《Psychological Review》写作风格"
+description_zh: "把《Psychological Review》稿件打磨成 APA 风格的理论论文语体：机制优先的论述、清晰的模型术语，避免实证报告式表述。属于后期润色，不构建理论，也不推导预测。"
 examples_zh:
   - "帮我把这篇 Psychological Review 稿件改成机制优先的理论语体，去掉实证报告式开头"
   - "按《心理学评论》的 APA 体例润色这篇理论文章，并统一模型术语"

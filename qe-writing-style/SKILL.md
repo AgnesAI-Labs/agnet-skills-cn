@@ -14,8 +14,8 @@ tags:
 examples:
   - Use qe writing style for this task
   - Help me apply qe writing style to my current project
-name_zh: "QE 定量经济学写作规范"
-description_zh: "打磨《定量经济学》（QE）稿件的摘要、引言和行文，让定量方法背后的经济问题与收益能被 Econometric Society 的广义读者读懂；遵循该刊不用星号、报告标准误和覆盖集、摘要不超过 150 词等体例。只改表达，不动结果和估计。"
+name_zh: "《Quantitative Economics》写作规范"
+description_zh: "打磨《Quantitative Economics》（QE）稿件的摘要、引言和行文，让定量方法背后的经济问题与收益能被 Econometric Society 的广义读者读懂；遵循该刊不用星号、报告标准误和覆盖集、摘要不超过 150 词等体例。只改表达，不动结果和估计。"
 examples_zh:
   - "帮我把 QE 论文的引言改到第一页就能看出经济问题，而不是先讲估计量"
   - "QE 摘要不超过 150 词，帮我重写并去掉星号表述"

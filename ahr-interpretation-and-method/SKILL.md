@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ahr interpretation and method for this task
   - Help me apply ahr interpretation and method to my current project
-name_zh: "美国历史评论解释与方法"
-description_zh: "选择并辩护《美国历史评论》（AHR）稿件的解释取向：社会史、文化史、思想史、政治史、经济史、跨国史、全球史、微观史或知识史等，说明分析尺度与证据支持的解读方式，不强行套用单一方法模板。"
+name_zh: "《The American Historical Review》解释与方法"
+description_zh: "选择并辩护《The American Historical Review》（AHR）稿件的解释取向：社会史、文化史、思想史、政治史、经济史、跨国史、全球史、微观史或知识史等，说明分析尺度与证据支持的解读方式，不强行套用单一方法模板。"
 examples_zh:
   - "该用微观史还是全球史尺度写这个题目，AHR 审稿人会怎么看？"
   - "读者问我的方法是什么，帮我明确解释框架和尺度选择"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use geb identification strategy for this task
   - Help me apply geb identification strategy to my current project
-name_zh: "博弈与经济行为识别策略"
+name_zh: "《Games and Economic Behavior》识别策略"
 description_zh: "检验 Games and Economic Behavior 理论论文的逻辑架构：假设是否各司其职、定理陈述与证明是否严密易读、结果是否具有恰当的一般性，以及行为实验如何干净地区分竞争性策略理论。"
 examples_zh:
   - "帮我检查这个博弈论定理的证明有没有隐含假设和错误步骤"

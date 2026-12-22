@@ -15,7 +15,7 @@ tags:
 examples:
   - Use modern language quarterly for this task
   - Help me apply modern language quarterly to my current project
-name_zh: "Modern Language Quarterly 期刊匹配"
+name_zh: "《Modern Language Quarterly》期刊匹配"
 description_zh: "判断文学史稿件是否适合投 Duke University Press 的 Modern Language Quarterly（MLQ）：该刊聚焦文学如何随时间变化，要求有史料支撑、关于文类或时期转型的论证，并置于分期与史学方法的学科争论中；技能涵盖定位、写作体例、双盲评审、投稿复核和直接拒稿风险。"
 examples_zh:
   - "我这篇讨论维多利亚小说形式演变的论文适不适合投 MLQ？"

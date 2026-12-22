@@ -15,7 +15,7 @@ tags:
 examples:
   - Use american economic review for this task
   - Help me apply american economic review to my current project
-name_zh: "美国经济评论期刊匹配"
+name_zh: "《American Economic Review》期刊匹配"
 description_zh: "瞄准 American Economic Review (AER) 时，用来衡量经济学论文是否适合该刊；AER 要求跨领域广泛关注的一流问题与可信回答，技能覆盖定位、框架、方法与证据门槛、体例、官方投稿复核及桌拒经验。"
 examples_zh:
   - "我的应用微观论文适不适合投 AER，还是先试子领域顶刊"

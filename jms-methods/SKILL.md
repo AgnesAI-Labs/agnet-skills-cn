@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jms methods for this task
   - Help me apply jms methods to my current project
-name_zh: "管理研究杂志方法设计"
-description_zh: "设计《管理研究杂志》（JMS）稿件的研究方案：定性案例、民族志、过程与纵向研究、问卷、档案、实验及多方法设计如何匹配理论问题，并把定性研究的严谨性摆在同等重要的位置。"
+name_zh: "《Journal of Management Studies》方法设计"
+description_zh: "设计《Journal of Management Studies》（JMS）稿件的研究方案：定性案例、民族志、过程与纵向研究、问卷、档案、实验及多方法设计如何匹配理论问题，并把定性研究的严谨性摆在同等重要的位置。"
 examples_zh:
   - "我想投 JMS 的定性案例论文，案例选择和理论饱和部分该怎么写才够严谨？"
   - "我的横断面问卷设计推不出因果，按 JMS 标准怎么调整研究设计？"

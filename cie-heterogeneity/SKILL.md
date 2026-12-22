@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cie heterogeneity for this task
   - Help me apply cie heterogeneity to my current project
-name_zh: "中国工业经济异质性分析"
+name_zh: "《中国工业经济》异质性分析"
 description_zh: "针对《中国工业经济》稿件的异质性分析，要求从所有制、企业规模、行业属性、要素密集度、市场结构、融资约束等维度做至少三组切分，并为每个维度给出经济解释和组间系数差异检验，避免只切东中西一刀。"
 examples_zh:
   - "审稿人说我的异质性只切了东中西，帮我重新设计多维度的异质性分析"

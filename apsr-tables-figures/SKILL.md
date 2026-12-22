@@ -15,8 +15,8 @@ tags:
 examples:
   - Use apsr tables figures for this task
   - Help me apply apsr tables figures to my current project
-name_zh: "美国政治学评论图表制作"
-description_zh: "为《美国政治学评论》稿件设计表格与图，要求每张图表自包含、可读并计入字数预算（APSR 字数包含正文图表和脚注），也帮助判断哪些结果应移入在线附录而不挤占正文。"
+name_zh: "《American Political Science Review》图表制作"
+description_zh: "为《American Political Science Review》稿件设计表格与图，要求每张图表自包含、可读并计入字数预算（APSR 字数包含正文图表和脚注），也帮助判断哪些结果应移入在线附录而不挤占正文。"
 examples_zh:
   - "APSR 字数超了，帮我决定哪些表格移到在线附录、正文主表怎么精简"
   - "APSR 主结果图怎么画才能不看正文也能读懂并说明估计量和样本？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use demog tables figures for this task
   - Help me apply demog tables figures to my current project
-name_zh: "人口学图表制作"
+name_zh: "《Demography》图表制作"
 description_zh: "制作《Demography》稿件自含、易懂且符合数量限制的表格与图形：研究论文约 8 个、研究简报约 4 个图表，覆盖人口金字塔、Lexis 曲面、生存曲线、年龄别率曲线等人口学特色图形，并判断哪些放正文、哪些移入在线附录。"
 examples_zh:
   - "帮我为 Demography 论文设计人口金字塔和 Lexis 曲面图，控制图表总数不超限"

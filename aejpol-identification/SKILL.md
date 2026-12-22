@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aejpol identification for this task
   - Help me apply aejpol identification to my current project
-name_zh: "AEJ 经济政策识别策略"
-description_zh: "为《美国经济杂志：经济政策》（AEJ: Economic Policy）评估因果识别设计：针对 DID/事件研究、IV、RDD/断点堆积或政策 RCT，检验政策变异来源、关键假设与估计量是否经得起审稿。适合政策效应可信度成为瓶颈时使用。"
+name_zh: "《American Economic Journal: Economic Policy》识别策略"
+description_zh: "为《American Economic Journal: Economic Policy》（AEJ: Economic Policy）评估因果识别设计：针对 DID/事件研究、IV、RDD/断点堆积或政策 RCT，检验政策变异来源、关键假设与估计量是否经得起审稿。适合政策效应可信度成为瓶颈时使用。"
 examples_zh:
   - "我的政策评估用的是交错 DID，按 AEJ Policy 的标准识别站得住吗？"
   - "审稿人质疑我的 RDD 断点设计，帮我逐条检查识别假设"

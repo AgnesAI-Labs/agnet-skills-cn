@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aeri replication package for this task
   - Help me apply aeri replication package to my current project
-name_zh: "AER Insights 复现包"
-description_zh: "构建《美国经济评论：洞察》（AER: Insights）短稿的复现包，满足 AEA 数据与代码可用政策并通过 AEA 数据编辑的出版前复现核查；补充附录中的结果同样在范围内，需提供数据、代码与说明。"
+name_zh: "《American Economic Review: Insights》复现包"
+description_zh: "构建《American Economic Review: Insights》（AER: Insights）短稿的复现包，满足 AEA 数据与代码可用政策并通过 AEA 数据编辑的出版前复现核查；补充附录中的结果同样在范围内，需提供数据、代码与说明。"
 examples_zh:
   - "帮我把 AER Insights 短稿的代码和数据整理成能通过 AEA 数据编辑核查的复现包"
   - "补充附录里的结果也要复现，复现包该怎么组织？"

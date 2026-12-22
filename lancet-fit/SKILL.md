@@ -14,8 +14,8 @@ tags:
 examples:
   - Use lancet fit for this task
   - Help me apply lancet fit to my current project
-name_zh: "柳叶刀选刊定位"
-description_zh: "在动笔前压力测试研究是否够得上《柳叶刀》的门槛：是否具有临床或公共卫生重要性、全球相关性并能改变实践或政策，常带公平性视角；据此判断该投《柳叶刀》、其子刊还是其他综合医学期刊。"
+name_zh: "《The Lancet》选刊定位"
+description_zh: "在动笔前压力测试研究是否够得上《The Lancet》的门槛：是否具有临床或公共卫生重要性、全球相关性并能改变实践或政策，常带公平性视角；据此判断该投《The Lancet》、其子刊还是其他综合医学期刊。"
 examples_zh:
   - "我这个单中心随机试验能冲柳叶刀吗，还是投子刊更现实"
   - "帮我评估这篇研究有没有改变临床实践和政策的分量"

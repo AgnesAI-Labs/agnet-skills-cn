@@ -16,7 +16,7 @@ tags:
 examples:
   - Use science and technology progress and policy for this task
   - Help me apply science and technology progress and policy to my current project
-name_zh: "科技进步与对策期刊定位"
+name_zh: "《科技进步与对策》期刊定位"
 description_zh: "判断中文创新管理或科技政策稿件是否适合《科技进步与对策》（湖北省科技信息研究院主办的科技创新政策半月刊，1984 年创刊，官网 kjjb.org 唯一在线投稿）：偏实践导向，看重对策可操作。"
 examples_zh:
   - "这篇区域创新政策研究适不适合投《科技进步与对策》？"

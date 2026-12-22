@@ -14,8 +14,8 @@ tags:
 examples:
   - Use apsr submission for this task
   - Help me apply apsr submission to my current project
-name_zh: "美国政治学评论投稿检查"
-description_zh: "通过 Editorial Manager 向《美国政治学评论》提交前的最后核对：投稿轨道选择、双匿名处理、字数与摘要上限、APSA 格式、ORCID 以及各类声明；最常被忽略的可避免失误是匿名不彻底。"
+name_zh: "《American Political Science Review》投稿检查"
+description_zh: "通过 Editorial Manager 向《American Political Science Review》提交前的最后核对：投稿轨道选择、双匿名处理、字数与摘要上限、APSA 格式、ORCID 以及各类声明；最常被忽略的可避免失误是匿名不彻底。"
 examples_zh:
   - "明天要提交 APSR，帮我检查稿件有没有泄露作者身份以及字数和格式是否达标"
   - "APSR 研究笔记和常规论文的字数上限分别是多少，我的稿件该走哪个轨道？"

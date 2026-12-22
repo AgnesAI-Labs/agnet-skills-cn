@@ -14,8 +14,8 @@ tags:
 examples:
   - Use artbull submission for this task
   - Help me apply artbull submission to my current project
-name_zh: "艺术通报投稿检查"
-description_zh: "《艺术通报》投稿前最终检查：双盲匿名、必须提交的 Word 文件（正文、摘要、图版、图注、封面信息）、字数摘要图版上限、芝加哥格式以及版权许可进度；稿件只能以 Word 而非 PDF 发送至编辑部邮箱或大文件传输服务。"
+name_zh: "《The Art Bulletin》投稿检查"
+description_zh: "《The Art Bulletin》投稿前最终检查：双盲匿名、必须提交的 Word 文件（正文、摘要、图版、图注、封面信息）、字数摘要图版上限、芝加哥格式以及版权许可进度；稿件只能以 Word 而非 PDF 发送至编辑部邮箱或大文件传输服务。"
 examples_zh:
   - "这周要把艺术通报稿子发到编辑部邮箱了，帮我检查 Word 文件清单、匿名和字数上限"
   - "艺术通报只收 Word 不收 PDF，投稿前还要准备哪些单独文件？"

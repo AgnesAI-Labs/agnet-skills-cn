@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jeem rebuttal for this task
   - Help me apply jeem rebuttal to my current project
-name_zh: "环境经济学与管理杂志审稿回复"
+name_zh: "《Journal of Environmental Economics and Management》审稿回复"
 description_zh: "收到 JEEM 的 R&R 或拒后重投决定后，在方法审稿人与政策审稿人意见冲突时排定必修与婉拒项，规划空间标准误、替代估值设定或泄漏分析，并写出编辑与领域审稿人期待的逐条回复。"
 examples_zh:
   - "两个 JEEM 审稿人意见相反，一个要空间标准误一个要政策含义，怎么兼顾"

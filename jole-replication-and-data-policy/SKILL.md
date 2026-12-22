@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jole replication and data policy for this task
   - Help me apply jole replication and data policy to my current project
-name_zh: "劳动经济学杂志复现与数据政策"
-description_zh: "为已录用的《劳动经济学杂志》（JOLE）论文整理数据与代码存档：按 JOLE Dataverse 和该刊采用的 AER 数据可用性政策准备数据、程序和说明文档，并妥善处理专有或受限数据。"
+name_zh: "《Journal of Labor Economics》复现与数据政策"
+description_zh: "为已录用的《Journal of Labor Economics》（JOLE）论文整理数据与代码存档：按 JOLE Dataverse 和该刊采用的 AER 数据可用性政策准备数据、程序和说明文档，并妥善处理专有或受限数据。"
 examples_zh:
   - "JOLE 论文刚录用，帮我把数据和程序按 JOLE Dataverse 要求打包并写给审稿人的复现说明"
   - "我的数据是从企业拿到的专有数据，按 JOLE 政策该怎么处理复现包和数据可获取性说明"

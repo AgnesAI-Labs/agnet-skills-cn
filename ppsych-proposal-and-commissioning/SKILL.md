@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ppsych proposal and commissioning for this task
   - Help me apply ppsych proposal and commissioning to my current project
-name_zh: "心理科学展望提案与约稿"
-description_zh: "打磨投给《心理科学展望》（PoPS）的选题提案：说明提案通道的适用规则（合作类与杂项稿件必须提交，独立文章可选）、提案应包含哪些内容，以及邀稿、专刊与常规投稿的差别。只管提案的定位与说服力，不搜集文献，也不做投稿预检。"
+name_zh: "《Perspectives on Psychological Science》提案与约稿"
+description_zh: "打磨投给《Perspectives on Psychological Science》（PoPS）的选题提案：说明提案通道的适用规则（合作类与杂项稿件必须提交，独立文章可选）、提案应包含哪些内容，以及邀稿、专刊与常规投稿的差别。只管提案的定位与说服力，不搜集文献，也不做投稿预检。"
 examples_zh:
   - "我打算给 Perspectives on Psychological Science 投一个合作型多点重复研究提案，帮我看看提案该怎么写"
   - "PoPS 专刊邀稿和普通投稿流程有什么不同，帮我规划这次提案"

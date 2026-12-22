@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asq data analysis for this task
   - Help me apply asq data analysis to my current project
-name_zh: "行政科学季刊数据分析"
+name_zh: "《Administrative Science Quarterly》数据分析"
 description_zh: "针对 Administrative Science Quarterly 稿件的分析与证据呈现，覆盖定性编码到理论构建（一阶编码、二阶主题、聚合维度）以及定量估计与稳健性检验，确保从数据到理论的链条透明可查。"
 examples_zh:
   - "我的 ASQ 定性论文编码过程没写清楚，帮我补全数据到理论的结构"

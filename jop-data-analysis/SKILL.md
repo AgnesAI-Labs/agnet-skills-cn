@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jop data analysis for this task
   - Help me apply jop data analysis to my current project
-name_zh: "政治学杂志数据分析"
-description_zh: "指导《政治学杂志》（JOP）稿件的分析阶段：处理不确定性、稳健性和报告规范，并让每个报告数字都由脚本生成，因为 JOP 的复现分析员会在有条件录用时重跑代码。"
+name_zh: "《The Journal of Politics》数据分析"
+description_zh: "指导《The Journal of Politics》（JOP）稿件的分析阶段：处理不确定性、稳健性和报告规范，并让每个报告数字都由脚本生成，因为 JOP 的复现分析员会在有条件录用时重跑代码。"
 examples_zh:
   - "帮我把 JOP 论文的分析做成每个数字都能由脚本重新生成，准备复现检查"
   - "JOP 审稿人要求补稳健性和不确定性报告，帮我整理分析结果和表注"

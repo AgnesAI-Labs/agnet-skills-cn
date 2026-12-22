@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cte abstract for this task
   - Help me apply cte abstract to my current project
-name_zh: "财贸经济摘要写作"
+name_zh: "《财贸经济》摘要写作"
 description_zh: "撰写和修改《财贸经济》稿件的中文摘要与英文 abstract：用五句法依次写清财经问题、数据与识别策略（CSMAR、WIND、CEIC、统计年鉴等）、带数字和方向的量化发现、机制与异质性、贡献与启示；英文摘要需重构而非逐句直译，并禁止空泛意义套话。"
 examples_zh:
   - "帮我按《财贸经济》的五句法重写这篇稿子的中文摘要，补上数据和量化发现"

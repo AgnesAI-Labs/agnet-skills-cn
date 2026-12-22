@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jep revision for this task
   - Help me apply jep revision to my current project
-name_zh: "经济展望杂志修回策略"
-description_zh: "回应《经济展望杂志》编辑与编辑部的修改意见：围绕可读性、平衡、框架与篇幅四大杠杆调整文章，并用协作、响应的姿态撰写回复，而非反驳匿名审稿人。"
+name_zh: "《Journal of Economic Perspectives》修回策略"
+description_zh: "回应《Journal of Economic Perspectives》编辑与编辑部的修改意见：围绕可读性、平衡、框架与篇幅四大杠杆调整文章，并用协作、响应的姿态撰写回复，而非反驳匿名审稿人。"
 examples_zh:
   - "JEP 管理编辑发回了满是批注的稿子，帮我理出修改计划并写回复"
   - "编辑说文章不够通俗平衡，帮我逐条回应并安排修改"

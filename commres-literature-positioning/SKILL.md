@@ -15,7 +15,7 @@ tags:
 examples:
   - Use commres literature positioning for this task
   - Help me apply commres literature positioning to my current project
-name_zh: "传播研究文献定位"
+name_zh: "《Communication Research》文献定位"
 description_zh: "帮 Communication Research 稿件做累积性社会科学的文献定位：围绕实证传播研究中的活跃争论、竞争解释和假设裁决来组织引言，指出前人未解决的问题，而不是堆砌引用。"
 examples_zh:
   - "帮我按 Communication Research 要求重写引言，把假设接到传播学的实证争论上"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcadcg topic selection for this task
   - Help me apply jcadcg topic selection to my current project
-name_zh: "计算机辅助设计与图形学学报选题定位"
+name_zh: "《计算机辅助设计与图形学学报》选题定位"
 description_zh: "判断稿件是否落在《计算机辅助设计与图形学学报》的图形学与 CAD 版图内，厘清图像视频处理、可视化、CAD/CAE/CAM、VR/AR/MR 和三维图形交互等栏目边界，评估选题的图形与几何增量是否充分，并比较《计算机学报》《软件学报》等兄弟中文刊的落点差异以及研究论文与综述的取舍。"
 examples_zh:
   - "我这个三维重建选题适合投《计算机辅助设计与图形学学报》还是《计算机学报》？"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use conference on health inference and learning for this task
   - Help me apply conference on health inference and learning to my current project
-name_zh: "CHIL 健康推理与学习会议匹配"
+name_zh: "CHIL 会议匹配"
 description_zh: "判断医疗机器学习、临床推断、健康系统、公平性与部署约束论文是否适合投 Conference on Health, Inference, and Learning（CHIL），强调临床依据、验证纪律和明确使用场景；覆盖会议契合、框架与证据要求、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇基于电子病历的临床风险预测论文适合投 CHIL 吗？"

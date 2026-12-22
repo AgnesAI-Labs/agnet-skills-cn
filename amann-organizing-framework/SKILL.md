@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amann organizing framework for this task
   - Help me apply amann organizing framework to my current project
-name_zh: "管理学会年鉴组织框架"
+name_zh: "《Academy of Management Annals》组织框架"
 description_zh: "构建管理学会年鉴综述必须交付的新颖整合框架，即能推进理论的「重新看这个领域的方式」，而非按主题罗列论文；帮助设计统领全文的主线和论证骨架。"
 examples_zh:
   - "我的综述草稿读起来像一堆论文的清单，帮我设计一个能统领全文的整合框架"

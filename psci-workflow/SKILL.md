@@ -14,8 +14,8 @@ tags:
 examples:
   - Use psci workflow for this task
   - Help me apply psci workflow to my current project
-name_zh: "心理科学项目流程"
-description_zh: "《心理科学》（Psychological Science）投稿的总调度：根据研究阶段和稿件类型（研究论文、注册报告第一/二阶段、基于已有数据的注册报告、评论文章）路由到相应子技能，并提醒该刊的紧字数格式与开放科学要求。只负责分发，不直接起草内容。"
+name_zh: "《Psychological Science》项目流程"
+description_zh: "《Psychological Science》投稿的总调度：根据研究阶段和稿件类型（研究论文、注册报告第一/二阶段、基于已有数据的注册报告、评论文章）路由到相应子技能，并提醒该刊的紧字数格式与开放科学要求。只负责分发，不直接起草内容。"
 examples_zh:
   - "我刚开始准备一篇 Psychological Science 稿件，不确定该用哪个技能"
   - "我手里有一封《心理科学》的决定信，接下来该走哪个流程"

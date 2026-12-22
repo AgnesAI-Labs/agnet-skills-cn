@@ -14,8 +14,8 @@ tags:
 examples:
   - Use revedres submission for this task
   - Help me apply revedres submission to my current project
-name_zh: "RER 教育研究评论投稿检查"
-description_zh: "在 Manuscript Central 提交《教育研究评论》（RER）稿件前的最终检查：匿名遮蔽、APA 7 格式、150 词摘要、文件清单和报告规范附件。"
+name_zh: "《Review of Educational Research》投稿检查"
+description_zh: "在 Manuscript Central 提交《Review of Educational Research》（RER）稿件前的最终检查：匿名遮蔽、APA 7 格式、150 词摘要、文件清单和报告规范附件。"
 examples_zh:
   - "我下周要在 Manuscript Central 提交 RER，帮我做投稿前最后检查"
   - "帮我核对 RER 的摘要字数、盲审稿和需要上传的文件"

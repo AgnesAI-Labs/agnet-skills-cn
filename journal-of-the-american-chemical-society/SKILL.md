@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of the american chemical society for this task
   - Help me apply journal of the american chemical society to my current project
-name_zh: "JACS 美国化学会志期刊匹配"
+name_zh: "《Journal of the American Chemical Society》期刊匹配"
 description_zh: "评估化学各分支稿件是否适合美国化学会旗舰刊 JACS，覆盖有机、无机、物理、生物、材料与计算化学，要求同时具备科学重要性与广泛化学读者兴趣，并区分 Communication 与 Article 两类文章的定位、体例和投稿前检查。"
 examples_zh:
   - "这篇有机催化机理研究的稿子适合投 JACS 吗？"

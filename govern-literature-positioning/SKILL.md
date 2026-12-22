@@ -15,7 +15,7 @@ tags:
 examples:
   - Use govern literature positioning for this task
   - Help me apply govern literature positioning to my current project
-name_zh: "Governance 文献定位"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》文献定位"
 description_zh: "帮助 Governance: An International Journal of Policy, Administration, and Institutions 稿件在比较治理、公共政策、公共行政与制度研究文献中找到对话位置，并与相近期刊的读者区分开，强化贡献陈述；不负责构建理论。"
 examples_zh:
   - "我这篇数字政府比较研究在 Governance 的文献里该怎么定位，和 JPART 的写法有什么区别？"

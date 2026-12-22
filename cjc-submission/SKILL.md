@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjc submission for this task
   - Help me apply cjc submission to my current project
-name_zh: "计算机学报投稿检查"
+name_zh: "《计算机学报》投稿检查"
 description_zh: "《计算机学报》投稿就绪审计：核对 cjc.ict.ac.cn 在线投稿注册与提交同步、官方 Word/LaTeX 长文模板、中英文摘要与关键词、TP 类中图分类号、GB/T 7714 中英文对照参考文献、30% 重复率红线以及审理费和栏目归属。"
 examples_zh:
   - "投计算机学报前帮我做投稿审计，检查模板、中图分类号和查重红线"

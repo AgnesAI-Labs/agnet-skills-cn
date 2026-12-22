@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aejmac submission for this task
   - Help me apply aejmac submission to my current project
-name_zh: "AEJ 宏观经济学投稿检查"
+name_zh: "《American Economic Journal: Macroeconomics》投稿检查"
 description_zh: "通过 AEA ScholarOne 提交 AEJ: Macro 稿件前的最终预检：作者匿名稿与标题页、按会员身份计费的费用、JEL 代码、PDF 与篇幅规则、不超过 100 词的摘要、披露声明和数据代码准备情况。"
 examples_zh:
   - "明天要提交 AEJ Macro，帮我核对摘要字数、篇幅和披露声明"

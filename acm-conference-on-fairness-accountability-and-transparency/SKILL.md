@@ -17,7 +17,7 @@ tags:
 examples:
   - Use acm conference on fairness accountability and transparency for this task
   - Help me apply acm conference on fairness accountability and transparency to my current project
-name_zh: "ACM FAccT 公平问责与透明会议匹配"
+name_zh: "ACM FAccT 会议匹配"
 description_zh: "投 ACM FAccT 前用它判断公平性、问责制、透明度、算法审计与负责任 AI 论文是否契合该会，梳理跨学科贡献框架与实证/规范证据标准，并检查投稿周期、rebuttal 应对和桌拒风险。"
 examples_zh:
   - "我这篇大模型招聘系统的公平性审计适合投 FAccT 吗？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use journal of hepatology for this task
   - Help me apply journal of hepatology to my current project
-name_zh: "肝病学杂志期刊匹配"
+name_zh: "《Journal of Hepatology》期刊匹配"
 description_zh: "判断肝脏疾病临床、转化与基础研究是否适合投 EASL 旗下 Journal of Hepatology，涉及病毒性、代谢性、酒精相关与自身免疫性肝病、肝硬化及肝移植等，并核对报告指南与注册要求、体例及桌拒风险。"
 examples_zh:
   - "这篇 MASH 机制研究适不适合投 Journal of Hepatology？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use prl results framing for this task
   - Help me apply prl results framing to my current project
-name_zh: "物理评论快报结果凝练"
+name_zh: "《Physical Review Letters》结果凝练"
 description_zh: "当 Physical Review Letters（PRL）的结果本身正确，但核心主张和广泛意义还不够鲜明时使用：PRL 每篇 Letter 只讲一个主要结论，其他发现都是支撑，技能帮你选定标题和摘要共同承载的那句话，把其余内容降级为佐证或移入补充材料，组织成单一论证线。不运行分析，也不设计图表。"
 examples_zh:
   - "我的 PRL 数据有了，但核心结论一句话说不清，帮我凝练成单一主张"

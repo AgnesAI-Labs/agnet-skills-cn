@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jonc artifact evaluation for this task
   - Help me apply jonc artifact evaluation to my current project
-name_zh: "通信学报代码与数据可用性"
+name_zh: "《通信学报》代码与数据可用性"
 description_zh: "处理《通信学报》稿件代码与数据可用性时，先澄清该刊目前没有独立于正文评审的正式制品徽章制度，再指导如何通过开放代码、数据、复现包、规范声明和匿名仓库提升实验可信度，适用于物理层、网络、安全与信号处理方向。"
 examples_zh:
   - "《通信学报》有没有 artifact 徽章？我想准备代码和数据材料该做到什么程度"

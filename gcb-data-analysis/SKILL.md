@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gcb data analysis for this task
   - Help me apply gcb data analysis to my current project
-name_zh: "全球变化生物学数据分析"
+name_zh: "《Global Change Biology》数据分析"
 description_zh: "指导 Global Change Biology 稿件的分析执行与报告：混合与分层模型、时间序列和空间分析、整合分析与模型评估，强调诚实的不确定性量化和因数据代码公开归档而必需的可复现性。"
 examples_zh:
   - "我的 GCB 稿件用了嵌套样地数据，该选什么混合模型并报告哪些不确定性？"

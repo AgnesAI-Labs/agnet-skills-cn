@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jep writing style for this task
   - Help me apply jep writing style to my current project
-name_zh: "经济展望杂志写作风格"
-description_zh: "打磨《经济展望杂志》句子层面的声音与摘要、开头：主动语态、平实动词、引人入胜又权威易读，少符号少术语，避免摘要写成带方法和结果的论文摘要。"
+name_zh: "《Journal of Economic Perspectives》写作风格"
+description_zh: "打磨《Journal of Economic Perspectives》句子层面的声音与摘要、开头：主动语态、平实动词、引人入胜又权威易读，少符号少术语，避免摘要写成带方法和结果的论文摘要。"
 examples_zh:
   - "我的 JEP 摘要写得像论文摘要，帮我改成有钩子的通俗版本"
   - "帮我改掉 JEP 稿件里的被动句、模糊限制语和残余的数学符号"

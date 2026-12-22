@@ -20,7 +20,7 @@ tags:
 examples:
   - Use acm ieee international conference on model driven engineering languages and systems for this task
   - Help me apply acm ieee international conference on model driven engineering languages and systems to my current project
-name_zh: "ACM/IEEE MODELS 模型驱动工程会议匹配"
+name_zh: "ACM/IEEE MODELS 会议匹配"
 description_zh: "模型驱动工程、建模语言、模型转换与基于模型的系统论文是否适合 ACM/IEEE MODELS？技能说明该会对形式化或工具化贡献的偏好与证据要求，并覆盖投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇领域特定建模语言的论文投 MODELS 合适吗？"

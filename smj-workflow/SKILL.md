@@ -14,7 +14,7 @@ tags:
 examples:
   - Use smj workflow for this task
   - Help me apply smj workflow to my current project
-name_zh: "SMJ 项目流程"
+name_zh: "《Strategic Management Journal》项目流程"
 description_zh: "作为 SMJ 稿件工作的路由器，根据当前阶段（选题、理论、研究设计、写作、投稿或审稿回复）判断下一步应调用哪个 smj-* 子技能并安排先后顺序，不替代各专项技能本身。"
 examples_zh:
   - "我的 SMJ 稿件写到一半不知道下一步该做什么"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjc workflow for this task
   - Help me apply cjc workflow to my current project
-name_zh: "计算机学报项目流程"
+name_zh: "《计算机学报》项目流程"
 description_zh: "把《计算机学报》从选题到见刊的全流程串成时间线，编排选题定位、写作与实验、投稿自审、三审制评审、多轮修回、录用定稿与校样的 12 个子技能，并给出各阶段检查点、经验周期和并行安排。"
 examples_zh:
   - "第一次投计算机学报，帮我规划从选题到见刊的完整时间线和各阶段要用的技能"

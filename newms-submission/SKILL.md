@@ -14,8 +14,8 @@ tags:
 examples:
   - Use newms submission for this task
   - Help me apply newms submission to my current project
-name_zh: "新媒体与社会投稿检查"
-description_zh: "通过 Sage Track 提交《新媒体与社会》（New Media & Society）前的最后预检：约 8,000 词上限、摘要与关键词、作者信息遮蔽、SAGE Harvard 引用格式、伦理声明、数据可用性声明与 ORCID。逐项核对上传字段和文件清单，不代写正文。"
+name_zh: "《New Media & Society》投稿检查"
+description_zh: "通过 Sage Track 提交《New Media & Society》前的最后预检：约 8,000 词上限、摘要与关键词、作者信息遮蔽、SAGE Harvard 引用格式、伦理声明、数据可用性声明与 ORCID。逐项核对上传字段和文件清单，不代写正文。"
 examples_zh:
   - "明天要通过 Sage Track 投 NM&S，帮我逐项核对字数、遮蔽和引用格式"
   - "按 New Media & Society 的要求检查我的伦理声明和 ORCID 是否齐备"

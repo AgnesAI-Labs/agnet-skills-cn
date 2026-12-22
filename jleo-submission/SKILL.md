@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jleo submission for this task
   - Help me apply jleo submission to my current project
-name_zh: "法律经济学与组织杂志投稿检查"
+name_zh: "《Journal of Law, Economics, and Organization》投稿检查"
 description_zh: "走 Editorial Express 完成 JLEO 投稿前检查：牛津大学出版社稿件的文件、匿名化、格式、披露声明及数据政策与 COPE 准备情况。"
 examples_zh:
   - "明天要交 JLEO，帮我核对 Editorial Express 要上传的文件和匿名化要求"

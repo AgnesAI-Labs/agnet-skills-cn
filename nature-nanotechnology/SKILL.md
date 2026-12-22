@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature nanotechnology for this task
   - Help me apply nature nanotechnology to my current project
-name_zh: "《自然·纳米技术》期刊匹配"
+name_zh: "《Nature Nanotechnology》期刊匹配"
 description_zh: "纳米科学稿件与 Nature Nanotechnology 的契合度：该刊选择性强，要求开辟新方向、推翻既有假设或展示纳米尺度全新能力，而非渐进式性能提升，并核对体例与初筛风险。"
 examples_zh:
   - "我的纳米颗粒合成论文能达到 Nature Nanotechnology 的门槛吗？"

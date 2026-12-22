@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpube topic selection for this task
   - Help me apply jpube topic selection to my current project
-name_zh: "公共经济学杂志选题定位"
+name_zh: "《Journal of Public Economics》选题定位"
 description_zh: "评估研究问题是否落在 JPubE 关心的政府经济角色范围内：税收、公共支出、社会保险、再分配、外部性、公共品和财政政策，并判断政策意义是否足以吸引国际读者。负责选题范围判断，不负责分析。"
 examples_zh:
   - "我的题目是税务机关数据，能算公共经济学论文投 JPubE 吗"

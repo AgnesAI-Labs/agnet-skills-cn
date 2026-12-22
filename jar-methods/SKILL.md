@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jar methods for this task
   - Help me apply jar methods to my current project
-name_zh: "《会计研究杂志》研究设计"
-description_zh: "在《会计研究杂志》（JAR）稿件中解决研究设计与识别策略瓶颈：选择研究场景、识别变异来源和样本，以支撑因果性会计主张；不负责估计、聚类或稳健性检验。"
+name_zh: "《Journal of Accounting Research》研究设计"
+description_zh: "在《Journal of Accounting Research》（JAR）稿件中解决研究设计与识别策略瓶颈：选择研究场景、识别变异来源和样本，以支撑因果性会计主张；不负责估计、聚类或稳健性检验。"
 examples_zh:
   - "我的 JAR 论文只是面板回归，没有识别变异，帮我设计合适的因果研究方案"
   - "审稿人说这是相关不是因果，帮我为 JAR 稿件找合适的识别策略和样本"

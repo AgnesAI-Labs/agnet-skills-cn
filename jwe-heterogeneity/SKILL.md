@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jwe heterogeneity for this task
   - Help me apply jwe heterogeneity to my current project
-name_zh: "世界经济异质性分析"
+name_zh: "《世界经济》异质性分析"
 description_zh: "改善《世界经济》稿件的异质性分析，不再只切东中西部或国企民企，而是按暴露强度、贸易类型、目的国或伙伴国、贸易边际等国际经济学有意义的维度切分。主效应和渠道确立后使用。"
 examples_zh:
   - "我的异质性只切了东中西，帮我改按进口渗透和贸易类型切分"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ajs submission for this task
   - Help me apply ajs submission to my current project
-name_zh: "美国社会学杂志投稿检查"
+name_zh: "《American Journal of Sociology》投稿检查"
 description_zh: "在 Editorial Manager 上为 AJS 投稿做提交前检查，包括 30 美元投稿费（独立作者的博士生可免）、双盲用的单独封面页、约 150 词摘要、每张图必填的替代文本、AJS 自家体例和原创性声明。"
 examples_zh:
   - "明天投 AJS，帮我检查封面页是否单独上传、全文有没有泄露作者信息"

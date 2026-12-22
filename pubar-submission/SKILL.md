@@ -14,8 +14,8 @@ tags:
 examples:
   - Use pubar submission for this task
   - Help me apply pubar submission to my current project
-name_zh: "公共行政评论投稿检查"
-description_zh: "提交《公共行政评论》（PAR）前的最终预检：选定稿件类型、做好双盲准备、核对不超过 8000 字和摘要不超过 150 词的篇幅限制、实践启示要点、APA 格式以及 TOP 透明材料。只做提交前核查，不撰写内容。"
+name_zh: "《Public Administration Review》投稿检查"
+description_zh: "提交《Public Administration Review》（PAR）前的最终预检：选定稿件类型、做好双盲准备、核对不超过 8000 字和摘要不超过 150 词的篇幅限制、实践启示要点、APA 格式以及 TOP 透明材料。只做提交前核查，不撰写内容。"
 examples_zh:
   - "明天要投 PAR，帮我检查双盲匿名、8000 字上限和 150 词摘要"
   - "帮我核对这篇《公共行政评论》稿件的实践启示要点和 TOP 透明材料"

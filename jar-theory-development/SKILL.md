@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jar theory development for this task
   - Help me apply jar theory development to my current project
-name_zh: "《会计研究杂志》理论构建"
-description_zh: "为《会计研究杂志》（JAR）稿件构建经济机制并推导有符号、可证伪的预测，用信息经济学、契约和披露理论为假设奠基，而非心理学式构念链。"
+name_zh: "《Journal of Accounting Research》理论构建"
+description_zh: "为《Journal of Accounting Research》（JAR）稿件构建经济机制并推导有符号、可证伪的预测，用信息经济学、契约和披露理论为假设奠基，而非心理学式构念链。"
 examples_zh:
   - "我的 JAR 假设只有相关方向没有经济机制，帮我用信息经济学重写预测"
   - "审稿人问为什么理性主体会这么做，帮我补上 JAR 讲求的经济机制"

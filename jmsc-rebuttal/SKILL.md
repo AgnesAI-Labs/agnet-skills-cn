@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmsc rebuttal for this task
   - Help me apply jmsc rebuttal to my current project
-name_zh: "管理科学学报审稿回复"
+name_zh: "《管理科学学报》审稿回复"
 description_zh: "撰写《管理科学学报》返修阶段的回复信：先修改正文再逐条回应，针对假设、证明漏洞、算法分析、数值设计和模型贡献等该刊典型意见给出回应，并精确指向修订后的命题、公式与附录位置。"
 examples_zh:
   - "收到《管理科学学报》外审意见，说我的假设太强，回复信该怎么辩护或放松重证？"

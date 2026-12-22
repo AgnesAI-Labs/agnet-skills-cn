@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jqte topic selection for this task
   - Help me apply jqte topic selection to my current project
-name_zh: "数量经济技术经济研究选题"
+name_zh: "《数量经济技术经济研究》选题"
 description_zh: "打磨《数量经济技术经济研究》的选题：把泛泛的实证想法收成有明确量化对象、方法侧新意且服务中国规划或技术决策的测度、预测或方法应用题目。适合尚未动笔、贡献形态还模糊时使用。"
 examples_zh:
   - "我有个模糊的实证想法，帮我把核心对象收成可量化的测度命题"

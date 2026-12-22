@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjc camera ready for this task
   - Help me apply cjc camera ready to my current project
-name_zh: "计算机学报定稿与校样"
+name_zh: "《计算机学报》定稿与校样"
 description_zh: "指导《计算机学报》录用后的定稿与校样：办理版权协议、确认作者与基金信息、按官方模板排版并核对中英文摘要和中图分类号，按 GB/T 7714 校订参考文献，校样阶段只做编辑性勘误并确认版面费与排期。"
 examples_zh:
   - "我的稿子被计算机学报录用了，帮我列一份定稿排版和校样核对清单"

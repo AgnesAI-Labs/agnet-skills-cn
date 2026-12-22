@@ -15,7 +15,7 @@ tags:
 examples:
   - Use crim literature positioning for this task
   - Help me apply crim literature positioning to my current project
-name_zh: "犯罪学文献定位"
+name_zh: "《Criminology》文献定位"
 description_zh: "把 Criminology 稿件放进犯罪学的活跃理论争论中定位，对接相关理论传统和跨学科最接近的实证工作，避免读成又一个数据集的堆引用，适合写引言和贡献段。"
 examples_zh:
   - "审稿人说我的稿子没对接理论，帮我重写引言和贡献定位"

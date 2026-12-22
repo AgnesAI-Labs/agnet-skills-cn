@@ -14,7 +14,7 @@ tags:
 examples:
   - Use linguistic inquiry for this task
   - Help me apply linguistic inquiry to my current project
-name_zh: "语言学探究选刊定位"
+name_zh: "《Linguistic Inquiry》选刊定位"
 description_zh: "评估生成语言学稿件是否适合 MIT Press 的 Linguistic Inquiry，考察其在生成句法及接口领域的定位、形式分析门槛、短札（squib）格式、体例、标注与双盲规范以及桌拒情形。"
 examples_zh:
   - "我这个句法移位分析能投 Linguistic Inquiry 吗"

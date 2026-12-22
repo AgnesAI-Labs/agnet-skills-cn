@@ -14,7 +14,7 @@ tags:
 examples:
   - Use socs problematic for this task
   - Help me apply socs problematic to my current project
-name_zh: "社会学研究问题意识"
+name_zh: "《社会学研究》问题意识"
 description_zh: "建立《社会学研究》稿件的社会学问题意识：把变量关系和一堆田野材料抬升为关于社会机制、结构或过程如何运作的问题，按“从结果到机制、从个体到结构、从特例到理论关切”三步写清为什么重要。"
 examples_zh:
   - "我的论文写成 X 影响 Y，帮我提炼一个社会学问题意识"

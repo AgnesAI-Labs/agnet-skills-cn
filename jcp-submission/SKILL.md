@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcp submission for this task
   - Help me apply jcp submission to my current project
-name_zh: "消费者心理学杂志投稿检查"
+name_zh: "《Journal of Consumer Psychology》投稿检查"
 description_zh: "在 Wiley ScholarOne 提交 Journal of Consumer Psychology 稿件前做最终核对：稿件类型与篇幅、APA 格式、双盲匿名、开放科学的数据与材料包，以及必需声明。"
 examples_zh:
   - "下周要投 JCP，帮我检查 ScholarOne 要上传的双盲稿、数据材料包和 Disclosure 是否齐备"

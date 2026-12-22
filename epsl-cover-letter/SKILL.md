@@ -15,7 +15,7 @@ tags:
 examples:
   - Use epsl cover letter for this task
   - Help me apply epsl cover letter to my current project
-name_zh: "地球与行星科学快报投稿信"
+name_zh: "《Earth and Planetary Science Letters》投稿信"
 description_zh: "撰写投 Earth and Planetary Science Letters（EPSL）的投稿信和面向编辑的元数据：在信中用精确的科学论证突出前沿推进、证明符合 Letters 体例、匹配最合适的学科编辑，并提供无利益冲突的推荐审稿人。"
 examples_zh:
   - "帮我给 EPSL 写投稿信，突出这篇地球化学论文的前沿推进并推荐合适的学科编辑"

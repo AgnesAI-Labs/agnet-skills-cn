@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cfe tables figures for this task
   - Help me apply cfe tables figures to my current project
-name_zh: "财经研究图表规范"
+name_zh: "《财经研究》图表规范"
 description_zh: "定稿《财经研究》的回归表与图形：要求三线表、规范的脚注、控制列数与信息密度、提供变量定义表，并按 CSSCI 财经期刊审美处理图形配色、分辨率和数据来源标注。"
 examples_zh:
   - "我的主回归表列数太多还加边框，按《财经研究》的三线表规范重排"

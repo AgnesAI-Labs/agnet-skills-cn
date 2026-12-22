@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rfs writing style for this task
   - Help me apply rfs writing style to my current project
-name_zh: "RFS 金融研究评论写作风格"
-description_zh: "在识别、稳健性和图表都定型后，对《金融研究评论》（RFS）稿件做最终表达打磨：摘要与引言前两页把新问题和答案讲清楚，收紧过度保留的措辞与术语堆砌。"
+name_zh: "《The Review of Financial Studies》写作风格"
+description_zh: "在识别、稳健性和图表都定型后，对《The Review of Financial Studies》（RFS）稿件做最终表达打磨：摘要与引言前两页把新问题和答案讲清楚，收紧过度保留的措辞与术语堆砌。"
 examples_zh:
   - "帮我打磨 RFS 摘要和引言，让新发现前两页就能看到"
   - "这篇 RFS 稿子写得又长又绕，帮我收紧表达"

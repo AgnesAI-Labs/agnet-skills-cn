@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mgsci review process for this task
   - Help me apply mgsci review process to my current project
-name_zh: "INFORMS 管理科学审稿流程"
+name_zh: "《Management Science》审稿流程"
 description_zh: "解释 Management Science 的评审与决策机制：学系与领域编辑初筛、双盲审稿、跨系匹配门槛、官方审稿周期目标，以及如何解读决定信，帮助投稿前后建立预期。"
 examples_zh:
   - "Management Science 投稿后多久能出初审结果，是谁做决定"

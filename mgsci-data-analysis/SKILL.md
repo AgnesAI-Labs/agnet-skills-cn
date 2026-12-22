@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mgsci data analysis for this task
   - Help me apply mgsci data analysis to my current project
-name_zh: "INFORMS 管理科学数据分析"
+name_zh: "《Management Science》数据分析"
 description_zh: "执行并报告 Management Science 的分析部分：解析论文的证明与数值验证，或实证论文的识别、稳健性和推断，达到相关学系标准，并准备可供数据编辑核查的数据与代码披露复现包。"
 examples_zh:
   - "帮我把这篇 Management Science 实证论文的稳健性检验补齐并整理复现包"

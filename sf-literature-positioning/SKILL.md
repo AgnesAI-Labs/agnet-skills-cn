@@ -15,8 +15,8 @@ tags:
 examples:
   - Use sf literature positioning for this task
   - Help me apply sf literature positioning to my current project
-name_zh: "《社会力量》文献定位"
-description_zh: "帮助《社会力量》稿件面向广泛社会科学读者做紧凑的文献定位，在含参考文献1万字上限内凸显对学科整体而非狭窄领域的贡献。"
+name_zh: "《Social Forces》文献定位"
+description_zh: "帮助《Social Forces》稿件面向广泛社会科学读者做紧凑的文献定位，在含参考文献1万字上限内凸显对学科整体而非狭窄领域的贡献。"
 examples_zh:
   - "这篇《社会力量》稿件的文献综述太散，怎么在1万字限制内做出精准定位？"
   - "帮我梳理 Social Forces 稿件的文献贡献陈述，突出对广泛社会科学读者的意义"

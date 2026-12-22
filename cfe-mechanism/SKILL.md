@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cfe mechanism for this task
   - Help me apply cfe mechanism to my current project
-name_zh: "财经研究机制分析"
+name_zh: "《财经研究》机制分析"
 description_zh: "为《财经研究》实证稿件设计机制分析：该刊实证投稿几乎必备机制检验，需在路径 A/B/C 之间选择，遵循时间一致性与可证伪性原则，排除竞争性解释，并按本刊惯例把机制独立成节并写好机制表解读。"
 examples_zh:
   - "主回归稳健但没有机制，帮我按《财经研究》的惯例设计机制检验"

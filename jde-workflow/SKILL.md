@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jde workflow for this task
   - Help me apply jde workflow to my current project
-name_zh: "JDE 项目流程"
+name_zh: "《Journal of Development Economics》项目流程"
 description_zh: "决定下一个该用哪个 jde 子技能，或为 Journal of Development Economics 投稿排版从选题到返修答复的工作顺序；只做路由，不替代专项技能。"
 examples_zh:
   - "我这篇 JDE 稿件的识别策略定了，按流程下一步该先做分析还是图表？"

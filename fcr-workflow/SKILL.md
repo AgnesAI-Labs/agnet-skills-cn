@@ -14,7 +14,7 @@ tags:
 examples:
   - Use fcr workflow for this task
   - Help me apply fcr workflow to my current project
-name_zh: "大田作物研究项目流程"
+name_zh: "《Field Crops Research》项目流程"
 description_zh: "Field Crops Research 投稿的总入口，先按田间多季多环境的范围门槛判断是否契合，再根据稿件阶段和文章类型（原创论文、综述、短通讯、观点、Loomis 综述）分流到对应的 FCR 子技能。"
 examples_zh:
   - "我刚准备写一篇目标 Field Crops Research 的论文，该从哪个环节开始？"

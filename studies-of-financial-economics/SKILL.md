@@ -15,7 +15,7 @@ tags:
 examples:
   - Use studies of financial economics for this task
   - Help me apply studies of financial economics to my current project
-name_zh: "金融经济学研究期刊匹配"
+name_zh: "《金融经济学研究》期刊匹配"
 description_zh: "评估金融或经济稿件是否适合投《金融经济学研究》：覆盖资产定价、公司金融、金融风险与金融制度等方向，说明该刊不收版面费、双向匿名评审及体例要求，并评估问题明确性、识别策略和直接拒稿风险。"
 examples_zh:
   - "这篇关于金融风险传染的中文论文适合投《金融经济学研究》吗"

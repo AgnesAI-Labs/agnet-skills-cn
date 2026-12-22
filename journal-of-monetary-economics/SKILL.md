@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of monetary economics for this task
   - Help me apply journal of monetary economics to my current project
-name_zh: "JME 货币经济学期刊匹配"
+name_zh: "《Journal of Monetary Economics》期刊匹配"
 description_zh: "判断宏观经济与货币政策稿件是否适合 Journal of Monetary Economics，注重商业周期、货币财政政策、通胀与增长的定量理论结合数据，帮助检验模型是否真正回应宏观问题并完成体例与投稿前复核。"
 examples_zh:
   - "这篇货币政策 DSGE 稿适合投 Journal of Monetary Economics 吗？"

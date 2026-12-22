@@ -15,8 +15,8 @@ tags:
 examples:
   - Use artbull topic selection for this task
   - Help me apply artbull topic selection to my current project
-name_zh: "艺术通报选题定位"
-description_zh: "判断艺术史研究是否适合投《艺术通报》这一覆盖各时期各地区的学科旗舰刊，并确定如何框定贡献：标准是显著的艺术史新论而非局部描述，同时确认所需图像可合理获得复制许可。"
+name_zh: "《The Art Bulletin》选题定位"
+description_zh: "判断艺术史研究是否适合投《The Art Bulletin》这一覆盖各时期各地区的学科旗舰刊，并确定如何框定贡献：标准是显著的艺术史新论而非局部描述，同时确认所需图像可合理获得复制许可。"
 examples_zh:
   - "我这个冷门藏品的研究够不够艺术通报的学科级贡献，还是像一篇图录条目？"
   - "艺术通报选题阶段要不要先确认关键图像都能拿到版权？"

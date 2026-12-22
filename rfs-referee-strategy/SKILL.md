@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rfs referee strategy for this task
   - Help me apply rfs referee strategy to my current project
-name_zh: "RFS 金融研究评论审稿人策略"
-description_zh: "挑选《金融研究评论》（RFS）的建议和回避审稿人，并做审稿异议预演，提前想好审稿人最可能攻击的点，用于投稿信和稿件前置防御。"
+name_zh: "《The Review of Financial Studies》审稿人策略"
+description_zh: "挑选《The Review of Financial Studies》（RFS）的建议和回避审稿人，并做审稿异议预演，提前想好审稿人最可能攻击的点，用于投稿信和稿件前置防御。"
 examples_zh:
   - "RFS 投稿系统让我填推荐和回避审稿人，帮我列一份名单"
   - "帮我在投 RFS 前预演审稿人会挑哪些毛病"

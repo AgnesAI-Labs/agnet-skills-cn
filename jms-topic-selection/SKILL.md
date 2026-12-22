@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jms topic selection for this task
   - Help me apply jms topic selection to my current project
-name_zh: "管理研究杂志选题定位"
-description_zh: "判断一个研究问题是否适合《管理研究杂志》（JMS）：它应是扎根于管理现象的普遍管理理论问题，定量或定性均可，并把它与 AMJ、Organization Studies、JoM、SMJ 等候选期刊的比较纳入考量。"
+name_zh: "《Journal of Management Studies》选题定位"
+description_zh: "判断一个研究问题是否适合《Journal of Management Studies》（JMS）：它应是扎根于管理现象的普遍管理理论问题，定量或定性均可，并把它与 AMJ、Organization Studies、JoM、SMJ 等候选期刊的比较纳入考量。"
 examples_zh:
   - "我这个偏实践的现象，怎么把它提炼成 JMS 认可的管理理论问题？"
   - "手里有一个有趣发现，帮我判断投 JMS 合适还是去 AMJ 或 SMJ"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jru rebuttal for this task
   - Help me apply jru rebuttal to my current project
-name_zh: "风险与不确定性杂志审稿回复"
-description_zh: "收到《风险与不确定性杂志》（JRU）决定信后制定回复策略：把审稿意见整理成修改计划和回复信，处理审稿人之间的分歧，并在不显防御的前提下纠正误读。只起草回复，不编造证据或引用。"
+name_zh: "《Journal of Risk and Uncertainty》审稿回复"
+description_zh: "收到《Journal of Risk and Uncertainty》（JRU）决定信后制定回复策略：把审稿意见整理成修改计划和回复信，处理审稿人之间的分歧，并在不显防御的前提下纠正误读。只起草回复，不编造证据或引用。"
 examples_zh:
   - "JRU 返回 R&R，两位审稿人一个要理论一个要稳健性，帮我制定回复方案"
   - "审稿人误读了我的模型，帮我写一段既要纠正又不失礼的回复"

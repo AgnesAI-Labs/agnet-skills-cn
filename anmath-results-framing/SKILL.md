@@ -15,7 +15,7 @@ tags:
 examples:
   - Use anmath results framing for this task
   - Help me apply anmath results framing to my current project
-name_zh: "数学年刊主定理表述"
+name_zh: "《Annals of Mathematics》主定理表述"
 description_zh: "为 Annals of Mathematics 投稿精确陈述主定理、阐明其意义并相对于已有工作定位，让读者第一页就看出哪个是核心结果、哪些是推论；不负责写证明。"
 examples_zh:
   - "我的主结果在导言里只用一段话描述了，帮我改成精确的定理陈述并定位与已有工作的差距"

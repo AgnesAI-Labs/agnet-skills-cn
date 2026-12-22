@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jfe submission for this task
   - Help me apply jfe submission to my current project
-name_zh: "JFE 金融经济学杂志投稿检查"
-description_zh: "向《金融经济学杂志》（JFE）提交前的最终预检：排版、匿名、参考文献、图表、代码与数据存放、Editorial Manager 系统以及 850 美元投稿费等逐项核对。"
+name_zh: "《Journal of Financial Economics》投稿检查"
+description_zh: "向《Journal of Financial Economics》（JFE）提交前的最终预检：排版、匿名、参考文献、图表、代码与数据存放、Editorial Manager 系统以及 850 美元投稿费等逐项核对。"
 examples_zh:
   - "这周要投 JFE，帮我按 Editorial Manager 的要求检查匿名稿和附件文件"
   - "JFE 的投稿费和代码存放要求是什么？帮我核一遍投稿前清单"

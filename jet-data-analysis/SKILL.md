@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jet data analysis for this task
   - Help me apply jet data analysis to my current project
-name_zh: "经济理论杂志数值与计算内容"
-description_zh: "处理《经济理论杂志》论文中的数值、计算或经验内容：该刊以理论为先，算例、模拟与计算均衡必须服务于定理、说明或检验理论并保持可复现。"
+name_zh: "《Journal of Economic Theory》数值与计算内容"
+description_zh: "处理《Journal of Economic Theory》论文中的数值、计算或经验内容：该刊以理论为先，算例、模拟与计算均衡必须服务于定理、说明或检验理论并保持可复现。"
 examples_zh:
   - "我的 JET 理论论文加了一个数值算例，帮我检查它是否喧宾夺主"
   - "帮我把计算均衡的模拟结果整理成服从理论的简明展示"

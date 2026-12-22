@@ -15,7 +15,7 @@ tags:
 examples:
   - Use acr institutional standards for this task
   - Help me apply acr institutional standards to my current project
-name_zh: "会计研究制度与准则背景"
+name_zh: "《会计研究》制度与准则背景"
 description_zh: "撰写或核验《会计研究》稿件的制度与准则背景：把准则名称、文号、版本、生效与过渡时点、适用主体和豁免查准，因为条款细节的准确性是该刊审稿的硬门槛，并需论证制度变更的外生性。"
 examples_zh:
   - "帮我核对新收入准则的文号、施行时间和适用主体有没有写错"

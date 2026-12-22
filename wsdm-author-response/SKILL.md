@@ -15,7 +15,7 @@ tags:
 examples:
   - Use wsdm author response for this task
   - Help me apply wsdm author response to my current project
-name_zh: "WSDM 会议作者答复"
+name_zh: "WSDM 作者答复"
 description_zh: "针对历来不设审稿回复环节的 WSDM，讲清如何在投稿 PDF 里预先回应审稿质疑、投稿后向主席沟通的有限渠道、如何阅读无法回复的评审意见，以及把拒稿转化为下一届或兄弟会议投稿。"
 examples_zh:
   - "WSDM 没有 rebuttal，投稿前帮我做一轮对抗性预答辩，把可能的质疑写进 PDF"

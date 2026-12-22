@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jibs literature positioning for this task
   - Help me apply jibs literature positioning to my current project
-name_zh: "JIBS 国际商务研究杂志文献定位"
-description_zh: "把《国际商务研究杂志》（JIBS）稿件放进国际商务学术对话：加入真实的 IB 争论，用问题化质疑代替“研究很少”式的找缺口，并与 JIBS 经典及邻近 IB 期刊对话。"
+name_zh: "《Journal of International Business Studies》文献定位"
+description_zh: "把《Journal of International Business Studies》（JIBS）稿件放进国际商务学术对话：加入真实的 IB 争论，用问题化质疑代替“研究很少”式的找缺口，并与 JIBS 经典及邻近 IB 期刊对话。"
 examples_zh:
   - "我的引言还是“少有研究关注 X”这种找缺口写法，帮我改成问题化的 IB 定位"
   - "审稿人问我的文章如何与现有 IB 理论对话，帮我理清该加入哪场 IB 争论"

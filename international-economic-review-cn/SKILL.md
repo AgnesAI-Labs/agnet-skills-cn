@@ -16,7 +16,7 @@ tags:
 examples:
   - Use international economic review cn for this task
   - Help me apply international economic review cn to my current project
-name_zh: "国际经济评论投稿定位"
+name_zh: "《国际经济评论》投稿定位"
 description_zh: "为中国社科院世界经济与政治研究所主办的《国际经济评论》投稿做定位：该双月刊偏重国际经济格局、全球治理与开放政策的评论型和理论政策分析，核对顺序编码制体例与官方投稿要求并提示桌拒风险。"
 examples_zh:
   - "我的国际经贸格局评论文章适合投《国际经济评论》吗？"

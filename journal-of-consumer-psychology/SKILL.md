@@ -15,8 +15,8 @@ tags:
 examples:
   - Use journal of consumer psychology for this task
   - Help me apply journal of consumer psychology to my current project
-name_zh: "《消费者心理学杂志》期刊匹配"
-description_zh: "《消费者心理学杂志》（JCP，消费者心理学会官方刊）比 JCR 更偏向心理机制，要求以干净实验推进心理学理论并证明底层过程；该技能评估消费者心理稿件是否契合，适合基于心理理论的消费者判断、情感、动机和行为实验研究。"
+name_zh: "《Journal of Consumer Psychology》期刊匹配"
+description_zh: "《Journal of Consumer Psychology》（JCP，消费者心理学会官方刊）比 JCR 更偏向心理机制，要求以干净实验推进心理学理论并证明底层过程；该技能评估消费者心理稿件是否契合，适合基于心理理论的消费者判断、情感、动机和行为实验研究。"
 examples_zh:
   - "我的消费者决策实验适合投 JCP 还是 JCR？帮我比较两本刊的偏好"
   - "帮我把这篇消费者心理稿件的机制实验按《消费者心理学杂志》的理论和过程证据要求重新设计"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcadcg writing style for this task
   - Help me apply jcadcg writing style to my current project
-name_zh: "计算机辅助设计与图形学学报写作规范"
+name_zh: "《计算机辅助设计与图形学学报》写作规范"
 description_zh: "按《计算机辅助设计与图形学学报》体例撰写或打磨中文图形学论文：问题、方法、结果、结论四要素的报道性中英文摘要、中英文关键词、TP 中图分类号、20 字以内题目、GB/T 7714 中英文对照参考文献、法定计量单位与图题表题规范，以及首页的问题—不足—贡献—图形证据范式。"
 examples_zh:
   - "帮我把这篇《计算机辅助设计与图形学学报》投稿的摘要改写成四要素齐全的报道性摘要"

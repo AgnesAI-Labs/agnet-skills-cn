@@ -15,8 +15,8 @@ tags:
 examples:
   - Use artbull evidence and sources for this task
   - Help me apply artbull evidence and sources to my current project
-name_zh: "艺术通报证据与史料"
-description_zh: "为《艺术通报》文章整理和考辨非视觉证据：藏品、档案、原始文献、著录流传历史和技术检测结果，并严格引用；帮助处理断代、归属、赞助或流传链中的矛盾证据，不负责视觉分析。"
+name_zh: "《The Art Bulletin》证据与史料"
+description_zh: "为《The Art Bulletin》文章整理和考辨非视觉证据：藏品、档案、原始文献、著录流传历史和技术检测结果，并严格引用；帮助处理断代、归属、赞助或流传链中的矛盾证据，不负责视觉分析。"
 examples_zh:
   - "帮我梳理这件作品从委托合同到拍卖记录的流传证据，并规范引用档案馆藏号"
   - "两份档案对同一件作品的年代记载冲突，艺术通报文章的论证该怎么处理？"

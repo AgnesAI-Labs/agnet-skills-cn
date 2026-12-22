@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aejmac tables figures for this task
   - Help me apply aejmac tables figures to my current project
-name_zh: "AEJ 宏观经济学表格图表"
+name_zh: "《American Economic Journal: Macroeconomics》表格图表"
 description_zh: "按 AEA 排版规范和宏观惯例制作或修订 AEJ: Macro 图表：为脉冲响应图补置信带、单位和期限轴，整理模型拟合对比与矩匹配表，让乘数、峰值响应、福利成本等核心数量能从图中直接读出。"
 examples_zh:
   - "我的脉冲响应图没有置信带和期限轴，帮我按 AEA 规范改"

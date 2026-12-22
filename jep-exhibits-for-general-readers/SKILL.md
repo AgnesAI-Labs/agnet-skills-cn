@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jep exhibits for general readers for this task
   - Help me apply jep exhibits for general readers to my current project
-name_zh: "经济展望杂志大众图表"
-description_zh: "《经济展望杂志》的图表要面向广泛读者且一目了然：一张图只讲一个论点、图注自足、不用系数表和显著性星号，而是直观展示核心思想。"
+name_zh: "《Journal of Economic Perspectives》大众图表"
+description_zh: "《Journal of Economic Perspectives》的图表要面向广泛读者且一目了然：一张图只讲一个论点、图注自足、不用系数表和显著性星号，而是直观展示核心思想。"
 examples_zh:
   - "这张表是从论文里直接搬的回归表，帮我改成 JEP 读者看得懂的图"
   - "帮我把这些图精简，只保留真正推动文章论点的那几张"

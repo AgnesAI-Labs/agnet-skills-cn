@@ -15,7 +15,7 @@ tags:
 examples:
   - Use bjps tables figures for this task
   - Help me apply bjps tables figures to my current project
-name_zh: "BJPS 图表制作"
+name_zh: "《British Journal of Political Science》图表制作"
 description_zh: "为 British Journal of Political Science 稿件设计自洽易读的图表，兼顾 Cambridge 的尺寸限制（表格约 190×120 mm、图约 200×133 mm 且 ≥300 dpi）和字数预算。"
 examples_zh:
   - "帮我按 Cambridge 尺寸要求调整 BJPS 论文的结果表格和图"

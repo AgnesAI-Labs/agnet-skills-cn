@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell metabolism for this task
   - Help me apply cell metabolism to my current project
-name_zh: "《细胞·代谢》期刊定位"
+name_zh: "《Cell Metabolism》期刊定位"
 description_zh: "判断代谢或生理学稿件是否适合 Cell Metabolism：解读该刊对体内生理与疾病意义的机制研究偏好、框架与证据标准、行文体例、官方投稿复核要点和桌拒判据。"
 examples_zh:
   - "这篇代谢组学加小鼠表型的稿子适合投 Cell Metabolism 吗？"

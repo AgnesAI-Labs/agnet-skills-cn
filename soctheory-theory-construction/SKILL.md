@@ -15,8 +15,8 @@ tags:
 examples:
   - Use soctheory theory construction for this task
   - Help me apply soctheory theory construction to my current project
-name_zh: "社会学理论理论构建"
-description_zh: "构建《社会学理论》稿件的理论本身：从已定位的问题出发，转化为界定清楚的概念、明确机制、内部一致的命题与范围条件，让概念之间的关系由机制推出而非直接断言。"
+name_zh: "《Sociological Theory》理论构建"
+description_zh: "构建《Sociological Theory》稿件的理论本身：从已定位的问题出发，转化为界定清楚的概念、明确机制、内部一致的命题与范围条件，让概念之间的关系由机制推出而非直接断言。"
 examples_zh:
   - "帮我把 ST 论文里的命题细化成有概念定义和机制的完整理论"
   - "我的理论论文有命题但缺少概念界定，按 ST 的构建要求补上"

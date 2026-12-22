@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prai submission for this task
   - Help me apply prai submission to my current project
-name_zh: "模式识别与人工智能投稿检查"
+name_zh: "《模式识别与人工智能》投稿检查"
 description_zh: "通过《模式识别与人工智能》（PR&AI）官方投稿系统 manu46.magtech.com.cn 的「作者中心」提交前做投稿就绪审计：核对上传前病毒检查、18000~44000 字长文体例、约 200 字中文摘要和约 200 词英文摘要的四要素、3~5 个中英文关键词、TP 中图分类号、GB/T 7714 中英文对照参考文献、重复率检测红线与栏目类型，并分诊退稿风险。"
 examples_zh:
   - "明天要在 manu46.magtech.com.cn 提交 PR&AI 稿件，帮我按《模式识别与人工智能》要求做投稿检查"

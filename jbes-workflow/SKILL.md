@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jbes workflow for this task
   - Help me apply jbes workflow to my current project
-name_zh: "《商业与经济统计杂志》项目流程"
-description_zh: "作为《商业与经济统计杂志》（JBES）稿件分流技能，判断当前阶段应调用哪个 jbes 专项技能，并安排方法论文从选题到审稿回复的推进顺序。"
+name_zh: "《Journal of Business & Economic Statistics》项目流程"
+description_zh: "作为《Journal of Business & Economic Statistics》（JBES）稿件分流技能，判断当前阶段应调用哪个 jbes 专项技能，并安排方法论文从选题到审稿回复的推进顺序。"
 examples_zh:
   - "我在写 JBES 方法论文，帮我判断现在该用哪个 jbes 子技能"
   - "帮我把 JBES 从选题、理论验证到投稿和回复的流程理一遍"

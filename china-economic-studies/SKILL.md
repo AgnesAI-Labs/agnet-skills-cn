@@ -15,7 +15,7 @@ tags:
 examples:
   - Use china economic studies for this task
   - Help me apply china economic studies to my current project
-name_zh: "中国经济问题期刊定位"
+name_zh: "《中国经济问题》期刊定位"
 description_zh: "判断中文经济学稿件是否适合《中国经济问题》：该刊由厦门大学主办、不收版面费的经济学双月刊，适合中国经济增长、改革发展、财政金融、产业组织、区域经济、开放经济与两岸经济研究，并给出定位、摘要关键词体例和投稿复核建议。"
 examples_zh:
   - "我的两岸经贸研究适合投《中国经济问题》吗？"

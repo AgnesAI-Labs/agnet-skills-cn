@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ssc evidence for this task
   - Help me apply ssc evidence to my current project
-name_zh: "中国社会科学经验证据"
+name_zh: "《中国社会科学》经验证据"
 description_zh: "处理《中国社会科学》稿件中的经验证据：在定量、定性与历史比较方法之间按命题需要选择证据形态，并把回归系数等方法结果翻译成命题层面的思想发现，避免方法堆砌与证据和论证脱节。"
 examples_zh:
   - "我这篇稿子用了回归但说不清支撑了什么命题，帮我翻译成思想发现"

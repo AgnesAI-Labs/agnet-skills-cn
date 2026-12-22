@@ -14,8 +14,8 @@ tags:
 examples:
   - Use psci submission for this task
   - Help me apply psci submission to my current project
-name_zh: "心理科学投稿检查"
-description_zh: "通过 Manuscript Central 投递《心理科学》（Psychological Science）前的最后预检：字数格式合规（引言、讨论、脚注、致谢和附录合计不超过 2000 词）、150 词结构式摘要、APA 第 7 版格式、匿名化、研究透明声明以及带 DOI 的开放数据和材料。只做核查，不起草内容。"
+name_zh: "《Psychological Science》投稿检查"
+description_zh: "通过 Manuscript Central 投递《Psychological Science》前的最后预检：字数格式合规（引言、讨论、脚注、致谢和附录合计不超过 2000 词）、150 词结构式摘要、APA 第 7 版格式、匿名化、研究透明声明以及带 DOI 的开放数据和材料。只做核查，不起草内容。"
 examples_zh:
   - "明天要在 Manuscript Central 提交 Psychological Science 稿件，帮我检查字数格式和摘要"
   - "帮我核对这篇《心理科学》投稿的匿名化、研究透明声明和数据 DOI 是否齐全"

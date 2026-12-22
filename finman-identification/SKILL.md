@@ -14,7 +14,7 @@ tags:
 examples:
   - Use finman identification for this task
   - Help me apply finman identification to my current project
-name_zh: "财务管理识别策略"
+name_zh: "《Financial Management》识别策略"
 description_zh: "针对 Financial Management 稿件的因果与经济学可信度做压力测试，处理内生性公司政策选择、交错事件的双重差分、弱工具变量以及把相关关系伪装成传导渠道等问题，检验是否达到应用金融期刊的识别标准。"
 examples_zh:
   - "我的交错 DID 用的是普通双向固定效应，投 Financial Management 前怎么加固识别？"

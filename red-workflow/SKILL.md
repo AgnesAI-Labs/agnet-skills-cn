@@ -14,8 +14,8 @@ tags:
 examples:
   - Use red workflow for this task
   - Help me apply red workflow to my current project
-name_zh: "RED 经济动态评论项目流程"
-description_zh: "梳理《经济动态评论》（RED）稿件的全生命周期并给出技能路由：从确认动态定量定位、195 美元投稿费与 Editorial Manager 提交、单匿名双审稿人流程、代码优先的数据代码存档和 Option C 声明，一直到 R&R 修改。只负责编排，不撰写正文。"
+name_zh: "《Review of Economic Dynamics》项目流程"
+description_zh: "梳理《Review of Economic Dynamics》（RED）稿件的全生命周期并给出技能路由：从确认动态定量定位、195 美元投稿费与 Editorial Manager 提交、单匿名双审稿人流程、代码优先的数据代码存档和 Option C 声明，一直到 R&R 修改。只负责编排，不撰写正文。"
 examples_zh:
   - "准备投 RED，帮我按阶段梳理该用哪些 red-* 子技能"
   - "RED 投稿全流程里我漏了代码存档和投稿费，帮我排一个完整检查顺序"

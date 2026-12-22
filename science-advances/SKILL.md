@@ -14,7 +14,7 @@ tags:
 examples:
   - Use science advances for this task
   - Help me apply science advances to my current project
-name_zh: "《科学·进展》期刊匹配"
+name_zh: "《Science Advances》期刊匹配"
 description_zh: "判断多学科开放获取稿件是否适合 Science Advances：它比 Science 本刊范围更宽、意义门槛略低，但仍要求跨学科影响、方法严谨和清晰的社会或科学价值。"
 examples_zh:
   - "这篇跨学科论文适合投 Science Advances 吗？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aas experiments for this task
   - Help me apply aas experiments to my current project
-name_zh: "自动化学报实验与仿真设计"
+name_zh: "《自动化学报》实验与仿真设计"
 description_zh: "为《自动化学报》控制、自动化、机器人、模式识别方向稿件搭建证据链：从研究问题出发设计实验，选公平基线与对照，给出控制类稳定性/收敛性/鲁棒性分析和模式识别类指标与统计显著性，并规范消融、仿真与实物平台报告。"
 examples_zh:
   - "我的控制论文被质疑基线和调参不公平，帮我按自动化学报要求重写实验部分"

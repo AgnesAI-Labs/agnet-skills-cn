@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cre literature review for this task
   - Help me apply cre literature review to my current project
-name_zh: "中国农村经济文献综述"
+name_zh: "《中国农村经济》文献综述"
 description_zh: "为《中国农村经济》稿件撰写或修改文献综述，按理论文献（中外并重）、三农实证文献（中文为主）、本文位置三层结构搭建，补齐农户行为、土地制度等经典中文文献与理论根基。"
 examples_zh:
   - "我的综述全是英文文献，按《中国农村经济》要求补上国内三农经典"

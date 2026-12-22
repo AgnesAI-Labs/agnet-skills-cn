@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cc cover letter for this task
   - Help me apply cc cover letter to my current project
-name_zh: "《癌细胞》投稿信"
+name_zh: "《Cancer Cell》投稿信"
 description_zh: "为 Cancer Cell（Cell Press）投稿起草 cover letter 及可选的 presubmission inquiry，突出研究意义、期刊契合度、新颖性，并建议或回避审稿人、声明专投与预印本状态。"
 examples_zh:
   - "帮我写一封投 Cancer Cell 的 cover letter，突出机制和转化意义"

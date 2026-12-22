@@ -15,7 +15,7 @@ tags:
 examples:
   - Use spq review process for this task
   - Help me apply spq review process to my current project
-name_zh: "SPQ 审稿流程"
+name_zh: "《Social Psychology Quarterly》审稿流程"
 description_zh: "说明 SPQ 的评审方式：采用匿名评审，并会在送审前检查匿名是否到位、未做好遮蔽的稿件会被暂时退回；不同社会学社会心理学传统的审稿人各有权重，决定分为拒稿、修改再投与录用。"
 examples_zh:
   - "帮我了解 SPQ 的遮蔽审稿流程和被暂时退回的常见原因"

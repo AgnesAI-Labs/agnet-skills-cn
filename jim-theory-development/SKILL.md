@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jim theory development for this task
   - Help me apply jim theory development to my current project
-name_zh: "国际营销学杂志理论构建"
+name_zh: "《Journal of International Marketing》理论构建"
 description_zh: "搭建 JIM 稿件的跨国家概念框架：选择文化或制度视角，解释效应为何随国家而异并推导跨国假设，避免事后拿文化解释结果。"
 examples_zh:
   - "我的假设缺少为什么各国不同的原因，帮我用制度视角补上 JIM 的跨国论证"

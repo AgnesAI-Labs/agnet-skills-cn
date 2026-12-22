@@ -15,7 +15,7 @@ tags:
 examples:
   - Use msom tables figures for this task
   - Help me apply msom tables figures to my current project
-name_zh: "MSOM 图表制作"
+name_zh: "《Manufacturing & Service Operations Management》图表制作"
 description_zh: "按 INFORMS 体例为 MSOM 稿件制作图表：分析类工作是数值研究表、策略结构和敏感性图，实证类工作是回归与识别表，并要在强制 32 页上限的官方单栏模板内放下，记号与正文一致。"
 examples_zh:
   - "MSOM 是硬性 32 页上限，帮我把图表压缩并整理进官方模板"

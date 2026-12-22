@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sci statistics for this task
   - Help me apply sci statistics to my current project
-name_zh: "《科学》统计与可复现性"
+name_zh: "《Science》统计与可复现性"
 description_zh: "落实 Science（AAAS）的统计与可复现性报告要求：说明样本量 n 与重复单位、检验选择及前提、效应量与不确定性、多重比较校正、随机化与盲法，以及适用时的预注册。"
 examples_zh:
   - "帮我按 Science 要求检查统计报告，现在只有 P 值没有效应量和 n"

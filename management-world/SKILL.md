@@ -14,7 +14,7 @@ tags:
 examples:
   - Use management world for this task
   - Help me apply management world to my current project
-name_zh: "管理世界选刊定位"
+name_zh: "《管理世界》选刊定位"
 description_zh: "评估中文社科与经济管理稿件是否适合《管理世界》，围绕中国管理实践与制度情境、企业和公共政策问题，检查方法、体例与可操作性政策建议，并给出高频拒稿风险与改投方向。"
 examples_zh:
   - "我这篇企业创新政策研究适合投《管理世界》吗"

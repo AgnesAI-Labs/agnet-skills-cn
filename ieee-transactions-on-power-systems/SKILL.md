@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on power systems for this task
   - Help me apply ieee transactions on power systems to my current project
-name_zh: "IEEE TPWRS 期刊匹配"
+name_zh: "《IEEE Transactions on Power Systems》期刊匹配"
 description_zh: "评估电力系统论文是否适合投 IEEE 电力系统汇刊（TPWRS），要求系统级方法论贡献并在标准测试系统或真实电网算例上对照有意义基线验证，覆盖电网运行、稳定、市场与新能源接入。"
 examples_zh:
   - "我的配电网优化调度论文投 IEEE TPWRS 合适吗？"

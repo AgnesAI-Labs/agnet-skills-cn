@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jue replication package for this task
   - Help me apply jue replication package to my current project
-name_zh: "城市经济学杂志复现包"
-description_zh: "按《城市经济学杂志》（JUE）的强制复现政策整理数据与代码提交，尤其是地理编码、受限或专有空间数据；搭建合规的复现文件夹和保密数据访问路径。不负责跑分析或写正文。"
+name_zh: "《Journal of Urban Economics》复现包"
+description_zh: "按《Journal of Urban Economics》（JUE）的强制复现政策整理数据与代码提交，尤其是地理编码、受限或专有空间数据；搭建合规的复现文件夹和保密数据访问路径。不负责跑分析或写正文。"
 examples_zh:
   - "我的 JUE 论文用了受限地块数据，强制复现政策下该怎么建复现文件夹"
   - "帮我把地理编码和 GIS 处理流程整理成 JUE 要求的可复现代码包"

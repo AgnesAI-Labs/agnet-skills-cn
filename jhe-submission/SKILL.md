@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jhe submission for this task
   - Help me apply jhe submission to my current project
-name_zh: "JHE 健康经济学杂志投稿检查"
-description_zh: "通过 Elsevier Editorial Manager 向《健康经济学杂志》（JHE）提交前的最后预检：单匿名评审、关键词、各项声明、数据可用性声明，以及不设篇幅限制和短文的安排。"
+name_zh: "《Journal of Health Economics》投稿检查"
+description_zh: "通过 Elsevier Editorial Manager 向《Journal of Health Economics》（JHE）提交前的最后预检：单匿名评审、关键词、各项声明、数据可用性声明，以及不设篇幅限制和短文的安排。"
 examples_zh:
   - "明天投 JHE，帮我核对 Editorial Manager 需要的声明和数据可用性说明"
   - "JHE 是单盲评审，我现在的匿名处理是不是过度了？帮我检查"

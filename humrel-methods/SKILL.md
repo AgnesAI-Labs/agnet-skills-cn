@@ -14,7 +14,7 @@ tags:
 examples:
   - Use humrel methods for this task
   - Help me apply humrel methods to my current project
-name_zh: "Human Relations 研究设计"
+name_zh: "《Human Relations》研究设计"
 description_zh: "为 Human Relations 稿件选择并论证研究设计，包括定性/民族志、批判、定量与混合方法，并设定相应的严谨性与透明度标准，适用于方法路线已定但抽样逻辑、效度或合并理由说不清的情况；不做分析。"
 examples_zh:
   - "我的 HR 定性研究该用民族志还是案例研究，抽样逻辑和可信度怎么论证？"

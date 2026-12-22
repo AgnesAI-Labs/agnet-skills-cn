@@ -14,7 +14,7 @@ tags:
 examples:
   - Use orgstud methods for this task
   - Help me apply orgstud methods to my current project
-name_zh: "组织研究研究设计"
+name_zh: "《Organization Studies》研究设计"
 description_zh: "论证 Organization Studies 的研究设计：在质性/民族志、过程、历史或定量之间选择，并达到该刊审稿人期待的严谨与透明度标准。该刊以质性、民族志、过程与历史研究为重心，但不预设方法优劣，关键是设计契合理论问题且执行有功力；不负责执行分析。"
 examples_zh:
   - "我是选质性过程设计还是定量设计更合适投 Organization Studies？"

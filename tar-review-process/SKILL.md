@@ -15,8 +15,8 @@ tags:
 examples:
   - Use tar review process for this task
   - Help me apply tar review process to my current project
-name_zh: "会计评论审稿流程"
-description_zh: "说明《会计评论》（TAR）的评审与决定机制：编辑分派、双盲两位审稿人模型、各类决定结果以及发表后诚信规则，并帮助读懂 TAR 决定信里的信号，为等待或回复评审结果设定合理预期。"
+name_zh: "《The Accounting Review》审稿流程"
+description_zh: "说明《The Accounting Review》（TAR）的评审与决定机制：编辑分派、双盲两位审稿人模型、各类决定结果以及发表后诚信规则，并帮助读懂 TAR 决定信里的信号，为等待或回复评审结果设定合理预期。"
 examples_zh:
   - "刚收到 TAR 的编辑决定信，帮我读懂修回和拒稿信号分别是什么意思"
   - "投《会计评论》前我想了解它的双盲两位审稿人流程和一般在审时间"

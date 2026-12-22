@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ca a cancer journal for clinicians for this task
   - Help me apply ca a cancer journal for clinicians to my current project
-name_zh: "CA 临床医师癌症杂志匹配"
+name_zh: "《CA: A Cancer Journal for Clinicians》匹配"
 description_zh: "判断肿瘤学稿件是否适合美国癌症协会旗舰刊 CA: A Cancer Journal for Clinicians，该刊以权威特邀综述、临床实践更新和年度 Cancer Statistics 著称，重点评估文章类型匹配、证据门槛与桌拒风险。"
 examples_zh:
   - "我写的这篇肿瘤临床进展综述适合投 CA 吗？"

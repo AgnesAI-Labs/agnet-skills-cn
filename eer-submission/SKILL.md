@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eer submission for this task
   - Help me apply eer submission to my current project
-name_zh: "欧洲经济评论投稿检查"
+name_zh: "《European Economic Review》投稿检查"
 description_zh: "通过 Editorial Manager 向 European Economic Review 投稿前的最终核查：投稿费、单匿名评审、Elsevier 格式与刊物体例、各类声明以及数据与复现政策的披露；不负责起草内容。"
 examples_zh:
   - "明天要在 Editorial Manager 投 EER 了，帮我把投稿费、格式和声明清单核对一遍"

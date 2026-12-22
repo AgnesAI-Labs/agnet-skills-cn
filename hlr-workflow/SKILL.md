@@ -14,7 +14,7 @@ tags:
 examples:
   - Use hlr workflow for this task
   - Help me apply hlr workflow to my current project
-name_zh: "哈佛法律评论项目流程"
+name_zh: "《Harvard Law Review》项目流程"
 description_zh: "哈佛法律评论投稿全流程的路由技能：按学生编辑、多刊同投与 expedite 的特殊机制，依阶段把作者导向选题、查新、论点、结构、引注、投稿或录用后编辑等对应 hlr- 子技能；只做分派，不生成内容。"
 examples_zh:
   - "我刚开始准备投 HLR，现在该先做什么、用哪个子技能？"

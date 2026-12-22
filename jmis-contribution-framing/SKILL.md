@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmis contribution framing for this task
   - Help me apply jmis contribution framing to my current project
-name_zh: "管理信息系统杂志贡献凝练"
-description_zh: "把《管理信息系统杂志》（JMIS）的结果提炼为对信息系统管理与经济学对话的明确推进，写清理论与管理启示，并让引言中的“我们发现”与讨论部分的主张彼此对齐，回应贡献是应用研究或增量研究的质疑。"
+name_zh: "《Journal of Management Information Systems》贡献凝练"
+description_zh: "把《Journal of Management Information Systems》（JMIS）的结果提炼为对信息系统管理与经济学对话的明确推进，写清理论与管理启示，并让引言中的“我们发现”与讨论部分的主张彼此对齐，回应贡献是应用研究或增量研究的质疑。"
 examples_zh:
   - "EIC 说我的论文只是把经济学结论放到 IT 情境里，帮我重写贡献陈述和讨论"
   - "帮我把这篇平台经济研究对 JMIS 信息系统管理对话的推进说清楚"

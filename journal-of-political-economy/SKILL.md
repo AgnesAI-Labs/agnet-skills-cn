@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of political economy for this task
   - Help me apply journal of political economy to my current project
-name_zh: "JPE 政治经济学期刊匹配"
+name_zh: "《Journal of Political Economy》期刊匹配"
 description_zh: "评估经济学稿件能否达到芝加哥编辑的 Journal of Political Economy 一般兴趣顶刊标准，重视价格理论传统、激励与均衡的经济逻辑，无论理论还是实证都需以清晰经济学框架回应广泛读者，并附投稿前检查。"
 examples_zh:
   - "这篇激励机制的实证稿能投 Journal of Political Economy 吗？"

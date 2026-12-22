@@ -15,7 +15,7 @@ tags:
 examples:
   - Use global change biology for this task
   - Help me apply global change biology to my current project
-name_zh: "全球变化生物学期刊匹配"
+name_zh: "《Global Change Biology》期刊匹配"
 description_zh: "判断生物学或生态学稿件是否适合投《Global Change Biology》：该刊要求有明确的全球变化驱动因子（气候变暖、CO2 升高、降水变化、氮沉降、土地利用变化）并与分子到生态系统尺度的机制证据结合，梳理选题契合度、改写框架、写作体例和初审拒稿风险。"
 examples_zh:
   - "我这篇研究氮沉降对森林土壤微生物影响的稿子，投 Global Change Biology 够不够匹配？"

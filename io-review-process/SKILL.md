@@ -15,7 +15,7 @@ tags:
 examples:
   - Use io review process for this task
   - Help me apply io review process to my current project
-name_zh: "国际组织审稿流程"
+name_zh: "《International Organization》审稿流程"
 description_zh: "解释 International Organization 如何评审稿件：双盲同行评审、专家 IR 审稿人、匿名意见返回作者、决定与 R&R 流程，以及该刊在最终录用前对定量结果和形式证明的独特核验步骤。"
 examples_zh:
   - "International Organization 从条件录用到最终录用还要核验什么？"

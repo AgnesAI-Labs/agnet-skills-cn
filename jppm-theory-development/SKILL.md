@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jppm theory development for this task
   - Help me apply jppm theory development to my current project
-name_zh: "公共政策与营销杂志理论构建"
+name_zh: "《Journal of Public Policy & Marketing》理论构建"
 description_zh: "为 JPP&M 稿件搭建概念框架：解释某项政策工具为何、对谁、通过什么机制改变市场行为，以及可能带来哪些意外后果，如替代效应或信息过载。只构建政策工具的理论，不负责研究设计。"
 examples_zh:
   - "我的稿子只说政策会有效，帮我补上为什么有效、对谁有效的机制框架"

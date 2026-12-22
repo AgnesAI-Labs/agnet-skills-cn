@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhr data analysis for this task
   - Help me apply jhr data analysis to my current project
-name_zh: "JHR 人力资源杂志数据分析"
-description_zh: "构建或审查《人力资源杂志》（JHR）的实证流水线：样本构建、设计导向的因果估计与正确的聚类、稳健性、与前人已发表结果的对照估计、在线附录材料和可复现分析。"
+name_zh: "《Journal of Human Resources》数据分析"
+description_zh: "构建或审查《Journal of Human Resources》（JHR）的实证流水线：样本构建、设计导向的因果估计与正确的聚类、稳健性、与前人已发表结果的对照估计、在线附录材料和可复现分析。"
 examples_zh:
   - "帮我梳理 JHR 稿子的样本流失和合并规则，并把前人估计对照表补齐"
   - "我的实证代码还没到能复现的程度，按 JHR 的要求该补哪些环节？"

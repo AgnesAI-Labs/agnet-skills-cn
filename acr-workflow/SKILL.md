@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acr workflow for this task
   - Help me apply acr workflow to my current project
-name_zh: "会计研究投稿流程"
+name_zh: "《会计研究》投稿流程"
 description_zh: "《会计研究》投稿工作的路由器：根据当前症状（会计还是金融定位、选题缺贡献、文献没进脉络、识别不过关、缺机制或稳健性、准备投稿等）判断下一个应调用的 acr-* 子技能，不替代各专用技能本身。"
 examples_zh:
   - "我的《会计研究》稿子现在不知道该先改哪里，帮我看看下一步用哪个技能"

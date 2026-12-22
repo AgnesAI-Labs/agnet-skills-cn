@@ -15,8 +15,8 @@ tags:
 examples:
   - Use restat tables figures for this task
   - Help me apply restat tables figures to my current project
-name_zh: "REStat 经济学与统计学评论图表制作"
-description_zh: "制作或修改《经济学与统计学评论》（REStat）稿件的图表，使主结果能在一张表或一幅图中看清：遵循 AEA/REStat 体例，允许星号但须在括号中报告标准误，注释需自含样本、设定和聚类信息。只做呈现，不重跑估计。"
+name_zh: "《The Review of Economics and Statistics》图表制作"
+description_zh: "制作或修改《The Review of Economics and Statistics》（REStat）稿件的图表，使主结果能在一张表或一幅图中看清：遵循 AEA/REStat 体例，允许星号但须在括号中报告标准误，注释需自含样本、设定和聚类信息。只做呈现，不重跑估计。"
 examples_zh:
   - "帮我把 REStat 论文的主结果压缩成一张自含式主表，并补全注释"
   - "我的事件研究图缺少置信区间，按 REStat 体例该怎么改？"

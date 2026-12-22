@@ -15,7 +15,7 @@ tags:
 examples:
   - Use isr review process for this task
   - Help me apply isr review process to my current project
-name_zh: "ISR 审稿流程"
+name_zh: "《Information Systems Research》审稿流程"
 description_zh: "说明 ISR 如何处理投稿：主编先做适配筛选，再由领域编辑主导、副编辑和审稿人参与的双匿名评审流程，帮助作者看懂决定信中的等级与修改方向，建立合理的轮次与时间预期；不负责起草回复。"
 examples_zh:
   - "ISR 的决定信里写的是大修还是小修？帮我解读一下主编和领域编辑的意思"

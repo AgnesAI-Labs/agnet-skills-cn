@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cc study design for this task
   - Help me apply cc study design to my current project
-name_zh: "《癌细胞》实验设计"
+name_zh: "《Cancer Cell》实验设计"
 description_zh: "设计或审查 Cancer Cell 研究的实验方案，要求在体外、体内和人体肿瘤系统中进行正交验证，并处理对照、重复、样本量、随机化和盲法。"
 examples_zh:
   - "我的机制只在细胞系验证，Cancer Cell 审稿人会要哪些体内和人体验证？"

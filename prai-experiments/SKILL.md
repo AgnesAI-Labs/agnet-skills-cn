@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prai experiments for this task
   - Help me apply prai experiments to my current project
-name_zh: "模式识别与人工智能实验设计"
+name_zh: "《模式识别与人工智能》实验设计"
 description_zh: "为《模式识别与人工智能》（PR&AI）论文设计并呈现模式识别与机器学习实验：拆解研究问题、设置公平基线与统一数据划分和算力、选择准确率/F1/mAP/IoU/AUC 等指标、报告多次运行均值±标准差与显著性检验、安排消融和复杂度分析，并防范数据泄漏与评测污染。让每条主张都有可核查的实验证据。"
 examples_zh:
   - "帮我给这篇投 PR&AI 的检测论文设计基线和消融实验，并说明怎么报告显著性检验"

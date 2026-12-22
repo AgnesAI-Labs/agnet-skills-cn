@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jqte fit positioning for this task
   - Help me apply jqte fit positioning to my current project
-name_zh: "数量经济技术经济研究匹配定位"
+name_zh: "《数量经济技术经济研究》匹配定位"
 description_zh: "判断稿件是否适合《数量经济技术经济研究》，并在动笔大改前确定贡献框架：测度、预测、方法应用还是干净因果。最常见用途是避免把扎实的测度论文硬包装成弱因果研究，并引导真正干净因果的稿件改投他刊。"
 examples_zh:
   - "我有 TFP 测度结果，纠结该按测度投本刊还是包装成因果"

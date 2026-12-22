@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jmis rebuttal for this task
   - Help me apply jmis rebuttal to my current project
-name_zh: "管理信息系统杂志审稿回复"
-description_zh: "规划并起草《管理信息系统杂志》（JMIS）大修或小修决定的回复信：逐条回应主编、副编辑和双盲审稿人关于识别、测量、贡献与稳健性的关切，并指向修改稿中的具体位置。"
+name_zh: "《Journal of Management Information Systems》审稿回复"
+description_zh: "规划并起草《Journal of Management Information Systems》（JMIS）大修或小修决定的回复信：逐条回应主编、副编辑和双盲审稿人关于识别、测量、贡献与稳健性的关切，并指向修改稿中的具体位置。"
 examples_zh:
   - "收到 JMIS 大修，副编辑和审稿人对识别策略意见不一，帮我规划回复策略"
   - "把这轮 JMIS 审稿意见整理成逐条回复信，每一条标出修改稿位置"

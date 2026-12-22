@@ -13,7 +13,7 @@ tags:
 examples:
   - Use robocup for this task
   - Help me apply robocup to my current project
-name_zh: "RoboCup 机器人竞赛会议匹配"
+name_zh: "RoboCup 会议匹配"
 description_zh: "判断计算机与机器人学稿件是否适合 RoboCup Symposium：聚焦机器人足球、救援、服务机器人、具身智能基准与多智能体研究，评估会议契合、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
   - "这篇机器人足球多智能体论文适不适合投 RoboCup Symposium？"

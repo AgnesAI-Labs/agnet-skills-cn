@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eer rebuttal for this task
   - Help me apply eer rebuttal to my current project
-name_zh: "欧洲经济评论审稿回复"
+name_zh: "《European Economic Review》审稿回复"
 description_zh: "收到 European Economic Review 的 R&R 或拒稿申诉依据后，规划修订并起草逐点回复信：衡量审稿意见冲突、安排补充分析，并处理 EER 每篇投稿仅一次正式申诉的规则；不跑新估计也不重写全文。"
 examples_zh:
   - "刚收到 EER 的 R&R，两位审稿人意见冲突，帮我定修订优先级并起草回复信"

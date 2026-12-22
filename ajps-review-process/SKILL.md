@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ajps review process for this task
   - Help me apply ajps review process to my current project
-name_zh: "美国政治学杂志审稿流程"
-description_zh: "解析《美国政治学杂志》(AJPS) 的双盲评审、编辑初筛、决定类型，以及纯方法类 Research Note、Correspondence 和录用后的第三方复现核验，帮助预判拒稿原因并据此塑造论文。"
+name_zh: "《American Journal of Political Science》审稿流程"
+description_zh: "解析《American Journal of Political Science》(AJPS) 的双盲评审、编辑初筛、决定类型，以及纯方法类 Research Note、Correspondence 和录用后的第三方复现核验，帮助预判拒稿原因并据此塑造论文。"
 examples_zh:
   - "帮我按 AJPS 的审稿标准压测这篇论文最可能被拒的点"
   - "我的元分析论文该投 AJPS 的 Article 还是 Research Note，审稿流程有什么不同"

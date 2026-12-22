@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jebo tables figures for this task
   - Help me apply jebo tables figures to my current project
-name_zh: "JEBO 图表制作"
+name_zh: "《Journal of Economic Behavior & Organization》图表制作"
 description_zh: "为 Journal of Economic Behavior & Organization 稿件制作能让行为比较一目了然的图表：处理组柱状图、按轮次变化的动态图、分布图和回归表，让机制本身在图中可见。"
 examples_zh:
   - "帮我把这篇 JEBO 实验论文的处理组对比和逐轮贡献做成清晰的图，而不是一堆系数"

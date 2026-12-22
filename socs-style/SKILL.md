@@ -14,7 +14,7 @@ tags:
 examples:
   - Use socs style for this task
   - Help me apply socs style to my current project
-name_zh: "社会学研究学理文风"
+name_zh: "《社会学研究》学理文风"
 description_zh: "润色《社会学研究》稿件的语言，去掉“加强、完善、推进”式的政策汇报腔和炫方法的纯技术腔，恢复学理克制的社会学语域，用段首主题句承载判断，让每个大词都能兑现为机制和边界。"
 examples_zh:
   - "帮我删掉这篇稿子里的政策汇报腔和堆砌的大词"

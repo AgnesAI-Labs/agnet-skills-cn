@@ -16,7 +16,7 @@ tags:
 examples:
   - Use nature reviews clinical oncology for this task
   - Help me apply nature reviews clinical oncology to my current project
-name_zh: "《自然综述·临床肿瘤学》期刊匹配"
+name_zh: "《Nature Reviews Clinical Oncology》期刊匹配"
 description_zh: "临床肿瘤学综述或观点稿件与 Nature Reviews Clinical Oncology 的契合度：该刊几乎全为约稿的权威综述和前瞻性观点，不发临床试验或原始队列，需提出经编辑认可或接受的选题提案。"
 examples_zh:
   - "我写了一篇免疫治疗综述想投 Nature Reviews Clinical Oncology，可行吗？"

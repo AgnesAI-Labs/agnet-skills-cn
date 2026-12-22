@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cte submission for this task
   - Help me apply cte submission to my current project
-name_zh: "财贸经济投稿检查"
+name_zh: "《财贸经济》投稿检查"
 description_zh: "《财贸经济》提交前的预检清单：核对 DOC 或 DOCX 格式、章节编号、1.5–2.5 万字量级、摘要与关键词、JEL 分类、匿名评审处理（自引、致谢、基金、文件属性）、参考文献格式、查重、数据来源透明和补充材料，并提醒投稿前核对官网当年投稿须知。"
 examples_zh:
   - "明天就要投《财贸经济》了，帮我按投稿清单检查格式、匿名化和参考文献"

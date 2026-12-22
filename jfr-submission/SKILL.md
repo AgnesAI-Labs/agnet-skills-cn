@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jfr submission for this task
   - Help me apply jfr submission to my current project
-name_zh: "金融研究投稿检查"
+name_zh: "《金融研究》投稿检查"
 description_zh: "向《金融研究》投稿前的最终核对：约 2 万字篇幅、200 字左右摘要、3–5 个中文关键词、3 个 JEL 分类号、①②③ 连续编号脚注、jryj.org.cn 在线投稿系统、双盲匿名和文档规范。"
 examples_zh:
   - "准备投《金融研究》，帮我核对摘要字数、JEL 码和脚注编号是否符合来稿须知"

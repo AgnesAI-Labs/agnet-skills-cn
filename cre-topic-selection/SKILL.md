@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cre topic selection for this task
   - Help me apply cre topic selection to my current project
-name_zh: "中国农村经济选题定位"
+name_zh: "《中国农村经济》选题定位"
 description_zh: "在选题阶段为《中国农村经济》稿件检验三农场景契合度、理论根基和可枚举的边际贡献，处理投稿方向选择，产出贡献句模板与三农契合清单。"
 examples_zh:
   - "我想冲《中国农村经济》，这个选题够不够三农？"

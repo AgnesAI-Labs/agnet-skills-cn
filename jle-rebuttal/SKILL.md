@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jle rebuttal for this task
   - Help me apply jle rebuttal to my current project
-name_zh: "法律与经济学杂志审稿回复"
+name_zh: "《The Journal of Law and Economics》审稿回复"
 description_zh: "JLE 的 R&R 或条件接收决定信到达后，起草审稿人回复信与修改计划：把意见分成必做、可辩和暂缓，并制定重返审稿的策略。"
 examples_zh:
   - "JLE 给了 R&R，帮我给审稿意见分类并起草回复信和修改计划"

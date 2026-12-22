@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aej macroeconomics for this task
   - Help me apply aej macroeconomics to my current project
-name_zh: "AEJ 宏观经济学期刊匹配"
+name_zh: "《American Economic Journal: Macroeconomics》期刊匹配"
 description_zh: "判断宏观经济学稿件是否适合 American Economic Journal: Macroeconomics：涵盖宏观、货币、增长与商业周期研究，兼收 DSGE、HANK 等定量结构模型和实证宏观，要求模型纪律或实证识别达到一流水准。"
 examples_zh:
   - "我的货币政策 DSGE 论文投 AEJ Macro 匹配度如何？"

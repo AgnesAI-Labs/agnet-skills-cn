@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jhr workflow for this task
   - Help me apply jhr workflow to my current project
-name_zh: "JHR 人力资源杂志项目流程"
-description_zh: "面向《人力资源杂志》（JHR）投稿的路由技能：按当前阶段从选题、贡献凝练、识别、数据分析、图表、写作、复现、审稿流程、投稿到回复中推荐下一个 jhr-* 技能。"
+name_zh: "《Journal of Human Resources》项目流程"
+description_zh: "面向《Journal of Human Resources》（JHR）投稿的路由技能：按当前阶段从选题、贡献凝练、识别、数据分析、图表、写作、复现、审稿流程、投稿到回复中推荐下一个 jhr-* 技能。"
 examples_zh:
   - "准备投 JHR，不确定现在先做识别还是先写贡献，帮我指个方向"
   - "给我一份 JHR 投稿的全流程技能导航"

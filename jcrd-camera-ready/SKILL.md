@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcrd camera ready for this task
   - Help me apply jcrd camera ready to my current project
-name_zh: "计算机研究与发展定稿与校样"
+name_zh: "《计算机研究与发展》定稿与校样"
 description_zh: "《计算机研究与发展》稿件录用后的定稿与校样工作：从双盲版恢复作者与单位署名，补全基金项目号、作者简介和通信作者，终校中英文题名摘要关键词与中图分类号，核对 GB/T 7714 参考文献、图表清晰度、DOI 与校样修改幅度，并把代码数据链接永久化。"
 examples_zh:
   - "我的论文被《计算机研究与发展》录用了，定稿时要补哪些作者信息和基金编号？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cte literature review for this task
   - Help me apply cte literature review to my current project
-name_zh: "财贸经济文献综述"
+name_zh: "《财贸经济》文献综述"
 description_zh: "撰写或修改《财贸经济》稿件的文献综述：按理论文献、财经领域实证文献、本文定位三层结构组织，要求中外文献配比合理（中文约 40%–60%、理论文献不低于 20%、近五年文献不低于 40%），同时对话国内财经权威期刊和中国制度背景，避免罗列式堆砌。"
 examples_zh:
   - "我的《财贸经济》文献综述全是英文顶刊，怎么补中文财经文献和理论根基？"

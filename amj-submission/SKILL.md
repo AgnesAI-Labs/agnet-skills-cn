@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amj submission for this task
   - Help me apply amj submission to my current project
-name_zh: "管理学会期刊投稿检查"
+name_zh: "《Academy of Management Journal》投稿检查"
 description_zh: "在 ScholarOne 门户为 AMJ 投稿做最终提交前检查，包括双盲匿名化、AOM 体例格式、所需文件与伦理声明，确认稿件可随时提交。"
 examples_zh:
   - "这周要投 AMJ，帮我检查 ScholarOne 需要的匿名稿、标题页和封面材料是否齐"

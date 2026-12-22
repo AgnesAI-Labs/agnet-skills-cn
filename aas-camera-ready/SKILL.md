@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aas camera ready for this task
   - Help me apply aas camera ready to my current project
-name_zh: "自动化学报录用定稿与校样"
+name_zh: "《自动化学报》录用定稿与校样"
 description_zh: "稿件被《自动化学报》录用后的收尾清单：从匿名稿恢复作者署名、单位、基金和作者简介，套用本刊定稿模板，终校中英文摘要与 GB/T 7714 参考文献，逐处核对清样，并了解样刊与稿酬安排。"
 examples_zh:
   - "《自动化学报》录用后要交定稿了，帮我检查署名、基金和参考文献格式"

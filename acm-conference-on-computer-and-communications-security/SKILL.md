@@ -17,7 +17,7 @@ tags:
 examples:
   - Use acm conference on computer and communications security for this task
   - Help me apply acm conference on computer and communications security to my current project
-name_zh: "ACM CCS 计算机与通信安全会议匹配"
+name_zh: "ACM CCS 会议匹配"
 description_zh: "ACM CCS 安全旗舰的选会参考：确认隐私、密码学、软件与系统安全、Web 与网络安全论文是否契合，并提供贡献重定位、证据标准、投稿周期核查、审稿回复准备与桌拒风险提示。"
 examples_zh:
   - "我的系统安全漏洞检测论文投 ACM CCS 有没有戏，需要补什么证据？"

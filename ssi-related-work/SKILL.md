@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ssi related work for this task
   - Help me apply ssi related work to my current project
-name_zh: "中国科学信息科学相关工作"
+name_zh: "《中国科学：信息科学》相关工作"
 description_zh: "撰写《中国科学：信息科学》（SSI）稿件的相关工作与文献综述：采用差异优先的定位写法，清楚说明本文与已有工作的区别，均衡覆盖国内外文献，按技术脉络组织评述，并处理自引与参考文献著录规范，支撑创新高度的论证。"
 examples_zh:
   - "帮我改写这篇 SSI 论文的相关工作，突出和已有工作的具体差异"

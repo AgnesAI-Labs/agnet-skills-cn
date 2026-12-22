@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aos writing style for this task
   - Help me apply aos writing style to my current project
-name_zh: "会计组织与社会写作规范"
-description_zh: "打磨《会计、组织与社会》稿件的行文，要求论证持续推进、理论与证据交织，摘要自成一体，在没有硬性字数上限的情况下保持篇幅克制，并完成双匿名审稿所需的彻底匿名化。"
+name_zh: "《Accounting, Organizations and Society》写作规范"
+description_zh: "打磨《Accounting, Organizations and Society》稿件的行文，要求论证持续推进、理论与证据交织，摘要自成一体，在没有硬性字数上限的情况下保持篇幅克制，并完成双匿名审稿所需的彻底匿名化。"
 examples_zh:
   - "帮我把 AOS 的初稿从描述性写法改成有持续论证的写法，摘要也重写一下"
   - "AOS 双匿名审稿前，帮我把正文里会暴露作者身份的地方清理掉"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use est figures and tables for this task
   - Help me apply est figures and tables to my current project
-name_zh: "环境科学与技术图表与目录图"
-description_zh: "为《环境科学与技术》（ES&T）稿件设计图表和必备的目录/摘要图：该刊要求多数文章类型提供 TOC 图，且图表标题与脚注计入字数，因此每个图表都要自包含、突出不确定性并值得占用篇幅。"
+name_zh: "《Environmental Science & Technology》图表与目录图"
+description_zh: "为《Environmental Science & Technology》（ES&T）稿件设计图表和必备的目录/摘要图：该刊要求多数文章类型提供 TOC 图，且图表标题与脚注计入字数，因此每个图表都要自包含、突出不确定性并值得占用篇幅。"
 examples_zh:
   - "帮我的 ES&T 稿件画一张符合要求的 TOC 目录图"
   - "审稿人说图 3 标注不全，怎么把坐标轴、单位和误差棒补全？"

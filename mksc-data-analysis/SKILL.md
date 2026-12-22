@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mksc data analysis for this task
   - Help me apply mksc data analysis to my current project
-name_zh: "营销科学估计与反事实"
+name_zh: "《Marketing Science》估计与反事实"
 description_zh: "完成 Marketing Science 论文的估计与验证：按模型选用 GMM、MLE、SMM 或贝叶斯估计，实证检验识别、评估模型拟合，计算反事实和政策模拟，并整理可复现包（数据与估计代码）。"
 examples_zh:
   - "BLP 模型参数估出来了，但审稿人不信反事实结果，帮我做识别检验和拟合评估"

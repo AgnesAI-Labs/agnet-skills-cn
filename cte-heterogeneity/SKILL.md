@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cte heterogeneity for this task
   - Help me apply cte heterogeneity to my current project
-name_zh: "财贸经济异质性分析"
+name_zh: "《财贸经济》异质性分析"
 description_zh: "设计《财贸经济》稿件的异质性分析：按企业特征、市场与要素约束、财政制度环境、区域城市层级、周期时间窗等财经制度相关维度切分，至少三个维度、每个维度两个子样本，要求理论依据并报告 Chow 检验或交互项的组间差异，避免只切“东中西”。"
 examples_zh:
   - "审稿人让我补异质性分析，帮我按《财贸经济》偏好设计几个与财税制度相关的切分维度"

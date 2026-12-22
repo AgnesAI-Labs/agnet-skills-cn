@@ -15,7 +15,7 @@ tags:
 examples:
   - Use studies of international finance for this task
   - Help me apply studies of international finance to my current project
-name_zh: "国际金融研究期刊匹配"
+name_zh: "《国际金融研究》期刊匹配"
 description_zh: "衡量中文金融稿件是否适合投《国际金融研究》：强调汇率、跨境资本流动、国际货币体系、全球银行监管与人民币国际化等全球金融视角，评估选题的国际金融属性和识别策略，并给出拒稿风险与改投建议。"
 examples_zh:
   - "这篇人民币国际化相关的实证论文适合投《国际金融研究》吗"

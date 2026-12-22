@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of social history for this task
   - Help me apply journal of social history to my current project
-name_zh: "社会史杂志期刊匹配"
+name_zh: "《Journal of Social History》期刊匹配"
 description_zh: "评估日常生活、阶级、性别、家庭、劳动、犯罪与边缘群体等社会史稿件是否适合 Journal of Social History，强调方法论自觉、对原始史料的明确解读与社会史学术史立场，并核对芝加哥注释体例与双盲评审要求。"
 examples_zh:
   - "这篇研究 19 世纪城市底层生活的社会史稿适合投 Journal of Social History 吗？"

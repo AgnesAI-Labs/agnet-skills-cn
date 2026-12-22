@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jacs scope fit for this task
   - Help me apply jacs scope fit to my current project
-name_zh: "JACS 期刊匹配"
+name_zh: "《Journal of the American Chemical Society》期刊匹配"
 description_zh: "判断一项化学成果应投 JACS 还是领域内的 ACS 子刊，并确定适合的 JACS 体裁：按广泛兴趣和高严谨性两道标准检验稿件，处理被编辑以缺乏普遍兴趣直接拒稿的情况，及早决定 Article 还是 Communication。"
 examples_zh:
   - "这篇有机合成方法学投 JACS 还是 Organic Letters 更合适？"

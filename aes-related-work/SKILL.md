@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aes related work for this task
   - Help me apply aes related work to my current project
-name_zh: "电子学报相关工作"
+name_zh: "《电子学报》相关工作"
 description_zh: "撰写《电子学报》相关工作与文献综述：界定子问题范围、检索 CNKI/万方/IEEE/dblp 中外文献、按技术脉络而非时间罗列组织，点明与本文的区别，并恰当引用本刊及 Chinese Journal of Electronics 论文。"
 examples_zh:
   - "帮我按技术脉络重写《电子学报》稿件的相关工作，别再写成人名流水账"

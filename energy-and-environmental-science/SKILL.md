@@ -15,7 +15,7 @@ tags:
 examples:
   - Use energy and environmental science for this task
   - Help me apply energy and environmental science to my current project
-name_zh: "能源与环境科学期刊匹配"
+name_zh: "《Energy & Environmental Science》期刊匹配"
 description_zh: "评估能源与环境交叉研究是否适合 RSC 旗舰刊 Energy & Environmental Science（EES）：从太阳能电池、电池到 CO₂ 捕集和水处理，要求同时具备清晰的环境相关性与真实器件指标、环境影响的定量评估和技术经济意识。"
 examples_zh:
   - "我的钙钛矿电池论文够不够投 Energy & Environmental Science，帮我看看契合度"

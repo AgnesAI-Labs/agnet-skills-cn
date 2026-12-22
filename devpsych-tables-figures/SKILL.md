@@ -15,8 +15,8 @@ tags:
 examples:
   - Use devpsych tables figures for this task
   - Help me apply devpsych tables figures to my current project
-name_zh: "发展心理学图表制作"
-description_zh: "《发展心理学》稿件使用 APA 第 7 版表格与图形：用年龄或时间作横轴、个体轨迹叠加模型隐含均值曲线并展示不确定性，让发展变化一眼可见，而不是用年龄组均值柱状图掩盖个体内变化，同时配齐效应量与置信区间。"
+name_zh: "《Developmental Psychology》图表制作"
+description_zh: "《Developmental Psychology》稿件使用 APA 第 7 版表格与图形：用年龄或时间作横轴、个体轨迹叠加模型隐含均值曲线并展示不确定性，让发展变化一眼可见，而不是用年龄组均值柱状图掩盖个体内变化，同时配齐效应量与置信区间。"
 examples_zh:
   - "帮我重画发展心理学稿件的轨迹图，用年龄作横轴展示个体曲线和模型均值"
   - "审稿人说我的图看不出发展模式，按 APA 第 7 版改成带不确定性的增长曲线"

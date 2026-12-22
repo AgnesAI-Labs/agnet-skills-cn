@@ -15,7 +15,7 @@ tags:
 examples:
   - Use light science and applications for this task
   - Help me apply light science and applications to my current project
-name_zh: "光：科学与应用选刊定位"
+name_zh: "《Light: Science & Applications》选刊定位"
 description_zh: "评估光子学稿件是否适合 Nature Portfolio 与中科院长春光机所合办的开放获取期刊 Light: Science & Applications，对照 Nature 系列的重要性门槛、光学测量严谨度、开放获取体例以及改投 Optica 或综述刊的路径。"
 examples_zh:
   - "我这篇超表面成像论文能冲 Light: Science & Applications 吗"

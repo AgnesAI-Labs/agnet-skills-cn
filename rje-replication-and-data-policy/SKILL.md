@@ -16,8 +16,8 @@ tags:
 examples:
   - Use rje replication and data policy for this task
   - Help me apply rje replication and data policy to my current project
-name_zh: "RJE 兰德经济学杂志复现与数据政策"
-description_zh: "准备《兰德经济学杂志》（RJE）的可复现复现包，并准确处理该刊的支持信息规则：该刊不强制数据代码存档，也不自行托管数据与代码。"
+name_zh: "《The RAND Journal of Economics》复现与数据政策"
+description_zh: "准备《The RAND Journal of Economics》（RJE）的可复现复现包，并准确处理该刊的支持信息规则：该刊不强制数据代码存档，也不自行托管数据与代码。"
 examples_zh:
   - "RJE 要求交复现包吗？帮我按该刊政策整理数据和代码"
   - "帮我确认 RJE 的支持信息政策，以及要不要附数据代码"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jqte io cge for this task
   - Help me apply jqte io cge to my current project
-name_zh: "数量经济技术经济研究投入产出与 CGE"
+name_zh: "《数量经济技术经济研究》投入产出与 CGE"
 description_zh: "为基于投入产出表、CGE 模型或结构分解（SDA）的《数量经济技术经济研究》稿件把关：数据来源、参数校准、闭合规则、情景设计都要写清且能端到端复现。黑箱式跑模型结果是最常见的拒稿情形。"
 examples_zh:
   - "我的 CGE 模型被审稿人质疑参数和闭合，帮我逐项补上校准来源"

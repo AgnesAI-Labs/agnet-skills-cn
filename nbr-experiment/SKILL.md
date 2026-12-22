@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nbr experiment for this task
   - Help me apply nbr experiment to my current project
-name_zh: "南开管理评论实验法"
+name_zh: "《南开管理评论》实验法"
 description_zh: "把关《南开管理评论》的实验研究：被试间、被试内或混合设计，情境、实验室或现场实验的选型，预测试与操纵检验、随机分配和混淆控制、效应量与统计功效，以及实验因果链或测量中介路径。"
 examples_zh:
   - "我的 2×2 情境实验缺预测试和操纵检验，《南开管理评论》审稿会不会挑？"

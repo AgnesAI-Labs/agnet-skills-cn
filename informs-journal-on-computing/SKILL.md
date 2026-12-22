@@ -15,7 +15,7 @@ tags:
 examples:
   - Use informs journal on computing for this task
   - Help me apply informs journal on computing to my current project
-name_zh: "IJOC 期刊匹配"
+name_zh: "《INFORMS Journal on Computing》期刊匹配"
 description_zh: "判断算法、优化、计算方法或机器学习与运筹交叉的稿件是否适合投 INFORMS Journal on Computing（IJOC）：看重可计算贡献而非单纯建模或应用，并核对期刊定位、证据门槛与投稿要求。"
 examples_zh:
   - "我的组合优化算法论文适合投 IJOC 吗？"

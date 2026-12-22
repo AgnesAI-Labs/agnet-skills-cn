@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ecopol referee strategy for this task
   - Help me apply ecopol referee strategy to my current project
-name_zh: "经济政策审稿人策略"
+name_zh: "《Economic Policy》审稿人策略"
 description_zh: "为 Economic Policy 的 panel review 做准备：该刊没有匿名审稿，而是两位具名讨论人加现场辩论，技能帮你预演讨论人质疑、区分会前必改与会后承诺修改的内容，并纠正按匿名审稿准备的做法。"
 examples_zh:
   - "我的论文要在 Economic Policy 会议上报告，帮我预测两位讨论人会怎么质疑"

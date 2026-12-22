@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jru submission for this task
   - Help me apply jru submission to my current project
-name_zh: "风险与不确定性杂志投稿检查"
-description_zh: "经 Springer 投稿系统递交《风险与不确定性杂志》（JRU）前的最终检查：文件清单、匿名要求、数据可得性声明、伦理与 AI 披露，以及摘要长度和参考文献体例等社内格式。只做投稿终检，不负责撰写正文。"
+name_zh: "《Journal of Risk and Uncertainty》投稿检查"
+description_zh: "经 Springer 投稿系统递交《Journal of Risk and Uncertainty》（JRU）前的最终检查：文件清单、匿名要求、数据可得性声明、伦理与 AI 披露，以及摘要长度和参考文献体例等社内格式。只做投稿终检，不负责撰写正文。"
 examples_zh:
   - "这周要投 JRU，帮我把 Springer 投稿文件清单和匿名检查过一遍"
   - "JRU 投稿需要的伦理声明、资金和 AI 使用披露帮我核对一下"

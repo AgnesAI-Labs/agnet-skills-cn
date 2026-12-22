@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rfs submission for this task
   - Help me apply rfs submission to my current project
-name_zh: "RFS 金融研究评论投稿检查"
-description_zh: "在 SFS Editorial Express 门户提交《金融研究评论》（RFS）稿件前的最终核查：投稿信、格式、Internet Appendix、投稿费与 SFS 规范。"
+name_zh: "《The Review of Financial Studies》投稿检查"
+description_zh: "在 SFS Editorial Express 门户提交《The Review of Financial Studies》（RFS）稿件前的最终核查：投稿信、格式、Internet Appendix、投稿费与 SFS 规范。"
 examples_zh:
   - "这周要提交 RFS 了，帮我按 Editorial Express 的要求做最后检查"
   - "帮我核对 RFS 投稿需要哪些文件、投稿费是多少"

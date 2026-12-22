@@ -14,8 +14,8 @@ tags:
 examples:
   - Use revedres revision for this task
   - Help me apply revedres revision to my current project
-name_zh: "RER 教育研究评论修订回复"
-description_zh: "收到《教育研究评论》（RER）决定信后，把审稿意见归类成修订计划并起草逐条回复，判断哪些要求要采纳、哪些可以有理有据地说明。"
+name_zh: "《Review of Educational Research》修订回复"
+description_zh: "收到《Review of Educational Research》（RER）决定信后，把审稿意见归类成修订计划并起草逐条回复，判断哪些要求要采纳、哪些可以有理有据地说明。"
 examples_zh:
   - "RER 给了大修，帮我读一下决定信并列出修订计划"
   - "审稿人要求扩大检索、补编码细节，帮我写逐条回复信"

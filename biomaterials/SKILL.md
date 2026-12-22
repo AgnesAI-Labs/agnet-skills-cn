@@ -13,7 +13,7 @@ tags:
 examples:
   - Use biomaterials for this task
   - Help me apply biomaterials to my current project
-name_zh: "生物材料期刊匹配"
+name_zh: "《Biomaterials》期刊匹配"
 description_zh: "评估生物医用材料稿件是否契合 Elsevier 的 Biomaterials，要求材料设计表征与体外/体内生物学评价双重严谨并用机制贯通，同时比较与 NBME 等功能材料期刊的分流。"
 examples_zh:
   - "我这个组织工程支架研究适合投 Biomaterials 吗？"

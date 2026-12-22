@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ngeo methods for this task
   - Help me apply ngeo methods to my current project
-name_zh: "《自然·地球科学》在线方法编写"
+name_zh: "《Nature Geoscience》在线方法编写"
 description_zh: "搭建 Nature Geoscience 的在线方法部分，让每项定量地球科学结论都落实到数据、模型诊断与量化的不确定性上。技能区分正文只需保留的关键约束与在线方法应承载的完整可复现细节，涵盖仪器、采样、模型配置、误差传播以及数据与代码可用性陈述。"
 examples_zh:
   - "这些仪器参数和模型配置该放 Nature Geoscience 正文还是在线方法？"

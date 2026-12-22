@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfi contribution framing for this task
   - Help me apply jfi contribution framing to my current project
-name_zh: "JFI 金融中介杂志贡献凝练"
-description_zh: "围绕“中介”来框定《金融中介杂志》（JFI）论文的贡献：说清所研究的机构、摩擦、机制和经济后果，让摘要和引言前几页就能通过该刊的主动初筛，读起来是银行金融而不是泛泛的金融研究。"
+name_zh: "《Journal of Financial Intermediation》贡献凝练"
+description_zh: "围绕“中介”来框定《Journal of Financial Intermediation》（JFI）论文的贡献：说清所研究的机构、摩擦、机制和经济后果，让摘要和引言前几页就能通过该刊的主动初筛，读起来是银行金融而不是泛泛的金融研究。"
 examples_zh:
   - "帮我把摘要和引言改成突出银行中介机制的写法，别看起来像一般公司金融"
   - "我的贡献段没有点出机构摩擦，怎么按中介四要素来重写？"

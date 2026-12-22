@@ -16,8 +16,8 @@ tags:
 examples:
   - Use ylj footnotes and cite check for this task
   - Help me apply ylj footnotes and cite check to my current project
-name_zh: "耶鲁法律杂志脚注与引证核查"
-description_zh: "对《耶鲁法律杂志》稿件做投稿前及编辑期的脚注审计：确认每条引证存在、精确到页、Bluebook 格式正确且真正支撑对应句子，为编辑部逐条核验资料来源的来源核查做好准备。"
+name_zh: "《The Yale Law Journal》脚注与引证核查"
+description_zh: "对《The Yale Law Journal》稿件做投稿前及编辑期的脚注审计：确认每条引证存在、精确到页、Bluebook 格式正确且真正支撑对应句子，为编辑部逐条核验资料来源的来源核查做好准备。"
 examples_zh:
   - "投稿前帮我逐条核对这篇耶鲁法律杂志稿子的脚注，看每条引证是否真的支持句子"
   - "学生编辑发来一串来源核查质询，帮我整理回答并修正 Bluebook 短引用"

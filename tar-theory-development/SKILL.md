@@ -15,8 +15,8 @@ tags:
 examples:
   - Use tar theory development for this task
   - Help me apply tar theory development to my current project
-name_zh: "会计评论理论构建"
-description_zh: "为《会计评论》（TAR）稿件发展经济机制、解析模型与可检验预测：说清会计效应为何发生，推导模型命题和比较静态，并识别信息不对称、代理成本和实体效应等中介渠道，避免围绕档案结果倒推假设。"
+name_zh: "《The Accounting Review》理论构建"
+description_zh: "为《The Accounting Review》（TAR）稿件发展经济机制、解析模型与可检验预测：说清会计效应为何发生，推导模型命题和比较静态，并识别信息不对称、代理成本和实体效应等中介渠道，避免围绕档案结果倒推假设。"
 examples_zh:
   - "我的预测只写了披露 X 与结果 Y 相关，按 TAR 要求帮我把经济机制和假设推出来"
   - "这篇 TAR 解析论文的模型还缺均衡和比较静态，帮我补全并写出可检验预测"

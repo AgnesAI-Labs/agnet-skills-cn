@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jbv data analysis for this task
   - Help me apply jbv data analysis to my current project
-name_zh: "企业创业杂志数据分析"
+name_zh: "《Journal of Business Venturing》数据分析"
 description_zh: "为 Journal of Business Venturing 稿件选择并报告契合创业数据的估计方法，如生存与事件史模型、选择模型、面板、实验和定性可信度论证，并处理样本流失、内生创业选择与稳健性。"
 examples_zh:
   - "我的新创企业数据有大量左截尾，按 JBV 的惯例该用哪种生存模型来报告？"

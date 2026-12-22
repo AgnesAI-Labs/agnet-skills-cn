@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jm contribution framing for this task
   - Help me apply jm contribution framing to my current project
-name_zh: "营销学杂志贡献凝练"
+name_zh: "《Journal of Marketing》贡献凝练"
 description_zh: "帮 JM 稿件明确实质性洞见并满足管理、政策与社会相关性的双重使命，写出结果究竟改变管理者哪个决策，避免被批为增量或新情境复制。"
 examples_zh:
   - "审稿人说我们的贡献只是新情境复制，帮我按 JM 的管理者相关性重写贡献"

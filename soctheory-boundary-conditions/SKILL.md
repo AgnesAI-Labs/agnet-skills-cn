@@ -15,8 +15,8 @@ tags:
 examples:
   - Use soctheory boundary conditions for this task
   - Help me apply soctheory boundary conditions to my current project
-name_zh: "社会学理论边界条件"
-description_zh: "界定《社会学理论》稿件的理论适用范围与边界：说明它在什么情境下成立、在什么条件下不成立、不主张解释什么，并吸收前一步暴露的反例；不负责构建概念或审理论证本身。"
+name_zh: "《Sociological Theory》边界条件"
+description_zh: "界定《Sociological Theory》稿件的理论适用范围与边界：说明它在什么情境下成立、在什么条件下不成立、不主张解释什么，并吸收前一步暴露的反例；不负责构建概念或审理论证本身。"
 examples_zh:
   - "帮我给这篇 ST 理论论文写出明确的适用边界和不主张什么"
   - "审稿人嫌我的理论声称能解释一切，帮我收束边界条件"

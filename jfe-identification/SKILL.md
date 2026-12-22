@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jfe identification for this task
   - Help me apply jfe identification to my current project
-name_zh: "JFE 金融经济学杂志识别策略"
-description_zh: "当《金融经济学杂志》（JFE）稿件卡在因果识别时，帮助设计并压力测试自然实验、工具变量、交错 DID、断点回归以及对内生性和样本选择的处理，赶在做出表格前先把替代解释排除掉。"
+name_zh: "《Journal of Financial Economics》识别策略"
+description_zh: "当《Journal of Financial Economics》（JFE）稿件卡在因果识别时，帮助设计并压力测试自然实验、工具变量、交错 DID、断点回归以及对内生性和样本选择的处理，赶在做出表格前先把替代解释排除掉。"
 examples_zh:
   - "我的交错 DID 只用了双向固定效应，怎么按 JFE 的要求处理异质性处理效应？"
   - "帮我把工具变量的排他性论证写扎实，审稿人肯定先问这个"

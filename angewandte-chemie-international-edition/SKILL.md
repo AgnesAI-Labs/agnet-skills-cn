@@ -16,7 +16,7 @@ tags:
 examples:
   - Use angewandte chemie international edition for this task
   - Help me apply angewandte chemie international edition to my current project
-name_zh: "德国应用化学国际版匹配"
+name_zh: "《Angewandte Chemie International Edition》匹配"
 description_zh: "衡量化学稿件是否适合投德国化学会与 Wiley 合办的 Angewandte Chemie International Edition；涵盖该刊的定位与框架、方法与证据门槛、体例、官方投稿复核及桌拒经验。"
 examples_zh:
   - "我这个催化材料工作投 Angew Chem Int Ed 够不够分量"

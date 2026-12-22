@@ -15,7 +15,7 @@ tags:
 examples:
   - Use demog literature positioning for this task
   - Help me apply demog literature positioning to my current project
-name_zh: "人口学文献定位"
+name_zh: "《Demography》文献定位"
 description_zh: "把《Demography》稿件放进人口科学的文献脉络中，使其成为生育、死亡、迁移、家庭和健康各方向人口学家都关心的贡献：识别稿件所属的人口学对话，回应“漏了人口学文献”“只是应用论文”的审稿意见，并凸显对一般读者的意义。"
 examples_zh:
   - "审稿人说我的 Demography 稿件只是使用人口数据的应用研究，怎么重做文献定位？"

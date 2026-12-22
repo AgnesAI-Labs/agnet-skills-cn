@@ -14,7 +14,7 @@ tags:
 examples:
   - Use research policy for this task
   - Help me apply research policy to my current project
-name_zh: "研究政策期刊匹配"
+name_zh: "《Research Policy》期刊匹配"
 description_zh: "判断创新研究或科技政策稿件是否适合 Elsevier 的 Research Policy：该刊是创新研究领域的旗舰刊，要求贡献明确落在创新理论或证据上并通常带有政策或管理含义，适合用来核查选题匹配、贡献框定和直接拒稿风险。"
 examples_zh:
   - "这篇关于科技政策评估的稿子适合投 Research Policy 吗？"

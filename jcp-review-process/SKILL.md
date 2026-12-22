@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcp review process for this task
   - Help me apply jcp review process to my current project
-name_zh: "消费者心理学杂志审稿流程"
+name_zh: "《Journal of Consumer Psychology》审稿流程"
 description_zh: "校准对 Journal of Consumer Psychology 审稿周期的预期：桌拒概率、领域编辑与审稿人模式、过程证据太薄到底意味着什么、返修惯例以及补做新研究的期待。"
 examples_zh:
   - "帮我看这封 JCP 决定信，编辑说 process is thin，是要我补实验还是委婉拒稿？"

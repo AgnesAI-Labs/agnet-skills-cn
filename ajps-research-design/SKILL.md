@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ajps research design for this task
   - Help me apply ajps research design to my current project
-name_zh: "美国政治学杂志研究设计"
+name_zh: "《American Journal of Political Science》研究设计"
 description_zh: "帮助 AJPS 投稿论文论证研究设计，涵盖观察性研究的因果识别、实验与调查实验设计、形式模型与实证衔接以及个案推断，回应审稿人对识别策略和推断效度的质疑。只强化设计论证，不写代码。"
 examples_zh:
   - "审稿人质疑我的 DID 设计存在混淆因素，帮我按 AJPS 标准补强识别策略"

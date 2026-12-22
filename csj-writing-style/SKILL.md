@@ -14,7 +14,7 @@ tags:
 examples:
   - Use csj writing style for this task
   - Help me apply csj writing style to my current project
-name_zh: "计算机科学写作规范"
+name_zh: "《计算机科学》写作规范"
 description_zh: "按《计算机科学》的中文科技体例润色与校稿：中英文题名、报道性中文摘要四要素、对应英文摘要、中英文关键词、中图分类号、GB/T 7714—2015 参考文献、法定计量单位、图表中英文题注与公式排版，帮助研究长文或综述通过编辑初审的体例关。"
 examples_zh:
   - "帮我按《计算机科学》的体例重写中文摘要和英文摘要，补上中图分类号"

@@ -17,7 +17,7 @@ tags:
 examples:
   - Use journal of shanxi university of finance and economics for this task
   - Help me apply journal of shanxi university of finance and economics to my current project
-name_zh: "山西财经大学学报期刊匹配"
+name_zh: "《山西财经大学学报》期刊匹配"
 description_zh: "评估中文经管稿件能否跨过《山西财经大学学报》的高门槛：只收规范实证研究，不收世界经济、地方经济、综述、纯方法推导、案例和思辨类，并要求正文不少于 25000 字、作者具博士学位、查重不超过 10%，另附体例核对。"
 examples_zh:
   - "这篇上市公司实证稿能过《山西财经大学学报》的门槛吗？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jim data analysis for this task
   - Help me apply jim data analysis to my current project
-name_zh: "国际营销学杂志数据分析"
+name_zh: "《Journal of International Marketing》数据分析"
 description_zh: "估计和报告 JIM 稿件的跨国数据结果：MGCFA 与对齐法的测量不变性阶梯、含国家层预测变量的多层模型、多组 SEM 和多国面板分析。"
 examples_zh:
   - "帮我跑一下这个跨文化量表的 MGCFA 不变性阶梯，按 JIM 要求报告各级结果"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use finman tables figures for this task
   - Help me apply finman tables figures to my current project
-name_zh: "财务管理图表制作"
+name_zh: "《Financial Management》图表制作"
 description_zh: "按 Wiley 金融期刊体例设计 Financial Management 稿件的主表和图形，让核心估计与经济量级一眼可见，整理事件研究、第一阶段或组合排序图，精简过度小数位与拥挤的表格。"
 examples_zh:
   - "帮我把 Financial Management 论文的主回归表精简到一眼能看到核心系数"

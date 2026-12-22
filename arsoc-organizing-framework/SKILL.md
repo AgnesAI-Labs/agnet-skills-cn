@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arsoc organizing framework for this task
   - Help me apply arsoc organizing framework to my current project
-name_zh: "社会学年度评论分析框架"
-description_zh: "为《社会学年度评论》综述设计分析框架或分类体系，把文献清单变成关于子领域的论点：可选分类、统一机制、问题序列或简单分析模型等主干，并让其他领域的社会学家也能理解。"
+name_zh: "《Annual Review of Sociology》分析框架"
+description_zh: "为《Annual Review of Sociology》综述设计分析框架或分类体系，把文献清单变成关于子领域的论点：可选分类、统一机制、问题序列或简单分析模型等主干，并让其他领域的社会学家也能理解。"
 examples_zh:
   - "我的社会学年度评论草稿是按年代和定量定性分节的，帮我换成按思想组织的主干"
   - "该怎么给这篇社会学综述选一个清晰的分析框架而不是逐篇总结？"

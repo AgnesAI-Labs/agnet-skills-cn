@@ -14,7 +14,7 @@ tags:
 examples:
   - Use io rebuttal for this task
   - Help me apply io rebuttal to my current project
-name_zh: "国际组织审稿回复"
+name_zh: "《International Organization》审稿回复"
 description_zh: "撰写 International Organization 的 R&R 回复：专家 IR 审稿人的匿名意见由编辑裁决，回复需在理论和设计上逐一争取审稿人、不疏远编辑、保持双盲，并确保结果和证明可被最终录用前的核验重跑。"
 examples_zh:
   - "收到 International Organization 的 R&R，理性主义和建构主义审稿人意见相反，怎么回复？"

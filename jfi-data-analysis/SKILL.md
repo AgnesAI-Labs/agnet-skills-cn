@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfi data analysis for this task
   - Help me apply jfi data analysis to my current project
-name_zh: "JFI 金融中介杂志数据分析"
-description_zh: "规划或压力测试《金融中介杂志》（JFI）论文的分析：银行、贷款层面面板数据的样本构建、吸收需求的设定和稳健性检验，或者用于说明理论机制的数值算例与校准。"
+name_zh: "《Journal of Financial Intermediation》数据分析"
+description_zh: "规划或压力测试《Journal of Financial Intermediation》（JFI）论文的分析：银行、贷款层面面板数据的样本构建、吸收需求的设定和稳健性检验，或者用于说明理论机制的数值算例与校准。"
 examples_zh:
   - "用 Call Reports 和 DealScan 做银行面板，帮我检查样本构建和稳健性够不够 JFI 的标准"
   - "我的理论模型需要数值算例，怎么设计校准来展示机制？"

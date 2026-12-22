@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of cleaner production for this task
   - Help me apply journal of cleaner production to my current project
-name_zh: "《清洁生产杂志》期刊匹配"
+name_zh: "《Journal of Cleaner Production》期刊匹配"
 description_zh: "评估清洁生产与可持续性稿件是否契合 Journal of Cleaner Production（JCLP，Elsevier）：要求方法透明、清洁生产或可持续转型贡献明确，重视 LCA 假设、系统边界与数据来源，覆盖面比同行资源循环刊更广。"
 examples_zh:
   - "我的 LCA 案例研究系统边界说不清，帮我评估能不能投 Journal of Cleaner Production"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpsp writing style for this task
   - Help me apply jpsp writing style to my current project
-name_zh: "人格与社会心理学杂志写作规范"
+name_zh: "《Journal of Personality and Social Psychology》写作规范"
 description_zh: "按 APA 第七版长格式打磨 JPSP 稿件：在栏目规定的引言与讨论字数上限内紧凑展开理论和多研究叙事，并写好不超过 250 词的摘要。指导写作与结构，不代笔整篇论文。"
 examples_zh:
   - "JPSP 的 ASC 引言讨论上限 3500 词，帮我压缩这段并保留理论主线"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use qe review process for this task
   - Help me apply qe review process to my current project
-name_zh: "定量经济学审稿流程"
-description_zh: "了解《定量经济学》（QE）的编辑时间线并据此规划：直接拒稿风险、外审流程、约 4–5 个月的目标周转期、12 个月的修订窗口、从《计量经济学》（Econometrica）转投的通道，以及录用前的计量经济学会数据编辑检查。只帮助建立预期，不撰写论文。"
+name_zh: "《Quantitative Economics》审稿流程"
+description_zh: "了解《Quantitative Economics》（QE）的编辑时间线并据此规划：直接拒稿风险、外审流程、约 4–5 个月的目标周转期、12 个月的修订窗口、从《Econometrica》（Econometrica）转投的通道，以及录用前的计量经济学会数据编辑检查。只帮助建立预期，不撰写论文。"
 examples_zh:
   - "投 Quantitative Economics 大概多久能有结果，帮我评估直接拒稿风险和整体时间线"
   - "我的论文被 Econometrica 建议转投 QE，帮我了解转投流程和后续评审环节"

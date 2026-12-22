@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aaag theory building for this task
   - Help me apply aaag theory building to my current project
-name_zh: "美国地理学家协会会刊理论构建"
-description_zh: "把《美国地理学家协会会刊》稿件的发现提炼为有地理学理论支撑的概念贡献，围绕尺度、地方/区域、时空过程、环境—社会关系或空间数据表征构建论点。适合应对“只是描述性”“缺乏理论”的审稿评价。"
+name_zh: "《Annals of the American Association of Geographers》理论构建"
+description_zh: "把《Annals of the American Association of Geographers》稿件的发现提炼为有地理学理论支撑的概念贡献，围绕尺度、地方/区域、时空过程、环境—社会关系或空间数据表征构建论点。适合应对“只是描述性”“缺乏理论”的审稿评价。"
 examples_zh:
   - "审稿人说我的论文只是描述性案例，帮我把发现提升成地理学理论贡献"
   - "我的研究该围绕尺度还是地方概念来构建理论论证？"

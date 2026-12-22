@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature communications for this task
   - Help me apply nature communications to my current project
-name_zh: "《自然·通讯》期刊匹配"
+name_zh: "《Nature Communications》期刊匹配"
 description_zh: "多学科开放获取稿件是否适合 Nature Communications：该刊定位在 Nature、Science 与专业学会期刊之间，接受扎实完整且对相关学科广泛社区有意义的进展，并说明透明同行评议选项与体例。"
 examples_zh:
   - "我的基因组学论文冲不了 Nature，投 Nature Communications 合适吗？"

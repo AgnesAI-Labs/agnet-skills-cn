@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amj topic selection for this task
   - Help me apply amj topic selection to my current project
-name_zh: "管理学会期刊选题定位"
+name_zh: "《Academy of Management Journal》选题定位"
 description_zh: "为 AMJ 论文界定和检验研究问题，评估是否契合该刊的理论驱动实证定位以及可行性，并与 AMR、ASQ、SMJ 或领域期刊比较投稿去向。"
 examples_zh:
   - "我有一个数据和一个现象但问题不聚焦，帮我判断能不能投 AMJ"

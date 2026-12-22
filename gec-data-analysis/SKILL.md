@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gec data analysis for this task
   - Help me apply gec data analysis to my current project
-name_zh: "全球环境变化数据分析"
+name_zh: "《Global Environmental Change》数据分析"
 description_zh: "按 Global Environmental Change 的跨学科审稿标准执行和报告分析，覆盖定量、定性与混合方法，强调诚实的不确定性、稳健性、异质性检验与方法三角互证。"
 examples_zh:
   - "我的 GEC 混合方法论文里定量和定性结果对不上，怎么分析和呈现？"

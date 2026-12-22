@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jbv submission for this task
   - Help me apply jbv submission to my current project
-name_zh: "企业创业杂志投稿检查"
+name_zh: "《Journal of Business Venturing》投稿检查"
 description_zh: "在 Elsevier Editorial Manager 提交 Journal of Business Venturing 稿件前逐项核对：双匿名准备、利益冲突、CRediT 与生成式 AI 等声明、首投参考文献格式、Option C 数据可用性声明、开放获取费用及 Data in Brief 或 MethodsX 联合投稿选项。"
 examples_zh:
   - "准备在 Editorial Manager 提交 JBV 稿件，帮我核对双匿名和各项声明有没有漏"

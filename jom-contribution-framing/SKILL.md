@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jom contribution framing for this task
   - Help me apply jom contribution framing to my current project
-name_zh: "运营管理杂志贡献凝练"
-description_zh: "凝练《运营管理杂志》（JOM）稿件的理论与管理贡献：说明研究贡献了哪些新的运营管理理论、为什么运营是贡献核心，以及对运营管理者意味着什么，用于引言和讨论部分。"
+name_zh: "《Journal of Operations Management》贡献凝练"
+description_zh: "凝练《Journal of Operations Management》（JOM）稿件的理论与管理贡献：说明研究贡献了哪些新的运营管理理论、为什么运营是贡献核心，以及对运营管理者意味着什么，用于引言和讨论部分。"
 examples_zh:
   - "审稿人说实证扎实但贡献不清楚，帮我把这篇 JOM 论文的理论和管理贡献写明白"
   - "帮我把这篇运营管理研究的实践启示从泛泛而谈改成 JOM 审稿人认可的具体贡献"

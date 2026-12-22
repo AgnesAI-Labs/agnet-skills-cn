@@ -15,7 +15,7 @@ tags:
 examples:
   - Use imfer literature positioning for this task
   - Help me apply imfer literature positioning to my current project
-name_zh: "IMF Economic Review 文献定位"
+name_zh: "《IMF Economic Review》文献定位"
 description_zh: "帮助 IMF Economic Review 稿件说清相对国际宏观前沿和同类期刊（JIE、JIMF、JMCB 及 IMF 研究脉络）的贡献，提炼一句话增量，并校准到政策相关前沿而非只堆引用。"
 examples_zh:
   - "审稿人说看不出我的 IMF Economic Review 稿件相比 JIE 已有研究新在哪里，帮我重写贡献陈述"

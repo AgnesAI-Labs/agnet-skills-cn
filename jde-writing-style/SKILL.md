@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jde writing style for this task
   - Help me apply jde writing style to my current project
-name_zh: "JDE 写作规范"
+name_zh: "《Journal of Development Economics》写作规范"
 description_zh: "润色 Journal of Development Economics 稿件，让发展问题、回答和政策意义对领域读者立得住：摘要写清发现与量级，引言把发展问题放在方法之前，并统一英美拼写。"
 examples_zh:
   - "帮我按 Journal of Development Economics 的风格重写引言，把发展问题和政策含义提到前面"

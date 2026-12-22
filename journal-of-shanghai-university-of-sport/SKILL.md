@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of shanghai university of sport for this task
   - Help me apply journal of shanghai university of sport to my current project
-name_zh: "上海体育大学学报期刊匹配"
+name_zh: "《上海体育大学学报》期刊匹配"
 description_zh: "判断体育人文社会学、体育管理与政策、体育产业及运动科学稿件是否适合《上海体育大学学报》，该刊理论对话和国际化意识较强，要求问题意识与方法规范，并提示纯应用训练稿件改投《中国体育科技》。"
 examples_zh:
   - "这篇体育产业政策评估的稿子适合投《上海体育大学学报》吗？"

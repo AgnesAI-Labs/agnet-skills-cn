@@ -15,8 +15,8 @@ tags:
 examples:
   - Use devpsych topic selection for this task
   - Help me apply devpsych topic selection to my current project
-name_zh: "发展心理学选题定位"
-description_zh: "判断项目是否适合《发展心理学》以及该选哪个长度等级：该刊发表能推进全生命周期发展知识与理论的实证研究，决定性标准是贡献是否关于发展变化（年龄效应、个体内变化、轨迹或驱动机制），而不仅是在某一年龄组测到某个现象。"
+name_zh: "《Developmental Psychology》选题定位"
+description_zh: "判断项目是否适合《Developmental Psychology》以及该选哪个长度等级：该刊发表能推进全生命周期发展知识与理论的实证研究，决定性标准是贡献是否关于发展变化（年龄效应、个体内变化、轨迹或驱动机制），而不仅是在某一年龄组测到某个现象。"
 examples_zh:
   - "我的研究只测了一个年龄组的儿童，帮我看够不够投 Developmental Psychology"
   - "帮我判断这个发展心理学选题该投简报还是完整论文，贡献是否关于发展变化"

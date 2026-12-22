@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amj data analysis for this task
   - Help me apply amj data analysis to my current project
-name_zh: "管理学会期刊数据分析"
+name_zh: "《Academy of Management Journal》数据分析"
 description_zh: "为 AMJ 稿件执行和报告统计分析：测量效度、共同方法偏差、合适估计方法（HLM、SEM、面板、实验）、内生性与稳健性检验，并正确检验和报告交互与中介效应。"
 examples_zh:
   - "我的嵌套数据该用 HLM 还是普通回归，帮我按 AMJ 标准定估计方法"

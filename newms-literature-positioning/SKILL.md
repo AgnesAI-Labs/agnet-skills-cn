@@ -15,8 +15,8 @@ tags:
 examples:
   - Use newms literature positioning for this task
   - Help me apply newms literature positioning to my current project
-name_zh: "新媒体与社会文献定位"
-description_zh: "把《新媒体与社会》（New Media & Society）稿件放进合适的跨学科对话，明确指出它推进的空白或对立的解释。该刊论文常处在平台劳动、监控与数据化等多个领域的交汇处，技能帮助梳理两条以上文献的编织点、追溯概念来源，并回应“漏掉整个领域”类审稿意见。"
+name_zh: "《New Media & Society》文献定位"
+description_zh: "把《New Media & Society》稿件放进合适的跨学科对话，明确指出它推进的空白或对立的解释。该刊论文常处在平台劳动、监控与数据化等多个领域的交汇处，技能帮助梳理两条以上文献的编织点、追溯概念来源，并回应“漏掉整个领域”类审稿意见。"
 examples_zh:
   - "我的算法管理研究该同时对话平台劳动和数据监控两条文献吗？"
   - "审稿人说我没引用关键文献，帮我重新定位 NM&S 论文的文献对话"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use poq theory and hypotheses for this task
   - Help me apply poq theory and hypotheses to my current project
-name_zh: "公共舆论季刊理论与假设"
-description_zh: "把《公共舆论季刊》（POQ）稿件的理论论证与假设立起来：无论贡献在舆论传播理论还是调查方法，都要明确构念、机制和可检验假设；方法论文需对某个调查误差来源提出清晰主张。"
+name_zh: "《Public Opinion Quarterly》理论与假设"
+description_zh: "把《Public Opinion Quarterly》（POQ）稿件的理论论证与假设立起来：无论贡献在舆论传播理论还是调查方法，都要明确构念、机制和可检验假设；方法论文需对某个调查误差来源提出清晰主张。"
 examples_zh:
   - "我的 POQ 实证结果很强但讲不出所以然，帮我构建理论和可检验假设"
   - "这篇方法论文该怎么提出关于测量误差来源的明确假设？"

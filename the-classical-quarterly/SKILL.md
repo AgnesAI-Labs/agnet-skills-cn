@@ -14,8 +14,8 @@ tags:
 examples:
   - Use the classical quarterly for this task
   - Help me apply the classical quarterly to my current project
-name_zh: "古典季刊期刊匹配"
-description_zh: "判断希腊或拉丁语文学、文本校勘与古典文本阐释稿件是否适合投《古典季刊》（CQ）：要求精细、受语文学控制的论证，考察原文语言功底、校勘与评注规范、古典学体例与匿名要求，并说明直接拒稿的常见情形。"
+name_zh: "《The Classical Quarterly》期刊匹配"
+description_zh: "判断希腊或拉丁语文学、文本校勘与古典文本阐释稿件是否适合投《The Classical Quarterly》（CQ）：要求精细、受语文学控制的论证，考察原文语言功底、校勘与评注规范、古典学体例与匿名要求，并说明直接拒稿的常见情形。"
 examples_zh:
   - "这篇拉丁文本校勘的论文适合投 The Classical Quarterly 吗"
   - "帮我按古典季刊的语言与校勘标准检查这篇希腊悲剧阐释稿"

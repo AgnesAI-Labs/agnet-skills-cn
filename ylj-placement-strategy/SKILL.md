@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ylj placement strategy for this task
   - Help me apply ylj placement strategy to my current project
-name_zh: "耶鲁法律杂志投稿布局策略"
+name_zh: "《The Yale Law Journal》投稿布局策略"
 description_zh: "规划法律评论文章的投稿组合与时机：多刊同时投稿的节奏、二月至三月主场与八月小季策略，以及拿到其他刊物录用后向 YLJ 申请加急评审的特有规则。"
 examples_zh:
   - "我手上有一个排名稍低的法学期刊 offer，帮我想想怎么向耶鲁法律杂志申请加急评审"

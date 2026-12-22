@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mind thesis and argument for this task
   - Help me apply mind thesis and argument to my current project
-name_zh: "心灵中心论证构建"
+name_zh: "《Mind》中心论证构建"
 description_zh: "把投给 Mind 的哲学论文中心论点打磨成可被同行反驳的明确命题，并展开显式前提、有效推理和经得起推敲的前提，解决“有意思但没真正论证”“说不清哪条前提在起作用”的问题；只搭建论证结构，不代写哲学内容。"
 examples_zh:
   - "审稿人说我的论文 suggestive 但没有真正论证，按 Mind 的标准帮我把论点和前提整理成显式论证"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joap data analysis for this task
   - Help me apply joap data analysis to my current project
-name_zh: "应用心理学杂志数据分析"
-description_zh: "执行并报告《应用心理学杂志》（JAP）稿件的分析：SEM/CFA、多层 HLM、中介与调节、元分析等工具，要求效应量及置信区间、bootstrap 间接效应区间、拟合指标、完整披露和清晰的验证性与探索性分析划分。"
+name_zh: "《Journal of Applied Psychology》数据分析"
+description_zh: "执行并报告《Journal of Applied Psychology》（JAP）稿件的分析：SEM/CFA、多层 HLM、中介与调节、元分析等工具，要求效应量及置信区间、bootstrap 间接效应区间、拟合指标、完整披露和清晰的验证性与探索性分析划分。"
 examples_zh:
   - "JAP 审稿人要求间接效应给 bootstrap 置信区间，帮我补上并整理结果表"
   - "我的多层数据没建嵌套模型，按《应用心理学杂志》要求该怎么重跑并报告拟合指标？"

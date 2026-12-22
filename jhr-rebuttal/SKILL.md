@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jhr rebuttal for this task
   - Help me apply jhr rebuttal to my current project
-name_zh: "JHR 人力资源杂志审稿回复"
-description_zh: "收到《人力资源杂志》（JHR）修回后规划回复信：答复审稿人和处理编辑，满足结果对照与敏感性检验的要求，并确认受邀修订不收取投稿费。"
+name_zh: "《Journal of Human Resources》审稿回复"
+description_zh: "收到《Journal of Human Resources》（JHR）修回后规划回复信：答复审稿人和处理编辑，满足结果对照与敏感性检验的要求，并确认受邀修订不收取投稿费。"
 examples_zh:
   - "收到 JHR 的 R&R，审稿人要我和前人估计对照，帮我起草回复信框架"
   - "JHR 邀请修订还要交投稿费吗？回复信里该怎么安排逐条答复？"

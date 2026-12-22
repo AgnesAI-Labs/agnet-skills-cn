@@ -13,7 +13,7 @@ tags:
 examples:
   - Use pmla for this task
   - Help me apply pmla to my current project
-name_zh: "PMLA 期刊匹配"
+name_zh: "《PMLA》期刊匹配"
 description_zh: "判断文学或语言研究稿件是否契合 PMLA：该刊是 MLA 的通识旗舰，要求文章能跨越本子领域与整个语言文学学界对话，以细读为根基，同时检查 MLA 格式、双盲规范与直接拒稿风险。"
 examples_zh:
   - "我的文学研究论文适不适合投 PMLA"

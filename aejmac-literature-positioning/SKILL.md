@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aejmac literature positioning for this task
   - Help me apply aejmac literature positioning to my current project
-name_zh: "AEJ 宏观经济学文献定位"
+name_zh: "《American Economic Journal: Macroeconomics》文献定位"
 description_zh: "当 AEJ: Macro 稿件的贡献相对宏观前沿模糊或被低估时，帮助面向一般宏观读者定位边际贡献，同时对照定量理论前沿与识别实证两条文献，避免把贡献说成对某文的增量扩展。"
 examples_zh:
   - "审稿人问我和那篇经典论文的区别，帮我写清 AEJ Macro 的贡献定位"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature chemistry for this task
   - Help me apply nature chemistry to my current project
-name_zh: "《自然·化学》期刊匹配"
+name_zh: "《Nature Chemistry》期刊匹配"
 description_zh: "化学稿件是否契合 Nature Chemistry：该刊追求跨化学各领域的观念冲击、新范式或与更广泛科学问题的连接，而非子领域内的常规新颖性，并核对叙事口吻、体例与初筛风险。"
 examples_zh:
   - "我的有机合成方法学论文投 Nature Chemistry 需要怎样的概念高度？"

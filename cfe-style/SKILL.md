@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cfe style for this task
   - Help me apply cfe style to my current project
-name_zh: "财经研究语言风格"
+name_zh: "《财经研究》语言风格"
 description_zh: "润色《财经研究》稿件的语言与修辞：清除“具有重要意义”“提供新视角”等空泛表达，修正含糊的政策口号，用机制说明替代方法炫技，并使时态、人称和谨慎措辞符合 CSSCI 财经期刊的行文体例。"
 examples_zh:
   - "帮我把《财经研究》稿件里的“具有重要意义”和“加强、完善、推进”套话改掉"

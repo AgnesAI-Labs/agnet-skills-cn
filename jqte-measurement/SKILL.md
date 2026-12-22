@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jqte measurement for this task
   - Help me apply jqte measurement to my current project
-name_zh: "数量经济技术经济研究测度"
+name_zh: "《数量经济技术经济研究》测度"
 description_zh: "针对《数量经济技术经济研究》的测度类贡献把关：TFP、Malmquist、DEA、SFA、技术进步分解或指数构建的构造要透明可复现，并检验对方法和参数选择的敏感性。这是该刊测度赛道的核心技能。"
 examples_zh:
   - "我的 DEA 效率论文构造讲不清，帮我补规模报酬假设和投入产出变量依据"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aos topic selection for this task
   - Help me apply aos topic selection to my current project
-name_zh: "会计组织与社会选题定位"
-description_zh: "判断研究问题是否真正落在《会计、组织与社会》关心的会计的社会、组织、行为与制度层面，在 JAR、JAE、TAR 等同类期刊之间做取舍，并选出问题所需的学术传统；适合有现象或数据但提不出 AOS 式问题的阶段。"
+name_zh: "《Accounting, Organizations and Society》选题定位"
+description_zh: "判断研究问题是否真正落在《Accounting, Organizations and Society》关心的会计的社会、组织、行为与制度层面，在 JAR、JAE、TAR 等同类期刊之间做取舍，并选出问题所需的学术传统；适合有现象或数据但提不出 AOS 式问题的阶段。"
 examples_zh:
   - "我这个拿预算做权力运作的题目算不算 AOS 的菜，还是更适合投 TAR？"
   - "有田野点和数据但还没有 AOS 认的问题，帮我把研究问题磨到它的核心议题上"

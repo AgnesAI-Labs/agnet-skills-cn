@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pmla workflow for this task
   - Help me apply pmla workflow to my current project
-name_zh: "PMLA 项目流程"
+name_zh: "《PMLA》项目流程"
 description_zh: "PMLA 稿件总入口路由：根据写作阶段以及要投的是常规盲审论文还是 Theories and Methodologies、The Changing Profession、Criticism in Translation 等特辑，指向对应的 pmla-* 子技能。"
 examples_zh:
   - "我刚准备写 PMLA 论文，应该先做选题还是先做文献定位"

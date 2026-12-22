@@ -14,8 +14,8 @@ tags:
 examples:
   - Use wp rebuttal for this task
   - Help me apply wp rebuttal to my current project
-name_zh: "世界政治审稿回复"
-description_zh: "撰写《世界政治》修改重投阶段的作者回复备忘，在三盲审稿下把约五页单倍行距的回复写得紧凑完整，逐条争取匿名审稿人并让编辑相信修改方向一致。"
+name_zh: "《World Politics》审稿回复"
+description_zh: "撰写《World Politics》修改重投阶段的作者回复备忘，在三盲审稿下把约五页单倍行距的回复写得紧凑完整，逐条争取匿名审稿人并让编辑相信修改方向一致。"
 examples_zh:
   - "收到 World Politics 的 R&R，帮我写五页以内的回复备忘，把三个审稿人的冲突要求理顺"
   - "审稿人各说各话，帮我判断哪些要求必须照做、哪些要礼貌说明"

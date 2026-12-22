@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpam writing style for this task
   - Help me apply jpam writing style to my current project
-name_zh: "JPAM 写作规范"
+name_zh: "《Journal of Policy Analysis and Management》写作规范"
 description_zh: "润色 JPAM 稿件的英文行文与结构：把政策含义表述得清晰且不过度断言，让经济学家、政治学者、公共管理学者和政策实务者都能读懂，不改变分析本身。"
 examples_zh:
   - "帮我润色 JPAM 稿件的政策含义段落，别写成过度断言"

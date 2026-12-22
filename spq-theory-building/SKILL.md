@@ -14,7 +14,7 @@ tags:
 examples:
   - Use spq theory building for this task
   - Help me apply spq theory building to my current project
-name_zh: "SPQ 理论构建"
+name_zh: "《Social Psychology Quarterly》理论构建"
 description_zh: "把 SPQ 稿件的结果提升为对社会学社会心理学的理论贡献：无论属于符号互动、社会结构与人格、群体过程、认同还是情感传统，都要写出连接结构到个体的明确社会心理机制、范围条件和贡献。"
 examples_zh:
   - "帮我给 SPQ 实验结果补上连接社会结构与个体的社会心理机制"

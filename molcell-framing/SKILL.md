@@ -14,7 +14,7 @@ tags:
 examples:
   - Use molcell framing for this task
   - Help me apply molcell framing to my current project
-name_zh: "《分子细胞》机制叙事"
+name_zh: "《Molecular Cell》机制叙事"
 description_zh: "把一组各自正确的实验串成 Molecular Cell 需要的单一机制故事：按分子问题→所证明的机制→生理后果的主线组织全文，避免写成 ChIP-seq、晶体学、敲除依次罗列的技术流水账。"
 examples_zh:
   - "我的实验都很扎实但读起来像技术清单，帮我按 Molecular Cell 的单一机制主线重写故事线"

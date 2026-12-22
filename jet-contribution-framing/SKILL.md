@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jet contribution framing for this task
   - Help me apply jet contribution framing to my current project
-name_zh: "经济理论杂志贡献凝练"
-description_zh: "《经济理论杂志》论文要让人一眼看出理论推进：以定理开头，说清结果对相关理论的意义，并把论断严格限定在证明所及的范围，不夸大。"
+name_zh: "《Journal of Economic Theory》贡献凝练"
+description_zh: "《Journal of Economic Theory》论文要让人一眼看出理论推进：以定理开头，说清结果对相关理论的意义，并把论断严格限定在证明所及的范围，不夸大。"
 examples_zh:
   - "帮我把 JET 论文的摘要和引言改成定理先行、贡献明确"
   - "审稿人说我的贡献表述超出了证明，帮我重新校准主张"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amanthro transparency and data for this task
   - Help me apply amanthro transparency and data to my current project
-name_zh: "美国人类学家伦理与数据透明"
+name_zh: "《American Anthropologist》伦理与数据透明"
 description_zh: "处理 AA 稿件的伦理与数据透明：知情同意、匿名化、保护弱势对话者、遗产与文物归还义务，以及哪些能共享、哪些不能共享，依据 AAA 伦理原则与关怀伦理规划，非简单复现包。"
 examples_zh:
   - "我的访谈对象是脆弱群体，帮我在 AA 稿件里写清知情同意和匿名保护方案"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use conference and labs of the evaluation forum for this task
   - Help me apply conference and labs of the evaluation forum to my current project
-name_zh: "CLEF 评测论坛会议匹配"
+name_zh: "CLEF 会议匹配"
 description_zh: "判断信息检索/NLP 评测活动、共享任务、多语言检索或基准方法论文稿是否适合投 Conference and Labs of the Evaluation Forum（CLEF），覆盖会议契合、基准设计与严格评测证据要求、投稿周期、审稿回复与桌拒风险。"
 examples_zh:
   - "我设计的跨语言检索共享任务论文适合投 CLEF 吗？"

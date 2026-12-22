@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gec research design for this task
   - Help me apply gec research design to my current project
-name_zh: "全球环境变化研究设计"
+name_zh: "《Global Environmental Change》研究设计"
 description_zh: "为 Global Environmental Change 稿件论证研究设计，涵盖定量因果推断、定性个案与过程追踪、实验调查和混合方法整合，按各方法传统自身标准接受跨学科审稿检验。"
 examples_zh:
   - "我的 GEC 定性个案研究被审稿人质疑因果推断，怎么加强设计论证？"

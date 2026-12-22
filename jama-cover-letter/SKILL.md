@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jama cover letter for this task
   - Help me apply jama cover letter to my current project
-name_zh: "JAMA 投稿信"
+name_zh: "《JAMA》投稿信"
 description_zh: "起草面向编辑的 JAMA 投稿信，用一页篇幅讲清稿件的总体医学重要性和主要结果（含效应量与 95% 置信区间），并前置声明原创性、注册与利益披露；不写正文和摘要。"
 examples_zh:
   - "稿件写完了，帮我给 JAMA 写一封突出总体医学重要性的投稿信"

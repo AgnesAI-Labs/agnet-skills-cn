@@ -15,8 +15,8 @@ tags:
 examples:
   - Use wp data analysis for this task
   - Help me apply wp data analysis to my current project
-name_zh: "世界政治数据分析"
-description_zh: "指导《世界政治》稿件分析与结果报告规范：如实报告不确定性、稳健性与三角互证，兼顾比较跨国、质性或形式模型实证论文，并满足 Dataverse 复现材料要求。"
+name_zh: "《World Politics》数据分析"
+description_zh: "指导《World Politics》稿件分析与结果报告规范：如实报告不确定性、稳健性与三角互证，兼顾比较跨国、质性或形式模型实证论文，并满足 Dataverse 复现材料要求。"
 examples_zh:
   - "世界政治的审稿人要求补稳健性和异质性，帮我规划主分析和附录分析的呈现方式"
   - "我要提交 World Politics Dataverse 复现包，帮我检查数值结果的可复现报告写法"

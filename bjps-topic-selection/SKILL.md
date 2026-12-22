@@ -15,7 +15,7 @@ tags:
 examples:
   - Use bjps topic selection for this task
   - Help me apply bjps topic selection to my current project
-name_zh: "BJPS 选题定位"
+name_zh: "《British Journal of Political Science》选题定位"
 description_zh: "判断政治学项目是否适合 British Journal of Political Science 及其三种稿件格式，核心标准是跨子领域、超越单一国家案例的广泛兴趣而非子领域新颖性。"
 examples_zh:
   - "我的政治学选题投 BJPS 够不够 wide interest？"

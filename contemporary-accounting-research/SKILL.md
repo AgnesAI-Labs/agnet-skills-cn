@@ -15,7 +15,7 @@ tags:
 examples:
   - Use contemporary accounting research for this task
   - Help me apply contemporary accounting research to my current project
-name_zh: "当代会计研究期刊匹配"
+name_zh: "《Contemporary Accounting Research》期刊匹配"
 description_zh: "判断会计稿件是否适合投 Contemporary Accounting Research（CAR），该刊方法多元，涵盖档案式、实验、分析式与田野定性研究及财务会计、审计、税务与治理；核对契合度、框架、证据标准与桌拒风险。"
 examples_zh:
   - "我这篇审计师判断的实验会计论文适合投 CAR 吗？"

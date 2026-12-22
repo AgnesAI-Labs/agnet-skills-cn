@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jim literature positioning for this task
   - Help me apply jim literature positioning to my current project
-name_zh: "国际营销学杂志文献定位"
+name_zh: "《Journal of International Marketing》文献定位"
 description_zh: "将 JIM 稿件放进国际营销的具体学术对话中，梳理所属文献流派、绘制定位表，并预先化解增量式延伸的评审结论。"
 examples_zh:
   - "帮我整理 JIM 稿件的文献定位表，说清我们接的是出口营销绩效哪条脉络"

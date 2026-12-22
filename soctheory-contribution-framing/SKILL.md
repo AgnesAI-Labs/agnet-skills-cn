@@ -15,8 +15,8 @@ tags:
 examples:
   - Use soctheory contribution framing for this task
   - Help me apply soctheory contribution framing to my current project
-name_zh: "社会学理论贡献凝练"
-description_zh: "说清《社会学理论》稿件提供了什么新的看待方式、与既有理论差在哪里，把贡献段从复述命题改成能一句话讲出社会学家因此能做什么；不负责构建理论本身。"
+name_zh: "《Sociological Theory》贡献凝练"
+description_zh: "说清《Sociological Theory》稿件提供了什么新的看待方式、与既有理论差在哪里，把贡献段从复述命题改成能一句话讲出社会学家因此能做什么；不负责构建理论本身。"
 examples_zh:
   - "帮我用一句话讲清这篇 ST 论文的理论贡献是什么"
   - "审稿人说看不出新意，帮我重写 ST 论文的贡献段"

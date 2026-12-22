@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arecon review process for this task
   - Help me apply arecon review process to my current project
-name_zh: "经济学年度评论审稿流程"
-description_zh: "说明《经济学年度评论》约稿文章交稿后的评审流程：被邀请不等于自动录用，编辑委员会会按准确性、严谨性和平衡性评审并可能送另一位委员或外部专家，以及年度卷的制作时间线。"
+name_zh: "《Annual Review of Economics》审稿流程"
+description_zh: "说明《Annual Review of Economics》约稿文章交稿后的评审流程：被邀请不等于自动录用，编辑委员会会按准确性、严谨性和平衡性评审并可能送另一位委员或外部专家，以及年度卷的制作时间线。"
 examples_zh:
   - "经济学年度评论的约稿交稿后还会外审吗，大概多久有反馈？"
   - "编辑委员会评审综述时最看重哪些方面，年度卷的时间线该怎么安排？"

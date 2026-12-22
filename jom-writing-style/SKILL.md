@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jom writing style for this task
   - Help me apply jom writing style to my current project
-name_zh: "运营管理杂志写作规范"
-description_zh: "撰写与打磨《运营管理杂志》（JOM）实证稿件行文：把运营论点前置、兼顾学术与实务读者、遵守 APA 体例，并满足 JOM 的篇幅、格式与文本重复率要求。"
+name_zh: "《Journal of Operations Management》写作规范"
+description_zh: "撰写与打磨《Journal of Operations Management》（JOM）实证稿件行文：把运营论点前置、兼顾学术与实务读者、遵守 APA 体例，并满足 JOM 的篇幅、格式与文本重复率要求。"
 examples_zh:
   - "帮我把这篇 JOM 稿件改成运营论点前置、同时面向学者和管理者的写法"
   - "JOM 稿件被说语言太学术，帮我润色并按 APA 重新整理引用和参考文献"

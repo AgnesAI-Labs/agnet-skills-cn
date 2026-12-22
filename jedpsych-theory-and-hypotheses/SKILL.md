@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jedpsych theory and hypotheses for this task
   - Help me apply jedpsych theory and hypotheses to my current project
-name_zh: "教育心理学杂志理论与假设"
-description_zh: "《教育心理学杂志》要求明确的学习与动机心理机制和对应的方向性假设，并诚实区分（尽量预注册的）验证性分析与探索性分析，本技能专门搭建这套论证结构。"
+name_zh: "《Journal of Educational Psychology》理论与假设"
+description_zh: "《Journal of Educational Psychology》要求明确的学习与动机心理机制和对应的方向性假设，并诚实区分（尽量预注册的）验证性分析与探索性分析，本技能专门搭建这套论证结构。"
 examples_zh:
   - "审稿人说我这项研究缺乏理论，帮我重新梳理学习动机机制和假设"
   - "帮我区分哪些分析属于验证性假设、哪些是探索性，并按教育心理学杂志要求表述"

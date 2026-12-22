@@ -13,7 +13,7 @@ tags:
 examples:
   - Use radiology for this task
   - Help me apply radiology to my current project
-name_zh: "放射学期刊匹配"
+name_zh: "《Radiology》期刊匹配"
 description_zh: "判断医学影像研究是否适合投北美放射学会（RSNA）旗下的 Radiology：考察该刊对诊断准确性、影像方法学的证据门槛，STARD/CLAIM 报告与可复现性要求，RSNA 体例和直接拒稿特征。只做选刊与稿件匹配参考，不提供临床或监管建议。"
 examples_zh:
   - "帮我看这篇影像诊断准确性研究适不适合投 Radiology，方法和样本量够不够"

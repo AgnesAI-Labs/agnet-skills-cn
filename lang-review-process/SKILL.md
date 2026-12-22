@@ -15,7 +15,7 @@ tags:
 examples:
   - Use lang review process for this task
   - Help me apply lang review process to my current project
-name_zh: "Language 审稿流程"
+name_zh: "《Language》审稿流程"
 description_zh: "预判《Language》如何评审稿件，包括双盲审稿、面向广泛读者和跨框架的门槛、描述性数据堆砌或单一框架偏狭等直接退稿筛选，以及各类决定；帮助在投稿前做压力测试，不代写论文。"
 examples_zh:
   - "帮我预判这篇 Language 论文会不会在初审就被退回"

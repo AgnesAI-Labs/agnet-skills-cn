@@ -14,7 +14,7 @@ tags:
 examples:
   - Use er mechanism for this task
   - Help me apply er mechanism to my current project
-name_zh: "经济研究机制分析"
+name_zh: "《经济研究》机制分析"
 description_zh: "按江艇（2022）后的范式设计并撰写《经济研究》的机制分析：不跑中介效应逐步法或 Sobel 检验，而是用主回归相同的识别策略估计 D→M，再靠经济学理论论证 M→Y，并组织为三段式写作。"
 examples_zh:
   - "审稿人问我论文的机制，我们原来打算跑 Baron-Kenny 三步法，这样在《经济研究》会被枪毙吗？"

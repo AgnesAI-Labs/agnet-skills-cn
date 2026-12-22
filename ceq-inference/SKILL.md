@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ceq inference for this task
   - Help me apply ceq inference to my current project
-name_zh: "经济学季刊统计推断"
+name_zh: "《经济学(季刊)》统计推断"
 description_zh: "审视《经济学(季刊)》稿件的统计推断细节：选择和论证聚类层级、用稳健推断处理弱工具变量、做多重假设检验校正，并让标准误经得起技术型审稿人推敲，因为默认稳健标准误通常不够。"
 examples_zh:
   - "帮我说明为什么在省还是行业层面聚类，按 CEQ 审稿人会怎么看？"

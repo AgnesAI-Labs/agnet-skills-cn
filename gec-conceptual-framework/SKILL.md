@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gec conceptual framework for this task
   - Help me apply gec conceptual framework to my current project
-name_zh: "全球环境变化概念框架"
+name_zh: "《Global Environmental Change》概念框架"
 description_zh: "为 Global Environmental Change 稿件构建或完善概念与分析框架，把脆弱性、治理、转型、社会生态系统等概念连到实证分析，回应“无理论”“描述性”类审稿意见。"
 examples_zh:
   - "审稿人说我的 GEC 论文缺少理论框架，帮我搭一个把治理概念落到分析的概念框架"

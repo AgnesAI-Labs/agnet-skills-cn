@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jle tables figures for this task
   - Help me apply jle tables figures to my current project
-name_zh: "法律与经济学杂志图表制作"
+name_zh: "《The Journal of Law and Economics》图表制作"
 description_zh: "遵循芝加哥大学出版社体例制作 JLE 图表，让法律规则效应在一张表或图中一目了然：法律变动事件研究、监管断点 RD 图、法官宽松度第一阶段图和精简回归表。"
 examples_zh:
   - "帮我按 JLE 体例重做监管断点图，标清阈值和带宽"

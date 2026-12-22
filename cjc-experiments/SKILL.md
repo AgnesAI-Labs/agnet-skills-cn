@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjc experiments for this task
   - Help me apply cjc experiments to my current project
-name_zh: "计算机学报实验设计"
+name_zh: "《计算机学报》实验设计"
 description_zh: "为《计算机学报》长文设计实验与评估：按算法、系统、理论、实证、学习类贡献匹配证据，设立评估问题与公平强基线，选数据集和指标，做消融、显著性与均值方差报告，并防范数据泄漏和评测污染。"
 examples_zh:
   - "帮我按计算机学报的要求把实验部分改成 RQ 驱动的结构并补齐强基线"

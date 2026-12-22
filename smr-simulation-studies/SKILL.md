@@ -15,7 +15,7 @@ tags:
 examples:
   - Use smr simulation studies for this task
   - Help me apply smr simulation studies to my current project
-name_zh: "SMR 模拟研究"
+name_zh: "《Sociological Methods & Research》模拟研究"
 description_zh: "设计 SMR 方法论文可信的蒙特卡洛模拟：设定数据生成过程空间、因子与水平、竞争方法和性能指标，并标出方法占优或失效的情形，使模拟能支撑有限样本下的性质宣称。"
 examples_zh:
   - "帮我设计 SMR 论文的蒙特卡洛模拟因子和对照方法"

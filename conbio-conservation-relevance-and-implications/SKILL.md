@@ -16,7 +16,7 @@ tags:
 examples:
   - Use conbio conservation relevance and implications for this task
   - Help me apply conbio conservation relevance and implications to my current project
-name_zh: "保护生物学保护意义与应用启示"
+name_zh: "《Conservation Biology》保护意义与应用启示"
 description_zh: "强化《Conservation Biology》稿件的保护意义与可行动启示，把证据连接到保护、管理、恢复和优先序决策并让结论能迁移到研究案例之外，适合撰写引言末段和讨论中的启示部分，或回应保护相关性不清晰的审稿意见。"
 examples_zh:
   - "审稿人说我的研究保护意义不明确，帮我重写讨论里的启示部分"

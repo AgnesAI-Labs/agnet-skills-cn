@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mksc review process for this task
   - Help me apply mksc review process to my current project
-name_zh: "营销科学审稿流程"
+name_zh: "《Marketing Science》审稿流程"
 description_zh: "说明 Marketing Science 如何评审稿件：双匿名规则下高级编辑与副编辑的分工路由、初审和评审关注点，以及如何解读决定信，帮助理解它与单盲的经济学或营销期刊有何不同。"
 examples_zh:
   - "刚收到 Marketing Science 的 R&R，帮我解读这封决定信和审稿人意见代表什么"

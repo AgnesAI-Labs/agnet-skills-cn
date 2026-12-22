@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jim contribution framing for this task
   - Help me apply jim contribution framing to my current project
-name_zh: "国际营销学杂志贡献凝练"
+name_zh: "《Journal of International Marketing》贡献凝练"
 description_zh: "帮 JIM 稿件把结果转化为国际营销理论进展和跨境管理者决策，论证跨国维度确实改变了理论，避免被审稿人判为单纯的情境延伸。"
 examples_zh:
   - "审稿人说我们的研究只是把国内结论搬到国外，帮我按 JIM 双重要求重写贡献段"

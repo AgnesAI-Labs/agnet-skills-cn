@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ijoc theory development for this task
   - Help me apply ijoc theory development to my current project
-name_zh: "IJOC 理论构建"
+name_zh: "《INFORMS Journal on Computing》理论构建"
 description_zh: "当 INFORMS Journal on Computing（IJOC）稿件的算法或模型表述、正确性和理论保证是瓶颈时，明确模型形式、复杂度和方法能证明什么，包括不变量、终止性、收敛性和近似比，不代跑实验。"
 examples_zh:
   - "审稿人要复杂度分析和正确性证明，帮我梳理 IJOC 这篇启发式方法的理论基础"

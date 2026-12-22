@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amanthro review process for this task
   - Help me apply amanthro review process to my current project
-name_zh: "美国人类学家审稿流程"
+name_zh: "《American Anthropologist》审稿流程"
 description_zh: "解释 AA 如何评审稿件：编辑初筛、秉持关怀伦理的匿名同行评审、四领域编委会、决定类型以及栏目选择如何影响评审路径，帮助预判失分点。"
 examples_zh:
   - "AA 的匿名评审讲关怀伦理，这对作者意味着什么、我该怎么准备"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use chinese journal of management science for this task
   - Help me apply chinese journal of management science to my current project
-name_zh: "中国管理科学期刊定位"
+name_zh: "《中国管理科学》期刊定位"
 description_zh: "判断管理科学与工程稿件是否适合《中国管理科学》：该刊由中科院主管、中国科学院科技战略咨询研究院等主办的月刊，聚焦运筹优化、决策分析、风险管理、金融工程、供应链运营与复杂系统，重视模型、定理或算法层面的方法贡献。"
 examples_zh:
   - "我的供应链优化模型论文适合投《中国管理科学》吗？"

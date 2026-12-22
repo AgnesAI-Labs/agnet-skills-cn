@@ -14,7 +14,7 @@ tags:
 examples:
   - Use the isme journal for this task
   - Help me apply the isme journal to my current project
-name_zh: "ISME 期刊匹配"
+name_zh: "《The ISME Journal》期刊匹配"
 description_zh: "判断微生物生态学稿件是否适合投国际微生物生态学会旗舰刊 The ISME Journal：强调群落结构与功能机制、演化及其与环境互作，覆盖土壤、海洋等生境，评估机制贡献、证据门槛与投稿要点。"
 examples_zh:
   - "这篇研究土壤微生物群落演化的论文适合投 The ISME Journal 吗"

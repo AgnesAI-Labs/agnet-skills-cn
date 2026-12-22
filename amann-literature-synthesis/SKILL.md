@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amann literature synthesis for this task
   - Help me apply amann literature synthesis to my current project
-name_zh: "管理学会年鉴文献综合"
+name_zh: "《Academy of Management Annals》文献综合"
 description_zh: "为管理学会年鉴综述系统检索、编码和综合管理与组织文献，涵盖检索与覆盖方法论以及叙述性、系统性和文献计量式整合方法的选择，产出文献语料和综合笔记。"
 examples_zh:
   - "帮我给这个管理学研究领域设计一套可复查的检索与编码流程"

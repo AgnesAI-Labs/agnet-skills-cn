@@ -15,8 +15,8 @@ tags:
 examples:
   - Use review of economics and statistics for this task
   - Help me apply review of economics and statistics to my current project
-name_zh: "REStat 经济学与统计学评论期刊匹配"
-description_zh: "评估应用计量与实证经济学稿件是否适合《经济学与统计学评论》（REStat）：该刊侧重干净的识别、细致的测量与扎实执行，篇幅常比综合顶刊更聚焦。"
+name_zh: "《The Review of Economics and Statistics》期刊匹配"
+description_zh: "评估应用计量与实证经济学稿件是否适合《The Review of Economics and Statistics》（REStat）：该刊侧重干净的识别、细致的测量与扎实执行，篇幅常比综合顶刊更聚焦。"
 examples_zh:
   - "我这篇应用计量论文适不适合投 REStat？"
   - "帮我对照 Review of Economics and Statistics 的偏好，看看这篇实证稿的识别够不够硬"

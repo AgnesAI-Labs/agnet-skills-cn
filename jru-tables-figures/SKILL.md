@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jru tables figures for this task
   - Help me apply jru tables figures to my current project
-name_zh: "风险与不确定性杂志图表制作"
-description_zh: "改进《风险与不确定性杂志》（JRU）稿件的图表，让选择模式和风险参数估计对决策理论读者一目了然：画出概率权重函数、价值函数、参考点等关键形状，标明结构表各参数的识别来源和标准误。只做呈现，不编造证据。"
+name_zh: "《Journal of Risk and Uncertainty》图表制作"
+description_zh: "改进《Journal of Risk and Uncertainty》（JRU）稿件的图表，让选择模式和风险参数估计对决策理论读者一目了然：画出概率权重函数、价值函数、参考点等关键形状，标明结构表各参数的识别来源和标准误。只做呈现，不编造证据。"
 examples_zh:
   - "帮我把 JRU 论文的概率权重函数从文字描述改成一张清晰曲线图"
   - "我的结构估计参数表看不出每个参数靠哪个矩识别，帮我重做"

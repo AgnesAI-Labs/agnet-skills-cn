@@ -14,8 +14,8 @@ tags:
 examples:
   - Use pom methods for this task
   - Help me apply pom methods to my current project
-name_zh: "POM 方法匹配"
-description_zh: "为《生产与运营管理》（POM）稿件选择或审查研究方法：解析建模（优化、随机模型、博弈论）、实证识别、行为实验、仿真或运营数据科学，让方法契合运营问题并对应到合适的 Department。只选方法，不执行分析。"
+name_zh: "《Production and Operations Management》方法匹配"
+description_zh: "为《Production and Operations Management》（POM）稿件选择或审查研究方法：解析建模（优化、随机模型、博弈论）、实证识别、行为实验、仿真或运营数据科学，让方法契合运营问题并对应到合适的 Department。只选方法，不执行分析。"
 examples_zh:
   - "我这个问题该用解析模型、实验还是实证设计？帮我在 POM 里选方法"
   - "审稿人说 POM 方法支撑不了结论，帮我检查方法和问题的匹配度"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jm rebuttal for this task
   - Help me apply jm rebuttal to my current project
-name_zh: "营销学杂志审稿回复"
+name_zh: "《Journal of Marketing》审稿回复"
 description_zh: "制定 JM 返修计划并撰写逐条回复信：优先回应联席编辑的关键关切，强化实质新颖性与管理相关性，同时遵守双盲规则，先修改再回复。"
 examples_zh:
   - "收到 JM 大修，编辑最关心管理相关性，帮我定返修计划和逐条回复信"

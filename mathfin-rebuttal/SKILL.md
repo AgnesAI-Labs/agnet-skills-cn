@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mathfin rebuttal for this task
   - Help me apply mathfin rebuttal to my current project
-name_zh: "数理金融审稿回复"
+name_zh: "《Mathematical Finance》审稿回复"
 description_zh: "回应数理金融期刊的修改再投意见，按定理新颖性、证明缺口、鞅与可积性条件、假设范围、反例、表达、数值支撑和金融建模相关性给审稿意见分类，并写成逐条回复信和配套修改。"
 examples_zh:
   - "Mathematical Finance 让我大修，帮我整理审稿意见并起草回复信"

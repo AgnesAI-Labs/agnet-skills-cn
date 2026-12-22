@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aes artifact evaluation for this task
   - Help me apply aes artifact evaluation to my current project
-name_zh: "电子学报研究制品"
+name_zh: "《电子学报》研究制品"
 description_zh: "《电子学报》目前没有强制性的研究制品评审徽章，本技能说明如何自愿开放算法代码、数据集、仿真工程、FPGA/HDL 硬件设计等制品，并在正文、附录和双盲阶段规范披露与匿名托管，提升稿件可信度。"
 examples_zh:
   - "投《电子学报》想公开 FPGA 代码和数据集，正文和附录该怎么披露？"

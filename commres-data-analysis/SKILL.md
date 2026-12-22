@@ -15,7 +15,7 @@ tags:
 examples:
   - Use commres data analysis for this task
   - Help me apply commres data analysis to my current project
-name_zh: "传播研究数据分析"
+name_zh: "《Communication Research》数据分析"
 description_zh: "指导 Communication Research 稿件的分析执行与报告，使结果经得起双盲专家审稿：ANOVA、回归、SEM、带不确定性的中介和调节分析、信度检验，以及 APA 风格的效应量、置信区间和精确 p 值报告。"
 examples_zh:
   - "帮我按 Communication Research 的 APA 要求写结果部分，报告效应量和置信区间"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jwe rebuttal for this task
   - Help me apply jwe rebuttal to my current project
-name_zh: "世界经济审稿回复"
+name_zh: "《世界经济》审稿回复"
 description_zh: "回应《世界经济》的返修意见：围绕开放维度是否足够、shift-share 或引力推断是否现代、机制是否真跨境等该刊常见质疑写逐条回复信；前提是正文已实际修改。"
 examples_zh:
   - "收到《世界经济》R&R，审稿人质疑开放维度不够，帮我起草回复信"

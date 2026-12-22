@@ -17,7 +17,7 @@ tags:
 examples:
   - Use international journal of machine tools and manufacture for this task
   - Help me apply international journal of machine tools and manufacture to my current project
-name_zh: "IJMTM 期刊匹配"
+name_zh: "《International Journal of Machine Tools and Manufacture》期刊匹配"
 description_zh: "判断精密与先进制造论文是否适合投 International Journal of Machine Tools and Manufacture（IJMTM）：要求制造科学层面的机理解释、实验与建模结合，并核对过程力学范围、官方投稿要求和桌拒风险。"
 examples_zh:
   - "我的切削过程机理论文适合投 IJMTM 吗？"

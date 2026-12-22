@@ -13,7 +13,7 @@ tags:
 examples:
   - Use geology for this task
   - Help me apply geology to my current project
-name_zh: "地质学期刊匹配"
+name_zh: "《Geology》期刊匹配"
 description_zh: "短篇高影响地学快报能否投美国地质学会的 Geology：该刊要求成果新颖、广泛重要且在严格篇幅内讲清，适合能快速改变地学读者认识的研究，技能梳理其意义门槛、体例和拒稿风险。"
 examples_zh:
   - "我的这地震学新发现适合投 Geology 的短篇快报吗？"

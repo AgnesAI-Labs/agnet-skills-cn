@@ -15,8 +15,8 @@ tags:
 examples:
   - Use journal of consumer research for this task
   - Help me apply journal of consumer research to my current project
-name_zh: "《消费者研究杂志》期刊匹配"
-description_zh: "作为 FT50 跨学科旗舰刊，《消费者研究杂志》（JCR）偏好用心理学、社会学、经济学、人类学等多视角建立消费理论的研究，核心是一个效应、底层机制（中介）和边界条件（调节）的完整多研究过程证据；该技能帮助你判断消费者行为稿件是否契合并据此重搭证据结构。"
+name_zh: "《Journal of Consumer Research》期刊匹配"
+description_zh: "作为 FT50 跨学科旗舰刊，《Journal of Consumer Research》（JCR）偏好用心理学、社会学、经济学、人类学等多视角建立消费理论的研究，核心是一个效应、底层机制（中介）和边界条件（调节）的完整多研究过程证据；该技能帮助你判断消费者行为稿件是否契合并据此重搭证据结构。"
 examples_zh:
   - "我的跨学科消费行为研究适合投 JCR 吗？帮我评估理论贡献的深度和一般性"
   - "帮我把这组消费实验按《消费者研究杂志》的多研究中介调节证据结构重新组织"

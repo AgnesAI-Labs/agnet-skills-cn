@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amr submission for this task
   - Help me apply amr submission to my current project
-name_zh: "管理学会评论投稿检查"
+name_zh: "《Academy of Management Review》投稿检查"
 description_zh: "在 ScholarOne 上为 AMR 稿件做提交前检查，涵盖 AOM 格式与篇幅、摘要、匿名化、参考文献、伦理与原创性声明及所需文件；纯理论期刊无需数据可用性或复现材料。"
 examples_zh:
   - "马上要在 ScholarOne 提交 AMR 稿件，帮我做最后的格式和匿名检查"

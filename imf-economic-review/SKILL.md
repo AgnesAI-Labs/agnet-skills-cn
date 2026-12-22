@@ -15,7 +15,7 @@ tags:
 examples:
   - Use imf economic review for this task
   - Help me apply imf economic review to my current project
-name_zh: "IMF Economic Review 期刊匹配"
+name_zh: "《IMF Economic Review》期刊匹配"
 description_zh: "判断一篇国际宏观或金融稿件是否适合投 IMF Economic Review：核对期刊定位、选题框架、方法与证据门槛、写作体例、官方投稿要求，以及常见的直接拒稿情形。"
 examples_zh:
   - "这篇关于资本流动和汇率干预的论文适合投 IMF Economic Review 吗？"

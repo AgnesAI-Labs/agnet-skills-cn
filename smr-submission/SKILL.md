@@ -14,7 +14,7 @@ tags:
 examples:
   - Use smr submission for this task
   - Help me apply smr submission to my current project
-name_zh: "SMR 投稿检查"
+name_zh: "《Sociological Methods & Research》投稿检查"
 description_zh: "在 ScholarOne 提交 SMR 稿件前做预检：双匿名审查、单独标题页、ASA 引文格式、不超过 150 词且不用括号的摘要、数据与代码可用性声明、AI 使用披露以及文件格式。"
 examples_zh:
   - "明天要在 ScholarOne 提交 SMR，帮我对照双匿名和摘要规则预检一遍"

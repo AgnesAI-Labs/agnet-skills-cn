@@ -14,8 +14,8 @@ tags:
 examples:
   - Use organization studies for this task
   - Help me apply organization studies to my current project
-name_zh: "组织研究期刊匹配"
-description_zh: "欧洲取向的组织理论、过程、制度或批判研究投 EGOS 会刊 Organization Studies（《组织研究》）是否合适？该刊强调理论深度与质性厚度，重视过程理论、制度理论、组织话语与意义建构、实践视角和批判研究，而非方差模型假设检验或管理处方；技能评估期刊契合度、框定与初筛风险。"
+name_zh: "《Organization Studies》期刊匹配"
+description_zh: "欧洲取向的组织理论、过程、制度或批判研究投 EGOS 会刊 Organization Studies（《Organization Studies》）是否合适？该刊强调理论深度与质性厚度，重视过程理论、制度理论、组织话语与意义建构、实践视角和批判研究，而非方差模型假设检验或管理处方；技能评估期刊契合度、框定与初筛风险。"
 examples_zh:
   - "我这篇过程理论研究适合投 Organization Studies 还是 Organization Science？"
   - "按 Organization Studies 的标准看看我的制度理论稿件有没有足够的理论野心"

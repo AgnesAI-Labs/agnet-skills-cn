@@ -15,7 +15,7 @@ tags:
 examples:
   - Use lang literature positioning for this task
   - Help me apply lang literature positioning to my current project
-name_zh: "Language 文献定位"
+name_zh: "《Language》文献定位"
 description_zh: "把《Language》稿件放进当前语言学多框架对话中，面向跨子领域评审公平回应最强竞争解释，避免只在本框架内部自说自话；帮助梳理学术对话并定位贡献，不代写整段文献综述。"
 examples_zh:
   - "我的 Language 稿件文献部分只引了生成语法，帮我补上竞争框架的讨论"

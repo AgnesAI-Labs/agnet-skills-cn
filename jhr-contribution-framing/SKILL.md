@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhr contribution framing for this task
   - Help me apply jhr contribution framing to my current project
-name_zh: "JHR 人力资源杂志贡献凝练"
-description_zh: "把《人力资源杂志》（JHR）的贡献主张凝练在应用微观经济学上：强调可信的设计型证据、公共政策相关性，把效应量换算成人力资本的自然单位，并明确与前人已发表估计的对照。"
+name_zh: "《Journal of Human Resources》贡献凝练"
+description_zh: "把《Journal of Human Resources》（JHR）的贡献主张凝练在应用微观经济学上：强调可信的设计型证据、公共政策相关性，把效应量换算成人力资本的自然单位，并明确与前人已发表估计的对照。"
 examples_zh:
   - "我的 JHR 稿子估计很扎实但贡献看不出来，帮我按政策相关性重写贡献段"
   - "帮我把效应量换算成教育年限或收入百分比这类人力资本单位"

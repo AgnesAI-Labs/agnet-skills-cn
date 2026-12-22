@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nbr measurement for this task
   - Help me apply nbr measurement to my current project
-name_zh: "南开管理评论测量规范"
+name_zh: "《南开管理评论》测量规范"
 description_zh: "检查《南开管理评论》问卷研究的测量质量：Cronbach's α 与组合信度、AVE 收敛效度、Fornell-Larcker 或 HTMT 区分效度、Harman 单因子与标记变量等共同方法偏差诊断，以及量表翻译回译和预测试流程。"
 examples_zh:
   - "我的量表照搬国外没做回译和预测试，按《南开管理评论》要求该补什么？"

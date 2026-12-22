@@ -15,7 +15,7 @@ tags:
 examples:
   - Use field crops research for this task
   - Help me apply field crops research to my current project
-name_zh: "大田作物研究期刊匹配"
+name_zh: "《Field Crops Research》期刊匹配"
 description_zh: "瞄准 Elsevier 的 Field Crops Research 时，先确认农学或作物生理学稿件是否契合该刊：涵盖田间尺度多点多年重复、数据报告、写作体例和投稿核查，并列出常见编辑拒稿情形。"
 examples_zh:
   - "判断我的田间作物试验适不适合投 Field Crops Research"

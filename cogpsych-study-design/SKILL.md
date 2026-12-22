@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cogpsych study design for this task
   - Help me apply cogpsych study design to my current project
-name_zh: "认知心理学研究设计"
+name_zh: "《Cognitive Psychology》研究设计"
 description_zh: "为 Cognitive Psychology 设计实验：构建能区分竞争模型的紧密控制实验、多实验递进项目、刺激材料与平衡方案、混淆变量控制和针对关键对比的功效分析，与理论模型协同设计。"
 examples_zh:
   - "帮我设计一组能区分两个认知模型的多实验方案，并说明刺激材料如何平衡"

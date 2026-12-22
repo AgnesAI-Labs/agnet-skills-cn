@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjms empirical validation for this task
   - Help me apply cjms empirical validation to my current project
-name_zh: "中国管理科学实证检验"
+name_zh: "《中国管理科学》实证检验"
 description_zh: "为《中国管理科学》预测与金融工程类稿件设计真实数据检验：数据可溯源、滚动样本外测试、三层基准电池和 DM 或 MCS 显著性检验，并针对行情区间、参数、数据源和前视偏差做稳健性设计。"
 examples_zh:
   - "我的预测模型只有全样本内拟合，帮我按中国管理科学要求补滚动样本外检验和 DM 检验"

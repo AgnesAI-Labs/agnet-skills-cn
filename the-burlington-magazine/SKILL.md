@@ -14,8 +14,8 @@ tags:
 examples:
   - Use the burlington magazine for this task
   - Help me apply the burlington magazine to my current project
-name_zh: "伯灵顿杂志期刊匹配"
-description_zh: "判断鉴赏学、归属鉴定、流传考据或博物馆展览类艺术史稿件是否适合投《伯灵顿杂志》（The Burlington Magazine）：该刊重在具体作品或物证的精确考证，评估证据门槛、一手资料掌握、图像版权与桌拒判断。"
+name_zh: "《The Burlington Magazine》期刊匹配"
+description_zh: "判断鉴赏学、归属鉴定、流传考据或博物馆展览类艺术史稿件是否适合投《The Burlington Magazine》：该刊重在具体作品或物证的精确考证，评估证据门槛、一手资料掌握、图像版权与桌拒判断。"
 examples_zh:
   - "这篇对一幅油画做作者归属和流传考证的文章适合投 The Burlington Magazine 吗"
   - "帮我按《伯灵顿杂志》的物证导向检查这篇鉴赏学论文的证据和图片版权"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecopol submission for this task
   - Help me apply ecopol submission to my current project
-name_zh: "经济政策投稿检查"
+name_zh: "《Economic Policy》投稿检查"
 description_zh: "Economic Policy 不走开放投稿系统而采用约稿制，此技能检查约稿邀请、可上会的会议版草稿和评论发表后的最终版三类材料的格式规范与最终提交要求。"
 examples_zh:
   - "我收到了 Economic Policy 的约稿邀请，帮我把会议版草稿做一遍提交前检查"

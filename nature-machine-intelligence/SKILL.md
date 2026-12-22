@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nature machine intelligence for this task
   - Help me apply nature machine intelligence to my current project
-name_zh: "《自然·机器智能》期刊匹配"
+name_zh: "《Nature Machine Intelligence》期刊匹配"
 description_zh: "AI、机器学习或机器人学稿件是否适合投 Nature Machine Intelligence：看重概念意义或现实影响，并明确关注社会影响、伦理、公平与负责任发展，同时核对方法严谨与体例。"
 examples_zh:
   - "我的新优化算法投 Nature Machine Intelligence 还是 ICML 更合适？"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jop workflow for this task
   - Help me apply jop workflow to my current project
-name_zh: "政治学杂志项目流程"
-description_zh: "《政治学杂志》（JOP）投稿总入口：根据稿件所处生命周期及研究论文（35 页以内）或短文（10 页以内）的类别，把你路由到合适的 JOP 子技能；它只负责分派，不写正文。"
+name_zh: "《The Journal of Politics》项目流程"
+description_zh: "《The Journal of Politics》（JOP）投稿总入口：根据稿件所处生命周期及研究论文（35 页以内）或短文（10 页以内）的类别，把你路由到合适的 JOP 子技能；它只负责分派，不写正文。"
 examples_zh:
   - "刚开始准备投 JOP，帮我按所处阶段和文章类别找出该用的子技能"
   - "JOP 稿件不知道下一步该改理论还是先管页数，帮我按流程路由并排优先级"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use the astrophysical journal for this task
   - Help me apply the astrophysical journal to my current project
-name_zh: "天体物理学杂志期刊匹配"
-description_zh: "判断天体物理学稿件是否适合投美国天文学会的《天体物理学杂志》（ApJ）或其快报 ApJL：覆盖理论、观测与模拟研究，评估选题契合度、方法证据、篇幅与快报适用性以及直接拒稿的可能性。"
+name_zh: "《The Astrophysical Journal》期刊匹配"
+description_zh: "判断天体物理学稿件是否适合投美国天文学会的《The Astrophysical Journal》（ApJ）或其快报 ApJL：覆盖理论、观测与模拟研究，评估选题契合度、方法证据、篇幅与快报适用性以及直接拒稿的可能性。"
 examples_zh:
   - "这篇恒星形成模拟的论文该投 ApJ 还是 ApJ Letters"
   - "帮我按《天体物理学杂志》的体例和证据要求检查这篇稿件"

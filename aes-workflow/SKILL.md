@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aes workflow for this task
   - Help me apply aes workflow to my current project
-name_zh: "电子学报项目流程"
+name_zh: "《电子学报》项目流程"
 description_zh: "《电子学报》投稿的全流程总控：把选题、文献综述、实验设计、可复现性、写作、附录、图表、投稿、双盲外审、修回、录用校样到出版串成时间线，指明各阶段对应技能与关键时限。"
 examples_zh:
   - "刚准备投《电子学报》，帮我按全流程列出从选题到校样的时间安排"

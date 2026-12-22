@@ -15,7 +15,7 @@ tags:
 examples:
   - Use forest ecology and management for this task
   - Help me apply forest ecology and management to my current project
-name_zh: "森林生态与管理期刊匹配"
+name_zh: "《Forest Ecology and Management》期刊匹配"
 description_zh: "Forest Ecology and Management 的选刊参考：评估森林科学稿件是否适合 Elsevier 的这本期刊，重点判断生态证据是否扎实且明确关联森林经营，覆盖林分动态、造林更新、干扰修复、生物多样性和碳储量等方向。"
 examples_zh:
   - "我的森林经营试验适合投 Forest Ecology and Management 吗？"

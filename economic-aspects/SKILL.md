@@ -14,7 +14,7 @@ tags:
 examples:
   - Use economic aspects for this task
   - Help me apply economic aspects to my current project
-name_zh: "经济纵横投稿定位"
+name_zh: "《经济纵横》投稿定位"
 description_zh: "为《经济纵横》投稿做的选题定位与匹配判断：覆盖宏观经济、改革开放、产业政策、区域经济与绿色发展等方向，核对免版面费免审稿费政策、摘要关键词体例和约两个月的审稿周期。"
 examples_zh:
   - "我这篇写共同富裕与数字经济的论文适合投《经济纵横》吗？"

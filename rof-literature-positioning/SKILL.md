@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rof literature positioning for this task
   - Help me apply rof literature positioning to my current project
-name_zh: "RoF 金融评论文献定位"
-description_zh: "把《金融评论》（RoF）稿件钉在金融研究前沿：找到最接近的前三刊文献、遵守该刊严格的作者检索引用责任规范，把相关工作写成定位而非文献综述。"
+name_zh: "《Review of Finance》文献定位"
+description_zh: "把《Review of Finance》（RoF）稿件钉在金融研究前沿：找到最接近的前三刊文献、遵守该刊严格的作者检索引用责任规范，把相关工作写成定位而非文献综述。"
 examples_zh:
   - "帮我找回 RoF 选题最接近的前沿论文并重写文献定位"
   - "审稿人说 RoF 这个观点已有文献，帮我检查引用有没有遗漏"

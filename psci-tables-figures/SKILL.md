@@ -15,8 +15,8 @@ tags:
 examples:
   - Use psci tables figures for this task
   - Help me apply psci tables figures to my current project
-name_zh: "心理科学图表制作"
-description_zh: "为《心理科学》（Psychological Science）稿件制作表格和图形：采用 APA 第 7 版规范，图表要嵌入正文相关段落附近而非集中放在文末，并清楚展示效应量与不确定性。技能负责图表设计，不执行数据分析。"
+name_zh: "《Psychological Science》图表制作"
+description_zh: "为《Psychological Science》稿件制作表格和图形：采用 APA 第 7 版规范，图表要嵌入正文相关段落附近而非集中放在文末，并清楚展示效应量与不确定性。技能负责图表设计，不执行数据分析。"
 examples_zh:
   - "帮我把这篇 Psychological Science 的结果图改成 APA 第 7 版风格并标出置信区间"
   - "《心理科学》要求表格嵌在正文里，帮我调整现有表格的位置和呈现方式"

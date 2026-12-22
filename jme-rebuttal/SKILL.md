@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jme rebuttal for this task
   - Help me apply jme rebuttal to my current project
-name_zh: "货币经济学杂志审稿回复"
+name_zh: "《Journal of Monetary Economics》审稿回复"
 description_zh: "针对 JME 独特的 up-or-out 规则（返修后只能接收或拒稿，没有第二次 R&R）和 R&R 约 50% 发表概率信号，规划回复信和修改优先级。"
 examples_zh:
   - "JME 给了 R&R，按 up or out 规则帮我排出必须回应的审稿意见优先级"

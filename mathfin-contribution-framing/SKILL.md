@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mathfin contribution framing for this task
   - Help me apply mathfin contribution framing to my current project
-name_zh: "数理金融贡献凝练"
+name_zh: "《Mathematical Finance》贡献凝练"
 description_zh: "为数理金融稿件提炼贡献，把定理的方法论新颖性与其对定价、对冲、风险、组合或市场微观结构等金融建模的意义讲清，让编辑和审稿人看到为什么这个定理重要而不只是正确。"
 examples_zh:
   - "我的定理没错，但引言没说明它对金融建模有什么用，帮我重写贡献段"

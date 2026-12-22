@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ijoc submission for this task
   - Help me apply ijoc submission to my current project
-name_zh: "IJOC 投稿检查"
+name_zh: "《INFORMS Journal on Computing》投稿检查"
 description_zh: "通过 ScholarOne 向 INFORMS Journal on Computing（IJOC）投稿前的最终预检：25 页限制、LaTeX 模板、单盲规则、技术领域选择以及 GitHub 代码与数据存档准备。"
 examples_zh:
   - "明天要投 IJOC 了，帮我按 ScholarOne 要求检查页数、模板和单盲格式"

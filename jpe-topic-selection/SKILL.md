@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpe topic selection for this task
   - Help me apply jpe topic selection to my current project
-name_zh: "政治经济学杂志选题定位"
+name_zh: "《Journal of Political Economy》选题定位"
 description_zh: "判断研究问题是否具有 JPE 强调的机制驱动与价格理论内核，对标 JPE 本体和 2023 年新设的 JPE Microeconomics、JPE Macroeconomics 子刊，诊断选题契合度并框定贡献。适合投稿前定方向、排查仅停留在相关关系的选题。"
 examples_zh:
   - "这个题目只有 X 与 Y 的相关性，帮我判断够不够 JPE 的机制驱动标准"

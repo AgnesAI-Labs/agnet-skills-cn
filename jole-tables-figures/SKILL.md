@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jole tables figures for this task
   - Help me apply jole tables figures to my current project
-name_zh: "劳动经济学杂志图表制作"
-description_zh: "在《劳动经济学杂志》（JOLE）的篇幅经济规则下设计表格与图：每张整页表图按 500 词计入约 20,000 词上限，需要判断每个结果该用表、图还是放附录，并让表注图注自含。"
+name_zh: "《Journal of Labor Economics》图表制作"
+description_zh: "在《Journal of Labor Economics》（JOLE）的篇幅经济规则下设计表格与图：每张整页表图按 500 词计入约 20,000 词上限，需要判断每个结果该用表、图还是放附录，并让表注图注自含。"
 examples_zh:
   - "我的 JOLE 稿件表格太多快超两万词了，帮我决定哪些保留正文、哪些移到附录"
   - "帮我重排这篇劳动经济学论文的主表并写好自包含的表注，控制整页图表占用"

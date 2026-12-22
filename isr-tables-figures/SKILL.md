@@ -15,7 +15,7 @@ tags:
 examples:
   - Use isr tables figures for this task
   - Help me apply isr tables figures to my current project
-name_zh: "ISR 图表规范"
+name_zh: "《Information Systems Research》图表规范"
 description_zh: "设计 ISR 稿件的表格与图件：包括相关与测量表、估计结果表、模型与均衡图、设计科学评估表，并在正文 32 页、全文 38 页的上限下决定哪些进正文、哪些移入电子附录，确保图表自足且符合 INFORMS 版式。"
 examples_zh:
   - "ISR 正文超页了，帮我判断哪些表格和证明可以移到电子附录"

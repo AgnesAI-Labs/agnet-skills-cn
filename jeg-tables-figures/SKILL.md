@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeg tables figures for this task
   - Help me apply jeg tables figures to my current project
-name_zh: "经济增长杂志图表规范"
-description_zh: "《经济增长杂志》的图表涵盖增长回归表、收敛图、转移路径、校准矩、历史数据地图、稳健性表和附录诊断，要求每个图表在样本、固定效应、聚类和单位上都有清晰注释。"
+name_zh: "《Journal of Economic Growth》图表规范"
+description_zh: "《Journal of Economic Growth》的图表涵盖增长回归表、收敛图、转移路径、校准矩、历史数据地图、稳健性表和附录诊断，要求每个图表在样本、固定效应、聚类和单位上都有清晰注释。"
 examples_zh:
   - "把这个增长收敛结果做成 JEG 规范的图表并补全注释"
   - "这些校准矩和转移路径的输出太乱，帮我重新设计成清晰的展示结构"

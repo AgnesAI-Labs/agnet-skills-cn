@@ -15,7 +15,7 @@ tags:
 examples:
   - Use prai artifact evaluation for this task
   - Help me apply prai artifact evaluation to my current project
-name_zh: "模式识别与人工智能产物评估"
+name_zh: "《模式识别与人工智能》产物评估"
 description_zh: "为《模式识别与人工智能》（PR&AI）稿件撰写诚实的代码与数据可用性声明、组织可供外审核验的复现仓库，并在材料不能公开时说明原因与替代验证途径，同时协调审稿匿名要求。本刊是否设独立制品评审徽章、是否双盲尚待核实，技能会讲清现状与稳妥做法，避免声明与实际材料不一致。"
 examples_zh:
   - "帮我给这篇投模式识别与人工智能的论文写代码和数据可用性声明"

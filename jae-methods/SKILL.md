@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jae methods for this task
   - Help me apply jae methods to my current project
-name_zh: "《会计与经济学杂志》研究设计"
-description_zh: "为《会计与经济学杂志》（JAE）稿件设计实证或分析研究路径，在自然实验、双重差分、工具变量、断点回归等识别策略中做选择，或构建经济模型，使设计能可信支撑经济学预测。"
+name_zh: "《Journal of Accounting and Economics》研究设计"
+description_zh: "为《Journal of Accounting and Economics》（JAE）稿件设计实证或分析研究路径，在自然实验、双重差分、工具变量、断点回归等识别策略中做选择，或构建经济模型，使设计能可信支撑经济学预测。"
 examples_zh:
   - "我的 JAE 论文有预测但无法排除内生性，帮我比较 DiD 和 IV 哪个更可信"
   - "这个披露准则变化的 JAE 研究，帮我设计识别策略并说明处理组为什么是外生的"

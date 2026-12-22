@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cc figures tables for this task
   - Help me apply cc figures tables to my current project
-name_zh: "《癌细胞》图表制作"
+name_zh: "《Cancer Cell》图表制作"
 description_zh: "为 Cancer Cell 稿件构建或审查多面板机制图和表格，关注图像定量、面板逻辑、图像完整性（拼接与过度处理）以及图注和图形摘要的设计。"
 examples_zh:
   - "帮我检查 Cancer Cell 多面板图的逻辑和图像完整性风险"

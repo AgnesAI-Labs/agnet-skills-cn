@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jama figures tables for this task
   - Help me apply jama figures tables to my current project
-name_zh: "JAMA 图表制作"
+name_zh: "《JAMA》图表制作"
 description_zh: "按 JAMA 规范设计或审查图表，包括必需的流程图、基线特征表和主要结果图表，控制图表数量与格式并突出效应量和置信区间；不跑统计也不写摘要。"
 examples_zh:
   - "我的 JAMA 随机试验缺流程图，帮我补一张并检查基线表是否符合规范"

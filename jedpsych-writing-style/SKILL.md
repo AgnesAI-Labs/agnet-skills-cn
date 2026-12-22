@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jedpsych writing style for this task
   - Help me apply jedpsych writing style to my current project
-name_zh: "教育心理学杂志写作风格"
-description_zh: "起草或打磨《教育心理学杂志》稿件的语言与格式：正文一般不超过 1.2 万字（不含参考文献、表图、附录）、250 词摘要、APA 第 7 版、双倍行距，并全程保持匿名。"
+name_zh: "《Journal of Educational Psychology》写作风格"
+description_zh: "起草或打磨《Journal of Educational Psychology》稿件的语言与格式：正文一般不超过 1.2 万字（不含参考文献、表图、附录）、250 词摘要、APA 第 7 版、双倍行距，并全程保持匿名。"
 examples_zh:
   - "我的教育心理学杂志稿件超了字数，帮我压缩正文又不丢论证"
   - "帮我把这篇稿子的摘要改到 250 词并统一成 APA 第 7 版格式"

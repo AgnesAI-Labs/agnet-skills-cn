@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ngeo figures for this task
   - Help me apply ngeo figures to my current project
-name_zh: "《自然·地球科学》图表制作"
+name_zh: "《Nature Geoscience》图表制作"
 description_zh: "设计或审查 Nature Geoscience 稿件的展示项：Article 通常限 4–6 个图表，主图要一眼传达地球系统推进与不确定性，其余每张只讲一个补充论点。技能帮助筛选地图、剖面与时间序列，控制面板密度与图注长度，并在超过上限时合并展示项或移入补充材料。"
 examples_zh:
   - "我手上有十几张图和剖面，Nature Geoscience 只能放 4–6 个，帮我挑主图"

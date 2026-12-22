@@ -16,8 +16,8 @@ tags:
 examples:
   - Use journal of economic behavior and organization for this task
   - Help me apply journal of economic behavior and organization to my current project
-name_zh: "《经济行为与组织杂志》期刊匹配"
-description_zh: "《经济行为与组织杂志》（JEBO）是行为与制度经济学交叉的宽口径多元期刊，接受有限理性、实验、演化与组织经济学等研究，方法上理论、实验、实地或实验室证据和计算演化模型皆可；该技能评估行为与制度经济学稿件是否契合其口径。"
+name_zh: "《Journal of Economic Behavior & Organization》期刊匹配"
+description_zh: "《Journal of Economic Behavior & Organization》（JEBO）是行为与制度经济学交叉的宽口径多元期刊，接受有限理性、实验、演化与组织经济学等研究，方法上理论、实验、实地或实验室证据和计算演化模型皆可；该技能评估行为与制度经济学稿件是否契合其口径。"
 examples_zh:
   - "我的行为经济学实验研究适合投 JEBO 吗？帮我评估选题和方法的契合度"
   - "帮我把这篇制度经济学论文按《经济行为与组织杂志》的多元方法定位调整引言"

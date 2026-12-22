@@ -15,7 +15,7 @@ tags:
 examples:
   - Use er policy implication for this task
   - Help me apply er policy implication to my current project
-name_zh: "经济研究政策含义"
+name_zh: "《经济研究》政策含义"
 description_zh: "撰写或加强《经济研究》论文的政策含义部分：聚焦研究结论的制度意义、宏观含义与理论启示，用 1–2 段与理论贡献相呼应，避免写成《管理世界》式可操作对策建议，并用“证据→含义”四步推导链展开。"
 examples_zh:
   - "我的《经济研究》结尾政策建议写成了“加强监管、完善制度”，帮我改成制度层面的政策含义"

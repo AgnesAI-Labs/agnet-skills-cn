@@ -15,7 +15,7 @@ tags:
 examples:
   - Use hlr thesis and contribution for this task
   - Help me apply hlr thesis and contribution to my current project
-name_zh: "哈佛法律评论论点与贡献"
+name_zh: "《Harvard Law Review》论点与贡献"
 description_zh: "把哈佛法律评论选题打磨成原创、规范且有后果的法律主张，明确说出“论点是什么、为什么重要”，避免写成平铺直叙的教义综述，让读者一眼看到规范收益；不做查新或搭建论证结构。"
 examples_zh:
   - "我关于算法歧视的 HLR 文章只会描述法律现状，帮我提炼一句有规范力度和后果的核心主张"

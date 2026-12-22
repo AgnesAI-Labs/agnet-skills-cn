@@ -14,7 +14,7 @@ tags:
 examples:
   - Use siam review for this task
   - Help me apply siam review to my current project
-name_zh: "SIAM 评论选题定位"
+name_zh: "《SIAM Review》选题定位"
 description_zh: "面向 SIAM 旗舰综述期刊 SIAM Review，评估应用与计算数学稿件是否适合 Survey and Review、Research Spotlights、SIGEST 或 Education 栏目，强调面向广泛读者的可读性与阐释价值。"
 examples_zh:
   - "这篇应用数学综述适合投 SIAM Review 的 Survey and Review 栏目吗？"

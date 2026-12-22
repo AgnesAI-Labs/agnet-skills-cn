@@ -15,8 +15,8 @@ tags:
 examples:
   - Use journal of corporate finance for this task
   - Help me apply journal of corporate finance to my current project
-name_zh: "《公司金融杂志》期刊匹配"
-description_zh: "《公司金融杂志》（JCF，Elsevier）聚焦治理、并购、资本结构、分红、所有权和企业财务决策，处于强领域刊层级、重视可信识别；该技能评估公司金融稿件是否适合本刊，尤其适合比 JF/JFE/RFS 贡献窄一档但识别优秀、专注公司金融的论文。"
+name_zh: "《Journal of Corporate Finance》期刊匹配"
+description_zh: "《Journal of Corporate Finance》（JCF，Elsevier）聚焦治理、并购、资本结构、分红、所有权和企业财务决策，处于强领域刊层级、重视可信识别；该技能评估公司金融稿件是否适合本刊，尤其适合比 JF/JFE/RFS 贡献窄一档但识别优秀、专注公司金融的论文。"
 examples_zh:
   - "我的并购与公司治理研究够不上 JF，适合投 Journal of Corporate Finance 吗"
   - "帮我把这篇公司金融实证论文按 JCF 的领域定位和识别可信度重写引言"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mind submission for this task
   - Help me apply mind submission to my current project
-name_zh: "心灵投稿检查"
+name_zh: "《Mind》投稿检查"
 description_zh: "在 ScholarOne 上做投给 Mind 前的最终预检：按三匿名评审要求彻底匿名化稿件与文件，核对约 8000 词上限、50–200 词摘要、行号、文件格式和 MIND 的 house style，并留意 12 个月内只能发表一篇的限制；只做检查，不代写内容。"
 examples_zh:
   - "明天就要上传 ScholarOne 了，帮我把这篇 Mind 投稿按三匿名要求逐项检查一遍"

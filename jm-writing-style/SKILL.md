@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jm writing style for this task
   - Help me apply jm writing style to my current project
-name_zh: "营销学杂志写作规范"
+name_zh: "《Journal of Marketing》写作规范"
 description_zh: "打磨 JM 稿件行文：前置实质性论点、面向学术与管理者的通识读者、采用 AMA 作者-年份体例与格式，避免写成专家备忘录。"
 examples_zh:
   - "帮我重写 JM 引言，把实质性问题提到文献和方法之前"

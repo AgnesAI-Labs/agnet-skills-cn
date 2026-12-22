@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mksc contribution framing for this task
   - Help me apply mksc contribution framing to my current project
-name_zh: "营销科学贡献凝练"
+name_zh: "《Marketing Science》贡献凝练"
 description_zh: "写出 Marketing Science 稿件最核心的贡献陈述：在实质营销洞察、建模、方法、数据、实践等维度中指明主贡献，写好贡献段和管理启示段，让审稿人一眼看出本文在营销学上新增了什么。"
 examples_zh:
   - "审稿人说我的模型只是小修小补，帮我按 Marketing Science 的标准重写贡献段落"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cpa heterogeneity for this task
   - Help me apply cpa heterogeneity to my current project
-name_zh: "中国行政管理异质性分析"
+name_zh: "《中国行政管理》异质性分析"
 description_zh: "为《中国行政管理》稿件设计或撰写异质性与条件性分析，按行政层级、地区治理情境、政府间结构、部门属性、政策时间窗等维度做理论引导的切分，并遵守组间差异显著性的检验纪律。"
 examples_zh:
   - "审稿人要求补异质性分析，按《中国行政管理》期待该切哪些维度？"

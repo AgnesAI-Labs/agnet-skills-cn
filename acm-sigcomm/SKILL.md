@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acm sigcomm for this task
   - Help me apply acm sigcomm to my current project
-name_zh: "ACM SIGCOMM 计算机网络会议匹配"
+name_zh: "ACM SIGCOMM 会议匹配"
 description_zh: "计算机网络、互联网测量、协议、数据中心、拥塞控制与网络系统论文投 ACM SIGCOMM 的匹配评估：要求清晰的问题定义与可信规模下的测量或实现证据，并提供定位框架、证据标准、投稿周期核查、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇数据中心拥塞控制论文投 SIGCOMM 合适吗？"

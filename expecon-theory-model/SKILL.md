@@ -15,7 +15,7 @@ tags:
 examples:
   - Use expecon theory model for this task
   - Help me apply expecon theory model to my current project
-name_zh: "实验经济学理论模型"
+name_zh: "《Experimental Economics》理论模型"
 description_zh: "把 ExpEcon 稿件背后的行为或博弈论论证转成预先设定、可检验的预测，区分自利、不平等厌恶、互惠、社会形象、level-k、QRE 等竞争性解释，并给出各处理下的均衡点预测。"
 examples_zh:
   - "我的实验数据能被好几种行为模型解释，怎么写出可区分的预测？"

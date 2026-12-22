@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gec literature positioning for this task
   - Help me apply gec literature positioning to my current project
-name_zh: "全球环境变化文献定位"
+name_zh: "《Global Environmental Change》文献定位"
 description_zh: "把 Global Environmental Change 稿件放在环境社会科学、治理与相关领域文献的交汇处，说明跨学科研究缺口，避免只谈单一学科文献而显得不对口。"
 examples_zh:
   - "审稿人说我的 GEC 论文文献框定太偏环境科学，帮我补上治理与社会科学的讨论"

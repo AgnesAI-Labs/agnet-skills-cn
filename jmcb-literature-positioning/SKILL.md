@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jmcb literature positioning for this task
   - Help me apply jmcb literature positioning to my current project
-name_zh: "货币信贷与银行杂志文献定位"
+name_zh: "《Journal of Money, Credit and Banking》文献定位"
 description_zh: "把 JMCB 稿件贡献对标货币、银行与宏观金融文献及姊妹期刊，明确相对 JME、JIE、JFE 等前沿的增量以及 JMCB 读者能学到什么新东西。"
 examples_zh:
   - "帮我重写 JMCB 的贡献段，说清相比已知货币政策传导结果新增了什么"

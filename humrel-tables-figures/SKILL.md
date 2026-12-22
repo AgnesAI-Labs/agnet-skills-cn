@@ -15,7 +15,7 @@ tags:
 examples:
   - Use humrel tables figures for this task
   - Help me apply humrel tables figures to my current project
-name_zh: "Human Relations 图表制作"
+name_zh: "《Human Relations》图表制作"
 description_zh: "为 Human Relations 稿件制作和审计图表：定性研究的数据结构与证据表、过程模型图，以及定量表格和图形，让图表成为理论论证的一部分而非附录证明；不改分析或理论。"
 examples_zh:
   - "我的 HR 定性论文引语都散在正文里，帮我设计一张数据结构和证据表"

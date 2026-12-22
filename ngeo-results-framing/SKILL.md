@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ngeo results framing for this task
   - Help me apply ngeo results framing to my current project
-name_zh: "《自然·地球科学》结果框定"
+name_zh: "《Nature Geoscience》结果框定"
 description_zh: "当 Nature Geoscience 的结果正确但核心推进和跨学科意义还不够清晰时，帮助确立“一个主推进”的叙事，并写出以“Here we show”开头的摘要。技能会把次要发现降为佐证或移入补充材料，避免开篇写成按时间记录的科考或模型运行报告。"
 examples_zh:
   - "我的 Nature Geoscience 稿件发现很多但主线不清，帮我定一个核心推进"

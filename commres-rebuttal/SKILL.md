@@ -14,7 +14,7 @@ tags:
 examples:
   - Use commres rebuttal for this task
   - Help me apply commres rebuttal to my current project
-name_zh: "传播研究审稿回复"
+name_zh: "《Communication Research》审稿回复"
 description_zh: "处理 Communication Research 的 R&R 修回：CR 需要两位独立审稿人支持才能推进，帮助在 45 页限制内同时满足两位量化专家的测量、机制和混淆变量要求，并规划修回与回复备忘。"
 examples_zh:
   - "Communication Research 给了 R&R，两位审稿人对测量和中介意见不同，帮我规划修回"

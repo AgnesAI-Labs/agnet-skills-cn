@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jf rebuttal for this task
   - Help me apply jf rebuttal to my current project
-name_zh: "JF 金融学杂志审稿回复"
-description_zh: "收到《金融学杂志》（JF）的修回（R&R）邀请后，起草给处理编辑和审稿人的回复信与修订计划，把每条意见对应到具体改动。针对该刊约 5% 的录用率和高比例直接拒稿，强调以编辑信而非某位审稿人的意见来确定修订优先级。"
+name_zh: "《The Journal of Finance》审稿回复"
+description_zh: "收到《The Journal of Finance》（JF）的修回（R&R）邀请后，起草给处理编辑和审稿人的回复信与修订计划，把每条意见对应到具体改动。针对该刊约 5% 的录用率和高比例直接拒稿，强调以编辑信而非某位审稿人的意见来确定修订优先级。"
 examples_zh:
   - "刚收到 JF 的 R&R，帮我按编辑信的意见排一份修订计划和逐条回复信框架"
   - "JF 审稿人要求补一组流动性检验，回复信里该怎么说明改动位置？"

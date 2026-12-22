@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joc tables figures for this task
   - Help me apply joc tables figures to my current project
-name_zh: "传播学杂志图表制作"
-description_zh: "设计《传播学杂志》（JoC）稿件中自包含、无障碍且符合 APA 格式的表格与图，并正确计入 35 页正文页数预算——该上限包括摘要、正文、参考文献、表格、图和尾注，图表必须值得占版面。"
+name_zh: "《Journal of Communication》图表制作"
+description_zh: "设计《Journal of Communication》（JoC）稿件中自包含、无障碍且符合 APA 格式的表格与图，并正确计入 35 页正文页数预算——该上限包括摘要、正文、参考文献、表格、图和尾注，图表必须值得占版面。"
 examples_zh:
   - "我的 JoC 论文超了 35 页，帮我把图表整理到正文还是补充材料的合理分配"
   - "帮我把这张传播效果图改成 APA 格式且对读者无障碍"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use geb workflow for this task
   - Help me apply geb workflow to my current project
-name_zh: "博弈与经济行为项目流程"
+name_zh: "《Games and Economic Behavior》项目流程"
 description_zh: "Games and Economic Behavior 投稿的工作流路由，根据当前阶段提示调用哪个 geb 子技能，覆盖从选题、贡献凝练、证明与实验到返修回复的顺序。"
 examples_zh:
   - "准备投 Games and Economic Behavior，帮我排一下从选题到返修要做什么"

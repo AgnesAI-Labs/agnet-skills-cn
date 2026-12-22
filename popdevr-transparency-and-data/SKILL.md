@@ -15,8 +15,8 @@ tags:
 examples:
   - Use popdevr transparency and data for this task
   - Help me apply popdevr transparency and data to my current project
-name_zh: "人口与发展评论透明与数据"
-description_zh: "准备《人口与发展评论》（PDR）的数据可用性声明与可复现材料：遵循 Wiley 的数据共享与科研诚信要求，写数据可用性声明、提供 ORCID，把可复现且文档齐全的材料存入 FAIR 仓库并提供持久标识符，也处理受限数据豁免。"
+name_zh: "《Population and Development Review》透明与数据"
+description_zh: "准备《Population and Development Review》（PDR）的数据可用性声明与可复现材料：遵循 Wiley 的数据共享与科研诚信要求，写数据可用性声明、提供 ORCID，把可复现且文档齐全的材料存入 FAIR 仓库并提供持久标识符，也处理受限数据豁免。"
 examples_zh:
   - "帮我按 Wiley 和 PDR 的政策写数据可用性声明"
   - "我的数据有伦理限制不能公开，PDR 的数据透明要求该怎么满足？"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on biomedical engineering for this task
   - Help me apply ieee transactions on biomedical engineering to my current project
-name_zh: "IEEE TBME 期刊匹配"
+name_zh: "《IEEE Transactions on Biomedical Engineering》期刊匹配"
 description_zh: "判断生物医学工程方法论文是否适合投 IEEE 生物医学工程汇刊（TBME），要求工程方法在生物学或临床数据上得到验证，并帮助在 TBME、NBME 和 TMI 之间做选择。"
 examples_zh:
   - "我的可穿戴心电算法论文投 TBME 还是 TMI 更合适？"

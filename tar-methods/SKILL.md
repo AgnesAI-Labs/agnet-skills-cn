@@ -14,8 +14,8 @@ tags:
 examples:
   - Use tar methods for this task
   - Help me apply tar methods to my current project
-name_zh: "会计评论研究设计"
-description_zh: "为《会计评论》（TAR）稿件设计识别策略：选择研究场景、政策或披露冲击与实证设计，可信地识别会计效应，或构建解析模型与实验；处理处理变量内生性、交错采纳的 DiD 设计和关联与因果的质疑。"
+name_zh: "《The Accounting Review》研究设计"
+description_zh: "为《The Accounting Review》（TAR）稿件设计识别策略：选择研究场景、政策或披露冲击与实证设计，可信地识别会计效应，或构建解析模型与实验；处理处理变量内生性、交错采纳的 DiD 设计和关联与因果的质疑。"
 examples_zh:
   - "我的披露政策研究可能内生，按 TAR 的标准帮我把识别策略重新设计一遍"
   - "企业交错采纳新准则，这篇 TAR 稿件的 DiD 设计该怎么写才站得住"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use tar contribution framing for this task
   - Help me apply tar contribution framing to my current project
-name_zh: "会计评论贡献凝练"
-description_zh: "针对《会计评论》（TAR）稿件结果已有但会计学贡献偏薄或没讲明的情况，把发现提炼成“本领域由此知道了什么”的明确陈述，配可信的边界与外推含义，并避免设计撑不起的因果或外部效度过度宣称。"
+name_zh: "《The Accounting Review》贡献凝练"
+description_zh: "针对《The Accounting Review》（TAR）稿件结果已有但会计学贡献偏薄或没讲明的情况，把发现提炼成“本领域由此知道了什么”的明确陈述，配可信的边界与外推含义，并避免设计撑不起的因果或外部效度过度宣称。"
 examples_zh:
   - "审稿人说我的 TAR 稿件贡献增量太小，帮我把贡献段落改得更有会计学分量"
   - "我有一堆结果，不知道哪个才是会计学贡献，帮我按 TAR 的标准凝练出来"

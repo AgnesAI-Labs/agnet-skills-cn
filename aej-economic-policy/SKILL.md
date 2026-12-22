@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aej economic policy for this task
   - Help me apply aej economic policy to my current project
-name_zh: "AEJ 经济政策期刊匹配"
+name_zh: "《American Economic Journal: Economic Policy》期刊匹配"
 description_zh: "判断政策相关应用经济稿件是否适合 American Economic Journal: Economic Policy：发表公共、卫生、教育、环境和税收转移政策的可信评估，要求因果识别可靠且量级直接回应政策问题。"
 examples_zh:
   - "我的最低工资政策评估论文投 AEJ Economic Policy 合适吗？"

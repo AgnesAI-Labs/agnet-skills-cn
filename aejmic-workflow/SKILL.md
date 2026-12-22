@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aejmic workflow for this task
   - Help me apply aejmic workflow to my current project
-name_zh: "AEJ 微观经济学项目流程"
-description_zh: "《美国经济杂志：微观经济学》（AEJ: Micro）投稿的流程路由：根据稿件所处阶段，指明该调用哪个 aejmic-* 子技能，覆盖从选题、建模、写作到修回的先后顺序，本身不替代各专项技能。"
+name_zh: "《American Economic Journal: Microeconomics》项目流程"
+description_zh: "《American Economic Journal: Microeconomics》（AEJ: Micro）投稿的流程路由：根据稿件所处阶段，指明该调用哪个 aejmic-* 子技能，覆盖从选题、建模、写作到修回的先后顺序，本身不替代各专项技能。"
 examples_zh:
   - "我刚开始准备一篇 AEJ Micro 理论论文，接下来该按什么顺序用这些技能？"
   - "稿子已经收到 R&R，AEJ Micro 流程里下一步该用哪个技能？"

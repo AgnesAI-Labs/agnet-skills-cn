@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jbes contribution framing for this task
   - Help me apply jbes contribution framing to my current project
-name_zh: "《商业与经济统计杂志》贡献凝练"
-description_zh: "将《商业与经济统计杂志》（JBES）方法论文的核心方法贡献收拢成一个兼顾新颖性与实证相关性的明确声明，让处理编辑一眼抓住。"
+name_zh: "《Journal of Business & Economic Statistics》贡献凝练"
+description_zh: "将《Journal of Business & Economic Statistics》（JBES）方法论文的核心方法贡献收拢成一个兼顾新颖性与实证相关性的明确声明，让处理编辑一眼抓住。"
 examples_zh:
   - "我的 JBES 论文贡献点列了一堆，帮我收拢成一句编辑能抓住的核心贡献"
   - "审稿人不确定这篇是方法论文还是应用论文，帮我明确 JBES 贡献表述"

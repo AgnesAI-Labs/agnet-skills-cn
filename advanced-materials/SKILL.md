@@ -14,7 +14,7 @@ tags:
 examples:
   - Use advanced materials for this task
   - Help me apply advanced materials to my current project
-name_zh: "先进材料期刊匹配"
+name_zh: "《Advanced Materials》期刊匹配"
 description_zh: "判断材料科学稿件是否适合 Wiley 旗舰期刊 Advanced Materials：覆盖功能高分子、软物质、无机、二维和仿生材料，要求在成熟范式内做出显著性能进展或提出新材料概念，并提供定位框定、证据门槛与投稿复核建议。"
 examples_zh:
   - "我的新材料论文够不够 Advanced Materials 的门槛？"

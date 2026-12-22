@@ -14,8 +14,8 @@ tags:
 examples:
   - Use ppsych workflow for this task
   - Help me apply ppsych workflow to my current project
-name_zh: "心理科学展望项目流程"
-description_zh: "《心理科学展望》（PoPS）投稿的总调度：根据研究阶段和稿件类型（整合综述、理论陈述、元科学等）告诉你下一步该调用哪个 ppsych 子技能，并把从选题到审稿回复的完整流程串成里程碑。只做路由分发，不直接起草内容。"
+name_zh: "《Perspectives on Psychological Science》项目流程"
+description_zh: "《Perspectives on Psychological Science》（PoPS）投稿的总调度：根据研究阶段和稿件类型（整合综述、理论陈述、元科学等）告诉你下一步该调用哪个 ppsych 子技能，并把从选题到审稿回复的完整流程串成里程碑。只做路由分发，不直接起草内容。"
 examples_zh:
   - "刚开始写一篇 PoPS 的整合综述，不知道第一步该用哪个技能"
   - "我的 Perspectives on Psychological Science 稿件收到修改决定，下一步该走哪个流程"

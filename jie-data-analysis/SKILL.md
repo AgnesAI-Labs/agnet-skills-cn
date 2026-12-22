@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jie data analysis for this task
   - Help me apply jie data analysis to my current project
-name_zh: "国际经济学杂志数据分析"
+name_zh: "《Journal of International Economics》数据分析"
 description_zh: "构建与审查 JIE 实证分析：双边贸易面板与 PPML 引力模型、开放经济面板和局部投影、结构模型校准估计，以及国际贸易审稿人预期的全套稳健性检验。"
 examples_zh:
   - "我用 UN Comtrade 和 CEPII 引力数据搭了双边贸易面板，帮我检查 PPML 设定和聚类"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mathfin workflow for this task
   - Help me apply mathfin workflow to my current project
-name_zh: "数理金融项目流程"
+name_zh: "《Mathematical Finance》项目流程"
 description_zh: "数理金融投稿全生命周期的路由器，从选题、定理构建、写作、数值实验到 Wiley Research Exchange 投稿与修改，根据当前瓶颈把稿件导向对应的 mathfin 子技能。"
 examples_zh:
   - "我的数理金融论文写了半年，不知道现在该先补定理还是攻略读"

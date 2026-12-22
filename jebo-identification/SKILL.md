@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jebo identification for this task
   - Help me apply jebo identification to my current project
-name_zh: "JEBO 识别策略"
+name_zh: "《Journal of Economic Behavior & Organization》识别策略"
 description_zh: "当隔离行为机制的设计成为投 Journal of Economic Behavior & Organization 的瓶颈时，对实验室与田野实验、观察性因果设计和仿真做识别压力测试：查实验需求效应、激励与理解、欺骗伦理以及观察性设计的平行趋势与工具变量。"
 examples_zh:
   - "审稿人说我的实验室结果可能是实验者需求效应，按 JEBO 的要求该怎么加强识别设计？"

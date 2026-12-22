@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prl figures for this task
   - Help me apply prl figures to my current project
-name_zh: "物理评论快报图表设计"
+name_zh: "《Physical Review Letters》图表设计"
 description_zh: "为 Physical Review Letters（PRL）稿件设计或审查图表：Letter 只允许少数高影响力图，通常三到四张，主图要一眼传达核心结果，且每张图都计入严格的篇幅字数额度。技能帮助排定图表层级、精简面板与图注、保证栏宽可读，并决定哪些图应移入补充材料；不负责分析或正文写作。"
 examples_zh:
   - "我这篇 PRL 有六张候选图，帮我挑出必须保留的主图并精简面板"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use arpsych revision for this task
   - Help me apply arpsych revision to my current project
-name_zh: "心理学年度评论修订与回复"
-description_zh: "回应《心理学年度评论》编辑或委员会对交稿综述的审稿意见，以及文字编辑和校样问题：分类处理覆盖缺口、平衡性、篇幅和准确性质疑，并整理成可跟踪的逐条修订。"
+name_zh: "《Annual Review of Psychology》修订与回复"
+description_zh: "回应《Annual Review of Psychology》编辑或委员会对交稿综述的审稿意见，以及文字编辑和校样问题：分类处理覆盖缺口、平衡性、篇幅和准确性质疑，并整理成可跟踪的逐条修订。"
 examples_zh:
   - "心理学年度评论的编辑来信说某条文献线覆盖不足，帮我写逐条回复和修订计划"
   - "收到心理学年度评论的校样问题，怎么逐条回复并保持前后一致？"

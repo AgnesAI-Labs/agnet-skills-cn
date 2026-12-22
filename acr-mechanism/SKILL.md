@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acr mechanism for this task
   - Help me apply acr mechanism to my current project
-name_zh: "会计研究信息机制"
+name_zh: "《会计研究》信息机制"
 description_zh: "在主结果成立后补齐《会计研究》的机制分析：机制必须落在信息渠道，如降低信息不对称、提升披露质量、约束盈余管理或改善审计鉴证，并直接测量信息中介变量、用理论一致的横截面切分，而非泛泛的定价或融资渠道。"
 examples_zh:
   - "我只有主结果，机制只能猜是信息不对称降低，该怎么补检验？"

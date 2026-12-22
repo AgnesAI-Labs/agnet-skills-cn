@@ -15,7 +15,7 @@ tags:
 examples:
   - Use resources conservation and recycling for this task
   - Help me apply resources conservation and recycling to my current project
-name_zh: "资源保护与循环利用期刊匹配"
+name_zh: "《Resources, Conservation & Recycling》期刊匹配"
 description_zh: "评估资源效率、废物管理与循环经济稿件是否适合投 Resources, Conservation & Recycling（RCR）：该刊强调物质流与物质循环视角，要求给出可量化的材料节约、回收或再利用贡献，并按其体例和投稿要求复核，不适合纯管理随笔或无量化产出的回收案例。"
 examples_zh:
   - "这篇废旧电池材料回收的物质流分析适不适合投 Resources, Conservation & Recycling？"

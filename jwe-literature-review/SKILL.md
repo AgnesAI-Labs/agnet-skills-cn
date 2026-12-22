@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jwe literature review for this task
   - Help me apply jwe literature review to my current project
-name_zh: "世界经济文献综述"
+name_zh: "《世界经济》文献综述"
 description_zh: "把《世界经济》的文献综述从仅引国内实证改造成与国际经济学脉络对话：覆盖引力模型、异质性企业、全球价值链、开放宏观和资本流动等经典与前沿，按源流、进展和本文位置组织。"
 examples_zh:
   - "我的《世界经济》文献综述只引国内实证，帮我补上国际贸易和国际金融的经典脉络"

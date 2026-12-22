@@ -15,7 +15,7 @@ tags:
 examples:
   - Use imfer theory model for this task
   - Help me apply imfer theory model to my current project
-name_zh: "IMF Economic Review 理论建模"
+name_zh: "《IMF Economic Review》理论建模"
 description_zh: "为 IMF Economic Review 稿件选择与裁剪开放经济模型：判断用完整国际金融模型还是轻量框架支撑实证，用模型解释机制、生成反事实或校准福利与最优政策结果，让理论规模匹配期刊的政策相关门槛。"
 examples_zh:
   - "我的资本管制实证结果不错但讲不清福利含义，帮我选一个合适的开放经济模型"

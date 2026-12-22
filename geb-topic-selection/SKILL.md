@@ -15,7 +15,7 @@ tags:
 examples:
   - Use geb topic selection for this task
   - Help me apply geb topic selection to my current project
-name_zh: "博弈与经济行为选题定位"
+name_zh: "《Games and Economic Behavior》选题定位"
 description_zh: "判断博弈论结果是否适合 Games and Economic Behavior、是否达到该刊专业但具普遍兴趣的规模，在展开论文前检验其是否推进博弈论及其应用的前沿。"
 examples_zh:
   - "这个博弈论模型够不够 GEB 的分量，还是只能投领域期刊？"

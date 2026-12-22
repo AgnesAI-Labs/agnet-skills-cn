@@ -15,7 +15,7 @@ tags:
 examples:
   - Use prai author response for this task
   - Help me apply prai author response to my current project
-name_zh: "模式识别与人工智能审稿回复"
+name_zh: "《模式识别与人工智能》审稿回复"
 description_zh: "为《模式识别与人工智能》（PR&AI）稿件撰写外审与编辑意见的逐条答复和修回说明：组织答复信结构、在修订稿中标注修改位置、礼貌而有据地回应不同意见，以及应对「较大修改重新送审」和补做实验后的证据呈现。本刊多轮修回常见，答复质量直接影响录用。"
 examples_zh:
   - "PR&AI 大修意见回来了，审稿人质疑基线不公平，帮我写逐条 rebuttal 和修订清单"

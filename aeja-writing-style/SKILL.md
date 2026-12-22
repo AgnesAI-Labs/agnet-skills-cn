@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aeja writing style for this task
   - Help me apply aeja writing style to my current project
-name_zh: "AEJ 应用经济学写作规范"
+name_zh: "《American Economic Journal: Applied Economics》写作规范"
 description_zh: "按 AEA 文风修订 AEJ: Applied 稿件的行文、摘要和引言：让研究设计和核心估计出现在第一段，按问题—识别难点—设计—估计—机制—启示的弧线组织，使非领域专家也能迅速抓住问题与答案。"
 examples_zh:
   - "帮我重写 AEJ Applied 的引言，第一段就要点出问题和核心估计"

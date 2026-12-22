@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcp workflow for this task
   - Help me apply jcp workflow to my current project
-name_zh: "消费者心理学杂志项目流程"
+name_zh: "《Journal of Consumer Psychology》项目流程"
 description_zh: "决定下一步调用哪个 jcp 子技能，或为 Journal of Consumer Psychology 稿件把选题到审稿回复的工作按顺序排好；只承担路由，不替代各专项技能。"
 examples_zh:
   - "我这篇 JCP 稿件三个实验做完了，接下来按流程该做分析和图表吗？"

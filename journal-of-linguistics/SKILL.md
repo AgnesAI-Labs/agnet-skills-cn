@@ -14,7 +14,7 @@ tags:
 examples:
   - Use journal of linguistics for this task
   - Help me apply journal of linguistics to my current project
-name_zh: "语言学杂志期刊匹配"
+name_zh: "《Journal of Linguistics》期刊匹配"
 description_zh: "评估普通理论语言学稿件是否适合投 Cambridge 出版的 Journal of Linguistics，该刊刻意保持框架中立，覆盖音系、形态、句法、语义、语用与历史语言学，要求以清晰论证和扎实语料呈现跨学派可理解的理论贡献，并核对行间注释与双盲规范。"
 examples_zh:
   - "这篇框架中立的句法分析稿能投 Journal of Linguistics 吗？"

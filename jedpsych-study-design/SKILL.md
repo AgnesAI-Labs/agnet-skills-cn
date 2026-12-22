@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jedpsych study design for this task
   - Help me apply jedpsych study design to my current project
-name_zh: "教育心理学杂志研究设计"
-description_zh: "设计符合《教育心理学杂志》标准的教育现场研究，把随机化、检验力和分析层级与班级、学校的嵌套结构对齐，强化学习构念测量与生态效度，并完善预注册和预分析计划。"
+name_zh: "《Journal of Educational Psychology》研究设计"
+description_zh: "设计符合《Journal of Educational Psychology》标准的教育现场研究，把随机化、检验力和分析层级与班级、学校的嵌套结构对齐，强化学习构念测量与生态效度，并完善预注册和预分析计划。"
 examples_zh:
   - "我在几所学校做课堂干预，帮我检查随机化层级和集群检验力是否够"
   - "帮我为教育心理学杂志写一份课堂实验的预注册分析计划"

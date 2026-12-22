@@ -16,8 +16,8 @@ tags:
 examples:
   - Use journal of allergy and clinical immunology for this task
   - Help me apply journal of allergy and clinical immunology to my current project
-name_zh: "《过敏与临床免疫学杂志》期刊匹配"
-description_zh: "核对过敏、哮喘与临床免疫学稿件同《过敏与临床免疫学杂志》（JACI，AAAAI 旗舰刊）的匹配度：该刊要求能改变过敏/哮喘实践或提供与人类相关的清晰免疫机制，纯描述性病例系列或无过敏疾病锚点的机制研究契合度弱，并会核对报告规范和注册要求。"
+name_zh: "《The Journal of Allergy and Clinical Immunology》期刊匹配"
+description_zh: "核对过敏、哮喘与临床免疫学稿件同《The Journal of Allergy and Clinical Immunology》（JACI，AAAAI 旗舰刊）的匹配度：该刊要求能改变过敏/哮喘实践或提供与人类相关的清晰免疫机制，纯描述性病例系列或无过敏疾病锚点的机制研究契合度弱，并会核对报告规范和注册要求。"
 examples_zh:
   - "我的食物过敏临床研究该投 JACI 还是专科刊？帮我做个匹配和证据强度评估"
   - "帮我把这篇哮喘机制研究按 JACI 的临床与机制并重标准重新组织框架和报告规范"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use genome biology for this task
   - Help me apply genome biology to my current project
-name_zh: "基因组生物学期刊匹配"
+name_zh: "《Genome Biology》期刊匹配"
 description_zh: "Genome Biology 选刊判断：评估基因组学或计算生物学稿件是否适合 BioMed Central 的这本开源期刊，该刊看重大规模基因组或表观组数据结合新计算工具、统计框架或生物学洞见，并面向软件和基准研究友好。"
 examples_zh:
   - "我的单细胞表观组分析工具论文适合投 Genome Biology 吗？"

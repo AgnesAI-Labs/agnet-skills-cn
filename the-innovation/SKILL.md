@@ -13,7 +13,7 @@ tags:
 examples:
   - Use the innovation for this task
   - Help me apply the innovation to my current project
-name_zh: "创新期刊匹配"
+name_zh: "《The Innovation》期刊匹配"
 description_zh: "判断跨学科突破性成果是否适合投与 Cell Press 合作出版的综合性期刊 The Innovation：覆盖自然科学、工程与应用科学的交叉突破，强调快速传播和高显示度，评估选题契合、证据门槛、体例和传播要求。"
 examples_zh:
   - "这篇交叉学科的新材料研究适合投 The Innovation 吗"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfe topic selection for this task
   - Help me apply jfe topic selection to my current project
-name_zh: "JFE 金融经济学杂志选题定位"
-description_zh: "在投入数据工作前审视《金融经济学杂志》（JFE）选题的契合度与贡献：判断问题是否够硬核、能否一句话说清相对已有金融学论文的新意，以及该投 JFE、JF 还是 RFS。"
+name_zh: "《Journal of Financial Economics》选题定位"
+description_zh: "在投入数据工作前审视《Journal of Financial Economics》（JFE）选题的契合度与贡献：判断问题是否够硬核、能否一句话说清相对已有金融学论文的新意，以及该投 JFE、JF 还是 RFS。"
 examples_zh:
   - "手上有数据但还没想清楚经济问题，怎么判断这个题目配不配 JFE？"
   - "帮我用一句话说清这篇文章相对现有金融学文献新在哪"

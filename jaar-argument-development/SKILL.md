@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jaar argument development for this task
   - Help me apply jaar argument development to my current project
-name_zh: "JAAR 论证构建"
-description_zh: "《美国宗教学会杂志》（JAAR）明确要求文章「有观点」，要的是有可争议命题的分析而非描述或综述；本技能把材料转化为论点驱动的论证并组织证据与方法，不负责搜集史料。"
+name_zh: "《Journal of the American Academy of Religion》论证构建"
+description_zh: "《Journal of the American Academy of Religion》（JAAR）明确要求文章「有观点」，要的是有可争议命题的分析而非描述或综述；本技能把材料转化为论点驱动的论证并组织证据与方法，不负责搜集史料。"
 examples_zh:
   - "我的 JAAR 稿子被说成描述性综述，帮我提炼一个可争议的核心论点"
   - "手头材料很多但不知道要主张什么，帮我搭起 JAAR 论文的论证结构"

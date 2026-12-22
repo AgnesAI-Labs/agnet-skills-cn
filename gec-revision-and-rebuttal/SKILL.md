@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gec revision and rebuttal for this task
   - Help me apply gec revision and rebuttal to my current project
-name_zh: "全球环境变化审稿回复"
+name_zh: "《Global Environmental Change》审稿回复"
 description_zh: "针对 Global Environmental Change 的修改决定撰写回复信和修订，协调不同学科审稿人互相冲突的要求，在各自标准下逐条说服同时保住人类与社会维度贡献。"
 examples_zh:
   - "GEC 两位审稿人一个要更多数据一个要更多理论，回复信怎么协调？"

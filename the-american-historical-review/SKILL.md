@@ -15,8 +15,8 @@ tags:
 examples:
   - Use the american historical review for this task
   - Help me apply the american historical review to my current project
-name_zh: "美国历史评论期刊匹配"
-description_zh: "判断历史学稿件是否适合投《美国历史评论》（AHR）：该刊是美国历史学会的综合性旗舰刊，要求论证意义超出专家子领域，考察一手史料掌握、史学史对话、芝加哥体例与双盲规范，并提示被直接拒稿的常见原因。"
+name_zh: "《The American Historical Review》期刊匹配"
+description_zh: "判断历史学稿件是否适合投《The American Historical Review》（AHR）：该刊是美国历史学会的综合性旗舰刊，要求论证意义超出专家子领域，考察一手史料掌握、史学史对话、芝加哥体例与双盲规范，并提示被直接拒稿的常见原因。"
 examples_zh:
   - "这篇美国史研究适不适合投《美国历史评论》AHR，它的广泛意义够不够"
   - "按 AHR 的要求帮我检查史料基础和史学史对话，看看投稿前还缺什么"

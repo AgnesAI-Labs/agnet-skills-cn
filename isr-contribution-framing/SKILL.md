@@ -15,7 +15,7 @@ tags:
 examples:
   - Use isr contribution framing for this task
   - Help me apply isr contribution framing to my current project
-name_zh: "ISR 贡献凝练"
+name_zh: "《Information Systems Research》贡献凝练"
 description_zh: "把研究结果提炼成对信息系统（IS）领域的明确贡献，并撰写 ISR 自 2023 年 6 月起在投稿信中强制要求的约 500 词贡献陈述；处理评审说贡献增量或只覆盖单一范式的情形，不负责文献定位和投稿预检。"
 examples_zh:
   - "ISR 投稿信里那 500 词的贡献陈述怎么写？帮我把这项研究对 IS 的贡献提炼出来"

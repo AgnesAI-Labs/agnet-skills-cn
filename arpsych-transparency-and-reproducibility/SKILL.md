@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arpsych transparency and reproducibility for this task
   - Help me apply arpsych transparency and reproducibility to my current project
-name_zh: "心理学年度评论透明度与可复现性"
-description_zh: "为《心理学年度评论》综述记录文献检索与筛选过程，并让其中嵌入的元分析可复现：包括检索透明、元分析严谨性以及需要公开存放的检索日志、编码表和效应量数据。"
+name_zh: "《Annual Review of Psychology》透明度与可复现性"
+description_zh: "为《Annual Review of Psychology》综述记录文献检索与筛选过程，并让其中嵌入的元分析可复现：包括检索透明、元分析严谨性以及需要公开存放的检索日志、编码表和效应量数据。"
 examples_zh:
   - "心理学年度评论的综述要报告系统检索，帮我写一份可复现的检索说明"
   - "我的心理学年度评论里嵌了元分析，需要公开哪些数据和代码才算透明？"

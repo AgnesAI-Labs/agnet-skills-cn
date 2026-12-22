@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asq topic selection for this task
   - Help me apply asq topic selection to my current project
-name_zh: "行政科学季刊选题定位"
+name_zh: "《Administrative Science Quarterly》选题定位"
 description_zh: "判断一个研究想法是否契合 Administrative Science Quarterly 对“令人意外的组织理论洞见”的要求，打磨研究谜题、贡献主张与期刊匹配度，不负责设计研究或写理论章节。"
 examples_zh:
   - "我这个组织研究选题够不够 ASQ 的 puzzle 标准？"

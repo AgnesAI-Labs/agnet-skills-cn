@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joap review process for this task
   - Help me apply joap review process to my current project
-name_zh: "应用心理学杂志审稿流程"
-description_zh: "弄清《应用心理学杂志》（JAP）如何评审稿件：匿名同行评审、行动编辑模式、理论贡献与测量/设计严谨性双重关卡，以及常见的直接拒稿模式，适合投稿前压力测试或解读决定信。"
+name_zh: "《Journal of Applied Psychology》审稿流程"
+description_zh: "弄清《Journal of Applied Psychology》（JAP）如何评审稿件：匿名同行评审、行动编辑模式、理论贡献与测量/设计严谨性双重关卡，以及常见的直接拒稿模式，适合投稿前压力测试或解读决定信。"
 examples_zh:
   - "投稿前想了解 JAP 常见的直接拒稿原因有哪些，帮我对照自查"
   - "JAP 的行动编辑和匿名审稿人各扮演什么角色，决定信该怎么读？"

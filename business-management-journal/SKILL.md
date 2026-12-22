@@ -15,7 +15,7 @@ tags:
 examples:
   - Use business management journal for this task
   - Help me apply business management journal to my current project
-name_zh: "经济管理选刊定位"
+name_zh: "《经济管理》选刊定位"
 description_zh: "针对中国社会科学院工业经济研究所主办的《经济管理》月刊，评估工商管理类稿件（企业经济、战略、人力资源、营销、公司金融、旅游等）的选题匹配和改写框架，并提醒不要与《经济与管理研究》混淆。"
 examples_zh:
   - "这篇战略管理稿件投《经济管理》合适吗？"

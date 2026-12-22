@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pubar tables figures for this task
   - Help me apply pubar tables figures to my current project
-name_zh: "公共行政评论图表制作"
-description_zh: "为《公共行政评论》（PAR）稿件制作表格和图形，让图表自足、易懂，并同时向学者和实践者传达效应量大小：PAR 的字数统计不含表格、图形和附录，但每张图表仍须证明自己值得占版面。技能负责图表设计，不运行分析。"
+name_zh: "《Public Administration Review》图表制作"
+description_zh: "为《Public Administration Review》（PAR）稿件制作表格和图形，让图表自足、易懂，并同时向学者和实践者传达效应量大小：PAR 的字数统计不含表格、图形和附录，但每张图表仍须证明自己值得占版面。技能负责图表设计，不运行分析。"
 examples_zh:
   - "帮我重新设计这篇 PAR 论文的主结果表，让实践者也能一眼看出效应大小"
   - "《公共行政评论》不计图表字数，但审稿人嫌图不清楚，帮我整理一套自足的图表"

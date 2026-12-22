@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpsp tables figures for this task
   - Help me apply jpsp tables figures to my current project
-name_zh: "人格与社会心理学杂志图表制作"
+name_zh: "《Journal of Personality and Social Psychology》图表制作"
 description_zh: "按 APA 第七版规范为 JPSP 稿件制作表格与图：需嵌入正文、可独立读懂，并覆盖多研究组合及内部元分析森林图。指导图表设计，不负责生成数据。"
 examples_zh:
   - "帮我把 JPSP 多研究的结果整理成 APA 7 风格的表格并嵌入正文"

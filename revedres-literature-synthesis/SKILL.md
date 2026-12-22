@@ -15,8 +15,8 @@ tags:
 examples:
   - Use revedres literature synthesis for this task
   - Help me apply revedres literature synthesis to my current project
-name_zh: "RER 教育研究评论文献综合"
-description_zh: "按 PRISMA 流程完成《教育研究评论》（RER）综述的系统检索、筛选与数据提取，覆盖 ERIC、PsycINFO、Scopus 等数据库与灰色文献，建立可追溯的证据语料。"
+name_zh: "《Review of Educational Research》文献综合"
+description_zh: "按 PRISMA 流程完成《Review of Educational Research》（RER）综述的系统检索、筛选与数据提取，覆盖 ERIC、PsycINFO、Scopus 等数据库与灰色文献，建立可追溯的证据语料。"
 examples_zh:
   - "帮我按 PRISMA 流程整理 RER 综述的检索和筛选记录"
   - "我手上有几百条文献记录，帮我建立可复现的纳入排除流程"

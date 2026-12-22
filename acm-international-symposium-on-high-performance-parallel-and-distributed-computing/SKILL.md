@@ -20,7 +20,7 @@ tags:
 examples:
   - Use acm international symposium on high performance parallel and distributed computing for this task
   - Help me apply acm international symposium on high performance parallel and distributed computing to my current project
-name_zh: "ACM HPDC 高性能并行与分布式计算会议匹配"
+name_zh: "ACM HPDC 会议匹配"
 description_zh: "并行与分布式计算、云与 HPC 系统、调度、工作流及数据密集型计算论文的 ACM HPDC 选会评估：强调真实分布式环境下的性能证据，并给出定位框架、投稿周期检查、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇分布式调度系统论文适合投 HPDC 吗？"

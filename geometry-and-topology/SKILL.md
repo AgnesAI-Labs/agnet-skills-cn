@@ -14,7 +14,7 @@ tags:
 examples:
   - Use geometry and topology for this task
   - Help me apply geometry and topology to my current project
-name_zh: "几何与拓扑期刊匹配"
+name_zh: "《Geometry & Topology》期刊匹配"
 description_zh: "Geometry & Topology 的投稿契合评估：面向 MSP 的这本顶级期刊，考察微分、代数、辛几何、几何拓扑、低维拓扑、几何群论与规范场论等方向的深度、原创性和证明严谨性。"
 examples_zh:
   - "我的低维拓扑论文适合投 Geometry & Topology 吗？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use orgsci contribution framing for this task
   - Help me apply orgsci contribution framing to my current project
-name_zh: "组织科学贡献凝练"
+name_zh: "《Organization Science》贡献凝练"
 description_zh: "撰写 Organization Science 投稿信中的贡献论证（建议 500 词以内）和讨论部分，清晰说出研究对整个组织研究而非狭隘新颖性的贡献。它是该刊通过编辑初筛最关键的技能，适合编辑回复“有趣但贡献不清”或稿件只谈新颖性时使用。"
 examples_zh:
   - "高级编辑说我的贡献不清楚，帮我按 Organization Science 的标准重写贡献陈述"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prx quantum for this task
   - Help me apply prx quantum to my current project
-name_zh: "PRX Quantum 选刊定位"
+name_zh: "《PRX Quantum》选刊定位"
 description_zh: "判断量子信息科学或量子技术论文是否适合 APS 开放获取旗舰刊 PRX Quantum：聚焦量子计算、量子通信、量子传感和量子技术物理的基础与应用高影响力研究，定位比 Physical Review X 更专注量子生态。技能帮助你评估契合度、组织叙事框架、对照方法与证据门槛、核对体例，并预判直接拒稿风险。"
 examples_zh:
   - "我这篇量子纠错论文适合投 PRX Quantum 吗，帮我评估重要性和期刊匹配"

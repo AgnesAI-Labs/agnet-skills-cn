@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeea topic selection for this task
   - Help me apply jeea topic selection to my current project
-name_zh: "欧洲经济学会杂志选题定位"
-description_zh: "判断研究问题是否适合投《欧洲经济学会杂志》这类广旨期刊，而非领域期刊或其他综合刊：检验结论能否超越单一子领域、对广泛经济学读者有意义，并把问题凝练得更锐利。"
+name_zh: "《Journal of the European Economic Association》选题定位"
+description_zh: "判断研究问题是否适合投《Journal of the European Economic Association》这类广旨期刊，而非领域期刊或其他综合刊：检验结论能否超越单一子领域、对广泛经济学读者有意义，并把问题凝练得更锐利。"
 examples_zh:
   - "我的问题在劳动经济学圈子里很重要，但适合 JEEA 吗"
   - "帮我在 JEEA、Economic Journal 和领域期刊之间判断这篇稿子的归属"

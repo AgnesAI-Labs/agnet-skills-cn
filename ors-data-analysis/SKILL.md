@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ors data analysis for this task
   - Help me apply ors data analysis to my current project
-name_zh: "运筹学数据分析"
-description_zh: "为《运筹学》（Operations Research）稿件设计并报告计算研究：选用 MIPLIB、TSPLIB 等基准实例和可信基线，控制随机性输出与统计，完成 ORJournal 代码与数据可复现审核所需的提交。"
+name_zh: "《Operations Research》数据分析"
+description_zh: "为《Operations Research》稿件设计并报告计算研究：选用 MIPLIB、TSPLIB 等基准实例和可信基线，控制随机性输出与统计，完成 ORJournal 代码与数据可复现审核所需的提交。"
 examples_zh:
   - "我在做 Operations Research 的计算实验，帮我把基准实例、基线和可复现流程定下来"
   - "帮我整理计算实验的结果和代码数据包，准备 ORJournal 的可复现性审核"

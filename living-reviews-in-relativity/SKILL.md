@@ -15,7 +15,7 @@ tags:
 examples:
   - Use living reviews in relativity for this task
   - Help me apply living reviews in relativity to my current project
-name_zh: "相对论在线评论选刊定位"
+name_zh: "《Living Reviews in Relativity》选刊定位"
 description_zh: "评估广义相对论与引力领域受邀综述是否适合 Springer 的 Living Reviews in Relativity，该刊只发表持续更新、由作者维护的权威综述，考察其影响力定位、框定方式、证据门槛、体例与桌拒情形。"
 examples_zh:
   - "我受邀写一篇引力波背景综述，适合投 Living Reviews in Relativity 吗"

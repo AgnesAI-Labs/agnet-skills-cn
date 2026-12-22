@@ -14,8 +14,8 @@ tags:
 examples:
   - Use lancet statistics for this task
   - Help me apply lancet statistics to my current project
-name_zh: "柳叶刀统计分析"
-description_zh: "落实《柳叶刀》的临床统计报告规范，要求给出置信区间而非单报 P 值、预先指定的主要分析、意向性治疗与符合方案敏感性分析、次要终点的多重性控制、带交互检验的预设亚组分析、缺失数据处理以及绝对与相对效应并报。"
+name_zh: "《The Lancet》统计分析"
+description_zh: "落实《The Lancet》的临床统计报告规范，要求给出置信区间而非单报 P 值、预先指定的主要分析、意向性治疗与符合方案敏感性分析、次要终点的多重性控制、带交互检验的预设亚组分析、缺失数据处理以及绝对与相对效应并报。"
 examples_zh:
   - "帮我检查柳叶刀稿件的统计部分有没有缺置信区间和多重性校正"
   - "审稿人质疑亚组分析是事后挑的，帮我补交互检验和预设说明"

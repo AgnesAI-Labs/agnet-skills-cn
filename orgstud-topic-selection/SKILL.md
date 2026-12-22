@@ -15,8 +15,8 @@ tags:
 examples:
   - Use orgstud topic selection for this task
   - Help me apply orgstud topic selection to my current project
-name_zh: "组织研究选题定位"
-description_zh: "判断或打磨《组织研究》（OS）稿件的研究现象与问题：检验选题能否面向欧洲组织理论读者产生理论贡献，并评估它与 ASQ、Organization Science 等期刊的匹配与取舍。"
+name_zh: "《Organization Studies》选题定位"
+description_zh: "判断或打磨《Organization Studies》（OS）稿件的研究现象与问题：检验选题能否面向欧洲组织理论读者产生理论贡献，并评估它与 ASQ、Organization Science 等期刊的匹配与取舍。"
 examples_zh:
   - "我研究一次并购带来的职业变迁，帮我判断适不适合投 Organization Studies"
   - "这篇论文更像在描述案例而不是推进组织理论，帮我诊断选题并重新框定研究问题"

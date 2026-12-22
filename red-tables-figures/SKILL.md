@@ -15,8 +15,8 @@ tags:
 examples:
   - Use red tables figures for this task
   - Help me apply red tables figures to my current project
-name_zh: "RED 经济动态评论图表制作"
-description_zh: "为《经济动态评论》（RED）稿件设计能讲清机制与拟合优度的图表：包括脉冲响应函数、校准表、模型与数据对照的矩匹配表、政策实验图和数值精度诊断，帮助定量动态论文清晰地向 SED 读者传达结果。"
+name_zh: "《Review of Economic Dynamics》图表制作"
+description_zh: "为《Review of Economic Dynamics》（RED）稿件设计能讲清机制与拟合优度的图表：包括脉冲响应函数、校准表、模型与数据对照的矩匹配表、政策实验图和数值精度诊断，帮助定量动态论文清晰地向 SED 读者传达结果。"
 examples_zh:
   - "帮我按 RED 风格设计脉冲响应函数图和校准表，突出模型与数据的对比"
   - "我的矩匹配表缺少未目标矩，按 RED 审稿人的习惯该怎么重做？"

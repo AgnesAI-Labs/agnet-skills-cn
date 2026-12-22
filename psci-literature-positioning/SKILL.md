@@ -15,8 +15,8 @@ tags:
 examples:
   - Use psci literature positioning for this task
   - Help me apply psci literature positioning to my current project
-name_zh: "心理科学文献定位"
-description_zh: "在《心理科学》（Psychological Science）极紧的字数预算下定位文献：参考文献约 40 条，引言与讨论合计仅 2000 词，必须几段内点明空白、贡献与广泛意义。技能帮你筛选引用优先级、把增量说清楚，不撰写长篇文献综述。"
+name_zh: "《Psychological Science》文献定位"
+description_zh: "在《Psychological Science》极紧的字数预算下定位文献：参考文献约 40 条，引言与讨论合计仅 2000 词，必须几段内点明空白、贡献与广泛意义。技能帮你筛选引用优先级、把增量说清楚，不撰写长篇文献综述。"
 examples_zh:
   - "我的《心理科学》引言超出 2000 词，帮我压缩文献并突出空白与贡献"
   - "审稿人说我的贡献不够清晰，帮我重新定位这篇 Psychological Science 稿件"

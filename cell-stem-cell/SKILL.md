@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell stem cell for this task
   - Help me apply cell stem cell to my current project
-name_zh: "《细胞·干细胞》期刊定位"
+name_zh: "《Cell Stem Cell》期刊定位"
 description_zh: "判断干细胞或再生医学稿件是否适合 Cell Stem Cell：解读该刊以干细胞/祖细胞为核心的机制研究定位、框架与证据门槛、行文体例、官方投稿复核与桌拒常见原因。"
 examples_zh:
   - "这篇重编程和类器官的稿子投 Cell Stem Cell 合适吗？"

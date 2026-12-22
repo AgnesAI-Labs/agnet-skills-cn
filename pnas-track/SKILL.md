@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas track for this task
   - Help me apply pnas track to my current project
-name_zh: "PNAS 投稿通道选择"
+name_zh: "《Proceedings of the National Academy of Sciences》投稿通道选择"
 description_zh: "帮作者在 PNAS 的直接投稿（Direct Submission）和由 NAS 院士推荐的 Contributed 通道之间做选择：讲清两条通道的资格、编辑或推荐院士的角色、已停用的历史通道，以及哪类稿件适合哪条路。适合规划投稿处理路径时使用。"
 examples_zh:
   - "我们准备投 PNAS，该选 Direct Submission 还是找 NAS 院士走 Contributed？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use management science cn for this task
   - Help me apply management science cn to my current project
-name_zh: "管理科学中文刊选刊定位"
+name_zh: "《管理科学》选刊定位"
 description_zh: "评估中文管理科学与工程稿件是否适合哈尔滨工业大学主办的《管理科学》（与 INFORMS 的同名英文刊不同），考察运营与供应链、决策与风险等方向的模型设定和量化实证门槛、摘要与篇幅体例及拒稿风险。"
 examples_zh:
   - "我这篇供应链优化论文该投哈工大的《管理科学》吗"

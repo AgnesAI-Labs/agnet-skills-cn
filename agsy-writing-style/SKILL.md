@@ -14,8 +14,8 @@ tags:
 examples:
   - Use agsy writing style for this task
   - Help me apply agsy writing style to my current project
-name_zh: "农业系统写作规范"
-description_zh: "打磨《农业系统》（Agricultural Systems）稿件，使其对农学、建模、经济和环境等系统科学读者清晰可读，满足不超过 250 词摘要、Highlights、图文摘要等前置材料要求，并把正文控制在大约 8000 词。"
+name_zh: "《Agricultural Systems》写作规范"
+description_zh: "打磨《Agricultural Systems》稿件，使其对农学、建模、经济和环境等系统科学读者清晰可读，满足不超过 250 词摘要、Highlights、图文摘要等前置材料要求，并把正文控制在大约 8000 词。"
 examples_zh:
   - "帮我写一份符合 AgSy 要求的 250 词摘要和三条 Highlights"
   - "AgSy 方法部分太长了，怎么压到 8000 词左右又不丢系统细节？"

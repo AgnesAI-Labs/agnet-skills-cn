@@ -16,7 +16,7 @@ tags:
 examples:
   - Use hlr student editor review for this task
   - Help me apply hlr student editor review to my current project
-name_zh: "哈佛法律评论学生编辑协作"
+name_zh: "《Harvard Law Review》学生编辑协作"
 description_zh: "帮助作者在拿到哈佛法律评论 offer 后与法学学生编辑打交道：应对密集的实质与文字编辑、cite-check/source-pull 以及对作者及时回应的要求，保护论点同时顺利走完流程；不负责投稿前的 placement 或自己整理脚注。"
 examples_zh:
   - "哈佛法律评论的学生编辑对我的论证提出大改意见，怎么沟通才能既配合又保住核心论点？"

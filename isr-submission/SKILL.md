@@ -14,7 +14,7 @@ tags:
 examples:
   - Use isr submission for this task
   - Help me apply isr submission to my current project
-name_zh: "ISR 投稿检查"
+name_zh: "《Information Systems Research》投稿检查"
 description_zh: "在投 ISR 前做最后一轮提交预检：核对 INFORMS ScholarOne 系统、双匿名处理、32 页正文与 38 页总篇幅上限及格式、投稿信里必需的约 500 词贡献陈述，以及编辑和审稿人提名信息。"
 examples_zh:
   - "这周就要交 ISR 了，帮我检查 ScholarOne 上传文件和匿名是否都到位"

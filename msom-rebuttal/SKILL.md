@@ -14,7 +14,7 @@ tags:
 examples:
   - Use msom rebuttal for this task
   - Help me apply msom rebuttal to my current project
-name_zh: "MSOM 审稿回复"
+name_zh: "《Manufacturing & Service Operations Management》审稿回复"
 description_zh: "收到 MSOM 修改再投后，围绕 Department Editor 和 Associate Editor 的优先事项规划修订，再起草逐条回复审稿人的信，同时守住运营决策中心性、结构式摘要和 32 页排版上限。"
 examples_zh:
   - "MSOM 给了 major revision，帮我按 DE 和 AE 关注点规划修订并写逐条回复"

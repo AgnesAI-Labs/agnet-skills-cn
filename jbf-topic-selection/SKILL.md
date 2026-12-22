@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jbf topic selection for this task
   - Help me apply jbf topic selection to my current project
-name_zh: "银行与金融杂志选题定位"
+name_zh: "《Journal of Banking & Finance》选题定位"
 description_zh: "判断一篇实证或理论金融稿件是否落在 Journal of Banking & Finance 的范围内，重点考察银行、金融中介、金融机构、资本市场、投资、公司金融和金融监管等方向的贡献是否足够。"
 examples_zh:
   - "我这篇关于银行风险承担和监管的论文，投 Journal of Banking & Finance 还是 JFI 更合适？"

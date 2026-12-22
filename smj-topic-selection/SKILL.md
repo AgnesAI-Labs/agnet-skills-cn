@@ -15,7 +15,7 @@ tags:
 examples:
   - Use smj topic selection for this task
   - Help me apply smj topic selection to my current project
-name_zh: "SMJ 选题定位"
+name_zh: "《Strategic Management Journal》选题定位"
 description_zh: "检验研究问题是否真正属于战略管理范畴、适合投 SMJ：围绕企业为何不同、为何能维持卓越绩效或竞争优势来检验选题契合度，并打磨问题的战略属性，不负责后续理论或分析。"
 examples_zh:
   - "帮我看看这个研究问题够不够“战略”，适不适合投 SMJ"

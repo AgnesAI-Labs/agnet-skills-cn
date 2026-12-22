@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amann topic selection for this task
   - Help me apply amann topic selection to my current project
-name_zh: "管理学会年鉴选题定位"
+name_zh: "《Academy of Management Annals》选题定位"
 description_zh: "某管理或组织文献是否够格成为管理学会年鉴规模的综述选题——成熟、重要、碎片化且能整合成新框架，而非狭窄的小综述？本技能帮助你做选题匹配并确定综述的核心问题。"
 examples_zh:
   - "我想做某个管理构念的综述，这个选题够不够 Annals 的体量和整合空间"

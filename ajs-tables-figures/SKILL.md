@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ajs tables figures for this task
   - Help me apply ajs tables figures to my current project
-name_zh: "美国社会学杂志图表制作"
+name_zh: "《American Journal of Sociology》图表制作"
 description_zh: "按 AJS 体例制作表格和图形，涵盖连续编号、附录表格字母编号、正文之后单列的图表区以及投稿时每张图必附替代文本的要求，确保图表在双盲评审和排版中干净呈现。"
 examples_zh:
   - "帮我按 AJS 的体例重排附录表和正文图表编号"

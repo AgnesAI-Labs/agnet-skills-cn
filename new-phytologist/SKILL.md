@@ -14,7 +14,7 @@ tags:
 examples:
   - Use new phytologist for this task
   - Help me apply new phytologist to my current project
-name_zh: "新植物学家期刊匹配"
+name_zh: "《New Phytologist》期刊匹配"
 description_zh: "植物科学稿件能否投 New Phytologist？该刊在植物生态、生理、环境互作与共生（菌根、植物-微生物关系）上积淀深厚，要求整株或生态系统尺度的整合性概念推进，而非孤立的基因到功能机制。技能评估期刊匹配、数据存缴期望、写作风格与初筛风险。"
 examples_zh:
   - "我这个菌根共生研究算不算 New Phytologist 要的整合性概念突破？"

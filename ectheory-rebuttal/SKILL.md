@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ectheory rebuttal for this task
   - Help me apply ectheory rebuttal to my current project
-name_zh: "计量经济学理论审稿回复"
+name_zh: "《Econometric Theory》审稿回复"
 description_zh: "收到 Econometric Theory 决定信后规划修改与回复：应对审稿人对假设和证明步骤的质疑、修补定理缺口、利用在线补充材料，并撰写逐条回复信。"
 examples_zh:
   - "Econometric Theory 给了大修，审稿人质疑我的假设和证明步骤，帮我规划回复和修改"

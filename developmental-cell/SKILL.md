@@ -14,8 +14,8 @@ tags:
 examples:
   - Use developmental cell for this task
   - Help me apply developmental cell to my current project
-name_zh: "发育细胞期刊匹配"
-description_zh: "判断发育生物学或细胞生物学稿件是否适合 Cell Press 的《发育细胞》(Developmental Cell)：该刊以单一机制主线连接经典发育遗传学（命运决定、形态发生、器官发生）与现代细胞生物学（细胞骨架、细胞器、极性、细胞周期），要求机制明确、新颖且对发育、细胞和干细胞读者都有意义。"
+name_zh: "《Developmental Cell》期刊匹配"
+description_zh: "判断发育生物学或细胞生物学稿件是否适合 Cell Press 的《Developmental Cell》：该刊以单一机制主线连接经典发育遗传学（命运决定、形态发生、器官发生）与现代细胞生物学（细胞骨架、细胞器、极性、细胞周期），要求机制明确、新颖且对发育、细胞和干细胞读者都有意义。"
 examples_zh:
   - "我这篇器官发生和细胞极性交叉的机制研究适合投 Developmental Cell 吗？"
   - "帮我评估这项细胞骨架动力学工作够不够 Developmental Cell 的新颖性和机制深度"

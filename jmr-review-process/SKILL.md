@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmr review process for this task
   - Help me apply jmr review process to my current project
-name_zh: "营销研究杂志审稿流程"
-description_zh: "弄清《营销研究杂志》（JMR）的评审机制：主编初评与可能的直接拒稿、双匿名评审、主编加共同主编的领域分流模式、需两位独立审稿意见才能做出返修或录用决定，以及如何读懂决定信。"
+name_zh: "《Journal of Marketing Research》审稿流程"
+description_zh: "弄清《Journal of Marketing Research》（JMR）的评审机制：主编初评与可能的直接拒稿、双匿名评审、主编加共同主编的领域分流模式、需两位独立审稿意见才能做出返修或录用决定，以及如何读懂决定信。"
 examples_zh:
   - "JMR 的 EIC 和 Coeditor 是怎么分工分流的？我的稿子会经过几轮评审？"
   - "收到 JMR 决定信，帮我解读编辑和审稿人释放的信号"

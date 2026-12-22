@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acta mathematica for this task
   - Help me apply acta mathematica to my current project
-name_zh: "Acta Mathematica 期刊匹配"
+name_zh: "《Acta Mathematica》期刊匹配"
 description_zh: "判断纯数学稿件能否达到 Acta Mathematica 的极高选择性门槛：该刊每年录用很少，要求解决重大问题、引入有持久影响的方法或开辟新方向，覆盖所有数学分支但统一要求定理的深度、正确性与重要性。"
 examples_zh:
   - "这篇偏微分方程论文够不够 Acta Mathematica 的级别？"

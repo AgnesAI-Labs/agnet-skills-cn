@@ -14,8 +14,8 @@ tags:
 examples:
   - Use io workflow for this task
   - Help me apply io workflow to my current project
-name_zh: "国际组织投稿流程"
-description_zh: "《国际组织》（International Organization）投稿的总入口，根据论文所处阶段和文章类型（Research Article、Research Note、Essay）路由到对应的 IO 子技能；首要任务是确认研究确实构成国际关系或跨境现象的一般化理论贡献，而不是贴上国际标签的国内政治研究。"
+name_zh: "《International Organization》投稿流程"
+description_zh: "《International Organization》投稿的总入口，根据论文所处阶段和文章类型（Research Article、Research Note、Essay）路由到对应的 IO 子技能；首要任务是确认研究确实构成国际关系或跨境现象的一般化理论贡献，而不是贴上国际标签的国内政治研究。"
 examples_zh:
   - "我刚写完一篇国际关系论文，想投 IO，该用哪个技能开始准备？"
   - "这篇讲跨境贸易政策的研究算 Research Note 还是 Research Article，帮我按 IO 的流程定位"

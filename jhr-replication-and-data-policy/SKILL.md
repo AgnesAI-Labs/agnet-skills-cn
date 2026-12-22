@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jhr replication and data policy for this task
   - Help me apply jhr replication and data policy to my current project
-name_zh: "JHR 人力资源杂志复现与数据政策"
-description_zh: "准备《人力资源杂志》（JHR）的数据与复现材料：存档计划脚注、公共存储库上传、CC0 许可、数据可用性声明、read-me、豁免申请、RCT 预分析计划说明和代码包。"
+name_zh: "《Journal of Human Resources》复现与数据政策"
+description_zh: "准备《Journal of Human Resources》（JHR）的数据与复现材料：存档计划脚注、公共存储库上传、CC0 许可、数据可用性声明、read-me、豁免申请、RCT 预分析计划说明和代码包。"
 examples_zh:
   - "论文要被 JHR 录用了，帮我准备存档计划脚注、Data Availability Statement 和 read-me"
   - "我的数据是受限的行政数据，怎么向 JHR 申请豁免并说明复现路径？"

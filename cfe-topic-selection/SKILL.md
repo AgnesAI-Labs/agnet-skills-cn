@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cfe topic selection for this task
   - Help me apply cfe topic selection to my current project
-name_zh: "财经研究选题定位"
+name_zh: "《财经研究》选题定位"
 description_zh: "为《财经研究》稿件做选题阶段把关：检查理论根基、中国现实契合度、边际贡献句和刊物匹配度，给出贡献句模板与选题匹配清单，帮作者在《财经研究》《经济研究》和《管理世界》之间做选择。"
 examples_zh:
   - "我想冲《财经研究》，但边际贡献段写不出来，帮我用模板理清"

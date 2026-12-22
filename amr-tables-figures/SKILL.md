@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amr tables figures for this task
   - Help me apply amr tables figures to my current project
-name_zh: "管理学会评论概念图表"
+name_zh: "《Academy of Management Review》概念图表"
 description_zh: "构建 AMR 稿件的概念性展示物：过程模型、2×2 类型学、多层次框架和命题表，让每个方框都是已定义构念、每条箭头对应命题或机制；AMR 没有数据结果图。"
 examples_zh:
   - "帮我给这篇 AMR 论文设计一张过程模型图和 2×2 类型学并配命题表"

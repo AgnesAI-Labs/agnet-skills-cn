@@ -16,7 +16,7 @@ tags:
 examples:
   - Use communications on pure and applied mathematics for this task
   - Help me apply communications on pure and applied mathematics to my current project
-name_zh: "纯粹与应用数学通讯期刊匹配"
+name_zh: "《Communications on Pure and Applied Mathematics》期刊匹配"
 description_zh: "判断分析、偏微分方程、数学物理或应用数学稿件是否适合投 Wiley 与 Courant 研究所合办的 Communications on Pure and Applied Mathematics（CPAM），核对期刊定位与框架、证明标准、体例格式和直接拒稿风险。"
 examples_zh:
   - "我这篇非线性 PDE 正则性证明的论文够得上 CPAM 的深度要求吗？"

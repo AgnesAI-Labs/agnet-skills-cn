@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of the european economic association for this task
   - Help me apply journal of the european economic association to my current project
-name_zh: "JEEA 欧洲经济学会期刊匹配"
+name_zh: "《Journal of the European Economic Association》期刊匹配"
 description_zh: "评估一般兴趣经济学稿件能否达到 Journal of the European Economic Association 接近前五刊的要求，强调一阶问题、干净方法与超越子领域的普遍意义，帮助提炼贡献并了解该刊的欧陆学术底色与投稿前核查。"
 examples_zh:
   - "这篇一般均衡模型的稿子能投 JEEA 吗？"

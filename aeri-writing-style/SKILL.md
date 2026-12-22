@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aeri writing style for this task
   - Help me apply aeri writing style to my current project
-name_zh: "AER Insights 写作规范"
-description_zh: "按《美国经济评论：洞察》（AER: Insights）要求重写短稿：让结果前置、在 7000 词减图表扣减的字数上限内叙事，并写出不超过 100 词且直接陈述结果的摘要，不改动分析本身。"
+name_zh: "《American Economic Review: Insights》写作规范"
+description_zh: "按《American Economic Review: Insights》（AER: Insights）要求重写短稿：让结果前置、在 7000 词减图表扣减的字数上限内叙事，并写出不超过 100 词且直接陈述结果的摘要，不改动分析本身。"
 examples_zh:
   - "我的 AER Insights 草稿超字数了，帮我把引言和讨论删到 7000 词以内"
   - "摘要写成了我们要研究什么，帮我改成 100 词内直接给出结果"

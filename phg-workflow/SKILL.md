@@ -14,8 +14,8 @@ tags:
 examples:
   - Use phg workflow for this task
   - Help me apply phg workflow to my current project
-name_zh: "人文地理学进展项目流程"
-description_zh: "《人文地理学进展》（PiHG）稿件的入口路由：按写作阶段以及稿件是自由投稿综述还是受约的 Progress Report 类型，指向对应的 phg-* 子技能，确保文章是综合性、设定议程的综述而非实证研究。"
+name_zh: "《Progress in Human Geography》项目流程"
+description_zh: "《Progress in Human Geography》（PiHG）稿件的入口路由：按写作阶段以及稿件是自由投稿综述还是受约的 Progress Report 类型，指向对应的 phg-* 子技能，确保文章是综合性、设定议程的综述而非实证研究。"
 examples_zh:
   - "我刚要开始写 Progress in Human Geography 的稿子，该从哪个技能入手"
   - "帮我判断我这是在写 PiHG 的自由综述还是 Progress Report，并安排下一步"

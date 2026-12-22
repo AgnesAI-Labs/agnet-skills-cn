@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature water for this task
   - Help me apply nature water to my current project
-name_zh: "《自然·水》期刊匹配"
+name_zh: "《Nature Water》期刊匹配"
 description_zh: "水科学或水工程稿件能否投 Nature Water：该刊覆盖水循环与人类—水界面，包括水资源、水文、水处理与供应、水质与污染物、回用及政策社会维度，要求新颖严谨且对领域和社会有影响。"
 examples_zh:
   - "我的水处理膜论文投 Nature Water 够不够广度和影响？"

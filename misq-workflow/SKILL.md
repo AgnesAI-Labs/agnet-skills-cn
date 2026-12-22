@@ -14,7 +14,7 @@ tags:
 examples:
   - Use misq workflow for this task
   - Help me apply misq workflow to my current project
-name_zh: "MISQ 项目流程"
+name_zh: "《MIS Quarterly》项目流程"
 description_zh: "MISQ 投稿的路由入口：先帮你判断论文属于四种 IS 研究传统中的哪一种，再按选题、理论、研究设计、分析、写作、投稿和修回阶段指向对应的 misq-* 子技能，本身不替代专业子技能。"
 examples_zh:
   - "我刚开始准备 MISQ 稿件，不知道该先用哪个 misq 技能"

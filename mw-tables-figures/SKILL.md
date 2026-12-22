@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mw tables figures for this task
   - Help me apply mw tables figures to my current project
-name_zh: "管理世界图表制作"
+name_zh: "《管理世界》图表制作"
 description_zh: "把关《管理世界》稿件的回归表和图形：三线表不超过 6 列、聚类标准误置于括号而不用 t 值或 z 值、表注写明聚类层次与显著性定义，图形分辨率不低于 300dpi 且配色克制，贴近本刊已刊论文形态。"
 examples_zh:
   - "我的主回归表 8 列被审稿人嫌太密，按《管理世界》三线表规范怎么拆？"

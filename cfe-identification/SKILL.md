@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cfe identification for this task
   - Help me apply cfe identification to my current project
-name_zh: "财经研究识别策略"
+name_zh: "《财经研究》识别策略"
 description_zh: "当实证识别成为《财经研究》稿件的瓶颈时，压力测试准实验设计：包括 DID（含交错处理）、IV、RDD、DML、PSM 和事件研究，在画回归表前处理平行趋势、弱工具和不可观测异质性等问题。"
 examples_zh:
   - "我的 DID 用了 TWFE，按《财经研究》审稿人的要求该补哪些异质性处理检验？"

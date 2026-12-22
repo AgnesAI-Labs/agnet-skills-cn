@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jmgmt methods for this task
   - Help me apply jmgmt methods to my current project
-name_zh: "管理学杂志方法设计"
-description_zh: "让《管理学杂志》（Journal of Management，JOM）稿件的研究设计与理论主张相匹配：处理构念效度、共同方法偏差、内生性、多层结构，以及元分析的编码协议和伪影校正方案，回应“设计检验不了假设”的质疑。"
+name_zh: "《Journal of Management》方法设计"
+description_zh: "让《Journal of Management》（Journal of Management，JOM）稿件的研究设计与理论主张相匹配：处理构念效度、共同方法偏差、内生性、多层结构，以及元分析的编码协议和伪影校正方案，回应“设计检验不了假设”的质疑。"
 examples_zh:
   - "我的理论是因果的但数据只有单次横断面，按 JOM 标准怎么改进方法设计"
   - "做元分析投 JOM，帮我设计一份经得起审稿的编码协议和伪影校正计划"

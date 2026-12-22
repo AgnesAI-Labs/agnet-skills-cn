@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcf writing style for this task
   - Help me apply jcf writing style to my current project
-name_zh: "公司金融杂志写作规范"
+name_zh: "《Journal of Corporate Finance》写作规范"
 description_zh: "按 Journal of Corporate Finance 的体例撰写或润色稿件：不超过 250 词的摘要、1–7 个关键词、作者—年份（Harvard）文内引用，以及首投时 your paper your way 的参考文献弹性。"
 examples_zh:
   - "帮我按 Journal of Corporate Finance 的格式把摘要压到 250 词以内并检查关键词数量"

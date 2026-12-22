@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jebo theory model for this task
   - Help me apply jebo theory model to my current project
-name_zh: "JEBO 理论模型"
+name_zh: "《Journal of Economic Behavior & Organization》理论模型"
 description_zh: "为 Journal of Economic Behavior & Organization 稿件构建行为或有界理性模型，用来组织、预测或解释证据：从可检验的锐利预测到独立的行为模型或基于主体的仿真，按多元主义期刊的尺度拿捏理论分量。"
 examples_zh:
   - "审稿人问什么模型能解释我的实验行为，帮我按 JEBO 的要求搭一个简单的有界理性模型"

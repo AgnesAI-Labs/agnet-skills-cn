@@ -15,7 +15,7 @@ tags:
 examples:
   - Use acs energy letters for this task
   - Help me apply acs energy letters to my current project
-name_zh: "ACS Energy Letters 期刊匹配"
+name_zh: "《ACS Energy Letters》期刊匹配"
 description_zh: "判断短篇高影响力能源研究是否适合投 ACS Energy Letters：聚焦光伏、电池与电化学储能、燃料电池、电催化与能量转换，强调时效性、单一重要结果和简洁 Letters 体例，提供定位、证据门槛及桌拒风险分析。"
 examples_zh:
   - "我有篇钙钛矿电池的短通讯，投 ACS Energy Letters 合适吗？"

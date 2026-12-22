@@ -14,7 +14,7 @@ tags:
 examples:
   - Use orgstud rebuttal for this task
   - Help me apply orgstud rebuttal to my current project
-name_zh: "组织研究审稿回复"
+name_zh: "《Organization Studies》审稿回复"
 description_zh: "针对 Organization Studies 的修改重投，把发展性、理论层面的审稿意见转化为可信的逐点回复和修改计划。该刊评审强调共同构建理论、语气尊重而实质，技能帮助综合各方意见、决定哪些接受、协商或谨慎拒绝，并突出对理论性要求的诚恳回应。"
 examples_zh:
   - "收到 Organization Studies 的 R&R，审稿人要求换理论视角，帮我起草回复和修改计划"

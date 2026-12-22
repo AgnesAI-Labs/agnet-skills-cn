@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jru identification for this task
   - Help me apply jru identification to my current project
-name_zh: "风险与不确定性杂志识别策略"
-description_zh: "当风险或不确定性参数的识别成为《风险与不确定性杂志》（JRU）稿件瓶颈时，检验实验的激励相容、选择清单或 BDM 等诱发机制能否干净测出参数，以及结构估计、VSL、保险需求回归的识别假设。只做识别压力测试，不编造证据或引用。"
+name_zh: "《Journal of Risk and Uncertainty》识别策略"
+description_zh: "当风险或不确定性参数的识别成为《Journal of Risk and Uncertainty》（JRU）稿件瓶颈时，检验实验的激励相容、选择清单或 BDM 等诱发机制能否干净测出参数，以及结构估计、VSL、保险需求回归的识别假设。只做识别压力测试，不编造证据或引用。"
 examples_zh:
   - "我的风险偏好实验用选择清单，审稿人质疑不激励相容，帮我检查并修改设计"
   - "帮我评估结构模型的变量变异是否真的识别了风险参数而不是信念"

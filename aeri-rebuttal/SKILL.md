@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aeri rebuttal for this task
   - Help me apply aeri rebuttal to my current project
-name_zh: "AER Insights 审稿回复"
-description_zh: "应对《美国经济评论：洞察》（AER: Insights）的有条件录用决定：在约八周窗口内、通常不再送审的情况下，围绕编辑来信简明、决断地列出修改与回应，不重新争论已定问题。"
+name_zh: "《American Economic Review: Insights》审稿回复"
+description_zh: "应对《American Economic Review: Insights》（AER: Insights）的有条件录用决定：在约八周窗口内、通常不再送审的情况下，围绕编辑来信简明、决断地列出修改与回应，不重新争论已定问题。"
 examples_zh:
   - "收到 AER Insights 的 conditional accept，帮我按编辑来信写一份简洁的回复和修改清单"
   - "编辑给了大概八周时间返修，回复信该包含哪些内容？"

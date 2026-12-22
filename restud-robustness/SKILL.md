@@ -14,8 +14,8 @@ tags:
 examples:
   - Use restud robustness for this task
   - Help me apply restud robustness to my current project
-name_zh: "REStud 经济研究评论稳健性检验"
-description_zh: "补齐《经济研究评论》（REStud）稿件的稳健性、异质性、机制、安慰剂和替代设定检验：在审稿人发难之前找出脆弱环节并据此加固或诚实披露，使结论不依赖单一设定。不重新设计识别策略。"
+name_zh: "《The Review of Economic Studies》稳健性检验"
+description_zh: "补齐《The Review of Economic Studies》（REStud）稿件的稳健性、异质性、机制、安慰剂和替代设定检验：在审稿人发难之前找出脆弱环节并据此加固或诚实披露，使结论不依赖单一设定。不重新设计识别策略。"
 examples_zh:
   - "帮我把 REStud 稿子的安慰剂、异质性和机制检验补齐，堵住审稿人的嘴"
   - "我的主结果只靠一个设定，按 REStud 标准还要补哪些替代规格？"

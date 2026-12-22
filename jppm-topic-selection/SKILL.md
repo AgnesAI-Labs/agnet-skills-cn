@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jppm topic selection for this task
   - Help me apply jppm topic selection to my current project
-name_zh: "公共政策与营销杂志选题定位"
+name_zh: "《Journal of Public Policy & Marketing》选题定位"
 description_zh: "在投入设计和数据之前，判断研究问题是否够政策优先以适合 JPP&M，并确认它属于哪个领域和论文形态。核心是检验政策问题本身是否就是研究重点，而不是给营销研究硬加一个政策角度。"
 examples_zh:
   - "我有一个消费者实验结论，加个政策角度能投 JPP&M 吗"

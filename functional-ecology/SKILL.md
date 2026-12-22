@@ -14,7 +14,7 @@ tags:
 examples:
   - Use functional ecology for this task
   - Help me apply functional ecology to my current project
-name_zh: "功能生态学期刊匹配"
+name_zh: "《Functional Ecology》期刊匹配"
 description_zh: "确认将生物体功能与生态过程相联系的机理研究是否适合 British Ecological Society 的 Functional Ecology，解读该刊对功能机制、生态生理、性状生态、生活史与能量分配等主题的偏好及投稿要求。"
 examples_zh:
   - "我的植物性状与环境响应研究适合投 Functional Ecology 吗？"

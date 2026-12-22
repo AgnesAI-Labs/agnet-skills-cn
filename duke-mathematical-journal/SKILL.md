@@ -15,7 +15,7 @@ tags:
 examples:
   - Use duke mathematical journal for this task
   - Help me apply duke mathematical journal to my current project
-name_zh: "Duke Mathematical Journal 期刊匹配"
+name_zh: "《Duke Mathematical Journal》期刊匹配"
 description_zh: "评估纯数学稿件是否达到 Duke Mathematical Journal 这一顶尖综合数学期刊的门槛，包括选题重要性与深度、证明标准、Duke University Press 的稿件规范，以及投稿前需核对的事项和被拒风险。"
 examples_zh:
   - "这篇代数几何论文的深度和贡献够不够投 Duke Mathematical Journal？"

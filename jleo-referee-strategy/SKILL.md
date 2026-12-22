@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jleo referee strategy for this task
   - Help me apply jleo referee strategy to my current project
-name_zh: "法律经济学与组织杂志审稿人策略"
+name_zh: "《Journal of Law, Economics, and Organization》审稿人策略"
 description_zh: "从 JLEO 制度与组织经济学审稿人视角预判质疑，识别治理自选择、改革内生性、模型装饰性等可信度漏洞，并决定哪些现在修、哪些在投稿信里如实说明。"
 examples_zh:
   - "投 JLEO 前帮我模拟审稿人，看这篇制度经济学论文有哪些明显漏洞"

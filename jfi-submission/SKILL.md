@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jfi submission for this task
   - Help me apply jfi submission to my current project
-name_zh: "JFI 金融中介杂志投稿检查"
-description_zh: "通过 Editorial Manager 向《金融中介杂志》（JFI）提交前的最终预检：500 美元不退还的新稿投稿费、系统合并的评审 PDF、250 词以内摘要、1–7 个英文关键词、Option C 数据链接和强制的生成式 AI 披露。"
+name_zh: "《Journal of Financial Intermediation》投稿检查"
+description_zh: "通过 Editorial Manager 向《Journal of Financial Intermediation》（JFI）提交前的最终预检：500 美元不退还的新稿投稿费、系统合并的评审 PDF、250 词以内摘要、1–7 个英文关键词、Option C 数据链接和强制的生成式 AI 披露。"
 examples_zh:
   - "明天投 JFI，帮我核一遍 Editorial Manager 要填的摘要字数、关键词和 AI 披露"
   - "提交 JFI 要交 500 美元，退费规则和要上传的文件有哪些？"

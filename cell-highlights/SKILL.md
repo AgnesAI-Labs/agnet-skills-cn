@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell highlights for this task
   - Help me apply cell highlights to my current project
-name_zh: "《细胞》亮点与图文摘要"
+name_zh: "《Cell》亮点与图文摘要"
 description_zh: "制作 Cell 特有的三项前置材料：3–4 条每句不超过 85 字符的 Highlights、约 50 词第三人称的 eTOC/In Brief 简介，以及单幅总结性的 Graphical Abstract，属于投稿后期的收尾打磨。"
 examples_zh:
   - "帮我把 Cell 稿件的 Highlights 压到 4 条且每条 85 字符以内"

@@ -13,7 +13,7 @@ tags:
 examples:
   - Use reform for this task
   - Help me apply reform to my current project
-name_zh: "改革期刊匹配"
+name_zh: "《改革》期刊匹配"
 description_zh: "帮中文经管稿件对接《改革》期刊（重庆社科院主办的 CSSCI 月刊，1988 年创刊、不收版面费）：核查选题是否落在体制改革、要素市场化、国企与营商环境等政策议题，按 GB/T 7714 实引体例整理参考文献，并排查直接拒稿风险。"
 examples_zh:
   - "这篇国企混合所有制改革的稿子投《改革》合适吗？"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jf robustness for this task
   - Help me apply jf robustness to my current project
-name_zh: "JF 金融学杂志稳健性检验"
-description_zh: "规划或审查《金融学杂志》（JF）稿件的稳健性、敏感性和多重检验方案：挑出 3–6 个真正吃重的检验放进正文，其余移到随 PDF 打包的 Internet Appendix，正文严控 60 页上限。"
+name_zh: "《The Journal of Finance》稳健性检验"
+description_zh: "规划或审查《The Journal of Finance》（JF）稿件的稳健性、敏感性和多重检验方案：挑出 3–6 个真正吃重的检验放进正文，其余移到随 PDF 打包的 Internet Appendix，正文严控 60 页上限。"
 examples_zh:
   - "帮我把这堆稳健性检验分成正文和 Internet Appendix 两部分，正文只留最有说服力的几个"
   - "我的结果过了很多组设定，需要怎么交代多重检验校正？"

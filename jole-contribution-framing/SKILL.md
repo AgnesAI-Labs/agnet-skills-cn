@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jole contribution framing for this task
   - Help me apply jole contribution framing to my current project
-name_zh: "劳动经济学杂志贡献凝练"
-description_zh: "为《劳动经济学杂志》（JOLE）稿件提炼面向劳动经济学通识读者的边际贡献与「劳动启示」，说清为什么本领域以外的劳动经济学家也应该关心，用于引言和投稿信的一段贡献陈述。"
+name_zh: "《Journal of Labor Economics》贡献凝练"
+description_zh: "为《Journal of Labor Economics》（JOLE）稿件提炼面向劳动经济学通识读者的边际贡献与「劳动启示」，说清为什么本领域以外的劳动经济学家也应该关心，用于引言和投稿信的一段贡献陈述。"
 examples_zh:
   - "审稿人说我只能报出一个回归系数，帮我把这篇 JOLE 论文的贡献写成清楚的劳动经济学启示"
   - "帮我把这个劳动经济学选题的贡献从过窄的政策结论提升到 JOLE 读者能理解的层面"

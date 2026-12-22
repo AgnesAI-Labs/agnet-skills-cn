@@ -15,8 +15,8 @@ tags:
 examples:
   - Use journal of development economics for this task
   - Help me apply journal of development economics to my current project
-name_zh: "《发展经济学杂志》期刊匹配"
-description_zh: "《发展经济学杂志》（JDE）关注中低收入经济体的微观发展以及增长与制度问题，偏好用 RCT、自然实验或结构模型给出可信识别、并提炼出超越单一情境的一流发展经济学问题；该技能帮助判断发展经济学稿件是否对口并重新框定问题层次。"
+name_zh: "《Journal of Development Economics》期刊匹配"
+description_zh: "《Journal of Development Economics》（JDE）关注中低收入经济体的微观发展以及增长与制度问题，偏好用 RCT、自然实验或结构模型给出可信识别、并提炼出超越单一情境的一流发展经济学问题；该技能帮助判断发展经济学稿件是否对口并重新框定问题层次。"
 examples_zh:
   - "我的低收入国家教育干预研究适合投 JDE 吗？帮我评估问题层次和识别策略"
   - "帮我把这篇发展经济学实地实验按《发展经济学杂志》的可迁移启示重新框架"

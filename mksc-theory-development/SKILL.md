@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mksc theory development for this task
   - Help me apply mksc theory development to my current project
-name_zh: "营销科学模型构建"
+name_zh: "《Marketing Science》模型构建"
 description_zh: "把营销现象落成 Marketing Science 论文所需的正式模型：把营销现象转成博弈论分析模型或结构计量模型，明确原始假设、收益与均衡，或给出识别策略，并推出比较静态和可检验含义。"
 examples_zh:
   - "这个渠道竞争现象只有口头机制，帮我写成有玩家、时序和收益的博弈论模型并求均衡"

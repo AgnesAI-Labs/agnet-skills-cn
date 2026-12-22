@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjms writing style for this task
   - Help me apply cjms writing style to my current project
-name_zh: "中国管理科学写作规范"
+name_zh: "《中国管理科学》写作规范"
 description_zh: "校对《中国管理科学》稿件的体例与行文：官方规定的章节顺序、100–200 字自明摘要、3 个以上关键词、中图分类号、三段式结语、顺序编码制参考文献和中英文摘要块，并统一术语和动词化表达。"
 examples_zh:
   - "帮我按中国管理科学规定的结构检查这篇稿件的章节顺序和英文摘要块"

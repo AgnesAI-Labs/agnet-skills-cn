@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jleo robustness for this task
   - Help me apply jleo robustness to my current project
-name_zh: "法律经济学与组织杂志稳健性检验"
+name_zh: "《Journal of Law, Economics, and Organization》稳健性检验"
 description_zh: "按制度与组织威胁组织 JLEO 稳健性检验：治理自选择、改革内生性、制度构念的测量效度、替代机制，避免只罗列 Table A1–A8 而不说明针对什么威胁。"
 examples_zh:
   - "帮我把 JLEO 稳健性部分改成按威胁组织的表格，回应治理自选择和替代机制"

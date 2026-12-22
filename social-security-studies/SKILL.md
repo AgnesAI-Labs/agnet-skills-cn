@@ -15,7 +15,7 @@ tags:
 examples:
   - Use social security studies for this task
   - Help me apply social security studies to my current project
-name_zh: "社会保障评论投稿定位"
+name_zh: "《社会保障评论》投稿定位"
 description_zh: "评估中文社科、经济或管理稿件是否契合《社会保障评论》，并按其偏好改写：聚焦养老、医保、长期护理、社保基金、社会救助、就业保障与共同富裕，方法可用微观调查、政策试点、精算或制度比较，同时列出高频拒稿风险与改投方向。"
 examples_zh:
   - "帮我看看这篇养老和医保的稿子适不适合投《社会保障评论》"

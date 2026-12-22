@@ -15,7 +15,7 @@ tags:
 examples:
   - Use geb literature positioning for this task
   - Help me apply geb literature positioning to my current project
-name_zh: "博弈与经济行为文献定位"
+name_zh: "《Games and Economic Behavior》文献定位"
 description_zh: "把博弈论稿件相对既有解概念、定理、机制和实验的定位说清楚，准确指出相对最接近的两三篇文献的新意与差异，避免读起来像综述附带一个结果。"
 examples_zh:
   - "帮我说清这篇 GEB 论文相对现有博弈论成果到底新在哪里"

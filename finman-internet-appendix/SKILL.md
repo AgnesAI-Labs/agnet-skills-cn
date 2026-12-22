@@ -15,7 +15,7 @@ tags:
 examples:
   - Use finman internet appendix for this task
   - Help me apply finman internet appendix to my current project
-name_zh: "财务管理网络附录"
+name_zh: "《Financial Management》网络附录"
 description_zh: "规划 Financial Management 稿件的网络附录内容与组织方式，决定哪些次要表格、变量构造、样本筛选和审稿人要求的检验应移出正文，并让每条补充证据对应正文的具体主张。"
 examples_zh:
   - "我的 Financial Management 主文塞了太多稳健性表格，帮我拆分哪些放进网络附录"

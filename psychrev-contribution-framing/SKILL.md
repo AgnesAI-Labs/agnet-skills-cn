@@ -15,8 +15,8 @@ tags:
 examples:
   - Use psychrev contribution framing for this task
   - Help me apply psychrev contribution framing to my current project
-name_zh: "心理学评论贡献凝练"
-description_zh: "阐明《心理学评论》（Psychological Review）论文的理论推进：相对它所改进的具体既有模型，这篇文章让领域以后能解释哪些此前解释不了的东西。技能帮助你形成清晰的「之前→之后」贡献陈述，不负责构建模型，也不做文献定位。"
+name_zh: "《Psychological Review》贡献凝练"
+description_zh: "阐明《Psychological Review》论文的理论推进：相对它所改进的具体既有模型，这篇文章让领域以后能解释哪些此前解释不了的东西。技能帮助你形成清晰的「之前→之后」贡献陈述，不负责构建模型，也不做文献定位。"
 examples_zh:
   - "帮我用一句话说清这篇 Psychological Review 理论相比现有模型到底推进了什么"
   - "审稿人问这篇稿子相比既有理论有什么增量，帮我凝练贡献陈述"

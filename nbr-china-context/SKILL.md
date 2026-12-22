@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nbr china context for this task
   - Help me apply nbr china context to my current project
-name_zh: "南开管理评论中国情境化"
+name_zh: "《南开管理评论》中国情境化"
 description_zh: "把中国情境真正写进《南开管理评论》的理论而非只当采样地：说明情境如何改变构念含义、机制或边界条件，用可测的情境变量做调节或对比，并提供情境化深度分级自评，避免两种极端。"
 examples_zh:
   - "审稿人说我的中国情境只是样本背景，按《南开管理评论》要求怎么让情境进入理论？"

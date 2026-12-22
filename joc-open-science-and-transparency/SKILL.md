@@ -16,8 +16,8 @@ tags:
 examples:
   - Use joc open science and transparency for this task
   - Help me apply joc open science and transparency to my current project
-name_zh: "传播学杂志开放科学透明"
-description_zh: "准备《传播学杂志》（JoC）的开放科学材料：该刊每篇文章都要求数据可用性声明，并提供开放数据、开放材料和预注册的开放科学徽章，涵盖定量、计算与定性透明度及受限数据路径。"
+name_zh: "《Journal of Communication》开放科学透明"
+description_zh: "准备《Journal of Communication》（JoC）的开放科学材料：该刊每篇文章都要求数据可用性声明，并提供开放数据、开放材料和预注册的开放科学徽章，涵盖定量、计算与定性透明度及受限数据路径。"
 examples_zh:
   - "投 JoC 要写数据可用性声明，帮我按该刊要求起草并整理开放材料"
   - "我想申请 JoC 的开放数据徽章，需要准备哪些材料和预注册说明？"

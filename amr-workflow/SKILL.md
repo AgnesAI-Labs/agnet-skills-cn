@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amr workflow for this task
   - Help me apply amr workflow to my current project
-name_zh: "管理学会评论投稿流程"
+name_zh: "《Academy of Management Review》投稿流程"
 description_zh: "AMR 理论稿件写作的总路由，按从理论困惑定位、文献定位、理论构建、逻辑检验到投稿和回复的阶段，告诉你当前该调用哪个 amr-* 子技能。"
 examples_zh:
   - "我准备写一篇投 AMR 的理论文章，从选题到投稿该怎么安排步骤"

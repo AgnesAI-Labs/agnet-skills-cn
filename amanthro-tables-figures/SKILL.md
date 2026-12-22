@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amanthro tables figures for this task
   - Help me apply amanthro tables figures to my current project
-name_zh: "美国人类学家图表制作"
+name_zh: "《American Anthropologist》图表制作"
 description_zh: "为 AA 稿件制作照片、地图、遗址平面图、器物图、亲属关系图、转写和证据表等多模态展示物，确保其自解释、带替代文本、完成知情同意与授权并计入字数预算。"
 examples_zh:
   - "这几张田野照片和亲属关系图要投 AA，帮我检查授权、替代文本和字数占用"

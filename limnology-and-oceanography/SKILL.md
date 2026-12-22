@@ -14,7 +14,7 @@ tags:
 examples:
   - Use limnology and oceanography for this task
   - Help me apply limnology and oceanography to my current project
-name_zh: "湖沼学与海洋学选刊定位"
+name_zh: "《Limnology and Oceanography》选刊定位"
 description_zh: "评估水生科学稿件是否适合 ASLO 旗舰刊 Limnology and Oceanography，考察淡水与海洋过程洞察门槛、生物地球化学和浮游与微生物证据要求、ASLO 体例及高频桌拒情形。"
 examples_zh:
   - "我的湖泊碳循环研究适不适合投 Limnology and Oceanography"

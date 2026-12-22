@@ -14,7 +14,7 @@ tags:
 examples:
   - Use hlr submission for this task
   - Help me apply hlr submission to my current project
-name_zh: "哈佛法律评论投稿检查"
+name_zh: "《Harvard Law Review》投稿检查"
 description_zh: "通过哈佛法律评论自有电子投稿系统上传前的最终核查：近终稿完整度、匿名化、篇幅限制、Bluebook 第 22 版脚注、expedite 设置和投稿季时间；只做上传前检查，不规划投稿策略或起草内容。"
 examples_zh:
   - "明天要在哈佛法律评论官网系统提交，帮我检查匿名化和 Bluebook 脚注是否齐全"

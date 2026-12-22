@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mgsci methods for this task
   - Help me apply mgsci methods to my current project
-name_zh: "INFORMS 管理科学研究方法"
+name_zh: "《Management Science》研究方法"
 description_zh: "为 Management Science 稿件选择并论证研究方法，在优化、随机模型、博弈与经济学理论等解析方法，或计量识别、实验室与田野实验、结构模型和数据科学等实证设计间做匹配，符合目标学系标准。"
 examples_zh:
   - "帮我判断这个研究问题该用解析模型还是实证设计"

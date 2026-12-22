@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jqte workflow for this task
   - Help me apply jqte workflow to my current project
-name_zh: "数量经济技术经济研究项目流程"
+name_zh: "《数量经济技术经济研究》项目流程"
 description_zh: "作为《数量经济技术经济研究》投稿的流程路由：从匹配定位、选题、文献、测度、计量方法、预测、IO/CGE 到投稿与回复，指出当前该调用的 jqte-* 子技能，并在贡献偏干净因果或纯建模时提示改投方向。只做路由，不替代专项技能。"
 examples_zh:
   - "这篇稿子该投《数量经济技术经济研究》吗？下一步用哪个子技能"

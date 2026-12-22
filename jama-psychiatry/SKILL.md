@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama psychiatry for this task
   - Help me apply jama psychiatry to my current project
-name_zh: "JAMA 精神病学期刊匹配"
+name_zh: "《JAMA Psychiatry》期刊匹配"
 description_zh: "评估临床精神病学与心理健康研究是否适合投向 JAMA Psychiatry，涵盖栏目定位、精神科试验与观察性/神经影像证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我的心理治疗随机对照试验适不适合投 JAMA Psychiatry，帮我评估"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use isr literature positioning for this task
   - Help me apply isr literature positioning to my current project
-name_zh: "ISR 文献定位"
+name_zh: "《Information Systems Research》文献定位"
 description_zh: "把 ISR 稿件定位到信息系统的学术对话中：指明所在文献脉络，跨越行为、经济、设计科学和组织等 IS 分支建立桥接，展示 ISR 看重的跨学科内部对话；不负责构建理论机制或撰写贡献陈述。"
 examples_zh:
   - "审稿人说我的 ISR 稿件没有真正对话 IS 文献，帮我重新梳理文献定位"

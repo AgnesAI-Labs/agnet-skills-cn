@@ -15,7 +15,7 @@ tags:
 examples:
   - Use isr topic selection for this task
   - Help me apply isr topic selection to my current project
-name_zh: "ISR 选题定位"
+name_zh: "《Information Systems Research》选题定位"
 description_zh: "打磨或检验 ISR 的研究问题是否适配：考察社会技术视角、跨学科对话、IT 制品的中心性、分析层次，以及该问题应投 ISR 还是 MISQ、JMIS 或 Management Science；确定问题与体裁后交给理论构建技能。"
 examples_zh:
   - "我这个研究问题算不算 ISR 的题目，还是更适合投 MISQ？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jde data analysis for this task
   - Help me apply jde data analysis to my current project
-name_zh: "JDE 数据分析"
+name_zh: "《Journal of Development Economics》数据分析"
 description_zh: "让估计、异质性、样本流失、测量与推断符合 Journal of Development Economics 的实证规范：聚类田野数据、调查测量误差，以及中低收入情境下的处理效应异质性分析。"
 examples_zh:
   - "我的田野调查数据有严重样本流失和测量误差，按 JDE 的标准该怎么处理并报告？"

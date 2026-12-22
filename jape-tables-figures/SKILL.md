@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jape tables figures for this task
   - Help me apply jape tables figures to my current project
-name_zh: "《应用计量经济学杂志》图表制作"
-description_zh: "在《应用计量经济学杂志》（Journal of Applied Econometrics）35 页硬性篇幅内规划图表，核心结果留在正文、扩展结果放进不限篇幅的在线附录，并确保每张图表都可由 Data Archive 复现。"
+name_zh: "《Journal of Applied Econometrics》图表制作"
+description_zh: "在《Journal of Applied Econometrics》35 页硬性篇幅内规划图表，核心结果留在正文、扩展结果放进不限篇幅的在线附录，并确保每张图表都可由 Data Archive 复现。"
 examples_zh:
   - "我的论文超过 Journal of Applied Econometrics 的 35 页限制了，帮我决定哪些表移到在线附录"
   - "帮我整理这篇应用计量论文的图表，让每张图都能从归档数据重新生成"

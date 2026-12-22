@@ -15,7 +15,7 @@ tags:
 examples:
   - Use bjps research design for this task
   - Help me apply bjps research design to my current project
-name_zh: "BJPS 研究设计"
+name_zh: "《British Journal of Political Science》研究设计"
 description_zh: "为 British Journal of Political Science 稿件论证研究设计，覆盖定量因果识别、定性案例选择与过程追踪、实验与调查实验以及形式模型与实证结合，并强调结论能超越单一情境。"
 examples_zh:
   - "帮我为 BJPS 定量论文论证因果识别策略和外部推广性"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfi tables figures for this task
   - Help me apply jfi tables figures to my current project
-name_zh: "JFI 金融中介杂志图表规范"
-description_zh: "设计《金融中介杂志》（JFI）的表格与图，要求带有银行金融素养：写清样本构建、机构定义和事件时点，用固定效应递进展示需求吸收，并保证表注自包含。"
+name_zh: "《Journal of Financial Intermediation》图表规范"
+description_zh: "设计《Journal of Financial Intermediation》（JFI）的表格与图，要求带有银行金融素养：写清样本构建、机构定义和事件时点，用固定效应递进展示需求吸收，并保证表注自包含。"
 examples_zh:
   - "帮我给 JFI 的回归表补上样本筛选和固定效应递进，让表注可以独立读懂"
   - "审稿人说图表没有交代银行和贷款的样本口径，怎么改？"

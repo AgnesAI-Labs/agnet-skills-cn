@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sociological studies for this task
   - Help me apply sociological studies to my current project
-name_zh: "社会学研究投稿定位"
+name_zh: "《社会学研究》投稿定位"
 description_zh: "评估稿件是否适合投国内社会学第一刊《社会学研究》并给改写方向：覆盖社会分层、家庭、网络、城乡、劳动与治理等主题，定量用 CGSS/CFPS/CLDS 等调查、定性用田野或访谈，但核心必须是社会学问题意识和理论对话，而非经济学式政策评估。"
 examples_zh:
   - "帮我判断这篇 CFPS 实证稿适不适合投《社会学研究》"

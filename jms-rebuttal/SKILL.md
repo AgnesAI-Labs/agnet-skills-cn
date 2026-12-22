@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jms rebuttal for this task
   - Help me apply jms rebuttal to my current project
-name_zh: "管理研究杂志审稿回复"
-description_zh: "起草《管理研究杂志》（JMS）的返修回复信和修订说明：把通常偏发展性、可能历经多轮的审稿意见转化为让负责编辑满意的逐条答复，在审稿人意见冲突时决定取舍，并在第二轮之后展示明确进展。"
+name_zh: "《Journal of Management Studies》审稿回复"
+description_zh: "起草《Journal of Management Studies》（JMS）的返修回复信和修订说明：把通常偏发展性、可能历经多轮的审稿意见转化为让负责编辑满意的逐条答复，在审稿人意见冲突时决定取舍，并在第二轮之后展示明确进展。"
 examples_zh:
   - "收到 JMS 第二轮返修意见，编辑要求看到明显进展，帮我组织这轮回复"
   - "两位审稿人意见互相矛盾，JMS 的回复信该怎么回应又不让另一位不满？"

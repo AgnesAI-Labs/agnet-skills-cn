@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ssi experiments for this task
   - Help me apply ssi experiments to my current project
-name_zh: "中国科学信息科学实验设计"
+name_zh: "《中国科学：信息科学》实验设计"
 description_zh: "为《中国科学：信息科学》（SSI）稿件设计并呈现与主张相称的实验证据，覆盖真实数据与代表性基准、公平对比与统一评测协议、仿真与实测的区分、统计显著性与消融实验，兼顾计算机、控制、通信、微电子等子学科的证据范式。"
 examples_zh:
   - "帮我把这篇 SSI 论文的实验设计过一遍，看证据是否撑得起核心主张"

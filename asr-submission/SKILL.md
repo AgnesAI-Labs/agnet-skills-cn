@@ -14,7 +14,7 @@ tags:
 examples:
   - Use asr submission for this task
   - Help me apply asr submission to my current project
-name_zh: "美国社会学评论投稿检查"
+name_zh: "《American Sociological Review》投稿检查"
 description_zh: "通过 Sage Track 投稿 American Sociological Review 前的最终核对，涵盖匿名稿件与独立标题页、字数和摘要上限、ASA 格式、25 美元处理费及伦理声明的准备。"
 examples_zh:
   - "明天要投 ASR，帮我检查匿名稿和单独标题页齐不齐"

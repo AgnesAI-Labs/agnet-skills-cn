@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfi literature positioning for this task
   - Help me apply jfi literature positioning to my current project
-name_zh: "JFI 金融中介杂志文献定位"
-description_zh: "把《金融中介杂志》（JFI）稿件定位到银行与金融中介前沿——关系型借贷、流动性转换、银行资本监管、信贷供给渠道等——点出两到四篇最接近的中介论文以及本文填补的具体机制缺口。"
+name_zh: "《Journal of Financial Intermediation》文献定位"
+description_zh: "把《Journal of Financial Intermediation》（JFI）稿件定位到银行与金融中介前沿——关系型借贷、流动性转换、银行资本监管、信贷供给渠道等——点出两到四篇最接近的中介论文以及本文填补的具体机制缺口。"
 examples_zh:
   - "审稿人说我的定位没有对准金融中介文献，帮我改写相关部分"
   - "帮我在引言里明确点出最相关的三篇中介论文和本文的机制差异"

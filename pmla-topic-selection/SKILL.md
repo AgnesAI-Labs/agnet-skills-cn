@@ -15,7 +15,7 @@ tags:
 examples:
   - Use pmla topic selection for this task
   - Help me apply pmla topic selection to my current project
-name_zh: "PMLA 选题定位"
+name_zh: "《PMLA》选题定位"
 description_zh: "判断文学或语言研究项目是否适合投 PMLA 以及应瞄准哪个栏目：该刊是学科通识旗舰，标准是对广大语言文学学者和教师的吸引力，而非狭窄的专家新颖性。"
 examples_zh:
   - "我这个维多利亚时期小说研究适合投 PMLA 吗"

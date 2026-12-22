@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jonc topic selection for this task
   - Help me apply jonc topic selection to my current project
-name_zh: "通信学报选题定位"
+name_zh: "《通信学报》选题定位"
 description_zh: "判断选题是否落在《通信学报》的通信学科版图（通信理论、无线/移动、网络与交换、信息安全、信号处理），与《电子学报》《计算机学报》《软件学报》等兄弟刊区分，并据贡献强度选学术论文、技术报告、综述或短文类型。"
 examples_zh:
   - "我这个通信安全选题该投《通信学报》还是《计算机学报》？帮我做个定位对比"

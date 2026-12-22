@@ -14,8 +14,8 @@ tags:
 examples:
   - Use sf submission for this task
   - Help me apply sf submission to my current project
-name_zh: "《社会力量》投稿检查"
-description_zh: "在 ScholarOne 上对《社会力量》稿件做提交前检查，核对双匿名与单独标题页、含参考文献1万字上限、10个图表面板、Chicago 第17版作者-年份制、数据可得性声明、ORCID 和50美元处理费。"
+name_zh: "《Social Forces》投稿检查"
+description_zh: "在 ScholarOne 上对《Social Forces》稿件做提交前检查，核对双匿名与单独标题页、含参考文献1万字上限、10个图表面板、Chicago 第17版作者-年份制、数据可得性声明、ORCID 和50美元处理费。"
 examples_zh:
   - "投稿 Social Forces 前帮我做最终检查：字数、图表数、Chicago 格式和匿名页"
   - "核对 Social Forces 的 ScholarOne 投稿清单，包括50美元处理费和 ORCID"

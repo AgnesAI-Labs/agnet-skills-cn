@@ -15,7 +15,7 @@ tags:
 examples:
   - Use car data analysis for this task
   - Help me apply car data analysis to my current project
-name_zh: "当代会计研究数据分析"
+name_zh: "《Contemporary Accounting Research》数据分析"
 description_zh: "为 Contemporary Accounting Research 稿件选择匹配设计的估计方法并规范报告，覆盖档案资本市场、实验和分析校准分析、稳健性检验以及 CAR 的数据完整性与代码共享要求。"
 examples_zh:
   - "帮我按 CAR 要求整理代码归档、变量定义和数据可用性声明"

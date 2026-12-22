@@ -13,7 +13,7 @@ tags:
 examples:
   - Use e government for this task
   - Help me apply e government to my current project
-name_zh: "电子政务投稿定位"
+name_zh: "《电子政务》投稿定位"
 description_zh: "《电子政务》中文稿件的选刊定位与改写工具：判断选题是否契合政务数据治理、数字政府与平台监管等方向，核对摘要与引注体例、多阶段审稿流程，并列出常见拒稿风险和改投建议。"
 examples_zh:
   - "我这篇写基层数字治理的论文适不适合投《电子政务》？"

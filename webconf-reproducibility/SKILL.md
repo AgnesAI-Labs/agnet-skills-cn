@@ -14,7 +14,7 @@ tags:
 examples:
   - Use webconf reproducibility for this task
   - Help me apply webconf reproducibility to my current project
-name_zh: "WWW 会议可复现性"
+name_zh: "WWW 可复现性"
 description_zh: "针对依赖爬虫、平台 API、线上系统或用户日志的 WWW 论文强化可复现性：应对数据集衰减、记录时间快照、报告随机种子与环境，在 12 页内的附录写复现说明，并在 Web 无法重放时如实陈述。"
 examples_zh:
   - "我的 WWW 论文基于自己爬的论坛数据和平台 API，帮我把可复现性附录写扎实"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use new literary history for this task
   - Help me apply new literary history to my current project
-name_zh: "新文学史期刊匹配"
-description_zh: "文学理论与方法论评论投《新文学史》（New Literary History）的适配判断：单纯的文本细读或批评流派综述不合适，论文须提出真正的理论或方法问题、展示方法论自反性并重新思考文学研究范畴。技能覆盖概念问题门槛、双盲规范与直接拒稿风险。"
+name_zh: "《New Literary History》期刊匹配"
+description_zh: "文学理论与方法论评论投《New Literary History》的适配判断：单纯的文本细读或批评流派综述不合适，论文须提出真正的理论或方法问题、展示方法论自反性并重新思考文学研究范畴。技能覆盖概念问题门槛、双盲规范与直接拒稿风险。"
 examples_zh:
   - "我这篇文学理论文章提的是理论问题还是普通文本分析，适合投 New Literary History 吗？"
   - "按 New Literary History 的要求，帮我检查论文的问题意识和投稿定位"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eer workflow for this task
   - Help me apply eer workflow to my current project
-name_zh: "欧洲经济评论投稿流程"
+name_zh: "《European Economic Review》投稿流程"
 description_zh: "European Economic Review 稿件的工作流路由器：根据当前阶段决定下一个调用哪个 eer-* 子技能，串联选题定位、识别策略、理论模型、稳健性、图表、写作、投稿与审稿回复。"
 examples_zh:
   - "准备投 EER 的一篇实证论文现在卡住了，帮我判断该下一步用哪个技能"

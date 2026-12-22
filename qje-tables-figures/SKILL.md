@@ -15,8 +15,8 @@ tags:
 examples:
   - Use qje tables figures for this task
   - Help me apply qje tables figures to my current project
-name_zh: "QJE 经济学季刊图表制作"
-description_zh: "按《经济学季刊》（QJE）偏重图示的呈现风格打磨正文主表主图：把核心结果做成一眼可读的图，清理表格并补全自含式注释，使图表适配该刊单 PDF、作者—年份格式的排版。只设计图表，不进行新的分析。"
+name_zh: "《Quarterly Journal of Economics》图表制作"
+description_zh: "按《Quarterly Journal of Economics》（QJE）偏重图示的呈现风格打磨正文主表主图：把核心结果做成一眼可读的图，清理表格并补全自含式注释，使图表适配该刊单 PDF、作者—年份格式的排版。只设计图表，不进行新的分析。"
 examples_zh:
   - "帮我把 QJE 论文的主表改成趋势图，并补全图注和置信区间"
   - "QJE 喜欢图表放正文，我的表格注释该怎么改写才自含？"

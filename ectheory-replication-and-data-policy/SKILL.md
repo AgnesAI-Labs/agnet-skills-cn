@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ectheory replication and data policy for this task
   - Help me apply ectheory replication and data policy to my current project
-name_zh: "计量经济学理论数据政策"
+name_zh: "《Econometric Theory》数据政策"
 description_zh: "处理 Econometric Theory 论文的可复现性与补充材料：该刊没有数据存档但要求提供复现网址或公共仓库、编辑部可将其作为发表条件，溢出 50 页的证明和推导则放进经审稿的在线补充材料。"
 examples_zh:
   - "我的 Econometric Theory 论文证明太长超过 50 页了，帮我规划哪些推导放在线补充材料"

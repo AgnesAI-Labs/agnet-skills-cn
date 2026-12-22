@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ier workflow for this task
   - Help me apply ier workflow to my current project
-name_zh: "IER 项目流程"
+name_zh: "《International Economic Review》项目流程"
 description_zh: "面向 International Economic Review 稿件的工作流路由，根据当前阶段判断该调用哪个 ier-* 子技能，从选题一路安排到审稿回复，不替代各专门技能的内容。"
 examples_zh:
   - "我的 IER 稿子改到一半了，现在该用哪个 ier 子技能？"

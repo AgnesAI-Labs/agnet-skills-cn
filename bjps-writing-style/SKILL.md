@@ -14,7 +14,7 @@ tags:
 examples:
   - Use bjps writing style for this task
   - Help me apply bjps writing style to my current project
-name_zh: "BJPS 写作规范"
+name_zh: "《British Journal of Political Science》写作规范"
 description_zh: "润色 British Journal of Political Science 稿件，使非本子领域和外国读者都能读懂，遵循 Cambridge 的 Harvard 作者-年份体例，并守住 Article 约 1 万词、Letter 约 4000 词、摘要 150 词的字数上限。"
 examples_zh:
   - "帮我按 BJPS 的 1 万词上限和 Harvard 体例压缩润色文章"

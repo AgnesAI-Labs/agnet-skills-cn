@@ -15,7 +15,7 @@ tags:
 examples:
   - Use chinese journal of management for this task
   - Help me apply chinese journal of management to my current project
-name_zh: "管理学报期刊定位"
+name_zh: "《管理学报》期刊定位"
 description_zh: "判断管理学稿件是否适合《管理学报》：该刊由华中科技大学主办、教育部主管，2004 年创刊、双向匿名，覆盖工商管理、组织行为、战略、创新创业、公司治理、营销和运营与数字化转型，兼收问卷、档案、实验与多案例方法。"
 examples_zh:
   - "我的多案例管理研究适合投《管理学报》吗？"

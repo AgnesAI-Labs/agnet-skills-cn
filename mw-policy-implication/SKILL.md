@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mw policy implication for this task
   - Help me apply mw policy implication to my current project
-name_zh: "管理世界政策启示"
+name_zh: "《管理世界》政策启示"
 description_zh: "把《管理世界》稿件的实证与异质性证据翻译成分层政策建议：按短期、中期、长期和微观、中观、宏观两个维度展开，每条点名具体部门、给出可执行动作，并对应本文的实证发现，避免空洞表态。"
 examples_zh:
   - "文末政策建议只写了建议政府重视，按《管理世界》的要求怎么改？"

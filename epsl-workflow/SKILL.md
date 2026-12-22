@@ -14,7 +14,7 @@ tags:
 examples:
   - Use epsl workflow for this task
   - Help me apply epsl workflow to my current project
-name_zh: "地球与行星科学快报投稿流程"
+name_zh: "《Earth and Planetary Science Letters》投稿流程"
 description_zh: "Earth and Planetary Science Letters 投稿的入口和工作流路由器：根据稿件生命周期阶段以及是否属于 Letters（简洁高意义快报、邀约 Frontiers Paper 或 Comment/Reply）来分派到正确的 epsl-* 子技能；不负责起草内容。"
 examples_zh:
   - "刚开始准备投 EPSL 的稿子，不知道该从哪个步骤开始"

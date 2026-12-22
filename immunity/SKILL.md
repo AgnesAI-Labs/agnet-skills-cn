@@ -13,7 +13,7 @@ tags:
 examples:
   - Use immunity for this task
   - Help me apply immunity to my current project
-name_zh: "《免疫》期刊匹配"
+name_zh: "《Immunity》期刊匹配"
 description_zh: "判断免疫学稿件是否适合投 Cell Press 旗舰刊 Immunity：核对期刊定位、机制性研究的框架与证据门槛、写作体例、官方投稿要求，以及常见的直接拒稿风险。"
 examples_zh:
   - "我的免疫细胞机制研究适合投 Immunity 吗？"

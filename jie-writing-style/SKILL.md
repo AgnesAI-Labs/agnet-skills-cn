@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jie writing style for this task
   - Help me apply jie writing style to my current project
-name_zh: "国际经济学杂志写作规范"
+name_zh: "《Journal of International Economics》写作规范"
 description_zh: "依据 JIE 期刊惯例调整摘要、行文与结构：150 词事实性摘要、1–7 个关键词、理论与实证的平衡，以及面向国际贸易与国际宏观金融两类读者的表述方式。"
 examples_zh:
   - "帮我把 JIE 摘要压到 150 词，并写明核心结果而不是引用文献"

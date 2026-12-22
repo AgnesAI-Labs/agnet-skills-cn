@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mind revision and response for this task
   - Help me apply mind revision and response to my current project
-name_zh: "心灵修改与回复"
+name_zh: "《Mind》修改与回复"
 description_zh: "回应 Mind 的修改再投、鼓励性拒稿或审稿意见，在不削弱原论点的前提下，对专家哲学质疑逐条选择反驳、让步限定或坚持到底，同时保持符合三重匿名要求的稿件。"
 examples_zh:
   - "Mind 给了鼓励重投，帮我写针对每条哲学质疑的回复信"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas workflow for this task
   - Help me apply pnas workflow to my current project
-name_zh: "PNAS 项目流程"
+name_zh: "《Proceedings of the National Academy of Sciences》项目流程"
 description_zh: "PNAS 稿件流程路由器：不替代任何专项技能，而是根据当前阶段（期刊匹配、意义声明、正文写作、投稿检查、审稿回复等）指出下一步该调用哪个 pnas-* 子技能，并把从意义测试到反驳信回复的全流程串起来。"
 examples_zh:
   - "我刚决定投 PNAS，接下来该先做哪一步？"

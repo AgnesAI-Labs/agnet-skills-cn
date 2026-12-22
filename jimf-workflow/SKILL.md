@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jimf workflow for this task
   - Help me apply jimf workflow to my current project
-name_zh: "国际货币与金融杂志项目流程"
+name_zh: "《Journal of International Money and Finance》项目流程"
 description_zh: "JIMF 稿件的流程路由：从选题到回复审稿意见，按稿件当前阶段指出应调用的 jimf-* 子技能，不替代专项技能本身。"
 examples_zh:
   - "JIMF 稿子识别部分做完了，接下来该做稳健性还是先写正文"

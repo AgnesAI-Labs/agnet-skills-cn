@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jeem submission for this task
   - Help me apply jeem submission to my current project
-name_zh: "环境经济学与管理杂志投稿检查"
+name_zh: "《Journal of Environmental Economics and Management》投稿检查"
 description_zh: "经由 Elsevier Editorial Manager 投 JEEM 前的终检：范围与风格初审、约 100 美元（学生 50 美元）投稿费、摘要与篇幅限制、数据可得性声明及各类声明文件。"
 examples_zh:
   - "明天要提交 JEEM，帮我检查投稿费、文件、声明和篇幅要求"

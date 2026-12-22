@@ -17,7 +17,7 @@ tags:
 examples:
   - Use journal of shanghai university of finance and economics for this task
   - Help me apply journal of shanghai university of finance and economics to my current project
-name_zh: "上海财经大学学报期刊匹配"
+name_zh: "《上海财经大学学报（哲学社会科学版）》期刊匹配"
 description_zh: "判断经济、管理、法学与文史哲交叉稿件是否适合《上海财经大学学报（哲学社会科学版）》，区别于上财主办的《财经研究》，并说明其双向匿名审稿、不收审稿费和版面费、个人信息独立成页等投稿前核对事项。"
 examples_zh:
   - "这篇法经济学视角的反垄断稿适合投《上海财经大学学报》吗？"

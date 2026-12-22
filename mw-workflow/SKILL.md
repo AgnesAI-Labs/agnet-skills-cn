@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mw workflow for this task
   - Help me apply mw workflow to my current project
-name_zh: "管理世界投稿流程"
+name_zh: "《管理世界》投稿流程"
 description_zh: "《管理世界》稿件的流程路由：按当前症状或写作阶段指出下一步该用哪个 mw-* 子技能，覆盖选题、文献综述、制度背景、因果识别、机制异质性、图表、政策启示到审稿回复的完整推进顺序。"
 examples_zh:
   - "我手头这份《管理世界》初稿下一步该做什么？帮我判断当前瓶颈"

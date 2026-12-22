@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jru workflow for this task
   - Help me apply jru workflow to my current project
-name_zh: "风险与不确定性杂志项目流程"
-description_zh: "判断《风险与不确定性杂志》（JRU）稿件当前阶段应使用哪个 jru-* 子技能，并给出从选题、理论模型到投稿和审稿回复的顺序。只做路由，不替代各个专门技能。"
+name_zh: "《Journal of Risk and Uncertainty》项目流程"
+description_zh: "判断《Journal of Risk and Uncertainty》（JRU）稿件当前阶段应使用哪个 jru-* 子技能，并给出从选题、理论模型到投稿和审稿回复的顺序。只做路由，不替代各个专门技能。"
 examples_zh:
   - "JRU 稿子模型写完了，下一步该用哪个子技能"
   - "帮我排一下投 JRU 从选题到回复信的完整流程"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcf rebuttal for this task
   - Help me apply jcf rebuttal to my current project
-name_zh: "公司金融杂志审稿回复"
+name_zh: "《Journal of Corporate Finance》审稿回复"
 description_zh: "针对 Journal of Corporate Finance 的返修，起草发给至少两位单匿名审稿人和责任编辑的逐条回复信与修回计划，协调彼此冲突的修改要求，避免过度承诺或夸大结论。"
 examples_zh:
   - "JCF 的返修意见里两个审稿人要求完全不同的检验，帮我起草回复信并列出修回计划"

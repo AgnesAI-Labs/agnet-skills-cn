@@ -14,8 +14,8 @@ tags:
 examples:
   - Use the lancet oncology for this task
   - Help me apply the lancet oncology to my current project
-name_zh: "柳叶刀肿瘤学期刊匹配"
-description_zh: "评估临床肿瘤学稿件是否适合投《柳叶刀肿瘤学》：收录改变实践的癌症临床试验、肿瘤政策、癌症流行病学和与临床管理直接相关的转化研究，评估证据门槛、体例要求与被直接拒稿的风险。"
+name_zh: "《The Lancet Oncology》期刊匹配"
+description_zh: "评估临床肿瘤学稿件是否适合投《The Lancet Oncology》：收录改变实践的癌症临床试验、肿瘤政策、癌症流行病学和与临床管理直接相关的转化研究，评估证据门槛、体例要求与被直接拒稿的风险。"
 examples_zh:
   - "这篇免疫治疗三期试验适合投 The Lancet Oncology 吗"
   - "按《柳叶刀肿瘤学》的标准帮我评估这篇癌症流行病学研究的影响力和格式"

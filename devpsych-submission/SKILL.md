@@ -14,8 +14,8 @@ tags:
 examples:
   - Use devpsych submission for this task
   - Help me apply devpsych submission to my current project
-name_zh: "发展心理学投稿检查"
-description_zh: "通过 Editorial Manager 投递《发展心理学》前的最终预检：核对长度等级、摘要与 Public Significance Statement、APA 第 7 版和 JARS 报告、匿名评审去标识、数据可用性声明以及预注册和数据 DOI，排查发展性主张、格式和透明度三类常见拒稿问题。"
+name_zh: "《Developmental Psychology》投稿检查"
+description_zh: "通过 Editorial Manager 投递《Developmental Psychology》前的最终预检：核对长度等级、摘要与 Public Significance Statement、APA 第 7 版和 JARS 报告、匿名评审去标识、数据可用性声明以及预注册和数据 DOI，排查发展性主张、格式和透明度三类常见拒稿问题。"
 examples_zh:
   - "明天在 Editorial Manager 投 Developmental Psychology，帮我检查长度等级、匿名和 Public Significance Statement"
   - "帮我按 APA 第 7 版和 JARS 检查稿件并确认数据可用性声明和预注册 DOI"

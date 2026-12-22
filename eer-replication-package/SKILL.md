@@ -15,7 +15,7 @@ tags:
 examples:
   - Use eer replication package for this task
   - Help me apply eer replication package to my current project
-name_zh: "欧洲经济评论复现包"
+name_zh: "《European Economic Review》复现包"
 description_zh: "按 Elsevier 强制复现政策为 European Economic Review 稿件整理数据与代码存档：编写 README、整理变量文档和种子，并选择 Mendeley Data、Zenodo 等仓库链接到文章；不运行分析也不写论文。"
 examples_zh:
   - "帮我按 EER 的强制复现政策整理数据和代码包，并写一份 README"

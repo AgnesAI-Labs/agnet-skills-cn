@@ -14,8 +14,8 @@ tags:
 examples:
   - Use ylj writing style for this task
   - Help me apply ylj writing style to my current project
-name_zh: "耶鲁法律杂志写作风格"
-description_zh: "按《耶鲁法律杂志》馆内风格打磨行文：面向通识法律读者，做到清晰自信，由正文承载论证而脚注承担支撑，避免正文被脚注淹没或行文晦涩冗长。"
+name_zh: "《The Yale Law Journal》写作风格"
+description_zh: "按《The Yale Law Journal》馆内风格打磨行文：面向通识法律读者，做到清晰自信，由正文承载论证而脚注承担支撑，避免正文被脚注淹没或行文晦涩冗长。"
 examples_zh:
   - "帮我把这篇耶鲁法律杂志稿子改得更通识易读，别让脚注把论证淹没了"
   - "审稿编辑说我的行文太晦涩，按 YLJ 的馆内风格帮我润色正文"

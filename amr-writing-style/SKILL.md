@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amr writing style for this task
   - Help me apply amr writing style to my current project
-name_zh: "管理学会评论写作规范"
+name_zh: "《Academy of Management Review》写作规范"
 description_zh: "按 AOM 体例和以论证为驱动的行文打磨 AMR 理论稿件的语言与结构，让全文朝贡献推进，避免读起来像文献综述或随笔；应在理论与逻辑定稿之后进行。"
 examples_zh:
   - "我的 AMR 理论稿读起来像文献综述，帮我按 AOM 体例改成论证驱动的写法"

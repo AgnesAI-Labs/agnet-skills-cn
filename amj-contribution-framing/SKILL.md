@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amj contribution framing for this task
   - Help me apply amj contribution framing to my current project
-name_zh: "管理学会期刊贡献凝练"
+name_zh: "《Academy of Management Journal》贡献凝练"
 description_zh: "把 AMJ 论文的研究结果转化为明确的理论贡献，回答「我们学到了什么新理论」并写好讨论部分，区分理论贡献与实践启示，避免讨论只复述发现。"
 examples_zh:
   - "结果都有了但讨论只会重复发现，帮我提炼 AMJ 要的理论贡献陈述"

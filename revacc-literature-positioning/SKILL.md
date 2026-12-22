@@ -15,8 +15,8 @@ tags:
 examples:
   - Use revacc literature positioning for this task
   - Help me apply revacc literature positioning to my current project
-name_zh: "RAST 会计研究评论文献定位"
-description_zh: "帮《会计研究评论》（RAST）稿件融入具体会计学对话而非“找空白”：明确信息披露、盈余或估值等议题下定义前沿的两三篇文献，并说明本刊的边际贡献。适合被审稿人质疑“与已有结果相比新在哪”时使用。"
+name_zh: "《Review of Accounting Studies》文献定位"
+description_zh: "帮《Review of Accounting Studies》（RAST）稿件融入具体会计学对话而非“找空白”：明确信息披露、盈余或估值等议题下定义前沿的两三篇文献，并说明本刊的边际贡献。适合被审稿人质疑“与已有结果相比新在哪”时使用。"
 examples_zh:
   - "审稿人说我的 RAST 稿子只是在找空白，帮我接入信息披露与估值的具体对话"
   - "我的稿子和经典盈余管理结果很像，怎么在文献定位上拉开区别？"

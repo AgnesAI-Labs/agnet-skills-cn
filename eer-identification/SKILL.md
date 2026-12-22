@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eer identification for this task
   - Help me apply eer identification to my current project
-name_zh: "欧洲经济评论识别策略"
+name_zh: "《European Economic Review》识别策略"
 description_zh: "当因果识别是 European Economic Review 稿件的瓶颈时，针对 DiD/事件研究、IV、RDD 或实验设计，按 EER 面向一般读者的可信度标准做压力测试，检查现代估计量与诚实推断；不构建理论模型或稳健性组合。"
 examples_zh:
   - "帮我按 EER 的标准审查这篇交叠 DID 的识别策略，看估计量会不会被挑"

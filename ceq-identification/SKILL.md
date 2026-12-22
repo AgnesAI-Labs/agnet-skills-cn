@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ceq identification for this task
   - Help me apply ceq identification to my current project
-name_zh: "经济学季刊识别策略"
+name_zh: "《经济学(季刊)》识别策略"
 description_zh: "当识别策略成为《经济学(季刊)》投稿瓶颈时，在可信参数的结构模型与干净的准实验（DID、IV、RDD、事件研究）之间做选择，要求明确写出每条识别假设并逐条辩护，在画图表前先做压力测试。"
 examples_zh:
   - "《经济学(季刊)》的审稿人质疑我的识别假设，帮我逐条辩护"

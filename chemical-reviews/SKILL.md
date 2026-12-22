@@ -14,7 +14,7 @@ tags:
 examples:
   - Use chemical reviews for this task
   - Help me apply chemical reviews to my current project
-name_zh: "化学评论期刊定位"
+name_zh: "《Chemical Reviews》期刊定位"
 description_zh: "判断化学综述稿件是否适合 ACS 旗下的 Chemical Reviews：解读该刊对权威大综述的定位、框架、行文体例和投稿复核要求，并提醒该刊多为约稿、未经邀请的原始数据论文会被直接拒稿。"
 examples_zh:
   - "我自荐写一篇 Chemical Reviews 综述，哪些情况和要求需要先知道？"

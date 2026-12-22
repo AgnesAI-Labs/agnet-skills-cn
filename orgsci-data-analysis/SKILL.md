@@ -15,7 +15,7 @@ tags:
 examples:
   - Use orgsci data analysis for this task
   - Help me apply orgsci data analysis to my current project
-name_zh: "组织科学数据分析"
+name_zh: "《Organization Science》数据分析"
 description_zh: "指导 Organization Science 稿件的分析执行与报告：质性研究用数据结构和审计轨迹建立可信度，定量与多层数据选择匹配设计的估计量，模拟与形式模型保持透明，在无法做因果识别时给出机制支撑的推断。只负责分析和报告，不设计研究或框定贡献。"
 examples_zh:
   - "审稿人说我的分析不足以支撑推断，按 Organization Science 的标准该怎么补强弱项？"

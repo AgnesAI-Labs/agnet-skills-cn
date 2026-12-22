@@ -15,8 +15,8 @@ tags:
 examples:
   - Use philosophy and public affairs for this task
   - Help me apply philosophy and public affairs to my current project
-name_zh: "哲学与公共事务期刊匹配"
-description_zh: "判断涉及公共关切的哲学或政治道德哲学稿件是否适合投《哲学与公共事务》（Philosophy & Public Affairs）：检查论证是否严谨且具公共意义、是否充分参与对立观点、是否遵循社内体例与双盲规范并评估直接拒稿风险。"
+name_zh: "《Philosophy & Public Affairs》期刊匹配"
+description_zh: "判断涉及公共关切的哲学或政治道德哲学稿件是否适合投《Philosophy & Public Affairs》：检查论证是否严谨且具公共意义、是否充分参与对立观点、是否遵循社内体例与双盲规范并评估直接拒稿风险。"
 examples_zh:
   - "我的论文讨论移民正义，适不适合投 Philosophy & Public Affairs"
   - "帮我按 Philosophy & Public Affairs 的标准检查论证是否足够严谨、是否回应了对立观点"

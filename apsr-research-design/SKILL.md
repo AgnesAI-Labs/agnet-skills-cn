@@ -15,8 +15,8 @@ tags:
 examples:
   - Use apsr research design for this task
   - Help me apply apsr research design to my current project
-name_zh: "美国政治学评论研究设计"
-description_zh: "为《美国政治学评论》稿件辩护研究设计：定量因果识别、案例选择与过程追踪、实验与问卷实验设计以及形式模型与实证的对接，按各方法传统自身的标准回应审稿人对因果、个案选择或外部效度的质疑。"
+name_zh: "《American Political Science Review》研究设计"
+description_zh: "为《American Political Science Review》稿件辩护研究设计：定量因果识别、案例选择与过程追踪、实验与问卷实验设计以及形式模型与实证的对接，按各方法传统自身的标准回应审稿人对因果、个案选择或外部效度的质疑。"
 examples_zh:
   - "审稿人质疑我的 DID 设计识别不成立，帮我把平行趋势和估计量选择论证清楚"
   - "APSR 的案例研究稿子，怎么论证案例选择和过程追踪能支撑因果推断？"

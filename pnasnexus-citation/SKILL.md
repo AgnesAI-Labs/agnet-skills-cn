@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnasnexus citation for this task
   - Help me apply pnasnexus citation to my current project
-name_zh: "PNAS Nexus 引用格式"
+name_zh: "《PNAS Nexus》引用格式"
 description_zh: "整理 PNAS Nexus 的参考文献：投稿阶段接受任意可读体例，重点是内部一致、条目完整、文内引用可解析，以及数据集和软件用 [dataset] 标签；同时为后续 CSE 期刊体例转换做好准备。"
 examples_zh:
   - "PNAS Nexus 投稿对参考文献格式到底有没有硬性要求？帮我检查一致性"

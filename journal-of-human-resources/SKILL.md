@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of human resources for this task
   - Help me apply journal of human resources to my current project
-name_zh: "JHR 人力资源期刊匹配"
+name_zh: "《Journal of Human Resources》期刊匹配"
 description_zh: "判断劳动、教育、健康、福利等应用微观经济稿件是否适合 Journal of Human Resources，该刊偏重微观数据与可信的政策相关识别，帮助梳理问题价值、因果设计、写作风格与投稿前需要完成的核查。"
 examples_zh:
   - "这篇教育干预对就业影响的稿子能投 Journal of Human Resources 吗？"

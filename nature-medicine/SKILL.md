@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature medicine for this task
   - Help me apply nature medicine to my current project
-name_zh: "《自然·医学》期刊匹配"
+name_zh: "《Nature Medicine》期刊匹配"
 description_zh: "转化或临床医学稿件与 Nature Medicine 的匹配度：要求从生物机制到临床应用有直接的人类疾病相关性，需兼具生物学深度与临床可信度，并按转化研究、生物标志物、临床试验或计算医学定位。"
 examples_zh:
   - "我的临床回顾性研究缺机制证据，投 Nature Medicine 行不行？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jwe fit positioning for this task
   - Help me apply jwe fit positioning to my current project
-name_zh: "世界经济匹配与定位"
+name_zh: "《世界经济》匹配与定位"
 description_zh: "判断稿件的国际或开放经济维度是否真正撑得起《世界经济》，还是实为国内论文应改投《金融研究》《中国工业经济》或《经济研究》；核心检验是去掉开放或外部维度后文章是否还成立。适合动笔前先做。"
 examples_zh:
   - "帮我把开放维度拿掉后，这篇稿子还成立吗？适不适合投《世界经济》"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use asq rebuttal for this task
   - Help me apply asq rebuttal to my current project
-name_zh: "行政科学季刊审稿回复"
+name_zh: "《Administrative Science Quarterly》审稿回复"
 description_zh: "在完成 Administrative Science Quarterly 返修后，帮助组织逐条回应审稿人与编辑的 R&R 回复信，协调审稿人分歧并展示修改如何促进理论成熟，不代替实际改稿。"
 examples_zh:
   - "ASQ R&R 回来了，审稿人意见有冲突，帮我起草逐条回复信"

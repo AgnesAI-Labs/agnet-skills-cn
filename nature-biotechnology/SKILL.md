@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature biotechnology for this task
   - Help me apply nature biotechnology to my current project
-name_zh: "《自然·生物技术》期刊匹配"
+name_zh: "《Nature Biotechnology》期刊匹配"
 description_zh: "生物技术或使能方法稿件能否投 Nature Biotechnology？该刊看重技术在治疗、诊断、农业或生物制造等应用领域的广泛影响和规模化采用，区别于只强调方法学通用进展的 Nature Methods。"
 examples_zh:
   - "我的 CRISPR 递送平台投 Nature Biotechnology 还是 Nature Methods？"

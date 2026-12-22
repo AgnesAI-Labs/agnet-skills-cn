@@ -14,7 +14,7 @@ tags:
 examples:
   - Use science robotics for this task
   - Help me apply science robotics to my current project
-name_zh: "《科学·机器人学》选题定位"
+name_zh: "《Science Robotics》选题定位"
 description_zh: "面向 AAAS 旗下 Science Robotics 的选刊与定位，考察机器人研究是否在真实或挑战性环境中展现能力突破并具备广泛科学或社会意义，梳理方法证据门槛、写作体例与直接拒稿风险。"
 examples_zh:
   - "这个机械臂论文只有仿真结果，投 Science Robotics 够格吗？"

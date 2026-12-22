@@ -15,7 +15,7 @@ tags:
 examples:
   - Use soil biology and biochemistry for this task
   - Help me apply soil biology and biochemistry to my current project
-name_zh: "土壤生物学与生物化学期刊匹配"
+name_zh: "《Soil Biology & Biochemistry》期刊匹配"
 description_zh: "核对土壤科学稿件是否适合 Elsevier 的 Soil Biology & Biochemistry：该刊要求土壤生物与生化过程的机制性理解，如有机质动态、微生物生态、养分循环、土壤碳与胞外酶，不接受只有群落描述或农艺结果而无过程机制的调查。"
 examples_zh:
   - "我的土壤微生物群落调查适不适合投 Soil Biology & Biochemistry"

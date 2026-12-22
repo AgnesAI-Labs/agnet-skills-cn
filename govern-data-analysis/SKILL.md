@@ -15,7 +15,7 @@ tags:
 examples:
   - Use govern data analysis for this task
   - Help me apply govern data analysis to my current project
-name_zh: "Governance 数据分析"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》数据分析"
 description_zh: "为《Governance》政治学与公共行政稿件执行并规范分析报告，覆及跨国推断、聚类与不确定性、稳健性检验、多方法三角验证、治理指数的测量效度、小样本比较和未观测混杂敏感性；只指导分析规范，不编造结果。"
 examples_zh:
   - "我的 Governance 稿子用的是 18 国面板数据，聚类标准误和稳健性检验怎么报告才过关？"

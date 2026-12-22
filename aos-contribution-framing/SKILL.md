@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aos contribution framing for this task
   - Help me apply aos contribution framing to my current project
-name_zh: "会计组织与社会贡献凝练"
-description_zh: "阐明《会计、组织与社会》(AOS) 论文的贡献，把发现转化为能改变学界对会计的社会、组织、行为或制度运作理解的论断，避免只写「来自某情境的首个证据」或「扩展了某文献」。"
+name_zh: "《Accounting, Organizations and Society》贡献凝练"
+description_zh: "阐明《Accounting, Organizations and Society》(AOS) 论文的贡献，把发现转化为能改变学界对会计的社会、组织、行为或制度运作理解的论断，避免只写「来自某情境的首个证据」或「扩展了某文献」。"
 examples_zh:
   - "我的 AOS 论文讨论部分只是复述发现，帮我提炼出改变学界理解的贡献"
   - "审稿人问这篇文章除了案例还贡献了什么，帮我重写贡献段"

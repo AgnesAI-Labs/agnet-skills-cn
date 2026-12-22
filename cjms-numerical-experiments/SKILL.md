@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjms numerical experiments for this task
   - Help me apply cjms numerical experiments to my current project
-name_zh: "中国管理科学数值实验"
+name_zh: "《中国管理科学》数值实验"
 description_zh: "为《中国管理科学》稿件设计数值实验与算例：参数标定须来自真实场景、已发表文献或制度事实，构建覆盖有效性、敏感性、边界和情境还原的实验矩阵，报告随机种子和重复次数，并从现象写到机制与管理含义。"
 examples_zh:
   - "审稿人说我的数值实验单薄，帮我设计覆盖敏感性、边界和情境还原的实验矩阵"

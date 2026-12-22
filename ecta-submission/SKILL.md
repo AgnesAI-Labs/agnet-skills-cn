@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecta submission for this task
   - Help me apply ecta submission to my current project
-name_zh: "计量经济学投稿检查"
+name_zh: "《Econometrica》投稿检查"
 description_zh: "通过 Editorial Express 向 Econometrica 投稿前的最终检查：正文 45 页上限与补充材料划分、匿名、参考文献、Econometric Society 会员投稿费，以及数据和代码可获取政策合规。"
 examples_zh:
   - "明天要交 Econometrica 了，帮我核对 Editorial Express 需要的文件、45 页上限和匿名信息"

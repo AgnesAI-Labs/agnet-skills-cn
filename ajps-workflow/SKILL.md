@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ajps workflow for this task
   - Help me apply ajps workflow to my current project
-name_zh: "美国政治学杂志投稿流程"
+name_zh: "《American Journal of Political Science》投稿流程"
 description_zh: "AJPS 投稿的总入口与导航，按论文所处阶段和投稿类型（Article、Research Note、Correspondence）路由到对应的选题、理论、设计、写作或投稿检查子技能，并提醒尽早按第三方复现核验的要求准备代码与材料。"
 examples_zh:
   - "我刚决定把这篇论文投 AJPS，现在该从哪一步开始准备"

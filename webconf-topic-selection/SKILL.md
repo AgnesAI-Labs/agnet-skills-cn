@@ -15,7 +15,7 @@ tags:
 examples:
   - Use webconf topic selection for this task
   - Help me apply webconf topic selection to my current project
-name_zh: "WWW 会议选题定位"
+name_zh: "WWW 选题定位"
 description_zh: "判断项目是否具有 Web 原生价值、该投十个研究 track 中的哪一个、短文或 Web4Good 赛道是否更合适，以及何时应改投 WSDM、SIGIR、CIKM、KDD、ICWSM、WebSci 或机器学习顶会。"
 examples_zh:
   - "帮我判断这个推荐系统项目是不是够 Web 原生，值不值得投 WWW，还是改投 WSDM 或 SIGIR"

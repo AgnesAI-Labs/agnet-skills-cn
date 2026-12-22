@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cps theory building for this task
   - Help me apply cps theory building to my current project
-name_zh: "比较政治研究理论构建"
+name_zh: "《Comparative Political Studies》理论构建"
 description_zh: "为 CPS 稿件构建可迁移、可检验的比较政治理论，把机制、适用边界和可观察含义写清，能预测跨案例差异及机制何时失效，适用于把比较谜题转化为理论的阶段。"
 examples_zh:
   - "帮我把这个比较政治谜题提炼成带边界条件的机制理论"

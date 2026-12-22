@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jae data analysis for this task
   - Help me apply jae data analysis to my current project
-name_zh: "《会计与经济学杂志》数据分析"
-description_zh: "面向《会计与经济学杂志》（JAE）大样本资本市场、契约与披露研究，搭建档案样本、选择固定效应与聚类标准误、执行识别设计并完成稳健性检验与实证结果报告；不负责研究设计或贡献表述。"
+name_zh: "《Journal of Accounting and Economics》数据分析"
+description_zh: "面向《Journal of Accounting and Economics》（JAE）大样本资本市场、契约与披露研究，搭建档案样本、选择固定效应与聚类标准误、执行识别设计并完成稳健性检验与实证结果报告；不负责研究设计或贡献表述。"
 examples_zh:
   - "帮我按 JAE 规范搭建这个会计档案样本，并说明固定效应和聚类标准误怎么设"
   - "审稿人质疑标准误低估和样本选择偏差，帮我补做 JAE 要求的稳健性检验"

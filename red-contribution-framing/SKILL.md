@@ -15,8 +15,8 @@ tags:
 examples:
   - Use red contribution framing for this task
   - Help me apply red contribution framing to my current project
-name_zh: "RED 经济动态评论贡献凝练"
-description_zh: "帮助《经济动态评论》（RED）稿件提炼边际贡献：把研究说成 SED 读者看重的定量或动态推进——新机制、新方法、新定量结果或约束模型的证据，并让摘要和引言围绕这一点组织。适合已有结果但说不清“新在哪里”时使用。"
+name_zh: "《Review of Economic Dynamics》贡献凝练"
+description_zh: "帮助《Review of Economic Dynamics》（RED）稿件提炼边际贡献：把研究说成 SED 读者看重的定量或动态推进——新机制、新方法、新定量结果或约束模型的证据，并让摘要和引言围绕这一点组织。适合已有结果但说不清“新在哪里”时使用。"
 examples_zh:
   - "我的 RED 稿子结果都有，但说不清一句话的贡献，帮我提炼边际推进"
   - "审稿人说看不出新机制在哪里，帮我围绕动态机制重写摘要和引言贡献段"

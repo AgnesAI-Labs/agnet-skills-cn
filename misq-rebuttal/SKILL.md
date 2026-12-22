@@ -14,7 +14,7 @@ tags:
 examples:
   - Use misq rebuttal for this task
   - Help me apply misq rebuttal to my current project
-name_zh: "MISQ 审稿回复"
+name_zh: "《MIS Quarterly》审稿回复"
 description_zh: "收到 MISQ 修改决定后先规划修订、再起草逐条回复信：以高级编辑信中的优先级为纲，回应行为、设计科学、经济学和质性研究各自的严谨性关切（识别、效度与共同方法偏差、产物评估、可信度），更新透明度材料并守住页数限制。"
 examples_zh:
   - "MISQ 给了 major revision，帮我按高级编辑的意见排出修改优先顺序并写逐条回复"

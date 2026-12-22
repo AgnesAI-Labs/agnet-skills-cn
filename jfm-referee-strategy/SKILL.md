@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfm referee strategy for this task
   - Help me apply jfm referee strategy to my current project
-name_zh: "JFM 金融市场杂志审稿人策略"
-description_zh: "投稿前以微观结构审稿人的视角给《金融市场杂志》（JFM）稿件做预演，或在收到报告后分诊哪些意见致命、哪些可修、哪些该回推，并估算这些要求是否在 R&R 可达范围内。"
+name_zh: "《Journal of Financial Markets》审稿人策略"
+description_zh: "投稿前以微观结构审稿人的视角给《Journal of Financial Markets》（JFM）稿件做预演，或在收到报告后分诊哪些意见致命、哪些可修、哪些该回推，并估算这些要求是否在 R&R 可达范围内。"
 examples_zh:
   - "投稿前帮我模拟 JFM 审稿人会怎么攻击我的流动性测量"
   - "这份 JFM 审稿报告里哪几条是致命的，哪些可以争辩？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use journal of banking and finance for this task
   - Help me apply journal of banking and finance to my current project
-name_zh: "《银行与金融杂志》期刊匹配"
-description_zh: "《银行与金融杂志》（JBF，Elsevier）覆盖银行风险与监管、信贷、市场、资产定价、公司金融和国际金融等广泛领域，属于看重扎实执行的应用研究的宽口径领域刊；这个技能评估应用银行与金融稿件是否契合，以及如何把定位调整到该刊层级。"
+name_zh: "《Journal of Banking & Finance》期刊匹配"
+description_zh: "《Journal of Banking & Finance》（JBF，Elsevier）覆盖银行风险与监管、信贷、市场、资产定价、公司金融和国际金融等广泛领域，属于看重扎实执行的应用研究的宽口径领域刊；这个技能评估应用银行与金融稿件是否契合，以及如何把定位调整到该刊层级。"
 examples_zh:
   - "我这篇银行监管与信贷的实证论文投 JBF 合适吗？帮我评估期刊层级和匹配"
   - "帮我把这篇应用金融研究按 Journal of Banking and Finance 的定位调整引言和贡献陈述"

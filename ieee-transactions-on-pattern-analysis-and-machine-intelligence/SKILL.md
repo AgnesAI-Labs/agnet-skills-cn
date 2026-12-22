@@ -18,7 +18,7 @@ tags:
 examples:
   - Use ieee transactions on pattern analysis and machine intelligence for this task
   - Help me apply ieee transactions on pattern analysis and machine intelligence to my current project
-name_zh: "IEEE TPAMI 期刊匹配"
+name_zh: "《IEEE Transactions on Pattern Analysis and Machine Intelligence》期刊匹配"
 description_zh: "评估计算机视觉、模式识别或机器学习论文是否适合投 IEEE 模式分析与机器智能汇刊（TPAMI），强调期刊应有的完整性和档案级深度，而非会议论文式的快节奏初步结果。"
 examples_zh:
   - "我的视觉 Transformer 论文投 TPAMI 合适还是 ICML？"

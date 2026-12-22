@@ -14,7 +14,7 @@ tags:
 examples:
   - Use humrel rebuttal for this task
   - Help me apply humrel rebuttal to my current project
-name_zh: "Human Relations 审稿回复"
+name_zh: "《Human Relations》审稿回复"
 description_zh: "在完成 Human Relations 稿件的修订后，起草给编辑和审稿人的逐条回复信，应对该刊发展性、理论优先文化下的意见分歧，把修订写成有实质的回应；不代做稿件修改本身。"
 examples_zh:
   - "Human Relations 给了 R&R，两位审稿人意见打架，帮我给编辑写逐条回复信"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jde identification strategy for this task
   - Help me apply jde identification strategy to my current project
-name_zh: "JDE 识别策略"
+name_zh: "《Journal of Development Economics》识别策略"
 description_zh: "当因果识别成为投 Journal of Development Economics 的瓶颈时，针对中低收入情境下的 RCT 与田野实验、DID、IV、RDD 等设计，按发展经济学实证规范做压力测试，在制表前把识别问题处理干净。"
 examples_zh:
   - "我的 DID 用了交错时间的双向固定效应，按 Journal of Development Economics 的要求该怎么换现代估计量？"

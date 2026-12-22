@@ -14,8 +14,8 @@ tags:
 examples:
   - Use wber writing style for this task
   - Help me apply wber writing style to my current project
-name_zh: "世界银行经济评论写作风格"
-description_zh: "打磨《世界银行经济评论》（WBER）稿件的摘要、引言和从估计结果到发展政策启示的过渡，让写作同时说服经济学家与政策制定者，把埋在文中的发展政策贡献讲清楚；不负责跑分析或做图表。"
+name_zh: "《The World Bank Economic Review》写作风格"
+description_zh: "打磨《The World Bank Economic Review》（WBER）稿件的摘要、引言和从估计结果到发展政策启示的过渡，让写作同时说服经济学家与政策制定者，把埋在文中的发展政策贡献讲清楚；不负责跑分析或做图表。"
 examples_zh:
   - "帮我把这篇 WBER 投稿的摘要改成先给结果、再点明政策含义"
   - "引言写了三页才讲到研究问题，按 WBER 面向政策读者的口吻帮我重写"

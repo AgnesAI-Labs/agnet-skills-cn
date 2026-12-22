@@ -16,7 +16,7 @@ tags:
 examples:
   - Use annual review of plant biology for this task
   - Help me apply annual review of plant biology to my current project
-name_zh: "植物生物学年评匹配"
+name_zh: "《Annual Review of Plant Biology》匹配"
 description_zh: "植物生物学综述提案是否适合只发邀稿的 Annual Review of Plant Biology？技能考查权威综合与平衡性的门槛、证据与平衡预期、体例、官方投稿复核及桌拒判断。"
 examples_zh:
   - "我想综述植物逆境信号转导，Annual Review of Plant Biology 该怎么投提案"

@@ -13,7 +13,7 @@ tags:
 examples:
   - Use pnas writing for this task
   - Help me apply pnas writing to my current project
-name_zh: "PNAS 写作规范"
+name_zh: "《Proceedings of the National Academy of Sciences》写作规范"
 description_zh: "组织 PNAS 正文结构并守住篇幅：按标题、意义声明、摘要、引言、结果、讨论、正文内 Materials and Methods 和参考文献的固定顺序排稿，选好学科分类（生物/物理/社会）与关键词。"
 examples_zh:
   - "帮我按 PNAS 的顺序检查正文，Methods 该不该留在正文里？"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use revacc methods for this task
   - Help me apply revacc methods to my current project
-name_zh: "RAST 会计研究评论研究设计"
-description_zh: "当《会计研究评论》（RAST）稿件的研究设计与识别成为瓶颈时，帮助选择合适的设定、冲击和识别策略来估计会计效应（如信息披露、准则采纳、审计或税务制度），或为分析模型确定原始假设、时序与均衡概念。只做设计，不跑估计。"
+name_zh: "《Review of Accounting Studies》研究设计"
+description_zh: "当《Review of Accounting Studies》（RAST）稿件的研究设计与识别成为瓶颈时，帮助选择合适的设定、冲击和识别策略来估计会计效应（如信息披露、准则采纳、审计或税务制度），或为分析模型确定原始假设、时序与均衡概念。只做设计，不跑估计。"
 examples_zh:
   - "我的 RAST 信息披露研究处理是内生的，帮我设计一个可信的识别策略"
   - "分析模型的原型和均衡概念怎么定？帮我按 RAST 的分析建模要求处理"

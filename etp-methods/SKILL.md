@@ -14,7 +14,7 @@ tags:
 examples:
   - Use etp methods for this task
   - Help me apply etp methods to my current project
-name_zh: "创业理论与实践研究设计"
+name_zh: "《Entrepreneurship Theory and Practice》研究设计"
 description_zh: "选择并辩护 ETP 稿件的研究方法：让设计匹配创业过程问题，处理创业进入的选择效应、生存者偏差、抽样框不清等新创企业特有难题，并权衡定性归纳、实验、档案面板或混合方法。"
 examples_zh:
   - "我的理论讲的是创业过程，但设计是横截面问卷，怎么调整或辩护？"

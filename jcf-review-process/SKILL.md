@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcf review process for this task
   - Help me apply jcf review process to my current project
-name_zh: "公司金融杂志审稿流程"
+name_zh: "《Journal of Corporate Finance》审稿流程"
 description_zh: "说明 Journal of Corporate Finance 的审稿安排：单匿名评审、至少两位审稿人、编辑部主动执行的桌拒政策、决定信如何解读以及 Elsevier 要求的各项声明，用来校准投稿预期与时间规划。"
 examples_zh:
   - "投 Journal of Corporate Finance 是单盲还是双盲？一般几个审稿人、要多久？"

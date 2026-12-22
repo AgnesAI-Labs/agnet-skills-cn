@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature genetics for this task
   - Help me apply nature genetics to my current project
-name_zh: "《自然·遗传学》期刊匹配"
+name_zh: "《Nature Genetics》期刊匹配"
 description_zh: "遗传学或基因组学稿件与 Nature Genetics 的匹配度：GWAS、全基因组测序和多祖源分析要求规模大且解读严谨，功能基因组研究需把统计关联推进到机制认识，并检查体例与初筛风险。"
 examples_zh:
   - "我这篇 GWAS 样本量一般但功能验证很扎实，够投 Nature Genetics 吗？"

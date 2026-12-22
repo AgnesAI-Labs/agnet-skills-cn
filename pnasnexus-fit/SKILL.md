@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnasnexus fit for this task
   - Help me apply pnasnexus fit to my current project
-name_zh: "PNAS Nexus 期刊匹配"
+name_zh: "《PNAS Nexus》期刊匹配"
 description_zh: "在动笔前先做匹配度检验：判断结果是否够得上 PNAS Nexus 的高质量、广泛意义和跨学科要求（生物医学、物理工程、社会科学），并在 PNAS Nexus、旗舰 PNAS 与领域期刊之间做现实取舍，包括从 PNAS 转投的路径。"
 examples_zh:
   - "PNAS 把我们拒了，要不要接受转投 PNAS Nexus？帮我评估一下"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jams contribution framing for this task
   - Help me apply jams contribution framing to my current project
-name_zh: "《营销科学学会会刊》贡献凝练"
-description_zh: "为《营销科学学会会刊》（JAMS）稿件明确贡献，同时满足理论贡献与管理启示的双重要求，并回应增量研究的质疑；不负责数据分析或文字润色。"
+name_zh: "《Journal of the Academy of Marketing Science》贡献凝练"
+description_zh: "为《Journal of the Academy of Marketing Science》（JAMS）稿件明确贡献，同时满足理论贡献与管理启示的双重要求，并回应增量研究的质疑；不负责数据分析或文字润色。"
 examples_zh:
   - "审稿人说我的 JAMS 论文只是新情境复制，帮我补出理论和管理两方面的贡献"
   - "我的 JAMS 讨论部分管理启示太空泛，帮我写出具体能改变经理决策的贡献"

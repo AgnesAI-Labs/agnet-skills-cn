@@ -15,7 +15,7 @@ tags:
 examples:
   - Use china sport science for this task
   - Help me apply china sport science to my current project
-name_zh: "体育科学期刊定位"
+name_zh: "《体育科学》期刊定位"
 description_zh: "判断体育与运动科学稿件是否适合《体育科学》：该刊是中国体育科学学会主办、国内体育学第一刊，横跨运动人体科学、体育人文社会学、运动训练与竞技体育、学校体育和民族传统体育，要求真实的体育科学问题与学科相称的严谨性。"
 examples_zh:
   - "这篇运动生理干预研究够不够《体育科学》的学术分量？"

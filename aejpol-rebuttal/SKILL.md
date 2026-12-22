@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aejpol rebuttal for this task
   - Help me apply aejpol rebuttal to my current project
-name_zh: "AEJ 经济政策审稿回复"
-description_zh: "收到《美国经济杂志：经济政策》（AEJ: Economic Policy）的 R&R 或拒后重投决定后，制定回复策略与修改计划：以编辑关注点排序、逐条回应审稿人，并把因果可信度、福利解读与稳健性放在答复核心位置。"
+name_zh: "《American Economic Journal: Economic Policy》审稿回复"
+description_zh: "收到《American Economic Journal: Economic Policy》（AEJ: Economic Policy）的 R&R 或拒后重投决定后，制定回复策略与修改计划：以编辑关注点排序、逐条回应审稿人，并把因果可信度、福利解读与稳健性放在答复核心位置。"
 examples_zh:
   - "AEJ Policy 给了 R&R，帮我把两位审稿人的意见整理成修改计划和回复信"
   - "编辑和审稿人关注点不一致，回复信该怎么排优先级？"

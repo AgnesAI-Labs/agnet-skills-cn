@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jep narrative arc for this task
   - Help me apply jep narrative arc to my current project
-name_zh: "经济展望杂志叙事结构"
-description_zh: "把《经济展望杂志》文章结构成面向普通经济学读者的故事论证，而不是文献综述：从钩子、张力到综合与要点，建立贯穿全文的论证主线。"
+name_zh: "《Journal of Economic Perspectives》叙事结构"
+description_zh: "把《Journal of Economic Perspectives》文章结构成面向普通经济学读者的故事论证，而不是文献综述：从钩子、张力到综合与要点，建立贯穿全文的论证主线。"
 examples_zh:
   - "我的 JEP 草稿按章节罗列文献，帮我改成有钩子和主线的叙事"
   - "读者读完说不清这篇文章的论点，帮我重新设计 JEP 文章的结构"

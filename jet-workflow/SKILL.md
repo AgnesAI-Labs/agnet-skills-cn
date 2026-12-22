@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jet workflow for this task
   - Help me apply jet workflow to my current project
-name_zh: "经济理论杂志项目流程"
-description_zh: "《经济理论杂志》定理—证明生命周期的路由，从理论优先的范围检查、假设论证、写作到 Editorial Manager 投稿与单盲修改重投，判断下一步用哪个 jet 子技能。"
+name_zh: "《Journal of Economic Theory》项目流程"
+description_zh: "《Journal of Economic Theory》定理—证明生命周期的路由，从理论优先的范围检查、假设论证、写作到 Editorial Manager 投稿与单盲修改重投，判断下一步用哪个 jet 子技能。"
 examples_zh:
   - "我想把理论论文投 JET，帮我梳理整个投稿流程该用哪些技能"
   - "JET 稿件做到提出定理这步，接下来该检查范围还是打磨证明"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use revedres topic selection for this task
   - Help me apply revedres topic selection to my current project
-name_zh: "RER 教育研究评论选题定位"
-description_zh: "判断一个教育综述选题是否值得写、够不够《教育研究评论》（RER）的规模，用四项契合测试筛查主题并凝练贡献，也帮助区分 AERJ 等同类期刊。"
+name_zh: "《Review of Educational Research》选题定位"
+description_zh: "判断一个教育综述选题是否值得写、够不够《Review of Educational Research》（RER）的规模，用四项契合测试筛查主题并凝练贡献，也帮助区分 AERJ 等同类期刊。"
 examples_zh:
   - "这个教育主题适不适合做 RER 综述，帮我过一遍四项契合测试"
   - "我这个文献综述题目是不是太窄了，RER 会不会觉得不值得写？"

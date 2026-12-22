@@ -16,8 +16,8 @@ tags:
 examples:
   - Use joap open science and transparency for this task
   - Help me apply joap open science and transparency to my current project
-name_zh: "应用心理学杂志开放科学透明"
-description_zh: "满足《应用心理学杂志》（JAP）的开放科学要求：按 TOP 框架公开数据、材料和代码并提供持久标识符，撰写数据透明度/数据可用性声明，说明预注册情况，把透明度纳入投稿评估。"
+name_zh: "《Journal of Applied Psychology》开放科学透明"
+description_zh: "满足《Journal of Applied Psychology》（JAP）的开放科学要求：按 TOP 框架公开数据、材料和代码并提供持久标识符，撰写数据透明度/数据可用性声明，说明预注册情况，把透明度纳入投稿评估。"
 examples_zh:
   - "JAP 要求 TOP 框架，帮我把数据、材料和代码的持久标识符与可用性声明准备好"
   - "我的元分析投 JAP，预注册和透明度声明该怎么写才符合要求？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use finman literature positioning for this task
   - Help me apply finman literature positioning to my current project
-name_zh: "财务管理文献定位"
+name_zh: "《Financial Management》文献定位"
 description_zh: "厘清 Financial Management 稿件相对已发表金融前沿的边际贡献与邻近文献边界，避免贡献含混、夸大或与专门领域论文难以区分，适合打磨引言中的贡献陈述与选刊论证。"
 examples_zh:
   - "审稿人说我的论文和 JCF 上那篇太像，帮我重新界定投 Financial Management 的贡献"

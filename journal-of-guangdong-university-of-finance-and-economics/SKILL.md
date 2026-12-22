@@ -17,7 +17,7 @@ tags:
 examples:
   - Use journal of guangdong university of finance and economics for this task
   - Help me apply journal of guangdong university of finance and economics to my current project
-name_zh: "广东财经大学学报期刊匹配"
+name_zh: "《广东财经大学学报》期刊匹配"
 description_zh: "判断经管法中文稿件是否适合《广东财经大学学报》，梳理其经济理论与探索、金融与资本市场、公司财务与会计等八个栏目，突出法经济学与粤港澳大湾区、粤商特色，并说明免费政策、写作体例和拒稿风险。"
 examples_zh:
   - "这篇粤港澳大湾区产业协同的稿子适合投《广东财经大学学报》吗？"

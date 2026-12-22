@@ -14,8 +14,8 @@ tags:
 examples:
   - Use revacc writing style for this task
   - Help me apply revacc writing style to my current project
-name_zh: "RAST 会计研究评论写作风格"
-description_zh: "打磨《会计研究评论》（RAST）稿件的英文表达：摘要和引言要开门见山给出贡献与会计含义，正文摆脱被动语态和术语堆砌，贴合该刊快节奏首轮评审的文体。"
+name_zh: "《Review of Accounting Studies》写作风格"
+description_zh: "打磨《Review of Accounting Studies》（RAST）稿件的英文表达：摘要和引言要开门见山给出贡献与会计含义，正文摆脱被动语态和术语堆砌，贴合该刊快节奏首轮评审的文体。"
 examples_zh:
   - "帮我改一下 RAST 摘要和引言，让贡献一眼能看出来"
   - "这篇分析型论文公式太多，读不出直觉，按 RAST 的文风重写"

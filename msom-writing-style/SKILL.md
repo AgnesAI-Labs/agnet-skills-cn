@@ -14,7 +14,7 @@ tags:
 examples:
   - Use msom writing style for this task
   - Help me apply msom writing style to my current project
-name_zh: "M&SOM 写作规范"
+name_zh: "《Manufacturing & Service Operations Management》写作规范"
 description_zh: "打磨投 Manufacturing & Service Operations Management（M&SOM）稿件的行文：把运营洞见前置、控制数学记号密度、写好结构化摘要，并符合 INFORMS 作者—年份体例和 32 页排版上限，宜在模型与识别定稿后做最后润色。"
 examples_zh:
   - "帮我把 M&SOM 论文的引言改成先讲运营洞见再上公式"

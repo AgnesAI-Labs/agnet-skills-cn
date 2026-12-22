@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcf contribution framing for this task
   - Help me apply jcf contribution framing to my current project
-name_zh: "公司金融杂志贡献凝练"
+name_zh: "《Journal of Corporate Finance》贡献凝练"
 description_zh: "把 Journal of Corporate Finance 稿件的实证结果提炼成一句话就能说清的新意与意义，让摘要、引言和投稿信的主张经得起该刊的主动桌拒筛查；只做贡献表达，不代跑数据分析。"
 examples_zh:
   - "编辑两分钟扫摘要就可能桌拒，帮我按 Journal of Corporate Finance 的口味重写贡献句"

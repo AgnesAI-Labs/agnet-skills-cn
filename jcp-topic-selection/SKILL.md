@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcp topic selection for this task
   - Help me apply jcp topic selection to my current project
-name_zh: "消费者心理学杂志选题定位"
+name_zh: "《Journal of Consumer Psychology》选题定位"
 description_zh: "在理论和研究定稿之前，判断一个消费者现象是否属于 Journal of Consumer Psychology 而不是兄弟刊物，以及适合该刊哪种稿件类型，同时框定研究范围与投稿去向。"
 examples_zh:
   - "这个消费者行为发现适合投 Journal of Consumer Psychology 还是 JCR？"

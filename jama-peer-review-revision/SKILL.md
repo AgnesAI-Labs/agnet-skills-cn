@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jama peer review revision for this task
   - Help me apply jama peer review revision to my current project
-name_zh: "JAMA 审稿意见回复"
+name_zh: "《JAMA》审稿意见回复"
 description_zh: "针对 JAMA 修改决定回复编辑与审稿人意见，包括统计审稿人的分析质询，先修改稿件再组织逐条回复和修订说明；不编造新分析，也不夸大改动。"
 examples_zh:
   - "收到 JAMA 大修决定，帮我先梳理审稿人和统计审稿人的意见再写逐条回复"

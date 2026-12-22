@@ -14,7 +14,7 @@ tags:
 examples:
   - Use tax research for this task
   - Help me apply tax research to my current project
-name_zh: "税务研究期刊匹配"
+name_zh: "《税务研究》期刊匹配"
 description_zh: "衡量中文税收或财税稿件是否适合投《税务研究》：覆盖税制改革、税收征管与数字税务、企业避税、国际税收和地方税体系等方向，强调税收制度背景准确性和政策落点，并提示投稿系统、体例与直接拒稿风险。"
 examples_zh:
   - "这篇研究企业避税行为的论文适合投《税务研究》吗"

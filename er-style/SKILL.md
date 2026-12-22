@@ -14,7 +14,7 @@ tags:
 examples:
   - Use er style for this task
   - Help me apply er style to my current project
-name_zh: "经济研究语言风格"
+name_zh: "《经济研究》语言风格"
 description_zh: "润色《经济研究》稿件的语言与修辞：清除“具有重要意义”“提供新视角”等空洞价值套话，把“加强、完善、推进”式政策话改为有对象的具体含义，用机制解释替代方法炫耀，并对齐 CSSCI 的时态、人称与措辞习惯。"
 examples_zh:
   - "我的《经济研究》初稿读起来像政策文件，帮我按黑白名单对照表重写措辞"

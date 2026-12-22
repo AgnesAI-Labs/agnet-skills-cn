@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mgsci contribution framing for this task
   - Help me apply mgsci contribution framing to my current project
-name_zh: "INFORMS 管理科学贡献凝练"
+name_zh: "《Management Science》贡献凝练"
 description_zh: "为投 Management Science 的稿件撰写明确的贡献陈述，把解析结果或实证发现转成跨系可传播、与决策相关的洞见，并说明为何属于本刊而非兄弟 INFORMS 期刊；只框定价值，不做分析。"
 examples_zh:
   - "我的模型结果出来了，帮我把贡献写成能打动管理学系编辑的表述"

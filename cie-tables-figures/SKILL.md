@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cie tables figures for this task
   - Help me apply cie tables figures to my current project
-name_zh: "中国工业经济图表规范"
+name_zh: "《中国工业经济》图表规范"
 description_zh: "规范《中国工业经济》稿件的回归表格与图形：三线表、列数不超过 6 列、表注与事件研究图美观，并要求每张主表后写出系数的经济量级及其占均值或标准差的比重，而不是只标显著性星号。"
 examples_zh:
   - "帮我把这张 8 列的回归表改成符合中国工业经济要求的三线表并补经济量级解读"

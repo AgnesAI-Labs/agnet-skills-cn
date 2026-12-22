@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectheory contribution framing for this task
   - Help me apply ectheory contribution framing to my current project
-name_zh: "计量经济学理论贡献凝练"
+name_zh: "《Econometric Theory》贡献凝练"
 description_zh: "凝练 Econometric Theory 论文的核心结果，让一般性和重要性一眼可读：开头就陈述定理及其适用范围，在 Article 与 Miscellanea 两种体裁间选择，并对齐期刊 2026 年新设的主题方向。"
 examples_zh:
   - "帮我给这篇 Econometric Theory 论文写一段两句话的主定理和适用范围概括"

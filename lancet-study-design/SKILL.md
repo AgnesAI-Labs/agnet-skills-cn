@@ -15,8 +15,8 @@ tags:
 examples:
   - Use lancet study design for this task
   - Help me apply lancet study design to my current project
-name_zh: "柳叶刀研究设计"
-description_zh: "锁定《柳叶刀》临床稿的研究设计与强制前瞻性注册，包括入组前试验注册、研究方案与统计分析计划，以及随机化、分配隐藏、盲法、预设终点、把握度和意向性治疗等设计严谨性，也涵盖观察性设计选择。"
+name_zh: "《The Lancet》研究设计"
+description_zh: "锁定《The Lancet》临床稿的研究设计与强制前瞻性注册，包括入组前试验注册、研究方案与统计分析计划，以及随机化、分配隐藏、盲法、预设终点、把握度和意向性治疗等设计严谨性，也涵盖观察性设计选择。"
 examples_zh:
   - "帮我检查这篇柳叶刀临床试验的注册时间和统计分析计划是否合规"
   - "我的研究还没写方案，帮我按柳叶刀要求设计随机化和盲法"

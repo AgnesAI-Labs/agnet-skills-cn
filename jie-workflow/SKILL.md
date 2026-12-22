@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jie workflow for this task
   - Help me apply jie workflow to my current project
-name_zh: "国际经济学杂志项目流程"
+name_zh: "《Journal of International Economics》项目流程"
 description_zh: "JIE 稿件流程路由：按稿件所处的选题、识别、数据、贡献、图表、润色、复现、审稿、投稿或回复阶段，指出下一项该用的 jie-* 技能，只做导航不产出内容。"
 examples_zh:
   - "我数据已经做好了但还没想清贡献，JIE 下一步该用哪个技能"

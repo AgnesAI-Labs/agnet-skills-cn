@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jse tju algorithm computation for this task
   - Help me apply jse tju algorithm computation to my current project
-name_zh: "系统工程学报算法与计算"
+name_zh: "《系统工程学报》算法与计算"
 description_zh: "审查《系统工程学报》稿件的精确算法、分解算法、启发式、仿真或学习型求解路线：伪代码、收敛性与复杂度、基线和消融、参数与计算环境、可扩展性与可复现计算证据。算法须回应系统结构带来的困难，不能只是换用热门元启发式。"
 examples_zh:
   - "我的优化论文用了遗传算法，审稿人说不算贡献，帮我重新论证算法如何利用系统结构"

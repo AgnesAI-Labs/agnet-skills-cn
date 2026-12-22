@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jwe topic international for this task
   - Help me apply jwe topic international to my current project
-name_zh: "世界经济国际视角选题"
+name_zh: "《世界经济》国际视角选题"
 description_zh: "把《世界经济》的选题打磨成开放经济视角下的因果问句，借助进口渗透、出口依赖或全球价值链暴露度界定处理组，将笼统的全球化话题升级为可识别的处理效应或一般均衡命题。适合选刊定位确认后、写文献综述之前使用。"
 examples_zh:
   - "我有个省级面板数据想投《世界经济》，帮我把选题改成开放经济因果问句"

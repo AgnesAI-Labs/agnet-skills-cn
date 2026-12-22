@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acs nano for this task
   - Help me apply acs nano to my current project
-name_zh: "ACS Nano 期刊匹配"
+name_zh: "《ACS Nano》期刊匹配"
 description_zh: "评估纳米科学与技术稿件是否匹配 ACS Nano：覆盖 1–100 nm 尺度的结构、现象与应用，要求严格的纳米尺度表征和超出小圈子的意义，并提示仅做增量纳米粒子合成的稿件可能被直接拒稿。"
 examples_zh:
   - "这篇新合成纳米颗粒的论文投 ACS Nano 会不会被桌拒？"

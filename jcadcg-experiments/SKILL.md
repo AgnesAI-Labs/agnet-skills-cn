@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcadcg experiments for this task
   - Help me apply jcadcg experiments to my current project
-name_zh: "计算机辅助设计与图形学学报实验设计"
+name_zh: "《计算机辅助设计与图形学学报》实验设计"
 description_zh: "设计《计算机辅助设计与图形学学报》的图形与几何实验并呈现证据：Chamfer/Hausdorff 几何精度、PSNR/SSIM/LPIPS 渲染质量、可视化有效性与用户研究、同预算公平基线、消融、时间与显存开销，以及几何误差色图和主客观评测口径。"
 examples_zh:
   - "帮我检查这篇渲染论文的实验，看看《计算机辅助设计与图形学学报》外审会不会说只有指标没有视觉对比"

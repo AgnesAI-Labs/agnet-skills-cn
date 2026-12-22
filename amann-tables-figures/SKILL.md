@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amann tables figures for this task
   - Help me apply amann tables figures to my current project
-name_zh: "管理学会年鉴图表制作"
+name_zh: "《Academy of Management Annals》图表制作"
 description_zh: "为管理学会年鉴综述设计图表，包括标志性的框架图、「谁研究了什么」的整合表以及检索与覆盖情况展示表，不包含原创回归表，因为综述本身不报告新数据。"
 examples_zh:
   - "把我的组织框架画成一张能一眼看懂领域的图，并给出配套整合表"

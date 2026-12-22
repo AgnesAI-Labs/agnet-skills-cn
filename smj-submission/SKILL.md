@@ -14,7 +14,7 @@ tags:
 examples:
   - Use smj submission for this task
   - Help me apply smj submission to my current project
-name_zh: "SMJ 投稿检查"
+name_zh: "《Strategic Management Journal》投稿检查"
 description_zh: "在 Wiley Research Exchange 提交 SMJ 稿件前做最后预检：核对正文格式、匿名化、上传文件与元数据、投稿信和推荐审稿人，并提醒重新核对官网最新作者指南。"
 examples_zh:
   - "明天就要在 Wiley 系统提交 SMJ 了，帮我做一遍投稿前检查"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use restat submission for this task
   - Help me apply restat submission to my current project
-name_zh: "REStat 经济学与统计学评论投稿检查"
-description_zh: "通过 Editorial Express 投《经济学与统计学评论》（REStat）前的最后核查：核对 PDF 双倍行距 12 磅格式、摘要字数限制、在线附录页数上限、文章类别、投稿费以及使用专有数据时的费用暂缓规定和体例要求。不代写内容。"
+name_zh: "《The Review of Economics and Statistics》投稿检查"
+description_zh: "通过 Editorial Express 投《The Review of Economics and Statistics》（REStat）前的最后核查：核对 PDF 双倍行距 12 磅格式、摘要字数限制、在线附录页数上限、文章类别、投稿费以及使用专有数据时的费用暂缓规定和体例要求。不代写内容。"
 examples_zh:
   - "明天要在 Editorial Express 投 REStat，帮我检查格式、摘要和在线附录页数"
   - "REStat 对使用专有数据的投稿费有什么特殊规定？帮我核对投稿清单"

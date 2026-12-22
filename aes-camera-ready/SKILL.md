@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aes camera ready for this task
   - Help me apply aes camera ready to my current project
-name_zh: "电子学报定稿校样"
+name_zh: "《电子学报》定稿校样"
 description_zh: "《电子学报》录用后的定稿与校样流程：签署版权协议、按排版规范核对中英文题名摘要与中图分类号、回填双盲阶段隐去的作者和基金信息、终校 GB/T 7714 参考文献并完成一校二校。"
 examples_zh:
   - "《电子学报》录用了，帮我列出揭盲后要补回的作者信息和基金编号清单"

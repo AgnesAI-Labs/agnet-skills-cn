@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rje workflow for this task
   - Help me apply rje workflow to my current project
-name_zh: "RJE 兰德经济学杂志项目流程"
-description_zh: "在《兰德经济学杂志》（RJE）产业组织全生命周期中分派合适的 rje-* 子技能，从选题契合、结构或简化式识别、图表设计到 Wiley 投稿、编辑初筛和两位审稿人回复。"
+name_zh: "《The RAND Journal of Economics》项目流程"
+description_zh: "在《The RAND Journal of Economics》（RJE）产业组织全生命周期中分派合适的 rje-* 子技能，从选题契合、结构或简化式识别、图表设计到 Wiley 投稿、编辑初筛和两位审稿人回复。"
 examples_zh:
   - "我刚起步写 RJE 稿件，帮我规划下一步和对应技能"
   - "审稿人的这条意见该用哪个 RJE 子技能来处理？"

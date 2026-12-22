@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jar contribution framing for this task
   - Help me apply jar contribution framing to my current project
-name_zh: "《会计研究杂志》贡献凝练"
-description_zh: "把《会计研究杂志》（JAR）稿件的实证结果转化为对会计知识的明确贡献，说清我们新知道了会计信息如何产生、披露、审计或使用，以及它在经济上为何重要。"
+name_zh: "《Journal of Accounting Research》贡献凝练"
+description_zh: "把《Journal of Accounting Research》（JAR）稿件的实证结果转化为对会计知识的明确贡献，说清我们新知道了会计信息如何产生、披露、审计或使用，以及它在经济上为何重要。"
 examples_zh:
   - "我的 JAR 论文结果很干净，但审稿人觉得贡献增量，帮我重写贡献段"
   - "帮我把 JAR 讨论部分从复述结果改成明确说明我们在会计知识上学到了什么"

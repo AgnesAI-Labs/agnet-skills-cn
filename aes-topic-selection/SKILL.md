@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aes topic selection for this task
   - Help me apply aes topic selection to my current project
-name_zh: "电子学报选题定位"
+name_zh: "《电子学报》选题定位"
 description_zh: "核实选题是否对口《电子学报》的电子科学与技术、信息与通信、信号与信息处理、电路与系统、电磁场与微波、集成电路等方向，评估创新性与刊物契合度，并在中文《电子学报》和英文姊妹刊 CJE 之间分流。"
 examples_zh:
   - "我的微波天线方向论文适合投《电子学报》还是英文姊妹刊 CJE？"

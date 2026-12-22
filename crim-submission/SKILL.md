@@ -14,7 +14,7 @@ tags:
 examples:
   - Use crim submission for this task
   - Help me apply crim submission to my current project
-name_zh: "犯罪学投稿检查"
+name_zh: "《Criminology》投稿检查"
 description_zh: "通过 ASC/Wiley 官方投稿系统提交 Criminology 前的最终预检：匿名正文加单独标题页、APA 格式、无偏见语言、双匿名、单投承诺、Wiley ACT 的 ORCID/OA/预印本字段与最新字数摘要上限。"
 examples_zh:
   - "明天要投 Criminology，帮我做投稿前最后一遍检查"

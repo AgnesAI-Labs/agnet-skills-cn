@@ -15,7 +15,7 @@ tags:
 examples:
   - Use epsl literature positioning for this task
   - Help me apply epsl literature positioning to my current project
-name_zh: "地球与行星科学快报文献定位"
+name_zh: "《Earth and Planetary Science Letters》文献定位"
 description_zh: "为 Earth and Planetary Science Letters 稿件在跨学科读者面前定位研究空白：把知识缺口写成可竞争假设的问题，兼顾地球化学、地球物理、地球动力学、年代学和行星科学等子领域的既有约束，避免只引用自己方法圈子的文献。"
 examples_zh:
   - "审稿人说我不了解地球物理约束，帮我重写 EPSL 引言里的 gap 和文献定位"

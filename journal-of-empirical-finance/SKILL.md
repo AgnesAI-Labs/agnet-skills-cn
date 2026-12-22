@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of empirical finance for this task
   - Help me apply journal of empirical finance to my current project
-name_zh: "JEF 实证金融期刊匹配"
+name_zh: "《Journal of Empirical Finance》期刊匹配"
 description_zh: "评估实证金融与金融计量稿件是否契合 Journal of Empirical Finance（JEF）的定位，涵盖资产定价、波动率建模、收益可预测性与金融数据实证分析，并梳理该刊的框定方式、方法证据门槛、投稿前复核与直接拒稿风险。"
 examples_zh:
   - "帮我看这篇波动率建模的实证稿适不适合投 Journal of Empirical Finance"

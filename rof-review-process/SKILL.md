@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rof review process for this task
   - Help me apply rof review process to my current project
-name_zh: "RoF 金融评论审稿流程"
-description_zh: "解读《金融评论》（RoF）的编辑流程：双盲评审、Screen Report 与副主编参与的桌拒筛查、金融前三刊审稿标准、两轮内终审原则、Fast-Track 时间安排，以及未披露重投的处罚。"
+name_zh: "《Review of Finance》审稿流程"
+description_zh: "解读《Review of Finance》（RoF）的编辑流程：双盲评审、Screen Report 与副主编参与的桌拒筛查、金融前三刊审稿标准、两轮内终审原则、Fast-Track 时间安排，以及未披露重投的处罚。"
 examples_zh:
   - "RoF 的双盲审稿和 Screen Report 桌拒是怎么运作的？"
   - "RoF 的 Fast-Track 和普通投稿在审稿流程上有什么区别？"

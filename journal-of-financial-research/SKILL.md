@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of financial research for this task
   - Help me apply journal of financial research to my current project
-name_zh: "金融研究投稿匹配"
+name_zh: "《金融研究》投稿匹配"
 description_zh: "判断货币政策、银行、资本市场、公司金融与金融科技稿件是否适合《金融研究》，帮助区分宏观金融与微观公司金融两种叙事框架，并兼顾严谨识别与对中国金融体系的政策现实意义，附投稿前核对与拒稿风险提示。"
 examples_zh:
   - "这篇货币政策传导的稿子适合投《金融研究》吗？"

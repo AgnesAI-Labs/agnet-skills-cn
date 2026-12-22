@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pom contribution framing for this task
   - Help me apply pom contribution framing to my current project
-name_zh: "POM 贡献凝练"
-description_zh: "帮助《生产与运营管理》（POM）稿件把贡献说清楚：向实践中的运营管理者讲明管理启示，同时说明对运营管理知识的推进，并与目标 Department 的定位一致。只做贡献框定，不跑分析也不润色行文。"
+name_zh: "《Production and Operations Management》贡献凝练"
+description_zh: "帮助《Production and Operations Management》（POM）稿件把贡献说清楚：向实践中的运营管理者讲明管理启示，同时说明对运营管理知识的推进，并与目标 Department 的定位一致。只做贡献框定，不跑分析也不润色行文。"
 examples_zh:
   - "审稿人说我的 POM 论文贡献增量且不贴近实践，怎么重写贡献陈述？"
   - "帮我把这篇 POM 稿件的一句话管理启示和理论贡献提炼出来"

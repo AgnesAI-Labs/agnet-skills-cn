@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectheory identification strategy for this task
   - Help me apply ectheory identification strategy to my current project
-name_zh: "计量经济学理论识别策略"
+name_zh: "《Econometric Theory》识别策略"
 description_zh: "针对 Econometric Theory 的定理证明论文，处理假设、正则条件和渐近结果：明确定理所依赖的正则条件、证明极限理论并确立结果的一般性，而不是因果识别设计。"
 examples_zh:
   - "我的 Econometric Theory 估计量还没写清正则条件和适用哪种极限理论，帮我梳理"

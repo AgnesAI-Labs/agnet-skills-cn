@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jel classification system for this task
   - Help me apply jel classification system to my current project
-name_zh: "经济文献杂志分类代码"
-description_zh: "综述定稿后要为《经济文献杂志》分配 JEL 分类代码，本技能解释 JEL 代码体系的层级结构、代码数量与排序，让综述的范围准确对应读者检索时使用的类别。"
+name_zh: "《Journal of Economic Literature》分类代码"
+description_zh: "综述定稿后要为《Journal of Economic Literature》分配 JEL 分类代码，本技能解释 JEL 代码体系的层级结构、代码数量与排序，让综述的范围准确对应读者检索时使用的类别。"
 examples_zh:
   - "综述写完了，帮我按 JEL 分类体系挑合适的代码并排好顺序"
   - "我综述的经济学领域该归到哪个 JEL 大类，帮我判断并说明理由"

@@ -18,9 +18,8 @@ tags:
 examples:
   - Use deep learning book for this task
   - Help me apply deep learning book to my current project
-name_zh: "深度学习教材研读指南"
-description_zh: >-
-  围绕 Goodfellow 等人合著的《深度学习》教材，索引全部 20 章并标注 2016 至 2026 年的知识变化，支持阅读路径规划与训练失败诊断。
+name_zh: "《Deep Learning》教材研读指南"
+description_zh: "围绕 Goodfellow 等人合著的《Deep Learning》教材，索引全部 20 章并标注 2016 至 2026 年的知识变化，支持阅读路径规划与训练失败诊断。"
 examples_zh:
   - "我想系统读《深度学习》第 5 章，帮我规划一条阅读路径。"
   - "模型训练损失不下降，帮我用教材里的思路诊断问题出在哪。"

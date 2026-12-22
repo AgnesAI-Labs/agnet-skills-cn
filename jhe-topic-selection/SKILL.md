@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhe topic selection for this task
   - Help me apply jhe topic selection to my current project
-name_zh: "JHE 健康经济学杂志选题定位"
-description_zh: "判断一个选题是不是《健康经济学杂志》（JHE）意义上的健康经济学论文，而不是拿健康数据做应用稿的公共财政或劳动论文，并框定研究问题与目标读者。"
+name_zh: "《Journal of Health Economics》选题定位"
+description_zh: "判断一个选题是不是《Journal of Health Economics》（JHE）意义上的健康经济学论文，而不是拿健康数据做应用稿的公共财政或劳动论文，并框定研究问题与目标读者。"
 examples_zh:
   - "我的论文用了健康数据，但会不会更像公共财政论文，适不适合 JHE？"
   - "帮我判断这个题目有没有达到 JHE 关于健康价值、生产或分配的选题门槛"

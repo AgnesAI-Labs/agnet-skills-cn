@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jeg replication and data policy for this task
   - Help me apply jeg replication and data policy to my current project
-name_zh: "经济增长杂志复现与数据政策"
-description_zh: "按 Springer Nature 的研究数据政策准备《经济增长杂志》的数据可得性声明、复现代码、校准文件、数字化史料与 GIS 图层文档，并给出受限数据的获取说明。"
+name_zh: "《Journal of Economic Growth》复现与数据政策"
+description_zh: "按 Springer Nature 的研究数据政策准备《Journal of Economic Growth》的数据可得性声明、复现代码、校准文件、数字化史料与 GIS 图层文档，并给出受限数据的获取说明。"
 examples_zh:
   - "JEG 投稿要写数据可得性声明，帮我把公开和受限数据分别说明"
   - "帮我整理历史增长数据的来源、许可和复现代码包以满足 JEG 要求"

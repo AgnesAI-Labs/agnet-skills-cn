@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cps transparency and data for this task
   - Help me apply cps transparency and data to my current project
-name_zh: "比较政治研究数据透明与复现"
+name_zh: "《Comparative Political Studies》数据透明与复现"
 description_zh: "为 CPS 稿件准备复现与透明度材料：定量论文须把数据、代码、日志存入哈佛 Dataverse 的 CPS 专区才能获最终录用，每篇论文还要写数据可用性声明，质性证据也按 DA-RT 标准透明。"
 examples_zh:
   - "帮我为 CPS 论文整理要存进 CPS Dataverse 的复现包"

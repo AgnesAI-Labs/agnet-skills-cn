@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aeri tables figures for this task
   - Help me apply aeri tables figures to my current project
-name_zh: "AER Insights 图表制作"
-description_zh: "精简和设计《美国经济评论：洞察》（AER: Insights）短稿的图表，在最多五个、每个一页、每个占 200 词额度的硬约束下选出最小核心图表集，遵循 AEA 不用显著性星号的规范。"
+name_zh: "《American Economic Review: Insights》图表制作"
+description_zh: "精简和设计《American Economic Review: Insights》（AER: Insights）短稿的图表，在最多五个、每个一页、每个占 200 词额度的硬约束下选出最小核心图表集，遵循 AEA 不用显著性星号的规范。"
 examples_zh:
   - "我草稿里有七张图表，AER Insights 最多五张，帮我砍到最关键的五个"
   - "这个多面板表把主结果埋住了，帮我重做成 AER Insights 风格的单个核心图"

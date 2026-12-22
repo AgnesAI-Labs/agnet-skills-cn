@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mksc submission for this task
   - Help me apply mksc submission to my current project
-name_zh: "营销科学投稿检查"
+name_zh: "《Marketing Science》投稿检查"
 description_zh: "Marketing Science 经 ScholarOne 投稿前的预检：按双匿名要求做盲化处理，选择 Regular、Frontiers、Database 或 Practice 轨道，准备复现包、cover letter、推荐 AE 与审稿人，并决定是否选择 Open Option。"
 examples_zh:
   - "准备投 Marketing Science 了，帮我确认选哪个 track 以及复现包和 cover letter 齐不齐"

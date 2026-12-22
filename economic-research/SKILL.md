@@ -14,7 +14,7 @@ tags:
 examples:
   - Use economic research for this task
   - Help me apply economic research to my current project
-name_zh: "经济研究投稿定位"
+name_zh: "《经济研究》投稿定位"
 description_zh: "《经济研究》投稿的快速定位与选刊工具：判断论文的理论贡献、中国问题意识和边际贡献是否成立，并提示识别策略、机制、异质性和表格应交给完整 pack 的 er-* 生命周期技能处理。"
 examples_zh:
   - "我这篇研究中国地方债务的实证论文够不够投《经济研究》的水平？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use wber literature positioning for this task
   - Help me apply wber literature positioning to my current project
-name_zh: "世界银行经济评论文献定位"
+name_zh: "《The World Bank Economic Review》文献定位"
 description_zh: "帮助 WBER 稿件在发展经济学前沿中确立贡献：厘清与既有文献的差异和边界，论证为何该投 WBER 而非 JDE、World Development、Economic Development and Cultural Change 或 Research Observer；只做定位，不跑分析。"
 examples_zh:
   - "帮我写清楚这篇稿子相对发展经济学前沿的增量，以及为什么该投 WBER"

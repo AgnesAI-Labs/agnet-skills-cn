@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcr submission for this task
   - Help me apply jcr submission to my current project
-name_zh: "消费者研究杂志投稿检查"
+name_zh: "《Journal of Consumer Research》投稿检查"
 description_zh: "在 ScholarOne 提交 Journal of Consumer Research 稿件前的最终核对：双匿名处理、60 页上限、200 词摘要、300 词消费者相关性与贡献声明、Step-6 数据采集声明、Chicago 体例与透明度材料。"
 examples_zh:
   - "帮我把 Journal of Consumer Research 投稿前的材料逐项核对：60 页限制、摘要和 300 词贡献声明"

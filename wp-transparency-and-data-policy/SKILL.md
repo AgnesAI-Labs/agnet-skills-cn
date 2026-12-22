@@ -16,8 +16,8 @@ tags:
 examples:
   - Use wp transparency and data policy for this task
   - Help me apply wp transparency and data policy to my current project
-name_zh: "世界政治数据透明政策"
-description_zh: "准备《世界政治》稿件的复现与透明材料：依赖定量数据的作者录用后、出版前须向 World Politics Dataverse 提交可复现精确数值的材料包，特殊情况可申请最长两年禁运。"
+name_zh: "《World Politics》数据透明政策"
+description_zh: "准备《World Politics》稿件的复现与透明材料：依赖定量数据的作者录用后、出版前须向 World Politics Dataverse 提交可复现精确数值的材料包，特殊情况可申请最长两年禁运。"
 examples_zh:
   - "稿子被 World Politics 录用了，帮我准备 Dataverse 复现包和说明文件"
   - "我的跨国调查数据有专利限制，怎么向世界政治申请禁运并在文中说明"

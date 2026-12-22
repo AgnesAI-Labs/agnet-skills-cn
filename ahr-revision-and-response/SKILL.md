@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ahr revision and response for this task
   - Help me apply ahr revision and response to my current project
-name_zh: "美国历史评论审稿回复"
-description_zh: "回应《美国历史评论》（AHR）的修回或拒稿决定：面对至少六位严格专家的报告，在保持匿名前提下逐条答复、保护核心史学论点、协调分歧意见，并说明需要补充的档案工作。"
+name_zh: "《The American Historical Review》审稿回复"
+description_zh: "回应《The American Historical Review》（AHR）的修回或拒稿决定：面对至少六位严格专家的报告，在保持匿名前提下逐条答复、保护核心史学论点、协调分歧意见，并说明需要补充的档案工作。"
 examples_zh:
   - "AHR 给了 R&R，六位审稿人意见很多，帮我起草回复信和修改计划"
   - "审稿人质疑我对某份史料的解读，怎么在答复里补强又不冲淡论点？"

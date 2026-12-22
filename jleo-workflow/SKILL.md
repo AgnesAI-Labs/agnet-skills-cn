@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jleo workflow for this task
   - Help me apply jleo workflow to my current project
-name_zh: "法律经济学与组织杂志项目流程"
+name_zh: "《Journal of Law, Economics, and Organization》项目流程"
 description_zh: "JLEO 稿件从选题到审稿回复的流程路由：根据当前阶段指出该调用的 jleo-* 子技能，只做导航不替代具体工作。"
 examples_zh:
   - "JLEO 稿子模型写完了，接下来该做识别设计还是先画图表"

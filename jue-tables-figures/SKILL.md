@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jue tables figures for this task
   - Help me apply jue tables figures to my current project
-name_zh: "城市经济学杂志空间图表"
-description_zh: "用图表让《城市经济学杂志》（JUE）稿件里的空间模式可见：地图、事件研究图、边界断点或 RD 图和干净的回归表，展示处理组与对照的地理分布。不负责跑分析或写行文。"
+name_zh: "《Journal of Urban Economics》空间图表"
+description_zh: "用图表让《Journal of Urban Economics》（JUE）稿件里的空间模式可见：地图、事件研究图、边界断点或 RD 图和干净的回归表，展示处理组与对照的地理分布。不负责跑分析或写行文。"
 examples_zh:
   - "我的 JUE 论文有空间结果却没有地图，帮我设计一张能看出变异来源的地图"
   - "帮我把边界断点和事件研究结果做成审稿人期待的空间图表"

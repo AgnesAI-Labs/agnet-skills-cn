@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cre tables figures for this task
   - Help me apply cre tables figures to my current project
-name_zh: "中国农村经济图表规范"
+name_zh: "《中国农村经济》图表规范"
 description_zh: "为《中国农村经济》稿件定稿回归表和图形，执行三线表、脚注惯例和列数控制，避免边框阴影、Stata 截图和分辨率不足等常见问题。"
 examples_zh:
   - "我的回归表列数太多，按《中国农村经济》三线表规范精简一下"

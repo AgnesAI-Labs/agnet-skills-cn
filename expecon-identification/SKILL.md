@@ -14,7 +14,7 @@ tags:
 examples:
   - Use expecon identification for this task
   - Help me apply expecon identification to my current project
-name_zh: "实验经济学识别策略"
+name_zh: "《Experimental Economics》识别策略"
 description_zh: "检验实验经济学（ExpEcon）稿件的实验控制与识别：激励相容、随机化、ESA 禁止欺骗规范以及干净的处理对照，在定稿图表前对基于设计的识别做压力测试。"
 examples_zh:
   - "审稿人质疑我的处理效应不是因果，识别策略该怎么检查？"

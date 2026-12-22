@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcf topic selection for this task
   - Help me apply jcf topic selection to my current project
-name_zh: "公司金融杂志选题定位"
+name_zh: "《Journal of Corporate Finance》选题定位"
 description_zh: "判断一个公司金融问题是否契合 Journal of Corporate Finance 的实证或理论版图，并决定投全长论文还是该刊的短篇格式，帮助在动笔和跑分析前框定题目范围。"
 examples_zh:
   - "这个关于高管薪酬的选题投 Journal of Corporate Finance 合适吗，还是该投会计类期刊？"

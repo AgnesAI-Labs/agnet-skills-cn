@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joc literature positioning for this task
   - Help me apply joc literature positioning to my current project
-name_zh: "传播学杂志文献定位"
-description_zh: "把《传播学杂志》（JoC）稿件放进整个传播学领域的文献图谱，超越单一平台或小话题的狭窄文献，让跨子领域的读者看到研究缺口和本文的推进。"
+name_zh: "《Journal of Communication》文献定位"
+description_zh: "把《Journal of Communication》（JoC）稿件放进整个传播学领域的文献图谱，超越单一平台或小话题的狭窄文献，让跨子领域的读者看到研究缺口和本文的推进。"
 examples_zh:
   - "审稿人说我的论文只引了一个小圈子的文献，帮我补充跨子领域的传播学定位"
   - "帮我改写引言，把这篇社交媒体研究和传播学的大争论连接起来"

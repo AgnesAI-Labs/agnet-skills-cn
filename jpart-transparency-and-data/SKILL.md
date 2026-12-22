@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpart transparency and data for this task
   - Help me apply jpart transparency and data to my current project
-name_zh: "JPART 数据与复现"
+name_zh: "《Journal of Public Administration Research and Theory》数据与复现"
 description_zh: "为 JPART 稿件准备数据与复现材料：该刊在伦理允许范围内要求公开全部数据和软件代码作为发表条件，每篇论文必须附数据可用性声明，技能也覆盖无法共享时的豁免说明办理。"
 examples_zh:
   - "帮我整理 JPART 要求的全部数据和代码包"

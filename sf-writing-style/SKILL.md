@@ -14,8 +14,8 @@ tags:
 examples:
   - Use sf writing style for this task
   - Help me apply sf writing style to my current project
-name_zh: "《社会力量》写作风格"
-description_zh: "打磨《社会力量》稿件文风，使其面向广泛社会科学读者、遵循 Chicago 第17版作者-年份制，并压缩到含参考文献1万字以内，不虚构内容。"
+name_zh: "《Social Forces》写作风格"
+description_zh: "打磨《Social Forces》稿件文风，使其面向广泛社会科学读者、遵循 Chicago 第17版作者-年份制，并压缩到含参考文献1万字以内，不虚构内容。"
 examples_zh:
   - "帮我把这篇 Social Forces 稿件按 Chicago 第17版作者-年份制润色并压到1万字"
   - "审稿人嫌我写得不够面向广泛读者，按《社会力量》的风格改写引言"

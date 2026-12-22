@@ -15,7 +15,7 @@ tags:
 examples:
   - Use acr fit positioning for this task
   - Help me apply acr fit positioning to my current project
-name_zh: "会计研究会计与金融定位"
+name_zh: "《会计研究》会计与金融定位"
 description_zh: "在动笔写《会计研究》稿前判断稿件的落点究竟是会计议题（会计信息、披露、审计、准则）还是公司金融机制：因变量落在会计信息产出端才对口，纯定价或融资机制应改投金融类期刊。"
 examples_zh:
   - "我用上市公司数据跑了个回归，怎么判断它属于会计问题还是公司金融问题？"

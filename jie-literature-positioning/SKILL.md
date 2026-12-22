@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jie literature positioning for this task
   - Help me apply jie literature positioning to my current project
-name_zh: "国际经济学杂志文献定位"
+name_zh: "《Journal of International Economics》文献定位"
 description_zh: "将 JIE 稿件定位到国际贸易或开放经济宏观金融的前沿，与引力/结构贸易或国际金融文献划清贡献边界，避免把文献部分写成罗列式综述。"
 examples_zh:
   - "帮我重写 JIE 稿件的文献部分，说明相对结构引力文献的增量在哪"

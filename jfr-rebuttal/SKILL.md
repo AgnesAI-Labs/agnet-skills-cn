@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jfr rebuttal for this task
   - Help me apply jfr rebuttal to my current project
-name_zh: "金融研究审稿回复"
+name_zh: "《金融研究》审稿回复"
 description_zh: "起草《金融研究》修回的回复信：按识别、金融机制、制度准确性、稳健性、政策含义的优先级逐条答复外审意见，并标明正文改动位置。务必先改正文，再写回复。"
 examples_zh:
   - "收到《金融研究》外审意见，帮我按识别和机制两条主线起草逐条回复"

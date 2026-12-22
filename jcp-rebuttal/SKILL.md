@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcp rebuttal for this task
   - Help me apply jcp rebuttal to my current project
-name_zh: "消费者心理学杂志审稿回复"
+name_zh: "《Journal of Consumer Psychology》审稿回复"
 description_zh: "起草 Journal of Consumer Psychology 返修阶段的回复信与修改方案：把审稿人对过程的质疑转化成新研究，逐条答复并证明机制已被钉实；解读决定信和评估可行性请先用 jcp-review-process。"
 examples_zh:
   - "JCP 大修要求补一个机制实验，帮我把它落成具体设计并写进回复信"

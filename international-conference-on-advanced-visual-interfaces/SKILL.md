@@ -17,7 +17,7 @@ tags:
 examples:
   - Use international conference on advanced visual interfaces for this task
   - Help me apply international conference on advanced visual interfaces to my current project
-name_zh: "AVI 视觉界面会议匹配"
+name_zh: "AVI 会议匹配"
 description_zh: "判断视觉交互、信息界面、交互式可视化、多模态界面和设计工具论文是否适合投 AVI：强调界面新颖性与具体用户或任务证据，并提供投稿周期核查、审稿回复策略和桌拒风险提示。"
 examples_zh:
   - "我的多模态交互界面论文适合投 AVI 吗？"

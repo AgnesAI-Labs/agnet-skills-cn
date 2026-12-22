@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfqa identification strategy for this task
   - Help me apply jfqa identification strategy to my current project
-name_zh: "JFQA 金融与定量分析杂志识别策略"
-description_zh: "构建《金融与定量分析杂志》（JFQA）实证金融论文的识别与研究设计：组合排序与 Fama-MacBeth、面板固定效应、交错 DID、工具变量、断点回归和事件研究，并配上该刊审稿人要求的推断方法。"
+name_zh: "《Journal of Financial and Quantitative Analysis》识别策略"
+description_zh: "构建《Journal of Financial and Quantitative Analysis》（JFQA）实证金融论文的识别与研究设计：组合排序与 Fama-MacBeth、面板固定效应、交错 DID、工具变量、断点回归和事件研究，并配上该刊审稿人要求的推断方法。"
 examples_zh:
   - "我的 JFQA 稿子用组合排序，怎么论证这不是数据挖掘出来的溢价？"
   - "帮我设计一个基于监管冲击的交错 DID，并按 JFQA 要求说明推断稳健性"

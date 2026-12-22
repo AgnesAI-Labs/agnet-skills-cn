@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ssi writing style for this task
   - Help me apply ssi writing style to my current project
-name_zh: "中国科学信息科学写作规范"
+name_zh: "《中国科学：信息科学》写作规范"
 description_zh: "按《中国科学：信息科学》（SSI）中文科技写作规范撰写和打磨稿件：首页问题、不足、贡献、证据与意义弧线，中英文摘要与关键词，量与单位、变量正斜体、图表公式、参考文献著录和基金信息等，突出科学价值与创新高度的表达。"
 examples_zh:
   - "帮我按 SSI 的中文科技写作规范改稿，重点打磨首页和摘要"

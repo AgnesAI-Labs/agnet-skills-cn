@@ -15,7 +15,7 @@ tags:
 examples:
   - Use epsl revision and rebuttal for this task
   - Help me apply epsl revision and rebuttal to my current project
-name_zh: "地球与行星科学快报审稿回复"
+name_zh: "《Earth and Planetary Science Letters》审稿回复"
 description_zh: "回应 Earth and Planetary Science Letters 的修改决定：面对常来自两个不同子领域的审稿人，用新证据和补充材料满足每位专家的要求，同时把正文控制在 Letters 篇幅内，并起草给学科编辑的修改说明；不编造新结果。"
 examples_zh:
   - "EPSL 给了大修，两个审稿人来自不同子领域，帮我规划怎么在正文和补充材料里分别回应"

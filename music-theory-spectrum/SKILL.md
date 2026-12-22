@@ -15,7 +15,7 @@ tags:
 examples:
   - Use music theory spectrum for this task
   - Help me apply music theory spectrum to my current project
-name_zh: "音乐理论谱期刊匹配"
+name_zh: "《Music Theory Spectrum》期刊匹配"
 description_zh: "音乐理论稿件是否适合投 Music Theory Spectrum（美国音乐理论学会会刊，牛津大学出版社）：核对分析性或理论性论证的深度、精确记谱的乐谱证据、谱例与近距离分析期待、刊物体例和审稿规范，并提示直接拒稿风险。"
 examples_zh:
   - "我这篇关于申克分析的稿子，投 Music Theory Spectrum 合适吗？"

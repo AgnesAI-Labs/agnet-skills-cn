@@ -17,7 +17,7 @@ tags:
 examples:
   - Use acm international conference on multimedia retrieval for this task
   - Help me apply acm international conference on multimedia retrieval to my current project
-name_zh: "ACM ICMR 多媒体检索会议匹配"
+name_zh: "ACM ICMR 会议匹配"
 description_zh: "以检索为中心的多媒体论文（图像/视频/音频检索、跨模态搜索、表示学习、多媒体索引）是否适合 ACM ICMR？技能强调排序指标与真实媒体检索基线，并覆盖投稿周期检查、审稿回复和桌拒风险。"
 examples_zh:
   - "我这篇跨模态视频检索论文投 ICMR 还是 ACM MM 更合适？"

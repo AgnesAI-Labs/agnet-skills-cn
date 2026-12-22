@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jse tju validation for this task
   - Help me apply jse tju validation to my current project
-name_zh: "系统工程学报验证设计"
+name_zh: "《系统工程学报》验证设计"
 description_zh: "选择和设计《系统工程学报》稿件的证据，按数值实验、仿真、真实数据、案例、样本外预测、优化比较和金融社会经济系统实证分别设定标准，并要求每条主张与相称证据闭环。"
 examples_zh:
   - "我的《系统工程学报》稿件有模型和定理，帮我设计数值实验和仿真的验证方案"

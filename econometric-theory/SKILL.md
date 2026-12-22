@@ -14,7 +14,7 @@ tags:
 examples:
   - Use econometric theory for this task
   - Help me apply econometric theory to my current project
-name_zh: "计量经济学理论期刊匹配"
+name_zh: "《Econometric Theory》期刊匹配"
 description_zh: "评估计量理论稿件是否适合投 Econometric Theory：覆盖渐近与有限样本分布理论、估计与推断的数学基础等主题，考察理论结果的严谨性与深度、期刊格式规范和被拒风险。"
 examples_zh:
   - "我这篇关于估计量渐近分布的纯理论论文适合投 Econometric Theory 吗？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use orgsci workflow for this task
   - Help me apply orgsci workflow to my current project
-name_zh: "组织科学项目流程"
+name_zh: "《Organization Science》项目流程"
 description_zh: "投 Organization Science 时的流程路由器：根据当前阶段判断该调用哪个 orgsci 子技能，并从选题、理论构建、研究设计、分析到审稿回复给出顺序。它不替代各专项技能，适合不知道该先改理论还是先补分析、或刚收到修改决定时理清下一步。"
 examples_zh:
   - "我的 Organization Science 稿子被说理论单薄，接下来该用哪个子技能？"

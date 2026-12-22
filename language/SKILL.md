@@ -13,7 +13,7 @@ tags:
 examples:
   - Use language for this task
   - Help me apply language to my current project
-name_zh: "Language 期刊定位"
+name_zh: "《Language》期刊定位"
 description_zh: "评估语言学稿件是否适合美国语言学会旗舰刊《Language》，涵盖其跨子领域的选稿标准、主张加数据的门槛、理论与跨语言期待、期刊体例、标注和双盲规范，以及高频桌拒情形。"
 examples_zh:
   - "我这篇句法论文适不适合投 Language，还是改投子刊"

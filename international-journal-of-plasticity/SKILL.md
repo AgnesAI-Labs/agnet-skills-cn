@@ -15,7 +15,7 @@ tags:
 examples:
   - Use international journal of plasticity for this task
   - Help me apply international journal of plasticity to my current project
-name_zh: "IJP 期刊匹配"
+name_zh: "《International Journal of Plasticity》期刊匹配"
 description_zh: "判断塑性变形建模论文是否适合投 International Journal of Plasticity（IJP）：要求本构模型创新并有实验验证，偏向本构描述而非单纯变形观测，并提示与 JMPS 的分流及官方投稿要求。"
 examples_zh:
   - "我的晶体塑性本构模型论文适合投 IJP 还是 JMPS？"

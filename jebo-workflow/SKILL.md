@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jebo workflow for this task
   - Help me apply jebo workflow to my current project
-name_zh: "JEBO 项目流程"
+name_zh: "《Journal of Economic Behavior & Organization》项目流程"
 description_zh: "按论文类型为 Journal of Economic Behavior & Organization 投稿路由到合适的 jebo 技能：实验、观察性行为实证、行为理论或主体仿真各有不同顺序，从选题一直排到返修答复。"
 examples_zh:
   - "我这篇 JEBO 文章是观察性行为实证，帮我按这个类型排一下各阶段该用什么技能"

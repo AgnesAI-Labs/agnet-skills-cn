@@ -17,7 +17,7 @@ tags:
 examples:
   - Use usenix conference on file and storage technologies for this task
   - Help me apply usenix conference on file and storage technologies to my current project
-name_zh: "USENIX FAST 文件与存储技术会议匹配"
+name_zh: "USENIX FAST 会议匹配"
 description_zh: "面向存储领域会议 USENIX FAST 的选刊评估：涉及存储、文件系统、内存/存储层级、可靠性与数据密集型系统，要求真实工作负载、明确故障模型和性能/可靠性权衡分析；技能覆盖会议匹配、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
   - "我的文件系统论文适合投 USENIX FAST 吗，需要补什么评估？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jom tables figures for this task
   - Help me apply jom tables figures to my current project
-name_zh: "运营管理杂志图表制作"
-description_zh: "制作与清理《运营管理杂志》（JOM）实证稿件的图表：相关与描述统计表、回归/SEM 结果表、交互效应图、过程与干预示意图，遵循 APA 风格且自解释、不堆砌。"
+name_zh: "《Journal of Operations Management》图表制作"
+description_zh: "制作与清理《Journal of Operations Management》（JOM）实证稿件的图表：相关与描述统计表、回归/SEM 结果表、交互效应图、过程与干预示意图，遵循 APA 风格且自解释、不堆砌。"
 examples_zh:
   - "帮我把这篇 JOM 稿件的描述统计、相关表和回归结果表整理成统一的自解释格式"
   - "我的 JOM 交互效应看不懂，帮我重画成清楚的条件效应图并写好图注"

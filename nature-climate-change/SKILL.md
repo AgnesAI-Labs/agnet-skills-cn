@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nature climate change for this task
   - Help me apply nature climate change to my current project
-name_zh: "《自然·气候变化》期刊匹配"
+name_zh: "《Nature Climate Change》期刊匹配"
 description_zh: "气候变化稿件投 Nature Climate Change 对口吗？该刊有意打通自然科学与社会科学，覆盖气候物理、影响、减缓、适应和政策，要求方法严谨且意义在这些读者之间可读。"
 examples_zh:
   - "我研究农户适应行为的论文适合投 Nature Climate Change 吗？"

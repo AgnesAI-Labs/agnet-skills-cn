@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jme topic selection for this task
   - Help me apply jme topic selection to my current project
-name_zh: "货币经济学杂志选题定位"
+name_zh: "《Journal of Monetary Economics》选题定位"
 description_zh: "评估研究问题是否落在 JME 范围内：货币理论与政策、央行、商业周期、增长、金融中介、财政互动和预期，并检查政策或概念回报是否足够。"
 examples_zh:
   - "这个宏观选题够不够货币经济学，适合投 JME 吗"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use est reporting and reproducibility for this task
   - Help me apply est reporting and reproducibility to my current project
-name_zh: "环境科学与技术数据报告与复现"
+name_zh: "《Environmental Science & Technology》数据报告与复现"
 description_zh: "整理 ES&T 投稿所需的 Supporting Information、数据可用性声明以及材料、数据与实验方案的公共数据库存缴，让稿件随附 SI 并通过可复现性审查。"
 examples_zh:
   - "帮我把 ES&T 稿件的 Supporting Information 目录和文件清单整理出来"

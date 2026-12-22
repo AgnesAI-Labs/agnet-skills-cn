@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rje literature positioning for this task
   - Help me apply rje literature positioning to my current project
-name_zh: "RJE 兰德经济学杂志文献定位"
-description_zh: "在《兰德经济学杂志》（RJE）稿件中把贡献钉在产业组织研究前沿，不做独立综述，并让引用符合该刊作者-年份体例，省去页码与期号。"
+name_zh: "《The RAND Journal of Economics》文献定位"
+description_zh: "在《The RAND Journal of Economics》（RJE）稿件中把贡献钉在产业组织研究前沿，不做独立综述，并让引用符合该刊作者-年份体例，省去页码与期号。"
 examples_zh:
   - "帮我按 RJE 的风格改写文献部分，现在像综述不像定位论证"
   - "RJE 的引用体例要求不写页码和期号，帮我检查参考文献"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jppm literature positioning for this task
   - Help me apply jppm literature positioning to my current project
-name_zh: "公共政策与营销杂志文献定位"
+name_zh: "《Journal of Public Policy & Marketing》文献定位"
 description_zh: "把 JPP&M 稿件同时放进营销与公共政策经典文献和监管实践记录两条脉络，并说清为什么适合 JPP&M 而不是 JCP、JM 或政策类期刊。负责文献定位与差距陈述，不负责构建理论框架或设计研究。"
 examples_zh:
   - "我的 JPP&M 稿子只引了消费者行为文献，帮我补上营销与公共政策这条线的定位"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell workflow for this task
   - Help me apply cell workflow to my current project
-name_zh: "《细胞》项目流程"
+name_zh: "《Cell》项目流程"
 description_zh: "Cell（Cell Press）稿件生命周期的路由器：根据重要性判断、框架、图表、STAR Methods、写作或审稿回复等阶段指向对应的 cell-* 子技能，不替代专门技能，适合投稿全程拿不准下一步时使用。"
 examples_zh:
   - "我的 Cell 稿子现在卡在框架和图表之间，下一步该用哪个技能？"

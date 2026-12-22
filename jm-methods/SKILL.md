@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jm methods for this task
   - Help me apply jm methods to my current project
-name_zh: "营销学杂志研究设计"
+name_zh: "《Journal of Marketing》研究设计"
 description_zh: "选择和论证 JM 的大帐篷研究设计：实验、田野研究、调查、二手数据或定性方法，匹配实质营销问题并兼顾田野真实性与识别。"
 examples_zh:
   - "帮我比较做实验室实验还是田野实验更适合这篇 JM 研究，并论证设计"

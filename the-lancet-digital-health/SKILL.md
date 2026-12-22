@@ -15,8 +15,8 @@ tags:
 examples:
   - Use the lancet digital health for this task
   - Help me apply the lancet digital health to my current project
-name_zh: "柳叶刀数字健康期刊匹配"
-description_zh: "评估数字健康、临床 AI 或健康信息学稿件是否适合投开放获取期刊《柳叶刀数字健康》：强调算法或数字干预在临床有意义终点上得到验证，评估临床严谨性、方法证据、期刊体例与直接拒稿风险。"
+name_zh: "《The Lancet Digital Health》期刊匹配"
+description_zh: "评估数字健康、临床 AI 或健康信息学稿件是否适合投开放获取期刊《The Lancet Digital Health》：强调算法或数字干预在临床有意义终点上得到验证，评估临床严谨性、方法证据、期刊体例与直接拒稿风险。"
 examples_zh:
   - "这篇临床 AI 诊断模型论文适合投 The Lancet Digital Health 吗"
   - "按《柳叶刀数字健康》的临床终点要求帮我评估这项数字干预研究"

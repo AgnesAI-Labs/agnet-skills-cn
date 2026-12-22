@@ -13,7 +13,7 @@ tags:
 examples:
   - Use brain for this task
   - Help me apply brain to my current project
-name_zh: "脑期刊匹配"
+name_zh: "《Brain》期刊匹配"
 description_zh: "评估临床神经病学或转化神经科学稿件是否契合 Guarantors of Brain 与牛津大学出版社的 Brain，强调机制深度与临床相关性并重，同时核对报告指南、注册要求和桌拒风险。"
 examples_zh:
   - "我这个神经退行性疾病研究适不适合投 Brain？"

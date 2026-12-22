@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jos author response for this task
   - Help me apply jos author response to my current project
-name_zh: "软件学报审稿答复与修回"
+name_zh: "《软件学报》审稿答复与修回"
 description_zh: "收到《软件学报》外审意见后撰写修回说明和修改稿件：按「必须改/可讨论/礼貌不改」分级逐条答复，标注修改位置，取舍补做实验，保持多轮修回一致，并把握与责任编委和主编终审衔接的中文表达分寸。"
 examples_zh:
   - "《软件学报》给我修改后再审，帮我按必须改和可讨论分级写逐条修回说明"

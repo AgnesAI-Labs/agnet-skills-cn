@@ -14,7 +14,7 @@ tags:
 examples:
   - Use er introduction for this task
   - Help me apply er introduction to my current project
-name_zh: "经济研究引言写作"
+name_zh: "《经济研究》引言写作"
 description_zh: "起草或修改《经济研究》论文的引言：按“现实问题—学术缺口—本文做法—边际贡献—结构”五段漏斗展开，用有张力的中国现实问题或数据事实开场，开头即剧透核心发现，并凝练出不重叠的 3–5 条贡献。"
 examples_zh:
   - "我的引言第一句是“随着我国经济进入高质量发展阶段”，帮我改成《经济研究》要的问题导向开头"

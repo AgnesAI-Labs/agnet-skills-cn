@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jse tju system modeling for this task
   - Help me apply jse tju system modeling to my current project
-name_zh: "系统工程学报系统建模"
+name_zh: "《系统工程学报》系统建模"
 description_zh: "构造或审查《系统工程学报》稿件的正式模型，使系统边界、层级、状态与决策变量、参数、约束、目标、信息结构、异质主体、假设、记号、可识别性与可求解性相互一致。"
 examples_zh:
   - "我的模型里系统和背景分不清，帮我重做边界、状态变量和信息时序"

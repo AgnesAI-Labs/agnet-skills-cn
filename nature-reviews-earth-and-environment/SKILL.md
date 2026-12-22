@@ -16,7 +16,7 @@ tags:
 examples:
   - Use nature reviews earth and environment for this task
   - Help me apply nature reviews earth and environment to my current project
-name_zh: "《自然综述·地球与环境》期刊匹配"
+name_zh: "《Nature Reviews Earth & Environment》期刊匹配"
 description_zh: "地球或环境科学综述类稿件与 Nature Reviews Earth & Environment 的匹配度：该刊不发原创研究，主要刊登约稿的综述、观点和评论，要求能综合领域、评判竞争解释并指明共识与开放问题。"
 examples_zh:
   - "我的气候适应综述投 Nature Reviews Earth & Environment 合适吗？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cre submission for this task
   - Help me apply cre submission to my current project
-name_zh: "中国农村经济投稿检查"
+name_zh: "《中国农村经济》投稿检查"
 description_zh: "向《中国农村经济》投稿前做最终预检：稿件格式、字数与摘要、双盲、参考文献、查重、作者信息与补充文件，并提醒到官网核对当年字数、图表数等易变要求。"
 examples_zh:
   - "明天要投《中国农村经济》，帮我做一遍投稿前检查"

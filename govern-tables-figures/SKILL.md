@@ -15,7 +15,7 @@ tags:
 examples:
   - Use govern tables figures for this task
   - Help me apply govern tables figures to my current project
-name_zh: "Governance 图表制作"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》图表制作"
 description_zh: "为 Governance 稿件设计跨国比较与制度论证所需的表格和图表，包括跨国表格、回归表、系数与事件研究图及地图，确保图表自明、可访问、灰度打印仍清晰可读；不负责跑分析。"
 examples_zh:
   - "我这篇 Governance 论文的回归结果有 12 个模型，表格怎么排版才能让比较制度的主线一目了然？"

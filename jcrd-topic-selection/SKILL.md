@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcrd topic selection for this task
   - Help me apply jcrd topic selection to my current project
-name_zh: "计算机研究与发展选题定位"
+name_zh: "《计算机研究与发展》选题定位"
 description_zh: "判断计算机学科中文稿件是否投《计算机研究与发展》，以及走常规栏目还是对口专题：匹配征稿范围与稿件类型，理解专题组稿机制与当期主题，在综述和原创之间取舍，并与计算机学报、软件学报、自动化学报、电子学报等姊妹刊比较落点、核对专题截稿时间表。"
 examples_zh:
   - "我这篇中文计算机视觉论文该投《计算机研究与发展》的常规栏目还是一个对口的专题？"

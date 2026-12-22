@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjc related work for this task
   - Help me apply cjc related work to my current project
-name_zh: "计算机学报相关工作"
+name_zh: "《计算机学报》相关工作"
 description_zh: "帮《计算机学报》长文撰写相关工作与综述：兼顾跨学科读者给出最小必要背景，用归类—对比—留白写清本文 delta，平衡国内外与经典前沿文献，并按 GB/T 7714 规范引用、避免堆引和过度自引。"
 examples_zh:
   - "帮我按计算机学报的「delta 优先」写法重写相关工作，讲清与最接近方法的差异"

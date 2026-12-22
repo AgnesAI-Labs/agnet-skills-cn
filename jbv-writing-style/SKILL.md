@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jbv writing style for this task
   - Help me apply jbv writing style to my current project
-name_zh: "企业创业杂志写作规范"
+name_zh: "《Journal of Business Venturing》写作规范"
 description_zh: "润色 Journal of Business Venturing 稿件文字：把创业现象前置、为跨学科读者写作、保留 JBV 对叙事与解释性文风的包容，并落实 Elsevier 参考文献格式和不超过 250 词的摘要。"
 examples_zh:
   - "我的 JBV 引言第一段从文献缺口开头，帮我改成先讲创业现象"

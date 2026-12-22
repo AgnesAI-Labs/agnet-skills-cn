@@ -15,8 +15,8 @@ tags:
 examples:
   - Use devpsych study design for this task
   - Help me apply devpsych study design to my current project
-name_zh: "发展心理学研究设计"
-description_zh: "在数据收集前为《发展心理学》设计能支撑发展变化主张的研究：选择适龄的实验或纵向设计，处理年龄与队列混淆、流失、跨年龄测量不变性和未成年人伦理，论证样本量并准备预分析计划。"
+name_zh: "《Developmental Psychology》研究设计"
+description_zh: "在数据收集前为《Developmental Psychology》设计能支撑发展变化主张的研究：选择适龄的实验或纵向设计，处理年龄与队列混淆、流失、跨年龄测量不变性和未成年人伦理，论证样本量并准备预分析计划。"
 examples_zh:
   - "我要设计一项从儿童到青少年的追踪研究，帮我检查年龄队列混淆和流失风险"
   - "帮我为 Developmental Psychology 稿件写预注册和分析计划，论证测量不变性和样本量"

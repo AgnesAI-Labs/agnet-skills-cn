@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aejmic theory model for this task
   - Help me apply aejmic theory model to my current project
-name_zh: "AEJ 微观经济学理论模型"
-description_zh: "针对《美国经济杂志：微观经济学》（AEJ: Micro）以理论为主的稿件，搭好参与者、行动、信息与均衡概念，设计证明架构并在一般性与可处理性之间取舍。适合模型设定、证明思路或均衡概念成为瓶颈时使用。"
+name_zh: "《American Economic Journal: Microeconomics》理论模型"
+description_zh: "针对《American Economic Journal: Microeconomics》（AEJ: Micro）以理论为主的稿件，搭好参与者、行动、信息与均衡概念，设计证明架构并在一般性与可处理性之间取舍。适合模型设定、证明思路或均衡概念成为瓶颈时使用。"
 examples_zh:
   - "帮我检查这个模型的原始设定和均衡概念是否符合 AEJ Micro 的口味"
   - "证明思路有点脆弱，怎么调整模型架构让主定理更一般又干净？"

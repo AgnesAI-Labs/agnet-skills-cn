@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ors theory development for this task
   - Help me apply ors theory development to my current project
-name_zh: "运筹学模型与结果构建"
-description_zh: "为《运筹学》（Operations Research）稿件构建数学模型并陈述主张：精确界定优化、随机或仿真模型及假设，决定哪些结论作为定理、命题或引理，并交代模型结构为何使结果可证。"
+name_zh: "《Operations Research》模型与结果构建"
+description_zh: "为《Operations Research》稿件构建数学模型并陈述主张：精确界定优化、随机或仿真模型及假设，决定哪些结论作为定理、命题或引理，并交代模型结构为何使结果可证。"
 examples_zh:
   - "帮我先把这个问题形式化成规范的 OR 优化模型，写清楚变量、目标和假设"
   - "帮我把这些结论区分成定理、命题和猜想，并检查假设是否必要"

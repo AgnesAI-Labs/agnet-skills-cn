@@ -14,7 +14,7 @@ tags:
 examples:
   - Use curranthro rebuttal for this task
   - Help me apply curranthro rebuttal to my current project
-name_zh: "当代人类学审稿回复与评论答复"
+name_zh: "《Current Anthropology》审稿回复与评论答复"
 description_zh: "应对 Current Anthropology 的两种回复任务：录用前给审稿人和编辑的私下逐条 R&R 答复信，以及 Major Article 录用后针对随刊公开发表的 CA✩ Comments 撰写署名作者 Reply。技能先判断处在哪种任务，再用对应套路组织论证，不编造新证据。"
 examples_zh:
   - "Current Anthropology 给了 R&R，帮我写逐条回复信并规划修订"

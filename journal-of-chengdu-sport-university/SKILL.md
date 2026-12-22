@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of chengdu sport university for this task
   - Help me apply journal of chengdu sport university to my current project
-name_zh: "成都体育学院学报期刊匹配"
+name_zh: "《成都体育学院学报》期刊匹配"
 description_zh: "以体育史、民族传统体育、武术与养生、体育文化见长的 CSSCI 综合体育学报《成都体育学院学报》，尤其适合有史料或田野支撑的体育史与文化研究；该技能评估稿件同该刊的契合度，也提示实验室运动科学和偏应用竞技稿件更适合其他体育期刊。"
 examples_zh:
   - "我的体育史和民族传统体育论文适合投《成都体育学院学报》吗？帮我判断契合度"

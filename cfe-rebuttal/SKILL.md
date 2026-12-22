@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cfe rebuttal for this task
   - Help me apply cfe rebuttal to my current project
-name_zh: "财经研究审稿回复"
+name_zh: "《财经研究》审稿回复"
 description_zh: "应对《财经研究》双盲 R&R 的审稿意见：先改正文再写逐条回复信，保证回复内容与修订后的稿件一致，并注意双盲匿名要求，避免在回复中泄露作者身份。"
 examples_zh:
   - "收到《财经研究》的 R&R，帮我按双盲要求写逐条回复信"

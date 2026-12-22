@@ -15,8 +15,8 @@ tags:
 examples:
   - Use the william and mary quarterly for this task
   - Help me apply the william and mary quarterly to my current project
-name_zh: "威廉与玛丽季刊期刊匹配"
-description_zh: "评估早期美国史与大西洋世界史稿件能否投《威廉与玛丽季刊》：该刊看重原始史料与史学对话，尤其关注跨帝国、原住民、非洲与欧洲联系的广阔早期美国研究，技能会检查史料门槛、Chicago 体例、双盲规范与桌拒风险。"
+name_zh: "《The William and Mary Quarterly》期刊匹配"
+description_zh: "评估早期美国史与大西洋世界史稿件能否投《The William and Mary Quarterly》：该刊看重原始史料与史学对话，尤其关注跨帝国、原住民、非洲与欧洲联系的广阔早期美国研究，技能会检查史料门槛、Chicago 体例、双盲规范与桌拒风险。"
 examples_zh:
   - "我这篇关于独立战争前大西洋贸易网络的论文适不适合投 William and Mary Quarterly？"
   - "按 The William and Mary Quarterly 的要求检查原始史料运用和 Chicago 格式"

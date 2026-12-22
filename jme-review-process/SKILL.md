@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jme review process for this task
   - Help me apply jme review process to my current project
-name_zh: "货币经济学杂志审稿流程"
+name_zh: "《Journal of Monetary Economics》审稿流程"
 description_zh: "了解 JME 实际审稿机制：单匿名评审、至少两位审稿人、首次返修的 up-or-out 规则、R&R 约 50% 发表概率门槛、建议审稿人和复议途径。"
 examples_zh:
   - "JME 的 up or out 到底是什么意思，会怎么影响我的修改策略"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcrd review process for this task
   - Help me apply jcrd review process to my current project
-name_zh: "计算机研究与发展审稿流程"
+name_zh: "《计算机研究与发展》审稿流程"
 description_zh: "建模《计算机研究与发展》的多轮审稿流程：编辑初审、专家外审、复审、主编终审的结构，双盲机制与录用、退修、退稿三类决定，多轮修回节奏，专题稿件的客座编辑参与方式，以及作者在各环节的发力点。"
 examples_zh:
   - "《计算机研究与发展》投稿显示复审中，这意味着什么、我还能做什么？"

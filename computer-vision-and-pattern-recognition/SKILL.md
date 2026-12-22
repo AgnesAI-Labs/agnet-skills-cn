@@ -16,7 +16,7 @@ tags:
 examples:
   - Use computer vision and pattern recognition for this task
   - Help me apply computer vision and pattern recognition to my current project
-name_zh: "CVPR 计算机视觉与模式识别会议匹配"
+name_zh: "CVPR 会议匹配"
 description_zh: "判断计算机视觉、视觉-语言模型、识别、生成或 3D 方向稿件是否适合投 IEEE/CVF 旗舰会议 CVPR，覆盖会议契合度、显著创新与基准/消融证据要求、投稿周期核查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇视觉-语言模型新方法的论文够投 CVPR 吗？"

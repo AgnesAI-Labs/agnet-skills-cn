@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpsp theory and hypotheses for this task
   - Help me apply jpsp theory and hypotheses to my current project
-name_zh: "人格与社会心理学杂志理论与假设"
+name_zh: "《Journal of Personality and Social Psychology》理论与假设"
 description_zh: "为 JPSP 稿件构建理论论证并推导可检验假设；JPSP 的首要门槛是理论创新，组合中的每项研究都要检验具体的理论推导。负责理论结构，不凭空编造构念或结果。"
 examples_zh:
   - "JPSP 审稿人质疑理论新颖性，帮我重构理论论证并让每个研究对应一条推导"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use proceedings of the ieee for this task
   - Help me apply proceedings of the ieee to my current project
-name_zh: "IEEE 会刊综述投稿定位"
+name_zh: "《Proceedings of the IEEE》投稿定位"
 description_zh: "面向 Proceedings of the IEEE 的投稿定位与选刊判断：该刊只发电气、电子与计算机工程领域的权威综述、调查和教程，要求全面平衡且面向跨子领域读者，不发表原创结果。技能评估稿件是否达到综合综述门槛、是否属于邀稿或投稿、教程与综述的框架差异、体例要求，以及直接拒稿的常见原因。"
 examples_zh:
   - "我这篇综述想投 Proceedings of the IEEE，帮我判断够不够全面平衡、符合它的综述定位"

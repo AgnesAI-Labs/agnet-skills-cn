@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ssc topic problematic for this task
   - Help me apply ssc topic problematic to my current project
-name_zh: "中国社会科学选题与问题意识"
+name_zh: "《中国社会科学》选题与问题意识"
 description_zh: "在动笔写引言前打磨《中国社会科学》稿件的问题意识：把狭窄的实证问题上移为重大理论与现实问题，找准学术争论中的介入位置，并连接到国家发展、制度变迁与时代之问，避免选题写成政策评估。"
 examples_zh:
   - "我这个选题一直被说太小，帮我把问题意识上移到《中国社会科学》能接受的问题层级"

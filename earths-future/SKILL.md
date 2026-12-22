@@ -14,7 +14,7 @@ tags:
 examples:
   - Use earths future for this task
   - Help me apply earths future to my current project
-name_zh: "地球未来期刊匹配"
+name_zh: "《Earth's Future》期刊匹配"
 description_zh: "评估人类世、地球系统未来与可持续性稿件是否适合投 AGU 开放获取期刊 Earth's Future：涵盖自然科学与人类维度交叉的选题定位、方法与证据门槛、期刊格式规范，以及初审被拒的常见情形。"
 examples_zh:
   - "这篇研究气候变化下沿海城市韧性的稿子适合投 Earth's Future 吗？"

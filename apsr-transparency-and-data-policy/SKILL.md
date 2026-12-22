@@ -16,8 +16,8 @@ tags:
 examples:
   - Use apsr transparency and data policy for this task
   - Help me apply apsr transparency and data policy to my current project
-name_zh: "美国政治学评论透明度与数据政策"
-description_zh: "准备《美国政治学评论》的复现材料：条件录用后需向 APSR Dataverse（Harvard Dataverse）存放能复现论文表格图的复现包，编辑部会在出版前核验；覆盖定量与定性材料的透明要求以及无法共享数据时的豁免路径。"
+name_zh: "《American Political Science Review》透明度与数据政策"
+description_zh: "准备《American Political Science Review》的复现材料：条件录用后需向 APSR Dataverse（Harvard Dataverse）存放能复现论文表格图的复现包，编辑部会在出版前核验；覆盖定量与定性材料的透明要求以及无法共享数据时的豁免路径。"
 examples_zh:
   - "APSR 条件录用后让我提交复现包，帮我整理要放进 Dataverse 的代码和数据"
   - "我的数据受隐私限制不能公开，APSR 的数据共享豁免该怎么申请和说明？"

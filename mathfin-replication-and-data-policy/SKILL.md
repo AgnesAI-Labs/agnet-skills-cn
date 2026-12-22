@@ -16,7 +16,7 @@ tags:
 examples:
   - Use mathfin replication and data policy for this task
   - Help me apply mathfin replication and data policy to my current project
-name_zh: "数理金融复现与数据政策"
+name_zh: "《Mathematical Finance》复现与数据政策"
 description_zh: "为 Mathematical Finance 稿件准备 Wiley 数据可用性声明与可复现说明，涵盖该理论刊常见的无数据情形、示例数值代码的存档、逐图表来源，以及证明型期刊对作者的义务边界。"
 examples_zh:
   - "我的数理金融论文没有实证数据，数据可用性声明该怎么写"

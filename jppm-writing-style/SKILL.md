@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jppm writing style for this task
   - Help me apply jppm writing style to my current project
-name_zh: "公共政策与营销杂志写作规范"
+name_zh: "《Journal of Public Policy & Marketing》写作规范"
 description_zh: "打磨 JPP&M 稿件文字：以政策问题开篇的引言、约 200 词摘要、面向学术与政策双读者的清晰表达，以及只陈述证据、不说教的语气。适用于设计和分析已稳定后的行文修改。"
 examples_zh:
   - "我的 JPP&M 引言从文献空白开头，帮我改成以政策问题切入"
