@@ -15,7 +15,7 @@ tags:
 examples:
   - Use orgsci topic selection for this task
   - Help me apply orgsci topic selection to my current project
-name_zh: "组织科学选题定位"
+name_zh: "《Organization Science》选题定位"
 description_zh: "锐化 Organization Science 稿件的选题：检验它是不是关于组织的理论驱动问题、能否跨越微观到宏观层次，并判断是否比 ASQ、AMJ、Management Science 或领域专刊更合适。适合有现象或数据但还没找到清晰研究问题时使用。"
 examples_zh:
   - "我有组织访谈数据但研究问题还很模糊，帮我按 Organization Science 的标准锐化选题"

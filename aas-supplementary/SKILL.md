@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aas supplementary for this task
   - Help me apply aas supplementary to my current project
-name_zh: "自动化学报附录与补充材料"
+name_zh: "《自动化学报》附录与补充材料"
 description_zh: "帮助《自动化学报》稿件按“读者理解主贡献是否必需”划分正文与附录：冗长证明、额外仿真和扩展实验移入附录，整理补充材料/多媒体附件的组织与命名，并配合双盲做匿名化，使中文长文正文紧凑而证据完整。"
 examples_zh:
   - "这篇自动化学报长文的证明太长了，帮我决定哪些留正文哪些进附录"

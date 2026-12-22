@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cogpsych workflow for this task
   - Help me apply cogpsych workflow to my current project
-name_zh: "认知心理学项目流程"
+name_zh: "《Cognitive Psychology》项目流程"
 description_zh: "Cognitive Psychology 投稿流程路由：按多实验实证、实验加模型、以建模为主、理论综述等贡献类型和所处阶段，把作者导向对应的 cogpsych-* 子技能，并提醒该刊长篇模型驱动风格与代码透明要求。"
 examples_zh:
   - "刚开始写一篇投 Cognitive Psychology 的稿子，帮我判断贡献类型和下一步技能"

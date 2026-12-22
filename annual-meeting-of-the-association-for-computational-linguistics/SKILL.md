@@ -17,7 +17,7 @@ tags:
 examples:
   - Use annual meeting of the association for computational linguistics for this task
   - Help me apply annual meeting of the association for computational linguistics to my current project
-name_zh: "ACL 计算语言学会议匹配"
+name_zh: "ACL 会议匹配"
 description_zh: "衡量 NLP 或计算语言学论文是否适合投 ACL 年会，该会议看重清晰的语言学或建模贡献与 ARR/ACL 格式；技能涵盖会议匹配、框架、证据门槛、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我的多语言生成论文适不适合投 ACL，ARR 投稿周期怎么安排"

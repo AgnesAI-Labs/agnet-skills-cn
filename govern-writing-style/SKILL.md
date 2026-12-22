@@ -14,7 +14,7 @@ tags:
 examples:
   - Use govern writing style for this task
   - Help me apply govern writing style to my current project
-name_zh: "Governance 写作风格"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》写作风格"
 description_zh: "打磨 Governance 稿件的行文与框架，使文章面向比较与国际公共行政、政治学读者，开头即突出贡献，并满足正文不超过 9000 词、约 150 词摘要的篇幅上限；只收紧表达，不虚构内容。"
 examples_zh:
   - "帮我润色 Governance 投稿的引言，让比较制度贡献在前两段就凸显出来"

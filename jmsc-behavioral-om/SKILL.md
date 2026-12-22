@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jmsc behavioral om for this task
   - Help me apply jmsc behavioral om to my current project
-name_zh: "管理科学学报行为运作建模"
+name_zh: "《管理科学学报》行为运作建模"
 description_zh: "走《管理科学学报》的行为运作路径：设计受控实验、操纵检验和含行为参数的模型，从数据中识别偏差参数，让贡献成为一个能解释行为的模型而不只是报告实验效应。"
 examples_zh:
   - "我做了一个订货偏差的行为实验，怎么按《管理科学学报》的标准设计操纵检验和行为模型识别？"

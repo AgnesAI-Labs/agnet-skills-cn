@@ -15,8 +15,8 @@ tags:
 examples:
   - Use phg review process for this task
   - Help me apply phg review process to my current project
-name_zh: "人文地理学进展审稿流程"
-description_zh: "帮助预判《人文地理学进展》（PiHG）综述文章会如何被评审：双匿名模式、决定类别和综述期刊特有的直接拒稿触发条件，并说明资深领域审稿人真正会问的问题。"
+name_zh: "《Progress in Human Geography》审稿流程"
+description_zh: "帮助预判《Progress in Human Geography》（PiHG）综述文章会如何被评审：双匿名模式、决定类别和综述期刊特有的直接拒稿触发条件，并说明资深领域审稿人真正会问的问题。"
 examples_zh:
   - "帮我了解 Progress in Human Geography 的评审标准和决定类型"
   - "我的 PiHG 综述应该在投稿前重点避免哪些直接拒稿问题"

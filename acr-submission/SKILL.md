@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acr submission for this task
   - Help me apply acr submission to my current project
-name_zh: "会计研究投稿检查"
+name_zh: "《会计研究》投稿检查"
 description_zh: "面向《会计研究》的投稿前预检：核对当页脚注体例、著者—出版年制参考文献、200–300 字摘要与 3–8 个关键词、不低于 16000 字的篇幅、学会网站线上投稿、双向匿名及作者署名等细节，并提示以官网最新投稿指南为准。"
 examples_zh:
   - "投稿《会计研究》前帮我核对脚注体例、参考文献格式和摘要字数"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jfqa writing style for this task
   - Help me apply jfqa writing style to my current project
-name_zh: "JFQA 金融与定量分析杂志写作规范"
-description_zh: "按《金融与定量分析杂志》（JFQA）的馆内风格打磨稿件：精确而经济的定量金融行文、严格不超过 100 词的单段摘要，以及 8.5×11、一英寸边距、12 磅 Times New Roman 双倍行距的可检索 PDF 版式。"
+name_zh: "《Journal of Financial and Quantitative Analysis》写作规范"
+description_zh: "按《Journal of Financial and Quantitative Analysis》（JFQA）的馆内风格打磨稿件：精确而经济的定量金融行文、严格不超过 100 词的单段摘要，以及 8.5×11、一英寸边距、12 磅 Times New Roman 双倍行距的可检索 PDF 版式。"
 examples_zh:
   - "帮我把 JFQA 稿件调到馆内格式：Times New Roman、双倍行距、可检索 PDF"
   - "我的摘要超了 100 词，帮我压缩成一段同时保留核心数值结果"

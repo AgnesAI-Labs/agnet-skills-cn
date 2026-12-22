@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jde rebuttal for this task
   - Help me apply jde rebuttal to my current project
-name_zh: "JDE 审稿回复"
+name_zh: "《Journal of Development Economics》审稿回复"
 description_zh: "回应 Journal of Development Economics 决定信的策略：为单匿名返修起草回复信与修改计划，并应对短论文通道只有有限修回轮次的结构限制；只给策略，不改写正文。"
 examples_zh:
   - "收到 JDE 的返修，某个审稿人要求补一个大规模田野实验，帮我评估怎么回复和取舍"

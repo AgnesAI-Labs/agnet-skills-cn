@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nbr survey sem for this task
   - Help me apply nbr survey sem to my current project
-name_zh: "南开管理评论问卷与结构方程模型"
+name_zh: "《南开管理评论》问卷与结构方程模型"
 description_zh: "分析《南开管理评论》稿件的问卷数据：CFA 拟合指数门槛、Bootstrap 中介检验、调节与简单斜率、被调节的中介指数，以及嵌套数据的 ICC 判断和多层 HLM 建模。"
 examples_zh:
   - "问卷数据要跑被调节的中介，按《南开管理评论》要求怎么报 Bootstrap 和指数？"

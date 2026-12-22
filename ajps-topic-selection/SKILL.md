@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ajps topic selection for this task
   - Help me apply ajps topic selection to my current project
-name_zh: "美国政治学杂志选题定位"
+name_zh: "《American Journal of Political Science》选题定位"
 description_zh: "评估政治学选题是否契合 AJPS 并选择投稿类型（Article、Research Note 或 Correspondence）；AJPS 偏好识别清晰、结论可推广且有量化倾向的研究，技能帮助你凝练问题并做投稿前匹配评估。"
 examples_zh:
   - "我这个比较政治选题够不够 AJPS 级别，还是只适合子领域期刊"

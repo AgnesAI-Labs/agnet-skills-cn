@@ -15,7 +15,7 @@ tags:
 examples:
   - Use progress in materials science for this task
   - Help me apply progress in materials science to my current project
-name_zh: "材料科学进展选刊定位"
+name_zh: "《Progress in Materials Science》选刊定位"
 description_zh: "判断材料科学稿件是否适合 Progress in Materials Science（Elsevier）：该刊只收覆盖活跃重要领域的权威、全面、批判性综述，看重覆盖广度、批判深度和学派平衡，狭小的 mini-review 或无综合的文献汇总不合适；很多文章走邀稿或预先提案流程。技能提供定位、综述门槛、提案路线、体例与直接拒稿判断。"
 examples_zh:
   - "我这篇材料计算综述想投 Progress in Materials Science，帮我看看是否够全面批判"

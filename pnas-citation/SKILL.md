@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas citation for this task
   - Help me apply pnas citation to my current project
-name_zh: "PNAS 引用格式"
+name_zh: "《Proceedings of the National Academy of Sciences》引用格式"
 description_zh: "把参考文献转换成 PNAS 的数字编号引用格式：按正文出现顺序编号、单一编号文献列表、完整作者列表、期刊名缩写，并提供文章/书/章节/数据集/预印本的格式及作者—年份到 PNAS 的转换。"
 examples_zh:
   - "帮我把这篇论文的 APA 引用全部改成 PNAS 的数字编号格式"

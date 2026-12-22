@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jle topic selection for this task
   - Help me apply jle topic selection to my current project
-name_zh: "法律与经济学杂志选题定位"
+name_zh: "《The Journal of Law and Economics》选题定位"
 description_zh: "研判法经济学项目是否更适合 JLE 而非 Journal of Legal Studies、JLEO 或 ALER，并提炼其核心法律或监管问题。"
 examples_zh:
   - "这个法院判决数据的研究该投 JLE 还是 JLS，帮我评估期刊匹配"

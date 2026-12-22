@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jeea workflow for this task
   - Help me apply jeea workflow to my current project
-name_zh: "欧洲经济学会杂志项目流程"
+name_zh: "《Journal of the European Economic Association》项目流程"
 description_zh: "JEEA 投稿流程的路由器，按选题、识别、模型、稳健性、图表、投稿到审稿回复的阶段，判断下一步该调用哪个 jeea 子技能，并说明各环节的先后关系。"
 examples_zh:
   - "我准备投 JEEA，帮我梳理从选题到回复审稿的完整流程"

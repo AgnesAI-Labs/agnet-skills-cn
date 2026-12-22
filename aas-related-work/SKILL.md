@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aas related work for this task
   - Help me apply aas related work to my current project
-name_zh: "自动化学报相关工作"
+name_zh: "《自动化学报》相关工作"
 description_zh: "为《自动化学报》撰写以增量（delta）为先的相关工作与综述：按主题簇归纳代表作及其局限，覆盖控制/自动化/模式识别奠基工作、最接近的 3–5 篇与近两年进展，用对比表界定本文创新，避免被初审判为重复前人。"
 examples_zh:
   - "帮我按“他们做了什么—局限—本文突破”的结构重写这篇自动化学报稿件的相关工作"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aejmic writing style for this task
   - Help me apply aejmic writing style to my current project
-name_zh: "AEJ 微观经济学写作规范"
-description_zh: "按 AEA 体例打磨《美国经济杂志：微观经济学》（AEJ: Micro）稿件文字，重点是把摘要和引言写成先抛问题、再讲模型与主结果的叙事弧线，让广泛微观读者一眼看懂贡献。适合结果被模型细节淹没时使用。"
+name_zh: "《American Economic Journal: Microeconomics》写作规范"
+description_zh: "按 AEA 体例打磨《American Economic Journal: Microeconomics》（AEJ: Micro）稿件文字，重点是把摘要和引言写成先抛问题、再讲模型与主结果的叙事弧线，让广泛微观读者一眼看懂贡献。适合结果被模型细节淹没时使用。"
 examples_zh:
   - "我的 AEJ Micro 引言一上来就写符号和模型，怎么改成先讲问题再给结果？"
   - "帮我把摘要重写，让它直接说出主结果而不是罗列我们做了什么"

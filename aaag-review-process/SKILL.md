@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aaag review process for this task
   - Help me apply aaag review process to my current project
-name_zh: "美国地理学家协会会刊审稿流程"
-description_zh: "说明《美国地理学家协会会刊》如何评审稿件：按四个领域分派学科编辑、双匿名评审、1–3 位审稿人（其中一位为编辑或其代表）、决定类别以及哪些情况会被直接拒稿。适合投稿前预判审稿意见或解释决定信。"
+name_zh: "《Annals of the American Association of Geographers》审稿流程"
+description_zh: "说明《Annals of the American Association of Geographers》如何评审稿件：按四个领域分派学科编辑、双匿名评审、1–3 位审稿人（其中一位为编辑或其代表）、决定类别以及哪些情况会被直接拒稿。适合投稿前预判审稿意见或解释决定信。"
 examples_zh:
   - "投稿 Annals 前想了解一下它的双匿名审稿流程和 desk reject 的常见原因"
   - "我这篇稿子应该选 Annals 的哪个领域，审稿人和决定流程会有什么不同？"

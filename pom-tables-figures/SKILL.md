@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pom tables figures for this task
   - Help me apply pom tables figures to my current project
-name_zh: "POM 图表制作"
-description_zh: "《生产与运营管理》（POM）稿件的图表设计：结果表、比较静态与敏感性图、模型示意图、实证表和仿真图，并决定哪些留在 32 页正文、哪些移到在线 e-companion。只设计图表，不执行分析。"
+name_zh: "《Production and Operations Management》图表制作"
+description_zh: "《Production and Operations Management》（POM）稿件的图表设计：结果表、比较静态与敏感性图、模型示意图、实证表和仿真图，并决定哪些留在 32 页正文、哪些移到在线 e-companion。只设计图表，不执行分析。"
 examples_zh:
   - "帮我把 POM 稿件的敏感性分析图整理得更自明，并决定放正文还是 e-companion"
   - "我的 POM 实证表太乱，按 32 页预算重排并精简到核心结果"

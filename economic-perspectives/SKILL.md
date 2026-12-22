@@ -14,7 +14,7 @@ tags:
 examples:
   - Use economic perspectives for this task
   - Help me apply economic perspectives to my current project
-name_zh: "经济学动态投稿定位"
+name_zh: "《经济学动态》投稿定位"
 description_zh: "《经济学动态》适合什么样的中文理论经济学稿件？本技能判断经济学前沿综述、学术争鸣和重大问题评论是否契合，核对约 8000 字篇幅、200 字摘要与篇尾注体例、匿名要求及拒稿风险。"
 examples_zh:
   - "我这篇综述新制度经济学前沿的稿子投《经济学动态》合适吗？"

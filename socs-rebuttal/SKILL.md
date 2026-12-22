@@ -14,7 +14,7 @@ tags:
 examples:
   - Use socs rebuttal for this task
   - Help me apply socs rebuttal to my current project
-name_zh: "社会学研究外审回复"
+name_zh: "《社会学研究》外审回复"
 description_zh: "起草《社会学研究》修改再投的逐条回复信：先修订正文再回应，分别答复匿名审稿人和编辑意见并保持匿名，重点处理问题意识、理论对话、机制与社会过程、定性可信度或定量解读等高频关切。"
 examples_zh:
   - "收到《社会学研究》的修改意见，帮我起草逐条回复信"

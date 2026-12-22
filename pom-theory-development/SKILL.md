@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pom theory development for this task
   - Help me apply pom theory development to my current project
-name_zh: "POM 模型与理论构建"
-description_zh: "为《生产与运营管理》（POM）稿件构建模型或机制：规范化假设、推导解析模型的均衡与命题，或为实证、行为研究发展运营管理假设。只搭论证，不跑分析也不框定贡献。"
+name_zh: "《Production and Operations Management》模型与理论构建"
+description_zh: "为《Production and Operations Management》（POM）稿件构建模型或机制：规范化假设、推导解析模型的均衡与命题，或为实证、行为研究发展运营管理假设。只搭论证，不跑分析也不框定贡献。"
 examples_zh:
   - "审稿人说我的 POM 模型假设在运营上没依据，帮我重新论证假设"
   - "这篇实证只有相关性，帮我补上运营管理机制和假设推导"

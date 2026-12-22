@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcrd author response for this task
   - Help me apply jcrd author response to my current project
-name_zh: "计算机研究与发展审稿回复"
+name_zh: "《计算机研究与发展》审稿回复"
 description_zh: "收到《计算机研究与发展》外审意见后撰写逐条答复与修回说明：把每条意见映射到可追踪的正文修改，在双盲约束下用中性措辞、礼貌反驳分歧意见，并整理标红修改稿和面向客座编辑的专题补充答复。"
 examples_zh:
   - "《计算机研究与发展》返修意见回来了，帮我按多轮修回的格式整理逐条答复和标红稿"

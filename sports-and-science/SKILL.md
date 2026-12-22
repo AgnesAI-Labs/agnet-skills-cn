@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sports and science for this task
   - Help me apply sports and science to my current project
-name_zh: "体育与科学投稿定位"
+name_zh: "《体育与科学》投稿定位"
 description_zh: "评估体育学稿件是否契合江苏省体育科学研究所主办的《体育与科学》：该刊重思辨性、跨学科、理论批判与方法论反思，欢迎学术对话、概念与理论批判、问题与方法论辩，常规问卷实证和应用训练稿偏弱。"
 examples_zh:
   - "我这篇体育概念反思的文章适合投《体育与科学》吗"

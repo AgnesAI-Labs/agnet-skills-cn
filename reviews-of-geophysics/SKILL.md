@@ -14,8 +14,8 @@ tags:
 examples:
   - Use reviews of geophysics for this task
   - Help me apply reviews of geophysics to my current project
-name_zh: "地球物理学评论期刊匹配"
-description_zh: "判断地球或空间科学综述是否适合《地球物理学评论》（Rev Geophys，AGU 与 Wiley 合办的高影响力邀稿综述刊）：看重权威综合、跨子学科整合与开放问题梳理，不发原创研究。"
+name_zh: "《Reviews of Geophysics》期刊匹配"
+description_zh: "判断地球或空间科学综述是否适合《Reviews of Geophysics》（Rev Geophys，AGU 与 Wiley 合办的高影响力邀稿综述刊）：看重权威综合、跨子学科整合与开放问题梳理，不发原创研究。"
 examples_zh:
   - "我写的这篇地球物理长综述适不适合投 Reviews of Geophysics？"
   - "帮我评估这份综述提案和 Reviews of Geophysics 的契合度与投稿路径"

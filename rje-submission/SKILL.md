@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rje submission for this task
   - Help me apply rje submission to my current project
-name_zh: "RJE 兰德经济学杂志投稿检查"
-description_zh: "通过 Wiley Research Exchange 提交《兰德经济学杂志》（RJE）前的最终检查：40/50 页双倍行距上限、100 词以内摘要、不退投稿费、Word/LaTeX 文件与 RJE 体例。"
+name_zh: "《The RAND Journal of Economics》投稿检查"
+description_zh: "通过 Wiley Research Exchange 提交《The RAND Journal of Economics》（RJE）前的最终检查：40/50 页双倍行距上限、100 词以内摘要、不退投稿费、Word/LaTeX 文件与 RJE 体例。"
 examples_zh:
   - "明天就要投 RJE，帮我做最后的格式和页数检查"
   - "帮我核对 RJE 的摘要字数、页数上限和投稿费要求"

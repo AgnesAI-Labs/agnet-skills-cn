@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jos supplementary for this task
   - Help me apply jos supplementary to my current project
-name_zh: "软件学报补充材料"
+name_zh: "《软件学报》补充材料"
 description_zh: "组织《软件学报》稿件的附录、补充材料与多媒体附件：判断哪些决定性内容必须留正文、哪些支撑细节可放附录或补充材料，规范补充材料类型格式和在线附件引用方式，并处理附录在评审与出版两阶段的不同处理。"
 examples_zh:
   - "我的《软件学报》论文正文太长，帮我把哪些推导和细节移到附录并写好引用"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mind writing style for this task
   - Help me apply mind writing style to my current project
-name_zh: "心灵写作规范"
+name_zh: "《Mind》写作规范"
 description_zh: "在约 8000 词篇幅内把 Mind 论文写得更易读：面向广泛的哲学读者，句子平实准确，技术符号和形式化内容都配通俗阐释，并在不丢论证的前提下压缩字数；只调整清晰度与表达经济性，不生成论点。"
 examples_zh:
   - "审稿人说我的 Mind 稿件太 technical 只适合专家读，帮我给形式化部分补上通俗解释"

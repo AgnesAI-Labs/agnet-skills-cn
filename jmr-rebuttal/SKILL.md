@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jmr rebuttal for this task
   - Help me apply jmr rebuttal to my current project
-name_zh: "营销研究杂志审稿回复"
-description_zh: "收到《营销研究杂志》（JMR）返修决定后，规划修订并起草逐条回复信：同时说服两位独立审稿人和共同主编，回应识别、精确统计和复现等严格性关切以及贡献层面的实质关切，并用 W 前缀的网络附录（Web Appendix）吸收新增分析而不破坏正文页数。"
+name_zh: "《Journal of Marketing Research》审稿回复"
+description_zh: "收到《Journal of Marketing Research》（JMR）返修决定后，规划修订并起草逐条回复信：同时说服两位独立审稿人和共同主编，回应识别、精确统计和复现等严格性关切以及贡献层面的实质关切，并用 W 前缀的网络附录（Web Appendix）吸收新增分析而不破坏正文页数。"
 examples_zh:
   - "收到 JMR 的 R&R，两位审稿人一个要更多稳健性一个说贡献不够，怎么统筹修订和回复？"
   - "新增的分析放不进 JMR 正文 50 页，帮我规划怎么挪到 W 开头的 Web Appendix 并写回复"

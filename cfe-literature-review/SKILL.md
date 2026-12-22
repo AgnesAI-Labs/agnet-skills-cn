@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cfe literature review for this task
   - Help me apply cfe literature review to my current project
-name_zh: "财经研究文献综述"
+name_zh: "《财经研究》文献综述"
 description_zh: "起草或修改《财经研究》文献综述：采用理论—实证—本文位置的三层结构，平衡中英文文献配比，把罗列式改成对话式，补上经典理论文献，并与本刊近三年同主题文章对话，最后衔接到边际贡献段。"
 examples_zh:
   - "帮我按理论—实证—本文位置三层结构重写《财经研究》的文献综述"

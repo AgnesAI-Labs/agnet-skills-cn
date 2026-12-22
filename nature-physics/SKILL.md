@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature physics for this task
   - Help me apply nature physics to my current project
-name_zh: "《自然·物理学》期刊匹配"
+name_zh: "《Nature Physics》期刊匹配"
 description_zh: "物理稿件与 Nature Physics 是否匹配：要求各子领域出现真正的概念推进，并能向广泛的物理学读者清楚讲述，强调对非本方向专家的框架表达而非精度上的增量。"
 examples_zh:
   - "我的凝聚态实验投 Nature Physics 需要怎样的概念提升？"

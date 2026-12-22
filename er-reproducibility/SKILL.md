@@ -14,7 +14,7 @@ tags:
 examples:
   - Use er reproducibility for this task
   - Help me apply er reproducibility to my current project
-name_zh: "经济研究可复现研究包"
+name_zh: "《经济研究》可复现研究包"
 description_zh: "为《经济研究》实证稿件整理可复现研究包：标准目录结构（data/raw、code、output 分离）、00_master.do 一键运行、数据可得性声明与 README，确保审稿人和录用后扩展资料提交时结果能被重跑。"
 examples_zh:
   - "帮我按《经济研究》的要求把 Stata 脚本整理成带 master do-file 的可复现研究包"

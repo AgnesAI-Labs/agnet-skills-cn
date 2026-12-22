@@ -15,7 +15,7 @@ tags:
 examples:
   - Use european heart journal for this task
   - Help me apply european heart journal to my current project
-name_zh: "欧洲心脏杂志期刊匹配"
+name_zh: "《European Heart Journal》期刊匹配"
 description_zh: "判断心血管稿件是否适合投欧洲心脏病学会旗舰期刊 European Heart Journal，关注能影响 ESC 指南的临床试验、泛欧注册登记分析和大规模流行病学，并检查临床相关性与投稿格式要求。"
 examples_zh:
   - "这篇心血管注册研究投 European Heart Journal 合适吗？"

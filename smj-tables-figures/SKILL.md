@@ -15,7 +15,7 @@ tags:
 examples:
   - Use smj tables figures for this task
   - Help me apply smj tables figures to my current project
-name_zh: "SMJ 图表制作"
+name_zh: "《Strategic Management Journal》图表制作"
 description_zh: "整理和制作 SMJ 论文的表格与图形，让每个展品脱离正文也能读懂：标准配置包括描述统计与相关矩阵、嵌套回归主结果表，以及展示效应或机制的图，并指出哪些表该放进附录。"
 examples_zh:
   - "帮我把 SMJ 稿子的回归表整理成主文标准配置"

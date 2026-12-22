@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jfr topic selection for this task
   - Help me apply jfr topic selection to my current project
-name_zh: "金融研究选题定位"
+name_zh: "《金融研究》选题定位"
 description_zh: "帮助把金融数据发现升级为《金融研究》偏好的选题：锚定金融机理与中国制度抓手，明确在货币政策、银行信贷、公司金融或金融市场四条主线中的贡献，判断是否值得冲该刊。"
 examples_zh:
   - "我有个信贷数据发现但讲不清金融问题，帮我提炼成《金融研究》的选题"

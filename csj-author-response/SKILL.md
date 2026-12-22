@@ -15,7 +15,7 @@ tags:
 examples:
   - Use csj author response for this task
   - Help me apply csj author response to my current project
-name_zh: "计算机科学审稿回复"
+name_zh: "《计算机科学》审稿回复"
 description_zh: "《计算机科学》采用期刊式多轮修回（小修/大修），技能帮助准备逐条答复信与修改说明：回应外审和编辑意见、区分小修与大修策略、在正文标注改动页码与图表位置、对不能采纳的意见礼貌给据，并提供中文答复信结构与模板。"
 examples_zh:
   - "收到《计算机科学》的大修意见了，帮我按期刊格式整理逐条答复信"

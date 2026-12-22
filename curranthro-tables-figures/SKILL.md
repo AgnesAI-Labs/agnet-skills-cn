@@ -15,7 +15,7 @@ tags:
 examples:
   - Use curranthro tables figures for this task
   - Help me apply curranthro tables figures to my current project
-name_zh: "当代人类学图表与展示材料"
+name_zh: "《Current Anthropology》图表与展示材料"
 description_zh: "设计 Current Anthropology 稿件的照片、地图、遗址平面图、器物图像、亲属关系图、转录文本和证据表等展示材料：要求自含、可读、符合各类型的图件数量上限和 TIFF/EPS 单独提交格式，并满足同意、授权和遗产伦理要求，避免在 CA✩ 公开评论中被质疑。"
 examples_zh:
   - "帮我设计 Current Anthropology 稿件的遗址平面图和亲属图，检查哪些需要授权"

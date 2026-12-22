@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecj writing style for this task
   - Help me apply ecj writing style to my current project
-name_zh: "经济学杂志写作风格"
+name_zh: "《The Economic Journal》写作风格"
 description_zh: "把 The Economic Journal 稿件润色成清晰、通识可读、经济学优先的行文：收紧语气与结构、统一引用与格式惯例，让非本领域的读者也能迅速抓住论证。"
 examples_zh:
   - "帮我把这篇 EJ 稿件的引言改得更简洁直接，先讲清经济学问题再说方法"

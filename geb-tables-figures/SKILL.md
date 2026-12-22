@@ -15,7 +15,7 @@ tags:
 examples:
   - Use geb tables figures for this task
   - Help me apply geb tables figures to my current project
-name_zh: "博弈与经济行为图表制作"
+name_zh: "《Games and Economic Behavior》图表制作"
 description_zh: "为 Games and Economic Behavior 稿件设计收益矩阵、扩展式博弈树、均衡结果表和实验图，让策略结构与形式化结果对博弈论专业读者一目了然。"
 examples_zh:
   - "帮我用扩展式博弈树重画 GEB 论文里的博弈结构，别再用文字描述"

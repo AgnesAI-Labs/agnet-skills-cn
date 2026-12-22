@@ -14,8 +14,8 @@ tags:
 examples:
   - Use pom rebuttal for this task
   - Help me apply pom rebuttal to my current project
-name_zh: "POM 审稿回复"
-description_zh: "在《生产与运营管理》（POM）修改重投后，给部门编辑和审稿人写逐条回复与修改说明：协调相互冲突的审稿要求，安排正文与在线 e-companion 的内容分配，并守住 32 页上限。先改稿再写信。"
+name_zh: "《Production and Operations Management》审稿回复"
+description_zh: "在《Production and Operations Management》（POM）修改重投后，给部门编辑和审稿人写逐条回复与修改说明：协调相互冲突的审稿要求，安排正文与在线 e-companion 的内容分配，并守住 32 页上限。先改稿再写信。"
 examples_zh:
   - "收到 POM 的 R&R，帮我把两位审稿人冲突的意见整理成给部门编辑的回复"
   - "POM 修改稿超过 32 页，帮我决定哪些内容移到 e-companion 并在回复里说明"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use revedres comprehensiveness and balance for this task
   - Help me apply revedres comprehensiveness and balance to my current project
-name_zh: "RER 教育研究评论全面性与平衡性"
-description_zh: "检验《教育研究评论》（RER）综述或元分析的全面性与稳健性：举证检索饱和、点名遗漏检验、灰色文献与语言覆盖，以及异质性、发表偏倚和敏感性分析。"
+name_zh: "《Review of Educational Research》全面性与平衡性"
+description_zh: "检验《Review of Educational Research》（RER）综述或元分析的全面性与稳健性：举证检索饱和、点名遗漏检验、灰色文献与语言覆盖，以及异质性、发表偏倚和敏感性分析。"
 examples_zh:
   - "我的 RER 系统综述被问是不是漏了研究，帮我做一次遗漏检验"
   - "这篇元分析只有合并效应没有异质性和敏感性分析，按 RER 要求补齐"

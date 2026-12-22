@@ -15,7 +15,7 @@ tags:
 examples:
   - Use wber topic selection for this task
   - Help me apply wber topic selection to my current project
-name_zh: "世界银行经济评论选题定位"
+name_zh: "《The World Bank Economic Review》选题定位"
 description_zh: "判断一个发展经济学问题是否适合投 WBER，并帮助把研究框定到 WBER 的双重门槛上：可信的实证与清晰的政策相关性缺一不可；技能帮你在 JDE、World Development、Research Observer 与 WBER 之间选定出口并锁定问题。"
 examples_zh:
   - "我这个发展经济学题目该投 WBER 还是 JDE，帮我判断"

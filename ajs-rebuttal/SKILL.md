@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ajs rebuttal for this task
   - Help me apply ajs rebuttal to my current project
-name_zh: "美国社会学杂志审稿回复"
+name_zh: "《American Journal of Sociology》审稿回复"
 description_zh: "应对 AJS 的修改重投（R&R）决策信，撰写面向多位匿名审稿人与编辑的逐条回复信，也适用于 AJS 传统的 Comment 与作者 Reply 往来，强调冷静、具体、以证据回应。"
 examples_zh:
   - "收到 AJS 的 R&R，帮我写逐条回应审稿人和编辑的回复信"

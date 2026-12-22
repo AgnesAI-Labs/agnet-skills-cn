@@ -15,7 +15,7 @@ tags:
 examples:
   - Use wsdm camera ready for this task
   - Help me apply wsdm camera ready to my current project
-name_zh: "WSDM 会议最终版准备"
+name_zh: "WSDM 最终版准备"
 description_zh: "处理 WSDM 录用后的 camera-ready：去匿名顺序、ACM 版权与 TAPS 流程编入 Digital Library 论文集、CCS 概念与关键词、页数核对、产物链接恢复以及冬季单 track 会议的注册与报告义务。"
 examples_zh:
   - "WSDM 录用了，帮我把 ACM 版权表、去匿名和 TAPS 流程按顺序列一遍"

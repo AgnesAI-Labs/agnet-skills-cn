@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecta identification for this task
   - Help me apply ecta identification to my current project
-name_zh: "计量经济学识别策略"
+name_zh: "《Econometrica》识别策略"
 description_zh: "夯实 Econometrica 稿件的识别与推断形式基础：估计量的识别条件和渐近分布理论，或理论模型的公理与存在唯一性，在写证明和模拟之前先做压力测试。"
 examples_zh:
   - "我的估计量只证了一致性，还没给渐近分布，帮我检查 Econometrica 需要的识别与极限理论条件"

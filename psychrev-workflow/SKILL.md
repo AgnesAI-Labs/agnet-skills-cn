@@ -14,8 +14,8 @@ tags:
 examples:
   - Use psychrev workflow for this task
   - Help me apply psychrev workflow to my current project
-name_zh: "心理学评论项目流程"
-description_zh: "决定下一步该调用哪个 psychrev 子技能，或把一篇《心理学评论》（Psychological Review）理论或形式模型稿件从问题框定排到审稿修订的整个流程。只做路由，不替代各专项技能。"
+name_zh: "《Psychological Review》项目流程"
+description_zh: "决定下一步该调用哪个 psychrev 子技能，或把一篇《Psychological Review》理论或形式模型稿件从问题框定排到审稿修订的整个流程。只做路由，不替代各专项技能。"
 examples_zh:
   - "刚开始写一篇 Psychological Review 理论文章，该按什么顺序推进"
   - "我的《心理学评论》稿件卡在预测推导部分，下一步该用哪个技能"

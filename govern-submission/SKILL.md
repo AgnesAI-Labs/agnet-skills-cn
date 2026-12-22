@@ -14,7 +14,7 @@ tags:
 examples:
   - Use govern submission for this task
   - Help me apply govern submission to my current project
-name_zh: "Governance 投稿检查"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》投稿检查"
 description_zh: "在 Wiley 投稿系统提交 Governance 稿件前做最终核对：双盲匿名与单独标题页、正文不超过 9000 词、约 150 词摘要、数据可用性声明、ORCID 以及期刊范围自查，帮助避免格式退稿；不负责撰写内容。"
 examples_zh:
   - "明天要投 Governance，帮我检查匿名化、9000 字上限和摘要长度是否合规"

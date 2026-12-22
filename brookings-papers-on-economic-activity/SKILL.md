@@ -16,7 +16,7 @@ tags:
 examples:
   - Use brookings papers on economic activity for this task
   - Help me apply brookings papers on economic activity to my current project
-name_zh: "BPEA 期刊匹配"
+name_zh: "《Brookings Papers on Economic Activity》期刊匹配"
 description_zh: "判断宏观政策稿件是否适合 Brookings Papers on Economic Activity，这一 Brookings 会议导向的实时宏观经济与政策期刊强调会议报告、讨论人评论和影响当前政策辩论的定位。"
 examples_zh:
   - "我这篇财政政策论文适合投 BPEA 吗？"

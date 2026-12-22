@@ -15,7 +15,7 @@ tags:
 examples:
   - Use orgstud literature positioning for this task
   - Help me apply orgstud literature positioning to my current project
-name_zh: "组织研究文献定位"
+name_zh: "《Organization Studies》文献定位"
 description_zh: "做好 Organization Studies 的文献定位：确定论文加入的具体理论对话，论证该领域的已知、所缺和本文补上的精确缺口。文献部分不是中立综述，而是为理论主张赢得资格的论证；技能帮助识别正确的对话者、准确且善意地解读其工作，并回应“这不早就知道了吗”类质疑。"
 examples_zh:
   - "我的文献综述像在列清单，帮我按 Organization Studies 的标准把它改成有论证的对话定位"

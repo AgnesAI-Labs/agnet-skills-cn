@@ -14,8 +14,8 @@ tags:
 examples:
   - Use qe rebuttal for this task
   - Help me apply qe rebuttal to my current project
-name_zh: "定量经济学审稿回复"
-description_zh: "收到《定量经济学》（QE）的修改重投或有条件大修决定后，制定修订策略并撰写答复信：QE 的处理联合主编会在信中给审稿意见排序，明确哪些是必须回应的约束项、哪些可选，修订窗口通常约 12 个月。技能只组织修订和答复，不重做分析。"
+name_zh: "《Quantitative Economics》审稿回复"
+description_zh: "收到《Quantitative Economics》（QE）的修改重投或有条件大修决定后，制定修订策略并撰写答复信：QE 的处理联合主编会在信中给审稿意见排序，明确哪些是必须回应的约束项、哪些可选，修订窗口通常约 12 个月。技能只组织修订和答复，不重做分析。"
 examples_zh:
   - "QE 给了修改机会，两位审稿人意见冲突，帮我制定修订优先级并写回复信"
   - "帮我解读 Quantitative Economics 处理编辑的来信，确定哪些意见必须满足并规划 12 个月修订"

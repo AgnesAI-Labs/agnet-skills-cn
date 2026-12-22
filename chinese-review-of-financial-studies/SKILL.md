@@ -16,8 +16,8 @@ tags:
 examples:
   - Use chinese review of financial studies for this task
   - Help me apply chinese review of financial studies to my current project
-name_zh: "金融评论期刊定位"
-description_zh: "判断中文金融稿件是否适合《金融评论》：该刊由中国社科院金融研究所主办、2009 年创刊、不收版面费，覆盖金融理论与政策、资本市场、银行体系、公司金融、金融风险与开放，重视规范理论框架和交流引用规范，并提供摘要与 JEL 体例和投稿复核。"
+name_zh: "《金融评论》期刊定位"
+description_zh: "判断中文金融稿件是否适合《Review of Finance》：该刊由中国社科院金融研究所主办、2009 年创刊、不收版面费，覆盖金融理论与政策、资本市场、银行体系、公司金融、金融风险与开放，重视规范理论框架和交流引用规范，并提供摘要与 JEL 体例和投稿复核。"
 examples_zh:
   - "这篇公司金融实证稿适合投《金融评论》吗？"
   - "按《金融评论》的摘要、关键词和 JEL 体例检查我的稿件"

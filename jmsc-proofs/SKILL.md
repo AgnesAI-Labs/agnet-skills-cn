@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmsc proofs for this task
   - Help me apply jmsc proofs to my current project
-name_zh: "管理科学学报命题证明"
+name_zh: "《管理科学学报》命题证明"
 description_zh: "陈述并证明《管理科学学报》稿件中的命题与定理：每个结果要有精确陈述、完整证明（放附录）和没有跳跃的逻辑链；该刊不接受有模型却证明不出性质的稿件。"
 examples_zh:
   - "我的模型有结论但没写成命题，帮我整理成可证伪的命题并补全证明"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use amanthro data analysis for this task
   - Help me apply amanthro data analysis to my current project
-name_zh: "美国人类学家数据分析"
-description_zh: "为《美国人类学家》(AA) 稿件执行并报告分析与阐释，涵盖严谨的民族志和质性推断、诚实的解释，以及生物人类学与考古学的定量分析，经受横跨四领域的专家匿名评审。"
+name_zh: "《American Anthropologist》数据分析"
+description_zh: "为《American Anthropologist》(AA) 稿件执行并报告分析与阐释，涵盖严谨的民族志和质性推断、诚实的解释，以及生物人类学与考古学的定量分析，经受横跨四领域的专家匿名评审。"
 examples_zh:
   - "帮我审查这篇民族志论文的阐释是否做到阐释即分析、有无过度推断"
   - "我的考古量化分析要投 AA，帮我按该刊标准整理结果和不确定性"

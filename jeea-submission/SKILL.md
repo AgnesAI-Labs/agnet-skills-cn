@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jeea submission for this task
   - Help me apply jeea submission to my current project
-name_zh: "欧洲经济学会杂志投稿检查"
+name_zh: "《Journal of the European Economic Association》投稿检查"
 description_zh: "通过 EEA 投稿系统提交 JEEA 前的最终核查：通讯作者须为在籍 EEA 会员、100 欧元投稿费、单盲格式、在线附录、禁用显著性星号的版式要求以及数据政策声明。"
 examples_zh:
   - "明天要投 JEEA，帮我检查会员资格、投稿费、文件和声明是否齐全"

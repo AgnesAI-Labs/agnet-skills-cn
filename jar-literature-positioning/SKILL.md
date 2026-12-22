@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jar literature positioning for this task
   - Help me apply jar literature positioning to my current project
-name_zh: "《会计研究杂志》文献定位"
-description_zh: "将《会计研究杂志》（JAR）稿件定位于会计学文献，说明所加入的学术对话、相对已有档案/披露/审计研究的边际贡献，以及为何适合 JAR 而非 TAR、JAE、RAST 或 CAR。"
+name_zh: "《Journal of Accounting Research》文献定位"
+description_zh: "将《Journal of Accounting Research》（JAR）稿件定位于会计学文献，说明所加入的学术对话、相对已有档案/披露/审计研究的边际贡献，以及为何适合 JAR 而非 TAR、JAE、RAST 或 CAR。"
 examples_zh:
   - "审稿人说我的 JAR 论文只是对旧文献的增量，帮我重新定位文献贡献"
   - "帮我说明这篇 JAR 稿件为什么更适合投 JAR 而不是 JAE 或 TAR"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jde topic selection for this task
   - Help me apply jde topic selection to my current project
-name_zh: "JDE 选题定位"
+name_zh: "《Journal of Development Economics》选题定位"
 description_zh: "判断研究问题是否属于 Journal of Development Economics 关心的一流发展经济学议题：中低收入经济体和经济发展过程，在识别和写作之前先检验选题契合度。"
 examples_zh:
   - "这个关于农村信贷可得性的选题够不够得上 Journal of Development Economics 的核心问题？"

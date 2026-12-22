@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sci rebuttal for this task
   - Help me apply sci rebuttal to my current project
-name_zh: "《科学》审稿回复"
+name_zh: "《Science》审稿回复"
 description_zh: "收到 Science（AAAS）审稿意见后分诊决定意见、排定补充实验优先级，并起草尊重、以证据为据且如实说明局限的逐条回复信，需在正文真正修改后再运行。"
 examples_zh:
   - "Science 审稿意见回来了，帮我判断要做哪些补充实验并写回复"

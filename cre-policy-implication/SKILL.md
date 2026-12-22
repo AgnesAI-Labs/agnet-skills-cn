@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cre policy implication for this task
   - Help me apply cre policy implication to my current project
-name_zh: "中国农村经济政策含义"
+name_zh: "《中国农村经济》政策含义"
 description_zh: "为《中国农村经济》稿件撰写或强化政策含义，把结论落到具体三农对象与制度层面（哪类农户、哪个环节、哪项政策），拒绝空泛的“加强完善推进”式套话。"
 examples_zh:
   - "我的政策建议太空了，按《中国农村经济》要求改写成落到农户类型的制度含义"

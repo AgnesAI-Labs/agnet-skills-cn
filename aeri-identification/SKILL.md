@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aeri identification for this task
   - Help me apply aeri identification to my current project
-name_zh: "AER Insights 识别策略"
-description_zh: "强化《美国经济评论：洞察》（AER: Insights）短稿的识别论证：实证设计的因果识别、结构模型的参数识别或实验的处理效应识别，要求用一两句话和一张核心图自洽地辨明可信度，因为短篇幅容不下冗长补救。"
+name_zh: "《American Economic Review: Insights》识别策略"
+description_zh: "强化《American Economic Review: Insights》（AER: Insights）短稿的识别论证：实证设计的因果识别、结构模型的参数识别或实验的处理效应识别，要求用一两句话和一张核心图自洽地辨明可信度，因为短篇幅容不下冗长补救。"
 examples_zh:
   - "AER Insights 篇幅这么短，我的 DID 识别怎么用一张图说清楚？"
   - "结构模型里这个参数靠什么识别？帮我用审稿人能接受的方式写出来"

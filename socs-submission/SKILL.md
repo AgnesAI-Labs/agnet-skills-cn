@@ -14,7 +14,7 @@ tags:
 examples:
   - Use socs submission for this task
   - Help me apply socs submission to my current project
-name_zh: "社会学研究投稿检查"
+name_zh: "《社会学研究》投稿检查"
 description_zh: "投《社会学研究》前的预检：核对文中夹注（作者，年：页）与文末按字母排列、中外文分列的参考文献体例，检查说明性脚注、摘要和关键词字数、官网投稿系统、匿名性与文档规范。"
 examples_zh:
   - "投《社会学研究》前帮我核对夹注、参考文献和脚注格式"

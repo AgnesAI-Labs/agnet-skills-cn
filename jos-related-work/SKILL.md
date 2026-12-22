@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jos related work for this task
   - Help me apply jos related work to my current project
-name_zh: "软件学报相关工作与综述"
+name_zh: "《软件学报》相关工作与综述"
 description_zh: "撰写《软件学报》稿件的工作或综述：按软件工程、系统软件、程序设计语言、数据库、网络与分布式、安全等分线整理文献，以「差异优先」讲清本文增量，并兼顾中英文文献和本刊近期论文。"
 examples_zh:
   - "帮我把这篇准备投《软件学报》的相关工作按软件学科分线重写，突出与已有工作的差异"

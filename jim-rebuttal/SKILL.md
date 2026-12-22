@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jim rebuttal for this task
   - Help me apply jim rebuttal to my current project
-name_zh: "国际营销学杂志审稿回复"
+name_zh: "《Journal of International Marketing》审稿回复"
 description_zh: "回应 JIM 的修改决定信：给审稿人要求分优先级，权衡是否补采新国家数据，并撰写逐条回复；管理返修轮次，具体分析修改由其他技能完成。"
 examples_zh:
   - "JIM 审稿人要求再加两个国家的样本，帮我判断该不该做并起草回复"

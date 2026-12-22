@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ecta topic selection for this task
   - Help me apply ecta topic selection to my current project
-name_zh: "计量经济学选题定位"
+name_zh: "《Econometrica》选题定位"
 description_zh: "判断一个结果是否足够一般、深刻且以方法驱动到能投 Econometrica，并把贡献表述打磨成一句话的定理或估计量加渐近性质，诊断选题契合度。"
 examples_zh:
   - "我这个新估计量算不算 Econometrica 级别的贡献，还是只是已知方法的应用？"

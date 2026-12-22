@@ -15,7 +15,7 @@ tags:
 examples:
   - Use foreign economics and management for this task
   - Help me apply foreign economics and management to my current project
-name_zh: "外国经济与管理期刊定位"
+name_zh: "《外国经济与管理》期刊定位"
 description_zh: "判断中文管理学稿件是否适合投上海财经大学主办的《外国经济与管理》，该刊侧重引介国外管理理论、中国情境检验与管理前沿综述，技能涵盖双盲匿名首页格式、官方投稿核查和常见拒稿风险。"
 examples_zh:
   - "这篇基于国外管理理论做中国情境检验的论文适合《外国经济与管理》吗？"

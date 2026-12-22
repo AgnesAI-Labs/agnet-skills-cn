@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnasnexus figures for this task
   - Help me apply pnasnexus figures to my current project
-name_zh: "PNAS Nexus 图表制作"
+name_zh: "《PNAS Nexus》图表制作"
 description_zh: "定稿 PNAS Nexus 的图表并控制图表预算：按页面长度限制计算图与表的占位，按栏宽设定尺寸和字号，展示数据点与样本量、定义误差棒和比例尺，使用色盲友好配色并保留原始图像以保证图像完整性。"
 examples_zh:
   - "按 PNAS Nexus 的页面预算，我这几张图要不要合并？"

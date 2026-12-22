@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jie rebuttal for this task
   - Help me apply jie rebuttal to my current project
-name_zh: "国际经济学杂志审稿回复"
+name_zh: "《Journal of International Economics》审稿回复"
 description_zh: "JIE 的 revise-and-resubmit 决定下来后起草回复信：回应国际贸易或开放经济宏观审稿人对引力/结构设定、识别和模型约束的质疑，并让修改保持在 JIE 范围与原创性门槛内。"
 examples_zh:
   - "拿到了 JIE 的 R&R，两位审稿人一个偏贸易一个偏宏观，帮我写逐条回复策略"

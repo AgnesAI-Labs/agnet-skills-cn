@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpart workflow for this task
   - Help me apply jpart workflow to my current project
-name_zh: "JPART 项目流程"
+name_zh: "《Journal of Public Administration Research and Theory》项目流程"
 description_zh: "JPART 投稿流程的入口路由器：按生命周期阶段把作者引导到对应 JPART 子技能，并始终以该刊的核心检验——公共管理理论贡献而非单纯实证发现——来把关。"
 examples_zh:
   - "刚开始准备 JPART 投稿，帮我判断现在该用哪个子技能"

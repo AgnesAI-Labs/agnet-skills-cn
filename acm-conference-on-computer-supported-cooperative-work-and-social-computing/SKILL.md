@@ -20,7 +20,7 @@ tags:
 examples:
   - Use acm conference on computer supported cooperative work and social computing for this task
   - Help me apply acm conference on computer supported cooperative work and social computing to my current project
-name_zh: "ACM CSCW 协同与社会计算会议匹配"
+name_zh: "ACM CSCW 会议匹配"
 description_zh: "面向协同系统、社交计算和群组工作的 CSCW 投稿评估：结合 ACM CSCW 偏重真实协作情境与社会技术分析的取向，判断论文是否适合，并说明贡献框架、证据标准、投稿周期、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇关于远程团队协作工具的质性研究适合投 CSCW 吗？"

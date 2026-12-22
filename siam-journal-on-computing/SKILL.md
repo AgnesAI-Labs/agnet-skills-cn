@@ -15,7 +15,7 @@ tags:
 examples:
   - Use siam journal on computing for this task
   - Help me apply siam journal on computing to my current project
-name_zh: "SIAM 计算杂志选题定位"
+name_zh: "《SIAM Journal on Computing》选题定位"
 description_zh: "面向理论计算机科学权威期刊 SIAM Journal on Computing（SICOMP），评估算法、复杂性、数据结构、密码学等稿件的理论贡献与证明严谨性，并给出体例核查和拒稿风险要点。"
 examples_zh:
   - "这篇关于流算法复杂度的论文投 SIAM Journal on Computing 需要补哪些证明？"

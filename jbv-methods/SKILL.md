@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jbv methods for this task
   - Help me apply jbv methods to my current project
-name_zh: "企业创业杂志研究设计"
+name_zh: "《Journal of Business Venturing》研究设计"
 description_zh: "设计或辩护 Journal of Business Venturing 稿件的创业研究方案：在创业面板、实验、定性过程研究和混合方法之间匹配理论优先的多元方法，并提前处理选择、生存和新型数据集问题。"
 examples_zh:
   - "我想研究创业团队如何调整商业模式，按 JBV 的偏好看该用定性过程研究还是实验设计？"

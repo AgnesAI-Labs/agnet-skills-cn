@@ -14,7 +14,7 @@ tags:
 examples:
   - Use crim theory building for this task
   - Help me apply crim theory building to my current project
-name_zh: "犯罪学理论构建"
+name_zh: "《Criminology》理论构建"
 description_zh: "把 Criminology 稿件的实证发现提升为领域级理论贡献：给出明确机制、适用边界和可观察含义，适用于检验、扩展或裁决犯罪学理论以及回应没有理论、只是发现的审稿评价。"
 examples_zh:
   - "审稿人说我的论文是无理论的纯发现，帮我构建机制和可观察含义"

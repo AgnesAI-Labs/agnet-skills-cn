@@ -16,7 +16,7 @@ tags:
 examples:
   - Use international symposium on experimental robotics for this task
   - Help me apply international symposium on experimental robotics to my current project
-name_zh: "ISER 实验机器人会议匹配"
+name_zh: "ISER 会议匹配"
 description_zh: "判断实验机器人、野外机器人、操作、导航、具身学习与真实世界验证论文是否适合投 ISER：贡献必须落在实验证据与真实性能上，并给出投稿周期检查、审稿回复准备和桌拒风险。"
 examples_zh:
   - "我的机械臂操作实验论文适合投 ISER 吗？"

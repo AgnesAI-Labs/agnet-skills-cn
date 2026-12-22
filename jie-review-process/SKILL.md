@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jie review process for this task
   - Help me apply jie review process to my current project
-name_zh: "国际经济学杂志审稿流程"
+name_zh: "《Journal of International Economics》审稿流程"
 description_zh: "解释 JIE 的编辑处理与审稿机制：常规、短文和 Prior Review Process 投稿类型，可携带 AER 等期刊审稿意见的加速通道，桌拒风险及贸易与宏观金融领域的编辑分流。"
 examples_zh:
   - "我手上有 REStud 的审稿意见，能用 JIE 的 Prior Review Process 加速吗"

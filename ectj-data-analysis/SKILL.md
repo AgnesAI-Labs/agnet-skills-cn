@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectj data analysis for this task
   - Help me apply ectj data analysis to my current project
-name_zh: "计量经济学杂志（EctJ）数据分析"
+name_zh: "《The Econometrics Journal》数据分析"
 description_zh: "设计与审查 The Econometrics Journal 投稿中的 Monte Carlo 模拟、实证应用、估计量比较、稳健性检验和计算复现细节：公开种子、软件版本与运行时间，并展示新方法如何改变实际应用结论。"
 examples_zh:
   - "帮我审计这篇 EctJ 稿件的 Monte Carlo 设计，看有没有和理论假设对齐"

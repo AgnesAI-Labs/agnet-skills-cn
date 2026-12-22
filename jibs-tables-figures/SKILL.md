@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jibs tables figures for this task
   - Help me apply jibs tables figures to my current project
-name_zh: "国际商务研究杂志图表制作"
+name_zh: "《Journal of International Business Studies》图表制作"
 description_zh: "整理 JIBS 投稿的表格与图，涵盖跨国描述统计、相关与结果表、测量不变性和共同方法偏差诊断表、跨层次交互图及国家覆盖地图，并按 JIBS 体例控制图表与字数预算。"
 examples_zh:
   - "帮我把这篇 JIBS 稿件的跨国样本表和国家覆盖地图按体例整理好"

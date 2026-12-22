@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ier tables figures for this task
   - Help me apply ier tables figures to my current project
-name_zh: "IER 图表制作"
+name_zh: "《International Economic Review》图表制作"
 description_zh: "改进 International Economic Review 稿件中的表格与图：让每个图表只回答一个问题，清楚呈现结构参数识别与精度、理论比较静态或回归的经济量级，并控制在 50 页总上限内，不生成底层数据。"
 examples_zh:
   - "我的结构模型参数表看不出识别和精度，帮我把 IER 表格重新设计一下"

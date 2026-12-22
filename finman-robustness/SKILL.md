@@ -14,7 +14,7 @@ tags:
 examples:
   - Use finman robustness for this task
   - Help me apply finman robustness to my current project
-name_zh: "财务管理稳健性检验"
+name_zh: "《Financial Management》稳健性检验"
 description_zh: "为 Financial Management 稿件筛选真正针对威胁的稳健性检验并砍掉机械堆砌，因为该刊明确不看重琐碎的稳健性测试；帮助区分哪些检验进正文、哪些归入网络附录，以及如何回应替代解释。"
 examples_zh:
   - "Financial Management 不重视堆稳健性表格，我该保留哪几项检验？"

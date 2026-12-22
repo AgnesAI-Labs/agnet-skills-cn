@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on information theory for this task
   - Help me apply ieee transactions on information theory to my current project
-name_zh: "IEEE TIT 期刊匹配"
+name_zh: "《IEEE Transactions on Information Theory》期刊匹配"
 description_zh: "评估信息论论文是否适合投 IEEE 信息论汇刊，要求以完整证明的定理为核心（如可达性与逆定理匹配、新界或极限刻画），并区分常规长文与 Correspondence 的定位。"
 examples_zh:
   - "我的信道容量论文适合投 IEEE Transactions on Information Theory 吗？"

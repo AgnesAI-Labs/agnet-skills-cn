@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jama study design for this task
   - Help me apply jama study design to my current project
-name_zh: "JAMA 研究设计"
+name_zh: "《JAMA》研究设计"
 description_zh: "为 JAMA 临床稿件锁定研究设计及内部效度保障（随机试验、队列、诊断研究或系统综述），强化设计选择、偏差与混杂控制及缺失数据处理；不负责选择报告清单或跑统计。"
 examples_zh:
   - "帮我决定这篇 JAMA 临床研究用队列还是病例对照，并说明怎么控制混杂"

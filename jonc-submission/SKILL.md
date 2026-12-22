@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jonc submission for this task
   - Help me apply jonc submission to my current project
-name_zh: "通信学报投稿检查"
+name_zh: "《通信学报》投稿检查"
 description_zh: "向《通信学报》正式提交前的投稿就绪审计：核对官网与 CBPT 系统、行文次序、中文题名≤20 字、中英文结构式摘要、关键词≥4、约 12000 字符篇幅、GB/T 7714 参考文献、知网查重 20% 红线以及审稿费 300 元/篇和版面费 600 元/面等要求。"
 examples_zh:
   - "帮我按《通信学报》投稿审计清单检查这篇稿件的题目字数、摘要和查重风险"

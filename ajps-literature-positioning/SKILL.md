@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ajps literature positioning for this task
   - Help me apply ajps literature positioning to my current project
-name_zh: "美国政治学杂志文献定位"
-description_zh: "帮《美国政治学杂志》（AJPS）稿件在政治学实证或理论争论中定位，同时在双盲评审下保持完全匿名：用第三人称引用自己的研究、不用“我们曾表明”之类措辞，避免引言中泄露作者身份。"
+name_zh: "《American Journal of Political Science》文献定位"
+description_zh: "帮《American Journal of Political Science》（AJPS）稿件在政治学实证或理论争论中定位，同时在双盲评审下保持完全匿名：用第三人称引用自己的研究、不用“我们曾表明”之类措辞，避免引言中泄露作者身份。"
 examples_zh:
   - "审稿人说我没进入政治学的大辩论，帮我重写 AJPS 引言贡献段"
   - "帮我检查 AJPS 稿件的自我引用有没有破坏双盲匿名"

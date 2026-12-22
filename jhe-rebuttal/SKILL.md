@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jhe rebuttal for this task
   - Help me apply jhe rebuttal to my current project
-name_zh: "JHE 健康经济学杂志审稿回复"
-description_zh: "收到《健康经济学杂志》（JHE）的 R&R 或拒后重投决定后，起草给审稿人的回复信和修订计划：把意见分为必做、可辩、可延后，并以编辑信作为优先级依据。"
+name_zh: "《Journal of Health Economics》审稿回复"
+description_zh: "收到《Journal of Health Economics》（JHE）的 R&R 或拒后重投决定后，起草给审稿人的回复信和修订计划：把意见分为必做、可辩、可延后，并以编辑信作为优先级依据。"
 examples_zh:
   - "收到 JHE 的 R&R，两位审稿人意见冲突，帮我规划回复策略"
   - "帮我按必须做、可以争、以后再做把 JHE 审稿意见分个类，再写回复信"

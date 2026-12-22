@@ -14,7 +14,7 @@ tags:
 examples:
   - Use expecon workflow for this task
   - Help me apply expecon workflow to my current project
-name_zh: "实验经济学项目流程"
+name_zh: "《Experimental Economics》项目流程"
 description_zh: "ExpEcon 投稿的总路由：按实验设计、理论、分析、写作、投稿到审稿回复的阶段，决定接下来该调用哪个 expecon-* 子技能，适用于 ESA 官方期刊的实验方法类稿件。"
 examples_zh:
   - "正在写 ExpEcon 论文，不确定下一步该用哪个环节的技能"

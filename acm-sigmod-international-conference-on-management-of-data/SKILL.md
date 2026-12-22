@@ -18,7 +18,7 @@ tags:
 examples:
   - Use acm sigmod international conference on management of data for this task
   - Help me apply acm sigmod international conference on management of data to my current project
-name_zh: "ACM SIGMOD 数据管理会议匹配"
+name_zh: "ACM SIGMOD 会议匹配"
 description_zh: "判断数据库系统、查询处理、事务、数据湖与面向数据系统的机器学习等稿件是否适合数据库旗舰会议 ACM SIGMOD，要求扎实的系统或算法贡献及真实负载，并附带投稿检查与审稿回复策略。"
 examples_zh:
   - "我的查询优化论文投 SIGMOD 够格吗？"

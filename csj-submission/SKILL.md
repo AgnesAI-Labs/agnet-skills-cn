@@ -14,7 +14,7 @@ tags:
 examples:
   - Use csj submission for this task
   - Help me apply csj submission to my current project
-name_zh: "计算机科学投稿检查"
+name_zh: "《计算机科学》投稿检查"
 description_zh: "向《计算机科学》官网 www.jsjkx.com 在线系统提交前的就绪审计：核对题名、中英文摘要、关键词、中图分类号、正文和 GB/T 7714 参考文献六件套，确认栏目或专题归属、单盲审稿下的署名与利益冲突声明、查重、建议不少于 8000 字及版面费优惠，并做退稿风险分诊。"
 examples_zh:
   - "明天要在 jsjkx.com 提交了，帮我按六件套检查稿件还缺什么"

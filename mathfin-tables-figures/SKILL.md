@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mathfin tables figures for this task
   - Help me apply mathfin tables figures to my current project
-name_zh: "数理金融图表制作"
+name_zh: "《Mathematical Finance》图表制作"
 description_zh: "为数学金融稿件准备图、数值表、定理关系图、附录展示项和算法伪代码，确保每个展示都服务于严谨结果，读起来是定理支撑而不是独立的实证金融证据。"
 examples_zh:
   - "帮我给这篇数理金融论文画定理关系图和数值收敛表"

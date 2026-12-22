@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cogpsych topic selection for this task
   - Help me apply cogpsych topic selection to my current project
-name_zh: "认知心理学选题定位"
+name_zh: "《Cognitive Psychology》选题定位"
 description_zh: "判断认知心理学项目是否适合投 Cognitive Psychology：该刊偏好较长的整合性、模型驱动研究，需要多实验项目配合形式模型带来实质理论推进，而不是单个孤立效应；帮助确定贡献形态。"
 examples_zh:
   - "我这个只有单个效应的小实验适合投 Cognitive Psychology 吗？帮我评估"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use annals of internal medicine for this task
   - Help me apply annals of internal medicine to my current project
-name_zh: "内科学年鉴匹配"
+name_zh: "《Annals of Internal Medicine》匹配"
 description_zh: "衡量内科学或临床证据类稿件是否适合投美国内科医师学会官方期刊 Annals of Internal Medicine；技能考察内科学临床研究、系统综述与指南的匹配度、证据门槛、体例及桌拒经验。"
 examples_zh:
   - "我的临床证据综述适不适合投 Annals of Internal Medicine"

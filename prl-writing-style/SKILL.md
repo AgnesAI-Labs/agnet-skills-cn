@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prl writing style for this task
   - Help me apply prl writing style to my current project
-name_zh: "物理评论快报写作风格"
+name_zh: "《Physical Review Letters》写作风格"
 description_zh: "按 APS 评论规范打磨 Physical Review Letters（PRL）正文：简洁直接、符号首次出现即定义且全文一致、主动语态优先，让非本子领域的物理学家也能读懂。属于后期语言润色，不重构结论，也不负责篇幅预算。"
 examples_zh:
   - "帮我润色这篇 PRL 正文，统一符号记号并去掉冗长的被动句"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cie policy implication for this task
   - Help me apply cie policy implication to my current project
-name_zh: "中国工业经济政策含义"
+name_zh: "《中国工业经济》政策含义"
 description_zh: "把《中国工业经济》文末的政策建议从「加强、完善、推进、深化」空话改成可操作建议：每条明确主体、作用节点、具体动作和对应本文哪条发现或异质性维度，并体现差异化施策。"
 examples_zh:
   - "文末政策建议全是加强完善推进，帮我根据实证结果和异质性改成可操作建议"

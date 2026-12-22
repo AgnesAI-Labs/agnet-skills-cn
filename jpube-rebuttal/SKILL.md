@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpube rebuttal for this task
   - Help me apply jpube rebuttal to my current project
-name_zh: "公共经济学杂志审稿回复"
+name_zh: "《Journal of Public Economics》审稿回复"
 description_zh: "收到 JPubE 修改或拒稿决定后制定应对策略：在单盲专家评审下梳理主编信中的约束性意见，把相互冲突的审稿要求排优先级并撰写回复信，也可评估是否使用唯一一次申诉。不重做分析。"
 examples_zh:
   - "JPubE 给了 major revision，两位审稿人要求冲突，帮我排优先级并写回复信"

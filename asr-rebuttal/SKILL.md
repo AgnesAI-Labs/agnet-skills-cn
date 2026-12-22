@@ -14,7 +14,7 @@ tags:
 examples:
   - Use asr rebuttal for this task
   - Help me apply asr rebuttal to my current project
-name_zh: "美国社会学评论审稿回复"
+name_zh: "《American Sociological Review》审稿回复"
 description_zh: "帮助撰写 American Sociological Review 修改重投的回复信，针对来自不同方法传统的审稿人逐条回应实质修改，并在满足质疑者的同时让编辑确信修订方向一致。"
 examples_zh:
   - "ASR 给了 R&R，审稿人一个偏定量一个偏定性，帮我写回复信"

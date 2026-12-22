@@ -15,7 +15,7 @@ tags:
 examples:
   - Use bjps review process for this task
   - Help me apply bjps review process to my current project
-name_zh: "BJPS 审稿流程"
+name_zh: "《British Journal of Political Science》审稿流程"
 description_zh: "解释 British Journal of Political Science 的双盲评审流程，通常至少两位审稿人加编辑团队初筛，梳理决策类别和审稿人关注点，帮助稿件避开编辑桌拒。"
 examples_zh:
   - "BJPS 的 desk screen 和双盲评审流程是怎样的？"

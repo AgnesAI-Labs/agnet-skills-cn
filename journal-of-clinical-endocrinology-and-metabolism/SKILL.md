@@ -16,8 +16,8 @@ tags:
 examples:
   - Use journal of clinical endocrinology and metabolism for this task
   - Help me apply journal of clinical endocrinology and metabolism to my current project
-name_zh: "《临床内分泌与代谢杂志》期刊匹配"
-description_zh: "《临床内分泌与代谢杂志》（JCEM，内分泌学会与牛津大学出版社合办）覆盖甲状腺、肾上腺、垂体、骨矿盐、生殖内分泌、肥胖、血脂到糖尿病等广泛内分泌器官。该技能评估临床内分泌或代谢研究是否对口，要求对诊断、治疗或病理生理有临床重要推进，纯动物研究或无人类转化的单中心病例系列契合度弱。"
+name_zh: "《Journal of Clinical Endocrinology and Metabolism》期刊匹配"
+description_zh: "《Journal of Clinical Endocrinology and Metabolism》（JCEM，内分泌学会与牛津大学出版社合办）覆盖甲状腺、肾上腺、垂体、骨矿盐、生殖内分泌、肥胖、血脂到糖尿病等广泛内分泌器官。该技能评估临床内分泌或代谢研究是否对口，要求对诊断、治疗或病理生理有临床重要推进，纯动物研究或无人类转化的单中心病例系列契合度弱。"
 examples_zh:
   - "我的甲状腺结节队列研究适合投 JCEM 吗？帮我评估临床推进和期刊匹配"
   - "帮我把这篇糖尿病代谢论文按《临床内分泌与代谢杂志》的临床证据和报告规范整理"

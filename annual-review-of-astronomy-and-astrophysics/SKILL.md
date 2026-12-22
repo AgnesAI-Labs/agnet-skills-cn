@@ -16,7 +16,7 @@ tags:
 examples:
   - Use annual review of astronomy and astrophysics for this task
   - Help me apply annual review of astronomy and astrophysics to my current project
-name_zh: "天文学与天体物理学年评匹配"
+name_zh: "《Annual Review of Astronomy and Astrophysics》匹配"
 description_zh: "综述提案是否适合投只发邀稿的 Annual Review of Astronomy and Astrophysics (ARA&A)？该刊不发表原创研究，技能涵盖期刊匹配、框架、证据门槛、体例、官方投稿复核及桌拒经验。"
 examples_zh:
   - "我想写一篇星系形成领域的综述，ARA&A 接受主动提案吗、门槛是什么"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use car submission for this task
   - Help me apply car submission to my current project
-name_zh: "当代会计研究投稿检查"
+name_zh: "《Contemporary Accounting Research》投稿检查"
 description_zh: "Contemporary Accounting Research 投稿前通过 Editorial Manager 的最终核对，含盲审稿件与独立标题页、作者声明、伦理审批核验、付款凭证、250/600 美元投稿费、篇幅摘要限制及数据完整性材料。"
 examples_zh:
   - "本周要投 CAR，帮我检查 Editorial Manager 需要的文件和付费证明"

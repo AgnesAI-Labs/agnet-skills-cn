@@ -14,7 +14,7 @@ tags:
 examples:
   - Use webconf submission for this task
   - Help me apply webconf submission to my current project
-name_zh: "WWW 会议投稿检查"
+name_zh: "WWW 投稿检查"
 description_zh: "在 WWW 摘要或全文截止前审查研究 track 投稿：十个 track 的取舍、单 PDF 12 页内正文 8 页加参考文献与附录的页数账、EasyChair 资料完整、作者名单锁定、7 篇投稿上限和双盲自查。"
 examples_zh:
   - "下周三就是 WWW 摘要截止，帮我查一下作者名单锁定和 12 页页数规则有没有踩线"

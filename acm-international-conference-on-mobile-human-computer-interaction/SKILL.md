@@ -19,7 +19,7 @@ tags:
 examples:
   - Use acm international conference on mobile human computer interaction for this task
   - Help me apply acm international conference on mobile human computer interaction to my current project
-name_zh: "ACM MobileHCI 移动人机交互会议匹配"
+name_zh: "ACM MobileHCI 会议匹配"
 description_zh: "移动交互、可穿戴界面、设备端传感、移动用户研究与交互设计论文的 MobileHCI 匹配：判断是否适合 ACM MobileHCI，并覆盖贡献框架、设备约束下的证据标准、投稿周期核查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇智能手表手势交互的用户研究适不适合投 MobileHCI？"

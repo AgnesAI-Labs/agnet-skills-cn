@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jms theory development for this task
   - Help me apply jms theory development to my current project
-name_zh: "管理研究杂志理论构建"
-description_zh: "构建《管理研究杂志》（JMS）稿件的理论论证：既包括演绎地建立机制并事先推出假设，也包括从定性资料中归纳抽象出构念和命题，应对审稿人“只是描述不是理论”的批评。"
+name_zh: "《Journal of Management Studies》理论构建"
+description_zh: "构建《Journal of Management Studies》（JMS）稿件的理论论证：既包括演绎地建立机制并事先推出假设，也包括从定性资料中归纳抽象出构念和命题，应对审稿人“只是描述不是理论”的批评。"
 examples_zh:
   - "我的定性研究被 JMS 审稿人说成只是描述，帮我从资料里抽象出构念和命题"
   - "帮我为这篇 JMS 稿件的假设补上机理论证，别只写 A 和 B 正相关"

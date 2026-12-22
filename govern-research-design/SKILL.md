@@ -15,7 +15,7 @@ tags:
 examples:
   - Use govern research design for this task
   - Help me apply govern research design to my current project
-name_zh: "Governance 研究设计"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》研究设计"
 description_zh: "为 Governance 稿件辩护研究设计，覆盖治理与制度的比较因果设计、定性与比较历史案例逻辑、混合方法和治理与制度测量，强调该刊对每种研究传统的自有评判标准；能强化设计，不写代码。"
 examples_zh:
   - "我打算用比较历史分析研究两国的地方政府改革，Governance 审稿人会怎么看我的案例设计？"

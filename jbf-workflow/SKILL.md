@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jbf workflow for this task
   - Help me apply jbf workflow to my current project
-name_zh: "银行与金融杂志项目流程"
+name_zh: "《Journal of Banking & Finance》项目流程"
 description_zh: "把 Journal of Banking & Finance 投稿从选题契合、文献定位、识别设计、银行面板数据处理、图表制作、Editorial Manager 投递、双匿名评审到返修答复串成一条流程，按当前阶段指到对应的 jbf 技能。"
 examples_zh:
   - "我刚开始准备一篇投 JBF 的银行信贷论文，现在该先做哪一步？"

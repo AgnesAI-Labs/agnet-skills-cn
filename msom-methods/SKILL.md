@@ -14,7 +14,7 @@ tags:
 examples:
   - Use msom methods for this task
   - Help me apply msom methods to my current project
-name_zh: "MSOM 方法设计"
+name_zh: "《Manufacturing & Service Operations Management》方法设计"
 description_zh: "让方法与运营问题匹配：为 MSOM 稿件选择分析模型类别与求解方法（闭式结构、数值计算或优化），或选择实证研究的识别策略，确保方法真正能产出关于运营决策的洞察。"
 examples_zh:
   - "我该走分析建模求闭式解，还是做实证识别？MSOM 的审稿人会怎么看？"

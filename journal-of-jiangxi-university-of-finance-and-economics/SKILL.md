@@ -17,7 +17,7 @@ tags:
 examples:
   - Use journal of jiangxi university of finance and economics for this task
   - Help me apply journal of jiangxi university of finance and economics to my current project
-name_zh: "江西财经大学学报期刊匹配"
+name_zh: "《江西财经大学学报》期刊匹配"
 description_zh: "评估财经理论、区域经济、会计金融与管理类稿件是否适合《江西财经大学学报》这一校本综合双月刊，区别于《当代财经》，并说明其双向匿名审稿、不收审稿费与版面费且发放稿酬的政策及投稿前核对要点。"
 examples_zh:
   - "这篇区域金融发展的稿子适合投《江西财经大学学报》吗？"

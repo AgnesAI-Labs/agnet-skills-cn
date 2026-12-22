@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpart research design for this task
   - Help me apply jpart research design to my current project
-name_zh: "JPART 研究设计"
+name_zh: "《Journal of Public Administration Research and Theory》研究设计"
 description_zh: "为 JPART 稿件辩护研究设计：涵盖针对公职人员与公众的调查、实验室和田野实验，因果观察设计、多层结构与混合方法，需把设计与理论相连并回应最大替代解释和预分析计划要求。"
 examples_zh:
   - "审稿人质疑我的 JPART 公务员调查实验的外在效度，帮我完善设计"

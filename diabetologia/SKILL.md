@@ -13,7 +13,7 @@ tags:
 examples:
   - Use diabetologia for this task
   - Help me apply diabetologia to my current project
-name_zh: "Diabetologia 期刊匹配"
+name_zh: "《Diabetologia》期刊匹配"
 description_zh: "面向 EASD 旗舰刊 Diabetologia 的选刊与定位工具，覆盖临床、流行病学及基础转化糖尿病研究的匹配度、机制和方法学门槛、报告指南与注册要求，以及 EASD 格式和拒稿风险判断。"
 examples_zh:
   - "我的胰岛 β 细胞机制研究适不适合投 Diabetologia，还是更适合临床内分泌刊物？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use crim workflow for this task
   - Help me apply crim workflow to my current project
-name_zh: "犯罪学投稿流程"
+name_zh: "《Criminology》投稿流程"
 description_zh: "Criminology 投稿的总入口，按科研生命周期和文章类型（Article 或 Research Note）把用户路由到对应的 crim 子技能，并首先确认稿件是否有犯罪学理论或测量贡献而非只报告相关关系。"
 examples_zh:
   - "我准备投 Criminology，该从哪个流程开始？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jebo rebuttal for this task
   - Help me apply jebo rebuttal to my current project
-name_zh: "JEBO 审稿回复"
+name_zh: "《Journal of Economic Behavior & Organization》审稿回复"
 description_zh: "收到 Journal of Economic Behavior & Organization 决定信后规划返修与回复：分诊返修意见，排序哪些让步、哪些据理力争，并在需要时重跑实验；只负责策略与回复信，不代跑新分析。"
 examples_zh:
   - "JEBO 的返修意见回来了，两位审稿人分歧很大，帮我把让步和反驳的顺序排出来"

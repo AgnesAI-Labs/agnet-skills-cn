@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jama structured abstract for this task
   - Help me apply jama structured abstract to my current project
-name_zh: "JAMA 结构化摘要"
+name_zh: "《JAMA》结构化摘要"
 description_zh: "撰写或审查 JAMA 结构化摘要与 Key Points 要点框，严格遵循 JAMA 的标题集合并在结果中给出量化数据，临床试验摘要需包含试验注册号；不负责研究设计或统计。"
 examples_zh:
   - "帮我把这段单段摘要改成 JAMA 要求的结构化摘要，并补上效应量和置信区间"

@@ -13,7 +13,7 @@ tags:
 examples:
   - Use gastroenterology for this task
   - Help me apply gastroenterology to my current project
-name_zh: "胃肠病学期刊匹配"
+name_zh: "《Gastroenterology》期刊匹配"
 description_zh: "消化道与肝病学稿件投美国胃肠病学会旗舰刊 Gastroenterology 前的契合评估：该刊同时看重机制性基础与转化科学以及临床试验，技能覆盖其定位、证据门槛、行文体例与投稿前核查。"
 examples_zh:
   - "我的肠道菌群机制研究适合投 Gastroenterology 吗？"

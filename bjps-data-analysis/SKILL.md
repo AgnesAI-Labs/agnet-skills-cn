@@ -15,7 +15,7 @@ tags:
 examples:
   - Use bjps data analysis for this task
   - Help me apply bjps data analysis to my current project
-name_zh: "BJPS 数据分析"
+name_zh: "《British Journal of Political Science》数据分析"
 description_zh: "针对 British Journal of Political Science 稿件分析结果的执行与报告，强调如实不确定性、稳健性和三角验证，按 DA-RT 要求在录用时归档数据与代码，面向定量的实验与计算研究。"
 examples_zh:
   - "帮我按 BJPS 要求检查回归分析的稳健性和复现代码"

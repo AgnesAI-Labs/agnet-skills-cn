@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of urban economics for this task
   - Help me apply journal of urban economics to my current project
-name_zh: "JUE 城市经济学期刊匹配"
+name_zh: "《Journal of Urban Economics》期刊匹配"
 description_zh: "评估城市、区域与空间经济学稿件是否适合 Journal of Urban Economics，聚焦集聚、住房、地方劳动力市场、交通与地方政策，要求以可信识别或空间均衡模型回答空间经济问题，并给出框定和投稿前检查。"
 examples_zh:
   - "这篇住房限购与人口流动的稿子适合投 Journal of Urban Economics 吗？"

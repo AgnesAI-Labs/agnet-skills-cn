@@ -16,7 +16,7 @@ tags:
 examples:
   - Use international symposium on computer architecture for this task
   - Help me apply international symposium on computer architecture to my current project
-name_zh: "ISCA 计算机体系结构会议匹配"
+name_zh: "ISCA 会议匹配"
 description_zh: "判断处理器架构、存储系统、加速器、数据中心与架构评估论文是否适合投 ISCA：要求严谨的仿真或硬件证据和清晰的架构洞见，并提供会议定位、投稿周期与桌拒风险判断。"
 examples_zh:
   - "我的加速器架构论文适合投 ISCA 吗？"

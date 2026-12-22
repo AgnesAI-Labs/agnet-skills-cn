@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecopol workflow for this task
   - Help me apply ecopol workflow to my current project
-name_zh: "经济政策项目流程"
+name_zh: "《Economic Policy》项目流程"
 description_zh: "Economic Policy 投稿全流程的总路由：从选题提案、识别与模型、panel 会议到会后修改发表，根据当前阶段指引使用哪个 ecopol-* 子技能。"
 examples_zh:
   - "我准备向 Economic Policy 提案，现在该从哪个子技能开始做？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use smr rebuttal for this task
   - Help me apply smr rebuttal to my current project
-name_zh: "SMR 审稿回复"
+name_zh: "《Sociological Methods & Research》审稿回复"
 description_zh: "回应 SMR 决定信，按该刊逐字复制审稿意见并在下方作答的格式撰写逐条回复与修改计划，针对性质推导、模拟、实证示例、软件和论述分别给出可核查的改动；不代替新分析。"
 examples_zh:
   - "收到 SMR 审稿意见，帮我按逐字引用的格式写回复信"

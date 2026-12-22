@@ -14,7 +14,7 @@ tags:
 examples:
   - Use er identification for this task
   - Help me apply er identification to my current project
-name_zh: "经济研究因果识别策略"
+name_zh: "《经济研究》因果识别策略"
 description_zh: "当实证识别是《经济研究》稿件瓶颈时，用 2019–2024 年的现代估计量与报告规范压力测试 DID、IV、RDD、DML 和事件研究设计，例如交叠 DID 的 Goodman-Bacon 分解与 Callaway-Sant'Anna 等异质性稳健估计量。"
 examples_zh:
   - "我的《经济研究》论文用了交叠 DID 但只跑了 TWFE，帮我按现代估计量补全识别策略"

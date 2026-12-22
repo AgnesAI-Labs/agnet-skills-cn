@@ -15,7 +15,7 @@ tags:
 examples:
   - Use est study design for this task
   - Help me apply est study design to my current project
-name_zh: "环境科学与技术研究设计"
+name_zh: "《Environmental Science & Technology》研究设计"
 description_zh: "为 ES&T 实验、采样活动或模拟研究打设计基础：确保环境相关性、设置对照与重复、闭合质量/能量平衡并把 QA/QC 计划前置，避免在审稿时被质疑设计无法支撑结论。"
 examples_zh:
   - "帮我审查这个环境采样方案在 ES&T 审稿时可能被挑什么问题"

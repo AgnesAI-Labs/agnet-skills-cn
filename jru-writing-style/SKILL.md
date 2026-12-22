@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jru writing style for this task
   - Help me apply jru writing style to my current project
-name_zh: "风险与不确定性杂志写作规范"
-description_zh: "打磨《风险与不确定性杂志》（JRU）稿件行文，让决策模型及其测量传递得精确：摘要直接点明所动的原语、方法和核心数值，引言讲清决策理论主张，符号全文一致。只做表达润色，不编造证据或引用。"
+name_zh: "《Journal of Risk and Uncertainty》写作规范"
+description_zh: "打磨《Journal of Risk and Uncertainty》（JRU）稿件行文，让决策模型及其测量传递得精确：摘要直接点明所动的原语、方法和核心数值，引言讲清决策理论主张，符号全文一致。只做表达润色，不编造证据或引用。"
 examples_zh:
   - "我的 JRU 摘要只说研究风险偏好，帮我改成点明原语、方法和核心数值"
   - "文中 w(p) 前后定义不一致，帮我统一 JRU 稿件的符号和表述"

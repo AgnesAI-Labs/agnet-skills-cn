@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jbf submission for this task
   - Help me apply jbf submission to my current project
-name_zh: "银行与金融杂志投稿检查"
+name_zh: "《Journal of Banking & Finance》投稿检查"
 description_zh: "按 Elsevier Editorial Manager 的投递要求逐项核对 Journal of Banking & Finance 稿件：350 美元不可退投稿费、双匿名正文与单独标题页、150 词摘要、关键词、Highlights、SSRN 预印本、数据声明和生成式 AI 声明，提交前查漏。"
 examples_zh:
   - "下周要投 Journal of Banking & Finance，帮我按 Editorial Manager 的要求过一遍投稿前清单"

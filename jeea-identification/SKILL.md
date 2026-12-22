@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jeea identification for this task
   - Help me apply jeea identification to my current project
-name_zh: "欧洲经济学会杂志识别策略"
-description_zh: "《欧洲经济学会杂志》（JEEA）稿件的识别论证成为瓶颈时，检验实证设计的因果识别、结构模型的参数识别或理论结果所依赖的假设，按该刊面向广泛读者的标准在定稿图表前做压力测试。"
+name_zh: "《Journal of the European Economic Association》识别策略"
+description_zh: "《Journal of the European Economic Association》（JEEA）稿件的识别论证成为瓶颈时，检验实证设计的因果识别、结构模型的参数识别或理论结果所依赖的假设，按该刊面向广泛读者的标准在定稿图表前做压力测试。"
 examples_zh:
   - "我的双重差分用了交错处理时点，帮我按 JEEA 标准检验识别策略"
   - "结构模型的参数到底靠数据里什么识别出来，帮我梳理并回应审稿人"

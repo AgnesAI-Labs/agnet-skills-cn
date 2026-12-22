@@ -15,7 +15,7 @@ tags:
 examples:
   - Use hrm data analysis for this task
   - Help me apply hrm data analysis to my current project
-name_zh: "人力资源管理数据分析"
+name_zh: "《Human Resource Management》数据分析"
 description_zh: "解决 Human Resource Management 稿件估计与分析瓶颈：拟合 HLM/SEM、检验中介与跨层调节、论证聚合合理性，以及定性编码的规范流程；运行并验证分析，不负责研究设计。"
 examples_zh:
   - "我的 HRM 数据是员工嵌套在部门里，帮我选对多层模型并检验跨层调节"

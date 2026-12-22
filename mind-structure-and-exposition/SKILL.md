@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mind structure and exposition for this task
   - Help me apply mind structure and exposition to my current project
-name_zh: "心灵结构与论述"
+name_zh: "《Mind》结构与论述"
 description_zh: "在大约 8000 词的篇幅内安排 Mind 论文的论证顺序，做好路线图、前提次序、路标指引，并让结论只声称已被证明的内容；负责篇章架构，而非逐句润色。"
 examples_zh:
   - "我的 Mind 论文论点很好但读起来很乱，帮我重新安排章节顺序"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use car contribution framing for this task
   - Help me apply car contribution framing to my current project
-name_zh: "当代会计研究贡献凝练"
+name_zh: "《Contemporary Accounting Research》贡献凝练"
 description_zh: "把 Contemporary Accounting Research 稿件的实证结果凝练为明确的会计知识贡献与实践/准则启示，区分档案证据、实验机制或分析洞见三种路径，并在摘要中写出关键启示。"
 examples_zh:
   - "我的 CAR 稿子结果有了但会计贡献说不清，帮我凝练 contribution"

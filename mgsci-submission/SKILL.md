@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mgsci submission for this task
   - Help me apply mgsci submission to my current project
-name_zh: "INFORMS 管理科学投稿检查"
+name_zh: "《Management Science》投稿检查"
 description_zh: "在 ScholarOne 提交 Management Science 前的最终预检，包括七步上传流程、双盲匿名、作者-年份体例、79 美元投稿费及减免、数据与代码披露包和项目页链接、会议论文集披露。"
 examples_zh:
   - "这周要交 Management Science，帮我过一遍 ScholarOne 投稿检查清单"

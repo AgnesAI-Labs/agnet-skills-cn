@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rfs literature positioning for this task
   - Help me apply rfs literature positioning to my current project
-name_zh: "RFS 金融研究评论文献定位"
-description_zh: "锤炼《金融研究评论》（RFS）稿件的文献定位：精确界定相对 JF、JFE、RFS 既有研究的增量，把相关工作从罗列变成能凸显贡献的对比陈述。"
+name_zh: "《The Review of Financial Studies》文献定位"
+description_zh: "锤炼《The Review of Financial Studies》（RFS）稿件的文献定位：精确界定相对 JF、JFE、RFS 既有研究的增量，把相关工作从罗列变成能凸显贡献的对比陈述。"
 examples_zh:
   - "帮我重写 RFS 稿件的相关工作，说清楚和最近 JF/JFE 论文的区别"
   - "审稿人说我和某篇 RFS 论文太像，帮我重新做文献定位"

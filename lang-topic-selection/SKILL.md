@@ -15,7 +15,7 @@ tags:
 examples:
   - Use lang topic selection for this task
   - Help me apply lang topic selection to my current project
-name_zh: "Language 选题定位"
+name_zh: "《Language》选题定位"
 description_zh: "判断语言学研究是否适合美国语言学会旗舰刊《Language》，并帮助框定问题：它覆盖所有子领域，要求的是整个学科都能理解、有理论根基的贡献，而非单一语言描写或单一框架内的结果。"
 examples_zh:
   - "我这个汉语方言声调研究够不够投 Language 的门槛"

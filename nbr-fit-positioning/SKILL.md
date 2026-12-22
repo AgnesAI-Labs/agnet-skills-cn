@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nbr fit positioning for this task
   - Help me apply nbr fit positioning to my current project
-name_zh: "南开管理评论对口判断与改投"
+name_zh: "《南开管理评论》对口判断与改投"
 description_zh: "在投入修改前判断稿件是否对口《南开管理评论》，并指出改投去向：数理模型与运筹转《管理科学学报》，宏观政策评估转《管理世界》或《中国工业经济》，资本市场治理转《会计研究》或《金融研究》。"
 examples_zh:
   - "我这篇做数理优化的稿子适合投《南开管理评论》吗，还是该改投？"

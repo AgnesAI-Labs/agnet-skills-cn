@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jacs supplementary for this task
   - Help me apply jacs supplementary to my current project
-name_zh: "JACS 补充材料"
+name_zh: "《Journal of the American Chemical Society》补充材料"
 description_zh: "为 JACS 稿件组装并审查支持信息：完整的实验步骤、全部化合物的表征数据、关键谱图复印件以及晶体学 CIF 与 CCDC 编号，让独立化学家能够复现每个结果、确认每个结构；不决定该做哪些实验。"
 examples_zh:
   - "帮我按 JACS 要求整理支持信息，包括合成步骤、表征和谱图"

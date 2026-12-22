@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jim writing style for this task
   - Help me apply jim writing style to my current project
-name_zh: "国际营销学杂志写作规范"
+name_zh: "《Journal of International Marketing》写作规范"
 description_zh: "依 JIM 风格打磨稿件行文：200 词第三人称摘要、引言结构、严谨的文化表述和 AMA 期刊惯例，面向学术与全球营销实务读者。"
 examples_zh:
   - "帮我把这篇 JIM 摘要改成 200 词以内、结论先行的第三人称写法"

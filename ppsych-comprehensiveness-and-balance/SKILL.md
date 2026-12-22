@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ppsych comprehensiveness and balance for this task
   - Help me apply ppsych comprehensiveness and balance to my current project
-name_zh: "心理科学展望证据权衡与平衡"
-description_zh: "评估《心理科学展望》（PoPS）综述所引各项研究的证据分量，并校准跨领域覆盖的全面性与对立学派的平衡处理，避免把「领域已证实 X」说过头；也适合作者自查稿件是否偏向自己阵营。只做证据审计与公平性检查，不搭建论证主线，也不重跑分析。"
+name_zh: "《Perspectives on Psychological Science》证据权衡与平衡"
+description_zh: "评估《Perspectives on Psychological Science》（PoPS）综述所引各项研究的证据分量，并校准跨领域覆盖的全面性与对立学派的平衡处理，避免把「领域已证实 X」说过头；也适合作者自查稿件是否偏向自己阵营。只做证据审计与公平性检查，不搭建论证主线，也不重跑分析。"
 examples_zh:
   - "帮我审一下这篇 PoPS 综述的证据部分，看看引用的研究样本量和重复验证够不够撑起结论"
   - "我的综述写到改革派和传统派对立的部分了，帮我检查有没有过度偏向自己阵营"

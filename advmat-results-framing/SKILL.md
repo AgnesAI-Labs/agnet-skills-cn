@@ -15,7 +15,7 @@ tags:
 examples:
   - Use advmat results framing for this task
   - Help me apply advmat results framing to my current project
-name_zh: "先进材料结果呈现"
+name_zh: "《Advanced Materials》结果呈现"
 description_zh: "当 Advanced Materials 的结果扎实但核心进展与意义不够突出时，围绕「一个中心进展」重构叙事，把其余结果组织为支撑证据；也适用于 Communication 需要让开篇段落兼作摘要的情形。"
 examples_zh:
   - "我的数据都有了，但说不出核心进展是什么，帮我理出一条主线"

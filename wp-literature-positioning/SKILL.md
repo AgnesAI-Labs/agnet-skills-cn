@@ -15,8 +15,8 @@ tags:
 examples:
   - Use wp literature positioning for this task
   - Help me apply wp literature positioning to my current project
-name_zh: "世界政治文献定位"
-description_zh: "把《世界政治》稿件放进比较政治或国际关系的跨案例争论中，同时对话理论与实质文献，让贡献对研究其他国家或地区的学者也可见，而不是单国对话。"
+name_zh: "《World Politics》文献定位"
+description_zh: "把《World Politics》稿件放进比较政治或国际关系的跨案例争论中，同时对话理论与实质文献，让贡献对研究其他国家或地区的学者也可见，而不是单国对话。"
 examples_zh:
   - "审稿人说世界政治这篇只跟单国文献对话，帮我把它放进跨案例的比较政治争论里"
   - "帮我写世界政治投稿引言里的贡献段，区分于最接近的比较政治研究"

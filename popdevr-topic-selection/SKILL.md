@@ -15,8 +15,8 @@ tags:
 examples:
   - Use popdevr topic selection for this task
   - Help me apply popdevr topic selection to my current project
-name_zh: "人口与发展评论选题定位"
-description_zh: "判断一个项目是否适合投《人口与发展评论》（PDR）以及该选哪种文章类型：PDR 处在人口学与发展交叉处，核心标准是人口变化与社会、经济、环境变化及政策之间的广泛联系，而不是窄口径的估计。"
+name_zh: "《Population and Development Review》选题定位"
+description_zh: "判断一个项目是否适合投《Population and Development Review》（PDR）以及该选哪种文章类型：PDR 处在人口学与发展交叉处，核心标准是人口变化与社会、经济、环境变化及政策之间的广泛联系，而不是窄口径的估计。"
 examples_zh:
   - "这个养老与迁移的研究适合投 PDR 吗？"
   - "同事说我的稿子只是纯人口学估计，帮我判断 PDR 的选题契合度"

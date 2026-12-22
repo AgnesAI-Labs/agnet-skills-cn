@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmf review process for this task
   - Help me apply jmf review process to my current project
-name_zh: "婚姻与家庭杂志审稿流程"
-description_zh: "提前了解《婚姻与家庭杂志》（JMF）如何评审稿件：双盲匿名评审、编辑与通常三位审稿人的分工、约 21 天的审稿窗口、返修路径以及哪些情形会触发编辑直接处理稿件，帮助作者对照潜在审稿意见提前修改并预判周期。"
+name_zh: "《Journal of Marriage and Family》审稿流程"
+description_zh: "提前了解《Journal of Marriage and Family》（JMF）如何评审稿件：双盲匿名评审、编辑与通常三位审稿人的分工、约 21 天的审稿窗口、返修路径以及哪些情形会触发编辑直接处理稿件，帮助作者对照潜在审稿意见提前修改并预判周期。"
 examples_zh:
   - "JMF 投稿后一般多久出初审结果，返修和直接拒稿各是什么信号？"
   - "投稿前想知道 JMF 编辑在什么情况下会直接处理稿件，帮我梳理一下"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use commres research design for this task
   - Help me apply commres research design to my current project
-name_zh: "传播研究研究设计"
+name_zh: "《Communication Research》研究设计"
 description_zh: "为 Communication Research 稿件辩护研究设计：实验、面板调查和内容分析各自的设计规范，包括预注册、先验功效、刺激抽样、内容编码信度、因果识别和混淆变量控制，量化传播学标准。"
 examples_zh:
   - "帮我按 Communication Research 标准完善在线实验的预注册、功效分析和刺激抽样"

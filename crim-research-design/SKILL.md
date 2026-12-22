@@ -15,7 +15,7 @@ tags:
 examples:
   - Use crim research design for this task
   - Help me apply crim research design to my current project
-name_zh: "犯罪学研究设计"
+name_zh: "《Criminology》研究设计"
 description_zh: "为 Criminology 稿件辩护研究设计：定量因果识别、纵向与生命历程设计、犯罪生涯与轨迹方法、地点导向与实验设计，或定性案例选择与过程追踪，并回应暗数、选择和混杂质疑。"
 examples_zh:
   - "审稿人质疑我的纵向犯罪生涯设计的因果推断，帮我重写研究设计"

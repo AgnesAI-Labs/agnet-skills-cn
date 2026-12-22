@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arecon organizing framework for this task
   - Help me apply arecon organizing framework to my current project
-name_zh: "经济学年度评论分析框架"
-description_zh: "为《经济学年度评论》综述搭建统领全文的分析框架或分类体系，把文献清单变成关于该领域的论点，避免写成逐篇摘要的目录，并让相邻领域的经济学家也能一眼抓住主干。"
+name_zh: "《Annual Review of Economics》分析框架"
+description_zh: "为《Annual Review of Economics》综述搭建统领全文的分析框架或分类体系，把文献清单变成关于该领域的论点，避免写成逐篇摘要的目录，并让相邻领域的经济学家也能一眼抓住主干。"
 examples_zh:
   - "我的经济学年度评论草稿像一篇篇摘要的拼盘，帮我设计一个能统领全文的框架"
   - "这个领域的综述该选哪种框架类型，分类、统一机制、问题序列还是简单模型？"

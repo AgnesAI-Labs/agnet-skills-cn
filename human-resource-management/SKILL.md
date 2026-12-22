@@ -15,7 +15,7 @@ tags:
 examples:
   - Use human resource management for this task
   - Help me apply human resource management to my current project
-name_zh: "人力资源管理期刊匹配"
+name_zh: "《Human Resource Management》期刊匹配"
 description_zh: "评估战略人力资源管理或雇佣关系稿件是否适合 Wiley 出版的 Human Resource Management：该刊强调严谨研究与实务的桥接，要求清晰的理论贡献和可靠的实践启示，而非无理论问卷或纯概念文章；含期刊定位与初审拒稿提示。"
 examples_zh:
   - "我这篇关于远程办公与绩效的实证研究，投 Wiley 的 Human Resource Management 够不够格？"

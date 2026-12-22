@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asr research design for this task
   - Help me apply asr research design to my current project
-name_zh: "美国社会学评论研究设计"
+name_zh: "《American Sociological Review》研究设计"
 description_zh: "为 American Sociological Review 稿件论证研究设计，覆盖定量与人口研究的因果识别、比较历史的案例选择、民族志的田野与报道人逻辑以及网络和计算设计，按各自传统标准加强可信度。"
 examples_zh:
   - "ASR 审稿人质疑我的因果识别，定量设计部分怎么补强？"

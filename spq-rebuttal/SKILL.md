@@ -14,7 +14,7 @@ tags:
 examples:
   - Use spq rebuttal for this task
   - Help me apply spq rebuttal to my current project
-name_zh: "SPQ 审稿回复"
+name_zh: "《Social Psychology Quarterly》审稿回复"
 description_zh: "撰写 SPQ 修改再投的回复信：审稿人来自社会学社会心理学的不同传统、标准可能各异，需要逐一说服又不让编辑觉得修改方向发散，同时守住结构与个体联系的核心贡献，不编造新结果。"
 examples_zh:
   - "收到 SPQ 修改再投意见，帮我写回应不同传统审稿人的回复信"

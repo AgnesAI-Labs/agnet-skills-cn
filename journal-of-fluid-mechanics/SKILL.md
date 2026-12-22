@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of fluid mechanics for this task
   - Help me apply journal of fluid mechanics to my current project
-name_zh: "JFM 流体力学杂志期刊匹配"
+name_zh: "《Journal of Fluid Mechanics》期刊匹配"
 description_zh: "判断基础流体力学论文是否适合 Journal of Fluid Mechanics：覆盖湍流、水动力不稳定性、多相流与界面流等解析、计算或实验工作，要求对流动机制提出新认识而非演示方法或设备，并给出对应投稿复核与桌拒要点。"
 examples_zh:
   - "这篇多相流直接数值模拟论文适合投 Journal of Fluid Mechanics 吗？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jppm data analysis for this task
   - Help me apply jppm data analysis to my current project
-name_zh: "公共政策与营销杂志数据分析"
+name_zh: "《Journal of Public Policy & Marketing》数据分析"
 description_zh: "为 JPP&M 稿件执行和检验实证分析：实验处理效应、围绕政策推行的 DiD、RDD、合成控制评估，以及弱势群体的亚组分析，要求结果能按监管者可直接使用的单位来解读。负责跑分析，不负责选设计。"
 examples_zh:
   - "我的 JPP&M 政策评估用了交错 DiD，帮我换成现代估计量并做预趋势检验"

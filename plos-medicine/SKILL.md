@@ -14,7 +14,7 @@ tags:
 examples:
   - Use plos medicine for this task
   - Help me apply plos medicine to my current project
-name_zh: "PLOS Medicine 期刊匹配"
+name_zh: "《PLOS Medicine》期刊匹配"
 description_zh: "判断医学或公共卫生稿件是否契合开放获取综合医学刊 PLOS Medicine：强调与临床实践、公共卫生和卫生政策的直接相关性，关注全球健康公平、透明报告和方法严谨，并梳理定位与直接拒稿风险。"
 examples_zh:
   - "这篇关于中低收入国家卫生政策的论文适合投 PLOS Medicine 吗"

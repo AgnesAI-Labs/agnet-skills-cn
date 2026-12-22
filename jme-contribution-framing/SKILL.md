@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jme contribution framing for this task
   - Help me apply jme contribution framing to my current project
-name_zh: "货币经济学杂志贡献凝练"
+name_zh: "《Journal of Monetary Economics》贡献凝练"
 description_zh: "提炼 JME 稿件对货币经济学的核心贡献与政策意义，让一个结果成为能通过单盲、两位审稿人和 up-or-out 流程的醒目论断。"
 examples_zh:
   - "帮我按 JME 口径重写摘要和引言，把结果提炼成一个明确的货币经济学贡献"

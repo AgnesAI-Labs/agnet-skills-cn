@@ -18,7 +18,7 @@ tags:
 examples:
   - Use international symposium on empirical software engineering and measurement for this task
   - Help me apply international symposium on empirical software engineering and measurement to my current project
-name_zh: "ESEM 实证软件工程会议匹配"
+name_zh: "ESEM 会议匹配"
 description_zh: "判断实证软件工程、测量、实验、定性方法、调查与证据综合论文是否适合投 ESEM：要求研究设计、效度和测量成为主要门槛，并核对投稿周期、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我的实证软件工程调查论文适合投 ESEM 吗？"

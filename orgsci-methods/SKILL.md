@@ -14,7 +14,7 @@ tags:
 examples:
   - Use orgsci methods for this task
   - Help me apply orgsci methods to my current project
-name_zh: "组织科学研究设计"
+name_zh: "《Organization Science》研究设计"
 description_zh: "选择并论证 Organization Science 稿件的研究设计：把质性归纳、定量档案、实验、计算模拟或形式分析等方法与问题和分析层次匹配起来，并为无法做到因果识别的研究给出合理辩护。该刊方法论多元，重在设计能否支撑理论贡献，而非追逐方法时尚。"
 examples_zh:
   - "我不可能做因果识别，Organization Science 审稿人要求识别策略时该怎么论证设计？"

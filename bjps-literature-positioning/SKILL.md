@@ -15,7 +15,7 @@ tags:
 examples:
   - Use bjps literature positioning for this task
   - Help me apply bjps literature positioning to my current project
-name_zh: "BJPS 文献定位"
+name_zh: "《British Journal of Political Science》文献定位"
 description_zh: "把 British Journal of Political Science 稿件定位到跨子领域、跨国界的广泛政治学争论中，避免显得狭隘或只关注单一国家，从而通过编辑初筛并吸引非专家读者。"
 examples_zh:
   - "审稿人说我的 BJPS 稿子太局限本国，帮我重新做文献定位"

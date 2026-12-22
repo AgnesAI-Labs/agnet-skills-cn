@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ci revision and response for this task
   - Help me apply ci revision and response to my current project
-name_zh: "Critical Inquiry 修订与回复"
+name_zh: "《Critical Inquiry》修订与回复"
 description_zh: "收到 Critical Inquiry 决定后的修订阶段：该刊录用通常发生在作者修改之后且主编会细读，因此修订必须强化核心介入，回复需逐点回应编辑和读者质疑又不稀释原有论点。"
 examples_zh:
   - "Critical Inquiry 让我修改后再提交，帮我规划怎么强化论点并写回复"

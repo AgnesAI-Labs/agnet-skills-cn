@@ -15,7 +15,7 @@ tags:
 examples:
   - Use io tables figures for this task
   - Help me apply io tables figures to my current project
-name_zh: "国际组织图表制作"
+name_zh: "《International Organization》图表制作"
 description_zh: "为 International Organization 稿件设计图表：要求自包含、可访问、可复现，并明确标注分析层级；该刊字数上限计入表格、图和注释（不含参考文献），且图表数值必须能在出版前核验中复现。"
 examples_zh:
   - "International Organization 的字数限制包括图表，帮我检查哪些表该移到补充材料"

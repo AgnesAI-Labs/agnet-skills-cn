@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arecon tables figures for this task
   - Help me apply arecon tables figures to my current project
-name_zh: "经济学年度评论图表制作"
-description_zh: "为《经济学年度评论》综述设计图表：汇总各研究谁发现了什么的汇总表、呈现分析框架的概念图，以及跨研究综合的元证据图表，不制作作者自己的回归结果表。"
+name_zh: "《Annual Review of Economics》图表制作"
+description_zh: "为《Annual Review of Economics》综述设计图表：汇总各研究谁发现了什么的汇总表、呈现分析框架的概念图，以及跨研究综合的元证据图表，不制作作者自己的回归结果表。"
 examples_zh:
   - "帮我为经济学年度评论综述设计一张 who-found-what 汇总表，按框架而不是年代排序"
   - "我的经济学年度评论框架想画成一张概念图，该怎么画才能承载全文主干？"

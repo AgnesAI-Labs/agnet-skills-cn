@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature synthesis for this task
   - Help me apply nature synthesis to my current project
-name_zh: "《自然·合成》期刊匹配"
+name_zh: "《Nature Synthesis》期刊匹配"
 description_zh: "化学或材料合成稿件能否投 Nature Synthesis：该刊以合成方法本身为核心贡献，青睐新构建方式、新反应性、对选择性或结构的新控制以及能扩展可合成范围的新策略，而非只是用到合成。"
 examples_zh:
   - "我的新合成路线投 Nature Synthesis 合适吗，还只能投一般化学刊？"

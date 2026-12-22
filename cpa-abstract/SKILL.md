@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cpa abstract for this task
   - Help me apply cpa abstract to my current project
-name_zh: "中国行政管理摘要写作"
+name_zh: "《中国行政管理》摘要写作"
 description_zh: "按《中国行政管理》要求起草或改写中文摘要和英文 abstract，用研究问题、理论框架与方法、核心发现、贡献启示四段式，禁止“具有重要意义”式空话，并确保中英文语义对齐。"
 examples_zh:
   - "我的中文摘要写成了“具有重要意义”套话，按《中国行政管理》四段法帮我重写"

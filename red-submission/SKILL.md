@@ -14,8 +14,8 @@ tags:
 examples:
   - Use red submission for this task
   - Help me apply red submission to my current project
-name_zh: "RED 经济动态评论投稿检查"
-description_zh: "通过 ScienceDirect 或 Editorial Manager 投《经济动态评论》（RED）前做最后核查：确认 Elsevier 指南规定的 195 美元投稿费（全学生作者 100 美元，二次及以后重投免费）、不超 250 词的摘要、1–6 个关键词、作者—年份引用、单匿名格式、AI 声明、Option C 数据声明及可选 SSRN 预印本。"
+name_zh: "《Review of Economic Dynamics》投稿检查"
+description_zh: "通过 ScienceDirect 或 Editorial Manager 投《Review of Economic Dynamics》（RED）前做最后核查：确认 Elsevier 指南规定的 195 美元投稿费（全学生作者 100 美元，二次及以后重投免费）、不超 250 词的摘要、1–6 个关键词、作者—年份引用、单匿名格式、AI 声明、Option C 数据声明及可选 SSRN 预印本。"
 examples_zh:
   - "明天要投 RED，帮我检查摘要字数、关键词、数据声明和 195 美元投稿费"
   - "RED 投稿需要匿名吗？帮我把投稿清单和 AI 使用声明核对一遍"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use foundations of computational mathematics for this task
   - Help me apply foundations of computational mathematics to my current project
-name_zh: "计算数学基础期刊匹配"
+name_zh: "《Foundations of Computational Mathematics》期刊匹配"
 description_zh: "跨数学与计算交叉领域的手稿，投 Springer 的 Foundations of Computational Mathematics 前用它判断契合度：该刊要求以定理证明为核心的严谨数学基础，覆盖数值分析、逼近与复杂性、优化、计算几何拓扑和信息复杂性。"
 examples_zh:
   - "我的数值优化理论论文适合投 Foundations of Computational Mathematics 吗？"

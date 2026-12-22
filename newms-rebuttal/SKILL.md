@@ -14,8 +14,8 @@ tags:
 examples:
   - Use newms rebuttal for this task
   - Help me apply newms rebuttal to my current project
-name_zh: "新媒体与社会审稿回复"
-description_zh: "针对《新媒体与社会》（New Media & Society）的修改重投决定，撰写面向多位跨学科审稿人和编辑的逐点回复信与修改计划。帮助调解审稿人之间的分歧、按 R1.1 编号逐条回应并给出修改说明；只组织结构与论证，不编造新结果。"
+name_zh: "《New Media & Society》审稿回复"
+description_zh: "针对《New Media & Society》的修改重投决定，撰写面向多位跨学科审稿人和编辑的逐点回复信与修改计划。帮助调解审稿人之间的分歧、按 R1.1 编号逐条回应并给出修改说明；只组织结构与论证，不编造新结果。"
 examples_zh:
   - "收到 NM&S 的大修意见，两位审稿人要求相反，帮我搭回复信的结构"
   - "帮我起草给 New Media & Society 编辑和审稿人的逐点回复"

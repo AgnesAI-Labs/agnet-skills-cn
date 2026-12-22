@@ -14,7 +14,7 @@ tags:
 examples:
   - Use car rebuttal for this task
   - Help me apply car rebuttal to my current project
-name_zh: "当代会计研究审稿回复"
+name_zh: "《Contemporary Accounting Research》审稿回复"
 description_zh: "收到 Contemporary Accounting Research 返修后规划修订并起草给两位审稿人和责任编辑的逐点回复，涵盖新增分析、稳健性检验和更新的数据完整性与代码共享材料。"
 examples_zh:
   - "CAR 的 R&R 回来了，帮我安排修订优先级并写回复信"

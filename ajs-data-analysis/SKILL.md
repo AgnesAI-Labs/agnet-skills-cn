@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ajs data analysis for this task
   - Help me apply ajs data analysis to my current project
-name_zh: "美国社会学杂志数据分析"
+name_zh: "《American Journal of Sociology》数据分析"
 description_zh: "规划或审查 AJS 论文的分析链，使证据切实支撑理论主张，涵盖定量、比较历史与民族志研究中的分析规范、不确定性披露、稳健性检验和多方法三角互证。"
 examples_zh:
   - "帮我审查这篇 AJS 定性论文的证据链，看结论是否被材料支撑"

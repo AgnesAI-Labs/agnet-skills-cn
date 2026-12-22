@@ -15,7 +15,7 @@ tags:
 examples:
   - Use lang data and transparency for this task
   - Help me apply lang data and transparency to my current project
-name_zh: "Language 数据与透明"
+name_zh: "《Language》数据与透明"
 description_zh: "为《Language》稿件准备数据、标注和可复现材料，包括共享数据集与代码、逐语素标注的语料、录音文件，以及同语言顾问和社区合作的伦理；说明哪些材料该公开、如何保护，也不夸大期刊强制的存档要求。"
 examples_zh:
   - "帮我整理论文要共享的注释语料和声学文件，并检查顾问知情同意"

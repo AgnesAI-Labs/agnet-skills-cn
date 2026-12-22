@@ -14,8 +14,8 @@ tags:
 examples:
   - Use devpsych rebuttal for this task
   - Help me apply devpsych rebuttal to my current project
-name_zh: "发展心理学审稿回复"
-description_zh: "撰写《发展心理学》修回的逐条回复信：常见要求包括测量不变性检验、流失分析、补充稳健性、更完整的 JARS 披露或透明度材料，回复要逐点回应并在长度等级和匿名要求内强化发展性主张，让编辑相信论点可信。"
+name_zh: "《Developmental Psychology》审稿回复"
+description_zh: "撰写《Developmental Psychology》修回的逐条回复信：常见要求包括测量不变性检验、流失分析、补充稳健性、更完整的 JARS 披露或透明度材料，回复要逐点回应并在长度等级和匿名要求内强化发展性主张，让编辑相信论点可信。"
 examples_zh:
   - "审稿人要求补测量不变性和流失分析，帮我规划修订并写 Developmental Psychology 回复信"
   - "R&R 要求加强开放科学披露，但篇幅有限，回复信里怎么安排？"

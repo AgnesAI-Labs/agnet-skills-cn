@@ -15,8 +15,8 @@ tags:
 examples:
   - Use soctheory argument development for this task
   - Help me apply soctheory argument development to my current project
-name_zh: "社会学理论论证构建"
-description_zh: "检验《社会学理论》（Sociological Theory）稿件的推理是否站得住：把命题转化为有效且有根据的论证，考察对竞争理论和非预期反例的回应，确保前提能推出结论；不负责概念界定或划定边界。"
+name_zh: "《Sociological Theory》论证构建"
+description_zh: "检验《Sociological Theory》稿件的推理是否站得住：把命题转化为有效且有根据的论证，考察对竞争理论和非预期反例的回应，确保前提能推出结论；不负责概念界定或划定边界。"
 examples_zh:
   - "审稿人说我的命题推不出来，帮我按 ST 的论证标准逐条检查"
   - "帮我用反例和竞争理论检验这篇社会学理论论文的论证"

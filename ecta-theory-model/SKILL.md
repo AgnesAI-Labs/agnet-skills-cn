@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ecta theory model for this task
   - Help me apply ecta theory model to my current project
-name_zh: "计量经济学理论构建"
+name_zh: "《Econometrica》理论构建"
 description_zh: "构建并审查 Econometrica 论文的核心定理与证明：把假设、一般性和证明策略写清楚，消除证明中的跳跃和隐含条件，给出完整正确的证明。"
 examples_zh:
   - "我的 Econometrica 论文证明里有几处 it is easy to see，帮我补全并把隐含假设显式写出来"

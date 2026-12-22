@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mgsci tables figures for this task
   - Help me apply mgsci tables figures to my current project
-name_zh: "INFORMS 管理科学图表制作"
+name_zh: "《Management Science》图表制作"
 description_zh: "为 Management Science 稿件制作展示项：解析论文的命题和数值示例图，或实证论文的结果表、识别表和效应图，保持符号简洁、展示自足，并控制修订页数预算。"
 examples_zh:
   - "帮我精简这篇 Management Science 论文里过于拥挤的回归表和符号"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of public management for this task
   - Help me apply journal of public management to my current project
-name_zh: "公共管理学报期刊匹配"
+name_zh: "《公共管理学报》期刊匹配"
 description_zh: "判断政府治理、公共政策、行政改革、基层治理、数字政府与绩效管理稿件是否适合《公共管理学报》，该刊为哈工大主办的中文顶级季刊，实行三审制且不收费用，强调理论缺口、机制推演和中国情境解释，并提示体例与拒稿风险。"
 examples_zh:
   - "这篇基层数字治理的稿子适合投《公共管理学报》吗？"

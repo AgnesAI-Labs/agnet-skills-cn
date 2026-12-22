@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cogpsych writing style for this task
   - Help me apply cogpsych writing style to my current project
-name_zh: "认知心理学写作规范"
+name_zh: "《Cognitive Psychology》写作规范"
 description_zh: "润色 Cognitive Psychology 长篇整合性论文：把多个实验和形式模型串成一条连续的理论论证，收紧结构、实验到模型的叙事和 APA 统计报告，避免长文读成实验清单。"
 examples_zh:
   - "帮我按 Cognitive Psychology 的长文要求把几个实验和模型整合成一条论证主线"

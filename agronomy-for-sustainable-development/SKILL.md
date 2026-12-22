@@ -15,8 +15,8 @@ tags:
 examples:
   - Use agronomy for sustainable development for this task
   - Help me apply agronomy for sustainable development to my current project
-name_zh: "可持续农业农学期刊匹配"
-description_zh: "核实农学或农业系统稿件是否契合 Springer 的《可持续农业发展》（Agronomy for Sustainable Development）：要求明确且有事证的环境、经济或社会可持续性贡献，涵盖田间研究、综述和荟萃分析，而非把可持续当装饰。"
+name_zh: "《Agronomy for Sustainable Development》期刊匹配"
+description_zh: "核实农学或农业系统稿件是否契合 Springer 的《Agronomy for Sustainable Development》：要求明确且有事证的环境、经济或社会可持续性贡献，涵盖田间研究、综述和荟萃分析，而非把可持续当装饰。"
 examples_zh:
   - "我的免耕试验投 Agronomy for Sustainable Development 够不够格？"
   - "怎么把这篇只报告产量的田间研究改写为有明确可持续性证据的稿件？"

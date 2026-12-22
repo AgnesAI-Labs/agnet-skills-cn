@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aejmic submission for this task
   - Help me apply aejmic submission to my current project
-name_zh: "AEJ 微观经济学投稿检查"
-description_zh: "在通过 AEA ScholarOne 提交《美国经济杂志：微观经济学》（AEJ: Micro）前做最后预检：匿名稿与独立标题页、100 词摘要、JEL 分类、投稿费、格式以及 AEA 数据与代码可用政策是否齐备。"
+name_zh: "《American Economic Journal: Microeconomics》投稿检查"
+description_zh: "在通过 AEA ScholarOne 提交《American Economic Journal: Microeconomics》（AEJ: Micro）前做最后预检：匿名稿与独立标题页、100 词摘要、JEL 分类、投稿费、格式以及 AEA 数据与代码可用政策是否齐备。"
 examples_zh:
   - "明天就要投 AEJ Micro，帮我逐项检查 ScholarOne 要交的文件和费用"
   - "按 AEJ Micro 的要求核对摘要字数、JEL 分类和数据代码声明"

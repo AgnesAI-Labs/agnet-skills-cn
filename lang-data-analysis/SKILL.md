@@ -15,7 +15,7 @@ tags:
 examples:
   - Use lang data analysis for this task
   - Help me apply lang data analysis to my current project
-name_zh: "Language 数据分析"
+name_zh: "《Language》数据分析"
 description_zh: "规划或审计《Language》稿件的数据分析，使证据能支撑理论主张，涵盖 R 语言混合效应模型、语音测量和语料统计，并梳理从标注语料到概括结论的分析链条；只改进分析，不编造结果。"
 examples_zh:
   - "帮我检查 Language 稿件里的混合效应模型设定是否规范"

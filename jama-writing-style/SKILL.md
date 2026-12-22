@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama writing style for this task
   - Help me apply jama writing style to my current project
-name_zh: "JAMA 写作风格"
+name_zh: "《JAMA》写作风格"
 description_zh: "按 JAMA 临床写作风格和 AMA 写作手册收紧 JAMA 稿件文字、去除夸大表述，让语言适合普通临床读者，观察性结果避免使用因果动词；不改动分析或数字。"
 examples_zh:
   - "帮我把这篇 JAMA 稿件的结论改掉夸大说法，别把观察性结果写成因果"

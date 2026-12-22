@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ylj submission for this task
   - Help me apply ylj submission to my current project
-name_zh: "耶鲁法律杂志投稿检查"
+name_zh: "《The Yale Law Journal》投稿检查"
 description_zh: "在 YLJ 自有在线投稿系统上传前的最终检查：栏目选择、匿名化、篇幅上限、Bluebook 引证就绪和所需材料，并指出它与 Scholastica、ExpressO 投稿流程的差异。"
 examples_zh:
   - "这周要上传耶鲁法律杂志投稿系统，帮我查一下栏目选择、匿名和篇幅上限"

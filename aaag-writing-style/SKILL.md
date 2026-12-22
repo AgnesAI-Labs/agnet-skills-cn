@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aaag writing style for this task
   - Help me apply aaag writing style to my current project
-name_zh: "美国地理学家协会会刊写作规范"
-description_zh: "按《美国地理学家协会会刊》的写作要求打磨稿件语言与格式：使用 Chicago Manual of Style 作者—年份格式、遵守 11,000 词（含摘要、参考文献、图表说明）上限，并写出面向广泛地理学读者的引言与 3–5 个斜体关键词。"
+name_zh: "《Annals of the American Association of Geographers》写作规范"
+description_zh: "按《Annals of the American Association of Geographers》的写作要求打磨稿件语言与格式：使用 Chicago Manual of Style 作者—年份格式、遵守 11,000 词（含摘要、参考文献、图表说明）上限，并写出面向广泛地理学读者的引言与 3–5 个斜体关键词。"
 examples_zh:
   - "帮我按 Annals 风格润色引言，让它对非本领域的地理学者也读得懂"
   - "这篇稿子要压到 11,000 词以内，参考文献和图注都算进去，该怎么删？"

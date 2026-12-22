@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjc writing style for this task
   - Help me apply cjc writing style to my current project
-name_zh: "计算机学报写作规范"
+name_zh: "《计算机学报》写作规范"
 description_zh: "规范《计算机学报》中文科技长文写作：报道性中英文摘要四要素、3–8 个对应关键词、TP 类中图分类号、题名规范、正文结构与论证密度、术语符号统一、法定计量单位和 GB/T 7714 中英文对照著录。"
 examples_zh:
   - "帮我按计算机学报的报道性摘要四要素重写中英文摘要并选 TP 分类号"

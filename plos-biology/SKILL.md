@@ -14,7 +14,7 @@ tags:
 examples:
   - Use plos biology for this task
   - Help me apply plos biology to my current project
-name_zh: "PLOS Biology 期刊匹配"
+name_zh: "《PLOS Biology》期刊匹配"
 description_zh: "评估普通生物学稿件是否适合开放获取旗舰刊 PLOS Biology：覆盖从细胞分子到生态、演化、神经和系统生物学，看重科学严谨性、完整性及数据共享与报告透明的编辑文化，并给出定位与直接拒稿风险。"
 examples_zh:
   - "我的细胞生物学论文适合投 PLOS Biology 吗"

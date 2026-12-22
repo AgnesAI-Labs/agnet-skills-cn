@@ -16,8 +16,8 @@ tags:
 examples:
   - Use rof replication and data policy for this task
   - Help me apply rof replication and data policy to my current project
-name_zh: "RoF 金融评论复现与数据政策"
-description_zh: "准备《金融评论》（RoF）复现包：代码、经许可数据库的伪数据集与日志、数据可用性声明和数据集引用，必要时在投稿信申请例外，并说明 OUP 补充材料托管流程。"
+name_zh: "《Review of Finance》复现与数据政策"
+description_zh: "准备《Review of Finance》（RoF）复现包：代码、经许可数据库的伪数据集与日志、数据可用性声明和数据集引用，必要时在投稿信申请例外，并说明 OUP 补充材料托管流程。"
 examples_zh:
   - "Datastream 数据不能公开，帮我按 RoF 政策准备复现包和伪数据集"
   - "帮我写 RoF 的数据可用性声明，并看看需不需要在投稿信里申请例外"

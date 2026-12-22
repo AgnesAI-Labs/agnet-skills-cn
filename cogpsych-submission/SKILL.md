@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cogpsych submission for this task
   - Help me apply cogpsych submission to my current project
-name_zh: "认知心理学投稿检查"
+name_zh: "《Cognitive Psychology》投稿检查"
 description_zh: "Cognitive Psychology 投稿前最终检查：通过 Elsevier Editorial Manager 核对范围与篇幅、摘要和关键词、APA 报告、模型比较完整性、可复现的模型代码，以及研究数据和利益冲突声明。"
 examples_zh:
   - "明天就要投 Cognitive Psychology 了，帮我做提交前最后一遍检查"

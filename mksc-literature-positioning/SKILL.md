@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mksc literature positioning for this task
   - Help me apply mksc literature positioning to my current project
-name_zh: "营销科学文献定位"
+name_zh: "《Marketing Science》文献定位"
 description_zh: "把 Marketing Science 稿件同时定位在建模谱系与实质营销文献两条轴上：找清基准模型（BLP 需求、动态离散选择、渠道定价博弈、拍卖或搜索模型）及定价、广告、渠道、品牌、平台等研究流，并说明与自引工作的区别。"
 examples_zh:
   - "我的模型基于 BLP，帮我梳理它和以往结构需求模型相比新在哪，并定位到对应营销文献流"

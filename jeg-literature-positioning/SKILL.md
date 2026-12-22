@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeg literature positioning for this task
   - Help me apply jeg literature positioning to my current project
-name_zh: "经济增长杂志文献定位"
-description_zh: "在经济增长文献的两条轴上定位《经济增长杂志》稿件：具体增长流派（新古典、内生、统一增长、人力资本、制度等）与方法路径（形式理论、经验、校准），说明边际推进。"
+name_zh: "《Journal of Economic Growth》文献定位"
+description_zh: "在经济增长文献的两条轴上定位《Journal of Economic Growth》稿件：具体增长流派（新古典、内生、统一增长、人力资本、制度等）与方法路径（形式理论、经验、校准），说明边际推进。"
 examples_zh:
   - "我的引言列了一堆文献但没说清站在哪条增长流派上，帮我改写"
   - "帮我找出 JEG 审稿人会觉得最接近的三条文献并写清区别"

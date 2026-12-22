@@ -15,8 +15,8 @@ tags:
 examples:
   - Use psychrev boundary conditions for this task
   - Help me apply psychrev boundary conditions to my current project
-name_zh: "心理学评论边界条件"
-description_zh: "界定《心理学评论》（Psychological Review）理论的适用范围：它能解释什么、不能解释什么，以及形式化模型的参数是否可识别。技能帮助作者主动声明理论边界，避免稿件显得能解释一切而被审稿人质疑，不负责推导预测或框定贡献。"
+name_zh: "《Psychological Review》边界条件"
+description_zh: "界定《Psychological Review》理论的适用范围：它能解释什么、不能解释什么，以及形式化模型的参数是否可识别。技能帮助作者主动声明理论边界，避免稿件显得能解释一切而被审稿人质疑，不负责推导预测或框定贡献。"
 examples_zh:
   - "帮我把这篇 Psychological Review 理论的适用范围和不能解释的现象明确写出来"
   - "我的形式模型参数估计出来了，帮我检查这些参数是否可识别"

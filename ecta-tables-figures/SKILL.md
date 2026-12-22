@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ecta tables figures for this task
   - Help me apply ecta tables figures to my current project
-name_zh: "计量经济学图表规范"
+name_zh: "《Econometrica》图表规范"
 description_zh: "定稿并审查 Econometrica 的模拟表和实证展示：每张表自成一体且标明样本量、名义水平与所报告的量，图配全坐标轴和图例，所有数字能追溯到具体脚本和随机种子。"
 examples_zh:
   - "帮我检查这张 Econometrica 蒙特卡洛表，表注没写清报告的是 size 还是 coverage"

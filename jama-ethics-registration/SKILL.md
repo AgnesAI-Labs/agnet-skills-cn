@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jama ethics registration for this task
   - Help me apply jama ethics registration to my current project
-name_zh: "JAMA 伦理与注册"
+name_zh: "《JAMA》伦理与注册"
 description_zh: "核查 JAMA 稿件的临床试验前瞻注册、IRB/伦理批准、知情同意、ICMJE 作者贡献与利益冲突披露以及数据共享声明是否齐备合规；不负责设计研究或撰写摘要。"
 examples_zh:
   - "帮我核对这篇 JAMA 临床试验的注册时间、IRB 批件和知情同意表述是否合规"

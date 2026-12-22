@@ -13,7 +13,7 @@ tags:
 examples:
   - Use automatica for this task
   - Help me apply automatica to my current project
-name_zh: "Automatica 期刊匹配"
+name_zh: "《Automatica》期刊匹配"
 description_zh: "判断系统与控制领域稿件是否适合 IFAC 旗舰刊 Automatica，考察理论保证下的方法贡献广度与深度、控制估计优化等主题匹配、与 TAC 的分流及桌拒风险。"
 examples_zh:
   - "我这篇带稳定性证明的控制论文更适合投 Automatica 还是 TAC？"

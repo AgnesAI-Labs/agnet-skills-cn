@@ -14,7 +14,7 @@ tags:
 examples:
   - Use hlr writing style for this task
   - Help me apply hlr writing style to my current project
-name_zh: "哈佛法律评论写作风格"
+name_zh: "《Harvard Law Review》写作风格"
 description_zh: "面向通识读者和学生编辑打磨哈佛法律评论的行文与结构：清晰的开篇、纪律分明的 Parts，以及正文讲论证、重脚注承载支撑与限定的法学写作语域，让文章在脱离单一专业语境后仍可读；不改论点也不排引注。"
 examples_zh:
   - "帮我改写 HLR 文章的引言和 Part 标题，让非法学读者也能快速抓住主线"

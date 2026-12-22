@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jacs methods for this task
   - Help me apply jacs methods to my current project
-name_zh: "JACS 方法严谨性"
+name_zh: "《Journal of the American Chemical Society》方法严谨性"
 description_zh: "核查 JACS 稿件的合成与表征严谨性：纯度、NMR、HRMS、IR 和 UV-vis 数据，元素分析或 HPLC，单晶 X 射线与 CCDC 编号，以及催化反应的对照实验、机理证据与动力学；只审查实验严谨性，不负责写叙述。"
 examples_zh:
   - "审稿人问新化合物的纯度证据，帮我按 JACS 的标准检查表征数据是否完整"

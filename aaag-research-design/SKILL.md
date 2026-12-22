@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aaag research design for this task
   - Help me apply aaag research design to my current project
-name_zh: "美国地理学家协会会刊研究设计"
-description_zh: "为《美国地理学家协会会刊》稿件辩护研究设计，按空间/定量与 GIScience、遥感与自然地理、人文地理定性推断、自然与社会混合方法分别给出标准。重点处理空间依赖、MAUP、投影与验证等设计问题，帮助回应审稿人对识别与测量的质疑。"
+name_zh: "《Annals of the American Association of Geographers》研究设计"
+description_zh: "为《Annals of the American Association of Geographers》稿件辩护研究设计，按空间/定量与 GIScience、遥感与自然地理、人文地理定性推断、自然与社会混合方法分别给出标准。重点处理空间依赖、MAUP、投影与验证等设计问题，帮助回应审稿人对识别与测量的质疑。"
 examples_zh:
   - "审稿人质疑我的网格尺度会受 MAUP 影响，帮我补强研究设计的论证"
   - "我的遥感研究设计该怎么说明独立验证样本和投影选择？"

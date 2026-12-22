@@ -16,8 +16,8 @@ tags:
 examples:
   - Use poq survey design and measurement for this task
   - Help me apply poq survey design and measurement to my current project
-name_zh: "公共舆论季刊调查设计与测量"
-description_zh: "用总调查误差框架为《公共舆论季刊》（POQ）稿件的调查设计与测量辩护：覆盖抽样框、抽样、无回答、测量（题干措辞、顺序、量表）、调查模式效应和加权，达到 AAPOR 标准严谨度。"
+name_zh: "《Public Opinion Quarterly》调查设计与测量"
+description_zh: "用总调查误差框架为《Public Opinion Quarterly》（POQ）稿件的调查设计与测量辩护：覆盖抽样框、抽样、无回答、测量（题干措辞、顺序、量表）、调查模式效应和加权，达到 AAPOR 标准严谨度。"
 examples_zh:
   - "帮我用总调查误差框架检查我的 POQ 调查设计，尤其是覆盖和无回答"
   - "审稿人质疑问卷措辞和模式效应，POQ 稿件该怎么补强测量论证？"

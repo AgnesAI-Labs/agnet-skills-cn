@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jeem replication package for this task
   - Help me apply jeem replication package to my current project
-name_zh: "环境经济学与管理杂志复现包"
+name_zh: "《Journal of Environmental Economics and Management》复现包"
 description_zh: "按 JEEM 的数据可得与复现要求整理数据代码包：为监测、卫星、行政或受限环境数据记录来源与获取路径，说明在提交时无法完全公开数据的情况，并写成能重现每张图表的 README 与主脚本。"
 examples_zh:
   - "我的卫星和排污监测数据不能公开，怎么按 JEEM 要求写复现说明"

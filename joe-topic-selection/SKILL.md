@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joe topic selection for this task
   - Help me apply joe topic selection to my current project
-name_zh: "计量经济学杂志（JoE）选题定位"
-description_zh: "在投入数月前判断一个选题是否构成《计量经济学杂志》（JoE）要求的方法论贡献，还是更适合投向领域期刊或纯理论刊，并用该刊「理论加应用方法」的范围门槛压测你的想法。"
+name_zh: "《Journal of Econometrics》选题定位"
+description_zh: "在投入数月前判断一个选题是否构成《Journal of Econometrics》（JoE）要求的方法论贡献，还是更适合投向领域期刊或纯理论刊，并用该刊「理论加应用方法」的范围门槛压测你的想法。"
 examples_zh:
   - "我手上有个实证发现，想知道里面能不能做出够格投 Journal of Econometrics 的方法论文"
   - "帮我对照 JoE 的选题门槛评估这个新估计量，判断该投 JoE 还是领域期刊"

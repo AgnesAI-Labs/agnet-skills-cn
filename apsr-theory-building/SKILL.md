@@ -14,8 +14,8 @@ tags:
 examples:
   - Use apsr theory building for this task
   - Help me apply apsr theory building to my current project
-name_zh: "美国政治学评论理论构建"
-description_zh: "把《美国政治学评论》稿件的论证提升为对整个学科有用的理论贡献：明确提出机制、范围条件和可观测推测，覆盖形式博弈论、带机制的实证、解释性和规范性研究，避免稿子被批只是报告了一个发现。"
+name_zh: "《American Political Science Review》理论构建"
+description_zh: "把《American Political Science Review》稿件的论证提升为对整个学科有用的理论贡献：明确提出机制、范围条件和可观测推测，覆盖形式博弈论、带机制的实证、解释性和规范性研究，避免稿子被批只是报告了一个发现。"
 examples_zh:
   - "审稿人说我的 APSR 稿子只是报告了一个发现，帮我把机制、范围条件和可观测含义写出来"
   - "我的形式模型稿子要投 APSR，该怎么论证模型假设和它带来的理论价值？"

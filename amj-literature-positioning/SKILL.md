@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amj literature positioning for this task
   - Help me apply amj literature positioning to my current project
-name_zh: "管理学会期刊文献定位"
+name_zh: "《Academy of Management Journal》文献定位"
 description_zh: "让 AMJ 稿件前端真正介入相关理论对话并表明立场，避免只指出「没人研究过 X」的找缺口写法，梳理焦点领域的经典理论工作与争论中的关键学者。"
 examples_zh:
   - "我的导言只会写『尚无研究探讨 X』，帮我改写成加入理论争论的定位"

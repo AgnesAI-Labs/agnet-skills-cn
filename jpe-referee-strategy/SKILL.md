@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpe referee strategy for this task
   - Help me apply jpe referee strategy to my current project
-name_zh: "JPE 审稿人策略"
+name_zh: "《Journal of Political Economy》审稿人策略"
 description_zh: "在投 JPE 前做预演式体检，预判芝加哥风格审稿人会提出的价格理论、一般均衡与识别质疑，建立威胁清单并提前化解。"
 examples_zh:
   - "投 JPE 前帮我预判芝加哥审稿人会问的价格理论和均衡质疑"

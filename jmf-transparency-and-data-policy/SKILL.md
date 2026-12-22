@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jmf transparency and data policy for this task
   - Help me apply jmf transparency and data policy to my current project
-name_zh: "婚姻与家庭杂志数据透明政策"
-description_zh: "准备《婚姻与家庭杂志》（JMF）的可复现与数据共享材料，包括复现级别的设计细节、Wiley 要求的数据可用性声明，以及 PSID、Add Health 等受限数据的合规路径，提醒作者围绕“如何申请获取”而非“重新分发”来设计透明度。"
+name_zh: "《Journal of Marriage and Family》数据透明政策"
+description_zh: "准备《Journal of Marriage and Family》（JMF）的可复现与数据共享材料，包括复现级别的设计细节、Wiley 要求的数据可用性声明，以及 PSID、Add Health 等受限数据的合规路径，提醒作者围绕“如何申请获取”而非“重新分发”来设计透明度。"
 examples_zh:
   - "我用的是 Add Health 受限数据，JMF 的数据可用性声明该怎么写？"
   - "帮我整理一份 JMF 稿件的数据与代码共享包和复现说明"

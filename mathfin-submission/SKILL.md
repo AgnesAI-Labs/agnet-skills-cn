@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mathfin submission for this task
   - Help me apply mathfin submission to my current project
-name_zh: "数理金融投稿检查"
+name_zh: "《Mathematical Finance》投稿检查"
 description_zh: "在 Wiley Research Exchange 提交 Mathematical Finance 前的最终预检，包括 LaTeX 源文件、编译好的 PDF、补充文件、分类号、数据可用性声明，以及单盲评审下作者信息的处理。"
 examples_zh:
   - "稿件要交 Mathematical Finance 了，帮我跑一遍 Wiley Research Exchange 上传预检"

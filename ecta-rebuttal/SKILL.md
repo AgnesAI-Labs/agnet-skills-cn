@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecta rebuttal for this task
   - Help me apply ecta rebuttal to my current project
-name_zh: "计量经济学审稿回复"
+name_zh: "《Econometrica》审稿回复"
 description_zh: "收到 Econometrica 的修改再投或审稿报告后，组织结构化回复信与修改计划：应对证明缺口、一般性限制和有限样本证据要求，满足副主编的条件，并准备数据编辑的可复现检查。"
 examples_zh:
   - "Econometrica 给了 R&R，审稿人指出证明有缺口，帮我规划修改和逐条回复信"

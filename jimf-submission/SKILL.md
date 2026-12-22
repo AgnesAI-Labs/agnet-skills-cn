@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jimf submission for this task
   - Help me apply jimf submission to my current project
-name_zh: "国际货币与金融杂志投稿检查"
+name_zh: "《Journal of International Money and Finance》投稿检查"
 description_zh: "通过 Elsevier Editorial Manager 做 JIMF 投稿前最终核查：文件集、摘要、Highlights、JEL 代码、利益冲突与 CRediT 声明、数据可用性声明和体例。"
 examples_zh:
   - "明天要在 Editorial Manager 提交 JIMF 了，帮我核对 Highlights、JEL 和数据声明"

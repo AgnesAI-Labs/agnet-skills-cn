@@ -14,8 +14,8 @@ tags:
 examples:
   - Use arsoc workflow for this task
   - Help me apply arsoc workflow to my current project
-name_zh: "社会学年度评论投稿流程"
-description_zh: "《社会学年度评论》约稿综述的项目流程路由，按阶段（选题、争取约稿、读文献、搭框架、全面平衡、写作、交付、修订）指引该调用哪个 arsoc-* 子技能。"
+name_zh: "《Annual Review of Sociology》投稿流程"
+description_zh: "《Annual Review of Sociology》约稿综述的项目流程路由，按阶段（选题、争取约稿、读文献、搭框架、全面平衡、写作、交付、修订）指引该调用哪个 arsoc-* 子技能。"
 examples_zh:
   - "刚开始准备社会学年度评论的综述，整个流程该从哪个技能开始？"
   - "社会学年度评论综述写到一半不确定下一步用哪个技能，帮我导航一下"

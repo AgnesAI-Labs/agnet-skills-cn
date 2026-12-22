@@ -15,7 +15,7 @@ tags:
 examples:
   - Use games and economic behavior for this task
   - Help me apply games and economic behavior to my current project
-name_zh: "博弈与经济行为期刊匹配"
+name_zh: "《Games and Economic Behavior》期刊匹配"
 description_zh: "Games and Economic Behavior 的选刊判断：检查稿件是否具有真正的博弈论贡献，如新模型、均衡结果、机制设计或策略行为分析，并梳理这本 Elsevier 期刊的定位、体例与拒稿风险。"
 examples_zh:
   - "我的机制设计论文适合投 Games and Economic Behavior 吗？"

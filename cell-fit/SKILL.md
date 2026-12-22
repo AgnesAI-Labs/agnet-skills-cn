@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell fit for this task
   - Help me apply cell fit to my current project
-name_zh: "《细胞》期刊匹配"
+name_zh: "《Cell》期刊匹配"
 description_zh: "在动笔前判断研究是否够得上 Cell 的门槛——完整、机制清晰、假设驱动的故事且有多条汇聚证据——还是该投 Molecular Cell、Cell Reports 或 Cell Reports Medicine 等姊妹刊，避免在框架或图表上白费功夫。"
 examples_zh:
   - "我的课题只有细胞实验和一条通路，够不够冲 Cell 还是该投 Cell Reports？"

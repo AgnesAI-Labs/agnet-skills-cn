@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of macro quality research for this task
   - Help me apply journal of macro quality research to my current project
-name_zh: "宏观质量研究期刊匹配"
+name_zh: "《宏观质量研究》期刊匹配"
 description_zh: "判断社会科学、经济或管理稿件是否适合《宏观质量研究》，围绕质量测度、质量治理、标准化、监管与消费者福利等质量经济学议题，强调测度透明与可复现，并说明该刊定位、体例和投稿前复核要点。"
 examples_zh:
   - "这篇质量强国政策评估的稿子适合投《宏观质量研究》吗？"

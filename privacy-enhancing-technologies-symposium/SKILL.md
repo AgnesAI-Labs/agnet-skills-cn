@@ -16,7 +16,7 @@ tags:
 examples:
   - Use privacy enhancing technologies symposium for this task
   - Help me apply privacy enhancing technologies symposium to my current project
-name_zh: "PETS 隐私增强技术研讨会选刊"
+name_zh: "PETS 会议匹配"
 description_zh: "判断隐私计算或隐私保护文稿是否适合投 Privacy Enhancing Technologies Symposium（PETS），覆盖匿名、差分隐私、隐私测量与政策感知系统等方向；该会要求隐私主张有明确对抗模型，且形式化或实证证据与之匹配。技能给出契合度、叙事框架、证据门槛、投稿周期核查、审稿回复姿态与直接拒稿风险，并提醒以当年 CFP 和作者指南为准。"
 examples_zh:
   - "我这篇差分隐私方向的论文适合投 PETS 吗，帮我评估契合度和对抗模型是否够清楚"

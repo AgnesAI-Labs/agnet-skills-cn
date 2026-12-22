@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature photonics for this task
   - Help me apply nature photonics to my current project
-name_zh: "《自然·光子学》期刊匹配"
+name_zh: "《Nature Photonics》期刊匹配"
 description_zh: "光学或光子学稿件能否投 Nature Photonics：要求从基础光与物质相互作用到光子技术应用有突破，既服务光子学研究者，也要向相邻物理、材料和技术社区说明广泛意义。"
 examples_zh:
   - "我的超表面透镜论文投 Nature Photonics 够不够突破性？"

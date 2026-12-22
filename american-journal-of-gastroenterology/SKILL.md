@@ -15,7 +15,7 @@ tags:
 examples:
   - Use american journal of gastroenterology for this task
   - Help me apply american journal of gastroenterology to my current project
-name_zh: "美国胃肠病学杂志匹配"
+name_zh: "《The American Journal of Gastroenterology》匹配"
 description_zh: "临床胃肠病或肝病研究该不该投美国胃肠病学会旗舰刊 The American Journal of Gastroenterology（红刊）？技能考察与临床实践相关的证据门槛、报告指南与注册要求、ACG 体例及桌拒风险。"
 examples_zh:
   - "我的肝硬化回顾性队列研究适不适合投 AJG，还是胃肠领域其它期刊"

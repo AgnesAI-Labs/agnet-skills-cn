@@ -15,7 +15,7 @@ tags:
 examples:
   - Use economic review cn for this task
   - Help me apply economic review cn to my current project
-name_zh: "经济评论投稿定位"
+name_zh: "《经济评论》投稿定位"
 description_zh: "评估中文经济学稿件与《经济评论》的契合度：覆盖规范实证、经济理论与中国经济政策问题，核对免版面费政策、约 3–6 个月审稿周期、第三人称 150 字摘要和 GB/T 7714 顺序编码制参考文献。"
 examples_zh:
   - "我这篇研究收入分配的实证论文适合投《经济评论》吗？"

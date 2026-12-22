@@ -14,7 +14,7 @@ tags:
 examples:
   - Use advmat figures for this task
   - Help me apply advmat figures to my current project
-name_zh: "先进材料图表制作"
+name_zh: "《Advanced Materials》图表制作"
 description_zh: "设计或审查 Advanced Materials 稿件的图表策略：包括一眼传达核心进展的 lead figure、清晰不拥挤的多面板表征图，以及期刊重视的目录（TOC）图，强调视觉质量服务于科学论证。"
 examples_zh:
   - "我的 Advanced Materials lead figure 看不出核心进展，该怎么重画？"

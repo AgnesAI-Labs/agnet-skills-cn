@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jacs au for this task
   - Help me apply jacs au to my current project
-name_zh: "JACS Au 投稿定位"
+name_zh: "《JACS Au》投稿定位"
 description_zh: "针对 JACS Au 的定位与投稿判断：这是美国化学会出版的金色开放获取期刊，沿用 JACS 的质量标准并覆盖化学全领域；技能帮助判断稿件的广泛兴趣与方法证据是否达标，说明选题框定、写作风格、编辑初筛规则及官网投稿复核要点。"
 examples_zh:
   - "我这篇催化剂的稿子投 JACS Au 合适吗？帮我对照它的定位判断"

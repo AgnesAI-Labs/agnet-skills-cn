@@ -15,7 +15,7 @@ tags:
 examples:
   - Use contemporary finance and economics for this task
   - Help me apply contemporary finance and economics to my current project
-name_zh: "当代财经期刊匹配"
+name_zh: "《当代财经》期刊匹配"
 description_zh: "判断中文财经或经管稿件是否适合投江西财经大学主办的《当代财经》（双向匿名审稿的综合性财经月刊），核对选题契合、摘要须含研究方法名、关键词与引用体例，并提示与《江西财经大学学报》的区分及退稿风险。"
 examples_zh:
   - "我这篇区域金融发展的稿子适合投《当代财经》吗？"

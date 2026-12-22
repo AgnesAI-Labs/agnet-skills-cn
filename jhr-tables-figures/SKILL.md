@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhr tables figures for this task
   - Help me apply jhr tables figures to my current project
-name_zh: "JHR 人力资源杂志图表规范"
-description_zh: "为《人力资源杂志》（JHR）准备表格、图、在线附录展品和前人与本文结果对照表：包含事件研究与第一阶段诊断，并让表图计入 40 页限制后仍然精炼易读。"
+name_zh: "《Journal of Human Resources》图表规范"
+description_zh: "为《Journal of Human Resources》（JHR）准备表格、图、在线附录展品和前人与本文结果对照表：包含事件研究与第一阶段诊断，并让表图计入 40 页限制后仍然精炼易读。"
 examples_zh:
   - "我的 JHR 表太多超出篇幅了，帮我精简并整理在线附录结构"
   - "帮我做一张和前人类似研究对照的估计表，放进 JHR 稿件里"

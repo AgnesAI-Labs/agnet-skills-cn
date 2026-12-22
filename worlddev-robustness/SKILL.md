@@ -14,8 +14,8 @@ tags:
 examples:
   - Use worlddev robustness for this task
   - Help me apply worlddev robustness to my current project
-name_zh: "世界发展稳健性检验"
-description_zh: "按威胁而非按表格组织《世界发展》稿件的稳健性与可信度检验：计量结果对设定、样本、测量或推断的敏感性，或质性结论对反例与三角验证的处理，逐项回应审稿人质疑。"
+name_zh: "《World Development》稳健性检验"
+description_zh: "按威胁而非按表格组织《World Development》稿件的稳健性与可信度检验：计量结果对设定、样本、测量或推断的敏感性，或质性结论对反例与三角验证的处理，逐项回应审稿人质疑。"
 examples_zh:
   - "帮我按审稿人可能质疑的威胁重排世界发展的稳健性检验，而不是堆一堆附录表"
   - "我的质性结论只靠几段访谈引文，怎么补反例和三角验证"

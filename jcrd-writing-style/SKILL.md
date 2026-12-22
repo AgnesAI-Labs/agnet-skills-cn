@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcrd writing style for this task
   - Help me apply jcrd writing style to my current project
-name_zh: "计算机研究与发展写作规范"
+name_zh: "《计算机研究与发展》写作规范"
 description_zh: "按《计算机研究与发展》规范撰写或润色中文科技论文：中英文题名、中文摘要五要素与英文摘要对应、关键词、TP 中图分类号、量和单位符号国标、术语与符号统一、三线表与公式编号、GB/T 7714 顺序编码制中英文对照著录，以及双盲下的第三人称自引措辞。"
 examples_zh:
   - "帮我把这篇投《计算机研究与发展》的中文摘要改成五要素齐全的写法，并配上对应的英文摘要"

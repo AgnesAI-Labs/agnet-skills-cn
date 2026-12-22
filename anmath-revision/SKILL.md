@@ -14,7 +14,7 @@ tags:
 examples:
   - Use anmath revision for this task
   - Help me apply anmath revision to my current project
-name_zh: "数学年刊审稿回复"
+name_zh: "《Annals of Mathematics》审稿回复"
 description_zh: "回应 Annals of Mathematics 审稿报告：修改稿件以补缺口或增强结果并撰写逐条回复，清楚展示每处改动的确切位置；不凭空编造结果不具备的意义。"
 examples_zh:
   - "审稿人指出证明里有一个缺口，帮我修改稿件并写逐条回复说明改动"

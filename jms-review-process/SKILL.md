@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jms review process for this task
   - Help me apply jms review process to my current project
-name_zh: "管理研究杂志审稿流程"
-description_zh: "了解《管理研究杂志》（JMS）的编辑与同行评审机制：初审筛选、双盲且注重发展的评审以及决定信解读，帮助作者在投稿前校准时间与拒稿预期，并区分编辑与审稿人的权重。"
+name_zh: "《Journal of Management Studies》审稿流程"
+description_zh: "了解《Journal of Management Studies》（JMS）的编辑与同行评审机制：初审筛选、双盲且注重发展的评审以及决定信解读，帮助作者在投稿前校准时间与拒稿预期，并区分编辑与审稿人的权重。"
 examples_zh:
   - "JMS 的初审和双盲评审流程是怎样的，直接拒稿的风险大吗？"
   - "收到 JMS 决定信，帮我判断是大修还是小修、编辑和审稿人谁的意见更重"

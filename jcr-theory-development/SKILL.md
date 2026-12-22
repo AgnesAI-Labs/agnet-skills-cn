@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcr theory development for this task
   - Help me apply jcr theory development to my current project
-name_zh: "消费者研究杂志理论构建"
+name_zh: "《Journal of Consumer Research》理论构建"
 description_zh: "为 Journal of Consumer Research 稿件搭建概念核心：实验论文的心理过程与假设，或消费文化理论（CCT）论文的解释性理论化，构建出机制本身。"
 examples_zh:
   - "这篇 JCR 实验论文只有效应没有机制，帮我按 Journal of Consumer Research 的标准把概念核心补起来"

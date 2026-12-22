@@ -14,8 +14,8 @@ tags:
 examples:
   - Use popdevr theory building for this task
   - Help me apply popdevr theory building to my current project
-name_zh: "人口与发展评论理论构建"
-description_zh: "把《人口与发展评论》（PDR）稿件的研究发现组织成人口与发展贡献：构建把人口过程与社会、经济或环境变化联系起来的机制，提炼更精确的估计，或搭建能澄清争论的综合框架，包括概念性大综述。"
+name_zh: "《Population and Development Review》理论构建"
+description_zh: "把《Population and Development Review》（PDR）稿件的研究发现组织成人口与发展贡献：构建把人口过程与社会、经济或环境变化联系起来的机制，提炼更精确的估计，或搭建能澄清争论的综合框架，包括概念性大综述。"
 examples_zh:
   - "我的 PDR 实证结果只是相关性，帮我搭出人口变化与发展之间的机制论证"
   - "我想写一篇 PDR 概念综述，帮我把分散的争论整理成一个综合框架"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use international economics and trade research for this task
   - Help me apply international economics and trade research to my current project
-name_zh: "国际经贸探索投稿定位"
+name_zh: "《国际经贸探索》投稿定位"
 description_zh: "为广东外语外贸大学主办的《国际经贸探索》做选刊与改稿判断：偏好国际贸易、跨境电商、企业国际化和粤港澳开放等实务落点，提示万字篇幅、顺序编码制体例、匿名审稿要求和拒稿风险。"
 examples_zh:
   - "我的粤港澳跨境电商研究适合投《国际经贸探索》吗？"

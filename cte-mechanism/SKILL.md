@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cte mechanism for this task
   - Help me apply cte mechanism to my current project
-name_zh: "财贸经济机制分析"
+name_zh: "《财贸经济》机制分析"
 description_zh: "补足《财贸经济》实证稿件的可识别渠道机制分析，打破“政策黑箱”：把机制落到企业、银行、地方政府、居民或市场的可观测行为，用中介/调节、替换机制变量或跨子样本对比三条路径，并配以理论与已有财经文献论证，避免停留在“促进高质量发展”式口号。"
 examples_zh:
   - "审稿人说我的《财贸经济》论文缺机制分析，帮我设计融资约束和现金流两条渠道的检验"

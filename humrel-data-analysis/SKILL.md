@@ -15,7 +15,7 @@ tags:
 examples:
   - Use humrel data analysis for this task
   - Help me apply humrel data analysis to my current project
-name_zh: "Human Relations 数据分析"
+name_zh: "《Human Relations》数据分析"
 description_zh: "为 Human Relations 稿件执行并报告分析：涵盖定性编码与从数据到理论的建构、批判性诠释，以及定量估计与稳健性检验，重点让从证据到理论的推论路径可审计；不负责研究设计。"
 examples_zh:
   - "我的 HR 定性研究访谈编码没有文档，审稿人说看不到从数据到理论的路径，帮我补上"

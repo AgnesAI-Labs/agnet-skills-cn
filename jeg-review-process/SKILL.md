@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeg review process for this task
   - Help me apply jeg review process to my current project
-name_zh: "经济增长杂志审稿流程"
-description_zh: "梳理《经济增长杂志》的 Springer Nature 投稿流程、编辑对增长与发展契合度的初筛、理论与实证审稿人的关注点、直接拒稿模式和修改阶段的决策节奏。"
+name_zh: "《Journal of Economic Growth》审稿流程"
+description_zh: "梳理《Journal of Economic Growth》的 Springer Nature 投稿流程、编辑对增长与发展契合度的初筛、理论与实证审稿人的关注点、直接拒稿模式和修改阶段的决策节奏。"
 examples_zh:
   - "投稿前想了解 JEG 编辑会怎么初筛以及审稿人最看重什么"
   - "JEG 在审的稿件，帮我推测审稿人会关注哪些理论和识别问题"

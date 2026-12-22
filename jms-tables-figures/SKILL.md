@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jms tables figures for this task
   - Help me apply jms tables figures to my current project
-name_zh: "管理研究杂志图表制作"
-description_zh: "制作并审查《管理研究杂志》（JMS）稿件的图表：定量研究的回归/SEM 表与交互图，定性研究的数据结构图、代表性引语展示和过程模型图，并对照 10,000–13,000 词预算进行精简。"
+name_zh: "《Journal of Management Studies》图表制作"
+description_zh: "制作并审查《Journal of Management Studies》（JMS）稿件的图表：定量研究的回归/SEM 表与交互图，定性研究的数据结构图、代表性引语展示和过程模型图，并对照 10,000–13,000 词预算进行精简。"
 examples_zh:
   - "我的 JMS 定性论文引语很多但没有数据结构图，帮我设计一张把引语连到构念的图"
   - "这篇 JMS 稿件的回归表太占字数，帮我精简并突出核心效应"

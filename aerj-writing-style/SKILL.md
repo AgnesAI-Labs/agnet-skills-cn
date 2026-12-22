@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aerj writing style for this task
   - Help me apply aerj writing style to my current project
-name_zh: "美国教育研究杂志写作规范"
-description_zh: "按 APA 第 7 版与《美国教育研究杂志》（AERJ）要求打磨教育研究论文文字：让其他子领域研究者也能读懂论证与意义，写出 100–120 词摘要，并在 50 页上限内保住论证。"
+name_zh: "《American Educational Research Journal》写作规范"
+description_zh: "按 APA 第 7 版与《American Educational Research Journal》（AERJ）要求打磨教育研究论文文字：让其他子领域研究者也能读懂论证与意义，写出 100–120 词摘要，并在 50 页上限内保住论证。"
 examples_zh:
   - "我的 AERJ 稿件摘要超字数了，帮我压到 100 词并保留目的方法和发现"
   - "帮我把跨子领域读者看不懂的术语改写，让稿件更符合 AERJ 的行文要求"

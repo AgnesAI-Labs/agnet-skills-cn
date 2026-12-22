@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeea referee strategy for this task
   - Help me apply jeea referee strategy to my current project
-name_zh: "欧洲经济学会杂志审稿人策略"
-description_zh: "在投稿前预判《欧洲经济学会杂志》的共同主编与审稿人最可能提出的质疑，评估初审退稿风险和审稿周期，规划哪些内容提前在正文化解、哪些留到回复信处理。"
+name_zh: "《Journal of the European Economic Association》审稿人策略"
+description_zh: "在投稿前预判《Journal of the European Economic Association》的共同主编与审稿人最可能提出的质疑，评估初审退稿风险和审稿周期，规划哪些内容提前在正文化解、哪些留到回复信处理。"
 examples_zh:
   - "投稿 JEEA 之前，帮我站在审稿人角度列出最可能被攻击的点"
   - "这篇稿子被 JEEA 直接拒稿的风险大吗？该怎么提前防范"

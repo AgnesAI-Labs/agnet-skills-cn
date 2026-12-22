@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aeri robustness for this task
   - Help me apply aeri robustness to my current project
-name_zh: "AER Insights 稳健性检验"
-description_zh: "在《美国经济评论：洞察》（AER: Insights）严格字数上限下做稳健性取舍：正文只保留一两项一旦失败会推翻主结果的检验，其余移至补充附录，并教作者用一句话向审稿人指明这些检验。"
+name_zh: "《American Economic Review: Insights》稳健性检验"
+description_zh: "在《American Economic Review: Insights》（AER: Insights）严格字数上限下做稳健性取舍：正文只保留一两项一旦失败会推翻主结果的检验，其余移至补充附录，并教作者用一句话向审稿人指明这些检验。"
 examples_zh:
   - "AER Insights 正文最多 7000 词，这十个稳健性检验哪些必须留在正文？"
   - "帮我把稳健性部分压缩，只留最关键的两项并把其余的指向附录"

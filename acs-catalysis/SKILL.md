@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acs catalysis for this task
   - Help me apply acs catalysis to my current project
-name_zh: "ACS Catalysis 期刊匹配"
+name_zh: "《ACS Catalysis》期刊匹配"
 description_zh: "判断催化方向稿件是否适合 ACS Catalysis：覆盖多相、均相、有机、生物、电与光催化，要求活性/选择性数据、表征与机理洞见相互支撑，而非只有活性数字，并给出定位框定、文风、投稿复核与桌拒判断。"
 examples_zh:
   - "我的电催化论文只测了活性，投 ACS Catalysis 够吗？"

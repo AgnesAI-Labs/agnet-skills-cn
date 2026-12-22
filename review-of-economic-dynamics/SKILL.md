@@ -15,8 +15,8 @@ tags:
 examples:
   - Use review of economic dynamics for this task
   - Help me apply review of economic dynamics to my current project
-name_zh: "RED 经济动态评论期刊匹配"
-description_zh: "评估数量宏观或动态经济学稿件是否适合《经济动态评论》（RED）：考察是否认真求解动态均衡模型，并用校准或估计的数据回答实质性宏观问题。"
+name_zh: "《Review of Economic Dynamics》期刊匹配"
+description_zh: "评估数量宏观或动态经济学稿件是否适合《Review of Economic Dynamics》（RED）：考察是否认真求解动态均衡模型，并用校准或估计的数据回答实质性宏观问题。"
 examples_zh:
   - "我的动态一般均衡论文适合投 Review of Economic Dynamics 吗？"
   - "帮我看看这篇异质主体宏观稿件离 RED 的要求差在哪"

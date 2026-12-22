@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ppsych topic selection for this task
   - Help me apply ppsych topic selection to my current project
-name_zh: "心理科学展望选题定位"
-description_zh: "判断一个研究问题是否达到《心理科学展望》（PoPS）的体量：应当是广泛、整合、理论性或元科学的，而不是单项实证研究；同时帮助凝练文章的核心问题，并区分它与《心理科学》《心理学公报》等姊妹刊的分工。只决定选题契合度，不搜集文献。"
+name_zh: "《Perspectives on Psychological Science》选题定位"
+description_zh: "判断一个研究问题是否达到《Perspectives on Psychological Science》（PoPS）的体量：应当是广泛、整合、理论性或元科学的，而不是单项实证研究；同时帮助凝练文章的核心问题，并区分它与《Psychological Science》《Psychological Bulletin》等姊妹刊的分工。只决定选题契合度，不搜集文献。"
 examples_zh:
   - "我这个选题是整合三个子领域的理论综述，帮我判断够不够 PoPS 的体量"
   - "手头有个重复性危机的元科学想法，该投 Perspectives on Psychological Science 还是其他心理学期刊"

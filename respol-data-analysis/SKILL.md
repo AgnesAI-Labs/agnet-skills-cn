@@ -15,7 +15,7 @@ tags:
 examples:
   - Use respol data analysis for this task
   - Help me apply respol data analysis to my current project
-name_zh: "研究政策数据分析"
+name_zh: "《Research Policy》数据分析"
 description_zh: "执行并压力测试 Research Policy（RP）稿件的实证分析：构建专利与文献计量指标、完成估计或定性编码，并补齐创新研究审稿人认账的稳健性检验，例如计数模型、替代测度和编码者间信度。不负责前期设计，也不负责图表呈现。"
 examples_zh:
   - "帮我检查 Research Policy 稿件里的专利指标构造是否可复现，计数模型该不该用"

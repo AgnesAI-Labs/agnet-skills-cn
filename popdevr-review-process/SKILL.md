@@ -15,8 +15,8 @@ tags:
 examples:
   - Use popdevr review process for this task
   - Help me apply popdevr review process to my current project
-name_zh: "人口与发展评论审稿流程"
-description_zh: "说明《人口与发展评论》（PDR）如何评审稿件：先由编辑委员会筛选再送至少两位双匿名外审、首次决定通常约三个月，帮助预期时间线并针对筛选与审稿人可能的质疑提前准备。"
+name_zh: "《Population and Development Review》审稿流程"
+description_zh: "说明《Population and Development Review》（PDR）如何评审稿件：先由编辑委员会筛选再送至少两位双匿名外审、首次决定通常约三个月，帮助预期时间线并针对筛选与审稿人可能的质疑提前准备。"
 examples_zh:
   - "投 PDR 之前想了解一下它的编辑筛选和双匿名审稿流程"
   - "PDR 稿子为什么没送外审就被拒了？它的评审标准怎么理解？"

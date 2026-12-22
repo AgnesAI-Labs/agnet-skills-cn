@@ -14,7 +14,7 @@ tags:
 examples:
   - Use science signaling for this task
   - Help me apply science signaling to my current project
-name_zh: "《科学·信号》选题定位"
+name_zh: "《Science Signaling》选题定位"
 description_zh: "针对 AAAS 出版的 Science Signaling，评估细胞信号转导、系统生物学与信号药理学稿件是否达到机制深度要求，并整理框架定位、体例核查与直接拒稿要点。"
 examples_zh:
   - "我的激酶网络动力学研究适不适合投 Science Signaling？"

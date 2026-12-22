@@ -15,8 +15,8 @@ tags:
 examples:
   - Use popdevr research design for this task
   - Help me apply popdevr research design to my current project
-name_zh: "人口与发展评论研究设计"
-description_zh: "为《人口与发展评论》（PDR）稿件辩护研究设计：在生命表、分解、事件史、年龄—时期—队列和预测等人口学方法中做选择，因果问题则论证识别策略，并明确人口变化与发展之间的联系。"
+name_zh: "《Population and Development Review》研究设计"
+description_zh: "为《Population and Development Review》（PDR）稿件辩护研究设计：在生命表、分解、事件史、年龄—时期—队列和预测等人口学方法中做选择，因果问题则论证识别策略，并明确人口变化与发展之间的联系。"
 examples_zh:
   - "我的 PDR 稿件该用年龄—时期—队列方法还是事件史，帮我论证设计选择"
   - "审稿人质疑识别策略，帮我按 PDR 标准补强因果识别论证"

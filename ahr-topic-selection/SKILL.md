@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ahr topic selection for this task
   - Help me apply ahr topic selection to my current project
-name_zh: "美国历史评论选题定位"
-description_zh: "评估历史研究项目是否适合《美国历史评论》（AHR）并凝练其意义：AHR 是全时段、全地域的学科综合性旗舰，考核的是对其他领域历史学者的意义而非本领域的新奇性，录用率约 8–10%。"
+name_zh: "《The American Historical Review》选题定位"
+description_zh: "评估历史研究项目是否适合《The American Historical Review》（AHR）并凝练其意义：AHR 是全时段、全地域的学科综合性旗舰，考核的是对其他领域历史学者的意义而非本领域的新奇性，录用率约 8–10%。"
 examples_zh:
   - "我的研究在专门史里很新，但对 AHR 的广泛读者够不够重要？"
   - "同事说这个题目太冷门，怎么判断它能不能投 AHR？"

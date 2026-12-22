@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aejpol writing style for this task
   - Help me apply aejpol writing style to my current project
-name_zh: "AEJ 经济政策写作规范"
-description_zh: "按 AEA 文风打磨《美国经济杂志：经济政策》（AEJ: Economic Policy）稿件，尤其是摘要和引言：从政策问题、识别设计到因果估计与福利解读，最后落到具体且克制、不过度断言的政策启示。"
+name_zh: "《American Economic Journal: Economic Policy》写作规范"
+description_zh: "按 AEA 文风打磨《American Economic Journal: Economic Policy》（AEJ: Economic Policy）稿件，尤其是摘要和引言：从政策问题、识别设计到因果估计与福利解读，最后落到具体且克制、不过度断言的政策启示。"
 examples_zh:
   - "我的 AEJ Policy 摘要只报了个系数，怎么改成有一句政策部门能用的结论？"
   - "引言被数据和估计方法埋住了，帮我按政策问题优先的结构重写"

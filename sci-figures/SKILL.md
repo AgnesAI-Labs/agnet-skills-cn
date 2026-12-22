@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sci figures for this task
   - Help me apply sci figures to my current project
-name_zh: "《科学》图表规范"
+name_zh: "《Science》图表规范"
 description_zh: "定稿 Science（AAAS）的图表：按单栏约 5.5 厘米、双栏约 12 厘米的印刷宽度设计，控制面板数与字数预算、最小字号和色盲友好配色，并用散点叠加而非纯柱状图展示数据。"
 examples_zh:
   - "帮我按 Science 的栏宽和字号要求调整主图"

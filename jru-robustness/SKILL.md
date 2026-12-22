@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jru robustness for this task
   - Help me apply jru robustness to my current project
-name_zh: "风险与不确定性杂志稳健性检验"
-description_zh: "当《风险与不确定性杂志》（JRU）的风险参数结果对函数形式、激励框架、样本或推断敏感时，按威胁来源组织稳健性检验：CRRA、CARA 等函数形式切换，风险与模糊偏好的设定，多重假设校正等。不编造证据或引用。"
+name_zh: "《Journal of Risk and Uncertainty》稳健性检验"
+description_zh: "当《Journal of Risk and Uncertainty》（JRU）的风险参数结果对函数形式、激励框架、样本或推断敏感时，按威胁来源组织稳健性检验：CRRA、CARA 等函数形式切换，风险与模糊偏好的设定，多重假设校正等。不编造证据或引用。"
 examples_zh:
   - "我的风险厌恶系数换 CRRA 和 CARA 后变了，帮我按威胁组织一组稳健性检验"
   - "审稿人问结果是不是随机激励或投注顺序造成的，帮我设计稳健性方案"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use physical review x for this task
   - Help me apply physical review x to my current project
-name_zh: "物理评论 X 期刊匹配"
+name_zh: "《Physical Review X》期刊匹配"
 description_zh: "评估物理稿件是否适合 APS 开放获取旗舰 Physical Review X：该刊发表跨子领域重要且比快报有更多篇幅的较长论文，编辑标准看工作是否会被本领域之外广泛阅读和引用，并检查定位与体例。"
 examples_zh:
   - "我的凝聚态研究适合投 Physical Review X 吗，相比 PRL 怎么样"

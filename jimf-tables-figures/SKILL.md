@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jimf tables figures for this task
   - Help me apply jimf tables figures to my current project
-name_zh: "国际货币与金融杂志图表制作"
+name_zh: "《Journal of International Money and Finance》图表制作"
 description_zh: "遵循 Elsevier 金融期刊体例制作 JIMF 图表：跨国面板回归表、高频事件研究与脉冲响应图、国家异质性图，让核心国际效应一眼可见且注释自足。"
 examples_zh:
   - "帮我重排这张 JIMF 面板回归表，让主系数一眼能找到并补全注释"

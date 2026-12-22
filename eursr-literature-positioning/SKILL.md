@@ -15,7 +15,7 @@ tags:
 examples:
   - Use eursr literature positioning for this task
   - Help me apply eursr literature positioning to my current project
-name_zh: "欧洲社会学评论文献定位"
+name_zh: "《European Sociological Review》文献定位"
 description_zh: "把 ESR 稿件定位为对比较的、理论驱动的定量社会学争论的贡献，而非单个国家的描述性报告：点明所参与的欧洲社会学辩论、给出最接近的既有估计并说明本文改变了什么。"
 examples_zh:
   - "审稿人说我的论文只是一个国家的注脚，文献定位怎么改？"

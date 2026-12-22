@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aej microeconomics for this task
   - Help me apply aej microeconomics to my current project
-name_zh: "AEJ 微观经济学期刊匹配"
+name_zh: "《American Economic Journal: Microeconomics》期刊匹配"
 description_zh: "判断微观经济理论稿件是否适合 American Economic Journal: Microeconomics：涵盖微观理论、博弈论、机制与市场设计及理论产业组织，要求定理正确、结论一般且有经济意义，定位低于顶级综合刊但同样严谨。"
 examples_zh:
   - "这篇拍卖机制设计论文适合投 AEJ Micro 吗？"

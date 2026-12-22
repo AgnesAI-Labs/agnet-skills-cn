@@ -13,7 +13,7 @@ tags:
 examples:
   - Use sci writing for this task
   - Help me apply sci writing to my current project
-name_zh: "《科学》正文写作"
+name_zh: "《Science》正文写作"
 description_zh: "选定 Science（AAAS）研究论文格式（标准版或扩展在线版）并管住篇幅与结构：正文字数上限、图表数量、按论证逻辑而非实验顺序组织结果，以及决定什么留在正文、什么放进补充材料。"
 examples_zh:
   - "这篇 Science 稿件正文超字数了，帮我从方法和结果里精简"

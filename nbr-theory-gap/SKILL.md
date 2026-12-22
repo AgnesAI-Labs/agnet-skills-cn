@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nbr theory gap for this task
   - Help me apply nbr theory gap to my current project
-name_zh: "南开管理评论理论缺口"
+name_zh: "《南开管理评论》理论缺口"
 description_zh: "帮《南开管理评论》稿件把构念关系提升为理论缺口与贡献：区分解释、机制和整合边界三类缺口，用 G0 到 G3 分级自评，给出新概念、新命题或新框架的贡献落点和三处闭环检查。"
 examples_zh:
   - "我的引言只写 X 与 Y 研究不足，《南开管理评论》审稿人会嫌是数空白吗？"

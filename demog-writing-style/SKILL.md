@@ -14,7 +14,7 @@ tags:
 examples:
   - Use demog writing style for this task
   - Help me apply demog writing style to my current project
-name_zh: "人口学写作风格"
+name_zh: "《Demography》写作风格"
 description_zh: "打磨《Demography》稿件使其面向各分支人口学家可读：遵循该刊宽松的 APA 体例，并满足各文章类型的字数与前置材料上限（Research Article 正文不超过 8,000 词、Note 4,000、Commentary 2,000；摘要不超过 200 词、最多 5 个关键词、3–5 条 highlights）。"
 examples_zh:
   - "帮我按 Demography 的体例压缩研究论文正文并重写 200 词以内的摘要和 highlights"

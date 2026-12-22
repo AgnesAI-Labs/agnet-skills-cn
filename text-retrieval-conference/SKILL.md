@@ -15,7 +15,7 @@ tags:
 examples:
   - Use text retrieval conference for this task
   - Help me apply text retrieval conference to my current project
-name_zh: "TREC 文本检索会议匹配"
+name_zh: "TREC 会议匹配"
 description_zh: "判断检索评估类稿件或方案是否适合投文本检索会议 TREC：覆盖检索评测、评测任务、测试集与 NIST 式基准等方向，评估与共享评测任务和测试集的契合度及贡献方式，并梳理投稿周期与桌拒要点。"
 examples_zh:
   - "我们这个检索评测方案适合报 TREC 的评测任务吗，该怎么设计测试集"

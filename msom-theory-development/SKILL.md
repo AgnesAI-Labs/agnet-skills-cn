@@ -15,7 +15,7 @@ tags:
 examples:
   - Use msom theory development for this task
   - Help me apply msom theory development to my current project
-name_zh: "MSOM 模型构建"
+name_zh: "《Manufacturing & Service Operations Management》模型构建"
 description_zh: "为 MSOM 稿件构建分析模型或运营机制：明确决策变量、目标函数与不确定性来源，推导结构性结果，或为实证假设说明背后的运营机制，贴合该刊以分析/随机建模为主流的传统。"
 examples_zh:
   - "我的模型还是个回归，里面有运营决策吗？帮我按 MSOM 的分析建模传统重建模型"

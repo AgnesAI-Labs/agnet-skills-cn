@@ -15,7 +15,7 @@ tags:
 examples:
   - Use lang research design for this task
   - Help me apply lang research design to my current project
-name_zh: "Language 研究设计"
+name_zh: "《Language》研究设计"
 description_zh: "用相应子领域的标准论证《Language》稿件的实证设计，覆盖田野诱导调查、语料构建、语音测量、实验，或历时与类型学样本，确保设计能支持理论主张；只论证设计，不执行分析。"
 examples_zh:
   - "帮我按 Language 的标准说明我的田野诱导调查样本和证据效力"

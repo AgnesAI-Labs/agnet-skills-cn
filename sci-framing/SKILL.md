@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sci framing for this task
   - Help me apply sci framing to my current project
-name_zh: "《科学》贡献框定"
+name_zh: "《Science》贡献框定"
 description_zh: "在动笔前锁定 Science（AAAS）论文的概念推进和「为何是现在」，把正确的结果改写成以广泛进展开头的叙事，并为标题、摘要和投稿信埋好伏笔。"
 examples_zh:
   - "帮我把这个结果框定成 Science 喜欢的那种广泛进展叙事"

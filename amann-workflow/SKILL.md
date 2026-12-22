@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amann workflow for this task
   - Help me apply amann workflow to my current project
-name_zh: "管理学会年鉴投稿流程"
+name_zh: "《Academy of Management Annals》投稿流程"
 description_zh: "管理学会年鉴综述写作的总路由，指导从选题、提案、文献综合、框架搭建到修改的 amann-* 子技能调用顺序，不乱替具体技能。"
 examples_zh:
   - "我要写一篇投 Annals 的整合性综述，从选题到最后修改该怎么排步骤"

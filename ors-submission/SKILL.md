@@ -14,8 +14,8 @@ tags:
 examples:
   - Use ors submission for this task
   - Help me apply ors submission to my current project
-name_zh: "运筹学投稿检查"
-description_zh: "《运筹学》（Operations Research）投稿前最终检查：INFORMS Author Portal/ScholarOne 操作、领域选择、推荐副编辑与审稿人、软双盲匿名、强制贡献声明、页数档位限制以及代码数据披露计划。"
+name_zh: "《Operations Research》投稿检查"
+description_zh: "《Operations Research》投稿前最终检查：INFORMS Author Portal/ScholarOne 操作、领域选择、推荐副编辑与审稿人、软双盲匿名、强制贡献声明、页数档位限制以及代码数据披露计划。"
 examples_zh:
   - "这周就要投 Operations Research，帮我按投稿系统要求做一遍完整预检"
   - "检查我的 OR 稿件匿名、贡献声明、页数和代码数据披露是否都齐了"

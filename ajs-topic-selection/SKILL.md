@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ajs topic selection for this task
   - Help me apply ajs topic selection to my current project
-name_zh: "美国社会学杂志选题定位"
+name_zh: "《American Journal of Sociology》选题定位"
 description_zh: "检验社会学项目是否符合 AJS 的定位并打磨问题框架；AJS 是学科历史最久的综合性期刊，看重理论雄心与当下社会学对话，而非子领域内的新颖性。"
 examples_zh:
   - "我这个社会学选题够不够 AJS 的综合性分量，还是更适合专业子刊"

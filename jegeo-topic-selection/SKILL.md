@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jegeo topic selection for this task
   - Help me apply jegeo topic selection to my current project
-name_zh: "经济地理学杂志选题定位"
+name_zh: "《Journal of Economic Geography》选题定位"
 description_zh: "用「双社群测试」判断研究问题是否真正连接地理经济学与人文地理学，避免只是披着 JEG 外衣的城市经济学、贸易或一般应用微观选题，并在动工前校准契合度。"
 examples_zh:
   - "我的选题是不是更像 Journal of Urban Economics 而不是 JEG 的论文"

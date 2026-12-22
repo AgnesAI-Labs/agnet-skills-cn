@@ -15,7 +15,7 @@ tags:
 examples:
   - Use humrel topic selection for this task
   - Help me apply humrel topic selection to my current project
-name_zh: "Human Relations 选题定位"
+name_zh: "《Human Relations》选题定位"
 description_zh: "判断一个工作场所或组织现象是否属于 Human Relations 的问题，并面向该刊跨学科的工作与社会读者框定研究问题，避免只是追热点（如 AI 与工作、平台劳动、混合办公）而缺少社会理论意义；不发展理论或编造证据。"
 examples_zh:
   - "我研究平台骑手的工作时间安排，这个题目是 Human Relations 该投的吗？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use phg contribution framing for this task
   - Help me apply phg contribution framing to my current project
-name_zh: "人文地理学进展贡献凝练"
-description_zh: "为《人文地理学进展》（PiHG）综述文章凝练前瞻性贡献：把批判性介入转化为可携带、能激发后续研究议程的“所以呢/下一步”，让文章体现“进展”而非止于批判。"
+name_zh: "《Progress in Human Geography》贡献凝练"
+description_zh: "为《Progress in Human Geography》（PiHG）综述文章凝练前瞻性贡献：把批判性介入转化为可携带、能激发后续研究议程的“所以呢/下一步”，让文章体现“进展”而非止于批判。"
 examples_zh:
   - "我的 Progress in Human Geography 综述批判很犀利但结尾没有未来议程，帮我凝练贡献"
   - "帮我写 PiHG 论文的结尾，把论点转化为领域可继续推进的研究议程"

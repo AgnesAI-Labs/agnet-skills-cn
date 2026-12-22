@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cancer discovery for this task
   - Help me apply cancer discovery to my current project
-name_zh: "癌症发现匹配"
+name_zh: "《Cancer Discovery》匹配"
 description_zh: "判断肿瘤生物学或转化肿瘤学稿件是否适合 AACR 旗舰刊 Cancer Discovery，聚焦驱动癌基因、抑癌机制、克隆演化、耐药和免疫逃逸等能根本推进理解并具即刻转化意义的高影响发现。"
 examples_zh:
   - "我这篇免疫逃逸机制论文适合投 Cancer Discovery 吗？"

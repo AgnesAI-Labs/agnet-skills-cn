@@ -14,7 +14,7 @@ tags:
 examples:
   - Use physics reports for this task
   - Help me apply physics reports to my current project
-name_zh: "物理学报告期刊匹配"
+name_zh: "《Physics Reports》期刊匹配"
 description_zh: "评估某领域的物理学详尽长篇综述是否适合 Elsevier 的 Physics Reports：该刊承接 Physics Letters C 传统，发表专著式深度、旨在成为标准参考的受邀为主综述，并梳理定位、证据标准与体例。"
 examples_zh:
   - "我打算写一篇关于拓扑超导的长篇综述，适合投 Physics Reports 吗"

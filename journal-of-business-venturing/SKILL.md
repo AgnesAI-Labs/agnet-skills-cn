@@ -15,8 +15,8 @@ tags:
 examples:
   - Use journal of business venturing for this task
   - Help me apply journal of business venturing to my current project
-name_zh: "《商业创业杂志》期刊匹配"
-description_zh: "《商业创业杂志》（JBV，Elsevier，两本旗舰创业刊之一）聚焦创业过程本身——新企业创建、机会识别与评估、创业者行为与认知；该技能检验创业与新创企业稿件是否贡献直指创业理论并有严谨实证或强概念发展，泛泛的小企业管理或在创业样本里做战略研究并不对口。"
+name_zh: "《Journal of Business Venturing》期刊匹配"
+description_zh: "《Journal of Business Venturing》（JBV，Elsevier，两本旗舰创业刊之一）聚焦创业过程本身——新企业创建、机会识别与评估、创业者行为与认知；该技能检验创业与新创企业稿件是否贡献直指创业理论并有严谨实证或强概念发展，泛泛的小企业管理或在创业样本里做战略研究并不对口。"
 examples_zh:
   - "我的新创企业机会识别研究适合投 JBV 吗？帮我评估是否够创业理论贡献"
   - "帮我把这篇创业过程论文按 Journal of Business Venturing 的定位重写贡献和框架"

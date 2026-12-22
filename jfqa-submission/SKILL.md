@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jfqa submission for this task
   - Help me apply jfqa submission to my current project
-name_zh: "JFQA 金融与定量分析杂志投稿检查"
-description_zh: "通过 Editorial Manager 向《金融与定量分析杂志》（JFQA）提交前的预检：可检索文字的单 PDF、8.5×11 英寸一英寸边距 12 磅 Times New Roman 双倍行距、双盲匿名、100 词摘要上限、350 美元费用，以及避免因未披露旧拒稿被禁一年。"
+name_zh: "《Journal of Financial and Quantitative Analysis》投稿检查"
+description_zh: "通过 Editorial Manager 向《Journal of Financial and Quantitative Analysis》（JFQA）提交前的预检：可检索文字的单 PDF、8.5×11 英寸一英寸边距 12 磅 Times New Roman 双倍行距、双盲匿名、100 词摘要上限、350 美元费用，以及避免因未披露旧拒稿被禁一年。"
 examples_zh:
   - "明天投 JFQA，帮我核对双盲匿名的稿件和格式尺寸是否合规"
   - "这篇之前被 JFQA 拒过，重新投稿时怎么披露才不会触发一年禁令？"

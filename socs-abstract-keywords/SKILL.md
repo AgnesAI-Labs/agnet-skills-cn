@@ -15,7 +15,7 @@ tags:
 examples:
   - Use socs abstract keywords for this task
   - Help me apply socs abstract keywords to my current project
-name_zh: "社会学研究摘要与关键词"
+name_zh: "《社会学研究》摘要与关键词"
 description_zh: "撰写《社会学研究》要求的中英文摘要与关键词：中文摘要不超过 200 字、关键词 3–5 个、英文摘要不超过 150 词，开篇直给社会学问题意识与核心机制或概念，不先铺背景套话。"
 examples_zh:
   - "帮我按《社会学研究》的字数要求重写这篇稿子的摘要和关键词"

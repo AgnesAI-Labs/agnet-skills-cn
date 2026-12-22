@@ -14,7 +14,7 @@ tags:
 examples:
   - Use management science for this task
   - Help me apply management science to my current project
-name_zh: "INFORMS 管理科学选刊定位"
+name_zh: "《Management Science》选刊定位"
 description_zh: "评估运营、金融、信息系统、营销、决策分析、行为与战略稿件是否适合 INFORMS 旗舰刊 Management Science，考察其跨系部门制下的匹配度、方法与证据门槛、体例和桌拒风险。"
 examples_zh:
   - "我这篇定价与竞争实证适合投 Management Science 的哪个系别"

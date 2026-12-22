@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jos writing style for this task
   - Help me apply jos writing style to my current project
-name_zh: "软件学报写作规范"
+name_zh: "《软件学报》写作规范"
 description_zh: "按《软件学报》中文科技写作规范撰写或打磨稿件：覆盖中英文题目、结构化中文摘要和 English Abstract、关键词、中图分类号、引言首页弧线、术语一致性、图表公式和 GB/T 7714 著录，写出软件学科中文论文而非英文直译。"
 examples_zh:
   - "帮我把这篇翻译腔的《软件学报》稿件改成规范的中文科技写作，重写引言首页弧线"

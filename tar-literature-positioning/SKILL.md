@@ -15,8 +15,8 @@ tags:
 examples:
   - Use tar literature positioning for this task
   - Help me apply tar literature positioning to my current project
-name_zh: "会计评论文献定位"
-description_zh: "把《会计评论》（TAR）稿件的前言从找空白或扩展数据库的增量叙事，改写为参与会计学活跃对话的定位，针对最接近的 TAR、JAR、JAE、CAR 研究说明本文的新问题与推进，避免“换个更大样本重做”。"
+name_zh: "《The Accounting Review》文献定位"
+description_zh: "把《The Accounting Review》（TAR）稿件的前言从找空白或扩展数据库的增量叙事，改写为参与会计学活跃对话的定位，针对最接近的 TAR、JAR、JAE、CAR 研究说明本文的新问题与推进，避免“换个更大样本重做”。"
 examples_zh:
   - "我的引言只说没人研究过 X，帮我把 TAR 稿件的文献定位改成加入一场学术争论"
   - "审稿人说这篇像 Smith (2015) 换了个更大样本，帮我重新定位与最近会计文献的差异"

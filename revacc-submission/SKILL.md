@@ -14,8 +14,8 @@ tags:
 examples:
   - Use revacc submission for this task
   - Help me apply revacc submission to my current project
-name_zh: "RAST 会计研究评论投稿检查"
-description_zh: "在投稿《会计研究评论》（RAST）前通过 Editorial Manager 做检查：完成双盲匿名、在 7 天内缴纳 500 美元投稿费（直接拒稿会扣除 75 美元手续费后退还），核对文件完整性与格式，并比较走常规期刊通道还是 RAST Conference 通道。"
+name_zh: "《Review of Accounting Studies》投稿检查"
+description_zh: "在投稿《Review of Accounting Studies》（RAST）前通过 Editorial Manager 做检查：完成双盲匿名、在 7 天内缴纳 500 美元投稿费（直接拒稿会扣除 75 美元手续费后退还），核对文件完整性与格式，并比较走常规期刊通道还是 RAST Conference 通道。"
 examples_zh:
   - "准备在 Editorial Manager 投 RAST，帮我检查双盲匿名和 500 美元投稿费的时间"
   - "RAST 投稿费和文件完整性有哪些硬性要求？帮我做最终预检"

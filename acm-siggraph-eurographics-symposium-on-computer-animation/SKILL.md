@@ -18,7 +18,7 @@ tags:
 examples:
   - Use acm siggraph eurographics symposium on computer animation for this task
   - Help me apply acm siggraph eurographics symposium on computer animation to my current project
-name_zh: "ACM SIGGRAPH/Eurographics 计算动画会议匹配"
+name_zh: "SCA 会议匹配"
 description_zh: "动画、角色运动、物理仿真、控制、群体与可变形模型方向论文的 SCA 匹配：强调以运动质量和技术机理展示贡献，并覆盖 ACM SIGGRAPH/Eurographics 计算动画研讨会的定位改写、投稿周期核查、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇角色运动合成和物理仿真论文适合投 SCA 吗？"

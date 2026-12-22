@@ -15,7 +15,7 @@ tags:
 examples:
   - Use international economic review for this task
   - Help me apply international economic review to my current project
-name_zh: "国际经济评论期刊匹配"
+name_zh: "《国际经济评论》期刊匹配"
 description_zh: "判断理论、计量或宏观方向的技术型经济学稿件是否适合投 International Economic Review（IER）：该刊看重形式贡献的清晰性与技术严谨度，并核对定位、写作体例、官方投稿要求和直接拒稿情形。"
 examples_zh:
   - "我的宏观计量理论论文适合投 International Economic Review 吗？"

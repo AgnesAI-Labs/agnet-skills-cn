@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmis topic selection for this task
   - Help me apply jmis topic selection to my current project
-name_zh: "管理信息系统杂志选题定位"
-description_zh: "判断一个问题是否适合写成《管理信息系统杂志》（JMIS）稿件：它应当属于信息系统管理或信息系统经济学问题，而非一般技术研究或纯计算机科学贡献，并据此比对 MISQ、ISR、JAIS 等替代去向。"
+name_zh: "《Journal of Management Information Systems》选题定位"
+description_zh: "判断一个问题是否适合写成《Journal of Management Information Systems》（JMIS）稿件：它应当属于信息系统管理或信息系统经济学问题，而非一般技术研究或纯计算机科学贡献，并据此比对 MISQ、ISR、JAIS 等替代去向。"
 examples_zh:
   - "我的研究更像技术实验，能不能投 JMIS？帮我先测一下选题契合度"
   - "手头有平台日志和企业 IT 支出数据，帮我判断适合 JMIS 还是 MISQ"

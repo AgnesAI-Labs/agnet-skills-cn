@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jaar revision and response for this task
   - Help me apply jaar revision and response to my current project
-name_zh: "JAAR 修改与审稿回复"
+name_zh: "《Journal of the American Academy of Religion》修改与审稿回复"
 description_zh: "收到 JAAR 的修改再投后规划修改并撰写读者报告回复：审稿人可能来自文本、理论、民族志等不同传统，回复要分别按各自的方法论和关切作答，同时守住文章论点与广泛意义，并保持修改稿双盲。"
 examples_zh:
   - "JAAR 给了 R&R，两位审稿人一个要文本细读一个要民族志，帮我起草回复信"

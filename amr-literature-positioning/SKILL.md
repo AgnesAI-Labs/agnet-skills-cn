@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amr literature positioning for this task
   - Help me apply amr literature positioning to my current project
-name_zh: "管理学会评论文献定位"
+name_zh: "《Academy of Management Review》文献定位"
 description_zh: "确定 AMR 稿件介入哪场理论对话以及如何「挑战并推进」它，精准定位争论的理论流派；AMR 不欢迎综述式铺陈，也不负责构建新理论。"
 examples_zh:
   - "我有个理论困惑但说不清是在和哪一派理论对话，帮我定位"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use pom writing style for this task
   - Help me apply pom writing style to my current project
-name_zh: "POM 写作风格"
-description_zh: "修改《生产与运营管理》（POM）稿件行文：把运营问题前置、平衡理论与实践相关性、采用作者—年份引用，并在 32 页上限下规划 e-companion 拆分。只润色文字，不构建模型也不设计图表。"
+name_zh: "《Production and Operations Management》写作风格"
+description_zh: "修改《Production and Operations Management》（POM）稿件行文：把运营问题前置、平衡理论与实践相关性、采用作者—年份引用，并在 32 页上限下规划 e-companion 拆分。只润色文字，不构建模型也不设计图表。"
 examples_zh:
   - "我的 POM 论文把运营问题埋太深了，帮我改写成问题前置"
   - "POM 引用要用 author-year，帮我统一体例并检查 32 页上限"

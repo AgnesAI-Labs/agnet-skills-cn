@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jbes writing style for this task
   - Help me apply jbes writing style to my current project
-name_zh: "《商业与经济统计杂志》写作风格"
-description_zh: "润色《商业与经济统计杂志》（JBES）方法论文的文字、定理陈述、摘要和引言，使方法贡献与实证相关性都突出，符号不堆叠、条件可读。"
+name_zh: "《Journal of Business & Economic Statistics》写作风格"
+description_zh: "润色《Journal of Business & Economic Statistics》（JBES）方法论文的文字、定理陈述、摘要和引言，使方法贡献与实证相关性都突出，符号不堆叠、条件可读。"
 examples_zh:
   - "我的 JBES 摘要开头只谈泛泛动机，帮我改成先讲方法贡献"
   - "帮我整理这篇 JBES 方法论文的符号和定理陈述，让读者能读懂条件"

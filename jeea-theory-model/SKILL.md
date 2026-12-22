@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeea theory model for this task
   - Help me apply jeea theory model to my current project
-name_zh: "欧洲经济学会杂志理论模型"
-description_zh: "打磨《欧洲经济学会杂志》稿件中的理论或结构模型，让假设有依据且在结果中恰当起作用，结论足够一般而不依赖便利的函数形式，并用文字讲清经济直觉与反事实含义。"
+name_zh: "《Journal of the European Economic Association》理论模型"
+description_zh: "打磨《Journal of the European Economic Association》稿件中的理论或结构模型，让假设有依据且在结果中恰当起作用，结论足够一般而不依赖便利的函数形式，并用文字讲清经济直觉与反事实含义。"
 examples_zh:
   - "审稿人说我的命题只是特例，帮我检查模型假设并加强一般性"
   - "帮我给 JEEA 理论稿的模型补上经济直觉和可检验的比较静态"

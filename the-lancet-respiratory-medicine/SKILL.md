@@ -15,8 +15,8 @@ tags:
 examples:
   - Use the lancet respiratory medicine for this task
   - Help me apply the lancet respiratory medicine to my current project
-name_zh: "柳叶刀呼吸医学期刊匹配"
-description_zh: "判断呼吸医学或重症监护稿件是否适合投《柳叶刀呼吸医学》：覆盖哮喘、慢阻肺、肺间质与肺血管病、呼吸道感染、睡眠与通气及重症医学，偏好改变实践的试验与大型队列，并核对报告规范与注册。"
+name_zh: "《The Lancet Respiratory Medicine》期刊匹配"
+description_zh: "判断呼吸医学或重症监护稿件是否适合投《The Lancet Respiratory Medicine》：覆盖哮喘、慢阻肺、肺间质与肺血管病、呼吸道感染、睡眠与通气及重症医学，偏好改变实践的试验与大型队列，并核对报告规范与注册。"
 examples_zh:
   - "这篇重症肺炎的大型队列研究适合投 The Lancet Respiratory Medicine 吗"
   - "按《柳叶刀呼吸医学》的报告规范和试验证据标准帮我评估这篇哮喘研究"

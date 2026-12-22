@@ -15,7 +15,7 @@ tags:
 examples:
   - Use entrepreneurship theory and practice for this task
   - Help me apply entrepreneurship theory and practice to my current project
-name_zh: "创业理论与实践期刊匹配"
+name_zh: "《Entrepreneurship Theory and Practice》期刊匹配"
 description_zh: "判断以理论为驱动的创业学稿件是否适合 SAGE 的 Entrepreneurship Theory and Practice（ETP）：该刊横跨定量、定性和概念研究，强调对创业理论的实质贡献，帮助评估契合度、凝练理论框架并预判桌拒风险。"
 examples_zh:
   - "我的创业研究概念论文适合投 ETP 吗？它和 JBV 的取向有什么区别"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use arsoc writing style for this task
   - Help me apply arsoc writing style to my current project
-name_zh: "社会学年度评论写作规范"
-description_zh: "按《社会学年度评论》的语体改写综述：权威但让子领域外的社会学家读得懂，结构有路标，开篇有力，结尾给出具体的研究议程而非还需更多研究，摘要采用综述风格。"
+name_zh: "《Annual Review of Sociology》写作规范"
+description_zh: "按《Annual Review of Sociology》的语体改写综述：权威但让子领域外的社会学家读得懂，结构有路标，开篇有力，结尾给出具体的研究议程而非还需更多研究，摘要采用综述风格。"
 examples_zh:
   - "帮我把这篇社会学年度评论综述改成面向全领域读者的综述语体"
   - "我的社会学年度评论结尾停在需要更多研究，帮我改成一个具体的研究议程"

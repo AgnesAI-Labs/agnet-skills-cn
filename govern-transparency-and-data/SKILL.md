@@ -15,7 +15,7 @@ tags:
 examples:
   - Use govern transparency and data for this task
   - Help me apply govern transparency and data to my current project
-name_zh: "Governance 数据透明度"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》数据透明度"
 description_zh: "为 Governance 稿件准备数据可用性声明与复制材料，说明该刊强制要求声明并鼓励把数据与代码放入可获 DOI 的仓库，但没有 APSR 式的出版前复现核验；只帮助整理声明与材料，不降低要求。"
 examples_zh:
   - "投 Governance 需要写 Data Availability Statement，我的访谈数据不能公开该怎么措辞？"

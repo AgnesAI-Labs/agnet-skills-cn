@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cc scope fit for this task
   - Help me apply cc scope fit to my current project
-name_zh: "《癌细胞》范围匹配"
+name_zh: "《Cancer Cell》范围匹配"
 description_zh: "在投入完整投稿前判断分子或转化肿瘤学研究是否适合 Cancer Cell，诊断机制深度与转化相关性的契合度，不负责设计实验或润色文稿。"
 examples_zh:
   - "我这个肿瘤机制研究投 Cancer Cell 够不够格，还是应该投更宽的期刊？"

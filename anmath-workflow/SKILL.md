@@ -14,7 +14,7 @@ tags:
 examples:
   - Use anmath workflow for this task
   - Help me apply anmath workflow to my current project
-name_zh: "数学年刊投稿流程"
+name_zh: "《Annals of Mathematics》投稿流程"
 description_zh: "Annals of Mathematics 纯数学稿件写作的总路由，从范围匹配、主定理表述、证明架构到写作、投稿、审稿策略和修改，告诉你当前该调用哪个 anmath-* 子技能。"
 examples_zh:
   - "我有一篇定理加证明的论文准备投 Annals of Mathematics，从现在到投稿该怎么安排"

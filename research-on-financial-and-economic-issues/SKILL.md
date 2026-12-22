@@ -16,7 +16,7 @@ tags:
 examples:
   - Use research on financial and economic issues for this task
   - Help me apply research on financial and economic issues to my current project
-name_zh: "财经问题研究期刊定位"
+name_zh: "《财经问题研究》期刊定位"
 description_zh: "判断财经类中文稿件是否适合投《财经问题研究》（东北财经大学主办、辽宁省教育厅主管的月刊）：该刊关注现实财经问题与区域经济，实行双向匿名审稿且不收任何费用，投稿走 cjwt.cbpt.cnki.net；可用来核对选题定位、作者信息单独成页等体例要求。"
 examples_zh:
   - "这篇区域金融风险研究适不适合投《财经问题研究》？"

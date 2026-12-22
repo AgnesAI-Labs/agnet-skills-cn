@@ -15,7 +15,7 @@ tags:
 examples:
   - Use wber referee strategy for this task
   - Help me apply wber referee strategy to my current project
-name_zh: "世界银行经济评论审稿人策略"
+name_zh: "《The World Bank Economic Review》审稿人策略"
 description_zh: "在投 WBER 之前预判审稿人和编辑的反对意见：提前化解发展经济学常见的质疑（外部效度、识别、数据质量、政策相关性），并帮助撰写投稿信和向编辑框定贡献；只规划防御论证，不运行新分析。"
 examples_zh:
   - "投 WBER 前帮我列出审稿人最可能挑的外部效度和数据质量问题"

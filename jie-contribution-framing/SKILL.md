@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jie contribution framing for this task
   - Help me apply jie contribution framing to my current project
-name_zh: "国际经济学杂志贡献凝练"
+name_zh: "《Journal of International Economics》贡献凝练"
 description_zh: "围绕 JIE 的原创性门槛——研究动机或建模结构必须新颖——凝练国际经济学稿件贡献，说清对国际贸易或国际宏观金融新增了什么，帮助说服编辑和审稿人。"
 examples_zh:
   - "审稿人可能会说我的关税数据研究只是增量，帮我按 JIE 标准写清贡献"

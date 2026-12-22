@@ -14,8 +14,8 @@ tags:
 examples:
   - Use qje identification for this task
   - Help me apply qje identification to my current project
-name_zh: "QJE 经济学季刊因果识别"
-description_zh: "在表格定稿之前压力测试《经济学季刊》（QJE）稿件的因果识别设计：覆盖 RCT、交错 DID、IV、RDD 与事件研究等方案，按 QJE 对广义读者的可信识别标准挑漏洞并给出加固办法。只检验和强化识别策略，不代写其他章节。"
+name_zh: "《Quarterly Journal of Economics》因果识别"
+description_zh: "在表格定稿之前压力测试《Quarterly Journal of Economics》（QJE）稿件的因果识别设计：覆盖 RCT、交错 DID、IV、RDD 与事件研究等方案，按 QJE 对广义读者的可信识别标准挑漏洞并给出加固办法。只检验和强化识别策略，不代写其他章节。"
 examples_zh:
   - "帮我把这篇 QJE 稿件的 RDD 设计压一压，看看事件研究图和交错 DID 还有哪些漏洞"
   - "QJE 审稿人会觉得我的 IV 排他性约束站不住脚吗？该怎么补强？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhr topic selection for this task
   - Help me apply jhr topic selection to my current project
-name_zh: "JHR 人力资源杂志选题定位"
-description_zh: "判断研究问题是否符合《人力资源杂志》（JHR）的范围——有政策相关性、以因果为重点的应用微观经济学，并在交不可退投稿费前排除混淆的“人力资源管理”式选题。"
+name_zh: "《Journal of Human Resources》选题定位"
+description_zh: "判断研究问题是否符合《Journal of Human Resources》（JHR）的范围——有政策相关性、以因果为重点的应用微观经济学，并在交不可退投稿费前排除混淆的“人力资源管理”式选题。"
 examples_zh:
   - "我这篇研究员工培训的论文投 JHR 合适吗？怕被当成人力资源管理稿"
   - "帮我判断这个政策相关的微观题目是否在 JHR 的范围内"

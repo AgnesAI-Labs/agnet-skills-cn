@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jbes topic selection for this task
   - Help me apply jbes topic selection to my current project
-name_zh: "《商业与经济统计杂志》选题定位"
-description_zh: "判断项目是否适合《商业与经济统计杂志》（JBES），用方法创新加实证相关的标准在投入前完成适配测试；不负责发展方法本身。"
+name_zh: "《Journal of Business & Economic Statistics》选题定位"
+description_zh: "判断项目是否适合《Journal of Business & Economic Statistics》（JBES），用方法创新加实证相关的标准在投入前完成适配测试；不负责发展方法本身。"
 examples_zh:
   - "我这个有方法创新但应用只有玩具例子的项目，适合投 JBES 吗"
   - "帮我按 JBES 的标准评估这个机器学习统计方法是否兼具新意和实证价值"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jle literature positioning for this task
   - Help me apply jle literature positioning to my current project
-name_zh: "法律与经济学杂志文献定位"
+name_zh: "《The Journal of Law and Economics》文献定位"
 description_zh: "把 JLE 稿件的边际贡献精确对标法经济学既有文献，说清新增的是答案、法律变异来源、制度或辖区、机制，还是法律对象的测量。"
 examples_zh:
   - "审稿人问相比最近的科斯传统论文我们新在哪，帮我重写 JLE 贡献定位"

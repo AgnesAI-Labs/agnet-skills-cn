@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jfr fit positioning for this task
   - Help me apply jfr fit positioning to my current project
-name_zh: "金融研究期刊匹配"
+name_zh: "《金融研究》期刊匹配"
 description_zh: "判断稿件是否契合《金融研究》并敲定线别：是宏观金融（货币政策、银行、金融稳定、监管）还是微观公司金融，若实质是产业政策、会计或一般管理研究，则建议改投相应期刊。"
 examples_zh:
   - "我这篇讲银行信贷和公司投资的，投《金融研究》算宏观线还是微观线？"

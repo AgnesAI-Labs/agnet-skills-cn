@@ -14,7 +14,7 @@ tags:
 examples:
   - Use history and theory for this task
   - Help me apply history and theory to my current project
-name_zh: "历史与理论期刊匹配"
+name_zh: "《History and Theory》期刊匹配"
 description_zh: "判断历史哲学、史学史或历史方法论文是否适合历史理论期刊 History and Theory：该刊不研究过去本身，而关注历史思维、解释、叙事和历史知识的方法论，要求有原创的理论或方法论证，并给出改写方向与初审拒稿提示。"
 examples_zh:
   - "我这篇关于历史叙事方式的论文有没有 History and Theory 要的元理论层次？"

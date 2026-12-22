@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cc reporting standards for this task
   - Help me apply cc reporting standards to my current project
-name_zh: "《癌细胞》报告规范"
+name_zh: "《Cancer Cell》报告规范"
 description_zh: "为 Cancer Cell 稿件整理 STAR Methods 和 Key Resources Table，确保细胞系鉴定、支原体检测、抗体验证、ARRIVE 动物报告以及数据代码存档等可重复性要求得到满足。"
 examples_zh:
   - "帮我按 Cell Press 要求搭建 STAR Methods 和 Key Resources Table"

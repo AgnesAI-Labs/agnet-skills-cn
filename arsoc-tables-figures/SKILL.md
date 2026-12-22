@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arsoc tables figures for this task
   - Help me apply arsoc tables figures to my current project
-name_zh: "社会学年度评论图表制作"
-description_zh: "为《社会学年度评论》综述设计汇总表、概念与框架图和跨研究元证据图表：如按框架而非年代排序的 who-found-what 表，以及呈现主干的概念图；不制作作者自己的回归表。"
+name_zh: "《Annual Review of Sociology》图表制作"
+description_zh: "为《Annual Review of Sociology》综述设计汇总表、概念与框架图和跨研究元证据图表：如按框架而非年代排序的 who-found-what 表，以及呈现主干的概念图；不制作作者自己的回归表。"
 examples_zh:
   - "帮我为社会学年度评论综述设计 who-found-what 汇总表，列该怎么定？"
   - "这个社会学综述的分析框架想画成一张概念图，怎么画最清楚？"

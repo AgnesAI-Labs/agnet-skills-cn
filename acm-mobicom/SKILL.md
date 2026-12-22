@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acm mobicom for this task
   - Help me apply acm mobicom to my current project
-name_zh: "ACM MobiCom 移动计算与无线网络会议匹配"
+name_zh: "ACM MobiCom 会议匹配"
 description_zh: "移动计算、无线网络、边缘系统、感知与移动 AI 基础设施论文投 ACM MobiCom 是否契合？技能关注真实无线/移动约束和令人信服的部署证据，提供贡献重定位、投稿周期核查、审稿回复准备与桌拒风险。"
 examples_zh:
   - "我这篇基于边缘计算的移动感知系统适合投 MobiCom 吗？"

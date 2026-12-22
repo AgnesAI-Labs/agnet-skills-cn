@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmcb submission for this task
   - Help me apply jmcb submission to my current project
-name_zh: "货币信贷与银行杂志投稿检查"
+name_zh: "《Journal of Money, Credit and Banking》投稿检查"
 description_zh: "通过 Editorial Express 做 JMCB 投稿前检查：约 40 页篇幅建议、投稿费、标题页和格式规则、受限银行数据的豁免申请以及期刊引用体例。"
 examples_zh:
   - "明天要交 JMCB，帮我核对 Editorial Express 上的篇幅、费用和标题页格式"

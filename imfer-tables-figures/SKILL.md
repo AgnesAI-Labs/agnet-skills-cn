@@ -15,7 +15,7 @@ tags:
 examples:
   - Use imfer tables figures for this task
   - Help me apply imfer tables figures to my current project
-name_zh: "IMF Economic Review 图表制作"
+name_zh: "《IMF Economic Review》图表制作"
 description_zh: "为 IMF Economic Review 稿件制作图表，让国际宏观结果同时面向学术与政策读者：透明列出国家和年份覆盖，用清晰的跨国面板、脉冲响应或溢出图呈现结果，并去掉显著性星号、用标准误或置信区间展示不确定性。"
 examples_zh:
   - "我的跨国回归表太密，帮我按 IMF Economic Review 的图表规范突出核心系数和国家覆盖"

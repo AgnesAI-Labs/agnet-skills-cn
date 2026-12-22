@@ -15,7 +15,7 @@ tags:
 examples:
   - Use hrm topic selection for this task
   - Help me apply hrm topic selection to my current project
-name_zh: "人力资源管理选题定位"
+name_zh: "《Human Resource Management》选题定位"
 description_zh: "判断研究问题是否适合 Wiley 期刊 Human Resource Management，确认是否围绕 HR 系统或实践现象展开，并同时具备学术推进与劳动力政策或 HRM 实践价值；锁定问题，不负责理论构建。"
 examples_zh:
   - "我这个员工幸福感选题投 Human Resource Management 合适，还是更适合 JAP？"

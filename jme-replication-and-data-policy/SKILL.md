@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jme replication and data policy for this task
   - Help me apply jme replication and data policy to my current project
-name_zh: "货币经济学杂志复现与数据政策"
+name_zh: "《Journal of Monetary Economics》复现与数据政策"
 description_zh: "依照 JME 补充材料与复现政策准备 ScienceDirect/Mendeley Data 存放：数据、Dynare/MATLAB/Stata/R 代码和附录，以及 Elsevier 的生成式 AI 使用声明。"
 examples_zh:
   - "JME 论文要接收了，帮我整理要传到 ScienceDirect 的 Dynare 和 Stata 代码"

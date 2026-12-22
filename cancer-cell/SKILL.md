@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cancer cell for this task
   - Help me apply cancer cell to my current project
-name_zh: "《癌细胞》期刊匹配"
+name_zh: "《Cancer Cell》期刊匹配"
 description_zh: "评估肿瘤生物学稿件是否契合 Cell Press 旗舰刊 Cancer Cell，要求机制研究（肿瘤起始、进展、耐药、免疫微环境）兼具明确转化或临床意义，并提供贡献框架、证据门槛和拒稿判断。"
 examples_zh:
   - "我这个肿瘤耐药机制研究投 Cancer Cell 够格吗？"

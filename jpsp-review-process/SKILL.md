@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpsp review process for this task
   - Help me apply jpsp review process to my current project
-name_zh: "人格与社会心理学杂志审稿流程"
+name_zh: "《Journal of Personality and Social Psychology》审稿流程"
 description_zh: "说明 JPSP 稿件的评审与判断标准：各栏目独立编辑、双向匿名评审、理论创新门槛、核心局限与次要局限的区分以及决定类别，帮助投稿前建立合理预期。只解释流程，不预测具体审稿结果。"
 examples_zh:
   - "JPSP 编辑信里说的 central limitation 和 peripheral limitation 是什么意思"

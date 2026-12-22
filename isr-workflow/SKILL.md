@@ -14,7 +14,7 @@ tags:
 examples:
   - Use isr workflow for this task
   - Help me apply isr workflow to my current project
-name_zh: "ISR 项目流程"
+name_zh: "《Information Systems Research》项目流程"
 description_zh: "ISR 稿件工作的技能路由与阶段排序：根据当前进度指出下一步该用哪个 isr-* 子技能，从选题定位一路串到审稿回复，理解 ISR 的社会技术与跨学科定位及其行为、解析两大同等地位的体裁。"
 examples_zh:
   - "我刚开始写一篇 ISR 论文，接下来该先做选题还是先搭理论？"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use progress in energy and combustion science for this task
   - Help me apply progress in energy and combustion science to my current project
-name_zh: "能源与燃烧科学进展选刊定位"
+name_zh: "《Progress in Energy and Combustion Science》选刊定位"
 description_zh: "判断能源或燃烧领域的综述能否投 Progress in Energy and Combustion Science（Elsevier）：该刊只发长篇幅、权威而批判性的综述，常为邀稿或预先提交选题，要求作者具备领域权威并真正整合与评判证据，原创实验或简单文献罗列会被拒。技能覆盖综述定位、批判综合门槛、全面性、体例、综述与原创研究的分流及直接拒稿风险。"
 examples_zh:
   - "帮我评估这篇燃烧学综述是否达到 Progress in Energy and Combustion Science 的批判综合要求"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use geb submission for this task
   - Help me apply geb submission to my current project
-name_zh: "博弈与经济行为投稿检查"
+name_zh: "《Games and Economic Behavior》投稿检查"
 description_zh: "Games and Economic Behavior 经 Elsevier Editorial Manager 提交前的最终核对：Word 或 LaTeX elsarticle 源文件、250 词摘要、投稿信中必填的会议版本披露以及生成式 AI 声明。"
 examples_zh:
   - "明天投 GEB，帮我检查摘要词数、elsarticle 格式和 AI 声明"

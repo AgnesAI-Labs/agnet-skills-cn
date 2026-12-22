@@ -14,8 +14,8 @@ tags:
 examples:
   - Use psychbull writing style for this task
   - Help me apply psychbull writing style to my current project
-name_zh: "心理学公报写作风格"
-description_zh: "按《心理学公报》（Psychological Bulletin）的文体撰写和打磨稿件：行文要体现对整片文献的整合与评价，符合 APA 第 7 版格式以及对应的报告标准（元分析用 MARS，系统综述用 PRISMA，定量或混合研究用 JARS），并写出不超过 250 词的摘要。技能指导结构与行文，不运行分析。"
+name_zh: "《Psychological Bulletin》写作风格"
+description_zh: "按《Psychological Bulletin》的文体撰写和打磨稿件：行文要体现对整片文献的整合与评价，符合 APA 第 7 版格式以及对应的报告标准（元分析用 MARS，系统综述用 PRISMA，定量或混合研究用 JARS），并写出不超过 250 词的摘要。技能指导结构与行文，不运行分析。"
 examples_zh:
   - "帮我把这篇 Psychological Bulletin 稿件改写成整合评价式行文，并写 250 词以内的摘要"
   - "帮我逐项对照《心理学公报》的 MARS 要求检查方法部分和写作结构"

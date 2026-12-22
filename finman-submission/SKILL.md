@@ -14,7 +14,7 @@ tags:
 examples:
   - Use finman submission for this task
   - Help me apply finman submission to my current project
-name_zh: "财务管理投稿检查"
+name_zh: "《Financial Management》投稿检查"
 description_zh: "在 FMA 提交页面和 ScholarOne 上传 Financial Management 稿件前的最终核对，包括投稿费与会员档位、格式与匿名规则，以及 FMA 先填表缴费再转 ScholarOne 的流程细节。"
 examples_zh:
   - "明天要投 Financial Management，帮我确认 FMA 投稿费档位和 ScholarOne 上传材料"

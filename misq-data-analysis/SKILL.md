@@ -15,7 +15,7 @@ tags:
 examples:
   - Use misq data analysis for this task
   - Help me apply misq data analysis to my current project
-name_zh: "MISQ 数据分析"
+name_zh: "《MIS Quarterly》数据分析"
 description_zh: "执行并报告 MISQ 稿件的实证核心：行为研究做测量模型与结构模型（PLS/CB-SEM），信息经济学做因果识别与稳健性检验，设计科学做产物评估，质性研究做可信度论证，并整理投稿所需的多元透明度材料。"
 examples_zh:
   - "审稿人质疑我的测量效度和共同方法偏差，MISQ 稿件该怎么补 PLS 结构模型和 HTMT？"

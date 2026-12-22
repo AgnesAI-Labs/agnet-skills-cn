@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prl submission for this task
   - Help me apply prl submission to my current project
-name_zh: "物理评论快报投稿检查"
+name_zh: "《Physical Review Letters》投稿检查"
 description_zh: "在 Physical Review Letters（PRL）提交前做最终预检：核对核心正文不超过 3750 词且 End Matter 不超过两页的篇幅规则、REVTeX 与格式、所需文件、补充材料、分类、作者信息与元数据，并确认稿件类型选的是 Letter 而不是普通论文。只验证提交就绪，不撰写内容。"
 examples_zh:
   - "今晚要提交 PRL 了，帮我做最后一遍投稿前检查，确认长度和文件都合格"

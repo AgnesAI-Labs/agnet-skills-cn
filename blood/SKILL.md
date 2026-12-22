@@ -13,7 +13,7 @@ tags:
 examples:
   - Use blood for this task
   - Help me apply blood to my current project
-name_zh: "血液期刊匹配"
+name_zh: "《Blood》期刊匹配"
 description_zh: "判断血液学研究是否适合美国血液学会旗舰刊 Blood，覆盖克隆造血、骨髓生物学、凝血机制到白血病淋巴瘤等临床试验的版面范围，并评估证据门槛、写作风格与桌拒风险。"
 examples_zh:
   - "我这篇血液病机制研究适合投 Blood 吗？"

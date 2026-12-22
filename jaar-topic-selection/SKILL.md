@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jaar topic selection for this task
   - Help me apply jaar topic selection to my current project
-name_zh: "JAAR 选题定位"
+name_zh: "《Journal of the American Academy of Religion》选题定位"
 description_zh: "判断项目是否契合 JAAR 并以该刊标准重新框定：JAAR 要求选题对跨传统、跨方法的宗教研究具有广泛而根本的意义，只面向单一子领域的稿件会在评审前被退回要求重新框定；本技能只处理选题与问题设定，不做研究。"
 examples_zh:
   - "我这个研究只对基督教史专家有意义，帮我按 JAAR 的标准重新框定选题"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jom submission for this task
   - Help me apply jom submission to my current project
-name_zh: "运营管理杂志投稿检查"
-description_zh: "在 Wiley Research Exchange（ReX）门户提交《运营管理杂志》（JOM）稿件前准备：选择 Department 并路由、按规范写含推荐人姓名的投稿信、填强制提交清单、完成双盲匿名、披露要求及格式与相似度合规。"
+name_zh: "《Journal of Operations Management》投稿检查"
+description_zh: "在 Wiley Research Exchange（ReX）门户提交《Journal of Operations Management》（JOM）稿件前准备：选择 Department 并路由、按规范写含推荐人姓名的投稿信、填强制提交清单、完成双盲匿名、披露要求及格式与相似度合规。"
 examples_zh:
   - "要在 Wiley Research Exchange 提交 JOM，帮我按规则整理投稿信、checklist 和匿名文件"
   - "帮我在 JOM 投稿时选合适的 Department 并准备推荐审稿人和利益披露"

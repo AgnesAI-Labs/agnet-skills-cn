@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aos literature positioning for this task
   - Help me apply aos literature positioning to my current project
-name_zh: "会计组织与社会文献定位"
+name_zh: "《Accounting, Organizations and Society》文献定位"
 description_zh: "将 AOS 稿件放入该刊自身的长期对话中，并接上组织理论、社会学、心理学等跨学科来源，明确论文具体推进了什么，回答「为什么属于 AOS 而不是一般管理或社会学期刊」。"
 examples_zh:
   - "审稿人问我的论文为什么投 AOS 而不是 AMJ 或社会学期刊，帮我重写文献定位"

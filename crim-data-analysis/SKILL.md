@@ -15,7 +15,7 @@ tags:
 examples:
   - Use crim data analysis for this task
   - Help me apply crim data analysis to my current project
-name_zh: "犯罪学数据分析"
+name_zh: "《Criminology》数据分析"
 description_zh: "为 ASC/Wiley 的 Criminology 稿件执行并报告分析，要求诚实报告不确定性、稳健性，并匹配犯罪计数、纵向面板、轨迹模型和再犯生存分析等方法，适合撰写结果部分和回应审稿人质疑。"
 examples_zh:
   - "帮我按 Criminology 的要求重做犯罪计数的面板分析和稳健性检验"

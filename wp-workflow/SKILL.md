@@ -14,8 +14,8 @@ tags:
 examples:
   - Use wp workflow for this task
   - Help me apply wp workflow to my current project
-name_zh: "世界政治项目流程"
-description_zh: "《世界政治》投稿的总入口，按稿件所处生命周期阶段以及做研究论文还是评论文章，路由到相应子技能，并首先确认问题能跨越案例或体系。"
+name_zh: "《World Politics》项目流程"
+description_zh: "《World Politics》投稿的总入口，按稿件所处生命周期阶段以及做研究论文还是评论文章，路由到相应子技能，并首先确认问题能跨越案例或体系。"
 examples_zh:
   - "我想投 World Politics，现在在选题阶段，该从哪个技能开始"
   - "收到世界政治的修改重投信了，帮我查下一步该用哪个技能"

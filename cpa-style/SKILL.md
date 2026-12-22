@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cpa style for this task
   - Help me apply cpa style to my current project
-name_zh: "中国行政管理语言风格"
+name_zh: "《中国行政管理》语言风格"
 description_zh: "打磨《中国行政管理》稿件的语言与修辞：清除政策文件式空话和“四件套”对策，让论断回扣公共管理理论框架，把纯叙事案例改成证据链论证，并统一人称、时态与 CSSCI 体例。"
 examples_zh:
   - "我的稿子读起来像政府工作报告，按《中国行政管理》风格帮我润色"

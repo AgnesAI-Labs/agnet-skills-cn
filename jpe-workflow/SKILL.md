@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpe workflow for this task
   - Help me apply jpe workflow to my current project
-name_zh: "政治经济学杂志项目流程"
+name_zh: "《Journal of Political Economy》项目流程"
 description_zh: "按选题、理论模型、识别、图表、写作到审稿回复的阶段，判断下一步该调用哪个 jpe-* 子技能，并给出 JPE 投稿全流程的排序建议。只做路由指路，具体工作交给对应的专项技能。"
 examples_zh:
   - "我的 JPE 稿子模型已定，接下来该先做哪一步"

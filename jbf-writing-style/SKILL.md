@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jbf writing style for this task
   - Help me apply jbf writing style to my current project
-name_zh: "银行与金融杂志写作规范"
+name_zh: "《Journal of Banking & Finance》写作规范"
 description_zh: "润色 Journal of Banking & Finance 稿件的英文行文与结构，涵盖摘要、引言、变量定义、结果段落的系数解读以及 Elsevier 顺序编码参考文献，让金融论文读起来紧凑直接。"
 examples_zh:
   - "把我这篇 JBF 稿件的引言和摘要改得更像金融期刊的紧凑风格"

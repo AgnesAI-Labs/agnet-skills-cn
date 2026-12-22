@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amj rebuttal for this task
   - Help me apply amj rebuttal to my current project
-name_zh: "管理学会期刊审稿回复"
+name_zh: "《Academy of Management Journal》审稿回复"
 description_zh: "在 AMJ 修改重投（R&R）后起草修改稿和逐条回复信，面向责任编辑和审稿人回应多轮发展性修改意见，并协调审稿人之间相互冲突的要求。"
 examples_zh:
   - "收到 AMJ 的 R&R，我改完稿了，帮我写逐条回复编辑和审稿人的信"

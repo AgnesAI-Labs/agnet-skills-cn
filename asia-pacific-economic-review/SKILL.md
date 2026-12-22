@@ -16,7 +16,7 @@ tags:
 examples:
   - Use asia pacific economic review for this task
   - Help me apply asia pacific economic review to my current project
-name_zh: "亚太经济期刊匹配"
+name_zh: "《亚太经济》期刊匹配"
 description_zh: "判断亚太区域经济研究是否适合投福建社科院主办的《亚太经济》：该刊聚焦亚太区域合作（RCEP、产业链）、国别经济、贸易投资和跨境金融，要求数据可靠、有比较框架且避免时事评论化；涵盖不收版面费政策、写作风格、官方核对和拒稿风险。"
 examples_zh:
   - "我这篇 RCEP 产业链重构的稿子投《亚太经济》合不合适，该怎么改成比较分析框架？"

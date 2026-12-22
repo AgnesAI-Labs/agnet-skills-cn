@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jacs figures for this task
   - Help me apply jacs figures to my current project
-name_zh: "JACS 图表制作"
+name_zh: "《Journal of the American Chemical Society》图表制作"
 description_zh: "按 ACS 规范设计并审查 JACS 稿件中的反应式、机理循环、谱图、结构图和 TOC 摘要图，检查字体、键长、面板标注等约定与可读性，并明确各类图件必须传达的信息；不负责生成数据。"
 examples_zh:
   - "帮我按 ACS 规范画一个催化循环机理图，并检查键长和字体"

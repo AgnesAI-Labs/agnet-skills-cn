@@ -15,8 +15,8 @@ tags:
 examples:
   - Use revedres tables figures for this task
   - Help me apply revedres tables figures to my current project
-name_zh: "RER 教育研究评论图表制作"
-description_zh: "为《教育研究评论》（RER）综述和元分析设计能承载综合结论的图表：PRISMA 流程图、森林图与漏斗图，以及研究特征表和证据分级表。"
+name_zh: "《Review of Educational Research》图表制作"
+description_zh: "为《Review of Educational Research》（RER）综述和元分析设计能承载综合结论的图表：PRISMA 流程图、森林图与漏斗图，以及研究特征表和证据分级表。"
 examples_zh:
   - "帮我给 RER 元分析设计一张森林图和 PRISMA 流程图"
   - "我的综述表格只是罗列研究，怎么改成能横向比较的图表？"

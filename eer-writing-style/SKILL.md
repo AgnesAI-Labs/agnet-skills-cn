@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eer writing style for this task
   - Help me apply eer writing style to my current project
-name_zh: "欧洲经济评论写作规范"
+name_zh: "《European Economic Review》写作规范"
 description_zh: "按 Elsevier 体例修改 European Economic Review 稿件：摘要不超过 250 词、研究亮点 3–5 条、JEL 代码与关键词、利益冲突声明，以及能抓住一般经济学读者的引言弧线和结果先行表述；不负责识别、理论或图表。"
 examples_zh:
   - "帮我把这篇 EER 论文的摘要控制在 250 词内并补上 3–5 条研究亮点"

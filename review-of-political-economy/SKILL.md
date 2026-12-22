@@ -15,7 +15,7 @@ tags:
 examples:
   - Use review of political economy for this task
   - Help me apply review of political economy to my current project
-name_zh: "政治经济学评论期刊定位"
+name_zh: "《政治经济学评论》期刊定位"
 description_zh: "判断中文社会科学、经济与管理稿件是否适合《政治经济学评论》（CSSCI 季刊，中国人民大学书报资料中心主办）：侧重理论建构与制度分析，对纯经验政策评估包容度低。"
 examples_zh:
   - "这篇马克思主义政治经济学论文适不适合投《政治经济学评论》？"

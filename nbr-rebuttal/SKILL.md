@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nbr rebuttal for this task
   - Help me apply nbr rebuttal to my current project
-name_zh: "南开管理评论审稿回复"
+name_zh: "《南开管理评论》审稿回复"
 description_zh: "起草《南开管理评论》返修稿的逐条回复信：针对理论贡献、假设机理、信效度与共同方法偏差、中介调节或多层分析、实验和质性严谨性以及中国情境化等高频意见，坚持先改正文再写回复。"
 examples_zh:
   - "收到《南开管理评论》R&R，审稿人说理论贡献只是验证，回复信怎么写？"

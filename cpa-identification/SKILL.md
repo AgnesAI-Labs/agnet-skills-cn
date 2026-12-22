@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cpa identification for this task
   - Help me apply cpa identification to my current project
-name_zh: "中国行政管理研究设计"
+name_zh: "《中国行政管理》研究设计"
 description_zh: "当研究设计是《中国行政管理》稿件瓶颈时，在定量（准实验、回归、多层模型）、定性（案例、过程追踪、QCA）、规范分析与混合方法间选择并压测设计与研究问题的匹配，避免方法错配。"
 examples_zh:
   - "我的案例研究被审稿人说只是讲故事，帮我重做设计逻辑"

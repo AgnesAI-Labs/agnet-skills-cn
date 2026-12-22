@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jm data analysis for this task
   - Help me apply jm data analysis to my current project
-name_zh: "营销学杂志数据分析"
+name_zh: "《Journal of Marketing》数据分析"
 description_zh: "选择和报告 JM 稿件的统计分析：匹配大帐篷设计的估计方法，满足精确 p 值、标准误与效应量的报告要求，处理识别稳健性并整理 JM Dataverse 复现包。"
 examples_zh:
   - "帮我检查这篇 JM 稿件的实验和面板估计，按精确 p 值要求重做结果表"

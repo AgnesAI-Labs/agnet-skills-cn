@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amj methods for this task
   - Help me apply amj methods to my current project
-name_zh: "管理学会期刊方法设计"
+name_zh: "《Academy of Management Journal》方法设计"
 description_zh: "当研究设计与方法是 AMJ 稿件的瓶颈时，匹配研究设计（档案、问卷、实验、多方法、田野）与分析层次以回答理论问题，解决构念测量缺失、横截面因果和共同方法偏差风险。"
 examples_zh:
   - "我的理论是因果性的但数据是横截面问卷，帮我重新设计研究方法"

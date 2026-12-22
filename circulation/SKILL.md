@@ -13,7 +13,7 @@ tags:
 examples:
   - Use circulation for this task
   - Help me apply circulation to my current project
-name_zh: "循环期刊匹配"
+name_zh: "《Circulation》期刊匹配"
 description_zh: "判断心血管稿件是否适合投美国心脏协会旗舰期刊 Circulation，并帮助重新框定研究定位以通过「能否改变 AHA 指南或临床思维」的门槛，涵盖选刊匹配、体裁风格、证据要求和常见桌拒情形。"
 examples_zh:
   - "这篇心衰临床试验适不适合投 Circulation？帮我评估它的指南影响力"

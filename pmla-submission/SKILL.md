@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pmla submission for this task
   - Help me apply pmla submission to my current project
-name_zh: "PMLA 投稿检查"
+name_zh: "《PMLA》投稿检查"
 description_zh: "在 PMLA 的 ScholarOne 站点投稿前做最终预检：栏目选择、MLA 会员资格、匿名准备、字数区间、MLA 格式、封面页与 AI 内容披露，避免自曝身份和资格不符。"
 examples_zh:
   - "明天要在 ScholarOne 提交 PMLA，帮我做投稿前的最后检查"

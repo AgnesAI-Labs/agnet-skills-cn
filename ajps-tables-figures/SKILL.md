@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ajps tables figures for this task
   - Help me apply ajps tables figures to my current project
-name_zh: "美国政治学杂志图表制作"
+name_zh: "《American Journal of Political Science》图表制作"
 description_zh: "为 AJPS 论文设计表格和图形，兼顾表头与注释计入字数上限、每张图表都必须能由存档代码精确复现以通过第三方核验的要求，帮助决定哪些图表放正文、哪些放在线补充材料。"
 examples_zh:
   - "这张主结果表太长了，帮我按 AJPS 规则压缩并确认注释计入字数"

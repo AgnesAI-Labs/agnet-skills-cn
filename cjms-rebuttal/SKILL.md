@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjms rebuttal for this task
   - Help me apply cjms rebuttal to my current project
-name_zh: "中国管理科学审稿回复"
+name_zh: "《中国管理科学》审稿回复"
 description_zh: "帮作者回复《中国管理科学》外审意见：先改稿再写逐条修改说明，按方法质疑、检验不足、假设挑战、定位质疑、体例问题和越界要求分类应对，处理两位专家意见冲突，并精确标注修改位置。"
 examples_zh:
   - "收到中国管理科学两位外审意见且互相冲突，帮我制定修改方案和逐条答复"

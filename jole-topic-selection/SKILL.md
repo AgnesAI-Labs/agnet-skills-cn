@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jole topic selection for this task
   - Help me apply jole topic selection to my current project
-name_zh: "劳动经济学杂志选题定位"
-description_zh: "判断一个研究问题是否契合《劳动经济学杂志》（JOLE）这本劳动经济学通识季刊，以及如何把它框架成对广大劳动经济学家（而非单一细分领域）有意义的问题，并比较它与一般性综合刊的取舍。"
+name_zh: "《Journal of Labor Economics》选题定位"
+description_zh: "判断一个研究问题是否契合《Journal of Labor Economics》（JOLE）这本劳动经济学通识季刊，以及如何把它框架成对广大劳动经济学家（而非单一细分领域）有意义的问题，并比较它与一般性综合刊的取舍。"
 examples_zh:
   - "我有个关于某行业工资的数据，想判断够不够格投 JOLE 还是更适合领域刊"
   - "帮我从同一份数据里挑一个对 JOLE 劳动经济学读者最有吸引力的研究角度"

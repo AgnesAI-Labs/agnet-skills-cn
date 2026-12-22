@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mw submission for this task
   - Help me apply mw submission to my current project
-name_zh: "管理世界投稿检查"
+name_zh: "《管理世界》投稿检查"
 description_zh: "《管理世界》投稿前的最终核对：格式与章节编号、1.5–2.5 万字篇幅、300 字中文摘要、双盲与自引去身份化、中英文参考文献规范、知网查重、研究类型勾选和单独提交的致谢基金附件。"
 examples_zh:
   - "明天就要投《管理世界》了，帮我按投稿系统要求做一遍提交前检查"

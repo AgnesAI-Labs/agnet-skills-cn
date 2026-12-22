@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jaar structure and exposition for this task
   - Help me apply jaar structure and exposition to my current project
-name_zh: "JAAR 结构与论述"
+name_zh: "《Journal of the American Academy of Religion》结构与论述"
 description_zh: "组织 JAAR 论文的结构，让有方法意识的论证在约 8000 到 12000 词（含参考文献和脚注）内清晰展开：人文学术随笔没有固定的方法和结果章节，本技能设计论文架构、安排章节推进并让广泛意义显眼。"
 examples_zh:
   - "我的 JAAR 稿子章节太多读者容易迷路，帮我重新设计文章结构"

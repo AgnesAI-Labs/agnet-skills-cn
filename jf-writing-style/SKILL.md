@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jf writing style for this task
   - Help me apply jf writing style to my current project
-name_zh: "JF 金融学杂志写作规范"
-description_zh: "打磨《金融学杂志》（JF）文稿的可读性和通识表达：让研究问题、发现和经济量级在第一页就落地，减少过度对冲和行话，把繁琐的符号推导转移到 Internet Appendix。不改结果也不跑分析。"
+name_zh: "《The Journal of Finance》写作规范"
+description_zh: "打磨《The Journal of Finance》（JF）文稿的可读性和通识表达：让研究问题、发现和经济量级在第一页就落地，减少过度对冲和行话，把繁琐的符号推导转移到 Internet Appendix。不改结果也不跑分析。"
 examples_zh:
   - "帮我把引言改得更像 AFA 广泛读者能读懂的样子，第一页就说清核心发现和量级"
   - "我的讨论段落全是“可能、也许”的对冲句，怎么改得既有底气又不夸张？"

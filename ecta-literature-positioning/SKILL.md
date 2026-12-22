@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ecta literature positioning for this task
   - Help me apply ecta literature positioning to my current project
-name_zh: "计量经济学文献定位"
+name_zh: "《Econometrica》文献定位"
 description_zh: "把 Econometrica 的结果精确放进它所延伸的方法或理论谱系中，写好能预先回应与既有定理或估计量差异的相关工作段落，梳理假设引入与放宽的脉络。"
 examples_zh:
   - "帮我给这篇 Econometrica 论文的相关工作写清楚和经典定理、已有估计量的形式差异"

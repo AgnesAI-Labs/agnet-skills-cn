@@ -16,7 +16,7 @@ tags:
 examples:
   - Use international conference on computer vision for this task
   - Help me apply international conference on computer vision to my current project
-name_zh: "ICCV 计算机视觉会议匹配"
+name_zh: "ICCV 会议匹配"
 description_zh: "判断识别、几何、视频、学习、数据集和基础模型方向的计算机视觉论文是否适合投 IEEE/CVF ICCV：要求国际旗舰级的新颖性和评估广度，并提供会议定位、周期核查、审稿回复策略和桌拒风险判断。"
 examples_zh:
   - "我的视频理解论文够不够投 ICCV 的旗舰水平？"

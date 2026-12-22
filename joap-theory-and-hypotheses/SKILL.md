@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joap theory and hypotheses for this task
   - Help me apply joap theory and hypotheses to my current project
-name_zh: "应用心理学杂志理论与假设"
-description_zh: "搭建《应用心理学杂志》（JAP）稿件的理论模型和假设：要求对 I-O 科学的实质理论贡献，明确机制、方向性假设，并坚持理论先于数据、数据之后再提出的内容标为探索性。"
+name_zh: "《Journal of Applied Psychology》理论与假设"
+description_zh: "搭建《Journal of Applied Psychology》（JAP）稿件的理论模型和假设：要求对 I-O 科学的实质理论贡献，明确机制、方向性假设，并坚持理论先于数据、数据之后再提出的内容标为探索性。"
 examples_zh:
   - "帮我给这篇 JAP 论文补上明确的作用机制和方向性假设，不要只写相关性"
   - "审稿人说我的假设是看了数据才编的，怎么在文中清楚区分验证性与探索性假设？"

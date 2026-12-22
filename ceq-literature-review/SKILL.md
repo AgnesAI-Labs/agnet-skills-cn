@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ceq literature review for this task
   - Help me apply ceq literature review to my current project
-name_zh: "经济学季刊文献综述"
+name_zh: "《经济学(季刊)》文献综述"
 description_zh: "把《经济学(季刊)》稿件的贡献放进文献脉络：对标具体的中英文领域论文，说清方法与结果上的精确增量，而不是堆砌近年国内回归；适合选题确定后、与识别策略同步进行。"
 examples_zh:
   - "帮我重写《经济学(季刊)》的文献综述，说清相对某篇顶刊论文的增量"

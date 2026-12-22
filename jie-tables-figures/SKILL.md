@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jie tables figures for this task
   - Help me apply jie tables figures to my current project
-name_zh: "国际经济学杂志图表制作"
+name_zh: "《Journal of International Economics》图表制作"
 description_zh: "制作和审查 JIE 稿件的表格与图：引力与系数表、事件研究和汇率传递脉冲响应图、结构反事实图，以及让贸易或宏观金融审稿人能独立读懂的图表注释。"
 examples_zh:
   - "帮我按 JIE 要求重做引力回归表，标清 PPML、固定效应和零值保留数"

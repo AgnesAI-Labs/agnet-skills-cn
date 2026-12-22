@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcrd artifact evaluation for this task
   - Help me apply jcrd artifact evaluation to my current project
-name_zh: "计算机研究与发展代码与数据可用性"
+name_zh: "《计算机研究与发展》代码与数据可用性"
 description_zh: "整理《计算机研究与发展》稿件需要的代码与数据可用性材料：该刊没有会议式制品评审徽章，按可迁移的最佳实践准备双盲匿名托管的代码数据、目录结构与 README、许可合规，以及录用后的实名永久化。"
 examples_zh:
   - "投《计算机研究与发展》要不要交 artifact evaluation 材料？帮我按该刊的实际情况准备代码数据可用性说明"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use joap writing style for this task
   - Help me apply joap writing style to my current project
-name_zh: "应用心理学杂志写作规范"
-description_zh: "按 APA 第 7 版体例打磨《应用心理学杂志》（JAP）稿件，让理论贡献一目了然：理论先行的叙事线、与贡献相称的 Feature Article 篇幅或更紧凑的 Research Report，以及符合高披露标准的方法和结果报告。"
+name_zh: "《Journal of Applied Psychology》写作规范"
+description_zh: "按 APA 第 7 版体例打磨《Journal of Applied Psychology》（JAP）稿件，让理论贡献一目了然：理论先行的叙事线、与贡献相称的 Feature Article 篇幅或更紧凑的 Research Report，以及符合高披露标准的方法和结果报告。"
 examples_zh:
   - "帮我把 JAP 稿件的引言改成理论先行，让贡献一眼可见"
   - "这篇 JAP 的 Research Report 太长了，帮我在不丢论证的前提下压缩"

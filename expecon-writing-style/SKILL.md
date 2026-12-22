@@ -14,7 +14,7 @@ tags:
 examples:
   - Use expecon writing style for this task
   - Help me apply expecon writing style to my current project
-name_zh: "实验经济学写作规范"
+name_zh: "《Experimental Economics》写作规范"
 description_zh: "打磨 ExpEcon 稿件的结构与叙述，让实验经济学读者能看清处理对照与核心结果：摘要明确处理对比，先讲清被试实际做了什么，过程部分集中呈现实验设计，不写成行为经济学随笔或理论论文。"
 examples_zh:
   - "我的 Experimental Economics 摘要只说了主题，怎么改成点明处理效应？"

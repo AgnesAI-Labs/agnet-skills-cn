@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cie mechanism for this task
   - Help me apply cie mechanism to my current project
-name_zh: "中国工业经济机制检验"
+name_zh: "《中国工业经济》机制检验"
 description_zh: "为《中国工业经济》稿件设计机制检验，优先用分渠道回归、调节效应和异质性反推机制，并依据江艇（2022）的方法规范提醒慎用三步中介法，说明渠道变量如何来自理论框架。"
 examples_zh:
   - "我的机制检验只做了三步中介，帮我改成中国工业经济认可的分渠道回归和调节效应"

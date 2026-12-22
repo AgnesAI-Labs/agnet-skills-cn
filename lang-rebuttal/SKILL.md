@@ -14,7 +14,7 @@ tags:
 examples:
   - Use lang rebuttal for this task
   - Help me apply lang rebuttal to my current project
-name_zh: "Language 审稿回复"
+name_zh: "《Language》审稿回复"
 description_zh: "回应《Language》修改再投决定或 Perspectives 栏目作者答辩，把评审意见转成逐条修改计划，正面回应竞争框架并以数据和预测加强论证；负责组织结构，不编造新结果。"
 examples_zh:
   - "Language 给了 revise and resubmit，帮我写逐条回复信"

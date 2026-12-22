@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ahr historiography positioning for this task
   - Help me apply ahr historiography positioning to my current project
-name_zh: "美国历史评论史学史定位"
-description_zh: "帮《美国历史评论》（AHR）稿件在史学史中定位为一次学术介入：说明既有研究如何理解该问题，本文证据为何提出更好的解释，并清晰界定对既有史学的修正。"
+name_zh: "《The American Historical Review》史学史定位"
+description_zh: "帮《The American Historical Review》（AHR）稿件在史学史中定位为一次学术介入：说明既有研究如何理解该问题，本文证据为何提出更好的解释，并清晰界定对既有史学的修正。"
 examples_zh:
   - "我的档案发现很有力，但说不清它修正了哪一支史学研究，帮我写史学史定位"
   - "审稿人说我没进入学术对话，引言里的史学史部分该怎么重写？"

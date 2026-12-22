@@ -14,7 +14,7 @@ tags:
 examples:
   - Use financial management for this task
   - Help me apply financial management to my current project
-name_zh: "财务管理期刊匹配"
+name_zh: "《Financial Management》期刊匹配"
 description_zh: "瞄准 FMA 旗舰季刊 Financial Management 时，判断应用公司金融稿件是否契合：解读该刊重视实践相关性的定位、方法和证据要求、行文体例与官方投稿核查要点，并列出高频拒稿原因。"
 examples_zh:
   - "我这篇公司治理与股利政策的实证论文适合投 Financial Management 吗？"

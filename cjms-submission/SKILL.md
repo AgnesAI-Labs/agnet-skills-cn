@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjms submission for this task
   - Help me apply cjms submission to my current project
-name_zh: "中国管理科学投稿检查"
+name_zh: "《中国管理科学》投稿检查"
 description_zh: "《中国管理科学》投稿前 preflight：走 www.zgglkx.com 采编系统唯一通道，核对不超过 12 页的篇幅红线、结构骨架、公式排印要求、首页信息与基金标注，并诚实提示审稿费、版面费和审稿周期口径。"
 examples_zh:
   - "准备投中国管理科学，帮我做投稿前检查：12 页限制、公式排印和基金标注"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use current biology for this task
   - Help me apply current biology to my current project
-name_zh: "当代生物学期刊匹配"
+name_zh: "《Current Biology》期刊匹配"
 description_zh: "判断一项广义生物学研究是否适合投 Cell Press 的《Current Biology》：该刊覆盖从分子细胞到神经、生态、进化与动物行为，要求给出对专业外生物学家也有吸引力的新颖完整进展，技能梳理选刊定位、框架、方法与证据门槛、体例和桌拒风险。"
 examples_zh:
   - "我这个跨神经与演化的研究适合投 Current Biology 还是更专门的 Cell Press 子刊？"

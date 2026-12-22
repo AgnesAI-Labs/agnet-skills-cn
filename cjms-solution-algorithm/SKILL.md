@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjms solution algorithm for this task
   - Help me apply cjms solution algorithm to my current project
-name_zh: "中国管理科学求解算法"
+name_zh: "《中国管理科学》求解算法"
 description_zh: "为《中国管理科学》稿件选择求解路线并撰写算法节：根据模型结构在求解器、精确算法、启发式、强化学习和解析解之间决策，交付伪代码、性质分析、基线对比和可复述的参数设置。"
 examples_zh:
   - "模型建好了，帮我判断该用 Gurobi 直接解还是设计启发式算法并给出理由"

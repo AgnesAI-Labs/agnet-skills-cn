@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jibs writing style for this task
   - Help me apply jibs writing style to my current project
-name_zh: "国际商务研究杂志写作规范"
+name_zh: "《Journal of International Business Studies》写作规范"
 description_zh: "打磨 JIBS 稿件行文：以现象开篇的叙事、明确的国际商务贡献陈述、严谨的跨文化术语，以及含摘要和参考文献的字数预算与 JIBS 体例要求。"
 examples_zh:
   - "按 JIBS 体例润色我的引言，让国际商务现象和贡献在第一页就清楚"

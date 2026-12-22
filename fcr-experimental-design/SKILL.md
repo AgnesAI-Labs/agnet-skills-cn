@@ -15,7 +15,7 @@ tags:
 examples:
   - Use fcr experimental design for this task
   - Help me apply fcr experimental design to my current project
-name_zh: "大田作物研究实验设计"
+name_zh: "《Field Crops Research》实验设计"
 description_zh: "设计或辩护 FCR 的田间试验与模型设计：多环境试验、随机化与重复、区组与裂区布局、基因型×环境结构和作物模型校准验证；该刊要求田间试验通常至少跨两季或多环境。"
 examples_zh:
   - "帮我设计一个跨多点的品种试验，满足 FCR 的两季要求"

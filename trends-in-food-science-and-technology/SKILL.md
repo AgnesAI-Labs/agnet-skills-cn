@@ -16,8 +16,8 @@ tags:
 examples:
   - Use trends in food science and technology for this task
   - Help me apply trends in food science and technology to my current project
-name_zh: "食品科学与技术趋势期刊匹配"
-description_zh: "评估食品科学与技术稿件与《食品科学与技术趋势》的匹配度。该刊只收批判性综述、趋势分析与观点，强调全面且具评判性的综合而非新的原创数据；技能会检查综述结构、覆盖广度、体例要求与直接拒稿风险。"
+name_zh: "《Trends in Food Science & Technology》期刊匹配"
+description_zh: "评估食品科学与技术稿件与《Trends in Food Science & Technology》的匹配度。该刊只收批判性综述、趋势分析与观点，强调全面且具评判性的综合而非新的原创数据；技能会检查综述结构、覆盖广度、体例要求与直接拒稿风险。"
 examples_zh:
   - "我的食品保鲜技术综述符不符合 Trends in Food Science & Technology 的定位？"
   - "这篇稿子主要是新实验数据，投 Trends in Food Science & Technology 会被直接拒吗？"

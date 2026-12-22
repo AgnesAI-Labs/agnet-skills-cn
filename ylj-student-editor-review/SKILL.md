@@ -16,8 +16,8 @@ tags:
 examples:
   - Use ylj student editor review for this task
   - Help me apply ylj student editor review to my current project
-name_zh: "耶鲁法律杂志学生编辑评审"
-description_zh: "解释《耶鲁法律杂志》完全由耶鲁法学院学生编辑、非同行评审的评审模式：Articles & Essays 委员会的匿名阅读、学生作者的 Note 开发流程以及来源核查如何进行。"
+name_zh: "《The Yale Law Journal》学生编辑评审"
+description_zh: "解释《The Yale Law Journal》完全由耶鲁法学院学生编辑、非同行评审的评审模式：Articles & Essays 委员会的匿名阅读、学生作者的 Note 开发流程以及来源核查如何进行。"
 examples_zh:
   - "耶鲁法律杂志的学生编辑是怎么匿名评审文章的？让我知道该准备到什么程度"
   - "我是耶鲁法学院学生想写一篇 Note，帮我理一下 Notes Development 流程"

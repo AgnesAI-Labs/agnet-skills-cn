@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ors review process for this task
   - Help me apply ors review process to my current project
-name_zh: "运筹学审稿流程"
-description_zh: "解读《运筹学》（Operations Research）的编辑与评审机制：INFORMS 按领域分流给领域编辑、软双盲下作者与审稿人可见性不对称、决定类型，以及如何读懂处理领域编辑的决定信并规划下一步。"
+name_zh: "《Operations Research》审稿流程"
+description_zh: "解读《Operations Research》的编辑与评审机制：INFORMS 按领域分流给领域编辑、软双盲下作者与审稿人可见性不对称、决定类型，以及如何读懂处理领域编辑的决定信并规划下一步。"
 examples_zh:
   - "Operations Research 决定信来了，帮我看懂各角色和这些意见意味着什么"
   - "我想了解 OR 投稿后谁会看到我的身份、哪些审稿人名字我能看到"

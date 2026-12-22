@@ -14,7 +14,7 @@ tags:
 examples:
   - Use spq submission for this task
   - Help me apply spq submission to my current project
-name_zh: "SPQ 投稿检查"
+name_zh: "《Social Psychology Quarterly》投稿检查"
 description_zh: "在 SageTrack/ScholarOne 提交 SPQ 稿件前做预检：核对文章类型、匿名正文与单独标题页、篇幅与摘要上限、关键词、ASA 格式、25 美元处理费及减免和伦理声明。"
 examples_zh:
   - "投 SPQ 前帮我检查匿名稿、标题页和摘要字数"

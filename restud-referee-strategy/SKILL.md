@@ -15,8 +15,8 @@ tags:
 examples:
   - Use restud referee strategy for this task
   - Help me apply restud referee strategy to my current project
-name_zh: "REStud 经济研究评论审稿人策略"
-description_zh: "投稿《经济研究评论》（REStud）前预判可能的审稿人群体及其质疑：结合该刊审稿人可见作者身份的特点，决定建议或回避哪些审稿人、哪些稳健性检验提前放进正文、哪些留作后续补充，并主动直面设计或模型中的薄弱点。"
+name_zh: "《The Review of Economic Studies》审稿人策略"
+description_zh: "投稿《The Review of Economic Studies》（REStud）前预判可能的审稿人群体及其质疑：结合该刊审稿人可见作者身份的特点，决定建议或回避哪些审稿人、哪些稳健性检验提前放进正文、哪些留作后续补充，并主动直面设计或模型中的薄弱点。"
 examples_zh:
   - "投稿 REStud 前帮我预判审稿人可能的攻击，并规划哪些稳健性检查提前放进正文"
   - "REStud 投稿表里建议和回避审稿人怎么写？帮我想一份策略"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rof contribution framing for this task
   - Help me apply rof contribution framing to my current project
-name_zh: "RoF 金融评论贡献凝练"
-description_zh: "把《金融评论》（RoF）稿件的边际贡献从含糊的「我们研究 X」改写成经得起金融前三刊标准审稿的「我们证明了什么、改变了什么认知」，方法或数据新颖不算金融洞见。"
+name_zh: "《Review of Finance》贡献凝练"
+description_zh: "把《Review of Finance》（RoF）稿件的边际贡献从含糊的「我们研究 X」改写成经得起金融前三刊标准审稿的「我们证明了什么、改变了什么认知」，方法或数据新颖不算金融洞见。"
 examples_zh:
   - "读者看完我的 RoF 引言还是不知道所以呢，帮我重写贡献陈述"
   - "我这篇论文的创新点只在数据上，怎么凝练成 RoF 认可的金融贡献？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmr literature positioning for this task
   - Help me apply jmr literature positioning to my current project
-name_zh: "营销研究杂志文献定位"
-description_zh: "定位《营销研究杂志》（JMR）稿件在最贴近的行为学、建模与方法学文献中的位置，让贡献读起来是真正的推进而非“把现有设计用到新情境”，同时覆盖 JMR 的两条方法主线并遵循 AMA 作者—年份引用体例。"
+name_zh: "《Journal of Marketing Research》文献定位"
+description_zh: "定位《Journal of Marketing Research》（JMR）稿件在最贴近的行为学、建模与方法学文献中的位置，让贡献读起来是真正的推进而非“把现有设计用到新情境”，同时覆盖 JMR 的两条方法主线并遵循 AMA 作者—年份引用体例。"
 examples_zh:
   - "审稿人说这是把我们已有模型换个情境，帮我重新在三类文献中定位贡献"
   - "帮我梳理与这篇 JMR 论文最接近的行为学和建模文献，讲清差别在哪"

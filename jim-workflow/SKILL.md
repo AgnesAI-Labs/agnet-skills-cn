@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jim workflow for this task
   - Help me apply jim workflow to my current project
-name_zh: "国际营销学杂志项目流程"
+name_zh: "《Journal of International Marketing》项目流程"
 description_zh: "JIM 稿件起步或卡壳时的路由：从最初构想到回复信，根据当前阶段选出应使用的 jim-* 子技能，不替代各专项技能的工作。"
 examples_zh:
   - "我刚有个国际营销的点子，想投 JIM，该从哪个 jim 技能开始"

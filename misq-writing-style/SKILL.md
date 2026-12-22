@@ -14,7 +14,7 @@ tags:
 examples:
   - Use misq writing style for this task
   - Help me apply misq writing style to my current project
-name_zh: "MISQ 写作规范"
+name_zh: "《MIS Quarterly》写作规范"
 description_zh: "打磨 MISQ 稿件文字：把 IS 贡献前置，面向横跨四种研究传统的跨学科读者写作，遵循 APA 第 7 版与 MISQ 风格指南（含正文引用的 lead-with-the-information 体例、标题格式和 5–10 个关键词），并把篇幅压回类别页数限制内。"
 examples_zh:
   - "帮我把 MISQ 论文的引言改成贡献前置，让非本传统读者也能看懂 IT 产物的作用"

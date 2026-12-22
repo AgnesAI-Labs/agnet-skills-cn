@@ -15,8 +15,8 @@ tags:
 examples:
   - Use red identification strategy for this task
   - Help me apply red identification strategy to my current project
-name_zh: "RED 经济动态评论识别策略"
-description_zh: "为《经济动态评论》（RED）稿件建立可信的推断基础，并按论文类型分支：理论与计算论文关注模型假设、正则条件和参数约束，实证动态论文关注因果识别设计。适合在动笔写结果之前理清模型或设计的可信度。"
+name_zh: "《Review of Economic Dynamics》识别策略"
+description_zh: "为《Review of Economic Dynamics》（RED）稿件建立可信的推断基础，并按论文类型分支：理论与计算论文关注模型假设、正则条件和参数约束，实证动态论文关注因果识别设计。适合在动笔写结果之前理清模型或设计的可信度。"
 examples_zh:
   - "我这是一篇 RED 计算宏观论文，审稿人问识别逻辑，该讲假设还是讲工具变量？"
   - "帮我梳理 RED 实证动态稿件的因果识别设计，检查假设和参数约束是否站得住"

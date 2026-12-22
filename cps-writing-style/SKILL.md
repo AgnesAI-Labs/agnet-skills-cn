@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cps writing style for this task
   - Help me apply cps writing style to my current project
-name_zh: "比较政治研究写作规范"
+name_zh: "《Comparative Political Studies》写作规范"
 description_zh: "按 CPS 体例打磨稿件行文，让不同区域的比较政治学者都能看懂论证与比较杠杆，控制 11,000 词上限，遵循 APA 作者-年份引用和 150 词非结构化摘要等 SAGE 格式。"
 examples_zh:
   - "帮我把 CPS 稿子压到 11,000 词以内并改成 APA 作者-年份引用"

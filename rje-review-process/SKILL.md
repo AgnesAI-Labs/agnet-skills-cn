@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rje review process for this task
   - Help me apply rje review process to my current project
-name_zh: "RJE 兰德经济学杂志审稿流程"
-description_zh: "解释《兰德经济学杂志》（RJE）的审稿流水线：先由编辑初筛（可能直接拒稿），再由两位匿名审稿人评审，最后处理编辑终审，帮助判断桌拒风险并前置亮点。"
+name_zh: "《The RAND Journal of Economics》审稿流程"
+description_zh: "解释《The RAND Journal of Economics》（RJE）的审稿流水线：先由编辑初筛（可能直接拒稿），再由两位匿名审稿人评审，最后处理编辑终审，帮助判断桌拒风险并前置亮点。"
 examples_zh:
   - "RJE 投稿之后会经历什么流程？"
   - "帮我评估这篇 RJE 稿件在编辑初筛阶段被直接拒稿的风险"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jimf robustness for this task
   - Help me apply jimf robustness to my current project
-name_zh: "国际货币与金融杂志稳健性检验"
+name_zh: "《Journal of International Money and Finance》稳健性检验"
 description_zh: "设计按威胁组织的 JIMF 稳健性检验：样本、时期、制度、测量与推断选择，针对单一危机事件、美国主导、制度依赖和跨国相关性等国际金融威胁逐项回应。"
 examples_zh:
   - "帮我设计 JIMF 稳健性检验，覆盖全球金融危机时期、美国样本和替代汇率口径"

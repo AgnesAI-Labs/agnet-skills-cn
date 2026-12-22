@@ -14,7 +14,7 @@ tags:
 examples:
   - Use astronomy and astrophysics for this task
   - Help me apply astronomy and astrophysics to my current project
-name_zh: "A&A 期刊匹配"
+name_zh: "《Astronomy & Astrophysics》期刊匹配"
 description_zh: "面向 Astronomy & Astrophysics（EDP Sciences 出版的欧洲天文学旗舰刊）的投稿匹配指导，涵盖期刊定位、选题框定、观测与方法证据门槛、写作风格、投稿前复核和桌拒风险判断。"
 examples_zh:
   - "我这篇天文观测论文适不适合投 A&A？"

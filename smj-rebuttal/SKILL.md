@@ -14,7 +14,7 @@ tags:
 examples:
   - Use smj rebuttal for this task
   - Help me apply smj rebuttal to my current project
-name_zh: "SMJ 审稿回复"
+name_zh: "《Strategic Management Journal》审稿回复"
 description_zh: "在收到 SMJ 的修改再投决定后，为逐条回复信和修订稿搭建结构：先用 2 至 4 条概括最重要的修改，再针对每条审稿意见说明如何回应，包括对不认同意见的礼貌反驳，前提是修订已实际完成。"
 examples_zh:
   - "我收到 SMJ 的大修意见，帮我起草逐条回复信的结构"

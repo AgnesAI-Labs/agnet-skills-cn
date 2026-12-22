@@ -15,7 +15,7 @@ tags:
 examples:
   - Use world economic studies for this task
   - Help me apply world economic studies to my current project
-name_zh: "世界经济研究投稿匹配"
+name_zh: "《世界经济》研究投稿匹配"
 description_zh: "面向上海社会科学院《世界经济研究》的选刊与改写工具，帮助判断开放战略、国际贸易投资与国别区域经济稿件是否契合，并提示该刊定位、稿件体例要求和改投方向。"
 examples_zh:
   - "帮我判断这篇关于 RCEP 的稿子投《世界经济研究》合不合适"

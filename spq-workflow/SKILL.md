@@ -14,7 +14,7 @@ tags:
 examples:
   - Use spq workflow for this task
   - Help me apply spq workflow to my current project
-name_zh: "SPQ 项目流程"
+name_zh: "《Social Psychology Quarterly》项目流程"
 description_zh: "作为 SPQ 稿件入口路由器：先判断所处阶段、所属社会学社会心理学传统（符号互动、社会结构与人格、群体过程、地位与情感、认同）和文章类型，再分派给匹配的 SPQ 子技能，本身不撰写内容。"
 examples_zh:
   - "我要投 SPQ，不确定该用哪个子技能，帮我判断阶段和传统"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nejm workflow for this task
   - Help me apply nejm workflow to my current project
-name_zh: "NEJM 项目流程"
+name_zh: "《The New England Journal of Medicine》项目流程"
 description_zh: "NEJM 投稿的路由器：根据稿件当前阶段（意义评估、研究设计、写作、投稿预检、审稿回复）判断该调用哪个 nejm 子技能并理清顺序。它不替代各专项技能，只在临床稿写到一半、不知下一步做什么，或收到 NEJM 审稿意见需要切换模式时指路。"
 examples_zh:
   - "我的临床试验稿写到一半，接下来该按什么顺序做？"

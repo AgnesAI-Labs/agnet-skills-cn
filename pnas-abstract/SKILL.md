@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas abstract for this task
   - Help me apply pnas abstract to my current project
-name_zh: "PNAS 摘要"
+name_zh: "《Proceedings of the National Academy of Sciences》摘要"
 description_zh: "撰写 PNAS 摘要：约 250 词、单段落、自包含且量化，能让广泛科学读者读懂，并明确区分于为公众写的 Significance Statement，属于后期定稿环节。"
 examples_zh:
   - "帮我写一篇符合 PNAS 要求的 250 词单段摘要"

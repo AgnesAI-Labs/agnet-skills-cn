@@ -15,8 +15,8 @@ tags:
 examples:
   - Use devpsych review process for this task
   - Help me apply devpsych review process to my current project
-name_zh: "发展心理学审稿流程"
-description_zh: "解释《发展心理学》如何评审：所有投稿采用匿名评审，编辑与审稿人不仅看发现是否有趣，还审视发展性主张是否可信（年龄与队列混淆、测量不变性、流失）、报告是否符合 JARS、透明度是否符合 TOP，帮助投稿前规避常见拒稿原因。"
+name_zh: "《Developmental Psychology》审稿流程"
+description_zh: "解释《Developmental Psychology》如何评审：所有投稿采用匿名评审，编辑与审稿人不仅看发现是否有趣，还审视发展性主张是否可信（年龄与队列混淆、测量不变性、流失）、报告是否符合 JARS、透明度是否符合 TOP，帮助投稿前规避常见拒稿原因。"
 examples_zh:
   - "投稿前帮我按 Developmental Psychology 的评审关注点压力测试发展性主张和透明度"
   - "帮我匿名化稿件和共享链接以符合 Developmental Psychology 的匿名评审要求"

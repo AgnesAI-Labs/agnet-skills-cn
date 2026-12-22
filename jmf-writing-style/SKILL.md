@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jmf writing style for this task
   - Help me apply jmf writing style to my current project
-name_zh: "婚姻与家庭杂志写作规范"
-description_zh: "打磨《婚姻与家庭杂志》（JMF）稿件的行文与格式，让其他学科的家庭科学读者也能读懂：遵循修改版 APA 体例，写出约 200–225 词的结构化摘要（目的、背景、方法、结果、结论、启示），使用无偏见表述并控制在页数上限内。"
+name_zh: "《Journal of Marriage and Family》写作规范"
+description_zh: "打磨《Journal of Marriage and Family》（JMF）稿件的行文与格式，让其他学科的家庭科学读者也能读懂：遵循修改版 APA 体例，写出约 200–225 词的结构化摘要（目的、背景、方法、结果、结论、启示），使用无偏见表述并控制在页数上限内。"
 examples_zh:
   - "帮我把 JMF 稿件的摘要改成 Objective、Background、Method、Results、Conclusion、Implications 的结构化格式"
   - "论文超了 JMF 的 35 页，帮我删减并顺一遍适合跨学科读者的行文"

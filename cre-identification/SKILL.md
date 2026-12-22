@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cre identification for this task
   - Help me apply cre identification to my current project
-name_zh: "中国农村经济因果识别"
+name_zh: "《中国农村经济》因果识别"
 description_zh: "当实证识别成为《中国农村经济》稿件瓶颈时压测农户与村级准实验设计（DID、IV、RDD、PSM），重点处理农户自选择和农村特有内生性，回应 staggered DID 的异质性处理批评并检查弱工具变量。"
 examples_zh:
   - "我的农户合作社入社效应只有 OLS，按《中国农村经济》要求该怎么补因果识别？"

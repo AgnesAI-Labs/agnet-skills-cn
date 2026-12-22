@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jacs submission for this task
   - Help me apply jacs submission to my current project
-name_zh: "JACS 投稿检查"
+name_zh: "《Journal of the American Chemical Society》投稿检查"
 description_zh: "在经 ACS Paragon Plus 向 JACS 投稿前做最后检查：稿件模板、单独的支持信息 PDF、所有晶体结构的 CIF 文件、利益冲突与相关披露、TOC 摘要图以及格式要求；不负责改进科学内容或润色。"
 examples_zh:
   - "今天就要通过 Paragon Plus 提交 JACS 论文，帮我过一遍上传文件清单"

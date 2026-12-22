@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jpsp open science and transparency for this task
   - Help me apply jpsp open science and transparency to my current project
-name_zh: "人格与社会心理学杂志开放科学"
+name_zh: "《Journal of Personality and Social Psychology》开放科学"
 description_zh: "对照 JPSP 的透明性要求准备合规材料：TOP Guidelines 二级要求、JARS 报告、数据/代码/材料向可信仓库的公开声明、预注册状态以及注册报告。只做合规指导，不代替你上传文件或生成数据。"
 examples_zh:
   - "帮我起草 JPSP 投稿需要的透明性声明和开放科学披露部分"

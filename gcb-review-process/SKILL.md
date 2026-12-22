@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gcb review process for this task
   - Help me apply gcb review process to my current project
-name_zh: "全球变化生物学审稿流程"
+name_zh: "《Global Change Biology》审稿流程"
 description_zh: "理解 Global Change Biology 的评审与决策方式：编辑对范围与意义的严格初筛、通常 2–3 位专家的单盲评审及各类决定，帮助投稿前预判桌面拒稿原因和审稿关注点。"
 examples_zh:
   - "GCB 桌面拒稿率很高，我的论文最容易在哪一步被编辑筛掉？"

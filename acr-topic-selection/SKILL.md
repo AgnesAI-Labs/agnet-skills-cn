@@ -15,7 +15,7 @@ tags:
 examples:
   - Use acr topic selection for this task
   - Help me apply acr topic selection to my current project
-name_zh: "会计研究选题定位"
+name_zh: "《会计研究》选题定位"
 description_zh: "把泛泛的「X 影响 Y」实证想法打磨成《会计研究》意义上的会计学贡献：从新准则与新现象、修正既有会计认识、打通信息生产链条和中国制度特征四类来源选题，避免蹭热点却落点不在会计。"
 examples_zh:
   - "我有个数字化转型的数据集，怎么把它改成有会计学贡献的选题？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use revedres organizing framework for this task
   - Help me apply revedres organizing framework to my current project
-name_zh: "RER 教育研究评论组织框架"
-description_zh: "把已筛选编码的《教育研究评论》（RER）语料提炼成推进理论或政策的分析主线，避免写成逐篇罗列的文献目录，并搭起全文章节架构。"
+name_zh: "《Review of Educational Research》组织框架"
+description_zh: "把已筛选编码的《Review of Educational Research》（RER）语料提炼成推进理论或政策的分析主线，避免写成逐篇罗列的文献目录，并搭起全文章节架构。"
 examples_zh:
   - "我的 RER 综述写得像逐篇摘要，帮我搭一个整合性的组织框架"
   - "这些编码后的研究该怎么归拢成一个有理论推进的框架？"

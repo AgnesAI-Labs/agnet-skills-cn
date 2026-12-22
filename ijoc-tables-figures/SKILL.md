@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ijoc tables figures for this task
   - Help me apply ijoc tables figures to my current project
-name_zh: "IJOC 图表制作"
+name_zh: "《INFORMS Journal on Computing》图表制作"
 description_zh: "为 INFORMS Journal on Computing（IJOC）稿件设计计算类图表：性能 profile、运行时间随规模变化的曲线和结果表，让计算优势一眼可读，避免密集误导的展示方式，不生成底层结果。"
 examples_zh:
   - "我的求解器对比表密密麻麻没人看得懂，帮我按 IJOC 风格重做成性能 profile"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjc reproducibility for this task
   - Help me apply cjc reproducibility to my current project
-name_zh: "计算机学报可复现性"
+name_zh: "《计算机学报》可复现性"
 description_zh: "为《计算机学报》实证或系统长文构建可复现性保障：固定实验环境与依赖、公开随机种子并报告统计稳定性、记录数据来源与预处理、公平呈现基线与超参数、防范数据泄漏，并让复现脚本与论文表图一一对应。"
 examples_zh:
   - "帮我整理计算机学报投稿所需的实验环境和随机种子记录，让结果可复现"

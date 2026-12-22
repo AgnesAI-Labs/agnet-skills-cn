@@ -14,8 +14,8 @@ tags:
 examples:
   - Use qje robustness for this task
   - Help me apply qje robustness to my current project
-name_zh: "QJE 经济学季刊稳健性检验"
-description_zh: "为《经济学季刊》（QJE）稿件规划稳健性检验套件和在线附录：利用该刊不限正文页数的惯例，系统预判审稿人关心的替代设定、异质性、机制与安慰剂检验，并排好优先级，避免为凑数堆砌无关表格。不改变核心识别设计。"
+name_zh: "《Quarterly Journal of Economics》稳健性检验"
+description_zh: "为《Quarterly Journal of Economics》（QJE）稿件规划稳健性检验套件和在线附录：利用该刊不限正文页数的惯例，系统预判审稿人关心的替代设定、异质性、机制与安慰剂检验，并排好优先级，避免为凑数堆砌无关表格。不改变核心识别设计。"
 examples_zh:
   - "QJE 审稿人肯定要问替代设定，帮我列一份在线附录的稳健性检验清单并排优先级"
   - "我的 QJE 稳健性部分太薄，哪些检查是必须补的，哪些是凑数？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amann revision for this task
   - Help me apply amann revision to my current project
-name_zh: "管理学会年鉴返修回复"
+name_zh: "《Academy of Management Annals》返修回复"
 description_zh: "回应管理学会年鉴的提案决定信或完整综述的审稿信，处理框架与态度、覆盖缺口、平衡性以及可读性等意见，起草逐条答复信和修改计划。"
 examples_zh:
   - "Annals 审稿意见说我的综述没有真正的框架，帮我写逐条回复和修改计划"

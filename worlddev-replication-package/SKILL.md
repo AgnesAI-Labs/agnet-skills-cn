@@ -15,8 +15,8 @@ tags:
 examples:
   - Use worlddev replication package for this task
   - Help me apply worlddev replication package to my current project
-name_zh: "世界发展复现包"
-description_zh: "按 Elsevier 研究数据政策为《世界发展》稿件准备数据与代码或质性透明材料，处理敏感发展数据、双盲审稿下的去匿名风险，以及数据可用性声明与代码整理。"
+name_zh: "《World Development》复现包"
+description_zh: "按 Elsevier 研究数据政策为《World Development》稿件准备数据与代码或质性透明材料，处理敏感发展数据、双盲审稿下的去匿名风险，以及数据可用性声明与代码整理。"
 examples_zh:
   - "我的世界发展论文用的是住户调查数据，涉敏不能公开，复现包和数据可用性声明怎么写"
   - "帮我按 Elsevier 研究数据政策整理世界发展论文的代码、README 和匿名化材料"

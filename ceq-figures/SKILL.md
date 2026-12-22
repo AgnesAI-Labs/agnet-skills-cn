@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ceq figures for this task
   - Help me apply ceq figures to my current project
-name_zh: "经济学季刊图表规范"
+name_zh: "《经济学(季刊)》图表规范"
 description_zh: "构造和审查《经济学(季刊)》稿件的图表：该刊重视图优于表，偏好事件研究图、分箱散点图和模型拟合/反事实图，让主结果一眼可读，因为很多读者只读英文摘要加图；适合识别与机制确定之后使用。"
 examples_zh:
   - "帮我把《经济学(季刊)》的主结果画成一张能独立讲清的事件研究图"

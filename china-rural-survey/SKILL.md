@@ -15,7 +15,7 @@ tags:
 examples:
   - Use china rural survey for this task
   - Help me apply china rural survey to my current project
-name_zh: "中国农村观察期刊定位"
+name_zh: "《中国农村观察》期刊定位"
 description_zh: "判断三农论文是否适合《中国农村观察》：该刊是中国社科院农村发展研究所主办的双月刊，双向匿名、零审稿与版面费，覆盖农村经济政治社会法律文化教育等多领域，强调原创性与前瞻性，并提供中英文摘要和投稿复核建议。"
 examples_zh:
   - "我的农村社会治理研究适合投《中国农村观察》还是《中国农村经济》？"

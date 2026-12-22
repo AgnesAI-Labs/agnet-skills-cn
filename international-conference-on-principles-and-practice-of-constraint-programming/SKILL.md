@@ -18,7 +18,7 @@ tags:
 examples:
   - Use international conference on principles and practice of constraint programming for this task
   - Help me apply international conference on principles and practice of constraint programming to my current project
-name_zh: "CP 约束编程会议匹配"
+name_zh: "CP 会议匹配"
 description_zh: "判断约束编程、组合优化、传播、搜索与建模语言论文是否适合投 CP 会议：看重算法清晰度和经基准测试的建模优势，并涵盖会议定位、周期核查、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我的约束传播算法论文适合投 CP 会议吗？"

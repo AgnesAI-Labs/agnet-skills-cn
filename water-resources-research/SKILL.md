@@ -15,8 +15,8 @@ tags:
 examples:
   - Use water resources research for this task
   - Help me apply water resources research to my current project
-name_zh: "水资源研究期刊匹配"
-description_zh: "判断水文与水资源稿件是否适合投 AGU 刊物《水资源研究》（Water Resources Research）。该刊要求在水文物理、化学、生物或社会水文过程及观测建模方法上做出可推广的定量推进，并看重数据与代码存储、AGU 体例和桌拒风险。"
+name_zh: "《Water Resources Research》期刊匹配"
+description_zh: "判断水文与水资源稿件是否适合投 AGU 刊物《Water Resources Research》。该刊要求在水文物理、化学、生物或社会水文过程及观测建模方法上做出可推广的定量推进，并看重数据与代码存储、AGU 体例和桌拒风险。"
 examples_zh:
   - "我的流域水文模型论文投 Water Resources Research 够不够定量贡献？"
   - "Water Resources Research 投稿前要准备哪些数据代码存储和 AGU 格式要求？"

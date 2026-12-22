@@ -15,7 +15,7 @@ tags:
 examples:
   - Use environmental science and technology for this task
   - Help me apply environmental science and technology to my current project
-name_zh: "环境科学与技术期刊匹配"
+name_zh: "《Environmental Science & Technology》期刊匹配"
 description_zh: "判断环境科学与工程稿件是否适合 ACS 旗舰刊 Environmental Science & Technology（ES&T）：从分子环境化学到环境系统、暴露科学、绿色工程和环境政策，要求清晰的机理或定量推进和明确环境相关性；短篇紧急结果可考虑 ES&T Letters。"
 examples_zh:
   - "我的环境催化论文该投 ES&T 还是 ES&T Letters，帮我判断一下"

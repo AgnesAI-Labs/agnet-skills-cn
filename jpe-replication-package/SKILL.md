@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpe replication package for this task
   - Help me apply jpe replication package to my current project
-name_zh: "JPE 复现包"
+name_zh: "《Journal of Political Economy》复现包"
 description_zh: "为条件录用的 JPE 稿件按 DCAS 与 JPE 数据编辑标准整理数据与代码复现包并存入 JPE Dataverse，包含 README、受限数据豁免与访问说明，确保通过可复现性检查。"
 examples_zh:
   - "JPE 条件录用了，帮我按 DCAS 标准整理 Dataverse 复现包"

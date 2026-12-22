@@ -15,8 +15,8 @@ tags:
 examples:
   - Use worlddev tables figures for this task
   - Help me apply worlddev tables figures to my current project
-name_zh: "世界发展图表制作"
-description_zh: "改造《世界发展》稿件中过于拥挤、满篇星号或让跨学科读者看不懂的表格、地图和质性展示，让每个展示都能独立回答一个发展问题，并呈现可解释的效应量。"
+name_zh: "《World Development》图表制作"
+description_zh: "改造《World Development》稿件中过于拥挤、满篇星号或让跨学科读者看不懂的表格、地图和质性展示，让每个展示都能独立回答一个发展问题，并呈现可解释的效应量。"
 examples_zh:
   - "我的回归表全是星号，世界发展的跨学科读者看不懂，帮我改成报告置信区间的版本"
   - "这篇地理研究没配地图，帮我设计一张能讲清空间差异的图"

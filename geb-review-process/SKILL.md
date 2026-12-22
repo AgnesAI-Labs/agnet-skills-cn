@@ -15,7 +15,7 @@ tags:
 examples:
   - Use geb review process for this task
   - Help me apply geb review process to my current project
-name_zh: "博弈与经济行为审稿流程"
+name_zh: "《Games and Economic Behavior》审稿流程"
 description_zh: "解释 Games and Economic Behavior 的负责编辑模式：主编把稿件分给七位编辑之一，由匿名顾问编辑和审稿人评审，并说明桌面拒稿与录用概率，帮助作者选准读者预设结果。"
 examples_zh:
   - "GEB 是谁来决定我的稿件？负责编辑模式是怎么运作的？"

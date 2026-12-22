@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jae submission for this task
   - Help me apply jae submission to my current project
-name_zh: "《会计与经济学杂志》投稿检查"
-description_zh: "完成《会计与经济学杂志》（JAE）投前检查：Editorial Manager 系统操作、投稿费实时核对、双盲文件拆分（匿名稿与标题页）、必备 Highlights、关键词与 JEL 代码，以及 Elsevier 作者—年份格式。"
+name_zh: "《Journal of Accounting and Economics》投稿检查"
+description_zh: "完成《Journal of Accounting and Economics》（JAE）投前检查：Editorial Manager 系统操作、投稿费实时核对、双盲文件拆分（匿名稿与标题页）、必备 Highlights、关键词与 JEL 代码，以及 Elsevier 作者—年份格式。"
 examples_zh:
   - "准备向 JAE 投稿，帮我检查 Editorial Manager 需要上传哪些文件、双盲怎么拆"
   - "帮我把 JAE 稿件整理成匿名正文、标题页、Highlights、关键词和 JEL 代码齐全的投稿包"

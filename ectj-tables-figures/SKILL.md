@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectj tables figures for this task
   - Help me apply ectj tables figures to my current project
-name_zh: "计量经济学杂志（EctJ）图表制作"
+name_zh: "《The Econometrics Journal》图表制作"
 description_zh: "在约 20 页印刷篇幅的约束下精简 The Econometrics Journal 论文的表格、图形、Monte Carlo 展示和实证应用图表，让每个图表都承担明确任务，把细节和扩展网格移到线上补充材料。"
 examples_zh:
   - "主文图表太多了，帮我按 EctJ 的 20 页限制筛掉次要表格并挪到线上附录"

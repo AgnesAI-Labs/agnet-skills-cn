@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jf submission for this task
   - Help me apply jf submission to my current project
-name_zh: "JF 金融学杂志投稿检查"
-description_zh: "在通过 AFA 在线系统向《金融学杂志》（JF）提交前的最后预检：分级投稿费、60 页篇幅限制、随稿打包的 Internet Appendix、代码共享和披露声明等逐项核对。"
+name_zh: "《The Journal of Finance》投稿检查"
+description_zh: "在通过 AFA 在线系统向《The Journal of Finance》（JF）提交前的最后预检：分级投稿费、60 页篇幅限制、随稿打包的 Internet Appendix、代码共享和披露声明等逐项核对。"
 examples_zh:
   - "明天就要投 JF 了，帮我按 AFA 门户的要求核对文件清单和投稿费档位"
   - "JF 投稿到底要不要写 cover letter？披露声明里 AI 使用该怎么填？"

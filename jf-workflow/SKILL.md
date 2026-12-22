@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jf workflow for this task
   - Help me apply jf workflow to my current project
-name_zh: "JF 金融学杂志项目流程"
-description_zh: "《金融学杂志》（JF）投稿全流程的路由技能：根据你当前所处的阶段（选题、文献定位、稳健性、写作、图表、投稿到审稿回复），指明下一步该调用哪个 jf-* 子技能，本身不替代具体技能。"
+name_zh: "《The Journal of Finance》项目流程"
+description_zh: "《The Journal of Finance》（JF）投稿全流程的路由技能：根据你当前所处的阶段（选题、文献定位、稳健性、写作、图表、投稿到审稿回复），指明下一步该调用哪个 jf-* 子技能，本身不替代具体技能。"
 examples_zh:
   - "我在写一篇冲刺 JF 的稿子，现在结果出来了，下一步该做什么？"
   - "给我排一条从选题到 R&R 回复的 JF 投稿路线图"

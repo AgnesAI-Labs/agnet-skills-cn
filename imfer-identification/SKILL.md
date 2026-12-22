@@ -14,7 +14,7 @@ tags:
 examples:
   - Use imfer identification for this task
   - Help me apply imfer identification to my current project
-name_zh: "IMF Economic Review 识别策略"
+name_zh: "《IMF Economic Review》识别策略"
 description_zh: "当 IMF Economic Review 稿件的识别论证成为瓶颈时，对跨国面板、高频政策冲击、危机事件研究、叙事法和开放经济结构识别做压力测试，检验从数据到政策相关对象的映射是否站得住。"
 examples_zh:
   - "我的跨国面板政策效应用的是交错 DID，怎么按 IMF Economic Review 的标准补强识别论证？"

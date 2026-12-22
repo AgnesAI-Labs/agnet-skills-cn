@@ -15,8 +15,8 @@ tags:
 examples:
   - Use apsr review process for this task
   - Help me apply apsr review process to my current project
-name_zh: "美国政治学评论审稿流程"
-description_zh: "解释《美国政治学评论》如何评审稿件：双匿名评审、约三分之二稿件在初审阶段被拒的桌面筛查（范围、伦理、实质）、拒稿/录用/修回等决定类别、编辑裁量以及注册报告通道，帮助投稿前预判失败点。"
+name_zh: "《American Political Science Review》审稿流程"
+description_zh: "解释《American Political Science Review》如何评审稿件：双匿名评审、约三分之二稿件在初审阶段被拒的桌面筛查（范围、伦理、实质）、拒稿/录用/修回等决定类别、编辑裁量以及注册报告通道，帮助投稿前预判失败点。"
 examples_zh:
   - "投 APSR 前想了解它的 desk rejection 有哪些硬性理由，我该重点检查什么？"
   - "APSR 的 Registered Reports 通道是怎么回事，适合我的研究吗？"

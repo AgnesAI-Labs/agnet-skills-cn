@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama pediatrics for this task
   - Help me apply jama pediatrics to my current project
-name_zh: "JAMA 儿科学期刊匹配"
+name_zh: "《JAMA Pediatrics》期刊匹配"
 description_zh: "评估婴幼儿、儿童和青少年健康研究是否适合投向 JAMA Pediatrics，涵盖儿科临床与人群研究证据门槛、儿科设计与伦理要求、报告规范和试验注册期望及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我这个青少年健康状况的大样本队列，适合投 JAMA Pediatrics 吗"

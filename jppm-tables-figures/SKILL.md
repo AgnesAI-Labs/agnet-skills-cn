@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jppm tables figures for this task
   - Help me apply jppm tables figures to my current project
-name_zh: "公共政策与营销杂志图表制作"
+name_zh: "《Journal of Public Policy & Marketing》图表制作"
 description_zh: "构建兼顾政策读者和计量审稿人的 JPP&M 图表：事件研究与 DiD 图、条件对比表、亚组森林图，以及实验刺激材料展示，让每张图表直接支撑政策判断。负责呈现，不负责产出估计。"
 examples_zh:
   - "帮我把 JPP&M 论文的 DiD 结果画成含预趋势的事件研究图"

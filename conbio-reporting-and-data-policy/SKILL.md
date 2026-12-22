@@ -16,7 +16,7 @@ tags:
 examples:
   - Use conbio reporting and data policy for this task
   - Help me apply conbio reporting and data policy to my current project
-name_zh: "保护生物学数据政策"
+name_zh: "《Conservation Biology》数据政策"
 description_zh: "为《Conservation Biology》（Wiley/SCB）稿件准备数据可用性声明和数据/代码存档，按期刊的鼓励共享层级把数据存入 Dryad、Zenodo、Figshare 或 GenBank 等仓库并附持久标识，同时保护敏感物种数据。"
 examples_zh:
   - "帮我写 Conservation Biology 要求的数据可用性声明"

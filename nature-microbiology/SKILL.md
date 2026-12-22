@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature microbiology for this task
   - Help me apply nature microbiology to my current project
-name_zh: "《自然·微生物学》期刊匹配"
+name_zh: "《Nature Microbiology》期刊匹配"
 description_zh: "微生物学或微生物生态学稿件是否适合投 Nature Microbiology：覆盖细菌、古菌、病毒、真菌和原虫，要求机制新发现或对宿主—病原关系、微生物群落过程有观念推进，描述性工作不在收稿范围。"
 examples_zh:
   - "我这篇菌株鉴定论文投 Nature Microbiology 会直接拒稿吗？"

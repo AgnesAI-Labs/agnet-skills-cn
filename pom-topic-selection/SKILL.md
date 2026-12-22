@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pom topic selection for this task
   - Help me apply pom topic selection to my current project
-name_zh: "POM 选题定位"
-description_zh: "判断运营管理项目是否适合投《生产与运营管理》（POM）、该路由到哪个 Department，还是改投 M&SOM、Management Science、JOM 或其他期刊。设定问题与投稿去向，不负责建模。"
+name_zh: "《Production and Operations Management》选题定位"
+description_zh: "判断运营管理项目是否适合投《Production and Operations Management》（POM）、该路由到哪个 Department，还是改投 M&SOM、Management Science、JOM 或其他期刊。设定问题与投稿去向，不负责建模。"
 examples_zh:
   - "我的选题是医疗运营，该投 POM 的哪个 Department？"
   - "帮我比较这个项目适合投 POM 还是 M&SOM 或 Management Science"

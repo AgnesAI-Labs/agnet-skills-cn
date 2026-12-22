@@ -15,7 +15,7 @@ tags:
 examples:
   - Use respol theory development for this task
   - Help me apply respol theory development to my current project
-name_zh: "研究政策理论构建"
+name_zh: "《Research Policy》理论构建"
 description_zh: "为 Research Policy（RP）稿件构建跨学科读者认可的创新研究机制或框架：可以走经济学路径（激励、专属性、协调失灵）、管理组织路径（能力、搜索、重组、研发治理）或演化与 STS 路径（选择、路径依赖、社会技术体制）。只构建理论，不执行分析。"
 examples_zh:
   - "审稿人说我的 Research Policy 稿件只有实证没有理论贡献，帮我补创新机制框架"

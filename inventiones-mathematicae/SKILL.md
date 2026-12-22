@@ -14,7 +14,7 @@ tags:
 examples:
   - Use inventiones mathematicae for this task
   - Help me apply inventiones mathematicae to my current project
-name_zh: "数学发明期刊匹配"
+name_zh: "《Inventiones Mathematicae》期刊匹配"
 description_zh: "判断纯数学稿件是否适合投 Springer 的 Inventiones Mathematicae：要求新定理具有广泛数学重要性且证明完全严谨，并核对期刊定位、证明标准、写作体例、官方投稿要求和直接拒稿风险。"
 examples_zh:
   - "我的代数几何新定理适合投 Inventiones Mathematicae 吗？"

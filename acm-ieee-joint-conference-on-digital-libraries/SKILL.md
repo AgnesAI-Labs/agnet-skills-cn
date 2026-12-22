@@ -18,7 +18,7 @@ tags:
 examples:
   - Use acm ieee joint conference on digital libraries for this task
   - Help me apply acm ieee joint conference on digital libraries to my current project
-name_zh: "ACM/IEEE JCDL 数字图书馆会议匹配"
+name_zh: "ACM/IEEE JCDL 会议匹配"
 description_zh: "数字图书馆、档案、学术交流、元数据、数字保存与信息获取方向的 JCDL 投稿匹配：评估论文是否适合 ACM/IEEE JCDL，并提供贡献框架、证据标准、投稿周期核查、审稿回复准备与桌拒风险。"
 examples_zh:
   - "我这篇学术论文元数据抽取的研究适合投 JCDL 吗？"

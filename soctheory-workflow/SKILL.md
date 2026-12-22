@@ -14,8 +14,8 @@ tags:
 examples:
   - Use soctheory workflow for this task
   - Help me apply soctheory workflow to my current project
-name_zh: "社会学理论项目流程"
-description_zh: "作为《社会学理论》稿件的路由器，根据写作阶段（确定理论问题、构建理论、论证、边界、贡献、文献定位、写作、投稿或修改回复）指出该用哪个 soctheory-* 子技能，不替代专项技能。"
+name_zh: "《Sociological Theory》项目流程"
+description_zh: "作为《Sociological Theory》稿件的路由器，根据写作阶段（确定理论问题、构建理论、论证、边界、贡献、文献定位、写作、投稿或修改回复）指出该用哪个 soctheory-* 子技能，不替代专项技能。"
 examples_zh:
   - "我在写 ST 论文但不知道下一步该做什么，帮我定位"
   - "帮我排一下《社会学理论》从选题到审稿回复的顺序"

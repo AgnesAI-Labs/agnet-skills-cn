@@ -15,7 +15,7 @@ tags:
 examples:
   - Use expecon tables figures for this task
   - Help me apply expecon tables figures to my current project
-name_zh: "实验经济学图表制作"
+name_zh: "《Experimental Economics》图表制作"
 description_zh: "设计 ExpEcon 的图表，让处理对照及其不确定性一眼可见：主图直接呈现各处理组均值与分布、时间或轮次动态、正确的误差棒与推断层级。"
 examples_zh:
   - "我的主图看不出处理效应，帮我重新设计实验经济学的结果图"

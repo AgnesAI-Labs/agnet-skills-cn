@@ -15,8 +15,8 @@ tags:
 examples:
   - Use qje referee strategy for this task
   - Help me apply qje referee strategy to my current project
-name_zh: "QJE 经济学季刊审稿人策略"
-description_zh: "投稿《经济学季刊》（QJE）前预演审稿人可能提出的攻击：结合该刊约两周的编辑初筛和约 1–4% 的录用率，提前补上最可能被抓的漏洞，决定哪些材料放正文、哪些放附录，并拟定推荐或回避审稿人及说明信。"
+name_zh: "《Quarterly Journal of Economics》审稿人策略"
+description_zh: "投稿《Quarterly Journal of Economics》（QJE）前预演审稿人可能提出的攻击：结合该刊约两周的编辑初筛和约 1–4% 的录用率，提前补上最可能被抓的漏洞，决定哪些材料放正文、哪些放附录，并拟定推荐或回避审稿人及说明信。"
 examples_zh:
   - "投稿 QJE 前帮我做一次审稿人视角的对抗式检查，找出最可能被直接拒稿的弱点"
   - "我该把哪些稳健性结果放正文、哪些放附录，并推荐哪些审稿人？"

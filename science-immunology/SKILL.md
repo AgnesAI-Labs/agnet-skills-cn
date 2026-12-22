@@ -14,7 +14,7 @@ tags:
 examples:
   - Use science immunology for this task
   - Help me apply science immunology to my current project
-name_zh: "《科学·免疫学》期刊匹配"
+name_zh: "《Science Immunology》期刊匹配"
 description_zh: "判断免疫学稿件是否适合 AAAS 旗下的 Science Immunology：关注机理清晰且具广泛相关性和转化潜力的免疫学研究，尤其看重基础免疫机制与人类疾病的衔接。"
 examples_zh:
   - "这篇免疫机制论文适不适合投 Science Immunology？"

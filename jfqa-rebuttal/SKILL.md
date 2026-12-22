@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jfqa rebuttal for this task
   - Help me apply jfqa rebuttal to my current project
-name_zh: "JFQA 金融与定量分析杂志审稿回复"
-description_zh: "规划《金融与定量分析杂志》（JFQA）修回的回复策略：向双盲审稿人和责任编辑逐条答复、补充稳健性与识别证据，并提前确保代码存档就绪。"
+name_zh: "《Journal of Financial and Quantitative Analysis》审稿回复"
+description_zh: "规划《Journal of Financial and Quantitative Analysis》（JFQA）修回的回复策略：向双盲审稿人和责任编辑逐条答复、补充稳健性与识别证据，并提前确保代码存档就绪。"
 examples_zh:
   - "收到 JFQA 的 R&R，帮我起草给责任编辑的说明信和逐条回复"
   - "审稿人要求补识别证据并提前准备代码存档，回复信里怎么安排？"

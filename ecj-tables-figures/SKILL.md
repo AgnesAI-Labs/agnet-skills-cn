@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ecj tables figures for this task
   - Help me apply ecj tables figures to my current project
-name_zh: "经济学杂志图表规范"
+name_zh: "《The Economic Journal》图表规范"
 description_zh: "定稿 The Economic Journal 稿件的表格与图：让每个 exhibit 承载经济学内容、面向通识读者可读且自成一体，规范表注中的单位、样本和设定说明，并决定哪些放正文、哪些放在线附录。"
 examples_zh:
   - "帮我精简这篇 EJ 论文的主回归表，只保留读者能一眼看懂经济学含义的列"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use eursr tables figures for this task
   - Help me apply eursr tables figures to my current project
-name_zh: "欧洲社会学评论图表制作"
+name_zh: "《European Sociological Review》图表制作"
 description_zh: "设计 ESR 稿件的表格与图：该刊不把图表计入约 8,000 词字数，但要求图表清晰、自包含，并向比较定量读者呈现效应量级与不确定性。"
 examples_zh:
   - "ESR 不计图表字数，帮我设计一张能说清跨国比较的主结果表"

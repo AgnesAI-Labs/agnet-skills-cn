@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joc data analysis for this task
   - Help me apply joc data analysis to my current project
-name_zh: "传播学杂志数据分析"
-description_zh: "执行并报告《传播学杂志》（JoC）稿件的分析，应对定量、计算或内容分析工作的诚实不确定性、稳健性、信度与三角互证，也呼应该刊对每篇文章数据可用性声明的要求。"
+name_zh: "《Journal of Communication》数据分析"
+description_zh: "执行并报告《Journal of Communication》（JoC）稿件的分析，应对定量、计算或内容分析工作的诚实不确定性、稳健性、信度与三角互证，也呼应该刊对每篇文章数据可用性声明的要求。"
 examples_zh:
   - "审稿人要求报告内容分析的编码者间信度，JoC 稿子里该怎么补？"
   - "我的计算传播研究想补三角互证和稳健性检验，按《传播学杂志》的标准怎么做？"

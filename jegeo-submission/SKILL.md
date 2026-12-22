@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jegeo submission for this task
   - Help me apply jegeo submission to my current project
-name_zh: "经济地理学杂志投稿检查"
-description_zh: "经由 OUP 的 ScholarOne 投《经济地理学杂志》前的终检：8000 词以内正文与 100 词摘要、双匿名清理、ORCID、关键词与 JEL 代码、版式规范以及 Emerging Voices 栏目选择。"
+name_zh: "《Journal of Economic Geography》投稿检查"
+description_zh: "经由 OUP 的 ScholarOne 投《Journal of Economic Geography》前的终检：8000 词以内正文与 100 词摘要、双匿名清理、ORCID、关键词与 JEL 代码、版式规范以及 Emerging Voices 栏目选择。"
 examples_zh:
   - "明天要交 JEG，帮我做双匿名清理并核对字数和摘要限制"
   - "帮我检查这篇稿件是否符合 JEG 的 ScholarOne 投稿要求"

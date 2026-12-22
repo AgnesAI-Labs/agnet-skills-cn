@@ -14,7 +14,7 @@ tags:
 examples:
   - Use est workflow for this task
   - Help me apply est workflow to my current project
-name_zh: "环境科学与技术投稿流程"
+name_zh: "《Environmental Science & Technology》投稿流程"
 description_zh: "作为 ES&T 投稿的总入口，按稿件生命周期和文章类型（Research Article、Critical Review、Feature、Perspective、Policy Analysis 或 ES&T Letters）把作者分流到对应的子技能。"
 examples_zh:
   - "我刚开始写一篇投 ES&T 的论文，该从哪一步开始？"

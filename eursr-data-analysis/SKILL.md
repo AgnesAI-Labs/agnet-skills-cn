@@ -15,7 +15,7 @@ tags:
 examples:
   - Use eursr data analysis for this task
   - Help me apply eursr data analysis to my current project
-name_zh: "欧洲社会学评论数据分析"
+name_zh: "《European Sociological Review》数据分析"
 description_zh: "规范 ESR 稿件的分析执行与报告：多层模型与纵向模型、诚实的不确定性、稳健性检验，以及在比较调查或登记数据上的小宏观样本推断，帮助结果经得起定量双盲评审。"
 examples_zh:
   - "我用多层模型分析欧洲多国调查数据，ESR 审稿人会查哪些？"

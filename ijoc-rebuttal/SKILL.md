@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ijoc rebuttal for this task
   - Help me apply ijoc rebuttal to my current project
-name_zh: "IJOC 审稿回复"
+name_zh: "《INFORMS Journal on Computing》审稿回复"
 description_zh: "针对 INFORMS Journal on Computing（IJOC）的决定信起草逐条回复和修改计划，把审稿人对实验公平性、规模和可复现性的质疑转化为带重跑证据的回应，不自行跑新分析。"
 examples_zh:
   - "收到 IJOC 大修决定，审稿人质疑对比不公平，帮我把回复信和重跑计划写出来"

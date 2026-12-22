@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ecopol topic selection for this task
   - Help me apply ecopol topic selection to my current project
-name_zh: "经济政策选题定位"
+name_zh: "《Economic Policy》选题定位"
 description_zh: "判断一个选题是否是 Economic Policy 政策小组愿意约稿并公开辩论的及时重要政策问题：检验政策时效性、政策制定者面对的真实决策以及学术与政策讨论人的兴趣，而非只让同行觉得有趣。"
 examples_zh:
   - "这个题目适合向 Economic Policy 提案吗，还是只是穿了政策外衣的领域期刊论文？"

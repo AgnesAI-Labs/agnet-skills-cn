@@ -15,7 +15,7 @@ tags:
 examples:
   - Use humrel review process for this task
   - Help me apply humrel review process to my current project
-name_zh: "Human Relations 审稿流程"
+name_zh: "《Human Relations》审稿流程"
 description_zh: "帮助作者理解 Human Relations 的评审流程：编辑的范围初筛、双匿名发展性评审、决策类型、时间线，以及什么时候应改投相近期刊，用于投稿前校准预期或收到决定信后正确解读。"
 examples_zh:
   - "投 Human Relations 大概多久会有初审结果，哪些情况会被编辑直接拒掉？"

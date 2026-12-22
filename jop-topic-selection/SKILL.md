@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jop topic selection for this task
   - Help me apply jop topic selection to my current project
-name_zh: "政治学杂志选题定位"
-description_zh: "判断一个政治学项目是否契合《政治学杂志》（JOP）以及该投哪类文章：该刊覆盖全学科各分支、重视理论创新与方法多样、按页数计（研究论文 35 页、短文 10 页），据此帮你筛选问题并选类别。"
+name_zh: "《The Journal of Politics》选题定位"
+description_zh: "判断一个政治学项目是否契合《The Journal of Politics》（JOP）以及该投哪类文章：该刊覆盖全学科各分支、重视理论创新与方法多样、按页数计（研究论文 35 页、短文 10 页），据此帮你筛选问题并选类别。"
 examples_zh:
   - "我这个比较政治学研究适合投 JOP 的 Research Article 还是 Short Article，帮我评估"
   - "帮我把这个想法压测一下 JOP 的契合度，看理论创新够不够、还是该投领域刊"

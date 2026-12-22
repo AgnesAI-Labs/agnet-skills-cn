@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmis theory development for this task
   - Help me apply jmis theory development to my current project
-name_zh: "管理信息系统杂志理论构建"
-description_zh: "搭建《管理信息系统杂志》（JMIS）稿件的理论引擎：IT 商业价值逻辑、平台与网络效应机制、信息系统经济模型或技术情境下的行为理论，按“管理与信息系统经济学”的定位调整理论形态，而不是照搬参照学科。"
+name_zh: "《Journal of Management Information Systems》理论构建"
+description_zh: "搭建《Journal of Management Information Systems》（JMIS）稿件的理论引擎：IT 商业价值逻辑、平台与网络效应机制、信息系统经济模型或技术情境下的行为理论，按“管理与信息系统经济学”的定位调整理论形态，而不是照搬参照学科。"
 examples_zh:
   - "帮我用网络效应机制为这篇平台治理论文搭建 JMIS 认可的理论框架"
   - "审稿人说我的理论贡献不清楚，怎么推导出信息系统领域可检验的命题？"

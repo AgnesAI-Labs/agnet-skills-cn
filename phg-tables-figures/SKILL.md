@@ -15,8 +15,8 @@ tags:
 examples:
   - Use phg tables figures for this task
   - Help me apply phg tables figures to my current project
-name_zh: "人文地理学进展图表制作"
-description_zh: "为《人文地理学进展》（PiHG）综述设计概念性图表：类型学、框架图、概念谱系和综合对照表，让图表承担论证工作而非做数据展示，因为综述期刊没有实证图表。"
+name_zh: "《Progress in Human Geography》图表制作"
+description_zh: "为《Progress in Human Geography》（PiHG）综述设计概念性图表：类型学、框架图、概念谱系和综合对照表，让图表承担论证工作而非做数据展示，因为综述期刊没有实证图表。"
 examples_zh:
   - "帮我为 Progress in Human Geography 综述设计一张概念框架图和综合对照表"
   - "我的 PiHG 论文需要一个类型学来组织文献，帮我设计有论证作用的表格或图"

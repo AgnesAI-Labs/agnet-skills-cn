@@ -13,7 +13,7 @@ tags:
 examples:
   - Use hepatology for this task
   - Help me apply hepatology to my current project
-name_zh: "肝病学期刊匹配"
+name_zh: "《Hepatology》期刊匹配"
 description_zh: "评估肝脏生物学或肝病研究是否适合 AASLD 旗舰刊 Hepatology，覆盖病毒性肝炎、脂肪性肝病、肝硬化、肝癌与肝移植等方向，梳理基础/转化与临床证据标准、报告指南与注册要求、AASLD 写作体例及初审拒稿风险；不提供临床建议。"
 examples_zh:
   - "我这篇肝细胞癌机制的动物实验研究适不适合投 Hepatology？"

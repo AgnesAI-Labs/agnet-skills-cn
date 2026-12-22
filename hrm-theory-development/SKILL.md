@@ -15,7 +15,7 @@ tags:
 examples:
   - Use hrm theory development for this task
   - Help me apply hrm theory development to my current project
-name_zh: "人力资源管理理论构建"
+name_zh: "《Human Resource Management》理论构建"
 description_zh: "为 Human Resource Management 稿件构建 HRM/组织行为学理论机制——如 AMO、HR 系统强度、信号理论、社会交换——并据此推导可检验的先验假设，避免只给预测不给机制或按结果倒推假设；不做实证分析。"
 examples_zh:
   - "我的 HRM 稿子假设只写了 HPWS 与绩效正相关，帮我补上机制论证和理论推导"

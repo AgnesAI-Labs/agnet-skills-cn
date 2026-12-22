@@ -15,8 +15,8 @@ tags:
 examples:
   - Use psychbull moderators and bias for this task
   - Help me apply psychbull moderators and bias to my current project
-name_zh: "心理学公报调节与发表偏倚"
-description_zh: "解释《心理学公报》（Psychological Bulletin）元分析中的异质性并检验稳健性：调节变量与亚组分析、元回归，以及漏斗图、Egger 检验、trim-and-fill、PET-PEESE、p 曲线和选择模型等发表偏倚诊断与敏感性分析。它扩展核心模型，基础估计由元分析方法技能负责。"
+name_zh: "《Psychological Bulletin》调节与发表偏倚"
+description_zh: "解释《Psychological Bulletin》元分析中的异质性并检验稳健性：调节变量与亚组分析、元回归，以及漏斗图、Egger 检验、trim-and-fill、PET-PEESE、p 曲线和选择模型等发表偏倚诊断与敏感性分析。它扩展核心模型，基础估计由元分析方法技能负责。"
 examples_zh:
   - "帮我测试预定的调节变量是不是异质性的来源，并做元回归"
   - "审稿人要求补发表偏倚诊断，帮我对这篇元分析做 Egger 检验、trim-and-fill 和 p 曲线"

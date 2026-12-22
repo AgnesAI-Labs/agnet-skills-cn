@@ -14,7 +14,7 @@ tags:
 examples:
   - Use food chemistry for this task
   - Help me apply food chemistry to my current project
-name_zh: "食品化学期刊匹配"
+name_zh: "《Food Chemistry》期刊匹配"
 description_zh: "投 Food Chemistry 前，用它对标 Elsevier 的食品化学期刊：解读其对分析方法验证、定量结果和化学机理阐释的要求，涵盖食品组学、真实性鉴别、加工储存化学与污染物等选题偏好和拒稿情形。"
 examples_zh:
   - "我的食品活性成分筛选研究适合投 Food Chemistry 吗？"

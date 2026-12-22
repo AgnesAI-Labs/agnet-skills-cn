@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jais methods for this task
   - Help me apply jais methods to my current project
-name_zh: "JAIS 研究设计"
-description_zh: "为《信息系统协会会刊》（JAIS）稿件选择和论证研究设计，覆盖行为调查或实验、IS 经济学识别、设计科学的构建—评估循环、定性诠释研究以及综述方法，使方法与 IS 主张匹配，并把估计评估交给数据分析环节。"
+name_zh: "《Journal of the Association for Information Systems》研究设计"
+description_zh: "为《Journal of the Association for Information Systems》（JAIS）稿件选择和论证研究设计，覆盖行为调查或实验、IS 经济学识别、设计科学的构建—评估循环、定性诠释研究以及综述方法，使方法与 IS 主张匹配，并把估计评估交给数据分析环节。"
 examples_zh:
   - "我的 JAIS 论文想用横截面调查却要下因果结论，帮我换成更合适的研究设计"
   - "这是 JAIS 的设计科学投稿，帮我规划构建—评估循环并说明怎么证明产物有效"

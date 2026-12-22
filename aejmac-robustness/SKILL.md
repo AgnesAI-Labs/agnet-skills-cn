@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aejmac robustness for this task
   - Help me apply aejmac robustness to my current project
-name_zh: "AEJ 宏观经济学稳健性检验"
+name_zh: "《American Economic Journal: Macroeconomics》稳健性检验"
 description_zh: "证明 AEJ: Macro 稿件的核心结果在设定、样本、识别和调参选择下都稳定：针对宏观特有的短样本、结构断点、滞后阶数、去趋势、先验和校准目标等脆弱性构建成体系的稳健性检验。"
 examples_zh:
   - "我的脉冲响应结果只在一个滞后阶数下成立，帮我一整套稳健性检验设计"

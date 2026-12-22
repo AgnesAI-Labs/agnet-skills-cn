@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aejmac identification for this task
   - Help me apply aejmac identification to my current project
-name_zh: "AEJ 宏观经济学因果识别"
+name_zh: "《American Economic Journal: Macroeconomics》因果识别"
 description_zh: "当宏观冲击或动态因果效应的识别成为 AEJ: Macro 稿件瓶颈时检验设计：覆盖 SVAR、局部投影、叙事冲击、高频/代理 SVAR 和微观数据宏观设计，要求从数据到脉冲响应、乘数等动态对象的映射明确可辩护。"
 examples_zh:
   - "我的 SVAR 只用了递归 Cholesky 排序，怎么回应审稿人对排序的质疑？"

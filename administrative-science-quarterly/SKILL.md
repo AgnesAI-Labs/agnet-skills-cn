@@ -15,7 +15,7 @@ tags:
 examples:
   - Use administrative science quarterly for this task
   - Help me apply administrative science quarterly to my current project
-name_zh: "行政科学季刊期刊匹配"
+name_zh: "《Administrative Science Quarterly》期刊匹配"
 description_zh: "判断组织理论与社会学类稿件是否适合 Administrative Science Quarterly（ASQ）：该刊看重对组织作为社会系统的重大理论贡献，偏重概念性和高工艺水准的定性或定量研究，而非增量假设微调或应用型结果。"
 examples_zh:
   - "我的组织社会学民族志研究适合投 ASQ 吗？"

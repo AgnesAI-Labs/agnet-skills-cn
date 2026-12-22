@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mind workflow for this task
   - Help me apply mind workflow to my current project
-name_zh: "心灵项目流程"
+name_zh: "《Mind》项目流程"
 description_zh: "Mind 投稿的总入口路由：先确认论文是否有一个明确论点和站得住的论证，再按当前进度和体裁（article、discussion、book review、critical notice）导向对应的 Mind 子技能，不直接代写内容。"
 examples_zh:
   - "我刚想给 Mind 投稿但不知道第一步该从选题还是论证入手，该走哪个流程？"

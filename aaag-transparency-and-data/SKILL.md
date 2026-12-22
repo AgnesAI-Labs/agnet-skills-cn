@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aaag transparency and data for this task
   - Help me apply aaag transparency and data to my current project
-name_zh: "美国地理学家协会会刊数据透明与共享"
-description_zh: "为《美国地理学家协会会刊》稿件准备数据说明与共享方案，覆盖空间数据来源与许可证、投影和面单元、处理流程、时间对齐、可复现性以及地理隐私和受试者保护。适合撰写数据可用性声明或回应复现性质疑。"
+name_zh: "《Annals of the American Association of Geographers》数据透明与共享"
+description_zh: "为《Annals of the American Association of Geographers》稿件准备数据说明与共享方案，覆盖空间数据来源与许可证、投影和面单元、处理流程、时间对齐、可复现性以及地理隐私和受试者保护。适合撰写数据可用性声明或回应复现性质疑。"
 examples_zh:
   - "帮我写一份符合 Annals 要求的数据可用性声明，说明空间数据的来源和投影"
   - "包含精细位置信息的数据该怎么脱敏后再共享才符合地理隐私要求？"

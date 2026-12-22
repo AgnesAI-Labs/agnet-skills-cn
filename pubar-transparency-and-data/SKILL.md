@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pubar transparency and data for this task
   - Help me apply pubar transparency and data to my current project
-name_zh: "公共行政评论透明与数据"
-description_zh: "为《公共行政评论》（PAR）稿件准备透明性与可复现材料：PAR 签署了开放科学中心 TOP 指南并采纳透明度标准，包括数据引用、通过 Dataverse 或 QDR 共享数据、报告文档和预注册。技能覆盖定量与定性研究的透明要求以及受限数据的处理路径。"
+name_zh: "《Public Administration Review》透明与数据"
+description_zh: "为《Public Administration Review》（PAR）稿件准备透明性与可复现材料：PAR 签署了开放科学中心 TOP 指南并采纳透明度标准，包括数据引用、通过 Dataverse 或 QDR 共享数据、报告文档和预注册。技能覆盖定量与定性研究的透明要求以及受限数据的处理路径。"
 examples_zh:
   - "帮我把这篇 PAR 论文的数据整理到 Dataverse 并写好数据引用和可用性声明"
   - "我的访谈数据不能公开，在《公共行政评论》的透明政策下该怎么处理并说明限制"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use advmat scope fit for this task
   - Help me apply advmat scope fit to my current project
-name_zh: "先进材料范围适配"
+name_zh: "《Advanced Materials》范围适配"
 description_zh: "诊断材料结果能否通过 Advanced Materials 的「真实进展 + 广泛影响」双重门槛，还是更适合 AFM、Advanced Science、Small 或 Advanced Materials Interfaces，给出投稿前的选刊判断。"
 examples_zh:
   - "我这篇工作够不够 Advanced Materials，还是投 AFM 更稳？"

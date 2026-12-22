@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joc research design for this task
   - Help me apply joc research design to my current project
-name_zh: "传播学杂志研究设计"
-description_zh: "辩护《传播学杂志》（JoC）稿件的研究设计：实验与问卷设计、带编码者间信度的内容分析、计算/文本即数据的效度验证，或定性与批判取向研究，该刊按各范式自身的标准评判。"
+name_zh: "《Journal of Communication》研究设计"
+description_zh: "辩护《Journal of Communication》（JoC）稿件的研究设计：实验与问卷设计、带编码者间信度的内容分析、计算/文本即数据的效度验证，或定性与批判取向研究，该刊按各范式自身的标准评判。"
 examples_zh:
   - "我的 JoC 内容分析被质疑编码信度，帮我补出编码协议和信度检验"
   - "计算传播稿件里的文本分类模型该怎么做效度验证才过 JoC 研究设计关？"

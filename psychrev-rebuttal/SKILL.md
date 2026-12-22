@@ -14,8 +14,8 @@ tags:
 examples:
   - Use psychrev rebuttal for this task
   - Help me apply psychrev rebuttal to my current project
-name_zh: "心理学评论审稿回复"
-description_zh: "收到《心理学评论》（Psychological Review）的决定信（通常是较大修改）后，撰写回复文档并修订理论：先真正改进模型，再逐条记录哪些意见改变了理论、哪些只是表述问题。它不运行重新投稿预检，也不从头重建理论。"
+name_zh: "《Psychological Review》审稿回复"
+description_zh: "收到《Psychological Review》的决定信（通常是较大修改）后，撰写回复文档并修订理论：先真正改进模型，再逐条记录哪些意见改变了理论、哪些只是表述问题。它不运行重新投稿预检，也不从头重建理论。"
 examples_zh:
   - "Psychology Review 给了大修，审稿人要求修改模型机制，帮我写逐条回复并规划修订"
   - "我的心理学评论稿件要回复审稿意见，帮我判断哪些意见需要改理论、哪些只是改写表述"

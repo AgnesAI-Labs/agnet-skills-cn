@@ -16,7 +16,7 @@ tags:
 examples:
   - Use comparative economic and social systems for this task
   - Help me apply comparative economic and social systems to my current project
-name_zh: "经济社会体制比较期刊匹配"
+name_zh: "《经济社会体制比较》期刊匹配"
 description_zh: "判断中文经济社会学或经管稿件是否适合投 CSSCI 双月刊《经济社会体制比较》，该刊由中央党史和文献研究院主管、中央编译出版社主办，以比较视角与制度分析见长；核对选题契合、比较框架、摘要关键词体例与退稿风险。"
 examples_zh:
   - "我写的市场化改革比较研究适合投《经济社会体制比较》吗？"

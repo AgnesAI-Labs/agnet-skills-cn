@@ -14,8 +14,8 @@ tags:
 examples:
   - Use joap rebuttal for this task
   - Help me apply joap rebuttal to my current project
-name_zh: "应用心理学杂志审稿回复"
-description_zh: "起草《应用心理学杂志》（JAP）返修回复信：JAP 的 R&R 通常多轮且要求更锋利的理论贡献、更强的严谨性（替代模型、共同方法偏差检验、稳健性）和更完整的透明度，回复须逐条说服审稿人和编辑并保持匿名稿不破盲。"
+name_zh: "《Journal of Applied Psychology》审稿回复"
+description_zh: "起草《Journal of Applied Psychology》（JAP）返修回复信：JAP 的 R&R 通常多轮且要求更锋利的理论贡献、更强的严谨性（替代模型、共同方法偏差检验、稳健性）和更完整的透明度，回复须逐条说服审稿人和编辑并保持匿名稿不破盲。"
 examples_zh:
   - "收到 JAP 返修意见，审稿人要求补替代模型和共同方法偏差检验，帮我规划回复信"
   - "JAP 第二轮返修，行动编辑强调理论贡献不够，回复信该怎么重写贡献论证？"

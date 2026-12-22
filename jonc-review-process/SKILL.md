@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jonc review process for this task
   - Help me apply jonc review process to my current project
-name_zh: "通信学报审稿流程"
+name_zh: "《通信学报》审稿流程"
 description_zh: "梳理《通信学报》初审→外审（约 2–3 名专家）→终审（编委会）的三审制，解释约 1–3 个月的审稿周期、大修小修与退稿的常见判定，并指出作者在每个环节可以发力的地方。"
 examples_zh:
   - "我的《通信学报》稿件卡在初审两周了，帮我理解三审制流程和现在是哪个环节"

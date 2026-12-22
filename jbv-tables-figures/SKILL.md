@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jbv tables figures for this task
   - Help me apply jbv tables figures to my current project
-name_zh: "企业创业杂志图表制作"
+name_zh: "《Journal of Business Venturing》图表制作"
 description_zh: "按 Elsevier 体例制作或清理 Journal of Business Venturing 稿件的描述统计表、相关矩阵、生存曲线、交互效应图、过程模型和定性数据结构；属于后期打磨，创业机制或识别尚未定稿时不建议先用。"
 examples_zh:
   - "帮我把这篇 JBV 创业论文的生存曲线和交互图统一成 Elsevier 的图表样式"

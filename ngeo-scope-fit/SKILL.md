@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ngeo scope fit for this task
   - Help me apply ngeo scope fit to my current project
-name_zh: "《自然·地球科学》范围匹配"
+name_zh: "《Nature Geoscience》范围匹配"
 description_zh: "判断地球科学成果能否通过 Nature Geoscience 的“广泛兴趣加跨学科地球系统”双门槛，还是更适合 JGR、GRL 或 Communications Earth & Environment 等社区期刊。技能用两条测试做选刊诊断，适合动笔做图前先定去向。"
 examples_zh:
   - "我的火山学研究有没有达到 Nature Geoscience 的广泛兴趣门槛，还是投 JGR？"

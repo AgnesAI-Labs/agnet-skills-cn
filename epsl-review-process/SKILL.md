@@ -15,7 +15,7 @@ tags:
 examples:
   - Use epsl review process for this task
   - Help me apply epsl review process to my current project
-name_zh: "地球与行星科学快报审稿流程"
+name_zh: "《Earth and Planetary Science Letters》审稿流程"
 description_zh: "说明 Earth and Planetary Science Letters 如何评估稿件：学科编辑先按前沿意义和 Letters 体例做桌拒初筛，再由论文所跨子领域的专家评审、由编辑主导决定；帮助作者在投稿前预判两道关卡并硬化稿件。"
 examples_zh:
   - "帮我按 EPSL 学科编辑的桌拒标准预检这篇稿子，看能不能过初筛"

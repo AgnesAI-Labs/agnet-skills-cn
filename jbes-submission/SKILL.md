@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jbes submission for this task
   - Help me apply jbes submission to my current project
-name_zh: "《商业与经济统计杂志》投稿检查"
-description_zh: "执行《商业与经济统计杂志》（JBES）投前最终检查：文件清单、数据与代码补充材料、各类声明，以及面向多位副主编方法期刊的投稿信。"
+name_zh: "《Journal of Business & Economic Statistics》投稿检查"
+description_zh: "执行《Journal of Business & Economic Statistics》（JBES）投前最终检查：文件清单、数据与代码补充材料、各类声明，以及面向多位副主编方法期刊的投稿信。"
 examples_zh:
   - "明天要投 JBES，帮我检查文件、数据代码补充材料和声明是否备齐"
   - "帮我给 JBES 起草投稿信并核对初投要求的文件"

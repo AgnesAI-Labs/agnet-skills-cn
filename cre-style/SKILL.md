@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cre style for this task
   - Help me apply cre style to my current project
-name_zh: "中国农村经济语言风格"
+name_zh: "《中国农村经济》语言风格"
 description_zh: "打磨《中国农村经济》稿件的语言与修辞：清除空洞意义和“加强完善推进”四件套，用农户机制替代方法堆砌，统一时态、人称与 CSSCI 体例，并让表格数字落到农户经济含义。"
 examples_zh:
   - "我的稿子读起来像三农政策文件，按《中国农村经济》风格帮我润色"

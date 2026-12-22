@@ -14,8 +14,8 @@ tags:
 examples:
   - Use lancet abstract for this task
   - Help me apply lancet abstract to my current project
-name_zh: "柳叶刀结构化摘要"
-description_zh: "按《柳叶刀》要求撰写不超过 300 词的结构化摘要，严格使用 Background、Methods、Findings、Interpretation、Funding 五个标题，以临床问题开篇，报告主要结局的效应量与 95% 置信区间，并写明注册号和资助方。"
+name_zh: "《The Lancet》结构化摘要"
+description_zh: "按《The Lancet》要求撰写不超过 300 词的结构化摘要，严格使用 Background、Methods、Findings、Interpretation、Funding 五个标题，以临床问题开篇，报告主要结局的效应量与 95% 置信区间，并写明注册号和资助方。"
 examples_zh:
   - "帮我把这篇柳叶刀论文的摘要改成 300 词以内的五段式结构"
   - "审稿人说我摘要里用了 Results 和 Conclusions，帮我按 Findings 和 Interpretation 重写并补注册号"

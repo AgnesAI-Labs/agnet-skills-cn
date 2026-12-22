@@ -14,7 +14,7 @@ tags:
 examples:
   - Use advmat supplementary for this task
   - Help me apply advmat supplementary to my current project
-name_zh: "先进材料补充材料"
+name_zh: "《Advanced Materials》补充材料"
 description_zh: "划分 Advanced Materials 正文与 Supporting Information 的内容边界：正文必须能独立说服读者，扩展数据、完整实验细节和次要表征放入 SI，避免 SI 成为中心进展的承重墙。"
 examples_zh:
   - "这篇 Advanced Materials 正文超页数了，帮我决定哪些内容移去 Supporting Information"

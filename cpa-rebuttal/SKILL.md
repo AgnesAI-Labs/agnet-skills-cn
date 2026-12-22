@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cpa rebuttal for this task
   - Help me apply cpa rebuttal to my current project
-name_zh: "中国行政管理审稿回复"
+name_zh: "《中国行政管理》审稿回复"
 description_zh: "针对《中国行政管理》的修改或外审意见写逐条回复信并同步修订正文，坚持先改正文再写回复，重点回应公共管理期刊常见的理论框架与方法匹配质疑，并标注修订位置。"
 examples_zh:
   - "收到《中国行政管理》的外审意见，帮我写逐条修改回复"

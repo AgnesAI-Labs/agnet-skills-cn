@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aerj data analysis for this task
   - Help me apply aerj data analysis to my current project
-name_zh: "美国教育研究杂志数据分析"
-description_zh: "规范《美国教育研究杂志》（AERJ）稿件的分析与结果报告：多层/HML 与增长模型、IRT/测量、准实验估计或质性编码，要求证据可靠、逻辑透明并符合 AERA 报告标准。"
+name_zh: "《American Educational Research Journal》数据分析"
+description_zh: "规范《American Educational Research Journal》（AERJ）稿件的分析与结果报告：多层/HML 与增长模型、IRT/测量、准实验估计或质性编码，要求证据可靠、逻辑透明并符合 AERA 报告标准。"
 examples_zh:
   - "我的学生嵌套在学校数据该用多层模型怎么报告 ICC 和随机效应？"
   - "审稿人质疑我的质性编码不够严谨，AERJ 数据分析部分该怎么写？"

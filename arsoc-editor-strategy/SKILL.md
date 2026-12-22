@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arsoc editor strategy for this task
   - Help me apply arsoc editor strategy to my current project
-name_zh: "社会学年度评论编辑策略"
-description_zh: "处理与《社会学年度评论》编辑委员会和 Annual Reviews 制作团队的关系：商定约稿范围、预判综述审稿人的关注点、应对编辑提出的扩写或删减要求，并熟悉委员会审稿周期与年度卷制作时间线。"
+name_zh: "《Annual Review of Sociology》编辑策略"
+description_zh: "处理与《Annual Review of Sociology》编辑委员会和 Annual Reviews 制作团队的关系：商定约稿范围、预判综述审稿人的关注点、应对编辑提出的扩写或删减要求，并熟悉委员会审稿周期与年度卷制作时间线。"
 examples_zh:
   - "社会学年度评论编辑让我压缩某一章的覆盖，怎么回信协商范围？"
   - "社会学年度评论的委员会评审和制作周期是怎样的，交稿前该怎样安排节奏？"

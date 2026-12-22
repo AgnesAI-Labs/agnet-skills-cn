@@ -15,7 +15,7 @@ tags:
 examples:
   - Use car tables figures for this task
   - Help me apply car tables figures to my current project
-name_zh: "当代会计研究图表制作"
+name_zh: "《Contemporary Accounting Research》图表制作"
 description_zh: "为 Contemporary Accounting Research 稿件制作符合 CAR Style Guide 的图表与附录，包括档案研究的描述相关结果表、实验单元格均值和方差分析表、模型图，要求每表另起一页、附变量定义并用脚注而非尾注。"
 examples_zh:
   - "帮我按 CAR 格式重排实证表格并补变量定义附录"

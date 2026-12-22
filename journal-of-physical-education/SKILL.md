@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of physical education for this task
   - Help me apply journal of physical education to my current project
-name_zh: "体育学刊期刊匹配"
+name_zh: "《体育学刊》期刊匹配"
 description_zh: "判断学校体育、群众体育、体育政策与体育人文社会学稿件是否适合《体育学刊》，该刊以学校体育和体育人文社会学见长，要求超越教学经验总结并与理论对话，同时提示实验室运动科学或竞技应用稿件应改投何处。"
 examples_zh:
   - "这篇体教融合课程改革的稿子适合投《体育学刊》吗？"

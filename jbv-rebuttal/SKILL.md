@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jbv rebuttal for this task
   - Help me apply jbv rebuttal to my current project
-name_zh: "企业创业杂志审稿回复"
+name_zh: "《Journal of Business Venturing》审稿回复"
 description_zh: "拿到 Journal of Business Venturing 的返修决定后，先排序责任编辑的关注点，再起草逐条回复信与修回计划：守住或强化创业学贡献，并回应多轮审稿中的选择、幸存和识别质疑。"
 examples_zh:
   - "刚收到 JBV 的大修意见，帮我按编辑的关注点排优先级并起草逐条回复信"

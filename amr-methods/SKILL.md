@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amr methods for this task
   - Help me apply amr methods to my current project
-name_zh: "管理学会评论理论构建方法"
+name_zh: "《Academy of Management Review》理论构建方法"
 description_zh: "为 AMR 稿件选择和运用理论构建方法：构造构念、界定其领域、设定关系、阐明底层逻辑与机制并划定边界条件；这里的「方法」指理论构建技艺，AMR 不发表数据与统计检验。"
 examples_zh:
   - "帮我按 AMR 的理论构建流程把构念定义、关系和边界条件补齐"

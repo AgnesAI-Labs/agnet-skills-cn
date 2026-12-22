@@ -15,7 +15,7 @@ tags:
 examples:
   - Use academy of management journal for this task
   - Help me apply academy of management journal to my current project
-name_zh: "管理学会期刊匹配"
+name_zh: "《Academy of Management Journal》期刊匹配"
 description_zh: "评估组织与管理领域的实证论文是否适合投 Academy of Management Journal（AMJ）：AMJ 是管理学会的实证旗舰，要求严谨的理论驱动实证研究；技能涵盖期刊匹配、框架改写、方法与证据门槛、体例风格、官方投稿规则复核和桌拒风险。"
 examples_zh:
   - "我这份问卷加实验的组织管理研究适合投 AMJ 吗？"

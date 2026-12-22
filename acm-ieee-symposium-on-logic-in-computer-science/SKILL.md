@@ -18,7 +18,7 @@ tags:
 examples:
   - Use acm ieee symposium on logic in computer science for this task
   - Help me apply acm ieee symposium on logic in computer science to my current project
-name_zh: "ACM/IEEE LICS 计算机科学逻辑会议匹配"
+name_zh: "ACM/IEEE LICS 会议匹配"
 description_zh: "逻辑、语义、类型论、自动机、验证与证明论的理论论文可用它判断是否适合 ACM/IEEE LICS：该会要求严谨的定理贡献和清晰的计算机科学相关性，技能同时覆盖定位改写、投稿周期检查、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇关于模态逻辑可判定性的论文适不适合投 LICS？"

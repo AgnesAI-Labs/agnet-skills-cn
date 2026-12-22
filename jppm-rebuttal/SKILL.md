@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jppm rebuttal for this task
   - Help me apply jppm rebuttal to my current project
-name_zh: "公共政策与营销杂志审稿回复"
+name_zh: "《Journal of Public Policy & Marketing》审稿回复"
 description_zh: "应对 JPP&M 的返修意见：把审稿人的每条要求转成可见的新分析、补充实验或改写后的政策贡献声明，并写出逐条回复信，在坚持政策主张时不滑向政策倡议。适合已进入修改阶段时使用。"
 examples_zh:
   - "JPP&M 返修意见要求强化政策贡献，帮我列修改清单并起草逐条回复信"

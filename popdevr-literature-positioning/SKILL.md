@@ -15,8 +15,8 @@ tags:
 examples:
   - Use popdevr literature positioning for this task
   - Help me apply popdevr literature positioning to my current project
-name_zh: "人口与发展评论文献定位"
-description_zh: "把《人口与发展评论》（PDR）稿件放进人口与发展文献：同时接通人口科学讨论和它所触及的发展政策争论，让读者跨越人口学、经济学、环境和政策领域看到研究缺口。只做贡献定位，不代写综述。"
+name_zh: "《Population and Development Review》文献定位"
+description_zh: "把《Population and Development Review》（PDR）稿件放进人口与发展文献：同时接通人口科学讨论和它所触及的发展政策争论，让读者跨越人口学、经济学、环境和政策领域看到研究缺口。只做贡献定位，不代写综述。"
 examples_zh:
   - "审稿人说我的 PDR 稿件只谈了窄口径文献，帮我重新定位研究贡献"
   - "怎么在引言里同时对话人口学和政策发展两条文献？"

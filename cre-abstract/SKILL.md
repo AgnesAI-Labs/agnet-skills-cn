@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cre abstract for this task
   - Help me apply cre abstract to my current project
-name_zh: "中国农村经济摘要写作"
+name_zh: "《中国农村经济》摘要写作"
 description_zh: "按《中国农村经济》要求起草或改写中英文摘要，采用五句法，写清调查数据（CHIP、CFPS、CLDS、CRRS 等）、识别策略和带方向的量化发现，禁止“为乡村振兴提供新视角”式空话并保证中英文对齐。"
 examples_zh:
   - "我的摘要只写了“对乡村振兴具有重要意义”，按《中国农村经济》五句法帮我重写"

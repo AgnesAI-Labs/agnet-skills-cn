@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ssi artifact evaluation for this task
   - Help me apply ssi artifact evaluation to my current project
-name_zh: "中国科学信息科学代码与数据可用性"
+name_zh: "《中国科学：信息科学》代码与数据可用性"
 description_zh: "为《中国科学：信息科学》（SSI）稿件主动准备可用的代码与数据：说明该刊并无英文会议式的独立制品徽章评审，指导撰写诚实的可用性声明、做可复现材料，并与英文姊妹刊 Science China Information Sciences 的开放科学要求对照。"
 examples_zh:
   - "投《中国科学：信息科学》要不要做制品评审？先帮我把代码和数据的可用性声明写好"

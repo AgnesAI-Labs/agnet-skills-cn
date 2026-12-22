@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amanthro literature positioning for this task
   - Help me apply amanthro literature positioning to my current project
-name_zh: "美国人类学家文献定位"
+name_zh: "《American Anthropologist》文献定位"
 description_zh: "将 AA 稿件置于文献脉络中，呈现为跨四领域（社会文化、考古、生物、语言人类学）的贡献，回应各领域读者期待的对话并实践该刊看重的引用政治，去美国与英语世界中心化。"
 examples_zh:
   - "我的语言人类学论文怎么定位才能让考古和生物人类学读者也看出价值"

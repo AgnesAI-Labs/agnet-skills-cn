@@ -15,7 +15,7 @@ tags:
 examples:
   - Use issues in agricultural economy for this task
   - Help me apply issues in agricultural economy to my current project
-name_zh: "农业经济问题投稿定位"
+name_zh: "《农业经济问题》投稿定位"
 description_zh: "《农业经济问题》是 1980 年创刊、农业农村部主管的农经综合月刊，本技能帮作者判断粮食安全、农业补贴保险、合作社、农村金融、农民收入、农业绿色发展等三农稿件是否匹配，并按该刊的选题框架、写作风格、双向匿名与收审稿费政策改写定位，同时提示官网复核和直接拒稿风险点。"
 examples_zh:
   - "我这篇讲农业保险补贴的稿子适合投《农业经济问题》吗？"

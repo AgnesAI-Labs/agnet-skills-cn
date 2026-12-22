@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jfr institutional background for this task
   - Help me apply jfr institutional background to my current project
-name_zh: "金融研究制度背景"
+name_zh: "《金融研究》制度背景"
 description_zh: "写准并检验《金融研究》稿件的制度背景：区分监管主体、规则时点与约束边界，讲清银行间与交易所等市场分割以及所有制和银行类型，因为制度口径写错是该刊常见的直接拒稿原因。"
 examples_zh:
   - "帮我检查制度背景部分对 MPA 考核和银行分类的表述有没有硬伤"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use international conference on 3d vision for this task
   - Help me apply international conference on 3d vision to my current project
-name_zh: "3DV 三维视觉会议匹配"
+name_zh: "3DV 会议匹配"
 description_zh: "判断三维重建、几何、深度估计、神经渲染和具身感知论文是否适合投 3DV：要求几何、表示与评估三方面都扎实，并覆盖会议定位、投稿周期、审稿回复准备和桌拒风险。"
 examples_zh:
   - "我的神经渲染与三维重建论文适合投 3DV 吗？"

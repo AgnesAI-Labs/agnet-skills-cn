@@ -13,7 +13,7 @@ tags:
 examples:
   - Use elife for this task
   - Help me apply elife to my current project
-name_zh: "eLife 期刊匹配"
+name_zh: "《eLife》期刊匹配"
 description_zh: "评估生命科学稿件是否适合 eLife 并据此重构：解读其 Reviewed-Preprint 模式——论文以 bioRxiv 预印本加公开评审报告和 eLife assessment（landmark、fundamental、important 等分级）呈现，不做传统录用/拒绝决定；覆盖契合度、定位、方法证据门槛与桌拒判断。"
 examples_zh:
   - "我的生物医学论文适合走 eLife 的 Reviewed-Preprint 模式吗？"

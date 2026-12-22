@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aeja theory model for this task
   - Help me apply aeja theory model to my current project
-name_zh: "AEJ 应用经济学理论模型"
+name_zh: "《American Economic Journal: Applied Economics》理论模型"
 description_zh: "为 AEJ: Applied 的实证估计配一个恰当体量的模型来解读、约束或组织结果，而不是让理论喧宾夺主：判断该用不含模型的简单说明、概念框架还是轻量结构模型，并说明它在论文中的位置。"
 examples_zh:
   - "审稿人问我的约简式估计机制是什么，该补一个多重的模型？"

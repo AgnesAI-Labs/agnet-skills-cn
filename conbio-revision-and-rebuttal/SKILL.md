@@ -15,7 +15,7 @@ tags:
 examples:
   - Use conbio revision and rebuttal for this task
   - Help me apply conbio revision and rebuttal to my current project
-name_zh: "保护生物学审稿回复"
+name_zh: "《Conservation Biology》审稿回复"
 description_zh: "针对《Conservation Biology》修改重投决定撰写回复信和修订计划，围绕新颖性、可迁移性、方法可靠性和直接保护相关性逐条说服审稿人并让责任编辑确信修订收敛，全程保持双盲。"
 examples_zh:
   - "收到 Conservation Biology 的大修通知，帮我起草逐条回复信"

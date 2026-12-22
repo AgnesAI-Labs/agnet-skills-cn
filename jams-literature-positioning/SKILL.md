@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jams literature positioning for this task
   - Help me apply jams literature positioning to my current project
-name_zh: "《营销科学学会会刊》文献定位"
-description_zh: "将《营销科学学会会刊》（JAMS）稿件放到营销学文献的合适脉络中，定位贡献、回应增量或新情境质疑，并引用领域编辑和审稿人期待的实质经典文献。"
+name_zh: "《Journal of the Academy of Marketing Science》文献定位"
+description_zh: "将《Journal of the Academy of Marketing Science》（JAMS）稿件放到营销学文献的合适脉络中，定位贡献、回应增量或新情境质疑，并引用领域编辑和审稿人期待的实质经典文献。"
 examples_zh:
   - "审稿人可能觉得我的 JAMS 论文是已知发现在新场景，帮我加强文献定位"
   - "帮我梳理这篇 JAMS 稿件该接的营销学文献脉络，并补上关键经典引用"

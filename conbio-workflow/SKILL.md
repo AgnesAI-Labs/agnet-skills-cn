@@ -14,7 +14,7 @@ tags:
 examples:
   - Use conbio workflow for this task
   - Help me apply conbio workflow to my current project
-name_zh: "保护生物学投稿流程"
+name_zh: "《Conservation Biology》投稿流程"
 description_zh: "《Conservation Biology》投稿的总入口，按科研生命周期和文章类型（Contributed Paper、Research Note、Review、Essay、Conservation Practice and Policy、Comment）把用户路由到合适的 conbio 子技能。"
 examples_zh:
   - "我刚有了一个保护生物学研究想法，该从哪一步开始？"

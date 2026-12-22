@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on industrial electronics for this task
   - Help me apply ieee transactions on industrial electronics to my current project
-name_zh: "IEEE TIE 期刊匹配"
+name_zh: "《IEEE Transactions on Industrial Electronics》期刊匹配"
 description_zh: "判断工业电子、驱动或控制论文是否适合投 IEEE 工业电子汇刊（TIE），要求在真实工业问题上展示清晰的工程进展并经硬件实验验证，同时核查期刊风格和直接拒稿条件。"
 examples_zh:
   - "我的电机驱动控制论文投 IEEE TIE 合适吗？"

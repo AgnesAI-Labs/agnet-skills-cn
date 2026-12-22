@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ajs writing style for this task
   - Help me apply ajs writing style to my current project
-name_zh: "美国社会学杂志写作规范"
+name_zh: "《American Journal of Sociology》写作规范"
 description_zh: "按 AJS 自家的作者—年份体例（注意不是 ASA Style Guide）打磨正文、结构与引用，帮助写出理论上有雄心且能让普通社会学读者读懂的文字，并符合 AJS 独特的注释和参考文献惯例。"
 examples_zh:
   - "帮我检查这篇 AJS 稿件的引用用的是不是 AJS 自家体例而不是 ASA 格式"

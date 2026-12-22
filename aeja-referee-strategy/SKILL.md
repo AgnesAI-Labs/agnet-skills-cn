@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aeja referee strategy for this task
   - Help me apply aeja referee strategy to my current project
-name_zh: "AEJ 应用经济学审稿人策略"
+name_zh: "《American Economic Journal: Applied Economics》审稿人策略"
 description_zh: "在投稿前预判 AEJ: Applied 资深审稿人会提出的质疑：提前想好哪些稳健性检查现在做、哪些留作储备，并理解该刊的匿名化评审改革与流程如何影响策略。"
 examples_zh:
   - "投稿 AEJ Applied 前，帮我列出成熟审稿人可能挑出的三个设计漏洞"

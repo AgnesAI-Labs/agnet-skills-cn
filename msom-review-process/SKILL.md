@@ -15,7 +15,7 @@ tags:
 examples:
   - Use msom review process for this task
   - Help me apply msom review process to my current project
-name_zh: "MSOM 审稿流程"
+name_zh: "《Manufacturing & Service Operations Management》审稿流程"
 description_zh: "介绍 M&SOM 的评审与决策机制：作者选择的六部门路由、Department Editor/Associate Editor/审稿人链条、双匿名评审、OM Forum、Practice Platform、OM Grand Challenges 等特别 track，以及如何读懂决定信。"
 examples_zh:
   - "投 M&SOM 时要选 Department 和两位偏好 Department Editor，帮我理解这个流程"

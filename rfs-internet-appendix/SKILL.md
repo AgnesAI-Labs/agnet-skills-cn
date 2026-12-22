@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rfs internet appendix for this task
   - Help me apply rfs internet appendix to my current project
-name_zh: "RFS 金融研究评论网络附录"
-description_zh: "规划《金融研究评论》（RFS）期刊托管的 Internet Appendix：判断哪些辅助表、证明、数据构建细节和额外稳健性该放附录而非正文，并搭好附录结构。"
+name_zh: "《The Review of Financial Studies》网络附录"
+description_zh: "规划《The Review of Financial Studies》（RFS）期刊托管的 Internet Appendix：判断哪些辅助表、证明、数据构建细节和额外稳健性该放附录而非正文，并搭好附录结构。"
 examples_zh:
   - "帮我决定 RFS 稿子里哪些稳健性表该放进 Internet Appendix"
   - "RFS 的 Internet Appendix 该怎么组织章节和索引？"

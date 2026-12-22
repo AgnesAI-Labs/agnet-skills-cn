@@ -15,7 +15,7 @@ tags:
 examples:
   - Use global ecology and biogeography for this task
   - Help me apply global ecology and biogeography to my current project
-name_zh: "全球生态与生物地理学期刊匹配"
+name_zh: "《Global Ecology and Biogeography》期刊匹配"
 description_zh: "评估宏观生态学与生物地理学稿件是否适合《Global Ecology and Biogeography》：关注大尺度生物多样性格局（物种丰富度梯度、分布区动态、功能与系统发育结构）及其形成过程，强调空间分析与统计严谨性，并给出改写框架和初审拒稿提示。"
 examples_zh:
   - "我的大陆尺度鸟类丰富度梯度研究适不适合投 Global Ecology and Biogeography？"

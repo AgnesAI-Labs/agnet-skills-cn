@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jaar review process for this task
   - Help me apply jaar review process to my current project
-name_zh: "JAAR 审稿流程"
+name_zh: "《Journal of the American Academy of Religion》审稿流程"
 description_zh: "说明 JAAR 的稿件评审机制：编辑先筛选题的广泛意义，再进行双盲评审，拒稿率约 90%，审稿周期长达数月，书评栏目只接受约稿；帮助作者建立合理预期并让文章在早期关卡存活，不涉及联系编辑。"
 examples_zh:
   - "JAAR 的审稿要多久、拒稿率多高？帮我判断投稿前还要强化什么"

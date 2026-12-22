@@ -14,7 +14,7 @@ tags:
 examples:
   - Use finance and economics for this task
   - Help me apply finance and economics to my current project
-name_zh: "财经科学期刊定位"
+name_zh: "《财经科学》期刊定位"
 description_zh: "判断金融、财政、产业或区域经济中文稿件是否适合投西南财经大学主办的《财经科学》，梳理该刊不收投稿费与版面费的立场、关键词 3–8 个与参考文献 5 条以上的顺序编码制体例，以及投稿前核查和拒稿风险。"
 examples_zh:
   - "我这篇区域金融研究适合投《财经科学》吗？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joc review process for this task
   - Help me apply joc review process to my current project
-name_zh: "传播学杂志审稿流程"
-description_zh: "了解《传播学杂志》（JoC）如何评估稿件：双匿名评审、编辑对契合度的初筛、两到三位外审专家评审、决定类型以及编辑的自由裁量空间。"
+name_zh: "《Journal of Communication》审稿流程"
+description_zh: "了解《Journal of Communication》（JoC）如何评估稿件：双匿名评审、编辑对契合度的初筛、两到三位外审专家评审、决定类型以及编辑的自由裁量空间。"
 examples_zh:
   - "JoC 投稿后会经过哪些环节，编辑初筛主要看什么？"
   - "收到 JoC 决定信，帮我理解它的决定类型和编辑的裁量含义"

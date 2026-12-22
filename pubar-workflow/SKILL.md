@@ -14,8 +14,8 @@ tags:
 examples:
   - Use pubar workflow for this task
   - Help me apply pubar workflow to my current project
-name_zh: "公共行政评论项目流程"
-description_zh: "《公共行政评论》（PAR）投稿的总调度：根据所处阶段和适合的文章类型路由到相应 pubar 子技能，并提醒该刊连接学术与实践的双重标准。只负责分发，不直接起草内容。"
+name_zh: "《Public Administration Review》项目流程"
+description_zh: "《Public Administration Review》（PAR）投稿的总调度：根据所处阶段和适合的文章类型路由到相应 pubar 子技能，并提醒该刊连接学术与实践的双重标准。只负责分发，不直接起草内容。"
 examples_zh:
   - "刚开始准备一篇 Public Administration Review 论文，不知道用哪个技能、该选什么文章类型"
   - "我的 PAR 稿件写到一半，该按什么流程继续推进"

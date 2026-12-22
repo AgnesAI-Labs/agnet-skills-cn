@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpube workflow for this task
   - Help me apply jpube workflow to my current project
-name_zh: "公共经济学杂志项目流程"
+name_zh: "《Journal of Public Economics》项目流程"
 description_zh: "判断 JPubE 稿件当前阶段该用哪个 jpube-* 子技能，并给出从选题到审稿回复的工作顺序建议。只做路由，不替代各项专门技能。"
 examples_zh:
   - "JPubE 稿子到了修改阶段，该用哪个技能"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jfr policy implication for this task
   - Help me apply jfr policy implication to my current project
-name_zh: "金融研究政策含义"
+name_zh: "《金融研究》政策含义"
 description_zh: "撰写《金融研究》稿件的政策含义部分：面向货币当局、金融监管机构或金融机构给出由本文证据直接支撑、比《经济研究》更具操作性的建议，同时避免滑向工作报告腔。"
 examples_zh:
   - "帮我把文末空泛的“加强完善”改成面向监管机构的可操作建议"

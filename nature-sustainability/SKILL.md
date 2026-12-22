@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature sustainability for this task
   - Help me apply nature sustainability to my current project
-name_zh: "《自然·可持续性》期刊匹配"
+name_zh: "《Nature Sustainability》期刊匹配"
 description_zh: "可持续性科学稿件与 Nature Sustainability 的契合度：该刊位于 Nature 之下一档，要求融合自然系统、社会系统与应用干预，对可持续性认识或可行动方案有切实推进，并兼顾跨学科可读与学科严谨。"
 examples_zh:
   - "我的城市可持续发展研究投 Nature Sustainability 够不够行动意义？"

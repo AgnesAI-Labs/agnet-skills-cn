@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cell reports medicine for this task
   - Help me apply cell reports medicine to my current project
-name_zh: "《细胞报告·医学》期刊定位"
+name_zh: "《Cell Reports Medicine》期刊定位"
 description_zh: "判断有机制深度的转化或临床医学稿件是否适合开放获取的 Cell Reports Medicine：解读该刊的定位与疾病谱覆盖、框架、证据强度要求、行文体例、官方投稿复核与桌拒判据。"
 examples_zh:
   - "我有临床队列加机制验证的稿子，适合 Cell Reports Medicine 吗？"

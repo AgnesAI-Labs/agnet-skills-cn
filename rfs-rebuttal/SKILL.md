@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rfs rebuttal for this task
   - Help me apply rfs rebuttal to my current project
-name_zh: "RFS 金融研究评论审稿回复"
-description_zh: "收到《金融研究评论》（RFS）的 R&R 或拒后重投决定信后，规划修订顺序并起草逐条回复信，判断哪些意见全盘采纳、哪些部分回应或有理有据反驳。"
+name_zh: "《The Review of Financial Studies》审稿回复"
+description_zh: "收到《The Review of Financial Studies》（RFS）的 R&R 或拒后重投决定信后，规划修订顺序并起草逐条回复信，判断哪些意见全盘采纳、哪些部分回应或有理有据反驳。"
 examples_zh:
   - "RFS 给了修回机会，帮我读决定信并规划修订和回复信"
   - "审稿人意见互相矛盾，帮我决定哪些照做、哪些礼貌反驳"

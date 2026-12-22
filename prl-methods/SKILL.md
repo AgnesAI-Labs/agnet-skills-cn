@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prl methods for this task
   - Help me apply prl methods to my current project
-name_zh: "物理评论快报方法编排"
+name_zh: "《Physical Review Letters》方法编排"
 description_zh: "决定 Physical Review Letters（PRL）稿件哪些方法细节留在正文、哪些移入补充材料：正文方法只需让同行物理学家相信核心结论，完整复现细节放到 SM，避免 Letter 写成长文。技能按信任最小原则拆分装置、样本与推导细节，不设计图表，也不运行分析。"
 examples_zh:
   - "我的 PRL 方法部分写了好几段装置和样本细节，帮我区分哪些必须留正文、哪些进补充材料"

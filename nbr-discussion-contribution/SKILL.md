@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nbr discussion contribution for this task
   - Help me apply nbr discussion contribution to my current project
-name_zh: "南开管理评论讨论与理论贡献"
+name_zh: "《南开管理评论》讨论与理论贡献"
 description_zh: "重写《南开管理评论》稿件的讨论与理论贡献：回扣引言提出的缺口，明确以扩展、边界条件或整合哪一种方式推进管理学理论，示范如何点名理论、机制与条件，而不是复述假设结果。"
 examples_zh:
   - "讨论部分只复述了 H1 成立，按《南开管理评论》的标准怎么写出理论贡献？"

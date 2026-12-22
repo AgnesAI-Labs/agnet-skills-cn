@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jleo identification for this task
   - Help me apply jleo identification to my current project
-name_zh: "法律经济学与组织杂志识别策略"
+name_zh: "《Journal of Law, Economics, and Organization》识别策略"
 description_zh: "根据 JLEO 的制度分析标准检验实证识别：制度改革、制度差异、法院或委员会的案件分配、治理形式选择等设计，尤其处理自选择治理与 TWFE 异质性处理。"
 examples_zh:
   - "企业自己选择治理形式，帮我处理这个 JLEO 识别里的自选择问题"

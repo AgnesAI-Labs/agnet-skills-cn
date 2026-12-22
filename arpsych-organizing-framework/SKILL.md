@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arpsych organizing framework for this task
   - Help me apply arpsych organizing framework to my current project
-name_zh: "心理学年度评论分析框架"
-description_zh: "为《心理学年度评论》综述设计统领全文的分析框架（分类体系、统一模型、问题序列或过程图），把研究清单变成关于该领域的论点，避免按方法罗列，让相邻领域心理学家也能抓住主干。"
+name_zh: "《Annual Review of Psychology》分析框架"
+description_zh: "为《Annual Review of Psychology》综述设计统领全文的分析框架（分类体系、统一模型、问题序列或过程图），把研究清单变成关于该领域的论点，避免按方法罗列，让相邻领域心理学家也能抓住主干。"
 examples_zh:
   - "我的心理学年度评论草稿是按 fMRI 研究和行为研究分节的，帮我改成按思想组织的框架"
   - "帮我用一个能一句话说清的主干来重组这篇心理学综述的框架"

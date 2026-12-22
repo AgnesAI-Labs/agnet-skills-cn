@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jse tju fit positioning for this task
   - Help me apply jse tju fit positioning to my current project
-name_zh: "系统工程学报匹配与改投"
+name_zh: "《系统工程学报》匹配与改投"
 description_zh: "判断系统工程、管理科学、运筹、工程或实证稿件是否真正契合《系统工程学报》，并给出在《系统工程理论与实践》《中国管理科学》《系统工程与电子技术》《控制与决策》等期刊之间的具体改投建议。"
 examples_zh:
   - "我的稿件到底适不适合投《系统工程学报》，还是该改投《中国管理科学》"

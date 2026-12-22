@@ -13,8 +13,8 @@ tags:
 examples:
   - Use lancet writing for this task
   - Help me apply lancet writing to my current project
-name_zh: "柳叶刀写作结构"
-description_zh: "组织结构并控制《柳叶刀》原创研究正文篇幅，采用 Introduction、Methods、Results、Discussion 结构，正文不超过 3500 词（随机对照试验 4500 词），附 Research in context 栏目，参考文献限 30 条，讨论保持谨慎且具全球视野。"
+name_zh: "《The Lancet》写作结构"
+description_zh: "组织结构并控制《The Lancet》原创研究正文篇幅，采用 Introduction、Methods、Results、Discussion 结构，正文不超过 3500 词（随机对照试验 4500 词），附 Research in context 栏目，参考文献限 30 条，讨论保持谨慎且具全球视野。"
 examples_zh:
   - "帮我把这篇柳叶刀正文压到 3500 词以内并保留结构"
   - "我的讨论部分夸大了结论，帮我改成更谨慎的柳叶刀写法"

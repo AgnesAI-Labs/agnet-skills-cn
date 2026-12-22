@@ -14,7 +14,7 @@ tags:
 examples:
   - Use journal of the acm for this task
   - Help me apply journal of the acm to my current project
-name_zh: "JACM 期刊匹配"
+name_zh: "《Journal of the ACM》期刊匹配"
 description_zh: "判断理论计算机科学稿件是否达到 Journal of the ACM（JACM）的顶级广度与决定性标准，覆盖算法、复杂性、逻辑、数据结构、分布式计算、密码学与程序语言理论，强调结果需具中心地位而非仅仅新颖正确，并提示投稿核对。"
 examples_zh:
   - "这篇关于分布式共识下界的论文够投 JACM 吗？"

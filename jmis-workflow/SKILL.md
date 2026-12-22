@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jmis workflow for this task
   - Help me apply jmis workflow to my current project
-name_zh: "管理信息系统杂志项目流程"
-description_zh: "顺着《管理信息系统杂志》（JMIS）的写作全过程路由到合适的 jmis-* 子技能，覆盖选题、理论、方法、数据分析、图表、写作、投稿一直到审稿回复，并体现 JMIS 以信息系统管理与经济学为核心、邮件投稿和双匿名评审的特点。"
+name_zh: "《Journal of Management Information Systems》项目流程"
+description_zh: "顺着《Journal of Management Information Systems》（JMIS）的写作全过程路由到合适的 jmis-* 子技能，覆盖选题、理论、方法、数据分析、图表、写作、投稿一直到审稿回复，并体现 JMIS 以信息系统管理与经济学为核心、邮件投稿和双匿名评审的特点。"
 examples_zh:
   - "我的 JMIS 论文理论写完了，下一步是方法设计还是数据分析？帮我排个序"
   - "按 JMIS 的投稿流程，帮我列一份从选题到返修回复的技能使用路线"

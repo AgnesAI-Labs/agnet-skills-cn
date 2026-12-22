@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcadcg reproducibility for this task
   - Help me apply jcadcg reproducibility to my current project
-name_zh: "计算机辅助设计与图形学学报可复现性"
+name_zh: "《计算机辅助设计与图形学学报》可复现性"
 description_zh: "提升《计算机辅助设计与图形学学报》稿件的可复现性：固定随机种子，记录 GPU、驱动和渲染器版本，锁定网格、点云、纹理与视频数据集版本，固定采样数、光照、相机、分辨率等渲染参数，对齐几何误差与渲染指标计算脚本，并对大型数据做稳定托管。"
 examples_zh:
   - "按《计算机辅助设计与图形学学报》的要求，帮我给这篇几何处理论文列一份可复现检查清单"

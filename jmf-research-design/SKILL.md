@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmf research design for this task
   - Help me apply jmf research design to my current project
-name_zh: "婚姻与家庭杂志研究设计"
-description_zh: "在数据收集前排查《婚姻与家庭杂志》（JMF）稿件的设计问题，按定量、定性与混合方法分别给出标准：纵向与生命历程设计、夫妻二元与家庭层面分析、家庭人口学方法、实验及多方法设计，并特别处理分析单元、选择偏差与关系数据的非独立性。"
+name_zh: "《Journal of Marriage and Family》研究设计"
+description_zh: "在数据收集前排查《Journal of Marriage and Family》（JMF）稿件的设计问题，按定量、定性与混合方法分别给出标准：纵向与生命历程设计、夫妻二元与家庭层面分析、家庭人口学方法、实验及多方法设计，并特别处理分析单元、选择偏差与关系数据的非独立性。"
 examples_zh:
   - "我的数据是夫妻配对样本，JMF 研究设计部分该怎么说明分析单元和处理非独立"
   - "审稿人质疑我的横断面设计推不出因果，帮我补强研究设计论证"

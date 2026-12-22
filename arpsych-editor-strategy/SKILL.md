@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arpsych editor strategy for this task
   - Help me apply arpsych editor strategy to my current project
-name_zh: "心理学年度评论编辑策略"
-description_zh: "管理《心理学年度评论》约稿的范围、篇幅、截止时间以及与编辑和 Annual Reviews 制作团队的沟通，例如稿件超长或延期时如何与编辑协商、委员会对选题重叠有疑问时怎么回应。"
+name_zh: "《Annual Review of Psychology》编辑策略"
+description_zh: "管理《Annual Review of Psychology》约稿的范围、篇幅、截止时间以及与编辑和 Annual Reviews 制作团队的沟通，例如稿件超长或延期时如何与编辑协商、委员会对选题重叠有疑问时怎么回应。"
 examples_zh:
   - "心理学年度评论的约稿快超长又延期了，该怎么跟编辑沟通范围和交稿时间？"
   - "编辑委员会问我的综述和另一篇是否有重叠，怎么回应比较合适？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jep editor strategy for this task
   - Help me apply jep editor strategy to my current project
-name_zh: "经济展望杂志编辑策略"
-description_zh: "理解《经济展望杂志》以主编与管理编辑为核心、多为约稿的编辑模式，以及专题研讨会的共用框架和篇幅约束，规划与编辑团队沟通和范围协商的策略。"
+name_zh: "《Journal of Economic Perspectives》编辑策略"
+description_zh: "理解《Journal of Economic Perspectives》以主编与管理编辑为核心、多为约稿的编辑模式，以及专题研讨会的共用框架和篇幅约束，规划与编辑团队沟通和范围协商的策略。"
 examples_zh:
   - "JEP 编辑邀请我写稿，这个编辑主导的流程和匿名审稿刊有什么不同"
   - "我的文章归属某个 JEP 专题，怎么和别的文章对齐框架和篇幅"

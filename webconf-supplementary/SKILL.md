@@ -14,7 +14,7 @@ tags:
 examples:
   - Use webconf supplementary for this task
   - Help me apply webconf supplementary to my current project
-name_zh: "WWW 会议补充材料"
+name_zh: "WWW 补充材料"
 description_zh: "判断 WWW 论文哪些内容放 8 页正文、哪些放共享 12 页尾部的附录、哪些放外部产物：单 PDF 内参考文献与附录争抢尾部空间，审稿人无义务读第 8 页之后，研究 track 也没有单独补充材料上传。"
 examples_zh:
   - "WWW 的附录和参考文献共享 12 页尾部，帮我看看证明和超参表该怎么取舍"

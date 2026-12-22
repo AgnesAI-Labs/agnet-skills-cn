@@ -14,7 +14,7 @@ tags:
 examples:
   - Use molcell summary for this task
   - Help me apply molcell summary to my current project
-name_zh: "《分子细胞》摘要撰写"
+name_zh: "《Molecular Cell》摘要撰写"
 description_zh: "撰写 Molecular Cell 的 Summary：一段不分小标题、无引用、约 150 词以内的单段式摘要，向分子生物学读者说清分子问题、所证明的机制及其生理后果，并给出关键对象的名称和定量结果。"
 examples_zh:
   - "帮我按 Molecular Cell 的 Summary 要求写一段 150 词内的摘要，点明机制和定量结果"

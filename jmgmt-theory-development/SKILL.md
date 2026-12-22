@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmgmt theory development for this task
   - Help me apply jmgmt theory development to my current project
-name_zh: "管理学杂志理论构建"
-description_zh: "构建《管理学杂志》（Journal of Management，JOM）稿件的理论论证：界定构念、机制与边界条件，事先推出方向明确的研究假设，或为综述和元分析搭一个统整框架，避免根据结果倒推假设（HARKing）。"
+name_zh: "《Journal of Management》理论构建"
+description_zh: "构建《Journal of Management》（Journal of Management，JOM）稿件的理论论证：界定构念、机制与边界条件，事先推出方向明确的研究假设，或为综述和元分析搭一个统整框架，避免根据结果倒推假设（HARKing）。"
 examples_zh:
   - "我的假设现在只有“A 与 B 正相关”，帮我按 JOM 要求补出机制、边界条件和方向性假设"
   - "准备写一篇 JOM 综述，帮我搭一个能统整现有文献的理论组织框架"

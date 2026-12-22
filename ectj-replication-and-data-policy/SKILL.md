@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ectj replication and data policy for this task
   - Help me apply ectj replication and data policy to my current project
-name_zh: "计量经济学杂志（EctJ）复现包与数据政策"
+name_zh: "《The Econometrics Journal》复现包与数据政策"
 description_zh: "在条件录用后或投稿前准备 The Econometrics Journal 的复现材料：README、软件版本、数据文档、随机种子、专有数据豁免说明以及 OUP Supporting Information 打包，满足 RES 的复现政策。"
 examples_zh:
   - "帮我给这篇 EctJ 论文写 README，列清数据、Stata 版本和复现顺序"

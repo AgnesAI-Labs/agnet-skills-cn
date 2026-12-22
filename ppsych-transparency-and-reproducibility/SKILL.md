@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ppsych transparency and reproducibility for this task
   - Help me apply ppsych transparency and reproducibility to my current project
-name_zh: "心理科学展望透明与可复现"
-description_zh: "帮助《心理科学展望》（PoPS）稿件满足开放科学与可复现义务：为原创数据准备仓库存档，为元科学项目提供有记录、最好预注册的系统综述方案，并做到透明披露；PoPS 是心理学开放科学运动的标杆，审稿人会按同一标准要求改革取向的文章。只搭建透明层，不负责综合论证。"
+name_zh: "《Perspectives on Psychological Science》透明与可复现"
+description_zh: "帮助《Perspectives on Psychological Science》（PoPS）稿件满足开放科学与可复现义务：为原创数据准备仓库存档，为元科学项目提供有记录、最好预注册的系统综述方案，并做到透明披露；PoPS 是心理学开放科学运动的标杆，审稿人会按同一标准要求改革取向的文章。只搭建透明层，不负责综合论证。"
 examples_zh:
   - "我的 PoPS 综述用了自己编码的元科学数据，帮我规划数据仓库和预注册方案"
   - "这篇元科学文章的检索与编码流程怎么写成可复现的透明披露"

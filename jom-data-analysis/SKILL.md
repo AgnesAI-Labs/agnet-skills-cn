@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jom data analysis for this task
   - Help me apply jom data analysis to my current project
-name_zh: "运营管理杂志数据分析"
-description_zh: "执行并报告《运营管理杂志》（JOM）实证稿件的数据分析：问卷构念的测量效度、档案运营数据的识别与内生性、行为运营实验的操作检验和稳健性分析，回应实证研究方法部的审查。"
+name_zh: "《Journal of Operations Management》数据分析"
+description_zh: "执行并报告《Journal of Operations Management》（JOM）实证稿件的数据分析：问卷构念的测量效度、档案运营数据的识别与内生性、行为运营实验的操作检验和稳健性分析，回应实证研究方法部的审查。"
 examples_zh:
   - "我的 JOM 问卷数据被质疑同源偏差，帮我把测量效度和共同方法偏差检验补齐"
   - "帮我把档案运营面板数据的估计和内生性检验按 JOM 要求完整报告"

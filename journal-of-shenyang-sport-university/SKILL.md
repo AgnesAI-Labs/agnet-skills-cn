@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of shenyang sport university for this task
   - Help me apply journal of shenyang sport university to my current project
-name_zh: "沈阳体育学院学报期刊匹配"
+name_zh: "《沈阳体育学院学报》期刊匹配"
 description_zh: "判断体育学各子学科稿件是否适合《沈阳体育学院学报》，该刊为东北的 CSSCI 综合体育学报，以冰雪运动和冬季项目研究见长，兼顾训练、运动人体科学与体育人文社科，并说明问题、设计、证据闭环的要求与改投路线。"
 examples_zh:
   - "这篇后冬奥冰雪产业政策的稿子适合投《沈阳体育学院学报》吗？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prl supplementary for this task
   - Help me apply prl supplementary to my current project
-name_zh: "物理评论快报补充材料"
+name_zh: "《Physical Review Letters》补充材料"
 description_zh: "在 Physical Review Letters（PRL）正文与补充材料之间划分内容：Letter 必须能独立读懂，SM 只能支撑而不能承载核心主张，推导细节、扩展数据和方法说明可放进 SM。技能帮助组织补充材料并检查「不看 SM 也能理解结果」这一硬性要求，不撰写正文。"
 examples_zh:
   - "我的 PRL 稿子篇幅超了，帮我把推导和扩展数据整理成规范的补充材料"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jop review process for this task
   - Help me apply jop review process to my current project
-name_zh: "政治学杂志审稿流程"
-description_zh: "了解《政治学杂志》（JOP）如何评估稿件：双盲评审、针对一般读者兴趣和契合度的编辑初筛、偏高效的审稿流程，以及最终录用以复现分析员核查为条件。"
+name_zh: "《The Journal of Politics》审稿流程"
+description_zh: "了解《The Journal of Politics》（JOP）如何评估稿件：双盲评审、针对一般读者兴趣和契合度的编辑初筛、偏高效的审稿流程，以及最终录用以复现分析员核查为条件。"
 examples_zh:
   - "投 JOP 前想知道编辑初筛看什么、多久给决定，帮我梳理审稿流程"
   - "JOP 的审稿人说方法没问题但兴趣不够，帮我理解编辑口中的一般读者兴趣标准"

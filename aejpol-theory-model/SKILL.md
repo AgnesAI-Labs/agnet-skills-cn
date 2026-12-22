@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aejpol theory model for this task
   - Help me apply aejpol theory model to my current project
-name_zh: "AEJ 经济政策福利模型"
-description_zh: "在《美国经济杂志：经济政策》（AEJ: Economic Policy）稿件中搭建从简约式估计到福利、成本收益或分配效应的桥梁：充分统计量、MVPF、最优政策或小型应用模型，并明确假设，让政策解读有据可依。"
+name_zh: "《American Economic Journal: Economic Policy》福利模型"
+description_zh: "在《American Economic Journal: Economic Policy》（AEJ: Economic Policy）稿件中搭建从简约式估计到福利、成本收益或分配效应的桥梁：充分统计量、MVPF、最优政策或小型应用模型，并明确假设，让政策解读有据可依。"
 examples_zh:
   - "我有一个可信的处理效应，但不知道怎么推出福利含义，该用 MVPF 还是成本收益框架？"
   - "审稿人说福利结论是拍脑袋的，帮我补一个透明的最简福利模型"

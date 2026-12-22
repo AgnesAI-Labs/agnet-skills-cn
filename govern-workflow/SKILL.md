@@ -14,7 +14,7 @@ tags:
 examples:
   - Use govern workflow for this task
   - Help me apply govern workflow to my current project
-name_zh: "Governance 项目流程"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》项目流程"
 description_zh: "作为 Governance 稿件全流程的入口路由，根据论文所处的生命周期阶段和比较/制度契合度，判断该调用哪个 govern- 子技能，涵盖选题、研究设计、写作、投稿、审稿回复等环节；只做分派，不撰写内容。"
 examples_zh:
   - "我刚有一篇 Governance 投稿的想法，接下来该按什么顺序用这些技能？"

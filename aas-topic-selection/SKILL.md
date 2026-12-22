@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aas topic selection for this task
   - Help me apply aas topic selection to my current project
-name_zh: "自动化学报选题定位"
+name_zh: "《自动化学报》选题定位"
 description_zh: "判断选题是否契合《自动化学报》控制理论与控制工程、模式识别与智能系统、机器人等定位，并在综述/论文/短文三类栏目间定位；辨析与《计算机学报》《软件学报》等兄弟中文刊的分工，评估创新性，避免“主题超范围”“无新意”等初审退稿。"
 examples_zh:
   - "我这个选题投《自动化学报》对口吗，还是更适合《软件学报》？"

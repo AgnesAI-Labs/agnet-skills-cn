@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectheory review process for this task
   - Help me apply ectheory review process to my current project
-name_zh: "计量经济学理论审稿流程"
+name_zh: "《Econometric Theory》审稿流程"
 description_zh: "了解 Econometric Theory（ET）的单匿名评审规则：评审人知道作者身份、无需双盲匿名，并区分 Article、Miscellanea 与邀约 ET Interview 三类稿件；帮助作者在投稿前预演审稿人对定理证明和引理的质疑。"
 examples_zh:
   - "帮我对照 Econometric Theory 的单匿名审稿流程，预判审稿人会挑我定理证明里的哪些漏洞"

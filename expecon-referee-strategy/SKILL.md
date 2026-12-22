@@ -15,7 +15,7 @@ tags:
 examples:
   - Use expecon referee strategy for this task
   - Help me apply expecon referee strategy to my current project
-name_zh: "实验经济学审稿人策略"
+name_zh: "《Experimental Economics》审稿人策略"
 description_zh: "投稿前预判实验经济学审稿人的标准质疑，识别程序边界、检验功效、混淆因素等薄弱环节，决定哪些现在补做、哪些留到回复信里辩护。"
 examples_zh:
   - "投稿前帮我模拟实验经济学审稿人会怎么攻击我的设计"

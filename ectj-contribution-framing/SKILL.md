@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectj contribution framing for this task
   - Help me apply ectj contribution framing to my current project
-name_zh: "计量经济学杂志（EctJ）贡献凝练"
+name_zh: "《The Econometrics Journal》贡献凝练"
 description_zh: "把投 The Econometrics Journal 的论文贡献收束成紧凑的 leading-case 论断：点明现有方法的失效场景、最小的关键推进、应用价值与范围边界，以撑过 RES 编辑部约一周的初筛和 150 词 summary 的快速阅读。"
 examples_zh:
   - "帮我用 EctJ 的方式重写 150 词 summary，让编辑一眼看出这个方法的应用价值"

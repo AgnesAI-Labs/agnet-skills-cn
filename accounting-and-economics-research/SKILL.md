@@ -15,7 +15,7 @@ tags:
 examples:
   - Use accounting and economics research for this task
   - Help me apply accounting and economics research to my current project
-name_zh: "会计与经济研究期刊匹配"
+name_zh: "《会计与经济研究》期刊匹配"
 description_zh: "判断中文会计、金融或经济稿件是否适合投《会计与经济研究》——上海市教委主管、上海立信会计金融学院主办的双向匿名评审、不收版面费的财经双月刊，覆盖财务会计、审计、公司治理、金融市场与税收等，并给出选题适配、摘要关键词与征引体例及退稿风险提示。"
 examples_zh:
   - "我这篇关于企业避税和会计信息质量的稿子适合投《会计与经济研究》吗？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfe internet appendix for this task
   - Help me apply jfe internet appendix to my current project
-name_zh: "JFE 金融经济学杂志网络附录"
-description_zh: "整理《金融经济学杂志》（JFE）随刊托管的 Internet Appendix：决定哪些稳健性表、证明和补充推导移出正文，怎样交叉引用，并保证附录自成体系。"
+name_zh: "《Journal of Financial Economics》网络附录"
+description_zh: "整理《Journal of Financial Economics》（JFE）随刊托管的 Internet Appendix：决定哪些稳健性表、证明和补充推导移出正文，怎样交叉引用，并保证附录自成体系。"
 examples_zh:
   - "正文太长了，帮我把次要的稳健性表和推导整理进 JFE 的 Internet Appendix"
   - "附录里的表和正文里的“结果未报告”怎么一一对应起来？"

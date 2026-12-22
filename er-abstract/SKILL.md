@@ -14,7 +14,7 @@ tags:
 examples:
   - Use er abstract for this task
   - Help me apply er abstract to my current project
-name_zh: "经济研究摘要写作"
+name_zh: "《经济研究》摘要写作"
 description_zh: "撰写或修改《经济研究》的中文内容提要（约 300 字，五句法）和英文梗概 Summary（约 4400 字符、另附中文对照），校正官方口径、对齐中英文核心结论，并避免“提供了新视角”一类空洞意义表述。"
 examples_zh:
   - "帮我把这段摘要改成《经济研究》要求的中文内容提要五句法，约 300 字"

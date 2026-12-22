@@ -14,8 +14,8 @@ tags:
 examples:
   - Use the plant cell for this task
   - Help me apply the plant cell to my current project
-name_zh: "植物细胞期刊匹配"
-description_zh: "评估植物生物学稿件与《植物细胞》（The Plant Cell）的匹配度。作为 ASPB 旗舰刊，它看重植物生长、发育、胁迫响应、代谢与基因表达等方向的机制性发现，技能会核对机制证据、定位框定、体例要求并提示桌拒风险。"
+name_zh: "《The Plant Cell》期刊匹配"
+description_zh: "评估植物生物学稿件与《The Plant Cell》的匹配度。作为 ASPB 旗舰刊，它看重植物生长、发育、胁迫响应、代谢与基因表达等方向的机制性发现，技能会核对机制证据、定位框定、体例要求并提示桌拒风险。"
 examples_zh:
   - "我的植物基因表达调控稿子适不适合投 The Plant Cell？"
   - "对照 The Plant Cell 的要求检查我的机制证据和投稿格式"

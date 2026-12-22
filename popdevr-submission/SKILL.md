@@ -14,8 +14,8 @@ tags:
 examples:
   - Use popdevr submission for this task
   - Help me apply popdevr submission to my current project
-name_zh: "人口与发展评论投稿检查"
-description_zh: "在 ScholarOne Manuscripts 投递《人口与发展评论》（PDR）前做最终检查：文章类型选择、首轮 Free Format 投稿、双匿名准备、数据可用性声明、ORCID，以及确认该刊不收作者费（无 APC）。"
+name_zh: "《Population and Development Review》投稿检查"
+description_zh: "在 ScholarOne Manuscripts 投递《Population and Development Review》（PDR）前做最终检查：文章类型选择、首轮 Free Format 投稿、双匿名准备、数据可用性声明、ORCID，以及确认该刊不收作者费（无 APC）。"
 examples_zh:
   - "明天提交 PDR，帮我检查双匿名和 ScholarOne 需要的文件"
   - "PDR 首轮用 Free Format，投稿前还要准备哪些声明和元数据？"

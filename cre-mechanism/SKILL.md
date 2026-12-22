@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cre mechanism for this task
   - Help me apply cre mechanism to my current project
-name_zh: "中国农村经济机制分析"
+name_zh: "《中国农村经济》机制分析"
 description_zh: "为《中国农村经济》实证稿件设计以农户行为为核心的机制分析，把机制变量落到要素配置、行为决策、收入结构或村庄层面，可用 Bootstrap 中介调节或替换被解释变量等路径。"
 examples_zh:
   - "我的主回归稳健了但审稿人问机制，帮我设计农户层面的机制检验"

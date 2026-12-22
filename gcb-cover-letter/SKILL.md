@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gcb cover letter for this task
   - Help me apply gcb cover letter to my current project
-name_zh: "全球变化生物学投稿信"
+name_zh: "《Global Change Biology》投稿信"
 description_zh: "为 Global Change Biology 撰写投稿信，用一两段向编辑说明论文具有广泛意义的全球变化机理进展、与 GCB 范围的契合及文章类型，帮助稿件通过高拒稿率期刊的初筛。"
 examples_zh:
   - "帮我写一封 GCB 投稿信，讲清这项全球变化机制的广泛意义"

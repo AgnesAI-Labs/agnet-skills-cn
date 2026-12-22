@@ -14,8 +14,8 @@ tags:
 examples:
   - Use phg submission for this task
   - Help me apply phg submission to my current project
-name_zh: "人文地理学进展投稿检查"
-description_zh: "在 SAGE Track 投递《人文地理学进展》（PiHG）前做最终预检：文章类型选择、双匿名准备、约 8000 词的总字数上限、约 100 词摘要、5 个以上关键词、SAGE Harvard 格式、ORCID 与伦理声明。"
+name_zh: "《Progress in Human Geography》投稿检查"
+description_zh: "在 SAGE Track 投递《Progress in Human Geography》（PiHG）前做最终预检：文章类型选择、双匿名准备、约 8000 词的总字数上限、约 100 词摘要、5 个以上关键词、SAGE Harvard 格式、ORCID 与伦理声明。"
 examples_zh:
   - "明天要在 SAGE Track 提交 Progress in Human Geography，帮我做投稿前全面检查"
   - "帮我核对 PiHG 稿件字数、摘要、关键词和双匿名是否符合要求"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use expecon robustness for this task
   - Help me apply expecon robustness to my current project
-name_zh: "实验经济学稳健性检验"
+name_zh: "《Experimental Economics》稳健性检验"
 description_zh: "排除 ExpEcon 结果中的功效不足、多重比较、推断单位不当、样本排除规则或设计选择带来的伪影，强化统计论证（不负责设计实验或撰写正文）。"
 examples_zh:
   - "我跑了多个处理和多个结果变量，多重比较校正该怎么做？"

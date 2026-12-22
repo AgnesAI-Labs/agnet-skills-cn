@@ -14,7 +14,7 @@ tags:
 examples:
   - Use anmath supplementary for this task
   - Help me apply anmath supplementary to my current project
-name_zh: "数学年刊附录与辅助结果"
+name_zh: "《Annals of Mathematics》附录与辅助结果"
 description_zh: "决定 Annals of Mathematics 稿件中哪些内容放附录、哪些留正文：技术性与辅助结果、冗长计算和机器辅助计算；纯数学期刊通常没有科学论文式补充材料，必要内容都应留在正文。"
 examples_zh:
   - "这个很长的自包含计算该放附录还是正文，帮我按 Annals of Mathematics 的惯例判断"

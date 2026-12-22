@@ -14,7 +14,7 @@ tags:
 examples:
   - Use er rebuttal for this task
   - Help me apply er rebuttal to my current project
-name_zh: "经济研究审稿回复"
+name_zh: "《经济研究》审稿回复"
 description_zh: "回应《经济研究》外审与编委意见：先修订正文再写逐条回复信，按完全接受、部分接受、不接受三种模式起草，重点回应编委关于理论定位的意见，并决定新增结果放正文还是附录；保证多轮修改中回复与正文一致。"
 examples_zh:
   - "收到《经济研究》的 R&R 和两条编委意见，帮我安排修订顺序并起草逐条回复信"

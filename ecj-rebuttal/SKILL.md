@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecj rebuttal for this task
   - Help me apply ecj rebuttal to my current project
-name_zh: "经济学杂志审稿回复"
+name_zh: "《The Economic Journal》审稿回复"
 description_zh: "收到 The Economic Journal 的 R&R 或鼓励再投决定信后，起草给审稿人的逐条回复和修改计划：梳理编辑信与审稿意见的优先级，安排哪些修改执行、哪些礼貌反驳，并整理修改差异。"
 examples_zh:
   - "收到 The Economic Journal 的 R&R 了，帮我按审稿意见列一份逐条修改和回复计划"

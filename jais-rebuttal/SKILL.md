@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jais rebuttal for this task
   - Help me apply jais rebuttal to my current project
-name_zh: "JAIS 审稿回复"
-description_zh: "收到《信息系统协会会刊》（JAIS）修改决定后规划修订并起草逐条回复，优先回应高级编辑（SE）的信，按理论与方法各自的话语体系作答，更新必需的数据材料，并遵守栏目篇幅与双盲匿名要求。"
+name_zh: "《Journal of the Association for Information Systems》审稿回复"
+description_zh: "收到《Journal of the Association for Information Systems》（JAIS）修改决定后规划修订并起草逐条回复，优先回应高级编辑（SE）的信，按理论与方法各自的话语体系作答，更新必需的数据材料，并遵守栏目篇幅与双盲匿名要求。"
 examples_zh:
   - "收到 JAIS 的大修决定，帮我先按高级编辑意见排修订计划再写逐条回复"
   - "两位 JAIS 审稿人意见冲突，帮我判断听谁的并起草回复信"

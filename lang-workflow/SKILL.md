@@ -14,7 +14,7 @@ tags:
 examples:
   - Use lang workflow for this task
   - Help me apply lang workflow to my current project
-name_zh: "Language 项目流程"
+name_zh: "《Language》项目流程"
 description_zh: "为投《Language》的稿件提供导航，按当前阶段和稿件类型（普通研究论文、研究报告、综述、讨论短文，以及 Perspectives、音系分析、语言与公共政策、语言学教学等在线栏目）路由到对应子技能。"
 examples_zh:
   - "我准备给 Language 投一篇 Perspective，帮我看看该用哪些技能"

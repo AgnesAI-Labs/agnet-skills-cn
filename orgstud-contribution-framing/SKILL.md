@@ -15,7 +15,7 @@ tags:
 examples:
   - Use orgstud contribution framing for this task
   - Help me apply orgstud contribution framing to my current project
-name_zh: "组织研究贡献凝练"
+name_zh: "《Organization Studies》贡献凝练"
 description_zh: "提炼 Organization Studies 稿件的理论贡献：把它压缩成一句话，并改写承载它的引言和讨论表述。该刊要求贡献是可被其他学者取用的理论动作（新机制、再概念化构念、过程模型、化解张力或边界条件），而非单纯发现；技能帮助把“我们发现 X”升级为理论推进。"
 examples_zh:
   - "我的 Organization Studies 稿子只会罗列发现，帮我把贡献凝练成一句话理论推进"

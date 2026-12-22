@@ -15,8 +15,8 @@ tags:
 examples:
   - Use smj literature positioning for this task
   - Help me apply smj literature positioning to my current project
-name_zh: "SMJ 文献定位"
-description_zh: "为投《战略管理杂志》（SMJ）的稿件定位其进入的战略学学术对话，按“对话—现状—卡点—缺口”漏斗重排文献综述，指出应引用的近期 SMJ 文献与尚未解决的争议，避免只按时间罗列谁发现了什么。不负责构建理论机制或贡献声明。"
+name_zh: "《Strategic Management Journal》文献定位"
+description_zh: "为投《Strategic Management Journal》（SMJ）的稿件定位其进入的战略学学术对话，按“对话—现状—卡点—缺口”漏斗重排文献综述，指出应引用的近期 SMJ 文献与尚未解决的争议，避免只按时间罗列谁发现了什么。不负责构建理论机制或贡献声明。"
 examples_zh:
   - "帮我把这篇战略管理论文的文献综述改成 SMJ 要求的对话式定位"
   - "审稿人说看不出我的新意，帮我按 SMJ 的文献定位重写引言里的缺口"

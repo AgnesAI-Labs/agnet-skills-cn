@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jwe transmission channel for this task
   - Help me apply jwe transmission channel to my current project
-name_zh: "世界经济传导渠道分析"
+name_zh: "《世界经济》传导渠道分析"
 description_zh: "把《世界经济》稿件里停在“促进了出口”的机制段落做实，明确贸易、投资、金融或预期四条跨境传导渠道中的至少一条，并给出可检验的代理变量与分样本或交互检验设计。"
 examples_zh:
   - "审稿人说我的机制只写了促进出口，帮我补一条可检验的跨境传导渠道"

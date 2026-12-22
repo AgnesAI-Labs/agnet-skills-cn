@@ -14,8 +14,8 @@ tags:
 examples:
   - Use joc workflow for this task
   - Help me apply joc workflow to my current project
-name_zh: "传播学杂志项目流程"
-description_zh: "开始写《传播学杂志》（JoC）论文时可按生命周期阶段和文章形式（原创研究、JoC Forum、特刊）找到合适的 joc-* 子技能，并先确保选题面向整个传播学领域而非单一子领域或平台。"
+name_zh: "《Journal of Communication》项目流程"
+description_zh: "开始写《Journal of Communication》（JoC）论文时可按生命周期阶段和文章形式（原创研究、JoC Forum、特刊）找到合适的 joc-* 子技能，并先确保选题面向整个传播学领域而非单一子领域或平台。"
 examples_zh:
   - "我刚开始写一篇投 JoC 的论文，不知道先从选题还是理论开始，帮我指路"
   - "按 JoC 的投稿流程，帮我排一下从选题到返修的子技能使用顺序"

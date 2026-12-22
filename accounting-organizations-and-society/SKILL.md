@@ -15,7 +15,7 @@ tags:
 examples:
   - Use accounting organizations and society for this task
   - Help me apply accounting organizations and society to my current project
-name_zh: "会计组织与社会期刊匹配"
+name_zh: "《Accounting, Organizations and Society》期刊匹配"
 description_zh: "判断会计稿件是否适合投 Accounting, Organizations and Society（AOS）：该刊主攻解释性、批判性与行为会计研究，要求把会计放在社会、组织与制度情境中考察而非纯资本市场检验；技能帮助确定契合度、理论框架、证据标准与桌拒风险。"
 examples_zh:
   - "我这篇用批判视角研究会计实践的组织社会学论文适合投 AOS 吗？"

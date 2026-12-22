@@ -14,7 +14,7 @@ tags:
 examples:
   - Use finman rebuttal for this task
   - Help me apply finman rebuttal to my current project
-name_zh: "财务管理审稿回复"
+name_zh: "《Financial Management》审稿回复"
 description_zh: "收到 Financial Management 的 R&R 或条件接收决定后，把审稿意见分为必做、可争辩与可延后三类，并据此起草逐点回复信和修改计划，优先处理编辑信号中涉及可信度与贡献重要性的问题。"
 examples_zh:
   - "FMA 给回来了 revise and resubmit，帮我根据编辑信排出回复优先级"

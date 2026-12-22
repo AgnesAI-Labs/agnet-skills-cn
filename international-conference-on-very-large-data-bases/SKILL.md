@@ -18,7 +18,7 @@ tags:
 examples:
   - Use international conference on very large data bases for this task
   - Help me apply international conference on very large data bases to my current project
-name_zh: "VLDB 数据库会议匹配"
+name_zh: "VLDB 会议匹配"
 description_zh: "判断数据库系统、数据管理、分析、事务、分布式数据和数据密集型应用论文是否适合投 VLDB：看重系统性深度和大规模实证可信度，并梳理投稿周期、审稿回复策略和直接拒稿风险。"
 examples_zh:
   - "我的分布式事务论文适合投 VLDB 吗？"

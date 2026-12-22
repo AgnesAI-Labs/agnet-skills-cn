@@ -15,7 +15,7 @@ tags:
 examples:
   - Use physical review applied for this task
   - Help me apply physical review applied to my current project
-name_zh: "物理评论应用期刊匹配"
+name_zh: "《Physical Review Applied》期刊匹配"
 description_zh: "评估应用物理稿件是否适合 APS 的 Physical Review Applied：看工作在基础物理与器件、量子技术、光子学、能源或传感之间是否建立了清晰联系，并检查易读性、方法证据标准、体例与直接拒稿风险。"
 examples_zh:
   - "我做的量子器件工作适合投 Physical Review Applied 吗"

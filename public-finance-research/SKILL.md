@@ -15,7 +15,7 @@ tags:
 examples:
   - Use public finance research for this task
   - Help me apply public finance research to my current project
-name_zh: "财政研究投稿定位"
+name_zh: "《财政研究》投稿定位"
 description_zh: "面向《财政研究》（财政部主管、中国财政学会主办的财政学核心月刊，不收版面费）的选题定位与投稿判断：覆盖财政分权、预算治理与转移支付、税制改革与税负分配、地方债和公共服务绩效，要求制度背景准确、数据口径清楚、机制从财政激励落到经济结果。技能说明篇幅、审稿周期、CNKI 采编系统与摘要关键词体例。"
 examples_zh:
   - "我这篇转移支付与企业投资的实证研究适合投《财政研究》吗，帮我判断选题契合度"

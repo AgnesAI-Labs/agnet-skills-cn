@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on wireless communications for this task
   - Help me apply ieee transactions on wireless communications to my current project
-name_zh: "IEEE TWC 期刊匹配"
+name_zh: "《IEEE Transactions on Wireless Communications》期刊匹配"
 description_zh: "判断无线通信论文是否适合投 IEEE 无线通信汇刊（TWC），强调无线链路与系统性能的定量分析加仿真验证，帮助在 TWC、TCOM 和 JSAC 之间选择，并提示期刊风格与直接拒稿风险。"
 examples_zh:
   - "我的大规模 MIMO 信道估计论文投 TWC 还是 TCOM？"

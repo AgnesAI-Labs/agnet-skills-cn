@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jfr tables figures for this task
   - Help me apply jfr tables figures to my current project
-name_zh: "金融研究图表规范"
+name_zh: "《金融研究》图表规范"
 description_zh: "按《金融研究》体例收尾主表与主图：精简过宽的回归表、规范标准误与显著性注释、统一表、图、公式和脚注的连续编号，并把次要结果移到稳健性部分或附录。"
 examples_zh:
   - "我的主回归表列太多了，帮我按《金融研究》风格精简并规范表注"

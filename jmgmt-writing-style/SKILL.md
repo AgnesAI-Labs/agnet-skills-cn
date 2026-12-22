@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jmgmt writing style for this task
   - Help me apply jmgmt writing style to my current project
-name_zh: "管理学杂志写作规范"
-description_zh: "润色《管理学杂志》（Journal of Management，JOM）稿件的文字、引言或摘要：写出理论先行的引言、250 词以内的摘要与 15 词以内的标题，遵循 JOM 格式指南并守住 50 页含全部内容的总上限。"
+name_zh: "《Journal of Management》写作规范"
+description_zh: "润色《Journal of Management》（Journal of Management，JOM）稿件的文字、引言或摘要：写出理论先行的引言、250 词以内的摘要与 15 词以内的标题，遵循 JOM 格式指南并守住 50 页含全部内容的总上限。"
 examples_zh:
   - "帮我把这篇 JOM 稿件的引言改写成先亮出谜题和理论贡献的开头"
   - "JOM 摘要超过 250 词了，帮我压缩并检查 JOM Style Guide 的格式细节"

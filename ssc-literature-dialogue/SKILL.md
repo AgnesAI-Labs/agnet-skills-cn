@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ssc literature dialogue for this task
   - Help me apply ssc literature dialogue to my current project
-name_zh: "中国社会科学理论脉络对话"
+name_zh: "《中国社会科学》理论脉络对话"
 description_zh: "重写《中国社会科学》稿件的文献综述，从堆砌近五年实证论文转为进入理论源流与经典流派对话，按理论源流、当代进展、本文位置三段展开，把论文定位为持续学术争论中的一步，并兼顾本土理论资源。"
 examples_zh:
   - "我的文献综述全是近五年实证，帮我改成《中国社会科学》看重的理论脉络对话"

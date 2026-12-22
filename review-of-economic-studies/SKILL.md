@@ -15,8 +15,8 @@ tags:
 examples:
   - Use review of economic studies for this task
   - Help me apply review of economic studies to my current project
-name_zh: "REStud 经济研究评论期刊匹配"
-description_zh: "判断经济学稿件是否够得上《经济研究评论》（REStud）这一经济学前五刊的门槛：看重理论或前沿方法上的原创性与技术严谨性，并提示投稿与直接拒稿要点。"
+name_zh: "《The Review of Economic Studies》期刊匹配"
+description_zh: "判断经济学稿件是否够得上《The Review of Economic Studies》（REStud）这一经济学前五刊的门槛：看重理论或前沿方法上的原创性与技术严谨性，并提示投稿与直接拒稿要点。"
 examples_zh:
   - "这篇理论文章有没有希望投 REStud？"
   - "帮我按 Review of Economic Studies 的标准评估稿件的原创性和严谨性"

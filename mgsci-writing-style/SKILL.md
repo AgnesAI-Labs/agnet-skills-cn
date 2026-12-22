@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mgsci writing style for this task
   - Help me apply mgsci writing style to my current project
-name_zh: "INFORMS 管理科学写作风格"
+name_zh: "《Management Science》写作风格"
 description_zh: "打磨 Management Science 稿件行文，要求结论前置、符号精简、面向跨学系读者，遵循作者-年份引用体例并呼应期刊偏好短小聚焦论文的风格；只润色语言，不框定贡献或做图。"
 examples_zh:
   - "我的 Management Science 论文符号太密、结论埋在第三页，帮我改"

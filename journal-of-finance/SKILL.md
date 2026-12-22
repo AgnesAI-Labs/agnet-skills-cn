@@ -14,7 +14,7 @@ tags:
 examples:
   - Use journal of finance for this task
   - Help me apply journal of finance to my current project
-name_zh: "JF 金融学期刊匹配"
+name_zh: "《The Journal of Finance》期刊匹配"
 description_zh: "评估金融学稿件是否够格投美国金融学会会刊 Journal of Finance（JF），覆盖资产定价、公司金融、银行与家庭金融，强调研究需对整个金融学界有广泛意义，并梳理该刊的框定策略与投稿前检查。"
 examples_zh:
   - "这篇公司金融论文够不够投 Journal of Finance 的分量？"

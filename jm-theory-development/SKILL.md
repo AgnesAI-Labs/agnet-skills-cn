@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jm theory development for this task
   - Help me apply jm theory development to my current project
-name_zh: "营销学杂志理论构建"
+name_zh: "《Journal of Marketing》理论构建"
 description_zh: "从真实营销现象出发为 JM 稿件建立概念逻辑：推导预测、容纳实证先行的研究路径，并说明机制为何发生，而不是硬套通用理论。"
 examples_zh:
   - "我有很强的实证结果但缺少解释，帮我按 JM 现象先行的方法补上理论逻辑"

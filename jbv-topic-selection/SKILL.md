@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jbv topic selection for this task
   - Help me apply jbv topic selection to my current project
-name_zh: "企业创业杂志选题定位"
+name_zh: "《Journal of Business Venturing》选题定位"
 description_zh: "塑造或检验 Journal of Business Venturing 的研究问题：确认创业现象处于核心、选定跨学科视角，并在投入理论或数据之前判断选题是否契合。"
 examples_zh:
   - "合作者问我的数据算不算真正的创业研究，帮我按 JBV 的标准判断一下选题"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ceq abstract english for this task
   - Help me apply ceq abstract english to my current project
-name_zh: "经济学季刊英文摘要"
+name_zh: "《经济学(季刊)》英文摘要"
 description_zh: "为《经济学(季刊)》稿件打磨英文摘要与贡献陈述：按刊方要求把摘要控制在约 100 词内，让领域经济学家一眼看懂研究问题、识别方法和量化结论，并用具体论文对标贡献，适合识别与结果定稿后的打磨阶段。"
 examples_zh:
   - "帮我把《经济学(季刊)》的英文摘要压到 100 词内并重写贡献句"

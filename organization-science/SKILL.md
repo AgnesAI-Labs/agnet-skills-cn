@@ -14,8 +14,8 @@ tags:
 examples:
   - Use organization science for this task
   - Help me apply organization science to my current project
-name_zh: "组织科学期刊匹配"
-description_zh: "组织理论、组织行为或创新稿件投 INFORMS 的 Organization Science（《组织科学》）是否合适？该刊跨学科、方法论多元，以理论贡献为核心，接受形式建模、计算模拟、质性民族志、实验和大样本定量等研究；技能评估期刊契合度、贡献来源、证据门槛与初筛风险。"
+name_zh: "《Organization Science》期刊匹配"
+description_zh: "组织理论、组织行为或创新稿件投 INFORMS 的 Organization Science（《Organization Science》）是否合适？该刊跨学科、方法论多元，以理论贡献为核心，接受形式建模、计算模拟、质性民族志、实验和大样本定量等研究；技能评估期刊契合度、贡献来源、证据门槛与初筛风险。"
 examples_zh:
   - "我的组织创新研究适合投 Organization Science 还是 ASQ 或 AMJ？"
   - "按 Organization Science 的标准评估这篇质性研究的理论贡献够不够"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpam submission for this task
   - Help me apply jpam submission to my current project
-name_zh: "JPAM 投稿检查"
+name_zh: "《Journal of Policy Analysis and Management》投稿检查"
 description_zh: "通过 Wiley Research Exchange 提交 JPAM 稿件前的最终检查：文章类型选择、匿名化处理、APPAM 会员或投稿费要求、摘要格式、ORCID、数据可用性声明和各项声明，只做核查不改内容。"
 examples_zh:
   - "明天要交 JPAM，帮我最后检查匿名化和 APPAM 会员要求"

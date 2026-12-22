@@ -15,7 +15,7 @@ tags:
 examples:
   - Use er literature review for this task
   - Help me apply er literature review to my current project
-name_zh: "经济研究文献综述"
+name_zh: "《经济研究》文献综述"
 description_zh: "撰写或修改《经济研究》论文的文献综述：采用理论文献—实证文献—本文位置的三层结构，控制中英文引用配比（中文 30%–50%、理论文献不低于 20%、近五年不少于 40%），补齐理论经典并写出对话式评述而非罗列。"
 examples_zh:
   - "我的综述全是英文实证文献，缺理论经典，帮我按《经济研究》的三层结构重写"

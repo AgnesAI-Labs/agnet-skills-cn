@@ -13,7 +13,7 @@ tags:
 examples:
   - Use mind for this task
   - Help me apply mind to my current project
-name_zh: "心灵期刊匹配"
+name_zh: "《Mind》期刊匹配"
 description_zh: "判断分析哲学稿件是否适合投 Mind 这家英国传统、质量至上的综合哲学期刊：核对论文是否有原创而严密的论证、是否正面回应对手最强立场、是否掌握 critical notices 等体裁与双盲规范，并给出官方投稿复核点和直接拒稿风险。"
 examples_zh:
   - "我这篇分析哲学论文投 Mind 还是投更专门的期刊？帮我看看契合度"

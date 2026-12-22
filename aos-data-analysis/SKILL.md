@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aos data analysis for this task
   - Help me apply aos data analysis to my current project
-name_zh: "会计组织与社会数据分析"
+name_zh: "《Accounting, Organizations and Society》数据分析"
 description_zh: "分析 AOS 稿件的研究材料：编码与阐释定性田野资料、估计实验和问卷模型，或做承载理论的档案分析，并为每种传统留下可追溯的审计轨迹。"
 examples_zh:
   - "我把访谈和档案材料编好码了，帮我按 AOS 的定性标准整理成有审计轨迹的发现"

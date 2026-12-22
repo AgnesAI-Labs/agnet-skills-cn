@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhe referee strategy for this task
   - Help me apply jhe referee strategy to my current project
-name_zh: "JHE 健康经济学杂志审稿人策略"
-description_zh: "在投稿前以健康经济学审稿人的视角给《健康经济学杂志》（JHE）稿件做预演：预判样本选择、同期政策、过度宣称等攻击点，并决定哪些放正文、哪些放附录来提前化解。"
+name_zh: "《Journal of Health Economics》审稿人策略"
+description_zh: "在投稿前以健康经济学审稿人的视角给《Journal of Health Economics》（JHE）稿件做预演：预判样本选择、同期政策、过度宣称等攻击点，并决定哪些放正文、哪些放附录来提前化解。"
 examples_zh:
   - "投稿前帮我找找 JHE 审稿人会抓住的选择偏误和同期政策问题"
   - "哪些检验应该放进正文提前堵住审稿人的嘴，哪些放附录？"

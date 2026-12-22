@@ -17,7 +17,7 @@ tags:
 examples:
   - Use ieee journal on selected areas in communications for this task
   - Help me apply ieee journal on selected areas in communications to my current project
-name_zh: "IEEE JSAC 期刊匹配"
+name_zh: "《IEEE Journal on Selected Areas in Communications》期刊匹配"
 description_zh: "判断通信与网络论文是否适合投 IEEE 通信选定领域期刊（JSAC），核心是按当前征稿专题匹配具体专刊、评估影响力和时效性门槛，并核查期刊写作风格与直接拒稿条件。"
 examples_zh:
   - "我这篇 6G 网络切片论文适合投 JSAC 当前哪个专刊？"

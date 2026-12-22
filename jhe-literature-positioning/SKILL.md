@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhe literature positioning for this task
   - Help me apply jhe literature positioning to my current project
-name_zh: "JHE 健康经济学杂志文献定位"
-description_zh: "把《健康经济学杂志》（JHE）稿件相对健康经济学前沿的边际贡献说清楚：对准正确的健康经济文献脉络，与经典发现对话，并用一句话讲清本文相对已有结果新增了什么。"
+name_zh: "《Journal of Health Economics》文献定位"
+description_zh: "把《Journal of Health Economics》（JHE）稿件相对健康经济学前沿的边际贡献说清楚：对准正确的健康经济文献脉络，与经典发现对话，并用一句话讲清本文相对已有结果新增了什么。"
 examples_zh:
   - "审稿人说看不出这篇相对已有健康经济学结果有什么新增，帮我重写文献定位"
   - "帮我检查稿子是否漏掉了必须对话的健康经济学经典文献"

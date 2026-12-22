@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mw topic selection for this task
   - Help me apply mw topic selection to my current project
-name_zh: "管理世界选题定位"
+name_zh: "《管理世界》选题定位"
 description_zh: "选题阶段评估稿件能否冲《管理世界》：检查中国情境嵌入、可枚举的边际贡献和政策落点三个硬约束，给出边际贡献四句式模板与中西期刊匹配判断，适合选题未定或犹豫投哪本刊时用。"
 examples_zh:
   - "我这个选题能冲《管理世界》吗？帮我做中国情境契合度自检"

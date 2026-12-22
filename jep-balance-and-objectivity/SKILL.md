@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jep balance and objectivity for this task
   - Help me apply jep balance and objectivity to my current project
-name_zh: "经济展望杂志平衡与客观"
-description_zh: "确保《经济展望杂志》文章公平呈现学术争议和政策争论的各方观点，以证据而非作者偏好权衡，坦诚说明不确定与未知之处，避免写成倡导文或评论。"
+name_zh: "《Journal of Economic Perspectives》平衡与客观"
+description_zh: "确保《Journal of Economic Perspectives》文章公平呈现学术争议和政策争论的各方观点，以证据而非作者偏好权衡，坦诚说明不确定与未知之处，避免写成倡导文或评论。"
 examples_zh:
   - "我的 JEP 文章倾向性太强，帮我补充反方最强论证并平衡语气"
   - "帮我把这段写得像政策倡导，改成客观综述并交代不确定性"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use hrm methods for this task
   - Help me apply hrm methods to my current project
-name_zh: "人力资源管理研究设计"
+name_zh: "《Human Resource Management》研究设计"
 description_zh: "为 Human Resource Management 稿件设计研究方案：把多层结构、多来源多时点时序、构念效度和共同方法偏差防御匹配到理论主张上，适用于审稿人质疑设计无法检验假设或内生的情形；不做估计分析。"
 examples_zh:
   - "我的 HRM 研究预测变量和结果都是同一时点自评，帮我设计多时点数据收集方案"

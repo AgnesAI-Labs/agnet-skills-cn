@@ -15,7 +15,7 @@ tags:
 examples:
   - Use advanced energy materials for this task
   - Help me apply advanced energy materials to my current project
-name_zh: "先进能源材料期刊匹配"
+name_zh: "《Advanced Energy Materials》期刊匹配"
 description_zh: "判断能源材料稿件是否适合 Wiley 的 Advanced Energy Materials：覆盖电池、超级电容器、光伏、燃料电池、电催化、热电与氢能，要求材料本身的真实进展带来可对标的器件性能并有机理理解，并给出投稿复核与桌拒判断。"
 examples_zh:
   - "这篇固态电解质论文投 Advanced Energy Materials 匹配吗？"

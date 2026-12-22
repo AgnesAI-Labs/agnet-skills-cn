@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arecon proposal framing for this task
   - Help me apply arecon proposal framing to my current project
-name_zh: "经济学年度评论选题邀约"
-description_zh: "把综述选题推到《经济学年度评论》编辑委员会面前或细化已收到的约稿：解释该刊的约稿制（不接受自由投稿）、如何建议选题以及委员会认可的提案应包含什么，提高获得约稿的机会。"
+name_zh: "《Annual Review of Economics》选题邀约"
+description_zh: "把综述选题推到《Annual Review of Economics》编辑委员会面前或细化已收到的约稿：解释该刊的约稿制（不接受自由投稿）、如何建议选题以及委员会认可的提案应包含什么，提高获得约稿的机会。"
 examples_zh:
   - "我想向经济学年度评论建议一个综述选题，提案里应该写哪些内容？"
   - "收到 Annual Review of Economics 的约稿邀请，怎么在开始读文献前把角度和范围锁定？"

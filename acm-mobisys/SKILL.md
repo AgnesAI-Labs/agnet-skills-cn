@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acm mobisys for this task
   - Help me apply acm mobisys to my current project
-name_zh: "ACM MobiSys 移动系统会议匹配"
+name_zh: "ACM MobiSys 会议匹配"
 description_zh: "移动与嵌入式系统、感知、可穿戴、边缘计算及移动应用方向的 ACM MobiSys 投稿判断：强调制品和测量能经受真实设备约束，并给出贡献定位、证据门槛、投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇手机端低功耗推理系统论文适不适合投 MobiSys？"

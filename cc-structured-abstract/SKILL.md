@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cc structured abstract for this task
   - Help me apply cc structured abstract to my current project
-name_zh: "《癌细胞》摘要与亮点"
+name_zh: "《Cancer Cell》摘要与亮点"
 description_zh: "撰写 Cancer Cell 的前置短文本，包括 Summary 摘要、eTOC 简介、Highlights 要点和图形摘要，在准确与影响力之间打磨这些短文，不负责结果或统计。"
 examples_zh:
   - "帮我写 Cell Press 要求的 Cancer Cell Summary 和 Highlights"

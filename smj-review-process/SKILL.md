@@ -15,7 +15,7 @@ tags:
 examples:
   - Use smj review process for this task
   - Help me apply smj review process to my current project
-name_zh: "SMJ 审稿流程"
+name_zh: "《Strategic Management Journal》审稿流程"
 description_zh: "解释 SMJ 投稿后经由 Wiley Research Exchange 的评审与决策流程，帮助解读决定信、权衡相互冲突的审稿意见，并规划修订策略或是否值得再投；具体回复信由 smj-rebuttal 处理。"
 examples_zh:
   - "SMJ 的决定信里编辑这段话是什么意思，帮我解读下一步该怎么走"

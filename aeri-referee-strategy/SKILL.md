@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aeri referee strategy for this task
   - Help me apply aeri referee strategy to my current project
-name_zh: "AER Insights 审稿人策略"
-description_zh: "解释《美国经济评论：洞察》（AER: Insights）快速、决断的评审模式：首轮即给有条件录用或拒稿、没有传统 R&R，帮助作者在投稿前预判一两句话就能击倒短稿的反对意见，并校准是否值得一投。"
+name_zh: "《American Economic Review: Insights》审稿人策略"
+description_zh: "解释《American Economic Review: Insights》（AER: Insights）快速、决断的评审模式：首轮即给有条件录用或拒稿、没有传统 R&R，帮助作者在投稿前预判一两句话就能击倒短稿的反对意见，并校准是否值得一投。"
 examples_zh:
   - "AER Insights 没有 R&R，帮我评估这篇短文能不能扛住一轮定生死"
   - "帮我预演审稿人最可能用来否掉 AER Insights 短稿的两个理由"

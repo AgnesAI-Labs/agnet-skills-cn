@@ -16,7 +16,7 @@ tags:
 examples:
   - Use american journal of obstetrics and gynecology for this task
   - Help me apply american journal of obstetrics and gynecology to my current project
-name_zh: "美国妇产科杂志匹配"
+name_zh: "《American Journal of Obstetrics and Gynecology》匹配"
 description_zh: "面向 American Journal of Obstetrics and Gynecology（AJOG，灰刊），衡量妇产科临床研究是否合适；覆盖母胎医学、生殖与妇科研究，考察临床证据与妊娠伦理门槛、报告指南、注册要求及 AJOG 体例。"
 examples_zh:
   - "我的子痫前期队列研究够不够 AJOG 的级别，帮我做投稿匹配评估"

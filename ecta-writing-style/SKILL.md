@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecta writing style for this task
   - Help me apply ecta writing style to my current project
-name_zh: "计量经济学写作风格"
+name_zh: "《Econometrica》写作风格"
 description_zh: "对 Econometrica 稿件做后期行文打磨：收紧为简洁、正式、定理编号的期刊风格，规范数学符号与记号，调整引言使其尽快给出结果，但不改动证明本身。"
 examples_zh:
   - "帮我把这篇 Econometrica 论文的引言压缩，别铺垫好几页才出第一个结果"

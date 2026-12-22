@@ -14,8 +14,8 @@ tags:
 examples:
   - Use arecon submission for this task
   - Help me apply arecon submission to my current project
-name_zh: "经济学年度评论交付检查"
-description_zh: "通过 Annual Reviews 制作系统交付《经济学年度评论》约稿综述前的最终检查：披露声明、参考文献与格式合规、图件授权，以及综述中元分析的透明性与可复现性材料。"
+name_zh: "《Annual Review of Economics》交付检查"
+description_zh: "通过 Annual Reviews 制作系统交付《Annual Review of Economics》约稿综述前的最终检查：披露声明、参考文献与格式合规、图件授权，以及综述中元分析的透明性与可复现性材料。"
 examples_zh:
   - "经济学年度评论的综述快交付了，帮我核对 Annual Reviews 要求的声明、格式和图件权限"
   - "我的经济学年度评论里包含一个元分析，交付前要补哪些透明性材料？"

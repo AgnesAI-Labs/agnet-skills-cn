@@ -13,7 +13,7 @@ tags:
 examples:
   - Use science for this task
   - Help me apply science to my current project
-name_zh: "《科学》选题定位"
+name_zh: "《Science》选题定位"
 description_zh: "针对 AAAS 旗舰期刊 Science 的多学科投稿定位，评估研究成果是否构成跨领域的重要概念推进，并提供框架凝练、体例要求与编辑初筛阶段的直接拒稿风险判断。"
 examples_zh:
   - "这篇跨学科的气候政策研究投 Science 有没有机会？"

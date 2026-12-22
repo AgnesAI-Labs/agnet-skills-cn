@@ -14,7 +14,7 @@ tags:
 examples:
   - Use environmental pollution for this task
   - Help me apply environmental pollution to my current project
-name_zh: "环境污染期刊匹配"
+name_zh: "《Environmental Pollution》期刊匹配"
 description_zh: "判断污染物影响稿件是否适合 Elsevier 的 Environmental Pollution：覆盖新污染物、微塑料、重金属和持久性有机物的来源、归趋、迁移及生态与健康影响，要求除检测之外的定量影响证据与严格对照，否则易被桌拒。"
 examples_zh:
   - "我这篇只做了水体中污染物检出和浓度调查，Environmental Pollution 会收吗？"

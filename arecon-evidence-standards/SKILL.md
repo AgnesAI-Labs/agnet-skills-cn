@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arecon evidence standards for this task
   - Help me apply arecon evidence standards to my current project
-name_zh: "经济学年度评论证据评估与平衡"
-description_zh: "评估《经济学年度评论》综述所综合的原始研究是否可信，并校准综述的全面性、平衡性和对不同学术立场的公平对待，例如识别过时的 TWFE 双重差分研究、避免偏向作者自己的成果。"
+name_zh: "《Annual Review of Economics》证据评估与平衡"
+description_zh: "评估《Annual Review of Economics》综述所综合的原始研究是否可信，并校准综述的全面性、平衡性和对不同学术立场的公平对待，例如识别过时的 TWFE 双重差分研究、避免偏向作者自己的成果。"
 examples_zh:
   - "我的经济学年度评论里引用的几篇 DID 研究用的是老式 TWFE，该怎么在综述里评价可信度？"
   - "这个领域有对立学派，帮我检查综述是不是偏向了某一派或我自己的工作"

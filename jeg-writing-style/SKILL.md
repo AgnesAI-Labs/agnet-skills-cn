@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jeg writing style for this task
   - Help me apply jeg writing style to my current project
-name_zh: "经济增长杂志写作风格"
-description_zh: "打磨《经济增长杂志》稿件的摘要、引言、模型陈述与结果量级解读，按 APA 作者—年份格式列参考文献，整理关键词、JEL 代码和 Springer 声明，并把估计翻译成增长经济学含义。"
+name_zh: "《Journal of Economic Growth》写作风格"
+description_zh: "打磨《Journal of Economic Growth》稿件的摘要、引言、模型陈述与结果量级解读，按 APA 作者—年份格式列参考文献，整理关键词、JEL 代码和 Springer 声明，并把估计翻译成增长经济学含义。"
 examples_zh:
   - "我的 JEG 摘要开头就写「我们构建一个模型」，帮我改成问题机制先行"
   - "帮我把实证结果段落翻译成增长经济学含义并检查 APA 引用格式"

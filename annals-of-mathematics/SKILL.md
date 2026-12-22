@@ -14,7 +14,7 @@ tags:
 examples:
   - Use annals of mathematics for this task
   - Help me apply annals of mathematics to my current project
-name_zh: "数学年刊匹配"
+name_zh: "《Annals of Mathematics》匹配"
 description_zh: "衡量纯数学稿件是否适合投普林斯顿大学与高等研究院合办的 Annals of Mathematics，该刊只发意义和深度格外突出的定理；技能涵盖期刊匹配、框架、证明标准、体例及桌拒判断。"
 examples_zh:
   - "我这个偏微分方程的结果够不够 Annals of Mathematics 的级别"

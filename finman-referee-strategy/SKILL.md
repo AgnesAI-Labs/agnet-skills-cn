@@ -15,7 +15,7 @@ tags:
 examples:
   - Use finman referee strategy for this task
   - Help me apply finman referee strategy to my current project
-name_zh: "财务管理审稿人策略"
+name_zh: "《Financial Management》审稿人策略"
 description_zh: "投稿前从应用金融审稿人视角对 Financial Management 稿件做红队预演，预判关于增量贡献、专而窄、严谨但无趣及识别弱点等质疑，并据此调整正文与投稿信以主动化解。"
 examples_zh:
   - "投 Financial Management 前帮我模拟审稿人可能挑的毛病"

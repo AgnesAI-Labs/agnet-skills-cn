@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama statistics for this task
   - Help me apply jama statistics to my current project
-name_zh: "JAMA 统计审查"
+name_zh: "《JAMA》统计审查"
 description_zh: "为通过 JAMA 专门统计审稿做准备或自查分析与报告，强制要求报告效应量及 95% 置信区间、多重比较控制和预注册一致性；不负责选择研究设计或写文字。"
 examples_zh:
   - "我的 JAMA 稿件只报了 p 值，帮我补上效应量和 95% 置信区间"

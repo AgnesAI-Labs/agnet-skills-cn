@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joe literature positioning for this task
   - Help me apply joe literature positioning to my current project
-name_zh: "计量经济学杂志（JoE）文献定位"
-description_zh: "当《计量经济学杂志》（JoE）稿件相对计量经济学文献的贡献模糊或被低估时，把论文精准对照最接近的估计量、检验和渐近结果，让审稿人一眼看出方法学增量，适合被问「与已有方法有何不同」却答不上来的情形。"
+name_zh: "《Journal of Econometrics》文献定位"
+description_zh: "当《Journal of Econometrics》（JoE）稿件相对计量经济学文献的贡献模糊或被低估时，把论文精准对照最接近的估计量、检验和渐近结果，让审稿人一眼看出方法学增量，适合被问「与已有方法有何不同」却答不上来的情形。"
 examples_zh:
   - "审稿人问我的估计量和已有方法有什么区别，帮我给这篇 JoE 论文写清文献定位"
   - "我的相关工作只是罗列文献，帮我对照最接近的估计量和检验讲清方法学增量"

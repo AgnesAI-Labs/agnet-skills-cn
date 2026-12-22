@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mind citation and style for this task
   - Help me apply mind citation and style to my current project
-name_zh: "心灵引用与格式规范"
+name_zh: "《Mind》引用与格式规范"
 description_zh: "按 Mind 的期刊体例整理参考文献与稿件格式，使用官方 MIND Stylesheet 而非通用 Chicago 或 APA 格式，并满足评审稿的行号等排版要求；只处理引用与格式机制，不改写论证。"
 examples_zh:
   - "帮我按 Mind 的 Stylesheet 统一参考文献并加行号"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use advances in mathematics for this task
   - Help me apply advances in mathematics to my current project
-name_zh: "数学进展期刊匹配"
+name_zh: "《Advances in Mathematics》期刊匹配"
 description_zh: "判断纯数学稿件是否适合 Elsevier 的 Advances in Mathematics：这是一本覆盖代数、几何、拓扑、数论、分析与组合等各分支的综合性期刊，接受优秀且对较广读者有意义的研究，门槛略低于最顶级综合刊但强调清晰与完全严谨。"
 examples_zh:
   - "这篇代数几何论文投 Advances in Mathematics 合适吗？"

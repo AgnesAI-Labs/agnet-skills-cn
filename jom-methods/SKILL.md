@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jom methods for this task
   - Help me apply jom methods to my current project
-name_zh: "运营管理杂志研究设计"
-description_zh: "为《运营管理杂志》（JOM）实证研究选择并论证研究设计：在问卷、档案/二手数据、实地、案例、实验和干预研究之间匹配运营问题，提前通过实证研究方法部的方法审查，保持设计基于观察而非解析推导。"
+name_zh: "《Journal of Operations Management》研究设计"
+description_zh: "为《Journal of Operations Management》（JOM）实证研究选择并论证研究设计：在问卷、档案/二手数据、实地、案例、实验和干预研究之间匹配运营问题，提前通过实证研究方法部的方法审查，保持设计基于观察而非解析推导。"
 examples_zh:
   - "我的 JOM 研究该做实验室行为实验还是档案面板，帮我比较并论证研究设计"
   - "帮我把这篇运营管理论文的研究设计写得更贴近实证规范，准备应对 JOM 方法审查"

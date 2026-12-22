@@ -15,8 +15,8 @@ tags:
 examples:
   - Use restud theory model for this task
   - Help me apply restud theory model to my current project
-name_zh: "REStud 经济研究评论理论模型"
-description_zh: "为《经济研究评论》（REStud）稿件构建、打磨或压力测试理论模型，无论纯理论论文还是带模型的实证论文都适用：突出模型的经济含义，并把冗长证明整理到在线附录。只处理模型，不跑实证。"
+name_zh: "《The Review of Economic Studies》理论模型"
+description_zh: "为《The Review of Economic Studies》（REStud）稿件构建、打磨或压力测试理论模型，无论纯理论论文还是带模型的实证论文都适用：突出模型的经济含义，并把冗长证明整理到在线附录。只处理模型，不跑实证。"
 examples_zh:
   - "这篇 REStud 纯理论论文的命题证明太长，帮我把证明移到在线附录并突出经济含义"
   - "我的实证论文带模型但假设没写清，帮我补全模型和证明结构"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cc submission for this task
   - Help me apply cc submission to my current project
-name_zh: "《癌细胞》投稿检查"
+name_zh: "《Cancer Cell》投稿检查"
 description_zh: "Cancer Cell（Cell Press）投稿前的最后把关，核查文件完整性、STAR Methods 与 Key Resources Table、数据存档登录号、统计报告、伦理声明、图像完整性和投稿系统流程。"
 examples_zh:
   - "点击提交 Cancer Cell 前，帮我按清单检查所有文件、KRT 和声明"

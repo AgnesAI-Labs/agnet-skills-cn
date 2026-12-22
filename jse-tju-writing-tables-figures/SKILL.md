@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jse tju writing tables figures for this task
   - Help me apply jse tju writing tables figures to my current project
-name_zh: "系统工程学报写作与图表"
+name_zh: "《系统工程学报》写作与图表"
 description_zh: "按《系统工程学报》体例整理题名、中英文摘要与关键词、公式符号、图表、参考文献、基金与作者信息、附录和证明，并区分官网现行要求与写作建议。"
 examples_zh:
   - "帮我把《系统工程学报》稿件的中英文摘要、关键词和公式体例统一"

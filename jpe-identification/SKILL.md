@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpe identification for this task
   - Help me apply jpe identification to my current project
-name_zh: "JPE 因果识别"
+name_zh: "《Journal of Political Economy》因果识别"
 description_zh: "当实证识别成为 JPE 政治经济学杂志稿件的瓶颈时，压力测试准实验设计（双重差分、工具变量、断点回归、事件研究）或结构估计，并检查结果的经济学解释是否站得住。"
 examples_zh:
   - "审稿人质疑我的 JPE 稿子的交错双重差分有异质性偏误，帮我重新论证识别"

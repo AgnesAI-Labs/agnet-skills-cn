@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aes reproducibility for this task
   - Help me apply aes reproducibility to my current project
-name_zh: "电子学报可复现性"
+name_zh: "《电子学报》可复现性"
 description_zh: "在《电子学报》稿件中建立可复现性证据：完整记录实验环境与工具链版本、随机种子和多次运行、数据与预处理、算法伪代码和超参数，并组织到正文或附录，以抵御实验难以重复的质疑。"
 examples_zh:
   - "帮我把 MATLAB 仿真和 FPGA 实验的环境、种子和超参数整理成《电子学报》可复现说明"

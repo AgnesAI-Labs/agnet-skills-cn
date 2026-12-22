@@ -14,7 +14,7 @@ tags:
 examples:
   - Use asr writing style for this task
   - Help me apply asr writing style to my current project
-name_zh: "美国社会学评论写作规范"
+name_zh: "《American Sociological Review》写作规范"
 description_zh: "润色 American Sociological Review 稿件，使全文面向整个社会学可读、遵循 ASA 格式指南，并控制在正文加参考文献与脚注 1.5 万字、摘要 200 词以内的限制。"
 examples_zh:
   - "我的 ASR 论文超字数了，帮我在不丢论证的前提下压缩到 15000 词"

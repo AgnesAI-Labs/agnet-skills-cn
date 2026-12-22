@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jwe identification for this task
   - Help me apply jwe identification to my current project
-name_zh: "世界经济识别策略"
+name_zh: "《世界经济》识别策略"
 description_zh: "当识别策略成为《世界经济》稿件瓶颈时，打磨以外部或制度性冲击为准实验的设计：关税、贸易协定、汇改、外资负面清单等，以及 shift-share 或 Bartik 和引力模型，并按现代推断批评检验外生性与推断。"
 examples_zh:
   - "我的《世界经济》稿子用了 shift-share，审稿人追问份额外生性，帮我补论证和稳健标准误"

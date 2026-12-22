@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpam data analysis for this task
   - Help me apply jpam data analysis to my current project
-name_zh: "JPAM 数据分析"
+name_zh: "《Journal of Policy Analysis and Management》数据分析"
 description_zh: "用于运行和报告 JPAM 稿件的估计结果：除因果估计外，还要完成该刊看重的成本收益与分配影响分析，涵盖稳健性、异质性和不确定性表达，指导分析规范而不替代识别设计。"
 examples_zh:
   - "帮我把 JPAM 稿件的成本收益和分配分析补进估计结果"

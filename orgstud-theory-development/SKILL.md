@@ -15,8 +15,8 @@ tags:
 examples:
   - Use orgstud theory development for this task
   - Help me apply orgstud theory development to my current project
-name_zh: "组织研究理论构建"
-description_zh: "为《组织研究》（OS）稿件搭建理论引擎：界定贡献所依托的机制、过程模型或概念推进，把现象整理成同行能识别的理论贡献，而不是罗列主题或画方框箭头。不负责选方法或跑分析。"
+name_zh: "《Organization Studies》理论构建"
+description_zh: "为《Organization Studies》（OS）稿件搭建理论引擎：界定贡献所依托的机制、过程模型或概念推进，把现象整理成同行能识别的理论贡献，而不是罗列主题或画方框箭头。不负责选方法或跑分析。"
 examples_zh:
   - "审稿人说我的 Organization Studies 论文理论太薄，帮我构建一个有生成机制的过程模型"
   - "我的现象很有意思但没有理论框架，帮我把贡献整理成新构念还是边界条件"

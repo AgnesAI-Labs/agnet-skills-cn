@@ -15,7 +15,7 @@ tags:
 examples:
   - Use china industrial economics for this task
   - Help me apply china industrial economics to my current project
-name_zh: "中国工业经济期刊定位"
+name_zh: "《中国工业经济》期刊定位"
 description_zh: "判断稿件是否适合《中国工业经济》：这家覆盖产业组织、企业行为与区域创新数字经济的顶刊以规范实证著称，要求干净的中国政策准实验、做满的稳健性、机制与异质性以及可落地的产业政策含义，并提供投稿复核与桌拒判据。"
 examples_zh:
   - "我的产业政策实证稿够不够《中国工业经济》的实证工程化标准？"

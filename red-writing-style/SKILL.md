@@ -14,8 +14,8 @@ tags:
 examples:
   - Use red writing style for this task
   - Help me apply red writing style to my current project
-name_zh: "RED 经济动态评论写作规范"
-description_zh: "按《经济动态评论》（RED）的体例规范准备稿件：摘要独立且不超 250 词、采用 Harvard 作者—年份引用、1 至 6 个关键词、用 Elsevier 的 elsarticle 类排版并遵循“your paper your way”，同时处理生成式 AI 使用声明。只统一写作与格式，不虚构结果。"
+name_zh: "《Review of Economic Dynamics》写作规范"
+description_zh: "按《Review of Economic Dynamics》（RED）的体例规范准备稿件：摘要独立且不超 250 词、采用 Harvard 作者—年份引用、1 至 6 个关键词、用 Elsevier 的 elsarticle 类排版并遵循“your paper your way”，同时处理生成式 AI 使用声明。只统一写作与格式，不虚构结果。"
 examples_zh:
   - "帮我把 RED 摘要压到 250 词以内，并按 Harvard 体例整理参考文献"
   - "RED 初稿的 LaTeX 排版和 AI 声明怎么准备？帮我按体例检查一遍"

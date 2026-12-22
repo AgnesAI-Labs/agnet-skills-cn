@@ -14,8 +14,8 @@ tags:
 examples:
   - Use ors methods for this task
   - Help me apply ors methods to my current project
-name_zh: "运筹学证明方法"
-description_zh: "为《运筹学》（Operations Research）稿件选择证明技术、算法或仿真方案：根据要确立的结论匹配合适的工具，如对偶、动态规划、概率耦合、收敛率分析和仿真输出分析，堵住证明漏洞并建立速率保证。"
+name_zh: "《Operations Research》证明方法"
+description_zh: "为《Operations Research》稿件选择证明技术、算法或仿真方案：根据要确立的结论匹配合适的工具，如对偶、动态规划、概率耦合、收敛率分析和仿真输出分析，堵住证明漏洞并建立速率保证。"
 examples_zh:
   - "审稿人说定理 2 的证明有漏洞，帮我检查该用哪种证明技术补上"
   - "我需要给这个算法建立收敛率保证，帮我设计证明或仿真验证方案"

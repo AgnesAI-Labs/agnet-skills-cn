@@ -15,8 +15,8 @@ tags:
 examples:
   - Use psci data analysis for this task
   - Help me apply psci data analysis to my current project
-name_zh: "心理科学数据分析"
-description_zh: "按《心理科学》（Psychological Science）的可信度规范执行和报告分析：主要结果须给出效应量与置信区间，完整披露剔除、条件和测量处理，清晰区分验证性与探索性分析，并共享分析脚本与数据。技能指导分析报告的写法与自查，不编造结果。"
+name_zh: "《Psychological Science》数据分析"
+description_zh: "按《Psychological Science》的可信度规范执行和报告分析：主要结果须给出效应量与置信区间，完整披露剔除、条件和测量处理，清晰区分验证性与探索性分析，并共享分析脚本与数据。技能指导分析报告的写法与自查，不编造结果。"
 examples_zh:
   - "帮我把这篇 Psychological Science 论文的结果部分按效应量加置信区间规范重写"
   - "审稿人要我补齐剔除标准和验证性与探索性分析的区分，帮我把数据披露补全"

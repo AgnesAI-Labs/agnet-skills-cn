@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcr review process for this task
   - Help me apply jcr review process to my current project
-name_zh: "消费者研究杂志审稿流程"
+name_zh: "《Journal of Consumer Research》审稿流程"
 description_zh: "解释 Journal of Consumer Research 的评审与决定机制：双匿名评审、共同编辑—领域编辑—审稿人的结构、决定信的字面含义，以及来自不同学科的审稿人各自看重什么。"
 examples_zh:
   - "刚收到 JCR 的决定信，帮我读懂共同编辑和领域编辑各自的意思"

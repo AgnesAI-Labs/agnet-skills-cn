@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sci citation for this task
   - Help me apply sci citation to my current project
-name_zh: "《科学》参考文献格式"
+name_zh: "《Science》参考文献格式"
 description_zh: "把文献表转换为 Science（AAAS）的数字引用体例：正文按出现顺序用斜体括号数字标注，全文与补充材料共用一份连续编号列表，参考文献列全作者不省略为 et al.，并缩写刊名。"
 examples_zh:
   - "帮我把参考文献从 APA 改成 Science 的数字引用格式"

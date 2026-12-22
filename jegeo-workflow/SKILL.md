@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jegeo workflow for this task
   - Help me apply jegeo workflow to my current project
-name_zh: "经济地理学杂志项目流程"
-description_zh: "按《经济地理学杂志》从选题、识别、模型、稳健性、图表到投稿和回复的流程，判断当前阶段应调用哪个 jegeo 子技能，并围绕该刊经济学与地理学双社群定位做路由。"
+name_zh: "《Journal of Economic Geography》项目流程"
+description_zh: "按《Journal of Economic Geography》从选题、识别、模型、稳健性、图表到投稿和回复的流程，判断当前阶段应调用哪个 jegeo 子技能，并围绕该刊经济学与地理学双社群定位做路由。"
 examples_zh:
   - "我打算投 JEG，帮我排一下从选题到 rebuttal 用哪些子技能"
   - "JEG 稿件做到一半，不知道下一步该补稳健性还是重做地图"

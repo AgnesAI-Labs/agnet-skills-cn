@@ -14,7 +14,7 @@ tags:
 examples:
   - Use car writing style for this task
   - Help me apply car writing style to my current project
-name_zh: "当代会计研究写作规范"
+name_zh: "《Contemporary Accounting Research》写作规范"
 description_zh: "润色 Contemporary Accounting Research 稿件的行文，要求研究问题前置、会计术语规范、300 词以内摘要依次写明问题/预测/方法/发现/启示，并遵循 CAR 风格指南的脚注与作者-年份引用规范。"
 examples_zh:
   - "我的 CAR 摘要超过 300 词又缺要素，帮我重写"

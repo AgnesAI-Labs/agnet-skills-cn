@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmr theory development for this task
   - Help me apply jmr theory development to my current project
-name_zh: "营销研究杂志理论构建"
-description_zh: "搭建《营销研究杂志》（JMR）稿件的概念核心：为行为学路径推导带可检验过程机制的假设，或为结构/计量模型设定经济原语和行为假设，避免膨胀成偏管理导向的 Journal of Marketing 式叙事。"
+name_zh: "《Journal of Marketing Research》理论构建"
+description_zh: "搭建《Journal of Marketing Research》（JMR）稿件的概念核心：为行为学路径推导带可检验过程机制的假设，或为结构/计量模型设定经济原语和行为假设，避免膨胀成偏管理导向的 Journal of Marketing 式叙事。"
 examples_zh:
   - "帮我把这个消费者行为效应背后的心理机制写成 JMR 可检验的假设"
   - "这篇 JMR 结构模型缺明确的假设和识别逻辑，帮我补出理论部分"

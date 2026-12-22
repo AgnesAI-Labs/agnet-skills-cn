@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ectj submission for this task
   - Help me apply ectj submission to my current project
-name_zh: "计量经济学杂志（EctJ）投稿检查"
+name_zh: "《The Econometrics Journal》投稿检查"
 description_zh: "通过 Editorial Express 提交 The Econometrics Journal 前的最终检查：RES/OUP 模板合规、约 20 页印刷篇幅、150 词 summary、必须包含实证应用、证明不得只放线上附录、投稿费和复现政策披露。"
 examples_zh:
   - "明天要在 Editorial Express 提交 EctJ 了，帮我把模板、页数和 summary 字数全查一遍"

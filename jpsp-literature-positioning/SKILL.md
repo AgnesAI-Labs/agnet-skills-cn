@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpsp literature positioning for this task
   - Help me apply jpsp literature positioning to my current project
-name_zh: "人格与社会心理学杂志文献定位"
+name_zh: "《Journal of Personality and Social Psychology》文献定位"
 description_zh: "为 JPSP 稿件构建长篇引言与文献综述，对接目标栏目读者期待的文献脉络，讲清研究缺口与贡献；JPSP 的引言和综述篇幅长、承担理论铺垫任务。只做文献定位，不负责构建理论论证。"
 examples_zh:
   - "JPSP 审稿人说我的贡献是渐进的，帮我重写引言和文献综述，突出真正的缺口"

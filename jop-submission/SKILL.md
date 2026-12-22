@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jop submission for this task
   - Help me apply jop submission to my current project
-name_zh: "政治学杂志投稿检查"
-description_zh: "通过 Editorial Manager 向《政治学杂志》（JOP）提交前的最终预检：选文章类别、做双盲匿名、控制页数（研究论文 35 页、短文 10 页、双倍行距 12 号字）、在线附录 25 页上限，以及摘要关键词和 JOP 格式指南。"
+name_zh: "《The Journal of Politics》投稿检查"
+description_zh: "通过 Editorial Manager 向《The Journal of Politics》（JOP）提交前的最终预检：选文章类别、做双盲匿名、控制页数（研究论文 35 页、短文 10 页、双倍行距 12 号字）、在线附录 25 页上限，以及摘要关键词和 JOP 格式指南。"
 examples_zh:
   - "明天要提交 JOP，帮我把 Research Article 的页数、双盲和在线附录逐项检查一遍"
   - "帮我看这篇 JOP 短文是否超过 10 页，并检查摘要关键词和格式指南"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use eer tables figures for this task
   - Help me apply eer tables figures to my current project
-name_zh: "欧洲经济评论图表制作"
+name_zh: "《European Economic Review》图表制作"
 description_zh: "按 Elsevier 经济学规范为 European Economic Review 论文设计表格与图形：报告标准误和置信区间、保持图表自足可读、减少装饰性星号，突出效应大小，并为最终制作准备可编辑源文件；不跑估计也不写正文。"
 examples_zh:
   - "帮我重做这篇 EER 论文的主表，补上标准误并去掉密密麻麻的显著性星号"

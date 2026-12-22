@@ -14,7 +14,7 @@ tags:
 examples:
   - Use anmath methods for this task
   - Help me apply anmath methods to my current project
-name_zh: "数学年刊证明策略"
+name_zh: "《Annals of Mathematics》证明策略"
 description_zh: "梳理 Annals of Mathematics 稿件的证明策略与论证架构：整体证明计划、关键引理与命题、新颖技巧以及难点所在，帮助读者在陷入细节前看清路线；不逐行核对最终正确性。"
 examples_zh:
   - "我的证明基本完成但结构没写清楚，帮我拆分成引理并写清整体策略"

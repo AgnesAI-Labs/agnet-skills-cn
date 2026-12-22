@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcr contribution framing for this task
   - Help me apply jcr contribution framing to my current project
-name_zh: "消费者研究杂志贡献凝练"
+name_zh: "《Journal of Consumer Research》贡献凝练"
 description_zh: "撰写或打磨 Journal of Consumer Research 稿件的概念贡献，并起草投稿必需的 300 词 Consumer Relevance and Contribution Statement，把结果转化为关于消费的明确理论贡献。"
 examples_zh:
   - "帮我写这篇 JCR 稿件投稿要交的 300 词 Consumer Relevance and Contribution Statement"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell summary for this task
   - Help me apply cell summary to my current project
-name_zh: "《细胞》摘要写作"
+name_zh: "《Cell》摘要写作"
 description_zh: "撰写 Cell 的 Summary：一段不分小标题、不超过约 150 词的文字，讲清完整故事、机制和广泛意义，带上量化结果并让普通生命科学读者也能读懂，属于后期打磨。"
 examples_zh:
   - "帮我把 Cell 的 Summary 压到 150 词内并写清机制和意义"

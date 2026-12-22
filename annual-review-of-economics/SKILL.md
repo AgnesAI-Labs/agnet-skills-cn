@@ -15,7 +15,7 @@ tags:
 examples:
   - Use annual review of economics for this task
   - Help me apply annual review of economics to my current project
-name_zh: "经济学年评匹配"
+name_zh: "《Annual Review of Economics》匹配"
 description_zh: "综述类稿件该不该投 Annual Review of Economics？该刊发表邀稿性质的权威综述，为广泛专业读者综合经济学子领域现状，看重全面平衡的专家整合而非新实证结果。"
 examples_zh:
   - "我受邀写一篇行为经济学的领域综述，怎么符合 Annual Review of Economics 的定位"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmsc model building for this task
   - Help me apply jmsc model building to my current project
-name_zh: "管理科学学报模型构建"
+name_zh: "《管理科学学报》模型构建"
 description_zh: "建立《管理科学学报》稿件的正式模型：把决策变量、参数、约束、目标函数和假设全部写清，并逐条辩护每项假设与建模目标的关系，保证模型完整且可辩护。"
 examples_zh:
   - "我的模型里假设一大堆但说不清为什么需要，帮我整理成带辩护的分类假设"

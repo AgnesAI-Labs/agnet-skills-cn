@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eursr theory building for this task
   - Help me apply eursr theory building to my current project
-name_zh: "欧洲社会学评论理论构建"
+name_zh: "《European Sociological Review》理论构建"
 description_zh: "把 ESR 稿件的理论论证打磨成可迁移的机制与可检验假设，通常采用宏观—微观（制度到个体结果）框架，避免机制只绑定单一国家或单波数据。"
 examples_zh:
   - "我的模型结果不错但理论机制很薄，帮我建成宏观—微观论证"

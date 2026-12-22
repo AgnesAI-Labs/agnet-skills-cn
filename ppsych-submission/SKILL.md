@@ -14,8 +14,8 @@ tags:
 examples:
   - Use ppsych submission for this task
   - Help me apply ppsych submission to my current project
-name_zh: "心理科学展望投稿检查"
-description_zh: "在 ScholarOne 或 Manuscript Central 提交《心理科学展望》（PoPS）稿件前做最后预检：确认稿件类型与提案通道、摘要字数上限、APA 格式、开放科学数据存放、投稿信声明和推荐审稿人。只核验提交材料是否齐备，不撰写正文内容。"
+name_zh: "《Perspectives on Psychological Science》投稿检查"
+description_zh: "在 ScholarOne 或 Manuscript Central 提交《Perspectives on Psychological Science》（PoPS）稿件前做最后预检：确认稿件类型与提案通道、摘要字数上限、APA 格式、开放科学数据存放、投稿信声明和推荐审稿人。只核验提交材料是否齐备，不撰写正文内容。"
 examples_zh:
   - "明天就要在 ScholarOne 提交 PoPS 稿件了，帮我过一遍投稿前检查清单"
   - "帮我核对这篇 Perspectives on Psychological Science 稿件的摘要字数、APA 格式和开放科学存放要求"

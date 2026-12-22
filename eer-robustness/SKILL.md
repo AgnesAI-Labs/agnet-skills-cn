@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eer robustness for this task
   - Help me apply eer robustness to my current project
-name_zh: "欧洲经济评论稳健性检验"
+name_zh: "《European Economic Review》稳健性检验"
 description_zh: "为 European Economic Review 论文构建经得起审稿人检验的稳健性检验组合：围绕可能推翻结论的设定、样本、测量和推断变化做有针对性的压力测试并透明报告，而不是撒网式堆附录；不建立核心识别。"
 examples_zh:
   - "帮我给这篇 EER 论文设计一套有针对性的稳健性检验，回应审稿人对样本选择的质疑"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ectj rebuttal for this task
   - Help me apply ectj rebuttal to my current project
-name_zh: "计量经济学杂志（EctJ）审稿回复"
+name_zh: "《The Econometrics Journal》审稿回复"
 description_zh: "收到 The Econometrics Journal 决定信后规划修订并起草逐点回复信：优先回应假设与证明质疑，处理 Monte Carlo 和实证补充、20 页篇幅压缩、RES 重投时间窗及复现包条件。"
 examples_zh:
   - "刚收到 EctJ 的 R&R，帮我按审稿意见整理修订计划并写回复信"

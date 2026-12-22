@@ -16,8 +16,8 @@ tags:
 examples:
   - Use devpsych open science and transparency for this task
   - Help me apply devpsych open science and transparency to my current project
-name_zh: "发展心理学开放科学与透明"
-description_zh: "满足《发展心理学》的 TOP 开放科学要求：为数据和材料共享提供持久标识符、完成预注册和样本量论证、按 JARS 披露，并处理未成年人及脆弱群体的同意范围、保密与去标识风险，把不能共享的部分写成有依据的说明而非沉默。"
+name_zh: "《Developmental Psychology》开放科学与透明"
+description_zh: "满足《Developmental Psychology》的 TOP 开放科学要求：为数据和材料共享提供持久标识符、完成预注册和样本量论证、按 JARS 披露，并处理未成年人及脆弱群体的同意范围、保密与去标识风险，把不能共享的部分写成有依据的说明而非沉默。"
 examples_zh:
   - "我的被试都是未成年人，按 Developmental Psychology 的 TOP 要求该怎么写数据共享声明？"
   - "帮我准备 Developmental Psychology 投稿的数据和材料共享、预注册和 JARS 披露材料"

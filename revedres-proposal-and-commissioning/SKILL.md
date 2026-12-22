@@ -15,8 +15,8 @@ tags:
 examples:
   - Use revedres proposal and commissioning for this task
   - Help me apply revedres proposal and commissioning to my current project
-name_zh: "RER 教育研究评论方案与预注册"
-description_zh: "在检索前为《教育研究评论》（RER）系统综述或元分析锁定研究范围、纳入排除标准与先验方案，并指导完成 PROSPERO 或 OSF 预注册。"
+name_zh: "《Review of Educational Research》方案与预注册"
+description_zh: "在检索前为《Review of Educational Research》（RER）系统综述或元分析锁定研究范围、纳入排除标准与先验方案，并指导完成 PROSPERO 或 OSF 预注册。"
 examples_zh:
   - "帮我写 RER 综述的协议和纳入排除标准，并准备 PROSPERO 预注册"
   - "审稿人问纳入标准是不是看完结果才定的，帮我补一份先验方案"

@@ -17,7 +17,7 @@ tags:
 examples:
   - Use annual review of ecology evolution and systematics for this task
   - Help me apply annual review of ecology evolution and systematics to my current project
-name_zh: "生态学、进化与系统学年评匹配"
+name_zh: "《Annual Review of Ecology, Evolution, and Systematics》匹配"
 description_zh: "拟议的综合性综述是否适合只发邀稿综述的 Annual Review of Ecology, Evolution, and Systematics (AREES)？技能涵盖期刊匹配、框架、方法与证据门槛、体例及桌拒判断。"
 examples_zh:
   - "我想综述某个进化生态学方向，AREES 和普通期刊的综述栏目哪个合适"

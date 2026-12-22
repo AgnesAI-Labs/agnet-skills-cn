@@ -15,7 +15,7 @@ tags:
 examples:
   - Use npj computational materials for this task
   - Help me apply npj computational materials to my current project
-name_zh: "npj 计算材料期刊匹配"
+name_zh: "《npj Computational Materials》期刊匹配"
 description_zh: "计算或数据驱动的材料科学稿件投开放获取期刊 npj Computational Materials 是否合适？该刊关注带来可推广结论、预测能力或材料发现的计算，涵盖第一性原理、分子动力学、多尺度模拟、机器学习与高通量筛选；技能检查方法严谨性、可复现性、FAIR 数据实践和初筛风险。"
 examples_zh:
   - "这篇机器学习筛选材料的论文适不适合投 npj Computational Materials？"

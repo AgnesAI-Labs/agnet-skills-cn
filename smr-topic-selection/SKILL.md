@@ -15,7 +15,7 @@ tags:
 examples:
   - Use smr topic selection for this task
   - Help me apply smr topic selection to my current project
-name_zh: "SMR 选题定位"
+name_zh: "《Sociological Methods & Research》选题定位"
 description_zh: "筛查项目能否达到 SMR 门槛：必须是真正的方法论贡献（开发、评估或批判性检视某种方法），而非披着方法外衣的应用研究；先筛查范围契合度，不涉及性质推导或模拟设计。"
 examples_zh:
   - "我这篇更像方法应用，帮我判断能不能过 SMR 的选题门槛"

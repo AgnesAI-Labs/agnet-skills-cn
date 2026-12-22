@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aiche journal for this task
   - Help me apply aiche journal to my current project
-name_zh: "AIChE 期刊匹配"
-description_zh: "评估化学工程稿件是否适合投《AIChE 期刊》（AIChE Journal）：该刊看重可推广的基础化工科学，如传递现象、热力学、反应工程、分离、界面与胶体及过程系统工程，而非单一工艺的案例优化，并提示投稿前复核和退稿雷区。"
+name_zh: "《AIChE Journal》期刊匹配"
+description_zh: "评估化学工程稿件是否适合投《AIChE Journal》：该刊看重可推广的基础化工科学，如传递现象、热力学、反应工程、分离、界面与胶体及过程系统工程，而非单一工艺的案例优化，并提示投稿前复核和退稿雷区。"
 examples_zh:
   - "我的反应器优化案例研究适合投 AIChE Journal 吗？"
   - "这个只针对单一工艺的模拟论文为什么会被 AIChE Journal 视为偏应用而退稿？"

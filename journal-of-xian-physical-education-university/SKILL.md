@@ -17,7 +17,7 @@ tags:
 examples:
   - Use journal of xian physical education university for this task
   - Help me apply journal of xian physical education university to my current project
-name_zh: "西安体育学院学报期刊匹配"
+name_zh: "《西安体育学院学报》期刊匹配"
 description_zh: "判断体育学全谱稿件是否适合《西安体育学院学报》，涵盖训练竞技、运动人体科学、体育人文社会学和学校体育，要求学科本体真问题、规范设计与扎实证据，并说明综合学报的定位与体例要求。"
 examples_zh:
   - "这篇西北地区全民健身服务的稿子适合投《西安体育学院学报》吗？"

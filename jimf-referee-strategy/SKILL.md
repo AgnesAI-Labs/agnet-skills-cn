@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jimf referee strategy for this task
   - Help me apply jimf referee strategy to my current project
-name_zh: "国际货币与金融杂志审稿人策略"
+name_zh: "《Journal of International Money and Finance》审稿人策略"
 description_zh: "预判 JIMF 审稿人的常见发难点并提前修补：国际内容薄弱、只是全球金融危机、美国中心主义、识别不可信等，决定现在做哪些检验、留哪些到返修。"
 examples_zh:
   - "投 JIMF 之前帮我模拟审稿人，找出识别和稳健性上最可能被拒的漏洞"

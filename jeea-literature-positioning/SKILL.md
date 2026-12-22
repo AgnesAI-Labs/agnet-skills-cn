@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeea literature positioning for this task
   - Help me apply jeea literature positioning to my current project
-name_zh: "欧洲经济学会杂志文献定位"
-description_zh: "理清《欧洲经济学会杂志》稿件相对于学术前沿的边际贡献，明确点出最接近的两三篇文献，并用一句话说明本文新在哪里，避免贡献对非本领域编辑显得模糊或言过其实。"
+name_zh: "《Journal of the European Economic Association》文献定位"
+description_zh: "理清《Journal of the European Economic Association》稿件相对于学术前沿的边际贡献，明确点出最接近的两三篇文献，并用一句话说明本文新在哪里，避免贡献对非本领域编辑显得模糊或言过其实。"
 examples_zh:
   - "我的引言写了首次研究，但可能站不住脚，帮我按 JEEA 要求重做文献定位"
   - "帮我给 JEEA 稿件写贡献段，说清和最接近几篇论文的区别"

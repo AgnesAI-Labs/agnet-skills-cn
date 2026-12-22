@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jaar writing style for this task
   - Help me apply jaar writing style to my current project
-name_zh: "JAAR 写作风格"
+name_zh: "《Journal of the American Academy of Religion》写作风格"
 description_zh: "润色 JAAR 论文的行文，使其清晰、有分析性、性别中立，并让本领域之外的宗教学者也能顺畅阅读：让文字承载论证而非只做介绍，界定术语，遵守中性语言、连续逗号和外来词斜体等刊物惯例；参考文献格式另用引文技能。"
 examples_zh:
   - "帮我按 JAAR 的行文习惯润色这篇宗教学论文，让别的传统的学者也能读懂"

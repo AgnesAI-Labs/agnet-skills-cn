@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell citation for this task
   - Help me apply cell citation to my current project
-name_zh: "《细胞》参考文献格式"
+name_zh: "《Cell》参考文献格式"
 description_zh: "把参考文献转换成 Cell Press 的作者-年份体例：正文用 (Smith et al., 2021)，文后按第一作者字母排序并列出完整作者名单、期刊名拼全，注意它与 Science 按出现顺序编号的体例正好相反。"
 examples_zh:
   - "帮我把这篇 Cell 稿子的参考文献从编号制改成作者-年份制"

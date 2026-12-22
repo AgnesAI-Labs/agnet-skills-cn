@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aeja literature positioning for this task
   - Help me apply aeja literature positioning to my current project
-name_zh: "AEJ 应用经济学文献定位"
+name_zh: "《American Economic Journal: Applied Economics》文献定位"
 description_zh: "厘清 AEJ: Applied 稿件的边际贡献并精准定位到最接近的先行应用微观研究，区分贡献属于答案、设计、情境还是测量，避免只堆砌参考文献或让论文读起来像复制与边际扩展。"
 examples_zh:
   - "审稿人问我和那篇最接近的论文相比新在哪，帮我一句话说清边际贡献"

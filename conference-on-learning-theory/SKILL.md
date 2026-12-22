@@ -15,7 +15,7 @@ tags:
 examples:
   - Use conference on learning theory for this task
   - Help me apply conference on learning theory to my current project
-name_zh: "COLT 学习理论会议匹配"
+name_zh: "COLT 会议匹配"
 description_zh: "判断形式化学习理论、统计学习、在线学习、bandit、优化理论与下界论文是否适合投 Conference on Learning Theory（COLT），偏好定理优先、结果锋利或提出新证明技术的工作；涵盖会议契合、证据要求、投稿周期与桌拒风险。"
 examples_zh:
   - "我关于在线 bandit 新下界的论文适合投 COLT 吗？"

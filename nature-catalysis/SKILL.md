@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature catalysis for this task
   - Help me apply nature catalysis to my current project
-name_zh: "《自然·催化》期刊匹配"
+name_zh: "《Nature Catalysis》期刊匹配"
 description_zh: "催化领域稿件能否达到 Nature Catalysis 的标准：要求多相、均相、生物或电催化工作在机理认识或设计原则上取得突破、影响超出具体反应体系，并核查机理证据、性能对比与体例。"
 examples_zh:
   - "我这篇电催化剂研究只是性能提升，投 Nature Catalysis 会不会不够新？"

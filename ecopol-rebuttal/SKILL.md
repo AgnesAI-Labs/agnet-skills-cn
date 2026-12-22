@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecopol rebuttal for this task
   - Help me apply ecopol rebuttal to my current project
-name_zh: "经济政策审稿回复"
+name_zh: "《Economic Policy》审稿回复"
 description_zh: "回应 Economic Policy 讨论人意见和会议小组辩论，规划与评论一同发表的最终版修改：逐条决定哪些修改、哪些辩护，并理解 EP 回复会与讨论人评论并排公开的特殊流程。"
 examples_zh:
   - "我在 Economic Policy 会议上收到了两位讨论人的书面评论，帮我逐条规划最终版怎么改"

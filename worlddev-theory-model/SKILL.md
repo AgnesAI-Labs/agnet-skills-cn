@@ -15,8 +15,8 @@ tags:
 examples:
   - Use worlddev theory model for this task
   - Help me apply worlddev theory model to my current project
-name_zh: "世界发展理论框架"
-description_zh: "搭建真正起分析作用的概念或分析框架来撑起《世界发展》稿件：不一定是形式模型，而是来自发展研究的机制化解释，说明变量为何重要、各部分如何联结，而非装饰性引用。"
+name_zh: "《World Development》理论框架"
+description_zh: "搭建真正起分析作用的概念或分析框架来撑起《World Development》稿件：不一定是形式模型，而是来自发展研究的机制化解释，说明变量为何重要、各部分如何联结，而非装饰性引用。"
 examples_zh:
   - "审稿人说世界发展这篇只有实证没有一个成立的分析框架，帮我搭概念框架"
   - "我硬塞了一个形式模型，但感觉对世界发展的读者没必要，帮我想想怎么用发展理论组织机制"

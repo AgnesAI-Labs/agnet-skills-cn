@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jqte literature review for this task
   - Help me apply jqte literature review to my current project
-name_zh: "数量经济技术经济研究文献综述"
+name_zh: "《数量经济技术经济研究》文献综述"
 description_zh: "组织《数量经济技术经济研究》稿件的文献综述：按方法谱系（某指标如何测度、某序列如何预测、某结构如何分解）和中国数据应用缺口展开，而不是按时间堆砌近年实证。适合选题和贡献类型确定之后使用。"
 examples_zh:
   - "我的综述只是按时间堆近几年实证，帮我改成按方法脉络组织"

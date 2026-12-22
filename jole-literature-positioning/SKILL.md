@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jole literature positioning for this task
   - Help me apply jole literature positioning to my current project
-name_zh: "劳动经济学杂志文献定位"
-description_zh: "在 Chicago 作者—年份引用体例下，把《劳动经济学杂志》（JOLE）稿件精准锚定到劳动经济学文献前沿：找出最贴近的两三篇论文，讲清本文在识别、数据或机制上的增量，而不是写成独立综述。"
+name_zh: "《Journal of Labor Economics》文献定位"
+description_zh: "在 Chicago 作者—年份引用体例下，把《Journal of Labor Economics》（JOLE）稿件精准锚定到劳动经济学文献前沿：找出最贴近的两三篇论文，讲清本文在识别、数据或机制上的增量，而不是写成独立综述。"
 examples_zh:
   - "我的 JOLE 相关工作写得像文献综述，帮我把最接近的两三篇论文和本文增量讲清楚"
   - "帮我把这篇劳动经济学论文的引用改成 Chicago 作者—年份格式并重排正文位置"

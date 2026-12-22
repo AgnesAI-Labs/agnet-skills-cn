@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jbes literature positioning for this task
   - Help me apply jbes literature positioning to my current project
-name_zh: "《商业与经济统计杂志》文献定位"
-description_zh: "将《商业与经济统计杂志》（JBES）方法论文与已有计量和统计方法对照定位，说清相对于现有工具的创新点与增量，而不是写一篇泛泛的文献综述。"
+name_zh: "《Journal of Business & Economic Statistics》文献定位"
+description_zh: "将《Journal of Business & Economic Statistics》（JBES）方法论文与已有计量和统计方法对照定位，说清相对于现有工具的创新点与增量，而不是写一篇泛泛的文献综述。"
 examples_zh:
   - "审稿人会问我的 JBES 方法和已有估计量有什么区别，帮我写清创新点"
   - "帮我梳理这篇 JBES 方法论文该对标和比较的现有方法"

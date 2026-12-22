@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmcb robustness for this task
   - Help me apply jmcb robustness to my current project
-name_zh: "货币信贷与银行杂志稳健性检验"
+name_zh: "《Journal of Money, Credit and Banking》稳健性检验"
 description_zh: "构建按威胁对应检验的 JMCB 稳健性：滞后阶数、递归排序、样本窗口、时期与制度（危机、零利率下限）稳定性，以及银行×时间面板和序列相关下的推断。"
 examples_zh:
   - "帮我检查 JMCB 的 IRF 会不会随排序和滞后阶数翻转，设计对应稳健性检验"

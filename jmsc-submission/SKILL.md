@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmsc submission for this task
   - Help me apply jmsc submission to my current project
-name_zh: "管理科学学报投稿检查"
+name_zh: "《管理科学学报》投稿检查"
 description_zh: "投《管理科学学报》前逐项核对：通过 jmsc.tju.edu.cn 投稿，全文不超过 8000 字（综述不超过 12000 字）、摘要不超过 300 字、关键词 3–8 个、中英文标题摘要、按出现顺序的〔1〕式编号引用、公式编号及定理和符号排印规范。"
 examples_zh:
   - "准备投《管理科学学报》，帮我核对字数、摘要 300 字和〔1〕式参考文献格式"

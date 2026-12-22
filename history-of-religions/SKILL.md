@@ -14,7 +14,7 @@ tags:
 examples:
   - Use history of religions for this task
   - Help me apply history of religions to my current project
-name_zh: "宗教史期刊匹配"
+name_zh: "《History of Religions》期刊匹配"
 description_zh: "评估比较历史宗教学稿件是否契合芝加哥大学出版社的 History of Religions：该刊强调跨文化比较与形态学分析，要求在神话、仪式、象征和宇宙观等主题上既有原始语言的一手文献考证，又能提出比较或历史论证；含选题定位和桌拒风险提示。"
 examples_zh:
   - "我这篇跨文化比较仪式象征的论文投 History of Religions 合适吗？"

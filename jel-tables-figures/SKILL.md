@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jel tables figures for this task
   - Help me apply jel tables figures to my current project
-name_zh: "经济文献杂志图表规范"
-description_zh: "《经济文献杂志》的图表用于综述：设计「谁发现了什么」汇总表、框架概念图和跨研究元证据图，用一行概括研究的问题、方法、样本、发现与可信度，而不做原创回归表。"
+name_zh: "《Journal of Economic Literature》图表规范"
+description_zh: "《Journal of Economic Literature》的图表用于综述：设计「谁发现了什么」汇总表、框架概念图和跨研究元证据图，用一行概括研究的问题、方法、样本、发现与可信度，而不做原创回归表。"
 examples_zh:
   - "帮我做一张 JEL 综述用的谁发现了什么汇总表"
   - "把我的组织框架画成概念图并把不同研究的估计汇总成表"

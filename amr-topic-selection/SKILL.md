@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amr topic selection for this task
   - Help me apply amr topic selection to my current project
-name_zh: "管理学会评论选题定位"
+name_zh: "《Academy of Management Review》选题定位"
 description_zh: "当理论困惑是 AMR 稿件的瓶颈时，判断一个想法是否够得上理论构建并符合 AMR 定位：是否存在值得解释的「理论困惑」，而非只是可执行的实证研究。"
 examples_zh:
   - "我这个现象挺有意思但还没有理论，够不够格投 AMR"

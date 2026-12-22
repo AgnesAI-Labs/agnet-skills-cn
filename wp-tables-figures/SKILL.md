@@ -15,8 +15,8 @@ tags:
 examples:
   - Use wp tables figures for this task
   - Help me apply wp tables figures to my current project
-name_zh: "世界政治图表制作"
-description_zh: "设计《世界政治》稿件里自洽易读的表格与图：该刊表格、图与附录不计入 12,500 词，但在线补充材料上限 15 页，每个展示都要占得住位置并能从 Dataverse 复现包重现。"
+name_zh: "《World Politics》图表制作"
+description_zh: "设计《World Politics》稿件里自洽易读的表格与图：该刊表格、图与附录不计入 12,500 词，但在线补充材料上限 15 页，每个展示都要占得住位置并能从 Dataverse 复现包重现。"
 examples_zh:
   - "帮我设计世界政治的主结果表，让读者不看正文也能明白跨国差异"
   - "附录图表太多，帮我判断哪些该进 15 页在线补充材料、哪些放正文"

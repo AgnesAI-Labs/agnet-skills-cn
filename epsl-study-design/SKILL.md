@@ -15,7 +15,7 @@ tags:
 examples:
   - Use epsl study design for this task
   - Help me apply epsl study design to my current project
-name_zh: "地球与行星科学快报研究设计"
+name_zh: "《Earth and Planetary Science Letters》研究设计"
 description_zh: "设计 Earth and Planetary Science Letters 稿件的采样、分析、实验或建模方案，使其能支撑过程层面的论断：提前规划样品背景、标样与空白对照、重复实验和模型分辨率检验，避免无背景样品或无分辨率测试等常见硬伤。"
 examples_zh:
   - "帮我设计这次 EPSL 同位素分析的采样与标准物质方案，让设计能撑住过程级结论"

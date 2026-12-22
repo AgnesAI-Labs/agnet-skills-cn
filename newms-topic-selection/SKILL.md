@@ -15,8 +15,8 @@ tags:
 examples:
   - Use newms topic selection for this task
   - Help me apply newms topic selection to my current project
-name_zh: "新媒体与社会选题定位"
-description_zh: "判断选题是否适合《新媒体与社会》（New Media & Society）并如何为跨学科的“数字媒介与社会”读者框定：该刊关注新媒介与社会如何相互塑造，读者涵盖社会学、传播学、STS、政治学与人文学科。技能用四部分适配测试检验选题的社会意义，并区分该刊与同类期刊的边界。"
+name_zh: "《New Media & Society》选题定位"
+description_zh: "判断选题是否适合《New Media & Society》并如何为跨学科的“数字媒介与社会”读者框定：该刊关注新媒介与社会如何相互塑造，读者涵盖社会学、传播学、STS、政治学与人文学科。技能用四部分适配测试检验选题的社会意义，并区分该刊与同类期刊的边界。"
 examples_zh:
   - "我这个只研究单个 App 的选题够不够 NM&S 的跨学科分量？"
   - "帮我按 New Media & Society 的偏好重新框定这个社交媒体研究的选题"

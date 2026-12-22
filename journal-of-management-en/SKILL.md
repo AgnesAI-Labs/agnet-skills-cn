@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of management en for this task
   - Help me apply journal of management en to my current project
-name_zh: "JOM 管理学期刊匹配"
+name_zh: "《Journal of Management》期刊匹配"
 description_zh: "评估组织行为、人力资源管理、战略、创业与组织理论等广义管理稿件是否适合 SAGE 出版的 Journal of Management（JOM），该刊看重清晰理论贡献与严谨识别，也收高影响力元分析与综述，并给出投稿前检查建议。"
 examples_zh:
   - "这篇组织行为实证稿适合投 Journal of Management 吗？"

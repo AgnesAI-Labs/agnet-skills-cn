@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jme identification strategy for this task
   - Help me apply jme identification strategy to my current project
-name_zh: "货币经济学杂志识别策略"
+name_zh: "《Journal of Monetary Economics》识别策略"
 description_zh: "对照 JME 标准检验货币或宏观冲击与结构机制的识别：高频意外、叙述性冲击、代理 SVAR、局部投影、符号约束和模型识别。"
 examples_zh:
   - "我的货币政策冲击没和美联储信息效应分开，帮我重新设计 JME 识别策略"

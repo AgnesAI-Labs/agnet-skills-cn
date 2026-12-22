@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mathematical finance for this task
   - Help me apply mathematical finance to my current project
-name_zh: "数理金融选刊定位"
+name_zh: "《Mathematical Finance》选刊定位"
 description_zh: "评估量化或数理金融稿件是否适合 Wiley 期刊 Mathematical Finance，考察随机过程、衍生品定价、最优控制与风险度量等方向的数学严谨性、方法论创新与金融建模贡献门槛，以及体例和桌拒情形。"
 examples_zh:
   - "我这篇随机波动率定价论文适不适合投 Mathematical Finance"

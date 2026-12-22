@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ceq mechanism for this task
   - Help me apply ceq mechanism to my current project
-name_zh: "经济学季刊机制分析"
+name_zh: "《经济学(季刊)》机制分析"
 description_zh: "针对《经济学(季刊)》稿件主效应可信但机制只是断言的情况，设计能够区分竞争渠道并给出可证伪证据的检验，而不是把中介回归显著当机制证明；适合识别策略确定之后。"
 examples_zh:
   - "主效应很干净但机制只是口头解释，帮我设计能区分竞争渠道的检验"

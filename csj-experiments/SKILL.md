@@ -14,7 +14,7 @@ tags:
 examples:
   - Use csj experiments for this task
   - Help me apply csj experiments to my current project
-name_zh: "计算机科学实验设计"
+name_zh: "《计算机科学》实验设计"
 description_zh: "按《计算机科学》单盲外审的证据标准搭实验章节：以 2–4 个研究问题驱动，选择公平且有代表性的基线与数据集，规范评价指标、统计显著性和方差报告，设计消融与敏感性分析，并顾及 AI、网络、信息安全、数据库等栏目的证据惯例。"
 examples_zh:
   - "帮我把《计算机科学》稿件的实验部分按 RQ 重新组织并补上消融和显著性报告"

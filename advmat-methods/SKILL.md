@@ -14,7 +14,7 @@ tags:
 examples:
   - Use advmat methods for this task
   - Help me apply advmat methods to my current project
-name_zh: "先进材料方法表征"
+name_zh: "《Advanced Materials》方法表征"
 description_zh: "判断 Advanced Materials 稿件证明结构—性能主张所需的表征与实验细节，决定哪些进实验部分、哪些放补充信息：坚持多种互补技术三角互证，检查对标、合成来源、批次间差异与统计是否充分。"
 examples_zh:
   - "我只用一张 XRD 证明物相，够不够 Advanced Materials 的要求？"

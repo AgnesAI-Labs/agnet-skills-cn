@@ -14,8 +14,8 @@ tags:
 examples:
   - Use qje writing style for this task
   - Help me apply qje writing style to my current project
-name_zh: "QJE 经济学季刊写作规范"
-description_zh: "润色《经济学季刊》（QJE）稿件的文字、摘要和引言，让核心大想法在开头两页就能被非专业读者抓住；贴合该刊篇幅较长、叙事驱动的实证论文风格，并遵守体例规范。只优化表达，不改变结果和研究设计。"
+name_zh: "《Quarterly Journal of Economics》写作规范"
+description_zh: "润色《Quarterly Journal of Economics》（QJE）稿件的文字、摘要和引言，让核心大想法在开头两页就能被非专业读者抓住；贴合该刊篇幅较长、叙事驱动的实证论文风格，并遵守体例规范。只优化表达，不改变结果和研究设计。"
 examples_zh:
   - "帮我重写 QJE 摘要和引言，让大想法在前两页就抓住读者"
   - "我的 QJE 稿子叙事太散，帮我改得更像该刊那种长篇叙事型实证论文"

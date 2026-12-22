@@ -14,7 +14,7 @@ tags:
 examples:
   - Use isr writing style for this task
   - Help me apply isr writing style to my current project
-name_zh: "ISR 写作风格"
+name_zh: "《Information Systems Research》写作风格"
 description_zh: "润色 ISR 稿件的文字、结构、摘要和符号：把 IS 贡献前置，面向社会技术与跨学科读者写作，控制 300 词摘要并保持双匿名正文，遵循 INFORMS 作者-年份引用格式；仅适合贡献与识别、证明已定型后的收尾阶段。"
 examples_zh:
   - "帮我按 ISR 的风格重写摘要和引言，把 IS 贡献放到最前面"

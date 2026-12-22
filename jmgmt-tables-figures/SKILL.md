@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmgmt tables figures for this task
   - Help me apply jmgmt tables figures to my current project
-name_zh: "管理学杂志图表制作"
-description_zh: "定稿《管理学杂志》（Journal of Management，JOM）稿件中符合 JOM 格式指南的表格与图：均值/标准差/相关矩阵表、CFA/SEM 与 HLM 结果表、理论模型图、交互作用图以及元分析森林图与漏斗图，所有 p 值都写精确数值而不用星号。"
+name_zh: "《Journal of Management》图表制作"
+description_zh: "定稿《Journal of Management》（Journal of Management，JOM）稿件中符合 JOM 格式指南的表格与图：均值/标准差/相关矩阵表、CFA/SEM 与 HLM 结果表、理论模型图、交互作用图以及元分析森林图与漏斗图，所有 p 值都写精确数值而不用星号。"
 examples_zh:
   - "我的 SEM 结果表太密，审稿人找不到核心效应，按 JOM 体例重做一张"
   - "JOM 要求不用星号报告 p 值，帮我把这张相关矩阵表和交互图改合规"

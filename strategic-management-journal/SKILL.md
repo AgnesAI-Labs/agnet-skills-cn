@@ -15,8 +15,8 @@ tags:
 examples:
   - Use strategic management journal for this task
   - Help me apply strategic management journal to my current project
-name_zh: "战略管理杂志期刊匹配"
-description_zh: "判断战略管理或企业绩效类稿件是否适合投《战略管理杂志》（SMJ）：围绕企业如何获得并维持竞争优势的问题定位、贡献框定、方法与证据门槛、期刊行文风格和直接拒稿风险给出选刊与改写建议。"
+name_zh: "《Strategic Management Journal》期刊匹配"
+description_zh: "判断战略管理或企业绩效类稿件是否适合投《Strategic Management Journal》（SMJ）：围绕企业如何获得并维持竞争优势的问题定位、贡献框定、方法与证据门槛、期刊行文风格和直接拒稿风险给出选刊与改写建议。"
 examples_zh:
   - "这篇研究企业竞争优势来源的稿件适合投《战略管理杂志》SMJ 吗"
   - "帮我把这篇通用管理学论文改写成 SMJ 更看重的战略问题和贡献"

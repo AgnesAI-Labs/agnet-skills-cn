@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jep accessibility and translation for this task
   - Help me apply jep accessibility and translation to my current project
-name_zh: "经济展望杂志通俗表达"
-description_zh: "把《经济展望杂志》稿件中的技术结果、模型和方法翻译成平实语言，去掉符号、行话和估计量名称又不降低思想深度，让未从事该子领域的经济学家也能读懂。"
+name_zh: "《Journal of Economic Perspectives》通俗表达"
+description_zh: "把《Journal of Economic Perspectives》稿件中的技术结果、模型和方法翻译成平实语言，去掉符号、行话和估计量名称又不降低思想深度，让未从事该子领域的经济学家也能读懂。"
 examples_zh:
   - "我的 JEP 稿件读起来像删了证明的工作论文，帮我改写得通俗易懂"
   - "帮我把这段估计方法术语翻译成经济学直觉，让非本领域读者看懂"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joe contribution framing for this task
   - Help me apply joe contribution framing to my current project
-name_zh: "计量经济学杂志（JoE）贡献凝练"
-description_zh: "当《计量经济学杂志》（JoE）稿件的结果正确却没说清为什么对计量经济学重要时，把方法贡献框定为可推广、可复用的普适推进，而不是一次性的技术修补。"
+name_zh: "《Journal of Econometrics》贡献凝练"
+description_zh: "当《Journal of Econometrics》（JoE）稿件的结果正确却没说清为什么对计量经济学重要时，把方法贡献框定为可推广、可复用的普适推进，而不是一次性的技术修补。"
 examples_zh:
   - "审稿人说我的估计量承认正确但不知道谁会用，帮我重写贡献陈述让它成为通用方法"
   - "帮我把这个计量方法的小修正提炼成对计量经济学领域有普遍意义的贡献"

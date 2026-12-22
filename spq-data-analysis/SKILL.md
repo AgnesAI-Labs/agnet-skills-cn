@@ -15,8 +15,8 @@ tags:
 examples:
   - Use spq data analysis for this task
   - Help me apply spq data analysis to my current project
-name_zh: "SPQ 数据分析"
-description_zh: "执行并报告《社会心理学季刊》（SPQ）稿件的分析：在处理实验、调查或二手数据、解释性材料时诚实呈现不确定性、稳健性和测量质量，并让数字或阐释体现结构与个体的联系，不虚构结果。"
+name_zh: "《Social Psychology Quarterly》数据分析"
+description_zh: "执行并报告《Social Psychology Quarterly》（SPQ）稿件的分析：在处理实验、调查或二手数据、解释性材料时诚实呈现不确定性、稳健性和测量质量，并让数字或阐释体现结构与个体的联系，不虚构结果。"
 examples_zh:
   - "帮我按 SPQ 审稿标准检查实验数据的不确定性报告和稳健性"
   - "我的 SPQ 定量分析结果该怎么写出结构与个体的联系"

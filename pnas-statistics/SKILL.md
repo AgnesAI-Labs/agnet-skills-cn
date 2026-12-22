@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas statistics for this task
   - Help me apply pnas statistics to my current project
-name_zh: "PNAS 统计与可复现性"
+name_zh: "《Proceedings of the National Academy of Sciences》统计与可复现性"
 description_zh: "落实 PNAS 的统计与可复现报告要求：报告 n 与重复、检验选择及其假设、带不确定性的效应量、多重比较控制、随机化与盲法、样本量论证、必要的预注册和可复现代码。"
 examples_zh:
   - "帮我按 PNAS 的统计要求检查论文里的 n、效应量和多重比较校正"

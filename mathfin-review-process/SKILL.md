@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mathfin review process for this task
   - Help me apply mathfin review process to my current project
-name_zh: "数理金融审稿流程"
+name_zh: "《Mathematical Finance》审稿流程"
 description_zh: "了解 Mathematical Finance 的审稿流程：编辑初筛、副编辑处理、逐行核验证明的审稿人，说明该理论刊先看什么、定理型论文常见的初筛失败模式，以及如何解读审稿阶段信号。"
 examples_zh:
   - "帮我预判这篇定理论文在 Mathematical Finance 初筛会被卡在哪"

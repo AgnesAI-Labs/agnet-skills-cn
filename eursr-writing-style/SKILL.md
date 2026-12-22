@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eursr writing style for this task
   - Help me apply eursr writing style to my current project
-name_zh: "欧洲社会学评论写作规范"
+name_zh: "《European Sociological Review》写作规范"
 description_zh: "按牛津大学出版社与 ESR 体例打磨稿件文字，让比较定量读者顺畅阅读：Article 约 8,000 词且含尾注与参考文献，摘要不超过 200 词，帮助在压缩篇幅时保住论证。"
 examples_zh:
   - "ESR 稿件超了 8,000 词，帮我删减又不丢论证"

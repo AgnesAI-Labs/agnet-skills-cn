@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jebo referee strategy for this task
   - Help me apply jebo referee strategy to my current project
-name_zh: "JEBO 审稿人策略"
+name_zh: "《Journal of Economic Behavior & Organization》审稿人策略"
 description_zh: "投稿前预判 Journal of Economic Behavior & Organization 审稿人最可能提出的质疑：需求效应、机制与替代解释、外部有效性以及是否更像兄弟刊物，并提前修补漏洞。"
 examples_zh:
   - "帮我站在 JEBO 审稿人的角度挑一遍稿子的毛病，看哪个质疑会最致命"

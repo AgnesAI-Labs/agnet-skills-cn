@@ -14,8 +14,8 @@ tags:
 examples:
   - Use the accounting review for this task
   - Help me apply the accounting review to my current project
-name_zh: "会计评论期刊匹配"
-description_zh: "判断会计学稿件是否适合投《会计评论》（The Accounting Review，TAR）：该刊是美国会计学会旗舰刊，接受档案实证、实验与解析多种方法，覆盖财务会计、管理会计、审计、税务与会计信息系统，给出定位、方法和直接拒稿风险评估。"
+name_zh: "《The Accounting Review》期刊匹配"
+description_zh: "判断会计学稿件是否适合投《The Accounting Review》（The Accounting Review，TAR）：该刊是美国会计学会旗舰刊，接受档案实证、实验与解析多种方法，覆盖财务会计、管理会计、审计、税务与会计信息系统，给出定位、方法和直接拒稿风险评估。"
 examples_zh:
   - "这篇审计实验研究适不适合投 The Accounting Review，需要达到什么证据门槛"
   - "帮我判断这篇档案会计研究是投 TAR 还是更适合专业分会期刊"

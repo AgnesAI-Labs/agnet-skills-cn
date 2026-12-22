@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prai supplementary for this task
   - Help me apply prai supplementary to my current project
-name_zh: "模式识别与人工智能补充材料"
+name_zh: "《模式识别与人工智能》补充材料"
 description_zh: "为《模式识别与人工智能》（PR&AI）长文划分正文与附录、补充材料或多媒体附件：按「决定性」原则把支撑核心主张的内容留在正文，把证明细节、额外实验、超参表和更多可视化移入附录，并让外审不看附录也能判断贡献，同时注意附件匿名。适用于 18000~44000 字体例下的信息密度编排，本刊附件政策以官网为准。"
 examples_zh:
   - "我的 PR&AI 稿件超过四万字了，帮我决定哪些实验和推导可以挪到附录"

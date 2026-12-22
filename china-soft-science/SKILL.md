@@ -15,7 +15,7 @@ tags:
 examples:
   - Use china soft science for this task
   - Help me apply china soft science to my current project
-name_zh: "中国软科学期刊定位"
+name_zh: "《中国软科学》期刊定位"
 description_zh: "判断创新战略或科技政策稿件是否适合《中国软科学》：该刊由科技部主管、创刊于 1986 年的软科学权威月刊，面向创新战略、科技治理、产业政策与重大决策咨询，看重问题的国家战略落点、政策含义厚度和低重复率，并提供投稿复核建议。"
 examples_zh:
   - "这篇科技政策评估稿适合投《中国软科学》吗？"

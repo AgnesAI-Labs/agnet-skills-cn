@@ -14,7 +14,7 @@ tags:
 examples:
   - Use marketing science for this task
   - Help me apply marketing science to my current project
-name_zh: "营销科学营销科学选刊定位"
+name_zh: "《Marketing Science》营销科学选刊定位"
 description_zh: "评估定量营销稿件是否适合 INFORMS 的 Marketing Science，关注解析模型或结构与实证产业组织研究、需求与供给识别以及有管理含义的形式化贡献，并核对体例与桌拒情形。"
 examples_zh:
   - "我这个消费者需求结构模型适合投 Marketing Science 吗"

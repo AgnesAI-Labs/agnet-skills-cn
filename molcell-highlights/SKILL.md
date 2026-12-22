@@ -14,7 +14,7 @@ tags:
 examples:
   - Use molcell highlights for this task
   - Help me apply molcell highlights to my current project
-name_zh: "《分子细胞》亮点与摘要图"
+name_zh: "《Molecular Cell》亮点与摘要图"
 description_zh: "制作 Molecular Cell 必备的三件 Cell Press 前置材料：3–4 条每条不超过 85 字符的 Highlights 短句、约 50 词第三人称的 eTOC/In Brief 简介，以及用单幅图概括机制路线的 Graphical Abstract。"
 examples_zh:
   - "帮我写 Molecular Cell 的 Highlights（每条不超 85 字符）和 50 词的 eTOC 简介"

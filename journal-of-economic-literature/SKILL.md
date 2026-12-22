@@ -15,8 +15,8 @@ tags:
 examples:
   - Use journal of economic literature for this task
   - Help me apply journal of economic literature to my current project
-name_zh: "《经济文献杂志》期刊匹配"
-description_zh: "《经济文献杂志》（JEL，美国经济学会的权威综述期刊）以领域定调性的文献综述和评论文章为主，多为编辑邀请或提案启动，贡献在于综合与判断而非新实证结果，门槛是对文献的权威驾驭；该技能帮助评估综述或评论文章是否适合本刊及如何提案。"
+name_zh: "《Journal of Economic Literature》期刊匹配"
+description_zh: "《Journal of Economic Literature》（JEL，美国经济学会的权威综述期刊）以领域定调性的文献综述和评论文章为主，多为编辑邀请或提案启动，贡献在于综合与判断而非新实证结果，门槛是对文献的权威驾驭；该技能帮助评估综述或评论文章是否适合本刊及如何提案。"
 examples_zh:
   - "我想写一篇关于数字经济文献的综述，能向 JEL 投提案吗？帮我评估定位"
   - "帮我把这篇领域综述按《经济文献杂志》的综合与判断标准搭框架"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jru literature positioning for this task
   - Help me apply jru literature positioning to my current project
-name_zh: "风险与不确定性杂志文献定位"
-description_zh: "把《风险与不确定性杂志》（JRU）稿件放进期望效用及其替代理论的文献版图：前景理论、秩相关效用、模糊厌恶、VSL 与保险研究，明确本文加入哪一场学术对话。只做定位，不编造证据或引用。"
+name_zh: "《Journal of Risk and Uncertainty》文献定位"
+description_zh: "把《Journal of Risk and Uncertainty》（JRU）稿件放进期望效用及其替代理论的文献版图：前景理论、秩相关效用、模糊厌恶、VSL 与保险研究，明确本文加入哪一场学术对话。只做定位，不编造证据或引用。"
 examples_zh:
   - "我的 JRU 稿子夹在期望效用和前景理论两派之间，帮我讲清它跟哪条文献对话"
   - "审稿人说这个问题几十年前已被文献解决过，帮我重新定位贡献"

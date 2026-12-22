@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ahr review process for this task
   - Help me apply ahr review process to my current project
-name_zh: "美国历史评论审稿流程"
-description_zh: "说明《美国历史评论》（AHR）如何评审稿件：双盲匿名评审、至少六位学者审读、六到八个月周期、约 8–10% 的录用率，以及独立的书评与媒体评论板块，帮助作者建立预期并调整文章以通过评审。"
+name_zh: "《The American Historical Review》审稿流程"
+description_zh: "说明《The American Historical Review》（AHR）如何评审稿件：双盲匿名评审、至少六位学者审读、六到八个月周期、约 8–10% 的录用率，以及独立的书评与媒体评论板块，帮助作者建立预期并调整文章以通过评审。"
 examples_zh:
   - "AHR 的评审要多久，至少六位审稿人意味着什么？"
   - "研究论文和书评板块的流程有什么区别，投稿该选哪个？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cte topic selection for this task
   - Help me apply cte topic selection to my current project
-name_zh: "财贸经济选题"
+name_zh: "《财贸经济》选题"
 description_zh: "在《财贸经济》选题阶段判断稿件是否对口：检查是否落在财政、税收、货币金融、贸易、流通或消费议题，能否挂上财政分权、最优税收、货币传导、金融摩擦等理论并紧扣中国财经政策现实，边际贡献能否拆成 3–5 条独立贡献，并给出与《金融研究》《世界经济》等刊的取舍建议。"
 examples_zh:
   - "我想冲《财贸经济》，帮我看这个数字金融选题够不够财经、边际贡献能不能写出来"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use hrm workflow for this task
   - Help me apply hrm workflow to my current project
-name_zh: "人力资源管理项目流程"
+name_zh: "《Human Resource Management》项目流程"
 description_zh: "Human Resource Management 稿件的流程路由：判断当前该调用哪个 hrm- 子技能，并从选题定位、理论构建、研究设计、数据分析、图表、写作到审稿回复安排先后顺序。"
 examples_zh:
   - "我这篇 HRM 稿子刚开始选题，接下来按什么顺序推进，该先用哪个技能？"

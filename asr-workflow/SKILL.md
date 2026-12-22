@@ -14,7 +14,7 @@ tags:
 examples:
   - Use asr workflow for this task
   - Help me apply asr workflow to my current project
-name_zh: "美国社会学评论投稿流程"
+name_zh: "《American Sociological Review》投稿流程"
 description_zh: "作为 American Sociological Review 投稿入口，根据稿件所处生命周期和稿件类型（1.5 万字内的 Article 或 3000 字内的 Comment/Reply）派发到对应的 ASR 子技能。"
 examples_zh:
   - "我准备向 ASR 投稿，应该从哪个环节开始？"

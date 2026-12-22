@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jppm submission for this task
   - Help me apply jppm submission to my current project
-name_zh: "公共政策与营销杂志投稿检查"
+name_zh: "《Journal of Public Policy & Marketing》投稿检查"
 description_zh: "JPP&M 投稿前最终核对：主文档与网络附录的两文件拆分、双向匿名、50 页总页数上限、政策贡献声明、摘要与关键词，以及 SageTrack 系统的上传要求。只做机械检查，不改内容。"
 examples_zh:
   - "这周要投 JPP&M 了，帮我把 50 页上限和双匿名要求逐项核对"

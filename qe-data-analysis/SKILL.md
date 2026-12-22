@@ -15,8 +15,8 @@ tags:
 examples:
   - Use qe data analysis for this task
   - Help me apply qe data analysis to my current project
-name_zh: "定量经济学数据分析"
-description_zh: "执行或审查《定量经济学》（QE）论文的定量核心：结构模型、GMM 或模拟矩估计等估计方法、矩条件构造、数据清洗、计算与统计推断，确保结果可信且能让计量经济学会数据编辑复现。技能运行并检查分析；识别论证则交给识别策略技能。"
+name_zh: "《Quantitative Economics》数据分析"
+description_zh: "执行或审查《Quantitative Economics》（QE）论文的定量核心：结构模型、GMM 或模拟矩估计等估计方法、矩条件构造、数据清洗、计算与统计推断，确保结果可信且能让计量经济学会数据编辑复现。技能运行并检查分析；识别论证则交给识别策略技能。"
 examples_zh:
   - "帮我把这篇 QE 结构模型的矩条件构造和 GMM 估计过程检查一遍"
   - "审稿人质疑我的数据清洗和推断，帮我整理成可复现的分析流程和文档"

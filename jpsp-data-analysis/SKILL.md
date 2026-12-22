@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpsp data analysis for this task
   - Help me apply jpsp data analysis to my current project
-name_zh: "人格与社会心理学杂志数据分析"
+name_zh: "《Journal of Personality and Social Psychology》数据分析"
 description_zh: "按 JARS 规范分析和报告 JPSP 的多研究组合：效应量及其不确定性、诚实的稳健性检验，以及把各项研究效应合并的内部元分析。指导分析执行与报告口径，不编造结果。"
 examples_zh:
   - "帮我把 JPSP 这篇论文的几个研究做内部元分析并画森林图"

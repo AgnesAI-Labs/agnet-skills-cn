@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arpsych topic selection for this task
   - Help me apply arpsych topic selection to my current project
-name_zh: "心理学年度评论选题定位"
-description_zh: "判断一个心理学选题是否成熟、重要且适合做《心理学年度评论》的综述，用成熟度、重要性和可综合性等标准筛选，并区分它与《心理学公报》元分析的不同定位。"
+name_zh: "《Annual Review of Psychology》选题定位"
+description_zh: "判断一个心理学选题是否成熟、重要且适合做《Annual Review of Psychology》的综述，用成熟度、重要性和可综合性等标准筛选，并区分它与《Psychological Bulletin》元分析的不同定位。"
 examples_zh:
   - "这个才出了几篇论文的心理学热点适合写成《心理学年度评论》吗？"
   - "我想写的综述该投心理学年度评论还是 Psychological Bulletin？"

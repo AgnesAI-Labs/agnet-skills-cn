@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mgsci workflow for this task
   - Help me apply mgsci workflow to my current project
-name_zh: "INFORMS 管理科学项目流程"
+name_zh: "《Management Science》项目流程"
 description_zh: "Management Science 稿件从选题到审稿回复的路由器，告诉你当前阶段该调用哪个 mgsci 子技能，并帮助判断应该走解析还是实证学系路径。"
 examples_zh:
   - "我的 Management Science 稿子写到一半卡住了，该用哪个流程步骤"

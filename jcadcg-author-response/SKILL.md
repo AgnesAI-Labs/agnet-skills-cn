@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcadcg author response for this task
   - Help me apply jcadcg author response to my current project
-name_zh: "计算机辅助设计与图形学学报审稿回复"
+name_zh: "《计算机辅助设计与图形学学报》审稿回复"
 description_zh: "收到《计算机辅助设计与图形学学报》外审意见后，整理逐条点对点答复和修回说明：区分大修与小修策略，用渲染对比、几何误差、消融或用户研究等新增图形证据回应质疑，标注正文修改位置，并对不采纳的意见给出礼貌但据理的说明。"
 examples_zh:
   - "《计算机辅助设计与图形学学报》大修意见回来了，帮我做一个逐条答复的模板和修回说明"

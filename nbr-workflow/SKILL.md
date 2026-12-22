@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nbr workflow for this task
   - Help me apply nbr workflow to my current project
-name_zh: "南开管理评论投稿流程"
+name_zh: "《南开管理评论》投稿流程"
 description_zh: "《南开管理评论》稿件的流程路由：按当前症状指向对口判断、理论缺口、假设推演、测量、问卷与结构方程、实验、质性案例、中国情境化、讨论贡献、投稿检查或审稿回复等 nbr-* 子技能。"
 examples_zh:
   - "我手头这篇管理学初稿下一步该用哪个 nbr 技能？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use soctheory conceptual exhibits for this task
   - Help me apply soctheory conceptual exhibits to my current project
-name_zh: "社会学理论概念图表"
-description_zh: "设计承载《社会学理论》论文理论工作的图示：机制图、过程模型、2×2 类型学与概念地图，要求每个格子都是界定清晰的概念，而不是回归表或数据图。"
+name_zh: "《Sociological Theory》概念图表"
+description_zh: "设计承载《Sociological Theory》论文理论工作的图示：机制图、过程模型、2×2 类型学与概念地图，要求每个格子都是界定清晰的概念，而不是回归表或数据图。"
 examples_zh:
   - "帮我把这篇社会学理论论文的机制画成清晰的示意图"
   - "我的类型图每个格子分不清，帮我按 ST 的概念展品要求重做"

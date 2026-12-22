@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rof submission for this task
   - Help me apply rof submission to my current project
-name_zh: "RoF 金融评论投稿检查"
-description_zh: "通过 Editorial Express 提交《金融评论》（RoF）稿件前的核查：普通与 Fast-Track 投稿费和退款档位、60 页总上限、150 词摘要、双盲匿名、Chicago 参考文献与代码共享例外。"
+name_zh: "《Review of Finance》投稿检查"
+description_zh: "通过 Editorial Express 提交《Review of Finance》（RoF）稿件前的核查：普通与 Fast-Track 投稿费和退款档位、60 页总上限、150 词摘要、双盲匿名、Chicago 参考文献与代码共享例外。"
 examples_zh:
   - "帮我核对 RoF 投稿的 Fast-Track 费用和 60 页上限"
   - "提交 RoF 之前帮我检查摘要字数、匿名化和参考文献体例"

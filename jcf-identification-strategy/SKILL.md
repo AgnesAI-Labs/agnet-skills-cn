@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcf identification strategy for this task
   - Help me apply jcf identification strategy to my current project
-name_zh: "公司金融杂志识别策略"
+name_zh: "《Journal of Corporate Finance》识别策略"
 description_zh: "设计或辩护 Journal of Corporate Finance 实证论文的因果识别：针对内生公司决策，在 DID 与交错冲击、IV/GMM、RDD、事件研究和匹配之间选择并施压检验，提前回应内生性与反向因果质疑。"
 examples_zh:
   - "审稿人说我的资本结构回归有反向因果，帮我按 Journal of Corporate Finance 的标准加固识别策略"

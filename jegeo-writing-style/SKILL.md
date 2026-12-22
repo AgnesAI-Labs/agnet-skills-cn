@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jegeo writing style for this task
   - Help me apply jegeo writing style to my current project
-name_zh: "经济地理学杂志写作风格"
-description_zh: "《经济地理学杂志》每段文字都可能同时被经济学家和地理学家读到：用平实语言抛出空间经济问题与利害，翻译而非丢弃技术术语，并把摘要控制在约 100 词。"
+name_zh: "《Journal of Economic Geography》写作风格"
+description_zh: "《Journal of Economic Geography》每段文字都可能同时被经济学家和地理学家读到：用平实语言抛出空间经济问题与利害，翻译而非丢弃技术术语，并把摘要控制在约 100 词。"
 examples_zh:
   - "我的 JEG 引言太偏 NEG 形式化，地理学家读不进去，帮我改写"
   - "帮我把这篇稿件的摘要压到 JEG 的 100 词限制并突出空间贡献"

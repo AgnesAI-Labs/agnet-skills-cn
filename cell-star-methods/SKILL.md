@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cell star methods for this task
   - Help me apply cell star methods to my current project
-name_zh: "《细胞》 STAR Methods 写作"
+name_zh: "《Cell》STAR Methods 写作"
 description_zh: "构建 Cell 强制要求的 STAR Methods 方法部分：按精确顺序写 Key Resources Table、三项 Resource Availability 子节、实验模型与对象详情、方法细节以及定量与统计分析，避免写成自由文本 Methods。"
 examples_zh:
   - "帮我把 Cell 稿件的 Methods 改写成规范的 STAR Methods 顺序"

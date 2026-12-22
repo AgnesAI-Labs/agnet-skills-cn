@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amj theory development for this task
   - Help me apply amj theory development to my current project
-name_zh: "管理学会期刊理论构建"
+name_zh: "《Academy of Management Journal》理论构建"
 description_zh: "当理论论证和假设是 AMJ 稿件的瓶颈时，构建机制并先验推导可检验假设，避免无机制的直白预测或照结果倒写假设（HARKing），并为中介和调节建立理论。"
 examples_zh:
   - "我的假设都是『A 与 B 正相关』没有机制，帮我重写 AMJ 的理论推导"

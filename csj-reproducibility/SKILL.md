@@ -14,7 +14,7 @@ tags:
 examples:
   - Use csj reproducibility for this task
   - Help me apply csj reproducibility to my current project
-name_zh: "计算机科学可复现性"
+name_zh: "《计算机科学》可复现性"
 description_zh: "让《计算机科学》稿件的实验可被他人从原始数据一键复现：固定环境依赖、随机种子与数据划分，防范数据泄漏和预训练语料污染，整理复现包结构，外链数据配校验和，并附可复现性自查清单。该刊单盲审稿且无独立 artifact 徽章，复现工作主要用于说服外审专家。"
 examples_zh:
   - "帮我给《计算机科学》稿件写可复现性说明，并整理能一键复现主表的复现包"

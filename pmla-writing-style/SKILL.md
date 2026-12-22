@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pmla writing style for this task
   - Help me apply pmla writing style to my current project
-name_zh: "PMLA 写作风格"
+name_zh: "《PMLA》写作风格"
 description_zh: "为 PMLA 论文打磨行文：服务期刊要求的简洁易读风格，让复杂论证能被本专业之外的文学学者读懂，避免堆砌行话，同时不替代结构安排和引用格式处理。"
 examples_zh:
   - "帮我按 PMLA 的要求润色文章，让非本专业的文学学者也能读懂"

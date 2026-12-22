@@ -13,7 +13,7 @@ tags:
 examples:
   - Use october for this task
   - Help me apply october to my current project
-name_zh: "October 期刊匹配"
+name_zh: "《October》期刊匹配"
 description_zh: "现当代艺术、电影、摄影与媒介的批评理论稿件投 MIT Press 的 October 是否对路？该刊要求对精神分析、马克思主义、结构主义与后结构主义等理论做原创而严谨的介入，并能重塑对作品或批评概念的理解，无理论锋芒的通史或综述不合适。"
 examples_zh:
   - "我这篇当代艺术论文有没有 October 要求的理论介入深度？"
