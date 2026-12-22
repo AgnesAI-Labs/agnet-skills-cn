@@ -14,8 +14,8 @@ tags:
 examples:
   - Use lancet submission for this task
   - Help me apply lancet submission to my current project
-name_zh: "柳叶刀投稿检查"
-description_zh: "作为投《柳叶刀》前的最终预检，逐项核对重要性定位、试验注册、报告规范与流程图、统计、结构化摘要、Research in context 栏目、伦理声明与数据共享以及所需文件，并附带检查清单和投稿信模板。"
+name_zh: "《The Lancet》投稿检查"
+description_zh: "作为投《The Lancet》前的最终预检，逐项核对重要性定位、试验注册、报告规范与流程图、统计、结构化摘要、Research in context 栏目、伦理声明与数据共享以及所需文件，并附带检查清单和投稿信模板。"
 examples_zh:
   - "稿件要投柳叶刀了，帮我跑一遍最后的投稿预检清单"
   - "帮我核对所有 lancet 系列技能要求的产出是不是都齐了，并起草投稿信"

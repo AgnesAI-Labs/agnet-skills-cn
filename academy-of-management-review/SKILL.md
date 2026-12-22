@@ -15,7 +15,7 @@ tags:
 examples:
   - Use academy of management review for this task
   - Help me apply academy of management review to my current project
-name_zh: "管理学会评论匹配"
+name_zh: "《Academy of Management Review》匹配"
 description_zh: "判断概念性管理论文是否适合投 Academy of Management Review（AMR）：AMR 是管理学会的纯理论旗舰，发表构建、扩展或重新定向管理理论的论文；技能覆盖理论贡献定位、论证与命题标准、体例要求、官方投稿复核及桌拒常见原因。"
 examples_zh:
   - "我提出新理论框架的管理学概念论文适不适合投 AMR？"

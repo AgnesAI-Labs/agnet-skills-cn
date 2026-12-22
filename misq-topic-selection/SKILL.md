@@ -15,7 +15,7 @@ tags:
 examples:
   - Use misq topic selection for this task
   - Help me apply misq topic selection to my current project
-name_zh: "MISQ 选题定位"
+name_zh: "《MIS Quarterly》选题定位"
 description_zh: "在收集数据或构建系统之前，检验研究问题是不是真正的信息系统问题，指出它属于行为、设计科学、信息经济学还是组织研究传统，并据此选出匹配的稿件类别（Research Article、Research Note 等）。"
 examples_zh:
   - "我这个关于平台定价的题目算不算 MISQ 眼里的 IS 问题？"

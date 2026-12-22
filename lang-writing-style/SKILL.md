@@ -14,7 +14,7 @@ tags:
 examples:
   - Use lang writing style for this task
   - Help me apply lang writing style to my current project
-name_zh: "Language 写作风格"
+name_zh: "《Language》写作风格"
 description_zh: "打磨《Language》稿件的行文与体例，使论证对通识语言学读者清晰可读，符合 Language Style Sheet 和语言学统一体例的引用格式，避免行话和单一形式体系腔调；只润色与统一体例，不构建论证。"
 examples_zh:
   - "帮我把这篇 Language 稿件改写成跨子领域读者也能读懂的写法"

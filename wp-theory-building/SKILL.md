@@ -14,8 +14,8 @@ tags:
 examples:
   - Use wp theory building for this task
   - Help me apply wp theory building to my current project
-name_zh: "世界政治理论构建"
-description_zh: "帮助《世界政治》稿件把案例证据提炼为能跨案例传播的理论论点：明确机制、假设与适用范围，使研究真正推进比较政治与国际关系理论争论。"
+name_zh: "《World Politics》理论构建"
+description_zh: "帮助《World Politics》稿件把案例证据提炼为能跨案例传播的理论论点：明确机制、假设与适用范围，使研究真正推进比较政治与国际关系理论争论。"
 examples_zh:
   - "世界政治的审稿人说我的文章缺乏理论，帮我从案例里提炼可跨案例的机制和范围条件"
   - "帮我把这篇单案例研究的论证提升到比较政治理论争论的层面"

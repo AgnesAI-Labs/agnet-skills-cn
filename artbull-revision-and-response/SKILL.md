@@ -15,8 +15,8 @@ tags:
 examples:
   - Use artbull revision and response for this task
   - Help me apply artbull revision and response to my current project
-name_zh: "艺术通报修订与审稿回复"
-description_zh: "在《艺术通报》收到决定后修订稿件并撰写给审稿人的回复：在不削弱艺术史贡献的前提下争取每位审稿人，同时维持双盲匿名并让新增图版的图像与版权计划跟上。"
+name_zh: "《The Art Bulletin》修订与审稿回复"
+description_zh: "在《The Art Bulletin》收到决定后修订稿件并撰写给审稿人的回复：在不削弱艺术史贡献的前提下争取每位审稿人，同时维持双盲匿名并让新增图版的图像与版权计划跟上。"
 examples_zh:
   - "艺术通报给了 R&R，两位审稿人对图像证据意见不一，帮我写逐条回复并规划修订"
   - "修订稿新增了几张图，怎么在保持双盲的同时更新图版和版权许可计划？"

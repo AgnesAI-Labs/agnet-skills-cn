@@ -13,7 +13,7 @@ tags:
 examples:
   - Use representations for this task
   - Help me apply representations to my current project
-name_zh: "表象期刊匹配"
+name_zh: "《Representations》期刊匹配"
 description_zh: "判断新历史主义与跨学科文化分析稿件是否适合投加州大学出版社的 Representations：该刊要求从具体轶事、物件或档案片段向外展开论证，把文学与艺术放进历史语境中阅读，并遵循双向匿名审稿和体例要求。适合在选刊和改写引言框架时使用。"
 examples_zh:
   - "这篇关于维多利亚时期物质文化的稿子适不适合投 Representations？"

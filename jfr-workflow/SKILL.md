@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jfr workflow for this task
   - Help me apply jfr workflow to my current project
-name_zh: "金融研究项目流程"
+name_zh: "《金融研究》项目流程"
 description_zh: "梳理《金融研究》稿件的工作流路由：按当前阶段定位到匹配度、识别、机制、文献、图表、投稿或审稿回复等 jfr-* 子技能，并交叉引用同门期刊技能包。"
 examples_zh:
   - "我在写一篇冲《金融研究》的稿子，现在实证做完了，下一步该做什么？"

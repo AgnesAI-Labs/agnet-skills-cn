@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rje topic selection for this task
   - Help me apply rje topic selection to my current project
-name_zh: "RJE 兰德经济学杂志选题定位"
-description_zh: "检验研究问题是否符合《兰德经济学杂志》（RJE）刻意收窄的应用微观范围：受管制行业、反垄断与竞争、市场结构、企业战略与组织经济学，在投入完整写作前筛查契合度。"
+name_zh: "《The RAND Journal of Economics》选题定位"
+description_zh: "检验研究问题是否符合《The RAND Journal of Economics》（RJE）刻意收窄的应用微观范围：受管制行业、反垄断与竞争、市场结构、企业战略与组织经济学，在投入完整写作前筛查契合度。"
 examples_zh:
   - "我这个应用微观题目适不适合投 RJE？"
   - "这篇偏宏观的稿子还能投 RAND Journal of Economics 吗，帮我做范围检查"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use geb data analysis for this task
   - Help me apply geb data analysis to my current project
-name_zh: "博弈与经济行为数据分析"
+name_zh: "《Games and Economic Behavior》数据分析"
 description_zh: "分析 Games and Economic Behavior 稿件中的策略博弈实验数据或数值示例，适配该刊以理论为主、数据服务于理论的特点，包括检验均衡预测、拟合 QRE、level-k 等行为模型并构建可验证的算例。"
 examples_zh:
   - "我的 GEB 实验数据该怎么检验观察到的选择是否符合均衡预测？"

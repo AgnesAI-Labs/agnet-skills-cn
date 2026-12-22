@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cps research design for this task
   - Help me apply cps research design to my current project
-name_zh: "比较政治研究研究设计"
+name_zh: "《Comparative Political Studies》研究设计"
 description_zh: "为 CPS 稿件辩护研究设计：跨国与面板识别、案例比较与过程追踪、实验或多方法设计，核心是论证跨案例或跨时间变异带来的比较杠杆，适合回应审稿人对识别与案例选择的质疑。"
 examples_zh:
   - "审稿人说我的研究没有比较杠杆，帮我重写研究设计"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use csj related work for this task
   - Help me apply csj related work to my current project
-name_zh: "计算机科学相关工作与综述"
+name_zh: "《计算机科学》相关工作与综述"
 description_zh: "覆盖《计算机科学》研究长文的相关工作与该刊鼓励的综述投稿：长文部分按 delta 优先、按技术路线分组并收束到本文创新点；综述稿则讲范围与检索方法、分类框架、批判性比较和趋势展望，并规范 GB/T 7714—2015 中外文献著录。"
 examples_zh:
   - "帮我把《计算机科学》稿件的相关工作改成按技术路线分组、落到研究缺口的写法"

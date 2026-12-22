@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jme tables figures for this task
   - Help me apply jme tables figures to my current project
-name_zh: "货币经济学杂志图表制作"
+name_zh: "《Journal of Monetary Economics》图表制作"
 description_zh: "在 JME 严格的 40 页且图表合计不超过 10 个的限制下设计正文图表：脉冲响应图、方差分解、矩表，并决定哪些推到在线补充附录。"
 examples_zh:
   - "我的 JME 正文图表超 10 个了，帮我决定哪些留正文哪些移在线附录"

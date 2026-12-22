@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecopol writing style for this task
   - Help me apply ecopol writing style to my current project
-name_zh: "经济政策写作风格"
+name_zh: "《Economic Policy》写作风格"
 description_zh: "把 Economic Policy 稿件的行文从技术报告改成面向政策读者的写作：正文少术语少公式、把严谨推导放进附录，引言从政策问题而非计量设定切入，摘要说清政策制定者该得出什么结论。"
 examples_zh:
   - "我的 EP 论文引言一上来就是计量模型，帮我改成从政策问题切入的可读叙事"

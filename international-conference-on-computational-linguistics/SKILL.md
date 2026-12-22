@@ -16,7 +16,7 @@ tags:
 examples:
   - Use international conference on computational linguistics for this task
   - Help me apply international conference on computational linguistics to my current project
-name_zh: "COLING 计算语言学会议匹配"
+name_zh: "COLING 会议匹配"
 description_zh: "判断计算语言学、多语言 NLP、语义、句法、语言资源和语言技术论文是否适合投 COLING：要求语言学的根基与广泛的 NLP 相关性都清楚可见，并覆盖投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我的多语言句法分析论文适合投 COLING 吗？"

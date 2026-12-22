@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aaag rebuttal for this task
   - Help me apply aaag rebuttal to my current project
-name_zh: "美国地理学家协会会刊审稿回复"
-description_zh: "针对《美国地理学家协会会刊》的大修或小修决定信，起草给学科编辑和 1–3 位审稿人的逐条回复与修改说明。强调引用原话、编号回应、展示修订文本位置，并在不编造结果的前提下谨慎说明不同意之处。"
+name_zh: "《Annals of the American Association of Geographers》审稿回复"
+description_zh: "针对《Annals of the American Association of Geographers》的大修或小修决定信，起草给学科编辑和 1–3 位审稿人的逐条回复与修改说明。强调引用原话、编号回应、展示修订文本位置，并在不编造结果的前提下谨慎说明不同意之处。"
 examples_zh:
   - "收到 Annals 的大修决定，帮我把三位审稿人的意见逐条整理成回复信"
   - "两位审稿人一个偏定量一个偏定性的意见互相冲突，回复信该怎么协调？"

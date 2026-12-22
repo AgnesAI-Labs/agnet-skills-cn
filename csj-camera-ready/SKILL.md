@@ -15,7 +15,7 @@ tags:
 examples:
   - Use csj camera ready for this task
   - Help me apply csj camera ready to my current project
-name_zh: "计算机科学定稿与校样"
+name_zh: "《计算机科学》定稿与校样"
 description_zh: "稿件录用后按《计算机科学》流程完成清稿定稿与校样：中英文摘要和关键词终校、GB/T 7714—2015 顺序编码制参考文献、图表公式终检、版面费（第一作者为 CCF 会员享 8.5 折）、著作权协议，以及校样核对、勘误和排期沟通。"
 examples_zh:
   - "《计算机科学》录用通知下来了，帮我核对定稿的参考文献和图表格式"

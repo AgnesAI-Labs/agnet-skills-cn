@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpam workflow for this task
   - Help me apply jpam workflow to my current project
-name_zh: "JPAM 项目流程"
+name_zh: "《Journal of Policy Analysis and Management》项目流程"
 description_zh: "JPAM 投稿流程的入口路由器：根据稿件所处阶段和合适的文章类型（Feature、Point/Counterpoint、Methods for Policy Analysis、Policy Insights、Policy Retrospective）分流到对应的 JPAM 子技能。"
 examples_zh:
   - "刚开始写 JPAM 论文，不知道先用哪个子技能，帮我理一下阶段"

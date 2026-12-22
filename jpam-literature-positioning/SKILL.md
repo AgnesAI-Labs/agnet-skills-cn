@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpam literature positioning for this task
   - Help me apply jpam literature positioning to my current project
-name_zh: "JPAM 文献定位"
+name_zh: "《Journal of Policy Analysis and Management》文献定位"
 description_zh: "帮 JPAM 稿件在政策评估证据、经济政治学与公共管理文献以及政策项目记录中定位：说明证据空白与决策相关贡献，适合撰写或修改引言和相关工作部分。"
 examples_zh:
   - "审稿人说我的 JPAM 引言没接上政策评估文献，帮我重写定位"

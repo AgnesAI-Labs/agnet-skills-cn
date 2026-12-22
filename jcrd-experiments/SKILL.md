@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcrd experiments for this task
   - Help me apply jcrd experiments to my current project
-name_zh: "计算机研究与发展实验设计"
+name_zh: "《计算机研究与发展》实验设计"
 description_zh: "设计《计算机研究与发展》稿件的实验并呈现证据：从研究问题到证据的匹配、公开数据集与真实系统选择、可信基线与公平对比、指标与统计显著性、消融与敏感性分析、真实平台性能功耗度量，以及大模型和挖掘研究的防污染与来源固定。"
 examples_zh:
   - "帮我检查这篇投《计算机研究与发展》的系统论文实验，看基线对比和统计显著性够不够扎实"

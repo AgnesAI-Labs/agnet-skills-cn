@@ -15,8 +15,8 @@ tags:
 examples:
   - Use agricultural and forest meteorology for this task
   - Help me apply agricultural and forest meteorology to my current project
-name_zh: "农业与森林气象学期刊匹配"
-description_zh: "核实稿件是否契合 Elsevier 的《农业与森林气象学》（Agricultural and Forest Meteorology）：要求真正的陆面—大气过程贡献，涉及能量水分碳交换、微气象、涡度相关通量观测、物候及作物或森林与气候互作，并提示投稿前复核与退稿雷区。"
+name_zh: "《Agricultural and Forest Meteorology》期刊匹配"
+description_zh: "核实稿件是否契合 Elsevier 的《Agricultural and Forest Meteorology》：要求真正的陆面—大气过程贡献，涉及能量水分碳交换、微气象、涡度相关通量观测、物候及作物或森林与气候互作，并提示投稿前复核与退稿雷区。"
 examples_zh:
   - "我的农田蒸散观测研究适合投 Agricultural and Forest Meteorology 还是纯农学期刊？"
   - "这个只用气候模式模拟的论文为什么可能被 AFM 直接退稿？"

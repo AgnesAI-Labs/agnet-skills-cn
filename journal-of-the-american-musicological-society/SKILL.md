@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of the american musicological society for this task
   - Help me apply journal of the american musicological society to my current project
-name_zh: "美国音乐学学会期刊匹配"
+name_zh: "《Journal of the American Musicological Society》期刊匹配"
 description_zh: "判断历史音乐学稿件是否适合 Journal of the American Musicological Society，要求原创论点让音乐本身成为焦点，结合档案、文献与记谱证据并超越单一曲目，帮助把握论证标准、体例与审稿要求。"
 examples_zh:
   - "这篇巴赫手稿的档案研究适合投 Journal of the American Musicological Society 吗？"

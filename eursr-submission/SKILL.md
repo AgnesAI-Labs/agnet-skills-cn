@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eursr submission for this task
   - Help me apply eursr submission to my current project
-name_zh: "欧洲社会学评论投稿检查"
+name_zh: "《European Sociological Review》投稿检查"
 description_zh: "通过 ScholarOne Manuscripts 提交 ESR 前的最终核查：匿名稿准备、字数与摘要上限、牛津大学出版社作者-年份引文体例、数据可用性声明和复现包就绪情况。"
 examples_zh:
   - "明天要交 ESR 了，帮我检查匿名稿和字数上限"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use sf research design for this task
   - Help me apply sf research design to my current project
-name_zh: "《社会力量》研究设计"
-description_zh: "为《社会力量》稿件的研究设计提供论证支持，涵盖量化因果识别、形式人口学设计、比较历史与民族志的案例选择和过程追踪，以及网络与计算设计。"
+name_zh: "《Social Forces》研究设计"
+description_zh: "为《Social Forces》稿件的研究设计提供论证支持，涵盖量化因果识别、形式人口学设计、比较历史与民族志的案例选择和过程追踪，以及网络与计算设计。"
 examples_zh:
   - "审稿人质疑我的因果识别，按 Social Forces 的标准该怎么强化研究设计？"
   - "帮我检查这篇比较历史分析的案例选择和过程追踪设计是否够抗审"

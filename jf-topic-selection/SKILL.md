@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jf topic selection for this task
   - Help me apply jf topic selection to my current project
-name_zh: "JF 金融学杂志选题定位"
-description_zh: "判断一个研究问题是否够得上《金融学杂志》（JF）所要求的广泛兴趣与经济重要性，并帮助打磨框架：是留在 JF 还是改投 JFE、RFS 等专业刊。只测契合度与贡献，不设计实证。"
+name_zh: "《The Journal of Finance》选题定位"
+description_zh: "判断一个研究问题是否够得上《The Journal of Finance》（JF）所要求的广泛兴趣与经济重要性，并帮助打磨框架：是留在 JF 还是改投 JFE、RFS 等专业刊。只测契合度与贡献，不设计实证。"
 examples_zh:
   - "这个关于共同基金费率的问题够不够投 Journal of Finance，还是更适合 JFE？"
   - "想法本身不错但有点窄，怎么调整才符合 JF 的广泛读者定位？"

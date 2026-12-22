@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnasnexus significance for this task
   - Help me apply pnasnexus significance to my current project
-name_zh: "PNAS Nexus 意义声明"
+name_zh: "《PNAS Nexus》意义声明"
 description_zh: "撰写 PNAS Nexus 要求的意义声明：用 50–120 词平实语言向跨学科读者说明这项工作为何对科学和社会重要。研究报告和第二期注册报告都必须提交，且不能写成摘要的翻版。"
 examples_zh:
   - "帮我写一份 80 词左右的 PNAS Nexus Significance Statement"

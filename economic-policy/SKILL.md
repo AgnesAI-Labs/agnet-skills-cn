@@ -14,7 +14,7 @@ tags:
 examples:
   - Use economic policy for this task
   - Help me apply economic policy to my current project
-name_zh: "经济政策期刊匹配"
+name_zh: "《Economic Policy》期刊匹配"
 description_zh: "评估面向政策的欧洲经济学稿件是否适合投 Economic Policy：该刊通过经济政策小组会议和两位指定讨论人评审，偏好严肃且可读性强的实时政策分析，技能覆盖匹配度、格式规范与拒稿风险。"
 examples_zh:
   - "我这篇关于欧盟碳边境税的政策评估稿适合投 Economic Policy 吗？"

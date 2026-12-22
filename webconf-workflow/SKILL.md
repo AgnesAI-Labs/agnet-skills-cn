@@ -14,7 +14,7 @@ tags:
 examples:
   - Use webconf workflow for this task
   - Help me apply webconf workflow to my current project
-name_zh: "WWW 会议项目流程"
+name_zh: "WWW 项目流程"
 description_zh: "围绕 WWW 年度周期安排团队日历：秋季摘要与全文截止、假期周的审稿回复、一月出结果、同一届的短文和 Web4Good 后备窗口、会议时间大幅变动的预案以及被拒后的改投路径。"
 examples_zh:
   - "帮我们组按 WWW 的年度周期排一份投稿日历，把短文和 Web4Good 的后备窗口也标上"

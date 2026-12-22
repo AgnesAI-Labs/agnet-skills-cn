@@ -15,7 +15,7 @@ tags:
 examples:
   - Use pmla review process for this task
   - Help me apply pmla review process to my current project
-name_zh: "PMLA 审稿流程"
+name_zh: "《PMLA》审稿流程"
 description_zh: "了解 PMLA 如何评审论文：至少两位审稿人的匿名盲审、编辑委员会最终决定、顾问委员会报告、MLA 会员资格要求以及匿名如何维持，帮助投稿前预判审稿关注点。"
 examples_zh:
   - "帮我解释 PMLA 的盲审流程和编辑委员会在决定中的角色"

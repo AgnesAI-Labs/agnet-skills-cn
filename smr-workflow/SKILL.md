@@ -14,7 +14,7 @@ tags:
 examples:
   - Use smr workflow for this task
   - Help me apply smr workflow to my current project
-name_zh: "SMR 项目流程"
+name_zh: "《Sociological Methods & Research》项目流程"
 description_zh: "串起 SMR 稿件从方法贡献匹配、推导与性质、蒙特卡洛模拟、实证示例、软件发布到 ScholarOne 投稿、双匿名评审和回复的全流程，根据当前阶段路由到对应 smr-* 技能。"
 examples_zh:
   - "我要投 SMR，帮我排一下从选题到回复的完整流程"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use world economic papers for this task
   - Help me apply world economic papers to my current project
-name_zh: "世界经济文汇投稿匹配"
+name_zh: "《世界经济》文汇投稿匹配"
 description_zh: "面向复旦大学《世界经济文汇》的选刊与改写工具，梳理该刊国际经济、国际金融与开放宏观的选题偏好、双向匿名审稿、摘要 200 字与 3 个关键词、音序参考文献等体例及高频拒稿风险。"
 examples_zh:
   - "帮我看看这篇国际金融论文投《世界经济文汇》的参数：摘要字数、关键词和参考文献排序"

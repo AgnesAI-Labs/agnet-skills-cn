@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama cardiology for this task
   - Help me apply jama cardiology to my current project
-name_zh: "JAMA 心脏病学期刊匹配"
+name_zh: "《JAMA Cardiology》期刊匹配"
 description_zh: "评估心脏病学研究是否适合投向 JAMA Cardiology，涵盖栏目定位、心血管试验与结局证据门槛、报告规范和试验注册要求、JAMA Network 版式与投稿前复核，并给出桌拒风险判断；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我这篇心衰随机试验，帮我评估适不适合投 JAMA Cardiology"

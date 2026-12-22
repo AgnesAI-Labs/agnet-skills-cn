@@ -14,8 +14,8 @@ tags:
 examples:
   - Use sf workflow for this task
   - Help me apply sf workflow to my current project
-name_zh: "《社会力量》项目流程"
-description_zh: "《社会力量》稿件全周期入口，按当前所处阶段路由到对应子技能，并始终提醒保持面向广泛社会科学读者、含参考文献1万字上限和10个图表面板的限制。"
+name_zh: "《Social Forces》项目流程"
+description_zh: "《Social Forces》稿件全周期入口，按当前所处阶段路由到对应子技能，并始终提醒保持面向广泛社会科学读者、含参考文献1万字上限和10个图表面板的限制。"
 examples_zh:
   - "我刚决定投 Social Forces，按投稿生命周期下一步该做什么？"
   - "帮我规划 Social Forces 投稿全流程，提醒1万字含文献和10面板限制"

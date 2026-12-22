@@ -15,8 +15,8 @@ tags:
 examples:
   - Use popdevr tables figures for this task
   - Help me apply popdevr tables figures to my current project
-name_zh: "人口与发展评论图表制作"
-description_zh: "《人口与发展评论》（PDR）稿件的表与图制作：人口金字塔、年龄分布、生存曲线、预测扇形图和跨国比较图，使图表自足可读，能把人口格局及其发展含义传达给经济学或环境领域的广泛读者。"
+name_zh: "《Population and Development Review》图表制作"
+description_zh: "《Population and Development Review》（PDR）稿件的表与图制作：人口金字塔、年龄分布、生存曲线、预测扇形图和跨国比较图，使图表自足可读，能把人口格局及其发展含义传达给经济学或环境领域的广泛读者。"
 examples_zh:
   - "帮我按 PDR 规范设计人口金字塔和预测扇形图，并标注清楚"
   - "这篇 PDR 稿件的跨国比较表该怎么精简得让非人口学家也看得懂？"

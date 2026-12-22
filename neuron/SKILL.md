@@ -13,7 +13,7 @@ tags:
 examples:
   - Use neuron for this task
   - Help me apply neuron to my current project
-name_zh: "《神经元》期刊匹配"
+name_zh: "《Neuron》期刊匹配"
 description_zh: "神经科学稿件能否进入 Cell Press 的 Neuron，关键在于是否做出跨越分子、突触、环路到认知行为的概念性推进，尤其青睐把机制与环路功能或行为连起来的研究。技能覆盖期刊定位、成果框定、方法与证据门槛、写作风格及直接拒稿风险。"
 examples_zh:
   - "我这篇只做了一个模型系统的神经环路研究，够不够投 Neuron？"

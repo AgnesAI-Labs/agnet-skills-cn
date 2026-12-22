@@ -14,8 +14,8 @@ tags:
 examples:
   - Use restat identification for this task
   - Help me apply restat identification to my current project
-name_zh: "REStat 经济学与统计学评论识别策略"
-description_zh: "当《经济学与统计学评论》（REStat）稿件的识别或测量成为瓶颈时，按该刊应用计量与测量并重的标准检验 DID、RD、IV、份额移动设计，以及测量误差和新指标构造问题，并在图表定稿前把设计打磨可信。"
+name_zh: "《The Review of Economics and Statistics》识别策略"
+description_zh: "当《The Review of Economics and Statistics》（REStat）稿件的识别或测量成为瓶颈时，按该刊应用计量与测量并重的标准检验 DID、RD、IV、份额移动设计，以及测量误差和新指标构造问题，并在图表定稿前把设计打磨可信。"
 examples_zh:
   - "帮我压力测试这篇 REStat 稿件的份额移动设计，审稿人可能怎么质疑外生性？"
   - "我的核心变量测量误差很严重，按 REStat 标准该怎么处理才能过关？"

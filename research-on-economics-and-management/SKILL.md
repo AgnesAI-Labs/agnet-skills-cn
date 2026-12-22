@@ -15,7 +15,7 @@ tags:
 examples:
   - Use research on economics and management for this task
   - Help me apply research on economics and management to my current project
-name_zh: "经济与管理研究期刊定位"
+name_zh: "《经济与管理研究》期刊定位"
 description_zh: "评估中文经管稿是否适合投《经济与管理研究》（首都经济贸易大学主办、1980 年创刊的北大核心/CSSCI 月刊）：该刊强调中国社会经济现实问题及有理论或现实意义的结论，不收任何费用，处理期约六个月，可据此检查选题框架、写作体例与投稿风险。"
 examples_zh:
   - "帮我评估这篇城市公共政策实证稿适不适合投《经济与管理研究》"

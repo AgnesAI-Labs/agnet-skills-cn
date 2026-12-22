@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jel writing style for this task
   - Help me apply jel writing style to my current project
-name_zh: "经济文献杂志写作风格"
-description_zh: "《经济文献杂志》综述要写出权威、可读、长文且有路标的风格：面向非本领域经济学家讲授该领域，开头有力度，摘要写成综述式摘要而非「我们发现」式论文摘要。"
+name_zh: "《Journal of Economic Literature》写作风格"
+description_zh: "《Journal of Economic Literature》综述要写出权威、可读、长文且有路标的风格：面向非本领域经济学家讲授该领域，开头有力度，摘要写成综述式摘要而非「我们发现」式论文摘要。"
 examples_zh:
   - "我的 JEL 综述开头铺陈太多，帮我按综述口吻重写引言"
   - "把这篇综述的摘要改成 JEL 风格，让别人一眼看出领域全貌"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use bjps workflow for this task
   - Help me apply bjps workflow to my current project
-name_zh: "BJPS 投稿流程"
+name_zh: "《British Journal of Political Science》投稿流程"
 description_zh: "作为 British Journal of Political Science 投稿入口，根据稿件阶段和三种格式（Research Article、Letter、Comment）路由到相应的 BJPS 子技能，不负责撰写内容。"
 examples_zh:
   - "准备投 BJPS，第一步该用哪个子技能？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aas author response for this task
   - Help me apply aas author response to my current project
-name_zh: "自动化学报退修答复"
+name_zh: "《自动化学报》退修答复"
 description_zh: "针对《自动化学报》外审意见撰写退修说明和逐条答复信：给出复述意见—回应—落点三段式、改前改后对照、大修重送审与小修的差异化策略、对分歧意见的礼貌据理回应，以及保持双盲的匿名口径和按编辑部期限组织修改稿。"
 examples_zh:
   - "收到《自动化学报》大修意见了，帮我把三位审稿专家的意见逐条整理成答复信"

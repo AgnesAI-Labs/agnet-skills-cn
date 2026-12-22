@@ -14,7 +14,7 @@ tags:
 examples:
   - Use wber rebuttal for this task
   - Help me apply wber rebuttal to my current project
-name_zh: "世界银行经济评论审稿回复"
+name_zh: "《The World Bank Economic Review》审稿回复"
 description_zh: "收到 WBER 决定信（R&R 或 reject-with-encouragement）后制定回复信策略：区分编辑与审稿人的要求哪些是硬性的，安排新分析的先后顺序，并针对识别型与政策型两类审稿人逐一撰写点对点回复；只规划修订，不代跑新分析。"
 examples_zh:
   - "WBER 给了 R&R，两个审稿人一个要补识别检验一个要政策解读，怎么排优先级？"

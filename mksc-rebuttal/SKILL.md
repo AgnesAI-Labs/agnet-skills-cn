@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mksc rebuttal for this task
   - Help me apply mksc rebuttal to my current project
-name_zh: "营销科学审稿回复"
+name_zh: "《Marketing Science》审稿回复"
 description_zh: "在 Marketing Science 修改再投后起草修订与回复信：针对高级编辑、副编辑和审稿人的意见逐条回应，聚焦假设、识别、反事实、计算和复现等争议，在多轮评审中协调互相冲突的审稿要求。"
 examples_zh:
   - "Marketing Science 给了 revise and resubmit，帮我按审稿人关于识别和反事实的质疑写逐条回复"

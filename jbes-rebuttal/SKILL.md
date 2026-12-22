@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jbes rebuttal for this task
   - Help me apply jbes rebuttal to my current project
-name_zh: "《商业与经济统计杂志》审稿回复"
-description_zh: "收到《商业与经济统计杂志》（JBES）修改或大修决定后，为方法论文组织修订与回复策略，优先回应处理副主编的信和审稿专家意见；不负责重跑分析。"
+name_zh: "《Journal of Business & Economic Statistics》审稿回复"
+description_zh: "收到《Journal of Business & Economic Statistics》（JBES）修改或大修决定后，为方法论文组织修订与回复策略，优先回应处理副主编的信和审稿专家意见；不负责重跑分析。"
 examples_zh:
   - "收到 JBES 的修改决定，帮我按处理副主编的信排修订策略并起草回复"
   - "两位 JBES 方法审稿人要求冲突，帮我决定怎么回复和取舍"

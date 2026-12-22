@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sci fit for this task
   - Help me apply sci fit to my current project
-name_zh: "《科学》期刊匹配评估"
+name_zh: "《Science》期刊匹配评估"
 description_zh: "在动笔前检验研究成果能否通过 Science（AAAS）的编辑初筛：是否具有跨学科的广泛意义与普遍兴趣，并帮助判断该投 Science、Science Advances 还是专业期刊。"
 examples_zh:
   - "这篇成果够不够 Science 的广泛兴趣门槛，还是该投 Science Advances？"

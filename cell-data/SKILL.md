@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell data for this task
   - Help me apply cell data to my current project
-name_zh: "《细胞》数据与代码存缴"
+name_zh: "《Cell》数据与代码存缴"
 description_zh: "为 Cell 稿件制定数据与代码存缴计划，并撰写放在 STAR Methods 资源可用性下的 Data and Code Availability 声明：选好认可的数据库、投稿时就提供登录号或 DOI，按 Cell 的三条式可用性格式写清，以 Mendeley Data 为默认库。"
 examples_zh:
   - "Cell 投稿前帮我写 STAR Methods 里的数据与代码可用性声明"

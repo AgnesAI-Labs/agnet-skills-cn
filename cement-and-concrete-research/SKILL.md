@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cement and concrete research for this task
   - Help me apply cement and concrete research to my current project
-name_zh: "水泥与混凝土研究期刊定位"
+name_zh: "《Cement and Concrete Research》期刊定位"
 description_zh: "判断水泥基材料稿件是否适合 Cement and Concrete Research：解读该刊的材料科学定位、机制与表征并重的门槛、与配合比优化类研究的区别、表征严谨性、行文体例、官方投稿复核及桌拒判据。"
 examples_zh:
   - "我的水泥水化机理稿件适合投 Cement and Concrete Research 吗？"

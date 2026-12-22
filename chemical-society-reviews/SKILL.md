@@ -15,7 +15,7 @@ tags:
 examples:
   - Use chemical society reviews for this task
   - Help me apply chemical society reviews to my current project
-name_zh: "化学学会评论期刊定位"
+name_zh: "《Chemical Society Reviews》期刊定位"
 description_zh: "判断化学综述或教程综述是否适合 RSC 旗下的 Chemical Society Reviews：解读该刊只发综述类文章、不做原始研究，许多重要综述为约稿，以及其定位、框架、行文体例和桌拒判据。"
 examples_zh:
   - "我的教程综述适合投 Chem Soc Rev 吗？该准备到什么程度？"

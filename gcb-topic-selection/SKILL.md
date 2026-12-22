@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gcb topic selection for this task
   - Help me apply gcb topic selection to my current project
-name_zh: "全球变化生物学选题定位"
+name_zh: "《Global Change Biology》选题定位"
 description_zh: "判断研究想法是否适合 Global Change Biology 并打磨其意义：该刊要求全球变化驱动与生物系统响应之间存在具有跨系统广泛相关性的机理联系，技能帮助在投入设计前检验契合度。"
 examples_zh:
   - "我的研究能讲清全球变化驱动因子和生物响应的机理联系吗，适合 GCB 吗？"

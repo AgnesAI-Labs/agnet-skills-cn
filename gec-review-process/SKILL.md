@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gec review process for this task
   - Help me apply gec review process to my current project
-name_zh: "全球环境变化审稿流程"
+name_zh: "《Global Environmental Change》审稿流程"
 description_zh: "解释 Global Environmental Change 的双盲评审与决策过程：编辑先筛选范围和社会科学契合度，再由多位外部审稿人评估，并说明其决定类别与社会维度贡献的常见拒稿原因。"
 examples_zh:
   - "GEC 的编辑初筛最看重什么，哪些稿件会因缺少社会科学贡献被拒？"

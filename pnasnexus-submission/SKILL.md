@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnasnexus submission for this task
   - Help me apply pnasnexus submission to my current project
-name_zh: "PNAS Nexus 投稿检查"
+name_zh: "《PNAS Nexus》投稿检查"
 description_zh: "PNAS Nexus 提交前的最终预检清单：逐项核对匹配度、开放获取费用与许可、文章类型与篇幅、意义声明、摘要、分类、图表、统计、数据代码、参考文献和必备文件，也覆盖 PNAS 转投情形并给出投稿信模板与 GO/NO-GO 结论。"
 examples_zh:
   - "明天要在 PNAS Nexus 系统提交，帮我跑一遍完整预检"

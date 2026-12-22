@@ -15,7 +15,7 @@ tags:
 examples:
   - Use imfer replication package for this task
   - Help me apply imfer replication package to my current project
-name_zh: "IMF Economic Review 复现包"
+name_zh: "《IMF Economic Review》复现包"
 description_zh: "为 IMF Economic Review 稿件打包数据和代码复现包：处理 IMF 项目数据、央行微观数据等受限来源的获取路径，记录跨国数据来源谱系与版本，固定环境与随机种子，让复现在部分输入不可分发时仍原则上可行。"
 examples_zh:
   - "我的 IMF Economic Review 稿件用了受限的央行数据，复现包该怎么组织数据可用性说明？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ectheory writing style for this task
   - Help me apply ectheory writing style to my current project
-name_zh: "计量经济学理论写作规范"
+name_zh: "《Econometric Theory》写作规范"
 description_zh: "打磨 Econometric Theory 稿件的行文、记号与证明叙述：统一定理-证明结构中的符号、保持证明路线图清晰、采用 APA 作者-年份引用，并满足 ET 排版规格（11pt、1.5 倍行距、1.25 英寸页边距、200 词摘要、40 字符页眉）。"
 examples_zh:
   - "我的证明写得像一堵符号墙，帮我按 Econometric Theory 的风格重排定理和引理的叙述"

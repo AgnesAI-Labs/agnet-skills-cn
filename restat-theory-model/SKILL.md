@@ -15,8 +15,8 @@ tags:
 examples:
   - Use restat theory model for this task
   - Help me apply restat theory model to my current project
-name_zh: "REStat 经济学与统计学评论理论模型"
-description_zh: "帮《经济学与统计学评论》（REStat）稿件把握理论与模型的恰当分量：让模型用于界定估计对象、约束经济解释或给出反事实，而不喧宾夺主成为全文主角。适合纠结是否上结构模型或回应审稿人“机制是什么”时使用。"
+name_zh: "《The Review of Economics and Statistics》理论模型"
+description_zh: "帮《The Review of Economics and Statistics》（REStat）稿件把握理论与模型的恰当分量：让模型用于界定估计对象、约束经济解释或给出反事实，而不喧宾夺主成为全文主角。适合纠结是否上结构模型或回应审稿人“机制是什么”时使用。"
 examples_zh:
   - "REStat 审稿人问机制是什么，帮我判断要不要加一个轻量模型"
   - "我的模型部分写得太长，抢了实证主角，帮我把它精简到恰当分量"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use economic problems for this task
   - Help me apply economic problems to my current project
-name_zh: "经济问题投稿定位"
+name_zh: "《经济问题》投稿定位"
 description_zh: "帮助判断中文经济管理稿件是否适合投《经济问题》：覆盖区域经济、财政金融、产业发展等方向，核对不收审稿费版面费的政策、约两个月无回复可另投的审稿周期，以及摘要格式和高频拒稿风险。"
 examples_zh:
   - "我这篇山西区域产业政策的论文适不适合投《经济问题》？"

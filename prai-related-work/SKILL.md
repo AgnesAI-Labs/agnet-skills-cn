@@ -15,7 +15,7 @@ tags:
 examples:
   - Use prai related work for this task
   - Help me apply prai related work to my current project
-name_zh: "模式识别与人工智能相关工作"
+name_zh: "《模式识别与人工智能》相关工作"
 description_zh: "为《模式识别与人工智能》（PR&AI）论文撰写相关工作并确立创新性：本刊要求原创增量，相关工作要围绕本文相对最接近工作的 delta 来组织，而不是罗列文献；内容涵盖如何在视觉、NLP、机器学习语境中定位增量、按 GB/T 7714 引用中英文文献并给中文文献英文对照，以及规避漏引近作和综述式罗列。"
 examples_zh:
   - "帮我改写这篇 PR&AI 论文的相关工作，突出相对最接近方法的新意而不是罗列文献"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ci topic selection for this task
   - Help me apply ci topic selection to my current project
-name_zh: "Critical Inquiry 选题定位"
+name_zh: "《Critical Inquiry》选题定位"
 description_zh: "判断项目是否适合 Critical Inquiry 并确定投稿体裁：该刊是艺术与人文学科批评理论的跨学科旗舰，不隶属任何学派或学科，通过标准是跨越单一领域的理论介入，而不是子领域的新颖性或单纯细读。"
 examples_zh:
   - "这个研究够不够投 Critical Inquiry，还是只适合专业期刊？"

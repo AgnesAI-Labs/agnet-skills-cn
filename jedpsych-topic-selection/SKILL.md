@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jedpsych topic selection for this task
   - Help me apply jedpsych topic selection to my current project
-name_zh: "教育心理学杂志选题定位"
-description_zh: "判断一项教育心理学研究是否适合投《教育心理学杂志》：该刊要求关于学习与教学、对真实教育场景有意义的原创实证心理研究，通常不发表单一量表信效度研究。"
+name_zh: "《Journal of Educational Psychology》选题定位"
+description_zh: "判断一项教育心理学研究是否适合投《Journal of Educational Psychology》：该刊要求关于学习与教学、对真实教育场景有意义的原创实证心理研究，通常不发表单一量表信效度研究。"
 examples_zh:
   - "我这个项目是实验室里的记忆实验，够不够资格投教育心理学杂志"
   - "帮我评估这个教育干预选题适不适合教育心理学杂志，还是更适合别的刊"

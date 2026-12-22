@@ -16,7 +16,7 @@ tags:
 examples:
   - Use asian conference on machine learning for this task
   - Help me apply asian conference on machine learning to my current project
-name_zh: "ACML 亚洲机器学习会议匹配"
+name_zh: "ACML 会议匹配"
 description_zh: "判断机器学习方法、理论或应用研究是否适合投亚洲机器学习会议（ACML）这一亚太地区国际会议，覆盖选会定位、贡献框架、证据门槛、投稿周期核对、审稿回复策略和初审拒稿风险。"
 examples_zh:
   - "我这篇机器学习理论论文投 ACML 合适还是投 ICML？"

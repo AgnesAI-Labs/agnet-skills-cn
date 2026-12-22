@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acta materialia for this task
   - Help me apply acta materialia to my current project
-name_zh: "Acta Materialia 期刊匹配"
+name_zh: "《Acta Materialia》期刊匹配"
 description_zh: "判断结构材料与物理冶金类稿件是否适合 Acta Materialia：关注加工—微观组织—性能—服役之间的定量机理关系，区分与 Scripta Materialia 及功能材料期刊的分流，并给出表征严谨性、文风与桌拒判断。"
 examples_zh:
   - "我的新合金论文只有性能提升没有机理，适合投 Acta Materialia 还是 Scripta？"

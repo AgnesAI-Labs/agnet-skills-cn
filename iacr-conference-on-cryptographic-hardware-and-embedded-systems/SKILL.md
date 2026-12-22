@@ -18,7 +18,7 @@ tags:
 examples:
   - Use iacr conference on cryptographic hardware and embedded systems for this task
   - Help me apply iacr conference on cryptographic hardware and embedded systems to my current project
-name_zh: "IACR CHES 密码硬件与嵌入式安全会议匹配"
+name_zh: "IACR CHES 会议匹配"
 description_zh: "判断计算机安全稿件是否适合 IACR 密码硬件与嵌入式系统会议（CHES）：该会聚焦密码硬件、侧信道、嵌入式安全、实现攻击与防护，要求精确的泄漏模型和可复现的硬件证据，并梳理贡献框定、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇关于 AES 掩码实现功耗侧信道分析的论文适合投 CHES 吗？"

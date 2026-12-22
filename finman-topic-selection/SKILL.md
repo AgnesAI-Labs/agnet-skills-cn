@@ -15,7 +15,7 @@ tags:
 examples:
   - Use finman topic selection for this task
   - Help me apply finman topic selection to my current project
-name_zh: "财务管理选题定位"
+name_zh: "《Financial Management》选题定位"
 description_zh: "在文献与设计工作之前判断选题是否适合 Financial Management，评估其一般性金融意义、时效性以及对企业管理者和市场的实际价值，避免过于专门或已过时的话题。"
 examples_zh:
   - "这个选题对 Financial Management 来说够不够一般性，还是只能投专门期刊？"

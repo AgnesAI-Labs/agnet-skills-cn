@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ijoc contribution framing for this task
   - Help me apply ijoc contribution framing to my current project
-name_zh: "IJOC 贡献凝练"
+name_zh: "《INFORMS Journal on Computing》贡献凝练"
 description_zh: "当 INFORMS Journal on Computing（IJOC）稿件的计算或方法论贡献不够锋利、读起来像应用论文时，把它凝练成可证伪的一句话贡献，写清方法新在哪、提升多少、证据来自何种实验，不代跑实验。"
 examples_zh:
   - "我的 IJOC 论文引言读起来像应用成果，帮我提炼出计算方法层面的贡献"

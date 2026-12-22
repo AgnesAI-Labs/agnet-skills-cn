@@ -14,7 +14,7 @@ tags:
 examples:
   - Use studies in science of science for this task
   - Help me apply studies in science of science to my current project
-name_zh: "科学学研究期刊匹配"
+name_zh: "《科学学研究》期刊匹配"
 description_zh: "评估科学学或创新研究稿件是否适合投《科学学研究》：围绕科学计量、知识网络、创新理论、科研评价与科研组织等方向，评估理论和方法贡献、匿名评审要求与期刊定位，并提示直接拒稿风险和改投方向。"
 examples_zh:
   - "这篇用知识网络做科研评价的稿子投《科学学研究》合不合适"

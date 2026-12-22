@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cpa submission for this task
   - Help me apply cpa submission to my current project
-name_zh: "中国行政管理投稿检查"
+name_zh: "《中国行政管理》投稿检查"
 description_zh: "向《中国行政管理》投稿前做最终预检：格式、匿名、参考文献、查重、作者信息、人类被试与质性数据伦理和补充文件，并提示到官网核对当年字数与摘要等易变数字。"
 examples_zh:
   - "明天要投《中国行政管理》，帮我做最后一次投稿前检查"

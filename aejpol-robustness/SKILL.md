@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aejpol robustness for this task
   - Help me apply aejpol robustness to my current project
-name_zh: "AEJ 经济政策稳健性检验"
-description_zh: "围绕《美国经济杂志：经济政策》（AEJ: Economic Policy）的核心政策估计，按威胁类型组织稳健性检验：规格、样本、推断与识别威胁，重点证明政策结论（如每就业成本或 MVPF）而非单个系数稳定。"
+name_zh: "《American Economic Journal: Economic Policy》稳健性检验"
+description_zh: "围绕《American Economic Journal: Economic Policy》（AEJ: Economic Policy）的核心政策估计，按威胁类型组织稳健性检验：规格、样本、推断与识别威胁，重点证明政策结论（如每就业成本或 MVPF）而非单个系数稳定。"
 examples_zh:
   - "我的政策效应换规格就变号，按 AEJ Policy 的要求该做哪些稳健性检验？"
   - "帮我把聚类方式和多重结果的推断问题补成一套稳健性方案"

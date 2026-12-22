@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nbr submission for this task
   - Help me apply nbr submission to my current project
-name_zh: "南开管理评论投稿检查"
+name_zh: "《南开管理评论》投稿检查"
 description_zh: "投稿《南开管理评论》前的提交清单核对：关键词 3–6 个、正文 1.5–2 万字、中英文标题摘要、顺序编号参考文献不超过 60 篇、投稿信和作者简历附件、官网采编系统、匿名与文档规范。"
 examples_zh:
   - "明天投《南开管理评论》，帮我核一遍关键词、字数、参考文献和附件清单"

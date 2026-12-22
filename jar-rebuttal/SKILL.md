@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jar rebuttal for this task
   - Help me apply jar rebuttal to my current project
-name_zh: "《会计研究杂志》审稿回复"
-description_zh: "在《会计研究杂志》（JAR）修改再投后规划修订并撰写逐条回复，优先回应高级编辑关于识别、渠道与测量的一阶关切，并同步更新必需的数据与代码包。"
+name_zh: "《Journal of Accounting Research》审稿回复"
+description_zh: "在《Journal of Accounting Research》（JAR）修改再投后规划修订并撰写逐条回复，优先回应高级编辑关于识别、渠道与测量的一阶关切，并同步更新必需的数据与代码包。"
 examples_zh:
   - "收到 JAR 的 revise and resubmit，帮我按高级编辑关切排修订计划并写回复"
   - "JAR 审稿人意见互相矛盾，帮我判断哪些必须改，并起草逐条回复"

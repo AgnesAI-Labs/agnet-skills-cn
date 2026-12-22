@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jqte econometric methods for this task
   - Help me apply jqte econometric methods to my current project
-name_zh: "数量经济技术经济研究计量方法"
+name_zh: "《数量经济技术经济研究》计量方法"
 description_zh: "把关《数量经济技术经济研究》稿件的计量核心：时间序列、协整、混频、VAR/SVAR、状态空间或宏观面板的模型设定，要求单位根、协整等诊断和滞后阶论证到位。适合方法本身即贡献而非因果识别的论文。"
 examples_zh:
   - "我的稿件用 VAR 和协整，帮我把单位根、滞后阶和识别约束交代清楚"

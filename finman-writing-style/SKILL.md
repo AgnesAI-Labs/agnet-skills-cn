@@ -14,7 +14,7 @@ tags:
 examples:
   - Use finman writing style for this task
   - Help me apply finman writing style to my current project
-name_zh: "财务管理写作风格"
+name_zh: "《Financial Management》写作风格"
 description_zh: "按 Financial Management “让人真正读下去”的品牌打磨摘要、引言和正文表达，面向一般金融读者与实务人士，把想法和管理或市场意义放在前面，避免写成密不透风的技术报告。"
 examples_zh:
   - "我的 Financial Management 论文摘要只写了做了什么，帮我改成突出读者为什么关心"

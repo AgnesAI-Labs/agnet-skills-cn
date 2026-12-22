@@ -15,8 +15,8 @@ tags:
 examples:
   - Use artbull scholarly positioning for this task
   - Help me apply artbull scholarly positioning to my current project
-name_zh: "艺术通报学术史定位"
-description_zh: "把《艺术通报》文章放进艺术史学术史和既有文献中：展示对作品、艺术家或问题既往解释与争论的了解，说明新意所在和方法立场，而不只是引用与单件作品相关的几篇文献。"
+name_zh: "《The Art Bulletin》学术史定位"
+description_zh: "把《The Art Bulletin》文章放进艺术史学术史和既有文献中：展示对作品、艺术家或问题既往解释与争论的了解，说明新意所在和方法立场，而不只是引用与单件作品相关的几篇文献。"
 examples_zh:
   - "审稿人说我的艺术通报稿子忽略了关键研究又高估了新意，帮我重写学术史定位"
   - "帮我梳理这件作品的既往解释传统，并说清我的研究与它们的区别"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhe tables figures for this task
   - Help me apply jhe tables figures to my current project
-name_zh: "JHE 健康经济学杂志图表规范"
-description_zh: "为《健康经济学杂志》（JHE）稿件构建或修改图表，让健康政策结果一眼可读、制度与识别逻辑可见：精简小数位、突出政策效应，并用事件研究、RDD 或第一阶段图承载识别。"
+name_zh: "《Journal of Health Economics》图表规范"
+description_zh: "为《Journal of Health Economics》（JHE）稿件构建或修改图表，让健康政策结果一眼可读、制度与识别逻辑可见：精简小数位、突出政策效应，并用事件研究、RDD 或第一阶段图承载识别。"
 examples_zh:
   - "我的 JHE 主表小数位太多、标题不突出，帮我重做成一眼看得懂政策效应的表"
   - "帮我把第一阶段的 RD 图改成能直观展示识别逻辑的版本"

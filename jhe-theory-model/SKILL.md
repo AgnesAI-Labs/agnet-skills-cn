@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhe theory model for this task
   - Help me apply jhe theory model to my current project
-name_zh: "JHE 健康经济学杂志理论模型"
-description_zh: "当《健康经济学杂志》（JHE）稿件需要模型来解释估计或做反事实时，梳理保险需求与选择、支付规则下的供方行为或健康生产与人力资本框架，并约束概念框架的设定。"
+name_zh: "《Journal of Health Economics》理论模型"
+description_zh: "当《Journal of Health Economics》（JHE）稿件需要模型来解释估计或做反事实时，梳理保险需求与选择、支付规则下的供方行为或健康生产与人力资本框架，并约束概念框架的设定。"
 examples_zh:
   - "我的约化式估计需要模型才能解读成福利效应，该搭什么样的需求与选择模型？"
   - "帮我按 DRG 或按人头付费的支付响应模型设计一个供方行为反事实"

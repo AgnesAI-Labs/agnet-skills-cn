@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of health economics for this task
   - Help me apply journal of health economics to my current project
-name_zh: "JHE 健康经济学期刊匹配"
+name_zh: "《Journal of Health Economics》期刊匹配"
 description_zh: "评估医疗市场、保险、医疗服务提供者行为与健康政策类稿件是否匹配 Journal of Health Economics（JHE）的定位，强调用可信识别和经济机制回答实质健康经济学问题，并给出框定、方法和投稿前检查建议。"
 examples_zh:
   - "这篇医保支付改革的实证稿能投 Journal of Health Economics 吗？"

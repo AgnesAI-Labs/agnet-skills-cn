@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jleo rebuttal for this task
   - Help me apply jleo rebuttal to my current project
-name_zh: "法律经济学与组织杂志审稿回复"
+name_zh: "《Journal of Law, Economics, and Organization》审稿回复"
 description_zh: "JLEO 决定信到达后规划回复：协调一位偏理论、一位偏实证的制度经济学审稿人，处理对制度机制或治理选择的识别质疑，写出逐条回复和可信的返修方案。"
 examples_zh:
   - "JLEO 两位审稿人一个要更多理论一个要更多实证，帮我梳理回复思路"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asr data and transparency for this task
   - Help me apply asr data and transparency to my current project
-name_zh: "美国社会学评论数据透明与共享"
+name_zh: "《American Sociological Review》数据透明与共享"
 description_zh: "按美国社会学学会数据共享政策准备 American Sociological Review 稿件的材料，说明哪些数据与文档应共享、如何处理保密与专有豁免，并如实撰写数据可用性声明。"
 examples_zh:
   - "ASR 要求的数据共享声明怎么写，哪些数据可以因保密不公开？"

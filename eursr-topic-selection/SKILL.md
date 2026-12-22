@@ -15,7 +15,7 @@ tags:
 examples:
   - Use eursr topic selection for this task
   - Help me apply eursr topic selection to my current project
-name_zh: "欧洲社会学评论选题定位"
+name_zh: "《European Sociological Review》选题定位"
 description_zh: "判断社会学项目是否适合投欧洲定量社会学旗舰期刊 ESR，以及应写完整 Article、Comment/Reply 还是 Data Brief；检验标准是能否用严谨的比较或纵向定量设计研究可迁移的机制。"
 examples_zh:
   - "我这个跨国社会学研究适合投 ESR 吗？"

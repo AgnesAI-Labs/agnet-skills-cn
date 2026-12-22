@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nature ecology and evolution for this task
   - Help me apply nature ecology and evolution to my current project
-name_zh: "《自然·生态与演化》期刊匹配"
+name_zh: "《Nature Ecology & Evolution》期刊匹配"
 description_zh: "生态学或进化生物学稿件能否投 Nature Ecology & Evolution：强调重塑领域认识的观念突破而非增量实证，要求结论在焦点系统或类群之外同样有意义，并核对证据与初筛风险。"
 examples_zh:
   - "我这篇系统发育研究投 Nature Ecology & Evolution 够不够概念突破？"

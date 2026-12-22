@@ -15,8 +15,8 @@ tags:
 examples:
   - Use trends in ecology and evolution for this task
   - Help me apply trends in ecology and evolution to my current project
-name_zh: "生态学与进化趋势期刊匹配"
-description_zh: "判断生态学或进化生物学综述是否适合投《生态学与进化趋势》（TREE）。该刊不发表原创研究，只登综述、观点与论坛文章，要求对某领域做前瞻性综合并框定新兴方向；技能覆盖定位框定、证据尺度、体例与桌拒风险。"
+name_zh: "《Trends in Ecology & Evolution》期刊匹配"
+description_zh: "判断生态学或进化生物学综述是否适合投《Trends in Ecology & Evolution》（TREE）。该刊不发表原创研究，只登综述、观点与论坛文章，要求对某领域做前瞻性综合并框定新兴方向；技能覆盖定位框定、证据尺度、体例与桌拒风险。"
 examples_zh:
   - "我这篇关于城市生态学新方向的综述投 TREE 合不合适？"
   - "Trends in Ecology & Evolution 只收综述和观点，帮我检查文章的框架和前瞻性"

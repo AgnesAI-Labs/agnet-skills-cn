@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rof data analysis for this task
   - Help me apply rof data analysis to my current project
-name_zh: "RoF 金融评论数据分析"
-description_zh: "审计《金融评论》（RoF）的实证或理论分析：样本构建、变量定义、缩尾处理、识别检验、资产定价测试、公司金融变量、稳健性与代码复现，证明结果达到金融前三刊标准。"
+name_zh: "《Review of Finance》数据分析"
+description_zh: "审计《Review of Finance》（RoF）的实证或理论分析：样本构建、变量定义、缩尾处理、识别检验、资产定价测试、公司金融变量、稳健性与代码复现，证明结果达到金融前三刊标准。"
 examples_zh:
   - "帮我审计这篇 RoF 实证论文的样本构建和稳健性"
   - "我的 RoF 理论模型推导结果怎么和均衡、比较静态对应起来？"

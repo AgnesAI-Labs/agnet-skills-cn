@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jbv theory development for this task
   - Help me apply jbv theory development to my current project
-name_zh: "企业创业杂志理论构建"
+name_zh: "《Journal of Business Venturing》理论构建"
 description_zh: "为 Journal of Business Venturing 稿件搭建创业现象的理论论证：用经济学、心理学或社会学构建跨学科机制，并在假设检验式推理与叙事或解释型理论之间做选择。"
 examples_zh:
   - "我的假设只是说 A 和 B 相关，帮我按 JBV 的要求补一个关于创业者机会识别的跨学科机制"

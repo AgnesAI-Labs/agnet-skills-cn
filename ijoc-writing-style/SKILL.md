@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ijoc writing style for this task
   - Help me apply ijoc writing style to my current project
-name_zh: "IJOC 写作风格"
+name_zh: "《INFORMS Journal on Computing》写作风格"
 description_zh: "检查并改写《INFORMS Journal on Computing》（IJOC）稿件的摘要、引言和方法叙述，让计算推进对运筹学与计算机交叉读者清晰可见，避免应用报告腔或纯 CS 会议腔，并在 25 页限制内收紧结构。"
 examples_zh:
   - "我的 IJOC 摘要写得像应用案例总结，没讲清算法贡献，帮我重写"

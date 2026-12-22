@@ -14,7 +14,7 @@ tags:
 examples:
   - Use journal of management for this task
   - Help me apply journal of management to my current project
-name_zh: "管理学刊期刊匹配"
+name_zh: "《管理学刊》期刊匹配"
 description_zh: "判断经济与管理交叉稿件是否适合《管理学刊》，该刊由新乡学院等主办、属 CSSCI 与北大核心，偏经济学和制度视角下的管理与发展问题，提醒勿与《管理学报》《中国管理科学》混淆，并给出双盲审稿周期和投稿前核对。"
 examples_zh:
   - "这篇制度经济学视角的管理稿适合投《管理学刊》吗？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use er submission for this task
   - Help me apply er submission to my current project
-name_zh: "经济研究投稿检查"
+name_zh: "《经济研究》投稿检查"
 description_zh: "通过官网投稿系统提交《经济研究》前的最终检查：独立页作者信息与全文匿名化、作者署名规则、摘要与关键词、参考文献体例、查重、扩展资料文件以及投稿系统要求，并区分已核实的官方要求与经验值。"
 examples_zh:
   - "明天要在《经济研究》官网投稿了，帮我检查匿名化、摘要和参考文献体例有没有问题"

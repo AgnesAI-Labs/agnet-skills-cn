@@ -14,8 +14,8 @@ tags:
 examples:
   - Use tar workflow for this task
   - Help me apply tar workflow to my current project
-name_zh: "会计评论项目流程"
-description_zh: "《会计评论》（TAR）稿件写作流程的路由器：按当前所处阶段（选题、理论构建、研究设计、数据分析、贡献凝练、文献定位、图表、写作、投稿检查到审稿回复）指出下一步该调用哪个 tar-* 子技能，不替代各专项技能。"
+name_zh: "《The Accounting Review》项目流程"
+description_zh: "《The Accounting Review》（TAR）稿件写作流程的路由器：按当前所处阶段（选题、理论构建、研究设计、数据分析、贡献凝练、文献定位、图表、写作、投稿检查到审稿回复）指出下一步该调用哪个 tar-* 子技能，不替代各专项技能。"
 examples_zh:
   - "我的 TAR 稿件数据跑完了，下一步该用哪个技能、按什么顺序推进"
   - "帮我看看这篇《会计评论》投稿走到了哪个阶段，工作流上接下来做什么"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jse tju topic selection for this task
   - Help me apply jse tju topic selection to my current project
-name_zh: "系统工程学报选题构造"
+name_zh: "《系统工程学报》选题构造"
 description_zh: "《系统工程学报》的选题与题目收紧：把用某方法研究某行业的想法变成有明确系统边界、互动主体、状态反馈、约束、方法增量、可检验问题和系统级结果的选题。"
 examples_zh:
   - "我的选题只有方法和行业，帮我按系统六要素收成《系统工程学报》的题目"

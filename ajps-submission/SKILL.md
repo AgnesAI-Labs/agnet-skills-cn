@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ajps submission for this task
   - Help me apply ajps submission to my current project
-name_zh: "美国政治学杂志投稿检查"
+name_zh: "《American Journal of Political Science》投稿检查"
 description_zh: "通过 Editorial Manager 对 AJPS 投稿做提交前最后检查，包括稿件类型选择、双盲匿名化（去掉致谢、基金和会议信息、第三人称自引）、字数与摘要上限、APSA 或 Chicago 格式、25 页 Supporting Information 限制和伦理审查材料。"
 examples_zh:
   - "明天要投 AJPS，帮我逐项检查匿名化和字数上限是否达标"

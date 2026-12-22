@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nature biomedical engineering for this task
   - Help me apply nature biomedical engineering to my current project
-name_zh: "《自然·生物医学工程》期刊匹配"
+name_zh: "《Nature Biomedical Engineering》期刊匹配"
 description_zh: "生物医学工程或健康技术稿件与 Nature Biomedical Engineering 的契合度：看重对医学或生物学的实际意义和转化潜力，需要严谨的生物或临床验证而非仅台架演示，并可给出器件、生物材料或临床路径的定位。"
 examples_zh:
   - "我的可穿戴传感器论文只有体外实验，投 Nature Biomedical Engineering 合适吗？"

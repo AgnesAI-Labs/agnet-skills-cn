@@ -14,7 +14,7 @@ tags:
 examples:
   - Use demog submission for this task
   - Help me apply demog submission to my current project
-name_zh: "人口学投稿检查"
+name_zh: "《Demography》投稿检查"
 description_zh: "通过 ScholarOne Manuscripts 投递《Demography》前的最终预检：选择文章类型，准备双盲稿件（排除可识别自引），核对正文、摘要、highlights、关键词字数上限和体例格式，确认 35 美元投稿费及 Subscribe to Open 开放获取模式。"
 examples_zh:
   - "明天在 ScholarOne 提交 Demography，帮我检查双盲、字数和摘要关键词限制"

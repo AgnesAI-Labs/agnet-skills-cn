@@ -14,7 +14,7 @@ tags:
 examples:
   - Use asq methods for this task
   - Help me apply asq methods to my current project
-name_zh: "行政科学季刊研究设计"
+name_zh: "《Administrative Science Quarterly》研究设计"
 description_zh: "为 Administrative Science Quarterly 稿件选择并论证研究设计，比较定性（扎根理论、民族志、历史）与定量路线，并设定理论抽样、可信度保障、识别策略等方法严谨性标准。"
 examples_zh:
   - "我的 ASQ 研究该选定性还是定量设计，帮我论证研究设计的严谨性"

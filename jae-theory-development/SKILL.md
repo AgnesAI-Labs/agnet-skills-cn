@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jae theory development for this task
   - Help me apply jae theory development to my current project
-name_zh: "《会计与经济学杂志》理论构建"
-description_zh: "为《会计与经济学杂志》（JAE）稿件构建经济学论证与可检验预测，用代理理论、信息经济学、契约或披露理论为假设奠基，让论文用经济学解释会计现象而不只是报告相关关系。"
+name_zh: "《Journal of Accounting and Economics》理论构建"
+description_zh: "为《Journal of Accounting and Economics》（JAE）稿件构建经济学论证与可检验预测，用代理理论、信息经济学、契约或披露理论为假设奠基，让论文用经济学解释会计现象而不只是报告相关关系。"
 examples_zh:
   - "审稿人问我 JAE 论文的经济机制是什么，帮我用代理和披露理论重写假设推导"
   - "我的 JAE 回归只有相关性，帮我补上信息经济学机制并推出有方向的预测"

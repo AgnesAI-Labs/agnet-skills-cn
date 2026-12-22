@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeg contribution framing for this task
   - Help me apply jeg contribution framing to my current project
-name_zh: "经济增长杂志贡献凝练"
-description_zh: "《经济增长杂志》的贡献要能被一句话说清：把「关于 X 的研究」凝练成「首个证明 Y 的结果」，明确理论或实证贡献如何推进对长期增长与动态宏观的理解。"
+name_zh: "《Journal of Economic Growth》贡献凝练"
+description_zh: "《Journal of Economic Growth》的贡献要能被一句话说清：把「关于 X 的研究」凝练成「首个证明 Y 的结果」，明确理论或实证贡献如何推进对长期增长与动态宏观的理解。"
 examples_zh:
   - "引言说了我做了什么但没说清对增长理论的贡献，帮我重写贡献陈述"
   - "帮我把这篇经济增长论文的贡献压成一句不带保留的话"

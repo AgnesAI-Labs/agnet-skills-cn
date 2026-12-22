@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jos reproducibility for this task
   - Help me apply jos reproducibility to my current project
-name_zh: "软件学报可复现性"
+name_zh: "《软件学报》可复现性"
 description_zh: "建立《软件学报》稿件的可复现性与实验可重复保障：规范数据与代码可用性声明、固定环境和依赖、控制随机种子、锁定挖掘与大模型实验的出处和数据缓存、组织可复现材料目录与 README，并避免「可根据要求提供」这类弱表述。"
 examples_zh:
   - "帮我把《软件学报》稿件的代码和数据整理成目录清晰、带 README 的可复现包"

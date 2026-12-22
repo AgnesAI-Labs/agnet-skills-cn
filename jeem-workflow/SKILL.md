@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jeem workflow for this task
   - Help me apply jeem workflow to my current project
-name_zh: "环境经济学与管理杂志项目流程"
+name_zh: "《Journal of Environmental Economics and Management》项目流程"
 description_zh: "JEEM 投稿全流程的路由器，从选题定位、识别、稳健性、复现包、图表到投稿和回复，按稿件阶段指向对应的 jeem 子技能，并提醒该刊作为领域期刊的核心标准。"
 examples_zh:
   - "我打算投 JEEM，帮我排一下从选题到 rebuttal 的步骤"

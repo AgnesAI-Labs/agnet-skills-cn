@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aerj review process for this task
   - Help me apply aerj review process to my current project
-name_zh: "美国教育研究杂志审稿流程"
-description_zh: "说明《美国教育研究杂志》（AERJ）如何评判稿件：匿名/双盲评审、初审筛选、整合后全领域期刊的契合度以及决定类别，帮助作者预判退稿原因、理解 R&R 信号并规划投稿策略。"
+name_zh: "《American Educational Research Journal》审稿流程"
+description_zh: "说明《American Educational Research Journal》（AERJ）如何评判稿件：匿名/双盲评审、初审筛选、整合后全领域期刊的契合度以及决定类别，帮助作者预判退稿原因、理解 R&R 信号并规划投稿策略。"
 examples_zh:
   - "AERJ 为什么把我的稿子直接拒了？帮我理解它的初审和匿名评审流程"
   - "收到 AERJ 的 R&R，这个决定意味着录用概率有多大？"

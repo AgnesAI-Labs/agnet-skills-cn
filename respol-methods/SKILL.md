@@ -14,7 +14,7 @@ tags:
 examples:
   - Use respol methods for this task
   - Help me apply respol methods to my current project
-name_zh: "研究政策研究设计"
+name_zh: "《Research Policy》研究设计"
 description_zh: "当 Research Policy（RP）稿件的设计、识别或测量成为瓶颈时，帮助选择并辩护合适的方法：专利与文献计量、因果政策评估、问卷调查、案例研究或混合方法，并要求概念构念可被检验。只确定研究设计，不执行估计或编码。"
 examples_zh:
   - "这篇 Research Policy 政策评估只有前后对比，帮我设计一个可信的识别方法"

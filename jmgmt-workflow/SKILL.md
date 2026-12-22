@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jmgmt workflow for this task
   - Help me apply jmgmt workflow to my current project
-name_zh: "管理学杂志项目流程"
-description_zh: "在《管理学杂志》（Journal of Management，JOM）的写作周期中判断下一步该调用哪个 jmgmt-* 子技能，把选题定位、理论构建、方法、数据分析、写作、图表、投稿到审稿回复按依赖顺序串起来，不代替这些专用技能。"
+name_zh: "《Journal of Management》项目流程"
+description_zh: "在《Journal of Management》（Journal of Management，JOM）的写作周期中判断下一步该调用哪个 jmgmt-* 子技能，把选题定位、理论构建、方法、数据分析、写作、图表、投稿到审稿回复按依赖顺序串起来，不代替这些专用技能。"
 examples_zh:
   - "我的 JOM 稿件刚拿到结果，下一步是该做贡献凝练还是先整理图表？"
   - "按 JOM 投稿全流程，帮我排一份从选题到 rebuttal 的子技能调用顺序"

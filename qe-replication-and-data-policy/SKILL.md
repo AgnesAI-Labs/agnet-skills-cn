@@ -16,8 +16,8 @@ tags:
 examples:
   - Use qe replication and data policy for this task
   - Help me apply qe replication and data policy to my current project
-name_zh: "定量经济学复现与数据政策"
-description_zh: "按计量经济学会的数据与代码可用政策（DCAS 兼容，并非 JAE 存档）整理《定量经济学》（QE）复现包，以通过录用前数据编辑的可复现检查：包含原始数据、代码、文档、README 以及必要时的豁免申请。技能负责搭建和审计复现包，不运行估计。"
+name_zh: "《Quantitative Economics》复现与数据政策"
+description_zh: "按计量经济学会的数据与代码可用政策（DCAS 兼容，并非 JAE 存档）整理《Quantitative Economics》（QE）复现包，以通过录用前数据编辑的可复现检查：包含原始数据、代码、文档、README 以及必要时的豁免申请。技能负责搭建和审计复现包，不运行估计。"
 examples_zh:
   - "帮我按 Econometric Society 的 Data and Code Availability Policy 整理 QE 复现包和 README"
   - "我的数据有专有许可限制，怎么向 QE 数据编辑申请豁免并说明替代方案"

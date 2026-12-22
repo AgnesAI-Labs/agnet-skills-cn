@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jie submission for this task
   - Help me apply jie submission to my current project
-name_zh: "国际经济学杂志投稿检查"
+name_zh: "《Journal of International Economics》投稿检查"
 description_zh: "在 Elsevier Editorial Manager 上做 JIE 投稿前检查：不可退的投稿费、常规/短文/PRP 类型选择、150 词摘要、1–7 个关键词、建议编辑和参考文献完整性。"
 examples_zh:
   - "明天要提交 JIE 了，帮我最后核对 Editorial Manager 上的摘要、关键词和投稿费"

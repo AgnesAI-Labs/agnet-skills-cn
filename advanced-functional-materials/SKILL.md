@@ -15,7 +15,7 @@ tags:
 examples:
   - Use advanced functional materials for this task
   - Help me apply advanced functional materials to my current project
-name_zh: "先进功能材料期刊匹配"
+name_zh: "《Advanced Functional Materials》期刊匹配"
 description_zh: "评估功能材料稿件是否适合 Wiley 的 Advanced Functional Materials：看重以功能和应用定义价值的材料研究，要求把结构或成分设计、机理与器件级性能联系起来，定位略低于 Advanced Materials 但同样强调严谨与器件导向。"
 examples_zh:
   - "我的发光材料器件论文投 Advanced Functional Materials 还是 Advanced Materials？"

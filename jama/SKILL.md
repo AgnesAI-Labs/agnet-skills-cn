@@ -13,8 +13,8 @@ tags:
 examples:
   - Use jama for this task
   - Help me apply jama to my current project
-name_zh: "JAMA 期刊匹配"
-description_zh: "评估临床医学稿件是否适合投向《美国医学会杂志》（JAMA），涵盖期刊定位、研究框架、方法与证据门槛、JAMA 版式规范、官网投稿复核以及桌拒判断。"
+name_zh: "《JAMA》期刊匹配"
+description_zh: "评估临床医学稿件是否适合投向《JAMA》，涵盖期刊定位、研究框架、方法与证据门槛、JAMA 版式规范、官网投稿复核以及桌拒判断。"
 examples_zh:
   - "帮我判断这篇临床研究够不够格投 JAMA，还是更适合专科期刊"
   - "对照 JAMA 的定位和证据门槛，帮我把稿件的框架和投稿方向调对"

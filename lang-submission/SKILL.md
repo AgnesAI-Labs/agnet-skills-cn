@@ -14,7 +14,7 @@ tags:
 examples:
   - Use lang submission for this task
   - Help me apply lang submission to my current project
-name_zh: "Language 投稿检查"
+name_zh: "《Language》投稿检查"
 description_zh: "在剑桥大学出版社 ScholarOne 提交《Language》稿件前的最终预检，检查双盲匿名化与自引暴露、栏目与字数限制（普通研究论文不超过 18000 词、综述不超过 5000 词）、摘要、莱比锡标注、IPA、期刊体例、图片替代文本和开放获取状态。"
 examples_zh:
   - "帮我检查 Language 投稿 PDF 的匿名化和字数是否达标"

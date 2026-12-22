@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of law economics and organization for this task
   - Help me apply journal of law economics and organization to my current project
-name_zh: "JLEO 法律经济学与组织期刊匹配"
+name_zh: "《Journal of Law, Economics, and Organization》期刊匹配"
 description_zh: "判断法律、经济与组织交叉领域稿件是否契合 Journal of Law, Economics, and Organization，覆盖实证政治理论、合同与制度经济学、组织经济学，强调法律规则、政治制度与组织安排如何塑造行为，并提示框定与投稿检查。"
 examples_zh:
   - "这篇合同不完全性与组织设计的稿子适合投 JLEO 吗？"

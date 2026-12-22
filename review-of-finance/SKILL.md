@@ -14,8 +14,8 @@ tags:
 examples:
   - Use review of finance for this task
   - Help me apply review of finance to my current project
-name_zh: "RoF 金融评论期刊匹配"
-description_zh: "判断金融学稿件是否契合《金融评论》（RoF，欧洲金融协会旗舰刊）：覆盖资产定价、公司金融、银行与市场微观结构，偏好略窄于金融前三刊但同样扎实的研究。"
+name_zh: "《Review of Finance》期刊匹配"
+description_zh: "判断金融学稿件是否契合《Review of Finance》（RoF，欧洲金融协会旗舰刊）：覆盖资产定价、公司金融、银行与市场微观结构，偏好略窄于金融前三刊但同样扎实的研究。"
 examples_zh:
   - "这篇公司金融论文适合投 Review of Finance 吗？"
   - "帮我对照 RoF 的定位评估稿件，看看相对于金融前三刊差在哪"

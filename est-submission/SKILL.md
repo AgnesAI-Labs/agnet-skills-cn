@@ -14,7 +14,7 @@ tags:
 examples:
   - Use est submission for this task
   - Help me apply est submission to my current project
-name_zh: "环境科学与技术投稿检查"
+name_zh: "《Environmental Science & Technology》投稿检查"
 description_zh: "在 ACS Publishing Center / Paragon Plus 提交 ES&T 稿件前的最终核对，覆盖文章类型与字数上限、必备 TOC 图、Supporting Information、数据可用性声明、ACS 格式、ORCID 及伦理与利益冲突声明。"
 examples_zh:
   - "明天要交 ES&T 了，帮我按 ACS 系统要求过一遍投稿清单"

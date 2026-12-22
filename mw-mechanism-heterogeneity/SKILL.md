@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mw mechanism heterogeneity for this task
   - Help me apply mw mechanism heterogeneity to my current project
-name_zh: "管理世界机制与异质性分析"
+name_zh: "《管理世界》机制与异质性分析"
 description_zh: "给《管理世界》实证稿补强机制检验与异质性分析：用因果中介或替换被解释变量取代只跑 Sobel，按政策强度、产权、规模等维度做有理论依据的分层切分，并做系数差异显著性检验。"
 examples_zh:
   - "主回归稳健了但缺机制分析，按《管理世界》的标准该补哪类中介检验？"

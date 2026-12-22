@@ -14,8 +14,8 @@ tags:
 examples:
   - Use wber identification for this task
   - Help me apply wber identification to my current project
-name_zh: "世界银行经济评论识别策略"
-description_zh: "为《世界银行经济评论》（WBER）稿件打磨因果识别论证：覆盖发展中国家的 RCT/项目评估、改革前后的双重差分与事件研究、断点回归和工具变量，同时按 WBER 标准压力测试从数据到估计的映射以及外部效度与政策解读。"
+name_zh: "《The World Bank Economic Review》识别策略"
+description_zh: "为《The World Bank Economic Review》（WBER）稿件打磨因果识别论证：覆盖发展中国家的 RCT/项目评估、改革前后的双重差分与事件研究、断点回归和工具变量，同时按 WBER 标准压力测试从数据到估计的映射以及外部效度与政策解读。"
 examples_zh:
   - "我的 WBER 稿件用双重差分评估教育改革，识别假设怎么经得起审稿人挑刺？"
   - "帮我压力测试这个工具变量设计的一阶段强度和排他性约束"

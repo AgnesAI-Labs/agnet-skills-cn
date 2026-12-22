@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ajs workflow for this task
   - Help me apply ajs workflow to my current project
-name_zh: "美国社会学杂志投稿流程"
+name_zh: "《American Journal of Sociology》投稿流程"
 description_zh: "AJS 投稿的总路由，根据论文所处阶段和稿件类型（研究论文、Comment 或 Reply、书评回应）指向相应的 AJS 子技能，并强调论文要被视为与当下社会学对话的原创研究。"
 examples_zh:
   - "我准备向 AJS 投稿，按我的进度接下来该做什么"

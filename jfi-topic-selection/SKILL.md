@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfi topic selection for this task
   - Help me apply jfi topic selection to my current project
-name_zh: "JFI 金融中介杂志选题定位"
-description_zh: "判断《金融中介杂志》（JFI）稿件是否真正围绕银行与金融中介：中介机制是不是处于核心、与 Journal of Banking and Finance 的定位有何差异，以及应以理论还是实证为主线。"
+name_zh: "《Journal of Financial Intermediation》选题定位"
+description_zh: "判断《Journal of Financial Intermediation》（JFI）稿件是否真正围绕银行与金融中介：中介机制是不是处于核心、与 Journal of Banking and Finance 的定位有何差异，以及应以理论还是实证为主线。"
 examples_zh:
   - "这篇稿子里的银行机制是不是第一位的，投 JFI 合适还是 JBF 更合适？"
   - "题目在理论和实证之间摇摆，帮我决定 JFI 的主线怎么搭"

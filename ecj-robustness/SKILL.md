@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecj robustness for this task
   - Help me apply ecj robustness to my current project
-name_zh: "经济学杂志稳健性检验"
+name_zh: "《The Economic Journal》稳健性检验"
 description_zh: "当 The Economic Journal 稿件的主要结果只依赖一种设定时，构建稳健性检验组合和证伪逻辑，提前回应审稿人关于替代解释、样本脆弱性和机制归属的质疑。"
 examples_zh:
   - "我的 EJ 论文核心结果只跑了一个回归，帮我设计一套能挡住替代解释质疑的稳健性检验"

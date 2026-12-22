@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jqte sensitivity for this task
   - Help me apply jqte sensitivity to my current project
-name_zh: "数量经济技术经济研究敏感性分析"
+name_zh: "《数量经济技术经济研究》敏感性分析"
 description_zh: "为以测度、模型或预测为贡献的《数量经济技术经济研究》稿件设计并报告稳健性：检验方法选择、参数与设定、数据口径和样本窗口的敏感性，而不是照搬因果论文的安慰剂检验。主结果出来后使用。"
 examples_zh:
   - "审稿人问换折旧率或换方法结论还成不成立，帮我设计敏感性矩阵"

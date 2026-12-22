@@ -14,7 +14,7 @@ tags:
 examples:
   - Use wsdm workflow for this task
   - Help me apply wsdm workflow to my current project
-name_zh: "WSDM 会议项目流程"
+name_zh: "WSDM 项目流程"
 description_zh: "围绕 WSDM 一年一次八月截止、次年二月开会的节奏倒排投稿日历：九月短文后备、demo、WSDM Cup 和博士论坛等入口，以及与兄弟会议截止日期的协调。"
 examples_zh:
   - "帮我按 WSDM 八月截止倒排明年的投稿时间线"

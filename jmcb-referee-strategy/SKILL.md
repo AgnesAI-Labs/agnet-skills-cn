@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jmcb referee strategy for this task
   - Help me apply jmcb referee strategy to my current project
-name_zh: "货币信贷与银行杂志审稿人策略"
+name_zh: "《Journal of Money, Credit and Banking》审稿人策略"
 description_zh: "提前模拟 JMCB 货币银行审稿人，找出常见攻击点：冲击不干净、需求污染、推断方法、识别薄弱和贡献不够 JMCB，并提前加固论文。"
 examples_zh:
   - "投 JMCB 前帮我模拟审稿人，找出冲击干净度和需求污染上可能被拒的点"

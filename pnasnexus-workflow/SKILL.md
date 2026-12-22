@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnasnexus workflow for this task
   - Help me apply pnasnexus workflow to my current project
-name_zh: "PNAS Nexus 项目流程"
+name_zh: "《PNAS Nexus》项目流程"
 description_zh: "PNAS Nexus 稿件的流程路由器：根据当前阶段告诉你该调用哪个 pnasnexus-* 子技能，并把从范围与意义评估、开放获取、写作、统计到审稿回复的顺序串起来。PNAS Nexus 是 PNAS 的完全开放获取姊妹刊，由牛津大学出版社代表美国国家科学院出版。"
 examples_zh:
   - "我刚开始准备 PNAS Nexus 投稿，整个流程该按什么顺序走？"

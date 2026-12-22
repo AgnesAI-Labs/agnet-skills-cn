@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ssc style for this task
   - Help me apply ssc style to my current project
-name_zh: "中国社会科学学理文风"
+name_zh: "《中国社会科学》学理文风"
 description_zh: "打磨《中国社会科学》稿件的语言与修辞：把政策汇报腔和“具有重要意义”式的空泛套话换成学理判断，保持宏大而克制的语域，确保段首主题句清晰；适合在命题与论证定型后使用。"
 examples_zh:
   - "帮我改掉这篇稿子的政策文件和汇报腔，让它像《中国社会科学》的学理论文"

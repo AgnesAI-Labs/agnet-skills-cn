@@ -13,7 +13,7 @@ tags:
 examples:
   - Use gut for this task
   - Help me apply gut to my current project
-name_zh: "Gut 期刊匹配"
+name_zh: "《Gut》期刊匹配"
 description_zh: "判断消化病学或肝病学稿件是否契合 BMJ 出版的 Gut：该刊结合临床消化病学、肝病学、胰腺病学与转化机制研究，强调循证医学证据和临床相关性，也欢迎紧扣疾病的机制研究；梳理匹配度、框架和桌拒风险。"
 examples_zh:
   - "我这篇肠道菌群与炎症性肠病的临床研究投 Gut 合适吗，还是更适合 Gastroenterology？"

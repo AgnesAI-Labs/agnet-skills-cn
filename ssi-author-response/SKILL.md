@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ssi author response for this task
   - Help me apply ssi author response to my current project
-name_zh: "中国科学信息科学审稿回复"
+name_zh: "《中国科学：信息科学》审稿回复"
 description_zh: "收到《中国科学：信息科学》（SSI）退修意见后，逐条拆解审稿人与编委意见并撰写答复说明和修改稿：用数据和理由回应质疑、标注修改位置、区分已修改、已澄清与保留说明，处理相互矛盾的意见并保持中文学术礼节。"
 examples_zh:
   - "《中国科学：信息科学》退修了，帮我给审稿人和编委逐条写答复说明"

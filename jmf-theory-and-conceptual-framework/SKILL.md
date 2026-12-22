@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jmf theory and conceptual framework for this task
   - Help me apply jmf theory and conceptual framework to my current project
-name_zh: "婚姻与家庭杂志理论框架"
-description_zh: "搭建《婚姻与家庭杂志》（JMF）稿件的概念框架：结合生命历程、家庭系统、压力过程、交换/议价或生态系统等家庭科学框架，界定概念、作用机制、范围条件与可检验假设，回应审稿人对“缺理论”的质疑。"
+name_zh: "《Journal of Marriage and Family》理论框架"
+description_zh: "搭建《Journal of Marriage and Family》（JMF）稿件的概念框架：结合生命历程、家庭系统、压力过程、交换/议价或生态系统等家庭科学框架，界定概念、作用机制、范围条件与可检验假设，回应审稿人对“缺理论”的质疑。"
 examples_zh:
   - "审稿人说我的论文缺家庭科学理论框架，帮我用家庭系统理论把机制补出来"
   - "想投 JMF，帮我把这个亲子研究整理成有概念、机制和假设的框架"

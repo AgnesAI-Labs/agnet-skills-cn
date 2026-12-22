@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mathfin literature positioning for this task
   - Help me apply mathfin literature positioning to my current project
-name_zh: "数理金融文献定位"
+name_zh: "《Mathematical Finance》文献定位"
 description_zh: "把数理金融稿件定位到随机分析、定价与控制研究前沿，在定理层面说明本文精化、推广或替代了哪条已有结果，而不是泛泛综述主题，以便向熟悉测度论概率的读者交代方法论创新。"
 examples_zh:
   - "帮我找出我的定理是在哪条已有结果上做了推广并写进引言"

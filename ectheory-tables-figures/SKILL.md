@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectheory tables figures for this task
   - Help me apply ectheory tables figures to my current project
-name_zh: "计量经济学理论图表制作"
+name_zh: "《Econometric Theory》图表制作"
 description_zh: "为 Econometric Theory 论文制作展示材料：Monte Carlo 检验水平、功效与覆盖率表格，有限样本分布和收敛到极限的图，并附自足注释、符合 ET 的 TIFF/EPS/PDF 图像规格、缩小 50% 后仍清晰可读。"
 examples_zh:
   - "把这批 Monte Carlo 模拟结果整理成 Econometric Theory 风格的水平、功效和覆盖率表格"

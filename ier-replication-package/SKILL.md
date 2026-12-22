@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ier replication package for this task
   - Help me apply ier replication package to my current project
-name_zh: "IER 复现包"
+name_zh: "《International Economic Review》复现包"
 description_zh: "按 International Economic Review 采用的 AER 式数据可用性政策，整理数据与代码存档、README、数据可用性声明和自包含的证明附录，不负责撰写分析代码。"
 examples_zh:
   - "帮我把 IER 论文的数据、代码和 README 整理成符合 AER 式数据政策的复现包"

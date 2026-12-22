@@ -15,7 +15,7 @@ tags:
 examples:
   - Use anmath cover letter for this task
   - Help me apply anmath cover letter to my current project
-name_zh: "数学年刊投稿信"
+name_zh: "《Annals of Mathematics》投稿信"
 description_zh: "为 Annals of Mathematics 投稿起草给编辑的简短投稿信，凝练主结果、意义、与期刊范围的契合以及任何优先权或重叠披露；动笔前提醒核对官方页面是否要求投稿信及形式。"
 examples_zh:
   - "帮我把这篇 Annals of Mathematics 论文的主要结果和意义写成简短的编辑投稿信"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on antennas and propagation for this task
   - Help me apply ieee transactions on antennas and propagation to my current project
-name_zh: "IEEE TAP 期刊匹配"
+name_zh: "《IEEE Transactions on Antennas and Propagation》期刊匹配"
 description_zh: "判断天线、应用电磁学或电磁波传播论文是否适合投 IEEE 天线与传播汇刊（TAP），覆盖天线设计与分析、电磁理论、散射、计算电磁、超表面和信道表征，要求理论、仿真与实测的证据链。"
 examples_zh:
   - "我的超表面天线设计论文投 IEEE TAP 合适吗？"

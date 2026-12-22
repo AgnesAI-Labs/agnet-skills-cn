@@ -14,7 +14,7 @@ tags:
 examples:
   - Use the econometrics journal for this task
   - Help me apply the econometrics journal to my current project
-name_zh: "计量经济学杂志（EctJ）期刊匹配"
+name_zh: "《The Econometrics Journal》期刊匹配"
 description_zh: "判断计量经济学稿件是否适合投英国皇家经济学会的 The Econometrics Journal：该刊偏理论与方法，收录新估计量、推断程序与计量理论结果，评估方法学推进程度、技术深度、体例与桌拒要点。"
 examples_zh:
   - "我提出了一个新的工具变量估计量，适合投 The Econometrics Journal 吗"

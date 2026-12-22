@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joe tables figures for this task
   - Help me apply joe tables figures to my current project
-name_zh: "计量经济学杂志（JoE）图表制作"
-description_zh: "为《计量经济学杂志》（JoE）稿件制作蒙特卡洛模拟表和理论示意图：规范 size/power 分表与估计量对比布局，让图表清楚呈现定理预言的收敛速度、覆盖率和有限样本行为。"
+name_zh: "《Journal of Econometrics》图表制作"
+description_zh: "为《Journal of Econometrics》（JoE）稿件制作蒙特卡洛模拟表和理论示意图：规范 size/power 分表与估计量对比布局，让图表清楚呈现定理预言的收敛速度、覆盖率和有限样本行为。"
 examples_zh:
   - "我的蒙特卡洛表格把 size 和 power 混在一起了，帮我按 JoE 惯例重新设计表格布局"
   - "帮我把渐近定理的有限样本表现画成能说明收敛率和覆盖率的图"

@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jape replication and data policy for this task
   - Help me apply jape replication and data policy to my current project
-name_zh: "《应用计量经济学杂志》复现与数据政策"
-description_zh: "为已被接收的《应用计量经济学杂志》（Journal of Applied Econometrics）论文准备强制性的 JAE Data Archive 归档包：带说明文件的纯 ASCII/CSV 数据和可复现全部结果的程序，并说明机密数据例外及该档案从 Queen's 到 ZBW 的历史。"
+name_zh: "《Journal of Applied Econometrics》复现与数据政策"
+description_zh: "为已被接收的《Journal of Applied Econometrics》论文准备强制性的 JAE Data Archive 归档包：带说明文件的纯 ASCII/CSV 数据和可复现全部结果的程序，并说明机密数据例外及该档案从 Queen's 到 ZBW 的历史。"
 examples_zh:
   - "论文被 Journal of Applied Econometrics 接收了，帮我整理符合 Data Archive 要求的数据和程序包"
   - "我的数据涉及机密不能公开，帮我按该刊复现政策准备合规的替代归档方案"

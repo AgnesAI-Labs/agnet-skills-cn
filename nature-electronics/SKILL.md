@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature electronics for this task
   - Help me apply nature electronics to my current project
-name_zh: "《自然·电子学》期刊匹配"
+name_zh: "《Nature Electronics》期刊匹配"
 description_zh: "电子器件、电路或系统稿件是否达到 Nature Electronics 的门槛：需要概念突破、性能或功能跃升或全新系统能力，并要求器件与系统测量严谨，可给出器件、材料或系统路径的定位建议。"
 examples_zh:
   - "我的柔性电路论文只是提升了迁移率，投 Nature Electronics 合适吗？"

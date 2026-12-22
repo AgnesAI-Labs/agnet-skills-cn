@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gcb study design for this task
   - Help me apply gcb study design to my current project
-name_zh: "全球变化生物学研究设计"
+name_zh: "《Global Change Biology》研究设计"
 description_zh: "为 Global Change Biology 设计增温、高二氧化碳、干旱或氮添加实验、梯度观测研究或过程模型实验，应对审稿人对尺度、重复、真实性和因果推断的追问，并权衡驱动到响应主张的设计取舍。"
 examples_zh:
   - "我准备做增温实验投 GCB，重复和尺度怎么设计才够？"

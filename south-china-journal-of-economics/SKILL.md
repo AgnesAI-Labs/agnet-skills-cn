@@ -16,7 +16,7 @@ tags:
 examples:
   - Use south china journal of economics for this task
   - Help me apply south china journal of economics to my current project
-name_zh: "南方经济投稿定位"
+name_zh: "《南方经济》投稿定位"
 description_zh: "评估经济学稿件是否适合广东省社科院与广东经济学会主办的《南方经济》月刊，并给定位和改写建议：该刊为 CSSCI 来源、匿名审稿且不收版面费，偏好粤港澳大湾区、开放经济、产业升级、企业创新、数字经济与宏观财政金融等应用研究。"
 examples_zh:
   - "帮我判断这篇粤港澳大湾区的研究能否投《南方经济》"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use mind conceptual analysis and method for this task
   - Help me apply mind conceptual analysis and method to my current project
-name_zh: "心灵概念分析与方法"
+name_zh: "《Mind》概念分析与方法"
 description_zh: "打磨 Mind 稿件的核心概念、区分与方法，精确定义关键术语、划定概念边界、运用思想实验并选择适合问题的哲学方法，让分析哲学论证建立在可靠的词项上；只收紧概念工具，不代你判定实质问题。"
 examples_zh:
   - "帮我检查这篇 Mind 论文里关键术语有没有前后偷换含义"

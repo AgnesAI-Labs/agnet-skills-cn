@@ -15,7 +15,7 @@ tags:
 examples:
   - Use prai camera ready for this task
   - Help me apply prai camera ready to my current project
-name_zh: "模式识别与人工智能最终版准备"
+name_zh: "《模式识别与人工智能》最终版准备"
 description_zh: "稿件被《模式识别与人工智能》（PR&AI）录用后的定稿与出版准备：按主编终审和编辑意见定稿、恢复作者与基金信息、校样阶段终检图表公式和参考文献、复核 GB/T 7714 与中图分类号，并处理著作权授权、出版排期与费用事宜。同时提醒录用后不得实质改动内容，避免校样引入新错误。"
 examples_zh:
   - "我的模式识别与人工智能论文录用了，帮我做清样阶段的图表和参考文献终检"

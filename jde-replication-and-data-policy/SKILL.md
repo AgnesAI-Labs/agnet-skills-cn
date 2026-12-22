@@ -16,7 +16,7 @@ tags:
 examples:
   - Use jde replication and data policy for this task
   - Help me apply jde replication and data policy to my current project
-name_zh: "JDE 复现包与数据政策"
+name_zh: "《Journal of Development Economics》复现包与数据政策"
 description_zh: "为 Journal of Development Economics 投稿或已录用论文组装数据与代码存缴包：落实该刊强制的复现政策、Mendeley Data 托管方式，以及评审阶段就可能被索取数据和代码的准备。"
 examples_zh:
   - "按 Journal of Development Economics 的强制复现政策，帮我整理这篇田野实验论文的 Mendeley Data 存缴包"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use academy of management annals for this task
   - Help me apply academy of management annals to my current project
-name_zh: "管理学会年鉴匹配"
+name_zh: "《Academy of Management Annals》匹配"
 description_zh: "判断管理或组织领域的综述与整合性文章是否适合投 Academy of Management Annals（AMA）：该刊只发长篇、议程设置型的综述而非原创理论（AMR）或实证（AMJ），技能给出来源定位、贡献门槛、体例要求、官方投稿复核与桌拒经验。"
 examples_zh:
   - "我这篇组织行为学的整合综述适不适合投 Academy of Management Annals？"

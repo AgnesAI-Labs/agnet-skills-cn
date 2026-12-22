@@ -15,8 +15,8 @@ tags:
 examples:
   - Use review of financial studies for this task
   - Help me apply review of financial studies to my current project
-name_zh: "RFS 金融研究评论期刊匹配"
-description_zh: "评估金融学稿件与《金融研究评论》（RFS）的匹配度：该刊是金融前三刊中最强调方法与理论创新的，设有注册报告通道，要求研究能影响更广泛的金融学界。"
+name_zh: "《The Review of Financial Studies》期刊匹配"
+description_zh: "评估金融学稿件与《The Review of Financial Studies》（RFS）的匹配度：该刊是金融前三刊中最强调方法与理论创新的，设有注册报告通道，要求研究能影响更广泛的金融学界。"
 examples_zh:
   - "我的资产定价论文够不够投 RFS？"
   - "帮我对照 Review of Financial Studies 的偏好判断这篇稿件的契合度"

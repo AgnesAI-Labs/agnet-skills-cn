@@ -15,7 +15,7 @@ tags:
 examples:
   - Use webconf related work for this task
   - Help me apply webconf related work to my current project
-name_zh: "WWW 会议相关工作"
+name_zh: "WWW 相关工作"
 description_zh: "帮 WWW 投稿梳理贯穿 1994 年以来历届会议的研究谱系，与 WSDM、CIKM、SIGIR、KDD 同圈会议划清界线，处理会议不引预印本的规定，并在 12 页 PDF 尾部预算内安排参考文献。"
 examples_zh:
   - "帮我把 WWW 投稿的相关工作按点击模型到图神经网络的谱系重写，并和 WSDM、SIGIR 的工作划清区别"

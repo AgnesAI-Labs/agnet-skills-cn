@@ -14,7 +14,7 @@ tags:
 examples:
   - Use demog workflow for this task
   - Help me apply demog workflow to my current project
-name_zh: "人口学项目流程"
+name_zh: "《Demography》项目流程"
 description_zh: "《Demography》投稿的总入口路由：先确认论文是否提出真正的人口科学问题（人口如何变化、为何变化及有何后果），再根据当前生命周期阶段和文章类型（Research Article、Research Note、Commentary）分派到对应的 demog-* 技能。"
 examples_zh:
   - "我刚完成一篇人口迁移论文，准备投 Demography，该从哪个环节开始？"

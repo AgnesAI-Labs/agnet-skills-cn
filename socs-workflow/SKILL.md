@@ -14,7 +14,7 @@ tags:
 examples:
   - Use socs workflow for this task
   - Help me apply socs workflow to my current project
-name_zh: "社会学研究项目流程"
+name_zh: "《社会学研究》项目流程"
 description_zh: "作为《社会学研究》投稿的路由器，按从问题意识、理论对话、机制、定性或定量路径到文风、摘要和审稿回复的阶段，指出下一步该调用哪个 socs-* 子技能，并把不对口的稿件导向其他期刊。"
 examples_zh:
   - "我要投《社会学研究》，现在卡在理论对话，帮我理一下下一阶段"

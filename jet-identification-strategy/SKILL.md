@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jet identification strategy for this task
   - Help me apply jet identification strategy to my current project
-name_zh: "经济理论杂志假设与证明架构"
-description_zh: "《经济理论杂志》的「识别策略」等价物：让每条假设正式、必要且明示，把证明架构组织得能被两位专家审稿人逐步核查，并处理一般性与可处理性的权衡。"
+name_zh: "《Journal of Economic Theory》假设与证明架构"
+description_zh: "《Journal of Economic Theory》的「识别策略」等价物：让每条假设正式、必要且明示，把证明架构组织得能被两位专家审稿人逐步核查，并处理一般性与可处理性的权衡。"
 examples_zh:
   - "审稿人质疑某条假设是否必要，帮我梳理假设体系和证明结构"
   - "帮我把这个定理的证明整理成审稿人容易验证的分步结构"

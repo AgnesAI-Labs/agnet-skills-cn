@@ -15,7 +15,7 @@ tags:
 examples:
   - Use spq literature positioning for this task
   - Help me apply spq literature positioning to my current project
-name_zh: "SPQ 文献定位"
+name_zh: "《Social Psychology Quarterly》文献定位"
 description_zh: "将 SPQ 稿件定位为对社会学社会心理学的贡献：与符号互动论、社会结构与人格、群体过程、认同和情感等该刊理论传统对话，避免泛泛引用或纯心理学框架，写出论文为何属于 SPQ。"
 examples_zh:
   - "帮我按 SPQ 的符号互动和社会结构传统重写文献梳理"

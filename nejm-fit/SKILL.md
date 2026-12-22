@@ -14,8 +14,8 @@ tags:
 examples:
   - Use nejm fit for this task
   - Help me apply nejm fit to my current project
-name_zh: "新英格兰医学杂志期刊匹配"
-description_zh: "在动笔前评估临床研究能否达到《新英格兰医学杂志》（NEJM）的门槛：是否改变临床实践、方法是否严谨、结论是否可推广，并帮助在 NEJM、Lancet、JAMA 和专科期刊之间做选择。"
+name_zh: "《The New England Journal of Medicine》期刊匹配"
+description_zh: "在动笔前评估临床研究能否达到《The New England Journal of Medicine》（NEJM）的门槛：是否改变临床实践、方法是否严谨、结论是否可推广，并帮助在 NEJM、Lancet、JAMA 和专科期刊之间做选择。"
 examples_zh:
   - "我的随机试验结果能冲 NEJM 还是更适合投专科期刊？"
   - "投稿前帮我按临床重要性、严谨性和普适性三关评估这篇研究"

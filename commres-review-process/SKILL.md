@@ -15,7 +15,7 @@ tags:
 examples:
   - Use commres review process for this task
   - Help me apply commres review process to my current project
-name_zh: "传播研究审稿流程"
+name_zh: "《Communication Research》审稿流程"
 description_zh: "解释 Communication Research 的评审机制：双匿名评审、编辑对量化取向和理论契合度的初筛、外审，以及需要两位独立审稿人的正面意见才能给出修回或接受决定，帮助投稿前压测和解读决定信。"
 examples_zh:
   - "帮我按 Communication Research 的双盲和量化理论契合标准做投稿前自查"

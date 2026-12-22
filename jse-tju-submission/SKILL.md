@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jse tju submission for this task
   - Help me apply jse tju submission to my current project
-name_zh: "系统工程学报投稿预检"
+name_zh: "《系统工程学报》投稿预检"
 description_zh: "《系统工程学报》投稿前预检：官方投稿域名与账号注册、初审、稿件文件与模板、原创性、核实费用、版权协议、修改稿上传、联系方式核对和防诈骗提醒，不凭空编造匿名或审稿周期规则。"
 examples_zh:
   - "准备投《系统工程学报》，帮我按官网要求核对投稿文件、模板和费用"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecology letters for this task
   - Help me apply ecology letters to my current project
-name_zh: "生态学快报期刊匹配"
+name_zh: "《Ecology Letters》期刊匹配"
 description_zh: "判断生态学稿件是否适合投 Ecology Letters 这一高影响力短篇幅期刊：强调概念上的雄心和简洁表达（单一清晰观点）、理论与数据整合的门槛、Wiley 格式规范，以及初审拒稿风险。"
 examples_zh:
   - "我这篇提出新生态学理论的论文适合投 Ecology Letters 吗？篇幅会成问题吗？"

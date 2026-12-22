@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aeja identification for this task
   - Help me apply aeja identification to my current project
-name_zh: "AEJ 应用经济学因果识别"
+name_zh: "《American Economic Journal: Applied Economics》因果识别"
 description_zh: "当因果识别成为 AEJ: Applied 稿件瓶颈时，压力测试从数据到因果估计的映射：覆盖 RCT、双重差分与事件研究、断点回归、工具变量和 shift-share，要求设计显式、可辩护且可证伪。"
 examples_zh:
   - "我的交错 DID 用了 TWFE，怎么回应异质性处理偏误的质疑？"

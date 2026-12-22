@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpube data analysis for this task
   - Help me apply jpube data analysis to my current project
-name_zh: "公共经济学杂志数据分析"
+name_zh: "《Journal of Public Economics》数据分析"
 description_zh: "执行 JPubE 稿件的实证分析：行政税收、转移支付、医疗等登记数据，弹性与聚束估计，充分统计量和 MVPF 计算，以及异质性与稳健性。按既定识别方案跑分析，不负责设计因果识别本身。"
 examples_zh:
   - "帮我把税务登记数据算出的弹性换算成 MVPF 和福利影响"

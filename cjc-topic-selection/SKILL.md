@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjc topic selection for this task
   - Help me apply cjc topic selection to my current project
-name_zh: "计算机学报选题定位"
+name_zh: "《计算机学报》选题定位"
 description_zh: "判断计算机研究选题是否契合《计算机学报》的综合性长文定位，比较与软件学报、自动化学报、电子学报等兄弟刊的分工，选择论文、技术报告、短文、研究简报或综述等稿件类型，并评估会议扩展版的创新增量。"
 examples_zh:
   - "我的工作偏软件工程，帮我判断投计算机学报还是软件学报更对口"

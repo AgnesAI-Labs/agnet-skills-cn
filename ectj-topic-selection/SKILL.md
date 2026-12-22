@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectj topic selection for this task
   - Help me apply ectj topic selection to my current project
-name_zh: "计量经济学杂志（EctJ）选题定位"
+name_zh: "《The Econometrics Journal》选题定位"
 description_zh: "判断计量经济学论文是否契合 The Econometrics Journal 的 leading-case 与应用价值门槛，以及该投 EctJ、Journal of Econometrics、Econometric Theory、Quantitative Economics 还是领域期刊；纯理论成果也要求实证应用。"
 examples_zh:
   - "我的计量方法论文该投 EctJ 还是 Journal of Econometrics，帮我比较一下"

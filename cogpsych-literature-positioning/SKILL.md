@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cogpsych literature positioning for this task
   - Help me apply cogpsych literature positioning to my current project
-name_zh: "认知心理学文献定位"
+name_zh: "《Cognitive Psychology》文献定位"
 description_zh: "帮 Cognitive Psychology 稿件在文献中定位理论对手：围绕模型驱动的理论问题说明本模型裁决哪些竞争解释、既有证据为何无法定论，并以竞争模型和先前实证项目为对照类，而不是写编年史式综述。"
 examples_zh:
   - "帮我按认知心理学的竞争模型对照写法重写引言，说明我的模型裁决哪个理论争论"

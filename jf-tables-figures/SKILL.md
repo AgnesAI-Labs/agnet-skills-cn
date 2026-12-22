@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jf tables figures for this task
   - Help me apply jf tables figures to my current project
-name_zh: "JF 金融学杂志图表规范"
-description_zh: "收尾《金融学杂志》（JF）稿件的表格与图：按罗马数字编号、做到图注和表注自包含、用经济量级而非只报 t 值，并让正文图表与 Internet Appendix 的编号相互对应。"
+name_zh: "《The Journal of Finance》图表规范"
+description_zh: "收尾《The Journal of Finance》（JF）稿件的表格与图：按罗马数字编号、做到图注和表注自包含、用经济量级而非只报 t 值，并让正文图表与 Internet Appendix 的编号相互对应。"
 examples_zh:
   - "按 JF 的体例检查我的主表，表注能不能让外行读者单看表格就懂？"
   - "帮我把正文表格改成罗马数字编号，并和附录表的编号对齐"

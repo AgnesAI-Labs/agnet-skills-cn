@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmcb workflow for this task
   - Help me apply jmcb workflow to my current project
-name_zh: "货币信贷与银行杂志项目流程"
+name_zh: "《Journal of Money, Credit and Banking》项目流程"
 description_zh: "JMCB 稿件从选题到审稿回复的流程路由：按当前可能阶段指出该用哪个 jmcb-* 子技能，只做导航。"
 examples_zh:
   - "我的 JMCB 稿子实证设计做完了，下一步该做识别还是稳健性"

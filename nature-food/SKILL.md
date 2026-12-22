@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature food for this task
   - Help me apply nature food to my current project
-name_zh: "《自然·食品》期刊匹配"
+name_zh: "《Nature Food》期刊匹配"
 description_zh: "食品系统稿件能否投 Nature Food：要求结果超越单一作物、工艺或地区，对食品生产与消费的可持续和健康意义给出系统层面启示，并核对跨学科证据、可复现性与体例。"
 examples_zh:
   - "我的作物产量论文投 Nature Food 够不够系统意义？"

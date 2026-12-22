@@ -14,7 +14,7 @@ tags:
 examples:
   - Use asq submission for this task
   - Help me apply asq submission to my current project
-name_zh: "行政科学季刊投稿检查"
+name_zh: "《Administrative Science Quarterly》投稿检查"
 description_zh: "为 Administrative Science Quarterly 稿件做投稿前最终检查，覆盖期刊匹配度、匿名化、格式与 APA 参考文献、图表附件及投稿系统所需文件与元数据。"
 examples_zh:
   - "今晚要投 ASQ，帮我按投稿系统要求做一次最后检查"

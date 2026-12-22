@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jle submission for this task
   - Help me apply jle submission to my current project
-name_zh: "法律与经济学杂志投稿检查"
+name_zh: "《The Journal of Law and Economics》投稿检查"
 description_zh: "在 Editorial Manager 上完成 JLE 投稿前最终检查：单盲标题页（需署名而非匿名）、100 美元投稿费、芝加哥作者-年份格式、复现政策准备和披露声明。"
 examples_zh:
   - "明天交 JLE，帮我核对 Editorial Manager 需要的标题页、投稿费和披露信息"

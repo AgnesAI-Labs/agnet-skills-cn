@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ci writing style for this task
   - Help me apply ci writing style to my current project
-name_zh: "Critical Inquiry 写作风格"
+name_zh: "《Critical Inquiry》写作风格"
 description_zh: "起草或打磨 Critical Inquiry 随笔的文风，使其达到激进、清晰、有生命力的批评写作标准并符合字数限制（Article 含注释和书目不超过 9,500 词，Critical Response 不超过 3,000 词，Review 不超过 500 词）。"
 examples_zh:
   - "帮我把 Critical Inquiry 随笔的文风打磨得更清晰有力并压进字数限制"

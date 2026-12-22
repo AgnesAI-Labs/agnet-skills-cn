@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ngeo supplementary for this task
   - Help me apply ngeo supplementary to my current project
-name_zh: "《自然·地球科学》补充材料"
+name_zh: "《Nature Geoscience》补充材料"
 description_zh: "在 Nature Geoscience 正文与补充信息之间划分内容：主文必须独立可读，核心推进、决定性证据和主要不确定性留在正文，扩展地图、完整模型集合、推导与附加代用指标归入补充信息。技能会检查补充材料是否被当成承重墙，以及哪些材料应放在线方法而非补充材料。"
 examples_zh:
   - "这些扩展模型输出和推导放 Nature Geoscience 补充信息还是在线方法？"

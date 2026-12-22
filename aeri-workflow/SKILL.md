@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aeri workflow for this task
   - Help me apply aeri workflow to my current project
-name_zh: "AER Insights 项目流程"
-description_zh: "《美国经济评论：洞察》（AER: Insights）短稿的流程路由：按阶段推荐该用的 aeri-* 子技能，从选题、识别、实验或理论、图表到投稿和有条件录用答复，串联短格式论文的完整路径。"
+name_zh: "《American Economic Review: Insights》项目流程"
+description_zh: "《American Economic Review: Insights》（AER: Insights）短稿的流程路由：按阶段推荐该用的 aeri-* 子技能，从选题、识别、实验或理论、图表到投稿和有条件录用答复，串联短格式论文的完整路径。"
 examples_zh:
   - "刚开始写 AER Insights 短文，按流程第一步该做什么？"
   - "论文进入有条件录用阶段了，接下来该调用哪个 AER Insights 技能？"

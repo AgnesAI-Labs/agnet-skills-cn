@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mksc writing style for this task
   - Help me apply mksc writing style to my current project
-name_zh: "营销科学写作规范"
+name_zh: "《Marketing Science》写作规范"
 description_zh: "打磨 Marketing Science 稿件的文字：先讲模型直觉再上符号，精简并统一记号，让编辑在前几页就能抓住贡献，同时遵循 INFORMS 作者—年份引用和格式规范。"
 examples_zh:
   - "我的 Marketing Science 稿件一上来全是符号和公式，帮我把直觉前置并精简记号"

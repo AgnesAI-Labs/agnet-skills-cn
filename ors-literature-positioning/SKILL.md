@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ors literature positioning for this task
   - Help me apply ors literature positioning to my current project
-name_zh: "运筹学文献定位"
-description_zh: "把《运筹学》（Operations Research）稿件精准放进 OR/MS 文献版图：逐项区分模型假设、结果强度和算法保证与最近前人工作的差异，让方法学新颖性一眼可见，而不是泛泛说“存在空白”。"
+name_zh: "《Operations Research》文献定位"
+description_zh: "把《Operations Research》稿件精准放进 OR/MS 文献版图：逐项区分模型假设、结果强度和算法保证与最近前人工作的差异，让方法学新颖性一眼可见，而不是泛泛说“存在空白”。"
 examples_zh:
   - "审稿人肯定会问我和那篇最接近的论文有什么不同，帮我梳理模型与算法层面的差异"
   - "把优化、随机和机器学习几条线里最相关的 prior work 归类，指出我的定理严格改进了什么"

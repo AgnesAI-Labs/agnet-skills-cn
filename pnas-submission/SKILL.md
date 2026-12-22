@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas submission for this task
   - Help me apply pnas submission to my current project
-name_zh: "PNAS 投稿检查"
+name_zh: "《Proceedings of the National Academy of Sciences》投稿检查"
 description_zh: "作为投 PNAS 前的最终预检，把意义、投稿赛道、Significance Statement、摘要、分类与关键词、图表、统计、数据、参考文献和必需文件逐项过一遍，附检查清单和 PNAS 投稿信模板，并给出能否提交的结论。"
 examples_zh:
   - "帮我在上传前对 PNAS 稿件做一遍完整 preflight，并告诉我能不能投"

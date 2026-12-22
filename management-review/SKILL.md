@@ -14,7 +14,7 @@ tags:
 examples:
   - Use management review for this task
   - Help me apply management review to my current project
-name_zh: "管理评论选刊定位"
+name_zh: "《管理评论》选刊定位"
 description_zh: "评估中文管理学稿件是否适合中国科学院大学主办的《管理评论》，看重理论构念、机制推演、测量规范与中国情境解释，涵盖战略、创新、组织行为、营销和运营等方向，并核查摘要体例和匿名审稿要求。"
 examples_zh:
   - "我这篇关于数字化转型的问卷研究适合投《管理评论》吗"

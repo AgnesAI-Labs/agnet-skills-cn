@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jom review process for this task
   - Help me apply jom review process to my current project
-name_zh: "运营管理杂志审稿流程"
-description_zh: "讲清《运营管理杂志》（JOM）如何评审投稿：按 Department 分流、非对称双盲评审、实证研究方法部的方法检查，以及投稿前后该怎么解读 JOM 的决定信。"
+name_zh: "《Journal of Operations Management》审稿流程"
+description_zh: "讲清《Journal of Operations Management》（JOM）如何评审投稿：按 Department 分流、非对称双盲评审、实证研究方法部的方法检查，以及投稿前后该怎么解读 JOM 的决定信。"
 examples_zh:
   - "想了解 JOM 投稿后的双盲安排和方法检查流程，帮我梳理各环节"
   - "收到 JOM 决定信但看不懂评审流程，帮我解读 Department Editor 的角色和下一步"

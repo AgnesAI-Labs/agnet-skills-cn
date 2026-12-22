@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ssc rebuttal for this task
   - Help me apply ssc rebuttal to my current project
-name_zh: "中国社会科学外审回复"
+name_zh: "《中国社会科学》外审回复"
 description_zh: "收到《中国社会科学》外审或编辑部修改意见后，先修订正文再撰写逐条回复信：对命题与理论质疑正面回应，深化理论对话与跨学科论证，并标明每处修改所在的章节段落与新增证据。"
 examples_zh:
   - "收到《中国社会科学》外审意见了，帮我按逐条模板写外审回复信"

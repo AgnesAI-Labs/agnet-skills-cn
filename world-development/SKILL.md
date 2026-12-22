@@ -14,8 +14,8 @@ tags:
 examples:
   - Use world development for this task
   - Help me apply world development to my current project
-name_zh: "世界发展期刊匹配"
-description_zh: "判断发展研究稿件是否适合 Elsevier 的多学科期刊《世界发展》（World Development），按其涵盖贫困、制度、健康、环境、治理等全球南方议题的定位检查框架、方法证据与直接拒稿风险。"
+name_zh: "《World Development》期刊匹配"
+description_zh: "判断发展研究稿件是否适合 Elsevier 的多学科期刊《World Development》，按其涵盖贫困、制度、健康、环境、治理等全球南方议题的定位检查框架、方法证据与直接拒稿风险。"
 examples_zh:
   - "帮我判断这个农村治理研究是投 World Development 还是 Journal of Development Studies"
   - "World Development 是多学科期刊，帮我看看引言能不能打动非经济学审稿人"

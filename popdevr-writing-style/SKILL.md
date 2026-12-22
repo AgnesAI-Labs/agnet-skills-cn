@@ -14,8 +14,8 @@ tags:
 examples:
   - Use popdevr writing style for this task
   - Help me apply popdevr writing style to my current project
-name_zh: "人口与发展评论写作风格"
-description_zh: "按《人口与发展评论》（PDR）的笔法打磨稿件，让经济学、环境学和政策读者也能读懂：采用清晰、随笔式的论证行文，遵循 APA 参考文献和首轮 Free Format 惯例，并控制在研究论文约 8,000–10,000 词的常见篇幅。"
+name_zh: "《Population and Development Review》写作风格"
+description_zh: "按《Population and Development Review》（PDR）的笔法打磨稿件，让经济学、环境学和政策读者也能读懂：采用清晰、随笔式的论证行文，遵循 APA 参考文献和首轮 Free Format 惯例，并控制在研究论文约 8,000–10,000 词的常见篇幅。"
 examples_zh:
   - "我的 PDR 稿件写得太技术化，帮我改成该刊的随笔式论证风格"
   - "PDR 论文超过 1 万词了，帮我在不丢论证的情况下压缩并改 APA 引用"

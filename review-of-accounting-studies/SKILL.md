@@ -15,8 +15,8 @@ tags:
 examples:
   - Use review of accounting studies for this task
   - Help me apply review of accounting studies to my current project
-name_zh: "RAST 会计研究评论期刊匹配"
-description_zh: "判断会计学稿件是否契合《会计研究评论》（RAST）的定位：该刊重视估值、披露与会计信息经济学，兼收解析模型和扎实的档案实证，并提示投稿费用与直接拒稿风险。"
+name_zh: "《Review of Accounting Studies》期刊匹配"
+description_zh: "判断会计学稿件是否契合《Review of Accounting Studies》（RAST）的定位：该刊重视估值、披露与会计信息经济学，兼收解析模型和扎实的档案实证，并提示投稿费用与直接拒稿风险。"
 examples_zh:
   - "我这篇披露方向的会计论文适合投 RAST 吗？"
   - "帮我评估这份稿件和 Review of Accounting Studies 的匹配度，看看有没有被直接拒稿的风险"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mw identification for this task
   - Help me apply mw identification to my current project
-name_zh: "管理世界因果识别策略"
+name_zh: "《管理世界》因果识别策略"
 description_zh: "针对《管理世界》实证稿的因果识别瓶颈，比较政策冲击 DID、断点回归、工具变量、双重机器学习与合成控制等设计的编委偏好，逐项检查平行趋势、弱工具、最优带宽、随机安慰剂和异质性处理效应检验是否到位。"
 examples_zh:
   - "我的 DID 用的是 TWFE，审稿人质疑异质性处理效应，《管理世界》稿子该怎么补？"

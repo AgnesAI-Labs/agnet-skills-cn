@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ssc workflow for this task
   - Help me apply ssc workflow to my current project
-name_zh: "中国社会科学项目流程"
+name_zh: "《中国社会科学》项目流程"
 description_zh: "《中国社会科学》投稿全流程的路由说明：按当前阶段（匹配度判断、选题、文献对话、原创贡献、论证与证据、文风、投稿检查、外审回复）指出该调用哪个 ssc-* 子技能，不替代各专项技能本身。"
 examples_zh:
   - "我这篇稿子下一步该做什么？按《中国社会科学》的流程告诉我先用哪个技能"

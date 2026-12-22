@@ -18,7 +18,7 @@ tags:
 examples:
   - Use american journal of respiratory and critical care medicine for this task
   - Help me apply american journal of respiratory and critical care medicine to my current project
-name_zh: "美国呼吸与危重症医学杂志匹配"
+name_zh: "《American Journal of Respiratory and Critical Care Medicine》匹配"
 description_zh: "衡量呼吸、重症或睡眠研究是否适合投美国胸科学会旗舰刊 AJRCCM（蓝刊）；覆盖临床转化基础研究，考察机制与证据门槛、报告指南与注册要求、ATS 体例及桌拒常见原因。"
 examples_zh:
   - "我的 ARDS 机制研究适不适合投 AJRCCM，还是呼吸专科子刊"

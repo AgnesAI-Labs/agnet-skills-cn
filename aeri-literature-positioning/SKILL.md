@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aeri literature positioning for this task
   - Help me apply aeri literature positioning to my current project
-name_zh: "AER Insights 文献定位"
-description_zh: "帮《美国经济评论：洞察》（AER: Insights）短稿用一两段紧凑文字定位贡献：锁定最接近的已有结果，说明本文单一洞见新增、修正或推翻什么，避免写成长篇文献综述浪费字数预算。"
+name_zh: "《American Economic Review: Insights》文献定位"
+description_zh: "帮《American Economic Review: Insights》（AER: Insights）短稿用一两段紧凑文字定位贡献：锁定最接近的已有结果，说明本文单一洞见新增、修正或推翻什么，避免写成长篇文献综述浪费字数预算。"
 examples_zh:
   - "审稿人说这个方法早有人用过，我该怎么在 AER Insights 里用两段话定位贡献？"
   - "帮我把三页文献综述压缩成 AER Insights 需要的一段定位"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use physical review b for this task
   - Help me apply physical review b to my current project
-name_zh: "物理评论 B 期刊匹配"
+name_zh: "《Physical Review B》期刊匹配"
 description_zh: "判断凝聚态物理或材料物理稿件是否契合 APS 的 Physical Review B：覆盖强关联电子、拓扑相、半导体、磁性材料、超导、纳米体系等方向，梳理期刊定位、写法与证据要求及直接拒稿风险。"
 examples_zh:
   - "帮我看看这篇拓扑绝缘体论文适不适合投 Physical Review B"

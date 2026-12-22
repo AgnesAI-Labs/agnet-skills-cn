@@ -15,8 +15,8 @@ tags:
 examples:
   - Use soctheory topic selection for this task
   - Help me apply soctheory topic selection to my current project
-name_zh: "社会学理论选题定位"
-description_zh: "筛查一个想法是否是真正的理论问题、适合投《社会学理论》而非实证研究或综述文章：筛查问题的理论性和期刊契合度，并检验它能否一句话说清做了什么理论工作。"
+name_zh: "《Sociological Theory》选题定位"
+description_zh: "筛查一个想法是否是真正的理论问题、适合投《Sociological Theory》而非实证研究或综述文章：筛查问题的理论性和期刊契合度，并检验它能否一句话说清做了什么理论工作。"
 examples_zh:
   - "帮我判断这个想法够不够理论、该投 ST 还是实证期刊"
   - "我的选题觉得有趣但说不清理论贡献，按 ST 的选题标准检验一下"

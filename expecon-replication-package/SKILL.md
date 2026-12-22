@@ -15,7 +15,7 @@ tags:
 examples:
   - Use expecon replication package for this task
   - Help me apply expecon replication package to my current project
-name_zh: "实验经济学复现包"
+name_zh: "《Experimental Economics》复现包"
 description_zh: "按 ESA 可复现标准整理 ExpEcon 稿件的实验材料：被试指令（投稿时必交）、原始实验数据、z-Tree 或 oTree 程序及分析脚本，形成可端到端重跑的公开存档。"
 examples_zh:
   - "帮我整理 ESA 要求的实验复现包，包括 oTree 代码和被试指令"

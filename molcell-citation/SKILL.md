@@ -14,7 +14,7 @@ tags:
 examples:
   - Use molcell citation for this task
   - Help me apply molcell citation to my current project
-name_zh: "《分子细胞》引用格式"
+name_zh: "《Molecular Cell》引用格式"
 description_zh: "把文献改成 Molecular Cell 现行的 Cell Press 顺序编号制：正文用上标数字并按首次出现顺序编号，文末参考文献按该顺序排列，作者写全不用 et al.，期刊名缩写；不是作者—年份制，旧稿需要重新编号。"
 examples_zh:
   - "我的参考文献还是 (Smith et al., 2021) 这种作者—年份格式，帮我改成 Molecular Cell 的上标编号制"

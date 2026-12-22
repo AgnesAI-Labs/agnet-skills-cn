@@ -15,7 +15,7 @@ tags:
 examples:
   - Use smr method contribution for this task
   - Help me apply smr method contribution to my current project
-name_zh: "SMR 方法贡献"
+name_zh: "《Sociological Methods & Research》方法贡献"
 description_zh: "打磨 SMR 方法论文的核心方法贡献句：说清提出的新估计量、设计或诊断工具相对现有方法修正了什么，贡献大小是否合乎比例、能否被研究者直接采用；不负责推导性质或跑模拟。"
 examples_zh:
   - "帮我用一句话讲清这篇 SMR 方法论文到底贡献了什么"

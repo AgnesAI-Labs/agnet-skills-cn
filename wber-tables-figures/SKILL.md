@@ -15,7 +15,7 @@ tags:
 examples:
   - Use wber tables figures for this task
   - Help me apply wber tables figures to my current project
-name_zh: "世界银行经济评论图表制作"
+name_zh: "《The World Bank Economic Review》图表制作"
 description_zh: "为 WBER 稿件设计并审计表格与图：让经济学家和政策制定者混合读者都能读懂，控制总量在 40 页上限内，并让结果传达政策量级——例如用标准误或置信区间取代星号、报告有政策意义的效应量、避免密集回归表。"
 examples_zh:
   - "帮我把 WBER 论文的回归表改成政策制定者能读懂的形式，标出效应量"

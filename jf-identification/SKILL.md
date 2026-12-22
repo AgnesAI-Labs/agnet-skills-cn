@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jf identification for this task
   - Help me apply jf identification to my current project
-name_zh: "金融学杂志因果识别"
-description_zh: "当《金融学杂志》公司金融或实证论文的因果识别成为瓶颈时，审视自然实验、工具变量、DID 和 RDD 设计，回应排他性约束与平行趋势等主要质疑。"
+name_zh: "《The Journal of Finance》因果识别"
+description_zh: "当《The Journal of Finance》公司金融或实证论文的因果识别成为瓶颈时，审视自然实验、工具变量、DID 和 RDD 设计，回应排他性约束与平行趋势等主要质疑。"
 examples_zh:
   - "我的公司金融论文用了 DID，帮我按 JF 的标准做识别压力测试"
   - "审稿人攻击我的工具变量排他性，帮我设计应对与替代识别"

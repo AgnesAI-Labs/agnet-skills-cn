@@ -16,7 +16,7 @@ tags:
 examples:
   - Use earth system science data for this task
   - Help me apply earth system science data to my current project
-name_zh: "ESSD 数据期刊匹配"
+name_zh: "《Earth System Science Data》期刊匹配"
 description_zh: "判断地球系统数据集是否适合投 Earth System Science Data（ESSD）：强调数据论文定位、带 DOI 的开放存储、质量控制和可复用文档、Copernicus 格式规范，并给出投稿前核对与拒稿风险提示。"
 examples_zh:
   - "我有一个带质量控制的全球土壤湿度数据集，适合写成 ESSD 数据论文吗？"

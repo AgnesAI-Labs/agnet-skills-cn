@@ -15,7 +15,7 @@ tags:
 examples:
   - Use fcr review process for this task
   - Help me apply fcr review process to my current project
-name_zh: "大田作物研究审稿流程"
+name_zh: "《Field Crops Research》审稿流程"
 description_zh: "解释 Field Crops Research 如何评审稿件：编辑初筛的期刊范围边界、通常两名以上审稿人的单盲评审流程，以及仅温室、单点单季、纯描述或物种不符等常见拒稿原因，帮助投稿前预判风险。"
 examples_zh:
   - "我的研究只有一年一个试验点的数据，投 Field Crops Research 会被编辑直接拒吗？"

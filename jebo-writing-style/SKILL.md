@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jebo writing style for this task
   - Help me apply jebo writing style to my current project
-name_zh: "经济行为与组织期刊写作风格"
-description_zh: "投稿《经济行为与组织期刊》（JEBO）时，把行为机制推到叙事前台，重写摘要、引言和 JEL 关键词等 Elsevier 前置部分，让行为理论、实验和组织经济学等多元读者一眼看懂机制与发现。"
+name_zh: "《Journal of Economic Behavior & Organization》写作风格"
+description_zh: "投稿《Journal of Economic Behavior & Organization》（JEBO）时，把行为机制推到叙事前台，重写摘要、引言和 JEL 关键词等 Elsevier 前置部分，让行为理论、实验和组织经济学等多元读者一眼看懂机制与发现。"
 examples_zh:
   - "我的 JEBO 稿件引言到第四页才讲行为机制，帮我改写成机制优先的叙事"
   - "按 JEBO 的写作风格和 Elsevier 格式检查这篇稿件的摘要、关键词和引言"

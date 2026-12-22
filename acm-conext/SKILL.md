@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acm conext for this task
   - Help me apply acm conext to my current project
-name_zh: "ACM CoNEXT 新兴网络会议匹配"
+name_zh: "ACM CoNEXT 会议匹配"
 description_zh: "判断新兴网络技术、互联网测量、网络系统与协议论文是否适合投 ACM CoNEXT——它看重聚焦的网络创新和测量/实现证据；同时给出定位改写、投稿周期检查、rebuttal 应对与桌拒风险。"
 examples_zh:
   - "我这篇网络测量和协议设计论文投 CoNEXT 还是 SIGCOMM 更合适？"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use acm international conference on multimedia for this task
   - Help me apply acm international conference on multimedia to my current project
-name_zh: "ACM MM 多媒体会议匹配"
+name_zh: "ACM MM 会议匹配"
 description_zh: "多媒体检索、生成、多模态学习、音视频—语言系统与媒体应用论文能否投 ACM MM？技能关注跨模态贡献与完整评估协议，并说明定位框架、证据标准、投稿周期核查、审稿回复准备和桌拒风险。"
 examples_zh:
   - "我这篇音视频多模态生成论文适合投 ACM MM 吗？"

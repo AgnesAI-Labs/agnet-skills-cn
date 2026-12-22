@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpart tables figures for this task
   - Help me apply jpart tables figures to my current project
-name_zh: "JPART 图表制作"
+name_zh: "《Journal of Public Administration Research and Theory》图表制作"
 description_zh: "为 JPART 稿件设计自足、可访问且节省 12000 词篇幅的图表：图表应展示机制与效应大小而非只堆显著性星号，数字须与公开数据代码一致，并帮助决定哪些放正文或在线附录。"
 examples_zh:
   - "帮我把 JPART 主表做自足，让机制和效应大小一目了然"

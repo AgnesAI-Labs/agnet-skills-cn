@@ -15,8 +15,8 @@ tags:
 examples:
   - Use the lancet diabetes and endocrinology for this task
   - Help me apply the lancet diabetes and endocrinology to my current project
-name_zh: "柳叶刀糖尿病与内分泌学期刊匹配"
-description_zh: "判断糖尿病、内分泌或代谢研究是否适合投《柳叶刀糖尿病与内分泌学》：偏好大型随机试验和人群研究，覆盖 1 型与 2 型糖尿病、肥胖、甲状腺、肾上腺、骨与生殖内分泌等，核查报告规范、注册要求并说明投稿前检查事项。"
+name_zh: "《The Lancet Diabetes & Endocrinology》期刊匹配"
+description_zh: "判断糖尿病、内分泌或代谢研究是否适合投《The Lancet Diabetes & Endocrinology》：偏好大型随机试验和人群研究，覆盖 1 型与 2 型糖尿病、肥胖、甲状腺、肾上腺、骨与生殖内分泌等，核查报告规范、注册要求并说明投稿前检查事项。"
 examples_zh:
   - "这篇减重药物的大型随机试验适合投 The Lancet Diabetes & Endocrinology 吗"
   - "按柳叶刀专科刊的报告规范和注册要求帮我检查这篇内分泌研究"

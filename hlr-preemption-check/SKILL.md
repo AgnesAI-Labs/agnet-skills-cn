@@ -15,7 +15,7 @@ tags:
 examples:
   - Use hlr preemption check for this task
   - Help me apply hlr preemption check to my current project
-name_zh: "哈佛法律评论选题查新"
+name_zh: "《Harvard Law Review》选题查新"
 description_zh: "在动笔前为哈佛法律评论选题做 preemption check，跨 SSRN、Westlaw/Lexis、HeinOnline 和 Google Scholar 排查是否已有相同论证，确认原创性并据此收窄或强化主张；不负责起草论点或正文文献对话。"
 examples_zh:
   - "我有个宪法学选题准备投 HLR，动笔前帮我做一次 preemption check 看有没有人写过"

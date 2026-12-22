@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cogpsych tables figures for this task
   - Help me apply cogpsych tables figures to my current project
-name_zh: "认知心理学图表规范"
+name_zh: "《Cognitive Psychology》图表规范"
 description_zh: "为 Cognitive Psychology 设计表格与图件：主图应叠加模型预测与观测数据、展示分布和不确定性、报告带区间的参数估计，让读者一眼判断模型比较结果，而不是只画均值柱状图。"
 examples_zh:
   - "帮我把均值柱状图改成叠加模型预测曲线的拟合图，并展示置信区间"

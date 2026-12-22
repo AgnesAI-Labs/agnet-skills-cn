@@ -16,7 +16,7 @@ tags:
 examples:
   - Use economic theory and business management for this task
   - Help me apply economic theory and business management to my current project
-name_zh: "经济理论与经济管理投稿定位"
+name_zh: "《经济理论与经济管理》投稿定位"
 description_zh: "《经济理论与经济管理》投稿定位与改写辅助：适合经济理论与管理实践交叉的理论、产业组织和政策治理稿，核对约 8000 字篇幅、400 字内三要素摘要、3–5 个关键词及约 3 个月审稿周期。"
 examples_zh:
   - "我这篇研究企业数字化转型与产业组织的论文适合投《经济理论与经济管理》吗？"

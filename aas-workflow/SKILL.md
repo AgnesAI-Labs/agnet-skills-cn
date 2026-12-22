@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aas workflow for this task
   - Help me apply aas workflow to my current project
-name_zh: "自动化学报投稿流程"
+name_zh: "《自动化学报》投稿流程"
 description_zh: "把《自动化学报》一次完整投稿编排成从选题定位、写作、实验、匿名投稿、双盲三审、多轮退修到录用定稿的流水线，给出各阶段准入准出、里程碑和常见延误点，并指明每个节点该用哪个自动化学报子技能，避免作者承诺漏交、双盲泄露或退修超期。"
 examples_zh:
   - "帮我排一份投《自动化学报》的完整时间线，从选题到见刊"

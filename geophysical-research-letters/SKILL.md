@@ -15,7 +15,7 @@ tags:
 examples:
   - Use geophysical research letters for this task
   - Help me apply geophysical research letters to my current project
-name_zh: "地球物理研究快报期刊匹配"
+name_zh: "《Geophysical Research Letters》期刊匹配"
 description_zh: "短篇高影响地球与空间科学快报投 AGU 旗下 Wiley 出版的 Geophysical Research Letters 前的契合分析：该刊要求简洁而重要，覆盖大气、海洋、固体地球、水文、冰冻圈、生物地球科学与空间物理。"
 examples_zh:
   - "我的大气外强迫研究适合投 Geophysical Research Letters 吗？"

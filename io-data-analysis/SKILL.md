@@ -15,7 +15,7 @@ tags:
 examples:
   - Use io data analysis for this task
   - Help me apply io data analysis to my current project
-name_zh: "国际组织数据分析"
+name_zh: "《International Organization》数据分析"
 description_zh: "为 International Organization 稿件执行并报告实证分析或形式模型结果：处理二元依赖、条约与联盟的自我选择、引力结构等国际关系数据特有的估计问题，并确保结果能通过编辑部在最终录用前的重跑核验。"
 examples_zh:
   - "我的 IO 稿件用了国家二元面板，怎么处理二元观测不独立和条约选择问题？"

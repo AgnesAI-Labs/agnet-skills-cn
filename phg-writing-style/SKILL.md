@@ -14,8 +14,8 @@ tags:
 examples:
   - Use phg writing style for this task
   - Help me apply phg writing style to my current project
-name_zh: "人文地理学进展写作风格"
-description_zh: "按《人文地理学进展》（PiHG）社内风格打磨综述文字与格式：采用论证前置的权威综述语气、SAGE Harvard 引用体例、约 8000 词总上限、约 100 词非结构式摘要和 5 个以上关键词，纠正文献摘编式或实证报告式的语病。"
+name_zh: "《Progress in Human Geography》写作风格"
+description_zh: "按《Progress in Human Geography》（PiHG）社内风格打磨综述文字与格式：采用论证前置的权威综述语气、SAGE Harvard 引用体例、约 8000 词总上限、约 100 词非结构式摘要和 5 个以上关键词，纠正文献摘编式或实证报告式的语病。"
 examples_zh:
   - "帮我按 PiHG 的写作风格润色这篇综述，让论证更前置而不是中性综述"
   - "检查我的 Progress in Human Geography 稿件字数、摘要、关键词和 SAGE Harvard 引用"

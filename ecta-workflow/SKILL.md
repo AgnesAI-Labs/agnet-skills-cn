@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecta workflow for this task
   - Help me apply ecta workflow to my current project
-name_zh: "计量经济学项目流程"
+name_zh: "《Econometrica》项目流程"
 description_zh: "Econometrica 投稿各阶段的总路由：根据当前所处阶段指引调用哪个 ecta-* 子技能，从选题、识别、理论到复现包与回复的完整稿件流程。"
 examples_zh:
   - "我刚有想法准备投 Econometrica，按流程现在该用哪个子技能？"

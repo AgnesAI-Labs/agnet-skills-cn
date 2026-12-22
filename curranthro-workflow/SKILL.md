@@ -14,7 +14,7 @@ tags:
 examples:
   - Use curranthro workflow for this task
   - Help me apply curranthro workflow to my current project
-name_zh: "当代人类学项目流程"
+name_zh: "《Current Anthropology》项目流程"
 description_zh: "Current Anthropology 投稿的总入口路由：先判断你处在哪个生命周期阶段、属于社会文化、考古、生物还是语言人类学，以及目标文章类型（接受 CA✩ Treatment 的 Major Article、Report、Forum、Discussion/Comment），再把任务分派到对应的 curranthro-* 技能。"
 examples_zh:
   - "我要开始写一篇 Current Anthropology 论文，不知道该从哪个环节入手"

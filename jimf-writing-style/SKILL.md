@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jimf writing style for this task
   - Help me apply jimf writing style to my current project
-name_zh: "国际货币与金融杂志写作规范"
+name_zh: "《Journal of International Money and Finance》写作规范"
 description_zh: "让 JIMF 稿件的摘要、引言、Highlights 和正文面向国际金融读者：直截了当的实证与政策导向，尽早给出核心数字和机制，区别于理论期刊或公司金融文风。"
 examples_zh:
   - "帮我把 JIMF 引言重写成先抛国际问题和核心数字的结构"

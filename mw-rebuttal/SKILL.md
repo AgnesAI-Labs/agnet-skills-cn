@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mw rebuttal for this task
   - Help me apply mw rebuttal to my current project
-name_zh: "管理世界审稿回复"
+name_zh: "《管理世界》审稿回复"
 description_zh: "处理《管理世界》退修时，先改正文再写导览式逐条回复信：覆盖主编、编委和多位审稿人的每条意见，标注修订位置，在识别、机制、政策三条线上实质补强，并控制不接受意见的比例。"
 examples_zh:
   - "收到《管理世界》的退修通知，三位审稿专家意见有冲突，帮我理一份逐条回复信"

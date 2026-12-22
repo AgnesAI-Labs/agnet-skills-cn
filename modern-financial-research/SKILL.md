@@ -15,7 +15,7 @@ tags:
 examples:
   - Use modern financial research for this task
   - Help me apply modern financial research to my current project
-name_zh: "现代金融研究期刊匹配"
+name_zh: "《现代金融研究》期刊匹配"
 description_zh: "判断中文金融稿件是否适合投中国工商银行与中国现代金融学会主办的《现代金融研究》：该刊 2024 年由《金融论坛》更名，偏好银行与金融机构、金融科技、普惠绿色金融和金融服务实体经济等议题，采用双匿名评审、不收任何费用且仅接受邮箱投稿，技能覆盖匹配定位、框架改写与拒稿风险。"
 examples_zh:
   - "这篇写银行数字化转型的稿子适合投《现代金融研究》吗？"

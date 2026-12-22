@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcp theory development for this task
   - Help me apply jcp theory development to my current project
-name_zh: "消费者心理学杂志理论构建"
+name_zh: "《Journal of Consumer Psychology》理论构建"
 description_zh: "为 Journal of Consumer Psychology 稿件构建心理理论与假设：点明中介机制、推导理论预测的调节变量并排除竞争性过程；这个机制本身就是论文的贡献所在。"
 examples_zh:
   - "我的 JCP 假设只写了 A 提高 B，帮我补一个能说清消费者内心过程的中介理论"

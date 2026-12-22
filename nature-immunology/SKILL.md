@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature immunology for this task
   - Help me apply nature immunology to my current project
-name_zh: "《自然·免疫学》期刊匹配"
+name_zh: "《Nature Immunology》期刊匹配"
 description_zh: "免疫学稿件与 Nature Immunology 的契合度：要求研究推动免疫学概念框架，涉及免疫细胞发育、活化、调控或与感染、肿瘤、自身免疫和稳态的交叉，只有亚专科兴趣的工作难过初筛。"
 examples_zh:
   - "我发现的共刺激分子只在细分领域有意义，能投 Nature Immunology 吗？"

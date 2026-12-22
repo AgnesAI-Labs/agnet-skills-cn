@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on power electronics for this task
   - Help me apply ieee transactions on power electronics to my current project
-name_zh: "IEEE TPEL 期刊匹配"
+name_zh: "《IEEE Transactions on Power Electronics》期刊匹配"
 description_zh: "判断功率变换论文是否契合 IEEE 功率电子汇刊（TPEL），覆盖变换器与逆变器拓扑、控制、磁件、宽禁带器件和能量系统，要求实验样机验证的功率变换进展，并帮助区分 TPEL 与 TIE。"
 examples_zh:
   - "我的双向 DC-DC 变换器论文投 TPEL 还是 TIE？"

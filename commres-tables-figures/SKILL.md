@@ -15,7 +15,7 @@ tags:
 examples:
   - Use commres tables figures for this task
   - Help me apply commres tables figures to my current project
-name_zh: "传播研究图表规范"
+name_zh: "《Communication Research》图表规范"
 description_zh: "为 Communication Research 设计符合 APA 的表格和图件：每张表图自包含、可读、展示效应量和不确定性而不只是星号，清晰呈现中介、调节和测量结果。"
 examples_zh:
   - "帮我按 APA 重新设计 Communication Research 的结果表，加上置信区间和效应量"

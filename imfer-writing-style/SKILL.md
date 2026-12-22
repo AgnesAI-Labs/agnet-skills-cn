@@ -14,7 +14,7 @@ tags:
 examples:
   - Use imfer writing style for this task
   - Help me apply imfer writing style to my current project
-name_zh: "IMF Economic Review 写作风格"
+name_zh: "《IMF Economic Review》写作风格"
 description_zh: "打磨 IMF Economic Review 稿件的行文，使其同时打动学术审稿人与政策读者：收紧引言、斜体摘要配 JEL 代码、沿用 Chicago 体例，并在开头就点明政策含义，避免纯技术化的 JIE 风格。"
 examples_zh:
   - "我的 IMF Economic Review 引言把结果和政策含义埋得太深，帮我改写得更直接"

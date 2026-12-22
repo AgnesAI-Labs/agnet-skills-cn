@@ -16,8 +16,8 @@ tags:
 examples:
   - Use red replication and data policy for this task
   - Help me apply red replication and data policy to my current project
-name_zh: "RED 经济动态评论复现与数据政策"
-description_zh: "按《经济动态评论》（RED）的“已发表论文数据与代码可用性”政策及 Elsevier Option C 说明整理数据代码存档：包括 readme.txt 要求、打包为 .zip 提交给 RED 代码编辑、在 RED 网站发布、RePEc Computer Codes 索引、仓库元数据以及专有数据豁免流程，计算类论文同样适用。"
+name_zh: "《Review of Economic Dynamics》复现与数据政策"
+description_zh: "按《Review of Economic Dynamics》（RED）的“已发表论文数据与代码可用性”政策及 Elsevier Option C 说明整理数据代码存档：包括 readme.txt 要求、打包为 .zip 提交给 RED 代码编辑、在 RED 网站发布、RePEc Computer Codes 索引、仓库元数据以及专有数据豁免流程，计算类论文同样适用。"
 examples_zh:
   - "帮我按 RED 数据政策准备代码存档，包括 readme.txt 和 RePEc 索引信息"
   - "我的模型论文没有数据只有代码，也一定要提交 RED 代码存档吗？帮我确认流程"

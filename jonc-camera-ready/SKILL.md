@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jonc camera ready for this task
   - Help me apply jonc camera ready to my current project
-name_zh: "通信学报录用定稿"
+name_zh: "《通信学报》录用定稿"
 description_zh: "《通信学报》三审录用后的定稿与出版指导：按官方模板终排、核对清样、缴纳版面费（约 600 元/面）、签署版权、核对作者与基金信息以及处理 DOI，帮助稿件赶上月刊每月 25 日的出版节奏。"
 examples_zh:
   - "《通信学报》刚录用，帮我列一份定稿到见刊的检查清单，包括清样核对和版面费"

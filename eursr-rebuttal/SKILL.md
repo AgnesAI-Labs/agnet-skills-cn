@@ -14,7 +14,7 @@ tags:
 examples:
   - Use eursr rebuttal for this task
   - Help me apply eursr rebuttal to my current project
-name_zh: "欧洲社会学评论审稿回复"
+name_zh: "《European Sociological Review》审稿回复"
 description_zh: "起草 ESR 的 R&R 回复信：围绕比较设计、测量等值性和模型设定（层级、聚类、少聚类推断）逐条说服定量审稿人，同时让编辑对修改保持信心，不编造新结果。"
 examples_zh:
   - "收到 ESR 的 R&R，审稿人质疑测量等值性，回复信怎么写？"

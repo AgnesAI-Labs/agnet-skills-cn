@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jde submission for this task
   - Help me apply jde submission to my current project
-name_zh: "JDE 投稿检查"
+name_zh: "《Journal of Development Economics》投稿检查"
 description_zh: "经 Editorial Manager 提交 Journal of Development Economics 前的最后检查：投稿路线选择、单匿名要求、50 美元投稿费、复现准备度、语言一致性和各路线篇幅上限。"
 examples_zh:
   - "明天要投 Journal of Development Economics，帮我按 Editorial Manager 的要求核对材料、费用和篇幅上限"

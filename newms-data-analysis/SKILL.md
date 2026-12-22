@@ -15,8 +15,8 @@ tags:
 examples:
   - Use newms data analysis for this task
   - Help me apply newms data analysis to my current project
-name_zh: "新媒体与社会数据分析"
-description_zh: "指导并规范《新媒体与社会》（New Media & Society）稿件的分析报告，覆盖质性访谈与民族志、内容/话语分析、计算方法与混合方法。重点是在每种方法自身标准下做到推断透明、可信、可靠，并如实报告不确定性与局限；只强化分析与报告，不涉及数据收集。"
+name_zh: "《New Media & Society》数据分析"
+description_zh: "指导并规范《New Media & Society》稿件的分析报告，覆盖质性访谈与民族志、内容/话语分析、计算方法与混合方法。重点是在每种方法自身标准下做到推断透明、可信、可靠，并如实报告不确定性与局限；只强化分析与报告，不涉及数据收集。"
 examples_zh:
   - "审稿人问我质性编码的可靠性怎么证明，按 NM&S 标准该怎么报告？"
   - "我的计算分析和访谈结论有点对不上，帮我理清推断和局限怎么写"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mw literature review for this task
   - Help me apply mw literature review to my current project
-name_zh: "管理世界文献综述"
+name_zh: "《管理世界》文献综述"
 description_zh: "按《管理世界》偏好的三层对话式结构改写文献综述：国际主流脉络、中国本土研究、本文位置层层递进，同时核对中英文文献配比、五年内文献与顶刊占比，避免写成按时间罗列的清单。"
 examples_zh:
   - "我的综述全是英文文献，怎么补上《管理世界》《经济研究》里同主题的中文经典？"

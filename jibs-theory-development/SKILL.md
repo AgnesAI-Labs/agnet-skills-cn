@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jibs theory development for this task
   - Help me apply jibs theory development to my current project
-name_zh: "国际商务研究杂志理论构建"
+name_zh: "《Journal of International Business Studies》理论构建"
 description_zh: "为 JIBS 稿件建立跨国层次的理论机制：把国家或文化设为分析层次，说明从宏观条件到企业或个体过程的跨层次逻辑、边界条件及明确的国际商务理论贡献。"
 examples_zh:
   - "我的假设只是 A 和 B 相关，帮我补上 JIBS 要求的跨层次国际商务机制"

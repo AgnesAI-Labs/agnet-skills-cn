@@ -13,7 +13,7 @@ tags:
 examples:
   - Use chem for this task
   - Help me apply chem to my current project
-name_zh: "Chem 期刊定位"
+name_zh: "《Chem》期刊定位"
 description_zh: "判断化学稿件是否适合 Cell Press 旗下的 Chem：解读该刊偏好面向可持续、能源、医药、材料等重大问题的根本性化学发现，以及其定位、叙事框架、证据门槛、行文体例、投稿复核与桌拒判据。"
 examples_zh:
   - "这篇催化材料的基础发现适合投 Chem 还是其他 Cell Press 化学刊？"

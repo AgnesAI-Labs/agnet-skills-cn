@@ -14,7 +14,7 @@ tags:
 examples:
   - Use govern rebuttal for this task
   - Help me apply govern rebuttal to my current project
-name_zh: "Governance 审稿回复"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》审稿回复"
 description_zh: "收到 Governance 的修回（R&R）后，起草逐条回应至少两位审稿人和编辑的回复信，重点处理案例选择、跨国普适性、制度测量及替代性制度解释等比较研究质疑；只组织结构化回复，不编造新结果。"
 examples_zh:
   - "Governance 给了 R&R，一位审稿人质疑我案例选择的代表性，回复信该怎么写？"

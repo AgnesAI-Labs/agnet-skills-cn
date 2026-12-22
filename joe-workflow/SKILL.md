@@ -14,8 +14,8 @@ tags:
 examples:
   - Use joe workflow for this task
   - Help me apply joe workflow to my current project
-name_zh: "计量经济学杂志（JoE）项目流程"
-description_zh: "《计量经济学杂志》（JoE）投稿的阶段路由器：根据稿件当前处于选题、文献定位、写作、图表、投稿还是修回阶段，指出下一步该调用哪个 joe-* 子技能，本身不替代专项技能。"
+name_zh: "《Journal of Econometrics》项目流程"
+description_zh: "《Journal of Econometrics》（JoE）投稿的阶段路由器：根据稿件当前处于选题、文献定位、写作、图表、投稿还是修回阶段，指出下一步该调用哪个 joe-* 子技能，本身不替代专项技能。"
 examples_zh:
   - "我的 Journal of Econometrics 稿件写到一半，帮我理清下一步该用哪个 joe 子技能"
   - "帮我把 JoE 投稿从选题到修回各阶段排个顺序，并标出现在该做什么"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use physical review d for this task
   - Help me apply physical review d to my current project
-name_zh: "物理评论 D 期刊匹配"
+name_zh: "《Physical Review D》期刊匹配"
 description_zh: "评估粒子、场论、引力或宇宙学稿件是否适合 APS 的 Physical Review D：涵盖高能物理、粒子天体物理、广义相对论、引力波、暗物质暗能量和格点计算等，并给出定位、证据标准与直接拒稿提示。"
 examples_zh:
   - "我的引力波宇宙学论文适合投 Physical Review D 吗"

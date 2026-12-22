@@ -17,7 +17,7 @@ tags:
 examples:
   - Use aaai conference on human computation and crowdsourcing for this task
   - Help me apply aaai conference on human computation and crowdsourcing to my current project
-name_zh: "HCOMP 人类计算与众包会议匹配"
+name_zh: "HCOMP 会议匹配"
 description_zh: "评估关于众包、人类计算、数据标注、人机协作或群体智能的论文是否适合投 AAAI Conference on Human Computation and Crowdsourcing（HCOMP），并给出会议匹配、证据要求、投稿周期与审稿回复准备建议。"
 examples_zh:
   - "我这篇众包标注质量控制的研究适不适合投 HCOMP？"

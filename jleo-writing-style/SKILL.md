@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jleo writing style for this task
   - Help me apply jleo writing style to my current project
-name_zh: "法律经济学与组织杂志写作规范"
+name_zh: "《Journal of Law, Economics, and Organization》写作规范"
 description_zh: "面向 OUP 制度经济学读者打磨 JLEO 的引言、摘要与行文：在前言明确制度或组织问题及其意义，把机制从符号或数据描述中提炼出来，说清加入哪场学术对话。"
 examples_zh:
   - "帮我重写 JLEO 引言，第一页就讲清制度问题和它对组织理论的意义"

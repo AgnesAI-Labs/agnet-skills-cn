@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asr topic selection for this task
   - Help me apply asr topic selection to my current project
-name_zh: "美国社会学评论选题定位"
+name_zh: "《American Sociological Review》选题定位"
 description_zh: "评估一个社会学项目是否适合 American Sociological Review，并判断应写成完整 Article 还是 Comment/Reply；ASR 作为综合旗舰刊重视跨子领域的广泛意义与理论回报。"
 examples_zh:
   - "我这个社会学选题投 ASR 够不够格，该写 Article 还是 Comment？"

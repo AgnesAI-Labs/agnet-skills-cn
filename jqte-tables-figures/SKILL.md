@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jqte tables figures for this task
   - Help me apply jqte tables figures to my current project
-name_zh: "数量经济技术经济研究图表制作"
+name_zh: "《数量经济技术经济研究》图表制作"
 description_zh: "定稿《数量经济技术经济研究》的表格与图：测度、预测、分解结果要给出量级、单位、份额、排名或趋势等量化解读，而不只是显著性星号，每张图表还需注明数据来源与测算方法。估计和敏感性都确定后使用。"
 examples_zh:
   - "我的表里只有系数和星号，帮我补上经济量级和量的解读"

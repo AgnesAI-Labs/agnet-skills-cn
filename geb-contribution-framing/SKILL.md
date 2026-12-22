@@ -15,7 +15,7 @@ tags:
 examples:
   - Use geb contribution framing for this task
   - Help me apply geb contribution framing to my current project
-name_zh: "博弈与经济行为贡献凝练"
+name_zh: "《Games and Economic Behavior》贡献凝练"
 description_zh: "为 Games and Economic Behavior 稿件凝练一句话理论贡献并重组引言论证，让负责编辑立刻看出博弈论上的新进展，避免贡献被设定、符号或相关工作淹没而遭桌面拒稿。"
 examples_zh:
   - "我的 GEB 引言列了很多做了什么，但没说清对博弈论新在哪，帮我改写"

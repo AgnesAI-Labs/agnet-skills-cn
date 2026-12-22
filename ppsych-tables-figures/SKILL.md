@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ppsych tables figures for this task
   - Help me apply ppsych tables figures to my current project
-name_zh: "心理科学展望图表制作"
-description_zh: "设计《心理科学展望》（PoPS）文章的表和图：概念框架图、谁发现了什么的汇总表，以及元科学文章常用的实践普及率或重复验证版图，按 APA 风格呈现跨文献的综合证据。综述不报告作者自己的新实验，因此不生成原始实验结果表。"
+name_zh: "《Perspectives on Psychological Science》图表制作"
+description_zh: "设计《Perspectives on Psychological Science》（PoPS）文章的表和图：概念框架图、谁发现了什么的汇总表，以及元科学文章常用的实践普及率或重复验证版图，按 APA 风格呈现跨文献的综合证据。综述不报告作者自己的新实验，因此不生成原始实验结果表。"
 examples_zh:
   - "帮我把这篇 PoPS 综述的核心框架画成一张概念图，并整理一张各学派结论对照表"
   - "元科学文章需要展示心理学领域预注册的普及率，帮我设计合适的图表"

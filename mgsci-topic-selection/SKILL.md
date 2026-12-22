@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mgsci topic selection for this task
   - Help me apply mgsci topic selection to my current project
-name_zh: "INFORMS 管理科学选题定位"
+name_zh: "《Management Science》选题定位"
 description_zh: "打磨并压力测试 Management Science 的研究问题，确认决策相关性门槛、选择解析或实证学系路径，并与 Operations Research、M&SOM、Marketing Science 等兄弟期刊比较，避免因更适合别处被桌拒。"
 examples_zh:
   - "我这个选题适合投 Management Science 还是 Marketing Science"

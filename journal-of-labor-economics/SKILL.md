@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of labor economics for this task
   - Help me apply journal of labor economics to my current project
-name_zh: "JOLE 劳动经济学期刊匹配"
+name_zh: "《Journal of Labor Economics》期刊匹配"
 description_zh: "判断劳动经济学稿件能否匹配 Journal of Labor Economics 对工资、就业、人力资本与教育到工作过渡等议题的要求，强调真实劳动问题配微观数据与可信识别，帮助提炼机制贡献并检查文风和投稿前事项。"
 examples_zh:
   - "这篇最低工资与就业的实证稿能投 Journal of Labor Economics 吗？"

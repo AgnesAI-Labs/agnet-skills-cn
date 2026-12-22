@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nankai business review for this task
   - Help me apply nankai business review to my current project
-name_zh: "南开管理评论期刊匹配"
+name_zh: "《南开管理评论》期刊匹配"
 description_zh: "拿不准稿件与《南开管理评论》是否对口？该刊偏重战略、组织行为、人力资源、市场营销和公司治理的理论建构，适合基于中国情境、用问卷与结构方程或多案例方法推进管理学理论的稿件，而非计量政策评估。"
 examples_zh:
   - "我这篇问卷中介调节的稿子，适合投《南开管理评论》吗？"

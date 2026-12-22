@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jleo theory model for this task
   - Help me apply jleo theory model to my current project
-name_zh: "法律经济学与组织杂志理论模型"
+name_zh: "《Journal of Law, Economics, and Organization》理论模型"
 description_zh: "构建或打磨 JLEO 形式模型：交易成本、不完全契约与产权、委托代理或政治代理模型，把制度直觉形式化为可检验预测，并说明模型相对直觉新增了什么。"
 examples_zh:
   - "帮我给这个制度论证搭一个 JLEO 的不完全契约模型并推导可检验预测"

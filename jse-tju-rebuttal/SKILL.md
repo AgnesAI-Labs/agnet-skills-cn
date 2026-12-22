@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jse tju rebuttal for this task
   - Help me apply jse tju rebuttal to my current project
-name_zh: "系统工程学报返修与回复"
+name_zh: "《系统工程学报》返修与回复"
 description_zh: "修订《系统工程学报》稿件并准备逐条回复：针对系统边界、假设、命题与证明、算法、数值实验、仿真、实证证据和可复现性等审稿意见落实修改，并给出动作、位置和结果。先改正文再写回复，不把回复信写成论辩记录。"
 examples_zh:
   - "收到《系统工程学报》返修意见，帮我按意见类型列出修订动作并起草逐条回复"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sci abstract for this task
   - Help me apply sci abstract to my current project
-name_zh: "《科学》摘要与一句话总结"
+name_zh: "《Science》摘要与一句话总结"
 description_zh: "撰写 Science（AAAS）要求的两项前置文本：用于目录的一句话摘要（约 125 字符以内）和不超过 125 词的单段摘要，两者都要面向任何领域科学家可读并先讲量化进展而非方法。"
 examples_zh:
   - "帮我给这篇 Science 论文写一句话总结和 125 词摘要"

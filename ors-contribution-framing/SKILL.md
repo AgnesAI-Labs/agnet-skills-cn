@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ors contribution framing for this task
   - Help me apply ors contribution framing to my current project
-name_zh: "运筹学贡献凝练"
-description_zh: "为《运筹学》（Operations Research）稿件凝练贡献：写好自 2023 年 6 月起强制要求的 500 词以内投稿信贡献声明，并在引言与讨论中讲清工作对运筹学界的意义，回应“增量式贡献”的质疑。"
+name_zh: "《Operations Research》贡献凝练"
+description_zh: "为《Operations Research》稿件凝练贡献：写好自 2023 年 6 月起强制要求的 500 词以内投稿信贡献声明，并在引言与讨论中讲清工作对运筹学界的意义，回应“增量式贡献”的质疑。"
 examples_zh:
   - "帮我写 Operations Research 要求的 500 词投稿信贡献声明"
   - "审稿人说贡献是增量式的，帮我在讨论部分重新讲清对 OR 社区的意义"

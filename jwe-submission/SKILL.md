@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jwe submission for this task
   - Help me apply jwe submission to my current project
-name_zh: "世界经济投稿检查"
+name_zh: "《世界经济》投稿检查"
 description_zh: "《世界经济》投稿前预检：页下注体例、文末参考文献、内容提要（官网未定字数）与 3–5 个关键词、标题不超过 26 字及中英文题名、双匿名要求，以及唯一官方投稿网站和终审后数据代码提交规定。投稿前逐项核对现行投稿须知。"
 examples_zh:
   - "准备投《世界经济》，帮我核对标题 26 字上限、关键词数量和脚注体例"

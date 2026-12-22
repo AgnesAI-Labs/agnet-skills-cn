@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jonc author response for this task
   - Help me apply jonc author response to my current project
-name_zh: "通信学报审稿答复与修回"
+name_zh: "《通信学报》审稿答复与修回"
 description_zh: "《通信学报》的外审和编委会意见需要逐条答复与修回说明时，把大修/小修意见拆成可追踪条目，逐条给出「意见—回应—修改位置」的闭环，礼貌有据地申辩不认同意见，并在稿件中标注修改之处。"
 examples_zh:
   - "《通信学报》大修意见回来了，帮我把 8 条意见整理成逐条答复和修改位置对照表"

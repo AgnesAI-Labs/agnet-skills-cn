@@ -15,7 +15,7 @@ tags:
 examples:
   - Use msom literature positioning for this task
   - Help me apply msom literature positioning to my current project
-name_zh: "MSOM 文献定位"
+name_zh: "《Manufacturing & Service Operations Management》文献定位"
 description_zh: "把 MSOM 稿件放进运营管理文献：对接库存、排队、供应链契约、收益管理、服务运营、实证 OM 等经典脉络，选择合适的编辑部门，并说清论文加入的是哪一场运营管理对话。"
 examples_zh:
   - "审稿人说我没接上运营管理文献，帮我梳理这篇供应链契约论文该对话的 OM stream"

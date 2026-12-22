@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mind literature positioning for this task
   - Help me apply mind literature positioning to my current project
-name_zh: "心灵文献定位"
+name_zh: "《Mind》文献定位"
 description_zh: "把 Mind 论文放进当代分析哲学的活跃争论中，准确回应目标观点最强、最新的权威表述而非稻草人，让审稿人看到论文的实质推进；帮助确认贡献位置，不代写文献综述。"
 examples_zh:
   - "我的 Mind 论文审稿人说我在打稻草人，帮我重写文献定位"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on medical imaging for this task
   - Help me apply ieee transactions on medical imaging to my current project
-name_zh: "IEEE TMI 期刊匹配"
+name_zh: "《IEEE Transactions on Medical Imaging》期刊匹配"
 description_zh: "判断医学影像方法论文是否契合 IEEE 医学成像汇刊（TMI），要求贡献具体针对医学成像并配以规范的数据集、评估指标和必要的临床验证，涵盖重建、配准、分割与量化等方向。"
 examples_zh:
   - "我的 MRI 重建网络论文投 IEEE TMI 合适吗？"

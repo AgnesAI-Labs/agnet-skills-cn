@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amr theory development for this task
   - Help me apply amr theory development to my current project
-name_zh: "管理学会评论理论构建"
+name_zh: "《Academy of Management Review》理论构建"
 description_zh: "为 AMR 稿件构建核心理论，把已定位的困惑转化为清晰定义的构念、关系、命题和边界条件，按严谨的构建顺序展开；不做逻辑压力测试也不设计数据收集。"
 examples_zh:
   - "困惑和对话都定好了，帮我按 AMR 的要求构建构念、关系和命题"

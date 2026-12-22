@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amann editor strategy for this task
   - Help me apply amann editor strategy to my current project
-name_zh: "管理学会年鉴编辑策略"
+name_zh: "《Academy of Management Annals》编辑策略"
 description_zh: "处理与管理学会年鉴（Academy of Management Annals）副主编和编辑的沟通：提案获邀后如何对齐综述范围、审稿人对综述文章真正考察什么，以及修改深度的预期，帮助规划与编辑的互动。"
 examples_zh:
   - "Annals 编辑邀请我提交完整综述，这句话是不是要我把范围缩小再对齐"

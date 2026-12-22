@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jwe data sources for this task
   - Help me apply jwe data sources to my current project
-name_zh: "世界经济数据来源"
+name_zh: "《世界经济》数据来源"
 description_zh: "选择和辩护《世界经济》稿件的数据来源：海关企业-产品-目的国微观数据、跨国宏观面板，以及全球价值链与投入产出分解（KWW 增加值、ADB 或 WIOD MRIO），引导避开泛泛的省级或上市公司面板。"
 examples_zh:
   - "我的《世界经济》稿件只用了省级面板，帮我换成海关微观或跨国数据"

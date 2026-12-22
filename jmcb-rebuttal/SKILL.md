@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmcb rebuttal for this task
   - Help me apply jmcb rebuttal to my current project
-name_zh: "货币信贷与银行杂志审稿回复"
+name_zh: "《Journal of Money, Credit and Banking》审稿回复"
 description_zh: "JMCB 决定信或审稿报告到达后制定回复策略：解读编辑优先级，协调要求结构模型与要求简约实证的审稿人分歧，区分必做和可辩的修改。"
 examples_zh:
   - "JMCB 返回 R&R，一个审稿人要结构模型一个要简约式，帮我写回复方案"

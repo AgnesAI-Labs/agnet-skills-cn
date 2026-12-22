@@ -14,7 +14,7 @@ tags:
 examples:
   - Use critical inquiry for this task
   - Help me apply critical inquiry to my current project
-name_zh: "批判性探究期刊匹配"
+name_zh: "《Critical Inquiry》期刊匹配"
 description_zh: "评估理论性或跨学科批判人文学科稿件是否契合芝加哥大学的《Critical Inquiry》：看重能重构问题意识的高理论性议程设置文章，覆盖文学、视觉艺术、音乐、电影、哲学、历史与政治，并梳理刊物风格、双盲规范和拒稿风险，适合投稿前判断契合度与重新框定论点。"
 examples_zh:
   - "这篇讨论数字监控美学的理论文章适合投 Critical Inquiry 吗？"

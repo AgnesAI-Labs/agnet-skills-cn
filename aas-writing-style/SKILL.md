@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aas writing style for this task
   - Help me apply aas writing style to my current project
-name_zh: "自动化学报写作规范"
+name_zh: "《自动化学报》写作规范"
 description_zh: "按《自动化学报》体例打磨中文稿件：报道性中英文摘要四要素（目的/方法/结果/结论）、中英文关键词、中图分类号（TP 类）、GB/T 7714 顺序编码制参考文献、法定计量单位与控制类公式图表规范，以及综述/论文/短文三类栏目的体例差异。"
 examples_zh:
   - "帮我按自动化学报要求改写中英文摘要和关键词"

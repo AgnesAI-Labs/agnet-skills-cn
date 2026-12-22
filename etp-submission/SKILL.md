@@ -14,7 +14,7 @@ tags:
 examples:
   - Use etp submission for this task
   - Help me apply etp submission to my current project
-name_zh: "创业理论与实践投稿检查"
+name_zh: "《Entrepreneurship Theory and Practice》投稿检查"
 description_zh: "在 ScholarOne 提交 ETP 稿件前做最终核对：页数与格式限制、双匿名清洗、APA 参考文献格式、文章类型选择（Original Article 或 Research Brief）以及必需声明。"
 examples_zh:
   - "明天要在 ScholarOne 交 ETP 稿件，帮我检查匿名化和格式"

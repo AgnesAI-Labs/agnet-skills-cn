@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of quantitative technological economics for this task
   - Help me apply journal of quantitative technological economics to my current project
-name_zh: "数量经济技术经济研究期刊匹配"
+name_zh: "《数量经济技术经济研究》期刊匹配"
 description_zh: "判断数量经济学与技术经济学稿件是否适合《数量经济技术经济研究》，覆盖计量方法应用、宏观预测、投入产出与 CGE、生产率效率测度和技术创新评价，强调测度透明与方法应用价值，并说明投稿前体例核对。"
 examples_zh:
   - "这篇全要素生产率测度的稿子适合投《数量经济技术经济研究》吗？"

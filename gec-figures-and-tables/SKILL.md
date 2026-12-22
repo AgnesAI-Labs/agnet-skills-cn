@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gec figures and tables for this task
   - Help me apply gec figures and tables to my current project
-name_zh: "全球环境变化图表制作"
+name_zh: "《Global Environmental Change》图表制作"
 description_zh: "设计 Global Environmental Change 的图、表、框架示意图和地图以及必需的 Highlights，使展品跨学科自含、在黑白印刷下仍可读，并判断哪些放正文、哪些进补充材料。"
 examples_zh:
   - "帮我为 GEC 论文画一张跨学科读者也能看懂的概念框架图"

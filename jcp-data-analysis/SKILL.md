@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcp data analysis for this task
   - Help me apply jcp data analysis to my current project
-name_zh: "消费者心理学杂志数据分析"
+name_zh: "《Journal of Consumer Psychology》数据分析"
 description_zh: "分析 Journal of Consumer Psychology 的实验数据：对效应做方差分析与回归、测量中介与实验式中介、调节与有调节的中介、过程测量，并按该刊后严谨性改革后的报告标准呈现效应量、置信区间和排除标准。"
 examples_zh:
   - "我跑的中介被审稿人说只是相关，按 Journal of Consumer Psychology 的标准该怎么补过程证据？"

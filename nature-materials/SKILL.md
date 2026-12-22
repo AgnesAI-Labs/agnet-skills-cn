@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature materials for this task
   - Help me apply nature materials to my current project
-name_zh: "《自然·材料》期刊匹配"
+name_zh: "《Nature Materials》期刊匹配"
 description_zh: "材料科学稿件能否投 Nature Materials：要求对结构—性能—功能关系有新认识、发现新一类材料或提出新设计原理，单纯表征已知材料或刷新性能记录不算概念突破。"
 examples_zh:
   - "我的二维材料性能刷新记录但机理没讲清，够投 Nature Materials 吗？"

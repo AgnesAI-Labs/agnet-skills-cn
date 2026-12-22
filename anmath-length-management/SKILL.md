@@ -15,7 +15,7 @@ tags:
 examples:
   - Use anmath length management for this task
   - Help me apply anmath length management to my current project
-name_zh: "数学年刊篇幅控制"
+name_zh: "《Annals of Mathematics》篇幅控制"
 description_zh: "控制 Annals of Mathematics 纯数学稿件的篇幅：数学论文可以长，但每一节都必须有必要，技能帮助删去背景冗赘和重复解释，同时保持证明完整无缺口，适合证明和结构定型后的后期。"
 examples_zh:
   - "我的论文背景和预备知识比新结果还长，帮我删减冗余但不破坏证明完整性"

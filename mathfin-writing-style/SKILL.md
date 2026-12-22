@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mathfin writing style for this task
   - Help me apply mathfin writing style to my current project
-name_zh: "数理金融写作风格"
+name_zh: "《Mathematical Finance》写作风格"
 description_zh: "打磨数理金融稿件的定理优先表达，包括定义先于使用、编号假设与结论、定理陈述、证明梗概、附录、面向随机分析读者的符号纪律，以及数值实验文字和伴随每个正式结果的金融建模直觉。"
 examples_zh:
   - "我的证明都对但读起来很吃力，帮我按数理金融风格重排定义和定理编号"

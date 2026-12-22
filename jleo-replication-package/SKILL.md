@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jleo replication package for this task
   - Help me apply jleo replication package to my current project
-name_zh: "法律经济学与组织杂志复现包"
+name_zh: "《Journal of Law, Economics, and Organization》复现包"
 description_zh: "组装 JLEO 的数据代码复现包：从法院记录、合同、立法数据、企业边界数据等一手制度数据源到每个图表的可复现路径，并说明受限数据的访问条件。"
 examples_zh:
   - "帮我整理 JLEO 复现包，把手工采集的法院记录编码流程和代码路径写清楚"

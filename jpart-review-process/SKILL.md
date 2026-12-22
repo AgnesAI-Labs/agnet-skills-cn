@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpart review process for this task
   - Help me apply jpart review process to my current project
-name_zh: "JPART 审稿流程"
+name_zh: "《Journal of Public Administration Research and Theory》审稿流程"
 description_zh: "解释 JPART 如何评审稿件：双盲评审、基于理论与契合度的编辑预审、拒稿或返修或录用的决定类别，以及 PMRA 与牛津大学出版社的编辑背景，帮助预判评审方式并调整稿件。"
 examples_zh:
   - "投 JPART 前想了解它的双盲评审和编辑预审标准"

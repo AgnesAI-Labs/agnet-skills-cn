@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aeja submission for this task
   - Help me apply aeja submission to my current project
-name_zh: "AEJ 应用经济学投稿检查"
+name_zh: "《American Economic Journal: Applied Economics》投稿检查"
 description_zh: "通过 AEA ScholarOne 系统提交 AEJ: Applied 稿件前的最终预检：作者匿名稿与标题页、JEL 代码、投稿与发表费用、格式、披露声明以及 AEA 数据政策准备情况。"
 examples_zh:
   - "明天要提交 AEJ Applied 了，帮我检查匿名稿、标题页和 JEL 代码"

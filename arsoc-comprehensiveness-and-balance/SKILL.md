@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arsoc comprehensiveness and balance for this task
   - Help me apply arsoc comprehensiveness and balance to my current project
-name_zh: "社会学年度评论全面性与平衡"
-description_zh: "校准《社会学年度评论》综述覆盖的全面性与强调的选择性：对基础性、重要和增量文献分层处理，确保不同理论学派、方法、作者和争论都被公平对待，也不过度抬高作者自己的研究。"
+name_zh: "《Annual Review of Sociology》全面性与平衡"
+description_zh: "校准《Annual Review of Sociology》综述覆盖的全面性与强调的选择性：对基础性、重要和增量文献分层处理，确保不同理论学派、方法、作者和争论都被公平对待，也不过度抬高作者自己的研究。"
 examples_zh:
   - "社会学年度评论的综述里定性和定量文献比例失衡，帮我调整覆盖和重点"
   - "这个领域有几个对立学派，怎么检查我的社会学综述没有偏向某一派？"

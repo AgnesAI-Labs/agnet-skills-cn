@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of financial economics for this task
   - Help me apply journal of financial economics to my current project
-name_zh: "JFE 金融经济学期刊匹配"
+name_zh: "《Journal of Financial Economics》期刊匹配"
 description_zh: "检查金融经济学稿件是否达到 Journal of Financial Economics（JFE）的高门槛，覆盖资产定价、公司金融、银行与家庭金融等方向，强调稳健性与识别的严格要求，帮助判断贡献重要性并规避常见的直接拒稿情形。"
 examples_zh:
   - "这篇关于银行杠杆的稿子能过 JFE 的稳健性门槛吗？"

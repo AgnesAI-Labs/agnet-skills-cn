@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jom theory development for this task
   - Help me apply jom theory development to my current project
-name_zh: "运营管理杂志理论构建"
-description_zh: "为《运营管理杂志》（JOM）实证研究搭建理论论证与假设：先验地从运营或行为机制推导，把交易成本、资源基础观、制度理论等参照理论改编到运营现象上，并把中介和调节写成可用运营数据检验的形式。"
+name_zh: "《Journal of Operations Management》理论构建"
+description_zh: "为《Journal of Operations Management》（JOM）实证研究搭建理论论证与假设：先验地从运营或行为机制推导，把交易成本、资源基础观、制度理论等参照理论改编到运营现象上，并把中介和调节写成可用运营数据检验的形式。"
 examples_zh:
   - "我的 JOM 假设只说了是什么没说为什么，帮我补上运营机制和理论推导"
   - "帮我把制度理论适配到我的运营管理研究，写清中介和调节假设"

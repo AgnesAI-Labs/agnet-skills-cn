@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of high energy physics for this task
   - Help me apply journal of high energy physics to my current project
-name_zh: "JHEP 高能物理期刊匹配"
+name_zh: "《Journal of High Energy Physics》期刊匹配"
 description_zh: "判断高能物理论文是否契合 Journal of High Energy Physics（JHEP）的开放获取、作者自主排版定位，覆盖形式与弦论、量子场论、粒子唯象、对撞机实验及宇宙引力交叉方向，强调正确性、完整性与技术深度，并提示投稿前复核。"
 examples_zh:
   - "这篇弦论唯象的稿子适合 Journal of High Energy Physics 吗？"

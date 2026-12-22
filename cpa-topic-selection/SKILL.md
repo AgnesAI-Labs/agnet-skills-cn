@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cpa topic selection for this task
   - Help me apply cpa topic selection to my current project
-name_zh: "中国行政管理选题定位"
+name_zh: "《中国行政管理》选题定位"
 description_zh: "在选题阶段为《中国行政管理》稿件落实公共管理理论定位，把宏大议题收敛成可研究的问题并核对期刊匹配，产出理论框架清单和研究问题与贡献模板。"
 examples_zh:
   - "我想投《中国行政管理》，国家治理现代化这个选题太大怎么收敛？"

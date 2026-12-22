@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpart theory building for this task
   - Help me apply jpart theory building to my current project
-name_zh: "JPART 理论构建"
+name_zh: "《Journal of Public Administration Research and Theory》理论构建"
 description_zh: "把 JPART 稿件的实证结果提升为公共管理理论贡献：明确构念、机制、边界条件与可观察含义，并按该刊摘要模板先讲理论路径、最后落到理论启示。"
 examples_zh:
   - "审稿人说我的 JPART 稿件是找不到理论的发现，帮我补理论框架"

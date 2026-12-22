@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of public economics for this task
   - Help me apply journal of public economics to my current project
-name_zh: "JPubE 公共经济学期刊匹配"
+name_zh: "《Journal of Public Economics》期刊匹配"
 description_zh: "评估税收、公共品、社会保险、再分配与政治经济稿件是否适合 Journal of Public Economics，要求把可信识别或公共财政模型与政府政策及福利问题相连，帮助提炼机制与福利含义并做投稿前自查。"
 examples_zh:
   - "这篇税收抵免对劳动供给的稿子适合投 Journal of Public Economics 吗？"

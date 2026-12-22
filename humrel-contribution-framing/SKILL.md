@@ -15,7 +15,7 @@ tags:
 examples:
   - Use humrel contribution framing for this task
   - Help me apply humrel contribution framing to my current project
-name_zh: "Human Relations 贡献凝练"
+name_zh: "《Human Relations》贡献凝练"
 description_zh: "在结果已定后为 Human Relations 稿件提炼理论贡献和“所以呢”的答案，把“我们发现了 X”提升为改变领域对工作与组织理解的理论陈述，避免读成案例描述或管理操作手册；不负责发展理论或分析。"
 examples_zh:
   - "我的 HR 稿子结果出来了但说不清理论贡献，帮我凝练成一句改变领域理解的主张"

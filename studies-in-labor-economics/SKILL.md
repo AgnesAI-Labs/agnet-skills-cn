@@ -15,7 +15,7 @@ tags:
 examples:
   - Use studies in labor economics for this task
   - Help me apply studies in labor economics to my current project
-name_zh: "劳动经济研究期刊匹配"
+name_zh: "《劳动经济研究》期刊匹配"
 description_zh: "评估劳动经济、经济社会学或管理学稿件是否适合投《劳动经济研究》：覆盖就业、工资、技能、人口、社保和劳动关系等选题偏好，考察问题意识、微观数据与 DID/IV/RDD 等方法强度以及高频拒稿风险。"
 examples_zh:
   - "这篇用微观调查数据研究技能工资溢价的稿件适合投《劳动经济研究》吗"

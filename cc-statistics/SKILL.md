@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cc statistics for this task
   - Help me apply cc statistics to my current project
-name_zh: "《癌细胞》统计规范"
+name_zh: "《Cancer Cell》统计规范"
 description_zh: "为 Cancer Cell 稿件界定 n 的定义、选择统计检验、校正多重比较并规范误差棒报告，重点防范伪重复等生物统计问题。"
 examples_zh:
   - "Cancer Cell 审稿人质疑我的 n 有伪重复，帮我检查统计设计"

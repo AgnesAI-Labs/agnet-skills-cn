@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jde contribution framing for this task
   - Help me apply jde contribution framing to my current project
-name_zh: "JDE 贡献凝练"
+name_zh: "《Journal of Development Economics》贡献凝练"
 description_zh: "提炼 Journal of Development Economics 稿件的发展经济学启示，让编辑和审稿人能用一句话复述这项研究对贫困、增长或政策意味着什么，而不是只读到一个发展中国家的结果。"
 examples_zh:
   - "我的结果只讲了系数，帮我按 Journal of Development Economics 的标准提炼一句发展经济学启示"

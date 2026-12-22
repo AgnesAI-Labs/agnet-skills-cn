@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature plants for this task
   - Help me apply nature plants to my current project
-name_zh: "《自然·植物》期刊匹配"
+name_zh: "《Nature Plants》期刊匹配"
 description_zh: "植物科学稿件能否投 Nature Plants：覆盖分子细胞生物学、发育、生理、遗传、演化、生态与作物科学，要求结果对整个植物科学读者群体有广泛意义，而非单一专科文献里的稳妥增量。"
 examples_zh:
   - "我的拟南芥基因功能研究投 Nature Plants 够不够广泛意义？"

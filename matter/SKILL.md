@@ -13,7 +13,7 @@ tags:
 examples:
   - Use matter for this task
   - Help me apply matter to my current project
-name_zh: "物质期刊定位"
+name_zh: "《Matter》期刊定位"
 description_zh: "评估材料科学稿件是否适合 Cell Press 的研究型期刊 Matter，该刊覆盖从原子到系统的材料研究并强调社会相关性，考察其概念重要性、叙事驱动风格、方法证据门槛和体例。"
 examples_zh:
   - "我这篇储能材料论文适合投 Matter 还是 Joule"

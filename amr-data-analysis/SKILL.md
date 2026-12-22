@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amr data analysis for this task
   - Help me apply amr data analysis to my current project
-name_zh: "管理学会评论论证逻辑检验"
+name_zh: "《Academy of Management Review》论证逻辑检验"
 description_zh: "压力测试 AMR 理论的逻辑：检查逻辑一致性、做思想实验与反事实、处理替代解释和反例、验证每个命题是否真由论证推出；属于论证发展而非数据分析，因为 AMR 不发表实证数据。"
 examples_zh:
   - "帮我针对这篇 AMR 理论稿做反事实和反例检验，看命题能不能站住"

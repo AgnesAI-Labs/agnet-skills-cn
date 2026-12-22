@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcf tables figures for this task
   - Help me apply jcf tables figures to my current project
-name_zh: "公司金融杂志图表制作"
+name_zh: "《Journal of Corporate Finance》图表制作"
 description_zh: "构建 Journal of Corporate Finance 实证论文的图表：披露固定效应与聚类方式的描述统计和主回归表、事件研究或 CAR 图，以及不看正文也能读懂的自足表注，需与 jcf-data-analysis 给出的估计结果配合使用。"
 examples_zh:
   - "帮我把这篇 JCF 论文的主回归表改成标明固定效应和聚类层级的规范格式"

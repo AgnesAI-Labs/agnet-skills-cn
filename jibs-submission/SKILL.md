@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jibs submission for this task
   - Help me apply jibs submission to my current project
-name_zh: "JIBS 国际商务研究杂志投稿检查"
-description_zh: "通过 Springer Nature 平台向《国际商务研究杂志》（JIBS）投稿前的预检：双盲匿名、JIBS 体例指南和弹性的字数上限、DART 数据可访问性声明与伦理守则，以及所需文件清单。"
+name_zh: "《Journal of International Business Studies》投稿检查"
+description_zh: "通过 Springer Nature 平台向《Journal of International Business Studies》（JIBS）投稿前的预检：双盲匿名、JIBS 体例指南和弹性的字数上限、DART 数据可访问性声明与伦理守则，以及所需文件清单。"
 examples_zh:
   - "这周要投 JIBS，帮我核对双盲匿名、标题页和 DART 数据声明是否齐全"
   - "帮我按 JIBS Style Guide 检查格式和字数是否在弹性上限内"

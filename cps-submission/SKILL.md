@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cps submission for this task
   - Help me apply cps submission to my current project
-name_zh: "比较政治研究投稿检查"
+name_zh: "《Comparative Political Studies》投稿检查"
 description_zh: "为 CPS 准备 SAGE Track (ScholarOne) 投稿包：匿名化、字数、摘要、ORCID、标题页与数据可用性声明，在点击提交前对照 SAGE 作者须知做最终预检。"
 examples_zh:
   - "帮我按 CPS 的 SAGE Track 要求检查匿名稿和标题页"

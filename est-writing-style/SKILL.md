@@ -14,7 +14,7 @@ tags:
 examples:
   - Use est writing style for this task
   - Help me apply est writing style to my current project
-name_zh: "环境科学与技术写作规范"
+name_zh: "《Environmental Science & Technology》写作规范"
 description_zh: "按 ACS 风格打磨 ES&T 稿件文字与结构，让多学科读者快速抓住环境意义，并在文章类型规定的字数内保持表达紧凑：包括摘要、引言、结论的写作和精简到字数上限。"
 examples_zh:
   - "帮我把这段 ES&T 引言改得更简洁并突出环境意义"

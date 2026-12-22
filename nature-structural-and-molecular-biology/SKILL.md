@@ -16,7 +16,7 @@ tags:
 examples:
   - Use nature structural and molecular biology for this task
   - Help me apply nature structural and molecular biology to my current project
-name_zh: "《自然·结构与分子生物学》期刊匹配"
+name_zh: "《Nature Structural & Molecular Biology》期刊匹配"
 description_zh: "结构或分子生物学稿件能否投 Nature Structural & Molecular Biology（NSMB）：要求高分辨率结构照亮机制、构象动力学或生物学过程，而非为结构而结构，并检查结构与功能结合的深度。"
 examples_zh:
   - "我的冷冻电镜结构只描述了新复合体，投 NSMB 够不够机制深度？"

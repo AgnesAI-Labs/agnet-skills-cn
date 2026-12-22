@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcf data analysis for this task
   - Help me apply jcf data analysis to my current project
-name_zh: "公司金融杂志数据分析"
+name_zh: "《Journal of Corporate Finance》数据分析"
 description_zh: "搭建并运行 Journal of Corporate Finance 论文的实证分析：整合 Compustat、CRSP、SDC、DealScan 等公司面板，构造变量，采用固定效应与聚类标准误估计，并叠加该刊审稿人期待的稳健性检验。"
 examples_zh:
   - "帮我把 Compustat 和 CRSP 链接后的公司面板做成 Journal of Corporate Finance 标准的变量与回归表"

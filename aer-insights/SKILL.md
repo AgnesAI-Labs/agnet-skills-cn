@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aer insights for this task
   - Help me apply aer insights to my current project
-name_zh: "AER Insights 期刊匹配"
-description_zh: "评估一篇短格式经济学论文是否适合投《美国经济评论：洞察》（AER: Insights），解读其单一重要洞见定位、方法与证据门槛、AEA 体例和投稿前复核要点，并给出可能被直接退稿的雷区。"
+name_zh: "《American Economic Review: Insights》期刊匹配"
+description_zh: "评估一篇短格式经济学论文是否适合投《American Economic Review: Insights》（AER: Insights），解读其单一重要洞见定位、方法与证据门槛、AEA 体例和投稿前复核要点，并给出可能被直接退稿的雷区。"
 examples_zh:
   - "我这篇只有一个核心结果的短文适合投 AER Insights 吗？"
   - "AER Insights 的定位和 AER 有什么不同，帮我看看该投哪个"

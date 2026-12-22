@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of international business studies for this task
   - Help me apply journal of international business studies to my current project
-name_zh: "JIBS 国际商务研究期刊匹配"
+name_zh: "《Journal of International Business Studies》期刊匹配"
 description_zh: "评估国际商务与跨境研究稿件是否适合 Academy of International Business 旗舰刊 JIBS，要求国际或跨境维度处于核心而非附带，涉及跨国企业、FDI、跨国距离、全球战略与制度差异，并说明跨学科贡献与投稿前检查。"
 examples_zh:
   - "这篇跨国企业进入模式的稿子适合投 JIBS 吗？"

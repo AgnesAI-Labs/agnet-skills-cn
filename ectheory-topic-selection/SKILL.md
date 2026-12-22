@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectheory topic selection for this task
   - Help me apply ectheory topic selection to my current project
-name_zh: "计量经济学理论选题定位"
+name_zh: "《Econometric Theory》选题定位"
 description_zh: "判断一项结果是否达到 Econometric Theory 要求的贡献类型：应是关于渐近理论、证明与定理的一般性、奠基性计量理论成果，而非某个应用估计；并帮助在完整 Article 与简短 Miscellanea 之间做选择。"
 examples_zh:
   - "我提出了一个新估计量的渐近性质，帮我判断够不够 Econometric Theory 的门槛"

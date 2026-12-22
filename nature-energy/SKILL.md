@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature energy for this task
   - Help me apply nature energy to my current project
-name_zh: "《自然·能源》期刊匹配"
+name_zh: "《Nature Energy》期刊匹配"
 description_zh: "能源研究稿件与 Nature Energy 的契合度：该刊覆盖能源生产、输配、存储与使用的全链条，要求太阳能电池或储能材料等结果对整个能源研究界有意义，能源政策研究则须立足技术现实。"
 examples_zh:
   - "我的钙钛矿电池论文只能吸引材料同行，能投 Nature Energy 吗？"

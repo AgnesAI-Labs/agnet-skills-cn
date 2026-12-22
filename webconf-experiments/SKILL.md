@@ -14,7 +14,7 @@ tags:
 examples:
   - Use webconf experiments for this task
   - Help me apply webconf experiments to my current project
-name_zh: "WWW 会议实验设计"
+name_zh: "WWW 实验设计"
 description_zh: "设计或审查 WWW 论文的实证部分：按论断规模匹配证据、选择有来源与时效性的数据集、阻断时序和流行度泄漏、从同圈子挑诚实基线，并判断何时需要线上平台或用户研究证据。"
 examples_zh:
   - "帮我按 WWW 的标准审查实验部分，看证据规模能不能撑住 web-scale 效率的结论"

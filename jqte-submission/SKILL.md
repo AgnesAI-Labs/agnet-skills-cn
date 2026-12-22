@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jqte submission for this task
   - Help me apply jqte submission to my current project
-name_zh: "数量经济技术经济研究投稿检查"
+name_zh: "《数量经济技术经济研究》投稿检查"
 description_zh: "《数量经济技术经济研究》投稿前预检：脚注逐页编号、题目关键词摘要格式、不少于 1000 字（体例要求 1200 字）的政策建议、摘要不超过 500 字、关键词不超过 5 个、600–800 词英文 Summary、至少两个 JEL 代码、录用后数据代码提交以及官网投稿系统。投稿前逐项核对数字规则。"
 examples_zh:
   - "准备投《数量经济技术经济研究》，帮我核对脚注体例、摘要字数和英文 Summary 长度"

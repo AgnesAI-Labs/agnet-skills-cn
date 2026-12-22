@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amann writing style for this task
   - Help me apply amann writing style to my current project
-name_zh: "管理学会年鉴写作规范"
+name_zh: "《Academy of Management Annals》写作规范"
 description_zh: "按管理学会年鉴的「有态度的综述」文风打磨稿件，做到权威、整合、议题引领，开头直击领域问题、摘要直接陈述贡献，并调整结构与语气。"
 examples_zh:
   - "我的 Annals 综述草稿太平淡没有立场，帮我改成有议程设置感的文风"

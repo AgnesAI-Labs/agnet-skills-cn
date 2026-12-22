@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ier literature positioning for this task
   - Help me apply ier literature positioning to my current project
-name_zh: "IER 文献定位"
+name_zh: "《International Economic Review》文献定位"
 description_zh: "把 International Economic Review 稿件的贡献对到前沿并与 Econometrica、QE 等兄弟期刊区分，锤炼研究缺口与相对最接近工作的增量，不编造引用。"
 examples_zh:
   - "帮我改写 IER 引言，用一句话说清相对最接近的那篇论文多了什么"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acr identification for this task
   - Help me apply acr identification to my current project
-name_zh: "会计研究因果识别策略"
+name_zh: "《会计研究》因果识别策略"
 description_zh: "当实证识别成为《会计研究》稿件的瓶颈时检验研究设计：优先使用会计准则或监管变更的事件研究与 DID，比较断点回归、PSM、Heckman 与工具变量的适用性，并提醒平行趋势、安慰剂和异质性处理偏误。"
 examples_zh:
   - "我的会计准则变更 DID 没画平行趋势图，该怎么补？"

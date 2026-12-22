@@ -14,7 +14,7 @@ tags:
 examples:
   - Use isr rebuttal for this task
   - Help me apply isr rebuttal to my current project
-name_zh: "ISR 审稿回复"
+name_zh: "《Information Systems Research》审稿回复"
 description_zh: "在收到 ISR 修改再投（R&R）通知后规划修改与回复信：优先回应领域编辑（Senior Editor）有约束力的意见，逐项处理审稿人在假设证明、识别效度或评估上的要求，更新约 500 词贡献陈述，并善用电子附录。"
 examples_zh:
   - "ISR 给了 R&R，帮我把领域编辑和审稿人的意见排个优先级并起草回复信"

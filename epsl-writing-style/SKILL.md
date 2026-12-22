@@ -14,7 +14,7 @@ tags:
 examples:
   - Use epsl writing style for this task
   - Help me apply epsl writing style to my current project
-name_zh: "地球与行星科学快报写作规范"
+name_zh: "《Earth and Planetary Science Letters》写作规范"
 description_zh: "为 Earth and Planetary Science Letters 稿件起草或压缩文字：正文接近 6,500 词上限、标题和摘要以过程为先、行文同时让地球化学、地球物理和行星科学读者读懂，并按作者-年份格式引用；不虚构内容。"
 examples_zh:
   - "我的 EPSL 草稿超了 6,500 词，帮我压缩并保持跨学科读者能读懂"

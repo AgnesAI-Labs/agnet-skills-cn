@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmcb writing style for this task
   - Help me apply jmcb writing style to my current project
-name_zh: "货币信贷与银行杂志写作规范"
+name_zh: "《Journal of Money, Credit and Banking》写作规范"
 description_zh: "后期润色 JMCB 稿件的摘要、引言与政策框架：让货币银行核心想法和政策启示一眼可见，把系数显著写成对传导或监管意味着什么。"
 examples_zh:
   - "帮我重写 JMCB 摘要，让央行或监管者读完知道该怎么看这个结果"

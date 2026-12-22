@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jae literature positioning for this task
   - Help me apply jae literature positioning to my current project
-name_zh: "《会计与经济学杂志》文献定位"
-description_zh: "将《会计与经济学杂志》（JAE）稿件放入实证会计与经济学文献脉络中，明确参与的资本市场、契约、披露或准则对话，回应经典经济学基础文献，避免只靠无人研究找空白。"
+name_zh: "《Journal of Accounting and Economics》文献定位"
+description_zh: "将《Journal of Accounting and Economics》（JAE）稿件放入实证会计与经济学文献脉络中，明确参与的资本市场、契约、披露或准则对话，回应经典经济学基础文献，避免只靠无人研究找空白。"
 examples_zh:
   - "我的 JAE 引言只会写此前无人研究，帮我改写成对资本市场披露文献的对话"
   - "帮我把 JAE 稿件的文献综述对准信息披露和契约相关的经典经济学研究"

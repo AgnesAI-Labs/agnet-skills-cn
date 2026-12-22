@@ -15,7 +15,7 @@ tags:
 examples:
   - Use hlr argument structure for this task
   - Help me apply hlr argument structure to my current project
-name_zh: "哈佛法律评论论证结构"
+name_zh: "《Harvard Law Review》论证结构"
 description_zh: "按哈佛法律评论推崇的“教义梳理→理论诊断→规范处方”主线组织正文，让每一部分各司其职、层层递进，解决论证松散重复或处方缺少诊断支撑的问题；不负责确定论点或整理引注。"
 examples_zh:
   - "我的哈佛法律评论文章正文写到一半散掉了，帮我按教义—理论—处方的结构重排各部分"

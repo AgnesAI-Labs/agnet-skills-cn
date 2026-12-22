@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jeea writing style for this task
   - Help me apply jeea writing style to my current project
-name_zh: "欧洲经济学会杂志写作风格"
+name_zh: "《Journal of the European Economic Association》写作风格"
 description_zh: "修改 JEEA 稿件的摘要、引言与行文，让问题和结论在首页就能被非本领域经济学家读懂：先给主结果及单位与标准误或置信集，摘要简短且结论先行，避免以估计方法或模型求解开场。"
 examples_zh:
   - "我的 JEEA 引言一上来就讲工具变量，帮我改成面向广泛读者的写法"

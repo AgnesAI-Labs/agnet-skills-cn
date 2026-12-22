@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jhe robustness for this task
   - Help me apply jhe robustness to my current project
-name_zh: "JHE 健康经济学杂志稳健性检验"
-description_zh: "在投稿前或回应审稿人时，证明《健康经济学杂志》（JHE）的结果对设定、样本、推断和机制威胁都稳健：按威胁逐项组织检验，尤其要处理少聚类、序列相关和多结果分组问题。"
+name_zh: "《Journal of Health Economics》稳健性检验"
+description_zh: "在投稿前或回应审稿人时，证明《Journal of Health Economics》（JHE）的结果对设定、样本、推断和机制威胁都稳健：按威胁逐项组织检验，尤其要处理少聚类、序列相关和多结果分组问题。"
 examples_zh:
   - "我的 JHE 结果只聚到州一级，只有几十个聚类，该怎么处理推断问题？"
   - "审稿人说结果可能只是参保覆盖率造成的假象，帮我设计对应的稳健性检验"

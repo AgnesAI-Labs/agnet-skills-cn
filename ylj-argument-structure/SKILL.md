@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ylj argument structure for this task
   - Help me apply ylj argument structure to my current project
-name_zh: "耶鲁法律杂志论证结构"
-description_zh: "把《耶鲁法律杂志》（YLJ）文章的各个部分组织成学说到理论再到规范的论证弧线：先展示法律实然及断裂，再用理论框架解释，最后提出规范主张，并压测反方论点。"
+name_zh: "《The Yale Law Journal》论证结构"
+description_zh: "把《The Yale Law Journal》（YLJ）文章的各个部分组织成学说到理论再到规范的论证弧线：先展示法律实然及断裂，再用理论框架解释，最后提出规范主张，并压测反方论点。"
 examples_zh:
   - "我的耶鲁法律杂志文章第三部分很突兀，帮我按学说、理论、规范的弧线重排结构"
   - "帮我压测这篇 YLJ 文章有没有没回应的反方论点"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jel workflow for this task
   - Help me apply jel workflow to my current project
-name_zh: "经济文献杂志综述流程"
-description_zh: "《经济文献杂志》综述或评论文章的路由器，沿选题、提案、通读文献、搭建框架、综合与平衡、写作、投稿到修改的生命周期，判断下一步该用哪个 jel 子技能。"
+name_zh: "《Journal of Economic Literature》综述流程"
+description_zh: "《Journal of Economic Literature》综述或评论文章的路由器，沿选题、提案、通读文献、搭建框架、综合与平衡、写作、投稿到修改的生命周期，判断下一步该用哪个 jel 子技能。"
 examples_zh:
   - "我准备写 JEL 综述，帮我排出从计划书到修改回复的完整流程"
   - "JEL 综述做到一半，框架和覆盖都齐了，接下来该用哪个技能"

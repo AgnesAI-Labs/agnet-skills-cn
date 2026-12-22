@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jle replication package for this task
   - Help me apply jle replication package to my current project
-name_zh: "法律与经济学杂志复现包"
+name_zh: "《The Journal of Law and Economics》复现包"
 description_zh: "参考 JLE 复现政策整理数据代码包：组装数据、程序与计算说明，写好 README 和数据可用性声明，并处理封存法庭记录或专有企业数据等受限情形。"
 examples_zh:
   - "JLE 论文要接收了，帮我整理复现包和 README，说明计算环境"

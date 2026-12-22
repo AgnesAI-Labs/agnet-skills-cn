@@ -14,7 +14,7 @@ tags:
 examples:
   - Use commres submission for this task
   - Help me apply commres submission to my current project
-name_zh: "传播研究投稿检查"
+name_zh: "《Communication Research》投稿检查"
 description_zh: "Communication Research 经 SAGE Track（ScholarOne）的投稿前检查：双匿名准备（正文和补充材料都要匿名）、45 页限制、APA 报告、数据可用性声明、ORCID 和各类声明。"
 examples_zh:
   - "明天要投 Communication Research，帮我检查 SAGE Track 需要上传的匿名文件和声明"

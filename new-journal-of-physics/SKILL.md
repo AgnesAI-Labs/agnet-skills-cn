@@ -15,7 +15,7 @@ tags:
 examples:
   - Use new journal of physics for this task
   - Help me apply new journal of physics to my current project
-name_zh: "新物理学杂志期刊匹配"
+name_zh: "《New Journal of Physics》期刊匹配"
 description_zh: "物理学稿件投 IOP 与德国物理学会合办的开放获取期刊 New Journal of Physics 是否合适？该刊覆盖量子信息、原子分子光物理、凝聚态、光学、统计与生物物理等方向，看重扎实且有领域意义的工作；技能检查期刊匹配、框定、证据门槛与初筛风险。"
 examples_zh:
   - "这篇量子信息论文适合投 New Journal of Physics 还是更专的期刊？"

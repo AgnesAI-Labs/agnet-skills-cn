@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ajps writing style for this task
   - Help me apply ajps writing style to my current project
-name_zh: "美国政治学杂志写作规范"
+name_zh: "《American Journal of Political Science》写作规范"
 description_zh: "按 AJPS 字数上限（Article 不超过 1 万词、Research Note 与 Correspondence 不超过 4000 词、摘要不超过 150 词）、APSA 或 Chicago 第 18 版格式以及双盲匿名要求，打磨论文导言、贡献表述与行文。"
 examples_zh:
   - "我的 AJPS 稿件超了 1500 词，帮我删减但保留核心论证"

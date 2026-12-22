@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pubar research design for this task
   - Help me apply pubar research design to my current project
-name_zh: "公共行政评论研究设计"
-description_zh: "为《公共行政评论》（PAR）稿件辩护研究设计：涵盖公共管理的因果识别设计（围绕改革的双重差分、针对官员或公众的调查与实地实验、断点回归、工具变量）、案例比较与过程追踪以及混合方法；PAR 按各方法传统自身标准评判。技能强化设计，不编写代码。"
+name_zh: "《Public Administration Review》研究设计"
+description_zh: "为《Public Administration Review》（PAR）稿件辩护研究设计：涵盖公共管理的因果识别设计（围绕改革的双重差分、针对官员或公众的调查与实地实验、断点回归、工具变量）、案例比较与过程追踪以及混合方法；PAR 按各方法传统自身标准评判。技能强化设计，不编写代码。"
 examples_zh:
   - "帮我论证这篇投 PAR 的改革双重差分设计，提前回应可能的内生性质疑"
   - "审稿人质疑我的案例比较选样，帮我按《公共行政评论》的标准完善研究设计"

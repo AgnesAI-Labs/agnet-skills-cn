@@ -15,7 +15,7 @@ tags:
 examples:
   - Use demog review process for this task
   - Help me apply demog review process to my current project
-name_zh: "人口学审稿流程"
+name_zh: "《Demography》审稿流程"
 description_zh: "说明《Demography》如何评估稿件：双盲评审、编辑或副主编的预审初筛、分领域副主编的角色，以及因选题不契合或难以获得有利评审而桌拒的常见理由。帮助投稿前预判退稿风险、理解决定信并按双盲要求匿名化。"
 examples_zh:
   - "投 Demography 前帮我评估有没有被 desk reject 的风险"

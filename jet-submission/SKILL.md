@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jet submission for this task
   - Help me apply jet submission to my current project
-name_zh: "经济理论杂志投稿检查"
-description_zh: "经由 Elsevier Editorial Manager 投《经济理论杂志》前的终检：可编辑的 Word 或 LaTeX 源文件（不收 PDF 源稿）、250 词摘要、1–7 个关键词、可选 Highlights、数据声明、AI 披露以及 APC 与投稿费的区别。"
+name_zh: "《Journal of Economic Theory》投稿检查"
+description_zh: "经由 Elsevier Editorial Manager 投《Journal of Economic Theory》前的终检：可编辑的 Word 或 LaTeX 源文件（不收 PDF 源稿）、250 词摘要、1–7 个关键词、可选 Highlights、数据声明、AI 披露以及 APC 与投稿费的区别。"
 examples_zh:
   - "明天要投 JET，帮我检查源文件、摘要长度、关键词和 AI 披露"
   - "JET 投稿说我交的是 PDF 源稿不合格，帮我核对 Editorial Manager 的要求"

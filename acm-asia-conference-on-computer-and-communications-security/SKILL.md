@@ -18,7 +18,7 @@ tags:
 examples:
   - Use acm asia conference on computer and communications security for this task
   - Help me apply acm asia conference on computer and communications security to my current project
-name_zh: "ASIACCS 亚洲计算机与通信安全会议匹配"
+name_zh: "ASIACCS 会议匹配"
 description_zh: "为安全论文做 ASIACCS（ACM Asia Conference on Computer and Communications Security）选会评估：对照亚太区安全会议定位重构贡献，核查证据门槛、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇移动端安全分析适不适合投 ASIACCS，还是投 ACM CCS 更合适？"

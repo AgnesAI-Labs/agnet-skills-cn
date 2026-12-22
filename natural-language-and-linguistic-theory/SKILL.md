@@ -16,7 +16,7 @@ tags:
 examples:
   - Use natural language and linguistic theory for this task
   - Help me apply natural language and linguistic theory to my current project
-name_zh: "自然语言与语言学理论期刊匹配"
+name_zh: "《Natural Language & Linguistic Theory》期刊匹配"
 description_zh: "理论句法或形态学稿件投 Natural Language & Linguistic Theory（NLLT，Springer）：要求形式分析建立在丰富语料尤其是冷门语言数据之上，并核对跨语言证据强度、行间注释、双盲规范与体例。"
 examples_zh:
   - "我的句法分析只用了英语语料，投 NLLT 会不会被嫌证据太薄？"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aejmac topic selection for this task
   - Help me apply aejmac topic selection to my current project
-name_zh: "AEJ 宏观经济学选题定位"
+name_zh: "《American Economic Journal: Macroeconomics》选题定位"
 description_zh: "判断宏观论文是否适合 AEJ: Macro 而非 AER、J. Monetary Economics、RED 或 AEJ: Applied：从广泛兴趣的宏观问题、方法上的定量纪律和政策相关性三方面检验匹配度。"
 examples_zh:
   - "我这篇财政乘数论文该投 AEJ Macro 还是 JME？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use hrm writing style for this task
   - Help me apply hrm writing style to my current project
-name_zh: "人力资源管理写作风格"
+name_zh: "《Human Resource Management》写作风格"
 description_zh: "打磨 Human Resource Management 稿件的行文、摘要和引言，让 HRM/组织行为学论证更有说服力，并按该刊的双读者定位清楚呈现实践启示，适用于投稿前最后润色；不修改理论或设计。"
 examples_zh:
   - "帮我改写 HRM 稿件的摘要和引言，让学术贡献和给 HR 从业者的启示都很醒目"

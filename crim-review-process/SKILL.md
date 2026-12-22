@@ -15,7 +15,7 @@ tags:
 examples:
   - Use crim review process for this task
   - Help me apply crim review process to my current project
-name_zh: "犯罪学审稿流程"
+name_zh: "《Criminology》审稿流程"
 description_zh: "说明 Criminology 如何评审稿件：双匿名评审、编辑初筛、拒稿/大修/小修/录用的决定类别，以及这一跨学科、理论优先领域的专家审稿人看重什么，帮助投稿前预判风险。"
 examples_zh:
   - "帮我按 Criminology 审稿人看重的理论贡献预检稿件"

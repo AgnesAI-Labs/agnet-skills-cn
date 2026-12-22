@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcr workflow for this task
   - Help me apply jcr workflow to my current project
-name_zh: "消费者研究杂志项目流程"
+name_zh: "《Journal of Consumer Research》项目流程"
 description_zh: "决定 Journal of Consumer Research 稿件下一步该调用哪个 jcr 技能，或把从选题到返修答复的工作按顺序编排；只负责路由而不取代各专项技能。"
 examples_zh:
   - "我这篇 JCR 论文已经定好贡献陈述了，下一步按流程是先设计研究还是先写理论？"

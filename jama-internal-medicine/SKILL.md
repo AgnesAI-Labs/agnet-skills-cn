@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jama internal medicine for this task
   - Help me apply jama internal medicine to my current project
-name_zh: "JAMA 内科学期刊匹配"
+name_zh: "《JAMA Internal Medicine》期刊匹配"
 description_zh: "评估成人内科学临床研究是否适合投向 JAMA Internal Medicine，涵盖栏目定位、临床证据与方法学严谨性门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我这篇成人慢病比较效果研究，帮我判断适不适合投 JAMA Internal Medicine"

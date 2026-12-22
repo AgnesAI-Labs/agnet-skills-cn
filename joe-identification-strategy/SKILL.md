@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joe identification strategy for this task
   - Help me apply joe identification strategy to my current project
-name_zh: "计量经济学杂志（JoE）识别策略"
-description_zh: "压测《计量经济学杂志》（JoE）方法论文的形式核心：假设与正则条件是否写清、识别结果是否被证明、渐近理论（极限分布与收敛速度）是否推得出来，以及结论的普适性和条件可验证性。"
+name_zh: "《Journal of Econometrics》识别策略"
+description_zh: "压测《Journal of Econometrics》（JoE）方法论文的形式核心：假设与正则条件是否写清、识别结果是否被证明、渐近理论（极限分布与收敛速度）是否推得出来，以及结论的普适性和条件可验证性。"
 examples_zh:
   - "审稿人说我的识别结论只是断言没有证明，帮我补全识别和渐近理论论证"
   - "我的正则条件被质疑偷塞了结论，帮我按 JoE 标准逐条检查假设"

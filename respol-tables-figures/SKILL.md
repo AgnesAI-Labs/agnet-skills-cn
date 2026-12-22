@@ -15,7 +15,7 @@ tags:
 examples:
   - Use respol tables figures for this task
   - Help me apply respol tables figures to my current project
-name_zh: "研究政策图表制作"
+name_zh: "《Research Policy》图表制作"
 description_zh: "为跨学科读者设计 Research Policy（RP）稿件的表格与图：回归表、专利与文献计量图谱、事件研究图和案例数据结构都需自解释，让经济学、管理学与政策读者都能读懂。只负责呈现，不跑分析或写正文。"
 examples_zh:
   - "帮我把 Research Policy 论文里的专利网络图改成跨学科读者能看懂的版本"

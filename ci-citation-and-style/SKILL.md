@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ci citation and style for this task
   - Help me apply ci citation and style to my current project
-name_zh: "Critical Inquiry 引文与格式"
+name_zh: "《Critical Inquiry》引文与格式"
 description_zh: "按 Critical Inquiry 规范和 Chicago Manual of Style 第 17 版整理脚注与图像：连续编号脚注、不设参考文献列表、所有书目信息放在注释中并计入字数，图片另交 300 ppi 的 JPEG/TIFF 且由作者取得授权。"
 examples_zh:
   - "帮我把 Critical Inquiry 稿件的引用改成 Chicago 第 17 版连续编号脚注"

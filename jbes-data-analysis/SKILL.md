@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jbes data analysis for this task
   - Help me apply jbes data analysis to my current project
-name_zh: "《商业与经济统计杂志》数据分析"
-description_zh: "为《商业与经济统计杂志》（JBES）方法论文设计并审查蒙特卡洛模拟和实质性实证应用，选择 DGP、基线和应用场景以展示方法在有限样本和真实数据上的表现；不负责推导渐近理论。"
+name_zh: "《Journal of Business & Economic Statistics》数据分析"
+description_zh: "为《Journal of Business & Economic Statistics》（JBES）方法论文设计并审查蒙特卡洛模拟和实质性实证应用，选择 DGP、基线和应用场景以展示方法在有限样本和真实数据上的表现；不负责推导渐近理论。"
 examples_zh:
   - "我的 JBES 方法论文模拟实验太单薄，帮我设计能展示方法优劣的蒙特卡洛研究和应用"
   - "审稿人质疑方法在真实数据上是否有效，帮我改进实证应用部分"

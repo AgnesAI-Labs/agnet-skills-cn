@@ -14,7 +14,7 @@ tags:
 examples:
   - Use respol rebuttal for this task
   - Help me apply respol rebuttal to my current project
-name_zh: "研究政策审稿回复"
+name_zh: "《Research Policy》审稿回复"
 description_zh: "收到 Research Policy（RP）决定信后起草审稿回复：将双盲审稿人和处理编辑的意见转化为逐条答复与修改计划，重点守住创新研究贡献和核心构念，在冲突意见间保持统一立场。它是整套 respol 技能中的收尾环节。"
 examples_zh:
   - "Research Policy 给了大修，帮我按处理编辑的总结信排出回复优先级并起草回复信"

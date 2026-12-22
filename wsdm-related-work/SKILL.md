@@ -15,7 +15,7 @@ tags:
 examples:
   - Use wsdm related work for this task
   - Help me apply wsdm related work to my current project
-name_zh: "WSDM 会议相关工作"
+name_zh: "WSDM 相关工作"
 description_zh: "帮 WSDM 投稿定位到该会自身的研究谱系（点击模型、无偏排序学习、序列推荐、社区发现），与 SIGIR、KDD、WWW、CIKM、RecSys 区分，避免引用误归因，并把该节压缩进紧张的页数预算。"
 examples_zh:
   - "帮我把 WSDM 投稿的相关工作归到点击模型和无偏排序学习的谱系里"

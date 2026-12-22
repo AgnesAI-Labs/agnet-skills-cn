@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpe robustness for this task
   - Help me apply jpe robustness to my current project
-name_zh: "JPE 稳健性检验"
+name_zh: "《Journal of Political Economy》稳健性检验"
 description_zh: "当 JPE 政治经济学杂志的主结果只依赖单一设定时，构建稳健性检验组合与证伪逻辑，排除竞争性经济解释并证明结论对关键假设扰动依然成立。"
 examples_zh:
   - "我的 JPE 主结果只靠一个设定，帮我设计完整的稳健性检验"

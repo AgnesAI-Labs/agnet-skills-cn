@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jmsc problem formulation for this task
   - Help me apply jmsc problem formulation to my current project
-name_zh: "管理科学学报问题形式化"
+name_zh: "《管理科学学报》问题形式化"
 description_zh: "在建模前把《管理科学学报》稿件的决策问题形式化：明确决策者、决策变量、时序与信息结构、不确定性和目标约束，确保问题是良定义的，通常在匹配定位之后、模型构建之前使用。"
 examples_zh:
   - "我有个管理现象但说不清谁在什么信息下做什么决策，帮我先把问题形式化"

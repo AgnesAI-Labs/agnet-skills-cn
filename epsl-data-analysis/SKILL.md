@@ -15,7 +15,7 @@ tags:
 examples:
   - Use epsl data analysis for this task
   - Help me apply epsl data analysis to my current project
-name_zh: "地球与行星科学快报数据分析"
+name_zh: "《Earth and Planetary Science Letters》数据分析"
 description_zh: "为 Earth and Planetary Science Letters 稿件整理和报告数据：同位素与年代学数据的完整不确定度预算、MSWD、加权平均、贝叶斯年龄模型等可辩护的统计方法，以及反演和模型的分辨率诊断；不编造结果。"
 examples_zh:
   - "帮我给这组同位素年代学数据算完整的误差预算和 MSWD，按 EPSL 的标准报告"

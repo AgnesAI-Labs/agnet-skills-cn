@@ -14,7 +14,7 @@ tags:
 examples:
   - Use geb rebuttal for this task
   - Help me apply geb rebuttal to my current project
-name_zh: "博弈与经济行为审稿回复"
+name_zh: "《Games and Economic Behavior》审稿回复"
 description_zh: "在 Games and Economic Behavior 返修时按理论正确性、新意与定位、实验数值证据、负责编辑关注点和 Elsevier 修改文件要求组织逐条回复，兼顾审稿人的博弈论专业质疑。"
 examples_zh:
   - "GEB 返修意见质疑我的均衡选择，帮我起草逐条回复"

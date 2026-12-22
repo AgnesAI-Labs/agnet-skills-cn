@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mind objections and replies for this task
   - Help me apply mind objections and replies to my current project
-name_zh: "心灵异议与回应"
+name_zh: "《Mind》异议与回应"
 description_zh: "为 Mind 论文主动提出最强反对意见并构造回应，在顶级分析哲学期刊中，预判并回答最佳质疑本身就是贡献的重要部分；帮助搭建辩证结构，不虚构用于驳倒的立场。"
 examples_zh:
   - "帮我为我的 Mind 论文设想最强的三个反对意见并写回应"

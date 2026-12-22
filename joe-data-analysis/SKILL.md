@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joe data analysis for this task
   - Help me apply joe data analysis to my current project
-name_zh: "计量经济学杂志（JoE）蒙特卡洛与实证示例"
-description_zh: "设计《计量经济学杂志》（JoE）方法论文的有限样本验证：蒙特卡洛模拟中的 size/power 设计、数据生成过程（DGP）压力测试，以及应用实证示例相对于理论应当承担的角色。"
+name_zh: "《Journal of Econometrics》蒙特卡洛与实证示例"
+description_zh: "设计《Journal of Econometrics》（JoE）方法论文的有限样本验证：蒙特卡洛模拟中的 size/power 设计、数据生成过程（DGP）压力测试，以及应用实证示例相对于理论应当承担的角色。"
 examples_zh:
   - "帮我的计量经济学论文设计一组涵盖 size 和 power 的蒙特卡洛实验并做 DGP 压力测试"
   - "JoE 稿件里的实证示例被审稿人说定位不对，帮我重新界定它和理论的关系"

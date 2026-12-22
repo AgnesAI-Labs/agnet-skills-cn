@@ -15,8 +15,8 @@ tags:
 examples:
   - Use phg topic selection for this task
   - Help me apply phg topic selection to my current project
-name_zh: "人文地理学进展选题定位"
-description_zh: "判断一个选题对《人文地理学进展》（PiHG）是否具有综述价值：看它背后是否是一个庞大、活跃、有争议且有学科分量的文献领域，而不是填补空白的实证研究。"
+name_zh: "《Progress in Human Geography》选题定位"
+description_zh: "判断一个选题对《Progress in Human Geography》（PiHG）是否具有综述价值：看它背后是否是一个庞大、活跃、有争议且有学科分量的文献领域，而不是填补空白的实证研究。"
 examples_zh:
   - "我想写一篇 Progress in Human Geography 综述，帮我评估这个选题值不值得综述"
   - "我的主题更像实证研究，帮我判断它适不适合 PiHG 并要求纯理论与综述"

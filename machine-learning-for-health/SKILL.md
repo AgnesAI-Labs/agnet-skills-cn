@@ -15,7 +15,7 @@ tags:
 examples:
   - Use machine learning for health for this task
   - Help me apply machine learning for health to my current project
-name_zh: "ML4H 医疗机器学习选刊定位"
+name_zh: "ML4H 选刊定位"
 description_zh: "评估医疗健康机器学习稿件是否适合 ML4H 会议，重点看临床预测、生物医学数据和部署评估，考察医学数据泄漏、混杂与部署风险的证据是否到位，并给出投稿周期、反驳姿态与桌拒风险提示。"
 examples_zh:
   - "我的临床预测模型论文适合投 ML4H 吗"

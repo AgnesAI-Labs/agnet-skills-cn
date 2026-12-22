@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmis literature positioning for this task
   - Help me apply jmis literature positioning to my current project
-name_zh: "管理信息系统杂志文献定位"
-description_zh: "确立《管理信息系统杂志》（JMIS）稿件在信息系统领域及其“篮子”姊妹刊（MISQ、ISR、JAIS、Management Science）中的文献脉络，说明它推进的是信息系统管理或经济学对话，而非仅某个参照学科的应用。"
+name_zh: "《Journal of Management Information Systems》文献定位"
+description_zh: "确立《Journal of Management Information Systems》（JMIS）稿件在信息系统领域及其“篮子”姊妹刊（MISQ、ISR、JAIS、Management Science）中的文献脉络，说明它推进的是信息系统管理或经济学对话，而非仅某个参照学科的应用。"
 examples_zh:
   - "审稿人说我的论文只像经济学文章套了个 IS 场景，帮我重新定位到 JMIS 的对话"
   - "帮我梳理 JMIS、MISQ 和 ISR 的已发表文献，找出这篇文章的缺口"

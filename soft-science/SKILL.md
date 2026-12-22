@@ -14,7 +14,7 @@ tags:
 examples:
   - Use soft science for this task
   - Help me apply soft science to my current project
-name_zh: "软科学投稿定位"
+name_zh: "《软科学》投稿定位"
 description_zh: "评估创新政策或管理决策稿件是否适合四川主办的《软科学》月刊，并按其区域与产业落点改写：覆盖创新政策、区域发展、产业管理、评价体系与政策模拟，强调问题现实性与方法规范并重，全文以 1 万字以内为宜。"
 examples_zh:
   - "这篇区域创新政策的稿子投《软科学》合不合适"

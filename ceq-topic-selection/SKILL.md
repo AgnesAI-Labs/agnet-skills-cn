@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ceq topic selection for this task
   - Help me apply ceq topic selection to my current project
-name_zh: "经济学季刊选题定位"
+name_zh: "《经济学(季刊)》选题定位"
 description_zh: "打磨或收窄《经济学(季刊)》的研究问题：把数据和相关性转化为干净因果、可建模、国际可对话的选题，让领域经济学家一眼认出贡献；适合文献综述和识别策略之前。"
 examples_zh:
   - "我手上只有数据和相关性，帮我把题目改造成 CEQ 偏好的干净因果问题"

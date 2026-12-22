@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jmsc fit positioning for this task
   - Help me apply jmsc fit positioning to my current project
-name_zh: "管理科学学报匹配定位"
+name_zh: "《管理科学学报》匹配定位"
 description_zh: "判断稿件是否适合数理/定量取向的《管理科学学报》：该刊交付物是模型、可证明的性质与算法；若稿件只有回归系数加政策讨论或问卷-SEM，应识别为不对口并转投《管理世界》《南开管理评论》或《金融研究》等。"
 examples_zh:
   - "我手头是回归结果加政策建议，这篇稿子到底该投《管理科学学报》吗？"

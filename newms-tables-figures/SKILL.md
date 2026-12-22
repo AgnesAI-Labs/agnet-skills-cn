@@ -15,8 +15,8 @@ tags:
 examples:
   - Use newms tables figures for this task
   - Help me apply newms tables figures to my current project
-name_zh: "新媒体与社会图表制作"
-description_zh: "设计《新媒体与社会》（New Media & Society）稿件的引文摘录表、编码方案表、网络与计算图示以及平台界面截图，要求图表自洽且能让跨学科读者看懂。由于该刊把图表计入约 8,000 词总篇幅，技能还会帮助判断哪些展示值得保留、哪些该精简或移出。"
+name_zh: "《New Media & Society》图表制作"
+description_zh: "设计《New Media & Society》稿件的引文摘录表、编码方案表、网络与计算图示以及平台界面截图，要求图表自洽且能让跨学科读者看懂。由于该刊把图表计入约 8,000 词总篇幅，技能还会帮助判断哪些展示值得保留、哪些该精简或移出。"
 examples_zh:
   - "我的访谈引文表和编码表怎么排版才能让跨学科审稿人一眼看懂？"
   - "NM&S 字数太紧，帮我决定哪些表格和平台截图必须保留"

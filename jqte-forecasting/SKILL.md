@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jqte forecasting for this task
   - Help me apply jqte forecasting to my current project
-name_zh: "数量经济技术经济研究预测评估"
+name_zh: "《数量经济技术经济研究》预测评估"
 description_zh: "审查《数量经济技术经济研究》稿件的预测声称：宏观预测、景气或情绪指标、混频 nowcasting 等必须有真正的样本外评估、合理基准和递归或滚动设计，报告 RMSE、方向准确率和 Diebold-Mariano 检验。只报样本内拟合是最常见的拒稿原因。"
 examples_zh:
   - "我的预测论文只报了样本内 R²，帮我补样本外评估和 DM 检验"

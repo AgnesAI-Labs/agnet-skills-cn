@@ -15,7 +15,7 @@ tags:
 examples:
   - Use etp tables figures for this task
   - Help me apply etp tables figures to my current project
-name_zh: "创业理论与实践图表制作"
+name_zh: "《Entrepreneurship Theory and Practice》图表制作"
 description_zh: "按 APA 规范设计 ETP 的结果表、理论模型图和定性研究的数据结构图（如 Gioia 一阶到二阶结构），让系数表简洁可读，同时呈现效应量与置信区间而非只堆显著性星号。"
 examples_zh:
   - "帮我重做 ETP 论文的结果表，加上效应量和置信区间"

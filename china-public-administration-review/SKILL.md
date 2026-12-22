@@ -16,7 +16,7 @@ tags:
 examples:
   - Use china public administration review for this task
   - Help me apply china public administration review to my current project
-name_zh: "公共管理评论期刊定位"
+name_zh: "《公共管理评论》期刊定位"
 description_zh: "判断公共管理或治理论文是否适合《公共管理评论》：该刊由教育部主管、清华大学主办的公共管理学术季刊，重视理论对话与机制扎实，覆盖公共治理理论、政策过程、行政改革、基层治理和数字政府等，并提供行文与投稿复核建议。"
 examples_zh:
   - "我的基层治理调研稿适合投《公共管理评论》吗？"

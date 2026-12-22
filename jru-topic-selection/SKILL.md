@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jru topic selection for this task
   - Help me apply jru topic selection to my current project
-name_zh: "风险与不确定性杂志选题定位"
-description_zh: "判断一个问题是否属于《风险与不确定性杂志》（JRU），并把它框定成风险或不确定性原语：效用曲率、概率权重、模糊态度、VSL 或保险弹性，同时厘清与 Experimental Economics、JEBO 等近邻期刊的边界。只做范围判断，不编造证据。"
+name_zh: "《Journal of Risk and Uncertainty》选题定位"
+description_zh: "判断一个问题是否属于《Journal of Risk and Uncertainty》（JRU），并把它框定成风险或不确定性原语：效用曲率、概率权重、模糊态度、VSL 或保险弹性，同时厘清与 Experimental Economics、JEBO 等近邻期刊的边界。只做范围判断，不编造证据。"
 examples_zh:
   - "我这个行为实验结果适合投 JRU 吗，还是该去 Experimental Economics"
   - "帮我把这个题目从人们会这样做改写成明确的风险原语问题"

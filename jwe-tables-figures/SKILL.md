@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jwe tables figures for this task
   - Help me apply jwe tables figures to my current project
-name_zh: "世界经济图表制作"
+name_zh: "《世界经济》图表制作"
 description_zh: "定稿《世界经济》的主表与图：精简过宽的回归表、统一表注与聚类标准误和显著性标记，并专业地呈现事件研究图、引力回归表和 GVC 分解等开放经济对象。结果确定后使用。"
 examples_zh:
   - "我的主回归表有十几列，帮我压到 4–6 列并规范表注和聚类说明"

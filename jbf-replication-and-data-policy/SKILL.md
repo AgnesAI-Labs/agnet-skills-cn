@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jbf replication and data policy for this task
   - Help me apply jbf replication and data policy to my current project
-name_zh: "《银行与金融杂志》复现与数据政策"
-description_zh: "按 Elsevier Option C 研究数据要求，为《银行与金融杂志》（JBF）论文准备数据可用性声明、代码归档、仓库存放或链接以及专有数据的合规说明。"
+name_zh: "《Journal of Banking & Finance》复现与数据政策"
+description_zh: "按 Elsevier Option C 研究数据要求，为《Journal of Banking & Finance》（JBF）论文准备数据可用性声明、代码归档、仓库存放或链接以及专有数据的合规说明。"
 examples_zh:
   - "这篇 JBF 论文用了 CRSP 和 Compustat 数据，帮我写数据可用性声明和代码归档说明"
   - "我的 JBF 研究依赖专有数据，帮我准备既合规又实用的复现包"

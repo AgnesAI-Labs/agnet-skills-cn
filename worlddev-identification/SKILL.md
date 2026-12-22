@@ -14,8 +14,8 @@ tags:
 examples:
   - Use worlddev identification for this task
   - Help me apply worlddev identification to my current project
-name_zh: "世界发展识别策略"
-description_zh: "压测《世界发展》稿件从证据到结论的推断逻辑：无论是计量论文的因果设计，还是质性、混合方法论文的透明推断链，都按该刊多元方法论标准检验，最好在定稿图表前使用。"
+name_zh: "《World Development》识别策略"
+description_zh: "压测《World Development》稿件从证据到结论的推断逻辑：无论是计量论文的因果设计，还是质性、混合方法论文的透明推断链，都按该刊多元方法论标准检验，最好在定稿图表前使用。"
 examples_zh:
   - "审稿人说我的世界发展论文只是 OLS 加控制变量，帮我压测这个因果识别策略"
   - "我做的是质性访谈研究，怎么把从证据到结论的推断链条写得更透明"

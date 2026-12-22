@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jape writing style for this task
   - Help me apply jape writing style to my current project
-name_zh: "《应用计量经济学杂志》写作风格"
-description_zh: "按《应用计量经济学杂志》（Journal of Applied Econometrics）版式要求起草或润色稿件：不超过 100 词且不含引用的摘要、至多六个关键词、分节结构、利益冲突声明、不感谢审稿人的致谢，以及不限定引用格式的 Free Format 参考文献。"
+name_zh: "《Journal of Applied Econometrics》写作风格"
+description_zh: "按《Journal of Applied Econometrics》版式要求起草或润色稿件：不超过 100 词且不含引用的摘要、至多六个关键词、分节结构、利益冲突声明、不感谢审稿人的致谢，以及不限定引用格式的 Free Format 参考文献。"
 examples_zh:
   - "帮我把这篇应用计量论文的摘要压到 100 词以内，并去掉所有引用"
   - "检查我 Journal of Applied Econometrics 稿件的关键词、利益冲突声明和致谢是否符合规范"

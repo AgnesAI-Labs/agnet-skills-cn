@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ngeo length management for this task
   - Help me apply ngeo length management to my current project
-name_zh: "《自然·地球科学》篇幅管理"
+name_zh: "《Nature Geoscience》篇幅管理"
 description_zh: "当 Nature Geoscience 稿件超出约 3,000 词的 Article 正文上限、4–6 个展示项上限或 50 条参考文献上限时，判断哪些内容该删减、压缩或移入在线方法与补充信息。技能按该刊各栏目的实际字数与图表配额做分流，不从头重写内容。"
 examples_zh:
   - "我的 Nature Geoscience 正文超了 3000 词，哪些内容该挪到在线方法？"

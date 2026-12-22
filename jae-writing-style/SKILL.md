@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jae writing style for this task
   - Help me apply jae writing style to my current project
-name_zh: "《会计与经济学杂志》写作风格"
-description_zh: "按实证会计经济学传统润色《会计与经济学杂志》（JAE）稿件，语言精确、以假设驱动且克制，采用 Elsevier 作者—年份（Harvard）引用、编号章节，并配齐 Highlights、关键词与 JEL 代码。"
+name_zh: "《Journal of Accounting and Economics》写作风格"
+description_zh: "按实证会计经济学传统润色《Journal of Accounting and Economics》（JAE）稿件，语言精确、以假设驱动且克制，采用 Elsevier 作者—年份（Harvard）引用、编号章节，并配齐 Highlights、关键词与 JEL 代码。"
 examples_zh:
   - "帮我把这篇 JAE 论文的语言改得更像经济学论文，精炼并去掉过多限定词"
   - "检查我 JAE 稿件的 Harvard 引用、Highlights 和 JEL 代码是否符合要求"

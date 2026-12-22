@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama surgery for this task
   - Help me apply jama surgery to my current project
-name_zh: "JAMA 外科学期刊匹配"
+name_zh: "《JAMA Surgery》期刊匹配"
 description_zh: "评估外科结局或外科试验研究是否适合投向 JAMA Surgery，涵盖栏目定位、外科试验与围术期证据门槛、外科报告难点、报告规范和试验注册要求及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我这个围术期结局的登记数据分析，投 JAMA Surgery 合适吗"

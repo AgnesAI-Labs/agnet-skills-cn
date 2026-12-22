@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmcb identification for this task
   - Help me apply jmcb identification to my current project
-name_zh: "货币信贷与银行杂志识别策略"
+name_zh: "《Journal of Money, Credit and Banking》识别策略"
 description_zh: "按 JMCB 标准检验识别：SVAR、叙述性冲击、符号或高频货币政策意外等宏观冲击识别，货币银行模型参数识别，以及银行层面的微观因果设计。"
 examples_zh:
   - "我的货币政策冲击只是回归残差，帮我处理信息效应并满足 JMCB 识别要求"

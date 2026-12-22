@@ -15,8 +15,8 @@ tags:
 examples:
   - Use newms research design for this task
   - Help me apply newms research design to my current project
-name_zh: "新媒体与社会研究设计"
-description_zh: "论证《新媒体与社会》（New Media & Society）稿件研究设计的合理性：访谈与数字民族志的受访者和田野选择逻辑、内容/话语分析的抽样与编码、计算研究的数据构建与效度、混合方法的整合逻辑。该刊按各方法传统自身标准评判，技能帮助把设计与论点及竞争解释衔接起来，不写代码。"
+name_zh: "《New Media & Society》研究设计"
+description_zh: "论证《New Media & Society》稿件研究设计的合理性：访谈与数字民族志的受访者和田野选择逻辑、内容/话语分析的抽样与编码、计算研究的数据构建与效度、混合方法的整合逻辑。该刊按各方法传统自身标准评判，技能帮助把设计与论点及竞争解释衔接起来，不写代码。"
 examples_zh:
   - "审稿人质疑我的访谈样本代表性，按 NM&S 标准该怎么补强研究设计？"
   - "我用混合方法做了 NM&S 研究，两种数据怎么在方法部分说清整合逻辑？"

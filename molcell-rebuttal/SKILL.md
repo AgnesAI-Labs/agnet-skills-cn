@@ -14,7 +14,7 @@ tags:
 examples:
   - Use molcell rebuttal for this task
   - Help me apply molcell rebuttal to my current project
-name_zh: "《分子细胞》审稿回复"
+name_zh: "《Molecular Cell》审稿回复"
 description_zh: "Molecular Cell 审稿意见到来后，先判断决定类型，再按影响×可行性给（常常需要补机制实验的）新实验排序，并起草尊重、以证据为据的逐条回复，补上审稿人要求的机制缺口；应在实验和修订真正完成后再写。"
 examples_zh:
   - "Molecular Cell 审稿人要求补点突变和分离功能实验，帮我按重要性和可行性排优先级"

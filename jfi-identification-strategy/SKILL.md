@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfi identification strategy for this task
   - Help me apply jfi identification strategy to my current project
-name_zh: "JFI 金融中介杂志识别策略"
-description_zh: "审查《金融中介杂志》（JFI）论文的核心分析引擎：实证部分看如何在银行数据中把信贷供给与需求分离，理论部分看假设、均衡刻画和证明呈现，确保经得起该刊以识别严苛著称的审稿。"
+name_zh: "《Journal of Financial Intermediation》识别策略"
+description_zh: "审查《Journal of Financial Intermediation》（JFI）论文的核心分析引擎：实证部分看如何在银行数据中把信贷供给与需求分离，理论部分看假设、均衡刻画和证明呈现，确保经得起该刊以识别严苛著称的审稿。"
 examples_zh:
   - "帮我论证这个银行信贷数据的设计确实分离了供给和需求，而不是需求冲击"
   - "我的理论模型假设被审稿人质疑太随意，该怎么补足均衡纪律？"

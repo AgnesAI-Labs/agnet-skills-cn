@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aes submission for this task
   - Help me apply aes submission to my current project
-name_zh: "电子学报投稿检查"
+name_zh: "《电子学报》投稿检查"
 description_zh: "向《电子学报》官方网站投稿前做就绪审计：核对在线投稿系统、官方 Word/LaTeX 模板、中英文摘要与关键词、中图分类号、GB/T 7714 参考文献、双盲匿名化、评审费、涉密脱敏和栏目选择，并分诊退稿风险。"
 examples_zh:
   - "明天要在《电子学报》网站提交稿件，帮我逐项检查模板、摘要、中图分类号和匿名要求"

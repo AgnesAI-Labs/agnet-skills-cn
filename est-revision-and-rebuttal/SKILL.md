@@ -15,7 +15,7 @@ tags:
 examples:
   - Use est revision and rebuttal for this task
   - Help me apply est revision and rebuttal to my current project
-name_zh: "环境科学与技术审稿回复"
+name_zh: "《Environmental Science & Technology》审稿回复"
 description_zh: "针对 ES&T 的修改决定撰写回复信并规划修订，逐条回应三位外审常提的 QA/QC、质量平衡、对照实验和环境意义问题，以证据让审稿人和编辑信服。"
 examples_zh:
   - "收到 ES&T 大修意见，帮我列一份逐条回复信的框架"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aas review process for this task
   - Help me apply aas review process to my current project
-name_zh: "自动化学报审稿流程"
+name_zh: "《自动化学报》审稿流程"
 description_zh: "拆解《自动化学报》双盲三审制的完整链路：作者承诺前置、编辑初审、双盲外审、多轮退修与重新送审、主编终审、录用定稿；说明各环节时间进度与作者能施加的杠杆，帮助在评审节点正确操作、管理预期并避免流程性失误。"
 examples_zh:
   - "《自动化学报》从投稿到录用要经过哪些环节，大修会重新送审吗？"

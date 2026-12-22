@@ -15,7 +15,7 @@ tags:
 examples:
   - Use commres topic selection for this task
   - Help me apply commres topic selection to my current project
-name_zh: "传播研究选题定位"
+name_zh: "《Communication Research》选题定位"
 description_zh: "判断传播学项目是否适合 Communication Research：该刊要求量化、理论检验的社会科学问题，有可检验的传播机制，而不是平台新颖性或描述性发现；帮助框定问题和比较与 JoC、HCR、New Media & Society 等刊的差异。"
 examples_zh:
   - "我的社交媒体研究偏描述性，帮我判断适不适合投 Communication Research"

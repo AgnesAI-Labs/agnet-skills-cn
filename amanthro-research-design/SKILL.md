@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amanthro research design for this task
   - Help me apply amanthro research design to my current project
-name_zh: "美国人类学家研究设计"
+name_zh: "《American Anthropologist》研究设计"
 description_zh: "论证 AA 稿件的研究设计：田野调查与参与观察、质性访谈与档案设计、考古学的材料与情境分析，以及生物人类学的实验室和定量设计，强调反身性与伦理，按各传统自身标准评估。"
 examples_zh:
   - "我的田野调查设计被 AA 审稿人批评不够反身，帮我补强方法论证"

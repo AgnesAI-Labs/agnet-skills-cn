@@ -14,7 +14,7 @@ tags:
 examples:
   - Use molcell workflow for this task
   - Help me apply molcell workflow to my current project
-name_zh: "《分子细胞》项目流程"
+name_zh: "《Molecular Cell》项目流程"
 description_zh: "Molecular Cell 投稿的路由器：从机制与范围评估开始，按稿件进程把作者导向对应 molcell-* 子技能（框架、写作、图表、STAR Methods、数据代码、引用、摘要与亮点、投稿和审稿回复），本身不替代专业子技能。"
 examples_zh:
   - "我准备投 Molecular Cell，但不知道现在该先做机制评估还是开始写框架"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jeg identification strategy for this task
   - Help me apply jeg identification strategy to my current project
-name_zh: "经济增长杂志论证策略"
-description_zh: "按论文类型分岔检验《经济增长杂志》稿件：实证增长论文关注内生性、反向因果、系统 GMM 与因果设计，理论论文关注假设的合理性、结论的一般性与证明展开。"
+name_zh: "《Journal of Economic Growth》论证策略"
+description_zh: "按论文类型分岔检验《Journal of Economic Growth》稿件：实证增长论文关注内生性、反向因果、系统 GMM 与因果设计，理论论文关注假设的合理性、结论的一般性与证明展开。"
 examples_zh:
   - "我的跨国增长回归被质疑反向因果，帮我按 JEG 标准强化识别"
   - "审稿人说这个增长模型结论依赖未论证的假设，帮我梳理假设和证明"

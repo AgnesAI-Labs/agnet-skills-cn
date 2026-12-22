@@ -15,7 +15,7 @@ tags:
 examples:
   - Use acs central science for this task
   - Help me apply acs central science to my current project
-name_zh: "ACS Central Science 期刊匹配"
+name_zh: "《ACS Central Science》期刊匹配"
 description_zh: "判断化学研究能否达到 ACS Central Science 的开放获取旗舰门槛：看重化学在重要进展中的核心地位、跨学科辐射和广泛受众关注，适合评估论文是否够「中心性」并给出投稿复核与桌拒判断。"
 examples_zh:
   - "这篇化学-生物交叉的稿子投 ACS Central Science 的匹配度如何？"

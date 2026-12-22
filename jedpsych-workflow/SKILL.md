@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jedpsych workflow for this task
   - Help me apply jedpsych workflow to my current project
-name_zh: "教育心理学杂志项目流程"
-description_zh: "《教育心理学杂志》投稿的总入口，按稿件生命周期（单研究、多研究组合、元分析）把任务路由到对应的子技能，并提前提示匿名评审、1.2 万字篇幅、APA 第 7 版与透明开放要求。"
+name_zh: "《Journal of Educational Psychology》项目流程"
+description_zh: "《Journal of Educational Psychology》投稿的总入口，按稿件生命周期（单研究、多研究组合、元分析）把任务路由到对应的子技能，并提前提示匿名评审、1.2 万字篇幅、APA 第 7 版与透明开放要求。"
 examples_zh:
   - "我准备投教育心理学杂志，该从哪一步开始、用哪些技能"
   - "刚收到教育心理学杂志的决定信，接下来该走哪个流程"

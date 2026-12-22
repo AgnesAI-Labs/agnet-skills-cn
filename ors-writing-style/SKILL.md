@@ -14,8 +14,8 @@ tags:
 examples:
   - Use ors writing style for this task
   - Help me apply ors writing style to my current project
-name_zh: "运筹学写作风格"
-description_zh: "润色《运筹学》（Operations Research）稿件的行文与记号：执行引言不出现公式、摘要 200 词以内且纯文字、定理—证明叙述清晰、INFORMS 作者—年份体例等特有规范。"
+name_zh: "《Operations Research》写作风格"
+description_zh: "润色《Operations Research》稿件的行文与记号：执行引言不出现公式、摘要 200 词以内且纯文字、定理—证明叙述清晰、INFORMS 作者—年份体例等特有规范。"
 examples_zh:
   - "我的 Operations Research 引言里全是公式，帮我改写成不含数学符号的叙述"
   - "把摘要压到 200 词以内并检查全文记号与作者—年份引用是否统一"

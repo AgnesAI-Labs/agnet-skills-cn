@@ -15,7 +15,7 @@ tags:
 examples:
   - Use misq theory development for this task
   - Help me apply misq theory development to my current project
-name_zh: "MISQ 理论构建"
+name_zh: "《MIS Quarterly》理论构建"
 description_zh: "为 MISQ 稿件搭建理论引擎：按论文所属的 IS 研究传统，发展行为机制与假设、设计理论及可检验的设计命题、信息经济学的经济机制或组织过程理论，让主张从描述性相关升级为有机制的理论解释。"
 examples_zh:
   - "审稿人说我的文章只是发现 A 和 B 相关，没有 IS 机制，帮我补上理论机制和假设"

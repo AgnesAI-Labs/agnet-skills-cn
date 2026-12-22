@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cjms workflow for this task
   - Help me apply cjms workflow to my current project
-name_zh: "中国管理科学项目流程"
+name_zh: "《中国管理科学》项目流程"
 description_zh: "《中国管理科学》稿件全流程路由：先判断属于优化建模、数据驱动预测还是金融工程实证三条主线之一，再按阶段把作者导向选题、模型、算法、实验、投稿和审稿回复等对应 cjms-* 子技能。"
 examples_zh:
   - "我的稿件投中国管理科学不知道走哪条主线，帮我判断并推荐下一个子技能"

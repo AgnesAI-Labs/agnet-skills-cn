@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jbf data analysis for this task
   - Help me apply jbf data analysis to my current project
-name_zh: "《银行与金融杂志》数据分析"
-description_zh: "构建或审查《银行与金融杂志》（JBF）论文的实证数据与估计流程，涵盖 CRSP、Compustat、Call Reports、BankFocus、Dealscan 等金融数据、银行面板、缩尾、固定效应、稳健性检验及可复现脚本。"
+name_zh: "《Journal of Banking & Finance》数据分析"
+description_zh: "构建或审查《Journal of Banking & Finance》（JBF）论文的实证数据与估计流程，涵盖 CRSP、Compustat、Call Reports、BankFocus、Dealscan 等金融数据、银行面板、缩尾、固定效应、稳健性检验及可复现脚本。"
 examples_zh:
   - "帮我构建 JBF 论文的银行面板样本，并处理缩尾、固定效应和聚类标准误"
   - "我的 JBF 数据来自专有金融数据库，帮我整理成可复现但不重分发数据的流程"

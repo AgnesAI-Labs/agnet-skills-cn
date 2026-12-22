@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jm submission for this task
   - Help me apply jm submission to my current project
-name_zh: "营销学杂志投稿检查"
+name_zh: "《Journal of Marketing》投稿检查"
 description_zh: "在 ScholarOne（Sage Track）上做 JM 投稿前检查：双盲格式、含图表 50 页上限、精确统计量报告、数据可用性声明和 JM Dataverse 计划。"
 examples_zh:
   - "这周要交 JM，帮我按 ScholarOne 要求检查双盲匿名、页数上限和统计报告"

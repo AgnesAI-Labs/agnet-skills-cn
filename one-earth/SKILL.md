@@ -14,7 +14,7 @@ tags:
 examples:
   - Use one earth for this task
   - Help me apply one earth to my current project
-name_zh: "同一地球期刊匹配"
+name_zh: "《One Earth》期刊匹配"
 description_zh: "可持续性科学稿件投 Cell Press 的 One Earth 是否合适？该刊关注自然系统、社会系统与应用干预的交汇，偏好解决方案导向、跨学科综合并指向可持续转型的研究。技能检查期刊匹配、大胆框定、方法与证据门槛、写作风格，并提示初筛风险。"
 examples_zh:
   - "我的气候适应政策研究适合投 One Earth 还是 Nature Sustainability？"

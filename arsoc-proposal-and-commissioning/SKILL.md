@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arsoc proposal and commissioning for this task
   - Help me apply arsoc proposal and commissioning to my current project
-name_zh: "社会学年度评论选题邀约"
-description_zh: "把综述选题推荐给《社会学年度评论》编辑委员会或落实已收到的约稿邀请：说明该刊的约稿制（不收自由投稿）、怎样建议选题以及委员会认可的提案包含什么，并帮助确定合作阵容。"
+name_zh: "《Annual Review of Sociology》选题邀约"
+description_zh: "把综述选题推荐给《Annual Review of Sociology》编辑委员会或落实已收到的约稿邀请：说明该刊的约稿制（不收自由投稿）、怎样建议选题以及委员会认可的提案包含什么，并帮助确定合作阵容。"
 examples_zh:
   - "我想向社会学年度评论的编辑委员会自荐一个综述选题，提案该怎么写？"
   - "收到社会学年度评论的约稿邀请，怎么在开始读文献前确定角度和范围？"

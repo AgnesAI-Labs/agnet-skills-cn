@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ors topic selection for this task
   - Help me apply ors topic selection to my current project
-name_zh: "运筹学选题定位"
-description_zh: "判断一个研究问题是否适合投《运筹学》（Operations Research）以及应归入哪个编辑领域：用 OR/MS 方法贡献标准检验其是否具备可证结果和方法新颖性，并给出改投相近期刊的建议。"
+name_zh: "《Operations Research》选题定位"
+description_zh: "判断一个研究问题是否适合投《Operations Research》以及应归入哪个编辑领域：用 OR/MS 方法贡献标准检验其是否具备可证结果和方法新颖性，并给出改投相近期刊的建议。"
 examples_zh:
   - "帮我看这个调度问题够不够 Operations Research 要求的方法学贡献"
   - "我该选 Operations Research 的哪个 editorial area，帮我做选题匹配"

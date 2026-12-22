@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jpube contribution framing for this task
   - Help me apply jpube contribution framing to my current project
-name_zh: "公共经济学杂志贡献凝练"
-description_zh: "提炼《公共经济学杂志》（JPubE）稿件的贡献：说清论文揭示了政府经济角色的什么新认识、对政策为何重要，以及如何推进公共财政理论或证据。只做贡献框定，不代替文献检索或数据分析。"
+name_zh: "《Journal of Public Economics》贡献凝练"
+description_zh: "提炼《Journal of Public Economics》（JPubE）稿件的贡献：说清论文揭示了政府经济角色的什么新认识、对政策为何重要，以及如何推进公共财政理论或证据。只做贡献框定，不代替文献检索或数据分析。"
 examples_zh:
   - "我的 JPubE 稿子有干净的估计，但看不出政策含义，帮我提炼一句话贡献"
   - "审稿人问这篇文章对政府政策的新认识是什么，帮我重写引言贡献段"

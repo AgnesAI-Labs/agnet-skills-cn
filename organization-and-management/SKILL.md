@@ -14,7 +14,7 @@ tags:
 examples:
   - Use organization and management for this task
   - Help me apply organization and management to my current project
-name_zh: "组织与管理期刊匹配"
+name_zh: "《组织与管理》期刊匹配"
 description_zh: "中文组织管理稿件投《组织与管理》的适配评估：该刊是窄口径的组织研究专刊，要求理论建构（检验、延伸或建立）加管理实务贡献。请注意可公开核验的同名刊由台湾组织与管理学会主办，技能会先提示确认目标刊物，再检查选题匹配、框定和初筛风险。"
 examples_zh:
   - "我想投《组织与管理》，帮我确认这本刊的定位和我的组织行为研究是否匹配"

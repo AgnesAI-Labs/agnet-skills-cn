@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcf submission for this task
   - Help me apply jcf submission to my current project
-name_zh: "公司金融杂志投稿检查"
+name_zh: "《Journal of Corporate Finance》投稿检查"
 description_zh: "在 Editorial Manager 提交 Journal of Corporate Finance 稿件前做最终预检：340 美元不可退费用、单匿名正文、不超过 250 词的摘要、作者—年份的 your paper your way 参考文献、Option C 数据声明、各项声明和可选的免费 SSRN 预印本。"
 examples_zh:
   - "明天要投 Journal of Corporate Finance，帮我照 Editorial Manager 的要求把投稿材料过一遍"

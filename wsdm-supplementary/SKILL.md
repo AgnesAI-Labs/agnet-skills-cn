@@ -14,7 +14,7 @@ tags:
 examples:
   - Use wsdm supplementary for this task
   - Help me apply wsdm supplementary to my current project
-name_zh: "WSDM 会议补充材料"
+name_zh: "WSDM 补充材料"
 description_zh: "在附录计入页数上限的 WSDM 投稿里分配内容：9 页正文、不计页数的参考文献与伦理章节、以及外部引用仓库之间如何取舍，并在紧张页数下压缩证明、提示词和超参表。"
 examples_zh:
   - "WSDM 正文只有 9 页还含附录，帮我把超参表和证明压缩排进去"

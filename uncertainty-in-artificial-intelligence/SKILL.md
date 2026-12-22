@@ -15,7 +15,7 @@ tags:
 examples:
   - Use uncertainty in artificial intelligence for this task
   - Help me apply uncertainty in artificial intelligence to my current project
-name_zh: "UAI 不确定性人工智能会议匹配"
+name_zh: "UAI 会议匹配"
 description_zh: "评估计算机论文是否适合投 UAI（Conference on Uncertainty in Artificial Intelligence）。该会聚焦概率推理、图模型、因果推断、不确定性决策与校准机器学习，要求不确定性建模本身就是贡献；技能检查匹配度、贡献框定、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
   - "帮我判断这篇贝叶斯推断论文适不适合投 UAI"

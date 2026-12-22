@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of sports research for this task
   - Help me apply journal of sports research to my current project
-name_zh: "体育学研究期刊匹配"
+name_zh: "《体育学研究》期刊匹配"
 description_zh: "判断体育社会学、体育治理与政策、体育史哲等稿件是否适合南京体育学院主办的《体育学研究》，该刊偏体育社会科学与人文社会学，看重规范问题意识、实质理论对话和方法严谨，并提示思辨类和应用类稿件的分流。"
 examples_zh:
   - "这篇体育治理现代化的稿子适合投《体育学研究》吗？"

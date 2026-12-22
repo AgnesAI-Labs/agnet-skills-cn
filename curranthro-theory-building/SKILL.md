@@ -14,7 +14,7 @@ tags:
 examples:
   - Use curranthro theory building for this task
   - Help me apply curranthro theory building to my current project
-name_zh: "当代人类学理论构建"
+name_zh: "《Current Anthropology》理论构建"
 description_zh: "把 Current Anthropology 稿件中的田野、物质或测量材料提升为能引领议程、跨子领域可用的理论贡献：提炼明确概念、机制或解释逻辑、适用范围与研究者位置性，使论点既值得国际评论者公开讨论，又能在作者 Reply 中守住阵脚。"
 examples_zh:
   - "我的民族志材料很丰富但理论贡献太薄，帮我提炼一个可被国际学者讨论的概念"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use socs theory dialogue for this task
   - Help me apply socs theory dialogue to my current project
-name_zh: "社会学研究理论对话"
+name_zh: "《社会学研究》理论对话"
 description_zh: "让《社会学研究》稿件的文献综述与经典和当代社会学理论真正对话：进入分层与阶级、网络、制度、文化或行动等理论脉络，说明继承、修正或推进了什么，而不是堆近五年实证引用清单。"
 examples_zh:
   - "我的文献综述只是近五年实证列表，帮我补上社会学理论脉络"

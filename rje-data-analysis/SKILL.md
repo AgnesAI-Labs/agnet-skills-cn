@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rje data analysis for this task
   - Help me apply rje data analysis to my current project
-name_zh: "RJE 兰德经济学杂志数据分析"
-description_zh: "执行并压力测试《兰德经济学杂志》（RJE）的产业组织实证分析：估计结构需求与供给、进入、拍卖或简化式模型，并补齐审稿人预期的稳健性、反事实与聚类推断检查。"
+name_zh: "《The RAND Journal of Economics》数据分析"
+description_zh: "执行并压力测试《The RAND Journal of Economics》（RJE）的产业组织实证分析：估计结构需求与供给、进入、拍卖或简化式模型，并补齐审稿人预期的稳健性、反事实与聚类推断检查。"
 examples_zh:
   - "帮我给 RJE 的结构模型估计补一套稳健性和反事实检验"
   - "我的产业组织实证用市场层面聚类数据，帮我检查推断报告得对不对"

@@ -16,7 +16,7 @@ tags:
 examples:
   - Use earth and planetary science letters for this task
   - Help me apply earth and planetary science letters to my current project
-name_zh: "EPSL 期刊匹配"
+name_zh: "《Earth and Planetary Science Letters》期刊匹配"
 description_zh: "核验地球化学、地球物理、行星过程或古气候等定量固体地球与行星科学稿件是否适合投 Earth and Planetary Science Letters，覆盖过程导向的广泛兴趣门槛、Elsevier 格式规范、投稿前复核与直接拒稿风险。"
 examples_zh:
   - "我这篇地幔地球化学定量研究适合投 EPSL 吗？"

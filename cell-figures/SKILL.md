@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cell figures for this task
   - Help me apply cell figures to my current project
-name_zh: "《细胞》图表规范"
+name_zh: "《Cell》图表规范"
 description_zh: "按 Cell Press 要求定稿图表：栏宽尺寸、最小字号、RGB 模式、带误差棒与 n 值和重复类型的展示数据点、比例尺、色盲友好配色、多面板排版、独立图注以及图像完整性核查。"
 examples_zh:
   - "帮我把 Cell 的图 2 改成色盲友好配色并补上 n 和误差棒定义"

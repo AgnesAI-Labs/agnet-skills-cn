@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ssi workflow for this task
   - Help me apply ssi workflow to my current project
-name_zh: "中国科学信息科学项目流程"
+name_zh: "《中国科学：信息科学》项目流程"
 description_zh: "把《中国科学：信息科学》（SSI）的 12 个专项技能串成从选题到见刊的全流程：给出选题与栏目定位、写作、实验与可复现、相关工作、投稿审计、审稿、修回答复到定稿校样的阶段顺序、交付物与时间意识，并厘清与英文姊妹刊的择一投稿关系。"
 examples_zh:
   - "我刚有这个 SSI 选题，按《中国科学：信息科学》的全流程告诉我各阶段该做什么"

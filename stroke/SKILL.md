@@ -13,7 +13,7 @@ tags:
 examples:
   - Use stroke for this task
   - Help me apply stroke to my current project
-name_zh: "卒中卒中期刊匹配"
+name_zh: "《Stroke》期刊匹配"
 description_zh: "判断脑血管病研究是否适合投 AHA/ASA 旗下期刊 Stroke：覆盖缺血性与出血性卒中、蛛网膜下腔出血、脑小血管病、预防、再灌注与康复等主题的临床、转化和基础证据门槛、报告规范与注册要求以及投稿前需要规避的桌拒点。"
 examples_zh:
   - "这篇脑小血管病的临床研究适不适合投 Stroke 期刊"

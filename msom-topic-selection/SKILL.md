@@ -15,7 +15,7 @@ tags:
 examples:
   - Use msom topic selection for this task
   - Help me apply msom topic selection to my current project
-name_zh: "MSOM 选题定位"
+name_zh: "《Manufacturing & Service Operations Management》选题定位"
 description_zh: "在建模或收数据之前检验研究问题是否适合投 Manufacturing & Service Operations Management：确认一个运营决策处于核心而非背景，在分析建模与实证两条路线中做选择，并把问题匹配到六个编辑部门之一。"
 examples_zh:
   - "我这个库存决策问题投 MSOM 合适还是投一般 OR 期刊更合适？"

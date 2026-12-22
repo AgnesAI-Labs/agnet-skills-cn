@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jhr writing style for this task
   - Help me apply jhr writing style to my current project
-name_zh: "JHR 人力资源杂志写作规范"
-description_zh: "打磨《人力资源杂志》（JHR）的行文：摘要与引言第一页讲清问题，把回归系数换算成政策单位，交代与前人估计对照的措辞和披露声明用语，并在 40 页限制内组织全文。"
+name_zh: "《Journal of Human Resources》写作规范"
+description_zh: "打磨《Journal of Human Resources》（JHR）的行文：摘要与引言第一页讲清问题，把回归系数换算成政策单位，交代与前人估计对照的措辞和披露声明用语，并在 40 页限制内组织全文。"
 examples_zh:
   - "帮我把结果段里的系数都换算成政策相关的单位再重写"
   - "稿子超出 JHR 的 40 页限制，帮我按写作风格精简并保留核心结果"

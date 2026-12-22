@@ -14,7 +14,7 @@ tags:
 examples:
   - Use gcb workflow for this task
   - Help me apply gcb workflow to my current project
-name_zh: "全球变化生物学项目流程"
+name_zh: "《Global Change Biology》项目流程"
 description_zh: "Global Change Biology 投稿的总入口，先确认论文以驱动因子到生物响应的广泛机理为核心，再按阶段和文章类型（原创研究、技术进展、综述、观点）分流到对应 GCB 子技能。"
 examples_zh:
   - "刚开始准备一篇 Global Change Biology 论文，该从哪里入手？"

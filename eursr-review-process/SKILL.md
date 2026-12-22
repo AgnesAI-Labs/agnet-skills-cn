@@ -15,7 +15,7 @@ tags:
 examples:
   - Use eursr review process for this task
   - Help me apply eursr review process to my current project
-name_zh: "欧洲社会学评论审稿流程"
+name_zh: "《European Sociological Review》审稿流程"
 description_zh: "解释 ESR 如何评审稿件：双盲评审、比较定量取向审稿人看重什么、决定类别与伦理规则（匿名、禁止一稿多投），帮助投稿前预演审稿意见并设定预期。"
 examples_zh:
   - "ESR 的评审流程和决定类别是怎样的，多久出结果？"

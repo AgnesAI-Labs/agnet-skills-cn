@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jop tables figures for this task
   - Help me apply jop tables figures to my current project
-name_zh: "政治学杂志图表制作"
-description_zh: "为《政治学杂志》（JOP）稿件设计省版面的表格与图：JOP 按页计而非按词计，图表计入 35 页或 10 页上限，因此每个图表都要自包含、清晰可读、由代码生成并严格节约空间。"
+name_zh: "《The Journal of Politics》图表制作"
+description_zh: "为《The Journal of Politics》（JOP）稿件设计省版面的表格与图：JOP 按页计而非按词计，图表计入 35 页或 10 页上限，因此每个图表都要自包含、清晰可读、由代码生成并严格节约空间。"
 examples_zh:
   - "JOP 按页数算，帮我把五张结果表合并成省版面的自包含表格"
   - "帮我重新设计这篇 JOP 论文的图和表，确保它们能由复现代码生成且省页码"

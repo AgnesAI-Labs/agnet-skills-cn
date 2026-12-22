@@ -14,7 +14,7 @@ tags:
 examples:
   - Use molcell fit for this task
   - Help me apply molcell fit to my current project
-name_zh: "《分子细胞》机制与范围评估"
+name_zh: "《Molecular Cell》机制与范围评估"
 description_zh: "在动笔前判断研究能否过 Molecular Cell 的门槛：是否用独立正交方法把深层分子机制做透，并证明其在生理背景下有意义；据此决定该投 Molecular Cell、Cell、Cell Reports 还是 NSMB、EMBO J 等同类期刊。"
 examples_zh:
   - "我们只有一个表型和初步机制，够不够投 Molecular Cell？还是应该现实点投 Cell Reports"

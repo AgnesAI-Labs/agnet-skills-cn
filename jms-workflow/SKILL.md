@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jms workflow for this task
   - Help me apply jms workflow to my current project
-name_zh: "管理研究杂志项目流程"
-description_zh: "顺着《管理研究杂志》（JMS）的投稿周期判断下一步该用哪个 jms-* 子技能，按选题、理论、方法、分析、图表、写作、投稿到审稿回复的顺序提供路由，本身不代替专用技能。"
+name_zh: "《Journal of Management Studies》项目流程"
+description_zh: "顺着《Journal of Management Studies》（JMS）的投稿周期判断下一步该用哪个 jms-* 子技能，按选题、理论、方法、分析、图表、写作、投稿到审稿回复的顺序提供路由，本身不代替专用技能。"
 examples_zh:
   - "我的 JMS 稿件理论框架搭好了，下一步该做方法还是先写文献定位？"
   - "帮我把这篇 JMS 论文从选题到返修的子技能使用顺序理出来"

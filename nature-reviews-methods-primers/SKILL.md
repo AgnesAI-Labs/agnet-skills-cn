@@ -16,7 +16,7 @@ tags:
 examples:
   - Use nature reviews methods primers for this task
   - Help me apply nature reviews methods primers to my current project
-name_zh: "《自然综述·方法入门》期刊匹配"
+name_zh: "《Nature Reviews Methods Primers》期刊匹配"
 description_zh: "跨学科方法 Primer 提案能否投 Nature Reviews Methods Primers：该刊专注方法综述、不发原创研究，Primer 要讲清方法能做什么、如何做好、常见陷阱与局限、数据质量评估和可复现性。"
 examples_zh:
   - "我的冷冻电镜方法 Primer 提案投 Nature Reviews Methods Primers 合适吗？"

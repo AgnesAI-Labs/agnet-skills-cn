@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joap study design for this task
   - Help me apply joap study design to my current project
-name_zh: "应用心理学杂志研究设计"
-description_zh: "规划《应用心理学杂志》（JAP）稿件的研究与测量方案，达到该刊对构念效度、因果推断、共同方法变异、嵌套/多层数据和样本量论证的高标准，在数据收集之前把设计做扎实。"
+name_zh: "《Journal of Applied Psychology》研究设计"
+description_zh: "规划《Journal of Applied Psychology》（JAP）稿件的研究与测量方案，达到该刊对构念效度、因果推断、共同方法变异、嵌套/多层数据和样本量论证的高标准，在数据收集之前把设计做扎实。"
 examples_zh:
   - "审稿人质疑我的单一来源横断面数据有共同方法偏差，帮我设计多时点多来源方案"
   - "准备做一项 JAP 的多研究论文，帮我论证样本量和测量工具的构念效度"

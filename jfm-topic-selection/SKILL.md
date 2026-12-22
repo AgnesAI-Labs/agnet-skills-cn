@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfm topic selection for this task
   - Help me apply jfm topic selection to my current project
-name_zh: "JFM 金融市场杂志选题定位"
-description_zh: "判断研究问题是否真正属于《金融市场杂志》（JFM）的市场微观结构范畴，而不是宽泛的资产定价或公司金融，并给出改投 JF、JFE、RFS、JFQA 的分流建议。"
+name_zh: "《Journal of Financial Markets》选题定位"
+description_zh: "判断研究问题是否真正属于《Journal of Financial Markets》（JFM）的市场微观结构范畴，而不是宽泛的资产定价或公司金融，并给出改投 JF、JFE、RFS、JFQA 的分流建议。"
 examples_zh:
   - "我的回归里有流动性变量，但这到底算不算 JFM 的微观结构论文？"
   - "手上有 TAQ 数据，但问题可能太宽，帮我判断能不能切出适合 JFM 的微观结构角度"

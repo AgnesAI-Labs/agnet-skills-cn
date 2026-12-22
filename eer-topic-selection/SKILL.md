@@ -15,7 +15,7 @@ tags:
 examples:
   - Use eer topic selection for this task
   - Help me apply eer topic selection to my current project
-name_zh: "欧洲经济评论选题定位"
+name_zh: "《European Economic Review》选题定位"
 description_zh: "判断研究问题是否适合 European Economic Review 这类覆盖全经济学领域的一般兴趣期刊，还是应投向领域期刊、JEEA 或 The Economic Journal；诊断契合度并帮助重写以扩大读者面，不负责识别或建模。"
 examples_zh:
   - "同事说我的选题太窄只对领域内专家有意义，能投 EER 吗？"

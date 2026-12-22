@@ -15,7 +15,7 @@ tags:
 examples:
   - Use govern topic selection for this task
   - Help me apply govern topic selection to my current project
-name_zh: "Governance 选题定位"
+name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》选题定位"
 description_zh: "判断一个研究项目是否契合 Governance: An International Journal of Policy, Administration, and Institutions，并帮助框定问题：该刊看重的是国家治理方式的比较与制度意义，而非单一国家的行政新现象；不负责收集数据。"
 examples_zh:
   - "我研究某市政务服务改革，这个题目投 Governance 会不会显得只是单国行政案例？"

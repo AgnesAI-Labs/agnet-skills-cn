@@ -16,7 +16,7 @@ tags:
 examples:
   - Use acm conference on recommender systems for this task
   - Help me apply acm conference on recommender systems to my current project
-name_zh: "ACM RecSys 推荐系统会议匹配"
+name_zh: "ACM RecSys 会议匹配"
 description_zh: "推荐、排序、用户建模、评估、公平性及已部署系统方向论文是否适合 ACM RecSys？它从契合度分析、贡献重定位、证据要求、投稿周期核查、审稿回复策略到桌拒风险逐项给建议。"
 examples_zh:
   - "我这篇在线推荐系统上线效果的论文适合投 RecSys 吗？"

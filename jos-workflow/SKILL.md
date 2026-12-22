@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jos workflow for this task
   - Help me apply jos workflow to my current project
-name_zh: "软件学报项目流程"
+name_zh: "《软件学报》项目流程"
 description_zh: "统筹一次《软件学报》投稿从选题到见刊的完整生命周期：串联选题定位、中文写作与实验、在线投稿、初审到主编终审的多轮修回、录用定稿清样等阶段，说明每步该调用哪个技能、如何倒排计划并避开专刊截稿和超期陷阱。"
 examples_zh:
   - "准备投《软件学报》，帮我排一份从选题到见刊的时间线和每步该用的技能"

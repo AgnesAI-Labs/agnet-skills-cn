@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jue rebuttal for this task
   - Help me apply jue rebuttal to my current project
-name_zh: "城市经济学杂志审稿回复"
-description_zh: "应对《城市经济学杂志》（JUE）的返修或拒后重投：先读编辑信确定哪些意见是必须满足的，再逐条处理排序、溢出、空间尺度、空间标准误等质疑，决定哪些照办、哪些申辩、哪些延后。不代替重跑分析。"
+name_zh: "《Journal of Urban Economics》审稿回复"
+description_zh: "应对《Journal of Urban Economics》（JUE）的返修或拒后重投：先读编辑信确定哪些意见是必须满足的，再逐条处理排序、溢出、空间尺度、空间标准误等质疑，决定哪些照办、哪些申辩、哪些延后。不代替重跑分析。"
 examples_zh:
   - "JUE 给了 R&R，审稿人都在质疑空间溢出，帮我制定修改计划和回复信"
   - "编辑信和审稿人意见冲突，帮我判断哪些必须照办、怎么回应"

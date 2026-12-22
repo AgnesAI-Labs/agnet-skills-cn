@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ceq submission for this task
   - Help me apply ceq submission to my current project
-name_zh: "经济学季刊投稿检查"
+name_zh: "《经济学(季刊)》投稿检查"
 description_zh: "投稿《经济学(季刊)》前的预检：核对在线系统（oaj.pku.edu.cn / ccj.pku.edu.cn）、页内夹注的作者-年份引用、中文摘要不超过 200 字与英文不超过 100 词、三个关键词和三个 JEL 代码、一万五千词上限、可复现性和双盲匿名。"
 examples_zh:
   - "明天要投《经济学(季刊)》，帮我按投稿须知逐项核对字数、摘要和 JEL 代码"

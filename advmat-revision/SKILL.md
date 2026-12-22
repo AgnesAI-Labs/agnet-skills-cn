@@ -14,7 +14,7 @@ tags:
 examples:
   - Use advmat revision for this task
   - Help me apply advmat revision to my current project
-name_zh: "先进材料审稿回复"
+name_zh: "《Advanced Materials》审稿回复"
 description_zh: "收到 Advanced Materials 审稿意见和编辑决定后组织逐条回复与稿件修改：区分大修、小修、鼓励重投或转投，优先处理新增表征、对标和稳定性等科学问题，再处理行文表述。"
 examples_zh:
   - "Advanced Materials 给了大修，审稿人要求补稳定性和对标数据，回复信怎么组织？"

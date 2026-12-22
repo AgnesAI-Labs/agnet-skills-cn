@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jet topic selection for this task
   - Help me apply jet topic selection to my current project
-name_zh: "经济理论杂志选题定位"
-description_zh: "判断项目能否通过《经济理论杂志》的范围门槛：核心机制设计、信息经济学、决策论、博弈论、匹配、市场设计、政治经济学或宏观金融理论中的原创严谨理论贡献，实证与计算必须牢固依托理论。"
+name_zh: "《Journal of Economic Theory》选题定位"
+description_zh: "判断项目能否通过《Journal of Economic Theory》的范围门槛：核心机制设计、信息经济学、决策论、博弈论、匹配、市场设计、政治经济学或宏观金融理论中的原创严谨理论贡献，实证与计算必须牢固依托理论。"
 examples_zh:
   - "我这个带回归结果的选题能投 JET 吗，还是更适合实证期刊"
   - "帮我判断这个拍卖与机制设计结果够不够上 JET 的理论范围"

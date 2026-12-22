@@ -22,8 +22,7 @@ examples:
   - Use team leadership for this task
   - Help me apply team leadership to my current project
 name_zh: "团队领导力"
-description_zh: >-
-  运用《个人MBA》中的六种领导力框架，包括指挥官意图、沟通开销、黄金三要素、赢得尊重、强制机制和旁观者效应，帮助对齐团队目标与责任。
+description_zh: "运用《The Personal MBA》中的六种领导力框架，包括指挥官意图、沟通开销、黄金三要素、赢得尊重、强制机制和旁观者效应，帮助对齐团队目标与责任。"
 examples_zh:
   - "用指挥官意图为这次数据库迁移项目写一段目标说明"
   - "团队越来越大会议太多，用沟通开销框架帮我精简会议"

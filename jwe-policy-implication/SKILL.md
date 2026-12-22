@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jwe policy implication for this task
   - Help me apply jwe policy implication to my current project
-name_zh: "世界经济政策含义"
+name_zh: "《世界经济》政策含义"
 description_zh: "撰写《世界经济》稿件的政策含义：落在贸易、汇率、资本账户、产业开放和全球价值链等对外开放政策工具上，每条建议由本文识别的机制或边界推出，而不是国内操作清单。结果、渠道和异质性确定后使用。"
 examples_zh:
   - "文末政策建议写成了加强完善推进的清单，帮我改成对外开放政策层面的含义"

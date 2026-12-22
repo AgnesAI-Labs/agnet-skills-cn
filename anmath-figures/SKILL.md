@@ -14,7 +14,7 @@ tags:
 examples:
   - Use anmath figures for this task
   - Help me apply anmath figures to my current project
-name_zh: "数学年刊结构与表达"
+name_zh: "《Annals of Mathematics》结构与表达"
 description_zh: "组织纯数学稿件的阐述与结构：章节划分、记号一致、先陈述再证明、交换图表的使用以及对非本方向专家的可读性；图表在纯数学中少见，重点是论述清晰，不评估证明对错。"
 examples_zh:
   - "我的证明是对的但读起来很难跟，帮我按 Annals 标准重排章节和记号"

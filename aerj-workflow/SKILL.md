@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aerj workflow for this task
   - Help me apply aerj workflow to my current project
-name_zh: "美国教育研究杂志项目流程"
-description_zh: "《美国教育研究杂志》（AERJ）投稿的总入口路由：先确认稿件的主导教育研究视角与全领域契合度，再按所处阶段分发到相应 aerj-* 子技能，负责调度而不负责起草。"
+name_zh: "《American Educational Research Journal》项目流程"
+description_zh: "《American Educational Research Journal》（AERJ）投稿的总入口路由：先确认稿件的主导教育研究视角与全领域契合度，再按所处阶段分发到相应 aerj-* 子技能，负责调度而不负责起草。"
 examples_zh:
   - "我刚起笔写 AERJ 论文，帮我判断该走哪条流程和用哪些技能"
   - "稿子在重修中，AERJ 流程里接下来该用哪个技能？"

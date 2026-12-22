@@ -14,8 +14,8 @@ tags:
 examples:
   - Use joe submission for this task
   - Help me apply joe submission to my current project
-name_zh: "计量经济学杂志（JoE）投稿检查"
-description_zh: "通过官方入口向《计量经济学杂志》（JoE）提交前的最后预检：核对投稿门户路由、75 美元投稿费、ScienceDirect 源文件要求、Editorial Express 重新提交规范、250 词摘要和单盲格式等硬性项。"
+name_zh: "《Journal of Econometrics》投稿检查"
+description_zh: "通过官方入口向《Journal of Econometrics》（JoE）提交前的最后预检：核对投稿门户路由、75 美元投稿费、ScienceDirect 源文件要求、Editorial Express 重新提交规范、250 词摘要和单盲格式等硬性项。"
 examples_zh:
   - "明天就要提交 JoE 了，帮我按投稿前检查清单核对门户、费用、摘要字数和文件格式"
   - "帮我看这篇 Journal of Econometrics 稿件是否符合 ScienceDirect 源文件与单盲格式要求"

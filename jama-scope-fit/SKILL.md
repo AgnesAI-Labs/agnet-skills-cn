@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jama scope fit for this task
   - Help me apply jama scope fit to my current project
-name_zh: "JAMA 范围与重要性匹配"
+name_zh: "《JAMA》范围与重要性匹配"
 description_zh: "在投入完整投稿前判断临床研究能否达到 JAMA 的总体医学重要性门槛，评估与 JAMA 的契合度和文章类型是否匹配；不负责研究设计或写作。"
 examples_zh:
   - "这个结果感觉太专科了，帮我判断够不够 JAMA 的总体医学重要性"

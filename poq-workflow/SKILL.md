@@ -14,8 +14,8 @@ tags:
 examples:
   - Use poq workflow for this task
   - Help me apply poq workflow to my current project
-name_zh: "公共舆论季刊项目流程"
-description_zh: "《公共舆论季刊》（POQ）稿件的入口路由器：根据稿件所处阶段和投稿类型（Original Article、Research Note、Polls in Context、Research Synthesis、Book Review）指向对应的 POQ 子技能，不负责起草内容。"
+name_zh: "《Public Opinion Quarterly》项目流程"
+description_zh: "《Public Opinion Quarterly》（POQ）稿件的入口路由器：根据稿件所处阶段和投稿类型（Original Article、Research Note、Polls in Context、Research Synthesis、Book Review）指向对应的 POQ 子技能，不负责起草内容。"
 examples_zh:
   - "我刚准备投 POQ，不知道该先用哪个技能，帮我按阶段指路"
   - "POQ 的 Research Synthesis 和 Book Review 分别走什么流程？"

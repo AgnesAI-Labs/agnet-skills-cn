@@ -15,7 +15,7 @@ tags:
 examples:
   - Use fcr cover letter for this task
   - Help me apply fcr cover letter to my current project
-name_zh: "大田作物研究投稿信"
+name_zh: "《Field Crops Research》投稿信"
 description_zh: "写给 Field Crops Research 主编的投稿信：用几句话说明研究是基于大田、多季或多环境、针对大田作物且具有普遍意义，点明新颖贡献与文章类型，并确认原创性与数据可得性。"
 examples_zh:
   - "帮我给 Field Crops Research 写一封投稿信，突出多环境田间试验"

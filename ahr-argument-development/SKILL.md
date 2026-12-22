@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ahr argument development for this task
   - Help me apply ahr argument development to my current project
-name_zh: "美国历史评论论点构建"
-description_zh: "帮《美国历史评论》（AHR）稿件把档案发现转化为持续的历史论证：凝练可争议的中心论点，用一手证据支撑，同时留意历史偶然性与复杂性，避免写成只叙述发生了什么的编年史。"
+name_zh: "《The American Historical Review》论点构建"
+description_zh: "帮《The American Historical Review》（AHR）稿件把档案发现转化为持续的历史论证：凝练可争议的中心论点，用一手证据支撑，同时留意历史偶然性与复杂性，避免写成只叙述发生了什么的编年史。"
 examples_zh:
   - "我有一堆档案材料但说不出论点，怎么提炼一个 AHR 级别的核心主张？"
   - "审稿人说我的稿子只是描述史实，帮我把它改写成有论点的文章"

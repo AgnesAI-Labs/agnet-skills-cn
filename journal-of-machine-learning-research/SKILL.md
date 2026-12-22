@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of machine learning research for this task
   - Help me apply journal of machine learning research to my current project
-name_zh: "JMLR 机器学习研究期刊匹配"
+name_zh: "《Journal of Machine Learning Research》期刊匹配"
 description_zh: "判断机器学习方法与理论稿件是否契合 JMLR 的开放获取、学会主办与档案式定位，强调严格方法、理论、开放代码和长期科学贡献而非快速刷榜，帮助定位贡献并完成体例、格式与投稿前核查。"
 examples_zh:
   - "这篇新的优化算法理论稿适合投 JMLR 吗？"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use poq tables figures for this task
   - Help me apply poq tables figures to my current project
-name_zh: "公共舆论季刊图表制作"
-description_zh: "为《公共舆论季刊》（POQ）稿件制作自足、易读且正确表达调查不确定性的表和图：报告基于设计的不确定性、加权和基数 N，并利用 POQ 字数上限不计图表的规则合理承载证据。"
+name_zh: "《Public Opinion Quarterly》图表制作"
+description_zh: "为《Public Opinion Quarterly》（POQ）稿件制作自足、易读且正确表达调查不确定性的表和图：报告基于设计的不确定性、加权和基数 N，并利用 POQ 字数上限不计图表的规则合理承载证据。"
 examples_zh:
   - "帮我重做 POQ 的结果表，把抽样权重和加权后的基数 N 标清楚"
   - "POQ 字数不算图表，帮我把关键趋势做成一张能自明的图"

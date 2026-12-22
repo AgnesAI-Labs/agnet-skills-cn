@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jar review process for this task
   - Help me apply jar review process to my current project
-name_zh: "《会计研究杂志》审稿流程"
-description_zh: "说明《会计研究杂志》（JAR）的评审与决策机制：高级编辑小组结构、双盲评审、初筛与分档投稿费门槛，以及 Ray Ball 会议和注册报告等特色通道。"
+name_zh: "《Journal of Accounting Research》审稿流程"
+description_zh: "说明《Journal of Accounting Research》（JAR）的评审与决策机制：高级编辑小组结构、双盲评审、初筛与分档投稿费门槛，以及 Ray Ball 会议和注册报告等特色通道。"
 examples_zh:
   - "投 JAR 之前，帮我讲清楚高级编辑小组和双盲评审怎么运作"
   - "收到 JAR 决定信，帮我判断是常规修改还是可以考虑注册报告通道"

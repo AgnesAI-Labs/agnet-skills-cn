@@ -15,8 +15,8 @@ tags:
 examples:
   - Use cie fit positioning for this task
   - Help me apply cie fit positioning to my current project
-name_zh: "中国工业经济匹配度与改投"
-description_zh: "在动笔前判断稿件是否适合《中国工业经济》，并指出理论过重（改投《经济研究》《经济学季刊》）、管理案例或问卷（《管理世界》）、金融机制（《金融研究》）或开放宏观贸易（《世界经济》）的改投方向；该刊要的是实证工程化而非纯理论。"
+name_zh: "《中国工业经济》匹配度与改投"
+description_zh: "在动笔前判断稿件是否适合《中国工业经济》，并指出理论过重（改投《经济研究》《Quarterly Journal of Economics》）、管理案例或问卷（《管理世界》）、金融机制（《金融研究》）或开放宏观贸易（《世界经济》）的改投方向；该刊要的是实证工程化而非纯理论。"
 examples_zh:
   - "我这篇理论模型很重的稿子该投《中国工业经济》还是改投《经济研究》？"
   - "稿子写成了管理案例，按该刊定位该改投《管理世界》吗？"

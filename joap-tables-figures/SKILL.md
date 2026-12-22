@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joap tables figures for this task
   - Help me apply joap tables figures to my current project
-name_zh: "应用心理学杂志图表制作"
-description_zh: "按 APA 第 7 版体例为《应用心理学杂志》（JAP）稿件制作表格与图：均值—标准差—相关—信度表、CFA/SEM 路径图、多层 HLM 结果表和元分析森林图/漏斗图，图表须包含效应量、置信区间与信度并保持自明。"
+name_zh: "《Journal of Applied Psychology》图表制作"
+description_zh: "按 APA 第 7 版体例为《Journal of Applied Psychology》（JAP）稿件制作表格与图：均值—标准差—相关—信度表、CFA/SEM 路径图、多层 HLM 结果表和元分析森林图/漏斗图，图表须包含效应量、置信区间与信度并保持自明。"
 examples_zh:
   - "帮我把 JAP 的 CFA 路径图和 HLM 结果表改成 APA 第 7 版体例并补上效应量区间"
   - "我的 JAP 元分析还缺森林图和漏斗图，帮我设计一张规范的图"

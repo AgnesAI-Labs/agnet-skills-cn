@@ -16,7 +16,7 @@ tags:
 examples:
   - Use bulletin of the american meteorological society for this task
   - Help me apply bulletin of the american meteorological society to my current project
-name_zh: "BAMS 期刊匹配"
+name_zh: "《Bulletin of the American Meteorological Society》期刊匹配"
 description_zh: "判断大气、海洋或水文科学的广泛兴趣稿件是否适合美国气象学会旗舰刊 BAMS，关注综述与合成文章、野外观测计划概述和社区内容的定位、读者意义、AMS 风格及拒稿风险。"
 examples_zh:
   - "我写的这场野外观测计划综述适合投 BAMS 吗？"

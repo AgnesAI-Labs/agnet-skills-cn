@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ci evidence and objects for this task
   - Help me apply ci evidence and objects to my current project
-name_zh: "Critical Inquiry 证据与对象"
+name_zh: "《Critical Inquiry》证据与对象"
 description_zh: "为 Critical Inquiry 随笔选择和细读分析对象——文本、图像、艺术品、电影、表演、事件或案例：该刊的证据不是数据，而是经理论细读的对象，需选能检验并支撑论点的对象，并按期刊标准处理图片。"
 examples_zh:
   - "我这篇 Critical Inquiry 随笔该选哪些文本和图像作为分析对象？"

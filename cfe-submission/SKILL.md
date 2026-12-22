@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cfe submission for this task
   - Help me apply cfe submission to my current project
-name_zh: "财经研究投稿检查"
+name_zh: "《财经研究》投稿检查"
 description_zh: "《财经研究》投稿前预检：核对格式、字数、双盲、参考文献、查重、作者信息和补充材料等是否准备齐全，适合点提交按钮前逐项确认，具体数值以官网当年投稿须知为准。"
 examples_zh:
   - "投《财经研究》前帮我核对格式、字数、双盲和匿名作者信息"

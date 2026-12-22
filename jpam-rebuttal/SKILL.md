@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jpam rebuttal for this task
   - Help me apply jpam rebuttal to my current project
-name_zh: "JPAM 审稿回复"
+name_zh: "《Journal of Policy Analysis and Management》审稿回复"
 description_zh: "收到 JPAM 的修改再投决定后，起草回应跨学科审稿人的回复信与修改计划，既要满足识别审稿人与政策审稿人的不同要求，又要守住可信核心并让编辑相信修改方向一致。"
 examples_zh:
   - "收到 JPAM 的大修决定，帮我起草给识别审稿人和政策审稿人的回复信"

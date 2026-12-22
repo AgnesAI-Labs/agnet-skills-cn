@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ier submission for this task
   - Help me apply ier submission to my current project
-name_zh: "IER 投稿检查"
+name_zh: "《International Economic Review》投稿检查"
 description_zh: "通过 Editorial Express 向 International Economic Review 投稿前的最终检查：投稿费环节、不超过 50 页的限制、格式风格、专有数据申报以及 AER 数据政策，只做检查不写正文。"
 examples_zh:
   - "明天要投 IER 了，帮我按 Editorial Express 要求做一遍提交前检查"

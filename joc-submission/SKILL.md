@@ -14,8 +14,8 @@ tags:
 examples:
   - Use joc submission for this task
   - Help me apply joc submission to my current project
-name_zh: "传播学杂志投稿检查"
-description_zh: "在通过 Manuscript Central 投出《传播学杂志》（JoC）稿件前做最终核对：格式选择、双匿名准备、页数与摘要上限、APA 第 7 版格式、Word 文档、数据可用性声明与各类声明。"
+name_zh: "《Journal of Communication》投稿检查"
+description_zh: "在通过 Manuscript Central 投出《Journal of Communication》（JoC）稿件前做最终核对：格式选择、双匿名准备、页数与摘要上限、APA 第 7 版格式、Word 文档、数据可用性声明与各类声明。"
 examples_zh:
   - "明天投 JoC，帮我按 Manuscript Central 的要求检查双匿名和 APA 第 7 版"
   - "JoC 要求提交 Word 文档和摘要不超过 150 词，帮我检查这些格式项"

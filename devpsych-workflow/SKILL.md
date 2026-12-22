@@ -14,7 +14,7 @@ tags:
 examples:
   - Use devpsych workflow for this task
   - Help me apply devpsych workflow to my current project
-name_zh: "发展心理学项目流程"
+name_zh: "《Developmental Psychology》项目流程"
 description_zh: "Developmental Psychology（APA）投稿的总路由技能：根据横断、纵向队列、微发生或未成年人实验等发展研究设计，以及所处阶段和篇幅档位，判断该调用哪个子技能，并规划从选题到审稿回复的流程。"
 examples_zh:
   - "我准备投 Developmental Psychology，刚开始写一篇青少年纵向研究，该从哪个子技能入手？"

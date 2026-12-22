@@ -15,7 +15,7 @@ tags:
 examples:
   - Use robotics science and systems for this task
   - Help me apply robotics science and systems to my current project
-name_zh: "RSS 机器人学会议匹配"
+name_zh: "RSS 会议匹配"
 description_zh: "判断机器人学稿件是否契合 Robotics: Science and Systems（RSS）这一旗舰会议：看重集中的科学创新与严谨的具身实验证据，并提示投稿周期、反驳信姿态和直接拒稿风险。"
 examples_zh:
   - "这篇操作臂学习论文够不够投 RSS？"

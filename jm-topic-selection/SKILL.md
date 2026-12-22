@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jm topic selection for this task
   - Help me apply jm topic selection to my current project
-name_zh: "营销学杂志选题定位"
+name_zh: "《Journal of Marketing》选题定位"
 description_zh: "判断研究问题是否实质、具有管理和社会相关性并契合 JM，而非 JMR、Marketing Science 或 JCR，同时识别新情境复制风险。"
 examples_zh:
   - "这个消费者行为题目是投 JM 还是 JCR，帮我做匹配度评估"

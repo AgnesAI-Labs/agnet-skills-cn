@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmr contribution framing for this task
   - Help me apply jmr contribution framing to my current project
-name_zh: "营销研究杂志贡献凝练"
-description_zh: "为《营销研究杂志》（JMR）稿件写出同时满足双重标准的贡献陈述：既讲清实质/理论洞见，又讲清方法上的推进，说明营销研究者为什么应当关心，以及研究设计的可信度在哪里。"
+name_zh: "《Journal of Marketing Research》贡献凝练"
+description_zh: "为《Journal of Marketing Research》（JMR）稿件写出同时满足双重标准的贡献陈述：既讲清实质/理论洞见，又讲清方法上的推进，说明营销研究者为什么应当关心，以及研究设计的可信度在哪里。"
 examples_zh:
   - "JMR 审稿人说我的贡献像应用研究，帮我重写贡献段同时讲清理论洞见和方法推进"
   - "帮我提炼这篇实验论文对营销研究的实质贡献，别只说我们验证了效应"

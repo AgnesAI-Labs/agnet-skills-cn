@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jacs length management for this task
   - Help me apply jacs length management to my current project
-name_zh: "JACS 篇幅与体裁"
+name_zh: "《Journal of the American Chemical Society》篇幅与体裁"
 description_zh: "在 JACS 的 Article 与 Communication 两种体裁间做选择，并按 ACS 格式规范调整篇幅：判断核心进展适合哪种形式，确定哪些内容转入补充材料，控制图表数量，使稿件长度与体裁匹配；不负责补充新结果。"
 examples_zh:
   - "我这个工作该投 JACS 的 Communication 还是 Article？帮我按篇幅和内容判断"

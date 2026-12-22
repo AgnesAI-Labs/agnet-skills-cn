@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jams data analysis for this task
   - Help me apply jams data analysis to my current project
-name_zh: "《营销科学学会会刊》数据分析"
-description_zh: "执行并报告《营销科学学会会刊》（JAMS）稿件分析，按设计选择 SEM/PLS、多层模型、回归计量、实验或元分析等估计方法，报告效应量与不确定性并把估计翻译成管理意义上的量级。"
+name_zh: "《Journal of the Academy of Marketing Science》数据分析"
+description_zh: "执行并报告《Journal of the Academy of Marketing Science》（JAMS）稿件分析，按设计选择 SEM/PLS、多层模型、回归计量、实验或元分析等估计方法，报告效应量与不确定性并把估计翻译成管理意义上的量级。"
 examples_zh:
   - "我的 JAMS 数据收齐了，帮我选合适的估计方法并报告效应量和管理量级"
   - "审稿人说 JAMS 分析不支持推论，帮我把模型和报告方式改到能支撑结论"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use er theory hypotheses for this task
   - Help me apply er theory hypotheses to my current project
-name_zh: "经济研究理论假设"
+name_zh: "《经济研究》理论假设"
 description_zh: "撰写《经济研究》的理论分析与研究假设一节：可用数理模型推导命题，或采用机制化逻辑推演的三层结构，让每条假设都有明确方向、挂靠具体理论、可证伪，并与实证设计一一对应。"
 examples_zh:
   - "我的《经济研究》理论分析一节写成了文献综述续篇，帮我改成有方向的假设推导"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use nature astronomy for this task
   - Help me apply nature astronomy to my current project
-name_zh: "《自然·天文学》期刊匹配"
+name_zh: "《Nature Astronomy》期刊匹配"
 description_zh: "天文学或天体物理稿件够不够 Nature Astronomy 的门槛？核对概念意义是否超出单一子领域、能否向整个天文界讲清价值，并检查观测或建模证据、刊物体例与编辑初筛风险。"
 examples_zh:
   - "我这篇系外行星观测研究投 Nature Astronomy 够格吗？"

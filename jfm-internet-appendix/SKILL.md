@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfm internet appendix for this task
   - Help me apply jfm internet appendix to my current project
-name_zh: "JFM 金融市场杂志网络附录"
-description_zh: "整理《金融市场杂志》（JFM）稿件的 Internet Appendix、数据代码簿和复现材料：划分正文与附录的边界，并写明 TAQ 或专有订单簿数据的获取路径。"
+name_zh: "《Journal of Financial Markets》网络附录"
+description_zh: "整理《Journal of Financial Markets》（JFM）稿件的 Internet Appendix、数据代码簿和复现材料：划分正文与附录的边界，并写明 TAQ 或专有订单簿数据的获取路径。"
 examples_zh:
   - "帮我把过多的次要稳健性表挪进 JFM 的 Internet Appendix，并统一编号"
   - "复现包里要怎么记录 LOBSTER 这类商业数据的访问方式？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aejmac rebuttal for this task
   - Help me apply aejmac rebuttal to my current project
-name_zh: "AEJ 宏观经济学审稿回复"
+name_zh: "《American Economic Journal: Macroeconomics》审稿回复"
 description_zh: "收到 AEJ: Macro 的 R&R 或带意见拒稿决定信后，规划回复信策略与修改计划：以主编/副主编的指示为约束，协调相互冲突的审稿意见，并证明广泛兴趣的宏观贡献经受住了质疑。"
 examples_zh:
   - "AEJ Macro 给了 R&R，帮我制定回复策略和修改计划"

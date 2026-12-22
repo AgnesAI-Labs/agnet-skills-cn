@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcf literature positioning for this task
   - Help me apply jcf literature positioning to my current project
-name_zh: "公司金融杂志文献定位"
+name_zh: "《Journal of Corporate Finance》文献定位"
 description_zh: "把稿件放进公司金融文献的合适分支（资本结构、公司治理、股利分配、契约、并购、国际公司金融等），说清边际贡献与文献缺口，用于打磨引用脉络和贡献陈述而非代写整节文献。"
 examples_zh:
   - "帮我判断这篇股利政策论文属于 Journal of Corporate Finance 的哪条文献线，并写出边际贡献句"

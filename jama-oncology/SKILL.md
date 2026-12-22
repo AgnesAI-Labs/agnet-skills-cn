@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama oncology for this task
   - Help me apply jama oncology to my current project
-name_zh: "JAMA 肿瘤学期刊匹配"
+name_zh: "《JAMA Oncology》期刊匹配"
 description_zh: "评估肿瘤学临床与转化研究是否适合投向 JAMA Oncology，涵盖栏目定位、癌症试验与结局研究证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "这篇肿瘤免疫治疗的随机试验，帮我评估投 JAMA Oncology 的匹配度"

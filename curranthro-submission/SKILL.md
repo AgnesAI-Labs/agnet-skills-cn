@@ -14,7 +14,7 @@ tags:
 examples:
   - Use curranthro submission for this task
   - Help me apply curranthro submission to my current project
-name_zh: "当代人类学投稿检查"
+name_zh: "《Current Anthropology》投稿检查"
 description_zh: "通过 Editorial Manager 投递 Current Anthropology 前的最终预检：选择文章类型、核对字数与摘要上限、准备 .doc/.rtf 正文和单独的 TIFF/EPS 图件、在最终文件使用 Chicago 作者-年份制、伦理声明、图片授权及 Wenner-Gren 版权转让，并排查文章类型错配和 PDF 嵌图等常见失误。"
 examples_zh:
   - "明天要在 Editorial Manager 提交 Current Anthropology，帮我检查文章类型、字数、图件和伦理声明"

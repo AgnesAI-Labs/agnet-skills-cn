@@ -15,7 +15,7 @@ tags:
 examples:
   - Use information systems research for this task
   - Help me apply information systems research to my current project
-name_zh: "ISR 期刊匹配"
+name_zh: "《Information Systems Research》期刊匹配"
 description_zh: "判断信息系统行为、经济或设计科学稿件是否适合投 Information Systems Research（ISR）：关注理论贡献、分析模型与计量识别取向，并核对写作体例、官方投稿要求与直接拒稿风险。"
 examples_zh:
   - "我的信息系统实证论文适合投 ISR 还是 MISQ？"

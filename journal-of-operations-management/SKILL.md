@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of operations management for this task
   - Help me apply journal of operations management to my current project
-name_zh: "JOM 运营管理期刊匹配"
+name_zh: "《Journal of Operations Management》期刊匹配"
 description_zh: "判断运营与供应链管理实证稿件是否适合 Journal of Operations Management（注意与管理学 Journal of Management 区分），该刊偏重问卷、行为与理论驱动的实证研究并重视构念测量，帮助匹配设计与投稿要求。"
 examples_zh:
   - "这篇供应链韧性问卷调查稿适合投 Journal of Operations Management 吗？"

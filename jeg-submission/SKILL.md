@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jeg submission for this task
   - Help me apply jeg submission to my current project
-name_zh: "经济增长杂志投稿检查"
-description_zh: "经由 Springer Nature 提交《经济增长杂志》前的终检：150–250 词摘要、标题页信息与 ORCID、LaTeX 或 Word 源文件、声明、数据可得性、LLM 使用披露和 Open Choice 费用。"
+name_zh: "《Journal of Economic Growth》投稿检查"
+description_zh: "经由 Springer Nature 提交《Journal of Economic Growth》前的终检：150–250 词摘要、标题页信息与 ORCID、LaTeX 或 Word 源文件、声明、数据可得性、LLM 使用披露和 Open Choice 费用。"
 examples_zh:
   - "这周要投 JEG，帮我按 Springer Nature 要求逐项检查稿件文件"
   - "帮我核对 JEG 投稿的摘要长度、关键词、JEL 代码和声明是否齐全"

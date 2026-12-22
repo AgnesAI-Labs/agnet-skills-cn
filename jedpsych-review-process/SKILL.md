@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jedpsych review process for this task
   - Help me apply jedpsych review process to my current project
-name_zh: "教育心理学杂志审稿流程"
-description_zh: "说明《教育心理学杂志》的匿名评审如何权衡教育重要性、理论根基、针对嵌套设计的方法严谨性和透明度，总结初审退稿的常见模式以及预注册和 JARS 的作用，用于投稿前压力测试或解读决定信。"
+name_zh: "《Journal of Educational Psychology》审稿流程"
+description_zh: "说明《Journal of Educational Psychology》的匿名评审如何权衡教育重要性、理论根基、针对嵌套设计的方法严谨性和透明度，总结初审退稿的常见模式以及预注册和 JARS 的作用，用于投稿前压力测试或解读决定信。"
 examples_zh:
   - "投稿前帮我模拟一下教育心理学杂志的审稿人会挑哪些毛病"
   - "刚收到教育心理学杂志的决定信，帮我解读编辑和审稿人的关注点"

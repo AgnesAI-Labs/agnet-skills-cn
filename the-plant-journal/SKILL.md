@@ -14,7 +14,7 @@ tags:
 examples:
   - Use the plant journal for this task
   - Help me apply the plant journal to my current project
-name_zh: "植物杂志期刊匹配"
+name_zh: "《The Plant Journal》期刊匹配"
 description_zh: "针对《The Plant Journal》的选刊与投稿适配：该刊关注植物分子、细胞、生化与遗传机制及从基因到功能的严谨证据，技能覆盖数据存储要求、体例规范、投稿前复核与桌拒判断。"
 examples_zh:
   - "这篇植物蛋白功能研究的稿子投 The Plant Journal 合不合适？"

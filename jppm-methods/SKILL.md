@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jppm methods for this task
   - Help me apply jppm methods to my current project
-name_zh: "公共政策与营销杂志研究设计"
+name_zh: "《Journal of Public Policy & Marketing》研究设计"
 description_zh: "为 JPP&M 稿件选择和设计证据方案：政策情境写实的实验、DiD/RDD/合成控制等准实验评估、调查、田野数据或元分析，强调刺激材料与样本要贴合真实政策。负责研究设计，不负责估计结果。"
 examples_zh:
   - "我的标签披露实验刺激物太理想化，帮我改成政策真能实施的样子"

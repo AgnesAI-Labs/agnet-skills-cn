@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jle writing style for this task
   - Help me apply jle writing style to my current project
-name_zh: "法律与经济学杂志写作规范"
+name_zh: "《The Journal of Law and Economics》写作规范"
 description_zh: "以芝加哥大学出版社体例和作者-年份引用打磨 JLE 稿件：让法律制度和研究设计在前言中尽早交代，摘要写明规则的核心效应与不确定性，兼顾法学与经济学读者。"
 examples_zh:
   - "帮我重写 JLE 引言，把法律问题和效应提到前面而不是埋在制度背景里"

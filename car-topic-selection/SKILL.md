@@ -15,7 +15,7 @@ tags:
 examples:
   - Use car topic selection for this task
   - Help me apply car topic selection to my current project
-name_zh: "当代会计研究选题定位"
+name_zh: "《Contemporary Accounting Research》选题定位"
 description_zh: "为 Contemporary Accounting Research 稿件选择或打磨会计研究问题，测试其与 CAR 不设方法门槛、覆盖全会计主题的范围是否契合，并确定档案、实验、分析、田野或定性等研究传统。"
 examples_zh:
   - "我这个会计现象适不适合投 CAR，该用哪种研究传统？"

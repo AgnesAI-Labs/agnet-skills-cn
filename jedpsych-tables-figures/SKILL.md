@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jedpsych tables figures for this task
   - Help me apply jedpsych tables figures to my current project
-name_zh: "教育心理学杂志图表规范"
-description_zh: "制作《教育心理学杂志》的表格与图，按 APA 第 7 版规范呈现多层或 SEM 模型结果、带不确定性的效应量、中介路径和增长轨迹，并为盲审清除学校名称等可识别身份的信息。"
+name_zh: "《Journal of Educational Psychology》图表规范"
+description_zh: "制作《Journal of Educational Psychology》的表格与图，按 APA 第 7 版规范呈现多层或 SEM 模型结果、带不确定性的效应量、中介路径和增长轨迹，并为盲审清除学校名称等可识别身份的信息。"
 examples_zh:
   - "把这个多层模型结果整理成教育心理学杂志风格的 APA 表格"
   - "我的增长轨迹图会暴露学校名称，怎么改才能通过教育心理学杂志的匿名评审"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcp contribution framing for this task
   - Help me apply jcp contribution framing to my current project
-name_zh: "消费者心理学杂志贡献凝练"
+name_zh: "《Journal of Consumer Psychology》贡献凝练"
 description_zh: "打磨 Journal of Consumer Psychology 稿件的一句话贡献，让新意读起来是关于消费者心理过程的发现而不是又一个效应；只凝练贡献，不搭建理论或代跑分析。"
 examples_zh:
   - "审稿人说我的发现有趣但增量有限，帮我按 Journal of Consumer Psychology 的要求把贡献重写成过程导向"

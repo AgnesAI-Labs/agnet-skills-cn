@@ -14,7 +14,7 @@ tags:
 examples:
   - Use economic science for this task
   - Help me apply economic science to my current project
-name_zh: "经济科学投稿定位"
+name_zh: "《经济科学》投稿定位"
 description_zh: "判断中文经管稿件是否适合北京大学主办的《经济科学》：适合经济理论、应用微观、宏观和政策评估，要求清晰文献价值或显式识别假设，引言按问题-难点-方法-发现-贡献组织，并避免投错综合经济通道。"
 examples_zh:
   - "我这篇应用微观论文适不适合投北京大学主办的《经济科学》？"

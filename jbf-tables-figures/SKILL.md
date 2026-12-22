@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jbf tables figures for this task
   - Help me apply jbf tables figures to my current project
-name_zh: "银行与金融杂志图表制作"
+name_zh: "《Journal of Banking & Finance》图表制作"
 description_zh: "打磨 Journal of Banking & Finance 论文中的描述性统计表、回归表、事件研究图、机制与异质性展示以及附录稳健性汇总表，并让每个表注自足写明样本、固定效应、聚类层级与单位。"
 examples_zh:
   - "帮我把这篇银行面板论文的回归表改成 JBF 审稿人能直接读懂的三线表"

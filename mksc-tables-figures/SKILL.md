@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mksc tables figures for this task
   - Help me apply mksc tables figures to my current project
-name_zh: "营销科学图表制作"
+name_zh: "《Marketing Science》图表制作"
 description_zh: "按 INFORMS 体例设计 Marketing Science 稿件的图表：结构参数估计表、模型拟合对比表、比较静态图和反事实政策模拟图，把需求与供给、弹性与隐含加成说清楚，让模型机制和结论一目了然。"
 examples_zh:
   - "我的比较静态结果都埋在正文里，帮我画一张能看清价格随参数变化的图"

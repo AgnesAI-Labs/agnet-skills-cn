@@ -15,8 +15,8 @@ tags:
 examples:
   - Use poq review process for this task
   - Help me apply poq review process to my current project
-name_zh: "公共舆论季刊审稿流程"
-description_zh: "解释《公共舆论季刊》（POQ）的评审方式：通过 ScholarOne Manuscripts 双盲评审、通常两到三位调查方法审稿人、对调查误差与 AAPOR 披露的严格标准，以及副编辑在审稿中可要求代码和数据。"
+name_zh: "《Public Opinion Quarterly》审稿流程"
+description_zh: "解释《Public Opinion Quarterly》（POQ）的评审方式：通过 ScholarOne Manuscripts 双盲评审、通常两到三位调查方法审稿人、对调查误差与 AAPOR 披露的严格标准，以及副编辑在审稿中可要求代码和数据。"
 examples_zh:
   - "POQ 审稿通常几位审稿人，会重点查什么？"
   - "POQ 的副编辑在评审阶段要我的代码，这是什么流程？"

@@ -16,8 +16,8 @@ tags:
 examples:
   - Use agsy systems framing and modeling for this task
   - Help me apply agsy systems framing and modeling to my current project
-name_zh: "农业系统框架与建模"
-description_zh: "《农业系统》（Agricultural Systems）论文的核心：界定系统边界、组成、层级与反馈，选择并论证过程模拟、全场、生物经济、多主体或集成评估模型，并把模型描述到可复现、可重新实现的程度。"
+name_zh: "《Agricultural Systems》框架与建模"
+description_zh: "《Agricultural Systems》论文的核心：界定系统边界、组成、层级与反馈，选择并论证过程模拟、全场、生物经济、多主体或集成评估模型，并把模型描述到可复现、可重新实现的程度。"
 examples_zh:
   - "审稿人问我的系统边界和为什么选这个模型，帮我重写方法部分"
   - "帮我把农场层级、反馈和权衡画清并在文中论证建模方法的合理性"

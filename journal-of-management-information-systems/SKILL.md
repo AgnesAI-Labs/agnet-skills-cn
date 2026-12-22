@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of management information systems for this task
   - Help me apply journal of management information systems to my current project
-name_zh: "JMIS 管理信息系统期刊匹配"
+name_zh: "《Journal of Management Information Systems》期刊匹配"
 description_zh: "判断信息系统管理、IT 商业价值与 IS 战略稿件是否适合 Journal of Management Information Systems（AIS Basket 八刊成员），涵盖行为、经济、分析与设计研究，强调理论贡献与管理相关性，并提示写作体例与投稿复核。"
 examples_zh:
   - "这篇 IT 商业价值的实证稿能投 Journal of Management Information Systems 吗？"

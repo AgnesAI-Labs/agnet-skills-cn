@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jme submission for this task
   - Help me apply jme submission to my current project
-name_zh: "货币经济学杂志投稿检查"
+name_zh: "《Journal of Monetary Economics》投稿检查"
 description_zh: "提交 JME 前在 Editorial Manager 完成最后检查：350 美元（博士生 200 美元）预付费、单匿名、40 页且图表合计不超过 10 个、100 词摘要、行号、作者-年份引用、JEL 代码和补充材料存放。"
 examples_zh:
   - "明天在 Editorial Manager 交 JME，帮我核对 40 页上限、摘要字数和投稿费"

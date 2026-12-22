@@ -15,7 +15,7 @@ tags:
 examples:
   - Use msom data analysis for this task
   - Help me apply msom data analysis to my current project
-name_zh: "MSOM 数据分析"
+name_zh: "《Manufacturing & Service Operations Management》数据分析"
 description_zh: "执行并报告 MSOM 稿件的分析：分析类工作证明结构性结论并做有信息量的数值研究，实证类工作完成估计并检验识别与稳健性，同时满足 M&SOM 的数据与代码可复现政策。"
 examples_zh:
   - "帮我把这篇 MSOM 分析论文的数值研究设计得更有说服力，并检查证明放补充材料的页数"

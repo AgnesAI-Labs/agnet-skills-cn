@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arecon literature synthesis for this task
   - Help me apply arecon literature synthesis to my current project
-name_zh: "经济学年度评论文献综述"
-description_zh: "为《经济学年度评论》综述系统地搜集、阅读和综合经济学文献：从种子文献开始前后向滚雪球、保持覆盖纪律并避免遗漏相邻领域读者期待的重要工作，同时记录综合笔记；不负责搭分析框架或评估证据可信度。"
+name_zh: "《Annual Review of Economics》文献综述"
+description_zh: "为《Annual Review of Economics》综述系统地搜集、阅读和综合经济学文献：从种子文献开始前后向滚雪球、保持覆盖纪律并避免遗漏相邻领域读者期待的重要工作，同时记录综合笔记；不负责搭分析框架或评估证据可信度。"
 examples_zh:
   - "经济学年度评论综述怕漏掉文献，帮我设计一套前后向滚雪球加饱和的检索流程"
   - "帮我系统梳理这个经济学子领域的文献，标出可能被审稿人问为什么没引的工作"

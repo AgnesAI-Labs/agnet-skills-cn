@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jae rebuttal for this task
   - Help me apply jae rebuttal to my current project
-name_zh: "《会计与经济学杂志》审稿回复"
-description_zh: "在《会计与经济学杂志》（JAE）修改再投阶段规划修订并撰写逐条回复，优先处理编辑最关心的识别与贡献问题，用新增检验回应经济学背景审稿人，同时提醒再审不需再交投稿费。"
+name_zh: "《Journal of Accounting and Economics》审稿回复"
+description_zh: "在《Journal of Accounting and Economics》（JAE）修改再投阶段规划修订并撰写逐条回复，优先处理编辑最关心的识别与贡献问题，用新增检验回应经济学背景审稿人，同时提醒再审不需再交投稿费。"
 examples_zh:
   - "收到 JAE 的 revise and resubmit，帮我按编辑和审稿人的意见排修订优先级"
   - "帮我起草 JAE 逐条审稿回复，重点补识别和机制检验，并说明再审免投稿费"

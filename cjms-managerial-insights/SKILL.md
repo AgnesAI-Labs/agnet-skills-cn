@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjms managerial insights for this task
   - Help me apply cjms managerial insights to my current project
-name_zh: "中国管理科学管理启示"
+name_zh: "《中国管理科学》管理启示"
 description_zh: "把《中国管理科学》的模型和实验结论转成管理启示与对策建议，用条件—决策—效果三段式写出可执行规则，按企业、平台链主、监管方分对象拆分，政策建议只给参数校准型并诚实地说明适用边界。"
 examples_zh:
   - "模型算完后不知怎么写管理启示，帮我按条件—决策—效果格式提炼对策建议"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use aos tables figures for this task
   - Help me apply aos tables figures to my current project
-name_zh: "会计组织与社会图表制作"
-description_zh: "为《会计、组织与社会》稿件制作承载论证的图表：定性田野研究的数据清单表与证据表、实验的单元均值与过程检验表，以及具有理论分量的图示，并按 Elsevier 格式要求排好。"
+name_zh: "《Accounting, Organizations and Society》图表制作"
+description_zh: "为《Accounting, Organizations and Society》稿件制作承载论证的图表：定性田野研究的数据清单表与证据表、实验的单元均值与过程检验表，以及具有理论分量的图示，并按 Elsevier 格式要求排好。"
 examples_zh:
   - "我的 AOS 田野论文有很多访谈引文，帮我设计一张能回应数据量够不够质疑的数据清单表"
   - "AOS 行为实验的结果表怎么排单元均值和对比检验才清楚？"

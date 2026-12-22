@@ -14,7 +14,7 @@ tags:
 examples:
   - Use commres theory building for this task
   - Help me apply commres theory building to my current project
-name_zh: "传播研究理论构建"
+name_zh: "《Communication Research》理论构建"
 description_zh: "帮 Communication Research 稿件构建理论论证和假设：明确构念、陈述传播过程和机制、写出编号假设并带中介或调节，把结果挂到可检验的传播机制上，而不是只报告主效应。"
 examples_zh:
   - "我的数据结果不错但审稿人说没有理论，帮我构建传播学机制和编号假设"

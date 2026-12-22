@@ -14,8 +14,8 @@ tags:
 examples:
   - Use psychrev submission for this task
   - Help me apply psychrev submission to my current project
-name_zh: "心理学评论投稿检查"
-description_zh: "在 Editorial Manager 提交《心理学评论》（Psychological Review）前做最终预检：核对门户、APA 格式与篇幅、摘要、匿名掩码、参考文献、伦理声明，以及计算模型作者是否共享自己的模型代码。理论刊没有实证数据存档或复现包环节，本技能只查提交材料。"
+name_zh: "《Psychological Review》投稿检查"
+description_zh: "在 Editorial Manager 提交《Psychological Review》前做最终预检：核对门户、APA 格式与篇幅、摘要、匿名掩码、参考文献、伦理声明，以及计算模型作者是否共享自己的模型代码。理论刊没有实证数据存档或复现包环节，本技能只查提交材料。"
 examples_zh:
   - "下周要往 Editorial Manager 提交 Psychological Review 稿件，帮我过一遍投稿前检查"
   - "我的模型论文用了自编代码，帮我确认《心理学评论》要求共享哪些模型代码和格式"

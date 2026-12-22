@@ -15,7 +15,7 @@ tags:
 examples:
   - Use pmla argument development for this task
   - Help me apply pmla argument development to my current project
-name_zh: "PMLA 论证构建"
+name_zh: "《PMLA》论证构建"
 description_zh: "把 PMLA 论文的解读发展成文学与语言研究的重要贡献：提炼清晰且有后果的论文命题，把含义充分展开，避免只描述文本而没有立场，让文章成为领域可用得上的论证。"
 examples_zh:
   - "我的 PMLA 论文细读很丰富但说不清楚所以然，帮我构建论证和命题"

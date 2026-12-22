@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jmf submission for this task
   - Help me apply jmf submission to my current project
-name_zh: "婚姻与家庭杂志投稿检查"
-description_zh: "逐项核对《婚姻与家庭杂志》（JMF）投稿前的最后事项：选正文还是简报（brief report）、双盲匿名是否彻底、页数上限、结构化摘要、修改版 APA 格式、无偏见用语、数据可用性声明，以及自 2025 年起使用的 Wiley Research Exchange 投稿系统。"
+name_zh: "《Journal of Marriage and Family》投稿检查"
+description_zh: "逐项核对《Journal of Marriage and Family》（JMF）投稿前的最后事项：选正文还是简报（brief report）、双盲匿名是否彻底、页数上限、结构化摘要、修改版 APA 格式、无偏见用语、数据可用性声明，以及自 2025 年起使用的 Wiley Research Exchange 投稿系统。"
 examples_zh:
   - "明天要投 JMF，帮我做一次双盲匿名和结构化摘要的最后检查"
   - "Wiley Research Exchange 投稿要准备哪些文件，匿名标题页和致谢怎么处理？"

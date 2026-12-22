@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ppsych literature synthesis for this task
   - Help me apply ppsych literature synthesis to my current project
-name_zh: "心理科学展望文献综合"
-description_zh: "在心理学各子领域之间系统搜集与综合文献，为《心理科学展望》（PoPS）的整合性综述、理论陈述或元科学文章建立证据库；强调跨领域阅读纪律，元科学选题还要系统梳理该领域实践的研究证据。它负责搭建语料，不设定分析主线，也不审计立场平衡。"
+name_zh: "《Perspectives on Psychological Science》文献综合"
+description_zh: "在心理学各子领域之间系统搜集与综合文献，为《Perspectives on Psychological Science》（PoPS）的整合性综述、理论陈述或元科学文章建立证据库；强调跨领域阅读纪律，元科学选题还要系统梳理该领域实践的研究证据。它负责搭建语料，不设定分析主线，也不审计立场平衡。"
 examples_zh:
   - "我要写一篇 PoPS 的整合综述，帮我把社会心理学和认知神经科学里关于自我控制的文献系统梳理出来"
   - "做元科学选题时，怎么系统搜集心理学可重复性实践的文献证据"

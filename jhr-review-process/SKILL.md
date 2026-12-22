@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhr review process for this task
   - Help me apply jhr review process to my current project
-name_zh: "JHR 人力资源杂志审稿流程"
-description_zh: "解释《人力资源杂志》（JHR）的编辑流程：单匿名评审、不经外审的快速直接拒稿、对前人估计的对照要求，以及可选的旧审稿报告转用捷径，帮助预期审稿节奏。"
+name_zh: "《Journal of Human Resources》审稿流程"
+description_zh: "解释《Journal of Human Resources》（JHR）的编辑流程：单匿名评审、不经外审的快速直接拒稿、对前人估计的对照要求，以及可选的旧审稿报告转用捷径，帮助预期审稿节奏。"
 examples_zh:
   - "投 JHR 前想了解它的直接拒稿和单盲评审规则，帮我梳理一下"
   - "上一篇期刊的审稿报告能直接附给 JHR 加快审稿吗？"

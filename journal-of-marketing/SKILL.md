@@ -14,7 +14,7 @@ tags:
 examples:
   - Use journal of marketing for this task
   - Help me apply journal of marketing to my current project
-name_zh: "JM 营销学杂志期刊匹配"
+name_zh: "《Journal of Marketing》期刊匹配"
 description_zh: "判断营销稿件是否够得上 Journal of Marketing 旗舰刊的广度与影响：该刊看重理论推进和对营销思想与实践的明确管理意义，强调研究不能只停留在方法细分领域，并梳理定位、框定思路及投稿前检查。"
 examples_zh:
   - "这篇营销战略稿适合投 Journal of Marketing 吗？"

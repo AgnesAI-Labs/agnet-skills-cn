@@ -15,8 +15,8 @@ tags:
 examples:
   - Use revacc contribution framing for this task
   - Help me apply revacc contribution framing to my current project
-name_zh: "RAST 会计研究评论贡献凝练"
-description_zh: "帮《会计研究评论》（RAST）稿件说清对会计学的意义：把估计结果或命题凝练成一句明确可辩护的贡献，说明涉及的信息披露、准则制定、投资者、审计师或理论含义。只打磨贡献主张，文献定位和文字润色另有专门技能。"
+name_zh: "《Review of Accounting Studies》贡献凝练"
+description_zh: "帮《Review of Accounting Studies》（RAST）稿件说清对会计学的意义：把估计结果或命题凝练成一句明确可辩护的贡献，说明涉及的信息披露、准则制定、投资者、审计师或理论含义。只打磨贡献主张，文献定位和文字润色另有专门技能。"
 examples_zh:
   - "审稿人问我的 RAST 论文对会计学到底有什么启示，帮我重写贡献句"
   - "我的分析模型证了命题但说不出会计含义，帮我提炼成一句话贡献"

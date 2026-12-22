@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ors tables figures for this task
   - Help me apply ors tables figures to my current project
-name_zh: "运筹学图表制作"
-description_zh: "为《运筹学》（Operations Research）稿件排布定理/假设编号、与前人工作的对比表、计算结果表和收敛或规模扩展图，遵循 INFORMS 版式，让读者不必翻正文就能读懂结果。"
+name_zh: "《Operations Research》图表制作"
+description_zh: "为《Operations Research》稿件排布定理/假设编号、与前人工作的对比表、计算结果表和收敛或规模扩展图，遵循 INFORMS 版式，让读者不必翻正文就能读懂结果。"
 examples_zh:
   - "帮我把 Operations Research 稿件里的定理、假设和计算表整理成规范的展示"
   - "给我做一张方法对比表，并把收敛性实验的结果图表按 INFORMS 风格排好"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use soctheory review process for this task
   - Help me apply soctheory review process to my current project
-name_zh: "社会学理论审稿流程"
-description_zh: "解读《社会学理论》的双匿名审稿流程和决定信：说明该刊如何以概念新颖性和逻辑严密性评判，各类决定意味着什么、如何判断是否值得做修改再投，并据此对审稿意见分诊。"
+name_zh: "《Sociological Theory》审稿流程"
+description_zh: "解读《Sociological Theory》的双匿名审稿流程和决定信：说明该刊如何以概念新颖性和逻辑严密性评判，各类决定意味着什么、如何判断是否值得做修改再投，并据此对审稿意见分诊。"
 examples_zh:
   - "怎么看懂 ST 的决定信，编辑给的是大修还是拒稿"
   - "帮我按 ST 审稿流程判断这篇稿子的意见哪些必须回应"

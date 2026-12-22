@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jams rebuttal for this task
   - Help me apply jams rebuttal to my current project
-name_zh: "《营销科学学会会刊》审稿回复"
-description_zh: "为《营销科学学会会刊》（JAMS）修改再投阶段规划修订并撰写逐条回复信，优先处理编辑最关切的意见，同时强化理论和管理贡献，并遵守双盲匿名规则。"
+name_zh: "《Journal of the Academy of Marketing Science》审稿回复"
+description_zh: "为《Journal of the Academy of Marketing Science》（JAMS）修改再投阶段规划修订并撰写逐条回复信，优先处理编辑最关切的意见，同时强化理论和管理贡献，并遵守双盲匿名规则。"
 examples_zh:
   - "收到 JAMS 大修，帮我先排修订优先级，再起草逐条回复信"
   - "审稿人质疑我的 JAMS 论文管理相关性和构念效度，帮我把修改和回复写扎实"

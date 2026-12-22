@@ -14,7 +14,7 @@ tags:
 examples:
   - Use human relations for this task
   - Help me apply human relations to my current project
-name_zh: "Human Relations 期刊匹配"
+name_zh: "《Human Relations》期刊匹配"
 description_zh: "判断跨学科的工作、就业与组织社会科学稿件是否适合 SAGE 与塔维斯托克研究所的 Human Relations：该刊融合组织行为、社会学、心理学、劳动关系与批判管理研究，重视理论贡献与对人与社会维度的关怀，并给出框架建议和桌拒提示。"
 examples_zh:
   - "我这篇关于平台劳动者身份认同的定性研究适不适合投 Human Relations？"

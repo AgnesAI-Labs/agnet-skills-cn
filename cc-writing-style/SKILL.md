@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cc writing style for this task
   - Help me apply cc writing style to my current project
-name_zh: "《癌细胞》写作风格"
+name_zh: "《Cancer Cell》写作风格"
 description_zh: "打磨 Cancer Cell 稿件的语言与叙事：写好 Summary、Introduction、Results、Discussion，校准机制结论与转化意义的表述强度，并遵守 Cell Press 的命名与行文体例；只改语言与框架，不设计实验或作图。"
 examples_zh:
   - "帮我把 Cancer Cell 的 Results 从实验流水账改成机制叙事"

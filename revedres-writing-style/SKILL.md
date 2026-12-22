@@ -14,8 +14,8 @@ tags:
 examples:
   - Use revedres writing style for this task
   - Help me apply revedres writing style to my current project
-name_zh: "RER 教育研究评论写作风格"
-description_zh: "按《教育研究评论》（RER）的整合性写作语气和 APA 7 规范打磨正文、150 词摘要与引言，让综述面向广泛教育读者综合评述而非逐篇概括。"
+name_zh: "《Review of Educational Research》写作风格"
+description_zh: "按《Review of Educational Research》（RER）的整合性写作语气和 APA 7 规范打磨正文、150 词摘要与引言，让综述面向广泛教育读者综合评述而非逐篇概括。"
 examples_zh:
   - "帮我按 RER 的风格重写摘要和引言，现在读起来像原始研究"
   - "这篇 RER 草稿还在逐篇总结，帮我改成跨研究综合的写法"

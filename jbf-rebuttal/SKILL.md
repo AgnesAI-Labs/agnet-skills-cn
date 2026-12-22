@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jbf rebuttal for this task
   - Help me apply jbf rebuttal to my current project
-name_zh: "《银行与金融杂志》审稿回复"
-description_zh: "回应《银行与金融杂志》（JBF）修改再投决定，对审稿意见分类取舍，强化识别、补充稳健性、保留必要的匿名性，并起草立场坚定、以证据为中心的逐条回复信。"
+name_zh: "《Journal of Banking & Finance》审稿回复"
+description_zh: "回应《Journal of Banking & Finance》（JBF）修改再投决定，对审稿意见分类取舍，强化识别、补充稳健性、保留必要的匿名性，并起草立场坚定、以证据为中心的逐条回复信。"
 examples_zh:
   - "收到 JBF 修改决定，帮我先对审稿意见分类，再写逐条回复信"
   - "审稿人要更多识别和稳健性证据，帮我起草 JBF 回复并列出需要补的检验"

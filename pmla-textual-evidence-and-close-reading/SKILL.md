@@ -17,7 +17,7 @@ tags:
 examples:
   - Use pmla textual evidence and close reading for this task
   - Help me apply pmla textual evidence and close reading to my current project
-name_zh: "PMLA 文本证据与细读"
+name_zh: "《PMLA》文本证据与细读"
 description_zh: "为 PMLA 论文组织文本证据与细读：在文学研究中文本就是数据，论点要通过对语言、形式和语境的细致阅读、准确引用可靠版本并以 MLA 格式标注来证明，不编造段落。"
 examples_zh:
   - "帮我检查 PMLA 论文的细读是否够紧密、引文是否准确并标了版本"

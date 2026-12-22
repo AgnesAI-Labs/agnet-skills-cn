@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jimf rebuttal for this task
   - Help me apply jimf rebuttal to my current project
-name_zh: "国际货币与金融杂志审稿回复"
+name_zh: "《Journal of International Money and Finance》审稿回复"
 description_zh: "应对 JIMF 的 R&R 或 reject-and-resubmit 决定信：解读编辑信的优先级，协调意见相左的审稿人，把混合审稿报告转成优先级明确的逐条回复计划。"
 examples_zh:
   - "JIMF 给了 R&R，两个审稿人一个要更多识别、一个要政策含义，帮我协调回复"

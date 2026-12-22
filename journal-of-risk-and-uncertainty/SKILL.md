@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of risk and uncertainty for this task
   - Help me apply journal of risk and uncertainty to my current project
-name_zh: "JRU 风险与不确定期刊匹配"
+name_zh: "《Journal of Risk and Uncertainty》期刊匹配"
 description_zh: "评估风险与不确定性决策研究是否契合 Journal of Risk and Uncertainty，内容横跨期望效用及其替代、模糊性、行为决策理论和生命健康风险评估，看重对风险选择建模或测量的推进，并给出投稿定位与检查建议。"
 examples_zh:
   - "这篇模糊性与风险偏好的实验稿适合投 Journal of Risk and Uncertainty 吗？"

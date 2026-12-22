@@ -14,7 +14,7 @@ tags:
 examples:
   - Use car methods for this task
   - Help me apply car methods to my current project
-name_zh: "当代会计研究研究设计"
+name_zh: "《Contemporary Accounting Research》研究设计"
 description_zh: "当研究设计与识别成为 Contemporary Accounting Research 稿件瓶颈时，帮助选择并论证档案、实验、分析、田野或调查研究，并为涉及人类受试者的研究准备 CAR 强制要求的伦理审批核验。"
 examples_zh:
   - "我这篇 CAR 档案论文的识别策略站不住，帮我补强设计"

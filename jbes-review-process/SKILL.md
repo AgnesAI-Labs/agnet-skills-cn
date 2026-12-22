@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jbes review process for this task
   - Help me apply jbes review process to my current project
-name_zh: "《商业与经济统计杂志》审稿流程"
-description_zh: "帮助作者规划《商业与经济统计杂志》（JBES）审稿流程：多位副主编轮值模式、方法审稿人重点审查什么，以及讨论论文传统。"
+name_zh: "《Journal of Business & Economic Statistics》审稿流程"
+description_zh: "帮助作者规划《Journal of Business & Economic Statistics》（JBES）审稿流程：多位副主编轮值模式、方法审稿人重点审查什么，以及讨论论文传统。"
 examples_zh:
   - "投 JBES 之前，帮我了解多位副主编的审稿结构和方法审稿人最看重什么"
   - "我的 JBES 论文有没有可能走讨论论文渠道，帮我判断"

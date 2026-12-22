@@ -14,8 +14,8 @@ tags:
 examples:
   - Use psychbull workflow for this task
   - Help me apply psychbull workflow to my current project
-name_zh: "心理学公报项目流程"
-description_zh: "《心理学公报》（Psychological Bulletin）稿件的入口路由器：根据你处于研究综合生命周期的哪个阶段，以及适合的综合类型（元分析、系统综述、元综述或质性综述），分配到相应的 psychbull 子技能。该刊只发综合类文章，路由本身不起草内容。"
+name_zh: "《Psychological Bulletin》项目流程"
+description_zh: "《Psychological Bulletin》稿件的入口路由器：根据你处于研究综合生命周期的哪个阶段，以及适合的综合类型（元分析、系统综述、元综述或质性综述），分配到相应的 psychbull 子技能。该刊只发综合类文章，路由本身不起草内容。"
 examples_zh:
   - "刚开始做一篇 Psychological Bulletin 的元分析，不知道该从哪一步开始"
   - "我的《心理学公报》综述写到一半卡住了，帮我判断下一步该用哪个技能"

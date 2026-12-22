@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpam topic selection for this task
   - Help me apply jpam topic selection to my current project
-name_zh: "JPAM 选题定位"
+name_zh: "《Journal of Policy Analysis and Management》选题定位"
 description_zh: "判断一个研究想法是否适合 JPAM：选题既要可用可信设计作因果回答，又要有 APPAM 读者认可的政策决策相关性，帮助检验契合度并打磨问题。"
 examples_zh:
   - "这个用双重差分评估医保改革的题目适合投 JPAM 吗？"

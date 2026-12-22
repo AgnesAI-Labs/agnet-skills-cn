@@ -14,8 +14,8 @@ tags:
 examples:
   - Use nejm abstract for this task
   - Help me apply nejm abstract to my current project
-name_zh: "新英格兰医学杂志结构化摘要"
-description_zh: "《新英格兰医学杂志》（NEJM）的四段式结构化摘要：背景、方法、结果、结论，不超过 250 词，附试验注册号和资助来源，结果段以主要结局的效应量和 95% 置信区间开篇。"
+name_zh: "《The New England Journal of Medicine》结构化摘要"
+description_zh: "《The New England Journal of Medicine》（NEJM）的四段式结构化摘要：背景、方法、结果、结论，不超过 250 词，附试验注册号和资助来源，结果段以主要结局的效应量和 95% 置信区间开篇。"
 examples_zh:
   - "帮我把这篇 NEJM 投稿摘要改成不超过 250 词的四段式结构"
   - "NEJM 摘要的结果部分只报了 P 值，帮我改成主要结局效应量加 95% 置信区间"

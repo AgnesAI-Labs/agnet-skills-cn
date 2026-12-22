@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asq contribution framing for this task
   - Help me apply asq contribution framing to my current project
-name_zh: "行政科学季刊贡献凝练"
+name_zh: "《Administrative Science Quarterly》贡献凝练"
 description_zh: "在结果已定后帮助 Administrative Science Quarterly 稿件凝练理论贡献与“所以呢”的论证，围绕意外发现和机制说明研究如何改变组织理论的问题设定，不负责发展理论或跑分析。"
 examples_zh:
   - "我的 ASQ 稿子结果有了，但说不清理论贡献，帮我凝练贡献陈述"

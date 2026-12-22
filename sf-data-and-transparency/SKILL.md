@@ -15,8 +15,8 @@ tags:
 examples:
   - Use sf data and transparency for this task
   - Help me apply sf data and transparency to my current project
-name_zh: "《社会力量》数据与透明度"
-description_zh: "为《社会力量》稿件准备数据、代码与透明度材料，处理每篇论文必需的数据可得性声明、公开仓库存储，以及定量、定性和受限数据的合规路径。"
+name_zh: "《Social Forces》数据与透明度"
+description_zh: "为《Social Forces》稿件准备数据、代码与透明度材料，处理每篇论文必需的数据可得性声明、公开仓库存储，以及定量、定性和受限数据的合规路径。"
 examples_zh:
   - "准备投 Social Forces，数据可得性声明和公开仓库该怎么写？"
   - "这是受限数据研究，帮我按《社会力量》的要求整理透明度材料"

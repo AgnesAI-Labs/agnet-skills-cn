@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas fit for this task
   - Help me apply pnas fit to my current project
-name_zh: "PNAS 期刊匹配"
+name_zh: "《Proceedings of the National Academy of Sciences》期刊匹配"
 description_zh: "在动笔前判断研究结果能否达到 PNAS 的门槛：高质量且对广泛科学读者有重要意义，并帮助在 PNAS、Science/Nature 与专业领域期刊之间做出务实的投稿选择。"
 examples_zh:
   - "我的研究够不够投 PNAS，帮我做一次期刊匹配评估"

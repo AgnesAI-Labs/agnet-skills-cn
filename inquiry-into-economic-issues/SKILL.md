@@ -15,7 +15,7 @@ tags:
 examples:
   - Use inquiry into economic issues for this task
   - Help me apply inquiry into economic issues to my current project
-name_zh: "经济问题探索投稿定位"
+name_zh: "《经济问题探索》投稿定位"
 description_zh: "为《经济问题探索》投稿做选刊与改稿判断：该刊由云南省宏观经济研究院主办、非高校学报，偏好西南开放、边疆经济、产业升级与绿色发展的政策导向研究，并提示摘要四要素、顺序编码制和拒稿风险。"
 examples_zh:
   - "我研究西南边境贸易和区域协同的稿子适合投《经济问题探索》吗？"

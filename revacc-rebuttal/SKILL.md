@@ -14,8 +14,8 @@ tags:
 examples:
   - Use revacc rebuttal for this task
   - Help me apply revacc rebuttal to my current project
-name_zh: "RAST 会计研究评论审稿回复"
-description_zh: "《会计研究评论》（RAST）发出 R&R 后规划修改并撰写逐条回复：先实质性解决编辑最关心的一阶问题——识别、渠道、测量或模型，再动笔写回信，因为该刊可能不会给第三轮机会。只负责策略和回信，新的分析另交 revacc-data-analysis。"
+name_zh: "《Review of Accounting Studies》审稿回复"
+description_zh: "《Review of Accounting Studies》（RAST）发出 R&R 后规划修改并撰写逐条回复：先实质性解决编辑最关心的一阶问题——识别、渠道、测量或模型，再动笔写回信，因为该刊可能不会给第三轮机会。只负责策略和回信，新的分析另交 revacc-data-analysis。"
 examples_zh:
   - "RAST 给了 R&R，帮我先解决编辑关心的识别和渠道问题，再写逐条回复"
   - "审稿人质疑我的测量和渠道，帮我规划修改顺序并起草回信"

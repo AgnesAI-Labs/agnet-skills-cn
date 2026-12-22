@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aej applied economics for this task
   - Help me apply aej applied economics to my current project
-name_zh: "AEJ 应用经济学期刊匹配"
+name_zh: "《American Economic Journal: Applied Economics》期刊匹配"
 description_zh: "判断应用微观实证稿件是否适合 American Economic Journal: Applied Economics：侧重劳动、发展、健康、教育等领域中识别干净、经济量级有意义的实证研究，定位低于 AER 但要求一流的识别与执行。"
 examples_zh:
   - "我这项劳动经济学实证研究适合投 AEJ Applied 还是 AER？"

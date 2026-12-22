@@ -15,7 +15,7 @@ tags:
 examples:
   - Use communications earth and environment for this task
   - Help me apply communications earth and environment to my current project
-name_zh: "地球与环境通讯期刊匹配"
+name_zh: "《Communications Earth & Environment》期刊匹配"
 description_zh: "判断地球、环境或行星科学稿件是否适合投 Communications Earth & Environment，并帮助按该刊「扎实、完整、面向广泛读者」的推进标准重新框定，涵盖 Nature Portfolio 的报告与数据规范、写作风格和桌拒情形。"
 examples_zh:
   - "这篇气候模型论文适不适合投 Communications Earth & Environment？帮我评估匹配度"

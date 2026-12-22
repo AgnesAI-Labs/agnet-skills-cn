@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jep topic selection for this task
   - Help me apply jep topic selection to my current project
-name_zh: "经济展望杂志选题定位"
-description_zh: "从广泛兴趣、时效性、可综合、非专家可读四个维度判断选题是否适合《经济展望杂志》，而不是把单一新结果硬塞进这本面向全体 AEA 会员的普及性期刊。"
+name_zh: "《Journal of Economic Perspectives》选题定位"
+description_zh: "从广泛兴趣、时效性、可综合、非专家可读四个维度判断选题是否适合《Journal of Economic Perspectives》，而不是把单一新结果硬塞进这本面向全体 AEA 会员的普及性期刊。"
 examples_zh:
   - "我的选题只有本子领域的人关心，够不够格投 JEP"
   - "这个选题能不能撑起一组 JEP 专题文章，帮我评估"

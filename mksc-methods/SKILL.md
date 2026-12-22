@@ -14,7 +14,7 @@ tags:
 examples:
   - Use mksc methods for this task
   - Help me apply mksc methods to my current project
-name_zh: "营销科学方法设计"
+name_zh: "《Marketing Science》方法设计"
 description_zh: "在营销学研究路径卡壳时，帮助在结构计量、分析建模和以模型为约束的因果/机器学习方法之间做选择，并厘清模型可估计化所需的参数、矩条件和归一化，把识别问题说具体。"
 examples_zh:
   - "我想量化需求并做政策模拟，Marketing Science 应该走结构模型还是约简式因果设计？"

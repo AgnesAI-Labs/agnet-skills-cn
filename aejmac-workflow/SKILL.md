@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aejmac workflow for this task
   - Help me apply aejmac workflow to my current project
-name_zh: "AEJ 宏观经济学投稿流程"
+name_zh: "《American Economic Journal: Macroeconomics》投稿流程"
 description_zh: "AEJ: Macro 全流程的路由器：按当前阶段（选题、识别、模型、稳健性、图表、写作、投稿、审稿回复、复现包）指出该调用哪个 aejmac-* 子技能，本身不替代专用技能。"
 examples_zh:
   - "我的 AEJ Macro 稿子该从哪个技能开始用起？"

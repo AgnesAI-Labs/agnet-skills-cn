@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jhr literature positioning for this task
   - Help me apply jhr literature positioning to my current project
-name_zh: "JHR 人力资源杂志文献定位"
-description_zh: "将《人力资源杂志》（JHR）稿件定位到应用微观、劳动、教育、健康、发展、歧视、退休和政策文献中，并明确与前人已发表估计的对照，这是该刊审稿时特别看重的一点。"
+name_zh: "《Journal of Human Resources》文献定位"
+description_zh: "将《Journal of Human Resources》（JHR）稿件定位到应用微观、劳动、教育、健康、发展、歧视、退休和政策文献中，并明确与前人已发表估计的对照，这是该刊审稿时特别看重的一点。"
 examples_zh:
   - "我的结果和前人已发表估计不一致，怎么在引言里做交代和对照？"
   - "帮我把综述式的引言改成对照人力资本文献并突出贡献的定位"

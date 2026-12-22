@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama neurology for this task
   - Help me apply jama neurology to my current project
-name_zh: "JAMA 神经病学期刊匹配"
+name_zh: "《JAMA Neurology》期刊匹配"
 description_zh: "评估神经病学临床研究是否适合投向 JAMA Neurology，涵盖栏目定位、神经试验与观察性证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我的帕金森病队列研究投 JAMA Neurology 合适吗，帮我按期刊定位评估"

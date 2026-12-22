@@ -17,7 +17,7 @@ tags:
 examples:
   - Use journal of central university of finance and economics for this task
   - Help me apply journal of central university of finance and economics to my current project
-name_zh: "中央财经大学学报期刊匹配"
+name_zh: "《中央财经大学学报》期刊匹配"
 description_zh: "《中央财经大学学报》（教育部主管、中央财经大学主办的综合性理论刊物）较对口财政税收、金融监管与资本市场、会计审计、宏观经济与收入分配等议题；该技能帮助判断中文经济管理稿件是否契合本刊，并提醒与上海财经大学旗下刊物区分、全文一般 1 万字左右。"
 examples_zh:
   - "这篇财政收入分配论文适合投《中央财经大学学报》吗？帮我评估选题和篇幅"

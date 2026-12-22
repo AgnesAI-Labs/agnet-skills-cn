@@ -14,8 +14,8 @@ tags:
 examples:
   - Use ors workflow for this task
   - Help me apply ors workflow to my current project
-name_zh: "运筹学项目流程"
-description_zh: "《运筹学》（Operations Research）稿件流程路由：根据作者在建模、证明、计算、投稿到修订的生命周期中所处的位置，指出下一步应调用哪个 ors-* 技能，并给出合理的操作顺序。"
+name_zh: "《Operations Research》项目流程"
+description_zh: "《Operations Research》稿件流程路由：根据作者在建模、证明、计算、投稿到修订的生命周期中所处的位置，指出下一步应调用哪个 ors-* 技能，并给出合理的操作顺序。"
 examples_zh:
   - "我刚开始写 Operations Research 论文，帮我排一下从模型到投稿的步骤顺序"
   - "优化模型已经建好了，下一步该证明结果还是先跑计算实验"

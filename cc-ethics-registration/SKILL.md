@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cc ethics registration for this task
   - Help me apply cc ethics registration to my current project
-name_zh: "《癌细胞》伦理与注册"
+name_zh: "《Cancer Cell》伦理与注册"
 description_zh: "为 Cancer Cell 稿件准备伦理审批与数据可用性声明，涵盖 IACUC 动物批准、人体样本 IRB 与知情同意、生物安全以及数据和代码存档声明，不负责实验设计或方法细节。"
 examples_zh:
   - "我的 Cancer Cell 研究用了动物和人体样本，伦理声明该怎么写？"

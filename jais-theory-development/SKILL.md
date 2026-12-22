@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jais theory development for this task
   - Help me apply jais theory development to my current project
-name_zh: "JAIS 理论构建"
-description_zh: "为《信息系统协会会刊》（JAIS）稿件搭建理论引擎：理论栏目的原创理论、行为或经济机制、设计理论，或针对新兴数字现象的前理论框架，并按栏目与传统调整理论形态；不负责数据分析或贡献表述。"
+name_zh: "《Journal of the Association for Information Systems》理论构建"
+description_zh: "为《Journal of the Association for Information Systems》（JAIS）稿件搭建理论引擎：理论栏目的原创理论、行为或经济机制、设计理论，或针对新兴数字现象的前理论框架，并按栏目与传统调整理论形态；不负责数据分析或贡献表述。"
 examples_zh:
   - "我要投 JAIS 理论栏目，帮我从数字平台现象里提炼一个新构念和理论框架"
   - "我的 JAIS 设计科学论文说不出体现什么可推广的设计知识，帮我补设计理论"

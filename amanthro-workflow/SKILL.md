@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amanthro workflow for this task
   - Help me apply amanthro workflow to my current project
-name_zh: "美国人类学家投稿流程"
+name_zh: "《American Anthropologist》投稿流程"
 description_zh: "AA 稿件的总入口路由，按论文阶段、子领域（社会文化、考古、生物、语言）和栏目类型（研究论文、专题论坛、世界/公共/多模态人类学、书评文章）指向合适的子技能。"
 examples_zh:
   - "我刚写完一篇生物人类学论文准备投 AA，该从哪个技能开始"

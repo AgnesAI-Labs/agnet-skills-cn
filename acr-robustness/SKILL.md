@@ -14,7 +14,7 @@ tags:
 examples:
   - Use acr robustness for this task
   - Help me apply acr robustness to my current project
-name_zh: "会计研究稳健性检验"
+name_zh: "《会计研究》稳健性检验"
 description_zh: "为《会计研究》稿件搭建稳健性与敏感性检验：替换会计度量、加入治理与制度控制变量、做安慰剂与伪检验、补充内生性后续设定，并针对应计口径、行业分类、缩尾和样本剔除等会计特有细节展开验证。"
 examples_zh:
   - "主结果只用了可操纵性应计一种度量，帮我设计一套替换度量的稳健性检验"

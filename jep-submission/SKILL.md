@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jep submission for this task
   - Help me apply jep submission to my current project
-name_zh: "经济展望杂志投稿检查"
-description_zh: "通过邮件提交《经济展望杂志》提案或稿件前的终检：可读性门槛、AEA 前置信息与披露声明、JEL 代码、开放获取状态，以及确认全文读起来像综述而非研究论文或 JEL 文章。"
+name_zh: "《Journal of Economic Perspectives》投稿检查"
+description_zh: "通过邮件提交《Journal of Economic Perspectives》提案或稿件前的终检：可读性门槛、AEA 前置信息与披露声明、JEL 代码、开放获取状态，以及确认全文读起来像综述而非研究论文或 JEL 文章。"
 examples_zh:
   - "明天要把 JEP 提案发给编辑，帮我检查格式、声明和可读性要求"
   - "帮我核对稿件是否符合 JEP 邮件投稿和 AEA 披露的要求"

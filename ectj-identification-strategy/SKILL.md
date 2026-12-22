@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ectj identification strategy for this task
   - Help me apply ectj identification strategy to my current project
-name_zh: "计量经济学杂志（EctJ）识别策略"
+name_zh: "《The Econometrics Journal》识别策略"
 description_zh: "压力测试 The Econometrics Journal 稿件的识别、假设、渐近性质、正则条件和证明：按 RES 印刷附录规定安置证明，并给每条渐近结论配上审稿人可核查的有限样本证据。"
 examples_zh:
   - "审稿人质疑我的正则条件藏得太深，帮我按 EctJ 的标准逐条标注每条假设的作用"

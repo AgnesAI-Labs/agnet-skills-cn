@@ -14,7 +14,7 @@ tags:
 examples:
   - Use additive manufacturing for this task
   - Help me apply additive manufacturing to my current project
-name_zh: "增材制造期刊匹配"
+name_zh: "《Additive Manufacturing》期刊匹配"
 description_zh: "判断增材制造科学稿件是否适合 Additive Manufacturing 期刊：关注新工艺与工艺物理、工艺—组织—性能关系、AM 专用材料、面向增材的设计、原位监测与认证，并区分于冶金或精密加工类期刊。"
 examples_zh:
   - "我这篇打印参数优化的稿子适合 Additive Manufacturing 还是冶金期刊？"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jeea rebuttal for this task
   - Help me apply jeea rebuttal to my current project
-name_zh: "欧洲经济学会杂志审稿回复"
-description_zh: "收到《欧洲经济学会杂志》（JEEA）的修改重投或决定信后，把主编信和各审稿人的意见整理成修改计划并起草逐条回复；该刊为单盲、由共同主编主导，需同时照顾广泛读者关切。"
+name_zh: "《Journal of the European Economic Association》审稿回复"
+description_zh: "收到《Journal of the European Economic Association》（JEEA）的修改重投或决定信后，把主编信和各审稿人的意见整理成修改计划并起草逐条回复；该刊为单盲、由共同主编主导，需同时照顾广泛读者关切。"
 examples_zh:
   - "JEEA 给了 R&R，两位审稿人意见冲突，帮我制定修改优先级并写回复信"
   - "帮我分析 JEEA 共同主编的信里哪些意见是必须照做的"

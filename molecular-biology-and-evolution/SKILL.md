@@ -15,7 +15,7 @@ tags:
 examples:
   - Use molecular biology and evolution for this task
   - Help me apply molecular biology and evolution to my current project
-name_zh: "分子生物学与进化期刊匹配"
+name_zh: "《Molecular Biology and Evolution》期刊匹配"
 description_zh: "判断分子进化稿件是否适合 SMBE 旗舰刊 Molecular Biology and Evolution（MBE）：该刊由牛津大学出版社出版，覆盖分子进化、群体遗传、系统发育和进化改变的分子基础，看重方法严谨性、显式进化模型下的推断，以及基因组数据与进化理论的整合。"
 examples_zh:
   - "我这篇用全基因组数据做群体遗传推断的论文适不适合投 MBE？"

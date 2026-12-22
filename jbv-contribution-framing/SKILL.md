@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jbv contribution framing for this task
   - Help me apply jbv contribution framing to my current project
-name_zh: "企业创业杂志贡献凝练"
+name_zh: "《Journal of Business Venturing》贡献凝练"
 description_zh: "把既有结果或理论提炼成 Journal of Business Venturing 要求的明确创业学贡献：论文提出了关于创业现象的什么新理论、边界条件在哪、跨学科意义何在；只凝练主张，不搭建机制也不润色文字。"
 examples_zh:
   - "编辑说我的贡献只是加了一个情境，帮我按 JBV 的标准重写贡献段"

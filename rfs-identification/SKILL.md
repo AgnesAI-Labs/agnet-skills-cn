@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rfs identification for this task
   - Help me apply rfs identification to my current project
-name_zh: "RFS 金融研究评论识别策略"
-description_zh: "对《金融研究评论》（RFS）稿件的因果识别或因子模型识别做压力测试：DID、IV、RDD、事件研究等准实验设计与因子模型识别，在画表前暴露弱工具变量、交错处理偏误等问题。"
+name_zh: "《The Review of Financial Studies》识别策略"
+description_zh: "对《The Review of Financial Studies》（RFS）稿件的因果识别或因子模型识别做压力测试：DID、IV、RDD、事件研究等准实验设计与因子模型识别，在画表前暴露弱工具变量、交错处理偏误等问题。"
 examples_zh:
   - "我的 RFS 稿件用了交错 DID，帮我检查会不会有两向固定效应偏误"
   - "这个 IV 第一阶段有点弱，帮我压力测试识别策略"

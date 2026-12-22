@@ -16,7 +16,7 @@ tags:
 examples:
   - Use ieee transactions on automatic control for this task
   - Help me apply ieee transactions on automatic control to my current project
-name_zh: "IEEE TAC 期刊匹配"
+name_zh: "《IEEE Transactions on Automatic Control》期刊匹配"
 description_zh: "评估系统与控制论文是否契合 IEEE 自动控制汇刊（TAC），强调可证明的一般性理论结果、证明与假设严谨性，并帮助区分长文与 Technical Note 的定位及直接拒稿风险。"
 examples_zh:
   - "我的非线性系统稳定性论文适合投 IEEE TAC 吗？"

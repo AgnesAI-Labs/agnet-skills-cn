@@ -15,7 +15,7 @@ tags:
 examples:
   - Use wsdm review process for this task
   - Help me apply wsdm review process to my current project
-name_zh: "WSDM 会议审稿流程"
+name_zh: "WSDM 审稿流程"
 description_zh: "说明 WSDM 评审与决策机制：单双盲混合且副编辑可见作者信息、至少三份 PC 评审加资深 PC 评议、没有审稿回复、八月投稿到十月通知，以及单 track 约 17% 接收率意味着什么。"
 examples_zh:
   - "WSDM 的评审是不是双盲加副编辑能看到作者？帮我看懂它的审稿和决策流程"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pubar topic selection for this task
   - Help me apply pubar topic selection to my current project
-name_zh: "公共行政评论选题定位"
-description_zh: "判断公共管理项目是否适合《公共行政评论》（PAR）以及该选哪种稿件类型：PAR 是美国公共行政学会的旗舰刊，强调连接研究与实践，因此标准是双重的——既有学术推进，又对公共管理者有可信的实践意义。技能帮你框定问题，不收集数据。"
+name_zh: "《Public Administration Review》选题定位"
+description_zh: "判断公共管理项目是否适合《Public Administration Review》（PAR）以及该选哪种稿件类型：PAR 是美国公共行政学会的旗舰刊，强调连接研究与实践，因此标准是双重的——既有学术推进，又对公共管理者有可信的实践意义。技能帮你框定问题，不收集数据。"
 examples_zh:
   - "我这个基层公务员调查选题适不适合投 PAR，有没有对管理者说得清的意义"
   - "帮我判断这篇公共管理稿件该投《公共行政评论》的哪种文章类型"

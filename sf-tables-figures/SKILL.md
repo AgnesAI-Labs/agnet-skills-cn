@@ -15,8 +15,8 @@ tags:
 examples:
   - Use sf tables figures for this task
   - Help me apply sf tables figures to my current project
-name_zh: "《社会力量》图表制作"
-description_zh: "为《社会力量》稿件设计并精简表格与图形，在最多10个表格和图形面板、补充材料10页上限的硬约束下刻意取舍与合并展示内容。"
+name_zh: "《Social Forces》图表制作"
+description_zh: "为《Social Forces》稿件设计并精简表格与图形，在最多10个表格和图形面板、补充材料10页上限的硬约束下刻意取舍与合并展示内容。"
 examples_zh:
   - "我有8张表和6张图，按 Social Forces 的10面板上限怎么合并？"
   - "帮我精简《社会力量》论文的图表，让每个 exhibit 都服务核心论证"

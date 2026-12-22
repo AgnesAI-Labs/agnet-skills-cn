@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcrd workflow for this task
   - Help me apply jcrd workflow to my current project
-name_zh: "计算机研究与发展项目流程"
+name_zh: "《计算机研究与发展》项目流程"
 description_zh: "把《计算机研究与发展》投稿从选题与栏目专题定位、证据构建、中文长文写作、双盲投稿、多轮评审、意见答复、定稿校样到代码数据可用性和专题时间表协同，编排成有序里程碑并标注各阶段对应的技能。"
 examples_zh:
   - "帮我为投《计算机研究与发展》的中文长文倒排一份从选题到出版的里程碑计划"

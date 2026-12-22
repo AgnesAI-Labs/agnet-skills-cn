@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcr methods for this task
   - Help me apply jcr methods to my current project
-name_zh: "消费者研究杂志研究设计"
+name_zh: "《Journal of Consumer Research》研究设计"
 description_zh: "为 Journal of Consumer Research 稿件选择或压力测试研究设计：多研究行为实验、解释型消费文化理论（CCT）田野、混合设计或注册报告，确保证据形态匹配概念主张。"
 examples_zh:
   - "我想研究消费者对可持续消费的理解，投 JCR 该做行为实验还是 CCT 田野？"

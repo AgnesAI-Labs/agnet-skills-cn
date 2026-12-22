@@ -15,7 +15,7 @@ tags:
 examples:
   - Use european economic review for this task
   - Help me apply european economic review to my current project
-name_zh: "欧洲经济评论期刊匹配"
+name_zh: "《European Economic Review》期刊匹配"
 description_zh: "判断通用经济学稿件是否适合投 European Economic Review，覆盖微观、宏观、劳动、公共、产业组织、贸易与发展等各领域，检查问题是否清晰、方法是否扎实、结论是否超出子领域引人兴趣，以及初筛拒稿风险。"
 examples_zh:
   - "我这篇劳动经济学论文适合投 European Economic Review 吗？"

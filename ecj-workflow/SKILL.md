@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecj workflow for this task
   - Help me apply ecj workflow to my current project
-name_zh: "经济学杂志项目流程"
+name_zh: "《The Economic Journal》项目流程"
 description_zh: "The Economic Journal 投稿各阶段的总路由：根据当前进度告诉你该调用哪个 ecj-* 子技能，覆盖从选题、识别、稳健性到投稿回复的完整稿件流程。"
 examples_zh:
   - "我刚开始构思一篇要投 The Economic Journal 的论文，现在该用哪个子技能？"

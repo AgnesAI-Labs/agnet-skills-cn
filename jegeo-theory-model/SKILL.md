@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jegeo theory model for this task
   - Help me apply jegeo theory model to my current project
-name_zh: "经济地理学杂志理论模型"
-description_zh: "在 NEG/定量空间模型与人文地理概念框架两种理论模式之间做选择并打磨《经济地理学杂志》稿件的机制，使形式模型能讲出经济地理故事、概念理论能给出可检验或可推广的命题。"
+name_zh: "《Journal of Economic Geography》理论模型"
+description_zh: "在 NEG/定量空间模型与人文地理概念框架两种理论模式之间做选择并打磨《Journal of Economic Geography》稿件的机制，使形式模型能讲出经济地理故事、概念理论能给出可检验或可推广的命题。"
 examples_zh:
   - "我的空间模型太技术化，地理学审稿人看不出故事，帮我补上机制叙事"
   - "这篇演化经济地理概念稿怎样才能让经济学家看到可检验的命题"

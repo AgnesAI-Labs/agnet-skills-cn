@@ -14,7 +14,7 @@ tags:
 examples:
   - Use smj methods for this task
   - Help me apply smj methods to my current project
-name_zh: "SMJ 研究设计"
+name_zh: "《Strategic Management Journal》研究设计"
 description_zh: "设计 SMJ 稿件的研究方法，确定样本、分析单元、时间窗以及战略选择和绩效等变量的测量，并在面板计量、自然实验、定性理论构建或形式模型中选择识别策略；估计与内生性处理交给 smj-data-analysis。"
 examples_zh:
   - "帮我为 SMJ 投稿敲定样本时间窗和绩效变量的测量方式"

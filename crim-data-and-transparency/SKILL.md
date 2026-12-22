@@ -15,7 +15,7 @@ tags:
 examples:
   - Use crim data and transparency for this task
   - Help me apply crim data and transparency to my current project
-name_zh: "犯罪学数据与透明"
+name_zh: "《Criminology》数据与透明"
 description_zh: "为 Criminology 稿件准备数据、复现与透明材料：数据可用性声明、可复现包、预注册，以及在数据使用协议下处理受限刑事司法数据，并说明 Wiley 开放科学徽章与 ICPSR/NACJD 存档惯例。"
 examples_zh:
   - "帮我为 Criminology 论文写数据可用性声明并整理复现包"

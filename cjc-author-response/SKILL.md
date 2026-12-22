@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjc author response for this task
   - Help me apply cjc author response to my current project
-name_zh: "计算机学报审稿回复"
+name_zh: "《计算机学报》审稿回复"
 description_zh: "针对《计算机学报》三审制下的退修通知撰写审稿意见答复信与修回说明，判断小修/大修/重新送审，按引用—回复—定位的逐条结构组织答复，标注修改稿差异并处理两位外审专家意见分歧。"
 examples_zh:
   - "计算机学报给了大修并要求重新送审，帮我按逐条对应格式写答复信"

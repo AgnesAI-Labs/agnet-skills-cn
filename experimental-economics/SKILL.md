@@ -14,7 +14,7 @@ tags:
 examples:
   - Use experimental economics for this task
   - Help me apply experimental economics to my current project
-name_zh: "实验经济学期刊匹配"
+name_zh: "《Experimental Economics》期刊匹配"
 description_zh: "判断实验室或田野实验稿件是否适合投 ESA 官方期刊 Experimental Economics，评估实验设计、激励相容、可复现性等证据标准、期刊体例及桌拒风险。"
 examples_zh:
   - "我这篇田野实验论文适合投 Experimental Economics 吗？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jqte implications for this task
   - Help me apply jqte implications to my current project
-name_zh: "数量经济技术经济研究实践含义"
+name_zh: "《数量经济技术经济研究》实践含义"
 description_zh: "撰写《数量经济技术经济研究》稿件的政策与实践含义：把测度、预测或分解结果转成规划、预测、产业或技术决策的具体建议，本刊要求政策部分有实质篇幅（一般不少于 1000 字，体例要求 1200 字）且立足本文量化结果。"
 examples_zh:
   - "我的测度结果已经出来了，帮我写不少于 1200 字、每条都由数据支撑的政策建议"

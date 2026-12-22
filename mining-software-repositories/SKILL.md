@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mining software repositories for this task
   - Help me apply mining software repositories to my current project
-name_zh: "MSR 软件仓库挖掘会议匹配"
+name_zh: "MSR 会议匹配"
 description_zh: "评估软件仓库挖掘、开发者行为、实证方法与数据集方向的论文是否适合投 Mining Software Repositories（MSR）会议：从会议契合度、贡献定位、证据门槛、投稿流程和回复姿态到直接拒稿风险给出判断，要求数据集构建、效度威胁和可复现挖掘流程都扎实。"
 examples_zh:
   - "我这篇基于 GitHub 仓库历史做开发者行为分析的论文适不适合投 MSR？"

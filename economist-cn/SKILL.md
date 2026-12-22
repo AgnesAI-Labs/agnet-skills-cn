@@ -14,7 +14,7 @@ tags:
 examples:
   - Use economist cn for this task
   - Help me apply economist cn to my current project
-name_zh: "经济学家投稿定位"
+name_zh: "《经济学家》投稿定位"
 description_zh: "《经济学家》选刊与投稿定位：适合中国式现代化、宏观调控、财政金融与收入分配等理论经济学议题，核对 100–200 字摘要要求、可能的邮寄投稿方式（待核实）及拒稿风险和改投方向。"
 examples_zh:
   - "我这篇关于高质量发展的理论论文投《经济学家》合不合适？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use crim rebuttal for this task
   - Help me apply crim rebuttal to my current project
-name_zh: "犯罪学审稿回复"
+name_zh: "《Criminology》审稿回复"
 description_zh: "为 Criminology 的 R&R 撰写回复信，需同时说服发展心理、定量犯罪学、理论等不同学科的专家审稿人，并让编辑确信修订收敛且理论贡献不丢。"
 examples_zh:
   - "收到 Criminology 的 R&R，帮我写给多位跨学科审稿人的逐条回复"

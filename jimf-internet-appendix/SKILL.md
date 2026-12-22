@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jimf internet appendix for this task
   - Help me apply jimf internet appendix to my current project
-name_zh: "国际货币与金融杂志在线附录"
+name_zh: "《Journal of International Money and Finance》在线附录"
 description_zh: "组织 JIMF 稿件的在线补充附录与数据代码存储：让每个附录条目对应正文论断，撰写数据可用性声明，并为受限的央行或商业数据设计合规访问路径。"
 examples_zh:
   - "我的 JIMF 稿子正文放不下了，帮我规划在线附录结构并写数据可用性声明"

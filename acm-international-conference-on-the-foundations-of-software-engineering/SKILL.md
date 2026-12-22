@@ -18,7 +18,7 @@ tags:
 examples:
   - Use acm international conference on the foundations of software engineering for this task
   - Help me apply acm international conference on the foundations of software engineering to my current project
-name_zh: "ACM FSE 软件工程基础会议匹配"
+name_zh: "ACM FSE 会议匹配"
 description_zh: "软件工程基础、工具、实证研究、程序分析与测试、AI for SE 方向论文投 ACM FSE 合不合适？技能要求方法与工具新颖性以及超越个例的证据，同时覆盖定位改写、投稿周期核查、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇自动化测试生成工具的实证评估适合投 FSE 吗？"

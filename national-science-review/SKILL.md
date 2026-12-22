@@ -15,7 +15,7 @@ tags:
 examples:
   - Use national science review for this task
   - Help me apply national science review to my current project
-name_zh: "国家科学评论期刊匹配"
+name_zh: "《National Science Review》期刊匹配"
 description_zh: "判断多学科稿件是否适合投 National Science Review（NSR，中国科学院与牛津大学出版社合办的国家级综合性科学期刊）：侧重物理、化学、材料、生命、地球环境与工程领域有广泛意义的原创研究或权威综述，并检查证据门槛与体例。"
 examples_zh:
   - "我的材料化学论文适合投 National Science Review 还是投专科期刊？"

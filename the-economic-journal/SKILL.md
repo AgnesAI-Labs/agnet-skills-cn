@@ -14,8 +14,8 @@ tags:
 examples:
   - Use the economic journal for this task
   - Help me apply the economic journal to my current project
-name_zh: "经济学杂志期刊匹配"
-description_zh: "判断广义经济学稿件是否适合投英国皇家经济学会的《经济杂志》（The Economic Journal）：该刊位于顶级五刊之下，看重清晰问题、可靠方法和广泛读者关心的结果，评估选题的普遍意义、证据门槛以及评审偏好。"
+name_zh: "《The Economic Journal》期刊匹配"
+description_zh: "判断广义经济学稿件是否适合投英国皇家经济学会的《The Economic Journal》：该刊位于顶级五刊之下，看重清晰问题、可靠方法和广泛读者关心的结果，评估选题的普遍意义、证据门槛以及评审偏好。"
 examples_zh:
   - "这篇应用微观经济学论文适合投 The Economic Journal 吗，结果对广泛读者有没有意义"
   - "帮我按 EJ 的选刊标准评估这篇劳动经济学稿件，看看要不要改投"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use science translational medicine for this task
   - Help me apply science translational medicine to my current project
-name_zh: "《科学·转化医学》选题定位"
+name_zh: "《Science Translational Medicine》选题定位"
 description_zh: "面向 AAAS 的 Science Translational Medicine，判断转化医学稿件是否同时具备机制洞见与走向临床应用的可行路径，并提供定位改写、体例核查与直接拒稿风险提示。"
 examples_zh:
   - "这项生物标志物研究有临床队列验证，投 Science Translational Medicine 的转化链条够完整吗？"

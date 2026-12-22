@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jm literature positioning for this task
   - Help me apply jm literature positioning to my current project
-name_zh: "营销学杂志文献定位"
+name_zh: "《Journal of Marketing》文献定位"
 description_zh: "将 JM 稿件接入实质性的营销学术对话，抵制只靠没人研究过 X 在 Y 情境的找空白式定位和新情境复制式拒稿理由。"
 examples_zh:
   - "我的引言现在是没有研究过这个空白式写法，帮我改成 JM 要求的实质性对话"

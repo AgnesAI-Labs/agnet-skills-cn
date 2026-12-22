@@ -15,7 +15,7 @@ tags:
 examples:
   - Use aejmac theory model for this task
   - Help me apply aejmac theory model to my current project
-name_zh: "AEJ 宏观经济学理论模型"
+name_zh: "《American Economic Journal: Macroeconomics》理论模型"
 description_zh: "当定量模型成为 AEJ: Macro 稿件瓶颈时，对 DSGE、新凯恩斯、异质性主体（HANK / Aiyagari-Bewley）或结构估计的校准、参数识别、求解精度和反事实有效性进行检验，要求模型纪律而非装饰。"
 examples_zh:
   - "审稿人问每个校准参数由什么约束，帮我梳理参数识别论证"

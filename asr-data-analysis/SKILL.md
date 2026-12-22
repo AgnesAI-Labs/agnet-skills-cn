@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asr data analysis for this task
   - Help me apply asr data analysis to my current project
-name_zh: "美国社会学评论数据分析"
+name_zh: "《American Sociological Review》数据分析"
 description_zh: "规范 American Sociological Review 稿件的数据分析报告，在定量、人口、比较历史或计算社会学中如实呈现不确定性、稳健性与证据处理，帮助通过匿名专家评审。"
 examples_zh:
   - "帮我按 ASR 标准检查回归结果里的不确定性报告和稳健性检验"

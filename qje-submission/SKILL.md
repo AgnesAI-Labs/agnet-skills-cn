@@ -14,8 +14,8 @@ tags:
 examples:
   - Use qje submission for this task
   - Help me apply qje submission to my current project
-name_zh: "QJE 经济学季刊投稿检查"
-description_zh: "通过 Editorial Express 投《经济学季刊》（QJE）前的最终检查：核对单 PDF 格式、首页作者信息与字数、不超 250 词的摘要、JEL 分类、作者—年份引用体例、免收投稿费政策以及补充材料与声明要求。适合提交前一天逐项过一遍。"
+name_zh: "《Quarterly Journal of Economics》投稿检查"
+description_zh: "通过 Editorial Express 投《Quarterly Journal of Economics》（QJE）前的最终检查：核对单 PDF 格式、首页作者信息与字数、不超 250 词的摘要、JEL 分类、作者—年份引用体例、免收投稿费政策以及补充材料与声明要求。适合提交前一天逐项过一遍。"
 examples_zh:
   - "明天要在 Editorial Express 投 QJE，帮我检查单 PDF 格式、首页信息和摘要字数"
   - "QJE 不收投稿费，但补充材料和声明要准备哪些？帮我做个清单"

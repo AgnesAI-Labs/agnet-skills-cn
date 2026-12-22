@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jar workflow for this task
   - Help me apply jar workflow to my current project
-name_zh: "《会计研究杂志》项目流程"
-description_zh: "作为《会计研究杂志》（JAR）稿件的分流技能，判断下一步该调用哪个 jar 专项技能，安排从选题到审稿回复的写作顺序；不替代专项技能。"
+name_zh: "《Journal of Accounting Research》项目流程"
+description_zh: "作为《Journal of Accounting Research》（JAR）稿件的分流技能，判断下一步该调用哪个 jar 专项技能，安排从选题到审稿回复的写作顺序；不替代专项技能。"
 examples_zh:
   - "我在写 JAR 稿件，帮我看现在该用哪个 jar 子技能"
   - "帮我把 JAR 论文从选题定位到审稿回复的步骤按顺序排好"

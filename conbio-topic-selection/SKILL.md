@@ -15,7 +15,7 @@ tags:
 examples:
   - Use conbio topic selection for this task
   - Help me apply conbio topic selection to my current project
-name_zh: "保护生物学选题定位"
+name_zh: "《Conservation Biology》选题定位"
 description_zh: "判断项目是否契合《Conservation Biology》并选择文章类型，按新颖、可迁移且对生物多样性保护有直接意义的标准而非地方性描述来检验选题，帮助在 Contributed Paper、Research Note、Essay 等类型间选择。"
 examples_zh:
   - "我这个只针对本地种群的保护研究适合投 Conservation Biology 吗？"

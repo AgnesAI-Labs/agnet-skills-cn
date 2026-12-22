@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asq tables figures for this task
   - Help me apply asq tables figures to my current project
-name_zh: "行政科学季刊图表制作"
+name_zh: "《Administrative Science Quarterly》图表制作"
 description_zh: "设计并打磨 Administrative Science Quarterly 稿件的图表与附录，包括定性数据结构和数据到理论对照表、过程模型图，以及定量结果表的精简呈现。"
 examples_zh:
   - "帮我给 ASQ 定性论文画一张数据结构和数据到理论对照表"

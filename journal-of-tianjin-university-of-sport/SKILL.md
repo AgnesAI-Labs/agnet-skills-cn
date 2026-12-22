@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of tianjin university of sport for this task
   - Help me apply journal of tianjin university of sport to my current project
-name_zh: "天津体育学院学报期刊匹配"
+name_zh: "《天津体育学院学报》期刊匹配"
 description_zh: "判断体育学稿件是否适合《天津体育学院学报》，该刊相对偏重运动人体科学（生理生化、生物力学、运动医学、运动控制），要求机制清楚与测量实验严谨，同时提示竞技应用与社科理论稿件应改投的期刊。"
 examples_zh:
   - "这篇运动生物力学测试稿适合投《天津体育学院学报》吗？"

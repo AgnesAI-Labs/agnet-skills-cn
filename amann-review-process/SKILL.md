@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amann review process for this task
   - Help me apply amann review process to my current project
-name_zh: "管理学会年鉴审稿流程"
+name_zh: "《Academy of Management Annals》审稿流程"
 description_zh: "梳理管理学会年鉴两步式流程：每年两次的提案截止与双盲提案评审、仅由编辑主导的完整综述开发流程和时间线，帮助决定何时启动并规划从提案到发表的现实进度。"
 examples_zh:
   - "Annals 的提案到发表一般要多久，帮我排一个现实的时间表"

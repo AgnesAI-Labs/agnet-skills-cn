@@ -14,7 +14,7 @@ tags:
 examples:
   - Use devpsych writing style for this task
   - Help me apply devpsych writing style to my current project
-name_zh: "发展心理学写作风格"
+name_zh: "《Developmental Psychology》写作风格"
 description_zh: "按 Developmental Psychology 的期刊规范打磨稿件：遵循 APA 第 7 版与 JARS 报告标准，匹配 brief report 到多研究纵向报告的篇幅档位，并写好摘要与必需的 Public Significance Statement。"
 examples_zh:
   - "帮我把这篇发展心理学稿件的摘要和 Public Significance Statement 改成符合 Developmental Psychology 要求的样子"

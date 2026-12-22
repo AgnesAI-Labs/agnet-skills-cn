@@ -16,7 +16,7 @@ tags:
 examples:
   - Use journal of the american college of cardiology for this task
   - Help me apply journal of the american college of cardiology to my current project
-name_zh: "JACC 美国心脏病学会期刊匹配"
+name_zh: "《Journal of the American College of Cardiology》期刊匹配"
 description_zh: "判断心血管医学稿件是否适合 Journal of the American College of Cardiology，该刊在冠脉介入、结构性心脏病、心脏影像、心衰、电生理与预防心脏病学上偏重操作与器械文化，并提示大型临床试验、体例要求及投稿前复核。"
 examples_zh:
   - "这篇冠脉介入临床试验稿适合投 JACC 吗？"

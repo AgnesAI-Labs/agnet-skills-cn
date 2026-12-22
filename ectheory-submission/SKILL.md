@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ectheory submission for this task
   - Help me apply ectheory submission to my current project
-name_zh: "计量经济学理论投稿检查"
+name_zh: "《Econometric Theory》投稿检查"
 description_zh: "通过 ScholarOne/Manuscript Central 向 Econometric Theory 投稿前的最终核查：单一内嵌字体 PDF、单匿名不做双盲匿名、APA 作者-年份参考文献、正文 50 页上限、可选投稿信以及 Supplementary Material 文件的准备。"
 examples_zh:
   - "明天要投 Econometric Theory 了，帮我按 ScholarOne 的要求做一遍投稿前检查"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jibs review process for this task
   - Help me apply jibs review process to my current project
-name_zh: "JIBS 国际商务研究杂志审稿流程"
-description_zh: "解释《国际商务研究杂志》（JIBS）的编辑流程：编辑初筛、双盲评审、按 IB 子领域分配领域编辑、审稿人依据的方法社论标准，以及如何解读 JIBS 的决定信。"
+name_zh: "《Journal of International Business Studies》审稿流程"
+description_zh: "解释《Journal of International Business Studies》（JIBS）的编辑流程：编辑初筛、双盲评审、按 IB 子领域分配领域编辑、审稿人依据的方法社论标准，以及如何解读 JIBS 的决定信。"
 examples_zh:
   - "收到 JIBS 的决定信，帮我解读 revise and resubmit 在该刊意味着什么"
   - "投 JIBS 前想搞清楚它的初筛、双盲评审和领域编辑分工"

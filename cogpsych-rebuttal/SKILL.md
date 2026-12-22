@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cogpsych rebuttal for this task
   - Help me apply cogpsych rebuttal to my current project
-name_zh: "认知心理学审稿回复"
+name_zh: "《Cognitive Psychology》审稿回复"
 description_zh: "撰写 Cognitive Psychology 大修或小修回复信：逐条回应审稿人新增实验、更多模型比较、参数恢复和可复现代码等要求，把编辑来信当作评分标准，强化模型裁决论证，但不编造新结果或模型拟合。"
 examples_zh:
   - "Cognitive Psychology 给了大修，审稿人要补实验和模型比较，帮我组织逐条回复信"

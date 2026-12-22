@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cpa workflow for this task
   - Help me apply cpa workflow to my current project
-name_zh: "中国行政管理投稿流程"
+name_zh: "《中国行政管理》投稿流程"
 description_zh: "《中国行政管理》投稿的总路由，按当前症状把用户分派到对应的 cpa-* 子技能，并串起从选题、研究设计、写作、政策含义到修改回复的稿件阶段，不替代专业子技能。"
 examples_zh:
   - "我有一份《中国行政管理》初稿，帮我判断现在最大的瓶颈该用哪一步"

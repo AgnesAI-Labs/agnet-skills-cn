@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jf empirical design for this task
   - Help me apply jf empirical design to my current project
-name_zh: "金融学杂志实证设计"
-description_zh: "《金融学杂志》的资产定价检验设计：因子模型、Fama–MacBeth 与时序回归或面板的选择、标准误修正、样本外检验与多重检验纪律，用于构建或压力测试稿件中的定价检验。"
+name_zh: "《The Journal of Finance》实证设计"
+description_zh: "《The Journal of Finance》的资产定价检验设计：因子模型、Fama–MacBeth 与时序回归或面板的选择、标准误修正、样本外检验与多重检验纪律，用于构建或压力测试稿件中的定价检验。"
 examples_zh:
   - "我这个异象预测因子该用 Fama–MacBeth 还是面板回归，帮我设计检验"
   - "审稿人问这是不是数据挖掘，帮我为 JF 资产定价检验补上样本外和多重检验"

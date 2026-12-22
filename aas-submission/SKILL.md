@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aas submission for this task
   - Help me apply aas submission to my current project
-name_zh: "自动化学报投稿检查"
+name_zh: "《自动化学报》投稿检查"
 description_zh: "向《自动化学报》提交前做就绪审计：确认 aas.net.cn 的 ScholarOne 系统（aas-cn）、双盲匿名（页眉页脚/尾注/文件名中的作者单位基金号）、全部作者签名并盖第一作者单位公章的《作者承诺》、只收原创稿且不接收 AI 署名，以及栏目归属与退稿风险分诊。"
 examples_zh:
   - "明天要投《自动化学报》了，帮我检查匿名化有没有漏掉作者单位"

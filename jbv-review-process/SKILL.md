@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jbv review process for this task
   - Help me apply jbv review process to my current project
-name_zh: "企业创业杂志审稿流程"
+name_zh: "《Journal of Business Venturing》审稿流程"
 description_zh: "解释 Journal of Business Venturing 的审稿机制：共同主编与领域编辑的分流、至少两位审稿人的双匿名评审、偏离创业现象的桌拒风险，以及如何解读 JBV 的决定信。"
 examples_zh:
   - "收到 JBV 的拒稿信，帮我读一下编辑到底在说什么、还有没有改投再战的空间"

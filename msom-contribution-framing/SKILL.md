@@ -15,7 +15,7 @@ tags:
 examples:
   - Use msom contribution framing for this task
   - Help me apply msom contribution framing to my current project
-name_zh: "MSOM 贡献凝练"
+name_zh: "《Manufacturing & Service Operations Management》贡献凝练"
 description_zh: "把分析或实证结果提炼成 MSOM 稿件明确的操作管理贡献：说清管理启示、新的运营洞察，以及为何某个运营决策处在核心位置，并按 M&SOM 要求写出结构式摘要框架。"
 examples_zh:
   - "我证明了最优订购策略的结构，但说不清管理意义，帮我按 MSOM 要求写贡献和管理启示段"

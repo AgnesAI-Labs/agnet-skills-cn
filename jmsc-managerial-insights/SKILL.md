@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jmsc managerial insights for this task
   - Help me apply jmsc managerial insights to my current project
-name_zh: "管理科学学报管理启示"
+name_zh: "《管理科学学报》管理启示"
 description_zh: "把《管理科学学报》稿件中已证明的命题和数值结果转成可执行的决策规则：每条管理启示都要绑定模型参数和具体条件，而不是“加强完善推进”式的政策口号。"
 examples_zh:
   - "帮我把命题 3 的比较静态结论写成一条可操作的管理启示"

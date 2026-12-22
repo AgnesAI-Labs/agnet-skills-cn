@@ -13,7 +13,7 @@ tags:
 examples:
   - Use joule for this task
   - Help me apply joule to my current project
-name_zh: "Joule 期刊匹配"
+name_zh: "《Joule》期刊匹配"
 description_zh: "瞄准 Joule（Cell Press）投稿时，评估可持续能源稿件与期刊的契合度、框架和证据门槛：要求结果对照真实世界指标、完整器件配置以及技术经济和生命周期分析，对缺乏机理洞见的增量器件记录或缺少稳定性、可扩展性与成本核算的「实用」声明会直接拒稿。"
 examples_zh:
   - "我的钙钛矿电池效率破纪录但没做稳定性测试，帮我评估适不适合投 Joule"

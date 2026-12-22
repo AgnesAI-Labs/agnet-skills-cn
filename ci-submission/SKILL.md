@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ci submission for this task
   - Help me apply ci submission to my current project
-name_zh: "Critical Inquiry 投稿检查"
+name_zh: "《Critical Inquiry》投稿检查"
 description_zh: "在 Editorial Manager 上提交 Critical Inquiry 投稿前的最终检查：格式选择、含注释和书目信息的 9,500 词上限、Microsoft Word 稿件、Chicago 第 17 版脚注且无参考文献列表、另附 300 ppi 图像与授权，以及禁止同时多投。"
 examples_zh:
   - "投 Critical Inquiry 前帮我核对 9,500 词上限、脚注格式和图像文件"

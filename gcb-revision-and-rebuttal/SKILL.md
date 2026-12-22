@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gcb revision and rebuttal for this task
   - Help me apply gcb revision and rebuttal to my current project
-name_zh: "全球变化生物学审稿回复"
+name_zh: "《Global Change Biology》审稿回复"
 description_zh: "针对 Global Change Biology 的大修或小修决定撰写回复信并修改稿件，逐条用证据回应机制、尺度、不确定性和可复现性问题，同时保持正文与已归档数据代码一致。"
 examples_zh:
   - "GCB 大修意见回来了，帮我组织逐条回复并突出机制和不确定性"

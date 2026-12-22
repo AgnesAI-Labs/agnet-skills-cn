@@ -14,8 +14,8 @@ tags:
 examples:
   - Use soctheory rebuttal for this task
   - Help me apply soctheory rebuttal to my current project
-name_zh: "社会学理论审稿回复"
-description_zh: "撰写《社会学理论》修改再投的回复文件：逐条作答并展示理论确实得到加强而非只是辩护，先修订理论再动笔，合理安排互相冲突的审稿要求；不代替理论修改。"
+name_zh: "《Sociological Theory》审稿回复"
+description_zh: "撰写《Sociological Theory》修改再投的回复文件：逐条作答并展示理论确实得到加强而非只是辩护，先修订理论再动笔，合理安排互相冲突的审稿要求；不代替理论修改。"
 examples_zh:
   - "收到 ST 的大修决定，帮我起草逐条回复文件"
   - "审稿人要求相互冲突，帮我写 ST 回复里怎么调和并说明理论改动"

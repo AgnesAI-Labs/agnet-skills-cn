@@ -15,7 +15,7 @@ tags:
 examples:
   - Use respol contribution framing for this task
   - Help me apply respol contribution framing to my current project
-name_zh: "研究政策贡献凝练"
+name_zh: "《Research Policy》贡献凝练"
 description_zh: "帮 Research Policy（RP）稿件把“那又怎样”说清楚：将扎实结果转化为对创新理论或证据的明确推进，并落到政策或管理启示上，避免只陈述显著效应。只凝练贡献主张，机制构建和文字润色分别交给其他 respol 技能。"
 examples_zh:
   - "我的 Research Policy 稿子结果都齐了，但说不清一句话的贡献，帮我提炼"

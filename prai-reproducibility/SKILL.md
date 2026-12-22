@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prai reproducibility for this task
   - Help me apply prai reproducibility to my current project
-name_zh: "模式识别与人工智能可复现性"
+name_zh: "《模式识别与人工智能》可复现性"
 description_zh: "为《模式识别与人工智能》（PR&AI）论文整理可复现材料：固定随机种子、锁定软硬件环境与依赖版本、固定数据划分和预处理、记录预训练权重与大模型版本、组织复现包中的脚本配置和环境文件，并做冒烟自查。让实验能被外审和读者复现；本刊是否强制复现要求以官网当期须知为准。"
 examples_zh:
   - "帮我给这篇投模式识别与人工智能的实验整理复现包目录和随机种子固定方案"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use io submission for this task
   - Help me apply io submission to my current project
-name_zh: "国际组织投稿检查"
+name_zh: "《International Organization》投稿检查"
 description_zh: "通过 Editorial Manager 提交 International Organization 前的最终预检：文章类型选择、第三人称自引的双盲准备、字数上限、摘要/字数/致谢分开提交、短作者-年份脚注、约 20 页补充材料、ORCID 和数据可用性声明。"
 examples_zh:
   - "明天要交 International Organization，帮我检查双盲自引、字数和补充材料"

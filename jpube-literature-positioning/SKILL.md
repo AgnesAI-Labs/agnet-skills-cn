@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jpube literature positioning for this task
   - Help me apply jpube literature positioning to my current project
-name_zh: "公共经济学杂志文献定位"
+name_zh: "《Journal of Public Economics》文献定位"
 description_zh: "把 JPubE 稿件放进公共财政文献版图：税收、社会保险、公共支出与最优政策前沿，明确本文相对这些文献的边际贡献，而不是写成泛泛综述。负责定位，不负责框定核心贡献。"
 examples_zh:
   - "我的稿子相关文献写得像综述，帮我重新定位到最优税收这条线"

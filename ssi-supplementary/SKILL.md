@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ssi supplementary for this task
   - Help me apply ssi supplementary to my current project
-name_zh: "中国科学信息科学补充材料"
+name_zh: "《中国科学：信息科学》补充材料"
 description_zh: "为《中国科学：信息科学》（SSI）稿件规划正文、附录与补充材料及多媒体附件的划分：决定录用性的证据必须留在正文，补充材料只用于复核支撑，并按评述、论文、快报等栏目差异化处理篇幅与附件格式。"
 examples_zh:
   - "帮我把这篇 SSI 论文的内容分一下，哪些该放正文哪些放附录和补充材料"

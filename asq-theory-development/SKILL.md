@@ -15,7 +15,7 @@ tags:
 examples:
   - Use asq theory development for this task
   - Help me apply asq theory development to my current project
-name_zh: "行政科学季刊理论构建"
+name_zh: "《Administrative Science Quarterly》理论构建"
 description_zh: "为 Administrative Science Quarterly 稿件搭建理论引擎，区分过程理论与方差理论，明确机制、构念和边界条件，避免只有方框箭头的空壳理论。"
 examples_zh:
   - "我的 ASQ 研究只有框架图没有机制，帮我构建过程理论"

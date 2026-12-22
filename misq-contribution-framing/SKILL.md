@@ -15,7 +15,7 @@ tags:
 examples:
   - Use misq contribution framing for this task
   - Help me apply misq contribution framing to my current project
-name_zh: "MISQ 贡献凝练"
+name_zh: "《MIS Quarterly》贡献凝练"
 description_zh: "把已有结果或构建好的系统提炼成明确的 IS 贡献：写清论文产出了什么新知识（行为机制、设计原则、经济效应或组织洞察）、对 IS 理论与实践为何重要、如何撑起 55–65 页的篇幅，并适配行为、设计科学、经济学和组织研究各自的贡献语言。"
 examples_zh:
   - "审稿人说我的贡献是 incremental，帮我按 MISQ 的标准重写贡献陈述"

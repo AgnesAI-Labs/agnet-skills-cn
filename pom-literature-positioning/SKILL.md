@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pom literature positioning for this task
   - Help me apply pom literature positioning to my current project
-name_zh: "POM 文献定位"
-description_zh: "把《生产与运营管理》（POM）稿件放进目标 Department 的运营管理对话：对照该部门的前作和 M&SOM、Management Science、Operations Research、JOM 等邻近期刊定位，而不是只指出研究空白。不负责建模或陈述贡献。"
+name_zh: "《Production and Operations Management》文献定位"
+description_zh: "把《Production and Operations Management》（POM）稿件放进目标 Department 的运营管理对话：对照该部门的前作和 M&SOM、Management Science、Operations Research、JOM 等邻近期刊定位，而不是只指出研究空白。不负责建模或陈述贡献。"
 examples_zh:
   - "我的行为运营论文该怎么和目标 Department 的文献对话，而不是只说没人做过？"
   - "帮我理清 POM 稿件与 M&SOM、Management Science 相关论文的差别和定位"

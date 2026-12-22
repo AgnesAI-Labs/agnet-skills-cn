@@ -15,7 +15,7 @@ tags:
 examples:
   - Use classical and quantum gravity for this task
   - Help me apply classical and quantum gravity to my current project
-name_zh: "经典与量子引力期刊匹配"
+name_zh: "《Classical and Quantum Gravity》期刊匹配"
 description_zh: "判断引力、广义相对论、宇宙学、量子引力或引力波稿件是否适合投 IOP 的 Classical and Quantum Gravity，并帮助按该刊的完整性与技术严谨标准重新框定，说明投稿格式与桌拒情形。"
 examples_zh:
   - "这篇修改引力理论的文章适不适合投 Classical and Quantum Gravity？帮我评估匹配度"

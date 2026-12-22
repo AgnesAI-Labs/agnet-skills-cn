@@ -15,7 +15,7 @@ tags:
 examples:
   - Use crim tables figures for this task
   - Help me apply crim tables figures to my current project
-name_zh: "犯罪学图表制作"
+name_zh: "《Criminology》图表制作"
 description_zh: "为 Criminology 稿件设计自明、无障碍的表格与图，清楚传达犯罪模式，覆盖年龄—犯罪曲线、轨迹组图、再犯生存曲线、热点地图和效应图，适合审稿人指出展示不清或决定放正文还是在线附录时使用。"
 examples_zh:
   - "帮我按 Criminology 的规范画年龄—犯罪曲线和再犯生存曲线"

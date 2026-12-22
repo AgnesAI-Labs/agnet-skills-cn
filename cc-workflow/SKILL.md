@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cc workflow for this task
   - Help me apply cc workflow to my current project
-name_zh: "《癌细胞》项目流程"
+name_zh: "《Cancer Cell》项目流程"
 description_zh: "Cancer Cell（Cell Press）投稿全生命周期的路由器：按当前阶段（范围判断、实验设计、图表、STAR Methods、写作、审稿回复）推荐下一步该用的 cc-* 子技能，不替代这些专门技能，并在实验、图表与写作之间反复拉扯时帮助诊断瓶颈。"
 examples_zh:
   - "我的 Cancer Cell 稿子实验还没定完，下一步该先做哪个环节？"

@@ -13,7 +13,7 @@ tags:
 examples:
   - Use cell writing for this task
   - Help me apply cell writing to my current project
-name_zh: "《细胞》正文写作"
+name_zh: "《Cell》正文写作"
 description_zh: "搭建 Cell Article 的正文结构并控制篇幅：Summary、Introduction、Results、Discussion、STAR Methods、图注和参考文献，把握正文与图表预算，用 Results 小标题驱动单一主线。"
 examples_zh:
   - "帮我按 Cell Article 的结构重排正文并控制主文和图的总量"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jom workflow for this task
   - Help me apply jom workflow to my current project
-name_zh: "运营管理杂志项目流程"
-description_zh: "《运营管理杂志》（JOM）投稿的阶段路由技能：根据稿件当前阶段（选题、理论、方法、数据分析、写作、图表、投稿到审稿回复）推荐该调用哪个 jom-* 子技能，本身不替代具体技能。"
+name_zh: "《Journal of Operations Management》项目流程"
+description_zh: "《Journal of Operations Management》（JOM）投稿的阶段路由技能：根据稿件当前阶段（选题、理论、方法、数据分析、写作、图表、投稿到审稿回复）推荐该调用哪个 jom-* 子技能，本身不替代具体技能。"
 examples_zh:
   - "我准备投 JOM，帮我根据当前完成的章节理清先后该用哪些子技能"
   - "JOM 稿件理论部分和图表都待处理，帮我排个从选题到审稿回复的流程"

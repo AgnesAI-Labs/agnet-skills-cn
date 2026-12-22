@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nature reviews materials for this task
   - Help me apply nature reviews materials to my current project
-name_zh: "《自然综述·材料》期刊匹配"
+name_zh: "《Nature Reviews Materials》期刊匹配"
 description_zh: "材料科学综述提案能否投 Nature Reviews Materials：该刊内容由编辑约稿和共同开发、不发原创研究，要求提炼统一设计原理、权衡不同路线，并用原创图示向子领域外的科学家讲清领域现状。"
 examples_zh:
   - "我想给 Nature Reviews Materials 提一个柔性电子综述选题，够格吗？"

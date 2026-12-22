@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmis review process for this task
   - Help me apply jmis review process to my current project
-name_zh: "管理信息系统杂志审稿流程"
-description_zh: "了解《管理信息系统杂志》（JMIS）的编辑流程与时间预期：由主编（EIC）主导、邮件投稿、副编辑和专家审稿人参与的双匿名评审，常见决定类型与大致周期，以及对拒稿含义的准确解读。"
+name_zh: "《Journal of Management Information Systems》审稿流程"
+description_zh: "了解《Journal of Management Information Systems》（JMIS）的编辑流程与时间预期：由主编（EIC）主导、邮件投稿、副编辑和专家审稿人参与的双匿名评审，常见决定类型与大致周期，以及对拒稿含义的准确解读。"
 examples_zh:
   - "JMIS 的评审流程和周期是怎样的，邮件投稿后多久会有消息？"
   - "收到 JMIS 决定信，帮我判断这属于直接拒稿还是外审后拒稿"

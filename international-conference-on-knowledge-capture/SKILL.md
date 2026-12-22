@@ -16,7 +16,7 @@ tags:
 examples:
   - Use international conference on knowledge capture for this task
   - Help me apply international conference on knowledge capture to my current project
-name_zh: "K-CAP 知识捕获会议匹配"
+name_zh: "K-CAP 会议匹配"
 description_zh: "判断知识获取、知识工程、人机知识工作流和结构化知识系统论文是否适合投 K-CAP：重点在获取、维护或运用知识，而非只用知识图谱，并覆盖会议定位、周期核查和桌拒风险。"
 examples_zh:
   - "我的知识图谱维护方法论文适合投 K-CAP 吗？"

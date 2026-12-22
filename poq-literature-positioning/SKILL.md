@@ -15,8 +15,8 @@ tags:
 examples:
   - Use poq literature positioning for this task
   - Help me apply poq literature positioning to my current project
-name_zh: "公共舆论季刊文献定位"
-description_zh: "把《公共舆论季刊》（POQ）稿件放进文献脉络，读者横跨舆论理论、传播学、政治行为和调查方法，需要同时对接实质争论并交代方法谱系，让审稿人看到研究缺口与推进。"
+name_zh: "《Public Opinion Quarterly》文献定位"
+description_zh: "把《Public Opinion Quarterly》（POQ）稿件放进文献脉络，读者横跨舆论理论、传播学、政治行为和调查方法，需要同时对接实质争论并交代方法谱系，让审稿人看到研究缺口与推进。"
 examples_zh:
   - "审稿人说我的 POQ 稿件没接上调查方法文献，帮我重新定位"
   - "怎么写 POQ 引言才能同时吸引舆论理论和调查方法两类读者？"

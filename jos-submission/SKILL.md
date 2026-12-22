@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jos submission for this task
   - Help me apply jos submission to my current project
-name_zh: "软件学报投稿检查"
+name_zh: "《软件学报》投稿检查"
 description_zh: "向《软件学报》提交前做完整的在线投稿审计：核对 jos.org.cn 投稿系统和流程、2021 版模板、GB/T 7714 参考文献、中英文题目摘要关键词和中图分类号、软件学科栏目、学术规范承诺、基金和通信作者信息及退稿风险自查。"
 examples_zh:
   - "要在 jos.org.cn 投《软件学报》，帮我按投稿清单核对模板、摘要、中图号和作者信息"

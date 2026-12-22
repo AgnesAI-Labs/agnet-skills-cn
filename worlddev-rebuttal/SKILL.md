@@ -14,8 +14,8 @@ tags:
 examples:
   - Use worlddev rebuttal for this task
   - Help me apply worlddev rebuttal to my current project
-name_zh: "世界发展审稿回复"
-description_zh: "收到《世界发展》大修、小修或拒后重投决定信后制定回复信策略，处理双盲多学科审稿中方法学家与情境派的冲突要求、编辑信作为约束契约的地位，并判断重投还是改投兄弟刊。"
+name_zh: "《World Development》审稿回复"
+description_zh: "收到《World Development》大修、小修或拒后重投决定信后制定回复信策略，处理双盲多学科审稿中方法学家与情境派的冲突要求、编辑信作为约束契约的地位，并判断重投还是改投兄弟刊。"
 examples_zh:
   - "收到 World Development 的大修决定信，两个审稿人要求相反，帮我规划回复信"
   - "编辑信和审稿意见冲突时该听谁的？帮我把这次拒后重投的回复策略写出来"

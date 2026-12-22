@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcr tables figures for this task
   - Help me apply jcr tables figures to my current project
-name_zh: "消费者研究杂志图表制作"
+name_zh: "《Journal of Consumer Research》图表制作"
 description_zh: "按 Chicago 体例制作 Journal of Consumer Research 稿件的展示材料：研究汇总表、中介与调节结果、交互与 spotlight 图、概念与过程图以及 CCT 数据展示，并留意 60 页计入规则和网络附录的分工。"
 examples_zh:
   - "帮我把这篇 JCR 多研究论文的汇总表和过程图统一成芝加哥体例"

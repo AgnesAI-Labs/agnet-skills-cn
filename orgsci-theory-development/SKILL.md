@@ -15,7 +15,7 @@ tags:
 examples:
   - Use orgsci theory development for this task
   - Help me apply orgsci theory development to my current project
-name_zh: "组织科学理论构建"
+name_zh: "《Organization Science》理论构建"
 description_zh: "打磨 Organization Science 稿件的理论：阐明组织机制、打通微观与宏观层次，并明确选择先验演绎的理论化还是归纳式扎根理论建构。技能会检查假设或命题是否只停留在描述性关联、是否缺少“理论引擎”，但不负责贡献陈述或数据分析。"
 examples_zh:
   - "审稿人问我的论文理论引擎是什么，帮我按 Organization Science 的标准补足机制"

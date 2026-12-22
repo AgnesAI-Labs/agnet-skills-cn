@@ -15,7 +15,7 @@ tags:
 examples:
   - Use car review process for this task
   - Help me apply car review process to my current project
-name_zh: "当代会计研究审稿流程"
+name_zh: "《Contemporary Accounting Research》审稿流程"
 description_zh: "解释 Contemporary Accounting Research 的双盲双审稿人流程、责任编辑与主编在录用中的角色、审稿人生成式 AI 使用规则以及正式申诉机制，帮助预判决定信号和申诉可行性。"
 examples_zh:
   - "CAR 的审稿流程里谁最终决定录用，责任编辑和主编各管什么？"

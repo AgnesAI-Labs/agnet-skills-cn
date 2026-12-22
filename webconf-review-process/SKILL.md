@@ -15,7 +15,7 @@ tags:
 examples:
   - Use webconf review process for this task
   - Help me apply webconf review process to my current project
-name_zh: "WWW 会议审稿流程"
+name_zh: "WWW 审稿流程"
 description_zh: "解释 WWW 会议按 track 分池的双盲评审、从审稿回复到通知的流程、十个研究 track 如何塑造审稿人期待、主会与 companion 的不同归属，以及作者在每个阶段能影响和不能影响什么。"
 examples_zh:
   - "WWW 的审稿是按 track 分池的吗？我想知道为什么同一篇论文换个 track 评价差这么多"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cps workflow for this task
   - Help me apply cps workflow to my current project
-name_zh: "比较政治研究投稿流程"
+name_zh: "《Comparative Political Studies》投稿流程"
 description_zh: "CPS 投稿的总入口，根据稿件生命周期阶段以及是否具备真正的跨国、次国家或跨时间比较论证，把用户分派到对应的 cps 子技能，不直接撰写内容。"
 examples_zh:
   - "我刚起笔一篇比较政治论文，CPS 的流程该从哪开始？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use commres writing style for this task
   - Help me apply commres writing style to my current project
-name_zh: "传播研究写作规范"
+name_zh: "《Communication Research》写作规范"
 description_zh: "润色 Communication Research 稿件，使其读起来是累积性社会科学：清晰的理论到假设建构、APA 格式、45 页双倍行距含参考文献的限制内压缩，并让引言前列贡献。"
 examples_zh:
   - "帮我按 Communication Research 的 APA 风格润色稿件并压到 45 页双倍行距以内"

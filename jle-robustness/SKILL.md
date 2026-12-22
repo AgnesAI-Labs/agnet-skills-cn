@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jle robustness for this task
   - Help me apply jle robustness to my current project
-name_zh: "法律与经济学杂志稳健性检验"
+name_zh: "《The Journal of Law and Economics》稳健性检验"
 description_zh: "构建法经济学审稿人预期的 JLE 稳健性检验：替代控制变量、样本、辖区、法规生效日期、带宽和聚类选择，并预先回应设定搜索质疑。"
 examples_zh:
   - "帮我给这个法律效应估计补上替代辖区、样本和生效日期测度的稳健性检验"

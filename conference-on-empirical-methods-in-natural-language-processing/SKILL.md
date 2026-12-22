@@ -18,7 +18,7 @@ tags:
 examples:
   - Use conference on empirical methods in natural language processing for this task
   - Help me apply conference on empirical methods in natural language processing to my current project
-name_zh: "EMNLP 经验方法自然语言处理会议匹配"
+name_zh: "EMNLP 会议匹配"
 description_zh: "判断经验性 NLP、语言模型评测、生成、信息抽取或多语言系统论文是否适合投 EMNLP，要求稳健基线、错误分析和透明评测；技能涵盖会议契合、证据标准、投稿周期检查、rebuttal 定位与桌拒风险。"
 examples_zh:
   - "我的大语言模型评测论文适合投 EMNLP 吗？"

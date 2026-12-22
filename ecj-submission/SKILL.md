@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecj submission for this task
   - Help me apply ecj submission to my current project
-name_zh: "经济学杂志投稿检查"
+name_zh: "《The Economic Journal》投稿检查"
 description_zh: "通过 Editorial Express 提交 The Economic Journal 前的最后机械检查：单 PDF 格式、作者-年份参考文献、单向盲审、JEL 代码与关键词、长文与短文选择、投稿费、资助披露，以及 RES/EJ 数据代码政策。"
 examples_zh:
   - "明天要交 The Economic Journal 了，帮我做一遍 Editorial Express 投稿前的格式和材料检查"

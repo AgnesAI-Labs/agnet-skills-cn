@@ -13,7 +13,7 @@ tags:
 examples:
   - Use anesthesiology for this task
   - Help me apply anesthesiology to my current project
-name_zh: "麻醉学杂志匹配"
+name_zh: "《Anesthesiology》匹配"
 description_zh: "衡量麻醉学、围术期医学、疼痛或重症研究是否适合投美国麻醉医师学会旗舰刊 Anesthesiology；技能考察围术期临床试验与转化证据门槛、报告指南和注册要求、ASA 体例及桌拒风险。"
 examples_zh:
   - "我的术后疼痛管理随机试验适不适合投 Anesthesiology"

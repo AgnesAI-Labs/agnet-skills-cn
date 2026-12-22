@@ -14,8 +14,8 @@ tags:
 examples:
   - Use agsy submission for this task
   - Help me apply agsy submission to my current project
-name_zh: "农业系统投稿检查"
-description_zh: "通过 Elsevier 投稿系统向《农业系统》（Agricultural Systems）投稿前的预检：文章类型、不超过 250 词摘要、Highlights、图文摘要、CRediT 与利益声明、基金和 AI 披露、参考文献格式及数据代码模型可用声明。"
+name_zh: "《Agricultural Systems》投稿检查"
+description_zh: "通过 Elsevier 投稿系统向《Agricultural Systems》投稿前的预检：文章类型、不超过 250 词摘要、Highlights、图文摘要、CRediT 与利益声明、基金和 AI 披露、参考文献格式及数据代码模型可用声明。"
 examples_zh:
   - "明天投 AgSy，帮我检查摘要字数、Highlights 和图文摘要是否齐全"
   - "Editorial Manager 提交前还需要哪些 CRediT 和利益声明材料？"

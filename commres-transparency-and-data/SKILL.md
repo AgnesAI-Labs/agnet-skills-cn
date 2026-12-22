@@ -15,7 +15,7 @@ tags:
 examples:
   - Use commres transparency and data for this task
   - Help me apply commres transparency and data to my current project
-name_zh: "传播研究透明与数据"
+name_zh: "《Communication Research》透明与数据"
 description_zh: "为 Communication Research 稿件准备透明度与开放科学材料：数据可用性声明、存放的数据代码和材料、预注册，以及数据因隐私或平台限制无法公开时的受限数据路径。"
 examples_zh:
   - "帮我写 Communication Research 投稿的数据可用性声明和预注册说明"

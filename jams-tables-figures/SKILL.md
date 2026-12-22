@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jams tables figures for this task
   - Help me apply jams tables figures to my current project
-name_zh: "《营销科学学会会刊》图表制作"
-description_zh: "按 APA 风格制作《营销科学学会会刊》（JAMS）的图表，包括概念模型图、测量与结构模型表、交互和简单斜率图以及管理汇总表，使每张图表自洽并体现管理意义。"
+name_zh: "《Journal of the Academy of Marketing Science》图表制作"
+description_zh: "按 APA 风格制作《Journal of the Academy of Marketing Science》（JAMS）的图表，包括概念模型图、测量与结构模型表、交互和简单斜率图以及管理汇总表，使每张图表自洽并体现管理意义。"
 examples_zh:
   - "帮我画一张和 JAMS 假设一致的概念模型图"
   - "我的 JAMS 测量和结构结果挤在一张表里读不懂，帮我拆成清晰表格并补交互效应图"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use smj contribution framing for this task
   - Help me apply smj contribution framing to my current project
-name_zh: "《战略管理杂志》贡献凝练"
+name_zh: "《Strategic Management Journal》贡献凝练"
 description_zh: "打磨 Strategic Management Journal 稿件的贡献声明，把研究发现提炼为对战略理论认知的推进，并补上不超过125词、面向管理实践的管理者摘要。"
 examples_zh:
   - "审稿人问 so what，帮我重新提炼这篇 SMJ 稿件的理论贡献"

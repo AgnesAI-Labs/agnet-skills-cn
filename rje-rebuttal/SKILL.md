@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rje rebuttal for this task
   - Help me apply rje rebuttal to my current project
-name_zh: "RJE 兰德经济学杂志审稿回复"
-description_zh: "应对《兰德经济学杂志》（RJE）的修回决定：围绕处理编辑的综合意见和两位匿名审稿人的报告起草回复策略，在 50 页硬性上限内协调相互冲突的修改要求。"
+name_zh: "《The RAND Journal of Economics》审稿回复"
+description_zh: "应对《The RAND Journal of Economics》（RJE）的修回决定：围绕处理编辑的综合意见和两位匿名审稿人的报告起草回复策略，在 50 页硬性上限内协调相互冲突的修改要求。"
 examples_zh:
   - "帮我分析 RJE 修回信，处理编辑最看重哪些点？"
   - "两个 RJE 审稿人的要求互相打架，还卡着 50 页上限，怎么取舍和回复？"

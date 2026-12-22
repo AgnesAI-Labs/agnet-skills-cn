@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jais review process for this task
   - Help me apply jais review process to my current project
-name_zh: "JAIS 审稿流程"
-description_zh: "帮助作者了解《信息系统协会会刊》（JAIS）的编辑流程：高级编辑主导的发展性双盲评审、七类栏目分流机制、决定信的含义，以及何时借力期刊的发展性评审文化；不负责起草回复或做投稿检查。"
+name_zh: "《Journal of the Association for Information Systems》审稿流程"
+description_zh: "帮助作者了解《Journal of the Association for Information Systems》（JAIS）的编辑流程：高级编辑主导的发展性双盲评审、七类栏目分流机制、决定信的含义，以及何时借力期刊的发展性评审文化；不负责起草回复或做投稿检查。"
 examples_zh:
   - "投 JAIS 之前，帮我解释它的高级编辑主导评审和七类栏目是怎么分流的"
   - "刚收到 JAIS 的决定信，帮我看懂这是大修邀请还是拒稿"

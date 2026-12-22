@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jmsc algorithm for this task
   - Help me apply jmsc algorithm to my current project
-name_zh: "管理科学学报算法设计"
+name_zh: "《管理科学学报》算法设计"
 description_zh: "为《管理科学学报》稿件设计与分析求解算法：精确算法、启发式或分解方法都要给出复杂度分析，迭代算法要证明收敛性；光说“跑得快”不算分析，适合模型与性质确定之后使用。"
 examples_zh:
   - "模型和命题都写好了，帮我给这个求解算法补复杂度分析和收敛性证明"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use applied energy for this task
   - Help me apply applied energy to my current project
-name_zh: "应用能源期刊匹配"
-description_zh: "判断能源研究是否适合投《应用能源》（Applied Energy）：该刊强调系统层面而非单一器件的贡献，要求可量化的能源、经济与环境影响；覆盖建模与评估严谨性、写作风格、系统研究与单器件研究的分流、投稿前官方核对和初审拒稿风险。"
+name_zh: "《Applied Energy》期刊匹配"
+description_zh: "判断能源研究是否适合投《Applied Energy》：该刊强调系统层面而非单一器件的贡献，要求可量化的能源、经济与环境影响；覆盖建模与评估严谨性、写作风格、系统研究与单器件研究的分流、投稿前官方核对和初审拒稿风险。"
 examples_zh:
   - "我这篇电极材料论文投 Applied Energy 会不会因为太偏器件被拒，该怎么改写成系统层面？"
   - "帮我看这篇能源系统优化稿子够不够 Applied Energy 的量化影响和系统贡献标准"

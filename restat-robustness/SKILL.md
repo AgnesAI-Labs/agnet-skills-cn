@@ -14,8 +14,8 @@ tags:
 examples:
   - Use restat robustness for this task
   - Help me apply restat robustness to my current project
-name_zh: "REStat 经济学与统计学评论稳健性检验"
-description_zh: "构建《经济学与统计学评论》（REStat）审稿人期待的稳健性检验：检验核心估计在替代设定、样本、测量方式和推断选择下是否稳定，特别覆盖替代度量、误差修正和构念定义等测量层面的稳健性，并如实报告脆弱之处。"
+name_zh: "《The Review of Economics and Statistics》稳健性检验"
+description_zh: "构建《The Review of Economics and Statistics》（REStat）审稿人期待的稳健性检验：检验核心估计在替代设定、样本、测量方式和推断选择下是否稳定，特别覆盖替代度量、误差修正和构念定义等测量层面的稳健性，并如实报告脆弱之处。"
 examples_zh:
   - "帮我把 REStat 稿子的稳健性套件补全，尤其是替代测量和聚类的部分"
   - "审稿人问结果是不是特定样本的假象，我该补哪些规格检验？"

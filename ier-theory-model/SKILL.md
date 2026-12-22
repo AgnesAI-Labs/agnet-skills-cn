@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ier theory model for this task
   - Help me apply ier theory model to my current project
-name_zh: "IER 理论模型"
+name_zh: "《International Economic Review》理论模型"
 description_zh: "当模型本身是 International Economic Review 稿件贡献时，检验核心假设、一般性、均衡存在唯一性和比较静态符号，按 IER 偏理论、重结构的标准判断结果是否稳健，不代写证明。"
 examples_zh:
   - "审稿人怀疑我的均衡结果依赖函数形式，帮我把 IER 模型的假设和比较静态检查一遍"

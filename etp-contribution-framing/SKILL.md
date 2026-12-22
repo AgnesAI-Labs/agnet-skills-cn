@@ -15,7 +15,7 @@ tags:
 examples:
   - Use etp contribution framing for this task
   - Help me apply etp contribution framing to my current project
-name_zh: "创业理论与实践贡献凝练"
+name_zh: "《Entrepreneurship Theory and Practice》贡献凝练"
 description_zh: "把 ETP 稿件的核心主张提炼成对创业理论与实践的双重贡献：既要有明确的理论推进（新构念、机制或边界条件），也要有由机制推导出的实践启示，避免实践部分流于套话。"
 examples_zh:
   - "审稿人问这篇 ETP 论文一句话贡献是什么，帮我把主张凝练出来"

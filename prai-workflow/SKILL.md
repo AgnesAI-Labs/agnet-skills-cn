@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prai workflow for this task
   - Help me apply prai workflow to my current project
-name_zh: "模式识别与人工智能项目流程"
+name_zh: "《模式识别与人工智能》项目流程"
 description_zh: "规划《模式识别与人工智能》（PR&AI）完整投稿周期的总调度：覆盖编辑初审、专家外审、主编终审的时间线、约 6 个月的官方审稿口径、18000~44000 字长文节奏与多轮修回预算，并指出各阶段应启动哪个子技能。把一篇模式识别或人工智能中文长文从选题到见刊拆成可执行阶段。"
 examples_zh:
   - "我准备投《模式识别与人工智能》，帮我排一份从选题到见刊的全流程计划和里程碑"

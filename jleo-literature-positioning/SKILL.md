@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jleo literature positioning for this task
   - Help me apply jleo literature positioning to my current project
-name_zh: "法律经济学与组织杂志文献定位"
+name_zh: "《Journal of Law, Economics, and Organization》文献定位"
 description_zh: "为新制度经济学与实证政治经济学前沿的 JLEO 稿件定位（Williamson、North、Weingast 等）和邻近期刊，精确说明概念贡献而非首次在某地研究某主题。"
 examples_zh:
   - "帮我重写 JLEO 稿件的贡献定位，说清它相对 Williamson 和 North 的新意"

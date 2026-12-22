@@ -15,7 +15,7 @@ tags:
 examples:
   - Use gcb figures and tables for this task
   - Help me apply gcb figures and tables to my current project
-name_zh: "全球变化生物学图表制作"
+name_zh: "《Global Change Biology》图表制作"
 description_zh: "设计 Global Change Biology 的图、表和必需的图形摘要，强调机理优先、自含且易读，图形摘要须呈现驱动因子到生物响应的机制联系，并检查分辨率、可读性和无障碍要求。"
 examples_zh:
   - "帮我为 GCB 论文设计一张能体现驱动因子到响应机制的图形摘要"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jbf contribution framing for this task
   - Help me apply jbf contribution framing to my current project
-name_zh: "《银行与金融杂志》贡献凝练"
-description_zh: "为《银行与金融杂志》（JBF）论文提炼贡献声明，说清结果对银行、金融中介、市场、监管或公司金融为何重要，并给出编辑或投稿信可用的简明推介。"
+name_zh: "《Journal of Banking & Finance》贡献凝练"
+description_zh: "为《Journal of Banking & Finance》（JBF）论文提炼贡献声明，说清结果对银行、金融中介、市场、监管或公司金融为何重要，并给出编辑或投稿信可用的简明推介。"
 examples_zh:
   - "我的 JBF 论文结果显著，但没说清对银行或监管为什么重要，帮我提炼贡献"
   - "帮我写一段面向 JBF 编辑的贡献陈述，说明这篇银行数据的论文价值在哪"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ajs research design for this task
   - Help me apply ajs research design to my current project
-name_zh: "美国社会学杂志研究设计"
+name_zh: "《American Journal of Sociology》研究设计"
 description_zh: "按 AJS 的方法多元传统（定量、比较历史、民族志、网络或形式模型）论证研究设计，使设计符合所属范式的标准并真正支撑理论主张，经得起跨方法审稿人的质疑。"
 examples_zh:
   - "我的比较历史研究被 AJS 审稿人说设计不够严谨，帮我按历史社会学标准辩护"

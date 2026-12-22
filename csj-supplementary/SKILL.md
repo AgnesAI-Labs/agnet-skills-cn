@@ -14,7 +14,7 @@ tags:
 examples:
   - Use csj supplementary for this task
   - Help me apply csj supplementary to my current project
-name_zh: "计算机科学附录与补充材料"
+name_zh: "《计算机科学》附录与补充材料"
 description_zh: "决定《计算机科学》稿件中哪些内容进正文、哪些进附录或补充材料：用“删掉它核心结论还成立吗”的测试划分，把完整超参表、额外数据集、定理证明细节、扩展实验和复现信息放到附录，同时规范正文引用、命名与外部资源可访问性。"
 examples_zh:
   - "《计算机科学》稿件内容太多了，帮我把超参表、证明细节和扩展实验分到附录"

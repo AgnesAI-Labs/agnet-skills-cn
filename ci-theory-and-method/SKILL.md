@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ci theory and method for this task
   - Help me apply ci theory and method to my current project
-name_zh: "Critical Inquiry 理论与方法"
+name_zh: "《Critical Inquiry》理论与方法"
 description_zh: "为 Critical Inquiry 随笔选择并运用理论框架与批评方法，让理论真正在分析对象上发挥作用：从诠释学、解构、精神分析、唯物主义、后殖民、媒介理论等视角中选合适工具，精确使用概念，避免堆砌术语。"
 examples_zh:
   - "这篇 Critical Inquiry 随笔该用哪种批评理论作为框架，怎么避免术语装饰？"

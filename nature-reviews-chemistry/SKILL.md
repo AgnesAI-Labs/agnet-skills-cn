@@ -15,7 +15,7 @@ tags:
 examples:
   - Use nature reviews chemistry for this task
   - Help me apply nature reviews chemistry to my current project
-name_zh: "《自然综述·化学》期刊匹配"
+name_zh: "《Nature Reviews Chemistry》期刊匹配"
 description_zh: "化学综述选题能否投 Nature Reviews Chemistry：该刊以编辑约稿为主、不发原创研究，看重对领域的概念性综合、把竞争观点组织成叙事并用图示做教学，技能也会说明约稿与选题提案路径。"
 examples_zh:
   - "我想给 Nature Reviews Chemistry 投一篇综述提案，需要满足什么条件？"

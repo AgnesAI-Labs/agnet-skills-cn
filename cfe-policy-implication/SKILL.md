@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cfe policy implication for this task
   - Help me apply cfe policy implication to my current project
-name_zh: "财经研究政策含义"
+name_zh: "《财经研究》政策含义"
 description_zh: "强化《财经研究》稿件的政策含义部分：把建议放在 significance 与制度层面，区别于《管理世界》式可操作、面向部委的写法，让政策讨论与本文证据紧密衔接而不是空泛表态。"
 examples_zh:
   - "文末政策建议只写了“建议政府重视”，按《财经研究》的定位重写"

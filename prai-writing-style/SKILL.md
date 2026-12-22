@@ -14,7 +14,7 @@ tags:
 examples:
   - Use prai writing style for this task
   - Help me apply prai writing style to my current project
-name_zh: "模式识别与人工智能写作规范"
+name_zh: "《模式识别与人工智能》写作规范"
 description_zh: "按《模式识别与人工智能》（PR&AI）体例撰写和打磨中文长文：报道性中文摘要约 200 字与英文摘要约 200 词的四要素、3~5 个中英文关键词、TP 中图分类号、作者简介与基金项目、GB/T 7714 参考文献及中文文献英文对照、法定量符号，以及问题→现状不足→贡献→证据→意义的首页范式和算法图表规范。"
 examples_zh:
   - "帮我按《模式识别与人工智能》的体例改写摘要和关键词，并补上英文摘要"

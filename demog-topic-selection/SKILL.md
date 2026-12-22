@@ -15,7 +15,7 @@ tags:
 examples:
   - Use demog topic selection for this task
   - Help me apply demog topic selection to my current project
-name_zh: "人口学选题定位"
+name_zh: "《Demography》选题定位"
 description_zh: "判断项目是否适合投《Demography》以及该选哪种文章类型：核心是是否提出真正的人口变化问题——人口如何变化、怎样测量人口构成与变化、生育死亡迁移的成因与后果——并对人口学家具有普遍意义，而非仅仅使用了人口普查数据。"
 examples_zh:
   - "同事说我的研究不像人口学，帮我看它适不适合投 Demography"

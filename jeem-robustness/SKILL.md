@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jeem robustness for this task
   - Help me apply jeem robustness to my current project
-name_zh: "环境经济学与管理杂志稳健性检验"
+name_zh: "《Journal of Environmental Economics and Management》稳健性检验"
 description_zh: "围绕环境经济学特有的威胁（空间相关、缓冲半径、市场或空间单元定义、污染监测点选择、样本与函数形式）设计有针对性的稳健性检验，证明核心福利估计在符号和量级上稳定。"
 examples_zh:
   - "我的支付意愿估计可能依赖函数形式，帮我设计 JEEM 审稿人要的稳健性检验"

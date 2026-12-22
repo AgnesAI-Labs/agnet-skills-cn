@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jeem tables figures for this task
   - Help me apply jeem tables figures to my current project
-name_zh: "环境经济学与管理杂志图表规范"
+name_zh: "《Journal of Environmental Economics and Management》图表规范"
 description_zh: "用 JEEM/Elsevier 版式设计能直接讲出环境信号的图表：事件研究图、政策地图、RD 图、支付意愿密度和需求曲线等，善用地理与时间维度，让识别变化和福利量级一眼可见。"
 examples_zh:
   - "把这个政策的处理区域和对比区域画成 JEEM 风格的清晰地图"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use respol writing style for this task
   - Help me apply respol writing style to my current project
-name_zh: "研究政策写作规范"
+name_zh: "《Research Policy》写作规范"
 description_zh: "润色 Research Policy（RP）稿件的文字与结构，让创新研究论证同时对经济学家、管理学者和政策制定者成立：开篇点明谜题与贡献，先用平实语言说清创新机制，再处理专业术语。只改写作，不动贡献主张或跳过投稿检查。"
 examples_zh:
   - "帮我改写 Research Policy 引言，让经济学家、管理学者和政策制定者都能读懂"

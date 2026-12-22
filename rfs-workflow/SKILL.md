@@ -14,8 +14,8 @@ tags:
 examples:
   - Use rfs workflow for this task
   - Help me apply rfs workflow to my current project
-name_zh: "RFS 金融研究评论项目流程"
-description_zh: "在《金融研究评论》（RFS）稿件的选题定位、识别、稳健性、图表到审稿回复各阶段做导航，指出当前该调用哪个 rfs-* 子技能。"
+name_zh: "《The Review of Financial Studies》项目流程"
+description_zh: "在《The Review of Financial Studies》（RFS）稿件的选题定位、识别、稳健性、图表到审稿回复各阶段做导航，指出当前该调用哪个 rfs-* 子技能。"
 examples_zh:
   - "我投 RFS 的稿子写完后不知道该先改哪块，帮我排个顺序"
   - "RFS 一轮修回意见回来了，帮我判断该用哪些子技能"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of international trade for this task
   - Help me apply journal of international trade to my current project
-name_zh: "国际贸易问题期刊匹配"
+name_zh: "《国际贸易问题》期刊匹配"
 description_zh: "判断国际贸易与开放经济中文稿件是否适合《国际贸易问题》，涵盖贸易政策、关税摩擦、企业进出口、服务贸易、数字贸易、FDI 与全球价值链，并核实其不收版面费与审稿费、仅在线投稿等政策以及格式和桌拒风险。"
 examples_zh:
   - "这篇数字贸易规则的稿子适合投《国际贸易问题》吗？"

@@ -14,8 +14,8 @@ tags:
 examples:
   - Use restud submission for this task
   - Help me apply restud submission to my current project
-name_zh: "REStud 经济研究评论投稿检查"
-description_zh: "投《经济研究评论》（REStud）前的最终检查：确认标题页与作者信息、约 45 页篇幅和 150 词摘要限制、Harvard 作者—年份引用、在线附录、美元投稿费以及 Editorial Express 门户要求。只做投稿把关，不评价研究本身，具体费用和限制以官网为准。"
+name_zh: "《The Review of Economic Studies》投稿检查"
+description_zh: "投《The Review of Economic Studies》（REStud）前的最终检查：确认标题页与作者信息、约 45 页篇幅和 150 词摘要限制、Harvard 作者—年份引用、在线附录、美元投稿费以及 Editorial Express 门户要求。只做投稿把关，不评价研究本身，具体费用和限制以官网为准。"
 examples_zh:
   - "马上要在 Editorial Express 投 REStud，帮我核对标题页、45 页限制和 150 词摘要"
   - "REStud 的 Harvard 引用格式和在线附录要求是什么？帮我最后检查一遍"

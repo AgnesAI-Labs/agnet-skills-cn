@@ -15,7 +15,7 @@ tags:
 examples:
   - Use io research design for this task
   - Help me apply io research design to my current project
-name_zh: "国际组织研究设计"
+name_zh: "《International Organization》研究设计"
 description_zh: "为 International Organization 的国际层面问题辩护研究设计：针对二元、面板或网络数据做因果识别，国际案例选择与过程追踪，外交政策态度的调查或联合实验，形式与实证的衔接，并按各自 IR 传统标准接受核验。"
 examples_zh:
   - "审稿人质疑我的国际关系因果识别和案例选择，帮我补强研究设计"

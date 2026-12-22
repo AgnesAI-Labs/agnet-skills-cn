@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rfs topic selection for this task
   - Help me apply rfs topic selection to my current project
-name_zh: "RFS 金融研究评论选题定位"
-description_zh: "检验《金融研究评论》（RFS）选题的新颖性与严谨性是否双达标，把模糊的想法凝练成可以写在一句话里的贡献主张，判断是否够格而非投领域刊。"
+name_zh: "《The Review of Financial Studies》选题定位"
+description_zh: "检验《The Review of Financial Studies》（RFS）选题的新颖性与严谨性是否双达标，把模糊的想法凝练成可以写在一句话里的贡献主张，判断是否够格而非投领域刊。"
 examples_zh:
   - "这个选题是不是太增量了，够不够投 RFS？"
   - "帮我提炼这篇 RFS 论文的核心贡献，现在只有数据和方法没有新问题"

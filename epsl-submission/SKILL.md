@@ -14,7 +14,7 @@ tags:
 examples:
   - Use epsl submission for this task
   - Help me apply epsl submission to my current project
-name_zh: "地球与行星科学快报投稿检查"
+name_zh: "《Earth and Planetary Science Letters》投稿检查"
 description_zh: "通过 Editorial Manager 向 Earth and Planetary Science Letters 投稿前的最终核查：Letters 篇幅与约 6,500 词正文上限、标题页和研究亮点、利益冲突与 AI 使用等声明、带仓库 DOI 的数据可用性声明，以及图表文件合规。"
 examples_zh:
   - "明天要在 Editorial Manager 投 EPSL 了，帮我把篇幅、声明和数据可用性声明全查一遍"

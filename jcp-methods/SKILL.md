@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcp methods for this task
   - Help me apply jcp methods to my current project
-name_zh: "消费者心理学杂志实验设计"
+name_zh: "《Journal of Consumer Psychology》实验设计"
 description_zh: "设计或压力测试 Journal of Consumer Psychology 的实验：操纵、控制与混淆变量、操纵检验、统计功效、多研究链条和预注册，让研究能检验所提出的心理过程。"
 examples_zh:
   - "我这个 JCP 选题有机制假设了，帮我设计一条能排除替代解释的多研究实验链"

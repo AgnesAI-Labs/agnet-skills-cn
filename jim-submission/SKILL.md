@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jim submission for this task
   - Help me apply jim submission to my current project
-name_zh: "国际营销学杂志投稿检查"
+name_zh: "《Journal of International Marketing》投稿检查"
 description_zh: "JIM 投稿前的最后检查：ScholarOne 门户、两文件匿名化打包、格式与含图表 50 页上限、声明材料，以及 Insight 或特刊投稿的额外要求。"
 examples_zh:
   - "这周要交 JIM，帮我按 ScholarOne 要求检查匿名文件拆分和 50 页上限"

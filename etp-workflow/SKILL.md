@@ -14,7 +14,7 @@ tags:
 examples:
   - Use etp workflow for this task
   - Help me apply etp workflow to my current project
-name_zh: "创业理论与实践投稿流程"
+name_zh: "《Entrepreneurship Theory and Practice》投稿流程"
 description_zh: "ETP 投稿的总路由：说明当前处于选题、理论构建、研究设计、写作、投稿还是审稿回复阶段，并指向对应的 etp-* 子技能，适用于 SAGE 旗下、USASBE 官方期刊的稿件。"
 examples_zh:
   - "刚开始准备 ETP 投稿，帮我看看现在该用哪个环节的技能"

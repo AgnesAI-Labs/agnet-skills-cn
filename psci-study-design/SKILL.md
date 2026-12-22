@@ -15,8 +15,8 @@ tags:
 examples:
   - Use psci study design for this task
   - Help me apply psci study design to my current project
-name_zh: "心理科学研究设计"
-description_zh: "按《心理科学》（Psychological Science）的标准设计研究：要求统计功效充分、样本量有正式论证、计划透明并能控制混淆，同时写好预注册或分析前计划及注册报告第一阶段。技能在收集数据前加固设计，不编写分析代码。"
+name_zh: "《Psychological Science》研究设计"
+description_zh: "按《Psychological Science》的标准设计研究：要求统计功效充分、样本量有正式论证、计划透明并能控制混淆，同时写好预注册或分析前计划及注册报告第一阶段。技能在收集数据前加固设计，不编写分析代码。"
 examples_zh:
   - "帮我为这篇准备投 Psychological Science 的研究写样本量功效论证和预注册方案"
   - "审稿人质疑我的研究设计有混淆，帮我检查实验设计和停止规则"

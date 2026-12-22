@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jole submission for this task
   - Help me apply jole submission to my current project
-name_zh: "劳动经济学杂志投稿检查"
-description_zh: "通过 Editorial Manager 向《劳动经济学杂志》（JOLE）提交前的最终预检：核对非匿名标题页、全部作者信息、100 词摘要、20,000 词软上限、Chicago 作者—年份参考文献和不可退投稿费等要求。"
+name_zh: "《Journal of Labor Economics》投稿检查"
+description_zh: "通过 Editorial Manager 向《Journal of Labor Economics》（JOLE）提交前的最终预检：核对非匿名标题页、全部作者信息、100 词摘要、20,000 词软上限、Chicago 作者—年份参考文献和不可退投稿费等要求。"
 examples_zh:
   - "明天要交 JOLE 了，帮我按投稿检查清单核对标题页、摘要字数和 Chicago 引用格式"
   - "帮我看这篇准备投 Journal of Labor Economics 的稿件是否为单盲非匿名格式、文件是否齐全"

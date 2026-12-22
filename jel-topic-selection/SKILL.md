@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jel topic selection for this task
   - Help me apply jel topic selection to my current project
-name_zh: "经济文献杂志选题定位"
-description_zh: "用成熟度、重要性、需要综合、非专家可读等标准判断一个文献领域是否达到《经济文献杂志》综述的体量，避免过窄的评论或过于前沿未定型的领域，并框定综述的核心问题。"
+name_zh: "《Journal of Economic Literature》选题定位"
+description_zh: "用成熟度、重要性、需要综合、非专家可读等标准判断一个文献领域是否达到《Journal of Economic Literature》综述的体量，避免过窄的评论或过于前沿未定型的领域，并框定综述的核心问题。"
 examples_zh:
   - "这个新兴领域够不够成熟写 JEL 综述，还是过两年再说"
   - "帮我在 JEL、JEP 和领域期刊综述之间判断这个选题"

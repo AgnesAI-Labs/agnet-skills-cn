@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jep proposal and symposium for this task
   - Help me apply jep proposal and symposium to my current project
-name_zh: "经济展望杂志提案与专题"
-description_zh: "《经济展望杂志》以约稿为主，动笔前应提交 2–5 页文章提案或专题研讨会策划：讲清选题为何广泛吸引人、为何此时重要、能否写出平衡可读的文章以及为何由你来写。"
+name_zh: "《Journal of Economic Perspectives》提案与专题"
+description_zh: "《Journal of Economic Perspectives》以约稿为主，动笔前应提交 2–5 页文章提案或专题研讨会策划：讲清选题为何广泛吸引人、为何此时重要、能否写出平衡可读的文章以及为何由你来写。"
 examples_zh:
   - "我想给 JEP 投个选题，帮我写一份 2–5 页的文章提案"
   - "帮我把这几篇相关文章组织成一个 JEP 专题研讨会的策划方案"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecopol identification for this task
   - Help me apply ecopol identification to my current project
-name_zh: "经济政策识别策略"
+name_zh: "《Economic Policy》识别策略"
 description_zh: "当 Economic Policy 稿件的瓶颈在识别论证时做压力测试：无论政策效应的因果识别还是定量政策模型的参数识别，都要同时说服学术讨论人和政策讨论人，按该刊双读者标准检查后定稿图表。"
 examples_zh:
   - "我这篇投 Economic Policy 的政策评估用的是交错 DID，帮我检查识别策略能不能说服学术讨论人"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cfe workflow for this task
   - Help me apply cfe workflow to my current project
-name_zh: "财经研究工作流程"
+name_zh: "《财经研究》工作流程"
 description_zh: "《财经研究》稿件写作的路由器：按当前阶段（选题、文献、识别、机制、异质性、政策含义、图表、摘要、风格、投稿、回复）推荐对应的 cfe-* 子技能，不替代各专门技能。"
 examples_zh:
   - "《财经研究》的稿子卡在机制和政策含义之间，下一步该用哪个技能？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amj writing style for this task
   - Help me apply amj writing style to my current project
-name_zh: "管理学会期刊写作规范"
+name_zh: "《Academy of Management Journal》写作规范"
 description_zh: "对 AMJ 全文做语言与结构润色：突出前置论证、使用主动语态、理清理论→方法→结果→讨论的脉络并按 AOM 体例排版，在理论和方法定稿之后进行。"
 examples_zh:
   - "我的 AMJ 论文被动句太多、论点埋在术语里，帮我做语言和结构润色"

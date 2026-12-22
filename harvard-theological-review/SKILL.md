@@ -15,7 +15,7 @@ tags:
 examples:
   - Use harvard theological review for this task
   - Help me apply harvard theological review to my current project
-name_zh: "哈佛神学评论期刊匹配"
+name_zh: "《Harvard Theological Review》期刊匹配"
 description_zh: "评估宗教学稿件是否适合 Harvard Theological Review：该刊由哈佛神学院与剑桥大学出版社合办，侧重神学、圣经研究、早期基督教、犹太教与宗教史的文本、语文学和历史研究，要求使用原始语言的一手文献和严谨考证，并提示写作体例与初审拒稿风险。"
 examples_zh:
   - "我这篇关于早期基督教手稿的文本考证论文，投 Harvard Theological Review 的匹配度如何？"

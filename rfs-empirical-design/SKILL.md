@@ -15,8 +15,8 @@ tags:
 examples:
   - Use rfs empirical design for this task
   - Help me apply rfs empirical design to my current project
-name_zh: "RFS 金融研究评论实证设计"
-description_zh: "当样本构建、估计量选择、因子与组合设计或变量测量成为《金融研究评论》（RFS）稿件瓶颈时，敲定让识别更可信的实证设计决策，如面板固定效应、Fama–MacBeth 与 GMM 的取舍。"
+name_zh: "《The Review of Financial Studies》实证设计"
+description_zh: "当样本构建、估计量选择、因子与组合设计或变量测量成为《The Review of Financial Studies》（RFS）稿件瓶颈时，敲定让识别更可信的实证设计决策，如面板固定效应、Fama–MacBeth 与 GMM 的取舍。"
 examples_zh:
   - "帮我敲定 RFS 稿件的样本期和估计方法，Fama–MacBeth 还是面板固定效应？"
   - "审稿人质疑我的关键变量代理效度，帮我重做实证设计"

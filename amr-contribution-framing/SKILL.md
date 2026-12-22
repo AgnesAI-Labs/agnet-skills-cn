@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amr contribution framing for this task
   - Help me apply amr contribution framing to my current project
-name_zh: "管理学会评论贡献凝练"
+name_zh: "《Academy of Management Review》贡献凝练"
 description_zh: "阐明并区分 AMR 理论稿件的贡献，精确说明相对于既有理论什么是新的以及为何重要，避免贡献段只是复述命题，并帮助用一句话说清学者们现在能解释什么。"
 examples_zh:
   - "审稿人说看不出我的 AMR 论文新在哪里，帮我写清与既有理论的差异和意义"

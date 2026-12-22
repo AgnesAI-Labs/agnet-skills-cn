@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cpa mechanism for this task
   - Help me apply cpa mechanism to my current project
-name_zh: "中国行政管理机制分析"
+name_zh: "《中国行政管理》机制分析"
 description_zh: "为《中国行政管理》稿件设计或撰写治理与政策过程机制分析，把效应落到政策执行、注意力分配、央地关系、激励问责、资源能力等公共管理机制，并用 Bootstrap 中介或定性过程证据呈现。"
 examples_zh:
   - "审稿人问数字化考核为什么会加重基层负担，帮我设计机制分析"

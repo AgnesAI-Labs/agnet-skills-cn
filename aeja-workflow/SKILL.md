@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aeja workflow for this task
   - Help me apply aeja workflow to my current project
-name_zh: "AEJ 应用经济学投稿流程"
+name_zh: "《American Economic Journal: Applied Economics》投稿流程"
 description_zh: "AEJ: Applied 投稿流程的路由器：从选题到审稿回复的各个阶段，告诉你当前该调用哪个 aeja-* 专用子技能，本身不替代这些技能。"
 examples_zh:
   - "我的 AEJ Applied 稿子刚确定选题，接下来该用哪个技能？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use the embo journal for this task
   - Help me apply the embo journal to my current project
-name_zh: "EMBO 期刊匹配"
+name_zh: "《The EMBO Journal》期刊匹配"
 description_zh: "判断机制性分子生物学稿件是否适合投 EMBO Press 旗舰刊 The EMBO Journal：覆盖细胞与分子生物学、结构生物学和遗传学，要求清晰的概念性推进，说明透明同行评审模式、证据门槛与过程要求。"
 examples_zh:
   - "这篇研究细胞信号通路的机制论文适合投 The EMBO Journal 吗"

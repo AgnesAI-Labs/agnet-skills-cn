@@ -14,7 +14,7 @@ tags:
 examples:
   - Use finman workflow for this task
   - Help me apply finman workflow to my current project
-name_zh: "财务管理项目流程"
+name_zh: "《Financial Management》项目流程"
 description_zh: "Financial Management 投稿的工作流路由，按稿件所处阶段提示应调用哪个 finman 子技能，从选题、识别、稳健性到审稿回复排好顺序。"
 examples_zh:
   - "我的 Financial Management 稿件刚定好题目，接下来该依次做哪些步骤？"

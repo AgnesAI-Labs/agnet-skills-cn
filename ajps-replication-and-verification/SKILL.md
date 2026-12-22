@@ -15,8 +15,8 @@ tags:
 examples:
   - Use ajps replication and verification for this task
   - Help me apply ajps replication and verification to my current project
-name_zh: "美国政治学杂志复现与核验"
-description_zh: "构建《美国政治学杂志》（AJPS）的复现包，满足其强制性的出版前第三方核验：独立核验者会实际重跑存放的代码并核对正文数字，材料需上传 Harvard Dataverse 的 AJPS Dataverse，不通过就不发表。"
+name_zh: "《American Journal of Political Science》复现与核验"
+description_zh: "构建《American Journal of Political Science》（AJPS）的复现包，满足其强制性的出版前第三方核验：独立核验者会实际重跑存放的代码并核对正文数字，材料需上传 Harvard Dataverse 的 AJPS Dataverse，不通过就不发表。"
 examples_zh:
   - "帮我把 AJPS 论文的代码和数据整理成能通过第三方出版前核验的复现包"
   - "AJPS 要求材料上传到 Harvard Dataverse，受限数据该怎么处理才能通过核验？"

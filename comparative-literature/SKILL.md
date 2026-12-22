@@ -14,7 +14,7 @@ tags:
 examples:
   - Use comparative literature for this task
   - Help me apply comparative literature to my current project
-name_zh: "比较文学期刊匹配"
+name_zh: "《Comparative Literature》期刊匹配"
 description_zh: "判断跨国别、跨语言、翻译接受或世界文学稿件是否适合投 Duke University Press 为美国比较文学学会出版的 Comparative Literature，强调论证必须真正依赖比较并掌握原文语言，涵盖体例、双盲规范与直接拒稿风险。"
 examples_zh:
   - "我这篇中法小说翻译接受比较的论文适合投 Comparative Literature 吗？"

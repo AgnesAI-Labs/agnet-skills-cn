@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas figures for this task
   - Help me apply pnas figures to my current project
-name_zh: "PNAS 图表制作"
+name_zh: "《Proceedings of the National Academy of Sciences》图表制作"
 description_zh: "定稿 PNAS 的图表呈现：按约 9、11.4、18 厘米栏宽设计，保证最小字号可读，展示原始数据点和 n 及误差棒定义，提供比例尺，使用色盲友好配色，并核对图例结构与图像完整性。"
 examples_zh:
   - "帮我按 PNAS 的栏宽和字体要求检查所有图表的可读性"

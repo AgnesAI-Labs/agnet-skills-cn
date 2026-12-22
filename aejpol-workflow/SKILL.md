@@ -14,8 +14,8 @@ tags:
 examples:
   - Use aejpol workflow for this task
   - Help me apply aejpol workflow to my current project
-name_zh: "AEJ 经济政策项目流程"
-description_zh: "《美国经济杂志：经济政策》（AEJ: Economic Policy）投稿的流程路由：根据当前阶段指向相应的 aejpol-* 子技能，串起从选题、识别、福利模型、稳健性到投稿和修回的路径，不替代专项技能。"
+name_zh: "《American Economic Journal: Economic Policy》项目流程"
+description_zh: "《American Economic Journal: Economic Policy》（AEJ: Economic Policy）投稿的流程路由：根据当前阶段指向相应的 aejpol-* 子技能，串起从选题、识别、福利模型、稳健性到投稿和修回的路径，不替代专项技能。"
 examples_zh:
   - "刚开始做一篇 AEJ Policy 的实证论文，流程上先做哪一步？"
   - "稿件进入 R&R 了，AEJ Policy 流程里接下来该用哪些技能？"

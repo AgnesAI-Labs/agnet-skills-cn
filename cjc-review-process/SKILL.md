@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cjc review process for this task
   - Help me apply cjc review process to my current project
-name_zh: "计算机学报审稿流程"
+name_zh: "《计算机学报》审稿流程"
 description_zh: "解释《计算机学报》三审制审稿流程：编辑初审的退稿理由、2–3 名专家双盲外审、多轮复审退修与重新送审、主编终审，以及约 3–4 个月首轮、全程约半年的经验周期和作者在各环节可用的杠杆。"
 examples_zh:
   - "我的稿子投计算机学报两周了，帮我按三审制流程判断现在到哪个环节"

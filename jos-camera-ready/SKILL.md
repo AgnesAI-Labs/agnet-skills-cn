@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jos camera ready for this task
   - Help me apply jos camera ready to my current project
-name_zh: "软件学报录用定稿"
+name_zh: "《软件学报》录用定稿"
 description_zh: "《软件学报》录用后的定稿、校样与清样指导：按 2021 版模板终排、终校中英文摘要和关键词、复核 GB/T 7714 参考文献、检查图表清晰度与版权、核对作者与基金信息，并处理校样勘误、版面费和版权协议。"
 examples_zh:
   - "《软件学报》稿件录用了，帮我把中英文摘要、参考文献和 2021 版模板逐项核对"

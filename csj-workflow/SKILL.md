@@ -14,7 +14,7 @@ tags:
 examples:
   - Use csj workflow for this task
   - Help me apply csj workflow to my current project
-name_zh: "计算机科学投稿流程"
+name_zh: "《计算机科学》投稿流程"
 description_zh: "把《计算机科学》的 12 个 csj-* 技能串成从选题到见刊的端到端流水线：选题定位→写作体例→相关工作→实验→可复现/补充材料/代码数据可用性→投稿→审稿→修回→定稿，标明各阶段产出、依赖顺序和关口检查，用于判断下一步该调用哪个技能。"
 examples_zh:
   - "我刚有《计算机科学》的初稿，帮我看现在该从哪个 csj 技能开始做"

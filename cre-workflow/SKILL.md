@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cre workflow for this task
   - Help me apply cre workflow to my current project
-name_zh: "中国农村经济投稿流程"
+name_zh: "《中国农村经济》投稿流程"
 description_zh: "《中国农村经济》投稿的总路由，按当前症状把用户分派到对应的 cre-* 子技能，并串起从选题、识别、机制、写作到回复的完整稿件流程。"
 examples_zh:
   - "我有一份三农初稿，帮我判断现在最大的瓶颈该用哪个 cre 子技能"

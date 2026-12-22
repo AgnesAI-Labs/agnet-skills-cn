@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jel comprehensiveness and balance for this task
   - Help me apply jel comprehensiveness and balance to my current project
-name_zh: "经济文献杂志全面性与平衡"
-description_zh: "校准《经济文献杂志》综述的覆盖完整性与选择性，对学派、作者和学术争议保持公正，避免过度突出作者自己的研究，按重要性分层组织文献引用。"
+name_zh: "《Journal of Economic Literature》全面性与平衡"
+description_zh: "校准《Journal of Economic Literature》综述的覆盖完整性与选择性，对学派、作者和学术争议保持公正，避免过度突出作者自己的研究，按重要性分层组织文献引用。"
 examples_zh:
   - "审稿人说我的综述偏向我自己的研究，帮我审计引用和立场"
   - "这个领域学派争论很大，帮我检查综述对各方是否公平全面"

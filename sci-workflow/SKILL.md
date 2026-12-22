@@ -14,7 +14,7 @@ tags:
 examples:
   - Use sci workflow for this task
   - Help me apply sci workflow to my current project
-name_zh: "《科学》项目流程"
+name_zh: "《Science》项目流程"
 description_zh: "为 Science（AAAS）稿件做阶段路由：从意义检验、贡献框定、正文与图表、数据统计到审稿回复，判断当前该用哪个 sci-* 子技能。"
 examples_zh:
   - "我准备投 Science，现在到哪一步了，接下来该做什么？"

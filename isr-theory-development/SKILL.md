@@ -15,7 +15,7 @@ tags:
 examples:
   - Use isr theory development for this task
   - Help me apply isr theory development to my current project
-name_zh: "ISR 理论构建"
+name_zh: "《Information Systems Research》理论构建"
 description_zh: "构建或细化 ISR 稿件的理论机制：实证研究推导行为假设，建模研究给出解析命题或均衡预测，始终围绕 IT 制品和跨分析层次的社会技术互构关系，把描述性预测升级为有机制的理论。"
 examples_zh:
   - "我的 ISR 稿件只有 IT 使用与绩效的描述性预测，帮我补上理论机制和假设"

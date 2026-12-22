@@ -15,7 +15,7 @@ tags:
 examples:
   - Use orgsci tables figures for this task
   - Help me apply orgsci tables figures to my current project
-name_zh: "组织科学图表制作"
+name_zh: "《Organization Science》图表制作"
 description_zh: "制作 Organization Science 的展示项：质性研究的数据结构图与过程模型、定量研究的相关系数表、结果表和交互图，以及模拟与网络图，统一遵循 INFORMS 版式、自解释标题和注释。技能会检查图表是否计入约 50 页篇幅、是否应移入独立匿名附录。"
 examples_zh:
   - "审稿人看不懂我的质性数据结构和过程模型图，帮我按 Organization Science 版式重做"

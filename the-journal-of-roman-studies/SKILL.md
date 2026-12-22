@@ -15,8 +15,8 @@ tags:
 examples:
   - Use the journal of roman studies for this task
   - Help me apply the journal of roman studies to my current project
-name_zh: "罗马研究杂志期刊匹配"
-description_zh: "判断罗马史、考古、铭文学、文学与物质文化稿件是否适合投《罗马研究杂志》（JRS）：该刊要求基于一手证据的论证，考察铭文与考古材料、原文语言功底、古典学体例与匿名规范以及投稿前核查事项。"
+name_zh: "《The Journal of Roman Studies》期刊匹配"
+description_zh: "判断罗马史、考古、铭文学、文学与物质文化稿件是否适合投《The Journal of Roman Studies》（JRS）：该刊要求基于一手证据的论证，考察铭文与考古材料、原文语言功底、古典学体例与匿名规范以及投稿前核查事项。"
 examples_zh:
   - "这篇用铭文材料研究罗马帝国行省社会的论文适合投 JRS 吗"
   - "按《罗马研究杂志》的一手证据要求帮我检查这篇罗马考古稿件的论证"

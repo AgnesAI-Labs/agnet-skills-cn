@@ -14,7 +14,7 @@ tags:
 examples:
   - Use aejmac writing style for this task
   - Help me apply aejmac writing style to my current project
-name_zh: "AEJ 宏观经济学写作规范"
+name_zh: "《American Economic Journal: Macroeconomics》写作规范"
 description_zh: "按 AEA 文风和广泛兴趣宏观的行文弧线修订 AEJ: Macro 稿件的摘要与引言：先用一般宏观经济学家能懂的语言提出问题和核心数量，再展开 DSGE 符号或 SVAR 方法，并遵守不超过 100 词的摘要限制。"
 examples_zh:
   - "帮我重写 AEJ Macro 引言，先讲清宏观问题再上模型符号"

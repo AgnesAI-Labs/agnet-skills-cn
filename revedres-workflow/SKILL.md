@@ -14,8 +14,8 @@ tags:
 examples:
   - Use revedres workflow for this task
   - Help me apply revedres workflow to my current project
-name_zh: "RER 教育研究评论项目流程"
-description_zh: "为《教育研究评论》（RER）综述、元分析或批判性整合综述做全流程导航，从选题、预注册、检索综合到修订回复，指出当前该用哪个 revedres 子技能。"
+name_zh: "《Review of Educational Research》项目流程"
+description_zh: "为《Review of Educational Research》（RER）综述、元分析或批判性整合综述做全流程导航，从选题、预注册、检索综合到修订回复，指出当前该用哪个 revedres 子技能。"
 examples_zh:
   - "我刚开始写一篇 RER 综述，该按什么顺序推进？"
   - "RER 稿子改到一半，帮我判断下一步该用哪个技能"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use anmath writing style for this task
   - Help me apply anmath writing style to my current project
-name_zh: "数学年刊写作严谨性"
+name_zh: "《Annals of Mathematics》写作严谨性"
 description_zh: "打磨 Annals of Mathematics 纯数学稿件的文字与严谨性：消除缺口、去掉「clearly」「it is easy to see」这类含糊说法、精确使用量词并统一数学英语风格，适合证明与架构定稿后的后期。"
 examples_zh:
   - "我的证明里写了不少『显然成立』，帮我逐条检查是否真的成立并改写"

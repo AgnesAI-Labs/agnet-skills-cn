@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jaar theory and method for this task
   - Help me apply jaar theory and method to my current project
-name_zh: "JAAR 理论与方法"
+name_zh: "《Journal of the American Academy of Religion》理论与方法"
 description_zh: "阐明 JAAR 论文的理论与方法：该刊看重有方法自觉、反思性和非宗派立场的宗教研究，并专门发表关于宗教研究方法的文章；本技能让理论框架和方法成为论证的承重部分，不负责收集史料。"
 examples_zh:
   - "JAAR 审稿人说方法交代不清，帮我写清楚我的理论框架和反思性立场"

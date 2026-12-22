@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jama submission for this task
   - Help me apply jama submission to my current project
-name_zh: "JAMA 投稿检查"
+name_zh: "《JAMA》投稿检查"
 description_zh: "执行 JAMA 投前最终检查，核对字数与格式上限、必需声明、报告清单和流程图文件、披露信息及投稿系统步骤；只核查完整性，不撰写或分析内容。"
 examples_zh:
   - "明天要投 JAMA，帮我做提交前最后检查：字数、声明、清单和流程图文件"

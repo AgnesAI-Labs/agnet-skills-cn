@@ -15,8 +15,8 @@ tags:
 examples:
   - Use soctheory literature positioning for this task
   - Help me apply soctheory literature positioning to my current project
-name_zh: "社会学理论文献定位"
-description_zh: "把《社会学理论》稿件放进它所延续、挑战或综合的理论传统与学术对话中，避免把参考文献排成扁平清单或误认近亲期刊，并在选文上理解 ST 与其他社会学刊的归属差别。"
+name_zh: "《Sociological Theory》文献定位"
+description_zh: "把《Sociological Theory》稿件放进它所延续、挑战或综合的理论传统与学术对话中，避免把参考文献排成扁平清单或误认近亲期刊，并在选文上理解 ST 与其他社会学刊的归属差别。"
 examples_zh:
   - "帮我按 ST 的文献定位写清我的理论在跟哪些传统对话"
   - "审稿人问我在跟谁的理论争辩，帮我梳理并重写定位段"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use imfer submission for this task
   - Help me apply imfer submission to my current project
-name_zh: "IMF Economic Review 投稿检查"
+name_zh: "《IMF Economic Review》投稿检查"
 description_zh: "通过 Editorial Manager 提交 IMF Economic Review 前的最终预检：双盲匿名、斜体摘要与 JEL 代码、Chicago 引注体例、独立作者简介文件和数据可用性声明，确保主文件不泄露作者身份。"
 examples_zh:
   - "明天要交 IMF Economic Review，帮我检查匿名、斜体摘要和 JEL 代码有没有遗漏"

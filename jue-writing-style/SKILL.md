@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jue writing style for this task
   - Help me apply jue writing style to my current project
-name_zh: "城市经济学杂志写作规范"
-description_zh: "当《城市经济学杂志》（JUE）稿件把空间机制埋在数据和方法里、摘要和引言没抓住城市经济学读者时，按 JUE 的行文风格打磨表达：以空间问题开篇、一句话讲清城市机制、避免滥用空间计量术语。识别和机制确定后使用。"
+name_zh: "《Journal of Urban Economics》写作规范"
+description_zh: "当《Journal of Urban Economics》（JUE）稿件把空间机制埋在数据和方法里、摘要和引言没抓住城市经济学读者时，按 JUE 的行文风格打磨表达：以空间问题开篇、一句话讲清城市机制、避免滥用空间计量术语。识别和机制确定后使用。"
 examples_zh:
   - "我的 JUE 引言先讲数据集和方法，帮我改成以空间问题开篇"
   - "这篇摘要删掉空间二字也读得通，帮我重写突出城市经济学机制"

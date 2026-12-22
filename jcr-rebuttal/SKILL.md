@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jcr rebuttal for this task
   - Help me apply jcr rebuttal to my current project
-name_zh: "消费者研究杂志审稿回复"
+name_zh: "《Journal of Consumer Research》审稿回复"
 description_zh: "收到 Journal of Consumer Research 返修邀请后，规划修改、补跑新研究或分析、满足受邀修回阶段强制要求的透明度承诺，并为双匿名复审起草逐条回复信；需在修改真正完成后动笔。"
 examples_zh:
   - "收到 JCR 的 R&R 了，审稿人要补两个新研究，帮我规划修改并起草回复信"

@@ -15,7 +15,7 @@ tags:
 examples:
   - Use webconf camera ready for this task
   - Help me apply webconf camera ready to my current project
-name_zh: "WWW 会议最终版准备"
+name_zh: "WWW 最终版准备"
 description_zh: "录用后准备 WWW camera-ready：统一 12 页中 8 页正文的篇幅预算、去匿名与致谢恢复、ACM e-rights 与 TAPS 制作流程、ACM Open 费用、作者注册以及随最终文件提交的产物徽章申请。"
 examples_zh:
   - "WWW 录用了，12 页里只有 8 页正文，帮我把 rebuttal 里承诺的基线实验安排进篇幅"

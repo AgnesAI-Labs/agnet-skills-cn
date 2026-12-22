@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jaar sources and evidence for this task
   - Help me apply jaar sources and evidence to my current project
-name_zh: "JAAR 史料与证据"
+name_zh: "《Journal of the American Academy of Religion》史料与证据"
 description_zh: "规划 JAAR 论文的证据基础：处理经文、注疏、礼仪文本、历史档案、物质与视觉材料及民族志田野等一手材料，确保史料选择、运用与论证主张相匹配，讲清人文研究的来源透明性，不涉及统计。"
 examples_zh:
   - "帮我梳理这篇 JAAR 论文要用的经文本、历史档案和田野记录，并说明选择依据"

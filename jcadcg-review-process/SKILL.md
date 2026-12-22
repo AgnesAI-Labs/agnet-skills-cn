@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jcadcg review process for this task
   - Help me apply jcadcg review process to my current project
-name_zh: "计算机辅助设计与图形学学报审稿流程"
+name_zh: "《计算机辅助设计与图形学学报》审稿流程"
 description_zh: "梳理《计算机辅助设计与图形学学报》从编辑初审、双盲专家外审、复审退修到栏目主编组织编委终审的评审链路，说明综述稿一般由 3~4 名专家审阅、大修与小修的重新送审规则、初审退稿常见理由以及在线系统状态如何解读。"
 examples_zh:
   - "我的稿件在《计算机辅助设计与图形学学报》投稿系统里显示退修，接下来流程是什么？"

@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas data for this task
   - Help me apply pnas data to my current project
-name_zh: "PNAS 数据与代码可用性"
+name_zh: "《Proceedings of the National Academy of Sciences》数据与代码可用性"
 description_zh: "为 PNAS 论文撰写数据可用性声明和存储计划：投稿时必须把数据存入认可仓库并给出登录号或 DOI，代码需公开并归档，材料和试剂要有共享方案，不能只写“按要求提供”。"
 examples_zh:
   - "帮我写 PNAS 的数据可用性声明，并把数据存储仓库和登录号规划好"

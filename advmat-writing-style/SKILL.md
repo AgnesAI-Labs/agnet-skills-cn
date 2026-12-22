@@ -14,7 +14,7 @@ tags:
 examples:
   - Use advmat writing style for this task
   - Help me apply advmat writing style to my current project
-name_zh: "先进材料写作规范"
+name_zh: "《Advanced Materials》写作规范"
 description_zh: "按 Wiley 与 Advanced Materials 的文风打磨稿件语言：追求简洁高信息量的叙事、准确的材料命名与单位，让论证（结构→性能→功能）而非实验流水账引导读者，兼顾跨材料子领域的可读性。"
 examples_zh:
   - "帮我把这段 Advanced Materials 实验描述从流水账改成有论证的叙述"

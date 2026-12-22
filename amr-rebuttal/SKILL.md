@@ -14,7 +14,7 @@ tags:
 examples:
   - Use amr rebuttal for this task
   - Help me apply amr rebuttal to my current project
-name_zh: "管理学会评论审稿回复"
+name_zh: "《Academy of Management Review》审稿回复"
 description_zh: "为 AMR 的修改重投（R&R）撰写回复文件，逐条展示理论确实被强化而非只是辩护；提醒先修改稿件理论再写回复信。"
 examples_zh:
   - "收到 AMR 的 R&R，我改完理论后帮我写逐条回复审稿人的文件"

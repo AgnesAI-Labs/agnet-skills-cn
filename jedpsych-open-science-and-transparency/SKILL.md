@@ -16,8 +16,8 @@ tags:
 examples:
   - Use jedpsych open science and transparency for this task
   - Help me apply jedpsych open science and transparency to my current project
-name_zh: "教育心理学杂志开放科学与透明度"
-description_zh: "按 APA 透明与开放框架准备《教育心理学杂志》的透明与开放小节：说明数据、材料和代码是否存入带持久标识符的可信仓库，处理预注册披露与开放科学徽章，并保证盲审时链接匿名。"
+name_zh: "《Journal of Educational Psychology》开放科学与透明度"
+description_zh: "按 APA 透明与开放框架准备《Journal of Educational Psychology》的透明与开放小节：说明数据、材料和代码是否存入带持久标识符的可信仓库，处理预注册披露与开放科学徽章，并保证盲审时链接匿名。"
 examples_zh:
   - "教育心理学杂志要求的透明与开放小节该怎么写，帮我理清数据和代码的存放说明"
   - "我的数据不能公开，怎么在教育心理学杂志稿件里合规地说明并申请开放科学徽章"

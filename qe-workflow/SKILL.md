@@ -14,8 +14,8 @@ tags:
 examples:
   - Use qe workflow for this task
   - Help me apply qe workflow to my current project
-name_zh: "QE 定量经济学项目流程"
-description_zh: "《定量经济学》（QE）投稿的项目导航：根据当前稿件所处阶段指出下一步该调用哪个 qe-* 子技能，从选题定位、写作规范、图表到投稿检查与审稿回复按顺序推进。只做技能路由与阶段排序，不替代各个专项技能。"
+name_zh: "《Quantitative Economics》项目流程"
+description_zh: "《Quantitative Economics》（QE）投稿的项目导航：根据当前稿件所处阶段指出下一步该调用哪个 qe-* 子技能，从选题定位、写作规范、图表到投稿检查与审稿回复按顺序推进。只做技能路由与阶段排序，不替代各个专项技能。"
 examples_zh:
   - "我开始准备 QE 投稿了，现在这个阶段该用哪个 qe 子技能？"
   - "从选题到审稿回复，QE 这一套流程按什么顺序推进？"

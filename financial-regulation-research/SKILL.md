@@ -15,7 +15,7 @@ tags:
 examples:
   - Use financial regulation research for this task
   - Help me apply financial regulation research to my current project
-name_zh: "金融监管研究期刊定位"
+name_zh: "《金融监管研究》期刊定位"
 description_zh: "判断中文金融稿件是否适合投《金融监管研究》，这本原中国银监会 2012 年创办的监管专业月刊聚焦宏观审慎、系统性风险与金融科技监管，技能覆盖其不收费政策、摘要与 GB 引用体例、在线投稿核查和拒稿风险。"
 examples_zh:
   - "这篇关于银行风险处置的论文投《金融监管研究》合适吗？"

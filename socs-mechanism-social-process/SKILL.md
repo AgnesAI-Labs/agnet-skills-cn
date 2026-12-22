@@ -16,7 +16,7 @@ tags:
 examples:
   - Use socs mechanism social process for this task
   - Help me apply socs mechanism social process to my current project
-name_zh: "社会学研究社会过程与机制"
+name_zh: "《社会学研究》社会过程与机制"
 description_zh: "把回归系数或田野材料翻译成《社会学研究》要求的社会过程：讲清谁作为行动者、在何种结构条件下、经由互动、制度、网络或文化等什么机制，产生何种社会后果并再生产或瓦解何种结构。"
 examples_zh:
   - "我的回归只写了显著，帮我翻译成《社会学研究》要的社会过程解释"

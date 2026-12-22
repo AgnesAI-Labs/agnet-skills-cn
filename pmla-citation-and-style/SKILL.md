@@ -15,7 +15,7 @@ tags:
 examples:
   - Use pmla citation and style for this task
   - Help me apply pmla citation and style to my current project
-name_zh: "PMLA 引用与 MLA 格式"
+name_zh: "《PMLA》引用与 MLA 格式"
 description_zh: "按 MLA 最新版手册为 PMLA 论文处理引用格式：文内括号引用与基于核心元素模板的 Works Cited 列表，以及引文、翻译和论述性注释的规范，因为 PMLA 要求使用最新的 MLA Handbook。"
 examples_zh:
   - "帮我把 PMLA 论文的引文改成最新 MLA 格式并整理 Works Cited"

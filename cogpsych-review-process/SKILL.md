@@ -15,7 +15,7 @@ tags:
 examples:
   - Use cogpsych review process for this task
   - Help me apply cogpsych review process to my current project
-name_zh: "认知心理学审稿流程"
+name_zh: "《Cognitive Psychology》审稿流程"
 description_zh: "解释 Cognitive Psychology 的评审机制：编辑先按理论影响力做分流筛选，外审专家重点看模型设定可识别、实验能否区分解释和可复现性，以及模型驱动期刊常见的长修回周期，帮助投稿前自查和理解决定信。"
 examples_zh:
   - "帮我按 Cognitive Psychology 的审稿标准预判这篇稿子会不会在编辑初筛被拒"

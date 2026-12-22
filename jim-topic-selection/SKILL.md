@@ -15,7 +15,7 @@ tags:
 examples:
   - Use jim topic selection for this task
   - Help me apply jim topic selection to my current project
-name_zh: "国际营销学杂志选题定位"
+name_zh: "《Journal of International Marketing》选题定位"
 description_zh: "考察研究问题是否把跨国维度作为 JIM 的理论核心而非背景，并比较 JIM 与 JIBS、IMR、JWB、Journal of Marketing 等期刊的契合度。"
 examples_zh:
   - "这个题目拿掉国家差异后还讲得通，帮我判断它还能不能投 JIM"

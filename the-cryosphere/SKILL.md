@@ -13,8 +13,8 @@ tags:
 examples:
   - Use the cryosphere for this task
   - Help me apply the cryosphere to my current project
-name_zh: "冰冻圈期刊匹配"
-description_zh: "判断积雪、冰川、冻土或海冰研究是否适合投 EGU 开放获取期刊《冰冻圈》（The Cryosphere）：说明该刊交互式公开同行评审流程，考察冰冻圈研究契合度、观测与模式方法证据、行文体例等投稿要点。"
+name_zh: "《The Cryosphere》期刊匹配"
+description_zh: "判断积雪、冰川、冻土或海冰研究是否适合投 EGU 开放获取期刊《The Cryosphere》：说明该刊交互式公开同行评审流程，考察冰冻圈研究契合度、观测与模式方法证据、行文体例等投稿要点。"
 examples_zh:
   - "这篇格陵兰冰盖质量平衡的论文适合投 The Cryosphere 吗"
   - "按《冰冻圈》的公开互动评审流程帮我准备投稿和回应审稿人评论"

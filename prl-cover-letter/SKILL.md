@@ -15,7 +15,7 @@ tags:
 examples:
   - Use prl cover letter for this task
   - Help me apply prl cover letter to my current project
-name_zh: "物理评论快报投稿信"
+name_zh: "《Physical Review Letters》投稿信"
 description_zh: "为 Physical Review Letters（PRL）撰写投稿信，核心任务是向 APS 编辑论证工作为何达到重要性和广泛兴趣门槛、值得在 PRL 而非专业分刊评审，并可在信中建议或回避审稿人。只起草给编辑的论证与推荐名单，不修改正文，也不代替审稿人策略规划。"
 examples_zh:
   - "帮我给这篇 PRL 稿件写投稿信，重点讲清楚为什么重要并值得广泛关注"

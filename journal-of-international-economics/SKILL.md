@@ -15,7 +15,7 @@ tags:
 examples:
   - Use journal of international economics for this task
   - Help me apply journal of international economics to my current project
-name_zh: "JIE 国际经济学期刊匹配"
+name_zh: "《Journal of International Economics》期刊匹配"
 description_zh: "判断国际贸易或国际宏观金融稿件能否达到 Journal of International Economics（JIE）的要求：该刊同时重视贸易与开放经济宏观，看重定量贸易模型、开放宏观模型或可信实证对贸易流、汇率、资本流动等问题的推进。"
 examples_zh:
   - "这篇贸易自由化与汇率的稿子能投 Journal of International Economics 吗？"

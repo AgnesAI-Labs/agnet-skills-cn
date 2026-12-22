@@ -14,8 +14,8 @@ tags:
 examples:
   - Use phg rebuttal for this task
   - Help me apply phg rebuttal to my current project
-name_zh: "人文地理学进展审稿回复"
-description_zh: "回应《人文地理学进展》（PiHG）的大修或小修决定信：面向编辑和资深审稿人撰写逐条回复，修订重点放在强化论证和文献覆盖，而不是只改措辞。"
+name_zh: "《Progress in Human Geography》审稿回复"
+description_zh: "回应《Progress in Human Geography》（PiHG）的大修或小修决定信：面向编辑和资深审稿人撰写逐条回复，修订重点放在强化论证和文献覆盖，而不是只改措辞。"
 examples_zh:
   - "收到 Progress in Human Geography 的大修信，帮我起草给编辑和审稿人的逐条回复"
   - "帮我把 PiHG 修订说明写清楚，说明每条意见如何加强了论证和文献覆盖"

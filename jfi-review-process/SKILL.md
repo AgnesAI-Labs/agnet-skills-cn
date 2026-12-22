@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jfi review process for this task
   - Help me apply jfi review process to my current project
-name_zh: "JFI 金融中介杂志审稿流程"
-description_zh: "梳理《金融中介杂志》（JFI）的编辑流程：主动直接拒稿政策、至少一位专家参与的单盲评审、极有限的申诉路径，以及可以自行选择处理编辑的安排，帮助投稿前校准预期。"
+name_zh: "《Journal of Financial Intermediation》审稿流程"
+description_zh: "梳理《Journal of Financial Intermediation》（JFI）的编辑流程：主动直接拒稿政策、至少一位专家参与的单盲评审、极有限的申诉路径，以及可以自行选择处理编辑的安排，帮助投稿前校准预期。"
 examples_zh:
   - "投 JFI 前想弄清楚它的 desk reject 比例和单盲评审意味着什么"
   - "我该不该在投稿时指定一位处理编辑？看完审稿流程给我建议"

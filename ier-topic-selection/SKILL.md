@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ier topic selection for this task
   - Help me apply ier topic selection to my current project
-name_zh: "IER 选题定位"
+name_zh: "《International Economic Review》选题定位"
 description_zh: "判断研究问题是否足够宽泛严谨、适合投 International Economic Review，并在理论、结构宏观、计量方法或应用微观四种框架中选择定位，只做适配与范围判断，不编造证据。"
 examples_zh:
   - "我的应用微观估计结果适合投 IER 还是领域期刊？"

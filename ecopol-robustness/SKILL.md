@@ -14,7 +14,7 @@ tags:
 examples:
   - Use ecopol robustness for this task
   - Help me apply ecopol robustness to my current project
-name_zh: "经济政策稳健性检验"
+name_zh: "《Economic Policy》稳健性检验"
 description_zh: "在 Economic Policy 两位讨论人评审前组织稳健性分析：按讨论人可能提出的威胁分类，检查政策效应的规格、样本、国家或时期敏感性，以及少聚类等推断脆弱性，确保政策量级可信。"
 examples_zh:
   - "我的 EP 论文政策效应在不同国家和时期的样本下会变，帮我组织一套针对性的稳健性检验"

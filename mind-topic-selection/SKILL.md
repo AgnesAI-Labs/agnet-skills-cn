@@ -15,7 +15,7 @@ tags:
 examples:
   - Use mind topic selection for this task
   - Help me apply mind topic selection to my current project
-name_zh: "心灵选题定位"
+name_zh: "《Mind》选题定位"
 description_zh: "判断一个哲学题目是否适合投 Mind，并决定写成 full article、discussion、book review 还是 critical notice：Mind 覆盖所有哲学方向、以质量为唯一标准，核心门槛是论点清晰、重要且能在约 8000 词内严密辩护。"
 examples_zh:
   - "这个认识论想法够不够格投 Mind，还是只能写成一篇 discussion？"

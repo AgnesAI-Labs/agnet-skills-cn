@@ -14,7 +14,7 @@ tags:
 examples:
   - Use cfe heterogeneity for this task
   - Help me apply cfe heterogeneity to my current project
-name_zh: "财经研究异质性分析"
+name_zh: "《财经研究》异质性分析"
 description_zh: "为《财经研究》实证稿件设计或撰写异质性分析：按该刊读者期待给出五个维度的优先顺序（制度环境与市场化、产权与公司治理等），并要求每个切分维度都有理论依据，而不是机械地切分东中西或国企非国企。"
 examples_zh:
   - "主回归只切了东中西，按《财经研究》的维度优先级帮我重做异质性"

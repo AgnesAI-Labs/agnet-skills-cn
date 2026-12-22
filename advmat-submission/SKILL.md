@@ -14,7 +14,7 @@ tags:
 examples:
   - Use advmat submission for this task
   - Help me apply advmat submission to my current project
-name_zh: "先进材料投稿检查"
+name_zh: "《Advanced Materials》投稿检查"
 description_zh: "对 Advanced Materials 稿件做提交前最终检查：文章类型、格式与页数预算、文件清单、Supporting Information、TOC 图、ORCID 及 Wiley 投稿系统所需元数据，确认一切就绪后再上传。"
 examples_zh:
   - "今晚就要提交 Advanced Materials，帮我过一遍文件和元数据清单"

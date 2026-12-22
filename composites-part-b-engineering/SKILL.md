@@ -15,7 +15,7 @@ tags:
 examples:
   - Use composites part b engineering for this task
   - Help me apply composites part b engineering to my current project
-name_zh: "复合材料 B 辑工程期刊匹配"
+name_zh: "《Composites Part B: Engineering》期刊匹配"
 description_zh: "判断复合材料或复合结构稿件是否适合投 Elsevier 的 Composites Part B: Engineering，该刊覆盖材料与结构、力学、制造、表征、多功能与生物基复合材料；核对从材料到结构的真实复合材料科学贡献、表征验证严谨度与退稿风险。"
 examples_zh:
   - "我的碳纤维层合板失效机理研究适合投 Composites Part B 吗？"

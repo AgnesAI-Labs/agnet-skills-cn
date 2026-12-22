@@ -14,7 +14,7 @@ tags:
 examples:
   - Use pnas significance for this task
   - Help me apply pnas significance to my current project
-name_zh: "PNAS 意义声明"
+name_zh: "《Proceedings of the National Academy of Sciences》意义声明"
 description_zh: "撰写 PNAS 强制的意义声明（Significance Statement）：不超过 120 词，用连本科生都能懂的平实语言说明工作为何对科学和社会重要，区别于摘要，是 PNAS 最具特色的高价值材料。"
 examples_zh:
   - "帮我写一段 120 词以内的 PNAS Significance Statement"

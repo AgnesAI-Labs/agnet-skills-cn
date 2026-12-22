@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jmgmt data analysis for this task
   - Help me apply jmgmt data analysis to my current project
-name_zh: "管理学杂志数据分析"
-description_zh: "处理《管理学杂志》（Journal of Management，JOM）稿件的估计与结果报告难题：SEM/CFA、HLM 多层模型、回归与交互、中介和调节以及带伪影校正的元分析估计，要求报告效应量、拟合指标和不依赖星号的显著度呈现。"
+name_zh: "《Journal of Management》数据分析"
+description_zh: "处理《Journal of Management》（Journal of Management，JOM）稿件的估计与结果报告难题：SEM/CFA、HLM 多层模型、回归与交互、中介和调节以及带伪影校正的元分析估计，要求报告效应量、拟合指标和不依赖星号的显著度呈现。"
 examples_zh:
   - "审稿人质疑我的中介效应检验不合 JOM 方法标准，帮我补 bootstrap 间接效应和效应量"
   - "我的多层数据没建嵌套模型，按 JOM 的标准该怎么重跑 HLM 并报告？"

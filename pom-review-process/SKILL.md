@@ -15,8 +15,8 @@ tags:
 examples:
   - Use pom review process for this task
   - Help me apply pom review process to my current project
-name_zh: "POM 审稿流程"
-description_zh: "解释《生产与运营管理》（POM）的评审机制：按 Department 由部门编辑从筛选到终审全程负责、双盲评审、对严谨性与实践相关性的双重考核，以及拒稿后不得重投的严格规定。只解读流程与决定信，不起草回复。"
+name_zh: "《Production and Operations Management》审稿流程"
+description_zh: "解释《Production and Operations Management》（POM）的评审机制：按 Department 由部门编辑从筛选到终审全程负责、双盲评审、对严谨性与实践相关性的双重考核，以及拒稿后不得重投的严格规定。只解读流程与决定信，不起草回复。"
 examples_zh:
   - "POM 拒稿后还能重新投吗？帮我解释它的审稿流程和规则"
   - "我收到 POM 的决定信，帮我读懂部门编辑的意思和下一步"

@@ -15,8 +15,8 @@ tags:
 examples:
   - Use jais topic selection for this task
   - Help me apply jais topic selection to my current project
-name_zh: "JAIS 选题定位"
-description_zh: "判断一个研究问题是否适合《信息系统协会会刊》（JAIS）并选定七个稿件栏目之一，在理论工作开始前锁定 IS 现象、分析单元和栏目；不负责构建理论或编造引用。"
+name_zh: "《Journal of the Association for Information Systems》选题定位"
+description_zh: "判断一个研究问题是否适合《Journal of the Association for Information Systems》（JAIS）并选定七个稿件栏目之一，在理论工作开始前锁定 IS 现象、分析单元和栏目；不负责构建理论或编造引用。"
 examples_zh:
   - "我有一个 IS 新现象的研究想法，帮我判断适不适合 JAIS、该投哪个栏目"
   - "帮我判断这个题目该投 JAIS 还是 MISQ、ISR，并确定分析单元"

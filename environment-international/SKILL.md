@@ -14,7 +14,7 @@ tags:
 examples:
   - Use environment international for this task
   - Help me apply environment international to my current project
-name_zh: "环境国际期刊匹配"
+name_zh: "《Environment International》期刊匹配"
 description_zh: "判断环境暴露与健康稿件是否适合 Elsevier 的 Environment International：该刊聚焦环境暴露物与污染物、暴露组、环境流行病学和人群健康风险评估，要求人群相关的暴露—健康定量证据，覆盖空气、水、土壤、食品和建成环境。"
 examples_zh:
   - "我这项暴露组与健康风险的队列研究适合投 Environment International 吗？"

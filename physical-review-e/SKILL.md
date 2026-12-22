@@ -14,7 +14,7 @@ tags:
 examples:
   - Use physical review e for this task
   - Help me apply physical review e to my current project
-name_zh: "物理评论 E 期刊匹配"
+name_zh: "《Physical Review E》期刊匹配"
 description_zh: "判断统计、非线性、软物质或复杂系统稿件是否契合 APS 的 Physical Review E：该刊重视方法严谨和完整记录而非轰动性发现，帮助核对研究定位、定量理解标准、体例要求及直接拒稿风险。"
 examples_zh:
   - "这篇软物质颗粒流的稿子适不适合投 Physical Review E"

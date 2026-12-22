@@ -14,8 +14,8 @@ tags:
 examples:
   - Use jole writing style for this task
   - Help me apply jole writing style to my current project
-name_zh: "劳动经济学杂志写作规范"
-description_zh: "打磨《劳动经济学杂志》（JOLE）稿件的摘要（100 词以内）、引言和正文：面向一般劳动经济学读者，遵守 Chicago 作者—年份引用与 20,000 词篇幅经济，让劳动问题和主要发现尽早出现。"
+name_zh: "《Journal of Labor Economics》写作规范"
+description_zh: "打磨《Journal of Labor Economics》（JOLE）稿件的摘要（100 词以内）、引言和正文：面向一般劳动经济学读者，遵守 Chicago 作者—年份引用与 20,000 词篇幅经济，让劳动问题和主要发现尽早出现。"
 examples_zh:
   - "帮我把 JOLE 摘要压到 100 词以内并直接说出主要发现"
   - "这篇劳动经济学论文的引言太绕，按 JOLE 的风格改成先讲劳动问题和结果再展开"

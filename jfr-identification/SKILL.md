@@ -14,7 +14,7 @@ tags:
 examples:
   - Use jfr identification for this task
   - Help me apply jfr identification to my current project
-name_zh: "金融研究识别策略"
+name_zh: "《金融研究》识别策略"
 description_zh: "当《金融研究》稿件的因果识别成为瓶颈时，围绕 MPA、资管新规、LPR、注册制等政策冲击、高频货币政策意外、DID、工具变量和断点回归做设计压力测试，并给出该刊偏好的识别优先级。"
 examples_zh:
   - "我的实证只有 OLS 加控制变量，怎么用资管新规做 DID 把因果讲明白？"

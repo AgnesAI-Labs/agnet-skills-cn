@@ -15,7 +15,7 @@ tags:
 examples:
   - Use amanthro topic selection for this task
   - Help me apply amanthro topic selection to my current project
-name_zh: "美国人类学家选题定位"
+name_zh: "《American Anthropologist》选题定位"
 description_zh: "检验人类学项目是否契合 AA 及其四个领域旗舰定位，并选择合适栏目（研究论文、Vital Topics Forum、World/Public/Multimodal Anthropologies 等），看研究是否对人类学整体有意义。"
 examples_zh:
   - "我的文化遗产研究够不够 AA 的四领域分量，还是投子领域期刊更合适"

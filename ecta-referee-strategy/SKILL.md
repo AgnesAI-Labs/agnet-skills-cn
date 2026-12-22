@@ -15,7 +15,7 @@ tags:
 examples:
   - Use ecta referee strategy for this task
   - Help me apply ecta referee strategy to my current project
-name_zh: "计量经济学审稿人策略"
+name_zh: "《Econometrica》审稿人策略"
 description_zh: "在投 Econometrica 前做红队预演：从副主编和审稿人视角攻击证明缺口、一般性、有限样本证据和竞争方法，提前决定哪些内容放正文、哪些放补充材料以化解质疑。"
 examples_zh:
   - "投稿前帮我挑这篇 Econometrica 稿件的漏洞：证明哪一步最可能被审稿人抓住"

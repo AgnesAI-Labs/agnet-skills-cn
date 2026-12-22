@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arpsych literature synthesis for this task
   - Help me apply arpsych literature synthesis to my current project
-name_zh: "心理学年度评论文献综述"
-description_zh: "为《心理学年度评论》综述系统地搜集、阅读和整理文献，使覆盖既全面又跟到前沿：建立可记录的系统检索、避免只覆盖一个范式或一个实验室，并为可能的元分析保留可追溯的检索过程。"
+name_zh: "《Annual Review of Psychology》文献综述"
+description_zh: "为《Annual Review of Psychology》综述系统地搜集、阅读和整理文献，使覆盖既全面又跟到前沿：建立可记录的系统检索、避免只覆盖一个范式或一个实验室，并为可能的元分析保留可追溯的检索过程。"
 examples_zh:
   - "心理学年度评论的综述要开始读文献了，帮我设计一套可记录的系统检索方案"
   - "帮我检查我的心理学综述笔记是不是漏掉了其他范式或实验室的重要工作"

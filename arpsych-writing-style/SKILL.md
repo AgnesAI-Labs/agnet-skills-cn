@@ -14,8 +14,8 @@ tags:
 examples:
   - Use arpsych writing style for this task
   - Help me apply arpsych writing style to my current project
-name_zh: "心理学年度评论写作规范"
-description_zh: "按《心理学年度评论》的权威而平易的语体打磨稿件：让子领域外的心理学家读得懂又有分析锋芒，写好摘要和引言，避免既像只给同行看的密实专论又像没有分析锋芒的闲聊式综述。"
+name_zh: "《Annual Review of Psychology》写作规范"
+description_zh: "按《Annual Review of Psychology》的权威而平易的语体打磨稿件：让子领域外的心理学家读得懂又有分析锋芒，写好摘要和引言，避免既像只给同行看的密实专论又像没有分析锋芒的闲聊式综述。"
 examples_zh:
   - "帮我把这篇心理学年度评论综述改成既权威又好读的语体"
   - "心理学年度评论的摘要和引言该怎么写才能吸引全领域的读者？"

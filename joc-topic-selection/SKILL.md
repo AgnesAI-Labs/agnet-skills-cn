@@ -15,8 +15,8 @@ tags:
 examples:
   - Use joc topic selection for this task
   - Help me apply joc topic selection to my current project
-name_zh: "传播学杂志选题定位"
-description_zh: "判断一个传播学项目是否适合国际传播学会的旗舰刊《传播学杂志》（JoC），以及该投原创文章还是 JoC Forum；该刊看重跨传播学研究的普遍意义，而不是单平台的新奇性。"
+name_zh: "《Journal of Communication》选题定位"
+description_zh: "判断一个传播学项目是否适合国际传播学会的旗舰刊《Journal of Communication》（JoC），以及该投原创文章还是 JoC Forum；该刊看重跨传播学研究的普遍意义，而不是单平台的新奇性。"
 examples_zh:
   - "我研究的是某个短视频平台的用户行为，够不够 JoC 的普遍传播学意义？"
   - "帮我判断这篇传播学稿件该投 JoC 的原创研究还是 JoC Forum"

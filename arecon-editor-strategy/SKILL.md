@@ -15,8 +15,8 @@ tags:
 examples:
   - Use arecon editor strategy for this task
   - Help me apply arecon editor strategy to my current project
-name_zh: "经济学年度评论编辑沟通"
-description_zh: "处理与《经济学年度评论》编辑委员会及 Annual Reviews 制作团队的关系：商定约稿范围、预判综述审稿人的关注点、应对编辑要求扩写或删减，并厘清委员会评审节奏与年度卷制作周期。"
+name_zh: "《Annual Review of Economics》编辑沟通"
+description_zh: "处理与《Annual Review of Economics》编辑委员会及 Annual Reviews 制作团队的关系：商定约稿范围、预判综述审稿人的关注点、应对编辑要求扩写或删减，并厘清委员会评审节奏与年度卷制作周期。"
 examples_zh:
   - "经济学年度评论邀请我写综述，编辑让我调整覆盖范围，怎么回信谈范围？"
   - "Annual Reviews 的制作编辑和编辑委员会分别管什么，交稿前后该找谁沟通？"

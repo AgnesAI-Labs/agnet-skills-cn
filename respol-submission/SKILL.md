@@ -14,7 +14,7 @@ tags:
 examples:
   - Use respol submission for this task
   - Help me apply respol submission to my current project
-name_zh: "研究政策投稿检查"
+name_zh: "《Research Policy》投稿检查"
 description_zh: "通过 Elsevier 投稿系统提交 Research Policy（RP）前的最终检查：选择全文还是 Research Note、核对篇幅和摘要限制、完成双盲匿名与单独标题页、准备数据与代码声明，并避免落入范围不符的编辑初筛。"
 examples_zh:
   - "明天要往 Elsevier 系统交 Research Policy 稿子，帮我检查双盲匿名和篇幅限制"

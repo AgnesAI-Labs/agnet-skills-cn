@@ -15,7 +15,7 @@ tags:
 examples:
   - Use io literature positioning for this task
   - Help me apply io literature positioning to my current project
-name_zh: "国际组织文献定位"
+name_zh: "《International Organization》文献定位"
 description_zh: "把 International Organization 稿件放进国际关系学科的真实争论中定位，而非堆砌引用：需要回应理性主义、建构主义、制度主义、IPE 与安全等传统中最接近的先行研究，并保持双盲自引。"
 examples_zh:
   - "IO 审稿人说我没参与国际关系理论讨论，帮我重写贡献段和文献定位"

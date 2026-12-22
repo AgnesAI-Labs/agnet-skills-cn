@@ -14,7 +14,7 @@ tags:
 examples:
   - Use bjps theory building for this task
   - Help me apply bjps theory building to my current project
-name_zh: "BJPS 理论构建"
+name_zh: "《British Journal of Political Science》理论构建"
 description_zh: "把 British Journal of Political Science 稿件的经验结果提升为可跨国家、案例和子领域使用的理论论证，明确机制、范围条件和可观察推论，适用于形式模型、实证、解释或规范研究。"
 examples_zh:
   - "我的 BJPS 论文结果不错但理论一般，帮我构建更通用的论证"
