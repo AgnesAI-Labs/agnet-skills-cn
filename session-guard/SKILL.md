@@ -1,5 +1,6 @@
 ---
 name: session-guard
+name_ar: "حارس الجلسة"
 description: >-
   Use when working on complex multi-step tasks, when a session is getting long
   (40+ tool calls), when the agent starts ignoring rules it followed earlier,
@@ -12,6 +13,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - session
   - guard
@@ -19,11 +21,15 @@ examples:
   - Use session guard for this task
   - Help me apply session guard to my current project
 name_zh: "长会话防漂移守卫"
+description_ar: "استخدمه في المهام المعقدة متعددة الخطوات، أو عندما تطول الجلسة (40+ استدعاء أداة)، أو عندما يبدأ الوكيل بتجاهل القواعد التي اتبعها سابقًا، أو عند انحراف الاصطلاحات، أو عندما تبدو جودة المخرجات متدهورة، أو بعد أي حدث ضغط للسياق. يمنع تلف الجلسات الطويلة وفقدان الذاكرة بعد ضغط السياق من خلال فرض السلوك ذاتيًا."
 description_zh: >-
   针对 40 次以上工具调用的复杂长会话，通过行为自律协议防止规则遗忘、约定漂移和输出质量下降，并在上下文压缩前后锚定关键约束以避免失忆。
 examples_zh:
   - "这次任务已经跑了很久，帮我检查会话状态并重新锚定关键规则"
   - "上下文刚被压缩过，帮我把之前定下的命名和测试约定恢复出来"
+examples_ar:
+  - "استخدم حارس الجلسة لهذه المهمة"
+  - "ساعدني في تطبيق حارس الجلسة على مشروعي الحالي"
 ---
 
 # Session Guard

@@ -1,5 +1,6 @@
 ---
 name: "informs-journal-on-computing"
+name_ar: "INFORMS Journal on Computing"
 description: >-
   Use when targeting INFORMS Journal on Computing (IJOC) or deciding whether an algorithms / optimization / computational-methods / ML-for-OR manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - informs
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use informs journal on computing for this task
   - Help me apply informs journal on computing to my current project
 name_zh: "《INFORMS Journal on Computing》期刊匹配"
+description_ar: "يُستخدم عند استهداف INFORMS Journal on Computing (IJOC) أو عند تقرير مدى ملاءمة مخطوطة في الخوارزميات/التحسين/الطرق الحاسوبية/التعلم الآلي لبحوث العمليات لهذه الدورية. يرمّز ملاءمة الدورية وتأطيرها ومعيار المنهج والدليل وأسلوب الدورية وإعادة التحقق من الإرسال الرسمي واستراتيجيات الرفض المكتبي."
 description_zh: "判断算法、优化、计算方法或机器学习与运筹交叉的稿件是否适合投 INFORMS Journal on Computing（IJOC）：看重可计算贡献而非单纯建模或应用，并核对期刊定位、证据门槛与投稿要求。"
 examples_zh:
   - "我的组合优化算法论文适合投 IJOC 吗？"
   - "IJOC 对计算贡献的要求到底指什么，帮我判断这篇新启发式算法的定位"
+examples_ar:
+  - "استخدم INFORMS Journal on Computing لهذه المهمة"
+  - "ساعدني في تطبيق INFORMS Journal on Computing على مشروعي الحالي"
 ---
 
 # INFORMS Journal on Computing (informs-journal-on-computing)

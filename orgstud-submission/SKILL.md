@@ -1,5 +1,6 @@
 ---
 name: "orgstud-submission"
+name_ar: "الإرسال إلى OrgStud"
 description: >-
   Use when running the final pre-submission preflight for Organization Studies (OS) via ScholarOne — double-anonymization, the 13,000-word cap, the 300-word unstructured abstract, the keyword rule, and SAGE house format. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use orgstud submission for this task
   - Help me apply orgstud submission to my current project
 name_zh: "《Organization Studies》投稿检查"
+description_ar: "استخدمه عند إجراء الفحص المسبق النهائي قبل الإرسال إلى Organization Studies (OS) عبر ScholarOne — إخفاء الهوية المزدوج، وحد 13,000 كلمة، والملخص غير المنظم من 300 كلمة، وقاعدة الكلمات المفتاحية، وتنسيق SAGE. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在通过 ScholarOne 投递《Organization Studies》前做最后预检：核对双盲匿名、1.3 万词上限、300 词非结构式摘要、关键词规则与 SAGE 格式，并确认需上传的文件与字段。"
 examples_zh:
   - "我明天要在 ScholarOne 提交 Organization Studies 的稿子，帮我做最后一次投稿前检查"
   - "核对我的 OS 稿件有没有作者信息泄露，摘要和关键词是否符合期刊要求"
+examples_ar:
+  - "استخدم الإرسال إلى OrgStud لهذه المهمة"
+  - "ساعدني في تطبيق الإرسال إلى OrgStud على مشروعي الحالي"
 ---
 
 # Submission Preflight (orgstud-submission)

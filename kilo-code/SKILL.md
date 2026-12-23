@@ -1,5 +1,6 @@
 ---
 name: kilo-code
+name_ar: "Kilo Code للبرمجة بالذكاء الاصطناعي"
 description: >-
   Kilo Code is an open-source AI coding agent that runs in the terminal, VS Code
   and JetBrains, reads and edits a codebase, runs commands, and works with 500+
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - coding-agent
   - cli
@@ -24,11 +26,15 @@ examples:
   - Use kilo code for this task
   - Help me apply kilo code to my current project
 name_zh: "Kilo Code 编程智能体"
+description_ar: "Kilo Code وكيل برمجي بالذكاء الاصطناعي مفتوح المصدر يعمل في الطرفية وVS Code وJetBrains، ويقرأ قاعدة الشيفرة ويحرّرها، ويشغّل الأوامر، ويعمل مع أكثر من 500 نموذج من أي مزوّد، بما في ذلك Ollama المحلي. استخدمه لبرمجة واجهة `kilo` CLI: مهام `kilo run` لمرة واحدة، ووظائف CI عبر `--auto`، وإعداد المزوّد والنموذج في `kilo.jsonc`، وقواعد الصلاحيات، والوكلاء المخصصين في `.kilo/agents/`. محفزات: «set up Kilo Code» و«kilo run in CI» و«use Kilo with Ollama» و«Kilo custom agent» و«open-source coding agent that works with any model»."
 description_zh: >-
   Kilo Code 是开源 AI 编程代理，可在终端、VS Code 和 JetBrains 中读写代码、执行命令，支持 500 多种模型包括本地 Ollama，涵盖 kilo CLI、CI 自动化和自定义代理配置。
 examples_zh:
   - "配置 Kilo Code 用本地 Ollama 模型，离线帮我重构这个模块"
   - "在 GitHub Actions 里用 kilo run --auto 自动修复失败的测试"
+examples_ar:
+  - "استخدم Kilo Code للبرمجة بالذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق Kilo Code للبرمجة بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # Kilo Code — open-source coding agent for the terminal and the IDE

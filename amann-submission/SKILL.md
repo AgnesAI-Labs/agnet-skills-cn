@@ -1,5 +1,6 @@
 ---
 name: "amann-submission"
+name_ar: "تقديم Annals"
 description: >-
   Use when running the final pre-submission preflight for an Academy of Management Annals (Annals) proposal or invited full review via the Manuscript Central portal — proposal-vs-invited-review route, deadlines, formatting, CV, and anonymity. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use amann submission for this task
   - Help me apply amann submission to my current project
 name_zh: "《Academy of Management Annals》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم مقترح أو مراجعة كاملة مدعوة إلى Academy of Management Annals (Annals) عبر بوابة Manuscript Central — مسار المقترح مقابل المراجعة المدعوة، والمواعيد، والتنسيق، والسيرة الذاتية، وإخفاء الهوية. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 Manuscript Central 上为管理学会年鉴的提案或受邀完整综述做提交前检查，涵盖路线选择、截止日期、格式、简历与匿名要求，确认门户所需文件。"
 examples_zh:
   - "快到 Annals 提案截止了，帮我检查上传到 Manuscript Central 的文件是否齐全"
   - "提案通过后要交完整综述，帮我核对这次投稿的格式和匿名要求"
+examples_ar:
+  - "استخدم تقديم Annals لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Annals على مشروعي الحالي"
 ---
 
 # Submission Preflight (amann-submission)

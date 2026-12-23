@@ -1,5 +1,6 @@
 ---
 name: "revedres-tables-figures"
+name_ar: "RER — الجداول والأشكال"
 description: >-
   Use when designing the PRISMA flow diagram, forest/funnel plots, and coding/evidence tables for a Review of Educational Research (RER) review or meta-analysis. Builds exhibits that carry the synthesis; it does not run the analyses (revedres-comprehensiveness-and-balance) or settle reproducibility of the underlying data (revedres-transparency-and-reproducibility).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use revedres tables figures for this task
   - Help me apply revedres tables figures to my current project
 name_zh: "《Review of Educational Research》图表制作"
+description_ar: "يُستخدم عند تصميم مخطط PRISMA الانسيابي، ومخططات الغابة/القمع، وجداول الترميز/الأدلة لمراجعة أو تحليل ميتا في Review of Educational Research (RER). يبني المعروضات التي تحمل التوليف؛ ولا يجري التحليلات (revedres-comprehensiveness-and-balance) ولا يحسم قابلية تكرار البيانات الأساسية (revedres-transparency-and-reproducibility)."
 description_zh: "为《Review of Educational Research》（RER）综述和元分析设计能承载综合结论的图表：PRISMA 流程图、森林图与漏斗图，以及研究特征表和证据分级表。"
 examples_zh:
   - "帮我给 RER 元分析设计一张森林图和 PRISMA 流程图"
   - "我的综述表格只是罗列研究，怎么改成能横向比较的图表？"
+examples_ar:
+  - "استخدم RER — الجداول والأشكال لهذه المهمة"
+  - "ساعدني في تطبيق RER — الجداول والأشكال على مشروعي الحالي"
 ---
 
 # Tables & Figures (revedres-tables-figures)

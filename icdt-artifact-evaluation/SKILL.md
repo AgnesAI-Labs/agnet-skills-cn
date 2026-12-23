@@ -1,5 +1,6 @@
 ---
 name: "icdt-artifact-evaluation"
+name_ar: "تقييم مواد ICDT"
 description: >-
   Use when preparing the "artifact" of an ICDT (International Conference on Database Theory) paper, which at a pure-theory venue is the complete-proofs full version rather than a code package — covering why ICDT has no ACM-style artifact-badging or code-artifact track, what the marked appendix and the archived arXiv full version must contain, and (only for the rare algorithmic paper) how any code should be handled.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use icdt artifact evaluation for this task
   - Help me apply icdt artifact evaluation to my current project
 name_zh: "ICDT 产物评估"
+description_ar: "استخدمه عند إعداد «مادة» ورقة ICDT (International Conference on Database Theory)، وهي في منصة نظرية خالصة النسخة الكاملة بالأدلة الكاملة لا حزمة كود — ويغطي لماذا لا تملك ICDT مسار شارات مواد أو مواد كود على طريقة ACM، وما يجب أن يحتويه الملحق المعلّم والنسخة الكاملة المؤرشفة على arXiv، و(فقط للورقة الخوارزمية النادرة) كيف ينبغي التعامل مع أي كود."
 description_zh: "说明 ICDT 这个纯数据库理论会议没有代码产物赛道和 ACM 产物徽章，所谓产物是完整的可核查证明：明确标注的附录与归档的 arXiv 完整版需要包含哪些内容，以及少数算法类论文的代码应如何处理。"
 examples_zh:
   - "ICDT 有没有 artifact evaluation？我需要给论文准备 Docker 复现包吗？"
   - "帮我把 ICDT 论文的附录整理成审稿人能逐条核查的完整证明"
+examples_ar:
+  - "استخدم تقييم مواد ICDT لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد ICDT على مشروعي الحالي"
 ---
 
 # ICDT Artifact Evaluation

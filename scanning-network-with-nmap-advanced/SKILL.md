@@ -1,5 +1,6 @@
 ---
 name: "scanning-network-with-nmap-advanced"
+name_ar: "مسح الشبكة المتقدم باستخدام Nmap"
 description: >-
   'Performs advanced network recon using Nmap''s Scripting Engine (NSE), timing controls, firewall/IDS evasion, and structured output parsing to discover hosts, enumerate service versions, detect vulnerabilities, and fingerprint OSes. Use during authorized penetration tests or enterprise asset-discovery assessments needing scan evasion, NSE vulnerability checks, or output fed into a vulnerability management pipeline. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - network
   - nmap
@@ -16,10 +18,14 @@ examples:
   - Use scanning network with nmap advanced for this task
   - Help me apply scanning network with nmap advanced to my current project
 name_zh: "Nmap 高级网络侦察"
+description_ar: "ينفذ استطلاعًا شبكيًا متقدمًا باستخدام محرك الأوامر (NSE) في Nmap وضوابط التوقيت وتقنيات تجاوز الجدر النارية وأنظمة كشف التسلل وتحليل المخرجات المنظمة لاكتشاف المضيفين وحصر إصدارات الخدمات ورصد الثغرات وبصمات أنظمة التشغيل. يُستخدم في اختبارات الاختراق المصرح بها أو تقييمات اكتشاف أصول المؤسسات التي تحتاج إلى تجاوز الفحص أو فحوصات NSE للثغرات أو إخراج يُغذى إلى خط إدارة الثغرات."
 description_zh: "使用 Nmap 的脚本引擎（NSE）、时间控制、防火墙与 IDS 规避和结构化输出解析，发现主机、枚举服务版本、检测漏洞并识别操作系统，适用于授权渗透和企业资产发现。"
 examples_zh:
   - "用 Nmap 的 NSE 脚本对这批主机做服务版本和漏洞探测，输出成 XML"
   - "在授权测试里用 Nmap 的规避参数绕过防火墙做全端口扫描"
+examples_ar:
+  - "استخدم مسح الشبكة المتقدم باستخدام Nmap لهذه المهمة"
+  - "ساعدني في تطبيق مسح الشبكة المتقدم باستخدام Nmap على مشروعي الحالي"
 ---
 # Scanning Network with Nmap Advanced Techniques
 

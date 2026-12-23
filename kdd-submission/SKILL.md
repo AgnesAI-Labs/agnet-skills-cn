@@ -1,5 +1,6 @@
 ---
 name: "kdd-submission"
+name_ar: "التقديم إلى KDD"
 description: >-
   Use when auditing a KDD submission for readiness in either cycle, covering Research vs ADS track declaration, OpenReview profile completeness for all authors, the ACM sigconf 8-content-page budget, double-blind checks, in-paper artifact references, resubmission declarations, and desk-reject triggers specific to ACM SIGKDD.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use kdd submission for this task
   - Help me apply kdd submission to my current project
 name_zh: "KDD 投稿检查"
+description_ar: "استخدمها عند تدقيق جاهزية تقديم KDD في أي دورة، وتغطي إعلان المسار Research مقابل ADS، واكتمال ملف OpenReview لجميع المؤلفين، وميزانية ACM sigconf البالغة 8 صفحات محتوى، وفحوص المراجعة مزدوجة التعمية، والإشارات إلى المخرجات البحثية داخل الورقة، وإعلانات إعادة التقديم، ومحفزات الرفض الأولي الخاصة بـ ACM SIGKDD."
 description_zh: "在 KDD 任一投稿周期前核查投稿包，包括选择 Research 或 ADS 轨道、补全 OpenReview 作者档案、核对 ACM sigconf 8 页正文预算、双盲检查、论文内产物引用、重投声明和 KDD 特有的桌拒触发条件。"
 examples_zh:
   - "帮我按 KDD 的投稿检查表审一遍终稿 PDF"
   - "KDD 摘要截止前要先冻结作者名单，帮我逐项检查 OpenReview 资料和双盲"
+examples_ar:
+  - "استخدم التقديم إلى KDD لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى KDD على مشروعي الحالي"
 ---
 
 # KDD Submission

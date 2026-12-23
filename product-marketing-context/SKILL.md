@@ -1,5 +1,6 @@
 ---
 name: product-marketing-context
+name_ar: "سياق تسويق المنتج"
 description: >-
   Creates and maintains `.claude/product-marketing-context.md`, one sourced file
   that records what the product is, who buys it, what they use instead, the
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - positioning
   - messaging
@@ -26,11 +28,15 @@ examples:
   - Use product marketing context for this task
   - Help me apply product marketing context to my current project
 name_zh: "产品营销背景文档"
+description_ar: "ينشئ ويصون `.claude/product-marketing-context.md`، ملف واحد موثّق يسجّل ما هو المنتج ومن يشتريه وما يستخدمون بدلًا منه والدليل وراء كل ادعاء وصياغة العملاء والتسعير والأهداف، لتقرأ مهام التسويق اللاحقة حقائق بدل السؤال مجددًا أو التخمين. يصوغه من المستودع والموقع، ويقابل المستخدم لسد الثغرات، ويميّز كل عبارة بمصدرها، ويفحص الملف بسكربت. يُستخدم عندما يقول أحدهم \"أعدّ سياق التسويق\" أو \"سياق المنتج\" أو \"مستند التموضع\" أو \"سجّل رسالتنا\" أو \"أعدنا التموضع، حدّث السياق\"، أو قبل أول مهمة كتابة إعلانية أو CRO أو SEO أو بريد في المشروع."
 description_zh: >-
   创建并维护 .claude/product-marketing-context.md 这一带来源标注的上下文文件，记录产品定位、目标买家、替代方案、证据、客户原话、定价与目标，供后续文案、SEO、投放等营销任务直接引用事实。
 examples_zh:
   - "先帮这个项目建立产品营销背景文档，作为后续文案任务的依据"
   - "我们重新定位了产品，请更新营销背景文件里的定位和受众信息"
+examples_ar:
+  - "استخدم سياق تسويق المنتج لهذه المهمة"
+  - "ساعدني في تطبيق سياق تسويق المنتج على مشروعي الحالي"
 ---
 
 # Product Marketing Context

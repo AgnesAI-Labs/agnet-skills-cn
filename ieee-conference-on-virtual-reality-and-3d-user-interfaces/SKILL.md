@@ -1,5 +1,6 @@
 ---
 name: "ieee-conference-on-virtual-reality-and-3d-user-interfaces"
+name_ar: "مؤتمر IEEE VR"
 description: >-
   Use when targeting IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for virtual reality.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - conference
@@ -20,10 +22,14 @@ examples:
   - Use ieee conference on virtual reality and 3d user interfaces for this task
   - Help me apply ieee conference on virtual reality and 3d user interfaces to my current project
 name_zh: "IEEE VR 投稿适配"
+description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للواقع الافتراضي."
 description_zh: "评估虚拟现实论文与 IEEE 虚拟现实与 3D 用户界面会议（IEEE VR）的契合度，覆盖 VR 系统、3D 交互、沉浸式分析、感知、触觉与用户研究，检查技术新意是否与实测的沉浸体验挂钩。"
 examples_zh:
   - "我的 VR 触觉交互研究投 IEEE VR 合适吗？"
   - "按 IEEE VR 的标准检查我的用户研究部分够不够有说服力"
+examples_ar:
+  - "استخدم مؤتمر IEEE VR لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر IEEE VR على مشروعي الحالي"
 ---
 
 # IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)

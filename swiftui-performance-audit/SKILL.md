@@ -1,5 +1,6 @@
 ---
 name: swiftui-performance-audit
+name_ar: "تدقيق أداء SwiftUI"
 description: >-
   Finds out why a SwiftUI screen is slow and what to change: classifies the
   symptom as a hang, a hitch or excessive updates, audits the code for the usual
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - swiftui
   - performance
@@ -25,11 +27,15 @@ examples:
   - Use swiftui performance audit for this task
   - Help me apply swiftui performance audit to my current project
 name_zh: "SwiftUI 性能审计"
+description_ar: "يكتشف سبب بطء شاشة SwiftUI وما يجب تغييره: يصنّف العَرَض كتجمّد أو تعثّر أو تحديثات مفرطة، ويدقّق الشيفرة بحثًا عن الأسباب المعتادة، ويقرأ أدلة Instruments (أداة SwiftUI، وTime Profiler، وHangs، وHitches)، ويقترح إصلاحات موجّهة ويتحقق منها بقياس ثانٍ. استخدمه عندما يقول المستخدم \"قائمتي تمرّر بشكل سيئ\" أو \"الكتابة تتأخر في هذا العرض\" أو \"التطبيق يتجمد عندما أفتح هذه الشاشة\" أو \"لماذا يُعاد عرض هذا العرض كثيرًا\" أو \"دقّق شيفرة SwiftUI هذه للأداء\"، أو يشارك أثر Instruments أو لقطاته."
 description_zh: >-
   定位 SwiftUI 界面卡顿原因，将症状归类为卡死、掉帧或过度刷新，审计常见代码问题并结合 Instruments 证据提出针对性修复，再用二次测量验证。
 examples_zh:
   - "我的 SwiftUI 列表滚动很卡，帮我分析原因并修复"
   - "这个视图重新渲染太频繁，用 Instruments 数据帮我定位依赖"
+examples_ar:
+  - "استخدم تدقيق أداء SwiftUI لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق أداء SwiftUI على مشروعي الحالي"
 ---
 
 # SwiftUI Performance Audit

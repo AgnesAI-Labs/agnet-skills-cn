@@ -1,5 +1,6 @@
 ---
 name: blender-animation
+name_ar: "تحريك الرسوم في Blender"
 description: >-
   Animates 3D objects and characters in Blender with Python (bpy): keyframes,
   armatures and IK rigs, shape keys, F-Curves, the NLA editor and drivers. Use
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - blender
   - animation
@@ -23,11 +25,15 @@ examples:
   - Use blender animation for this task
   - Help me apply blender animation to my current project
 name_zh: "Blender 动画制作"
+description_ar: "تحريك كائنات وشخصيات ثلاثية الأبعاد في Blender بـ Python (bpy): الإطارات المفتاحية والهياكل العظمية وأذرع IK وshape keys وF-Curves ومحرر NLA وdrivers. تُستخدم عندما يريد المستخدم تعيين خصائص للإطارات المفتاحية، أو إنشاء الهياكل العظمية والأذرع، أو إعداد سلاسل IK/FK، أو تحريك shape keys لتحريك الوجه، أو تعديل F-Curves، أو مزج الإجراءات مع مقاطع NLA، أو إضافة drivers، أو برمجة أي سير عمل تحريك في Blender من الطرفية."
 description_zh: >-
   用 Python（bpy）在 Blender 中制作 3D 动画，包括关键帧、骨骼与 IK 绑定、形态键、F-Curve、NLA 和驱动器。
 examples_zh:
   - "用脚本在 Blender 里给球体做带挤压拉伸的弹跳动画"
   - "帮我搭建一个带 IK 的手臂骨骼，并给骨骼姿态打关键帧"
+examples_ar:
+  - "استخدم تحريك الرسوم في Blender لهذه المهمة"
+  - "ساعدني في تطبيق تحريك الرسوم في Blender على مشروعي الحالي"
 ---
 
 # Blender Animation

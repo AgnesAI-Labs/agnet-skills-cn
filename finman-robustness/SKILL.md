@@ -1,5 +1,6 @@
 ---
 name: "finman-robustness"
+name_ar: "فحوص المتانة (Financial Management)"
 description: >-
   Use when deciding which robustness checks a Financial Management (FM) paper actually needs — FM explicitly puts "less weight on trivial robustness tests," so the craft is selecting threat-targeted checks and demoting busywork. Curates the robustness layer; it does not establish identification (finman-identification) or format exhibits (finman-tables-figures).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use finman robustness for this task
   - Help me apply finman robustness to my current project
 name_zh: "《Financial Management》稳健性检验"
+description_ar: "يُستخدم عند تحديد فحوص المتانة التي تحتاجها ورقة Financial Management (FM) حقًا — فـ FM «تعطي وزنًا أقل لفحوص المتانة التافهة» صراحةً، لذا المهارة هي اختيار الفحوص المستهدفة للتهديدات وتقليل العمل الشكلي. ينسّق طبقة المتانة؛ ولا يثبت التحديد السببي (finman-identification) ولا ينسّق الجداول والأشكال (finman-tables-figures)."
 description_zh: "为 Financial Management 稿件筛选真正针对威胁的稳健性检验并砍掉机械堆砌，因为该刊明确不看重琐碎的稳健性测试；帮助区分哪些检验进正文、哪些归入网络附录，以及如何回应替代解释。"
 examples_zh:
   - "Financial Management 不重视堆稳健性表格，我该保留哪几项检验？"
   - "审稿人问结果是否经得起替代解释，帮我设计有针对性的稳健性检验"
+examples_ar:
+  - "استخدم فحوص المتانة (Financial Management) لهذه المهمة"
+  - "ساعدني في تطبيق فحوص المتانة (Financial Management) على مشروعي الحالي"
 ---
 
 # Robustness Strategy (finman-robustness)

@@ -1,5 +1,6 @@
 ---
 name: "deploying-cloudflare-access-for-zero-trust"
+name_ar: "Cloudflare Access للثقة الصفرية"
 description: >-
   Deploys Cloudflare Access with Cloudflare Tunnel for zero trust access to self-hosted apps, configuring identity-aware policies, device posture checks, and WARP client enrollment as a VPN replacement. Use when replacing VPN with Cloudflare One, exposing internal apps without open inbound ports, or securing contractor/third-party access to specific applications.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloudflare
   - access
@@ -17,10 +19,14 @@ examples:
   - Use deploying cloudflare access for zero trust for this task
   - Help me apply deploying cloudflare access for zero trust to my current project
 name_zh: "Cloudflare Access 零信任部署"
+description_ar: "ينشر Cloudflare Access مع Cloudflare Tunnel للوصول الثقة الصفرية إلى التطبيقات المستضافة ذاتيًا، ويُهيّئ سياسات واعية بالهوية وفحوص وضع الأجهزة وتسجيل عملاء WARP كبديل لـ VPN. استخدمها عند استبدال VPN بـ Cloudflare One، أو كشف التطبيقات الداخلية دون فتح منافذ واردة، أو تأمين وصول المقاولين/الأطراف الثالثة إلى تطبيقات محددة."
 description_zh: "部署 Cloudflare Access 与 Cloudflare Tunnel，为自托管应用提供零信任访问，配置身份感知策略、设备态势检查和 WARP 客户端注册，替代传统 VPN 并安全开放内部应用给承包商。"
 examples_zh:
   - "用 Cloudflare Tunnel 把内网自托管应用暴露出去，并用 Access 限制只有指定员工能访问"
   - "帮我在 Cloudflare 上配置 Access 策略和 WARP 设备注册，替代公司的远程 VPN"
+examples_ar:
+  - "استخدم Cloudflare Access للثقة الصفرية لهذه المهمة"
+  - "ساعدني في تطبيق Cloudflare Access للثقة الصفرية على مشروعي الحالي"
 ---
 
 # Deploying Cloudflare Access for Zero Trust

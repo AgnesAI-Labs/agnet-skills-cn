@@ -1,17 +1,23 @@
 ---
 name: autonomous-loops
+name_ar: "الحلقات المستقلة"
 name_zh: "自主循环模式"
+description_ar: "أنماط وبنى لحلقات Claude Code المستقلة — من خطوط الأنابيب المتسلسلة البسيطة إلى أنظمة DAG متعددة الوكلاء المدفوعة بـ RFC."
 description: Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems.
 description_zh: "自主 Claude Code 循环的模式与架构，从简单顺序流水线到 RFC 驱动的多智能体 DAG 系统。规范名称已迁移至 continuous-agent-loop，本技能保留兼容。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a sequential agent pipeline"
   - "Design an RFC-driven multi-agent DAG loop"
 examples_zh:
   - "搭一个顺序执行的智能体流水线"
   - "设计一个 RFC 驱动的多智能体 DAG 循环"
+examples_ar:
+  - "ابنِ خط أنابيب وكلاء متسلسلًا"
+  - "صمّم حلقة DAG متعددة الوكلاء مدفوعة بـ RFC"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

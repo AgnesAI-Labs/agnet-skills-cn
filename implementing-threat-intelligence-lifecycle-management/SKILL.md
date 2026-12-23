@@ -1,5 +1,6 @@
 ---
 name: "implementing-threat-intelligence-lifecycle-management"
+name_ar: "إدارة دورة حياة استخبارات التهديدات"
 description: >-
   Build out a full CTI program around the six-phase threat intelligence lifecycle (direction, collection, processing, analysis, dissemination, feedback), including defining intelligence requirements, building a collection pipeline, normalizing data, and tracking dissemination feedback. Use when standing up or maturing a threat intelligence program, defining intelligence requirements, or designing collection-to-dissemination workflows for a CTI team.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - intelligence
@@ -17,10 +19,14 @@ examples:
   - Use implementing threat intelligence lifecycle management for this task
   - Help me apply implementing threat intelligence lifecycle management to my current project
 name_zh: "威胁情报生命周期管理"
+description_ar: "يبني برنامج CTI كاملًا حول دورة حياة استخبارات التهديدات ذات المراحل الست (التوجيه، الجمع، المعالجة، التحليل، النشر، التغذية الراجعة)، بما يشمل تحديد متطلبات الاستخبارات، وبناء خط أنابيب الجمع، وتطبيع البيانات، وتتبع التغذية الراجعة على النشر. يُستخدم عند إنشاء برنامج استخبارات تهديدات أو تطويره، أو تحديد متطلبات الاستخبارات، أو تصميم تدفقات عمل من الجمع إلى النشر لفريق CTI."
 description_zh: "按方向、收集、处理、分析、分发、反馈六个阶段搭建完整的网络威胁情报（CTI）项目，包括定义情报需求、建设收集管道、标准化数据、运营指标和分发反馈闭环。"
 examples_zh:
   - "帮我们从零搭建一个六阶段的 CTI 流程，先定出本季度的情报需求"
   - "设计一套威胁情报从收集到分发的流水线，并定义处理去重和反馈指标"
+examples_ar:
+  - "استخدم إدارة دورة حياة استخبارات التهديدات لهذه المهمة"
+  - "ساعدني في تطبيق إدارة دورة حياة استخبارات التهديدات على مشروعي الحالي"
 ---
 # Implementing Threat Intelligence Lifecycle Management
 

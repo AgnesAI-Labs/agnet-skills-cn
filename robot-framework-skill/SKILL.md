@@ -1,5 +1,6 @@
 ---
 name: robot-framework-skill
+name_ar: "Robot Framework"
 description: >-
   Generates Robot Framework tests in keyword-driven syntax with Python. Supports
   SeleniumLibrary, RequestsLibrary, and custom keywords. Use when user mentions
@@ -12,6 +13,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - robot
   - framework
@@ -20,11 +22,15 @@ examples:
   - Use robot framework skill for this task
   - Help me apply robot framework skill to my current project
 name_zh: "Robot Framework 关键字测试"
+description_ar: "يولّد اختبارات Robot Framework بصيغة كلمات مفتاحية مدفوعة وباستخدام Python. يدعم SeleniumLibrary وRequestsLibrary والكلمات المفتاحية المخصصة. استخدمه عندما يذكر المستخدم \"Robot Framework\" أو \"*** Test Cases ***\" أو \"SeleniumLibrary\" أو \".robot file\". يُفعّل عند: \"Robot Framework\" و\"*** Test Cases ***\" و\".robot\" و\"SeleniumLibrary\" و\"keyword-driven test\"."
 description_zh: >-
   使用关键字驱动语法和 Python 生成 Robot Framework 测试，支持 SeleniumLibrary、RequestsLibrary 和自定义关键字，适用于 Web UI 与 API 自动化测试。
 examples_zh:
   - "写一个 .robot 测试文件，用 SeleniumLibrary 验证登录流程"
   - "用 Robot Framework 给这个订单接口写数据驱动测试"
+examples_ar:
+  - "استخدم Robot Framework لهذه المهمة"
+  - "ساعدني في تطبيق Robot Framework على مشروعي الحالي"
 ---
 
 # Robot Framework Skill

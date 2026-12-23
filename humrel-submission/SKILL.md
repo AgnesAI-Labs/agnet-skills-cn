@@ -1,5 +1,6 @@
 ---
 name: "humrel-submission"
+name_ar: "تقديم Human Relations"
 description: >-
   Use when running the final pre-submission preflight for Human Relations (HR) via ScholarOne — anonymization, the 13k word cap, SAGE Harvard style, abstract/keywords, AI and data-transparency declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use humrel submission for this task
   - Help me apply humrel submission to my current project
 name_zh: "《Human Relations》投稿检查"
+description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لـ Human Relations (HR) عبر ScholarOne — إخفاء الهوية، وحد 13k كلمة، وأسلوب SAGE Harvard، والملخص/الكلمات المفتاحية، وبيانات الذكاء الاصطناعي وشفافية البيانات. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 ScholarOne 提交 Human Relations 前的最终核对：匿名化、13000 词篇幅上限、SAGE Harvard 引注格式、摘要与关键词，以及 AI 使用和数据透明度声明；只做检查，不撰写内容。"
 examples_zh:
   - "明天要在 ScholarOne 投 Human Relations，帮我检查 13000 词上限、匿名化和 SAGE Harvard 格式"
   - "Human Relations 投稿需要哪些声明？帮我核对数据透明度和 AI 使用说明"
+examples_ar:
+  - "استخدم تقديم Human Relations لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Human Relations على مشروعي الحالي"
 ---
 
 # Submission Preflight (humrel-submission)

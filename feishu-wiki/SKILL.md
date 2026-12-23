@@ -1,17 +1,23 @@
 ---
 name: feishu-wiki
+name_ar: "ويكي Feishu"
 name_zh: "飞书知识库"
+description_ar: "عمليات تنقل قاعدة المعرفة في Feishu. فعّلها عندما يذكر المستخدم قاعدة معرفة أو ويكي أو رابط ويكي."
 description: Feishu knowledge-base navigation workflows. Activate when the user mentions a knowledge base, wiki, or wiki link.
 description_zh: "飞书知识库导航工作流：提到知识库、wiki 或 wiki 链接时激活，从链接取 token 后走 feishu_wiki 工具浏览节点树与检索内容。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find our onboarding guide in the wiki"
   - "Browse the engineering knowledge base"
 examples_zh:
   - "在知识库里找一下新人指南"
   - "浏览一下工程知识库的结构"
+examples_ar:
+  - "اعثر على دليل الإعداد لدينا في الويكي"
+  - "تصفّح قاعدة المعرفة الهندسية"
 author: OpenClaw
 version: 1.0.0
 tags:

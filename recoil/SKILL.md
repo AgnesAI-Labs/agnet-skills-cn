@@ -1,5 +1,6 @@
 ---
 name: recoil
+name_ar: "إدارة حالة Recoil"
 description: >-
   Recoil is Meta's atom-and-selector state management library for React. The
   repository was archived in January 2025 and the library does not run on React
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - state-management
   - react
@@ -23,11 +25,15 @@ examples:
   - Use recoil for this task
   - Help me apply recoil to my current project
 name_zh: "Recoil 状态管理"
+description_ar: "Recoil هي مكتبة إدارة حالة من Meta تعتمد على الذرات والمحددات لـ React. أُرشف المستودع في يناير 2025 والمكتبة لا تعمل على React 19، لذا استخدم هذه المهارة لصيانة تطبيقات React 18 أو الأقدم الموجودة. استخدمه عندما يحتوي الكود لدى المستخدم على atom أو selector أو useRecoilState أو RecoilRoot، أو يسأل عن كيفية عمل ذرات ومحددات وعائلات Recoil، أو يريد الانتقال بعيدًا عن Recoil."
 description_zh: >-
   Meta 的 React 原子与选择器状态管理库，仓库已归档且不兼容 React 19，适用于维护现有 React 18 及以下项目或规划迁移方案。
 examples_zh:
   - "这个老项目用的是 Recoil 的 atom 和 selector，帮我解释现有状态结构"
   - "我们想把 Recoil 迁移到 Zustand，帮我评估需要改哪些地方"
+examples_ar:
+  - "استخدم إدارة حالة Recoil لهذه المهمة"
+  - "ساعدني في تطبيق إدارة حالة Recoil على مشروعي الحالي"
 ---
 
 # Recoil

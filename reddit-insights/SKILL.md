@@ -1,5 +1,6 @@
 ---
 name: reddit-insights
+name_ar: "رؤى Reddit"
 description: >-
   Semantic search across Reddit to find pain points, validate ideas, discover
   niches, and analyze sentiment. Use when a user asks to research Reddit, find
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - reddit
   - research
@@ -22,11 +24,15 @@ examples:
   - Use reddit insights for this task
   - Help me apply reddit insights to my current project
 name_zh: "Reddit 洞察调研"
+description_ar: "بحث دلالي عبر Reddit للعثور على نقاط الألم والتحقق من الأفكار واكتشاف المجالات المتخصصة وتحليل المشاعر. استخدمه عندما يطلب المستخدم البحث في Reddit أو العثور على نقاشات Reddit حول موضوع ما أو تحليل مشاعر Reddit أو اكتشاف ما يشكو منه الناس على Reddit أو التحقق من فكرة عمل على Reddit أو العثور على نقاط ألم في مجتمع فرعي أو التنقيب في Reddit عن رؤى المنتج."
 description_zh: >-
   通过 Reddit 官方 OAuth API 做语义检索，挖掘用户痛点、验证产品想法、发现细分市场机会并分析情绪，最后生成可执行的研究报告。
 examples_zh:
   - "帮我调研 Reddit 上关于远程团队协作工具的吐槽和痛点"
   - "在 r/SaaS 里验证一下我这个记账产品有没有真实需求"
+examples_ar:
+  - "استخدم رؤى Reddit لهذه المهمة"
+  - "ساعدني في تطبيق رؤى Reddit على مشروعي الحالي"
 ---
 
 # Reddit Insights

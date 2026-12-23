@@ -1,5 +1,6 @@
 ---
 name: unusual-whales-api
+name_ar: "واجهة Unusual Whales API"
 description: >-
   Query the Unusual Whales API for unusual options flow, dark pool prints,
   market tide sentiment, gamma exposure, congressional trading, and stock
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - finance
   - options
@@ -23,11 +25,15 @@ examples:
   - Use unusual whales api for this task
   - Help me apply unusual whales api to my current project
 name_zh: "Unusual Whales 行情 API"
+description_ar: "استعلم عن Unusual Whales API لتدفقات الخيارات غير المعتادة وطبعات البركة الداكنة ومزاج مدّ السوق وتعرّض جاما وتداول الكونغرس ويونانيّات الأسهم. يُستخدم عندما يسأل أحدهم عن «نشاط الخيارات غير المعتاد» أو «صفقات الحيتان» أو «طبعات البركة الداكنة» أو «مزاج السوق» أو «تعرّض جاما» أو «GEX» أو «تداول الكونغرس» أو «التداول الداخلي»، أو يحتاج بيانات سوق فورية وتاريخية لتحليل التداول وتكامل وكلاء الذكاء الاصطناعي."
 description_zh: >-
   查询 Unusual Whales API 获取异常期权流、暗池成交、市场情绪、Gamma 敞口、国会议员交易和个股 Greeks 等数据，适用于交易分析、市场监控和 AI 智能体接入。
 examples_zh:
   - "查一下今天英伟达的异常期权大单和暗池成交情况"
   - "拉取本周国会议员的股票交易记录，并看看整体市场情绪指标"
+examples_ar:
+  - "استخدم واجهة Unusual Whales API لهذه المهمة"
+  - "ساعدني في تطبيق واجهة Unusual Whales API على مشروعي الحالي"
 ---
 
 # Unusual Whales API

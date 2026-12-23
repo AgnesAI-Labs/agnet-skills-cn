@@ -1,5 +1,6 @@
 ---
 name: "journal-of-money-credit-and-banking"
+name_ar: "دليل التقديم إلى مجلة النقد والائتمان والمصارف (JMCB)"
 description: >-
   Use when targeting Journal of Money, Credit and Banking (JMCB) or deciding whether a money / banking / monetary-policy / macro-finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - money
@@ -17,10 +19,14 @@ examples:
   - Use journal of money credit and banking for this task
   - Help me apply journal of money credit and banking to my current project
 name_zh: "《Journal of Money, Credit and Banking》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة النقد والائتمان والمصارف (JMCB) أو عند تحديد ما إذا كانت مخطوطة في النقد أو المصارف أو السياسة النقدية أو التمويل الكلي تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估货币经济学、银行与宏观金融稿件是否契合 Journal of Money, Credit and Banking，强调应用与政策相关性，要求以规范实证或定量模型回应货币、信贷、银行和央行关切，并给出框定与投稿前检查。"
 examples_zh:
   - "这篇银行监管与信贷供给的稿子能投 JMCB 吗？"
   - "按 Journal of Money, Credit and Banking 的要求检查政策和实证相关度"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة النقد والائتمان والمصارف (JMCB) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة النقد والائتمان والمصارف (JMCB) على مشروعي الحالي"
 ---
 
 # Journal of Money, Credit and Banking (journal-of-money-credit-and-banking)

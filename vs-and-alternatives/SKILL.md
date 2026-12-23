@@ -1,5 +1,6 @@
 ---
 name: vs-and-alternatives
+name_ar: "صفحات المقارنة والبدائل"
 description: >-
   Ships `/vs/[competitor]`, `/[competitor]-alternative`, and `Best [Category]
   for [Persona]` listicle routes built on verified public switching triggers,
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - vs
   - and
@@ -21,11 +23,15 @@ examples:
   - Use vs and alternatives for this task
   - Help me apply vs and alternatives to my current project
 name_zh: "竞品对比替代页"
+description_ar: "يوفّر مسارات `/vs/[competitor]` و`/[competitor]-alternative` وصفحات القوائم `Best [Category] for [Persona]` المبنية على محفّزات تحوّل عامة موثّقة، وحسابات تسعير حقيقية حسب المقاعد، وخطوات ترحيل، إضافةً إلى روابط التنقل الداخلي والتذييل التي تُظهرها. يُستخدم عندما يطلب المستخدم صفحات مقارنة، أو صفحات بدائل المنافسين، أو محتوى \"X vs Y\"، أو قوائم \"best tool for [stack]\"، أو يريد كسب المشترين الذين يغادرون أحد المنافسين."
 description_zh: >-
   在网站中生成 vs 竞品对比页、替代方案页和按人群划分的推荐榜单，基于公开的切换动机、真实的按席位定价计算和迁移步骤，并接入站内导航和页脚链接。
 examples_zh:
   - "给我们的项目管理工具做几页对比页，包括 vs Linear 和 Notion 替代方案"
   - "帮我生成面向初创 CTO 的最佳工单系统榜单页，并接到网站导航里"
+examples_ar:
+  - "استخدم صفحات المقارنة والبدائل لهذه المهمة"
+  - "ساعدني في تطبيق صفحات المقارنة والبدائل على مشروعي الحالي"
 ---
 
 # VS and Alternatives

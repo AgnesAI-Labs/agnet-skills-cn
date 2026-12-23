@@ -1,5 +1,6 @@
 ---
 name: "worlddev-tables-figures"
+name_ar: "الجداول والأشكال في World Development"
 description: >-
   Use when exhibits in a World Development (WD) manuscript are dense, asterisk-laden, or fail a multidisciplinary reader — including maps and qualitative displays. Makes every exhibit answer a development question; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use worlddev tables figures for this task
   - Help me apply worlddev tables figures to my current project
 name_zh: "《World Development》图表制作"
+description_ar: "يُستخدم عندما تكون المعروضات في مخطوطة World Development (WD) كثيفة أو مليئة بالنجوم أو لا تناسب قارئًا متعدد التخصصات — بما في ذلك الخرائط والعروض النوعية. يجعل كل معروض يجيب عن سؤال تنمية؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "改造《World Development》稿件中过于拥挤、满篇星号或让跨学科读者看不懂的表格、地图和质性展示，让每个展示都能独立回答一个发展问题，并呈现可解释的效应量。"
 examples_zh:
   - "我的回归表全是星号，世界发展的跨学科读者看不懂，帮我改成报告置信区间的版本"
   - "这篇地理研究没配地图，帮我设计一张能讲清空间差异的图"
+examples_ar:
+  - "استخدم الجداول والأشكال في World Development لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في World Development على مشروعي الحالي"
 ---
 
 # Tables, Figures & Qualitative Displays (worlddev-tables-figures)

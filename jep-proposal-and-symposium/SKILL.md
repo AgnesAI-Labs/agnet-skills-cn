@@ -1,5 +1,6 @@
 ---
 name: "jep-proposal-and-symposium"
+name_ar: "المقترح والندوة — JEP"
 description: >-
   Use when crafting a proposal to the Journal of Economic Perspectives (JEP) editors — a short article proposal or a symposium pitch — since JEP is largely invited and editor-organized. Builds the pitch and its contents; it does not write the full article or run the final submission preflight.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - proposal
@@ -16,10 +18,14 @@ examples:
   - Use jep proposal and symposium for this task
   - Help me apply jep proposal and symposium to my current project
 name_zh: "《Journal of Economic Perspectives》提案与专题"
+description_ar: "استخدمها عند صياغة مقترح إلى محرري Journal of Economic Perspectives (JEP) — مقترح مقال قصير أو عرض ندوة — لأن JEP مبنية إلى حد كبير على الدعوة وتنظيم المحرر. تبني العرض ومحتواه؛ ولا تكتب المقال كاملًا ولا تجري فحص التقديم النهائي."
 description_zh: "《Journal of Economic Perspectives》以约稿为主，动笔前应提交 2–5 页文章提案或专题研讨会策划：讲清选题为何广泛吸引人、为何此时重要、能否写出平衡可读的文章以及为何由你来写。"
 examples_zh:
   - "我想给 JEP 投个选题，帮我写一份 2–5 页的文章提案"
   - "帮我把这几篇相关文章组织成一个 JEP 专题研讨会的策划方案"
+examples_ar:
+  - "استخدم المقترح والندوة — JEP لهذه المهمة"
+  - "ساعدني في تطبيق المقترح والندوة — JEP على مشروعي الحالي"
 ---
 
 # Proposal & Symposium Pitch (jep-proposal-and-symposium)

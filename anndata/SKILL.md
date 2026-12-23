@@ -1,5 +1,6 @@
 ---
 name: anndata
+name_ar: "Anndata"
 description: >-
   Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and
   integration with the scverse ecosystem. This is the data format skill—for
@@ -11,17 +12,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - anndata
 examples:
   - Use anndata for this task
   - Help me apply anndata to my current project
 name_zh: "AnnData 单细胞数据"
+description_ar: "يتعامل مع المصفوفات المعلّقة في تحليل الخلايا المفردة وملفات .h5ad وZarr والتكامل مع منظومة scverse. هذه هي مهارة تنسيق البيانات — لسير عمل التحليل استخدم scanpy؛ وللنماذج الاحتمالية استخدم scvi-tools؛ وللاستعلامات على مستوى السكان استخدم cellxgene-census."
 description_zh: >-
   AnnData 是 Python 中处理带注释数据矩阵的包，用于单细胞分析中读写 .h5ad 与 Zarr 文件，管理 X、obs、var 等多维注释，并可与 Scanpy 和 scverse 生态集成。
 examples_zh:
   - "帮我把这几个单细胞样本读进 AnnData 并拼接成一个合并对象保存为 h5ad"
   - "用 AnnData 的 backed 模式处理这个内存装不下的稀疏矩阵并查看 obs 元数据"
+examples_ar:
+  - "استخدم Anndata لهذه المهمة"
+  - "ساعدني في تطبيق Anndata على مشروعي الحالي"
 ---
 
 # AnnData

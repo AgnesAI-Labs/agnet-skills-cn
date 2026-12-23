@@ -1,5 +1,6 @@
 ---
 name: "performing-kubernetes-penetration-testing"
+name_ar: "اختبار اختراق Kubernetes"
 description: >-
   Evaluates Kubernetes cluster security by actively simulating attacker techniques against the API server, kubelet, etcd, pods, RBAC, network policy, and secrets, using kube-hunter, Kubescape, peirates, and manual kubectl exploitation to find paths to cluster compromise. Use for an authorized penetration test or hands-on validation that controls actually stop an attacker. Keywords: kube-hunter, Kubescape, peirates, kubelet 10250, anonymous auth, token theft, lateral movement, cluster takeover. Do not use for a configuration-only compliance audit - use performing-kubernetes-cis-benchmark-with-kube-bench.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - penetration
@@ -15,10 +17,14 @@ examples:
   - Use performing kubernetes penetration testing for this task
   - Help me apply performing kubernetes penetration testing to my current project
 name_zh: "Kubernetes 渗透测试"
+description_ar: "يقيّم أمان عنقود Kubernetes بمحاكاة تقنيات المهاجمين فعليًا ضد خادم API وkubelet وetcd والحاويات وRBAC وسياسة الشبكة والأسرار، باستخدام kube-hunter وKubescape وpeirates واستغلال kubectl اليدوي لإيجاد مسارات اختراق العنقود. استخدمه لاختبار اختراق مصرّح به أو تحقق عملي من أن الضوابط توقف المهاجم فعلًا. كلمات مفتاحية: kube-hunter، Kubescape، peirates، kubelet 10250، anonymous auth، token theft، lateral movement، cluster takeover. لا تستخدمه لتدقيق امتثال للإعداد فقط — استخدم performing-kubernetes-cis-benchmark-with-kube-bench."
 description_zh: "模拟攻击者针对 API Server、kubelet、etcd、Pod、RBAC、网络策略和 Secret 的利用手法，借助 kube-hunter、Kubescape、peirates 和手动 kubectl 操作寻找集群接管路径。"
 examples_zh:
   - "用 kube-hunter 和 peirates 对这个集群做一次渗透测试，找出接管路径"
   - "验证 kubelet 10250 匿名访问和 RBAC 配置是否能被用来横向移动"
+examples_ar:
+  - "استخدم اختبار اختراق Kubernetes لهذه المهمة"
+  - "ساعدني في تطبيق اختبار اختراق Kubernetes على مشروعي الحالي"
 ---
 # Performing Kubernetes Penetration Testing
 

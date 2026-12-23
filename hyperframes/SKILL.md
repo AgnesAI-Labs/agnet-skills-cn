@@ -1,5 +1,6 @@
 ---
 name: hyperframes
+name_ar: "HyperFrames"
 description: >-
   Generate deterministic MP4 videos from HTML, CSS, media, and seekable
   animations using HeyGen's HyperFrames framework. Use when someone asks to
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - video
   - html
@@ -25,11 +27,15 @@ examples:
   - Use hyperframes for this task
   - Help me apply hyperframes to my current project
 name_zh: "HyperFrames 视频渲染"
+description_ar: "ولّد فيديوهات MP4 حتمية من HTML وCSS والوسائط والرسوم المتحركة القابلة للتنقل باستخدام إطار HyperFrames من HeyGen. استخدمه عندما يطلب أحد «تصيير HTML إلى فيديو» أو «صنع فيديو بـ HyperFrames» أو «إنشاء فيديو برمجي» أو «تحويل رسم متحرك إلى MP4» أو «بناء فيديو إطلاق/منتج من HTML» أو «تصيير GSAP/Lottie/Three.js إلى فيديو» أو إعداد خط أنابيب فيديو مدفوع بوكيل. يغطي أوامر init/preview/render/add/lint/check وسمات توقيت data-* ومهايئات الرسوم المتحركة وكتالوج المكوّنات."
 description_zh: >-
   使用 HeyGen 的 HyperFrames 框架，把 HTML、CSS、媒体和可定位动画确定性地渲染成 MP4 视频，支持 GSAP、Lottie、Three.js 等动画，并覆盖项目脚手架、预览、组件目录和命令行流程。
 examples_zh:
   - "帮我把这个 HTML 动画用 HyperFrames 渲染成 MP4 视频"
   - "搭一个 HyperFrames 项目，做一个产品发布片并加上 GSAP 标题动画"
+examples_ar:
+  - "استخدم HyperFrames لهذه المهمة"
+  - "ساعدني في تطبيق HyperFrames على مشروعي الحالي"
 ---
 
 # HyperFrames

@@ -1,5 +1,6 @@
 ---
 name: "soda-related-work"
+name_ar: "الأعمال ذات الصلة في SODA"
 description: >-
   Use when positioning a SODA (ACM-SIAM Symposium on Discrete Algorithms) paper in the algorithms literature — tracing bound lineages across SODA/STOC/FOCS/ESA/ICALP and journals, handling arXiv-first priority culture, citing conference versus journal versions correctly, and self-citation under lightweight double-blind rules.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - related
@@ -16,10 +18,14 @@ examples:
   - Use soda related work for this task
   - Help me apply soda related work to my current project
 name_zh: "SODA 相关工作"
+description_ar: "استخدمه عند تحديد موقع ورقة SODA (ACM-SIAM Symposium on Discrete Algorithms) في أدبيات الخوارزميات — تتبع سلاسل الحدود عبر SODA/STOC/FOCS/ESA/ICALP والمجلات، والتعامل مع ثقافة أسبقية arXiv، والاستشهاد الصحيح بنسخ المؤتمرات مقابل المجلات، والاستشهاد الذاتي ضمن قواعد الإخفاء المزدوج الخفيفة."
 description_zh: "在算法文献中定位 SODA 论文：沿 SODA、STOC、FOCS、ESA、ICALP 及期刊追踪界限谱系，处理 arXiv 优先的行业习惯、正确引用会议版与期刊版，并遵守轻量双盲下的自引规则。"
 examples_zh:
   - "帮我核对 SODA 论文相关工作里各个界限的会议版和期刊版引用"
   - "审稿人说我的算法界限对比过时了，帮我按 SODA 谱系梳理相关工作"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في SODA لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في SODA على مشروعي الحالي"
 ---
 
 # SODA Related Work

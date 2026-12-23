@@ -1,5 +1,6 @@
 ---
 name: "epsl-workflow"
+name_ar: "سير عمل EPSL"
 description: >-
   Use when starting or resuming any Earth and Planetary Science Letters (EPSL) manuscript and you need the entry point. Routes to the right EPSL sub-skill based on lifecycle stage and on whether the work matches the letters format (a concise, high-significance Letter; an invited Frontiers Paper; or a Comment/Reply). It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use epsl workflow for this task
   - Help me apply epsl workflow to my current project
 name_zh: "《Earth and Planetary Science Letters》投稿流程"
+description_ar: "استخدمها عند بدء أو استئناف أي مخطوطة Earth and Planetary Science Letters (EPSL) وتحتاج إلى نقطة الدخول. توجّه إلى المهارة الفرعية الصحيحة في EPSL حسب مرحلة دورة الحياة ومدى مطابقة العمل لصيغة الرسائل (رسالة موجزة عالية الأهمية؛ أو Frontiers Paper بدعوة؛ أو Comment/Reply). توزّع المهام؛ ولا تصوغ المحتوى."
 description_zh: "Earth and Planetary Science Letters 投稿的入口和工作流路由器：根据稿件生命周期阶段以及是否属于 Letters（简洁高意义快报、邀约 Frontiers Paper 或 Comment/Reply）来分派到正确的 epsl-* 子技能；不负责起草内容。"
 examples_zh:
   - "刚开始准备投 EPSL 的稿子，不知道该从哪个步骤开始"
   - "我的论文是给 Earth and Planetary Science Letters 的 Comment，该走工作流里哪条路径？"
+examples_ar:
+  - "استخدم سير عمل EPSL لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل EPSL على مشروعي الحالي"
 ---
 
 # EPSL Workflow Router (epsl-workflow)

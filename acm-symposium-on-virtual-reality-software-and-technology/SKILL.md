@@ -1,5 +1,6 @@
 ---
 name: "acm-symposium-on-virtual-reality-software-and-technology"
+name_ar: "مؤتمر VRST"
 description: >-
   Use when targeting ACM Symposium on Virtual Reality Software and Technology (VRST) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for VR software.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - symposium
@@ -19,10 +21,14 @@ examples:
   - Use acm symposium on virtual reality software and technology for this task
   - Help me apply acm symposium on virtual reality software and technology to my current project
 name_zh: "ACM VRST 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM Symposium on Virtual Reality Software and Technology (VRST) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لبرمجيات الواقع الافتراضي."
 description_zh: "面向 ACM VRST，评估 VR 软件、沉浸式系统、交互技术、渲染系统与虚拟环境等稿件是否匹配，重视软件贡献和沉浸式性能证据，并给出投稿检查、贡献框定和审稿回复策略。"
 examples_zh:
   - "这篇 VR 交互系统论文投 VRST 合适吗？"
   - "VRST 投稿前该确认哪些格式和证据要求？"
+examples_ar:
+  - "استخدم مؤتمر VRST لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر VRST على مشروعي الحالي"
 ---
 
 # ACM Symposium on Virtual Reality Software and Technology (VRST)

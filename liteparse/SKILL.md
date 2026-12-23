@@ -1,5 +1,6 @@
 ---
 name: liteparse
+name_ar: "تحليل المستندات وPDF محليًا"
 description: >-
   Local document and PDF parsing that returns spatial text with bounding boxes.
   Use for extracting text from PDFs, DOCX, Office files, and images; running OCR
@@ -13,17 +14,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - liteparse
 examples:
   - Use liteparse for this task
   - Help me apply liteparse to my current project
 name_zh: "LiteParse 文档解析"
+description_ar: "تحليل محلي للمستندات وPDF يعيد نصًا مكانيًا مع مربعات إحاطة. استخدمه لاستخراج النص من PDF وDOCX وملفات Office والصور؛ وتشغيل OCR على الممسوحات؛ وإنتاج JSON يحافظ على التخطيط لـ RAG؛ واستيعاب مجلدات الأوراق دفعة واحدة؛ أو تصيير الصفحات إلى PNG لوكلاء متعددو الوسائط. القدرات المميزة هي مربعات النص المكانية وMarkdown ومخرجات تصيير الصفحات والتحليل المحلي مع OCR اختياري عبر HTTP مخصص."
 description_zh: >-
   LiteParse 是开源本地文档解析器，可对 PDF、DOCX、Office 文件和图片做保留版式的文本抽取与 OCR，输出带边界框的 JSON、Markdown 或页面截图，适合为 RAG 准备数据、批量解析论文和供多模态智能体使用。
 examples_zh:
   - "用 LiteParse 把这批 PDF 论文解析成带边界框的 JSON，方便做 RAG"
   - "扫描件 PDF 提取不出文字，帮我用 LiteParse 跑 OCR 并输出 Markdown"
+examples_ar:
+  - "استخدم تحليل المستندات وPDF محليًا لهذه المهمة"
+  - "ساعدني في تطبيق تحليل المستندات وPDF محليًا على مشروعي الحالي"
 ---
 
 # LiteParse — Local Document Parsing

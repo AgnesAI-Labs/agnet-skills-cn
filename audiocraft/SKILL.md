@@ -1,5 +1,6 @@
 ---
 name: audiocraft-audio-generation
+name_ar: "توليد الصوت بـ AudioCraft"
 description: >-
   PyTorch library for audio generation including text-to-music (MusicGen) and
   text-to-sound (AudioGen). Use when you need to generate music from text
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - multimodal
   - audio generation
@@ -21,11 +23,15 @@ examples:
   - Use audiocraft audio generation for this task
   - Help me apply audiocraft audio generation to my current project
 name_zh: "AudioCraft 音频生成"
+description_ar: "مكتبة PyTorch لتوليد الصوت تشمل تحويل النص إلى موسيقى (MusicGen) والنص إلى صوت (AudioGen). يُستخدم عندما تحتاج إلى توليد موسيقى من أوصاف نصية أو إنشاء مؤثرات صوتية أو تنفيذ توليد موسيقى مشروط باللحن."
 description_zh: >-
   Meta 的 PyTorch 音频生成库，包含 MusicGen 文生音乐、AudioGen 文生音效和 EnCodec 编解码，支持旋律条件生成与风格迁移。
 examples_zh:
   - "用 MusicGen 根据文字描述生成一段轻快的钢琴背景音乐"
   - "给这个游戏场景生成几段可循环的环境音效"
+examples_ar:
+  - "استخدم توليد الصوت بـ AudioCraft لهذه المهمة"
+  - "ساعدني في تطبيق توليد الصوت بـ AudioCraft على مشروعي الحالي"
 ---
 
 # AudioCraft: Audio Generation

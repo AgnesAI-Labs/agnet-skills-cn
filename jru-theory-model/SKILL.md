@@ -1,5 +1,6 @@
 ---
 name: "jru-theory-model"
+name_ar: "النظرية والنموذج في JRU"
 description: >-
   Use when the decision-theoretic representation is the bottleneck for a Journal of Risk and Uncertainty (JRU) manuscript — axioms, functional form, and behavioral content for choice under risk or uncertainty. Strengthens the model; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jru theory model for this task
   - Help me apply jru theory model to my current project
 name_zh: "《Journal of Risk and Uncertainty》理论模型"
+description_ar: "استخدم هذه المهارة عندما يكون التمثيل النظري للقرار عنق الزجاجة لمخطوطة مجلة المخاطر وعدم اليقين (JRU) — البديهيات، والصيغة الدالية، والمحتوى السلوكي للاختيار في ظل المخاطر أو عدم اليقين. تعزز النموذج؛ ولا تبتكر أدلة أو استشهادات."
 description_zh: "当决策理论表示成为《Journal of Risk and Uncertainty》（JRU）稿件瓶颈时，打磨风险与不确定性下选择的模型：公理化基础、函数形式和行为含义，说明模型排除了什么以及相比期望效用有何新预测。只加固模型，不编造证据。"
 examples_zh:
   - "我的 JRU 稿子用了 CRRA 加 Prelec 权重却没说排除什么，帮我补公理和行为含义"
   - "审稿人问我的模型比期望效用多预测了什么，帮我把答案写清楚"
+examples_ar:
+  - "استخدم النظرية والنموذج في JRU لهذه المهمة"
+  - "ساعدني في تطبيق النظرية والنموذج في JRU على مشروعي الحالي"
 ---
 
 # Theory and Model Craft (jru-theory-model)

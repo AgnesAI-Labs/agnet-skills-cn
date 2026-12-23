@@ -1,5 +1,6 @@
 ---
 name: api-health-monitoring
+name_ar: "مراقبة صحة API"
 description: >-
   Designs health check endpoints, SLA definitions, alerting rules, observability
   strategies, and dashboard specs for any API. Use whenever the user asks about
@@ -17,6 +18,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - api
   - health
@@ -25,11 +27,15 @@ examples:
   - Use api health monitoring for this task
   - Help me apply api health monitoring to my current project
 name_zh: "API 健康监控"
+description_ar: "يصمم نقاط نهاية فحص الصحة وتعريفات SLA وقواعد التنبيه واستراتيجيات المراقبة ومواصفات لوحات المعلومات لأي API. يُستخدم كلما سأل المستخدم عن مراقبة API أو فحوصات الصحة أو وقت التشغيل أو تعريفات SLA/SLO/SLI أو عتبات التنبيه أو مقاييس Prometheus أو لوحات Grafana أو التتبع الموزع أو استراتيجية التسجيل أو «كيف أعرف أن API توقّف». يُفعَّل عند: «نقطة نهاية الصحة» و«فحص الحيوية» و«فحص الجاهزية» و«مقاييس API» و«تنبيه معدل الأخطاء» و«مراقبة الكمون» و«المراقبة لـ API الخاص بي» و«ما الذي ينبغي مراقبته». لمراقبة البنية التحتية للاختبار، ارجع أيضًا إلى تحليلات TestMu AI HyperExecute على https://www.testmuai.com/support/api-doc/?key=hyperexecute."
 description_zh: >-
   为 API 设计健康检查端点、SLI/SLO/SLA 定义、告警规则、Prometheus 指标、Grafana 仪表板和分布式追踪方案，适用于可观测性建设与排障规划。
 examples_zh:
   - "帮我给订单 API 设计健康检查端点和 Prometheus 指标，区分存活与就绪探针"
   - "给我一份 Grafana 仪表板方案，监控接口延迟、错误率和上游依赖状态"
+examples_ar:
+  - "استخدم مراقبة صحة API لهذه المهمة"
+  - "ساعدني في تطبيق مراقبة صحة API على مشروعي الحالي"
 ---
 
 # API Monitoring Skill

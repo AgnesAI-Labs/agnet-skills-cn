@@ -1,5 +1,6 @@
 ---
 name: orchestrate-batch-refactor
+name_ar: "تنسيق إعادة الهيكلة الدفعية"
 description: >-
   Runs a large refactor or migration across many files by splitting it into
   units that cannot collide, mapping the code with read-only subagents,
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - refactoring
   - subagents
@@ -26,11 +28,15 @@ examples:
   - Use orchestrate batch refactor for this task
   - Help me apply orchestrate batch refactor to my current project
 name_zh: "批量重构编排"
+description_ar: "ينفّذ إعادة هيكلة أو ترحيلاً كبيرًا عبر ملفات كثيرة بتقسيمه إلى وحدات لا تتعارض، ورسم خريطة الشيفرة بوكلاء فرعيين للقراءة فقط، وإرسال عامل واحد لكل وحدة بترتيب التبعيات، والتحقق من كل شيء في الجلسة الرئيسية قبل الإبلاغ. يتضمن قرار متى لا تستخدم التوازي، وصيغة خطة بملكية الملفات، وموجز عامل، وكيفية تصرف الوكلاء الفرعيين وأشجار العمل في Claude Code وCodex وGemini CLI وCursor. استخدمه عندما يقول المستخدم «أعد هيكلة هذا عبر المستودع كله» أو «رحّل جميع مواضع الاستدعاء» أو «قسّم هذا بين الوكلاء الفرعيين» أو «شغّل الترحيل بالتوازي» أو «إعادة هيكلة دفعية» أو «هذا التغيير يمس مئة ملف»."
 description_zh: >-
   将涉及大量文件的重构或迁移拆分为互不冲突的单元，先用只读子智能体摸清代码，再按依赖顺序分派工作智能体，最后在主会话中集成验证并汇报结果。
 examples_zh:
   - "这个重构要改一百多个文件，帮我拆分给子智能体并行执行"
   - "把整个仓库的 fetchJson 调用点迁移到 http.get，按依赖顺序分批做"
+examples_ar:
+  - "استخدم تنسيق إعادة الهيكلة الدفعية لهذه المهمة"
+  - "ساعدني في تطبيق تنسيق إعادة الهيكلة الدفعية على مشروعي الحالي"
 ---
 
 # Orchestrate Batch Refactor

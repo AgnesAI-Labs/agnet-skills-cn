@@ -1,5 +1,6 @@
 ---
 name: engineering-advanced-skills
+name_ar: "المهارات الهندسية المتقدمة"
 description: >-
   Pick the right advanced engineering skill: agents, RAG, MCP, CI/CD, databases,
   observability, release. Use whenever the user asks which skill fits a task.
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - engineering
   - architecture
@@ -20,11 +22,15 @@ examples:
   - Use engineering advanced skills for this task
   - Help me apply engineering advanced skills to my current project
 name_zh: "高级工程技能路由"
+description_ar: "اختر مهارة الهندسة المتقدمة المناسبة: الوكلاء، وRAG، وMCP، وCI/CD، وقواعد البيانات، والمراقبة، والإصدار. استخدمها كلما سأل المستخدم أي مهارة تناسب مهمة."
 description_zh: >-
   根据任务需求选择合适的高级工程技能，涵盖智能体、RAG、MCP、CI/CD、数据库、可观测性和发布管理，仅在需要时加载对应技能。
 examples_zh:
   - "我该用哪个技能来做 RAG 系统的可观测性监控"
   - "这个项目要搭 CI/CD 和发布流程，推荐适合的高级工程技能"
+examples_ar:
+  - "استخدم المهارات الهندسية المتقدمة لهذه المهمة"
+  - "ساعدني في تطبيق المهارات الهندسية المتقدمة على مشروعي الحالي"
 ---
 
 # Engineering Advanced Skills (POWERFUL Tier)

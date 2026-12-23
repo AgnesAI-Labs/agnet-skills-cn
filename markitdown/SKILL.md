@@ -1,5 +1,6 @@
 ---
 name: markitdown
+name_ar: "MarkItDown"
 description: >-
   Converts heterogeneous documents and selected URIs to Markdown with Microsoft
   MarkItDown for text analysis, search, and LLM/RAG ingestion. Covers safe local
@@ -11,17 +12,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - markitdown
 examples:
   - Use markitdown for this task
   - Help me apply markitdown to my current project
 name_zh: "MarkItDown 文档转换"
+description_ar: "يحوّل مستندات متنوعة وعناوين URI محددة إلى Markdown باستخدام Microsoft MarkItDown لتحليل النص والبحث والاستيعاب في أنظمة LLM/RAG. يغطي التحويل المحلي الآمن، والتدفقات، وصيغ Office/PDF/البيانات، وسير العمل الدفعي، والإضافات، وOCR بالرؤية، والاستخراج عبر Azure، وخادم MCP الرسمي."
 description_zh: >-
   使用微软 MarkItDown 把 Office、PDF、数据文件等各类文档和 URI 转成保留结构的 Markdown，支持批量转换、插件、OCR 和 MCP 服务。
 examples_zh:
   - "用 MarkItDown 把这批 PDF 和 Word 文档批量转成 Markdown"
   - "把这份 Excel 和 PPTX 转成 Markdown 给 RAG 入库"
+examples_ar:
+  - "استخدم MarkItDown لهذه المهمة"
+  - "ساعدني في تطبيق MarkItDown على مشروعي الحالي"
 ---
 
 # MarkItDown

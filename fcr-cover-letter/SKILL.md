@@ -1,5 +1,6 @@
 ---
 name: "fcr-cover-letter"
+name_ar: "خطاب تغطية FCR"
 description: >-
   Use when writing the cover letter for a Field Crops Research (FCR) submission to the Editors-in-Chief. The letter must establish scope fit (field-based, multi-season/-environment, a field crop, generally significant), state the novel contribution and article type, and confirm originality and data availability. Drafts the letter; it does not contact editors or invent claims.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use fcr cover letter for this task
   - Help me apply fcr cover letter to my current project
 name_zh: "《Field Crops Research》投稿信"
+description_ar: "استخدم عند كتابة خطاب التغطية لتقديم إلى Field Crops Research (FCR) إلى رؤساء التحرير. يجب أن يثبت الخطاب ملاءمة النطاق (قائم على الحقل، متعدد المواسم/البيئات، محصول حقلي، مهم بشكل عام)، ويذكر المساهمة الجديدة ونوع المقال، ويؤكد الأصالة وتوفر البيانات. يصوغ الخطاب؛ ولا يتواصل مع المحررين ولا يختلق ادعاءات."
 description_zh: "写给 Field Crops Research 主编的投稿信：用几句话说明研究是基于大田、多季或多环境、针对大田作物且具有普遍意义，点明新颖贡献与文章类型，并确认原创性与数据可得性。"
 examples_zh:
   - "帮我给 Field Crops Research 写一封投稿信，突出多环境田间试验"
   - "FCR 投稿信怎么说明研究符合大田作物的范围要求？"
+examples_ar:
+  - "استخدم خطاب تغطية FCR لهذه المهمة"
+  - "ساعدني في تطبيق خطاب تغطية FCR على مشروعي الحالي"
 ---
 
 # Cover Letter (fcr-cover-letter)

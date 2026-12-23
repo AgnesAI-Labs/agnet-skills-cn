@@ -1,5 +1,6 @@
 ---
 name: "implementing-soar-playbook-with-palo-alto-xsoar"
+name_ar: "تنفيذ كتيب SOAR باستخدام Palo Alto XSOAR"
 description: >-
   Build automated incident response playbooks in Cortex XSOAR (Demisto) using its YAML playbook structure, integration commands, and task types to orchestrate phishing, malware, account-compromise, and DDoS response workflows across SOC tools. Use when authoring or wiring up an XSOAR playbook, adding custom XSOAR integration commands or Python automation scripts, or reducing manual SOC response time via orchestration.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - soar
   - playbook
@@ -18,10 +20,14 @@ examples:
   - Use implementing soar playbook with palo alto xsoar for this task
   - Help me apply implementing soar playbook with palo alto xsoar to my current project
 name_zh: "Cortex XSOAR 事件响应剧本"
+description_ar: "يبني كتيبات استجابة آلية للحوادث في Cortex XSOAR (Demisto) باستخدام بنية الكتيب YAML وأوامر التكامل وأنواع المهام لتنسيق سير عمل استجابة التصيّد والبرمجيات الخبيثة واختراق الحسابات وهجمات DDoS عبر أدوات SOC. يُستخدم عند تأليف كتيب XSOAR أو ربطه، أو إضافة أوامر تكامل مخصصة لـ XSOAR أو نصوص أتمتة Python، أو تقليل زمن استجابة SOC اليدوي عبر التنسيق."
 description_zh: "在 Cortex XSOAR（Demisto）中用 YAML 剧本结构、集成命令和任务类型编排钓鱼、恶意软件、账号失陷和 DDoS 响应流程，并可编写自定义集成命令与 Python 脚本以缩短 SOC 平均响应时间。"
 examples_zh:
   - "帮我在 Cortex XSOAR 里写一个钓鱼事件响应剧本，串起邮件网关和沙箱查询"
   - "给 XSOAR 开发一个自定义集成命令，用来查询内部威胁情报平台"
+examples_ar:
+  - "استخدم تنفيذ كتيب SOAR باستخدام Palo Alto XSOAR لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ كتيب SOAR باستخدام Palo Alto XSOAR على مشروعي الحالي"
 ---
 
 # Implementing SOAR Playbook with Palo Alto XSOAR

@@ -1,5 +1,6 @@
 ---
 name: "eacl-writing-style"
+name_ar: "أسلوب كتابة EACL"
 description: >-
   Use when revising an EACL paper's prose for a task-first first page, a concrete page-one example, scoped LLM-era claims, quantified error analysis, an anonymity-safe voice, honest Limitations, and compression into the 8-page long or 4-page short content budget without pushing the argument into appendices.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - style
@@ -15,10 +17,14 @@ examples:
   - Use eacl writing style for this task
   - Help me apply eacl writing style to my current project
 name_zh: "EACL 写作风格"
+description_ar: "استخدمها عند مراجعة نثر ورقة EACL لصفحة أولى تبدأ بالمهمة، ومثال ملموس في الصفحة الأولى، وادعاءات محدودة النطاق لعصر LLM، وتحليل أخطاء مُكمّم، وصوت آمن للتعمية، وLimitations صادق، وضغط في ميزانية 8 صفحات طويلة أو 4 قصيرة دون دفع الحجة إلى الملاحق."
 description_zh: "按 EACL 的阅读习惯修改论文行文：第一页直接给出任务和结果、开头放具体例子、收紧 LLM 时代的夸大表述、量化错误分析、保持匿名安全的语气、诚实写 Limitations，并把论证压进 8 页或 4 页正文预算。"
 examples_zh:
   - "帮我把这篇 EACL 论文的开头改成一上来就说清任务和结果，别铺垫太久"
   - "这篇 EACL 草稿有 10 页，教我压缩到 8 页正文又不把关键论证挤进附录"
+examples_ar:
+  - "استخدم أسلوب كتابة EACL لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة EACL على مشروعي الحالي"
 ---
 
 # EACL Writing Style

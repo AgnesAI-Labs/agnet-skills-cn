@@ -1,5 +1,6 @@
 ---
 name: "performing-second-order-sql-injection"
+name_ar: "حقن SQL من الدرجة الثانية"
 description: >-
   Detect and exploit second-order SQL injection vulnerabilities where malicious input is stored in a database and later executed in an unsafe SQL query during a different application operation.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - second
   - order
@@ -17,10 +19,14 @@ examples:
   - Use performing second order sql injection for this task
   - Help me apply performing second order sql injection to my current project
 name_zh: "二次 SQL 注入测试"
+description_ar: "اكتشف واستغل ثغرات حقن SQL من الدرجة الثانية حيث تُخزّن مدخلات خبيثة في قاعدة بيانات ثم تُنفّذ لاحقًا في استعلام SQL غير آمن أثناء عملية تطبيقية مختلفة."
 description_zh: "检测并利用二次 SQL 注入漏洞，即恶意输入先被存入数据库，随后在另一个应用操作中未经安全处理进入 SQL 查询并被执行。"
 examples_zh:
   - "注册时输入被转义了，但后台导出功能拼接了这条记录，怀疑有二次注入，帮我验证"
   - "测试这个评论展示和管理后台处理流程有没有二次 SQL 注入"
+examples_ar:
+  - "استخدم حقن SQL من الدرجة الثانية لهذه المهمة"
+  - "ساعدني في تطبيق حقن SQL من الدرجة الثانية على مشروعي الحالي"
 ---
 
 # Performing Second-Order SQL Injection

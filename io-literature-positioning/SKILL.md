@@ -1,5 +1,6 @@
 ---
 name: "io-literature-positioning"
+name_ar: "الموقع في أدبيات IO"
 description: >-
   Use when positioning an International Organization (IO) manuscript against the international-relations literature so it reads as a contribution to an IR debate. IO readers span rationalist, constructivist, institutionalist, IPE, and security traditions, so the paper must engage the IR conversation it speaks to and the closest prior IR work — while staying double-blind. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - io
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use io literature positioning for this task
   - Help me apply io literature positioning to my current project
 name_zh: "《International Organization》文献定位"
+description_ar: "استخدم عند تحديد موقع مخطوطة International Organization (IO) تجاه أدبيات العلاقات الدولية لتُقرأ كمساهمة في جدال IR. يشمل قراء IO التقاليد العقلانية والبنائية والمؤسسية والاقتصاد السياسي الدولي والأمنية، لذا يجب أن تتفاعل الورقة مع الحوار IR الذي تخاطبه وأقرب الأعمال IR السابقة — مع الحفاظ على التعمية المزدوجة. يحدد المساهمة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把 International Organization 稿件放进国际关系学科的真实争论中定位，而非堆砌引用：需要回应理性主义、建构主义、制度主义、IPE 与安全等传统中最接近的先行研究，并保持双盲自引。"
 examples_zh:
   - "IO 审稿人说我没参与国际关系理论讨论，帮我重写贡献段和文献定位"
   - "这篇稿子的案例很好，但怎么把它接到更一般的 IR 争论上？"
+examples_ar:
+  - "استخدم الموقع في أدبيات IO لهذه المهمة"
+  - "ساعدني في تطبيق الموقع في أدبيات IO على مشروعي الحالي"
 ---
 
 # Literature Positioning (io-literature-positioning)

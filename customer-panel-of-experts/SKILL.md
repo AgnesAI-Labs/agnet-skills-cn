@@ -1,5 +1,6 @@
 ---
 name: customer-panel-of-experts
+name_ar: "لوحة العملاء الخبراء"
 description: >-
   Build a panel of your real buyer personas (from a deep scan of any tools you
   allow it to connect to) and have them debate any decision you bring — a
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - customer
   - panel
@@ -22,11 +24,15 @@ examples:
   - Use customer panel of experts for this task
   - Help me apply customer panel of experts to my current project
 name_zh: "虚拟客户评审团"
+description_ar: "ابنِ لوحة من شخصيات المشتري الحقيقية لديك (من مسح عميق لأي أدوات تسمح له بالاتصال بها) واجعلهم يناقشون أي قرار تجلبه — إطلاق تسويقي، زيادة سعر، منتج جديد، تغيير تموضع، إلغاء ميزة. يعيد جدالاً منظماً وأقوى الاعتراضات وتوصية واضحة. استخدمه عندما تريد عملاءك الفعليين في الغرفة قبل أن تلتزم."
 description_zh: >-
   基于真实买家画像组建评审团，就涨价、新品发布、定位调整、功能取舍等高风险决策展开结构化辩论，输出各画像投票、最强反对意见和明确建议。
 examples_zh:
   - "我们打算把订阅价格提高 20%，让客户评审团模拟一下各客户群体会怎么反应"
   - "下个月要上线新品牌定位，帮我组织客户画像辩论并给出建议"
+examples_ar:
+  - "استخدم لوحة العملاء الخبراء لهذه المهمة"
+  - "ساعدني في تطبيق لوحة العملاء الخبراء على مشروعي الحالي"
 ---
 
 # Customer Panel of Experts

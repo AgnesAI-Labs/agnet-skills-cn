@@ -1,5 +1,6 @@
 ---
 name: "rss-related-work"
+name_ar: "الأعمال ذات الصلة لـ RSS"
 description: >-
   Use when positioning an RSS (Robotics: Science and Systems) submission within the literature — covering the robotics-conference lanes (RSS/ICRA/IROS/CoRL) plus journals and ML venues, handling fast-moving arXiv concurrency in robot learning, keeping self-references double-blind, and turning related work into claim-sharpening contrasts.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - related
@@ -16,10 +18,14 @@ examples:
   - Use rss related work for this task
   - Help me apply rss related work to my current project
 name_zh: "RSS 相关工作"
+description_ar: "استخدمه عند تحديد موقع تقديم إلى RSS (Robotics: Science and Systems) ضمن الأدبيات — تغطية مسارات مؤتمرات الروبوتات (RSS/ICRA/IROS/CoRL) إضافة إلى الدوريات ومحافل تعلّم الآلة، والتعامل مع التزامن السريع على arXiv في تعلّم الروبوتات، والحفاظ على الإحالات الذاتية مزدوجة التعمية، وتحويل الأعمال ذات الصلة إلى تباينات تشحذ الادعاءات."
 description_zh: "为 RSS（Robotics: Science and Systems）投稿梳理相关工作定位：覆盖 RSS、ICRA、IROS、CoRL 与期刊及机器学习会议，处理机器人学习领域 arXiv 并发工作，保持自引匿名并把综述写成贡献对比。"
 examples_zh:
   - "帮我写 RSS 论文的相关工作，覆盖 ICRA/IROS/CoRL 和最近的 arXiv 工作"
   - "审稿人问我和某篇 RSS 近期论文的区别，帮我改写相关工作"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة لـ RSS لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة لـ RSS على مشروعي الحالي"
 ---
 
 # RSS Related Work

@@ -1,5 +1,6 @@
 ---
 name: cosign
+name_ar: "Cosign"
 description: >-
   Sign, verify and attest container images and other OCI artifacts with Cosign,
   the Sigstore tool. Use when a user asks to sign an image in CI, verify a
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - container-signing
   - supply-chain
@@ -22,11 +24,15 @@ examples:
   - Use cosign for this task
   - Help me apply cosign to my current project
 name_zh: "Cosign 镜像签名验证"
+description_ar: "وقّع وتحقق وصدّق على صور الحاويات ومخرجات OCI الأخرى باستخدام Cosign، أداة Sigstore. استخدمه عندما يطلب مستخدم توقيع صورة في CI، أو التحقق من توقيع قبل النشر، أو القيام بتوقيع بلا مفاتيح عبر GitHub OIDC، أو إرفاق SBOM أو تصديق مصدر، أو فرض الصور الموقعة في Kubernetes عبر Kyverno."
 description_zh: >-
   用 Sigstore 的 Cosign 对容器镜像和其他 OCI 制品进行签名、验证与证明，支持密钥对和无密钥的 GitHub OIDC 签名、SBOM 与来源证明，以及用 Kyverno 在 Kubernetes 中强制只允许已签名镜像。
 examples_zh:
   - "帮我在 GitHub Actions 里用 Cosign 无密钥签名每次构建的镜像，并在部署前验证"
   - "用 Kyverno 配置一条策略，阻止集群部署未签名的镜像"
+examples_ar:
+  - "استخدم Cosign لهذه المهمة"
+  - "ساعدني في تطبيق Cosign على مشروعي الحالي"
 ---
 
 # Cosign — Container Image Signing and Verification

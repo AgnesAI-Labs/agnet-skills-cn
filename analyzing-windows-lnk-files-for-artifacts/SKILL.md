@@ -1,5 +1,6 @@
 ---
 name: "analyzing-windows-lnk-files-for-artifacts"
+name_ar: "تحليل ملفات LNK في Windows"
 description: >-
   Parse Windows LNK shortcut files to extract target paths, MAC timestamps, volume serial numbers, and machine identifiers for forensic timeline reconstruction. Use when investigating recently-accessed files, tracking removable media or network paths referenced by shortcuts, or building a DFIR timeline from LNK artifacts.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - lnk
@@ -17,10 +19,14 @@ examples:
   - Use analyzing windows lnk files for artifacts for this task
   - Help me apply analyzing windows lnk files for artifacts to my current project
 name_zh: "Windows LNK 快捷方式取证"
+description_ar: "يحلل ملفات اختصارات Windows LNK لاستخراج المسارات المستهدفة وطوابع MAC الزمنية والأرقام التسلسلية لوحدات التخزين ومعرّفات الأجهزة لإعادة بناء الخط الزمني الجنائي. يُستخدم عند التحقيق في الملفات التي جرى الوصول إليها مؤخرًا، أو تتبع الوسائط القابلة للإزالة أو مسارات الشبكة التي تشير إليها الاختصارات، أو بناء خط زمني DFIR من آثار LNK."
 description_zh: "解析 Windows LNK 快捷方式文件，提取目标路径、MAC 时间戳、卷序列号和机器标识，用于还原最近访问文件、追踪快捷方式指向的移动介质或网络路径，以及构建 DFIR 时间线。"
 examples_zh:
   - "解析这台主机的 LNK 文件，看看快捷方式都指向了哪些网络共享和 U 盘路径"
   - "从 LNK 文件里提取卷序列号和 MAC 时间戳来构建取证时间线"
+examples_ar:
+  - "استخدم تحليل ملفات LNK في Windows لهذه المهمة"
+  - "ساعدني في تطبيق تحليل ملفات LNK في Windows على مشروعي الحالي"
 ---
 
 # Analyzing Windows LNK Files for Artifacts

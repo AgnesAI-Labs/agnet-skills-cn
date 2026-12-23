@@ -1,5 +1,6 @@
 ---
 name: "acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks"
+name_ar: "مؤتمر WiSec للأمن اللاسلكي"
 description: >-
   Use when targeting ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for wireless/mobile security.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - conference
@@ -20,10 +22,14 @@ examples:
   - Use acm conference on security and privacy in wireless and mobile networks for this task
   - Help me apply acm conference on security and privacy in wireless and mobile networks to my current project
 name_zh: "ACM WiSec 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لأمن الشبكات اللاسلكية والمتنقلة."
 description_zh: "无线、移动、IoT 安全与隐私方向的论文可借助它对标 ACM WiSec：覆盖该会定位、贡献框架、证据门槛、投稿周期检查、审稿回复准备和桌拒风险。"
 examples_zh:
   - "我这篇蓝牙协议漏洞分析适不适合投 WiSec？"
   - "帮我按 WiSec 的要求检查这篇移动安全论文的威胁模型和实验设置"
+examples_ar:
+  - "استخدم مؤتمر WiSec للأمن اللاسلكي لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر WiSec للأمن اللاسلكي على مشروعي الحالي"
 ---
 
 # ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)

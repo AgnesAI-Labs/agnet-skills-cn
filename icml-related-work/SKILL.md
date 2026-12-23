@@ -1,5 +1,6 @@
 ---
 name: "icml-related-work"
+name_ar: "أعمال ICML ذات الصلة"
 description: >-
   Use when positioning an ICML submission against close ML literature, concurrent ICML submissions, recent public papers, workshop papers, ICLR/AISTATS/NeurIPS neighbors, and prior work under double-blind constraints.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - related
@@ -16,10 +18,14 @@ examples:
   - Use icml related work for this task
   - Help me apply icml related work to my current project
 name_zh: "ICML 相关工作"
+description_ar: "استخدمه عند تموضع تقديم ICML مقابل أدبيات تعلم الآلة القريبة، والتقديمات المتزامنة في ICML، والأوراق العامة الحديثة، وأوراق الورش، وجيران ICLR/AISTATS/NeurIPS، والأعمال السابقة تحت قيود التعمية المزدوجة."
 description_zh: "在双盲约束下为 ICML 投稿定位相关文献：覆盖最接近的 ML 方法、理论、数据集与基准，NeurIPS、ICLR、AISTATS、UAI、COLT、MLSys、KDD、ACL、CVPR 等邻域会议，以及作者重叠的同期 ICML 投稿（ICML 2027 将其视为先前工作）。"
 examples_zh:
   - "ICML 把作者重叠的同期投稿当作 prior work，我该怎么引用和附上 PDF？"
   - "帮我检查 ICML 的相关工作有没有覆盖 NeurIPS 和 ICLR 上最近的强基线"
+examples_ar:
+  - "استخدم أعمال ICML ذات الصلة لهذه المهمة"
+  - "ساعدني في تطبيق أعمال ICML ذات الصلة على مشروعي الحالي"
 ---
 
 # ICML Related Work

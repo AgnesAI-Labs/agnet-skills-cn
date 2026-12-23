@@ -1,5 +1,6 @@
 ---
 name: "siam-review"
+name_ar: "مجلة SIAM Review"
 description: >-
   Use when targeting SIAM Review (SIAM Rev.) or deciding whether an applied- or computational-mathematics manuscript fits this expository, broad-readership SIAM venue. Encodes the journal's fit, framing, expository-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - siam
   - review
@@ -15,10 +17,14 @@ examples:
   - Use siam review for this task
   - Help me apply siam review to my current project
 name_zh: "《SIAM Review》选题定位"
+description_ar: "يُستخدم عند استهداف SIAM Review (SIAM Rev.) أو عند تقرير ما إذا كانت مخطوطة رياضيات تطبيقية أو حسابية تناسب هذا المنفذ التفسيري واسع القرّاء. يشفّر ملاءمة المجلة والتأطير ومعيار التفسير والصرامة والأسلوب الداخلي وإعادة الفحص الرسمي للإرسال واستدلالات الرفض المكتبي."
 description_zh: "面向 SIAM 旗舰综述期刊 SIAM Review，评估应用与计算数学稿件是否适合 Survey and Review、Research Spotlights、SIGEST 或 Education 栏目，强调面向广泛读者的可读性与阐释价值。"
 examples_zh:
   - "这篇应用数学综述适合投 SIAM Review 的 Survey and Review 栏目吗？"
   - "按 SIAM Review 面向广泛读者的要求改写论文摘要和导言"
+examples_ar:
+  - "استخدم مجلة SIAM Review لهذه المهمة"
+  - "ساعدني في تطبيق مجلة SIAM Review على مشروعي الحالي"
 ---
 
 # SIAM Review (siam-review)

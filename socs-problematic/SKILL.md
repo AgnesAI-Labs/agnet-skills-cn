@@ -1,5 +1,6 @@
 ---
 name: "socs-problematic"
+name_ar: "الإشكالية في 《社会学研究》"
 description: >-
   Use to build a sociological problem consciousness (问题意识) for 《社会学研究》 (Sociological Studies) — turning a variable relationship or a pile of fieldwork into a question about how a social mechanism, structure, or process works. Use when the manuscript still reads as "X affects Y" without a sociological stake.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - problematic
@@ -15,10 +17,14 @@ examples:
   - Use socs problematic for this task
   - Help me apply socs problematic to my current project
 name_zh: "《社会学研究》问题意识"
+description_ar: "استخدمه لبناء وعي إشكالي سوسيولوجي لمجلة 《社会学研究》(Sociological Studies) — تحويل علاقة بين متغيرات أو كومة من العمل الميداني إلى سؤال عن كيفية عمل آلية أو بنية أو عملية اجتماعية. استخدمه عندما لا تزال المخطوطة تقرأ كـ \"X يؤثر في Y\" دون رهان سوسيولوجي."
 description_zh: "建立《社会学研究》稿件的社会学问题意识：把变量关系和一堆田野材料抬升为关于社会机制、结构或过程如何运作的问题，按“从结果到机制、从个体到结构、从特例到理论关切”三步写清为什么重要。"
 examples_zh:
   - "我的论文写成 X 影响 Y，帮我提炼一个社会学问题意识"
   - "帮我按《社会学研究》的要求把这篇发现抬升成有社会学关切的问题"
+examples_ar:
+  - "استخدم الإشكالية في 《社会学研究》 لهذه المهمة"
+  - "ساعدني في تطبيق الإشكالية في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 社会学问题意识（socs-problematic）

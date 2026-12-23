@@ -1,5 +1,6 @@
 ---
 name: "implementing-device-posture-assessment-in-zero-trust"
+name_ar: "تنفيذ تقييم وضع الجهاز في الثقة الصفرية"
 description: >-
   'Implements device posture assessment as a zero trust access control by integrating endpoint health signals from CrowdStrike ZTA, Microsoft Intune, and Jamf into conditional access policies that enforce compliance before granting access. Use when requiring device health checks before app access, wiring posture signals into conditional access, or implementing the CISA Zero Trust device pillar. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - device
   - posture
@@ -18,10 +20,14 @@ examples:
   - Use implementing device posture assessment in zero trust for this task
   - Help me apply implementing device posture assessment in zero trust to my current project
 name_zh: "零信任设备态势评估"
+description_ar: "ينفّذ تقييم وضع الجهاز كضابط وصول في الثقة الصفرية عبر دمج إشارات سلامة الأجهزة الطرفية من CrowdStrike ZTA وMicrosoft Intune وJamf في سياسات الوصول الشرطي التي تفرض الامتثال قبل منح الوصول. استخدمه عند اشتراط فحوص سلامة الجهاز قبل الوصول إلى التطبيقات أو ربط إشارات الوضع في الوصول الشرطي أو تنفيذ عمود الأجهزة في نموذج CISA للثقة الصفرية."
 description_zh: "将 CrowdStrike ZTA、Microsoft Intune 和 Jamf 的终端健康信号接入条件访问策略，在授予应用访问前强制检查设备合规状态，作为零信任架构中的设备维度控制。"
 examples_zh:
   - "把 Intune 的设备合规状态接到条件访问里，让不合规的笔记本无法打开企业应用"
   - "怎么把 CrowdStrike ZTA 的风险评分和 Jamf 设备状态汇总成统一的设备态势检查？"
+examples_ar:
+  - "استخدم تنفيذ تقييم وضع الجهاز في الثقة الصفرية لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ تقييم وضع الجهاز في الثقة الصفرية على مشروعي الحالي"
 ---
 
 # Implementing Device Posture Assessment in Zero Trust

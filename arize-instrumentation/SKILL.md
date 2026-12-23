@@ -1,17 +1,23 @@
 ---
 name: arize-instrumentation
+name_ar: "تهيئة تتبع Arize"
 name_zh: "Arize 接入埋点"
+description_ar: "يضيف تتبع Arize AX إلى تطبيق LLM لأول مرة. يتبع تدفقًا مدعومًا بالوكيل من مرحلتين لتحليل قاعدة الكود ثم تنفيذ التجهيز بعد تأكيد المستخدم. يُستخدم عندما يريد المستخدم تجهيز تطبيقه أو إضافة التتبع من الصفر أو إعداد مراقبة LLM أو دمج OpenTelemetry أو openinference أو البدء مع تتبع Arize."
 description: Adds Arize AX tracing to an LLM application for the first time. Follows a two-phase agent-assisted flow to analyze the codebase then implement instrumentation after user confirmation. Use when the user wants to instrument their app, add tracing from scratch, set up LLM observability, integrate OpenTelemetry or openinference, or get started with Arize tracing.
 description_zh: "首次为 LLM 应用添加 Arize AX 追踪，采用两阶段代理辅助流程：先分析代码库，经确认后再实现埋点，支持 OpenTelemetry 与 openinference。想从零开始接入 LLM 可观测性时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Instrument my LLM app with Arize tracing"
   - "Set up OpenTelemetry tracing for this app"
 examples_zh:
   - "给我的 LLM 应用接入 Arize 追踪"
   - "为这个应用从零配置 OpenTelemetry 追踪"
+examples_ar:
+  - "جهّز تطبيق LLM الخاص بي بتتبع Arize"
+  - "أعد تتبع OpenTelemetry لهذا التطبيق"
 author: arize
 version: 1.0
 tags:

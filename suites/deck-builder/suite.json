@@ -6,7 +6,18 @@
   "description_zh": "拿一篇文章或提纲做出整套幻灯片：先生成内容，再渲染成浏览器里能翻页的 HTML，套上统一的主题，原稿的 Markdown 也顺手规整一遍。",
   "version": "1.0.0",
   "category": "productivity",
-  "tags": ["slides", "presentation", "html"],
-  "skills": ["baoyu-slide-deck", "html-slides", "theme-factory", "baoyu-format-markdown"],
-  "connectors": []
+  "tags": [
+    "slides",
+    "presentation",
+    "html"
+  ],
+  "skills": [
+    "baoyu-slide-deck",
+    "html-slides",
+    "theme-factory",
+    "baoyu-format-markdown"
+  ],
+  "connectors": [],
+  "name_ar": "منشئ العروض التقديمية",
+  "description_ar": "ابنِ عرضًا تقديميًا من مقال أو مخطط: أنشئ شرائح العرض، وحوّلها إلى شرائح HTML قابلة للتنقل في المتصفح، وطبّق سمة متناسقة، ورتّب ملف Markdown المصدر أولًا لضمان بنية موحدة لكل شريحة."
 }

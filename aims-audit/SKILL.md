@@ -1,5 +1,6 @@
 ---
 name: aims-audit
+name_ar: "تدقيق AIMS"
 description: >-
   ISO 42001 AI readiness check. Use before a stage 1 or internal audit, or
   /compliance-os:aims-audit.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - aims
   - audit
@@ -16,11 +18,15 @@ examples:
   - Use aims audit for this task
   - Help me apply aims audit to my current project
 name_zh: "ISO 42001 AI 管理体系审计"
+description_ar: "فحص جاهزية الذكاء الاصطناعي وفق ISO 42001. يُستخدم قبل تدقيق المرحلة الأولى أو التدقيق الداخلي، أو /compliance-os:aims-audit."
 description_zh: >-
   按 ISO 42001 人工智能管理体系要求做六项关键问题核查，覆盖范围声明、AI 政策、风险登记册、内部审核计划与体系融合，适用于第一阶段认证审核或年度内审前自查。
 examples_zh:
   - "我们准备做 ISO 42001 第一阶段认证审核，先帮我按六项问题做一次差距检查"
   - "检查我们的 AI 风险登记册和 Clause 9.2 内审计划，看看有哪些不符合项"
+examples_ar:
+  - "استخدم تدقيق AIMS لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق AIMS على مشروعي الحالي"
 ---
 
 # /compliance-os:aims-audit — AIMS ISO 42001 Forcing Questions

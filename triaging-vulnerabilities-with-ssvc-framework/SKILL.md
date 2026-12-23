@@ -1,5 +1,6 @@
 ---
 name: "triaging-vulnerabilities-with-ssvc-framework"
+name_ar: "تصنيف الثغرات بإطار SSVC"
 description: >-
   Triages and prioritizes vulnerabilities with CISA's Stakeholder-Specific Vulnerability Categorization (SSVC) decision tree, weighing exploitation status (via the CISA KEV catalog and FIRST EPSS API), technical impact, automatability, and mission prevalence to output Track/Track*/Attend/Act decisions. Use when prioritizing vulnerability scan results (OpenVAS, Nessus, Qualys) for remediation planning beyond raw CVSS scores.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - triaging
   - vulnerabilities
@@ -17,10 +19,14 @@ examples:
   - Use triaging vulnerabilities with ssvc framework for this task
   - Help me apply triaging vulnerabilities with ssvc framework to my current project
 name_zh: "SSVC 漏洞分诊与优先级排序"
+description_ar: "يصنّف الثغرات ويرتّب أولوياتها بشجرة قرار Stakeholder-Specific Vulnerability Categorization (SSVC) من CISA، بموازنة حالة الاستغلال (عبر كتالوج CISA KEV وواجهة FIRST EPSS API)، والأثر التقني، وقابلية الأتمتة، وانتشار المهمة لإنتاج قرارات Track/Track*/Attend/Act. يُستخدم عند ترتيب أولويات نتائج فحص الثغرات (OpenVAS وNessus وQualys) لتخطيط المعالجة بما يتجاوز درجات CVSS الخام."
 description_zh: "用 CISA 的利益相关方特定漏洞分类（SSVC）决策树评估漏洞：结合 CISA KEV 和 FIRST EPSS 判断利用状态，再按技术影响、可自动化程度和任务影响输出 Track、Track*、Attend 或 Act 处置结论。"
 examples_zh:
   - "别只看 CVSS 了，用 SSVC 决策树给这批扫描结果输出 Track/Attend/Act 结论"
   - "结合 KEV 和 EPSS 数据，用 SSVC 帮我排出下周要修的漏洞清单"
+examples_ar:
+  - "استخدم تصنيف الثغرات بإطار SSVC لهذه المهمة"
+  - "ساعدني في تطبيق تصنيف الثغرات بإطار SSVC على مشروعي الحالي"
 ---
 
 # Triaging Vulnerabilities with SSVC Framework

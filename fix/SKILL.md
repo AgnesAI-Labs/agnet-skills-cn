@@ -1,5 +1,6 @@
 ---
 name: fix
+name_ar: "إصلاح اختبار Playwright"
 description: >-
   Diagnose and fix a failing or flaky Playwright test. Use whenever a test
   fails, passes only sometimes, breaks intermittently or needs fixing.
@@ -9,17 +10,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - fix
 examples:
   - Use fix for this task
   - Help me apply fix to my current project
 name_zh: "Playwright 测试修复"
+description_ar: "تشخيص وإصلاح اختبار Playwright فاشل أو متقطع. يُستخدم كلما فشل اختبار أو نجح أحيانًا فقط أو انكسر بشكل متقطع أو احتاج إلى إصلاح."
 description_zh: >-
   诊断并修复失败或不稳定的 Playwright 测试，通过复现、抓取 trace、按分类定位根因，再实施针对性修复并验证，同时给出防复发建议。
 examples_zh:
   - "这个 checkout 测试在 CI 上失败但本地能过，帮我查一下原因"
   - "登录测试偶尔失败，帮我抓 trace 定位并修掉"
+examples_ar:
+  - "استخدم إصلاح اختبار Playwright لهذه المهمة"
+  - "ساعدني في تطبيق إصلاح اختبار Playwright على مشروعي الحالي"
 ---
 
 # Fix Failing or Flaky Tests

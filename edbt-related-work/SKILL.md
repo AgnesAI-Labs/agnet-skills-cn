@@ -1,5 +1,6 @@
 ---
 name: "edbt-related-work"
+name_ar: "العمل ذو الصلة في EDBT"
 description: >-
   Use when positioning an EDBT submission against the data-management literature across SIGMOD, VLDB/PVLDB, ICDE, EDBT, the co-located ICDT, and the database journals (VLDBJ, TODS, TKDE), writing delta-first contrast rather than a citation catalog, and handling the 12-month EDBT resubmission ban, preprints, and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - related
@@ -16,10 +18,14 @@ examples:
   - Use edbt related work for this task
   - Help me apply edbt related work to my current project
 name_zh: "EDBT 相关工作"
+description_ar: "استخدمها عند تحديد موقع تقديم EDBT مقابل أدبيات إدارة البيانات عبر SIGMOD وVLDB/PVLDB وICDE وEDBT وICDT المصاحب ومجلات قواعد البيانات (VLDBJ، TODS، TKDE)، وكتابة تقابل يبدأ بالفارق لا كتالوج استشهادات، والتعامل مع حظر إعادة تقديم EDBT لمدة 12 شهرًا، والمسودات، وتداخل الإصدارات السابقة."
 description_zh: "在 SIGMOD、VLDB/PVLDB、ICDE、EDBT、同址 ICDT 及 VLDBJ、TODS、TKDE 等数据管理文献中定位 EDBT 投稿：写出以差异为先的对比而非引文目录，并处理 EDBT 的 12 个月重投禁令、预印本和旧版本重叠问题。"
 examples_zh:
   - "帮我用 delta-first 写法重写 EDBT 论文的相关工作，并覆盖 SIGMOD、VLDB 的经典前作"
   - "我去年被 EDBT 拒过一篇类似的，现在这篇会违反 12 个月重投禁令吗？"
+examples_ar:
+  - "استخدم العمل ذو الصلة في EDBT لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في EDBT على مشروعي الحالي"
 ---
 
 # EDBT Related Work

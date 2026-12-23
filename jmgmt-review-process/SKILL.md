@@ -1,5 +1,6 @@
 ---
 name: "jmgmt-review-process"
+name_ar: "عملية المراجعة — JOM"
 description: >-
   Use when you need to understand or set expectations for the Journal of Management (JOM) editorial and masked-review process — desk screening, the developmental R&R culture, the Review Issue track, and reading a decision letter. Explains the process; it does not draft the response letter (jmgmt-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jmgmt review process for this task
   - Help me apply jmgmt review process to my current project
 name_zh: "《Journal of Management》审稿流程"
+description_ar: "استخدمها عند الحاجة إلى فهم أو ضبط التوقعات للعملية التحريرية وعملية المراجعة المخفية في Journal of Management (JOM) — الفحص المكتبي، وثقافة R&R التطويرية، ومسار عدد المراجعة (Review Issue)، وقراءة خطاب القرار. تشرح العملية؛ ولا تصوغ خطاب الرد (jmgmt-rebuttal)."
 description_zh: "了解《Journal of Management》（Journal of Management，JOM）的编辑与匿名评审机制：初审筛选、注重发展的返修文化、审稿专题（Review Issue）通道以及决定信该怎么解读，帮助作者在投稿前建立合理预期和修订姿态。"
 examples_zh:
   - "JOM 的返修文化是怎样的，一轮大修大概要多久？"
   - "收到 JOM 的决定信，帮我判断这是大修还是小修、下一步该怎么准备"
+examples_ar:
+  - "استخدم عملية المراجعة — JOM لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JOM على مشروعي الحالي"
 ---
 
 # Understanding the Review Process (jmgmt-review-process)

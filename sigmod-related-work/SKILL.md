@@ -1,5 +1,6 @@
 ---
 name: "sigmod-related-work"
+name_ar: "الأعمال ذات الصلة لـ SIGMOD"
 description: >-
   Use when positioning a SIGMOD submission against the data-management literature, covering coverage across SIGMOD/PACMMOD, PVLDB, ICDE, TODS, and PODS lines, decades-deep systems history, concurrent papers in rolling venues, industrial-system citations, and PACMMOD's substantial-overlap exclusivity rule.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - related
@@ -16,10 +18,14 @@ examples:
   - Use sigmod related work for this task
   - Help me apply sigmod related work to my current project
 name_zh: "ACM SIGMOD 相关工作"
+description_ar: "يُستخدم عند وضع مساهمة SIGMOD في سياق أدبيات إدارة البيانات، ويغطي التغطية عبر خطوط SIGMOD/PACMMOD وPVLDB وICDE وTODS وPODS، وتاريخ الأنظمة الممتد لعقود، والأوراق المتزامنة في الأماكن المتجددة، والاقتباسات الصناعية، وقاعدة الحصرية للتداخل الجوهري في PACMMOD."
 description_zh: "在数据管理文献中定位 SIGMOD 投稿，覆盖 SIGMOD/PACMMOD、PVLDB、ICDE、TODS、PODS 脉络、数十年系统沿革、滚动期刊同期论文和工业系统引用，并注意 PACMMOD 的重大重叠排他规则。"
 examples_zh:
   - "这篇数据管理论文怎么覆盖 SIGMOD/PACMMOD、PVLDB、ICDE 文献？"
   - "帮我检查有没有违反 PACMMOD 的重大重叠排他规则"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة لـ SIGMOD لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة لـ SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Related Work

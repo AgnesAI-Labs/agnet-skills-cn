@@ -1,5 +1,6 @@
 ---
 name: "sigmetrics-review-process"
+name_ar: "عملية مراجعة SIGMETRICS"
 description: >-
   Use when reasoning about how an ACM SIGMETRICS submission is evaluated, covering the hybrid conference-journal model, double-anonymous review, the three first-round outcomes (Accept-with-shepherding / One-Shot Revision / Reject), the one-shot revision resubmitted to a subsequent rolling deadline, the 12-month resubmission bar, and how SIGMETRICS differs from IMC, SIGCOMM, and NSDI.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - review
@@ -16,10 +18,14 @@ examples:
   - Use sigmetrics review process for this task
   - Help me apply sigmetrics review process to my current project
 name_zh: "ACM SIGMETRICS 审稿流程"
+description_ar: "يُستخدم عند تحليل كيفية تقييم مساهمة ACM SIGMETRICS، ويغطي نموذج المؤتمر-المجلة الهجين، والمراجعة مزدوجة التعمية، والنتائج الثلاث للجولة الأولى (قبول مع إرشاد / مراجعة واحدة / رفض)، والمراجعة الواحدة المعاد تقديمها إلى موعد متجدد لاحق، وحظر إعادة التقديم لمدة 12 شهرًا، وكيف تختلف SIGMETRICS عن IMC وSIGCOMM وNSDI."
 description_zh: "解释 ACM SIGMETRICS 的会议期刊混合模式与双匿名评审，三种首轮结果（带 shepherd 录用、一次性修改、拒绝）、修订稿重投后续滚动截稿、12个月重投限制及其与 IMC、SIGCOMM、NSDI 的差异。"
 examples_zh:
   - "SIGMETRICS 的混合会议期刊模式和一次性修改是怎么运作的？"
   - "SIGMETRICS 被拒后12个月内还能重投吗？"
+examples_ar:
+  - "استخدم عملية مراجعة SIGMETRICS لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Review Process

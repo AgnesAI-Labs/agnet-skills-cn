@@ -1,5 +1,6 @@
 ---
 name: grpc
+name_ar: "gRPC"
 description: >-
   Build high-performance RPC services with gRPC and Protocol Buffers. Use when a
   user asks to create gRPC services, define protobuf schemas, implement
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - grpc
   - rpc
@@ -25,11 +27,15 @@ examples:
   - Use grpc for this task
   - Help me apply grpc to my current project
 name_zh: "gRPC 服务开发"
+description_ar: "ابنِ خدمات RPC عالية الأداء باستخدام gRPC وProtocol Buffers. استخدمه عندما يطلب المستخدم إنشاء خدمات gRPC، أو تعريف مخططات protobuf، أو تنفيذ RPC بالبث، أو بناء تواصل الخدمات المصغرة، أو إعداد الاستدعاءات بين الخدمات، أو تنفيذ البث ثنائي الاتجاه، أو إضافة اعتراضات/برمجيات وسيطة إلى gRPC، أو توليد stubs للعميل، أو التعامل مع أخطاء gRPC، أو تنفيذ فحوص الصحة، أو ضبط موازنة الحمل، أو بناء gRPC-Web لعملاء المتصفح. يغطي الأحادي وبث الخادم/العميل/ثنائي الاتجاه والاعتراضات والمواعيد النهائية والبيانات الوصفية والانعكاس وأنماط الإنتاج."
 description_zh: >-
   使用 gRPC 和 Protocol Buffers 构建高性能 RPC 服务，涵盖 proto 定义、一元与各类流式 RPC、拦截器、截止时间、元数据、健康检查、负载均衡和 gRPC-Web。
 examples_zh:
   - "用 Node.js 写一个 gRPC 用户服务，包含 CRUD 和客户端流式批量导入。"
   - "给 gRPC 服务加认证拦截器和健康检查，并用 grpcurl 测试。"
+examples_ar:
+  - "استخدم gRPC لهذه المهمة"
+  - "ساعدني في تطبيق gRPC على مشروعي الحالي"
 ---
 
 # gRPC

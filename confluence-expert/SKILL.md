@@ -1,5 +1,6 @@
 ---
 name: confluence-expert
+name_ar: "خبير Confluence"
 description: >-
   Use when building or restructuring a Confluence space: page hierarchy,
   permissions, templates, Jira macros or a content audit. Generates structure
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - confluence
   - expert
@@ -17,11 +19,15 @@ examples:
   - Use confluence expert for this task
   - Help me apply confluence expert to my current project
 name_zh: "Confluence 空间搭建"
+description_ar: "استخدمه عند بناء أو إعادة هيكلة مساحة Confluence: هرمية الصفحات، والأذونات، والقوالب، ووحدات ماكرو Jira، أو تدقيق المحتوى. يولّد الهيكل باستخدام space_structure_generator.py ويدقق باستخدام content_audit_analyzer.py."
 description_zh: >-
   搭建或重构 Confluence 空间，设计页面层级、权限、模板和 Jira 宏，支持内容审计，配套空间结构生成与内容审计脚本。
 examples_zh:
   - "帮我把这个 Confluence 空间的页面层级重新整理一下"
   - "给工程团队设计一套 Confluence 文档模板和权限方案"
+examples_ar:
+  - "استخدم خبير Confluence لهذه المهمة"
+  - "ساعدني في تطبيق خبير Confluence على مشروعي الحالي"
 ---
 
 # Atlassian Confluence Expert

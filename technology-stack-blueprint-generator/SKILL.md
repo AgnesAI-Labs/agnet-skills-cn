@@ -1,17 +1,23 @@
 ---
 name: technology-stack-blueprint-generator
+name_ar: "مولّد مخطط حزمة التقنيات"
 name_zh: "技术栈蓝图"
+description_ar: "مولّد شامل لمخطط حزمة التقنيات يحلّل قواعد الشيفرة لإنشاء وثائق معمارية مفصّلة. يكتشف تلقائيًا حزم التقنيات ولغات البرمجة وأنماط التنفيذ عبر منصات متعددة (.NET وJava وJavaScript وReact وPython). يولّد مخططات قابلة للتهيئة بمعلومات الإصدارات وتفاصيل التراخيص وأنماط الاستخدام واصطلاحات البرمجة والمخططات المرئية. يقدّم قوالب جاهزة للتنفيذ ويحافظ على الاتساق المعماري للتطوير الموجّه."
 description: Comprehensive technology stack blueprint generator that analyzes codebases to create detailed architectural documentation. Automatically detects technology stacks, programming languages, and implementation patterns across multiple platforms (.NET, Java, JavaScript, React, Python). Generates configurable blueprints with version information, licensing details, usage patterns, coding conventions, and visual diagrams. Provides implementation-ready templates and maintains architectural consistency for guided development.
 description_zh: "分析代码库生成详细的技术栈架构文档：自动识别技术栈、语言与实现模式，产出含版本、许可、用法、编码约定与可视化图表的可配置蓝图。要把技术栈文档化时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Document our technology stack comprehensively"
   - "Generate an architecture blueprint for the repo"
 examples_zh:
   - "全面文档化我们的技术栈"
   - "给仓库生成一份架构蓝图"
+examples_ar:
+  - "وثّق حزمة تقنياتنا بشكل شامل"
+  - "ولّد مخططًا معماريًا للمستودع"
 author: GitHub
 version: 1.0.0
 tags:

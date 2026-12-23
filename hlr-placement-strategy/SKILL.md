@@ -1,5 +1,6 @@
 ---
 name: "hlr-placement-strategy"
+name_ar: "استراتيجية نشر HLR"
 description: >-
   Use when planning where and when to submit a law-review article and how to leverage offers — the distinctive Scholastica multi-submit, expedite mechanics, and the February-March / August seasons, with the Harvard Law Review (HLR) as a top target. Plans placement and timing; it does not run the final upload preflight (hlr-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - placement
@@ -16,10 +18,14 @@ examples:
   - Use hlr placement strategy for this task
   - Help me apply hlr placement strategy to my current project
 name_zh: "《Harvard Law Review》投稿策略"
+description_ar: "استخدمه عند التخطيط لمكان وزمان تقديم مقال لمجلة قانونية وكيفية الاستفادة من العروض — نظام Scholastica المميز للتقديم المتعدد وآليات التسريع ومواسم فبراير-مارس / أغسطس، مع Harvard Law Review (HLR) كهدف أول. يخطط للنشر والتوقيت؛ ولا ينفذ الفحص النهائي للرفع (hlr-submission)."
 description_zh: "规划美国法学期刊的投稿组合与时机：通过 Scholastica 同时投多刊、用已有 offer 向更高排名期刊 expedite，把握 2–3 月和 8 月两个投稿季，并把哈佛法律评论作为冲刺目标安排梯次；不负责最终上传检查。"
 examples_zh:
   - "我手里有另一个法学期刊的 offer，怎么用 expedite 去催哈佛法律评论，时间怎么安排？"
   - "这篇法学文章该在 2 月季还是 8 月季投，帮我把 Scholastica 投稿梯次排一下"
+examples_ar:
+  - "استخدم استراتيجية نشر HLR لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية نشر HLR على مشروعي الحالي"
 ---
 
 # Placement Strategy (hlr-placement-strategy)

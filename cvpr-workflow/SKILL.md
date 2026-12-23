@@ -1,5 +1,6 @@
 ---
 name: "cvpr-workflow"
+name_ar: "سير عمل CVPR"
 description: >-
   Use when planning a CVPR submission campaign end to end, covering the November abstract/paper/supplement deadline chain, coauthor reviewer-duty scheduling, the January rebuttal sprint, February decisions, camera-ready and June conference logistics, and the resubmission ladder across ICCV, ECCV, and the next CVPR.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use cvpr workflow for this task
   - Help me apply cvpr workflow to my current project
 name_zh: "CVPR 投稿流程"
+description_ar: "استخدمه عند تخطيط حملة تقديم CVPR من طرف إلى طرف، ويغطي سلسلة مواعيد الملخص/الورقة/الملحق في نوفمبر، وجدولة واجب المراجعة للمؤلفين المشاركين، وعدو الرد في يناير، وقرارات فبراير، ولوجستيات النسخة النهائية ومؤتمر يونيو، وسلّم إعادة التقديم عبر ICCV وECCV وCVPR التالي."
 description_zh: "端到端规划 CVPR 投稿战役：11 月的摘要、论文、补充材料截止链，合作者审稿人职责安排，1 月审稿回复冲刺、2 月录用决定、camera-ready 和 6 月西雅图会议，以及被拒后沿 ICCV、ECCV、下一届 CVPR 的再投阶梯。"
 examples_zh:
   - "帮我从 CVPR 2027 的 11 月截稿倒排一份完整的投稿和 rebuttal 计划"
   - "这篇 CVPR 论文如果被拒，下一步应投 ICCV 还是 ECCV？帮我排时间线"
+examples_ar:
+  - "استخدم سير عمل CVPR لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل CVPR على مشروعي الحالي"
 ---
 
 # CVPR Workflow

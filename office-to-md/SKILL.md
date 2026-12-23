@@ -5,10 +5,17 @@ description_zh: Office 文件转 Markdown
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+description_ar: "حوّل ملفات Word وPowerPoint وOffice إلى Markdown."
+name_ar: "تحويل Office إلى Markdown"
+category_name_ar: "تحليل البيانات"
 examples_zh:
   - 把这个 Word 文档转成 Markdown
   - 把这份 PPT 转成 Markdown 大纲
   - 这些 Office 文件帮我转成 md
+examples_ar:
+  - "حوّل مستند Word هذا إلى Markdown"
+  - "حوّل عرض PPT هذا إلى مخطط Markdown"
+  - "حوّل ملفات Office هذه إلى md"
 examples:
   - Convert this Word document to Markdown
   - Turn this PPT into a Markdown outline

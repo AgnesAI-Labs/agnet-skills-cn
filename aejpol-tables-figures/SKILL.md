@@ -1,5 +1,6 @@
 ---
 name: "aejpol-tables-figures"
+name_ar: "جداول ورسوم AEJ: Policy"
 description: >-
   Use when building or revising exhibits for an AEJ: Economic Policy manuscript so they meet AEA house style and carry the policy message — no significance asterisks, a self-contained headline exhibit, and figures that show the policy effect with uncertainty. Designs exhibits; it does not run the estimation or write the surrounding prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use aejpol tables figures for this task
   - Help me apply aejpol tables figures to my current project
 name_zh: "《American Economic Journal: Economic Policy》图表制作"
+description_ar: "يُستخدم عند بناء أو مراجعة معروضات مخطوطة AEJ: Economic Policy لتلبية أسلوب AEA الداخلي وحمل الرسالة السياساتية — بلا نجوم دلالة، ومعروض رئيسي مستقل بذاته، وأشكال تُظهر أثر السياسة مع عدم اليقين. يصمّم المعروضات؛ ولا ينفّذ التقدير أو يكتب النثر المحيط."
 description_zh: "为《American Economic Journal: Economic Policy》（AEJ: Economic Policy）设计符合 AEA 版式的图表：不使用显著性星号、提供可独立阅读的核心政策结果表，并用带不确定性的图展示政策效应大小。适合图表过密或政策信息不突出时使用。"
 examples_zh:
   - "帮我把 AEJ Policy 的主表改成一个读者一眼能带走政策结论的展示"
   - "要不要去掉这堆星号，改成置信区间来画政策效应？"
+examples_ar:
+  - "استخدم جداول ورسوم AEJ: Policy لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم AEJ: Policy على مشروعي الحالي"
 ---
 
 # Tables & Figures — Exhibits that Carry the Policy Message (aejpol-tables-figures)

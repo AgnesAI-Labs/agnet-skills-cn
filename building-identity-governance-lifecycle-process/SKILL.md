@@ -1,5 +1,6 @@
 ---
 name: "building-identity-governance-lifecycle-process"
+name_ar: "حوكمة الهوية ودورة حياتها (IGA)"
 description: >-
   Design identity governance and lifecycle (IGA) programs on platforms like SailPoint, Saviynt, or Entra ID Governance, covering joiner-mover-leaver (JML) automation, role mining, access requests, periodic recertification, and orphaned-account remediation sourced from an HR feed. Use when automating cross-system JML provisioning, remediating former-employee access, or building lifecycle processes for SOX, HIPAA, or GDPR compliance.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - identity
   - governance
@@ -17,10 +19,14 @@ examples:
   - Use building identity governance lifecycle process for this task
   - Help me apply building identity governance lifecycle process to my current project
 name_zh: "身份治理与生命周期管理"
+description_ar: "تصميم برامج حوكمة الهوية ودورة حياتها (IGA) على منصات مثل SailPoint أو Saviynt أو Entra ID Governance، بما يغطي أتمتة joiner-mover-leaver (JML)، وتنقيب الأدوار، وطلبات الوصول، وإعادة الاعتماد الدوري، ومعالجة الحسابات اليتيمة المستمدة من تغذية HR. تُستخدم عند أتمتة تزويد JML عبر الأنظمة، أو معالجة وصول الموظفين السابقين، أو بناء عمليات دورة الحياة لامتثال SOX أو HIPAA أو GDPR."
 description_zh: "在 SailPoint、Saviynt 或 Entra ID Governance 等平台上设计身份治理与生命周期（IGA）流程，覆盖入转离（JML）自动化、角色挖掘、访问申请、定期复检以及基于 HR 数据源的孤儿账号清理。"
 examples_zh:
   - "用 HR 系统作为权威数据源，自动跑通的入职、调岗、离职账号开通和回收"
   - "排查离职员工还留着访问权限的孤儿账号，并整理成 SOX 合规证据"
+examples_ar:
+  - "استخدم حوكمة الهوية ودورة حياتها (IGA) لهذه المهمة"
+  - "ساعدني في تطبيق حوكمة الهوية ودورة حياتها (IGA) على مشروعي الحالي"
 ---
 
 # Building Identity Governance Lifecycle Process

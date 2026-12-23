@@ -1,5 +1,6 @@
 ---
 name: "jacs-workflow"
+name_ar: "JACS: سير العمل"
 description: >-
   Use when deciding which jacs-* sub-skill to invoke next, or when sequencing a Journal of the American Chemical Society (JACS) manuscript from scope check through revision. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jacs workflow for this task
   - Help me apply jacs workflow to my current project
 name_zh: "《Journal of the American Chemical Society》项目流程"
+description_ar: "يُستخدم عند تقرير أي مهارة فرعية jacs-* تُستدعى تاليًا، أو عند تسلسل مخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS) من فحص النطاق حتى التنقيح. يوجّه المهارات المتخصصة ولا يستبدلها."
 description_zh: "JACS 稿件工作的路由与阶段排序：根据当前进度指出下一步应使用哪个 jacs-* 子技能，从期刊适配检查一路安排到审稿修改与回复，覆盖投稿信、图表、方法、补充材料、篇幅调整和审稿人策略。"
 examples_zh:
   - "我有篇化学论文想投 JACS，现在该用哪个技能开始准备？"
   - "JACS 稿件做到一半了，帮我梳理从范围匹配到审稿回复的完整步骤"
+examples_ar:
+  - "استخدم JACS: سير العمل لهذه المهمة"
+  - "ساعدني في تطبيق JACS: سير العمل على مشروعي الحالي"
 ---
 
 # JACS Workflow Router (jacs-workflow)

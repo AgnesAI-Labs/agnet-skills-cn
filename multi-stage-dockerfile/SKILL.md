@@ -1,17 +1,23 @@
 ---
 name: multi-stage-dockerfile
+name_ar: "Dockerfile متعدد المراحل"
 name_zh: "多阶段 Dockerfile"
+description_ar: "أنشئ ملفات Dockerfile متعددة المراحل محسّنة لأي لغة أو إطار عمل"
 description: Create optimized multi-stage Dockerfiles for any language or framework
 description_zh: "为任意语言或框架创建优化的多阶段 Dockerfile：builder 阶段做编译与依赖安装，产出更小更安全的镜像。要优化容器镜像时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write a multi-stage Dockerfile for this app"
   - "Shrink our container image size"
 examples_zh:
   - "给这个应用写一个多阶段 Dockerfile"
   - "把我们的镜像体积压下来"
+examples_ar:
+  - "اكتب Dockerfile متعدد المراحل لهذا التطبيق"
+  - "قلّل حجم صورة الحاوية لدينا"
 author: GitHub
 version: 1.0.0
 tags:

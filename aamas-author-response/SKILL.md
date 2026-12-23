@@ -1,5 +1,6 @@
 ---
 name: "aamas-author-response"
+name_ar: "استجابة المؤلف AAMAS"
 description: >-
   Use when drafting an AAMAS rebuttal to preliminary OpenReview reviews, covering the double-blind constraint, the no-new-results and no-revised-paper norms, how to answer game-theory, MARL, and systems reviewers at once, and how to give the area chair a clean acceptance rationale within a short response window.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - author
@@ -16,10 +18,14 @@ examples:
   - Use aamas author response for this task
   - Help me apply aamas author response to my current project
 name_zh: "AAMAS 审稿回复"
+description_ar: "يُستخدم عند صياغة رد AAMAS على مراجعات OpenReview الأولية، بما يغطي قيد الإخفاء المزدوج، وقواعد عدم تقديم نتائج جديدة وعدم تقديم ورقة منقحة، وكيفية الرد على محكّمي نظرية الألعاب وMARL والأنظمة في آن واحد، وكيفية إعطاء رئيس المجال (area chair) مسوّغ قبول واضح ضمن نافذة رد قصيرة."
 description_zh: "为 AAMAS 初评撰写审稿回复：在双盲、不新增结果、不交修订稿的规范下，同时回应博弈论、MARL 和系统方向审稿人的质疑，并在短时间内给领域主席一个清晰的接收理由。"
 examples_zh:
   - "AAMAS 初评出来了，帮我起草一份不引入新结果的 rebuttal"
   - "审稿人说我的方法其实只是单智能体方法，AAMAS 回复该怎么举证？"
+examples_ar:
+  - "استخدم استجابة المؤلف AAMAS لهذه المهمة"
+  - "ساعدني في تطبيق استجابة المؤلف AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Author Response

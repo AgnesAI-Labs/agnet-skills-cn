@@ -1,5 +1,6 @@
 ---
 name: security-audit
+name_ar: "تدقيق الأمان"
 description: >-
   Scan code for security vulnerabilities, misconfigurations, and exposed
   secrets. Use when a user asks to audit security, find vulnerabilities, check
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - security
   - owasp
@@ -23,11 +25,15 @@ examples:
   - Use security audit for this task
   - Help me apply security audit to my current project
 name_zh: "代码安全审计"
+description_ar: "يفحص الكود بحثًا عن ثغرات أمنية وأخطاء تهيئة وأسرار مكشوفة. يُستخدم عندما يطلب المستخدم تدقيق الأمان أو العثور على ثغرات أو فحص مشكلات OWASP أو البحث عن أسرار أو مراجعة التبعيات بحثًا عن CVEs أو اكتشاف حقن SQL أو العثور على ثغرات XSS أو تقوية تطبيق. يغطي OWASP Top 10 (2025) وتدقيق التبعيات واكتشاف الأسرار ويولّد توصيات إصلاح مع تصنيفات الشدة."
 description_zh: >-
   扫描代码库中的安全漏洞、配置错误和泄露密钥，覆盖 OWASP Top 10 2025、依赖 CVE 检查和硬编码凭据检测，并输出带严重级别的修复建议。
 examples_zh:
   - "对这个 Express 项目做一次完整安全审计，重点检查 SQL 注入和 XSS"
   - "帮我扫描仓库里是否泄露了 API 密钥，并检查依赖包有哪些已知漏洞"
+examples_ar:
+  - "استخدم تدقيق الأمان لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق الأمان على مشروعي الحالي"
 ---
 
 # Security Audit

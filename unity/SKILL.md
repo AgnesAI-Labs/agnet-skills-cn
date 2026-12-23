@@ -1,5 +1,6 @@
 ---
 name: unity
+name_ar: "محرك Unity"
 description: >-
   Unity is a cross-platform game engine for 2D, 3D, AR and VR games, scripted in
   C# with a component system, Universal Render Pipeline, UI Toolkit,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - unity
   - game-engine
@@ -22,11 +24,15 @@ examples:
   - Use unity for this task
   - Help me apply unity to my current project
 name_zh: "Unity 游戏开发"
+description_ar: "Unity محرك ألعاب عابر للمنصات لألعاب ثنائية وثلاثية الأبعاد والواقع المعزز والافتراضي، يُبرمَج بـ C# بنظام مكوّنات وUniversal Render Pipeline وUI Toolkit وAddressables وDOTS. يُستخدم عندما يطلب المستخدم كتابة سكربتات Unity C# أو بناء متحكم لاعب أو استخدام ScriptableObjects أو Addressables أو إعداد الإدخال أو تشغيل بناء بلا واجهة في CI أو اختيار إصدار وترخيص Unity."
 description_zh: >-
   Unity 跨平台游戏引擎开发，涵盖 C# 脚本编写、角色控制器、ScriptableObject、Addressables、输入系统和 CI 无头构建，支持 2D、3D、AR 和 VR 项目。
 examples_zh:
   - "用新版 Input System 给我的角色加一个跳跃功能"
   - "配置 Addressables，让关卡资源从 CDN 加载并支持热更新"
+examples_ar:
+  - "استخدم محرك Unity لهذه المهمة"
+  - "ساعدني في تطبيق محرك Unity على مشروعي الحالي"
 ---
 
 # Unity

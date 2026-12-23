@@ -1,5 +1,6 @@
 ---
 name: azure-support
+name_ar: "دعم Azure"
 description: >-
   Run a structured Azure support session: check Service Health and Resource
   Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas,
@@ -14,6 +15,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - azure
   - support
@@ -21,11 +23,15 @@ examples:
   - Use azure support for this task
   - Help me apply azure support to my current project
 name_zh: "Azure 支持工单诊断"
+description_ar: "تشغيل جلسة دعم Azure منظمة: فحص Service Health وResource Health بحثًا عن الانقطاعات، وتحويل التشخيص إلى azure-diagnostics وazure-quotas، وتقييم ما إذا كانت Microsoft وحدها يمكنها حل المشكلة، والاحتفاظ بسجل للجلسة، وإعداد طلب دعم معتمد. متى: الحصول على دعم Azure، هل هذا عطل في Azure، هل Azure متوقف، انقطاع Azure أو مشكلة منصة، فتح تذكرة دعم، إنشاء طلب دعم، التصعيد إلى Microsoft، تعطّل استكشاف الأخطاء وإصلاحها، تزويد عالق، تصعيد AllocationFailed."
 description_zh: >-
   运行结构化的 Azure 支持会话，检查服务健康与资源健康、诊断故障、判断是否只能由微软解决，并整理记录和准备支持请求。
 examples_zh:
   - "帮我确认这次服务中断是不是 Azure 平台故障"
   - "故障排查卡住了，帮我整理证据并准备提交微软支持工单"
+examples_ar:
+  - "استخدم دعم Azure لهذه المهمة"
+  - "ساعدني في تطبيق دعم Azure على مشروعي الحالي"
 ---
 
 # Azure Support

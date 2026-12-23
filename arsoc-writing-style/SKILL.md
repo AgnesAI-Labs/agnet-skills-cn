@@ -1,5 +1,6 @@
 ---
 name: "arsoc-writing-style"
+name_ar: "أسلوب كتابة ARSoc"
 description: >-
   Use when revising an Annual Review of Sociology (ARSoc) review for the ARSoc voice — authoritative, accessible to sociologists outside the subfield, signposted, with a strong opening and a forward-looking research-agenda close, and a survey-style abstract. Polishes prose and structure; it does not design the framework (arsoc-organizing-framework) or audit balance (arsoc-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - style
@@ -15,10 +17,14 @@ examples:
   - Use arsoc writing style for this task
   - Help me apply arsoc writing style to my current project
 name_zh: "《Annual Review of Sociology》写作规范"
+description_ar: "يُستخدم عند مراجعة مراجعة Annual Review of Sociology (ARSoc) لصوت ARSoc — موثوق وسهل الوصول لعلماء اجتماع خارج التخصص الفرعي ومُوجَّه بإشارات، بافتتاحية قوية وخاتمة أجندة بحثية استشرافية وملخص بأسلوب المسح. يصقل النثر والبنية؛ ولا يصمم الإطار (arsoc-organizing-framework) أو يدقق التوازن (arsoc-comprehensiveness-and-balance)."
 description_zh: "按《Annual Review of Sociology》的语体改写综述：权威但让子领域外的社会学家读得懂，结构有路标，开篇有力，结尾给出具体的研究议程而非还需更多研究，摘要采用综述风格。"
 examples_zh:
   - "帮我把这篇社会学年度评论综述改成面向全领域读者的综述语体"
   - "我的社会学年度评论结尾停在需要更多研究，帮我改成一个具体的研究议程"
+examples_ar:
+  - "استخدم أسلوب كتابة ARSoc لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ARSoc على مشروعي الحالي"
 ---
 
 # ARSoc Writing Style — the Review Voice (arsoc-writing-style)

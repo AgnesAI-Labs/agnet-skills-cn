@@ -1,5 +1,6 @@
 ---
 name: "jcadcg-related-work"
+name_ar: "الأعمال ذات الصلة — JCAD&CG"
 description: >-
   在为《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 撰写相关工作与文献综述、确立图形/几何创新性时调用。覆盖 delta 优先的相关工作组织、如何把本文与最接近的图形学/CAD/可视化/VR 工作区分、如何按贡献类型(几何处理、渲染、CAD、可视化、VR、图像视频)分类梳理、GB/T 7714 引用与中文文献中英文对照、以及避免文献罗列与漏引本刊相关工作。适用于把相关工作写成支撑创新性论证而非文献清单、并在外审前站稳增量的场景。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcadcg
   - related
@@ -16,10 +18,14 @@ examples:
   - Use jcadcg related work for this task
   - Help me apply jcadcg related work to my current project
 name_zh: "《计算机辅助设计与图形学学报》相关工作"
+description_ar: "استخدمها عند كتابة الأعمال ذات الصلة ومراجعة الأدبيات وتأسيس الجِدّة في الرسوميات/الهندسة لـ Journal of Computer-Aided Design & Computer Graphics (JCAD&CG). تغطي تنظيم الأعمال ذات الصلة بالتركيز على الفارق (delta)، وكيفية تمييز هذه الورقة عن أقرب الأعمال في الرسوميات/CAD/التصور/VR، وكيفية تصنيفها حسب نوع المساهمة (معالجة الهندسة، التصيير، CAD، التصور، VR، الصور والفيديو)، والاستشهاد بـ GB/T 7714 والمقابل الإنجليزي للمراجع الصينية، وتجنب سرد الأدبيات وإغفال الأعمال ذات الصلة المنشورة في المجلة. مناسبة لكتابة الأعمال ذات الصلة كدليل يدعم الجِدّة لا كقائمة مراجع، وتثبيت التقدم قبل المراجعة الخارجية."
 description_zh: "撰写《计算机辅助设计与图形学学报》的相关工作与文献综述时，以差异（delta）为纲：把本文与最接近的图形学、CAD、可视化、VR 工作逐一分清，按贡献类型归类梳理，采用 GB/T 7714 引用并给中文文献配英文著录，避免只罗列文献或漏引本刊近作。"
 examples_zh:
   - "帮我把《计算机辅助设计与图形学学报》论文的相关工作从文献清单改写成 delta 清晰的论证"
   - "这篇 CAD 重建论文漏引了《计算机辅助设计与图形学学报》近几年的相关论文，帮我梳理该怎么补"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة — JCAD&CG لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة — JCAD&CG على مشروعي الحالي"
 ---
 
 # 《计算机辅助设计与图形学学报》相关工作与文献综述

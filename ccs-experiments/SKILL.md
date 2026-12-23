@@ -1,5 +1,6 @@
 ---
 name: "ccs-experiments"
+name_ar: "تجارب CCS"
 description: >-
   Use when designing or auditing ACM CCS experiments, attack demonstrations, adaptive-attack defense evaluations, security measurements, baselines, overhead and cost reporting, ablations, and claim-to-evidence fit, with emphasis on evidence that survives an adversarial program committee rather than leaderboard wins.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use ccs experiments for this task
   - Help me apply ccs experiments to my current project
 name_zh: "ACM CCS 实验设计"
+description_ar: "تُستخدم عند تصميم أو تدقيق تجارب ACM CCS، وعروض الهجمات، وتقييمات دفاعات الهجمات التكيفية، وقياسات الأمان، وخطوط الأساس، وإبلاغ النفقات والتكاليف، والاستئصال (ablations)، وملاءمة الادعاء-الدليل، مع التركيز على أدلة تصمد أمام لجنة برامج عدائية بدل الفوز بلوحات الصدارة."
 description_zh: "设计或审查 ACM CCS 论文的攻击演示、防御评估、自适应攻击测试与安全测量：把每条安全主张对应到具体实验，检查基线、开销与成本报告、消融实验和自适应评估，目标是经得起对抗性程序委员会质疑而非只赢排行榜。"
 examples_zh:
   - "帮我审查这篇 CCS 投稿的攻击实验是否覆盖了自适应攻击基线"
   - "防御开销只报了一个总数，按 CCS 审查标准还缺哪些实验？"
+examples_ar:
+  - "استخدم تجارب CCS لهذه المهمة"
+  - "ساعدني في تطبيق تجارب CCS على مشروعي الحالي"
 ---
 
 # CCS Experiments

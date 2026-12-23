@@ -1,5 +1,6 @@
 ---
 name: "aos-rebuttal"
+name_ar: "الرد على المحكمين في AOS"
 description: >-
   Use when an Accounting, Organizations and Society (AOS) revise-and-resubmit arrives — planning revisions that may include recoding field data, new experimental conditions, or deepened theorizing, and drafting the point-by-point response to an interdisciplinary reviewer panel. Drafts the response; it does not run new analysis (aos-data-analysis) or the final preflight (aos-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use aos rebuttal for this task
   - Help me apply aos rebuttal to my current project
 name_zh: "《Accounting, Organizations and Society》审稿回复"
+description_ar: "يُستخدم عند ورود قرار مراجعة وإعادة تقديم من Accounting, Organizations and Society (AOS) — تخطيط المراجعات التي قد تشمل إعادة ترميز البيانات الميدانية أو شروطًا تجريبية جديدة أو تعميقًا للنظرية، وصياغة الرد نقطة بنقطة على لجنة محكمين متعددة التخصصات. يصوغ الرد؛ ولا يجري تحليلًا جديدًا (aos-data-analysis) أو الفحص النهائي قبل التقديم (aos-submission)."
 description_zh: "收到《Accounting, Organizations and Society》的修回（R&R）决定后，规划可能涉及重新编码田野资料、补充实验条件或深化理论的修订，并针对跨学科审稿人起草逐条回复信；适合用编辑信理清主次、协调立场不同的审稿意见，不跑新分析也不做投稿前检查。"
 examples_zh:
   - "AOS 给了 R&R，三位审稿人一个要补田野证据一个要深化理论，帮我排修订计划并写逐条回复"
   - "编辑信说理论贡献不够，AOS 的回复信该怎么组织才算回应到位？"
+examples_ar:
+  - "استخدم الرد على المحكمين في AOS لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين في AOS على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (aos-rebuttal)

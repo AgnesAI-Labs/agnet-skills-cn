@@ -1,5 +1,6 @@
 ---
 name: huggingface
+name_ar: "Hugging Face"
 description: >-
   Hugging Face is the hub and Python libraries (transformers, datasets, peft,
   huggingface_hub) for downloading,
@@ -17,6 +18,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - nlp
   - transformers
@@ -27,11 +29,15 @@ examples:
   - Use huggingface for this task
   - Help me apply huggingface to my current project
 name_zh: "Hugging Face 模型中心"
+description_ar: "Hugging Face هو المحور ومكتبات Python (transformers وdatasets وpeft وhuggingface_hub) لتنزيل نماذج تعلّم الآلة وتشغيلها وضبطها الدقيق ونشرها. استخدمه عندما يطلب المستخدم «تحميل نموذج من Hugging Face» أو «تشغيل خط أنابيب transformers» أو «الضبط الدقيق لـ BERT» أو «الضبط الدقيق لـ LLM بـ LoRA» أو «دفع نموذج أو مجموعة بيانات إلى Hub» أو «تنزيل نموذج بـ hf» أو «استدعاء Inference API»."
 description_zh: >-
   Hugging Face 是模型、数据集与 Spaces 的中心，本技能涵盖用 transformers、datasets、peft 和 huggingface_hub 下载模型、推理、微调、LoRA 和发布，基于 transformers 5.x。
 examples_zh:
   - "用 transformers 加载一个文本生成模型并做一次推理"
   - "用 PEFT 对数据集做 LoRA 微调并上传到 Hugging Face Hub"
+examples_ar:
+  - "استخدم Hugging Face لهذه المهمة"
+  - "ساعدني في تطبيق Hugging Face على مشروعي الحالي"
 ---
 
 # Hugging Face

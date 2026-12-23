@@ -1,5 +1,6 @@
 ---
 name: packer
+name_ar: "Packer"
 description: >-
   HashiCorp Packer builds identical machine images (AWS AMIs, Google Compute
   images, Docker images and more) from one HCL template, with provisioners that
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - packer
   - machine-images
@@ -22,11 +24,15 @@ examples:
   - Use packer for this task
   - Help me apply packer to my current project
 name_zh: "Packer 镜像构建"
+description_ar: "يبني HashiCorp Packer صور أجهزة متطابقة (AWS AMIs، وصور Google Compute، وصور Docker وغيرها) من قالب HCL واحد، مع provisioners تضبط الصورة وإضافات لكل منصة. استخدمه عندما يريد المستخدم خبز AMI أو صورة ذهبية، أو بناء صورة Docker مع provisioners، أو كتابة قالب .pkr.hcl، أو إصلاح أخطاء packer init وvalidate وbuild."
 description_zh: >-
   使用 HashiCorp Packer 从一份 HCL 模板构建一致的机器镜像（AWS AMI、Google Compute 镜像、Docker 镜像等），通过 provisioner 配置镜像并支持多平台插件。
 examples_zh:
   - "写一个 Packer 模板，构建带 Nginx 的 Ubuntu 24.04 AMI"
   - "帮我修复 packer init 和 validate 的报错，再构建 Docker 镜像"
+examples_ar:
+  - "استخدم Packer لهذه المهمة"
+  - "ساعدني في تطبيق Packer على مشروعي الحالي"
 ---
 
 # Packer

@@ -1,5 +1,6 @@
 ---
 name: "pom-topic-selection"
+name_ar: "اختيار موضوع POM"
 description: >-
   Use when deciding whether an operations-management project fits Production and Operations Management (POM), which POM Department to route it to, or whether to target M&SOM, Management Science, JOM, or another venue. Sets the question and venue; it does not build the model (pom-theory-development).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use pom topic selection for this task
   - Help me apply pom topic selection to my current project
 name_zh: "《Production and Operations Management》选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع إدارة عمليات يناسب Production and Operations Management (POM)، أو أي قسم في POM يوجهه إليه، أو ما إذا كان يستهدف M&SOM أو Management Science أو JOM أو مكاناً آخر. يحدد السؤال والمكان؛ ولا يبني النموذج (pom-theory-development)."
 description_zh: "判断运营管理项目是否适合投《Production and Operations Management》（POM）、该路由到哪个 Department，还是改投 M&SOM、Management Science、JOM 或其他期刊。设定问题与投稿去向，不负责建模。"
 examples_zh:
   - "我的选题是医疗运营，该投 POM 的哪个 Department？"
   - "帮我比较这个项目适合投 POM 还是 M&SOM 或 Management Science"
+examples_ar:
+  - "استخدم اختيار موضوع POM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع POM على مشروعي الحالي"
 ---
 
 # Topic Selection & Department Fit (pom-topic-selection)

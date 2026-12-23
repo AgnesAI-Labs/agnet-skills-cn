@@ -1,5 +1,6 @@
 ---
 name: "conducting-wireless-network-penetration-test"
+name_ar: "اختبار اختراق الشبكات اللاسلكية"
 description: >-
   'Conducts authorized wireless network penetration tests to assess the security of WiFi infrastructure by testing for weak encryption protocols, captive portal bypasses, evil twin attacks, WPA2/WPA3 handshake capture, rogue access point detection, and client-side attacks. The tester evaluates wireless authentication, network segmentation, and the effectiveness of wireless intrusion detection systems. Activates for requests involving wireless pentest, WiFi security assessment, WPA2/WPA3 testing, or rogue access point detection. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - wireless
   - network
@@ -17,10 +19,14 @@ examples:
   - Use conducting wireless network penetration test for this task
   - Help me apply conducting wireless network penetration test to my current project
 name_zh: "无线网络渗透测试"
+description_ar: "يجري اختبارات اختراق مصرح بها للشبكات اللاسلكية لتقييم أمان بنية WiFi عبر اختبار بروتوكولات التشفير الضعيفة وتجاوز البوابات المقيدة وهجمات التوأم الخبيث والتقاط مصافحة WPA2/WPA3 واكتشاف نقاط الوصول الدخيلة وهجمات جانب العميل. يقيّم المختبر مصادقة اللاسلكي وتقسيم الشبكة وفعالية أنظمة كشف التسلل اللاسلكي. يُفعّل للطلبات المتعلقة باختبار اختراق اللاسلكي، أو تقييم أمان WiFi، أو اختبار WPA2/WPA3، أو اكتشاف نقاط الوصول الدخيلة."
 description_zh: "对授权 WiFi 环境开展无线渗透测试，检验弱加密协议、认证门户绕过、邪恶双胞胎、WPA2/WPA3 握手捕获、流氓 AP 检测和客户端攻击，并评估无线入侵检测能力。"
 examples_zh:
   - "拿外置网卡对公司的企业 WiFi 做一次授权渗透测试，检查 WPA3 和邪恶双胞胎风险"
   - "测试访客网络和办公网络之间有没有隔离，并看 WIDS 能不能发现流氓 AP"
+examples_ar:
+  - "استخدم اختبار اختراق الشبكات اللاسلكية لهذه المهمة"
+  - "ساعدني في تطبيق اختبار اختراق الشبكات اللاسلكية على مشروعي الحالي"
 ---
 # Conducting Wireless Network Penetration Test
 

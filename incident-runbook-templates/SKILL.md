@@ -1,5 +1,6 @@
 ---
 name: incident-runbook-templates
+name_ar: "قوالب كتيبات الحوادث"
 description: >-
   Create structured incident response runbooks with step-by-step procedures,
   escalation paths, and recovery actions. Use this skill when building a service
@@ -14,6 +15,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - incident
   - runbook
@@ -22,11 +24,15 @@ examples:
   - Use incident runbook templates for this task
   - Help me apply incident runbook templates to my current project
 name_zh: "故障应急手册模板"
+description_ar: "ينشئ كتيبات استجابة منظمة للحوادث مع إجراءات خطوة بخطوة ومسارات التصعيد وإجراءات الاستعادة. يُستخدم عند بناء كتيب انقطاع خدمة لنظام معالجة مدفوعات؛ أو إنشاء إجراءات حوادث قاعدة بيانات تغطي استنفاد مجموعات الاتصالات وتأخر النسخ المتماثل وتنبيهات مساحة القرص؛ أو تهيئة مهندسي المناوبة الجدد الذين يحتاجون أدلة استعادة خطوة بخطوة مكتوبة لعقل الساعة الثالثة صباحًا؛ أو توحيد مصفوفات التصعيد عبر فرق هندسية متعددة."
 description_zh: >-
   生成结构化的故障应急手册，包含检测、分诊、缓解、恢复和沟通步骤、升级路径及回滚操作，适合支付系统、数据库等服务的值班手册和团队升级矩阵。
 examples_zh:
   - "给支付系统写一份服务中断应急手册，包含升级路径和回滚步骤"
   - "帮新入职的值班工程师整理数据库连接池耗尽的恢复操作步骤"
+examples_ar:
+  - "استخدم قوالب كتيبات الحوادث لهذه المهمة"
+  - "ساعدني في تطبيق قوالب كتيبات الحوادث على مشروعي الحالي"
 ---
 
 # Incident Runbook Templates

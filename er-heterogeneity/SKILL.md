@@ -1,5 +1,6 @@
 ---
 name: "er-heterogeneity"
+name_ar: "عدم تجانس ER"
 description: >-
   Use when designing or writing the heterogeneity section of an 《经济研究》 (Economic Research Journal) manuscript — choosing which dimensions to cut, justifying each cut theoretically, presenting subsample results with coefficient-difference tests, and wiring at least one dimension back to the mechanism story so heterogeneity doubles as mechanism evidence. 使用时机：主结果已稳健但只切了"东中西"一类单一维度、审稿人要求补做异质性、或切分维度缺乏理论指引时。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - er
   - heterogeneity
@@ -15,10 +17,14 @@ examples:
   - Use er heterogeneity for this task
   - Help me apply er heterogeneity to my current project
 name_zh: "《经济研究》异质性分析"
+description_ar: "استخدمها عند تصميم أو كتابة قسم عدم التجانس لمخطوطة Economic Research Journal (ERJ) — اختيار الأبعاد التي تُقسّم، وتبرير كل تقسيم نظريًا، وعرض نتائج العينات الفرعية باختبارات فرق المعاملات، وربط بُعد واحد على الأقل بقصة الآلية كي يعمل عدم التجانس كدليل آلية أيضًا. وقت الاستخدام: عندما تكون النتيجة الرئيسية متينة لكن قُسّم بُعد واحد مثل «شرق-وسط-غرب»، أو يطلب المراجع إضافة عدم تجانس، أو تفتقر أبعاد التقسيم إلى توجيه نظري."
 description_zh: "为《经济研究》稿件设计或撰写异质性分析：按制度环境、产权治理、行业属性和时间窗等维度切分并给出理论依据，报告子样本结果与系数差异检验（Chow 检验或交互项），并至少把一个维度接回机制解释。"
 examples_zh:
   - "我的《经济研究》论文只按东中西切了异质性，帮我补三个有理论依据的维度和系数差异检验"
   - "帮我写《经济研究》的异质性分析段落，把市场化维度接回机制故事"
+examples_ar:
+  - "استخدم عدم تجانس ER لهذه المهمة"
+  - "ساعدني في تطبيق عدم تجانس ER على مشروعي الحالي"
 ---
 
 # 异质性分析（er-heterogeneity）

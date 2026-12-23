@@ -1,5 +1,6 @@
 ---
 name: monorepo-management
+name_ar: "إدارة المستودعات الأحادية"
 description: >-
   Master monorepo management with Turborepo, Nx, and pnpm workspaces to build
   efficient, scalable multi-package repositories with optimized builds and
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - monorepo
   - management
@@ -18,11 +20,15 @@ examples:
   - Use monorepo management for this task
   - Help me apply monorepo management to my current project
 name_zh: "Monorepo 工程管理"
+description_ar: "أتقن إدارة المستودعات الأحادية بـ Turborepo وNx ومساحات عمل pnpm لبناء مستودعات متعددة الحزم فعالة وقابلة للتوسع ببناء محسّن وإدارة تبعيات. استخدمه عند إعداد مستودعات أحادية، أو تحسين البناء، أو إدارة التبعيات المشتركة."
 description_zh: >-
   使用 Turborepo、Nx 和 pnpm workspaces 搭建可扩展的多包 monorepo，涵盖初始化、共享代码与依赖管理、构建测试优化、包发布以及 CI/CD 配置。
 examples_zh:
   - "帮我用 pnpm workspaces 和 Turborepo 搭建一个多包前端 monorepo"
   - "这个 monorepo 构建太慢，帮我优化 Turborepo 缓存和任务依赖"
+examples_ar:
+  - "استخدم إدارة المستودعات الأحادية لهذه المهمة"
+  - "ساعدني في تطبيق إدارة المستودعات الأحادية على مشروعي الحالي"
 ---
 
 # Monorepo Management

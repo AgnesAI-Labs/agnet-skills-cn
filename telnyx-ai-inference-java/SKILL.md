@@ -1,5 +1,6 @@
 ---
 name: "telnyx-ai-inference-java"
+name_ar: "استدلال الذكاء الاصطناعي — Java SDK"
 description: >-
   Access Telnyx LLM inference APIs, embeddings, and AI analytics for call insights and summaries. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -17,10 +19,14 @@ examples:
   - Use telnyx ai inference java for this task
   - Help me apply telnyx ai inference java to my current project
 name_zh: "Telnyx AI 推理与通话洞察（Java）"
+description_ar: "الوصول إلى واجهات استدلال LLM من Telnyx والتضمينات وتحليلات الذكاء الاصطناعي لرؤى المكالمات وملخصاتها. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "通过 Telnyx Java SDK 接入 Telnyx AI 推理服务，完成文本生成、向量嵌入以及通话洞察分析。"
 examples_zh:
   - "用 Java SDK 调 Telnyx AI 推理接口"
   - "用 Java 获取某通电话的 AI 通话洞察"
+examples_ar:
+  - "استخدم استدلال الذكاء الاصطناعي — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق استدلال الذكاء الاصطناعي — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

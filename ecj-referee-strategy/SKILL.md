@@ -1,5 +1,6 @@
 ---
 name: "ecj-referee-strategy"
+name_ar: "استراتيجية محكّمي EJ"
 description: >-
   Use when running a pre-submission pre-mortem on a The Economic Journal (EJ) manuscript to anticipate the broad-interest, identification, and mechanism objections a demanding general-interest referee will raise. Builds the threat list and pre-empts it; it does not write the R&R response (see ecj-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use ecj referee strategy for this task
   - Help me apply ecj referee strategy to my current project
 name_zh: "《The Economic Journal》审稿人策略"
+description_ar: "استخدمها عند إجراء تشريح مسبق قبل التقديم لمخطوطة The Economic Journal (EJ) لتوقّع اعتراضات الاهتمام الواسع والتحديد والآلية التي سيثيرها محكّم عام صارم. تبني قائمة التهديدات وتستبقها؛ ولا تكتب رد R&R (انظر ecj-rebuttal)."
 description_zh: "在投 The Economic Journal 前做预演式挑错：从一位要求严格的通识型审稿人视角，预判广泛兴趣、识别策略和机制方面的质疑，列出威胁清单并在正文中提前化解。"
 examples_zh:
   - "帮我从 The Economic Journal 审稿人的角度挑这篇稿子的问题：广泛兴趣够不够、机制有没有说清"
   - "投稿前做一次 pre-mortem，列出 EJ 审稿人最可能提出的五个质疑并给出应对"
+examples_ar:
+  - "استخدم استراتيجية محكّمي EJ لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية محكّمي EJ على مشروعي الحالي"
 ---
 
 # Referee Strategy & Pre-Mortem (ecj-referee-strategy)

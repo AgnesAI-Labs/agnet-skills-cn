@@ -1,5 +1,6 @@
 ---
 name: v0-dev
+name_ar: "منشئ التطبيقات v0 (v0.app)"
 description: >-
   Generates UI components and full web apps with v0 (v0.app, formerly v0.dev),
   the AI app builder by Vercel. Use when a user asks to prototype React
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - ai-ui
   - code-generation
@@ -21,11 +23,15 @@ examples:
   - Use v0 dev for this task
   - Help me apply v0 dev to my current project
 name_zh: "v0 应用生成"
+description_ar: "يولّد مكونات واجهة المستخدم وتطبيقات ويب كاملة باستخدام v0 (v0.app، سابقًا v0.dev)، منشئ التطبيقات بالذكاء الاصطناعي من Vercel. يُستخدم عندما يطلب المستخدم نمذجة مكونات React، أو توليد تخطيطات shadcn/ui، أو إنشاء صفحات هبوط، أو هيكلة واجهة من مطالبات باللغة الطبيعية، أو تشغيل v0 من الكود عبر واجهة v0 API."
 description_zh: >-
   使用 Vercel 的 AI 应用构建工具 v0（v0.app）通过自然语言、截图或 Figma 生成 React 组件和完整 Web 应用，涵盖 shadcn/ui 布局、提示词技巧、代码集成和 v0 API 调用。
 examples_zh:
   - "用 v0 生成一个带筛选和数据表格的订单管理页面"
   - "把这张 Figma 设计稿发给 v0，让它还原成 React 加 shadcn/ui 组件"
+examples_ar:
+  - "استخدم منشئ التطبيقات v0 (v0.app) لهذه المهمة"
+  - "ساعدني في تطبيق منشئ التطبيقات v0 (v0.app) على مشروعي الحالي"
 ---
 
 # v0 — AI-Powered UI Generation

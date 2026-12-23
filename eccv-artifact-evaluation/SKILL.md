@@ -1,5 +1,6 @@
 ---
 name: "eccv-artifact-evaluation"
+name_ar: "تقييم آثار ECCV"
 description: >-
   Use when packaging code, models, and data around an ECCV paper — the anonymous review-time archive under the trailing supplement deadline, the do-not-cite-your-own-repo rule, and the June-to-September post-acceptance runway for a public release aligned with the ECVA and Springer copies of the paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use eccv artifact evaluation for this task
   - Help me apply eccv artifact evaluation to my current project
 name_zh: "ECCV 产物评估"
+description_ar: "استخدمها عند تجهيز الكود والنماذج والبيانات حول ورقة ECCV — أرشيف المراجعة المجهول تحت موعد الملحق المتأخر، وقاعدة عدم الاستشهاد بمستودعك الخاص، والمدة من يونيو إلى سبتمبر بعد القبول لإصدار عام متوافق مع نسختي ECVA وSpringer من الورقة."
 description_zh: "规划 ECCV 论文的代码、模型和数据发布：投稿时随补充材料提交密封匿名压缩包且不能链接作者公开仓库，6 月录用后有约十周时间准备公开版本，并与 ECVA 镜像和 Springer 论文保持一致。"
 examples_zh:
   - "ECCV 投稿时我的代码仓库能放链接吗？帮我准备匿名补充压缩包"
   - "ECCV 论文录用后，帮我规划从 6 月到 9 月会议前的代码和模型公开发布步骤"
+examples_ar:
+  - "استخدم تقييم آثار ECCV لهذه المهمة"
+  - "ساعدني في تطبيق تقييم آثار ECCV على مشروعي الحالي"
 ---
 
 # ECCV Artifact Evaluation

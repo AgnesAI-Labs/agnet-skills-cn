@@ -1,5 +1,6 @@
 ---
 name: hivemind
+name_ar: "تفويض العمل إلى opencode"
 description: >-
   Use when delegating grunt work to free opencode workers instead of spending
   Claude tokens: one worker or a scout, coder and tester swarm in worktrees.
@@ -10,17 +11,22 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - hivemind
 examples:
   - Use hivemind for this task
   - Help me apply hivemind to my current project
 name_zh: "Hivemind OpenCode 协作"
+description_ar: "استخدمه عند تفويض الأعمال الشاقة لعمال opencode المجانيين بدل استهلاك رموز Claude: عامل واحد أو سرب scout وcoder وtester في worktrees. يُفعّل عند «إنشاء عامل» أو «سرب» أو «تفويض إلى opencode» أو /oc."
 description_zh: >-
   Hivemind 是 Claude Code 的轻量编排层，把杂活分派给免费的 opencode 工作智能体，支持单 worker 或 scout、coder、tester 多智能体在 worktree 中协作。
 examples_zh:
   - "用 Hivemind 启动一个 scout 和 coder 组合来处理这个重构"
   - "把这段重复性的测试工作分派给免费的 opencode worker"
+examples_ar:
+  - "استخدم تفويض العمل إلى opencode لهذه المهمة"
+  - "ساعدني في تطبيق تفويض العمل إلى opencode على مشروعي الحالي"
 ---
 
 # Hivemind: Claude Code as Orchestrator, opencode as Free Worker Swarm

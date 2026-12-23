@@ -1,5 +1,6 @@
 ---
 name: threejs-textures
+name_ar: "أنسجة Three.js"
 description: >-
   Three.js textures: image loading, color spaces, UV channels and transforms,
   texture types from canvas to HDR and KTX2, render targets, texture memory. Use
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - textures
@@ -18,11 +20,15 @@ examples:
   - Use threejs textures for this task
   - Help me apply threejs textures to my current project
 name_zh: "Three.js 纹理"
+description_ar: "أنسجة Three.js: تحميل الصور، والمسافات اللونية، وقنوات UV وتحويلاتها، وأنواع الأنسجة من canvas إلى HDR وKTX2، وأهداف التصيير، وذاكرة الأنسجة. يُستخدم عند العمل مع الصور على الخامات، أو إحداثيات UV، أو خرائط المكعب، أو أهداف التصيير، أو تحسين الأنسجة؛ على WebGL أو بـ WebGPU وTSL."
 description_zh: >-
   介绍 Three.js 纹理的完整用法，包括图片加载、色彩空间、UV 通道与变换、从 canvas 到 HDR 和 KTX2 的纹理类型、渲染目标以及纹理内存管理，适用于材质贴图、立方体贴图和纹理优化。
 examples_zh:
   - "我加载的法线贴图颜色偏亮，怎么设置正确的色彩空间和 UV 变换"
   - "用 Three.js 的 RenderTarget 做实时反射效果，并注意纹理显存的释放"
+examples_ar:
+  - "استخدم أنسجة Three.js لهذه المهمة"
+  - "ساعدني في تطبيق أنسجة Three.js على مشروعي الحالي"
 ---
 
 # Three.js Textures

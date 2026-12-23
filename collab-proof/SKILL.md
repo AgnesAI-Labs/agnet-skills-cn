@@ -1,5 +1,6 @@
 ---
 name: collab-proof
+name_ar: "إثبات التعاون"
 description: >-
   Use for /collab-proof or a session retrospective on what Claude contributed
   versus what the user drove. Builds an evidence-backed split of the session's
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - collab
   - proof
@@ -17,11 +19,15 @@ examples:
   - Use collab proof for this task
   - Help me apply collab proof to my current project
 name_zh: "人机协作复盘"
+description_ar: "استخدمه لـ /collab-proof أو استعراض جلسة لما ساهم به Claude مقابل ما قاده المستخدم. يبني تقسيمًا مدعومًا بالأدلة لقرارات الجلسة وعملها."
 description_zh: >-
   复盘一次开发会话中 Claude 与用户各自的贡献，依据 git 记录和对话证据划分决策与工作量，产出带证据的复盘文档。
 examples_zh:
   - "帮我复盘今天这个会话，看看哪些决策是我做的、哪些是 Claude 做的"
   - "把这次修 bug 的过程整理成一份人机协作复盘记录"
+examples_ar:
+  - "استخدم إثبات التعاون لهذه المهمة"
+  - "ساعدني في تطبيق إثبات التعاون على مشروعي الحالي"
 ---
 
 # collab-proof

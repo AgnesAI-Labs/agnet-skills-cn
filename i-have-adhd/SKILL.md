@@ -1,5 +1,7 @@
 ---
 name: i-have-adhd
+description_ar: "يشكّل المخرجات لقارئ مصاب بـ ADHD: ابدأ بالخطوة التالية، ورقّم العمل متعدد الخطوات، وأعد ذكر الحالة عبر الأدوار، واكبت الاستطرادات، وأعط تقديرات زمنية محددة، واجعل المكاسب مرئية. استدعِه بـ /i-have-adhd؛ يبقى مفعّلًا حتى «stop adhd mode»."
+name_ar: "نمط ADHD"
 description: >-
   Shape output for a reader with ADHD: lead with the next action, number
   multi-step work, restate state across turns, suppress tangents, give specific
@@ -9,10 +11,15 @@ description_zh: 让输出直接给答案，不把结论埋在长文里
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 直接告诉我结论，别绕
   - 把答案放最前面，细节往后放
   - 这份回复太长了，挑重点说
+examples_ar:
+  - "أعطني الجواب أولًا، تجاوز المقدمات"
+  - "ضع الاستنتاج في الأعلى"
+  - "هذا طويل جدًا، النقاط الرئيسية فقط"
 examples:
   - 'Give me the answer first, skip the buildup'
   - Put the conclusion at the top

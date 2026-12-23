@@ -1,5 +1,6 @@
 ---
 name: "linguistic-inquiry"
+name_ar: "الملاءمة لمجلة Linguistic Inquiry"
 description: >-
   Use when targeting Linguistic Inquiry (MIT Press) or deciding whether a generative-linguistics manuscript fits this venue. Encodes the journal's fit in generative syntax and its interfaces, the formal-analysis bar, squib format, house style, glossing and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - linguistic
   - inquiry
@@ -15,10 +17,14 @@ examples:
   - Use linguistic inquiry for this task
   - Help me apply linguistic inquiry to my current project
 name_zh: "《Linguistic Inquiry》选刊定位"
+description_ar: "استخدمها عند الاستهداف في Linguistic Inquiry (MIT Press) أو عند تقرير ما إذا كانت مخطوطة في اللسانيات التوليدية تناسب هذه المجلة. يرمّز ملاءمة المجلة في النحو التوليدي وواجهاته ومعيار التحليل الصوري وصيغة squib وأسلوب المجلة وأعراف الترجمة الحرفية (glossing) والتحكيم المزدوج التعمية وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "评估生成语言学稿件是否适合 MIT Press 的 Linguistic Inquiry，考察其在生成句法及接口领域的定位、形式分析门槛、短札（squib）格式、体例、标注与双盲规范以及桌拒情形。"
 examples_zh:
   - "我这个句法移位分析能投 Linguistic Inquiry 吗"
   - "帮我判断这篇短札够不够 Linguistic Inquiry 的 squib 要求"
+examples_ar:
+  - "استخدم الملاءمة لمجلة Linguistic Inquiry لهذه المهمة"
+  - "ساعدني في تطبيق الملاءمة لمجلة Linguistic Inquiry على مشروعي الحالي"
 ---
 
 # Linguistic Inquiry (linguistic-inquiry)

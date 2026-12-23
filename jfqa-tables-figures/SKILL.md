@@ -1,5 +1,6 @@
 ---
 name: "jfqa-tables-figures"
+name_ar: "الجداول والأشكال — JFQA"
 description: >-
   Use when building the tables and figures for a Journal of Financial and Quantitative Analysis (JFQA) paper — summary statistics, main regressions, robustness, and finance-standard exhibits with self-contained notes that state sample, clustering, winsorizing, and economic magnitudes. Use to make exhibits readable under double-anonymous review and consistent with JFQA formatting.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jfqa tables figures for this task
   - Help me apply jfqa tables figures to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》图表规范"
+description_ar: "استخدمها عند بناء جداول وأشكال ورقة Journal of Financial and Quantitative Analysis (JFQA) — الإحصاءات الموجزة، والانحدارات الرئيسية، والمتانة، وعروض التمويل القياسية بملاحظات مستقلة تذكر العينة والتجميع والتقليم والأحجام الاقتصادية. استخدمها لجعل العروض مقروءة في المراجعة مزدوجة التعمية ومتوافقة مع تنسيق JFQA."
 description_zh: "设计《Journal of Financial and Quantitative Analysis》（JFQA）论文的表格与图：描述统计、相关系数矩阵、主回归与稳健性表，表注要写明样本、聚类、缩尾和经济量级，保证双盲审稿时每张表都能独立读懂。"
 examples_zh:
   - "帮我把 JFQA 的主回归表补充样本、聚类和缩尾说明，让审稿人能单看表格"
   - "JFQA 要求的描述统计表该放哪些变量和分位数？"
+examples_ar:
+  - "استخدم الجداول والأشكال — JFQA لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Tables & Figures (jfqa-tables-figures)

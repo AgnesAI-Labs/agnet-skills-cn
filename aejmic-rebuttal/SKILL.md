@@ -1,5 +1,6 @@
 ---
 name: "aejmic-rebuttal"
+name_ar: "ردّ AEJ: Micro"
 description: >-
   Use when drafting the response letter and revision plan after an American Economic Journal: Microeconomics (AEJ: Micro) R&R. Structures the reply to theory referees (correctness, generality, exposition) and editor; it does not re-derive the result (see aejmic-theory-model).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use aejmic rebuttal for this task
   - Help me apply aejmic rebuttal to my current project
 name_zh: "《American Economic Journal: Microeconomics》审稿回复"
+description_ar: "يُستخدم عند صياغة خطاب الرد وخطة المراجعة بعد R&R في American Economic Journal: Microeconomics (AEJ: Micro). يهيكل الرد على محكمي النظرية (الصحة، العمومية، العرض) والمحرر؛ ولا يعيد اشتقاق النتيجة (راجع aejmic-theory-model)."
 description_zh: "收到 AEJ: Micro 的 R&R 后起草回复信与修改计划：针对理论审稿人关心的证明正确性、结论一般性和表述问题逐条回应，决定哪些该让步、哪些该辩护，并优先安排最重要的修改。"
 examples_zh:
   - "AEJ Micro 的 R&R 到了，审稿人质疑我证明里的一步，我该改还是辩？"
   - "帮我按重要性排一下 AEJ Micro 的修改顺序和回复信结构"
+examples_ar:
+  - "استخدم ردّ AEJ: Micro لهذه المهمة"
+  - "ساعدني في تطبيق ردّ AEJ: Micro على مشروعي الحالي"
 ---
 
 # R&R Rebuttal & Response Letter (aejmic-rebuttal)

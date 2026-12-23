@@ -1,5 +1,6 @@
 ---
 name: 3dsmax-rendering
+name_ar: "العرض في 3ds Max"
 description: >-
   Scripts and configures production rendering in Autodesk 3ds Max with the V-Ray
   and Corona renderers: output size and files, render elements, denoising, light
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - 3dsmax
   - vray
@@ -23,11 +25,15 @@ examples:
   - Use 3dsmax rendering for this task
   - Help me apply 3dsmax rendering to my current project
 name_zh: "3ds Max 渲染配置"
+description_ar: "يكتب السكربتات ويُعدّ العرض الإنتاجي في Autodesk 3ds Max باستخدام مصيّرَي V-Ray وCorona: حجم الإخراج وملفاته، وعناصر العرض، وإزالة الضوضاء، وخلط الإضاءة، والعرض بالدفعات وسطر الأوامر، والعرض عبر الشبكة. يُستخدم عندما يطلب المستخدم إعداد عرض إنتاجي، أو عرض عدة كاميرات في دفعة واحدة، أو العرض من سطر الأوامر أو على مزرعة عرض، أو إضافة مخارج عرض للدمج، أو تقليل زمن العرض للمشاهد المعمارية وصور المنتجات."
 description_zh: >-
   在 Autodesk 3ds Max 中脚本化配置 V-Ray 与 Corona 的生产渲染，包括输出尺寸与文件、渲染元素、降噪、灯光混合、多相机批量渲染、命令行渲染和网络渲染。适合建筑可视化与产品渲染的出图流程优化。
 examples_zh:
   - "把场景里所有相机排进一个 4K 批量渲染任务，今晚通宵出图"
   - "用 3dsmaxcmd 从命令行渲染漫游动画，并加上降噪通道"
+examples_ar:
+  - "استخدم العرض في 3ds Max لهذه المهمة"
+  - "ساعدني في تطبيق العرض في 3ds Max على مشروعي الحالي"
 ---
 
 # 3ds Max Rendering

@@ -1,5 +1,6 @@
 ---
 name: "implementing-threat-modeling-with-mitre-attack"
+name_ar: "تنفيذ نمذجة التهديدات باستخدام MITRE ATT&CK"
 description: >-
   'Implements threat modeling using the MITRE ATT&CK framework to map adversary TTPs against organizational assets, assess detection coverage gaps, and prioritize defensive investments. Use when SOC teams need to align detection engineering with threat landscape, conduct threat assessments for new environments, or justify security tool procurement. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - modeling
@@ -17,10 +19,14 @@ examples:
   - Use implementing threat modeling with mitre attack for this task
   - Help me apply implementing threat modeling with mitre attack to my current project
 name_zh: "基于 MITRE ATT&CK 的威胁建模"
+description_ar: "ينفّذ نمذجة التهديدات باستخدام إطار MITRE ATT&CK لربط تكتيكات وتقنيات وإجراءات الخصوم (TTPs) بأصول المؤسسة، وتقييم فجوات تغطية الكشف، وترتيب أولويات الاستثمارات الدفاعية. يُستخدم عندما تحتاج فرق SOC إلى مواءمة هندسة الكشف مع المشهد التهديدي، أو إجراء تقييمات تهديدات للبيئات الجديدة، أو تبرير شراء أدوات الأمن."
 description_zh: "用 MITRE ATT&CK 框架把对手 TTP 映射到组织资产，利用 ATT&CK Navigator 评估检测覆盖缺口，为新建环境制定检测策略并据此排定防御投入优先级。"
 examples_zh:
   - "根据针对我们行业的 APT 组织做一份 ATT&CK 威胁模型并标出检测缺口"
   - "用 ATT&CK Navigator 给新上云的迁移环境做威胁建模和检测覆盖规划"
+examples_ar:
+  - "استخدم تنفيذ نمذجة التهديدات باستخدام MITRE ATT&CK لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ نمذجة التهديدات باستخدام MITRE ATT&CK على مشروعي الحالي"
 ---
 # Implementing Threat Modeling with MITRE ATT&CK
 

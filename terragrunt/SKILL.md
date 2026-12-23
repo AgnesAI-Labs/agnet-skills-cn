@@ -1,5 +1,6 @@
 ---
 name: terragrunt
+name_ar: "Terragrunt"
 description: >-
   Terragrunt is a thin wrapper around OpenTofu and Terraform that keeps
   configuration DRY, generates remote-state backends and providers, and runs
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - iac
   - terraform
@@ -24,11 +26,15 @@ examples:
   - Use terragrunt for this task
   - Help me apply terragrunt to my current project
 name_zh: "Terragrunt 配置管理"
+description_ar: "Terragrunt غلاف رقيق حول OpenTofu وTerraform يحافظ على جفاف التهيئة (DRY)، ويولّد خلفيات الحالة البعيدة والمزوّدين، ويشغّل وحدات كثيرة بترتيب التبعيات. استخدمه عندما يسأل المستخدم كيف يشارك إعدادات الخلفية والمزوّد عبر البيئات أو حسابات AWS، أو يربط المخرجات بين الوحدات بكتل dependency، أو يشغّل plan أو apply عبر شجرة دليل كاملة (run --all)، أو يضيف hooks، أو يترحل من run-all والأعلام القديمة terragrunt- إلى CLI الإصدار 1.x."
 description_zh: >-
   Terragrunt 是 OpenTofu 和 Terraform 的轻量封装，用于保持配置 DRY、生成远程状态后端和 Provider、按依赖顺序批量运行模块，支持跨环境共享配置和 1.x CLI 新用法。
 examples_zh:
   - "帮我用 Terragrunt 加一个 staging 环境，复用生产环境的模块配置"
   - "升级 Terragrunt 后 run-all 报参数错误，帮我迁移到 1.x 的 run --all"
+examples_ar:
+  - "استخدم Terragrunt لهذه المهمة"
+  - "ساعدني في تطبيق Terragrunt على مشروعي الحالي"
 ---
 
 # Terragrunt — DRY Terraform/OpenTofu Wrapper

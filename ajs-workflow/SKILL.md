@@ -1,5 +1,6 @@
 ---
 name: "ajs-workflow"
+name_ar: "سير عمل AJS"
 description: >-
   Use as the entry point for any American Journal of Sociology (AJS) manuscript. Routes to the right AJS sub-skill based on where you are in the lifecycle and whether the piece is a research article, a Comment/Reply, or a book-review response. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use ajs workflow for this task
   - Help me apply ajs workflow to my current project
 name_zh: "《American Journal of Sociology》投稿流程"
+description_ar: "يُستخدم كنقطة الدخول لأي مخطوطة American Journal of Sociology (AJS). يوجّه إلى المهارة الفرعية الصحيحة في AJS بناءً على موقعك في دورة الحياة وما إذا كان العمل مقالة بحثية، أو تعليقًا/ردًا، أو استجابة لمراجعة كتاب. يرسل المهام؛ ولا يصوغ المحتوى."
 description_zh: "AJS 投稿的总路由，根据论文所处阶段和稿件类型（研究论文、Comment 或 Reply、书评回应）指向相应的 AJS 子技能，并强调论文要被视为与当下社会学对话的原创研究。"
 examples_zh:
   - "我准备向 AJS 投稿，按我的进度接下来该做什么"
   - "AJS 的 Comment 和普通论文流程不一样，帮我理清该走哪套技能"
+examples_ar:
+  - "استخدم سير عمل AJS لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل AJS على مشروعي الحالي"
 ---
 
 # AJS Workflow Router (ajs-workflow)

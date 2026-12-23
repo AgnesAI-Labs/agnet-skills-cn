@@ -1,5 +1,6 @@
 ---
 name: "conbio-conservation-relevance-and-implications"
+name_ar: "أهمية الحفظ وتطبيقاته"
 description: >-
   Use when sharpening the conservation significance and actionable implications of a Conservation Biology manuscript. The journal requires results to have direct, transferable implications for conserving biological diversity and to bridge science and practice. Frames the so-what and the recommendations; it does not overstate evidence or fabricate impact.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - conservation
@@ -17,10 +19,14 @@ examples:
   - Use conbio conservation relevance and implications for this task
   - Help me apply conbio conservation relevance and implications to my current project
 name_zh: "《Conservation Biology》保护意义与应用启示"
+description_ar: "استخدمه عند شحذ الأهمية الإنمائية والآثار القابلة للتنفيذ لمخطوطة Conservation Biology. تتطلب المجلة أن تكون للنتائج آثار مباشرة وقابلة للنقل في حفظ التنوع البيولوجي وأن تجسر العلم والممارسة. يؤطر «لماذا يهم» والتوصيات؛ ولا يبالغ في الأدلة أو يختلق التأثير."
 description_zh: "强化《Conservation Biology》稿件的保护意义与可行动启示，把证据连接到保护、管理、恢复和优先序决策并让结论能迁移到研究案例之外，适合撰写引言末段和讨论中的启示部分，或回应保护相关性不清晰的审稿意见。"
 examples_zh:
   - "审稿人说我的研究保护意义不明确，帮我重写讨论里的启示部分"
   - "帮我把这个区域案例的结论提炼成可推广到其他保护场景的建议"
+examples_ar:
+  - "استخدم أهمية الحفظ وتطبيقاته لهذه المهمة"
+  - "ساعدني في تطبيق أهمية الحفظ وتطبيقاته على مشروعي الحالي"
 ---
 
 # Conservation Relevance & Implications (conbio-conservation-relevance-and-implications)

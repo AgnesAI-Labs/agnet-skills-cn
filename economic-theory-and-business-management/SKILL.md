@@ -1,5 +1,6 @@
 ---
 name: "economic-theory-and-business-management"
+name_ar: "النظرية الاقتصادية وإدارة الأعمال"
 description: >-
   Use when targeting 《经济理论与经济管理》(Economic Theory and Business Management — 教育部主管、中国人民大学主办的经济学月刊, 1981 年创刊, CSSCI) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - economic
   - theory
@@ -17,10 +19,14 @@ examples:
   - Use economic theory and business management for this task
   - Help me apply economic theory and business management to my current project
 name_zh: "《经济理论与经济管理》投稿定位"
+description_ar: "استخدمها عند استهداف مجلة «Economic Theory and Business Management» (النظرية الاقتصادية وإدارة الأعمال — شهرية اقتصادية بإشراف وزارة التعليم وإدارة جامعة رينمين الصينية، تأسست 1981، CSSCI) أو تقرير ما إذا كانت مخطوطة صينية في الاقتصاد/الإدارة تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، وأسلوب الملخص/الكلمات المفتاحية، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "《经济理论与经济管理》投稿定位与改写辅助：适合经济理论与管理实践交叉的理论、产业组织和政策治理稿，核对约 8000 字篇幅、400 字内三要素摘要、3–5 个关键词及约 3 个月审稿周期。"
 examples_zh:
   - "我这篇研究企业数字化转型与产业组织的论文适合投《经济理论与经济管理》吗？"
   - "按《经济理论与经济管理》的要求检查摘要是否按研究问题、过程方法、结论三部分写成"
+examples_ar:
+  - "استخدم النظرية الاقتصادية وإدارة الأعمال لهذه المهمة"
+  - "ساعدني في تطبيق النظرية الاقتصادية وإدارة الأعمال على مشروعي الحالي"
 ---
 
 # 《经济理论与经济管理》投稿（economic-theory-and-business-management）

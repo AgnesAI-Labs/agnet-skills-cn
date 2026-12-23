@@ -1,5 +1,6 @@
 ---
 name: error-handling-patterns
+name_ar: "أنماط معالجة الأخطاء"
 description: >-
   Master error handling patterns across languages including exceptions, Result
   types, error propagation, and graceful degradation to build resilient
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - error
   - handling
@@ -19,11 +21,15 @@ examples:
   - Use error handling patterns for this task
   - Help me apply error handling patterns to my current project
 name_zh: "错误处理模式"
+description_ar: "إتقان أنماط معالجة الأخطاء عبر اللغات، بما في ذلك الاستثناءات وأنواع Result ونشر الأخطاء والتدهور الرشيق لبناء تطبيقات مرنة. استخدمه عند تنفيذ معالجة الأخطاء، أو تصميم واجهات API، أو تحسين موثوقية التطبيقات."
 description_zh: >-
   讲解异常、Result 类型、错误码与优雅降级等跨语言错误处理模式，帮助设计容错 API 和重试、熔断等可靠性机制。
 examples_zh:
   - "帮我给这个 Python 服务设计一套统一的错误处理和重试策略"
   - "对比异常和 Result 类型，说明 Go 里哪种方式更适合 API 层"
+examples_ar:
+  - "استخدم أنماط معالجة الأخطاء لهذه المهمة"
+  - "ساعدني في تطبيق أنماط معالجة الأخطاء على مشروعي الحالي"
 ---
 
 # Error Handling Patterns

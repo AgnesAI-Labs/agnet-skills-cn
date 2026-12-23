@@ -1,5 +1,6 @@
 ---
 name: "jfm-identification"
+name_ar: "التحديد — JFM"
 description: >-
   Use when the identification argument is the bottleneck for a Journal of Financial Markets (JFM) manuscript — causal effects on market quality, or what pins down a microstructure model. Stress-tests the design against JFM's microstructure-insider bar before exhibits are finalized.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jfm identification for this task
   - Help me apply jfm identification to my current project
 name_zh: "《Journal of Financial Markets》识别策略"
+description_ar: "استخدمها عندما تكون حجة التحديد هي العقبة لمخطوطة Journal of Financial Markets (JFM) — الآثار السببية على جودة السوق، أو ما يثبّت نموذج البنية الدقيقة. تختبر التصميم مقابل معيار البنية الدقيقة الداخلي في JFM قبل إنهاء العروض."
 description_zh: "当《Journal of Financial Markets》（JFM）稿件的识别论证成为瓶颈时做压力测试：市场质量因果效应中的事件窗口污染、平行趋势、反向因果，以及微观结构模型中用于识别 PIN 等参数的数据矩。"
 examples_zh:
   - "我的做市机制改革事件研究窗口太宽，怎么收紧才能避开同期市场冲击？"
   - "用 PIN 模型估参数时审稿人问什么识别了参数，我该怎么回答？"
+examples_ar:
+  - "استخدم التحديد — JFM لهذه المهمة"
+  - "ساعدني في تطبيق التحديد — JFM على مشروعي الحالي"
 ---
 
 # Identification Strategy (jfm-identification)

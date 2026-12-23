@@ -1,5 +1,6 @@
 ---
 name: "ppopp-review-process"
+name_ar: "عملية المراجعة في PPoPP"
 description: >-
   Use when reasoning about how a PPoPP submission is evaluated, covering double-blind review, the Program Committee plus External/Extended Review Committee model, TPMS reviewer matching, the author-response rebuttal, the accept/reject decision with automatic poster consideration, and how PPoPP's process differs from PLDI's and CGO's.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - review
@@ -16,10 +18,14 @@ examples:
   - Use ppopp review process for this task
   - Help me apply ppopp review process to my current project
 name_zh: "PPoPP 审稿流程"
+description_ar: "يُستخدم عند التفكير في كيفية تقييم الورقة المقدمة إلى PPoPP، ويغطي المراجعة المزدوجة السرية، ونموذج لجنة البرنامج مع لجنة المراجعة الخارجية/الموسّعة، ومطابقة مراجعي TPMS، ورد المؤلفين، وقرار القبول/الرفض مع النظر التلقائي في الملصق، وكيف تختلف عملية PPoPP عن عملية PLDI وCGO."
 description_zh: "解释 PPoPP 投稿的评审方式：双盲评审、程序委员会加外部扩展评审委员会、TPMS 审稿人匹配、安排好的作者答复审稿回复、录用或拒绝决定以及未录用论文自动转海报的机制，并对照 PLDI 和 CGO 的差异。"
 examples_zh:
   - "PPoPP 的评审流程是怎样的，被拒后能转 poster 吗？"
   - "PPoPP 和 PLDI 的 rebuttal 机制有什么不同？"
+examples_ar:
+  - "استخدم عملية المراجعة في PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Review Process

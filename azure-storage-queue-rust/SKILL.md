@@ -1,6 +1,8 @@
 ---
 name: azure-storage-queue-rust
+name_ar: "Azure Queue Storage لـ Rust"
 name_zh: "队列存储 Rust"
+description_ar: "مكتبة Azure Queue Storage لـ Rust. إرسال رسائل قوائم الانتظار واستقبالها وإدارتها. المحفزات: «queue storage rust»، «QueueClient rust»، «send message rust»، «receive messages rust»، «QueueServiceClient rust»، «queue rust»."
 description: |-
   Azure Queue Storage library for Rust. Send, receive, and manage queue messages.
   Triggers: "queue storage rust", "QueueClient rust", "send message rust", "receive messages rust", "QueueServiceClient rust", "queue rust".
@@ -8,12 +10,16 @@ description_zh: "Azure Queue Storage Rust 库：发送、接收和管理队列�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send messages to queue storage from Rust"
   - "Receive and process queued messages"
 examples_zh:
   - "在 Rust 里往队列存储发消息"
   - "接收并处理队列消息"
+examples_ar:
+  - "أرسل رسائل إلى تخزين قوائم الانتظار من Rust"
+  - "استقبل الرسائل المصفوفة وعالجها"
 author: Microsoft
 version: 1.0.0
 tags:

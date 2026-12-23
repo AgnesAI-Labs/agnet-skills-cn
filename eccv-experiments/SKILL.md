@@ -1,5 +1,6 @@
 ---
 name: "eccv-experiments"
+name_ar: "تجارب ECCV"
 description: >-
   Use when designing or auditing the experimental program of an ECCV paper — benchmark selection that survives a September conference, matched-substrate baseline fairness in the foundation-model era, ablations that isolate the claimed mechanism, qualitative failure evidence, and run sequencing toward a March freeze.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use eccv experiments for this task
   - Help me apply eccv experiments to my current project
 name_zh: "ECCV 实验设计"
+description_ar: "استخدمها عند تصميم أو تدقيق البرنامج التجريبي لورقة ECCV — اختيار المعايير التي تصمد حتى مؤتمر سبتمبر، وعدالة خطوط الأساس على ركيزة متطابقة في عصر النماذج الأساسية، والاستئصال الذي يعزل الآلية المعلنة، وأدلة الفشل النوعية، وتسلسل التشغيل نحو تجميد مارس."
 description_zh: "设计或审查 ECCV 论文的实验方案：挑选在 9 月会议时仍不过时的基准、在基础模型时代做匹配基底的公平对比、隔离所声称机制的消融、定性失败案例，以及面向 3 月结果冻结的实验运行顺序。"
 examples_zh:
   - "帮我审查这篇 ECCV 投稿的实验部分，6 个月后开会时这些基线会不会过时？"
   - "在基础模型时代，ECCV 论文该怎么设计匹配算力和数据的公平基线对比？"
+examples_ar:
+  - "استخدم تجارب ECCV لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ECCV على مشروعي الحالي"
 ---
 
 # ECCV Experiments

@@ -1,5 +1,6 @@
 ---
 name: "icassp-experiments"
+name_ar: "تجارب ICASSP"
 description: >-
   Use when designing or auditing ICASSP experiments across signal-processing modalities — matching the metric to the task law (WER, SI-SDR, PESQ/STOI, EER/minDCF, PSNR/SSIM, BER, RMSE), anchoring baselines to current strong methods and standard corpora, sweeping the operating condition, and reporting spread over runs within the four-page limit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use icassp experiments for this task
   - Help me apply icassp experiments to my current project
 name_zh: "ICASSP 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تجارب ICASSP عبر وسائط معالجة الإشارات — مطابقة المقياس لقانون المهمة (WER وSI-SDR وPESQ/STOI وEER/minDCF وPSNR/SSIM وBER وRMSE)، وتثبيت خطوط الأساس على طرق قوية حالية ومجموعات بيانات قياسية، ومسح شرط التشغيل، والإبلاغ عن التشتت عبر التشغيلات ضمن حد الصفحات الأربع."
 description_zh: "设计或审计 ICASSP 实验：按任务选择信号处理领域标准指标（WER、SI-SDR、PESQ/STOI、EER/minDCF、PSNR/SSIM、BER、RMSE），以当前强方法和标准语料为基线，扫描工作条件，并在四页限制内报告多次运行的波动。"
 examples_zh:
   - "帮我检查这篇 ICASSP 语音增强论文的指标、基线和工作条件扫描够不够说服审稿人"
   - "我的 ICASSP 实验只报了单次结果，四页限制下怎么补上多次运行的方差报告？"
+examples_ar:
+  - "استخدم تجارب ICASSP لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Experiments

@@ -1,5 +1,6 @@
 ---
 name: "aaag-writing-style"
+name_ar: "أسلوب الكتابة AAAG"
 description: >-
   Use when drafting or polishing the prose of an Annals of the American Association of Geographers manuscript — Chicago Manual of Style (author-date), the 11,000-word inclusive cap, the 3-5 italicized keywords, and writing that reads as geography for a broad disciplinary audience. Polishes prose and format; it does not generate findings.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - style
@@ -15,10 +17,14 @@ examples:
   - Use aaag writing style for this task
   - Help me apply aaag writing style to my current project
 name_zh: "《Annals of the American Association of Geographers》写作规范"
+description_ar: "يُستخدم عند صياغة أو تنقيح نثر مخطوطة Annals of the American Association of Geographers — دليل أسلوب شيكاغو (سنة-مؤلف)، وسقف 11,000 كلمة شاملًا، و3-5 كلمات مفتاحية مائلة، وكتابة تُقرأ كجغرافيا لجمهور تخصصي واسع. ينقّح النثر والتنسيق؛ ولا يولّد النتائج."
 description_zh: "按《Annals of the American Association of Geographers》的写作要求打磨稿件语言与格式：使用 Chicago Manual of Style 作者—年份格式、遵守 11,000 词（含摘要、参考文献、图表说明）上限，并写出面向广泛地理学读者的引言与 3–5 个斜体关键词。"
 examples_zh:
   - "帮我按 Annals 风格润色引言，让它对非本领域的地理学者也读得懂"
   - "这篇稿子要压到 11,000 词以内，参考文献和图注都算进去，该怎么删？"
+examples_ar:
+  - "استخدم أسلوب الكتابة AAAG لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AAAG على مشروعي الحالي"
 ---
 
 # Writing Style (aaag-writing-style)

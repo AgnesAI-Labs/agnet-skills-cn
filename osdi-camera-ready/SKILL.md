@@ -1,5 +1,6 @@
 ---
 name: "osdi-camera-ready"
+name_ar: "نسخة OSDI النهائية"
 description: >-
   Use when converting an OSDI acceptance into the published paper — the June final-paper deadline (June 3, 2027 for OSDI '27), expansion to 14 pages plus references, any appendix or Artifact Appendix the cycle allows, de-anonymization and restored acknowledgments, USENIX open-access publication from day one, and presenter obligations in Baltimore.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use osdi camera ready for this task
   - Help me apply osdi camera ready to my current project
 name_zh: "OSDI 最终版准备"
+description_ar: "استخدمه عند تحويل قبول OSDI إلى الورقة المنشورة — الموعد النهائي للورقة في يونيو (3 يونيو 2027 لـ OSDI '27)، والتوسيع إلى 14 صفحة بالإضافة إلى المراجع، وأي ملحق أو ملحق مادة أثرية تسمح به الدورة، وإزالة الإخفاء الهوية واستعادة شكر وتقدير، ونشر USENIX بالوصول المفتوح من اليوم الأول، والتزامات العرض التقديمي في بالتيمور."
 description_zh: "将 OSDI 录用转为正式发表：按 2027 年 6 月 3 日截稿准备 14 页正文加参考文献的最终版，处理附录或 Artifact Appendix、去除匿名并恢复致谢，以及 USENIX 开放获取与巴尔的摩报告义务。"
 examples_zh:
   - "我的 OSDI 论文录用了，帮我对照最终版规则检查页数、匿名和致谢"
   - "帮我规划 OSDI camera-ready 需要提交的文件和 6 月 3 日前的分工"
+examples_ar:
+  - "استخدم نسخة OSDI النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة OSDI النهائية على مشروعي الحالي"
 ---
 
 # OSDI Camera-Ready

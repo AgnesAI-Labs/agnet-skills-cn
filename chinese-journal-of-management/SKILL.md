@@ -1,5 +1,6 @@
 ---
 name: "chinese-journal-of-management"
+name_ar: "المجلة الصينية للإدارة (管理学报)"
 description: >-
   Use when targeting 《管理学报》(Chinese Journal of Management — 华中科技大学主办、教育部主管的全国性管理学月刊, 2004 年创刊, 双向匿名审稿) or deciding whether a Chinese management manuscript fits this venue. Encodes the journal's fit, framing, double-blind review, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chinese
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use chinese journal of management for this task
   - Help me apply chinese journal of management to my current project
 name_zh: "《管理学报》期刊定位"
+description_ar: "تُستخدم عند استهداف 《管理学报》(Chinese Journal of Management — مجلة شهرية وطنية للإدارة تصدرها جامعة هواتشونغ للعلوم والتكنولوجيا وتشرف عليها وزارة التعليم، تأسست 2004، مراجعة مجهولة الطرفين) أو تحديد ما إذا كانت مخطوطة إدارة صينية تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير والمراجعة المزدوجة التعمية وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断管理学稿件是否适合《管理学报》：该刊由华中科技大学主办、教育部主管，2004 年创刊、双向匿名，覆盖工商管理、组织行为、战略、创新创业、公司治理、营销和运营与数字化转型，兼收问卷、档案、实验与多案例方法。"
 examples_zh:
   - "我的多案例管理研究适合投《管理学报》吗？"
   - "按《管理学报》偏重中国管理实践理论建构的口味调整框架"
+examples_ar:
+  - "استخدم المجلة الصينية للإدارة (管理学报) لهذه المهمة"
+  - "ساعدني في تطبيق المجلة الصينية للإدارة (管理学报) على مشروعي الحالي"
 ---
 
 # 《管理学报》投稿（chinese-journal-of-management）

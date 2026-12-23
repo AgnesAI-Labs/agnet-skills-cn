@@ -1,5 +1,6 @@
 ---
 name: "ccs-topic-selection"
+name_ar: "اختيار موضوع CCS"
 description: >-
   Use when deciding whether a security project fits ACM CCS versus IEEE S&P, USENIX Security, NDSS, PETS, or a crypto/theory venue, identifying the security contribution type, and sharpening the threat model and attacker capability before writing begins.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ccs topic selection for this task
   - Help me apply ccs topic selection to my current project
 name_zh: "ACM CCS 选题定位"
+description_ar: "تُستخدم عند تقرير ما إذا كان مشروع أمني يناسب ACM CCS مقابل IEEE S&P أو USENIX Security أو NDSS أو PETS أو جهة تشفير/نظرية، وتحديد نوع المساهمة الأمنية، وشحذ نموذج التهديد وقدرة المهاجم قبل بدء الكتابة."
 description_zh: "判断一个安全项目该投 ACM CCS 还是 IEEE S&P、USENIX Security、NDSS、PETS 或密码学理论会议：先识别贡献类型与目标社区，再在动笔前打磨威胁模型和攻击者能力假设。"
 examples_zh:
   - "我的安全项目偏测量，投 ACM CCS 还是 USENIX Security 更合适？"
   - "准备写 CCS 论文，先帮我捋清威胁模型和攻击者能力边界"
+examples_ar:
+  - "استخدم اختيار موضوع CCS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع CCS على مشروعي الحالي"
 ---
 
 # CCS Topic Selection

@@ -1,5 +1,6 @@
 ---
 name: "performing-active-directory-compromise-investigation"
+name_ar: "التحقيق في اختراق Active Directory"
 description: >-
   Investigate Active Directory compromise by analyzing authentication logs, replication metadata, Group Policy changes, and Kerberos ticket anomalies to identify attacker persistence and lateral movement paths.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - active
   - directory
@@ -17,10 +19,14 @@ examples:
   - Use performing active directory compromise investigation for this task
   - Help me apply performing active directory compromise investigation to my current project
 name_zh: "Active Directory 失陷调查"
+description_ar: "حقّق في اختراق Active Directory بتحليل سجلات المصادقة وبيانات النسخ المتماثل وتغييرات Group Policy وشذوذات تذاكر Kerberos لتحديد استمرارية المهاجم ومسارات الحركة الجانبية."
 description_zh: "调查 Active Directory 失陷事件，分析认证日志、复制元数据、组策略变更和 Kerberos 票据异常，检查 NTDS.dit 完整性与特权组成员变化，识别攻击者的持久化机制、凭据泄露范围和横向移动路径。"
 examples_zh:
   - "域控疑似被拿下，帮我分析认证日志和 Krbtgt 票据异常确认失陷范围"
   - "检查 AD 复制元数据、GPO 变更和特权组新增成员，还原攻击链"
+examples_ar:
+  - "استخدم التحقيق في اختراق Active Directory لهذه المهمة"
+  - "ساعدني في تطبيق التحقيق في اختراق Active Directory على مشروعي الحالي"
 ---
 
 # Performing Active Directory Compromise Investigation

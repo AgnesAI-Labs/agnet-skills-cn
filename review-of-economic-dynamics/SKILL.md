@@ -1,5 +1,6 @@
 ---
 name: "review-of-economic-dynamics"
+name_ar: "Review of Economic Dynamics"
 description: >-
   Use when targeting Review of Economic Dynamics (RED) or deciding whether a quantitative-macro / dynamic-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - review
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use review of economic dynamics for this task
   - Help me apply review of economic dynamics to my current project
 name_zh: "《Review of Economic Dynamics》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف في Review of Economic Dynamics (RED) أو تقرير ما إذا كانت مخطوطة في الاقتصاد الكلي الكمّي/الاقتصاد الديناميكي تناسب هذا المنبر. يشفّر ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمي من الإرسال واستدلالات الرفض المكتبي."
 description_zh: "评估数量宏观或动态经济学稿件是否适合《Review of Economic Dynamics》（RED）：考察是否认真求解动态均衡模型，并用校准或估计的数据回答实质性宏观问题。"
 examples_zh:
   - "我的动态一般均衡论文适合投 Review of Economic Dynamics 吗？"
   - "帮我看看这篇异质主体宏观稿件离 RED 的要求差在哪"
+examples_ar:
+  - "استخدم Review of Economic Dynamics لهذه المهمة"
+  - "ساعدني في تطبيق Review of Economic Dynamics على مشروعي الحالي"
 ---
 
 # Review of Economic Dynamics (review-of-economic-dynamics)

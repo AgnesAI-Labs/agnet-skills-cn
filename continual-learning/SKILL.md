@@ -1,17 +1,23 @@
 ---
 name: continual-learning
+name_ar: "التعلم المستمر"
 name_zh: "持续学习基建"
+description_ar: "دليل لتنفيذ التعلم المستمر في وكلاء البرمجة بالذكاء الاصطناعي — الخطافات، وتحديد نطاق الذاكرة، وأنماط التأمل. استخدمه عند إعداد بنية تحتية للتعلم للوكلاء."
 description: Guide for implementing continual learning in AI coding agents — hooks, memory scoping, reflection patterns. Use when setting up learning infrastructure for agents.
 description_zh: "给 AI 编码代理实现持续学习的指南：hooks、记忆作用域与反思模式，让代理跨会话记住经验。搭建代理学习基础设施时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up learning hooks for my agent"
   - "Make the agent remember lessons across sessions"
 examples_zh:
   - "给我的代理配上学习钩子"
   - "让代理跨会话记住经验教训"
+examples_ar:
+  - "أعدّ خطافات التعلم لوكيلي"
+  - "اجعل الوكيل يتذكر الدروس عبر الجلسات"
 author: Microsoft
 version: 1.0.0
 tags:

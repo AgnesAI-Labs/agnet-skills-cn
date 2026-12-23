@@ -1,5 +1,6 @@
 ---
 name: firebase-test-lab-migration-skill
+name_ar: "الترحيل من Firebase Test Lab"
 description: >-
   Migrate test automation from Firebase Test Lab to TestMu AI (formerly
   LambdaTest) in any language or framework. Covers gcloud firebase test
@@ -20,6 +21,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - firebase
   - test
@@ -30,11 +32,15 @@ examples:
   - Use firebase test lab migration skill for this task
   - Help me apply firebase test lab migration skill to my current project
 name_zh: "Firebase Test Lab 迁移"
+description_ar: "ترحيل أتمتة الاختبار من Firebase Test Lab إلى TestMu AI (سابقًا LambdaTest) بأي لغة أو إطار عمل. يغطي gcloud firebase test android|ios run (instrumentation، XCTest، Robo، Game Loop)، ونصوص طرازات الأجهزة ومستويات API، وأغلفة Fastlane/Bitrise/Codemagic/GitHub Actions؛ Firebase Test Lab مهجور ويُغلق في 30 سبتمبر 2027. يُستخدم كلما أراد أحد نقل أو تحويل أو توجيه الاختبارات من Firebase Test Lab إلى TestMu AI أو LambdaTest، أو سأل عن مقابل TestMu أو LT:Options لقدرة أو إعداد أو علم CLI أو API من Firebase Test Lab، أو ذكر gcloud firebase test، --type instrumentation، --type robo، --device model=، وإجراءات Fastlane ‏run_tests_firebase_testlab وfirebase_test_lab_ios_xctest، أو test lab في CI YAML، أو إغلاق Firebase Test Lab، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة مهام لمستودع يستخدم Firebase Test Lab، حتى دون كلمة ترحيل."
 description_zh: >-
   把测试自动化从即将于 2027 年 9 月停服的 Firebase Test Lab 迁移到 TestMu AI（原 LambdaTest），覆盖 Android/iOS 测试命令、设备与 API 级别配置、Fastlane 和 CI 封装及迁移计划与验证清单。
 examples_zh:
   - "我们 CI 里还在用 Firebase Test Lab，帮我评估迁移到 TestMu AI 要改哪些地方"
   - "把这份 Fastlane 配置从 Firebase Test Lab 换成 TestMu AI 的写法"
+examples_ar:
+  - "استخدم الترحيل من Firebase Test Lab لهذه المهمة"
+  - "ساعدني في تطبيق الترحيل من Firebase Test Lab على مشروعي الحالي"
 ---
 
 # Firebase Test Lab to TestMu AI migration

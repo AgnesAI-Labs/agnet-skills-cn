@@ -1,5 +1,6 @@
 ---
 name: "chemical-society-reviews"
+name_ar: "مجلة Chemical Society Reviews"
 description: >-
   Use when targeting Chemical Society Reviews (Chem Soc Rev) or deciding whether a chemistry review manuscript fits this RSC venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics. NOTE: Chem Soc Rev publishes reviews and tutorial reviews, not primary research; many leading reviews are solicited.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chemical
   - society
@@ -16,10 +18,14 @@ examples:
   - Use chemical society reviews for this task
   - Help me apply chemical society reviews to my current project
 name_zh: "《Chemical Society Reviews》期刊定位"
+description_ar: "تُستخدم عند استهداف Chemical Society Reviews (Chem Soc Rev) أو تحديد ما إذا كانت مخطوطة مراجعة كيميائية تناسب جهة RSC هذه. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي. ملاحظة: Chem Soc Rev تنشر مراجعات ومراجعات تعليمية، لا أبحاثًا أولية؛ وكثير من المراجعات الرائدة بالدعوة."
 description_zh: "判断化学综述或教程综述是否适合 RSC 旗下的 Chemical Society Reviews：解读该刊只发综述类文章、不做原始研究，许多重要综述为约稿，以及其定位、框架、行文体例和桌拒判据。"
 examples_zh:
   - "我的教程综述适合投 Chem Soc Rev 吗？该准备到什么程度？"
   - "Chem Soc Rev 只收综述吗，原始研究能不能投？"
+examples_ar:
+  - "استخدم مجلة Chemical Society Reviews لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Chemical Society Reviews على مشروعي الحالي"
 ---
 
 # Chemical Society Reviews (chemical-society-reviews)

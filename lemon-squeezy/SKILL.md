@@ -1,5 +1,6 @@
 ---
 name: lemon-squeezy
+name_ar: "المدفوعات عبر Lemon Squeezy"
 description: >-
   Lemon Squeezy is a payments platform that acts as Merchant of Record for
   software, subscriptions and digital products, handling VAT and sales tax,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - payments
   - subscriptions
@@ -23,11 +25,15 @@ examples:
   - Use lemon squeezy for this task
   - Help me apply lemon squeezy to my current project
 name_zh: "Lemon Squeezy 支付集成"
+description_ar: "Lemon Squeezy منصة مدفوعات تعمل كتاجر مسجل (Merchant of Record) للبرمجيات والاشتراكات والمنتجات الرقمية، وتتولى عنك ضريبة القيمة المضافة وضريبة المبيعات والفواتير ومفاتيح الترخيص وبوابة العملاء. استخدم هذه المهارة لإنشاء صفحات دفع باستخدام SDK ‎@lemonsqueezy/lemonsqueezy.js، أو التحقق من توقيعات webhook، أو تتبع حالة الاشتراك، أو التحقق من مفاتيح الترخيص وتفعيلها لتطبيق سطح مكتب أو CLI."
 description_zh: >-
   Lemon Squeezy 是软件、订阅和数字产品的支付平台，作为记录商户代缴增值税与销售税、开具发票、管理许可证密钥和客户门户；该技能涵盖 SDK 创建结账、校验 webhook 签名、跟踪订阅状态和激活许可证。
 examples_zh:
   - "用 @lemonsqueezy/lemonsqueezy.js 给已登录用户生成一个订阅结账链接"
   - "用 Express 写接口验证 Lemon Squeezy webhook 签名并更新订阅状态"
+examples_ar:
+  - "استخدم المدفوعات عبر Lemon Squeezy لهذه المهمة"
+  - "ساعدني في تطبيق المدفوعات عبر Lemon Squeezy على مشروعي الحالي"
 ---
 
 # Lemon Squeezy

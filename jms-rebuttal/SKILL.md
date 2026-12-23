@@ -1,5 +1,6 @@
 ---
 name: "jms-rebuttal"
+name_ar: "الرد على المحكمين — JMS"
 description: >-
   Use when drafting the response-to-reviewers and revision for a Journal of Management Studies (JMS) R&R — turning a developmental, often multi-round decision letter into a point-by-point response that satisfies the handling editor. Drafts the rebuttal; it does not re-plan the review reading (jms-review-process) or rebuild the theory from scratch (jms-theory-development).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jms rebuttal for this task
   - Help me apply jms rebuttal to my current project
 name_zh: "《Journal of Management Studies》审稿回复"
+description_ar: "استخدمها عند صياغة الرد على المراجعين والمراجعة لـ R&R من Journal of Management Studies (JMS) — بتحويل خطاب قرار تطويري وغالبًا متعدد الجولات إلى رد نقطة بنقطة يرضي المحرر المسؤول. تصوغ الرد؛ ولا تعيد تخطيط قراءة المراجعة (jms-review-process) ولا تعيد بناء النظرية من الصفر (jms-theory-development)."
 description_zh: "起草《Journal of Management Studies》（JMS）的返修回复信和修订说明：把通常偏发展性、可能历经多轮的审稿意见转化为让负责编辑满意的逐条答复，在审稿人意见冲突时决定取舍，并在第二轮之后展示明确进展。"
 examples_zh:
   - "收到 JMS 第二轮返修意见，编辑要求看到明显进展，帮我组织这轮回复"
   - "两位审稿人意见互相矛盾，JMS 的回复信该怎么回应又不让另一位不满？"
+examples_ar:
+  - "استخدم الرد على المحكمين — JMS لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JMS على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jms-rebuttal)

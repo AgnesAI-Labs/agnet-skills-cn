@@ -1,5 +1,6 @@
 ---
 name: "acm-siggraph"
+name_ar: "ACM SIGGRAPH"
 description: >-
   Use when targeting ACM SIGGRAPH (SIGGRAPH) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer graphics flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - siggraph
@@ -15,10 +17,14 @@ examples:
   - Use acm siggraph for this task
   - Help me apply acm siggraph to my current project
 name_zh: "ACM SIGGRAPH 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGGRAPH (SIGGRAPH) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للرسومات الحاسوبية (الحدث الرائد)."
 description_zh: "面向计算机图形学旗舰会议 ACM SIGGRAPH，评估渲染、动画、仿真、几何与交互等方向稿件的匹配度，梳理会议定位、贡献框定、证据标准、投稿流程检查及审稿回复策略，并提示桌拒风险。"
 examples_zh:
   - "帮我判断这篇几何处理论文够不够 SIGGRAPH 的门槛"
   - "SIGGRAPH 投稿前该检查哪些格式和证据要求？"
+examples_ar:
+  - "استخدم ACM SIGGRAPH لهذه المهمة"
+  - "ساعدني في تطبيق ACM SIGGRAPH على مشروعي الحالي"
 ---
 
 # ACM SIGGRAPH (SIGGRAPH)

@@ -1,5 +1,6 @@
 ---
 name: zabbix
+name_ar: "مراقبة البنية التحتية بـ Zabbix"
 description: >-
   Zabbix is an open-source platform for enterprise infrastructure monitoring,
   configured here with templates, triggers, discovery rules, and the JSON-RPC
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - zabbix
   - enterprise-monitoring
@@ -22,11 +24,15 @@ examples:
   - Use zabbix for this task
   - Help me apply zabbix to my current project
 name_zh: "Zabbix 基础设施监控"
+description_ar: "Zabbix منصة مفتوحة المصدر لمراقبة البنية التحتية للمؤسسات، تُهيَّأ هنا بالقوالب والمُشغِّلات وقواعد الاكتشاف وواجهة JSON-RPC API. يُستخدم عندما يحتاج المستخدم إلى إعداد خادم Zabbix، أو تكوين مراقبة المضيفين، أو إنشاء قوالب مخصصة، أو تعريف تعبيرات المُشغِّلات، أو أتمتة اكتشاف المضيفين وتسجيلهم."
 description_zh: >-
   Zabbix 是开源企业级基础设施监控平台，支持通过模板、触发器、低级别发现规则和 JSON-RPC API 配置监控。适用于部署 Zabbix Server、安装 Agent 2、编写自定义模板与触发器表达式以及主机自动发现和注册。
 examples_zh:
   - "帮我用 Docker 部署 Zabbix Server 和 Agent 2，并接入一台新主机"
   - "通过 Zabbix API 创建自定义模板和触发器，主机宕机超过 5 分钟就告警"
+examples_ar:
+  - "استخدم مراقبة البنية التحتية بـ Zabbix لهذه المهمة"
+  - "ساعدني في تطبيق مراقبة البنية التحتية بـ Zabbix على مشروعي الحالي"
 ---
 
 # Zabbix

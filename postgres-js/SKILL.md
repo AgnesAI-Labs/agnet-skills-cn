@@ -1,5 +1,6 @@
 ---
 name: postgres-js
+name_ar: "عميل Postgres.js لـ PostgreSQL"
 description: >-
   Postgres.js is a PostgreSQL client for Node.js, Bun and Deno that builds safe
   parameterized queries from tagged template literals. Use it when asked to
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - postgres
   - postgresql
@@ -24,11 +26,15 @@ examples:
   - Use postgres js for this task
   - Help me apply postgres js to my current project
 name_zh: "Postgres.js 数据库客户端"
+description_ar: "Postgres.js عميل PostgreSQL لـ Node.js وBun وDeno يبني استعلامات آمنة بمعاملات من قوالب نصية موسومة. استخدمها حين يُطلب «ربط Node بـ Postgres»، «تشغيل استعلام SQL من TypeScript»، «إدراج صفوف بـ postgres.js»، «استخدام معاملة»، «الاستماع لإشعارات Postgres»، «بث مجموعة نتائج كبيرة بمؤشر»، أو «إلغاء استعلام بطيء». تغطي خيارات اتصال الإصدار 4، والإدراجات والفلاتر الديناميكية، والمعاملات، والمؤشرات، وLISTEN/NOTIFY، والمهلات، وإعدادات TLS وPgBouncer."
 description_zh: >-
   Postgres.js 是适用于 Node.js、Bun 和 Deno 的 PostgreSQL 客户端，通过标签模板字面量生成安全的参数化查询，支持连接池、事务、游标、LISTEN/NOTIFY、超时取消与 TLS 配置。
 examples_zh:
   - "用 postgres.js 在 TypeScript 里连接数据库，写一个带条件过滤的查询"
   - "帮我用 postgres.js 监听某个表的变更通知，并处理慢查询的超时取消"
+examples_ar:
+  - "استخدم عميل Postgres.js لـ PostgreSQL لهذه المهمة"
+  - "ساعدني في تطبيق عميل Postgres.js لـ PostgreSQL على مشروعي الحالي"
 ---
 
 # Postgres.js — PostgreSQL client with tagged template queries

@@ -1,5 +1,6 @@
 ---
 name: "conducting-full-scope-red-team-engagement"
+name_ar: "مشاركة الفريق الأحمر كاملة النطاق"
 description: >-
   Plan and execute a comprehensive, MITRE ATT&CK-aligned red team engagement spanning threat modeling, reconnaissance, initial access, and post-exploitation to evaluate an organization's detection, prevention, and response against APT-style behavior. Use when scoping or running a full-scope, objective-based engagement, or purple-teaming against a specific threat actor's TTPs.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - full
   - scope
@@ -18,10 +20,14 @@ examples:
   - Use conducting full scope red team engagement for this task
   - Help me apply conducting full scope red team engagement to my current project
 name_zh: "全范围红队演练"
+description_ar: "خطّط ونفّذ مشاركة فريق أحمر شاملة متوافقة مع MITRE ATT&CK تغطي نمذجة التهديدات والاستطلاع والوصول الأولي والاستغلال اللاحق لتقييم اكتشاف المؤسسة ومنعها واستجابتها ضد سلوك يشبه APT. استخدمه عند تحديد نطاق أو تشغيل مشاركة كاملة النطاق قائمة على الأهداف، أو الفريق البنفسجي ضد TTPs لجهة تهديد محددة."
 description_zh: "对齐 MITRE ATT&CK 规划和执行全范围红队行动，覆盖威胁建模、侦察、初始访问和后期渗透，以 APT 式行为检验组织的检测、防护与响应能力，也可针对特定威胁行为体 TTP 做紫队演练。"
 examples_zh:
   - "帮我规划一次全范围红队演练，从侦察到外传数据并对应 ATT&CK 技术"
   - "针对 APT29 的 TTP 组织一次紫队演练，评估我们的检测和响应能力"
+examples_ar:
+  - "استخدم مشاركة الفريق الأحمر كاملة النطاق لهذه المهمة"
+  - "ساعدني في تطبيق مشاركة الفريق الأحمر كاملة النطاق على مشروعي الحالي"
 ---
 
 # Conducting Full-Scope Red Team Engagement

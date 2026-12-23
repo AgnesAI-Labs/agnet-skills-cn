@@ -1,5 +1,6 @@
 ---
 name: "nankai-business-review"
+name_ar: "南开管理评论"
 description: >-
   Use when targeting 《南开管理评论》(Nankai Business Review) — a top Chinese business-school journal for strategy, organizational behavior, HRM, marketing, and corporate governance. Apply when a paper builds management theory grounded in the China context, uses survey/SEM or multi-case methods, and needs theoretical contribution framed for an OB/strategy audience rather than econometric policy evaluation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nankai
   - business
@@ -16,10 +18,14 @@ examples:
   - Use nankai business review for this task
   - Help me apply nankai business review to my current project
 name_zh: "《南开管理评论》期刊匹配"
+description_ar: "استخدمه عند استهداف 《南开管理评论》(Nankai Business Review) — مجلة صينية رائدة لكليات إدارة الأعمال في الاستراتيجية والسلوك التنظيمي وإدارة الموارد البشرية والتسويق وحوكمة الشركات. طبّقه عندما تبني الورقة نظرية إدارية مؤسّسة في السياق الصيني، وتستخدم المسح/SEM أو أساليب الحالات المتعددة، وتحتاج مساهمة نظرية مؤطّرة لجمهور OB/الاستراتيجية لا لتقييم سياسات قياسي."
 description_zh: "拿不准稿件与《南开管理评论》是否对口？该刊偏重战略、组织行为、人力资源、市场营销和公司治理的理论建构，适合基于中国情境、用问卷与结构方程或多案例方法推进管理学理论的稿件，而非计量政策评估。"
 examples_zh:
   - "我这篇问卷中介调节的稿子，适合投《南开管理评论》吗？"
   - "这篇组织行为研究该投《南开管理评论》还是《管理世界》，帮我判断理论贡献够不够"
+examples_ar:
+  - "استخدم 南开管理评论 لهذه المهمة"
+  - "ساعدني في تطبيق 南开管理评论 على مشروعي الحالي"
 ---
 
 # 《南开管理评论》投稿（nankai-business-review）

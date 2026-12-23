@@ -1,5 +1,6 @@
 ---
 name: "jbv-submission"
+name_ar: "التقديم — JBV"
 description: >-
   Use when preparing to submit a Journal of Business Venturing (JBV) manuscript through Elsevier Editorial Manager — double-anonymized preparation, required declarations (competing interest, CRediT, generative-AI when used), flexible first-submission references, the Option C data availability statement, open-access/APC choice, and optional Data in Brief / MethodsX co-submission. Handles the submission preflight; it does not write the paper (jbv-writing-style) or manage the review (jbv-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jbv submission for this task
   - Help me apply jbv submission to my current project
 name_zh: "《Journal of Business Venturing》投稿检查"
+description_ar: "استخدمها عند التحضير لتقديم مخطوطة Journal of Business Venturing (JBV) عبر Elsevier Editorial Manager — الإعداد مزدوج التعمية، والإقرارات المطلوبة (تضارب المصالح، وCRediT، والذكاء الاصطناعي التوليدي عند استخدامه)، ومراجع التقديم الأول المرنة، وبيان توفر البيانات للخيار C، واختيار الوصول المفتوح/APC، والتقديم المشترك الاختياري إلى Data in Brief / MethodsX. تدير فحص التقديم؛ ولا تكتب الورقة (jbv-writing-style) ولا تدير المراجعة (jbv-review-process)."
 description_zh: "在 Elsevier Editorial Manager 提交 Journal of Business Venturing 稿件前逐项核对：双匿名准备、利益冲突、CRediT 与生成式 AI 等声明、首投参考文献格式、Option C 数据可用性声明、开放获取费用及 Data in Brief 或 MethodsX 联合投稿选项。"
 examples_zh:
   - "准备在 Editorial Manager 提交 JBV 稿件，帮我核对双匿名和各项声明有没有漏"
   - "Journal of Business Venturing 的 Option C 数据可用性声明怎么写？"
+examples_ar:
+  - "استخدم التقديم — JBV لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JBV على مشروعي الحالي"
 ---
 
 # Submission Preflight (jbv-submission)

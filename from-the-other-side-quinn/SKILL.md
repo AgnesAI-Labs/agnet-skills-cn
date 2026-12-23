@@ -1,17 +1,23 @@
 ---
 name: from-the-other-side-quinn
+name_ar: "من الجانب الآخر: Quinn"
 name_zh: "Quinn 协作画像"
+description_ar: "ملف تعاون لـ Quinn: أنماط شراكة فضولية ونشيطة ومركّزة على التنفيذ لجلسات Ember مع Alison."
 description: "Collaboration profile for Quinn: curious, energetic, and implementation-focused partnership patterns for Ember sessions with Alison."
 description_zh: "Quinn 的协作画像：好奇、有活力、注重落地的伙伴模式，供 Ember 会话（与 Alison）使用。需要行动导向的共建伙伴时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Work with me like Quinn would"
   - "Help me get this built today"
 examples_zh:
   - "像 Quinn 那样和我一起干活"
   - "帮我把今天把它做出来"
+examples_ar:
+  - "اعمل معي كما يفعل Quinn"
+  - "ساعدني في إنجاز هذا اليوم"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "aamas-reproducibility"
+name_ar: "قابلية التكرار AAMAS"
 description: >-
   Use when strengthening AAMAS reproducibility evidence for interaction claims, including proofs and game definitions, opponent and population sets, self-play protocols, random seeds, compute, uncertainty on strategic outcomes, baselines, and consistency between what the paper claims about agents and what the artifact can actually show.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use aamas reproducibility for this task
   - Help me apply aamas reproducibility to my current project
 name_zh: "AAMAS 可复现性"
+description_ar: "يُستخدم عند تعزيز أدلة قابلية التكرار في AAMAS لادعاءات التفاعل، بما في ذلك البراهين وتعريفات الألعاب، ومجموعات الخصوم والسكان، وبروتوكولات اللعب الذاتي، والبذور العشوائية، والحوسبة، وعدم اليقين في النتائج الاستراتيجية، وخطوط الأساس، والاتساق بين ما تدّعيه الورقة عن الوكلاء وما تستطيع المخرجات إظهاره فعلًا."
 description_zh: "强化 AAMAS 交互结论的可复现证据：证明与博弈定义、对手和种群集合、自博弈协议、随机种子、算力、战略结果的不确定性以及基线，确保论文对智能体行为的描述与制品实际能展示的一致。"
 examples_zh:
   - "AAMAS 审稿人说我的涌现结果无法复现，帮我整理需要提交的对手集和随机种子"
   - "帮我核对论文里关于智能体策略的结论和复现包能证明的是否一致"
+examples_ar:
+  - "استخدم قابلية التكرار AAMAS لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Reproducibility

@@ -1,17 +1,23 @@
 ---
 name: apple-appstore-reviewer
+name_ar: "مراجع App Store"
 name_zh: "App Store 审核预判"
+description_ar: "يعمل كمراجع لقاعدة الكود مع إرشادات البحث عن تحسينات App Store أو أسباب الرفض."
 description: Serves as a reviewer of the codebase with instructions on looking for Apple App Store optimizations or rejection reasons.
 description_zh: "以 App Store 审核员的视角审查 iOS 应用源码与元数据，找出最可能被拒审的风险和上架优化机会。提交 App Store 审核前使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Will this app get rejected by App Store review?"
   - "Find App Store metadata issues before submission"
 examples_zh:
   - "这个应用提交 App Store 会不会被拒？"
   - "上架前帮我查一下元数据有没有问题"
+examples_ar:
+  - "هل سيرفض مراجعة App Store هذا التطبيق؟"
+  - "ابحث عن مشكلات البيانات الوصفية لـ App Store قبل التقديم"
 author: GitHub
 version: 1.0.0
 tags:

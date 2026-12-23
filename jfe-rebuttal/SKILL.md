@@ -1,5 +1,6 @@
 ---
 name: "jfe-rebuttal"
+name_ar: "الرد على المحكمين — JFE"
 description: >-
   Use when drafting the response to a Journal of Financial Economics (JFE) revise-and-resubmit — the response letter, point-by-point replies, and the revision-tracking that JFE's demanding rounds require. Drafts the response after revisions are made; it does not invent new results you have not run.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jfe rebuttal for this task
   - Help me apply jfe rebuttal to my current project
 name_zh: "《Journal of Financial Economics》审稿回复"
+description_ar: "استخدمها عند صياغة الرد على مراجعة وإعادة تقديم في Journal of Financial Economics (JFE) — خطاب الرد، والردود نقطة بنقطة، وتتبع المراجعة الذي تتطلبه جولات JFE الصارمة. تصوغ الرد بعد إجراء المراجعات؛ ولا تختلق نتائج جديدة لم تُشغّلها."
 description_zh: "收到《Journal of Financial Economics》（JFE）修回后起草回复信、逐点答复和修订记录。该刊往往经历多轮审稿，回复信几乎和论文一样被细读，要求每条意见都认真回应、该补的分析真的补上。"
 examples_zh:
   - "刚拿到 JFE 的 R&R，审稿人提了六条意见，帮我起草逐条回复信"
   - "两位审稿人的要求互相矛盾，回复信里怎么处理并请编辑裁决？"
+examples_ar:
+  - "استخدم الرد على المحكمين — JFE لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JFE على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jfe-rebuttal)

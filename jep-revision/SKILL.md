@@ -1,5 +1,6 @@
 ---
 name: "jep-revision"
+name_ar: "المراجعة — JEP"
 description: >-
   Use when responding to Journal of Economic Perspectives (JEP) editor feedback — accessibility, balance, length, and framing — on an invited or accepted article. Plans the revision and the reply to the editorial team; it does not draft the original article or run the submission preflight.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - revision
@@ -15,10 +17,14 @@ examples:
   - Use jep revision for this task
   - Help me apply jep revision to my current project
 name_zh: "《Journal of Economic Perspectives》修回策略"
+description_ar: "استخدمها عند الرد على ملاحظات محرر Journal of Economic Perspectives (JEP) — الوصولية والتوازن والطول والتأطير — على مقالة مدعوة أو مقبولة. تخطط للمراجعة والرد على الفريق التحريري؛ ولا تصوغ المقال الأصلي ولا تجري فحص التقديم."
 description_zh: "回应《Journal of Economic Perspectives》编辑与编辑部的修改意见：围绕可读性、平衡、框架与篇幅四大杠杆调整文章，并用协作、响应的姿态撰写回复，而非反驳匿名审稿人。"
 examples_zh:
   - "JEP 管理编辑发回了满是批注的稿子，帮我理出修改计划并写回复"
   - "编辑说文章不够通俗平衡，帮我逐条回应并安排修改"
+examples_ar:
+  - "استخدم المراجعة — JEP لهذه المهمة"
+  - "ساعدني في تطبيق المراجعة — JEP على مشروعي الحالي"
 ---
 
 # Revision (jep-revision)

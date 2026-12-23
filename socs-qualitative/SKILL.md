@@ -1,5 +1,6 @@
 ---
 name: "socs-qualitative"
+name_ar: "المسار النوعي في 《社会学研究》"
 description: >-
   Use for the qualitative path in 《社会学研究》 (Sociological Studies) — fieldwork ethnography, in-depth interviews, the extended case method, or grounded theory. Ensures material richness, coding transparency, reflexivity, and trustworthiness, and pushes from story-retelling toward concept building. Use when the draft is a narrative without analytic traction.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - qualitative
@@ -15,10 +17,14 @@ examples:
   - Use socs qualitative for this task
   - Help me apply socs qualitative to my current project
 name_zh: "《社会学研究》定性路径"
+description_ar: "استخدمه للمسار النوعي في 《社会学研究》(Sociological Studies) — الإثنوغرافيا الميدانية، والمقابلات المتعمقة، وطريقة الحالة الممتدة، أو النظرية المجذّرة. يضمن ثراء المادة وشفافية الترميز والانعكاسية والموثوقية، ويدفع من إعادة سرد القصة نحو بناء المفهوم. استخدمه عندما تكون المسودة سردًا بلا جاذبية تحليلية."
 description_zh: "处理《社会学研究》的定性研究路径：田野民族志、深度访谈、扩展个案法或扎根理论，确保材料厚度、编码透明、反身性与可信度，并推动稿件从复述故事走向概念与机制提炼。"
 examples_zh:
   - "帮我按《社会学研究》的定性标准检查田野材料的编码和可信度"
   - "我的定性稿像在讲故事，怎么改成有分析概念和机制的论文"
+examples_ar:
+  - "استخدم المسار النوعي في 《社会学研究》 لهذه المهمة"
+  - "ساعدني في تطبيق المسار النوعي في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 定性路径（socs-qualitative）

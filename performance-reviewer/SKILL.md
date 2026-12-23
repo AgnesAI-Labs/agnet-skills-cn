@@ -1,5 +1,6 @@
 ---
 name: performance-reviewer
+name_ar: "مراجع الأداء"
 description: >-
   Review code for performance issues and optimization opportunities. Use when
   someone needs to check for N+1 queries, unnecessary re-renders, memory leaks,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - performance
   - optimization
@@ -22,11 +24,15 @@ examples:
   - Use performance reviewer for this task
   - Help me apply performance reviewer to my current project
 name_zh: "代码性能审查"
+description_ar: "راجع الشيفرة لمشكلات الأداء وفرص التحسين. استخدمه عندما يحتاج المستخدم إلى فحص استعلامات N+1، أو عمليات إعادة العرض غير الضرورية، أو تسربات الذاكرة، أو الخوارزميات غير الفعالة، أو الفهارس المفقودة، أو انحدارات حجم الحزمة. كلمات التفعيل: performance review، slow query، N+1، memory leak، bundle size، latency، optimization، re-render، Big O."
 description_zh: >-
   审查代码改动中的性能问题与优化机会，识别 N+1 查询、React 不必要的重渲染、内存泄漏、缺失索引、低效算法和包体积回退。适用于 PR 或 diff 的性能评审。
 examples_zh:
   - "审一下这个 PR 有没有 N+1 查询和缺失索引"
   - "检查这次 React 改动是否会导致组件重复渲染"
+examples_ar:
+  - "استخدم مراجع الأداء لهذه المهمة"
+  - "ساعدني في تطبيق مراجع الأداء على مشروعي الحالي"
 ---
 
 # Performance Reviewer

@@ -1,5 +1,6 @@
 ---
 name: "forum-on-science-and-technology-in-china"
+name_ar: "منتدى العلوم والتكنولوجيا في الصين"
 description: >-
   Use when targeting 《中国科技论坛》(Forum on Science and Technology in China — 中国科学技术发展战略研究院主办的科技政策月刊, 匿名初审, 官网 zgkjlt.org.cn 在线投稿) or deciding whether a Chinese S&T-policy manuscript fits this venue. Encodes the journal's fit, framing, anonymized online-submission house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - forum
   - science
@@ -17,10 +19,14 @@ examples:
   - Use forum on science and technology in china for this task
   - Help me apply forum on science and technology in china to my current project
 name_zh: "《中国科技论坛》期刊定位"
+description_ar: "استخدمه عند استهداف «منتدى العلوم والتقنية في الصين» (Forum on Science and Technology in China — مجلة شهرية لسياسات العلوم والتقنية تصدرها الأكاديمية الصينية للعلوم والتقنية، مراجعة أولية مجهولة، تقديم إلكتروني عبر الموقع zgkjlt.org.cn) أو تقرير ما إذا كانت مخطوطة صينية لسياسة العلوم والتقنية تناسب هذه الجهة. يشفّر ملاءمة المجلة، والتأطير، وأسلوب التقديم الإلكتروني المجهول، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断科技政策与创新研究稿件是否适合投《中国科技论坛》，该月刊由中国科学技术发展战略研究院主办，重视问题与政策对策的现实针对性，技能梳理官网在线投稿、匿名初审和拒稿风险。"
 examples_zh:
   - "这篇区域创新体系政策研究适合投《中国科技论坛》吗？"
   - "按《中国科技论坛》的风格把这篇科技政策论文改得更突出问题导向"
+examples_ar:
+  - "استخدم منتدى العلوم والتكنولوجيا في الصين لهذه المهمة"
+  - "ساعدني في تطبيق منتدى العلوم والتكنولوجيا في الصين على مشروعي الحالي"
 ---
 
 # 《中国科技论坛》投稿（forum-on-science-and-technology-in-china）

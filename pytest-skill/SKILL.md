@@ -1,5 +1,6 @@
 ---
 name: pytest-skill
+name_ar: "كتابة اختبارات pytest"
 description: >-
   Generates production-grade pytest tests in Python with fixtures, parametrize,
   markers, mocking, and conftest patterns. Use when user mentions "pytest",
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - pytest
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use pytest skill for this task
   - Help me apply pytest skill to my current project
 name_zh: "pytest 测试生成"
+description_ar: "يولّد اختبارات pytest بمستوى الإنتاج في Python مع أنماط fixtures وparametrize والعلامات والمحاكاة وconftest. استخدمه عندما يذكر المستخدم «pytest» أو «conftest» أو «@pytest.fixture» أو «@pytest.mark» أو «Python test». يُشغَّل عند: «pytest»، «conftest»، «Python test»، «parametrize»، «Python unit test»."
 description_zh: >-
   为 Python 项目生成生产级 pytest 测试，涵盖 fixture、parametrize 参数化、marker 标记、mock 模拟、断言写法和 conftest 组织模式。
 examples_zh:
   - "帮我给这个用户服务模块生成 pytest 测试，覆盖 fixture 和参数化场景"
   - "生成一份带 conftest 和 mock 的 pytest 测试文件，按项目约定组织"
+examples_ar:
+  - "استخدم كتابة اختبارات pytest لهذه المهمة"
+  - "ساعدني في تطبيق كتابة اختبارات pytest على مشروعي الحالي"
 ---
 
 # Pytest Testing Skill

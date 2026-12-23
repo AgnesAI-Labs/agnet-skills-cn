@@ -1,5 +1,6 @@
 ---
 name: "jle-identification"
+name_ar: "التحديد — JLE"
 description: >-
   Use when the causal identification argument is the bottleneck for a The Journal of Law and Economics (JLE) manuscript — a law change (DiD/event study), a court/judge/case-assignment design, a regulatory threshold (RD), or an antitrust/enforcement event. Stress-tests the law-to-outcome mapping to the JLE credibility bar before exhibits are finalized; it does not write the prose or build the deposit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jle identification for this task
   - Help me apply jle identification to my current project
 name_zh: "《The Journal of Law and Economics》识别策略"
+description_ar: "استخدمها عندما تكون حجة التحديد السببي هي العقبة لمخطوطة The Journal of Law and Economics (JLE) — تغيير قانوني (DiD/دراسة حدث)، أو تصميم إسناد محكمة/قاضٍ/قضية، أو عتبة تنظيمية (RD)، أو حدث مكافحة احتكار/إنفاذ. تختبر ربط القانون بالنتيجة مقابل معيار المصداقية في JLE قبل إنهاء العروض؛ ولا تكتب النص ولا تبني الإيداع."
 description_zh: "依照 JLE 的可信度标准检验法经济学稿件的因果识别：法律变动的双重差分与事件研究、法院法官案件分配设计、监管阈值断点回归，以及反垄断执法事件。"
 examples_zh:
   - "帮我检查这个州法规变动的 DiD 设计能不能过 JLE 的识别要求"
   - "审稿人会问法官随机分配和排除性约束，帮我强化 JLE 识别论证"
+examples_ar:
+  - "استخدم التحديد — JLE لهذه المهمة"
+  - "ساعدني في تطبيق التحديد — JLE على مشروعي الحالي"
 ---
 
 # Identification Strategy (jle-identification)

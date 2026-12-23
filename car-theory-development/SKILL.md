@@ -1,5 +1,6 @@
 ---
 name: "car-theory-development"
+name_ar: "تطوير نظرية CAR"
 description: >-
   Use when building the conceptual engine of a Contemporary Accounting Research (CAR) manuscript — the economic or behavioral mechanism, predictions/hypotheses, or the formal model — adapted to whether the paper is archival, experimental, analytical, or qualitative. Builds the argument; it does not run estimation (car-data-analysis) or frame the contribution (car-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - car
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use car theory development for this task
   - Help me apply car theory development to my current project
 name_zh: "《Contemporary Accounting Research》理论构建"
+description_ar: "تُستخدم عند بناء المحرك المفاهيمي لمخطوطة Contemporary Accounting Research (CAR) — الآلية الاقتصادية أو السلوكية، أو التوقعات/الفرضيات، أو النموذج الشكلي — مع التكيّف بحسب ما إذا كان البحث أرشيفيًا أو تجريبيًا أو تحليليًا أو نوعيًا. يبني الحجة؛ ولا ينفذ التقدير (car-data-analysis) أو يؤطر المساهمة (car-contribution-framing)."
 description_zh: "为 Contemporary Accounting Research 稿件构建概念引擎，依据档案、实验、分析或定性传统发展经济/行为机制、预测假设或形式模型，避免没有机制的相关性陈述。"
 examples_zh:
   - "我的 CAR 档案研究只有关联没有机制，帮我构建理论预测"
   - "这篇 CAR 实验缺少能定方向的理论，帮我补上机制和假设"
+examples_ar:
+  - "استخدم تطوير نظرية CAR لهذه المهمة"
+  - "ساعدني في تطبيق تطوير نظرية CAR على مشروعي الحالي"
 ---
 
 # Theory & Prediction Development (car-theory-development)

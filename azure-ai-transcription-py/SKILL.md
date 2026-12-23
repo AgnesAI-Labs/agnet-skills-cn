@@ -1,6 +1,8 @@
 ---
 name: azure-ai-transcription-py
+name_ar: "Azure AI Transcription (Python)"
 name_zh: "Azure 语音转写 Python"
+description_ar: "Azure AI Transcription SDK لـ Python. يُستخدم لنسخ الكلام إلى نص في الوقت الحقيقي ودفعيًا بطوابع زمنية وفصل المتحدثين. التشغيلات: «transcription» و«speech to text» و«Azure AI Transcription» و«TranscriptionClient»."
 description: |-
   Azure AI Transcription SDK for Python. Use for real-time and batch speech-to-text transcription with timestamps and diarization.
   Triggers: "transcription", "speech to text", "Azure AI Transcription", "TranscriptionClient".
@@ -8,12 +10,16 @@ description_zh: "Azure AI Transcription Python SDK：实时与批量语音转文
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Transcribe this meeting recording with diarization"
   - "Stream speech to text in Python"
 examples_zh:
   - "转写这段会议录音并区分说话人"
   - "在 Python 里做实时语音转文字"
+examples_ar:
+  - "انسخ تسجيل الاجتماع هذا مع فصل المتحدثين"
+  - "ابث الكلام إلى نص في Python"
 author: Microsoft
 version: 1.0.0
 tags:

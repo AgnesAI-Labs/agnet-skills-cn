@@ -1,17 +1,23 @@
 ---
 name: configure-channel
+name_ar: "تهيئة قناة المحادثة"
 name_zh: "聊天渠道配置"
+description_ar: "كوّن وأثبت قناة محادثة بأوامر سطرية غير تفاعلية؛ الأسرار فقط كـ SecretRefs."
 description: Configure and prove a chat channel with non-interactive one-liners; secrets only as SecretRefs.
 description_zh: "用非交互一行命令配置并现场验证聊天渠道，密钥仅以 SecretRef 引用或经掩码提示输入。需要接入新的聊天渠道时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Configure our Telegram channel"
   - "Prove the channel works after setup"
 examples_zh:
   - "配置我们的 Telegram 频道"
   - "配完之后验证一下渠道可用"
+examples_ar:
+  - "كوّن قناة Telegram لدينا"
+  - "أثبت أن القناة تعمل بعد الإعداد"
 author: OpenClaw
 version: 1.0.0
 tags:

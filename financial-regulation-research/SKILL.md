@@ -1,5 +1,6 @@
 ---
 name: "financial-regulation-research"
+name_ar: "أبحاث التنظيم المالي"
 description: >-
   Use when targeting 《金融监管研究》(Financial Regulation Research — 原中国银监会 2012 年创办、不收任何费用的金融监管专业学术月刊) or deciding whether a Chinese finance manuscript fits this regulation-focused venue. Encodes the journal's regulatory fit, framing, abstract/keyword/GB-citation house style, fee-free policy, online-system submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - financial
   - regulation
@@ -16,10 +18,14 @@ examples:
   - Use financial regulation research for this task
   - Help me apply financial regulation research to my current project
 name_zh: "《金融监管研究》期刊定位"
+description_ar: "يُستخدم عند استهداف مجلة«دراسات التنظيم المالي»(Financial Regulation Research — مجلة أكاديمية شهرية متخصصة في التنظيم المالي، أسستها اللجنة التنظيمية المصرفية الصينية عام 2012، بلا أي رسوم) أو عند تقرير مدى ملاءمة مخطوطة مالية صينية لهذه المجلة المتخصصة في التنظيم. يوثّق الملاءمة التنظيمية وصياغة الإطار وأسلوب الملخص والكلمات المفتاحية والاقتباس وفق GB وسياسة المجانية والتحقق من التقديم عبر النظام الإلكتروني وقواعد الرفض المكتبي."
 description_zh: "判断中文金融稿件是否适合投《金融监管研究》，这本原中国银监会 2012 年创办的监管专业月刊聚焦宏观审慎、系统性风险与金融科技监管，技能覆盖其不收费政策、摘要与 GB 引用体例、在线投稿核查和拒稿风险。"
 examples_zh:
   - "这篇关于银行风险处置的论文投《金融监管研究》合适吗？"
   - "按《金融监管研究》的格式要求检查摘要字数和参考文献著录"
+examples_ar:
+  - "استخدم أبحاث التنظيم المالي لهذه المهمة"
+  - "ساعدني في تطبيق أبحاث التنظيم المالي على مشروعي الحالي"
 ---
 
 # 《金融监管研究》投稿（financial-regulation-research）

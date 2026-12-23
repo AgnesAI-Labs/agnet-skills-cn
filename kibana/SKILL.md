@@ -1,5 +1,6 @@
 ---
 name: kibana
+name_ar: "Kibana لتصور بيانات Elasticsearch"
 description: >-
   Configure and use Kibana for Elasticsearch data visualization, dashboard
   creation, and log exploration. Use when a user needs to build dashboards with
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - kibana
   - elasticsearch
@@ -21,11 +23,15 @@ examples:
   - Use kibana for this task
   - Help me apply kibana to my current project
 name_zh: "Kibana 数据可视化"
+description_ar: "اضبط Kibana واستخدمها لتصور بيانات Elasticsearch وإنشاء لوحات المعلومات واستكشاف السجلات. استخدمه عندما يحتاج المستخدم إلى بناء لوحات معلومات بـ Lens، أو كتابة استعلامات KQL، أو إعداد عروض البيانات (data views)، أو إنشاء تصورات، أو تهيئة مساحات Kibana والوصول بحسب الأدوار."
 description_zh: >-
   配置和使用 Kibana 可视化 Elasticsearch 数据，涵盖数据视图、KQL 与 ES|QL 查询、Lens 图表、仪表盘、告警规则和基于角色的访问控制。
 examples_zh:
   - "在 Kibana 里查最近一小时的支付错误，并做成按错误码分组的 Lens 图表"
   - "把这个支付仪表盘从预发环境导出再导入生产，顺便配好告警规则"
+examples_ar:
+  - "استخدم Kibana لتصور بيانات Elasticsearch لهذه المهمة"
+  - "ساعدني في تطبيق Kibana لتصور بيانات Elasticsearch على مشروعي الحالي"
 ---
 
 # Kibana

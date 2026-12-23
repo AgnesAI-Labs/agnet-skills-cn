@@ -1,5 +1,6 @@
 ---
 name: "acm-ieee-joint-conference-on-digital-libraries"
+name_ar: "مؤتمر JCDL للمكتبات الرقمية"
 description: >-
   Use when targeting ACM/IEEE Joint Conference on Digital Libraries (JCDL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for digital libraries.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - ieee
@@ -19,10 +21,14 @@ examples:
   - Use acm ieee joint conference on digital libraries for this task
   - Help me apply acm ieee joint conference on digital libraries to my current project
 name_zh: "ACM/IEEE JCDL 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM/IEEE Joint Conference on Digital Libraries (JCDL) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للمكتبات الرقمية."
 description_zh: "数字图书馆、档案、学术交流、元数据、数字保存与信息获取方向的 JCDL 投稿匹配：评估论文是否适合 ACM/IEEE JCDL，并提供贡献框架、证据标准、投稿周期核查、审稿回复准备与桌拒风险。"
 examples_zh:
   - "我这篇学术论文元数据抽取的研究适合投 JCDL 吗？"
   - "帮我按 JCDL 的偏好重写这篇数字保存论文，突出馆藏与信息获取贡献"
+examples_ar:
+  - "استخدم مؤتمر JCDL للمكتبات الرقمية لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر JCDL للمكتبات الرقمية على مشروعي الحالي"
 ---
 
 # ACM/IEEE Joint Conference on Digital Libraries (JCDL)

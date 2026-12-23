@@ -1,17 +1,23 @@
 ---
 name: backend-patterns
+name_ar: "أنماط الواجهة الخلفية"
 name_zh: "后端架构模式"
+description_ar: "أنماط معمارية الواجهة الخلفية وتصميم API وتحسين قواعد البيانات وأفضل ممارسات الخادم لمسارات API في Node.js وExpress وNext.js. تُستخدم عند بناء مسارات API في Node.js أو Express أو Next.js أو مراجعتها مع طبقة الوصول إلى البيانات."
 description: Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. Use when building or reviewing Node.js, Express, or Next.js API routes and their data access.
 description_zh: "后端架构模式、API 设计、数据库优化与服务端最佳实践，面向 Node.js、Express 与 Next.js API 路由及其数据访问。构建或评审后端接口时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Design these Next.js API routes properly"
   - "Review our Express data access layer"
 examples_zh:
   - "把这几个 Next.js API 路由设计好"
   - "评审一下 Express 的数据访问层"
+examples_ar:
+  - "صمّم مسارات API هذه في Next.js بشكل صحيح"
+  - "راجع طبقة الوصول إلى البيانات في Express لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

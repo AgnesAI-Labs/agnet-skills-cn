@@ -1,5 +1,6 @@
 ---
 name: "jel-literature-synthesis"
+name_ar: "تركيب الأدبيات — JEL"
 description: >-
   Use when systematically gathering, reading, and synthesizing a large body of economic research for a Journal of Economic Literature (JEL) survey — coverage discipline and avoiding citation gaps. Builds the evidence corpus and synthesis notes; it does not impose the analytical spine (jel-organizing-framework) or write prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jel literature synthesis for this task
   - Help me apply jel literature synthesis to my current project
 name_zh: "《Journal of Economic Literature》文献综合"
+description_ar: "استخدمها عند جمع وقراءة وتركيب جسم كبير من الأبحاث الاقتصادية منهجيًا لمسح Journal of Economic Literature (JEL) — انضباط التغطية وتجنب ثغرات الاستشهاد. تبني مدونة الأدلة وملاحظات التركيب؛ ولا تفرض العمود الفقري التحليلي (jel-organizing-framework) ولا تكتب النص."
 description_zh: "《Journal of Economic Literature》综述需要系统检索、通读并综合大批经济学文献，用种子文献加前后向滚雪球、关键词与 JEL 代码扫描直到饱和，避免遗漏重要贡献。"
 examples_zh:
   - "我要给 JEL 写综述，帮我设计系统的文献检索与饱和判断流程"
   - "参考文献太多没法梳理，帮我建立证据矩阵并比较各项发现"
+examples_ar:
+  - "استخدم تركيب الأدبيات — JEL لهذه المهمة"
+  - "ساعدني في تطبيق تركيب الأدبيات — JEL على مشروعي الحالي"
 ---
 
 # Literature Synthesis (jel-literature-synthesis)

@@ -1,5 +1,6 @@
 ---
 name: azure-verified-modules
+name_ar: "وحدات Azure المعتمدة (AVM)"
 description: >-
   Azure Verified Modules (AVM) requirements and best practices for developing
   certified Azure Terraform modules. Use when creating or reviewing Azure
@@ -10,6 +11,7 @@ license: MPL-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - azure
   - verified
@@ -18,11 +20,15 @@ examples:
   - Use azure verified modules for this task
   - Help me apply azure verified modules to my current project
 name_zh: "Azure Verified Modules 规范"
+description_ar: "متطلبات وأفضل ممارسات Azure Verified Modules (AVM) لتطوير وحدات Azure Terraform المعتمدة. تُستخدم عند إنشاء وحدات Azure التي تحتاج إلى اعتماد AVM أو مراجعتها."
 description_zh: >-
   介绍 Azure Verified Modules（AVM）认证要求与最佳实践，涵盖模块交叉引用、Azure provider 配置、代码风格与资源排序，用于开发和审查通过认证的 Terraform 模块。
 examples_zh:
   - "帮我按 AVM 规范检查这个 Azure Terraform 模块的代码风格"
   - "这个模块要申请 Azure Verified Modules 认证，还缺哪些要求"
+examples_ar:
+  - "استخدم وحدات Azure المعتمدة (AVM) لهذه المهمة"
+  - "ساعدني في تطبيق وحدات Azure المعتمدة (AVM) على مشروعي الحالي"
 ---
 
 # Azure Verified Modules (AVM) Requirements

@@ -1,5 +1,6 @@
 ---
 name: "govern-theory-building"
+name_ar: "بناء النظرية لمجلة Governance"
 description: >-
   Use when building the argument and theoretical contribution of a Governance: An International Journal of Policy, Administration, and Institutions manuscript — to theories of the state, institutions, the policy process, bureaucracy, governance networks, and accountability, with portability across cases and disciplined concept formation. Builds the argument; it does not test it.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use govern theory building for this task
   - Help me apply govern theory building to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》理论构建"
+description_ar: "استخدمه عند بناء الحجة والمساهمة النظرية لمخطوطة في مجلة Governance: An International Journal of Policy, Administration, and Institutions — لنظريات الدولة والمؤسسات وعملية السياسة والبيروقراطية وشبكات الحوكمة والمساءلة، مع قابلية النقل عبر الحالات وتكوين المفاهيم المنضبط. يبني الحجة؛ ولا يختبرها."
 description_zh: "围绕国家理论、制度理论、政策过程、官僚制、治理网络与问责理论，帮助 Governance 稿件搭建论证与理论贡献，要求概念界定扎实、结论能在不同案例间迁移；只构建论证，不负责实证检验。"
 examples_zh:
   - "我的 Governance 稿子理论部分只是罗列了三个治理概念，怎么搭出有贡献的分析框架？"
   - "帮我论证这篇关于问责制度变迁的论文对治理理论的推进在哪里，写成 Governance 能接受的理论贡献"
+examples_ar:
+  - "استخدم بناء النظرية لمجلة Governance لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية لمجلة Governance على مشروعي الحالي"
 ---
 
 # Theory Building (govern-theory-building)

@@ -1,5 +1,6 @@
 ---
 name: "jacs-length-management"
+name_ar: "JACS: إدارة الطول"
 description: >-
   Use when choosing between an Article and a Communication and meeting ACS format norms for a Journal of the American Chemical Society (JACS) manuscript. Decides format and trims to fit — it does not add new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - length
@@ -16,10 +18,14 @@ examples:
   - Use jacs length management for this task
   - Help me apply jacs length management to my current project
 name_zh: "《Journal of the American Chemical Society》篇幅与体裁"
+description_ar: "يُستخدم عند الاختيار بين Article وCommunication والالتزام بمعايير تنسيق ACS لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS). يقرر التنسيق ويقلّص للملاءمة، ولا يضيف نتائج جديدة."
 description_zh: "在 JACS 的 Article 与 Communication 两种体裁间做选择，并按 ACS 格式规范调整篇幅：判断核心进展适合哪种形式，确定哪些内容转入补充材料，控制图表数量，使稿件长度与体裁匹配；不负责补充新结果。"
 examples_zh:
   - "我这个工作该投 JACS 的 Communication 还是 Article？帮我按篇幅和内容判断"
   - "JACS 正文太长了，帮我规划哪些实验细节和图表可以移到补充材料"
+examples_ar:
+  - "استخدم JACS: إدارة الطول لهذه المهمة"
+  - "ساعدني في تطبيق JACS: إدارة الطول على مشروعي الحالي"
 ---
 
 # Article vs Communication and Format Norms (jacs-length-management)

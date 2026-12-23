@@ -1,5 +1,6 @@
 ---
 name: "ieee-spoken-language-technology-workshop"
+name_ar: "ورشة SLT"
 description: >-
   Use when targeting IEEE Spoken Language Technology Workshop (SLT) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for spoken language technology.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - spoken
@@ -18,10 +20,14 @@ examples:
   - Use ieee spoken language technology workshop for this task
   - Help me apply ieee spoken language technology workshop to my current project
 name_zh: "SLT 投稿适配"
+description_ar: "استخدمه عند الاستهداف لورشة IEEE Spoken Language Technology Workshop (SLT) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لتقنية الكلام."
 description_zh: "判断口语技术论文是否适合投 IEEE 口语语言技术研讨会（SLT），涵盖口语理解、对话、语音翻译、语音合成和音频语言系统，要求建模选择与语音交互或部署场景紧密结合。"
 examples_zh:
   - "我的对话语音模型论文投 SLT 合适吗？"
   - "按 SLT 的偏好检查这篇语音翻译论文的建模和部署分析"
+examples_ar:
+  - "استخدم ورشة SLT لهذه المهمة"
+  - "ساعدني في تطبيق ورشة SLT على مشروعي الحالي"
 ---
 
 # IEEE Spoken Language Technology Workshop (SLT)

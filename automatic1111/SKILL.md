@@ -1,5 +1,6 @@
 ---
 name: automatic1111
+name_ar: "AUTOMATIC1111"
 description: >-
   AUTOMATIC1111 Stable Diffusion WebUI is a self-hosted browser interface and
   REST API for generating images with Stable Diffusion models on your own GPU.
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - stable-diffusion
   - image-generation
@@ -22,11 +24,15 @@ examples:
   - Use automatic1111 for this task
   - Help me apply automatic1111 to my current project
 name_zh: "AUTOMATIC1111 图像生成"
+description_ar: "AUTOMATIC1111 Stable Diffusion WebUI واجهة متصفح ذاتية الاستضافة وREST API لتوليد الصور بنماذج Stable Diffusion على معالج الرسوميات الخاص بك. استخدم هذه المهارة لتثبيته وتشغيله، واستدعاء /sdapi/v1/txt2img وimg2img من السكربتات، والرسم الداخلي (inpaint)، وتطبيق LoRAs، وإضافة امتدادات مثل ControlNet، أو توليد الصور دفعيًا."
 description_zh: >-
   自托管的 Stable Diffusion 浏览器界面与 REST API，可在本地 GPU 上文生图、图生图、局部重绘、加载 LoRA 与 ControlNet 扩展，并支持批量生成。
 examples_zh:
   - "帮我启动 AUTOMATIC1111 并用 sdapi 的 txt2img 接口生成一张赛博朋克城市图"
   - "给我写个脚本批量调用 WebUI API 生成 50 张商品图"
+examples_ar:
+  - "استخدم AUTOMATIC1111 لهذه المهمة"
+  - "ساعدني في تطبيق AUTOMATIC1111 على مشروعي الحالي"
 ---
 
 # Automatic1111 (Stable Diffusion WebUI)

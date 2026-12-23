@@ -1,6 +1,8 @@
 ---
 name: azure-storage-file-datalake-py
+name_ar: "Azure Data Lake Storage لـ Python"
 name_zh: "Data Lake Python"
+description_ar: "SDK الخاص بـ Azure Data Lake Storage Gen2 لـ Python. تُستخدم لأنظمة الملفات الهرمية وتحليلات البيانات الضخمة وعمليات الملفات/الأدلة. المحفزات: «data lake»، «DataLakeServiceClient»، «FileSystemClient»، «ADLS Gen2»، «hierarchical namespace»."
 description: |-
   Azure Data Lake Storage Gen2 SDK for Python. Use for hierarchical file systems, big data analytics, and file/directory operations.
   Triggers: "data lake", "DataLakeServiceClient", "FileSystemClient", "ADLS Gen2", "hierarchical namespace".
@@ -8,12 +10,16 @@ description_zh: "Azure Data Lake Storage Gen2 Python SDK：层级文件系统、
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Create a filesystem and directories in ADLS"
   - "Walk the hierarchical namespace to find files"
 examples_zh:
   - "在 ADLS 里建文件系统和目录"
   - "遍历层级命名空间找文件"
+examples_ar:
+  - "أنشئ نظام ملفات وأدلة في ADLS"
+  - "تجوّل في مساحة الأسماء الهرمية للعثور على الملفات"
 author: Microsoft
 version: 1.0.0
 tags:

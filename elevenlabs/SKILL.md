@@ -1,5 +1,6 @@
 ---
 name: elevenlabs
+name_ar: "ElevenLabs"
 description: >-
   Generate realistic speech with the ElevenLabs API and its Python and Node.js
   SDKs. Use when a user asks to convert text to speech, stream audio, clone a
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - text-to-speech
   - voice-synthesis
@@ -20,11 +22,15 @@ examples:
   - Use elevenlabs for this task
   - Help me apply elevenlabs to my current project
 name_zh: "ElevenLabs 语音"
+description_ar: "ولّد كلامًا واقعيًا باستخدام ElevenLabs API ومكتبتي Python وNode.js SDK. استخدمها عندما يطلب المستخدم تحويل النص إلى كلام، أو بث الصوت، أو استنساخ صوت، أو اختيار نموذج TTS، أو بناء وكيل صوتي باستخدام ElevenLabs."
 description_zh: >-
   使用 ElevenLabs API 及 Python、Node.js SDK 生成逼真语音，支持文本转语音、音频流式输出、声音克隆和语音智能体构建。
 examples_zh:
   - "用 ElevenLabs 把这段文案转成语音，并以流式方式播放"
   - "帮我用几段干净录音克隆一个音色，再搭一个语音客服智能体"
+examples_ar:
+  - "استخدم ElevenLabs لهذه المهمة"
+  - "ساعدني في تطبيق ElevenLabs على مشروعي الحالي"
 ---
 
 # ElevenLabs — AI Voice Synthesis & Cloning

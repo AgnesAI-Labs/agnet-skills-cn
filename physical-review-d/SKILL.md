@@ -1,5 +1,6 @@
 ---
 name: "physical-review-d"
+name_ar: "Physical Review D"
 description: >-
   Use when targeting Physical Review D (PRD) or deciding whether a particles, fields, gravitation, or cosmology manuscript fits this APS archival venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - physical
   - review
@@ -15,10 +17,14 @@ examples:
   - Use physical review d for this task
   - Help me apply physical review d to my current project
 name_zh: "《Physical Review D》期刊匹配"
+description_ar: "استخدمه عند استهداف Physical Review D (PRD) أو تقرير ما إذا كانت مخطوطة في الجسيمات أو الحقول أو الجاذبية أو الكوسمولوجيا تناسب هذه الجهة الأرشيفية من APS. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "评估粒子、场论、引力或宇宙学稿件是否适合 APS 的 Physical Review D：涵盖高能物理、粒子天体物理、广义相对论、引力波、暗物质暗能量和格点计算等，并给出定位、证据标准与直接拒稿提示。"
 examples_zh:
   - "我的引力波宇宙学论文适合投 Physical Review D 吗"
   - "按 PRD 的标准帮我检查这篇粒子物理稿件的框架和证据是否充分"
+examples_ar:
+  - "استخدم Physical Review D لهذه المهمة"
+  - "ساعدني في تطبيق Physical Review D على مشروعي الحالي"
 ---
 
 # Physical Review D (physical-review-d)

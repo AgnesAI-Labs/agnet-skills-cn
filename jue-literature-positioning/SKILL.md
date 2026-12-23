@@ -1,5 +1,6 @@
 ---
 name: "jue-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في JUE"
 description: >-
   Use when the contribution of a Journal of Urban Economics (JUE) manuscript relative to the urban-economics frontier is fuzzy or undersold. Stakes the marginal contribution against the right spatial literatures and the sibling journals; it does not design the identification or draft the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jue literature positioning for this task
   - Help me apply jue literature positioning to my current project
 name_zh: "《Journal of Urban Economics》文献定位"
+description_ar: "استخدم هذه المهارة عندما تكون مساهمة مخطوطة مجلة الاقتصاد الحضري (JUE) نسبةً إلى الحدود المعرفية للاقتصاد الحضري غامضة أو مُقلَّلة. تثبّت المساهمة الحدية مقابل أدبيات المكان الصحيحة والمجلات الشقيقة؛ ولا تصمم التحديد ولا تكتب النثر."
 description_zh: "讲清《Journal of Urban Economics》（JUE）稿件相对城市经济学前沿的边际贡献，把论文放到集聚、住房、排序、交通、地方公共财政或地方政策等正确文献脉络中，而不是泛泛说文献未研究某城市。"
 examples_zh:
   - "我的 JUE 稿子贡献写得太模糊，帮我定位到住房供给这条文献并说清新在哪"
   - "审稿人说这跟 Rosen-Roback 框架已有含义重复，帮我重写贡献定位"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في JUE لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في JUE على مشروعي الحالي"
 ---
 
 # Literature Positioning (jue-literature-positioning)

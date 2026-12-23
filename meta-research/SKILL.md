@@ -1,5 +1,6 @@
 ---
 name: meta-research
+name_ar: "البحث المتعدد المصادر"
 description: >-
   Use when a wrong answer is expensive: strategy research, comparing several
   products or markets, validating a hypothesis with outside data. Fans out
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - meta
   - research
@@ -18,11 +20,15 @@ examples:
   - Use meta research for this task
   - Help me apply meta research to my current project
 name_zh: "多源交叉研究"
+description_ar: "استخدمه عندما تكون الإجابة الخاطئة مكلفة: البحث الاستراتيجي، أو مقارنة عدة منتجات أو أسواق، أو التحقق من فرضية ببيانات خارجية. ينشر عمليات البحث والوكلاء الفرعيين، ويثلّث كل ادعاء عبر 3+ مصادر ويحفظ كل مصدر مع اقتباسات. للحقائق السريعة: أجب مباشرة."
 description_zh: >-
   针对决策代价高的研究任务，展开多路搜索与子智能体调查，对每条结论用三个以上来源交叉验证并保留来源引用，产出可复用的调研目录。
 examples_zh:
   - "对比三家竞品的定价策略，每个结论都要有多个来源佐证"
   - "验证这个市场假设，用外部数据交叉核对并保存所有引用来源"
+examples_ar:
+  - "استخدم البحث المتعدد المصادر لهذه المهمة"
+  - "ساعدني في تطبيق البحث المتعدد المصادر على مشروعي الحالي"
 ---
 
 # Meta-Research — Disciplined Multi-Source Research

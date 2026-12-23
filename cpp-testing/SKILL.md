@@ -1,17 +1,23 @@
 ---
 name: cpp-testing
+name_ar: "اختبار C++"
 name_zh: "C++ 测试"
+description_ar: "استخدمه فقط عند كتابة/تحديث/إصلاح اختبارات C++، أو تكوين GoogleTest/CTest، أو تشخيص اختبارات فاشلة أو متقلبة، أو إضافة تغطية/sanitizers."
 description: Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers.
 description_zh: "面向现代 C++（17/20）的 GoogleTest/GoogleMock 与 CMake/CTest 测试工作流：写测试、配置测试框架、诊断失败或抖动测试、补覆盖率与插桩。仅在处理 C++ 测试时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Fix this flaky GoogleTest case"
   - "Add sanitizers to our CTest setup"
 examples_zh:
   - "修一下这个抖动的 GoogleTest 用例"
   - "给我们的 CTest 配置加上 sanitizer"
+examples_ar:
+  - "أصلح حالة GoogleTest المتقلبة هذه"
+  - "أضف sanitizers إلى إعداد CTest لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

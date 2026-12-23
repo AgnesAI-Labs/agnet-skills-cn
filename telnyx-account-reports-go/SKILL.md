@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-reports-go"
+name_ar: "تقارير الحساب — Go SDK"
 description: >-
   Generate and retrieve usage reports for billing, analytics, and reconciliation. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account reports go for this task
   - Help me apply telnyx account reports go to my current project
 name_zh: "Telnyx 账户用量报表（Go）"
+description_ar: "ولّد واسترجع تقارير الاستخدام للفوترة والتحليلات والمواءمة. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "在 Go 项目中用 Telnyx Go SDK 请求和下载账户用量报表，可按周期做账单核对与分析。"
 examples_zh:
   - "用 Go SDK 下载上个月的 Telnyx 用量报表"
   - "用 Go 请求一份用于账单核对的报表"
+examples_ar:
+  - "استخدم تقارير الحساب — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق تقارير الحساب — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

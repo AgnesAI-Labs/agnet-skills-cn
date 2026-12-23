@@ -1,5 +1,6 @@
 ---
 name: page-cro
+name_ar: "تحسين تحويل الصفحة"
 description: >-
   Fix a page that is not converting: section by section audit with fixes ranked
   by impact. Use whenever a homepage, landing, pricing or feature page gets few
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - page
   - cro
@@ -17,11 +19,15 @@ examples:
   - Use page cro for this task
   - Help me apply page cro to my current project
 name_zh: "页面转化率优化"
+description_ar: "أصلح صفحة لا تحقق تحويلًا: تدقيق قسمًا بقسم مع إصلاحات مرتبة حسب الأثر. استخدمه متى حصلت الصفحة الرئيسية أو صفحة الهبوط أو التسعير أو الميزات على تسجيلات أو مبيعات أو نقرات قليلة."
 description_zh: >-
   针对注册、购买或点击量低的首页、落地页、定价页和功能页，逐区块审计价值主张、标题、CTA、信任信号和摩擦点，并给出按影响排序的改进建议。
 examples_zh:
   - "我们的落地页注册量很低，帮我逐块审计并给出高影响的改动建议"
   - "分析这个定价页的标题和 CTA，列出可以马上测试的优化方案"
+examples_ar:
+  - "استخدم تحسين تحويل الصفحة لهذه المهمة"
+  - "ساعدني في تطبيق تحسين تحويل الصفحة على مشروعي الحالي"
 ---
 
 # Page Conversion Rate Optimization (CRO)

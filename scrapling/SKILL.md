@@ -1,5 +1,6 @@
 ---
 name: scrapling
+name_ar: "Scrapling"
 description: >-
   Fetches web pages and extracts structured data from them with Python, from a
   single HTTP request to a full crawl, including pages rendered by JavaScript
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - web-scraping
   - crawler
@@ -23,11 +25,15 @@ examples:
   - Use scrapling for this task
   - Help me apply scrapling to my current project
 name_zh: "Scrapling 网页抓取"
+description_ar: "يجلب صفحات الويب ويستخرج منها بيانات منظمة باستخدام Python، من طلب HTTP واحد إلى زحف كامل، بما في ذلك الصفحات المُمثّلة بـ JavaScript والمحددات التي تستمر في العمل بعد إعادة تصميم الموقع. يُستخدم عندما يطلب المستخدم كشط موقع أو بناء زاحف أو عنكبوت أو استخراج بيانات منتجات أو قوائم أو تتبع الترقيم أو كشط صفحة مُمثّلة بـ JavaScript أو حفظ صفحة بصيغة Markdown أو يذكر Scrapling أو «اكشط هذا URL» أو «كاشطتي تتعطل دائمًا»."
 description_zh: >-
   用 Python 抓取网页并提取结构化数据，支持从单次 HTTP 请求到完整爬虫、JavaScript 渲染页面，以及网站改版后仍能定位元素的持久化选择器。
 examples_zh:
   - "用 Scrapling 抓取这个电商列表页的商品名称和价格，并自动翻页"
   - "这个商品页面是 JavaScript 渲染的，帮我用浏览器模式提取规格表并保存为 Markdown"
+examples_ar:
+  - "استخدم Scrapling لهذه المهمة"
+  - "ساعدني في تطبيق Scrapling على مشروعي الحالي"
 ---
 
 # Scrapling — Adaptive web scraping and crawling

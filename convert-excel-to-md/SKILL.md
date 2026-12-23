@@ -1,6 +1,8 @@
 ---
 name: convert-excel-to-md
+name_ar: "تحويل Excel إلى Markdown"
 name_zh: Excel 转 Markdown
+description_ar: "يحوّل مصنفات Excel ‏(.xlsx) إلى Markdown بحيث يمكن تحليل محتوياتها وتلخيصها والبحث فيها واستخراجها بدقة. استخدم هذه المهارة كلما شارك المستخدم ملف .xlsx أو أشار إليه أو سأل عنه — حتى لو لم يقل «تحويل» أو «markdown» صراحة. يشمل ذلك طلبات «قراءة» أو «تلخيص» أو «مراجعة» أو «استخراج بيانات من» أو «مقارنة» أو «رسم مخطط» أو «تحليل» جدول بيانات أو مصنف أو ميزانية أو تصدير بيانات أو متتبع. شغّل دائماً سكربت التحويل المرفق لإنتاج Markdown أولاً؛ لا تحاول تحليل محتوى .xlsx مباشرة أو كتابة كود استخراج مخصص. استخدم هذه المهارة أيضاً لطلبات الدفعات التي تشمل مجلداً كاملاً من مصنفات Excel. مهم: عندما يشير المستخدم إلى مجلد أو مجموعة وثائق تحتوي أنواع ملفات متعددة (.pdf، .docx، .xlsx)، استدعِ كل المهارات الشقيقة الثلاث — convert-pdf-to-md وconvert-word-to-md وconvert-excel-to-md — حتى لا يُتجاهل أي نوع ملف بصمت."
 description: >-
   Converts Excel (.xlsx) workbooks into Markdown so their contents can be
   accurately analyzed, summarized, searched, or extracted from. Use this skill
@@ -20,10 +22,15 @@ description_zh: >-
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples_zh:
   - 把这个表格转成 markdown
   - 看看这份 xlsx 里有什么
   - 分析一下这个工作簿
+examples_ar:
+  - "حوّل هذا الجدول إلى markdown"
+  - "لخّص ملف xlsx هذا"
+  - "حلّل هذا المصنف"
 examples:
   - Convert this spreadsheet to markdown
   - Summarize this xlsx file

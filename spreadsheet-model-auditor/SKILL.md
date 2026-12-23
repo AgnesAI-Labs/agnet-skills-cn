@@ -1,5 +1,6 @@
 ---
 name: spreadsheet-model-auditor
+name_ar: "مدقّق نماذج الجداول الحسابية"
 description: >-
   Audits business spreadsheet models (.xlsx, .xlsm, or Google Sheets exported to
   .xlsx) for structural integrity errors and explains each fix -- budgets,
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - spreadsheet
   - model
@@ -21,11 +23,15 @@ examples:
   - Use spreadsheet model auditor for this task
   - Help me apply spreadsheet model auditor to my current project
 name_zh: "电子表格模型审计"
+description_ar: "يدقّق نماذج الأعمال في الجداول الحسابية (.xlsx أو .xlsm أو Google Sheets المصدّرة إلى .xlsx) بحثًا عن أخطاء السلامة البنيوية ويشرح كل إصلاح — الميزانيات والتوقعات ونماذج التسعير وحاسبات العمولات وحزم FP&A ومتتبعات العمليات، وليس النماذج المصرفية فقط. سكربت openpyxl مضمّن يجد الأرقام المثبّتة داخل الصيغ، والقيم المكتوبة الملصوقة فوق الصيغ، والصيغ غير المتسقة عبر صف أو عمود،"
 description_zh: >-
   审计预算、预测、定价、佣金计算等业务电子表格模型，通过 openpyxl 脚本查找公式中的硬编码数值、被数值覆盖的公式和行列公式不一致等结构错误，并给出修复说明。
 examples_zh:
   - "帮我审计这份预算模型 xlsx，看看有没有公式被硬编码数值覆盖"
   - "检查这个定价模型表格里的结构错误，并解释每个问题怎么修"
+examples_ar:
+  - "استخدم مدقّق نماذج الجداول الحسابية لهذه المهمة"
+  - "ساعدني في تطبيق مدقّق نماذج الجداول الحسابية على مشروعي الحالي"
 ---
 
 # Spreadsheet Model Auditor

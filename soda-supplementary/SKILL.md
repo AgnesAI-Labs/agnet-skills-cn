@@ -1,5 +1,6 @@
 ---
 name: "soda-supplementary"
+name_ar: "الملاحق في SODA"
 description: >-
   Use when organizing the back matter of a SODA (ACM-SIAM Symposium on Discrete Algorithms) submission — there is no supplementary channel, so appendix architecture inside the single no-page-limit PDF does the supplement's job; covers front/back matter split, appendix ordering, and external-archive references.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use soda supplementary for this task
   - Help me apply soda supplementary to my current project
 name_zh: "SODA 补充材料"
+description_ar: "استخدمه عند تنظيم المواد الختامية لتقديم SODA (ACM-SIAM Symposium on Discrete Algorithms) — لا توجد قناة تكميلية، لذا تؤدي بنية الملحق داخل ملف PDF الواحد بلا حدّ للصفحات دور الملحق؛ ويغطي تقسيم المواد الأمامية/الخلفية، وترتيب الملاحق، والإشارات إلى الأرشيفات الخارجية."
 description_zh: "安排 SODA 投稿的后置材料：该会没有补充材料上传通道，需要在唯一一份无页数限制的 PDF 内设计附录结构，包括前后置内容划分、附录排序和外部存档的引用方式。"
 examples_zh:
   - "SODA 没有补充材料上传，帮我把实验细节和证明安排进附录"
   - "帮我规划 SODA 这篇 60 页论文的附录结构和顺序"
+examples_ar:
+  - "استخدم الملاحق في SODA لهذه المهمة"
+  - "ساعدني في تطبيق الملاحق في SODA على مشروعي الحالي"
 ---
 
 # SODA Supplementary Material

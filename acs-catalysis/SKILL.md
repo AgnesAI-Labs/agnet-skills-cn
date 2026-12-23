@@ -1,5 +1,6 @@
 ---
 name: "acs-catalysis"
+name_ar: "ACS Catalysis"
 description: >-
   Use when targeting ACS Catalysis (ACS Catal) or deciding whether a catalysis manuscript fits this primary-research venue spanning heterogeneous, homogeneous, bio-, electro-, and photocatalysis. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acs
   - catalysis
@@ -15,10 +17,14 @@ examples:
   - Use acs catalysis for this task
   - Help me apply acs catalysis to my current project
 name_zh: "《ACS Catalysis》期刊匹配"
+description_ar: "يُستخدم عند استهداف ACS Catalysis (ACS Catal) أو تقرير مدى ملاءمة مخطوطة حفز لهذا المحفل البحثي الأصلي الذي يغطي الحفز غير المتجانس والمتجانس والحيوي والكهروكيميائي والضوئي. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断催化方向稿件是否适合 ACS Catalysis：覆盖多相、均相、有机、生物、电与光催化，要求活性/选择性数据、表征与机理洞见相互支撑，而非只有活性数字，并给出定位框定、文风、投稿复核与桌拒判断。"
 examples_zh:
   - "我的电催化论文只测了活性，投 ACS Catalysis 够吗？"
   - "ACS Catalysis 审稿人最看重哪些机理证据，帮我自查一下"
+examples_ar:
+  - "استخدم ACS Catalysis لهذه المهمة"
+  - "ساعدني في تطبيق ACS Catalysis على مشروعي الحالي"
 ---
 
 # ACS Catalysis (acs-catalysis)

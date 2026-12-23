@@ -1,5 +1,6 @@
 ---
 name: "acl-workflow"
+name_ar: "سير عمل ACL"
 description: >-
   Use when planning an ACL project calendar across ACL Rolling Review cycles, covering cycle selection against conference commitment windows, backward planning from an ARR deadline, the review-response-meta-review timeline, commitment decisions, resubmission loops to later cycles, and camera-ready through ACL Anthology publication.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use acl workflow for this task
   - Help me apply acl workflow to my current project
 name_zh: "ACL 投稿流程"
+description_ar: "يُستخدم عند تخطيط تقويم مشروع ACL عبر دورات ACL Rolling Review، ويغطي اختيار الدورة مقابل نوافذ التعهد بالمؤتمر، والتخطيط العكسي من موعد ARR، والجدول الزمني للمراجعة-الرد-المراجعة الشاملة، وقرارات التعهد، وحلقات إعادة التقديم للدورات اللاحقة، والنسخة النهائية حتى النشر في ACL Anthology."
 description_zh: "管理 ACL 项目日历：在 ARR 各周期中选择合适的一轮并对齐会议承诺窗口，从 ARR 截止倒排计划，安排评审—回复—meta-review 时间线、承诺决定、转入后续周期的重投循环，以及从 camera-ready 到 ACL Anthology 出版的收尾。"
 examples_zh:
   - "帮我倒排一份从 ARR 投稿到 ACL 承诺的完整时间线"
   - "我这个项目进度赶不上这轮 ARR，下次该选哪个周期、什么时候能承诺到 ACL？"
+examples_ar:
+  - "استخدم سير عمل ACL لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ACL على مشروعي الحالي"
 ---
 
 # ACL Workflow

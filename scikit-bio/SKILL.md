@@ -1,5 +1,6 @@
 ---
 name: scikit-bio
+name_ar: "scikit-bio"
 description: >-
   Biological data toolkit. Sequence analysis, alignments, phylogenetic trees,
   diversity metrics (alpha/beta, UniFrac), ordination (PCoA), PERMANOVA,
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - scikit
   - bio
@@ -17,11 +19,15 @@ examples:
   - Use scikit bio for this task
   - Help me apply scikit bio to my current project
 name_zh: "scikit-bio 生物信息分析"
+description_ar: "مجموعة أدوات للبيانات البيولوجية. تحليل التسلسلات والمحاذاة والأشجار التطورية ومقاييس التنوع (alpha/beta، UniFrac) والترتيب (PCoA) وPERMANOVA وإدخال وإخراج FASTA/Newick، لتحليل الميكروبيوم."
 description_zh: >-
   基于 scikit-bio 的生物数据分析工具，覆盖序列操作与比对、系统发育树、alpha/beta 多样性和 UniFrac 距离、PCoA 排序、PERMANOVA 检验以及 FASTA/Newick 读写，常用于微生物组研究。
 examples_zh:
   - "计算这组肠道菌群样本的 beta 多样性和 UniFrac 距离并做 PCoA 分析"
   - "读取我的 FASTA 和 Newick 文件，构建系统发育树并计算 alpha 多样性"
+examples_ar:
+  - "استخدم scikit-bio لهذه المهمة"
+  - "ساعدني في تطبيق scikit-bio على مشروعي الحالي"
 ---
 
 # scikit-bio

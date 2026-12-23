@@ -1,5 +1,6 @@
 ---
 name: "curranthro-transparency-and-data"
+name_ar: "شفافية وبيانات Current Anthropology"
 description: >-
   Use when handling research ethics, consent, community accountability, and data/transparency for a Current Anthropology (CA) manuscript — informed consent, anonymization, protection of vulnerable interlocutors, heritage and repatriation obligations, and what (and what NOT) to share, plus the Wenner-Gren copyright assignment. At CA this is an ethics-and-accountability skill; protecting people can override sharing data. Plans the ethics and transparency; it does not grant waivers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - transparency
@@ -16,10 +18,14 @@ examples:
   - Use curranthro transparency and data for this task
   - Help me apply curranthro transparency and data to my current project
 name_zh: "《Current Anthropology》伦理与数据透明"
+description_ar: "استخدمه عند معالجة أخلاقيات البحث والموافقة والمساءلة المجتمعية والبيانات/الشفافية لمخطوطة Current Anthropology (CA) — الموافقة المستنيرة، وإخفاء الهوية، وحماية المحاورين المستضعفين، والتزامات التراث والاستعادة، وما يجب (وما لا يجب) مشاركته، بالإضافة إلى تنازل حقوق النشر لـ Wenner-Gren. في CA هذه مهارة أخلاقيات ومساءلة؛ حماية الناس قد تتجاوز مشاركة البيانات. يخطط الأخلاقيات والشفافية؛ ولا يمنح إعفاءات."
 description_zh: "处理 Current Anthropology 稿件的伦理、同意、社区问责与数据透明：知情同意、匿名化、保护脆弱受访者、遗产与归还义务、哪些数据该共享哪些绝不该共享，以及 Wenner-Gren 基金会的版权转让。在 CA，保护人可以优先于共享数据，伦理问题会在公开评论中暴露。"
 examples_zh:
   - "我的 Current Anthropology 稿件涉及脆弱群体访谈，哪些数据和材料不能共享？"
   - "帮我检查 CA 稿件的知情同意、匿名化和遗产授权是否写清楚"
+examples_ar:
+  - "استخدم شفافية وبيانات Current Anthropology لهذه المهمة"
+  - "ساعدني في تطبيق شفافية وبيانات Current Anthropology على مشروعي الحالي"
 ---
 
 # Ethics, Consent & Accountability (curranthro-transparency-and-data)

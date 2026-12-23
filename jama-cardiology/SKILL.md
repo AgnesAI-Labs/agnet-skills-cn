@@ -1,5 +1,6 @@
 ---
 name: "jama-cardiology"
+name_ar: "JAMA Cardiology"
 description: >-
   Use when targeting JAMA Cardiology or deciding whether a cardiovascular-medicine study fits this venue. Encodes the journal's fit, the cardiovascular-trial and outcomes evidence bar, reporting-guideline and trial-registration requirements, JAMA Network house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - cardiology
@@ -15,10 +17,14 @@ examples:
   - Use jama cardiology for this task
   - Help me apply jama cardiology to my current project
 name_zh: "《JAMA Cardiology》期刊匹配"
+description_ar: "يُستخدم عند استهداف JAMA Cardiology أو تقرير ما إذا كانت دراسة طب القلب والأوعية الدموية تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار أدلة تجارب القلب والأوعية والنتائج ومتطلبات إرشادات الإبلاغ وتسجيل التجارب وأسلوب JAMA Network وإعادة التحقق الرسمي من التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنصة فقط، وليست استشارة سريرية."
 description_zh: "评估心脏病学研究是否适合投向 JAMA Cardiology，涵盖栏目定位、心血管试验与结局证据门槛、报告规范和试验注册要求、JAMA Network 版式与投稿前复核，并给出桌拒风险判断；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我这篇心衰随机试验，帮我评估适不适合投 JAMA Cardiology"
   - "帮我对照 JAMA Cardiology 的证据门槛和注册要求，看看稿件会不会被直接拒稿"
+examples_ar:
+  - "استخدم JAMA Cardiology لهذه المهمة"
+  - "ساعدني في تطبيق JAMA Cardiology على مشروعي الحالي"
 ---
 
 # JAMA Cardiology (jama-cardiology)

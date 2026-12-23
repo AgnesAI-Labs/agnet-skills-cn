@@ -1,5 +1,6 @@
 ---
 name: "aaai-acm-conference-on-ai-ethics-and-society"
+name_ar: "مؤتمر AIES لأخلاقيات ومجتمع الذكاء الاصطناعي"
 description: >-
   Use when targeting AAAI/ACM Conference on AI, Ethics, and Society (AIES) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI ethics and society.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - acm
@@ -19,10 +21,14 @@ examples:
   - Use aaai acm conference on ai ethics and society for this task
   - Help me apply aaai acm conference on ai ethics and society to my current project
 name_zh: "AIES 会议匹配"
+description_ar: "يُستخدم عند استهداف مؤتمر AAAI/ACM Conference on AI, Ethics, and Society (AIES) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يحدد ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لأخلاقيات ومجتمع الذكاء الاصطناعي."
 description_zh: "评估 AI 伦理、治理、问责、安全或社会影响方向的计算机论文是否适合投 AAAI/ACM Conference on AI, Ethics, and Society（AIES），并给出定位重构、证据标准、投稿周期检查、审稿回复策略和桌拒风险提示。"
 examples_zh:
   - "我这篇关于大模型问责机制的论文适不适合投 AIES？"
   - "帮我判断这篇 AI 社会影响研究是投 AIES 还是偏技术的会议更合适"
+examples_ar:
+  - "استخدم مؤتمر AIES لأخلاقيات ومجتمع الذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر AIES لأخلاقيات ومجتمع الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AAAI/ACM Conference on AI, Ethics, and Society (AIES)

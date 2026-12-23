@@ -1,5 +1,6 @@
 ---
 name: "implementing-zero-trust-with-beyondcorp"
+name_ar: "الثقة الصفرية باستخدام BeyondCorp"
 description: >-
   Configures Google BeyondCorp Enterprise Identity-Aware Proxy (IAP) as the access enforcement point for web applications, defining Access Context Manager access levels from device trust and network attributes, and auditing the resulting policies for compliance. Use when eliminating perimeter/VPN trust for GCP resources or internal apps, or when setting up identity- and device-posture-based access controls on Google Cloud.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - trust
@@ -16,10 +18,14 @@ examples:
   - Use implementing zero trust with beyondcorp for this task
   - Help me apply implementing zero trust with beyondcorp to my current project
 name_zh: "Google BeyondCorp 零信任访问"
+description_ar: "يهيّئ Google BeyondCorp Enterprise Identity-Aware Proxy (IAP) كنقطة فرض وصول لتطبيقات الويب، ويعرّف مستويات وصول Access Context Manager من خصائص ثقة الأجهزة والشبكة، ويدقق السياسات الناتجة للامتثال. يُستخدم عند إزالة الثقة بالمحيط/VPN لموارد GCP أو التطبيقات الداخلية، أو إعداد ضوابط وصول قائمة على الهوية ووضعية الأجهزة على Google Cloud."
 description_zh: "配置 Google BeyondCorp Enterprise 的 Identity-Aware Proxy（IAP）作为 Web 应用的访问执行点，用设备信任和网络属性在 Access Context Manager 定义访问级别，并审计策略合规性。"
 examples_zh:
   - "给 GCP 上的内部应用配置 BeyondCorp IAP，按设备状态和网络位置定义访问级别"
   - "用 Access Context Manager 建一套访问级别并检查 IAP 策略是否符合合规要求"
+examples_ar:
+  - "استخدم الثقة الصفرية باستخدام BeyondCorp لهذه المهمة"
+  - "ساعدني في تطبيق الثقة الصفرية باستخدام BeyondCorp على مشروعي الحالي"
 ---
 
 # Implementing Zero Trust with BeyondCorp

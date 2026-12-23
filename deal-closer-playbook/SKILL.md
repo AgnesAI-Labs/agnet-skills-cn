@@ -1,5 +1,6 @@
 ---
 name: deal-closer-playbook
+name_ar: "دليل إغلاق الصفقات"
 description: >-
   Analyzes a deal in progress and generates a comprehensive closing strategy.
   Researches the target company, maps the buying committee, builds objection
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - deal
   - closer
@@ -19,11 +21,15 @@ examples:
   - Use deal closer playbook for this task
   - Help me apply deal closer playbook to my current project
 name_zh: "成单攻坚手册"
+description_ar: "يحلّل صفقة قيد التنفيذ ويولّد استراتيجية إغلاق شاملة. يبحث في الشركة المستهدفة، ويرسم خريطة لجنة الشراء، ويبني ردودًا على الاعتراضات، ويُنشئ تمييزًا تنافسيًا، ويُخرج ملف deal-playbook.md تكتيكيًا يتضمن أفضل الإجراءات التالية وخطة إغلاق متبادل."
 description_zh: >-
   针对进行中的销售商机生成完整成交策略，研究目标公司、绘制采购决策委员会、准备异议应对和竞争定位，输出包含下一步行动和双方成交计划的 deal-playbook.md。
 examples_zh:
   - "这个客户已经进入谈判阶段，帮我出一份成单策略手册，包括关键决策人和异议应对"
   - "研究一下这家目标公司的组织架构，画出采购委员会并给出下一步行动建议"
+examples_ar:
+  - "استخدم دليل إغلاق الصفقات لهذه المهمة"
+  - "ساعدني في تطبيق دليل إغلاق الصفقات على مشروعي الحالي"
 ---
 
 # Deal Closer Playbook

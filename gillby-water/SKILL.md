@@ -1,5 +1,6 @@
 ---
 name: gillby-water
+name_ar: "تخطيط الرحلات المائية بـ Gillby Water"
 description: >-
   Plan Florida boating, fishing, paddling, surf and beach outings using Gillby's
   sourced marine forecasts, tides, coastal places and vessel-aware tools. Use
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - gillby
   - water
@@ -19,11 +21,15 @@ examples:
   - Use gillby water for this task
   - Help me apply gillby water to my current project
 name_zh: "Gillby 佛州水上活动规划"
+description_ar: "خطّط لرحلات القوارب والصيد والتجديف وركوب الأمواج والشاطئ في فلوريدا باستخدام توقعات Gillby البحرية الموثّقة بالأدلة والمد والجزر والأماكن الساحلية وأدوات واعية بالقوارب. يُستخدم لمقارنة الأماكن أو نوافذ المغادرة، وفحص سياق المداخل، والتخطيط باستخدام قارب ورحلات المستخدم المحفوظة، أو البحث في الأعاصير النشطة ومسارات الأعاصير المسجّلة منذ عام 2000."
 description_zh: >-
   基于 Gillby 的海洋预报、潮汐、沿海地点和船只数据，规划佛罗里达州的划船、钓鱼、桨板、冲浪和海滩出行，并查询活跃飓风与历史路径。
 examples_zh:
   - "周六想带船从坦帕出发去钓鱼，帮我对比两个出海时段和潮汐条件"
   - "查一下佛罗里达附近现在有没有活跃飓风，以及 2000 年以来的路径记录"
+examples_ar:
+  - "استخدم تخطيط الرحلات المائية بـ Gillby Water لهذه المهمة"
+  - "ساعدني في تطبيق تخطيط الرحلات المائية بـ Gillby Water على مشروعي الحالي"
 ---
 
 # Gillby water planning

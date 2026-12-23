@@ -1,5 +1,6 @@
 ---
 name: "interspeech-related-work"
+name_ar: "الأعمال ذات الصلة في INTERSPEECH"
 description: >-
   Use when positioning an INTERSPEECH paper in the literature — tracing lineage through the ISCA Archive and its DOIs, covering the ICASSP/ASRU/SLT sibling circuit and challenge series, handling the speech-versus-NLP crossover canon, citing corpora properly, and avoiding the venue misattributions speech reviewers notice instantly.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - related
@@ -16,10 +18,14 @@ examples:
   - Use interspeech related work for this task
   - Help me apply interspeech related work to my current project
 name_zh: "INTERSPEECH 相关工作"
+description_ar: "استخدمه عند تحديد موقع ورقة INTERSPEECH في الأدبيات — تتبع السلسلة عبر أرشيف ISCA ومعرّفات DOI، وتغطية الدائرة الشقيقة ICASSP/ASRU/SLT وسلسلة التحديات، والتعامل مع القانون المتقاطع بين الكلام ومعالجة اللغة الطبيعية، والاستشهاد بالمدونات بشكل صحيح، وتجنّب نسب المنصات الخاطئة التي يلاحظها مراجعو الكلام فورًا."
 description_zh: "把 INTERSPEECH 论文放进语音文献脉络：沿 ISCA Archive 及其 DOI 追溯前人工作，覆盖 ICASSP/ASRU/SLT 兄弟会议与挑战赛基线，处理语音与 NLP 交叉文献、规范引用语料并避免会议归属错误。"
 examples_zh:
   - "帮我重写 INTERSPEECH 论文的相关工作，把 CHiME 挑战赛基线和 ISCA 前作理清楚"
   - "四页篇幅下 INTERSPEECH 的相关工作该怎么压缩又覆盖到关键语料引用？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Related Work

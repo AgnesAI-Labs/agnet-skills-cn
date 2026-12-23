@@ -1,5 +1,6 @@
 ---
 name: "pmla"
+name_ar: "PMLA"
 description: >-
   Use when targeting PMLA (Publications of the Modern Language Association) or deciding whether a literary- or language-studies manuscript fits this venue. Encodes the journal's broad-readership fit, the field-defining argument bar, close-reading and scholarly-engagement expectations, MLA house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pmla
 examples:
   - Use pmla for this task
   - Help me apply pmla to my current project
 name_zh: "《PMLA》期刊匹配"
+description_ar: "استخدمه عند استهداف PMLA (Publications of the Modern Language Association) أو تقرير ما إذا كانت مخطوطة في الدراسات الأدبية أو اللغوية تناسب هذه الجهة. يتضمن ملاءمة الدورية لجمهور واسع ومعيار الحجة المحدِّدة للمجال وتوقعات القراءة الفاحصة والمشاركة العلمية وأسلوب MLA وأعراف التعمية المزدوجة وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "判断文学或语言研究稿件是否契合 PMLA：该刊是 MLA 的通识旗舰，要求文章能跨越本子领域与整个语言文学学界对话，以细读为根基，同时检查 MLA 格式、双盲规范与直接拒稿风险。"
 examples_zh:
   - "我的文学研究论文适不适合投 PMLA"
   - "帮我按 PMLA 的标准评估这篇论文的广泛读者契合度和直接拒稿风险"
+examples_ar:
+  - "استخدم PMLA لهذه المهمة"
+  - "ساعدني في تطبيق PMLA على مشروعي الحالي"
 ---
 
 # PMLA (Publications of the Modern Language Association) (pmla)

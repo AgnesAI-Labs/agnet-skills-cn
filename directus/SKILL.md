@@ -1,5 +1,6 @@
 ---
 name: directus
+name_ar: "Directus للواجهات الخلفية"
 description: >-
   Build backends and APIs with Directus headless CMS. Use when a user asks to
   create a headless CMS, build a content API without coding, set up a backend
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - directus
   - cms
@@ -23,11 +25,15 @@ examples:
   - Use directus for this task
   - Help me apply directus to my current project
 name_zh: "Directus 无头 CMS"
+description_ar: "ابنِ الواجهات الخلفية وAPIs باستخدام Directus headless CMS. استخدمها عندما يطلب المستخدم إنشاء headless CMS، أو بناء API محتوى دون برمجة، أو إعداد لوحة إدارة خلفية، أو إنشاء REST أو GraphQL APIs من قاعدة بيانات، أو إدارة المحتوى بالأدوار والأذونات، أو بناء منصة بيانات بـ APIs مولّدة تلقائيًا، أو استبدال CMS تقليدي بحل headless. تغطي نمذجة البيانات، وAPIs REST/GraphQL المولّدة تلقائيًا، والأدوار/الأذونات، والتدفقات (الأتمتة)، وتخزين الملفات، وتكامل SDK."
 description_zh: >-
   用 Directus 开源无头 CMS 和数据平台构建后端与 API，可直接对接现有 SQL 数据库自动生成 REST/GraphQL 接口，并带可视化管理后台、角色权限、文件存储和自动化流程。
 examples_zh:
   - "帮我用 Directus 连接现有的 Postgres 数据库，自动生成内容管理 API。"
   - "给这个内部工具配置 Directus 的角色权限和文件存储，并搭一个自动化流程。"
+examples_ar:
+  - "استخدم Directus للواجهات الخلفية لهذه المهمة"
+  - "ساعدني في تطبيق Directus للواجهات الخلفية على مشروعي الحالي"
 ---
 
 # Directus

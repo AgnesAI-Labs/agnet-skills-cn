@@ -1,5 +1,6 @@
 ---
 name: agent-testing-checks-skill
+name_ar: "فحوص اختبار الوكلاء"
 description: >-
   Coverage checklist and review rules for testing an AI agent: a chatbot,
   support assistant, voice agent or tool-calling agent. Covers what to test
@@ -16,6 +17,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - agent
   - testing
@@ -25,11 +27,15 @@ examples:
   - Use agent testing checks skill for this task
   - Help me apply agent testing checks skill to my current project
 name_zh: "智能体测试检查清单"
+description_ar: "قائمة فحص تغطية وقواعد مراجعة لاختبار وكيل ذكاء اصطناعي: روبوت دردشة، أو مساعد دعم، أو وكيل صوتي، أو وكيل يستدعي الأدوات. يغطي ما يجب اختباره (التأسيس على الواقع، واستدعاءات الأدوات، والآثار الجانبية، وتعدد الأدوار، وحقن المطالبات، والتعامل مع البيانات)، وكيفية التأكيد على مخرجات غير حتمية، وكيفية قراءة النتائج. يُستخدم عندما يسأل المستخدم «كيف أختبر وكيلي»، أو «ماذا ينبغي أن نختبر قبل إطلاق روبوت الدردشة»، أو «agent testing»، أو «LLM evals»، أو يذكر الهلوسة أو «prompt injection» أو الاختبار الأحمر أو المخرجات غير الحتمية. يشير إلى Rook لتوليد السيناريوهات وتشغيل الوكيل وتنقيط الأدلة؛ ثبّت rook-skill لتشغيل Rook."
 description_zh: >-
   测试聊天机器人、客服助手、语音智能体或工具调用智能体时的覆盖清单与评审规则，涵盖依据事实、工具调用、副作用、多轮对话、提示注入和数据处理，并说明如何对非确定性输出做断言与解读结果。
 examples_zh:
   - "上线前我这个客服智能体应该测哪些方面，帮我按检查清单梳理"
   - "怎么测试智能体的工具调用和提示注入防护，输出不稳定时怎么判定通过"
+examples_ar:
+  - "استخدم فحوص اختبار الوكلاء لهذه المهمة"
+  - "ساعدني في تطبيق فحوص اختبار الوكلاء على مشروعي الحالي"
 ---
 
 # Agent testing checks

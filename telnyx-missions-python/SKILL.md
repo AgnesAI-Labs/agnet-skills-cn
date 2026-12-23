@@ -1,5 +1,6 @@
 ---
 name: "telnyx-missions-python"
+name_ar: "المهام — Python SDK"
 description: >-
   Create and manage Telnyx Missions — automated workflows, tasks, and sub-resources for AI-driven telecom operations. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - missions
@@ -16,10 +18,14 @@ examples:
   - Use telnyx missions python for this task
   - Help me apply telnyx missions python to my current project
 name_zh: "Telnyx Missions 自动化任务（Python）"
+description_ar: "أنشئ وأدِر Telnyx Missions — سير عمل آلي ومهام وموارد فرعية لعمليات الاتصالات المدفوعة بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "通过 Telnyx Python SDK 创建和管理 Telnyx Missions 自动化工作流、任务及子资源，用于 AI 驱动的电信运营场景，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
   - "用 Python SDK 创建一个 Telnyx Missions 自动化工作流并列出它的任务"
   - "用 Python SDK，查看某个 Mission 的待执行任务并更新其子资源状态"
+examples_ar:
+  - "استخدم المهام — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق المهام — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

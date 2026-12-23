@@ -1,5 +1,6 @@
 ---
 name: "performing-ics-asset-discovery-with-claroty"
+name_ar: "اكتشاف أصول ICS بـ Claroty"
 description: >-
   'Performs ICS/OT asset discovery with Claroty xDome, combining passive monitoring and Claroty Edge active queries to inventory PLCs, RTUs, HMIs, and network infrastructure across Purdue Model levels. Use when gaining visibility into an undocumented OT environment, preparing an IEC 62443 asset inventory, or onboarding Claroty xDome; not for IT-only discovery. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ics
   - asset
@@ -17,10 +19,14 @@ examples:
   - Use performing ics asset discovery with claroty for this task
   - Help me apply performing ics asset discovery with claroty to my current project
 name_zh: "Claroty ICS 资产发现"
+description_ar: "ينفّذ اكتشاف أصول ICS/OT باستخدام Claroty xDome، بدمج المراقبة السلبية واستعلامات Claroty Edge النشطة لجرد PLCs وRTUs وHMIs والبنية الشبكية عبر مستويات Purdue Model. استخدمه عند تحقيق الرؤية في بيئة OT غير موثقة، أو إعداد جرد أصول IEC 62443، أو تهيئة Claroty xDome؛ لا لاكتشاف IT فقط."
 description_zh: "结合 Claroty xDome 的被动监控与 Claroty Edge 主动查询，跨 Purdue 模型各层级盘点 PLC、RTU、HMI 和网络基础设施，用于建立 IEC 62443 资产清单或梳理未文档化的 OT 环境。"
 examples_zh:
   - "用 Claroty xDome 对这片未登记的 OT 网络做一次资产发现和清点"
   - "准备 IEC 62443 评估，帮我整理现有 ICS 资产清单并核对实际通信"
+examples_ar:
+  - "استخدم اكتشاف أصول ICS بـ Claroty لهذه المهمة"
+  - "ساعدني في تطبيق اكتشاف أصول ICS بـ Claroty على مشروعي الحالي"
 ---
 
 # Performing ICS Asset Discovery with Claroty

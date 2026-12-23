@@ -1,5 +1,6 @@
 ---
 name: "performing-gcp-penetration-testing-with-gcpbucketbrute"
+name_ar: "اختبار اختراق GCP بـ GCPBucketBrute"
 description: >-
   Performs authorized GCP security testing using GCPBucketBrute to enumerate publicly accessible storage buckets, combined with gcloud CLI IAM enumeration to find privilege escalation paths and audit service account permissions. Use when penetration testing a GCP project for exposed buckets, overly permissive IAM bindings, or service account key exposure.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - gcp
   - penetration
@@ -16,10 +18,14 @@ examples:
   - Use performing gcp penetration testing with gcpbucketbrute for this task
   - Help me apply performing gcp penetration testing with gcpbucketbrute to my current project
 name_zh: "GCPBucketBrute GCP 渗透测试"
+description_ar: "ينفّذ اختبار أمان GCP مصرّح به باستخدام GCPBucketBrute لتعداد حزم التخزين المتاحة للعامة، إلى جانب تعداد IAM عبر gcloud CLI لإيجاد مسارات تصعيد الصلاحيات وتدقيق أذونات حسابات الخدمة. استخدمه عند اختبار اختراق مشروع GCP بحثًا عن حزم مكشوفة أو روابط IAM متساهلة أو تعرّض مفاتيح حسابات الخدمة."
 description_zh: "用 GCPBucketBrute 枚举 Google Cloud 公开存储桶并测试访问权限，结合 gcloud CLI 枚举 IAM 绑定，寻找权限提升路径并审计服务账号密钥暴露情况。"
 examples_zh:
   - "用 GCPBucketBrute 枚举这家公司的公开 GCS 存储桶，看看有没有配置过松的"
   - "审计这个 GCP 项目的 IAM 绑定和服务账号密钥，找出权限提升路径"
+examples_ar:
+  - "استخدم اختبار اختراق GCP بـ GCPBucketBrute لهذه المهمة"
+  - "ساعدني في تطبيق اختبار اختراق GCP بـ GCPBucketBrute على مشروعي الحالي"
 ---
 
 # Performing GCP Penetration Testing with GCPBucketBrute

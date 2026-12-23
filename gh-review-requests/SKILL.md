@@ -1,17 +1,23 @@
 ---
 name: gh-review-requests
+name_ar: "طلبات مراجعة GitHub"
 name_zh: "评审请求汇总"
+description_ar: "يجلب إشعارات GitHub غير المقروءة لطلبات السحب المفتوحة التي طُلبت فيها المراجعة من فريق محدد أو فتحها عضو من الفريق. يُستخدم عند الطلب «اعثر على طلبات السحب التي أحتاج إلى مراجعتها»، «اعرض طلبات المراجعة الخاصة بي»، «ما الذي يحتاج مراجعتي»، «اجلب طلبات مراجعة GitHub»، أو «تحقق من قائمة انتظار مراجعة الفريق»."
 description: "Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. Use when asked to \"find PRs I need to review\", \"show my review requests\", \"what needs my review\", \"fetch GitHub review requests\", or \"check team review queue\"."
 description_zh: "拉取指定团队请求评审、或团队成员打开的未合并 PR 的未读 review_requested 通知，汇总出你需要评审的清单。需要 gh CLI 认证与 uv。想查我的评审队列时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "What PRs need my review today?"
   - "Check our team's review queue"
 examples_zh:
   - "今天有哪些 PR 等我评审？"
   - "看看我们团队的评审队列"
+examples_ar:
+  - "ما طلبات السحب التي تحتاج إلى مراجعتي اليوم؟"
+  - "تحقق من قائمة انتظار مراجعة فريقنا"
 author: Sentry
 version: 1.0.0
 tags:

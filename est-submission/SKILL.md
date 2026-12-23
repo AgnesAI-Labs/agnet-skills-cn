@@ -1,5 +1,6 @@
 ---
 name: "est-submission"
+name_ar: "تقديم مخطوطة ES&T"
 description: >-
   Use when running the final pre-submission preflight for Environmental Science & Technology (ES&T) via the ACS Publishing Center / ACS Paragon Plus — article-type and word-limit checks, the mandatory TOC graphic, Supporting Information, data-availability statement, ACS style, ORCID, and ethics/COI declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - est
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use est submission for this task
   - Help me apply est submission to my current project
 name_zh: "《Environmental Science & Technology》投稿检查"
+description_ar: "استخدمه عند تنفيذ الفحص النهائي قبل التقديم إلى Environmental Science & Technology (ES&T) عبر ACS Publishing Center / ACS Paragon Plus — فحوص نوع المقال وحد الكلمات، ورسم TOC الإلزامي، والمعلومات الداعمة، وبيان توافر البيانات، وأسلوب ACS، وORCID، وإقرارات الأخلاقيات/تضارب المصالح. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 ACS Publishing Center / Paragon Plus 提交 ES&T 稿件前的最终核对，覆盖文章类型与字数上限、必备 TOC 图、Supporting Information、数据可用性声明、ACS 格式、ORCID 及伦理与利益冲突声明。"
 examples_zh:
   - "明天要交 ES&T 了，帮我按 ACS 系统要求过一遍投稿清单"
   - "ES&T 投稿最容易漏掉的材料有哪些？"
+examples_ar:
+  - "استخدم تقديم مخطوطة ES&T لهذه المهمة"
+  - "ساعدني في تطبيق تقديم مخطوطة ES&T على مشروعي الحالي"
 ---
 
 # Submission Preflight (est-submission)

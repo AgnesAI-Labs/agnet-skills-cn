@@ -1,5 +1,6 @@
 ---
 name: "ceq-identification"
+name_ar: "التحديد السببي في CEQ"
 description: >-
   Use when the identification strategy is the bottleneck for a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — either a structural model with credible parameters, or a clean quasi-experiment (DID / IV / RDD / event-study). CEQ is the strictest Chinese econ journal here; identification assumptions must be made explicit and each defended. Stress-test the design before drafting exhibits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use ceq identification for this task
   - Help me apply ceq identification to my current project
 name_zh: "《经济学(季刊)》识别策略"
+description_ar: "تُستخدم عندما تكون استراتيجية التحديد عنق الزجاجة لمخطوطة 《经济学(季刊)》(China Economic Quarterly، CEQ) — إما نموذج بنيوي بمعاملات موثوقة، أو شبه تجربة نظيفة (DID / IV / RDD / event-study). CEQ أشد مجلة اقتصادية صينية صرامة هنا؛ يجب جعل افتراضات التحديد صريحة والدفاع عن كل منها. اختبر التصميم بقوة قبل صياغة المعروضات."
 description_zh: "当识别策略成为《经济学(季刊)》投稿瓶颈时，在可信参数的结构模型与干净的准实验（DID、IV、RDD、事件研究）之间做选择，要求明确写出每条识别假设并逐条辩护，在画图表前先做压力测试。"
 examples_zh:
   - "《经济学(季刊)》的审稿人质疑我的识别假设，帮我逐条辩护"
   - "这个题该走结构估计还是准实验，按 CEQ 的标准帮我拿主意"
+examples_ar:
+  - "استخدم التحديد السببي في CEQ لهذه المهمة"
+  - "ساعدني في تطبيق التحديد السببي في CEQ على مشروعي الحالي"
 ---
 
 # 识别策略（ceq-identification）

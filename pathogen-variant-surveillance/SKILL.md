@@ -1,5 +1,6 @@
 ---
 name: pathogen-variant-surveillance
+name_ar: "مراقبة متحورات الممرضات"
 description: >-
   Queries public GenSpectrum LAPIS data for pathogen genomic surveillance,
   current lineage nomenclature, weekly sequence proportions, reporting delays,
@@ -15,6 +16,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pathogen
   - variant
@@ -23,11 +25,15 @@ examples:
   - Use pathogen variant surveillance for this task
   - Help me apply pathogen variant surveillance to my current project
 name_zh: "病原体变异监测"
+description_ar: "يستعلم عن بيانات GenSpectrum LAPIS العامة لمراقبة الجينوم الممرض، والتسمية الحالية للسلالات، ونسب التسلسلات الأسبوعية، وتأخيرات الإبلاغ، وتكرارات الطفرات الوصفية. استخدمه لمراقبة المتحورات، أو التحقق من سلالات Pango، أو السلالات المقدمة السائدة، أو مصدر إسناد Nextclade، أو SARS-CoV-2، أو سلالات الإنفلونزا/H5N1، أو RSV، أو mpox، أو الحصبة، أو حمى الضنك، أو استعلامات LAPIS. يميز انتشار التسلسل من انتشار العدوى، والسلالات من الأنماط الجينية، والنداءات المفقودة من تطابقات المرجع، وتغيرات أخذ العينات من ميزة النمو الحيوية."
 description_zh: >-
   查询 GenSpectrum LAPIS 公开数据开展病原体基因组监测，获取当前谱系命名、每周序列占比、报告延迟和突变频率描述。适用于 SARS-CoV-2、流感/H5N1、RSV、mpox、麻疹、登革热等变异监测与 Pango 谱系核验。
 examples_zh:
   - "查一下最近几周 SARS-CoV-2 各 Pango 谱系在提交序列中的占比"
   - "核对一下 H5N1 当前的分支命名和 Nextclade 分型"
+examples_ar:
+  - "استخدم مراقبة متحورات الممرضات لهذه المهمة"
+  - "ساعدني في تطبيق مراقبة متحورات الممرضات على مشروعي الحالي"
 ---
 
 # Pathogen Variant Surveillance

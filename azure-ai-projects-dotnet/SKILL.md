@@ -1,17 +1,23 @@
 ---
 name: azure-ai-projects-dotnet
+name_ar: "Azure AI Projects (.NET)"
 name_zh: "Azure Foundry 项目 .NET"
+description_ar: "Azure AI Projects SDK لـ .NET. عميل عالي المستوى لمشاريع Azure AI Foundry بما في ذلك الوكلاء والاتصالات ومجموعات البيانات والنشرات والتقييمات والفهارس. يُستخدم لإدارة مشاريع AI Foundry والوكلاء ذوي الإصدارات والتنسيق. التشغيلات: «AI Projects» و«AIProjectClient» و«Foundry project» و«versioned agents» و«evaluations» و«datasets» و«connections» و«deployments .NET»."
 description: "Azure AI Projects SDK for .NET. High-level client for Azure AI Foundry projects including agents, connections, datasets, deployments, evaluations, and indexes. Use for AI Foundry project management, versioned agents, and orchestration. Triggers: \"AI Projects\", \"AIProjectClient\", \"Foundry project\", \"versioned agents\", \"evaluations\", \"datasets\", \"connections\", \"deployments .NET\"."
 description_zh: "Azure AI Projects .NET SDK：面向 Azure AI Foundry 项目的高层客户端，覆盖智能体、连接、数据集、部署、评估和索引管理。在 .NET 中管理 Foundry 项目资源时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "List connections in our Foundry project"
   - "Run an evaluation from .NET"
 examples_zh:
   - "列出 Foundry 项目里的所有连接"
   - "在 .NET 里跑一次评估"
+examples_ar:
+  - "اعرض الاتصالات في مشروع Foundry لدينا"
+  - "شغّل تقييمًا من .NET"
 author: Microsoft
 version: 1.0.0
 tags:

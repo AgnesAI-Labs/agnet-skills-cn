@@ -1,5 +1,6 @@
 ---
 name: "icassp-reproducibility"
+name_ar: "قابلية استنساخ ICASSP"
 description: >-
   Use when strengthening ICASSP reproducibility across signal-processing modalities — pinning the scoring ruler for the paper's metric, dataset versions and splits, front-end/DSP settings, seeds, and compute, and mapping each claim to a checkable location, since ICASSP has no reviewed appendix and the four pages plus a public release must carry it.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use icassp reproducibility for this task
   - Help me apply icassp reproducibility to my current project
 name_zh: "ICASSP 可复现性"
+description_ar: "استخدمه عند تعزيز قابلية استنساخ ICASSP عبر وسائط معالجة الإشارات — تثبيت مسطرة التقييم لمقياس الورقة، وإصدارات مجموعات البيانات وتقسيماتها، وإعدادات الواجهة الأمامية/DSP، والبذور، والحوسبة، وربط كل ادعاء بموقع قابل للفحص، لأن ICASSP لا تملك ملحقًا مراجَعًا والصفحات الأربع وإصدار عام يجب أن يحملاه."
 description_zh: "针对 ICASSP 没有评审附录的特点，把论文中的每个数值结论对应到可复核的位置：固定指标与评分器、数据集版本与划分、前端 DSP 参数、随机种子和算力，并规划公开发布。适合投稿前和最终版前检查四页正文能否撑起可复现性。"
 examples_zh:
   - "我的 ICASSP 论文里 WER 的提升总被质疑测不出来，帮我写清评分器和测试集划分该怎么交代"
   - "ICASSP 没有评审附录，我的训练细节、随机种子和算力该放正文还是公开仓库？"
+examples_ar:
+  - "استخدم قابلية استنساخ ICASSP لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Reproducibility

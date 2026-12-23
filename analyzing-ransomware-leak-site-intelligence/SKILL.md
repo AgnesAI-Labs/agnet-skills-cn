@@ -1,5 +1,6 @@
 ---
 name: "analyzing-ransomware-leak-site-intelligence"
+name_ar: "استخبارات مواقع تسريب برامج الفدية"
 description: >-
   Safely monitor ransomware group Tor-hosted data leak sites (DLS) to collect and extract structured victim posting data, track group activity trends over time, and produce sector- and geography-specific ransomware risk assessments. Use when performing threat intelligence gathering on active ransomware groups or building proactive defense reporting from double-extortion leak-site activity.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - leak
@@ -17,10 +19,14 @@ examples:
   - Use analyzing ransomware leak site intelligence for this task
   - Help me apply analyzing ransomware leak site intelligence to my current project
 name_zh: "勒索组织泄漏站点情报分析"
+description_ar: "يراقب بأمان مواقع تسريب البيانات (DLS) المستضافة على Tor التابعة لمجموعات برامج الفدية لجمع واستخراج بيانات منشورات الضحايا المنظمة، وتتبع اتجاهات نشاط المجموعات مع الوقت، وإنتاج تقييمات مخاطر برامج الفدية حسب القطاع والجغرافيا. يُستخدم عند جمع الاستخبارات عن مجموعات برامج الفدية النشطة أو بناء تقارير دفاع استباقية من نشاط مواقع التسريب المزدوج."
 description_zh: "安全地监测勒索组织托管在 Tor 上的数据泄漏站点，收集并提取结构化的受害企业发布数据，追踪组织活跃度变化，并输出按行业和地区划分的勒索风险报告，用于威胁情报或主动防御汇报。"
 examples_zh:
   - "收集最近勒索组织泄漏站点的受害企业数据，按行业做个风险趋势分析"
   - "跟踪这个勒索团伙在 Tor 泄漏站上的发帖趋势，生成季度风险评估"
+examples_ar:
+  - "استخدم استخبارات مواقع تسريب برامج الفدية لهذه المهمة"
+  - "ساعدني في تطبيق استخبارات مواقع تسريب برامج الفدية على مشروعي الحالي"
 ---
 # Analyzing Ransomware Leak Site Intelligence
 

@@ -1,5 +1,6 @@
 ---
 name: encore
+name_ar: "Encore"
 description: >-
   Build cloud backend applications with Encore — type-safe backend framework
   with built-in infrastructure. Use when someone asks to "build a backend",
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - backend
   - encore
@@ -23,11 +25,15 @@ examples:
   - Use encore for this task
   - Help me apply encore to my current project
 name_zh: "Encore 云后端框架"
+description_ar: "ابنِ تطبيقات خلفية سحابية باستخدام Encore — إطار خلفي آمن الأنواع ببنية تحتية مدمجة. استخدمها عندما يطلب شخص «build a backend» أو «Encore» أو «type-safe API framework» أو «backend with built-in infra» أو «auto-provision cloud resources» أو «backend framework with databases built-in». تغطي تعريف API، وقواعد البيانات، وpub/sub، وcron، والبنية التحتية الموفّرة تلقائيًا."
 description_zh: >-
   使用 Encore 构建类型安全的云后端，在代码中声明 API、数据库、Pub/Sub 和定时任务，由框架自动在本地运行并预置云资源。
 examples_zh:
   - "用 Encore 写一个带 Postgres 数据库和定时任务的 SaaS 后端 API"
   - "帮我用 Encore 把单体应用拆成几个互相调用的服务"
+examples_ar:
+  - "استخدم Encore لهذه المهمة"
+  - "ساعدني في تطبيق Encore على مشروعي الحالي"
 ---
 
 # Encore

@@ -1,5 +1,6 @@
 ---
 name: "jppm-topic-selection"
+name_ar: "اختيار الموضوع في JPP&M"
 description: >-
   Use when testing whether a research question is policy-first enough for the Journal of Public Policy & Marketing (JPP&M), and which of its domains and paper shapes it fits, before design and data are locked. Settles fit and outlet; it does not build the theory of the policy lever (jppm-theory-development).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jppm topic selection for this task
   - Help me apply jppm topic selection to my current project
 name_zh: "《Journal of Public Policy & Marketing》选题定位"
+description_ar: "استخدم هذه المهارة عند اختبار ما إذا كان سؤال البحث ذا أولوية كافية في السياسة العامة لـ Journal of Public Policy & Marketing (JPP&M)، وأي مجالاته وأشكاله الورقية يناسبه، قبل تثبيت التصميم والبيانات. تحسم الملاءمة والمنفذ؛ ولا تبني نظرية رافعة السياسة العامة (jppm-theory-development)."
 description_zh: "在投入设计和数据之前，判断研究问题是否够政策优先以适合 JPP&M，并确认它属于哪个领域和论文形态。核心是检验政策问题本身是否就是研究重点，而不是给营销研究硬加一个政策角度。"
 examples_zh:
   - "我有一个消费者实验结论，加个政策角度能投 JPP&M 吗"
   - "这个题目对应的监管机构或法规说不清，帮我判断适不适合 JPP&M"
+examples_ar:
+  - "استخدم اختيار الموضوع في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في JPP&M على مشروعي الحالي"
 ---
 
 # Topic Selection (jppm-topic-selection)

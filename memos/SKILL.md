@@ -1,5 +1,6 @@
 ---
 name: memos
+name_ar: "Memos"
 description: >-
   Memos is a self-hosted note-taking service: a private timeline of short
   Markdown notes with tags, search and a REST API, stored in one SQLite file.
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - memos
   - note-taking
@@ -23,11 +25,15 @@ examples:
   - Use memos for this task
   - Help me apply memos to my current project
 name_zh: "Memos 笔记服务"
+description_ar: "Memos خدمة تدوين ملاحظات مستضافة ذاتيًا: خط زمني خاص لملاحظات Markdown قصيرة بوسوم وبحث وREST API، مخزّنة في ملف SQLite واحد. استخدم هذه المهارة لنشر Memos بـ Docker، وإنشاء أول مستخدم، وإصدار رمز وصول، وكتابة أو استعلام الملاحظات من النصوص والوكلاء. عبارات التشغيل: «self-host a notes app»، «quick capture timeline»، «memos api»، «post notes to memos»، «back up memos»، «upgrade memos»."
 description_zh: >-
   Memos 自托管笔记服务的部署与使用，基于 SQLite 存储的短笔记时间线，支持标签、搜索、REST API，可用 Docker 部署并用脚本读写笔记。
 examples_zh:
   - "用 Docker 部署一个 Memos 服务并创建第一个用户和访问令牌"
   - "写个脚本把每天的总结发布到 Memos 并支持按标签搜索"
+examples_ar:
+  - "استخدم Memos لهذه المهمة"
+  - "ساعدني في تطبيق Memos على مشروعي الحالي"
 ---
 
 # Memos — a self-hosted timeline of short Markdown notes

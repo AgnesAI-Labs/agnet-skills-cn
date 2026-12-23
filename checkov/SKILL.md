@@ -1,5 +1,6 @@
 ---
 name: checkov
+name_ar: "Checkov"
 description: >-
   Checkov is an open-source static analysis tool that scans
   infrastructure-as-code (Terraform, CloudFormation, Kubernetes, Helm,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - iac-security
   - terraform
@@ -23,11 +25,15 @@ examples:
   - Use checkov for this task
   - Help me apply checkov to my current project
 name_zh: "Checkov 基础设施扫描"
+description_ar: "Checkov أداة تحليل ساكن مفتوحة المصدر تفحص infrastructure-as-code (Terraform، CloudFormation، Kubernetes، Helm، Dockerfile، ARM، Bicep وغيرها) بحثًا عن إعدادات أمان خاطئة وانتهاكات امتثال. تُستخدم لفحص Terraform أو بيانات Kubernetes قبل النشر، أو إضافة بوابة أمان إلى CI/CD بإخراج SARIF، أو كبت النتائج بتبرير، أو كتابة سياسات مخصصة بـ Python أو YAML."
 description_zh: >-
   用开源工具 Checkov 对 Terraform、CloudFormation、Kubernetes、Helm、Dockerfile 等基础设施代码做静态安全与合规扫描，可接入 CI 并编写自定义策略。
 examples_zh:
   - "给我们的 Terraform 仓库加一道 Checkov 安全门禁，先不阻塞所有人的合并"
   - "Checkov 报了我们 Deployment 的几条问题，帮我看看该改哪些"
+examples_ar:
+  - "استخدم Checkov لهذه المهمة"
+  - "ساعدني في تطبيق Checkov على مشروعي الحالي"
 ---
 
 # Checkov — Infrastructure as Code Security Scanner

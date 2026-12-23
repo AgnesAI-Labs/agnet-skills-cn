@@ -1,5 +1,6 @@
 ---
 name: "icdt-topic-selection"
+name_ar: "اختيار موضوع ICDT"
 description: >-
   Use when deciding whether a database-theory project belongs at ICDT (International Conference on Database Theory) or should be routed to PODS, the co-located EDBT systems track, a pure-TCS venue (LICS, ICALP, STACS), or a journal (ACM TODS, LMCS, TheoretiCS), and when distinguishing ICDT from its sibling database-theory flagship PODS by calendar, publisher, and community.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use icdt topic selection for this task
   - Help me apply icdt topic selection to my current project
 name_zh: "ICDT 选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان مشروع نظرية قواعد البيانات ينتمي إلى ICDT (International Conference on Database Theory) أو ينبغي توجيهه إلى PODS أو مسار أنظمة EDBT المُقام معه أو منصة TCS خالصة (LICS وICALP وSTACS) أو مجلة (ACM TODS وLMCS وTheoretiCS)، وعند التمييز بين ICDT وشقيقتها الرائدة في نظرية قواعد البيانات PODS من حيث التقويم والناشر والمجتمع."
 description_zh: "判断数据库理论项目该投 ICDT 还是分流到 PODS、同期 EDBT 系统赛道、LICS/ICALP/STACS 等理论会议或 ACM TODS、LMCS、TheoretiCS 等期刊，并从日历、出版方与学术社区角度区分 ICDT 与姊妹会议 PODS。"
 examples_zh:
   - "我的查询复杂度论文该投 ICDT 还是 PODS？"
   - "我的工作偏逻辑和复杂度理论，更适合 ICDT 还是 LICS？"
+examples_ar:
+  - "استخدم اختيار موضوع ICDT لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ICDT على مشروعي الحالي"
 ---
 
 # ICDT Topic Selection

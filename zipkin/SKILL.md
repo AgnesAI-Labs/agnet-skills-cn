@@ -1,5 +1,6 @@
 ---
 name: zipkin
+name_ar: "التتبع الموزع بـ Zipkin"
 description: >-
   Deploy and configure Zipkin for distributed tracing and request flow
   visualization. Use when a user needs to set up trace collection, instrument
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - zipkin
   - tracing
@@ -21,11 +23,15 @@ examples:
   - Use zipkin for this task
   - Help me apply zipkin to my current project
 name_zh: "Zipkin 链路追踪"
+description_ar: "نشر وإعداد Zipkin للتتبع الموزع وتصوّر تدفق الطلبات. يُستخدم عندما يحتاج المستخدم إلى إعداد جمع التتبعات، أو تزويد خدمات Java/Spring أو غيرها بـ Zipkin، أو تحليل تبعيات الخدمات، أو تكوين خلفيات تخزين لبيانات التتبع."
 description_zh: >-
   部署和配置 Zipkin 分布式追踪系统以可视化跨服务请求流，支持 Spring Boot 与 OpenTelemetry 埋点、MySQL 等存储后端配置、通过 API 查询链路以及服务依赖分析。适用于搭建链路收集和排查请求链路问题。
 examples_zh:
   - "本地启动 Zipkin，并让我的 Python 服务把 span 上报过去"
   - "帮我查出最近一小时失败的结账请求的完整调用链路"
+examples_ar:
+  - "استخدم التتبع الموزع بـ Zipkin لهذه المهمة"
+  - "ساعدني في تطبيق التتبع الموزع بـ Zipkin على مشروعي الحالي"
 ---
 
 # Zipkin

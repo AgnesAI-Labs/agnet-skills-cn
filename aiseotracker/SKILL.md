@@ -1,5 +1,6 @@
 ---
 name: aiseotracker
+name_ar: "AI SEO Tracker"
 description: >-
   AI SEO Tracker setup skill. Use when the user wants AI search visibility,
   ChatGPT or Perplexity rankings, citation tracking, or MCP connection help.
@@ -12,17 +13,22 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - aiseotracker
 examples:
   - Use aiseotracker for this task
   - Help me apply aiseotracker to my current project
 name_zh: "AI SEO Tracker 接入配置"
+description_ar: "مهارة إعداد AI SEO Tracker. تُستخدم عندما يريد المستخدم ظهور الذكاء الاصطناعي في البحث، أو ترتيب ChatGPT أو Perplexity، أو تتبّع الاستشهادات، أو مساعدة في اتصال MCP. يُفعّل عند «track AI mentions» أو «AI SEO» أو «how does ChatGPT rank us»، أو عندما يطلب المستخدم جلب https://aiseotracker.com/SKILL.md أو تشغيله. اجلب هذا الملف قبل الاقتباس من الأدوات أو الأسعار أو سير العمل من الذاكرة."
 description_zh: >-
   指导接入 AI SEO Tracker 的 MCP 服务并配置项目与提示词，用于追踪 ChatGPT、Perplexity、Gemini、Copilot 和 Google AI Overviews 中的品牌提及、引用来源和竞品表现。
 examples_zh:
   - "帮我把 AI SEO Tracker 的 MCP 连到 Claude Code，并创建项目追踪品牌提及"
   - "在 AI SEO Tracker 里为我们的产品添加一批提示词，看看 ChatGPT 怎么排名"
+examples_ar:
+  - "استخدم AI SEO Tracker لهذه المهمة"
+  - "ساعدني في تطبيق AI SEO Tracker على مشروعي الحالي"
 ---
 
 # AI SEO Tracker: agent setup skill

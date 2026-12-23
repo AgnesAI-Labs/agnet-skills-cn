@@ -1,5 +1,6 @@
 ---
 name: "jqte-io-cge"
+name_ar: "نماذج المدخلات-المخرجات وCGE في JQTE"
 description: >-
   Use when a 《数量经济技术经济研究》 (JQTE) manuscript is built on an input-output table, a CGE model, or a structural decomposition (SDA). Enforces explicit data sources, parameter calibration, closure rules, scenario design, and end-to-end reproducibility. The standard reject here is a black-box model run whose setup cannot be reconstructed.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - io
@@ -16,10 +18,14 @@ examples:
   - Use jqte io cge for this task
   - Help me apply jqte io cge to my current project
 name_zh: "《数量经济技术经济研究》投入产出与 CGE"
+description_ar: "استخدم هذه المهارة عندما تُبنى مخطوطة 《数量经济技术经济研究》 (JQTE) على جدول مدخلات-مخرجات، أو نموذج CGE، أو تفكيك هيكلي (SDA). تفرض مصادر بيانات صريحة، ومعايرة المعاملات، وقواعد الإغلاق، وتصميم السيناريوهات، وقابلية تكرار من البداية إلى النهاية. الرفض المعتاد هنا هو تشغيل نموذج صندوق أسود لا يمكن إعادة بناء إعداده."
 description_zh: "为基于投入产出表、CGE 模型或结构分解（SDA）的《数量经济技术经济研究》稿件把关：数据来源、参数校准、闭合规则、情景设计都要写清且能端到端复现。黑箱式跑模型结果是最常见的拒稿情形。"
 examples_zh:
   - "我的 CGE 模型被审稿人质疑参数和闭合，帮我逐项补上校准来源"
   - "帮我把投入产出和结构分解的数据来源、分解公式写到可复现"
+examples_ar:
+  - "استخدم نماذج المدخلات-المخرجات وCGE في JQTE لهذه المهمة"
+  - "ساعدني في تطبيق نماذج المدخلات-المخرجات وCGE في JQTE على مشروعي الحالي"
 ---
 
 # 投入产出 / CGE / 结构分解（jqte-io-cge）

@@ -1,5 +1,6 @@
 ---
 name: "jcr-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JCR"
 description: >-
   Use when positioning a Journal of Consumer Research (JCR) manuscript — joining a live consumer-research conversation across disciplines, problematizing rather than gap-spotting, and separating the paper from JCP, JMR, JM, and disciplinary psychology/sociology outlets.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jcr literature positioning for this task
   - Help me apply jcr literature positioning to my current project
 name_zh: "《Journal of Consumer Research》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Consumer Research (JCR) — الانضمام إلى حوار قائم في أبحاث المستهلك عبر التخصصات، والتشكيك بدل البحث عن الفجوات، وتمييز الورقة عن JCP وJMR وJM ومنافذ علم النفس/علم الاجتماع التخصصية."
 description_zh: "把 Journal of Consumer Research 稿件放进跨学科的消费者研究对话中：用问题化而非找空白的方式切入，并说明本文与 JCP、JMR、JM 以及心理学、社会学等学科刊物的区别。"
 examples_zh:
   - "审稿人说看不到我在跟哪场学术对话，帮我按 Journal of Consumer Research 的方式重写文献定位"
   - "这篇消费文化研究横跨社会学和人类学，怎么在 JCR 引言里把对话线搭建起来？"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JCR لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JCR على مشروعي الحالي"
 ---
 
 # Literature Positioning (jcr-literature-positioning)

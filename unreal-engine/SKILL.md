@@ -1,5 +1,6 @@
 ---
 name: unreal-engine
+name_ar: "محرك Unreal Engine"
 description: >-
   Unreal Engine is Epic Games' real-time 3D engine for games, architectural
   visualization, film and simulation, programmed with Blueprints (visual
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - unreal-engine
   - game-engine
@@ -23,11 +25,15 @@ examples:
   - Use unreal engine for this task
   - Help me apply unreal engine to my current project
 name_zh: "Unreal Engine 开发"
+description_ar: "Unreal Engine هو محرك Epic Games ثلاثي الأبعاد في الزمن الحقيقي للألعاب والتصور المعماري والأفلام والمحاكاة، ويُبرمَج بـ Blueprints (برمجة بصرية) أو C++. يُستخدم عندما يطلب المستخدم كتابة أصناف لعب Unreal C++ أو كشف الشيفرة لـ Blueprints أو إعداد Enhanced Input أو تمكين Nanite أو Lumen أو World Partition أو بناء مشروع أو حزمه من سطر الأوامر أو إصلاح أخطاء ترجمة UnrealBuildTool."
 description_zh: >-
   使用 Unreal Engine 开发实时 3D 项目，涵盖 C++ 玩法类、Blueprint 暴露、Enhanced Input、Nanite、Lumen、World Partition 等渲染特性以及命令行打包和 UnrealBuildTool 报错排查。
 examples_zh:
   - "写一个 C++ 生命值组件，并把扣血接口暴露给 Blueprint 给策划使用"
   - "CI 上打包 Unreal 项目时 UnrealBuildTool 编译失败，帮我看看原因"
+examples_ar:
+  - "استخدم محرك Unreal Engine لهذه المهمة"
+  - "ساعدني في تطبيق محرك Unreal Engine على مشروعي الحالي"
 ---
 
 # Unreal Engine — AAA Game Engine

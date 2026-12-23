@@ -1,5 +1,6 @@
 ---
 name: clickup
+name_ar: "ClickUp"
 description: >-
   Automate and integrate with ClickUp. Use when a user asks to manage tasks,
   lists, and spaces via the ClickUp API, build automations and webhooks, create
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - clickup
   - project-management
@@ -23,11 +25,15 @@ examples:
   - Use clickup for this task
   - Help me apply clickup to my current project
 name_zh: "ClickUp 任务管理自动化"
+description_ar: "أتمتة ClickUp والتكامل معه. تُستخدم عندما يطلب المستخدم إدارة المهام والقوائم والمساحات عبر ClickUp API، أو بناء الأتمتة وwebhooks، أو إنشاء حقول مخصصة، أو إعداد تتبع الوقت، أو إدارة السبرنتات والأهداف، أو دمج ClickUp مع أدوات خارجية، أو بناء لوحات، أو أتمتة تعيين المهام، أو المزامنة مع GitHub أو Slack، أو توسيع ClickUp بسير عمل مخصص. تغطي API v2 (بالإضافة إلى استدعاء move-task في v3) وwebhooks والحقول المخصصة وتقارير الوقت."
 description_zh: >-
   通过 ClickUp API v2 管理空间、列表和任务，支持自定义字段、时间追踪、目标、Webhook 和批量操作，可与 Slack、GitHub 等外部工具集成实现工作流自动化。
 examples_zh:
   - "用 ClickUp API 自动创建本周迭代的列表和任务并分配负责人"
   - "写一个 Webhook 脚本，把新 bug 任务同步到 Slack 告警"
+examples_ar:
+  - "استخدم ClickUp لهذه المهمة"
+  - "ساعدني في تطبيق ClickUp على مشروعي الحالي"
 ---
 
 # ClickUp

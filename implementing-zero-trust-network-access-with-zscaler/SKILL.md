@@ -1,5 +1,6 @@
 ---
 name: "implementing-zero-trust-network-access-with-zscaler"
+name_ar: "الوصول الشبكي بالثقة الصفرية باستخدام Zscaler"
 description: >-
   Configures Zero Trust Network Access using Zscaler Private Access (ZPA) to broker identity-based, context-aware connections between authenticated users and internal applications through the Zscaler Zero Trust Exchange, without placing users on the corporate network. Use when replacing traditional VPN architectures with ZTNA, or when brokering secure per-application access for remote and hybrid users via Zscaler.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - trust
@@ -18,10 +20,14 @@ examples:
   - Use implementing zero trust network access with zscaler for this task
   - Help me apply implementing zero trust network access with zscaler to my current project
 name_zh: "Zscaler 零信任网络访问"
+description_ar: "يهيّئ الوصول الشبكي بالثقة الصفرية باستخدام Zscaler Private Access (ZPA) لتوسيط اتصالات واعية بالسياق وقائمة على الهوية بين المستخدمين الموثقين والتطبيقات الداخلية عبر Zscaler Zero Trust Exchange، دون إدخال المستخدمين إلى شبكة الشركة. يُستخدم عند استبدال معماريات VPN التقليدية بـ ZTNA، أو توسيط وصول آمن لكل تطبيق للمستخدمين البعيدين والمختلطين عبر Zscaler."
 description_zh: "用 Zscaler Private Access（ZPA）部署零信任网络访问，通过 App Connector、应用分段和访问策略建立用户到内部应用的按应用连接，并结合身份提供商持续验证，替代传统 VPN。"
 examples_zh:
   - "用 Zscaler ZPA 替换公司的传统 VPN，给内部应用配置按身份访问策略"
   - "在 ZPA 里部署 App Connector 并配置应用分段和 Okta 身份验证"
+examples_ar:
+  - "استخدم الوصول الشبكي بالثقة الصفرية باستخدام Zscaler لهذه المهمة"
+  - "ساعدني في تطبيق الوصول الشبكي بالثقة الصفرية باستخدام Zscaler على مشروعي الحالي"
 ---
 
 # Implementing Zero Trust Network Access with Zscaler

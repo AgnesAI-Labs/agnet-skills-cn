@@ -1,5 +1,6 @@
 ---
 name: "mgsci-tables-figures"
+name_ar: "الجداول والأشكال في Management Science"
 description: >-
   Use when building exhibits for a Management Science (INFORMS) manuscript — propositions and numerical-illustration figures for analytical papers, or result/identification tables and effect plots for empirical papers — keeping notation clean, exhibits self-contained, and the page budget tight for the invited-revision limit. It builds exhibits; it does not run the analysis (mgsci-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use mgsci tables figures for this task
   - Help me apply mgsci tables figures to my current project
 name_zh: "《Management Science》图表制作"
+description_ar: "استخدمه عند بناء المعروضات لمخطوطة Management Science (INFORMS) — أشكال الاقتراحات والتوضيح العددي للأوراق التحليلية، أو جداول النتائج/التحديد ومخططات التأثير للأوراق التجريبية — مع إبقاء الترميز نظيفًا والمعروضات قائمة بذاتها والميزانية الصفحية ضيقة لحد المراجعة المدعوّة. يبني المعروضات؛ ولا يشغّل التحليل (mgsci-data-analysis)."
 description_zh: "为 Management Science 稿件制作展示项：解析论文的命题和数值示例图，或实证论文的结果表、识别表和效应图，保持符号简洁、展示自足，并控制修订页数预算。"
 examples_zh:
   - "帮我精简这篇 Management Science 论文里过于拥挤的回归表和符号"
   - "解析论文的数值图怎么画才符合 Management Science 偏好，帮我出方案"
+examples_ar:
+  - "استخدم الجداول والأشكال في Management Science لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في Management Science على مشروعي الحالي"
 ---
 
 # Tables & Figures (mgsci-tables-figures)

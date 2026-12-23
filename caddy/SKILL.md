@@ -1,5 +1,6 @@
 ---
 name: caddy
+name_ar: "Caddy"
 description: >-
   Caddy is a web server and reverse proxy that obtains and renews HTTPS
   certificates automatically. Covers reverse proxying, load balancing, file
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - caddy
   - web-server
@@ -23,11 +25,15 @@ examples:
   - Use caddy for this task
   - Help me apply caddy to my current project
 name_zh: "Caddy Web 服务器"
+description_ar: "Caddy خادم ويب ووكيل عكسي يحصل على شهادات HTTPS ويجددها تلقائيًا. يغطي الوكالة العكسية وموازنة الحمل وخدمة الملفات وإعادة التوجيه والترويسات وتحديد المعدل والتهيئة عبر admin API. تُستخدم في المهام التي تتضمن خدمة المواقع أو الوكالة للخدمات الخلفية أو إدارة شهادات TLS التلقائية أو استبدال Nginx بتهيئة أبسط."
 description_zh: >-
   Caddy 是自动获取并续期 HTTPS 证书的 Web 服务器和反向代理，涵盖反向代理、负载均衡、静态文件服务、重定向、安全头、限流和 admin API 配置，适合替代 Nginx 的简单部署。
 examples_zh:
   - "用 Caddy 把前端和 API 两个服务反代出去，自动配置 HTTPS"
   - "帮我用 Caddyfile 给本地开发服务器加 HTTPS，并设置安全响应头"
+examples_ar:
+  - "استخدم Caddy لهذه المهمة"
+  - "ساعدني في تطبيق Caddy على مشروعي الحالي"
 ---
 
 # Caddy

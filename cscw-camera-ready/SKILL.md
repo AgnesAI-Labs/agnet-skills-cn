@@ -1,5 +1,6 @@
 ---
 name: "cscw-camera-ready"
+name_ar: "نسخة CSCW النهائية"
 description: >-
   Use when a CSCW paper is accepted and enters PACMHCI production — executing minor-change conditions, deanonymizing text and artifacts, ACM journal e-rights and TAPS steps, issue assignment, and the separate track of presenting at the next CSCW conference.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use cscw camera ready for this task
   - Help me apply cscw camera ready to my current project
 name_zh: "ACM CSCW 最终版准备"
+description_ar: "استخدمه عندما تُقبل ورقة CSCW وتدخل إنتاج PACMHCI — تنفيذ شروط التغييرات الصغرى، وإزالة إخفاء الهوية عن النص والمخرجات، وخطوات حقوق ACM journal e-rights وTAPS، وتعيين العدد، والمسار المنفصل للعرض في مؤتمر CSCW التالي."
 description_zh: "CSCW 录用后两条线并行：PACMHCI 期刊文章的定稿制作（完成 minor-change 条件、去除正文与材料匿名、ACM 期刊版权与 TAPS 流程、安排期号）和下一届 CSCW 会议的展示准备。两条线时间表和负责人不同，技能提醒别把期刊制作与参会事务混为一谈。"
 examples_zh:
   - "CSCW 条件录用给了一份必须修改清单，帮我逐项完成后做 PACMHCI 定稿检查"
   - "CSCW 论文录用后要怎么做去匿名化和 TAPS 提交？"
+examples_ar:
+  - "استخدم نسخة CSCW النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة CSCW النهائية على مشروعي الحالي"
 ---
 
 # CSCW Camera-Ready and Production

@@ -1,5 +1,6 @@
 ---
 name: "ieee-transactions-on-antennas-and-propagation"
+name_ar: "مجلة TAP"
 description: >-
   Use when targeting IEEE Transactions on Antennas and Propagation (TAP) or deciding whether an antennas, applied-electromagnetics, or wave-propagation manuscript fits this venue. Encodes the journal's fit, the theory-plus-simulation-plus-measurement evidence bar, EM-contribution rigor, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -17,10 +19,14 @@ examples:
   - Use ieee transactions on antennas and propagation for this task
   - Help me apply ieee transactions on antennas and propagation to my current project
 name_zh: "《IEEE Transactions on Antennas and Propagation》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Antennas and Propagation (TAP) أو عند تحديد ما إذا كانت مخطوطة في الهوائيات أو الكهرومغناطيسية التطبيقية أو انتشار الموجات تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار النظرية + المحاكاة + القياس، وصرامة مساهمة EM، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "判断天线、应用电磁学或电磁波传播论文是否适合投 IEEE 天线与传播汇刊（TAP），覆盖天线设计与分析、电磁理论、散射、计算电磁、超表面和信道表征，要求理论、仿真与实测的证据链。"
 examples_zh:
   - "我的超表面天线设计论文投 IEEE TAP 合适吗？"
   - "按 TAP 的标准检查这篇天线论文的仿真与实测证据"
+examples_ar:
+  - "استخدم مجلة TAP لهذه المهمة"
+  - "ساعدني في تطبيق مجلة TAP على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Antennas and Propagation (ieee-transactions-on-antennas-and-propagation)

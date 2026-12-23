@@ -1,5 +1,6 @@
 ---
 name: "environmental-pollution"
+name_ar: "Environmental Pollution"
 description: >-
   Use when targeting Environmental Pollution or deciding whether a contamination/pollutant-impact manuscript fits this venue. Encodes the journal's fit, the source-fate-impact evidence bar, measurement-and-controls expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - environmental
   - pollution
@@ -15,10 +17,14 @@ examples:
   - Use environmental pollution for this task
   - Help me apply environmental pollution to my current project
 name_zh: "《Environmental Pollution》期刊匹配"
+description_ar: "استخدمها عند استهداف Environmental Pollution أو تقرير ما إذا كانت مخطوطة تلوث/أثر ملوثات تناسب هذه المنصة. ترمّز ملاءمة المجلة، ومعيار أدلة المصدر-المصير-الأثر، وتوقعات القياس والضوابط، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断污染物影响稿件是否适合 Elsevier 的 Environmental Pollution：覆盖新污染物、微塑料、重金属和持久性有机物的来源、归趋、迁移及生态与健康影响，要求除检测之外的定量影响证据与严格对照，否则易被桌拒。"
 examples_zh:
   - "我这篇只做了水体中污染物检出和浓度调查，Environmental Pollution 会收吗？"
   - "帮我按 Environmental Pollution 的 source-fate-impact 证据要求补充这篇稿件的影响分析"
+examples_ar:
+  - "استخدم Environmental Pollution لهذه المهمة"
+  - "ساعدني في تطبيق Environmental Pollution على مشروعي الحالي"
 ---
 
 # Environmental Pollution (environmental-pollution)

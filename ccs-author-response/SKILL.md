@@ -1,5 +1,6 @@
 ---
 name: "ccs-author-response"
+name_ar: "رد المؤلف CCS"
 description: >-
   Use when drafting an ACM CCS rebuttal during the HotCRP author-response window, covering threat-model defenses, adaptive-attack objections, ethics and disclosure questions, anonymity constraints, adversarial reviewer pushback patterns, and decision-focused replies aimed at the meta-reviewer.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - author
@@ -16,10 +18,14 @@ examples:
   - Use ccs author response for this task
   - Help me apply ccs author response to my current project
 name_zh: "ACM CCS 作者答复"
+description_ar: "تُستخدم عند صياغة رد ACM CCS خلال نافذة رد المؤلف في HotCRP، بما يغطي دفاعات نموذج التهديد، واعتراضات الهجمات التكيفية، وأسئلة الأخلاقيات والإفصاح، وقيود التعمية، وأنماط ضغط المراجعين العدائية، والردود المركزة على القرار الموجّهة إلى المراجع الميتا."
 description_zh: "在 ACM CCS 的 HotCRP 作者答复窗口内撰写审稿回复：回应威胁模型质疑、自适应攻击反驳、伦理与漏洞披露问题及匿名约束，针对对抗性审稿人和领域主席关心的决定性问题给出聚焦的答复。"
 examples_zh:
   - "ACM CCS 的 rebuttal 窗口开了，审稿人说我的攻击没考虑自适应对手，怎么写答复？"
   - "帮我把这轮 CCS 的作者答复按领域主席最关心的决策点重新组织"
+examples_ar:
+  - "استخدم رد المؤلف CCS لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف CCS على مشروعي الحالي"
 ---
 
 # CCS Author Response

@@ -1,5 +1,6 @@
 ---
 name: "implementing-opa-gatekeeper-for-policy-enforcement"
+name_ar: "فرض السياسات عبر OPA Gatekeeper"
 description: >-
   Deploys OPA Gatekeeper via Helm as a Kubernetes admission controller and writes ConstraintTemplates with Rego plus instantiated Constraints to validate, mutate, or deny resource requests at admission time. Use when enforcing custom policy-as-code at admission on Kubernetes v1.24+, blocking non-compliant workloads before scheduling, or expressing a rule that built-in controls cannot. Keywords: Gatekeeper, ConstraintTemplate, Constraint, Rego, admission webhook, audit, mutation. Do not use for the standard pod security profiles that Pod Security Admission already covers - use implementing-pod-security-admission-controller.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - opa
   - gatekeeper
@@ -17,10 +19,14 @@ examples:
   - Use implementing opa gatekeeper for policy enforcement for this task
   - Help me apply implementing opa gatekeeper for policy enforcement to my current project
 name_zh: "OPA Gatekeeper 策略准入"
+description_ar: "ينشر OPA Gatekeeper عبر Helm كوحدة تحكم في القبول لـ Kubernetes ويكتب ConstraintTemplates بلغة Rego مع Constraints مُنشأة للتحقق من طلبات الموارد أو تعديلها أو رفضها وقت القبول. يُستخدم عند فرض سياسات مخصصة كشيفرة عند القبول على Kubernetes v1.24+، أو حظر أحمال العمل غير الممتثلة قبل الجدولة، أو التعبير عن قاعدة لا تستطيع الضوابط المدمجة تغطيتها. كلمات مفتاحية: Gatekeeper، ConstraintTemplate، Constraint، Rego، webhook القبول، تدقيق، تعديل. لا يُستخدم لملفات تعريف أمان Pods القياسية التي يغطيها Pod Security Admission — استخدم implementing-pod-security-admission-controller."
 description_zh: "通过 Helm 将 OPA Gatekeeper 部署为 Kubernetes 准入控制器，用 Rego 编写 ConstraintTemplate 并实例化 Constraint，在准入时校验、变更或拒绝资源请求，拦截不合规工作负载。"
 examples_zh:
   - "用 OPA Gatekeeper 写一个 ConstraintTemplate，禁止容器以 root 或 privileged 运行"
   - "部署 Gatekeeper 并加一条策略，要求所有 Deployment 必须有 resource limits 和标签"
+examples_ar:
+  - "استخدم فرض السياسات عبر OPA Gatekeeper لهذه المهمة"
+  - "ساعدني في تطبيق فرض السياسات عبر OPA Gatekeeper على مشروعي الحالي"
 ---
 
 # Implementing OPA Gatekeeper for Policy Enforcement

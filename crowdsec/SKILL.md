@@ -1,5 +1,6 @@
 ---
 name: crowdsec
+name_ar: "CrowdSec"
 description: >-
   Detects attacks from server logs and blocks malicious IPs with CrowdSec, an
   open-source, crowd-sourced alternative to fail2ban. Use when a user asks to
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - crowdsec
   - firewall
@@ -21,11 +23,15 @@ examples:
   - Use crowdsec for this task
   - Help me apply crowdsec to my current project
 name_zh: "CrowdSec 入侵检测封禁"
+description_ar: "يكتشف الهجمات من سجلات الخادم ويحجب عناوين IP الخبيثة باستخدام CrowdSec، بديل مفتوح المصدر قائم على الحشد لـ fail2ban. استخدمه عندما يطلب مستخدم حجب محاولات القوة الغاشمة، أو حماية SSH أو خادم ويب، أو إعداد جدار حماية بقائمة حجب مجتمعية، أو إضافة WAF، أو تثبيت CrowdSec مع Docker."
 description_zh: >-
   用 CrowdSec 分析服务器日志检测攻击并封禁恶意 IP，是 fail2ban 的开源众包替代方案，支持 SSH 与 Web 防护、社区黑名单防火墙、WAF 和 Docker 部署。
 examples_zh:
   - "帮我在 Ubuntu 服务器上安装 CrowdSec，拦截 SSH 暴力破解并接入社区黑名单"
   - "在 Docker 里部署 CrowdSec 引擎并给 nginx 加上 bouncer 自动封禁恶意 IP"
+examples_ar:
+  - "استخدم CrowdSec لهذه المهمة"
+  - "ساعدني في تطبيق CrowdSec على مشروعي الحالي"
 ---
 
 # CrowdSec

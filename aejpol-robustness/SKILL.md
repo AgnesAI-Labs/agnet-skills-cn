@@ -1,5 +1,6 @@
 ---
 name: "aejpol-robustness"
+name_ar: "المتانة AEJ: Policy"
 description: >-
   Use when an AEJ: Economic Policy manuscript's headline policy estimate needs to be shown stable and credible against specification, sample, inference, and identification threats. Organizes the robustness program by threat-to-the-policy-conclusion; it does not design the primary identification or write exhibits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use aejpol robustness for this task
   - Help me apply aejpol robustness to my current project
 name_zh: "《American Economic Journal: Economic Policy》稳健性检验"
+description_ar: "يُستخدم عندما يحتاج التقدير الرئيسي للسياسة في مخطوطة AEJ: Economic Policy إلى إظهار الاستقرار والمصداقية أمام تهديدات المواصفات والعينة والاستدلال والتعريف. ينظّم برنامج المتانة حسب التهديد لاستنتاج السياسة؛ ولا يصمّم التعريف الأساسي أو يكتب المعروضات."
 description_zh: "围绕《American Economic Journal: Economic Policy》（AEJ: Economic Policy）的核心政策估计，按威胁类型组织稳健性检验：规格、样本、推断与识别威胁，重点证明政策结论（如每就业成本或 MVPF）而非单个系数稳定。"
 examples_zh:
   - "我的政策效应换规格就变号，按 AEJ Policy 的要求该做哪些稳健性检验？"
   - "帮我把聚类方式和多重结果的推断问题补成一套稳健性方案"
+examples_ar:
+  - "استخدم المتانة AEJ: Policy لهذه المهمة"
+  - "ساعدني في تطبيق المتانة AEJ: Policy على مشروعي الحالي"
 ---
 
 # Robustness — Defending the Policy Estimate (aejpol-robustness)

@@ -1,5 +1,6 @@
 ---
 name: "orgstud-contribution-framing"
+name_ar: "تأطير مساهمة OrgStud"
 description: >-
   Use when sharpening the one-sentence theoretical contribution of an Organization Studies (OS) manuscript and the intro/discussion claims that carry it. Frames the contribution; it does not build the theory (see orgstud-theory-development) or run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use orgstud contribution framing for this task
   - Help me apply orgstud contribution framing to my current project
 name_zh: "《Organization Studies》贡献凝练"
+description_ar: "استخدمه عند شحذ المساهمة النظرية في جملة واحدة لمخطوطة Organization Studies (OS) ومزاعم المقدمة/المناقشة التي تحملها. يؤطر المساهمة؛ ولا يبني النظرية (راجع orgstud-theory-development) ولا يشغّل التحليل."
 description_zh: "提炼 Organization Studies 稿件的理论贡献：把它压缩成一句话，并改写承载它的引言和讨论表述。该刊要求贡献是可被其他学者取用的理论动作（新机制、再概念化构念、过程模型、化解张力或边界条件），而非单纯发现；技能帮助把“我们发现 X”升级为理论推进。"
 examples_zh:
   - "我的 Organization Studies 稿子只会罗列发现，帮我把贡献凝练成一句话理论推进"
   - "审稿人说我的贡献太增量，按 Organization Studies 的标准该怎么重新框定？"
+examples_ar:
+  - "استخدم تأطير مساهمة OrgStud لهذه المهمة"
+  - "ساعدني في تطبيق تأطير مساهمة OrgStud على مشروعي الحالي"
 ---
 
 # Contribution Framing (orgstud-contribution-framing)

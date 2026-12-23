@@ -1,5 +1,6 @@
 ---
 name: "chem"
+name_ar: "مجلة Chem"
 description: >-
   Use when targeting Chem (Cell Press) or deciding whether a chemistry manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chem
 examples:
   - Use chem for this task
   - Help me apply chem to my current project
 name_zh: "《Chem》期刊定位"
+description_ar: "تُستخدم عند استهداف Chem (Cell Press) أو تحديد ما إذا كانت مخطوطة كيمياء تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断化学稿件是否适合 Cell Press 旗下的 Chem：解读该刊偏好面向可持续、能源、医药、材料等重大问题的根本性化学发现，以及其定位、叙事框架、证据门槛、行文体例、投稿复核与桌拒判据。"
 examples_zh:
   - "这篇催化材料的基础发现适合投 Chem 还是其他 Cell Press 化学刊？"
   - "按 Chem 的定位帮我调整论文的开头框架和证据呈现"
+examples_ar:
+  - "استخدم مجلة Chem لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Chem على مشروعي الحالي"
 ---
 
 # Chem (chem)

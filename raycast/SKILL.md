@@ -1,5 +1,6 @@
 ---
 name: raycast
+name_ar: "Raycast"
 description: >-
   Raycast is a keyboard-driven launcher for macOS and Windows that you extend
   with React and TypeScript commands. Use this skill to build Raycast extensions
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - launcher
   - productivity
@@ -22,11 +24,15 @@ examples:
   - Use raycast for this task
   - Help me apply raycast to my current project
 name_zh: "Raycast 扩展开发"
+description_ar: "Raycast مشغّل يعمل بلوحة المفاتيح لنظامي macOS وWindows يمكنك توسيعه بأوامر React وTypeScript. استخدم هذه المهارة لبناء إضافات Raycast - عروض القائمة والتفاصيل والنماذج، وأوامر شريط القوائم، والتفضيلات، والتخزين المؤقت - باستخدام @raycast/api و@raycast/utils، واختبرها عبر `npm run dev`، وأرسلها إلى متجر Raycast."
 description_zh: >-
   使用 React 和 TypeScript 开发 Raycast 扩展，覆盖列表、详情和表单视图、菜单栏命令、偏好设置与缓存，并通过 @raycast/api 本地调试和提交到 Raycast Store。
 examples_zh:
   - "帮我写一个 Raycast 扩展，可以在启动器里搜索我的 GitHub 仓库"
   - "做一个 Raycast 菜单栏命令，显示今天的待办数量"
+examples_ar:
+  - "استخدم Raycast لهذه المهمة"
+  - "ساعدني في تطبيق Raycast على مشروعي الحالي"
 ---
 
 # Raycast — Launcher Extension Development

@@ -1,5 +1,6 @@
 ---
 name: bulk-rnaseq
+name_ar: "تحليل Bulk RNA-seq"
 description: >-
   Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for
   gene-level differential expression. Covers nf-core/rnaseq and standalone
@@ -14,6 +15,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - bulk
   - rnaseq
@@ -21,11 +23,15 @@ examples:
   - Use bulk rnaseq for this task
   - Help me apply bulk rnaseq to my current project
 name_zh: "Bulk RNA-seq 计数准备"
+description_ar: "يهيّئ مخرجات bulk RNA-seq (FASTQ أو Salmon أو STAR أو featureCounts) للتعبير التفاضلي على مستوى الجين. يغطي nf-core/rnaseq والقياس الكمي المستقل، والتكرار البيولوجي، وstrandedness، وأصل المرجع، وتجميع العدّ المُتحقق منه، وتسليم PyDESeq2. تُستخدم لتحليل FASTQ إلى counts، وتهيئة nf-core/rnaseq، والقياس الكمي STAR/Salmon، أو بناء مصفوفة counts لـ DESeq2. لبيانات الخلية الواحدة استخدم scanpy؛ وللملاءمة الإحصائية فقط استخدم pydeseq2."
 description_zh: >-
   为 bulk RNA-seq 基因水平差异表达分析准备数据，涵盖 nf-core/rnaseq 流程或独立的 STAR/Salmon 定量、生物学重复、链特异性、参考基因组溯源、计数矩阵组装以及交接给 PyDESeq2。
 examples_zh:
   - "从这批 FASTQ 文件出发，用 nf-core/rnaseq 跑定量并组装成 DESeq2 可用的计数矩阵"
   - "帮我检查 Salmon 定量结果和样本元数据，确认链特异性和重复设置正确"
+examples_ar:
+  - "استخدم تحليل Bulk RNA-seq لهذه المهمة"
+  - "ساعدني في تطبيق تحليل Bulk RNA-seq على مشروعي الحالي"
 ---
 
 # Bulk RNA-seq

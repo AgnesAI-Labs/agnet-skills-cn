@@ -1,5 +1,6 @@
 ---
 name: "jie-workflow"
+name_ar: "سير العمل — JIE"
 description: >-
   Use when deciding which jie-* sub-skill a Journal of International Economics (JIE) manuscript needs next — given where it stands (idea, identification, data, framing, exhibits, polish, replication, review, submission, rebuttal), this router names the next skill in the trade / international macro-finance pipeline. Routes only; it does not produce manuscript content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jie workflow for this task
   - Help me apply jie workflow to my current project
 name_zh: "《Journal of International Economics》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jie-* الفرعية التي تحتاجها مخطوطة Journal of International Economics (JIE) تاليًا — بناءً على موقعها (فكرة، تحديد، بيانات، تأطير، عروض، صقل، تكرار، مراجعة، تقديم، رد) — يسمي هذا الموجّه المهارة التالية في مسار التجارة/الاقتصاد الكلي والتمويل الدولي. يوجّه فقط؛ ولا ينتج محتوى المخطوطة."
 description_zh: "JIE 稿件流程路由：按稿件所处的选题、识别、数据、贡献、图表、润色、复现、审稿、投稿或回复阶段，指出下一项该用的 jie-* 技能，只做导航不产出内容。"
 examples_zh:
   - "我数据已经做好了但还没想清贡献，JIE 下一步该用哪个技能"
   - "帮我排出投 JIE 从选题到回复审稿意见的标准流程顺序"
+examples_ar:
+  - "استخدم سير العمل — JIE لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JIE على مشروعي الحالي"
 ---
 
 # Workflow Router (jie-workflow)

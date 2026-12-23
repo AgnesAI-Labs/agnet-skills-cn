@@ -1,5 +1,6 @@
 ---
 name: "telnyx-numbers-config-java"
+name_ar: "تهيئة الأرقام — Java SDK"
 description: >-
   Configure phone number settings including caller ID, call forwarding, messaging enablement, and connection assignments. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -17,10 +19,14 @@ examples:
   - Use telnyx numbers config java for this task
   - Help me apply telnyx numbers config java to my current project
 name_zh: "Telnyx 号码配置（Java）"
+description_ar: "هيّئ إعدادات أرقام الهاتف بما في ذلك معرّف المتصل، وتحويل المكالمات، وتفعيل المراسلة، وتعيينات الاتصال. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Telnyx Java SDK 示例，修改电话号码设置：主叫号码显示（caller ID）、呼叫转移、消息功能开关以及连接（connection）的绑定与更换，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
   - "用 Java SDK 把这个号码的主叫显示改成公司总机并设置呼叫转移"
   - "用 Java SDK，给号码开启消息功能并重新绑定到新的连接"
+examples_ar:
+  - "استخدم تهيئة الأرقام — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة الأرقام — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

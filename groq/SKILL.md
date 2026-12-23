@@ -1,5 +1,6 @@
 ---
 name: groq
+name_ar: "Groq"
 description: >-
   Expert guidance for Groq, the LLM inference platform that provides the fastest
   token generation speeds available, powered by custom LPU (Language Processing
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - inference
@@ -22,11 +24,15 @@ examples:
   - Use groq for this task
   - Help me apply groq to my current project
 name_zh: "Groq 推理 API"
+description_ar: "إرشاد خبير لـ Groq، منصة استدلال LLM التي توفر أسرع سرعات توليد الرموز المتاحة، مدعومة بعتاد LPU (وحدة معالجة اللغة) المخصص. يساعد المطورين على دمج Groq API في تطبيقات ذكاء اصطناعي فورية حيث تكون الكمون مهمًا — روبوتات المحادثة وإكمال الكود والاستجابات المتدفقة."
 description_zh: >-
   接入 Groq 大语言模型推理平台，利用其 LPU 硬件实现低延迟的流式生成，涵盖聊天补全、JSON 结构化输出、Whisper 语音转录和模型选择。
 examples_zh:
   - "把 Groq API 接进聊天应用，实现低延迟的流式回复。"
   - "用 Groq 的 Whisper 接口转写这段音频，并让模型返回 JSON 结构化结果。"
+examples_ar:
+  - "استخدم Groq لهذه المهمة"
+  - "ساعدني في تطبيق Groq على مشروعي الحالي"
 ---
 
 # Groq — Ultra-Fast LLM Inference

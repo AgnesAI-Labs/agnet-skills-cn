@@ -1,5 +1,6 @@
 ---
 name: "performing-log-analysis-for-forensic-investigation"
+name_ar: "تحليل السجلات للتحقيق الجنائي"
 description: >-
   Collect, parse, and correlate system, application, and security logs to reconstruct events and establish timelines during forensic investigations.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - log
   - analysis
@@ -17,10 +19,14 @@ examples:
   - Use performing log analysis for forensic investigation for this task
   - Help me apply performing log analysis for forensic investigation to my current project
 name_zh: "取证日志分析"
+description_ar: "اجمع سجلات النظام والتطبيقات والأمان وحلّلها واربطها لإعادة بناء الأحداث وإنشاء خطوط زمنية أثناء التحقيقات الجنائية."
 description_zh: "收集、解析并关联系统、应用和安全日志，重建安全事件的时间线与事件链，识别初始访问、横向移动和数据外带，为取证报告提供详细的事件纪年。"
 examples_zh:
   - "把这几台主机的 Windows 事件日志和 syslog 汇总，重建入侵时间线"
   - "关联多源日志，找出攻击者最初的入口点和横向移动路径"
+examples_ar:
+  - "استخدم تحليل السجلات للتحقيق الجنائي لهذه المهمة"
+  - "ساعدني في تطبيق تحليل السجلات للتحقيق الجنائي على مشروعي الحالي"
 ---
 
 # Performing Log Analysis for Forensic Investigation

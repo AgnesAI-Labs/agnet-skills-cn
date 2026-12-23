@@ -1,5 +1,6 @@
 ---
 name: "aejpol-rebuttal"
+name_ar: "ردّ AEJ: Policy"
 description: >-
   Use when an AEJ: Economic Policy decision letter (R&R or reject-and-resubmit) has arrived and a response-letter strategy and revision plan are needed. Structures the response to referees and editor with policy-relevance front and center; it does not run new estimation or redesign identification from scratch.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use aejpol rebuttal for this task
   - Help me apply aejpol rebuttal to my current project
 name_zh: "《American Economic Journal: Economic Policy》审稿回复"
+description_ar: "يُستخدم عند وصول خطاب قرار AEJ: Economic Policy (R&R أو رفض وإعادة تقديم) والحاجة إلى استراتيجية خطاب رد وخطة مراجعة. يهيكل الرد على المحكمين والمحرر مع إبراز الصلة بالسياسة؛ ولا ينفّذ تقديرًا جديدًا أو يعيد تصميم التعريف من الصفر."
 description_zh: "收到《American Economic Journal: Economic Policy》（AEJ: Economic Policy）的 R&R 或拒后重投决定后，制定回复策略与修改计划：以编辑关注点排序、逐条回应审稿人，并把因果可信度、福利解读与稳健性放在答复核心位置。"
 examples_zh:
   - "AEJ Policy 给了 R&R，帮我把两位审稿人的意见整理成修改计划和回复信"
   - "编辑和审稿人关注点不一致，回复信该怎么排优先级？"
+examples_ar:
+  - "استخدم ردّ AEJ: Policy لهذه المهمة"
+  - "ساعدني في تطبيق ردّ AEJ: Policy على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (aejpol-rebuttal)

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-access-python"
+name_ar: "الوصول إلى الحساب — Python SDK"
 description: >-
   Configure account addresses, authentication providers, IP access controls, billing groups, and integration secrets. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account access python for this task
   - Help me apply telnyx account access python to my current project
 name_zh: "Telnyx 账户访问配置（Python）"
+description_ar: "هيّئ عناوين الحساب، ومزوّدي المصادقة، وضوابط وصول IP، ومجموعات الفوترة، وأسرار التكامل. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Telnyx Python SDK 管理账户级访问配置：地址、认证提供商、IP 访问控制规则、账单分组和集成密钥。"
 examples_zh:
   - "用 Python SDK 为 Telnyx 账户添加新地址并创建集成密钥"
   - "用 Python 检查账户的 IP 访问限制设置"
+examples_ar:
+  - "استخدم الوصول إلى الحساب — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق الوصول إلى الحساب — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

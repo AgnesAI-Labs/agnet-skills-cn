@@ -1,5 +1,6 @@
 ---
 name: opentrons-integration
+name_ar: "تكامل Opentrons"
 description: >-
   Authors, reviews, migrates, simulates, and troubleshoots official Opentrons
   Python Protocol API v2 protocols for Flex and OT-2 robots. Use for
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - opentrons
   - integration
@@ -19,11 +21,15 @@ examples:
   - Use opentrons integration for this task
   - Help me apply opentrons integration to my current project
 name_zh: "Opentrons 移液协议"
+description_ar: "يؤلّف ويراجع ويرحّل ويحاكي ويستكشف مشكلات بروتوكولات Opentrons Python Protocol API v2 الرسمية لروبوتات Flex وOT-2. استخدمه لمناولة السوائل الخاصة بالروبوت، وإعداد المنصة والمستلزمات المخبرية، والماصات، والوحدات، ومعاملات التشغيل، وفئات السوائل، وتحليل Opentrons App. استخدم pylabrobot بدلاً منه عندما يجب أن يدعم تدفق عمل واحد عدة بائعي روبوتات."
 description_zh: >-
   为 Opentrons Flex 和 OT-2 机器人编写、审查、迁移、模拟和排查 Python Protocol API v2 协议，涵盖甲板与耗材配置、移液器、模块控制、运行参数及液体处理。
 examples_zh:
   - "帮我给 Flex 写一个 Python 协议，配置 96 孔板做梯度稀释"
   - "模拟运行这个 OT-2 协议，检查移液器吸头和甲板布局"
+examples_ar:
+  - "استخدم تكامل Opentrons لهذه المهمة"
+  - "ساعدني في تطبيق تكامل Opentrons على مشروعي الحالي"
 ---
 
 # Opentrons Integration

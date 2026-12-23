@@ -1,5 +1,6 @@
 ---
 name: postmortem-writing
+name_ar: "كتابة تقارير ما بعد الحادث"
 description: >-
   Write effective blameless postmortems with root cause analysis, timelines, and
   action items. Use when conducting incident reviews, writing postmortem
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - postmortem
   - writing
@@ -17,11 +19,15 @@ examples:
   - Use postmortem writing for this task
   - Help me apply postmortem writing to my current project
 name_zh: "无指责故障复盘文档"
+description_ar: "اكتب تقارير ما بعد حادث فعّالة بلا لوم مع تحليل السبب الجذري والخطوط الزمنية وبنود العمل. استخدمها عند إجراء مراجعات الحوادث، أو كتابة تقارير ما بعد الحادث، أو تحسين عمليات الاستجابة للحوادث."
 description_zh: >-
   指导撰写有效的无指责事后复盘文档，包含根因分析、事件时间线、影响评估和可执行的行动项，适用于事故复盘会议和改进应急响应流程。
 examples_zh:
   - "帮我写一份线上故障复盘文档，包括时间线和 5 Whys 根因分析"
   - "主持这次事故复盘会，帮我整理出可落地的改进项"
+examples_ar:
+  - "استخدم كتابة تقارير ما بعد الحادث لهذه المهمة"
+  - "ساعدني في تطبيق كتابة تقارير ما بعد الحادث على مشروعي الحالي"
 ---
 
 # Postmortem Writing

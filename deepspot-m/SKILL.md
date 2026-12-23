@@ -1,5 +1,6 @@
 ---
 name: deepspot-m
+name_ar: "DeepSpot-M للنسخ المكاني"
 description: >-
   Generates transcriptome-wide virtual spatial transcriptomics from H&E
   histology with DeepSpot-M. Used for predicted log1p-CPM expression from
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - deepspot
 examples:
   - Use deepspot m for this task
   - Help me apply deepspot m to my current project
 name_zh: "DeepSpot-M 空间转录组预测"
+description_ar: "يولّد نسخًا مكانية افتراضية على مستوى النسخ اللاحق بالكامل من صور H&E النسيجية باستخدام DeepSpot-M. يُستخدم للتنبؤ بتعبير log1p-CPM من مربعات 224x224 بدقة نحو 20x، والاستعلام عن لوحة الجينات المشفّرة للبروتين المنشورة حسب الرمز، والتنبؤ بالشريحة كاملة بعد تقسيم التبليط الواعي بالدقة باستخدام histolab."
 description_zh: >-
   利用 DeepSpot-M 从 H&E 组织切片图像生成全转录组虚拟空间表达谱，支持按基因符号查询约 1.9 万个蛋白编码基因，并可用 histolab 做分辨率感知切块后进行全切片预测。
 examples_zh:
   - "用 DeepSpot-M 预测这张 H&E 切片的 log1p-CPM 空间基因表达。"
   - "帮我把整张组织切片切块后跑一遍 DeepSpot-M 全切片预测。"
+examples_ar:
+  - "استخدم DeepSpot-M للنسخ المكاني لهذه المهمة"
+  - "ساعدني في تطبيق DeepSpot-M للنسخ المكاني على مشروعي الحالي"
 ---
 
 # DeepSpot-M

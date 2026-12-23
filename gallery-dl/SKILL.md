@@ -1,5 +1,6 @@
 ---
 name: gallery-dl
+name_ar: "gallery-dl لتنزيل الصور"
 description: >-
   Download images and media galleries from websites with gallery-dl. Use when a
   user asks to download images from Instagram, Twitter/X, Reddit, Pixiv,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - gallery-dl
   - images
@@ -23,11 +25,15 @@ examples:
   - Use gallery dl for this task
   - Help me apply gallery dl to my current project
 name_zh: "gallery-dl 图库下载"
+description_ar: "تنزيل الصور ومعارض الوسائط من المواقع باستخدام gallery-dl. يُستخدم عندما يطلب المستخدم تنزيل صور من Instagram أو Twitter/X أو Reddit أو Pixiv أو DeviantArt أو Danbooru أو Tumblr أو Flickr أو ArtStation أو مواقع استضافة صور أخرى، أو تنزيل معارض الصور دفعة واحدة، أو أرشفة أعمال الفنانين، أو كشط الصور مع البيانات الوصفية، أو التنزيل من لوحات الصور، أو حفظ ملفات المستخدمين أو المجموعات الموسومة كاملة، أو بناء خطوط أنابيب لمجموعات بيانات الصور."
 description_zh: >-
   从 Instagram、Twitter/X、Reddit、Pixiv 等上百个站点批量下载图片与图库，支持登录认证、元数据提取、模板命名、过滤和归档去重。
 examples_zh:
   - "用 gallery-dl 把这位画师在 Pixiv 和 Twitter 上的作品全部下载并按作者归档"
   - "批量抓取 Reddit 某个版块的图片，带上元数据保存到本地"
+examples_ar:
+  - "استخدم gallery-dl لتنزيل الصور لهذه المهمة"
+  - "ساعدني في تطبيق gallery-dl لتنزيل الصور على مشروعي الحالي"
 ---
 
 # gallery-dl

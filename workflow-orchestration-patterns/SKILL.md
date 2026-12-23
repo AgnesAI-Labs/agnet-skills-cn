@@ -1,5 +1,6 @@
 ---
 name: workflow-orchestration-patterns
+name_ar: "أنماط تنسيق سير العمل"
 description: >-
   Design durable workflows with Temporal for distributed systems. Covers
   workflow vs activity separation, saga patterns, state management, and
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - workflow
   - orchestration
@@ -19,11 +21,15 @@ examples:
   - Use workflow orchestration patterns for this task
   - Help me apply workflow orchestration patterns to my current project
 name_zh: "Temporal 工作流编排模式"
+description_ar: "يصمم سير عمل متينًا باستخدام Temporal للأنظمة الموزعة. يغطي الفصل بين سير العمل والنشاط، وأنماط Saga، وإدارة الحالة، وقيود الحتمية. يُستخدم عند بناء عمليات طويلة الأمد، أو معاملات موزعة، أو تنسيق خدمات مصغّرة."
 description_zh: >-
   用 Temporal 为分布式系统设计持久化工作流，讲解工作流与活动分离、Saga 模式、状态管理和确定性约束，适用于长时运行流程与分布式事务。
 examples_zh:
   - "用 Temporal 设计一个带补偿操作的订单 Saga 工作流"
   - "检查我这个 Temporal 工作流里的非确定性代码问题"
+examples_ar:
+  - "استخدم أنماط تنسيق سير العمل لهذه المهمة"
+  - "ساعدني في تطبيق أنماط تنسيق سير العمل على مشروعي الحالي"
 ---
 
 # Workflow Orchestration Patterns

@@ -1,5 +1,6 @@
 ---
 name: earendil-pi
+name_ar: "Earendil Pi"
 description: >-
   Pi is a minimal, open-source terminal coding agent from Earendil Works that
   works with many model providers and is customised through extensions, skills
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - pi
   - coding-agent
@@ -23,11 +25,15 @@ examples:
   - Use earendil pi for this task
   - Help me apply earendil pi to my current project
 name_zh: "Pi 终端编程智能体"
+description_ar: "Pi وكيل برمجة طرفي بسيط مفتوح المصدر من Earendil Works يعمل مع مزوّدي نماذج عديدين ويُخصّص عبر الإضافات والمهارات وقوالب المطالبات. استخدمها عندما يطلب المستخدم تثبيت Pi، أو تشغيل pi في مستودع، أو تسجيل الدخول إلى مزوّد، أو برمجة Pi بـ --print أو --mode json، أو توجيهه إلى نموذج Ollama محلي، أو إضافة خوادم MCP، أو عزل وكيل ليس لديه مطالبات أذونات مدمجة."
 description_zh: >-
   Pi 是 Earendil Works 开源的极简终端编程智能体，支持多家模型提供商和扩展机制，可用脚本模式、本地 Ollama 模型和 MCP 服务器。
 examples_zh:
   - "帮我安装 Pi 并接入本地 Ollama 模型，作为私有编程助手"
   - "在 CI 里用 pi --print 每晚自动审查分支改动"
+examples_ar:
+  - "استخدم Earendil Pi لهذه المهمة"
+  - "ساعدني في تطبيق Earendil Pi على مشروعي الحالي"
 ---
 
 # Pi — a minimal terminal coding agent with any model provider

@@ -1,5 +1,6 @@
 ---
 name: "journal-of-urban-economics"
+name_ar: "مجلة اقتصاديات الحضر (JUE)"
 description: >-
   Use when targeting Journal of Urban Economics (JUE) or deciding whether an urban-, regional-, or spatial-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - urban
@@ -16,10 +18,14 @@ examples:
   - Use journal of urban economics for this task
   - Help me apply journal of urban economics to my current project
 name_zh: "《Journal of Urban Economics》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة اقتصاديات الحضر (JUE) أو عند تقييم مدى ملاءمة مخطوطة في اقتصاديات الحضر أو الأقاليم أو المكان لهذه الجهة. توضح مدى ملاءمة المجلة، وصياغة المساهمة، ومعيار المنهج والأدلة، وأسلوب المجلة الداخلي، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估城市、区域与空间经济学稿件是否适合 Journal of Urban Economics，聚焦集聚、住房、地方劳动力市场、交通与地方政策，要求以可信识别或空间均衡模型回答空间经济问题，并给出框定和投稿前检查。"
 examples_zh:
   - "这篇住房限购与人口流动的稿子适合投 Journal of Urban Economics 吗？"
   - "投 JUE 前检查空间机制和识别设计"
+examples_ar:
+  - "استخدم مجلة اقتصاديات الحضر (JUE) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة اقتصاديات الحضر (JUE) على مشروعي الحالي"
 ---
 
 # Journal of Urban Economics (journal-of-urban-economics)

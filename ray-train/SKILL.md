@@ -1,5 +1,6 @@
 ---
 name: ray-train
+name_ar: "Ray Train"
 description: >-
   Distributed training orchestration across clusters. Scales
   PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes. Built-in
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ray train
   - distributed training
@@ -23,11 +25,15 @@ examples:
   - Use ray train for this task
   - Help me apply ray train to my current project
 name_zh: "Ray Train 分布式训练"
+description_ar: "تنسيق التدريب الموزع عبر العناقيد. يوسع PyTorch/TensorFlow/HuggingFace من حاسوب محمول إلى آلاف العقد. ضبط معاملات فائقة مدمج مع Ray Tune، وتحمل الأعطال، والتوسع المرن. استخدمه عند تدريب نماذج ضخمة عبر أجهزة متعددة أو تشغيل مسح شامل للمعاملات الفائقة الموزع."
 description_zh: >-
   跨集群分布式训练编排，支持将 PyTorch、TensorFlow、HuggingFace 从单机扩展到数千节点，内置 Ray Tune 超参搜索、容错与弹性扩缩容。
 examples_zh:
   - "把这段单卡 PyTorch 训练代码改成 Ray Train 多节点分布式训练"
   - "在 Ray 集群上跑一轮超参数搜索，要带断点续训和故障恢复"
+examples_ar:
+  - "استخدم Ray Train لهذه المهمة"
+  - "ساعدني في تطبيق Ray Train على مشروعي الحالي"
 ---
 
 # Ray Train - Distributed Training Orchestration

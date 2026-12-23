@@ -1,5 +1,6 @@
 ---
 name: "iccv-author-response"
+name_ar: "رد المؤلف على ICCV"
 description: >-
   Use when ICCV reviews arrive and the one-page rebuttal must be drafted inside the one-week May window, covering the official template's constraints, evidence selection when no attachments or links are allowed, addressing reviewers who are themselves deadline-crushed authors, and writing for the meta-review that follows.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - author
@@ -16,10 +18,14 @@ examples:
   - Use iccv author response for this task
   - Help me apply iccv author response to my current project
 name_zh: "ICCV 审稿回复"
+description_ar: "استخدمه عند وصول مراجعات ICCV والحاجة إلى صياغة رد صفحة واحدة داخل نافذة مايو الأسبوعية، ويغطي قيود القالب الرسمي، واختيار الأدلة عندما لا تُسمح بمرفقات أو روابط، ومخاطبة مراجعين هم أنفسهم مؤلفون مضغوطون بالمواعيد، والكتابة للمراجعة الفوقية التي تلي."
 description_zh: "针对 ICCV 审稿公布后仅一周、限一页的 author response 窗口：遵守官方模板，在没有附件和外部链接的限制下挑选最有说服力的证据，逐一回应同样赶截止日期的审稿人，并为随后的元评审写清立场。"
 examples_zh:
   - "ICCV 只给一周写一页 rebuttal，三位审稿人各提了三四个问题该怎么取舍"
   - "帮我起草 ICCV 的一页回复信，不能放附件和链接，只能引用正文里的数字"
+examples_ar:
+  - "استخدم رد المؤلف على ICCV لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف على ICCV على مشروعي الحالي"
 ---
 
 # ICCV Author Response

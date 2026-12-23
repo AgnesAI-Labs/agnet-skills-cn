@@ -1,5 +1,6 @@
 ---
 name: "jpe-writing-style"
+name_ar: "أسلوب الكتابة في JPE"
 description: >-
   Use when polishing the prose of a Journal of Political Economy (JPE) manuscript into its spare, analytical, economics-first register. Tightens voice, structure, and citation/format house style; it does not fix the economic argument itself (see jpe-theory-model / jpe-identification).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jpe writing style for this task
   - Help me apply jpe writing style to my current project
 name_zh: "《Journal of Political Economy》写作规范"
+description_ar: "استخدم هذه المهارة عند تنقيح نثر مخطوطة في Journal of Political Economy (JPE) إلى تسجيله المقتضب والتحليلي الذي يقدّم الاقتصاد أولاً. تشدد الصوت والبنية وأسلوب الاستشهاد/التنسيق الداخلي؛ ولا تصلح الحجة الاقتصادية نفسها (راجع jpe-theory-model / jpe-identification)."
 description_zh: "把 JPE 稿件打磨成简洁、精确、以经济学论证为先的行文风格：收紧论点、减少含糊限定，并统一引用格式、符号与芝加哥大学出版社的体例。适合识别与模型敲定后的最后润色，不负责修补经济论证本身。"
 examples_zh:
   - "这段引言太啰嗦又全是限定语，帮我改成 JPE 那种干净利落的写法"
   - "检查一下我 JPE 稿子的引用和符号是否符合体例"
+examples_ar:
+  - "استخدم أسلوب الكتابة في JPE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في JPE على مشروعي الحالي"
 ---
 
 # Writing Style & House Conventions (jpe-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: "cie-fit-positioning"
+name_ar: "ملاءمة وتموضع CIE"
 description: >-
   Use to judge whether a manuscript fits 《中国工业经济》 (China Industrial Economics) before drafting, and to re-route if it is theory-heavy (→经济研究 / 经济学季刊), management/case/survey (→管理世界), finance-mechanism (→金融研究), or trade/open-macro (→世界经济). The journal wants empirical engineering, not pure theory or practice notes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - fit
@@ -16,10 +18,14 @@ examples:
   - Use cie fit positioning for this task
   - Help me apply cie fit positioning to my current project
 name_zh: "《中国工业经济》匹配度与改投"
+description_ar: "تُستخدم للحكم على ما إذا كانت مخطوطة تناسب 《中国工业经济》(China Industrial Economics) قبل الصياغة، وإعادة توجيهها إذا كانت نظرية ثقيلة (→经济研究 / 经济学季刊)، أو إدارية/حالة/مسحًا (→管理世界)، أو آلية مالية (→金融研究)، أو تجارة/اقتصاد مفتوح كلي (→世界经济). تريد المجلة هندسة تجريبية، لا نظرية خالصة أو ملاحظات ممارسة."
 description_zh: "在动笔前判断稿件是否适合《中国工业经济》，并指出理论过重（改投《经济研究》《Quarterly Journal of Economics》）、管理案例或问卷（《管理世界》）、金融机制（《金融研究》）或开放宏观贸易（《世界经济》）的改投方向；该刊要的是实证工程化而非纯理论。"
 examples_zh:
   - "我这篇理论模型很重的稿子该投《中国工业经济》还是改投《经济研究》？"
   - "稿子写成了管理案例，按该刊定位该改投《管理世界》吗？"
+examples_ar:
+  - "استخدم ملاءمة وتموضع CIE لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة وتموضع CIE على مشروعي الحالي"
 ---
 
 # 匹配度判断与改投（cie-fit-positioning）

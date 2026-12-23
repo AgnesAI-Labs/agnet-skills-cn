@@ -1,5 +1,6 @@
 ---
 name: "ylj-topic-selection"
+name_ar: "اختيار موضوع YLJ"
 description: >-
   Use when deciding whether a legal-scholarship idea is a fit for The Yale Law Journal (YLJ) and which track it belongs in. It tests generalist significance, timeliness, and novelty potential; it does not draft the thesis or run the formal preemption search.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ylj topic selection for this task
   - Help me apply ylj topic selection to my current project
 name_zh: "《The Yale Law Journal》选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كانت فكرة بحث قانوني تناسب The Yale Law Journal (YLJ) وفي أي مسار تنتمي. يختبر الأهمية العامة والتوقيت وإمكانات الأصالة؛ ولا يصوغ الأطروحة ولا يشغّل بحث السبق الرسمي."
 description_zh: "判断一个法律学术选题是否适合《The Yale Law Journal》这一美国法学通识旗舰刊，检验其通识重要性、时效性与新颖潜力，并确定该投 Article、Essay、Feature 还是学生 Note/Comment 栏目。"
 examples_zh:
   - "帮我判断这个法律议题够不够耶鲁法律杂志的通识分量，还是更适合专业刊物"
   - "我这篇短文适合投 Article、Essay 还是 YLJ Forum，帮我对照选题标准"
+examples_ar:
+  - "استخدم اختيار موضوع YLJ لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع YLJ على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (ylj-topic-selection)

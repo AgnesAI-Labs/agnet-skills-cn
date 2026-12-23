@@ -1,5 +1,6 @@
 ---
 name: "jom-theory-development"
+name_ar: "بناء النظرية في JOM"
 description: >-
   Use when building the theoretical argument and hypotheses for a Journal of Operations Management (JOM) empirical study — deriving operations/behavioral mechanisms a priori, borrowing and adapting reference theory to an OM phenomenon, and specifying mediation/moderation so they are testable against observed operations data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jom theory development for this task
   - Help me apply jom theory development to my current project
 name_zh: "《Journal of Operations Management》理论构建"
+description_ar: "استخدم هذه المهارة عند بناء الحجة النظرية والفرضيات لدراسة تجريبية في مجلة أبحاث العمليات (Journal of Operations Management، JOM) — اشتقاق الآليات التشغيلية/السلوكية مسبقاً، واستعارة النظرية المرجعية وتكييفها لظاهرة OM، وتحديد الوساطة/التعديل بحيث تكون قابلة للاختبار على بيانات العمليات المرصودة."
 description_zh: "为《Journal of Operations Management》（JOM）实证研究搭建理论论证与假设：先验地从运营或行为机制推导，把交易成本、资源基础观、制度理论等参照理论改编到运营现象上，并把中介和调节写成可用运营数据检验的形式。"
 examples_zh:
   - "我的 JOM 假设只说了是什么没说为什么，帮我补上运营机制和理论推导"
   - "帮我把制度理论适配到我的运营管理研究，写清中介和调节假设"
+examples_ar:
+  - "استخدم بناء النظرية في JOM لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية في JOM على مشروعي الحالي"
 ---
 
 # Theory Development for Empirical OM (jom-theory-development)

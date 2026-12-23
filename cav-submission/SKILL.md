@@ -1,5 +1,6 @@
 ---
 name: "cav-submission"
+name_ar: "إرسال CAV"
 description: >-
   Use when auditing a CAV (Computer Aided Verification) submission for portal readiness, covering the three CAV 2027 submission categories (Regular / Tool / Application-Industrial-Case Study), the LNCS page limits, the per-category anonymity rule, the mandatory tool-paper artifact and the artifact-intent declaration, the five-submissions-per-author cap, and desk-reject triage before the AoE paper deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use cav submission for this task
   - Help me apply cav submission to my current project
 name_zh: "CAV 投稿检查"
+description_ar: "تُستخدم عند تدقيق إرسال CAV (Computer Aided Verification) من حيث جاهزية البوابة، بما يغطي فئات إرسال CAV 2027 الثلاث (Regular / Tool / Application-Industrial-Case Study)، وحدود صفحات LNCS، وقاعدة التعمية لكل فئة، ومخرجات أوراق الأدوات الإلزامية وإقرار نية المخرجات، وسقف خمس إرسالات لكل مؤلف، وفرز الرفض المكتبي قبل موعد AoE للورقة."
 description_zh: "在投稿前按 CAV 门户要求审查稿件，包括 Regular、Tool、Application-Industrial-Case Study 三类提交、LNCS 页数限制、分类匿名规则、Tool Paper 强制 artifact 与意向声明、每位作者最多五投及截止前的桌拒预判。"
 examples_zh:
   - "帮我检查 CAV 投稿的类别、LNCS 页数和匿名规则是否符合要求"
   - "CAV Tool Paper 的 artifact 意向声明和页数限制怎么填？"
+examples_ar:
+  - "استخدم إرسال CAV لهذه المهمة"
+  - "ساعدني في تطبيق إرسال CAV على مشروعي الحالي"
 ---
 
 # CAV Submission

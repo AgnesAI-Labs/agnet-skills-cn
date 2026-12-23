@@ -1,5 +1,6 @@
 ---
 name: "jimf-submission"
+name_ar: "التقديم — JIMF"
 description: >-
   Use when running the final pre-submission preflight for a Journal of International Money and Finance (JIMF) manuscript via Elsevier Editorial Manager — file set, abstract/Highlights/JEL, declarations (competing interest, CRediT), data statement, and house style. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jimf submission for this task
   - Help me apply jimf submission to my current project
 name_zh: "《Journal of International Money and Finance》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of International Money and Finance (JIMF) عبر Elsevier Editorial Manager — مجموعة الملفات، والملخص/Highlights/JEL، والإقرارات (تضارب المصالح، CRediT)، وبيان البيانات، وأسلوب المجلة. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Elsevier Editorial Manager 做 JIMF 投稿前最终核查：文件集、摘要、Highlights、JEL 代码、利益冲突与 CRediT 声明、数据可用性声明和体例。"
 examples_zh:
   - "明天要在 Editorial Manager 提交 JIMF 了，帮我核对 Highlights、JEL 和数据声明"
   - "帮我检查 JIMF 投稿文件包是否齐全，CRediT 和利益冲突声明有没有漏"
+examples_ar:
+  - "استخدم التقديم — JIMF لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JIMF على مشروعي الحالي"
 ---
 
 # Submission Preflight (jimf-submission)

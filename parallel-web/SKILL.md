@@ -1,5 +1,6 @@
 ---
 name: parallel-web
+name_ar: "Parallel Web"
 description: >-
   Uses Parallel CLI for web search, URL extraction, deep research, structured
   data enrichment, entity discovery, and recurring web monitoring. Best for
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - parallel
   - web
@@ -18,11 +20,15 @@ examples:
   - Use parallel web for this task
   - Help me apply parallel web to my current project
 name_zh: "Parallel 网络研究"
+description_ar: "يستخدم Parallel CLI للبحث على الويب واستخراج الروابط والبحث العميق وإثراء البيانات المهيكلة واكتشاف الكيانات والمراقبة المتكررة للويب. الأنسب للطلبات التي تحتاج صراحةً إلى أدلة ويب حالية، أو اكتشاف مصادر أكاديمية، أو عمليات بحث متكررة عن كيانات، أو تقارير شاملة، أو تتبع مستمر للتغييرات."
 description_zh: >-
   使用 Parallel CLI 做网络搜索、URL 内容提取、深度研究、结构化数据补全、实体发现和周期性网页监控，适合需要实时网络证据或持续追踪变化的查询。
 examples_zh:
   - "用 Parallel 深度研究一下这个行业最近的监管变化，给出带引用的报告"
   - "帮我提取这个公开 URL 和其中 PDF 的内容，补全我表格里的公司信息"
+examples_ar:
+  - "استخدم Parallel Web لهذه المهمة"
+  - "ساعدني في تطبيق Parallel Web على مشروعي الحالي"
 ---
 
 # Parallel Web Toolkit

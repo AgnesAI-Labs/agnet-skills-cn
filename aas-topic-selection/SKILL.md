@@ -1,5 +1,6 @@
 ---
 name: "aas-topic-selection"
+name_ar: "اختيار الموضوع AAS"
 description: >-
   当你在为《自动化学报》(Acta Automatica Sinica, AAS) 确定选题、判断稿件是否契合本刊控制与自动化学科定位、以及在综述/论文/短文三类栏目间定位时调用。帮助辨析本刊与兄弟中文刊(计算机学报/软件学报/电子学报/计算机研究与发展/计算机科学)的学科分工，评估创新性与贡献可数性，避免"主题超范围""无新意""重复前人"等初审退稿理由，并把选题打磨到匹配 Acta Automatica Sinica 的控制/模式识别/机器人/智能系统侧重与中英文双语综述长文传统。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aas
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use aas topic selection for this task
   - Help me apply aas topic selection to my current project
 name_zh: "《自动化学报》选题定位"
+description_ar: "يُستخدم عند اختيار موضوع لمجلة Acta Automatica Sinica (AAS)، وتقرير ما إذا كانت المخطوطة تناسب توجه المجلة في التحكم والأتمتة، وتحديد موقعها بين الأقسام الثلاثة: مراجعة/ورقة/موجز. يساعد على تمييز تقسيم التخصصات بين المجلة والمجلات الصينية الشقيقة (Chinese Journal of Computers/Journal of Software/Acta Electronica Sinica/Journal of Computer Research and Development/Computer Science)، وتقييم الأصالة وقابلية عدّ الإسهام، وتجنب أسباب الرفض الأولي مثل «الموضوع خارج النطاق» و«عدم وجود جديد» و«تكرار عمل سابق»، وصقل الموضوع ليتوافق مع توجه Acta Automatica Sinica نحو التحكم/التعرّف على الأنماط/الروبوتات/الأنظمة الذكية وتقليد المراجعات الطويلة الثنائية اللغة."
 description_zh: "判断选题是否契合《自动化学报》控制理论与控制工程、模式识别与智能系统、机器人等定位，并在综述/论文/短文三类栏目间定位；辨析与《计算机学报》《软件学报》等兄弟中文刊的分工，评估创新性，避免“主题超范围”“无新意”等初审退稿。"
 examples_zh:
   - "我这个选题投《自动化学报》对口吗，还是更适合《软件学报》？"
   - "帮我判断这篇稿件该投自动化学报的综述栏目还是论文栏目"
+examples_ar:
+  - "استخدم اختيار الموضوع AAS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع AAS على مشروعي الحالي"
 ---
 
 # 《自动化学报》选题与栏目定位

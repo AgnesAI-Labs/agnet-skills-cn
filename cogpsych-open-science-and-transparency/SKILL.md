@@ -1,5 +1,6 @@
 ---
 name: "cogpsych-open-science-and-transparency"
+name_ar: "العلم المفتوح والشفافية"
 description: >-
   Use when meeting Cognitive Psychology (Elsevier) open-science expectations — sharing data, model code, analysis scripts, and materials so the modeling is reproducible, depositing in repositories with persistent identifiers, completing the Elsevier research-data and competing-interest declarations, and preregistering where applicable. Prepares compliance; it does not waive requirements. Verify current wording on the official guide for authors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - open
@@ -17,10 +19,14 @@ examples:
   - Use cogpsych open science and transparency for this task
   - Help me apply cogpsych open science and transparency to my current project
 name_zh: "《Cognitive Psychology》开放科学"
+description_ar: "استخدمه عند تلبية توقعات العلم المفتوح في Cognitive Psychology (Elsevier) — مشاركة البيانات وكود النماذج وسكربتات التحليل والمواد لتكون النمذجة قابلة للتكرار، والإيداع في مستودعات بمعرفات دائمة، واستكمال إقرارات بيانات البحث وتضارب المصالح الخاصة بـ Elsevier، والتسجيل المسبق حيث ينطبق. يجهز الامتثال؛ ولا يعفي من المتطلبات. تحقق من الصياغة الحالية في دليل المؤلفين الرسمي."
 description_zh: "帮 Cognitive Psychology 作者满足开放科学要求：共享数据、模型代码和分析脚本以便重新生成全部拟合结果，存放到带持久标识的仓库，填写 Elsevier 研究数据声明和利益冲突声明，并在适用时预注册。"
 examples_zh:
   - "帮我整理 Cognitive Psychology 投稿需要的数据、模型代码和预注册材料"
   - "帮我写 Elsevier 的研究数据声明并规划模型代码的公开仓库和持久标识"
+examples_ar:
+  - "استخدم العلم المفتوح والشفافية لهذه المهمة"
+  - "ساعدني في تطبيق العلم المفتوح والشفافية على مشروعي الحالي"
 ---
 
 # Open Science & Transparency (cogpsych-open-science-and-transparency)

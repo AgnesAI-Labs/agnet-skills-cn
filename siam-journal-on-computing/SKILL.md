@@ -1,5 +1,6 @@
 ---
 name: "siam-journal-on-computing"
+name_ar: "مجلة SIAM للحوسبة (SICOMP)"
 description: >-
   Use when targeting SIAM Journal on Computing (SICOMP) or deciding whether a theoretical-computer-science manuscript fits this foundational algorithms-and-complexity venue. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - siam
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use siam journal on computing for this task
   - Help me apply siam journal on computing to my current project
 name_zh: "《SIAM Journal on Computing》选题定位"
+description_ar: "يُستخدم عند استهداف مجلة SIAM للحوسبة (SICOMP) أو عند تقرير ما إذا كانت مخطوطة علوم حاسوب نظرية تناسب هذا المنفذ التأسيسي للخوارزميات والتعقيد. يشفّر ملاءمة المجلة والتأطير ومعيار البرهان والصرامة والأسلوب الداخلي وإعادة الفحص الرسمي للإرسال واستدلالات الرفض المكتبي."
 description_zh: "面向理论计算机科学权威期刊 SIAM Journal on Computing（SICOMP），评估算法、复杂性、数据结构、密码学等稿件的理论贡献与证明严谨性，并给出体例核查和拒稿风险要点。"
 examples_zh:
   - "这篇关于流算法复杂度的论文投 SIAM Journal on Computing 需要补哪些证明？"
   - "对照 SIAM Journal on Computing 的体例检查我的理论计算机论文定位和引用"
+examples_ar:
+  - "استخدم مجلة SIAM للحوسبة (SICOMP) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة SIAM للحوسبة (SICOMP) على مشروعي الحالي"
 ---
 
 # SIAM Journal on Computing (siam-journal-on-computing)

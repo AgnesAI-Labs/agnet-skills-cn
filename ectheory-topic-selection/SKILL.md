@@ -1,5 +1,6 @@
 ---
 name: "ectheory-topic-selection"
+name_ar: "اختيار موضوع Econometric Theory"
 description: >-
   Use when deciding whether a result is the right kind of contribution for Econometric Theory (ET) — a general, foundational econometric-theory result (asymptotics, proofs, theorems) rather than an applied estimate, and whether it fits a full Article or a short Miscellanea.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ectheory topic selection for this task
   - Help me apply ectheory topic selection to my current project
 name_zh: "《Econometric Theory》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كانت النتيجة هي نوع الإسهام المناسب لـ Econometric Theory (ET) — نتيجة نظرية اقتصادية قياسية أساسية عامة (مقاربات، وبراهين، ونظريات) لا تقدير تطبيقي، وما إذا كانت تناسب Article كاملًا أو Miscellanea قصيرة."
 description_zh: "判断一项结果是否达到 Econometric Theory 要求的贡献类型：应是关于渐近理论、证明与定理的一般性、奠基性计量理论成果，而非某个应用估计；并帮助在完整 Article 与简短 Miscellanea 之间做选择。"
 examples_zh:
   - "我提出了一个新估计量的渐近性质，帮我判断够不够 Econometric Theory 的门槛"
   - "这个结果只够写成一页短文，适不适合按 ET 的 Miscellanea 投而不是 Article"
+examples_ar:
+  - "استخدم اختيار موضوع Econometric Theory لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع Econometric Theory على مشروعي الحالي"
 ---
 
 # Topic Selection (ectheory-topic-selection)

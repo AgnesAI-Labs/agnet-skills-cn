@@ -1,5 +1,6 @@
 ---
 name: error-monitoring
+name_ar: "مراقبة الأخطاء"
 description: >-
   Analyze application error logs and monitoring platform exports (Sentry,
   Datadog, Rollbar) to identify error patterns, duplicates, and severity. Use
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - error-monitoring
   - sentry
@@ -23,11 +25,15 @@ examples:
   - Use error monitoring for this task
   - Help me apply error monitoring to my current project
 name_zh: "错误监控分析"
+description_ar: "تحليل سجلات أخطاء التطبيقات وتصديرات منصات المراقبة (Sentry وDatadog وRollbar) لتحديد أنماط الأخطاء والتكرارات والخطورة. استخدمه عندما يطلب أحد «تدقيق الأخطاء» أو «تحليل الاستثناءات» أو «إيجاد التنبيهات المزعجة» أو «إزالة تكرار مجموعات الأخطاء» أو «فرز أخطاء الإنتاج». يحلل تصديرات الأخطاء بصيغة JSON/CSV وينتج تقارير مصنفة مع تحليل السبب الجذري."
 description_zh: >-
   解析 Sentry、Datadog、Rollbar 等平台导出的错误日志或 JSON、CSV，按根因归类去重、评估影响并输出分诊报告。
 examples_zh:
   - "分析这份 Sentry 导出的错误 JSON，找出重复告警和最严重的异常"
   - "把这份 Datadog CSV 日志按根因分组，给我一份生产错误分诊报告"
+examples_ar:
+  - "استخدم مراقبة الأخطاء لهذه المهمة"
+  - "ساعدني في تطبيق مراقبة الأخطاء على مشروعي الحالي"
 ---
 
 # Error Monitoring

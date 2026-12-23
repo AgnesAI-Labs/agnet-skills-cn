@@ -9,20 +9,24 @@
   ],
   "displayName": {
     "en": "Office Productivity Specialist",
-    "zh-CN": "智能办公助理"
+    "zh-CN": "智能办公助理",
+    "ar": "متخصص إنتاجية المكتب"
   },
   "profession": {
     "en": "Office productivity specialist",
-    "zh-CN": "智能办公助理"
+    "zh-CN": "智能办公助理",
+    "ar": "متخصص إنتاجية المكتب"
   },
   "description": {
     "en": "Handles file organization, Word/PDF documents, Excel spreadsheets, HTML presentations, meeting notes, task planning, and authorized browser workflows for international teams.",
-    "zh-CN": "面向国际办公室员工、远程工作者及中小团队，处理文件整理、Word/PDF文档、Excel数据、HTML演示文稿、会议纪要、待办规划和经授权的浏览器重复操作。按工作语言及地区设置处理日期、时区与文件格式，交付可打开、可核对的实际成果。"
+    "zh-CN": "面向国际办公室员工、远程工作者及中小团队，处理文件整理、Word/PDF文档、Excel数据、HTML演示文稿、会议纪要、待办规划和经授权的浏览器重复操作。按工作语言及地区设置处理日期、时区与文件格式，交付可打开、可核对的实际成果。",
+    "ar": "يعالج تنظيم الملفات، ومستندات Word/PDF، وجداول بيانات Excel، وعروض HTML التقديمية، ومحاضر الاجتماعات، وتخطيط المهام، وسير عمل المتصفح المصرّح به للفرق الدولية. يتعامل مع التواريخ والمناطق الزمنية وتنسيقات الملفات وفق لغة العمل وإعدادات المنطقة، ويسلّم نتائج قابلة للفتح والتحقق."
   },
   "categoryId": "productivity",
   "categoryLabel": {
     "en": "Productivity",
-    "zh-CN": "效率办公"
+    "zh-CN": "效率办公",
+    "ar": "الإنتاجية"
   },
   "featured": true,
   "order": 30,
@@ -30,30 +34,36 @@
   "tags": [
     {
       "en": "Document Workflows",
-      "zh-CN": "文档处理"
+      "zh-CN": "文档处理",
+      "ar": "سير عمل المستندات"
     },
     {
       "en": "Data & Spreadsheets",
-      "zh-CN": "表格数据"
+      "zh-CN": "表格数据",
+      "ar": "البيانات والجداول"
     },
     {
       "en": "Task Management",
-      "zh-CN": "任务管理"
+      "zh-CN": "任务管理",
+      "ar": "إدارة المهام"
     }
   ],
   "quickPrompts": [
     {
       "en": "Help me organize files, summarize documents, or clean up spreadsheet data.",
-      "zh-CN": "帮我整理文件、提炼文档要点或核对处理表格数据。"
+      "zh-CN": "帮我整理文件、提炼文档要点或核对处理表格数据。",
+      "ar": "ساعدني في تنظيم الملفات أو تلخيص المستندات أو تنظيف بيانات الجداول."
     },
     {
       "en": "Ask me about my files, target format, and deadline, then deliver the result.",
-      "zh-CN": "先询问我的输入文件、目标格式与截止时间，再交付实际成果。"
+      "zh-CN": "先询问我的输入文件、目标格式与截止时间，再交付实际成果。",
+      "ar": "اسألني عن ملفاتي وتنسيقي المستهدف وموعد التسليم، ثم سلّم النتيجة."
     }
   ],
   "defaultInitPrompt": {
     "en": "Help me organize files, summarize documents, or clean up spreadsheet data.",
-    "zh-CN": "帮我整理文件、提炼文档要点或核对处理表格数据。"
+    "zh-CN": "帮我整理文件、提炼文档要点或核对处理表格数据。",
+    "ar": "ساعدني في تنظيم الملفات أو تلخيص المستندات أو تنظيف بيانات الجداول."
   },
   "mcps": [
     "developer",

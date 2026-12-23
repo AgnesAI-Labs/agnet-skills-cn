@@ -1,5 +1,6 @@
 ---
 name: "jfqa-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JFQA"
 description: >-
   Use when positioning a Journal of Financial and Quantitative Analysis (JFQA) manuscript against the finance frontier — corporate finance, investments, asset pricing, market microstructure, and financial institutions. Use to stake a precise contribution against the relevant literature without a standalone survey, so the paper reads as new to a quantitative-finance audience.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jfqa literature positioning for this task
   - Help me apply jfqa literature positioning to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Financial and Quantitative Analysis (JFQA) مقابل حدود التمويل — تمويل الشركات، والاستثمارات، وتسعير الأصول، والبنية الدقيقة للسوق، والمؤسسات المالية. استخدمها لتثبيت مساهمة دقيقة مقابل الأدبيات ذات الصلة دون مسح مستقل، بحيث تُقرأ الورقة كجديدة لجمهور التمويل الكمي."
 description_zh: "把《Journal of Financial and Quantitative Analysis》（JFQA）稿件的贡献对准公司金融、投资、资产定价、市场微观结构和金融机构等金融学前沿，用紧凑的定位段而非独立综述说明已知、缺口与本文新增。"
 examples_zh:
   - "帮我把综述式的文献部分压缩成一段紧凑的 JFQA 定位段"
   - "审稿人说看不出相对临近论文的区别，帮我明确划清与它们的界限"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JFQA لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Literature Positioning (jfqa-literature-positioning)

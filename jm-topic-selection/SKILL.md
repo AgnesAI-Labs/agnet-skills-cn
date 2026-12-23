@@ -1,5 +1,6 @@
 ---
 name: "jm-topic-selection"
+name_ar: "اختيار الموضوع — JM"
 description: >-
   Use when choosing or sharpening a research question for the Journal of Marketing (JM) — testing whether it is substantive, managerially/societally relevant, and JM-fit (vs. JMR, Marketing Science, or JCR). Locks the question; it does not build the conceptual logic (jm-theory-development) or frame the contribution (jm-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jm topic selection for this task
   - Help me apply jm topic selection to my current project
 name_zh: "《Journal of Marketing》选题定位"
+description_ar: "استخدمها عند اختيار أو صقل سؤال بحثي لـ Journal of Marketing (JM) — باختبار ما إذا كان جوهريًا وذا صلة إدارية/مجتمعية وملائمًا لـ JM (مقابل JMR أو Marketing Science أو JCR). تثبّت السؤال؛ ولا تبني المنطق المفاهيمي (jm-theory-development) ولا تؤطّر المساهمة (jm-contribution-framing)."
 description_zh: "判断研究问题是否实质、具有管理和社会相关性并契合 JM，而非 JMR、Marketing Science 或 JCR，同时识别新情境复制风险。"
 examples_zh:
   - "这个消费者行为题目是投 JM 还是 JCR，帮我做匹配度评估"
   - "帮我把这个管理者难题收成一个 JM 会认可的实质性研究问题"
+examples_ar:
+  - "استخدم اختيار الموضوع — JM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JM على مشروعي الحالي"
 ---
 
 # Substantive Topic Selection (jm-topic-selection)

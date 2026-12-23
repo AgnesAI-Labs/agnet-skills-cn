@@ -1,5 +1,6 @@
 ---
 name: overnight-repo-auditor
+name_ar: "مدقّق المستودعات الليلي"
 description: >-
   Uses Managed Agents' 14.5-hour runtime to audit an entire codebase overnight.
   Security, performance, accessibility, dependency issues. You wake up to a full
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - overnight
   - repo
@@ -18,11 +20,15 @@ examples:
   - Use overnight repo auditor for this task
   - Help me apply overnight repo auditor to my current project
 name_zh: "夜间代码库审计"
+description_ar: "يستخدم زمن تشغيل Managed Agents البالغ 14.5 ساعة لتدقيق قاعدة شيفرة كاملة طوال الليل. الأمان والأداء وإمكانية الوصول ومشكلات التبعيات. تستيقظ على تقرير كامل."
 description_zh: >-
   利用托管智能体的长时运行能力整夜自主审计代码库，覆盖安全、性能、无障碍、依赖和代码质量，按严重程度汇总成一份报告。
 examples_zh:
   - "帮我整夜审计这个仓库，明早给出一份按严重程度分级的报告"
   - "用夜间审计任务检查项目里的安全漏洞和依赖问题"
+examples_ar:
+  - "استخدم مدقّق المستودعات الليلي لهذه المهمة"
+  - "ساعدني في تطبيق مدقّق المستودعات الليلي على مشروعي الحالي"
 ---
 
 # Overnight Repo Auditor

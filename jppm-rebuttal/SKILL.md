@@ -1,5 +1,6 @@
 ---
 name: "jppm-rebuttal"
+name_ar: "الرد على المحكّمين في JPP&M"
 description: >-
   Use when executing a Journal of Public Policy & Marketing (JPP&M) revise-and-resubmit — the response letter, converting reviewer demands into analyses or studies, and defending policy claims without slipping into advocacy. Drafts the rebuttal; letter-reading and feasibility calls are jppm-review-process.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jppm rebuttal for this task
   - Help me apply jppm rebuttal to my current project
 name_zh: "《Journal of Public Policy & Marketing》审稿回复"
+description_ar: "استخدم هذه المهارة عند تنفيذ مراجعة وإعادة تقديم في Journal of Public Policy & Marketing (JPP&M) — خطاب الرد، وتحويل مطالب المحكّمين إلى تحليلات أو دراسات، والدفاع عن الادعاءات المتعلقة بالسياسة العامة دون الانزلاق إلى المناصرة. تصوغ الرد؛ وقراءة الخطاب وقرارات الجدوى هي jppm-review-process."
 description_zh: "应对 JPP&M 的返修意见：把审稿人的每条要求转成可见的新分析、补充实验或改写后的政策贡献声明，并写出逐条回复信，在坚持政策主张时不滑向政策倡议。适合已进入修改阶段时使用。"
 examples_zh:
   - "JPP&M 返修意见要求强化政策贡献，帮我列修改清单并起草逐条回复信"
   - "方法审稿人和政策审稿人意见相互冲突，帮我决定怎么回应"
+examples_ar:
+  - "استخدم الرد على المحكّمين في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في JPP&M على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jppm-rebuttal)

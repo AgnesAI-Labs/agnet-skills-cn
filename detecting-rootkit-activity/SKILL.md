@@ -1,5 +1,6 @@
 ---
 name: "detecting-rootkit-activity"
+name_ar: "كشف نشاط Rootkit"
 description: >-
   'Detects rootkit presence on compromised systems by identifying hidden processes, hooked system calls, modified kernel structures, and covert network connections using Volatility memory forensics, cross-view detection, and tools like GMER, rkhunter, chkrootkit, and RootkitRevealer. Use when standard tools (Task Manager, netstat, AV/EDR) show nothing abnormal but compromise is suspected. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - rootkit
   - activity
@@ -15,10 +17,14 @@ examples:
   - Use detecting rootkit activity for this task
   - Help me apply detecting rootkit activity to my current project
 name_zh: "Rootkit 活动检测"
+description_ar: "يكشف وجود rootkit في الأنظمة المخترقة بتحديد العمليات المخفية، ونداءات النظام المخطوفة، وبنى kernel المعدّلة، والاتصالات الشبكية الخفية باستخدام الطب الشرعي للذاكرة في Volatility، والكشف المتقاطع للعروض، وأدوات مثل GMER وrkhunter وchkrootkit وRootkitRevealer. استخدمها عندما لا تُظهر الأدوات القياسية (إدارة المهام، netstat، AV/EDR) أي شذوذ لكن يُشتبه باختراق."
 description_zh: "当常规工具和 EDR 显示正常但怀疑被入侵时，用 Volatility 内存取证、交叉视图对比以及 GMER、rkhunter、chkrootkit、RootkitRevealer 检测隐藏进程、被 hook 的系统调用、被修改的内核结构和隐蔽网络连接。"
 examples_zh:
   - "常规工具看不出异常但怀疑机器被 rootkit 控制，用 Volatility 做内存取证"
   - "用 rkhunter 和 chkrootkit 检查这台 Linux 服务器是否被植入 rootkit"
+examples_ar:
+  - "استخدم كشف نشاط Rootkit لهذه المهمة"
+  - "ساعدني في تطبيق كشف نشاط Rootkit على مشروعي الحالي"
 ---
 
 # Detecting Rootkit Activity

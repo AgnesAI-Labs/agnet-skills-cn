@@ -1,5 +1,6 @@
 ---
 name: "pods-review-process"
+name_ar: "عملية مراجعة PODS"
 description: >-
   Use when reasoning about how an ACM PODS submission is evaluated, covering lightweight double-anonymous review, the multi-cycle-per-year calendar, the two reviewing rounds within a cycle, the 48-hour rebuttal, the accept/reject/revision decision with a shepherded revision, PACMMOD-track publication, and how PODS differs from SIGMOD's rounds and ICDT's process.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - review
@@ -16,10 +18,14 @@ examples:
   - Use pods review process for this task
   - Help me apply pods review process to my current project
 name_zh: "PODS 审稿流程"
+description_ar: "يُستخدم عند التحليل لكيفية تقييم تقديم ACM PODS، ويغطي المراجعة المزدوجة الخفيفة المجهولة، وتقويم الدورات المتعددة سنوياً، وجولتي المراجعة داخل الدورة، ورد الـ48 ساعة، وقرار القبول/الرفض/المراجعة مع مراجعة موجّهة، والنشر في مسار PACMMOD، وكيف تختلف PODS عن جولات SIGMOD وعملية ICDT."
 description_zh: "解释 ACM PODS 投稿如何被评审：轻双匿评、一年多轮投稿周期、每轮两轮评审、48 小时审稿回复、录用/拒绝/修改决定与带 shepherd 的修改轮，以及 PACMMOD 出版和与 SIGMOD 分轮、ICDT 流程的区别。"
 examples_zh:
   - "PODS 的 revision 是带 shepherd 的吗？整个评审流程是怎样的？"
   - "PODS 和 SIGMOD 的评审轮次有什么区别，我该投哪个？"
+examples_ar:
+  - "استخدم عملية مراجعة PODS لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة PODS على مشروعي الحالي"
 ---
 
 # PODS Review Process

@@ -1,5 +1,6 @@
 ---
 name: ai-decision-authority
+name_ar: "سلطة قرار الذكاء الاصطناعي"
 description: >-
   Use before letting AI or an agent act on a marketing or GTM task without human
   review, or when writing an AI review policy. Places each workflow in
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - ai
   - decision
@@ -18,11 +20,15 @@ examples:
   - Use ai decision authority for this task
   - Help me apply ai decision authority to my current project
 name_zh: "AI 决策权限分级"
+description_ar: "يُستخدم قبل السماح للذكاء الاصطناعي أو الوكيل بالتصرف في مهمة تسويق أو GTM دون مراجعة بشرية، أو عند كتابة سياسة مراجعة للذكاء الاصطناعي. يضع كل سير عمل في فئة: ذكاء اصطناعي أساسي، أو تعاوني، أو بشري أساسي حسب المخاطر وقابلية العكس."
 description_zh: >-
   按风险高低和可逆性把营销与 GTM 工作流划分为 AI 主导、人机协作和人工主导三档，判断哪些 AI 产出必须经人审核，适用于制定 AI 审核政策或上线前评估单个决策。
 examples_zh:
   - "帮我判断邮件标题批量生成和对外披露审批这两件事，哪些可以全交给 AI"
   - "给我们的营销团队写一份 AI 审核政策，按风险把 30 个流程分到三个权限区"
+examples_ar:
+  - "استخدم سلطة قرار الذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق سلطة قرار الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Decision Authority

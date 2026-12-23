@@ -1,5 +1,6 @@
 ---
 name: "detecting-port-scanning-with-fail2ban"
+name_ar: "كشف مسح المنافذ بـ Fail2ban"
 description: >-
   'Configures Fail2ban with custom filters and actions to detect port scanning activity, SSH brute force attempts, and network reconnaissance, automatically banning offending IP addresses and alerting security teams to suspicious network probing. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - port
   - fail2ban
@@ -15,10 +17,14 @@ examples:
   - Use detecting port scanning with fail2ban for this task
   - Help me apply detecting port scanning with fail2ban to my current project
 name_zh: "Fail2ban 端口扫描检测"
+description_ar: "يُهيّئ Fail2ban بفلاتر وإجراءات مخصصة لكشف نشاط مسح المنافذ، ومحاولات القوة الغاشمة على SSH، والاستطلاع الشبكي، ويحظر عناوين IP المخالفة تلقائيًا وينبّه فرق الأمان إلى الاستطلاع الشبكي المشبوه."
 description_zh: "为 Fail2ban 配置自定义过滤器和动作，检测端口扫描、SSH 暴力破解和网络侦察，自动封禁来源 IP 并向安全团队告警。"
 examples_zh:
   - "给 Fail2ban 写自定义 filter 自动封禁做端口扫描的 IP"
   - "配置 Fail2ban 检测 SSH 暴力破解并告警到安全群"
+examples_ar:
+  - "استخدم كشف مسح المنافذ بـ Fail2ban لهذه المهمة"
+  - "ساعدني في تطبيق كشف مسح المنافذ بـ Fail2ban على مشروعي الحالي"
 ---
 # Detecting Port Scanning with Fail2ban
 

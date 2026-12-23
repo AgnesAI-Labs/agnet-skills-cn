@@ -1,5 +1,6 @@
 ---
 name: "worlddev-writing-style"
+name_ar: "أسلوب الكتابة في World Development"
 description: >-
   Use when the prose, intro, or abstract of a World Development (WD) manuscript fails to reach a multidisciplinary, policy-oriented, global readership. Tunes voice and structure to the WD reader; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - style
@@ -15,10 +17,14 @@ examples:
   - Use worlddev writing style for this task
   - Help me apply worlddev writing style to my current project
 name_zh: "《World Development》写作风格"
+description_ar: "يُستخدم عندما لا يصل نثر أو مقدمة أو ملخص مخطوطة World Development (WD) إلى جمهور متعدد التخصصات وموجّه نحو السياسات وعالمي. يضبط الصوت والبنية لقارئ WD؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "调整《World Development》稿件的语气与结构以服务跨学科、政策导向的全球读者：引言从发展问题而非方法空白起笔，摘要讲清发展意涵，讨论落到政策与实践含义。"
 examples_zh:
   - "帮我把世界发展论文的引言改成从发展问题切入，而不是从文献空白开始"
   - "摘要只写了方法没写发展意涵，按世界发展的风格帮我重写"
+examples_ar:
+  - "استخدم أسلوب الكتابة في World Development لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في World Development على مشروعي الحالي"
 ---
 
 # Writing Style (worlddev-writing-style)

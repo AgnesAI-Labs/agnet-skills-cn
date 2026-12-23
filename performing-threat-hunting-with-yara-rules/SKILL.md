@@ -1,5 +1,6 @@
 ---
 name: "performing-threat-hunting-with-yara-rules"
+name_ar: "صيد التهديدات بقواعد YARA"
 description: >-
   'Use YARA pattern-matching rules to hunt for malware, suspicious files, and indicators of compromise across filesystems and memory dumps. Covers rule authoring, yara-python scanning, and integration with threat intel feeds. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - yara
@@ -16,10 +18,14 @@ examples:
   - Use performing threat hunting with yara rules for this task
   - Help me apply performing threat hunting with yara rules to my current project
 name_zh: "YARA 规则威胁狩猎"
+description_ar: "استخدم قواعد مطابقة أنماط YARA للبحث عن البرمجيات الخبيثة والملفات المشبوهة ومؤشرات الاختراق عبر أنظمة الملفات وتفريغات الذاكرة. يغطي تأليف القواعد، والفحص بـ yara-python، والتكامل مع خلاصات استخبارات التهديد."
 description_zh: "用 YARA 模式匹配规则在文件系统、目录和内存转储中批量扫描恶意样本、可疑文件与失陷指标，涵盖规则编写、yara-python 调用以及与威胁情报源的结合。"
 examples_zh:
   - "用 yara-python 扫一下这个隔离目录里的可疑文件有没有命中已知家族"
   - "帮我写一条 YARA 规则来匹配这批样本里出现的 C2 字符串"
+examples_ar:
+  - "استخدم صيد التهديدات بقواعد YARA لهذه المهمة"
+  - "ساعدني في تطبيق صيد التهديدات بقواعد YARA على مشروعي الحالي"
 ---
 
 # Performing Threat Hunting with YARA Rules

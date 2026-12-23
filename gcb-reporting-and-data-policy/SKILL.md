@@ -1,5 +1,6 @@
 ---
 name: "gcb-reporting-and-data-policy"
+name_ar: "إفصاح البيانات وسياستها لمجلة GCB"
 description: >-
   Use when preparing the data availability statement and the data/code archive for a Global Change Biology (GCB) manuscript. GCB requires data and code to be archived in a public repository with a persistent DOI as a condition of publication, and "available on request" is not accepted. Prepares the deposit; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - reporting
@@ -17,10 +19,14 @@ examples:
   - Use gcb reporting and data policy for this task
   - Help me apply gcb reporting and data policy to my current project
 name_zh: "《Global Change Biology》报告与数据政策"
+description_ar: "يُستخدم عند إعداد بيان توافر البيانات وأرشيف البيانات/الكود لمخطوطة في Global Change Biology (GCB). تشترط GCB أرشفة البيانات والكود في مستودع عام بمعرّف DOI دائم كشرط للنشر، ولا تقبل عبارة «متاح عند الطلب». يُعد الإيداع؛ ولا يعفي من المتطلبات."
 description_zh: "准备 Global Change Biology 的数据可用性声明与数据代码归档：该刊把数据代码存入带永久 DOI 的公共仓库作为发表条件，不接受“按需索取”，技能覆盖仓库选择、DOI 和声明撰写。"
 examples_zh:
   - "GCB 要求数据存到带 DOI 的仓库，帮我规划数据、代码和 availability statement"
   - "现在写的是数据可依请求提供，Global Change Biology 会拒吗？该怎么改？"
+examples_ar:
+  - "استخدم إفصاح البيانات وسياستها لمجلة GCB لهذه المهمة"
+  - "ساعدني في تطبيق إفصاح البيانات وسياستها لمجلة GCB على مشروعي الحالي"
 ---
 
 # Reporting & Data Policy (gcb-reporting-and-data-policy)

@@ -1,5 +1,6 @@
 ---
 name: "emnlp-related-work"
+name_ar: "العمل ذو الصلة في EMNLP"
 description: >-
   Use when positioning an EMNLP submission inside NLP's fast-moving literature — covering ACL Anthology lineages and arXiv concurrency, citing Findings and workshop papers correctly, tracing dataset and benchmark ancestry, verifying every reference resolves under the hallucinated-citation policy, and keeping self-citation double-blind.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - related
@@ -16,10 +18,14 @@ examples:
   - Use emnlp related work for this task
   - Help me apply emnlp related work to my current project
 name_zh: "EMNLP 相关工作"
+description_ar: "استخدمها عند تحديد موقع تقديم EMNLP داخل أدبيات NLP سريعة الحركة — تغطية سلالات ACL Anthology وتزامن arXiv، والاستشهاد بأوراق Findings وورش العمل بشكل صحيح، وتتبّع نسب مجموعات البيانات والمعايير، والتحقق من أن كل مرجع يُحلّ وفق سياسة الاستشهادات المهلوَسة، وإبقاء الاستشهاد الذاتي مزدوج التعمية."
 description_zh: "在 NLP 快速演变的文献中为 EMNLP 投稿定位：梳理 ACL Anthology 谱系与 arXiv 同期工作、正确引用 Findings 和 workshop 论文、追溯数据集与基准来源、按幻觉引用政策核对每条参考文献，并保持双盲下的自引规避。"
 examples_zh:
   - "帮我梳理这篇 EMNLP 论文的任务谱系和数据集来源，补齐 ACL Anthology 里漏掉的文献"
   - "EMNLP 投稿前检查所有参考文献是否真实可解析，并处理双盲自引"
+examples_ar:
+  - "استخدم العمل ذو الصلة في EMNLP لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Related Work

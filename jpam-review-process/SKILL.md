@@ -1,5 +1,6 @@
 ---
 name: "jpam-review-process"
+name_ar: "عملية المراجعة في JPAM"
 description: >-
   Use when anticipating how a Journal of Policy Analysis and Management (JPAM) manuscript will be evaluated — desk screening, double-blind peer review, the article types and which are not peer-reviewed, decision categories, and what JPAM referees reward and punish. Sets expectations; it does not write the paper or the rebuttal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jpam review process for this task
   - Help me apply jpam review process to my current project
 name_zh: "《Journal of Policy Analysis and Management》审稿流程"
+description_ar: "استخدم هذه المهارة عند توقع كيفية تقييم مخطوطة في Journal of Policy Analysis and Management (JPAM) — الفحص المكتبي، والمراجعة المزدوجة التعمية من الأقران، وأنواع المقالات وأيها لا يخضع لمراجعة الأقران، وفئات القرار، وما تكافئه أو تعاقب عليه محكّمو JPAM. تحدد التوقعات؛ ولا تكتب الورقة أو الرد على المحكّمين."
 description_zh: "说明 JPAM 如何评估稿件：编辑预审、双盲评审、各文章类型是否同行评审、决定类别以及审稿人奖惩什么，帮助投稿前预判评审意见和解读决定信。"
 examples_zh:
   - "投 JPAM 前想了解它的编辑预审和双盲流程"
   - "JPAM 的决定信看不懂，帮我判断下一步怎么走"
+examples_ar:
+  - "استخدم عملية المراجعة في JPAM لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في JPAM على مشروعي الحالي"
 ---
 
 # Review Process (jpam-review-process)

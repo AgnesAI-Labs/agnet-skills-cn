@@ -1,5 +1,6 @@
 ---
 name: "rt-venue-reframe"
+name_ar: "إعادة تأطير المخطوطة لمكان جديد"
 description: >-
   Use after a rejection, or when switching target journals, to turn a manuscript framed for one venue into one framed for another. Produces a concrete reframing diff — introduction arc, contribution claim, evidence to add or cut, house style, format — by reading both venues' own packs. Complements rt-journal-match, which picks the venue; this one does the rewrite plan.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - venue
@@ -16,10 +18,14 @@ examples:
   - Use rt venue reframe for this task
   - Help me apply rt venue reframe to my current project
 name_zh: "改投重定位"
+description_ar: "يُستخدم بعد الرفض، أو عند تغيير المجلات المستهدفة، لتحويل مخطوطة مؤطرة لمكان إلى أخرى مؤطرة لآخر. ينتج فروق إعادة تأطير ملموسة — قوس المقدمة، وادعاء المساهمة، والأدلة المطلوب إضافتها أو حذفها، وأسلوب الدار، والتنسيق — عبر قراءة حزم كلا المكانين. يكمل rt-journal-match الذي يختار المكان؛ هذا يضع خطة إعادة الكتابة."
 description_zh: "被拒或更换目标期刊时，对照原期刊与目标期刊两套资料包，给出具体的改投重定位差异清单：引言走向、贡献主张、要增删的证据、期刊文体与格式。"
 examples_zh:
   - "这篇稿子被 A 刊拒了想改投 B 刊，帮我列一份具体要改的差异清单"
   - "帮我对照两个期刊的要求，看看改投需要重写哪些部分"
+examples_ar:
+  - "استخدم إعادة تأطير المخطوطة لمكان جديد لهذه المهمة"
+  - "ساعدني في تطبيق إعادة تأطير المخطوطة لمكان جديد على مشروعي الحالي"
 ---
 
 # Cross-Venue Reframe (rt-venue-reframe)

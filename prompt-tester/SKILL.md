@@ -1,5 +1,6 @@
 ---
 name: prompt-tester
+name_ar: "اختبار الأوامر"
 description: >-
   Design, test, and iterate on AI prompts systematically using structured
   evaluation criteria. Use when building AI features, optimizing agent
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - prompt-engineering
   - llm
@@ -23,11 +25,15 @@ examples:
   - Use prompt tester for this task
   - Help me apply prompt tester to my current project
 name_zh: "提示词测试评估"
+description_ar: "تصميم أوامر الذكاء الاصطناعي واختبارها وتحسينها بشكل منهجي باستخدام معايير تقييم منظمة. يُستخدم عند بناء ميزات الذكاء الاصطناعي، أو تحسين تعليمات الوكلاء، أو مقارنة صيغ الأوامر، أو تقييم جودة المخرجات عبر الحالات الحدية. كلمات التفعيل: هندسة الأوامر، اختبار الأوامر، التقييم، تقييم نماذج اللغة، مقارنة الأوامر، اختبارات A/B للأوامر، تحسين الأوامر، أمر النظام، ضبط التعليمات."
 description_zh: >-
   系统地设计、测试和迭代 AI 提示词，包括制定评估标准与评分表、构建边界用例、对比多个提示词变体并量化结果，选出表现最好的版本。
 examples_zh:
   - "帮我给客服分类提示词设计评分表，并对比两个版本的测试结果"
   - "构建一套包含边界情况的测试用例，评估这个摘要提示词的质量"
+examples_ar:
+  - "استخدم اختبار الأوامر لهذه المهمة"
+  - "ساعدني في تطبيق اختبار الأوامر على مشروعي الحالي"
 ---
 
 # Prompt Tester

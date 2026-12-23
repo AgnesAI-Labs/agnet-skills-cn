@@ -1,5 +1,6 @@
 ---
 name: "ppopp-reproducibility"
+name_ar: "قابلية إعادة إنتاج نتائج PPoPP"
 description: >-
   Use when making a PPoPP paper's parallel-performance results reproducible, covering the hardware and topology description reviewers re-run, thread pinning and NUMA control, seeds and warm-up, compiler/driver/flag provenance, and building an environment that reproduces the paper's scaling trend on different machines.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use ppopp reproducibility for this task
   - Help me apply ppopp reproducibility to my current project
 name_zh: "PPoPP 可复现性"
+description_ar: "يُستخدم لجعل نتائج الأداء المتوازي في ورقة PPoPP قابلة لإعادة الإنتاج، ويغطي وصف العتاد والطوبولوجيا الذي يعيد المراجعون تشغيله، وتثبيت الخيوط والتحكم في NUMA، والبذور والإحماء، ومصدر المترجم/المشغّل/الأعلام، وبناء بيئة تعيد إنتاج اتجاه التوسّع في الورقة على أجهزة مختلفة."
 description_zh: "让 PPoPP 的并行性能结果可复现：写清评估者复跑所需的硬件与拓扑、线程绑定与 NUMA 控制、随机种子与预热、编译器和驱动及参数来源，构建能在不同机器上还原扩展趋势和相对比较的环境。"
 examples_zh:
   - "帮我把 PPoPP 实验的硬件拓扑、线程绑定和编译参数写全以便复现"
   - "审稿人问能不能在别的机器复现，怎么让我的扩展趋势更可复现？"
+examples_ar:
+  - "استخدم قابلية إعادة إنتاج نتائج PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة إنتاج نتائج PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Reproducibility

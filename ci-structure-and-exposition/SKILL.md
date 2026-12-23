@@ -1,5 +1,6 @@
 ---
 name: "ci-structure-and-exposition"
+name_ar: "البنية والعرض في CI"
 description: >-
   Use to architect a Critical Inquiry (CI) essay — the order in which intervention, objects, and theory unfold so a reader from another field can follow an ambitious argument. CI essays are long-form humanistic prose, not IMRaD reports; this skill shapes the opening, the build, the turn, and the close. It structures the essay; it does not draft full sections.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - structure
@@ -16,10 +18,14 @@ examples:
   - Use ci structure and exposition for this task
   - Help me apply ci structure and exposition to my current project
 name_zh: "《Critical Inquiry》结构与论述"
+description_ar: "تُستخدم لهندسة مقال Critical Inquiry (CI) — ترتيب انفتاح التدخل والموضوعات والنظرية بحيث يستطيع قارئ من حقل آخر متابعة حجة طموحة. مقالات CI نثر إنساني طويل، لا تقارير IMRaD؛ تشكّل هذه المهارة الافتتاح والبناء والمنعطف والخاتمة. تهيكل المقال؛ ولا تصوغ أقسامًا كاملة."
 description_zh: "架构 Critical Inquiry 长篇人文随笔的结构：安排介入、分析对象与理论展开的先后顺序，让其他学科的读者也能跟上宏大论证，重点设计开头、递进、转折与收束，而不是套用 IMRaD 结构。"
 examples_zh:
   - "帮我设计这篇 Critical Inquiry 随笔从开场到转折再到收尾的结构"
   - "我的文章论证绕来绕去，按 CI 长篇人文散文的写法重排章节顺序"
+examples_ar:
+  - "استخدم البنية والعرض في CI لهذه المهمة"
+  - "ساعدني في تطبيق البنية والعرض في CI على مشروعي الحالي"
 ---
 
 # Structure & Exposition (ci-structure-and-exposition)

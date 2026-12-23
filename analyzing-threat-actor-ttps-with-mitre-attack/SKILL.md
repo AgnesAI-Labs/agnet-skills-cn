@@ -1,5 +1,6 @@
 ---
 name: "analyzing-threat-actor-ttps-with-mitre-attack"
+name_ar: "تخطيط TTPs جهات التهديد بـ MITRE ATT&CK"
 description: >-
   Systematically map threat actor behavior and observed IOCs to the MITRE ATT&CK framework, build technique coverage heatmaps with the ATT&CK Navigator, identify detection gaps, and produce actionable threat intelligence reports across the Enterprise, Mobile, and ICS matrices. Use when analyzing threat actor TTPs, correlating IOCs to specific ATT&CK techniques, or assessing defensive detection coverage against adversary behavior.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - actor
@@ -18,10 +20,14 @@ examples:
   - Use analyzing threat actor ttps with mitre attack for this task
   - Help me apply analyzing threat actor ttps with mitre attack to my current project
 name_zh: "MITRE ATT&CK TTP 映射分析"
+description_ar: "يربط سلوك جهات التهديد ومؤشرات الاختراق المرصودة منهجيًا بإطار MITRE ATT&CK، ويبني خرائط حرارية لتغطية التقنيات باستخدام ATT&CK Navigator، ويحدد فجوات الكشف، وينتج تقارير استخبارات تهديد قابلة للتنفيذ عبر مصفوفات Enterprise وMobile وICS. يُستخدم عند تحليل TTPs جهات التهديد أو ربط مؤشرات الاختراق بتقنيات ATT&CK محددة أو تقييم تغطية الكشف الدفاعي مقابل سلوك الخصم."
 description_zh: "将威胁组织行为与观察到的 IOC 系统映射到 MITRE ATT&CK 框架，用 ATT&CK Navigator 构建技术覆盖热力图并识别检测盲区，覆盖 Enterprise、Mobile 和 ICS 矩阵，产出可行动的威胁情报报告。"
 examples_zh:
   - "把这批 IOC 和攻击行为映射到 MITRE ATT&CK 技术，做成覆盖热力图"
   - "对照企业矩阵评估我们检测覆盖了该组织哪些 TTP，还有哪些盲区"
+examples_ar:
+  - "استخدم تخطيط TTPs جهات التهديد بـ MITRE ATT&CK لهذه المهمة"
+  - "ساعدني في تطبيق تخطيط TTPs جهات التهديد بـ MITRE ATT&CK على مشروعي الحالي"
 ---
 # Analyzing Threat Actor TTPs with MITRE ATT&CK
 

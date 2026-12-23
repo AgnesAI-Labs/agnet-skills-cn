@@ -1,5 +1,6 @@
 ---
 name: "stoc-related-work"
+name_ar: "الأعمال ذات الصلة في STOC"
 description: >-
   Use when positioning a STOC (ACM Symposium on Theory of Computing) paper against the theory literature — tracing bound-improvement lineages, citing conference/journal/preprint version pairs correctly, handling concurrent arXiv and ECCC work, and keeping self-citation double-blind-safe.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - related
@@ -16,10 +18,14 @@ examples:
   - Use stoc related work for this task
   - Help me apply stoc related work to my current project
 name_zh: "STOC 相关工作"
+description_ar: "استخدمه عند تحديد موقع ورقة STOC (ACM Symposium on Theory of Computing) مقابل أدبيات النظرية — تتبّع سلاسل تحسين الحدود، والاستشهاد الصحيح بأزواج نسخ المؤتمر/المجلة/قبل الطبع، والتعامل مع أعمال arXiv وECCC المتزامنة، والإبقاء على الاستشهاد الذاتي آمنًا مع الإخفاء المزدوج."
 description_zh: "把 STOC（ACM 计算理论研讨会）论文准确地放进理论文献脉络：梳理界改进的谱系，正确引用会议版、期刊版与预印本的不同年份，处理同时期的 arXiv 与 ECCC 工作，并保证自引在双盲下不泄露身份。"
 examples_zh:
   - "帮我梳理这篇 STOC 论文所在的界改进谱系，确认没有漏掉更优结果"
   - "同时期有 arXiv 和 ECCC 上的竞争工作，在 STOC 相关工作里该怎么引用又不破坏双盲"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في STOC لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في STOC على مشروعي الحالي"
 ---
 
 # STOC Related Work

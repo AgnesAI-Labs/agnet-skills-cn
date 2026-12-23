@@ -1,5 +1,6 @@
 ---
 name: "ieee-international-conference-on-acoustics-speech-and-signal-processing"
+name_ar: "مؤتمر ICASSP"
 description: >-
   Use when targeting IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for signal processing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -20,10 +22,14 @@ examples:
   - Use ieee international conference on acoustics speech and signal processing for this task
   - Help me apply ieee international conference on acoustics speech and signal processing to my current project
 name_zh: "ICASSP 投稿适配"
+description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لمعالجة الإشارات."
 description_zh: "评估信号处理论文是否适合投 IEEE 声学、语音与信号处理国际会议（ICASSP），覆盖信号处理、语音、音频、图像与通信信号方法，要求数学框架清晰且有可复现的实证验证。"
 examples_zh:
   - "我的阵列信号处理论文适合投 ICASSP 吗？"
   - "按 ICASSP 的要求检查这篇音频论文的数学框架和实验可复现性"
+examples_ar:
+  - "استخدم مؤتمر ICASSP لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر ICASSP على مشروعي الحالي"
 ---
 
 # IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)

@@ -1,17 +1,23 @@
 ---
 name: prototype-openclaw-tui
+name_ar: "نماذج OpenClaw TUI الأولية"
 name_zh: "TUI 原型对比"
+description_ar: "بناء نماذج أولية مؤقتة مدفوعة بالبيانات لـ OpenClaw Clack أو Pi TUI ومقارنة عدة صيغ تفاعلية جنباً إلى جنب في tmux دون تشغيل التطبيق الكامل أو لمس الحالة الحية."
 description: Build throwaway, fixture-driven OpenClaw Clack or Pi TUI prototypes and compare multiple interactive variants side by side in tmux without running the full application or touching live state.
 description_zh: "构建一次性、以固定数据驱动的 OpenClaw Clack 或 Pi TUI 原型，在 tmux 中并排比较 2-6 个交互设计变体，不跑完整应用也不碰线上状态。要快速试 UI 方案时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Prototype three variants of this TUI screen"
   - "Compare the flows side by side in tmux"
 examples_zh:
   - "给这个 TUI 页面做三个原型"
   - "在 tmux 里并排对比这几套交互"
+examples_ar:
+  - "أنشئ ثلاثة نماذج أولية لشاشة TUI هذه"
+  - "قارن التدفقات جنباً إلى جنب في tmux"
 author: OpenClaw
 version: 1.0.0
 tags:

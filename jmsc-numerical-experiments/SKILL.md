@@ -1,5 +1,6 @@
 ---
 name: "jmsc-numerical-experiments"
+name_ar: "التجارب العددية — 管理科学学报"
 description: >-
   Use when designing the numerical / simulation study for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — validating the proven theoretical properties, testing algorithm performance, exploring parameter sensitivity, and extracting managerial insight. The study must serve the theory, not replace it. Use after jmsc-proofs and jmsc-algorithm.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - numerical
@@ -16,10 +18,14 @@ examples:
   - Use jmsc numerical experiments for this task
   - Help me apply jmsc numerical experiments to my current project
 name_zh: "《管理科学学报》数值实验"
+description_ar: "استخدمها عند تصميم الدراسة العددية/المحاكاة لمخطوطة 《管理科学学报》 (Journal of Management Sciences in China) — التحقق من الخصائص النظرية المبرهنة، واختبار أداء الخوارزمية، واستكشاف حساسية المعلمات، واستخلاص الرؤية الإدارية. يجب أن تخدم الدراسة النظرية لا أن تحل محلها. استخدمها بعد jmsc-proofs وjmsc-algorithm."
 description_zh: "设计《管理科学学报》稿件的数值与仿真研究：验证已证明的理论性质、测试算法性能、探索参数敏感性并提炼管理洞见；数值实验服务于理论，不能拿来替代证明。"
 examples_zh:
   - "命题和算法都有了，帮我设计一组能验证理论性质又挖出管理洞见的数值实验"
   - "审稿人说我的仿真只扫了一组参数，帮我补参数敏感性分析和基准对比"
+examples_ar:
+  - "استخدم التجارب العددية — 管理科学学报 لهذه المهمة"
+  - "ساعدني في تطبيق التجارب العددية — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 数值实验与仿真（jmsc-numerical-experiments）

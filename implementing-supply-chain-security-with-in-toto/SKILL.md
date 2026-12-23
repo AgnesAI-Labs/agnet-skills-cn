@@ -1,5 +1,6 @@
 ---
 name: "implementing-supply-chain-security-with-in-toto"
+name_ar: "تنفيذ أمن سلسلة التوريد باستخدام in-toto"
 description: >-
   Implements supply chain integrity verification for container builds with the in-toto framework: generating signing keys, defining a supply chain layout, recording pipeline steps as signed link metadata, verifying before deployment, enforcing at Kubernetes admission, and integrating with SLSA. Use when attesting CI/CD pipeline steps, proving an image followed the approved build process, or enforcing provenance at admission. Keywords: in-toto, layout, link metadata, step, inspection, SLSA, provenance, admission. Do not use for signing and verifying images with Cosign - use implementing-image-provenance-verification-with-cosign.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - supply
   - chain
@@ -17,10 +19,14 @@ examples:
   - Use implementing supply chain security with in toto for this task
   - Help me apply implementing supply chain security with in toto to my current project
 name_zh: "in-toto 供应链完整性与溯源"
+description_ar: "ينفّذ التحقق من سلامة سلسلة التوريد لبناء الحاويات باستخدام إطار in-toto: توليد مفاتيح التوقيع، وتعريف مخطط سلسلة التوريد، وتسجيل خطوات خط الأنابيب كبيانات ربط موقعة، والتحقق قبل النشر، والفرض عند قبول Kubernetes، والتكامل مع SLSA. يُستخدم عند توثيق خطوات CI/CD، أو إثبات أن الصورة اتبعت عملية البناء المعتمدة، أو فرض الأصالة عند القبول. الكلمات المفتاحية: in-toto، layout، link metadata، step، inspection، SLSA، provenance، admission. لا يُستخدم لتوقيع الصور والتحقق منها باستخدام Cosign — استخدم implementing-image-provenance-verification-with-cosign."
 description_zh: "使用 in-toto 框架为容器构建建立供应链完整性校验：生成签名密钥、定义 layout 策略、把流水线步骤记录为签名的 link 元数据，并在部署和 Kubernetes 准入环节验证构建来源与 SLSA 溯源。"
 examples_zh:
   - "用 in-toto 给我们的 CI 构建流水线生成 layout 和 link 元数据并校验镜像来源"
   - "在 K8s 准入阶段校验镜像是否严格走了 in-toto 定义的构建步骤"
+examples_ar:
+  - "استخدم تنفيذ أمن سلسلة التوريد باستخدام in-toto لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ أمن سلسلة التوريد باستخدام in-toto على مشروعي الحالي"
 ---
 
 # Implementing Supply Chain Security with in-toto

@@ -1,5 +1,6 @@
 ---
 name: "performing-cloud-forensics-investigation"
+name_ar: "تحقيق الأدلة الجنائية السحابية"
 description: >-
   Collect and analyze cloud forensic evidence using AWS CLI, Azure CLI, or gcloud to snapshot volumes, capture instance metadata and security group configurations, and preserve cloud-native logs (CloudTrail, Activity Log, Audit Log). Use when investigating a suspected breach in AWS, Azure, or GCP, tracing unauthorized access through API logs, or analyzing a compromised VM, container, or serverless function.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - forensics
@@ -16,10 +18,14 @@ examples:
   - Use performing cloud forensics investigation for this task
   - Help me apply performing cloud forensics investigation to my current project
 name_zh: "云环境取证调查"
+description_ar: "اجمع أدلة جنائية سحابية وحلّلها باستخدام AWS CLI أو Azure CLI أو gcloud لأخذ لقطات للأحجام والتقاط بيانات وصفية للنسخ وإعدادات مجموعات الأمان والحفاظ على سجلات السحابة الأصلية (CloudTrail، Activity Log، Audit Log). استخدمه عند التحقيق في اختراق مشتبه في AWS أو Azure أو GCP، أو تتبع الوصول غير المصرّح به عبر سجلات API، أو تحليل جهاز افتراضي أو حاوية أو دالة بلا خادم مخترقة."
 description_zh: "用 AWS CLI、Azure CLI 或 gcloud 收集分析云取证证据，包括给磁盘卷打快照、捕获实例元数据和安全组配置，保全 CloudTrail、Activity Log、Audit Log 等云原生日志，用于排查云上失陷和追踪未授权 API 访问。"
 examples_zh:
   - "AWS 上发现可疑入侵，帮我给受影响 EC2 卷做快照并保全 CloudTrail 日志"
   - "调查 Azure 上被入侵的虚拟机，收集活动日志、安全组配置和磁盘证据"
+examples_ar:
+  - "استخدم تحقيق الأدلة الجنائية السحابية لهذه المهمة"
+  - "ساعدني في تطبيق تحقيق الأدلة الجنائية السحابية على مشروعي الحالي"
 ---
 
 # Performing Cloud Forensics Investigation

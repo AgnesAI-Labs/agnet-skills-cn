@@ -1,5 +1,6 @@
 ---
 name: "executing-nist-rmf-authorization-to-operate"
+name_ar: "تصريح التشغيل وفق NIST RMF"
 description: >-
   Drive a federal system through the NIST Risk Management Framework (SP 800-37 Rev 2) to an Authorization to Operate (ATO): Prepare, Categorize (FIPS 199), Select a control baseline (FIPS 200 / SP 800-53 Rev 5), Implement, Assess (SP 800-53A), Authorize, and Monitor continuously. Use when a system needs an ATO or a renewal, when working a FISMA/FedRAMP authorization package, when building or reviewing an SSP, SAR, or POA&M, when categorizing a system as Low/Moderate/High impact, when selecting or tailoring a control baseline, or when standing up continuous monitoring (ConMon) after authorization. Covers ATO, conditional ATO (cATO), and the artifacts assessors expect. Keywords: NIST RMF, 800-37, ATO, authorization to operate, FISMA, FedRAMP, SSP, SAR, POA&M, FIPS 199, FIPS 200, 800-53, 800-53A, control baseline, security categorization, continuous monitoring, authorizing official, system boundary, ongoing authorization.
 author: "andrewibrah"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - executing
   - nist
@@ -18,10 +20,14 @@ examples:
   - Use executing nist rmf authorization to operate for this task
   - Help me apply executing nist rmf authorization to operate to my current project
 name_zh: "NIST RMF 运行授权（ATO）"
+description_ar: "يقود نظامًا فيدراليًا عبر إطار إدارة المخاطر NIST (SP 800-37 Rev 2) إلى تصريح التشغيل (ATO): التحضير، والتصنيف (FIPS 199)، واختيار خط أساس الضوابط (FIPS 200 / SP 800-53 Rev 5)، والتنفيذ، والتقييم (SP 800-53A)، والتصريح، والمراقبة المستمرة. يُستخدم عندما يحتاج نظام إلى ATO أو تجديده، أو عند العمل على حزمة تصريح FISMA/FedRAMP، أو عند إعداد أو مراجعة SSP أو SAR أو POA&M، أو عند تصنيف نظام بالأثر المنخفض/المتوسط/المرتفع، أو عند اختيار أو تفصيل خط أساس الضوابط، أو عند إقامة المراقبة المستمرة (ConMon) بعد التصريح. يغطي ATO، وATO المشروط (cATO)، والمستندات التي يتوقعها المقيّمون. كلمات مفتاحية: NIST RMF، 800-37، ATO، authorization to operate، FISMA، FedRAMP، SSP، SAR، POA&M، FIPS 199، FIPS 200، 800-53، 800-53A، خط أساس الضوابط، التصنيف الأمني، المراقبة المستمرة، المسؤول المصرّح، حدود النظام، التصريح المستمر."
 description_zh: "按 NIST 风险管理框架 SP 800-37 Rev 2 推动联邦系统取得运行授权（ATO），覆盖准备、FIPS 199 分级、FIPS 200/SP 800-53 Rev 5 控制基线选择、SP 800-53A 评估、授权以及持续监控，并产出 SSP、SAR 和 POA&M 等文档。"
 examples_zh:
   - "按 NIST RMF 流程帮我把这个云系统从分级推进到 ATO，并起草 SSP 和 POA&M"
   - "用 FIPS 199 给这个系统做低中高影响分级并选择 SP 800-53 Rev 5 基线"
+examples_ar:
+  - "استخدم تصريح التشغيل وفق NIST RMF لهذه المهمة"
+  - "ساعدني في تطبيق تصريح التشغيل وفق NIST RMF على مشروعي الحالي"
 ---
 
 # Executing the NIST RMF to an Authorization to Operate (ATO)

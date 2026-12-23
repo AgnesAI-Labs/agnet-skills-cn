@@ -1,5 +1,6 @@
 ---
 name: "jfe-internet-appendix"
+name_ar: "ملحق الإنترنت — JFE"
 description: >-
   Use when organizing the journal-hosted Internet Appendix for a Journal of Financial Economics (JFE) manuscript — what to move off the main text, how to cross-reference it, and how to keep it self-contained. Structures the appendix; it does not decide which robustness tests to run (jfe-robustness).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - internet
@@ -16,10 +18,14 @@ examples:
   - Use jfe internet appendix for this task
   - Help me apply jfe internet appendix to my current project
 name_zh: "《Journal of Financial Economics》网络附录"
+description_ar: "استخدمها عند تنظيم ملحق الإنترنت المستضاف لدى المجلة لمخطوطة Journal of Financial Economics (JFE) — ما يُنقل من المتن، وكيف يُشار إليه، وكيف يبقى مستقلًا. تبني الملحق؛ ولا تقرر أي اختبارات متانة تُشغَّل (jfe-robustness)."
 description_zh: "整理《Journal of Financial Economics》（JFE）随刊托管的 Internet Appendix：决定哪些稳健性表、证明和补充推导移出正文，怎样交叉引用，并保证附录自成体系。"
 examples_zh:
   - "正文太长了，帮我把次要的稳健性表和推导整理进 JFE 的 Internet Appendix"
   - "附录里的表和正文里的“结果未报告”怎么一一对应起来？"
+examples_ar:
+  - "استخدم ملحق الإنترنت — JFE لهذه المهمة"
+  - "ساعدني في تطبيق ملحق الإنترنت — JFE على مشروعي الحالي"
 ---
 
 # Internet Appendix (jfe-internet-appendix)

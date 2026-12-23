@@ -1,5 +1,6 @@
 ---
 name: "mlsys-workflow"
+name_ar: "سير عمل MLSys"
 description: >-
   Use when planning an MLSys submission cycle end to end, from venue-fit and track choice through evaluation freeze, the October deadline, the four-day January response, notification, camera-ready, the March artifact-evaluation submission, and the May conference, with backward planning built around scarce GPU time and team ownership.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use mlsys workflow for this task
   - Help me apply mlsys workflow to my current project
 name_zh: "MLSys 项目流程"
+description_ar: "استخدمه عند تخطيط دورة تقديم MLSys من البداية للنهاية، من ملاءمة المنصة واختيار المسار عبر تجميد التقييم، وموعد أكتوبر، ورد يناير ذي الأربعة أيام، والإشعار، والنسخة النهائية، وتقديم تقييم القطع الأثرية في مارس، ومؤتمر مايو، مع تخطيط عكسي مبني حول وقت GPU النادر وملكية الفريق."
 description_zh: "把 MLSys 投稿周期当作项目管理来做：从选会场与 track、评测冻结、十月截稿、一月四天回复窗口、通知、camera-ready、三月产物评估到五月会议全程倒排，并为有限的 GPU 资源和团队分工留出余量。"
 examples_zh:
   - "帮我按 MLSys 的截止日期倒排一份从实验到产出的时间表，GPU 时间很紧"
   - "MLSys 从投稿到开会中间有哪些关键节点？帮我规划接下来的 timeline"
+examples_ar:
+  - "استخدم سير عمل MLSys لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل MLSys على مشروعي الحالي"
 ---
 
 # MLSys Workflow

@@ -1,5 +1,6 @@
 ---
 name: "usenixsec-artifact-evaluation"
+name_ar: "تقييم القطع الأثرية في USENIX Security"
 description: >-
   Use when packaging artifacts for USENIX Security Symposium evaluation — the mandatory Phase-1 availability check that acceptance is conditional on, the optional Phase-2 push for Artifacts Functional and Results Reproduced badges, and building security artifacts (exploits, scanners, datasets) that evaluators can run safely.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use usenixsec artifact evaluation for this task
   - Help me apply usenixsec artifact evaluation to my current project
 name_zh: "USENIX Security 产物评估"
+description_ar: "يُستخدم عند تجهيز القطع الأثرية لتقييم ندوة USENIX Security — فحص التوفر الإلزامي في المرحلة الأولى الذي يتوقف عليه القبول، والسعي الاختياري في المرحلة الثانية لنيل شارات «القطع الأثرية العاملة» و«النتائج القابلة للتكرار»، وبناء قطع أثرية أمنية (استغلالات، وماسحات، ومجموعات بيانات) يستطيع المقيّمون تشغيلها بأمان."
 description_zh: "为 USENIX Security 准备产物：第一阶段可用性检查是强制的，否则录用可能被撤销；第二阶段可选，可争取 Artifacts Functional 与 Results Reproduced 徽章。技能还覆盖如何打包漏洞利用、扫描器、数据集等安全产物，让评估者能安全运行。"
 examples_zh:
   - "USENIX Security 录用了，帮我准备强制性的 Phase-1 产物可用性检查"
   - "我想冲 USENIX Security 的 Results Reproduced 徽章，漏洞利用代码该怎么打包？"
+examples_ar:
+  - "استخدم تقييم القطع الأثرية في USENIX Security لهذه المهمة"
+  - "ساعدني في تطبيق تقييم القطع الأثرية في USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Artifact Evaluation

@@ -1,5 +1,6 @@
 ---
 name: "accounting-and-economics-research"
+name_ar: "بحوث المحاسبة والاقتصاد"
 description: >-
   Use when targeting 《会计与经济研究》(Accounting and Economics Research — 上海市教委主管、上海立信会计金融学院主办、双向匿名评审、不收版面费的财经双月刊) or deciding whether a Chinese accounting/finance/econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - accounting
   - economics
@@ -16,10 +18,14 @@ examples:
   - Use accounting and economics research for this task
   - Help me apply accounting and economics research to my current project
 name_zh: "《会计与经济研究》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة Accounting and Economics Research (مجلة مالية واقتصادية صينية كل شهرين، تشرف عليها لجنة تعليم شنغهاي وتصدرها جامعة شنغهاي ليكسين للمحاسبة والمالية، بمراجعة مزدوجة مجهولة الهوية وبلا رسوم نشر) أو تقرير مدى ملاءمة مخطوطة صينية في المحاسبة/المالية/الاقتصاد لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وأسلوب الملخص/الكلمات المفتاحية/الاستشهادات، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断中文会计、金融或经济稿件是否适合投《会计与经济研究》——上海市教委主管、上海立信会计金融学院主办的双向匿名评审、不收版面费的财经双月刊，覆盖财务会计、审计、公司治理、金融市场与税收等，并给出选题适配、摘要关键词与征引体例及退稿风险提示。"
 examples_zh:
   - "我这篇关于企业避税和会计信息质量的稿子适合投《会计与经济研究》吗？"
   - "帮我按《会计与经济研究》的体例检查摘要、关键词和参考文献"
+examples_ar:
+  - "استخدم بحوث المحاسبة والاقتصاد لهذه المهمة"
+  - "ساعدني في تطبيق بحوث المحاسبة والاقتصاد على مشروعي الحالي"
 ---
 
 # 《会计与经济研究》投稿（accounting-and-economics-research）

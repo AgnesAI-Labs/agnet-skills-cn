@@ -1,5 +1,6 @@
 ---
 name: "new-phytologist"
+name_ar: "New Phytologist"
 description: >-
   Use when targeting New Phytologist or deciding whether a plant-science manuscript fits this venue. Encodes the journal's fit, the integrative conceptual-advance and whole-plant/ecosystem-scale bar, evidence and data-deposition expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - new
   - phytologist
@@ -15,10 +17,14 @@ examples:
   - Use new phytologist for this task
   - Help me apply new phytologist to my current project
 name_zh: "《New Phytologist》期刊匹配"
+description_ar: "استخدمه عند استهداف New Phytologist أو تقرير ما إذا كانت مخطوطة علوم نبات تناسب هذه المنصة. يشفّر ملاءمة المجلة، ومعيار التقدم المفاهيمي التكاملي ومقياس النبات الكامل/النظام البيئي، وتوقعات الأدلة وإيداع البيانات، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "植物科学稿件能否投 New Phytologist？该刊在植物生态、生理、环境互作与共生（菌根、植物-微生物关系）上积淀深厚，要求整株或生态系统尺度的整合性概念推进，而非孤立的基因到功能机制。技能评估期刊匹配、数据存缴期望、写作风格与初筛风险。"
 examples_zh:
   - "我这个菌根共生研究算不算 New Phytologist 要的整合性概念突破？"
   - "按 New Phytologist 的标准帮我评估数据存缴和稿件匹配度"
+examples_ar:
+  - "استخدم New Phytologist لهذه المهمة"
+  - "ساعدني في تطبيق New Phytologist على مشروعي الحالي"
 ---
 
 # New Phytologist (new-phytologist)

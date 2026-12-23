@@ -1,5 +1,6 @@
 ---
 name: "conext-related-work"
+name_ar: "الأعمال ذات الصلة في CoNEXT"
 description: >-
   Use when writing the related-work and positioning of an ACM CoNEXT paper — covering the networking literature lanes (SIGCOMM, NSDI, IMC, SIGMETRICS, MobiCom, CCR), delta-first positioning against the venue's own recent programs, and keeping self-citations double-anonymous.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - related
@@ -16,10 +18,14 @@ examples:
   - Use conext related work for this task
   - Help me apply conext related work to my current project
 name_zh: "ACM CoNEXT 相关工作"
+description_ar: "استخدمه عند كتابة الأعمال ذات الصلة والتموضع لورقة ACM CoNEXT — ويغطي مسارات أدبيات الشبكات (SIGCOMM، NSDI، IMC، SIGMETRICS، MobiCom، CCR)، والتموضع الذي يبدأ بالفارق مقابل برامج المنصة نفسها الحديثة، والحفاظ على الاستشهادات الذاتية مزدوجة التعمية."
 description_zh: "撰写 ACM CoNEXT 论文的相关工作与定位，覆盖 SIGCOMM、NSDI、IMC、SIGMETRICS、MobiCom、CCR 等网络研究脉络，以增量为主对比该会议近年论文，并保持自引双盲匿名。"
 examples_zh:
   - "帮我重写 CoNEXT 论文的相关工作，突出相对 SIGCOMM 和 NSDI 最近工作的增量"
   - "我的 related work 只引了自家论文，按 CoNEXT 的评审口味补充文献"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في CoNEXT لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Related Work

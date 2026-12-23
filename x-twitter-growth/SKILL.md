@@ -1,5 +1,6 @@
 ---
 name: x-twitter-growth
+name_ar: "تنمية الحضور على X/Twitter"
 description: >-
   Use for growing on X/Twitter: tweets, threads, profile audit, competitors or
   posting plan. Audits the profile with profile_auditor.py, drafts with
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - twitter
   - growth
@@ -17,11 +19,15 @@ examples:
   - Use x twitter growth for this task
   - Help me apply x twitter growth to my current project
 name_zh: "X 账号增长运营"
+description_ar: "يُستخدم لتنمية الحضور على X/Twitter: التغريدات، والسلاسل، وتدقيق الملف الشخصي، والمنافسون أو خطة النشر. يدقق الملف الشخصي عبر profile_auditor.py، ويصوغ المسودات عبر tweet_composer.py، ويخطط للمنشورات عبر content_planner.py."
 description_zh: >-
   帮助运营和增长 X（Twitter）账号，审计个人资料、分析竞争对手、规划发帖节奏并起草推文与长推文串。
 examples_zh:
   - "帮我审计一下我的 X 个人资料和最近 30 条推文，给出改进建议"
   - "针对我的开发者账号规划一周的发帖计划并起草几条推文"
+examples_ar:
+  - "استخدم تنمية الحضور على X/Twitter لهذه المهمة"
+  - "ساعدني في تطبيق تنمية الحضور على X/Twitter على مشروعي الحالي"
 ---
 
 # X/Twitter Growth Engine

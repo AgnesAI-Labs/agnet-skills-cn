@@ -1,5 +1,6 @@
 ---
 name: "telnyx-messaging-javascript"
+name_ar: "المراسلة — JavaScript SDK"
 description: >-
   Send and receive SMS/MMS, handle opt-outs and delivery webhooks. Use for notifications, 2FA, or messaging apps.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -16,10 +18,14 @@ examples:
   - Use telnyx messaging javascript for this task
   - Help me apply telnyx messaging javascript to my current project
 name_zh: "Telnyx 短信与 MMS 收发（JavaScript）"
+description_ar: "أرسل واستقبل SMS/MMS، وتعامل مع إلغاء الاشتراك وwebhooks التسليم. استخدمه للإشعارات أو 2FA أو تطبيقات المراسلة."
 description_zh: "通过 Telnyx JavaScript SDK 发送和接收 SMS/MMS，处理退订（opt-out）和送达状态 webhook，用于通知、2FA 验证码及消息类应用，覆盖客户端配置与常见错误分支。"
 examples_zh:
   - "用 JavaScript SDK 给新注册用户发一条 2FA 验证码短信"
   - "用 JavaScript SDK，帮我处理短信退订回调并排查 MMS 送达 webhook 没触发的问题"
+examples_ar:
+  - "استخدم المراسلة — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق المراسلة — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

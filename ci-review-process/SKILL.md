@@ -1,5 +1,6 @@
 ---
 name: "ci-review-process"
+name_ar: "عملية مراجعة CI"
 description: >-
   Use to understand how Critical Inquiry (CI) evaluates a submission — peer review plus close reading by the editors-in-chief in consultation with the editorial team, the no-simultaneous-submission rule, the commissioned/special-issue routes, and the high ambition bar that defines the journal. Sets expectations and shapes the essay to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - review
@@ -16,10 +18,14 @@ examples:
   - Use ci review process for this task
   - Help me apply ci review process to my current project
 name_zh: "《Critical Inquiry》审稿流程"
+description_ar: "تُستخدم لفهم كيفية تقييم Critical Inquiry (CI) للإرسال — مراجعة أقران وقراءة قريبة من المحررين الرئيسيين بالتشاور مع الفريق التحريري، وقاعدة عدم الإرسال المتزامن، ومسارات المقالات المكلّفة/الأعداد الخاصة، ومعيار الطموح العالي الذي يعرّف المجلة. تضبط التوقعات وتشكّل المقال ليصمد أمام المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "解释 Critical Inquiry 如何评估投稿：同行评审加主编会同编辑团队的细读，禁止同时多投，另设约稿与专刊渠道以及很高的雄心门槛，帮作者理解评审流程并预判如何让文章经得起审读。"
 examples_zh:
   - "投 Critical Inquiry 前想了解它的审稿流程和禁止同时投稿规则"
   - "CI 的主编会细读全文，这对我准备稿件有什么影响？"
+examples_ar:
+  - "استخدم عملية مراجعة CI لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة CI على مشروعي الحالي"
 ---
 
 # Review Process (ci-review-process)

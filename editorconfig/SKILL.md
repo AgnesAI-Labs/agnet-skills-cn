@@ -1,17 +1,23 @@
 ---
 name: editorconfig
+name_ar: "EditorConfig"
 name_zh: "EditorConfig 生成"
+description_ar: "يولّد ملف .editorconfig شاملًا قائمًا على أفضل الممارسات بناءً على تحليل المشروع وتفضيلات المستخدم."
 description: Generates a comprehensive and best-practice-oriented .editorconfig file based on project analysis and user preferences.
 description_zh: "基于项目分析与用户偏好，生成全面且符合最佳实践的 .editorconfig 文件，统一团队编辑器配置。初始化或统一编码风格配置时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate an .editorconfig for this project"
   - "Unify indentation rules across the repo"
 examples_zh:
   - "给这个项目生成 .editorconfig"
   - "统一一下仓库的缩进规则"
+examples_ar:
+  - "ولّد ملف .editorconfig لهذا المشروع"
+  - "وحّد قواعد الإزاحة في المستودع"
 author: GitHub
 version: 1.0.0
 tags:

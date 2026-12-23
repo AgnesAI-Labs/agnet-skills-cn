@@ -1,17 +1,23 @@
 ---
 name: upstash-redis
+name_ar: "Redis عبر Upstash"
 name_zh: "Upstash Redis"
+description_ar: "استخدم Redis عبر HTTP من بيئات التشغيل بلا خادم والحافة (edge) باستخدام @upstash/redis، وأضف تحديد المعدل باستخدام @upstash/ratelimit. يُستخدم عندما يذكر المستخدم Upstash Redis، أو يحتاج Redis من معالج مسار أو وسيط في Next.js أو Vercel أو Cloudflare Workers أو Deno أو Bun دون تجميع اتصالات TCP، أو يريد cache-aside مع TTLs أو مخزن جلسات أو عدّادات أو محدد معدل 429 بنافذة ثابتة أو نافذة منزلقة أو دلو الرموز. لا تستخدمه مع عملاء Redis المستضاف ذاتياً أو القائم على TCP (ioredis، node-redis) أو إدارة Redis Cluster أو البحث بالتشابه المتجهي."
 description: "Use Redis over HTTP from serverless and edge runtimes with @upstash/redis, and add rate limiting with @upstash/ratelimit. Use when the user mentions Upstash Redis, needs Redis from a Next.js route handler or middleware, Vercel, Cloudflare Workers, Deno, or Bun without TCP connection pooling, or wants cache-aside with TTLs, a session store, counters, or a 429 rate limiter using fixed window, sliding window, or token bucket. DO NOT use for self-hosted or TCP Redis clients (ioredis, node-redis), Redis Cluster administration, or vector similarity search."
 description_zh: "在 serverless 与边缘运行时用 @upstash/redis 走 HTTP 访问 Redis，并用 @upstash/ratelimit 做限流：适合 Next.js route handler、Vercel、Cloudflare Workers 等无法维持 TCP 连接的场景，覆盖缓存、会话、计数器与固定/滑动窗口/令牌桶限流。自托管 TCP Redis 客户端不适用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Add Redis caching to this edge route"
   - "Implement a sliding-window rate limiter"
 examples_zh:
   - "给这个边缘路由加 Redis 缓存"
   - "实现一个滑动窗口限流器"
+examples_ar:
+  - "أضف تخزين Redis المؤقت إلى مسار الحافة هذا"
+  - "نفّذ محدد معدل بنافذة منزلقة"
 author: Upstash
 version: 1.0.0
 tags:

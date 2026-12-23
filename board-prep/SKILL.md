@@ -1,5 +1,6 @@
 ---
 name: board-prep
+name_ar: "التحضير لاجتماع المجلس"
 description: >-
   Use before a board meeting, investor update or fundraising pitch where the
   numbers will be challenged. Drills numbers cold, anticipates the hard
@@ -10,6 +11,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - board
   - prep
@@ -17,11 +19,15 @@ examples:
   - Use board prep for this task
   - Help me apply board prep to my current project
 name_zh: "董事会会议备战"
+description_ar: "تُستخدم قبل اجتماع مجلس الإدارة أو تحديث المستثمرين أو عرض جمع التمويل حيث ستُطعن الأرقام. تتمرّن على الأرقام بدقة باردة، وتستبق الأسئلة الصعبة، وتبني سردًا يعترف بالضعف دون خسارة القاعة."
 description_zh: >-
   在董事会会议、投资人更新或融资路演前做准备，把关键数字练熟、预判尖锐问题，并打磨承认弱点又不失信任的叙述。
 examples_zh:
   - "下周要开董事会，帮我把可能被追问的财务数字和刁钻问题都过一遍"
   - "融资路演前模拟董事们的对抗性提问，帮我准备好回答"
+examples_ar:
+  - "استخدم التحضير لاجتماع المجلس لهذه المهمة"
+  - "ساعدني في تطبيق التحضير لاجتماع المجلس على مشروعي الحالي"
 ---
 
 # /executive-mentor:board-prep — Board Meeting Preparation

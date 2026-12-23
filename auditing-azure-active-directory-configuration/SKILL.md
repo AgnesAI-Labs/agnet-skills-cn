@@ -1,5 +1,6 @@
 ---
 name: "auditing-azure-active-directory-configuration"
+name_ar: "تدقيق إعداد Azure AD"
 description: >-
   'Auditing Microsoft Entra ID (Azure Active Directory) configuration to identify risky authentication policies, overly permissive role assignments, stale accounts, conditional access gaps, and guest user risks using AzureAD PowerShell, Microsoft Graph API, and ScoutSuite. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - azure
   - active
@@ -17,10 +19,14 @@ examples:
   - Use auditing azure active directory configuration for this task
   - Help me apply auditing azure active directory configuration to my current project
 name_zh: "Entra ID 配置安全审计"
+description_ar: "يدقق إعداد Microsoft Entra ID (Azure Active Directory) لتحديد سياسات المصادقة المحفوفة بالمخاطر وتعيينات الأدوار المفرطة في السماح والحسابات القديمة وفجوات الوصول الشرطي ومخاطر المستخدمين الضيوف باستخدام AzureAD PowerShell وMicrosoft Graph API وScoutSuite."
 description_zh: "使用 AzureAD PowerShell、Microsoft Graph API 与 ScoutSuite 审计 Microsoft Entra ID（Azure AD）配置，发现高风险认证策略、权限过大的角色分配、长期未用账号、条件访问缺口和访客用户风险。"
 examples_zh:
   - "审计我们 Azure 租户的认证配置，找出没启用 MFA 和条件访问覆盖不到的用户"
   - "检查 Entra ID 里有没有权限过大的角色分配和长期不活跃的账号"
+examples_ar:
+  - "استخدم تدقيق إعداد Azure AD لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق إعداد Azure AD على مشروعي الحالي"
 ---
 
 # Auditing Azure Active Directory Configuration

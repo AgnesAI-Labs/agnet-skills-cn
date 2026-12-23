@@ -1,5 +1,6 @@
 ---
 name: onenote
+name_ar: "OneNote"
 description: >-
   Create, read, and manage OneNote notebooks, sections, and pages via Microsoft
   Graph API. Use when someone asks to "create OneNote pages", "read OneNote
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - onenote
   - microsoft-365
@@ -22,11 +24,15 @@ examples:
   - Use onenote for this task
   - Help me apply onenote to my current project
 name_zh: "OneNote 笔记管理"
+description_ar: "أنشئ دفاتر ملاحظات OneNote وأقسامها وصفحاتها واقرأها وأدرها عبر Microsoft Graph API. استخدمها عندما يطلب المستخدم «إنشاء صفحات OneNote» أو «قراءة ملاحظات OneNote» أو «أتمتة OneNote» أو «الحفظ في OneNote» أو «استخراج محتوى OneNote» أو «تنظيم دفاتر OneNote» أو «OneNote API». يغطي دفاتر الملاحظات والأقسام والصفحات (إنشاؤها بـ HTML) واستخراج المحتوى والبحث."
 description_zh: >-
   通过 Microsoft Graph API 创建、读取和管理 OneNote 笔记本、分区与页面，支持用 HTML 生成富文本页面、提取内容和跨笔记搜索。
 examples_zh:
   - "把这周的会议纪要整理成 OneNote 页面，放在工程笔记本里。"
   - "帮我搜一下 OneNote 里关于发布计划的笔记，并在原页面后面追加更新。"
+examples_ar:
+  - "استخدم OneNote لهذه المهمة"
+  - "ساعدني في تطبيق OneNote على مشروعي الحالي"
 ---
 
 # OneNote

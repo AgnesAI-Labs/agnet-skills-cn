@@ -1,5 +1,6 @@
 ---
 name: "webconf-reproducibility"
+name_ar: "قابلية إعادة الإنتاج في WWW"
 description: >-
   Use when hardening the reproducibility of a Web Conference (WWW) paper whose evidence rests on crawls, platform APIs, live systems, or user logs — covering dataset decay, temporal snapshots, seed and environment reporting, the reproducibility appendix inside the 12-page PDF, and honest claims when the Web itself cannot be replayed.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use webconf reproducibility for this task
   - Help me apply webconf reproducibility to my current project
 name_zh: "WWW 可复现性"
+description_ar: "يُستخدم عند تقوية قابلية إعادة إنتاج ورقة في مؤتمر الويب (WWW) تعتمد أدلتها على عمليات الزحف أو واجهات API للمنصات أو أنظمة حية أو سجلات المستخدمين — ويغطي تآكل مجموعات البيانات، واللقطات الزمنية، والإبلاغ عن البذور والبيئة، وملحق قابلية إعادة الإنتاج داخل PDF المكوّن من 12 صفحة، والادعاءات الصادقة عندما يتعذر إعادة تشغيل الويب نفسه."
 description_zh: "针对依赖爬虫、平台 API、线上系统或用户日志的 WWW 论文强化可复现性：应对数据集衰减、记录时间快照、报告随机种子与环境，在 12 页内的附录写复现说明，并在 Web 无法重放时如实陈述。"
 examples_zh:
   - "我的 WWW 论文基于自己爬的论坛数据和平台 API，帮我把可复现性附录写扎实"
   - "平台已经改版，旧爬虫结果没法重跑，论文里该怎么诚实说明数据集衰减和快照"
+examples_ar:
+  - "استخدم قابلية إعادة الإنتاج في WWW لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة الإنتاج في WWW على مشروعي الحالي"
 ---
 
 # Web Conference Reproducibility

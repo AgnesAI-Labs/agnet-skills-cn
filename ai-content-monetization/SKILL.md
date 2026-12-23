@@ -1,5 +1,6 @@
 ---
 name: ai-content-monetization
+name_ar: "تحقيق الدخل من المحتوى بالذكاء الاصطناعي"
 description: >-
   Automate online content creation and monetization with AI — blog posts,
   videos, social media, affiliate marketing, and digital products. Use when:
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - monetization
   - content-creation
@@ -21,11 +23,15 @@ examples:
   - Use ai content monetization for this task
   - Help me apply ai content monetization to my current project
 name_zh: "AI 内容变现自动化"
+description_ar: "يؤتمت إنشاء المحتوى عبر الإنترنت وتحقيق الدخل منه بالذكاء الاصطناعي — منشورات المدونات، والفيديوهات، ووسائل التواصل الاجتماعي، والتسويق بالعمولة، والمنتجات الرقمية. يُستخدم عند: بناء تدفقات دخل سلبي بالذكاء الاصطناعي، وأتمتة تسويق المحتوى، وتوسيع إنتاج المحتوى."
 description_zh: >-
   用 AI 搭建内容创作与变现流水线，覆盖 SEO 博客、视频、社交媒体分发、订阅邮件和联盟营销，从选题生成到广告、赞助与数字产品销售形成可复用流程，发布前保留人工审核。
 examples_zh:
   - "帮我规划一个居家办公设备主题的联盟营销博客，列出选题、文章结构和变现方式"
   - "搭一套每周 AI 工具订阅邮件的自动化流程，包含选题、撰写和赞助位安排"
+examples_ar:
+  - "استخدم تحقيق الدخل من المحتوى بالذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق تحقيق الدخل من المحتوى بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Content Monetization — Passive Income with AI

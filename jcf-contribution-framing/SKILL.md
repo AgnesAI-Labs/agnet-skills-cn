@@ -1,5 +1,6 @@
 ---
 name: "jcf-contribution-framing"
+name_ar: "صياغة المساهمة — JCF"
 description: >-
   Use when sharpening the stated contribution of a Journal of Corporate Finance (JCF) manuscript — turning a result into a crisp "what is new and why it matters to corporate finance" claim that survives the editor's desk screen. It frames the pitch (abstract, intro, cover letter); it does not run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jcf contribution framing for this task
   - Help me apply jcf contribution framing to my current project
 name_zh: "《Journal of Corporate Finance》贡献凝练"
+description_ar: "استخدمها عند صقل المساهمة المعلنة لمخطوطة Journal of Corporate Finance (JCF) — بتحويل النتيجة إلى ادعاء واضح «ما الجديد ولماذا يهم تمويل الشركات» يجتاز الفحص المكتبي للمحرر. تؤطّر العرض (الملخص والمقدمة وخطاب التغطية)؛ ولا تجري التحليل."
 description_zh: "把 Journal of Corporate Finance 稿件的实证结果提炼成一句话就能说清的新意与意义，让摘要、引言和投稿信的主张经得起该刊的主动桌拒筛查；只做贡献表达，不代跑数据分析。"
 examples_zh:
   - "编辑两分钟扫摘要就可能桌拒，帮我按 Journal of Corporate Finance 的口味重写贡献句"
   - "这篇杠杆与治理的论文结果有了，但贡献写得很散，帮我凝练成 JCF 投稿信里的 pitch"
+examples_ar:
+  - "استخدم صياغة المساهمة — JCF لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة — JCF على مشروعي الحالي"
 ---
 
 # Contribution Framing (jcf-contribution-framing)

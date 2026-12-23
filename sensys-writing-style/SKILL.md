@@ -1,5 +1,6 @@
 ---
 name: "sensys-writing-style"
+name_ar: "أسلوب كتابة SenSys"
 description: >-
   Use when drafting or revising a SenSys paper's abstract, introduction, and system sections — building the sensing-pain to mechanism to measured-behavior arc inside the double-column limit, putting the buildable system on the first page, reporting energy and latency as numbers not adjectives, and pairing every claim with a measurement.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - style
@@ -15,10 +17,14 @@ examples:
   - Use sensys writing style for this task
   - Help me apply sensys writing style to my current project
 name_zh: "SenSys 写作风格"
+description_ar: "يُستخدم عند صياغة أو مراجعة ملخص ورقة SenSys ومقدمتها وأقسام النظام — بناء قوس من ألم الاستشعار إلى الآلية إلى السلوك المقيس ضمن حد الأعمدة المزدوجة، ووضع النظام القابل للبناء في الصفحة الأولى، والإبلاغ عن الطاقة وزمن الاستجابة كأرقام لا صفات، وربط كل ادعاء بقياس."
 description_zh: "起草或修订 SenSys 论文的摘要、引言和系统章节，在双栏篇幅内建立从传感痛点、机制到实测行为的叙事，把可构建系统放到首页，用数字而非形容词报告能耗与延迟，并让每条论断对应测量。"
 examples_zh:
   - "按 SenSys 风格帮我重写摘要和引言，突出实测能耗数字"
   - "这篇嵌入式系统论文的系统和评估章节怎么写出 SenSys 的味道"
+examples_ar:
+  - "استخدم أسلوب كتابة SenSys لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة SenSys على مشروعي الحالي"
 ---
 
 # SenSys Writing Style

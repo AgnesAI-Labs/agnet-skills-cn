@@ -1,5 +1,6 @@
 ---
 name: accessibility-compliance
+name_ar: "الامتثال لإمكانية الوصول"
 description: >-
   Implement WCAG 2.2 compliant interfaces with mobile accessibility, inclusive
   design patterns, and assistive technology support. Use when auditing
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - accessibility
   - compliance
@@ -18,11 +20,15 @@ examples:
   - Use accessibility compliance for this task
   - Help me apply accessibility compliance to my current project
 name_zh: "WCAG 2.2 无障碍实现"
+description_ar: "ينفّذ واجهات متوافقة مع WCAG 2.2 مع إمكانية الوصول على الجوال وأنماط التصميم الشاملة ودعم التقنيات المساعدة. يُستخدم عند تدقيق إمكانية الوصول، أو تنفيذ أنماط ARIA، أو البناء لقارئات الشاشة، أو ضمان تجارب مستخدم شاملة."
 description_zh: >-
   按 WCAG 2.2 规范实现包容性界面，包括语义化 HTML、ARIA 模式、键盘导航与焦点管理、屏幕阅读器支持、表单标注、减弱动效与高对比度，以及 iOS VoiceOver 和 Android TalkBack 移动端无障碍。
 examples_zh:
   - "给这个下拉菜单组件加上符合 WCAG 2.2 的键盘导航和 ARIA 属性"
   - "帮我实现一个对屏幕阅读器友好的表单，并支持系统的减弱动效设置"
+examples_ar:
+  - "استخدم الامتثال لإمكانية الوصول لهذه المهمة"
+  - "ساعدني في تطبيق الامتثال لإمكانية الوصول على مشروعي الحالي"
 ---
 
 # Accessibility Compliance

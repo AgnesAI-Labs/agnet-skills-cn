@@ -1,17 +1,23 @@
 ---
 name: azure-servicebus-dotnet
+name_ar: "Azure Service Bus لـ .NET"
 name_zh: "Service Bus .NET"
+description_ar: "SDK الخاص بـ Azure Service Bus لـ .NET. مراسلة مؤسسية بقوائم الانتظار والموضوعات والاشتراكات والجلسات. تُستخدم لتوصيل الرسائل بشكل موثوق وأنماط النشر/الاشتراك ومعالجة الرسائل الميتة والمعالجة في الخلفية. المحفزات: «Service Bus»، «ServiceBusClient»، «ServiceBusSender»، «ServiceBusReceiver»، «ServiceBusProcessor»، «message queue»، «pub/sub .NET»، «dead letter queue»."
 description: "Azure Service Bus SDK for .NET. Enterprise messaging with queues, topics, subscriptions, and sessions. Use for reliable message delivery, pub/sub patterns, dead letter handling, and background processing. Triggers: \"Service Bus\", \"ServiceBusClient\", \"ServiceBusSender\", \"ServiceBusReceiver\", \"ServiceBusProcessor\", \"message queue\", \"pub/sub .NET\", \"dead letter queue\"."
 description_zh: "Azure Service Bus .NET SDK：企业级消息传递，覆盖队列、主题、订阅与会话，支持可靠投递、发布订阅、死信处理与后台处理。在 .NET 中接入企业消息队列时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Process messages with a Service Bus processor"
   - "Move poison messages to the dead letter queue"
 examples_zh:
   - "用 Service Bus 处理器消费消息"
   - "把毒消息移到死信队列"
+examples_ar:
+  - "عالج الرسائل باستخدام معالج Service Bus"
+  - "انقل الرسائل السامة إلى قائمة الانتظار الميتة"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: cra-readiness
+name_ar: "جاهزية CRA"
 description: >-
   Use when a company that sells software, connected devices or firmware in the
   EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies,
@@ -14,6 +15,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - cra
   - readiness
@@ -21,10 +23,14 @@ examples:
   - Use cra readiness for this task
   - Help me apply cra readiness to my current project
 name_zh: "欧盟 CRA 合规就绪"
+description_ar: "استخدمه عندما تسأل شركة تبيع البرمجيات أو الأجهزة المتصلة أو البرامج الثابتة في الاتحاد الأوروبي هل ينطبق قانون المرونة السيبرانية (CRA، اللائحة 2024/2847)، أو يجب أن تبلّغ عن ثغرة مستغلة فعلياً أو حادث أمني بموجب المادة 14 (مواعيد 24س/72س، منصة ENISA Single Reporting Platform)، أو يجب أن تصنف المنتجات كأهم أو حرجة، أو تختار طريقاً للمطابقة أو فترة دعم، أو تتحقق من SBOM، أو تصل إلى علامة CE بحلول ديسمبر 2027. أربعة سكربتات حتمية مع مقالات مُستشهد بها."
 description_zh: "帮助在欧盟销售软件、联网设备或固件的企业判断《Cyber Resilience Act》（CRA，法规 2024/2847）是否适用，处理第 14 条漏洞与事件上报、产品重要或关键分类、合格评定路径、支持期和 SBOM 检查，直至 2027 年 12 月 CE 标志要求。"
 examples_zh:
   - "我们一款联网设备卖到欧盟，帮我判断 CRA 是否适用以及要按重要还是关键产品分类"
   - "我们发现了正在被利用的漏洞，帮我梳理 CRA 第 14 条 24 小时和 72 小时的上报流程"
+examples_ar:
+  - "استخدم جاهزية CRA لهذه المهمة"
+  - "ساعدني في تطبيق جاهزية CRA على مشروعي الحالي"
 ---
 
 # CRA Readiness

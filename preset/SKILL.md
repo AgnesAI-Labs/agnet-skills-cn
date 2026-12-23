@@ -1,5 +1,6 @@
 ---
 name: preset
+name_ar: "النشر بالإعداد المسبق"
 description: >-
   Intelligently deploys Azure OpenAI models to optimal regions by analyzing
   capacity across all available regions. Automatically checks current region
@@ -15,17 +16,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - preset
 examples:
   - Use preset for this task
   - Help me apply preset to my current project
 name_zh: "Azure OpenAI 区域容量部署"
+description_ar: "ينشر نماذج Azure OpenAI بذكاء في المناطق المثلى من خلال تحليل السعة في جميع المناطق المتاحة. يتحقق تلقائيًا من المنطقة الحالية أولًا ويعرض البدائل عند الحاجة. الاستخدام: نشر سريع، منطقة مثالية، أفضل منطقة، اختيار تلقائي للمنطقة، إعداد سريع، فحص سعة متعدد المناطق، نشر عالي التوفر، النشر في أفضل موقع. عدم الاستخدام: اختيار SKU مخصص (استخدم customize)، اختيار إصدار محدد (استخدم customize)، إعداد سعة مخصص (استخدم customize)، نشر PTU (استخدم customize)."
 description_zh: >-
   分析各可用区域的容量，把 Azure OpenAI 模型自动部署到当前或最优区域，支持多区域容量检查、高可用部署，以及必要时新建 Microsoft Foundry 项目。
 examples_zh:
   - "帮我把 gpt-4o 部署到 Azure OpenAI 当前容量最充足的最佳区域"
   - "检查一下我订阅里哪些区域能部署这个 Azure OpenAI 模型"
+examples_ar:
+  - "استخدم النشر بالإعداد المسبق لهذه المهمة"
+  - "ساعدني في تطبيق النشر بالإعداد المسبق على مشروعي الحالي"
 ---
 
 # Deploy Model to Optimal Region

@@ -1,5 +1,6 @@
 ---
 name: openapi-spec
+name_ar: "مواصفة OpenAPI"
 description: >-
   OpenAPI is the standard format for describing HTTP APIs in YAML or JSON, from
   which docs, typed clients and mock servers can be generated. Use this skill to
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - openapi
   - swagger
@@ -23,11 +25,15 @@ examples:
   - Use openapi spec for this task
   - Help me apply openapi spec to my current project
 name_zh: "OpenAPI 3.1 规范编写"
+description_ar: "OpenAPI هو التنسيق المعياري لوصف واجهات HTTP APIs بصيغة YAML أو JSON، والتي يمكن منها توليد التوثيق والعملاء المهيكلة وخوادم المحاكاة. استخدم هذه المهارة لكتابة مواصفة OpenAPI 3.1، وفحصها باستخدام Redocly CLI، وتوليد أنواع TypeScript وعميل fetch مهيكل، وبناء توثيق HTML، وإبقاء المواصفة صالحة. استخدمها عندما يقول المستخدم «اكتب مواصفة OpenAPI» أو «وثّق REST API الخاص بي» أو «ولّد عميلاً من openapi.yaml» أو «افحص ملف swagger الخاص بي»."
 description_zh: >-
   编写 OpenAPI 3.1 规范并用 Redocly CLI 校验，再生成 TypeScript 类型、带类型的 fetch 客户端和 HTML 文档，保持规范持续有效。
 examples_zh:
   - "在 openapi.yaml 里新增一个归档项目的接口，并跑一遍 Redocly 校验。"
   - "用 openapi-typescript 从这份规范生成 TypeScript 类型和客户端。"
+examples_ar:
+  - "استخدم مواصفة OpenAPI لهذه المهمة"
+  - "ساعدني في تطبيق مواصفة OpenAPI على مشروعي الحالي"
 ---
 
 # OpenAPI Specification

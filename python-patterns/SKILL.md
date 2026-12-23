@@ -1,17 +1,23 @@
 ---
 name: python-patterns
+name_ar: "أنماط Python"
 name_zh: "Python 惯用模式"
+description_ar: "أنماط تصميم وأفضل ممارسات خاصة بـ Python بما في ذلك البروتوكولات وفئات البيانات ومديري السياق والمزخرفات وasync/await وتلميحات الأنواع وتنظيم الحزم. استخدمها عند العمل مع شيفرة Python لتطبيق أنماط Pythonic."
 description: Python-specific design patterns and best practices including protocols, dataclasses, context managers, decorators, async/await, type hints, and package organization. Use when working with Python code to apply Pythonic patterns.
 description_zh: "Python 特有的设计模式与最佳实践：Protocol 结构化子类型、dataclass、上下文管理器、装饰器、async/await、类型注解与包组织。写 Python 代码想要地道写法时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Refactor this class into a dataclass"
   - "Use Protocol instead of inheritance here"
 examples_zh:
   - "把这个类重构成 dataclass"
   - "这里用 Protocol 替代继承"
+examples_ar:
+  - "أعد هيكلة هذه الفئة إلى فئة بيانات (dataclass)"
+  - "استخدم Protocol بدلاً من الوراثة هنا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

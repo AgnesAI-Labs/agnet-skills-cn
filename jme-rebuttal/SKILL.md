@@ -1,5 +1,6 @@
 ---
 name: "jme-rebuttal"
+name_ar: "الرد على المحكمين — JME"
 description: >-
   Use after a Journal of Monetary Economics (JME) revise-and-resubmit to plan the response letter and revision — given JME's distinctive "up or out" rule (the resubmission ends in acceptance or rejection, no second R&R) and the ~50% publication-likelihood signal an R&R carries.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jme rebuttal for this task
   - Help me apply jme rebuttal to my current project
 name_zh: "《Journal of Monetary Economics》审稿回复"
+description_ar: "استخدمها بعد مراجعة وإعادة تقديم من Journal of Monetary Economics (JME) لتخطيط خطاب الرد والمراجعة — نظرًا لقاعدة «صعود أو خروج» المميزة في JME (تنتهي إعادة التقديم بقبول أو رفض، لا R&R ثانٍ) وإشارة احتمال النشر ~50% التي يحملها R&R."
 description_zh: "针对 JME 独特的 up-or-out 规则（返修后只能接收或拒稿，没有第二次 R&R）和 R&R 约 50% 发表概率信号，规划回复信和修改优先级。"
 examples_zh:
   - "JME 给了 R&R，按 up or out 规则帮我排出必须回应的审稿意见优先级"
   - "JME 返修只有一次机会，帮我起草回复信并决定哪些意见必须让步"
+examples_ar:
+  - "استخدم الرد على المحكمين — JME لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JME على مشروعي الحالي"
 ---
 
 # R&R Rebuttal Strategy (jme-rebuttal)

@@ -1,5 +1,6 @@
 ---
 name: "asr-review-process"
+name_ar: "عملية مراجعة ASR"
 description: >-
   Use to understand how the American Sociological Review (ASR) evaluates a manuscript — masked (anonymous) peer review, what reviewers across sociological traditions weigh, decision categories, and the ethics rules (no simultaneous submission). Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - review
@@ -16,10 +18,14 @@ examples:
   - Use asr review process for this task
   - Help me apply asr review process to my current project
 name_zh: "《American Sociological Review》审稿流程"
+description_ar: "يُستخدم لفهم كيفية تقييم American Sociological Review (ASR) للمخطوطة — مراجعة أقران مقنّعة (مجهولة)، وما يزنه المحكمون عبر التقاليد السوسيولوجية، وفئات القرارات، وقواعد الأخلاقيات (لا تقديم متزامن). يحدد التوقعات ويشكّل الورقة لتنجح في المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 American Sociological Review 的匿名同行评审如何评估稿件，包括跨方法传统的审稿人关注点、编辑部初筛、决策类别与禁止同时投稿的伦理规则，帮助预判评审风险。"
 examples_zh:
   - "ASR 的 masked review 流程是什么，投稿前该防哪些问题？"
   - "帮我理解 ASR 的决策类别和审稿人通常考察什么"
+examples_ar:
+  - "استخدم عملية مراجعة ASR لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ASR على مشروعي الحالي"
 ---
 
 # Review Process (asr-review-process)

@@ -1,5 +1,6 @@
 ---
 name: cowork-expense-audit
+name_ar: "تدقيق المصروفات"
 description: >-
   Cowork-style sweep of a folder of receipts, statements, and expense exports --
   categorizes every transaction, matches receipts to statement lines, flags
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - expense
@@ -19,11 +21,15 @@ examples:
   - Use cowork expense audit for this task
   - Help me apply cowork expense audit to my current project
 name_zh: "报销票据审计"
+description_ar: "مسح بأسلوب Cowork لمجلد إيصالات وكشوف وتصديرات مصروفات — يصنّف كل معاملة، ويطابق الإيصالات مع سطور الكشف، ويرفع علامة على انتهاكات السياسة والشذوذ، وينتج تقرير مصروفات نظيفاً ومذكرة نتائج."
 description_zh: >-
   扫描收据、银行流水和报销导出文件，对每笔交易分类，把收据与流水逐笔匹配，标记违规和异常支出，最终输出清晰的费用报告和问题备忘录。
 examples_zh:
   - "帮我核对这个文件夹里的收据和信用卡账单，找出缺票据和超标的报销"
   - "把这些费用导出按类别整理成一份报销报告，并标出异常交易"
+examples_ar:
+  - "استخدم تدقيق المصروفات لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق المصروفات على مشروعي الحالي"
 ---
 
 # Cowork Expense Audit

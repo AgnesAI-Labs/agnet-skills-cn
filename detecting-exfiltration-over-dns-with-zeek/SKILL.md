@@ -1,5 +1,6 @@
 ---
 name: "detecting-exfiltration-over-dns-with-zeek"
+name_ar: "كشف التسريب عبر DNS بـ Zeek"
 description: >-
   Detect DNS-based data exfiltration by analyzing Zeek dns.log for high-entropy subdomains, oversized TXT/NULL records, and anomalous query volume or patterns. Use when investigating suspected DNS tunneling, covert C2 over DNS, or data exfiltration hidden in DNS queries against network traffic captured by Zeek.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - exfiltration
   - over
@@ -17,10 +19,14 @@ examples:
   - Use detecting exfiltration over dns with zeek for this task
   - Help me apply detecting exfiltration over dns with zeek to my current project
 name_zh: "Zeek DNS 外泄检测"
+description_ar: "اكتشف تسريب البيانات عبر DNS بتحليل Zeek dns.log بحثًا عن نطاقات فرعية عالية الإنتروبيا، وسجلات TXT/NULL المفرطة الحجم، وحجم أو أنماط استعلام شاذة. استخدمها عند التحقيق في نفق DNS مشتبه به، أو C2 خفي عبر DNS، أو تسريب بيانات مخفي في استعلامات DNS ضمن حركة شبكة التقطها Zeek."
 description_zh: "分析 Zeek dns.log，查找高熵子域名、超大 TXT/NULL 记录和异常查询量或查询模式，识别 DNS 隧道、隐蔽 C2 或用 DNS 隐藏的数据外泄。"
 examples_zh:
   - "用 Zeek 的 dns.log 检查内网有没有通过 DNS 传输数据的隧道"
   - "找出查询负载异常大、带超长 TXT 记录的 DNS 请求"
+examples_ar:
+  - "استخدم كشف التسريب عبر DNS بـ Zeek لهذه المهمة"
+  - "ساعدني في تطبيق كشف التسريب عبر DNS بـ Zeek على مشروعي الحالي"
 ---
 
 

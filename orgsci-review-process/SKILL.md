@@ -1,5 +1,6 @@
 ---
 name: "orgsci-review-process"
+name_ar: "عملية مراجعة OrgSci"
 description: >-
   Use when you want to understand how Organization Science review and decisions work before or after submitting — the decentralized senior-editor model with strong SE autonomy, the conflict-of-interest routing cascade, double-blind submission preparation, and how to read a decision letter at this venue.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - review
@@ -16,10 +18,14 @@ examples:
   - Use orgsci review process for this task
   - Help me apply orgsci review process to my current project
 name_zh: "《Organization Science》审稿流程"
+description_ar: "استخدمه لفهم كيفية عمل المراجعة والقرارات في Organization Science قبل الإرسال أو بعده — نموذج المحرر الأقدم اللامركزي مع استقلالية قوية للمحرر، وتسلسل توجيه تضارب المصالح، وإعداد الإرسال مزدوج التعمية، وكيفية قراءة خطاب القرار في هذه الجهة."
 description_zh: "读懂 Organization Science 的评审与决定机制：高级编辑拥有很强自主权的分散式模式、利益冲突路由规则、双盲投稿准备，以及如何解读该刊的决定信。适合投稿前理解它与管理科学等姐妹刊的流程差异，或收到决定后判断是谁、依据什么做出的结论。"
 examples_zh:
   - "Organization Science 的审稿流程和 Management Science 有什么区别？"
   - "收到 Organization Science 的决定信，怎么理解 senior editor 的角色和结论？"
+examples_ar:
+  - "استخدم عملية مراجعة OrgSci لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة OrgSci على مشروعي الحالي"
 ---
 
 # Review Process (orgsci-review-process)

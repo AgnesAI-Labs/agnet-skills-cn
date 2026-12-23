@@ -1,5 +1,6 @@
 ---
 name: "management-science"
+name_ar: "مجلة Management Science"
 description: >-
   Use when targeting Management Science (MS) or deciding whether an operations / finance / information-systems / marketing / decision-analysis / behavioral / strategy manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - management
   - science
@@ -15,10 +17,14 @@ examples:
   - Use management science for this task
   - Help me apply management science to my current project
 name_zh: "《Management Science》选刊定位"
+description_ar: "استخدمه عند استهداف مجلة Management Science (MS) أو تقرير ما إذا كانت مخطوطة في العمليات أو المالية أو نظم المعلومات أو التسويق أو تحليل القرار أو السلوك أو الاستراتيجية تناسب هذا المحفل. يرمّز ملاءمة المجلة وصياغة الإطار ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "评估运营、金融、信息系统、营销、决策分析、行为与战略稿件是否适合 INFORMS 旗舰刊 Management Science，考察其跨系部门制下的匹配度、方法与证据门槛、体例和桌拒风险。"
 examples_zh:
   - "我这篇定价与竞争实证适合投 Management Science 的哪个系别"
   - "帮我判断这篇信息系统论文是投 Management Science 还是 ISR"
+examples_ar:
+  - "استخدم مجلة Management Science لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Management Science على مشروعي الحالي"
 ---
 
 # Management Science (management-science)

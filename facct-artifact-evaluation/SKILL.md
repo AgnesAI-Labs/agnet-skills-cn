@@ -1,5 +1,6 @@
 ---
 name: "facct-artifact-evaluation"
+name_ar: "تقييم مواد ACM FAccT"
 description: >-
   Use when preparing the accountability artifacts that accompany an ACM FAccT paper — datasheets for datasets, model cards, data statements, audit and impact-assessment documentation, and released code/data — since FAccT's culture centers documentation and accountability infrastructure rather than a formal ACM artifact-badging track; covers what makes each genre credible, anonymized-review versus public-release versions, and consistency with the paper's harm claims.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use facct artifact evaluation for this task
   - Help me apply facct artifact evaluation to my current project
 name_zh: "FAccT 产物评估"
+description_ar: "يُستخدم عند إعداد مواد المساءلة التي تصاحب ورقة ACM FAccT — صحائف مجموعات البيانات وبطاقات النماذج وبيانات البيانات ووثائق التدقيق وتقييم الأثر والكود/البيانات المنشورة — لأن ثقافة FAccT تتمحور حول الوثائق وبنية المساءلة بدلًا من مسار رسمي لشارات المواد في ACM؛ يغطي ما يجعل كل نوع موثوقًا ونسخ المراجعة المجهولة مقابل الإصدار العام والاتساق مع ادعاءات الضرر في الورقة."
 description_zh: "为 ACM FAccT 论文准备透明度与问责配套材料：数据集数据表、模型卡、数据声明、审计与影响评估文档及代码数据发布；FAccT 不跑 ACM 徽章评审，而是看重这些文档的可信度及其与论文危害主张的一致性。"
 examples_zh:
   - "FAccT 论文要求的数据集数据表和模型卡该怎么写？"
   - "匿名评审版和公开版的补充材料要分开准备吗？"
+examples_ar:
+  - "استخدم تقييم مواد ACM FAccT لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد ACM FAccT على مشروعي الحالي"
 ---
 
 # FAccT Artifact Evaluation

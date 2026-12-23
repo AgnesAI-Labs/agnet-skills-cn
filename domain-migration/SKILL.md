@@ -1,5 +1,6 @@
 ---
 name: domain-migration
+name_ar: "ترحيل النطاقات"
 description: >-
   Executes a domain rebrand, subdomain-to-subfolder merge, or blog URL
   consolidation with zero ranking loss, shipping a verified 1-to-1 redirect
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - domain
   - migration
@@ -20,11 +22,15 @@ examples:
   - Use domain migration for this task
   - Help me apply domain migration to my current project
 name_zh: "域名迁移与 SEO 保排名"
+description_ar: "ينفّذ إعادة تسمية نطاق، أو دمج نطاق فرعي في مجلد فرعي، أو توحيد روابط مدونة دون خسارة ترتيب، ويسلّم تهيئة تحويل 1-to-1 مُتحققة، وscripts/verify-redirects.sh، وتعديلات تحويل canonical وschema، ومسودات تواصل seo/backlink-transfer-emails.md. استخدمها عندما يغيّر المستخدم النطاقات، أو يعيد التسمية التجارية، أو ينقل blog. إلى /blog، أو يدمج مواقع، أو يعيد تسمية مسارات URL دفعة واحدة، أو يسأل كيف يرحّل دون خسارة حركة SEO."
 description_zh: >-
   执行域名更换、子域名并入子目录或博客 URL 整合，生成 1 对 1 重定向配置、验证脚本、canonical 与结构化数据切换以及外链迁移邮件草稿。
 examples_zh:
   - "我们准备把 blog.example.com 迁到 /blog，帮我做一份不掉排名的迁移方案"
   - "公司要从旧域名换成新品牌域名，生成重定向配置和外链联系邮件"
+examples_ar:
+  - "استخدم ترحيل النطاقات لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل النطاقات على مشروعي الحالي"
 ---
 
 # Domain Migration

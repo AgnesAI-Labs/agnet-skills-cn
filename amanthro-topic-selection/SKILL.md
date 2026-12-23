@@ -1,5 +1,6 @@
 ---
 name: "amanthro-topic-selection"
+name_ar: "اختيار الموضوع AA"
 description: >-
   Use when deciding whether an anthropology project fits American Anthropologist (AA) and which section to target. AA is the four-field AAA flagship, so the test is significance across anthropology (sociocultural, archaeology, biological, linguistic), not single-subfield novelty. Helps frame the question and pick a section; it does not collect data or conduct fieldwork.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use amanthro topic selection for this task
   - Help me apply amanthro topic selection to my current project
 name_zh: "《American Anthropologist》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان مشروع أنثروبولوجيا يناسب American Anthropologist (AA) وأي قسم تستهدف. AA هي الرائدة في الحقول الأربعة لـ AAA، لذا الاختبار هو الأهمية عبر الأنثروبولوجيا (اجتماعية-ثقافية، أثرية، بيولوجية، لغوية)، لا الجدة في مجال فرعي واحد. يساعد على تأطير السؤال واختيار قسم؛ ولا يجمع البيانات أو يجري العمل الميداني."
 description_zh: "检验人类学项目是否契合 AA 及其四个领域旗舰定位，并选择合适栏目（研究论文、Vital Topics Forum、World/Public/Multimodal Anthropologies 等），看研究是否对人类学整体有意义。"
 examples_zh:
   - "我的文化遗产研究够不够 AA 的四领域分量，还是投子领域期刊更合适"
   - "这篇多模态或公共人类学作品该投 AA 的哪个栏目"
+examples_ar:
+  - "استخدم اختيار الموضوع AA لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع AA على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (amanthro-topic-selection)

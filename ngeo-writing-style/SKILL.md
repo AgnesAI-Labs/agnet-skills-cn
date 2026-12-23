@@ -1,5 +1,6 @@
 ---
 name: "ngeo-writing-style"
+name_ar: "أسلوب كتابة Nature Geoscience"
 description: >-
   Use when polishing the prose of a Nature Geoscience manuscript for Nature house style, accessibility to non-specialists, precise terminology, and calibrated Earth-science claims. Polishes language; does not restructure the result or manage the length budget.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ngeo writing style for this task
   - Help me apply ngeo writing style to my current project
 name_zh: "《Nature Geoscience》写作规范"
+description_ar: "استخدمه عند تلميع نثر مخطوطة Nature Geoscience لأسلوب Nature، وإمكانية الوصول لغير المتخصصين، والمصطلحات الدقيقة، والادعاءات المعايرة في علوم الأرض. يلمّع اللغة؛ ولا يعيد بناء النتيجة أو يدير ميزانية الطول."
 description_zh: "按 Nature 的文字风格打磨 Nature Geoscience 稿件：让非本子领域的地球科学家也能读懂开篇与意义，首次出现即定义缩写与符号、统一术语和单位，把结论放在前面并使用主动语态，同时校准地球科学论断的确定程度与不确定性表述。适合结果和方法稳定后的后期润色。"
 examples_zh:
   - "我的稿子术语太专业，海洋学家和大气科学家都看不懂，按 Nature Geoscience 风格改一下"
   - "帮我按 Nature 的写作风格统一缩写、单位和论断强度的措辞"
+examples_ar:
+  - "استخدم أسلوب كتابة Nature Geoscience لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Writing Style (ngeo-writing-style)

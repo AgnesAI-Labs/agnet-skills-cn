@@ -1,5 +1,6 @@
 ---
 name: "msom-contribution-framing"
+name_ar: "تأطير مساهمة M&SOM"
 description: >-
   Use when turning analytical or empirical results into an explicit operations contribution for a Manufacturing & Service Operations Management (M&SOM) manuscript — stating the managerial implication, the new operational insight, and why an operations decision is central, including the structured-abstract framing M&SOM requires.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use msom contribution framing for this task
   - Help me apply msom contribution framing to my current project
 name_zh: "《Manufacturing & Service Operations Management》贡献凝练"
+description_ar: "استخدمه عند تحويل نتائج تحليلية أو تجريبية إلى مساهمة عملياتية صريحة لمخطوطة Manufacturing & Service Operations Management (M&SOM) — بيان التضمين الإداري، والبصيرة العملياتية الجديدة، ولماذا يكون قرار العمليات مركزيًا، بما يشمل تأطير الملخص المنظم الذي يتطلبه M&SOM."
 description_zh: "把分析或实证结果提炼成 MSOM 稿件明确的操作管理贡献：说清管理启示、新的运营洞察，以及为何某个运营决策处在核心位置，并按 M&SOM 要求写出结构式摘要框架。"
 examples_zh:
   - "我证明了最优订购策略的结构，但说不清管理意义，帮我按 MSOM 要求写贡献和管理启示段"
   - "Department Editor 说我的文章运营管理内核不清，帮我重新提炼贡献陈述和结构式摘要"
+examples_ar:
+  - "استخدم تأطير مساهمة M&SOM لهذه المهمة"
+  - "ساعدني في تطبيق تأطير مساهمة M&SOM على مشروعي الحالي"
 ---
 
 # Contribution Framing (msom-contribution-framing)

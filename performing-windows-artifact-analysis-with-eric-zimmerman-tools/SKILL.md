@@ -1,5 +1,6 @@
 ---
 name: "performing-windows-artifact-analysis-with-eric-zimmerman-tools"
+name_ar: "تحليل آثار Windows بأدوات Eric Zimmerman"
 description: >-
   Performs comprehensive Windows forensic artifact analysis using Eric Zimmerman's open-source EZ Tools suite (KAPE, MFTECmd, PECmd, LECmd, JLECmd, Timeline Explorer) to parse registry hives, prefetch files, event logs, and file system metadata. Use during DFIR investigations that need a timeline of program execution, file access, and persistence built from Windows artifacts.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - artifact
@@ -19,10 +21,14 @@ examples:
   - Use performing windows artifact analysis with eric zimmerman tools for this task
   - Help me apply performing windows artifact analysis with eric zimmerman tools to my current project
 name_zh: "Eric Zimmerman 工具 Windows 痕迹分析"
+description_ar: "ينفّذ تحليل آثار جنائية شاملة لـ Windows باستخدام مجموعة EZ Tools مفتوحة المصدر من Eric Zimmerman (KAPE، MFTECmd، PECmd، LECmd، JLECmd، Timeline Explorer) لتحليل خلايا السجل وملفات prefetch وسجلات الأحداث وبيانات أنظمة الملفات الوصفية. استخدمه في تحقيقات DFIR التي تحتاج خطًا زمنيًا لتنفيذ البرامج والوصول للملفات والاستمرارية مبنية من آثار Windows."
 description_zh: "使用 Eric Zimmerman 的 EZ Tools 套件（KAPE、MFTECmd、PECmd、LECmd、JLECmd、Timeline Explorer）解析注册表 hive、Prefetch、事件日志和文件系统元数据，构建程序执行、文件访问与持久化时间线。"
 examples_zh:
   - "用 KAPE 收集一台机器的痕迹，再用 MFTECmd 和 PECmd 解析出执行记录"
   - "帮我用 EZ Tools 分析这个磁盘镜像的 Prefetch 和 LNK 文件，还原程序执行时间线"
+examples_ar:
+  - "استخدم تحليل آثار Windows بأدوات Eric Zimmerman لهذه المهمة"
+  - "ساعدني في تطبيق تحليل آثار Windows بأدوات Eric Zimmerman على مشروعي الحالي"
 ---
 
 # Performing Windows Artifact Analysis with Eric Zimmerman Tools

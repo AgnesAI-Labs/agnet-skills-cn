@@ -1,5 +1,6 @@
 ---
 name: "cte-topic-selection"
+name_ar: "اختيار الموضوع في CTE"
 description: >-
   Use when a 《财贸经济》 manuscript is at the topic-selection stage and the fit to fiscal / tax / finance / trade / consumption scope, the theoretical grounding, the marginal-contribution sentences, or the venue match are unsettled. Produces the contribution-sentence template and the scope-fit checklist. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use cte topic selection for this task
   - Help me apply cte topic selection to my current project
 name_zh: "《财贸经济》选题"
+description_ar: "استخدمه عندما تكون مخطوطة 《财贸经济》 في مرحلة اختيار الموضوع وتكون الملاءمة لنطاق المالية/الضريبة/التمويل/التجارة/الاستهلاك، أو الأساس النظري، أو جمل المساهمة الهامشية، أو ملاءمة المنصة غير محسومة. ينتج قالب جملة المساهمة وقائمة تحقق ملاءمة النطاق. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "在《财贸经济》选题阶段判断稿件是否对口：检查是否落在财政、税收、货币金融、贸易、流通或消费议题，能否挂上财政分权、最优税收、货币传导、金融摩擦等理论并紧扣中国财经政策现实，边际贡献能否拆成 3–5 条独立贡献，并给出与《金融研究》《世界经济》等刊的取舍建议。"
 examples_zh:
   - "我想冲《财贸经济》，帮我看这个数字金融选题够不够财经、边际贡献能不能写出来"
   - "我在《财贸经济》和《金融研究》之间犹豫，帮我判断选题和定位更合适哪本"
+examples_ar:
+  - "استخدم اختيار الموضوع في CTE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في CTE على مشروعي الحالي"
 ---
 
 # 财贸经济选题（cte-topic-selection）

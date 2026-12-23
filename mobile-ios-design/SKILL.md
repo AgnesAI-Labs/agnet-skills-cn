@@ -1,5 +1,6 @@
 ---
 name: mobile-ios-design
+name_ar: "تصميم iOS للهواتف"
 description: >-
   Master iOS Human Interface Guidelines and SwiftUI patterns for building native
   iOS apps. Use when designing iOS interfaces, implementing SwiftUI views, or
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - mobile
   - ios
@@ -18,11 +20,15 @@ examples:
   - Use mobile ios design for this task
   - Help me apply mobile ios design to my current project
 name_zh: "iOS 界面设计"
+description_ar: "أتقن إرشادات iOS Human Interface Guidelines وأنماط SwiftUI لبناء تطبيقات iOS أصلية. استخدمه عند تصميم واجهات iOS، أو تنفيذ عروض SwiftUI، أو ضمان اتباع التطبيقات لمبادئ تصميم Apple."
 description_zh: >-
   遵循 iOS Human Interface Guidelines 与 SwiftUI 模式构建原生 iOS 应用，涵盖 SwiftUI 布局、NavigationStack 和 TabView 导航、SF Symbols、Dynamic Type、深色模式及无障碍支持。
 examples_zh:
   - "按 Apple HIG 规范设计一个 iOS 健身应用的导航和标签栏结构"
   - "用 SwiftUI 写一个支持 Dynamic Type 和深色模式的个人资料页"
+examples_ar:
+  - "استخدم تصميم iOS للهواتف لهذه المهمة"
+  - "ساعدني في تطبيق تصميم iOS للهواتف على مشروعي الحالي"
 ---
 
 # iOS Mobile Design

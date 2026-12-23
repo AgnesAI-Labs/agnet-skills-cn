@@ -1,5 +1,6 @@
 ---
 name: "journal-of-clinical-investigation"
+name_ar: "مجلة الاستقصاء السريري (JCI)"
 description: >-
   Use when targeting Journal of Clinical Investigation (JCI) or deciding whether a translational medicine manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - clinical
@@ -16,10 +18,14 @@ examples:
   - Use journal of clinical investigation for this task
   - Help me apply journal of clinical investigation to my current project
 name_zh: "《Journal of Clinical Investigation》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Clinical Investigation (JCI) أو تقرير مدى ملاءمة مخطوطة في الطب الانتقالي لهذه المنصة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《Journal of Clinical Investigation》（JCI，美国临床研究学会主办）强调疾病机制的清晰洞见而非仅相关性，且必须立足人类临床样本、遗传、影像或生物标志物，动物和体外实验只做机制深化；该技能评估转化医学稿件是否达到该刊门槛，定位介于综合大奖刊与学会临床刊之间。"
 examples_zh:
   - "我的转化医学论文有人类样本和动物机制实验，够不够投 JCI？帮我评估"
   - "帮我把这篇疾病机制研究按《临床研究杂志》强调的人类样本和机制洞见重写框架"
+examples_ar:
+  - "استخدم مجلة الاستقصاء السريري (JCI) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الاستقصاء السريري (JCI) على مشروعي الحالي"
 ---
 
 # Journal of Clinical Investigation (journal-of-clinical-investigation)

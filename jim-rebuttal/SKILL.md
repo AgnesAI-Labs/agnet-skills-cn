@@ -1,5 +1,6 @@
 ---
 name: "jim-rebuttal"
+name_ar: "الرد على المحكمين — JIM"
 description: >-
   Use when responding to a Journal of International Marketing (JIM) decision letter — triaging reviewer demands, deciding whether to collect new-country data, and writing the point-by-point response. It manages the revision round; the upstream skills execute the actual fixes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jim rebuttal for this task
   - Help me apply jim rebuttal to my current project
 name_zh: "《Journal of International Marketing》审稿回复"
+description_ar: "استخدمها عند الرد على خطاب قرار Journal of International Marketing (JIM) — فرز مطالب المراجعين، وتقرير ما إذا كان يجب جمع بيانات بلدان جديدة، وكتابة الرد نقطة بنقطة. تدير جولة المراجعة؛ والمهارات السابقة تنفّذ الإصلاحات الفعلية."
 description_zh: "回应 JIM 的修改决定信：给审稿人要求分优先级，权衡是否补采新国家数据，并撰写逐条回复；管理返修轮次，具体分析修改由其他技能完成。"
 examples_zh:
   - "JIM 审稿人要求再加两个国家的样本，帮我判断该不该做并起草回复"
   - "收到了 JIM 的大修意见，帮我整理意见对照表并写出逐条回复信"
+examples_ar:
+  - "استخدم الرد على المحكمين — JIM لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JIM على مشروعي الحالي"
 ---
 
 # Revision & Response Strategy (jim-rebuttal)

@@ -1,5 +1,6 @@
 ---
 name: research
+name_ar: "البحث"
 description: >-
   Use for any research request that doesn't clearly match a research specialist
   ('research X', 'look into Y'). Routes with classifier.py to pulse, grants,
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - research
 examples:
   - Use research for this task
   - Help me apply research to my current project
 name_zh: "通用研究路由"
+description_ar: "يُستخدم لأي طلب بحثي لا يطابق بوضوح أحد مختصي البحث (\"ابحث عن X\"، \"تحرَّ عن Y\"). يوجّه باستخدام classifier.py إلى pulse أو grants أو litreview أو syllabus أو patent أو dossier أو deepread، أو يشغّل بحثه الخاص المستشهد به."
 description_zh: >-
   面向通用研究请求的运行时编排器，通过分类器把问题路由到 pulse、grants、litreview、syllabus、patent、dossier 或 deepread 等专家技能，或自行执行带引用的搜索流程。
 examples_zh:
   - "帮我研究一下固态电池最近的商业化进展"
   - "我想了解某项专利的技术路线，帮我找到合适的调研流程"
+examples_ar:
+  - "استخدم البحث لهذه المهمة"
+  - "ساعدني في تطبيق البحث على مشروعي الحالي"
 ---
 
 # Research — Hybrid Router + Fallback

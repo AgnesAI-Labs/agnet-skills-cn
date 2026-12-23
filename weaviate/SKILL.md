@@ -1,5 +1,6 @@
 ---
 name: weaviate
+name_ar: "قاعدة بيانات Weaviate"
 description: >-
   Weaviate is an open-source vector database that stores objects with embeddings
   and searches them by meaning, keyword (BM25) or both at once. Use this skill
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - weaviate
   - vector-database
@@ -23,11 +25,15 @@ examples:
   - Use weaviate for this task
   - Help me apply weaviate to my current project
 name_zh: "Weaviate 向量数据库"
+description_ar: "Weaviate هي قاعدة بيانات متجهية مفتوحة المصدر تخزّن الكائنات مع التضمينات وتبحث فيها بالمعنى أو بالكلمة المفتاحية (BM25) أو بكليهما معًا. استخدم هذه المهارة لتشغيل Weaviate باستخدام Docker، وتعريف المجموعات بمُتجهات، واستيراد البيانات على دفعات، وتنفيذ استعلامات قريبة من النص وهجينة ومُرشّحة، وإجراء RAG بوحدة توليدية، ونسخ نسخة محلية احتياطيًا، باستخدام عميل v4 لـ Python أو v3 لـ TypeScript."
 description_zh: >-
   Weaviate 是开源向量数据库，存储带嵌入向量的对象并支持语义搜索、BM25 关键词搜索和混合检索，本技能涵盖 Docker 部署、集合定义、批量导入、RAG 和备份。
 examples_zh:
   - "用 Docker 起一个 Weaviate 实例，建个带 text2vec 向量化器的集合并批量导入文档"
   - "在 Weaviate 里写一个带过滤条件的混合检索查询，再结合生成模块做 RAG"
+examples_ar:
+  - "استخدم قاعدة بيانات Weaviate لهذه المهمة"
+  - "ساعدني في تطبيق قاعدة بيانات Weaviate على مشروعي الحالي"
 ---
 
 # Weaviate

@@ -1,6 +1,8 @@
 ---
 name: azure-compute-batch-java
+name_ar: "Azure Batch (Java)"
 name_zh: "Azure Batch Java"
+description_ar: "Azure Batch SDK لـ Java. يشغّل مهام دفعية متوازية وHPC واسعة النطاق بالمجموعات والمهام والعقد الحاسوبية. التشغيلات: «BatchClient java» و«azure batch java» و«batch pool java» و«batch job java» و«HPC java» و«parallel computing java»."
 description: |-
   Azure Batch SDK for Java. Run large-scale parallel and HPC batch jobs with pools, jobs, tasks, and compute nodes.
   Triggers: "BatchClient java", "azure batch java", "batch pool java", "batch job java", "HPC java", "parallel computing java".
@@ -8,12 +10,16 @@ description_zh: "Azure Batch Java SDK：用池、作业、任务和计算节点�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a batch pool for HPC jobs in Java"
   - "Submit a large parallel workload to Azure Batch"
 examples_zh:
   - "在 Java 里建一个跑 HPC 作业的批处理池"
   - "把大批量并行任务提交到 Azure Batch"
+examples_ar:
+  - "أنشئ مجموعة Batch لمهام HPC في Java"
+  - "أرسل حمل عمل متوازيًا كبيرًا إلى Azure Batch"
 author: Microsoft
 version: 1.0.0
 tags:

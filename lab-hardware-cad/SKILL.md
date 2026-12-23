@@ -1,5 +1,6 @@
 ---
 name: lab-hardware-cad
+name_ar: "تصميم أجهزة المختبر بـ CAD"
 description: >-
   Designs custom laboratory hardware as parametric build123d models and exports
   fabrication artifacts as STEP, STL, and DXF files - microfluidic chips and
@@ -14,6 +15,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lab
   - hardware
@@ -22,11 +24,15 @@ examples:
   - Use lab hardware cad for this task
   - Help me apply lab hardware cad to my current project
 name_zh: "实验室硬件 CAD 设计"
+description_ar: "يصمم أجهزة مختبر مخصصة كنماذج build123d بارامترية ويصدّر قطع التصنيع كملفات STEP وSTL وDXF — رقائق ومواضع microfluidic، وحوامل optomechanical ومحوّلات breadboard، وحاملات cuvette وmicroplate، ورفوف الأنابيب، ومنصات سلوك الحيوان، وتجهيزات أجهزة مطبوعة ثلاثية الأبعاد. استخدم هذه المهارة عندما تحتاج مهمة بحثية إلى جزء مادي يجب أن يتلاءم مع أواني مختبر قياسية أو طاولة بصرية أو نظام cage أو طابعة أو CNC أو عملية ليزر."
 description_zh: >-
   用参数化 build123d 模型设计定制实验室硬件，导出 STEP、STL 和 DXF 加工文件，涵盖微流控芯片、光机支架、孔板夹具和 3D 打印仪器固定件。
 examples_zh:
   - "给标准微孔板设计一个 3D 打印夹具，导出 STEP 和 STL 文件"
   - "做一个匹配光学面包板 25mm 孔距的镜架转接件，参数化建模"
+examples_ar:
+  - "استخدم تصميم أجهزة المختبر بـ CAD لهذه المهمة"
+  - "ساعدني في تطبيق تصميم أجهزة المختبر بـ CAD على مشروعي الحالي"
 ---
 
 # Lab Hardware CAD

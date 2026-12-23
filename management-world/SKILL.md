@@ -1,5 +1,6 @@
 ---
 name: "management-world"
+name_ar: "مجلة «عالم الإدارة»"
 description: >-
   Use when targeting 《管理世界》(Management World) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, framing, method, house-style, official-submission-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - management
   - world
@@ -15,10 +17,14 @@ examples:
   - Use management world for this task
   - Help me apply management world to my current project
 name_zh: "《管理世界》选刊定位"
+description_ar: "استخدمه عند استهداف مجلة 《管理世界》 (Management World) أو تقرير ما إذا كانت مخطوطة صينية في العلوم الاجتماعية أو الاقتصاد أو الإدارة تناسب هذه المجلة. يطبّق ملاءمة المجلة وصياغة الإطار والمنهج والأسلوب الداخلي والفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "评估中文社科与经济管理稿件是否适合《管理世界》，围绕中国管理实践与制度情境、企业和公共政策问题，检查方法、体例与可操作性政策建议，并给出高频拒稿风险与改投方向。"
 examples_zh:
   - "我这篇企业创新政策研究适合投《管理世界》吗"
   - "帮我按《管理世界》的选题偏好调整一篇案例研究的引言和政策建议"
+examples_ar:
+  - "استخدم مجلة «عالم الإدارة» لهذه المهمة"
+  - "ساعدني في تطبيق مجلة «عالم الإدارة» على مشروعي الحالي"
 ---
 
 # 《管理世界》投稿（management-world）

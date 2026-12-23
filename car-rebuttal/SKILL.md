@@ -1,5 +1,6 @@
 ---
 name: "car-rebuttal"
+name_ar: "رد CAR"
 description: >-
   Use when a Contemporary Accounting Research (CAR) revise-and-resubmit arrives — planning the revision and drafting a point-by-point response to two reviewers and the subject Editor, including any new analyses, robustness, and updated Data Integrity/code-sharing materials. Drafts the response; it does not run the new estimation (car-data-analysis) or the final preflight (car-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - car
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use car rebuttal for this task
   - Help me apply car rebuttal to my current project
 name_zh: "《Contemporary Accounting Research》审稿回复"
+description_ar: "تُستخدم عند وصول مراجعة وإعادة إرسال من Contemporary Accounting Research (CAR) — تخطيط المراجعة وصياغة رد نقطة بنقطة لمحكّمين اثنين ومحرر القسم، بما في ذلك أي تحليلات جديدة والمتانة ومواد سلامة البيانات/مشاركة الكود المحدثة. يكتب الرد؛ ولا ينفذ التقدير الجديد (car-data-analysis) أو الفحص النهائي (car-submission)."
 description_zh: "收到 Contemporary Accounting Research 返修后规划修订并起草给两位审稿人和责任编辑的逐点回复，涵盖新增分析、稳健性检验和更新的数据完整性与代码共享材料。"
 examples_zh:
   - "CAR 的 R&R 回来了，帮我安排修订优先级并写回复信"
   - "审稿人要新增识别检验，CAR 返修回复和代码共享材料怎么同步更新？"
+examples_ar:
+  - "استخدم رد CAR لهذه المهمة"
+  - "ساعدني في تطبيق رد CAR على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (car-rebuttal)

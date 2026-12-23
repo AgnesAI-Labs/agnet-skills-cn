@@ -1,5 +1,6 @@
 ---
 name: "mind-workflow"
+name_ar: "سير عمل Mind"
 description: >-
   Use as the entry point for any Mind (philosophy journal) article. Routes to the right Mind sub-skill based on where you are in the lifecycle and whether the piece is an article, discussion note, book review, or critical notice. Mind is analytic philosophy — argument, not data — so the router's first job is to confirm there is a sharp thesis and a sound argument. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use mind workflow for this task
   - Help me apply mind workflow to my current project
 name_zh: "《Mind》项目流程"
+description_ar: "استخدمه كنقطة دخول لأي مقال في Mind (مجلة فلسفة). يوجّه إلى مهارة Mind الفرعية المناسبة حسب موقعك في دورة الحياة وما إذا كان العمل مقالًا أو ملاحظة مناقشة أو مراجعة كتاب أو إشعارًا نقديًا. Mind فلسفة تحليلية — حجة لا بيانات — لذا أول مهمة للموجّه تأكيد وجود أطروحة حادة وحجة سليمة. يوزّع؛ ولا يصوغ المحتوى."
 description_zh: "Mind 投稿的总入口路由：先确认论文是否有一个明确论点和站得住的论证，再按当前进度和体裁（article、discussion、book review、critical notice）导向对应的 Mind 子技能，不直接代写内容。"
 examples_zh:
   - "我刚想给 Mind 投稿但不知道第一步该从选题还是论证入手，该走哪个流程？"
   - "决定信回来了，按 Mind 的流程接下来该用哪个技能处理修改和回复？"
+examples_ar:
+  - "استخدم سير عمل Mind لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Mind على مشروعي الحالي"
 ---
 
 # Mind Workflow Router (mind-workflow)

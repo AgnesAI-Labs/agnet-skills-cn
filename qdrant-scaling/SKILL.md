@@ -1,17 +1,23 @@
 ---
 name: qdrant-scaling
+name_ar: "توسيع Qdrant"
 name_zh: "Qdrant 扩容"
+description_ar: "يرشد قرارات توسيع Qdrant. استخدمها عندما يسأل أحد «كم عقدة أحتاج» أو «البيانات لا تتسع لعقدة واحدة» أو «أحتاج إنتاجية أكبر» أو «العنقود بطيء» أو «المستأجرون كثيرون» أو «رأسي أم أفقي» أو «كيف أُجزّئ» أو «أحتاج إضافة سعة»."
 description: "Guides Qdrant scaling decisions. Use when someone asks 'how many nodes do I need', 'data doesn't fit on one node', 'need more throughput', 'cluster is slow', 'too many tenants', 'vertical or horizontal', 'how to shard', or 'need to add capacity'."
 description_zh: "Qdrant 扩容决策指南：先确定扩的是数据量、查询吞吐还是延迟，再选纵向或横向、分片与加节点。单机装不下或集群变慢时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Our data doesn't fit on one node"
   - "How do we shard this collection?"
 examples_zh:
   - "数据单机装不下了"
   - "这个集合该怎么分片？"
+examples_ar:
+  - "بياناتنا لا تتسع لعقدة واحدة"
+  - "كيف نُجزّئ هذه المجموعة؟"
 author: GitHub
 version: 1.0.0
 tags:

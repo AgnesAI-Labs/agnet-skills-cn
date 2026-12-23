@@ -1,5 +1,6 @@
 ---
 name: nanogpt
+name_ar: "nanoGPT"
 description: >-
   Educational GPT implementation in ~300 lines. Reproduces GPT-2 (124M) on
   OpenWebText. Clean, hackable code for learning transformers. By Andrej
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - model architecture
   - nanogpt
@@ -22,11 +24,15 @@ examples:
   - Use nanogpt for this task
   - Help me apply nanogpt to my current project
 name_zh: "nanoGPT 教学实现"
+description_ar: "تنفيذ تعليمي لـ GPT في ~300 سطر. يعيد إنتاج GPT-2 (124M) على OpenWebText. كود نظيف قابل للتعديل لتعلّم المحوّلات. من Andrej Karpathy. مثالي لفهم معمارية GPT من الصفر. درّب على Shakespeare (CPU) أو OpenWebText (متعدد GPUs)."
 description_zh: >-
   用约 300 行简洁 PyTorch 代码实现的 GPT 教学项目，复现 GPT-2（124M）并可在 Shakespeare 或 OpenWebText 上训练，适合从零理解 transformer 架构。
 examples_zh:
   - "帮我把 nanoGPT 跑起来，先在 CPU 上用 Shakespeare 数据集训练一个字符级模型"
   - "怎么用 nanoGPT 在 OpenWebText 上复现 GPT-2 124M，大概需要多少张 A100？"
+examples_ar:
+  - "استخدم nanoGPT لهذه المهمة"
+  - "ساعدني في تطبيق nanoGPT على مشروعي الحالي"
 ---
 
 # nanoGPT - Minimalist GPT Training

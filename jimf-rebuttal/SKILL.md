@@ -1,5 +1,6 @@
 ---
 name: "jimf-rebuttal"
+name_ar: "الرد على المحكمين — JIMF"
 description: >-
   Use when a Journal of International Money and Finance (JIMF) decision letter has arrived and you need a response-letter strategy for an R&R or a reject-and-resubmit. Plans the revision and response; it does not pre-empt objections before submission (jimf-referee-strategy).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jimf rebuttal for this task
   - Help me apply jimf rebuttal to my current project
 name_zh: "《Journal of International Money and Finance》审稿回复"
+description_ar: "استخدمها عند وصول خطاب قرار من Journal of International Money and Finance (JIMF) والحاجة إلى استراتيجية خطاب رد لـ R&R أو رفض وإعادة تقديم. تخطط للمراجعة والرد؛ ولا تستبق الاعتراضات قبل التقديم (jimf-referee-strategy)."
 description_zh: "应对 JIMF 的 R&R 或 reject-and-resubmit 决定信：解读编辑信的优先级，协调意见相左的审稿人，把混合审稿报告转成优先级明确的逐条回复计划。"
 examples_zh:
   - "JIMF 给了 R&R，两个审稿人一个要更多识别、一个要政策含义，帮我协调回复"
   - "审稿人要求做我觉得没必要的稳健性检验，帮我起草 JIMF 回复信怎么婉拒"
+examples_ar:
+  - "استخدم الرد على المحكمين — JIMF لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JIMF على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jimf-rebuttal)

@@ -1,5 +1,6 @@
 ---
 name: mistral-api
+name_ar: "Mistral API"
 description: >-
   Mistral AI API gives access to Mistral's chat, code, embedding, OCR and speech
   models from a Paris-based provider, with an optional EU regional endpoint. Use
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - mistral
   - llm
@@ -21,11 +23,15 @@ examples:
   - Use mistral api for this task
   - Help me apply mistral api to my current project
 name_zh: "Mistral API"
+description_ar: "تتيح Mistral AI API الوصول إلى نماذج المحادثة والكود والتضمين وOCR والكلام من Mistral، مزوّد مقره باريس، مع نقطة نهاية إقليمية للاتحاد الأوروبي اختيارية. استخدمه عندما تحتاج إلى إكمال المحادثات، أو البث، أو استدعاء الدوال، أو مخرجات JSON، أو Codestral fill-in-the-middle، أو التضمينات، أو الاستدلال في منطقة الاتحاد الأوروبي."
 description_zh: >-
   调用 Mistral AI API 使用聊天、代码、嵌入、OCR 和语音模型，支持流式输出、函数调用、JSON 模式、Codestral 补全以及欧盟区域推理。
 examples_zh:
   - "用 Mistral API 的法语模型总结这批客服工单并走欧盟区域"
   - "用 Codestral 给这个 Python 函数补全中间部分"
+examples_ar:
+  - "استخدم Mistral API لهذه المهمة"
+  - "ساعدني في تطبيق Mistral API على مشروعي الحالي"
 ---
 
 # Mistral AI API

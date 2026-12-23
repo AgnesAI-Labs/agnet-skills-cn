@@ -1,5 +1,6 @@
 ---
 name: "car-review-process"
+name_ar: "عملية مراجعة CAR"
 description: >-
   Use when you need to understand how Contemporary Accounting Research (CAR) evaluates a manuscript — the double-anonymous, two-reviewer process, the role of the subject Editor and the EIC who approves all acceptances, generative-AI rules for reviewers, and CAR's formal appeals process. Explains the process; it does not draft the revision response (car-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - car
   - review
@@ -16,10 +18,14 @@ examples:
   - Use car review process for this task
   - Help me apply car review process to my current project
 name_zh: "《Contemporary Accounting Research》审稿流程"
+description_ar: "تُستخدم عند الحاجة إلى فهم كيفية تقييم Contemporary Accounting Research (CAR) للمخطوطة — العملية المزدوجة التعمية بمحكّمين اثنين، ودور محرر القسم ورئيس التحرير الذي يوافق على جميع القبولات، وقواعد الذكاء الاصطناعي التوليدي للمراجعين، وعملية الاستئناف الرسمية في CAR. يشرح العملية؛ ولا يكتب رد المراجعة (car-rebuttal)."
 description_zh: "解释 Contemporary Accounting Research 的双盲双审稿人流程、责任编辑与主编在录用中的角色、审稿人生成式 AI 使用规则以及正式申诉机制，帮助预判决定信号和申诉可行性。"
 examples_zh:
   - "CAR 的审稿流程里谁最终决定录用，责任编辑和主编各管什么？"
   - "我收到 CAR 拒稿，值不值得走正式申诉流程？"
+examples_ar:
+  - "استخدم عملية مراجعة CAR لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة CAR على مشروعي الحالي"
 ---
 
 # Review Process (car-review-process)

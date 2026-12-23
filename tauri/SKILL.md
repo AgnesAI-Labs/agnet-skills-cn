@@ -1,5 +1,6 @@
 ---
 name: tauri
+name_ar: "Tauri"
 description: >-
   Tauri builds desktop and mobile apps from a web frontend and a Rust backend,
   rendering the UI in the operating system's webview instead of a bundled
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - tauri
   - desktop
@@ -25,11 +27,15 @@ examples:
   - Use tauri for this task
   - Help me apply tauri to my current project
 name_zh: "Tauri 桌面应用"
+description_ar: "يبني Tauri تطبيقات سطح مكتب وجوال من واجهة ويب وخلفية Rust، ويعرض الواجهة في webview نظام التشغيل بدلًا من Chromium مضمّن. استخدمه عند إنشاء تطبيق Tauri v2 أو توسيعه: التهيئة بـ create-tauri-app، وكتابة أوامر Rust واستدعائها بـ invoke، ودفع الأحداث أو بيانات القنوات إلى الواجهة، وإضافة الإضافات، وإصلاح أخطاء الصلاحيات \"not allowed\" في capabilities، وتجميع المثبّتات، وشحن تحديثات تلقائية موقّعة. كلمات التفعيل: tauri، tauri v2، tauri command، tauri plugin، capabilities، system webview، rust desktop app."
 description_zh: >-
   使用 Tauri v2 以 Web 前端加 Rust 后端构建桌面和移动应用，涵盖 create-tauri-app 脚手架、Rust 命令与 invoke、事件通道、插件权限配置、打包签名与自动更新。
 examples_zh:
   - "用 Tauri v2 建一个应用，前端调用 Rust 命令保存笔记"
   - "导出时报 fs.write_text_file not allowed，帮我配置 capabilities 权限"
+examples_ar:
+  - "استخدم Tauri لهذه المهمة"
+  - "ساعدني في تطبيق Tauri على مشروعي الحالي"
 ---
 
 # Tauri

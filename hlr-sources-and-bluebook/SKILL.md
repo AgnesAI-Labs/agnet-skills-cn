@@ -1,5 +1,6 @@
 ---
 name: "hlr-sources-and-bluebook"
+name_ar: "مصادر HLR وBluebook"
 description: >-
   Use when citing authority in a Harvard Law Review (HLR) piece — pinpoint citations, the authority hierarchy, and The Bluebook (which HLR co-publishes). Governs how sources are cited and weighted; it does not build the footnote apparatus end-to-end (hlr-footnotes-and-cite-check) or write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - sources
@@ -16,10 +18,14 @@ examples:
   - Use hlr sources and bluebook for this task
   - Help me apply hlr sources and bluebook to my current project
 name_zh: "《Harvard Law Review》引注与 Bluebook 规范"
+description_ar: "استخدمه عند الاستشهاد بالمرجعية في مقال في Harvard Law Review (HLR) — استشهادات التحديد الدقيق وهرمية المرجعية وThe Bluebook (الذي يشارك HLR في نشره). يحكم كيفية الاستشهاد بالمصادر وترجيحها؛ ولا يبني جهاز الحواشي من البداية إلى النهاية (hlr-footnotes-and-cite-check) ولا يكتب النثر."
 description_zh: "规范哈佛法律评论稿件的权威引注方式：处理 pinpoint cite、权威位阶判断和作为 Bluebook 共同出版方的第 22 版格式，决定引用什么以及如何给权重；不负责搭建整套脚注体系或撰写正文。"
 examples_zh:
   - "帮我把这篇 HLR 文章的判例和法条引注按 Bluebook 第 22 版统一格式"
   - "这篇文章该多引次级文献还是判例，HLR 的权威位阶怎么排？"
+examples_ar:
+  - "استخدم مصادر HLR وBluebook لهذه المهمة"
+  - "ساعدني في تطبيق مصادر HLR وBluebook على مشروعي الحالي"
 ---
 
 # Sources and Bluebook (hlr-sources-and-bluebook)

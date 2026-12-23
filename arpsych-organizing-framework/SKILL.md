@@ -1,5 +1,6 @@
 ---
 name: "arpsych-organizing-framework"
+name_ar: "الإطار التنظيمي في ARPsych"
 description: >-
   Use when imposing an analytical structure or taxonomy on a psychology literature for an Annual Review of Psychology (ARPsych) review — the "spine" that turns a reading list into an argument about the field. Designs the framework; it does not gather the literature (arpsych-literature-synthesis) or judge coverage and balance (arpsych-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - organizing
@@ -16,10 +18,14 @@ examples:
   - Use arpsych organizing framework for this task
   - Help me apply arpsych organizing framework to my current project
 name_zh: "《Annual Review of Psychology》分析框架"
+description_ar: "يُستخدم عند فرض بنية تحليلية أو تصنيف على أدبيات علم النفس لمراجعة Annual Review of Psychology (ARPsych) — «العمود الفقري» الذي يحوّل قائمة القراءة إلى حجة عن المجال. يصمم الإطار؛ ولا يجمع الأدبيات (arpsych-literature-synthesis) أو يحكم على التغطية والتوازن (arpsych-comprehensiveness-and-balance)."
 description_zh: "为《Annual Review of Psychology》综述设计统领全文的分析框架（分类体系、统一模型、问题序列或过程图），把研究清单变成关于该领域的论点，避免按方法罗列，让相邻领域心理学家也能抓住主干。"
 examples_zh:
   - "我的心理学年度评论草稿是按 fMRI 研究和行为研究分节的，帮我改成按思想组织的框架"
   - "帮我用一个能一句话说清的主干来重组这篇心理学综述的框架"
+examples_ar:
+  - "استخدم الإطار التنظيمي في ARPsych لهذه المهمة"
+  - "ساعدني في تطبيق الإطار التنظيمي في ARPsych على مشروعي الحالي"
 ---
 
 # Organizing Framework — the Review's Spine (arpsych-organizing-framework)

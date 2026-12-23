@@ -1,5 +1,6 @@
 ---
 name: apollo-client
+name_ar: "Apollo Client"
 description: >-
   Apollo Client is the GraphQL client for React with a normalized in-memory
   cache. Use when someone asks to "set up Apollo Client", "fetch GraphQL data in
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - graphql
   - react
@@ -22,11 +24,15 @@ examples:
   - Use apollo client for this task
   - Help me apply apollo client to my current project
 name_zh: "Apollo Client 集成"
+description_ar: "Apollo Client هو عميل GraphQL لـ React مع ذاكرة تخزين مؤقت معيارية في الذاكرة. يُستخدم عندما يطلب شخص «إعداد Apollo Client» أو «جلب بيانات GraphQL في React» أو «إضافة ترقيم بـ fetchMore» أو «إجراء تحديثات تفاؤلية بـ useMutation» أو «إرسال ترويسة مصادقة مع Apollo» أو «معالجة أخطاء GraphQL» أو «ترحيل Apollo Client 3 إلى 4»."
 description_zh: >-
   面向 React 的 GraphQL 客户端配置与使用指南，涵盖类型化查询、fetchMore 分页、乐观更新、鉴权请求头和 GraphQL 错误处理，并说明从 3.x 迁移到 4.x 的改动。
 examples_zh:
   - "帮我在 Vite React 项目里接入 Apollo Client 4，并配置鉴权请求头"
   - "这个 React 页面用 useMutation 做乐观更新，帮我加上错误回滚处理"
+examples_ar:
+  - "استخدم Apollo Client لهذه المهمة"
+  - "ساعدني في تطبيق Apollo Client على مشروعي الحالي"
 ---
 
 # Apollo Client — GraphQL Client for React

@@ -1,17 +1,23 @@
 ---
 name: arize-experiment
+name_ar: "تجارب Arize"
 name_zh: "Arize 实验管理"
+description_ar: "ينشئ ويشغّل ويحلل تجارب Arize لتقييم أداء النماذج ومقارنته. يغطي عمليات CRUD للتجارب وتصدير التشغيلات ومقارنة النتائج وتدفقات التقييم باستخدام ax CLI. يُستخدم عندما يذكر المستخدم إنشاء تجربة أو تشغيل تجربة أو مقارنة نماذج أو أداء النموذج أو تقييم الذكاء الاصطناعي أو نتائج التجربة أو benchmark أو اختبار A/B للنماذج أو قياس الدقة."
 description: Creates, runs, and analyzes Arize experiments for evaluating and comparing model performance. Covers experiment CRUD, exporting runs, comparing results, and evaluation workflows using the ax CLI. Use when the user mentions create experiment, run experiment, compare models, model performance, evaluate AI, experiment results, benchmark, A/B test models, or measure accuracy.
 description_zh: "用 ax CLI 创建、运行和分析 Arize 实验，用于评估和对比模型性能，覆盖实验增删改查、导出运行结果和评估工作流。需要对比模型表现或跑基准测试时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Run an experiment comparing two models"
   - "Export the results of my last experiment"
 examples_zh:
   - "跑一个对比两个模型的实验"
   - "导出我上次实验的结果"
+examples_ar:
+  - "شغّل تجربة تقارن نموذجين"
+  - "صدّر نتائج تجربتي الأخيرة"
 author: arize
 version: 1.0
 tags:

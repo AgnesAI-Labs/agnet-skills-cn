@@ -1,5 +1,6 @@
 ---
 name: "review-of-economics-and-statistics"
+name_ar: "Review of Economics and Statistics"
 description: >-
   Use when targeting Review of Economics and Statistics (REStat) or deciding whether an applied econometrics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - review
   - economics
@@ -16,10 +18,14 @@ examples:
   - Use review of economics and statistics for this task
   - Help me apply review of economics and statistics to my current project
 name_zh: "《The Review of Economics and Statistics》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف في Review of Economics and Statistics (REStat) أو تقرير ما إذا كانت مخطوطة قياس اقتصادي تطبيقي تناسب هذا المنبر. يشفّر ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمي من الإرسال واستدلالات الرفض المكتبي."
 description_zh: "评估应用计量与实证经济学稿件是否适合《The Review of Economics and Statistics》（REStat）：该刊侧重干净的识别、细致的测量与扎实执行，篇幅常比综合顶刊更聚焦。"
 examples_zh:
   - "我这篇应用计量论文适不适合投 REStat？"
   - "帮我对照 Review of Economics and Statistics 的偏好，看看这篇实证稿的识别够不够硬"
+examples_ar:
+  - "استخدم Review of Economics and Statistics لهذه المهمة"
+  - "ساعدني في تطبيق Review of Economics and Statistics على مشروعي الحالي"
 ---
 
 # Review of Economics and Statistics (review-of-economics-and-statistics)

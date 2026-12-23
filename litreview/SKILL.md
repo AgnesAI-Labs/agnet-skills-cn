@@ -1,5 +1,6 @@
 ---
 name: litreview
+name_ar: "تخطيط مراجعة الأدبيات"
 description: >-
   Use when starting a literature review or a literature-based project. Plans the
   search (PICO, SPIDER) with framework_recommender.py, searches PubMed and
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - litreview
 examples:
   - Use litreview for this task
   - Help me apply litreview to my current project
 name_zh: "学术文献综述"
+description_ar: "استخدمها عند بدء مراجعة أدبيات أو مشروع قائم على الأدبيات. تخطط البحث (PICO وSPIDER) بـ framework_recommender.py، وتبحث في PubMed وOpenAlex بـ free_search.py، وتكتب دليل توجيه بصيغة .docx. للبحث عن ورقة واحدة: استعلم مباشرة."
 description_zh: >-
   在开始文献综述或基于文献的研究项目时使用：用 PICO、SPIDER 等框架规划检索，通过免费 API 查询 PubMed 和 OpenAlex，并生成一份 docx 入门指南，帮助快速熟悉陌生领域。
 examples_zh:
   - "我要入门研究老年痴呆的早期筛查，帮我规划检索框架并生成一份入门指南"
   - "用 PICO 框架帮我把这个研究问题拆成 PubMed 检索式，再查一下 OpenAlex"
+examples_ar:
+  - "استخدم تخطيط مراجعة الأدبيات لهذه المهمة"
+  - "ساعدني في تطبيق تخطيط مراجعة الأدبيات على مشروعي الحالي"
 ---
 
 # Litreview — Academic Literature Orientation

@@ -1,5 +1,6 @@
 ---
 name: plausible
+name_ar: "Plausible"
 description: >-
   Plausible is a privacy-first, cookie-free web analytics service that you can
   self-host (Community Edition) or use as Plausible Cloud. Covers the tracking
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - plausible
   - analytics
@@ -23,11 +25,15 @@ examples:
   - Use plausible for this task
   - Help me apply plausible to my current project
 name_zh: "Plausible 网站分析"
+description_ar: "Plausible خدمة تحليلات ويب تحترم الخصوصية وتعمل بلا ملفات تعريف ارتباط يمكن استضافتها ذاتيًا (Community Edition) أو استخدامها عبر Plausible Cloud. يغطي مقتطف التتبع وأهداف الأحداث المخصصة وتكامل Next.js والوكيل من طرف أول والاستضافة الذاتية بـ Docker Compose وStats API v2. استخدمه عندما يريد المستخدم تحليلات موقع دون لافتات ملفات تعريف الارتباط، أو بديلًا لـ Google Analytics، أو بيانات زيارة تُسحب عبر API."
 description_zh: >-
   Plausible 是注重隐私、无 Cookie 的网站分析工具，可自托管社区版或使用 Plausible Cloud，涵盖统计脚本、自定义事件目标、Next.js 集成、第一方代理和 Stats API v2。适用于替代 Google Analytics 或通过 API 拉取流量数据。
 examples_zh:
   - "用 Plausible 替换网站的 Google Analytics 并去掉 Cookie 横幅"
   - "通过 Plausible Stats API 拉取上周的访问量数据"
+examples_ar:
+  - "استخدم Plausible لهذه المهمة"
+  - "ساعدني في تطبيق Plausible على مشروعي الحالي"
 ---
 
 # Plausible Analytics

@@ -1,5 +1,6 @@
 ---
 name: "migrating-to-post-quantum-cryptography"
+name_ar: "الانتقال إلى التشفير ما بعد الكمي"
 description: >-
   Build a cryptographic inventory/CBOM with OpenSSL 3.5+, deploy hybrid post-quantum key exchange (X25519MLKEM768) on TLS/VPN/SSH endpoints, generate ML-KEM/ML-DSA keys and PQC/hybrid certificates, and prioritize migration by harvest-now-decrypt-later (HNDL) exposure per NIST SP 1800-38. Use when inventorying enterprise cryptography for quantum-readiness, enabling hybrid PQC key exchange, or issuing and verifying PQC/hybrid certificates.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - post
   - quantum
@@ -16,10 +18,14 @@ examples:
   - Use migrating to post quantum cryptography for this task
   - Help me apply migrating to post quantum cryptography to my current project
 name_zh: "OpenSSL 后量子密码迁移"
+description_ar: "ابنِ جردًا تشفيريًا/CBOM باستخدام OpenSSL 3.5+، وانشر تبادل مفاتيح هجين ما بعد كمي (X25519MLKEM768) على نقاط نهاية TLS/VPN/SSH، وولّد مفاتيح ML-KEM/ML-DSA وشهادات PQC/هجينة، ورتّب أولوية الترحيل حسب تعرّض harvest-now-decrypt-later (HNDL) وفق NIST SP 1800-38. استخدمه عند جرد التشفير المؤسسي للجاهزية الكمية، أو تمكين تبادل مفاتيح PQC الهجين، أو إصدار والتحقق من شهادات PQC/الهجينة."
 description_zh: "用 OpenSSL 3.5+ 盘点加密资产并建立 CBOM，在 TLS、VPN、SSH 端点部署 X25519MLKEM768 混合后量子密钥交换，签发和验证 ML-KEM/ML-DSA 证书，并按 NIST SP 1800-38 以先窃取后解密风险排定迁移优先级。"
 examples_zh:
   - "用 OpenSSL 3.5 盘点我们系统里的 RSA 和 ECDH 证书并评估先窃取后解密风险"
   - "在 Nginx 和 SSH 上启用 X25519MLKEM768 混合后量子密钥交换并生成 PQC 证书"
+examples_ar:
+  - "استخدم الانتقال إلى التشفير ما بعد الكمي لهذه المهمة"
+  - "ساعدني في تطبيق الانتقال إلى التشفير ما بعد الكمي على مشروعي الحالي"
 ---
 # Migrating to Post-Quantum Cryptography
 

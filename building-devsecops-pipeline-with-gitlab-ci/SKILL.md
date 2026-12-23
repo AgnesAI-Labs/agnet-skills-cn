@@ -1,5 +1,6 @@
 ---
 name: "building-devsecops-pipeline-with-gitlab-ci"
+name_ar: "خط DevSecOps عبر GitLab CI"
 description: >-
   Configure a GitLab CI/CD pipeline that embeds SAST (Semgrep, SpotBugs, Gosec, Bandit, NodeJsScan), DAST, container scanning, dependency scanning, and secret detection via GitLab's managed security templates. Use when building a shift-left DevSecOps pipeline in GitLab, adding automated vulnerability scanning stages to .gitlab-ci.yml, or triaging scanner findings with GitLab Duo AI before deployment.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - devsecops
   - pipeline
@@ -17,10 +19,14 @@ examples:
   - Use building devsecops pipeline with gitlab ci for this task
   - Help me apply building devsecops pipeline with gitlab ci to my current project
 name_zh: "GitLab CI DevSecOps 流水线"
+description_ar: "تهيئة خط أنابيب GitLab CI/CD يضم SAST (Semgrep، SpotBugs، Gosec، Bandit، NodeJsScan)، وDAST، وفحص الحاويات، وفحص التبعيات، وكشف الأسرار عبر قوالب الأمان المُدارة في GitLab. تُستخدم عند بناء خط DevSecOps منزاح يسارًا في GitLab، أو إضافة مراحل فحص ثغرات آلية إلى .gitlab-ci.yml، أو فرز نتائج الماسحات بمبادرة GitLab Duo AI قبل النشر."
 description_zh: "在 GitLab CI/CD 中用托管安全模板接入 Semgrep、SpotBugs、Gosec、Bandit、NodeJsScan 等 SAST 扫描，以及 DAST、容器扫描、依赖扫描和密钥检测，并可用 GitLab Duo AI 分诊扫描结果。"
 examples_zh:
   - "帮我在 .gitlab-ci.yml 里加上 SAST、DAST 和容器扫描阶段"
   - "用 GitLab Duo AI 分诊这批 SAST 高危告警，判断哪些是误报"
+examples_ar:
+  - "استخدم خط DevSecOps عبر GitLab CI لهذه المهمة"
+  - "ساعدني في تطبيق خط DevSecOps عبر GitLab CI على مشروعي الحالي"
 ---
 
 # Building DevSecOps Pipeline with GitLab CI

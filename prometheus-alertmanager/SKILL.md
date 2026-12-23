@@ -1,5 +1,6 @@
 ---
 name: prometheus-alertmanager
+name_ar: "Alertmanager في Prometheus"
 description: >-
   Configure Prometheus Alertmanager for alert routing, grouping, silencing, and
   notification delivery. Use when a user needs to set up alert receivers (Slack,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - alertmanager
   - prometheus
@@ -21,11 +23,15 @@ examples:
   - Use prometheus alertmanager for this task
   - Help me apply prometheus alertmanager to my current project
 name_zh: "Prometheus Alertmanager 告警路由"
+description_ar: "إعداد Prometheus Alertmanager لتوجيه التنبيهات وتجميعها وكتمها وتسليم الإشعارات. يُستخدم عندما يحتاج المستخدم إلى إعداد مستقبلي التنبيهات (Slack وPagerDuty والبريد الإلكتروني)، أو تعريف أشجار التوجيه، أو إدارة قواعد الكتم والمنع، أو استكشاف أعطال مسارات تسليم التنبيهات وإصلاحها."
 description_zh: >-
   配置 Prometheus Alertmanager 实现告警路由、分组、静默和通知投递，包括 Slack、PagerDuty、邮件接收器配置、路由树、抑制规则以及高可用和故障排查。
 examples_zh:
   - "配置 Alertmanager，支付故障才打电话，其他告警发 Slack"
   - "web-02 要打补丁，帮我静默它两小时的告警"
+examples_ar:
+  - "استخدم Alertmanager في Prometheus لهذه المهمة"
+  - "ساعدني في تطبيق Alertmanager في Prometheus على مشروعي الحالي"
 ---
 
 # Prometheus Alertmanager

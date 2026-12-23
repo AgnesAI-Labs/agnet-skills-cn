@@ -1,5 +1,6 @@
 ---
 name: "podc-writing-style"
+name_ar: "أسلوب كتابة PODC"
 description: >-
   Use when drafting or revising the body of an ACM PODC paper — building the distributed-theory skeleton (an explicit model box, the result stated as a theorem up front, a proof architecture the reader can navigate, and the 10-page-merits discipline) so the merits case lands within the first 10 pages a PODC committee is guaranteed to read.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - style
@@ -15,10 +17,14 @@ examples:
   - Use podc writing style for this task
   - Help me apply podc writing style to my current project
 name_zh: "PODC 写作风格"
+description_ar: "يُستخدم عند كتابة أو مراجعة متن ورقة ACM PODC — بناء الهيكل النظري الموزع (صندوق نموذج صريح، والنتيجة مذكورة كمبرهنة في البداية، وهيكل برهان يمكن للقارئ التنقل فيه، وانضباط 10 صفحات للمزايا) بحيث تقع حجة المزايا ضمن أول 10 صفحات تضمن لجنة PODC قراءتها."
 description_zh: "起草或修改 ACM PODC 正文：搭建分布式理论骨架，包括显式模型框、开篇即陈述定理、可导航的证明架构，并在委员会保证阅读的前 10 页内把贡献讲清楚。"
 examples_zh:
   - "帮我把 PODC 论文引言改成先给模型和定理的结构"
   - "审稿人说到第 8 页还没看到我的上界，怎么按 PODC 风格重排前 10 页？"
+examples_ar:
+  - "استخدم أسلوب كتابة PODC لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة PODC على مشروعي الحالي"
 ---
 
 # PODC Writing Style

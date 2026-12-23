@@ -1,5 +1,6 @@
 ---
 name: "pmla-textual-evidence-and-close-reading"
+name_ar: "الأدلة النصية والقراءة الفاحصة في PMLA"
 description: >-
   Use when marshalling textual evidence and close reading as the evidence base of a PMLA (Publications of the Modern Language Association) essay. In literary studies the text is the data — claims are earned through careful reading of language, form, and context, quoted accurately and cited in MLA style. Strengthens the reading; it does not run analyses or invent passages.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - textual
@@ -18,10 +20,14 @@ examples:
   - Use pmla textual evidence and close reading for this task
   - Help me apply pmla textual evidence and close reading to my current project
 name_zh: "《PMLA》文本证据与细读"
+description_ar: "استخدمه عند جمع الأدلة النصية والقراءة الفاحصة كأساس دليلي لمقال في PMLA (Publications of the Modern Language Association). في الدراسات الأدبية النص هو البيانات — وتُكتسب المزاعم بالقراءة الدقيقة للغة والشكل والسياق، مقتبسة بدقة ومستشهد بها بأسلوب MLA. يقوّي القراءة؛ ولا يشغّل تحليلات أو يختلق مقاطع."
 description_zh: "为 PMLA 论文组织文本证据与细读：在文学研究中文本就是数据，论点要通过对语言、形式和语境的细致阅读、准确引用可靠版本并以 MLA 格式标注来证明，不编造段落。"
 examples_zh:
   - "帮我检查 PMLA 论文的细读是否够紧密、引文是否准确并标了版本"
   - "我的文学论文需要更多文本证据来支撑解读，帮我梳理可用的段落和细读角度"
+examples_ar:
+  - "استخدم الأدلة النصية والقراءة الفاحصة في PMLA لهذه المهمة"
+  - "ساعدني في تطبيق الأدلة النصية والقراءة الفاحصة في PMLA على مشروعي الحالي"
 ---
 
 # Textual Evidence & Close Reading (pmla-textual-evidence-and-close-reading)

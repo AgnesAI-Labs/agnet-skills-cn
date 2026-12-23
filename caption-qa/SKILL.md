@@ -1,17 +1,23 @@
 ---
 name: caption-qa
+name_ar: "فحص الترجمة النصية"
 name_zh: "字幕质检"
+description_ar: "فحص ترجمات SRT أو WebVTT النصية للترجمات وفق المعايير المنشورة (Netflix English، BBC subtitle guidelines، DCMP Captioning Key) من حيث سرعة القراءة وطول السطر وعدد الأسطر ووقت العرض والفجوات والتداخلات، ثم إصلاح الإخفاقات بإعادة التوقيت قبل إعادة الصياغة. تُستخدم عند طلب فحص الترجمات أو lint أو التحقق منها، أو فحص ما إذا كانت الترجمات سريعة القراءة، أو تجهيز ترجمات لـ Netflix أو البث أو التعليم، أو إضافة فحص ترجمات إلى CI."
 description: Check SRT or WebVTT captions and subtitles against published standards (Netflix English, BBC subtitle guidelines, DCMP Captioning Key) for reading speed, line length, line count, time on screen, gaps and overlaps, then fix failures by retiming before rewording. Use when asked to QA, lint or validate captions, check whether subtitles read too fast, prepare captions for Netflix, broadcast or educational delivery, or add a caption check to CI.
 description_zh: "对照已发布标准（Netflix 英文、BBC 字幕指南、DCMP Captioning Key）检查 SRT/WebVTT 字幕的阅读速度、行长、行数、在屏时长与间隙重叠，先改时间轴再改措辞。做字幕质检、准备 Netflix 交付或接入 CI 检查时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Check these subtitles against Netflix limits"
   - "Are my captions reading too fast?"
 examples_zh:
   - "按 Netflix 标准检查这段字幕"
   - "我的字幕是不是读得太快了？"
+examples_ar:
+  - "افحص هذه الترجمات مقابل حدود Netflix"
+  - "هل ترجماتي سريعة القراءة؟"
 author: GitHub
 version: 1.0.0
 tags:

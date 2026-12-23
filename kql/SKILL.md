@@ -1,17 +1,23 @@
 ---
 name: kql
+name_ar: "استعلامات Kusto (KQL)"
 name_zh: "KQL 查询专家"
+description_ar: "خبرة بلغة KQL لكتابة استعلامات Kusto صحيحة وفعّالة. تغطي المزالق النحوية وأنماط join والأنواع الديناميكية ومزالق datetime وأنماط regex والتسلسل وإدارة الذاكرة وضبط حجم النتائج والدوال المتقدمة (geo وvector وgraph). استخدم هذه المهارة كلما كتبت استعلامات KQL أو صححتها أو راجعتها — حتى البسيطة منها — لأن قسم المزالق يمنع الأخطاء الشائعة التي تهدر استدعاءات الأدوات وتسبب سلاسل إعادة محاولة مكلفة. تُفعَّل عند: KQL، Kusto، ADX، Azure Data Explorer، Fabric Real-Time Intelligence، EventHouse، Log Analytics، تحليل السجلات، استكشاف البيانات، السلاسل الزمنية، كشف الشذوذ، summarize، where، join، extend، project، let، عامل parse، دالة extract، أو أي ذكر لصيغة الاستعلام بالتدفق عبر الأنابيب."
 description: "KQL language expertise for writing correct, efficient Kusto Query Language queries. Covers syntax gotchas, join patterns, dynamic types, datetime pitfalls, regex patterns, serialization, memory management, result-size discipline, and advanced functions (geo, vector, graph). USE THIS SKILL whenever writing, debugging, or reviewing KQL queries — even simple ones — because the gotchas section prevents the most common errors that waste tool calls and cause expensive retry cascades. Trigger on: KQL, Kusto, ADX, Azure Data Explorer, Fabric Real-Time Intelligence, EventHouse, Log Analytics, log analysis, data exploration, time series, anomaly detection, summarize, where clause, join, extend, project, let statement, parse operator, extract function, any mention of pipe-forward query syntax."
 description_zh: "Kusto 查询语言（KQL）的专业知识：语法陷阱、join 模式、动态类型、datetime 坑、正则、内存管理与结果集纪律，以及地理/向量/图等高级函数。写、调或审任何 KQL 查询时使用，避免浪费调用与昂贵的重试连锁。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Fix this KQL join that returns duplicates"
   - "Write a KQL query for error spikes"
 examples_zh:
   - "修一下这条会出重复结果的 KQL join"
   - "写一条查错误激增的 KQL"
+examples_ar:
+  - "أصلح هذا join في KQL الذي يعيد تكرارات"
+  - "اكتب استعلام KQL لارتفاعات الأخطاء"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: phoenix-observability
+name_ar: "Phoenix"
 description: >-
   Open-source AI observability platform for LLM tracing, evaluation, and
   monitoring. Use when debugging LLM applications with detailed traces, running
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - observability
   - phoenix
@@ -22,11 +24,15 @@ examples:
   - Use phoenix observability for this task
   - Help me apply phoenix observability to my current project
 name_zh: "Phoenix 可观测性"
+description_ar: "منصة رصد AI مفتوحة المصدر لتتبع LLM وتقييمه ومراقبته. استخدمه عند تصحيح تطبيقات LLM بتتبع مفصّل، أو تشغيل تقييمات على مجموعات بيانات، أو مراقبة أنظمة AI الإنتاجية برؤى فورية."
 description_zh: >-
   Phoenix 是开源的 AI 可观测与评估平台，为 LLM 应用提供基于 OpenTelemetry 的追踪、数据集评估、实验对比和实时监控。适用于调试 LLM 应用链路、用 LLM-as-judge 做质量评估，以及自托管的生产 AI 监控。
 examples_zh:
   - "用 Phoenix 追踪这个 LangChain 应用的调用链路并排查问题"
   - "在 Phoenix 里建一个数据集做提示词版本对比实验"
+examples_ar:
+  - "استخدم Phoenix لهذه المهمة"
+  - "ساعدني في تطبيق Phoenix على مشروعي الحالي"
 ---
 
 # Phoenix - AI Observability Platform

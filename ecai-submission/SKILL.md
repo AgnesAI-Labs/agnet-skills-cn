@@ -1,5 +1,6 @@
 ---
 name: "ecai-submission"
+name_ar: "تقديم ECAI"
 description: >-
   Use when auditing an ECAI submission for readiness — the abstract-then-full-paper two-deadline flow, the tight 7-page body budget, double-blind anonymity, the correct template/publisher regime (ecai.cls/FAIA for a standalone ECAI vs ijcai.sty/IJCAI proceedings for the joint IJCAI-ECAI 2026), the per-author submission cap, the ethics statement, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use ecai submission for this task
   - Help me apply ecai submission to my current project
 name_zh: "ECAI 投稿检查"
+description_ar: "استخدمها عند تدقيق جاهزية تقديم ECAI — تدفق الموعدين للملخص ثم الورقة الكاملة، وميزانية المتن الضيقة من 7 صفحات، والتعمية المزدوجة، والقالب/نظام الناشر الصحيح (ecai.cls/FAIA لـ ECAI المستقلة مقابل ijcai.sty/وقائع IJCAI لـ IJCAI-ECAI 2026 المشتركة)، وحد التقديم لكل مؤلف، وبيان الأخلاقيات، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "对 ECAI 投稿做上传前审查：先确认是独立 ECAI（ecai.cls/FAIA，7 页正文加 1 页参考文献）还是 IJCAI-ECAI 2026 联合会议（ijcai.sty，7 页加 2 页），并检查摘要与全文两阶段截稿、双盲、作者投稿上限、伦理声明和直接拒稿风险。"
 examples_zh:
   - "帮我按 ECAI 2026 的投稿要求检查稿件：页数、双盲和模板是不是 ijcai.sty？"
   - "ECAI 投稿前需要准备哪些材料？摘要截稿和全文截稿分别要注意什么？"
+examples_ar:
+  - "استخدم تقديم ECAI لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ECAI على مشروعي الحالي"
 ---
 
 # ECAI Submission

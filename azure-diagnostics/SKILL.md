@@ -1,17 +1,23 @@
 ---
 name: azure-diagnostics
+name_ar: "تشخيص Azure"
 name_zh: "Azure 生产诊断"
+description_ar: "يصحح مشكلات إنتاج Azure باستخدام AppLens وAzure Monitor وصحة الموارد والفرز الآمن، بما في ذلك التشخيص بالأدلة فقط دون وصول مباشر. متى: تصحيح مشكلات الإنتاج، وتصحيح مشكلات App Service، وارتفاع CPU في App Service، وفشل نشر App Service، وتصحيح مشكلات Container Apps، و503 في Container App أو عدم تطابق منفذ الهدف، وتصحيح مشكلات Functions، وغياب قياس Function أو توقفه بعد تغيير إعداد/سلسلة اتصال، وتصحيح مشكلات AKS، وRDP للـ VM، وSSH لـ Linux، وشاشة سوداء في VM، وتعذر الاتصال بـ VM، وإعادة تعيين كلمة مرور VM، وحجب NSG أو الجدار الناري، وتعذر اتصال kubectl، وفشل kube-system/CoreDNS، وpod معلق، وcrashloop، وnode غير جاهز، وفشل الترقية، وتحليل السجلات، وKQL، وinsights، وفشل سحب الصور، ومشكلات cold start، وفشل فحص الصحة، وصحة الموارد، والسبب الجذري للأخطاء، وتصحيح مشكلات Event Hubs، وتصحيح مشكلات Service Bus، وخطأ SDK المراسلة، وفشل اتصال AMQP، وفقدان قفل الرسالة، وتجديد القفل أثناء معالجة طويلة، والرسالة الميتة في Service Bus."
 description: "Debug Azure production issues using AppLens, Azure Monitor, resource health, and safe triage, including evidence-only diagnosis without live access. WHEN: debug production issues, troubleshoot app service, app service high CPU, app service deployment failure, troubleshoot container apps, container app 503 or target port mismatch, troubleshoot functions, function telemetry missing or stopped after a config/connection-string change, troubleshoot AKS, VM RDP, Linux SSH, VM black screen, can't connect to VM, reset VM password, NSG or firewall blocking, kubectl cannot connect, kube-system/CoreDNS failures, pod pending, crashloop, node not ready, upgrade failures, analyze logs, KQL, insights, image pull failures, cold start issues, health probe failures, resource health, root cause of errors, troubleshoot event hubs, troubleshoot service bus, messaging SDK error, AMQP connection failure, message lock lost, lock renewal during long-running processing, service bus dead letter."
 description_zh: "用 AppLens、Azure Monitor、资源健康与安全分诊流程排查 Azure 生产问题，支持无实时访问的证据优先诊断，覆盖 App Service、Container Apps、Functions、AKS、VM、NSG、日志与 KQL。排查 Azure 服务故障时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Our app service CPU is pegged, diagnose it"
   - "Pods stuck pending on AKS after upgrade"
 examples_zh:
   - "App Service 的 CPU 跑满了，帮我诊断"
   - "升级后 AKS 的 Pod 一直 Pending"
+examples_ar:
+  - "CPU في App Service لدينا مشغول بالكامل، شخّصه"
+  - "الـ pods معلقة pending على AKS بعد الترقية"
 author: Microsoft
 version: 1.2.16
 tags:

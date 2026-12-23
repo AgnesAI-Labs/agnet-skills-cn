@@ -1,5 +1,6 @@
 ---
 name: "cav-artifact-evaluation"
+name_ar: "تقييم مخرجات CAV"
 description: >-
   Use when packaging a CAV (Computer Aided Verification) artifact for the Artifact Evaluation Committee (AEC), covering the three badges (Available / Functional / Reusable), the two AE rounds (mandatory, pre-notification for Tool Papers; invited, post-notification and non-conditional for other categories), the smoke-test and full-review phases, the obligatory reviewer nomination, DOI-issuing archives, and verification-tool packaging (solvers, benchmarks, seeds, resource limits, proof witnesses).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use cav artifact evaluation for this task
   - Help me apply cav artifact evaluation to my current project
 name_zh: "CAV 产物评估"
+description_ar: "تُستخدم عند تجهيز مخرجات CAV (Computer Aided Verification) للجنة تقييم المخرجات (AEC)، بما يغطي الشارات الثلاث (Available / Functional / Reusable)، وجولتي AE (إلزامية، مع إشعار مسبق لأوراق الأدوات؛ بدعوة، بعد الإشعار وغير مشروطة للفئات الأخرى)، ومرحلتي الاختبار السريع والمراجعة الكاملة، وترشيح المراجع الإلزامي، والأرشيفات التي تُصدر DOI، وتغليف أدوات التحقق (الحلّالات، والمعايير، والبذور، وحدود الموارد، وشواهد الإثبات)."
 description_zh: "为 CAV 论文打包供 AEC 评审的产物，争取 Available/Functional/Reusable 三枚徽章，覆盖 2027 年 Tool Paper 必评的两轮流程、审稿人提名、DOI 归档以及求解器与证明见证的打包。"
 examples_zh:
   - "CAV Tool Paper 的 artifact 是强制评审的，帮我准备两轮评估材料"
   - "帮我打包 CAV 工具和 benchmark，确保能拿到 Reusable 徽章"
+examples_ar:
+  - "استخدم تقييم مخرجات CAV لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات CAV على مشروعي الحالي"
 ---
 
 # CAV Artifact Evaluation

@@ -1,5 +1,6 @@
 ---
 name: leptos
+name_ar: "إطار Leptos"
 description: >-
   Leptos is a Rust web framework that builds reactive user interfaces compiled
   to WebAssembly, either as a client-side app or as a full-stack app with
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - rust
   - wasm
@@ -26,11 +28,15 @@ examples:
   - Use leptos for this task
   - Help me apply leptos to my current project
 name_zh: "Leptos 框架"
+description_ar: "Leptos إطار ويب بـ Rust يبني واجهات مستخدم تفاعلية تُصرَّف إلى WebAssembly، إما تطبيقًا من جهة العميل أو تطبيقًا متكاملًا مع التصيير من الخادم والترطيب ودوال الخادم على Axum أو Actix. استخدمه عندما يطلب المستخدم «بناء تطبيق ويب بـ Rust» أو «بدء مشروع Leptos» أو «إضافة دالة خادم» أو «استخدام signals وresources في Leptos» أو «إعداد cargo-leptos» أو «إصلاح شيفرة Leptos التي لم تعد تُصرَّف بعد 0.7» أو «نشر تطبيق Leptos SSR». يغطي Leptos 0.8: signals وview macro وresources وSuspense ودوال الخادم والإجراءات والتوجيه والجزر (islands) وTrunk وcargo-leptos."
 description_zh: >-
   Leptos 是基于 Rust 的响应式 Web 框架，可将界面编译为 WebAssembly，既支持 Trunk 客户端渲染，也支持基于 Axum 或 Actix 的全栈 SSR 与 hydration，涵盖信号、view 宏、服务端函数、路由和岛屿架构。
 examples_zh:
   - "用 Leptos 0.8 和 cargo-leptos 搭一个带服务端渲染的全栈应用"
   - "Leptos 项目升到 0.7 后编译不过，帮我修一下 signal 和 resource 写法"
+examples_ar:
+  - "استخدم إطار Leptos لهذه المهمة"
+  - "ساعدني في تطبيق إطار Leptos على مشروعي الحالي"
 ---
 
 # Leptos — Full-Stack Rust Web Framework

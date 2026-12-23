@@ -1,5 +1,6 @@
 ---
 name: social-engineer-toolkit
+name_ar: "عدة الهندسة الاجتماعية"
 description: >-
   Run authorized red team social engineering assessments with the Social
   Engineer Toolkit (SET). Use when a user asks to simulate a phishing campaign
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - social-engineer-toolkit
   - red-team
@@ -21,11 +23,15 @@ examples:
   - Use social engineer toolkit for this task
   - Help me apply social engineer toolkit to my current project
 name_zh: "Social Engineer Toolkit 社工测试"
+description_ar: "نفّذ تقييمات هندسة اجتماعية مصرّحًا بها لفريق أحمر باستخدام Social Engineer Toolkit (SET). استخدمه عندما يطلب المستخدم محاكاة حملة تصيّد لتدريب التوعية الأمنية، أو استنساخ صفحة تسجيل دخول لتمرين مصرّح به، أو اختبار دفاعات الطبقة البشرية في مؤسسة ضمن تكليف موقّع."
 description_zh: >-
   基于 TrustedSec 开源的 Social Engineer Toolkit 开展经授权的红队社会工程评估，包括钓鱼邮件模拟、登录页克隆、二维码生成和载荷投递，强调授权范围与事后复盘。
 examples_zh:
   - "我们签了授权的内部演练，帮我规划一次钓鱼邮件模拟"
   - "在这次红队评估里克隆一个登录页做凭证收集演示"
+examples_ar:
+  - "استخدم عدة الهندسة الاجتماعية لهذه المهمة"
+  - "ساعدني في تطبيق عدة الهندسة الاجتماعية على مشروعي الحالي"
 ---
 
 # Social Engineer Toolkit (SET)

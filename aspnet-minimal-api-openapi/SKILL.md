@@ -1,17 +1,23 @@
 ---
 name: aspnet-minimal-api-openapi
+name_ar: "ASP.NET Minimal API مع OpenAPI"
 name_zh: "Minimal API 设计"
+description_ar: "ينشئ نقاط نهاية ASP.NET Minimal API مع توثيق OpenAPI مناسب."
 description: Create ASP.NET Minimal API endpoints with proper OpenAPI documentation
 description_zh: "创建结构良好的 ASP.NET Minimal API 端点，类型正确并附带完整的 OpenAPI/Swagger 文档。在用 ASP.NET Minimal API 写接口时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a Minimal API endpoint with OpenAPI docs"
   - "Group these endpoints with MapGroup and document them"
 examples_zh:
   - "写一个带 OpenAPI 文档的 Minimal API 端点"
   - "用 MapGroup 分组这些端点并补全文档"
+examples_ar:
+  - "أنشئ نقطة نهاية Minimal API مع توثيق OpenAPI"
+  - "جمّع نقاط النهاية هذه باستخدام MapGroup ووثّقها"
 author: GitHub
 version: 1.0.0
 tags:

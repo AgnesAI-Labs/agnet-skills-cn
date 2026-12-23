@@ -1,5 +1,6 @@
 ---
 name: "ipsn-experiments"
+name_ar: "تجارب IPSN"
 description: >-
   Use when designing or auditing IPSN-lineage evaluations, covering real testbeds and deployments, ground-truth instrumentation, energy/latency/footprint measurement on real hardware, on-device/TinyML profiling, estimation-theoretic baselines and bounds, and matching evidence to the shape of each sensing claim across the IP and SPOTS tracks.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use ipsn experiments for this task
   - Help me apply ipsn experiments to my current project
 name_zh: "IPSN 实验设计"
+description_ar: "استخدم عند تصميم أو تدقيق تقييمات سلالة IPSN، بما يغطي منصات الاختبار والنشر الحقيقية، وأجهزة القياس المرجعي، وقياس الطاقة/الكمون/البصمة على عتاد حقيقي، وتحليل الأداء على الجهاز/TinyML، وخطوط الأساس والحدود النظرية للتقدير، ومطابقة الأدلة لشكل كل ادعاء استشعاري عبر مساري IP وSPOTS."
 description_zh: "设计或审查 IPSN 评估方案：围绕真实测试床和部署、真值测量、真实硬件上的能耗延迟与占用测量、端侧 TinyML 性能分析，以及估计理论基线和界，让证据与 IP、SPOTS 两个赛道各自的传感主张相匹配。"
 examples_zh:
   - "帮我设计 IPSN 论文的真机测试床实验，要包含能耗和延迟指标"
   - "审稿人说我们的评估只在仿真上做的，帮我对照 IPSN 的实验要求补真值测量和基线"
+examples_ar:
+  - "استخدم تجارب IPSN لهذه المهمة"
+  - "ساعدني في تطبيق تجارب IPSN على مشروعي الحالي"
 ---
 
 # IPSN Experiments

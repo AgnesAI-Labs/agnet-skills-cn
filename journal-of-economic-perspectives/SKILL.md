@@ -1,5 +1,6 @@
 ---
 name: "journal-of-economic-perspectives"
+name_ar: "دليل التقديم إلى مجلة الآفاق الاقتصادية (JEP)"
 description: >-
   Use when targeting Journal of Economic Perspectives (JEP) or deciding whether an accessible symposium-style article fits this venue. Encodes the journal's fit, framing, contribution bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use journal of economic perspectives for this task
   - Help me apply journal of economic perspectives to my current project
 name_zh: "《Journal of Economic Perspectives》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الآفاق الاقتصادية (JEP) أو عند تحديد ما إذا كانت مقال في أسلوب الندوات سهل الوصول تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المساهمة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Economic Perspectives》（JEP，美国经济学会）是面向全体经济学人的传播优先期刊，发表非技术的专题 symposium 式文章，解释经济思想、证据和争论，看重清晰表达与综合而非原创估计或技术推导，多为约稿；该技能评估易懂的专题综述文章是否契合。"
 examples_zh:
   - "我写了一篇面向普通经济学读者的专题综述，适合投 JEP 吗？帮我评估"
   - "帮我把这篇技术性很强的经济学论文改写成《经济展望杂志》风格的非技术文章"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة الآفاق الاقتصادية (JEP) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة الآفاق الاقتصادية (JEP) على مشروعي الحالي"
 ---
 
 # Journal of Economic Perspectives (journal-of-economic-perspectives)

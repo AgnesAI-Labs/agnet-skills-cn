@@ -1,5 +1,6 @@
 ---
 name: "detecting-rdp-brute-force-attacks"
+name_ar: "كشف هجمات القوة الغاشمة على RDP"
 description: >-
   Detect RDP brute force attacks by parsing Windows Security Event Logs (EVTX files, via python-evtx) for failed logon patterns (Event ID 4625, Logon Type 10/3), correlating with successful logons (Event ID 4624), and analyzing NLA failures and source IP frequency. Use when investigating exposed RDP endpoints, building SIEM detection rules for credential guessing, or confirming whether a compromised account followed a brute-force pattern.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - rdp
   - brute
@@ -17,10 +19,14 @@ examples:
   - Use detecting rdp brute force attacks for this task
   - Help me apply detecting rdp brute force attacks to my current project
 name_zh: "RDP 暴力破解检测"
+description_ar: "اكتشف هجمات القوة الغاشمة على RDP بتحليل سجلات أمان Windows (ملفات EVTX عبر python-evtx) بحثًا عن أنماط فشل تسجيل الدخول (Event ID 4625، Logon Type 10/3)، وربطها بتسجيلات الدخول الناجحة (Event ID 4624)، وتحليل فشل NLA وتكرار عنوان IP المصدر. استخدمها عند التحقيق في نقاط نهاية RDP مكشوفة، أو بناء قواعد كشف SIEM لتخمين بيانات الاعتماد، أو التأكد مما إذا كان حساب مخترق قد تبع نمط قوة غاشمة."
 description_zh: "用 python-evtx 解析 Windows 安全事件日志（EVTX）中的失败登录模式（事件 ID 4625、登录类型 10/3），关联成功登录（4624），分析 NLA 失败和来源 IP 频率，发现 RDP 暴力破解。"
 examples_zh:
   - "解析这批 EVTX 日志，找出针对 RDP 的大量失败登录和随后成功的账号"
   - "分析 4625 事件里来源 IP 的高频尝试，确认是否存在 RDP 密码爆破"
+examples_ar:
+  - "استخدم كشف هجمات القوة الغاشمة على RDP لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات القوة الغاشمة على RDP على مشروعي الحالي"
 ---
 # Detecting RDP Brute Force Attacks
 

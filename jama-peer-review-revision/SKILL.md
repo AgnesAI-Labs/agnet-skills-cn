@@ -1,5 +1,6 @@
 ---
 name: "jama-peer-review-revision"
+name_ar: "JAMA: مراجعة الأقران والتنقيح"
 description: >-
   Use when responding to JAMA editor and reviewer comments after a revise decision, including the statistical-review queries. Structures the point-by-point response and revision; it does NOT fabricate new analyses or overstate changes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - peer
@@ -17,10 +19,14 @@ examples:
   - Use jama peer review revision for this task
   - Help me apply jama peer review revision to my current project
 name_zh: "《JAMA》审稿意见回复"
+description_ar: "يُستخدم عند الرد على تعليقات محرر JAMA والمراجعين بعد قرار التنقيح، بما في ذلك استعلامات المراجعة الإحصائية. ينظم الرد نقطة بنقطة والتنقيح؛ ولا يختلق تحليلات جديدة أو يبالغ في التغييرات."
 description_zh: "针对 JAMA 修改决定回复编辑与审稿人意见，包括统计审稿人的分析质询，先修改稿件再组织逐条回复和修订说明；不编造新分析，也不夸大改动。"
 examples_zh:
   - "收到 JAMA 大修决定，帮我先梳理审稿人和统计审稿人的意见再写逐条回复"
   - "统计审稿人质疑我的亚组分析，帮我起草 JAMA 回复并列出需要重跑的分析"
+examples_ar:
+  - "استخدم JAMA: مراجعة الأقران والتنقيح لهذه المهمة"
+  - "ساعدني في تطبيق JAMA: مراجعة الأقران والتنقيح على مشروعي الحالي"
 ---
 
 # Peer Review & Revision (jama-peer-review-revision)

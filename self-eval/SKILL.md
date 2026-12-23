@@ -1,5 +1,6 @@
 ---
 name: self-eval
+name_ar: "التقييم الذاتي"
 description: >-
   Grade finished work honestly on two axes with a devil's-advocate pass against
   inflation. Use whenever the user asks how well a task went, to rate the work
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - self
   - eval
@@ -17,11 +19,15 @@ examples:
   - Use self eval for this task
   - Help me apply self eval to my current project
 name_zh: "工作自评"
+description_ar: "يقيّم العمل المكتمل بصدق على محورين مع جولة محامي الشيطان ضد المبالغة. يُستخدم كلما سأل المستخدم عن مدى نجاح مهمة أو طلب تقييم العمل أو مراجعة ذاتية صادقة."
 description_zh: >-
   用双维度评分模型诚实地评估已完成的工作，分别衡量任务难度与执行质量，并通过强制反方论证抑制评分虚高，适合任务复盘和自我审查。
 examples_zh:
   - "诚实地评价一下我们刚才完成的这个功能实现，给出评分和理由"
   - "帮我复盘这次 Bug 修复，指出哪里做得好、哪里还能改进"
+examples_ar:
+  - "استخدم التقييم الذاتي لهذه المهمة"
+  - "ساعدني في تطبيق التقييم الذاتي على مشروعي الحالي"
 ---
 
 # Self-Eval: Honest Work Evaluation

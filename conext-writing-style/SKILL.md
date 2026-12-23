@@ -1,5 +1,6 @@
 ---
 name: "conext-writing-style"
+name_ar: "أسلوب كتابة CoNEXT"
 description: >-
   Use when shaping the prose and structure of an ACM CoNEXT paper — leading with the networking problem and deployment context, tying every claim to a measurement on the real target platform, arguing limitations rather than reciting them, and holding the acmart page budget for long (≤16) and short (≤10) papers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - style
@@ -15,10 +17,14 @@ examples:
   - Use conext writing style for this task
   - Help me apply conext writing style to my current project
 name_zh: "ACM CoNEXT 写作规范"
+description_ar: "استخدمه عند تشكيل نثر وبنية ورقة ACM CoNEXT — البدء بمشكلة الشبكات وسياق النشر، وربط كل ادعاء بقياس على المنصة الهدف الحقيقية، ومناقشة القيود بدلاً من سردها، والتقيد بميزانية صفحات acmart للأوراق الطويلة (≤16) والقصيرة (≤10)."
 description_zh: "按 ACM CoNEXT 的风格组织论文行文与结构：开篇就交代网络问题与部署背景，每个论断都绑定真实平台上的测量，主动论证局限性而非罗列，并在 acmart 页数预算内（长文不超过 16 页、短文不超过 10 页）讲清贡献。"
 examples_zh:
   - "帮我按 CoNEXT 的写作风格重写引言，把网络问题和部署背景放第一页"
   - "我的论文像 ML 论文不像网络系统论文，按 CoNEXT 口味改写并控制页数"
+examples_ar:
+  - "استخدم أسلوب كتابة CoNEXT لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Writing Style

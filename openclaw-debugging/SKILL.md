@@ -1,17 +1,23 @@
 ---
 name: openclaw-debugging
+name_ar: "تصحيح OpenClaw"
 name_zh: "OpenClaw 调试"
+description_ar: "صحّح سلوك OpenClaw للنماذج والمزودين والأدوات ووضع الشيفرة والبث والسلوك المباشر/Crabbox؛ اختر السجلات والفحوصات ومسار الإثبات قبل تغيير الشيفرة؛ واجلب الجلسات والنصوص المنسوخة والمرفقات المخزنة كأدلة."
 description: Debug OpenClaw model/provider/tool-surface/code-mode/streaming and live/Crabbox behavior; choose logs, probes, proof path before code changes; fetch stored sessions, transcripts, attachments as evidence.
 description_zh: "调试 OpenClaw 的模型/供应商/工具面/代码模式/流式与 live、Crabbox 行为差异：改代码前先选好日志、探针与证明路径，取回会话记录、转写与附件作为证据。OpenClaw 行为不对时排查用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Streaming behaves differently in CI"
   - "Fetch the stored session as evidence"
 examples_zh:
   - "流式在 CI 里表现不一样，查一下"
   - "把存储的会话记录调出来当证据"
+examples_ar:
+  - "البث يتصرف بشكل مختلف في CI"
+  - "اجلب الجلسة المخزنة كدليل"
 author: OpenClaw
 version: 1.0.0
 tags:

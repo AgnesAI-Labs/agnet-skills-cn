@@ -1,5 +1,6 @@
 ---
 name: "ieee-visualization-conference"
+name_ar: "مؤتمر IEEE VIS"
 description: >-
   Use when targeting IEEE Visualization Conference (IEEE VIS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for visualization flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - visualization
@@ -16,10 +18,14 @@ examples:
   - Use ieee visualization conference for this task
   - Help me apply ieee visualization conference to my current project
 name_zh: "IEEE VIS 投稿适配"
+description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE Visualization Conference (IEEE VIS) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للرائدة في التصور."
 description_zh: "评估可视化论文是否适合投 IEEE 可视化会议（IEEE VIS），覆盖信息可视化、科学可视化、可视分析与可视化评估，要求任务定义明确、视觉编码有依据，且评估方式与贡献类型匹配。"
 examples_zh:
   - "我的科学可视化论文适合投 IEEE VIS 吗？"
   - "按 IEEE VIS 的要求检查这篇可视分析论文的任务和评估设计"
+examples_ar:
+  - "استخدم مؤتمر IEEE VIS لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر IEEE VIS على مشروعي الحالي"
 ---
 
 # IEEE Visualization Conference (IEEE VIS)

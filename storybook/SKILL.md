@@ -1,5 +1,6 @@
 ---
 name: storybook
+name_ar: "Storybook"
 description: >-
   Storybook is a workshop for building, documenting and testing UI components in
   isolation. Use this skill when writing component stories (CSF), setting up
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - storybook
   - component-testing
@@ -23,11 +25,15 @@ examples:
   - Use storybook for this task
   - Help me apply storybook to my current project
 name_zh: "Storybook 组件开发"
+description_ar: "Storybook ورشة لبناء مكوّنات واجهة المستخدم وتوثيقها واختبارها بمعزل. استخدم هذه المهارة عند كتابة قصص المكوّنات (CSF)، أو إعداد Storybook 10، أو إضافة اختبارات تفاعل أو إتاحة أو بصرية، أو توليد التوثيق التلقائي، أو الانتقال من مشغّل الاختبار القديم. كلمات التفعيل: storybook، stories، csf، play function، storybook test، vitest addon، chromatic، a11y addon."
 description_zh: >-
   Storybook 是在隔离环境中构建、记录和测试 UI 组件的工作台，覆盖 CSF 组件故事编写、Storybook 10 配置、交互测试、无障碍检查、视觉回归测试和自动文档生成。
 examples_zh:
   - "帮我给这个 React + Vite 组件库搭建 Storybook 并写组件故事"
   - "把现有的 stories 接入测试，在 CI 里跑交互和无障碍检查"
+examples_ar:
+  - "استخدم Storybook لهذه المهمة"
+  - "ساعدني في تطبيق Storybook على مشروعي الحالي"
 ---
 
 # Storybook

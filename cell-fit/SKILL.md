@@ -1,5 +1,6 @@
 ---
 name: "cell-fit"
+name_ar: "ملاءمة Cell"
 description: >-
   Use when triaging a study before any writing — stress-tests whether it clears Cell's bar (a complete, mechanistic, hypothesis-driven story with multiple converging lines of evidence) or belongs at a sibling. Use this first to decide Cell vs Molecular Cell vs Cell Reports vs Cell Reports Medicine before investing in framing or figures.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - fit
@@ -15,10 +17,14 @@ examples:
   - Use cell fit for this task
   - Help me apply cell fit to my current project
 name_zh: "《Cell》期刊匹配"
+description_ar: "تُستخدم عند فرز دراسة قبل أي كتابة — تختبر بقوة ما إذا كانت تتجاوز معيار Cell (قصة كاملة ميكانيكية مدفوعة بفرضية بخطوط أدلة متقاربة متعددة) أم تنتمي إلى مجلة شقيقة. استخدمها أولًا لتقرير Cell مقابل Molecular Cell مقابل Cell Reports مقابل Cell Reports Medicine قبل الاستثمار في التأطير أو الرسوم."
 description_zh: "在动笔前判断研究是否够得上 Cell 的门槛——完整、机制清晰、假设驱动的故事且有多条汇聚证据——还是该投 Molecular Cell、Cell Reports 或 Cell Reports Medicine 等姊妹刊，避免在框架或图表上白费功夫。"
 examples_zh:
   - "我的课题只有细胞实验和一条通路，够不够冲 Cell 还是该投 Cell Reports？"
   - "投稿前帮我按 Cell 的机制完整性标准判断这篇稿子的匹配度"
+examples_ar:
+  - "استخدم ملاءمة Cell لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة Cell على مشروعي الحالي"
 ---
 
 # Scope & Significance Fit (cell-fit)

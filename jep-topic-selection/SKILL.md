@@ -1,5 +1,6 @@
 ---
 name: "jep-topic-selection"
+name_ar: "اختيار الموضوع — JEP"
 description: >-
   Use when deciding whether a topic is right for the Journal of Economic Perspectives (JEP) — broadly interesting, timely, and synthesizable for non-specialists — rather than a narrow research contribution. Judges venue fit; it does not draft the article or the proposal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jep topic selection for this task
   - Help me apply jep topic selection to my current project
 name_zh: "《Journal of Economic Perspectives》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان موضوع مناسبًا لـ Journal of Economic Perspectives (JEP) — مثير للاهتمام على نطاق واسع، وفي وقته، وقابل للتركيب لغير المتخصصين — لا مساهمة بحثية ضيقة. تحكم على ملاءمة المنفذ؛ ولا تصوغ المقال ولا المقترح."
 description_zh: "从广泛兴趣、时效性、可综合、非专家可读四个维度判断选题是否适合《Journal of Economic Perspectives》，而不是把单一新结果硬塞进这本面向全体 AEA 会员的普及性期刊。"
 examples_zh:
   - "我的选题只有本子领域的人关心，够不够格投 JEP"
   - "这个选题能不能撑起一组 JEP 专题文章，帮我评估"
+examples_ar:
+  - "استخدم اختيار الموضوع — JEP لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JEP على مشروعي الحالي"
 ---
 
 # Topic Selection for JEP (jep-topic-selection)

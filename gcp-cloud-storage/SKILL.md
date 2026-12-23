@@ -1,5 +1,6 @@
 ---
 name: gcp-cloud-storage
+name_ar: "Cloud Storage على Google Cloud"
 description: >-
   Manage Google Cloud Storage for scalable object storage. Create and configure
 
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - gcp
   - cloud-storage
@@ -24,11 +26,15 @@ examples:
   - Use gcp cloud storage for this task
   - Help me apply gcp cloud storage to my current project
 name_zh: "Cloud Storage 对象存储"
+description_ar: "إدارة Google Cloud Storage لتخزين الكائنات القابل للتوسع. إنشاء الحاويات (buckets) وضبطها، ورفع الكائنات وتنظيمها، وإنشاء روابط موقعة للوصول المؤقت الآمن، وضبط قواعد دورة الحياة لتحسين التكلفة، وضبط التحكم في الوصول."
 description_zh: >-
   管理 Google Cloud Storage 的存储桶和对象，包括签名 URL、生命周期规则、静态网站托管、事件通知、CORS 和访问控制配置。
 examples_zh:
   - "创建一个存储桶并配置 30 天后自动转入 Nearline 的生命周期规则"
   - "生成一个 10 分钟内有效的签名 URL，让外部用户上传文件"
+examples_ar:
+  - "استخدم Cloud Storage على Google Cloud لهذه المهمة"
+  - "ساعدني في تطبيق Cloud Storage على Google Cloud على مشروعي الحالي"
 ---
 
 # GCP Cloud Storage

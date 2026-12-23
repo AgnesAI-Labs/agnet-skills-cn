@@ -1,5 +1,6 @@
 ---
 name: electric-sql
+name_ar: "ElectricSQL"
 description: >-
   Build local-first applications with ElectricSQL — sync Postgres data to client
   devices in real-time. Use when someone asks to "sync database to client",
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - sync
   - local-first
@@ -23,11 +25,15 @@ examples:
   - Use electric sql for this task
   - Help me apply electric sql to my current project
 name_zh: "ElectricSQL 本地优先同步"
+description_ar: "ابنِ تطبيقات محلية أولًا باستخدام ElectricSQL — زامن بيانات Postgres إلى أجهزة العميل في الوقت الفعلي. استخدمها عندما يطلب شخص «sync database to client» أو «local-first app» أو «ElectricSQL» أو «offline-first sync» أو «real-time Postgres sync» أو «sync Postgres to SQLite» أو «build an app that works offline». تغطي المزامنة القائمة على الأشكال، والاشتراكات الفورية، ودعم عدم الاتصال، وحل التعارضات."
 description_zh: >-
   使用 ElectricSQL 将 Postgres 数据实时同步到客户端设备，定义 shape 订阅数据，支持离线使用和重连后自动同步，适合本地优先应用。
 examples_zh:
   - "用 ElectricSQL 做一个断网也能用、恢复网络后自动同步的任务管理应用"
   - "帮我把 Postgres 里的数据实时同步到浏览器，做一个实时仪表板"
+examples_ar:
+  - "استخدم ElectricSQL لهذه المهمة"
+  - "ساعدني في تطبيق ElectricSQL على مشروعي الحالي"
 ---
 
 # ElectricSQL

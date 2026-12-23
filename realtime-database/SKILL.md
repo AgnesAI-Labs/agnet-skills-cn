@@ -1,5 +1,6 @@
 ---
 name: realtime-database
+name_ar: "قواعد البيانات في الوقت الحقيقي"
 description: >-
   When the user needs to design database schemas and queries optimized for
   real-time applications. Use when the user mentions "chat database," "message
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - database
   - real-time
@@ -23,11 +25,15 @@ examples:
   - Use realtime database for this task
   - Help me apply realtime database to my current project
 name_zh: "实时应用数据库设计"
+description_ar: "عندما يحتاج المستخدم إلى تصميم مخططات قواعد بيانات واستعلامات محسّنة للتطبيقات في الوقت الحقيقي. استخدمه عندما يذكر المستخدم «قاعدة بيانات الدردشة» أو «تخزين الرسائل» أو «المزامنة في الوقت الحقيقي» أو «سجل الرسائل» أو «عدد غير المقروء» أو «ترقيم الصفحات بالمؤشر» أو «مصدر الأحداث» أو «البيانات المباشرة». يتعامل مع تصميم المخطط لتطبيقات المراسلة وخلاصات النشاط والإشعارات والتطبيقات التعاونية مع ترقيم صفحات ومزامنة فعّالين. لنقل WebSocket، راجع websocket-builder."
 description_zh: >-
   面向聊天、动态流、通知和协同编辑等实时应用的数据库 schema 与查询优化，涵盖消息存储、游标分页、未读计数和重连同步。
 examples_zh:
   - "帮我设计一个聊天系统的消息表，历史记录用游标分页查询"
   - "未读消息计数总是对不上，帮我设计可靠的未读统计方案"
+examples_ar:
+  - "استخدم قواعد البيانات في الوقت الحقيقي لهذه المهمة"
+  - "ساعدني في تطبيق قواعد البيانات في الوقت الحقيقي على مشروعي الحالي"
 ---
 
 # Real-Time Database

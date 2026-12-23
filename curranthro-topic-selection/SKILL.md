@@ -1,5 +1,6 @@
 ---
 name: "curranthro-topic-selection"
+name_ar: "اختيار موضوع Current Anthropology"
 description: >-
   Use when deciding whether an anthropology project fits Current Anthropology (CA) and which article type to target. CA is the transnational, all-fields Wenner-Gren journal whose Major Articles receive the CA✩ comment-and-reply Treatment, so the test is field-shaping significance worth international debate, not single-subfield novelty. Helps frame the question and pick an article type; it does not collect data or conduct fieldwork.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use curranthro topic selection for this task
   - Help me apply curranthro topic selection to my current project
 name_zh: "《Current Anthropology》选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع أنثروبولوجي يناسب Current Anthropology (CA) وأي نوع مقال تستهدفه. CA هي مجلة Wenner-Gren العابرة للقوميات والشاملة لكل المجالات التي تتلقى Major Articles فيها CA✩ comment-and-reply Treatment، لذا الاختبار هو أهمية تشكيل المجال التي تستحق جدالاً دولياً، لا حداثة فرع واحد. يساعد في تأطير السؤال واختيار نوع المقال؛ ولا يجمع بيانات أو يجري عملاً ميدانياً."
 description_zh: "判断人类学研究是否适合投 Current Anthropology、该投哪种文章类型：CA 是由 Wenner-Gren 基金会资助、面向全球所有子领域的期刊，Major Article 会接受 CA✩ 评论与答复的公开检验，因此标准是能引发国际辩论、塑造未来研究议程的干预，而非单一子领域的新意。"
 examples_zh:
   - "这个考古项目适合投 Current Anthropology 的 Major Article 还是 Report？"
   - "同事说我的研究太窄，帮我看它能不能达到 CA 的跨领域、议程设置门槛"
+examples_ar:
+  - "استخدم اختيار موضوع Current Anthropology لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع Current Anthropology على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (curranthro-topic-selection)

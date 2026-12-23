@@ -1,17 +1,23 @@
 ---
 name: m365-agents-ts
+name_ar: "وكلاء Microsoft 365 لـ TypeScript"
 name_zh: "M365 Agents SDK TS"
+description_ar: "Microsoft 365 Agents SDK لـ TypeScript/Node.js. ابنِ وكلاء متعددي القنوات لـ Teams/M365/Copilot Studio مع توجيه AgentApplication واستضافة Express واستجابات متدفقة وتكامل Copilot Studio client. كلمات التشغيل: «Microsoft 365 Agents SDK»، «@microsoft/agents-hosting»، «AgentApplication»، «startServer»، «streamingResponse»، «Copilot Studio client»، «@microsoft/agents-copilotstudio-client»."
 description: "Microsoft 365 Agents SDK for TypeScript/Node.js. Build multichannel agents for Teams/M365/Copilot Studio with AgentApplication routing, Express hosting, streaming responses, and Copilot Studio client integration. Triggers: \"Microsoft 365 Agents SDK\", \"@microsoft/agents-hosting\", \"AgentApplication\", \"startServer\", \"streamingResponse\", \"Copilot Studio client\", \"@microsoft/agents-copilotstudio-client\"."
 description_zh: "Microsoft 365 Agents SDK for TypeScript/Node.js：构建面向 Teams/M365/Copilot Studio 的多渠道智能体，含 Express 托管、AgentApplication 路由、流式响应与 Copilot Studio 客户端集成。用 TS 开发 M365 智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a Copilot Studio connected agent in TS"
   - "Set up the Express hosting for our agent"
 examples_zh:
   - "用 TypeScript 做一个接 Copilot Studio 的智能体"
   - "给我们的智能体配好 Express 托管"
+examples_ar:
+  - "ابنِ وكيلًا متصلًا بـ Copilot Studio بلغة TS"
+  - "أعدّ استضافة Express لوكيلنا"
 author: Microsoft
 version: 1.0.0
 tags:

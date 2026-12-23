@@ -1,5 +1,6 @@
 ---
 name: docusaurus
+name_ar: "Docusaurus"
 description: >-
   Build documentation websites with Docusaurus. Use when a user asks to create a
   documentation site, build a developer portal, set up API docs, create a
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - docusaurus
   - documentation
@@ -23,11 +25,15 @@ examples:
   - Use docusaurus for this task
   - Help me apply docusaurus to my current project
 name_zh: "Docusaurus 文档站点"
+description_ar: "ابنِ مواقع توثيق باستخدام Docusaurus. استخدمها عندما يطلب المستخدم إنشاء موقع توثيق، أو بناء بوابة مطورين، أو إعداد مستندات API، أو إنشاء قاعدة معرفة، أو إضافة توثيق بإصدارات، أو بناء موقع مستندات ثابت مع بحث، أو إنشاء مدونة بجانب المستندات، أو الترحيل من GitBook أو ReadTheDocs. تغطي إعداد المشروع، وبنية المستندات، والإصدارات، والصفحات المخصصة، والمدونة، وبحث Algolia، ومكونات MDX، والنشر."
 description_zh: >-
   使用 Docusaurus 搭建文档网站，覆盖项目初始化、侧边栏导航、版本化文档、博客、Algolia 搜索、MDX 组件与部署。
 examples_zh:
   - "帮我给这个开源库搭一个 Docusaurus 文档站，带版本管理和搜索"
   - "从 GitBook 迁移到 Docusaurus，保留原来的目录结构"
+examples_ar:
+  - "استخدم Docusaurus لهذه المهمة"
+  - "ساعدني في تطبيق Docusaurus على مشروعي الحالي"
 ---
 
 # Docusaurus

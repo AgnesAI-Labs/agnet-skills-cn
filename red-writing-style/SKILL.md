@@ -1,5 +1,6 @@
 ---
 name: "red-writing-style"
+name_ar: "أسلوب كتابة RED"
 description: >-
   Use when applying Review of Economic Dynamics (RED) house style — the stand-alone abstract not exceeding 250 words, author-year (Harvard-style) references, 1 to 6 keywords, LaTeX via Elsevier's elsarticle class under "your paper your way", and the generative-AI declaration. Drafting conventions for a quantitative dynamic paper; it does not invent results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - red
   - style
@@ -15,10 +17,14 @@ examples:
   - Use red writing style for this task
   - Help me apply red writing style to my current project
 name_zh: "《Review of Economic Dynamics》写作规范"
+description_ar: "استخدمه عند تطبيق أسلوب تحرير Review of Economic Dynamics (RED) — الملخص المستقل الذي لا يتجاوز 250 كلمة، ومراجع أسلوب المؤلف-السنة (Harvard-style)، و1 إلى 6 كلمات مفتاحية، وLaTeX عبر فئة elsarticle من Elsevier ضمن «your paper your way»، وإقرار الذكاء الاصطناعي التوليدي. أعراف صياغة لورقة ديناميكية كمية؛ لا تختلق النتائج."
 description_zh: "按《Review of Economic Dynamics》（RED）的体例规范准备稿件：摘要独立且不超 250 词、采用 Harvard 作者—年份引用、1 至 6 个关键词、用 Elsevier 的 elsarticle 类排版并遵循“your paper your way”，同时处理生成式 AI 使用声明。只统一写作与格式，不虚构结果。"
 examples_zh:
   - "帮我把 RED 摘要压到 250 词以内，并按 Harvard 体例整理参考文献"
   - "RED 初稿的 LaTeX 排版和 AI 声明怎么准备？帮我按体例检查一遍"
+examples_ar:
+  - "استخدم أسلوب كتابة RED لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة RED على مشروعي الحالي"
 ---
 
 # Writing Style for RED (red-writing-style)

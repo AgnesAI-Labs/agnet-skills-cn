@@ -1,5 +1,6 @@
 ---
 name: nativewind
+name_ar: "NativeWind"
 description: >-
   Use Tailwind CSS in React Native with NativeWind — write className instead of
   StyleSheet. Use when someone asks to "use Tailwind in React Native",
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - tailwind
   - react-native
@@ -22,11 +24,15 @@ examples:
   - Use nativewind for this task
   - Help me apply nativewind to my current project
 name_zh: "NativeWind 样式方案"
+description_ar: "استخدم Tailwind CSS في React Native مع NativeWind — اكتب className بدلاً من StyleSheet. استخدمه عندما يطلب شخص «استخدام Tailwind في React Native» أو «NativeWind» أو «تنسيق React Native بـ Tailwind» أو «className في React Native» أو «تنسيق utility-first للهاتف». يغطي الإعداد والتصميم المتجاوب والوضع الداكن والحركات والأنماط الخاصة بالمنصات."
 description_zh: >-
   在 React Native 中直接用 Tailwind CSS 的 className 编写样式，构建时编译为原生样式，支持暗色模式、响应式断点、动画和平台专属样式。
 examples_zh:
   - "用 NativeWind 给这个 Expo 应用写一个带圆角卡片和底部导航的页面"
   - "给现有的 React Native 应用加上跟随系统的暗色模式"
+examples_ar:
+  - "استخدم NativeWind لهذه المهمة"
+  - "ساعدني في تطبيق NativeWind على مشروعي الحالي"
 ---
 
 # NativeWind

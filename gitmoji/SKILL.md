@@ -1,17 +1,23 @@
 ---
 name: gitmoji
+name_ar: "اصطلاح Gitmoji"
 name_zh: "gitmoji 提交信息"
+description_ar: "يولّد رسائل التزام وفق اصطلاح gitmoji (https://gitmoji.dev) — يختار الرمز التعبيري المناسب لمقصد التغيير ويكتب رسالة جيدة التكوين. يُستخدم عند الطلب «اكتب التزام gitmoji»، «أضف رمزًا تعبيريًا إلى رسالة التزامي»، «أي gitmoji ينبغي أن أستخدم»، «طبّق gitmoji على هذا التغيير»، أو عندما يستخدم مشروع رسائل التزام بنمط gitmoji. يعمل من فرق git أو التغييرات المجهّزة أو وصف عادي للتغيير. يولّد الرسالة فقط — ولا يشغّل أوامر git."
 description: "Generates commit messages following the gitmoji convention (https://gitmoji.dev) — picks the right emoji for the intent of the change and writes a well-formed message. Use when asked to \"write a gitmoji commit\", \"add an emoji to my commit message\", \"which gitmoji should I use\", \"gitmoji this change\", or when a project uses gitmoji-style commit messages. Works from a git diff, staged changes, or a plain description of the change. Generates the message only — does not run git commands."
 description_zh: "按 gitmoji 约定生成提交信息：根据改动意图选择合适的 emoji 并写好格式化的消息；从 diff、暂存文件或文字描述生成，只生成消息不执行 git 命令。项目用 gitmoji 风格时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Which gitmoji fits this change?"
   - "Write a gitmoji commit message"
 examples_zh:
   - "这个改动该用哪个 gitmoji？"
   - "写一条带 emoji 的提交信息"
+examples_ar:
+  - "أي gitmoji يناسب هذا التغيير؟"
+  - "اكتب رسالة التزام gitmoji"
 author: GitHub
 version: 1.0.0
 tags:

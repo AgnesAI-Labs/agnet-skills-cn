@@ -1,5 +1,6 @@
 ---
 name: "sigir-artifact-evaluation"
+name_ar: "تقييم مصنوعات SIGIR"
 description: >-
   Use when packaging code, run files, test collections, or judgments for a SIGIR submission — deciding between an artifact inside a full/short paper and a standalone Resources track paper, building reviewer-runnable IR repositories, run-file and qrels hygiene, licensing and datasheets, and single- vs double-anonymous handling.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use sigir artifact evaluation for this task
   - Help me apply sigir artifact evaluation to my current project
 name_zh: "ACM SIGIR 产物评估"
+description_ar: "يُستخدم عند تجهيز الشيفرة وملفات التشغيل ومجموعات الاختبار أو الأحكام لإرسال SIGIR — الاختيار بين مصنوعات داخل ورقة كاملة/قصيرة وورقة مسار Resources مستقلة، وبناء مستودعات IR قابلة للتشغيل من المراجعين، ونظافة ملفات التشغيل وqrels، والتراخيص وأوراق البيانات، والتعامل الأحادي مقابل المزدوج التعمية."
 description_zh: "为 SIGIR 投稿打包代码、运行文件、测试集与标注，判断是随全文或短文附带产物还是投 Resources 轨道独立论文，并处理运行文件与 qrels 规范、许可数据表及单双匿名要求。"
 examples_zh:
   - "SIGIR 的代码和 qrels 怎么打包？投 Resources 轨道还是放附录？"
   - "帮我检查检索论文的运行文件和评估脚本是否满足复现要求"
+examples_ar:
+  - "استخدم تقييم مصنوعات SIGIR لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مصنوعات SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Artifact Evaluation

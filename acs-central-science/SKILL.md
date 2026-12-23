@@ -1,5 +1,6 @@
 ---
 name: "acs-central-science"
+name_ar: "ACS Central Science"
 description: >-
   Use when targeting ACS Central Science (ACS Cent. Sci.) or deciding whether a chemistry manuscript fits this open-access, broad, high-impact venue for chemistry of central importance. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acs
   - central
@@ -16,10 +18,14 @@ examples:
   - Use acs central science for this task
   - Help me apply acs central science to my current project
 name_zh: "《ACS Central Science》期刊匹配"
+description_ar: "يُستخدم عند استهداف ACS Central Science (ACS Cent. Sci.) أو تقرير مدى ملاءمة مخطوطة كيمياء لهذا المحفل المفتوح الوصول والواسع وعالي التأثير للكيمياء ذات الأهمية المركزية. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断化学研究能否达到 ACS Central Science 的开放获取旗舰门槛：看重化学在重要进展中的核心地位、跨学科辐射和广泛受众关注，适合评估论文是否够「中心性」并给出投稿复核与桌拒判断。"
 examples_zh:
   - "这篇化学-生物交叉的稿子投 ACS Central Science 的匹配度如何？"
   - "ACS Central Science 对「重要性」的要求具体怎么把握？"
+examples_ar:
+  - "استخدم ACS Central Science لهذه المهمة"
+  - "ساعدني في تطبيق ACS Central Science على مشروعي الحالي"
 ---
 
 # ACS Central Science (acs-central-science)

@@ -1,5 +1,6 @@
 ---
 name: "gec-submission"
+name_ar: "تقديم GEC"
 description: >-
   Use when running the final pre-submission preflight for Global Environmental Change (GEC) via Elsevier's online submission system — format selection, double-anonymized files, word and abstract caps, Highlights, the Data Availability Statement, declarations, and ORCID. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use gec submission for this task
   - Help me apply gec submission to my current project
 name_zh: "《Global Environmental Change》投稿检查"
+description_ar: "يُستخدم عند إجراء فحص ما قبل التقديم النهائي لـ Global Environmental Change (GEC) عبر نظام التقديم الإلكتروني لدى Elsevier — اختيار الصيغة، وملفات إخفاء الهوية المزدوج، وحدود الكلمات والملخص، والـ Highlights، وبيان إتاحة البيانات، والإقرارات، وORCID. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "Global Environmental Change 经 Elsevier 在线系统提交前的最终检查：格式选择、双盲匿名文件、字数与摘要上限、Highlights、数据可用性声明、利益声明和 ORCID。"
 examples_zh:
   - "明天投 GEC，帮我检查双盲匿名、Highlights 和数据可用性声明是否齐全"
   - "按 Global Environmental Change 要求核对稿件字数和摘要上限"
+examples_ar:
+  - "استخدم تقديم GEC لهذه المهمة"
+  - "ساعدني في تطبيق تقديم GEC على مشروعي الحالي"
 ---
 
 # Submission Preflight (gec-submission)

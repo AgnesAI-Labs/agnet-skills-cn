@@ -1,5 +1,6 @@
 ---
 name: "the-lancet-infectious-diseases"
+name_ar: "مجلة The Lancet Infectious Diseases"
 description: >-
   Use when targeting The Lancet Infectious Diseases or deciding whether an infectious diseases manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - infectious
@@ -16,10 +18,14 @@ examples:
   - Use the lancet infectious diseases for this task
   - Help me apply the lancet infectious diseases to my current project
 name_zh: "《The Lancet Infectious Diseases》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Lancet Infectious Diseases أو تحديد ما إذا كانت مخطوطة في الأمراض المعدية تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断感染病稿件是否适合投《The Lancet Infectious Diseases》：覆盖细菌、病毒、寄生虫与真菌感染、抗菌药物耐药、疫苗、疫情科学和全球健康，偏好高影响力临床、流行病学与公共卫生研究，评估证据门槛并预判拒稿情形。"
 examples_zh:
   - "这篇关于抗菌药物耐药的流行病学研究适合投 The Lancet Infectious Diseases 吗"
   - "按柳叶刀传染病学的临床与公共卫生证据标准帮我评估这篇疫苗研究"
+examples_ar:
+  - "استخدم مجلة The Lancet Infectious Diseases لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Lancet Infectious Diseases على مشروعي الحالي"
 ---
 
 # The Lancet Infectious Diseases (the-lancet-infectious-diseases)

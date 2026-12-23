@@ -1,5 +1,6 @@
 ---
 name: "eurosys-supplementary"
+name_ar: "المواد التكميلية في EuroSys"
 description: >-
   Use when deciding what lives outside a EuroSys paper's 12 technical pages — free reference pages, whether the current round permits appendices or supplementary uploads, anonymized artifact repositories linked from the submission, and extended technical reports — without moving decision-critical evidence out of the reviewed pages.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use eurosys supplementary for this task
   - Help me apply eurosys supplementary to my current project
 name_zh: "EuroSys 补充材料"
+description_ar: "استخدمه عند تقرير ما يقع خارج الصفحات التقنية الـ12 لورقة EuroSys — صفحات المراجع المجانية، وما إذا كانت الجولة الحالية تسمح بالملاحق أو الرفعات التكميلية، ومستودعات المنتجات المعماة المرتبطة من التقديم، والتقارير التقنية الموسعة — دون نقل الأدلة الحاسمة للقرار خارج الصفحات المراجَعة."
 description_zh: "决定 EuroSys 论文 12 页技术内容之外放什么：免费参考文献页、当轮是否允许附录或补充上传、从投稿中链接的匿名代码仓库和扩展技术报告，同时确保决定性的证据仍留在正文。"
 examples_zh:
   - "EuroSys 论文 12 页装不下证明了，能放补充材料吗？"
   - "EuroSys 附录和代码仓库链接该怎么安排才不违反双盲？"
+examples_ar:
+  - "استخدم المواد التكميلية في EuroSys لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية في EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Supplementary

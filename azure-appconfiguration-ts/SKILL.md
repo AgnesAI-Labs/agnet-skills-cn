@@ -1,17 +1,23 @@
 ---
 name: azure-appconfiguration-ts
+name_ar: "Azure App Configuration (TS)"
 name_zh: "Azure 应用配置 TS"
+description_ar: "يبني تطبيقات باستخدام Azure App Configuration SDK لـ JavaScript (@azure/app-configuration). يُستخدم عند العمل مع إعدادات التهيئة أو أعلام الميزات أو مراجع Key Vault أو التحديث الديناميكي أو إدارة الإعداد المركزية."
 description: "Build applications using Azure App Configuration SDK for JavaScript (@azure/app-configuration). Use when working with configuration settings, feature flags, Key Vault references, dynamic refresh, or centralized configuration management."
 description_zh: "Azure App Configuration JavaScript/TypeScript SDK：配置设置、特性开关、Key Vault 引用与动态刷新。在 Node/TS 中接入集中配置管理时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Fetch settings with Key Vault references in TS"
   - "Enable dynamic refresh for feature flags"
 examples_zh:
   - "在 TS 里读取带 Key Vault 引用的配置"
   - "给特性开关开启动态刷新"
+examples_ar:
+  - "اجلب الإعدادات بمراجع Key Vault في TS"
+  - "فعّل التحديث الديناميكي لأعلام الميزات"
 author: Microsoft
 version: 1.0.0
 tags:

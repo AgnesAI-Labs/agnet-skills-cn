@@ -1,5 +1,6 @@
 ---
 name: "icdm-workflow"
+name_ar: "سير عمل ICDM"
 description: >-
   Use when planning an ICDM (IEEE International Conference on Data Mining) project timeline from venue fit through the abstract and full-paper deadlines, the long summer wait to the August notification, the no-rebuttal review, the possible short-paper acceptance branch, IEEE camera-ready, and in-person presentation on a single annual deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use icdm workflow for this task
   - Help me apply icdm workflow to my current project
 name_zh: "ICDM 项目流程"
+description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع ICDM (IEEE International Conference on Data Mining) من ملاءمة المنصة عبر مواعيد الملخص والورقة الكاملة، والانتظار الصيفي الطويل إلى إشعار أغسطس، والمراجعة بلا رد، وفرع القبول المحتمل لورقة قصيرة، ونسخة IEEE النهائية، والعرض الحضوري على موعد سنوي واحد."
 description_zh: "规划 ICDM 一年一次截止的项目进度：从选题匹配到六月摘要与全文截止、漫长等待到八月通知、没有审稿回复的评审、可能的 Short 论文录用分支、IEEE 最终版，以及必须现场报告的要求。"
 examples_zh:
   - "离 ICDM 六月截稿还有三个月，帮我倒排实验和写作的时间"
   - "ICDM 没有 rebuttal，从投稿到八月出结果这段该准备些什么"
+examples_ar:
+  - "استخدم سير عمل ICDM لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ICDM على مشروعي الحالي"
 ---
 
 # ICDM Workflow

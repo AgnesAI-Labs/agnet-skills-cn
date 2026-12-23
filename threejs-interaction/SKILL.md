@@ -1,5 +1,6 @@
 ---
 name: threejs-interaction
+name_ar: "تفاعل Three.js"
 description: >-
   Picking with raycasting, camera controls, transform gizmos, drag, hover and
   box selection for three.js, identical under WebGL and WebGPU. Use when
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - interaction
@@ -18,11 +20,15 @@ examples:
   - Use threejs interaction for this task
   - Help me apply threejs interaction to my current project
 name_zh: "Three.js 交互"
+description_ar: "الالتقاط بالاستدعاء الشعاعي (raycasting)، وعناصر تحكم الكاميرا، ومقابض التحويل، والسحب والتمرير وتحديد المستطيل لـ three.js، بشكل متطابق على WebGL وWebGPU. يُستخدم عند التعامل مع إدخال الفأرة أو اللمس أو لوحة المفاتيح، أو اكتشاف النقر على الكائنات ثلاثية الأبعاد، أو إضافة عناصر تحكم للكاميرا، أو جعل كائنات المشهد تفاعلية."
 description_zh: >-
   为 three.js 实现射线拾取、相机控制器、变换手柄、拖拽、悬停和框选交互，在 WebGL 与 WebGPU 下行为一致，适合处理鼠标、触摸和键盘输入。
 examples_zh:
   - "帮我用 three.js 的 Raycaster 实现点击 3D 物体时高亮"
   - "给这个场景加上 OrbitControls，并支持拖动对象沿地面移动"
+examples_ar:
+  - "استخدم تفاعل Three.js لهذه المهمة"
+  - "ساعدني في تطبيق تفاعل Three.js على مشروعي الحالي"
 ---
 
 # Three.js Interaction

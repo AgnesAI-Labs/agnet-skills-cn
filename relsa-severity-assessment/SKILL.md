@@ -1,5 +1,6 @@
 ---
 name: relsa-severity-assessment
+name_ar: "تقييم شدة RELSA"
 description: >-
   Supports multivariate severity assessment and exploratory endpoint-time score
   forecasting for laboratory animal studies using the RELSA (RELative Severity
@@ -19,6 +20,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - relsa
   - severity
@@ -27,11 +29,15 @@ examples:
   - Use relsa severity assessment for this task
   - Help me apply relsa severity assessment to my current project
 name_zh: "RELSA 严重度评估"
+description_ar: "يدعم تقييم الشدة متعدد المتغيرات والتنبؤ الاستكشافي بدرجات نقطة النهاية الزمنية لدراسات حيوانات المختبر باستخدام درجة RELSA (تقييم الشدة النسبية) والتنبؤ القائم على ARIMA. يُستخدم عند دمج قراءات الرفاهية — وزن الجسم أو فقدان الوزن، ودرجة حرارة الجسم، والدرجات السريرية أو درجات التعشيش، والمؤشرات الحيوية، والنشاط، ومعدل ضربات القلب، والحفر، والجري في العجلة — في درجة شدة واحدة لكل حيوان يوميًا، أو عند السؤال عن الحيوانات المعرّضة لخطر بلوغ نقطة نهاية إنسانية في وقت مراقبة مستقبلي محدد، أو عند تحديد مناطق انتباه/خطر أو عتبات على مقياس الشدة عبر تقدير كثافة النواة، أو عند الإبلاغ عن الشدة في سياق 3Rs أو التحسين أو رفاهية الحيوان أو تقييم الشدة وفق توجيه الاتحاد الأوروبي 2010/63/EU. يغطي الاتجاهية (المتغيرات \"المقلوبة\")، وتطبيع خط الأساس، والمجموعات المرجعية، وأوزان RELSA، وفترات تنبؤ ARIMA، وتقييم RMSE/PICP/MPIW."
 description_zh: >-
   基于 RELSA 评分和 ARIMA foRcast 预测，把体重、体温、临床评分、活动量等动物福利指标合成为每只动物每日的严重度评分，并预测未来观察时间的终点风险与警戒区。
 examples_zh:
   - "把这些小鼠的体重和体温数据算成每天的 RELSA 严重度评分"
   - "预测哪些动物在未来 24 小时可能达到人道终点并设定警戒阈值"
+examples_ar:
+  - "استخدم تقييم شدة RELSA لهذه المهمة"
+  - "ساعدني في تطبيق تقييم شدة RELSA على مشروعي الحالي"
 ---
 
 # RELSA severity assessment and exploratory score forecasting

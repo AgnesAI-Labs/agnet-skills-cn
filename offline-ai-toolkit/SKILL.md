@@ -1,5 +1,6 @@
 ---
 name: offline-ai-toolkit
+name_ar: "مجموعة أدوات الذكاء الاصطناعي دون اتصال"
 description: >-
   Build offline-capable AI systems with local models, embedded knowledge bases,
   and no internet dependency. Use when: building AI tools for offline use,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - offline
   - local-ai
@@ -21,11 +23,15 @@ examples:
   - Use offline ai toolkit for this task
   - Help me apply offline ai toolkit to my current project
 name_zh: "离线 AI 工具包"
+description_ar: "ابنِ أنظمة ذكاء اصطناعي تعمل دون اتصال باستخدام النماذج المحلية وقواعد المعرفة المدمجة ودون الاعتماد على الإنترنت. استخدمها عند: بناء أدوات AI للاستخدام دون اتصال، وإنشاء أنظمة معرفة مكتفية ذاتيًا، ونشر AI في بيئات معزولة عن الشبكة."
 description_zh: >-
   用本地模型和嵌入式向量库构建完全离线的 AI 系统，基于 Ollama、SQLite 和离线知识库，适合现场作业、气隙环境或隐私优先场景。
 examples_zh:
   - "帮我搭一个完全离线运行的田野调查知识助手，用本地模型做检索问答。"
   - "在内网隔离环境部署一套开发者文档问答服务，不能访问互联网。"
+examples_ar:
+  - "استخدم مجموعة أدوات الذكاء الاصطناعي دون اتصال لهذه المهمة"
+  - "ساعدني في تطبيق مجموعة أدوات الذكاء الاصطناعي دون اتصال على مشروعي الحالي"
 ---
 
 # Offline AI Toolkit — Self-Contained AI Systems

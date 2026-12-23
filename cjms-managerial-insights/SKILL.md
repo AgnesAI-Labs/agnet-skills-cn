@@ -1,5 +1,6 @@
 ---
 name: "cjms-managerial-insights"
+name_ar: "الرؤى الإدارية في CJMS"
 description: >-
   Use when writing the managerial insights and countermeasure suggestions of a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — turning model and experiment results into condition-decision-effect rules instead of policy slogans. Shapes the payoff section; it does not generate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - managerial
@@ -16,10 +18,14 @@ examples:
   - Use cjms managerial insights for this task
   - Help me apply cjms managerial insights to my current project
 name_zh: "《中国管理科学》管理启示"
+description_ar: "تُستخدم عند كتابة الرؤى الإدارية واقتراحات التدابير لمخطوطة 《中国管理科学》(Chinese Journal of Management Science) — تحويل النموذج ونتائج التجارب إلى قواعد شرط-قرار-أثر بدل شعارات سياسية. يشكّل قسم العائد؛ ولا يولّد نتائج جديدة."
 description_zh: "把《中国管理科学》的模型和实验结论转成管理启示与对策建议，用条件—决策—效果三段式写出可执行规则，按企业、平台链主、监管方分对象拆分，政策建议只给参数校准型并诚实地说明适用边界。"
 examples_zh:
   - "模型算完后不知怎么写管理启示，帮我按条件—决策—效果格式提炼对策建议"
   - "帮我分别对企业决策者和监管部门写中国管理科学要求的管理启示并注明适用边界"
+examples_ar:
+  - "استخدم الرؤى الإدارية في CJMS لهذه المهمة"
+  - "ساعدني في تطبيق الرؤى الإدارية في CJMS على مشروعي الحالي"
 ---
 
 # 管理启示与对策建议（cjms-managerial-insights）

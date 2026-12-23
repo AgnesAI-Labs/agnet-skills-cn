@@ -1,5 +1,6 @@
 ---
 name: "kdd-topic-selection"
+name_ar: "اختيار الموضوع في KDD"
 description: >-
   Use when deciding whether a project belongs at KDD and in which track — Research vs Applied Data Science vs Datasets and Benchmarks vs AI for Sciences — or whether it routes to ICDM, SDM, WSDM, CIKM, WWW, VLDB, or an ML flagship. Covers the deployment-evidence fork, data-regime framing, and SIGKDD fit signals before writing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use kdd topic selection for this task
   - Help me apply kdd topic selection to my current project
 name_zh: "KDD 选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان المشروع ينتمي إلى KDD وفي أي مسار — Research مقابل Applied Data Science مقابل Datasets and Benchmarks مقابل AI for Sciences — أو ما إذا كان يُوجّه إلى ICDM أو SDM أو WSDM أو CIKM أو WWW أو VLDB أو أحد المنتديات الرائدة في التعلم الآلي. تغطي تفرّع أدلة النشر، وتأطير نظام البيانات، وإشارات الملاءمة لـ SIGKDD قبل الكتابة."
 description_zh: "判断项目是否属于 KDD，并在 Research、Applied Data Science、Datasets and Benchmarks 与 AI for Sciences 四个轨道间做选择，或改投 ICDM、SDM、WSDM、CIKM、WWW、VLDB 及机器学习主会，涵盖部署证据分叉与数据形态框定。"
 examples_zh:
   - "我的推荐系统项目适合投 KDD 哪个轨道，还是该转投 WSDM"
   - "帮我判断这个数据集贡献能不能进 KDD 的 Datasets and Benchmarks 轨道"
+examples_ar:
+  - "استخدم اختيار الموضوع في KDD لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في KDD على مشروعي الحالي"
 ---
 
 # KDD Topic Selection

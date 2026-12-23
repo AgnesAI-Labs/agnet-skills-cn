@@ -1,5 +1,6 @@
 ---
 name: "jacs-cover-letter"
+name_ar: "JACS: خطاب الإرفاق"
 description: >-
   Use when drafting the cover letter to the editor for a Journal of the American Chemical Society (JACS) manuscript — stating the advance, broad interest, and fit. Drafts the editor-facing pitch — it does not assess the underlying chemistry.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use jacs cover letter for this task
   - Help me apply jacs cover letter to my current project
 name_zh: "《Journal of the American Chemical Society》投稿信"
+description_ar: "يُستخدم عند صياغة خطاب الإرفاق إلى المحرر لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS): بيان التقدم والاهتمام الواسع والملاءمة. يصوغ العرض الموجه للمحرر، ولا يقيّم الكيمياء الأساسية."
 description_zh: "为 JACS 稿件撰写给编辑的投稿信：清楚陈述化学进展、为什么具有广泛兴趣以及为何契合 JACS，还可说明相关或先前投稿、重叠工作以及推荐或回避的审稿人；只负责面向编辑的陈述，不评估底层化学。"
 examples_zh:
   - "帮我给 JACS 写一封投稿信，突出这项工作对整个化学领域的广泛意义"
   - "投稿信里要披露相关投稿和推荐审稿人，帮我写清楚这些内容"
+examples_ar:
+  - "استخدم JACS: خطاب الإرفاق لهذه المهمة"
+  - "ساعدني في تطبيق JACS: خطاب الإرفاق على مشروعي الحالي"
 ---
 
 # Cover Letter to the Editor (jacs-cover-letter)

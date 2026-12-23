@@ -1,5 +1,6 @@
 ---
 name: aeon
+name_ar: "aeon"
 description: >-
   This skill should be used for time series machine learning tasks including
   classification, regression, clustering, forecasting, anomaly detection,
@@ -13,17 +14,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - aeon
 examples:
   - Use aeon for this task
   - Help me apply aeon to my current project
 name_zh: "Aeon 时序机器学习"
+description_ar: "تُستخدم هذه المهارة لمهام التعلم الآلي على السلاسل الزمنية بما في ذلك التصنيف والانحدار والتجميع والتنبؤ وكشف الشذوذ والتقسيم والبحث بالتشابه. تُستخدم عند العمل ببيانات زمنية أو أنماط متسلسلة أو مشاهدات مفهرسة زمنيًا تتطلب خوارزميات متخصصة تتجاوز مقاربات التعلم الآلي القياسية. مناسبة خاصة لتحليل السلاسل الزمنية أحادية ومتعددة المتغيرات بواجهات API متوافقة مع scikit-learn."
 description_zh: >-
   Aeon 是兼容 scikit-learn 的 Python 时间序列机器学习工具包，覆盖分类、回归、聚类、预测、异常检测、分段和相似性搜索，以及特征提取、距离度量与基准评测。适用于单变量和多变量时序分析。
 examples_zh:
   - "用 Aeon 对这批传感器时间序列做分类，并比较几种算法的准确率"
   - "帮我用 Aeon 做时间序列异常检测，标出设备数据里的异常片段"
+examples_ar:
+  - "استخدم aeon لهذه المهمة"
+  - "ساعدني في تطبيق aeon على مشروعي الحالي"
 ---
 
 # Aeon Time Series Machine Learning

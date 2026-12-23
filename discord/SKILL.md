@@ -1,17 +1,23 @@
 ---
 name: discord
+name_ar: "Discord"
 name_zh: "Discord 消息收发"
+description_ar: "مسارات مراسلة Discord عبر أداة الرسائل في OpenClaw."
 description: "Discord messaging workflows through OpenClaw's message tool."
 description_zh: "通过 OpenClaw 的 message 工具收发 Discord 消息：优先使用稳定的 guildId/channelId，可用操作由账号的 actions 门控决定。需要操作 Discord 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send a message to our Discord channel"
   - "Post the update to the dev server"
 examples_zh:
   - "往我们的 Discord 频道发条消息"
   - "把更新发到开发群里"
+examples_ar:
+  - "أرسل رسالة إلى قناة Discord الخاصة بنا"
+  - "انشر التحديث على خادم التطوير"
 author: OpenClaw
 version: 1.0.0
 tags:

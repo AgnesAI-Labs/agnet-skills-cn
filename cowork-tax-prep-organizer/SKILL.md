@@ -1,5 +1,6 @@
 ---
 name: cowork-tax-prep-organizer
+name_ar: "منظم تجهيز الضرائب"
 description: >-
   Sweep your folders and downloads for tax documents and build a CPA-ready
   package -- checklist by form type, everything renamed and organized, a
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - tax
@@ -20,11 +22,15 @@ examples:
   - Use cowork tax prep organizer for this task
   - Help me apply cowork tax prep organizer to my current project
 name_zh: "报税资料整理"
+description_ar: "امسح مجلداتك وتنزيلاتك بحثاً عن مستندات ضريبية وابنِ حزمة جاهزة لمحاسب القانوني — قائمة تحقق حسب نوع النموذج، وكل شيء معاد تسميته ومنظم، وقائمة متابعة للمستندات المفقودة، وعناصر عليها علامة تستحق سؤال محاسبك عنها. تنظيم، لا مشورة ضريبية."
 description_zh: >-
   扫描文件夹和下载目录，收集报税文件并按表单类型建立清单，统一重命名整理成可直接交给注册会计师的资料包，附缺失文件催办清单和值得咨询会计师的问题项。
 examples_zh:
   - "帮我把下载文件夹里的报税文件按 W-2、1099 等类型整理成 CPA 可直接用的资料包"
   - "根据去年的报税表列出今年应该有哪些报税文件，并找出还缺哪些"
+examples_ar:
+  - "استخدم منظم تجهيز الضرائب لهذه المهمة"
+  - "ساعدني في تطبيق منظم تجهيز الضرائب على مشروعي الحالي"
 ---
 
 # Cowork Tax Prep Organizer

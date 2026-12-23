@@ -1,5 +1,6 @@
 ---
 name: notebooklm
+name_ar: "NotebookLM"
 description: >-
   Use for anything in Google NotebookLM: querying notebooks, adding sources,
   generating Audio or Video Overviews, reports, flashcards or slides. Drives the
@@ -10,17 +11,22 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - notebooklm
 examples:
   - Use notebooklm for this task
   - Help me apply notebooklm to my current project
 name_zh: "NotebookLM 笔记助手"
+description_ar: "استخدمه لأي شيء في Google NotebookLM: الاستعلام من الدفاتر، وإضافة المصادر، وتوليد Audio أو Video Overviews، والتقارير، والبطاقات التعليمية، والشرائح. يقود المتصفح؛ يحتاج إلى أتمتة متصفح."
 description_zh: >-
   操作 Google NotebookLM，通过浏览器自动化查询笔记本、添加资料，生成音频或视频概览、报告、闪卡和幻灯片。
 examples_zh:
   - "在 NotebookLM 里把这几份 PDF 加进笔记本并生成一个音频概览"
   - "用 NotebookLM 根据现有资料生成一组闪卡和一份学习报告"
+examples_ar:
+  - "استخدم NotebookLM لهذه المهمة"
+  - "ساعدني في تطبيق NotebookLM على مشروعي الحالي"
 ---
 
 # NotebookLM — Browser Automation

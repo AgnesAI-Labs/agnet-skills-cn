@@ -1,5 +1,6 @@
 ---
 name: paperzilla
+name_ar: "Paperzilla"
 description: >-
   Reads projects, searches project feeds, and retrieves recommendations and
   canonical papers in Paperzilla through the pz CLI. Supports recent
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - paperzilla
 examples:
   - Use paperzilla for this task
   - Help me apply paperzilla to my current project
 name_zh: "Paperzilla 论文推荐"
+description_ar: "يقرأ المشاريع ويبحث في خلاصات المشاريع ويسترجع التوصيات والأوراق الأساسية في Paperzilla عبر pz CLI. يدعم التوصيات الحديثة وتفاصيل الأوراق والملخصات المبنية على Markdown وتغذية التوصيات الراجعة وتصدير JSON وعناوين خلاصات Atom."
 description_zh: >-
   通过 pz 命令行访问 Paperzilla 的项目、项目信息流和论文推荐，查看最新推荐、论文详情、Markdown 摘要，提交推荐反馈并导出 JSON 或 Atom 订阅。
 examples_zh:
   - "用 pz 拉取项目里的最新论文推荐，并把其中一篇转成 Markdown 总结"
   - "帮我搜索项目信息流里关于强化学习的论文，并导出为 JSON"
+examples_ar:
+  - "استخدم Paperzilla لهذه المهمة"
+  - "ساعدني في تطبيق Paperzilla على مشروعي الحالي"
 ---
 
 # Paperzilla

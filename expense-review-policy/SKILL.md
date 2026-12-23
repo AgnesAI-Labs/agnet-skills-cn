@@ -1,6 +1,8 @@
 ---
 name: expense-review-policy
+name_ar: "مراجعة المصروفات وفق السياسة"
 name_zh: 发票合同预审
+description_ar: "بناءً على الفواتير والعقود وسياسات المراجعة الداخلية، يتحقق من تفاصيل المبالغ وبنود المصروفات والضرائب والرسوم وشروط العقود؛ ويحدد اختلافات المبالغ والرسوم المكررة والمسائل التي تستلزم تأكيدًا إضافيًا؛ ويجمعها في نتيجة مراجعة أولية واضحة وقائمة بالمواد التكميلية المطلوب تقديمها، مما يساعد على الموافقة اليدوية."
 description: >-
   Based on invoices, contracts, and internal review policies, verify amount details,
   expense items, taxes and fees, and contract terms; identify amount discrepancies,
@@ -12,8 +14,11 @@ description_zh: >-
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples_zh:
   - 帮我预审这份发票和合同，检查金额及合同条款是否存在风险，并给出审核建议。
+examples_ar:
+  - "افحص هذه الفاتورة والعقد لي مسبقًا، وتحقق مما إذا كانت المبالغ وشروط العقد تحمل أي مخاطر، وأعطني مقترحات للمراجعة."
 examples:
   - Pre-check this invoice and contract for me, check whether the amounts and contract terms carry any risk, and give me review suggestions.
 license: MIT

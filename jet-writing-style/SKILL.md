@@ -1,5 +1,6 @@
 ---
 name: "jet-writing-style"
+name_ar: "أسلوب الكتابة — JET"
 description: >-
   Use when applying the Journal of Economic Theory (JET) house style to a manuscript — the Elsevier elsarticle theorem-proof format with definition/assumption/proposition/theorem/proof structure, disciplined notation, full references in the abstract, 250-word abstract, 1-7 keywords, optional Highlights, and author-year proof-stage references. For drafting and polishing JET prose; it does not check proofs.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jet writing style for this task
   - Help me apply jet writing style to my current project
 name_zh: "《Journal of Economic Theory》写作风格"
+description_ar: "استخدمها عند تطبيق أسلوب Journal of Economic Theory (JET) على مخطوطة — تنسيق Elsevier elsarticle للمبرهنات والبراهين ببنية تعريف/افتراض/اقتراح/مبرهنة/برهان، وترميز منضبط، ومراجع كاملة في الملخص، وملخص من 250 كلمة، و1-7 كلمات مفتاحية، وHighlights اختيارية، ومراجع المؤلف-السنة في مرحلة البرهان. لصياغة وصقل نص JET؛ ولا تفحص البراهين."
 description_zh: "按《Journal of Economic Theory》的 Elsevier elsarticle 定理—证明体例写稿：定义、假设、命题、引理、定理、推论、证明环境，记号规范，摘要中列全参考文献，250 词摘要与 1–7 个关键词。"
 examples_zh:
   - "帮我把工作论文改成 JET 的 elsarticle 定理—证明格式"
   - "帮我统一 JET 稿件的符号体系并检查定理环境的写法"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JET لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JET على مشروعي الحالي"
 ---
 
 # Writing Style (jet-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: "journal-of-geophysical-research-atmospheres"
+name_ar: "دليل التقديم إلى مجلة أبحاث الجيوفيزياء: الغلاف الجوي (JGR-Atmospheres)"
 description: >-
   Use when targeting Journal of Geophysical Research: Atmospheres (JGR-Atmospheres) or deciding whether a full-length atmospheric-science manuscript fits this AGU venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - geophysical
@@ -17,10 +19,14 @@ examples:
   - Use journal of geophysical research atmospheres for this task
   - Help me apply journal of geophysical research atmospheres to my current project
 name_zh: "《Journal of Geophysical Research: Atmospheres》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة أبحاث الجيوفيزياء: الغلاف الجوي (JGR-Atmospheres) أو عند تحديد ما إذا كانت مخطوطة مطوّلة في علوم الغلاف الجوي تناسب منصة AGU هذه تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估大气科学稿件是否适合投 Journal of Geophysical Research: Atmospheres（AGU 旗舰刊），涵盖大气成分与化学、气溶胶、云与降水、动力学、辐射及边界层过程，强调长文深度与完整验证，并提示格式和投稿前核查。"
 examples_zh:
   - "这篇气溶胶与云相互作用的稿子适合 JGR: Atmospheres 吗？"
   - "投 JGR 大气学前帮我核对方法完整性和数据验证要求"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة أبحاث الجيوفيزياء: الغلاف الجوي (JGR-Atmospheres) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة أبحاث الجيوفيزياء: الغلاف الجوي (JGR-Atmospheres) على مشروعي الحالي"
 ---
 
 # Journal of Geophysical Research: Atmospheres (journal-of-geophysical-research-atmospheres)

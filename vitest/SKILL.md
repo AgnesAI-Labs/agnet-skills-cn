@@ -1,5 +1,6 @@
 ---
 name: vitest
+name_ar: "مشغّل اختبارات Vitest"
 description: >-
   Vitest is a test runner for JavaScript and TypeScript built on Vite, with a
   Jest-compatible API, built-in mocking, snapshots and code coverage. Use when a
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - testing
   - vite
@@ -23,11 +25,15 @@ examples:
   - Use vitest for this task
   - Help me apply vitest to my current project
 name_zh: "Vitest 测试框架"
+description_ar: "Vitest هو مشغّل اختبارات لـ JavaScript وTypeScript مبني على Vite، مع واجهة برمجية متوافقة مع Jest، وتزييف مدمج، ولقطات، وتغطية للكود. يُستخدم عندما يطلب المستخدم إعداد اختبارات وحدة أو تشغيلها في مشروع Vite أو Node، أو كتابة اختبارات باستخدام describe/it/expect، أو تزييف الوحدات عبر vi.mock، أو إضافة حدود التغطية، أو تهيئة vitest.config.ts أو مشاريع الاختبار، أو الترحيل من Jest، أو الترقية إلى Vitest 5."
 description_zh: >-
   配置并运行基于 Vite 的 Vitest 测试框架，完成单元测试、集成测试和组件测试，支持 Jest 兼容 API、内置模拟与覆盖率，并指导从 Jest 迁移或升级到 Vitest 5。
 examples_zh:
   - "给这个 TypeScript 项目配置 Vitest 和覆盖率门槛，低于 80% 就让 CI 失败"
   - "把这个 monorepo 从 Vitest 3 升级到 Vitest 5，列出需要改的默认行为"
+examples_ar:
+  - "استخدم مشغّل اختبارات Vitest لهذه المهمة"
+  - "ساعدني في تطبيق مشغّل اختبارات Vitest على مشروعي الحالي"
 ---
 
 # Vitest — Blazing Fast Unit Testing

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-verify-javascript"
+name_ar: "التحقق — JavaScript SDK"
 description: >-
   Look up phone number information (carrier, type, caller name) and verify users via SMS/voice OTP. Use for phone verification and data enrichment. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - verify
@@ -16,10 +18,14 @@ examples:
   - Use telnyx verify javascript for this task
   - Help me apply telnyx verify javascript to my current project
 name_zh: "Telnyx 号码查询与验证（JavaScript）"
+description_ar: "ابحث عن معلومات رقم الهاتف (المشغّل، والنوع، واسم المتصل) وتحقق من المستخدمين عبر OTP بـ SMS/الصوت. استخدمه للتحقق من الهاتف وإثراء البيانات. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "JavaScript 中接入 Telnyx Verify，查询电话号码归属运营商、类型与主叫姓名，并发起短信或语音 OTP 验证用于注册登录校验。"
 examples_zh:
   - "用 JavaScript 查这个手机号的运营商和号码类型"
   - "在 Node.js 里用 Telnyx Verify 发短信验证码并验证"
+examples_ar:
+  - "استخدم التحقق — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق التحقق — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

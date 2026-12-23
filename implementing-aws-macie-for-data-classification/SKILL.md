@@ -1,5 +1,6 @@
 ---
 name: "implementing-aws-macie-for-data-classification"
+name_ar: "تنفيذ AWS Macie لتصنيف البيانات"
 description: >-
   Enable and configure Amazon Macie via AWS CLI/Terraform to discover, classify, and protect sensitive data (PII, financial data, credentials) in S3 using ML and pattern matching, including discovery jobs, custom data identifiers, allow lists, and EventBridge-based remediation. Use when setting up S3 data classification, cloud DLP, or auditing S3 for unprotected sensitive data.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - macie
@@ -17,10 +19,14 @@ examples:
   - Use implementing aws macie for data classification for this task
   - Help me apply implementing aws macie for data classification to my current project
 name_zh: "AWS Macie 敏感数据分类"
+description_ar: "يمكّن Amazon Macie ويهيئه عبر AWS CLI/Terraform لاكتشاف البيانات الحساسة وتصنيفها وحمايتها (PII والبيانات المالية وبيانات الاعتماد) في S3 باستخدام التعلم الآلي ومطابقة الأنماط، متضمناً مهام الاكتشاف ومعرّفات البيانات المخصصة وقوائم السماح والإصلاح عبر EventBridge. استخدمه عند إعداد تصنيف بيانات S3 أو DLP السحابي أو تدقيق S3 بحثاً عن بيانات حساسة غير محمية."
 description_zh: "通过 AWS CLI 或 Terraform 启用并配置 Amazon Macie，利用机器学习和模式匹配发现、分类并保护 S3 中的 PII、财务数据和凭据，包括敏感数据发现任务、自定义数据标识符、允许列表以及基于 EventBridge 的自动修复。"
 examples_zh:
   - "用 Terraform 开启 Macie 并配置 S3 敏感数据的定期发现任务，结果通过 EventBridge 触发告警"
   - "创建自定义数据标识符，让 Macie 识别我们业务特有的敏感字段并扫描 S3 桶"
+examples_ar:
+  - "استخدم تنفيذ AWS Macie لتصنيف البيانات لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ AWS Macie لتصنيف البيانات على مشروعي الحالي"
 ---
 
 # Implementing AWS Macie for Data Classification

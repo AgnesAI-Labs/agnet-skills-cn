@@ -1,17 +1,23 @@
 ---
 name: tiny-stepping
+name_ar: "تطوير بخطوات صغيرة"
 name_zh: "小步快走"
+description_ar: "سير عمل تطوير تزايدي يقوم بأصغر تغيير ذي معنى في كل خطوة ويتوقف للحصول على تعليقات، حتى يُتحقق من الاتجاه مبكرًا قبل المتابعة. يُستخدم للتنفيذ الحذر التكراري مع التحقق المستمر."
 description: Incremental development workflow that makes the smallest meaningful change per step and pauses for feedback, so the direction gets validated early before continuing. Use for careful, iterative implementation with continuous validation.
 description_zh: "每步只做最小的有意义变更并暂停等反馈，让方向在继续之前先得到验证：适合需要持续校验的谨慎迭代实现。想逐步推进并随时纠偏时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Implement this in tiny steps with check-ins"
   - "Pause for my feedback after each change"
 examples_zh:
   - "小步实现这个功能，每步都跟我确认"
   - "每改一步停下来等我的反馈"
+examples_ar:
+  - "نفّذ هذا بخطوات صغيرة مع نقاط مراجعة"
+  - "توقف لسماع تعليقاتي بعد كل تغيير"
 author: GitHub
 version: 1.0.0
 tags:

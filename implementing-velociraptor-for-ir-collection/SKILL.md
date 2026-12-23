@@ -1,5 +1,6 @@
 ---
 name: "implementing-velociraptor-for-ir-collection"
+name_ar: "تنفيذ Velociraptor لجمع الأدلة في الاستجابة للحوادث"
 description: >-
   Deploy and configure Velociraptor for scalable endpoint forensic artifact collection during incident response using VQL queries, hunts, and pre-built artifact packs across Windows, Linux, and macOS environments.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - velociraptor
   - ir
@@ -16,10 +18,14 @@ examples:
   - Use implementing velociraptor for ir collection for this task
   - Help me apply implementing velociraptor for ir collection to my current project
 name_zh: "Velociraptor 事件响应取证采集"
+description_ar: "ينشر ويهيّئ Velociraptor لجمع أدلة الطب الشرعي من نقاط النهاية على نطاق واسع أثناء الاستجابة للحوادث باستخدام استعلامات VQL وعمليات hunt وحزم الأدلة الجاهزة عبر بيئات Windows وLinux وmacOS."
 description_zh: "部署并配置 Velociraptor 端点取证平台，使用 VQL 查询、hunt 和预置 artifact 对 Windows、Linux、macOS 主机做可扩展的事件响应证据采集与实时端点监控；Fleetspeak 支持大规模并发和离线主机重连补采。"
 examples_zh:
   - "部署 Velociraptor 服务端并对全网 Windows 主机发起一次 VQL hunt 采集"
   - "写一个 VQL artifact 收集 Linux 主机的登录记录和持久化项"
+examples_ar:
+  - "استخدم تنفيذ Velociraptor لجمع الأدلة في الاستجابة للحوادث لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ Velociraptor لجمع الأدلة في الاستجابة للحوادث على مشروعي الحالي"
 ---
 
 # Implementing Velociraptor for IR Collection

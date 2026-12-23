@@ -1,5 +1,6 @@
 ---
 name: "performing-docker-bench-security-assessment"
+name_ar: "تقييم أمان Docker Bench"
 description: >-
   Runs Docker Bench for Security, the open-source CIS Docker Benchmark audit script, across host configuration, daemon settings, images, and runtime configuration, then interprets pass/fail/warn output and remediates the common failures. Use when auditing Docker hosts for CIS compliance, scheduling recurring container assessments, or validating runtime hardening controls after a change. Keywords: docker-bench-security, CIS Docker Benchmark, audit script, pass fail warn, host configuration, remediation. Do not use for applying the daemon hardening itself - use hardening-docker-daemon-configuration.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - docker
   - bench
@@ -17,10 +19,14 @@ examples:
   - Use performing docker bench security assessment for this task
   - Help me apply performing docker bench security assessment to my current project
 name_zh: "Docker Bench 安全基线评估"
+description_ar: "يشغّل Docker Bench for Security، سكربت تدقيق معيار CIS Docker Benchmark مفتوح المصدر، عبر إعداد المضيف وإعدادات الخدمة والصور وإعداد وقت التشغيل، ثم يفسّر مخرجات pass/fail/warn ويعالج الإخفاقات الشائعة. استخدمه عند تدقيق مضيفي Docker لامتثال CIS، أو جدولة تقييمات دورية للحاويات، أو التحقق من ضوابط تقوية وقت التشغيل بعد تغيير. كلمات مفتاحية: docker-bench-security، CIS Docker Benchmark، audit script، pass fail warn، host configuration، remediation. لا تستخدمه لتطبيق تقوية الخدمة نفسها — استخدم hardening-docker-daemon-configuration."
 description_zh: "运行基于 CIS Docker Benchmark 的开源审计脚本 docker-bench-security，检查宿主配置、守护进程设置、镜像和运行时配置，解读 pass/fail/warn 结果并给出常见失败的修复建议。"
 examples_zh:
   - "跑一下 docker-bench-security，帮我解读输出里哪些 FAIL 项需要优先修"
   - "定期对生产 Docker 主机做 CIS 基线评估并生成合规报告"
+examples_ar:
+  - "استخدم تقييم أمان Docker Bench لهذه المهمة"
+  - "ساعدني في تطبيق تقييم أمان Docker Bench على مشروعي الحالي"
 ---
 # Performing Docker Bench Security Assessment
 

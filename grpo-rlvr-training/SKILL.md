@@ -1,5 +1,6 @@
 ---
 name: grpo-rlvr-training
+name_ar: "تدريب GRPO وRLVR"
 description: >-
   Train reasoning and verifiable-task behavior with GRPO and reinforcement
   learning from verifiable rewards (RLVR). Use when task success is
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - grpo
   - rlvr
@@ -19,11 +21,15 @@ examples:
   - Use grpo rlvr training for this task
   - Help me apply grpo rlvr training to my current project
 name_zh: "GRPO 可验证奖励训练"
+description_ar: "درّب سلوك الاستدلال والمهام القابلة للتحقق باستخدام GRPO والتعلم المعزز من المكافآت القابلة للتحقق (RLVR). استخدمه عندما يكون نجاح المهمة قابلًا للفحص الخوارزمي (الرياضيات والكود واستدعاءات الأدوات والمخرجات المنظمة)، أو عند تصميم دوال مكافأة GRPO، أو عندما يتباعد تشغيل GRPO أو يخترق المكافأة (reward-hacking)."
 description_zh: >-
   在任务成功与否可算法校验（数学、代码、工具调用、结构化输出）时，用 GRPO 和可验证奖励强化学习训练模型，并提供奖励检查门禁和变体选择。
 examples_zh:
   - "这个数学推理任务有单元测试可以判分，配置一套 GRPO RLVR 训练。"
   - "GRPO 训练出现奖励作弊或发散，检查奖励函数并选择合适的 GRPO 变体。"
+examples_ar:
+  - "استخدم تدريب GRPO وRLVR لهذه المهمة"
+  - "ساعدني في تطبيق تدريب GRPO وRLVR على مشروعي الحالي"
 ---
 
 # GRPO & RLVR Training

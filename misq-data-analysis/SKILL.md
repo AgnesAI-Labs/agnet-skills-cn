@@ -1,5 +1,6 @@
 ---
 name: "misq-data-analysis"
+name_ar: "تحليل البيانات في MISQ"
 description: >-
   Use when running and reporting the empirical core of a MIS Quarterly manuscript — measurement and structural models (PLS/CB-SEM) for behavioral IS, causal identification and robustness for economics-of-IS, artifact evaluation for design science, or trustworthiness for qualitative IS — and assembling the genre-appropriate transparency materials. Executes/reports the analysis; it does not design the study (misq-methods) or frame the contribution (misq-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - data
@@ -16,10 +18,14 @@ examples:
   - Use misq data analysis for this task
   - Help me apply misq data analysis to my current project
 name_zh: "《MIS Quarterly》数据分析"
+description_ar: "استخدمه عند تشغيل وتقرير الجوهر التجريبي لمخطوطة MIS Quarterly — نماذج القياس والبنية (PLS/CB-SEM) لنظم المعلومات السلوكية، أو التحديد السببي والمتانة لاقتصاد نظم المعلومات، أو تقييم القطع الأثرية لعلم التصميم، أو الموثوقية لنظم المعلومات النوعية — وتجميع مواد الشفافية المناسبة للنوع الأدبي. ينفّذ/يبلّغ التحليل؛ ولا يصمم الدراسة (misq-methods) ولا يؤطّر المساهمة (misq-contribution-framing)."
 description_zh: "执行并报告 MISQ 稿件的实证核心：行为研究做测量模型与结构模型（PLS/CB-SEM），信息经济学做因果识别与稳健性检验，设计科学做产物评估，质性研究做可信度论证，并整理投稿所需的多元透明度材料。"
 examples_zh:
   - "审稿人质疑我的测量效度和共同方法偏差，MISQ 稿件该怎么补 PLS 结构模型和 HTMT？"
   - "帮我整理 MISQ 投稿要交的透明度承诺材料，说明识别策略和稳健性检验"
+examples_ar:
+  - "استخدم تحليل البيانات في MISQ لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في MISQ على مشروعي الحالي"
 ---
 
 # Data Analysis, Evaluation & Transparency (misq-data-analysis)

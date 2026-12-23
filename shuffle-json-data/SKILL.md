@@ -1,17 +1,23 @@
 ---
 name: shuffle-json-data
+name_ar: "خلط بيانات JSON"
 name_zh: "JSON 数据乱序"
+description_ar: "خلط كائنات JSON المتكررة بأمان عبر التحقق من اتساق المخطط قبل إعادة ترتيب المدخلات عشوائيًا."
 description: Shuffle repetitive JSON objects safely by validating schema consistency before randomising entries.
 description_zh: "安全打乱重复的 JSON 对象：先校验 schema 一致性再随机化条目，不破坏 JSON 语法；没有数据文件时先要文件。要生成脱敏或测试数据时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Shuffle this JSON fixture for tests"
   - "Randomize the entries but keep the schema"
 examples_zh:
   - "把这份 JSON 测试数据打乱"
   - "打乱条目但保持 schema 不变"
+examples_ar:
+  - "اخلط تجهيزة JSON هذه للاختبارات"
+  - "اجعَل المدخلات عشوائية مع الحفاظ على المخطط"
 author: GitHub
 version: 1.0.0
 tags:

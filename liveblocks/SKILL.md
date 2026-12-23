@@ -1,5 +1,6 @@
 ---
 name: liveblocks
+name_ar: "إضافة التعاون الفوري بـ Liveblocks"
 description: >-
   Liveblocks is a hosted platform for adding real-time collaboration to web
   apps: live cursors, presence, shared storage, comments, notifications and
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - real-time
   - collaboration
@@ -24,11 +26,15 @@ examples:
   - Use liveblocks for this task
   - Help me apply liveblocks to my current project
 name_zh: "Liveblocks 实时协作"
+description_ar: "Liveblocks منصة مستضافة لإضافة تعاون فوري إلى تطبيقات الويب: مؤشرات حية وحضور وتخزين مشترك وتعليقات وإشعارات ومحررات نصوص تعاونية. استخدم هذه المهارة عندما يريد المستخدم ميزات متعددة اللاعبين في تطبيق React أو Next.js أو يسأل عن استخدام خطافات Liveblocks (useOthers وuseStorage وuseMutation وuseThreads) أو إعداد LiveblocksProvider وRoomProvider أو كتابة نقطة نهاية مصادقة الخادم بـ ‎@liveblocks/node."
 description_zh: >-
   使用 Liveblocks 为 React 或 Next.js 应用添加实时协作功能，包括实时光标、在线状态、共享存储、评论线程、通知和协同文本编辑器，涵盖 Provider 配置、hooks 使用和服务端鉴权接口。
 examples_zh:
   - "用 Liveblocks 给这个 React 白板加上实时光标和多人同步的形状"
   - "帮我用 @liveblocks/node 写一个 Next.js 鉴权接口，并接入评论线程"
+examples_ar:
+  - "استخدم إضافة التعاون الفوري بـ Liveblocks لهذه المهمة"
+  - "ساعدني في تطبيق إضافة التعاون الفوري بـ Liveblocks على مشروعي الحالي"
 ---
 
 # Liveblocks — Real-Time Collaboration SDK

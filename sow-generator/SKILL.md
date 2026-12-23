@@ -1,5 +1,6 @@
 ---
 name: sow-generator
+name_ar: "مولّد بيانات العمل"
 description: >-
   Generates professional Statements of Work from a project brief. Use when a
   user needs to create an SOW, scope a project, define deliverables and
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - sow
   - generator
@@ -17,11 +19,15 @@ examples:
   - Use sow generator for this task
   - Help me apply sow generator to my current project
 name_zh: "工作说明书生成"
+description_ar: "يولّد بيانات عمل (SOW) احترافية من موجز المشروع. استخدمه عندما يحتاج المستخدم إلى إنشاء SOW، أو تحديد نطاق مشروع، أو تعريف المخرجات والمعالم، أو إنتاج مستند ارتباط استشاري."
 description_zh: >-
   根据项目简报生成面向客户的专业工作说明书（SOW），包含项目范围、交付物、里程碑、定价模式和法律条款等完整章节，可直接用于评审。
 examples_zh:
   - "根据这份项目简报生成一份面向客户的工作说明书"
   - "帮我把咨询项目的范围、交付物、里程碑和报价整理成 SOW"
+examples_ar:
+  - "استخدم مولّد بيانات العمل لهذه المهمة"
+  - "ساعدني في تطبيق مولّد بيانات العمل على مشروعي الحالي"
 ---
 
 # Statement of Work Generator

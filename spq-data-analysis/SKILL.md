@@ -1,5 +1,6 @@
 ---
 name: "spq-data-analysis"
+name_ar: "تحليل البيانات في SPQ"
 description: >-
   Use when executing and reporting the analysis for a Social Psychology Quarterly (SPQ) manuscript so it survives expert, masked review — honest uncertainty, robustness, sound measurement, and reporting appropriate to experiments, surveys/secondary data, or interpretive analysis in sociological social psychology. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - data
@@ -16,10 +18,14 @@ examples:
   - Use spq data analysis for this task
   - Help me apply spq data analysis to my current project
 name_zh: "《Social Psychology Quarterly》数据分析"
+description_ar: "استخدمه عند تنفيذ والإبلاغ عن التحليل لمخطوطة في Social Psychology Quarterly (SPQ) بحيث يصمد أمام المراجعة المتخصصة ومجهولة الهوية — عدم يقين صادق، ومتانة، وقياس سليم، وإبلاغ مناسب للتجارب أو المسوح/البيانات الثانوية أو التحليل التفسيري في علم النفس الاجتماعي السوسيولوجي. يوجّه معايير التحليل؛ ولا يختلق نتائج."
 description_zh: "执行并报告《Social Psychology Quarterly》（SPQ）稿件的分析：在处理实验、调查或二手数据、解释性材料时诚实呈现不确定性、稳健性和测量质量，并让数字或阐释体现结构与个体的联系，不虚构结果。"
 examples_zh:
   - "帮我按 SPQ 审稿标准检查实验数据的不确定性报告和稳健性"
   - "我的 SPQ 定量分析结果该怎么写出结构与个体的联系"
+examples_ar:
+  - "استخدم تحليل البيانات في SPQ لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في SPQ على مشروعي الحالي"
 ---
 
 # Data Analysis (spq-data-analysis)

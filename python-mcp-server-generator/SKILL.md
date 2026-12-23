@@ -1,17 +1,23 @@
 ---
 name: python-mcp-server-generator
+name_ar: "مولّد خوادم MCP بلغة Python"
 name_zh: "Python MCP 服务器生成"
+description_ar: "استخدم هذه المهارة عندما يريد المستخدم إنشاء خادم جديد لبروتوكول سياق النموذج (MCP) بلغة Python. تُستخدم أيضاً لعرض دوال Python أو واجهة API أو قاعدة بيانات لعملاء الذكاء الاصطناعي كأدوات MCP. تنشئ المهارة مشروع uv مع MCP Python SDK v2 (MCPServer) وأدوات محددة الأنواع واختبارات في الذاكرة وإعداد العميل. لا تستخدمها لعميل MCP أو لخادم بلغة أخرى."
 description: Use this skill when the user wants to create a new Model Context Protocol (MCP) server in Python. Also use it to expose Python functions, an API, or a database to AI clients as MCP tools. The skill makes a uv project with the MCP Python SDK v2 (MCPServer), typed tools, in-memory tests, and client configuration. Do not use it for an MCP client or for a server in another language.
 description_zh: "用官方 MCP Python SDK v2 创建 Python MCP 服务器：uv 项目、类型化工具、内存测试与客户端配置；也用于把 Python 函数、API 或数据库暴露成 MCP 工具。要建 Python 版 MCP 服务器时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Generate a Python MCP server project"
   - "Expose this API as MCP tools"
 examples_zh:
   - "生成一个 Python 版 MCP 服务器项目"
   - "把这个 API 暴露成 MCP 工具"
+examples_ar:
+  - "أنشئ مشروع خادم MCP بلغة Python"
+  - "اعرض واجهة API هذه كأدوات MCP"
 author: GitHub
 version: 1.0.0
 tags:

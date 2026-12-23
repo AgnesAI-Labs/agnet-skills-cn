@@ -1,5 +1,6 @@
 ---
 name: aws-sqs
+name_ar: "Amazon SQS"
 description: >-
   Amazon SQS is AWS's managed message queue for decoupling services. Use when
   creating standard or FIFO queues, adding a dead-letter queue and redriving
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - aws
   - sqs
@@ -22,11 +24,15 @@ examples:
   - Use aws sqs for this task
   - Help me apply aws sqs to my current project
 name_zh: "Amazon SQS 消息队列"
+description_ar: "Amazon SQS قائمة رسائل مُدارة من AWS لفصل الخدمات. يُستخدم عند إنشاء قوائم قياسية أو FIFO، وإضافة قائمة رسائل ميتة وإعادة إرسال الرسائل الفاشلة، وإرسال واستقبال الرسائل دفعيًا بـ AWS CLI أو boto3، وضبط مهلة الرؤية والاستقصاء الطويل، أو كتابة مستهلك قائمة خامل التكرار."
 description_zh: >-
   使用 Amazon SQS 解耦服务，创建标准队列或 FIFO 队列、配置死信队列与重投递、批量收发消息、调整可见性超时与长轮询，并编写幂等消费者。
 examples_zh:
   - "帮我建一个 FIFO 队列，保证同一客户的订单消息按顺序处理"
   - "写一个 SQS 消费者，只有处理成功才删除消息"
+examples_ar:
+  - "استخدم Amazon SQS لهذه المهمة"
+  - "ساعدني في تطبيق Amazon SQS على مشروعي الحالي"
 ---
 
 # AWS SQS

@@ -1,5 +1,6 @@
 ---
 name: meeting-prep
+name_ar: "التحضير للاجتماع"
 description: >-
   Generate a pre-meeting prep brief in Claude Code. Researches participants,
   pulls vault context, builds agenda, surfaces sharp questions. Use when user
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - meeting
   - prep
@@ -18,11 +20,15 @@ examples:
   - Use meeting prep for this task
   - Help me apply meeting prep to my current project
 name_zh: "会前准备简报"
+description_ar: "أنشئ موجز تحضير قبل الاجتماع في Claude Code. يبحث عن المشاركين ويجلب سياق الخزنة ويبني جدول الأعمال ويبرز الأسئلة الحادة. استخدمه عندما يقول المستخدم «حضّر لهذا الاجتماع» أو «لدي مكالمة مع» أو «اجتماع غدًا مع» أو «موجز تحضير لـ [اسم/شركة]»."
 description_zh: >-
   结合 Obsidian 笔记库生成会前准备简报，调研参会者背景、梳理历史会议记录与未完成承诺，并输出议程和关键问题。
 examples_zh:
   - "我明天要和某客户开会，帮我准备一份会议简报"
   - "根据笔记库里之前的沟通记录，整理这次合作的议程和提问"
+examples_ar:
+  - "استخدم التحضير للاجتماع لهذه المهمة"
+  - "ساعدني في تطبيق التحضير للاجتماع على مشروعي الحالي"
 ---
 
 # Meeting Prep

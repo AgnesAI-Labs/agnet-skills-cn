@@ -1,17 +1,23 @@
 ---
 name: tavily
+name_ar: "Tavily"
 name_zh: "Tavily 搜索工具"
+description_ar: "أدوات Tavily للبحث على الويب واستخراج المحتوى والبحث."
 description: Tavily web search, content extraction, and research tools.
 description_zh: "Tavily 的网页搜索、内容抽取与调研工具集：按需求选择搜索、抽取或深度研究工具。需要联网查资料时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Search the web for this topic"
   - "Extract the content from this page"
 examples_zh:
   - "在网上搜一下这个话题"
   - "把网页内容抽取出来"
+examples_ar:
+  - "ابحث على الويب عن هذا الموضوع"
+  - "استخرج المحتوى من هذه الصفحة"
 author: OpenClaw
 version: 1.0.0
 tags:

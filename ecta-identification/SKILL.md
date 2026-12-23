@@ -1,5 +1,6 @@
 ---
 name: "ecta-identification"
+name_ar: "تحديد Econometrica"
 description: >-
   Use when the bottleneck is identification and inference for an Econometrica manuscript — identification conditions and asymptotic distribution theory for an estimator, or axioms and existence/uniqueness for a theory model. Stress-tests the formal foundations before the proofs and simulations are written.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use ecta identification for this task
   - Help me apply ecta identification to my current project
 name_zh: "《Econometrica》识别策略"
+description_ar: "استخدمها عندما يكون عنق الزجاجة هو التحديد والاستدلال لمخطوطة Econometrica — شروط التحديد ونظرية التوزيع المقارب لمقدّر، أو البديهيات والوجود/الوحدانية لنموذج نظري. تختبر الأسس الصورية قبل كتابة البراهين والمحاكيات."
 description_zh: "夯实 Econometrica 稿件的识别与推断形式基础：估计量的识别条件和渐近分布理论，或理论模型的公理与存在唯一性，在写证明和模拟之前先做压力测试。"
 examples_zh:
   - "我的估计量只证了一致性，还没给渐近分布，帮我检查 Econometrica 需要的识别与极限理论条件"
   - "这篇计量理论的模型假设和存在唯一性还没理顺，帮我审查公理基础是否站得住"
+examples_ar:
+  - "استخدم تحديد Econometrica لهذه المهمة"
+  - "ساعدني في تطبيق تحديد Econometrica على مشروعي الحالي"
 ---
 
 # Identification, Asymptotics, and Axiomatic Foundations (ecta-identification)

@@ -1,5 +1,6 @@
 ---
 name: "orgstud-methods"
+name_ar: "مناهج OrgStud"
 description: >-
   Use when choosing and justifying the research design for an Organization Studies (OS) manuscript — qualitative/ethnographic, process, historical, or quantitative — and setting the rigor bar OS reviewers expect. Designs the study; it does not run the analysis (see orgstud-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use orgstud methods for this task
   - Help me apply orgstud methods to my current project
 name_zh: "《Organization Studies》研究设计"
+description_ar: "استخدمه عند اختيار تصميم البحث لمخطوطة Organization Studies (OS) وتبريره — نوعي/إثنوغرافي، أو عمليات، أو تاريخي، أو كمي — وتحديد معيار الصرامة الذي يتوقعه مراجعو OS. يصمم الدراسة؛ ولا يشغّل التحليل (راجع orgstud-data-analysis)."
 description_zh: "论证 Organization Studies 的研究设计：在质性/民族志、过程、历史或定量之间选择，并达到该刊审稿人期待的严谨与透明度标准。该刊以质性、民族志、过程与历史研究为重心，但不预设方法优劣，关键是设计契合理论问题且执行有功力；不负责执行分析。"
 examples_zh:
   - "我是选质性过程设计还是定量设计更合适投 Organization Studies？"
   - "审稿人说我的质性研究缺少抽样逻辑和沉浸说明，帮我按 Organization Studies 的标准补设计论证"
+examples_ar:
+  - "استخدم مناهج OrgStud لهذه المهمة"
+  - "ساعدني في تطبيق مناهج OrgStud على مشروعي الحالي"
 ---
 
 # Methods & Research Design (orgstud-methods)

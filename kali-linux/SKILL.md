@@ -1,5 +1,6 @@
 ---
 name: kali-linux
+name_ar: "Kali Linux للاختبار الأمني"
 description: >-
   Use Kali Linux for authorized penetration testing, security research, and CTF
   work. Use when a user asks about installing Kali, setting up a pentest lab,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - kali-linux
   - penetration-testing
@@ -21,11 +23,15 @@ examples:
   - Use kali linux for this task
   - Help me apply kali linux to my current project
 name_zh: "Kali Linux 渗透测试"
+description_ar: "استخدم Kali Linux لاختبار الاختراق المصرّح به والبحث الأمني ومسابقات CTF. استخدمه عندما يسأل المستخدم عن تثبيت Kali، أو إعداد مختبر لاختبار الاختراق، أو اختيار أدوات من سلسلة أدوات Kali، أو استخدام Kali في WSL/Docker/VM، أو تحديث التوزيعة."
 description_zh: >-
   围绕 Kali Linux 开展授权渗透测试、安全研究与 CTF，涵盖安装、按需安装工具集、在 WSL、Docker 或虚拟机中搭建隔离靶场以及日常使用流程。
 examples_zh:
   - "帮我起一个用完即删的 Kali Docker 容器，装好 Web 渗透常用工具"
   - "准备一套 Kali 实验环境，用于 Web 应用授权渗透评估"
+examples_ar:
+  - "استخدم Kali Linux للاختبار الأمني لهذه المهمة"
+  - "ساعدني في تطبيق Kali Linux للاختبار الأمني على مشروعي الحالي"
 ---
 
 # Kali Linux

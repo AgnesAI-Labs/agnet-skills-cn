@@ -1,5 +1,6 @@
 ---
 name: "jimf-internet-appendix"
+name_ar: "ملحق الإنترنت — JIMF"
 description: >-
   Use when organizing the online/supplementary appendix and the data-and-code deposit for a Journal of International Money and Finance (JIMF) manuscript. Structures supplementary material and the replication package; it does not establish the main result or write the main text.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - internet
@@ -16,10 +18,14 @@ examples:
   - Use jimf internet appendix for this task
   - Help me apply jimf internet appendix to my current project
 name_zh: "《Journal of International Money and Finance》在线附录"
+description_ar: "استخدمها عند تنظيم الملحق الإلكتروني/التكميلي وإيداع البيانات والكود لمخطوطة Journal of International Money and Finance (JIMF). تبني المواد التكميلية وحزمة التكرار؛ ولا تؤسس النتيجة الرئيسية ولا تكتب المتن الرئيسي."
 description_zh: "组织 JIMF 稿件的在线补充附录与数据代码存储：让每个附录条目对应正文论断，撰写数据可用性声明，并为受限的央行或商业数据设计合规访问路径。"
 examples_zh:
   - "我的 JIMF 稿子正文放不下了，帮我规划在线附录结构并写数据可用性声明"
   - "用的是 BIS 和 Bloomberg 受限数据，帮我准备符合 JIMF 要求的代码存储方案"
+examples_ar:
+  - "استخدم ملحق الإنترنت — JIMF لهذه المهمة"
+  - "ساعدني في تطبيق ملحق الإنترنت — JIMF على مشروعي الحالي"
 ---
 
 # Online Appendix & Replication (jimf-internet-appendix)

@@ -1,17 +1,23 @@
 ---
 name: azure-maps-search-dotnet
+name_ar: "Azure Maps Search (.NET)"
 name_zh: "Azure Maps .NET"
+description_ar: "Azure Maps SDK لـ .NET. خدمات قائمة على الموقع بما في ذلك الترميز الجغرافي والتوجيه والعرض وتحديد الموقع والطقس. يُستخدم لبحث العناوين والاتجاهات وبلاطات الخرائط وتحديد موقع IP وبيانات الطقس. التشغيلات: «Azure Maps» و«MapsSearchClient» و«MapsRoutingClient» و«MapsRenderingClient» و«geocoding .NET» و«route directions» و«map tiles» و«geolocation»."
 description: "Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, and weather data. Triggers: \"Azure Maps\", \"MapsSearchClient\", \"MapsRoutingClient\", \"MapsRenderingClient\", \"geocoding .NET\", \"route directions\", \"map tiles\", \"geolocation\"."
 description_zh: "Azure Maps .NET SDK：地理位置服务，覆盖地理编码、路线规划、地图渲染、IP 定位与天气数据。需要地址搜索、导航路线或地图瓦片时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Geocode this address in .NET"
   - "Get driving directions between two points"
 examples_zh:
   - "在 .NET 里把这个地址转成经纬度"
   - "查一下两地之间的驾车路线"
+examples_ar:
+  - "رمز هذا العنوان جغرافيًا في .NET"
+  - "احصل على اتجاهات القيادة بين نقطتين"
 author: Microsoft
 version: 1.0.0
 tags:

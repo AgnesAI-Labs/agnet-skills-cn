@@ -1,5 +1,6 @@
 ---
 name: "jape-contribution-framing"
+name_ar: "تأطير المساهمة لـ JAE"
 description: >-
   Use when framing the headline contribution of a Journal of Applied Econometrics (JAE) manuscript — as an empirical application on real data whose results are replicable, rather than a pure-theory advance. Calibrates claims to what the data and design support and compresses into the 100-word summary.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jape contribution framing for this task
   - Help me apply jape contribution framing to my current project
 name_zh: "《Journal of Applied Econometrics》贡献凝练"
+description_ar: "يُستخدم عند تأطير المساهمة الرئيسية لمخطوطة في Journal of Applied Econometrics (JAE) — كتطبيق تجريبي على بيانات حقيقية نتائجه قابلة للتكرار، لا كتقدم نظري بحت. يعاير الادعاءات بما تدعمه البيانات والتصميم ويضغطها في الملخص المحدد بـ 100 كلمة."
 description_zh: "为《Journal of Applied Econometrics》稿件凝练贡献，将其定位为基于真实数据、结果可复现的实证应用，而非纯理论推进，并把表述压缩进 100 词摘要中。"
 examples_zh:
   - "帮我把这篇应用计量论文的贡献写成可复现真实数据应用，并压缩到 100 词摘要"
   - "我的应用计量论文结论说得太满，帮我按数据和设计能支持的程度校准贡献"
+examples_ar:
+  - "استخدم تأطير المساهمة لـ JAE لهذه المهمة"
+  - "ساعدني في تطبيق تأطير المساهمة لـ JAE على مشروعي الحالي"
 ---
 
 # Contribution Framing for JAE (jape-contribution-framing)

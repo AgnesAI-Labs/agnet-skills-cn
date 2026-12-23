@@ -1,5 +1,6 @@
 ---
 name: "aejpol-topic-selection"
+name_ar: "اختيار الموضوع AEJ: Policy"
 description: >-
   Use when deciding whether a project fits AEJ: Economic Policy rather than J. Public Economics, AEJ: Applied, or AER, and when sharpening the policy question and its welfare stake for an AEJ: Economic Policy manuscript. Frames fit and the policy-question-first contribution; it does not design the identification or run estimation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use aejpol topic selection for this task
   - Help me apply aejpol topic selection to my current project
 name_zh: "《American Economic Journal: Economic Policy》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان المشروع يناسب AEJ: Economic Policy بدل J. Public Economics أو AEJ: Applied أو AER، وعند شحذ السؤال السياساتي ورصيده الرفاهي لمخطوطة AEJ: Economic Policy. يؤطّر الملاءمة والإسهام الذي يبدأ بالسؤال السياساتي؛ ولا يصمّم التعريف أو ينفّذ التقدير."
 description_zh: "核实项目是否适合《American Economic Journal: Economic Policy》（AEJ: Economic Policy），而非 J. Public Economics、AEJ: Applied 或 AER，并凝练政策问题及其福利、成本收益或分配含义，强调具体政策工具与广泛读者兴趣。"
 examples_zh:
   - "这个税收抵免评估该投 AEJ Policy 还是 JPubE？帮我判断契合度"
   - "我的结果很干净，但怎么把它改写成有政策问题和福利含义的选题？"
+examples_ar:
+  - "استخدم اختيار الموضوع AEJ: Policy لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع AEJ: Policy على مشروعي الحالي"
 ---
 
 # Topic Selection & Policy-Question Fit (aejpol-topic-selection)

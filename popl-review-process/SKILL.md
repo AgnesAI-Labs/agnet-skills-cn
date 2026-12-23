@@ -1,5 +1,6 @@
 ---
 name: "popl-review-process"
+name_ar: "عملية مراجعة POPL"
 description: >-
   Use when interpreting where a POPL submission stands — the full double-blind pipeline from the July HotCRP deadline through reviews, the optional author response, October conditional-acceptance decisions, the mandatory revision gate, Distinguished Paper selection, and publication as PACMPL Issue POPL in January.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - review
@@ -16,10 +18,14 @@ examples:
   - Use popl review process for this task
   - Help me apply popl review process to my current project
 name_zh: "POPL 审稿流程"
+description_ar: "استخدمها لفهم موقع تقديم POPL — المسار الكامل مزدوج التعمية من موعد HotCRP في يوليو عبر المراجعات، ورد المؤلف الاختياري، وقرارات القبول المشروط في أكتوبر، وبوابة المراجعة الإلزامية، واختيار الأوراق المتميزة، والنشر ضمن PACMPL Issue POPL في يناير."
 description_zh: "解读 POPL 投稿目前处在哪个环节：7 月 HotCRP 截稿、全双盲评审、可选作者答复、10 月有条件录用决定、强制修改关、Distinguished Paper 评选以及 1 月作为 PACMPL Issue POPL 出版。"
 examples_zh:
   - "POPL 的 conditional accept 之后还要经过哪些环节？"
   - "POPL 投稿从 7 月截稿到 1 月会议整个评审时间线是怎样的？"
+examples_ar:
+  - "استخدم عملية مراجعة POPL لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة POPL على مشروعي الحالي"
 ---
 
 # POPL Review Process

@@ -1,5 +1,6 @@
 ---
 name: skillopt-sleep
+name_ar: "دورة التحسين التلقائي"
 description: >-
   Use when the user wants their Claude agent to self-improve from past usage,
   asks about a nightly/offline 'sleep' or 'dream' cycle, memory/skill
@@ -15,6 +16,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - skillopt
   - sleep
@@ -22,11 +24,15 @@ examples:
   - Use skillopt sleep for this task
   - Help me apply skillopt sleep to my current project
 name_zh: "技能离线自优化"
+description_ar: "يُستخدم عندما يريد المستخدم أن يتحسن وكيل Claude ذاتيًا من الاستخدام السابق، أو يسأل عن دورة «نوم» أو «حلم» ليلية/دون اتصال، أو دمج الذاكرة/المهارات، أو يقول عبارات مثل «اجعل وكيلي أفضل كلما استخدمته أكثر»، «راجع جلساتي السابقة»، «تعلّم تفضيلاتي»، «ادمج ما تعلمته»، «شغّل دورة النوم»، أو يريد جدولة تحسين ذاتي دون اتصال. يقود محرك skillopt_sleep: حصاد الجلسات السابقة ← تعدين المهام المتكررة ← إعادة التشغيل دون اتصال ← دمج CLAUDE.md وSKILL.md المتحققين خلف بوابة عينة محتجزة."
 description_zh: >-
   驱动 SkillOpt-Sleep 休眠周期：采集历史会话、挖掘重复任务、离线重放，并通过留出集验证门槛把有效改进沉淀到 CLAUDE.md 记忆和 SKILL.md 技能中，无需训练模型权重。
 examples_zh:
   - "跑一次 sleep 周期，从最近会话里整理出该记住的偏好和技能改进"
   - "配置每晚自动运行离线自优化，把常用工作习惯写进 CLAUDE.md"
+examples_ar:
+  - "استخدم دورة التحسين التلقائي لهذه المهمة"
+  - "ساعدني في تطبيق دورة التحسين التلقائي على مشروعي الحالي"
 ---
 
 # SkillOpt-Sleep: offline self-evolution for a local Claude agent

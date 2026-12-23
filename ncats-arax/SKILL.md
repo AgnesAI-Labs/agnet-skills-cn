@@ -1,5 +1,6 @@
 ---
 name: ncats-arax
+name_ar: "NCATS ARAX"
 description: >-
   Queries the NCATS Translator ARAX production API for bounded, typed,
   provenance-rich one-hop and endpoint-pinned two-hop biomedical knowledge-graph
@@ -14,6 +15,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ncats
   - arax
@@ -21,11 +23,15 @@ examples:
   - Use ncats arax for this task
   - Help me apply ncats arax to my current project
 name_zh: "ARAX 生物知识图谱"
+description_ar: "يستعلم واجهة ARAX الإنتاجية لـ NCATS Translator عن علاقات رسم معرفة طبية حيوية محدودة ومنوّعة غنية بالمصدر بخطوة واحدة وخطوتين مثبتتي الطرف. استخدمه لبحث RTX-KG2 المقيّد بـ Biolink، واتحاد ARAX بمزوّدين مختارين صراحة، وتوحيد الكيانات المنفصل، واجتياز الرسم الواعي بالمؤهلات، وفحص روابط حواف TRAPI والمنشورات ومصدر مصدر المعرفة. لا تستخدمه للاستدلال أو الترتيب أو البحث عن مسار مفتوح أو الإرشاد السريري أو الاستعلامات الحساسة."
 description_zh: >-
   调用 NCATS Translator 的 ARAX 生产 API，按 Biolink 类型执行受限的一跳或端点固定两跳生物医学知识图谱查询，返回带来源溯源的 TRAPI 结果，不用于推断或临床指导。
 examples_zh:
   - "用 ARAX 查询某个基因和疾病之间的一跳关系，并保留 TRAPI 溯源信息"
   - "帮我用指定的 provider 集合在 ARAX 里做端点固定的两跳知识图谱查询"
+examples_ar:
+  - "استخدم NCATS ARAX لهذه المهمة"
+  - "ساعدني في تطبيق NCATS ARAX على مشروعي الحالي"
 ---
 
 # NCATS ARAX

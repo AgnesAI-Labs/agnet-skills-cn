@@ -1,5 +1,6 @@
 ---
 name: "implementing-iso-27001-information-security-management"
+name_ar: "تنفيذ نظام إدارة أمن المعلومات ISO 27001"
 description: >-
   Guides implementation of an ISO/IEC 27001:2022 Information Security Management System (ISMS) end to end: gap analysis and scoping, risk assessment methodology, Annex A control selection, Statement of Applicability (SoA) creation, and continuous improvement. Use when scoping a new ISMS, preparing for ISO 27001 certification or audit, or selecting and documenting Annex A controls for a compliance program.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - iso
   - 27001
@@ -18,10 +20,14 @@ examples:
   - Use implementing iso 27001 information security management for this task
   - Help me apply implementing iso 27001 information security management to my current project
 name_zh: "ISO 27001 信息安全管理体系"
+description_ar: "يرشد إلى تنفيذ نظام إدارة أمن المعلومات (ISMS) وفق ISO/IEC 27001:2022 من البداية إلى النهاية: تحليل الفراغات وتحديد النطاق، ومنهجية تقييم المخاطر، واختيار ضوابط الملحق A، وإنشاء بيان القابلية للتطبيق (SoA)، والتحسين المستمر. يُستخدم عند تحديد نطاق ISMS جديد، أو التحضير لشهادة أو تدقيق ISO 27001، أو اختيار ضوابط الملحق A وتوثيقها لبرنامج امتثال."
 description_zh: "指导端到端建立 ISO/IEC 27001:2022 信息安全管理体系（ISMS）：范围界定与差距分析、风险评估方法、附录 A 控制项选择、适用性声明（SoA）编制以及持续改进。"
 examples_zh:
   - "我们准备申请 ISO 27001 认证，帮我从差距分析和范围界定开始梳理"
   - "帮我根据风险评估结果挑选附录 A 控制项并起草适用性声明"
+examples_ar:
+  - "استخدم تنفيذ نظام إدارة أمن المعلومات ISO 27001 لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ نظام إدارة أمن المعلومات ISO 27001 على مشروعي الحالي"
 ---
 # Implementing ISO 27001 Information Security Management
 

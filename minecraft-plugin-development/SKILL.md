@@ -1,17 +1,23 @@
 ---
 name: minecraft-plugin-development
+name_ar: "تطوير إضافات Minecraft"
 name_zh: "Minecraft 插件开发"
+description_ar: "استخدم هذه المهارة عند بناء أو تعديل إضافات خادم Minecraft لـ Paper أو Spigot أو Bukkit، بما يشمل إعداد plugin.yml، والأوامر، والمستمعين، والمجدولات، وحالة اللاعب، وأنظمة الفرق أو الساحات، والتقدم الدائم، وبيانات الاقتصاد أو الملف الشخصي، وملفات التهيئة، ونص Adventure، واستخدام API آمن للإصدارات. استخدمه للطلبات مثل «ابنِ إضافة Minecraft» أو «أضف أمر Paper» أو «أصلح مستمع Bukkit» أو «أنشئ plugin.yml» أو «نفّذ آلية لعبة مصغّرة» أو «أضف نظام مزايا أو مهام» أو «صحح سلوك إضافة الخادم»."
 description: "Use this skill when building or modifying Minecraft server plugins for Paper, Spigot, or Bukkit, including plugin.yml setup, commands, listeners, schedulers, player state, team or arena systems, persistent progression, economy or profile data, configuration files, Adventure text, and version-safe API usage. Trigger for requests like \"build a Minecraft plugin\", \"add a Paper command\", \"fix a Bukkit listener\", \"create plugin.yml\", \"implement a minigame mechanic\", \"add a perk or quest system\", or \"debug server plugin behavior\"."
 description_zh: "为 Paper/Spigot/Bukkit 构建或修改 Minecraft 服务器插件：plugin.yml、命令、监听器、调度器、玩家状态、竞技场与队伍系统、经济数据、配置文件与版本安全 API。要写服务器插件时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Build a minigame plugin for Paper"
   - "Fix this Bukkit listener bug"
 examples_zh:
   - "给 Paper 写一个小游戏插件"
   - "修一下这个 Bukkit 监听器的 bug"
+examples_ar:
+  - "ابنِ إضافة لعبة مصغّرة لـ Paper"
+  - "أصلح خطأ مستمع Bukkit هذا"
 author: GitHub
 version: 1.0.0
 tags:

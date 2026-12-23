@@ -1,5 +1,6 @@
 ---
 name: "implementing-microsegmentation-with-guardicore"
+name_ar: "التقسيم الدقيق مع Guardicore"
 description: >-
   'Implements microsegmentation with Akamai Guardicore Segmentation to map application dependencies, visualize east-west traffic flows, and create granular, least-privilege network policies across VMs, containers, bare metal, and cloud. Use when blocking lateral movement in a data center or when PCI DSS/HIPAA compliance requires validated network segmentation. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - microsegmentation
   - guardicore
@@ -15,10 +17,14 @@ examples:
   - Use implementing microsegmentation with guardicore for this task
   - Help me apply implementing microsegmentation with guardicore to my current project
 name_zh: "Guardicore 微隔离"
+description_ar: "ينفذ التقسيم الدقيق للشبكة باستخدام Akamai Guardicore Segmentation لرسم تبعيات التطبيقات، وتصور تدفقات حركة المرور الشرقية-الغربية، وإنشاء سياسات شبكة دقيقة بأقل صلاحية عبر الأجهزة الافتراضية والحاويات والخوادم الفعلية والسحابة. يُستخدم عند حظر الحركة الجانبية في مركز البيانات أو عندما يتطلب الامتثال لـ PCI DSS/HIPAA تقسيم شبكة متحققًا منه."
 description_zh: "使用 Akamai Guardicore Segmentation 梳理应用依赖、可视化东西向流量，并为虚拟机、容器、裸机和云上资产创建细粒度的最小权限网络策略，阻止横向移动并满足 PCI DSS、HIPAA 分段要求。"
 examples_zh:
   - "用 Guardicore 先画出生产环境的东西向流量图，再按应用依赖建微隔离策略"
   - "为了过 PCI DSS 的网络分段要求，帮我在 Guardicore 里隔离支付卡数据区"
+examples_ar:
+  - "استخدم التقسيم الدقيق مع Guardicore لهذه المهمة"
+  - "ساعدني في تطبيق التقسيم الدقيق مع Guardicore على مشروعي الحالي"
 ---
 
 # Implementing Microsegmentation with Guardicore

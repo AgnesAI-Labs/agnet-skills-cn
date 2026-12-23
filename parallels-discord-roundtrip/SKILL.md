@@ -1,17 +1,23 @@
 ---
 name: parallels-discord-roundtrip
+name_ar: "جولة Discord في Parallels"
 name_zh: "Parallels Discord 往返"
+description_ar: "شغّل فحص Parallels على macOS مع إرسال Discord والتحقق من المضيف ورد المضيف وإثبات القراءة من الضيف."
 description: Run macOS Parallels smoke with Discord send, host verification, host reply, and guest readback proof.
 description_zh: "macOS Parallels 冒烟中的 Discord 双向投递端到端证明：虚机发送、宿主验证、宿主回复、虚机读回。需要证明 Parallels 内 Discord 收发闭环时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Prove Discord roundtrip inside Parallels"
   - "Verify the guest can read host replies"
 examples_zh:
   - "验证 Parallels 里 Discord 收发闭环"
   - "确认虚机能读到宿主的回复"
+examples_ar:
+  - "أثبت جولة Discord داخل Parallels"
+  - "تحقّق من قدرة الضيف على قراءة ردود المضيف"
 author: OpenClaw
 version: 1.0.0
 tags:

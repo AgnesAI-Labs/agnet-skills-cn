@@ -1,5 +1,7 @@
 ---
 name: linear
+description_ar: "أدر المهام والمشاريع وسير عمل الفريق في Linear. استخدم هذه المهارة عندما يريد المستخدم قراءة التذاكر في Linear أو إنشاؤها أو تحديثها."
+name_ar: "إدارة المهام في Linear"
 description: >-
   Manage issues, projects & team workflows in Linear. Use when the user wants to
   read, create or updates tickets in Linear.
@@ -7,10 +9,15 @@ description_zh: Linear 的问题与项目管理
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 在 Linear 里建一个 issue
   - 看看这个项目还有哪些没完成的任务
   - 把这些待办同步到 Linear
+examples_ar:
+  - "أنشئ مهمة في Linear"
+  - "أظهر ما لا يزال مفتوحًا في هذا المشروع"
+  - "زامن قائمة المهام هذه مع Linear"
 examples:
   - Create an issue in Linear
   - Show what's still open in this project

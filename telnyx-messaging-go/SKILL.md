@@ -1,5 +1,6 @@
 ---
 name: "telnyx-messaging-go"
+name_ar: "المراسلة — Go SDK"
 description: >-
   Send and receive SMS/MMS, handle opt-outs and delivery webhooks. Use for notifications, 2FA, or messaging apps.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -16,10 +18,14 @@ examples:
   - Use telnyx messaging go for this task
   - Help me apply telnyx messaging go to my current project
 name_zh: "Telnyx 消息收发（Go）"
+description_ar: "أرسل واستقبل SMS/MMS، وتعامل مع إلغاء الاشتراك وwebhooks التسليم. استخدمه للإشعارات أو 2FA أو تطبيقات المراسلة."
 description_zh: "在 Go 项目中用 Telnyx Go SDK 发送和接收 SMS/MMS，并处理退订请求和投递状态 webhook。"
 examples_zh:
   - "用 Go SDK 调 Telnyx 发送 2FA 验证码短信"
   - "用 Go 处理短信投递 webhook 和用户退订"
+examples_ar:
+  - "استخدم المراسلة — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق المراسلة — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

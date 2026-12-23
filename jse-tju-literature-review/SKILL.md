@@ -1,5 +1,6 @@
 ---
 name: "jse-tju-literature-review"
+name_ar: "مراجعة الأدبيات في JSE-TJU"
 description: >-
   Use when building or revising the literature review for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), especially when the manuscript must connect domestic systems-engineering research, international theory and methods, recent articles in the journal, and a precise method-versus-application increment instead of presenting an author list.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -17,10 +19,14 @@ examples:
   - Use jse tju literature review for this task
   - Help me apply jse tju literature review to my current project
 name_zh: "《系统工程学报》文献综述"
+description_ar: "استخدم هذه المهارة عند بناء أو مراجعة مراجعة الأدبيات لمجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، لا سيما عندما يجب أن تربط المخطوطة أبحاث هندسة النظم المحلية والنظرية والأساليب الدولية والمقالات الحديثة في المجلة بزيادة دقيقة في الطريقة مقابل التطبيق، بدلاً من عرض قائمة مؤلفين."
 description_zh: "构建或修改《系统工程学报》的文献综述，把国内系统工程研究、国际理论方法前沿、本刊近年论文和本文的方法相对应用增量串成论证链，而不是按作者或年份排队。"
 examples_zh:
   - "我的综述按作者排队、没引本刊近年的文章，帮我重写成四条线的综述矩阵"
   - "帮我把国内外文献和本刊对话线串起来，讲清方法增量和应用增量"
+examples_ar:
+  - "استخدم مراجعة الأدبيات في JSE-TJU لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة الأدبيات في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》文献综述（jse-tju-literature-review）

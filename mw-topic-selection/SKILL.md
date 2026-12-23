@@ -1,5 +1,6 @@
 ---
 name: "mw-topic-selection"
+name_ar: "اختيار موضوع Management-World"
 description: >-
   Use when a Management-World manuscript is at the topic-selection stage and the China-context fit, marginal-contribution sentence, or venue match are unsettled. Produces the contribution-sentence template and the China-context fit checklist.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mw
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use mw topic selection for this task
   - Help me apply mw topic selection to my current project
 name_zh: "《管理世界》选题定位"
+description_ar: "استخدمه عندما تكون مخطوطة Management-World في مرحلة اختيار الموضوع ولم تستقر بعد ملاءمة السياق الصيني، أو جملة المساهمة الحدّية، أو ملاءمة المنصة. ينتج قالب جملة المساهمة وقائمة تحقق ملاءمة السياق الصيني."
 description_zh: "选题阶段评估稿件能否冲《管理世界》：检查中国情境嵌入、可枚举的边际贡献和政策落点三个硬约束，给出边际贡献四句式模板与中西期刊匹配判断，适合选题未定或犹豫投哪本刊时用。"
 examples_zh:
   - "我这个选题能冲《管理世界》吗？帮我做中国情境契合度自检"
   - "边际贡献写不出来，按《管理世界》的四句式模板帮我重写四条贡献"
+examples_ar:
+  - "استخدم اختيار موضوع Management-World لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع Management-World على مشروعي الحالي"
 ---
 
 # 管理世界选题（mw-topic-selection）

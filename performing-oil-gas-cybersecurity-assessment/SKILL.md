@@ -1,5 +1,6 @@
 ---
 name: "performing-oil-gas-cybersecurity-assessment"
+name_ar: "تقييم الأمن السيبراني للنفط والغاز"
 description: >-
   Conduct cybersecurity assessments of upstream, midstream, and downstream oil and gas operations, covering pipeline SCADA, refinery DCS, safety instrumented systems, and remote wellhead RTUs, and evaluate compliance with API 1164, TSA Pipeline Security Directives, and IEC 62443. Use when assessing a refinery, pipeline, or production facility or preparing for TSA/API compliance audits; not for IT-only or purely physical-security assessments.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - oil
   - gas
@@ -17,10 +19,14 @@ examples:
   - Use performing oil gas cybersecurity assessment for this task
   - Help me apply performing oil gas cybersecurity assessment to my current project
 name_zh: "石油天然气行业网络安全评估"
+description_ar: "أجرِ تقييمات أمن سيبراني لعمليات النفط والغاز في المنبع والوسط والمصب، بما يغطي SCADA للأنابيب وDCS للمصافي وأنظمة الأمان الآلية وRTUs رؤوس الآبار البعيدة، وقيّم الامتثال لـ API 1164 وTSA Pipeline Security Directives وIEC 62443. استخدمه عند تقييم مصفاة أو خط أنابيب أو منشأة إنتاج أو التحضير لتدقيقات امتثال TSA/API؛ لا لتقييمات IT فقط أو الأمن المادي الصرف."
 description_zh: "面向油气上游、中游、下游业务的网络安全评估，覆盖管道 SCADA、炼厂 DCS、安全仪表系统和远程井口 RTU，对照 API 1164、TSA 管道安全指令与 IEC 62443 检查合规性。"
 examples_zh:
   - "帮我们对这个炼厂和管道 SCADA 做一次网络安全评估，对照 API 1164 和 TSA 指令"
   - "评估远程井口 RTU 和卫星通信的安全风险，准备监管审计"
+examples_ar:
+  - "استخدم تقييم الأمن السيبراني للنفط والغاز لهذه المهمة"
+  - "ساعدني في تطبيق تقييم الأمن السيبراني للنفط والغاز على مشروعي الحالي"
 ---
 
 # Performing Oil & Gas Cybersecurity Assessment

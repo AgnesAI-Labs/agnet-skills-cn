@@ -1,17 +1,23 @@
 ---
 name: ck
+name_ar: "ck (ذاكرة Claude Code)"
 name_zh: "上下文管家"
+description_ar: "ذاكرة دائمة على مستوى المشروع لـ Claude Code. تحمّل سياق المشروع تلقائيًا عند بدء الجلسة، وتتتبع الجلسات عبر نشاط git، وتكتب في الذاكرة الأصلية. تنفذ الأوامر سكربتات Node.js حتمية — فالسلوك متسق بين إصدارات النماذج."
 description: Claude Codeの永続的なプロジェクト単位のメモリ。セッション開始時にプロジェクトコンテキストを自動読み込み、gitアクティビティでセッションを追跡し、ネイティブメモリに書き込みます。コマンドは決定的なNode.jsスクリプトを実行します — 動作はモデルバージョン間で一貫しています。
 description_zh: "Claude Code 的持久项目级记忆：会话开始时自动加载项目上下文、用 git 活动追踪会话并写入原生记忆，命令执行确定性的 Node.js 脚本。需要跨会话记住项目状态时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Load my project context"
   - "Save this session's decisions to memory"
 examples_zh:
   - "加载一下我的项目上下文"
   - "把这次会话的决策记到记忆里"
+examples_ar:
+  - "حمّل سياق مشروعي"
+  - "احفظ قرارات هذه الجلسة في الذاكرة"
 author: sreedhargs89
 version: 2.0.0
 tags:

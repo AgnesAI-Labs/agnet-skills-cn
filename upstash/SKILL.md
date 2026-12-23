@@ -1,5 +1,6 @@
 ---
 name: upstash
+name_ar: "منصة Upstash"
 description: >-
   Upstash is a serverless data platform with HTTP-based Redis, rate limiting,
   QStash message delivery and Workflow for durable functions. Use when adding
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - redis
   - qstash
@@ -22,11 +24,15 @@ examples:
   - Use upstash for this task
   - Help me apply upstash to my current project
 name_zh: "Upstash 无服务器数据平台"
+description_ar: "Upstash منصة بيانات بلا خادم مع Redis قائم على HTTP وتحديد المعدل وتسليم رسائل QStash وWorkflow للدوال الدائمة. يُستخدم عند إضافة التخزين المؤقت أو الجلسات أو تحديد المعدل أو المهام المؤجلة أو جداول cron أو تدفقات الخلفية متعددة الخطوات إلى تطبيقات Vercel أو Next.js أو Cloudflare Workers أو AWS Lambda التي لا تستطيع إبقاء اتصالات دائمة."
 description_zh: >-
   Upstash 提供基于 HTTP 的无服务器数据服务，包括 Redis 缓存与会话、限流、QStash 消息投递和 Workflow 持久化函数，适合 Vercel、Cloudflare Workers、AWS Lambda 等无常驻连接的场景。
 examples_zh:
   - "用 Upstash Redis 和 Ratelimit 给这个 Next.js API 路由加上限流"
   - "用 QStash 实现用户注册 24 小时后自动发送提醒邮件"
+examples_ar:
+  - "استخدم منصة Upstash لهذه المهمة"
+  - "ساعدني في تطبيق منصة Upstash على مشروعي الحالي"
 ---
 
 # Upstash: Serverless Redis, QStash and Workflow

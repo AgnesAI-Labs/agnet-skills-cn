@@ -1,5 +1,6 @@
 ---
 name: "etp-theory-development"
+name_ar: "تطوير النظرية في ETP"
 description: >-
   Use when building the theoretical argument for an Entrepreneurship Theory and Practice (ETP) manuscript — constructing an explicitly entrepreneurial mechanism (opportunity, effectuation, bricolage, identity, socioemotional wealth) and choosing the theorizing mode.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use etp theory development for this task
   - Help me apply etp theory development to my current project
 name_zh: "《Entrepreneurship Theory and Practice》理论构建"
+description_ar: "استخدمه عند بناء الحجة النظرية لمخطوطة Entrepreneurship Theory and Practice (ETP) — بناء ميكانيزم ريادي صريح (الفرصة، والفعّالية، والعبقرية الارتجالية bricolage، والهوية، والثروة الاجتماعية-العاطفية) واختيار نمط التأصيل النظري."
 description_zh: "构建 ETP 稿件的显式创业机制与理论论证，从机会、效果逻辑、拼凑、创业身份、社会情感财富等创业理论引擎中选用，并确定演绎假设、归纳模型或概念框架的推理方式。"
 examples_zh:
   - "审稿人说我的理论适用于任何组织，怎么改成真正的创业机制？"
   - "这篇 ETP 稿件该用效果逻辑还是创业机会理论来搭建论证？"
+examples_ar:
+  - "استخدم تطوير النظرية في ETP لهذه المهمة"
+  - "ساعدني في تطبيق تطوير النظرية في ETP على مشروعي الحالي"
 ---
 
 # Theory Development (etp-theory-development)

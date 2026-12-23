@@ -1,5 +1,6 @@
 ---
 name: product-discovery
+name_ar: "اكتشاف المنتج"
 description: >-
   Validate product ideas: map assumptions, plan discovery sprints, test
   problem-solution fit. Use whenever the user asks if an idea is worth building.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - product
   - discovery
@@ -16,11 +18,15 @@ examples:
   - Use product discovery for this task
   - Help me apply product discovery to my current project
 name_zh: "产品需求探索"
+description_ar: "تحقق من أفكار المنتج: ارسم الافتراضات، وخطط دورات الاكتشاف، واختبر ملاءمة المشكلة-الحل. يُستخدم متى سأل المستخدم إن كانت الفكرة تستحق البناء."
 description_zh: >-
   用结构化方法验证产品想法，包括机会解决方案树、假设映射、问题验证访谈、方案原型测试和探索冲刺规划，判断一个想法是否值得投入开发。
 examples_zh:
   - "我有个新产品想法，帮我梳理假设映射并规划一次探索冲刺"
   - "帮我把用户访谈整理进机会解决方案树，判断哪些机会值得验证"
+examples_ar:
+  - "استخدم اكتشاف المنتج لهذه المهمة"
+  - "ساعدني في تطبيق اكتشاف المنتج على مشروعي الحالي"
 ---
 
 # Product Discovery

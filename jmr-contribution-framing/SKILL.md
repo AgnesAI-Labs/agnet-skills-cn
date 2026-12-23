@@ -1,5 +1,6 @@
 ---
 name: "jmr-contribution-framing"
+name_ar: "صياغة المساهمة — JMR"
 description: >-
   Use when turning results into an explicit contribution statement for a Journal of Marketing Research (JMR) manuscript — clearing JMR's dual bar by stating both the substantive/theoretical insight and, where relevant, the methodological advance. Frames why marketing researchers should care because the design is credible.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jmr contribution framing for this task
   - Help me apply jmr contribution framing to my current project
 name_zh: "《Journal of Marketing Research》贡献凝练"
+description_ar: "استخدمها عند تحويل النتائج إلى بيان مساهمة صريح لمخطوطة Journal of Marketing Research (JMR) — باجتياز عتبة JMR المزدوجة بذكر الرؤية الجوهرية/النظرية، وحيث ينطبق، التقدم المنهجي. تؤطّر لماذا يجب أن يهتم باحثو التسويق لأن التصميم موثوق."
 description_zh: "为《Journal of Marketing Research》（JMR）稿件写出同时满足双重标准的贡献陈述：既讲清实质/理论洞见，又讲清方法上的推进，说明营销研究者为什么应当关心，以及研究设计的可信度在哪里。"
 examples_zh:
   - "JMR 审稿人说我的贡献像应用研究，帮我重写贡献段同时讲清理论洞见和方法推进"
   - "帮我提炼这篇实验论文对营销研究的实质贡献，别只说我们验证了效应"
+examples_ar:
+  - "استخدم صياغة المساهمة — JMR لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة — JMR على مشروعي الحالي"
 ---
 
 # Contribution Framing (jmr-contribution-framing)

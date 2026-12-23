@@ -1,5 +1,6 @@
 ---
 name: "jcp-contribution-framing"
+name_ar: "صياغة المساهمة — JCP"
 description: >-
   Use when sharpening the one-sentence contribution of a Journal of Consumer Psychology (JCP) manuscript so the novelty reads as a psychological PROCESS, not an effect. Frames the contribution; it does not build the theory (jcp-theory-development) or run analyses (jcp-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jcp contribution framing for this task
   - Help me apply jcp contribution framing to my current project
 name_zh: "《Journal of Consumer Psychology》贡献凝练"
+description_ar: "استخدمها عند صقل مساهمة الجملة الواحدة لمخطوطة Journal of Consumer Psychology (JCP) بحيث تُقرأ الجِدّة كعملية نفسية (PROCESS) لا كتأثير. تؤطّر المساهمة؛ ولا تبني النظرية (jcp-theory-development) ولا تجري التحليلات (jcp-data-analysis)."
 description_zh: "打磨 Journal of Consumer Psychology 稿件的一句话贡献，让新意读起来是关于消费者心理过程的发现而不是又一个效应；只凝练贡献，不搭建理论或代跑分析。"
 examples_zh:
   - "审稿人说我的发现有趣但增量有限，帮我按 Journal of Consumer Psychology 的要求把贡献重写成过程导向"
   - "这篇 JCP 稿件的贡献句只说了 X 影响 Y，帮我改成点明心理机制的说法"
+examples_ar:
+  - "استخدم صياغة المساهمة — JCP لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة — JCP على مشروعي الحالي"
 ---
 
 # Contribution Framing (jcp-contribution-framing)

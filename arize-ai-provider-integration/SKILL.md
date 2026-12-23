@@ -1,17 +1,23 @@
 ---
 name: arize-ai-provider-integration
+name_ar: "تكامل مزوّدي AI في Arize"
 name_zh: "Arize AI 供应商集成"
+description_ar: "ينشئ ويقرأ ويحدّث ويحذف تكاملات Arize AI التي تخزن بيانات اعتماد مزوّد LLM التي تستخدمها المقيّمات وميزات Arize الأخرى. يدعم أي مزوّد LLM (مثل OpenAI وAnthropic وAzure OpenAI وAWS Bedrock وVertex AI وGemini وNVIDIA NIM). يُستخدم عندما يذكر المستخدم تكامل AI أو بيانات اعتماد مزوّد LLM أو إنشاء تكامل أو سرد التكاملات أو تحديث بيانات الاعتماد أو حذف التكامل أو ربط مزوّد LLM بـ Arize."
 description: Creates, reads, updates, and deletes Arize AI integrations that store LLM provider credentials used by evaluators and other Arize features. Supports any LLM provider (e.g. OpenAI, Anthropic, Azure OpenAI, AWS Bedrock, Vertex AI, Gemini, NVIDIA NIM). Use when the user mentions AI integration, LLM provider credentials, create integration, list integrations, update credentials, delete integration, or connecting an LLM provider to Arize.
 description_zh: "在 Arize 上创建、读取、更新和删除存储 LLM 供应商凭据的集成，支持 OpenAI、Anthropic、Azure OpenAI、Bedrock、Vertex AI、Gemini 等。管理 Arize 的 AI 集成与凭据时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add our OpenAI credentials to Arize"
   - "List the AI integrations in this space"
 examples_zh:
   - "把我们的 OpenAI 凭据加到 Arize"
   - "列出这个空间里的 AI 集成"
+examples_ar:
+  - "أضف بيانات اعتماد OpenAI الخاصة بنا إلى Arize"
+  - "اعرض تكاملات AI في هذه المساحة"
 author: arize
 version: 1.0
 tags:

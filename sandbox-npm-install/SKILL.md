@@ -1,17 +1,23 @@
 ---
 name: sandbox-npm-install
+name_ar: "تثبيت npm داخل صندوق رمل"
 name_zh: "沙箱 npm 安装"
+description_ar: "يثبّت حزم npm في بيئة صندوق رمل Docker. استخدم هذه المهارة كلما احتجت إلى تثبيت أو إعادة تثبيت أو تحديث node_modules داخل حاوية تُركّب مساحة العمل عبر virtiofs. تنهار الملفات الثنائية الأصلية (esbuild، lightningcss، rollup) على virtiofs، لذا يجب تثبيت الحزم على نظام ملفات ext4 المحلي ثم ربطها برمزيات."
 description: Install npm packages in a Docker sandbox environment. Use this skill whenever you need to install, reinstall, or update node_modules inside a container where the workspace is mounted via virtiofs. Native binaries (esbuild, lightningcss, rollup) crash on virtiofs, so packages must be installed on the local ext4 filesystem and symlinked back.
 description_zh: "在 Docker 沙箱环境中安装 npm 包：工作区经 virtiofs 挂载时原生二进制（esbuild、lightningcss、rollup）会崩溃，包必须装在本地 ext4 文件系统再 symlink 回来。沙箱里首次安装或重装依赖时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Install node_modules in the sandbox"
   - "Reinstall after the lockfile changed"
 examples_zh:
   - "在沙箱里装一下 node_modules"
   - "锁文件变了，重装一遍依赖"
+examples_ar:
+  - "ثبّت node_modules في صندوق الرمل"
+  - "أعد التثبيت بعد تغيّر ملف القفل"
 author: GitHub
 version: 1.0.0
 tags:

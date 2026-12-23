@@ -1,5 +1,6 @@
 ---
 name: "jpube-rebuttal"
+name_ar: "الرد على المحكّمين في JPubE"
 description: >-
   Use when a Journal of Public Economics (JPubE) decision letter arrives (revision or reject) and a response strategy, response letter, or appeal decision is needed. Structures the revision and response for single-anonymized specialist review; it does not redo the analysis (route to the relevant jpube-* skill).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jpube rebuttal for this task
   - Help me apply jpube rebuttal to my current project
 name_zh: "《Journal of Public Economics》审稿回复"
+description_ar: "استخدم هذه المهارة عند وصول خطاب القرار من مجلة الاقتصاد العام (JPubE) (مراجعة أو رفض) والحاجة إلى استراتيجية رد أو خطاب استجابة أو قرار استئناف. تهيكل المراجعة والاستجابة للمراجعة المتخصصة أحادية التعمية؛ ولا تعيد التحليل (وجّه إلى مهارة jpube-* ذات الصلة)."
 description_zh: "收到 JPubE 修改或拒稿决定后制定应对策略：在单盲专家评审下梳理主编信中的约束性意见，把相互冲突的审稿要求排优先级并撰写回复信，也可评估是否使用唯一一次申诉。不重做分析。"
 examples_zh:
   - "JPubE 给了 major revision，两位审稿人要求冲突，帮我排优先级并写回复信"
   - "编辑信里哪些意见是必须照办的？帮我拆解并起草逐条答复"
+examples_ar:
+  - "استخدم الرد على المحكّمين في JPubE لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في JPubE على مشروعي الحالي"
 ---
 
 # Rebuttal & Revision (jpube-rebuttal)

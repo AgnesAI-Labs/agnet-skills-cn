@@ -1,5 +1,6 @@
 ---
 name: weekly-business-report
+name_ar: "تقرير الأعمال الأسبوعي"
 description: >-
   Auto-generates weekly KPI reports from multiple data sources including
   Supabase analytics, CRM data, financial spreadsheets, and email metrics.
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - weekly
   - business
@@ -19,11 +21,15 @@ examples:
   - Use weekly business report for this task
   - Help me apply weekly business report to my current project
 name_zh: "业务周报自动生成"
+description_ar: "يولّد تقارير مؤشرات الأداء الأسبوعية تلقائيًا من مصادر بيانات متعددة تشمل تحليلات Supabase وبيانات CRM والجداول المالية ومقاييس البريد الإلكتروني. ينتج تقارير جاهزة للإدارة مع لوحات معلومات واتجاهات وأبرز النقاط والمخاوف وبنود الإجراء."
 description_zh: >-
   自动从 Supabase 分析数据、CRM、财务表格和邮件指标等多个数据源汇总生成周度 KPI 报告，包含仪表盘、趋势、亮点、风险与行动项。
 examples_zh:
   - "根据 Supabase 和 CRM 数据生成本周业务 KPI 周报"
   - "配置一份每周一自动生成并包含趋势对比的高管周报"
+examples_ar:
+  - "استخدم تقرير الأعمال الأسبوعي لهذه المهمة"
+  - "ساعدني في تطبيق تقرير الأعمال الأسبوعي على مشروعي الحالي"
 ---
 
 # Weekly Business Report Generator

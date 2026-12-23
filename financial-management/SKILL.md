@@ -1,5 +1,6 @@
 ---
 name: "financial-management"
+name_ar: "الإدارة المالية (Financial Management)"
 description: >-
   Use when targeting Financial Management (FM) or deciding whether an applied corporate-finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - financial
   - management
@@ -15,10 +17,14 @@ examples:
   - Use financial management for this task
   - Help me apply financial management to my current project
 name_zh: "《Financial Management》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة Financial Management (FM) أو عند تقرير مدى ملاءمة مخطوطة في تمويل الشركات التطبيقي لهذه المجلة. يوثّق ملاءمة المجلة وصياغة الإطار ومعيار المنهج والأدلة والأسلوب التحريري والتحقق الرسمي من التقديم وقواعد الرفض المكتبي."
 description_zh: "瞄准 FMA 旗舰季刊 Financial Management 时，判断应用公司金融稿件是否契合：解读该刊重视实践相关性的定位、方法和证据要求、行文体例与官方投稿核查要点，并列出高频拒稿原因。"
 examples_zh:
   - "我这篇公司治理与股利政策的实证论文适合投 Financial Management 吗？"
   - "对照 Financial Management 的偏好检查论文的贡献和实践意义"
+examples_ar:
+  - "استخدم الإدارة المالية (Financial Management) لهذه المهمة"
+  - "ساعدني في تطبيق الإدارة المالية (Financial Management) على مشروعي الحالي"
 ---
 
 # Financial Management (financial-management)

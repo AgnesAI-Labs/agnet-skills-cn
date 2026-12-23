@@ -1,5 +1,6 @@
 ---
 name: yup
+name_ar: "التحقق من البيانات بـ Yup"
 description: >-
   Validate data with Yup schemas. Use when adding form validation, defining API
   request schemas, validating configuration, or building type-safe validation
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - yup
   - validation
@@ -20,11 +22,15 @@ examples:
   - Use yup for this task
   - Help me apply yup to my current project
 name_zh: "Yup 数据校验"
+description_ar: "التحقق من البيانات بمخططات Yup. يُستخدم عند إضافة التحقق من النماذج، أو تعريف مخططات طلبات API، أو التحقق من الإعدادات، أو بناء خطوط أنابيب تحقق آمنة الأنواع في JavaScript/TypeScript."
 description_zh: >-
   Yup 是 JavaScript/TypeScript 的声明式模式校验库，可定义表单、API 请求和配置校验规则并生成详细错误信息，支持自定义校验、条件校验与类型推断，兼容 Formik 和 react-hook-form。
 examples_zh:
   - "用 Yup 给 Express 注册接口的请求体写校验，并返回 422 错误详情"
   - "只在用户选择电话联系方式时，才要求填写手机号"
+examples_ar:
+  - "استخدم التحقق من البيانات بـ Yup لهذه المهمة"
+  - "ساعدني في تطبيق التحقق من البيانات بـ Yup على مشروعي الحالي"
 ---
 
 # Yup

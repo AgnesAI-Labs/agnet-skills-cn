@@ -1,5 +1,6 @@
 ---
 name: browser-use
+name_ar: "Browser Use"
 description: >-
   Browser Use is an open-source Python library that lets an LLM agent drive a
   real browser to navigate sites, fill forms, click and extract data from a
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - browser
   - automation
@@ -23,11 +25,15 @@ examples:
   - Use browser use for this task
   - Help me apply browser use to my current project
 name_zh: "Browser Use 浏览器自动化"
+description_ar: "Browser Use مكتبة Python مفتوحة المصدر تسمح لوكيل LLM بقيادة متصفح حقيقي للتنقل بين المواقع وتعبئة النماذج والنقر واستخراج البيانات من مهمة بالإنجليزية العادية. تُستخدم عندما يريد المستخدم أن يؤتمت وكيل AI موقع ويب، أو يكشط صفحات تحتاج إلى نقر أو تسجيل دخول، أو يعيد بيانات منظمة من الويب، أو يضيف أدوات متصفح لوكيل برمجة، أو يشغّل وكلاء متصفح محليًا أو في السحابة."
 description_zh: >-
   Browser Use 是开源 Python 库，让大语言模型智能体根据自然语言任务操作真实浏览器，完成导航、填表、点击和结构化数据提取，可用于需要登录或点击的网页抓取、为编码智能体增加浏览器工具等场景。
 examples_zh:
   - "用 Browser Use 写个脚本抓取 Hacker News 首页前 5 条帖子并输出 JSON"
   - "帮我用 Browser Use 登录后台查一下订单状态，在 CI 里无头运行"
+examples_ar:
+  - "استخدم Browser Use لهذه المهمة"
+  - "ساعدني في تطبيق Browser Use على مشروعي الحالي"
 ---
 
 # Browser Use — AI Browser Automation Agent

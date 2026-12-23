@@ -1,5 +1,6 @@
 ---
 name: "sci-citation"
+name_ar: "اقتباسات Science"
 description: >-
   Use when converting a reference list to Science (AAAS) numbered style — italic numbers cited in order of appearance, a single continuous list that the Supplementary Materials share, full author lists rather than "et al." in the bibliography, and abbreviated journal titles. Late-stage style pass for the flagship AAAS weekly.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - citation
@@ -15,10 +17,14 @@ examples:
   - Use sci citation for this task
   - Help me apply sci citation to my current project
 name_zh: "《Science》参考文献格式"
+description_ar: "يُستخدم عند تحويل قائمة المراجع إلى نمط Science (AAAS) المرقّم: أرقام مائلة يُستشهد بها بترتيب الظهور، وقائمة واحدة متصلة تشاركها Supplementary Materials، وقوائم مؤلفين كاملة بدل «et al.» في الببليوغرافيا، وعناوين دوريات مختصرة. مراجعة أسلوبية في المرحلة المتأخرة للأسبوعية الرائدة من AAAS."
 description_zh: "把文献表转换为 Science（AAAS）的数字引用体例：正文按出现顺序用斜体括号数字标注，全文与补充材料共用一份连续编号列表，参考文献列全作者不省略为 et al.，并缩写刊名。"
 examples_zh:
   - "帮我把参考文献从 APA 改成 Science 的数字引用格式"
   - "我的文献表用了 et al.，帮我按 Science 要求补全作者并缩写刊名"
+examples_ar:
+  - "استخدم اقتباسات Science لهذه المهمة"
+  - "ساعدني في تطبيق اقتباسات Science على مشروعي الحالي"
 ---
 
 # Reference Style (sci-citation)

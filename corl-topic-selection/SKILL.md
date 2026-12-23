@@ -1,5 +1,6 @@
 ---
 name: "corl-topic-selection"
+name_ar: "اختيار موضوع CoRL"
 description: >-
   Use when deciding whether a project belongs at CoRL, the Conference on Robot Learning, or should be routed to ICRA, IROS, RSS, NeurIPS, ICLR, ICML, or a journal — based on whether the learned component is the contribution, what embodied evidence exists, and which reviewer community should judge the claim.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use corl topic selection for this task
   - Help me apply corl topic selection to my current project
 name_zh: "CoRL 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع ينتمي إلى CoRL، مؤتمر تعلم الروبوتات، أم يجب توجيهه إلى ICRA أو IROS أو RSS أو NeurIPS أو ICLR أو ICML أو مجلة — بناءً على ما إذا كان المكوّن المُتعلَّم هو المساهمة، وما الأدلة المتجسدة الموجودة، وأي مجتمع مراجعين يجب أن يحكم على الادعاء."
 description_zh: "判断项目该投 CoRL 还是 ICRA、IROS、RSS、NeurIPS、ICLR、ICML 或期刊：看学习成分是否为核心贡献、有多少具身证据、哪类审稿社区适合评判。"
 examples_zh:
   - "我的学习型机器人论文该投 CoRL 还是 RSS 或 ICRA？"
   - "帮我用学习是否为核心贡献和具身证据两条标准判断投 CoRL 是否合适"
+examples_ar:
+  - "استخدم اختيار موضوع CoRL لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع CoRL على مشروعي الحالي"
 ---
 
 # CoRL Topic Selection

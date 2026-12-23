@@ -1,17 +1,23 @@
 ---
 name: openclaw-update
+name_ar: "تحديث OpenClaw"
 name_zh: "OpenClaw 升级"
+description_ar: "حدّث بوابة OpenClaw قائمة، بما في ذلك تثبيتات Linux systemd: حدّد التثبيت الذي يخدم الطلبات واتبع مالك التحديث الخاص به. استخدم سير العمل الخاص بالنشر عند وجوده."
 description: "Update an existing OpenClaw Gateway, including Linux systemd installations: identify the serving installation and follow its update owner. Use the deployment-specific workflow when present."
 description_zh: "更新既有的 OpenClaw Gateway（含 Linux systemd 安装）：识别正在服务的安装、跟随其更新归属者，存在部署专属工作流时使用之；发布验证与新装机不在本流程内。要升级 Gateway 时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Update our OpenClaw gateway to latest"
   - "Follow the systemd update workflow"
 examples_zh:
   - "把我们的 Gateway 升到最新版"
   - "按 systemd 的更新流程来"
+examples_ar:
+  - "حدّث بوابة OpenClaw لدينا إلى الأحدث"
+  - "اتبع سير عمل تحديث systemd"
 author: OpenClaw
 version: 1.0.0
 tags:

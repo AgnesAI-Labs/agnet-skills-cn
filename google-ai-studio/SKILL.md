@@ -1,5 +1,6 @@
 ---
 name: google-ai-studio
+name_ar: "Google AI Studio"
 description: >-
   Google AI Studio and the Gemini API give programmatic access to Gemini models
   for multimodal (text, image, video, audio, PDF) generation, long context,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - google
   - gemini
@@ -23,11 +25,15 @@ examples:
   - Use google ai studio for this task
   - Help me apply google ai studio to my current project
 name_zh: "Google AI Studio 开发"
+description_ar: "يتيح Google AI Studio وGemini API وصولًا برمجيًا إلى نماذج Gemini للتوليد متعدد الوسائط (النص والصورة والفيديو والصوت وPDF)، والسياق الطويل، ومخرجات JSON المنظمة، واستدعاء الدوال، والاستناد إلى Google Search. استخدمه عند طلب «استدعاء Gemini من Python أو Node» أو «الحصول على مفتاح Gemini API» أو «تحليل PDF أو صورة باستخدام Gemini» أو «إرجاع JSON من Gemini» أو «الترحيل من google-generativeai إلى google-genai»."
 description_zh: >-
   通过 Google AI Studio 和 Gemini API 调用 Gemini 模型，支持多模态输入、长上下文、流式输出、结构化 JSON、函数调用、Google 搜索接地和嵌入，并提供新旧 SDK 迁移指引。
 examples_zh:
   - "用 Python 的 google-genai SDK 调用 Gemini 分析这份 PDF 并输出 JSON。"
   - "把项目里旧的 google-generativeai 代码迁移到 google-genai。"
+examples_ar:
+  - "استخدم Google AI Studio لهذه المهمة"
+  - "ساعدني في تطبيق Google AI Studio على مشروعي الحالي"
 ---
 
 # Google AI Studio — Gemini API

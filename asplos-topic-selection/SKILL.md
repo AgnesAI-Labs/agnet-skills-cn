@@ -1,5 +1,6 @@
 ---
 name: "asplos-topic-selection"
+name_ar: "اختيار موضوع ASPLOS"
 description: >-
   Use when deciding whether a project belongs at ASPLOS or at a single-community venue — applying the cross-layer deletion test, matching against ASPLOS's architecture/PL/OS intersection identity, routing to ISCA/MICRO/HPCA, PLDI/POPL, SOSP/OSDI/EuroSys, SC, or MLSys instead, and choosing between the April and September deadlines.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use asplos topic selection for this task
   - Help me apply asplos topic selection to my current project
 name_zh: "ASPLOS 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع ينتمي إلى ASPLOS أو إلى منبر مجتمع واحد — تطبيق اختبار الحذف عبر الطبقات، ومطابقة هوية ASPLOS عند تقاطع العمارة/لغات البرمجة/أنظمة التشغيل، والتوجيه إلى ISCA/MICRO/HPCA أو PLDI/POPL أو SOSP/OSDI/EuroSys أو SC أو MLSys بدلًا من ذلك، والاختيار بين موعدي أبريل وسبتمبر."
 description_zh: "判断项目该投 ASPLOS 还是单一社区会议：用跨层删除测试检验贡献是否真正落在体系结构、编程语言和操作系统的交叉点，并给出分流的 ISCA/MICRO/HPCA、PLDI/POPL、SOSP/OSDI/EuroSys、SC、MLSys 等去向及 4 月与 9 月两轮截止的选择。"
 examples_zh:
   - "删掉软件部分论文还完整，我该投 ASPLOS 还是 ISCA？"
   - "帮我在 ASPLOS 的四月和九月两个截止轮次之间选一个并评估我的跨层贡献"
+examples_ar:
+  - "استخدم اختيار موضوع ASPLOS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Topic Selection

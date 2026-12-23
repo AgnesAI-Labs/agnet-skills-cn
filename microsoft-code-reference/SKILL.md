@@ -1,17 +1,23 @@
 ---
 name: microsoft-code-reference
+name_ar: "مرجع كود Microsoft"
 name_zh: "微软 API 代码核对"
+description_ar: "ابحث في مراجع API من Microsoft، واعثر على عينات كود عاملة، وتحقق من صحة كود SDK. استخدمه عند العمل مع Azure SDKs أو مكتبات .NET أو واجهات API من Microsoft — للعثور على الطريقة المناسبة، أو فحص المعاملات، أو الحصول على أمثلة عاملة، أو استكشاف الأخطاء. يلتقط الطرق المتوهّمة والتوقيعات الخاطئة والأنماط المهجورة عبر الاستعلام من الوثائق الرسمية."
 description: Look up Microsoft API references, find working code samples, and verify SDK code is correct. Use when working with Azure SDKs, .NET libraries, or Microsoft APIs—to find the right method, check parameters, get working examples, or troubleshoot errors. Catches hallucinated methods, wrong signatures, and deprecated patterns by querying official docs.
 description_zh: "查证 Microsoft API 引用与可用代码示例，验证 SDK 代码是否正确：靠官方文档抓出幻觉方法、错误签名与已弃用写法。用 Azure SDK、.NET 库或 Microsoft API 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Verify this BlobClient method actually exists"
   - "Find a working sample for this API"
 examples_zh:
   - "核实一下 BlobClient 这个方法存不存在"
   - "给这个 API 找个能跑的示例"
+examples_ar:
+  - "تحقق من وجود طريقة BlobClient هذه فعلًا"
+  - "اعثر على عينة عاملة لواجهة API هذه"
 author: GitHub
 version: 1.0.0
 tags:

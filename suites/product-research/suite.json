@@ -6,7 +6,19 @@
   "description_zh": "先摸清市场再动笔：对比竞品的功能、定价和定位，了解相关公司背景，把结论整理成有数据支撑的报告，最后写成方案。",
   "version": "1.0.0",
   "category": "research",
-  "tags": ["research", "competitive-analysis", "reporting", "proposal"],
-  "skills": ["competitive-analysis", "company-research", "data-report", "proposal-writer"],
-  "connectors": []
+  "tags": [
+    "research",
+    "competitive-analysis",
+    "reporting",
+    "proposal"
+  ],
+  "skills": [
+    "competitive-analysis",
+    "company-research",
+    "data-report",
+    "proposal-writer"
+  ],
+  "connectors": [],
+  "name_ar": "أبحاث المنتج",
+  "description_ar": "افهم السوق قبل البدء بالكتابة: قارن المنافسين في الميزات والأسعار والتموضع، وتعرّف على الشركات المعنية، واجمع النتائج في تقرير مدعوم بالبيانات، ثم حوّل النتيجة إلى مقترح."
 }

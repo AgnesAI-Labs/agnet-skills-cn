@@ -1,5 +1,6 @@
 ---
 name: "jwe-fit-positioning"
+name_ar: "الملاءمة والتموضع في مجلة الاقتصاد العالمي"
 description: >-
   Use to judge whether a manuscript's international / open-economy dimension genuinely holds up for 《世界经济》 (The Journal of World Economy), or whether it is really a domestic paper that should be re-routed to 金融研究 / 中国工业经济 / 经济研究. Run this first, before drafting.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - fit
@@ -16,10 +18,14 @@ examples:
   - Use jwe fit positioning for this task
   - Help me apply jwe fit positioning to my current project
 name_zh: "《世界经济》匹配与定位"
+description_ar: "استخدمها للحكم على ما إذا كان البعد الدولي / الاقتصاد المفتوح في المخطوطة يصمد فعلًا لمجلة الاقتصاد العالمي (《世界经济》)، أم أنها في الحقيقة ورقة محلية ينبغي إعادة توجيهها إلى مجلة 金融研究 / 中国工业经济 / 经济研究. شغّلها أولًا قبل الصياغة."
 description_zh: "判断稿件的国际或开放经济维度是否真正撑得起《世界经济》，还是实为国内论文应改投《金融研究》《中国工业经济》或《经济研究》；核心检验是去掉开放或外部维度后文章是否还成立。适合动笔前先做。"
 examples_zh:
   - "帮我把开放维度拿掉后，这篇稿子还成立吗？适不适合投《世界经济》"
   - "题目里有国际字样但内容像国内实证，帮我判断该投《世界经济》还是改投"
+examples_ar:
+  - "استخدم الملاءمة والتموضع في مجلة الاقتصاد العالمي لهذه المهمة"
+  - "ساعدني في تطبيق الملاءمة والتموضع في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 对口判断与定位（jwe-fit-positioning）

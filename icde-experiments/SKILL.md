@@ -1,5 +1,6 @@
 ---
 name: "icde-experiments"
+name_ar: "تجارب ICDE"
 description: >-
   Use when designing or auditing IEEE ICDE experiments for a data-engineering paper: workload realism, tuned baselines, scale curves over single points, throughput and tail-latency with declared variance, mechanism-isolating ablations, cost/loss disclosure, and hardware reporting that satisfies a builder-heavy committee.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use icde experiments for this task
   - Help me apply icde experiments to my current project
 name_zh: "ICDE 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تجارب IEEE ICDE لورقة هندسة بيانات: واقعية أحمال العمل، وخطوط أساس مضبوطة، ومنحنيات المقياس على نقاط مفردة، والإنتاجية وكمون الذيل بتباين معلن، والاستئصال المعزول للآليات، والإفصاح عن التكلفة/الخسارة، وتقرير العتاد الذي يرضي لجنة كثيفة البنّائين."
 description_zh: "为数据工程论文设计和审查 ICDE 实验：工作负载真实性、调优后的基线、跨规模的曲线而非单点、带方差声明的吞吐与尾延迟、隔离机理的消融、成本亏损披露，以及能让偏重系统实现的委员会满意的硬件报告。"
 examples_zh:
   - "我的 ICDE 实验只报了一个规模下的吞吐，怎么补成跨规模曲线"
   - "帮我把基线调参预算和尾延迟方差写进 ICDE 论文的实验章节"
+examples_ar:
+  - "استخدم تجارب ICDE لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ICDE على مشروعي الحالي"
 ---
 
 # ICDE Experiments

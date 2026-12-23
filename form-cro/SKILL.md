@@ -1,5 +1,6 @@
 ---
 name: form-cro
+name_ar: "تحسين معدل تحويل النماذج"
 description: >-
   Use when a lead, contact, demo or checkout form is underperforming or being
   designed, before changing fields. Scores field friction with
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - form
   - cro
@@ -17,11 +19,15 @@ examples:
   - Use form cro for this task
   - Help me apply form cro to my current project
 name_zh: "表单转化优化"
+description_ar: "استخدمه عندما يكون نموذج العملاء المحتملين أو التواصل أو العرض التجريبي أو الدفع يعمل بأداء ضعيف أو يجري تصميمه، قبل تغيير الحقول. يقيّم احتكاك الحقول باستخدام form_field_analyzer.py. نماذج التسجيل: signup-flow-cro."
 description_zh: >-
   在修改表单字段之前评估线索收集、联系、演示预约或结账表单的转化表现，用 form_field_analyzer.py 给字段阻力打分，并给出表单设计、测试假设和实验建议；注册流程优化另见 signup-flow-cro。
 examples_zh:
   - "我们的预约演示表单转化率很低，帮我看看哪些字段该删"
   - "给这个线索收集表单做个审计，并列出可以测试的优化方案"
+examples_ar:
+  - "استخدم تحسين معدل تحويل النماذج لهذه المهمة"
+  - "ساعدني في تطبيق تحسين معدل تحويل النماذج على مشروعي الحالي"
 ---
 
 # Form CRO

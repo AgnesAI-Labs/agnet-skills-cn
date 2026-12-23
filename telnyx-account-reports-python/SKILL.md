@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-reports-python"
+name_ar: "تقارير الحساب — Python SDK"
 description: >-
   Generate and retrieve usage reports for billing, analytics, and reconciliation. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account reports python for this task
   - Help me apply telnyx account reports python to my current project
 name_zh: "Telnyx 账户用量报表（Python）"
+description_ar: "ولّد واسترجع تقارير الاستخدام للفوترة والتحليلات والمواءمة. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "使用 Telnyx Python SDK 生成与拉取账户用量报表，服务于计费、分析和对账场景。"
 examples_zh:
   - "用 Python SDK 获取 Telnyx 用量报表并导出 CSV"
   - "用 Python 按日期范围查询报表数据"
+examples_ar:
+  - "استخدم تقارير الحساب — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق تقارير الحساب — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

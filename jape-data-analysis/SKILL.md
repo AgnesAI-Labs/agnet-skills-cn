@@ -1,5 +1,6 @@
 ---
 name: "jape-data-analysis"
+name_ar: "تحليل البيانات لـ JAE"
 description: >-
   Use when running estimation and inference for a Journal of Applied Econometrics (JAE) manuscript so the analysis is reproducible and archive-ready — every table/figure regeneratable from plain-text data and programs you will deposit in the JAE Data Archive. Covers robust inference, master-script discipline, Monte Carlo evidence, and the archive's plain-ASCII/CSV format rule.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jape data analysis for this task
   - Help me apply jape data analysis to my current project
 name_zh: "《Journal of Applied Econometrics》数据分析"
+description_ar: "يُستخدم عند إجراء التقدير والاستدلال لمخطوطة Journal of Applied Econometrics (JAE) بحيث يكون التحليل قابلًا للتكرار وجاهزًا للأرشفة — كل جدول/رسم قابل لإعادة التوليد من بيانات نصية بسيطة وبرامج ستودعها في أرشيف بيانات JAE. يغطي الاستدلال المتين، ونظام البرنامج الرئيسي، وأدلة مونت كارلو، وقاعدة تنسيق ASCII/CSV البسيط للأرشيف."
 description_zh: "执行《Journal of Applied Econometrics》的估计与推断，从纯文本数据和程序生成所有图表，遵守主脚本规范、稳健推断、蒙特卡洛证据及 JAE Data Archive 的纯 ASCII/CSV 格式要求，确保可复现、可归档。"
 examples_zh:
   - "帮我搭好这篇应用计量论文的估计流程，让每张表都能从纯文本数据和主脚本重新生成"
   - "我的 Journal of Applied Econometrics 论文要被要求提交 Data Archive，帮我检查数据格式和程序是否达标"
+examples_ar:
+  - "استخدم تحليل البيانات لـ JAE لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات لـ JAE على مشروعي الحالي"
 ---
 
 # Data Analysis for JAE (jape-data-analysis)

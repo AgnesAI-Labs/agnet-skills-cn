@@ -1,5 +1,6 @@
 ---
 name: promote
+name_ar: "ترقية الأنماط المكتسبة"
 description: >-
   Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or
   .claude/rules/ for permanent enforcement. Use when the user runs /si:promote
@@ -10,17 +11,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - promote
 examples:
   - Use promote for this task
   - Help me apply promote to my current project
 name_zh: "记忆规则晋升"
+description_ar: "ترقية نمط مُثبت من الذاكرة التلقائية (MEMORY.md) إلى CLAUDE.md أو .claude/rules/ لفرضه بشكل دائم. يُستخدم عندما يشغّل المستخدم /si:promote أو يطلب جعل سلوك مكتسب دائماً."
 description_zh: >-
   把自动记忆（MEMORY.md）中已经验证有效的模式提炼成规则，写入 CLAUDE.md 或 .claude/rules/ 成为长期强制执行的指令，并清理对应的记忆条目。
 examples_zh:
   - "把这个项目必须用 pnpm 的习惯从自动记忆提升为 CLAUDE.md 规则"
   - "把这条学到的经验转成 .claude/rules 下的永久规则并清理记忆"
+examples_ar:
+  - "استخدم ترقية الأنماط المكتسبة لهذه المهمة"
+  - "ساعدني في تطبيق ترقية الأنماط المكتسبة على مشروعي الحالي"
 ---
 
 # /si:promote — Graduate Learnings to Rules

@@ -1,5 +1,6 @@
 ---
 name: onboard
+name_ar: "الإعداد الأولي"
 description: >-
   Use for /cs-onboard, or when the virtual C-suite lacks company context.
   Interviews the founder and writes ~/.claude/company-context.md.
@@ -9,17 +10,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - onboard
 examples:
   - Use onboard for this task
   - Help me apply onboard to my current project
 name_zh: "公司背景访谈初始化"
+description_ar: "استخدمها عند /cs-onboard، أو عندما تفتقر الإدارة التنفيذية الافتراضية إلى سياق الشركة. تجري مقابلة مع المؤسس وتكتب ~/.claude/company-context.md."
 description_zh: >-
   通过 12 个问题的创始人访谈收集公司基本情况、商业模式、财务状况和战略背景，生成供虚拟高管顾问读取的 ~/.claude/company-context.md。
 examples_zh:
   - "我刚装上 c-level-agents，先帮我做一次公司背景访谈并生成上下文文件。"
   - "把公司的阶段、人数、收入模式和 ICP 整理进 company-context.md。"
+examples_ar:
+  - "استخدم الإعداد الأولي لهذه المهمة"
+  - "ساعدني في تطبيق الإعداد الأولي على مشروعي الحالي"
 ---
 
 # /cs-onboard — Founder Interview

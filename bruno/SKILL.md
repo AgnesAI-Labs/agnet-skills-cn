@@ -1,5 +1,6 @@
 ---
 name: bruno
+name_ar: "Bruno"
 description: >-
   Tests and debugs APIs with Bruno, the open-source API client that keeps
   collections as plain files in a Git repository. Use when a user asks to create
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - api-client
   - http
@@ -22,11 +24,15 @@ examples:
   - Use bruno for this task
   - Help me apply bruno to my current project
 name_zh: "Bruno API 测试"
+description_ar: "يختبر واجهات API ويصحح أخطاءها باستخدام Bruno، عميل API مفتوح المصدر يحفظ المجموعات كملفات عادية في مستودع Git. تُستخدم عندما يطلب المستخدم إنشاء طلبات API، أو تنظيم المجموعات، أو كتابة سكربتات اختبار، أو استخدام البيئات والمتغيرات، أو تشغيل مجموعة من الطرفية أو CI باستخدام bru CLI، أو التعاون على سير عمل API المخزّن في Git."
 description_zh: >-
   Bruno 是开源 API 客户端，把接口集合以纯文本文件保存在 Git 仓库中，支持创建请求、编写测试脚本、管理环境和变量，并可用 bru CLI 在终端或 CI 中运行集合。
 examples_zh:
   - "用 Bruno 新建一个带 Bearer Token 的订单查询请求，并加上断言脚本"
   - "帮我在 GitHub Actions 里用 bru CLI 跑 Bruno 集合测试 staging 环境"
+examples_ar:
+  - "استخدم Bruno لهذه المهمة"
+  - "ساعدني في تطبيق Bruno على مشروعي الحالي"
 ---
 
 # Bruno — Git-Friendly API Client

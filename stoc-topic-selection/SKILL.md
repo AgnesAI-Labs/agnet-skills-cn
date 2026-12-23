@@ -1,5 +1,6 @@
 ---
 name: "stoc-topic-selection"
+name_ar: "اختيار موضوع STOC"
 description: >-
   Use when deciding whether a result belongs at STOC (ACM Symposium on Theory of Computing) — testing for broad theory-of-computation significance versus routing to FOCS, SODA, CCC, ITCS, COLT, CRYPTO, PODC, SoCG, EC, or a journal like JACM/SICOMP when the fit is specialized, conceptual, or empirical.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use stoc topic selection for this task
   - Help me apply stoc topic selection to my current project
 name_zh: "STOC 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كانت نتيجة تنتمي إلى STOC (ACM Symposium on Theory of Computing) — اختبار الأهمية الواسعة في نظرية الحوسبة مقابل التوجيه إلى FOCS أو SODA أو CCC أو ITCS أو COLT أو CRYPTO أو PODC أو SoCG أو EC، أو مجلة مثل JACM/SICOMP عندما تكون الملاءمة متخصصة أو مفهومية أو تجريبية."
 description_zh: "判断一个理论计算结果是否适合投 STOC（ACM 计算理论研讨会）：检验它是否具有广泛的计算理论意义，还是在专才、概念或实证语境下更适合 FOCS、SODA、CCC、ITCS、COLT、CRYPTO、PODC、SoCG、EC 或 JACM、SICOMP 等期刊。"
 examples_zh:
   - "这个算法结果该投 STOC 还是 SODA 或 FOCS，帮我按各会议定位判断"
   - "我的复杂度结论适合 STOC，还是更适合投 JACM 这样的期刊"
+examples_ar:
+  - "استخدم اختيار موضوع STOC لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع STOC على مشروعي الحالي"
 ---
 
 # STOC Topic Selection

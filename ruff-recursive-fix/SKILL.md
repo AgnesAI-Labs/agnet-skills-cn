@@ -1,17 +1,23 @@
 ---
 name: ruff-recursive-fix
+name_ar: "إصلاحات Ruff التكرارية"
 name_zh: "Ruff 递归修复"
+description_ar: "يشغّل فحوصات Ruff مع تجاوزات اختيارية للنطاق والقواعد، ويطبّق الإصلاحات التلقائية الآمنة وغير الآمنة تكرارياً، ويراجع كل تغيير، ويحسم النتائج المتبقية بتحريرات موجهة أو قرارات المستخدم."
 description: Run Ruff checks with optional scope and rule overrides, apply safe and unsafe autofixes iteratively, review each change, and resolve remaining findings with targeted edits or user decisions.
 description_zh: "在受控迭代的工作流中用 Ruff 强制代码质量：可选范围与规则覆盖、迭代应用安全与不安全自动修复、逐项审阅变更，剩余问题用定点编辑或用户决策解决。要用 Ruff 清理代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run Ruff fixes across the repo iteratively"
   - "Apply the unsafe fixes with review"
 examples_zh:
   - "迭代地用 Ruff 修一遍仓库"
   - "在审阅前提下应用 unsafe 修复"
+examples_ar:
+  - "تشغيل إصلاحات Ruff عبر المستودع تكرارياً"
+  - "تطبيق الإصلاحات غير الآمنة مع المراجعة"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jom-submission"
+name_ar: "التقديم إلى JOM"
 description: >-
   Use when preparing a Journal of Operations Management (JOM) submission for the Wiley Research Exchange (ReX) portal — Department routing, the prescriptive cover-letter naming/recommendation protocol, the mandatory submission checklist, double-anonymization, required disclosures, and formatting/similarity compliance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jom submission for this task
   - Help me apply jom submission to my current project
 name_zh: "《Journal of Operations Management》投稿检查"
+description_ar: "استخدم هذه المهارة عند إعداد تقديم إلى مجلة أبحاث العمليات (Journal of Operations Management، JOM) عبر بوابة Wiley Research Exchange (ReX) — توجيه القسم، وبروتوكول تسمية/توصية خطاب الغلاف الإرشادي، وقائمة التحقق الإلزامية للتقديم، وإخفاء الهوية المزدوج، والإفصاحات المطلوبة، والامتثال للتنسيق ونسبة التشابه."
 description_zh: "在 Wiley Research Exchange（ReX）门户提交《Journal of Operations Management》（JOM）稿件前准备：选择 Department 并路由、按规范写含推荐人姓名的投稿信、填强制提交清单、完成双盲匿名、披露要求及格式与相似度合规。"
 examples_zh:
   - "要在 Wiley Research Exchange 提交 JOM，帮我按规则整理投稿信、checklist 和匿名文件"
   - "帮我在 JOM 投稿时选合适的 Department 并准备推荐审稿人和利益披露"
+examples_ar:
+  - "استخدم التقديم إلى JOM لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى JOM على مشروعي الحالي"
 ---
 
 # Submission Preflight for JOM (jom-submission)

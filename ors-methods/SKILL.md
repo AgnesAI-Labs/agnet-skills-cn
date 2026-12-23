@@ -1,5 +1,6 @@
 ---
 name: "ors-methods"
+name_ar: "مناهج ORS"
 description: >-
   Use when designing the proof technique, algorithm, or simulation protocol for an Operations Research (OR) manuscript — choosing the right machinery (duality, dynamic programming, probabilistic coupling, convergence analysis, simulation output analysis) to actually establish the claimed results. Establishes the results; it does not state the model (ors-theory-development) or run the experiments (ors-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use ors methods for this task
   - Help me apply ors methods to my current project
 name_zh: "《Operations Research》证明方法"
+description_ar: "استخدمه عند تصميم تقنية البرهان أو الخوارزمية أو بروتوكول المحاكاة لمخطوطة Operations Research (OR) — اختيار الآلية الصحيحة (الثنائية، والبرمجة الديناميكية، والاقتران الاحتمالي، وتحليل التقارب، وتحليل مخرجات المحاكاة) لإثبات النتائج المزعومة فعلاً. يثبت النتائج؛ ولا يذكر النموذج (ors-theory-development) ولا يشغّل التجارب (ors-data-analysis)."
 description_zh: "为《Operations Research》稿件选择证明技术、算法或仿真方案：根据要确立的结论匹配合适的工具，如对偶、动态规划、概率耦合、收敛率分析和仿真输出分析，堵住证明漏洞并建立速率保证。"
 examples_zh:
   - "审稿人说定理 2 的证明有漏洞，帮我检查该用哪种证明技术补上"
   - "我需要给这个算法建立收敛率保证，帮我设计证明或仿真验证方案"
+examples_ar:
+  - "استخدم مناهج ORS لهذه المهمة"
+  - "ساعدني في تطبيق مناهج ORS على مشروعي الحالي"
 ---
 
 # Proof & Algorithm Methodology (ors-methods)

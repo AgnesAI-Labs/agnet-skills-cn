@@ -1,5 +1,6 @@
 ---
 name: connectivity-triage
+name_ar: "فرز مشكلات الاتصال"
 description: >-
   Use this skill when debugging active macOS connectivity failures, when an API
   or MCP service times out or disconnects, when DNS resolution is failing or
@@ -12,6 +13,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - connectivity
   - triage
@@ -19,11 +21,15 @@ examples:
   - Use connectivity triage for this task
   - Help me apply connectivity triage to my current project
 name_zh: "macOS 网络故障排查"
+description_ar: "استخدم هذه المهارة عند تصحيح حالات فشل الاتصال النشطة في macOS، أو عندما تنتهي مهلة خدمة API أو MCP أو تنقطع، أو عندما يفشل تحليل DNS أو يكون غير متسق، أو عندما تظهر مكالمات الفيديو أو غيرها من حركة المرور التفاعلية فقدان حزم أو زمن استجابة. اعزل نطاقات الأعطال في LAN المحلي وDNS ومسار المنبع والخدمة/التطبيق البعيد بأدوات مدمجة غير مدمّرة."
 description_zh: >-
   排查 macOS 上的活跃连接故障，如 API 或 MCP 超时、DNS 解析失败、视频通话丢包或延迟，用内置无损工具定位本地网络、DNS、上游链路和远端服务故障域。
 examples_zh:
   - "我的 Mac 访问某个 API 一直超时，帮我排查是本地网络还是上游的问题"
   - "DNS 解析时好时坏，帮我定位问题出在配置还是链路"
+examples_ar:
+  - "استخدم فرز مشكلات الاتصال لهذه المهمة"
+  - "ساعدني في تطبيق فرز مشكلات الاتصال على مشروعي الحالي"
 ---
 
 # Connectivity Triage

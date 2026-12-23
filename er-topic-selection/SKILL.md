@@ -1,5 +1,6 @@
 ---
 name: "er-topic-selection"
+name_ar: "اختيار موضوع المجلة الاقتصادية"
 description: >-
   Use when an Economic-Research manuscript is at the topic-selection stage and the theoretical grounding, marginal-contribution sentence, or venue match are unsettled. Produces the contribution-sentence template and the theoretical-grounding checklist.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - er
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use er topic selection for this task
   - Help me apply er topic selection to my current project
 name_zh: "《经济研究》选题定位"
+description_ar: "استخدمه عندما تكون مخطوطة Economic Research Journal في مرحلة اختيار الموضوع ولم تكن الأسس النظرية أو جملة المساهمة الحدية أو ملاءمة المنصة محسومة. ينتج قالب جملة المساهمة وقائمة التحقق للأسس النظرية."
 description_zh: "在选题阶段判断稿件能否冲《经济研究》：检验理论贡献挂靠、中国问题独特性和可枚举的 3–5 条边际贡献，生成贡献四句式，并比较该投《经济研究》、《管理世界》还是《经济学(季刊)》。"
 examples_zh:
   - "我想冲《经济研究》但不确定选题够不够格，帮我做一遍理论贡献自检"
   - "这个选题只有现象、实证加政策，按《经济研究》的要求缺什么理论落点？"
+examples_ar:
+  - "استخدم اختيار موضوع المجلة الاقتصادية لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع المجلة الاقتصادية على مشروعي الحالي"
 ---
 
 # 经济研究选题（er-topic-selection）

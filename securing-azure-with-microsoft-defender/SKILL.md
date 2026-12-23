@@ -1,5 +1,6 @@
 ---
 name: "securing-azure-with-microsoft-defender"
+name_ar: "تأمين Azure باستخدام Microsoft Defender"
 description: >-
   'Deploys and configures Microsoft Defender for Cloud as a CNAPP for Azure, multi-cloud, and hybrid environments: enabling Defender plans for servers, containers, storage, and databases, configuring recommendations, and managing Secure Score via the unified Defender portal. Use when onboarding workloads to Defender for Cloud or setting up cloud workload protection and threat monitoring. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - azure
   - microsoft
@@ -16,10 +18,14 @@ examples:
   - Use securing azure with microsoft defender for this task
   - Help me apply securing azure with microsoft defender to my current project
 name_zh: "Microsoft Defender for Cloud 加固"
+description_ar: "ينشر Microsoft Defender for Cloud ويهيّئه بصفته CNAPP لبيئات Azure والمتعددة السحابات والهجينة: تمكين خطط Defender للخوادم والحاويات والتخزين وقواعد البيانات، وتهيئة التوصيات، وإدارة Secure Score عبر بوابة Defender الموحدة. يُستخدم عند تهيئة أحمال العمل في Defender for Cloud أو إعداد حماية أحمال العمل السحابية ومراقبة التهديدات."
 description_zh: "在 Azure、多云和混合环境中部署 Microsoft Defender for Cloud 作为 CNAPP：为服务器、容器、存储和数据库启用 Defender 计划，配置建议项并通过统一门户管理 Secure Score。"
 examples_zh:
   - "帮我给 Azure 订阅启用 Defender for Cloud 的服务器和容器保护计划"
   - "怎么在 Defender 门户里提升 Secure Score 并处理高危建议项"
+examples_ar:
+  - "استخدم تأمين Azure باستخدام Microsoft Defender لهذه المهمة"
+  - "ساعدني في تطبيق تأمين Azure باستخدام Microsoft Defender على مشروعي الحالي"
 ---
 
 # Securing Azure with Microsoft Defender

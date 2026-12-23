@@ -1,5 +1,6 @@
 ---
 name: "nankai-economic-studies"
+name_ar: "南开经济研究"
 description: >-
   Use when targeting 《南开经济研究》(Nankai Economic Studies — 南开大学经济学院主办的综合性经济学双月刊, 1985 年创刊, CSSCI/北大核心, 不收版面费/审稿费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nankai
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use nankai economic studies for this task
   - Help me apply nankai economic studies to my current project
 name_zh: "《南开经济研究》期刊匹配"
+description_ar: "استخدمه عند استهداف 《南开经济研究》(Nankai Economic Studies — مجلة اقتصادية شاملة كل شهرين تصدرها كلية الاقتصاد بجامعة نانكاي، تأسست 1985، CSSCI/نواة بكين، بلا رسوم نشر/مراجعة) أو تقرير ما إذا كانت مخطوطة اقتصادية صينية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، وأسلوب الملخص/الكلمات المفتاحية، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "中文经济学稿件适不适合投《南开经济研究》（南开大学经济学院主办的综合性经济学双月刊，CSSCI 与北大核心，不收版面费审稿费）：核对选题方向、叙事框架、300 字摘要与 3–5 个关键词的要求，并提示改投方向。"
 examples_zh:
   - "我的产业组织实证稿投《南开经济研究》合适吗？"
   - "按《南开经济研究》的要求检查标题字数、摘要和关键词，再列一下拒稿风险"
+examples_ar:
+  - "استخدم 南开经济研究 لهذه المهمة"
+  - "ساعدني في تطبيق 南开经济研究 على مشروعي الحالي"
 ---
 
 # 《南开经济研究》投稿（nankai-economic-studies）

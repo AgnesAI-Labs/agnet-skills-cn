@@ -1,5 +1,6 @@
 ---
 name: "osdi-workflow"
+name_ar: "سير عمل OSDI"
 description: >-
   Use when planning or managing a full OSDI cycle — the December abstract-registration and submission deadlines on HotCRP (December 1 / 8, 2026 for OSDI '27), the silent no-rebuttal review window, March notification, the post-acceptance artifact deadline, June shepherded final papers, and the July conference — including rejection retargeting to SOSP or NSDI.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use osdi workflow for this task
   - Help me apply osdi workflow to my current project
 name_zh: "OSDI 项目流程"
+description_ar: "استخدمه عند تخطيط دورة OSDI كاملة أو إدارتها — موعدا تسجيل الملخص والإرسال في ديسمبر على HotCRP (1 / 8 ديسمبر 2026 لـ OSDI '27)، ونافذة المراجعة الصامتة بلا رد، وإشعار مارس، وموعد المادة الأثرية بعد القبول، والورقات النهائية المرافقة في يونيو، والمؤتمر في يوليو — بما في ذلك إعادة توجيه الرفض إلى SOSP أو NSDI."
 description_zh: "全程管理一个 OSDI 投稿周期：从 12 月 1 日注册与 8 日截稿、无审稿回复的静默评审、3 月通知、录用后产物截止、6 月 shepherd 最终版到 7 月会议，并覆盖被拒后改投 SOSP 或 NSDI 的安排。"
 examples_zh:
   - "帮我做一个 OSDI 投稿的全年时间表，标清每个截止日要交什么"
   - "OSDI 被拒了，帮我评估是转投 SOSP 还是 NSDI 并调整时间线"
+examples_ar:
+  - "استخدم سير عمل OSDI لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل OSDI على مشروعي الحالي"
 ---
 
 # OSDI Workflow

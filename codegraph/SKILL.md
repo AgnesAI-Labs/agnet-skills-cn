@@ -1,5 +1,6 @@
 ---
 name: codegraph
+name_ar: "CodeGraph"
 description: >-
   CodeGraph indexes a source tree into a local SQLite knowledge graph of
   symbols, calls and imports, and serves it to coding agents over MCP and a CLI.
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - code-graph
   - mcp
@@ -25,11 +27,15 @@ examples:
   - Use codegraph for this task
   - Help me apply codegraph to my current project
 name_zh: "CodeGraph 代码知识图谱"
+description_ar: "يفهرس CodeGraph شجرة الكود في رسم معرفة محلي بقاعدة SQLite للرموز والاستدعاءات والاستيرادات، ويقدمه لوكلاء البرمجة عبر MCP وCLI. استخدمه عندما يستهلك الوكيل استدعاءات أدوات في grep وقراءة الملفات لفهم قاعدة الكود، أو عندما تحتاج المستدعين أو المستدعى إليهم أو نطاق التأثر أو الاختبارات المتأثرة لرمز ما. يغطي التثبيت، و`codegraph init`، وأوامر query/explore/impact/affected، وتسجيل MCP، والاستثناءات، واستكشاف الأخطاء. التشغيل: «فهرس مستودعي للوكيل»، «من يستدعي هذه الدالة»، «ما الذي ينكسر إذا غيّرت هذا»، «codegraph»."
 description_zh: >-
   CodeGraph 用 tree-sitter 把源码索引成本地 SQLite 知识图谱，记录符号、调用和导入关系，通过 MCP 和 CLI 向编程代理提供调用方、被调用方、影响范围和受影响测试查询。
 examples_zh:
   - "给这个仓库跑 codegraph 索引，查一下谁在调用 parseConfig"
   - "用 CodeGraph 算出这次改动的影响范围，只跑受影响的测试"
+examples_ar:
+  - "استخدم CodeGraph لهذه المهمة"
+  - "ساعدني في تطبيق CodeGraph على مشروعي الحالي"
 ---
 
 # CodeGraph — a local code knowledge graph for coding agents

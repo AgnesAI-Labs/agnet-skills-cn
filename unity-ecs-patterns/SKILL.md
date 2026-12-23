@@ -1,5 +1,6 @@
 ---
 name: unity-ecs-patterns
+name_ar: "أنماط Unity ECS"
 description: >-
   Master Unity ECS (Entity Component System) with DOTS, Jobs, and Burst for
   high-performance game development. Use when building data-oriented games,
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - unity
   - ecs
@@ -18,11 +20,15 @@ examples:
   - Use unity ecs patterns for this task
   - Help me apply unity ecs patterns to my current project
 name_zh: "Unity ECS 开发模式"
+description_ar: "أتقن نظام Unity ECS (نظام المكوّنات والكيانات) مع DOTS وJobs وBurst لتطوير ألعاب عالي الأداء. يُستخدم عند بناء ألعاب موجّهة للبيانات أو تحسين الأداء أو العمل مع أعداد كبيرة من الكيانات."
 description_zh: >-
   掌握 Unity 的 DOTS 数据导向技术栈，包括 Entity Component System、Job System 和 Burst 编译器，用于高实体数量、CPU 受限场景的游戏性能优化与 OOP 到 ECS 的迁移。
 examples_zh:
   - "帮我把这个生成上千个敌人的 OOP 系统改写成 Unity ECS 加 Job 的实现"
   - "这个 ECS 系统帧率上不去，检查下哪些地方破坏了 Burst 编译"
+examples_ar:
+  - "استخدم أنماط Unity ECS لهذه المهمة"
+  - "ساعدني في تطبيق أنماط Unity ECS على مشروعي الحالي"
 ---
 
 # Unity ECS Patterns

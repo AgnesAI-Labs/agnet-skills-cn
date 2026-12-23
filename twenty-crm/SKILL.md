@@ -1,5 +1,6 @@
 ---
 name: twenty-crm
+name_ar: "منصة Twenty CRM"
 description: >-
   Build custom CRM workflows with Twenty — open-source CRM alternative to
   Salesforce. Use when someone asks to "set up a CRM", "Twenty CRM",
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - crm
   - twenty
@@ -22,11 +24,15 @@ examples:
   - Use twenty crm for this task
   - Help me apply twenty crm to my current project
 name_zh: "Twenty CRM"
+description_ar: "أنشئ تدفقات عمل CRM مخصّصة باستخدام Twenty، البديل مفتوح المصدر لـ Salesforce في إدارة علاقات العملاء. يُستخدم عندما يطلب المستخدم «إعداد CRM» أو «Twenty CRM» أو «بديل مفتوح المصدر لـ Salesforce» أو «إدارة علاقات العملاء» أو «CRM مستضاف ذاتياً» أو «CRM مع وصول API». يغطي جهات الاتصال والشركات وخطوط الأنابيب والكائنات المخصّصة والأتمتة وتكامل API."
 description_zh: >-
   Twenty 是开源的客户关系管理系统，可替代 Salesforce 和 HubSpot，支持联系人、公司、可定制销售管道、自定义对象、自动化以及 GraphQL/REST API，适合搭建自托管或需要 API 集成的 CRM 工作流。
 examples_zh:
   - "用 Docker Compose 自托管 Twenty CRM，并给销售团队配置销售管道"
   - "通过 Twenty 的 GraphQL API 把现有系统的客户数据同步进 CRM"
+examples_ar:
+  - "استخدم منصة Twenty CRM لهذه المهمة"
+  - "ساعدني في تطبيق منصة Twenty CRM على مشروعي الحالي"
 ---
 
 # Twenty CRM

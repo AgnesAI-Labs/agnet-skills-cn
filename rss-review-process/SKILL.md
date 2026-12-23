@@ -1,5 +1,6 @@
 ---
 name: "rss-review-process"
+name_ar: "عملية مراجعة RSS"
 description: >-
   Use when explaining or strategizing around RSS (Robotics: Science and Systems) peer review — the double-blind OpenReview pipeline, the RSS 2027 two-stage shepherding design (Extended Abstract, invited rebuttal, Extension Charter, final paper), signed reviews for accepted papers, and what single-track selectivity does to reviewer expectations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - review
@@ -16,10 +18,14 @@ examples:
   - Use rss review process for this task
   - Help me apply rss review process to my current project
 name_zh: "RSS 审稿流程"
+description_ar: "يُستخدم عند شرح أو التخطيط لمراجعة الأقران في RSS (Robotics: Science and Systems) — مسار OpenReview المزدوج التجهيل، وتصميم الرعاية على مرحلتين في RSS 2027 (ملخص موسّع، ردود مستدعاة، ميثاق التمديد، الورقة النهائية)، والمراجعات الموقعة للأوراق المقبولة، وما تفعله الانتقائية أحادي المسار بتوقعات المراجعين."
 description_zh: "解释 RSS（Robotics: Science and Systems）的审稿机制：OpenReview 双盲流程、RSS 2027 两阶段 shepherding 设计（扩展摘要、受邀反驳、扩展章程与终稿）、录用论文署名评审，以及单轨制的选拔标准。"
 examples_zh:
   - "RSS 2027 的两阶段 shepherding 审稿具体怎么走？"
   - "RSS 的单轨会议录用标准对审稿人预期有什么影响？"
+examples_ar:
+  - "استخدم عملية مراجعة RSS لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة RSS على مشروعي الحالي"
 ---
 
 # RSS Review Process

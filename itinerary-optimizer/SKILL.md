@@ -1,5 +1,6 @@
 ---
 name: itinerary-optimizer
+name_ar: "محسّن خطط الرحلات"
 description: >-
   Efficiently route multi-stop trips with time management. Include
   transportation, restaurant/activity reservations timeline, and buffer time for
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - itinerary
   - optimizer
@@ -17,11 +19,15 @@ examples:
   - Use itinerary optimizer for this task
   - Help me apply itinerary optimizer to my current project
 name_zh: "行程路线优化"
+description_ar: "توجيه فعّال للرحلات متعددة المحطات مع إدارة الوقت. يشمل النقل، وجدولاً زمنياً لحجوزات المطاعم/الأنشطة، ووقتاً احتياطياً للعفوية."
 description_zh: >-
   为多站点行程优化路线与时间安排，规划交通、餐厅和活动预订时间线，并预留弹性缓冲和备选方案。
 examples_zh:
   - "帮我规划东京三天行程，优化路线并留出自由活动时间"
   - "安排一次五城自驾路线，标出餐厅预订和交通时间"
+examples_ar:
+  - "استخدم محسّن خطط الرحلات لهذه المهمة"
+  - "ساعدني في تطبيق محسّن خطط الرحلات على مشروعي الحالي"
 ---
 
 # Itinerary Optimizer

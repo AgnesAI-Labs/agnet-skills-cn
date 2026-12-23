@@ -1,5 +1,6 @@
 ---
 name: "soctheory-argument-development"
+name_ar: "تطوير الحجة في Sociological Theory"
 description: >-
   Use when stress-testing the reasoning of a Sociological Theory (ST) manuscript — turning stated propositions into a valid, warranted argument that survives rival theories and counter-cases. Develops and audits the argument; it does NOT define the concepts (soctheory-theory-construction) or bound the theory's domain (soctheory-boundary-conditions).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - argument
@@ -16,10 +18,14 @@ examples:
   - Use soctheory argument development for this task
   - Help me apply soctheory argument development to my current project
 name_zh: "《Sociological Theory》论证构建"
+description_ar: "استخدمه عند اختبار منطق مخطوطة في Sociological Theory (ST) بصرامة — تحويل الافتراضات المعلنة إلى حجة صالحة ومبرّرة تصمد أمام النظريات المنافسة والحالات المضادة. يطوّر الحجة ويدقّقها؛ ولا يعرّف المفاهيم (soctheory-theory-construction) أو يحدّ نطاق النظرية (soctheory-boundary-conditions)."
 description_zh: "检验《Sociological Theory》稿件的推理是否站得住：把命题转化为有效且有根据的论证，考察对竞争理论和非预期反例的回应，确保前提能推出结论；不负责概念界定或划定边界。"
 examples_zh:
   - "审稿人说我的命题推不出来，帮我按 ST 的论证标准逐条检查"
   - "帮我用反例和竞争理论检验这篇社会学理论论文的论证"
+examples_ar:
+  - "استخدم تطوير الحجة في Sociological Theory لهذه المهمة"
+  - "ساعدني في تطبيق تطوير الحجة في Sociological Theory على مشروعي الحالي"
 ---
 
 # Argument Development: Warrants, Rivals, Validity (soctheory-argument-development)

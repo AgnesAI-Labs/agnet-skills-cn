@@ -1,5 +1,6 @@
 ---
 name: "inventiones-mathematicae"
+name_ar: "استهداف Inventiones Mathematicae"
 description: >-
   Use when targeting Inventiones Mathematicae (Invent. Math.) or deciding whether a pure mathematics manuscript fits this Springer venue. Encodes the journal's fit, framing, proof standard, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - inventiones
   - mathematicae
@@ -15,10 +17,14 @@ examples:
   - Use inventiones mathematicae for this task
   - Help me apply inventiones mathematicae to my current project
 name_zh: "《Inventiones Mathematicae》期刊匹配"
+description_ar: "استخدم عند الاستهداف بمجلة Inventiones Mathematicae (Invent. Math.) أو تقرير ما إذا كانت مخطوطة رياضيات بحتة تناسب هذا المنبر من Springer. يرمّز ملاءمة المجلة، والتأطير، ومعيار البرهان، والأسلوب الداخلي، وإعادة الفحص الرسمي عند التقديم، ومعايير الرفض المكتبي."
 description_zh: "判断纯数学稿件是否适合投 Springer 的 Inventiones Mathematicae：要求新定理具有广泛数学重要性且证明完全严谨，并核对期刊定位、证明标准、写作体例、官方投稿要求和直接拒稿风险。"
 examples_zh:
   - "我的代数几何新定理适合投 Inventiones Mathematicae 吗？"
   - "按 Inventiones 的严谨标准帮我评估这篇纯数学论文的贡献和写作"
+examples_ar:
+  - "استخدم استهداف Inventiones Mathematicae لهذه المهمة"
+  - "ساعدني في تطبيق استهداف Inventiones Mathematicae على مشروعي الحالي"
 ---
 
 # Inventiones Mathematicae (inventiones-mathematicae)

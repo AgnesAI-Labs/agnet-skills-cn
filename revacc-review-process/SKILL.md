@@ -1,5 +1,6 @@
 ---
 name: "revacc-review-process"
+name_ar: "RAST — عملية المراجعة"
 description: >-
   Use when calibrating expectations for the Review of Accounting Studies (RAST) review cycle — its fast, first-round-decision culture, double-blind process, the RAST Conference path, and when to consider a sibling venue. Sets expectations and strategy; it does not run the submission preflight (revacc-submission) or draft the response letter (revacc-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - review
@@ -16,10 +18,14 @@ examples:
   - Use revacc review process for this task
   - Help me apply revacc review process to my current project
 name_zh: "《Review of Accounting Studies》审稿流程"
+description_ar: "يُستخدم عند معايرة التوقعات لدورة المراجعة في Review of Accounting Studies (RAST) — ثقافتها السريعة لقرارات الجولة الأولى، والعملية المزدوجة التعمية، ومسار مؤتمر RAST، ومتى ينبغي التفكير في منبر شقيق. يضبط التوقعات والاستراتيجية؛ ولا يجري الفحص النهائي للإرسال (revacc-submission) ولا يصوغ خطاب الرد (revacc-rebuttal)."
 description_zh: "了解《Review of Accounting Studies》（RAST）的审稿文化并规划投稿：该刊以快速、多在首轮直接给出录用或拒稿决定著称，流程为双盲评审，另有 RAST Conference 通道，可据此与 TAR、JAR、JAE、CAR 等同类期刊做取舍。"
 examples_zh:
   - "RAST 是不是通常首轮就决定录拒？帮我理解它的审稿节奏再决定投不投"
   - "我的稿子适合走 RAST Conference 还是常规投稿？跟 TAR、JAR 比哪个流程更合适？"
+examples_ar:
+  - "استخدم RAST — عملية المراجعة لهذه المهمة"
+  - "ساعدني في تطبيق RAST — عملية المراجعة على مشروعي الحالي"
 ---
 
 # Review Process (revacc-review-process)

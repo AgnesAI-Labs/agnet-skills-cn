@@ -1,5 +1,6 @@
 ---
 name: "etp-tables-figures"
+name_ar: "جداول وأشكال ETP"
 description: >-
   Use when building the exhibits for an Entrepreneurship Theory and Practice (ETP) manuscript — results tables, the theoretical/mechanism model figure, and (for qualitative work) the Gioia data structure, in APA style.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use etp tables figures for this task
   - Help me apply etp tables figures to my current project
 name_zh: "《Entrepreneurship Theory and Practice》图表制作"
+description_ar: "استخدمه عند بناء المعروضات لمخطوطة Entrepreneurship Theory and Practice (ETP) — جداول النتائج، وشكل النموذج النظري/الميكانيزمي، و(للأعمال النوعية) بنية بيانات Gioia، بأسلوب APA."
 description_zh: "按 APA 规范设计 ETP 的结果表、理论模型图和定性研究的数据结构图（如 Gioia 一阶到二阶结构），让系数表简洁可读，同时呈现效应量与置信区间而非只堆显著性星号。"
 examples_zh:
   - "帮我重做 ETP 论文的结果表，加上效应量和置信区间"
   - "定性论文缺少 Gioia 数据结构图，该怎么画一版？"
+examples_ar:
+  - "استخدم جداول وأشكال ETP لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال ETP على مشروعي الحالي"
 ---
 
 # Tables & Figures (etp-tables-figures)

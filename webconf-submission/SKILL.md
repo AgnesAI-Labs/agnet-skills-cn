@@ -1,5 +1,6 @@
 ---
 name: "webconf-submission"
+name_ar: "التقديم إلى مؤتمر WWW"
 description: >-
   Use when auditing a Web Conference (WWW) research-tracks submission before the abstract or full-paper deadline, covering track choice among the ten research tracks, the single-PDF 8+references+appendix page arithmetic within 12 pages, EasyChair profile completeness, the author-list freeze, the 7-submission cap, and double-blind checks.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use webconf submission for this task
   - Help me apply webconf submission to my current project
 name_zh: "WWW 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم إلى مسارات البحث في مؤتمر الويب (WWW) قبل موعد الملخص أو الورقة الكاملة، ويغطي اختيار المسار من بين مسارات البحث العشرة، وحساب الصفحات 8 + المراجع + الملحق داخل PDF واحد لا يتجاوز 12 صفحة، واكتمال ملف EasyChair، وتجميد قائمة المؤلفين، وسقف 7 تقديمات، وفحوص التعمية المزدوجة."
 description_zh: "在 WWW 摘要或全文截止前审查研究 track 投稿：十个 track 的取舍、单 PDF 12 页内正文 8 页加参考文献与附录的页数账、EasyChair 资料完整、作者名单锁定、7 篇投稿上限和双盲自查。"
 examples_zh:
   - "下周三就是 WWW 摘要截止，帮我查一下作者名单锁定和 12 页页数规则有没有踩线"
   - "我的论文适合投 WWW 十个研究 track 里的哪一个，另外 7 篇投稿上限怎么算"
+examples_ar:
+  - "استخدم التقديم إلى مؤتمر WWW لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى مؤتمر WWW على مشروعي الحالي"
 ---
 
 # Web Conference Submission

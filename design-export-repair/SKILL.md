@@ -1,5 +1,6 @@
 ---
 name: design-export-repair
+name_ar: "إصلاح تصدير التصاميم"
 description: >-
   Fixes broken decks/PDFs exported from Claude's "Design" feature (or similar AI
   deck generators) — cut-off or clipped text, wrong/substituted fonts, and
@@ -20,6 +21,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - design
   - export
@@ -28,11 +30,15 @@ examples:
   - Use design export repair for this task
   - Help me apply design export repair to my current project
 name_zh: "设计导出修复"
+description_ar: "يصلح العروض/ملفات PDF المعطوبة المصدّرة من ميزة «Design» في Claude (أو مولّدات عروض AI مشابهة) — نص مقطوع أو مقصوص، وخطوط خاطئة/مستبدلة، وبنية حزمة .pptx تالفة لا تظهر إلا عند التصدير إلى PDF لا أثناء العرض في التطبيق. استخدم هذه المهارة كلما رفع المستخدم zip أو .pptx أو .pdf مصدّرًا من Claude Design (أو ذكر تصدير «Design» أو عرضًا مولّدًا بالذكاء الاصطناعي أو عرض شرائح/PDF مولّدًا) وأبلغ أنه يبدو معطوبًا أو خاطئًا أو مقطوعًا أو مشوّشًا أو مختلفًا عن الأصل عند الفتح أو الطباعة أو التحويل إلى PDF — حتى لو لم يستخدم كلمة «repair» أو يسمِّ العيب. تفعّل أيضًا لطلبات عامة مثل «my exported PDF/deck is broken, help fix it» عندما يكون الملف واضحًا من إنتاج أداة تصميم/عروض AI لا من تأليف يدوي. تُنتج .pptx مُصلحًا ما يزال قابلًا للتحرير وPDF نظيفًا، وتقريرًا بما كان خاطئًا بالتحديد وما تغيّر."
 description_zh: >-
   修复从 Claude Design 等 AI 演示文稿工具导出的 .pptx 或 PDF 中的文字截断、字体替换和包结构损坏等问题，输出可编辑的 .pptx、干净的 PDF 以及缺陷说明报告。
 examples_zh:
   - "从 Claude Design 导出的 PPT 转成 PDF 后文字被截断了，帮我修一下。"
   - "这份 AI 生成的幻灯片打开后字体不对、排版错乱，帮我检查并修复。"
+examples_ar:
+  - "استخدم إصلاح تصدير التصاميم لهذه المهمة"
+  - "ساعدني في تطبيق إصلاح تصدير التصاميم على مشروعي الحالي"
 ---
 
 # Design export repair

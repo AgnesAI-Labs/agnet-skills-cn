@@ -1,5 +1,6 @@
 ---
 name: llamafactory
+name_ar: "ضبط النماذج بـ LLaMA-Factory"
 description: >-
   Fine-tunes open large language and vision-language models from YAML config
   files, with LoRA, QLoRA or full training, through the llamafactory-cli
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - fine-tuning
   - lora
@@ -25,11 +27,15 @@ examples:
   - Use llamafactory for this task
   - Help me apply llamafactory to my current project
 name_zh: "LLaMA-Factory 命令行微调"
+description_ar: "يضبط بدقة نماذج لغوية ورؤية-لغوية كبيرة مفتوحة من ملفات إعداد YAML، بـ LoRA أو QLoRA أو تدريب كامل، عبر أمر llamafactory-cli. استخدمه عندما يُطلب «ضبط Qwen بدقة بـ LoRA» أو «تدريب نموذج على مجموعة تعليماتي» أو «دمج محول LoRA» أو «التحدث مع نموذجي المضبوط» أو «تقديم نموذج مضبوط عبر واجهة API متوافقة مع OpenAI» أو «استخدام LLaMA-Factory». يغطي تسجيل dataset_info.json وأوامر train/chat/export/api/webui وتكميم QLoRA والإطلاق متعدد وحدات GPU."
 description_zh: >-
   通过 llamafactory-cli 和 YAML 配置文件微调开源大语言模型与视觉语言模型，支持 LoRA、QLoRA 或全量训练，并提供对话、合并适配器、导出和 OpenAI 兼容 API 服务等命令。
 examples_zh:
   - "写一份 llamafactory-cli 的 YAML 配置，用 LoRA 微调 Qwen 数据集"
   - "微调完的 LoRA 适配器怎么合并回原模型并用 API 对外提供服务？"
+examples_ar:
+  - "استخدم ضبط النماذج بـ LLaMA-Factory لهذه المهمة"
+  - "ساعدني في تطبيق ضبط النماذج بـ LLaMA-Factory على مشروعي الحالي"
 ---
 
 # LlamaFactory — Config-driven fine-tuning for 100+ LLMs and VLMs

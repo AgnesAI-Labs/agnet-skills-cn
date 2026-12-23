@@ -1,5 +1,6 @@
 ---
 name: "restud-tables-figures"
+name_ar: "REStud — الجداول والأشكال"
 description: >-
   Use when the exhibits in a The Review of Economic Studies (REStud) manuscript need to be made publication-grade — regression tables that are oversized or footnote-bloated, or figures that do not carry the result. Finalizes exhibits to REStud house standard; does not run the underlying analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use restud tables figures for this task
   - Help me apply restud tables figures to my current project
 name_zh: "《The Review of Economic Studies》图表制作"
+description_ar: "يُستخدم عند الحاجة إلى إخراج المعروضات في مخطوطة The Review of Economic Studies (REStud) بمستوى النشر — جداول الانحدار المفرطة الحجم أو المثقلة بالحواشي، أو الأشكال التي لا تحمل النتيجة. ينهي المعروضات وفق المعيار الداخلي لـ REStud؛ ولا يجري التحليل الأساسي."
 description_zh: "把《The Review of Economic Studies》（REStud）稿件的图表打磨到发表水准：精简列数过多的回归表、去掉堆砌脚注，让图真正承载核心结果，并确保每幅图能对应到存档代码中的具体行，辅助图表放进在线附录。不重跑底层分析。"
 examples_zh:
   - "帮我把 REStud 回归表精简到读者能记住的列数，并把重点结果改成图"
   - "我的图没有自含注释、还是 PNG，按 REStud 标准该怎么改？"
+examples_ar:
+  - "استخدم REStud — الجداول والأشكال لهذه المهمة"
+  - "ساعدني في تطبيق REStud — الجداول والأشكال على مشروعي الحالي"
 ---
 
 # REStud Tables & Figures (restud-tables-figures)

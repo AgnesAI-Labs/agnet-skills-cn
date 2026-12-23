@@ -1,5 +1,6 @@
 ---
 name: flowio
+name_ar: "ملفات تدفق الخلايا بـ FlowIO"
 description: >-
   Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1
   files with FlowIO. Use for low-level FCS metadata and channel inspection,
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - flowio
 examples:
   - Use flowio for this task
   - Help me apply flowio to my current project
 name_zh: "FlowIO FCS 文件读写"
+description_ar: "يقرأ ويفحص ويكتب ملفات Flow Cytometry Standard (FCS) الإصدارات 2.0 و3.0 و3.1 عبر FlowIO. يُستخدم لفحص البيانات الوصفية والقنوات منخفضة المستوى لـ FCS، واستخراج أحداث NumPy، والملفات متعددة مجموعات البيانات، وتصدير الجداول، وإنشاء FCS 3.1؛ استخدم FlowKit للتعويض وتحويلات التدفق الخلوي والتقييم (gating) ومساحات عمل FlowJo."
 description_zh: >-
   用 FlowIO 读写流式细胞术标准 FCS 2.0、3.0、3.1 文件，支持查看 HEADER、TEXT 和通道元数据、以 NumPy 数组提取事件数据、处理多数据集文件、导出表格和创建 FCS 3.1 文件。
 examples_zh:
   - "帮我读取这个 FCS 文件的通道元数据并把事件数据导出成表格"
   - "这个 FCS 3.1 文件里有多个数据集，怎么逐个检查并提取"
+examples_ar:
+  - "استخدم ملفات تدفق الخلايا بـ FlowIO لهذه المهمة"
+  - "ساعدني في تطبيق ملفات تدفق الخلايا بـ FlowIO على مشروعي الحالي"
 ---
 
 # FlowIO

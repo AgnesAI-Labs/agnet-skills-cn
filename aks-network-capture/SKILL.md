@@ -1,17 +1,23 @@
 ---
 name: aks-network-capture
+name_ar: "التقاط الشبكة في AKS"
 name_zh: "AKS 抓包取证"
+description_ar: "يجمع التقاطات حزم محدودة من عقد AKS وتهيئة شبكة Azure لأدلة على مستوى السلك. متى تُستخدم: «capture packets on an AKS node» أو «take a pcap» أو «run tcpdump on AKS» أو «prove where packets drop». يُستخدم لنية صريحة بالتقاط الحزم بعد التشخيص للقراءة فقط، لا لاستكشاف أخطاء اتصال AKS أو الدخول العامة."
 description: "Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: \"capture packets on an AKS node\", \"take a pcap\", \"run tcpdump on AKS\", \"prove where packets drop\". Use for explicit packet-capture intent after read-only diagnostics, not general AKS connectivity or ingress troubleshooting."
 description_zh: "从 AKS 节点和 Azure 网络配置收集有边界的抓包数据，提供线级证据证明丢包位置。在只读诊断后明确需要抓包取证时使用，不适合一般连通性排查。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Capture packets on an AKS node"
   - "Run tcpdump to prove where packets drop"
 examples_zh:
   - "在 AKS 节点上抓包"
   - "用 tcpdump 取证丢包发生在哪一段"
+examples_ar:
+  - "التقط الحزم على عقدة AKS"
+  - "شغّل tcpdump لإثبات أين تُسقط الحزم"
 author: Microsoft
 version: 1.0.1
 tags:

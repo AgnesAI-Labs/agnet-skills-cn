@@ -1,5 +1,6 @@
 ---
 name: "sf-submission"
+name_ar: "إرسال المخطوطات إلى Social Forces"
 description: >-
   Use when running the final pre-submission preflight for Social Forces (SF) via ScholarOne Manuscript Central — double-anonymized preparation with a separate title page, the reference-inclusive 10,000-word cap, the 10 tables-and-figure-panels limit, Chicago 17th author-date, the data availability statement, ORCID, and the $50 processing fee. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use sf submission for this task
   - Help me apply sf submission to my current project
 name_zh: "《Social Forces》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل الإرسال إلى Social Forces (SF) عبر ScholarOne Manuscript Central — إعداد مزدوج التعمية بصفحة عنوان منفصلة، وحد 10,000 كلمة شاملة المراجع، وحد 10 جداول وألواح أشكال، ونمط Chicago الطبعة 17 مؤلف-تاريخ، وبيان توافر البيانات، وORCID، ورسوم المعالجة 50 دولارًا. فحوص نهائية ولا يصوغ المحتوى."
 description_zh: "在 ScholarOne 上对《Social Forces》稿件做提交前检查，核对双匿名与单独标题页、含参考文献1万字上限、10个图表面板、Chicago 第17版作者-年份制、数据可得性声明、ORCID 和50美元处理费。"
 examples_zh:
   - "投稿 Social Forces 前帮我做最终检查：字数、图表数、Chicago 格式和匿名页"
   - "核对 Social Forces 的 ScholarOne 投稿清单，包括50美元处理费和 ORCID"
+examples_ar:
+  - "استخدم إرسال المخطوطات إلى Social Forces لهذه المهمة"
+  - "ساعدني في تطبيق إرسال المخطوطات إلى Social Forces على مشروعي الحالي"
 ---
 
 # Submission Preflight (sf-submission)

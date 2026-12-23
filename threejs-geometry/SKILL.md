@@ -1,5 +1,6 @@
 ---
 name: threejs-geometry
+name_ar: "هندسة Three.js"
 description: >-
   Creating and shaping three.js geometry: built-in shapes, 3D text, vertex
   buffers and attributes, merging, instancing, batching, point clouds and lines,
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - geometry
@@ -18,11 +20,15 @@ examples:
   - Use threejs geometry for this task
   - Help me apply threejs geometry to my current project
 name_zh: "Three.js 几何体"
+description_ar: "إنشاء هندسة three.js وتشكيلها: الأشكال المدمجة، والنص ثلاثي الأبعاد، ومخازن الرؤوس وسماتها، والدمج، والنسخ المتطابق، والتجميع، وسحب النقاط والخطوط، على WebGL أو بـ WebGPU وTSL. يُستخدم عند بناء أشكال أو نصوص ثلاثية الأبعاد، أو بيانات رؤوس مخصصة، أو شبكات مخصصة، أو شبكات متعددة النسخ، أو سحب النقاط."
 description_zh: >-
   创建和处理 three.js 几何体，包括内置形状、3D 文字、顶点缓冲与属性、合并、实例化、批处理、点云和线条，支持 WebGL 与 WebGPU/TSL。
 examples_zh:
   - "帮我用 three.js 的 BufferGeometry 自定义一个顶点数据的网格"
   - "场景里要渲染几千棵树，帮我把几何体改成实例化网格"
+examples_ar:
+  - "استخدم هندسة Three.js لهذه المهمة"
+  - "ساعدني في تطبيق هندسة Three.js على مشروعي الحالي"
 ---
 
 # Three.js Geometry

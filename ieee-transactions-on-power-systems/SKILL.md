@@ -1,5 +1,6 @@
 ---
 name: "ieee-transactions-on-power-systems"
+name_ar: "مجلة TPWRS"
 description: >-
   Use when targeting IEEE Transactions on Power Systems (TPWRS) or deciding whether an electric-power-systems manuscript fits this venue. Encodes the journal's fit, the methodology-plus-case-study bar, the standard-test-system expectation, the power-system-vs-power-electronics routing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -17,10 +19,14 @@ examples:
   - Use ieee transactions on power systems for this task
   - Help me apply ieee transactions on power systems to my current project
 name_zh: "《IEEE Transactions on Power Systems》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Power Systems (TPWRS) أو عند تحديد ما إذا كانت مخطوطة أنظمة الطاقة الكهربائية تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار المنهجية + دراسة الحالة، وتوقع نظام الاختبار القياسي، وتوجيه أنظمة الطاقة مقابل إلكترونيات الطاقة، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "评估电力系统论文是否适合投 IEEE 电力系统汇刊（TPWRS），要求系统级方法论贡献并在标准测试系统或真实电网算例上对照有意义基线验证，覆盖电网运行、稳定、市场与新能源接入。"
 examples_zh:
   - "我的配电网优化调度论文投 IEEE TPWRS 合适吗？"
   - "按 TPWRS 的标准检查这篇电力市场论文的算例和基线"
+examples_ar:
+  - "استخدم مجلة TPWRS لهذه المهمة"
+  - "ساعدني في تطبيق مجلة TPWRS على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Power Systems (ieee-transactions-on-power-systems)

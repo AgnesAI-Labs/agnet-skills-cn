@@ -1,5 +1,6 @@
 ---
 name: "telnyx-video-go"
+name_ar: "الفيديو — Go SDK"
 description: >-
   Create and manage video rooms for real-time video communication and conferencing. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - video
@@ -16,10 +18,14 @@ examples:
   - Use telnyx video go for this task
   - Help me apply telnyx video go to my current project
 name_zh: "Telnyx 视频会议室（Go）"
+description_ar: "أنشئ وأدِر غرف الفيديو للتواصل المرئي الفوري والمؤتمرات. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "通过 Go SDK 管理 Telnyx 视频会议室资源，支持创建房间、查询房间状态、更新配置和删除，适用于视频会议与实时通话场景。"
 examples_zh:
   - "用 Go SDK 创建一个 Telnyx 视频会议室并打印房间 ID"
   - "Go 里怎么列出并更新 Telnyx 视频房间"
+examples_ar:
+  - "استخدم الفيديو — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق الفيديو — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

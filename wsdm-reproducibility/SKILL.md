@@ -1,5 +1,6 @@
 ---
 name: "wsdm-reproducibility"
+name_ar: "قابلية إعادة إنتاج أبحاث WSDM"
 description: >-
   Use when hardening the reproducibility of a WSDM paper built on logs, graphs, or user-interaction data - provenance of behavioral datasets, temporal split discipline, click-bias assumptions, seed and variance reporting, privacy-preserving release, and honesty tiers for results no outsider can rerun.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use wsdm reproducibility for this task
   - Help me apply wsdm reproducibility to my current project
 name_zh: "WSDM 可复现性"
+description_ar: "يُستخدم عند تحصين قابلية إعادة إنتاج ورقة WSDM المبنية على السجلات أو الرسوم البيانية أو بيانات تفاعل المستخدمين — منشأ مجموعات البيانات السلوكية، وانضباط التقسيم الزمني، وافتراضات تحيز النقر، والإبلاغ عن البذور والتباين، والإصدار الحافظ للخصوصية، ومستويات الصدق للنتائج التي لا يستطيع أي طرف خارجي إعادة تشغيلها."
 description_zh: "针对基于日志、图或用户交互数据的 WSDM 论文强化可复现性：行为数据来源记录、时序划分纪律、点击偏差假设、随机种子与方差报告、隐私保护发布，以及外部无法重跑时的诚实分级。"
 examples_zh:
   - "我的 WSDM 论文用的是搜索日志，帮我把数据来源、时间切分和随机种子报告补全"
   - "交互数据涉及隐私，帮我设计可公开的发布方式和结果复现的诚实分级"
+examples_ar:
+  - "استخدم قابلية إعادة إنتاج أبحاث WSDM لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة إنتاج أبحاث WSDM على مشروعي الحالي"
 ---
 
 # WSDM Reproducibility

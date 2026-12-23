@@ -1,5 +1,6 @@
 ---
 name: "acm-mobisys"
+name_ar: "ACM MobiSys"
 description: >-
   Use when targeting ACM MobiSys (MobiSys) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for mobile systems.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - mobisys
@@ -15,10 +17,14 @@ examples:
   - Use acm mobisys for this task
   - Help me apply acm mobisys to my current project
 name_zh: "ACM MobiSys 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM MobiSys (MobiSys) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للأنظمة المتنقلة."
 description_zh: "移动与嵌入式系统、感知、可穿戴、边缘计算及移动应用方向的 ACM MobiSys 投稿判断：强调制品和测量能经受真实设备约束，并给出贡献定位、证据门槛、投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇手机端低功耗推理系统论文适不适合投 MobiSys？"
   - "帮我按 MobiSys 的要求检查这篇可穿戴系统论文的功耗和真实设备测量"
+examples_ar:
+  - "استخدم ACM MobiSys لهذه المهمة"
+  - "ساعدني في تطبيق ACM MobiSys على مشروعي الحالي"
 ---
 
 # ACM MobiSys (MobiSys)

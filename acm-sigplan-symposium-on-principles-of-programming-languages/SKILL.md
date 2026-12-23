@@ -1,5 +1,6 @@
 ---
 name: "acm-sigplan-symposium-on-principles-of-programming-languages"
+name_ar: "مؤتمر POPL"
 description: >-
   Use when targeting ACM SIGPLAN Symposium on Principles of Programming Languages (POPL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for programming languages flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigplan
@@ -19,10 +21,14 @@ examples:
   - Use acm sigplan symposium on principles of programming languages for this task
   - Help me apply acm sigplan symposium on principles of programming languages to my current project
 name_zh: "ACM SIGPLAN POPL 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGPLAN Symposium on Principles of Programming Languages (POPL) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للغات البرمجة (الحدث الرائد)."
 description_zh: "面向编程语言理论旗舰会议 ACM SIGPLAN POPL，评估类型系统、语义、验证、逻辑与形式推理等以证明为核心的稿件，关注形式贡献是否精确、意义是否清晰，并提供投稿检查与桌拒风险提示。"
 examples_zh:
   - "这篇程序逻辑论文投 POPL 的匹配度如何？"
   - "POPL 投稿前帮我检查一下定理陈述和形式化贡献"
+examples_ar:
+  - "استخدم مؤتمر POPL لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر POPL على مشروعي الحالي"
 ---
 
 # ACM SIGPLAN Symposium on Principles of Programming Languages (POPL)

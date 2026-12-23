@@ -1,5 +1,6 @@
 ---
 name: ai-debt-detector
+name_ar: "كاشف الديون التقنية للذكاء الاصطناعي"
 description: >-
   Use after generating code, after accepting AI suggestions, or when reviewing
   AI-written modules. Also use when code works but feels brittle, when error
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ai
   - debt
@@ -20,11 +22,15 @@ examples:
   - Use ai debt detector for this task
   - Help me apply ai debt detector to my current project
 name_zh: "AI 代码债检测"
+description_ar: "يُستخدم بعد توليد الشيفرة، أو بعد قبول اقتراحات الذكاء الاصطناعي، أو عند مراجعة وحدات كتبها الذكاء الاصطناعي. يُستخدم أيضًا عندما تعمل الشيفرة لكنها تبدو هشة، أو تبدو معالجة الأخطاء ضعيفة، أو يُشتبه بموارد يتيمة أو تنظيف ناقص، أو يدّعي الوكيل الإنجاز بينما قد يوجد دين خفي. يلتقط أنماط الفشل المحددة التي ينتجها وكلاء الذكاء الاصطناعي ولا ينتجها البشر."
 description_zh: >-
   在 AI 生成代码或采纳 AI 建议后做定向审计，排查缺少错误处理、资源泄漏、失败模式被忽略、臆造依赖包和架构悄悄漂移等 AI 代理特有的技术债，适用于合并 AI 代码前的检查。
 examples_zh:
   - "这段是 AI 刚生成的同步代码，帮我检查有没有缺失的错误处理和未关闭的连接"
   - "合并这个 AI 写的模块前做一次代码债扫描，重点看孤儿资源和被吞掉的异常"
+examples_ar:
+  - "استخدم كاشف الديون التقنية للذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق كاشف الديون التقنية للذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Debt Detector

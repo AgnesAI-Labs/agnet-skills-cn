@@ -1,5 +1,6 @@
 ---
 name: "cikm-artifact-evaluation"
+name_ar: "تقييم مخرجات CIKM"
 description: >-
   Use when packaging the code, datasets, knowledge graphs, prompts, and demo systems around a CIKM paper — choosing the artifact form per track (research, applied, resource, demo), meeting the resource track's reuse-and-documentation bar, and staging anonymous review artifacts into citable public releases.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use cikm artifact evaluation for this task
   - Help me apply cikm artifact evaluation to my current project
 name_zh: "CIKM 产物评估"
+description_ar: "تُستخدم عند تجهيز الكود ومجموعات البيانات والرسوم المعرفية والمطالبات وأنظمة العرض التجريبي حول ورقة CIKM — اختيار شكل المخرجات حسب المسار (research، applied، resource، demo)، وتلبية معيار إعادة الاستخدام والتوثيق لمسار الموارد، وتحويل مخرجات المراجعة المجهولة إلى إصدارات عامة قابلة للاستشهاد."
 description_zh: "面向 CIKM 论文规划代码、数据集、知识图谱、提示词和演示系统的制品形态，区分 research、applied、resource、demo 四条 track 的评估门槛，并指导把匿名评审制品转为可引用的公开发布。"
 examples_zh:
   - "我的 CIKM resource track 论文要怎么打包数据集和代码才满足复用与文档要求？"
   - "帮我把这篇 CIKM 投稿的匿名代码仓库整理成录用后可公开引用的 artifact"
+examples_ar:
+  - "استخدم تقييم مخرجات CIKM لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات CIKM على مشروعي الحالي"
 ---
 
 # CIKM Artifact Evaluation

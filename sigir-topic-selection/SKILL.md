@@ -1,5 +1,6 @@
 ---
 name: "sigir-topic-selection"
+name_ar: "اختيار موضوع SIGIR"
 description: >-
   Use when deciding whether a project belongs at SIGIR and in which of its tracks — testing whether retrieval is the contribution or the plumbing, forking across full/short/resources/reproducibility/perspectives/industry, and routing misfits to ECIR, CIKM, WSDM, CHIIR, ICTIR, RecSys, TheWebConf, or NLP/ML venues.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use sigir topic selection for this task
   - Help me apply sigir topic selection to my current project
 name_zh: "ACM SIGIR 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان المشروع ينتمي إلى SIGIR وفي أي مسار — اختبار ما إذا كان الاسترجاع هو المساهمة أم البنية الداعمة، والتفرع بين الكامل والقصير والموارد وقابلية التكرار والمنظورات والصناعة، وتوجيه ما لا يناسب إلى ECIR أو CIKM أو WSDM أو CHIIR أو ICTIR أو RecSys أو TheWebConf أو أماكن NLP/ML."
 description_zh: "判断项目是否属于 SIGIR 及应投哪个轨道，检验检索是贡献本身还是支撑工具，在全篇、短文、资源、可复现、观点和工业轨道间取舍，并把不匹配工作分流到 ECIR、CIKM、WSDM、CHIIR 等会议。"
 examples_zh:
   - "这个检索增强方法适合投 SIGIR 哪个轨道？"
   - "帮我判断项目该投 SIGIR 还是 ECIR 或 CIKM"
+examples_ar:
+  - "استخدم اختيار موضوع SIGIR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Topic Selection

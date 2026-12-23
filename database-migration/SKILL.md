@@ -1,5 +1,6 @@
 ---
 name: database-migration
+name_ar: "ترحيل قواعد البيانات"
 description: >-
   Execute database migrations across ORMs and platforms with zero-downtime
   strategies, data transformation, and rollback procedures. Use when migrating
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - database
   - migration
@@ -18,11 +20,15 @@ examples:
   - Use database migration for this task
   - Help me apply database migration to my current project
 name_zh: "数据库迁移"
+description_ar: "نفّذ ترحيلات قواعد البيانات عبر ORMs والمنصات باستراتيجيات انقطاع صفري وتحويل البيانات وإجراءات التراجع. استخدمه عند ترحيل قواعد البيانات، أو تغيير المخططات، أو إجراء تحويلات بيانات، أو تنفيذ استراتيجيات نشر بانقطاع صفري."
 description_zh: >-
   跨 Sequelize、TypeORM、Prisma 等 ORM 和平台执行数据库迁移，包含零停机策略、数据转换、重命名列、修改列类型以及基于事务和检查点的回滚方案。
 examples_zh:
   - "用 Prisma 写一个零停机的迁移，把 users 表的 nickname 列重命名"
   - "从 Sequelize 迁移到 TypeORM，并准备回滚方案"
+examples_ar:
+  - "استخدم ترحيل قواعد البيانات لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل قواعد البيانات على مشروعي الحالي"
 ---
 
 # Database Migration

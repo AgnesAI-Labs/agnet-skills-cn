@@ -1,5 +1,6 @@
 ---
 name: husky
+name_ar: "Husky"
 description: >-
   Runs scripts on Git hooks from a project's repository with Husky, so linters,
   formatters, tests and commit-message checks run before every commit or push.
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - husky
   - git-hooks
@@ -21,11 +23,15 @@ examples:
   - Use husky for this task
   - Help me apply husky to my current project
 name_zh: "Husky Git 钩子管理"
+description_ar: "يشغّل نصوصًا على خطافات Git من مستودع المشروع باستخدام Husky، لتشغيل المدققات والمنسّقات والاختبارات وفحوص رسائل commit قبل كل commit أو push. استخدمه عندما يطلب المستخدم تشغيل المدققات قبل commit، أو التحقق من رسائل commit، أو تشغيل الاختبارات قبل push، أو إعداد خطافات Git لفريق، أو تخطي خطافات Husky في CI."
 description_zh: >-
   Husky 把 Git 钩子以仓库内的 shell 脚本形式统一管理，让每次提交和推送前自动运行 lint、格式化、测试和提交信息校验，适合团队统一钩子配置以及在 CI 中跳过钩子等场景。
 examples_zh:
   - "配置 Husky，在每次提交前对暂存文件运行 ESLint 和 Prettier"
   - "我的 package.json 在 frontend 目录但 Git 根目录在上一级，Husky 钩子该怎么配"
+examples_ar:
+  - "استخدم Husky لهذه المهمة"
+  - "ساعدني في تطبيق Husky على مشروعي الحالي"
 ---
 
 # Husky

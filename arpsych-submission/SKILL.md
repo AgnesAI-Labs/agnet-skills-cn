@@ -1,5 +1,6 @@
 ---
 name: "arpsych-submission"
+name_ar: "تقديم ARPsych"
 description: >-
   Use when running the final delivery preflight for a commissioned Annual Review of Psychology (ARPsych) review via the Annual Reviews production system — disclosures, reference/format compliance, figure permissions, length, and the transparency of any embedded meta-analysis. Final checks; it does not draft content or handle the post-review revision (arpsych-revision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use arpsych submission for this task
   - Help me apply arpsych submission to my current project
 name_zh: "《Annual Review of Psychology》交付检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي للتسليم لمراجعة مكلّفة في Annual Review of Psychology (ARPsych) عبر نظام إنتاج Annual Reviews — الإفصاحات والامتثال للمراجع/التنسيق وأذونات الأشكال والطول وشفافية أي تحليل تلوي مضمّن. فحوصات نهائية؛ ولا يصوغ المحتوى أو يتعامل مع مراجعة ما بعد المراجعة (arpsych-revision)."
 description_zh: "通过 Annual Reviews 制作系统交付《Annual Review of Psychology》约稿综述前的最终检查：披露声明、参考文献与格式合规、图件授权、篇幅，以及任何嵌入元分析的透明性要求。"
 examples_zh:
   - "心理学年度评论综述要交付了，帮我按 Annual Reviews 要求检查声明、文献和图片授权"
   - "我的综述里有一个元分析，交付前需要准备哪些透明性材料？"
+examples_ar:
+  - "استخدم تقديم ARPsych لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ARPsych على مشروعي الحالي"
 ---
 
 # Delivery Preflight (arpsych-submission)

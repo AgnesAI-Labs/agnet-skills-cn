@@ -1,5 +1,6 @@
 ---
 name: "detecting-pass-the-hash-attacks"
+name_ar: "كشف هجمات Pass-the-Hash"
 description: >-
   Detect Pass-the-Hash (T1550.002) attacks by analyzing NTLM authentication patterns, flagging Type 3 logons using NTLM where Kerberos would be expected, and correlating with credential-dumping indicators. Use when threat hunting for lateral movement via stolen NTLM hashes, triaging EDR/SIEM alerts on suspicious NTLM logons, scoping compromise during incident response, or validating detection coverage in a purple team exercise.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - pass
   - hash
@@ -16,10 +18,14 @@ examples:
   - Use detecting pass the hash attacks for this task
   - Help me apply detecting pass the hash attacks to my current project
 name_zh: "Pass-the-Hash 攻击检测"
+description_ar: "اكتشف هجمات Pass-the-Hash (T1550.002) بتحليل أنماط مصادقة NTLM، والإشارة إلى عمليات تسجيل الدخول من النوع 3 باستخدام NTLM حيث كان Kerberos متوقعًا، وربطها بمؤشرات تفريغ بيانات الاعتماد. استخدمها عند صيد التهديدات للحركة الجانبية عبر تجزئات NTLM المسروقة، أو فرز تنبيهات EDR/SIEM حول عمليات دخول NTLM مشبوهة، أو تحديد نطاق الاختراق أثناء الاستجابة للحوادث، أو التحقق من تغطية الكشف في تمرين الفريق الأرجواني."
 description_zh: "分析 NTLM 认证模式，标记本应用 Kerberos 却出现 NTLM 的 Type 3 登录，并结合凭据转储指标检测利用窃取哈希进行横向移动的 Pass-the-Hash 攻击（T1550.002）。"
 examples_zh:
   - "找出本该用 Kerberos 认证却出现 NTLM Type 3 登录的可疑主机"
   - "用 NTLM 登录事件和凭据转储迹象关联，判断是否存在 Pass-the-Hash 横向移动"
+examples_ar:
+  - "استخدم كشف هجمات Pass-the-Hash لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات Pass-the-Hash على مشروعي الحالي"
 ---
 
 # Detecting Pass The Hash Attacks

@@ -1,5 +1,6 @@
 ---
 name: ciso-advisor
+name_ar: "مستشار أمن المعلومات"
 description: >-
   Use for security leadership decisions: a security program, budget
   justification in dollars, SOC 2 vs ISO 27001 vs HIPAA roadmap, or board
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - ciso
   - advisor
@@ -18,11 +20,15 @@ examples:
   - Use ciso advisor for this task
   - Help me apply ciso advisor to my current project
 name_zh: "CISO 安全顾问"
+description_ar: "تُستخدم لقرارات قيادة الأمان: برنامج أمان، وتبرير الميزانية بالدولار، وخارطة SOC 2 مقابل ISO 27001 مقابل HIPAA، أو تقارير الأمان لمجلس الإدارة. يقيس المخاطر بـ risk_quantifier.py ويتتبع الامتثال بـ compliance_tracker.py."
 description_zh: >-
   面向成长型公司 CISO 的安全领导框架，覆盖风险量化、SOC 2 与 ISO 27001 等合规路线图、安全预算论证和董事会汇报。
 examples_zh:
   - "帮我向董事会解释为什么需要增加安全预算，并用金额量化风险"
   - "我们要做 SOC 2 和 ISO 27001 认证，帮我排一下合规路线图"
+examples_ar:
+  - "استخدم مستشار أمن المعلومات لهذه المهمة"
+  - "ساعدني في تطبيق مستشار أمن المعلومات على مشروعي الحالي"
 ---
 
 # CISO Advisor

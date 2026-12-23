@@ -1,5 +1,6 @@
 ---
 name: okr-planning
+name_ar: "تخطيط OKR"
 description: >-
   Guides OKR (Objectives and Key Results) planning: writing ambitious objectives
   with measurable key results, aligning teams, running the quarterly cycle, and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - okrs
   - goals
@@ -23,11 +25,15 @@ examples:
   - Use okr planning for this task
   - Help me apply okr planning to my current project
 name_zh: "OKR 目标规划"
+description_ar: "يرشد في تخطيط OKR (الأهداف والنتائج الرئيسية): صياغة أهداف طموحة مع نتائج رئيسية قابلة للقياس، ومواءمة الفرق، وإدارة الدورة ربع السنوية، وتقييم النتائج. استخدمها عندما يطلب المستخدم «كتابة OKR للربع القادم» أو «مراجعة OKR الخاصة بنا» أو «تحويل هذه الأهداف إلى نتائج رئيسية» أو «إدارة تخطيط OKR» أو «تقييم OKR». تطبّق أطر John Doerr وChristina Wodtke وممارسات Google وIntel."
 description_zh: >-
   指导 OKR 规划的完整流程，包括撰写有挑战的目标和可衡量的关键结果、团队对齐、季度规划节奏以及结果评分与复盘，融合 Doerr 和 Wodtke 等方法论。
 examples_zh:
   - "帮我们把这几条年度目标改写成符合 OKR 规范的关键结果。"
   - "下季度 OKR 规划怎么排？给我一份从准备到对齐的时间表。"
+examples_ar:
+  - "استخدم تخطيط OKR لهذه المهمة"
+  - "ساعدني في تطبيق تخطيط OKR على مشروعي الحالي"
 ---
 
 # OKR Planning — Objectives and Key Results

@@ -1,5 +1,6 @@
 ---
 name: "entrepreneurship-theory-and-practice"
+name_ar: "Entrepreneurship Theory and Practice"
 description: >-
   Use when targeting Entrepreneurship Theory and Practice (ETP) or deciding whether a theory-driven entrepreneurship manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - entrepreneurship
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use entrepreneurship theory and practice for this task
   - Help me apply entrepreneurship theory and practice to my current project
 name_zh: "《Entrepreneurship Theory and Practice》期刊匹配"
+description_ar: "استخدمها عند استهداف Entrepreneurship Theory and Practice (ETP) أو تقرير ما إذا كانت مخطوطة ريادة أعمال مدفوعة بالنظرية تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断以理论为驱动的创业学稿件是否适合 SAGE 的 Entrepreneurship Theory and Practice（ETP）：该刊横跨定量、定性和概念研究，强调对创业理论的实质贡献，帮助评估契合度、凝练理论框架并预判桌拒风险。"
 examples_zh:
   - "我的创业研究概念论文适合投 ETP 吗？它和 JBV 的取向有什么区别"
   - "帮我按 Entrepreneurship Theory and Practice 的理论贡献标准重写论文贡献段"
+examples_ar:
+  - "استخدم Entrepreneurship Theory and Practice لهذه المهمة"
+  - "ساعدني في تطبيق Entrepreneurship Theory and Practice على مشروعي الحالي"
 ---
 
 # Entrepreneurship Theory and Practice (entrepreneurship-theory-and-practice)

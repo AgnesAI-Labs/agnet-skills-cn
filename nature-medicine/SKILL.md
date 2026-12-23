@@ -1,5 +1,6 @@
 ---
 name: "nature-medicine"
+name_ar: "Nature Medicine"
 description: >-
   Use when targeting Nature Medicine or deciding whether a translational or clinical medicine manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - medicine
@@ -15,10 +17,14 @@ examples:
   - Use nature medicine for this task
   - Help me apply nature medicine to my current project
 name_zh: "《Nature Medicine》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Medicine أو تقرير ما إذا كانت مخطوطة طب تحويلي أو سريري تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "转化或临床医学稿件与 Nature Medicine 的匹配度：要求从生物机制到临床应用有直接的人类疾病相关性，需兼具生物学深度与临床可信度，并按转化研究、生物标志物、临床试验或计算医学定位。"
 examples_zh:
   - "我的临床回顾性研究缺机制证据，投 Nature Medicine 行不行？"
   - "按该刊要求评估这项临床试验论文的转化价值和证据链"
+examples_ar:
+  - "استخدم Nature Medicine لهذه المهمة"
+  - "ساعدني في تطبيق Nature Medicine على مشروعي الحالي"
 ---
 
 # Nature Medicine (nature-medicine)

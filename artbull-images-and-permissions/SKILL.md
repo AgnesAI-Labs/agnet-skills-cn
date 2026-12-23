@@ -1,5 +1,6 @@
 ---
 name: "artbull-images-and-permissions"
+name_ar: "الصور والأذونات في Art Bulletin"
 description: >-
   Use to plan and execute the illustration, copyright-permission, and reproduction-quality workflow for an Art Bulletin article — the distinctive, slow, author-funded task of art-historical publishing. The author secures and pays for rights and supplies high-resolution images. Manages the image workflow; it does not grant rights or waive fees.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - artbull
   - images
@@ -16,10 +18,14 @@ examples:
   - Use artbull images and permissions for this task
   - Help me apply artbull images and permissions to my current project
 name_zh: "《The Art Bulletin》图像与版权许可"
+description_ar: "يُستخدم لتخطيط وتنفيذ سير عمل الاستنساخ وأذونات حقوق النشر وجودة إعادة الإنتاج لمقال في Art Bulletin — المهمة المميزة البطيئة الممولة من المؤلف في النشر التاريخي للفن. يؤمّن المؤلف الحقوق ويدفع ثمنها ويوفر صورًا عالية الدقة. يدير سير عمل الصور؛ ولا يمنح الحقوق أو يعفي من الرسوم."
 description_zh: "规划并执行《The Art Bulletin》文章的配图、版权许可与图片质量流程：艺术史出版中由作者自行取得并支付复制许可，需尽早启动；包括列出必备图版、撰写图注与来源行、判断合理使用或付费授权，以及录用后提交高清图。"
 examples_zh:
   - "我的艺术通报文章要用十几张博物馆藏品图，帮我列出图版清单并判断哪些需要付费授权？"
   - "图片授权流程太慢，艺术通报投稿前我该怎么安排版权申请和高清图准备？"
+examples_ar:
+  - "استخدم الصور والأذونات في Art Bulletin لهذه المهمة"
+  - "ساعدني في تطبيق الصور والأذونات في Art Bulletin على مشروعي الحالي"
 ---
 
 # Images & Permissions (artbull-images-and-permissions)

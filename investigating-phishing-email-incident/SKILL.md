@@ -1,5 +1,6 @@
 ---
 name: "investigating-phishing-email-incident"
+name_ar: "التحقيق في حادثة بريد تصيد"
 description: >-
   'Investigates phishing email incidents from initial user report through header analysis, URL/attachment detonation, impacted user identification, and containment actions using SOC tools like Splunk, Microsoft Defender, and sandbox analysis platforms. Use when a reported phishing email requires full incident investigation to determine scope and impact. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - phishing
   - email
@@ -16,10 +18,14 @@ examples:
   - Use investigating phishing email incident for this task
   - Help me apply investigating phishing email incident to my current project
 name_zh: "钓鱼邮件事件调查"
+description_ar: "يحقق في حوادث رسائل التصيد من تقرير المستخدم الأولي عبر تحليل الترويسات، وتفجير الروابط والمرفقات، وتحديد المستخدمين المتأثرين، وإجراءات الاحتواء، باستخدام أدوات SOC مثل Splunk وMicrosoft Defender ومنصات تحليل الصناديق الرملية. استخدمه عندما تحتاج رسالة تصيد مُبلّغ عنها إلى تحقيق كامل لتحديد النطاق والأثر."
 description_zh: "从用户上报的钓鱼邮件入手，做信头分析、URL 与附件沙箱引爆、受影响用户排查和遏制处置，结合 Splunk、Microsoft Defender、邮件网关日志及 VirusTotal 等情报源确定影响范围。"
 examples_zh:
   - "用户上报了一封可疑钓鱼邮件，帮我分析 .eml 信头并判断附件是否恶意"
   - "排查这封钓鱼邮件还有哪些员工收到，并给出清理和遏制步骤"
+examples_ar:
+  - "استخدم التحقيق في حادثة بريد تصيد لهذه المهمة"
+  - "ساعدني في تطبيق التحقيق في حادثة بريد تصيد على مشروعي الحالي"
 ---
 # Investigating Phishing Email Incident
 

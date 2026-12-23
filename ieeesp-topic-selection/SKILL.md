@@ -1,5 +1,6 @@
 ---
 name: "ieeesp-topic-selection"
+name_ar: "اختيار موضوع IEEE S&P"
 description: >-
   Use when deciding whether a security or privacy project belongs at IEEE S&P (Oakland), including the threat-model test, SoK fit, routing among USENIX Security, CCS, NDSS, PETS, and CRYPTO, and whether the one-year resubmission embargo or the similar-contribution resubmission rule constrains the plan.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ieeesp topic selection for this task
   - Help me apply ieeesp topic selection to my current project
 name_zh: "IEEE S&P 选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان مشروع أمان أو خصوصية ينتمي إلى IEEE S&P (Oakland)، بما في ذلك اختبار نموذج التهديد، وملاءمة SoK، والتوجيه بين USENIX Security وCCS وNDSS وPETS وCRYPTO، وما إذا كان حظر إعادة التقديم لمدة سنة أو قاعدة إعادة تقديم المساهمة المشابهة يقيّدان الخطة."
 description_zh: "判断安全或隐私项目是否适合投 IEEE S&P（Oakland）：用威胁模型测试和 SoK 适配检查定位，比较 USENIX Security、CCS、NDSS、PETS 与 CRYPTO 的分流，并确认一年禁投期和相似贡献重投规则是否影响计划。"
 examples_zh:
   - "我的隐私测量研究适合投 IEEE S&P 还是 PETS？"
   - "这个协议分析项目能算 IEEE S&P 吗，该做研究论文还是 SoK？"
+examples_ar:
+  - "استخدم اختيار موضوع IEEE S&P لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Topic Selection

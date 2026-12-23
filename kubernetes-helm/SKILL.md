@@ -1,5 +1,6 @@
 ---
 name: kubernetes-helm
+name_ar: "Kubernetes وHelm"
 description: >-
   Manages Kubernetes clusters and Helm charts. Use when the user wants to write
   Kubernetes manifests, create Helm charts, deploy applications, debug pods,
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - kubernetes
   - helm
@@ -24,11 +26,15 @@ examples:
   - Use kubernetes helm for this task
   - Help me apply kubernetes helm to my current project
 name_zh: "Kubernetes 与 Helm"
+description_ar: "يدير عناقيد Kubernetes ومخططات Helm. استخدم هذه المهارة عندما يريد المستخدم كتابة ملفات Kubernetes manifests، أو إنشاء مخططات Helm، أو نشر التطبيقات، أو تصحيح pods، أو إعداد الشبكة (services وingress)، أو إعداد التوسع التلقائي، أو إدارة الأسرار وconfig maps، أو كتابة operators، أو حل مشكلات العنقود، أو تنفيذ سير عمل GitOps. كلمات التفعيل: kubernetes، k8s، kubectl، helm، helm chart، pod، deployment، service، ingress، namespace، configmap، secret، hpa، pvc، statefulset، daemonset، cronjob، operator، kustomize، argocd، flux، gitops، node pool، taint، toleration، affinity."
 description_zh: >-
   编写 Kubernetes 清单和 Helm Chart，部署管理应用，调试 Pod，配置网络、存储、自动扩缩容、密钥以及 ArgoCD GitOps 工作流。
 examples_zh:
   - "帮我写一套 Deployment、Service、Ingress 和 HPA 的 Kubernetes 清单"
   - "为多租户 SaaS 做一个带 values 分环境的 Helm Chart"
+examples_ar:
+  - "استخدم Kubernetes وHelm لهذه المهمة"
+  - "ساعدني في تطبيق Kubernetes وHelm على مشروعي الحالي"
 ---
 
 # Kubernetes & Helm

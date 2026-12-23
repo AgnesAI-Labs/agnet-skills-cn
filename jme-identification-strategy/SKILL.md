@@ -1,5 +1,6 @@
 ---
 name: "jme-identification-strategy"
+name_ar: "استراتيجية التحديد — JME"
 description: >-
   Use when the identification of a monetary or macro shock (or a structural mechanism) is the bottleneck for a Journal of Monetary Economics (JME) manuscript — high-frequency surprises, narrative shocks, proxy/SVAR, local projections, sign restrictions, and model-based identification. Stress-tests the design before exhibits are drafted.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use jme identification strategy for this task
   - Help me apply jme identification strategy to my current project
 name_zh: "《Journal of Monetary Economics》识别策略"
+description_ar: "استخدمها عندما يكون تحديد صدمة نقدية أو كلية (أو آلية بنيوية) هو العقبة لمخطوطة Journal of Monetary Economics (JME) — المفاجآت عالية التردد، والصدمات السردية، والـ proxy/SVAR، والإسقاطات المحلية، وقيود الإشارة، والتحديد القائم على النموذج. تختبر التصميم قبل صياغة العروض."
 description_zh: "对照 JME 标准检验货币或宏观冲击与结构机制的识别：高频意外、叙述性冲击、代理 SVAR、局部投影、符号约束和模型识别。"
 examples_zh:
   - "我的货币政策冲击没和美联储信息效应分开，帮我重新设计 JME 识别策略"
   - "别人会质疑这个 SVAR 的递归排序，帮我论证并补充替代识别方式"
+examples_ar:
+  - "استخدم استراتيجية التحديد — JME لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد — JME على مشروعي الحالي"
 ---
 
 # Identification Strategy (jme-identification-strategy)

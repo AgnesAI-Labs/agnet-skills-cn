@@ -1,5 +1,6 @@
 ---
 name: "aejmac-submission"
+name_ar: "تقديم AEJ: Macro"
 description: >-
   Use when running the final pre-submission preflight for the American Economic Journal: Macroeconomics (AEJ: Macro) via the AEA ScholarOne system — author-anonymized manuscript and title page, membership-scaled fee, JEL codes, PDF and length rules, ≤100-word abstract, disclosure statements, and data/code readiness. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use aejmac submission for this task
   - Help me apply aejmac submission to my current project
 name_zh: "《American Economic Journal: Macroeconomics》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم American Economic Journal: Macroeconomics (AEJ: Macro) عبر نظام AEA ScholarOne — مخطوطة وصفحة عنوان بمؤلفين مجهولين، ورسم مُقيَّس بعضوية، ورموز JEL، وقواعد PDF والطول، وملخص ≤100 كلمة، وبيانات الإفصاح، وجاهزية البيانات/الشيفرة. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 AEA ScholarOne 提交 AEJ: Macro 稿件前的最终预检：作者匿名稿与标题页、按会员身份计费的费用、JEL 代码、PDF 与篇幅规则、不超过 100 词的摘要、披露声明和数据代码准备情况。"
 examples_zh:
   - "明天要提交 AEJ Macro，帮我核对摘要字数、篇幅和披露声明"
   - "AEA 投稿的 PDF 大小、费用和 JEL 代码有什么要注意的？"
+examples_ar:
+  - "استخدم تقديم AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AEJ: Macro على مشروعي الحالي"
 ---
 
 # Submission Preflight (aejmac-submission)

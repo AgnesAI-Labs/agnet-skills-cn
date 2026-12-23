@@ -1,5 +1,6 @@
 ---
 name: feature-flags-architect
+name_ar: "مهندس أعلام الميزات"
 description: >-
   Use before adding, rolling out or retiring a feature flag or kill switch, or
   when flag debt piles up. Plans the rollout with rollout_planner.py, finds
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - feature-flags
   - progressive-delivery
@@ -22,11 +24,15 @@ examples:
   - Use feature flags architect for this task
   - Help me apply feature flags architect to my current project
 name_zh: "特性开关治理"
+description_ar: "استخدم قبل إضافة أو طرح أو إيقاف علم ميزة أو kill switch، أو عندما يتراكم دين الأعلام. يخطّط الطرح عبر rollout_planner.py، ويجد الأعلام القديمة عبر flag_debt_scanner.py، ويدقق kill switches عبر kill_switch_audit.py."
 description_zh: >-
   把特性开关当作完整生命周期来管理：用 rollout_planner.py 规划发布节奏，用 flag_debt_scanner.py 找出陈旧或孤儿开关，用 kill_switch_audit.py 审计紧急关闭开关，并帮助在 LaunchDarkly、GrowthBook、Unleash 等方案间选型。
 examples_zh:
   - "发版冻结前帮我扫一遍代码库里已经过期的特性开关"
   - "给这个高风险功能设计一条可靠的 kill switch 应急关闭路径"
+examples_ar:
+  - "استخدم مهندس أعلام الميزات لهذه المهمة"
+  - "ساعدني في تطبيق مهندس أعلام الميزات على مشروعي الحالي"
 ---
 
 # Feature Flags Architect

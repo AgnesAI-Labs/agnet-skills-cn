@@ -1,5 +1,6 @@
 ---
 name: "jibs-methods"
+name_ar: "المنهجية — JIBS"
 description: >-
   Use when designing the empirical study for a Journal of International Business Studies (JIBS) manuscript — matching a cross-country and/or multilevel design to the question, planning for measurement equivalence, common-method variance, and endogeneity before data collection. Designs the study; it does not run the estimation (jibs-data-analysis) or build the mechanism (jibs-theory-development).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use jibs methods for this task
   - Help me apply jibs methods to my current project
 name_zh: "《Journal of International Business Studies》研究设计"
+description_ar: "استخدمها عند تصميم الدراسة التجريبية لمخطوطة Journal of International Business Studies (JIBS) — مطابقة تصميم عبر الأمم و/أو متعدد المستويات للسؤال، والتخطيط لتكافؤ القياس، وتباين الطريقة الشائعة، والداخلية قبل جمع البيانات. تصمم الدراسة؛ ولا تجري التقدير (jibs-data-analysis) ولا تبني الآلية (jibs-theory-development)."
 description_zh: "为《Journal of International Business Studies》（JIBS）稿件设计实证研究：为跨境或多国问题匹配适当的设计，事先规划测量等价性、共同方法方差和内生性处理，因为该刊以方法严谨著称。"
 examples_zh:
   - "我在设计一个跨国的多层级研究，怎么在收数据前规划测量等价性和 CMV 处理？"
   - "审稿人说我的设计撑不起跨国推断，帮我重新设计研究方案"
+examples_ar:
+  - "استخدم المنهجية — JIBS لهذه المهمة"
+  - "ساعدني في تطبيق المنهجية — JIBS على مشروعي الحالي"
 ---
 
 # Cross-Country & Multilevel Research Design (jibs-methods)

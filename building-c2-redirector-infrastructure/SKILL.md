@@ -1,5 +1,6 @@
 ---
 name: "building-c2-redirector-infrastructure"
+name_ar: "بنية redirectors لـ C2"
 description: >-
   Build dumb-pipe and traffic-filtering C2 redirectors with nginx (proxy_pass) and Apache (mod_rewrite), deriving filter rules from a Malleable C2 profile, layering Let's Encrypt TLS, and applying OPSEC controls like domain fronting and UA/geo filtering. Use when standing up red-team C2 that must survive blue-team triage or ensuring only profile-matching implant traffic reaches the hidden team server.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - c2
   - redirector
@@ -16,10 +18,14 @@ examples:
   - Use building c2 redirector infrastructure for this task
   - Help me apply building c2 redirector infrastructure to my current project
 name_zh: "C2 重定向器基础设施搭建"
+description_ar: "بناء redirectors لـ C2 من نوع dumb-pipe وتصفية المرور باستخدام nginx (proxy_pass) وApache (mod_rewrite)، مع استخلاص قواعد التصفية من ملف تعريف Malleable C2، وتطبيق TLS عبر Let's Encrypt، وتطبيق ضوابط OPSEC مثل domain fronting وتصفية UA/الجغرافيا. تُستخدم عند إقامة C2 لفريق أحمر يجب أن يصمد أمام فرز الفريق الأزرق أو لضمان وصول مرور implants المطابق للملف التعريفي فقط إلى خادم الفريق المخفي."
 description_zh: "用 nginx 的 proxy_pass 与 Apache 的 mod_rewrite 搭建哑管道或流量过滤型 C2 重定向器，依据 Malleable C2 配置生成过滤规则，叠加 Let's Encrypt TLS 并实施域前置、UA 与地理过滤等 OPSEC 手段。"
 examples_zh:
   - "按这个 Malleable C2 profile 写 nginx 重定向配置，只放行匹配的 Beacon 流量"
   - "搭一个带 Let's Encrypt TLS 和 UA 过滤的 C2 重定向器，把扫描器导到诱饵站点"
+examples_ar:
+  - "استخدم بنية redirectors لـ C2 لهذه المهمة"
+  - "ساعدني في تطبيق بنية redirectors لـ C2 على مشروعي الحالي"
 ---
 # Building C2 Redirector Infrastructure
 

@@ -1,5 +1,6 @@
 ---
 name: "ecta-literature-positioning"
+name_ar: "أدبيات Econometrica"
 description: >-
   Use when locating an Econometrica result precisely within the methods / theory lineage it extends, and when writing the related-work paragraphs that pre-empt "how does this differ from X?" Builds the positioning — it does not judge overall fit (use ecta-topic-selection) or state the theorem (use ecta-theory-model).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use ecta literature positioning for this task
   - Help me apply ecta literature positioning to my current project
 name_zh: "《Econometrica》文献定位"
+description_ar: "استخدمها عند تحديد موقع نتيجة Econometrica بدقة داخل سلالة الأساليب/النظرية التي توسّعها، وعند كتابة فقرات العمل ذي الصلة التي تستبق «how does this differ from X?». تبني الموقع — ولا تحكم على الملاءمة العامة (استخدم ecta-topic-selection) أو تصوغ النظرية (استخدم ecta-theory-model)."
 description_zh: "把 Econometrica 的结果精确放进它所延伸的方法或理论谱系中，写好能预先回应与既有定理或估计量差异的相关工作段落，梳理假设引入与放宽的脉络。"
 examples_zh:
   - "帮我给这篇 Econometrica 论文的相关工作写清楚和经典定理、已有估计量的形式差异"
   - "审稿人可能会说我的结果已被已知结论涵盖，帮我梳理假设脉络并写出对比定位"
+examples_ar:
+  - "استخدم أدبيات Econometrica لهذه المهمة"
+  - "ساعدني في تطبيق أدبيات Econometrica على مشروعي الحالي"
 ---
 
 # Literature Positioning (ecta-literature-positioning)

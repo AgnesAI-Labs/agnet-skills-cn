@@ -1,5 +1,6 @@
 ---
 name: "implementing-gdpr-data-protection-controls"
+name_ar: "تنفيذ ضوابط حماية بيانات GDPR"
 description: >-
   Implements GDPR (EU 2016/679) technical and organizational measures — privacy by design/default, DPIAs, data subject rights management, 72-hour breach notification, and cross-border transfer mechanisms (SCCs, BCRs, adequacy). Use when designing or auditing GDPR controls, building a DPIA, handling data subject access/erasure requests, or assessing cross-border data transfers.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - gdpr
   - data
@@ -17,10 +19,14 @@ examples:
   - Use implementing gdpr data protection controls for this task
   - Help me apply implementing gdpr data protection controls to my current project
 name_zh: "GDPR 数据保护控制"
+description_ar: "ينفّذ إجراءات GDPR (EU 2016/679) التقنية والتنظيمية — الخصوصية بالتصميم/افتراضياً وDPIAs وإدارة حقوق أصحاب البيانات وإشعار الاختراق خلال 72 ساعة وآليات النقل عبر الحدود (SCCs وBCRs والكفاية). استخدمه عند تصميم أو تدقيق ضوابط GDPR أو إعداد DPIA أو معالجة طلبات الوصول/المحو من أصحاب البيانات أو تقييم نقل البيانات عبر الحدود."
 description_zh: "按 GDPR（EU 2016/679）落实技术和组织措施：默认与设计隐私保护、数据保护影响评估（DPIA）、数据主体权利管理、72 小时泄露通知，以及 SCC、BCR、充分性认定等跨境传输机制。"
 examples_zh:
   - "帮我们给新上线的客户画像系统做一份 GDPR DPIA 并列出要补的措施"
   - "公司要把欧洲用户数据传到国内处理，需要哪些 GDPR 跨境传输机制？"
+examples_ar:
+  - "استخدم تنفيذ ضوابط حماية بيانات GDPR لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ ضوابط حماية بيانات GDPR على مشروعي الحالي"
 ---
 # Implementing GDPR Data Protection Controls
 

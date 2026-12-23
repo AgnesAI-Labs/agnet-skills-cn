@@ -1,5 +1,6 @@
 ---
 name: "sci-data"
+name_ar: "بيانات Science"
 description: >-
   Use to build Science's data, code, and materials availability — mandatory deposition in approved repositories, accession numbers, a compliant data-availability statement, and materials/reagent sharing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - data
@@ -15,10 +17,14 @@ examples:
   - Use sci data for this task
   - Help me apply sci data to my current project
 name_zh: "《Science》数据与代码可用性"
+description_ar: "يُستخدم لبناء بيانات Science والشفرة والمواد المتاحة: الإيداع الإلزامي في مستودعات معتمدة، وأرقام الانضمام، وبيان توافر بيانات متوافق، ومشاركة المواد والكواشف."
 description_zh: "构建 Science（AAAS）要求的数据、代码与材料可用性：把序列、结构和数据集存入认可的公共库并给出登录号，撰写合规的数据可用性声明，并安排独特试剂或细胞系的共享。"
 examples_zh:
   - "帮我写 Science 的数据可用性声明并检查登录号齐不齐"
   - "审稿人要求公开代码和试剂共享，帮我整理 Science 要求的材料可用性部分"
+examples_ar:
+  - "استخدم بيانات Science لهذه المهمة"
+  - "ساعدني في تطبيق بيانات Science على مشروعي الحالي"
 ---
 
 # Data, Code & Materials Availability (sci-data)

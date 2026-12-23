@@ -1,17 +1,23 @@
 ---
 name: obsidian
+name_ar: "Obsidian"
 name_zh: "Obsidian 笔记"
+description_ar: "اعمل مع خزائن Obsidian باستخدام obsidian CLI الرسمي: اقرأ/ابحث/أنشئ/عدّل الملاحظات والمهام والروابط والخصائص والإضافات."
 description: "Work with Obsidian vaults using the official obsidian CLI: read/search/create/edit notes, tasks, links, properties, plugins."
 description_zh: "用官方 obsidian CLI 操作 Obsidian vault：读取、搜索、创建、编辑笔记，管理任务、链接、属性与插件；vault 本是纯 Markdown，必要时直接改文件更快。要操作 Obsidian 时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Search my vault for that meeting note"
   - "Create a note with today's ideas"
 examples_zh:
   - "在我的库里搜一下那篇会议笔记"
   - "把今天的想法记成一篇笔记"
+examples_ar:
+  - "ابحث في خزنتي عن ملاحظة الاجتماع هذه"
+  - "أنشئ ملاحظة بأفكار اليوم"
 author: OpenClaw
 version: 1.0.0
 tags:

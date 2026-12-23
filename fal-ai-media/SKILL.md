@@ -1,17 +1,23 @@
 ---
 name: fal-ai-media
+name_ar: "وسائط fal.ai"
 name_zh: "fal.ai 媒体生成"
+description_ar: "توليد وسائط موحّد عبر fal.ai MCP — صور وفيديو وصوت. يغطي النص إلى صورة (Nano Banana)، والنص/الصورة إلى فيديو (Seedance، Kling، Veo 3)، وتحويل النص إلى كلام (CSM-1B)، والفيديو إلى صوت (ThinkSound). استخدم عندما يريد المستخدم توليد صور أو مقاطع فيديو أو صوت بالذكاء الاصطناعي."
 description: Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, or audio with AI.
 description_zh: "经 fal.ai MCP 统一生成媒体：文生图（Nano Banana）、文/图生视频（Seedance、Kling、Veo 3）、文生语音（CSM-1B）与视频配乐（ThinkSound）。需要 AI 生成图像、视频或音频时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Generate an image from this prompt"
   - "Turn this script into a short video"
 examples_zh:
   - "用这段提示词生成一张图"
   - "把这段文案变成一个短视频"
+examples_ar:
+  - "أنشئ صورة من هذا الطلب"
+  - "حوّل هذا النص إلى فيديو قصير"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

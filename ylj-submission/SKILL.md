@@ -1,5 +1,6 @@
 ---
 name: "ylj-submission"
+name_ar: "تقديم إلى The Yale Law Journal"
 description: >-
   Use when running the final pre-submission preflight for The Yale Law Journal (YLJ) via its own online author portal — track selection, anonymization, word/length caps, Bluebook readiness, and required materials. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use ylj submission for this task
   - Help me apply ylj submission to my current project
 name_zh: "《The Yale Law Journal》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم إلى The Yale Law Journal (YLJ) عبر بوابته الإلكترونية الخاصة للمؤلفين — اختيار المسار، وإخفاء الهوية، وحدود الكلمات/الطول، وجاهزية Bluebook، والمواد المطلوبة. فحوصات نهائية؛ ولا يكتب المحتوى."
 description_zh: "在 YLJ 自有在线投稿系统上传前的最终检查：栏目选择、匿名化、篇幅上限、Bluebook 引证就绪和所需材料，并指出它与 Scholastica、ExpressO 投稿流程的差异。"
 examples_zh:
   - "这周要上传耶鲁法律杂志投稿系统，帮我查一下栏目选择、匿名和篇幅上限"
   - "YLJ 自己的投稿系统和 Scholastica 有什么不一样，提交前该核对哪些材料"
+examples_ar:
+  - "استخدم تقديم إلى The Yale Law Journal لهذه المهمة"
+  - "ساعدني في تطبيق تقديم إلى The Yale Law Journal على مشروعي الحالي"
 ---
 
 # Submission Preflight (ylj-submission)

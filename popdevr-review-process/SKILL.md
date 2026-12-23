@@ -1,5 +1,6 @@
 ---
 name: "popdevr-review-process"
+name_ar: "عملية المراجعة لمجلة PDR"
 description: >-
   Use when you need to understand how Population and Development Review (PDR, Wiley / Population Council) evaluates a manuscript — an editorial-committee screen before external review, double-anonymized peer review by at least two referees, and a typical ~3-month time to first decision. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popdevr
   - review
@@ -16,10 +18,14 @@ examples:
   - Use popdevr review process for this task
   - Help me apply popdevr review process to my current project
 name_zh: "《Population and Development Review》审稿流程"
+description_ar: "استخدمها حين تحتاج إلى فهم كيفية تقييم Population and Development Review (PDR، Wiley / Population Council) للمخطوطة — فحص لجنة التحرير قبل المراجعة الخارجية، ومراجعة أقران مزدوجة المجهولية من مراجعين اثنين على الأقل، ومدة نموذجية نحو 3 أشهر لأول قرار. تضبط التوقعات وتشكّل الورقة لتصمد أمام المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "说明《Population and Development Review》（PDR）如何评审稿件：先由编辑委员会筛选再送至少两位双匿名外审、首次决定通常约三个月，帮助预期时间线并针对筛选与审稿人可能的质疑提前准备。"
 examples_zh:
   - "投 PDR 之前想了解一下它的编辑筛选和双匿名审稿流程"
   - "PDR 稿子为什么没送外审就被拒了？它的评审标准怎么理解？"
+examples_ar:
+  - "استخدم عملية المراجعة لمجلة PDR لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة لمجلة PDR على مشروعي الحالي"
 ---
 
 # Review Process (popdevr-review-process)

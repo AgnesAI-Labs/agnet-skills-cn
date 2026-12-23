@@ -1,17 +1,23 @@
 ---
 name: containerize-aspnet-framework
+name_ar: "حاوية ASP.NET Framework"
 name_zh: "ASP.NET Framework 容器化"
+description_ar: "ضع مشروع ASP.NET .NET Framework في حاوية عبر إنشاء ملفات Dockerfile و.dockerfile مخصصة للمشروع."
 description: Containerize an ASP.NET .NET Framework project by creating Dockerfile and .dockerfile files customized for the project.
 description_zh: "为 ASP.NET (.NET Framework) 项目创建定制化的 Dockerfile 与 .dockerfile，聚焦让应用在 Windows Docker 容器中运行所需的改动。容器化传统 ASP.NET 项目时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Containerize this legacy ASP.NET project"
   - "Write a Dockerfile for .NET Framework"
 examples_zh:
   - "把这个老的 ASP.NET 项目容器化"
   - "给 .NET Framework 项目写个 Dockerfile"
+examples_ar:
+  - "ضع مشروع ASP.NET القديم هذا في حاوية"
+  - "اكتب Dockerfile لـ .NET Framework"
 author: GitHub
 version: 1.0.0
 tags:

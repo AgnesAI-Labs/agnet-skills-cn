@@ -1,5 +1,6 @@
 ---
 name: "neurips-author-response"
+name_ar: "رد المؤلف في NeurIPS"
 description: >-
   Use when drafting or triaging NeurIPS OpenReview author responses, rebuttals, and discussion-period replies under the current year's response mechanics and double-blind constraints.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - author
@@ -16,10 +18,14 @@ examples:
   - Use neurips author response for this task
   - Help me apply neurips author response to my current project
 name_zh: "NeurIPS 审稿回复"
+description_ar: "استخدمه عند صياغة أو فرز ردود مؤلفي NeurIPS على OpenReview والردود والردود في فترة النقاش وفق آليات الرد للسنة الحالية وقيود التعمية المزدوجة."
 description_zh: "在 NeurIPS 评审意见公布后，借助 OpenReview 撰写作者回应、反驳信和讨论期答复。依据当年回应规则（每轮 10,000 字符上限、不得上传文件、不得泄露身份、仅可向 AC 提供匿名代码链接）做优先级分诊，澄清误解并推动审稿人与领域主席形成准确判断。"
 examples_zh:
   - "NeurIPS 审稿人质疑我的 baseline 不够强，帮我写一段回应并控制字数"
   - "三条审稿意见互相矛盾，怎么在讨论期逐一回应才不浪费字符？"
+examples_ar:
+  - "استخدم رد المؤلف في NeurIPS لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف في NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Author Response

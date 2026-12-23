@@ -1,5 +1,6 @@
 ---
 name: "aaai-reproducibility"
+name_ar: "قابلية التكرار AAAI"
 description: >-
   Use when strengthening an AAAI paper's reproducibility checklist (placed after references), experimental traceability, seed and hyperparameter reporting, compute and cost disclosure, dataset access and licensing, code/data ZIP readiness, and the claim-to-evidence map that Phase-1 reviewers use to judge rigor across AAAI's broad AI scope.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use aaai reproducibility for this task
   - Help me apply aaai reproducibility to my current project
 name_zh: "AAAI 可复现性"
+description_ar: "يُستخدم عند تعزيز قائمة فحص قابلية التكرار لورقة AAAI (الموضوعة بعد المراجع)، وتتبّع التجارب، والإبلاغ عن البذور (seeds) والمعاملات الفائقة، والكشف عن الحوسبة والتكلفة، والوصول إلى مجموعات البيانات وتراخيصها، وجاهزية ملفات ZIP للشيفرة/البيانات، وخريطة الادعاءات إلى الأدلة التي يستخدمها محكّمو المرحلة الأولى للحكم على الصرامة عبر نطاق AAAI الواسع."
 description_zh: "强化 AAAI 论文的可复现性清单与证据链条：随机种子和超参数报告、算力与成本披露、数据许可与访问、代码数据 ZIP 准备，以及把每项主张映射到提交证据的对照表，应对第一阶段评审的严谨性检查。"
 examples_zh:
   - "帮我逐项填好 AAAI 可复现性清单，并检查和正文有没有矛盾"
   - "审稿人可能质疑我只跑了一个随机种子，怎么在清单和实验里补强？"
+examples_ar:
+  - "استخدم قابلية التكرار AAAI لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار AAAI على مشروعي الحالي"
 ---
 
 # AAAI Reproducibility

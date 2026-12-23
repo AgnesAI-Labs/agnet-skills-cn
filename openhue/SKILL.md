@@ -1,17 +1,23 @@
 ---
 name: openhue
+name_ar: "OpenHue"
 name_zh: "Hue 灯光控制"
+description_ar: "تحكّم في إضاءات Philips Hue ومشاهدها عبر OpenHue CLI."
 description: Control Philips Hue lights and scenes via the OpenHue CLI.
 description_zh: "通过 OpenHue CLI 控制 Philips Hue 灯光与场景（经 Hue Bridge）。需要用命令行控灯时使用。"
 category: lifestyle
 category_name: Life Services
 category_name_zh: 生活服务
+category_name_ar: "خدمات الحياة"
 examples:
   - "Dim the living room lights to 30%"
   - "Set the movie scene"
 examples_zh:
   - "把客厅灯调暗到 30%"
   - "切换到观影场景"
+examples_ar:
+  - "اخفض إضاءة غرفة المعيشة إلى 30%"
+  - "فعّل مشهد السينما"
 author: OpenClaw
 version: 1.0.0
 tags:

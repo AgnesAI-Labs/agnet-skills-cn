@@ -1,5 +1,6 @@
 ---
 name: jev-eval
+name_ar: "تقييم Jev"
 description: >-
   Build and run a labelled eval set for a System One model (Jev, Von, or any
   typed-decision config), then sweep criteria wordings and thresholds against
@@ -13,6 +14,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - jev
   - eval
@@ -20,11 +22,15 @@ examples:
   - Use jev eval for this task
   - Help me apply jev eval to my current project
 name_zh: "Jev 模型评测调优"
+description_ar: "ابنِ وشغّل مجموعة تقييم موسومة لنموذج System One (Jev أو Von أو أي إعداد قرار مُنمَّط)، ثم امسح صيغ المعايير والعتبات مقابلها. استخدمها عندما يكون تصنيف Jev/Von خاطئًا أو غير موثوق، أو عند الاختيار بين API المستضاف ونموذج محلي مفتوح، أو عند ضبط عتبات noul، أو قبل إطلاق أي ميزة قرار مُنمَّط. تنتج مصفوفة دقة حسب الصيغة وعتبة معايرة."
 description_zh: >-
   为 Jev、Von 等 System One 模型构建带标注的评测集，扫描不同的判定标准措辞和阈值，产出措辞准确率矩阵和校准后的阈值。
 examples_zh:
   - "帮我给 Jev 的工单分类建一套标注评测集并测试不同提示词"
   - "这个 Von 分类结果不稳定，帮我扫描阈值找出最佳配置"
+examples_ar:
+  - "استخدم تقييم Jev لهذه المهمة"
+  - "ساعدني في تطبيق تقييم Jev على مشروعي الحالي"
 ---
 
 # Evaluating a typed-decision config

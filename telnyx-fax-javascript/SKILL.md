@@ -1,5 +1,6 @@
 ---
 name: "telnyx-fax-javascript"
+name_ar: "الفاكس — JavaScript SDK"
 description: >-
   Send and receive faxes programmatically. Manage fax applications and media. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - fax
@@ -16,10 +18,14 @@ examples:
   - Use telnyx fax javascript for this task
   - Help me apply telnyx fax javascript to my current project
 name_zh: "Telnyx 传真收发（JavaScript）"
+description_ar: "أرسل واستقبل الفاكسات برمجيًا. أدِر تطبيقات الفاكس ووسائطه. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "用 Telnyx Node.js SDK 以编程方式发送和接收传真，管理传真应用与传真媒体。"
 examples_zh:
   - "用 JS SDK 发送 Telnyx 传真"
   - "帮我用 Node 下载刚收到的传真文件"
+examples_ar:
+  - "استخدم الفاكس — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق الفاكس — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

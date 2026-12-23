@@ -1,17 +1,23 @@
 ---
 name: requesting-code-review
+name_ar: "طلب مراجعة الكود"
 name_zh: "请求代码评审"
+description_ar: "يُستخدم عند إكمال المهام أو تنفيذ ميزات رئيسية أو قبل الدمج للتحقق من استيفاء العمل للمتطلبات"
 description: Use when completing tasks, implementing major features, or before merging to verify work meets requirements
 description_zh: "在完成任务、实现大特性或合并之前，派遣一个代码评审子代理提前拦截问题：为评审者精确构造上下文，绝不带入主会话历史。核心原则是早评审、勤评审。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Request a code review for this feature"
   - "Review my work before we merge"
 examples_zh:
   - "给这个特性安排一次代码评审"
   - "合并之前让评审代理过一遍"
+examples_ar:
+  - "اطلب مراجعة كود لهذه الميزة"
+  - "راجع عملي قبل الدمج"
 author: Jesse Vincent
 version: 1.0.0
 tags:

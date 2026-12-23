@@ -1,5 +1,6 @@
 ---
 name: "detecting-insider-threat-with-ueba"
+name_ar: "كشف التهديد الداخلي بـ UEBA"
 description: >-
   Implement User and Entity Behavior Analytics (UEBA) using Elasticsearch/OpenSearch to build behavioral baselines, calculate anomaly scores, perform peer group analysis, and alert on insider threat indicators such as data exfiltration, privilege abuse, and unauthorized access. Use when building or tuning a UEBA pipeline rather than a one-off manual hunt.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - insider
   - threat
@@ -16,10 +18,14 @@ examples:
   - Use detecting insider threat with ueba for this task
   - Help me apply detecting insider threat with ueba to my current project
 name_zh: "基于 UEBA 的内部威胁检测"
+description_ar: "نفّذ تحليلات سلوك المستخدم والكيانات (UEBA) باستخدام Elasticsearch/OpenSearch لبناء خطوط أساس سلوكية، وحساب درجات الشذوذ، وإجراء تحليل مجموعات الأقران، والتنبيه على مؤشرات التهديد الداخلي مثل تسريب البيانات وإساءة الامتيازات والوصول غير المصرح به. استخدمها عند بناء أو ضبط خط أنابيب UEBA بدل صيد يدوي لمرة واحدة."
 description_zh: "使用 Elasticsearch/OpenSearch 搭建用户实体行为分析（UEBA）流水线，建立行为基线、计算异常分数、做同组人员对比，并对数据外泄、权限滥用和未授权访问等内部威胁指标告警。"
 examples_zh:
   - "在 Elasticsearch 上搭一个 UEBA 流程，对异常访问行为自动打分告警"
   - "做同岗位人员的访问行为对比，找出偏离群体基线的账号"
+examples_ar:
+  - "استخدم كشف التهديد الداخلي بـ UEBA لهذه المهمة"
+  - "ساعدني في تطبيق كشف التهديد الداخلي بـ UEBA على مشروعي الحالي"
 ---
 
 # Detecting Insider Threat with UEBA

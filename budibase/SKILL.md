@@ -1,5 +1,6 @@
 ---
 name: budibase
+name_ar: "Budibase"
 description: >-
   Budibase is an open-source platform for building internal tools, workflow
   automations and AI agents on top of your own databases, with a visual builder
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - budibase
   - internal-tools
@@ -23,11 +25,15 @@ examples:
   - Use budibase for this task
   - Help me apply budibase to my current project
 name_zh: "Budibase 低代码内部工具"
+description_ar: "Budibase منصة مفتوحة المصدر لبناء الأدوات الداخلية وأتمتة سير العمل ووكلاء AI فوق قواعد بياناتك، مع باني مرئي وREST API. تُستخدم عندما يطلب المستخدم استضافة Budibase ذاتيًا بـ Docker، أو تعيين أسرارها، أو الحصول على مفتاح API، أو إنشاء جداول وصفوف عبر API العام، أو البحث عن مساحة عمل أو نشرها من سكربت، أو نسخ تثبيت مستضاف ذاتيًا احتياطيًا باستخدام budi CLI."
 description_zh: >-
   Budibase 是开源低代码平台，可用可视化构建器搭建内部工具、工作流自动化和 AI 智能体并连接自有数据库，智能体可自托管 Docker 部署、配置密钥，以及通过 REST API 管理表、行和工作区。
 examples_zh:
   - "帮我用 Docker 自托管一套 Budibase，并创建第一个管理员账号"
   - "用 Budibase 公共 API 脚本创建 Refunds 表并批量写入几条记录"
+examples_ar:
+  - "استخدم Budibase لهذه المهمة"
+  - "ساعدني في تطبيق Budibase على مشروعي الحالي"
 ---
 
 # Budibase — self-hosted internal tools, automations and agents

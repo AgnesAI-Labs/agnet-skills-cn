@@ -1,5 +1,6 @@
 ---
 name: "jel-tables-figures"
+name_ar: "الجداول والأشكال — JEL"
 description: >-
   Use when building exhibits for a Journal of Economic Literature (JEL) survey — summary "who-found-what" tables, conceptual/framework figures, and meta-evidence exhibits that synthesize across studies. Designs survey exhibits; it does not produce original-estimate regression tables (a JEL survey reports no new estimates of its own).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jel tables figures for this task
   - Help me apply jel tables figures to my current project
 name_zh: "《Journal of Economic Literature》图表规范"
+description_ar: "استخدمها عند بناء عروض لمسح Journal of Economic Literature (JEL) — جداول «من وجد ماذا» الموجزة، ورسوم المفاهيم/الإطار، وعروض الأدلة التلوية التي تركّب عبر الدراسات. تصمم عروض المسح؛ ولا تنتج جداول انحدار تقديرات أصلية (مسح JEL لا يقدّم تقديرات جديدة خاصة به)."
 description_zh: "《Journal of Economic Literature》的图表用于综述：设计「谁发现了什么」汇总表、框架概念图和跨研究元证据图，用一行概括研究的问题、方法、样本、发现与可信度，而不做原创回归表。"
 examples_zh:
   - "帮我做一张 JEL 综述用的谁发现了什么汇总表"
   - "把我的组织框架画成概念图并把不同研究的估计汇总成表"
+examples_ar:
+  - "استخدم الجداول والأشكال — JEL لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JEL على مشروعي الحالي"
 ---
 
 # Tables & Figures for a Survey (jel-tables-figures)

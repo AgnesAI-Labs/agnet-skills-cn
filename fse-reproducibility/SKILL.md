@@ -1,5 +1,6 @@
 ---
 name: "fse-reproducibility"
+name_ar: "قابلية التكرار في ESEC/FSE"
 description: >-
   Use when strengthening ESEC/FSE reproducibility and open-science evidence, covering the Data Availability statement, anonymized-but-runnable artifacts, provenance pinning for mining and LLM studies, claim-to-evidence mapping, honest degrees of reproducibility, and consistency between what the paper says and what the artifact contains.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use fse reproducibility for this task
   - Help me apply fse reproducibility to my current project
 name_zh: "ACM FSE 可复现性"
+description_ar: "استخدمه عند تقوية قابلية التكرار وأدلة العلم المفتوح في ESEC/FSE، ويغطي بيان توفر البيانات، والآثار المجهولة القابلة للتشغيل، وتثبيت المصدر لدراسات التعدين وLLM، وربط الادعاءات بالأدلة، ودرجات قابلية التكرار الصادقة، والاتساق بين ما تقوله الورقة وما يحتويه الأثر."
 description_zh: "强化 ESEC/FSE 的可复现与开放科学证据：撰写 Data Availability 声明、准备匿名但可运行的 artifact、固定挖掘与 LLM 研究的来源版本、建立主张到证据的映射，并如实标注可复现程度。"
 examples_zh:
   - "帮我为 FSE 论文建立每条主张到证据和脚本的对应表"
   - "FSE 投稿的匿名 artifact 怎么做到既隐藏身份又能让审稿人跑起来？"
+examples_ar:
+  - "استخدم قابلية التكرار في ESEC/FSE لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار في ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Reproducibility

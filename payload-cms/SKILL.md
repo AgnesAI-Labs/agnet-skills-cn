@@ -1,5 +1,6 @@
 ---
 name: payload-cms
+name_ar: "Payload CMS"
 description: >-
   Payload is an open-source, code-first headless CMS and application framework
   that runs inside a Next.js app, with collections defined in TypeScript. Use
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - payload-cms
   - cms
@@ -23,11 +25,15 @@ examples:
   - Use payload cms for this task
   - Help me apply payload cms to my current project
 name_zh: "Payload CMS"
+description_ar: "Payload نظام إدارة محتوى بلا رأس مفتوح المصدر قائم على الشيفرة وإطار تطبيقات يعمل داخل تطبيق Next.js، مع تعريف المجموعات في TypeScript. استخدم هذه المهارة عند تعريف المجموعات في TypeScript، أو ضبط التحكم في الوصول، أو تخصيص لوحة الإدارة، أو التكامل مع Next.js. كلمات التفعيل: payload، payload cms، headless cms، collections، admin panel، content management، payload fields."
 description_zh: >-
   Payload 是代码优先的开源无头 CMS 与应用框架，运行在 Next.js 应用内，用 TypeScript 定义集合和字段，自动生成管理后台、REST/GraphQL API 和类型。适用于定义集合、配置访问控制、定制后台面板以及与 Next.js 集成。
 examples_zh:
   - "用 Payload CMS 和 Next.js 搭一个博客的内容模型"
   - "在 Payload 里配置多角色的内容审核权限"
+examples_ar:
+  - "استخدم Payload CMS لهذه المهمة"
+  - "ساعدني في تطبيق Payload CMS على مشروعي الحالي"
 ---
 
 # Payload CMS

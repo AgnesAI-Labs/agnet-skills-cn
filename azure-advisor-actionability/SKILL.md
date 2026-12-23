@@ -1,17 +1,23 @@
 ---
 name: azure-advisor-actionability
+name_ar: "قابلية تنفيذ Azure Advisor"
 name_zh: "Advisor 建议修复"
+description_ar: "يحصل على تعليمات المعالجة لتوصيات Azure Advisor المحددة. متى: إصلاح توصية محددة، وتوليد أوامر المعالجة. لا يُستخدم لاكتشاف الموارد غير المستخدمة أو الوفورات أو التحقق المسبق من الحذف (استخدم azure-advisor-cost-optimization)."
 description: "Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT USE FOR: unused-resource discovery, savings or deletion prevalidation (use azure-advisor-cost-optimization)."
 description_zh: "为选定的 Azure Advisor 建议获取修复指引和命令，展示给客户自行执行、未经明确确认不代为执行。需要拿到某条建议的具体修复步骤时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Give me the fix steps for this recommendation"
   - "Generate remediation commands for this finding"
 examples_zh:
   - "把这条建议的修复步骤给我"
   - "生成这个发现项的修复命令"
+examples_ar:
+  - "أعطني خطوات الإصلاح لهذه التوصية"
+  - "ولّد أوامر معالجة لهذه النتيجة"
 author: Microsoft
 version: 1.0.2
 tags:

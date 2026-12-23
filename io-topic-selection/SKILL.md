@@ -1,5 +1,6 @@
 ---
 name: "io-topic-selection"
+name_ar: "اختيار موضوع مجلة IO"
 description: >-
   Use when deciding whether an international-relations project fits International Organization (IO) and which article type to target. IO is the IR-specialist flagship, so the test is a generalizable theory about international politics where an international or cross-border phenomenon is a major cause or effect — not subfield novelty and not a domestic-politics result. Helps frame the IR question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - io
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use io topic selection for this task
   - Help me apply io topic selection to my current project
 name_zh: "《International Organization》选题定位"
+description_ar: "استخدم عند تقرير ما إذا كان مشروع علاقات دولية يناسب International Organization (IO) وأي نوع مقال تستهدفه. IO هي المنصة الرائدة المتخصصة في IR، لذا فالاختبار هو نظرية قابلة للتعميم عن السياسة الدولية تكون فيها ظاهرة دولية أو عابرة للحدود سببًا أو أثرًا رئيسيًا — لا حداثة مجال فرعي ولا نتيجة سياسة محلية. يساعد في تأطير سؤال IR؛ ولا يجمع البيانات."
 description_zh: "判断国际关系项目是否适合投 International Organization 及该选哪种文章类型：该刊是 IR 旗舰，要求关于国际政治的普适理论且国际或跨境现象是主要原因或结果，排除仅子领域新颖或国内政治结论。"
 examples_zh:
   - "我的跨国合作研究适合投 International Organization 吗，适合 Research Article 还是 Note？"
   - "审稿人说我的 IO 稿件只是国内政治研究，帮我用该刊的适配标准检验选题"
+examples_ar:
+  - "استخدم اختيار موضوع مجلة IO لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع مجلة IO على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (io-topic-selection)

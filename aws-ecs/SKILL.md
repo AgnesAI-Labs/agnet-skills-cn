@@ -1,5 +1,6 @@
 ---
 name: aws-ecs
+name_ar: "Amazon ECS"
 description: >-
   Amazon ECS is AWS's managed container orchestrator that runs Docker containers
   on Fargate or EC2. Use this skill to create clusters, write task definitions,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - aws
   - ecs
@@ -23,11 +25,15 @@ examples:
   - Use aws ecs for this task
   - Help me apply aws ecs to my current project
 name_zh: "Amazon ECS 容器编排"
+description_ar: "Amazon ECS هو منسّق الحاويات المُدار من AWS الذي يشغّل حاويات Docker على Fargate أو EC2. استخدم هذه المهارة لإنشاء العناقيد وكتابة تعريفات المهام ونشر الخدمات خلف Application Load Balancer والتراجع عن النشرات الفاشلة والتوسع التلقائي ودفع الصور إلى ECR وتشغيل مهام لمرة واحدة وفتح صدفة بـ ECS Exec. يُستخدم عندما يقول شخص «انشر حاوية إلى ECS» أو «أعد Fargate» أو «خدمة ECS لا تستقر» أو «شغّل مهمة ترحيل»."
 description_zh: >-
   使用 Amazon ECS 在 Fargate 或 EC2 上运行容器，涵盖创建集群、编写任务定义、ALB 后部署服务、失败回滚、自动扩缩容、ECR 推送与 ECS Exec。
 examples_zh:
   - "帮我把这个容器服务部署到 ECS Fargate 并挂上负载均衡器"
   - "ECS 服务一直不稳定，帮我排查任务为什么反复停止"
+examples_ar:
+  - "استخدم Amazon ECS لهذه المهمة"
+  - "ساعدني في تطبيق Amazon ECS على مشروعي الحالي"
 ---
 
 # AWS ECS

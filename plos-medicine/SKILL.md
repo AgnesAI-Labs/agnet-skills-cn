@@ -1,5 +1,6 @@
 ---
 name: "plos-medicine"
+name_ar: "PLOS Medicine"
 description: >-
   Use when targeting PLOS Medicine or deciding whether a medicine or public-health manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - plos
   - medicine
@@ -15,10 +17,14 @@ examples:
   - Use plos medicine for this task
   - Help me apply plos medicine to my current project
 name_zh: "《PLOS Medicine》期刊匹配"
+description_ar: "استخدمه عند استهداف PLOS Medicine أو تقرير ما إذا كانت مخطوطة في الطب أو الصحة العامة تناسب هذه الجهة. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "判断医学或公共卫生稿件是否契合开放获取综合医学刊 PLOS Medicine：强调与临床实践、公共卫生和卫生政策的直接相关性，关注全球健康公平、透明报告和方法严谨，并梳理定位与直接拒稿风险。"
 examples_zh:
   - "这篇关于中低收入国家卫生政策的论文适合投 PLOS Medicine 吗"
   - "帮我按 PLOS Medicine 对随机试验和系统综述的报告要求检查稿件"
+examples_ar:
+  - "استخدم PLOS Medicine لهذه المهمة"
+  - "ساعدني في تطبيق PLOS Medicine على مشروعي الحالي"
 ---
 
 # PLOS Medicine (plos-medicine)

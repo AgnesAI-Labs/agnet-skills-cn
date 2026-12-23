@@ -1,5 +1,6 @@
 ---
 name: hasura
+name_ar: "Hasura"
 description: >-
   Hasura GraphQL Engine v2 generates a real-time GraphQL API (queries,
   mutations, subscriptions) over PostgreSQL and other databases, with row-level
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - graphql
   - postgres
@@ -23,11 +25,15 @@ examples:
   - Use hasura for this task
   - Help me apply hasura to my current project
 name_zh: "Hasura GraphQL 引擎"
+description_ar: "يولّد Hasura GraphQL Engine v2 واجهة GraphQL فورية (استعلامات وتحويلات واشتراكات) فوق PostgreSQL وقواعد بيانات أخرى، مع أذونات على مستوى الصف لكل دور. استخدمه عندما يطلب المستخدم إعداد Hasura أو استضافتها ذاتيًا بـ Docker، أو كتابة قواعد الأذونات، أو إضافة Actions أو Event Triggers لمنطق العمل، أو إدارة الترحيلات والبيانات الوصفية بـ Hasura CLI. يغطي Hasura v2 (graphql-engine)، وليس Hasura DDN (v3)."
 description_zh: >-
   Hasura GraphQL Engine v2 可为 PostgreSQL 等数据库自动生成带查询、变更和订阅的实时 GraphQL API，支持按角色的行级权限、Actions、事件触发器与迁移管理。
 examples_zh:
   - "用 Docker 自托管 Hasura v2，让每个用户只能看到自己的订单"
   - "给 Hasura 写权限规则，允许用户取消订单但不能标记已支付"
+examples_ar:
+  - "استخدم Hasura لهذه المهمة"
+  - "ساعدني في تطبيق Hasura على مشروعي الحالي"
 ---
 
 # Hasura — Instant GraphQL API on PostgreSQL

@@ -1,5 +1,6 @@
 ---
 name: "commres-rebuttal"
+name_ar: "رد أبحاث الاتصال"
 description: >-
   Use when revising a Communication Research (CR) manuscript after a revise-and-resubmit. CR requires two independent reviews to advance, so the hard problem is satisfying two quantitatively demanding referees — often on measurement, mediation, and confounds — inside the 45-page limit. Plans the revision and response memo; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use commres rebuttal for this task
   - Help me apply commres rebuttal to my current project
 name_zh: "《Communication Research》审稿回复"
+description_ar: "استخدمه عند مراجعة مخطوطة Communication Research (CR) بعد قرار المراجعة وإعادة التقديم. تتطلب CR مراجعتين مستقلتين للتقدم، لذا المشكلة الصعبة هي إرضاء محكمين اثنين كثيري الطلب الكمي — غالباً في القياس والوساطة والعوامل الملبسة — ضمن حد 45 صفحة. يخطط المراجعة ومذكرة الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "处理 Communication Research 的 R&R 修回：CR 需要两位独立审稿人支持才能推进，帮助在 45 页限制内同时满足两位量化专家的测量、机制和混淆变量要求，并规划修回与回复备忘。"
 examples_zh:
   - "Communication Research 给了 R&R，两位审稿人对测量和中介意见不同，帮我规划修回"
   - "新增分析会超过 45 页限制，帮我决定哪些放线上补充材料并写回复信"
+examples_ar:
+  - "استخدم رد أبحاث الاتصال لهذه المهمة"
+  - "ساعدني في تطبيق رد أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # R&R Revision & Response (commres-rebuttal)

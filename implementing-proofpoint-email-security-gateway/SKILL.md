@@ -1,5 +1,6 @@
 ---
 name: "implementing-proofpoint-email-security-gateway"
+name_ar: "بوابة أمان البريد Proofpoint"
 description: >-
   Deploy and configure Proofpoint Email Protection as a secure email gateway to detect and block phishing, malware, BEC, and spam before messages reach user inboxes.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - proofpoint
   - email
@@ -17,10 +19,14 @@ examples:
   - Use implementing proofpoint email security gateway for this task
   - Help me apply implementing proofpoint email security gateway to my current project
 name_zh: "Proofpoint 邮件安全网关"
+description_ar: "ينشر ويضبط Proofpoint Email Protection كبوابة بريد إلكتروني آمنة لكشف وحظر التصيد والبرمجيات الخبيثة وBEC والبريد المزعج قبل وصول الرسائل إلى صناديق بريد المستخدمين."
 description_zh: "将 Proofpoint Email Protection 配置为安全邮件网关，在邮件到达用户收件箱前检测并阻断钓鱼、恶意软件、商务邮件欺诈和垃圾邮件。"
 examples_zh:
   - "把公司所有入站和出站邮件都指向 Proofpoint 安全网关，并配置垃圾邮件和 BEC 拦截策略"
   - "一封 BEC 邮件穿过了 Proofpoint 网关，帮我调一下网关策略和隔离规则"
+examples_ar:
+  - "استخدم بوابة أمان البريد Proofpoint لهذه المهمة"
+  - "ساعدني في تطبيق بوابة أمان البريد Proofpoint على مشروعي الحالي"
 ---
 # Implementing Proofpoint Email Security Gateway
 

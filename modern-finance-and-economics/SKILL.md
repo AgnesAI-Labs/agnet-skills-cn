@@ -1,5 +1,6 @@
 ---
 name: "modern-finance-and-economics"
+name_ar: "المالية والاقتصاد الحديث"
 description: >-
   Use when targeting 《现代财经（天津财经大学学报）》(Modern Finance and Economics — 天津市教委主管、天津财经大学主办的经济类月刊, 1981 创刊, CN 12-1387/F) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - modern
   - finance
@@ -16,10 +18,14 @@ examples:
   - Use modern finance and economics for this task
   - Help me apply modern finance and economics to my current project
 name_zh: "《现代财经（天津财经大学学报）》期刊匹配"
+description_ar: "استخدمه عند استهداف مجلة 《现代财经（天津财经大学学报）》(Modern Finance and Economics — مجلة اقتصادية شهرية تشرف عليها لجنة التعليم في تيانجين وتصدرها جامعة تيانجين للمالية والاقتصاد، تأسست 1981، CN 12-1387/F) أو تقرير ما إذا كانت مخطوطة اقتصادية/إدارية صينية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "判断中文经管稿件是否适合投天津财经大学主办的《现代财经（天津财经大学学报）》：该刊为经济类月刊，侧重财政金融、会计审计与资本市场、产业经济和城市区域经济；技能说明其 4000–5000 字符正文、200 字摘要、GB/T 7714 尾注文献、约 10 个工作日审稿反馈等要求，并提醒勿与其他同名“学报”混淆。"
 examples_zh:
   - "我这篇讲资本市场和审计质量的稿子投《现代财经（天津财经大学学报）》怎么样？"
   - "帮我把这篇稿件按《现代财经》的摘要和 GB/T 7714 参考文献格式调整好"
+examples_ar:
+  - "استخدم المالية والاقتصاد الحديث لهذه المهمة"
+  - "ساعدني في تطبيق المالية والاقتصاد الحديث على مشروعي الحالي"
 ---
 
 # 《现代财经（天津财经大学学报）》投稿（modern-finance-and-economics）

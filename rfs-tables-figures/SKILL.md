@@ -1,5 +1,6 @@
 ---
 name: "rfs-tables-figures"
+name_ar: "جداول وأشكال RFS"
 description: >-
   Use when main-paper exhibits are the bottleneck for a The Review of Financial Studies (RFS) manuscript — table layout, standard-error reporting, and publication-grade figures. Finalizes exhibits; does NOT decide robustness content or move material to the appendix.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use rfs tables figures for this task
   - Help me apply rfs tables figures to my current project
 name_zh: "《The Review of Financial Studies》图表制作"
+description_ar: "استخدمه عندما تكون المعروضات في الورقة الرئيسية عنق الزجاجة في مخطوطة لمجلة The Review of Financial Studies (RFS) — تخطيط الجداول، والإبلاغ عن الأخطاء المعيارية، والأشكال بمستوى النشر. ينهي المعروضات؛ ولا يقرر محتوى المتانة ولا ينقل المواد إلى الملحق."
 description_zh: "打磨《The Review of Financial Studies》（RFS）正文图表：表格布局、标准误与聚类标注、显著性星号一致性，以及达到发表水准的图形，让每张图表不读正文也能看懂。"
 examples_zh:
   - "帮我改一下 RFS 主表，列太多读不清，标准误和聚类也没标明白"
   - "这张图太像软件默认输出，帮我按 RFS 发表标准重做"
+examples_ar:
+  - "استخدم جداول وأشكال RFS لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال RFS على مشروعي الحالي"
 ---
 
 # Tables & Figures (rfs-tables-figures)

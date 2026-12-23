@@ -1,5 +1,6 @@
 ---
 name: "jmis-rebuttal"
+name_ar: "الرد على المحكمين — JMIS"
 description: >-
   Use when planning and drafting the response to a Journal of Management Information Systems (JMIS) major/minor revision — a point-by-point reply to the EIC, Associate Editor, and double-anonymized referees that resolves identification, measurement, contribution, and robustness concerns. Plans and drafts the response; revisit earlier jmis-* skills to execute the underlying fixes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jmis rebuttal for this task
   - Help me apply jmis rebuttal to my current project
 name_zh: "《Journal of Management Information Systems》审稿回复"
+description_ar: "استخدمها عند تخطيط وصياغة الرد على مراجعة كبرى/صغرى في Journal of Management Information Systems (JMIS) — رد نقطة بنقطة للمحرر العام والمحرر المشارك والمراجعين مزدوجي التعمية يعالج مخاوف التحديد والقياس والمساهمة والمتانة. تخطط وتصوغ الرد؛ وأعد زيارة مهارات jmis-* السابقة لتنفيذ الإصلاحات الأساسية."
 description_zh: "规划并起草《Journal of Management Information Systems》（JMIS）大修或小修决定的回复信：逐条回应主编、副编辑和双盲审稿人关于识别、测量、贡献与稳健性的关切，并指向修改稿中的具体位置。"
 examples_zh:
   - "收到 JMIS 大修，副编辑和审稿人对识别策略意见不一，帮我规划回复策略"
   - "把这轮 JMIS 审稿意见整理成逐条回复信，每一条标出修改稿位置"
+examples_ar:
+  - "استخدم الرد على المحكمين — JMIS لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JMIS على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jmis-rebuttal)

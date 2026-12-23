@@ -1,5 +1,6 @@
 ---
 name: deep-work
+name_ar: "العمل العميق"
 description: >-
   Use when someone wants to plan a deep work day, time-block their calendar or
   task list, budget or cut shallow work, protect focus hours, track deep-work
@@ -14,6 +15,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - deep
   - work
@@ -21,11 +23,15 @@ examples:
   - Use deep work for this task
   - Help me apply deep work to my current project
 name_zh: "深度工作规划"
+description_ar: "استخدمها عندما يريد شخص تخطيط يوم عمل عميق، أو تقسيم تقويمه أو قائمة مهامه إلى فترات زمنية، أو ضبط ميزانية العمل السطحي أو تقليصه، أو حماية ساعات التركيز، أو تتبّع جلسات العمل العميق وسلاسلها، أو تنفيذ طقس إغلاق نهاية اليوم، أو عندما يقول «/deep-work» أو «/time-block». تصنّف المهام إلى عميقة وسطحية، وتبني جدولًا زمنيًا يضع الطاقة أولًا ويرفض العمل العميق بما يتجاوز حد 4 ساعات، وتجمّع العمل السطحي في نافذتين كحد أقصى، وتسجّل جلسات التركيز مقابل هدف أسبوعي."
 description_zh: >-
   将任务区分为深度与浅层工作，按精力优先编排时间块日程，把浅层工作批量集中处理，并记录专注时长和连续天数，帮助保护专注时段。
 examples_zh:
   - "帮我给今天的任务清单排个时间块，深度工作别超过 4 小时。"
   - "这周专注时长还差多少？帮我规划明天并记录一次深度工作。"
+examples_ar:
+  - "استخدم العمل العميق لهذه المهمة"
+  - "ساعدني في تطبيق العمل العميق على مشروعي الحالي"
 ---
 
 # Deep Work — Time-Block the Day, Budget the Shallow

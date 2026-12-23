@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-access-javascript"
+name_ar: "الوصول إلى الحساب — JavaScript SDK"
 description: >-
   Configure account addresses, authentication providers, IP access controls, billing groups, and integration secrets. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account access javascript for this task
   - Help me apply telnyx account access javascript to my current project
 name_zh: "Telnyx 账户访问配置（JavaScript）"
+description_ar: "هيّئ عناوين الحساب، ومزوّدي المصادقة، وضوابط وصول IP، ومجموعات الفوترة، وأسرار التكامل. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "用 Telnyx Node.js SDK 设置账户地址、认证提供商、IP 访问控制、账单分组，并创建或更新集成密钥。"
 examples_zh:
   - "用 JS SDK 列出 Telnyx 账户的集成密钥和认证提供商"
   - "帮我把办公网 IP 加到 Telnyx 账户访问白名单"
+examples_ar:
+  - "استخدم الوصول إلى الحساب — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق الوصول إلى الحساب — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

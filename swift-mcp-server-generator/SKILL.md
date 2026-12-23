@@ -1,17 +1,23 @@
 ---
 name: swift-mcp-server-generator
+name_ar: "مولّد خادم MCP بـ Swift"
 name_zh: "Swift MCP 服务器生成"
+description_ar: "ولّد مشروع خادم Model Context Protocol كاملًا بـ Swift باستخدام حزمة MCP Swift SDK الرسمية."
 description: Generate a complete Model Context Protocol server project in Swift using the official MCP Swift SDK package.
 description_zh: "用官方 MCP Swift SDK 包生成完整的 Swift MCP 服务器项目。要新建 Swift 版 MCP 服务器时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Generate a Swift MCP server project"
   - "Scaffold tools in Swift"
 examples_zh:
   - "生成一个 Swift 版 MCP 服务器项目"
   - "用 Swift 搭一套工具"
+examples_ar:
+  - "ولّد مشروع خادم MCP بـ Swift"
+  - "هيّئ الأدوات بـ Swift"
 author: GitHub
 version: 1.0.0
 tags:

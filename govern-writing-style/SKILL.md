@@ -1,5 +1,6 @@
 ---
 name: "govern-writing-style"
+name_ar: "أسلوب الكتابة لمجلة Governance"
 description: >-
   Use when drafting or polishing a Governance: An International Journal of Policy, Administration, and Institutions manuscript so it reads for a comparative/international public-administration and political-science audience, front-loads the contribution, and fits the caps (≤ 9,000 words excluding citations; ~150-word abstract). Tightens prose and framing; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - style
@@ -15,10 +17,14 @@ examples:
   - Use govern writing style for this task
   - Help me apply govern writing style to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》写作风格"
+description_ar: "استخدمه عند صياغة أو تلميع مخطوطة في مجلة Governance: An International Journal of Policy, Administration, and Institutions بحيث تُقرأ لجمهور الإدارة العامة المقارنة/الدولية والعلوم السياسية، وتُبرز المساهمة في المقدمة، وتلتزم بالحدود (≤ 9,000 كلمة دون الاستشهادات؛ ملخص ~150 كلمة). يشدد النثر والتأطير؛ ولا يختلق المحتوى."
 description_zh: "打磨 Governance 稿件的行文与框架，使文章面向比较与国际公共行政、政治学读者，开头即突出贡献，并满足正文不超过 9000 词、约 150 词摘要的篇幅上限；只收紧表达，不虚构内容。"
 examples_zh:
   - "帮我润色 Governance 投稿的引言，让比较制度贡献在前两段就凸显出来"
   - "这篇 Governance 稿子正文超了 9000 词，帮我精简并改成更符合该刊风格的摘要"
+examples_ar:
+  - "استخدم أسلوب الكتابة لمجلة Governance لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة لمجلة Governance على مشروعي الحالي"
 ---
 
 # Writing Style (govern-writing-style)

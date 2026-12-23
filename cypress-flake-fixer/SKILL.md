@@ -1,17 +1,23 @@
 ---
 name: cypress-flake-fixer
+name_ar: "إصلاح اختبارات Cypress المتقلبة"
 name_zh: "Cypress 抖动修复"
+description_ar: "اعثر وأصلح الأنماط المضادة المسببة للتقليب في مجموعة Cypress القائمة، والواجهات المحذوفة في Cypress 12 إلى 16. يحزم ماسحاً بلا اعتماديات لتأخيرات cy.wait() الثابتة، وقيم إرجاع الأوامر المعينة، وasync/await، وforce: true، والتسلسل بعد الإجراءات، وexpect() لمرة واحدة داخل .then()، والاختبار الشرطي، والواجهات المحذوفة مثل Cypress.env() وcy.exec() وcy.server()/cy.route(). استخدمه عند الطلب لإصلاح اختبارات Cypress المتقلبة، أو إزالة cy.wait، أو تثبيت أو تحصين مجموعة Cypress، أو تدقيق مواصفات Cypress، أو تصحيح أخطاء \"detached from the DOM\"، أو التحضير للترقية إلى Cypress 15 أو 16."
 description: "Find and fix flake-prone anti-patterns in an existing Cypress suite, and APIs removed in Cypress 12 to 16. Bundles a zero-dependency scanner for fixed cy.wait() delays, assigned command return values, async/await, force: true, chaining after actions, one-shot expect() inside .then(), conditional testing, and removed APIs such as Cypress.env(), cy.exec(), cy.server()/cy.route(). Use when asked to fix flaky Cypress tests, remove cy.wait, stabilize or harden a Cypress suite, audit Cypress specs, debug \"detached from the DOM\" errors, or prepare an upgrade to Cypress 15 or 16."
 description_zh: "审计并修复 Cypress 套件中的抖动反模式与 Cypress 12-16 移除的 API：固定 cy.wait 延迟、命令返回值赋值、force: true、条件测试等，附零依赖扫描器；不靠重试、加超时或 force 掩盖问题。测试本地过 CI 挂时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Remove the fixed cy.wait calls in our specs"
   - "Stabilize this flaky Cypress suite"
 examples_zh:
   - "把测试里写死的 cy.wait 清掉"
   - "让这个抖动的 Cypress 套件稳定下来"
+examples_ar:
+  - "أزل استدعاءات cy.wait الثابتة في مواصفاتنا"
+  - "ثبّت مجموعة Cypress المتقلبة هذه"
 author: GitHub
 version: 1.0.0
 tags:

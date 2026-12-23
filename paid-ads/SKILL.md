@@ -1,5 +1,6 @@
 ---
 name: paid-ads
+name_ar: "الإعلانات المدفوعة"
 description: >-
   Use for paid campaign strategy on Google, Meta, LinkedIn or X: structure,
   targeting, bids, retargeting and budgets. Scores account health with
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - paid
   - ads
@@ -18,11 +20,15 @@ examples:
   - Use paid ads for this task
   - Help me apply paid ads to my current project
 name_zh: "付费广告策略与账户优化"
+description_ar: "استخدمه لاستراتيجية الحملات المدفوعة على Google أو Meta أو LinkedIn أو X: الهيكل، والاستهداف، والمزايدات، وإعادة الاستهداف، والميزانيات. يقيّم صحة الحساب باستخدام ad_health_scorer.py وينمذج ROAS باستخدام roas_calculator.py. لنصوص الإعلانات فقط: ad-creative."
 description_zh: >-
   制定和优化 Google、Meta、LinkedIn、X 平台的付费广告策略，涵盖账户结构、受众定向、出价、再营销和预算分配，并可评估账户健康度和建模 ROAS。
 examples_zh:
   - "帮我给 Google 和 Meta 广告账户做一次健康度评分，并给出预算分配建议"
   - "这个季度的 ROAS 不理想，帮我重新设计受众定向和再营销策略"
+examples_ar:
+  - "استخدم الإعلانات المدفوعة لهذه المهمة"
+  - "ساعدني في تطبيق الإعلانات المدفوعة على مشروعي الحالي"
 ---
 
 # Paid Ads

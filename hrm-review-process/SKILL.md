@@ -1,5 +1,6 @@
 ---
 name: "hrm-review-process"
+name_ar: "عملية مراجعة HRM"
 description: >-
   Use when calibrating expectations for the Human Resource Management (Wiley "HRM") editorial process — the EIC fit/relevance screen, double-blind peer review, the developmental R&R culture, and reading a decision letter. Explains the process and how to read decisions; it does not draft the response (hrm-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - review
@@ -16,10 +18,14 @@ examples:
   - Use hrm review process for this task
   - Help me apply hrm review process to my current project
 name_zh: "《Human Resource Management》审稿流程"
+description_ar: "استخدمه عند معايرة التوقعات للعملية التحريرية في Human Resource Management (Wiley «HRM») — فحص الملاءمة/الأهمية من المحرر الرئيسي، ومراجعة الأقران مزدوجة التعمية، وثقافة R&R التنموية، وقراءة خطاب القرار. يشرح العملية وكيفية قراءة القرارات؛ ولا يصوغ الرد (hrm-rebuttal)."
 description_zh: "帮助作者理解 Human Resource Management 的审稿流程与决策含义：主编的契合度与相关性初筛、双盲同行评审、发展性 R&R 文化和决定信解读，用于投稿前校准预期或收到决定后判断；不负责起草回复。"
 examples_zh:
   - "Human Resource Management 初审是主编先筛吗？我大概要等多久，R&R 和 reject 怎么读？"
   - "收到 HRM 的 R&R 信了，帮我分析这封信的措辞说明下一步该做什么"
+examples_ar:
+  - "استخدم عملية مراجعة HRM لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة HRM على مشروعي الحالي"
 ---
 
 # Understanding the Review Process (hrm-review-process)

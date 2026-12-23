@@ -1,17 +1,23 @@
 ---
 name: acreadiness-policy
+name_ar: "سياسة AgentRC"
 name_zh: "就绪度评分策略"
+description_ar: "يساعد المستخدم على اختيار سياسة AgentRC أو كتابتها أو تطبيقها. تخصّص السياسات تنقيط الجاهزية بتعطيل الفحوص غير ذات الصلة، أو تجاوز الأثر/المستوى، أو ضبط حدود نسبة النجاح، أو ربط خطوط الأساس المؤسسية بتجاوزات الفريق. يُستخدم عندما يسأل المستخدم عن الوضع الصارم، أو التنقيط الخاص بالذكاء الاصطناعي فقط، أو الأوزان المخصصة، أو بوابات CI، أو يريد توحيدًا على مستوى المؤسسة."
 description: Help the user pick, write, or apply an AgentRC policy. Policies customise readiness scoring by disabling irrelevant checks, overriding impact/level, setting pass-rate thresholds, or chaining org baselines with team overrides. Use when the user asks about strict mode, AI-only scoring, custom weights, CI gating, or wants org-wide standardisation.
 description_zh: "帮助选择、编写或应用 AgentRC 评分策略：关闭不相关检查、覆盖权重与等级、设置通过率阈值或叠加组织基线。在讨论严格模式、AI 专项评分、CI 门禁或组织标准化时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up a strict-mode readiness policy"
   - "Customize scoring weights for org-wide CI gating"
 examples_zh:
   - "配置一个严格模式的就绪度评分策略"
   - "为组织级 CI 门禁自定义评分权重"
+examples_ar:
+  - "أعدّ سياسة جاهزية بالوضع الصارم"
+  - "خصّص أوزان التنقيط لبوابة CI على مستوى المؤسسة"
 author: GitHub
 version: 1.0.0
 tags:

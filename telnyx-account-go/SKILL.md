@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-go"
+name_ar: "الحساب — Go SDK"
 description: >-
   Manage account balance, payments, invoices, webhooks, and view audit logs and detail records. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -16,10 +18,14 @@ examples:
   - Use telnyx account go for this task
   - Help me apply telnyx account go to my current project
 name_zh: "Telnyx 账户账单与审计（Go）"
+description_ar: "أدِر رصيد الحساب والمدفوعات والفواتير وwebhooks، واعرض سجلات التدقيق وسجلات التفاصيل. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "用 Telnyx Go SDK 查看账户余额、发起付款、获取发票、管理 webhook，并检索审计日志与明细记录。"
 examples_zh:
   - "用 Go SDK 查询 Telnyx 账户余额和已付款项"
   - "在 Go 里把 Telnyx 账户的 webhook 地址改成新域名"
+examples_ar:
+  - "استخدم الحساب — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق الحساب — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

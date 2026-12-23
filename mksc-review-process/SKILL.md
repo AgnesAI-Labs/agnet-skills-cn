@@ -1,5 +1,6 @@
 ---
 name: "mksc-review-process"
+name_ar: "عملية مراجعة Marketing Science"
 description: >-
   Use when understanding how Marketing Science evaluates a manuscript — the double-anonymous Senior-Editor / Associate-Editor routing, what the first-pass and review look for, and how to read a decision letter. Explains the process; it does not draft the revision response (mksc-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - review
@@ -16,10 +18,14 @@ examples:
   - Use mksc review process for this task
   - Help me apply mksc review process to my current project
 name_zh: "《Marketing Science》审稿流程"
+description_ar: "استخدمه لفهم كيفية تقييم Marketing Science لمخطوطة — توجيه المحرر الأول/المحرر المساعد مزدوج التعمية، وما تبحث عنه الجولة الأولى والمراجعة، وكيفية قراءة خطاب القرار. يشرح العملية؛ ولا يصوغ رد المراجعة (mksc-rebuttal)."
 description_zh: "说明 Marketing Science 如何评审稿件：双匿名规则下高级编辑与副编辑的分工路由、初审和评审关注点，以及如何解读决定信，帮助理解它与单盲的经济学或营销期刊有何不同。"
 examples_zh:
   - "刚收到 Marketing Science 的 R&R，帮我解读这封决定信和审稿人意见代表什么"
   - "Marketing Science 的双匿名审稿流程和 Management Science 有什么区别？"
+examples_ar:
+  - "استخدم عملية مراجعة Marketing Science لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة Marketing Science على مشروعي الحالي"
 ---
 
 # Review Process (mksc-review-process)

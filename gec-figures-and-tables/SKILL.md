@@ -1,5 +1,6 @@
 ---
 name: "gec-figures-and-tables"
+name_ar: "الأشكال والجداول لمجلة GEC"
 description: >-
   Use when designing the figures, tables, framework diagrams, and maps for a Global Environmental Change (GEC) manuscript, plus the required Highlights. GEC reaches an interdisciplinary, policy-relevant audience, so exhibits must be self-contained and legible across disciplines. Improves exhibits; it does not fabricate data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - figures
@@ -16,10 +18,14 @@ examples:
   - Use gec figures and tables for this task
   - Help me apply gec figures and tables to my current project
 name_zh: "《Global Environmental Change》图表制作"
+description_ar: "يُستخدم عند تصميم الأشكال والجداول ومخططات الإطار والخرائط لمخطوطة Global Environmental Change (GEC)، بالإضافة إلى Highlights المطلوبة. تصل GEC إلى جمهور متعدد التخصصات ذي صلة بالسياسات، لذا يجب أن تكون المعروضات ذاتية الاكتفاء ومقروءة عبر التخصصات. يحسّن المعروضات؛ ولا يختلق البيانات."
 description_zh: "设计 Global Environmental Change 的图、表、框架示意图和地图以及必需的 Highlights，使展品跨学科自含、在黑白印刷下仍可读，并判断哪些放正文、哪些进补充材料。"
 examples_zh:
   - "帮我为 GEC 论文画一张跨学科读者也能看懂的概念框架图"
   - "按 Global Environmental Change 要求写 3–5 条 Highlights 并整理主图表"
+examples_ar:
+  - "استخدم الأشكال والجداول لمجلة GEC لهذه المهمة"
+  - "ساعدني في تطبيق الأشكال والجداول لمجلة GEC على مشروعي الحالي"
 ---
 
 # Figures & Tables (gec-figures-and-tables)

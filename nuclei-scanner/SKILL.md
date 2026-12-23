@@ -1,5 +1,6 @@
 ---
 name: nuclei-scanner
+name_ar: "ماسح Nuclei"
 description: >-
   Scans web applications and infrastructure for vulnerabilities with Nuclei, a
   template-based security scanner. Use when someone asks to "scan for
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - security
   - vulnerability
@@ -24,11 +26,15 @@ examples:
   - Use nuclei scanner for this task
   - Help me apply nuclei scanner to my current project
 name_zh: "Nuclei 漏洞扫描"
+description_ar: "يفحص تطبيقات الويب والبنية التحتية بحثًا عن ثغرات بـ Nuclei، ماسح أمان قائم على القوالب. استخدمه عندما يطلب شخص «فحص الثغرات» أو «فحص أمان موقعي» أو «ماسح Nuclei» أو «إيجاد CVEs» أو «اختبار أمان آلي» أو «تقييم الثغرات» أو «فحص سوء التهيئة» على أنظمة يملكها أو مصرّح باختبارها. يغطي فحص القوالب، والقوالب المخصصة، وتكامل CI، والتقارير حسب الشدة."
 description_zh: >-
   使用模板驱动的安全扫描器 Nuclei 检测 Web 应用和基础设施漏洞，支持自定义 YAML 模板、CI 集成与按严重级别输出报告，仅用于已授权目标。
 examples_zh:
   - "部署前用 Nuclei 扫一下 staging 环境有没有已知漏洞和配置错误。"
   - "帮我写一个 Nuclei 自定义模板，检测内部 API 的未授权访问。"
+examples_ar:
+  - "استخدم ماسح Nuclei لهذه المهمة"
+  - "ساعدني في تطبيق ماسح Nuclei على مشروعي الحالي"
 ---
 
 # Nuclei Scanner

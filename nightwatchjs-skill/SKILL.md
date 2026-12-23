@@ -1,5 +1,6 @@
 ---
 name: nightwatchjs-skill
+name_ar: "اختبارات NightwatchJS"
 description: >-
   Generates NightwatchJS E2E tests in JavaScript. Integrated test runner with
   Selenium WebDriver, built-in assertions, and page objects. Use when user
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - nightwatchjs
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use nightwatchjs skill for this task
   - Help me apply nightwatchjs skill to my current project
 name_zh: "NightwatchJS 端到端测试"
+description_ar: "يولّد اختبارات NightwatchJS E2E بـ JavaScript. مشغّل اختبارات مدمج مع Selenium WebDriver وتأكيدات مدمجة وكائنات صفحات. استخدمه عندما يذكر المستخدم «Nightwatch» أو «NightwatchJS» أو «nightwatch.conf.js». المحفزات: «Nightwatch»، «NightwatchJS»، «nightwatch test»."
 description_zh: >-
   生成 JavaScript 编写的 NightwatchJS 端到端测试，NightwatchJS 集成 Selenium WebDriver、内置断言和页面对象，可用 nightwatch.conf.js 配置，也支持对接 TestMu AI 云端执行。
 examples_zh:
   - "用 NightwatchJS 写一个页面对象的登录流程端到端测试"
   - "配置 nightwatch.conf.js 的 lambdatest 环境并运行测试"
+examples_ar:
+  - "استخدم اختبارات NightwatchJS لهذه المهمة"
+  - "ساعدني في تطبيق اختبارات NightwatchJS على مشروعي الحالي"
 ---
 
 # NightwatchJS Automation Skill

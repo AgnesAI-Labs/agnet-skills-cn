@@ -1,5 +1,6 @@
 ---
 name: ai-act-readiness
+name_ar: "جاهزية قانون الذكاء الاصطناعي الأوروبي"
 description: >-
   EU AI Act readiness: risk tier, duties, deadlines. Load whenever AI ships in
   the EU or the user asks if the Act applies.
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ai
   - act
@@ -17,10 +19,14 @@ examples:
   - Use ai act readiness for this task
   - Help me apply ai act readiness to my current project
 name_zh: "EU AI Act 合规评估"
+description_ar: "جاهزية قانون الذكاء الاصطناعي الأوروبي (EU AI Act): فئة المخاطر، والواجبات، والمواعيد. يُحمَّل كلما أُطلق ذكاء اصطناعي في الاتحاد الأوروبي أو سأل المستخدم إن كان القانون ينطبق."
 description_zh: "依据《EU AI Act》的条款逐项评估 AI 系统的风险等级、角色义务、透明度要求与合规截止时间，适用于系统上线欧盟前的准入审查、符合性声明签署和年度合规复核。"
 examples_zh:
   - "我们的客服 AI 系统准备上线欧盟，帮我判断它属于哪一档风险以及要履行哪些义务"
   - "按 AI 法案第 6 条和第 50 条检查我们的模型，列出高风险的合规缺口"
+examples_ar:
+  - "استخدم جاهزية قانون الذكاء الاصطناعي الأوروبي لهذه المهمة"
+  - "ساعدني في تطبيق جاهزية قانون الذكاء الاصطناعي الأوروبي على مشروعي الحالي"
 ---
 
 # /compliance-os:ai-act-readiness — EU AI Act Forcing Questions

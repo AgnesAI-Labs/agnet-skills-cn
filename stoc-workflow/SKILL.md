@@ -1,5 +1,6 @@
 ---
 name: "stoc-workflow"
+name_ar: "سير عمل STOC"
 description: >-
   Use when planning a STOC (ACM Symposium on Theory of Computing) project calendar — backward planning to the early-November deadline, the STOC/FOCS alternating two-deadline year that theory groups schedule around, full-version and camera-ready milestones, and the June TheoryFest endpoint.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use stoc workflow for this task
   - Help me apply stoc workflow to my current project
 name_zh: "STOC 项目流程"
+description_ar: "استخدمه عند تخطيط تقويم مشروع STOC (ACM Symposium on Theory of Computing) — التخطيط العكسي إلى موعد أوائل نوفمبر، وسنة STOC/FOCS المتناوبة بموعدين التي تنظم حولها مجموعات النظرية جدولها، ومعالم النسخة الكاملة والنسخة النهائية، ونهاية TheoryFest في يونيو."
 description_zh: "为 STOC（ACM 计算理论研讨会）项目排期：从 11 月初截止日期倒推，兼顾 STOC 与 FOCS 交替的双截止年历、完整版与最终版里程碑，以及 6 月 TheoryFest 终点，帮助理论课题组规划整个投稿周期。"
 examples_zh:
   - "帮我从 11 月的 STOC 截止日倒推排一份投稿时间表，包括完整版和 TheoryFest"
   - "STOC 和 FOCS 的截止时间怎么错开的？帮我规划这一年的理论论文投稿节奏"
+examples_ar:
+  - "استخدم سير عمل STOC لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل STOC على مشروعي الحالي"
 ---
 
 # STOC Workflow

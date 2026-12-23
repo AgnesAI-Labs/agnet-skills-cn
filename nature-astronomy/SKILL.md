@@ -1,5 +1,6 @@
 ---
 name: "nature-astronomy"
+name_ar: "Nature Astronomy"
 description: >-
   Use when targeting Nature Astronomy (Nat Astron) or deciding whether an astronomy or astrophysics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - astronomy
@@ -15,10 +17,14 @@ examples:
   - Use nature astronomy for this task
   - Help me apply nature astronomy to my current project
 name_zh: "《Nature Astronomy》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Astronomy (Nat Astron) أو تقرير ما إذا كانت مخطوطة فلك أو فيزياء فلكية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "天文学或天体物理稿件够不够 Nature Astronomy 的门槛？核对概念意义是否超出单一子领域、能否向整个天文界讲清价值，并检查观测或建模证据、刊物体例与编辑初筛风险。"
 examples_zh:
   - "我这篇系外行星观测研究投 Nature Astronomy 够格吗？"
   - "按 Nature Astronomy 的体例检查稿件，并判断会不会在编辑初筛被拒"
+examples_ar:
+  - "استخدم Nature Astronomy لهذه المهمة"
+  - "ساعدني في تطبيق Nature Astronomy على مشروعي الحالي"
 ---
 
 # Nature Astronomy (nature-astronomy)

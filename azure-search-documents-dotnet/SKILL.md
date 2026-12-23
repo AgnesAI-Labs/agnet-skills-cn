@@ -1,17 +1,23 @@
 ---
 name: azure-search-documents-dotnet
+name_ar: "Azure AI Search لـ .NET"
 name_zh: "AI Search .NET"
+description_ar: "SDK الخاص بـ Azure AI Search لـ .NET (Azure.Search.Documents). تُستخدم لبناء تطبيقات بحث بالنص الكامل والبحث المتجهي والدلالي والهجين. يغطي SearchClient (الاستعلامات وCRUD للمستندات)، وSearchIndexClient (إدارة الفهارس)، وSearchIndexerClient (الفهارس والفهارس الفهرسة ومجموعات المهارات). المحفزات: «Azure Search .NET»، «SearchClient»، «SearchIndexClient»، «vector search C#»، «semantic search .NET»، «hybrid search»، «Azure.Search.Documents»."
 description: "Azure AI Search SDK for .NET (Azure.Search.Documents). Use for building search applications with full-text, vector, semantic, and hybrid search. Covers SearchClient (queries, document CRUD), SearchIndexClient (index management), and SearchIndexerClient (indexers, skillsets). Triggers: \"Azure Search .NET\", \"SearchClient\", \"SearchIndexClient\", \"vector search C#\", \"semantic search .NET\", \"hybrid search\", \"Azure.Search.Documents\"."
 description_zh: "Azure AI Search .NET SDK（Azure.Search.Documents）：全文、向量、语义与混合检索，覆盖查询与文档 CRUD、索引管理、索引器与技能集。在 .NET 中构建搜索应用时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Query an index with vector search in .NET"
   - "Create an indexer with a skillset"
 examples_zh:
   - "在 .NET 里用向量检索查询索引"
   - "建一个带技能集的索引器"
+examples_ar:
+  - "استعلم عن فهرس بالبحث المتجهي في .NET"
+  - "أنشئ مفهرسًا مع مجموعة مهارات"
 author: Microsoft
 version: 1.0.0
 tags:

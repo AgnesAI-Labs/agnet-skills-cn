@@ -1,5 +1,6 @@
 ---
 name: "ahr-review-process"
+name_ar: "عملية المراجعة AHR"
 description: >-
   Use to understand how The American Historical Review (AHR) evaluates a manuscript — double-blind anonymous review by at least six scholars, a six-to-eight-month timeline, an 8-10% acceptance rate, and the large commissioned book/media review section. Sets expectations and shapes the article to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - review
@@ -16,10 +18,14 @@ examples:
   - Use ahr review process for this task
   - Help me apply ahr review process to my current project
 name_zh: "《The American Historical Review》审稿流程"
+description_ar: "يُستخدم لفهم كيفية تقييم The American Historical Review (AHR) للمخطوطة — مراجعة مجهولة مزدوجة الإخفاء من ستة علماء على الأقل، وجدول زمني من ستة إلى ثمانية أشهر، ومعدل قبول 8-10%، وقسم كبير مفوّض لمراجعات الكتب والوسائط. يضع التوقعات ويشكّل المقالة لتصمد في المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "说明《The American Historical Review》（AHR）如何评审稿件：双盲匿名评审、至少六位学者审读、六到八个月周期、约 8–10% 的录用率，以及独立的书评与媒体评论板块，帮助作者建立预期并调整文章以通过评审。"
 examples_zh:
   - "AHR 的评审要多久，至少六位审稿人意味着什么？"
   - "研究论文和书评板块的流程有什么区别，投稿该选哪个？"
+examples_ar:
+  - "استخدم عملية المراجعة AHR لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة AHR على مشروعي الحالي"
 ---
 
 # Review Process (ahr-review-process)

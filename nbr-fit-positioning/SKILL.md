@@ -1,5 +1,6 @@
 ---
 name: "nbr-fit-positioning"
+name_ar: "ملاءمة وتحديد موقع 南开管理评论"
 description: >-
   Use to judge whether a manuscript fits 《南开管理评论》 (Nankai Business Review) before investing in revision, and to re-route off-fit papers — math models to 管理科学学报, macro policy-evaluation to 管理世界 / 中国工业经济, capital-market governance to 会计研究 / 金融研究. Use when the topic, method, or framing might be a mismatch for a theory-building management journal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - fit
@@ -16,10 +18,14 @@ examples:
   - Use nbr fit positioning for this task
   - Help me apply nbr fit positioning to my current project
 name_zh: "《南开管理评论》对口判断与改投"
+description_ar: "استخدمه للحكم عمّا إذا كانت المخطوطة تناسب 《南开管理评论》(Nankai Business Review) قبل الاستثمار في المراجعة، وإعادة توجيه الأوراق غير الملائمة — النماذج الرياضية إلى 管理科学学报، وتقييم السياسات الكلي إلى 管理世界 / 中国工业经济، وحوكمة سوق المال إلى 会计研究 / 金融研究. استخدمه عندما قد يكون الموضوع أو المنهج أو التأطير غير متطابق مع مجلة إدارة لبناء النظرية."
 description_zh: "在投入修改前判断稿件是否对口《南开管理评论》，并指出改投去向：数理模型与运筹转《管理科学学报》，宏观政策评估转《管理世界》或《中国工业经济》，资本市场治理转《会计研究》或《金融研究》。"
 examples_zh:
   - "我这篇做数理优化的稿子适合投《南开管理评论》吗，还是该改投？"
   - "对照改投表看看，这篇公司治理实证该投《南开管理评论》还是会计金融刊"
+examples_ar:
+  - "استخدم ملاءمة وتحديد موقع 南开管理评论 لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة وتحديد موقع 南开管理评论 على مشروعي الحالي"
 ---
 
 # 对口判断与改投（nbr-fit-positioning）

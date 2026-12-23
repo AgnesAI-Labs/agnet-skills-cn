@@ -1,5 +1,6 @@
 ---
 name: "amanthro-review-process"
+name_ar: "عملية مراجعة AA"
 description: >-
   Use when you need to understand how American Anthropologist (AA) evaluates a manuscript — editorial screening, anonymous peer review under an ethics of care, the four-field editorial board, decision categories, and how section choice shapes the path. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - review
@@ -16,10 +18,14 @@ examples:
   - Use amanthro review process for this task
   - Help me apply amanthro review process to my current project
 name_zh: "《American Anthropologist》审稿流程"
+description_ar: "يُستخدم عند الحاجة إلى فهم كيفية تقييم American Anthropologist (AA) للمخطوطة — الفرز التحريري، ومراجعة الأقران المجهولة في إطار أخلاقيات الرعاية، ومجلس التحرير للحقول الأربعة، وفئات القرار، وكيف يشكّل اختيار القسم المسار. يضع التوقعات ويشكّل الورقة لتصمد في المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 AA 如何评审稿件：编辑初筛、秉持关怀伦理的匿名同行评审、四领域编委会、决定类型以及栏目选择如何影响评审路径，帮助预判失分点。"
 examples_zh:
   - "AA 的匿名评审讲关怀伦理，这对作者意味着什么、我该怎么准备"
   - "帮我按 AA 的初筛和四领域评审标准压测稿件最可能被质疑之处"
+examples_ar:
+  - "استخدم عملية مراجعة AA لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة AA على مشروعي الحالي"
 ---
 
 # Review Process (amanthro-review-process)

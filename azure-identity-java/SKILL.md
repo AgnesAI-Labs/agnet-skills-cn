@@ -1,17 +1,23 @@
 ---
 name: azure-identity-java
+name_ar: "Azure Identity (Java)"
 name_zh: "Azure 认证 Java"
+description_ar: "مكتبة Azure Identity لمصادقة Java مع خدمات Azure. يُستخدم عند تنفيذ DefaultAzureCredential أو الهوية المُدارة أو مدير الخدمة أو أي نمط مصادقة Azure في تطبيقات Java."
 description: Azure Identity library for Java authentication with Azure services. Use when implementing DefaultAzureCredential, managed identity, service principal, or any Azure authentication pattern in Java applications.
 description_zh: "Azure Identity Java 库：基于 Microsoft Entra ID 的 Azure 服务认证，覆盖 DefaultAzureCredential、托管标识与服务主体。在 Java 中配置 Azure 认证时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up DefaultAzureCredential in Java"
   - "Authenticate with a service principal"
 examples_zh:
   - "在 Java 里配置 DefaultAzureCredential"
   - "用服务主体完成认证"
+examples_ar:
+  - "أعد DefaultAzureCredential في Java"
+  - "صادِق بمدير خدمة"
 author: Microsoft
 version: 1.0.0
 tags:

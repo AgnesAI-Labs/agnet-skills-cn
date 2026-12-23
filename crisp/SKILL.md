@@ -1,5 +1,6 @@
 ---
 name: crisp
+name_ar: "Crisp"
 description: >-
   Add live chat and customer support with Crisp. Use when a user asks to add a
   chat widget, implement live customer support, set up a help desk, create a
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - crisp
   - chat
@@ -20,11 +22,15 @@ examples:
   - Use crisp for this task
   - Help me apply crisp to my current project
 name_zh: "Crisp 在线客服"
+description_ar: "أضف دردشة حية ودعماً للعملاء مع Crisp. استخدمه عندما يطلب مستخدم إضافة أداة دردشة، أو تنفيذ دعم عملاء حي، أو إعداد مكتب مساعدة، أو إنشاء قاعدة معرفة، أو إضافة روبوت محادثة إلى موقع."
 description_zh: >-
   接入 Crisp 的一体化客户消息平台，添加网站实时聊天组件、共享收件箱、知识库和聊天机器人，支持 React 集成与 API 自动化回复。
 examples_zh:
   - "帮我给官网加上 Crisp 聊天组件，用户登录后自动带上他们的套餐信息"
   - "用 Crisp API 从脚本里回复最近的客户对话，并把对话关联到对应用户"
+examples_ar:
+  - "استخدم Crisp لهذه المهمة"
+  - "ساعدني في تطبيق Crisp على مشروعي الحالي"
 ---
 
 # Crisp

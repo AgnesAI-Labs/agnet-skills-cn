@@ -1,5 +1,6 @@
 ---
 name: "advmat-figures"
+name_ar: "رسوم Advanced Materials"
 description: >-
   Use when designing or auditing figures for an Advanced Materials manuscript, including the lead figure, multi-panel characterization figures, and the Table-of-Contents graphic, where visual quality is a house expectation. Designs figure strategy; does not run the analysis or write prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - figures
@@ -15,10 +17,14 @@ examples:
   - Use advmat figures for this task
   - Help me apply advmat figures to my current project
 name_zh: "《Advanced Materials》图表制作"
+description_ar: "يُستخدم عند تصميم أو تدقيق الرسوم لمخطوطة Advanced Materials، بما في ذلك الرسم الرئيسي، ورسوم التوصيف متعددة اللوحات، ورسم جدول المحتويات، حيث الجودة البصرية توقع داخلي. يصمّم استراتيجية الرسوم؛ ولا ينفّذ التحليل أو يكتب النثر."
 description_zh: "设计或审查 Advanced Materials 稿件的图表策略：包括一眼传达核心进展的 lead figure、清晰不拥挤的多面板表征图，以及期刊重视的目录（TOC）图，强调视觉质量服务于科学论证。"
 examples_zh:
   - "我的 Advanced Materials lead figure 看不出核心进展，该怎么重画？"
   - "帮我设计一个能当封面级别的 TOC 图并整理表征面板"
+examples_ar:
+  - "استخدم رسوم Advanced Materials لهذه المهمة"
+  - "ساعدني في تطبيق رسوم Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Figures (advmat-figures)

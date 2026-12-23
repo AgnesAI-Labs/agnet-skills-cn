@@ -1,17 +1,23 @@
 ---
 name: clawdtributor
+name_ar: "Clawdtributor"
 name_zh: "PR 贡献排序"
+description_ar: "تقديم PRs في Clawtributor هنا، أو الأسبوع الماضي أو نافذة أخرى: اكتشاف مراجع المحادثات، وإعادة فحص GitHub، والترتيب حسب الأثر."
 description: "Clawtributor PRs here, last week or another window: discover conversation refs, recheck GitHub, rank by impact."
 description_zh: "对指定会话里分享的 OpenClaw PR 和 issue 按影响力排序：发现会话引用、复核 GitHub 状态并排名。想评估一批 PR 的价值时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Rank the OpenClaw PRs shared last week"
   - "Check impact of these contributor PRs"
 examples_zh:
   - "把上周分享的 OpenClaw PR 按影响力排个序"
   - "评估一下这批贡献 PR 的价值"
+examples_ar:
+  - "رتّب PRs الخاصة بـ OpenClaw المشتركة الأسبوع الماضي"
+  - "افحص أثر PRs المساهمين هذه"
 author: OpenClaw
 version: 1.0.0
 tags:

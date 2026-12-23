@@ -1,5 +1,6 @@
 ---
 name: zapier
+name_ar: "الأتمتة في Zapier"
 description: >-
   Zapier is a cloud automation platform that connects thousands of apps with
   no-code workflows called Zaps (trigger-then-action chains), plus optional
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - zapier
   - automation
@@ -23,11 +25,15 @@ examples:
   - Use zapier for this task
   - Help me apply zapier to my current project
 name_zh: "Zapier 工作流自动化"
+description_ar: "Zapier منصة أتمتة سحابية تربط آلاف التطبيقات عبر سير عمل بلا كود يُسمى Zaps (سلاسل مُشغِّل-ثم-إجراء)، إضافة إلى خطوات كود JavaScript اختيارية، وwebhooks، ومنصة مطورين لبناء تكاملات مخصصة. يُستخدم عندما يطلب المستخدم ربط التطبيقات دون كود، أو أتمتة المهام المتكررة، أو مزامنة البيانات بين أدوات SaaS، أو تشغيل سير عمل من webhook، أو نشر تكامل Zapier مخصص."
 description_zh: >-
   Zapier 是无代码云自动化平台，通过 Zap 串联数千个应用，支持 Webhook 触发、JavaScript/Python 代码步骤以及用 Platform CLI 开发自定义集成。适合跨 SaaS 同步数据、触发自动化流程和发布集成。
 examples_zh:
   - "帮我设计一个 Zap，把新线索从表单自动写入 CRM 并发 Slack 通知"
   - "我后端任务完成后要触发 Zapier 的 Webhook，该怎么配置"
+examples_ar:
+  - "استخدم الأتمتة في Zapier لهذه المهمة"
+  - "ساعدني في تطبيق الأتمتة في Zapier على مشروعي الحالي"
 ---
 
 # Zapier

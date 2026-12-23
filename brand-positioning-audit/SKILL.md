@@ -1,5 +1,6 @@
 ---
 name: brand-positioning-audit
+name_ar: "تدقيق تموضع العلامة"
 description: >-
   Use when founder/marketer needs to diagnose positioning problems (ICP clarity,
   differentiation, proof). Also: 'our positioning is generic', 'what makes us
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - brand
   - positioning
@@ -19,11 +21,15 @@ examples:
   - Use brand positioning audit for this task
   - Help me apply brand positioning audit to my current project
 name_zh: "品牌定位审计"
+description_ar: "تُستخدم عندما يحتاج المؤسس/المسوّق إلى تشخيص مشكلات التموضع (وضوح ICP، التمايز، الإثبات). أيضًا: «our positioning is generic»، «what makes us different»، «struggling to explain what we do»، «positioning is weak». ليس لـ: كتابة الإعلانات، وتصميم المواقع، وإنشاء المحتوى الطويل."
 description_zh: >-
   从理想客户清晰度、价值主张、差异化、证据可信度、信息市场匹配和竞争区隔六个维度诊断品牌定位问题，找出根本症结并给出可直接使用的改写文案。
 examples_zh:
   - "客户总觉得我们的介绍很空泛，帮我做一次品牌定位审计"
   - "我们和同行看起来差不多，帮我分析定位问题并重写核心价值主张"
+examples_ar:
+  - "استخدم تدقيق تموضع العلامة لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق تموضع العلامة على مشروعي الحالي"
 ---
 
 > **Optimized for Claude Code, Cursor, and any AI that accepts markdown instructions.**

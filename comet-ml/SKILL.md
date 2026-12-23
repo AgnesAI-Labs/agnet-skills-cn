@@ -1,5 +1,6 @@
 ---
 name: comet-ml
+name_ar: "Comet ML"
 description: >-
   Comet ML is a platform for tracking machine learning experiments, managing
   registered models, and comparing runs. Use when logging experiments,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ml-ops
   - experiment-tracking
@@ -23,11 +25,15 @@ examples:
   - Use comet ml for this task
   - Help me apply comet ml to my current project
 name_zh: "Comet ML 实验追踪"
+description_ar: "Comet ML منصة لتتبع تجارب تعلم الآلة وإدارة النماذج المسجلة ومقارنة التشغيلات. استخدمه عند تسجيل التجارب والمُعامِلات والمقاييس، أو تسجيل إصدارات النماذج، أو مقارنة تشغيلات التدريب؛ تتبع LLM يمر عبر Opik من Comet. يساعد المطورين على تسجيل التجارب ومقارنة إصدارات النماذج وبناء خطوط ML قابلة للتكرار مع إصدار تلقائي للكود والبيانات."
 description_zh: >-
   Comet ML 是机器学习实验追踪平台，用于记录超参数、指标和代码版本，管理模型版本并对比训练运行；LLM 追踪与评估由 Opik 负责。
 examples_zh:
   - "帮我把这个 PyTorch 训练脚本接入 Comet ML，记录每次实验的超参数和 F1"
   - "对比最近几个训练 run，找出效果最好的那组配置"
+examples_ar:
+  - "استخدم Comet ML لهذه المهمة"
+  - "ساعدني في تطبيق Comet ML على مشروعي الحالي"
 ---
 
 # Comet ML — ML Experiment Tracking & Model Management

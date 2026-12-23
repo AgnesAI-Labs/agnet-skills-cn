@@ -1,5 +1,6 @@
 ---
 name: "jfe-empirical-design"
+name_ar: "التصميم التجريبي — JFE"
 description: >-
   Use when settling the measurement and estimation choices of a Journal of Financial Economics (JFE) manuscript — factor construction, portfolio sorts, Fama-MacBeth/GMM, standard-error clustering, and multiple-testing discipline. Covers the design/estimator layer; for causal identification of corporate-finance effects use jfe-identification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - empirical
@@ -16,10 +18,14 @@ examples:
   - Use jfe empirical design for this task
   - Help me apply jfe empirical design to my current project
 name_zh: "《Journal of Financial Economics》实证设计"
+description_ar: "استخدمها عند حسم خيارات القياس والتقدير لمخطوطة Journal of Financial Economics (JFE) — بناء العوامل، وفرز المحافظ، وFama-MacBeth/GMM، وتجميع الأخطاء المعيارية، وانضباط الاختبارات المتعددة. تغطي طبقة التصميم/المقدّر؛ للتحديد السببي لآثار تمويل الشركات استخدم jfe-identification."
 description_zh: "敲定《Journal of Financial Economics》（JFE）稿件的测量与估计层面选择：因子构建、组合排序、Fama-MacBeth 与 GMM、标准误聚类和多重检验纪律。适合在审稿人盯变量定义与推断细节之前自查。"
 examples_zh:
   - "按 JFE 的偏好检查我的组合排序，断点、加权和变量定义都说清楚了吗？"
   - "我的面板回归只按公司聚类，感觉需要双维聚类，怎么报告标准误？"
+examples_ar:
+  - "استخدم التصميم التجريبي — JFE لهذه المهمة"
+  - "ساعدني في تطبيق التصميم التجريبي — JFE على مشروعي الحالي"
 ---
 
 # Empirical Design & Inference (jfe-empirical-design)

@@ -1,5 +1,6 @@
 ---
 name: "review-of-accounting-studies"
+name_ar: "Review of Accounting Studies"
 description: >-
   Use when targeting Review of Accounting Studies (RAST) or deciding whether an accounting manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - review
   - accounting
@@ -16,10 +18,14 @@ examples:
   - Use review of accounting studies for this task
   - Help me apply review of accounting studies to my current project
 name_zh: "《Review of Accounting Studies》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف في Review of Accounting Studies (RAST) أو تقرير ما إذا كانت مخطوطة محاسبية تناسب هذا المنبر. يشفّر ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمي من الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断会计学稿件是否契合《Review of Accounting Studies》（RAST）的定位：该刊重视估值、披露与会计信息经济学，兼收解析模型和扎实的档案实证，并提示投稿费用与直接拒稿风险。"
 examples_zh:
   - "我这篇披露方向的会计论文适合投 RAST 吗？"
   - "帮我评估这份稿件和 Review of Accounting Studies 的匹配度，看看有没有被直接拒稿的风险"
+examples_ar:
+  - "استخدم Review of Accounting Studies لهذه المهمة"
+  - "ساعدني في تطبيق Review of Accounting Studies على مشروعي الحالي"
 ---
 
 # Review of Accounting Studies (review-of-accounting-studies)

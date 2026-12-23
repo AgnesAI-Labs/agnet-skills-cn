@@ -1,5 +1,6 @@
 ---
 name: "sigmod-writing-style"
+name_ar: "أسلوب كتابة SIGMOD"
 description: >-
   Use when revising a SIGMOD research paper's prose and structure, covering the data-management framing readers expect on page one, running examples and architecture figures, scoping systems claims to measured workloads, third-person anonymity phrasing, and fitting a systems argument into 12 ACM-template pages.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - style
@@ -15,10 +17,14 @@ examples:
   - Use sigmod writing style for this task
   - Help me apply sigmod writing style to my current project
 name_zh: "ACM SIGMOD 写作风格"
+description_ar: "يُستخدم عند تنقيح نص وبنية ورقة أبحاث SIGMOD، ويغطي تأطير إدارة البيانات الذي يتوقعه القراء في الصفحة الأولى، والأمثلة الجارية وأشكال البنية، وحصر ادعاءات الأنظمة في أحمال العمل المقيسة، وصياغة التعمية بضمير الغائب، وإدراج حجة الأنظمة في 12 صفحة بقالب ACM."
 description_zh: "修订 SIGMOD 研究论文的行文与结构，首页呈现数据管理读者预期的框架、运行示例与架构图，把系统主张限定在实测负载内，采用第三人称匿名表述并在12页 ACM 模板内讲清系统论证。"
 examples_zh:
   - "按 SIGMOD 的数据管理写作惯例改写论文首页"
   - "帮我检查系统论文里的加速比声明是否超出实测负载"
+examples_ar:
+  - "استخدم أسلوب كتابة SIGMOD لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Writing Style

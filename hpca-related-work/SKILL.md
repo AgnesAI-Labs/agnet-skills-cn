@@ -1,5 +1,6 @@
 ---
 name: "hpca-related-work"
+name_ar: "الأعمال ذات الصلة في HPCA"
 description: >-
   Use when building an HPCA related-work section: sweeping the HPCA/ISCA/MICRO/ASPLOS record on dblp and IEEE Xplore, writing lineage paragraphs with structural deltas, blinding self-citations without touching the bibliography, and honoring the rule that every reference lists all its authors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - related
@@ -16,10 +18,14 @@ examples:
   - Use hpca related work for this task
   - Help me apply hpca related work to my current project
 name_zh: "HPCA 相关工作"
+description_ar: "استخدمه عند بناء قسم الأعمال ذات الصلة في HPCA: مسح سجل HPCA/ISCA/MICRO/ASPLOS على dblp وIEEE Xplore، وكتابة فقرات السلالة مع الفروق البنيوية، وتعمية الاستشهادات الذاتية دون المساس بالمراجع، واحترام قاعدة أن كل مرجع يذكر جميع مؤلفيه."
 description_zh: "撰写 HPCA 相关工作：在 dblp 和 IEEE Xplore 上梳理 HPCA/ISCA/MICRO/ASPLOS 的研究脉络，用结构性差异写清传承关系，在保持参考文献不被匿名化的同时处理自引，并遵守每条文献列全作者的规则。"
 examples_zh:
   - "帮我按 HPCA 的规则重写相关工作，把我们的方法相对 ISCA、MICRO 最近几篇的结构差异讲清"
   - "HPCA 审稿意见说 related work 像堆引用，帮我梳理成有学术谱系的段落"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في HPCA لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في HPCA على مشروعي الحالي"
 ---
 
 # HPCA Related Work

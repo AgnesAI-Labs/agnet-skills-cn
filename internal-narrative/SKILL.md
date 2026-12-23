@@ -1,5 +1,6 @@
 ---
 name: internal-narrative
+name_ar: "السرد الداخلي الموحد"
 description: >-
   Use when preparing an all-hands, investor update, recruiting pitch or crisis
   message, or when stories told to different audiences drift apart. Keeps one
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - internal
   - narrative
@@ -17,11 +19,15 @@ examples:
   - Use internal narrative for this task
   - Help me apply internal narrative to my current project
 name_zh: "企业叙事统一"
+description_ar: "استخدمه عند إعداد اجتماع عام أو تحديث للمستثمرين أو عرض توظيفي أو رسالة أزمة، أو عندما تتباعد القصص المروية لجماهير مختلفة. يحافظ على قصة شركة واحدة ويرصد التناقضات."
 description_zh: >-
   为全员大会、投资人更新、招聘宣讲或危机沟通建立统一的公司叙事，按不同受众转换表达视角，并检测相互矛盾的说法。
 examples_zh:
   - "帮我梳理一份面向员工和投资人的统一公司叙事"
   - "检查我最近的全员大会和投资人邮件有没有说法矛盾"
+examples_ar:
+  - "استخدم السرد الداخلي الموحد لهذه المهمة"
+  - "ساعدني في تطبيق السرد الداخلي الموحد على مشروعي الحالي"
 ---
 
 # Internal Narrative Builder

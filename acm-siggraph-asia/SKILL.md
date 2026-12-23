@@ -1,5 +1,6 @@
 ---
 name: "acm-siggraph-asia"
+name_ar: "ACM SIGGRAPH Asia"
 description: >-
   Use when targeting ACM SIGGRAPH Asia (SIGGRAPH Asia) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer graphics flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - siggraph
@@ -16,10 +18,14 @@ examples:
   - Use acm siggraph asia for this task
   - Help me apply acm siggraph asia to my current project
 name_zh: "ACM SIGGRAPH Asia 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGGRAPH Asia (SIGGRAPH Asia) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للرسومات الحاسوبية (الحدث الرائد)."
 description_zh: "图形学、动画、渲染、几何、仿真与视觉计算论文的 ACM SIGGRAPH Asia 投会判断：该亚太区图形学旗舰要求旗舰级新颖性和可复现的视觉证据，技能给出贡献定位、投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇实时渲染算法论文适合投 SIGGRAPH Asia 吗？"
   - "帮我按 SIGGRAPH Asia 的要求补强这篇几何处理论文的视觉结果和可复现证据"
+examples_ar:
+  - "استخدم ACM SIGGRAPH Asia لهذه المهمة"
+  - "ساعدني في تطبيق ACM SIGGRAPH Asia على مشروعي الحالي"
 ---
 
 # ACM SIGGRAPH Asia (SIGGRAPH Asia)

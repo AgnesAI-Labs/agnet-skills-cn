@@ -1,5 +1,6 @@
 ---
 name: cmo-advisor
+name_ar: "مستشار التسويق"
 description: >-
   Marketing leadership: positioning, product-led vs sales-led vs community-led
   growth, budget split across channels, marketing team design. Use whenever the
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - cmo
   - advisor
@@ -17,11 +19,15 @@ examples:
   - Use cmo advisor for this task
   - Help me apply cmo advisor to my current project
 name_zh: "CMO 营销战略顾问"
+description_ar: "قيادة التسويق: التموضع، والنمو المدفوع بالمنتج مقابل المدفوع بالبيع مقابل المدفوع بالمجتمع، وتوزيع الميزانية على القنوات، وتصميم فريق التسويق. تُستخدم كلما سأل المستخدم كيف ينمو، أو أي go-to-market يناسب، أو أين ينفق."
 description_zh: >-
   提供营销领导层层面的战略建议，包括品牌定位、产品驱动、销售驱动或社区驱动增长模式选择、渠道预算分配和营销团队设计。
 examples_zh:
   - "我们产品刚过 PMF，应该走 PLG 还是销售驱动增长"
   - "帮我把明年营销预算按渠道拆一下，并设计营销团队结构"
+examples_ar:
+  - "استخدم مستشار التسويق لهذه المهمة"
+  - "ساعدني في تطبيق مستشار التسويق على مشروعي الحالي"
 ---
 
 # CMO Advisor

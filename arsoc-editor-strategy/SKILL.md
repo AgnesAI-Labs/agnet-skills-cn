@@ -1,5 +1,6 @@
 ---
 name: "arsoc-editor-strategy"
+name_ar: "استراتيجية المحرر في ARSoc"
 description: >-
   Use when working with the Annual Review of Sociology (ARSoc) Editorial Committee and Annual Reviews production team — negotiating the commissioned scope, anticipating what review referees evaluate, and the annual-volume timeline. Plans the interaction; it does not run the delivery preflight (arsoc-submission) or draft the response letter (arsoc-revision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - editor
@@ -16,10 +18,14 @@ examples:
   - Use arsoc editor strategy for this task
   - Help me apply arsoc editor strategy to my current project
 name_zh: "《Annual Review of Sociology》编辑策略"
+description_ar: "يُستخدم عند العمل مع اللجنة التحريرية وفريق إنتاج Annual Reviews في Annual Review of Sociology (ARSoc) — التفاوض على النطاق المكلّف، واستباق ما يقيّمه محكمو المراجعة، والجدول الزمني للمجلد السنوي. يخطط التفاعل؛ ولا يجري الفحص النهائي للتسليم (arsoc-submission) أو يصوغ خطاب الرد (arsoc-revision)."
 description_zh: "处理与《Annual Review of Sociology》编辑委员会和 Annual Reviews 制作团队的关系：商定约稿范围、预判综述审稿人的关注点、应对编辑提出的扩写或删减要求，并熟悉委员会审稿周期与年度卷制作时间线。"
 examples_zh:
   - "社会学年度评论编辑让我压缩某一章的覆盖，怎么回信协商范围？"
   - "社会学年度评论的委员会评审和制作周期是怎样的，交稿前该怎样安排节奏？"
+examples_ar:
+  - "استخدم استراتيجية المحرر في ARSoc لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحرر في ARSoc على مشروعي الحالي"
 ---
 
 # Editor & Committee Strategy (arsoc-editor-strategy)

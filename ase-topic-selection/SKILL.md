@@ -1,5 +1,6 @@
 ---
 name: "ase-topic-selection"
+name_ar: "اختيار موضوع ASE"
 description: >-
   Use when deciding whether a software-engineering project belongs at ASE (IEEE/ACM Automated Software Engineering) or should be routed to ICSE, ESEC/FSE, ISSTA, a PL venue, or an SE journal, and when distinguishing ASE by its automation-centric contribution shape, its tool/technique emphasis, and its AI4SE/SE4AI scope.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ase topic selection for this task
   - Help me apply ase topic selection to my current project
 name_zh: "ASE 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع هندسة برمجيات ينتمي إلى ASE (IEEE/ACM Automated Software Engineering) أو يجب توجيهه إلى ICSE أو ESEC/FSE أو ISSTA أو منبر لغات برمجة أو مجلة هندسة برمجيات، وعند تمييز ASE بشكل مساهمتها المرتكز على الأتمتة وتوكيدها على الأدوات/التقنيات ونطاق AI4SE/SE4AI."
 description_zh: "判断软件工程研究应投 ASE 还是 ICSE、ESEC/FSE、ISSTA、PL 会议或 SE 期刊，核心看贡献是否为自动化软件工程任务的技术或工具，并区分 ASE 的 AI4SE/SE4AI 范围与它不偏好的纯经验观察或纯机器学习研究。"
 examples_zh:
   - "我这篇自动生成测试的工作投 ASE 合适还是 ISSTA？"
   - "我的 SE 论文偏经验研究而不是工具自动化，ASE 会不会觉得偏题，该改投哪里？"
+examples_ar:
+  - "استخدم اختيار موضوع ASE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ASE على مشروعي الحالي"
 ---
 
 # ASE Topic Selection

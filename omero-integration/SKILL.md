@@ -1,5 +1,6 @@
 ---
 name: omero-integration
+name_ar: "تكامل OMERO"
 description: >-
   Inspects and automates microscopy data workflows against OMERO.server with
   omero-py, BlitzGateway, OMERO CLI, tables, annotations, ROIs, rendering, and
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - omero
   - integration
@@ -18,11 +20,15 @@ examples:
   - Use omero integration for this task
   - Help me apply omero integration to my current project
 name_zh: "OMERO 显微数据集成"
+description_ar: "يفحص ويؤتمت تدفقات بيانات المجهر عبر OMERO.server باستخدام omero-py وBlitzGateway وOMERO CLI والجداول والتعليقات ومناطق الاهتمام والعرض وواجهات OMERO.web الموثقة. استخدم هذه المهارة لجرد OMERO محدود النطاق، أو تصدير البيانات الوصفية، أو تخطيط الاستيراد/التصدير، أو تدفقات الكتابة المراجَعة."
 description_zh: >-
   使用 omero-py、BlitzGateway 和 OMERO CLI 检查并自动化 OMERO.server 上的显微数据工作流，涵盖表格、注释、ROI、渲染以及受控的写入操作。
 examples_zh:
   - "帮我把这批显微图像的元数据从 OMERO 导出成表格。"
   - "在 OMERO 里给这些图像批量添加注释和 ROI 标记。"
+examples_ar:
+  - "استخدم تكامل OMERO لهذه المهمة"
+  - "ساعدني في تطبيق تكامل OMERO على مشروعي الحالي"
 ---
 
 # OMERO Integration

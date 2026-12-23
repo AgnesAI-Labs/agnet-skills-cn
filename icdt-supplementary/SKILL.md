@@ -1,5 +1,6 @@
 ---
 name: "icdt-supplementary"
+name_ar: "مواد ICDT التكميلية"
 description: >-
   Use when deciding how to split an ICDT (International Conference on Database Theory) paper between the 15-page lipics-v2021 body and the clearly-marked appendix that referees read at their discretion, given that online/external appendices are not allowed and every proof needed to certify the result must live inside the single submitted PDF.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use icdt supplementary for this task
   - Help me apply icdt supplementary to my current project
 name_zh: "ICDT 补充材料"
+description_ar: "استخدمه عند تحديد كيفية تقسيم ورقة ICDT (International Conference on Database Theory) بين متن lipics-v2021 ذي 15 صفحة والملحق المعلّم بوضوح الذي يقرأه المحكمون حسب تقديرهم، نظرًا لأن الملاحق الخارجية/الإلكترونية غير مسموحة وكل إثبات لازم لتصديق النتيجة يجب أن يكون داخل PDF المقدم الواحد."
 description_zh: "决定 ICDT 论文如何在 15 页 lipics-v2021 正文与审稿人酌情阅读的明确标注附录之间分配内容：ICDT 不允许在线或外部附录，所有证明都必须放进单一提交 PDF，正文也必须假定附录未必被阅读。"
 examples_zh:
   - "ICDT 不允许外部附录，我的长证明该怎么在 15 页正文和正文后附录之间分配"
   - "审稿人可能不读附录，我怎么保证 ICDT 正文本身就能判断定理成立"
+examples_ar:
+  - "استخدم مواد ICDT التكميلية لهذه المهمة"
+  - "ساعدني في تطبيق مواد ICDT التكميلية على مشروعي الحالي"
 ---
 
 # ICDT Supplementary Material

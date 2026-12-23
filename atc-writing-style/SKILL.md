@@ -1,5 +1,6 @@
 ---
 name: "atc-writing-style"
+name_ar: "أسلوب كتابة ATC"
 description: >-
   Use when drafting or revising an ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) systems paper — writing first two pages that survive the round-one read on their own, structuring the implementation-and-measurement narrative, reporting costs beside gains, and holding the two-column 12-page budget that now includes appendices.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - style
@@ -15,10 +17,14 @@ examples:
   - Use atc writing style for this task
   - Help me apply atc writing style to my current project
 name_zh: "ATC 写作规范"
+description_ar: "يُستخدم عند صياغة أو مراجعة ورقة أنظمة في ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) — كتابة الصفحتين الأولىين اللتين تنجوان من قراءة الجولة الأولى بمفردهما، وبنية سرد التنفيذ والقياس، والإبلاغ عن التكاليف بجانب المكاسب، والالتزام بميزانية 12 صفحة بعمودين التي تشمل الآن الملاحق."
 description_zh: "撰写或修改 ATC 系统论文，让前两页能独立撑过首轮阅读、按实现与测量组织叙事、在收益旁如实报告成本，并守住双栏 12 页（含附录）的篇幅预算。"
 examples_zh:
   - "帮我重写 ATC 论文前两页，让审稿人不读后文也能抓住贡献"
   - "ATC 论文要在同一张图里报告成本和收益，怎么写才清楚？"
+examples_ar:
+  - "استخدم أسلوب كتابة ATC لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ATC على مشروعي الحالي"
 ---
 
 # ATC Writing Style

@@ -1,5 +1,6 @@
 ---
 name: infisical
+name_ar: "منصة Infisical لإدارة الأسرار"
 description: >-
   Infisical is an open-source secrets management platform that stores API keys,
   database URLs and other secrets centrally and delivers them to apps, CI/CD
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - secrets
   - security
@@ -23,11 +25,15 @@ examples:
   - Use infisical for this task
   - Help me apply infisical to my current project
 name_zh: "Infisical 密钥管理"
+description_ar: "Infisical منصة مفتوحة المصدر لإدارة الأسرار تخزن مفاتيح API وعناوين URL لقواعد البيانات وأسرارًا أخرى مركزيًا وتسلّمها للتطبيقات وخطوط CI/CD وKubernetes. يُستخدم عندما يطلب أحدهم «إدارة الأسرار» أو «Infisical» أو «توسيط متغيرات البيئة» أو «مدير الأسرار» أو «استبدال ملفات .env» أو «تدوير مفاتيح API» أو «فحص الأسرار المسرّبة» أو «مزامنة الأسرار مع CI/CD»."
 description_zh: >-
   Infisical 是开源密钥管理平台，集中存储和分发 API 密钥、数据库连接串等敏感信息到应用、CI/CD 和 Kubernetes，支持轮换、泄露扫描、机器身份认证和自托管。
 examples_zh:
   - "帮我把仓库里的 .env 文件迁移到 Infisical 集中管理"
   - "在 Infisical 里配置 API 密钥的自动轮换，并同步到 CI/CD 流水线"
+examples_ar:
+  - "استخدم منصة Infisical لإدارة الأسرار لهذه المهمة"
+  - "ساعدني في تطبيق منصة Infisical لإدارة الأسرار على مشروعي الحالي"
 ---
 
 # Infisical

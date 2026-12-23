@@ -1,5 +1,6 @@
 ---
 name: eslint
+name_ar: "ESLint لفحص الشيفرة"
 description: >-
   ESLint is the standard linting tool for JavaScript and TypeScript projects. It
   statically analyzes your code to find problems, enforce coding conventions,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - javascript
   - typescript
@@ -23,11 +25,15 @@ examples:
   - Use eslint for this task
   - Help me apply eslint to my current project
 name_zh: "ESLint 代码检查"
+description_ar: "ESLint هي أداة الفحص المعيارية لمشاريع JavaScript وTypeScript. تحلل الشيفرة ساكنًا للعثور على المشكلات وفرض اصطلاحات الترميز والتقاط الأخطاء قبل وصولها إلى الإنتاج. إعداد flat config (`eslint.config.js`) هو صيغة الإعداد الوحيدة في ESLint 10؛ ونظام `.eslintrc` القديم لم يعد موجودًا. استخدمه لإعداد الفحص، والترحيل من `.eslintrc`، وقواعد TypeScript وReact، والقواعد المخصصة، والإصلاح التلقائي، وفحوص CI."
 description_zh: >-
   配置和使用 ESLint 对 JavaScript 与 TypeScript 代码做静态检查，涵盖 flat config、React 与 TS 规则、自定义规则、自动修复及 CI 集成。
 examples_zh:
   - "给这个 Vite + React + TypeScript 项目配好 ESLint flat config"
   - "把旧的 .eslintrc 迁移到 eslint.config.mjs，并帮我处理迁移后的报错"
+examples_ar:
+  - "استخدم ESLint لفحص الشيفرة لهذه المهمة"
+  - "ساعدني في تطبيق ESLint لفحص الشيفرة على مشروعي الحالي"
 ---
 
 # ESLint — JavaScript and TypeScript Linting

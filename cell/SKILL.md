@@ -1,5 +1,6 @@
 ---
 name: "cell"
+name_ar: "مجلة Cell"
 description: >-
   Use when targeting Cell (Cell Press) or deciding whether a cell/molecular-biology manuscript fits this flagship venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cell
 examples:
   - Use cell for this task
   - Help me apply cell to my current project
 name_zh: "《Cell》期刊定位"
+description_ar: "تُستخدم عند استهداف Cell (Cell Press) أو تحديد ما إذا كانت مخطوطة بيولوجيا خلوية/جزيئية تناسب هذه الجهة الرائدة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断细胞或分子生物学稿件是否适合 Cell 这本旗舰刊：解读该刊的期刊定位、叙事框架、方法与证据门槛、行文体例、官方投稿复核事项和桌拒的常见判据。"
 examples_zh:
   - "这篇分子生物学稿子够不够投 Cell，先帮我做个定位判断"
   - "按 Cell 的旗舰刊标准检查我的研究框架和证据体量"
+examples_ar:
+  - "استخدم مجلة Cell لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Cell على مشروعي الحالي"
 ---
 
 # Cell (cell)

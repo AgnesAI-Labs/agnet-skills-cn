@@ -1,5 +1,6 @@
 ---
 name: "joc-research-design"
+name_ar: "تصميم البحث — JoC"
 description: >-
   Use when defending the research design of a Journal of Communication (JoC) manuscript — experimental and survey design, content analysis with intercoder reliability, computational/text-as-data validation, or qualitative/critical inquiry. JoC judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - research
@@ -16,10 +18,14 @@ examples:
   - Use joc research design for this task
   - Help me apply joc research design to my current project
 name_zh: "《Journal of Communication》研究设计"
+description_ar: "استخدمها عند الدفاع عن تصميم البحث لمخطوطة Journal of Communication (JoC) — التصميم التجريبي والمسحي، وتحليل المحتوى بموثوقية بين المرمّزين، والتحقق من النصوص كبيانات/الحسابي، أو الاستقصاء النوعي/النقدي. تحكم JoC على كل تقليد بمصطلحاته. تقوّي التصميم؛ ولا تكتب الكود."
 description_zh: "辩护《Journal of Communication》（JoC）稿件的研究设计：实验与问卷设计、带编码者间信度的内容分析、计算/文本即数据的效度验证，或定性与批判取向研究，该刊按各范式自身的标准评判。"
 examples_zh:
   - "我的 JoC 内容分析被质疑编码信度，帮我补出编码协议和信度检验"
   - "计算传播稿件里的文本分类模型该怎么做效度验证才过 JoC 研究设计关？"
+examples_ar:
+  - "استخدم تصميم البحث — JoC لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث — JoC على مشروعي الحالي"
 ---
 
 # Research Design (joc-research-design)

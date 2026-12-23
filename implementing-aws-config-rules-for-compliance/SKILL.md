@@ -1,5 +1,6 @@
 ---
 name: "implementing-aws-config-rules-for-compliance"
+name_ar: "تنفيذ قواعد AWS Config للامتثال"
 description: >-
   'Implements AWS Config managed and custom rules for continuous compliance monitoring of AWS resources aligned to CIS and PCI DSS, configuring automatic remediation with SSM Automation and aggregating compliance data across accounts. Use when establishing continuous compliance monitoring, detecting configuration drift, or building a multi-account compliance dashboard via AWS Organizations.'
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - config
@@ -17,10 +19,14 @@ examples:
   - Use implementing aws config rules for compliance for this task
   - Help me apply implementing aws config rules for compliance to my current project
 name_zh: "AWS Config 合规规则实施"
+description_ar: "ينفّذ قواعد AWS Config المُدارة والمخصصة للمراقبة المستمرة لامتثال موارد AWS مع CIS وPCI DSS، مع إعداد الإصلاح التلقائي عبر SSM Automation وتجميع بيانات الامتثال عبر الحسابات. استخدمه عند إنشاء مراقبة امتثال مستمرة أو كشف انحراف الإعدادات أو بناء لوحة امتثال متعددة الحسابات عبر AWS Organizations."
 description_zh: "实施 AWS Config 托管与自定义规则，持续监控 AWS 资源是否符合 CIS 与 PCI DSS 等标准，配置 SSM Automation 自动修复，并通过 AWS Organizations 聚合跨账户合规数据。"
 examples_zh:
   - "给所有 AWS 账号开启 Config 规则检查 S3 公开访问和加密，并用 SSM Automation 自动修复"
   - "在 AWS Organizations 里搭一个跨账号合规仪表盘，持续追踪 CIS 基准的合规状态"
+examples_ar:
+  - "استخدم تنفيذ قواعد AWS Config للامتثال لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ قواعد AWS Config للامتثال على مشروعي الحالي"
 ---
 
 # Implementing AWS Config Rules for Compliance

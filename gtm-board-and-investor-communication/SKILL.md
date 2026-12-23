@@ -1,17 +1,23 @@
 ---
 name: gtm-board-and-investor-communication
+name_ar: "التواصل مع مجلس الإدارة والمستثمرين"
 name_zh: "董事会与投资人沟通"
+description_ar: "تحضير اجتماعات المجلس وتحديثات المستثمرين والتواصل التنفيذي. استخدمه عند إعداد عروض مجلس الإدارة، أو كتابة تحديثات المستثمرين، أو التعامل مع الأخبار السيئة أمام المجلس، أو هيكلة QBRs، أو بناء انضباط مقاييس على مستوى المجلس. يتضمن نموذج السرد «Three Things» وهرمية المقاييس ذات 4 مستويات ونمط الإحاطة المسبقة الذي يمنع مفاجآت المجلس."
 description: "Board meeting preparation, investor updates, and executive communication. Use when preparing board decks, writing investor updates, handling bad news with the board, structuring QBRs, or building board-level metric discipline. Includes the \"Three Things\" narrative model, the 4-tier metric hierarchy, and the pre-brief pattern that prevents board surprises."
 description_zh: "董事会会议准备、投资人更新与高管沟通：Three Things 叙事模型、四层指标体系与防止董事会惊讶的会前简报模式，涵盖坏消息的处理。准备 board deck 或投资人更新时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Prepare our board meeting deck"
   - "How do we deliver bad news to investors?"
 examples_zh:
   - "准备一下我们的董事会材料"
   - "坏消息怎么跟投资人讲？"
+examples_ar:
+  - "أعدّ عرض اجتماع مجلس الإدارة لدينا"
+  - "كيف نوصل الأخبار السيئة للمستثمرين؟"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

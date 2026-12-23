@@ -1,17 +1,23 @@
 ---
 name: ai-regression-testing
+name_ar: "اختبار الانحدار بالذكاء الاصطناعي"
 name_zh: "AI 回归测试"
+description_ar: "استراتيجية اختبار انحدار للتطوير المدعوم بالذكاء الاصطناعي. اختبارات API في وضع صندوق رمل دون اعتماد على قاعدة بيانات، وسير عمل آلي لفحص الأخطاء، وأنماط لالتقاط النقاط العمياء للذكاء الاصطناعي الذي يكتب الشيفرة ويراجعها بالنموذج نفسه."
 description: AI 支援開発のためのリグレッションテスト戦略。データベース依存なしのサンドボックスモード API テスト、自動化されたバグチェックワークフロー、同じモデルがコードを書いてレビューする AI のブラインドスポットを捕捉するパターン。
 description_zh: "针对 AI 辅助开发的回归测试策略：无数据库依赖的沙箱 API 测试、自动化 bug 检查流程，以及捕捉同一模型既写代码又做评审时盲区的测试模式。AI 代理改完接口或后端逻辑后使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add regression tests after the agent refactored this API"
   - "Set up sandboxed API tests without a database"
 examples_zh:
   - "智能体重构完这个 API 后帮我补回归测试"
   - "搭一套不依赖数据库的沙箱 API 测试"
+examples_ar:
+  - "أضف اختبارات انحدار بعد إعادة هيكلة الوكيل لهذا API"
+  - "أعدّ اختبارات API معزولة دون قاعدة بيانات"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "mlsys-camera-ready"
+name_ar: "النسخة النهائية لـ MLSys"
 description: >-
   Use when preparing an accepted MLSys paper for publication on proceedings.mlsys.org, covering de-anonymization of the research-track PDF, restoring company and repository identity, reconciling promised rebuttal edits, the reserved-ticket registration window for authors, and sequencing camera-ready work against the artifact-evaluation deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use mlsys camera ready for this task
   - Help me apply mlsys camera ready to my current project
 name_zh: "MLSys 最终版准备"
+description_ar: "استخدمه عند إعداد ورقة MLSys مقبولة للنشر على proceedings.mlsys.org، ويغطي إزالة إخفاء الهوية من PDF المسار البحثي، واستعادة هوية الشركة والمستودع، وتوفيق تعديلات الرد الموعودة، ونافذة تسجيل التذاكر المحجوزة للمؤلفين، وترتيب عمل النسخة النهائية مقابل موعد تقييم القطع الأثرية."
 description_zh: "把录用的 MLSys 论文准备到 proceedings.mlsys.org 发表：研究 track PDF 去匿名化、恢复公司与仓库署名、兑现回复中承诺的修改、处理作者预留票注册窗口，并与产物评估截止日期统筹安排。"
 examples_zh:
   - "MLSys 中了，帮我做 camera-ready 的去匿名化和元数据检查"
   - "camera-ready 和 artifact evaluation 撞在同一个星期了，帮我排一下先后"
+examples_ar:
+  - "استخدم النسخة النهائية لـ MLSys لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ MLSys على مشروعي الحالي"
 ---
 
 # MLSys Camera Ready

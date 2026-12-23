@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-advanced-ruby"
+name_ar: "التحكم المتقدم في المكالمات — Ruby SDK"
 description: >-
   Advanced call control features including DTMF sending, SIPREC recording, noise suppression, client state, and supervisor controls. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice advanced ruby for this task
   - Help me apply telnyx voice advanced ruby to my current project
 name_zh: "Telnyx 高级语音控制（Ruby）"
+description_ar: "ميزات تحكم متقدمة في المكالمات تشمل إرسال DTMF، وتسجيل SIPREC، وقمع الضوضاء، وحالة العميل، وضوابط المشرف. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 调用 Telnyx 高级呼叫控制接口，处理 DTMF 发送、SIPREC 录音、降噪配置、客户端状态更新及主管监控操作。"
 examples_zh:
   - "Ruby 里怎么向通话发送 DTMF 并做主管干预"
   - "用 Ruby SDK 配置 SIPREC 录制与噪声抑制"
+examples_ar:
+  - "استخدم التحكم المتقدم في المكالمات — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق التحكم المتقدم في المكالمات — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

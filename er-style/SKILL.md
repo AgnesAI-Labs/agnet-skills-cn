@@ -1,5 +1,6 @@
 ---
 name: "er-style"
+name_ar: "أسلوب ER"
 description: >-
   Use when polishing the language and rhetoric of an 《经济研究》 manuscript — eliminating empty-significance phrases, fixing vague policy talk, replacing method-flexing with mechanism, and aligning tense / person / hedging with CSSCI house style. 本技能服务于《经济研究》(Economic Research Journal, ERJ)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - er
   - style
@@ -15,10 +17,14 @@ examples:
   - Use er style for this task
   - Help me apply er style to my current project
 name_zh: "《经济研究》语言风格"
+description_ar: "استخدمها عند صقل لغة وخطاب مخطوطة Economic Research Journal (ERJ) — إزالة عبارات الأهمية الفارغة، وإصلاح الحديث السياسي الغامض، واستبدال استعراض الأساليب بالآلية، ومواءمة الزمن/الشخص/التحفظ مع أسلوب CSSCI الداخلي. هذه المهارة لـ Economic Research Journal (ERJ)."
 description_zh: "润色《经济研究》稿件的语言与修辞：清除“具有重要意义”“提供新视角”等空洞价值套话，把“加强、完善、推进”式政策话改为有对象的具体含义，用机制解释替代方法炫耀，并对齐 CSSCI 的时态、人称与措辞习惯。"
 examples_zh:
   - "我的《经济研究》初稿读起来像政策文件，帮我按黑白名单对照表重写措辞"
   - "帮我通篇检查这段《经济研究》文字里的空洞价值和泛泛建议并给出替换版本"
+examples_ar:
+  - "استخدم أسلوب ER لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب ER على مشروعي الحالي"
 ---
 
 # 语言风格（er-style）

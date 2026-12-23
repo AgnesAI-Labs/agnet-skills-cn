@@ -1,5 +1,6 @@
 ---
 name: "performing-ssl-stripping-attack"
+name_ar: "هجوم SSL Stripping"
 description: >-
   Simulates SSL stripping / HTTPS downgrade attacks using sslstrip, Bettercap, and mitmproxy in authorized lab environments to test HSTS enforcement, certificate validation, and HTTPS upgrade mechanisms. Use when performing an authorized penetration test to validate HSTS preloading and TLS certificate handling, demonstrate downgrade-attack risk to stakeholders, or train SOC teams to detect SSL stripping indicators in network traffic.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ssl
   - stripping
@@ -16,10 +18,14 @@ examples:
   - Use performing ssl stripping attack for this task
   - Help me apply performing ssl stripping attack to my current project
 name_zh: "SSL 剥离攻击"
+description_ar: "يحاكي هجمات SSL stripping / خفض HTTPS باستخدام sslstrip وBettercap وmitmproxy في مختبرات مصرّح بها لاختبار فرض HSTS والتحقق من الشهادات وآليات ترقية HTTPS. استخدمه عند إجراء اختبار اختراق مصرّح به للتحقق من تحميل HSTS المسبق والتعامل مع شهادات TLS، أو إثبات مخاطر هجوم الخفض لأصحاب المصلحة، أو تدريب فرق SOC على كشف مؤشرات SSL stripping في حركة الشبكة."
 description_zh: "在授权实验环境中使用 sslstrip、Bettercap 和 mitmproxy 模拟 SSL 剥离/HTTPS 降级攻击，测试 HSTS 强制与预加载、证书校验以及 HTTPS 升级机制是否有效。"
 examples_zh:
   - "用 Bettercap 做一次 SSL 剥离测试，验证目标站点 HSTS 预加载是否生效"
   - "模拟 HTTPS 降级攻击，看看内部应用和客户端会不会校验证书并拒绝降级"
+examples_ar:
+  - "استخدم هجوم SSL Stripping لهذه المهمة"
+  - "ساعدني في تطبيق هجوم SSL Stripping على مشروعي الحالي"
 ---
 # Performing SSL Stripping Attack
 

@@ -1,5 +1,6 @@
 ---
 name: artillery
+name_ar: "Artillery"
 description: >-
   When the user wants to perform load testing or performance testing using
   Artillery with YAML-based scenario definitions. Also use when the user
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - load-testing
   - performance
@@ -22,11 +24,15 @@ examples:
   - Use artillery for this task
   - Help me apply artillery to my current project
 name_zh: "Artillery 负载测试"
+description_ar: "يُستخدم عندما يريد المستخدم إجراء اختبار حمل أو أداء باستخدام Artillery بتعريفات سيناريو مبنية على YAML. يُستخدم أيضًا عندما يذكر المستخدم «artillery» أو «YAML load test» أو «WebSocket testing» أو «Socket.io load test» أو «scenario-based load testing» أو «artillery run». لاختبار الحمل القائم على JavaScript، انظر k6."
 description_zh: >-
   使用 Artillery 编写 YAML 场景定义进行负载和性能测试，支持 HTTP API、WebSocket、Socket.io、gRPC 以及自定义 JavaScript 流程，并生成 HTML 报告和集成 CI。
 examples_zh:
   - "帮我写一个 Artillery YAML 压测脚本，模拟 100 用户逐步下单的流程"
   - "给这个 Socket.io 聊天服务做负载测试，并生成 HTML 报告"
+examples_ar:
+  - "استخدم Artillery لهذه المهمة"
+  - "ساعدني في تطبيق Artillery على مشروعي الحالي"
 ---
 
 # Artillery

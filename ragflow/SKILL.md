@@ -1,5 +1,6 @@
 ---
 name: ragflow
+name_ar: "RAGFlow"
 description: >-
   Self-hosted RAG engine that parses complex documents (PDFs, Office files,
   scans, tables) into searchable chunks and serves them through a web UI, an
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - rag
   - document-parsing
@@ -23,11 +25,15 @@ examples:
   - Use ragflow for this task
   - Help me apply ragflow to my current project
 name_zh: "RAGFlow 知识库引擎"
+description_ar: "محرك RAG مستضاف ذاتيًا يحلل المستندات المعقدة (ملفات PDF، وملفات Office، والمسح الضوئي، والجداول) إلى قطع قابلة للبحث ويقدمها عبر واجهة ويب وHTTP API وSDK بايثون. استخدمها عندما يُطلب «نشر RAGFlow»، أو «بناء قاعدة معرفة فوق ملفات PDF لدينا»، أو «إنشاء مساعد دردشة فوق مستنداتي»، أو «رفع الملفات وتحليلها عبر RAGFlow API»، أو «استرجاع القطع باستخدام ragflow-sdk»."
 description_zh: >-
   自托管 RAG 引擎，将 PDF、Office 文件、扫描件和表格解析为保留结构的分块，并通过 Web 界面、HTTP API 和 Python SDK 提供检索与对话问答。
 examples_zh:
   - "用 Docker Compose 部署 RAGFlow，再把公司的 PDF 手册上传建知识库"
   - "用 ragflow-sdk 调用接口上传文档并检索相关片段"
+examples_ar:
+  - "استخدم RAGFlow لهذه المهمة"
+  - "ساعدني في تطبيق RAGFlow على مشروعي الحالي"
 ---
 
 # RAGFlow — document-aware RAG engine you host yourself

@@ -1,5 +1,6 @@
 ---
 name: "colm-review-process"
+name_ar: "عملية مراجعة COLM"
 description: >-
   Use when reasoning about how COLM reviews a paper — the OpenReview pipeline from late-March submission through the May review release, the May-June rebuttal window, July decisions, reciprocal-reviewing obligations, the LLM-use rules for reviewers, and how a three-edition-old venue's norms differ from mature conferences.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - review
@@ -16,10 +18,14 @@ examples:
   - Use colm review process for this task
   - Help me apply colm review process to my current project
 name_zh: "COLM 审稿流程"
+description_ar: "استخدمه عند التفكير في كيفية مراجعة COLM لورقة — خط OpenReview من تقديم أواخر مارس عبر إصدار المراجعات في مايو، ونافذة الرد من مايو إلى يونيو، وقرارات يوليو، والتزامات المراجعة المتبادلة، وقواعد استخدام LLM للمراجعين، وكيف تختلف أعراف منصة عمرها ثلاث طبعات عن المؤتمرات الناضجة."
 description_zh: "解释 COLM 的评审流程：OpenReview 上从 3 月投稿、5 月放榜审稿、5–6 月审稿回复、7 月决定到 10 月会议的节点，互审义务、审稿人 LLM 使用规则，以及新会议文化尚在形成中的特点。"
 examples_zh:
   - "帮我按 COLM 2026 的审稿和 rebuttal 时间线规划投稿前准备"
   - "COLM 是第三届的新会议，帮我分析它的评审规范与成熟会议有什么不同"
+examples_ar:
+  - "استخدم عملية مراجعة COLM لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة COLM على مشروعي الحالي"
 ---
 
 # COLM Review Process

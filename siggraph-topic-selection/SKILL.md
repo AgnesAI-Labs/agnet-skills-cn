@@ -1,5 +1,6 @@
 ---
 name: "siggraph-topic-selection"
+name_ar: "اختيار الموضوع لـ SIGGRAPH"
 description: >-
   Use before committing a project to SIGGRAPH / SIGGRAPH Asia / TOG, to decide whether the contribution is graphics-shaped and which venue and track fit, routing among SIGGRAPH, SIGGRAPH Asia, direct-to-TOG, and siblings (CVPR/ICCV, CHI/UIST, Eurographics/EGSR/SGP/SCA/HPG/I3D), and whether to aim dual-track or Journal-only.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use siggraph topic selection for this task
   - Help me apply siggraph topic selection to my current project
 name_zh: "SIGGRAPH 选题定位"
+description_ar: "يُستخدم قبل الالتزام بمشروع لـ SIGGRAPH / SIGGRAPH Asia / TOG، لتقرير ما إذا كانت المساهمة ذات شكل رسومي وأي منفذ ومسار يناسبانها، والتوجيه بين SIGGRAPH وSIGGRAPH Asia وdirect-to-TOG والمنافذ الشقيقة (CVPR/ICCV وCHI/UIST وEurographics/EGSR/SGP/SCA/HPG/I3D)، وما إذا كان الهدف المسار المزدوج أم Journal فقط."
 description_zh: "在立项前判断贡献是否具有图形学形态及适合 SIGGRAPH、SIGGRAPH Asia、直接投 TOG 还是 CVPR、CHI、Eurographics 等周边会议，并决定走双轨还是仅期刊轨道。"
 examples_zh:
   - "这个新渲染方法适合投 SIGGRAPH 还是 EGSR？"
   - "帮我判断项目该走 SIGGRAPH 双轨还是直接投 TOG"
+examples_ar:
+  - "استخدم اختيار الموضوع لـ SIGGRAPH لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع لـ SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Topic Selection

@@ -1,5 +1,6 @@
 ---
 name: snyk
+name_ar: "Snyk"
 description: >-
   Snyk is a developer security scanner that finds known vulnerabilities in
   open-source dependencies, container images, infrastructure-as-code files and
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - snyk
   - vulnerability
@@ -22,11 +24,15 @@ examples:
   - Use snyk for this task
   - Help me apply snyk to my current project
 name_zh: "Snyk 安全漏洞扫描"
+description_ar: "Snyk ماسح أمني للمطورين يكتشف الثغرات المعروفة في تبعيات المصادر المفتوحة وصور الحاويات وملفات البنية التحتية كشيفرة والشيفرة المصدرية. استخدمه عندما يطلب المستخدم فحص الثغرات، أو تدقيق حزم npm أو pip، أو التحقق من صورة Docker بحثًا عن CVEs، أو فحص ملفات Terraform أو Kubernetes، أو إضافة بوابة أمنية إلى CI/CD."
 description_zh: >-
   开发者安全扫描工具，检测开源依赖、容器镜像、基础设施即代码文件和源码中的已知漏洞，可接入 CI/CD 作为安全门禁并持续监控。
 examples_zh:
   - "扫描一下这个项目的 npm 依赖有没有已知漏洞"
   - "在 GitHub Actions 里用 Snyk 给 Docker 镜像加一道安全门禁"
+examples_ar:
+  - "استخدم Snyk لهذه المهمة"
+  - "ساعدني في تطبيق Snyk على مشروعي الحالي"
 ---
 
 # Snyk

@@ -1,5 +1,6 @@
 ---
 name: "jos-submission"
+name_ar: "التقديم إلى JOS"
 description: >-
   当你要把一篇稿件投向《软件学报》(Journal of Software, JOS) 并需要在提交前做一次完整的在线投稿审计时使用。覆盖 jos.org.cn 在线投稿系统的账号与流程、2021 版排版模板与 GB/T 7714 参考文献、中英文题目/摘要/关键词/中图分类号、软件学科栏目定位（研究论文/综述/专刊）、一稿多投与学术规范承诺、基金与通信作者信息、以及退稿风险的自查，帮助你在提交前把《软件学报》(Journal of Software) 会立刻检查的项目逐条清干净。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jos
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jos submission for this task
   - Help me apply jos submission to my current project
 name_zh: "《软件学报》投稿检查"
+description_ar: "استخدم هذه المهارة عند تقديم مخطوطة إلى مجلة البرمجيات (Journal of Software، JOS) والحاجة إلى تدقيق كامل للتقديم الإلكتروني قبل الإرسال. تغطي حساب ونظام التقديم jos.org.cn، وقالب تنضيد 2021 ومراجع GB/T 7714، والعنوان والملخص والكلمات المفتاحية وتصنيف المكتبة الصينية بالصينية والإنجليزية، وتحديد القسم (بحث/مراجعة/عدد خاص)، ومنع التقديم المتعدد وتعهد النزاهة الأكاديمية، ومعلومات التمويل والمؤلف المراسل، وفحص مخاطر الرفض."
 description_zh: "向《软件学报》提交前做完整的在线投稿审计：核对 jos.org.cn 投稿系统和流程、2021 版模板、GB/T 7714 参考文献、中英文题目摘要关键词和中图分类号、软件学科栏目、学术规范承诺、基金和通信作者信息及退稿风险自查。"
 examples_zh:
   - "要在 jos.org.cn 投《软件学报》，帮我按投稿清单核对模板、摘要、中图号和作者信息"
   - "帮我检查这篇《软件学报》投稿有没有一稿多投风险、通信作者和基金标注是否齐全"
+examples_ar:
+  - "استخدم التقديم إلى JOS لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى JOS على مشروعي الحالي"
 ---
 
 # 《软件学报》投稿审计 (Journal of Software Submission)

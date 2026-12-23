@@ -1,5 +1,6 @@
 ---
 name: "annals-of-internal-medicine"
+name_ar: "Annals of Internal Medicine"
 description: >-
   Use when targeting Annals of Internal Medicine (Ann Intern Med) or deciding whether an internal medicine or clinical-evidence manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - annals
   - internal
@@ -16,10 +18,14 @@ examples:
   - Use annals of internal medicine for this task
   - Help me apply annals of internal medicine to my current project
 name_zh: "《Annals of Internal Medicine》匹配"
+description_ar: "يُستخدم عند استهداف Annals of Internal Medicine (Ann Intern Med) أو تحديد ما إذا كانت مخطوطة طب داخلي أو أدلة سريرية تناسب هذا المنبر. يضم معايير الملاءمة للمجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "衡量内科学或临床证据类稿件是否适合投美国内科医师学会官方期刊 Annals of Internal Medicine；技能考察内科学临床研究、系统综述与指南的匹配度、证据门槛、体例及桌拒经验。"
 examples_zh:
   - "我的临床证据综述适不适合投 Annals of Internal Medicine"
   - "帮我按该刊标准检查这篇内科学原创研究的框架和证据强度"
+examples_ar:
+  - "استخدم Annals of Internal Medicine لهذه المهمة"
+  - "ساعدني في تطبيق Annals of Internal Medicine على مشروعي الحالي"
 ---
 
 # Annals of Internal Medicine (annals-of-internal-medicine)

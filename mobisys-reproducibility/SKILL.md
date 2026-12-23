@@ -1,5 +1,6 @@
 ---
 name: "mobisys-reproducibility"
+name_ar: "قابلية تكرار MobiSys"
 description: >-
   Use when strengthening MobiSys reproducibility evidence — capturing device, SoC, OS build, framework and model versions, power-instrument setup, seeds, and thermal conditions so an on-device result survives a different phone, deciding what data and firmware can legally ship, and keeping the paper consistent with the artifact for the ACM badge pipeline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use mobisys reproducibility for this task
   - Help me apply mobisys reproducibility to my current project
 name_zh: "MobiSys 可复现性"
+description_ar: "استخدمه عند تقوية أدلة قابلية تكرار MobiSys — التقاط إصدارات الجهاز وSoC ونظام التشغيل والإطار والنموذج، وإعداد أجهزة قياس الطاقة، والبذور، والظروف الحرارية حتى تصمد نتيجة على الجهاز على هاتف مختلف، وتقرير أي البيانات والبرامج الثابتة يمكن شحنها قانونيًا، وإبقاء الورقة متسقة مع القطعة الأثرية لخط شارات ACM."
 description_zh: "强化 MobiSys 稿件的可复现证据：记录设备型号、SoC、OS 构建、框架与模型版本、功耗测量装置、随机种子和热状态，让端侧结果能在另一台手机上重建，并决定哪些数据和固件可随 ACM 徽章流程交付。"
 examples_zh:
   - "根据不同机型复现我们的 MobiSys 结果需要记录哪些设备和热状态信息？"
   - "帮我把论文里的能耗数字对应到可复现的测量设置和功耗仪器说明"
+examples_ar:
+  - "استخدم قابلية تكرار MobiSys لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Reproducibility

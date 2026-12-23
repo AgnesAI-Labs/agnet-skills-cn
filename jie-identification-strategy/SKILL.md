@@ -1,5 +1,6 @@
 ---
 name: "jie-identification-strategy"
+name_ar: "استراتيجية التحديد — JIE"
 description: >-
   Use when the identification or modelling strategy is the bottleneck for a Journal of International Economics (JIE) manuscript — gravity/PPML, trade-policy (tariff/RTA) shocks, shift-share/Bartik exposure, exchange-rate pass-through, or a structural open-economy model whose discipline against data is the "identification." Stress-tests the design to the JIE field bar before tables are drafted.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use jie identification strategy for this task
   - Help me apply jie identification strategy to my current project
 name_zh: "《Journal of International Economics》识别策略"
+description_ar: "استخدمها عندما تكون استراتيجية التحديد أو النمذجة هي العقبة لمخطوطة Journal of International Economics (JIE) — الجاذبية/PPML، وصدمات سياسة التجارة (التعريفات/RTA)، والتعرض shift-share/Bartik، وتمرير أسعار الصرف، أو نموذج بنيوي لاقتصاد مفتوح يكون انضباطه مقابل البيانات هو «التحديد». تختبر التصميم مقابل معيار المجال في JIE قبل صياغة الجداول."
 description_zh: "依照国际经济学标准检验 JIE 稿件的识别或建模策略：引力/PPML、关税与自贸协定冲击、shift-share 暴露、汇率传递，以及需要与数据严密对应的开放经济结构模型。"
 examples_zh:
   - "我的引力回归用的是 log-OLS，审稿人一定会问零贸易和异方差，帮我改成 PPML 并论证"
   - "帮我评估这个中国冲击式 shift-share 设计能不能过 JIE 的识别标准"
+examples_ar:
+  - "استخدم استراتيجية التحديد — JIE لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد — JIE على مشروعي الحالي"
 ---
 
 # Identification / Modelling Strategy (jie-identification-strategy)

@@ -1,5 +1,6 @@
 ---
 name: "acta-materialia"
+name_ar: "Acta Materialia"
 description: >-
   Use when targeting Acta Materialia or deciding whether a structural-materials / physical-metallurgy manuscript fits this venue. Encodes the journal's fit, the processing–structure–property–performance mechanism bar, characterization rigor, house style, the Acta-vs-Scripta and Acta-vs-functional-materials routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acta
   - materialia
@@ -15,10 +17,14 @@ examples:
   - Use acta materialia for this task
   - Help me apply acta materialia to my current project
 name_zh: "《Acta Materialia》期刊匹配"
+description_ar: "يُستخدم عند استهداف Acta Materialia أو تقرير مدى ملاءمة مخطوطة مواد بنيوية / ميتالورجيا فيزيائية لهذا المحفل. يضبط ملاءمة المجلة، وعتبة آلية المعالجة–البنية–الخاصية–الأداء، وصرامة التوصيف، والأسلوب الداخلي، والتوجيه بين Acta وScripta وبين Acta والمواد الوظيفية، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断结构材料与物理冶金类稿件是否适合 Acta Materialia：关注加工—微观组织—性能—服役之间的定量机理关系，区分与 Scripta Materialia 及功能材料期刊的分流，并给出表征严谨性、文风与桌拒判断。"
 examples_zh:
   - "我的新合金论文只有性能提升没有机理，适合投 Acta Materialia 还是 Scripta？"
   - "Acta Materialia 要求的那种工艺-组织-性能机理链条，我的稿子该怎么表述？"
+examples_ar:
+  - "استخدم Acta Materialia لهذه المهمة"
+  - "ساعدني في تطبيق Acta Materialia على مشروعي الحالي"
 ---
 
 # Acta Materialia (acta-materialia)

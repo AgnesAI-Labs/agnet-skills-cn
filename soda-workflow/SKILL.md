@@ -1,5 +1,6 @@
 ---
 name: "soda-workflow"
+name_ar: "سير عمل SODA"
 description: >-
   Use when planning a SODA (ACM-SIAM Symposium on Discrete Algorithms) campaign end to end — backward-planning to the July AoE deadline, SODA's seat in the theory calendar between STOC and FOCS deadlines, the September rebuttal and October decision, satellite deadlines (ALENEX, SOSA), and the January conference.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use soda workflow for this task
   - Help me apply soda workflow to my current project
 name_zh: "SODA 项目流程"
+description_ar: "استخدمه عند تخطيط حملة SODA (ACM-SIAM Symposium on Discrete Algorithms) من البداية إلى النهاية — التخطيط العكسي إلى موعد يوليو بتوقيت AoE، ومكان SODA في تقويم النظرية بين موعدي STOC وFOCS، ورد سبتمبر وقرار أكتوبر، ومواعيد الأقمار الصناعية (ALENEX وSOSA)، ومؤتمر يناير."
 description_zh: "规划 SODA 投稿全流程：从七月 AoE 截止倒排，处理 SODA 在 STOC 与 FOCS 之间的理论会议日历位置、九月答复与十月决定、ALENEX 和 SOSA 等卫星会截止以及一月会议。"
 examples_zh:
   - "帮我按 SODA 的七月截止倒排投稿和 rebuttal 计划"
   - "SODA、ALENEX、SOSA 的截止时间怎么排，帮我做个项目时间表"
+examples_ar:
+  - "استخدم سير عمل SODA لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل SODA على مشروعي الحالي"
 ---
 
 # SODA Workflow

@@ -1,5 +1,6 @@
 ---
 name: offer-letter
+name_ar: "خطاب العرض"
 description: >-
   Create formal employment offer letters with compensation details and terms.
   Use when a user asks to write an offer letter, draft an employment offer,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - hiring
   - offer-letter
@@ -21,11 +23,15 @@ examples:
   - Use offer letter for this task
   - Help me apply offer letter to my current project
 name_zh: "录用通知书生成"
+description_ar: "أنشئ خطابات عرض عمل رسمية بتفاصيل التعويض والشروط. استخدمه عندما يطلب المستخدم كتابة خطاب عرض، أو صياغة عرض توظيف، أو إنشاء عرض عمل، أو تأليف خطاب تعويض، أو توليد خطاب توظيف رسمي، أو إعداد اتفاقية توظيف لمرشح."
 description_zh: >-
   生成正式的录用通知书，包含职位信息、薪酬结构、福利、入职日期、附条件条款和雇佣条款，并按公司语气调整详略。
 examples_zh:
   - "帮我给一位高级软件工程师候选人写一份正式录用通知书。"
   - "把这份 offer 的薪资、股权和签字奖金细节整理成规范的录用函。"
+examples_ar:
+  - "استخدم خطاب العرض لهذه المهمة"
+  - "ساعدني في تطبيق خطاب العرض على مشروعي الحالي"
 ---
 
 # Offer Letter

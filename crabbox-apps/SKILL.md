@@ -1,17 +1,23 @@
 ---
 name: crabbox-apps
+name_ar: "تطبيقات Crabbox"
 name_zh: "Crabbox 应用演示"
+description_ar: "استخدمه عند الطلب لفتح تطبيق أو تشغيله أو اختباره أو عرضه في Crabbox، بما في ذلك أسطح المكتب الأصلية ومعاينات الويب واستخدام الحاسوب على آلة مؤقتة."
 description: Use when asked to open, run, test, or show an app in Crabbox, including native desktops, web previews, and computer use on a temporary machine.
 description_zh: "在 Crabbox 中打开、运行、测试或展示应用：原生桌面、Web 预览，以及临时机器上的计算机操作。用户说在 Crabbox 打开给我看时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Open this app in Crabbox and show me"
   - "Test the preview before shipping"
 examples_zh:
   - "在 Crabbox 里打开这个应用给我看"
   - "上线前先测一下预览"
+examples_ar:
+  - "افتح هذا التطبيق في Crabbox وأرنيه لي"
+  - "اختبر المعاينة قبل الشحن"
 author: OpenClaw
 version: 1.0.0
 tags:

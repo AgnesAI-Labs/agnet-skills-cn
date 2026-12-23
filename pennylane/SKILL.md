@@ -1,5 +1,6 @@
 ---
 name: pennylane
+name_ar: "PennyLane"
 description: >-
   Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX
   models, molecular VQE and QAOA workflows. Use for variational quantum
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pennylane
 examples:
   - Use pennylane for this task
   - Help me apply pennylane to my current project
 name_zh: "PennyLane 量子计算"
+description_ar: "يبني دوائر PennyLane الكمية ويفاضلها، ونماذج PyTorch أو JAX الهجينة، وتدفقات VQE وQAOA الجزيئية. استخدمه للخوارزميات الكمية التغييرية، وتعلم الآلة الكمي، والتحقق من المحاكيات، ونقل الدوائر المتحقق منها إلى إضافات المزودين. للترجمة الخاصة بالعتاد استخدم qiskit أو cirq؛ لديناميكيات الأنظمة المفتوحة استخدم qutip."
 description_zh: >-
   使用 PennyLane 构建并求导量子线路、混合量子-经典 PyTorch 或 JAX 模型，以及分子 VQE 和 QAOA 工作流。适用于变分量子算法、量子机器学习、模拟器验证，以及将验证过的线路迁移到硬件厂商插件。
 examples_zh:
   - "用 PennyLane 搭一个 VQE 线路计算氢分子基态能量"
   - "构建量子-经典混合模型并用 PyTorch 优化参数"
+examples_ar:
+  - "استخدم PennyLane لهذه المهمة"
+  - "ساعدني في تطبيق PennyLane على مشروعي الحالي"
 ---
 
 # PennyLane

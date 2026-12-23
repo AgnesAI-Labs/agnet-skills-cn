@@ -1,17 +1,23 @@
 ---
 name: microsoft-docs
+name_ar: "وثائق Microsoft"
 name_zh: "微软文档查询"
+description_ar: "افهم تقنيات Microsoft عبر الاستعلام من الوثائق الرسمية. استخدمه كلما سأل المستخدم كيف يعمل شيء، أو أراد دروسًا، أو احتاج خيارات تهيئة أو حدودًا أو حصصًا أو أفضل الممارسات لأي تقنية Microsoft (Azure، .NET، M365، Windows، Power Platform، إلخ) — حتى لو لم يذكر «docs». إذا كان السؤال عن فهم مفهوم لا كتابة كود، فهذه هي المهارة المناسبة."
 description: "Understand Microsoft technologies by querying official documentation. Use whenever the user asks how something works, wants tutorials, needs configuration options, limits, quotas, or best practices for any Microsoft technology (Azure, .NET, M365, Windows, Power Platform, etc.)—even if they don't mention \"docs.\" If the question is about understanding a concept rather than writing code, this is the right skill."
 description_zh: "通过查询官方文档理解 Microsoft 技术：Azure、.NET、M365、Windows、Power Platform 等的工作原理、配置项、限制配额与最佳实践。问概念性问题而非写代码时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "How do Entra app roles actually work?"
   - "What are the quotas for this Azure service?"
 examples_zh:
   - "Entra 的应用角色到底是怎么工作的？"
   - "这个 Azure 服务的配额限制是多少？"
+examples_ar:
+  - "كيف تعمل أدوار تطبيقات Entra فعلاً؟"
+  - "ما حصص خدمة Azure هذه؟"
 author: Microsoft
 version: 1.0.0
 tags:

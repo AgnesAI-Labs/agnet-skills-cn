@@ -1,5 +1,6 @@
 ---
 name: "orgsci-methods"
+name_ar: "مناهج OrgSci"
 description: >-
   Use when choosing and defending the research design for an Organization Science manuscript — matching one of the journal's eclectic methods (qualitative/inductive, quantitative/archival, experimental, computational/simulation, formal-analytical) to the question and level of analysis, and justifying design without requiring causal identification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use orgsci methods for this task
   - Help me apply orgsci methods to my current project
 name_zh: "《Organization Science》研究设计"
+description_ar: "استخدمه عند اختيار تصميم البحث لمخطوطة Organization Science والدفاع عنه — مطابقة أحد مناهج الدورية المتنوعة (نوعي/استقرائي، كمي/أرشيفي، تجريبي، حاسوبي/محاكاة، شكلي-تحليلي) للسؤال ومستوى التحليل، وتبرير التصميم دون اشتراط التعرّف السببي."
 description_zh: "选择并论证 Organization Science 稿件的研究设计：把质性归纳、定量档案、实验、计算模拟或形式分析等方法与问题和分析层次匹配起来，并为无法做到因果识别的研究给出合理辩护。该刊方法论多元，重在设计能否支撑理论贡献，而非追逐方法时尚。"
 examples_zh:
   - "我不可能做因果识别，Organization Science 审稿人要求识别策略时该怎么论证设计？"
   - "帮我按 Organization Science 的多元方法标准，把分析层次和数据来源对齐"
+examples_ar:
+  - "استخدم مناهج OrgSci لهذه المهمة"
+  - "ساعدني في تطبيق مناهج OrgSci على مشروعي الحالي"
 ---
 
 # Research Design & Methods (orgsci-methods)

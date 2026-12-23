@@ -1,17 +1,23 @@
 ---
 name: azure-keyvault-keys-ts
+name_ar: "Azure Key Vault Keys (TS)"
 name_zh: "Key Vault 密钥 TS"
+description_ar: "يدير المفاتيح التشفيرية باستخدام Azure Key Vault Keys SDK لـ JavaScript (@azure/keyvault-keys). يُستخدم عند إنشاء المفاتيح أو التشفير/فك التشفير أو التوقيع أو التدوير."
 description: "Manage cryptographic keys using Azure Key Vault Keys SDK for JavaScript (@azure/keyvault-keys). Use when creating, encrypting/decrypting, signing, or rotating keys."
 description_zh: "用 Azure Key Vault Keys TypeScript SDK 管理加密密钥：创建、加解密、签名与轮换。在 Node/TS 中做密钥管理时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Rotate our signing key in TypeScript"
   - "Encrypt a blob with a Key Vault key"
 examples_zh:
   - "在 TypeScript 里轮换签名密钥"
   - "用 Key Vault 密钥加密这段数据"
+examples_ar:
+  - "دوّر مفتاح التوقيع لدينا في TypeScript"
+  - "شفّر blob بمفتاح Key Vault"
 author: Microsoft
 version: 1.0.0
 tags:

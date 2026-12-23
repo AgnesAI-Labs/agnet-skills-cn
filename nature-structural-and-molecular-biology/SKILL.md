@@ -1,5 +1,6 @@
 ---
 name: "nature-structural-and-molecular-biology"
+name_ar: "Nature Structural & Molecular Biology"
 description: >-
   Use when targeting Nature Structural & Molecular Biology (NSMB) or deciding whether a structural/molecular biology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - structural
@@ -17,10 +19,14 @@ examples:
   - Use nature structural and molecular biology for this task
   - Help me apply nature structural and molecular biology to my current project
 name_zh: "《Nature Structural & Molecular Biology》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Structural & Molecular Biology (NSMB) أو تقرير ما إذا كانت مخطوطة بنيوية/أحياء جزيئية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "结构或分子生物学稿件能否投 Nature Structural & Molecular Biology（NSMB）：要求高分辨率结构照亮机制、构象动力学或生物学过程，而非为结构而结构，并检查结构与功能结合的深度。"
 examples_zh:
   - "我的冷冻电镜结构只描述了新复合体，投 NSMB 够不够机制深度？"
   - "按 Nature Structural & Molecular Biology 的要求评估这篇核酸结构论文"
+examples_ar:
+  - "استخدم Nature Structural & Molecular Biology لهذه المهمة"
+  - "ساعدني في تطبيق Nature Structural & Molecular Biology على مشروعي الحالي"
 ---
 
 # Nature Structural & Molecular Biology (nature-structural-and-molecular-biology)

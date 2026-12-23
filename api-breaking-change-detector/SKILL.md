@@ -1,6 +1,8 @@
 ---
 name: api-breaking-change-detector
+name_ar: "كاشف تغييرات API غير المتوافقة"
 name_zh: 接口破坏性变更检测
+description_ar: "يقارن متحكمات C# Web API وDTOs بمستهلكيها في TypeScript/JavaScript (React وAngular وVue وSvelte وNode.js أو عملاء HTTP المكتوبين يدويًا/المولّدين تلقائيًا مثل Fetch وAxios وNSwag) لاكتشاف انحراف العقد في الاتجاهين: تغييرات الخلفية التي تكسر تطبيقات العميل (مفاتيح JSON المعاد تسميتها/المحذوفة، والمعاملات الجديدة المطلوبة، وتحولات رموز الحالة) وكود الواجهة الأمامية الذي يرسل حقولًا لم تعد الخلفية تقرأها. يعمل مباشرة على الكود المصدري، لا على ملفات مواصفات OpenAPI المصدّرة. يُستخدم عندما يطلب المستخدم فحص تغييرات API غير المتوافقة أو التحقق من تزامن عقد الواجهة الأمامية/الخلفية أو تدقيق تغيير DTO/متحكم مقابل مستهلكيه قبل الدمج. لا يُستخدم لتوليد كود API جديد من مواصفة (انظر openapi-to-application-code) أو هيكلة نقاط نهاية جديدة (انظر aspnet-minimal-api-openapi)."
 description: >-
   Cross-references C# Web API controllers/DTOs against their
   TypeScript/JavaScript consumers (React, Angular, Vue, Svelte, Node.js, or
@@ -19,10 +21,15 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 看看这次改动有没有破坏接口
   - 前后端字段还对得上吗
   - 审一下这个接口变更
+examples_ar:
+  - "تحقق من تغييرات API غير المتوافقة"
+  - "هل ما زالت الواجهة الأمامية متزامنة مع الخلفية؟"
+  - "دقّق تغيير DTO هذا"
 examples:
   - Check for breaking API changes
   - Is the frontend still in sync with the backend

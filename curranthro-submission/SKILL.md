@@ -1,5 +1,6 @@
 ---
 name: "curranthro-submission"
+name_ar: "تقديم Current Anthropology"
 description: >-
   Use when running the final pre-submission preflight for Current Anthropology (CA) via Editorial Manager — article-type selection, word/abstract caps, file formats (.doc/.rtf text + separate TIFF/EPS figures), Chicago author-date in final files, ethics statement, figure permissions, and the Wenner-Gren copyright assignment. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use curranthro submission for this task
   - Help me apply curranthro submission to my current project
 name_zh: "《Current Anthropology》投稿检查"
+description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ Current Anthropology (CA) عبر Editorial Manager — اختيار نوع المقال، وحدود الكلمات/الملخص، وتنسيقات الملفات (نص .doc/.rtf + أشكال TIFF/EPS منفصلة)، ونمط Chicago author-date في الملفات النهائية، وبيان الأخلاقيات، وأذونات الأشكال، وتنازل حقوق النشر لـ Wenner-Gren. فحوصات أخيرة؛ ولا يصوغ المحتوى."
 description_zh: "通过 Editorial Manager 投递 Current Anthropology 前的最终预检：选择文章类型、核对字数与摘要上限、准备 .doc/.rtf 正文和单独的 TIFF/EPS 图件、在最终文件使用 Chicago 作者-年份制、伦理声明、图片授权及 Wenner-Gren 版权转让，并排查文章类型错配和 PDF 嵌图等常见失误。"
 examples_zh:
   - "明天要在 Editorial Manager 提交 Current Anthropology，帮我检查文章类型、字数、图件和伦理声明"
   - "Current Anthropology 的图件必须是单独的 TIFF 或 EPS 吗？帮我过一遍投稿清单"
+examples_ar:
+  - "استخدم تقديم Current Anthropology لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Current Anthropology على مشروعي الحالي"
 ---
 
 # Submission Preflight (curranthro-submission)

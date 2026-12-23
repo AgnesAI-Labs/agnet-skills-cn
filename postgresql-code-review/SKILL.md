@@ -1,17 +1,23 @@
 ---
 name: postgresql-code-review
+name_ar: "مراجعة كود PostgreSQL"
 name_zh: "PostgreSQL 代码评审"
+description_ar: "مساعد مراجعة كود خاص بـ PostgreSQL يركز على أفضل ممارسات PostgreSQL والأنماط المضادة ومعايير الجودة الفريدة. يغطي عمليات JSONB واستخدام المصفوفات والأنواع المخصصة وتصميم المخططات وتحسين الدوال وميزات الأمان الحصرية في PostgreSQL مثل أمان مستوى الصف (RLS)."
 description: PostgreSQL-specific code review assistant focusing on PostgreSQL best practices, anti-patterns, and unique quality standards. Covers JSONB operations, array usage, custom types, schema design, function optimization, and PostgreSQL-exclusive security features like Row Level Security (RLS).
 description_zh: "PostgreSQL 专属的代码评审：JSONB 操作、数组用法、自定义类型、schema 设计、函数优化与 RLS 行级安全等 PG 独有实践与反模式。评审 PG 相关代码时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Review this JSONB query for pitfalls"
   - "Check our RLS policies"
 examples_zh:
   - "评审一下这条 JSONB 查询的坑"
   - "检查一下我们的行级安全策略"
+examples_ar:
+  - "راجع استعلام JSONB هذا بحثًا عن مزالق"
+  - "افحص سياسات RLS لدينا"
 author: GitHub
 version: 1.0.0
 tags:

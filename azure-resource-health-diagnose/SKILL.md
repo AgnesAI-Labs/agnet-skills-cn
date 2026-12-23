@@ -1,17 +1,23 @@
 ---
 name: azure-resource-health-diagnose
+name_ar: "تشخيص صحة موارد Azure"
 name_zh: "Azure 资源健康诊断"
+description_ar: "تحليل صحة موارد Azure، وتشخيص المشكلات من السجلات والقياس عن بُعد، وإنشاء خطة معالجة للمشكلات المحددة."
 description: Analyze Azure resource health, diagnose issues from logs and telemetry, and create a remediation plan for identified problems.
 description_zh: "分析指定 Azure 资源的健康状态，用日志和遥测诊断问题，并为发现的问题制定修复计划。排查 Azure 资源异常时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Diagnose why this app service is degraded"
   - "Check resource health and propose fixes"
 examples_zh:
   - "诊断一下这个 App Service 为什么降级"
   - "查一下资源健康状况并给修复方案"
+examples_ar:
+  - "شخّص سبب تدهور خدمة التطبيق هذه"
+  - "افحص صحة الموارد واقترح إصلاحات"
 author: GitHub
 version: 1.0.0
 tags:

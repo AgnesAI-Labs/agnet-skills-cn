@@ -1,5 +1,6 @@
 ---
 name: "jcr-review-process"
+name_ar: "عملية المراجعة — JCR"
 description: >-
   Use when understanding how Journal of Consumer Research (JCR) review and decisions work — double-anonymized review, the co-editor/AE/reviewer structure, decision letters, and what reviewers from different disciplines expect — before submitting or when a decision arrives. Sets expectations; the actual response is drafted in jcr-rebuttal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jcr review process for this task
   - Help me apply jcr review process to my current project
 name_zh: "《Journal of Consumer Research》审稿流程"
+description_ar: "استخدمها لفهم آلية المراجعة والقرارات في Journal of Consumer Research (JCR) — المراجعة مزدوجة التعمية، وبنية المحرر المشارك/محرر المجال/المحكمين، وخطابات القرار، وما يتوقعه المحكمون من تخصصات مختلفة — قبل التقديم أو عند وصول قرار. تضبط التوقعات؛ ويُصاغ الرد الفعلي في jcr-rebuttal."
 description_zh: "解释 Journal of Consumer Research 的评审与决定机制：双匿名评审、共同编辑—领域编辑—审稿人的结构、决定信的字面含义，以及来自不同学科的审稿人各自看重什么。"
 examples_zh:
   - "刚收到 JCR 的决定信，帮我读懂共同编辑和领域编辑各自的意思"
   - "投 Journal of Consumer Research 之前想了解双匿名评审的流程和各学科审稿人的口味"
+examples_ar:
+  - "استخدم عملية المراجعة — JCR لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JCR على مشروعي الحالي"
 ---
 
 # Review Process (jcr-review-process)

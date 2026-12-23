@@ -1,6 +1,8 @@
 ---
 name: resume-workflow
+name_ar: "سير عمل السيرة الذاتية"
 name_zh: 简历求职工作流
+description_ar: "ابدأ من سيرتك القديمة أو خبراتك الحقيقية، ورتّب المحتوى الموثوق تدريجيًا، وابنِ سيرة ذاتية رئيسية قابلة للصيانة على المدى الطويل؛ وعند التقديم على وظيفة محددة أنشئ نسخة مخصصة منفصلة."
 description: >-
   Start from your old resume or real experiences, gradually sort out credible content, and build a
   master resume that can be maintained over the long term; when you need to apply for a specific
@@ -10,8 +12,11 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 帮我用旧简历建立一份可编辑母版，再根据这份产品运营 JD 制作投递版本。
+examples_ar:
+  - "استخدم سيرتي القديمة لبناء سيرة رئيسية قابلة للتعديل، ثم أنشئ نسخة تقديم لوصف وظيفة عمليات المنتج هذه."
 examples:
   - Use my old resume to build an editable master, then create an application version for this product operations JD.
 license: MIT

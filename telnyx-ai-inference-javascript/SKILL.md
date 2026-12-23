@@ -1,5 +1,6 @@
 ---
 name: "telnyx-ai-inference-javascript"
+name_ar: "استدلال الذكاء الاصطناعي — JavaScript SDK"
 description: >-
   Access Telnyx LLM inference APIs, embeddings, and AI analytics for call insights and summaries. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -17,10 +19,14 @@ examples:
   - Use telnyx ai inference javascript for this task
   - Help me apply telnyx ai inference javascript to my current project
 name_zh: "Telnyx AI 推理与通话洞察（JavaScript）"
+description_ar: "الوصول إلى واجهات استدلال LLM من Telnyx والتضمينات وتحليلات الذكاء الاصطناعي لرؤى المكالمات وملخصاتها. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "用 Telnyx Node.js SDK 调用 Telnyx 的 LLM 推理、嵌入与 AI 分析接口，生成通话摘要和洞察。"
 examples_zh:
   - "用 JS SDK 调 Telnyx 的模型做文本嵌入"
   - "帮我拿这个通话记录的 AI 摘要"
+examples_ar:
+  - "استخدم استدلال الذكاء الاصطناعي — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق استدلال الذكاء الاصطناعي — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

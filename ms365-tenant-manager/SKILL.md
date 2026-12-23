@@ -1,5 +1,6 @@
 ---
 name: ms365-tenant-manager
+name_ar: "مدير مستأجري Microsoft 365"
 description: >-
   Use for Microsoft 365 tenant administration (Entra ID users, Exchange Online,
   Teams, licenses, Conditional Access, compliance reports). Plans setup with
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - ms365
   - tenant
@@ -19,11 +21,15 @@ examples:
   - Use ms365 tenant manager for this task
   - Help me apply ms365 tenant manager to my current project
 name_zh: "Microsoft 365 租户管理"
+description_ar: "استخدمه لإدارة مستأجري Microsoft 365 (مستخدمو Entra ID، وExchange Online، وTeams، والتراخيص، والوصول الشرطي، وتقارير الامتثال). يخطّط الإعداد بـ tenant_setup.py، ويدير المستخدمين بالجملة بـ user_management.py، ويولّد PowerShell بـ powershell_generator.py."
 description_zh: >-
   面向 Microsoft 365 全局管理员，管理 Entra ID 用户、Exchange Online、Teams、许可证、条件访问与合规报告，并提供脚本工具生成 PowerShell 完成租户初始化、安全加固和用户离职流程。
 examples_zh:
   - "帮我规划新 Microsoft 365 租户的初始化，并生成对应的 PowerShell 脚本"
   - "从 CSV 批量开通 Entra ID 用户并给管理员配置要求 MFA 的条件访问策略"
+examples_ar:
+  - "استخدم مدير مستأجري Microsoft 365 لهذه المهمة"
+  - "ساعدني في تطبيق مدير مستأجري Microsoft 365 على مشروعي الحالي"
 ---
 
 # Microsoft 365 Tenant Manager

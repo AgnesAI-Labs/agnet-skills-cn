@@ -1,17 +1,23 @@
 ---
 name: test-driven-development
+name_ar: "التطوير المدفوع بالاختبار"
 name_zh: "测试驱动开发"
+description_ar: "يُستخدم عند تنفيذ أي ميزة أو إصلاح عيب، قبل كتابة كود التنفيذ."
 description: Use when implementing any feature or bugfix, before writing implementation code
 description_zh: "实现任何特性或修 bug 之前先写测试：先写测试、看它失败、再写最小实现让它通过——没见过测试失败就不能确认它测对了东西。任何实现工作前的 TDD 纪律。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Write the test first for this bug"
   - "Show me the failing test before implementing"
 examples_zh:
   - "修这个 bug 先写测试"
   - "实现之前先让我看到测试失败"
+examples_ar:
+  - "اكتب الاختبار أولًا لهذا العيب"
+  - "أرني الاختبار الفاشل قبل التنفيذ"
 author: Jesse Vincent
 version: 1.0.0
 tags:

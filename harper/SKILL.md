@@ -1,5 +1,6 @@
 ---
 name: harper
+name_ar: "Harper"
 description: >-
   Checks English spelling and grammar locally, in milliseconds, without sending
   text to any server, using the Harper command-line linter (harper-cli) and
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - harper
   - grammar-checker
@@ -25,11 +27,15 @@ examples:
   - Use harper for this task
   - Help me apply harper to my current project
 name_zh: "Harper 英文语法检查"
+description_ar: "يفحص الإملاء والقواعد الإنجليزية محليًا في ميلي ثوانٍ دون إرسال النص إلى أي خادم، باستخدام مدقق سطر الأوامر Harper (harper-cli) وخادم اللغة (harper-ls). استخدمه عندما يريد المستخدم تدقيق Markdown أو الوثائق أو تعليقات الكود أو رسائل commit دون اتصال، أو إضافة فحص القواعد إلى CI أو hook قبل commit، أو ربط harper-ls بـ Neovim أو Helix أو Emacs أو VS Code أو Zed، أو ضبط القواعد واللهجات، أو استبدال Grammarly أو LanguageTool لأسباب خصوصية. المحفزات تشمل «مدقق قواعد دون اتصال» و«افحص وثائقي بحثًا عن أخطاء مطبعية» و«إعداد harper-ls» و«تدقيق إملائي خاص»."
 description_zh: >-
   Harper 是本地运行的英文拼写与语法检查工具，通过 harper-cli 和 harper-ls 毫秒级检查且不上传文本，可接入编辑器、CI 和提交钩子，适合注重隐私的写作校对。
 examples_zh:
   - "用 Harper 检查发布说明里的拼写和语法错误"
   - "在 CI 里加一步，文档出现英文语法问题就让 PR 失败"
+examples_ar:
+  - "استخدم Harper لهذه المهمة"
+  - "ساعدني في تطبيق Harper على مشروعي الحالي"
 ---
 
 # Harper — private, instant grammar checking for docs and code comments

@@ -1,5 +1,6 @@
 ---
 name: "vis-topic-selection"
+name_ar: "اختيار موضوع IEEE VIS"
 description: >-
   Use when deciding whether a project belongs at IEEE VIS or should be routed to EuroVis, PacificVis, CHI, a graphics venue, or the IEEE TVCG journal track, and when choosing among the six VIS areas (Theoretical & Empirical, Applications, Systems & Rendering, Representations & Interaction, Data Transformations, Analytics & Decisions) by contribution type and evidence maturity.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use vis topic selection for this task
   - Help me apply vis topic selection to my current project
 name_zh: "IEEE VIS 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع ينتمي إلى IEEE VIS أم يجب توجيهه إلى EuroVis أو PacificVis أو CHI أو محفل رسوميات أو مسار مجلة IEEE TVCG، وعند الاختيار بين مجالات VIS الستة (النظري والتجريبي، التطبيقات، الأنظمة والتصيير، التمثيلات والتفاعل، تحويلات البيانات، التحليلات والقرارات) حسب نوع المساهمة ونضج الأدلة."
 description_zh: "判断项目该投 IEEE VIS 还是分流到 EuroVis、PacificVis、CHI、图形学会议或 IEEE TVCG 期刊轨，并按贡献类型与证据成熟度在 VIS 六大领域（理论与实证、应用、系统与渲染、表示与交互、数据变换、分析与决策）中选定主领域。"
 examples_zh:
   - "我的可视化系统论文该投 IEEE VIS 还是 EuroVis，属于哪个领域？"
   - "这篇交互分析工作该选 VIS 的表示与交互还是分析与决策领域？"
+examples_ar:
+  - "استخدم اختيار موضوع IEEE VIS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Topic Selection

@@ -1,17 +1,23 @@
 ---
 name: secret-serialization
+name_ar: "تسلسل الأسرار"
 name_zh: "序列化泄密审查"
+description_ar: "يكتشف الأسرار والرموز وكلمات المرور ومفاتيح API التي قد تتسرب عبر التسلسل المولّد: repr وasdict في dataclass في Python وattrs وmodel_dump في pydantic وNamedTuple وJSON.stringify وutil.inspect في JavaScript والسجلات المنظمة ونطاقات التتبع وتقارير الأخطاء. يُستخدم عند طلب «تحقق من تسلسل الأسرار» أو «بيانات اعتماد في repr» أو «تدقيق repr=False» أو «سر في النطاقات» أو «رمز في السجلات» أو عندما يضيف تغيير حقل بيانات اعتماد إلى dataclass أو نموذج أو كائن إعدادات أو يضيف شفرة تحوّل الكائنات بأكملها أو كل kwarg إلى نص في القياس عن بُعد."
 description: "Finds secrets, tokens, passwords, and API keys that can leak through generated serialization: Python dataclass repr and asdict, attrs, pydantic model_dump, NamedTuple, JavaScript JSON.stringify and util.inspect, structured logs, tracing spans, and error reports. Use when asked to \"check for secret serialization\", \"credential in repr\", \"repr=False audit\", \"secret in spans\", \"token in logs\", or when a change adds a credential field to a dataclass, model, or config object, or adds code that stringifies whole objects or every kwarg into telemetry."
 description_zh: "找出会经序列化泄漏的密钥：dataclass repr/asdict、pydantic model_dump、JSON.stringify、结构化日志、追踪 span 与错误报告；泄漏通常由持有什么与整对象被序列化两个各自安全的改动叠加造成。给模型加凭据字段时审查。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Check if this API key can leak via repr"
   - "Audit our spans for credential exposure"
 examples_zh:
   - "查一下这个 API key 会不会经 repr 泄漏"
   - "审计一下追踪数据里有没有凭据"
+examples_ar:
+  - "تحقق مما إذا كان مفتاح API هذا يمكن أن يتسرب عبر repr"
+  - "دقق نطاقاتنا بحثًا عن كشف بيانات الاعتماد"
 author: Sentry
 version: 1.0.0
 tags:

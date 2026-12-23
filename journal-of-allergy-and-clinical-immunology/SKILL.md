@@ -1,5 +1,6 @@
 ---
 name: "journal-of-allergy-and-clinical-immunology"
+name_ar: "مجلة الحساسية والمناعة السريرية (JACI)"
 description: >-
   Use when targeting The Journal of Allergy and Clinical Immunology (JACI) or deciding whether an allergy/asthma/clinical-immunology study fits this venue. Encodes the journal's fit, the clinical-and-mechanistic immunology evidence bar, reporting-guideline and registration requirements, AAAAI/Elsevier house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - allergy
@@ -17,10 +19,14 @@ examples:
   - Use journal of allergy and clinical immunology for this task
   - Help me apply journal of allergy and clinical immunology to my current project
 name_zh: "《The Journal of Allergy and Clinical Immunology》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى The Journal of Allergy and Clinical Immunology (JACI) أو تقرير مدى ملاءمة دراسة في الحساسية/الربو/المناعة السريرية لهذه المنصة. ترمّز الملاءمة، ومعيار الأدلة السريرية والميكانيكية للمناعة، ومتطلبات أدلة الإبلاغ والتسجيل، والأسلوب الداخلي لـ AAAAI/Elsevier، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي. مساعدة للملاءمة فقط، وليست نصيحة سريرية."
 description_zh: "核对过敏、哮喘与临床免疫学稿件同《The Journal of Allergy and Clinical Immunology》（JACI，AAAAI 旗舰刊）的匹配度：该刊要求能改变过敏/哮喘实践或提供与人类相关的清晰免疫机制，纯描述性病例系列或无过敏疾病锚点的机制研究契合度弱，并会核对报告规范和注册要求。"
 examples_zh:
   - "我的食物过敏临床研究该投 JACI 还是专科刊？帮我做个匹配和证据强度评估"
   - "帮我把这篇哮喘机制研究按 JACI 的临床与机制并重标准重新组织框架和报告规范"
+examples_ar:
+  - "استخدم مجلة الحساسية والمناعة السريرية (JACI) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الحساسية والمناعة السريرية (JACI) على مشروعي الحالي"
 ---
 
 # The Journal of Allergy and Clinical Immunology (journal-of-allergy-and-clinical-immunology)

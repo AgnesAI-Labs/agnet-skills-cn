@@ -1,5 +1,6 @@
 ---
 name: "usenixsec-writing-style"
+name_ar: "أسلوب كتابة USENIX Security"
 description: >-
   Use when drafting or revising prose for a USENIX Security Symposium paper — threat-model-first structure, calibrated security claims, disclosure narrative woven into the text, 13-page discipline in the USENIX template, and the plain systems-security register this program committee rewards.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - style
@@ -15,10 +17,14 @@ examples:
   - Use usenixsec writing style for this task
   - Help me apply usenixsec writing style to my current project
 name_zh: "USENIX Security 写作规范"
+description_ar: "يُستخدم عند صياغة أو مراجعة النص لأوراق ندوة USENIX Security — هيكل يبدأ من نموذج التهديد، وادعاءات أمنية معايَرة، وسرد الإفصاح منسوجًا في النص، والالتزام بـ13 صفحة في قالب USENIX، والأسلوب المباشر لأمن الأنظمة الذي تكافئه لجنة البرنامج هذه."
 description_zh: "修改 USENIX Security 论文的表达：先立威胁模型的结构、校准的安全主张、把负责任的披露过程织入正文、遵守 USENIX 模板下的 13 页篇幅纪律，并使用该程序委员会偏好的平实系统安全文风。"
 examples_zh:
   - "帮我按威胁模型优先的结构调整 USENIX Security 论文引言和威胁模型"
   - "我的 USENIX Security 稿件安全主张说得太满，帮我校准措辞并控制 13 页篇幅"
+examples_ar:
+  - "استخدم أسلوب كتابة USENIX Security لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Writing Style

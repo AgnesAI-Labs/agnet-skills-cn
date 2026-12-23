@@ -1,17 +1,23 @@
 ---
 name: azure-cloud-migrate
+name_ar: "الترحيل السحابي إلى Azure"
 name_zh: "跨云迁移 Azure"
+description_ar: "يقيّم وينقل أحمال العمل عبر السحابات إلى Azure بتقارير وتحويل كود. يدعم Lambda→Functions وBeanstalk/Heroku/App Engine→App Service وFargate/Kubernetes/Cloud Run/Spring Boot→Container Apps. متى: ترحيل Lambda إلى Functions، وAWS إلى Azure، وترحيل Beanstalk، وترحيل Heroku، وترحيل App Engine، وترحيل Cloud Run، وFargate إلى ACA، وECS/Kubernetes/GKE/EKS إلى Container Apps، وSpring Boot إلى Container Apps، والترحيل عبر السحابات."
 description: "Assess and migrate cross-cloud workloads to Azure with reports and code conversion. Supports Lambda→Functions, Beanstalk/Heroku/App Engine→App Service, Fargate/Kubernetes/Cloud Run/Spring Boot→Container Apps. WHEN: migrate Lambda to Functions, AWS to Azure, migrate Beanstalk, migrate Heroku, migrate App Engine, Cloud Run migration, Fargate to ACA, ECS/Kubernetes/GKE/EKS to Container Apps, Spring Boot to Container Apps, cross-cloud migration."
 description_zh: "评估并迁移跨云工作负载到 Azure，带报告与代码转换：Lambda→Functions、Beanstalk/Heroku/App Engine→App Service、Fargate/Kubernetes/Cloud Run/Spring Boot→Container Apps。做 AWS 等云到 Azure 的迁移时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Migrate our Lambda functions to Azure Functions"
   - "Move this Heroku app to App Service"
 examples_zh:
   - "把我们的 Lambda 函数迁移到 Azure Functions"
   - "把这个 Heroku 应用搬到 App Service"
+examples_ar:
+  - "رحّل دوال Lambda لدينا إلى Azure Functions"
+  - "انقل تطبيق Heroku هذا إلى App Service"
 author: Microsoft
 version: 1.3.3
 tags:

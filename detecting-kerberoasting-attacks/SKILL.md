@@ -1,5 +1,6 @@
 ---
 name: "detecting-kerberoasting-attacks"
+name_ar: "كشف هجمات Kerberoasting"
 description: >-
   Detect Kerberoasting attacks by monitoring for anomalous Kerberos TGS requests (Event ID 4769) targeting service accounts with SPNs, which attackers request offline to crack service account passwords. Use when hunting for MITRE T1558 credential access activity or investigating suspected service account password cracking attempts in Active Directory Kerberos logs.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - kerberoasting
   - attacks
@@ -15,10 +17,14 @@ examples:
   - Use detecting kerberoasting attacks for this task
   - Help me apply detecting kerberoasting attacks to my current project
 name_zh: "Kerberoasting 攻击检测"
+description_ar: "اكتشف هجمات Kerberoasting بمراقبة طلبات Kerberos TGS الشاذة (Event ID 4769) التي تستهدف حسابات خدمة بـ SPNs، يطلبها المهاجمون دون اتصال لتكسير كلمات مرور حسابات الخدمة. استخدمها عند البحث عن نشاط وصول بيانات اعتماد MITRE T1558 أو التحقيق في محاولات مشتبه بها لتكسير كلمات مرور حسابات الخدمة في سجلات Kerberos في Active Directory."
 description_zh: "监控针对带 SPN 服务账号的异常 Kerberos TGS 请求（事件 ID 4769），发现攻击者请求票据后离线破解服务账号密码的 Kerberoasting 活动，服务于 MITRE T1558 凭据访问狩猎。"
 examples_zh:
   - "查 Active Directory 的 4769 日志里哪个账号被请求了大量 SPN 票据"
   - "排查是否存在对服务账号的 Kerberoasting 离线破解尝试"
+examples_ar:
+  - "استخدم كشف هجمات Kerberoasting لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات Kerberoasting على مشروعي الحالي"
 ---
 
 # Detecting Kerberoasting Attacks

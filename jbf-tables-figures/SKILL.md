@@ -1,5 +1,6 @@
 ---
 name: "jbf-tables-figures"
+name_ar: "الجداول والأشكال — JBF"
 description: >-
   Use when preparing Journal of Banking & Finance (JBF) tables and figures — descriptive statistics, regression tables, event-study plots, mechanism and heterogeneity exhibits, appendix robustness inventories, and self-contained notes that report sample, fixed effects, clustering, and units.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jbf tables figures for this task
   - Help me apply jbf tables figures to my current project
 name_zh: "《Journal of Banking & Finance》图表制作"
+description_ar: "استخدمها عند إعداد جداول وأشكال Journal of Banking & Finance (JBF) — الإحصاءات الوصفية، وجداول الانحدار، ورسوم دراسات الأحداث، وعروض الآليات وعدم التجانس، وقوائم متانة الملحق، والملاحظات المستقلة التي تذكر العينة والتأثيرات الثابتة والتجميع والوحدات."
 description_zh: "打磨 Journal of Banking & Finance 论文中的描述性统计表、回归表、事件研究图、机制与异质性展示以及附录稳健性汇总表，并让每个表注自足写明样本、固定效应、聚类层级与单位。"
 examples_zh:
   - "帮我把这篇银行面板论文的回归表改成 JBF 审稿人能直接读懂的三线表"
   - "审稿人说我的表注看不出聚类层级和样本量，按 Journal of Banking & Finance 的惯例重写图表注释"
+examples_ar:
+  - "استخدم الجداول والأشكال — JBF لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JBF على مشروعي الحالي"
 ---
 
 # Tables & Figures (jbf-tables-figures)

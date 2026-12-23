@@ -1,5 +1,6 @@
 ---
 name: "iclr-reproducibility"
+name_ar: "قابلية استنساخ ICLR"
 description: >-
   Use when strengthening reproducibility for ICLR papers, including seeds, variance, compute, datasets, implementation details, ethics statements, and reviewer-verifiable evidence. Use when writing the ICLR reproducibility statement, when a reviewer says a result is not verifiable, or when mapping each representation-learning claim to a seed, split, and command so anyone reading the permanent OpenReview record can check it.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use iclr reproducibility for this task
   - Help me apply iclr reproducibility to my current project
 name_zh: "ICLR 可复现性"
+description_ar: "استخدمه عند تقوية قابلية الاستنساخ لأوراق ICLR، بما في ذلك البذور والتباين والحوسبة ومجموعات البيانات وتفاصيل التنفيذ وبيانات الأخلاقيات والأدلة القابلة للتحقق من المراجع. استخدمه عند كتابة بيان قابلية الاستنساخ في ICLR، أو عندما يقول مراجع إن نتيجة غير قابلة للتحقق، أو عند ربط كل ادعاء تمثيل تعلم ببذرة وتقسيم وأمر ليتمكن أي قارئ للسجل الدائم على OpenReview من فحصه."
 description_zh: "强化 ICLR 论文的可复现证据：把每个表示学习核心声明对应到种子、数据划分和可执行命令，记录方差、算力、数据集与实现细节，写好 ICLR 可复现性声明，让任何读到永久 OpenReview 记录的人都能核查。"
 examples_zh:
   - "ICLR 审稿人说结果不可验证，帮我把每个核心结论映射到种子、命令和输出文件"
   - "帮我写 ICLR 的可复现性声明，区分训练算力和推理算力"
+examples_ar:
+  - "استخدم قابلية استنساخ ICLR لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ ICLR على مشروعي الحالي"
 ---
 
 # ICLR Reproducibility

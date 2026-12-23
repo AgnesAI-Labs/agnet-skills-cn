@@ -1,5 +1,6 @@
 ---
 name: "molcell-highlights"
+name_ar: "أبرز نقاط Molecular Cell"
 description: >-
   Use to produce the three signature Cell Press front-matter artifacts for Molecular Cell — Highlights (3–4 bullets, each ≤85 characters), the eTOC/In Brief blurb (~50 words, third-person), and the Graphical Abstract (single-panel visual summary of the mechanism). Late-stage polish.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - highlights
@@ -15,10 +17,14 @@ examples:
   - Use molcell highlights for this task
   - Help me apply molcell highlights to my current project
 name_zh: "《Molecular Cell》亮点与摘要图"
+description_ar: "استخدمه لإنتاج القطع الثلاث المميزة للمواد التمهيدية من Cell Press لـ Molecular Cell — Highlights (3–4 نقاط، كل منها ≤85 حرفًا)، ونبذة eTOC/In Brief (~50 كلمة، بضمير الغائب)، والملخص الرسومي (ملخص بصري بلوحة واحدة للآلية). تلميع متأخر."
 description_zh: "制作 Molecular Cell 必备的三件 Cell Press 前置材料：3–4 条每条不超过 85 字符的 Highlights 短句、约 50 词第三人称的 eTOC/In Brief 简介，以及用单幅图概括机制路线的 Graphical Abstract。"
 examples_zh:
   - "帮我写 Molecular Cell 的 Highlights（每条不超 85 字符）和 50 词的 eTOC 简介"
   - "帮我把这个机制画成一张单画面的 Graphical Abstract，别做成多面板拼图"
+examples_ar:
+  - "استخدم أبرز نقاط Molecular Cell لهذه المهمة"
+  - "ساعدني في تطبيق أبرز نقاط Molecular Cell على مشروعي الحالي"
 ---
 
 # Highlights, eTOC Blurb & Graphical Abstract (molcell-highlights)

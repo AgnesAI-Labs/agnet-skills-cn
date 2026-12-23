@@ -1,5 +1,6 @@
 ---
 name: "detecting-aws-guardduty-findings-automation"
+name_ar: "أتمتة استجابة AWS GuardDuty"
 description: >-
   Build automated AWS GuardDuty finding response pipelines using EventBridge and Lambda to trigger real-time incident response, automatically quarantine compromised resources, and route security notifications. Use when designing automated remediation playbooks for GuardDuty findings across VPC Flow Logs, CloudTrail, DNS, EKS, or S3 data events, or when reducing mean time to respond to cloud threats.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - guardduty
@@ -17,10 +19,14 @@ examples:
   - Use detecting aws guardduty findings automation for this task
   - Help me apply detecting aws guardduty findings automation to my current project
 name_zh: "AWS GuardDuty 告警自动响应"
+description_ar: "ابنِ خطوط استجابة آلية لنتائج AWS GuardDuty باستخدام EventBridge وLambda لإطلاق استجابة فورية للحوادث، وحجر الموارد المخترقة تلقائيًا، وتوجيه إشعارات الأمان. استخدمها عند تصميم كتب استجابة آلية لنتائج GuardDuty عبر VPC Flow Logs أو CloudTrail أو DNS أو EKS أو أحداث بيانات S3، أو عند تقليل متوسط زمن الاستجابة للتهديدات السحابية."
 description_zh: "用 EventBridge 和 Lambda 构建 AWS GuardDuty 发现项的自动化响应管道，实时触发事件响应流程、自动隔离失陷资源并路由安全通知，覆盖 VPC Flow Logs、CloudTrail、DNS、EKS 和 S3 数据事件。"
 examples_zh:
   - "帮我把 GuardDuty 高危 finding 接到 EventBridge 和 Lambda，自动隔离受感染 EC2"
   - "配一套 GuardDuty 自动响应：发现异常凭证调用时自动禁用密钥并通知 SOC"
+examples_ar:
+  - "استخدم أتمتة استجابة AWS GuardDuty لهذه المهمة"
+  - "ساعدني في تطبيق أتمتة استجابة AWS GuardDuty على مشروعي الحالي"
 ---
 
 # Detecting AWS GuardDuty Findings Automation

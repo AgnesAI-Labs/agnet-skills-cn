@@ -1,5 +1,6 @@
 ---
 name: "living-reviews-in-relativity"
+name_ar: "الملاءمة لمجلة Living Reviews in Relativity"
 description: >-
   Use when targeting Living Reviews in Relativity (LRR) or deciding whether an invited, continuously updated authoritative review in relativity and gravitation fits this very-high-impact Springer venue that publishes no primary research. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - living
   - reviews
@@ -16,10 +18,14 @@ examples:
   - Use living reviews in relativity for this task
   - Help me apply living reviews in relativity to my current project
 name_zh: "《Living Reviews in Relativity》选刊定位"
+description_ar: "استخدمها عند الاستهداف في Living Reviews in Relativity (LRR) أو عند تقرير ما إذا كانت مراجعة مدعوة ومُحدَّثة باستمرار ومرجعية في النسبية والجذب تناسب هذه المجلة عالية التأثير من Springer التي لا تنشر أبحاثًا أولية. يرمّز ملاءمة المجلة وصياغة الإطار ومعيار الأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "评估广义相对论与引力领域受邀综述是否适合 Springer 的 Living Reviews in Relativity，该刊只发表持续更新、由作者维护的权威综述，考察其影响力定位、框定方式、证据门槛、体例与桌拒情形。"
 examples_zh:
   - "我受邀写一篇引力波背景综述，适合投 Living Reviews in Relativity 吗"
   - "帮我按 Living Reviews in Relativity 的要求规划一篇持续更新的综述框架"
+examples_ar:
+  - "استخدم الملاءمة لمجلة Living Reviews in Relativity لهذه المهمة"
+  - "ساعدني في تطبيق الملاءمة لمجلة Living Reviews in Relativity على مشروعي الحالي"
 ---
 
 # Living Reviews in Relativity (living-reviews-in-relativity)

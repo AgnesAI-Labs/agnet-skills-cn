@@ -1,5 +1,6 @@
 ---
 name: "vldb-camera-ready"
+name_ar: "النسخة النهائية لـ PVLDB"
 description: >-
   Use when producing the final PVLDB version of an accepted VLDB paper, covering the volume-specific template, PDF/A compliance and font embedding, figure legibility floors, the availability paragraph and artifact URL, proceedings file naming and copyright steps, and planning presentation at the matching VLDB conference.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use vldb camera ready for this task
   - Help me apply vldb camera ready to my current project
 name_zh: "VLDB 最终版准备"
+description_ar: "يُستخدم عند إنتاج النسخة النهائية بصيغة PVLDB لورقة مقبولة في VLDB، ويغطي القالب الخاص بالمجلد، والتوافق مع PDF/A وتضمين الخطوط، والحد الأدنى لوضوح الأشكال، وفقرة التوفر ورابط المنتج المرافق، وتسمية ملفات وقائع المؤتمر وخطوات حقوق النشر، وتخطيط العرض في مؤتمر VLDB المطابق."
 description_zh: "制作录用 PVLDB 论文的最终版：按对应卷的模板排版、满足 PDF/A 合规与字体嵌入、达到图表可读性下限、写好可用性段落和产物链接，完成论文集文件命名与版权步骤，并规划在对应 VLDB 会议上的报告。"
 examples_zh:
   - "PVLDB 接收了，帮我检查卷模板、PDF/A 合规和图表可读性"
   - "VLDB 最终版的论文集文件命名和版权步骤有哪些要求？"
+examples_ar:
+  - "استخدم النسخة النهائية لـ PVLDB لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Camera Ready

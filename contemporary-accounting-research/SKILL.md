@@ -1,5 +1,6 @@
 ---
 name: "contemporary-accounting-research"
+name_ar: "Contemporary Accounting Research"
 description: >-
   Use when targeting Contemporary Accounting Research (CAR) or deciding whether an accounting manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - contemporary
   - accounting
@@ -16,10 +18,14 @@ examples:
   - Use contemporary accounting research for this task
   - Help me apply contemporary accounting research to my current project
 name_zh: "《Contemporary Accounting Research》期刊匹配"
+description_ar: "استخدمه عند استهداف Contemporary Accounting Research (CAR) أو تقرير ما إذا كانت مخطوطة محاسبة تناسب هذه المنصة. يشفّر ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب المنزلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "判断会计稿件是否适合投 Contemporary Accounting Research（CAR），该刊方法多元，涵盖档案式、实验、分析式与田野定性研究及财务会计、审计、税务与治理；核对契合度、框架、证据标准与桌拒风险。"
 examples_zh:
   - "我这篇审计师判断的实验会计论文适合投 CAR 吗？"
   - "帮我按 CAR 的多元方法口味改写稿件的贡献框架"
+examples_ar:
+  - "استخدم Contemporary Accounting Research لهذه المهمة"
+  - "ساعدني في تطبيق Contemporary Accounting Research على مشروعي الحالي"
 ---
 
 # Contemporary Accounting Research (contemporary-accounting-research)

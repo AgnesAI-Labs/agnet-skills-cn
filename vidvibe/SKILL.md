@@ -1,5 +1,6 @@
 ---
 name: vidvibe
+name_ar: "منصة VidVibe لتوليد الفيديو بالذكاء الاصطناعي"
 description: >-
   Produce video with AI from the terminal via the VidVibe MCP server — price and
   launch flows, generate videos and images, create and lip-sync characters, edit
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - video-generation
   - mcp
@@ -25,11 +27,15 @@ examples:
   - Use vidvibe for this task
   - Help me apply vidvibe to my current project
 name_zh: "VidVibe 视频生成"
+description_ar: "أنتج فيديو بالذكاء الاصطناعي من الطرفية عبر خادم VidVibe MCP — مسارات التسعير والإطلاق، وتوليد مقاطع الفيديو والصور، وإنشاء الشخصيات ومزامنة الشفاه، وتحرير لوحة المسار (flow)، وإدارة العلامات التجارية والأنماط، ورفع الأصول، ونشر القطع النهائية إلى YouTube وTikTok. يُستخدم عند: ربط وكيل بـ vidvibe.io، أو توليد فيديو قصير أو تسويقي، أو إنتاج مقاطع ذات علامة تجارية بشكل دفعي، أو تشغيل خط فيديو يستمر في العمل من جانب الخادم، أو النشر إلى قناة متصلة، أو عندما يذكر المستخدم «VidVibe» أو «flow run» أو «character» أو «Joiner» أو إنفاق «credits» على الفيديو."
 description_zh: >-
   通过 VidVibe 远程 MCP 服务在终端制作 AI 视频，可估算和启动 flow、生成视频与图像、创建对口型角色、编辑画布、管理品牌与风格，并发布成片到 YouTube 和 TikTok。
 examples_zh:
   - "用 VidVibe 的 flow 批量生成 5 条品牌短视频，先估一下要花多少 credits"
   - "在 VidVibe 里建一个对口型角色，把这段文案做成口播视频并发布到 YouTube"
+examples_ar:
+  - "استخدم منصة VidVibe لتوليد الفيديو بالذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق منصة VidVibe لتوليد الفيديو بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # VidVibe — AI Video Production via MCP

@@ -1,5 +1,6 @@
 ---
 name: blender-scripting
+name_ar: "البرمجة النصية في Blender"
 description: >-
   Write and run Blender Python scripts for 3D automation and procedural
   modeling. Use when the user wants to automate Blender tasks, create 3D models
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - blender
   - 3d
@@ -22,11 +24,15 @@ examples:
   - Use blender scripting for this task
   - Help me apply blender scripting to my current project
 name_zh: "Blender Python 脚本"
+description_ar: "كتابة وتشغيل سكربتات Blender Python لأتمتة الرسوم ثلاثية الأبعاد والنمذجة الإجرائية. تُستخدم عندما يريد المستخدم أتمتة مهام Blender، أو إنشاء نماذج ثلاثية الأبعاد من الكود، أو تشغيل سكربتات بدون واجهة، أو التعامل مع المشاهد، أو معالجة ملفات .blend دفعيًا، أو بناء الهندسة بـ bmesh، أو تطبيق المعدّلات، أو توليد أشكال إجرائية، أو استيراد/تصدير نماذج ثلاثية الأبعاد عبر bpy API."
 description_zh: >-
   用 Python 和 bpy API 编写运行 Blender 脚本，实现 3D 自动化与程序化建模，包括场景操作、bmesh 网格编辑、修改器、导入导出和批量处理 .blend 文件。
 examples_zh:
   - "用 bpy 写脚本程序化生成一个螺旋楼梯并导出为 OBJ"
   - "批量处理文件夹里所有 .blend 文件，给每个场景添加一个相机"
+examples_ar:
+  - "استخدم البرمجة النصية في Blender لهذه المهمة"
+  - "ساعدني في تطبيق البرمجة النصية في Blender على مشروعي الحالي"
 ---
 
 # Blender Scripting

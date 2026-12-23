@@ -1,5 +1,6 @@
 ---
 name: ruflo
+name_ar: "Ruflo لتنسيق الوكلاء"
 description: >-
   Adds an agent-orchestration layer to Claude Code (and Codex) projects: a CLI
   plus an MCP server that track swarms, agents, tasks and a searchable project
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - multi-agent
   - orchestration
@@ -24,11 +26,15 @@ examples:
   - Use ruflo for this task
   - Help me apply ruflo to my current project
 name_zh: "Ruflo 智能体编排"
+description_ar: "يضيف طبقة تنسيق وكلاء إلى مشاريع Claude Code (وCodex): واجهة CLI زائد خادم MCP يتتبعان الأسر والوكلاء والمهام وذاكرة مشروع قابلة للبحث، وخطوة init تكتب تعريفات الوكلاء وأوامر الشرطة والمهارات والخطافات داخل المستودع. يُستخدم عندما يطلب مستخدم إعداد ruflo أو claude-flow، أو تشغيل «ruflo init»، أو تسجيل خادم claude-flow MCP، أو إنشاء swarm أو قائمة مهام لعدة وكلاء Claude Code، أو تخزين والبحث في ذاكرة مشروع مشتركة، أو تشخيص تثبيت ruflo بـ «ruflo doctor»."
 description_zh: >-
   Ruflo（原 claude-flow）为 Claude Code 和 Codex 项目增加智能体编排层，通过 CLI 和 MCP 服务器管理 swarm、智能体、任务与可搜索的项目记忆，并初始化相关技能和钩子。
 examples_zh:
   - "在这个 API 仓库里初始化 ruflo 并注册 MCP 服务器"
   - "用 ruflo 创建一个 swarm 和任务列表来协调多个 Claude Code 智能体"
+examples_ar:
+  - "استخدم Ruflo لتنسيق الوكلاء لهذه المهمة"
+  - "ساعدني في تطبيق Ruflo لتنسيق الوكلاء على مشروعي الحالي"
 ---
 
 # Ruflo — Orchestration Layer for Claude Code Agent Teams

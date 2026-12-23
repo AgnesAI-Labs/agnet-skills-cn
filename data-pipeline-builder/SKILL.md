@@ -1,5 +1,6 @@
 ---
 name: data-pipeline-builder
+name_ar: "منشئ خطوط البيانات"
 description: >-
   Designs and builds ETL/ELT data pipelines. Takes data sources, destination,
   transformation requirements. Generates pipeline code (Python/SQL), scheduling
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - data
   - pipeline
@@ -19,11 +21,15 @@ examples:
   - Use data pipeline builder for this task
   - Help me apply data pipeline builder to my current project
 name_zh: "ETL 数据管道构建"
+description_ar: "يصمم ويبني خطوط بيانات ETL/ELT. يأخذ مصادر البيانات والوجهة ومتطلبات التحويل. يولّد كود الخط (Python/SQL)، وتكوين الجدولة، ومعالجة الأخطاء، وإعداد المراقبة، وفحوصات جودة البيانات. ينتج data-pipeline-spec.md + ملفات تنفيذ."
 description_zh: >-
   根据数据源、目标端和转换需求设计并实现生产级 ETL/ELT 管道，产出 Python/SQL 代码、调度配置、错误处理、监控和数据质量检查，并输出 data-pipeline-spec.md 及实现文件。
 examples_zh:
   - "设计一条从订单库到数据仓库的 ETL 管道，包含调度和重试策略"
   - "帮我生成 Airflow DAG 和配套的数据质量检查代码，接入这些 CSV 源"
+examples_ar:
+  - "استخدم منشئ خطوط البيانات لهذه المهمة"
+  - "ساعدني في تطبيق منشئ خطوط البيانات على مشروعي الحالي"
 ---
 
 # Data Pipeline Builder

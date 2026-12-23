@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-gather-go"
+name_ar: "جمع المدخلات الصوتية — Go SDK"
 description: >-
   Collect DTMF input and speech from callers using standard gather or AI-powered gather. Build interactive voice menus and AI voice assistants. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice gather go for this task
   - Help me apply telnyx voice gather go to my current project
 name_zh: "Telnyx 语音采集（Go）"
+description_ar: "اجمع مدخلات DTMF والكلام من المتصلين باستخدام gather القياسي أو المدعوم بالذكاء الاصطناعي. ابنِ قوائم صوتية تفاعلية ومساعدين صوتيين بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "Go SDK 实现 Telnyx 语音输入采集，支持 DTMF 按键与语音识别两种方式以及 AI 驱动的 gather，可搭建 IVR 菜单和 AI 语音助手。"
 examples_zh:
   - "用 Go SDK 配一个收集 DTMF 的语音菜单"
   - "Go 里怎么用 AI gather 收集用户语音"
+examples_ar:
+  - "استخدم جمع المدخلات الصوتية — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق جمع المدخلات الصوتية — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

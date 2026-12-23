@@ -1,17 +1,23 @@
 ---
 name: react-patterns
+name_ar: "أنماط React"
 name_zh: "React 模式"
+description_ar: "أنماط React 18/19 بما في ذلك انضباط hooks، وحدود مكونات الخادم/العميل، وSuspense + حدود الأخطاء، وactions النماذج، وجلب البيانات، وأشجار قرار إدارة الحالة، والتركيب القائم أولًا على إمكانية الوصول. استخدمها عند كتابة أو مراجعة مكونات React."
 description: React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetching, state management decision trees, and accessibility-first composition. Use when writing or reviewing React components.
 description_zh: "React 18/19 的惯用模式：hooks 纪律、服务端/客户端组件边界、Suspense 与错误边界、form actions、数据获取、状态管理决策树与无障碍优先的组合方式。写或评审 React 组件时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Structure this component tree properly"
   - "Where should the client boundary be?"
 examples_zh:
   - "把这棵组件树组织规范"
   - "客户端边界该划在哪？"
+examples_ar:
+  - "هيكل شجرة المكونات هذه بشكل صحيح"
+  - "أين يجب أن يكون حد العميل؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

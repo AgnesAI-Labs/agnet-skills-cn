@@ -1,5 +1,6 @@
 ---
 name: "cc-workflow"
+name_ar: "سير عمل Cancer Cell"
 description: >-
   Use when deciding which cc-* sub-skill to invoke next, or when sequencing a Cancer Cell (Cell Press) manuscript from scope check through peer-review revision. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use cc workflow for this task
   - Help me apply cc workflow to my current project
 name_zh: "《Cancer Cell》项目流程"
+description_ar: "تُستخدم عند تقرير أي مهارة فرعية cc-* تستدعيها تاليًا، أو عند تسلسل مخطوطة Cancer Cell (Cell Press) من فحص النطاق حتى مراجعة الأقران والتعديل. توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "Cancer Cell（Cell Press）投稿全生命周期的路由器：按当前阶段（范围判断、实验设计、图表、STAR Methods、写作、审稿回复）推荐下一步该用的 cc-* 子技能，不替代这些专门技能，并在实验、图表与写作之间反复拉扯时帮助诊断瓶颈。"
 examples_zh:
   - "我的 Cancer Cell 稿子实验还没定完，下一步该先做哪个环节？"
   - "收到 Cancer Cell 的审稿意见后，按流程该切到哪个技能？"
+examples_ar:
+  - "استخدم سير عمل Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Cancer Cell على مشروعي الحالي"
 ---
 
 # Cancer Cell Workflow (cc-workflow)

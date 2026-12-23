@@ -1,5 +1,6 @@
 ---
 name: "accounts-of-chemical-research"
+name_ar: "Accounts of Chemical Research"
 description: >-
   Use when targeting Accounts of Chemical Research (Acc Chem Res) or deciding whether a chemistry account manuscript fits this ACS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics. NOTE: Accounts of Chemical Research is a largely INVITED venue publishing concise author accounts of one group's own research program, not comprehensive reviews of a field or primary research papers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - accounts
   - chemical
@@ -16,10 +18,14 @@ examples:
   - Use accounts of chemical research for this task
   - Help me apply accounts of chemical research to my current project
 name_zh: "《Accounts of Chemical Research》期刊匹配"
+description_ar: "يُستخدم عند استهداف Accounts of Chemical Research (Acc Chem Res) أو تقرير مدى ملاءمة مخطوطة «حساب» كيميائي لهذا المحفل التابع لـ ACS. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع. ملاحظة: Accounts of Chemical Research محفل معظمه بدعوة، ينشر حسابات موجزة لمؤلفين عن برنامج بحث مجموعتهم الخاصة، وليس مراجعات شاملة لمجال أو أوراق بحث أصلية."
 description_zh: "判断化学述评（account）稿件是否适合投 ACS 的 Accounts of Chemical Research：该刊多为约稿，发表作者围绕本课题组工作的简明个人述评而非一般综述；技能涵盖约稿资格、定位框架、体例要求、官方投稿复核及桌拒风险。"
 examples_zh:
   - "我想给 Accounts of Chemical Research 投一篇课题组研究述评，非约稿能投吗？"
   - "帮我判断这篇综述更适合投 Accounts of Chemical Research 还是 Chem Soc Rev"
+examples_ar:
+  - "استخدم Accounts of Chemical Research لهذه المهمة"
+  - "ساعدني في تطبيق Accounts of Chemical Research على مشروعي الحالي"
 ---
 
 # Accounts of Chemical Research (accounts-of-chemical-research)

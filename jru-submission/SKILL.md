@@ -1,5 +1,6 @@
 ---
 name: "jru-submission"
+name_ar: "التقديم إلى JRU"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Risk and Uncertainty (JRU) via Springer's portal — file set, anonymization, Data Availability Statement, ethics and AI disclosures, and house-style checks. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jru submission for this task
   - Help me apply jru submission to my current project
 name_zh: "《Journal of Risk and Uncertainty》投稿检查"
+description_ar: "استخدم هذه المهارة عند إجراء فحص ما قبل التقديم النهائي إلى مجلة المخاطر وعدم اليقين (JRU) عبر بوابة Springer — مجموعة الملفات، وإخفاء الهوية، وبيان توفر البيانات، وإفصاحات الأخلاقيات والذكاء الاصطناعي، وفحوصات أسلوب الدار. فحوصات نهائية؛ ولا تكتب المحتوى."
 description_zh: "经 Springer 投稿系统递交《Journal of Risk and Uncertainty》（JRU）前的最终检查：文件清单、匿名要求、数据可得性声明、伦理与 AI 披露，以及摘要长度和参考文献体例等社内格式。只做投稿终检，不负责撰写正文。"
 examples_zh:
   - "这周要投 JRU，帮我把 Springer 投稿文件清单和匿名检查过一遍"
   - "JRU 投稿需要的伦理声明、资金和 AI 使用披露帮我核对一下"
+examples_ar:
+  - "استخدم التقديم إلى JRU لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى JRU على مشروعي الحالي"
 ---
 
 # Submission Preflight (jru-submission)

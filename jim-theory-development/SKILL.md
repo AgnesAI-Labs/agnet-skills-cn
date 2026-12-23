@@ -1,5 +1,6 @@
 ---
 name: "jim-theory-development"
+name_ar: "بناء النظرية — JIM"
 description: >-
   Use when building or repairing the conceptual framework of a Journal of International Marketing (JIM) manuscript — theorizing why effects differ across countries, choosing cultural/institutional lenses, and drafting cross-national hypotheses. It builds the mechanism; jim-literature-positioning stakes the claim against prior work.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jim theory development for this task
   - Help me apply jim theory development to my current project
 name_zh: "《Journal of International Marketing》理论构建"
+description_ar: "استخدمها عند بناء أو إصلاح الإطار المفاهيمي لمخطوطة Journal of International Marketing (JIM) — التأطير النظري لسبب اختلاف الآثار عبر البلدان، واختيار العدسات الثقافية/المؤسسية، وصياغة الفرضيات عبر الأمم. تبني الآلية؛ وjim-literature-positioning تثبت الادعاء مقابل الأعمال السابقة."
 description_zh: "搭建 JIM 稿件的跨国家概念框架：选择文化或制度视角，解释效应为何随国家而异并推导跨国假设，避免事后拿文化解释结果。"
 examples_zh:
   - "我的假设缺少为什么各国不同的原因，帮我用制度视角补上 JIM 的跨国论证"
   - "审稿人说文化只在讨论部分事后出现，帮我重构理论框架和跨国假设"
+examples_ar:
+  - "استخدم بناء النظرية — JIM لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية — JIM على مشروعي الحالي"
 ---
 
 # Cross-National Theory Development (jim-theory-development)

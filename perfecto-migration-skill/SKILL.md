@@ -1,5 +1,6 @@
 ---
 name: perfecto-migration-skill
+name_ar: "الترحيل من Perfecto"
 description: >-
   Migrate test automation from Perfecto (Perforce) to TestMu AI (formerly
   LambdaTest) in any language or framework. Covers Perfecto mobile and web
@@ -19,6 +20,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - perfecto
   - migration
@@ -27,11 +29,15 @@ examples:
   - Use perfecto migration skill for this task
   - Help me apply perfecto migration skill to my current project
 name_zh: "Perfecto 迁移到 TestMu AI"
+description_ar: "رحّل أتمتة الاختبار من Perfecto (Perforce) إلى TestMu AI (المعروفة سابقًا LambdaTest) بأي لغة أو إطار. يغطي سحابة Perfecto للجوال والويب، ومصادقة securityToken، وperfecto:options، وSDK التقارير Reportium (PerfectoExecutionContext، ReportiumClient)، وإطار Quantum، وPerfecto Connect. استخدمه متى أراد المستخدم نقل أو تبديل أو جعل الاختبارات تشير إلى TestMu AI أو LambdaTest بدلاً من Perfecto، أو سأل عن نظير TestMu أو LT:Options لقدرة أو إعداد أو علم CLI أو API من Perfecto، أو ذكر perfectomobile.com أو nexperience/perfectomobile/wd/hub أو securityToken أو perfecto:options أو ReportiumClient أو PerfectoExecutionContext أو PRIVATE: app locators أو perfectoconnect، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع حالي على Perfecto، حتى دون كلمة migrate."
 description_zh: >-
   使用 BrowserStack Percy 做自动化截图对比的视觉测试，支持 Cypress、Playwright、Selenium 和 Storybook，可配置响应式宽度、管理视觉基线并接入 CI 检查。适用于前端页面和组件的视觉回归测试。
 examples_zh:
   - "Perfecto 的 securityToken 认证怎么迁移到 TestMu AI"
   - "Perfecto 的 ReportiumClient 在 LambdaTest 里怎么替代？"
+examples_ar:
+  - "استخدم الترحيل من Perfecto لهذه المهمة"
+  - "ساعدني في تطبيق الترحيل من Perfecto على مشروعي الحالي"
 ---
 
 # Perfecto to TestMu AI migration

@@ -1,5 +1,6 @@
 ---
 name: "icalp-submission"
+name_ar: "تقديم ICALP"
 description: >-
   Use when auditing an ICALP (EATCS) Track A or Track B submission for HotCRP readiness, covering the correct-track submission server and (for Track B, since ICALP 2027) the choice of submission round, the no-page-limit full-version format whose first ten pages after the title page must carry the paper, lightweight double-blind anonymity, the AI-use disclosure, the no-simultaneous-submission rule, and the February AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use icalp submission for this task
   - Help me apply icalp submission to my current project
 name_zh: "ICALP 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم Track A أو Track B في ICALP (EATCS) لجاهزية HotCRP، ويغطي خادم التقديم للمسار الصحيح و(لـ Track B، منذ ICALP 2027) اختيار جولة التقديم، وصيغة النسخة الكاملة بلا حد صفحات التي يجب أن تحمل العشر صفحات الأولى بعد صفحة العنوان الورقة، والتعمية الخفيفة المزدوجة، وبيان استخدام الذكاء الاصطناعي، وقاعدة عدم التقديم المتزامن، وموعد فبراير AoE."
 description_zh: "按 HotCRP 要求审计 ICALP Track A 或 Track B 投稿：正确的 track 服务器与 Track B 投稿轮次选择、无页数限制但标题页后前十页必须承载论文的格式、轻量双盲匿名、AI 使用声明、不得同时投稿规则和二月 AoE 截止。"
 examples_zh:
   - "ICALP 投稿前帮我检查 Track B 的轮次选择、前十页是否完整承载结论和匿名要求"
   - "ICALP 允许不限页数的完整版，前十页和后面的附录该怎么分配，帮我核对格式"
+examples_ar:
+  - "استخدم تقديم ICALP لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ICALP على مشروعي الحالي"
 ---
 
 # ICALP Submission

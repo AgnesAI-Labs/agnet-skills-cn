@@ -1,5 +1,6 @@
 ---
 name: "securing-historian-server-in-ot-environment"
+name_ar: "تأمين خادم المؤرخ في بيئة OT"
 description: >-
   'Audits and hardens process historian servers (OSIsoft PI, Honeywell PHD, GE Proficy, AVEVA Historian) in OT environments: Purdue-level network placement, interface access control, secure DMZ replication via data diodes or PI-to-PI connectors, SQL injection prevention, and process data integrity. Use when auditing or hardening a historian server, or designing secure OT-to-IT data replication through a DMZ. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - historian
   - server
@@ -17,10 +19,14 @@ examples:
   - Use securing historian server in ot environment for this task
   - Help me apply securing historian server in ot environment to my current project
 name_zh: "OT 历史数据库服务器加固"
+description_ar: "يدقق في خوادم مؤرخ العمليات (OSIsoft PI، Honeywell PHD، GE Proficy، AVEVA Historian) في بيئات OT ويقويها: الموقع الشبكي وفق مستويات Purdue، والتحكم في وصول الواجهات، والتكرار الآمن عبر DMZ باستخدام صمامات البيانات أو موصلات PI-to-PI، ومنع حقن SQL، وسلامة بيانات العمليات. يُستخدم عند تدقيق خادم المؤرخ أو تقويته، أو عند تصميم تكرار آمن للبيانات من OT إلى IT عبر DMZ."
 description_zh: "审计并加固 OT 环境中的过程历史数据库服务器（OSIsoft PI、Honeywell PHD、GE Proficy、AVEVA Historian）：按 Purdue 模型放置网络、控制接口访问、设计 DMZ 安全复制、防范 SQL 注入并保障过程数据完整性。"
 examples_zh:
   - "帮我审计这套 OSIsoft PI 历史服务器的网络位置和接口访问控制"
   - "设计一个通过 DMZ 把历史数据安全复制到 IT 侧的架构，用数据二极管还是 PI-to-PI"
+examples_ar:
+  - "استخدم تأمين خادم المؤرخ في بيئة OT لهذه المهمة"
+  - "ساعدني في تطبيق تأمين خادم المؤرخ في بيئة OT على مشروعي الحالي"
 ---
 
 # Securing Historian Server in OT Environment

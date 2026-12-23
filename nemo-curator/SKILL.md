@@ -1,5 +1,6 @@
 ---
 name: nemo-curator
+name_ar: "NeMo Curator"
 description: >-
   GPU-accelerated data curation for LLM training. Supports
   text/image/video/audio. Features fuzzy deduplication (16× faster), quality
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - data processing
   - nemo curator
@@ -23,11 +25,15 @@ examples:
   - Use nemo curator for this task
   - Help me apply nemo curator to my current project
 name_zh: "NeMo Curator 数据清洗"
+description_ar: "تنسيق بيانات مسرّع بـ GPU لتدريب LLMs. يدعم النص/الصورة/الفيديو/الصوت. ميزات: إزالة تكرار ضبابية (أسرع 16×)، وتصفية جودة (30+ استدلالًا)، وإزالة تكرار دلالية، وطمس PII، وكشف NSFW. يتوسع عبر GPUs مع RAPIDS. استخدمه لإعداد مجموعات تدريب عالية الجودة، أو تنظيف بيانات الويب، أو إزالة تكرار مجموعات كبيرة."
 description_zh: >-
   NVIDIA 的 GPU 加速数据整理工具，面向大语言模型训练数据准备，支持文本、图像、视频、音频的模糊去重、质量过滤、PII 脱敏和 NSFW 检测，可跨 GPU 集群扩展。
 examples_zh:
   - "用 NeMo Curator 清洗一批 Common Crawl 网页数据并做模糊去重"
   - "准备多模态训练集时，怎么用 NeMo Curator 过滤低质量图片和敏感内容？"
+examples_ar:
+  - "استخدم NeMo Curator لهذه المهمة"
+  - "ساعدني في تطبيق NeMo Curator على مشروعي الحالي"
 ---
 
 # NeMo Curator - GPU-Accelerated Data Curation

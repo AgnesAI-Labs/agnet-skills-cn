@@ -1,5 +1,6 @@
 ---
 name: doppler
+name_ar: "Doppler"
 description: >-
   Manage secrets and environment variables using the Doppler CLI. Use when the
   user wants to set up Doppler, inject secrets into processes, manage projects
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - doppler
   - secrets
@@ -23,11 +25,15 @@ examples:
   - Use doppler for this task
   - Help me apply doppler to my current project
 name_zh: "Doppler 密钥管理"
+description_ar: "أدر الأسرار ومتغيرات البيئة باستخدام Doppler CLI. استخدمها عندما يريد المستخدم إعداد Doppler، أو حقن الأسرار في العمليات، أو إدارة المشاريع والتهيئات، أو رفع/تنزيل الأسرار، أو إنشاء رموز خدمة، أو استخدام قوالب الأسرار، أو دمج Doppler مع Docker أو Kubernetes أو خطوط CI/CD. كلمات التفعيل: doppler، secrets manager، env vars، secret injection، doppler run، doppler setup، service token، secret rotation."
 description_zh: >-
   通过 Doppler CLI 管理密钥和环境变量，包括项目与配置管理、进程注入、批量导入导出、服务令牌和 Docker、Kubernetes、CI/CD 集成。
 examples_zh:
   - "帮我用 doppler run 把密钥注入到本地开发进程里"
   - "在 CI 里创建 Doppler 服务令牌，只读访问生产配置"
+examples_ar:
+  - "استخدم Doppler لهذه المهمة"
+  - "ساعدني في تطبيق Doppler على مشروعي الحالي"
 ---
 
 # Doppler

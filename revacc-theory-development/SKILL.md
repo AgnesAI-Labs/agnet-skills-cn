@@ -1,5 +1,6 @@
 ---
 name: "revacc-theory-development"
+name_ar: "RAST — تطوير النظرية"
 description: >-
   Use when the economic mechanism, analytical model, or testable predictions are the bottleneck for a Review of Accounting Studies (RAST) manuscript — articulating the friction behind an accounting effect or building a parsimonious disclosure/contracting model with proven propositions. Builds the argument; it does not design identification (revacc-methods) or run estimation (revacc-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use revacc theory development for this task
   - Help me apply revacc theory development to my current project
 name_zh: "《Review of Accounting Studies》理论构建"
+description_ar: "يُستخدم عندما تكون الآلية الاقتصادية أو النموذج التحليلي أو التنبؤات القابلة للاختبار عنق الزجاجة لمخطوطة Review of Accounting Studies (RAST) — بلورة الاحتكاك خلف أثر محاسبي أو بناء نموذج إفصاح/تعاقد مقتصد بافتراضات مثبتة. يبني الحجة؛ ولا يصمم التحديد (revacc-methods) ولا يجري التقدير (revacc-data-analysis)."
 description_zh: "当《Review of Accounting Studies》（RAST）稿件的经济机制、分析模型或可检验预测成为短板时，帮助说清会计效应背后的摩擦，构建简洁的信息披露或契约模型并证明命题：涵盖信息结构、均衡概念和比较静态的会计解读。只构建论证，不设计识别或跑估计。"
 examples_zh:
   - "审稿人问我的会计效应背后的摩擦是什么，帮我构建一个简洁的信息披露模型"
   - "我的 RAST 实证结果很稳，但预测部分像在硬套，帮我补上理论机制"
+examples_ar:
+  - "استخدم RAST — تطوير النظرية لهذه المهمة"
+  - "ساعدني في تطبيق RAST — تطوير النظرية على مشروعي الحالي"
 ---
 
 # Theory & Model Development (revacc-theory-development)

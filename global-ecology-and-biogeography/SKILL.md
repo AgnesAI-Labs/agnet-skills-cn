@@ -1,5 +1,6 @@
 ---
 name: "global-ecology-and-biogeography"
+name_ar: "مجلة Global Ecology and Biogeography"
 description: >-
   Use when targeting Global Ecology and Biogeography (GEB) or deciding whether a macroecology/biogeography manuscript fits this large-scale, pattern-focused venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - global
   - ecology
@@ -16,10 +18,14 @@ examples:
   - Use global ecology and biogeography for this task
   - Help me apply global ecology and biogeography to my current project
 name_zh: "《Global Ecology and Biogeography》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف في Global Ecology and Biogeography (GEB) أو عند تقرير ما إذا كانت مخطوطة في علم البيئة الكبير/الجغرافيا الحيوية تناسب هذه الجهة ذات النطاق الواسع والتركيز على الأنماط. يضمّن ملاءمة المجلة وتأطيرها ومعيار الطريقة والأدلة وأسلوبها الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "评估宏观生态学与生物地理学稿件是否适合《Global Ecology and Biogeography》：关注大尺度生物多样性格局（物种丰富度梯度、分布区动态、功能与系统发育结构）及其形成过程，强调空间分析与统计严谨性，并给出改写框架和初审拒稿提示。"
 examples_zh:
   - "我的大陆尺度鸟类丰富度梯度研究适不适合投 Global Ecology and Biogeography？"
   - "帮我把这篇区域尺度的格局分析改写成 GEB 更看重的大尺度宏观生态论文"
+examples_ar:
+  - "استخدم مجلة Global Ecology and Biogeography لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Global Ecology and Biogeography على مشروعي الحالي"
 ---
 
 # Global Ecology and Biogeography (global-ecology-and-biogeography)

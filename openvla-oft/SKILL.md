@@ -1,5 +1,6 @@
 ---
 name: fine-tuning-openvla-oft
+name_ar: "OpenVLA-OFT"
 description: >-
   Fine-tunes and evaluates OpenVLA-OFT and OpenVLA-OFT+ policies for robot
   action generation with continuous action heads, LoRA adaptation, and FiLM
@@ -13,6 +14,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - openvla
   - openvla-oft
@@ -24,11 +26,15 @@ examples:
   - Use fine tuning openvla oft for this task
   - Help me apply fine tuning openvla oft to my current project
 name_zh: "OpenVLA-OFT 机器人微调"
+description_ar: "يضبط بدقة نماذج سياسات OpenVLA-OFT وOpenVLA-OFT+ ويقيّمها لتوليد إجراءات الروبوت برؤوس إجراءات متصلة، وتكيف LoRA، وتهيئة FiLM على محاكاة LIBERO وإعدادات ALOHA الواقعية. استخدمه عند إعادة إنتاج نتائج ورقة OpenVLA-OFT، أو تدريب رؤوس إجراءات VLA مخصصة (L1 أو الانتشار)، أو نشر استدلال خادم-عميل لـ ALOHA، أو تصحيح التطبيع ودمج LoRA ومشكلات GPU المتعددة."
 description_zh: >-
   基于 OpenVLA-OFT 与 OpenVLA-OFT+ 微调和评估机器人动作生成策略，支持连续动作头、LoRA 适配和 FiLM 条件化，适用于 LIBERO 仿真与 ALOHA 真实场景。
 examples_zh:
   - "在 LIBERO 上复现 OpenVLA-OFT 的论文结果并评估检查点"
   - "帮我用 LoRA 微调 OpenVLA-OFT+，并在 ALOHA 上部署推理服务"
+examples_ar:
+  - "استخدم OpenVLA-OFT لهذه المهمة"
+  - "ساعدني في تطبيق OpenVLA-OFT على مشروعي الحالي"
 ---
 
 # OpenVLA-OFT

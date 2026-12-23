@@ -1,5 +1,6 @@
 ---
 name: "curranthro-writing-style"
+name_ar: "أسلوب كتابة Current Anthropology"
 description: >-
   Use when drafting or polishing a Current Anthropology (CA) manuscript so it reads across all subfields for a worldwide audience, follows CA house style (free-format accepted; final files use Chicago author-date), fits the article-type word caps (Major Article 6,000–10,000 words; Report 3,000–5,000; abstract ≤ 200 words), and uses clear, jargon-light, inclusive language. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - style
@@ -15,10 +17,14 @@ examples:
   - Use curranthro writing style for this task
   - Help me apply curranthro writing style to my current project
 name_zh: "《Current Anthropology》写作风格"
+description_ar: "استخدمه عند صياغة أو تلميع مخطوطة Current Anthropology (CA) بحيث تُقرأ عبر كل الفروع لجمهور عالمي، وتتبع أسلوب CA المنزلي (التنسيق الحر مقبول؛ الملفات النهائية تستخدم Chicago author-date)، وتناسب حدود الكلمات لنوع المقال (Major Article ‏6,000–10,000 كلمة؛ Report ‏3,000–5,000؛ الملخص ≤ 200 كلمة)، وتستخدم لغة واضحة خفيفة المصطلحات وشاملة. يشدّ النثر والتنسيق؛ ولا يبتكر المحتوى."
 description_zh: "打磨 Current Anthropology 稿件的语言与格式：让其他子领域的全球读者读得懂、论点亮明，使用清晰少术语的包容性表达，最终文件按 Chicago 作者-年份制，并遵守文章类型字数上限（Major Article 6,000–10,000 词，Report 3,000–5,000 词，摘要不超过 200 词）。"
 examples_zh:
   - "帮我按 Current Anthropology 的风格把引言改得让外子领域读者也能看懂"
   - "我的 CA Major Article 超了 10,000 词，怎么压缩并统一成 Chicago 作者-年份制？"
+examples_ar:
+  - "استخدم أسلوب كتابة Current Anthropology لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة Current Anthropology على مشروعي الحالي"
 ---
 
 # Writing Style (curranthro-writing-style)

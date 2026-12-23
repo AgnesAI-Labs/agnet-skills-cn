@@ -1,5 +1,6 @@
 ---
 name: pacsomatic
+name_ar: "pacsomatic"
 description: >-
   Prepares and launches nf-core/pacsomatic matched tumor-normal PacBio HiFi
   genomics workflows from unaligned BAM inputs. Supports samplesheet generation,
@@ -13,17 +14,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pacsomatic
 examples:
   - Use pacsomatic for this task
   - Help me apply pacsomatic to my current project
 name_zh: "PacBio 体细胞变异分析"
+description_ar: "يجهّز ويطلق مسارات nf-core/pacsomatic الجينومية PacBio HiFi للأورام/الأنسجة المتطابقة من مدخلات BAM غير المحاذاة. يدعم توليد ورقة العينة، ومخرجات إطلاق Nextflow المثبتة، والفحوص المحلية، والإرسال إلى LSF/Slurm/PBS Pro/SGE، واستكشاف مشكلات بدء التشغيل. استخدمه لتجهيز وتنفيذ pacsomatic، لا للتحليل الجسدي العام للقراءات القصيرة أو تصوير PACS الطبي."
 description_zh: >-
   为 nf-core/pacsomatic 准备并启动配对的肿瘤-正常 PacBio HiFi 基因组分析流程，支持生成 samplesheet、固定版本启动产物、本地检查以及 LSF、Slurm、PBS Pro、SGE 调度器提交。
 examples_zh:
   - "帮我准备一组肿瘤和正常 PacBio HiFi BAM，生成 samplesheet 并提交到 Slurm"
   - "检查这个 pacsomatic 流程的输入和启动参数，生成本地运行脚本"
+examples_ar:
+  - "استخدم pacsomatic لهذه المهمة"
+  - "ساعدني في تطبيق pacsomatic على مشروعي الحالي"
 ---
 
 # pacsomatic

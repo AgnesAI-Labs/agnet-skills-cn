@@ -1,17 +1,23 @@
 ---
 name: acp-router
+name_ar: "موجّه ACP"
 name_zh: "ACP 会话路由"
+description_ar: "يوجّه الطلبات باللغة الطبيعية لـ Claude Code أو Cursor أو Copilot أو OpenClaw ACP أو OpenCode أو Gemini CLI أو Grok Build أو Qwen أو Kiro أو Kimi أو iFlow أو Factory Droid أو Kilocode أو أعمال ACP الصريحة إلى جلسات وقت تشغيل OpenClaw ACP أو جلسات مباشرة تُدار بـ acpx (تدفق «لعبة الهاتف»). لطلبات خيوط وكلاء البرمجة، اقرأ هذه المهارة أولًا، ثم استخدم `sessions_spawn` فقط لإنشاء الخيوط. ربط دردشة Codex يعود افتراضيًا إلى إضافة خادم تطبيقات Codex الأصلية ما لم يكن ACP صريحًا أو يحتاج الاستدعاء الخلفي إلى ACP."
 description: "Route plain-language requests for Claude Code, Cursor, Copilot, OpenClaw ACP, OpenCode, Gemini CLI, Grok Build, Qwen, Kiro, Kimi, iFlow, Factory Droid, Kilocode, or explicit ACP harness work into either OpenClaw ACP runtime sessions or direct acpx-driven sessions (\"telephone game\" flow). For coding-agent thread requests, read this skill first, then use only `sessions_spawn` for thread creation. Codex chat binding defaults to the native Codex app-server plugin unless ACP is explicit or background spawn needs ACP."
 description_zh: "把自然语言请求路由到 OpenClaw ACP 运行时会话或 acpx 驱动的直接会话，支持 Claude Code、Cursor、Copilot、OpenCode、Gemini CLI 等多种 ACP 工具链。需要把任务交给指定编码代理执行时使用。"
 category: fun
 category_name: Fun
 category_name_zh: 趣味
+category_name_ar: "الترفيه"
 examples:
   - "Run this task in Claude Code via ACP"
   - "Route my request to an ACP harness session"
 examples_zh:
   - "用 ACP 把这个任务路由到 Claude Code 会话"
   - "把这个请求交给 ACP 运行时执行"
+examples_ar:
+  - "نفّذ هذه المهمة في Claude Code عبر ACP"
+  - "وجّه طلبي إلى جلسة ACP harness"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: tsup
+name_ar: "tsup لتجميع مكتبات TypeScript"
 description: >-
   Bundle TypeScript libraries with tsup — zero-config, powered by esbuild. Use
   when someone asks to "bundle a TypeScript library", "build npm package",
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - bundling
   - typescript
@@ -22,11 +24,15 @@ examples:
   - Use tsup for this task
   - Help me apply tsup to my current project
 name_zh: "tsup 库打包"
+description_ar: "حزّم مكتبات TypeScript باستخدام tsup — بلا إعداد، مدعوم بـ esbuild. يُستخدم عندما يطلب أحدهم «حزّم مكتبة TypeScript» أو «ابنِ حزمة npm» أو «tsup» أو «انشر TypeScript إلى npm» أو «ابنِ ESM وCJS» أو «حزّم بـ esbuild» أو «تجميع مكتبة بلا إعداد». يغطي الإخراج المزدوج ESM/CJS، وملفات التعريف، وهدر الشجرة، والنشر إلى npm."
 description_zh: >-
   使用基于 esbuild 的 tsup 零配置打包 TypeScript 库，支持 ESM/CJS 双格式输出、生成 .d.ts 声明文件、tree-shaking 和多入口构建，适合发布 npm 包和构建 React 组件库。
 examples_zh:
   - "用 tsup 把这个 TypeScript 工具库打包成 ESM 和 CJS 两种格式并生成类型声明"
   - "帮我配置 tsup 多入口构建一个 React 组件库，并发布到 npm"
+examples_ar:
+  - "استخدم tsup لتجميع مكتبات TypeScript لهذه المهمة"
+  - "ساعدني في تطبيق tsup لتجميع مكتبات TypeScript على مشروعي الحالي"
 ---
 
 # tsup

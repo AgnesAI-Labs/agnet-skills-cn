@@ -1,5 +1,6 @@
 ---
 name: stagehand
+name_ar: "Stagehand"
 description: >-
   Stagehand is Browserbase's open-source SDK for browser agents. It adds three
   natural-language calls (act, extract, observe) on top of a Chrome browser you
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - browser-automation
   - ai-agent
@@ -24,11 +26,15 @@ examples:
   - Use stagehand for this task
   - Help me apply stagehand to my current project
 name_zh: "Stagehand 浏览器自动化"
+description_ar: "Stagehand مجموعة SDK مفتوحة المصدر من Browserbase لوكلاء المتصفح. تضيف ثلاث استدعاءات باللغة الطبيعية (act وextract وobserve) فوق متصفح Chrome تديره من TypeScript أو Python أو Go. استخدم هذه المهارة لأتمتة المواقع التي تتغير كثيرًا، واستخراج بيانات متوافقة مع مخطط من صفحات ديناميكية، وتسجيل الدخول دون إرسال بيانات الاعتماد إلى النموذج، وتشغيل السكربت نفسه محليًا أو على Browserbase. استخدمه عندما يقول أحد \"أتمت هذا الموقع بالذكاء الاصطناعي\" أو \"اكشط صفحة ديناميكية\" أو \"استبدل محددات Playwright الهشة\"."
 description_zh: >-
   Stagehand 是 Browserbase 开源的浏览器智能体 SDK，在 Chrome 上提供 act、extract、observe 三个自然语言调用，可用 TypeScript、Python 或 Go 自动化多变的网站、提取带 schema 校验的数据，并支持本地或 Browserbase 云端运行。
 examples_zh:
   - "帮我用 Stagehand 把计费门户里的发票表格每周一自动提取出来"
   - "我的 Playwright 脚本一改版就失效，想换成 Stagehand 的自然语言操作"
+examples_ar:
+  - "استخدم Stagehand لهذه المهمة"
+  - "ساعدني في تطبيق Stagehand على مشروعي الحالي"
 ---
 
 # Stagehand

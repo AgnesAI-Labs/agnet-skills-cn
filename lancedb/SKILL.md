@@ -1,5 +1,6 @@
 ---
 name: lancedb
+name_ar: "LanceDB"
 description: >-
   LanceDB is an embedded, serverless vector database that stores data in the
   Lance columnar format on local disk or object storage, with Node.js, Python
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - vector
   - embedded-db
@@ -23,11 +25,15 @@ examples:
   - Use lancedb for this task
   - Help me apply lancedb to my current project
 name_zh: "LanceDB 向量数据库"
+description_ar: "LanceDB قاعدة بيانات متجهية مدمجة وبلا خوادم تخزّن البيانات بصيغة Lance العمودية على القرص المحلي أو التخزين الكائني، مع عملاء Node.js وPython وRust. استخدم هذه المهارة عند طلب «بحث متجهي بلا خادم» أو «قاعدة بيانات متجهية مدمجة» أو «LanceDB» أو «بحث متجهي محلي» أو «بحث متجهي في ملف» أو «تخزين RAG خفيف». تغطي الجداول والبحث المتجهي وعوامل التصفية والبحث النصي الكامل والبحث الهجين والفهارس ودوال التضمين."
 description_zh: >-
   LanceDB 是嵌入式无服务器向量数据库，用 Lance 列存格式把数据存在本地或对象存储，支持向量检索、过滤、全文与混合搜索和自动嵌入。
 examples_zh:
   - "用 LanceDB 给本地笔记做个语义搜索 CLI，不需要外部服务"
   - "建个 LanceDB 表存文档向量，实现带过滤条件的混合检索加重排序"
+examples_ar:
+  - "استخدم LanceDB لهذه المهمة"
+  - "ساعدني في تطبيق LanceDB على مشروعي الحالي"
 ---
 
 # LanceDB

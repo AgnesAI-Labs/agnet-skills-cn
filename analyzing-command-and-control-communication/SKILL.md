@@ -1,5 +1,6 @@
 ---
 name: "analyzing-command-and-control-communication"
+name_ar: "تحليل تواصل القيادة والتحكم"
 description: >-
   'Analyzes malware C2 communication over HTTP, HTTPS, DNS, and custom protocols to reverse-engineer beacon patterns, command structures, data encoding, and infrastructure (primary servers, fallback domains, dead drops). Use after reverse engineering reveals network traffic needing protocol analysis or when building detection signatures for a framework like Cobalt Strike, Metasploit, or Sliver. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - command
   - control
@@ -16,10 +18,14 @@ examples:
   - Use analyzing command and control communication for this task
   - Help me apply analyzing command and control communication to my current project
 name_zh: "C2 通信协议分析"
+description_ar: "يحلل تواصل C2 للبرمجيات الخبيثة عبر HTTP وHTTPS وDNS والبروتوكولات المخصصة للهندسة العكسية لأنماط beacon، وبنى الأوامر، وترميز البيانات، والبنية التحتية (الخوادم الأساسية، والنطاقات الاحتياطية، ومواقع التسليم الميت). يُستخدم بعد أن تكشف الهندسة العكسية حركة شبكة تحتاج إلى تحليل بروتوكول أو عند بناء توقيعات كشف لإطار مثل Cobalt Strike أو Metasploit أو Sliver."
 description_zh: "针对 HTTP、HTTPS、DNS 和自定义协议分析恶意软件的 C2 通信，逆向还原 beacon 模式、命令结构、数据编码与基础设施（主控服务器、备用域名、死信箱）；在逆向发现网络流量或为 Cobalt Strike、Metasploit、Sliver 编写检测签名时使用。"
 examples_zh:
   - "样本逆向发现它在跟主控通信，帮我分析这个 PCAP 里的 C2 协议和命令格式"
   - "分析这部分 C2 流量，还原 beacon 心跳和基础设施域名"
+examples_ar:
+  - "استخدم تحليل تواصل القيادة والتحكم لهذه المهمة"
+  - "ساعدني في تطبيق تحليل تواصل القيادة والتحكم على مشروعي الحالي"
 ---
 
 # Analyzing Command-and-Control Communication

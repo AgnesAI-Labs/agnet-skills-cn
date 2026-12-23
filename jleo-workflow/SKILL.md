@@ -1,5 +1,6 @@
 ---
 name: "jleo-workflow"
+name_ar: "سير العمل — JLEO"
 description: >-
   Use when deciding which jleo-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Law, Economics, and Organization (JLEO) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jleo workflow for this task
   - Help me apply jleo workflow to my current project
 name_zh: "《Journal of Law, Economics, and Organization》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jleo-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Law, Economics, and Organization (JLEO). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "JLEO 稿件从选题到审稿回复的流程路由：根据当前阶段指出该调用的 jleo-* 子技能，只做导航不替代具体工作。"
 examples_zh:
   - "JLEO 稿子模型写完了，接下来该做识别设计还是先画图表"
   - "帮我梳理投 JLEO 从选题到回复信该按什么顺序用这些子技能"
+examples_ar:
+  - "استخدم سير العمل — JLEO لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JLEO على مشروعي الحالي"
 ---
 
 # JLEO Workflow Router (jleo-workflow)

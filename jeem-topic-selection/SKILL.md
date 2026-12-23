@@ -1,5 +1,6 @@
 ---
 name: "jeem-topic-selection"
+name_ar: "اختيار الموضوع — JEEM"
 description: >-
   Use when scoping or scope-testing a Journal of Environmental Economics and Management (JEEM) manuscript — confirming the environmental/resource mechanism is load-bearing and the question clears the field-journal bar before any analysis is finalized. Decides fit and routes; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jeem topic selection for this task
   - Help me apply jeem topic selection to my current project
 name_zh: "《Journal of Environmental Economics and Management》选题定位"
+description_ar: "استخدمها عند تحديد نطاق أو اختبار نطاق مخطوطة Journal of Environmental Economics and Management (JEEM) — بتأكيد أن الآلية البيئية/المواردية حاملة للوزن وأن السؤال يتجاوز عتبة المجلة الميدانية قبل إنهاء أي تحليل. تقرر الملاءمة وتوجّه؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "在动手分析前判断环境或资源机制是否承担了论文的核心，问题能否达到 JEEM 这类领域旗舰刊的福利相关标准，并在 JEEM、JAERE、JPubE 和生态经济学期刊之间做出选择。"
 examples_zh:
   - "我这个选题只是把环境当标签还是真有环境机制？够不够投 JEEM"
   - "帮我在 JEEM 和 JAERE 之间判断这篇环境政策论文更适合投哪里"
+examples_ar:
+  - "استخدم اختيار الموضوع — JEEM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JEEM على مشروعي الحالي"
 ---
 
 # Topic Selection (jeem-topic-selection)

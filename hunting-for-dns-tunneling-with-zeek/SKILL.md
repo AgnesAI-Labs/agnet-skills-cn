@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-dns-tunneling-with-zeek"
+name_ar: "صيد أنفاق DNS بـ Zeek"
 description: >-
   Detects DNS tunneling and covert-channel data exfiltration by analyzing Zeek dns.log for high-entropy subdomain queries, excessive query volume, abnormally long query lengths, and unusual DNS record types (TXT/NULL/CNAME). Use when hunting for DNS-based data exfiltration or C2 covert channels in network traffic, or when triaging suspicious DNS query volume/patterns surfaced by Zeek logs.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dns
   - tunneling
@@ -16,10 +18,14 @@ examples:
   - Use hunting for dns tunneling with zeek for this task
   - Help me apply hunting for dns tunneling with zeek to my current project
 name_zh: "Zeek DNS 隧道检测"
+description_ar: "يكتشف أنفاق DNS وتسريب البيانات عبر القنوات الخفية بتحليل Zeek dns.log بحثًا عن استعلامات نطاق فرعي عالية الإنتروبيا وحجم استعلامات مفرط وأطوال استعلامات طويلة بشكل شاذ وأنواع سجلات DNS غير المعتادة (TXT/NULL/CNAME). استخدمه عند صيد تسريب البيانات القائم على DNS أو القنوات الخفية لـ C2 في حركة الشبكة، أو عند فرز حجم/أنماط استعلامات DNS المشبوهة التي تظهرها سجلات Zeek."
 description_zh: "分析 Zeek dns.log 中的高熵子域名查询、异常查询量、超长查询名以及 TXT/NULL/CNAME 等少见记录类型，检测 DNS 隧道与隐蔽信道外传，可识别 iodine、dnscat2、DNSExfiltrator 等工具流量。"
 examples_zh:
   - "用 Zeek 的 dns.log 统计每个域名的子域名熵值和查询长度，筛出 DNS 隧道迹象"
   - "排查有没有 dnscat2 或 iodine 这类高查询量的 DNS 隐蔽信道"
+examples_ar:
+  - "استخدم صيد أنفاق DNS بـ Zeek لهذه المهمة"
+  - "ساعدني في تطبيق صيد أنفاق DNS بـ Zeek على مشروعي الحالي"
 ---
 
 # Hunting for DNS Tunneling with Zeek

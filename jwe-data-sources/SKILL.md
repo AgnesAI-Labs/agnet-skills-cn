@@ -1,5 +1,6 @@
 ---
 name: "jwe-data-sources"
+name_ar: "مصادر البيانات في مجلة الاقتصاد العالمي"
 description: >-
   Use when choosing or defending the data behind a 《世界经济》 (The Journal of World Economy) manuscript — customs micro data (firm-product-destination), cross-country panels, and GVC / input-output decomposition (KWW value-added, ADB / WIOD MRIO). Steers away from generic provincial panels toward internationally-credible sources.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jwe data sources for this task
   - Help me apply jwe data sources to my current project
 name_zh: "《世界经济》数据来源"
+description_ar: "استخدم هذه المهارة عند اختيار أو الدفاع عن البيانات التي تسند مخطوطة لمجلة الاقتصاد العالمي (《世界经济》) — البيانات الجمركية الدقيقة (شركة-منتج-وجهة)، واللوحات عبر البلدان، وتحليل سلاسل القيمة العالمية / المدخلات والمخرجات (القيمة المضافة KWW، وADB / WIOD MRIO). توجّه بعيدًا عن اللوحات الإقليمية العامة نحو مصادر ذات مصداقية دولية."
 description_zh: "选择和辩护《世界经济》稿件的数据来源：海关企业-产品-目的国微观数据、跨国宏观面板，以及全球价值链与投入产出分解（KWW 增加值、ADB 或 WIOD MRIO），引导避开泛泛的省级或上市公司面板。"
 examples_zh:
   - "我的《世界经济》稿件只用了省级面板，帮我换成海关微观或跨国数据"
   - "想做 GVC 题目，帮我比较 KWW 增加值分解和 WIOD 等数据来源"
+examples_ar:
+  - "استخدم مصادر البيانات في مجلة الاقتصاد العالمي لهذه المهمة"
+  - "ساعدني في تطبيق مصادر البيانات في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 国际经济数据来源（jwe-data-sources）

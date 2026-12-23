@@ -1,5 +1,6 @@
 ---
 name: "jebo-robustness"
+name_ar: "المتانة — JEBO"
 description: >-
   Use when a Journal of Economic Behavior & Organization (JEBO) result may be fragile to demand effects, multiple comparisons, specification, or tuning. Organizes robustness by the behavioral threat each check addresses — for experiments, observational designs, and simulations; it does not redesign the identification or write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use jebo robustness for this task
   - Help me apply jebo robustness to my current project
 name_zh: "《Journal of Economic Behavior & Organization》稳健性检验"
+description_ar: "استخدمها عندما قد تكون نتيجة Journal of Economic Behavior & Organization (JEBO) هشة أمام آثار الطلب أو المقارنات المتعددة أو المواصفات أو الضبط. تنظم المتانة حسب التهديد السلوكي الذي يعالجه كل فحص — للتجارب والتصاميم الرصدية والمحاكاة؛ ولا تعيد تصميم التحديد ولا تكتب النص."
 description_zh: "当实验结果可能受需求效应、多重比较、设定或参数调优影响时，按所应对的行为威胁组织 Journal of Economic Behavior & Organization 的稳健性检验，覆盖实验、观察性设计和仿真三类研究。"
 examples_zh:
   - "我这个实验有好几个处理组和结果变量，按 JEBO 的标准该怎么做多重比较校正和稳健性检验？"
   - "审稿人担心我的 agent-based 模型结果是参数调出来的，帮我在 Journal of Economic Behavior & Organization 的框架下设计稳健性检验"
+examples_ar:
+  - "استخدم المتانة — JEBO لهذه المهمة"
+  - "ساعدني في تطبيق المتانة — JEBO على مشروعي الحالي"
 ---
 
 # Robustness Strategy (jebo-robustness)

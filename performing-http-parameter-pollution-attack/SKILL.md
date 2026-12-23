@@ -1,5 +1,6 @@
 ---
 name: "performing-http-parameter-pollution-attack"
+name_ar: "هجوم تلويث معاملات HTTP"
 description: >-
   Executes HTTP Parameter Pollution attacks that inject duplicate request parameters to bypass input validation, WAF rules, and other security controls when front-end and back-end systems parse duplicate parameters differently. Use during web application penetration testing to test for parameter parsing inconsistencies or WAF/validation bypass.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - http
   - parameter
@@ -17,10 +19,14 @@ examples:
   - Use performing http parameter pollution attack for this task
   - Help me apply performing http parameter pollution attack to my current project
 name_zh: "HTTP 参数污染攻击"
+description_ar: "ينفّذ هجمات تلويث معاملات HTTP التي تحقن معاملات طلب مكررة لتجاوز التحقق من المدخلات وقواعد WAF وضوابط الأمان الأخرى عندما تحلّل الأنظمة الأمامية والخلفية المعاملات المكررة بطرق مختلفة. استخدمه أثناء اختبار اختراق تطبيقات الويب لاختبار عدم اتساق تحليل المعاملات أو تجاوز WAF/التحقق."
 description_zh: "通过注入重复的 HTTP 请求参数利用前后端对同名参数解析不一致的差异，绕过输入校验、WAF 规则和其他安全控制，适用于 Web 渗透测试与参数优先级测试。"
 examples_zh:
   - "这个接口的 WAF 拦截了注入语句，试试用 HTTP 参数污染拆分载荷绕过"
   - "测试一下前后端对重复参数取值的差异，看能不能绕过校验"
+examples_ar:
+  - "استخدم هجوم تلويث معاملات HTTP لهذه المهمة"
+  - "ساعدني في تطبيق هجوم تلويث معاملات HTTP على مشروعي الحالي"
 ---
 
 # Performing HTTP Parameter Pollution Attack

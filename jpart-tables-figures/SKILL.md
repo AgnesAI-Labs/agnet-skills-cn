@@ -1,5 +1,6 @@
 ---
 name: "jpart-tables-figures"
+name_ar: "الجداول والأشكال في JPART"
 description: >-
   Use when building tables and figures for a Journal of Public Administration Research and Theory (JPART) manuscript so exhibits are self-contained, accessible, and fit the 12,000-word budget that counts tables and references. JPART rewards exhibits that show mechanism and magnitude, not stars. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jpart tables figures for this task
   - Help me apply jpart tables figures to my current project
 name_zh: "《Journal of Public Administration Research and Theory》图表制作"
+description_ar: "استخدم هذه المهارة عند إعداد الجداول والأشكال لمخطوطة في Journal of Public Administration Research and Theory (JPART) بحيث تكون المعروضات مكتفية ذاتياً وميسّرة الوصول وتتوافق مع ميزانية 12,000 كلمة التي تحسب الجداول والمراجع. تكافئ JPART المعروضات التي تُظهر الآلية والحجم، لا النجوم. تصمم المعروضات؛ ولا تجري التحليل."
 description_zh: "为 JPART 稿件设计自足、可访问且节省 12000 词篇幅的图表：图表应展示机制与效应大小而非只堆显著性星号，数字须与公开数据代码一致，并帮助决定哪些放正文或在线附录。"
 examples_zh:
   - "帮我把 JPART 主表做自足，让机制和效应大小一目了然"
   - "JPART 字数超了，帮我挑哪些图表移到在线附录"
+examples_ar:
+  - "استخدم الجداول والأشكال في JPART لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في JPART على مشروعي الحالي"
 ---
 
 # Tables & Figures (jpart-tables-figures)

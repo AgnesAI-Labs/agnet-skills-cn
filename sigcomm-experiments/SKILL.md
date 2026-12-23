@@ -1,5 +1,6 @@
 ---
 name: "sigcomm-experiments"
+name_ar: "تجارب SIGCOMM"
 description: >-
   Use when designing or auditing ACM SIGCOMM experiments — climbing the evidence ladder from microbenchmarks to testbed and trace replay to deployment, choosing baselines that match the deployed state of the art, reporting tail percentiles and variance over repeated trials, mapping break points, and holding the fair variable fixed.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use sigcomm experiments for this task
   - Help me apply sigcomm experiments to my current project
 name_zh: "ACM SIGCOMM 实验设计"
+description_ar: "يُستخدم عند تصميم تجارب ACM SIGCOMM أو تدقيقها — الصعود بسلّم الأدلة من القياسات الدقيقة إلى منصة الاختبار وإعادة تشغيل الآثار إلى النشر، واختيار خطوط أساس تطابق أحدث الحلول المنشورة، والإبلاغ عن النسب المئوية للذيل والتباين عبر التجارب المتكررة، ورسم نقاط الانكسار، وتثبيت المتغير العادل."
 description_zh: "设计或审计 ACM SIGCOMM 实验，沿微基准、测试床与轨迹回放、真实部署逐级提升证据，选择匹配部署前沿的基线，报告尾部百分位与重复试验方差并定位性能断点。"
 examples_zh:
   - "帮我审查这篇 SIGCOMM 实验的基线和尾部延迟报告"
   - "按 SIGCOMM 证据阶梯补测试床和轨迹回放实验"
+examples_ar:
+  - "استخدم تجارب SIGCOMM لهذه المهمة"
+  - "ساعدني في تطبيق تجارب SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Experiments

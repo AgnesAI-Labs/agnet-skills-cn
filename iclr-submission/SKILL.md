@@ -1,5 +1,6 @@
 ---
 name: "iclr-submission"
+name_ar: "تقديم ICLR"
 description: >-
   Use when auditing an ICLR main-conference submission for OpenReview readiness, double-blind anonymity, page limits, reciprocal reviewing, LLM-use disclosure, dual-submission policy, supplementary material, and desk-reject risk.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use iclr submission for this task
   - Help me apply iclr submission to my current project
 name_zh: "ICLR 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم المؤتمر الرئيسي في ICLR لجاهزية OpenReview، والتعمية المزدوجة، وحدود الصفحات، والمراجعة التبادلية، والإفصاح عن استخدام LLM، وسياسة التقديم المزدوج، والمواد التكميلية، ومخاطر الرفض المكتبي."
 description_zh: "ICLR 主会投稿的 OpenReview 就绪审查：双盲匿名、页数限制、互惠审稿义务、大模型使用披露、一稿多投政策、补充材料与直接拒稿风险。"
 examples_zh:
   - "帮我检查 ICLR 投稿的 OpenReview 表单、匿名和互惠审稿是否都准备好了"
   - "ICLR 要求披露大模型使用，我的论文里哪些地方需要写这个声明？"
+examples_ar:
+  - "استخدم تقديم ICLR لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ICLR على مشروعي الحالي"
 ---
 
 # ICLR Submission

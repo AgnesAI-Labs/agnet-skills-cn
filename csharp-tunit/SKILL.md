@@ -1,17 +1,23 @@
 ---
 name: csharp-tunit
+name_ar: "TUnit"
 name_zh: "TUnit 最佳实践"
+description_ar: "احصل على أفضل ممارسات اختبار الوحدات TUnit، بما في ذلك الاختبارات القائمة على البيانات"
 description: Get best practices for TUnit unit testing, including data-driven tests
 description_zh: "TUnit 单元测试最佳实践，覆盖常规测试与数据驱动测试，测试项目按 [ProjectName].Tests 命名。用 TUnit 写测试时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Write my first TUnit tests"
   - "Migrate our tests to TUnit"
 examples_zh:
   - "写我的第一组 TUnit 测试"
   - "把测试迁到 TUnit"
+examples_ar:
+  - "اكتب أول اختبارات TUnit لدي"
+  - "رحّل اختباراتنا إلى TUnit"
 author: GitHub
 version: 1.0.0
 tags:

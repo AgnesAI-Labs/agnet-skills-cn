@@ -1,5 +1,6 @@
 ---
 name: "wacv-author-response"
+name_ar: "رد المؤلفين على مراجعي WACV"
 description: >-
   Use when responding to WACV reviews, covering the optional one-page Round 1 rebuttal and, separately, the Revise-and-Resubmit change summary that carries a revised paper into the no-rebuttal Round 2, including how to triage three reviews for the area chair, what a rebuttal can and cannot claim, and keeping every response double-blind.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - author
@@ -16,10 +18,14 @@ examples:
   - Use wacv author response for this task
   - Help me apply wacv author response to my current project
 name_zh: "WACV 审稿回复"
+description_ar: "يُستخدم عند الرد على مراجعات WACV، ويغطي رد الجولة الأولى الاختياري المكوّن من صفحة واحدة، وبشكل منفصل ملخص تغييرات المراجعة وإعادة التقديم الذي ينقل الورقة المعدّلة إلى الجولة الثانية بلا رد، بما في ذلك كيفية فرز ثلاث مراجعات لرئيس المجال، وما يمكن للرد أن يدّعيه وما لا يمكنه، والحفاظ على سرية التعمية المزدوجة في كل رد."
 description_zh: "应对 WACV 审稿意见：第一轮可选的一页审稿回复与进入无反驳第二轮的 Revise-and-Resubmit 变更摘要是两种不同工具；技能帮你为领域主席梳理三份评审意见、界定审稿回复能主张什么、不能主张什么，并全程保持双盲。"
 examples_zh:
   - "WACV 第一轮意见出来了，帮我判断该写一页 rebuttal 还是直接准备 Revise-and-Resubmit"
   - "WACV 二审没有反驳机会，Revise-and-Resubmit 的变更摘要该写哪些内容？"
+examples_ar:
+  - "استخدم رد المؤلفين على مراجعي WACV لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلفين على مراجعي WACV على مشروعي الحالي"
 ---
 
 # WACV Author Response

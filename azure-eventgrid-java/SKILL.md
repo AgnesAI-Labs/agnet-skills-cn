@@ -1,17 +1,23 @@
 ---
 name: azure-eventgrid-java
+name_ar: "Azure Event Grid (Java)"
 name_zh: "Event Grid Java"
+description_ar: "يبني تطبيقات حدثية باستخدام Azure Event Grid SDK لـ Java. يُستخدم عند نشر الأحداث أو تنفيذ أنماط النشر/الاشتراك أو التكامل مع خدمات Azure عبر الأحداث."
 description: Build event-driven applications with Azure Event Grid SDK for Java. Use when publishing events, implementing pub/sub patterns, or integrating with Azure services via events.
 description_zh: "用 Azure Event Grid Java SDK 构建事件驱动应用：发布事件、实现发布订阅模式、通过事件与其他 Azure 服务集成。在 Java 中接入事件路由时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Publish events to Event Grid in Java"
   - "Wire up pub/sub between our services"
 examples_zh:
   - "在 Java 里往 Event Grid 发事件"
   - "给我们的服务接一套发布订阅"
+examples_ar:
+  - "انشر أحداثًا إلى Event Grid في Java"
+  - "وصّل pub/sub بين خدماتنا"
 author: Microsoft
 version: 1.0.0
 tags:

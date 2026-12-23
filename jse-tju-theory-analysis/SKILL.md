@@ -1,5 +1,6 @@
 ---
 name: "jse-tju-theory-analysis"
+name_ar: "التحليل النظري في JSE-TJU"
 description: >-
   Use when designing or auditing propositions, theorems, corollaries, comparative statics, equilibria, stability results, proofs, counterexamples, boundary conditions, and applicability claims for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), so that formal results explain a system mechanism rather than treating the presence of formulas as a theoretical contribution.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -17,10 +19,14 @@ examples:
   - Use jse tju theory analysis for this task
   - Help me apply jse tju theory analysis to my current project
 name_zh: "《系统工程学报》理论分析"
+description_ar: "استخدم هذه المهارة عند تصميم أو تدقيق المقترحات والنظريات والنتائج المترتبة والإحصاءات المقارنة والتوازنات ونتائج الاستقرار والبراهين والأمثلة المضادة وشروط الحدود وادعاءات القابلية للتطبيق لمجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، بحيث تفسر النتائج الرسمية آلية نظام بدلاً من معالجة وجود الصيغ كمساهمة نظرية."
 description_zh: "设计或审查《系统工程学报》稿件中的命题、定理、推论、比较静态、均衡、稳定性、证明、反例、边界条件和适用范围，确保形式结果解释的是系统机制，而不是把有公式当成理论贡献。"
 examples_zh:
   - "帮我把《系统工程学报》稿件的命题和证明整理成能解释系统机制的结论"
   - "审稿人说我的定理只是存在性，帮我补比较静态和适用边界"
+examples_ar:
+  - "استخدم التحليل النظري في JSE-TJU لهذه المهمة"
+  - "ساعدني في تطبيق التحليل النظري في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》理论分析（jse-tju-theory-analysis）

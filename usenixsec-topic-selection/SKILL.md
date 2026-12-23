@@ -1,5 +1,6 @@
 ---
 name: "usenixsec-topic-selection"
+name_ar: "اختيار موضوع USENIX Security"
 description: >-
   Use when deciding whether a project belongs at the USENIX Security Symposium or a sibling venue — routing among USENIX Security, IEEE S&P, ACM CCS, NDSS, and specialty venues (PETS, SOUPS, RAID, WOOT), and confirming the work has the artifact/measurement/systems evidence USENIX Security rewards.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use usenixsec topic selection for this task
   - Help me apply usenixsec topic selection to my current project
 name_zh: "USENIX Security 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع ينتمي إلى ندوة USENIX Security أم إلى محفل شقيق — التوجيه بين USENIX Security وIEEE S&P وACM CCS وNDSS والمحافل المتخصصة (PETS وSOUPS وRAID وWOOT)، والتأكد من أن العمل يملك أدلة القطع الأثرية والقياس والأنظمة التي يكافئها USENIX Security."
 description_zh: "判断项目该投 USENIX Security 还是兄弟会议：在 USENIX Security、IEEE S&P、ACM CCS、NDSS 及 PETS、SOUPS、RAID、WOOT 等专门会议之间分流，并确认工作具备 USENIX Security 看重的产物、测量或系统证据。"
 examples_zh:
   - "我的隐私保护论文该投 USENIX Security、PETS 还是 SOUPS？"
   - "帮我判断这篇可用安全研究够不够 USENIX Security 的证据门槛"
+examples_ar:
+  - "استخدم اختيار موضوع USENIX Security لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Topic Selection

@@ -1,5 +1,6 @@
 ---
 name: "performing-privileged-account-access-review"
+name_ar: "مراجعة وصول الحسابات المميزة"
 description: >-
   Conducts systematic reviews of privileged accounts to validate access rights, identify excessive or stale permissions, and enforce least privilege across PAM infrastructure. Use when auditing privileged access for compliance, periodic access recertification, or investigating whether privileged entitlements are still justified.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - privileged
   - account
@@ -17,10 +19,14 @@ examples:
   - Use performing privileged account access review for this task
   - Help me apply performing privileged account access review to my current project
 name_zh: "特权账号访问复核"
+description_ar: "يجري مراجعات منهجية للحسابات المميزة للتحقق من حقوق الوصول، وتحديد الصلاحيات المفرطة أو القديمة، وفرض أقل صلاحية عبر بنية PAM. استخدمه عند تدقيق الوصول المميز للامتثال، أو إعادة الاعتماد الدورية للوصول، أو التحقيق في بقاء الاستحقاقات المميزة مبررة."
 description_zh: "系统复核域管理员、服务账号、数据库管理员、云 IAM 角色和应用特权账号，验证权限是否仍然必要，识别过多或闲置权限并在 PAM 体系内落实最小权限。"
 examples_zh:
   - "把域管、云 IAM 角色和数据库管理员账号做一次季度特权访问复核"
   - "审计 PAM 里的特权账号，找出长期未使用但仍保留高权限的账号"
+examples_ar:
+  - "استخدم مراجعة وصول الحسابات المميزة لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة وصول الحسابات المميزة على مشروعي الحالي"
 ---
 
 # Performing Privileged Account Access Review

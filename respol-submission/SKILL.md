@@ -1,5 +1,6 @@
 ---
 name: "respol-submission"
+name_ar: "التقديم (Research Policy)"
 description: >-
   Use when running the final pre-submission preflight for Research Policy (RP) via Elsevier's online submission system — article-type choice, length/abstract limits, double-blind anonymization, data & code statement, and the out-of-scope desk-screen. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use respol submission for this task
   - Help me apply respol submission to my current project
 name_zh: "《Research Policy》投稿检查"
+description_ar: "يُستخدم لإجراء الفحص النهائي قبل التقديم إلى Research Policy (RP) عبر نظام التقديم الإلكتروني لـ Elsevier — اختيار نوع المقال، وحدود الطول/الملخص، وإخفاء الهوية المزدوج، وبيان البيانات والكود، والفحص المكتبي خارج النطاق. فحوصات نهائية؛ لا يصوغ المحتوى."
 description_zh: "通过 Elsevier 投稿系统提交 Research Policy（RP）前的最终检查：选择全文还是 Research Note、核对篇幅和摘要限制、完成双盲匿名与单独标题页、准备数据与代码声明，并避免落入范围不符的编辑初筛。"
 examples_zh:
   - "明天要往 Elsevier 系统交 Research Policy 稿子，帮我检查双盲匿名和篇幅限制"
   - "Research Policy 的数据与代码声明怎么写？我的稿子会触发范围外初筛吗？"
+examples_ar:
+  - "استخدم التقديم (Research Policy) لهذه المهمة"
+  - "ساعدني في تطبيق التقديم (Research Policy) على مشروعي الحالي"
 ---
 
 # Submission Preflight (respol-submission)

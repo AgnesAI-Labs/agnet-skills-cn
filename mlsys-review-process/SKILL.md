@@ -1,5 +1,6 @@
 ---
 name: "mlsys-review-process"
+name_ar: "عملية مراجعة MLSys"
 description: >-
   Use when reasoning about how MLSys peer review works, covering the OpenReview workflow, the mixed ML-and-systems reviewer pool and how each half scores differently, the compressed response window, industrial-track review expectations, decision dynamics, and what the post-acceptance artifact stage means for review strategy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - review
@@ -16,10 +18,14 @@ examples:
   - Use mlsys review process for this task
   - Help me apply mlsys review process to my current project
 name_zh: "MLSys 审稿流程"
+description_ar: "استخدمه عند التفكير في كيفية عمل مراجعة الأقران في MLSys، بما يشمل سير عمل OpenReview، ومجمّع المراجعين المختلط بين ML والأنظمة وكيف يقيّم كل نصف بشكل مختلف، ونافذة الرد المضغوطة، وتوقعات مراجعة المسار الصناعي، وديناميكيات القرار، وما تعنيه مرحلة القطع الأثرية بعد القبول لاستراتيجية المراجعة."
 description_zh: "说明 MLSys 的同行评审如何运作：OpenReview 流程、机器学习与系统背景混合审稿人池的打分差异、压缩的回复窗口、工业 track 评审预期、决策动态，以及录用后产物评估阶段对评审策略的影响。"
 examples_zh:
   - "帮我梳理 MLSys 从 OpenReview 投稿到出结果的完整评审流程"
   - "MLSys 的审稿人一半是 ML 一半是系统，他们各自最看重什么？"
+examples_ar:
+  - "استخدم عملية مراجعة MLSys لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة MLSys على مشروعي الحالي"
 ---
 
 # MLSys Review Process

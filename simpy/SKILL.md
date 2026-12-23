@@ -1,5 +1,6 @@
 ---
 name: simpy
+name_ar: "SimPy"
 description: >-
   Builds, inspects, tests, and analyzes bounded process-based discrete-event
   simulations with SimPy. Use for event scheduling, resource queues, interrupts,
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - simpy
 examples:
   - Use simpy for this task
   - Help me apply simpy to my current project
 name_zh: "SimPy 离散事件仿真"
+description_ar: "يبني ويفحص ويختبر ويحلل محاكيات أحداث منفصلة محدودة قائمة على العمليات باستخدام SimPy. يُستخدم لجدولة الأحداث، وطوابير الموارد، والمقاطعات، والمراقبة، والتكرارات المستقلة، والإحماء، وتحليل المخرجات القابل للتكرار."
 description_zh: >-
   使用 SimPy 构建、检查、测试和分析有界的过程式离散事件仿真，涵盖事件调度、资源队列、中断、监控、独立重复实验、预热期和可复现的输出分析。
 examples_zh:
   - "用 SimPy 建一个银行柜员排队模型，分析不同窗口数下的等待时间"
   - "给这个仿真模型设置预热期并跑多次独立重复实验"
+examples_ar:
+  - "استخدم SimPy لهذه المهمة"
+  - "ساعدني في تطبيق SimPy على مشروعي الحالي"
 ---
 
 # SimPy

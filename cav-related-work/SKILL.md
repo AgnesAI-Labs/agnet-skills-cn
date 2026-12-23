@@ -1,5 +1,6 @@
 ---
 name: "cav-related-work"
+name_ar: "الأعمال ذات الصلة في CAV"
 description: >-
   Use when positioning a CAV (Computer Aided Verification) submission against the verification literature across CAV, TACAS, FMCAD, VMCAI, POPL/PLDI, and the journals (FMSD, JAR, TOCL, STTT), writing delta-first contrast rather than a citation catalog, crediting the right benchmark and tool lineages, keeping self-citations double-anonymous for Regular Papers, and handling concurrent and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - related
@@ -16,10 +18,14 @@ examples:
   - Use cav related work for this task
   - Help me apply cav related work to my current project
 name_zh: "CAV 相关工作"
+description_ar: "تُستخدم عند تموضع إرسال CAV (Computer Aided Verification) مقابل أدبيات التحقق عبر CAV وTACAS وFMCAD وVMCAI وPOPL/PLDI والمجلات (FMSD، JAR، TOCL، STTT)، وكتابة تباين يبدأ بالفارق بدل كتالوج استشهادات، ونسبة الفضل إلى سلالات المعايير والأدوات الصحيحة، والحفاظ على تعمية الاستشهادات الذاتية المزدوجة لـ Regular Papers، والتعامل مع التداخل المتزامن ومع الإصدارات السابقة."
 description_zh: "把 CAV 投稿放进 CAV、TACAS、FMCAD、VMCAI、POPL/PLDI 及 FMSD、JAR、TOCL、STTT 等验证文献中定位，写增量式对比而非引文目录，正确归属基准和工具脉络、保持自引双盲并处理同期与旧版重叠。"
 examples_zh:
   - "帮我改写 CAV 论文相关工作，突出与最近工具的 delta"
   - "CAV 对双投和有先前版本有规定，帮我检查相关工作与自引是否合规"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في CAV لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في CAV على مشروعي الحالي"
 ---
 
 # CAV Related Work

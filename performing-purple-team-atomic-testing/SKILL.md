@@ -1,5 +1,6 @@
 ---
 name: "performing-purple-team-atomic-testing"
+name_ar: "اختبار Atomic Red Team"
 description: >-
   'Executes Atomic Red Team tests mapped to MITRE ATT&CK via Invoke-AtomicRedTeam PowerShell, generates ATT&CK Navigator coverage heatmaps, correlates results against Sigma rules, and runs detection validation loops to measure blue team visibility. Use for purple team exercises, atomic test execution, ATT&CK coverage assessment, or detection engineering validation. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - purple
   - team
@@ -16,10 +18,14 @@ examples:
   - Use performing purple team atomic testing for this task
   - Help me apply performing purple team atomic testing to my current project
 name_zh: "紫队原子测试"
+description_ar: "ينفّذ اختبارات Atomic Red Team المطابقة لـ MITRE ATT&CK عبر PowerShell في Invoke-AtomicRedTeam، ويولّد خرائط حرارية للتغطية في ATT&CK Navigator، ويربط النتائج بقواعد Sigma، ويشغّل حلقات التحقق من الكشف لقياس رؤية الفريق الأزرق. استخدمه لتمارين الفريق البنفسجي، أو تنفيذ الاختبارات الذرية، أو تقييم تغطية ATT&CK، أو التحقق من هندسة الكشف."
 description_zh: "通过 Invoke-AtomicRedTeam 执行映射到 MITRE ATT&CK 的 Atomic Red Team 测试，生成 ATT&CK Navigator 覆盖热图，与 Sigma 规则关联结果并运行检测验证闭环衡量蓝队可见性。"
 examples_zh:
   - "用 Atomic Red Team 对这几项 ATT&CK 技术做验证，看我们的 Sigma 规则会不会报警"
   - "跑一遍原子测试并生成 ATT&CK Navigator 覆盖热图"
+examples_ar:
+  - "استخدم اختبار Atomic Red Team لهذه المهمة"
+  - "ساعدني في تطبيق اختبار Atomic Red Team على مشروعي الحالي"
 ---
 
 # Performing Purple Team Atomic Testing

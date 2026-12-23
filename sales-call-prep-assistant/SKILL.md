@@ -1,5 +1,6 @@
 ---
 name: sales-call-prep-assistant
+name_ar: "مساعد التحضير لمكالمات البيع"
 description: >-
   Generate pre-call research briefs with company news, stakeholder backgrounds,
   and custom discovery question sets.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - sales
   - call
@@ -18,11 +20,15 @@ examples:
   - Use sales call prep assistant for this task
   - Help me apply sales call prep assistant to my current project
 name_zh: "销售拜访准备"
+description_ar: "يولّد موجزات بحث قبل المكالمة مع أخبار الشركة وخلفيات أصحاب المصالح ومجموعات أسئلة استكشاف مخصصة."
 description_zh: >-
   生成拜访前的研究简报，包含客户公司动态、关键决策人背景和定制化需求挖掘问题清单，并给出销售对话策略建议。
 examples_zh:
   - "我明天要拜访这家客户，帮我准备一份包含公司新闻和决策人背景的简报"
   - "针对这个潜在客户生成一套需求挖掘问题清单"
+examples_ar:
+  - "استخدم مساعد التحضير لمكالمات البيع لهذه المهمة"
+  - "ساعدني في تطبيق مساعد التحضير لمكالمات البيع على مشروعي الحالي"
 ---
 
 # Sales Call Prep Assistant

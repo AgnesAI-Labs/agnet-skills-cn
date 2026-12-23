@@ -1,16 +1,23 @@
 ---
 name: security-and-hardening
+name_ar: "الأمان والتقوية"
 name_zh: 安全加固与审查
+description_ar: "يقوي الكود ضد الثغرات. يُستخدم عند تدقيق معالج إدخال بحثًا عن ثغرات، أو عند التعامل مع إدخال المستخدم أو المصادقة أو تخزين البيانات أو التكاملات الخارجية، أو عند التحقق من أن تدفق تسجيل الدخول آمن ضد OWASP Top Ten. يُستخدم عند بناء أي ميزة تقبل بيانات غير موثوقة أو تدير جلسات المستخدمين أو تتفاعل مع خدمات طرف ثالث. يُستخدم عند تدقيق التبعيات بحثًا عن ثغرات معروفة أو فرز نتائج تدقيق مدير الحزم أو تقييم مخاطر سلسلة التوريد لحزمة جديدة. يُستخدم عند تضمين البيانات الشخصية أو الامتثال للخصوصية (GDPR، CCPA)."
 description: Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.
 description_zh: >-
   按信任边界检查输入、认证、会话、数据存储、依赖漏洞和隐私要求，对照 OWASP Top 10 找出风险点。适合处理用户输入、登录流程、文件上传、第三方接口，或者要审一遍依赖漏洞的时候。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我审一下这段处理用户输入的代码
   - 这个登录流程安全吗
   - 检查一下依赖里有没有已知漏洞
+examples_ar:
+  - "دقّق في معالج الإدخال هذا"
+  - "هل تدفق تسجيل الدخول آمن؟"
+  - "افحص تبعياتنا بحثًا عن ثغرات معروفة"
 examples:
   - Audit this input handler
   - Is this login flow safe?

@@ -1,5 +1,6 @@
 ---
 name: "jams-contribution-framing"
+name_ar: "تأطير المساهمة لـ JAMS"
 description: >-
   Use when stating the contribution of a Journal of the Academy of Marketing Science (JAMS) manuscript — discharging JAMS's dual mandate of a theoretical AND a managerial contribution and defending against "incremental." Frames the contribution; it does not run the analysis (jams-data-analysis) or polish the prose (jams-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jams contribution framing for this task
   - Help me apply jams contribution framing to my current project
 name_zh: "《Journal of the Academy of Marketing Science》贡献凝练"
+description_ar: "يُستخدم عند بيان مساهمة مخطوطة في Journal of the Academy of Marketing Science (JAMS) — الوفاء بالتزام JAMS المزدوج بمساهمة نظرية وأخرى إدارية معًا، والدفاع ضد وصفها بأنها «تدريجية». يؤطر المساهمة؛ ولا يجري التحليل (jams-data-analysis) ولا يصقل النثر (jams-writing-style)."
 description_zh: "为《Journal of the Academy of Marketing Science》（JAMS）稿件明确贡献，同时满足理论贡献与管理启示的双重要求，并回应增量研究的质疑；不负责数据分析或文字润色。"
 examples_zh:
   - "审稿人说我的 JAMS 论文只是新情境复制，帮我补出理论和管理两方面的贡献"
   - "我的 JAMS 讨论部分管理启示太空泛，帮我写出具体能改变经理决策的贡献"
+examples_ar:
+  - "استخدم تأطير المساهمة لـ JAMS لهذه المهمة"
+  - "ساعدني في تطبيق تأطير المساهمة لـ JAMS على مشروعي الحالي"
 ---
 
 # Contribution Framing, Dual Mandate (jams-contribution-framing)

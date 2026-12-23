@@ -1,5 +1,6 @@
 ---
 name: "fcr-reporting-and-data-policy"
+name_ar: "سياسة الإبلاغ والبيانات في FCR"
 description: >-
   Use when preparing the reporting completeness and research-data materials for a Field Crops Research (FCR) manuscript. FCR requires a data-availability statement at submission, full agronomic reporting (cultivar, soil, weather vs. phenology, management, design), declaration of any generative-AI use, and supports data/methods co-submission to Data in Brief / MethodsX. Prepares the materials; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - reporting
@@ -17,10 +19,14 @@ examples:
   - Use fcr reporting and data policy for this task
   - Help me apply fcr reporting and data policy to my current project
 name_zh: "《Field Crops Research》报告与数据政策"
+description_ar: "استخدم عند إعداد مواد اكتمال الإبلاغ وبيانات البحث لمخطوطة Field Crops Research (FCR). تشترط FCR بيان توفر البيانات عند التقديم، وإبلاغاً زراعياً كاملاً (الصنف، التربة، الطقس مقابل الظواهر الفينولوجية، الإدارة، التصميم)، وإقراراً بأي استخدام للذكاء الاصطناعي التوليدي، وتدعم التقديم المشترك للبيانات/الطرق إلى Data in Brief / MethodsX. يعد المواد؛ ولا يعفي من المتطلبات."
 description_zh: "为 Field Crops Research 稿件整理完整的农艺报告要素（品种、土壤、气象与物候、田间管理、试验设计）、投稿时必需的数据可用性声明和生成式 AI 使用披露，并判断数据或方法是否适合联投 Data in Brief 或 MethodsX。"
 examples_zh:
   - "按 FCR 要求检查我的方法部分还缺哪些农艺报告信息"
   - "帮我起草符合 Field Crops Research 的数据可用性声明和 AI 使用声明"
+examples_ar:
+  - "استخدم سياسة الإبلاغ والبيانات في FCR لهذه المهمة"
+  - "ساعدني في تطبيق سياسة الإبلاغ والبيانات في FCR على مشروعي الحالي"
 ---
 
 # Reporting & Data Policy (fcr-reporting-and-data-policy)

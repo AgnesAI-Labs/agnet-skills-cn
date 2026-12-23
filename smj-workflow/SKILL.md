@@ -1,5 +1,6 @@
 ---
 name: "smj-workflow"
+name_ar: "سير عمل SMJ"
 description: >-
   Use when deciding which smj-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Strategic Management Journal (SMJ) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use smj workflow for this task
   - Help me apply smj workflow to my current project
 name_zh: "《Strategic Management Journal》项目流程"
+description_ar: "استخدمه عند تحديد أي مهارة فرعية smj-* يجب استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد لمخطوطة في Strategic Management Journal (SMJ). يوجّه المهارات المتخصصة ولا يحلّ محلها."
 description_zh: "作为 SMJ 稿件工作的路由器，根据当前阶段（选题、理论、研究设计、写作、投稿或审稿回复）判断下一步应调用哪个 smj-* 子技能并安排先后顺序，不替代各专项技能本身。"
 examples_zh:
   - "我的 SMJ 稿件写到一半不知道下一步该做什么"
   - "列一下从选题到审稿回复，投 SMJ 该按什么顺序走各子技能"
+examples_ar:
+  - "استخدم سير عمل SMJ لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل SMJ على مشروعي الحالي"
 ---
 
 # Strategic Management Journal Workflow (smj-workflow)

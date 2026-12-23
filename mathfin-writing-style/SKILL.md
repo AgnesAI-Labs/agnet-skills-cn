@@ -1,5 +1,6 @@
 ---
 name: "mathfin-writing-style"
+name_ar: "أسلوب الكتابة في التمويل الرياضي"
 description: >-
   Use when polishing a Mathematical Finance (Wiley) manuscript's theorem-first exposition — definitions, numbered assumptions, theorem statements, proof sketches, appendices, notation discipline for a stochastic-analysis readership, numerical-experiment prose, and the financial-modelling intuition that accompanies each formal result.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - style
@@ -15,10 +17,14 @@ examples:
   - Use mathfin writing style for this task
   - Help me apply mathfin writing style to my current project
 name_zh: "《Mathematical Finance》写作风格"
+description_ar: "استخدمه عند تلميع العرض النظري-أولاً لمخطوطة Mathematical Finance (Wiley) — التعريفات، والافتراضات المرقمة، وصياغات النظريات، ومخططات البراهين، والملاحق، وانضباط الترميز لجمهور التحليل التصادفي، ونصوص التجارب العددية، والحدس النمذجي المالي المصاحب لكل نتيجة رسمية."
 description_zh: "打磨数理金融稿件的定理优先表达，包括定义先于使用、编号假设与结论、定理陈述、证明梗概、附录、面向随机分析读者的符号纪律，以及数值实验文字和伴随每个正式结果的金融建模直觉。"
 examples_zh:
   - "我的证明都对但读起来很吃力，帮我按数理金融风格重排定义和定理编号"
   - "帮我给每个定理补一段金融建模直觉并统一符号"
+examples_ar:
+  - "استخدم أسلوب الكتابة في التمويل الرياضي لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Writing Style (mathfin-writing-style)

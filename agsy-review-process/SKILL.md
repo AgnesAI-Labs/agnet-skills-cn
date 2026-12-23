@@ -1,5 +1,6 @@
 ---
 name: "agsy-review-process"
+name_ar: "عملية مراجعة AgSy"
 description: >-
   Use to understand how Agricultural Systems (AgSy) evaluates a manuscript — single-anonymized peer review with a minimum of two reviewers and an editor decision, desk screening for fit and systems content, what reviewers weigh, and the rapid-review track for Perspectives. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - review
@@ -16,10 +18,14 @@ examples:
   - Use agsy review process for this task
   - Help me apply agsy review process to my current project
 name_zh: "《Agricultural Systems》审稿流程"
+description_ar: "يُستخدم لفهم كيفية تقييم Agricultural Systems (AgSy) للمخطوطة — مراجعة أقران أحادية الإخفاء بمحكمين اثنين على الأقل وقرار محرر، وفحص مكتبي للملاءمة ومحتوى الأنظمة، وما يزنه المحكمون، ومسار المراجعة السريع للمنظورات (Perspectives). يضع التوقعات ويشكّل الورقة لتصمد في المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解读《Agricultural Systems》的评审机制：单盲评审、至少两位系统领域审稿人加编辑决定、对系统内容的初审筛选、Perspective 快速审稿通道，以及审稿人重点考察的内容。"
 examples_zh:
   - "AgSy 是单盲还是双盲？我的稿子会被初审筛选掉吗？"
   - "我的观点文章能走 AgSy 的 Perspective 快速审稿通道吗？"
+examples_ar:
+  - "استخدم عملية مراجعة AgSy لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة AgSy على مشروعي الحالي"
 ---
 
 # Review Process (agsy-review-process)

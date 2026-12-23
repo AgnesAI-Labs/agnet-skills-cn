@@ -1,5 +1,6 @@
 ---
 name: "curranthro-theory-building"
+name_ar: "بناء نظرية Current Anthropology"
 description: >-
   Use when building the conceptual/theoretical argument of a Current Anthropology (CA) manuscript into an agenda-setting, all-fields contribution that can anchor the CA✩ comment-and-reply Treatment — whether the work is ethnographic, archaeological, biological, or linguistic. CA rewards a portable, debatable concept and reflexive argument over a bare finding or thick description alone. Structures the argument; it does not run analyses or write fieldnotes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use curranthro theory building for this task
   - Help me apply curranthro theory building to my current project
 name_zh: "《Current Anthropology》理论构建"
+description_ar: "استخدمه عند بناء الحجة المفاهيمية/النظرية لمخطوطة Current Anthropology (CA) كمساهمة شاملة لكل المجالات تحدد جدول الأعمال ويمكن أن ترسّخ CA✩ comment-and-reply Treatment — سواء أكان العمل إثنوغرافياً أو أثرياً أو بيولوجياً أو لغوياً. تكافئ CA مفهوماً قابلاً للنقل وقابلاً للنقاش وحجة تأملية على مجرد نتيجة أو وصف كثيف وحده. ينظم الحجة؛ ولا يشغّل التحليلات أو يكتب ملاحظات ميدانية."
 description_zh: "把 Current Anthropology 稿件中的田野、物质或测量材料提升为能引领议程、跨子领域可用的理论贡献：提炼明确概念、机制或解释逻辑、适用范围与研究者位置性，使论点既值得国际评论者公开讨论，又能在作者 Reply 中守住阵脚。"
 examples_zh:
   - "我的民族志材料很丰富但理论贡献太薄，帮我提炼一个可被国际学者讨论的概念"
   - "审稿人说这篇 CA 稿件太描述性，帮我搭出机制、范围条件和反身性论证"
+examples_ar:
+  - "استخدم بناء نظرية Current Anthropology لهذه المهمة"
+  - "ساعدني في تطبيق بناء نظرية Current Anthropology على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (curranthro-theory-building)

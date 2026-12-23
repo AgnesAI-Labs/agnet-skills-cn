@@ -1,17 +1,23 @@
 ---
 name: git-commit
+name_ar: "إنشاء التزام Git"
 name_zh: "规范提交"
+description_ar: "استخدم هذه المهارة عندما يريد المستخدم إنشاء التزام Git أو تقسيم التغييرات إلى أكثر من التزام واحد. استخدمها أيضًا عندما يكتب المستخدم «/commit» أو يطلب التزامًا تقليديًا. تفحص المهارة الفرق وتضع الملفات ذات الصلة في منطقة التجهيز وتكتب رسالة Conventional Commits وتشغّل git commit. لا تستخدمها عندما يريد المستخدم رسالة التزام فقط دون التزام. لا تستخدمها للدفع أو فتح طلب سحب أو rebase أو تغيير سجل الالتزامات."
 description: "Use this skill when the user wants to make a Git commit or split changes into more than one commit. Also use it when the user types \"/commit\" or asks for a conventional commit. The skill examines the diff, stages the related files, writes a Conventional Commits message, and runs git commit. Do not use it when the user wants only a commit message and no commit. Do not use it to push, open a pull request, rebase, or change the commit history."
 description_zh: "按 Conventional Commits 1.0.0 规范提交：检视 diff、暂存相关文件、撰写规范的提交信息并执行 git commit；只提交不推送、不开 PR、不改历史。用户输入 /commit 或要求提交时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Commit these changes properly"
   - "Split my work into two commits"
 examples_zh:
   - "把这些改动规范地提交"
   - "把我的工作拆成两次提交"
+examples_ar:
+  - "التزم بهذه التغييرات بشكل صحيح"
+  - "قسّم عملي إلى التزامين"
 author: GitHub
 version: 1.0.0
 tags:

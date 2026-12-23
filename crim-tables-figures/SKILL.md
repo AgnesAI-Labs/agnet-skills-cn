@@ -1,5 +1,6 @@
 ---
 name: "crim-tables-figures"
+name_ar: "جداول وأشكال Criminology"
 description: >-
   Use when building tables and figures for a Criminology (ASC / Wiley) manuscript so exhibits are self-contained, accessible, and communicate crime patterns clearly — age-crime curves, trajectory-group plots, recidivism survival curves, hot-spot maps, and effect plots. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use crim tables figures for this task
   - Help me apply crim tables figures to my current project
 name_zh: "《Criminology》图表制作"
+description_ar: "استخدمه عند بناء الجداول والأشكال لمخطوطة Criminology ‏(ASC / Wiley) بحيث تكون المعروضات مكتفية بذاتها ومتاحة وتنقل أنماط الجريمة بوضوح — منحنيات العمر-الجريمة، ومخططات مجموعات المسار، ومنحنيات بقاء العود، وخرائط النقاط الساخنة، ومخططات التأثير. يصمم المعروضات؛ ولا يشغّل التحليل."
 description_zh: "为 Criminology 稿件设计自明、无障碍的表格与图，清楚传达犯罪模式，覆盖年龄—犯罪曲线、轨迹组图、再犯生存曲线、热点地图和效应图，适合审稿人指出展示不清或决定放正文还是在线附录时使用。"
 examples_zh:
   - "帮我按 Criminology 的规范画年龄—犯罪曲线和再犯生存曲线"
   - "我的热点地图配色看不清，帮我改成无障碍的自明图表"
+examples_ar:
+  - "استخدم جداول وأشكال Criminology لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال Criminology على مشروعي الحالي"
 ---
 
 # Tables & Figures (crim-tables-figures)

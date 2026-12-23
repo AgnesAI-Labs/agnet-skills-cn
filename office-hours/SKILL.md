@@ -1,5 +1,6 @@
 ---
 name: office-hours
+name_ar: "ساعات المكتب"
 description: >-
   Founder advice after six YC-style questions. Use whenever a founder is stuck
   or unsure what to ask, or /c-level-agents:office-hours.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - office
   - hours
@@ -16,11 +18,15 @@ examples:
   - Use office hours for this task
   - Help me apply office hours to my current project
 name_zh: "创始人 Office Hours 问诊"
+description_ar: "نصائح للمؤسس بعد ستة أسئلة على نمط YC. استخدمها متى كان المؤسس عالقًا أو غير متأكد مما يسأل عنه، أو عند استدعاء /c-level-agents:office-hours."
 description_zh: >-
   模拟 YC Office Hours，要求创始人在获得任何建议前先书面回答六个问题，覆盖问题、客户、分发、壁垒、资本和创始人契合度。
 examples_zh:
   - "我准备启动一个新项目，帮我用 YC office hours 的六个问题过一遍。"
   - "融资前帮我压力测试一下商业模式，别急着给方案。"
+examples_ar:
+  - "استخدم ساعات المكتب لهذه المهمة"
+  - "ساعدني في تطبيق ساعات المكتب على مشروعي الحالي"
 ---
 
 # /c-level-agents:office-hours — Six-Question Founder Interrogation

@@ -1,5 +1,6 @@
 ---
 name: swedish-mentor
+name_ar: "مدرّس السويدية"
 description: >-
   Use when someone learning Swedish wants a learning path or YouTube clips and
   podcasts matched to their CEFR level and skill (SFI, Lätt Svenska, Radio
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - swedish
   - mentor
@@ -17,11 +19,15 @@ examples:
   - Use swedish mentor for this task
   - Help me apply swedish mentor to my current project
 name_zh: "瑞典语学习导师"
+description_ar: "استخدمه عندما يريد متعلّم السويدية مسار تعلّم أو مقاطع YouTube وبودكاست تناسب مستواه في CEFR ومهارته (SFI، Lätt Svenska، Radio Sweden på lätt svenska)."
 description_zh: >-
   为瑞典语学习者按 CEFR 等级和技能推荐精选 YouTube 片段与播客（如 SFI、Lätt Svenska），并提供听、说、读、写学习路径和进度里程碑。
 examples_zh:
   - "我是 A2 水平，推荐几个适合练听力的瑞典语播客"
   - "帮我制定一个从零学瑞典语到 B1 的学习路径"
+examples_ar:
+  - "استخدم مدرّس السويدية لهذه المهمة"
+  - "ساعدني في تطبيق مدرّس السويدية على مشروعي الحالي"
 ---
 
 # Swedish YouTube & Podcast Mentor

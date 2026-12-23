@@ -1,5 +1,6 @@
 ---
 name: "jop-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في JOP"
 description: >-
   Use when positioning a The Journal of Politics (JOP) manuscript in the literature — staking a theoretically innovative, general-interest contribution while keeping the manuscript double-blind. JOP's page budget forces an efficient literature section, so engage the debates that matter without a survey. Frames the contribution; it does not write the paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jop literature positioning for this task
   - Help me apply jop literature positioning to my current project
 name_zh: "《The Journal of Politics》文献定位"
+description_ar: "استخدم هذه المهارة عند تحديد موقع مخطوطة في مجلة السياسة (The Journal of Politics، JOP) ضمن الأدبيات — تقديم مساهمة مبتكرة نظرياً وذات اهتمام عام مع الحفاظ على السرية المزدوجة. يفرض حد الصفحات في JOP قسماً فعّالاً للأدبيات، لذا انخرط في النقاشات المهمة دون مراجعة مسحية. تؤطّر المساهمة ولا تكتب الورقة."
 description_zh: "在双盲和页数预算下为《The Journal of Politics》（JOP）稿件做文献定位：围绕论文真正推动的理论争论概括贡献，突出一般政治学读者关心的理论创新，避免写成文献综述。"
 examples_zh:
   - "帮我把这篇 JOP 论文的文献部分压缩到几页，同时把理论争论和本文贡献讲精彩"
   - "我的 JOP 稿件文献定位像综述，帮我改写成面向一般政治学读者的理论贡献陈述"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في JOP لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في JOP على مشروعي الحالي"
 ---
 
 # Literature Positioning (jop-literature-positioning)

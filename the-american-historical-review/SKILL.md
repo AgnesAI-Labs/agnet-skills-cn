@@ -1,5 +1,6 @@
 ---
 name: "the-american-historical-review"
+name_ar: "مجلة The American Historical Review (AHR)"
 description: >-
   Use when targeting The American Historical Review (AHR) or deciding whether a history manuscript fits this venue. Encodes the journal's fit, the broad-significance argument bar, primary-source and historiographical expectations, Chicago house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - american
   - historical
@@ -16,10 +18,14 @@ examples:
   - Use the american historical review for this task
   - Help me apply the american historical review to my current project
 name_zh: "《The American Historical Review》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The American Historical Review (AHR) أو تحديد ما إذا كانت مخطوطة تاريخية تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار حجة الأهمية الواسعة وتوقعات المصادر الأولية والكتابة التاريخية وأسلوب Chicago ومعايير التحكيم المزدوج وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断历史学稿件是否适合投《The American Historical Review》（AHR）：该刊是美国历史学会的综合性旗舰刊，要求论证意义超出专家子领域，考察一手史料掌握、史学史对话、芝加哥体例与双盲规范，并提示被直接拒稿的常见原因。"
 examples_zh:
   - "这篇美国史研究适不适合投《美国历史评论》AHR，它的广泛意义够不够"
   - "按 AHR 的要求帮我检查史料基础和史学史对话，看看投稿前还缺什么"
+examples_ar:
+  - "استخدم مجلة The American Historical Review (AHR) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The American Historical Review (AHR) على مشروعي الحالي"
 ---
 
 # The American Historical Review (the-american-historical-review)

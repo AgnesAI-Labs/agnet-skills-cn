@@ -1,5 +1,6 @@
 ---
 name: "building-red-team-c2-infrastructure-with-havoc"
+name_ar: "بنية C2 للفريق الأحمر بـ Havoc"
 description: >-
   Deploy and configure the Havoc C2 framework (teamserver, HTTPS/HTTP/SMB listeners, Nginx redirectors, and Demon agents) with malleable traffic profiles and OPSEC-hardened infrastructure for authorized red team operations. Use when standing up or hardening Havoc C2 infrastructure for a written, authorized adversary emulation engagement.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - red
   - team
@@ -18,10 +20,14 @@ examples:
   - Use building red team c2 infrastructure with havoc for this task
   - Help me apply building red team c2 infrastructure with havoc to my current project
 name_zh: "Havoc C2 基础设施搭建"
+description_ar: "نشر وتهيئة إطار Havoc C2 (teamserver، ومستمعات HTTPS/HTTP/SMB، وredirectors Nginx، ووكلاء Demon) بملفات تعريف مرور قابلة للتشكيل وبنية مقدّسة بـ OPSEC لعمليات الفريق الأحمر المصرّح بها. تُستخدم عند إقامة أو تقوية بنية Havoc C2 لارتباط محاكاة خصم مكتوب ومصرّح به."
 description_zh: "在授权红队行动中部署 Havoc C2 框架，配置 teamserver、HTTP/HTTPS/SMB 监听器、Nginx 重定向器和 Demon 代理，并调优流量伪装配置与 OPSEC 加固。"
 examples_zh:
   - "给这次授权红队演练搭一套 Havoc teamserver 加 Nginx 重定向器的基础设施"
   - "帮我配置 Havoc 的 HTTPS 监听器和 Demon 流量伪装 profile，做好 OPSEC 加固"
+examples_ar:
+  - "استخدم بنية C2 للفريق الأحمر بـ Havoc لهذه المهمة"
+  - "ساعدني في تطبيق بنية C2 للفريق الأحمر بـ Havoc على مشروعي الحالي"
 ---
 
 # Building Red Team C2 Infrastructure with Havoc

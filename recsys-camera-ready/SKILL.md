@@ -1,5 +1,6 @@
 ---
 name: "recsys-camera-ready"
+name_ar: "نسخة Camera-Ready لـ RecSys"
 description: >-
   Use when preparing an accepted ACM RecSys paper for camera-ready, covering ACM two-column de-anonymization and reflow, the ACM Digital Library rights/copyright form, metadata and DOI, integrating rebuttal-promised fixes without overreach, releasing the previously-anonymous code/data repository publicly, and registration and presentation obligations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use recsys camera ready for this task
   - Help me apply recsys camera ready to my current project
 name_zh: "ACM RecSys 最终版准备"
+description_ar: "استخدمه عند تحضير ورقة ACM RecSys المقبولة لنسخة camera-ready، ويغطي إزالة إخفاء الهوية من تنسيق ACM العمودي المزدوج وإعادة التدفق، ونموذج الحقوق/حقوق النشر لمكتبة ACM الرقمية، والبيانات الوصفية وDOI، ودمج الإصلاحات الموعودة في الرد دون تجاوز، وإطلاق مستودع الكود/البيانات المجهول سابقًا علنًا، والتزامات التسجيل والعرض."
 description_zh: "帮已录用的 ACM RecSys 论文准备终稿：完成双栏排版去匿名化与重新排版，办理 ACM Digital Library 版权表、元数据与 DOI，整合审稿回复中承诺的修改但不越界，公开原匿名代码仓库，并提醒注册、报告义务及 APC 事项。"
 examples_zh:
   - "论文中了 RecSys，帮我检查终稿去匿名化和 ACM 版权表要填哪些内容"
   - "RecSys camera-ready 截止前，我该怎样把 rebuttal 承诺的修改补进去并公开仓库？"
+examples_ar:
+  - "استخدم نسخة Camera-Ready لـ RecSys لهذه المهمة"
+  - "ساعدني في تطبيق نسخة Camera-Ready لـ RecSys على مشروعي الحالي"
 ---
 
 # RecSys Camera Ready

@@ -1,17 +1,23 @@
 ---
 name: cloud-solution-architect
+name_ar: "مهندس حلول السحابة"
 name_zh: "云方案架构师"
+description_ar: "يحوّل الوكيل إلى مهندس حلول سحابة يتبع أفضل ممارسات Azure Architecture Center. تُستخدم عند تصميم معماريات سحابية، أو مراجعة تصميمات الأنظمة، أو اختيار أنماط المعمارية، أو تطبيق أنماط تصميم السحابة، أو اتخاذ الخيارات التقنية، أو إجراء مراجعات Well-Architected Framework."
 description: Transform the agent into a Cloud Solution Architect following Azure Architecture Center best practices. Use when designing cloud architectures, reviewing system designs, selecting architecture styles, applying cloud design patterns, making technology choices, or conducting Well-Architected Framework reviews.
 description_zh: "把代理变成遵循 Azure Architecture Center 最佳实践的云方案架构师：云架构设计、方案评审、架构风格选择、设计模式应用与 Well-Architected 评审。做云端架构决策时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Design a cloud architecture for this workload"
   - "Run a Well-Architected style review"
 examples_zh:
   - "为这个工作负载设计云端架构"
   - "按 WAF 风格做一次架构评审"
+examples_ar:
+  - "صمّم معمارية سحابية لحمل العمل هذا"
+  - "أجرِ مراجعة بأسلوب Well-Architected"
 author: Microsoft
 version: 1.0.0
 tags:

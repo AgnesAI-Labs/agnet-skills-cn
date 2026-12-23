@@ -1,5 +1,6 @@
 ---
 name: "eccv-review-process"
+name_ar: "عملية مراجعة ECCV"
 description: >-
   Use when modeling how ECCV review actually works — the OpenReview pipeline from March registration to June decisions, the 2026 reviewer-duty enforcement that desk-rejects authors of late or LLM-written reviews, rebuttal-to-AC-discussion dynamics, and what the ECVA-run, Springer-published structure means for outcomes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - review
@@ -16,10 +18,14 @@ examples:
   - Use eccv review process for this task
   - Help me apply eccv review process to my current project
 name_zh: "ECCV 审稿流程"
+description_ar: "استخدمها عند نمذجة كيفية عمل مراجعة ECCV فعليًا — مسار OpenReview من تسجيل مارس إلى قرارات يونيو، وفرض واجب المراجعة 2026 الذي يرفض مكتبيًا مؤلفي المراجعات المتأخرة أو المكتوبة بـ LLM، وديناميكيات الاعتراض إلى نقاش AC، وما يعنيه هيكل تشغيل ECVA والنشر عبر Springer للنتائج."
 description_zh: "说明 ECCV 评审实际如何运转：从 3 月注册到 6 月决定的 OpenReview 流程、2026 年对迟交或 AI 代写审稿的作者执行桌拒的规定、审稿回复到领域主席讨论的互动，以及 ECVA 主办与 Springer 出版结构对结果的影响。"
 examples_zh:
   - "ECCV 的 OpenReview 审稿从注册到出结果大概经历哪些阶段？"
   - "听说 ECCV 2026 会处罚迟交审稿的作者，这对我的投稿和审稿义务有什么影响？"
+examples_ar:
+  - "استخدم عملية مراجعة ECCV لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ECCV على مشروعي الحالي"
 ---
 
 # ECCV Review Process

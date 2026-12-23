@@ -1,5 +1,6 @@
 ---
 name: "ecai-review-process"
+name_ar: "عملية مراجعة ECAI"
 description: >-
   Use when reasoning about how an ECAI submission is evaluated — double-blind review, the summary-reject first phase, area chairs / senior PC, the single author-response (rebuttal) window, an accept/reject decision (no journal-style major-revision round), and how ECAI's process and its joint IJCAI-ECAI 2026 form differ from AAAI, IJCAI standalone, and AAMAS.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - review
@@ -16,10 +18,14 @@ examples:
   - Use ecai review process for this task
   - Help me apply ecai review process to my current project
 name_zh: "ECAI 审稿流程"
+description_ar: "استخدمها عند التفكير في كيفية تقييم تقديم ECAI — المراجعة المزدوجة التعمية، ومرحلة الرفض الملخّص أولًا، ورؤساء المجالات/أعضاء PC الكبار، ونافذة رد المؤلف الواحدة، وقرار قبول/رفض (دون جولة مراجعة كبيرة بأسلوب المجلات)، وكيف يختلف مسار ECAI وشكله المشترك IJCAI-ECAI 2026 عن AAAI وIJCAI المستقلة وAAMAS."
 description_zh: "梳理 ECAI 投稿的评审机制：双盲单轮评审、summary-reject 初筛、领域主席与资深程序委员会、唯一一次作者答复窗口，以及直接给出录用或拒稿而无大修轮次；并比较 IJCAI-ECAI 2026 联合形式与 AAAI、AAMAS 等会议的差异。"
 examples_zh:
   - "ECAI 的 review process 是怎样的？summary-reject 阶段会怎么筛选论文？"
   - "我的 ECAI 投稿收到拒稿没有大修机会，按这个审稿流程我下一步该怎么做？"
+examples_ar:
+  - "استخدم عملية مراجعة ECAI لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ECAI على مشروعي الحالي"
 ---
 
 # ECAI Review Process

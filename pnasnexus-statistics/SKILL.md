@@ -1,5 +1,6 @@
 ---
 name: "pnasnexus-statistics"
+name_ar: "إحصاءات PNAS Nexus"
 description: >-
   Use to enforce PNAS Nexus's statistics and reproducibility reporting — n and replication, test choice and assumptions, effect sizes with uncertainty, multiple-comparison control, randomization/blinding, sample-size justification, and reproducible code. Also covers whether a Registered Report (Stage 1/2) is the right route for confirmatory work.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - statistics
@@ -15,10 +17,14 @@ examples:
   - Use pnasnexus statistics for this task
   - Help me apply pnasnexus statistics to my current project
 name_zh: "《PNAS Nexus》统计与可复现性"
+description_ar: "يُستخدم لفرض تقارير الإحصاءات وقابلية التكرار في PNAS Nexus — n والتكرار، واختيار الاختبار وافتراضاته، وأحجام الأثر مع عدم اليقين، والتحكم في المقارنات المتعددة، والعشوائية/التعمية، وتبرير حجم العينة، والبرمجيات القابلة للتكرار. يغطي أيضاً ما إذا كان التقرير المسجل (المرحلة 1/2) هو المسار المناسب للعمل التأكيدي."
 description_zh: "按 PNAS Nexus 要求检查统计与可复现性报告：样本量 n 与重复单位、检验选择及假设、效应量与不确定性、多重比较校正、随机化与盲法、样本量论证和可复现代码，并判断确认性研究是否适合走注册报告。"
 examples_zh:
   - "审稿人问我的多重比较有没有校正，帮我按 PNAS Nexus 的统计要求补齐"
   - "我想先拿审稿意见再做实验，PNAS Nexus 的注册报告怎么投？"
+examples_ar:
+  - "استخدم إحصاءات PNAS Nexus لهذه المهمة"
+  - "ساعدني في تطبيق إحصاءات PNAS Nexus على مشروعي الحالي"
 ---
 
 # Statistics & Reproducibility (pnasnexus-statistics)

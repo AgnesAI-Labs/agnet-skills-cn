@@ -1,5 +1,6 @@
 ---
 name: "rof-literature-positioning"
+name_ar: "تحديد موقع الأدبيات لـ RoF"
 description: >-
   Use when positioning a Review of Finance (RoF) manuscript against the finance frontier — citing the right top-three work, honoring RoF's strict author-responsibility citation norm, and staking the contribution without a standalone survey.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use rof literature positioning for this task
   - Help me apply rof literature positioning to my current project
 name_zh: "《Review of Finance》文献定位"
+description_ar: "استخدمه عند تحديد موقع مخطوطة Review of Finance (RoF) مقابل حدود التمويل — الاستشهاد بالعمل الصحيح من أفضل ثلاث دوريات، واحترام قاعدة RoF الصارمة لمسؤولية المؤلف في الاستشهاد، وتثبيت المساهمة دون مسح مستقل."
 description_zh: "把《Review of Finance》（RoF）稿件钉在金融研究前沿：找到最接近的前三刊文献、遵守该刊严格的作者检索引用责任规范，把相关工作写成定位而非文献综述。"
 examples_zh:
   - "帮我找回 RoF 选题最接近的前沿论文并重写文献定位"
   - "审稿人说 RoF 这个观点已有文献，帮我检查引用有没有遗漏"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات لـ RoF لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات لـ RoF على مشروعي الحالي"
 ---
 
 # Literature Positioning (rof-literature-positioning)

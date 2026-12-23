@@ -1,5 +1,6 @@
 ---
 name: "jmr-review-process"
+name_ar: "عملية المراجعة — JMR"
 description: >-
   Use when understanding how the Journal of Marketing Research (JMR) review process works — initial editorial evaluation and possible desk rejection, double-anonymized review, the EIC-plus-Coeditor domain-routing model, the requirement of two independent reviews to reach a Revise/Accept decision, and how to read a JMR decision letter. Sets expectations; jmr-rebuttal drafts the response.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jmr review process for this task
   - Help me apply jmr review process to my current project
 name_zh: "《Journal of Marketing Research》审稿流程"
+description_ar: "استخدمها لفهم آلية عملية المراجعة في Journal of Marketing Research (JMR) — التقييم التحريري الأولي والرفض المكتبي المحتمل، والمراجعة مزدوجة التعمية، ونموذج توجيه المجالات للمحرر العام والمحرر المشارك، وشرط مراجعتين مستقلتين للوصول إلى قرار مراجعة/قبول، وكيف يُقرأ خطاب قرار JMR. تضبط التوقعات؛ وjmr-rebuttal تصوغ الرد."
 description_zh: "弄清《Journal of Marketing Research》（JMR）的评审机制：主编初评与可能的直接拒稿、双匿名评审、主编加共同主编的领域分流模式、需两位独立审稿意见才能做出返修或录用决定，以及如何读懂决定信。"
 examples_zh:
   - "JMR 的 EIC 和 Coeditor 是怎么分工分流的？我的稿子会经过几轮评审？"
   - "收到 JMR 决定信，帮我解读编辑和审稿人释放的信号"
+examples_ar:
+  - "استخدم عملية المراجعة — JMR لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JMR على مشروعي الحالي"
 ---
 
 # Understanding the JMR Review Process (jmr-review-process)

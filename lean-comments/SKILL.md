@@ -1,17 +1,23 @@
 ---
 name: lean-comments
+name_ar: "تعليقات الشيفرة المقتضبة"
 name_zh: "精益注释"
+description_ar: "يدقق في تعليقات الشيفرة وتوثيق الإعلانات المملوكة للطرف الأول ويكتبها ويحسّنها عبر اللغات. استخدم هذه المهارة عند إضافة التعليقات أو تحريرها أو مراجعتها أو تنظيفها أو تدقيقها، بما في ذلك doc comments وdocstrings وTODO وFIXME وNOTE والتجاوزات وسائر تعليقات المصدر، وكذلك أثناء تعديل الشيفرة وتقرير ما إذا كان التعليق مبررًا أصلًا. الوضع الافتراضي عدم كتابة تعليق إلا إذا حفظ معلومة مهمة غير واضحة لا يمكن استعادتها بمعقولية من الشيفرة أو السياق المجاور في المستودع."
 description: Audits, writes, and refines maintained first-party source-code comments and declaration-level documentation across languages. Use when adding, editing, reviewing, cleaning up, or auditing comments, doc comments, docstrings, TODO, FIXME, NOTE, suppressions, or other source commentary, including while modifying code and deciding whether a comment is warranted at all. Defaults to no comment unless it preserves meaningful, non-obvious information that cannot reasonably be recovered from the code or nearby repository context.
 description_zh: "跨语言审计、撰写和精炼第一方源码注释与声明级文档：默认不加注释，只有当注释保留了无法从代码或仓库上下文合理恢复的、有意义的非显而易见信息时才加。评审或清理注释时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Audit the comments in this module"
   - "Trim these comments to the essentials"
 examples_zh:
   - "审计一下这个模块的注释"
   - "把注释精简到必要的程度"
+examples_ar:
+  - "دقّق في التعليقات الموجودة في هذه الوحدة"
+  - "اختصر هذه التعليقات إلى الضروري فقط"
 author: GitHub
 version: 1.0.0
 tags:

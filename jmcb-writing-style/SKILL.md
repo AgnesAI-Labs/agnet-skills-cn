@@ -1,5 +1,6 @@
 ---
 name: "jmcb-writing-style"
+name_ar: "أسلوب الكتابة — JMCB"
 description: >-
   Use when the prose — abstract, introduction, and the policy framing — is the bottleneck for a Journal of Money, Credit and Banking (JMCB) manuscript. Makes the monetary/banking idea and its policy payoff land for a specialist-but-policy audience; it is a late-stage polish, not a substitute for fixing the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jmcb writing style for this task
   - Help me apply jmcb writing style to my current project
 name_zh: "《Journal of Money, Credit and Banking》写作规范"
+description_ar: "استخدمها عندما يكون النص — الملخص والمقدمة والتأطير السياسي — هو العقبة لمخطوطة Journal of Money, Credit and Banking (JMCB). تجعل الفكرة النقدية/المصرفية ومكسبها السياسي يصلان إلى جمهور متخصص لكنه سياسي؛ إنه صقل متأخر، لا بديل عن إصلاح التحليل."
 description_zh: "后期润色 JMCB 稿件的摘要、引言与政策框架：让货币银行核心想法和政策启示一眼可见，把系数显著写成对传导或监管意味着什么。"
 examples_zh:
   - "帮我重写 JMCB 摘要，让央行或监管者读完知道该怎么看这个结果"
   - "我的引言第三页才给出贡献，帮我按 JMCB 风格改成政策相关文章的语气"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JMCB لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JMCB على مشروعي الحالي"
 ---
 
 # Writing Style (jmcb-writing-style)

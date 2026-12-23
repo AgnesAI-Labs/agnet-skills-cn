@@ -1,5 +1,6 @@
 ---
 name: "micro-artifact-evaluation"
+name_ar: "تقييم قطع MICRO"
 description: >-
   Use when preparing a MICRO artifact for post-acceptance evaluation — packaging simulators, configs, traces, and scripts so evaluators can regenerate the paper's figures, targeting the ACM Available/Functional/Reproducible badges, handling licensed workloads and long simulations, and earning the optional artifact appendix.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use micro artifact evaluation for this task
   - Help me apply micro artifact evaluation to my current project
 name_zh: "MICRO 产物评估"
+description_ar: "استخدمه عند إعداد قطعة أثرية لمؤتمر MICRO لتقييم ما بعد القبول — تجميع المحاكيات والإعدادات والآثار والنصوص ليتمكن المقيّمون من إعادة توليد أشكال الورقة، واستهداف شارات ACM Available/Functional/Reproducible، والتعامل مع أحمال العمل المرخّصة والمحاكيات الطويلة، والحصول على ملحق القطع الأثرية الاختياري."
 description_zh: "为 MICRO 录用论文的产后产物评估做准备，打包模拟器、配置、轨迹和脚本以便评估者复现论文图表，争取 ACM 可用、功能与可复现徽章，处理授权负载和长时模拟，并冲刺可选的产物附录。"
 examples_zh:
   - "帮我为 MICRO 录用论文打包匿名模拟器、配置和脚本冲可复现徽章"
   - "MICRO 产物评估要重跑长时模拟，帮我整理产物清单和运行说明"
+examples_ar:
+  - "استخدم تقييم قطع MICRO لهذه المهمة"
+  - "ساعدني في تطبيق تقييم قطع MICRO على مشروعي الحالي"
 ---
 
 # MICRO Artifact Evaluation

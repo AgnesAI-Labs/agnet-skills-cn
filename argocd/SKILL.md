@@ -1,5 +1,6 @@
 ---
 name: argocd
+name_ar: "Argo CD"
 description: >-
   Argo CD is a declarative GitOps continuous delivery tool that keeps Kubernetes
   clusters in sync with manifests stored in Git. Use when a user asks to install
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - argocd
   - gitops
@@ -22,11 +24,15 @@ examples:
   - Use argocd for this task
   - Help me apply argocd to my current project
 name_zh: "Argo CD GitOps 部署"
+description_ar: "Argo CD أداة تسليم مستمر GitOps تصريحية تبقي عناقيد Kubernetes متزامنة مع ملفات manifest المخزّنة في Git. يُستخدم عندما يطلب المستخدم تثبيت Argo CD أو تعريف موارد Application أو ApplicationSet أو إعداد سياسات المزامنة والموجات أو تقييد الفرق بـ AppProjects أو التراجع عن نشر أو استخدام argocd CLI."
 description_zh: >-
   使用声明式 GitOps 工具 Argo CD 保持 Kubernetes 集群与 Git 中的清单同步，涵盖 Application 与 ApplicationSet 定义、同步策略与波次、项目权限和版本回滚。
 examples_zh:
   - "帮我写一个 Argo CD Application，自动同步这个 Kustomize 应用"
   - "上次发布有问题，帮我用 Argo CD 回滚到上一个版本"
+examples_ar:
+  - "استخدم Argo CD لهذه المهمة"
+  - "ساعدني في تطبيق Argo CD على مشروعي الحالي"
 ---
 
 # Argo CD

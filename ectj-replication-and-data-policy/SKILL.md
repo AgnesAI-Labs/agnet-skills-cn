@@ -1,5 +1,6 @@
 ---
 name: "ectj-replication-and-data-policy"
+name_ar: "سياسة تكرار بيانات Econometrics Journal"
 description: >-
   Use when preparing The Econometrics Journal replication files, README, software versions, data documentation, seeds, proprietary-data exemptions, and OUP Supporting Information package after conditional acceptance or before submission risk review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use ectj replication and data policy for this task
   - Help me apply ectj replication and data policy to my current project
 name_zh: "《The Econometrics Journal》复现包与数据政策"
+description_ar: "استخدمها عند إعداد ملفات تكرار The Econometrics Journal وREADME وإصدارات البرامج وتوثيق البيانات والبذور واستثناءات البيانات الخاصة وحزمة OUP Supporting Information بعد القبول المشروط أو قبل مراجعة مخاطر التقديم."
 description_zh: "在条件录用后或投稿前准备 The Econometrics Journal 的复现材料：README、软件版本、数据文档、随机种子、专有数据豁免说明以及 OUP Supporting Information 打包，满足 RES 的复现政策。"
 examples_zh:
   - "帮我给这篇 EctJ 论文写 README，列清数据、Stata 版本和复现顺序"
   - "我用的是商业数据库不能公开，在 EctJ 里怎么申请数据豁免并在包里写说明？"
+examples_ar:
+  - "استخدم سياسة تكرار بيانات Econometrics Journal لهذه المهمة"
+  - "ساعدني في تطبيق سياسة تكرار بيانات Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Replication And Data Policy

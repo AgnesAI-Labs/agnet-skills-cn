@@ -1,5 +1,6 @@
 ---
 name: devils-advocate
+name_ar: "محامي الشيطان"
 description: >-
   Argues the strongest honest case against a decision, plan, belief, hire,
   pricing move, strategy, or piece of work the user is leaning toward. Steelmans
@@ -19,6 +20,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - devils
   - advocate
@@ -26,11 +28,15 @@ examples:
   - Use devils advocate for this task
   - Help me apply devils advocate to my current project
 name_zh: "魔鬼代言人反驳"
+description_ar: "يدافع عن أقوى حجة صادقة ضد قرار أو خطة أو معتقد أو تعيين أو خطوة تسعير أو استراتيجية أو عمل يميل إليه المستخدم. يقدّم الطرف الآخر بأقوى صورة (steelman)، ويرتّب ثلاثة اعتراضات كحد أقصى حسب العاقبة، ويجري تشريحًا مسبقًا قصيرًا، وينصف ما أصاب المستخدم فيه، وينتهي بما يجب أن يكون صحيحًا لنجاح اختياره. متوازن وودّي، لا يتسم بالخصومة؛ يقول بوضوح عندما يكون الموقف قويًا. استخدمها كلما قال المستخدم «play devil's advocate» أو «argue the other side» أو «poke holes in this» أو «what am I missing» أو «am I making a mistake» أو «talk me out of it» أو «stress-test this idea» أو «tell me why this is a bad idea»، أو طلب دفعًا مضادًا بشأن أمر حسمه غالبًا. تدعم شدة لطيفة ومعتادة وقوية. ليست لاستجواب المتطلبات قبل البناء (grill-the-brief) أو تأليف نقاش متعدد الشخصيات (debate-simulator)."
 description_zh: >-
   对用户倾向的决策、计划或观点提出最强有力的诚实反方论证，按后果排出最多三条反对意见，做简短事前验尸，并说明选择成立需要满足哪些条件，支持不同强度。
 examples_zh:
   - "我打算把产品价格上调 20%，请当魔鬼代言人狠狠反驳我。"
   - "帮我压力测试一下这个招聘决定，看看我可能忽略了什么风险。"
+examples_ar:
+  - "استخدم محامي الشيطان لهذه المهمة"
+  - "ساعدني في تطبيق محامي الشيطان على مشروعي الحالي"
 ---
 
 # Devil's Advocate

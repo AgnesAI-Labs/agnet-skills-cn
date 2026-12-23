@@ -1,5 +1,6 @@
 ---
 name: ibc-building-codes
+name_ar: "أكواد البناء IBC"
 description: >-
   Reference for the US International Building Code (IBC 2024): occupancy groups,
   construction types, height and story limits, means of egress, occupant load
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - ibc
   - building-codes
@@ -22,11 +24,15 @@ examples:
   - Use ibc building codes for this task
   - Help me apply ibc building codes to my current project
 name_zh: "IBC 建筑规范"
+description_ar: "مرجع لقانون البناء الدولي الأمريكي (IBC 2024): مجموعات الإشغال وأنواع الإنشاء وحدود الارتفاع والطوابق ووسائل الخروج وأحمال الإشغال والحدود الدنيا لوحدة السكن، مع مبانٍ سكنية R-2 كحالة مطبّقة. استخدمه عند توليد نماذج مبانٍ متوافقة مع الولايات المتحدة، أو فحص تصميم وفق IBC، أو شرح تصنيفات الإشغال وأنواع الإنشاء."
 description_zh: >-
   美国国际建筑规范 IBC 2024 的参考，涵盖使用类别、建筑类型、高度与层数限制、疏散方式、人员荷载和住宅单元最低要求，可用于生成符合美国规范的建筑模型或校验设计。
 examples_zh:
   - "这套底层餐厅、上面公寓的建筑该归为哪类使用类别，按 IBC 怎么算疏散人数"
   - "帮我核对这栋三层 V-B 型公寓楼是否满足 IBC 2024 的高度和层数限制"
+examples_ar:
+  - "استخدم أكواد البناء IBC لهذه المهمة"
+  - "ساعدني في تطبيق أكواد البناء IBC على مشروعي الحالي"
 ---
 
 # IBC Building Codes Reference

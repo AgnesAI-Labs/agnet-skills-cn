@@ -1,5 +1,6 @@
 ---
 name: homepage-audit
+name_ar: "تدقيق الصفحة الرئيسية"
 description: >-
   Full conversion audit for any homepage or landing page. Use when someone asks
   to "review my homepage," "audit my landing page," "why isn't my page
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - homepage
   - audit
@@ -18,11 +20,15 @@ examples:
   - Use homepage audit for this task
   - Help me apply homepage audit to my current project
 name_zh: "官网首页转化审计"
+description_ar: "تدقيق تحويل شامل لأي صفحة رئيسية أو صفحة هبوط. استخدمه عندما يطلب أحد «راجع صفحتي الرئيسية» أو «دقّق صفحة الهبوط» أو «لماذا لا تحوّل صفحتي» أو «افحص موقعي» أو يريد ملاحظات على صفحته التسويقية. يتطلب URL أو لقطة شاشة قبل المتابعة."
 description_zh: >-
   对任意首页或落地页做完整转化审计，先判断页面类型再按首屏、价值主张、社会证明、文案清晰度和 CTA 等维度打分，输出按影响力排序的改进方案和具体改写。
 examples_zh:
   - "帮我审计这个 SaaS 官网首页为什么转化率低"
   - "给这个落地页打分并给出按优先级排序的文案修改建议"
+examples_ar:
+  - "استخدم تدقيق الصفحة الرئيسية لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق الصفحة الرئيسية على مشروعي الحالي"
 ---
 
 # Homepage Audit

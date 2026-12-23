@@ -1,5 +1,6 @@
 ---
 name: "telnyx-sip-integrations-ruby"
+name_ar: "تكاملات SIP — Ruby SDK"
 description: >-
   Manage call recordings, media storage, Dialogflow integration, and external connections for SIP trunking. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - sip
@@ -17,10 +19,14 @@ examples:
   - Use telnyx sip integrations ruby for this task
   - Help me apply telnyx sip integrations ruby to my current project
 name_zh: "Telnyx SIP 集成（Ruby）"
+description_ar: "أدِر تسجيلات المكالمات وتخزين الوسائط وتكامل Dialogflow والاتصالات الخارجية لـ SIP trunking. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Telnyx Ruby SDK 示例，管理 SIP 中继相关的通话录音、媒体存储、Dialogflow 集成和外部连接（external connections），说明 API Key 读取与错误处理方式。"
 examples_zh:
   - "用 Ruby SDK 配置通话录音和媒体存储"
   - "用 Ruby SDK，把 Dialogflow 集成和外部连接接到 SIP 中继承上"
+examples_ar:
+  - "استخدم تكاملات SIP — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق تكاملات SIP — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

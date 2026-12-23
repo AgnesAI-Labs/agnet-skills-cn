@@ -1,5 +1,6 @@
 ---
 name: "building-threat-feed-aggregation-with-misp"
+name_ar: "تجميع تغذيات التهديد بـ MISP"
 description: >-
   Deploy MISP via Docker and configure feeds from sources like abuse.ch, AlienVault OTX, and CIRCL to aggregate, correlate, and distribute threat intelligence, including automated feed synchronization and STIX/TAXII-based integration with Splunk, Elasticsearch, and SOAR platforms. Use when standing up centralized IOC management or wiring multi-source threat feeds into a SIEM.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - feed
@@ -17,10 +19,14 @@ examples:
   - Use building threat feed aggregation with misp for this task
   - Help me apply building threat feed aggregation with misp to my current project
 name_zh: "MISP 威胁情报源聚合"
+description_ar: "نشر MISP عبر Docker وتهيئة التغذيات من مصادر مثل abuse.ch وAlienVault OTX وCIRCL لتجميع استخبارات التهديد وربطها وتوزيعها، بما في ذلك المزامنة الآلية للتغذيات والتكامل القائم على STIX/TAXII مع Splunk وElasticsearch ومنصات SOAR. تُستخدم عند إقامة إدارة مركزية لـ IOC أو توصيل تغذيات تهديد متعددة المصادر إلى SIEM."
 description_zh: "用 Docker 部署 MISP 并接入 abuse.ch、AlienVault OTX、CIRCL 等情报源，实现威胁情报聚合、关联与分发，支持自动同步及经 STIX/TAXII 对接 Splunk、Elasticsearch 和 SOAR。"
 examples_zh:
   - "用 Docker 搭一套 MISP，把 abuse.ch 和 OTX 的情报源自动同步进来"
   - "把 MISP 里的 IOC 通过 STIX/TAXII 推送到 SIEM，做自动告警匹配"
+examples_ar:
+  - "استخدم تجميع تغذيات التهديد بـ MISP لهذه المهمة"
+  - "ساعدني في تطبيق تجميع تغذيات التهديد بـ MISP على مشروعي الحالي"
 ---
 # Building Threat Feed Aggregation with MISP
 

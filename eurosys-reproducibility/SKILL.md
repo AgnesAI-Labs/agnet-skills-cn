@@ -1,5 +1,6 @@
 ---
 name: "eurosys-reproducibility"
+name_ar: "قابلية التكرار في EuroSys"
 description: >-
   Use when hardening the reproducibility story of a EuroSys paper — recording hardware and software provenance for every number, taming performance variance with repeated runs and dispersion reporting, versioning workloads and traces, and writing an availability statement that survives both double-blind review and the sysartifacts AEC.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use eurosys reproducibility for this task
   - Help me apply eurosys reproducibility to my current project
 name_zh: "EuroSys 可复现性"
+description_ar: "استخدمه عند تقوية قصة قابلية التكرار لورقة EuroSys — تسجيل أصل العتاد والبرمجيات لكل رقم، وتقليل تباين الأداء بتشغيلات متكررة والإبلاغ عن التشتت، ووضع إصدارات لأحمال العمل وآثار التتبع، وكتابة بيان توافر يصمد أمام المراجعة مزدوجة التعمية ولجنة AEC في sysartifacts."
 description_zh: "强化 EuroSys 论文的可复现性叙事：为每个数字记录硬件与软件来源、用重复运行与离散度报告控制性能波动、给工作负载和 trace 做版本管理，并写出经得起双盲评审与 sysartifacts 评估的可用性声明。"
 examples_zh:
   - "EuroSys 实验数据每次跑波动很大，该怎么报告方差和重复次数？"
   - "帮我整理论文的 artifacts availability 声明，能通过 sysartifacts 那种"
+examples_ar:
+  - "استخدم قابلية التكرار في EuroSys لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار في EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Reproducibility

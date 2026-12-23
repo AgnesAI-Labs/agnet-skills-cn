@@ -1,5 +1,6 @@
 ---
 name: react-state-management
+name_ar: "إدارة حالة React"
 description: >-
   Master modern React state management with Redux Toolkit, Zustand, Jotai, and
   React Query. Use when setting up global state, managing server state, or
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - react
   - state
@@ -18,11 +20,15 @@ examples:
   - Use react state management for this task
   - Help me apply react state management to my current project
 name_zh: "React 状态管理"
+description_ar: "أتقن إدارة الحالة الحديثة في React باستخدام Redux Toolkit وZustand وJotai وReact Query. استخدمها عند إعداد الحالة العامة، أو إدارة حالة الخادم، أو الاختيار بين حلول إدارة الحالة."
 description_zh: >-
   现代 React 状态管理方案指南，覆盖 Redux Toolkit、Zustand、Jotai 和 React Query，帮助在全局状态、服务端状态和数据同步之间做选型。
 examples_zh:
   - "我们这个 React 项目该用 Zustand 还是 Redux Toolkit，帮我分析一下"
   - "用 React Query 管理接口数据并实现乐观更新"
+examples_ar:
+  - "استخدم إدارة حالة React لهذه المهمة"
+  - "ساعدني في تطبيق إدارة حالة React على مشروعي الحالي"
 ---
 
 # React State Management

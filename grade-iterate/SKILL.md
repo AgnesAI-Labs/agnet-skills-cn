@@ -1,5 +1,6 @@
 ---
 name: grade-iterate
+name_ar: "تقييم وتحسين الوكلاء"
 description: >-
   Use when a launched managed agent needs grading against a rubric and improving
   ('grade my agent', 'is it good enough'). Builds the outcome with
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cma
   - outcome
@@ -22,11 +24,15 @@ examples:
   - Use grade iterate for this task
   - Help me apply grade iterate to my current project
 name_zh: "智能体评分迭代"
+description_ar: "استخدمه عندما يحتاج وكيل مُدار مُطلق إلى تقييم وفق معايير وتحسين («قيّم وكيلي»، «هل هو جيد بما يكفي»). يبني النتيجة عبر outcome_builder.py، ويقرأ الأحكام عبر verdict_reader.py، ويشغّل تقييمات محجوزة من eval_scaffold.py."
 description_zh: >-
   对已上线的托管智能体按评分标准进行打分，读取判定结果并在有界迭代内改进，支持定义结果、运行保留评估并决定发布、修订或升级。
 examples_zh:
   - "按这份评分标准给我的智能体打分，看看它够不够好、哪里要改。"
   - "这轮评估有几项没通过，分析判定结果并给出下一轮修改建议。"
+examples_ar:
+  - "استخدم تقييم وتحسين الوكلاء لهذه المهمة"
+  - "ساعدني في تطبيق تقييم وتحسين الوكلاء على مشروعي الحالي"
 ---
 
 # Phase 3 — Grade → Iterate (the bounded loop)

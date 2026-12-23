@@ -1,5 +1,6 @@
 ---
 name: react-three-fiber
+name_ar: "React Three Fiber"
 description: >-
   Builds 3D scenes in React with React Three Fiber (R3F), a React renderer for
   Three.js where meshes, lights and cameras are JSX components. Use when a user
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - 3d
   - webgl
@@ -22,11 +24,15 @@ examples:
   - Use react three fiber for this task
   - Help me apply react three fiber to my current project
 name_zh: "React Three Fiber 3D"
+description_ar: "يبني مشاهد ثلاثية الأبعاد في React باستخدام React Three Fiber (R3F)، وهو عارض React لـ Three.js حيث الشبكات والأضواء والكاميرات مكونات JSX. استخدمها عندما يطلب المستخدم إضافة مشهد ثلاثي الأبعاد إلى موقع React أو Next.js، أو بناء مُهيّئ منتج، أو تحميل نموذج GLTF، أو التحريك باستخدام useFrame، أو معالجة النقر والتحويم على كائنات ثلاثية الأبعاد، أو تسريع مشهد R3F بطيء."
 description_zh: >-
   使用 React Three Fiber 在 React 中构建 3D 场景，把 Three.js 的网格、灯光和相机写成 JSX 组件，涵盖 GLTF 模型加载、useFrame 动画和 3D 事件交互。
 examples_zh:
   - "帮我用 React Three Fiber 做一个可旋转的 3D 产品展示模型"
   - "这个 R3F 场景帧率很低，帮我排查渲染性能问题"
+examples_ar:
+  - "استخدم React Three Fiber لهذه المهمة"
+  - "ساعدني في تطبيق React Three Fiber على مشروعي الحالي"
 ---
 
 # React Three Fiber — Declarative Three.js for React

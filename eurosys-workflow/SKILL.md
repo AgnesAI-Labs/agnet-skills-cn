@@ -1,5 +1,6 @@
 ---
 name: "eurosys-workflow"
+name_ar: "سير عمل EuroSys"
 description: >-
   Use when planning a EuroSys campaign end to end — choosing between the spring and fall gates of an edition, backward-scheduling system building and evaluation from the abstract deadline, handling the notification-to-revision-to-resubmission pipeline, and landing camera-ready, artifacts, and April travel for the conference.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use eurosys workflow for this task
   - Help me apply eurosys workflow to my current project
 name_zh: "EuroSys 项目流程"
+description_ar: "استخدمه عند تخطيط حملة EuroSys من البداية إلى النهاية — الاختيار بين بوابتي الربيع والخريف للنسخة، والجدولة العكسية لبناء النظام وتقييمه من موعد الملخص النهائي، والتعامل مع خط أنابيب الإشعار إلى المراجعة إلى إعادة التقديم، وإنجاز النسخة النهائية والمنتجات والسفر إلى المؤتمر في أبريل."
 description_zh: "为 EuroSys 投稿做端到端时间规划：在春秋两轮截稿中取舍、从摘要截止日倒推系统实现与评估、处理录用通知到修改再到重投的流程，并把 camera-ready、artifact 和四月会议出行排进日程。"
 examples_zh:
   - "帮我从 EuroSys 摘要截止日倒排整个投稿计划"
   - "EuroSys 春季和秋季两轮，我该选哪一轮？"
+examples_ar:
+  - "استخدم سير عمل EuroSys لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Workflow

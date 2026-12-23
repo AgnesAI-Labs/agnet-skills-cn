@@ -1,6 +1,8 @@
 ---
 name: agent-owasp-compliance
+name_ar: "امتثال OWASP للوكلاء"
 name_zh: "智能体 OWASP 合规"
+description_ar: "يفحص أي قاعدة شيفرة لوكيل ذكاء اصطناعي مقابل أخطر 10 مخاطر في مبادرة أمان الوكلاء (ASI Top 10) من OWASP. استخدم هذه المهارة عند: تقييم الوضع الأمني لنظام وكيل قبل النشر الإنتاجي؛ إجراء فحص امتثال مقابل معايير OWASP ASI 2026؛ ربط ضوابط الأمان القائمة بالمخاطر الوكيلية العشرة؛ توليد تقرير امتثال لمراجعة أمنية أو تدقيق؛ مقارنة ميزات أمان أطر الوكلاء بالمعيار؛ أو أي طلب مثل «هل وكيلي متوافق مع OWASP؟» أو «افحص امتثال ASI» أو «تدقيق أمان الوكلاء»."
 description: |-
   Check any AI agent codebase against the OWASP Agentic Security Initiative (ASI) Top 10 risks.
   Use this skill when:
@@ -14,12 +16,16 @@ description_zh: "对照 OWASP Agentic Security Initiative 十大风险检查任�
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Is my agent OWASP ASI compliant?"
   - "Map our security controls to the agentic Top 10"
 examples_zh:
   - "我的智能体符合 OWASP ASI 要求吗？"
   - "把我们的安全控制映射到智能体十大风险"
+examples_ar:
+  - "هل وكيلي متوافق مع OWASP ASI؟"
+  - "اربط ضوابطنا الأمنية بأخطر 10 مخاطر وكيلية"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "management-science-cn"
+name_ar: "مجلة «علم الإدارة» الصينية"
 description: >-
   Use when targeting 《管理科学》(Management Science — 哈尔滨工业大学管理学院主办的管理科学与工程类双月刊, 1987 年创刊, 管理科学与工程学会会刊) or deciding whether a Chinese management/management-science manuscript fits this venue. 注意本刊为中文期刊《管理科学》, 与美国 INFORMS 的 Management Science 同名不同刊。Encodes the journal's fit, framing, abstract/length house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - management
   - science
@@ -16,10 +18,14 @@ examples:
   - Use management science cn for this task
   - Help me apply management science cn to my current project
 name_zh: "《管理科学》选刊定位"
+description_ar: "استخدمه عند استهداف مجلة 《管理科学》 (Management Science — مجلة دورية كل شهرين في علوم الإدارة والهندسة الإدارية تصدرها كلية الإدارة بجامعة هاربين للتكنولوجيا، تأسست عام 1987، وهي المجلة الرسمية لجمعية علوم الإدارة وهندسة الإدارة) أو تقرير ما إذا كانت مخطوطة صينية في الإدارة أو علوم الإدارة تناسب هذا المحفل. انتبه: تحمل هذه المجلة الصينية اسم Management Science نفسه الذي تحمله مجلة INFORMS الأمريكية، لكنها مجلة مختلفة. يرمّز ملاءمة المجلة وإطار الصياغة والأسلوب الداخلي للملخص والطول وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "评估中文管理科学与工程稿件是否适合哈尔滨工业大学主办的《管理科学》（与 INFORMS 的同名英文刊不同），考察运营与供应链、决策与风险等方向的模型设定和量化实证门槛、摘要与篇幅体例及拒稿风险。"
 examples_zh:
   - "我这篇供应链优化论文该投哈工大的《管理科学》吗"
   - "帮我确认《管理科学》中文刊的摘要和篇幅要求，再看稿子合不合适"
+examples_ar:
+  - "استخدم مجلة «علم الإدارة» الصينية لهذه المهمة"
+  - "ساعدني في تطبيق مجلة «علم الإدارة» الصينية على مشروعي الحالي"
 ---
 
 # 《管理科学》投稿（management-science-cn）

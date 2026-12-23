@@ -1,5 +1,6 @@
 ---
 name: "usenixsec-review-process"
+name_ar: "عملية المراجعة في USENIX Security"
 description: >-
   Use when reasoning about how a USENIX Security Symposium cycle actually decides — early-reject notifications, multi-round reviewing, the retirement of Major Revision in favor of shepherd-approval acceptances, resubmission restrictions between cycles, and what each notification email means for planning.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - review
@@ -16,10 +18,14 @@ examples:
   - Use usenixsec review process for this task
   - Help me apply usenixsec review process to my current project
 name_zh: "USENIX Security 审稿流程"
+description_ar: "يُستخدم عند تحليل كيفية اتخاذ دورة ندوة USENIX Security لقراراتها فعليًا — إشعارات الرفض المبكر، والمراجعة على عدة جولات، وإلغاء «المراجعة الكبرى» لصالح القبول بموافقة المشرف، وقيود إعادة التقديم بين الدورات، وما يعنيه كل بريد إشعار للتخطيط."
 description_zh: "理清 USENIX Security 一轮投稿实际如何决策：提前拒稿通知、多轮评审、用 shepherd 批准录用取代 Major Revision、跨轮次再投限制，以及每种通知邮件对后续规划意味着什么。"
 examples_zh:
   - "USENIX Security 的 early reject 通知意味着什么，还能改投下一轮吗？"
   - "USENIX Security 取消 Major Revision 后，被拒和 conditional accept 各代表什么？"
+examples_ar:
+  - "استخدم عملية المراجعة في USENIX Security لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Review Process

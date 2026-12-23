@@ -1,5 +1,6 @@
 ---
 name: "edbt-writing-style"
+name_ar: "أسلوب كتابة EDBT"
 description: >-
   Use when revising an EDBT paper for a data-management contribution on the first page, a reproducibly described mechanism, an evaluation that survives a database-systems reviewer, honest scope, and disciplined use of the per-shape page budget (Regular / Experiments-&-Analysis / Vision) in the OpenProceedings template.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - style
@@ -15,10 +17,14 @@ examples:
   - Use edbt writing style for this task
   - Help me apply edbt writing style to my current project
 name_zh: "EDBT 写作规范"
+description_ar: "استخدمها عند مراجعة ورقة EDBT لإسهام إدارة بيانات في الصفحة الأولى، وآلية موصوفة قابلًا للتكرار، وتقييم يصمد أمام مراجع أنظمة قواعد بيانات، ونطاق صادق، واستخدام منضبط لميزانية الصفحات لكل شكل (Regular / Experiments-&-Analysis / Vision) في قالب OpenProceedings."
 description_zh: "按数据库系统审稿人的阅读习惯修改 EDBT 论文：首页就亮出数据管理贡献、用文字把机制描述到可复现、让评估经得起怀疑、诚实界定范围，并在 OpenProceedings 模板下守住各稿件形态的页数纪律。"
 examples_zh:
   - "我的 EDBT 稿子读起来像泛泛的性能宣传，帮我改写成清晰的数据管理贡献"
   - "帮我把 EDBT 论文的机制部分补到别人能照着复现的程度，同时不超页数"
+examples_ar:
+  - "استخدم أسلوب كتابة EDBT لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة EDBT على مشروعي الحالي"
 ---
 
 # EDBT Writing Style

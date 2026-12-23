@@ -1,5 +1,6 @@
 ---
 name: "eer-literature-positioning"
+name_ar: "أدبيات EER"
 description: >-
   Use when the contribution-vs-frontier claim is fuzzy, oversold, or under-cited for a European Economic Review (EER) manuscript spanning any field of economics. Sharpens the gap and the marginal contribution; it does not fix identification or prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use eer literature positioning for this task
   - Help me apply eer literature positioning to my current project
 name_zh: "《European Economic Review》文献定位"
+description_ar: "استخدمها عندما يكون ادعاء الإسهام مقابل الحدود غامضًا أو مبالغًا أو ناقص الاستشهاد لمخطوطة European Economic Review (EER) في أي مجال اقتصادي. تشحذ الفجوة والإسهام الهامشي؛ ولا تصلح التحديد أو النثر."
 description_zh: "收紧或纠偏 European Economic Review 论文中与前沿文献的差异主张：为跨领域的 EER 读者写出广义兴趣钩子加精确前沿增量的两层定位，点名最接近的 3–5 篇文献，并确保单匿名审稿下的引用准确公正。"
 examples_zh:
   - "审稿人说我这篇 EER 论文的贡献写得含糊又像重复，帮我重写引言的定位段"
   - "帮我找出这篇 European Economic Review 稿件直接超越的 3–5 篇文献并说明差异"
+examples_ar:
+  - "استخدم أدبيات EER لهذه المهمة"
+  - "ساعدني في تطبيق أدبيات EER على مشروعي الحالي"
 ---
 
 # Literature Positioning (eer-literature-positioning)

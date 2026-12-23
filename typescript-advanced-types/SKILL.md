@@ -1,5 +1,6 @@
 ---
 name: typescript-advanced-types
+name_ar: "أنواع TypeScript المتقدمة"
 description: >-
   Master TypeScript's advanced type system including generics, conditional
   types, mapped types, template literals, and utility types for building
@@ -12,6 +13,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - typescript
   - advanced
@@ -20,11 +22,15 @@ examples:
   - Use typescript advanced types for this task
   - Help me apply typescript advanced types to my current project
 name_zh: "TypeScript 高级类型"
+description_ar: "أتقن نظام الأنواع المتقدم في TypeScript، بما يشمل الأنواع العامة (generics) والأنواع الشرطية والأنواع المُعيّنة (mapped) والقوالب النصية وأنواع الأدوات لبناء تطبيقات آمنة الأنواع. يُستخدم عند تنفيذ منطق أنواع معقد أو إنشاء أدوات أنواع قابلة لإعادة الاستخدام أو ضمان أمان الأنواع وقت الترجمة في مشاريع TypeScript."
 description_zh: >-
   深入讲解 TypeScript 高级类型系统，包括泛型、条件类型、映射类型、模板字面量类型和工具类型，用于编写类型安全的复杂类型逻辑与可复用类型工具。
 examples_zh:
   - "帮我用条件类型和映射类型写一个能把嵌套对象所有字段变成可选的工具类型"
   - "这个泛型函数的类型推断有问题，帮我检查并优化类型定义"
+examples_ar:
+  - "استخدم أنواع TypeScript المتقدمة لهذه المهمة"
+  - "ساعدني في تطبيق أنواع TypeScript المتقدمة على مشروعي الحالي"
 ---
 
 # TypeScript Advanced Types

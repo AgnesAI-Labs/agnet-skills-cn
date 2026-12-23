@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-management-javascript"
+name_ar: "إدارة الحسابات — JavaScript SDK"
 description: >-
   Manage sub-accounts for reseller and enterprise scenarios. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account management javascript for this task
   - Help me apply telnyx account management javascript to my current project
 name_zh: "Telnyx 子账户管理（JavaScript）"
+description_ar: "أدِر الحسابات الفرعية لسيناريوهات إعادة البيع والمؤسسات. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "用 Telnyx Node.js SDK 管理 Telnyx 子账户，例如为下游客户创建子账户、列出子账户和更新设置。"
 examples_zh:
   - "用 JS SDK 给新客户开通 Telnyx 子账户"
   - "在我后台里列出所有 Telnyx 子账户"
+examples_ar:
+  - "استخدم إدارة الحسابات — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق إدارة الحسابات — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

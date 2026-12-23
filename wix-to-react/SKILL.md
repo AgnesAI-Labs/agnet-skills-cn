@@ -1,5 +1,6 @@
 ---
 name: wix-to-react
+name_ar: "التحويل من Wix إلى React"
 description: >-
   Convert a Wix website into a React or Next.js application. Use when a user
   asks to migrate off Wix, rebuild a Wix site in React, export a Wix site to
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - wix
   - react
@@ -26,11 +28,15 @@ examples:
   - Use wix to react for this task
   - Help me apply wix to react to my current project
 name_zh: "Wix 迁移到 React"
+description_ar: "يحوّل موقع Wix إلى تطبيق React أو Next.js. يُستخدم عندما يطلب المستخدم الترحيل من Wix، أو إعادة بناء موقع Wix في React، أو تصدير موقع Wix إلى شيفرة، أو الإفلات من محرر Wix بلا شيفرة، أو الانتقال من Wix إلى واجهة أمامية مخصصة. لا يمتلك Wix تصدير شيفرة أصليًا، لذا يغطي هذا جرد الموقع، واستخراج المحتوى والتصميم والأصول، وتوليد هيكل تطبيق React/Next.js، وإعادة بناء الصفحات والمكونات، وترحيل الميزات الديناميكية (مجموعات Wix CMS، وStores، وBlog، وForms) — إما بالانتقال الكامل بعيدًا عن Wix أو بإبقاء Wix كواجهة خلفية بلا رأس عبر @wix/sdk. كلمات التفعيل: Wix to React، migrate off Wix، export Wix، Wix to Next.js، rebuild Wix site، Wix headless."
 description_zh: >-
   将 Wix 网站迁移重建为 React 或 Next.js 应用，包括盘点站点、提取内容与设计资源、导出 CMS/商店/博客数据、重建页面组件，也可保留 Wix 作为无头后端。
 examples_zh:
   - "把这个 Wix 官网导出内容并重建为 Next.js 站点"
   - "迁移 Wix 商店数据并接入 @wix/sdk 做无头后端"
+examples_ar:
+  - "استخدم التحويل من Wix إلى React لهذه المهمة"
+  - "ساعدني في تطبيق التحويل من Wix إلى React على مشروعي الحالي"
 ---
 
 # Wix to React

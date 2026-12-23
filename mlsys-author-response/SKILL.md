@@ -1,5 +1,6 @@
 ---
 name: "mlsys-author-response"
+name_ar: "رد المؤلف في MLSys"
 description: >-
   Use when drafting MLSys author responses on OpenReview under the venue's compressed rebuttal window, prioritizing systems-reviewer objections about workload representativeness, baseline tuning, and missing measurements, deciding whether to run new experiments in days, and keeping replies anonymous and decision-focused.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - author
@@ -16,10 +18,14 @@ examples:
   - Use mlsys author response for this task
   - Help me apply mlsys author response to my current project
 name_zh: "MLSys 审稿回复"
+description_ar: "استخدمه عند صياغة ردود مؤلفي MLSys على OpenReview ضمن نافذة الرد المضغوطة للمؤتمر، وإعطاء الأولوية لاعتراضات مراجعي الأنظمة حول تمثيل أحمال العمل وضبط خطوط الأساس والقياسات المفقودة، وتقرير ما إذا تشغّل تجارب جديدة في أيام، وإبقاء الردود مجهولة ومركّزة على القرار."
 description_zh: "在 MLSys 极短的 OpenReview 回复窗口内起草作者答复：优先回应系统审稿人对工作负载代表性、基线调优和缺少测量的质疑，判断几天内能否补跑新实验，保持匿名并聚焦决策。"
 examples_zh:
   - "MLSys 审稿意见出来了，只有四天时间，帮我列出最该回应和补跑的实验"
   - "系统审稿人质疑基线没调好，帮我起草一段简短匿名、有说服力的 MLSys author response"
+examples_ar:
+  - "استخدم رد المؤلف في MLSys لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف في MLSys على مشروعي الحالي"
 ---
 
 # MLSys Author Response

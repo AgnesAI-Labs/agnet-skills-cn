@@ -1,5 +1,6 @@
 ---
 name: "investigating-ransomware-attack-artifacts"
+name_ar: "التحقيق في آثار هجوم الفدية"
 description: >-
   Forensically preserve memory and disk, collect ransom notes and encrypted file samples, and identify the ransomware variant using tools such as ID Ransomware, Volatility, and Chainsaw/Hayabusa to determine the initial access vector and recovery options. Use immediately after discovering ransomware encryption, when scoping the incident forensically, or when documenting evidence for law enforcement and insurance claims.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - attack
@@ -16,10 +18,14 @@ examples:
   - Use investigating ransomware attack artifacts for this task
   - Help me apply investigating ransomware attack artifacts to my current project
 name_zh: "勒索软件攻击取证调查"
+description_ar: "يحافظ جنائيًا على الذاكرة والقرص، ويجمع ملاحظات الفدية وعينات الملفات المشفرة، ويحدد سلالة برامج الفدية باستخدام أدوات مثل ID Ransomware وVolatility وChainsaw/Hayabusa لتحديد متجه الوصول الأولي وخيارات الاستعادة. استخدمه فور اكتشاف تشفير الفدية، أو عند تحديد نطاق الحادثة جنائيًا، أو عند توثيق الأدلة لجهات إنفاذ القانون والمطالبات التأمينية."
 description_zh: "在发现勒索加密后立即保全内存与磁盘证据，收集赎金信和加密文件样本，用 ID Ransomware、Volatility、Chainsaw/Hayabusa 识别勒索软件家族，追踪初始入侵途径并评估解密恢复可能性。"
 examples_zh:
   - "服务器刚中勒索软件，帮我按取证流程保全内存和磁盘证据并识别家族"
   - "用 Volatility 和 Chainsaw 分析勒索攻击现场，查清初始入侵和横向路径"
+examples_ar:
+  - "استخدم التحقيق في آثار هجوم الفدية لهذه المهمة"
+  - "ساعدني في تطبيق التحقيق في آثار هجوم الفدية على مشروعي الحالي"
 ---
 
 # Investigating Ransomware Attack Artifacts

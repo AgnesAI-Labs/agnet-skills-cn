@@ -1,17 +1,23 @@
 ---
 name: diffs
+name_ar: "أداة diffs"
 name_zh: "Diff 产物生成"
+description_ar: "استخدم أداة diffs لإنتاج فروقات حقيقية قابلة للمشاركة (عنوان URL للعارض، أو ملف أثر، أو كليهما) بدل ملخصات التحرير اليدوية."
 description: Use the diffs tool to produce real, shareable diffs (viewer URL, file artifact, or both) instead of manual edit summaries.
 description_zh: "用 diffs 工具产出真实可分享的 diff（查看器 URL、文件产物或两者兼有），替代手写的修改摘要；接受 before/after 文本或统一 patch 字符串。要把修改以 diff 形式展示时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Show these edits as a real diff"
   - "Share a diff URL with the reviewer"
 examples_zh:
   - "把这些修改生成真正的 diff"
   - "给评审人发一个 diff 链接"
+examples_ar:
+  - "اعرض هذه التعديلات كفرق حقيقي"
+  - "شارك عنوان URL لفرق مع المراجع"
 author: OpenClaw
 version: 1.0.0
 tags:

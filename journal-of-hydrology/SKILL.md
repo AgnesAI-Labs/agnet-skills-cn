@@ -1,5 +1,6 @@
 ---
 name: "journal-of-hydrology"
+name_ar: "دليل التقديم إلى مجلة الهيدرولوجيا"
 description: >-
   Use when targeting Journal of Hydrology or deciding whether a hydrology manuscript fits this venue. Encodes the journal's fit, the broad process/observational/applied-hydrology contribution bar, data-and-reproducibility expectations, Elsevier house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - hydrology
@@ -15,10 +17,14 @@ examples:
   - Use journal of hydrology for this task
   - Help me apply journal of hydrology to my current project
 name_zh: "《Journal of Hydrology》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الهيدرولوجيا أو عند تحديد ما إذا كانت مخطوطة في الهيدرولوجيا تناسب هذه المجلة. تضمّن ملاءمة المجلة، ومعيار المساهمة في العمليات والملاحظات والهيدرولوجيا التطبيقية، وتوقعات البيانات وقابلية التكرار، وأسلوب Elsevier، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估水文学稿件是否适合投 Journal of Hydrology，覆盖地表与地下、水文气象、水质、水文建模和观测研究，重视扎实的水文推进与数据可复现性；同时说明该刊与 Water Resources Research 的口径差异、体例和桌拒要点。"
 examples_zh:
   - "这篇流域水文模型稿件适合投 Journal of Hydrology 吗？"
   - "Journal of Hydrology 投稿前检查数据可复现性和格式要求"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة الهيدرولوجيا لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة الهيدرولوجيا على مشروعي الحالي"
 ---
 
 # Journal of Hydrology (journal-of-hydrology)

@@ -1,5 +1,6 @@
 ---
 name: "ssc-abstract-keywords"
+name_ar: "ملخص وكلمات مفتاحية في 《中国社会科学》"
 description: >-
   Use when writing or fixing the abstract and keywords for 《中国社会科学》 (Social Sciences in China) — a ≤300 Chinese-character abstract that leads with the original proposition and contribution (not background), 3–5 keywords, and an aligned high-quality English abstract. Use at the polishing stage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ssc
   - abstract
@@ -16,10 +18,14 @@ examples:
   - Use ssc abstract keywords for this task
   - Help me apply ssc abstract keywords to my current project
 name_zh: "《中国社会科学》摘要与关键词"
+description_ar: "استخدمه عند كتابة أو إصلاح الملخص والكلمات المفتاحية لمجلة 《中国社会科学》(Social Sciences in China) — ملخص صيني ≤300 حرف يبدأ بالمسألة الأصلية والمساهمة (لا بالخلفية)، و3–5 كلمات مفتاحية، وملخص إنجليزي رفيع المستوى متوافق معه. استخدمه في مرحلة الصقل."
 description_zh: "针对《中国社会科学》投稿的摘要与关键词环节，写出 300 字以内、先亮出原创命题与贡献（而非背景铺垫）的中文摘要和 3–5 个关键词，并配一份与中文对齐的高质量英文摘要；适合在打磨定稿阶段使用。"
 examples_zh:
   - "帮我把这篇稿子的摘要改成《中国社会科学》要求的 300 字以内，先讲原创命题"
   - "给我这篇投《中国社会科学》的论文拟 3–5 个关键词，并写一份对应的英文摘要"
+examples_ar:
+  - "استخدم ملخص وكلمات مفتاحية في 《中国社会科学》 لهذه المهمة"
+  - "ساعدني في تطبيق ملخص وكلمات مفتاحية في 《中国社会科学》 على مشروعي الحالي"
 ---
 
 # 摘要与关键词（ssc-abstract-keywords）

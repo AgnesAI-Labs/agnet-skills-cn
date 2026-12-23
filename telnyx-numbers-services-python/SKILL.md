@@ -1,5 +1,6 @@
 ---
 name: "telnyx-numbers-services-python"
+name_ar: "خدمات الأرقام — Python SDK"
 description: >-
   Configure voicemail, voice channels, and emergency (E911) services for your phone numbers. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -17,10 +19,14 @@ examples:
   - Use telnyx numbers services python for this task
   - Help me apply telnyx numbers services python to my current project
 name_zh: "Telnyx 号码增值服务（Python）"
+description_ar: "هيّئ البريد الصوتي وقنوات الصوت وخدمات الطوارئ (E911) لأرقام هاتفك. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "通过 Telnyx Python SDK 为电话号码配置语音信箱（voicemail）、语音通道（voice channels）和紧急呼叫 E911 服务，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
   - "用 Python SDK 给这个号码开通语音信箱和 E911 紧急服务"
   - "用 Python SDK，调整号码的语音通道数量并检查 E911 地址配置"
+examples_ar:
+  - "استخدم خدمات الأرقام — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق خدمات الأرقام — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

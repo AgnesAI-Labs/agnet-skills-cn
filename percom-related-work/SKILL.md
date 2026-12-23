@@ -1,5 +1,6 @@
 ---
 name: "percom-related-work"
+name_ar: "الأعمال ذات الصلة في PerCom"
 description: >-
   Use when positioning an IEEE PerCom submission against the pervasive/ubiquitous-computing literature across PerCom, ACM UbiComp/IMWUT, MobiCom, MobiSys, SenSys, and IPSN, writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind, and handling concurrent, preprint, and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - related
@@ -16,10 +18,14 @@ examples:
   - Use percom related work for this task
   - Help me apply percom related work to my current project
 name_zh: "IEEE PerCom 相关工作"
+description_ar: "استخدمه عند وضع إرسال IEEE PerCom مقابل أدبيات الحوسبة الشاملة/المنتشرة عبر PerCom وACM UbiComp/IMWUT وMobiCom وMobiSys وSenSys وIPSN، وكتابة مقارنة تبرز الفروق أولاً بدلاً من فهرس استشهادات، وإبقاء الاستشهادات الذاتية مزدوجة التعمية، والتعامل مع التداخل المتزامن والمسودات والإصدارات السابقة."
 description_zh: "将 IEEE PerCom 投稿放进普适与泛在计算文献中定位：覆盖 PerCom、UbiComp/IMWUT、MobiCom、MobiSys、SenSys、IPSN，用差异优先的对比取代引文堆砌，保持自引双盲并处理同期、预印本与旧版本重叠问题。"
 examples_zh:
   - "帮我把 PerCom 论文的相关工作改成与每个最接近系统逐条对照差异"
   - "检查我的 PerCom 稿件有没有自引泄露身份或与预印本重复投稿的风险"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في PerCom لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في PerCom على مشروعي الحالي"
 ---
 
 # PerCom Related Work

@@ -1,5 +1,6 @@
 ---
 name: "psychrev-contribution-framing"
+name_ar: "تأطير المساهمة في Psychological Review"
 description: >-
   Use when articulating the theoretical advance of a Psychological Review manuscript — what the field can explain after the paper that it could not before, stated against the specific prior models it improves on. Frames the contribution; it does NOT build the model (psychrev-theory-construction) or position it in the literature (psychrev-literature-positioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psychrev
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use psychrev contribution framing for this task
   - Help me apply psychrev contribution framing to my current project
 name_zh: "《Psychological Review》贡献凝练"
+description_ar: "يُستخدم عند التعبير عن التقدم النظري لمخطوطة Psychological Review — ما يمكن للمجال تفسيره بعد الورقة ولم يستطع قبله، مصوغاً مقابل النماذج السابقة المحددة التي تحسنها. يؤطر المساهمة؛ ولا يبني النموذج (psychrev-theory-construction) أو يضعه في الأدبيات (psychrev-literature-positioning)."
 description_zh: "阐明《Psychological Review》论文的理论推进：相对它所改进的具体既有模型，这篇文章让领域以后能解释哪些此前解释不了的东西。技能帮助你形成清晰的「之前→之后」贡献陈述，不负责构建模型，也不做文献定位。"
 examples_zh:
   - "帮我用一句话说清这篇 Psychological Review 理论相比现有模型到底推进了什么"
   - "审稿人问这篇稿子相比既有理论有什么增量，帮我凝练贡献陈述"
+examples_ar:
+  - "استخدم تأطير المساهمة في Psychological Review لهذه المهمة"
+  - "ساعدني في تطبيق تأطير المساهمة في Psychological Review على مشروعي الحالي"
 ---
 
 # Contribution Framing (psychrev-contribution-framing)

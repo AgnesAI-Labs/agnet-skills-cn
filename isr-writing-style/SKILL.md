@@ -1,5 +1,6 @@
 ---
 name: "isr-writing-style"
+name_ar: "أسلوب كتابة ISR"
 description: >-
   Use when polishing the prose, structure, abstract, and notation of an Information Systems Research (ISR) manuscript — front-loading the IS contribution, writing for a sociotechnical and intradisciplinary readership, keeping the 300-word abstract and double-anonymized text, and following INFORMS author-date style. Late-stage polish; do not invoke while the contribution or identification/proof is still unsettled.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - style
@@ -15,10 +17,14 @@ examples:
   - Use isr writing style for this task
   - Help me apply isr writing style to my current project
 name_zh: "《Information Systems Research》写作风格"
+description_ar: "يُستخدم عند صقل نثر مخطوطة Information Systems Research (ISR) وهيكلها وملخصها وترميزها — تقديم مساهمة نظم المعلومات إلى المقدمة، والكتابة لجمهور اجتماعي-تقني وداخل-تخصصي، والحفاظ على الملخص في 300 كلمة والنص مزدوج التعمية، واتباع أسلوب INFORMS لسنة-المؤلف. صقل متأخر؛ لا تستدعه بينما المساهمة أو التحديد/البرهان غير مستقرين."
 description_zh: "润色 ISR 稿件的文字、结构、摘要和符号：把 IS 贡献前置，面向社会技术与跨学科读者写作，控制 300 词摘要并保持双匿名正文，遵循 INFORMS 作者-年份引用格式；仅适合贡献与识别、证明已定型后的收尾阶段。"
 examples_zh:
   - "帮我按 ISR 的风格重写摘要和引言，把 IS 贡献放到最前面"
   - "解析模型的符号前后不一致，帮我把 ISR 最终稿的符号和行文统一一遍"
+examples_ar:
+  - "استخدم أسلوب كتابة ISR لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ISR على مشروعي الحالي"
 ---
 
 # Writing Style (isr-writing-style)

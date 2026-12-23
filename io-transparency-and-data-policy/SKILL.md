@@ -1,5 +1,6 @@
 ---
 name: "io-transparency-and-data-policy"
+name_ar: "سياسة الشفافية والبيانات لمجلة IO"
 description: >-
   Use when preparing the replication/transparency materials for an International Organization (IO) manuscript. IO's signature requirement is verification BEFORE final acceptance — the editorial staff request data and code at conditional acceptance, IO staff re-run quantitative results and check proofs of formal models, and editors withhold final acceptance until all reported results are confirmed; materials then deposit to the IO Dataverse with a DOI and a Data Availability Statement. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - io
   - transparency
@@ -17,10 +19,14 @@ examples:
   - Use io transparency and data policy for this task
   - Help me apply io transparency and data policy to my current project
 name_zh: "《International Organization》透明与数据政策"
+description_ar: "استخدم عند إعداد مواد التكرار/الشفافية لمخطوطة International Organization (IO). متطلب IO المميز هو التحقق قبل القبول النهائي — يطلب طاقم التحرير البيانات والكود عند القبول المشروط، ويعيد موظفو IO تشغيل النتائج الكمية وفحص براهين النماذج الرسمية، ويحجب المحررون القبول النهائي حتى تأكيد كل النتائج المبلغ عنها؛ ثم تُودع المواد في IO Dataverse مع DOI وبيان توفر البيانات. يجهز الحزمة؛ ولا يعفي من المتطلبات."
 description_zh: "《International Organization》在条件录用后要求作者提交数据与代码，编辑部会重跑定量结果并核验形式模型证明，全部确认后才给最终录用；本技能帮助从分析阶段就按 IO Dataverse、DOI 与数据可用性声明的要求打包材料，并处理无法完全共享数据的合规路径。"
 examples_zh:
   - "我的 IO 稿件拿到条件录用了，编辑部要数据代码，帮我按 IO Dataverse 要求整理复现包"
   - "论文里用了形式模型，IO 编辑部会核验证明，帮我准备需要提交的证明和材料清单"
+examples_ar:
+  - "استخدم سياسة الشفافية والبيانات لمجلة IO لهذه المهمة"
+  - "ساعدني في تطبيق سياسة الشفافية والبيانات لمجلة IO على مشروعي الحالي"
 ---
 
 # Transparency & Data Policy (io-transparency-and-data-policy)

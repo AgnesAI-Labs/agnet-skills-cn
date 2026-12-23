@@ -1,17 +1,23 @@
 ---
 name: azure-search-documents-ts
+name_ar: "Azure AI Search لـ JavaScript"
 name_zh: "AI Search TypeScript"
+description_ar: "بناء تطبيقات البحث باستخدام SDK الخاص بـ Azure AI Search لـ JavaScript (@azure/search-documents). استخدمها عند إنشاء الفهارس أو إدارتها، أو تنفيذ البحث المتجهي/الهجين، أو الترتيب الدلالي، أو بناء استرجاع وكيلي بقواعد المعرفة."
 description: "Build search applications using Azure AI Search SDK for JavaScript (@azure/search-documents). Use when creating/managing indexes, implementing vector/hybrid search, semantic ranking, or building agentic retrieval with knowledge bases."
 description_zh: "用 Azure AI Search JavaScript/TypeScript SDK 构建搜索应用：索引管理、向量/混合检索、语义排序，以及基于知识库的智能体检索。在 Node/TS 中接入搜索时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Create and populate a search index in TS"
   - "Build agentic retrieval on a knowledge base"
 examples_zh:
   - "在 TS 里创建并灌入一个搜索索引"
   - "基于知识库搭一套智能体检索"
+examples_ar:
+  - "أنشئ فهرس بحث واملأه في TS"
+  - "ابنِ استرجاعًا وكيليًا على قاعدة معرفة"
 author: Microsoft
 version: 1.0.0
 tags:

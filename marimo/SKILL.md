@@ -1,5 +1,6 @@
 ---
 name: marimo
+name_ar: "دفاتر Marimo التفاعلية"
 description: >-
   marimo is a reactive Python notebook that is stored as a plain .py file, so it
   diffs cleanly in git, runs as a script, and serves as a web app. Use when a
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - marimo
   - notebook
@@ -24,11 +26,15 @@ examples:
   - Use marimo for this task
   - Help me apply marimo to my current project
 name_zh: "marimo 响应式笔记本"
+description_ar: "marimo دفتر ملاحظات Python تفاعلي يُخزَّن كملف ‎.py عادي، لذلك يقارن بوضوح في git، ويعمل كسكربت، ويُقدَّم كتطبيق ويب. استخدمه عندما يطلب المستخدم «إنشاء دفتر marimo» أو «تحويل دفتر Jupyter إلى marimo» أو «تحويل هذا الدفتر إلى تطبيق» أو «تشغيل دفتر من سطر الأوامر مع وسائط» أو «تصدير دفتر إلى HTML» أو «الاستعلام عن dataframe باستخدام SQL في دفتر». يغطي marimo edit وrun وconvert وexport وcheck وعناصر mo.ui وخلايا SQL."
 description_zh: >-
   使用存储为纯 .py 文件的响应式 Python 笔记本 marimo，支持依赖图自动重算、SQL 单元格、UI 组件、导出 HTML 以及作为脚本或 Web 应用运行。
 examples_zh:
   - "把这份 Jupyter 笔记本转成 marimo，方便在 PR 里审阅"
   - "写个 marimo 应用，用滑块交互查询数据并导出 HTML"
+examples_ar:
+  - "استخدم دفاتر Marimo التفاعلية لهذه المهمة"
+  - "ساعدني في تطبيق دفاتر Marimo التفاعلية على مشروعي الحالي"
 ---
 
 # marimo — reactive Python notebooks stored as plain .py files

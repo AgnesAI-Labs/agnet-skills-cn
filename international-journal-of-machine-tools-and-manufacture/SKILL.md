@@ -1,5 +1,6 @@
 ---
 name: "international-journal-of-machine-tools-and-manufacture"
+name_ar: "المجلة الدولية لآلات التصنيع والتصنيع (IJMTM)"
 description: >-
   Use when targeting the International Journal of Machine Tools and Manufacture (IJMTM) or deciding whether a precision/advanced-manufacturing manuscript fits this venue. Encodes the journal's fit, the manufacturing-science bar combining experiment and modeling, the process-mechanics scope, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - journal
@@ -18,10 +20,14 @@ examples:
   - Use international journal of machine tools and manufacture for this task
   - Help me apply international journal of machine tools and manufacture to my current project
 name_zh: "《International Journal of Machine Tools and Manufacture》期刊匹配"
+description_ar: "استخدمه عند الاستهداف في المجلة الدولية لآلات التصنيع والتصنيع (IJMTM) أو عند تقرير مدى ملاءمة مخطوطة في التصنيع الدقيق/المتقدم لهذه المنصة. يرمّز ملاءمة المجلة ومستوى علوم التصنيع الذي يجمع التجربة والنمذجة ونطاق ميكانيكا العمليات وإعادة التحقق الرسمي من التقديم واستدلالات الرفض الأولي."
 description_zh: "判断精密与先进制造论文是否适合投 International Journal of Machine Tools and Manufacture（IJMTM）：要求制造科学层面的机理解释、实验与建模结合，并核对过程力学范围、官方投稿要求和桌拒风险。"
 examples_zh:
   - "我的切削过程机理论文适合投 IJMTM 吗？"
   - "按 IJMTM 的标准帮我判断这篇工艺优化研究有没有可迁移的制造科学洞见"
+examples_ar:
+  - "استخدم المجلة الدولية لآلات التصنيع والتصنيع (IJMTM) لهذه المهمة"
+  - "ساعدني في تطبيق المجلة الدولية لآلات التصنيع والتصنيع (IJMTM) على مشروعي الحالي"
 ---
 
 # International Journal of Machine Tools and Manufacture (international-journal-of-machine-tools-and-manufacture)

@@ -1,5 +1,6 @@
 ---
 name: "gcb-review-process"
+name_ar: "عملية المراجعة لمجلة GCB"
 description: >-
   Use to understand how a Global Change Biology (GCB) manuscript is judged — high desk-rejection screening for scope and significance, expert single-anonymous peer review with 2–3 reviewers, and the decision categories. Sets expectations and informs preparation; it does not contact editors or predict outcomes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - review
@@ -16,10 +18,14 @@ examples:
   - Use gcb review process for this task
   - Help me apply gcb review process to my current project
 name_zh: "《Global Change Biology》审稿流程"
+description_ar: "يُستخدم لفهم كيفية تقييم مخطوطة Global Change Biology (GCB) — فحص رفض مكتبي صارم للنطاق والأهمية، ومراجعة أقران فردية مجهولة الهوية من قبل خبراء بعدد 2–3 مراجعين، وفئات القرار. يحدد التوقعات ويفيد التحضير؛ ولا يتواصل مع المحررين ولا يتنبأ بالنتائج."
 description_zh: "理解 Global Change Biology 的评审与决策方式：编辑对范围与意义的严格初筛、通常 2–3 位专家的单盲评审及各类决定，帮助投稿前预判桌面拒稿原因和审稿关注点。"
 examples_zh:
   - "GCB 桌面拒稿率很高，我的论文最容易在哪一步被编辑筛掉？"
   - "帮我了解 Global Change Biology 的审稿流程和决定类型"
+examples_ar:
+  - "استخدم عملية المراجعة لمجلة GCB لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة لمجلة GCB على مشروعي الحالي"
 ---
 
 # Review Process (gcb-review-process)

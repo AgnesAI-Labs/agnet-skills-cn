@@ -1,5 +1,6 @@
 ---
 name: "qe-tables-figures"
+name_ar: "جداول وأشكال QE"
 description: >-
   Use when building or auditing tables and figures for a Quantitative Economics (QE) manuscript so exhibits follow QE house rules — no significance asterisks or boldface, standard errors and coverage sets shown, figures/tables placed in-text, and final files as .eps/.jpg. Shapes exhibits; it does not redo the estimation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use qe tables figures for this task
   - Help me apply qe tables figures to my current project
 name_zh: "《Quantitative Economics》图表制作"
+description_ar: "استخدمها عند بناء أو تدقيق الجداول والأشكال لمخطوطة في الاقتصاد الكمي (QE) بحيث تتبع العروض قواعد دار QE — بلا نجوم دلالة أو خط عريض، مع إظهار الأخطاء المعيارية ومجموعات التغطية، ووضع الأشكال/الجداول داخل النص، والملفات النهائية بصيغة .eps/.jpg. تشكّل العروض؛ ولا تعيد التقدير."
 description_zh: "按《Quantitative Economics》（QE）的图表规范制作和检查表格与图：不得用星号或加粗表示显著性，改为报告标准误和置信或覆盖集，图表须排在正文对应位置，终稿提交 LaTeX 源文件配合 .eps/.jpg 图。适合定稿前整改现有图表，不改动估计结果。"
 examples_zh:
   - "按 QE 规范检查我的回归表，把显著性星号和加粗都改成标准误与覆盖集"
   - "QE 终稿的图表要用什么格式排版？帮我把图表挪到正文对应位置"
+examples_ar:
+  - "استخدم جداول وأشكال QE لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال QE على مشروعي الحالي"
 ---
 
 # Tables & Figures (qe-tables-figures)

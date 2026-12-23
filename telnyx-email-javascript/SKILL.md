@@ -1,5 +1,6 @@
 ---
 name: "telnyx-email-javascript"
+name_ar: "البريد الإلكتروني — JavaScript SDK"
 description: >-
   Send transactional email with the Telnyx Node.js SDK: single and batch sends, templates, scheduling, sandbox test sends, delivery status, and sending-domain setup. Use for welcome emails, password resets, receipts, notifications, and other app email from JavaScript or TypeScript.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - email
@@ -16,10 +18,14 @@ examples:
   - Use telnyx email javascript for this task
   - Help me apply telnyx email javascript to my current project
 name_zh: "Telnyx 事务邮件发送（JavaScript）"
+description_ar: "أرسل بريدًا معامليًا باستخدام Telnyx Node.js SDK: الإرسال الفردي والدفعات، والقوالب، والجدولة، وإرسال اختباري في صندوق رمل، وحالة التسليم، وإعداد نطاق الإرسال. استخدمه لرسائل الترحيب، وإعادة تعيين كلمات المرور، والإيصالات، والإشعارات، وغيرها من بريد التطبيقات من JavaScript أو TypeScript."
 description_zh: "用 Telnyx Node.js SDK 发送事务邮件：单封与批量发送、模板、定时投递、沙箱测试发送、投递状态查询和发信域名配置，适合在 JavaScript/TypeScript 应用中发送欢迎邮件、密码重置、回执和通知。"
 examples_zh:
   - "用 Node SDK 给新注册用户发欢迎邮件"
   - "在 TypeScript 项目里用 Telnyx 定时批量发通知邮件"
+examples_ar:
+  - "استخدم البريد الإلكتروني — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق البريد الإلكتروني — JavaScript SDK على مشروعي الحالي"
 ---
 
 # Telnyx Email - JavaScript

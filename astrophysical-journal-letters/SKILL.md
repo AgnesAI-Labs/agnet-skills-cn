@@ -1,5 +1,6 @@
 ---
 name: "astrophysical-journal-letters"
+name_ar: "The Astrophysical Journal Letters"
 description: >-
   Use when targeting The Astrophysical Journal Letters (ApJL) or deciding whether an astrophysics manuscript fits this rapid short-format high-impact venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - astrophysical
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use astrophysical journal letters for this task
   - Help me apply astrophysical journal letters to my current project
 name_zh: "《The Astrophysical Journal Letters》期刊匹配"
+description_ar: "يُستخدم عند استهداف The Astrophysical Journal Letters (ApJL) أو تحديد ما إذا كانت مخطوطة فيزياء فلكية تناسب هذا المنبر السريع القصير الصيغة عالي التأثير. يضم معايير الملاءمة للمجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "判断天体物理稿件是否适合 The Astrophysical Journal Letters 这一 AAS 快速短格式高影响期刊，涵盖时效性与重要性要求、框架塑造、方法证据门槛、期刊风格与桌拒风险。"
 examples_zh:
   - "我这个新瞬变源的发现适合投 ApJL 吗？"
   - "按 ApJL 的短篇幅要求帮我压缩并重写这篇天体物理稿件"
+examples_ar:
+  - "استخدم The Astrophysical Journal Letters لهذه المهمة"
+  - "ساعدني في تطبيق The Astrophysical Journal Letters على مشروعي الحالي"
 ---
 
 # The Astrophysical Journal Letters (astrophysical-journal-letters)

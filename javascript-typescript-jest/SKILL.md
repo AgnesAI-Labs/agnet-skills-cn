@@ -1,17 +1,23 @@
 ---
 name: javascript-typescript-jest
+name_ar: "اختبارات Jest لـ JavaScript وTypeScript"
 name_zh: "Jest 测试实践"
+description_ar: "أفضل الممارسات لكتابة اختبارات JavaScript/TypeScript باستخدام Jest، بما في ذلك استراتيجيات المحاكاة وبنية الاختبار والأنماط الشائعة."
 description: Best practices for writing JavaScript/TypeScript tests using Jest, including mocking strategies, test structure, and common patterns.
 description_zh: "用 Jest 写 JavaScript/TypeScript 测试的最佳实践：Mock 策略、测试结构与命名、组织方式与常见模式。写 JS/TS 单元测试时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Restructure our Jest test suites"
   - "Mock this external API properly"
 examples_zh:
   - "整理一下我们的 Jest 测试结构"
   - "把外部 API 的 Mock 写规范"
+examples_ar:
+  - "أعد تنظيم مجموعات اختبار Jest لدينا"
+  - "حاكِ واجهة API الخارجية هذه بشكل صحيح"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "proceedings-of-the-ieee"
+name_ar: "Proceedings of the IEEE"
 description: >-
   Use when targeting Proceedings of the IEEE or deciding whether an electrical-and-computer-engineering review manuscript fits this venue. Encodes the journal's fit, the comprehensive-and-balanced synthesis bar, the no-primary-results expectation, the invited-vs-unsolicited and tutorial-vs-survey framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - proceedings
   - ieee
@@ -15,10 +17,14 @@ examples:
   - Use proceedings of the ieee for this task
   - Help me apply proceedings of the ieee to my current project
 name_zh: "《Proceedings of the IEEE》投稿定位"
+description_ar: "يُستخدم عند استهداف Proceedings of the IEEE أو تقرير ما إذا كانت مخطوطة مراجعة في الهندسة الكهربائية والحاسوبية تناسب هذا المحفل. يحدّد ملاءمة المجلة ومعيار التوليف الشامل والمتوازن وتوقع عدم وجود نتائج أولية وتأطير المدعو مقابل غير المدعو والبرنامج التعليمي مقابل المسح والأسلوب الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "面向 Proceedings of the IEEE 的投稿定位与选刊判断：该刊只发电气、电子与计算机工程领域的权威综述、调查和教程，要求全面平衡且面向跨子领域读者，不发表原创结果。技能评估稿件是否达到综合综述门槛、是否属于邀稿或投稿、教程与综述的框架差异、体例要求，以及直接拒稿的常见原因。"
 examples_zh:
   - "我这篇综述想投 Proceedings of the IEEE，帮我判断够不够全面平衡、符合它的综述定位"
   - "帮我按 IEEE 会刊的要求重构这篇调查论文的框架，并列出投稿前需要复核的官方要求"
+examples_ar:
+  - "استخدم Proceedings of the IEEE لهذه المهمة"
+  - "ساعدني في تطبيق Proceedings of the IEEE على مشروعي الحالي"
 ---
 
 # Proceedings of the IEEE (proceedings-of-the-ieee)

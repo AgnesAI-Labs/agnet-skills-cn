@@ -1,5 +1,6 @@
 ---
 name: starship
+name_ar: "Starship"
 description: >-
   Starship is a fast cross-shell prompt written in Rust that shows git status,
   language versions, cloud and Kubernetes context, command duration and custom
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - terminal
   - prompt
@@ -23,11 +25,15 @@ examples:
   - Use starship for this task
   - Help me apply starship to my current project
 name_zh: "Starship 终端提示符"
+description_ar: "Starship موجّه طرفية سريع متعدد الأصداف مكتوب بـ Rust يعرض حالة git وإصدارات اللغات وسياق السحابة وKubernetes ومدة الأمر والوحدات المخصصة من ملف TOML واحد، بالشكل نفسه في Bash وZsh وFish وPowerShell وأصداف أخرى. استخدمه عندما يطلب المستخدم تثبيت Starship، أو تخصيص موجّه طرفيته أو تصميم سمة له، أو كتابة starship.toml أو تصحيح أخطائه، أو إضافة وحدة مخصصة، أو معرفة سبب بطء الموجّه، أو استخدام Starship سطر حالة لـ Claude Code."
 description_zh: >-
   Starship 是用 Rust 编写的跨 shell 提示符工具，通过单个 TOML 配置在 Bash、Zsh、Fish、PowerShell 等中一致显示 git 状态、语言版本、云与 Kubernetes 上下文、命令耗时和自定义模块。
 examples_zh:
   - "帮我安装并配置 Starship，让终端提示符显示 git 分支和 Node 版本"
   - "我的 Starship 提示符响应很慢，帮我排查是哪个模块拖慢的"
+examples_ar:
+  - "استخدم Starship لهذه المهمة"
+  - "ساعدني في تطبيق Starship على مشروعي الحالي"
 ---
 
 # Starship — Cross-Shell Prompt

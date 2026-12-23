@@ -1,17 +1,23 @@
 ---
 name: github-codespaces-efficiency
+name_ar: "كفاءة GitHub Codespaces"
 name_zh: "Codespaces 效率"
+description_ar: "دقّق وحسّن كفاءة GitHub Codespaces. استخدم هذه المهارة عندما يريد المستخدم بدء تشغيل أسرع لـ Codespaces أو إنفاقًا أقل على Codespaces أو حاويات devcontainers أصغر أو أجهزة بالحجم المناسب أو ضبط مهلة الخمول أو قصر البناء المسبق على الفروع ذات الاستخدام المستمر."
 description: Audit and improve GitHub Codespaces efficiency. Use this skill when a user wants faster Codespaces startup, lower Codespaces spend, slim devcontainers, right-size machines, tune idle timeout, or scope prebuilds to branches with sustained usage.
 description_zh: "审计并提升 GitHub Codespaces 效率：更快的启动、更低的费用、精简 devcontainer、机型合理配置、闲置超时调整与预构建按需圈定。想优化 Codespaces 体验与成本时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Our Codespaces start too slowly"
   - "Cut our Codespaces spend"
 examples_zh:
   - "我们的 Codespaces 启动太慢了"
   - "把 Codespaces 的费用降下来"
+examples_ar:
+  - "تبدأ Codespaces لدينا ببطء شديد"
+  - "قلّل إنفاقنا على Codespaces"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: utm-link-generator
+name_ar: "مولّد روابط UTM"
 description: >-
   Generates properly tagged UTM links with consistent naming conventions.
   Maintains a UTM registry file (utm-registry.json) to enforce naming
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - utm
   - link
@@ -19,11 +21,15 @@ examples:
   - Use utm link generator for this task
   - Help me apply utm link generator to my current project
 name_zh: "UTM 链接生成"
+description_ar: "يولّد روابط UTM موسومة بشكل صحيح باتفاقيات تسمية متسقة. يحتفظ بملف سجل UTM (utm-registry.json) لفرض اتساق التسمية ومنع التكرار وتوليد روابط قصيرة وإخراج روابط جاهزة للنسخ لـ LinkedIn والبريد الإلكتروني والشبكات الاجتماعية والإعلانات."
 description_zh: >-
   生成符合统一命名规范的 UTM 跟踪链接，通过 utm-registry.json 维护命名治理、避免重复和命名漂移，并输出适用于 LinkedIn、邮件、社交和广告的现成链接。
 examples_zh:
   - "帮我生成一个 LinkedIn 推广链接，并登记到 utm-registry.json 里"
   - "检查一下这次的 UTM 链接命名有没有和注册表里的规范冲突"
+examples_ar:
+  - "استخدم مولّد روابط UTM لهذه المهمة"
+  - "ساعدني في تطبيق مولّد روابط UTM على مشروعي الحالي"
 ---
 
 # UTM Link Generator

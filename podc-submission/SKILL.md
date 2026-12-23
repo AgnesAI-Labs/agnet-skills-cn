@@ -1,5 +1,6 @@
 ---
 name: "podc-submission"
+name_ar: "تقديم PODC"
 description: >-
   Use when auditing an ACM PODC submission for HotCRP readiness, covering the two-step abstract-registration then full-paper deadline, the ACM Master template with the 10-page-merits budget and unbounded full version, lightweight double-blind anonymization, the regular-paper-vs-Brief-Announcement choice, and desk-risk triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use podc submission for this task
   - Help me apply podc submission to my current project
 name_zh: "PODC 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم ACM PODC لجاهزيته في HotCRP، ويغطي الموعد النهائي ذا الخطوتين (تسجيل الملخص ثم الورقة الكاملة)، وقالب ACM Master بميزانية 10 صفحات للمزايا والنسخة الكاملة غير المحدودة، والتعمية المزدوجة الخفيفة، والاختيار بين الورقة العادية والإعلان القصير، وفرز مخاطر الرفض المكتبي قبل موعد AoE."
 description_zh: "在 HotCRP 上传前审计 ACM PODC 投稿：先注册摘要再交全文的两步截止、ACM 模板下 10 页正文预算与不限页完整版、轻双盲匿名、正式论文与 Brief Announcement 的选择，以及 AoE 截止前的直接拒稿排查。"
 examples_zh:
   - "PODC 投稿要交完整版，帮我检查 10 页正文和匿名处理"
   - "摘要注册和全文截稿分别是什么时候？帮我按 PODC 要求做投稿前自查"
+examples_ar:
+  - "استخدم تقديم PODC لهذه المهمة"
+  - "ساعدني في تطبيق تقديم PODC على مشروعي الحالي"
 ---
 
 # PODC Submission

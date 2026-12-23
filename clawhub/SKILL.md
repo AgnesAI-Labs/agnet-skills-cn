@@ -1,17 +1,23 @@
 ---
 name: clawhub
+name_ar: "ClawHub"
 name_zh: "ClawHub 插件市场"
+description_ar: "ابحث في ClawHub عن الإضافات افتراضيًا، أو المهارات وقوالب الوكلاء عند الطلب؛ أضف قوالب؛ ثبّت المهارات أو تحقق منها أو حدّثها أو أزلها أو انشرها أو زامنها."
 description: Search ClawHub for plugins by default, or skills and agent Templates when requested; add Templates; install, verify, update, uninstall, publish, or sync skills.
 description_zh: "在 ClawHub 搜索插件（默认）或技能与智能体模板：安装、验证、更新、卸载、发布与同步。需要查找或管理 ClawHub 资源时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Search ClawHub for a calendar plugin"
   - "Install this skill from ClawHub"
 examples_zh:
   - "在 ClawHub 搜一个日历插件"
   - "从 ClawHub 安装这个技能"
+examples_ar:
+  - "ابحث في ClawHub عن إضافة تقويم"
+  - "ثبّت هذه المهارة من ClawHub"
 author: OpenClaw
 version: 1.0.0
 tags:

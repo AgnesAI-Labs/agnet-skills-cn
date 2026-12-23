@@ -1,5 +1,6 @@
 ---
 name: "hunting-bootkits-in-efi-system-partition"
+name_ar: "صيد Bootkits في قسم EFI"
 description: >-
   Baseline the EFI System Partition and hunt malicious EFI binaries such as ESPecter, BlackLotus, Bootkitty, and Glupteba by mounting the ESP, hashing and verifying boot loaders, scanning with YARA, and flagging anomalous non-EFI files or out-of-band bootloader changes. Use during proactive threat hunts for firmware/bootkit persistence (MITRE ATT&CK T1542.003) or when investigating suspected UEFI-level compromise that survives OS reinstall.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - bootkits
   - efi
@@ -17,10 +19,14 @@ examples:
   - Use hunting bootkits in efi system partition for this task
   - Help me apply hunting bootkits in efi system partition to my current project
 name_zh: "EFI 系统分区 Bootkit 狩猎"
+description_ar: "خذ خط أساس لقسم نظام EFI (ESP) واصطد ثنائيات EFI الخبيثة مثل ESPecter وBlackLotus وBootkitty وGlupteba بتركيب ESP وتجزئة محمّلات الإقلاع والتحقق منها والمسح بـ YARA والإشارة إلى ملفات غير EFI شاذة أو تغييرات محمّل الإقلاع خارج النطاق. استخدمه في عمليات صيد استباقية لثبات البرامج الثابتة/Bootkit (MITRE ATT&CK T1542.003) أو عند التحقيق في اشتباه اختراق بمستوى UEFI يصمد بعد إعادة تثبيت نظام التشغيل."
 description_zh: "对 EFI 系统分区（ESP）做基线测量并猎捕 ESPecter、BlackLotus、Bootkitty、Glupteba 等恶意 EFI 二进制，包括挂载 ESP、哈希校验引导加载程序、YARA 扫描，以及标记异常非 EFI 文件或带外引导修改（MITRE T1542.003）。"
 examples_zh:
   - "挂载这台主机的 EFI 系统分区，用 YARA 和基线哈希扫描有没有 BlackLotus 之类的 Bootkit"
   - "重装系统后仍然怀疑有 UEFI 层持久化，帮我检查 ESP 里的引导文件是否被篡改"
+examples_ar:
+  - "استخدم صيد Bootkits في قسم EFI لهذه المهمة"
+  - "ساعدني في تطبيق صيد Bootkits في قسم EFI على مشروعي الحالي"
 ---
 # Hunting Bootkits in the EFI System Partition
 

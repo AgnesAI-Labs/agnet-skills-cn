@@ -1,5 +1,6 @@
 ---
 name: "facct-submission"
+name_ar: "تقديم FAccT"
 description: >-
   Use when auditing an ACM FAccT submission for OpenReview readiness — the mandatory abstract-registration gate with focus-area selection, the acmart anonymous/review PDF (or ACM Word template), the 14-page (+1 endmatter) budget, mutual anonymity, the required Generative AI Usage Statement and the Ethical Considerations statement, archival vs non-archival choice, the all-authors reviewer sign-up, and desk-reject triage before the deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use facct submission for this task
   - Help me apply facct submission to my current project
 name_zh: "FAccT 投稿检查"
+description_ar: "استخدم عند تدقيق تقديم إلى ACM FAccT للتحقق من جاهزيته على OpenReview — بوابة تسجيل الملخص الإلزامية مع اختيار مجالات التركيز، وملف PDF المجهول/المراجَع وفق acmart (أو قالب ACM Word)، وميزانية 14 صفحة (+1 للخاتمة)، والمجهولية المتبادلة، وبيان استخدام الذكاء الاصطناعي التوليدي المطلوب وبيان الاعتبارات الأخلاقية، واختيار الأرشفة أو عدمها، وتسجيل جميع المؤلفين كمراجعين، وفرز الرفض المكتبي قبل الموعد النهائي."
 description_zh: "上传 OpenReview 前的 FAccT 投稿核查：必须的摘要注册与焦点领域选择、acmart 匿名评审版 PDF、14 页加 1 页尾注的篇幅、相互匿名、必交的生成式 AI 使用声明与伦理考量声明、档案与非档案选择以及全体作者注册审稿。"
 examples_zh:
   - "FAccT 明天截止，帮我检查 OpenReview 投稿的页数和声明"
   - "FAccT 要求的生成式 AI 使用声明和伦理声明该怎么写？"
+examples_ar:
+  - "استخدم تقديم FAccT لهذه المهمة"
+  - "ساعدني في تطبيق تقديم FAccT على مشروعي الحالي"
 ---
 
 # FAccT Submission

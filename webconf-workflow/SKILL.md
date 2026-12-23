@@ -1,5 +1,6 @@
 ---
 name: "webconf-workflow"
+name_ar: "سير عمل مؤتمر WWW"
 description: >-
   Use when planning a team's calendar around the Web Conference (WWW) annual cycle — the autumn abstract/paper deadlines, the holiday-week rebuttal, January decisions, the short-paper and Web4Good fallback windows inside the same edition, venue-volatility contingencies, and rerouting after rejection.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use webconf workflow for this task
   - Help me apply webconf workflow to my current project
 name_zh: "WWW 项目流程"
+description_ar: "يُستخدم عند تخطيط تقويم الفريق حول الدورة السنوية لمؤتمر الويب (WWW) — مواعيد الملخصات والأوراق الخريفية، وردّ الأسبوع العطل، وقرارات يناير، ونوافذ الورقة القصيرة وWeb4Good الاحتياطية داخل الإصدار نفسه، وطوارئ تقلّب المؤتمر، وإعادة التوجيه بعد الرفض."
 description_zh: "围绕 WWW 年度周期安排团队日历：秋季摘要与全文截止、假期周的审稿回复、一月出结果、同一届的短文和 Web4Good 后备窗口、会议时间大幅变动的预案以及被拒后的改投路径。"
 examples_zh:
   - "帮我们组按 WWW 的年度周期排一份投稿日历，把短文和 Web4Good 的后备窗口也标上"
   - "WWW 今年会议时间推迟了十周，出差和经费计划该怎么留余量"
+examples_ar:
+  - "استخدم سير عمل مؤتمر WWW لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل مؤتمر WWW على مشروعي الحالي"
 ---
 
 # Web Conference Workflow

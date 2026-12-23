@@ -5,10 +5,17 @@ description_zh: 数据报告的排版与呈现
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+description_ar: "يحوّل بيانات CSV أو Excel أو JSON إلى صفحة تقرير مرئي مصقولة."
+name_ar: "تقرير البيانات المرئي"
+category_name_ar: "تحليل البيانات"
 examples_zh:
   - 把这份数据做成一份报告
   - 生成一份带图表的月度数据报告
   - 把这个分析结果排版成报告
+examples_ar:
+  - "حوّل هذه البيانات إلى تقرير"
+  - "أنشئ تقرير بيانات شهريًا مع مخططات"
+  - "نسّق هذا التحليل كتقرير"
 examples:
   - Turn this data into a report
   - Generate a monthly data report with charts

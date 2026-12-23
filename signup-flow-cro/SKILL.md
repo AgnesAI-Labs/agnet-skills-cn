@@ -1,5 +1,6 @@
 ---
 name: signup-flow-cro
+name_ar: "تحسين مسار التسجيل"
 description: >-
   Use when signup, registration or trial-start conversion is low or a signup
   flow is being designed. Finds the drop-off step with funnel_drop_analyzer.py
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - signup
   - flow
@@ -18,11 +20,15 @@ examples:
   - Use signup flow cro for this task
   - Help me apply signup flow cro to my current project
 name_zh: "注册流程转化优化"
+description_ar: "يُستخدم عند انخفاض تحويل التسجيل أو إنشاء الحساب أو بدء التجربة، أو عند تصميم مسار تسجيل. يحدد خطوة الانصراف باستخدام funnel_drop_analyzer.py ويزيل الاحتكاك حقلًا بحقل."
 description_zh: >-
   针对注册、登记或试用开通转化率偏低或正在设计注册流程的场景，用漏斗分析定位流失步骤，并逐字段减少表单摩擦以提升完成率。
 examples_zh:
   - "我们的免费试用注册转化率只有 20%，帮我找出流失最严重的步骤"
   - "帮我重新设计注册表单，看看哪些字段可以去掉"
+examples_ar:
+  - "استخدم تحسين مسار التسجيل لهذه المهمة"
+  - "ساعدني في تطبيق تحسين مسار التسجيل على مشروعي الحالي"
 ---
 
 # Signup Flow CRO

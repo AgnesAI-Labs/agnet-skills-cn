@@ -1,5 +1,6 @@
 ---
 name: "focs-topic-selection"
+name_ar: "اختيار موضوع FOCS"
 description: >-
   Use when deciding whether a theoretical-computer-science result belongs at FOCS (IEEE Symposium on Foundations of Computer Science) — testing foundations-level significance, weighing the April deadline against sibling theory venues like STOC, SODA, CCC, ITCS, or CRYPTO, and applying the CFP's broaden-the-reach clause.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use focs topic selection for this task
   - Help me apply focs topic selection to my current project
 name_zh: "FOCS 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كانت نتيجة في علوم الحاسوب النظرية تناسب FOCS (ندوة IEEE لأساسيات علوم الحاسوب) — اختبار أهمية مستوى الأساسيات، وموازنة موعد أبريل مع جهات نظرية شقيقة مثل STOC وSODA وCCC وITCS وCRYPTO، وتطبيق بند توسيع الانتشار في CFP."
 description_zh: "判断理论计算机科学成果是否适合投 FOCS，检验其基础性意义，权衡四月截止时间与 STOC、SODA、CCC、ITCS、CRYPTO 等同类会议，并考虑 CFP 中扩展理论影响范围的条款。"
 examples_zh:
   - "我这个复杂性结果更适合投 FOCS 还是 STOC？"
   - "帮我评估这项理论工作够不够 FOCS 的基础性意义"
+examples_ar:
+  - "استخدم اختيار موضوع FOCS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع FOCS على مشروعي الحالي"
 ---
 
 # FOCS Topic Selection

@@ -1,6 +1,8 @@
 ---
 name: git-guardrails-claude-code
+name_ar: "حواجز Git لـ Claude Code"
 name_zh: Git 危险命令拦截
+description_ar: "إعداد خطافات Claude Code لحظر أوامر git الخطرة (push وreset --hard وclean وbranch -D وغيرها) قبل تنفيذها. يُستخدم عندما يريد المستخدم منع عمليات git المدمّرة، أو إضافة خطافات أمان git، أو حظر git push/reset في Claude Code."
 description: >-
   Set up Claude Code hooks to block dangerous git commands (push, reset
   --hard, clean, branch -D, etc.) before they execute. Use when user wants to
@@ -13,10 +15,15 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我拦住危险的 git 命令
   - 加个 git 安全钩子
   - 别让它直接 push 和重置
+examples_ar:
+  - "احظر أوامر git الخطرة"
+  - "أضف خطافات أمان git"
+  - "امنع push وإعادة التعيين الصارمة"
 examples:
   - Block dangerous git commands
   - Add git safety hooks

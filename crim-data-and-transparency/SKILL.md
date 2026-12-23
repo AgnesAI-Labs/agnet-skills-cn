@@ -1,5 +1,6 @@
 ---
 name: "crim-data-and-transparency"
+name_ar: "بيانات وشفافية علم الجريمة"
 description: >-
   Use when preparing the data, replication, and transparency materials for a Criminology (ASC / Wiley) manuscript — data-availability statements, reproducibility packages, preregistration, and handling restricted criminal-justice data under DUAs. Criminology operates under growing open-science norms (Wiley open-science badges, ICPSR/NACJD archiving). Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - data
@@ -16,10 +18,14 @@ examples:
   - Use crim data and transparency for this task
   - Help me apply crim data and transparency to my current project
 name_zh: "《Criminology》数据与透明"
+description_ar: "استخدمه عند تجهيز مواد البيانات والتكرار والشفافية لمخطوطة Criminology ‏(ASC / Wiley) — بيانات توافر البيانات، وحزم قابلية التكرار، والتسجيل المسبق، والتعامل مع بيانات العدالة الجنائية المقيدة بموجب DUAs. تعمل Criminology وفق أعراف علم مفتوح متنامية (شارات علم مفتوح من Wiley، وأرشفة ICPSR/NACJD). يجهز الحزمة؛ ولا يعفي من المتطلبات."
 description_zh: "为 Criminology 稿件准备数据、复现与透明材料：数据可用性声明、可复现包、预注册，以及在数据使用协议下处理受限刑事司法数据，并说明 Wiley 开放科学徽章与 ICPSR/NACJD 存档惯例。"
 examples_zh:
   - "帮我为 Criminology 论文写数据可用性声明并整理复现包"
   - "我的数据是受 DUA 限制的法院记录，透明材料该怎么处理？"
+examples_ar:
+  - "استخدم بيانات وشفافية علم الجريمة لهذه المهمة"
+  - "ساعدني في تطبيق بيانات وشفافية علم الجريمة على مشروعي الحالي"
 ---
 
 # Data & Transparency (crim-data-and-transparency)

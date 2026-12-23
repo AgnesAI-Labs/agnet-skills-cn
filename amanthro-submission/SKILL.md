@@ -1,5 +1,6 @@
 ---
 name: "amanthro-submission"
+name_ar: "تقديم AA"
 description: >-
   Use when running the final pre-submission preflight for American Anthropologist (AA) via the Research Exchange platform — section selection, anonymization, word/abstract caps, Chicago author-date (free-format accepted), DOIs, ORCID, ethics statement, and figure permissions/alt text. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use amanthro submission for this task
   - Help me apply amanthro submission to my current project
 name_zh: "《American Anthropologist》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم American Anthropologist (AA) عبر منصة Research Exchange — اختيار القسم، وإخفاء الهوية، وحدود الكلمات/الملخص، ونمط شيكاغو (مؤلف-سنة) (يُقبل التنسيق الحر)، وDOIs، وORCID، وبيان الأخلاقيات، وأذونات الأشكال والنص البديل. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 Research Exchange 平台上对 AA 投稿做最终检查：栏目选择、匿名化、字数与摘要上限、Chicago 作者—年份体例（接受自由格式）、DOI、ORCID、伦理声明以及图片授权与替代文本。"
 examples_zh:
   - "明天要投 AA，帮我检查 Research Exchange 上传文件的匿名和伦理声明"
   - "AA 支持自由格式投稿，但图片授权和 ORCID 这些还缺什么"
+examples_ar:
+  - "استخدم تقديم AA لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AA على مشروعي الحالي"
 ---
 
 # Submission Preflight (amanthro-submission)

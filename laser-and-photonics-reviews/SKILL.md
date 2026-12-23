@@ -1,5 +1,6 @@
 ---
 name: "laser-and-photonics-reviews"
+name_ar: "مجلة Laser & Photonics Reviews"
 description: >-
   Use when targeting Laser & Photonics Reviews or deciding whether a laser-physics / photonics review or original-research manuscript fits this venue. Encodes the journal's fit, the synthesis-and-significance bar, review and original-research rigor, house style, the review-vs-primary-research routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - laser
   - photonics
@@ -16,10 +18,14 @@ examples:
   - Use laser and photonics reviews for this task
   - Help me apply laser and photonics reviews to my current project
 name_zh: "《Laser & Photonics Reviews》选刊定位"
+description_ar: "استخدم هذه المهارة عند الاستهداف لمجلة Laser & Photonics Reviews أو عند تحديد ما إذا كانت مخطوطة مراجعة أو بحث أصلي في فيزياء الليزر/الفوتونيات تناسب هذا المنبر. ترمّز ملاءمة المجلة، ومعيار التوليف والأهمية، وصرامة المراجعة والبحث الأصلي، وأسلوب المجلة، والتوجيه بين المراجعة والبحث الأولي، وإعادة الفحص الرسمي قبل التقديم، واستدلالات الرفض من المكتب."
 description_zh: "评估激光物理或光子学综述与原创研究是否适合 Wiley 期刊 Laser & Photonics Reviews，考察其综述导向的定位、综合与重要性门槛、综述与原创研究的严谨度要求和体例，并提示桌拒风险。"
 examples_zh:
   - "我写的量子点激光综述合不合适投 Laser & Photonics Reviews"
   - "帮我判断这篇原创光子器件论文够不够该刊的综述级门槛"
+examples_ar:
+  - "استخدم مجلة Laser & Photonics Reviews لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Laser & Photonics Reviews على مشروعي الحالي"
 ---
 
 # Laser & Photonics Reviews (laser-and-photonics-reviews)

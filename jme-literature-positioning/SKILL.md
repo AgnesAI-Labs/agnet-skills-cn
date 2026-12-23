@@ -1,5 +1,6 @@
 ---
 name: "jme-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JME"
 description: >-
   Use when positioning a Journal of Monetary Economics (JME) manuscript against the monetary-economics and macroeconomics frontier — staking the contribution against monetary-policy, business-cycle, DSGE, intermediation, and expectations literatures without writing a standalone survey.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jme literature positioning for this task
   - Help me apply jme literature positioning to my current project
 name_zh: "《Journal of Monetary Economics》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Monetary Economics (JME) مقابل حدود اقتصاديات النقد والاقتصاد الكلي — بتثبيت المساهمة مقابل أدبيات السياسة النقدية ودورات الأعمال وDSGE والوساطة والتوقعات دون كتابة مسح مستقل."
 description_zh: "将 JME 稿件放到货币经济学与宏观经济学前沿：货币政策传导、商业周期、DSGE、金融中介和预期等文献，明确增量而不写成综述。"
 examples_zh:
   - "帮我写清这篇 JME 稿件相对于已知 DSGE 结果的新意和文献定位"
   - "我的相关工作部分写成了文献综述，帮我改成在货币政策传导文献里表明立场"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JME لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JME على مشروعي الحالي"
 ---
 
 # Literature Positioning (jme-literature-positioning)

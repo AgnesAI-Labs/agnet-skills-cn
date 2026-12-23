@@ -1,5 +1,6 @@
 ---
 name: feature-flag-manager
+name_ar: "مدير أعلام الميزات"
 description: >-
   Designs a self-hosted feature flag system with deterministic user bucketing,
   percentage rollouts, targeting rules and flag lifecycle management. Use when
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - feature-flags
   - rollout
@@ -24,11 +26,15 @@ examples:
   - Use feature flag manager for this task
   - Help me apply feature flag manager to my current project
 name_zh: "功能开关系统设计"
+description_ar: "يصمم نظام أعلام ميزات مستضافاً ذاتياً مع تقسيم مستخدمين حتمي، ونشر جزئي بالنسب، وقواعد استهداف، وإدارة دورة حياة الأعلام. استخدم عندما يذكر المستخدم \"feature flag\" أو \"feature toggle\" أو \"gradual rollout\" أو \"canary release\" أو \"percentage rollout\" أو \"kill switch\" أو \"user bucketing\" أو \"experiment assignment\" أو \"dark launch\". يغطي تقييم الأعلام، والتعيين الحتمي للمستخدمين، وقواعد الاستهداف، وإدارة دورة حياة الأعلام. لتصميم التجارب، انظر ab-test-setup. لتتبع الأحداث، انظر analytics-tracking."
 description_zh: >-
   设计自托管的特性开关系统，涵盖开关定义、基于哈希的确定性用户分桶、按百分比灰度发布、属性定向规则、开关评估流程与生命周期管理，不依赖第三方服务，适合灰度上线、金丝雀发布和 A/B 实验分配。
 examples_zh:
   - "帮我设计一套自托管的特性开关系统，同一个用户每次都要命中同一分组"
   - "给新结算页加个按 5% 比例逐步放量的灰度开关，并支持一键关闭"
+examples_ar:
+  - "استخدم مدير أعلام الميزات لهذه المهمة"
+  - "ساعدني في تطبيق مدير أعلام الميزات على مشروعي الحالي"
 ---
 
 # Feature Flag Manager

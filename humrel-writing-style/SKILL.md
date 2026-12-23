@@ -1,5 +1,6 @@
 ---
 name: "humrel-writing-style"
+name_ar: "أسلوب كتابة Human Relations"
 description: >-
   Use when polishing full-manuscript prose and narrative craft on a Human Relations (HR) manuscript — the reflexive, theoretically-engaged HR voice, intro/abstract, and structure within the 13k cap. Polishes the writing; it does not change the theory or analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - style
@@ -15,10 +17,14 @@ examples:
   - Use humrel writing style for this task
   - Help me apply humrel writing style to my current project
 name_zh: "《Human Relations》写作风格"
+description_ar: "استخدمه عند تلميع نثر المخطوطة الكاملة وصناعة السرد في Human Relations (HR) — صوت HR الانعكاسي والمنشغل نظريًا، والمقدمة/الملخص، والبنية ضمن حد 13k. يصقل الكتابة؛ ولا يغيّر النظرية أو التحليل."
 description_zh: "打磨 Human Relations 全稿的行文与叙事：采用反思性、理论投入的语域，重组引言与摘要，在 13000 词上限内组织文章结构，让写作达到该刊的社科理论气质；不改理论或分析。"
 examples_zh:
   - "我的 HR 稿子写得太像枯燥的定量报告，帮我改成 Human Relations 的理论投入式写法"
   - "帮我重写 Human Relations 文章的摘要和引言，并把全稿压进 13000 词"
+examples_ar:
+  - "استخدم أسلوب كتابة Human Relations لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة Human Relations على مشروعي الحالي"
 ---
 
 # Writing Style & Craft (humrel-writing-style)

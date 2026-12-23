@@ -1,17 +1,23 @@
 ---
 name: stripe-bfcm-dashboard
+name_ar: "لوحة موسم BFCM في Stripe"
 name_zh: "BFCM 销售看板"
+description_ar: "يبني لوحة معلومات لموسم الجمعة السوداء والإثنين الإلكتروني (BFCM) للمدفوعات والعملاء والإيرادات المتكررة من حساب Stripe MCP المتصل، كلوحة مستضافة أو مخرج حيث تدعم أدوات الوكيل ذلك، وإلا كملف HTML واحد. لموسم BFCM 2026 فقط. استخدمه عندما يطلب تاجر لوحة BFCM أو الجمعة السوداء أو الإثنين الإلكتروني أو العطلات أو مبيعات العطلات أو ذروة الموسم، مثل \"ابنِ لي لوحة عطلات\" أو \"ابنِ لي لوحة الإثنين الإلكتروني\"، حتى دون كلمة BFCM."
 description: "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 BFCM season only. Use when a merchant asks for a BFCM, Black Friday, Cyber Monday, holiday, holiday sales, or peak-season dashboard, such as \"build me a holiday dashboard\" or \"build me a Cyber Monday dashboard,\" even without the word BFCM."
 description_zh: "从已连接的 Stripe MCP 账户构建黑五网一（BFCM）季度的支付、客户与订阅收入看板：优先托管看板/产物，否则单 HTML 文件；仅用于 2026 BFCM 季。商家要假日或高峰季看板时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Build me a holiday sales dashboard"
   - "Show our Cyber Monday recurring revenue"
 examples_zh:
   - "给我做一个假日销售看板"
   - "看看网一期间的订阅收入"
+examples_ar:
+  - "ابنِ لي لوحة مبيعات العطلات"
+  - "اعرض إيراداتنا المتكررة للإثنين الإلكتروني"
 author: Stripe
 version: 1.0.0
 tags:

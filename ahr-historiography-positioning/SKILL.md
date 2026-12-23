@@ -1,5 +1,6 @@
 ---
 name: "ahr-historiography-positioning"
+name_ar: "الموقع في التأريخ AHR"
 description: >-
   Use when positioning an American Historical Review (AHR) manuscript within the historiography so it reads as an intervention, not a report. AHR readers are historians across fields who expect you to engage the relevant scholarship and say precisely what you change. Stakes the contribution against prior work; it does not write the literature survey.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - historiography
@@ -16,10 +18,14 @@ examples:
   - Use ahr historiography positioning for this task
   - Help me apply ahr historiography positioning to my current project
 name_zh: "《The American Historical Review》史学史定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة American Historical Review (AHR) في التأريخ بحيث تُقرأ كمداخلة لا كتقرير. قرّاء AHR مؤرخون عبر المجالات يتوقعون منك التفاعل مع البحث ذي الصلة وتحديد ما تغيّره بدقة. يثبت الإسهام مقابل الأعمال السابقة؛ ولا يكتب مسح الأدبيات."
 description_zh: "帮《The American Historical Review》（AHR）稿件在史学史中定位为一次学术介入：说明既有研究如何理解该问题，本文证据为何提出更好的解释，并清晰界定对既有史学的修正。"
 examples_zh:
   - "我的档案发现很有力，但说不清它修正了哪一支史学研究，帮我写史学史定位"
   - "审稿人说我没进入学术对话，引言里的史学史部分该怎么重写？"
+examples_ar:
+  - "استخدم الموقع في التأريخ AHR لهذه المهمة"
+  - "ساعدني في تطبيق الموقع في التأريخ AHR على مشروعي الحالي"
 ---
 
 # Historiography Positioning (ahr-historiography-positioning)

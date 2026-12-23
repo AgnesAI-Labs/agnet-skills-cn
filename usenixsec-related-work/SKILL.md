@@ -1,5 +1,6 @@
 ---
 name: "usenixsec-related-work"
+name_ar: "الأعمال السابقة في USENIX Security"
 description: >-
   Use when positioning a USENIX Security Symposium paper against prior work — covering the Big-Four security venues plus specialty conferences, handling concurrent submissions across the multi-cycle calendar, citing your own work double-blind, and using USENIX's open-access proceedings for verification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - related
@@ -16,10 +18,14 @@ examples:
   - Use usenixsec related work for this task
   - Help me apply usenixsec related work to my current project
 name_zh: "USENIX Security 相关工作"
+description_ar: "يُستخدم عند وضع ورقة ندوة USENIX Security في سياق الأعمال السابقة — تغطية محافل الأمن الأربعة الكبرى إضافة إلى المؤتمرات المتخصصة، والتعامل مع التقديمات المتزامنة عبر التقويم متعدد الدورات، والاستشهاد بعملك الخاص بشكل مزدوج التعمية، واستخدام وقائع USENIX المفتوحة الوصول للتحقق."
 description_zh: "把 USENIX Security 论文放进已有工作版图中：覆盖四大安全会议和专门领域会议，处理多轮投稿周期下的同期工作，双盲引用自己的工作，并利用 USENIX 开放获取论文集核对引用。"
 examples_zh:
   - "帮我审计 USENIX Security 论文对四大安全会议相关工作的覆盖情况"
   - "我的安全论文引用了同期待投工作，双盲和同期投稿该怎么处理？"
+examples_ar:
+  - "استخدم الأعمال السابقة في USENIX Security لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال السابقة في USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Related Work

@@ -1,5 +1,6 @@
 ---
 name: "european-conference-on-information-retrieval"
+name_ar: "مؤتمر ECIR لاسترجاع المعلومات"
 description: >-
   Use when targeting European Conference on Information Retrieval (ECIR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for information retrieval.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - european
   - conference
@@ -17,10 +19,14 @@ examples:
   - Use european conference on information retrieval for this task
   - Help me apply european conference on information retrieval to my current project
 name_zh: "ECIR 会议匹配"
+description_ar: "استخدمه عند استهداف المؤتمر الأوروبي لاسترجاع المعلومات (ECIR) أو تقرير ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، ووضعية الرد، ومخاطر الرفض المكتبي في استرجاع المعلومات."
 description_zh: "评估信息检索稿件与欧洲信息检索会议 ECIR 的匹配度，关注 IR 方法、评测、搜索交互、推荐系统和检索应用等方向，核对是否契合欧洲 IR 社区严谨的评测文化及会议投稿周期。"
 examples_zh:
   - "我的推荐系统论文适合投 ECIR 还是 SIGIR？"
   - "ECIR 审稿人最看重哪些评测指标，我的实验设计够不够？"
+examples_ar:
+  - "استخدم مؤتمر ECIR لاسترجاع المعلومات لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر ECIR لاسترجاع المعلومات على مشروعي الحالي"
 ---
 
 # European Conference on Information Retrieval (ECIR)

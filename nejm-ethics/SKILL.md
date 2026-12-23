@@ -1,5 +1,6 @@
 ---
 name: "nejm-ethics"
+name_ar: "أخلاقيات NEJM"
 description: >-
   Use to confirm clinical ethics and research-integrity requirements for an NEJM submission — IRB/ethics-committee approval and informed consent per the Declaration of Helsinki, ICMJE conflict-of-interest disclosures and authorship criteria, the role-of-the-funding-source statement, and the ICMJE data-sharing statement.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - ethics
@@ -15,10 +17,14 @@ examples:
   - Use nejm ethics for this task
   - Help me apply nejm ethics to my current project
 name_zh: "《The New England Journal of Medicine》伦理合规"
+description_ar: "استخدمه لتأكيد متطلبات الأخلاقيات السريرية والنزاهة البحثية لتقديم NEJM — موافقة IRB/لجنة الأخلاقيات والموافقة المستنيرة وفق إعلان هلسنكي، وإفصاحات تضارب المصالح ومعايير التأليف في ICMJE، وبيان دور مصدر التمويل، وبيان مشاركة البيانات في ICMJE."
 description_zh: "核对投《The New England Journal of Medicine》（NEJM）的临床研究伦理与科研诚信要求：IRB 批准与知情同意、赫尔辛基宣言与 GCP、ICMJE 利益冲突披露和作者资格、资助方角色声明以及数据共享声明。"
 examples_zh:
   - "投稿前帮我核对 NEJM 要求的伦理审批、知情同意和数据共享声明齐不齐"
   - "所有作者都要交 ICMJE 利益冲突表吗？帮我检查 NEJM 的伦理材料"
+examples_ar:
+  - "استخدم أخلاقيات NEJM لهذه المهمة"
+  - "ساعدني في تطبيق أخلاقيات NEJM على مشروعي الحالي"
 ---
 
 # Clinical Ethics & Integrity (nejm-ethics)

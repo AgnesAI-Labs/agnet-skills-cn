@@ -1,5 +1,6 @@
 ---
 name: design-qa
+name_ar: "ضمان جودة التصميم"
 description: >-
   Use when a UI screen, page or component is about to be called done, handed off
   or shipped, or when generated UI looks generic or half-finished. Gates the
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - design
   - qa
@@ -20,11 +22,15 @@ examples:
   - Use design qa for this task
   - Help me apply design qa to my current project
 name_zh: "UI 质量走查"
+description_ar: "استخدمها عندما تكون شاشة أو صفحة أو مكوّن واجهة مستخدم على وشك اعتباره مكتملًا أو تسليمه أو إطلاقه، أو عندما تبدو الواجهة المولّدة عامة أو ناقصة. تفحص النتيجة المعروضة لا ملف التصميم — تجد عناصر تحكم لا تفعل شيئًا، ونصوصًا بديلة، وحلقات تركيز محذوفة، وحالات تحميل/فراغ/خطأ مفقودة، وتباينًا منخفضًا، وأهدافًا صغيرة، وتركيزًا مخفيًا، وإعادة تدفق معطوبة تُقاس في المتصفح الحقيقي، وتشير إلى إعدادات القوالب الافتراضية دون إعاقة بسبب الذوق."
 description_zh: >-
   在界面交付前检查实际渲染结果，发现无响应控件、占位文案、缺失的加载/空/错误状态、对比度不足、过小点击目标和布局错乱等客观缺陷。
 examples_zh:
   - "上线前帮我走查这个页面，看看有没有点不动的按钮和缺失的空状态。"
   - "这个界面看起来半成品，帮我检查焦点样式、对比度和响应式布局。"
+examples_ar:
+  - "استخدم ضمان جودة التصميم لهذه المهمة"
+  - "ساعدني في تطبيق ضمان جودة التصميم على مشروعي الحالي"
 ---
 
 # Design QA

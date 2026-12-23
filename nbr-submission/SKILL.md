@@ -1,5 +1,6 @@
 ---
 name: "nbr-submission"
+name_ar: "تقديم 南开管理评论"
 description: >-
   Use for the pre-submission preflight to 《南开管理评论》 (Nankai Business Review) — checking keyword limits (3–6), manuscript length (1.5–2万字), bilingual title/abstract, numbered reference style (≤60 refs, not Harvard), the required cover letter and CV attachments, the online submission system at nbr.nankai.edu.cn, anonymity, and document hygiene. Use right before submitting; verify every rule against the journal's current 来稿规范说明.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use nbr submission for this task
   - Help me apply nbr submission to my current project
 name_zh: "《南开管理评论》投稿检查"
+description_ar: "استخدمه للفحص المسبق قبل التقديم إلى 《南开管理评论》(Nankai Business Review) — فحص حدود الكلمات المفتاحية (3–6)، وطول المخطوطة (1.5–2万字)، والعنوان/الملخص ثنائي اللغة، وأسلوب المراجع المرقّم (≤60 مرجعًا، لا Harvard)، وخطاب الغلاف والسيرة الذاتية المطلوبين، ونظام التقديم عبر nbr.nankai.edu.cn، والتعمية، ونظافة المستند. استخدمه قبل التقديم مباشرة؛ وتحقّق من كل قاعدة مقابل 来稿规范说明 الحالية للمجلة."
 description_zh: "投稿《南开管理评论》前的提交清单核对：关键词 3–6 个、正文 1.5–2 万字、中英文标题摘要、顺序编号参考文献不超过 60 篇、投稿信和作者简历附件、官网采编系统、匿名与文档规范。"
 examples_zh:
   - "明天投《南开管理评论》，帮我核一遍关键词、字数、参考文献和附件清单"
   - "检查我的稿件有没有在正文出现基金名称，按 nbr.nankai.edu.cn 的要求核对"
+examples_ar:
+  - "استخدم تقديم 南开管理评论 لهذه المهمة"
+  - "ساعدني في تطبيق تقديم 南开管理评论 على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（nbr-submission）

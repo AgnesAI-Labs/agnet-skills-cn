@@ -1,5 +1,6 @@
 ---
 name: renewal-predictor
+name_ar: "متوقع التجديد"
 description: >-
   Predicts client renewal likelihood based on health score signals. Analyzes
   engagement, support, adoption, satisfaction, billing, stakeholder, and usage
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - renewal
   - predictor
@@ -19,11 +21,15 @@ examples:
   - Use renewal predictor for this task
   - Help me apply renewal predictor to my current project
 name_zh: "续约风险预测"
+description_ar: "يتوقع احتمالية تجديد العملاء استنادًا إلى إشارات درجة الصحة. يحلل بيانات التفاعل والدعم والتبني والرضا والفوترة وأصحاب المصلحة والاستخدام لحساب درجة صحة مرجحة (0-100)، وتصنيف مخاطر التجديد، وتوليد خطة عمل مرتبة بالأولوية مع إشارات إنذار مبكر وإجراءات احتفاظ موصى بها."
 description_zh: >-
   根据参与度、支持工单、产品采用、满意度、账单和用量等信号计算 0 到 100 的健康分，预测客户续约可能性、划分风险等级并生成带预警信号的挽留行动计划。
 examples_zh:
   - "帮我评估这几个企业客户的续约风险并排出优先跟进顺序"
   - "根据这份客户健康数据生成续约预测和挽留策略"
+examples_ar:
+  - "استخدم متوقع التجديد لهذه المهمة"
+  - "ساعدني في تطبيق متوقع التجديد على مشروعي الحالي"
 ---
 
 # Renewal Predictor

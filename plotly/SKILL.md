@@ -1,5 +1,6 @@
 ---
 name: plotly
+name_ar: "Plotly"
 description: >-
   Plotly is an open-source charting library that draws interactive charts
   (hover, zoom, pan, export) from Python with plotly.py and Plotly Express, or
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - charts
   - interactive
@@ -24,11 +26,15 @@ examples:
   - Use plotly for this task
   - Help me apply plotly to my current project
 name_zh: "Plotly 交互式图表"
+description_ar: "Plotly مكتبة رسم بياني مفتوحة المصدر ترسم مخططات تفاعلية (تحويم، تكبير، تحريك، تصدير) من Python باستخدام plotly.py وPlotly Express، أو في المتصفح باستخدام plotly.js. استخدمه عندما يطلب المستخدم رسم بيانات بـ Plotly، أو إنشاء مخطط مبعثر أو مخطط خطي أو شريطي أو خريطة حرارية أو خريطة choropleth أو مخطط ثلاثي الأبعاد أو شبكة subplots، أو تصدير مخطط إلى HTML أو PNG، أو بناء لوحة Dash، أو إضافة مخطط إلى تطبيق React باستخدام react-plotly.js، أو إصلاح مخطط تعطّل بعد الترقية إلى plotly.py 6/7 أو plotly.js 3/4."
 description_zh: >-
   Plotly 是开源的交互式绘图库，可通过 plotly.py 与 Plotly Express 在 Python 中，或用 plotly.js 在浏览器里绘制散点图、折线图、热力图、地图和 3D 图，还能导出 HTML 或 PNG 并接入 Dash 仪表板与 React 应用。
 examples_zh:
   - "用 Plotly Express 把这份销售数据画成折线图，并导出成 HTML 和 PNG"
   - "升级到 plotly.js 4 后图表的标题不见了，帮我排查修复"
+examples_ar:
+  - "استخدم Plotly لهذه المهمة"
+  - "ساعدني في تطبيق Plotly على مشروعي الحالي"
 ---
 
 # Plotly — Interactive Scientific Visualization

@@ -1,5 +1,6 @@
 ---
 name: "pods-submission"
+name_ar: "تقديم PODS"
 description: >-
   Use when auditing an ACM PODS research submission for EasyChair readiness, covering the chosen cycle's abstract-then-paper deadlines, the acmsmall[review,anonymous] format and 15-page budget, the at-submission proof appendix, lightweight double-anonymity, the declared conflicts of interest, PACMMOD-track publication, and desk-risk triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use pods submission for this task
   - Help me apply pods submission to my current project
 name_zh: "PODS 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم بحث ACM PODS لجاهزيته في EasyChair، ويغطي مواعيد الدورة المختارة (الملخص ثم الورقة)، وتنسيق acmsmall[review,anonymous] وميزانية 15 صفحة، وملحق البرهان عند التقديم، والسرية المزدوجة الخفيفة، وتضارب المصالح المعلن، والنشر في مسار PACMMOD، وفرز مخاطر الرفض المكتبي قبل موعد AoE."
 description_zh: "上传 EasyChair 前审计 ACM PODS 研究论文投稿：所选投稿周期的摘要与全文截止、acmsmall[review,anonymous] 格式与 15 页预算、随稿件提交的证明附录、轻双盲、利益冲突声明、PACMMOD 出版，以及 AoE 截稿前的桌拒排查。"
 examples_zh:
   - "明天要交 PODS，帮我检查 acmsmall 匿名格式、15 页和证明附录"
   - "PODS 投稿周期有好几轮，帮我确认这轮的摘要和全文截止时间并过一遍清单"
+examples_ar:
+  - "استخدم تقديم PODS لهذه المهمة"
+  - "ساعدني في تطبيق تقديم PODS على مشروعي الحالي"
 ---
 
 # PODS Submission

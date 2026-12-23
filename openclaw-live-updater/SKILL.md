@@ -1,17 +1,23 @@
 ---
 name: openclaw-live-updater
+name_ar: "محدّث OpenClaw المباشر"
 name_zh: "OpenClaw 线上更新"
+description_ar: "لـ macOS LaunchAgent فقط: حدّث نسخة OpenClaw main المباشرة والتطبيق، أو أصلح إخفاقات CI المنسوبة إليه، أو شغّل تحقق إصدار دون نشر."
 description: "macOS LaunchAgent only: update the canonical live OpenClaw main checkout and app, repair attributable CI failures, or run non-publishing release validation."
 description_zh: "仅限 macOS LaunchAgent：更新权威的 live OpenClaw 主检出与应用（agent 只读的部署镜像，保持干净、独立、完整、在 main 上且只 fast-forward），修复可归因的 CI 失败或跑非发布的发布校验。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Update the live OpenClaw checkout"
   - "Repair this CI failure on the live mirror"
 examples_zh:
   - "更新一下 live 的 OpenClaw 检出"
   - "修复 live 镜像上这个 CI 失败"
+examples_ar:
+  - "حدّث نسخة OpenClaw المباشرة"
+  - "أصلح إخفاق CI هذا على النسخة المطابقة المباشرة"
 author: OpenClaw
 version: 1.0.0
 tags:

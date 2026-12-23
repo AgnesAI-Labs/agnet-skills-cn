@@ -1,5 +1,6 @@
 ---
 name: "agsy-writing-style"
+name_ar: "أسلوب الكتابة AgSy"
 description: >-
   Use when drafting or polishing an Agricultural Systems (AgSy) manuscript so it reads clearly for a systems-science audience, follows the journal's format, and meets front-matter requirements (abstract <= 250 words, Highlights, graphical abstract). Research papers run to about 8,000 words (no hard cap). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - style
@@ -15,10 +17,14 @@ examples:
   - Use agsy writing style for this task
   - Help me apply agsy writing style to my current project
 name_zh: "《Agricultural Systems》写作规范"
+description_ar: "يُستخدم عند صياغة أو صقل مخطوطة Agricultural Systems (AgSy) بحيث تُقرأ بوضوح لجمهور علوم الأنظمة، وتتبع صيغة المجلة، وتستوفي متطلبات الصفحات الأولية (ملخص ≤250 كلمة، Highlights، ملخص رسومي). تمتد الأوراق البحثية نحو 8,000 كلمة (بلا حد صارم). يشدّ النثر والصيغة؛ ولا يختلق المحتوى."
 description_zh: "打磨《Agricultural Systems》稿件，使其对农学、建模、经济和环境等系统科学读者清晰可读，满足不超过 250 词摘要、Highlights、图文摘要等前置材料要求，并把正文控制在大约 8000 词。"
 examples_zh:
   - "帮我写一份符合 AgSy 要求的 250 词摘要和三条 Highlights"
   - "AgSy 方法部分太长了，怎么压到 8000 词左右又不丢系统细节？"
+examples_ar:
+  - "استخدم أسلوب الكتابة AgSy لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AgSy على مشروعي الحالي"
 ---
 
 # Writing Style (agsy-writing-style)

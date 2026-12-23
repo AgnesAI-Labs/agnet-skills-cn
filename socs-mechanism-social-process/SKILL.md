@@ -1,5 +1,6 @@
 ---
 name: "socs-mechanism-social-process"
+name_ar: "الآلية والعملية الاجتماعية في 《社会学研究》"
 description: >-
   Use to translate coefficients or fieldwork materials into a social process for 《社会学研究》 (Sociological Studies) — specifying who, via what mechanism, under what structural conditions, forms what social outcome or structure. Use when results stop at significance or at a vivid story without an explicit mechanism.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - mechanism
@@ -17,10 +19,14 @@ examples:
   - Use socs mechanism social process for this task
   - Help me apply socs mechanism social process to my current project
 name_zh: "《社会学研究》社会过程与机制"
+description_ar: "استخدمه لترجمة المعاملات أو مواد العمل الميداني إلى عملية اجتماعية لمجلة 《社会学研究》(Sociological Studies) — تحديد من، وبأي آلية، وتحت أي شروط بنيوية، يشكّل أي نتيجة أو بنية اجتماعية. استخدمه عندما تتوقف النتائج عند الدلالة الإحصائية أو عند قصة حيّة بلا آلية صريحة."
 description_zh: "把回归系数或田野材料翻译成《社会学研究》要求的社会过程：讲清谁作为行动者、在何种结构条件下、经由互动、制度、网络或文化等什么机制，产生何种社会后果并再生产或瓦解何种结构。"
 examples_zh:
   - "我的回归只写了显著，帮我翻译成《社会学研究》要的社会过程解释"
   - "帮我把定性材料里的故事写成有行动者、结构和机制的分析"
+examples_ar:
+  - "استخدم الآلية والعملية الاجتماعية في 《社会学研究》 لهذه المهمة"
+  - "ساعدني في تطبيق الآلية والعملية الاجتماعية في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 社会过程与机制（socs-mechanism-social-process）

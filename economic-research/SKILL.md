@@ -1,5 +1,6 @@
 ---
 name: "economic-research"
+name_ar: "Economic Research Journal"
 description: >-
   Use when targeting 《经济研究》(Economic Research Journal) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, framing, method, house-style, official-submission-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - economic
   - research
@@ -15,10 +17,14 @@ examples:
   - Use economic research for this task
   - Help me apply economic research to my current project
 name_zh: "《经济研究》投稿定位"
+description_ar: "استخدمها عند استهداف Economic Research Journal أو تقرير ما إذا كانت مخطوطة صينية في العلوم الاجتماعية/الاقتصاد/الإدارة تناسب هذه المجلة. تطبّق ملاءمة المجلة، وتأطيرها، والمنهج، والأسلوب الداخلي، والتحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "《经济研究》投稿的快速定位与选刊工具：判断论文的理论贡献、中国问题意识和边际贡献是否成立，并提示识别策略、机制、异质性和表格应交给完整 pack 的 er-* 生命周期技能处理。"
 examples_zh:
   - "我这篇研究中国地方债务的实证论文够不够投《经济研究》的水平？"
   - "帮我按《经济研究》的选题偏好判断这篇稿子的边际贡献，并列出改投方向"
+examples_ar:
+  - "استخدم Economic Research Journal لهذه المهمة"
+  - "ساعدني في تطبيق Economic Research Journal على مشروعي الحالي"
 ---
 
 # 《经济研究》投稿（economic-research）

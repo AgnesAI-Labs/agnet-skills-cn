@@ -1,5 +1,6 @@
 ---
 name: "emnlp-author-response"
+name_ar: "رد مؤلف EMNLP"
 description: >-
   Use when drafting an EMNLP author response in the ACL Rolling Review discussion window — triaging replies by soundness versus excitement, deciding what evidence can be added mid-review, staying anonymous, and writing for the area chair's meta-review and the post-commitment Senior Area Chairs, not the reviewers alone.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - author
@@ -16,10 +18,14 @@ examples:
   - Use emnlp author response for this task
   - Help me apply emnlp author response to my current project
 name_zh: "EMNLP 审稿回复"
+description_ar: "استخدمها عند صياغة رد مؤلف EMNLP في نافذة نقاش ACL Rolling Review — فرز الردود بحسب المتانة مقابل الإثارة، وتقرير الأدلة التي يمكن إضافتها أثناء المراجعة، والبقاء مجهول الهوية، والكتابة لمراجعة رئيس المجال الوصفية ولرؤساء المجالات الكبار بعد الالتزام، لا للمراجعين وحدهم."
 description_zh: "在 ACL Rolling Review 讨论窗口为 EMNLP 起草作者回复：按 soundness 与 excitement 两类评分威胁分诊审稿意见，判断评审中期能补哪些证据，保持匿名，并兼顾编辑的 meta-review 与后续 SAC 的阅读。"
 examples_zh:
   - "ARR 的审稿意见下来了，帮我按 soundness 和 excitement 分类起草 EMNLP 作者回复"
   - "审稿人说基线调参不公平，我能在 ARR 回复期补实验吗？帮我写回复段"
+examples_ar:
+  - "استخدم رد مؤلف EMNLP لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلف EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Author Response

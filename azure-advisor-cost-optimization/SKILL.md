@@ -1,17 +1,23 @@
 ---
 name: azure-advisor-cost-optimization
+name_ar: "تحسين تكاليف Azure Advisor"
 name_zh: "Advisor 闲置资源清理"
+description_ar: "يحلل نتائج التكلفة/الموارد الخاملة في Azure Advisor ويتحقق مسبقًا من سلامة الحذف، بما في ذلك مجموعات الخدمة. متى: «ابحث عن موارد Azure غير مستخدمة» و«ما الموارد التي أدفع مقابلها ولم أعد أستخدمها» و«وفورات الموارد الخاملة» و«وفورات الموارد الخاملة التاريخية» و«هل هذه الموارد الخاملة آمنة للحذف». طلبات التكلفة العامة والفئات الفرعية الأخرى وعبر الفئات تستخدم azure-advisor."
 description: "Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: \"find unused Azure resources\", \"what resources am I paying for but no longer using\", \"idle-resource savings\", \"historical idle-resource savings\", \"are these idle resources safe to delete\". Generic Cost, other subcategories, and cross-category requests use azure-advisor."
 description_zh: "分析 Azure Advisor 的 Cost/IdleResources 发现并预校验删除安全性，找出付费却闲置的资源并估算历史节省。需要清理未使用 Azure 资源时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find unused Azure resources we're paying for"
   - "Are these idle resources safe to delete?"
 examples_zh:
   - "找出我们付费但没在用的 Azure 资源"
   - "这些闲置资源删掉安全吗？"
+examples_ar:
+  - "ابحث عن موارد Azure غير مستخدمة ندفع مقابلها"
+  - "هل هذه الموارد الخاملة آمنة للحذف؟"
 author: Microsoft
 version: 1.0.11
 tags:

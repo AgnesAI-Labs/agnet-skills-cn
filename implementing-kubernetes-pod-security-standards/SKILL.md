@@ -1,5 +1,6 @@
 ---
 name: "implementing-kubernetes-pod-security-standards"
+name_ar: "معايير أمان Pods في Kubernetes"
 description: >-
   Chooses and applies the correct Kubernetes Pod Security Standard (Privileged, Baseline, Restricted) for a workload: what each profile forbids, how to map existing workloads to a profile, which securityContext fields must change, and how to plan a PodSecurityPolicy-to-PSS migration without breaking running pods. Use when deciding which pod security profile a namespace or workload should run under, auditing which workloads would fail Restricted, planning a PSP migration, or mapping pod security posture to a compliance control. Keywords: Pod Security Standards, PSS, Privileged, Baseline, Restricted, securityContext, runAsNonRoot, drop ALL capabilities, seccomp RuntimeDefault, PSP migration. Do not use for configuring the admission controller that enforces these profiles - use implementing-pod-security-admission-controller.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - pod
@@ -17,10 +19,14 @@ examples:
   - Use implementing kubernetes pod security standards for this task
   - Help me apply implementing kubernetes pod security standards to my current project
 name_zh: "Kubernetes Pod 安全标准"
+description_ar: "يختار ويطبق معيار أمان Pods الصحيح في Kubernetes (Privileged، Baseline، Restricted) لحمل عمل: ما يحظره كل ملف تعريف، وكيفية ربط أحمال العمل الحالية بملف تعريف، وأي حقول securityContext يجب تغييرها، وكيفية تخطيط ترحيل PodSecurityPolicy إلى PSS دون كسر Pods العاملة. يُستخدم عند تحديد ملف تعريف أمان Pods الذي يجب أن يعمل به النطاق أو حمل العمل، أو تدقيق أحمال العمل التي ستفشل في Restricted، أو تخطيط ترحيل PSP، أو ربط وضع أمان Pods بضابط امتثال. كلمات مفتاحية: Pod Security Standards، PSS، Privileged، Baseline، Restricted، securityContext، runAsNonRoot، إسقاط جميع القدرات، seccomp RuntimeDefault، ترحيل PSP. لا يُستخدم لإعداد وحدة التحكم في القبول التي تفرض هذه الملفات — استخدم implementing-pod-security-admission-controller."
 description_zh: "判断工作负载应采用哪一档 Kubernetes Pod Security Standard（Privileged、Baseline、Restricted），说明各档位禁止项与需改动的 securityContext 字段，并规划 PSP 到 PSS 迁移。"
 examples_zh:
   - "审计我们所有命名空间的 Pod，看看哪些过不了 Restricted 标准，需要改哪些 securityContext"
   - "从废弃的 PodSecurityPolicy 迁移到 Pod Security Standards，怎么不影响在线服务？"
+examples_ar:
+  - "استخدم معايير أمان Pods في Kubernetes لهذه المهمة"
+  - "ساعدني في تطبيق معايير أمان Pods في Kubernetes على مشروعي الحالي"
 ---
 # Implementing Kubernetes Pod Security Standards
 

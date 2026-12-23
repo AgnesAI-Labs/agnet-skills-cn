@@ -1,5 +1,6 @@
 ---
 name: nats-messaging
+name_ar: "NATS"
 description: >-
   Build distributed messaging systems with NATS — pub/sub, request/reply,
   JetStream persistent messaging, and key-value store. Use when someone asks to
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - messaging
   - pub-sub
@@ -23,11 +25,15 @@ examples:
   - Use nats messaging for this task
   - Help me apply nats messaging to my current project
 name_zh: "NATS 消息系统"
+description_ar: "ابنِ أنظمة تواصل موزعة باستخدام NATS — النشر/الاشتراك، والطلب/الرد، والمراسلة الدائمة JetStream، ومخزن القيمة-المفتاح. استخدمه عندما يطلب شخص «إعداد قائمة رسائل» أو «نظام pub/sub» أو «معمارية قائمة على الأحداث» أو «مراسلة NATS» أو «مراسلة موزعة» أو «تواصل الخدمات المصغّرة» أو «استبدال Kafka/RabbitMQ بشيء أبسط». يغطي NATS الأساسي وJetStream ومخزن KV ومخزن الكائنات."
 description_zh: >-
   轻量高性能的分布式消息系统，支持发布订阅、请求响应、JetStream 持久化消息、键值存储和对象存储，适合微服务通信与事件驱动架构。
 examples_zh:
   - "用 NATS JetStream 搭一个微服务之间的事件驱动消息队列"
   - "把会话数据从 Redis 迁移到 NATS 的 KV 存储"
+examples_ar:
+  - "استخدم NATS لهذه المهمة"
+  - "ساعدني في تطبيق NATS على مشروعي الحالي"
 ---
 
 # NATS Messaging

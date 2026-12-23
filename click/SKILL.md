@@ -1,5 +1,6 @@
 ---
 name: click
+name_ar: "Click"
 description: >-
   Click is the Python library for building command-line tools from decorated
   functions: it parses options and arguments, validates types, prompts for
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - cli
@@ -24,11 +26,15 @@ examples:
   - Use click for this task
   - Help me apply click to my current project
 name_zh: "Click 命令行框架"
+description_ar: "Click مكتبة Python لبناء أدوات سطر أوامر من دوال مزخرفة: تحلل الخيارات والوسائط، وتتحقق من الأنواع، وتطلب القيم الناقصة، وتكتب صفحات --help. تُستخدم عندما يطلب المستخدم «build a Python CLI» أو «add a subcommand» أو «add an option with an environment variable fallback» أو «prompt for a password» أو «test a click command with CliRunner» أو «package a CLI with pyproject.toml scripts» أو «add shell completion». تغطي Click 8.2 إلى 8.5."
 description_zh: >-
   Click 是 Python 命令行库，用装饰器声明选项和参数，自动解析、校验类型、交互提示缺失值并生成 --help，支持子命令组、环境变量回退、Shell 补全和 CliRunner 测试。
 examples_zh:
   - "用 Click 给这个 Python 工具加一个带 --token 选项的子命令"
   - "用 CliRunner 给这个 click 命令写测试，覆盖密码提示和错误退出码"
+examples_ar:
+  - "استخدم Click لهذه المهمة"
+  - "ساعدني في تطبيق Click على مشروعي الحالي"
 ---
 
 # Click — Python command-line interfaces from decorated functions

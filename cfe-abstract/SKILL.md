@@ -1,5 +1,6 @@
 ---
 name: "cfe-abstract"
+name_ar: "ملخص CFE"
 description: >-
   Use when drafting or revising the 中文摘要 or 英文 abstract for a 《财经研究》 (Journal of Finance and Economics) manuscript. 使用时机：摘要写成"提供了新视角"式套话、五句要素（中国现实问题、数据与识别、量化发现、机制异质性、贡献启示）缺句、中英文摘要语义不对齐、或投稿前发现摘要未出现核心数据与识别策略时。Enforces the five-sentence pattern, 逐句打磨对照, 关键词配套, and the empty-significance blacklist.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - abstract
@@ -15,10 +17,14 @@ examples:
   - Use cfe abstract for this task
   - Help me apply cfe abstract to my current project
 name_zh: "《财经研究》摘要写作"
+description_ar: "تُستخدم عند صياغة أو مراجعة 中文摘要 أو الملخص الإنجليزي لمخطوطة 《财经研究》(Journal of Finance and Economics). أوقات الاستخدام: عندما يُكتب الملخص بعبارات نمطية مثل «provides a new perspective»، أو تنقصه جملة من العناصر الخمسة (المشكلة الواقعية الصينية، البيانات والتحديد، النتائج الكمية، الآلية/عدم التجانس، المساهمة/الآثار)، أو يكون الملخصان الصيني والإنجليزي غير متطابقين دلاليًا، أو قبل الإرسال عندما يخلو الملخص من البيانات الأساسية واستراتيجية التحديد. يفرض نمط الجمل الخمس و逐句打磨对照 و关键词配套 والقائمة السوداء للأهمية الفارغة."
 description_zh: "起草或修改《财经研究》的中文摘要与英文 abstract：强制五句要素（中国现实问题、数据与识别、量化发现、机制异质性、贡献启示），逐句打磨并保证中英文语义对齐、关键词配套，清除“提供新视角”式空泛套话。"
 examples_zh:
   - "帮我把《财经研究》的中文摘要改成五句法，并检查中英文是否对齐"
   - "摘要里全是“具有重要意义”，按财经研究的规范重写并配好关键词"
+examples_ar:
+  - "استخدم ملخص CFE لهذه المهمة"
+  - "ساعدني في تطبيق ملخص CFE على مشروعي الحالي"
 ---
 
 # 摘要写作（cfe-abstract）

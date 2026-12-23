@@ -1,5 +1,6 @@
 ---
 name: "tacas-artifact-evaluation"
+name_ar: "تقييم المخرجات في TACAS"
 description: >-
   Use when packaging a TACAS (ETAPS) artifact for the ETAPS Artifact Badges (Available, Functional, Reusable), covering the two-round model (mandatory, PC-parallel evaluation for tool and tool-demo papers vs voluntary post-acceptance evaluation for research and case-study papers), what the AEC checks on the clean evaluation VM, DOI-issuing archives, and evaluator-proof documentation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use tacas artifact evaluation for this task
   - Help me apply tacas artifact evaluation to my current project
 name_zh: "TACAS 产物评估"
+description_ar: "استخدمه عند تجهيز مخرجات TACAS (ETAPS) لشارات مخرجات ETAPS (Available وFunctional وReusable)، ويغطي النموذج ذا الجولتين (إلزامي، بتقييم متوازٍ مع PC لأوراق الأدوات وعروض الأدوات مقابل تقييم طوعي بعد القبول لأوراق البحث ودراسات الحالة)، وما تفحصه AEC على آلة التقييم النظيفة، وأرشيفات إصدار DOI، والوثائق المقاومة للمقيّم."
 description_zh: "为 TACAS（ETAPS）论文打包 ETAPS 制品徽章材料：区分工具类论文与论文、案例类论文的两轮评估（强制并行评审与录用后自愿评估），说明可用、可运行、可复用徽章标准、干净评估虚拟机检查、带 DOI 的归档和写给评审人的文档。"
 examples_zh:
   - "我是 TACAS 工具论文，制品评估和论文评审并行，要准备哪些材料才能拿徽章"
   - "帮我把 TACAS 的 artifact 整理到能在干净虚拟机上跑通并拿到 Reusable 徽章"
+examples_ar:
+  - "استخدم تقييم المخرجات في TACAS لهذه المهمة"
+  - "ساعدني في تطبيق تقييم المخرجات في TACAS على مشروعي الحالي"
 ---
 
 # TACAS Artifact Evaluation

@@ -1,17 +1,23 @@
 ---
 name: django-verification
+name_ar: "التحقق من مشاريع Django"
 name_zh: "Django 发布校验"
+description_ar: "حلقة تحقق لمشاريع Django: الترحيلات، والفحص الثابت، والاختبارات مع التغطية، وفحوص الأمان، وفحوص جاهزية النشر قبل الإصدار أو PR."
 description: "Verification loop for Django projects: migrations, linting, tests with coverage, security scans, and deployment readiness checks before release or PR."
 description_zh: "Django 项目的验证循环：迁移、lint、带覆盖率的测试、安全扫描与部署就绪检查。PR 前、大改动后或部署前使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run the full verification loop before PR"
   - "Check deployment readiness for release"
 examples_zh:
   - "提 PR 之前跑一遍完整校验"
   - "发布前检查一下部署就绪状态"
+examples_ar:
+  - "شغّل حلقة التحقق الكاملة قبل PR"
+  - "تحقق من جاهزية النشر للإصدار"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

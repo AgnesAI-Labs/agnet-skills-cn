@@ -1,5 +1,6 @@
 ---
 name: seog
+name_ar: "SEOG"
 description: >-
   Run local SEO from your terminal via the SEOG MCP server — Google Business
   Profile management, map-pack rank tracking and geo-grid scans, review sync and
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - local-seo
   - google-business-profile
@@ -26,11 +28,15 @@ examples:
   - Use seog for this task
   - Help me apply seog to my current project
 name_zh: "SEOG 本地 SEO"
+description_ar: "يشغّل SEO المحلي من الطرفية عبر خادم SEOG MCP — إدارة Google Business Profile، وتتبع ترتيب map-pack ومسح geo-grid، ومزامنة المراجعات والردود المنشورة إلى Google، وذكاء المنافسين، وفحوصات الظهور والاستشهادات في الذكاء الاصطناعي، وتدقيق الموقع وSearch Console، ومنشورات GBP، وتقارير PDF. يُستخدم عند: ربط وكيل بـ seog.ai، أو تتبع ترتيبات map-pack، أو أتمتة تقارير SEO المحلي، أو مراقبة المنافسين قرب نشاط تجاري، أو الرد على مراجعات Google، أو نشر منشورات Google، أو عندما يذكر المستخدم «SEOG» أو «SEO محلي» أو «map pack» أو «Google Business Profile» أو «مواضع الكلمات المفتاحية» لنشاط تجاري فعلي."
 description_zh: >-
   通过 SEOG MCP 服务在终端执行本地 SEO 工作，包括 Google Business Profile 管理、地图排名追踪与地理网格扫描、Google 评论同步与回复、竞品监测、AI 可见性检查、网站与 Search Console 审计和 PDF 报告。
 examples_zh:
   - "用 SEOG 查一下这家门店在地图包里的排名和周边竞品"
   - "同步一下 Google 评论，并帮我起草几条专业回复"
+examples_ar:
+  - "استخدم SEOG لهذه المهمة"
+  - "ساعدني في تطبيق SEOG على مشروعي الحالي"
 ---
 
 # SEOG — Local SEO via MCP

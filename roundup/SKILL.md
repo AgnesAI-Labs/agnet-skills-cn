@@ -1,17 +1,23 @@
 ---
 name: roundup
+name_ar: "الموجز"
 name_zh: "状态简报生成"
+description_ar: "يولّد إحاطات حالة شخصية عند الطلب. يجلب من مصادر البيانات المضبوطة لديك (GitHub والبريد الإلكتروني وTeams وSlack وغيرها)، ويجمّع بينها، ويصوغ تحديثات بأسلوب تواصلك الخاص لأي جمهور تحدده."
 description: Generate personalized status briefings on demand. Pulls from your configured data sources (GitHub, email, Teams, Slack, and more), synthesizes across them, and drafts updates in your own communication style for any audience you define.
 description_zh: "按需生成个性化的状态简报：从已配置的数据源（GitHub、邮件、Teams、Slack 等）拉取、跨源综合，并按你的沟通风格为指定受众起草更新。要写状态汇报时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Generate my weekly status roundup"
   - "Brief my manager on this sprint"
 examples_zh:
   - "生成我这周的状态简报"
   - "给老板汇总一下这个迭代"
+examples_ar:
+  - "أنشئ موجز حالتي الأسبوعي"
+  - "أخبر مديري عن هذه الدورة"
 author: GitHub
 version: 1.0.0
 tags:

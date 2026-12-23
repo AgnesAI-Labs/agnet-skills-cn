@@ -1,5 +1,6 @@
 ---
 name: heygen-api
+name_ar: "HeyGen API"
 description: >-
   HeyGen API for AI video generation — talking avatar videos, lip-sync, and
   video translation. Use when creating personalized video at scale, AI avatars
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - heygen
   - video-generation
@@ -21,11 +23,15 @@ examples:
   - Use heygen api for this task
   - Help me apply heygen api to my current project
 name_zh: "HeyGen API 视频生成"
+description_ar: "HeyGen API لتوليد الفيديو بالذكاء الاصطناعي — فيديوهات أفاتار ناطقة ومزامنة الشفاه وترجمة الفيديو. استخدمه لإنشاء فيديو مخصص على نطاق واسع، أو أفاتار ذكاء اصطناعي للتسويق، أو خطوط محتوى فيديو مؤتمتة، أو توطين الفيديو مع مزامنة الشفاه بأي لغة."
 description_zh: >-
   使用 HeyGen API 生成 AI 数字人播报视频、声音克隆、带唇形同步的视频翻译和实时虚拟人会话，适合批量个性化营销视频与多语言视频本地化。
 examples_zh:
   - "用 HeyGen API 批量生成带不同名字的个性化销售开场视频"
   - "把这段英文产品视频翻译成中文并做唇形同步"
+examples_ar:
+  - "استخدم HeyGen API لهذه المهمة"
+  - "ساعدني في تطبيق HeyGen API على مشروعي الحالي"
 ---
 
 # HeyGen API

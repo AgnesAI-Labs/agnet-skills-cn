@@ -1,5 +1,6 @@
 ---
 name: "telnyx-sip-integrations-javascript"
+name_ar: "تكاملات SIP — JavaScript SDK"
 description: >-
   Manage call recordings, media storage, Dialogflow integration, and external connections for SIP trunking. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - sip
@@ -17,10 +19,14 @@ examples:
   - Use telnyx sip integrations javascript for this task
   - Help me apply telnyx sip integrations javascript to my current project
 name_zh: "Telnyx SIP 集成（JavaScript）"
+description_ar: "أدِر تسجيلات المكالمات وتخزين الوسائط وتكامل Dialogflow والاتصالات الخارجية لـ SIP trunking. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "使用 Telnyx JavaScript SDK 管理 SIP 中继相关的通话录音、媒体存储、Dialogflow 集成和外部连接（external connections），含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
   - "用 JavaScript SDK 配置通话录音和媒体存储"
   - "用 JavaScript SDK，把 Dialogflow 集成和外部连接接到 SIP 中继承上"
+examples_ar:
+  - "استخدم تكاملات SIP — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق تكاملات SIP — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

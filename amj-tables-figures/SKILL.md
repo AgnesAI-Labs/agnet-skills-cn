@@ -1,5 +1,6 @@
 ---
 name: "amj-tables-figures"
+name_ar: "جداول ورسوم AMJ"
 description: >-
   Use when building or cleaning the tables and figures for an Academy of Management Journal (AMJ) manuscript — correlation tables, regression/SEM/HLM result tables, the theoretical-model figure, and interaction plots in AOM house style. Finalizes exhibits; it does not run the analysis (amj-data-analysis) or frame the contribution (amj-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use amj tables figures for this task
   - Help me apply amj tables figures to my current project
 name_zh: "《Academy of Management Journal》图表制作"
+description_ar: "يُستخدم عند بناء أو تنظيف الجداول والرسوم لمخطوطة Academy of Management Journal (AMJ) — جداول الارتباط، وجداول نتائج الانحدار/SEM/HLM، وشكل النموذج النظري، ومخططات التفاعل بأسلوب AOM الداخلي. ينهي المعروضات؛ ولا ينفّذ التحليل (amj-data-analysis) أو يؤطّر الإسهام (amj-contribution-framing)."
 description_zh: "构建和清理 AMJ 稿件的图表，包括相关系数表、回归/SEM/HLM 结果表、理论模型图和交互效应图，并统一到 AOM 体例；不负责运行分析。"
 examples_zh:
   - "我的结果表太乱、小数位不一致，帮我按 AMJ 体例整理相关系数表和回归表"
   - "交互效应只在正文里写了没画图，帮我出图并画理论模型图"
+examples_ar:
+  - "استخدم جداول ورسوم AMJ لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم AMJ على مشروعي الحالي"
 ---
 
 # Tables & Figures (amj-tables-figures)

@@ -1,5 +1,6 @@
 ---
 name: firebase
+name_ar: "منصة Firebase"
 description: >-
   Expert guidance for Firebase, Google's platform for building and scaling web
   and mobile applications. Helps developers set up authentication,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - baas
   - google
@@ -21,11 +23,15 @@ examples:
   - Use firebase for this task
   - Help me apply firebase to my current project
 name_zh: "Firebase 应用开发"
+description_ar: "إرشاد خبير لـ Firebase، منصة Google لبناء وتوسيع تطبيقات الويب والجوال. يساعد المطورين على إعداد المصادقة وFirestore/Realtime Database وCloud Functions والاستضافة والتخزين والتحليلات باستخدام SDK وCLI الخاصين بـ Firebase."
 description_zh: >-
   围绕 Google Firebase 平台构建和扩展 Web 与移动应用，涵盖身份认证、Firestore 与 Realtime Database、安全规则、Cloud Functions、托管、存储和分析的 SDK 与 CLI 用法。
 examples_zh:
   - "帮我给这个应用接入 Firebase 认证，并写一份 Firestore 安全规则"
   - "用 Firebase 云函数实现一个点赞帖子的可调用接口"
+examples_ar:
+  - "استخدم منصة Firebase لهذه المهمة"
+  - "ساعدني في تطبيق منصة Firebase على مشروعي الحالي"
 ---
 
 # Firebase — Google's Backend-as-a-Service

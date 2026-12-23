@@ -1,5 +1,6 @@
 ---
 name: "jeem-theory-model"
+name_ar: "النظرية والنموذج — JEEM"
 description: >-
   Use when a Journal of Environmental Economics and Management (JEEM) manuscript needs a resource/pollution-control or dynamic-resource model that earns its place — generating a testable comparative static or a policy-relevant welfare expression, not decorating an empirical result. Sharpens the model; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jeem theory model for this task
   - Help me apply jeem theory model to my current project
 name_zh: "《Journal of Environmental Economics and Management》理论模型"
+description_ar: "استخدمها عندما تحتاج مخطوطة Journal of Environmental Economics and Management (JEEM) إلى نموذج موارد/مكافحة تلوث أو نموذج موارد ديناميكي يستحق مكانه — يولّد إحصاءً مقارنًا قابلًا للاختبار أو تعبير رفاهية ذا صلة بالسياسة، لا يزيّن نتيجة تجريبية. تصقل النموذج؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "让 JEEM 稿件中的污染控制或动态资源模型真正干活：给出可检验的比较静态、把简化式估计转成福利或最优政策表达式，或揭示泄漏、规避与动态调整等机制。"
 examples_zh:
   - "审稿人问模型有什么用，帮我强化渔业动态模型的比较静态和福利含义"
   - "帮我把这个减排模型和实证估计衔接成有效政策工具的表达式"
+examples_ar:
+  - "استخدم النظرية والنموذج — JEEM لهذه المهمة"
+  - "ساعدني في تطبيق النظرية والنموذج — JEEM على مشروعي الحالي"
 ---
 
 # Theory and Model Craft (jeem-theory-model)

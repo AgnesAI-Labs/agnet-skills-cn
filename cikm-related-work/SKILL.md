@@ -1,5 +1,6 @@
 ---
 name: "cikm-related-work"
+name_ar: "الأعمال ذات الصلة في CIKM"
 description: >-
   Use when positioning a CIKM submission against three literatures at once — retrieval, mining, and knowledge management/databases — building the boundary-work paragraph, guarding against misattributing SIGIR/KDD/ICDM classics to CIKM, and handling preprints under the arXiv-declaration and dual-submission rules.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - related
@@ -16,10 +18,14 @@ examples:
   - Use cikm related work for this task
   - Help me apply cikm related work to my current project
 name_zh: "CIKM 相关工作"
+description_ar: "تُستخدم عند تموضع إرسال CIKM مقابل ثلاث أدبيات دفعة واحدة — الاسترجاع، والتنقيب، وإدارة المعرفة/قواعد البيانات — وبناء فقرة عمل الحدود، والحذر من نسبة كلاسيكيات SIGIR/KDD/ICDM خطأً إلى CIKM، والتعامل مع المسودات تحت قواعد إعلان arXiv والإرسال المزدوج."
 description_zh: "帮助 CIKM 投稿同时应对检索、挖掘、知识管理/数据库三条文献线，写出边界定位段，避免把 SIGIR、KDD、ICDM 的经典工作误归 CIKM，并按 arXiv 声明与双投稿规则处理预印本。"
 examples_zh:
   - "帮我按 CIKM 的三个社区写相关工作，重点写清检索和知识图谱边界的增量"
   - "我的 related work 被指漏了数据挖掘线，帮我补齐并检查有没有误引会议来源"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في CIKM لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في CIKM على مشروعي الحالي"
 ---
 
 # CIKM Related Work

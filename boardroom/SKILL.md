@@ -1,5 +1,6 @@
 ---
 name: boardroom
+name_ar: "قاعة مجلس الإدارة"
 description: >-
   Use for /c-level-agents:boardroom, or a decision spanning several executive
   domains (a pricing change, raise vs cut). Runs a 6-phase C-suite deliberation
@@ -10,17 +11,22 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - boardroom
 examples:
   - Use boardroom for this task
   - Help me apply boardroom to my current project
 name_zh: "高管圆桌决策"
+description_ar: "تُستخدم لـ /c-level-agents:boardroom، أو لقرار يمتد عبر عدة مجالات تنفيذية (تغيير السعر، رفع تمويل أم خفض). تشغّل مداولة C-suite من 6 مراحل وتكتب مذكرة مجلس الإدارة."
 description_zh: >-
   面向跨多个高管领域的重大决策（如调价、融资还是削减开支），运行六阶段高管审议流程并输出董事会备忘录。
 examples_zh:
   - "公司现金只够撑八个月，帮我组织高管圆桌讨论该融资还是裁员"
   - "我们要调整定价，跑一遍高管审议流程并输出决策备忘录"
+examples_ar:
+  - "استخدم قاعة مجلس الإدارة لهذه المهمة"
+  - "ساعدني في تطبيق قاعة مجلس الإدارة على مشروعي الحالي"
 ---
 
 # /c-level-agents:boardroom — Multi-Role Boardroom Deliberation

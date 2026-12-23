@@ -1,17 +1,23 @@
 ---
 name: laravel-verification
+name_ar: "فحص مشاريع Laravel"
 name_zh: "Laravel 发布校验"
+description_ar: "حلقة تحقق لمشاريع Laravel: فحوص البيئة والتدقيق والتحليل الساكن والاختبارات مع التغطية وفحوص الأمان والجهوزية للنشر."
 description: "Bucle de verificación para proyectos Laravel: verificaciones de entorno, linting, análisis estático, pruebas con cobertura, escaneos de seguridad y preparación para despliegue."
 description_zh: "Laravel 项目的验证循环：环境检查、lint、静态分析、带覆盖率测试、安全扫描与部署就绪。PR 前、大改动后或部署前使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run the verification loop before the PR"
   - "Check deployment readiness for release"
 examples_zh:
   - "提 PR 前跑一遍校验循环"
   - "发布前检查部署就绪状态"
+examples_ar:
+  - "شغّل حلقة التحقق قبل PR"
+  - "تحقّق من جهوزية النشر للإصدار"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

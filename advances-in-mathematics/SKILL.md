@@ -1,5 +1,6 @@
 ---
 name: "advances-in-mathematics"
+name_ar: "Advances in Mathematics"
 description: >-
   Use when targeting Advances in Mathematics (Adv. Math.) or deciding whether a pure mathematics manuscript fits this broad-scope Elsevier research venue. Encodes the journal's fit, framing, proof standard, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - advances
   - mathematics
@@ -15,10 +17,14 @@ examples:
   - Use advances in mathematics for this task
   - Help me apply advances in mathematics to my current project
 name_zh: "《Advances in Mathematics》期刊匹配"
+description_ar: "يُستخدم عند استهداف Advances in Mathematics (Adv. Math.) أو تقرير مدى ملاءمة مخطوطة رياضيات بحتة لهذا المحفل البحثي الواسع النطاق من Elsevier. يضبط ملاءمة المجلة، والتأطير، ومعيار البرهان، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断纯数学稿件是否适合 Elsevier 的 Advances in Mathematics：这是一本覆盖代数、几何、拓扑、数论、分析与组合等各分支的综合性期刊，接受优秀且对较广读者有意义的研究，门槛略低于最顶级综合刊但强调清晰与完全严谨。"
 examples_zh:
   - "这篇代数几何论文投 Advances in Mathematics 合适吗？"
   - "Advances in Mathematics 对结果重要性的要求大概是什么水平？"
+examples_ar:
+  - "استخدم Advances in Mathematics لهذه المهمة"
+  - "ساعدني في تطبيق Advances in Mathematics على مشروعي الحالي"
 ---
 
 # Advances in Mathematics (advances-in-mathematics)

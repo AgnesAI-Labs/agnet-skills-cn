@@ -1,17 +1,23 @@
 ---
 name: azure-local
+name_ar: "Azure Local"
 name_zh: "Azure Local 运维"
+description_ar: "خطّط وانشر وشغّل وصحح Azure Local (سابقًا Azure Stack HCI): التحجيم والمتطلبات المسبقة وتسجيل Arc وتحديثات دورة الحياة وأحمال العمل (Azure Local VMs وAKS on Azure Local والصور والأقراص والشبكات المنطقية) والشبكات المعرفة بالبرمجيات وأمان الشبكة وفرز الأعطال — بدءًا من القراءة فقط والتأكيد قبل التغييرات المحفوفة بالمخاطر. متى: Azure Local وAzure Stack HCI وArc resource bridge والموقع المخصص وAzure Local VM وArc VM وAKS on Azure Local وAKS hybrid وSDN وLifecycle Manager وتحديث Azure Local والموقع غير المتصل."
 description: "Plan, deploy, operate, and troubleshoot Azure Local (formerly Azure Stack HCI): sizing and prerequisites, Arc registration, lifecycle updates, workloads (Azure Local VMs, AKS on Azure Local, images, disks, logical networks), SDN and network security, and failure triage — starting read-only and confirming before risky changes. WHEN: Azure Local, Azure Stack HCI, Arc resource bridge, custom location, Azure Local VM, Arc VM, AKS on Azure Local, AKS hybrid, SDN, Lifecycle Manager, Azure Local update, disconnected site."
 description_zh: "规划、部署、运维和排障 Azure Local（原 Azure Stack HCI）：容量与前置条件、Arc 注册、生命周期更新、工作负载（VM/AKS/镜像/磁盘/逻辑网络）、SDN 与故障分诊，风险操作前先确认。管理 Azure Local 集群时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Plan an Azure Local deployment"
   - "AKS on Azure Local is failing after update"
 examples_zh:
   - "规划一次 Azure Local 部署"
   - "更新之后 Azure Local 上的 AKS 出问题了"
+examples_ar:
+  - "خطّط لنشر Azure Local"
+  - "AKS on Azure Local يفشل بعد التحديث"
 author: Microsoft
 version: 1.0.1
 tags:

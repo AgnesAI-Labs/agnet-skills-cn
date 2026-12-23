@@ -1,5 +1,6 @@
 ---
 name: jev-integrate
+name_ar: "دمج Jev"
 description: >-
   Wire a System One model (Jev, or an open reproduction like Von) into a product
   feature — routing, guardrails, scoring, classification. Use when replacing an
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - jev
   - integrate
@@ -20,11 +22,15 @@ examples:
   - Use jev integrate for this task
   - Help me apply jev integrate to my current project
 name_zh: "Jev 决策模型集成"
+description_ar: "اربط نموذج System One (Jev، أو إعادة إنتاج مفتوحة مثل Von) بميزة منتج — التوجيه، أو الحواجز، أو التسجيل، أو التصنيف. استخدمها عند استبدال استدعاء LLM يعيد وسمًا لا نصًا، أو عند إضافة قرار مُنمَّط إلى حلقة وكيل، أو عند الاختيار بين Jev API المستضاف ونموذج محلي مفتوح. تغطي تصميم السؤال، وسير العمل الذي يبدأ بمجموعة التقييم، ومعايرة العتبة، وبوابات الثقة، والمصائد المقاسة على بيانات حقيقية."
 description_zh: >-
   将 Jev 或 Von 等 System One 模型集成到路由、护栏、打分、分类等产品功能中，涵盖问题设计、评测集优先流程、阈值校准和置信度门控。
 examples_zh:
   - "帮我用 Jev 替换客服工单路由里那次返回标签的 LLM 调用"
   - "给智能体的发邮件操作加一个 Jev 布尔门控和置信度阈值"
+examples_ar:
+  - "استخدم دمج Jev لهذه المهمة"
+  - "ساعدني في تطبيق دمج Jev على مشروعي الحالي"
 ---
 
 # Wiring a System One model into a feature

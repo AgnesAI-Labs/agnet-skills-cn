@@ -1,5 +1,6 @@
 ---
 name: "hardening-windows-endpoint-with-cis-benchmark"
+name_ar: "تقوية Windows وفق CIS"
 description: >-
   'Hardens Windows endpoints using CIS (Center for Internet Security) Benchmark recommendations to reduce attack surface, enforce security baselines, and meet compliance requirements. Use when deploying new Windows workstations or servers, remediating audit findings, or establishing organization-wide security baselines. Activates for requests involving Windows hardening, CIS benchmarks, GPO security baselines, or endpoint configuration compliance. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - endpoint
@@ -17,10 +19,14 @@ examples:
   - Use hardening windows endpoint with cis benchmark for this task
   - Help me apply hardening windows endpoint with cis benchmark to my current project
 name_zh: "Windows 端点 CIS 基线加固"
+description_ar: "يقوّي نقاط نهاية Windows باستخدام توصيات CIS (Center for Internet Security) Benchmark لتقليل سطح الهجوم وفرض خطوط أساس أمنية وتلبية متطلبات الامتثال. استخدمه عند نشر محطات أو خوادم Windows جديدة، أو معالجة نتائج التدقيق، أو إنشاء خطوط أساس أمنية على مستوى المؤسسة. يُفعّل للطلبات المتعلقة بتقوية Windows، أو معايير CIS، أو خطوط أساس أمان GPO، أو امتثال إعدادات نقاط النهاية."
 description_zh: "依据 CIS Benchmark 的建议加固 Windows 10/11 与 Server 2019/2022 端点，通过 GPO 配置安全基线、减少攻击面并满足 PCI DSS、HIPAA、SOC 2 等合规要求。"
 examples_zh:
   - "用 GPO 按 CIS Level 1 基线加固新部署的 Windows Server 2022"
   - "对照最新版 CIS Windows 11 Benchmark 检查现有组策略并列出不合规项"
+examples_ar:
+  - "استخدم تقوية Windows وفق CIS لهذه المهمة"
+  - "ساعدني في تطبيق تقوية Windows وفق CIS على مشروعي الحالي"
 ---
 # Hardening Windows Endpoint with CIS Benchmark
 

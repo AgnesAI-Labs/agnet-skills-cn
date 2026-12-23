@@ -1,5 +1,6 @@
 ---
 name: "reviews-of-geophysics"
+name_ar: "مراجعات الجيوفيزياء"
 description: >-
   Use when targeting Reviews of Geophysics (Rev Geophys) or deciding whether an Earth or space science review fits this authoritative, very-high-impact invited-review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reviews
   - geophysics
@@ -15,10 +17,14 @@ examples:
   - Use reviews of geophysics for this task
   - Help me apply reviews of geophysics to my current project
 name_zh: "《Reviews of Geophysics》期刊匹配"
+description_ar: "استخدمه عند الاستهداف في Reviews of Geophysics (Rev Geophys) أو عند تقرير ما إذا كانت مراجعة في علوم الأرض أو الفضاء تناسب هذه الدورية المرموقة ذات التأثير العالي للمراجعات المدعوّة. يحدد ملاءمة الدورية للتأطير، ومعيار المنهج والأدلة، وأسلوب التحرير، وإعادة الفحص الرسمي للتقديم، وتقديرات الرفض المكتبي."
 description_zh: "判断地球或空间科学综述是否适合《Reviews of Geophysics》（Rev Geophys，AGU 与 Wiley 合办的高影响力邀稿综述刊）：看重权威综合、跨子学科整合与开放问题梳理，不发原创研究。"
 examples_zh:
   - "我写的这篇地球物理长综述适不适合投 Reviews of Geophysics？"
   - "帮我评估这份综述提案和 Reviews of Geophysics 的契合度与投稿路径"
+examples_ar:
+  - "استخدم مراجعات الجيوفيزياء لهذه المهمة"
+  - "ساعدني في تطبيق مراجعات الجيوفيزياء على مشروعي الحالي"
 ---
 
 # Reviews of Geophysics (reviews-of-geophysics)

@@ -1,5 +1,6 @@
 ---
 name: "international-symposium-on-robotics-research"
+name_ar: "الندوة الدولية لأبحاث الروبوتات"
 description: >-
   Use when targeting International Symposium on Robotics Research (ISRR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robotics research.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - symposium
@@ -17,10 +19,14 @@ examples:
   - Use international symposium on robotics research for this task
   - Help me apply international symposium on robotics research to my current project
 name_zh: "ISRR 会议匹配"
+description_ar: "استخدمه عند الاستهداف في الندوة الدولية لأبحاث الروبوتات (ISRR) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لأبحاث الروبوتات."
 description_zh: "判断机器人研究、基础机器人算法、具身智能与新兴方向论文是否适合投 ISRR：要求研讨会级别的深度和清晰的研究议程价值，并提供投稿周期检查、rebuttal 条件和桌拒风险提示。"
 examples_zh:
   - "我的具身智能算法论文适合投 ISRR 吗？"
   - "帮我按 ISRR 的偏好评估这篇基础机器人算法工作的研究深度"
+examples_ar:
+  - "استخدم الندوة الدولية لأبحاث الروبوتات لهذه المهمة"
+  - "ساعدني في تطبيق الندوة الدولية لأبحاث الروبوتات على مشروعي الحالي"
 ---
 
 # International Symposium on Robotics Research (ISRR)

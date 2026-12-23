@@ -1,5 +1,6 @@
 ---
 name: "ceq-modern-did"
+name_ar: "DID الحديث في CEQ"
 description: >-
   Use when a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript uses difference-in-differences with staggered adoption or heterogeneous treatment effects — to bring it into compliance with modern estimators (Callaway–Sant'Anna, de Chaisemartin–D'Haultfœuille, Sun–Abraham) instead of bare two-way fixed effects. Bare TWFE on staggered timing is a near-certain reject at CEQ.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - modern
@@ -16,10 +18,14 @@ examples:
   - Use ceq modern did for this task
   - Help me apply ceq modern did to my current project
 name_zh: "《经济学(季刊)》现代 DID 合规"
+description_ar: "تُستخدم عندما تستخدم مخطوطة 《经济学(季刊)》(China Economic Quarterly، CEQ) الفرق في الفروق مع تبني متدرج أو تأثيرات معالجة غير متجانسة — لجعلها متوافقة مع المقدّرات الحديثة (Callaway–Sant'Anna، de Chaisemartin–D'Haultfœuille، Sun–Abraham) بدل المؤثرات الثابتة ثنائية الاتجاه المجردة. TWFE المجرد مع توقيت متدرج شبه مؤكد الرفض في CEQ."
 description_zh: "处理《经济学(季刊)》稿件中的交错处理或异质处理效应 DID：改用 Callaway–Sant'Anna、de Chaisemartin–D'Haultfœuille、Sun–Abraham 等现代估计量，替代裸双向固定效应，因为在交错时点下 TWFE 几乎必被拒。"
 examples_zh:
   - "我的交错 DID 只跑了 TWFE，怎么改成 Callaway–Sant'Anna 等现代估计量？"
   - "审稿人提负权重和前置效应，帮我按 CEQ 的现代 DID 要求补检验"
+examples_ar:
+  - "استخدم DID الحديث في CEQ لهذه المهمة"
+  - "ساعدني في تطبيق DID الحديث في CEQ على مشروعي الحالي"
 ---
 
 # 现代 DID 合规（ceq-modern-did）

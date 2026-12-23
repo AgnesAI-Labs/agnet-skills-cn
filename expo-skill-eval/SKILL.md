@@ -1,17 +1,23 @@
 ---
 name: expo-skill-eval
+name_ar: "تقييم مهارات Expo"
 name_zh: "Expo 技能评测"
+description_ar: "تقييم مهارات Expo في هذا المستودع من البداية للنهاية — دقة التفعيل وجودة الكود المولد ولقطات شاشة وقت التشغيل على محاكي iOS ومحاكي Android عبر Expo Go (الويب اختياري). يُستخدم عندما يريد المستخدم تقييم مهارة Expo أو اختبار أن المهارة تنتج كودًا يعمل أو قياس أداء مهارة بلقطات شاشة الجهاز أو التحقق من أن مخرجات المهارة تُعرض بشكل صحيح."
 description: "Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emulator via Expo Go (web optional). Use when the user wants to eval an Expo skill, test that a skill produces working code, benchmark a skill with device screenshots, or verify a skill's output renders correctly."
 description_zh: "端到端评测本仓库的 Expo 技能：触发准确性、生成代码质量与 iOS 模拟器/Android 模拟器上的运行截图（经 Expo Go）。需要验证技能产出可运行代码时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Eval this Expo skill end to end"
   - "Screenshot the generated screen on a simulator"
 examples_zh:
   - "端到端评测一下这个 Expo 技能"
   - "在模拟器上截图验证生成的页面"
+examples_ar:
+  - "قيّم هذه المهارة في Expo من البداية للنهاية"
+  - "التقط لقطة للشاشة المولدة على محاكي"
 author: Expo
 version: 1.0.0
 tags:

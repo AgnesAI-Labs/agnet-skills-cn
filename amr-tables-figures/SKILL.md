@@ -1,5 +1,6 @@
 ---
 name: "amr-tables-figures"
+name_ar: "جداول ورسوم AMR"
 description: >-
   Use when building the conceptual exhibits of an Academy of Management Review (AMR) manuscript — process models, 2x2 typologies, multi-level frameworks, and propositions tables that carry theoretical work. These are CONCEPTUAL figures, NOT data plots; AMR has no charts of results because it has no data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use amr tables figures for this task
   - Help me apply amr tables figures to my current project
 name_zh: "《Academy of Management Review》概念图表"
+description_ar: "يُستخدم عند بناء المعروضات المفاهيمية لمخطوطة Academy of Management Review (AMR) — نماذج العمليات، وتصنيفات 2x2، والأطر متعددة المستويات، وجداول القضايا التي تحمل العمل النظري. هذه أشكال مفاهيمية لا مخططات بيانات؛ لا تملك AMR مخططات نتائج لأنها لا تملك بيانات."
 description_zh: "构建 AMR 稿件的概念性展示物：过程模型、2×2 类型学、多层次框架和命题表，让每个方框都是已定义构念、每条箭头对应命题或机制；AMR 没有数据结果图。"
 examples_zh:
   - "帮我给这篇 AMR 论文设计一张过程模型图和 2×2 类型学并配命题表"
   - "我的概念框架图只是装饰，帮我改成每个箭头都对应命题的图示"
+examples_ar:
+  - "استخدم جداول ورسوم AMR لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم AMR على مشروعي الحالي"
 ---
 
 # Conceptual Figures & Propositions Tables (amr-tables-figures)

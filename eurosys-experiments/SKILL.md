@@ -1,5 +1,6 @@
 ---
 name: "eurosys-experiments"
+name_ar: "تجارب EuroSys"
 description: >-
   Use when designing or auditing the evaluation of a EuroSys paper — choosing workloads that earn the word realistic, tuning baselines beyond their defaults, decomposing end-to-end wins into per-mechanism gains, measuring overheads and worst cases, and sizing experiments to the claims the paper actually makes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use eurosys experiments for this task
   - Help me apply eurosys experiments to my current project
 name_zh: "EuroSys 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة EuroSys — اختيار أحمال العمل التي تستحق وصف «واقعية»، وضبط خطوط الأساس بما يتجاوز إعداداتها الافتراضية، وتفكيك المكاسب الشاملة إلى مكاسب لكل آلية، وقياس النفقات الإضافية والأسوأ حالات، وضبط حجم التجارب وفق الادعاءات التي تطرحها الورقة فعليًا."
 description_zh: "设计或审查 EuroSys 论文的评估部分：选取当得起「真实」二字的工作负载、调好基线、把端到端收益拆解为各机制贡献、测量开销与最坏情况，让实验规模匹配论文声称。"
 examples_zh:
   - "EuroSys 审稿人常嫌评估不够真实，我的实验该怎么补？"
   - "怎么把端到端性能提升分解成每个机制的贡献？"
+examples_ar:
+  - "استخدم تجارب EuroSys لهذه المهمة"
+  - "ساعدني في تطبيق تجارب EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Experiments

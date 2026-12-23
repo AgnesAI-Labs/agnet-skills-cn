@@ -1,5 +1,6 @@
 ---
 name: "economic-problems"
+name_ar: "المشكلات الاقتصادية"
 description: >-
   Use when targeting 《经济问题》(Economic Problems — 山西省社会科学院主管主办的综合性经济理论学术月刊, 1979 年创刊) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, fee-free policy and review timeline, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - economic
   - problems
@@ -15,10 +17,14 @@ examples:
   - Use economic problems for this task
   - Help me apply economic problems to my current project
 name_zh: "《经济问题》投稿定位"
+description_ar: "استخدمها عند استهداف مجلة «المشكلات الاقتصادية» (Economic Problems — شهرية أكاديمية شاملة في النظرية الاقتصادية بإشراف وإدارة أكاديمية شانشي للعلوم الاجتماعية، تأسست 1979) أو تقرير ما إذا كانت مخطوطة صينية في الاقتصاد/الإدارة تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، وسياسة المجانية والجدول الزمني للمراجعة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "帮助判断中文经济管理稿件是否适合投《经济问题》：覆盖区域经济、财政金融、产业发展等方向，核对不收审稿费版面费的政策、约两个月无回复可另投的审稿周期，以及摘要格式和高频拒稿风险。"
 examples_zh:
   - "我这篇山西区域产业政策的论文适不适合投《经济问题》？"
   - "按《经济问题》的投稿须知检查稿件，并确认它的收费和审稿周期规定"
+examples_ar:
+  - "استخدم المشكلات الاقتصادية لهذه المهمة"
+  - "ساعدني في تطبيق المشكلات الاقتصادية على مشروعي الحالي"
 ---
 
 # 《经济问题》投稿（economic-problems）

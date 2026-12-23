@@ -1,5 +1,6 @@
 ---
 name: inngest
+name_ar: "Inngest — محرك سير عمل متين"
 description: >-
   Inngest is a durable workflow engine for TypeScript: functions are split into
   retryable steps whose results are saved, so a failure resumes where it
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - workflow
   - event-driven
@@ -24,11 +26,15 @@ examples:
   - Use inngest for this task
   - Help me apply inngest to my current project
 name_zh: "Inngest 工作流引擎"
+description_ar: "Inngest محرك سير عمل دائم (durable) لـ TypeScript: تُقسّم الدوال إلى خطوات قابلة لإعادة المحاولة تُحفظ نتائجها، بحيث يستأنف الفشل من حيث توقف. استخدمه عندما يطلب المستخدم مهامًا في الخلفية أو مهام مجدولة (cron) أو سير عمل متعدد الخطوات أو رسائل بريد مؤجلة أو متدرجة أو معالجة fan-out/fan-in أو debouncing أو تحديد المعدل أو دوالًا مدفوعة بالأحداث على منصات serverless مثل Vercel أو Netlify أو AWS Lambda أو Cloudflare. يغطي SDK الحالي v4 (المشغلات داخل كائن options)."
 description_zh: >-
   Inngest 是面向 TypeScript 的持久化工作流引擎，函数拆分为可重试的步骤并保存结果，失败后从断点继续，适合后台任务、定时任务、多步骤流程、延迟邮件、扇出扇入和限流防抖。
 examples_zh:
   - "用 Inngest 写一个流程：新用户注册后发欢迎邮件，一天后未激活再提醒一次"
   - "给 CRM 联系人同步加防抖和每小时最多 100 次的限流"
+examples_ar:
+  - "استخدم Inngest — محرك سير عمل متين لهذه المهمة"
+  - "ساعدني في تطبيق Inngest — محرك سير عمل متين على مشروعي الحالي"
 ---
 
 # Inngest — Durable Workflow Engine for TypeScript

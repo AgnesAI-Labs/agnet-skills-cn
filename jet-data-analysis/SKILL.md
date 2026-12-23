@@ -1,5 +1,6 @@
 ---
 name: "jet-data-analysis"
+name_ar: "تحليل البيانات — JET"
 description: >-
   Use when handling numerical, computational, or empirical content in a Journal of Economic Theory (JET) paper — JET is theory-first, so examples, simulations, and computed equilibria must stay subordinate to the theorem and reproducible.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jet data analysis for this task
   - Help me apply jet data analysis to my current project
 name_zh: "《Journal of Economic Theory》数值与计算内容"
+description_ar: "استخدمها عند التعامل مع محتوى عددي أو حسابي أو تجريبي في ورقة Journal of Economic Theory (JET) — JET نظرية أولًا، لذا يجب أن تبقى الأمثلة والمحاكاة والتوازنات المحسوبة تابعة للمبرهنة وقابلة للتكرار."
 description_zh: "处理《Journal of Economic Theory》论文中的数值、计算或经验内容：该刊以理论为先，算例、模拟与计算均衡必须服务于定理、说明或检验理论并保持可复现。"
 examples_zh:
   - "我的 JET 理论论文加了一个数值算例，帮我检查它是否喧宾夺主"
   - "帮我把计算均衡的模拟结果整理成服从理论的简明展示"
+examples_ar:
+  - "استخدم تحليل البيانات — JET لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JET على مشروعي الحالي"
 ---
 
 # Numerical & Computational Content (jet-data-analysis)

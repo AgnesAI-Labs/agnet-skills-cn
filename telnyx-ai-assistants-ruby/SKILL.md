@@ -1,5 +1,6 @@
 ---
 name: "telnyx-ai-assistants-ruby"
+name_ar: "مساعدو الذكاء الاصطناعي الصوتيون — Ruby SDK"
 description: >-
   AI voice assistants with custom instructions, knowledge bases, and tool integrations.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -17,10 +19,14 @@ examples:
   - Use telnyx ai assistants ruby for this task
   - Help me apply telnyx ai assistants ruby to my current project
 name_zh: "Telnyx AI 语音助手配置（Ruby）"
+description_ar: "مساعدو صوت بالذكاء الاصطناعي بتعليمات مخصصة وقواعد معرفة وتكاملات أدوات."
 description_zh: "在 Ruby 里通过 Telnyx SDK 管理 AI 语音助手的指令、知识库和工具集成配置。"
 examples_zh:
   - "用 Ruby SDK 更新 Telnyx AI 助手的声音和指令"
   - "用 Ruby 查看 AI 助手配置"
+examples_ar:
+  - "استخدم مساعدو الذكاء الاصطناعي الصوتيون — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق مساعدو الذكاء الاصطناعي الصوتيون — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

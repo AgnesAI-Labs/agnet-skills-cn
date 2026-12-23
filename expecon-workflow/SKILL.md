@@ -1,5 +1,6 @@
 ---
 name: "expecon-workflow"
+name_ar: "سير عمل ExpEcon"
 description: >-
   Use when deciding which expecon-* sub-skill to invoke next, or when sequencing manuscript work from design through rebuttal for an Experimental Economics (ExpEcon) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use expecon workflow for this task
   - Help me apply expecon workflow to my current project
 name_zh: "《Experimental Economics》项目流程"
+description_ar: "يُستخدم عند تقرير أي مهارة فرعية expecon-* تستدعيها تالية، أو عند ترتيب عمل المخطوطة من التصميم حتى الرد على المراجعات لتقديم إلى Experimental Economics (ExpEcon). يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "ExpEcon 投稿的总路由：按实验设计、理论、分析、写作、投稿到审稿回复的阶段，决定接下来该调用哪个 expecon-* 子技能，适用于 ESA 官方期刊的实验方法类稿件。"
 examples_zh:
   - "正在写 ExpEcon 论文，不确定下一步该用哪个环节的技能"
   - "我的实验设计完了，接下来写理论还是先做分析？"
+examples_ar:
+  - "استخدم سير عمل ExpEcon لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ExpEcon على مشروعي الحالي"
 ---
 
 # ExpEcon Workflow Router (expecon-workflow)

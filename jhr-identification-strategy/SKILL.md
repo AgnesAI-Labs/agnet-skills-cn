@@ -1,5 +1,6 @@
 ---
 name: "jhr-identification-strategy"
+name_ar: "استراتيجية التحديد — JHR"
 description: >-
   Use when stress-testing causal identification for a Journal of Human Resources empirical-micro manuscript, including RCT, DID, RDD, IV, event studies, decompositions, policy shocks, and reconciliation with prior estimates.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use jhr identification strategy for this task
   - Help me apply jhr identification strategy to my current project
 name_zh: "《Journal of Human Resources》识别策略"
+description_ar: "استخدمها عند اختبار التحديد السببي لمخطوطة اقتصاد جزئي تجريبية في Journal of Human Resources، بما في ذلك RCT وDID وRDD وIV ودراسات الأحداث والتفكيكات وصدمات السياسة والمصالحة مع التقديرات السابقة."
 description_zh: "对《Journal of Human Resources》（JHR）的应用微观稿做因果识别压力测试：覆盖随机对照试验、DID、断点回归、工具变量、事件研究、分解和政策冲击，并规划与前人估计的对照与敏感性分析。"
 examples_zh:
   - "审稿人说我的结果可能由政策时点驱动，帮我按 JHR 标准检验识别策略"
   - "我的 RCT 有样本流失和多重检验问题，该怎么补设计和敏感性分析？"
+examples_ar:
+  - "استخدم استراتيجية التحديد — JHR لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد — JHR على مشروعي الحالي"
 ---
 
 # Identification Strategy (jhr-identification-strategy)

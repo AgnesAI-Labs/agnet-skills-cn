@@ -1,5 +1,6 @@
 ---
 name: clone-website
+name_ar: "نسخ موقع ويب"
 description: >-
   Rebuilds an existing website as a clean new codebase that looks and behaves
   like the original: captures pages, breakpoints, design tokens, assets and
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - website-cloning
   - frontend
@@ -26,11 +28,15 @@ examples:
   - Use clone website for this task
   - Help me apply clone website to my current project
 name_zh: "网站克隆重建"
+description_ar: "يعيد بناء موقع قائم كقاعدة كود جديدة نظيفة تبدو وتتصرف مثل الأصل: يلتقط الصفحات ونقاط التوقف ورموز التصميم والأصول وحالات التفاعل بأداة متصفح، ويخطط البناء، ويعيد البناء قسمًا بقسم ويثبت كل قسم مقابل الالتقاط بفرق بكسل. تُستخدم عندما يقول المستخدم «clone this website» أو «rebuild my site in Next.js or Astro» أو «recreate this page pixel-perfect» أو «move my Webflow or WordPress site to code» أو «copy this layout». النسخ الكاملة فقط للمواقع التي يملكها المستخدم أو هو مخوّل بنسخها؛ لمواقع الآخرين يستعير أفكار التخطيط ولا يستعير أبدًا العلامة أو المحتوى أو صفحات تسجيل الدخول."
 description_zh: >-
   用浏览器工具抓取目标站点的页面、断点、设计 token、素材和交互状态，再在现代技术栈中逐区块重建并用像素对比验证，支持自有或获授权站点，也支持参考式借鉴布局。
 examples_zh:
   - "把这个我自己的 WordPress 网站克隆重建为 Astro 代码，保证样式一致"
   - "以这个页面为参考重建一个 Next.js 版本，但不要照搬品牌和内容"
+examples_ar:
+  - "استخدم نسخ موقع ويب لهذه المهمة"
+  - "ساعدني في تطبيق نسخ موقع ويب على مشروعي الحالي"
 ---
 
 # Clone Website

@@ -1,5 +1,6 @@
 ---
 name: "amanthro-theory-building"
+name_ar: "بناء النظرية AA"
 description: >-
   Use when building the conceptual/theoretical argument of an American Anthropologist (AA) manuscript into a four-field contribution — whether the work is ethnographic, archaeological, biological, or linguistic. AA rewards a portable concept and reflexive argument over a bare finding or thick description alone. Structures the argument; it does not run analyses or write fieldnotes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use amanthro theory building for this task
   - Help me apply amanthro theory building to my current project
 name_zh: "《American Anthropologist》理论构建"
+description_ar: "يُستخدم عند بناء الحجة المفاهيمية/النظرية لمخطوطة American Anthropologist (AA) إلى إسهام في الحقول الأربعة — سواء كان العمل إثنوغرافيًا، أو أثريًا، أو بيولوجيًا، أو لغويًا. تكافئ AA المفهوم المحمول والحجة الانعكاسية فوق مجرد النتيجة أو الوصف الكثيف وحده. يهيكل الحجة؛ ولا ينفّذ التحليلات أو يكتب الملاحظات الميدانية."
 description_zh: "把 AA 稿件的田野、器物材料或测量材料提升为跨四领域的理论贡献，明确概念、机制或解释逻辑、范围条件和研究者立场，民族志、考古、生物或语言人类学各有对应表达方式。"
 examples_zh:
   - "审稿人说这篇论文只有厚描述没有理论，帮我提炼可迁移的概念和论证"
   - "帮我在理论部分写清研究者立场和范围条件，符合 AA 的反身性要求"
+examples_ar:
+  - "استخدم بناء النظرية AA لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية AA على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (amanthro-theory-building)

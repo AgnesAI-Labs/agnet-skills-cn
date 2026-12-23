@@ -1,5 +1,6 @@
 ---
 name: "jse-tju-topic-selection"
+name_ar: "اختيار الموضوع في JSE-TJU"
 description: >-
   Use when selecting or sharpening a research topic for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), especially when an idea mentions a system but has not yet fixed its boundary, interacting actors or components, states, feedback, constraints, method increment, testable question, and system-level outcome.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -17,10 +19,14 @@ examples:
   - Use jse tju topic selection for this task
   - Help me apply jse tju topic selection to my current project
 name_zh: "《系统工程学报》选题构造"
+description_ar: "استخدم هذه المهارة عند اختيار أو صقل موضوع بحثي لمجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، لا سيما عندما تذكر فكرة نظاماً لكنها لم تحدد بعد حدوده، والفاعلين أو المكونات المتفاعلة، والحالات، والتغذية الراجعة، والقيود، والزيادة في الطريقة، والسؤال القابل للاختبار، والنتيجة على مستوى النظام."
 description_zh: "《系统工程学报》的选题与题目收紧：把用某方法研究某行业的想法变成有明确系统边界、互动主体、状态反馈、约束、方法增量、可检验问题和系统级结果的选题。"
 examples_zh:
   - "我的选题只有方法和行业，帮我按系统六要素收成《系统工程学报》的题目"
   - "帮我用五句话检查这个选题的系统边界、层级、反馈和可检验问题"
+examples_ar:
+  - "استخدم اختيار الموضوع في JSE-TJU لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》选题构造（jse-tju-topic-selection）

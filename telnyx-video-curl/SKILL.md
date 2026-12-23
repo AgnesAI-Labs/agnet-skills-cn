@@ -1,5 +1,6 @@
 ---
 name: "telnyx-video-curl"
+name_ar: "الفيديو — REST API (curl)"
 description: >-
   Create and manage video rooms for real-time video communication and conferencing. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - video
@@ -16,10 +18,14 @@ examples:
   - Use telnyx video curl for this task
   - Help me apply telnyx video curl to my current project
 name_zh: "Telnyx 视频会议室（cURL）"
+description_ar: "أنشئ وأدِر غرف الفيديو للتواصل المرئي الفوري والمؤتمرات. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "使用 curl 请求 Telnyx Video REST API，创建、列出、更新和删除用于实时视频通信与会议的视频房间。"
 examples_zh:
   - "用 curl 创建一个 Telnyx 视频房间"
   - "查一下现在有哪些视频房间并删除其中一个"
+examples_ar:
+  - "استخدم الفيديو — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق الفيديو — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

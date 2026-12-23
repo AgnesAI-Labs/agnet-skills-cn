@@ -1,5 +1,6 @@
 ---
 name: "implementing-gdpr-data-subject-access-request"
+name_ar: "تنفيذ طلب وصول صاحب البيانات بموجب GDPR"
 description: >-
   'Automates GDPR Data Subject Access Request (DSAR) workflows including identity verification, PII discovery across databases and files using regex and NER, data mapping, response templating per Article 15 requirements, deadline tracking, and audit logging. Covers ICO/EDPB guidance compliance, exemption handling, and scalable batch processing. Use when building or auditing DSAR response capabilities under GDPR/UK GDPR. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - gdpr
   - data
@@ -18,10 +20,14 @@ examples:
   - Use implementing gdpr data subject access request for this task
   - Help me apply implementing gdpr data subject access request to my current project
 name_zh: "GDPR 数据主体访问请求"
+description_ar: "يؤتمت سير عمل طلب وصول صاحب البيانات (DSAR) بموجب GDPR بما يشمل التحقق من الهوية واكتشاف PII عبر قواعد البيانات والملفات باستخدام regex وNER ورسم خرائط البيانات وقوالب الرد وفق متطلبات المادة 15 وتتبع المواعيد وتسجيل التدقيق. يغطي الامتثال لتوجيهات ICO/EDPB ومعالجة الاستثناءات والمعالجة المجمّعة القابلة للتوسع. استخدمه عند بناء أو تدقيق قدرات الرد على DSAR بموجب GDPR/UK GDPR."
 description_zh: "自动化 GDPR 数据主体访问请求（DSAR）流程：身份核验、用正则和 NER 在数据库与文件中发现 PII、数据映射、按第 15 条生成回复模板、截止日期跟踪和审计日志，兼容 ICO/EDPB 指南与批量处理。"
 examples_zh:
   - "搭一条 GDPR DSAR 自动化流程，收到请求后能自动在各库里找这个人的数据"
   - "有用户行使访问权，帮我在 30 天内整理出一份符合第 15 条的回复和审计记录"
+examples_ar:
+  - "استخدم تنفيذ طلب وصول صاحب البيانات بموجب GDPR لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ طلب وصول صاحب البيانات بموجب GDPR على مشروعي الحالي"
 ---
 
 # Implementing GDPR Data Subject Access Request (DSAR) Workflow

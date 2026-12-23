@@ -1,5 +1,6 @@
 ---
 name: "jimf-tables-figures"
+name_ar: "الجداول والأشكال — JIMF"
 description: >-
   Use when building or revising the exhibits of a Journal of International Money and Finance (JIMF) manuscript so the international result is legible and respects Elsevier/finance presentation norms. Formats exhibits; it does not establish the result (jimf-identification / jimf-robustness) or write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jimf tables figures for this task
   - Help me apply jimf tables figures to my current project
 name_zh: "《Journal of International Money and Finance》图表制作"
+description_ar: "استخدمها عند بناء أو مراجعة عروض مخطوطة Journal of International Money and Finance (JIMF) بحيث تكون النتيجة الدولية واضحة وتحترم معايير عرض Elsevier/التمويل. تنسق العروض؛ ولا تؤسس النتيجة (jimf-identification / jimf-robustness) ولا تكتب النص."
 description_zh: "遵循 Elsevier 金融期刊体例制作 JIMF 图表：跨国面板回归表、高频事件研究与脉冲响应图、国家异质性图，让核心国际效应一眼可见且注释自足。"
 examples_zh:
   - "帮我重排这张 JIMF 面板回归表，让主系数一眼能找到并补全注释"
   - "帮我把国家异质性结果画成 JIMF 风格的分组图和事件研究图"
+examples_ar:
+  - "استخدم الجداول والأشكال — JIMF لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JIMF على مشروعي الحالي"
 ---
 
 # Tables & Figures (jimf-tables-figures)

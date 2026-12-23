@@ -1,5 +1,6 @@
 ---
 name: bracket-predictor
+name_ar: "متوقع الجداول"
 description: >-
   March Madness, playoff brackets, tournament picks. Upset potential, chalk vs
   contrarian strategies, historical trends, confidence levels.
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - bracket
   - predictor
@@ -16,11 +18,15 @@ examples:
   - Use bracket predictor for this task
   - Help me apply bracket predictor to my current project
 name_zh: "锦标赛对阵预测"
+description_ar: "March Madness، جداول التصفيات، اختيارات البطولات. احتمالية المفاجآت، استراتيجيات chalk مقابل contrarian، الاتجاهات التاريخية، مستويات الثقة."
 description_zh: >-
   为 NCAA 疯狂三月、季后赛等赛事做数据驱动的对阵预测，分析爆冷可能、稳健派与逆向选法、历史趋势，并给出每场比赛选择的信心水平和依据。
 examples_zh:
   - "帮我预测今年疯狂三月的四强，分析哪些比赛可能爆冷"
   - "对比一下季后赛首轮的稳健选法和逆向选法，给每场标出信心等级"
+examples_ar:
+  - "استخدم متوقع الجداول لهذه المهمة"
+  - "ساعدني في تطبيق متوقع الجداول على مشروعي الحالي"
 ---
 
 # Bracket Predictor

@@ -1,5 +1,6 @@
 ---
 name: "accounting-organizations-and-society"
+name_ar: "Accounting, Organizations and Society"
 description: >-
   Use when targeting Accounting, Organizations and Society (AOS) or deciding whether an accounting manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - accounting
   - organizations
@@ -16,10 +18,14 @@ examples:
   - Use accounting organizations and society for this task
   - Help me apply accounting organizations and society to my current project
 name_zh: "《Accounting, Organizations and Society》期刊匹配"
+description_ar: "يُستخدم عند استهداف Accounting, Organizations and Society (AOS) أو تقرير مدى ملاءمة مخطوطة محاسبية لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断会计稿件是否适合投 Accounting, Organizations and Society（AOS）：该刊主攻解释性、批判性与行为会计研究，要求把会计放在社会、组织与制度情境中考察而非纯资本市场检验；技能帮助确定契合度、理论框架、证据标准与桌拒风险。"
 examples_zh:
   - "我这篇用批判视角研究会计实践的组织社会学论文适合投 AOS 吗？"
   - "AOS 审稿偏理论和定性，我这篇档案式实证还值得试吗？"
+examples_ar:
+  - "استخدم Accounting, Organizations and Society لهذه المهمة"
+  - "ساعدني في تطبيق Accounting, Organizations and Society على مشروعي الحالي"
 ---
 
 # Accounting, Organizations and Society (accounting-organizations-and-society)

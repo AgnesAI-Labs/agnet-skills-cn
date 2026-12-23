@@ -1,5 +1,6 @@
 ---
 name: "telnyx-iot-python"
+name_ar: "إنترنت الأشياء (IoT) — Python SDK"
 description: >-
   Manage IoT SIM cards, eSIMs, data plans, and wireless connectivity. Use when building IoT/M2M solutions. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - iot
@@ -16,10 +18,14 @@ examples:
   - Use telnyx iot python for this task
   - Help me apply telnyx iot python to my current project
 name_zh: "Telnyx IoT SIM 卡管理（Python）"
+description_ar: "أدِر بطاقات SIM وeSIM وخطط البيانات والاتصال اللاسلكي لإنترنت الأشياء. استخدمه عند بناء حلول IoT/M2M. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "使用 Telnyx Python SDK 管理 IoT SIM 卡、eSIM、数据套餐和无线连接。"
 examples_zh:
   - "用 Python SDK 列出 Telnyx IoT SIM 卡并更新套餐"
   - "用 Python 检查 eSIM 的激活状态"
+examples_ar:
+  - "استخدم إنترنت الأشياء (IoT) — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق إنترنت الأشياء (IoT) — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

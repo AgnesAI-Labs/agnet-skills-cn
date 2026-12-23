@@ -1,5 +1,6 @@
 ---
 name: pytorch
+name_ar: "PyTorch"
 description: >-
   Assists with building, training, and deploying neural networks using PyTorch.
   Use when designing architectures for computer vision, NLP, or tabular data,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pytorch
   - deep-learning
@@ -22,11 +24,15 @@ examples:
   - Use pytorch for this task
   - Help me apply pytorch to my current project
 name_zh: "PyTorch 深度学习"
+description_ar: "يساعد في بناء وتدريب ونشر الشبكات العصبية باستخدام PyTorch. استخدمها عند تصميم المعماريات للرؤية الحاسوبية أو معالجة اللغة الطبيعية أو البيانات الجدولية، أو تحسين التدريب بالدقة المختلطة والاستراتيجيات الموزعة، أو تصدير النماذج للاستدلال في الإنتاج. كلمات التشغيل: pytorch، torch، الشبكة العصبية، التعلم العميق، حلقة التدريب، cuda."
 description_zh: >-
   使用 PyTorch 构建、训练和部署神经网络，涵盖计算机视觉、NLP 与表格数据的模型设计、混合精度和分布式训练以及导出为生产推理格式。
 examples_zh:
   - "用 PyTorch 微调一个 ResNet 做图像分类，并用混合精度加速训练"
   - "帮我用 PyTorch 写一个 Transformer 情感分类训练循环，并导出成 ONNX"
+examples_ar:
+  - "استخدم PyTorch لهذه المهمة"
+  - "ساعدني في تطبيق PyTorch على مشروعي الحالي"
 ---
 
 # PyTorch

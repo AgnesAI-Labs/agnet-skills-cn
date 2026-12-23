@@ -1,5 +1,6 @@
 ---
 name: "icassp-workflow"
+name_ar: "سير عمل ICASSP"
 description: >-
   Use when planning an ICASSP project timeline — the annual clock from venue fit through the September paper deadline, single-blind review, the short winter rebuttal, spring notification, IEEE Xplore camera-ready, and the May conference — with backward-planning offsets and the choice among standard, OJSP-ICASSP, and grand-challenge tracks.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use icassp workflow for this task
   - Help me apply icassp workflow to my current project
 name_zh: "ICASSP 项目流程"
+description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع ICASSP — الساعة السنوية من ملاءمة المنصة عبر موعد الورقة في سبتمبر، والمراجعة أحادية التعمية، والرد الشتوي القصير، والإشعار الربيعي، ونسخة IEEE Xplore النهائية، ومؤتمر مايو — مع إزاحات تخطيط عكسي والاختيار بين المسارات القياسية وOJSP-ICASSP وgrand-challenge."
 description_zh: "规划 ICASSP 从选题匹配到九月论文截止、单盲评审、冬季简短答复、春季录用通知、IEEE Xplore 最终版和五月会议的全流程时间线，倒推各阶段节点，并帮助在常规投稿、OJSP-ICASSP 与 grand challenge 赛道间做选择。"
 examples_zh:
   - "离 ICASSP 九月截稿还有四个月，帮我把实验、写作和答复倒排一个时间表"
   - "ICASSP 的 OJSP-ICASSP 和 grand challenge 赛道分别适合什么情况？"
+examples_ar:
+  - "استخدم سير عمل ICASSP لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Workflow

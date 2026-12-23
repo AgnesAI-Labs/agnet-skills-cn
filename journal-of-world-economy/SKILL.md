@@ -1,5 +1,6 @@
 ---
 name: "journal-of-world-economy"
+name_ar: "مجلة الاقتصاد العالمي (世界经济)"
 description: >-
   Use when targeting 《世界经济》(The Journal of World Economy) — the CASS flagship for international / open-economy economics. Apply to open-economy macro, international trade, international finance, exchange rates, FDI, global value chains, and "China's opening-up" empirical work, or to reframe a closed-economy paper toward its international-lens house style.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - world
@@ -16,10 +18,14 @@ examples:
   - Use journal of world economy for this task
   - Help me apply journal of world economy to my current project
 name_zh: "《世界经济》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《世界经济》(مجلة الاقتصاد العالمي) — المنصة الرائدة لأكاديمية العلوم الاجتماعية الصينية (CASS) في الاقتصاد الدولي/الاقتصاد المفتوح. تنطبق على الاقتصاد الكلي المفتوح، والتجارة الدولية، والتمويل الدولي، وأسعار الصرف، والاستثمار الأجنبي المباشر، وسلاسل القيمة العالمية، والأعمال التجريبية حول «انفتاح الصين»، أو على إعادة صياغة ورقة اقتصاد مغلق لتتوافق مع أسلوب المجلة ذي العدسة الدولية."
 description_zh: "判断开放经济与国际经济学稿件是否适合中国社会科学院主办的《世界经济》，核心是国际视角，覆盖贸易、投资、金融、汇率与全球价值链，帮助把国内政策评估改写成国际维度叙事并核对方法与投稿要求。"
 examples_zh:
   - "这篇外资准入与全球价值链的稿子适合投《世界经济》吗？"
   - "帮我把这篇国内政策评估改写成符合《世界经济》的国际视角叙事"
+examples_ar:
+  - "استخدم مجلة الاقتصاد العالمي (世界经济) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الاقتصاد العالمي (世界经济) على مشروعي الحالي"
 ---
 
 # 《世界经济》投稿（journal-of-world-economy）

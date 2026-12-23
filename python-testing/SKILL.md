@@ -1,17 +1,23 @@
 ---
 name: python-testing
+name_ar: "اختبار Python"
 name_zh: "Python 测试实践"
+description_ar: "أفضل ممارسات اختبار Python باستخدام pytest بما في ذلك الـ fixtures والوسائط والمحاكاة وتحليل التغطية والاختبار غير المتزامن وتنظيم الاختبارات. استخدمها عند كتابة أو تحسين اختبارات Python."
 description: Python testing best practices using pytest including fixtures, parametrization, mocking, coverage analysis, async testing, and test organization. Use when writing or improving Python tests.
 description_zh: "用 pytest 的 Python 测试最佳实践：fixtures、参数化、Mock、覆盖率分析、异步测试与测试组织。写或改进 Python 测试时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Organize our pytest fixtures"
   - "Test this async function properly"
 examples_zh:
   - "把我们的 pytest fixtures 理顺"
   - "把这个异步函数测好"
+examples_ar:
+  - "نظّم fixtures الخاصة بـ pytest لدينا"
+  - "اختبر هذه الدالة غير المتزامنة بشكل صحيح"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

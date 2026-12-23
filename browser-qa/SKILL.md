@@ -1,17 +1,23 @@
 ---
 name: browser-qa
+name_ar: "ضمان جودة المتصفح"
 name_zh: "浏览器 QA"
+description_ar: "استخدم هذه المهارة لأتمتة الاختبارات المرئية الآلية والتحقق من تفاعل واجهة المستخدم باستخدام أتمتة المتصفح بعد نشر الميزة."
 description: このスキルを使用して、機能をデプロイ後にブラウザ自動化を使用した自動ビジュアルテストとUI相互作用検証を自動化します。
 description_zh: "功能部署到预览或预发后，用浏览器自动化做视觉测试与 UI 交互验证，确认布局、表单与交互真的可用。上线前做整页验收时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Verify this page works after deployment"
   - "Run a visual check on the staging site"
 examples_zh:
   - "部署完帮我验证一下页面功能"
   - "对预发环境跑一次视觉检查"
+examples_ar:
+  - "تحقق من أن هذه الصفحة تعمل بعد النشر"
+  - "شغّل فحصًا مرئيًا على موقع الاختبار (staging)"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

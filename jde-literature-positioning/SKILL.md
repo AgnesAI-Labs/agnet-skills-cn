@@ -1,5 +1,6 @@
 ---
 name: "jde-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JDE"
 description: >-
   Use when staking a manuscript's contribution against the development-economics literature for the Journal of Development Economics (JDE). Positions the paper at the frontier; it does not write a standalone survey.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jde literature positioning for this task
   - Help me apply jde literature positioning to my current project
 name_zh: "《Journal of Development Economics》文献定位"
+description_ar: "استخدمها عند تثبيت مساهمة مخطوطة مقابل أدبيات اقتصاديات التنمية لصالح Journal of Development Economics (JDE). تحدد موقع الورقة على الحدود المعرفية؛ ولا تكتب مسحًا مستقلًا."
 description_zh: "把稿件放在发展经济学文献的前沿与两三项直接对话的工作之间，说清相对已有研究的增量；不负责替作者写一篇独立综述。"
 examples_zh:
   - "审稿人问这跟已有发展经济学文献比新在哪里，帮我按 Journal of Development Economics 的定位写清楚"
   - "帮我在 JDE 稿件的引言里点出两三篇直接对话的文献并说明我的推进"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JDE لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JDE على مشروعي الحالي"
 ---
 
 # Literature Positioning (jde-literature-positioning)

@@ -1,5 +1,6 @@
 ---
 name: litellm
+name_ar: "LiteLLM لواجهة LLM موحدة"
 description: >-
   LiteLLM is a Python SDK and self-hosted proxy that calls 100+ LLM providers
   (OpenAI, Anthropic, Google Gemini, Mistral, Bedrock, Ollama and more) through
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - proxy
@@ -24,11 +26,15 @@ examples:
   - Use litellm for this task
   - Help me apply litellm to my current project
 name_zh: "LiteLLM 模型网关"
+description_ar: "LiteLLM هو SDK لـ Python ووكيل مستضاف ذاتيًا يستدعي أكثر من 100 مزود LLM (OpenAI وAnthropic وGoogle Gemini وMistral وBedrock وOllama والمزيد) عبر واجهة واحدة متوافقة مع OpenAI. استخدمه عندما يُطلب «التبديل بين مزودي LLM» أو «LiteLLM» أو «واجهة LLM موحدة» أو «وكيل LLM» أو «استدعاء Claude وGPT بالشيفرة نفسها» أو «موازنة حمل LLM» أو «احتياطي بين النماذج» أو «بوابة ذكاء اصطناعي متعددة النماذج». يغطي استدعاءات SDK وRouter والاحتياطي والمفاتيح الافتراضية والميزانيات وتتبع الإنفاق."
 description_zh: >-
   LiteLLM 是 Python SDK 和自托管代理，用统一的 OpenAI 兼容接口调用 100 多家大语言模型提供商，支持模型路由与负载均衡、回退、虚拟密钥、预算控制和花费统计。
 examples_zh:
   - "用 LiteLLM 写一个调用函数，主用 Claude，失败时自动回退到 GPT"
   - "搭一个 LiteLLM 代理网关，给团队分配虚拟密钥并设置每月预算"
+examples_ar:
+  - "استخدم LiteLLM لواجهة LLM موحدة لهذه المهمة"
+  - "ساعدني في تطبيق LiteLLM لواجهة LLM موحدة على مشروعي الحالي"
 ---
 
 # LiteLLM

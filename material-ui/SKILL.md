@@ -1,5 +1,6 @@
 ---
 name: material-ui
+name_ar: "Material UI"
 description: >-
   Material UI (@mui/material) is a React component library that implements
   Google's Material Design, with ready-made buttons, forms, dialogs, tables,
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - react
   - ui-library
@@ -26,11 +28,15 @@ examples:
   - Use material ui for this task
   - Help me apply material ui to my current project
 name_zh: "Material UI 组件库"
+description_ar: "Material UI (@mui/material) مكتبة مكونات React تنفّذ تصميم Material من Google، مع أزرار ونماذج وحوارات وجداول وشبكات تخطيط جاهزة ونظام سمات. استخدم هذه المهارة لإضافة MUI إلى مشروع React أو Next.js App Router، أو بناء سمة علامة تجارية باستخدام createTheme وThemeProvider، أو تنسيق المكونات بخاصية sx، أو إعداد الوضع الداكن بمتغيرات سمة CSS، أو ترقية تعليمات v5-v7 إلى واجهة v9 الحالية باستخدام codemods الرسمية. عبارات التشغيل: «استخدم Material UI»، «إعداد MUI في Next.js»، «سمة MUI بألوان علامتنا التجارية»، «أضف زر تبديل الوضع الداكن إلى MUI»، «أصلح خطأ MUI InputProps بعد الترقية»."
 description_zh: >-
   基于 React 的 Material UI 组件库使用与定制指南，涵盖组件使用、createTheme 主题配置、sx 样式、暗色模式及从 v5 到 v9 的升级迁移。
 examples_zh:
   - "在 Next.js App Router 项目里接入 Material UI 并配置公司品牌主题色"
   - "把项目里的 Material UI 从 v5 升级到 v9 并修复 InputProps 报错"
+examples_ar:
+  - "استخدم Material UI لهذه المهمة"
+  - "ساعدني في تطبيق Material UI على مشروعي الحالي"
 ---
 
 # Material UI — React components that implement Material Design

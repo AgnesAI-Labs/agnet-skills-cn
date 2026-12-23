@@ -1,5 +1,6 @@
 ---
 name: hermes-tweet
+name_ar: "Hermes Tweet"
 description: >-
   Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter
   research, timeline reading, tweet analysis, and approval-gated private or
@@ -14,6 +15,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hermes
   - tweet
@@ -21,11 +23,15 @@ examples:
   - Use hermes tweet for this task
   - Help me apply hermes tweet to my current project
 name_zh: "Hermes Tweet X 研究"
+description_ar: "ثبّت Hermes Tweet وشغّله، وهو إضافة لـ Hermes Agent لبحث X/Twitter وقراءة الخط الزمني وتحليل التغريدات والعمليات الخاصة أو المغيّرة للحالة المشروطة بالموافقة. استخدم هذه المهارة عند تثبيت Hermes Tweet، أو بحث حسابات X/Twitter، أو مراقبة إشارات الإطلاق، أو التحقق من الإشارات، أو تدقيق المسابقات، أو تجهيز عمليات X المشروطة. استخدمه استباقيًا عندما يحتاج سير عمل Hermes Agent إلى سياق X/Twitter حالي. يتطلب XQUIK_API_KEY لأدوات القراءة والإجراءات."
 description_zh: >-
   Hermes Tweet 是 Hermes Agent 的 X/Twitter 插件，用于账号研究、时间线阅读、推文分析、发布信号监控和抽奖核查，私密或改变状态的操作需显式审批。
 examples_zh:
   - "用 Hermes Tweet 监控几个竞品账号最近发布的新品信号"
   - "梳理这条推文下的所有提及并总结舆情"
+examples_ar:
+  - "استخدم Hermes Tweet لهذه المهمة"
+  - "ساعدني في تطبيق Hermes Tweet على مشروعي الحالي"
 ---
 
 # Hermes Tweet

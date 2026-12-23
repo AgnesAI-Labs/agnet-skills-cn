@@ -1,5 +1,6 @@
 ---
 name: cypress-cloud-migration-skill
+name_ar: "ترحيل Cypress Cloud"
 description: >-
   Migrate test automation from Cypress Cloud to TestMu AI (formerly LambdaTest)
   in any language or framework. Covers cypress run --record --key, projectId,
@@ -18,6 +19,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - cypress
   - cloud
@@ -27,11 +29,15 @@ examples:
   - Use cypress cloud migration skill for this task
   - Help me apply cypress cloud migration skill to my current project
 name_zh: "Cypress Cloud 迁移 TestMu AI"
+description_ar: "رحّل أتمتة الاختبار من Cypress Cloud إلى TestMu AI (سابقاً LambdaTest) بأي لغة أو إطار. يغطي cypress run --record --key، وprojectId، وتنسيق --parallel/--group/--ci-build-id، ووضع التسجيل في cypress-io/github-action، وCypress Cloud Test Replay والتحليلات. استخدمه كلما أراد أحد نقل أو تبديل أو توجيه أو ترحيل الاختبارات من Cypress Cloud إلى TestMu AI أو LambdaTest، أو سأل عن المكافئ في TestMu أو LT:Options لميزة أو تكوين أو علم CLI أو API من Cypress Cloud، أو ذكر cypress run --record، أو CYPRESS_RECORD_KEY، أو projectId في cypress.config، أو --parallel، أو --group، أو --ci-build-id، أو cypress-io/github-action record: true، أو Cypress Dashboard، أو أراد خطة ترحيل أو تقديراً أو PR أو قائمة تحقق لمستودع على Cypress Cloud، حتى دون كلمة ترحيل."
 description_zh: >-
   将任意语言或框架的测试自动化从 Cypress Cloud 迁移到 TestMu AI（原 LambdaTest），涵盖 --record 录制、projectId、并行分组编排、GitHub Action 录制模式以及 Test Replay 和报表分析的对应方案。
 examples_zh:
   - "仓库现在用 Cypress Cloud 跑并行测试，帮我出一份迁移到 TestMu AI 的方案"
   - "cypress run --record 在 TestMu AI 里对应什么配置"
+examples_ar:
+  - "استخدم ترحيل Cypress Cloud لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل Cypress Cloud على مشروعي الحالي"
 ---
 
 # Cypress Cloud to TestMu AI migration

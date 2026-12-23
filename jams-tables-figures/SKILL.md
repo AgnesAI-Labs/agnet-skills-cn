@@ -1,5 +1,6 @@
 ---
 name: "jams-tables-figures"
+name_ar: "الجداول والرسوم لـ JAMS"
 description: >-
   Use when building exhibits for a Journal of the Academy of Marketing Science (JAMS) manuscript — the conceptual model figure, measurement and structural tables, interaction/simple-slopes plots, and managerial summary exhibits in APA style. Makes each exhibit self-contained and decision-relevant; it does not write the surrounding prose (jams-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jams tables figures for this task
   - Help me apply jams tables figures to my current project
 name_zh: "《Journal of the Academy of Marketing Science》图表制作"
+description_ar: "يُستخدم عند بناء المعروضات لمخطوطة Journal of the Academy of Marketing Science (JAMS) — رسم النموذج المفاهيمي، وجداول القياس والهيكل، ومخططات التفاعل/الميول البسيطة، والمعروضات الإدارية الموجزة بأسلوب APA. يجعل كل معروضة مكتفية بذاتها وذات صلة بالقرار؛ ولا يكتب النص المحيط (jams-writing-style)."
 description_zh: "按 APA 风格制作《Journal of the Academy of Marketing Science》（JAMS）的图表，包括概念模型图、测量与结构模型表、交互和简单斜率图以及管理汇总表，使每张图表自洽并体现管理意义。"
 examples_zh:
   - "帮我画一张和 JAMS 假设一致的概念模型图"
   - "我的 JAMS 测量和结构结果挤在一张表里读不懂，帮我拆成清晰表格并补交互效应图"
+examples_ar:
+  - "استخدم الجداول والرسوم لـ JAMS لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والرسوم لـ JAMS على مشروعي الحالي"
 ---
 
 # Tables & Figures (jams-tables-figures)

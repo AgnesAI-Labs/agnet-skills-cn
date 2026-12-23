@@ -1,5 +1,6 @@
 ---
 name: "jama-structured-abstract"
+name_ar: "JAMA: الملخص المنظم"
 description: >-
   Use when writing or auditing the JAMA structured abstract and the Key Points box for a JAMA manuscript. Enforces the exact JAMA heading set and quantified results; it does NOT design the study or run statistics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - structured
@@ -16,10 +18,14 @@ examples:
   - Use jama structured abstract for this task
   - Help me apply jama structured abstract to my current project
 name_zh: "《JAMA》结构化摘要"
+description_ar: "يُستخدم عند كتابة أو تدقيق الملخص المنظم لـ JAMA ومربع النقاط الرئيسية لمخطوطة JAMA. يفرض مجموعة عناوين JAMA الدقيقة والنتائج المكمّمة؛ ولا يصمم الدراسة أو يجري الإحصاءات."
 description_zh: "撰写或审查 JAMA 结构化摘要与 Key Points 要点框，严格遵循 JAMA 的标题集合并在结果中给出量化数据，临床试验摘要需包含试验注册号；不负责研究设计或统计。"
 examples_zh:
   - "帮我把这段单段摘要改成 JAMA 要求的结构化摘要，并补上效应量和置信区间"
   - "检查我的 JAMA 稿件有没有 Key Points 框，试验注册号是否写进摘要"
+examples_ar:
+  - "استخدم JAMA: الملخص المنظم لهذه المهمة"
+  - "ساعدني في تطبيق JAMA: الملخص المنظم على مشروعي الحالي"
 ---
 
 # Structured Abstract & Key Points (jama-structured-abstract)

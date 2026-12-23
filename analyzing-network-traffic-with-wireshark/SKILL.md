@@ -1,5 +1,6 @@
 ---
 name: "analyzing-network-traffic-with-wireshark"
+name_ar: "تحليل حركة الشبكة بـ Wireshark"
 description: >-
   'Captures and analyzes network packet data using Wireshark and tshark to identify malicious traffic patterns, diagnose protocol issues, extract artifacts, and support incident response investigations on authorized network segments. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - network
   - traffic
@@ -16,10 +18,14 @@ examples:
   - Use analyzing network traffic with wireshark for this task
   - Help me apply analyzing network traffic with wireshark to my current project
 name_zh: "Wireshark 网络流量分析"
+description_ar: "يلتقط ويحلل بيانات حزم الشبكة باستخدام Wireshark وtshark لتحديد أنماط الحركة الخبيثة وتشخيص مشكلات البروتوكول واستخراج الآثار ودعم تحقيقات الاستجابة للحوادث على مقاطع شبكة مصرح بها."
 description_zh: "用 Wireshark 和 tshark 抓取并分析网络数据包，识别恶意流量模式、排查协议问题、提取文件与凭据等产物，并在授权网段内支持事件响应调查。"
 examples_zh:
   - "用 tshark 从这个 pcap 里导出所有 HTTP 传输的可执行文件和用户名密码"
   - "这段抓包延迟很高，帮我用 Wireshark 分析重传和分片问题"
+examples_ar:
+  - "استخدم تحليل حركة الشبكة بـ Wireshark لهذه المهمة"
+  - "ساعدني في تطبيق تحليل حركة الشبكة بـ Wireshark على مشروعي الحالي"
 ---
 # Analyzing Network Traffic with Wireshark
 

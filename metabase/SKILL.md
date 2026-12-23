@@ -1,5 +1,6 @@
 ---
 name: metabase
+name_ar: "Metabase"
 description: >-
   Metabase is an open-source business intelligence tool for creating dashboards
   and visualizations.
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - metabase
   - business-intelligence
@@ -24,11 +26,15 @@ examples:
   - Use metabase for this task
   - Help me apply metabase to my current project
 name_zh: "Metabase BI"
+description_ar: "Metabase أداة ذكاء أعمال مفتوحة المصدر لإنشاء لوحات معلومات وتصورات. تعلّم نشر Docker واتصالات قواعد البيانات وإنشاء الأسئلة ولوحات المعلومات وتضمين التحليلات واستخدام API."
 description_zh: >-
   Metabase 开源商业智能工具的使用与部署，连接数据库创建问题和图表仪表板，支持嵌入、API 认证、定时导出和告警订阅。
 examples_zh:
   - "在本机用 Docker 启动 Metabase 并连接我们的 Postgres 数据库"
   - "每晚定时把上个月营收报表从 Metabase 导出为 CSV"
+examples_ar:
+  - "استخدم Metabase لهذه المهمة"
+  - "ساعدني في تطبيق Metabase على مشروعي الحالي"
 ---
 
 # Metabase

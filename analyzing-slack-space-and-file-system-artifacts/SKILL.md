@@ -1,5 +1,6 @@
 ---
 name: "analyzing-slack-space-and-file-system-artifacts"
+name_ar: "تحليل مساحات NTFS المهملة وآثارها"
 description: >-
   Examine NTFS slack space, MFT entries, the USN Change Journal, and Alternate Data Streams (ADS) to recover hidden or residual data, reconstruct deleted-file metadata, and reconstruct available file-system change activity from USN records. Use during deep forensic analysis of an NTFS image when standard file recovery is insufficient, such as hunting for data hidden in ADS.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - slack
   - space
@@ -18,10 +20,14 @@ examples:
   - Use analyzing slack space and file system artifacts for this task
   - Help me apply analyzing slack space and file system artifacts to my current project
 name_zh: "NTFS 松弛空间取证分析"
+description_ar: "يفحص المساحات المهملة في NTFS وإدخالات MFT وUSN Change Journal والتدفقات البديلة للبيانات (ADS) لاستعادة البيانات المخفية أو المتبقية، وإعادة بناء البيانات الوصفية للملفات المحذوفة، وإعادة بناء نشاط تغيير نظام الملفات المتاح من سجلات USN. يُستخدم أثناء التحليل الجنائي العميق لصورة NTFS عندما لا يكفي الاستعادة القياسية للملفات، مثل البحث عن بيانات مخفية في ADS."
 description_zh: "检查 NTFS 松弛空间、MFT 条目、USN 更改日志和备用数据流（ADS），用 TSK 工具、MFTECmd、MFTExplorer 和 analyzeMFT 恢复隐藏或残留数据、重建已删除文件元数据及文件系统变更活动。"
 examples_zh:
   - "用 TSK 和 MFTECmd 检查这块 NTFS 镜像的松弛空间和 ADS 里藏了什么"
   - "从 USN 更改日志重建这个分区被删除文件的操作记录"
+examples_ar:
+  - "استخدم تحليل مساحات NTFS المهملة وآثارها لهذه المهمة"
+  - "ساعدني في تطبيق تحليل مساحات NTFS المهملة وآثارها على مشروعي الحالي"
 ---
 
 # Analyzing Slack Space and File System Artifacts

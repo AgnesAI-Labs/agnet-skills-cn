@@ -1,5 +1,6 @@
 ---
 name: "jfr-workflow"
+name_ar: "سير العمل — 金融研究"
 description: >-
   Use when deciding which jfr-* sub-skill to invoke next, or when sequencing manuscript work from fit positioning through rebuttal for 《金融研究》 (Journal of Financial Research). Routes — does not replace — the specialized skills, and cross-refs sibling journal packs.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jfr workflow for this task
   - Help me apply jfr workflow to my current project
 name_zh: "《金融研究》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jfr-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من تحديد الملاءمة حتى الرد على المحكمين لـ《金融研究》 (Journal of Financial Research). توجّه — ولا تحل محل — المهارات المتخصصة، وتشير تبادليًا إلى حزم المجلات الشقيقة."
 description_zh: "梳理《金融研究》稿件的工作流路由：按当前阶段定位到匹配度、识别、机制、文献、图表、投稿或审稿回复等 jfr-* 子技能，并交叉引用同门期刊技能包。"
 examples_zh:
   - "我在写一篇冲《金融研究》的稿子，现在实证做完了，下一步该做什么？"
   - "帮我梳理《金融研究》从选题到外审回复的完整流程"
+examples_ar:
+  - "استخدم سير العمل — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — 金融研究 على مشروعي الحالي"
 ---
 
 # 《金融研究》工作流（jfr-workflow）

@@ -1,5 +1,6 @@
 ---
 name: "jmsc-rebuttal"
+name_ar: "الرد على المحكمين — 管理科学学报"
 description: >-
   Use when writing the response letter for an R&R at 《管理科学学报》 (Journal of Management Sciences in China) — addressing reviewer concerns about assumptions, proof gaps, algorithm analysis, numerical design, and model contribution, with point-by-point responses and exact pointers to revised propositions / appendix. Use only after the manuscript itself is revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jmsc rebuttal for this task
   - Help me apply jmsc rebuttal to my current project
 name_zh: "《管理科学学报》审稿回复"
+description_ar: "استخدمها عند كتابة خطاب الرد لـ R&R في 《管理科学学报》 (Journal of Management Sciences in China) — بمعالجة مخاوف المراجعين حول الافتراضات وفجوات البرهان وتحليل الخوارزمية والتصميم العددي ومساهمة النموذج، بردود نقطة بنقطة وإشارات دقيقة إلى الاقتراحات/الملحق المعدل. استخدمها فقط بعد مراجعة المخطوطة نفسها."
 description_zh: "撰写《管理科学学报》返修阶段的回复信：先修改正文再逐条回应，针对假设、证明漏洞、算法分析、数值设计和模型贡献等该刊典型意见给出回应，并精确指向修订后的命题、公式与附录位置。"
 examples_zh:
   - "收到《管理科学学报》外审意见，说我的假设太强，回复信该怎么辩护或放松重证？"
   - "修改稿改好了，帮我写逐条回复并标出每个修订命题和附录的页码"
+examples_ar:
+  - "استخدم الرد على المحكمين — 管理科学学报 لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 外审回复 / R&R（jmsc-rebuttal）

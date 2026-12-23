@@ -1,5 +1,6 @@
 ---
 name: "poq-transparency-and-data-policy"
+name_ar: "شفافية البيانات وسياساتها لمجلة POQ"
 description: >-
   Use when preparing the transparency materials for a Public Opinion Quarterly (POQ) manuscript — the AAPOR-standard "Appendix A: Disclosure Elements", the replication package deposited to POQ's Harvard Dataverse, and the Data Availability Statement. POQ requires materials that reproduce exactly all published tables and figures, archived before typesetting. Prepares the materials; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - transparency
@@ -17,10 +19,14 @@ examples:
   - Use poq transparency and data policy for this task
   - Help me apply poq transparency and data policy to my current project
 name_zh: "《Public Opinion Quarterly》透明与数据政策"
+description_ar: "استخدمها عند إعداد مواد الشفافية لمخطوطة Public Opinion Quarterly (POQ) — «Appendix A: Disclosure Elements» بمعيار AAPOR، وحزمة التكرار المودعة في Harvard Dataverse الخاصة بـ POQ، وبيان توفر البيانات. تشترط POQ مواد تعيد إنتاج كل الجداول والأشكال المنشورة بدقة، مؤرشفة قبل التنضيد. تجهز المواد؛ ولا تسقط المتطلبات."
 description_zh: "准备《Public Opinion Quarterly》（POQ）的透明材料：AAPOR 标准的 Appendix A 披露元素、存入 POQ 哈佛 Dataverse 的复现包和数据可用性声明。该刊要求材料和代码能精确复现所有已发表图表，并在排版前归档。"
 examples_zh:
   - "帮我整理 POQ 的 Appendix A 披露元素和 Dataverse 复现包"
   - "POQ 要求代码精确复现图表，我的复现包该怎么组织和归档？"
+examples_ar:
+  - "استخدم شفافية البيانات وسياساتها لمجلة POQ لهذه المهمة"
+  - "ساعدني في تطبيق شفافية البيانات وسياساتها لمجلة POQ على مشروعي الحالي"
 ---
 
 # Transparency & Data Policy (poq-transparency-and-data-policy)

@@ -1,17 +1,23 @@
 ---
 name: azure-security-keyvault-keys-java
+name_ar: "مفاتيح Azure Key Vault لـ Java"
 name_zh: "Key Vault 密钥 Java"
+description_ar: "SDK الخاص بمفاتيح Azure Key Vault لـ Java لإدارة المفاتيح التشفيرية. استخدمها عند إنشاء مفاتيح RSA/EC أو إدارتها أو استخدامها، أو تنفيذ عمليات التشفير/فك التشفير/التوقيع/التحقق، أو العمل مع مفاتيح مدعومة بـ HSM."
 description: Azure Key Vault Keys Java SDK for cryptographic key management. Use when creating, managing, or using RSA/EC keys, performing encrypt/decrypt/sign/verify operations, or working with HSM-backed keys.
 description_zh: "Azure Key Vault Keys Java SDK：管理 RSA/EC 密钥并执行加解密、签名与验签操作，支持 HSM 保护密钥。在 Java 中做密钥管理时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an EC key in Key Vault from Java"
   - "Verify a signature with KeyClient"
 examples_zh:
   - "在 Java 里建一个 EC 密钥"
   - "用 KeyClient 验证签名"
+examples_ar:
+  - "أنشئ مفتاح EC في Key Vault من Java"
+  - "تحقق من توقيع باستخدام KeyClient"
 author: Microsoft
 version: 1.0.0
 tags:

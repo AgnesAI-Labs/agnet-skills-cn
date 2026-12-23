@@ -1,5 +1,6 @@
 ---
 name: pyopenms
+name_ar: "pyOpenMS"
 description: >-
   Processes mass spectrometry data with pyOpenMS. Supports proteomics and
   metabolomics workflows—feature detection, peptide/protein identification,
@@ -12,17 +13,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pyopenms
 examples:
   - Use pyopenms for this task
   - Help me apply pyopenms to my current project
 name_zh: "pyOpenMS 质谱分析"
+description_ar: "يعالج بيانات مطيافية الكتلة باستخدام pyOpenMS. يدعم تدفقات عمل البروتيوميات وعلم الأيض — كشف السمات، وتحديد الببتيدات/البروتينات، والتكميم بدون وسم، وتوسيم الأديوكت/الكتلة الدقيقة، وخطوط أنابيب LC-MS/MS المعقدة. يدعم صيغ ملفات وخوارزميات واسعة. للمقارنة الطيفية البسيطة ومطابقة مكتبات الجزيئات الصغيرة استخدم matchms."
 description_zh: >-
   使用 pyOpenMS 处理质谱数据，支持蛋白质组学和代谢组学流程，包括特征检测、肽段与蛋白鉴定、无标记定量、加合物注释以及完整的 LC-MS/MS 分析管线。
 examples_zh:
   - "用 pyOpenMS 处理这批 mzML 文件，做特征检测和无标记定量"
   - "帮我用 pyOpenMS 跑一个完整的 LC-MS/MS 肽段鉴定流程并检查结果置信度"
+examples_ar:
+  - "استخدم pyOpenMS لهذه المهمة"
+  - "ساعدني في تطبيق pyOpenMS على مشروعي الحالي"
 ---
 
 # PyOpenMS

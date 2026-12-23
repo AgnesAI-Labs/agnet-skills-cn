@@ -1,5 +1,6 @@
 ---
 name: "misq-workflow"
+name_ar: "سير عمل MISQ"
 description: >-
   Use when deciding which misq-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through revision for a MIS Quarterly (MISQ) manuscript. Routes — it does not replace — the specialized skills, and it first helps you name which of the four IS research traditions (behavioral, design science, economics, organizational) your paper lives in.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use misq workflow for this task
   - Help me apply misq workflow to my current project
 name_zh: "《MIS Quarterly》项目流程"
+description_ar: "استخدمه عند تقرير أي مهارة فرعية misq-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع إلى المراجعة لمخطوطة MIS Quarterly (MISQ). يوجّه — ولا يستبدل — المهارات المتخصصة، ويساعدك أولاً في تسمية أي من تقاليد بحث نظم المعلومات الأربعة (سلوكي، علم تصميم، اقتصادي، تنظيمي) تعيش فيه ورقتك."
 description_zh: "MISQ 投稿的路由入口：先帮你判断论文属于四种 IS 研究传统中的哪一种，再按选题、理论、研究设计、分析、写作、投稿和修回阶段指向对应的 misq-* 子技能，本身不替代专业子技能。"
 examples_zh:
   - "我刚开始准备 MISQ 稿件，不知道该先用哪个 misq 技能"
   - "论文写到一半不知道下一步该做分析还是贡献凝练，帮我按 MISQ 流程理一下"
+examples_ar:
+  - "استخدم سير عمل MISQ لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل MISQ على مشروعي الحالي"
 ---
 
 # MIS Quarterly Workflow (misq-workflow)

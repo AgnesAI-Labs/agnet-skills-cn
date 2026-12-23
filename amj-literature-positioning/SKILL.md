@@ -1,5 +1,6 @@
 ---
 name: "amj-literature-positioning"
+name_ar: "تحديد موقع الأدبيات AMJ"
 description: >-
   Use when the front end of an Academy of Management Journal (AMJ) manuscript needs to engage the right literatures and stake a clear position in an ongoing theoretical conversation. Positions the paper among theories; it does not derive the hypotheses (amj-theory-development) or write the contribution paragraph (amj-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use amj literature positioning for this task
   - Help me apply amj literature positioning to my current project
 name_zh: "《Academy of Management Journal》文献定位"
+description_ar: "يُستخدم عندما يحتاج الجزء الأمامي من مخطوطة Academy of Management Journal (AMJ) إلى التفاعل مع الأدبيات الصحيحة وإثبات موقف واضح في حوار نظري جارٍ. يحدد موقع الورقة بين النظريات؛ ولا يشتق الفرضيات (amj-theory-development) أو يكتب فقرة الإسهام (amj-contribution-framing)."
 description_zh: "让 AMJ 稿件前端真正介入相关理论对话并表明立场，避免只指出「没人研究过 X」的找缺口写法，梳理焦点领域的经典理论工作与争论中的关键学者。"
 examples_zh:
   - "我的导言只会写『尚无研究探讨 X』，帮我改写成加入理论争论的定位"
   - "帮我找出这个 AMJ 选题该对话的经典理论文献和权威学者"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات AMJ لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات AMJ على مشروعي الحالي"
 ---
 
 # Literature Positioning (amj-literature-positioning)

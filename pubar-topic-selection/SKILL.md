@@ -1,5 +1,6 @@
 ---
 name: "pubar-topic-selection"
+name_ar: "اختيار الموضوع في PAR"
 description: >-
   Use when deciding whether a public-administration project fits Public Administration Review (PAR) and which article type to target. PAR is the practice-bridging ASPA flagship, so the test is dual — a scholarly advance AND a credible "so-what" for public managers. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use pubar topic selection for this task
   - Help me apply pubar topic selection to my current project
 name_zh: "《Public Administration Review》选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع إدارة عامة يناسب Public Administration Review (PAR) وأي نوع مقالة تستهدفه. PAR هي منبر ASPA الرائد الذي يمزج الممارسة، لذا الاختبار مزدوج — تقدم علمي وأهمية («so-what») ذات مصداقية للمديرين العموميين. يساعد في تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "判断公共管理项目是否适合《Public Administration Review》（PAR）以及该选哪种稿件类型：PAR 是美国公共行政学会的旗舰刊，强调连接研究与实践，因此标准是双重的——既有学术推进，又对公共管理者有可信的实践意义。技能帮你框定问题，不收集数据。"
 examples_zh:
   - "我这个基层公务员调查选题适不适合投 PAR，有没有对管理者说得清的意义"
   - "帮我判断这篇公共管理稿件该投《公共行政评论》的哪种文章类型"
+examples_ar:
+  - "استخدم اختيار الموضوع في PAR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في PAR على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (pubar-topic-selection)

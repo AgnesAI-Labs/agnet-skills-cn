@@ -1,5 +1,6 @@
 ---
 name: "conbio-study-design"
+name_ar: "تصميم دراسة Conservation Biology"
 description: >-
   Use when defending the study design of a Conservation Biology manuscript — ecological sampling and inference (detection, spatial structure, pseudoreplication), comparative/observational and quasi-experimental designs (BACI), modeling and synthesis design, and human-dimensions methods. The journal judges each appropriate method on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - study
@@ -16,10 +18,14 @@ examples:
   - Use conbio study design for this task
   - Help me apply conbio study design to my current project
 name_zh: "《Conservation Biology》研究设计"
+description_ar: "استخدمه عند الدفاع عن تصميم الدراسة لمخطوطة Conservation Biology — أخذ العينات والاستدلال البيئي (الاكتشاف، البنية المكانية، التكرار الزائف)، وتصاميم المقارنة/الملاحظة وشبه التجريبية (BACI)، وتصميم النمذجة والتوليف، وأساليب الأبعاد البشرية. تحكم المجلة على كل طريقة مناسبة بشروطها الخاصة. يقوي التصميم؛ ولا يكتب كود."
 description_zh: "为《Conservation Biology》稿件辩护研究设计，按生态抽样与推断（检测、空间结构、伪重复）、比较/观察与 BACI 准实验、建模与综合设计及人类维度方法分别强化，适合回应审稿人对检测、重复或因果主张的质疑。"
 examples_zh:
   - "审稿人质疑我的空间自相关和伪重复，帮我重写研究设计部分"
   - "我想用 BACI 设计评估某项管理干预，帮我论证它在 Conservation Biology 站得住脚"
+examples_ar:
+  - "استخدم تصميم دراسة Conservation Biology لهذه المهمة"
+  - "ساعدني في تطبيق تصميم دراسة Conservation Biology على مشروعي الحالي"
 ---
 
 # Study Design (conbio-study-design)

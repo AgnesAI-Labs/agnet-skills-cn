@@ -1,5 +1,6 @@
 ---
 name: azure-functions
+name_ar: "Azure Functions"
 description: >-
   Build serverless applications with Azure Functions. Create HTTP and
   event-driven
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - azure
   - functions
@@ -22,11 +24,15 @@ examples:
   - Use azure functions for this task
   - Help me apply azure functions to my current project
 name_zh: "Azure Functions 无服务器"
+description_ar: "يبني تطبيقات serverless بـ Azure Functions. ينشئ دوال HTTP وحدثية بربط المدخلات/المخرجات ويهيّئ مشغلات للقوائم والمؤقتات وتخزين blob. يستخدم Durable Functions لتدفقات تنسيق ذات حالة."
 description_zh: >-
   构建基于 Azure Functions 的无服务器应用，创建 HTTP 和事件驱动函数，使用触发器与输入输出绑定，并实现 Durable Functions 有状态工作流。
 examples_zh:
   - "帮我写一个接收 Webhook 并把消息写入队列的 Azure Function"
   - "用 Durable Functions 实现一个订单处理的有状态工作流"
+examples_ar:
+  - "استخدم Azure Functions لهذه المهمة"
+  - "ساعدني في تطبيق Azure Functions على مشروعي الحالي"
 ---
 
 # Azure Functions

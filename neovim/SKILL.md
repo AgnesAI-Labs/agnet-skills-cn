@@ -1,5 +1,6 @@
 ---
 name: neovim
+name_ar: "Neovim"
 description: >-
   Neovim is a terminal text editor configured in Lua, with a built-in LSP
   client, Treesitter parsing and, since 0.12, a built-in plugin manager
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - neovim
   - lua
@@ -25,11 +27,15 @@ examples:
   - Use neovim for this task
   - Help me apply neovim to my current project
 name_zh: "Neovim 编辑器"
+description_ar: "Neovim محرر نصوص طرفي يُهيَّأ بـ Lua، مع عميل LSP مدمج وتحليل Treesitter ومنذ 0.12 مدير إضافات مدمج (vim.pack). استخدم هذه المهارة لتثبيت Neovim، أو كتابة أو إصلاح init.lua، أو إضافة إضافات، أو ربط خوادم اللغة عبر vim.lsp.config وvim.lsp.enable، أو إعداد التنسيق عند الحفظ، أو تشغيل Neovim بلا واجهة للتعديلات النصية. عبارات التشغيل: «set up neovim»، «fix my init.lua»، «neovim LSP not working»، «lspconfig deprecated warning»، «add a plugin to nvim»، «nvim --headless»، «format on save in neovim»."
 description_zh: >-
   终端文本编辑器，使用 Lua 配置，内置 LSP 客户端、Treesitter 解析和 vim.pack 插件管理，可安装、编写 init.lua、配置语言服务器、保存时格式化，也能无头模式执行脚本化编辑。
 examples_zh:
   - "帮我把 Neovim 的 init.lua 配好 Python 的 LSP 和保存自动格式化"
   - "用 nvim --headless 批量重命名一个目录里的类名"
+examples_ar:
+  - "استخدم Neovim لهذه المهمة"
+  - "ساعدني في تطبيق Neovim على مشروعي الحالي"
 ---
 
 # Neovim — Lua-configured terminal editor with built-in LSP

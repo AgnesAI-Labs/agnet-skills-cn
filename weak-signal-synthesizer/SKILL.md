@@ -1,5 +1,6 @@
 ---
 name: weak-signal-synthesizer
+name_ar: "مُركّب الإشارات الضعيفة"
 description: >-
   Identify EMERGING trends by connecting dots across unrelated sources. Monitor
   niche communities, academic research, GitHub, patents, funding, regulatory
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - weak
   - signal
@@ -18,11 +20,15 @@ examples:
   - Use weak signal synthesizer for this task
   - Help me apply weak signal synthesizer to my current project
 name_zh: "弱信号趋势研判"
+description_ar: "اكتشف الاتجاهات الناشئة بربط النقاط عبر مصادر غير مترابطة. راقب المجتمعات المتخصصة والبحث الأكاديمي وGitHub والبراءات والتمويل والتغييرات التنظيمية. تنبّأ بما سيشيع خلال 3-6 أشهر بناءً على الإشارات الضعيفة."
 description_zh: >-
   从细分社区、学术预印本、GitHub 趋势、专利、融资和监管变化等互不相关的来源中捕捉弱信号，串联线索并预测未来 3 到 6 个月可能兴起的趋势。
 examples_zh:
   - "综合最近的开源趋势、论文和融资动态，研判 6 个月后可能火起来的技术方向"
   - "帮我把这些小众社区和监管政策里的弱信号串起来，输出一份趋势预测报告"
+examples_ar:
+  - "استخدم مُركّب الإشارات الضعيفة لهذه المهمة"
+  - "ساعدني في تطبيق مُركّب الإشارات الضعيفة على مشروعي الحالي"
 ---
 
 # Weak Signal Synthesizer

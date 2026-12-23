@@ -1,5 +1,6 @@
 ---
 name: "ajps-tables-figures"
+name_ar: "جداول ورسوم AJPS"
 description: >-
   Use when building tables and figures for an American Journal of Political Science (AJPS) manuscript. AJPS counts table/figure headers and notes toward the word limit, and the deposited code must regenerate every exhibit exactly for third-party verification. Designs self-contained, reproducible exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use ajps tables figures for this task
   - Help me apply ajps tables figures to my current project
 name_zh: "《American Journal of Political Science》图表制作"
+description_ar: "يُستخدم عند بناء الجداول والرسوم لمخطوطة American Journal of Political Science (AJPS). تحسب AJPS عناوين الجداول/الرسوم وملاحظاتها ضمن حد الكلمات، ويجب أن تعيد الشيفرة المودعة توليد كل معروض بالضبط للتحقق من طرف ثالث. يصمّم معروضات مستقلة بذاتها وقابلة للتكرار؛ ولا ينفّذ التحليل."
 description_zh: "为 AJPS 论文设计表格和图形，兼顾表头与注释计入字数上限、每张图表都必须能由存档代码精确复现以通过第三方核验的要求，帮助决定哪些图表放正文、哪些放在线补充材料。"
 examples_zh:
   - "这张主结果表太长了，帮我按 AJPS 规则压缩并确认注释计入字数"
   - "我的事件研究图要过 AJPS 复现核验，帮我检查代码能否精确重绘这张图"
+examples_ar:
+  - "استخدم جداول ورسوم AJPS لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم AJPS على مشروعي الحالي"
 ---
 
 # Tables & Figures (ajps-tables-figures)

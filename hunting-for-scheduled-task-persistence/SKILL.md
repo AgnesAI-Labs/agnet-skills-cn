@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-scheduled-task-persistence"
+name_ar: "صيد ثبات المهام المجدولة"
 description: >-
   Runs a hypothesis-driven threat hunt for Windows Scheduled Task persistence (T1053), guiding SIEM/EDR queries against task creation events (e.g. Event ID 4698), suspicious task actions, and unusual scheduling patterns. Use when hunting for scheduled-task persistence, after threat intel flags related campaigns, during incident response, or when alerts fire on schtasks/at.exe activity.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - scheduled
   - task
@@ -16,10 +18,14 @@ examples:
   - Use hunting for scheduled task persistence for this task
   - Help me apply hunting for scheduled task persistence to my current project
 name_zh: "计划任务持久化狩猎"
+description_ar: "يجري صيدًا مدفوعًا بالفرضيات لثبات المهام المجدولة في Windows (T1053)، ويرشد استعلامات SIEM/EDR حول أحداث إنشاء المهام (مثل Event ID 4698) وإجراءات المهام المشبوهة وأنماط الجدولة غير المعتادة. استخدمه عند صيد ثبات المهام المجدولة، أو بعد أن تشير استخبارات التهديدات إلى حملات ذات صلة، أو أثناء الاستجابة للحوادث، أو عندما تُطلق التنبيهات على نشاط schtasks/at.exe."
 description_zh: "面向 Windows 计划任务持久化（T1053）的假设驱动威胁狩猎，指导对事件 ID 4698 等任务创建事件、可疑任务动作与异常调度模式的 SIEM/EDR 查询。"
 examples_zh:
   - "按假设写几条 Splunk 查询，从 4698 事件里找执行 powershell 或指向临时目录的计划任务"
   - "排查 schtasks.exe 和 at.exe 创建的计划任务，重点看非工作时间触发和伪装成系统任务名的条目"
+examples_ar:
+  - "استخدم صيد ثبات المهام المجدولة لهذه المهمة"
+  - "ساعدني في تطبيق صيد ثبات المهام المجدولة على مشروعي الحالي"
 ---
 
 # Hunting For Scheduled Task Persistence

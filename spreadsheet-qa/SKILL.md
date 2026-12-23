@@ -1,5 +1,6 @@
 ---
 name: spreadsheet-qa
+name_ar: "أسئلة وأجوبة الجداول الحسابية"
 description: >-
   Answers business questions about the user's own spreadsheet or data export
   (CSV, TSV, XLSX from a CRM, Shopify, Stripe, QuickBooks, ad platforms, HR or
@@ -20,6 +21,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - spreadsheet
   - qa
@@ -27,11 +29,15 @@ examples:
   - Use spreadsheet qa for this task
   - Help me apply spreadsheet qa to my current project
 name_zh: "表格数据问答"
+description_ar: "أجب عن أسئلة العمل حول جدول المستخدم الحسابي أو تصدير بياناته (CSV أو TSV أو XLSX من CRM أو Shopify أو Stripe أو QuickBooks أو منصات الإعلان أو أنظمة الموارد البشرية أو الرواتب) بشكل صحيح وقابل للتدقيق. يضع ملفًا أوليًا لكل ملف (الحبيبة، والمفاتيح المكررة، وصفوف Grand Total المدمجة، والأرقام المخزّنة كنص، والعملات المختلطة، والطوابع الزمنية UTC، وتواريخ Excel التسلسلية، والصفوف المخفية)، ويذكر تعريف المقياس المستخدم، ويحسب كل رقم في SQL أو pandas بدلًا من الحساب الذهني، ويفحص الوصلات لتفادي التضاعف، ويوفّق مع إجمالي معروف، ويعيد الاستعلام والمرشحات وأعداد الصفوف والصفوف وراء الإجابة. استخدمه كلما قال المستخدم \"حلّل هذا الجدول\" أو \"كم عدد...\" أو \"ما الإجمالي في هذا التصدير\" أو \"أي العملاء...\" أو \"اعمل جدولًا محوريًا لهذا\" أو \"الإيرادات حسب الشهر\" أو \"أفضل 10\" أو \"ما معدل التسرب/MRR/AOV لدينا\"، أو سأل أي سؤال عن بياناته أو CSV أو ملف Excel، حتى السؤال السريع. استخدمه أيضًا عند طلب تغيير قيم في ملف بيانات."
 description_zh: >-
   针对用户自己的 CSV、TSV 或 XLSX 数据导出准确回答业务问题，先剖析数据特征再明确指标口径，用 SQL 或 pandas 计算并核对总数，附上查询和筛选证据。
 examples_zh:
   - "这个 Shopify 导出表里上个月的总销售额是多少"
   - "按客户统计这份 CRM 导出数据的订单数，并说明口径和筛选条件"
+examples_ar:
+  - "استخدم أسئلة وأجوبة الجداول الحسابية لهذه المهمة"
+  - "ساعدني في تطبيق أسئلة وأجوبة الجداول الحسابية على مشروعي الحالي"
 ---
 
 # Spreadsheet QA

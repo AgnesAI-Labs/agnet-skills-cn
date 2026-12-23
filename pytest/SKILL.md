@@ -1,5 +1,6 @@
 ---
 name: pytest
+name_ar: "pytest"
 description: >-
   pytest is the standard Python test framework: plain assert statements,
   fixtures for setup and teardown, parametrized tests and a large plugin
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - pytest
   - testing
@@ -22,11 +24,15 @@ examples:
   - Use pytest for this task
   - Help me apply pytest to my current project
 name_zh: "pytest 单元测试"
+description_ar: "pytest هو إطار اختبار Python القياسي: عبارات assert بسيطة، وتركيبات (fixtures) للإعداد والتفكيك، واختبارات ذات معلمات، ونظام بيئي واسع من الإضافات. استخدمه عندما يطلب المستخدم كتابة اختبارات وحدة، أو إعداد تركيبات اختبار، أو محاكاة التبعيات، أو تشغيل اختبارات غير متزامنة، أو قياس التغطية، أو تشغيل الاختبارات بالتوازي، أو تطبيق التطوير القائم على الاختبار في Python."
 description_zh: >-
   使用 pytest 编写和运行 Python 测试，涵盖普通 assert 断言、fixture 初始化和清理、参数化测试、mock 依赖、异步测试、覆盖率统计、并行运行及测试驱动开发。
 examples_zh:
   - "用 pytest 给这个定价函数写单元测试，用参数化覆盖边界情况"
   - "pytest 跑异步测试报错说 async def 不受支持，帮我配好 pytest-asyncio"
+examples_ar:
+  - "استخدم pytest لهذه المهمة"
+  - "ساعدني في تطبيق pytest على مشروعي الحالي"
 ---
 
 # pytest

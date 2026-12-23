@@ -1,5 +1,6 @@
 ---
 name: "mw-identification"
+name_ar: "تحديد Management-World"
 description: >-
   Use when the empirical identification strategy is the bottleneck for a Management-World manuscript — quasi-experimental designs (DID, IV, RDD, DML, event study) with Chinese policy shocks. Stress-tests the design before drafting tables.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mw
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use mw identification for this task
   - Help me apply mw identification to my current project
 name_zh: "《管理世界》因果识别策略"
+description_ar: "استخدمه عندما تكون استراتيجية التحديد التجريبي هي العقبة لمخطوطة Management-World — تصميمات شبه تجريبية (DID، IV، RDD، DML، دراسة حدث) مع صدمات سياسة صينية. يختبر التصميم ضاغطًا قبل صياغة الجداول."
 description_zh: "针对《管理世界》实证稿的因果识别瓶颈，比较政策冲击 DID、断点回归、工具变量、双重机器学习与合成控制等设计的编委偏好，逐项检查平行趋势、弱工具、最优带宽、随机安慰剂和异质性处理效应检验是否到位。"
 examples_zh:
   - "我的 DID 用的是 TWFE，审稿人质疑异质性处理效应，《管理世界》稿子该怎么补？"
   - "帮我对比工具变量和断点回归，哪个更符合《管理世界》对识别策略的偏好"
+examples_ar:
+  - "استخدم تحديد Management-World لهذه المهمة"
+  - "ساعدني في تطبيق تحديد Management-World على مشروعي الحالي"
 ---
 
 # 因果识别策略（mw-identification）

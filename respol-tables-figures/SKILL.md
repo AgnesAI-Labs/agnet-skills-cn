@@ -1,5 +1,6 @@
 ---
 name: "respol-tables-figures"
+name_ar: "الجداول والأشكال (Research Policy)"
 description: >-
   Use when exhibits are the bottleneck for a Research Policy (RP) manuscript — designing tables and figures (regression tables, patent/bibliometric maps, event-study plots, case data structures) that carry the innovation mechanism for an interdisciplinary readership. Builds exhibits; it does not run the analysis (respol-data-analysis) or write prose (respol-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use respol tables figures for this task
   - Help me apply respol tables figures to my current project
 name_zh: "《Research Policy》图表制作"
+description_ar: "يُستخدم عندما تكون العروض عنق الزجاجة لمخطوطة في Research Policy (RP) — تصميم الجداول والأشكال (جداول الانحدار، خرائط البراءات/القياس الببليومتري، رسوم دراسة الأحداث، هياكل بيانات دراسة الحالة) التي تحمل آلية الابتكار لجمهور متعدد التخصصات. يبني العروض؛ لا يشغّل التحليل (respol-data-analysis) ولا يكتب النص (respol-writing-style)."
 description_zh: "为跨学科读者设计 Research Policy（RP）稿件的表格与图：回归表、专利与文献计量图谱、事件研究图和案例数据结构都需自解释，让经济学、管理学与政策读者都能读懂。只负责呈现，不跑分析或写正文。"
 examples_zh:
   - "帮我把 Research Policy 论文里的专利网络图改成跨学科读者能看懂的版本"
   - "我的回归表全是一堆系数，帮我重新设计成能突出创新机制的主表"
+examples_ar:
+  - "استخدم الجداول والأشكال (Research Policy) لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال (Research Policy) على مشروعي الحالي"
 ---
 
 # Tables and Figures (respol-tables-figures)

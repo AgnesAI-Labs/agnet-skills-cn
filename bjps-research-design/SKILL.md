@@ -1,5 +1,6 @@
 ---
 name: "bjps-research-design"
+name_ar: "التصميم البحثي لـ BJPS"
 description: >-
   Use when defending the research design of a British Journal of Political Science (BJPS) manuscript — causal identification for quantitative work, case selection and process tracing for qualitative work, experimental and survey-experimental design, or formal-empirical linkage. BJPS judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - research
@@ -16,10 +18,14 @@ examples:
   - Use bjps research design for this task
   - Help me apply bjps research design to my current project
 name_zh: "《British Journal of Political Science》研究设计"
+description_ar: "تُستخدم عند الدفاع عن التصميم البحثي لمخطوطة British Journal of Political Science (BJPS) — التحديد السببي للعمل الكمي، واختيار الحالات وتتبع العملية للعمل النوعي، والتصميم التجريبي والاستقصائي التجريبي، أو الربط الشكلي-التجريبي. يحكم BJPS على كل تقليد بشروطه. يقوّي التصميم؛ ولا يكتب كودًا."
 description_zh: "为 British Journal of Political Science 稿件论证研究设计，覆盖定量因果识别、定性案例选择与过程追踪、实验与调查实验以及形式模型与实证结合，并强调结论能超越单一情境。"
 examples_zh:
   - "帮我为 BJPS 定量论文论证因果识别策略和外部推广性"
   - "我的 BJPS 定性论文案例选择被质疑，怎么回应审稿人？"
+examples_ar:
+  - "استخدم التصميم البحثي لـ BJPS لهذه المهمة"
+  - "ساعدني في تطبيق التصميم البحثي لـ BJPS على مشروعي الحالي"
 ---
 
 # Research Design (bjps-research-design)

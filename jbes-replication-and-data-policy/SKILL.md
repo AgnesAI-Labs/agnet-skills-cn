@@ -1,5 +1,6 @@
 ---
 name: "jbes-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات — JBES"
 description: >-
   Use when assembling the reproducible data-and-code supplement for a Journal of Business & Economic Statistics (JBES) paper under the American Statistical Association (ASA) data-sharing and reproducibility policy. Builds the supplement; it does not run the analysis itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use jbes replication and data policy for this task
   - Help me apply jbes replication and data policy to my current project
 name_zh: "《Journal of Business & Economic Statistics》复现与数据政策"
+description_ar: "استخدمها عند تجميع ملحق البيانات والكود القابل للتكرار لورقة في Journal of Business & Economic Statistics (JBES) وفق سياسة مشاركة البيانات وقابلية التكرار لجمعية الإحصاء الأمريكية (ASA). تبني الملحق؛ ولا تجري التحليل نفسه."
 description_zh: "按美国统计学会（ASA）的数据共享与可复现政策，为《Journal of Business & Economic Statistics》（JBES）论文整理可复现的数据代码补充材料，并处理受限或专有数据的合规披露计划与数据可用性声明。"
 examples_zh:
   - "这篇 JBES 论文要提交数据代码补充包，帮我按 ASA 政策整理成可复现的"
   - "我的 JBES 数据是受限的专有数据，帮我写符合要求的数据可用性声明"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات — JBES لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات — JBES على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jbes-replication-and-data-policy)

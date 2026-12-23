@@ -1,17 +1,23 @@
 ---
 name: diagnose-ci-gate
+name_ar: "تشخيص بوابة CI"
 name_zh: "CI 门禁诊断"
+description_ar: "حدّد ما إذا كان فحص CI الفاشل ناجمًا عن التغيير الحالي، ثم أوصِ بإجراء واحد فقط. استخدمها عندما يفشل فحص مطلوب في طلب سحب، أو عند السؤال «is this failure mine?»، أو عندما تنجح مهمة محليًا وتفشل في CI، أو قبل إعادة محاولة بناء أحمر. تغطي جلب السجل الحقيقي، وقراءة الخطأ الأول لا الذيل، وتصنيف الخطأ / المتذبذب / البيئة / خط الأنابيب، والمقارنة مع الفرع الأساسي والتشغيلات الأخيرة، وإعادة الإنتاج بإصدارات CI، وإصلاح اختبار متذبذب بدل إعادة تشغيله إلى الأبد."
 description: "Determine whether a failing CI check was caused by the current change, then recommend exactly one action. Use when a required check fails on a pull request, when asked \"is this failure mine?\", when a job passes locally but fails in CI, or before retrying a red build. Covers fetching the real log, reading the first error instead of the tail, classifying bug / flaky / environment / pipeline, comparing against the base branch and recent runs, reproducing with CI versions, and fixing a flaky test rather than re-running it forever."
 description_zh: "判断失败的 CI 检查是否由本次改动引起，并只推荐一个行动：拉取真实日志、读首个错误、区分 bug/抖动/环境/管道类失败、与基线分支对比、按 CI 版本复现，修抖动而不是无限重跑。PR 必需检查挂红时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Is this CI failure caused by my change?"
   - "It passes locally but fails in CI"
 examples_zh:
   - "这个 CI 挂了是我的锅吗？"
   - "本地能过但 CI 上就挂"
+examples_ar:
+  - "هل فشل CI هذا ناجم عن تغييري؟"
+  - "ينجح محليًا ويفشل في CI"
 author: GitHub
 version: 1.0.0
 tags:

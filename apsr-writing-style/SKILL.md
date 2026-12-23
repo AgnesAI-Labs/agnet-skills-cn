@@ -1,5 +1,6 @@
 ---
 name: "apsr-writing-style"
+name_ar: "أسلوب كتابة APSR"
 description: >-
   Use when drafting or polishing an American Political Science Review (APSR) manuscript so it reads for the whole discipline, follows the APSA Style Manual, and fits the word caps (most Articles < 11,000 words; Research Notes < 7,000; abstract <= 150 words). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - style
@@ -15,10 +17,14 @@ examples:
   - Use apsr writing style for this task
   - Help me apply apsr writing style to my current project
 name_zh: "《American Political Science Review》写作规范"
+description_ar: "يُستخدم عند صياغة أو صقل مخطوطة American Political Science Review (APSR) بحيث تُقرأ للتخصص بأكمله وتتبع APSA Style Manual وتوافق حدود الكلمات (معظم المقالات أقل من 11,000 كلمة؛ وResearch Notes أقل من 7,000؛ والملخص <= 150 كلمة). يشدّد النثر والتنسيق؛ ولا يختلق المحتوى."
 description_zh: "让《American Political Science Review》稿件面向全学科读者：遵循 APSA 风格手册、减少子领域术语，并满足字数上限（常规论文 11000 词以内、研究笔记 7000 词、摘要不超过 150 词），帮助压缩篇幅而不损失论证。"
 examples_zh:
   - "APSR 稿子超过 11000 词了，帮我删减并保持论证完整"
   - "按 APSR 要求把摘要压到 150 词以内，并检查引用格式是否符合 APSA 手册"
+examples_ar:
+  - "استخدم أسلوب كتابة APSR لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة APSR على مشروعي الحالي"
 ---
 
 # Writing Style (apsr-writing-style)

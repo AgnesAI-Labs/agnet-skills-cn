@@ -1,5 +1,6 @@
 ---
 name: mamba-architecture
+name_ar: "معمارية Mamba"
 description: >-
   State-space model with O(n) complexity vs Transformers' O(n²). 5× faster
   inference, million-token sequences, no KV cache. Selective SSM with
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - model architecture
   - mamba
@@ -22,11 +24,15 @@ examples:
   - Use mamba architecture for this task
   - Help me apply mamba architecture to my current project
 name_zh: "Mamba 状态空间模型"
+description_ar: "نموذج فضاء الحالة بتعقيد O(n) مقابل O(n²) لنماذج المحوّلات. استدلال أسرع بـ 5×، وتسلسلات بملايين الرموز، وبلا ذاكرة KV cache. ‏SSM انتقائي بتصميم واعٍ بالعتاد. Mamba-1 (d_state=16) وMamba-2 (d_state=128، متعدد الرؤوس). نماذج من 130M إلى 2.8B على HuggingFace."
 description_zh: >-
   介绍状态空间模型架构 Mamba，以 O(n) 复杂度实现线性序列建模，支持百万 token 序列且无需 KV 缓存，覆盖 Mamba-1/2 与 HuggingFace 预训练模型用法。
 examples_zh:
   - "用 Mamba-2 搭一个语言模型并加载 HuggingFace 上的预训练权重"
   - "对比 Mamba 和 Transformer 的推理速度与显存占用"
+examples_ar:
+  - "استخدم معمارية Mamba لهذه المهمة"
+  - "ساعدني في تطبيق معمارية Mamba على مشروعي الحالي"
 ---
 
 # Mamba - Selective State Space Models

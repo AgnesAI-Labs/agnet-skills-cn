@@ -1,17 +1,23 @@
 ---
 name: slang-shader-engineer
+name_ar: "مهندس تظليل Slang"
 name_zh: "Slang 着色器开发"
+description_ar: "يُستخدم عند العمل مع تظليلات Slang، ووحدات التظليل، وكود GPU المتوافق مع HLSL، وخطوط الرسوميات، وتظليلات الحوسبة، والتيسيل، وتتبع الأشعة، وكتل المعاملات، والعموميات، والواجهات، والقدرات، والترجمة المتقاطعة، وتحسين التظليل، ومراجعة التظليل، أو تكامل محرك C++ مع Slang. يُفعَّل عند أي ذكر لـ Slang أو ملفات .slang أو slangc أو SPIR-V من Slang أو وحدات Slang أو [shader(\"compute\")] أو [shader(\"vertex\")] أو طلبات كتابة/مراجعة/إعادة هيكلة كود التظليل بميزات لغة حديثة. يُفعَّل أيضًا لأسئلة الترجمة المتقاطعة من Slang إلى HLSL/GLSL/Metal/CUDA، أو عندما يقول المستخدم «تظليل» مع «عموميات» أو «واجهات» أو «كتل معاملات» أو «autodiff» أو «قدرات»."
 description: "Use when working with Slang shaders, shader modules, HLSL-compatible GPU code, graphics pipelines, compute shaders, tessellation, ray tracing, parameter blocks, generics, interfaces, capabilities, cross-compilation, shader optimization, shader review, or C++ engine integration for Slang. Trigger on any mention of Slang, .slang files, slangc, SPIR-V from Slang, Slang modules, [shader(\"compute\")], [shader(\"vertex\")], or requests to write/review/refactor shader code with modern language features. Also trigger for Slang-to-HLSL/GLSL/Metal/CUDA cross-compile questions, or when the user says \"shader\" alongside \"generics\", \"interfaces\", \"parameter blocks\", \"autodiff\", or \"capabilities\"."
 description_zh: "Slang 着色器专家：编写、评审、重构与优化 Slang shader，覆盖泛型、接口、参数块、跨编译到 HLSL/GLSL/Metal/CUDA、SPIR-V、计算着色器与光线追踪。任何涉及 Slang 的工作均触发。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Refactor this shader to use parameter blocks"
   - "Cross-compile Slang to SPIR-V"
 examples_zh:
   - "把这个着色器重构成参数块写法"
   - "把 Slang 编译到 SPIR-V"
+examples_ar:
+  - "أعد هيكلة هذا التظليل لاستخدام كتل المعاملات"
+  - "قم بالترجمة المتقاطعة لـ Slang إلى SPIR-V"
 author: GitHub
 version: 1.0.0
 tags:

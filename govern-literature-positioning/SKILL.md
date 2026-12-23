@@ -1,5 +1,6 @@
 ---
 name: "govern-literature-positioning"
+name_ar: "تموضع الأدبيات لمجلة Governance"
 description: >-
   Use when situating a Governance: An International Journal of Policy, Administration, and Institutions manuscript in the comparative governance / public-policy / public-administration / institutions literatures and distinguishing it from sibling-journal audiences. Positions the contribution; it does not build the theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use govern literature positioning for this task
   - Help me apply govern literature positioning to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》文献定位"
+description_ar: "استخدمه عند وضع مخطوطة لمجلة Governance: An International Journal of Policy, Administration, and Institutions في سياق أدبيات الحوكمة المقارنة / السياسة العامة / الإدارة العامة / المؤسسات، وتمييزها عن جمهور المجلات الشقيقة. يحدد المساهمة؛ ولا يبني النظرية."
 description_zh: "帮助 Governance: An International Journal of Policy, Administration, and Institutions 稿件在比较治理、公共政策、公共行政与制度研究文献中找到对话位置，并与相近期刊的读者区分开，强化贡献陈述；不负责构建理论。"
 examples_zh:
   - "我这篇数字政府比较研究在 Governance 的文献里该怎么定位，和 JPART 的写法有什么区别？"
   - "帮我改写 Governance 稿件的引言，让文献综述指向比较制度治理的学术对话"
+examples_ar:
+  - "استخدم تموضع الأدبيات لمجلة Governance لهذه المهمة"
+  - "ساعدني في تطبيق تموضع الأدبيات لمجلة Governance على مشروعي الحالي"
 ---
 
 # Literature Positioning (govern-literature-positioning)

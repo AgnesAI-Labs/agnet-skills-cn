@@ -1,5 +1,6 @@
 ---
 name: bids
+name_ar: "BIDS"
 description: >-
   Organizes, queries, validates, and converts Brain Imaging Data Structure
   (BIDS) datasets. Supports organizing neuroscience and biomedical data (MRI,
@@ -12,17 +13,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - bids
 examples:
   - Use bids for this task
   - Help me apply bids to my current project
 name_zh: "BIDS 脑影像数据标准"
+description_ar: "ينظم مجموعات بيانات Brain Imaging Data Structure (BIDS) ويستعلم عنها ويتحقق منها ويحوّلها. يدعم تنظيم بيانات علم الأعصاب والبيانات الطبية الحيوية (MRI، EEG، MEG، iEEG، PET، الفحص المجهري، NIRS، التقاط الحركة، EMG، تحليل الطيف بالرنين المغناطيسي، والسلوك)، والاستعلام عن تخطيطات BIDS، والتحقق من الامتثال، وتحويل DICOM إلى BIDS، وكتابة الملفات الجانبية للبيانات الوصفية، أو إنشاء مشتقات BIDS."
 description_zh: >-
   组织、查询、校验和转换脑影像数据结构（BIDS）数据集，覆盖 MRI、EEG、MEG、PET 等多种模态，支持 DICOM 转 BIDS、元数据侧车文件与衍生数据集。
 examples_zh:
   - "把我们的 DICOM 原始数据整理成符合 BIDS 规范的目录结构"
   - "用 BIDS 校验器检查这个数据集，并修复 subject 命名不一致的警告"
+examples_ar:
+  - "استخدم BIDS لهذه المهمة"
+  - "ساعدني في تطبيق BIDS على مشروعي الحالي"
 ---
 
 # Brain Imaging Data Structure (BIDS)

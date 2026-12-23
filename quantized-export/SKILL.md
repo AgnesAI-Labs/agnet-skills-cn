@@ -1,5 +1,6 @@
 ---
 name: quantized-export
+name_ar: "التصدير المكمّم"
 description: >-
   Export a promoted fine-tuned model in the right deployment format — merged
   safetensors, LoRA-only, GGUF with imatrix, or FP8. Use after a checkpoint
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - quantized
   - export
@@ -18,11 +20,15 @@ examples:
   - Use quantized export for this task
   - Help me apply quantized export to my current project
 name_zh: "模型量化导出"
+description_ar: "صدّر نموذجاً مضبوطاً معزّزاً بصيغة النشر الصحيحة — safetensors المدمجة أو LoRA فقط أو GGUF مع imatrix أو FP8. استخدمها بعد أن يجتاز نقطة تحقق الترقية، أو عند اختيار صيغة تكميم لجهاز مستهدف، أو عند فشل نموذج مُصدّر في اختباره السريع."
 description_zh: >-
   将已通过晋升门禁的微调模型导出为适合目标运行时的部署格式，如合并 safetensors、纯 LoRA、带 imatrix 的 GGUF 或 FP8，并用 3 到 5 条黄金输出做导出前后的冒烟对比。
 examples_zh:
   - "这个 LoRA 微调模型已经通过验收，帮我导出成 GGUF 格式给本地 llama.cpp 部署"
   - "导出后的输出和原模型对不上，帮我排查量化格式和冒烟测试"
+examples_ar:
+  - "استخدم التصدير المكمّم لهذه المهمة"
+  - "ساعدني في تطبيق التصدير المكمّم على مشروعي الحالي"
 ---
 
 # Quantized Export

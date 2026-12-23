@@ -1,5 +1,6 @@
 ---
 name: "journal-of-management-studies"
+name_ar: "دليل التقديم إلى مجلة دراسات الإدارة (JMS)"
 description: >-
   Use when targeting Journal of Management Studies (JMS) or deciding whether a theory-driven, methodologically pluralistic management manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - management
@@ -16,10 +18,14 @@ examples:
   - Use journal of management studies for this task
   - Help me apply journal of management studies to my current project
 name_zh: "《Journal of Management Studies》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة دراسات الإدارة (JMS) أو عند تحديد ما إذا كانت مخطوطة في الإدارة مدفوعة بالنظرية ومتعددة المناهج منهجيًا تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估理论驱动、方法多元的管理学稿件是否适合 Journal of Management Studies，该刊兼收定量、定性与概念研究，强调战略、组织理论、组织行为与创业方向的雄心理论化，帮助框定概念贡献并了解体例和桌拒风险。"
 examples_zh:
   - "这篇定性组织理论稿适合投 Journal of Management Studies 吗？"
   - "投 JMS 前检查概念贡献和理论雄心够不够"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة دراسات الإدارة (JMS) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة دراسات الإدارة (JMS) على مشروعي الحالي"
 ---
 
 # Journal of Management Studies (journal-of-management-studies)

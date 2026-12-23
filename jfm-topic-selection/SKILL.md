@@ -1,5 +1,6 @@
 ---
 name: "jfm-topic-selection"
+name_ar: "اختيار الموضوع — JFM"
 description: >-
   Use when deciding whether a question belongs at the Journal of Financial Markets (JFM) — i.e., whether it is genuinely about market microstructure / how markets trade rather than broad asset pricing or corporate finance. Scopes and reroutes; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jfm topic selection for this task
   - Help me apply jfm topic selection to my current project
 name_zh: "《Journal of Financial Markets》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان سؤال ينتمي إلى Journal of Financial Markets (JFM) — أي ما إذا كان فعلًا عن البنية الدقيقة للسوق / كيفية تداول الأسواق لا تسعير الأصول العام أو تمويل الشركات. تحدد النطاق وتعيد التوجيه؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "判断研究问题是否真正属于《Journal of Financial Markets》（JFM）的市场微观结构范畴，而不是宽泛的资产定价或公司金融，并给出改投 JF、JFE、RFS、JFQA 的分流建议。"
 examples_zh:
   - "我的回归里有流动性变量，但这到底算不算 JFM 的微观结构论文？"
   - "手上有 TAQ 数据，但问题可能太宽，帮我判断能不能切出适合 JFM 的微观结构角度"
+examples_ar:
+  - "استخدم اختيار الموضوع — JFM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JFM على مشروعي الحالي"
 ---
 
 # Topic Selection (jfm-topic-selection)

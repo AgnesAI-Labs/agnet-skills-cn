@@ -1,5 +1,6 @@
 ---
 name: ai-video-generator
+name_ar: "مولّد الفيديو بالذكاء الاصطناعي"
 description: >-
   Generate short-form videos with AI — script writing, text-to-speech narration,
   stock footage selection, subtitle generation, and video assembly. Use when:
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - video-generation
   - tiktok
@@ -21,11 +23,15 @@ examples:
   - Use ai video generator for this task
   - Help me apply ai video generator to my current project
 name_zh: "AI 短视频生成"
+description_ar: "يولّد فيديوهات قصيرة بالذكاء الاصطناعي — كتابة السكربت، ورواية تحويل النص إلى كلام، واختيار لقطات أرشيفية، وتوليد الترجمة، وتجميع الفيديو. يُستخدم عند: إنشاء محتوى TikTok/YouTube Shorts/Reels، أو أتمتة إنتاج الفيديو، أو بناء خطوط أنابيب المحتوى."
 description_zh: >-
   自动化生成 TikTok、YouTube Shorts 和 Reels 短视频，涵盖脚本撰写、文本转语音配音、素材库画面匹配、字幕生成和 FFmpeg 合成，适合批量内容生产。
 examples_zh:
   - "帮我批量生成 5 条科技冷知识 TikTok 短视频，自动配旁白和字幕"
   - "做一个每日财经 Shorts 的自动流水线，从选题脚本到成片一次跑完"
+examples_ar:
+  - "استخدم مولّد الفيديو بالذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق مولّد الفيديو بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Video Generator — Short-Form Content Pipeline

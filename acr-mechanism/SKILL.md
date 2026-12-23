@@ -1,5 +1,6 @@
 ---
 name: "acr-mechanism"
+name_ar: "تحليل الآلية ACR"
 description: >-
   Use when the mechanism analysis for a 《会计研究》 (Accounting Research) manuscript is missing or mis-specified — the channel must be an information mechanism (reduce information asymmetry, raise disclosure quality, constrain earnings management, improve audit assurance), not a generic pricing or financing channel. Use after the main result holds.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - mechanism
@@ -15,10 +17,14 @@ examples:
   - Use acr mechanism for this task
   - Help me apply acr mechanism to my current project
 name_zh: "《会计研究》信息机制"
+description_ar: "يُستخدم عندما يكون تحليل الآلية لمخطوطة Accounting Research ناقصًا أو سيئ التحديد — يجب أن تكون القناة آلية معلوماتية (تقليل عدم تماثل المعلومات، رفع جودة الإفصاح، تقييد إدارة الأرباح، تحسين ضمان التدقيق) لا قناة تسعير أو تمويل عامة. يُستخدم بعد ثبات النتيجة الرئيسية."
 description_zh: "在主结果成立后补齐《会计研究》的机制分析：机制必须落在信息渠道，如降低信息不对称、提升披露质量、约束盈余管理或改善审计鉴证，并直接测量信息中介变量、用理论一致的横截面切分，而非泛泛的定价或融资渠道。"
 examples_zh:
   - "我只有主结果，机制只能猜是信息不对称降低，该怎么补检验？"
   - "审稿人说我的机制写成了定价渠道，怎么把信息机理讲清楚？"
+examples_ar:
+  - "استخدم تحليل الآلية ACR لهذه المهمة"
+  - "ساعدني في تطبيق تحليل الآلية ACR على مشروعي الحالي"
 ---
 
 # 信息机制（acr-mechanism）

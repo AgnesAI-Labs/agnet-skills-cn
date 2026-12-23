@@ -1,17 +1,23 @@
 ---
 name: competitive-report-structure
+name_ar: "هيكل التقرير التنافسي"
 name_zh: "竞品报告组装"
+description_ar: "استخدمه بعد أن تنتج benchmark-methodology بطاقات ملفات منافسين مُقيّمة. يجمع النتائج في تقرير بمستوى القرار: خريطة المشهد، وملفات المنافسين، ومصفوفة المقارنة المعيارية، وتحليل المساحات البيضاء، والتوصيات الاستراتيجية، وأسئلة محفزات مواءمة الفريق. الخطوة الأخيرة في خط المنافسة المكون من ثلاث مهارات."
 description: "Use after benchmark-methodology has produced scored competitor profile cards. Assembles findings into a decision-grade report: landscape map, competitor profiles, benchmarking matrix, white-space analysis, strategic recommendations, and team alignment trigger questions. Final step in the three-skill competitive pipeline."
 description_zh: "竞品分析三部曲的最后一步：把已打分的竞品画像卡组装成决策级报告——格局地图、竞品档案、基准矩阵、空白区分析与战略建议，回答和谁竞争、怎么竞争、可防守的空白在哪三个问题。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Assemble the competitor profiles into a report"
   - "Find our defensible white-space"
 examples_zh:
   - "把竞品画像卡组装成报告"
   - "找一下我们可防守的市场空白"
+examples_ar:
+  - "اجمع ملفات المنافسين في تقرير"
+  - "اعثر على مساحتنا البيضاء القابلة للدفاع"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

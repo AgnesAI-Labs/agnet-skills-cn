@@ -1,5 +1,6 @@
 ---
 name: "detecting-t1548-abuse-elevation-control-mechanism"
+name_ar: "كشف إساءة آليات التحكم بالرفع T1548"
 description: >-
   Detect abuse of elevation control mechanisms (T1548), including Windows UAC bypass via auto-elevating binaries like fodhelper.exe and Linux sudo/setuid/setgid exploitation, by monitoring registry changes, integrity-level transitions, and parent-child process relationships via Sysmon and Windows Security events. Use when hunting privilege-escalation activity or validating elevation-abuse detection coverage.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - t1548
   - abuse
@@ -18,10 +20,14 @@ examples:
   - Use detecting t1548 abuse elevation control mechanism for this task
   - Help me apply detecting t1548 abuse elevation control mechanism to my current project
 name_zh: "提权控制机制滥用检测（T1548）"
+description_ar: "اكتشف إساءة استخدام آليات التحكم بالرفع (T1548)، بما فيها تجاوز UAC في Windows عبر ملفات ثنائية ترفع نفسها مثل fodhelper.exe، واستغلال sudo/setuid/setgid في Linux، بمراقبة تغييرات السجل، وانتقالات مستوى السلامة، وعلاقات العمليات الأب-الابن عبر Sysmon وأحداث أمان Windows. استخدمها عند صيد نشاط تصعيد الامتيازات أو التحقق من تغطية كشف إساءة الرفع."
 description_zh: "通过 Sysmon 和 Windows 安全事件监控注册表变更、完整性级别转换和父子进程关系，检测利用 fodhelper.exe 等自动提权二进制绕过 UAC 以及 Linux sudo/setuid/setgid 滥用（T1548）。"
 examples_zh:
   - "检查日志里有没有通过 fodhelper.exe 绕过 UAC 的提权操作"
   - "排查 Linux 主机上异常的 setuid 和 sudo 使用"
+examples_ar:
+  - "استخدم كشف إساءة آليات التحكم بالرفع T1548 لهذه المهمة"
+  - "ساعدني في تطبيق كشف إساءة آليات التحكم بالرفع T1548 على مشروعي الحالي"
 ---
 
 # Detecting T1548 Abuse Elevation Control Mechanism

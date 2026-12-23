@@ -1,17 +1,23 @@
 ---
 name: foundry-agent-sync
+name_ar: "مزامنة وكلاء Foundry"
 name_zh: "Foundry 智能体同步"
+description_ar: "أنشئ وكلاء ذكاء اصطناعي قائمين على المطالبات وزامنهم مباشرة داخل Azure AI Foundry عبر REST API، من بيان JSON محلي. بخلاف مهارات السقالات التي تولّد شيفرة محلية فقط، تسجّل هذه المهارة الوكلاء في خدمة Foundry نفسها — مما يجعلهم متاحين للاستدعاء فورًا. استخدمه عندما يطلب المستخدم إنشاء وكلاء في Foundry، أو مزامنة الوكلاء أو نشرهم أو تسجيلهم أو دفعهم إلى Foundry، أو تحديث تعليمات الوكيل، أو إنشاء سقالة للبيان وسكربت المزامنة لمستودع جديد. كلمات التشغيل: 'create agent in foundry'، 'sync foundry agents'، 'deploy agents to foundry'، 'register agents in foundry'، 'push agents'، 'create foundry agent manifest'، 'scaffold agent sync'."
 description: "Create and synchronize prompt-based AI agents directly within Azure AI Foundry via REST API, from a local JSON manifest. Unlike scaffolding skills that only generate local code, this skill registers agents in the Foundry service itself — making them immediately available for invocation. Use when the user asks to create agents in Foundry, sync, deploy, register, or push agents to Foundry, update agent instructions, or scaffold the manifest and sync script for a new repository. Triggers: 'create agent in foundry', 'sync foundry agents', 'deploy agents to foundry', 'register agents in foundry', 'push agents', 'create foundry agent manifest', 'scaffold agent sync'."
 description_zh: "从本地 JSON 清单经 REST API 在 Azure AI Foundry 中创建并同步基于提示词的智能体：直接注册到 Foundry 服务即刻可调用，区别于只生成本地代码的脚手架。要在 Foundry 上线智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Sync our agent manifest to Foundry"
   - "Register these agents in Foundry"
 examples_zh:
   - "把我们的智能体清单同步到 Foundry"
   - "把这批智能体注册进 Foundry"
+examples_ar:
+  - "زامن بيان وكلائنا إلى Foundry"
+  - "سجّل هؤلاء الوكلاء في Foundry"
 author: GitHub
 version: 1.0.0
 tags:

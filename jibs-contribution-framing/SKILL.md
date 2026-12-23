@@ -1,5 +1,6 @@
 ---
 name: "jibs-contribution-framing"
+name_ar: "صياغة المساهمة — JIBS"
 description: >-
   Use when turning results into an explicit contribution to international-business theory for a Journal of International Business Studies (JIBS) manuscript — stating what the field learns about cross-border activity, why it is non-incremental, and its implications for IB theory, practice, and (per JIBS's mission) societal impact. Frames the claim; it does not run analysis (jibs-data-analysis) or position the literature (jibs-literature-positioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jibs contribution framing for this task
   - Help me apply jibs contribution framing to my current project
 name_zh: "《Journal of International Business Studies》贡献凝练"
+description_ar: "استخدمها عند تحويل النتائج إلى مساهمة صريحة في نظرية الأعمال الدولية لمخطوطة Journal of International Business Studies (JIBS) — ببيان ما يتعلمه المجال عن النشاط عبر الحدود، ولماذا هو غير تزايدي، وآثاره على نظرية الأعمال الدولية والممارسة و(وفق رسالة JIBS) الأثر المجتمعي. تؤطّر الادعاء؛ ولا تجري التحليل (jibs-data-analysis) ولا تحدد موقع الأدبيات (jibs-literature-positioning)."
 description_zh: "把研究成果转化为对国际商务理论的明确贡献：说明该领域关于跨境活动学到了什么、为何不是增量，以及对 IB 理论、实践和《Journal of International Business Studies》（JIBS）重视的社会影响有何意义。"
 examples_zh:
   - "审稿人说我的贡献是增量的，帮我重写引言和讨论里的理论贡献句"
   - "我的发现很稳健，但“对 IB 理论意味着什么”没写出来，帮我凝练"
+examples_ar:
+  - "استخدم صياغة المساهمة — JIBS لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة — JIBS على مشروعي الحالي"
 ---
 
 # Framing the IB Theoretical Contribution (jibs-contribution-framing)

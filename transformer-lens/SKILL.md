@@ -1,5 +1,6 @@
 ---
 name: transformer-lens-interpretability
+name_ar: "TransformerLens للتفسير الميكانيكي"
 description: >-
   Provides guidance for mechanistic interpretability research using
   TransformerLens to inspect and manipulate transformer internals via HookPoints
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mechanistic interpretability
   - transformerlens
@@ -21,11 +23,15 @@ examples:
   - Use transformer lens interpretability for this task
   - Help me apply transformer lens interpretability to my current project
 name_zh: "TransformerLens 机制可解释性"
+description_ar: "يقدّم إرشادات لبحوث قابلية التفسير الميكانيكية باستخدام TransformerLens لفحص داخليات المحوّل والتلاعب بها عبر HookPoints وتخزين التنشيطات مؤقتًا. يُستخدم عند الهندسة العكسية لخوارزميات النموذج، أو دراسة أنماط الانتباه، أو إجراء تجارب ترقيع التنشيطات."
 description_zh: >-
   使用 TransformerLens 进行机制可解释性研究，通过 HookPoint 和激活缓存检查和操纵 Transformer 内部状态，适用于逆向分析模型学到的算法、研究注意力模式以及开展激活修补（因果追踪）实验。
 examples_zh:
   - "用 TransformerLens 对 GPT-2 做激活修补，找出影响代词预测的注意力头"
   - "帮我用 HookPoint 缓存中间激活，分析这个模型的归纳头模式"
+examples_ar:
+  - "استخدم TransformerLens للتفسير الميكانيكي لهذه المهمة"
+  - "ساعدني في تطبيق TransformerLens للتفسير الميكانيكي على مشروعي الحالي"
 ---
 
 # TransformerLens: Mechanistic Interpretability for Transformers

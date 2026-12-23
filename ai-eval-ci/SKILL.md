@@ -1,5 +1,6 @@
 ---
 name: ai-eval-ci
+name_ar: "تقييم الذكاء الاصطناعي في CI"
 description: >-
   Run AI agent and LLM evaluations in CI/CD pipelines — automated quality gates
   that fail the build when AI output quality drops. Use when someone asks to
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - eval
   - ci-cd
@@ -24,11 +26,15 @@ examples:
   - Use ai eval ci for this task
   - Help me apply ai eval ci to my current project
 name_zh: "AI 评估与 CI 质量门禁"
+description_ar: "يشغّل تقييمات وكلاء الذكاء الاصطناعي ونماذج LLM في خطوط CI/CD — بوابات جودة آلية تُفشل البناء عند انخفاض جودة مخرجات الذكاء الاصطناعي. يُستخدم عندما يطلب أحد «test my AI agent» أو «add evals to CI» أو «catch prompt regressions» أو «compare models» أو «evaluate LLM output quality» أو «set up AI quality gates» أو «benchmark my agent before deploying». يغطي أطر التقييم (Cobalt، Promptfoo، Braintrust)، وتنقيط LLM-as-judge، والتوكيدات القائمة على العتبات، وتكامل GitHub Actions."
 description_zh: >-
   把 AI 代理和大语言模型输出评估接入 CI/CD，用 Promptfoo、Braintrust 等框架、LLM 评审打分和阈值断言做自动化质量门禁，在提示词回归或模型切换导致质量下降时让构建失败。
 examples_zh:
   - "给我们的 RAG 客服机器人加上 CI 评估，回答质量低于基线就阻断部署"
   - "帮我用 Promptfoo 对比 GPT-4o 和 Claude Sonnet 在同一组测试用例上的表现"
+examples_ar:
+  - "استخدم تقييم الذكاء الاصطناعي في CI لهذه المهمة"
+  - "ساعدني في تطبيق تقييم الذكاء الاصطناعي في CI على مشروعي الحالي"
 ---
 
 # AI Eval in CI

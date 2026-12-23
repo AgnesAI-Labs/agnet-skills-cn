@@ -1,5 +1,6 @@
 ---
 name: tech-due-diligence
+name_ar: "الفحص التقني النافي للجهالة"
 description: >-
   Technical due diligence for M&A, investment, or acquisition. Reads a target
   company's codebase and generates a comprehensive tech DD report with
@@ -14,6 +15,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - tech
   - due
@@ -22,11 +24,15 @@ examples:
   - Use tech due diligence for this task
   - Help me apply tech due diligence to my current project
 name_zh: "技术尽职调查"
+description_ar: "فحص تقني نافٍ للجهالة للاندماج والاستثمار والاستحواذ. يقرأ قاعدة شيفرة الشركة المستهدفة وينتج تقرير فحص تقني شامل مع تقييم المعمار، وقياس الدين التقني، وتحليل القابلية للتوسع، والوضع الأمني، واستنتاج قدرات الفريق، وجودة نظام البناء، وتغطية الاختبارات، ونضج النشر، ومخاطر تراخيص المصادر المفتوحة. ينتج tech-dd-report.md منسّقًا كمذكرة استثمار حقيقية بتقييمات مخاطر وتكاليف معالجة وتوصية go/no-go."
 description_zh: >-
   面向并购、投资和收购的技术尽职调查，通读目标公司代码库并输出类似投资备忘录的 tech-dd-report.md，涵盖架构、技术债量化、可扩展性、安全态势、团队能力、构建与测试质量及开源许可证风险，并给出风险评级和 go/no-go 建议。
 examples_zh:
   - "我们要收购一家公司，帮我审一下他们的代码库并出一份技术尽调报告"
   - "给投资委员会准备技术尽职调查，重点评估技术债和迁移成本"
+examples_ar:
+  - "استخدم الفحص التقني النافي للجهالة لهذه المهمة"
+  - "ساعدني في تطبيق الفحص التقني النافي للجهالة على مشروعي الحالي"
 ---
 
 # Technical Due Diligence Agent

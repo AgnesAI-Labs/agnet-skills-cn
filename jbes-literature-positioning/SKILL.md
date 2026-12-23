@@ -1,5 +1,6 @@
 ---
 name: "jbes-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JBES"
 description: >-
   Use when positioning a Journal of Business & Economic Statistics (JBES) methods paper against prior econometric and statistical methods. Stakes what is new relative to the existing toolkit; it does not write a standalone literature survey.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jbes literature positioning for this task
   - Help me apply jbes literature positioning to my current project
 name_zh: "《Journal of Business & Economic Statistics》文献定位"
+description_ar: "استخدمها عند تحديد موقع ورقة منهجية في Journal of Business & Economic Statistics (JBES) إزاء الطرق الاقتصادية القياسية والإحصائية السابقة. توضّح ما الجديد مقارنة بالأدوات القائمة؛ ولا تكتب مسحًا أدبيًا مستقلًا."
 description_zh: "将《Journal of Business & Economic Statistics》（JBES）方法论文与已有计量和统计方法对照定位，说清相对于现有工具的创新点与增量，而不是写一篇泛泛的文献综述。"
 examples_zh:
   - "审稿人会问我的 JBES 方法和已有估计量有什么区别，帮我写清创新点"
   - "帮我梳理这篇 JBES 方法论文该对标和比较的现有方法"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JBES لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JBES على مشروعي الحالي"
 ---
 
 # Literature Positioning (jbes-literature-positioning)

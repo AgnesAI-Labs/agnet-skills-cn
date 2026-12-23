@@ -1,5 +1,6 @@
 ---
 name: "jmr-topic-selection"
+name_ar: "اختيار الموضوع — JMR"
 description: >-
   Use when testing whether a marketing question is a fit for the Journal of Marketing Research (JMR) — a methods-/modeling-forward AMA flagship — rather than the managerial Journal of Marketing, the analytical Marketing Science, or the consumer-theory JCR. Locks a question that can clear both JMR's rigor bar and its substantive-contribution bar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jmr topic selection for this task
   - Help me apply jmr topic selection to my current project
 name_zh: "《Journal of Marketing Research》选题定位"
+description_ar: "استخدمها عند اختبار ما إذا كان سؤال تسويقي يناسب Journal of Marketing Research (JMR) — علم AMA رائد معتمد على الطرق/النمذجة — لا Journal of Marketing الإدارية، ولا Marketing Science التحليلية، ولا JCR نظرية المستهلك. تثبّت سؤالًا يجتاز عتبة الصرامة وعتبة المساهمة الجوهرية في JMR."
 description_zh: "检验一个营销问题是否契合《Journal of Marketing Research》（JMR）——AMA 旗下偏方法与建模的旗舰刊，并把它与偏管理导向的 Journal of Marketing、偏解析的 Marketing Science 和偏消费者理论的 JCR 区分开，锁定同时过得了严格性与实质贡献两道门槛的选题。"
 examples_zh:
   - "我的营销选题适合投 JMR、Marketing Science 还是 Journal of Marketing？"
   - "这个发现管理上很有意思但理论上说不清，帮我判断能不能过 JMR 的选题门槛"
+examples_ar:
+  - "استخدم اختيار الموضوع — JMR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JMR على مشروعي الحالي"
 ---
 
 # Topic Selection & JMR Fit (jmr-topic-selection)

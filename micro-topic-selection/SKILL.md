@@ -1,5 +1,6 @@
 ---
 name: "micro-topic-selection"
+name_ar: "اختيار موضوع MICRO"
 description: >-
   Use when deciding whether a project belongs at MICRO (IEEE/ACM International Symposium on Microarchitecture) or should route to ISCA, HPCA, ASPLOS, DAC/ICCAD, SC, or MLSys — testing whether the mechanism truly lives inside the machine, gauging the MICRO evidence bar, and weighing the main track against the new Industry Track.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use micro topic selection for this task
   - Help me apply micro topic selection to my current project
 name_zh: "MICRO 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع ينتمي إلى MICRO (ندوة IEEE/ACM الدولية للمعمارية الدقيقة) أو يجب توجيهه إلى ISCA أو HPCA أو ASPLOS أو DAC/ICCAD أو SC أو MLSys — اختبار ما إذا كانت الآلية تعيش فعلًا داخل الآلة، وقياس معيار أدلة MICRO، وموازنة المسار الرئيسي مقابل مسار الصناعة الجديد."
 description_zh: "判断项目是否属于 MICRO 微体系结构会议，还是该转投 ISCA、HPCA、ASPLOS、DAC/ICCAD、SC 或 MLSys，检验机制是否真在机器内部、评估证据是否够到 MICRO 门槛，并权衡主会与 Industry Track。"
 examples_zh:
   - "我这个缓存一致性机制适合投 MICRO 还是 ISCA"
   - "帮我判断这个硬件加速器工作够不够 MICRO 主会，还是投 Industry Track"
+examples_ar:
+  - "استخدم اختيار موضوع MICRO لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع MICRO على مشروعي الحالي"
 ---
 
 # MICRO Topic Selection

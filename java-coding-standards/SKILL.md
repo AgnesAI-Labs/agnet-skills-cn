@@ -1,17 +1,23 @@
 ---
 name: java-coding-standards
+name_ar: "معايير برمجة Java"
 name_zh: "Java 编码规范"
+description_ar: "معايير برمجة Java لخدمات Spring Boot وQuarkus: التسمية، والثابتية (immutability)، واستخدام Optional، والتدفقات (streams)، والاستثناءات، والأنواع العامة، وCDI، وأنماط التفاعل، وتخطيط المشروع. تطبّق الأعراف الخاصة بالإطار تلقائيًا."
 description: "Java coding standards for Spring Boot and Quarkus services: naming, immutability, Optional usage, streams, exceptions, generics, CDI, reactive patterns, and project layout. Automatically applies framework-specific conventions."
 description_zh: "面向 Spring Boot 与 Quarkus 服务的 Java 编码规范：命名、不可变性、Optional、Stream、异常、泛型、CDI、响应式模式与项目布局，自动应用框架专属约定。写或评审 Java 代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Review this service against Java standards"
   - "Modernize our entity classes"
 examples_zh:
   - "按 Java 规范评审一下这个服务"
   - "把我们的实体类现代化"
+examples_ar:
+  - "راجع هذه الخدمة وفق معايير Java"
+  - "حدّث فئات الكيانات لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

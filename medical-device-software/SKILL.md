@@ -1,5 +1,6 @@
 ---
 name: medical-device-software
+name_ar: "برمجيات الأجهزة الطبية"
 description: >-
   Use for any question about the software inside a medical device, SaMD or
   regulated health app - which IEC 62304 safety class (A/B/C) it is and how much
@@ -13,6 +14,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - medical
   - device
@@ -21,11 +23,15 @@ examples:
   - Use medical device software for this task
   - Help me apply medical device software to my current project
 name_zh: "医疗器械软件合规"
+description_ar: "استخدمه لأي سؤال عن البرمجيات داخل جهاز طبي أو SaMD أو تطبيق صحي منظّم — أي فئة أمان IEC 62304 (A/B/C) هي وكم من العمليات والتوثيق تحتاج هذه الفئة، وما يجب تسجيله عن المكتبات مفتوحة المصدر أو الطرف الثالث (SOUP، SBOM)، ومصفوفة التتبع واختبار الإصدار، وأمان IEC 81001-5-1، أو مستوى توثيق FDA وواجبات الأمان الإلكتروني للأجهزة 524B. يفحص ملفات المستخدم بأربعة نصوص تستشهد بالبند."
 description_zh: >-
   针对医疗器械软件、SaMD 和受监管健康应用，评估 IEC 62304 安全等级、SOUP 与 SBOM 记录、追溯矩阵、IEC 81001-5-1 安全及 FDA 文档要求。
 examples_zh:
   - "判断这款 SaMD 属于 IEC 62304 的哪个安全等级并列出所需文档"
   - "检查我们的 SOUP 清单和追溯矩阵是否符合 IEC 62304 要求"
+examples_ar:
+  - "استخدم برمجيات الأجهزة الطبية لهذه المهمة"
+  - "ساعدني في تطبيق برمجيات الأجهزة الطبية على مشروعي الحالي"
 ---
 
 # Medical Device Software

@@ -1,5 +1,6 @@
 ---
 name: k8s-cost-optimizer
+name_ar: "مُحسّن تكاليف Kubernetes"
 description: >-
   Analyzes Kubernetes cluster resource allocation versus actual usage to find
   waste and generate right-sizing recommendations. Use when someone asks about
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - kubernetes
   - cost-optimization
@@ -23,11 +25,15 @@ examples:
   - Use k8s cost optimizer for this task
   - Help me apply k8s cost optimizer to my current project
 name_zh: "Kubernetes 成本优化"
+description_ar: "يحلل تخصيص موارد عناقيد Kubernetes مقابل الاستخدام الفعلي لتحديد الهدر وتوليد توصيات الضبط المناسب للحجم. استخدمه عندما يسأل أحد عن تكاليف Kubernetes، أو الحاويات (pods) المفرطة التجهيز، أو ضبط طلبات/حدود الموارد، أو كفاءة العنقود، أو خفض فاتورة السحابة لأحمال K8s. كلمات التشغيل: k8s costs، pod resources، right-size، overprovisioned، resource waste، cluster optimization، CPU/memory requests."
 description_zh: >-
   对比 Kubernetes 集群的资源请求与实际用量，识别僵尸部署和过度配置的工作负载，并生成带安全缓冲、兼容 kustomize 的 right-sizing 补丁和汇总报告。
 examples_zh:
   - "审计 prod 命名空间的 CPU 和内存浪费，给出合理的 requests 和 limits 建议"
   - "找出集群里长期空跑的僵尸 Deployment 并生成缩容补丁"
+examples_ar:
+  - "استخدم مُحسّن تكاليف Kubernetes لهذه المهمة"
+  - "ساعدني في تطبيق مُحسّن تكاليف Kubernetes على مشروعي الحالي"
 ---
 
 # Kubernetes Cost Optimizer

@@ -1,5 +1,6 @@
 ---
 name: "international-journal-of-plasticity"
+name_ar: "المجلة الدولية لللدونة (IJP)"
 description: >-
   Use when targeting the International Journal of Plasticity (IJP) or deciding whether a plastic-deformation modeling manuscript fits this venue. Encodes the journal's fit, the constitutive-model-plus-experimental-validation bar, the plasticity-centric scope, the IJP-vs-JMPS routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use international journal of plasticity for this task
   - Help me apply international journal of plasticity to my current project
 name_zh: "《International Journal of Plasticity》期刊匹配"
+description_ar: "استخدمه عند الاستهداف في المجلة الدولية لللدونة (IJP) أو عند تقرير مدى ملاءمة مخطوطة نمذجة التشوه اللدن لهذه المنصة. يرمّز ملاءمة المجلة ومستوى النموذج التكويني مع التحقق التجريبي ونطاق اللدونة-المحور والتوجيه بين IJP وJMPS وإعادة التحقق الرسمي من التقديم واستدلالات الرفض الأولي."
 description_zh: "判断塑性变形建模论文是否适合投 International Journal of Plasticity（IJP）：要求本构模型创新并有实验验证，偏向本构描述而非单纯变形观测，并提示与 JMPS 的分流及官方投稿要求。"
 examples_zh:
   - "我的晶体塑性本构模型论文适合投 IJP 还是 JMPS？"
   - "按 IJP 的标准帮我检查这篇塑性损伤耦合工作的本构贡献"
+examples_ar:
+  - "استخدم المجلة الدولية لللدونة (IJP) لهذه المهمة"
+  - "ساعدني في تطبيق المجلة الدولية لللدونة (IJP) على مشروعي الحالي"
 ---
 
 # International Journal of Plasticity (international-journal-of-plasticity)

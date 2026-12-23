@@ -1,5 +1,6 @@
 ---
 name: "implementing-zero-trust-network-access"
+name_ar: "الوصول الشبكي بالثقة الصفرية"
 description: >-
   Configures Zero Trust Network Access (ZTNA) in AWS, Azure, and GCP using identity-aware proxies, micro-segmentation, and continuous verification with conditional access policies, replacing VPN-based access with BeyondCorp-style architectures. Use when replacing VPN remote access with identity-based controls, limiting lateral movement via micro-segmentation, or exposing cloud workloads to authenticated users without public internet exposure.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - trust
@@ -17,10 +19,14 @@ examples:
   - Use implementing zero trust network access for this task
   - Help me apply implementing zero trust network access to my current project
 name_zh: "云上零信任网络访问"
+description_ar: "يهيّئ الوصول الشبكي بالثقة الصفرية (ZTNA) في AWS وAzure وGCP باستخدام وكلاء واعين بالهوية وتجزئة دقيقة وتحقق مستمر مع سياسات وصول شرطي، ما يستبدل الوصول عبر VPN بمعماريات على غرار BeyondCorp. يُستخدم عند استبدال الوصول البعيد عبر VPN بضوابط قائمة على الهوية، أو الحد من الحركة الجانبية عبر التجزئة الدقيقة، أو كشف أحمال العمل السحابية للمستخدمين الموثقين دون تعريضها للإنترنت العام."
 description_zh: "在 AWS、Azure、GCP 中用身份感知代理、微隔离和条件访问实现零信任网络访问，以 BeyondCorp 式架构替代 VPN 远程接入，在不暴露公网的前提下让通过认证的用户访问云工作负载。"
 examples_zh:
   - "用 GCP Identity-Aware Proxy 替换 VPN 访问内部 Web 应用"
   - "在 AWS 里设计基于身份和微隔离的零信任网络访问方案"
+examples_ar:
+  - "استخدم الوصول الشبكي بالثقة الصفرية لهذه المهمة"
+  - "ساعدني في تطبيق الوصول الشبكي بالثقة الصفرية على مشروعي الحالي"
 ---
 
 # Implementing Zero Trust Network Access

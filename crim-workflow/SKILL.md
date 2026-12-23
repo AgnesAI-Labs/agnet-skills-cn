@@ -1,5 +1,6 @@
 ---
 name: "crim-workflow"
+name_ar: "سير عمل Criminology"
 description: >-
   Use as the entry point for any Criminology (ASC / Wiley) manuscript. Routes to the right crim sub-skill based on where you are in the lifecycle and whether the paper is a full Article or a Research Note. Criminology is theory-forward and interdisciplinary, so the router first checks that the paper makes a criminological contribution, not just reports a crime correlation. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use crim workflow for this task
   - Help me apply crim workflow to my current project
 name_zh: "《Criminology》投稿流程"
+description_ar: "استخدمه كنقطة دخول لأي مخطوطة Criminology ‏(ASC / Wiley). يوجّه إلى المهارة الفرعية الصحيحة لـ crim حسب موقعك في دورة الحياة وما إذا كانت الورقة مقالاً كاملاً أم Research Note. Criminology متقدمة نظرياً ومتعددة التخصصات، لذا يتحقق الموجّه أولاً أن الورقة تقدم مساهمة في علم الجريمة، لا ارتباط جريمة فقط. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "Criminology 投稿的总入口，按科研生命周期和文章类型（Article 或 Research Note）把用户路由到对应的 crim 子技能，并首先确认稿件是否有犯罪学理论或测量贡献而非只报告相关关系。"
 examples_zh:
   - "我准备投 Criminology，该从哪个流程开始？"
   - "帮我判断这份犯罪学初稿的阶段和文章类型，再告诉我用哪个子技能"
+examples_ar:
+  - "استخدم سير عمل Criminology لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Criminology على مشروعي الحالي"
 ---
 
 # Criminology Workflow Router (crim-workflow)

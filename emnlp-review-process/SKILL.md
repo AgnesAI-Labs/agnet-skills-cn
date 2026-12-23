@@ -1,5 +1,6 @@
 ---
 name: "emnlp-review-process"
+name_ar: "عملية مراجعة EMNLP"
 description: >-
   Use when explaining or strategizing around EMNLP's two-stage pipeline — ACL Rolling Review scoring with soundness, excitement, and overall recommendation, area-chair meta-reviews, the commitment step, and conference-side decisions by Senior Area Chairs into Main, Findings, or rejection — including resubmission dynamics and ethics flags.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - review
@@ -16,10 +18,14 @@ examples:
   - Use emnlp review process for this task
   - Help me apply emnlp review process to my current project
 name_zh: "EMNLP 审稿流程"
+description_ar: "استخدمها عند شرح أو وضع استراتيجية حول مسار EMNLP المكوّن من مرحلتين — تقييم ACL Rolling Review بالمتانة والإثارة والتوصية العامة، والمراجعات الوصفية لرئيس المجال، وخطوة الالتزام، وقرارات المؤتمر من رؤساء المجالات الكبار إلى Main أو Findings أو الرفض — بما في ذلك ديناميكيات إعادة التقديم وعلامات الأخلاقيات."
 description_zh: "解释 EMNLP 两阶段评审并据此制定策略：ACL Rolling Review 的 soundness、excitement 与总评分，领域主席 meta-review、commitment 步骤，以及会议侧高级领域主席决定进入主会、Findings 还是拒稿，还包括重投动态与伦理标记。"
 examples_zh:
   - "帮我理一下 EMNLP 从 ARR 投稿到主会/Findings 录用的完整评审流程"
   - "ARR 给了三个评审和 meta-review，帮我判断该 commitment 到 EMNLP 还是重投"
+examples_ar:
+  - "استخدم عملية مراجعة EMNLP لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Review Process

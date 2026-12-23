@@ -1,5 +1,6 @@
 ---
 name: "jpart-review-process"
+name_ar: "عملية المراجعة في JPART"
 description: >-
   Use to understand how the Journal of Public Administration Research and Theory (JPART) evaluates a manuscript — double-blind review, desk screening on theory and fit, the reject / R&R / accept decision categories, and the PMRA/OUP editorial context. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jpart review process for this task
   - Help me apply jpart review process to my current project
 name_zh: "《Journal of Public Administration Research and Theory》审稿流程"
+description_ar: "استخدم هذه المهارة لفهم كيفية تقييم Journal of Public Administration Research and Theory (JPART) للمخطوطة — المراجعة المزدوجة التعمية، والفحص المكتبي للنظرية والملاءمة، وفئات القرار (رفض / مراجعة وإعادة تقديم / قبول)، والسياق التحريري لـ PMRA/OUP. تحدد التوقعات وتشكّل الورقة لتصمد في المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "解释 JPART 如何评审稿件：双盲评审、基于理论与契合度的编辑预审、拒稿或返修或录用的决定类别，以及 PMRA 与牛津大学出版社的编辑背景，帮助预判评审方式并调整稿件。"
 examples_zh:
   - "投 JPART 前想了解它的双盲评审和编辑预审标准"
   - "JPART 被拒了，帮我看决定信属于哪种拒稿并规划下一步"
+examples_ar:
+  - "استخدم عملية المراجعة في JPART لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في JPART على مشروعي الحالي"
 ---
 
 # Review Process (jpart-review-process)

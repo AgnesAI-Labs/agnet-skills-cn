@@ -1,17 +1,23 @@
 ---
 name: unit-test-vue-pinia
+name_ar: "اختبارات وحدة Vue + Pinia"
 name_zh: "Vue/Pinia 单测"
+description_ar: "اكتب وراجع اختبارات الوحدة لقواعد شيفرة Vue 3 + TypeScript + Vitest + Pinia. يُستخدم عند إنشاء أو تحديث اختبارات للمكوّنات وcomposables والمخازن؛ ومحاكاة Pinia باستخدام createTestingPinia؛ وتطبيق أنماط Vue Test Utils؛ وفرض تأكيدات الصندوق الأسود على تفاصيل التنفيذ."
 description: Write and review unit tests for Vue 3 + TypeScript + Vitest + Pinia codebases. Use when creating or updating tests for components, composables, and stores; mocking Pinia with createTestingPinia; applying Vue Test Utils patterns; and enforcing black-box assertions over implementation details.
 description_zh: "为 Vue 3 + TypeScript + Vitest + Pinia 写和评审单元测试：组件、组合式函数与 store 的测试、createTestingPinia 模拟、Vue Test Utils 模式，坚持黑盒断言不测实现细节。写 Vue 单测时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Test this store with createTestingPinia"
   - "Write a behavior-first test for this composable"
 examples_zh:
   - "用 createTestingPinia 测这个 store"
   - "给这个组合式函数写行为优先的测试"
+examples_ar:
+  - "اختبر هذا المخزن باستخدام createTestingPinia"
+  - "اكتب اختباراً سلوكياً أولاً لهذا الـ composable"
 author: GitHub
 version: 1.0.0
 tags:

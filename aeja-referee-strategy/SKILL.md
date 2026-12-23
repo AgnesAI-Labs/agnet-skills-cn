@@ -1,5 +1,6 @@
 ---
 name: "aeja-referee-strategy"
+name_ar: "استراتيجية المحكمين AEJ: Applied"
 description: >-
   Use when anticipating the objections a sophisticated American Economic Journal: Applied Economics (AEJ: Applied) referee will raise, so a manuscript pre-empts them before submission or addresses them in revision. Plans the defense; it does not draft the response letter (aeja-rebuttal) or run the submission preflight (aeja-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use aeja referee strategy for this task
   - Help me apply aeja referee strategy to my current project
 name_zh: "《American Economic Journal: Applied Economics》审稿人策略"
+description_ar: "يُستخدم عند توقع الاعتراضات التي سيثيرها محكّم متقدّم في American Economic Journal: Applied Economics (AEJ: Applied)، حتى تستبقها المخطوطة قبل التقديم أو تعالجها في المراجعة. يخطط الدفاع؛ ولا يصوغ خطاب الرد (aeja-rebuttal) أو يشغّل الفحص النهائي للتقديم (aeja-submission)."
 description_zh: "在投稿前预判 AEJ: Applied 资深审稿人会提出的质疑：提前想好哪些稳健性检查现在做、哪些留作储备，并理解该刊的匿名化评审改革与流程如何影响策略。"
 examples_zh:
   - "投稿 AEJ Applied 前，帮我列出成熟审稿人可能挑出的三个设计漏洞"
   - "哪些稳健性检验该现在做，哪些留到 R&R 再补更划算？"
+examples_ar:
+  - "استخدم استراتيجية المحكمين AEJ: Applied لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين AEJ: Applied على مشروعي الحالي"
 ---
 
 # Referee Strategy (aeja-referee-strategy)

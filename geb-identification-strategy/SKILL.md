@@ -1,5 +1,6 @@
 ---
 name: "geb-identification-strategy"
+name_ar: "استراتيجية التحديد في GEB"
 description: >-
   Use when the analytical core of a Games and Economic Behavior (GEB) manuscript is the bottleneck — assumptions, theorem statements, proof exposition, and generality for a game-theory paper (and the experimental-identification analogue for behavioral work). Stress-tests the argument's correctness, tightness, and readability.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use geb identification strategy for this task
   - Help me apply geb identification strategy to my current project
 name_zh: "《Games and Economic Behavior》识别策略"
+description_ar: "يُستخدم عندما يكون الجوهر التحليلي لمخطوطة Games and Economic Behavior (GEB) هو عنق الزجاجة — الافتراضات، وصياغات المبرهنات، وعرض البراهين، والعمومية لورقة نظرية ألعاب (ونظير التحديد التجريبي للأعمال السلوكية). يختبر صحة الحجة وإحكامها وسهولة قراءتها."
 description_zh: "检验 Games and Economic Behavior 理论论文的逻辑架构：假设是否各司其职、定理陈述与证明是否严密易读、结果是否具有恰当的一般性，以及行为实验如何干净地区分竞争性策略理论。"
 examples_zh:
   - "帮我检查这个博弈论定理的证明有没有隐含假设和错误步骤"
   - "审稿人可能问去掉这个假设是否还成立，帮我加固 GEB 论文的定理表述"
+examples_ar:
+  - "استخدم استراتيجية التحديد في GEB لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد في GEB على مشروعي الحالي"
 ---
 
 # Identification Strategy — Assumptions, Results & Proofs (geb-identification-strategy)

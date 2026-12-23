@@ -1,5 +1,6 @@
 ---
 name: "jeea-robustness"
+name_ar: "المتانة — JEEA"
 description: >-
   Use when the headline result of a Journal of the European Economic Association (JEEA) manuscript needs to be shown stable to specification, sample, inference, and (for theory) assumption perturbations. Organizes robustness around the actual threats a general-interest referee will raise; it does not design the main result.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use jeea robustness for this task
   - Help me apply jeea robustness to my current project
 name_zh: "《Journal of the European Economic Association》稳健性检验"
+description_ar: "استخدمها عندما يلزم إظهار استقرار النتيجة الرئيسية لمخطوطة Journal of the European Economic Association (JEEA) أمام تغييرات المواصفات والعينة والاستدلال (وللنظرية) الافتراضات. تنظم المتانة حول التهديدات الفعلية التي يطرحها محكم اهتمام عام؛ ولا تصمم النتيجة الرئيسية."
 description_zh: "围绕《Journal of the European Economic Association》审稿人真正担心的威胁来组织主结果的稳健性检验，涵盖设定、样本、统计推断（如聚类与同方差假设）以及理论模型假设的扰动，并用标准误或置信集报告。"
 examples_zh:
   - "我的主结果一换设定就变号，帮我按 JEEA 审稿人的思路设计稳健性检验"
   - "这些稳健性表格堆了一堆却说不清逻辑，帮我按威胁重新组织"
+examples_ar:
+  - "استخدم المتانة — JEEA لهذه المهمة"
+  - "ساعدني في تطبيق المتانة — JEEA على مشروعي الحالي"
 ---
 
 # Robustness (jeea-robustness)

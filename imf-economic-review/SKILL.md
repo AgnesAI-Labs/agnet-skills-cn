@@ -1,5 +1,6 @@
 ---
 name: "imf-economic-review"
+name_ar: "مجلة IMF Economic Review"
 description: >-
   Use when targeting IMF Economic Review or deciding whether an international macro / finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - imf
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use imf economic review for this task
   - Help me apply imf economic review to my current project
 name_zh: "《IMF Economic Review》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IMF Economic Review أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد الكلي/المال الدولي تناسب هذه المنصة. يرمّز ملاءمة المجلة وتأطيرها ومعيار المنهج والأدلة وأسلوبها وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "判断一篇国际宏观或金融稿件是否适合投 IMF Economic Review：核对期刊定位、选题框架、方法与证据门槛、写作体例、官方投稿要求，以及常见的直接拒稿情形。"
 examples_zh:
   - "这篇关于资本流动和汇率干预的论文适合投 IMF Economic Review 吗？"
   - "按 IMF Economic Review 的偏好帮我判断这篇国际金融稿子的定位合不合适"
+examples_ar:
+  - "استخدم مجلة IMF Economic Review لهذه المهمة"
+  - "ساعدني في تطبيق مجلة IMF Economic Review على مشروعي الحالي"
 ---
 
 # IMF Economic Review (imf-economic-review)

@@ -1,5 +1,6 @@
 ---
 name: "jmf-tables-figures"
+name_ar: "الجداول والأشكال — JMF"
 description: >-
   Use when building tables and figures for a Journal of Marriage and Family (JMF) manuscript so exhibits are self-contained, accessible, in modified APA style, and count toward the ~35-page (or ~25-page brief-report) limit. JMF counts tables and figures toward the page budget, so exhibits must earn their space. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jmf tables figures for this task
   - Help me apply jmf tables figures to my current project
 name_zh: "《Journal of Marriage and Family》图表制作"
+description_ar: "استخدمها عند بناء جداول وأشكال لمخطوطة Journal of Marriage and Family (JMF) بحيث تكون العروض مستقلة ومتاحة وبأسلوب APA المعدّل وتحسب ضمن حد ~35 صفحة (أو ~25 لتقرير موجز). تحسب JMF الجداول والأشكال في ميزانية الصفحات، لذا يجب أن تستحق العروض مساحتها. تصمم العروض؛ ولا تجري التحليل."
 description_zh: "设计《Journal of Marriage and Family》（JMF）稿件中自包含、无障碍且符合修改版 APA 规范的表格与图。JMF 把摘要、正文、表格和图一并计入约 35 页（简报约 25 页）的页数上限，因此每张图表都要证明自己值得占版面，其余可移入补充材料。"
 examples_zh:
   - "我的主结果表太挤，按 JMF 的 35 页限制看看哪些放正文哪些放附录"
   - "帮我把这张亲子互动图改成符合修改版 APA 的 JMF 图表"
+examples_ar:
+  - "استخدم الجداول والأشكال — JMF لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JMF على مشروعي الحالي"
 ---
 
 # Tables & Figures (jmf-tables-figures)

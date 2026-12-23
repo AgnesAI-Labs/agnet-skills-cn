@@ -1,5 +1,6 @@
 ---
 name: "siggraph-review-process"
+name_ar: "عملية مراجعة SIGGRAPH"
 description: >-
   Use to model the SIGGRAPH / SIGGRAPH Asia Technical Papers review pipeline and calibrate expectations, covering the single 6-point score scale, the primary/secondary/tertiary reviewer structure, the 1000-word rebuttal, the Technical Papers Committee meeting, conditional acceptance with second-stage verification, and the dual-track Journal-vs-Conference decision.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - review
@@ -16,10 +18,14 @@ examples:
   - Use siggraph review process for this task
   - Help me apply siggraph review process to my current project
 name_zh: "SIGGRAPH 审稿流程"
+description_ar: "يُستخدم لنمذجة مسار مراجعة أوراق SIGGRAPH / SIGGRAPH Asia Technical Papers ومعايرة التوقعات، ويغطي مقياس النقاط الواحد من 6 نقاط، وبنية المراجع الأساسي/الثانوي/الثالثي، والرد المحدود بـ1000 كلمة، واجتماع لجنة الأوراق التقنية، والقبول المشروط مع التحقق في المرحلة الثانية، وقرار المسار المزدوج Journal مقابل Conference."
 description_zh: "模拟 SIGGRAPH / SIGGRAPH Asia 技术论文评审流程，涵盖单一6分制评分、主副三级审稿人结构、1000词回复、技术论文委员会会议、有条件录用二阶段核验及 Journal 与 Conference 双轨决定。"
 examples_zh:
   - "SIGGRAPH 的6分制评分和三级审稿人是怎么运作的？"
   - "帮我理解 SIGGRAPH 的条件录用和二阶段核验流程"
+examples_ar:
+  - "استخدم عملية مراجعة SIGGRAPH لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Review Process

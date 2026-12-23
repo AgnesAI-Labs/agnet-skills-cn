@@ -1,5 +1,6 @@
 ---
 name: scikit-survival
+name_ar: "scikit-survival"
 description: >-
   Builds, evaluates, and audits right-censored or competing-risk survival
   workflows with scikit-survival, including leakage-safe preprocessing, model
@@ -10,6 +11,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - scikit
   - survival
@@ -17,11 +19,15 @@ examples:
   - Use scikit survival for this task
   - Help me apply scikit survival to my current project
 name_zh: "scikit-survival 生存分析"
+description_ar: "يبني ويقيّم ويدقق مسارات عمل البقاء ذات الرقابة اليمنى أو المخاطر المتنافسة باستخدام scikit-survival، بما في ذلك المعالجة المسبقة الآمنة من التسريب واختيار النموذج والتنبؤ بالاحتمالات والمقاييس الواعية بالرقابة."
 description_zh: >-
   用 scikit-survival 构建、评估和审查右删失或竞争风险的生存分析流程，包括防泄漏预处理、模型选择、概率预测及删失感知的评估指标，支持 Cox、生存森林和 boosting 等模型。
 examples_zh:
   - "用 scikit-survival 对这批患者数据训练 Cox 模型并计算时间依赖的 AUC"
   - "检查我的生存分析流水线是否存在特征泄漏，并改用合适的校准指标评估"
+examples_ar:
+  - "استخدم scikit-survival لهذه المهمة"
+  - "ساعدني في تطبيق scikit-survival على مشروعي الحالي"
 ---
 
 # scikit-survival

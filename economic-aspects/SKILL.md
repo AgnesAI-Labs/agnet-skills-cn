@@ -1,5 +1,6 @@
 ---
 name: "economic-aspects"
+name_ar: "المراجعة الاقتصادية الصينية"
 description: >-
   Use when targeting 《经济纵横》(Economic Review Journal — 吉林省社会科学院/社科联主办的综合性经济理论月刊, 1985 年创刊, 不收版面费/审稿费) or deciding whether a Chinese econ/policy manuscript fits this venue. Encodes the journal's fit, framing, fee-free policy, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - economic
   - aspects
@@ -15,10 +17,14 @@ examples:
   - Use economic aspects for this task
   - Help me apply economic aspects to my current project
 name_zh: "《经济纵横》投稿定位"
+description_ar: "استخدمها عند استهداف مجلة «Economic Review Journal» (مجلة نظرية اقتصادية شهرية شاملة تديرها أكاديمية جيلين للعلوم الاجتماعية/اتحاد العلوم الاجتماعية، تأسست 1985، بلا رسوم نشر/مراجعة) أو تقرير ما إذا كانت مخطوطة صينية في الاقتصاد/السياسات تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، وسياسة المجانية، وأسلوب الملخص/الكلمات المفتاحية، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "为《经济纵横》投稿做的选题定位与匹配判断：覆盖宏观经济、改革开放、产业政策、区域经济与绿色发展等方向，核对免版面费免审稿费政策、摘要关键词体例和约两个月的审稿周期。"
 examples_zh:
   - "我这篇写共同富裕与数字经济的论文适合投《经济纵横》吗？"
   - "按《经济纵横》的摘要和关键词要求检查稿件，并说明它的收费和审稿周期情况"
+examples_ar:
+  - "استخدم المراجعة الاقتصادية الصينية لهذه المهمة"
+  - "ساعدني في تطبيق المراجعة الاقتصادية الصينية على مشروعي الحالي"
 ---
 
 # 《经济纵横》投稿（economic-aspects）

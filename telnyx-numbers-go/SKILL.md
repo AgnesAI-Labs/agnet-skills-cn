@@ -1,5 +1,6 @@
 ---
 name: "telnyx-numbers-go"
+name_ar: "أرقام الهاتف — Go SDK"
 description: >-
   Search, order, and manage phone numbers by location, features, and coverage.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -16,10 +18,14 @@ examples:
   - Use telnyx numbers go for this task
   - Help me apply telnyx numbers go to my current project
 name_zh: "Telnyx 号码搜索与订购（Go）"
+description_ar: "ابحث عن أرقام هاتف واطلبها وأدِرها حسب الموقع والميزات والتغطية."
 description_zh: "基于 Telnyx Go SDK，按地区、功能和覆盖范围搜索可用电话号码，下单订购并管理已购号码，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 按地区搜索可用的美国本地号码并下单购买"
   - "用 Go SDK，查一下带短信和语音功能的号码库存，再管理我刚买的号码"
+examples_ar:
+  - "استخدم أرقام الهاتف — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق أرقام الهاتف — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

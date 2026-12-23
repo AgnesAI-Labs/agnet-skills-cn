@@ -1,5 +1,6 @@
 ---
 name: "aaai-topic-selection"
+name_ar: "اختيار الموضوع AAAI"
 description: >-
   Use when deciding whether a project is a strong AAAI submission across its broad AI scope, should be reframed or routed to a dedicated track such as AI for Social Impact or AI Alignment, or should instead go to IJCAI, NeurIPS, ICML, ICLR, AISTATS, UAI, ACL, CVPR, KDD, CHI, ICRA, or another specialist venue.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use aaai topic selection for this task
   - Help me apply aaai topic selection to my current project
 name_zh: "AAAI 选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان المشروع تقديمًا قويًا لـ AAAI عبر نطاقه الواسع، أو ينبغي إعادة تأطيره أو توجيهه إلى مسار مخصص مثل الذكاء الاصطناعي للأثر الاجتماعي أو مواءمة الذكاء الاصطناعي، أو يجب توجيهه بدلًا من ذلك إلى IJCAI أو NeurIPS أو ICML أو ICLR أو AISTATS أو UAI أو ACL أو CVPR أو KDD أو CHI أو ICRA أو أي محفل متخصص آخر."
 description_zh: "判断一个项目是否适合作为 AAAI 投稿，是否应重构或改投 AI for Social Impact、AI Alignment 等专门 track，或更适合 IJCAI、NeurIPS、ICML、ICLR、ACL、CVPR 等专业会议，并给出匹配与分流建议。"
 examples_zh:
   - "帮我判断这个研究是投 AAAI 主会好，还是改投 NeurIPS 更合适"
   - "我的论文偏应用部署，AAAI 会不会觉得 AI 贡献不够？"
+examples_ar:
+  - "استخدم اختيار الموضوع AAAI لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع AAAI على مشروعي الحالي"
 ---
 
 # AAAI Topic Selection

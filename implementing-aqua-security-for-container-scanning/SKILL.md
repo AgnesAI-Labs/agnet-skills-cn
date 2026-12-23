@@ -1,5 +1,6 @@
 ---
 name: "implementing-aqua-security-for-container-scanning"
+name_ar: "مسح الحاويات بـ Aqua Security"
 description: >-
   Deploy Aqua Security's Trivy scanner to detect vulnerabilities, misconfigurations, secrets, and license issues in container images across CI/CD pipelines and registries.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - aqua
   - security
@@ -16,10 +18,14 @@ examples:
   - Use implementing aqua security for container scanning for this task
   - Help me apply implementing aqua security for container scanning to my current project
 name_zh: "Aqua Trivy 容器镜像扫描"
+description_ar: "انشر ماسح Trivy من Aqua Security لاكتشاف الثغرات وسوء الإعدادات والأسرار ومشكلات التراخيص في صور الحاويات عبر خطوط CI/CD والسجلات."
 description_zh: "部署 Aqua Security 的 Trivy 扫描器，在 CI/CD 流水线与镜像仓库中检测容器镜像的漏洞、配置错误、密钥泄露与许可证问题，覆盖操作系统包和语言依赖。"
 examples_zh:
   - "在 GitHub Actions 里用 Trivy 扫描镜像，发现高危 CVE 就让构建失败"
   - "用 Trivy 检查这个 Docker 镜像里的系统包、npm 依赖漏洞和误配置的 Dockerfile"
+examples_ar:
+  - "استخدم مسح الحاويات بـ Aqua Security لهذه المهمة"
+  - "ساعدني في تطبيق مسح الحاويات بـ Aqua Security على مشروعي الحالي"
 ---
 
 # Implementing Aqua Security for Container Scanning

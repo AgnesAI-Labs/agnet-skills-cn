@@ -1,5 +1,6 @@
 ---
 name: stripe-integration-expert
+name_ar: "خبير تكامل Stripe"
 description: >-
   Use for any Stripe integration: subscriptions, trials, proration, checkout,
   usage billing, webhooks, customer portal or invoicing in Next.js, Express or
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - stripe
   - integration
@@ -18,11 +20,15 @@ examples:
   - Use stripe integration expert for this task
   - Help me apply stripe integration expert to my current project
 name_zh: "Stripe 集成专家"
+description_ar: "استخدمه لأي تكامل Stripe: الاشتراكات والتجارب والتوزيع النسبي والدفع والفوترة بالاستخدام وwebhooks وبوابة العملاء أو إصدار الفواتير في Next.js أو Express أو Django. يكتب معالجات webhook متساوية الأثر (idempotent) ويصحّح إخفاقات التسليم."
 description_zh: >-
   处理各类 Stripe 集成需求，包括订阅与试用、按比例计费、Checkout、用量计费、Webhook、客户门户和发票，支持 Next.js、Express 和 Django，可编写幂等的 Webhook 处理程序并排查投递失败。
 examples_zh:
   - "在 Next.js 里帮我实现带试用和升降级的 Stripe 订阅流程"
   - "Stripe Webhook 老是重复投递，帮我写一个幂等的处理程序"
+examples_ar:
+  - "استخدم خبير تكامل Stripe لهذه المهمة"
+  - "ساعدني في تطبيق خبير تكامل Stripe على مشروعي الحالي"
 ---
 
 # Stripe Integration Expert

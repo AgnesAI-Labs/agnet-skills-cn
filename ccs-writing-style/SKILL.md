@@ -1,5 +1,6 @@
 ---
 name: "ccs-writing-style"
+name_ar: "أسلوب الكتابة في CCS"
 description: >-
   Use when revising an ACM CCS paper for a precise threat model, calibrated attack/defense claims, 12-page ACM sigconf compression, double-blind wording, adaptive-evaluation honesty, and the security house style that survives an adversarial SIGSAC program committee.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ccs writing style for this task
   - Help me apply ccs writing style to my current project
 name_zh: "ACM CCS 写作风格"
+description_ar: "تُستخدم عند مراجعة ورقة ACM CCS لنموذج تهديد دقيق، وادعاءات هجوم/دفاع معايَرة، وضغط 12 صفحة بصيغة ACM sigconf، وصياغة مزدوجة التعمية، وصدق التقييم التكيفي، وأسلوب الدار الأمني الذي يصمد أمام لجنة برامج SIGSAC عدائية."
 description_zh: "修改 ACM CCS 主论文的写作：把威胁模型写精确、给攻击与防御结论校准措辞、压缩进 12 页 sigconf 篇幅、保持双盲匿名表述、如实汇报自适应评估，并遵循能扛住 SIGSAC 对抗性审稿的安全论文行文体例。"
 examples_zh:
   - "帮我把 CCS 论文的贡献段和威胁模型压缩到 12 页内并保持双盲"
   - "审稿人说我们防御结论夸大了，帮我校准 ACM CCS 的写作表述"
+examples_ar:
+  - "استخدم أسلوب الكتابة في CCS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في CCS على مشروعي الحالي"
 ---
 
 # CCS Writing Style

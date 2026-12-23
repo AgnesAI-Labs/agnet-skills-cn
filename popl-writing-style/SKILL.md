@@ -1,5 +1,6 @@
 ---
 name: "popl-writing-style"
+name_ar: "أسلوب كتابة POPL"
 description: >-
   Use when drafting or revising POPL prose — building the informal-to-formal ramp from a motivating program to definitions to a sharply stated main theorem, keeping notation coherent across 25 pages of text, writing proof sketches that name the hard case, and framing significance as an idea other PL researchers can reuse.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - style
@@ -15,10 +17,14 @@ examples:
   - Use popl writing style for this task
   - Help me apply popl writing style to my current project
 name_zh: "POPL 写作风格"
+description_ar: "استخدمها عند صياغة أو مراجعة نثر POPL — بناء المنحدر من غير الرسمي إلى الرسمي من برنامج محفّز إلى التعريفات إلى مبرهنة رئيسية محكمة الصياغة، والحفاظ على اتساق الترميز عبر 25 صفحة من النص، وكتابة رسومات برهان تسمّي الحالة الصعبة، وتأطير الأهمية كفكرة يمكن لباحثي PL آخرين إعادة استخدامها."
 description_zh: "起草或修改 POPL 行文：搭建从动机程序、定义到精确主定理的非形式到形式过渡，在 25 页内保持记号一致，写出点明难例的证明草图，并把意义表述成其他编程语言研究者可复用的思想。"
 examples_zh:
   - "帮我把 POPL 论文开头从框架介绍改成从一个具体程序切入"
   - "我的 POPL 论文记号前后不一致，帮我通读 25 页并统一符号"
+examples_ar:
+  - "استخدم أسلوب كتابة POPL لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة POPL على مشروعي الحالي"
 ---
 
 # POPL Writing Style

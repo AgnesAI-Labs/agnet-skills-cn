@@ -1,5 +1,6 @@
 ---
 name: jellyfin
+name_ar: "Jellyfin"
 description: >-
   Jellyfin is a free, open-source media server that streams a personal library
   of movies, shows, music and books to browsers, TVs and phones, with a REST API
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - jellyfin
   - media-server
@@ -24,11 +26,15 @@ examples:
   - Use jellyfin for this task
   - Help me apply jellyfin to my current project
 name_zh: "Jellyfin 媒体服务器"
+description_ar: "Jellyfin خادم وسائط حر ومفتوح المصدر يبث مكتبة شخصية من الأفلام والمسلسلات والموسيقى والكتب إلى المتصفحات وأجهزة التلفاز والهواتف، مع REST API للأتمتة. استخدم هذه المهارة لنشر Jellyfin عبر Docker Compose، وإكمال معالج البدء عبر API، وإنشاء مفاتيح API، وإضافة المكتبات، وتشغيل الفحوصات، وسرد العناصر أو البحث فيها من السكربتات. الكلمات المفتاحية: «استضافة خادم وسائط ذاتيًا»، «بديل Plex»، «jellyfin docker compose»، «jellyfin API key»، «scan jellyfin library»، «stream my movie collection at home»."
 description_zh: >-
   Jellyfin 是免费开源的媒体服务器，可将个人电影、剧集、音乐和书籍串流到浏览器、电视和手机，并提供 REST API 用于自动化管理。
 examples_zh:
   - "帮我用 Docker Compose 部署 Jellyfin 并完成初始化向导"
   - "通过 Jellyfin API 扫描媒体库并列出缺失封面的影片"
+examples_ar:
+  - "استخدم Jellyfin لهذه المهمة"
+  - "ساعدني في تطبيق Jellyfin على مشروعي الحالي"
 ---
 
 # Jellyfin — self-hosted media server for your own movies, shows and music

@@ -1,17 +1,23 @@
 ---
 name: impediment-prioritization
+name_ar: "ترتيب أولويات العوائق"
 name_zh: "阻碍项排序"
+description_ar: "يرتب أي قائمة من العوائق وباتجاهاتها باستخدام نموذج تسجيل سلسلة القيمة (ROI وتكلفة التنفيذ وسهولة النشر ومعامل الخطر) ومعادلة ترتيب ثابتة. استخدمه عندما يطلب أحد ترتيب أولويات أو ترتيب أو تسلسل أو فرز العوائق أو الإجراءات المضادة أو بنود المعالجة أو المخاطر أو النتائج أو الفجوات أو بنود العمل أو مدخلات قائمة المهام؛ أو يذكر ترتيب أولويات سلسلة القيمة أو ترتيب الإجراءات المضادة A3 / lean أو تسجيل ROI مقابل الجهد أو بناء قائمة معالجة / تحسين. يعمل مع نتائج GHQR ونتائج التدقيق وبنود عمل الاسترجاع وسجلات المخاطر وفجوات مراجعة المعمارية أو أي قائمة حرة `{impediment, countermeasure}`."
 description: "Ranks any list of impediments and their countermeasures using a value-stream scoring model (ROI, Cost to Implement, Ease of Deployment, Risk Factor) and a fixed prioritization formula. Use when someone asks to prioritize, rank, sequence, or triage impediments, countermeasures, remediation items, risks, findings, gaps, action items, or backlog entries; or mentions value-stream prioritization, A3 / lean countermeasure ranking, ROI vs. effort scoring, or building a remediation / improvement backlog. Works with GHQR findings, audit results, retrospective action items, risk registers, architecture review gaps, or any free-form `{impediment, countermeasure}` list."
 description_zh: "用价值流评分模型（ROI、实施成本、部署难度、风险系数）与固定公式给阻碍项及对策排序：适用于审计发现、复盘行动项、风险登记册、架构评审缺口等任意 {阻碍,对策} 清单。需要给一堆问题排优先级时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Rank these audit findings by impact"
   - "Prioritize our retro action items"
 examples_zh:
   - "按影响给这批审计发现排个序"
   - "把复盘的行动项排一下优先级"
+examples_ar:
+  - "رتّب نتائج التدقيق هذه حسب الأثر"
+  - "رتّب أولويات بنود عمل الاسترجاع لدينا"
 author: ajenns
 version: 2.0.0
 tags:

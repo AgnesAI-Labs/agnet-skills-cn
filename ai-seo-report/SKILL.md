@@ -1,5 +1,6 @@
 ---
 name: ai-seo-report
+name_ar: "تقرير SEO للذكاء الاصطناعي"
 description: >-
   Write the AI SEO Tracker report brief from live MCP data. Use when the user
   wants a TL;DR of AI search visibility, a weekly recap, or the same brief as
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - ai
   - seo
@@ -20,11 +22,15 @@ examples:
   - Use ai seo report for this task
   - Help me apply ai seo report to my current project
 name_zh: "AI SEO 报告简报"
+description_ar: "يكتب موجز تقرير AI SEO Tracker من بيانات MCP الحية. يُستخدم عندما يريد المستخدم ملخصًا سريعًا (TL;DR) لظهور الذكاء الاصطناعي في البحث، أو مراجعة أسبوعية، أو الموجز نفسه الموجود في صفحة التقرير داخل التطبيق. يُفعّل عند «tldr the report» أو «AI SEO brief» أو «why am I missing in ChatGPT»، أو عند جلب https://aiseotracker.com/ai-seo-report/SKILL.md."
 description_zh: >-
   基于 AI SEO Tracker 的实时 MCP 数据撰写 AI 搜索可见性简报，总结品牌在 ChatGPT、Gemini、Perplexity、Copilot 和 AI Overviews 中的提及情况与缺失原因，适用于周报或 TL;DR。
 examples_zh:
   - "根据 AI SEO Tracker 的实时数据给我一份本周 AI 搜索可见性简报"
   - "为什么我们的品牌在 ChatGPT 里没被提到，帮我拉数据并总结原因"
+examples_ar:
+  - "استخدم تقرير SEO للذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق تقرير SEO للذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI SEO report brief

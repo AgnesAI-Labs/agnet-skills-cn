@@ -1,5 +1,6 @@
 ---
 name: "focs-review-process"
+name_ar: "عملية مراجعة FOCS"
 description: >-
   Use when reasoning about how a FOCS (IEEE Symposium on Foundations of Computer Science) submission is evaluated — the TCMF-sponsored program committee, subreferee delegation, double-blind norms the venue adopted years before STOC, the summer decision arc, and what each outcome means for a theory paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - review
@@ -16,10 +18,14 @@ examples:
   - Use focs review process for this task
   - Help me apply focs review process to my current project
 name_zh: "FOCS 审稿流程"
+description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم إلى FOCS (ندوة IEEE لأساسيات علوم الحاسوب) — اللجنة البرنامجية المدعومة من TCMF، وتفويض المراجعين الفرعيين، وأعراف التعمية المزدوجة التي تبنّتها الجهة قبل STOC بسنوات، ومسار القرارات الصيفي، وما يعنيه كل نتيجة لورقة نظرية."
 description_zh: "解析 FOCS 的评审机制：IEEE 计算机学会 TCMF 赞助下的程序委员会、子审稿人委派、早于 STOC 采用的双盲规范、夏季决策时间线以及不同决定对理论论文的含义。"
 examples_zh:
   - "FOCS 的审稿流程是怎样的，程序委员会怎么分派论文？"
   - "帮我理解 FOCS 的七月通知和双盲政策对接下来的投稿意味着什么"
+examples_ar:
+  - "استخدم عملية مراجعة FOCS لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة FOCS على مشروعي الحالي"
 ---
 
 # FOCS Review Process

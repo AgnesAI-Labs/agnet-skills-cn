@@ -1,5 +1,6 @@
 ---
 name: "jar-theory-development"
+name_ar: "تطوير النظرية لـ JAR"
 description: >-
   Use when building the economic mechanism and deriving signed, falsifiable predictions for a Journal of Accounting Research (JAR) manuscript — grounding hypotheses in information economics, contracting, and disclosure theory rather than psychology-style construct chains. Builds the mechanism; it does not design the empirical test (jar-methods) or run it (jar-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jar theory development for this task
   - Help me apply jar theory development to my current project
 name_zh: "《Journal of Accounting Research》理论构建"
+description_ar: "يُستخدم عند بناء الآلية الاقتصادية واستنتاج تنبؤات موقعة وقابلة للتكذيب لمخطوطة Journal of Accounting Research (JAR) — تأصيل الفرضيات في اقتصاديات المعلومات والتعاقد ونظرية الإفصاح بدلًا من سلاسل البناء النفسية. يبني الآلية؛ ولا يصمم الاختبار التجريبي (jar-methods) ولا يجريه (jar-data-analysis)."
 description_zh: "为《Journal of Accounting Research》（JAR）稿件构建经济机制并推导有符号、可证伪的预测，用信息经济学、契约和披露理论为假设奠基，而非心理学式构念链。"
 examples_zh:
   - "我的 JAR 假设只有相关方向没有经济机制，帮我用信息经济学重写预测"
   - "审稿人问为什么理性主体会这么做，帮我补上 JAR 讲求的经济机制"
+examples_ar:
+  - "استخدم تطوير النظرية لـ JAR لهذه المهمة"
+  - "ساعدني في تطبيق تطوير النظرية لـ JAR على مشروعي الحالي"
 ---
 
 # Theory & Prediction Development (jar-theory-development)

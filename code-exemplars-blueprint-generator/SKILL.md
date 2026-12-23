@@ -1,17 +1,23 @@
 ---
 name: code-exemplars-blueprint-generator
+name_ar: "مولّد مخطط نماذج الكود"
 name_zh: "代码范例扫描提示"
+description_ar: "مولّد موجزات محايد التقنية ينشئ موجزات AI قابلة للتخصيص لفحص قواعد الكود وتحديد نماذج كود عالية الجودة. يدعم لغات برمجة متعددة (.NET، Java، JavaScript، TypeScript، React، Angular، Python) بعمق تحليل قابل للتهيئة وطرق تصنيف وتنسيقات توثيق لتأسيس معايير البرمجة والحفاظ على الاتساق عبر فرق التطوير."
 description: Technology-agnostic prompt generator that creates customizable AI prompts for scanning codebases and identifying high-quality code exemplars. Supports multiple programming languages (.NET, Java, JavaScript, TypeScript, React, Angular, Python) with configurable analysis depth, categorization methods, and documentation formats to establish coding standards and maintain consistency across development teams.
 description_zh: "技术无关的提示词生成器：为扫描代码库并识别高质量代码范例生成可定制的 AI 提示词，支持 .NET、Java、TS、React、Angular、Python 等语言与可配置的扫描深度和文档格式。建立团队编码标准时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a prompt to find code exemplars"
   - "Scan our repo for best-practice examples"
 examples_zh:
   - "生成一个扫描代码范例的提示词"
   - "在仓库里找最佳实践代码示例"
+examples_ar:
+  - "ولّد موجزًا للعثور على نماذج الكود"
+  - "افحص مستودعنا لأمثلة أفضل الممارسات"
 author: GitHub
 version: 1.0.0
 tags:

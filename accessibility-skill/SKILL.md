@@ -1,5 +1,6 @@
 ---
 name: accessibility-skill
+name_ar: "اختبار إمكانية الوصول الآلي"
 description: >-
   Adds automated accessibility (a11y) testing to test suites on TestMu AI cloud
   by enabling WCAG scans through driver capabilities. Framework-agnostic, works
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - accessibility
   - skill
@@ -20,11 +22,15 @@ examples:
   - Use accessibility skill for this task
   - Help me apply accessibility skill to my current project
 name_zh: "TestMu AI 无障碍测试"
+description_ar: "يضيف اختبار إمكانية الوصول (a11y) الآلي إلى أجنحة الاختبار على سحابة TestMu AI عبر تمكين فحوص WCAG من خلال قدرات المشغّل (driver capabilities). مستقل عن الإطار، ويعمل مع Selenium وPlaywright وCypress. يُستخدم عند ذكر المستخدم «accessibility» أو «a11y» أو «WCAG» أو «accessibility scan» أو «accessibility testing». يُفعّل عند: «accessibility testing»، «a11y scan»، «WCAG compliance»، «accessibility audit LambdaTest»، «is my page accessible»."
 description_zh: >-
   在 TestMu AI 云平台上为现有自动化测试套件开启无障碍扫描，通过 driver 能力调用 WCAG 检查，兼容 Selenium、Playwright、Cypress 和 Appium，结果展示在 Accessibility 仪表板，便于集成到 CI。
 examples_zh:
   - "在 Playwright 测试里开启 TestMu AI 的无障碍扫描，并处理返回的报告"
   - "帮我在 Selenium 测试套件里加 WCAG 合规检查，覆盖桌面和移动端"
+examples_ar:
+  - "استخدم اختبار إمكانية الوصول الآلي لهذه المهمة"
+  - "ساعدني في تطبيق اختبار إمكانية الوصول الآلي على مشروعي الحالي"
 ---
 
 # Accessibility Testing Skill

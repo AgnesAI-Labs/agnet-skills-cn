@@ -1,5 +1,6 @@
 ---
 name: "smr-method-contribution"
+name_ar: "المساهمة المنهجية في SMR"
 description: >-
   Use when sharpening the core methodological claim of a Sociological Methods & Research (SMR) paper — the new estimator/design/diagnostic and exactly what it fixes versus existing methods. Frames and bounds the contribution; does not derive its properties or run simulations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - method
@@ -16,10 +18,14 @@ examples:
   - Use smr method contribution for this task
   - Help me apply smr method contribution to my current project
 name_zh: "《Sociological Methods & Research》方法贡献"
+description_ar: "استخدمه عند شحذ الادعاء المنهجي الجوهري لورقة Sociological Methods & Research (SMR) — المقدّر أو التصميم أو التشخيص الجديد وما يصلحه بالضبط مقابل المناهج القائمة. يؤطّر المساهمة ويحدّ حدودها؛ ولا يشتق خصائصها أو يشغّل المحاكاة."
 description_zh: "打磨 SMR 方法论文的核心方法贡献句：说清提出的新估计量、设计或诊断工具相对现有方法修正了什么，贡献大小是否合乎比例、能否被研究者直接采用；不负责推导性质或跑模拟。"
 examples_zh:
   - "帮我用一句话讲清这篇 SMR 方法论文到底贡献了什么"
   - "SMR 方法贡献是不是说得太泛了，帮我收紧贡献声明和适用边界"
+examples_ar:
+  - "استخدم المساهمة المنهجية في SMR لهذه المهمة"
+  - "ساعدني في تطبيق المساهمة المنهجية في SMR على مشروعي الحالي"
 ---
 
 # SMR Method Contribution

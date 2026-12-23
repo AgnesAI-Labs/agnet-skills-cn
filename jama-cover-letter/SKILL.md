@@ -1,5 +1,6 @@
 ---
 name: "jama-cover-letter"
+name_ar: "JAMA: خطاب الإرفاق"
 description: >-
   Use when drafting the editor-facing cover letter that pitches a JAMA manuscript's general medical importance and confirms compliance. Frames the pitch and declarations; it does NOT write the manuscript or the abstract.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use jama cover letter for this task
   - Help me apply jama cover letter to my current project
 name_zh: "《JAMA》投稿信"
+description_ar: "يُستخدم عند صياغة خطاب الإرفاق الموجه للمحرر الذي يعرض الأهمية الطبية العامة لمخطوطة JAMA ويؤكد الامتثال. يؤطر العرض والإقرارات؛ ولا يكتب المخطوطة أو الملخص."
 description_zh: "起草面向编辑的 JAMA 投稿信，用一页篇幅讲清稿件的总体医学重要性和主要结果（含效应量与 95% 置信区间），并前置声明原创性、注册与利益披露；不写正文和摘要。"
 examples_zh:
   - "稿件写完了，帮我给 JAMA 写一封突出总体医学重要性的投稿信"
   - "帮我检查 JAMA 投稿信有没有写清注册状态、原创性和利益冲突声明"
+examples_ar:
+  - "استخدم JAMA: خطاب الإرفاق لهذه المهمة"
+  - "ساعدني في تطبيق JAMA: خطاب الإرفاق على مشروعي الحالي"
 ---
 
 # Cover Letter (jama-cover-letter)

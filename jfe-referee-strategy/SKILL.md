@@ -1,5 +1,6 @@
 ---
 name: "jfe-referee-strategy"
+name_ar: "استراتيجية المحكمين — JFE"
 description: >-
   Use when anticipating and pre-empting the objections a Journal of Financial Economics (JFE) referee will raise — endogeneity, fragility, multiple testing, alternative explanations. Builds a defense plan before or during review; it does not draft the post-R&R response letter (jfe-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use jfe referee strategy for this task
   - Help me apply jfe referee strategy to my current project
 name_zh: "《Journal of Financial Economics》审稿人策略"
+description_ar: "استخدمها عند توقع واستباق اعتراضات محكم Journal of Financial Economics (JFE) — الداخلية، والهشاشة، والاختبارات المتعددة، والتفسيرات البديلة. تبني خطة دفاع قبل المراجعة أو خلالها؛ ولا تصوغ خطاب الرد بعد R&R (jfe-rebuttal)."
 description_zh: "在投稿前或审稿过程中预判《Journal of Financial Economics》（JFE）审稿人会提的质疑（内生性、脆弱性、多重检验、替代解释），并规划哪些该补、哪些该争、哪些该让的应对策略。"
 examples_zh:
   - "帮我做一次投稿前自查，列出 JFE 审稿人最可能开火的四个弱点"
   - "一审回来了，哪些意见必须照做，哪些可以礼貌地争一下？"
+examples_ar:
+  - "استخدم استراتيجية المحكمين — JFE لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين — JFE على مشروعي الحالي"
 ---
 
 # Referee Strategy (jfe-referee-strategy)

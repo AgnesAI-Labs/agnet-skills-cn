@@ -1,17 +1,23 @@
 ---
 name: power-platform-mcp-connector-suite
+name_ar: "حزمة موصلات MCP لـ Power Platform"
 name_zh: "Power Platform MCP 连接器"
+description_ar: "إنشاء موصل مخصّص كامل لـ Power Platform مع تكامل MCP من أجل Copilot Studio — يشمل توليد المخططات واستكشاف الأخطاء والتحقق."
 description: Generate complete Power Platform custom connector with MCP integration for Copilot Studio - includes schema generation, troubleshooting, and validation
 description_zh: "生成带 MCP 集成的完整 Power Platform 自定义连接器（面向 Copilot Studio）：schema 生成、排障与校验。要给 Copilot Studio 建自定义连接器时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate an MCP custom connector"
   - "Validate the connector schema"
 examples_zh:
   - "生成一个 MCP 自定义连接器"
   - "校验一下连接器的 schema"
+examples_ar:
+  - "أنشئ موصلًا مخصّصًا لـ MCP"
+  - "تحقق من مخطط الموصل"
 author: GitHub
 version: 1.0.0
 tags:

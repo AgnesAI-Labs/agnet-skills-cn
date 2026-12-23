@@ -1,17 +1,23 @@
 ---
 name: sponsor-finder
+name_ar: "باحث الرعاة"
 name_zh: "开源赞助发现"
+description_ar: "اكتشف أي تبعيات مستودع GitHub يمكن دعمها عبر GitHub Sponsors. يستخدم واجهة deps.dev API لحل التبعيات عبر npm وPyPI وCargo وGo وRubyGems وMaven وNuGet. يفحص بيانات تمويل npm وملفات FUNDING.yml والبحث على الويب. يتحقق من كل رابط. يعرض التبعيات المباشرة وغير المباشرة مع بيانات صحة OSSF Scorecard. استدعِه بـ /sponsor متبوعًا بمالك/مستودع GitHub (مثل \"/sponsor expressjs/express\")."
 description: "Find which of a GitHub repository's dependencies are sponsorable via GitHub Sponsors. Uses deps.dev API for dependency resolution across npm, PyPI, Cargo, Go, RubyGems, Maven, and NuGet. Checks npm funding metadata, FUNDING.yml files, and web search. Verifies every link. Shows direct and transitive dependencies with OSSF Scorecard health data. Invoke with /sponsor followed by a GitHub owner/repo (e.g. \"/sponsor expressjs/express\")."
 description_zh: "找出仓库依赖中哪些维护者可通过 GitHub Sponsors 赞助：用 deps.dev 解析 npm/PyPI/Cargo/Go 等依赖，核对 funding 元数据与 FUNDING.yml 并验证每个链接，附 OSSF Scorecard 健康数据。想回馈开源依赖时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Find sponsorable dependencies of this repo"
   - "Check who maintains our core dependencies"
 examples_zh:
   - "看看这个仓库的依赖里谁可以赞助"
   - "查一下我们核心依赖的维护者"
+examples_ar:
+  - "اعثر على التبعيات القابلة للرعاية في هذا المستودع"
+  - "تحقّق ممن يصون تبعياتنا الأساسية"
 author: GitHub
 version: 1.0.0
 tags:

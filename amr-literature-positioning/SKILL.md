@@ -1,5 +1,6 @@
 ---
 name: "amr-literature-positioning"
+name_ar: "تحديد موقع الأدبيات AMR"
 description: >-
   Use when you must identify which theoretical conversation an Academy of Management Review (AMR) manuscript enters and how it "challenges and extends" that conversation. Positions the argument within a literature; it does NOT summarize the field (AMR punishes review-essays) and does NOT build the new theory (that is amr-theory-development).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use amr literature positioning for this task
   - Help me apply amr literature positioning to my current project
 name_zh: "《Academy of Management Review》文献定位"
+description_ar: "يُستخدم عند الحاجة إلى تحديد الحوار النظري الذي تدخله مخطوطة Academy of Management Review (AMR) وكيف «يتحداه ويوسّعه». يحدد موقع الحجة ضمن الأدبيات؛ ولا يلخّص المجال (AMR تعاقب مقالات المراجعة) ولا يبني النظرية الجديدة (ذلك amr-theory-development)."
 description_zh: "确定 AMR 稿件介入哪场理论对话以及如何「挑战并推进」它，精准定位争论的理论流派；AMR 不欢迎综述式铺陈，也不负责构建新理论。"
 examples_zh:
   - "我有个理论困惑但说不清是在和哪一派理论对话，帮我定位"
   - "我的文献部分像综述式罗列，帮我改成点名并挑战某个理论流派的写法"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات AMR لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات AMR على مشروعي الحالي"
 ---
 
 # Literature Positioning: Whose Conversation, and How You Challenge It (amr-literature-positioning)

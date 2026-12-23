@@ -1,5 +1,6 @@
 ---
 name: "msom-rebuttal"
+name_ar: "الرد على محكّمي M&SOM"
 description: >-
   Use after a Manufacturing & Service Operations Management (M&SOM) revise-and-resubmit — planning the revision around the Department Editor and Associate Editor priorities, then drafting a point-by-point response to referees while preserving operations centrality, the structured abstract, and the 32-page typeset cap. Drives the revision; revise the manuscript before drafting the letter.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use msom rebuttal for this task
   - Help me apply msom rebuttal to my current project
 name_zh: "《Manufacturing & Service Operations Management》审稿回复"
+description_ar: "استخدمه بعد مراجعة وإعادة تقديم في Manufacturing & Service Operations Management (M&SOM) — تخطيط المراجعة حول أولويات محرر القسم والمحرر المساعد، ثم صياغة رد نقطة بنقطة للمحكّمين مع الحفاظ على مركزية العمليات والملخص المنظم وحد 32 صفحة منسّقة. يقود المراجعة؛ راجع المخطوطة قبل صياغة الخطاب."
 description_zh: "收到 MSOM 修改再投后，围绕 Department Editor 和 Associate Editor 的优先事项规划修订，再起草逐条回复审稿人的信，同时守住运营决策中心性、结构式摘要和 32 页排版上限。"
 examples_zh:
   - "MSOM 给了 major revision，帮我按 DE 和 AE 关注点规划修订并写逐条回复"
   - "审稿人要求补数值研究，帮我修改论文并在 rebuttal 里逐条说明新增内容"
+examples_ar:
+  - "استخدم الرد على محكّمي M&SOM لهذه المهمة"
+  - "ساعدني في تطبيق الرد على محكّمي M&SOM على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (msom-rebuttal)

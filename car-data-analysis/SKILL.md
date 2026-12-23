@@ -1,5 +1,6 @@
 ---
 name: "car-data-analysis"
+name_ar: "تحليل بيانات CAR"
 description: >-
   Use when running and reporting the analysis for a Contemporary Accounting Research (CAR) manuscript — the right estimator for archival/capital-markets, experimental, or analytical-calibration work, robustness, and CAR's Data Integrity & Code Sharing Policy (code archiving, variable definitions, data availability statement). Executes and reports; it does not design the study (car-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - car
   - data
@@ -16,10 +18,14 @@ examples:
   - Use car data analysis for this task
   - Help me apply car data analysis to my current project
 name_zh: "《Contemporary Accounting Research》数据分析"
+description_ar: "تُستخدم عند تنفيذ وتحليل التقرير لمخطوطة Contemporary Accounting Research (CAR) — المقدّر المناسب لعمل أرشيفي/أسواق رأس المال، أو تجريبي، أو معايرة تحليلية، والمتانة، وسياسة CAR لسلامة البيانات ومشاركة الكود (أرشفة الكود، تعريفات المتغيرات، بيان توافر البيانات). ينفذ ويبلّغ؛ ولا يصمم الدراسة (car-methods)."
 description_zh: "为 Contemporary Accounting Research 稿件选择匹配设计的估计方法并规范报告，覆盖档案资本市场、实验和分析校准分析、稳健性检验以及 CAR 的数据完整性与代码共享要求。"
 examples_zh:
   - "帮我按 CAR 要求整理代码归档、变量定义和数据可用性声明"
   - "我的档案回归估计量选得对不对，CAR 审稿人会查哪些稳健性？"
+examples_ar:
+  - "استخدم تحليل بيانات CAR لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات CAR على مشروعي الحالي"
 ---
 
 # Data Analysis & Reproducibility (car-data-analysis)

@@ -1,5 +1,6 @@
 ---
 name: "detecting-stuxnet-style-attacks"
+name_ar: "كشف هجمات بأسلوب Stuxnet"
 description: >-
   'Detects sophisticated cyber-physical attacks that follow the Stuxnet pattern of modifying PLC logic while spoofing sensor readings to hide the manipulation, using PLC logic integrity monitoring (Claroty xDome, Nozomi Guardian) and physics-based process anomaly detection. Use when hunting for IT-to-OT lateral movement or discrepancies between PLC program state and physical process behavior in ICS/SCADA environments. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - stuxnet
   - style
@@ -16,10 +18,14 @@ examples:
   - Use detecting stuxnet style attacks for this task
   - Help me apply detecting stuxnet style attacks to my current project
 name_zh: "Stuxnet 式工控攻击检测"
+description_ar: "يكشف الهجمات السيبرانية-الفيزيائية المتطورة التي تتبع نمط Stuxnet في تعديل منطق PLC مع تزييف قراءات المستشعرات لإخفاء التلاعب، باستخدام مراقبة سلامة منطق PLC (Claroty xDome، Nozomi Guardian) وكشف شذوذ العمليات القائم على الفيزياء. استخدمها عند البحث عن حركة جانبية من IT إلى OT أو تباينات بين حالة برنامج PLC وسلوك العملية الفيزيائية في بيئات ICS/SCADA."
 description_zh: "检测按 Stuxnet 模式篡改 PLC 逻辑同时伪造传感器读数以掩盖操作的高级网络物理攻击，使用 Claroty xDome、Nozomi Guardian 等 PLC 逻辑完整性监控以及基于物理过程模型的异常检测。"
 examples_zh:
   - "检查 ICS 环境里 PLC 程序状态和实际物理过程读数是否对不上"
   - "排查 IT 到 OT 的横向移动以及疑似 Stuxnet 式的 PLC 逻辑篡改"
+examples_ar:
+  - "استخدم كشف هجمات بأسلوب Stuxnet لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات بأسلوب Stuxnet على مشروعي الحالي"
 ---
 
 # Detecting Stuxnet-Style Attacks

@@ -1,5 +1,6 @@
 ---
 name: langflow
+name_ar: "Langflow"
 description: >-
   Langflow is a visual builder for AI agents and workflows that serves every
   flow as a REST API endpoint and as an MCP tool. Use when a user asks to
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - langflow
   - ai-agents
@@ -24,11 +26,15 @@ examples:
   - Use langflow for this task
   - Help me apply langflow to my current project
 name_zh: "Langflow 可视化编排"
+description_ar: "Langflow منشئ مرئي لوكلاء وسير عمل الذكاء الاصطناعي يقدّم كل تدفق كنقطة نهاية REST API وكأداة MCP. استخدم هذه المهارة عند طلب تثبيت Langflow أو تشغيله، أو نشر Langflow باستخدام Docker Compose وPostgreSQL، أو تشغيل تدفق عبر Langflow API، أو تمرير tweaks أو session id، أو تصدير/استيراد JSON للتدفق، أو إنشاء مفتاح Langflow API، أو تشغيل ملف تدفق دون الخادم باستخدام lfx، أو ربط تدفقات Langflow بعميل MCP، أو ترقية Langflow دون فقدان التدفقات."
 description_zh: >-
   在浏览器画布上可视化搭建 AI 智能体和工作流，把每个流程发布为 REST API 端点或 MCP 工具，涵盖 Docker 部署、API 调用、流程导入导出和 lfx 本地运行。
 examples_zh:
   - "用 Docker Compose 部署 Langflow 加 PostgreSQL，并创建一个 API Key"
   - "用 lfx 无服务器运行这个流程 JSON 文件，传入 tweaks 参数测试输出"
+examples_ar:
+  - "استخدم Langflow لهذه المهمة"
+  - "ساعدني في تطبيق Langflow على مشروعي الحالي"
 ---
 
 # Langflow — Visual agent flows served as APIs and MCP tools

@@ -1,5 +1,6 @@
 ---
 name: "qe-review-process"
+name_ar: "عملية مراجعة QE"
 description: >-
   Use to understand and plan around the Quantitative Economics (QE) editorial timeline — desk-reject risk, external refereeing, ~4-5 month target turnaround, 12-month revise windows, the Econometrica-transfer route, and the pre-acceptance ES Data Editor check. Sets expectations; it does not draft the paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - review
@@ -16,10 +18,14 @@ examples:
   - Use qe review process for this task
   - Help me apply qe review process to my current project
 name_zh: "《Quantitative Economics》审稿流程"
+description_ar: "استخدمها لفهم الجدول الزمني التحريري للاقتصاد الكمي (QE) والتخطيط حوله — خطر الرفض المكتبي والتحكيم الخارجي ومدة الاستجابة المستهدفة ~4-5 أشهر ونوافذ المراجعة 12 شهراً ومسار النقل إلى Econometrica وفحص محرر بيانات ES قبل القبول. تضبط التوقعات؛ ولا تصوغ الورقة."
 description_zh: "了解《Quantitative Economics》（QE）的编辑时间线并据此规划：直接拒稿风险、外审流程、约 4–5 个月的目标周转期、12 个月的修订窗口、从《Econometrica》（Econometrica）转投的通道，以及录用前的计量经济学会数据编辑检查。只帮助建立预期，不撰写论文。"
 examples_zh:
   - "投 Quantitative Economics 大概多久能有结果，帮我评估直接拒稿风险和整体时间线"
   - "我的论文被 Econometrica 建议转投 QE，帮我了解转投流程和后续评审环节"
+examples_ar:
+  - "استخدم عملية مراجعة QE لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة QE على مشروعي الحالي"
 ---
 
 # Review Process (qe-review-process)

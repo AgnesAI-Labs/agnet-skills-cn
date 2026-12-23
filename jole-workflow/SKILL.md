@@ -1,5 +1,6 @@
 ---
 name: "jole-workflow"
+name_ar: "سير العمل — JOLE"
 description: >-
   Use when deciding which jole-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Labor Economics (JOLE) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jole workflow for this task
   - Help me apply jole workflow to my current project
 name_zh: "《Journal of Labor Economics》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jole-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Labor Economics (JOLE). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《Journal of Labor Economics》（JOLE）投稿的阶段路由：根据你所处阶段（选题、文献定位、识别、分析、写作、图表、投稿到审稿回复）推荐下一步该用哪个 jole-* 子技能，不替代具体技能。"
 examples_zh:
   - "我正在写 Journal of Labor Economics 的稿件，帮我按当前进度判断该先用哪个子技能"
   - "JOLE 稿件识别和写作都还没定，帮我排一下从选题到审稿回复的技能调用顺序"
+examples_ar:
+  - "استخدم سير العمل — JOLE لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JOLE على مشروعي الحالي"
 ---
 
 # JOLE Workflow Router (jole-workflow)

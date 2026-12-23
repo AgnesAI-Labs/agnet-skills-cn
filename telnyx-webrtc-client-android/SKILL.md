@@ -1,5 +1,6 @@
 ---
 name: "telnyx-webrtc-client-android"
+name_ar: "عميل WebRTC — Android"
 description: >-
   Build VoIP calling apps on Android using Telnyx WebRTC SDK. Covers authentication, making/receiving calls, push notifications (FCM), call quality metrics, and AI Agent integration. Use when implementing real-time voice communication on Android.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -17,10 +19,14 @@ examples:
   - Use telnyx webrtc client android for this task
   - Help me apply telnyx webrtc client android to my current project
 name_zh: "Telnyx WebRTC Android 客户端"
+description_ar: "ابنِ تطبيقات اتصال VoIP على Android باستخدام Telnyx WebRTC SDK. يغطي المصادقة، وإجراء/استقبال المكالمات، وإشعارات الدفع (FCM)، ومقاييس جودة المكالمة، وتكامل AI Agent. استخدمه عند تنفيذ تواصل صوتي فوري على Android."
 description_zh: "使用 Telnyx WebRTC Android SDK 开发 VoIP 应用，涵盖身份认证、拨出与接听、FCM 推送通知、通话质量指标以及 AI Agent 集成，适合在 Android 上实现实时语音通信。"
 examples_zh:
   - "在 Android 项目里用 Telnyx WebRTC SDK 接入登录并接听来电"
   - "帮我配置 Android 端的 FCM 推送和通话质量指标"
+examples_ar:
+  - "استخدم عميل WebRTC — Android لهذه المهمة"
+  - "ساعدني في تطبيق عميل WebRTC — Android على مشروعي الحالي"
 ---
 
 # Telnyx WebRTC - Android SDK

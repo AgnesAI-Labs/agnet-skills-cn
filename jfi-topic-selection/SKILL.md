@@ -1,5 +1,6 @@
 ---
 name: "jfi-topic-selection"
+name_ar: "اختيار الموضوع — JFI"
 description: >-
   Use when working on Journal of Financial Intermediation (JFI) manuscripts to test whether the paper is centrally about banking and financial intermediation — whether an intermediary mechanism is load-bearing, how it differs from a Journal of Banking and Finance fit, and whether to lead with theory or empirics — before investing in the draft.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jfi topic selection for this task
   - Help me apply jfi topic selection to my current project
 name_zh: "《Journal of Financial Intermediation》选题定位"
+description_ar: "استخدمها عند العمل على مخطوطات Journal of Financial Intermediation (JFI) لاختبار ما إذا كانت الورقة مركزها العمل المصرفي والوساطة المالية — هل الآلية الوسيطة حاملة للوزن، وكيف تختلف عن ملاءمة Journal of Banking and Finance، وهل تبدأ بالنظرية أم بالتجريبيات — قبل استثمار المسودة."
 description_zh: "判断《Journal of Financial Intermediation》（JFI）稿件是否真正围绕银行与金融中介：中介机制是不是处于核心、与 Journal of Banking and Finance 的定位有何差异，以及应以理论还是实证为主线。"
 examples_zh:
   - "这篇稿子里的银行机制是不是第一位的，投 JFI 合适还是 JBF 更合适？"
   - "题目在理论和实证之间摇摆，帮我决定 JFI 的主线怎么搭"
+examples_ar:
+  - "استخدم اختيار الموضوع — JFI لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JFI على مشروعي الحالي"
 ---
 
 # Topic Selection (jfi-topic-selection)

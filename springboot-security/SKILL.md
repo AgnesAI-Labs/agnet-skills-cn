@@ -1,17 +1,23 @@
 ---
 name: springboot-security
+name_ar: "أمن Spring Boot"
 name_zh: "Spring Boot 安全加固"
+description_ar: "أفضل ممارسات Spring Security للمصادقة/التفويض، والتحقق، وCSRF، والأسرار، والرؤوس، وتحديد المعدل، وأمن التبعيات في خدمات Java Spring Boot."
 description: Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services.
 description_zh: "Java Spring Boot 服务的安全最佳实践：认证授权、输入校验、CSRF、密钥管理、安全响应头、限流与依赖安全。加认证、处理输入或建端点时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Review our auth and secret handling"
   - "Add rate limiting to public endpoints"
 examples_zh:
   - "检查一下我们的认证和密钥处理"
   - "给公开接口加上限流"
+examples_ar:
+  - "راجع المصادقة والتعامل مع الأسرار لدينا"
+  - "أضف تحديد المعدل إلى نقاط النهاية العامة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

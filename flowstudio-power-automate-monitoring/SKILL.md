@@ -1,17 +1,23 @@
 ---
 name: flowstudio-power-automate-monitoring
+name_ar: "مراقبة Power Automate"
 name_zh: "Power Automate 租户监控"
+description_ar: "يتطلب اشتراك Pro+. مراقبة Power Automate على مستوى المستأجر باستخدام مخزن FlowStudio MCP المخبّأ مؤقتًا: معدلات الفشل واتجاهات صحة التشغيل وجرد الصنّاع/التطبيقات والمالكين غير النشطين وتقارير الامتثال/الصحة. يُستخدم فقط للعروض المجمّعة على مستوى المستأجر. لبيئة واحدة أو تدفق واحد أو التحكم في التشغيل أو تصحيح السبب الجذري، استخدم flowstudio-power-automate-mcp أو flowstudio-power-automate-debug أو حزمة monitor-flow في الخادم. يتطلب MCP Pro+."
 description: "Pro+ subscription required. Tenant-wide Power Automate monitoring using the FlowStudio MCP cached store: failure rates, run-health trends, maker/app inventory, inactive owners, and compliance/health reports. Use only for aggregated tenant views. For one environment, one flow, run control, or root-cause debugging, use flowstudio-power-automate-mcp, flowstudio-power-automate-debug, or the server monitor-flow bundle. Requires MCP Pro+."
 description_zh: "用 FlowStudio MCP 缓存存储做租户级 Power Automate 监控：失败率、运行健康趋势、maker/应用清单、无主资源与合规/健康报告，免 PA API 限速。仅做租户聚合视图；单环境与根因调试走对应技能。需要 MCP Pro+。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Show tenant-wide flow failure rates"
   - "List makers with inactive flows"
 examples_zh:
   - "看一眼全租户的流失败率"
   - "列出长期不活跃的 maker"
+examples_ar:
+  - "اعرض معدلات فشل التدفقات على مستوى المستأجر"
+  - "اسرد الصنّاع الذين لديهم تدفقات غير نشطة"
 author: GitHub
 version: 1.0.0
 tags:

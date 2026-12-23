@@ -1,5 +1,6 @@
 ---
 name: "foundations-of-computational-mathematics"
+name_ar: "أساسيات الرياضيات الحسابية (FoCM)"
 description: >-
   Use when targeting Foundations of Computational Mathematics (FoCM) or deciding whether a manuscript at the mathematics–computation interface fits this Springer journal. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - foundations
   - computational
@@ -16,10 +18,14 @@ examples:
   - Use foundations of computational mathematics for this task
   - Help me apply foundations of computational mathematics to my current project
 name_zh: "《Foundations of Computational Mathematics》期刊匹配"
+description_ar: "استخدمه عند استهداف Foundations of Computational Mathematics (FoCM) أو تقرير ما إذا كانت مخطوطة عند تقاطع الرياضيات والحساب تناسب هذه المجلة من Springer. يشفّر ملاءمة المجلة، والتأطير، ومعيار البرهان والدقة، وأسلوب المجلة، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "跨数学与计算交叉领域的手稿，投 Springer 的 Foundations of Computational Mathematics 前用它判断契合度：该刊要求以定理证明为核心的严谨数学基础，覆盖数值分析、逼近与复杂性、优化、计算几何拓扑和信息复杂性。"
 examples_zh:
   - "我的数值优化理论论文适合投 Foundations of Computational Mathematics 吗？"
   - "对照 FoCM 的偏好检查这篇论文的定理贡献是否足够基础"
+examples_ar:
+  - "استخدم أساسيات الرياضيات الحسابية (FoCM) لهذه المهمة"
+  - "ساعدني في تطبيق أساسيات الرياضيات الحسابية (FoCM) على مشروعي الحالي"
 ---
 
 # Foundations of Computational Mathematics (foundations-of-computational-mathematics)

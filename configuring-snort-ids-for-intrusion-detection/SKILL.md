@@ -1,5 +1,6 @@
 ---
 name: "configuring-snort-ids-for-intrusion-detection"
+name_ar: "تهيئة Snort IDS لكشف التسلل"
 description: >-
   'Installs, configures, and tunes Snort 3 to monitor network traffic for malicious activity using custom and community rulesets, preprocessors, and alert output plugins. Use when deploying network-based intrusion detection at key boundaries, writing custom Snort rules, tuning rulesets to reduce false positives, or integrating Snort alerts with a SIEM. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - snort
   - ids
@@ -17,10 +19,14 @@ examples:
   - Use configuring snort ids for intrusion detection for this task
   - Help me apply configuring snort ids for intrusion detection to my current project
 name_zh: "Snort IDS 入侵检测配置"
+description_ar: "يثبّت ويكوّن ويضبط Snort 3 لمراقبة حركة الشبكة بحثاً عن نشاط خبيث باستخدام مجموعات قواعد مخصصة ومجتمعية ومعالجات أولية وإضافات مخرجات تنبيه. استخدمه عند نشر كشف تسلل قائم على الشبكة عند حدود رئيسية، أو كتابة قواعد Snort مخصصة، أو ضبط مجموعات القواعد لتقليل الإنذارات الكاذبة، أو دمج تنبيهات Snort مع SIEM."
 description_zh: "安装、配置和调优 Snort 3，利用社区与自定义规则集、预处理器和告警输出插件监控网络流量，部署在网络边界并编写自有规则、降低误报、对接 SIEM。"
 examples_zh:
   - "帮我部署 Snort 3 并接入社区规则，写几条针对内部应用的检测规则"
   - "Snort 告警误报太多，帮我调优 ruleset 并把告警输出接到 SIEM"
+examples_ar:
+  - "استخدم تهيئة Snort IDS لكشف التسلل لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة Snort IDS لكشف التسلل على مشروعي الحالي"
 ---
 # Configuring Snort IDS for Intrusion Detection
 

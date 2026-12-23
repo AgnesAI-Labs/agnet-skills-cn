@@ -1,17 +1,23 @@
 ---
 name: java-springboot
+name_ar: "تطوير Spring Boot"
 name_zh: "Spring Boot 应用开发"
+description_ar: "كتابة ومراجعة شيفرة التطبيق في مشروع Spring Boot 3/4 قائم: وحدات التحكم، والتحقق وأخطاء ProblemDetail، وSpring Data JPA/JDBC، وRestClient وواجهات HTTP، وخصائص الإعداد، وKafka/AMQP، والتخزين المؤقت، والجدولة، والخيوط الافتراضية، وAOT، وضبط بدء التشغيل. يُستخدم عند إضافة ميزات أو تغييرها. لإنشاء مشروع جديد استخدم create-spring-boot-java-project بدلًا من ذلك."
 description: "Write and review application code in an existing Spring Boot 3/4 project: controllers, validation and ProblemDetail errors, Spring Data JPA/JDBC, RestClient and HTTP interfaces, configuration properties, Kafka/AMQP, caching, scheduling, virtual threads, AOT and startup tuning. Use when adding or changing features. To scaffold a new project use create-spring-boot-java-project instead."
 description_zh: "在既有 Spring Boot 3/4 项目中编写和评审应用代码：控制器、校验与 ProblemDetail 错误、Spring Data JPA/JDBC、RestClient 与 HTTP 接口、配置属性、Kafka/AMQP、缓存、调度、虚拟线程与启动调优。加特性或改代码时使用；新建项目走脚手架技能。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Add a controller with ProblemDetail errors"
   - "Switch this service to virtual threads"
 examples_zh:
   - "加一个带 ProblemDetail 错误处理的控制器"
   - "把这个服务改成虚拟线程"
+examples_ar:
+  - "أضف متحكمًا بأخطاء ProblemDetail"
+  - "حوّل هذه الخدمة إلى الخيوط الافتراضية"
 author: GitHub
 version: 1.0.0
 tags:

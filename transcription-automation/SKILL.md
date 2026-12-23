@@ -7,10 +7,17 @@ description_zh: 录音转录流程
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+description_ar: "أتمتة نسخ الصوت/الفيديو، وملاحظات الاجتماعات، وتوليد الترجمات، ومعالجة المحتوى."
+name_ar: "أتمتة النسخ الصوتي"
+category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 把这段录音转成文字
   - 帮我转录这个会议音频
   - 把这段视频的语音转成文本
+examples_ar:
+  - "انسخ هذا التسجيل نصيًا"
+  - "حوّل صوت هذا الاجتماع إلى نص"
+  - "انسخ الكلام في هذا الفيديو"
 examples:
   - Transcribe this recording
   - Convert this meeting audio to text

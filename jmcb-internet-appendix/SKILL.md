@@ -1,5 +1,6 @@
 ---
 name: "jmcb-internet-appendix"
+name_ar: "ملحق الإنترنت — JMCB"
 description: >-
   Use when deciding what belongs in the online appendix vs. the 40-page main text for a Journal of Money, Credit and Banking (JMCB) manuscript, and how to keep the core self-contained. Organizes the supporting layer and the replication path; it does not generate new analysis or prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - internet
@@ -16,10 +18,14 @@ examples:
   - Use jmcb internet appendix for this task
   - Help me apply jmcb internet appendix to my current project
 name_zh: "《Journal of Money, Credit and Banking》在线附录"
+description_ar: "استخدمها عند تقرير ما ينتمي إلى الملحق الإلكتروني مقابل المتن الرئيسي ذي 40 صفحة لمخطوطة Journal of Money, Credit and Banking (JMCB)، وكيف تبقى النواة مستقلة. تنظم الطبقة الداعمة ومسار التكرار؛ ولا تولّد تحليلًا أو نصًا جديدًا."
 description_zh: "在 JMCB 约 40 页正文限制下安排在线附录：把推导、附加稳健性和数据构建细节移出正文并保持核心自足，同时规划受限银行数据的复现路径。"
 examples_zh:
   - "我的 JMCB 正文超 40 页了，帮我决定哪些证明和数据细节移到在线附录"
   - "帮我组织 JMCB 在线附录，让每条附录结果都能对应回正文论断"
+examples_ar:
+  - "استخدم ملحق الإنترنت — JMCB لهذه المهمة"
+  - "ساعدني في تطبيق ملحق الإنترنت — JMCB على مشروعي الحالي"
 ---
 
 # Online Appendix (jmcb-internet-appendix)

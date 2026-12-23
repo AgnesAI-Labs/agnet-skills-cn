@@ -1,5 +1,6 @@
 ---
 name: "psci-tables-figures"
+name_ar: "جداول وأشكال Psychological Science"
 description: >-
   Use when building tables and figures for a Psychological Science manuscript. The journal uses APA 7th-edition style and asks that tables and figures be embedded within the main text near where they are discussed, and exhibits should show effect sizes and uncertainty. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use psci tables figures for this task
   - Help me apply psci tables figures to my current project
 name_zh: "《Psychological Science》图表制作"
+description_ar: "يُستخدم عند بناء الجداول والأشكال لمخطوطة Psychological Science. تستخدم المجلة أسلوب APA الإصدار السابع وتطلب إدراج الجداول والأشكال داخل النص الرئيسي قرب مكان مناقشتها، وينبغي أن تُظهر المعروضات أحجام التأثير وعدم اليقين. يصمم المعروضات؛ ولا يشغّل التحليل."
 description_zh: "为《Psychological Science》稿件制作表格和图形：采用 APA 第 7 版规范，图表要嵌入正文相关段落附近而非集中放在文末，并清楚展示效应量与不确定性。技能负责图表设计，不执行数据分析。"
 examples_zh:
   - "帮我把这篇 Psychological Science 的结果图改成 APA 第 7 版风格并标出置信区间"
   - "《心理科学》要求表格嵌在正文里，帮我调整现有表格的位置和呈现方式"
+examples_ar:
+  - "استخدم جداول وأشكال Psychological Science لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال Psychological Science على مشروعي الحالي"
 ---
 
 # Tables & Figures (psci-tables-figures)

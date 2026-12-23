@@ -1,5 +1,6 @@
 ---
 name: "reform"
+name_ar: "مجلة Reform"
 description: >-
   Use when targeting 《改革》(Reform — 重庆社会科学院主管主办的改革政策类 CSSCI 月刊, 1988 年创刊, 不收版面费) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, framing, GB/T 7714 citation house-style, official-submission-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reform
 examples:
   - Use reform for this task
   - Help me apply reform to my current project
 name_zh: "《改革》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة 《改革》(Reform — مجلة شهرية CSSCI لسياسات الإصلاح تشرف عليها وتديرها أكاديمية تشونغتشينغ للعلوم الاجتماعية، أُسست عام 1988، بدون رسوم نشر) أو عند تحديد ما إذا كانت مخطوطة صينية في العلوم الاجتماعية/الاقتصاد/الإدارة تناسب هذه المجلة. يطبق ملاءمة المجلة والتأطير وأسلوب الاستشهاد GB/T 7714 وفحص التقديم الرسمي وتوجيهات الرفض المكتبي."
 description_zh: "帮中文经管稿件对接《改革》期刊（重庆社科院主办的 CSSCI 月刊，1988 年创刊、不收版面费）：核查选题是否落在体制改革、要素市场化、国企与营商环境等政策议题，按 GB/T 7714 实引体例整理参考文献，并排查直接拒稿风险。"
 examples_zh:
   - "这篇国企混合所有制改革的稿子投《改革》合适吗？"
   - "按《改革》的 GB/T 7714 实引体例帮我整理参考文献和引用格式"
+examples_ar:
+  - "استخدم مجلة Reform لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Reform على مشروعي الحالي"
 ---
 
 # 《改革》投稿（reform）

@@ -1,5 +1,6 @@
 ---
 name: "ylj-workflow"
+name_ar: "سير عمل The Yale Law Journal (YLJ)"
 description: >-
   Use as the entry point for any The Yale Law Journal (YLJ) piece. Routes to the right YLJ sub-skill based on lifecycle stage and which track (Article, Essay, Feature, student Note/Comment, or Forum) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use ylj workflow for this task
   - Help me apply ylj workflow to my current project
 name_zh: "《The Yale Law Journal》项目流程"
+description_ar: "يُستخدم كنقطة دخول لأي مقال في The Yale Law Journal (YLJ). يوجّه إلى المهارة الفرعية الصحيحة لـ YLJ وفقًا لمرحلة دورة الحياة وأي مسار يناسب (Article، Essay، Feature، ملاحظة/تعليق طالب، أو Forum). يوزّع المهام؛ ولا يكتب المحتوى."
 description_zh: "《The Yale Law Journal》投稿的总路由入口，按稿件生命周期阶段和适合的栏目（Article、Essay、Feature、学生 Note/Comment 或 Forum）推荐相应子技能，并提醒该刊要求投稿时即是接近定稿的 Bluebook 合规文章。"
 examples_zh:
   - "我准备给耶鲁法律杂志投稿，现在不知道从哪开始，该用哪个技能"
   - "稿子已录用进入编辑阶段，帮我看看耶鲁法律杂志流程接下来走哪一步"
+examples_ar:
+  - "استخدم سير عمل The Yale Law Journal (YLJ) لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل The Yale Law Journal (YLJ) على مشروعي الحالي"
 ---
 
 # YLJ Workflow Router (ylj-workflow)

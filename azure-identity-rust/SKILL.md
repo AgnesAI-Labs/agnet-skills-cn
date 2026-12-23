@@ -1,6 +1,8 @@
 ---
 name: azure-identity-rust
+name_ar: "Azure Identity (Rust)"
 name_zh: "Azure 认证 Rust"
+description_ar: "مكتبة Azure Identity لـ Rust. مصادقة Microsoft Entra ID لجميع عملاء Azure SDK. التشغيلات: «azure identity rust» و«DeveloperToolsCredential» و«authentication rust» و«managed identity rust» و«credential rust» و«Entra ID rust»."
 description: |-
   Azure Identity library for Rust. Microsoft Entra ID authentication for all Azure SDK clients.
   Triggers: "azure identity rust", "DeveloperToolsCredential", "authentication rust", "managed identity rust", "credential rust", "Entra ID rust".
@@ -8,12 +10,16 @@ description_zh: "Azure Identity Rust 库：为所有 Azure SDK 客户端提供 M
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Authenticate Azure SDK clients in Rust"
   - "Use managed identity from a Rust service"
 examples_zh:
   - "在 Rust 里给 Azure SDK 客户端配认证"
   - "在 Rust 服务里用托管标识"
+examples_ar:
+  - "صادِق عملاء Azure SDK في Rust"
+  - "استخدم الهوية المُدارة من خدمة Rust"
 author: Microsoft
 version: 1.0.0
 tags:

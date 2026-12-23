@@ -1,5 +1,6 @@
 ---
 name: "detecting-credential-dumping-techniques"
+name_ar: "كشف تقنيات تفريغ بيانات الاعتماد"
 description: >-
   Detect LSASS credential dumping, SAM database extraction, and NTDS.dit theft (e.g. via Mimikatz) using Sysmon Event ID 10 process-access logging, Windows Security logs, and SIEM correlation rules. Use when hunting for credential-theft activity on Windows/Active Directory hosts or triaging EDR alerts on LSASS access.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - credential
   - dumping
@@ -16,10 +18,14 @@ examples:
   - Use detecting credential dumping techniques for this task
   - Help me apply detecting credential dumping techniques to my current project
 name_zh: "Windows 凭据转储检测"
+description_ar: "اكتشف تفريغ بيانات اعتماد LSASS، واستخراج قاعدة بيانات SAM، وسرقة NTDS.dit (مثلًا عبر Mimikatz) باستخدام سجل وصول العمليات Sysmon Event ID 10، وسجلات أمان Windows، وقواعد ربط SIEM. استخدمها عند البحث عن نشاط سرقة بيانات الاعتماد على مضيفي Windows/Active Directory أو فرز تنبيهات EDR حول الوصول إلى LSASS."
 description_zh: "通过 Sysmon 事件 ID 10 进程访问日志、Windows 安全日志和 SIEM 关联规则，检测 Mimikatz 等工具对 LSASS 内存、SAM 数据库和 NTDS.dit 的凭据窃取行为。"
 examples_zh:
   - "用 Sysmon 事件 ID 10 排查哪台主机有人读取 LSASS 内存"
   - "在 SIEM 里写关联规则检测 SAM 和 NTDS.dit 转储痕迹"
+examples_ar:
+  - "استخدم كشف تقنيات تفريغ بيانات الاعتماد لهذه المهمة"
+  - "ساعدني في تطبيق كشف تقنيات تفريغ بيانات الاعتماد على مشروعي الحالي"
 ---
 
 # Detecting Credential Dumping Techniques

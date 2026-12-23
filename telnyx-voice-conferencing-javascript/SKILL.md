@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-conferencing-javascript"
+name_ar: "المكالمات الجماعية — JavaScript SDK"
 description: >-
   Create and manage conference calls, queues, and multi-party sessions. Use when building call centers or conferencing applications. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice conferencing javascript for this task
   - Help me apply telnyx voice conferencing javascript to my current project
 name_zh: "Telnyx 电话会议（JavaScript）"
+description_ar: "أنشئ وأدِر مكالمات المؤتمرات والطوابير والجلسات متعددة الأطراف. استخدمه عند بناء مراكز اتصال أو تطبيقات مؤتمرات. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "JavaScript 项目通过 Telnyx SDK 管理会议通话、呼叫队列和多方会话，实现呼叫中心的排队、接入与会议编排。"
 examples_zh:
   - "用 JavaScript 创建一个多方电话会议并把呼叫接入"
   - "Node.js 里怎么管理呼叫队列和会议参与者"
+examples_ar:
+  - "استخدم المكالمات الجماعية — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق المكالمات الجماعية — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

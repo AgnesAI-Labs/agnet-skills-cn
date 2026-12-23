@@ -1,17 +1,23 @@
 ---
 name: verify-agent-action
+name_ar: "التحقق من إجراء الوكيل"
 name_zh: "代理动作核验"
+description_ar: "راجع إجراءً مقترحًا من وكيل ذكاء اصطناعي أو حزمة موافقة بشرية قبل التنفيذ. يُستخدم عندما يريد وكيل تشغيل أداة أو أمر أو نشر أو رسالة أو شراء أو عملية اعتماد أو تعديل بيانات ذات أثر؛ أو عند التحقق من أن الموافقة ما زالت تطابق الإجراء نفسه؛ أو عند تدقيق أدلة الإجراء بحثًا عن نتائج مزورة أو تبديل معلمات أو إعادة تشغيل أو مراجعين مترابطين أو أدلة ناقصة أو انتهاء صلاحية أو مراقبة قديمة. ينتج مراجعة قائمة على الأدلة فقط — ولا ينفذ الإجراء ولا يخوّله أبدًا."
 description: Review a proposed AI-agent action or human-approval packet before execution. Use when an agent wants to run a consequential tool, command, deployment, message, purchase, credential operation, or data mutation; when checking whether approval still matches the exact action; or when auditing action evidence for forged results, parameter swaps, replay, correlated reviewers, missing evidence, expiry, or stale monitoring. Produce an evidence-based review only—never execute or authorize the action.
 description_zh: "在执行前核验 AI 代理提议的动作或人工审批包：检查审批是否仍与确切动作匹配、审计动作证据是否伪造、参数被调换、重放、过期或监控失效；只产出基于证据的评审，绝不执行或授权动作。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Verify this deployment approval before acting"
   - "Check whether the evidence matches the action"
 examples_zh:
   - "执行前核验一下这次部署的审批"
   - "查一下证据和动作是否一致"
+examples_ar:
+  - "تحقق من هذه الموافقة على النشر قبل التنفيذ"
+  - "تحقق مما إذا كانت الأدلة تطابق الإجراء"
 author: GitHub
 version: 1.0.0
 tags:

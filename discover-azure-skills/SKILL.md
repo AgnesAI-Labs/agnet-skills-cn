@@ -1,17 +1,23 @@
 ---
 name: discover-azure-skills
+name_ar: "اكتشاف مهارات Azure"
 name_zh: "Azure 技能发现"
+description_ar: "يبحث في كتالوج مهارات Azure ويوصي بمهارات وكلاء قابلة للتثبيت عبر مطابقة مهمة Azure مع البيانات الوصفية للمهارة وإرشادات تثبيت الإضافة. متى: قبل بدء أي مهمة تتعلق بخدمة أو منتج أو مصدر بيانات Azure أو Microsoft-cloud، عندما لا تغطيها مهارة أو أداة محمّلة حاليًا."
 description: "Searches the Azure skills catalog and recommends installable agent skills by matching an Azure task to skill metadata and plugin installation guidance. WHEN: before starting any task that involves an Azure or Microsoft-cloud service, product, or data source, when no currently loaded skill or tool already covers it."
 description_zh: "检索 Azure 技能目录，把 Azure 任务与技能元数据及插件安装指引匹配后推荐可安装的技能。在开始涉及 Azure 服务的任务、且现有技能未覆盖时先查目录。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Find a skill for Azure Key Vault work"
   - "Which Azure skills should we install?"
 examples_zh:
   - "找一个处理 Key Vault 的技能"
   - "我们该装哪些 Azure 技能？"
+examples_ar:
+  - "ابحث عن مهارة للعمل مع Azure Key Vault"
+  - "أي مهارات Azure ينبغي أن نثبّت؟"
 author: Microsoft
 version: 1.0.2
 tags:

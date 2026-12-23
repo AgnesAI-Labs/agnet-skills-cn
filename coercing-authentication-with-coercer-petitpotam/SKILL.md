@@ -1,5 +1,6 @@
 ---
 name: "coercing-authentication-with-coercer-petitpotam"
+name_ar: "إجبار المصادقة عبر PetitPotam وCoercer"
 description: >-
   Trigger machine account authentication with PetitPotam (MS-EFSR) and Coercer (MS-RPRN, MS-DFSNM, MS-FSRVP, MS-EVEN) via Coercer's scan/coerce/fuzz modes, feeding the coerced NTLM auth into a relay against AD CS Web Enrollment (ESC8), LDAP (RBCD), or SMB. Use in authorized engagements to complete a coercion-relay chain against a Domain Controller, or to validate coercion detections and signing/EPA mitigations.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - coercing
   - authentication
@@ -17,10 +19,14 @@ examples:
   - Use coercing authentication with coercer petitpotam for this task
   - Help me apply coercing authentication with coercer petitpotam to my current project
 name_zh: "Coercer 与 PetitPotam 认证强制"
+description_ar: "شغّل مصادقة حساب الجهاز باستخدام PetitPotam (MS-EFSR) وCoercer (MS-RPRN، MS-DFSNM، MS-FSRVP، MS-EVEN) عبر أوضاع scan/coerce/fuzz الخاصة بـ Coercer، مع تمرير مصادقة NTLM المُجبَرة إلى relay نحو AD CS Web Enrollment (ESC8) أو LDAP (RBCD) أو SMB. استخدمه في اختبارات الاختراق المصرح بها لإكمال سلسلة coercion-relay ضد Domain Controller، أو للتحقق من اكتشافات الإجبار وتخفيفات signing/EPA."
 description_zh: "利用 PetitPotam（MS-EFSR）和 Coercer（MS-RPRN、MS-DFSNM、MS-FSRVP、MS-EVEN 等）强制域控发起机器账号认证，并把 NTLM 中继到 AD CS Web 注册（ESC8）、LDAP 或 SMB，用于授权测试与检测验证。"
 examples_zh:
   - "在授权演练里用 Coercer 的 scan 模式找出可被强制认证的域控并中继到 AD CS 拿证书"
   - "验证我们域里 PetitPotam 和 Coercer 的认证强制是否已被签名和 EPA 加固阻断"
+examples_ar:
+  - "استخدم إجبار المصادقة عبر PetitPotam وCoercer لهذه المهمة"
+  - "ساعدني في تطبيق إجبار المصادقة عبر PetitPotam وCoercer على مشروعي الحالي"
 ---
 # Coercing Authentication with Coercer and PetitPotam
 

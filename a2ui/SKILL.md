@@ -1,5 +1,6 @@
 ---
 name: a2ui
+name_ar: "بروتوكول A2UI"
 description: >-
   Lets an AI agent describe a user interface as declarative JSON that a client
   renders with its own trusted components. Use when a user asks to generate
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - a2ui
   - generative-ui
@@ -24,11 +26,15 @@ examples:
   - Use a2ui for this task
   - Help me apply a2ui to my current project
 name_zh: "A2UI 声明式界面协议"
+description_ar: "يتيح لوكيل الذكاء الاصطناعي وصف واجهة مستخدم بصيغة JSON تصريحية يعرضها العميل بمكوّناته الموثوقة الخاصة. يُستخدم عندما يطلب المستخدم إنشاء نماذج أو بطاقات أو لوحات معلومات من وكيل، أو يريد أن يعيد الوكيل واجهة بدل النص، أو يسأل عن بروتوكول A2UI، أو رسائل createSurface أو updateComponents، أو الكتالوجات، أو ربط البيانات، أو مصيّرات Lit وAngular وReact وFlutter. يغطي صيغة الرسائل v0.9، والتحقق من الحمولات، والحزم الرسمية."
 description_zh: >-
   A2UI 是让智能体用声明式 JSON 描述界面的开放协议，客户端用受信任组件渲染表单、卡片或仪表板。涵盖 v0.9 消息格式、createSurface 与 updateComponents、数据绑定、载荷校验和 Lit、Angular、React、Flutter 渲染器。
 examples_zh:
   - "让这个订票智能体返回 A2UI 消息，在客户端渲染出可交互的预订表单"
   - "帮我写一个 A2UI 载荷，先更新输入框的值，再清空整个界面"
+examples_ar:
+  - "استخدم بروتوكول A2UI لهذه المهمة"
+  - "ساعدني في تطبيق بروتوكول A2UI على مشروعي الحالي"
 ---
 
 # A2UI — agent-to-user interface protocol

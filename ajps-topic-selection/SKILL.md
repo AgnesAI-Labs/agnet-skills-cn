@@ -1,5 +1,6 @@
 ---
 name: "ajps-topic-selection"
+name_ar: "اختيار الموضوع AJPS"
 description: >-
   Use when deciding whether a political-science project fits the American Journal of Political Science (AJPS) and which submission type (Article, Research Note, Correspondence) to target. AJPS is a generalist but quantitatively leaning venue that rewards a sharp, well-identified question with a generalizable payoff. Helps frame the question and pick the type; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ajps topic selection for this task
   - Help me apply ajps topic selection to my current project
 name_zh: "《American Journal of Political Science》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان مشروع علوم سياسية يناسب American Journal of Political Science (AJPS) وأي نوع تقديم يستهدف (Article، Research Note، Correspondence). AJPS محفل عام ذو نزعة كمية يكافئ السؤال الحاد المُعرَّف جيدًا بعائد قابل للتعميم. يساعد على تأطير السؤال واختيار النوع؛ ولا يجمع البيانات."
 description_zh: "评估政治学选题是否契合 AJPS 并选择投稿类型（Article、Research Note 或 Correspondence）；AJPS 偏好识别清晰、结论可推广且有量化倾向的研究，技能帮助你凝练问题并做投稿前匹配评估。"
 examples_zh:
   - "我这个比较政治选题够不够 AJPS 级别，还是只适合子领域期刊"
   - "我想对一篇已发表的 AJPS 论文写 Correspondence 批评，怎么判断值不值得投"
+examples_ar:
+  - "استخدم اختيار الموضوع AJPS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع AJPS على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (ajps-topic-selection)

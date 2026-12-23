@@ -1,5 +1,6 @@
 ---
 name: "ecopol-literature-positioning"
+name_ar: "أدبيات Economic Policy"
 description: >-
   Use when staking an Economic Policy (EP) manuscript's contribution against the live policy debate and the adjacent academic literature. Sharpens the policy-and-academic positioning; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use ecopol literature positioning for this task
   - Help me apply ecopol literature positioning to my current project
 name_zh: "《Economic Policy》文献定位"
+description_ar: "استخدمها عند تأكيد إسهام مخطوطة Economic Policy (EP) مقابل النقاش السياسي الجاري والأدبيات الأكاديمية المجاورة. تشحذ الموقع السياسي والأكاديمي؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "帮 Economic Policy 稿件在实时政策辩论和相邻学术文献中确立贡献：同时对照学术前沿与智库、央行、欧盟委员会等政策前沿，回答论文改变了政策话语中的什么。"
 examples_zh:
   - "我的 EP 稿件只梳理了学术文献，忽略了政策辩论，帮我补充定位"
   - "帮我用一句话说清这篇投 Economic Policy 的论文改变了政策讨论中的什么，并据此调整引言"
+examples_ar:
+  - "استخدم أدبيات Economic Policy لهذه المهمة"
+  - "ساعدني في تطبيق أدبيات Economic Policy على مشروعي الحالي"
 ---
 
 # Literature Positioning (ecopol-literature-positioning)

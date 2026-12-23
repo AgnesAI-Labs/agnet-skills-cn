@@ -1,5 +1,6 @@
 ---
 name: vibe-voice
+name_ar: "نماذج VibeVoice للصوت"
 description: >-
   Run Microsoft's VibeVoice, open-source voice AI for long-form speech
   recognition with speaker labels and timestamps, plus real-time text-to-speech.
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - voice
   - tts
@@ -22,11 +24,15 @@ examples:
   - Use vibe voice for this task
   - Help me apply vibe voice to my current project
 name_zh: "VibeVoice 语音模型"
+description_ar: "شغّل VibeVoice من Microsoft، ذكاء الصوت مفتوح المصدر للتعرف على الكلام الطويل مع تسميات المتحدثين والطوابع الزمنية، إضافة إلى تحويل النص إلى كلام في الزمن الحقيقي. يُستخدم عند: تفريغ الاجتماعات أو البودكاست مع فصل المتحدثين، أو إضافة كلمات مفتاحية لمصطلحات المجال، أو التعرف على الكلام المتدفق، أو تقديم ASR عبر vLLM، أو بناء مساعد صوتي بنموذج TTS متدفق بحجم 0.5B."
 description_zh: >-
   运行微软开源的 VibeVoice 语音模型系列，支持带说话人分离和时间戳的长音频语音识别、流式转写与自定义热词，以及基于 0.5B 模型的实时语音合成。
 examples_zh:
   - "用 VibeVoice 把这小时的会议录音转成带说话人标注和时间戳的文字"
   - "搭一个语音助手，用 VibeVoice-Realtime 实现低延迟的流式朗读"
+examples_ar:
+  - "استخدم نماذج VibeVoice للصوت لهذه المهمة"
+  - "ساعدني في تطبيق نماذج VibeVoice للصوت على مشروعي الحالي"
 ---
 
 # VibeVoice

@@ -1,5 +1,6 @@
 ---
 name: "restat-theory-model"
+name_ar: "النظرية والنموذج (REStat)"
 description: >-
   Use when deciding how much theory or structure a The Review of Economics and Statistics (REStat) manuscript should carry — right-sizing a model so it interprets or disciplines the empirical estimate without becoming the contribution. Calibrates the theory's role; it does not develop new theory for its own sake.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - restat
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use restat theory model for this task
   - Help me apply restat theory model to my current project
 name_zh: "《The Review of Economics and Statistics》理论模型"
+description_ar: "يُستخدم عند تقرير مقدار النظرية أو البنية التي يجب أن تحملها مخطوطة في The Review of Economics and Statistics (REStat) — ضبط حجم النموذج بحيث يفسّر التقدير التجريبي أو ينظّمه دون أن يصبح هو الإسهام. يعاير دور النظرية؛ لا يطوّر نظرية جديدة لذاتها."
 description_zh: "帮《The Review of Economics and Statistics》（REStat）稿件把握理论与模型的恰当分量：让模型用于界定估计对象、约束经济解释或给出反事实，而不喧宾夺主成为全文主角。适合纠结是否上结构模型或回应审稿人“机制是什么”时使用。"
 examples_zh:
   - "REStat 审稿人问机制是什么，帮我判断要不要加一个轻量模型"
   - "我的模型部分写得太长，抢了实证主角，帮我把它精简到恰当分量"
+examples_ar:
+  - "استخدم النظرية والنموذج (REStat) لهذه المهمة"
+  - "ساعدني في تطبيق النظرية والنموذج (REStat) على مشروعي الحالي"
 ---
 
 # Theory & Model Right-Sizing (restat-theory-model)

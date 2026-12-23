@@ -1,17 +1,23 @@
 ---
 name: azure-web-pubsub-ts
+name_ar: "Azure Web PubSub لـ JavaScript"
 name_zh: "Web PubSub TypeScript"
+description_ar: "بناء تطبيقات مراسلة في الوقت الفعلي باستخدام SDKs الخاصة بـ Azure Web PubSub لـ JavaScript (@azure/web-pubsub، @azure/web-pubsub-client). تُستخدم عند تنفيذ ميزات فورية قائمة على WebSocket، أو مراسلة pub/sub، أو الدردشة الجماعية، أو الإشعارات المباشرة."
 description: "Build real-time messaging applications using Azure Web PubSub SDKs for JavaScript (@azure/web-pubsub, @azure/web-pubsub-client). Use when implementing WebSocket-based real-time features, pub/sub messaging, group chat, or live notifications."
 description_zh: "用 Azure Web PubSub TypeScript SDK（@azure/web-pubsub 与客户端包）构建实时消息应用：WebSocket 实时特性、发布订阅、群聊与实时通知。需要实时推送时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add live notifications to this app"
   - "Build a group chat over Web PubSub"
 examples_zh:
   - "给这个应用加实时通知"
   - "用 Web PubSub 做群聊"
+examples_ar:
+  - "أضف إشعارات مباشرة إلى هذا التطبيق"
+  - "ابنِ دردشة جماعية عبر Web PubSub"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "respol-contribution-framing"
+name_ar: "تأطير الإسهام (Research Policy)"
 description: >-
   Use when the one-sentence "so what" is the bottleneck for a Research Policy (RP) manuscript — converting solid results into an explicit advance for innovation theory/evidence that usually carries a policy or managerial implication. Frames the claim; it does not build the mechanism (respol-theory-development) or polish prose (respol-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use respol contribution framing for this task
   - Help me apply respol contribution framing to my current project
 name_zh: "《Research Policy》贡献凝练"
+description_ar: "يُستخدم عندما تكون جملة \"وماذا بعد\" الواحدة عنق الزجاجة لمخطوطة في Research Policy (RP) — تحويل النتائج المتينة إلى تقدم صريح لنظرية/أدلة الابتكار يحمل عادةً تضمنًا سياسيًا أو إداريًا. يؤطّر الادعاء؛ لا يبني الآلية (respol-theory-development) ولا يصقل النص (respol-writing-style)."
 description_zh: "帮 Research Policy（RP）稿件把“那又怎样”说清楚：将扎实结果转化为对创新理论或证据的明确推进，并落到政策或管理启示上，避免只陈述显著效应。只凝练贡献主张，机制构建和文字润色分别交给其他 respol 技能。"
 examples_zh:
   - "我的 Research Policy 稿子结果都齐了，但说不清一句话的贡献，帮我提炼"
   - "审稿人说贡献跟证据不相称，帮我重写贡献主张并加上政策含义"
+examples_ar:
+  - "استخدم تأطير الإسهام (Research Policy) لهذه المهمة"
+  - "ساعدني في تطبيق تأطير الإسهام (Research Policy) على مشروعي الحالي"
 ---
 
 # Contribution Framing (respol-contribution-framing)

@@ -1,5 +1,6 @@
 ---
 name: "jel-topic-selection"
+name_ar: "اختيار الموضوع — JEL"
 description: >-
   Use when judging whether a literature is a Journal of Economic Literature (JEL)-scale survey topic — mature, important, and genuinely in need of synthesis — rather than a narrow review. Decides fit and frames the survey's animating question; it does not gather or synthesize the literature (that is jel-literature-synthesis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jel topic selection for this task
   - Help me apply jel topic selection to my current project
 name_zh: "《Journal of Economic Literature》选题定位"
+description_ar: "استخدمها عند الحكم على ما إذا كانت الأدبيات موضوعًا لمسح بمقياس Journal of Economic Literature (JEL) — ناضج ومهم ويحتاج فعلًا إلى تركيب — لا مراجعة ضيقة. تقرر الملاءمة وتؤطر السؤال المحرّك للمسح؛ ولا تجمع الأدبيات ولا تركّبها (تلك هي jel-literature-synthesis)."
 description_zh: "用成熟度、重要性、需要综合、非专家可读等标准判断一个文献领域是否达到《Journal of Economic Literature》综述的体量，避免过窄的评论或过于前沿未定型的领域，并框定综述的核心问题。"
 examples_zh:
   - "这个新兴领域够不够成熟写 JEL 综述，还是过两年再说"
   - "帮我在 JEL、JEP 和领域期刊综述之间判断这个选题"
+examples_ar:
+  - "استخدم اختيار الموضوع — JEL لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JEL على مشروعي الحالي"
 ---
 
 # Topic Selection for a JEL Survey (jel-topic-selection)

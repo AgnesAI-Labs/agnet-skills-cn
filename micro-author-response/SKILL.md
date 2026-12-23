@@ -1,5 +1,6 @@
 ---
 name: "micro-author-response"
+name_ar: "رد المؤلف في MICRO"
 description: >-
   Use when reviews arrive for a MICRO submission and the rebuttal/revision window opens — triaging reviewer objections by what can change a decision, answering methodology attacks with runs and configs rather than promises, keeping anonymity intact, and staying inside MICRO's professional-conduct rules for rebuttals.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - author
@@ -16,10 +18,14 @@ examples:
   - Use micro author response for this task
   - Help me apply micro author response to my current project
 name_zh: "MICRO 作者答复"
+description_ar: "استخدمه عند وصول المراجعات لتقديم MICRO وفتح نافذة الرد/المراجعة — فرز اعتراضات المراجعين حسب ما يمكن أن يغيّر القرار، والرد على هجمات المنهجية بتشغيلات وإعدادات لا وعود، والحفاظ على إخفاء الهوية، والبقاء ضمن قواعد السلوك المهني في MICRO للردود."
 description_zh: "MICRO 审稿意见返回并进入反驳修订窗口后，按能否改变决定对意见排序，用新跑的数据和配置回应方法学质疑而非空头承诺，保持匿名并遵守会议反驳行为规范。"
 examples_zh:
   - "MICRO 审稿回来了，帮我按重要性分类意见并起草反驳"
   - "反驳窗口有两周，帮我列一个能补跑实验的 rebuttal 计划"
+examples_ar:
+  - "استخدم رد المؤلف في MICRO لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف في MICRO على مشروعي الحالي"
 ---
 
 # MICRO Author Response

@@ -1,5 +1,6 @@
 ---
 name: "ppsych-submission"
+name_ar: "تقديم الأوراق إلى PoPS"
 description: >-
   Use when running the final submission preflight for a Perspectives on Psychological Science (PoPS) manuscript via the ScholarOne/Manuscript Central portal — contribution-type/proposal route, abstract limit, APA formatting, open-science deposits, cover-letter declarations, and suggested reviewers. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppsych
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use ppsych submission for this task
   - Help me apply ppsych submission to my current project
 name_zh: "《Perspectives on Psychological Science》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص المسبق النهائي للتقديم لمخطوطة في Perspectives on Psychological Science (PoPS) عبر بوابة ScholarOne/Manuscript Central: نوع المساهمة/مسار المقترح، وحد الملخص، وتنسيق APA، وإيداعات العلم المفتوح، وإعلانات خطاب التغطية، والمراجعين المقترحين. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 ScholarOne 或 Manuscript Central 提交《Perspectives on Psychological Science》（PoPS）稿件前做最后预检：确认稿件类型与提案通道、摘要字数上限、APA 格式、开放科学数据存放、投稿信声明和推荐审稿人。只核验提交材料是否齐备，不撰写正文内容。"
 examples_zh:
   - "明天就要在 ScholarOne 提交 PoPS 稿件了，帮我过一遍投稿前检查清单"
   - "帮我核对这篇 Perspectives on Psychological Science 稿件的摘要字数、APA 格式和开放科学存放要求"
+examples_ar:
+  - "استخدم تقديم الأوراق إلى PoPS لهذه المهمة"
+  - "ساعدني في تطبيق تقديم الأوراق إلى PoPS على مشروعي الحالي"
 ---
 
 # Submission Preflight (ppsych-submission)

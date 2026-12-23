@@ -1,5 +1,6 @@
 ---
 name: "mobisys-author-response"
+name_ar: "رد المؤلف في MobiSys"
 description: >-
   Use when drafting a MobiSys rebuttal after round-2 reviews — working within the scope limit (correct factual errors, answer specific reviewer questions), adding only directly-responsive new results, promising camera-ready work honestly, staying within 500 words, and giving the area chair a clean rationale for a mobile-systems accept decision.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - author
@@ -16,10 +18,14 @@ examples:
   - Use mobisys author response for this task
   - Help me apply mobisys author response to my current project
 name_zh: "MobiSys 审稿回复"
+description_ar: "استخدمه عند صياغة رد MobiSys بعد مراجعات الجولة الثانية — العمل ضمن حد النطاق (تصحيح الأخطاء الواقعية، الإجابة على أسئلة مراجعين محددة)، وإضافة نتائج جديدة مستجيبة مباشرة فقط، ووعد عمل النسخة النهائية بأمانة، والبقاء ضمن 500 كلمة، ومنح رئيس المجال مبررًا واضحًا لقرار قبول في أنظمة الهواتف."
 description_zh: "MobiSys 第二轮评审结果公布后起草审稿回复：严格限定在纠正事实错误和回答审稿人具体问题，只补充直接相关的新结果，如实承诺 camera-ready 能完成的工作，控制在 500 词内，并给领域主席一个清晰的录用理由。"
 examples_zh:
   - "MobiSys 的 rebuttal 只有 500 词，帮我按纠正事实错误和回答问题的范围写一版"
   - "审稿人问了一个具体问题，我们来不及补实验，MobiSys 回复里该怎么诚实地承诺 camera-ready 补"
+examples_ar:
+  - "استخدم رد المؤلف في MobiSys لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف في MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Author Response

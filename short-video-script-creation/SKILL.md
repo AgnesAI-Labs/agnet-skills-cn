@@ -1,6 +1,8 @@
 ---
 name: short-video-script-creation
+name_ar: "كتابة نصوص الفيديوهات القصيرة"
 name_zh: 短视频脚本创作
+description_ar: "تريد تصوير فيديو قصير لكنك لا تزال عالقًا عند مجرد فكرة أو كومة مواد؟ سلّم موضوعك ومنتجك وموادك الحالية فقط، وستحصل على نص وتعليق صوتي وتفصيل للمشاهد جاهز للتصوير المباشر. كما سيرتّب العناصر المرئية والترجمات والصوت وفق ظروف إنتاجك. عند إنشاء فيديو بالذكاء الاصطناعي، يوفّر لقطات متصلة ومطالبات توليد."
 description: >-
   Want to shoot a short video but still stuck at just an idea or a pile of materials? Simply hand
   over your topic, product, and existing materials, and you'll get a script, voiceover, and shot
@@ -13,8 +15,11 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 帮我写一个 45 秒的咖啡知识口播视频。
+examples_ar:
+  - "اكتب نص فيديو 45 ثانية لوجه متحدث عن عالم القهوة."
 examples:
   - Write a 45-second talking-head video script about coffee knowledge.
 license: MIT

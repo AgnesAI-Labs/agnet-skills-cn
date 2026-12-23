@@ -1,5 +1,6 @@
 ---
 name: boost-asio-pro
+name_ar: "Boost.Asio للمحترفين"
 description: >-
   Use for any C++ networking code with Boost.Asio or standalone Asio (TCP/UDP,
   SSL, timers, strands, io_context, co_spawn, awaitable, completion handlers),
@@ -11,6 +12,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - boost
   - asio
@@ -19,11 +21,15 @@ examples:
   - Use boost asio pro for this task
   - Help me apply boost asio pro to my current project
 name_zh: "Boost.Asio 异步网络编程"
+description_ar: "تُستخدم لأي كود شبكات C++ بـ Boost.Asio أو Asio المستقل (TCP/UDP، SSL، timers، strands، io_context، co_spawn، awaitable، completion handlers)، قبل كتابته أو مراجعته. تطبّق قواعد العمر وstrand والإلغاء التي تتجنب أخطاء async الكلاسيكية."
 description_zh: >-
   用于编写和审查基于 Boost.Asio 或独立 Asio 的 C++ 异步网络代码，覆盖 TCP/UDP、SSL、定时器、strand、io_context、协程与完成回调，并按目标工具链版本套用生命周期、并发和取消规则。
 examples_zh:
   - "帮我用 Boost.Asio 写一个带超时和自动重连的 TCP 客户端，项目用的是 Boost 1.70"
   - "审查这段 Asio 协程代码，看看 io_context 生命周期和取消处理有没有问题"
+examples_ar:
+  - "استخدم Boost.Asio للمحترفين لهذه المهمة"
+  - "ساعدني في تطبيق Boost.Asio للمحترفين على مشروعي الحالي"
 ---
 
 # Boost.Asio / standalone Asio

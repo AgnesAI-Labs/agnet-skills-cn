@@ -1,17 +1,23 @@
 ---
 name: knowledge-recall
+name_ar: "استدعاء المعرفة"
 name_zh: "知识检索问答"
+description_ar: "ابحث وأجب من صفحات خزنة Knowledge المحفوظة مع استشهادات بالمصادر. استخدمه للأسئلة حول المستندات أو الاجتماعات أو الأشخاص أو المشاريع المخزّنة؛ وليس لاسترجاع تاريخ المحادثات أو البحث في الويب."
 description: Find and answer from saved Knowledge vault pages with source citations. Use for questions about stored documents, meetings, people, or projects; not for recalling conversation history or searching the web.
 description_zh: "从已保存的 Knowledge vault 页面中查找并以带来源引用的方式回答问题：关于存过的文档、会议、人物或项目；不适用于会话历史回忆或网络搜索。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "What did we decide about pricing?"
   - "Recall the details from that meeting page"
 examples_zh:
   - "我们当时定价是怎么定的？"
   - "回忆一下那次会议页面的细节"
+examples_ar:
+  - "ماذا قررنا بشأن التسعير؟"
+  - "استرجع التفاصيل من صفحة ذلك الاجتماع"
 author: OpenClaw
 version: 1.0.0
 tags:

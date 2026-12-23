@@ -1,17 +1,23 @@
 ---
 name: power-bi-model-design-review
+name_ar: "مراجعة تصميم نموذج Power BI"
 name_zh: "Power BI 模型评审"
+description_ar: "مطالبة شاملة لمراجعة تصميم نموذج البيانات في Power BI لتقييم بنية النموذج والعلاقات وفرص التحسين."
 description: Comprehensive Power BI data model design review prompt for evaluating model architecture, relationships, and optimization opportunities.
 description_zh: "对 Power BI 数据模型做全面设计评审：模型架构、关系与优化机会，确保符合可扩展、可维护的最佳实践。模型越用越乱时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Review our semantic model design"
   - "Are these relationships set up right?"
 examples_zh:
   - "评审一下我们的语义模型"
   - "这些关系建得对吗？"
+examples_ar:
+  - "راجع تصميم النموذج الدلالي لدينا"
+  - "هل أُعدّت هذه العلاقات بشكل صحيح؟"
 author: GitHub
 version: 1.0.0
 tags:

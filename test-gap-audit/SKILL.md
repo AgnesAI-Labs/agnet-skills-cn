@@ -1,17 +1,23 @@
 ---
 name: test-gap-audit
+name_ar: "تدقيق فجوات الاختبارات"
 name_zh: "测试缺口审计"
+description_ar: "ينفّذ تدقيقًا للقراءة فقط لتغطية اختبارات مفقودة أو ضعيفة أو قديمة أو ذات نطاق خاطئ. إذا لم يحدد المستخدم نطاقًا، فدقّق المستودع بأكمله وحدد مسارات الكود والمسارات والخصائص والخدمات وسير العمل والعقود المهمة التي تفتقر إلى اختبارات مناسبة. إذا حدد المستخدم ميزة أو PR أو فرعًا أو مسارًا أو سير عمل أو خدمة أو إصلاح عيب أو API أو مسارًا حساسًا للأمان أو تغيير كود محفوفًا بالمخاطر، فركّز على ذلك النطاق فقط. يُستخدم عندما يسأل المستخدم عن الاختبارات المفقودة أو مدى كفاية التغطية أو اختبارات الانحدار الواجب إضافتها أو كيفية إثبات أمان تغيير ما. هذا ليس تدقيقًا عامًا للعيوب ولا مراجعة أمان؛ بل يقيّم ما إذا كان السلوك مغطى بالاختبارات."
 description: Run a read-only audit for missing, weak, stale, or mis-scoped test coverage. If the user does not name a scope, audit the full repository and identify important code paths, routes, features, services, workflows, and contracts that lack proper tests. If the user names a feature, PR, branch, route, workflow, service, bug fix, API, security-sensitive path, or risky code change, focus only on that specific scope. Use when the user asks what tests are missing, whether coverage is enough, what regression tests to add, or how to prove a change is safe. This is not a general bug audit and not a security review; it evaluates whether behavior is covered by tests.
 description_zh: "只读审计缺失、薄弱、过期或范围错位的测试覆盖：未指定范围时审全仓库，点名特性/PR/路由/服务/安全路径时只审该范围；评估行为是否被测试覆盖，不是通用 bug 审计或安全评审。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "What tests are missing for this feature?"
   - "Is our coverage enough to prove safety?"
 examples_zh:
   - "这个特性缺哪些测试？"
   - "我们的覆盖够不够证明这次改动安全？"
+examples_ar:
+  - "ما الاختبارات المفقودة لهذه الميزة؟"
+  - "هل تغطيتنا كافية لإثبات الأمان؟"
 author: GitHub
 version: 1.0.0
 tags:

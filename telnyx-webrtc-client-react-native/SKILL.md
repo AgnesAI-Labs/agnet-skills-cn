@@ -1,5 +1,6 @@
 ---
 name: "telnyx-webrtc-client-react-native"
+name_ar: "عميل WebRTC — React Native"
 description: >-
   Build cross-platform VoIP calling apps with React Native using Telnyx Voice SDK. High-level reactive API with automatic lifecycle management, CallKit/ConnectionService integration, and push notifications. Use for mobile VoIP apps with minimal setup.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -18,10 +20,14 @@ examples:
   - Use telnyx webrtc client react native for this task
   - Help me apply telnyx webrtc client react native to my current project
 name_zh: "Telnyx WebRTC React Native 客户端"
+description_ar: "ابنِ تطبيقات اتصال VoIP متعددة المنصات بـ React Native باستخدام Telnyx Voice SDK. واجهة تفاعلية عالية المستوى بإدارة تلقائية لدورة الحياة، وتكامل CallKit/ConnectionService، وإشعارات دفع. استخدمه لتطبيقات VoIP للجوال بأقل إعداد."
 description_zh: "使用 @telnyx/react-voice-commons-sdk 构建 React Native VoIP 应用，带 RxJS 响应式状态流、自动生命周期管理、CallKit/ConnectionService 原生通话界面和推送通知，适配 Android 与 iOS。"
 examples_zh:
   - "用 @telnyx/react-voice-commons-sdk 搭一个 React Native VoIP 应用"
   - "React Native 里怎么接入 CallKit 和推送通知"
+examples_ar:
+  - "استخدم عميل WebRTC — React Native لهذه المهمة"
+  - "ساعدني في تطبيق عميل WebRTC — React Native على مشروعي الحالي"
 ---
 
 # Telnyx WebRTC - React Native SDK

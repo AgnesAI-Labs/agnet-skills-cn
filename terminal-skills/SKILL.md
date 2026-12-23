@@ -1,5 +1,6 @@
 ---
 name: terminal-skills
+name_ar: "مهارات الطرفية"
 description: >-
   Discover and install AI agent skills from terminalskills.io. Use when the user
   asks for a capability the agent does not already have a skill for — search the
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - meta
   - discovery
@@ -24,11 +26,15 @@ examples:
   - Use terminal skills for this task
   - Help me apply terminal skills to my current project
 name_zh: "Terminal Skills 技能目录"
+description_ar: "اكتشف وثبّت مهارات وكلاء الذكاء الاصطناعي من terminalskills.io. استخدمه عندما يطلب المستخدم قدرة لا يملك الوكيل مهارة لها بعد — ابحث في الكتالوج بالكلمة المفتاحية أو الفئة أو الوسم؛ وافحص المهارة قبل تثبيتها؛ وثبّتها للوكيل الحالي (Claude Code أو Codex أو Gemini CLI أو Cursor)؛ أو تصفّح عبر REST API العام أو خادم MCP. كلمات التفعيل: \"install skill\"، \"find a skill for\"، \"browse skills\"، \"terminal-skills\"، \"search the skill catalog\"."
 description_zh: >-
   从 terminalskills.io 目录发现、查看并安装 AI 智能体技能，可按关键词、分类或标签搜索，支持 CLI、REST API 和 MCP 三种方式，为 Claude Code、Codex、Gemini CLI 或 Cursor 扩展能力。
 examples_zh:
   - "帮我找一个部署到 Coolify 的技能并安装到当前环境"
   - "在技能目录里搜索做无障碍审查的技能，先看看它的内容再装"
+examples_ar:
+  - "استخدم مهارات الطرفية لهذه المهمة"
+  - "ساعدني في تطبيق مهارات الطرفية على مشروعي الحالي"
 ---
 
 # Terminal Skills

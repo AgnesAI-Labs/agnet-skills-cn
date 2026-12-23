@@ -1,5 +1,6 @@
 ---
 name: "ier-literature-positioning"
+name_ar: "تموضع أدبيات IER"
 description: >-
   Use when staking an International Economic Review (IER) manuscript's contribution against the frontier and against sibling journals (Econometrica/QE, the top-5, field journals). Sharpens the gap and the delta; it does not invent citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use ier literature positioning for this task
   - Help me apply ier literature positioning to my current project
 name_zh: "《International Economic Review》文献定位"
+description_ar: "استخدمه عند تثبيت مساهمة مخطوطة في International Economic Review (IER) مقابل الحدود ومقابل المجلات الشقيقة (Econometrica/QE والتنافسية الخمسة والمجلات المتخصصة). يشحذ الفجوة والفرق؛ ولا يختلق الاستشهادات."
 description_zh: "把 International Economic Review 稿件的贡献对到前沿并与 Econometrica、QE 等兄弟期刊区分，锤炼研究缺口与相对最接近工作的增量，不编造引用。"
 examples_zh:
   - "帮我改写 IER 引言，用一句话说清相对最接近的那篇论文多了什么"
   - "这篇稿子读起来像领域期刊论文，怎么让编辑看出它属于 IER？"
+examples_ar:
+  - "استخدم تموضع أدبيات IER لهذه المهمة"
+  - "ساعدني في تطبيق تموضع أدبيات IER على مشروعي الحالي"
 ---
 
 # Literature Positioning (ier-literature-positioning)

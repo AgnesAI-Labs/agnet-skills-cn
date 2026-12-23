@@ -1,5 +1,6 @@
 ---
 name: "acm-siggraph-symposium-on-interactive-3d-graphics-and-games"
+name_ar: "مؤتمر I3D للرسومات ثلاثية الأبعاد"
 description: >-
   Use when targeting ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (I3D) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for interactive graphics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - siggraph
@@ -20,10 +22,14 @@ examples:
   - Use acm siggraph symposium on interactive 3d graphics and games for this task
   - Help me apply acm siggraph symposium on interactive 3d graphics and games to my current project
 name_zh: "ACM SIGGRAPH I3D 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (I3D) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للرسومات التفاعلية."
 description_zh: "判断交互式三维图形与游戏方向的稿件是否适合投 ACM SIGGRAPH I3D：覆盖实时渲染、游戏、GPU 算法与视觉仿真等主题，并给出定位框定、证据门槛、投稿周期核查、审稿回复姿态和直接拒稿风险。"
 examples_zh:
   - "我这篇实时全局光照的稿子适合投 I3D 还是 SIGGRAPH？"
   - "按 I3D 的标准看看我的交互式渲染论文还差哪些证据"
+examples_ar:
+  - "استخدم مؤتمر I3D للرسومات ثلاثية الأبعاد لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر I3D للرسومات ثلاثية الأبعاد على مشروعي الحالي"
 ---
 
 # ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (I3D)

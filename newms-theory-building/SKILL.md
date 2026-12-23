@@ -1,5 +1,6 @@
 ---
 name: "newms-theory-building"
+name_ar: "بناء النظرية في NM&S"
 description: >-
   Use when building the conceptual argument of a New Media & Society (NM&S) manuscript — turning a platform finding into a portable concept or mechanism drawing on media, communication, and social theory. Builds the argument; it does not collect data or run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use newms theory building for this task
   - Help me apply newms theory building to my current project
 name_zh: "《New Media & Society》理论构建"
+description_ar: "استخدمه عند بناء الحجة المفاهيمية لمخطوطة New Media & Society (NM&S) — تحويل اكتشاف منصّة إلى مفهوم أو آلية قابلة للنقل بالاستناد إلى النظرية الإعلامية والاتصالية والاجتماعية. يبني الحجة؛ ولا يجمع البيانات أو يشغّل التحليلات."
 description_zh: "把《New Media & Society》稿件中的平台发现提炼成可迁移的概念或机制，借助媒介、传播与社会理论展开概念性论证。该刊“理论”范围很广，可以是新构念、流动概念的再界定、批判性论点或解释数字媒介现象的社会机制；适合回应“缺乏理论”类意见。"
 examples_zh:
   - "我的平台研究发现很扎实但说不出理论贡献，帮我在 NM&S 提炼一个可迁移的概念"
   - "审稿人说我的稿子只是描述现象，如何用社会理论构建机制论证？"
+examples_ar:
+  - "استخدم بناء النظرية في NM&S لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية في NM&S على مشروعي الحالي"
 ---
 
 # Theory Building (newms-theory-building)

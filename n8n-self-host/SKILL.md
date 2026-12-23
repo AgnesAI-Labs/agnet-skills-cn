@@ -1,5 +1,6 @@
 ---
 name: n8n-self-host
+name_ar: "استضافة n8n الذاتية"
 description: >-
   Self-host, configure, scale, and manage n8n instances. Use when a user asks to
   install n8n with Docker, set up n8n in production, configure n8n environment
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - n8n
   - self-hosting
@@ -23,11 +25,15 @@ examples:
   - Use n8n self host for this task
   - Help me apply n8n self host to my current project
 name_zh: "n8n 自托管部署"
+description_ar: "استضف وهيئ ووسّع وأدِر مثيلات n8n. استخدمه عندما يطلب المستخدم تثبيت n8n بـ Docker، أو إعداد n8n في الإنتاج، أو تهيئة متغيرات بيئة n8n، أو توسيع n8n بالعمال، أو نسخ احتياطي لسير عمل n8n، أو استعادة بيانات n8n، أو إدارة n8n عبر CLI أو REST API، أو مراقبة n8n، أو استكشاف مشكلات n8n، أو إعداد n8n مع PostgreSQL، أو نشر n8n خلف وكيل عكسي. لتصميم سير عمل n8n وعقدها، راجع n8n-workflow."
 description_zh: >-
   自托管、配置、扩展和运维 n8n 实例，涵盖 Docker Compose 生产部署、环境变量、队列模式与 worker 扩展、备份恢复、CLI 与 REST API 管理、PostgreSQL 和反向代理配置。
 examples_zh:
   - "帮我用 Docker Compose 部署一个带 PostgreSQL 的生产环境 n8n"
   - "n8n 任务积压了，帮我配置 Redis 队列模式和多个 worker 来扩容"
+examples_ar:
+  - "استخدم استضافة n8n الذاتية لهذه المهمة"
+  - "ساعدني في تطبيق استضافة n8n الذاتية على مشروعي الحالي"
 ---
 
 # n8n Self-Host

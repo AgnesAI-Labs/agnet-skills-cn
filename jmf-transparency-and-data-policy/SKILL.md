@@ -1,5 +1,6 @@
 ---
 name: "jmf-transparency-and-data-policy"
+name_ar: "الشفافية وسياسة البيانات — JMF"
 description: >-
   Use when preparing the reproducibility / replication and data-sharing materials for a Journal of Marriage and Family (JMF) manuscript. JMF asks for replication-level detail and Wiley applies a data-sharing policy with a data availability statement; many family datasets are restricted-use. Covers quantitative and qualitative transparency and the restricted-data path. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - transparency
@@ -17,10 +19,14 @@ examples:
   - Use jmf transparency and data policy for this task
   - Help me apply jmf transparency and data policy to my current project
 name_zh: "《Journal of Marriage and Family》数据透明政策"
+description_ar: "استخدمها عند إعداد مواد قابلية إعادة الإنتاج/التكرار ومشاركة البيانات لمخطوطة Journal of Marriage and Family (JMF). تطلب JMF تفاصيل بمستوى التكرار وتطبق Wiley سياسة مشاركة بيانات مع بيان توفر بيانات؛ وكثير من بيانات الأسر مقيّد الاستخدام. تغطي الشفافية الكمية والنوعية ومسار البيانات المقيّدة. تجهّز الحزمة؛ ولا تعفي من المتطلبات."
 description_zh: "准备《Journal of Marriage and Family》（JMF）的可复现与数据共享材料，包括复现级别的设计细节、Wiley 要求的数据可用性声明，以及 PSID、Add Health 等受限数据的合规路径，提醒作者围绕“如何申请获取”而非“重新分发”来设计透明度。"
 examples_zh:
   - "我用的是 Add Health 受限数据，JMF 的数据可用性声明该怎么写？"
   - "帮我整理一份 JMF 稿件的数据与代码共享包和复现说明"
+examples_ar:
+  - "استخدم الشفافية وسياسة البيانات — JMF لهذه المهمة"
+  - "ساعدني في تطبيق الشفافية وسياسة البيانات — JMF على مشروعي الحالي"
 ---
 
 # Transparency & Data Policy (jmf-transparency-and-data-policy)

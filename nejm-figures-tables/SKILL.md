@@ -1,5 +1,6 @@
 ---
 name: "nejm-figures-tables"
+name_ar: "أشكال وجداول NEJM"
 description: >-
   Use to build NEJM clinical display items correctly — Table 1 baseline characteristics by group (with standardized differences, not P values), Kaplan-Meier curves with numbers-at-risk, forest plots for subgroups and meta-analyses, and the CONSORT participant flow diagram.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - figures
@@ -16,10 +18,14 @@ examples:
   - Use nejm figures tables for this task
   - Help me apply nejm figures tables to my current project
 name_zh: "《The New England Journal of Medicine》图表制作"
+description_ar: "استخدمه لبناء عناصر العرض السريرية في NEJM بشكل صحيح — الجدول 1 لخصائص خط الأساس حسب المجموعة (بالفروق المعيارية، لا قيم P)، ومنحنيات Kaplan-Meier مع الأعداد المعرّضة للخطر، ومخططات الغابة للمجموعات الفرعية والتحليلات الوصفية، ومخطط تدفق المشاركين CONSORT."
 description_zh: "制作符合《The New England Journal of Medicine》（NEJM）要求的临床图表：按组呈现基线特征的 Table 1 用标准化差值而非 P 值，Kaplan-Meier 曲线附风险人数，亚组用森林图，随机对照试验配 CONSORT 流程图。"
 examples_zh:
   - "帮我把 NEJM 稿件的 Table 1 改成标准化差值，不再报 P 值"
   - "我的 Kaplan-Meier 图缺风险人数行，按 NEJM 要求补上并检查 CONSORT 流程图"
+examples_ar:
+  - "استخدم أشكال وجداول NEJM لهذه المهمة"
+  - "ساعدني في تطبيق أشكال وجداول NEJM على مشروعي الحالي"
 ---
 
 # Clinical Display Items (nejm-figures-tables)

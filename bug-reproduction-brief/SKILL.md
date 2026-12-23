@@ -1,17 +1,23 @@
 ---
 name: bug-reproduction-brief
+name_ar: "موجز إعادة إنتاج الخطأ"
 name_zh: "Bug 复现简报"
+description_ar: "يحوّل تقرير خطأ غامضًا أو متقطعًا أو خاصًا ببيئة إلى إعادة إنتاج دنيا مدعومة بالأدلة قبل اقتراح إصلاح."
 description: Turn a vague, intermittent, or environment-specific bug report into a minimal evidence-backed reproduction before proposing a fix.
 description_zh: "把模糊、间歇性或环境相关的 bug 报告转成最小的有证据复现，先证明失败再谈修复。报告不完整或混入了臆断原因时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Reproduce this intermittent crash first"
   - "Turn this bug report into a minimal repro"
 examples_zh:
   - "先把这个偶发崩溃复现出来"
   - "把这份 bug 报告变成最小复现"
+examples_ar:
+  - "أعد إنتاج هذا الانهيار المتقطع أولًا"
+  - "حوّل تقرير الخطأ هذا إلى إعادة إنتاج دنيا"
 author: GitHub
 version: 1.0.0
 tags:

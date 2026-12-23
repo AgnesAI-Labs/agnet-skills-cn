@@ -1,5 +1,6 @@
 ---
 name: "aejmic-literature-positioning"
+name_ar: "تحديد موقع الأدبيات AEJ: Micro"
 description: >-
   Use when the contribution of an American Economic Journal: Microeconomics (AEJ: Micro) manuscript is fuzzy or oversold relative to the closest existing results. Stakes the theorem-relative delta against the nearest theory; it does not build the model (see aejmic-theory-model) or frame the prose (see aejmic-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use aejmic literature positioning for this task
   - Help me apply aejmic literature positioning to my current project
 name_zh: "《American Economic Journal: Microeconomics》文献定位"
+description_ar: "يُستخدم عندما يكون إسهام مخطوطة American Economic Journal: Microeconomics (AEJ: Micro) غامضًا أو مبالغًا فيه مقابل أقرب النتائج القائمة. يثبت الفرق (delta) النسبي للمبرهنة مقابل أقرب نظرية؛ ولا يبني النموذج (aejmic-theory-model) أو يؤطّر النثر (aejmic-writing-style)."
 description_zh: "当 AEJ: Micro 稿件的贡献模糊或被夸大时，帮助以定理为基准对照最接近的已有结果，精准说明本文放宽、推广、刻画或推翻了什么，而不是泛泛地说贡献于某文献。"
 examples_zh:
   - "我的摘要只说贡献于某文献，帮我改成相对最接近定理的精确增量"
   - "审稿人会问这和那篇经典结果有什么不同，怎么在引言里说清？"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات AEJ: Micro لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات AEJ: Micro على مشروعي الحالي"
 ---
 
 # Literature Positioning (aejmic-literature-positioning)

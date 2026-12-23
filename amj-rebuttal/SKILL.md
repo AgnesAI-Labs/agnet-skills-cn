@@ -1,5 +1,6 @@
 ---
 name: "amj-rebuttal"
+name_ar: "ردّ AMJ"
 description: >-
   Use when drafting the revision and response letter after an Academy of Management Journal (AMJ) revise-and-resubmit — structuring point-by-point responses to the action editor and reviewers across a multi-round developmental process. Drafts the response after revisions; it does not interpret the decision letter (amj-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use amj rebuttal for this task
   - Help me apply amj rebuttal to my current project
 name_zh: "《Academy of Management Journal》审稿回复"
+description_ar: "يُستخدم عند صياغة خطاب المراجعة والرد بعد مراجعة وإعادة تقديم في Academy of Management Journal (AMJ) — هيكلة ردود نقطة بنقطة على المحرر المسؤول والمحكمين عبر عملية تطويرية متعددة الجولات. يصوغ الرد بعد المراجعات؛ ولا يفسّر خطاب القرار (amj-review-process)."
 description_zh: "在 AMJ 修改重投（R&R）后起草修改稿和逐条回复信，面向责任编辑和审稿人回应多轮发展性修改意见，并协调审稿人之间相互冲突的要求。"
 examples_zh:
   - "收到 AMJ 的 R&R，我改完稿了，帮我写逐条回复编辑和审稿人的信"
   - "两位审稿人的修改要求互相矛盾，帮我想怎么向编辑说明并折中处理"
+examples_ar:
+  - "استخدم ردّ AMJ لهذه المهمة"
+  - "ساعدني في تطبيق ردّ AMJ على مشروعي الحالي"
 ---
 
 # R&R Response & Rebuttal (amj-rebuttal)

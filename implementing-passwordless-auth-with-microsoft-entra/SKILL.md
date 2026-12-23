@@ -1,5 +1,6 @@
 ---
 name: "implementing-passwordless-auth-with-microsoft-entra"
+name_ar: "المصادقة بدون كلمة مرور مع Microsoft Entra"
 description: >-
   'Implements passwordless authentication using Microsoft Entra ID with FIDO2 security keys, Windows Hello for Business, Microsoft Authenticator passkeys, and certificate-based authentication to eliminate password-based attacks. Use when deploying passwordless sign-in, configuring FIDO2 passkeys, enforcing phishing-resistant MFA, or setting Microsoft Entra authentication method policies. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - passwordless
   - auth
@@ -17,10 +19,14 @@ examples:
   - Use implementing passwordless auth with microsoft entra for this task
   - Help me apply implementing passwordless auth with microsoft entra to my current project
 name_zh: "Entra ID 无密码认证"
+description_ar: "ينفذ المصادقة بدون كلمة مرور باستخدام Microsoft Entra ID مع مفاتيح أمان FIDO2 وWindows Hello for Business ومفاتيح مرور Microsoft Authenticator والمصادقة القائمة على الشهادات لإزالة الهجمات القائمة على كلمات المرور. يُستخدم عند نشر تسجيل الدخول بدون كلمة مرور، أو إعداد مفاتيح مرور FIDO2، أو فرض MFA مقاومة للتصيد، أو إعداد سياسات طرق مصادقة Microsoft Entra."
 description_zh: "基于 Microsoft Entra ID 部署无密码认证，支持 FIDO2 安全密钥、Windows Hello for Business、Microsoft Authenticator 通行密钥和基于证书的认证，消除密码钓鱼与撞库风险。"
 examples_zh:
   - "在 Entra ID 里启用 FIDO2 安全密钥和 Windows Hello 无密码登录，并禁用密码认证"
   - "配置 Entra 身份验证方法策略，要求管理员只能使用抗钓鱼的无密码方式"
+examples_ar:
+  - "استخدم المصادقة بدون كلمة مرور مع Microsoft Entra لهذه المهمة"
+  - "ساعدني في تطبيق المصادقة بدون كلمة مرور مع Microsoft Entra على مشروعي الحالي"
 ---
 
 # Implementing Passwordless Auth with Microsoft Entra

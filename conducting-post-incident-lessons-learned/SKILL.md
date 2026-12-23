@@ -1,5 +1,6 @@
 ---
 name: "conducting-post-incident-lessons-learned"
+name_ar: "الدروس المستفادة بعد الحوادث"
 description: >-
   Facilitate structured post-incident reviews to identify root causes, document what worked and failed, and produce actionable recommendations to improve future incident response.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - post
   - incident
@@ -17,10 +19,14 @@ examples:
   - Use conducting post incident lessons learned for this task
   - Help me apply conducting post incident lessons learned to my current project
 name_zh: "事件后复盘与经验总结"
+description_ar: "يسهّل مراجعات منظمة بعد الحوادث لتحديد الأسباب الجذرية، وتوثيق ما نجح وما فشل، وإنتاج توصيات قابلة للتنفيذ لتحسين الاستجابة للحوادث مستقبلاً."
 description_zh: "主持结构化的安全事件复盘，梳理根因、记录处置中做得好的和失败的环节，形成可执行的改进建议，并更新响应流程与剧本，防止同类问题再次发生。"
 examples_zh:
   - "这次事件已经处理完了，帮我主持一次不追责的复盘会并整理改进项"
   - "把事件时间线、响应指标和处置得失整理成复盘报告，更新我们的应急预案"
+examples_ar:
+  - "استخدم الدروس المستفادة بعد الحوادث لهذه المهمة"
+  - "ساعدني في تطبيق الدروس المستفادة بعد الحوادث على مشروعي الحالي"
 ---
 
 # Conducting Post-Incident Lessons Learned

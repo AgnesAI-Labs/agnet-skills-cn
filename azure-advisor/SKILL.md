@@ -1,17 +1,23 @@
 ---
 name: azure-advisor
+name_ar: "Azure Advisor"
 name_zh: "Azure Advisor 建议"
+description_ar: "يستخدم Azure Advisor. متى: «اعرض التوصيات» و«أهم إجراءات Advisor» و«رتّب التوصيات» و«إيقاف الخدمات» و«تحديث الحالة». استخدام اكتشاف الموارد غير المستخدمة وطلبات التكلفة/الموارد الخاملة يذهب إلى azure-advisor-cost-optimization؛ أما طلبات التكلفة العامة وعبر الفئات فتبقى هنا. لا يُستخدم للإصلاحات (استخدم azure-advisor-actionability)."
 description: "Use Azure Advisor. WHEN: \"show recommendations\", \"top Advisor actions\", \"prioritize recommendations\", \"service retirements\", \"update status\". Unused-resource discovery and Cost/IdleResources requests use azure-advisor-cost-optimization; generic Cost and cross-category requests stay here. DO NOT USE FOR: fixes (use azure-advisor-actionability)."
 description_zh: "使用 Azure Advisor 查看建议列表、挑出重点行动、处理服务退役与更新状态，优先走 Advisor MCP 工具。通用成本或跨类别请求走本技能，修复动作走 azure-advisor-actionability。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Show my top Advisor recommendations"
   - "Prioritize the Advisor actions for this subscription"
 examples_zh:
   - "看一下我订阅里最重要的 Advisor 建议"
   - "给这批 Advisor 建议排个优先级"
+examples_ar:
+  - "اعرض أهم توصيات Advisor لدي"
+  - "رتّب إجراءات Advisor لهذا الاشتراك"
 author: Microsoft
 version: 1.0.3
 tags:

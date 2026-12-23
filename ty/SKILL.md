@@ -1,5 +1,6 @@
 ---
 name: ty
+name_ar: "ty لفحص أنواع Python"
 description: >-
   Checks Python code for type errors with ty, Astral's fast type checker and
   language server written in Rust. Use when a user asks to type check a Python
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - type-checking
@@ -23,11 +25,15 @@ examples:
   - Use ty for this task
   - Help me apply ty to my current project
 name_zh: "ty Python 类型检查"
+description_ar: "يفحص شيفرة Python بحثاً عن أخطاء الأنواع باستخدام ty، مدقّق الأنواع السريع وخادم اللغة من Astral المكتوب بـ Rust. يُستخدم عندما يطلب المستخدم فحص أنواع مشروع Python أو إضافة ty إلى pyproject.toml أو CI أو إسكات أخطاء الأنواع الموجودة أو إنشاء خط أساس لها أو إعداد خادم لغة لفحص الأنواع في VS Code أو Neovim أو Zed أو PyCharm أو الانتقال من mypy أو pyright. يغطي ty check والإعدادات ومستويات القواعد وتعليقات التجاهل وصيغ الإخراج."
 description_zh: >-
   ty 是 Astral 用 Rust 编写的 Python 类型检查器与语言服务器，可检查类型错误、配置规则级别、抑制诊断并在 CI 和 VS Code、Neovim 等编辑器中接入。
 examples_zh:
   - "用 ty 检查这个 Python 项目有哪些类型错误，并生成 CI 用的配置"
   - "把项目从 mypy 迁移到 ty，先忽略存量报错再逐步修复"
+examples_ar:
+  - "استخدم ty لفحص أنواع Python لهذه المهمة"
+  - "ساعدني في تطبيق ty لفحص أنواع Python على مشروعي الحالي"
 ---
 
 # ty — fast Python type checker and language server

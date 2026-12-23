@@ -1,5 +1,6 @@
 ---
 name: minimalist
+name_ar: "البساطة"
 description: >-
   Write the least code: no over-engineering, fewer dependencies. Use whenever
   the user wants it simpler; applies a ladder first: YAGNI, reuse, stdlib,
@@ -10,17 +11,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - minimalist
 examples:
   - Use minimalist for this task
   - Help me apply minimalist to my current project
 name_zh: "极简代码准则"
+description_ar: "اكتب أقل قدر من الكود: بلا هندسة مفرطة، وتبعيات أقل. استخدمه كلما أراد المستخدم شيئًا أبسط؛ يطبّق سلّمًا أولاً: YAGNI، إعادة الاستخدام، المكتبة القياسية، المنصة الأصلية، التبعيات الموجودة."
 description_zh: >-
   倡导用最少的代码解决问题，按 YAGNI、复用、标准库、平台原生能力、现有依赖的顺序逐级判断，避免过度工程和多余依赖。
 examples_zh:
   - "这段工具函数能不能用标准库替代，别引入新依赖"
   - "帮我简化这段代码，去掉过度设计和没必要的抽象"
+examples_ar:
+  - "استخدم البساطة لهذه المهمة"
+  - "ساعدني في تطبيق البساطة على مشروعي الحالي"
 ---
 
 # Minimalist

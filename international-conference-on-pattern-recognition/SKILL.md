@@ -1,5 +1,6 @@
 ---
 name: "international-conference-on-pattern-recognition"
+name_ar: "المؤتمر الدولي للتعرف على الأنماط"
 description: >-
   Use when targeting International Conference on Pattern Recognition (ICPR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for pattern recognition.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -17,10 +19,14 @@ examples:
   - Use international conference on pattern recognition for this task
   - Help me apply international conference on pattern recognition to my current project
 name_zh: "ICPR 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للتعرف على الأنماط (ICPR) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للتعرف على الأنماط."
 description_zh: "判断模式识别、文档分析、生物特征识别、计算机视觉、机器学习和信号模式论文是否适合投 ICPR：要求方法有广泛相关性和扎实的实证验证，并给出投稿周期、审稿回复策略和直接拒稿风险。"
 examples_zh:
   - "我的文档分析论文适合投 ICPR 吗？"
   - "按 ICPR 的评审口味帮我评估这篇生物特征识别工作的实证验证"
+examples_ar:
+  - "استخدم المؤتمر الدولي للتعرف على الأنماط لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي للتعرف على الأنماط على مشروعي الحالي"
 ---
 
 # International Conference on Pattern Recognition (ICPR)

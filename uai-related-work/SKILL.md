@@ -1,5 +1,6 @@
 ---
 name: "uai-related-work"
+name_ar: "الأعمال ذات الصلة في UAI"
 description: >-
   Use when positioning a UAI submission within the probabilistic reasoning, graphical-model, causality, and Bayesian ML literature, covering PMLR archival status of recent UAI volumes, double-blind self-citation discipline, concurrent arXiv and workshop versions, and the cross-community citation coverage UAI reviewers check first.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - related
@@ -16,10 +18,14 @@ examples:
   - Use uai related work for this task
   - Help me apply uai related work to my current project
 name_zh: "UAI 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم UAI ضمن أدبيات الاستدلال الاحتمالي والنماذج الرسومية والسببية والتعلّم البايزي، بما يشمل حالة أرشفة PMLR لمجلدات UAI الحديثة وانضباط الاستشهاد الذاتي تحت المراجعة المزدوجة وإصدارات arXiv والورش المتزامنة وتغطية الاستشهادات عبر المجتمعات التي يفحصها مراجعو UAI أولاً."
 description_zh: "投稿前审计 UAI 稿件的文献定位：横跨概率推理、图模型、因果推断与贝叶斯机器学习，检查对近期 UAI 卷（PMLR 归档）的引用、双盲自我引用纪律、同期 arXiv 与 workshop 版本的覆盖，以及跨社区审稿人最先查看的引用缺口。"
 examples_zh:
   - "帮我检查 UAI 稿件在概率推理和图模型社区的引用覆盖有没有漏"
   - "我的相关工作只引了机器学习会议论文，怎么补上因果推断和统计社区的文献？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في UAI لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في UAI على مشروعي الحالي"
 ---
 
 # UAI Related Work

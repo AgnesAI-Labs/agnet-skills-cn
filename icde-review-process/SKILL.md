@@ -1,5 +1,6 @@
 ---
 name: "icde-review-process"
+name_ar: "عملية مراجعة ICDE"
 description: >-
   Use when explaining or planning around IEEE ICDE peer review: the two-round-per-edition structure, area-chair-coordinated assignment with at least three reviewers, the rebuttal and binary Accept/Reject of ICDE 2027 (Revise & Resubmit in ICDE 2026), single-blind dynamics, how a builder-heavy committee reads a systems paper, and how outcomes feed IEEE Xplore.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - review
@@ -16,10 +18,14 @@ examples:
   - Use icde review process for this task
   - Help me apply icde review process to my current project
 name_zh: "ICDE 审稿流程"
+description_ar: "استخدمه عند شرح مراجعة الأقران في IEEE ICDE أو التخطيط حولها: بنية الجولتين لكل طبعة، والإسناد المنسق من رئيس المجال مع ثلاثة مراجعين على الأقل، والرد والقرار الثنائي قبول/رفض في ICDE 2027 (مراجعة وإعادة تقديم في ICDE 2026)، وديناميكيات التعمية الأحادية، وكيف تقرأ لجنة كثيفة البنّائين ورقة أنظمة، وكيف تغذي النتائج IEEE Xplore."
 description_zh: "解释和规划 IEEE ICDE 的审稿机制：每届两轮投稿、领域主席协调至少三位审稿人、ICDE 2027 的审稿回复后二选一（2026 届为修改重投）、单盲评审的实际影响，以及偏重系统实现的委员会如何读一篇数据系统论文并最终进入 IEEE Xplore。"
 examples_zh:
   - "ICDE 的两轮审稿分别在什么时候？我该选哪一轮投"
   - "ICDE 审稿人都是系统方向，他们最看重论文里的哪些部分？"
+examples_ar:
+  - "استخدم عملية مراجعة ICDE لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ICDE على مشروعي الحالي"
 ---
 
 # ICDE Review Process

@@ -1,5 +1,6 @@
 ---
 name: "rt-simulated-referee"
+name_ar: "محاكاة مراجعة الأقران"
 description: >-
   Use to rehearse peer review before submitting to a named journal or conference — a calibrated Associate Editor desk-screen plus 2–3 independent referees writing on the venue family's actual review form (NeurIPS-style, ARR, economics, management, clinical, natural-science flagship, Chinese journals), a separate verifier that drops unfair concerns, and an AE synthesis with a decision band and a prioritized, skill-mapped fix list. A rehearsal that predicts the attack surface; it does not replace real review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - simulated
@@ -16,10 +18,14 @@ examples:
   - Use rt simulated referee for this task
   - Help me apply rt simulated referee to my current project
 name_zh: "模拟审稿人预演"
+description_ar: "يُستخدم للتدرب على مراجعة الأقران قبل التقديم إلى مجلة أو مؤتمر محدد — فحص مكتبي مُعاير من محرر مشارك زائد 2–3 محكمين مستقلين يكتبون على نموذج المراجعة الفعلي لعائلة المكان (نمط NeurIPS، ARR، اقتصادات، إدارة، سريري، علمي طبيعي رائد، مجلات صينية)، ومدقق منفصل يُسقط المخاوف غير العادلة، وتوليف من المحرر المشارك بنطاق قرار وقائمة إصلاحات مرتبة بالأولوية مربوطة بالمهارات. بروفة تتنبأ بسطح الهجوم؛ لا تحل محل المراجعة الحقيقية."
 description_zh: "投稿前按目标期刊或会议的审稿表做同行评审预演：一位校准过的副主编桌筛加 2–3 位独立审稿人，另有核查者剔除不公意见，最后由副主编汇总结论区间和按技能映射的整改清单。"
 examples_zh:
   - "投稿前帮我按目标期刊的审稿表跑一场模拟审稿"
   - "帮我模拟两三个审稿人，看看这篇稿子会被从哪里攻击"
+examples_ar:
+  - "استخدم محاكاة مراجعة الأقران لهذه المهمة"
+  - "ساعدني في تطبيق محاكاة مراجعة الأقران على مشروعي الحالي"
 ---
 
 # Simulated Referee Panel (rt-simulated-referee)

@@ -9,10 +9,17 @@ description_zh: 把预设主题应用到文档、演示与网页
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+description_ar: "مجموعة أدوات لتنسيق العناصر بسمة. يمكن أن تكون هذه العناصر شرائح أو مستندات أو تقارير أو صفحات هبوط HTML وغيرها. توجد 10 سمات مُعدّة مسبقًا بألوان/خطوط يمكن تطبيقها على أي عنصر تم إنشاؤه، أو يمكن توليد سمة جديدة فورًا."
+name_ar: "مصنع السمات"
+category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 给这份文档套一个主题
   - 帮我配一套配色和字体
   - 把这份 PPT 换个视觉风格
+examples_ar:
+  - "طبّق سمة على هذا المستند"
+  - "اقترح نظام ألوان وخطوط"
+  - "أعد تصميم هذا العرض"
 examples:
   - Apply a theme to this document
   - Suggest a color and font scheme

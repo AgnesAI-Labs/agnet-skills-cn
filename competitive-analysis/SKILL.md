@@ -8,10 +8,17 @@ description_zh: 竞品分析
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+description_ar: "حلّل المنافسين بشكل منهجي. قارن المنتجات والميزات والأسعار والتموضع واستراتيجيات السوق. أنشئ تقارير استخبارات تنافسية شاملة."
+name_ar: "التحليل التنافسي"
+category_name_ar: "المجالات المهنية"
 examples_zh:
   - 分析一下这几个竞品的差异
   - 做个竞品对比，重点看定价和功能
   - 帮我梳理这个赛道有哪些玩家
+examples_ar:
+  - "قارن بين هؤلاء المنافسين"
+  - "أجرِ تحليلًا تنافسيًا للأسعار والميزات"
+  - "ارسم خريطة للاعبين في هذا المجال"
 examples:
   - Compare these competitors
   - Do a competitive analysis on pricing and features

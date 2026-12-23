@@ -1,5 +1,6 @@
 ---
 name: "implementing-infrastructure-as-code-security-scanning"
+name_ar: "فحص أمان البنية التحتية كشيفرة"
 description: >-
   'Implements automated security scanning for Infrastructure as Code using Checkov, tfsec, and KICS to detect misconfigurations in Terraform, CloudFormation, Kubernetes manifests, and Helm charts, plus policy-based governance and CI/CD integration. Use when validating cloud infrastructure before deployment or blocking insecure changes (public S3 buckets, open security groups) in pull requests. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - infrastructure
   - code
@@ -16,10 +18,14 @@ examples:
   - Use implementing infrastructure as code security scanning for this task
   - Help me apply implementing infrastructure as code security scanning to my current project
 name_zh: "IaC 安全扫描"
+description_ar: "تنفيذ فحص أمني آلي للبنية التحتية كشيفرة باستخدام Checkov وtfsec وKICS لاكتشاف سوء الإعداد في Terraform وCloudFormation وبيانات Kubernetes ومخططات Helm، إضافة إلى الحوكمة القائمة على السياسات والتكامل مع CI/CD. يُستخدم عند التحقق من البنية السحابية قبل النشر أو حظر التغييرات غير الآمنة (حزم S3 العامة، مجموعات الأمان المفتوحة) في طلبات السحب."
 description_zh: "用 Checkov、tfsec 和 KICS 对 Terraform、CloudFormation、Kubernetes 清单和 Helm Chart 做自动化安全扫描，发现配置错误并结合策略治理接入 CI/CD 与 PR 检查。"
 examples_zh:
   - "在 PR 里用 Checkov 扫描 Terraform，发现公开 S3 桶或开放安全组就拦住"
   - "用 tfsec 和 KICS 一起扫我们所有的 CloudFormation 和 Helm Chart，汇总高危项"
+examples_ar:
+  - "استخدم فحص أمان البنية التحتية كشيفرة لهذه المهمة"
+  - "ساعدني في تطبيق فحص أمان البنية التحتية كشيفرة على مشروعي الحالي"
 ---
 
 # Implementing Infrastructure as Code Security Scanning

@@ -1,5 +1,6 @@
 ---
 name: "jse-tju-fit-positioning"
+name_ar: "ملاءمة البحث وتحديد موقعه في JSE-TJU"
 description: >-
   Use when an author is deciding whether a systems, management-science, operations-research, engineering, control, or empirical manuscript genuinely fits 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), or when a concrete rerouting decision is needed among Systems Engineering Theory and Practice, Journal of Management Sciences in China, Chinese Journal of Management Science, Systems Engineering and Electronics, Control and Decision, and Operations Research and Management Science.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -17,10 +19,14 @@ examples:
   - Use jse tju fit positioning for this task
   - Help me apply jse tju fit positioning to my current project
 name_zh: "《系统工程学报》匹配与改投"
+description_ar: "استخدم هذه المهارة عندما يقرر مؤلف ما إذا كانت مخطوطة في هندسة النظم أو علوم الإدارة أو بحوث العمليات أو الهندسة أو التحكم أو تجريبية تناسب فعلاً مجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، أو عندما تكون هناك حاجة إلى قرار إعادة توجيه ملموس بين Systems Engineering Theory and Practice وJournal of Management Sciences in China وChinese Journal of Management Science وSystems Engineering and Electronics وControl and Decision وOperations Research and Management Science."
 description_zh: "判断系统工程、管理科学、运筹、工程或实证稿件是否真正契合《系统工程学报》，并给出在《系统工程理论与实践》《中国管理科学》《系统工程与电子技术》《控制与决策》等期刊之间的具体改投建议。"
 examples_zh:
   - "我的稿件到底适不适合投《系统工程学报》，还是该改投《中国管理科学》"
   - "帮我用系统边界、机制、方法增量和验证闭环判断这篇稿子的匹配度"
+examples_ar:
+  - "استخدم ملاءمة البحث وتحديد موقعه في JSE-TJU لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة البحث وتحديد موقعه في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》匹配与改投定位（jse-tju-fit-positioning）

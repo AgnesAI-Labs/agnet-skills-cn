@@ -1,5 +1,6 @@
 ---
 name: "advmat-submission"
+name_ar: "تقديم Advanced Materials"
 description: >-
   Use when running the final pre-submission preflight for an Advanced Materials manuscript — article type, format, files, Supporting Information, TOC graphic, ORCID, and metadata for the Wiley submission system. Verifies submission readiness; does not write content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use advmat submission for this task
   - Help me apply advmat submission to my current project
 name_zh: "《Advanced Materials》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم مخطوطة Advanced Materials — نوع المقال، والصيغة، والملفات، والمعلومات الداعمة، ورسم جدول المحتويات (TOC)، وORCID، والبيانات الوصفية لنظام تقديم Wiley. يتحقق من جاهزية التقديم؛ ولا يكتب المحتوى."
 description_zh: "对 Advanced Materials 稿件做提交前最终检查：文章类型、格式与页数预算、文件清单、Supporting Information、TOC 图、ORCID 及 Wiley 投稿系统所需元数据，确认一切就绪后再上传。"
 examples_zh:
   - "今晚就要提交 Advanced Materials，帮我过一遍文件和元数据清单"
   - "Wiley 投稿系统要求哪些文件，TOC 图和 ORCID 有没有漏？"
+examples_ar:
+  - "استخدم تقديم Advanced Materials لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Submission Preflight (advmat-submission)

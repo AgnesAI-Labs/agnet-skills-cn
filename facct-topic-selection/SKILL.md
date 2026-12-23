@@ -1,5 +1,6 @@
 ---
 name: "facct-topic-selection"
+name_ar: "اختيار موضوع FAccT"
 description: >-
   Use when deciding whether a responsible-AI project belongs at ACM FAccT or should route to a pure-ML venue (NeurIPS/ICML/ICLR), an HCI venue (CHI/CSCW), a law/policy venue, or an AI-ethics venue (AIES), by testing whether fairness, accountability, or transparency is a first-class contribution and whether the interdisciplinary framing is native rather than bolted on.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use facct topic selection for this task
   - Help me apply facct topic selection to my current project
 name_zh: "FAccT 选题定位"
+description_ar: "استخدم عند تقرير ما إذا كان مشروع مسؤولية الذكاء الاصطناعي يناسب ACM FAccT أم يجب توجيهه إلى مؤتمر مخصص للتعلم الآلي (NeurIPS/ICML/ICLR)، أو مؤتمر تفاعل إنسان-حاسوب (CHI/CSCW)، أو مؤتمر قانون/سياسات، أو مؤتمر أخلاقيات الذكاء الاصطناعي (AIES)، عبر اختبار ما إذا كانت العدالة أو المساءلة أو الشفافية مساهمة أساسية، وما إذا كان التأطير متعدد التخصصات أصيلاً لا مضافاً."
 description_zh: "判断负责任 AI 项目该投 ACM FAccT，还是改投纯机器学习会议（NeurIPS/ICML/ICLR）、HCI 会议（CHI/CSCW）、法律政策或 AI 伦理会议（AIES）：检验公平、问责或透明是否是首要贡献，以及跨学科框架是否原本就成立。"
 examples_zh:
   - "我这个公平性算法论文该投 FAccT 还是 NeurIPS？"
   - "帮我看这个项目够不够 FAccT 的一等贡献，还是只是加了一段公平性讨论"
+examples_ar:
+  - "استخدم اختيار موضوع FAccT لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع FAccT على مشروعي الحالي"
 ---
 
 # FAccT Topic Selection

@@ -1,5 +1,6 @@
 ---
 name: "social-security-studies"
+name_ar: "دراسات الضمان الاجتماعي"
 description: >-
   Use when targeting 《社会保障评论》(Social Security Studies) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, framing, method, house-style, official-submission-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - social
   - security
@@ -16,10 +18,14 @@ examples:
   - Use social security studies for this task
   - Help me apply social security studies to my current project
 name_zh: "《社会保障评论》投稿定位"
+description_ar: "استخدمه عند استهداف مجلة 《社会保障评论》(Social Security Studies) أو تقرير ما إذا كانت مخطوطة صينية في العلوم الاجتماعية/الاقتصاد/الإدارة تناسب هذه المجلة. يطبّق ملاءمة المجلة وتأطيرها ومنهجها وأسلوبها وفحص التقديم الرسمي وقواعد الرفض المكتبي."
 description_zh: "评估中文社科、经济或管理稿件是否契合《社会保障评论》，并按其偏好改写：聚焦养老、医保、长期护理、社保基金、社会救助、就业保障与共同富裕，方法可用微观调查、政策试点、精算或制度比较，同时列出高频拒稿风险与改投方向。"
 examples_zh:
   - "帮我看看这篇养老和医保的稿子适不适合投《社会保障评论》"
   - "我这篇通用经管稿想改写成《社会保障评论》偏好的叙事，怎么改"
+examples_ar:
+  - "استخدم دراسات الضمان الاجتماعي لهذه المهمة"
+  - "ساعدني في تطبيق دراسات الضمان الاجتماعي على مشروعي الحالي"
 ---
 
 # 《社会保障评论》投稿（social-security-studies）

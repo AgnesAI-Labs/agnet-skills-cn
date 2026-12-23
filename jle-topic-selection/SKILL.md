@@ -1,5 +1,6 @@
 ---
 name: "jle-topic-selection"
+name_ar: "اختيار الموضوع — JLE"
 description: >-
   Use when deciding whether a law-and-economics project belongs at The Journal of Law and Economics (JLE) rather than the Journal of Legal Studies, JLEO, or the American Law and Economics Review, and what its central legal/regulatory question should be. Sets venue fit and question scope; it does not design the identification (see jle-identification).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jle topic selection for this task
   - Help me apply jle topic selection to my current project
 name_zh: "《The Journal of Law and Economics》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان مشروع قانون واقتصاد ينتمي إلى The Journal of Law and Economics (JLE) بدلًا من Journal of Legal Studies أو JLEO أو American Law and Economics Review، وما ينبغي أن يكون سؤاله القانوني/التنظيمي المركزي. تحدد ملاءمة المنفذ ونطاق السؤال؛ ولا تصمم التحديد (انظر jle-identification)."
 description_zh: "研判法经济学项目是否更适合 JLE 而非 Journal of Legal Studies、JLEO 或 ALER，并提炼其核心法律或监管问题。"
 examples_zh:
   - "这个法院判决数据的研究该投 JLE 还是 JLS，帮我评估期刊匹配"
   - "帮我判断这个反垄断选题的核心法律经济学问题是什么、适不适合 JLE"
+examples_ar:
+  - "استخدم اختيار الموضوع — JLE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JLE على مشروعي الحالي"
 ---
 
 # Topic Selection & Venue Fit (jle-topic-selection)

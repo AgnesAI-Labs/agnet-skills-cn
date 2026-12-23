@@ -1,17 +1,23 @@
 ---
 name: voice-call
+name_ar: "إجراء مكالمات صوتية"
 name_zh: "语音外呼"
+description_ar: "ابدأ مكالمات صوتية عبر إضافة voice-call في OpenClaw."
 description: Start voice calls via the OpenClaw voice-call plugin.
 description_zh: "经 OpenClaw 的 voice-call 插件发起语音通话（Twilio、Telnyx、Plivo 或 mock）并查询通话状态。需要给某人打语音电话时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Call the pharmacy about the prescription"
   - "Check the status of the last call"
 examples_zh:
   - "给药店打个电话问处方"
   - "查一下上通电话的状态"
+examples_ar:
+  - "اتصل بالصيدلية بخصوص الوصفة الطبية"
+  - "تحقّق من حالة آخر مكالمة"
 author: OpenClaw
 version: 1.0.0
 tags:

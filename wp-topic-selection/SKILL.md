@@ -1,5 +1,6 @@
 ---
 name: "wp-topic-selection"
+name_ar: "اختيار موضوع World Politics"
 description: >-
   Use when deciding whether a project fits World Politics and whether it should be a research article or a review article. World Politics is a comparative-politics + international-relations specialist, so the test is a substantive question that travels across cases or systems — not subfield novelty, and not a single-case description. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use wp topic selection for this task
   - Help me apply wp topic selection to my current project
 name_zh: "《World Politics》选题定位"
+description_ar: "يُستخدم لتحديد ما إذا كان المشروع يناسب World Politics وما إذا كان ينبغي أن يكون مقال بحث أو مقال مراجعة. World Politics متخصصة في السياسة المقارنة + العلاقات الدولية، لذا فالاختبار هو سؤال جوهري يتنقل بين الحالات أو الأنظمة — لا أصالة الحقل الفرعي، ولا وصف حالة واحدة. يساعد في تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "判断项目是否契合《World Politics》这一比较政治与国际关系专业刊：要求问题能跨案例或跨体系传播并推进理论争论，同时帮助决定做研究论文还是评论文章。"
 examples_zh:
   - "帮我判断这个选题够不够投 World Politics，会不会太单国、太政策导向"
   - "我该写成研究论文还是评论文章？帮我对照世界政治的选题标准"
+examples_ar:
+  - "استخدم اختيار موضوع World Politics لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع World Politics على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (wp-topic-selection)

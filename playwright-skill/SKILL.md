@@ -1,5 +1,6 @@
 ---
 name: playwright-skill
+name_ar: "Playwright"
 description: >-
   Generates production-grade Playwright automation scripts and E2E tests in
   TypeScript, JavaScript, Python, Java, or C#. Supports local execution and
@@ -15,6 +16,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - playwright
   - skill
@@ -22,11 +24,15 @@ examples:
   - Use playwright skill for this task
   - Help me apply playwright skill to my current project
 name_zh: "Playwright 自动化测试脚本"
+description_ar: "يولّد سكربتات أتمتة Playwright واختبارات E2E بجودة إنتاجية بـ TypeScript أو JavaScript أو Python أو Java أو C#. يدعم التنفيذ المحلي وسحابة TestMu AI عبر أكثر من 3000 تركيبة متصفح/نظام تشغيل وأجهزة جوال حقيقية. استخدمه عندما يطلب المستخدم كتابة اختبارات Playwright، أو أتمتة المتصفحات، أو تشغيل اختبارات عبر المتصفحات، أو الاختبار على أجهزة حقيقية، أو تصحيح الاختبارات غير المستقرة، أو محاكاة APIs، أو إجراء انحدار بصري. المحفزات: «Playwright» و«E2E test» و«browser test» و«run on cloud» و«cross-browser» و«TestMu» و«LambdaTest» و«test my app» و«test on mobile» و«real device»."
 description_zh: >-
   生成可用于生产的 Playwright 自动化脚本和端到端测试，支持 TypeScript、JavaScript、Python、Java 与 C#，可在本地或 TestMu AI 云端的 3000 多种浏览器与系统组合及真机上运行。
 examples_zh:
   - "帮我用 TypeScript 写一套 Playwright 登录流程的端到端测试"
   - "把这个测试放到 TestMu AI 云端，在真实 iPhone 上跑一遍"
+examples_ar:
+  - "استخدم Playwright لهذه المهمة"
+  - "ساعدني في تطبيق Playwright على مشروعي الحالي"
 ---
 
 # Playwright Test Automation

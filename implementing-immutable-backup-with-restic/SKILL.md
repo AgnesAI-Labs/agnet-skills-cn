@@ -1,5 +1,6 @@
 ---
 name: "implementing-immutable-backup-with-restic"
+name_ar: "النسخ الاحتياطي غير القابل للتغيير مع restic"
 description: >-
   'Implements ransomware-resistant backups using restic with S3-compatible Object Lock (AWS S3, MinIO, Backblaze B2), automating backup creation, integrity checks via restic check --read-data, retention enforcement, and restore testing. Use when building immutable backup infrastructure, adding a WORM copy to a 3-2-1-1-0 strategy, or automating scheduled backup-verification workflows. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - immutable
   - backup
@@ -16,10 +18,14 @@ examples:
   - Use implementing immutable backup with restic for this task
   - Help me apply implementing immutable backup with restic to my current project
 name_zh: "Restic 不可变备份"
+description_ar: "تنفيذ نسخ احتياطي مقاوم للفدية باستخدام restic مع قفل الكائنات المتوافق مع S3 (AWS S3، MinIO، Backblaze B2)، وأتمتة إنشاء النسخ الاحتياطية، وفحوص السلامة عبر restic check --read-data، وتطبيق الاحتفاظ، واختبار الاستعادة. يُستخدم عند بناء بنية نسخ احتياطي غير قابلة للتغيير، أو إضافة نسخة WORM إلى استراتيجية 3-2-1-1-0، أو أتمتة سير عمل التحقق المجدول من النسخ الاحتياطية."
 description_zh: "用 restic 配合 S3 兼容的 Object Lock（AWS S3、MinIO、Backblaze B2）搭建防勒索备份，自动化创建备份、执行 restic check --read-data 完整性校验、落实保留策略并定期做恢复测试。"
 examples_zh:
   - "用 restic 把服务器备份到开了 Object Lock 的 MinIO，确保勒索软件删不掉"
   - "写一个定时脚本跑 restic 备份、完整性校验和恢复测试，失败就告警"
+examples_ar:
+  - "استخدم النسخ الاحتياطي غير القابل للتغيير مع restic لهذه المهمة"
+  - "ساعدني في تطبيق النسخ الاحتياطي غير القابل للتغيير مع restic على مشروعي الحالي"
 ---
 # Implementing Immutable Backup with Restic
 

@@ -1,5 +1,6 @@
 ---
 name: vibe-coding
+name_ar: "البرمجة بالحدس (Vibe Coding)"
 description: >-
   Patterns and workflows for AI-assisted development (vibe coding) — building
   software primarily through natural language with AI coding agents. Use when:
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - vibe-coding
   - ai-coding
@@ -22,11 +24,15 @@ examples:
   - Use vibe coding for this task
   - Help me apply vibe coding to my current project
 name_zh: "AI 辅助编程工作流"
+description_ar: "أنماط وسير عمل للتطوير بمساعدة الذكاء الاصطناعي (vibe coding) — بناء البرمجيات أساسًا عبر اللغة الطبيعية مع وكلاء برمجة بالذكاء الاصطناعي. يُستخدم عند: إعداد سير عمل تطوير يركز على الذكاء الاصطناعي أولًا، أو هيكلة المشاريع للبرمجة بالذكاء الاصطناعي، أو استخدام أفضل ممارسات التطوير القائم على المطالبات، أو تعظيم المخرجات من Claude Code أو Cursor أو Windsurf أو Aider."
 description_zh: >-
   面向 AI 辅助开发的实践方法与工作流，指导为 AI 编码智能体组织项目结构、编写有效提示词、管理上下文并采用规格先行流程，充分发挥 Claude Code、Cursor 等工具的作用。
 examples_zh:
   - "帮我梳理一个适合 AI 编码代理长期维护的项目结构和 CLAUDE.md 规范"
   - "给发票 PDF 导出功能写一份规格说明，再按规格驱动的方式实现"
+examples_ar:
+  - "استخدم البرمجة بالحدس (Vibe Coding) لهذه المهمة"
+  - "ساعدني في تطبيق البرمجة بالحدس (Vibe Coding) على مشروعي الحالي"
 ---
 
 # Vibe Coding

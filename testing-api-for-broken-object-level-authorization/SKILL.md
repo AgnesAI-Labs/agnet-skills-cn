@@ -1,5 +1,6 @@
 ---
 name: "testing-api-for-broken-object-level-authorization"
+name_ar: "اختبار تخويل مستوى الكائن (BOLA)"
 description: >-
   'Tests REST and GraphQL APIs for Broken Object Level Authorization (BOLA/IDOR, OWASP API1:2023) by intercepting API calls, identifying object ID parameters (numeric IDs, UUIDs, slugs), and systematically substituting IDs belonging to other users to check whether the server enforces per-object authorization. Use when asked to test BOLA or IDOR in an API, verify object-level authorization, or assess an API for access control bypass. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - broken
@@ -18,10 +20,14 @@ examples:
   - Use testing api for broken object level authorization for this task
   - Help me apply testing api for broken object level authorization to my current project
 name_zh: "API 对象级授权漏洞测试（BOLA）"
+description_ar: "يختبر واجهات REST وGraphQL بحثًا عن انكسار التخويل على مستوى الكائن (BOLA/IDOR، OWASP API1:2023) عبر اعتراض استدعاءات API وتحديد معاملات معرّفات الكائنات (معرّفات رقمية وUUIDs وslugs) واستبدالها بشكل منهجي بمعرّفات تخص مستخدمين آخرين للتحقق مما إذا كان الخادم يفرض التخويل لكل كائن. يُستخدم عند طلب اختبار BOLA أو IDOR في API أو التحقق من التخويل على مستوى الكائن أو تقييم تجاوز التحكم في الوصول."
 description_zh: "针对 REST 和 GraphQL API 测试失效的对象级授权（BOLA/IDOR，OWASP API1:2023）：截获请求、定位对象 ID 参数，替换成其他用户的 ID 验证服务端是否逐个对象做授权检查。"
 examples_zh:
   - "用两个账号的 token 互换订单 ID，测试这个 API 有没有 BOLA 漏洞"
   - "帮我系统性地测一下 /api/users/{id} 这类接口能不能越权读取别人的数据"
+examples_ar:
+  - "استخدم اختبار تخويل مستوى الكائن (BOLA) لهذه المهمة"
+  - "ساعدني في تطبيق اختبار تخويل مستوى الكائن (BOLA) على مشروعي الحالي"
 ---
 # Testing API for Broken Object Level Authorization
 

@@ -1,5 +1,6 @@
 ---
 name: i18next
+name_ar: "i18next"
 description: >-
   Internationalize JavaScript apps with i18next, the translation framework
   behind react-i18next. Use when adding translations, handling plurals,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - i18next
   - i18n
@@ -21,11 +23,15 @@ examples:
   - Use i18next for this task
   - Help me apply i18next to my current project
 name_zh: "i18next 国际化"
+description_ar: "دولي تطبيقات JavaScript باستخدام i18next، إطار الترجمة وراء react-i18next. استخدمه عند إضافة الترجمات، أو التعامل مع الجمع، أو تنسيق الأرقام والعملات، أو تحميل ملفات اللغة حسب مساحة الأسماء، أو اكتشاف لغة المستخدم، أو i18n لـ React وNode.js وJavaScript العادي."
 description_zh: >-
   用 i18next 为 JavaScript 应用做国际化，支持翻译文件、复数规则、数字与货币格式化、命名空间懒加载和语言检测，适用于 React、Node.js 和原生 JS。
 examples_zh:
   - "帮我在 React 项目里接入 react-i18next，并新增德语翻译"
   - "在 Node 脚本里用 i18next 处理俄语复数形式和货币格式化"
+examples_ar:
+  - "استخدم i18next لهذه المهمة"
+  - "ساعدني في تطبيق i18next على مشروعي الحالي"
 ---
 
 # i18next

@@ -1,5 +1,6 @@
 ---
 name: cert-manager
+name_ar: "إدارة شهادات Kubernetes (cert-manager)"
 description: >-
   cert-manager issues and renews TLS certificates automatically inside
   Kubernetes, from Let's Encrypt (ACME) or a private CA. Use when someone asks
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cert-manager
   - tls
@@ -22,11 +24,15 @@ examples:
   - Use cert manager for this task
   - Help me apply cert manager to my current project
 name_zh: "cert-manager 证书管理"
+description_ar: "يصدر cert-manager شهادات TLS ويجددها تلقائيًا داخل Kubernetes، من Let's Encrypt (ACME) أو سلطة شهادات خاصة. تُستخدم عندما يطلب أحدهم «get HTTPS on my Kubernetes ingress» أو «set up Let's Encrypt in a cluster» أو «create a ClusterIssuer» أو «issue a wildcard certificate» أو «renew a certificate» أو «debug a certificate stuck in pending»."
 description_zh: >-
   在 Kubernetes 中自动签发和续期 TLS 证书，支持 Let's Encrypt ACME、私有 CA 和 DNS-01 通配符证书，适合为 Ingress 启用 HTTPS 和排查证书卡住问题。
 examples_zh:
   - "给 app.northwind-shop.io 的 Kubernetes Ingress 配上 Let's Encrypt HTTPS"
   - "有个 Certificate 一直卡在 Pending 二十分钟了，帮我排查原因"
+examples_ar:
+  - "استخدم إدارة شهادات Kubernetes (cert-manager) لهذه المهمة"
+  - "ساعدني في تطبيق إدارة شهادات Kubernetes (cert-manager) على مشروعي الحالي"
 ---
 
 # cert-manager

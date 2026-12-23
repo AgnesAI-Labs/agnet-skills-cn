@@ -1,5 +1,6 @@
 ---
 name: "webconf-review-process"
+name_ar: "عملية المراجعة في WWW"
 description: >-
   Use when reasoning about how the Web Conference (WWW) evaluates papers — track-scoped double-blind review, the rebuttal-to-notification pipeline, how the ten research tracks shape reviewer expectations, main versus companion proceedings outcomes, and what authors can and cannot influence at each stage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - review
@@ -16,10 +18,14 @@ examples:
   - Use webconf review process for this task
   - Help me apply webconf review process to my current project
 name_zh: "WWW 审稿流程"
+description_ar: "يُستخدم عند التفكير في كيفية تقييم مؤتمر الويب (WWW) للأوراق — المراجعة المزدوجة التعمية المرتبطة بالمسار، وخط سير الرد إلى الإشعار، وكيف تشكّل مسارات البحث العشرة توقعات المراجعين، ونتائج الوقائع الرئيسية مقابل المصاحبة، وما يمكن للمؤلفين التأثير فيه وما لا يمكنهم في كل مرحلة."
 description_zh: "解释 WWW 会议按 track 分池的双盲评审、从审稿回复到通知的流程、十个研究 track 如何塑造审稿人期待、主会与 companion 的不同归属，以及作者在每个阶段能影响和不能影响什么。"
 examples_zh:
   - "WWW 的审稿是按 track 分池的吗？我想知道为什么同一篇论文换个 track 评价差这么多"
   - "帮我梳理 WWW 从摘要注册到最终版每个阶段作者能影响什么"
+examples_ar:
+  - "استخدم عملية المراجعة في WWW لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في WWW على مشروعي الحالي"
 ---
 
 # Web Conference Review Process

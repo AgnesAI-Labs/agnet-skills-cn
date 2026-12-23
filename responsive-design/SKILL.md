@@ -1,5 +1,6 @@
 ---
 name: responsive-design
+name_ar: "التصميم المتجاوب"
 description: >-
   Implement modern responsive layouts using container queries, fluid typography,
   CSS Grid, and mobile-first breakpoint strategies. Use when building adaptive
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - responsive
   - design
@@ -18,11 +20,15 @@ examples:
   - Use responsive design for this task
   - Help me apply responsive design to my current project
 name_zh: "现代响应式设计"
+description_ar: "تنفيذ تخطيطات متجاوبة حديثة باستخدام استعلامات الحاوية، والطباعة السائلة، وCSS Grid، واستراتيجيات نقاط التوقف التي تبدأ من الجوال. يُستخدم عند بناء واجهات متكيفة، أو تنفيذ تخطيطات سائلة، أو إنشاء سلوك متجاوب على مستوى المكوّن."
 description_zh: >-
   使用容器查询、流式排版、CSS Grid 和移动优先断点策略实现现代响应式布局，覆盖自适应界面、组件级响应行为和响应式图片等实践。
 examples_zh:
   - "帮我把这个卡片组件改成用容器查询实现响应式布局"
   - "给我设计一套移动优先的流式字号和断点方案"
+examples_ar:
+  - "استخدم التصميم المتجاوب لهذه المهمة"
+  - "ساعدني في تطبيق التصميم المتجاوب على مشروعي الحالي"
 ---
 
 # Responsive Design

@@ -1,5 +1,6 @@
 ---
 name: "ectj-contribution-framing"
+name_ar: "تأطير إسهام Econometrics Journal"
 description: >-
   Use when sharpening a contribution for The Econometrics Journal (EctJ) into a compact leading-case claim with demonstrated applied value, covering the failure mode of incumbent methods, the smallest sharp advance, the applied payoff, and scope guardrails that survive the one-week RES desk screen.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use ectj contribution framing for this task
   - Help me apply ectj contribution framing to my current project
 name_zh: "《The Econometrics Journal》贡献凝练"
+description_ar: "استخدمها عند شحذ إسهام لـ The Econometrics Journal (EctJ) إلى ادعاء حالة رائدة مدمج بقيمة تطبيقية مُبرهنة، بما يغطي نمط فشل الأساليب القائمة، وأصغر تقدم حاد، والعائد التطبيقي، وضوابط النطاق التي تصمد أمام فحص مكتب RES لمدة أسبوع."
 description_zh: "把投 The Econometrics Journal 的论文贡献收束成紧凑的 leading-case 论断：点明现有方法的失效场景、最小的关键推进、应用价值与范围边界，以撑过 RES 编辑部约一周的初筛和 150 词 summary 的快速阅读。"
 examples_zh:
   - "帮我用 EctJ 的方式重写 150 词 summary，让编辑一眼看出这个方法的应用价值"
   - "感觉我的贡献写得又散又大，帮我凝练成 The Econometrics Journal 要的 leading-case"
+examples_ar:
+  - "استخدم تأطير إسهام Econometrics Journal لهذه المهمة"
+  - "ساعدني في تطبيق تأطير إسهام Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Contribution Framing

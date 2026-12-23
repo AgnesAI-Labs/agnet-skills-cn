@@ -1,5 +1,6 @@
 ---
 name: "eacl-submission"
+name_ar: "تقديم EACL"
 description: >-
   Use when auditing an EACL submission before its single ACL Rolling Review cycle deadline, covering ACL-template compliance, the 8-page long / 4-page short content caps, the mandatory Limitations section, the Responsible NLP checklist, anonymization, preprint and resubmission declarations, and the no-fallback-cycle timing trap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use eacl submission for this task
   - Help me apply eacl submission to my current project
 name_zh: "EACL 投稿检查"
+description_ar: "استخدمها عند تدقيق تقديم EACL قبل موعد دورة ACL Rolling Review الواحدة، بما يغطي الامتثال لقالب ACL، وحدود محتوى 8 صفحات طويلة / 4 صفحات قصيرة، وقسم Limitations الإلزامي، وقائمة Responsible NLP، وإخفاء الهوية، وإعلانات المسودات وإعادة التقديم، وفخ توقيت عدم وجود دورة بديلة."
 description_zh: "在 EACL 唯一一轮 ARR 截稿前对投稿做完整检查：ACL 模板合规、8 页长文或 4 页短文正文上限、必填 Limitations 章节、Responsible NLP 清单、匿名处理、预印本与再投稿声明，以及错过就无下一轮的日程陷阱。"
 examples_zh:
   - "按 EACL 的投稿要求逐项检查我的 ARR 上传：正文页数、Limitations 章节和匿名信息"
   - "帮我在 ARR 截稿前核对 EACL 投稿需要的预印本声明和 Responsible NLP 清单"
+examples_ar:
+  - "استخدم تقديم EACL لهذه المهمة"
+  - "ساعدني في تطبيق تقديم EACL على مشروعي الحالي"
 ---
 
 # EACL Submission

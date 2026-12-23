@@ -1,5 +1,6 @@
 ---
 name: "isca-related-work"
+name_ar: "الأعمال ذات الصلة في ISCA"
 description: >-
   Use when positioning an ISCA submission against prior art — covering five decades of architecture literature across ACM DL, IEEE Xplore, and dblp, differentiating by mechanism rather than metric, handling self-citations and arXiv preprints under double-blind rules, and exploiting ISCA's unlimited reference pages.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - related
@@ -16,10 +18,14 @@ examples:
   - Use isca related work for this task
   - Help me apply isca related work to my current project
 name_zh: "ISCA 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم ISCA مقابل الأعمال السابقة — تغطية خمسة عقود من أدبيات العمارة عبر ACM DL وIEEE Xplore وdblp، والتمييز بالآلية لا بالمقياس، والتعامل مع الاستشهادات الذاتية ومسودات arXiv في ظل قواعد التعمية المزدوجة، والاستفادة من صفحات المراجع غير المحدودة في ISCA."
 description_zh: "把 ISCA 投稿放到数十年的体系结构文献中定位：在 ACM DL、IEEE Xplore 和 dblp 三个目录交叉检索，按机制而不是指标差异说明区别，在双盲规则下处理自引和 arXiv 预印本，并利用 ISCA 不限制参考文献页数的优势。"
 examples_zh:
   - "帮我遍查 ISCA 论文的先前工作，重点找同名机制在早年会议里的版本"
   - "ISCA 参考文献不限页数，帮我把相关工作的机制差异写得更完整"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في ISCA لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في ISCA على مشروعي الحالي"
 ---
 
 # ISCA Related Work

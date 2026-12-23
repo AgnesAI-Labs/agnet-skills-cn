@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-lolbins-execution-in-endpoint-logs"
+name_ar: "صيد تنفيذ LOLBins في سجلات النقاط"
 description: >-
   Hunts for LOLBins (Living Off the Land Binaries) abuse, mapped to MITRE T1218, by analyzing endpoint process-creation logs for suspicious execution patterns of legitimate Windows system binaries used for malicious purposes. Use when reviewing endpoint process telemetry for LOLBins-based defense evasion or building detections for signed-binary proxy execution.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - lolbins
   - execution
@@ -17,10 +19,14 @@ examples:
   - Use hunting for lolbins execution in endpoint logs for this task
   - Help me apply hunting for lolbins execution in endpoint logs to my current project
 name_zh: "终端日志 LOLBins 执行狩猎"
+description_ar: "يصطاد إساءة استخدام LOLBins (Living Off the Land Binaries) المرتبطة بـ MITRE T1218 بتحليل سجلات إنشاء العمليات في نقاط النهاية بحثًا عن أنماط تنفيذ مشبوهة لثنائيات نظام Windows الشرعية تُستخدم لأغراض خبيثة. استخدمه عند مراجعة تتبع عمليات نقاط النهاية للتهرب الدفاعي القائم على LOLBins أو بناء كشوفات للتنفيذ بالوكالة بثنائيات موقعة."
 description_zh: "映射 MITRE T1218，分析终端进程创建日志中 Windows 合法系统二进制（certutil、mshta、rundll32、regsvr32 等）的可疑执行模式，用于防御规避狩猎或构建签名二进制代理执行检测规则。"
 examples_zh:
   - "从 Sysmon 1 和 4688 日志里筛 certutil 解码 base64 或 regsvr32 远程加载的调用"
   - "评估我们现有检测规则对 ATT&CK T1218 各子技术的覆盖情况"
+examples_ar:
+  - "استخدم صيد تنفيذ LOLBins في سجلات النقاط لهذه المهمة"
+  - "ساعدني في تطبيق صيد تنفيذ LOLBins في سجلات النقاط على مشروعي الحالي"
 ---
 
 # Hunting for LOLBins Execution in Endpoint Logs

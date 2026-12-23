@@ -1,5 +1,6 @@
 ---
 name: "cjms-topic-selection"
+name_ar: "اختيار موضوع CJMS"
 description: >-
   Use when choosing or vetting a topic for a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — testing fit with the journal's applied-modeling mission, mapping the paper to a column, and screening out sister-journal mismatches. Judges fit only; it does not build the model or write the review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use cjms topic selection for this task
   - Help me apply cjms topic selection to my current project
 name_zh: "《中国管理科学》选题定位"
+description_ar: "تُستخدم عند اختيار أو فحص موضوع لمخطوطة 《中国管理科学》(Chinese Journal of Management Science) — اختبار الملاءمة مع مهمة النمذجة التطبيقية للمجلة، وربط البحث بعمود، وفرز عدم التوافق مع المجلات الشقيقة. يحكم الملاءمة فقط؛ ولا يبني النموذج أو يكتب المراجعة."
 description_zh: "判断选题是否契合《中国管理科学》应用建模定位：用管理实践真问题、方法可命名增量、结果可落地三问筛选，对位规划与优化、预测与决策、市场与投资分析等栏目，并把错配稿件分流到兄弟期刊。"
 examples_zh:
   - "我这个用问卷做管理研究的题目适合投中国管理科学吗？帮我判断对口栏目"
   - "帮我检查选题是否满足中国管理科学的方法增量和结果可落地三问"
+examples_ar:
+  - "استخدم اختيار موضوع CJMS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع CJMS على مشروعي الحالي"
 ---
 
 # 选题与对口判断（cjms-topic-selection）

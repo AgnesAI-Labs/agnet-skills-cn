@@ -1,5 +1,6 @@
 ---
 name: "organization-and-management"
+name_ar: "Organization and Management"
 description: >-
   Use when targeting 《组织与管理》(Organization and Management) — a specialised organization-studies venue — or deciding whether a Chinese organization/management manuscript fits it. CAUTION — the most clearly identifiable journal of this exact title is published by the Taiwan Academy of Organization and Management, so confirm the intended venue before submitting. Encodes fit, framing, theory-building bar, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - organization
   - management
@@ -15,10 +17,14 @@ examples:
   - Use organization and management for this task
   - Help me apply organization and management to my current project
 name_zh: "《组织与管理》期刊匹配"
+description_ar: "استخدمه عند استهداف Organization and Management (التنظيم والإدارة) — جهة متخصصة في دراسات التنظيم — أو تقرير ما إذا كانت مخطوطة صينية في التنظيم/الإدارة تناسبها. تنبيه — الدورية الأوضح تعريفًا بهذا العنوان بالضبط تصدرها Taiwan Academy of Organization and Management، لذا تأكد من الجهة المقصودة قبل الإرسال. يتضمن الملاءمة والتأطير ومعيار بناء النظرية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "中文组织管理稿件投《组织与管理》的适配评估：该刊是窄口径的组织研究专刊，要求理论建构（检验、延伸或建立）加管理实务贡献。请注意可公开核验的同名刊由台湾组织与管理学会主办，技能会先提示确认目标刊物，再检查选题匹配、框定和初筛风险。"
 examples_zh:
   - "我想投《组织与管理》，帮我确认这本刊的定位和我的组织行为研究是否匹配"
   - "按《组织与管理》的要求，这篇通用管理稿该怎么改成组织学专刊更接受的框架？"
+examples_ar:
+  - "استخدم Organization and Management لهذه المهمة"
+  - "ساعدني في تطبيق Organization and Management على مشروعي الحالي"
 ---
 
 # 《组织与管理》投稿（organization-and-management）

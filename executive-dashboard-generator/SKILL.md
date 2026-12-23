@@ -1,5 +1,6 @@
 ---
 name: executive-dashboard-generator
+name_ar: "منشئ اللوحات التنفيذية"
 description: >-
   Transform raw data from CSVs, Google Sheets, or databases into executive-ready
   reports with visualizations, key metrics, trend analysis, and actionable
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - executive
   - dashboard
@@ -19,11 +21,15 @@ examples:
   - Use executive dashboard generator for this task
   - Help me apply executive dashboard generator to my current project
 name_zh: "高管汇报看板生成"
+description_ar: "يحوّل البيانات الخام من ملفات CSV أو Google Sheets أو قواعد البيانات إلى تقارير جاهزة للإدارة العليا مع تصورات ومقاييس رئيسية وتحليل اتجاهات وتوصيات قابلة للتنفيذ. ينشئ سرديات مدفوعة بالبيانات للقيادة. يُستخدم عندما يحتاج المستخدمون إلى تحويل جداول البيانات إلى ملخصات تنفيذية أو تقارير مجلس إدارة."
 description_zh: >-
   将 CSV、Google Sheets 或数据库中的原始数据转化为面向高管的汇报看板，包含可视化、关键指标、趋势分析和可执行建议。
 examples_zh:
   - "根据这份季度销售 CSV 生成一份给董事会看的高管汇报看板"
   - "把这些运营数据做成管理层月度汇报，突出关键指标和趋势"
+examples_ar:
+  - "استخدم منشئ اللوحات التنفيذية لهذه المهمة"
+  - "ساعدني في تطبيق منشئ اللوحات التنفيذية على مشروعي الحالي"
 ---
 
 # Executive Dashboard Generator

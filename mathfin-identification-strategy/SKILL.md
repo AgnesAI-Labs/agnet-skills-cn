@@ -1,5 +1,6 @@
 ---
 name: "mathfin-identification-strategy"
+name_ar: "استراتيجية إثبات التمويل الرياضي"
 description: >-
   Use when the mathematical core of a Mathematical Finance (Wiley) manuscript is the bottleneck — adapted for a theory journal, this means assumptions, theorem statements, proof architecture, and generality, not causal/empirical identification. Stress-tests rigor before exposition is polished.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use mathfin identification strategy for this task
   - Help me apply mathfin identification strategy to my current project
 name_zh: "《Mathematical Finance》假设与证明"
+description_ar: "استخدمه عندما يكون الجوهر الرياضي لمخطوطة Mathematical Finance (Wiley) هو العقبة — معدّل لمجلة نظرية، وهذا يعني الافتراضات وصياغات النظريات وبنية البرهان والعمومية، لا التحديد السببي/التجريبي. يختبر الصرامة قبل تلميع العرض."
 description_zh: "针对理论导向的 Mathematical Finance，检查论文的数学核心：模型假设是否恰当、定理表述是否精确、证明结构是否完整以及结论的一般性，在润色表达前先压力测试严谨性。"
 examples_zh:
   - "帮我检查这个定价定理的假设是否过强、证明有没有漏洞"
   - "审稿人说我的鞅条件和可积性没交代清楚，帮我梳理假设与证明架构"
+examples_ar:
+  - "استخدم استراتيجية إثبات التمويل الرياضي لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية إثبات التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Assumptions, Theorems & Proof Architecture (mathfin-identification-strategy)

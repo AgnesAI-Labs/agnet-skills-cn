@@ -1,5 +1,6 @@
 ---
 name: "food-chemistry"
+name_ar: "كيمياء الغذاء (Food Chemistry)"
 description: >-
   Use when targeting Food Chemistry or deciding whether a food-chemistry manuscript fits this venue. Encodes the journal's fit, the analytical-rigor and chemical-mechanism bar, method-validation expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - food
   - chemistry
@@ -15,10 +17,14 @@ examples:
   - Use food chemistry for this task
   - Help me apply food chemistry to my current project
 name_zh: "《Food Chemistry》期刊匹配"
+description_ar: "استخدمه عند استهداف Food Chemistry أو تقرير ما إذا كانت مخطوطة كيمياء غذاء تناسب هذه الجهة. يشفّر ملاءمة المجلة، ومعيار الدقة التحليلية والآلية الكيميائية، وتوقعات التحقق من الطرق، وأسلوب المجلة، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "投 Food Chemistry 前，用它对标 Elsevier 的食品化学期刊：解读其对分析方法验证、定量结果和化学机理阐释的要求，涵盖食品组学、真实性鉴别、加工储存化学与污染物等选题偏好和拒稿情形。"
 examples_zh:
   - "我的食品活性成分筛选研究适合投 Food Chemistry 吗？"
   - "对照 Food Chemistry 的要求检查我的方法验证和定量论证够不够"
+examples_ar:
+  - "استخدم كيمياء الغذاء (Food Chemistry) لهذه المهمة"
+  - "ساعدني في تطبيق كيمياء الغذاء (Food Chemistry) على مشروعي الحالي"
 ---
 
 # Food Chemistry (food-chemistry)

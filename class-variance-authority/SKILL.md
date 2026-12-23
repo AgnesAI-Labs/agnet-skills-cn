@@ -1,5 +1,6 @@
 ---
 name: class-variance-authority
+name_ar: "Class Variance Authority (CVA)"
 description: >-
   Class Variance Authority (CVA) is a small TypeScript library that turns a base
   class string plus named variants into a typed function returning class names.
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - cva
   - tailwind
@@ -22,11 +24,15 @@ examples:
   - Use class variance authority for this task
   - Help me apply class variance authority to my current project
 name_zh: "CVA 组件变体管理"
+description_ar: "Class Variance Authority (CVA) مكتبة TypeScript صغيرة تحوّل سلسلة الصنف الأساسية مع متغيرات مسماة إلى دالة مُنمّطة تعيد أسماء الأصناف. تُستخدم عند بناء مكوّنات Tailwind بمتغيرات مثل الحجم أو النية أو الحالة، أو كتابة Button أو Badge بأسلوب shadcn/ui، أو استبدال ternaries الـ className الشرطية، أو نمذجة خصائص المكوّن بـ VariantProps."
 description_zh: >-
   Class Variance Authority（CVA）是 TypeScript 库，用基础类名加命名变体生成带类型的类名函数，适合构建 Tailwind 组件变体、shadcn/ui 风格按钮和 VariantProps 类型。
 examples_zh:
   - "用 CVA 给这个 Button 组件定义 size 和 intent 变体"
   - "把这段条件拼接 className 的三元表达式改成 cva 写法"
+examples_ar:
+  - "استخدم Class Variance Authority (CVA) لهذه المهمة"
+  - "ساعدني في تطبيق Class Variance Authority (CVA) على مشروعي الحالي"
 ---
 
 # Class Variance Authority (CVA)

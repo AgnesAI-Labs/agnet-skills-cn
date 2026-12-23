@@ -1,17 +1,23 @@
 ---
 name: azure-static-web-apps
+name_ar: "تطبيقات Azure Static Web Apps"
 name_zh: "静态 Web 应用"
+description_ar: "يساعد على إنشاء تطبيقات Azure Static Web Apps وتهيئتها ونشرها باستخدام SWA CLI. تُستخدم عند نشر المواقع الثابتة على Azure، أو إعداد التطوير المحلي لـ SWA، أو تهيئة staticwebapp.config.json، أو إضافة واجهات Azure Functions API إلى SWA، أو إعداد GitHub Actions CI/CD لتطبيقات Static Web Apps."
 description: Helps create, configure, and deploy Azure Static Web Apps using the SWA CLI. Use when deploying static sites to Azure, setting up SWA local development, configuring staticwebapp.config.json, adding Azure Functions APIs to SWA, or setting up GitHub Actions CI/CD for Static Web Apps.
 description_zh: "用 SWA CLI 创建、配置和部署 Azure Static Web Apps：静态站点部署、本地开发仿真、staticwebapp.config.json 配置、挂载 Functions API 与 GitHub Actions CI/CD。部署静态站点到 Azure 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Deploy this static site to Azure SWA"
   - "Add an Azure Functions API to our SWA app"
 examples_zh:
   - "把这个静态站部署到 Azure SWA"
   - "给我们的 SWA 应用挂一个 Functions API"
+examples_ar:
+  - "انشر هذا الموقع الثابت على Azure SWA"
+  - "أضف واجهة Azure Functions API إلى تطبيق SWA لدينا"
 author: GitHub
 version: 1.0.0
 tags:

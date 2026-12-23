@@ -1,5 +1,6 @@
 ---
 name: superself
+name_ar: "أداة superself"
 description: >-
   Use when a project keeps its state in Superself (a `<!-- superself:begin`
   block in AGENTS.md or CLAUDE.md, or `self setup` resolves the directory to a
@@ -12,17 +13,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - superself
 examples:
   - Use superself for this task
   - Help me apply superself to my current project
 name_zh: "Superself 状态管理"
+description_ar: "استخدمه عندما يحفظ مشروع حالته في Superself (كتلة `<!-- superself:begin` في AGENTS.md أو CLAUDE.md، أو يحلّ `self setup` الدليل إلى مشروع مسجّل): اقرأ `self context` عند بدء الجلسة، واربط العمل بوحدة عمل، وأبلغ بالأدلة، وسجّل القرارات المؤكدة لتستأنف الجلسة التالية من حيث انتهت هذه."
 description_zh: >-
   通过 self CLI 读写 Superself 的项目状态事件日志，在会话开始时读取上下文、把工作挂到工作单元、提交带证据的报告并记录已确认的决策。
 examples_zh:
   - "会话开始时用 self context 读取项目当前状态"
   - "把这次修复挂到对应工作单元并提交带测试证据的报告"
+examples_ar:
+  - "استخدم أداة superself لهذه المهمة"
+  - "ساعدني في تطبيق أداة superself على مشروعي الحالي"
 ---
 
 # Superself

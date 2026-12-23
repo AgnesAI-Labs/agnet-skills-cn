@@ -1,5 +1,6 @@
 ---
 name: prediction-markets
+name_ar: "أسواق التنبؤ"
 description: >-
   Build tools and dashboards for prediction markets — Polymarket, Manifold,
   Kalshi, and Metaculus. Use when tasks involve fetching prediction market data,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - prediction-markets
   - polymarket
@@ -22,11 +24,15 @@ examples:
   - Use prediction markets for this task
   - Help me apply prediction markets to my current project
 name_zh: "预测市场数据分析"
+description_ar: "بناء أدوات ولوحات معلومات لأسواق التنبؤ — Polymarket وManifold وKalshi وMetaculus. يُستخدم عندما تتعلق المهام بجلب بيانات أسواق التنبؤ أو بناء لوحات احتمالات أو تحليل سيولة السوق أو إنشاء روبوتات تداول لأسواق التنبؤ أو تصوّر احتمالات الأحداث أو تتبع دقة التنبؤ. يغطي تكامل API وتحليل السوق."
 description_zh: >-
   面向 Polymarket、Kalshi、Manifold、Metaculus 等预测市场平台的数据工具，覆盖行情抓取、流动性分析、概率看板、预测准确度追踪与交易策略实现。
 examples_zh:
   - "帮我用 Polymarket API 拉数据做一个事件概率看板"
   - "对比 Kalshi 和 Polymarket 上同一个事件的定价，找出可能被低估的市场"
+examples_ar:
+  - "استخدم أسواق التنبؤ لهذه المهمة"
+  - "ساعدني في تطبيق أسواق التنبؤ على مشروعي الحالي"
 ---
 
 # Prediction Markets

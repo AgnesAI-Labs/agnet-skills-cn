@@ -1,5 +1,6 @@
 ---
 name: "jhr-submission"
+name_ar: "التقديم — JHR"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Human Resources (JHR) via the msubmit.net portal — the page-count limit, the nonrefundable upfront fee, the per-author disclosure statement, the data-archive footnote, and scope fit. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jhr submission for this task
   - Help me apply jhr submission to my current project
 name_zh: "《Journal of Human Resources》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Human Resources (JHR) عبر بوابة msubmit.net — حد عدد الصفحات، والرسم المسبق غير القابل للاسترداد، وبيان الإفصاح لكل مؤلف، وحاشية أرشيف البيانات، وملاءمة النطاق. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 msubmit.net 向《Journal of Human Resources》（JHR）提交前的预检：40 页篇幅上限、不退还的预付投稿费、每作者利益披露声明、数据存档脚注以及范围契合度。"
 examples_zh:
   - "明天投 JHR，帮我检查是否满足 40 页限制和单盲格式要求"
   - "JHR 投稿要交哪些披露声明和脚注？帮我列个核对清单"
+examples_ar:
+  - "استخدم التقديم — JHR لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JHR على مشروعي الحالي"
 ---
 
 # Submission Preflight (jhr-submission)

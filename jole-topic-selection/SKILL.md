@@ -1,5 +1,6 @@
 ---
 name: "jole-topic-selection"
+name_ar: "اختيار الموضوع — JOLE"
 description: >-
   Use when deciding whether a research question fits the Journal of Labor Economics (JOLE) — a general-interest labor-economics quarterly — and how to frame it so it matters to labor economists broadly, not just one niche. Tests fit; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jole topic selection for this task
   - Help me apply jole topic selection to my current project
 name_zh: "《Journal of Labor Economics》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان سؤال بحثي يناسب Journal of Labor Economics (JOLE) — فصلية عامة الاهتمام في اقتصاديات العمل — وكيف تؤطره بحيث يهم اقتصادِيي العمل على نطاق واسع لا خانة ضيقة واحدة. تختبر الملاءمة؛ ولا تجري التحليل."
 description_zh: "判断一个研究问题是否契合《Journal of Labor Economics》（JOLE）这本劳动经济学通识季刊，以及如何把它框架成对广大劳动经济学家（而非单一细分领域）有意义的问题，并比较它与一般性综合刊的取舍。"
 examples_zh:
   - "我有个关于某行业工资的数据，想判断够不够格投 JOLE 还是更适合领域刊"
   - "帮我从同一份数据里挑一个对 JOLE 劳动经济学读者最有吸引力的研究角度"
+examples_ar:
+  - "استخدم اختيار الموضوع — JOLE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JOLE على مشروعي الحالي"
 ---
 
 # Topic Selection (jole-topic-selection)

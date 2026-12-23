@@ -1,5 +1,6 @@
 ---
 name: pricing-strategy
+name_ar: "استراتيجية التسعير"
 description: >-
   Use for SaaS pricing tiers, value metric, packaging, a pricing page or a price
   increase, before proposing numbers. Models revenue across tier options with
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - pricing
   - strategy
@@ -17,11 +19,15 @@ examples:
   - Use pricing strategy for this task
   - Help me apply pricing strategy to my current project
 name_zh: "SaaS 定价策略"
+description_ar: "يُستخدم لطبقات تسعير SaaS ومقياس القيمة والتغليف وصفحة التسعير أو الزيادة السعرية، قبل اقتراح الأرقام. ينمذج الإيراد عبر خيارات الطبقات باستخدام pricing_modeler.py."
 description_zh: >-
   设计 SaaS 定价方案与套餐分层，确定价值指标和 Good-Better-Best 结构，优化定价页或规划涨价，并在给出具体数字前用 pricing_modeler.py 模拟各档位收入。
 examples_zh:
   - "帮我从零设计一套 SaaS 三档定价和定价页文案"
   - "现有套餐转化率不行，帮我重新挑选价值指标和分层结构"
+examples_ar:
+  - "استخدم استراتيجية التسعير لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التسعير على مشروعي الحالي"
 ---
 
 # Pricing Strategy

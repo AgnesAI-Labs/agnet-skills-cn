@@ -1,5 +1,6 @@
 ---
 name: "telnyx-email-python"
+name_ar: "البريد الإلكتروني — Python SDK"
 description: >-
   Send transactional email with the Telnyx Python SDK: single and batch sends, templates, scheduling, sandbox test sends, delivery status, and sending-domain setup. Use for welcome emails, password resets, receipts, notifications, and other app email from Python.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - email
@@ -16,10 +18,14 @@ examples:
   - Use telnyx email python for this task
   - Help me apply telnyx email python to my current project
 name_zh: "Telnyx 事务邮件发送（Python）"
+description_ar: "أرسل بريدًا معامليًا باستخدام Telnyx Python SDK: الإرسال الفردي والدفعات، والقوالب، والجدولة، وإرسال اختباري في صندوق رمل، وحالة التسليم، وإعداد نطاق الإرسال. استخدمه لرسائل الترحيب، وإعادة تعيين كلمات المرور، والإيصالات، والإشعارات، وغيرها من بريد التطبيقات من Python."
 description_zh: "在 Python 里用 Telnyx SDK 发送事务邮件，支持单封与批量发送、模板、定时投递、沙箱测试发送、投递状态查询以及发信域名设置，常用于欢迎邮件、密码重置和账单通知。"
 examples_zh:
   - "用 Python SDK 发带模板的密码重置邮件"
   - "用 Python 查询 Telnyx 邮件的投递状态"
+examples_ar:
+  - "استخدم البريد الإلكتروني — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق البريد الإلكتروني — Python SDK على مشروعي الحالي"
 ---
 
 # Telnyx Email - Python

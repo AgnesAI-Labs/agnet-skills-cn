@@ -1,5 +1,6 @@
 ---
 name: architectural-drawing-parser
+name_ar: "محلل الرسومات المعمارية"
 description: >-
   Parse architectural drawings, floor plans, and building code compliance
   documents using Vision AI. Extracts building type, occupancy, floor areas,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - architecture
   - vision-ai
@@ -22,11 +24,15 @@ examples:
   - Use architectural drawing parser for this task
   - Help me apply architectural drawing parser to my current project
 name_zh: "建筑图纸解析"
+description_ar: "يحلل الرسومات المعمارية ومخططات الطوابق ووثائق الامتثال لأكواد البناء باستخدام Vision AI. يستخرج نوع المبنى والإشغال ومساحات الطوابق وتخطيطات الغرف والأبعاد ومعاملات الكود. يُستخدم عند: قراءة مخططات الطوابق PDF، وتحليل الرسومات المعمارية، واستخراج بيانات المبنى من الصور أو المستندات الممسوحة."
 description_zh: >-
   使用视觉 AI 解析建筑图纸、平面图和规范合规文件，提取建筑类型、使用类别、面积、房间布局、尺寸和规范参数并输出结构化 JSON。
 examples_zh:
   - "帮我解析这份 PDF 平面图，提取房间布局、建筑面积和门窗尺寸"
   - "从这张建筑合规图纸里读出使用类别、耐火等级和疏散数据"
+examples_ar:
+  - "استخدم محلل الرسومات المعمارية لهذه المهمة"
+  - "ساعدني في تطبيق محلل الرسومات المعمارية على مشروعي الحالي"
 ---
 
 # Architectural Drawing Parser

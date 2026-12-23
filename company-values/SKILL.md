@@ -1,5 +1,6 @@
 ---
 name: company-values
+name_ar: "قيم الشركة"
 description: >-
   Guides a founder from real decisions to a short set of written company values
   that people can act on: collects incidents, tests each candidate value, writes
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - company-values
   - culture
@@ -25,11 +27,15 @@ examples:
   - Use company values for this task
   - Help me apply company values to my current project
 name_zh: "公司价值观提炼"
+description_ar: "يرشد المؤسس من القرارات الحقيقية إلى مجموعة قصيرة من قيم شركة مكتوبة يمكن للناس التصرف بناءً عليها: يجمع الحوادث، ويختبر كل قيمة مرشحة، ويكتبها كمقايضة مع سلوكيات وقصة، ويربطها بالتوظيف والتغذية الراجعة والترقية. استخدمه عندما يطلب شخص ما «حدد قيم شركتنا»، «اكتب وثيقة قيم»، «قيمنا عامة، أصلحها»، «حوّل قيمنا إلى أسئلة مقابلة»، «ما ثقافتنا قبل أن نوظف»، أو يريد التحقق مما إذا كان الفريق يعيش القيم التي لديه. ينتج VALUES.md وسجل أدلة وعدة مقابلة."
 description_zh: >-
   引导创始人从真实决策事件中提炼可执行的简短公司价值观，把每条价值观写成取舍并配套行为准则和故事，同时嵌入招聘、反馈和晋升流程。
 examples_zh:
   - "帮我们把公司价值观重新写一遍，现在那套太泛了"
   - "根据这份价值观文档，帮我设计几道行为面试题"
+examples_ar:
+  - "استخدم قيم الشركة لهذه المهمة"
+  - "ساعدني في تطبيق قيم الشركة على مشروعي الحالي"
 ---
 
 # Company Values

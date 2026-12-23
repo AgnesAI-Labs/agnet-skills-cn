@@ -1,5 +1,6 @@
 ---
 name: "aejmic-theory-model"
+name_ar: "النموذج النظري AEJ: Micro"
 description: >-
   Use when the model setup, equilibrium concept, or proof architecture is the bottleneck for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript — the central skill for a theory-first paper. Builds the model to the AEJ: Micro bar (clean, general, well-motivated result); it does not check whether your theorem is correct.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use aejmic theory model for this task
   - Help me apply aejmic theory model to my current project
 name_zh: "《American Economic Journal: Microeconomics》理论模型"
+description_ar: "يُستخدم عندما يكون إعداد النموذج أو مفهوم التوازن أو معمارية البرهان عنق الزجاجة لمخطوطة American Economic Journal: Microeconomics (AEJ: Micro) — المهارة المركزية لورقة نظرية أولًا. يبني النموذج إلى عتبة AEJ: Micro (نتيجة نظيفة، عامة، محفّزة جيدًا)؛ ولا يتحقق من صحة مبرهنتك."
 description_zh: "针对《American Economic Journal: Microeconomics》（AEJ: Micro）以理论为主的稿件，搭好参与者、行动、信息与均衡概念，设计证明架构并在一般性与可处理性之间取舍。适合模型设定、证明思路或均衡概念成为瓶颈时使用。"
 examples_zh:
   - "帮我检查这个模型的原始设定和均衡概念是否符合 AEJ Micro 的口味"
   - "证明思路有点脆弱，怎么调整模型架构让主定理更一般又干净？"
+examples_ar:
+  - "استخدم النموذج النظري AEJ: Micro لهذه المهمة"
+  - "ساعدني في تطبيق النموذج النظري AEJ: Micro على مشروعي الحالي"
 ---
 
 # Theory Model & Proof Architecture (aejmic-theory-model)

@@ -1,5 +1,6 @@
 ---
 name: "imfer-referee-strategy"
+name_ar: "استراتيجية محكمي IMF Economic Review"
 description: >-
   Use when anticipating the objections a dual academic/policy IMF Economic Review (IMFER) referee will raise, so a manuscript pre-empts them before submission or addresses them in revision. Plans the defense; it does not draft the response letter (imfer-rebuttal) or run the submission preflight (imfer-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use imfer referee strategy for this task
   - Help me apply imfer referee strategy to my current project
 name_zh: "《IMF Economic Review》审稿人策略"
+description_ar: "استخدمه عند توقع الاعتراضات التي سيرفعها محكم مزدوج أكاديمي/سياسي في IMF Economic Review (IMFER) لتستبقها المخطوطة قبل التقديم أو تعالجها في المراجعة. يخطط الدفاع؛ ولا يصوغ خطاب الرد (imfer-rebuttal) ولا يشغّل فحص التقديم (imfer-submission)."
 description_zh: "在投稿前预判 IMF Economic Review 双审稿人群体会提出的质疑，针对跨国或政策冲击设计的可信度、国家构成、外部有效性和政策含义提前布置防御，并决定哪些稳健性检验现在做、哪些留作后手。"
 examples_zh:
   - "投稿 IMF Economic Review 前，帮我列出审稿人最可能攻击的识别和政策含义问题"
   - "哪些稳健性检验应该在 IMF Economic Review 投稿前就做，哪些可以留到 R&R？"
+examples_ar:
+  - "استخدم استراتيجية محكمي IMF Economic Review لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية محكمي IMF Economic Review على مشروعي الحالي"
 ---
 
 # Referee Strategy (imfer-referee-strategy)

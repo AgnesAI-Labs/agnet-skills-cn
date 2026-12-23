@@ -1,5 +1,6 @@
 ---
 name: "bjps-literature-positioning"
+name_ar: "تموضع أدبيات BJPS"
 description: >-
   Use when positioning a British Journal of Political Science (BJPS) manuscript against the literature so it reads as a contribution of wide, cross-subfield, international interest. BJPS readers span subfields and countries, so the paper must engage the literatures they expect and avoid the desk-screen trap of looking parochial. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use bjps literature positioning for this task
   - Help me apply bjps literature positioning to my current project
 name_zh: "《British Journal of Political Science》文献定位"
+description_ar: "تُستخدم عند تموضع مخطوطة British Journal of Political Science (BJPS) مقابل الأدبيات بحيث تبدو مساهمة ذات اهتمام واسع عابر للحقول الفرعية ودولي. قرّاء BJPS يمتدون عبر الحقول الفرعية والبلدان، لذا يجب أن يخاطب البحث الأدبيات التي يتوقعونها ويتجنب فخ الفحص المكتبي بأن يبدو ضيق الأفق. يحدد رهان المساهمة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把 British Journal of Political Science 稿件定位到跨子领域、跨国界的广泛政治学争论中，避免显得狭隘或只关注单一国家，从而通过编辑初筛并吸引非专家读者。"
 examples_zh:
   - "审稿人说我的 BJPS 稿子太局限本国，帮我重新做文献定位"
   - "怎样在引言里让 BJPS 的编辑一眼看到这项研究具有广泛跨领域意义？"
+examples_ar:
+  - "استخدم تموضع أدبيات BJPS لهذه المهمة"
+  - "ساعدني في تطبيق تموضع أدبيات BJPS على مشروعي الحالي"
 ---
 
 # Literature Positioning (bjps-literature-positioning)

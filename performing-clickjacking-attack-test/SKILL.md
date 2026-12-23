@@ -1,5 +1,6 @@
 ---
 name: "performing-clickjacking-attack-test"
+name_ar: "اختبار هجوم Clickjacking"
 description: >-
   Testing web applications for clickjacking vulnerabilities by assessing frame embedding controls and crafting proof-of-concept overlay attacks during authorized security assessments.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - clickjacking
   - attack
@@ -16,10 +18,14 @@ examples:
   - Use performing clickjacking attack test for this task
   - Help me apply performing clickjacking attack test to my current project
 name_zh: "点击劫持攻击测试"
+description_ar: "اختبار تطبيقات الويب لثغرات clickjacking بتقييم ضوابط تضمين الإطارات وصياغة هجمات تراكب إثباتية أثناء تقييمات أمنية مصرّح بها."
 description_zh: "在授权安全评估中测试 Web 应用的点击劫持漏洞，检查 X-Frame-Options 和 CSP frame-ancestors 的框架嵌入控制是否有效，并构造透明覆盖图层 PoC 验证敏感操作能否被诱导点击。"
 examples_zh:
   - "检查我们后台页面有没有配置 X-Frame-Options 和 CSP frame-ancestors 防护"
   - "构造一个点击劫持 PoC 页面，测试转账按钮能否被诱骗点击"
+examples_ar:
+  - "استخدم اختبار هجوم Clickjacking لهذه المهمة"
+  - "ساعدني في تطبيق اختبار هجوم Clickjacking على مشروعي الحالي"
 ---
 
 # Performing Clickjacking Attack Test

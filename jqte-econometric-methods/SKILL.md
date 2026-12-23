@@ -1,5 +1,6 @@
 ---
 name: "jqte-econometric-methods"
+name_ar: "الطرق الاقتصادية القياسية في JQTE"
 description: >-
   Use when the empirical core of a 《数量经济技术经济研究》 (JQTE) manuscript is an econometric model — time series, cointegration, mixed-frequency, VAR/SVAR, state-space, or panel / macro-econometrics. Enforces correct model setup, stationarity / unit-root and cointegration diagnostics, and lag/specification justification. Use when the method itself is the contribution rather than a causal identification claim.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - econometric
@@ -16,10 +18,14 @@ examples:
   - Use jqte econometric methods for this task
   - Help me apply jqte econometric methods to my current project
 name_zh: "《数量经济技术经济研究》计量方法"
+description_ar: "استخدم هذه المهارة عندما يكون الجوهر التجريبي لمخطوطة 《数量经济技术经济研究》 (JQTE) نموذجاً اقتصادياً قياسياً — السلاسل الزمنية، والتكامل المشترك، والتردد المختلط، وVAR/SVAR، وفضاء الحالة، أو الاقتصاد القياسي للوحة أو الاقتصاد الكلي. تفرض الإعداد الصحيح للنموذج، وتشخيصات الاستقرار/جذر الوحدة والتكامل المشترك، وتبرير الإبطاء والمواصفات. استخدمها عندما تكون الطريقة نفسها هي المساهمة لا ادعاء التحديد السببي."
 description_zh: "把关《数量经济技术经济研究》稿件的计量核心：时间序列、协整、混频、VAR/SVAR、状态空间或宏观面板的模型设定，要求单位根、协整等诊断和滞后阶论证到位。适合方法本身即贡献而非因果识别的论文。"
 examples_zh:
   - "我的稿件用 VAR 和协整，帮我把单位根、滞后阶和识别约束交代清楚"
   - "审稿人质疑伪回归，帮我检查时间序列模型设定和诊断"
+examples_ar:
+  - "استخدم الطرق الاقتصادية القياسية في JQTE لهذه المهمة"
+  - "ساعدني في تطبيق الطرق الاقتصادية القياسية في JQTE على مشروعي الحالي"
 ---
 
 # 计量方法（jqte-econometric-methods）

@@ -1,17 +1,23 @@
 ---
 name: csharp-xunit
+name_ar: "xUnit"
 name_zh: "XUnit 最佳实践"
+description_ar: "احصل على أفضل ممارسات اختبار الوحدات XUnit، بما في ذلك الاختبارات القائمة على البيانات"
 description: Get best practices for XUnit unit testing, including data-driven tests
 description_zh: "XUnit 单元测试最佳实践，覆盖常规测试与数据驱动测试，测试项目按 [ProjectName].Tests 命名。用 XUnit 写测试时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Write xUnit tests with Theory data"
   - "Improve our xUnit test naming"
 examples_zh:
   - "用 Theory 写参数化的 xUnit 测试"
   - "优化一下我们 xUnit 的测试命名"
+examples_ar:
+  - "اكتب اختبارات xUnit ببيانات Theory"
+  - "حسّن تسمية اختبارات xUnit لدينا"
 author: GitHub
 version: 1.0.0
 tags:

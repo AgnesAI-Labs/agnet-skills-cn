@@ -1,5 +1,6 @@
 ---
 name: "progress-in-energy-and-combustion-science"
+name_ar: "Progress in Energy and Combustion Science"
 description: >-
   Use when targeting Progress in Energy and Combustion Science or deciding whether an energy/combustion review manuscript fits this venue. Encodes the journal's review-only fit, the critical-synthesis-and-authority bar, comprehensiveness rigor, house style, the review-vs-primary-research routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - progress
   - energy
@@ -17,10 +19,14 @@ examples:
   - Use progress in energy and combustion science for this task
   - Help me apply progress in energy and combustion science to my current project
 name_zh: "《Progress in Energy and Combustion Science》选刊定位"
+description_ar: "يُستخدم عند استهداف Progress in Energy and Combustion Science أو تقرير ما إذا كانت مخطوطة مراجعة في الطاقة/الاحتراق تناسب هذا المحفل. يحدّد ملاءمة المجلة للمراجعات فقط، ومعيار التوليف النقدي والسلطة، وصرامة الشمول، والأسلوب الداخلي، وتوجيه المراجعة مقابل البحث الأولي، وإعادة فحص التقديم الرسمي، واستدلالات الرفض المكتبي."
 description_zh: "判断能源或燃烧领域的综述能否投 Progress in Energy and Combustion Science（Elsevier）：该刊只发长篇幅、权威而批判性的综述，常为邀稿或预先提交选题，要求作者具备领域权威并真正整合与评判证据，原创实验或简单文献罗列会被拒。技能覆盖综述定位、批判综合门槛、全面性、体例、综述与原创研究的分流及直接拒稿风险。"
 examples_zh:
   - "帮我评估这篇燃烧学综述是否达到 Progress in Energy and Combustion Science 的批判综合要求"
   - "我的能源实验论文老被说像综述，帮我判断该走原创期刊还是按 PECS 的综述路线改写"
+examples_ar:
+  - "استخدم Progress in Energy and Combustion Science لهذه المهمة"
+  - "ساعدني في تطبيق Progress in Energy and Combustion Science على مشروعي الحالي"
 ---
 
 # Progress in Energy and Combustion Science (progress-in-energy-and-combustion-science)

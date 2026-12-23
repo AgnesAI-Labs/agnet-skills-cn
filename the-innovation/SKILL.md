@@ -1,5 +1,6 @@
 ---
 name: "the-innovation"
+name_ar: "مجلة The Innovation"
 description: >-
   Use when targeting The Innovation or deciding whether a cross-disciplinary breakthrough manuscript fits this Cell Press-partnered broad-science journal. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - innovation
 examples:
   - Use the innovation for this task
   - Help me apply the innovation to my current project
 name_zh: "《The Innovation》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Innovation أو تحديد ما إذا كانت مخطوطة إنجاز متعدد التخصصات تناسب هذه المجلة الواسعة العلوم الشريكة لـ Cell Press. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断跨学科突破性成果是否适合投与 Cell Press 合作出版的综合性期刊 The Innovation：覆盖自然科学、工程与应用科学的交叉突破，强调快速传播和高显示度，评估选题契合、证据门槛、体例和传播要求。"
 examples_zh:
   - "这篇交叉学科的新材料研究适合投 The Innovation 吗"
   - "帮我按 The Innovation 的跨学科突破定位评估这篇稿件的创新性和投稿准备"
+examples_ar:
+  - "استخدم مجلة The Innovation لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Innovation على مشروعي الحالي"
 ---
 
 # The Innovation (the-innovation)

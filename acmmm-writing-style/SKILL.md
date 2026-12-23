@@ -1,5 +1,6 @@
 ---
 name: "acmmm-writing-style"
+name_ar: "أسلوب الكتابة ACM MM"
 description: >-
   Use when revising an ACM MM (ACM Multimedia) paper for house style — putting the cross-modal contribution on the first page, framing media (figures, video, audio) as evidence rather than decoration, making the fusion the visible claim, and compressing the argument into a 6-8 page ACM sigconf body with references-only overflow.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - style
@@ -15,10 +17,14 @@ examples:
   - Use acmmm writing style for this task
   - Help me apply acmmm writing style to my current project
 name_zh: "ACM MM 写作规范"
+description_ar: "يُستخدم عند مراجعة ورقة ACM MM (ACM Multimedia) لتوافق الأسلوب الداخلي — وضع الإسهام متعدد الأنماط في الصفحة الأولى، وتأطير الوسائط (أشكال، فيديو، صوت) كأدلة لا زينة، وجعل الدمج ادعاءً ظاهرًا، وضغط الحجة في متن 6-8 صفحات بنمط ACM sigconf مع تجاوز المراجع فقط."
 description_zh: "按 ACM MM 的文风修订稿件：第一页就把跨模态贡献立起来，把图片、视频、音频作为证据而非装饰，让融合机制成为可见主张，并把论证压缩进 6–8 页 sigconf 正文、仅让参考文献溢出。"
 examples_zh:
   - "帮我改写 ACM MM 摘要和引言，让第一页就显出多媒体贡献"
   - "正文只有 8 页，怎么把这段论证压缩又不丢关键证据？"
+examples_ar:
+  - "استخدم أسلوب الكتابة ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Writing Style

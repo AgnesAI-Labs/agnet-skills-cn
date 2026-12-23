@@ -1,5 +1,6 @@
 ---
 name: "continuous-llm-red-teaming-with-promptfoo"
+name_ar: "الفريق الأحمر المستمر لـ LLM عبر Promptfoo"
 description: >-
   Wires Promptfoo and DeepTeam into CI/CD for automated, repeatable red-teaming of LLM apps against OWASP LLM Top 10, OWASP Agentic, and MITRE ATLAS presets, failing the build when jailbreak or injection vulnerabilities regress. Use for continuous adversarial testing in CI/CD, a merge-blocking security gate, or comparing model/prompt versions for compliance reporting.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - continuous
   - llm
@@ -18,10 +20,14 @@ examples:
   - Use continuous llm red teaming with promptfoo for this task
   - Help me apply continuous llm red teaming with promptfoo to my current project
 name_zh: "Promptfoo LLM 持续红队测试"
+description_ar: "يربط Promptfoo وDeepTeam في CI/CD لاختبار هجوم أحمر آلي وقابل للتكرار لتطبيقات LLM مقابل إعدادات OWASP LLM Top 10 وOWASP Agentic وMITRE ATLAS، ويفشل البناء عندما تتراجع ثغرات كسر الحماية أو الحقن. استخدمه للاختبار العدائي المستمر في CI/CD، أو بوابة أمنية مانعة للدمج، أو مقارنة إصدارات النموذج/المطالبة لتقارير الامتثال."
 description_zh: "把 Promptfoo 和 DeepTeam 接入 CI/CD，对 LLM 应用按 OWASP LLM Top 10、OWASP Agentic 和 MITRE ATLAS 预设自动执行可重复的越狱与注入红队测试，出现回归时令构建失败。"
 examples_zh:
   - "帮我把 Promptfoo 红队测试接进 GitHub Actions，作为合并前的安全门禁"
   - "用 DeepTeam 和 Promptfoo 对比两个模型版本的越狱抗性，并生成合规报告"
+examples_ar:
+  - "استخدم الفريق الأحمر المستمر لـ LLM عبر Promptfoo لهذه المهمة"
+  - "ساعدني في تطبيق الفريق الأحمر المستمر لـ LLM عبر Promptfoo على مشروعي الحالي"
 ---
 # Continuous LLM Red Teaming with Promptfoo
 

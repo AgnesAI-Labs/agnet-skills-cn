@@ -1,5 +1,6 @@
 ---
 name: "smr-submission"
+name_ar: "تقديم المخطوطة إلى SMR"
 description: >-
   Use when running the final Sociological Methods & Research (SMR) pre-submission check for ScholarOne — double-anonymization, separate title page, ASA style, ≤150-word non-parenthetical abstract, data-and-code availability statement, AI disclosure, and file formats. Preflights the submission; does not draft the science.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use smr submission for this task
   - Help me apply smr submission to my current project
 name_zh: "《Sociological Methods & Research》投稿检查"
+description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم إلى Sociological Methods & Research (SMR) عبر ScholarOne — إخفاء الهوية المزدوج، وصفحة العنوان المنفصلة، وأسلوب ASA، وملخص ≤150 كلمة بلا أقواس، وبيان توافر البيانات والشيفرة، وإفصاح الذكاء الاصطناعي، وصيغ الملفات. يفحص التقديم مسبقًا؛ ولا يصوغ المحتوى العلمي."
 description_zh: "在 ScholarOne 提交 SMR 稿件前做预检：双匿名审查、单独标题页、ASA 引文格式、不超过 150 词且不用括号的摘要、数据与代码可用性声明、AI 使用披露以及文件格式。"
 examples_zh:
   - "明天要在 ScholarOne 提交 SMR，帮我对照双匿名和摘要规则预检一遍"
   - "帮我检查 SMR 投稿的标题页、声明和文件格式是否齐全"
+examples_ar:
+  - "استخدم تقديم المخطوطة إلى SMR لهذه المهمة"
+  - "ساعدني في تطبيق تقديم المخطوطة إلى SMR على مشروعي الحالي"
 ---
 
 # SMR Submission

@@ -1,5 +1,6 @@
 ---
 name: "humrel-methods"
+name_ar: "مناهج Human Relations"
 description: >-
   Use when choosing and justifying the research design for a Human Relations (HR) manuscript — qualitative/ethnographic, critical, quantitative, or mixed — and setting the rigor bar. Designs the study; it does not run the analysis (see humrel-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use humrel methods for this task
   - Help me apply humrel methods to my current project
 name_zh: "《Human Relations》研究设计"
+description_ar: "استخدمه عند اختيار وتبرير تصميم البحث لمخطوطة في Human Relations (HR) — نوعي/إثنوغرافي أو نقدي أو كمي أو مختلط — ووضع معيار الصرامة. يصمم الدراسة؛ ولا يشغّل التحليل (انظر humrel-data-analysis)."
 description_zh: "为 Human Relations 稿件选择并论证研究设计，包括定性/民族志、批判、定量与混合方法，并设定相应的严谨性与透明度标准，适用于方法路线已定但抽样逻辑、效度或合并理由说不清的情况；不做分析。"
 examples_zh:
   - "我的 HR 定性研究该用民族志还是案例研究，抽样逻辑和可信度怎么论证？"
   - "Human Relations 的混合方法论文，审稿人问两股证据各自贡献什么，帮我改研究设计部分"
+examples_ar:
+  - "استخدم مناهج Human Relations لهذه المهمة"
+  - "ساعدني في تطبيق مناهج Human Relations على مشروعي الحالي"
 ---
 
 # Methods & Research Design (humrel-methods)

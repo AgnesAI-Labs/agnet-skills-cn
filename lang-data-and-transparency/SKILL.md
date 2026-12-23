@@ -1,5 +1,6 @@
 ---
 name: "lang-data-and-transparency"
+name_ar: "الشفافية والبيانات في مجلة Language"
 description: >-
   Use when preparing the data, annotation, and reproducibility materials for a Language (LSA) manuscript — shared datasets and code, glossed corpora, sound files, and the ethics of working with language consultants and communities. Language values transparent, documented data; over-stating a mandated deposit is as wrong as hiding materials. Documents and shares; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - data
@@ -16,10 +18,14 @@ examples:
   - Use lang data and transparency for this task
   - Help me apply lang data and transparency to my current project
 name_zh: "《Language》数据与透明"
+description_ar: "استخدم هذه المهارة عند إعداد مواد البيانات والوسم وقابلية التكرار لمخطوطة في مجلة Language التابعة لجمعية LSA — مجموعات البيانات والشيفرات المشتركة، والمدونات المشروحة، والملفات الصوتية، وأخلاقيات العمل مع المستشارين اللغويين والمجتمعات. تقدّر مجلة Language البيانات الموثّقة والشفافة؛ والمبالغة في فرض إيداع إلزامي خطأ كإخفاء المواد. توثّق وتشارك؛ ولا تشغّل التحليل."
 description_zh: "为《Language》稿件准备数据、标注和可复现材料，包括共享数据集与代码、逐语素标注的语料、录音文件，以及同语言顾问和社区合作的伦理；说明哪些材料该公开、如何保护，也不夸大期刊强制的存档要求。"
 examples_zh:
   - "帮我整理论文要共享的注释语料和声学文件，并检查顾问知情同意"
   - "Language 现在要求公开数据吗，帮我把材料清单和伦理说明写清楚"
+examples_ar:
+  - "استخدم الشفافية والبيانات في مجلة Language لهذه المهمة"
+  - "ساعدني في تطبيق الشفافية والبيانات في مجلة Language على مشروعي الحالي"
 ---
 
 # Data & Transparency (lang-data-and-transparency)

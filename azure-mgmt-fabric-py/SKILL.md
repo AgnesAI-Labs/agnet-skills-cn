@@ -1,6 +1,8 @@
 ---
 name: azure-mgmt-fabric-py
+name_ar: "Azure Fabric (Python)"
 name_zh: "Fabric 容量管理 Python"
+description_ar: "Azure Fabric Management SDK لـ Python. يُستخدم لإدارة سعات وموارد Microsoft Fabric. التشغيلات: «azure-mgmt-fabric» و«FabricMgmtClient» و«Fabric capacity» و«Microsoft Fabric» و«Power BI capacity»."
 description: |-
   Azure Fabric Management SDK for Python. Use for managing Microsoft Fabric capacities and resources.
   Triggers: "azure-mgmt-fabric", "FabricMgmtClient", "Fabric capacity", "Microsoft Fabric", "Power BI capacity".
@@ -8,12 +10,16 @@ description_zh: "Azure Fabric 管理 Python SDK：以编程方式管理 Microsof
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Resume a suspended Fabric capacity"
   - "Scale up our Power BI capacity"
 examples_zh:
   - "恢复一个已暂停的 Fabric 容量"
   - "把我们的 Power BI 容量扩容"
+examples_ar:
+  - "استأنف سعة Fabric معلّقة"
+  - "وسّع سعة Power BI لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

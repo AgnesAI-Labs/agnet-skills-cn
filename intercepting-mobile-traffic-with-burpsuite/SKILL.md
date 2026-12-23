@@ -1,5 +1,6 @@
 ---
 name: "intercepting-mobile-traffic-with-burpsuite"
+name_ar: "اعتراض حركة تطبيقات الجوال باستخدام Burp Suite"
 description: >-
   'Intercepts and analyzes HTTP/HTTPS traffic from mobile applications using Burp Suite proxy to identify insecure API communications, authentication flaws, data leakage, and server-side vulnerabilities. Use when performing mobile application penetration testing, assessing API security, or evaluating client-server communication patterns. Activates for requests involving mobile traffic interception, Burp Suite mobile proxy, API security testing, or mobile HTTPS analysis. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - intercepting
   - mobile
@@ -17,10 +19,14 @@ examples:
   - Use intercepting mobile traffic with burpsuite for this task
   - Help me apply intercepting mobile traffic with burpsuite to my current project
 name_zh: "Burp Suite 移动端流量拦截"
+description_ar: "يعترض ويحلل حركة HTTP/HTTPS من تطبيقات الجوال باستخدام وسيط Burp Suite لتحديد اتصالات API غير الآمنة وعيوب المصادقة وتسريب البيانات وثغرات جانب الخادم. استخدمه عند إجراء اختبار اختراق لتطبيقات الجوال، أو تقييم أمان API، أو تقييم أنماط التواصل بين العميل والخادم. يُفعَّل للطلبات المتعلقة باعتراض حركة الجوال، أو وسيط Burp Suite للجوال، أو اختبار أمان API، أو تحليل HTTPS للجوال."
 description_zh: "用 Burp Suite 代理拦截和分析移动应用的 HTTP/HTTPS 流量，找出不安全的 API 通信、认证缺陷、数据泄露和服务端漏洞，涉及设备 CA 证书安装、Android 网络安全配置与 SSL pinning 绕过。"
 examples_zh:
   - "配置 Burp Suite 代理并拦截 Android App 的 HTTPS 流量做接口安全测试"
   - "用 Frida 绕过 App 的 SSL pinning 后分析它调用的后端 API"
+examples_ar:
+  - "استخدم اعتراض حركة تطبيقات الجوال باستخدام Burp Suite لهذه المهمة"
+  - "ساعدني في تطبيق اعتراض حركة تطبيقات الجوال باستخدام Burp Suite على مشروعي الحالي"
 ---
 # Intercepting Mobile Traffic with Burp Suite
 

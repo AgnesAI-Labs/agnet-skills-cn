@@ -1,5 +1,6 @@
 ---
 name: "sigcomm-related-work"
+name_ar: "الأعمال ذات الصلة في SIGCOMM"
 description: >-
   Use when positioning an ACM SIGCOMM submission against the networking literature — sweeping SIGCOMM, NSDI, MobiCom, CoNEXT, IMC, and SIGMETRICS plus journals, proving each placement via dblp and the ACM Digital Library, distinguishing main-track papers from CCR editorials, handling concurrent work, and keeping self-citation double-blind-safe.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - related
@@ -16,10 +18,14 @@ examples:
   - Use sigcomm related work for this task
   - Help me apply sigcomm related work to my current project
 name_zh: "ACM SIGCOMM 相关工作"
+description_ar: "يُستخدم عند تحديد موقع إرسال ACM SIGCOMM مقابل أدبيات الشبكات — مسح SIGCOMM وNSDI وMobiCom وCoNEXT وIMC وSIGMETRICS إضافة إلى المجلات، وإثبات كل موضع عبر dblp وACM Digital Library، والتمييز بين أوراق المسار الرئيسي وافتتاحيات CCR، والتعامل مع العمل المتزامن، والحفاظ على التعمية المزدوجة في الاستشهاد الذاتي."
 description_zh: "对照网络领域文献定位 ACM SIGCOMM 投稿，覆盖 SIGCOMM、NSDI、MobiCom、CoNEXT、IMC、SIGMETRICS 及期刊，用 dblp 和 ACM DL 核实出处，区分主会论文与 CCR 文章并处理同期工作。"
 examples_zh:
   - "这篇网络论文的相关工作该怎么覆盖 SIGCOMM/NSDI/IMC 文献？"
   - "帮我核对引用的会议出处，并区分 SIGCOMM 主会论文和 CCR 文章"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في SIGCOMM لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Related Work

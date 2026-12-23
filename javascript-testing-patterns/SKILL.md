@@ -1,5 +1,6 @@
 ---
 name: javascript-testing-patterns
+name_ar: "أنماط اختبار JavaScript"
 description: >-
   Implement comprehensive testing strategies using Jest, Vitest, and Testing
   Library for unit tests, integration tests, and end-to-end testing with
@@ -12,6 +13,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - javascript
   - testing
@@ -20,11 +22,15 @@ examples:
   - Use javascript testing patterns for this task
   - Help me apply javascript testing patterns to my current project
 name_zh: "JavaScript 测试模式"
+description_ar: "نفّذ استراتيجيات اختبار شاملة باستخدام Jest وVitest وTesting Library لاختبارات الوحدات والتكامل والاختبارات من طرف إلى طرف، مع المحاكاة (mocking) والبيانات الثابتة (fixtures) والتطوير الموجه بالاختبار. استخدمها عند كتابة اختبارات JavaScript/TypeScript أو إعداد بنية الاختبار أو تنفيذ سير عمل TDD/BDD."
 description_zh: >-
   使用 Jest、Vitest 和 Testing Library 实现单元测试、集成测试和端到端测试，涵盖 Mock、夹具和 TDD/BDD 工作流。
 examples_zh:
   - "帮我给这个 React 组件补上 Testing Library 集成测试"
   - "用 Jest 为这个异步服务写单元测试并 Mock 外部 API"
+examples_ar:
+  - "استخدم أنماط اختبار JavaScript لهذه المهمة"
+  - "ساعدني في تطبيق أنماط اختبار JavaScript على مشروعي الحالي"
 ---
 
 # JavaScript Testing Patterns

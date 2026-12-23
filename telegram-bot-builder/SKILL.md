@@ -1,5 +1,6 @@
 ---
 name: telegram-bot-builder
+name_ar: "منشئ روبوتات Telegram"
 description: >-
   Builds Telegram bots using the Bot API (grammy/telegraf/python-telegram-bot).
   Use when the user wants to create a Telegram bot, handle commands, build
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telegram
   - bot
@@ -24,11 +26,15 @@ examples:
   - Use telegram bot builder for this task
   - Help me apply telegram bot builder to my current project
 name_zh: "Telegram 机器人开发"
+description_ar: "يبني روبوتات Telegram باستخدام Bot API (grammy/telegraf/python-telegram-bot). استخدمه عندما يريد المستخدم إنشاء روبوت Telegram، أو معالجة الأوامر، أو بناء لوحات مفاتيح مضمّنة، أو معالجة عمليات الرد الراجعة، أو إرسال وسائط، أو بناء تدفقات محادثة، أو معالجة المدفوعات (Telegram Stars)، أو إنشاء Mini Apps. كلمات التفعيل: telegram bot، telegram integration، telegram commands، inline keyboard، telegram webhook، telegram polling، telegram mini app، telegram payments، BotFather، grammy، telegraf."
 description_zh: >-
   使用 Telegram Bot API 构建可上线的 Telegram 机器人，支持命令处理、内联键盘、回调查询、媒体发送、对话状态机、Telegram Stars 支付和 Mini Apps，推荐 grammY、python-telegram-bot 等框架。
 examples_zh:
   - "帮我用 grammY 写一个 Telegram 任务管理机器人，支持内联键盘和回调"
   - "给我的 Telegram 机器人加上发送图片和群管理功能，用 webhook 部署"
+examples_ar:
+  - "استخدم منشئ روبوتات Telegram لهذه المهمة"
+  - "ساعدني في تطبيق منشئ روبوتات Telegram على مشروعي الحالي"
 ---
 
 # Telegram Bot Builder

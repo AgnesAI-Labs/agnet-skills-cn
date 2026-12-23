@@ -7,10 +7,17 @@ description_zh: 公司背景调查
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+description_ar: "أجرِ أبحاثًا شاملة وعناية وافية عن الشركات. حلّل نموذج الأعمال والمشهد التنافسي والإدارة والموقع في السوق."
+name_ar: "أبحاث الشركات"
+category_name_ar: "المجالات المهنية"
 examples_zh:
   - 调研一下这家公司的背景
   - 帮我查这个公司的主营业务和规模
   - 整理一份竞对公司的情况
+examples_ar:
+  - "ابحث في خلفية هذه الشركة"
+  - "اكتشف النشاط الرئيسي لهذه الشركة وحجمها"
+  - "جمّع ملفًا عن هذه الشركة المنافسة"
 examples:
   - Research this company's background
   - Find out what this company does and its size

@@ -1,5 +1,6 @@
 ---
 name: "ppopp-author-response"
+name_ar: "ردود المؤلفين في PPoPP"
 description: >-
   Use when writing a PPoPP author-response rebuttal, covering the short fixed word-capped window, answering the recurring "does it scale?" and "what about baseline X?" questions with pre-run numbers, correcting factual misreadings of a concurrency argument, staying double-blind, and prioritizing the points that can actually move a decision.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - author
@@ -16,10 +18,14 @@ examples:
   - Use ppopp author response for this task
   - Help me apply ppopp author response to my current project
 name_zh: "PPoPP 作者答复"
+description_ar: "يُستخدم عند كتابة رد المؤلفين (rebuttal) في PPoPP، ويغطي نافذة الرد القصيرة المحدودة بعدد الكلمات، والإجابة على السؤالين المتكررين \"هل يتوسّع؟\" و\"ماذا عن خط الأساس X؟\" بأرقام مُشغّلة مسبقًا، وتصحيح القراءات الخاطئة الوقائعية لحجة التزامن، والحفاظ على السرية المزدوجة، وترتيب النقاط التي يمكنها فعليًا تغيير القرار."
 description_zh: "在 PPoPP 固定字数的短暂回应窗口内撰写审稿回复：用预先跑好的数字回答反复出现的扩展性与基线性问题，纠正对并发论证的事实误读，保持双盲，并优先回应真正能改变决定的关键点。"
 examples_zh:
   - "PPoPP rebuttal 只有两天，审稿人问扩展性，帮我用已有数据写回应"
   - "审稿人读错了我的并发正确性论证，PPoPP 作者答复该怎么澄清？"
+examples_ar:
+  - "استخدم ردود المؤلفين في PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق ردود المؤلفين في PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Author Response

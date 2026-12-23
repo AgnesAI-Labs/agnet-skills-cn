@@ -1,5 +1,6 @@
 ---
 name: "uai-author-response"
+name_ar: "ردود المؤلفين في UAI"
 description: >-
   Use when drafting UAI author responses during the OpenReview rebuttal window, turning reviewer objections about technical correctness, novelty, evidential backing, or clarity into anonymous, evidence-anchored replies that survive the reviewer-and-area-chair discussion phase that follows immediately after authors go quiet.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - author
@@ -16,10 +18,14 @@ examples:
   - Use uai author response for this task
   - Help me apply uai author response to my current project
 name_zh: "UAI 审稿回复"
+description_ar: "يُستخدم عند صياغة ردود المؤلفين في UAI خلال نافذة الردود في OpenReview، بتحويل اعتراضات المراجعين حول الصحة التقنية أو الحداثة أو الدعم بالأدلة أو الوضوح إلى ردود مجهولة الهوية مستندة إلى الأدلة تصمد خلال مرحلة نقاش المراجعين ورؤساء الجلسات التي تلي صمت المؤلفين مباشرة."
 description_zh: "在 UAI 的 OpenReview 反驳窗口起草作者答复：把审稿人对技术正确性、新颖性、证据支撑和清晰度的质疑，转化为匿名且锚定证据的简明回应，并考虑答复结束后审稿人与领域主席讨论阶段会如何引用你的说法。"
 examples_zh:
   - "UAI 审稿人说我的新颖性不足，帮我写一段锚定实验证据的作者答复"
   - "UAI 的反驳窗口只有几天，帮我按技术正确性和证据支撑逐条起草回应"
+examples_ar:
+  - "استخدم ردود المؤلفين في UAI لهذه المهمة"
+  - "ساعدني في تطبيق ردود المؤلفين في UAI على مشروعي الحالي"
 ---
 
 # UAI Author Response

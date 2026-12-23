@@ -1,5 +1,6 @@
 ---
 name: elysia
+name_ar: "Elysia"
 description: >-
   Build typed HTTP and WebSocket APIs with Elysia, a TypeScript web framework
   optimized for Bun that also runs on Node.js. Use when someone asks to "create
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - bun
   - api
@@ -24,11 +26,15 @@ examples:
   - Use elysia for this task
   - Help me apply elysia to my current project
 name_zh: "Elysia 框架"
+description_ar: "ابنِ HTTP وWebSocket APIs مكتوبة الأنواع باستخدام Elysia، إطار ويب TypeScript محسّن لـ Bun ويعمل أيضًا على Node.js. استخدمها عندما يطلب شخص «create an API with Bun» أو «build a REST API with Elysia» أو «set up WebSocket server on Bun» أو «type-safe API with Eden Treaty» أو «Elysia plugin» أو «fastest TypeScript HTTP framework». تغطي مسارات REST، وWebSocket، والتحقق بـ TypeBox، وعميل Eden Treaty الآمن الأنواع، والإضافات، وحراس المصادقة، وتوثيق OpenAPI."
 description_zh: >-
   使用面向 Bun 优化的 TypeScript 框架 Elysia 构建类型安全的 HTTP 和 WebSocket API，支持 TypeBox 校验、Eden Treaty 客户端、插件和 OpenAPI 文档。
 examples_zh:
   - "用 Elysia 和 Bun 写一个带鉴权的 CRUD REST API"
   - "帮我用 Elysia 搭一个实时聊天 WebSocket 服务，客户端用 Eden Treaty"
+examples_ar:
+  - "استخدم Elysia لهذه المهمة"
+  - "ساعدني في تطبيق Elysia على مشروعي الحالي"
 ---
 
 # Elysia

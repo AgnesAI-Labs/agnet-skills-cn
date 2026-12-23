@@ -1,6 +1,8 @@
 ---
 name: azure-keyvault-keys-rust
+name_ar: "Azure Key Vault Keys (Rust)"
 name_zh: "Key Vault 密钥 Rust"
+description_ar: "مكتبة Azure Key Vault Keys لـ Rust. أنشئ المفاتيح التشفيرية وأدرها واستخدمها بما في ذلك مفاتيح RSA وEC والمحمية بـ HSM. التشغيلات: «keyvault keys rust» و«KeyClient rust» و«create key rust» و«encrypt rust» و«wrap key rust» و«sign rust»."
 description: |-
   Azure Key Vault Keys library for Rust. Create, manage, and use cryptographic keys including RSA, EC, and HSM-protected keys.
   Triggers: "keyvault keys rust", "KeyClient rust", "create key rust", "encrypt rust", "wrap key rust", "sign rust".
@@ -8,12 +10,16 @@ description_zh: "Azure Key Vault Keys Rust 库：创建和管理加密密钥（R
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an HSM-protected key in Rust"
   - "Sign a payload with a Key Vault key"
 examples_zh:
   - "在 Rust 里建一个 HSM 保护的密钥"
   - "用 Key Vault 密钥给数据签名"
+examples_ar:
+  - "أنشئ مفتاحًا محميًا بـ HSM في Rust"
+  - "وقّع حمولة بمفتاح Key Vault"
 author: Microsoft
 version: 1.0.0
 tags:

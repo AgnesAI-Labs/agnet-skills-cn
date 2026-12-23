@@ -1,5 +1,6 @@
 ---
 name: matplotlib
+name_ar: "Matplotlib"
 description: >-
   Creates and customizes scientific plots with Matplotlib. Used for fine-grained
   control over plot elements, novel plot types, and scientific workflows. Export
@@ -12,17 +13,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - matplotlib
 examples:
   - Use matplotlib for this task
   - Help me apply matplotlib to my current project
 name_zh: "Matplotlib 科学绘图"
+description_ar: "ينشئ ويخصص الرسوم العلمية بـ Matplotlib. يُستخدم للتحكم الدقيق في عناصر الرسم وأنواع الرسوم الجديدة وسير العمل العلمي. التصدير إلى PNG/PDF/SVG للنشر. للرسوم الإحصائية السريعة استخدم seaborn؛ للرسوم التفاعلية استخدم plotly؛ للأشكال متعددة اللوحات الجاهزة للنشر بأسلوب المجلات استخدم scientific-visualization."
 description_zh: >-
   使用 Matplotlib 创建和定制科学图表，精细控制图形元素、多子图排版与 3D 绘图，并导出 PNG、PDF、SVG 等出版级格式。
 examples_zh:
   - "用 Matplotlib 画一张带误差棒和双纵轴的论文配图并导出为 PDF"
   - "把四组实验结果整理成 2x2 子图面板，统一字体和配色"
+examples_ar:
+  - "استخدم Matplotlib لهذه المهمة"
+  - "ساعدني في تطبيق Matplotlib على مشروعي الحالي"
 ---
 
 # Matplotlib

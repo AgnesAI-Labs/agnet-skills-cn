@@ -1,5 +1,6 @@
 ---
 name: quality-manager-qmr
+name_ar: "مدير الجودة QMR"
 description: >-
   Use for QMR duties under ISO 13485 5.5.2: management review, quality policy
   and objectives, quality KPIs and cost of quality. Tracks reviews with
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - quality
   - manager
@@ -19,11 +21,15 @@ examples:
   - Use quality manager qmr for this task
   - Help me apply quality manager qmr to my current project
 name_zh: "QMR 质量管理代表"
+description_ar: "استخدمها لواجبات QMR بموجب ISO 13485 5.5.2: مراجعة الإدارة وسياسة الجودة وأهدافها ومؤشرات الجودة وتكلفة الجودة. تتتبع المراجعات بـ management_review_tracker.py وتراقب الفعالية بـ quality_effectiveness_monitor.py."
 description_zh: >-
   按 ISO 13485 第 5.5.2 条履行质量管理代表职责，主导管理评审、制定质量方针与目标、跟踪质量 KPI 和质量成本，并监督质量管理体系的有效性。
 examples_zh:
   - "帮我准备本季度的管理评审输入，汇总质量目标达成情况和质量成本"
   - "根据 ISO 13485 5.6 条列出管理评审必须包含的议题和参会人"
+examples_ar:
+  - "استخدم مدير الجودة QMR لهذه المهمة"
+  - "ساعدني في تطبيق مدير الجودة QMR على مشروعي الحالي"
 ---
 
 # Senior Quality Manager Responsible Person (QMR)

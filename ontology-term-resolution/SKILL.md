@@ -1,5 +1,6 @@
 ---
 name: ontology-term-resolution
+name_ar: "تحليل مصطلحات الأنطولوجيا"
 description: >-
   Resolves free-text scientific labels to ontology term IDs and validates
   existing CURIEs against the EBI Ontology Lookup Service (OLS4). Also looks up
@@ -21,6 +22,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ontology
   - term
@@ -29,11 +31,15 @@ examples:
   - Use ontology term resolution for this task
   - Help me apply ontology term resolution to my current project
 name_zh: "本体术语解析校验"
+description_ar: "يحلّ التسميات العلمية النصية إلى معرّفات مصطلحات أنطولوجيا ويتحقق من CURIEs الحالية عبر EBI Ontology Lookup Service (OLS4). يبحث أيضًا عن البادئات في Bioregistry، ويحل المعرّفات المختصرة عبر Identifiers.org، ويربط اختصارات المختبر باستخدام ZOOMA، ويبني صفحات مصطلحات Ontobee. استخدمه متى لزم إنتاج أو فحص معرّف أنطولوجيا — وسم حقول النسيج أو نوع الخلية أو المرض أو النمط الظاهري أو الفحص أو المادة الكيميائية أو الكائن أو الجنس أو مرحلة التطور؛ أو إعداد بيانات وصفية للإرسال إلى GEO أو ENA أو BioSamples أو CELLxGENE أو HCA أو ISA-Tab؛ أو تدقيق جدول بيانات وصفية لمعرّفات المصطلحات؛ أو فحص ما إذا كان مصطلح مهجورًا وما الذي حلّ محله؛ أو الاختيار بين HPO وHP. تشمل المحفزات: «ontology term» و«ontology ID» و«CURIE» و«controlled vocabulary» و«UBERON» و«CL:» و«MONDO» و«HPO» و«EFO» و«ChEBI» و«NCBITaxon» و«GO term» و«PATO» و«Zooma» و«Bioregistry» و«Identifiers.org» و«Ontobee» و«وسّم هذا النسيج/نوع الخلية/المرض»، وأي طلب لإخراج أو التحقق من معرّف بصيغة PREFIX:0001234."
 description_zh: >-
   将自由文本的科学标签解析为本体术语 ID，并用 EBI OLS4 校验 CURIE，同时支持 Bioregistry 前缀查询、Identifiers.org 解析和 ZOOMA 缩写映射。
 examples_zh:
   - "帮我把这个组织类型的标签解析成 UBERON 术语 ID 并校验一下。"
   - "检查这份元数据表里的 CL 和 MONDO 术语 ID 是否还有效、有没有被废弃。"
+examples_ar:
+  - "استخدم تحليل مصطلحات الأنطولوجيا لهذه المهمة"
+  - "ساعدني في تطبيق تحليل مصطلحات الأنطولوجيا على مشروعي الحالي"
 ---
 
 # Ontology Term Resolution

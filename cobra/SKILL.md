@@ -1,5 +1,6 @@
 ---
 name: cobra
+name_ar: "Cobra"
 description: >-
   Builds command-line tools in Go with Cobra, the library behind kubectl, Hugo
   and the GitHub CLI: subcommands, flags, argument validation, generated help
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - go
   - cli
@@ -23,11 +25,15 @@ examples:
   - Use cobra for this task
   - Help me apply cobra to my current project
 name_zh: "Cobra Go 命令行框架"
+description_ar: "يبني أدوات سطر أوامر في Go باستخدام Cobra، المكتبة وراء kubectl وHugo وGitHub CLI: أوامر فرعية، وأعلام، والتحقق من الوسائط، والمساعدة المولّدة وإكمال shell. تُستخدم عندما يطلب المستخدم إنشاء CLI بـ Go، أو إضافة أوامر فرعية أو أعلام، أو التحقق من الوسائط، أو ربط الأعلام بملفات التهيئة ومتغيرات البيئة بـ Viper، أو توليد إكمال bash أو zsh أو fish أو PowerShell."
 description_zh: >-
   Cobra 是 Go 命令行框架，被 kubectl、Hugo 和 GitHub CLI 使用，支持子命令、flag、参数校验、自动生成帮助和 Shell 补全，并可与 Viper 绑定配置与环境变量。
 examples_zh:
   - "用 Cobra 给这个 Go 工具加一个 status 子命令并支持服务名补全"
   - "用 Viper 让 Cobra 的 flag 可以从配置文件和环境变量读取"
+examples_ar:
+  - "استخدم Cobra لهذه المهمة"
+  - "ساعدني في تطبيق Cobra على مشروعي الحالي"
 ---
 
 # Cobra — Go CLI Framework

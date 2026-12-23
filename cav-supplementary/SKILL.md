@@ -1,5 +1,6 @@
 ---
 name: "cav-supplementary"
+name_ar: "الملحق التكميلي CAV"
 description: >-
   Use when deciding what belongs in a CAV (Computer Aided Verification) paper body versus its optional appendix and artifact, covering the LNCS page limits, the rule that reviewers are not obliged to read the appendix so decision-critical content stays in the body, where full proofs and benchmark tables live, and double-anonymous supplementary material for Regular Papers (the only double-blind CAV 2027 category).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use cav supplementary for this task
   - Help me apply cav supplementary to my current project
 name_zh: "CAV 补充材料"
+description_ar: "تُستخدم عند تقرير ما ينتمي إلى متن ورقة CAV (Computer Aided Verification) مقابل ملحقها الاختياري ومخرجاتها، بما يغطي حدود صفحات LNCS، وقاعدة أن المراجعين غير مُلزمين بقراءة الملحق لذا يبقى المحتوى الحرج للقرار في المتن، ومكان الإثباتات الكاملة وجداول المعايير، ومواد تكميلية مزدوجة التعمية لـ Regular Papers (فئة CAV 2027 الوحيدة مزدوجة التعمية)."
 description_zh: "决定 CAV 论文哪些内容留在正文、哪些放可选附录和 artifact，考虑 LNCS 页数限制、审稿人没有义务阅读附录的规则，说明完整证明与基准表的放置方式以及 Regular Paper 的双盲补充材料要求。"
 examples_zh:
   - "CAV 审稿人不一定会读附录，帮我判断哪些证明必须留在正文"
   - "CAV 的补充材料和 artifact 怎么划分，双盲要求是什么？"
+examples_ar:
+  - "استخدم الملحق التكميلي CAV لهذه المهمة"
+  - "ساعدني في تطبيق الملحق التكميلي CAV على مشروعي الحالي"
 ---
 
 # CAV Supplementary

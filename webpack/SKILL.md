@@ -1,5 +1,6 @@
 ---
 name: webpack
+name_ar: "مُجمِّع webpack"
 description: >-
   webpack is a module bundler that turns a JavaScript project and its CSS,
   images and dependencies into optimized static files for the browser. Use when
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - webpack
   - bundler
@@ -24,11 +26,15 @@ examples:
   - Use webpack for this task
   - Help me apply webpack to my current project
 name_zh: "webpack 打包配置"
+description_ar: "webpack هو مُجمِّع وحدات يحوّل مشروع JavaScript وملفات CSS والصور والاعتماديات الخاصة به إلى ملفات ثابتة محسّنة للمتصفح. يُستخدم عندما يطلب أحدهم \"إعداد webpack\" أو \"كتابة إعداد webpack\" أو \"تقسيم الحزمة\" أو \"إصلاح حزمة ضخمة\" أو \"إضافة تجزئات المحتوى للتخزين المؤقت\" أو \"تشغيل خادم تطوير webpack\" أو \"تحليل حجم الحزمة\" أو لتصحيح خطأ بناء في webpack. يغطي webpack 5 مع webpack-cli 7، والمحمّلات (loaders)، ووحدات الأصول، وتقسيم الشيفرة، والتخزين المؤقت في نظام الملفات، وتحليل الحزم."
 description_zh: >-
   webpack 模块打包工具，将 JavaScript、CSS、图片及依赖打包为浏览器可用的优化静态文件，涵盖配置、loader、代码分割、缓存与包体积分析。
 examples_zh:
   - "帮我写一份 webpack 5 配置，支持 CSS 提取和代码分割"
   - "打包产物太大，分析一下哪些模块让 bundle 膨胀了"
+examples_ar:
+  - "استخدم مُجمِّع webpack لهذه المهمة"
+  - "ساعدني في تطبيق مُجمِّع webpack على مشروعي الحالي"
 ---
 
 # webpack — bundle JavaScript, CSS and assets for the browser

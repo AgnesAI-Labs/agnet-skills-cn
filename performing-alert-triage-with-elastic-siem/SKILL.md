@@ -1,5 +1,6 @@
 ---
 name: "performing-alert-triage-with-elastic-siem"
+name_ar: "فرز التنبيهات في Elastic SIEM"
 description: >-
   Perform systematic alert triage in Elastic Security SIEM—classifying, prioritizing, and investigating alerts using Kibana, ES|QL queries, and ECS-normalized data—to drive SOC analyst workflows. Use when triaging incoming Elastic Security detections, prioritizing an analyst's alert queue, or investigating alerts during SOC operations.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - alert
   - triage
@@ -17,10 +19,14 @@ examples:
   - Use performing alert triage with elastic siem for this task
   - Help me apply performing alert triage with elastic siem to my current project
 name_zh: "Elastic SIEM 告警分诊"
+description_ar: "نفّذ فرز تنبيهات منهجيًا في Elastic Security SIEM — التصنيف، والأولويات، والتحقيق في التنبيهات باستخدام Kibana واستعلامات ES|QL والبيانات الموحّدة بـ ECS — لدفع تدفقات عمل محللي SOC. استخدمه عند فرز اكتشافات Elastic Security الواردة، أو ترتيب أولويات طابور تنبيهات محلل، أو التحقيق في التنبيهات أثناء عمليات SOC."
 description_zh: "在 Elastic Security SIEM 中通过 Kibana、ES|QL 查询和 ECS 规范化数据对安全告警做系统化分诊：分类、优先级排序和调查，利用 Attack Discovery 和告警详情推动 SOC 分析员工作流。"
 examples_zh:
   - "按分诊流程处理 Elastic Security 里今天积压的高危告警并排出优先级"
   - "写 ES|QL 查询调查这批登录异常告警是否属于真实攻击"
+examples_ar:
+  - "استخدم فرز التنبيهات في Elastic SIEM لهذه المهمة"
+  - "ساعدني في تطبيق فرز التنبيهات في Elastic SIEM على مشروعي الحالي"
 ---
 
 # Performing Alert Triage with Elastic SIEM

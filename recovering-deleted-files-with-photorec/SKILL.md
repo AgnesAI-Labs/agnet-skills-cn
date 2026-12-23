@@ -1,5 +1,6 @@
 ---
 name: "recovering-deleted-files-with-photorec"
+name_ar: "استعادة الملفات المحذوفة باستخدام PhotoRec"
 description: >-
   Recovers deleted files from disk images and storage media using PhotoRec's file signature-based carving engine, which works regardless of file system damage or corruption. Use when recovering deleted or lost files from a forensic disk image, damaged storage device, or corrupted file system during evidence recovery.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - recovering
   - deleted
@@ -17,10 +19,14 @@ examples:
   - Use recovering deleted files with photorec for this task
   - Help me apply recovering deleted files with photorec to my current project
 name_zh: "PhotoRec 删除文件恢复"
+description_ar: "يستعيد الملفات المحذوفة من صور الأقراص ووسائط التخزين باستخدام محرك PhotoRec القائم على استخراج تواقيع الملفات، والذي يعمل بغض النظر عن تلف نظام الملفات أو فساده. استخدمه عند استعادة ملفات محذوفة أو مفقودة من صورة قرص جنائية أو جهاز تخزين تالف أو نظام ملفات فاسد أثناء استعادة الأدلة."
 description_zh: "用基于文件签名的 PhotoRec 从磁盘镜像、U 盘和内存卡中恢复已删除或丢失的文件，即使文件系统损坏或被格式化也能工作，适用于取证证据恢复和误删数据抢救。"
 examples_zh:
   - "这个 U 盘被格式化了，用 PhotoRec 把里面的照片和文档恢复出来"
   - "用 photorec 从这份损坏的磁盘镜像里恢复能识别的文件类型"
+examples_ar:
+  - "استخدم استعادة الملفات المحذوفة باستخدام PhotoRec لهذه المهمة"
+  - "ساعدني في تطبيق استعادة الملفات المحذوفة باستخدام PhotoRec على مشروعي الحالي"
 ---
 
 # Recovering Deleted Files with PhotoRec

@@ -1,5 +1,6 @@
 ---
 name: "rof-review-process"
+name_ar: "عملية المراجعة لـ RoF"
 description: >-
   Use when interpreting Review of Finance desk screening, Screen Reports, double-blind review, top-three-finance-journal referee standards, two-round decision philosophy, Fast-Track timing, and sanctions for undisclosed resubmission or dual submission.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - review
@@ -16,10 +18,14 @@ examples:
   - Use rof review process for this task
   - Help me apply rof review process to my current project
 name_zh: "《Review of Finance》审稿流程"
+description_ar: "استخدمه عند تفسير فرز مكتبي في Review of Finance، وتقارير الفرز (Screen Reports)، والمراجعة مزدوجة التعمية، ومعايير محكمي أفضل ثلاث دوريات تمويل، وفلسفة قرار الجولتين، وتوقيت Fast-Track، والعقوبات على إعادة التقديم غير المعلنة أو التقديم المزدوج."
 description_zh: "解读《Review of Finance》（RoF）的编辑流程：双盲评审、Screen Report 与副主编参与的桌拒筛查、金融前三刊审稿标准、两轮内终审原则、Fast-Track 时间安排，以及未披露重投的处罚。"
 examples_zh:
   - "RoF 的双盲审稿和 Screen Report 桌拒是怎么运作的？"
   - "RoF 的 Fast-Track 和普通投稿在审稿流程上有什么区别？"
+examples_ar:
+  - "استخدم عملية المراجعة لـ RoF لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة لـ RoF على مشروعي الحالي"
 ---
 
 # Review of Finance Review Process

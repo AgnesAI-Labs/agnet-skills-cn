@@ -1,5 +1,6 @@
 ---
 name: "hardening-linux-endpoint-with-cis-benchmark"
+name_ar: "تقوية Linux وفق CIS"
 description: >-
   'Hardens Linux endpoints using CIS Benchmark recommendations for Ubuntu, RHEL, and CentOS to reduce attack surface, enforce security baselines, and meet compliance requirements. Use when deploying new Linux servers, remediating audit findings, or establishing security baselines for Linux infrastructure. Activates for requests involving Linux hardening, CIS benchmarks for Linux, server security baselines, or Linux configuration compliance. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - linux
   - endpoint
@@ -17,10 +19,14 @@ examples:
   - Use hardening linux endpoint with cis benchmark for this task
   - Help me apply hardening linux endpoint with cis benchmark to my current project
 name_zh: "Linux 端点 CIS 基线加固"
+description_ar: "يقوّي نقاط نهاية Linux باستخدام توصيات CIS Benchmark لـ Ubuntu وRHEL وCentOS لتقليل سطح الهجوم وفرض خطوط أساس أمنية وتلبية متطلبات الامتثال. استخدمه عند نشر خوادم Linux جديدة، أو معالجة نتائج التدقيق، أو إنشاء خطوط أساس أمنية لبنية Linux. يُفعّل للطلبات المتعلقة بتقوية Linux، أو معايير CIS لـ Linux، أو خطوط الأساس الأمنية للخوادم، أو امتثال إعدادات Linux."
 description_zh: "依据 CIS Benchmark 对 Ubuntu、RHEL、CentOS 等 Linux 服务器进行安全加固，降低攻击面并满足 PCI DSS、HIPAA、SOC 2 等合规基线，可用 OpenSCAP、CIS-CAT、Ansible 或脚本自动化实施。"
 examples_zh:
   - "用 OpenSCAP 按 CIS Level 1 扫描这台 Ubuntu 服务器，并给出加固脚本"
   - "把 RHEL 的安全基线写成 Ansible playbook，覆盖 SSH、审计日志和内核参数"
+examples_ar:
+  - "استخدم تقوية Linux وفق CIS لهذه المهمة"
+  - "ساعدني في تطبيق تقوية Linux وفق CIS على مشروعي الحالي"
 ---
 # Hardening Linux Endpoint with CIS Benchmark
 

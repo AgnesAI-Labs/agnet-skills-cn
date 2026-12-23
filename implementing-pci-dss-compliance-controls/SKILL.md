@@ -1,5 +1,6 @@
 ---
 name: "implementing-pci-dss-compliance-controls"
+name_ar: "ضوابط الامتثال PCI DSS"
 description: >-
   Implements PCI DSS 4.0.1's 12 requirements across 6 control objectives for organizations that store, process, or transmit cardholder data, including the customized validation approach, enhanced authentication, and continuous monitoring controls introduced by the 51 requirements mandatory since March 2025. Use when scoping a cardholder data environment, building PCI DSS 4.0.1 compliance controls, or preparing for a PCI assessment.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - pci
   - dss
@@ -17,10 +19,14 @@ examples:
   - Use implementing pci dss compliance controls for this task
   - Help me apply implementing pci dss compliance controls to my current project
 name_zh: "PCI DSS 合规控制"
+description_ar: "ينفذ متطلبات PCI DSS 4.0.1 الاثنتي عشرة عبر 6 أهداف تحكم للمؤسسات التي تخزن أو تعالج أو تنقل بيانات حاملي البطاقات، بما في ذلك نهج التحقق المخصص، والمصادقة المعززة، وضوابط المراقبة المستمرة التي أدخلتها 51 متطلبًا إلزاميًا منذ مارس 2025. يُستخدم عند تحديد نطاق بيئة بيانات حاملي البطاقات، أو بناء ضوابط الامتثال لـ PCI DSS 4.0.1، أو التحضير لتقييم PCI."
 description_zh: "按 PCI DSS 4.0.1 的 6 个控制目标下 12 项要求，为存储、处理或传输持卡人数据的组织搭建合规控制，涵盖定制化验证方法、增强认证以及 2025 年 3 月起强制实施的 51 项新增要求。"
 examples_zh:
   - "帮我们圈定持卡人数据环境范围，并对照 PCI DSS 4.0.1 的 12 项要求列出控制差距"
   - "PCI DSS 4.0.1 新增的 51 条要求里，哪些会影响我们的 Web 支付页面？"
+examples_ar:
+  - "استخدم ضوابط الامتثال PCI DSS لهذه المهمة"
+  - "ساعدني في تطبيق ضوابط الامتثال PCI DSS على مشروعي الحالي"
 ---
 # Implementing PCI DSS Compliance Controls
 

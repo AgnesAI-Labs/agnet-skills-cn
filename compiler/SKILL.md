@@ -1,5 +1,6 @@
 ---
 name: ara-compiler
+name_ar: "مُجمِّع أبحاث"
 description: >-
   Compiles any research input — PDF papers, GitHub repositories, experiment
   logs, code directories, or raw notes — into a complete Agent-Native Research
@@ -14,6 +15,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ara
   - research artifacts
@@ -25,11 +27,15 @@ examples:
   - Use ara compiler for this task
   - Help me apply ara compiler to my current project
 name_zh: "ARA 研究知识编译"
+description_ar: "يجمع أي مدخل بحثي — أوراق PDF، أو مستودعات GitHub، أو سجلات التجارب، أو أدلة الكود، أو الملاحظات الخام — في Research Artifact وكيل أصلي (ARA) كامل بطبقة معرفية (ادعاءات، مفاهيم، استدلالات إرشادية)، وطبقة مادية (إعدادات، هيكل كود)، ورسم استكشاف، وأدلة موثقة. استخدمه عند إدخال ورقة أو قاعدة كود في حزمة معرفة منظمة قابلة للتنفيذ آلياً، أو بناء ARA من الصفر، أو تحويل مخرجات البحث إلى شكل قابل للتكذيب يمكن للوكيل اجتيازه."
 description_zh: >-
   把 PDF 论文、GitHub 仓库、实验日志、代码目录或原始笔记等任意研究输入，编译成完整的 Agent-Native Research Artifact，包含认知层、物理层、探索图和带出处的证据。
 examples_zh:
   - "把这篇 arXiv 论文编译成一个 ARA 研究制品"
   - "把这个 GitHub 仓库转成可供智能体查阅的研究知识包"
+examples_ar:
+  - "استخدم مُجمِّع أبحاث لهذه المهمة"
+  - "ساعدني في تطبيق مُجمِّع أبحاث على مشروعي الحالي"
 ---
 
 # Universal ARA Compiler

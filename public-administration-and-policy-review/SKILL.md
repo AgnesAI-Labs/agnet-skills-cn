@@ -1,5 +1,6 @@
 ---
 name: "public-administration-and-policy-review"
+name_ar: "مراجعة الإدارة العامة والسياسة العامة"
 description: >-
   Use when targeting 《公共管理与政策评论》(Public Administration and Policy Review — 中国人民大学主办的公共管理与政策双月刊, 匿名评阅) or deciding whether a Chinese public-administration/policy manuscript fits this journal. Encodes the journal's fit, framing, abstract house style, anonymous-review rules, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - public
   - administration
@@ -17,10 +19,14 @@ examples:
   - Use public administration and policy review for this task
   - Help me apply public administration and policy review to my current project
 name_zh: "《公共管理与政策评论》投稿定位"
+description_ar: "استخدمه عند استهداف مجلة 《公共管理与政策评论》(Public Administration and Policy Review — مجلة تصدر كل شهرين في الإدارة العامة والسياسة العامة، تنشرها جامعة رنمين الصينية، بمراجعة مجهولة) أو عند تقرير ما إذا كانت مخطوطة صينية في الإدارة العامة/السياسة العامة تناسب هذه المجلة. يرمّز ملاءمة المجلة وتأطيرها وأسلوب الملخص المعتمد وقواعد المراجعة المجهولة وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "判断中文公共管理与政策研究是否契合《公共管理与政策评论》（中国人民大学主办的双月刊，匿名评阅）：覆盖政策设计、执行与评估，政府治理、公共服务、数字治理、应急管理与基层治理，兼收政策评估、案例比较、调查、文本分析和混合方法。技能讲清刊物偏好、摘要与作者—年代参考文献体例、约 1–2 万字篇幅和改投方向。"
 examples_zh:
   - "我这篇基层治理案例分析适不适合投《公共管理与政策评论》，帮我评估问题意识和方法匹配度"
   - "帮我把这篇公共政策评估稿按《公共管理与政策评论》的摘要和参考文献体例改一遍"
+examples_ar:
+  - "استخدم مراجعة الإدارة العامة والسياسة العامة لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة الإدارة العامة والسياسة العامة على مشروعي الحالي"
 ---
 
 # 《公共管理与政策评论》投稿（public-administration-and-policy-review）

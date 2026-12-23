@@ -1,5 +1,6 @@
 ---
 name: "rt-submission-readiness"
+name_ar: "جهوزية التقديم"
 description: >-
   Use when an author is one revision away from submitting to a named journal or conference and wants the full pre-submission polish on the actual manuscript (.tex/.md/.docx/.pdf) — a deterministic preflight against the venue's verified rules (limits, anonymization, required statements, citations, exhibits, numbers, placeholders), the nine-dimension readiness scorecard, the venue-calibrated referee panel, a claim-to-evidence polish, the cover letter and statements the venue requires, and a re-run that shows what changed.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - submission
@@ -16,10 +18,14 @@ examples:
   - Use rt submission readiness for this task
   - Help me apply rt submission readiness to my current project
 name_zh: "投稿准备度检查"
+description_ar: "يُستخدم عندما يكون المؤلف على بعد تنقيح واحد من التقديم إلى مجلة أو مؤتمر محدد ويريد صقل ما قبل التقديم الكامل على المخطوطة الفعلية (.tex/.md/.docx/.pdf) — فحص أولي حتمي مقابل قواعد المكان المتحقق منها (الحدود، التجهيل، التصريحات المطلوبة، الاستشهادات، الجداول، الأرقام، العناصر النائبة)، وبطاقة درجات الجهوزية ذات الأبعاد التسعة، ولجنة محكمين معايرة للمكان، وصقل الادعاء إلى الأدلة، وخطاب الغلاف والتصريحات التي يطلبها المكان، وإعادة تشغيل تُظهر ما تغيّر."
 description_zh: "距离投稿只差一轮修改时，对真实稿件文件做完整提交前打磨：按目标期刊已核实规则做确定性预检、九维准备度评分卡、期刊校准的审稿面板、主张与证据打磨，并生成所需投稿信和声明。"
 examples_zh:
   - "下周就要投了，帮我在这份稿子上跑一遍投稿准备度检查"
   - "帮我按目标会议规则预检稿件，并生成需要的投稿信和声明"
+examples_ar:
+  - "استخدم جهوزية التقديم لهذه المهمة"
+  - "ساعدني في تطبيق جهوزية التقديم على مشروعي الحالي"
 ---
 
 # Submission Readiness — the pre-submission pipeline (rt-submission-readiness)

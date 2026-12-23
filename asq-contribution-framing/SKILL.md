@@ -1,5 +1,6 @@
 ---
 name: "asq-contribution-framing"
+name_ar: "تأطير المساهمة في ASQ"
 description: >-
   Use when sharpening the theoretical contribution and the "so what" for an Administrative Science Quarterly (ASQ) manuscript once results exist. Frames the contribution; it does not develop the underlying theory or run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use asq contribution framing for this task
   - Help me apply asq contribution framing to my current project
 name_zh: "《Administrative Science Quarterly》贡献凝练"
+description_ar: "يُستخدم عند شحذ المساهمة النظرية و«وماذا في ذلك» لمخطوطة Administrative Science Quarterly (ASQ) بعد وجود النتائج. يؤطر المساهمة؛ ولا يطوّر النظرية الأساسية أو يجري التحليل."
 description_zh: "在结果已定后帮助 Administrative Science Quarterly 稿件凝练理论贡献与“所以呢”的论证，围绕意外发现和机制说明研究如何改变组织理论的问题设定，不负责发展理论或跑分析。"
 examples_zh:
   - "我的 ASQ 稿子结果有了，但说不清理论贡献，帮我凝练贡献陈述"
   - "审稿人说 findings interesting 但 theoretical contribution 不够，引言和讨论怎么改？"
+examples_ar:
+  - "استخدم تأطير المساهمة في ASQ لهذه المهمة"
+  - "ساعدني في تطبيق تأطير المساهمة في ASQ على مشروعي الحالي"
 ---
 
 # Contribution Framing (asq-contribution-framing)

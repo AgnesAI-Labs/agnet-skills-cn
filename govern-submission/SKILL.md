@@ -1,5 +1,6 @@
 ---
 name: "govern-submission"
+name_ar: "التقديم لمجلة Governance"
 description: >-
   Use when running the final pre-submission preflight for a Governance: An International Journal of Policy, Administration, and Institutions manuscript on the Wiley submission system — double-blind anonymization plus separate title page, the ≤ 9,000-word cap, ~150-word abstract, the Data Availability Statement, ORCID, and scope self-check. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use govern submission for this task
   - Help me apply govern submission to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》投稿检查"
+description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لمخطوطة في مجلة Governance: An International Journal of Policy, Administration, and Institutions على نظام تقديم Wiley — إخفاء الهوية المزدوج مع صفحة عنوان منفصلة، والحد الأقصى ≤ 9,000 كلمة، وملخص من ~150 كلمة، وبيان توفر البيانات، وORCID، وفحص النطاق الذاتي. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 Wiley 投稿系统提交 Governance 稿件前做最终核对：双盲匿名与单独标题页、正文不超过 9000 词、约 150 词摘要、数据可用性声明、ORCID 以及期刊范围自查，帮助避免格式退稿；不负责撰写内容。"
 examples_zh:
   - "明天要投 Governance，帮我检查匿名化、9000 字上限和摘要长度是否合规"
   - "Wiley 系统提交 Governance 时，标题页和 Data Availability Statement 该怎么处理？"
+examples_ar:
+  - "استخدم التقديم لمجلة Governance لهذه المهمة"
+  - "ساعدني في تطبيق التقديم لمجلة Governance على مشروعي الحالي"
 ---
 
 # Submission Preflight (govern-submission)

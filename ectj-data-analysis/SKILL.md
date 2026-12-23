@@ -1,5 +1,6 @@
 ---
 name: "ectj-data-analysis"
+name_ar: "تحليل بيانات Econometrics Journal"
 description: >-
   Use when designing or auditing The Econometrics Journal (EctJ) Monte Carlo simulations, empirical applications, estimator comparisons, robustness checks, computation, seeds, and applied-value evidence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - data
@@ -16,10 +18,14 @@ examples:
   - Use ectj data analysis for this task
   - Help me apply ectj data analysis to my current project
 name_zh: "《The Econometrics Journal》数据分析"
+description_ar: "استخدمها عند تصميم أو تدقيق محاكيات مونتي كارلو، والتطبيقات التجريبية، ومقارنات المقدّرات، وفحوص المتانة، والحوسبة، والبذور، وأدلة القيمة التطبيقية لـ The Econometrics Journal (EctJ)."
 description_zh: "设计与审查 The Econometrics Journal 投稿中的 Monte Carlo 模拟、实证应用、估计量比较、稳健性检验和计算复现细节：公开种子、软件版本与运行时间，并展示新方法如何改变实际应用结论。"
 examples_zh:
   - "帮我审计这篇 EctJ 稿件的 Monte Carlo 设计，看有没有和理论假设对齐"
   - "我的计量方法论文只有模拟没有实证，按 The Econometrics Journal 要求该怎么补一个实证应用"
+examples_ar:
+  - "استخدم تحليل بيانات Econometrics Journal لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Data Analysis

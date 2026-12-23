@@ -1,5 +1,6 @@
 ---
 name: "kidney-international"
+name_ar: "ملاءمة النشر في Kidney International"
 description: >-
   Use when targeting Kidney International or deciding whether a nephrology or hypertension clinical/translational study fits this venue. Encodes the journal's fit with a global ISN perspective, the evidence and mechanistic bar, reporting-guideline and registration requirements, ISN house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - kidney
   - international
@@ -15,10 +17,14 @@ examples:
   - Use kidney international for this task
   - Help me apply kidney international to my current project
 name_zh: "《Kidney International》选刊定位"
+description_ar: "استخدمها عند الاستهداف بـ Kidney International أو عند تقرير ما إذا كانت دراسة سريرية/انتقالية في أمراض الكلى أو ارتفاع ضغط الدم تناسب هذا المنتدى. ترمّز ملاءمة المجلة بمنظور ISN العالمي، ومعيار الأدلة والآليات، ومتطلبات إرشادات الإبلاغ والتسجيل، وأسلوب ISN، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض الأولي. أداة لملاءمة المنتدى فقط، وليست نصيحة سريرية."
 description_zh: "评估肾脏病学或高血压临床与转化研究是否适合投向国际肾脏病学会旗舰刊 Kidney International，考量其全球视野、证据与机制门槛、报告规范与注册要求、学会体例及高频桌拒情形。仅作选刊参考，不构成临床建议。"
 examples_zh:
   - "我这个透析队列研究适不适合投 Kidney International"
   - "帮我按 Kidney International 的全球视角和机制门槛评估这篇高血压论文"
+examples_ar:
+  - "استخدم ملاءمة النشر في Kidney International لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة النشر في Kidney International على مشروعي الحالي"
 ---
 
 # Kidney International (kidney-international)

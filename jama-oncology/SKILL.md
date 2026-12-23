@@ -1,5 +1,6 @@
 ---
 name: "jama-oncology"
+name_ar: "JAMA Oncology"
 description: >-
   Use when targeting JAMA Oncology or deciding whether a clinical-oncology study fits this venue. Encodes the journal's fit, the cancer-trial and outcomes-research evidence bar, reporting-guideline and trial-registration requirements, JAMA Network house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - oncology
@@ -15,10 +17,14 @@ examples:
   - Use jama oncology for this task
   - Help me apply jama oncology to my current project
 name_zh: "《JAMA Oncology》期刊匹配"
+description_ar: "يُستخدم عند استهداف JAMA Oncology أو تقرير ما إذا كانت دراسة أورام سريرية تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار أدلة تجارب السرطان وأبحاث النتائج ومتطلبات إرشادات الإبلاغ وتسجيل التجارب وأسلوب JAMA Network وإعادة التحقق الرسمي من التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنصة فقط، وليست استشارة سريرية."
 description_zh: "评估肿瘤学临床与转化研究是否适合投向 JAMA Oncology，涵盖栏目定位、癌症试验与结局研究证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "这篇肿瘤免疫治疗的随机试验，帮我评估投 JAMA Oncology 的匹配度"
   - "对照 JAMA Oncology 的证据和报告要求，检查我的稿件还缺什么"
+examples_ar:
+  - "استخدم JAMA Oncology لهذه المهمة"
+  - "ساعدني في تطبيق JAMA Oncology على مشروعي الحالي"
 ---
 
 # JAMA Oncology (jama-oncology)

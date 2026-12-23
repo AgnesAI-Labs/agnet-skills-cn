@@ -1,5 +1,6 @@
 ---
 name: "performing-oauth-scope-minimization-review"
+name_ar: "مراجعة تقليل نطاقات OAuth"
 description: >-
   'Performs OAuth 2.0 scope minimization review to identify over-permissioned third-party application integrations, excessive API scopes, unused token grants, and risky OAuth consent patterns across identity providers and SaaS platforms. Activates for requests involving OAuth scope audit, API permission review, third-party app risk assessment, or consent grant minimization. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - oauth
   - scope
@@ -17,10 +19,14 @@ examples:
   - Use performing oauth scope minimization review for this task
   - Help me apply performing oauth scope minimization review to my current project
 name_zh: "OAuth 权限范围最小化审查"
+description_ar: "ينفّذ مراجعة تقليل نطاق OAuth 2.0 لتحديد عمليات دمج تطبيقات الطرف الثالث المفرطة الصلاحيات، ونطاقات API المفرطة، ومنح الرموز غير المستخدمة، وأنماط الموافقة الخطرة في OAuth عبر مزودي الهوية ومنصات SaaS. يُفعَّل للطلبات المتعلقة بتدقيق نطاقات OAuth، أو مراجعة أذونات API، أو تقييم مخاطر تطبيقات الطرف الثالث، أو تقليل منح الموافقة."
 description_zh: "审查 OAuth 2.0 第三方应用授权，识别过度授权、冗余 API scope、闲置 token 授权和风险同意模式，覆盖主流身份提供商与 SaaS 平台，用于权限最小化和合规审计。"
 examples_zh:
   - "盘一下我们 Okta 里第三方应用拿了哪些 OAuth scope，哪些明显过大"
   - "清理已离职员工遗留的 OAuth 授权和影子 IT 应用的 API 权限"
+examples_ar:
+  - "استخدم مراجعة تقليل نطاقات OAuth لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة تقليل نطاقات OAuth على مشروعي الحالي"
 ---
 
 # Performing OAuth Scope Minimization Review

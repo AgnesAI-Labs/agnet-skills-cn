@@ -1,5 +1,6 @@
 ---
 name: wasm
+name_ar: "تقنية WebAssembly (WASM)"
 description: >-
   Compile Rust, C/C++, Go, or AssemblyScript to WebAssembly (WASM) for
   near-native performance in browsers, edge functions, and serverless runtimes.
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - webassembly
   - performance
@@ -23,11 +25,15 @@ examples:
   - Use wasm for this task
   - Help me apply wasm to my current project
 name_zh: "WebAssembly 编译开发"
+description_ar: "ترجم Rust أو C/C++ أو Go أو AssemblyScript إلى WebAssembly (WASM) لأداء قريب من الأصلي في المتصفحات ودوال الحافة وبيئات التشغيل عديمة الخوادم. يُستخدم عندما يطلب المستخدم ترجمة كود إلى WASM، أو تسريع مهمة متصفح كثيفة المعالج (معالجة الصور/الفيديو، الترميزات، الفيزياء، التشفير)، أو تشغيل WASM خارج المتصفح عبر WASI، أو نشر وحدة WASM إلى Cloudflare Workers أو Fastly Compute."
 description_zh: >-
   把 Rust、C/C++、Go 或 AssemblyScript 编译成 WebAssembly，用于浏览器、边缘函数和无服务器运行时的近原生性能场景，也支持用 WASI 在浏览器外运行。
 examples_zh:
   - "浏览器里的图片滤镜用 JavaScript 太慢了，帮我改写成 Rust 编译成 WASM"
   - "想用 WASI 在 Node 后端和 Cloudflare Worker 里复用同一份 WASM 校验模块"
+examples_ar:
+  - "استخدم تقنية WebAssembly (WASM) لهذه المهمة"
+  - "ساعدني في تطبيق تقنية WebAssembly (WASM) على مشروعي الحالي"
 ---
 
 # WebAssembly (WASM)

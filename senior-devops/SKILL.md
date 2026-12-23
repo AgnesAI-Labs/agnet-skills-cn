@@ -1,5 +1,6 @@
 ---
 name: senior-devops
+name_ar: "مهندس DevOps الأول"
 description: >-
   Set up CI/CD pipelines, infrastructure as code, containers and deployments on
   AWS, GCP or Azure. Use whenever the user needs a build or deploy pipeline,
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - senior
   - devops
@@ -17,11 +19,15 @@ examples:
   - Use senior devops for this task
   - Help me apply senior devops to my current project
 name_zh: "资深 DevOps 工程师"
+description_ar: "إعداد خطوط CI/CD، والبنية التحتية ككود، والحاويات، وعمليات النشر على AWS أو GCP أو Azure. يُستخدم كلما احتاج المستخدم خط بناء أو نشر، أو Terraform، أو Dockerfile، أو إدارة إصدار إلى السحابة."
 description_zh: >-
   搭建 CI/CD 流水线、基础设施即代码、容器和云上部署，覆盖 GitHub Actions、CircleCI、Terraform/OpenTofu、Docker 以及蓝绿和滚动发布方案。
 examples_zh:
   - "帮我为这个项目生成 GitHub Actions 构建测试和部署流水线"
   - "用 Terraform 写一个 AWS ECS 服务模块，并给出蓝绿发布和回滚步骤"
+examples_ar:
+  - "استخدم مهندس DevOps الأول لهذه المهمة"
+  - "ساعدني في تطبيق مهندس DevOps الأول على مشروعي الحالي"
 ---
 
 # Senior Devops

@@ -1,5 +1,6 @@
 ---
 name: "acr-workflow"
+name_ar: "سير عمل ACR"
 description: >-
   Use when deciding which acr-* sub-skill to invoke next, or when sequencing manuscript work from fit positioning through rebuttal for 《会计研究》 (Accounting Research). Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use acr workflow for this task
   - Help me apply acr workflow to my current project
 name_zh: "《会计研究》投稿流程"
+description_ar: "يُستخدم عند تقرير أي مهارة فرعية acr-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من تحديد الملاءمة حتى الرد لمجلة Accounting Research. يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "《会计研究》投稿工作的路由器：根据当前症状（会计还是金融定位、选题缺贡献、文献没进脉络、识别不过关、缺机制或稳健性、准备投稿等）判断下一个应调用的 acr-* 子技能，不替代各专用技能本身。"
 examples_zh:
   - "我的《会计研究》稿子现在不知道该先改哪里，帮我看看下一步用哪个技能"
   - "收到《会计研究》R&R 了，整个修改流程该怎么排？"
+examples_ar:
+  - "استخدم سير عمل ACR لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ACR على مشروعي الحالي"
 ---
 
 # 《会计研究》工作流（acr-workflow）

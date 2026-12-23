@@ -1,17 +1,23 @@
 ---
 name: premium-frontend-ui
+name_ar: "واجهة أمامية راقية"
 name_zh: "高端前端体验"
+description_ar: "دليل شامل لـ GitHub Copilot لصناعة تجارب ويب غامرة وعالية الأداء بحركة وخطوط طباعية وحرفية معمارية متقدمة."
 description: A comprehensive guide for GitHub Copilot to craft immersive, high-performance web experiences with advanced motion, typography, and architectural craftsmanship.
 description_zh: "打造沉浸式、高性能的 Web 体验：高级动效、字体排印与架构工艺，超出会跑的 HTML/CSS，目标是构建沉浸式数字环境。做品质感前端时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Craft an immersive hero section"
   - "Upgrade the typography and motion design"
 examples_zh:
   - "做一个有沉浸感的首屏"
   - "把字体和动效的品质感提上来"
+examples_ar:
+  - "اصنع قسمًا رئيسيًا غامرًا"
+  - "حسّن الخطوط الطباعية وتصميم الحركة"
 author: Utkarsh Patrikar
 version: 1.0.0
 tags:

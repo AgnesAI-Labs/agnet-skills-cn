@@ -1,5 +1,6 @@
 ---
 name: "telnyx-webrtc-client-flutter"
+name_ar: "عميل WebRTC — Flutter"
 description: >-
   Build cross-platform VoIP calling apps with Flutter using Telnyx WebRTC SDK. Covers authentication, making/receiving calls, push notifications (FCM + APNS), call quality metrics, and AI Agent integration. Works on Android, iOS, and Web.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -17,10 +19,14 @@ examples:
   - Use telnyx webrtc client flutter for this task
   - Help me apply telnyx webrtc client flutter to my current project
 name_zh: "Telnyx WebRTC Flutter 客户端"
+description_ar: "ابنِ تطبيقات اتصال VoIP متعددة المنصات بـ Flutter باستخدام Telnyx WebRTC SDK. يغطي المصادقة، وإجراء/استقبال المكالمات، وإشعارات الدفع (FCM + APNS)، ومقاييس جودة المكالمة، وتكامل AI Agent. يعمل على Android وiOS والويب."
 description_zh: "基于 telnyx_webrtc Flutter 插件构建跨平台 VoIP 应用（Android、iOS、Web），涉及登录认证、收发呼叫、FCM 与 APNS 推送、通话质量指标和 AI Agent 接入。"
 examples_zh:
   - "用 Flutter 和 telnyx_webrtc 插件实现跨平台 VoIP 呼叫"
   - "Flutter 里怎么配置 APNS 和 FCM 推送并接入 AI Agent"
+examples_ar:
+  - "استخدم عميل WebRTC — Flutter لهذه المهمة"
+  - "ساعدني في تطبيق عميل WebRTC — Flutter على مشروعي الحالي"
 ---
 
 # Telnyx WebRTC - Flutter SDK

@@ -1,5 +1,6 @@
 ---
 name: "icdm-artifact-evaluation"
+name_ar: "تقييم مواد ICDM"
 description: >-
   Use when packaging code, data, and logs for an ICDM (IEEE International Conference on Data Mining) paper - building the anonymized, history-scrubbed repository that the PDF must cite for a triple-blind Research Track submission, how the single-blind Applied Track changes what may be revealed, and the smoke checks that make an ICDM artifact reviewer-usable.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use icdm artifact evaluation for this task
   - Help me apply icdm artifact evaluation to my current project
 name_zh: "ICDM 产物评估"
+description_ar: "استخدمه عند تعبئة الكود والبيانات والسجلات لورقة ICDM (IEEE International Conference on Data Mining) - بناء المستودع المجهول المنقّى من السجل الذي يجب أن يستشهد به PDF لتقديم ثلاثي التعمية في مسار الأبحاث، وكيف يغيّر المسار التطبيقي أحادي التعمية ما يمكن كشفه، وفحوص الدخان التي تجعل مادة ICDM قابلة للاستخدام من المراجع."
 description_zh: "打包 ICDM 论文的代码、数据与日志：为三盲的研究赛道构建必须被 PDF 引用的匿名且清除历史记录的仓库，说明单盲的应用赛道可公开哪些内容，并做好让 ICDM 审稿人真正可用起来的冒烟检查。"
 examples_zh:
   - "帮我准备 ICDM 研究赛道要引用的匿名代码仓库，清掉提交历史里的作者信息"
   - "ICDM 应用赛道是单盲，我的仓库和演示链接可以公开到什么程度？"
+examples_ar:
+  - "استخدم تقييم مواد ICDM لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد ICDM على مشروعي الحالي"
 ---
 
 # ICDM Artifact Evaluation

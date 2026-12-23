@@ -1,5 +1,6 @@
 ---
 name: "auditing-tls-certificate-transparency-logs"
+name_ar: "تدقيق سجلات شفافية شهادات TLS"
 description: >-
   'Monitors Certificate Transparency (CT) logs to detect unauthorized certificate issuance, discover subdomains via CT data, and alert on suspicious certificate activity for owned domains. Uses the crt.sh API and direct CT log querying based on RFC 6962 to build continuous monitoring pipelines that catch rogue certificates, track CA behavior, and map the external attack surface. Activates for requests involving certificate transparency monitoring, CT log auditing, subdomain discovery via certificates, or certificate issuance alerting. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - tls
   - certificate
@@ -17,10 +19,14 @@ examples:
   - Use auditing tls certificate transparency logs for this task
   - Help me apply auditing tls certificate transparency logs to my current project
 name_zh: "证书透明度日志审计"
+description_ar: "يراقب سجلات Certificate Transparency (CT) لاكتشاف إصدار الشهادات غير المصرح به واكتشاف النطاقات الفرعية عبر بيانات CT والتنبيه على نشاط الشهادات المشبوه للنطاقات المملوكة. يستخدم crt.sh API والاستعلام المباشر عن سجلات CT وفق RFC 6962 لبناء خطوط مراقبة مستمرة تلتقط الشهادات المارقة وتتبع سلوك CA وترسم سطح الهجوم الخارجي. يُفعَّل مع الطلبات المتعلقة بمراقبة شفافية الشهادات أو تدقيق سجلات CT أو اكتشاف النطاقات الفرعية عبر الشهادات أو التنبيه على إصدار الشهادات."
 description_zh: "持续监测证书透明度（CT）日志以发现自有域名的未授权证书签发、来自 CT 数据的子域名和可疑证书活动，基于 crt.sh API 与 RFC 6962 直接查询 CT 日志构建监控流水线，捕获流氓证书、跟踪 CA 行为并测绘外部攻击面。"
 examples_zh:
   - "搭一个 CT 日志监控，我们域名一有陌生 CA 签发证书就告警"
   - "从 CT 日志里发现我们域名下还没记录的子域名并核对 DNS"
+examples_ar:
+  - "استخدم تدقيق سجلات شفافية شهادات TLS لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق سجلات شفافية شهادات TLS على مشروعي الحالي"
 ---
 # Auditing TLS Certificate Transparency Logs
 

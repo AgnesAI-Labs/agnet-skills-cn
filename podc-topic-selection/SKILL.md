@@ -1,5 +1,6 @@
 ---
 name: "podc-topic-selection"
+name_ar: "اختيار موضوع PODC"
 description: >-
   Use when deciding whether a distributed-computing result belongs at ACM PODC or should be routed to DISC, SPAA, OPODIS/SIROCCO/SSS, STOC/FOCS/SODA, a systems venue (ICDCS/DSN/OSDI/NSDI), a blockchain-theory venue (AFT/FC), or a journal (JACM / Distributed Computing) — and how to avoid the PODC-vs-PODS naming trap by reasoning about the distributed model and the cost measure.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use podc topic selection for this task
   - Help me apply podc topic selection to my current project
 name_zh: "PODC 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كانت نتيجة الحوسبة الموزعة تنتمي إلى ACM PODC أو يجب توجيهها إلى DISC أو SPAA أو OPODIS/SIROCCO/SSS أو STOC/FOCS/SODA أو ملتقى أنظمة (ICDCS/DSN/OSDI/NSDI) أو ملتقى نظرية البلوكشين (AFT/FC) أو مجلة (JACM / Distributed Computing) — وكيف تتجنب فخ تسمية PODC مقابل PODS بالاستدلال على النموذج الموزع ومقياس التكلفة."
 description_zh: "判断一项分布式计算成果该投 ACM PODC，还是转向 DISC、SPAA、OPODIS/SIROCCO/SSS、STOC/FOCS/SODA、系统会议、区块链理论会议或 JACM/Distributed Computing 期刊，并避开 PODC 与 PODS 混淆的陷阱。"
 examples_zh:
   - "我的分布式一致性结果适合投 PODC 还是 DISC？"
   - "PODC 和 PODS 到底有什么区别，我这篇该投哪个？"
+examples_ar:
+  - "استخدم اختيار موضوع PODC لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع PODC على مشروعي الحالي"
 ---
 
 # PODC Topic Selection

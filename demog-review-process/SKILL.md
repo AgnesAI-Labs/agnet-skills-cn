@@ -1,5 +1,6 @@
 ---
 name: "demog-review-process"
+name_ar: "عملية مراجعة الديموغرافيا"
 description: >-
   Use to understand how Demography (PAA / Duke University Press) evaluates a manuscript — double-blind review, pre-review/desk screening by the Editor or a Deputy Editor, the role of topic-area Deputy Editors, and the grounds for desk rejection (inappropriate fit or unlikely to receive favorable reviews). Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - review
@@ -16,10 +18,14 @@ examples:
   - Use demog review process for this task
   - Help me apply demog review process to my current project
 name_zh: "《Demography》审稿流程"
+description_ar: "استخدمها لفهم كيفية تقييم Demography (PAA / Duke University Press) للمخطوطة — المراجعة المزدوجة التعمية، والفحص الأولي/المكتبي من المحرر أو نائب المحرر، ودور نواب المحررين حسب مجال الموضوع، وأسباب الرفض المكتبي (عدم ملاءمة النطاق أو احتمال عدم تلقي مراجعات إيجابية). تضبط التوقعات وتصوغ الورقة لتجاوز المراجعة ولا تتواصل مع المحررين."
 description_zh: "说明《Demography》如何评估稿件：双盲评审、编辑或副主编的预审初筛、分领域副主编的角色，以及因选题不契合或难以获得有利评审而桌拒的常见理由。帮助投稿前预判退稿风险、理解决定信并按双盲要求匿名化。"
 examples_zh:
   - "投 Demography 前帮我评估有没有被 desk reject 的风险"
   - "Demography 的双盲和副主编预审流程是怎样的，怎么匿名才稳妥？"
+examples_ar:
+  - "استخدم عملية مراجعة الديموغرافيا لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة الديموغرافيا على مشروعي الحالي"
 ---
 
 # Review Process (demog-review-process)

@@ -1,5 +1,6 @@
 ---
 name: statistical-power
+name_ar: "القوة الإحصائية"
 description: >-
   Calculates sample sizes and statistical power for study planning. Applies when
   someone asks "how many subjects/samples/replicates do I need", wants an a
@@ -19,6 +20,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - statistical
   - power
@@ -26,11 +28,15 @@ examples:
   - Use statistical power for this task
   - Help me apply statistical power to my current project
 name_zh: "统计功效与样本量"
+description_ar: "يحسب أحجام العينات والقوة الإحصائية لتخطيط الدراسة. ينطبق عندما يسأل أحد \"كم موضوعًا/عينة/تكرارًا أحتاج\"، أو يريد تحليل قوة مسبقًا، أو أقل أثر قابل للاكتشاف (MDE)، أو منحنى قوة، أو يحتاج إلى تبرير حجم عينة لمنحة أو بروتوكول IRB أو تسجيل مسبق. يغطي القوة بالصيغة المغلقة لاختبارات t وANOVA والنسب والارتباطات وكاي المربع والانحدار، إضافة إلى القوة بالمحاكاة (مونت كارلو) للتصاميم المعقدة — الانحدار اللوجستي/بواسون، والنماذج المختلطة، والتجارب العشوائية العنقودية، والبقاء، والتفاعلات. يتعامل أيضًا مع الطلبات التي تذكر فقط حجم أثر أو alpha أو \"قوة 80%\" دون ذكر \"تحليل القوة\" صراحة. لتخطيط الدراسة (العشوائية، والتكتيل، والعوملي/DOE، والتبادل، والتصاميم التسلسلية) استخدم experimental-design؛ ولتحليل البيانات المجمّعة والإبلاغ عنها استخدم statistical-analysis."
 description_zh: >-
   为研究规划计算所需样本量和统计功效，支持先验功效分析、最小可检测效应、功效曲线，涵盖 t 检验、方差分析、比例、相关、卡方、回归的闭式计算以及复杂设计的蒙特卡洛模拟，可用于基金申请、伦理审查和预注册。
 examples_zh:
   - "我准备做两独立样本 t 检验，检测中等效应需要多少受试者"
   - "帮我算一下这个实验的最小可检测效应，并画出功效曲线"
+examples_ar:
+  - "استخدم القوة الإحصائية لهذه المهمة"
+  - "ساعدني في تطبيق القوة الإحصائية على مشروعي الحالي"
 ---
 
 # Statistical Power & Sample Size

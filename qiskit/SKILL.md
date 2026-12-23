@@ -1,5 +1,6 @@
 ---
 name: qiskit
+name_ar: "Qiskit"
 description: >-
   Builds, simulates, transpiles, and executes quantum circuits with Qiskit and
   IBM Quantum Runtime. Use for Qiskit 2.x circuits and operators, V2 Sampler or
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qiskit
 examples:
   - Use qiskit for this task
   - Help me apply qiskit to my current project
 name_zh: "Qiskit 量子计算"
+description_ar: "يبني ويحاكي ويركب وينفذ الدوائر الكمومية بـ Qiskit وIBM Quantum Runtime. استخدمها لدوائر ومؤثرات Qiskit 2.x وأوليات V2 Sampler أو Estimator والترجمة المراعية للهدف والمحاكاة المحلية أو الصاخبة وتنفيذ IBM QPU وجلسات أو دفعات Runtime وتخفيف الأخطاء وحزم منظومة Qiskit."
 description_zh: >-
   使用 Qiskit 2.x 构建、模拟、转译和执行量子电路，覆盖 V2 Sampler 与 Estimator 原语、面向目标硬件的转译、本地噪声模拟、IBM QPU 运行以及误差缓解。
 examples_zh:
   - "用 Qiskit 写一个 Bell 态电路，并在本地模拟器上测采样结果"
   - "把这段电路转译成 IBM QPU 支持的 ISA 电路，再提交 Estimator 任务"
+examples_ar:
+  - "استخدم Qiskit لهذه المهمة"
+  - "ساعدني في تطبيق Qiskit على مشروعي الحالي"
 ---
 
 # Qiskit

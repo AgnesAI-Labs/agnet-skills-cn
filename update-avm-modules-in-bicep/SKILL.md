@@ -1,17 +1,23 @@
 ---
 name: update-avm-modules-in-bicep
+name_ar: "تحديث وحدات AVM في Bicep"
 name_zh: "Bicep AVM 升级"
+description_ar: "حدّث Azure Verified Modules (AVM) إلى أحدث الإصدارات في ملفات Bicep."
 description: Update Azure Verified Modules (AVM) to latest versions in Bicep files.
 description_zh: "把 Bicep 文件中的 Azure Verified Modules（AVM）更新到最新版本，仅限非破坏性变更，输出最终表格与摘要。要升级 AVM 模块版本时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Update the AVM modules in this Bicep file"
   - "Bump our AVM references to latest"
 examples_zh:
   - "更新这个 Bicep 文件里的 AVM 模块"
   - "把我们引用的 AVM 升到最新版"
+examples_ar:
+  - "حدّث وحدات AVM في ملف Bicep هذا"
+  - "ارفع مراجع AVM لدينا إلى الأحدث"
 author: GitHub
 version: 1.0.0
 tags:

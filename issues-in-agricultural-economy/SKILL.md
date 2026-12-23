@@ -1,5 +1,6 @@
 ---
 name: "issues-in-agricultural-economy"
+name_ar: "النشر في مجلة قضايا الاقتصاد الزراعي"
 description: >-
   Use when targeting 《农业经济问题》(Issues in Agricultural Economy — 中国农业经济学会与中国农业科学院农业经济与发展研究所主办、农业农村部主管的农经综合月刊, 1980 年创刊, 双向匿名、收审稿费, iaecn.cn 投稿) or deciding whether a Chinese 三农/农经 manuscript fits this venue. Encodes the journal's fit, framing, fee/review policy, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - issues
   - agricultural
@@ -16,10 +18,14 @@ examples:
   - Use issues in agricultural economy for this task
   - Help me apply issues in agricultural economy to my current project
 name_zh: "《农业经济问题》投稿定位"
+description_ar: "يُستخدم عند استهداف «قضايا الاقتصاد الزراعي»(Issues in Agricultural Economy — مجلة شهرية شاملة للاقتصاد الزراعي تصدرها الجمعية الصينية للاقتصاد الزراعي ومعهد الاقتصاد والتنمية الزراعية بأكاديمية العلوم الزراعية الصينية، بإشراف وزارة الزراعة والشؤون الريفية، تأسست 1980، مراجعة مجهولة مزدوجة، رسوم تقديم ومراجعة، التقديم عبر iaecn.cn) أو عند تقرير ما إذا كانت مخطوطة صينية في القضايا الثلاث الزراعية/الاقتصاد الزراعي تناسب هذه المنصة. يشفّر ملاءمة المجلة والتأطير وسياسة الرسوم/المراجعة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《农业经济问题》是 1980 年创刊、农业农村部主管的农经综合月刊，本技能帮作者判断粮食安全、农业补贴保险、合作社、农村金融、农民收入、农业绿色发展等三农稿件是否匹配，并按该刊的选题框架、写作风格、双向匿名与收审稿费政策改写定位，同时提示官网复核和直接拒稿风险点。"
 examples_zh:
   - "我这篇讲农业保险补贴的稿子适合投《农业经济问题》吗？"
   - "帮我把这篇通用经管论文改成《农业经济问题》喜欢的三农政策问题意识和框架"
+examples_ar:
+  - "استخدم النشر في مجلة قضايا الاقتصاد الزراعي لهذه المهمة"
+  - "ساعدني في تطبيق النشر في مجلة قضايا الاقتصاد الزراعي على مشروعي الحالي"
 ---
 
 # 《农业经济问题》投稿（issues-in-agricultural-economy）

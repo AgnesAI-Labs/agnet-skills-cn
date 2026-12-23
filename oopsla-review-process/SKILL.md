@@ -1,5 +1,6 @@
 ---
 name: "oopsla-review-process"
+name_ar: "عملية مراجعة OOPSLA"
 description: >-
   Use when explaining or strategizing around OOPSLA's two-round review machinery — double-anonymous multi-stage reviewing, the four outcomes (Accept, Minor Revision, Major Revision, Reject), reviewer continuity across rounds, round-hopping a Major Revision, and how acceptance flows into a PACMPL issue and the SPLASH talk.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - review
@@ -16,10 +18,14 @@ examples:
   - Use oopsla review process for this task
   - Help me apply oopsla review process to my current project
 name_zh: "OOPSLA 审稿流程"
+description_ar: "استخدمه عند شرح آليات المراجعة على جولتين في OOPSLA أو وضع استراتيجية لها — مراجعة متعددة المراحل مزدوجة التعمية، والنتائج الأربع (قبول، مراجعة طفيفة، مراجعة جوهرية، رفض)، واستمرارية المراجعين بين الجولات، والتنقل بين الجولات لمراجعة جوهرية، وكيف تؤدي القبول إلى عدد PACMPL وحديث SPLASH."
 description_zh: "解释并策略性分析 OOPSLA 的两轮评审机制：多阶段双盲评审、接收/小修/大修/拒稿四种结果、跨轮审稿人延续、大修跨轮转投，以及录用如何进入 PACMPL 期次和 SPLASH 报告。适合投稿前预判结果或收到决定后理解下一步选择。"
 examples_zh:
   - "OOPSLA 的两轮评审里大修是什么机制，能在下一轮再投吗？"
   - "帮我分析 OOPSLA 的决定信，四种结果里我这种情况意味着什么？"
+examples_ar:
+  - "استخدم عملية مراجعة OOPSLA لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Review Process

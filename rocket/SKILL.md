@@ -1,5 +1,6 @@
 ---
 name: rocket
+name_ar: "Rocket"
 description: >-
   Rocket is a Rust web framework for building type-safe HTTP APIs and web apps
   with attribute-macro routing, request guards, JSON and form handling, managed
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - rust
   - web-framework
@@ -22,11 +24,15 @@ examples:
   - Use rocket for this task
   - Help me apply rocket to my current project
 name_zh: "Rocket Web 框架"
+description_ar: "Rocket إطار ويب مكتوب بـ Rust لبناء واجهات HTTP API آمنة النوع وتطبيقات ويب مع توجيه بوصف سمات (attribute-macro)، وحرّاس الطلبات، ومعالجة JSON والنماذج، والحالة المُدارة، والـ fairings. استخدمه عندما يريد المستخدم كتابة Rust REST API باستخدام Rocket 0.5، أو إضافة مصادقة عبر حرّاس الطلبات، أو مشاركة مجمّع قاعدة بيانات، أو ضبط Rocket.toml، أو اختبار المسارات باختبارات وحدة باستخدام العميل المحلي."
 description_zh: >-
   Rocket 是基于 Rust 的类型安全 Web 框架，支持属性宏路由、请求守卫、JSON 与表单处理、托管状态和 fairings，适用于构建 Rust REST API 和 Web 应用。
 examples_zh:
   - "用 Rocket 0.5 写一个带 API Key 请求守卫的订单接口"
   - "给 Rocket 项目配置 rocket_db_pools 连接 SQLite 并写路由测试"
+examples_ar:
+  - "استخدم Rocket لهذه المهمة"
+  - "ساعدني في تطبيق Rocket على مشروعي الحالي"
 ---
 
 # Rocket — Type-Safe Rust Web Framework

@@ -1,5 +1,6 @@
 ---
 name: pipedream
+name_ar: "Pipedream"
 description: >-
   Pipedream is a developer-focused integration platform: event-driven workflows
   built from Node.js or Python code steps and managed OAuth for 3,000+ apps. Its
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pipedream
   - workflow
@@ -24,11 +26,15 @@ examples:
   - Use pipedream for this task
   - Help me apply pipedream to my current project
 name_zh: "Pipedream 工作流"
+description_ar: "Pipedream منصة تكامل موجهة للمطورين: تدفقات عمل مدفوعة بالأحداث مبنية من خطوات شيفرة Node.js أو Python ومصادقة OAuth مُدارة لأكثر من 3,000 تطبيق. يُغلق منتج Workflows في 31 مارس 2027، لذا تغطي المهارة صيانة التدفقات الحالية أو تصديرها والانتقال إلى Pipedream Connect (مصادقة مُدارة، خوادم MCP). استخدمه عندما يطلب المستخدم بناء أو إصلاح تدفق عمل Pipedream، أو استخدام مخزن بيانات، أو الرد على webhooks، أو الترحيل من Pipedream، أو إضافة Pipedream SDK."
 description_zh: >-
   Pipedream 是面向开发者的集成平台，用 Node.js 或 Python 代码步骤和管理式 OAuth 构建事件驱动工作流。其 Workflows 产品将于 2027 年 3 月停服，技能侧重维护或导出既有工作流，并迁移到 Pipedream Connect 的托管认证与 MCP 服务器。
 examples_zh:
   - "我的 Pipedream 工作流重复发送 Slack 告警，帮我排查"
   - "Pipedream Workflows 停服前我们该怎么导出迁移？"
+examples_ar:
+  - "استخدم Pipedream لهذه المهمة"
+  - "ساعدني في تطبيق Pipedream على مشروعي الحالي"
 ---
 
 # Pipedream — Developer-First Workflow Automation

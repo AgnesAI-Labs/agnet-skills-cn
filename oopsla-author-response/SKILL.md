@@ -1,5 +1,6 @@
 ---
 name: "oopsla-author-response"
+name_ar: "رد مؤلف OOPSLA"
 description: >-
   Use when writing an OOPSLA author response inside the short per-round window — reading reviews through the four-outcome lens (Accept, Minor Revision, Major Revision, Reject), steering borderline papers toward a revision outcome instead of rejection, and committing only to changes deliverable within the round's revision mechanics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - author
@@ -16,10 +18,14 @@ examples:
   - Use oopsla author response for this task
   - Help me apply oopsla author response to my current project
 name_zh: "OOPSLA 审稿回复"
+description_ar: "استخدمه عند كتابة رد مؤلف OOPSLA ضمن النافذة القصيرة لكل جولة — قراءة المراجعات من منظور النتائج الأربع (قبول، مراجعة طفيفة، مراجعة جوهرية، رفض)، وتوجيه الأوراق الحدية نحو نتيجة مراجعة بدلاً من الرفض، والالتزام فقط بتغييرات قابلة للتنفيذ ضمن آليات المراجعة للجولة."
 description_zh: "在 OOPSLA 每轮短暂的作者回应窗口内，从接收、小修、大修、拒稿四种结果的角度阅读审稿意见，把边缘论文引向修改而非拒稿，并只承诺本轮修改机制内能交付的改动。技能帮助把每条质疑转成“属于哪个结果桶”的论证，把握两轮制特有的回应节奏。"
 examples_zh:
   - "帮我按 OOPSLA 的四种结果来写作者回应，争取小修而不是被拒"
   - "OOPSLA 审稿人质疑缺实验，我该在回应里承诺哪些改动能落在这一轮？"
+examples_ar:
+  - "استخدم رد مؤلف OOPSLA لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلف OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Author Response

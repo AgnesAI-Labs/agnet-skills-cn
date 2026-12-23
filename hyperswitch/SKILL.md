@@ -1,5 +1,6 @@
 ---
 name: hyperswitch
+name_ar: "Hyperswitch"
 description: >-
   Hyperswitch is an open-source payments switch written in Rust that puts one
   API in front of many payment processors such as Stripe, Adyen and PayPal, with
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - payments
   - hyperswitch
@@ -23,11 +25,15 @@ examples:
   - Use hyperswitch for this task
   - Help me apply hyperswitch to my current project
 name_zh: "Hyperswitch 支付路由"
+description_ar: "Hyperswitch مفتاح مدفوعات مفتوح المصدر مكتوب بـ Rust يضع API واحدة أمام العديد من معالجات المدفوعات مثل Stripe وAdyen وPayPal، مع توجيه وإعادة محاولات ولوحة معلومات. استخدمه عندما يطلب المستخدم تشغيل Hyperswitch محليًا بـ Docker Compose، أو ربط معالج اختبار، أو إنشاء دفعة اختبارية وتأكيدها عبر REST API، أو تقسيم الحركة بين معالجين، أو ضبط قواعد التوجيه، أو استرداد دفعة. وضع الاختبار والمعالجات الوهمية فقط."
 description_zh: >-
   Hyperswitch 是用 Rust 编写的开源支付交换机，用一个 REST API 统一对接 Stripe、Adyen、PayPal 等多家支付处理商，支持路由规则、流量拆分、重试和退款，适合本地测试与集成验证。
 examples_zh:
   - "用 Docker Compose 在本地启动 Hyperswitch，并跑一笔测试支付确认流程"
   - "给 Hyperswitch 配置 70/30 的流量拆分，把支付在两个测试处理商之间灰度"
+examples_ar:
+  - "استخدم Hyperswitch لهذه المهمة"
+  - "ساعدني في تطبيق Hyperswitch على مشروعي الحالي"
 ---
 
 # Hyperswitch — one payments API in front of many processors

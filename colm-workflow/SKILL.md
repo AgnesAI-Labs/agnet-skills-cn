@@ -1,5 +1,6 @@
 ---
 name: "colm-workflow"
+name_ar: "سير عمل COLM"
 description: >-
   Use when planning a COLM submission campaign across the calendar — working backward from the late-March abstract and paper deadlines through the May-June rebuttal, July decisions, August camera-ready, and October conference, coordinating co-authors, compute, and reciprocal-reviewing duties, and slotting COLM into a multi-venue LM-research pipeline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use colm workflow for this task
   - Help me apply colm workflow to my current project
 name_zh: "COLM 项目流程"
+description_ar: "استخدمه عند تخطيط حملة تقديم COLM عبر التقويم — بالعمل بشكل عكسي من مواعيد الملخص والورقة في أواخر مارس عبر رد مايو-يونيو، وقرارات يوليو، ونسخة أغسطس النهائية، ومؤتمر أكتوبر، وتنسيق المؤلفين المشاركين والحوسبة ومهام المراجعة المتبادلة، وإدراج COLM في خط بحث LM متعدد المنصات."
 description_zh: "规划 COLM 投稿全周期：从 3 月摘要和全文截止倒推，经 5–6 月审稿回复、7 月决定、8 月 camera-ready 到 10 月会议，协调共同作者、算力和互审义务，并把 COLM 嵌入多会议投稿节奏。"
 examples_zh:
   - "帮我从 COLM 3 月摘要截止倒排一份包含 GPU 预算和合著者时间的计划"
   - "多个会议一起投，帮我安排 COLM 与其他语言模型会议的投稿日历和互审任务"
+examples_ar:
+  - "استخدم سير عمل COLM لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل COLM على مشروعي الحالي"
 ---
 
 # COLM Workflow

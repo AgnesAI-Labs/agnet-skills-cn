@@ -1,5 +1,6 @@
 ---
 name: ml-pipeline-workflow
+name_ar: "سير عمل خط ML"
 description: >-
   Build end-to-end MLOps pipelines from data preparation through model training,
   validation, and production deployment. Use when creating ML pipelines,
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ml
   - pipeline
@@ -19,11 +21,15 @@ examples:
   - Use ml pipeline workflow for this task
   - Help me apply ml pipeline workflow to my current project
 name_zh: "MLOps 流水线编排"
+description_ar: "ابنِ خطوط MLOps من البداية للنهاية من تحضير البيانات عبر تدريب النماذج والتحقق والنشر الإنتاجي. استخدمه عند إنشاء خطوط ML أو تطبيق ممارسات MLOps أو أتمتة سير عمل تدريب النماذج ونشرها."
 description_zh: >-
   搭建从数据准备、模型训练、验证到生产部署的端到端机器学习流水线，覆盖 Airflow、Dagster、Kubeflow 等 DAG 编排、数据校验、可复现训练与部署监控策略。
 examples_zh:
   - "帮我设计一条从数据清洗、训练到上线部署的 MLOps 流水线"
   - "用 Airflow 编排特征工程、模型训练和验证的 DAG 流程"
+examples_ar:
+  - "استخدم سير عمل خط ML لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل خط ML على مشروعي الحالي"
 ---
 
 # ML Pipeline Workflow

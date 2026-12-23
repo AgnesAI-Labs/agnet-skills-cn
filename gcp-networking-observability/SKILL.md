@@ -1,5 +1,6 @@
 ---
 name: gcp-networking-observability
+name_ar: "مراقبة شبكات Google Cloud"
 description: |-
   Investigate Google Cloud networking issues by analyzing VPC Flow Logs,
   firewall logs, Cloud NAT logs, threat logs, and networking metrics. Run
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - gcp
   - vpc
@@ -22,11 +24,15 @@ examples:
   - Use gcp networking observability for this task
   - Help me apply gcp networking observability to my current project
 name_zh: "Google Cloud 网络可观测性排查"
+description_ar: "التحقيق في مشكلات شبكات Google Cloud بتحليل VPC Flow Logs وسجلات الجدار الناري وسجلات Cloud NAT وسجلات التهديدات ومقاييس الشبكة. تشغيل اختبارات الاتصال (Connectivity Tests) لتشخيص المسار، واستخدام مجموعات البيانات المرتبطة في BigQuery لتحليل الحركة عالية الحجم. يُستخدم عند استكشاف أعطال الاتصال أو زمن الاستجابة أو فقدان الحزم أو المتحدثين الأكثر حركة."
 description_zh: >-
   利用 VPC Flow Logs、防火墙日志、Cloud NAT 日志、威胁日志和网络指标排查 GCP 网络问题，并用 Connectivity Tests 和 BigQuery 分析高流量路径。
 examples_zh:
   - "我们的应用连不上第三方 API，帮我用 Connectivity Test 和防火墙日志排查"
   - "这个月出口流量费用异常，用 VPC Flow Logs 找出 top talkers"
+examples_ar:
+  - "استخدم مراقبة شبكات Google Cloud لهذه المهمة"
+  - "ساعدني في تطبيق مراقبة شبكات Google Cloud على مشروعي الحالي"
 ---
 
 # GCP Networking Observability

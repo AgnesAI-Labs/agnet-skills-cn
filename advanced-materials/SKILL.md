@@ -1,5 +1,6 @@
 ---
 name: "advanced-materials"
+name_ar: "Advanced Materials"
 description: >-
   Use when targeting Advanced Materials (Wiley) or deciding whether a materials science manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - advanced
   - materials
@@ -15,10 +17,14 @@ examples:
   - Use advanced materials for this task
   - Help me apply advanced materials to my current project
 name_zh: "《Advanced Materials》期刊匹配"
+description_ar: "يُستخدم عند استهداف Advanced Materials (Wiley) أو تقرير مدى ملاءمة مخطوطة علوم مواد لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断材料科学稿件是否适合 Wiley 旗舰期刊 Advanced Materials：覆盖功能高分子、软物质、无机、二维和仿生材料，要求在成熟范式内做出显著性能进展或提出新材料概念，并提供定位框定、证据门槛与投稿复核建议。"
 examples_zh:
   - "我的新材料论文够不够 Advanced Materials 的门槛？"
   - "Advanced Materials 和 Nature Materials 的口味差别在哪，我这篇更适合哪个？"
+examples_ar:
+  - "استخدم Advanced Materials لهذه المهمة"
+  - "ساعدني في تطبيق Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials (advanced-materials)

@@ -1,5 +1,6 @@
 ---
 name: marketing-strategy-pmm
+name_ar: "استراتيجية التسويق وتحديد الموقع"
 description: >-
   Use for product positioning, ICP, competitive battlecards or a go-to-market
   plan, before drafting. Applies April Dunford's positioning method and produces
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - marketing
   - strategy
@@ -18,11 +20,15 @@ examples:
   - Use marketing strategy pmm for this task
   - Help me apply marketing strategy pmm to my current project
 name_zh: "产品营销定位与 GTM"
+description_ar: "استخدمه لتحديد موقع المنتج، والعميل المثالي (ICP)، وبطاقات المعارك التنافسية، أو خطة الدخول إلى السوق، قبل الصياغة. يطبّق منهج April Dunford لتحديد الموقع وينتج بيان تحديد الموقع وبطاقات المعارك وخطة الإطلاق."
 description_zh: >-
   按 April Dunford 的定位方法开展产品定位、ICP 定义、竞品对比卡和上市计划，产出定位声明、销售对战卡和发布方案。
 examples_zh:
   - "用 April Dunford 的方法帮我们写一份产品定位声明"
   - "做一份竞品对比卡，再规划新版本上市的 GTM 计划"
+examples_ar:
+  - "استخدم استراتيجية التسويق وتحديد الموقع لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التسويق وتحديد الموقع على مشروعي الحالي"
 ---
 
 # Marketing Strategy & PMM

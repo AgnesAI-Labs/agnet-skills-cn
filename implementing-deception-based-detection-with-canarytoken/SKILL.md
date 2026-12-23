@@ -1,5 +1,6 @@
 ---
 name: "implementing-deception-based-detection-with-canarytoken"
+name_ar: "تنفيذ الكشف القائم على الخداع باستخدام CanaryToken"
 description: >-
   Deploys and monitors Canary Tokens via the Thinkst Canary REST API for deception-based breach detection, programmatically creating web bug, DNS, MS Word document, and AWS API key tokens and generating deception coverage reports from triggered alerts. Use when standing up honeytoken tripwires for early breach detection or building a deception-technology coverage report.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - deception
   - based
@@ -17,10 +19,14 @@ examples:
   - Use implementing deception based detection with canarytoken for this task
   - Help me apply implementing deception based detection with canarytoken to my current project
 name_zh: "Canarytoken 诱饵检测"
+description_ar: "ينشر ويراقب Canary Tokens عبر واجهة Thinkst Canary REST API لكشف الاختراق القائم على الخداع، مع إنشاء برمجياً لرموز web bug وDNS ومستندات MS Word ومفاتيح AWS API وتوليد تقارير تغطية الخداع من التنبيهات المدفوعة. استخدمه عند إنشاء أسلاك فخ honeytoken للكشف المبكر عن الاختراق أو بناء تقرير تغطية لتقنية الخداع."
 description_zh: "通过 Thinkst Canary REST API 批量创建 web bug、DNS、Word 文档和 AWS API Key 令牌，部署到关键位置并监控触发告警，还能根据触发情况生成欺骗技术覆盖报告，用于尽早发现失陷。"
 examples_zh:
   - "用 Thinkst Canary API 批量生成一批 DNS 和 Word 文档诱饵令牌，布到财务共享盘"
   - "根据过去一个月的令牌触发记录，生成一份欺骗检测覆盖报告"
+examples_ar:
+  - "استخدم تنفيذ الكشف القائم على الخداع باستخدام CanaryToken لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ الكشف القائم على الخداع باستخدام CanaryToken على مشروعي الحالي"
 ---
 
 # Implementing Deception-Based Detection with Canarytoken

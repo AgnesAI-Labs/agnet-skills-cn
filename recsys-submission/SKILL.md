@@ -1,5 +1,6 @@
 ---
 name: "recsys-submission"
+name_ar: "تقديم أبحاث RecSys"
 description: >-
   Use when auditing an ACM RecSys submission before the deadline — routing between the Main, Reproducibility, Industry and Resource tracks, the ACM two-column content-page budgets with appendices counted inside, double-blind anonymization for recommender papers, the anonymous-repository expectation, and desk-reject triage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use recsys submission for this task
   - Help me apply recsys submission to my current project
 name_zh: "ACM RecSys 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم ACM RecSys قبل الموعد النهائي — التوجيه بين مسارات Main وReproducibility وIndustry وResource، وميزانيات صفحات المحتوى العمودية المزدوجة لـ ACM مع احتساب الملاحق بالداخل، وإخفاء الهوية المزدوج لورق التوصية، وتوقع المستودع المجهول، وفرز الرفض المكتبي."
 description_zh: "上传 ACM RecSys 投稿系统前的核查：先判断稿件属于 Main、Reproducibility、Industry、Resource 还是 R&P Notes 哪个轨道，再检查 ACM 双栏正文页数预算（附录计入）、推荐论文的双盲匿名、匿名仓库要求以及可能触发直接拒稿的问题。"
 examples_zh:
   - "明天就要交 RecSys，帮我先判断该投哪个轨道再检查页数和匿名"
   - "RecSys 的附录算正文页数吗？帮我做一次完整的投稿前检查"
+examples_ar:
+  - "استخدم تقديم أبحاث RecSys لهذه المهمة"
+  - "ساعدني في تطبيق تقديم أبحاث RecSys على مشروعي الحالي"
 ---
 
 # RecSys Submission

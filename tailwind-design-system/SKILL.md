@@ -1,5 +1,6 @@
 ---
 name: tailwind-design-system
+name_ar: "نظام تصميم Tailwind"
 description: >-
   Build scalable design systems with Tailwind CSS v4, design tokens, component
   libraries, and responsive patterns. Use when creating component libraries,
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - tailwind
   - design
@@ -18,11 +20,15 @@ examples:
   - Use tailwind design system for this task
   - Help me apply tailwind design system to my current project
 name_zh: "Tailwind 设计系统"
+description_ar: "ابنِ أنظمة تصميم قابلة للتوسع مع Tailwind CSS v4 ورموز التصميم ومكتبات المكوّنات والأنماط المتجاوبة. استخدمه عند إنشاء مكتبات مكوّنات، أو تنفيذ أنظمة تصميم، أو توحيد أنماط واجهة المستخدم."
 description_zh: >-
   使用 Tailwind CSS v4 构建设计系统，包括 CSS 优先配置、设计令牌、组件变体、响应式模式和无障碍，适用于组件库和统一 UI 规范。
 examples_zh:
   - "用 Tailwind v4 的 @theme 定义一套颜色和间距设计令牌"
   - "帮我从 Tailwind v3 迁移到 v4 并统一组件样式"
+examples_ar:
+  - "استخدم نظام تصميم Tailwind لهذه المهمة"
+  - "ساعدني في تطبيق نظام تصميم Tailwind على مشروعي الحالي"
 ---
 
 # Tailwind Design System (v4)

@@ -1,5 +1,6 @@
 ---
 name: "uai-supplementary"
+name_ar: "المواد التكميلية لـ UAI"
 description: >-
   Use when splitting a UAI paper between the 8-page main part, the unlimited in-PDF appendix for proofs and protocols, and the optional 50 MB supplementary ZIP, deciding what reviewers must see in the body versus what may sit in material they are not required to read, all under double-blind and single-file constraints.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use uai supplementary for this task
   - Help me apply uai supplementary to my current project
 name_zh: "UAI 补充材料"
+description_ar: "يُستخدم عند تقسيم ورقة UAI بين الجزء الرئيسي ذا الصفحات الثماني والملحق غير المحدود داخل PDF للبراهين والبروتوكولات وملف ZIP التكميلي الاختياري بحجم 50 ميغابايت، مع تحديد ما يجب أن يراه المراجعون في المتن مقابل ما يمكن أن يوضع في مواد غير ملزمين بقراءتها، وذلك كله ضمن قيود المراجعة المزدوجة الإخفاء والملف الواحد."
 description_zh: "决定 UAI 论文内容该放进 8 页正文、不限页数的文内附录，还是可选的 50 MB 补充 ZIP。三层材料的审阅地位不同：正文必须承载核心论证，证明与实验协议放附录，压缩包里的内容审稿人不一定有义务读，同时全程要满足双盲与单文件约束。"
 examples_zh:
   - "UAI 的证明和实验协议该放正文附录还是补充 ZIP，帮我分一下"
   - "哪些内容必须写进 UAI 的 8 页正文，哪些可以挪到补充材料里？"
+examples_ar:
+  - "استخدم المواد التكميلية لـ UAI لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية لـ UAI على مشروعي الحالي"
 ---
 
 # UAI Supplementary

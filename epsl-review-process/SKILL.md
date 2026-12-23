@@ -1,5 +1,6 @@
 ---
 name: "epsl-review-process"
+name_ar: "عملية مراجعة EPSL"
 description: >-
   Use when you need to understand how Earth and Planetary Science Letters (EPSL) evaluates a manuscript — subject-editor desk screening against the frontier bar, expert review typically drawn from the sub-fields the paper joins, and editor-led decisions. It sets expectations and hardens the paper before submission; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - review
@@ -16,10 +18,14 @@ examples:
   - Use epsl review process for this task
   - Help me apply epsl review process to my current project
 name_zh: "《Earth and Planetary Science Letters》审稿流程"
+description_ar: "استخدمها عندما تحتاج إلى فهم كيفية تقييم Earth and Planetary Science Letters (EPSL) للمخطوطة — الفحص المكتبي لمحرر الموضوع مقابل معيار الحدود، والمراجعة الخبيرة المأخوذة عادةً من المجالات الفرعية التي تنضم إليها الورقة، والقرارات التي يقودها المحرر. تضبط التوقعات وتقوّي الورقة قبل التقديم؛ ولا تتواصل مع المحررين."
 description_zh: "说明 Earth and Planetary Science Letters 如何评估稿件：学科编辑先按前沿意义和 Letters 体例做桌拒初筛，再由论文所跨子领域的专家评审、由编辑主导决定；帮助作者在投稿前预判两道关卡并硬化稿件。"
 examples_zh:
   - "帮我按 EPSL 学科编辑的桌拒标准预检这篇稿子，看能不能过初筛"
   - "我的 Earth and Planetary Science Letters 论文会被送到哪些子领域的审稿人手里？"
+examples_ar:
+  - "استخدم عملية مراجعة EPSL لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة EPSL على مشروعي الحالي"
 ---
 
 # Review Process (epsl-review-process)

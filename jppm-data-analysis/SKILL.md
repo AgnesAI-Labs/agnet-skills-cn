@@ -1,5 +1,6 @@
 ---
 name: "jppm-data-analysis"
+name_ar: "تحليل البيانات في JPP&M"
 description: >-
   Use when estimating and stress-testing results for a Journal of Public Policy & Marketing (JPP&M) manuscript — treatment effects from experiments, DiD/RDD/synthetic-control policy evaluations, subgroup analyses for vulnerable populations, and policy-interpretable reporting. Runs the analysis; it does not choose the design (jppm-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jppm data analysis for this task
   - Help me apply jppm data analysis to my current project
 name_zh: "《Journal of Public Policy & Marketing》数据分析"
+description_ar: "استخدم هذه المهارة عند تقدير نتائج واختبارها بإجهاد لمخطوطة في Journal of Public Policy & Marketing (JPP&M) — آثار المعالجة من التجارب، وتقييمات السياسات بطريقة DiD/RDD/التحكم التوليفي، وتحليلات المجموعات الفرعية للفئات الهشة، والإبلاغ القابل للتفسير من منظور السياسة العامة. تجري التحليل؛ ولا تختار التصميم (jppm-methods)."
 description_zh: "为 JPP&M 稿件执行和检验实证分析：实验处理效应、围绕政策推行的 DiD、RDD、合成控制评估，以及弱势群体的亚组分析，要求结果能按监管者可直接使用的单位来解读。负责跑分析，不负责选设计。"
 examples_zh:
   - "我的 JPP&M 政策评估用了交错 DiD，帮我换成现代估计量并做预趋势检验"
   - "实验效应显著了，帮我换算成监管者能直接理解的市场规模和影响人群"
+examples_ar:
+  - "استخدم تحليل البيانات في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في JPP&M على مشروعي الحالي"
 ---
 
 # Data Analysis (jppm-data-analysis)

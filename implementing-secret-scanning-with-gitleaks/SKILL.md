@@ -1,5 +1,6 @@
 ---
 name: "implementing-secret-scanning-with-gitleaks"
+name_ar: "فحص الأسرار باستخدام Gitleaks"
 description: >-
   'This skill covers implementing Gitleaks for detecting and preventing hardcoded secrets in git repositories. It addresses configuring pre-commit hooks, CI/CD pipeline integration, custom rule authoring for organization-specific secrets, baseline management for existing repositories, and remediation workflows for exposed credentials. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - secret
   - gitleaks
@@ -15,10 +17,14 @@ examples:
   - Use implementing secret scanning with gitleaks for this task
   - Help me apply implementing secret scanning with gitleaks to my current project
 name_zh: "Gitleaks 仓库密钥扫描"
+description_ar: "تغطي هذه المهارة تنفيذ Gitleaks لكشف ومنع الأسرار المضمّنة في مستودعات git. وتتناول إعداد خطافات pre-commit، والتكامل مع خطوط أنابيب CI/CD، وكتابة قواعد مخصصة للأسرار الخاصة بالمؤسسة، وإدارة خطوط الأساس للمستودعات الحالية، وسير عمل المعالجة لبيانات الاعتماد المكشوفة."
 description_zh: "用 Gitleaks 检测并阻止提交到 Git 仓库的 API 密钥、密码、令牌和私钥，配置 pre-commit 钩子与 CI/CD 扫描、编写组织自定义规则、管理历史仓库基线，并处理已泄露凭据的轮换与修复流程。"
 examples_zh:
   - "用 Gitleaks 扫一遍仓库历史里有没有泄漏的 AWS Key"
   - "给项目加一个 Gitleaks pre-commit 钩子，再写条自定义规则检查内部 token 格式"
+examples_ar:
+  - "استخدم فحص الأسرار باستخدام Gitleaks لهذه المهمة"
+  - "ساعدني في تطبيق فحص الأسرار باستخدام Gitleaks على مشروعي الحالي"
 ---
 
 # Implementing Secret Scanning with Gitleaks

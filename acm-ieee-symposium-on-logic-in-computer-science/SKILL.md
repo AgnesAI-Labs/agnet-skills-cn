@@ -1,5 +1,6 @@
 ---
 name: "acm-ieee-symposium-on-logic-in-computer-science"
+name_ar: "مؤتمر LICS للمنطق في علوم الحاسوب"
 description: >-
   Use when targeting ACM/IEEE Symposium on Logic in Computer Science (LICS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for logic in CS.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - ieee
@@ -19,10 +21,14 @@ examples:
   - Use acm ieee symposium on logic in computer science for this task
   - Help me apply acm ieee symposium on logic in computer science to my current project
 name_zh: "ACM/IEEE LICS 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM/IEEE Symposium on Logic in Computer Science (LICS) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للمنطق في علوم الحاسوب."
 description_zh: "逻辑、语义、类型论、自动机、验证与证明论的理论论文可用它判断是否适合 ACM/IEEE LICS：该会要求严谨的定理贡献和清晰的计算机科学相关性，技能同时覆盖定位改写、投稿周期检查、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇关于模态逻辑可判定性的论文适不适合投 LICS？"
   - "帮我检查这篇类型论论文的定理陈述和证明是否达到 LICS 的严谨标准"
+examples_ar:
+  - "استخدم مؤتمر LICS للمنطق في علوم الحاسوب لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر LICS للمنطق في علوم الحاسوب على مشروعي الحالي"
 ---
 
 # ACM/IEEE Symposium on Logic in Computer Science (LICS)

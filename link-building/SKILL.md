@@ -1,17 +1,23 @@
 ---
 name: link-building
+name_ar: "بناء الروابط الخلفية"
 name_zh: "外链建设"
+description_ar: "استخدم هذه المهارة عندما يريد المستخدم روابط خلفية وإشارات ترفع الترتيب والاستشهادات في الذكاء الاصطناعي، أو يسأل كيف تجعل المواقع تربط أو ما إذا كانت حيلة ربط آمنة أو أين يشتري المواضع: فجوات الروابط والإشارات غير المرتبطة والروابط المعطلة والمنشورات الضيفية وأسواق الروابط. بخصوص الروابط المدفوعة، اذكر قاعدة Google (rel=sponsored أو nofollow) والخطر ثم دع المستخدم يقرر. للصحافة راجع public-relations، وللأدلة راجع directory-submissions، وللمراجعات راجع referrals، وللمجتمعات راجع community-marketing."
 description: "When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or where to buy placements: link gaps, unlinked mentions, broken links, guest posts, link marketplaces. On paid links, state Google's rule (rel=sponsored or nofollow) and the risk, then let the user decide. For press, see public-relations. For directories, see directory-submissions. For reviews, see referrals. For communities, see community-marketing."
 description_zh: "获取能提升排名与 AI 引用的外链和提及：链接缺口、未链接的品牌提及、失效链接修复、客座文章与外链市场；付费链接会说明 Google 规则与风险后由用户决定。做外链时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "How do we earn links from trusted sites?"
   - "Is buying placements worth the risk?"
 examples_zh:
   - "怎么从权威站点拿到外链？"
   - "买外链位风险值不值？"
+examples_ar:
+  - "كيف نحصل على روابط من مواقع موثوقة؟"
+  - "هل يستحق شراء المواضع المخاطرة؟"
 author: Corey Haines
 version: 1.1.0
 tags:

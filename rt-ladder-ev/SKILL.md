@@ -1,5 +1,6 @@
 ---
 name: "rt-ladder-ev"
+name_ar: "تقييم سلم إعادة التقديم"
 description: >-
   Use when choosing between submission sequences rather than between single venues — "should I try the top journal first, or start one rung down?", or when a tenure/job-market clock makes time-to-print the binding constraint. Costs a resubmission ladder in months and in probability of ever placing, using each venue's own turnaround and desk-reject figures. Follows rt-journal-match, which produces the ladder this one prices.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - ladder
@@ -16,10 +18,14 @@ examples:
   - Use rt ladder ev for this task
   - Help me apply rt ladder ev to my current project
 name_zh: "投稿阶梯期望值测算"
+description_ar: "يُستخدم عند الاختيار بين تسلسلات تقديم لا بين أماكن نشر فردية — «هل أجرّب المجلة الأعلى أولاً أم أبدأ درجة أدنى؟»، أو عندما تجعل ساعة التثبيت/سوق العمل وقتَ النشر القيد الحاكم. يحسب كلفة سلم إعادة التقديم بالأشهر وباحتمال النشر أخيراً، باستخدام أرقام زمن الاستجابة والرفض المكتبي الخاصة بكل مكان. يتبع rt-journal-match الذي ينتج السلم الذي يسعّره هذا."
 description_zh: "在多个投稿顺序之间做选择时，用各期刊自己的审稿周期和桌拒数据，把改投阶梯折算成月数和最终发表概率的成本，帮助判断是否值得先冲顶刊，尤其适合有考核或求职时间压力的情况。"
 examples_zh:
   - "是先冲顶刊还是直接投低一档，帮我算一下两种投稿顺序的期望值"
   - "我明年要评职称，帮我按时间成本和发表概率比较这个投稿阶梯"
+examples_ar:
+  - "استخدم تقييم سلم إعادة التقديم لهذه المهمة"
+  - "ساعدني في تطبيق تقييم سلم إعادة التقديم على مشروعي الحالي"
 ---
 
 # Ladder Expected Value (rt-ladder-ev)

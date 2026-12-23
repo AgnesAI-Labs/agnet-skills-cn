@@ -1,5 +1,6 @@
 ---
 name: "qje-identification"
+name_ar: "التحديد في QJE"
 description: >-
   Use when the causal identification strategy is the bottleneck for a Quarterly Journal of Economics (QJE) manuscript — RCT, staggered DID, IV, RDD, event study. Stress-tests the design to the QJE general-interest bar before tables are drafted.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use qje identification for this task
   - Help me apply qje identification to my current project
 name_zh: "《Quarterly Journal of Economics》因果识别"
+description_ar: "استخدمها عندما تكون استراتيجية التحديد السببي عنق الزجاجة لمخطوطة في Quarterly Journal of Economics (QJE) — RCT أو DID متدرج أو IV أو RDD أو دراسة حدث. تختبر التصميم بإجهاد مقابل معيار QJE العام قبل صياغة الجداول."
 description_zh: "在表格定稿之前压力测试《Quarterly Journal of Economics》（QJE）稿件的因果识别设计：覆盖 RCT、交错 DID、IV、RDD 与事件研究等方案，按 QJE 对广义读者的可信识别标准挑漏洞并给出加固办法。只检验和强化识别策略，不代写其他章节。"
 examples_zh:
   - "帮我把这篇 QJE 稿件的 RDD 设计压一压，看看事件研究图和交错 DID 还有哪些漏洞"
   - "QJE 审稿人会觉得我的 IV 排他性约束站不住脚吗？该怎么补强？"
+examples_ar:
+  - "استخدم التحديد في QJE لهذه المهمة"
+  - "ساعدني في تطبيق التحديد في QJE على مشروعي الحالي"
 ---
 
 # Causal Identification (qje-identification)

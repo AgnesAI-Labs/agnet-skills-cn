@@ -1,5 +1,6 @@
 ---
 name: utm-parameter-generator
+name_ar: "مولّد معلمات UTM"
 description: >-
   Create standardized UTM tracking for all campaigns. Ensure consistent naming
   conventions across team and generate tracking reports.
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - utm
   - parameter
@@ -17,11 +19,15 @@ examples:
   - Use utm parameter generator for this task
   - Help me apply utm parameter generator to my current project
 name_zh: "UTM 参数规范"
+description_ar: "أنشئ تتبع UTM موحدًا لجميع الحملات. اضمن اتفاقيات تسمية متسقة عبر الفريق وأنشئ تقارير تتبع."
 description_zh: >-
   为营销活动创建标准化的 UTM 跟踪参数，统一团队命名约定并生成跟踪报告和最佳实践建议。
 examples_zh:
   - "帮我给双十二邮件活动生成一套 UTM 参数，source 和 medium 按团队规范命名"
   - "把我们这次多渠道投放的 UTM 参数整理成一份跟踪报告"
+examples_ar:
+  - "استخدم مولّد معلمات UTM لهذه المهمة"
+  - "ساعدني في تطبيق مولّد معلمات UTM على مشروعي الحالي"
 ---
 
 # Utm Parameter Generator

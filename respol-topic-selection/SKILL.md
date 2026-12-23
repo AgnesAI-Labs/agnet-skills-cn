@@ -1,5 +1,6 @@
 ---
 name: "respol-topic-selection"
+name_ar: "اختيار الموضوع (Research Policy)"
 description: >-
   Use when scoping or sanity-checking the research question for a Research Policy (RP) manuscript — deciding whether it is a genuine innovation-studies question RP owns versus an economics/strategy paper that will desk-reject as out of scope. Frames the question; it does not build the theory (respol-theory-development) or stake the gap (respol-literature-positioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use respol topic selection for this task
   - Help me apply respol topic selection to my current project
 name_zh: "《Research Policy》选题定位"
+description_ar: "يُستخدم عند تحديد نطاق السؤال البحثي أو التحقق من صحته لمخطوطة في Research Policy (RP) — تقرير ما إذا كان سؤال دراسات ابتكار حقيقيًا تملكه RP مقابل ورقة اقتصاد/استراتيجية ستُرفض مكتبيًا لخروجها عن النطاق. يؤطّر السؤال؛ لا يبني النظرية (respol-theory-development) ولا يثبت الفجوة (respol-literature-positioning)."
 description_zh: "帮 Research Policy（RP）稿件界定并检验研究问题：判断它是否属于 RP 所拥有的创新研究议题（研发、技术变迁、创新系统、科技政策等），还是会被视为超出范围的经济学或战略论文。只聚焦问题本身，不构建理论或定位文献。"
 examples_zh:
   - "我的稿件研究科技初创企业融资，这算 Research Policy 的范围还是战略期刊更合适？"
   - "帮我判断这个研究问题是不是 Research Policy 所拥有的创新研究问题"
+examples_ar:
+  - "استخدم اختيار الموضوع (Research Policy) لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع (Research Policy) على مشروعي الحالي"
 ---
 
 # Topic Selection (respol-topic-selection)

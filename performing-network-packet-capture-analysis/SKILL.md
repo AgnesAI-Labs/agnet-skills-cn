@@ -1,5 +1,6 @@
 ---
 name: "performing-network-packet-capture-analysis"
+name_ar: "تحليل حزم الشبكة"
 description: >-
   Perform forensic analysis of network packet captures (PCAP/PCAPNG) using Wireshark, tshark, and tcpdump to reconstruct network communications, extract transferred files, identify malicious traffic, and establish evidence of data exfiltration or command-and-control activity. Use when a PCAP file from an incident needs to be examined to prove lateral movement, malware delivery, or unauthorized access.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - network
   - packet
@@ -17,10 +19,14 @@ examples:
   - Use performing network packet capture analysis for this task
   - Help me apply performing network packet capture analysis to my current project
 name_zh: "网络数据包取证分析"
+description_ar: "نفّذ تحليلًا جنائيًا لالتقاطات حزم الشبكة (PCAP/PCAPNG) باستخدام Wireshark وtshark وtcpdump لإعادة بناء اتصالات الشبكة، واستخراج الملفات المنقولة، وتحديد حركة المرور الخبيثة، وإثبات تسريب البيانات أو نشاط القيادة والتحكم. استخدمه عندما يحتاج ملف PCAP من حادث إلى الفحص لإثبات الحركة الجانبية أو توصيل البرمجيات الخبيثة أو الوصول غير المصرّح به."
 description_zh: "使用 Wireshark、tshark 和 tcpdump 对 PCAP/PCAPNG 做取证分析，重建主机间通信、提取传输文件、识别恶意流量，为横向移动、恶意投递和未授权访问提供证据。"
 examples_zh:
   - "这个事件的抓包帮我分析一下，证明有没有横向移动和恶意文件投递"
   - "从 PCAP 里重构会话并提取被传输的可疑文件和域名"
+examples_ar:
+  - "استخدم تحليل حزم الشبكة لهذه المهمة"
+  - "ساعدني في تطبيق تحليل حزم الشبكة على مشروعي الحالي"
 ---
 
 # Performing Network Packet Capture Analysis

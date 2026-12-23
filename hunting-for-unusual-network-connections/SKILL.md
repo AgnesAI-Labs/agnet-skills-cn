@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-unusual-network-connections"
+name_ar: "صيد اتصالات الشبكة غير المعتادة"
 description: >-
   Runs a hypothesis-driven threat hunt for command-and-control activity (T1071) by querying SIEM/EDR network telemetry for anomalous outbound traffic, rare destinations, non-standard ports, and unusual connection frequencies from endpoints. Use when hunting for beaconing/C2 traffic, after threat intel flags suspicious infrastructure, or when alerts fire on anomalous connections.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - unusual
   - network
@@ -16,10 +18,14 @@ examples:
   - Use hunting for unusual network connections for this task
   - Help me apply hunting for unusual network connections to my current project
 name_zh: "异常网络连接狩猎"
+description_ar: "يجري صيدًا مدفوعًا بالفرضيات لنشاط القيادة والتحكم (T1071) باستعلام تتبع شبكة SIEM/EDR عن حركة صادرة شاذة ووجهات نادرة ومنافذ غير قياسية وترددات اتصال غير معتادة من نقاط النهاية. استخدمه عند صيد حركة الإشارات/C2، أو بعد أن تشير استخبارات التهديدات إلى بنية مشبوهة، أو عندما تُطلق التنبيهات على اتصالات شاذة."
 description_zh: "针对 C2 通信（T1071）的假设驱动狩猎，查询 SIEM/EDR 网络遥测中的异常出站流量、罕见目的地址、非标准端口和异常连接频率，以发现失陷端点。"
 examples_zh:
   - "在 EDR 网络日志里找出非标准端口（如 8443、53/TCP）的异常外联"
   - "统计各主机访问目的地的新鲜度，挑出首次出现且频率异常的外联连接"
+examples_ar:
+  - "استخدم صيد اتصالات الشبكة غير المعتادة لهذه المهمة"
+  - "ساعدني في تطبيق صيد اتصالات الشبكة غير المعتادة على مشروعي الحالي"
 ---
 
 # Hunting For Unusual Network Connections

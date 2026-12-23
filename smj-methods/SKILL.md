@@ -1,5 +1,6 @@
 ---
 name: "smj-methods"
+name_ar: "منهجية SMJ"
 description: >-
   Use when designing the research method for a Strategic Management Journal (SMJ) manuscript — sample, unit of analysis, measures, and the identification strategy. Designs the study; estimation and endogeneity execution live in smj-data-analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use smj methods for this task
   - Help me apply smj methods to my current project
 name_zh: "《Strategic Management Journal》研究设计"
+description_ar: "استخدمه عند تصميم منهج البحث لمخطوطة في Strategic Management Journal (SMJ) — العينة، ووحدة التحليل، والمقاييس، واستراتيجية التعريف. يصمّم الدراسة؛ أما التقدير وتنفيذ الداخلية فيقعان في smj-data-analysis."
 description_zh: "设计 SMJ 稿件的研究方法，确定样本、分析单元、时间窗以及战略选择和绩效等变量的测量，并在面板计量、自然实验、定性理论构建或形式模型中选择识别策略；估计与内生性处理交给 smj-data-analysis。"
 examples_zh:
   - "帮我为 SMJ 投稿敲定样本时间窗和绩效变量的测量方式"
   - "我的战略论文该用面板回归还是自然实验，按 SMJ 的研究设计标准给个方案"
+examples_ar:
+  - "استخدم منهجية SMJ لهذه المهمة"
+  - "ساعدني في تطبيق منهجية SMJ على مشروعي الحالي"
 ---
 
 # Research Design & Methods (smj-methods)

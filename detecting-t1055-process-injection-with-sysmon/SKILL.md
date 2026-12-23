@@ -1,5 +1,6 @@
 ---
 name: "detecting-t1055-process-injection-with-sysmon"
+name_ar: "كشف حقن العمليات T1055 بـ Sysmon"
 description: >-
   Detect process injection techniques (T1055) - including DLL injection, process hollowing, and APC injection - by analyzing Sysmon Event IDs 1, 7, 8, 10, and 25 for cross-process memory operations, remote thread creation, and anomalous DLL loads. Use when hunting defense-evasion activity that hides code inside legitimate processes, investigating an EDR alert on suspicious cross-process access, or validating Sysmon coverage for injection detection.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - t1055
   - process
@@ -17,10 +19,14 @@ examples:
   - Use detecting t1055 process injection with sysmon for this task
   - Help me apply detecting t1055 process injection with sysmon to my current project
 name_zh: "Sysmon 进程注入检测（T1055）"
+description_ar: "اكتشف تقنيات حقن العمليات (T1055) — بما فيها حقن DLL، وتجويف العمليات، وحقن APC — بتحليل Sysmon Event IDs 1 و7 و8 و10 و25 بحثًا عن عمليات ذاكرة عبر العمليات، وإنشاء خيوط بعيدة، وتحميل DLL شاذ. استخدمها عند صيد نشاط التهرب الدفاعي الذي يخفي الكود داخل عمليات شرعية، أو التحقيق في تنبيه EDR حول وصول مشبوه عبر العمليات، أو التحقق من تغطية Sysmon لكشف الحقن."
 description_zh: "分析 Sysmon 事件 ID 1、7、8、10 和 25 中的跨进程内存操作、远程线程创建和异常 DLL 加载，检测 DLL 注入、进程镂空和 APC 注入等进程注入技术（T1055）。"
 examples_zh:
   - "用 Sysmon 事件 8 和 10 找出有远程线程创建和跨进程内存写入的进程"
   - "校验当前 Sysmon 配置能否覆盖 DLL 注入和 APC 注入检测"
+examples_ar:
+  - "استخدم كشف حقن العمليات T1055 بـ Sysmon لهذه المهمة"
+  - "ساعدني في تطبيق كشف حقن العمليات T1055 بـ Sysmon على مشروعي الحالي"
 ---
 
 # Detecting T1055 Process Injection with Sysmon

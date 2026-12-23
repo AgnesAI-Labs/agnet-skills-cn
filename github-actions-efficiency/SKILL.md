@@ -1,17 +1,23 @@
 ---
 name: github-actions-efficiency
+name_ar: "كفاءة GitHub Actions"
 name_zh: "Actions 效率审计"
+description_ar: "يدقّق كفاءة سير عمل GitHub Actions ويوصي بإصلاحات لتقليل دقائق CI والتكاليف."
 description: Audit GitHub Actions workflow efficiency and recommend fixes to reduce CI minutes and costs.
 description_zh: "审计 GitHub Actions 工作流效率并给出减少 CI 分钟数与成本的修复建议：定位浪费来源、只加载当前任务需要的参考资料。CI 费用过高时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Audit our CI for wasted minutes"
   - "Why is our Actions bill so high?"
 examples_zh:
   - "审计一下我们的 CI 有多少浪费"
   - "为什么 Actions 账单这么高？"
+examples_ar:
+  - "دقّق CI لدينا بحثًا عن دقائق مهدرة"
+  - "لماذا فاتورة Actions لدينا مرتفعة جدًا؟"
 author: GitHub
 version: 1.0.0
 tags:

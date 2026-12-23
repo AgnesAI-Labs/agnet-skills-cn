@@ -1,5 +1,6 @@
 ---
 name: "colm-writing-style"
+name_ar: "أسلوب كتابة COLM"
 description: >-
   Use when drafting or revising COLM paper prose — leading with a finding about language models rather than a leaderboard delta, scoping claims to tested models and scales, naming versions in text, keeping the 9-page main text self-sufficient, and matching the measured, analysis-forward voice of COLM's award lineage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - style
@@ -15,10 +17,14 @@ examples:
   - Use colm writing style for this task
   - Help me apply colm writing style to my current project
 name_zh: "COLM 写作规范"
+description_ar: "استخدمه عند صياغة أو مراجعة نثر ورقة COLM — البدء بنتيجة عن نماذج اللغة بدلاً من فارق في لوحة الترتيب، وتحديد الادعاءات بالنماذج والمقاييس المختبرة، وتسمية الإصدارات في النص، وإبقاء النص الرئيسي المكون من 9 صفحات مكتفياً بذاته، ومطابقة النبرة المقاسة المتقدمة بالتحليل لسلالة جوائز COLM."
 description_zh: "按 COLM 风格修改论文语言：以关于语言模型的发现开篇而非排行榜提升，把主张限定在测试过的模型和规模内，正文写明模型版本，保持 9 页正文自足，并采用测量导向、分析先行的语气。"
 examples_zh:
   - "帮我按 COLM 的 finding-first 风格重写引言，别以排行榜分数开头"
   - "帮我检查 COLM 正文是否把结论限定在测试过的模型版本和规模内"
+examples_ar:
+  - "استخدم أسلوب كتابة COLM لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة COLM على مشروعي الحالي"
 ---
 
 # COLM Writing Style

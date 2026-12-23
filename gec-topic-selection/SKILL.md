@@ -1,5 +1,6 @@
 ---
 name: "gec-topic-selection"
+name_ar: "اختيار موضوع GEC"
 description: >-
   Use when deciding whether an environmental-change project fits Global Environmental Change (GEC) and how to frame it. GEC publishes the human and policy dimensions of global environmental change and requires a significant social-science component, so the test is societal significance and policy relevance, not an environmental result alone. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use gec topic selection for this task
   - Help me apply gec topic selection to my current project
 name_zh: "《Global Environmental Change》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان مشروع تغيّر بيئي يلائم Global Environmental Change (GEC) وكيفية تأطيره. تنشر GEC الأبعاد البشرية والسياساتية للتغيّر البيئي العالمي وتشترط مكوّنًا كبيرًا من العلوم الاجتماعية، لذا فإن المعيار هو الأهمية المجتمعية والملاءمة السياسية، لا النتيجة البيئية وحدها. يساعد في تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "判断环境变化课题是否适合 Global Environmental Change 并确定框架，该刊刊发全球环境变化的人类与政策维度研究，要求显著的社会科学成分、社会意义和政策相关性，而不只是环境本身的结果。"
 examples_zh:
   - "我的气候变化适应研究适合投 GEC 吗，社会科学分量够不够？"
   - "帮我判断这个环境治理题目在 Global Environmental Change 能不能立住"
+examples_ar:
+  - "استخدم اختيار موضوع GEC لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع GEC على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (gec-topic-selection)

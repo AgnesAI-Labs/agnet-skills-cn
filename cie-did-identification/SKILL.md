@@ -1,5 +1,6 @@
 ---
 name: "cie-did-identification"
+name_ar: "تحديد DID في CIE"
 description: >-
   Use when the identification strategy for a 《中国工业经济》 (China Industrial Economics) manuscript is multi-period / staggered DID or an event study. Mandates parallel-trends event-study plots, placebo tests, and modern heterogeneity-robust estimators (Callaway-Sant'Anna, Sun-Abraham, de Chaisemartin-D'Haultfœuille, Goodman-Bacon decomposition) whenever treatment timing varies.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - did
@@ -16,10 +18,14 @@ examples:
   - Use cie did identification for this task
   - Help me apply cie did identification to my current project
 name_zh: "《中国工业经济》多期 DID 识别"
+description_ar: "تُستخدم عندما تكون استراتيجية التحديد لمخطوطة 《中国工业经济》(China Industrial Economics) فرقًا في الفروق متعدد الفترات/متدرجًا أو دراسة أحداث. يفرض رسوم أحداث للاتجاهات المتوازية، واختبارات موضعية (placebo)، ومقدّرات حديثة متينة أمام عدم التجانس (Callaway-Sant'Anna، Sun-Abraham، de Chaisemartin-D'Haultfœuille، تحليل Goodman-Bacon) كلما اختلف توقيت المعالجة."
 description_zh: "针对《中国工业经济》稿件中的多期或交错 DID 与事件研究：要求画平行趋势事件研究图、做安慰剂检验，并在处理时点变化时使用 Callaway-Sant'Anna、Sun-Abraham、de Chaisemartin-D'Haultfœuille、Goodman-Bacon 等异质性稳健估计量。"
 examples_zh:
   - "我的多期 DID 只声明平行趋势没画事件研究图，按《中国工业经济》红线补上"
   - "交错处理时点用了 TWFE，怎么改成现代异质性稳健估计量？"
+examples_ar:
+  - "استخدم تحديد DID في CIE لهذه المهمة"
+  - "ساعدني في تطبيق تحديد DID في CIE على مشروعي الحالي"
 ---
 
 # 识别策略：多期 DID / 事件研究（cie-did-identification）

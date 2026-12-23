@@ -1,5 +1,6 @@
 ---
 name: "review-of-political-economy"
+name_ar: "China Review of Political Economy"
 description: >-
   Use when targeting 《政治经济学评论》(China Review of Political Economy — 教育部主管、中国人民大学书报资料中心主办、人大经济学院主编的政治经济学 CSSCI 季刊) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's theoretical framing, house-style, official-submission-check (crpe.ruc.edu.cn), and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - review
   - political
@@ -16,10 +18,14 @@ examples:
   - Use review of political economy for this task
   - Help me apply review of political economy to my current project
 name_zh: "《政治经济学评论》期刊定位"
+description_ar: "يُستخدم عند الاستهداف في China Review of Political Economy (مجلة فصلية CSSCI في الاقتصاد السياسي تصدر بإشراف وزارة التعليم وتنظيم مركز مكتبات ومعلومات العلوم الاجتماعية بجامعة رنمين الصينية وتحرير كلية الاقتصاد بجامعة رنمين) أو تقرير ما إذا كانت مخطوطة صينية في العلوم الاجتماعية/الاقتصاد/الإدارة تناسب هذه المجلة. يطبّق التأطير النظري للمجلة وأسلوبها الداخلي والتحقق الرسمي من الإرسال (crpe.ruc.edu.cn) واستدلالات الرفض المكتبي."
 description_zh: "判断中文社会科学、经济与管理稿件是否适合《政治经济学评论》（CSSCI 季刊，中国人民大学书报资料中心主办）：侧重理论建构与制度分析，对纯经验政策评估包容度低。"
 examples_zh:
   - "这篇马克思主义政治经济学论文适不适合投《政治经济学评论》？"
   - "帮我按《政治经济学评论》的理论建构要求改写这篇中文经管稿"
+examples_ar:
+  - "استخدم China Review of Political Economy لهذه المهمة"
+  - "ساعدني في تطبيق China Review of Political Economy على مشروعي الحالي"
 ---
 
 # 《政治经济学评论》投稿（review-of-political-economy）

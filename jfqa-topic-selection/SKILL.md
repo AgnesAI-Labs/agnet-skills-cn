@@ -1,5 +1,6 @@
 ---
 name: "jfqa-topic-selection"
+name_ar: "اختيار الموضوع — JFQA"
 description: >-
   Use when judging whether a research question fits the Journal of Financial and Quantitative Analysis (JFQA) — empirical and quantitative financial economics (corporate finance, investments, capital and security markets, financial institutions, finance-relevant quantitative methods). Use before investing in a JFQA submission to test scope fit and the quantitative-evidence bar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jfqa topic selection for this task
   - Help me apply jfqa topic selection to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》选题定位"
+description_ar: "استخدمها عند الحكم على ما إذا كان سؤال بحثي يناسب Journal of Financial and Quantitative Analysis (JFQA) — الاقتصاد المالي التجريبي والكمي (تمويل الشركات، والاستثمارات، وأسواق رأس المال والأوراق المالية، والمؤسسات المالية، والطرق الكمية ذات الصلة بالتمويل). استخدمها قبل الاستثمار في تقديم إلى JFQA لاختبار ملاءمة النطاق ومعيار الأدلة الكمية."
 description_zh: "在花 350 美元投稿费前判断研究问题是否适合《Journal of Financial and Quantitative Analysis》（JFQA）：覆盖理论与实证金融经济学，包括公司金融、投资、资本市场、金融机构及定量方法，考察范围契合度与量化证据门槛。"
 examples_zh:
   - "这个题目够不够 JFQA 的定量证据标准，还是换别的期刊更稳妥？"
   - "我的文章偏理论，投 JFQA 合不合适？帮我看看它的收录范围"
+examples_ar:
+  - "استخدم اختيار الموضوع — JFQA لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Topic Selection (jfqa-topic-selection)

@@ -1,5 +1,6 @@
 ---
 name: gsap
+name_ar: "GSAP"
 description: >-
   GSAP is a JavaScript animation library for tweens, timelines, scroll-driven
   animation (ScrollTrigger), SVG morphing and text splitting. Use it when
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - gsap
   - animation
@@ -21,11 +23,15 @@ examples:
   - Use gsap for this task
   - Help me apply gsap to my current project
 name_zh: "GSAP 网页动画"
+description_ar: "GSAP مكتبة رسوم متحركة JavaScript للـ tweens والخطوط الزمنية والرسوم المتحركة المدفوعة بالتمرير (ScrollTrigger) وتحويل SVG وتقسيم النصوص. استخدمه عند بناء خطوط زمنية معقدة أو رسوم متحركة مرتبطة بالتمرير أو تحويل SVG أو رسوم متحركة للنصوص أو رسوم ويب عالية الأداء تتجاوز قدرات CSS."
 description_zh: >-
   GSAP 是 JavaScript 动画库，支持补间、时间线、ScrollTrigger 滚动驱动动画、SVG 变形与文字拆分，适合制作超出 CSS 能力的复杂、高性能网页动效。
 examples_zh:
   - "用 GSAP 时间线做一个首页英雄区的入场动画"
   - "在 React 项目里给滚动进入的区块加淡入效果"
+examples_ar:
+  - "استخدم GSAP لهذه المهمة"
+  - "ساعدني في تطبيق GSAP على مشروعي الحالي"
 ---
 
 # GSAP

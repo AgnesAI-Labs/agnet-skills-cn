@@ -1,5 +1,6 @@
 ---
 name: "cjms-empirical-validation"
+name_ar: "التحقق التجريبي في CJMS"
 description: >-
   Use when designing the real-data validation of a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — forecasting and financial-engineering strands: data provenance, rolling out-of-sample tests, benchmark batteries, and significance of improvement. Validates methods on data; simulation-based studies belong to cjms-numerical-experiments.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - empirical
@@ -16,10 +18,14 @@ examples:
   - Use cjms empirical validation for this task
   - Help me apply cjms empirical validation to my current project
 name_zh: "《中国管理科学》实证检验"
+description_ar: "تُستخدم عند تصميم التحقق على بيانات حقيقية لمخطوطة 《中国管理科学》(Chinese Journal of Management Science) — مسارات التنبؤ والهندسة المالية: مصدر البيانات، واختبارات خارج العينة المتدحرجة، وحزم خطوط الأساس، ومعنوية التحسين. يتحقق من المناهج على بيانات؛ أما الدراسات القائمة على المحاكاة فتنتمي إلى cjms-numerical-experiments."
 description_zh: "为《中国管理科学》预测与金融工程类稿件设计真实数据检验：数据可溯源、滚动样本外测试、三层基准电池和 DM 或 MCS 显著性检验，并针对行情区间、参数、数据源和前视偏差做稳健性设计。"
 examples_zh:
   - "我的预测模型只有全样本内拟合，帮我按中国管理科学要求补滚动样本外检验和 DM 检验"
   - "帮我给金融工程稿件搭建朴素基准、经典基准和最新方法的三层基准对比"
+examples_ar:
+  - "استخدم التحقق التجريبي في CJMS لهذه المهمة"
+  - "ساعدني في تطبيق التحقق التجريبي في CJMS على مشروعي الحالي"
 ---
 
 # 实证与数据检验（cjms-empirical-validation）

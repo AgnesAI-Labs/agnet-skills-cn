@@ -1,5 +1,6 @@
 ---
 name: md-review
+name_ar: "مراجعة Markdown"
 description: >-
   Use when converting a markdown code review with diff blocks and severity
   callouts into a two-column HTML review. Parses diffs with diff_parser.py and
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - markdown
   - html
@@ -21,11 +23,15 @@ examples:
   - Use md review for this task
   - Help me apply md review to my current project
 name_zh: "Markdown 评审转页面"
+description_ar: "استخدمه عند تحويل مراجعة كود Markdown مع كتل فروق وتنبيهات شدة إلى مراجعة HTML بعمودين. يحلّل الفروق عبر diff_parser.py والتعليقات عبر annotation_extractor.py؛ يتطلب مراجعًا مسمّى."
 description_zh: >-
   将包含 diff 代码块和严重程度标注的 Markdown 代码评审转换为双栏 HTML 评审页，支持跳转导航、diff 与批注对照及署名评审人。
 examples_zh:
   - "把这份 PR 评审 Markdown 转成带 diff 双栏对照的 HTML 页面"
   - "生成一份可点击跳转批注的代码评审网页，署名评审人为张三"
+examples_ar:
+  - "استخدم مراجعة Markdown لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة Markdown على مشروعي الحالي"
 ---
 
 # md-review — Code-review markdown → 2-column HTML

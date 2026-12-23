@@ -1,5 +1,6 @@
 ---
 name: axiom
+name_ar: "Axiom"
 description: >-
   Axiom is a cloud log management and analytics platform for ingesting logs,
   traces and events and querying them with APL (Axiom Processing Language). Use
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - logging
   - analytics
@@ -22,11 +24,15 @@ examples:
   - Use axiom for this task
   - Help me apply axiom to my current project
 name_zh: "Axiom 日志分析"
+description_ar: "Axiom منصة سحابية لإدارة وتحليل السجلات لاستيعاب السجلات والآثار والأحداث والاستعلام عنها بلغة APL (Axiom Processing Language). يُستخدم عند إرسال سجلات التطبيق إلى Axiom من Node.js أو Pino أو Next.js، أو كتابة استعلامات APL، أو متابعة مجموعات البيانات بـ axiom CLI، أو إعداد المراقبات والتنبيهات."
 description_zh: >-
   Axiom 是云日志管理与分析平台，用于接入日志、追踪和事件并用 APL 查询，支持从 Node.js、Pino、Next.js 发送日志、CLI 实时查看以及配置监控告警。
 examples_zh:
   - "帮我把 Express 应用的 Pino 日志接入 Axiom"
   - "用 APL 查一下过去一小时最慢的几个 API 接口"
+examples_ar:
+  - "استخدم Axiom لهذه المهمة"
+  - "ساعدني في تطبيق Axiom على مشروعي الحالي"
 ---
 
 # Axiom — Serverless Log Analytics

@@ -1,5 +1,6 @@
 ---
 name: helicone
+name_ar: "Helicone"
 description: >-
   Helicone is an LLM observability platform and proxy that sits between your app
   and providers such as OpenAI and Anthropic, logging every request with cost,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - llm-proxy
   - observability
@@ -23,11 +25,15 @@ examples:
   - Use helicone for this task
   - Help me apply helicone to my current project
 name_zh: "Helicone LLM 可观测性"
+description_ar: "Helicone منصة مراقبة LLM ووكيل يقع بين تطبيقك ومزوّدين مثل OpenAI وAnthropic، يسجل كل طلب مع التكلفة والكمون وبيانات المستخدم الوصفية، ويضيف التخزين المؤقت وحدود المعدل وإعادة المحاولات عبر ترويسات HTTP. استخدمه عند طلب «إضافة Helicone» أو «تسجيل طلبات LLM» أو «تتبع تكلفة LLM لكل مستخدم» أو «تخزين استجابات OpenAI مؤقتًا» أو «مراقبة استدعاءات LLM». ملاحظة: انضمت Helicone إلى Mintlify في مارس 2026 وهي في وضع الصيانة."
 description_zh: >-
   Helicone 是位于应用与 OpenAI、Anthropic 等模型之间的 LLM 可观测代理，记录每次请求的成本、延迟与用户信息，并通过请求头开启缓存、限流和重试；项目已进入维护模式。
 examples_zh:
   - "给应用接入 Helicone，按用户和功能标签记录 LLM 调用成本"
   - "在 Helicone 代理上配置响应缓存和限流重试"
+examples_ar:
+  - "استخدم Helicone لهذه المهمة"
+  - "ساعدني في تطبيق Helicone على مشروعي الحالي"
 ---
 
 # Helicone

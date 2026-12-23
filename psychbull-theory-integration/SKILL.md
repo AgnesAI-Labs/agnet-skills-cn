@@ -1,5 +1,6 @@
 ---
 name: "psychbull-theory-integration"
+name_ar: "تكامل النظرية في Psychological Bulletin"
 description: >-
   Use when turning the synthesis results of a Psychological Bulletin manuscript into a genuine theoretical contribution — reconciling conflicting findings, building or refining a model, and stating scope conditions and a research agenda. Makes the synthesis matter; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use psychbull theory integration for this task
   - Help me apply psychbull theory integration to my current project
 name_zh: "《Psychological Bulletin》理论整合"
+description_ar: "يُستخدم عند تحويل نتائج التوليف لمخطوطة Psychological Bulletin إلى مساهمة نظرية حقيقية — التوفيق بين النتائج المتضاربة، وبناء نموذج أو تحسينه، وذكر شروط النطاق وأجندة بحثية. يجعل التوليف ذا أهمية؛ ولا يشغّل التحليل."
 description_zh: "把《Psychological Bulletin》的综合结果转化为真正的理论贡献：调和相互矛盾的发现、构建或修正理论模型、明确适用范围并提出研究议程；该刊看重对既有文献的评价与整合，而非单纯罗列效应量。技能构建理论贡献，不运行分析。"
 examples_zh:
   - "我的元分析结果出来了，帮我从中提炼一个理论模型并说明适用范围"
   - "帮我调和这篇 Psychological Bulletin 综述里互相矛盾的结论，并提出后续研究议程"
+examples_ar:
+  - "استخدم تكامل النظرية في Psychological Bulletin لهذه المهمة"
+  - "ساعدني في تطبيق تكامل النظرية في Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Theory Integration (psychbull-theory-integration)

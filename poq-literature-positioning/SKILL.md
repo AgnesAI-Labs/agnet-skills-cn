@@ -1,5 +1,6 @@
 ---
 name: "poq-literature-positioning"
+name_ar: "تحديد موقع الأدبيات لمجلة POQ"
 description: >-
   Use when positioning a Public Opinion Quarterly (POQ) manuscript against the literature so it reads as a contribution to public-opinion or survey-methodology scholarship. POQ readers span opinion theory, communication, political behavior, and survey methods, so the paper must engage the right literatures and show the methodological lineage. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use poq literature positioning for this task
   - Help me apply poq literature positioning to my current project
 name_zh: "《Public Opinion Quarterly》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Public Opinion Quarterly (POQ) مقابل الأدبيات بحيث تُقرأ كإسهام في الرأي العام أو منهجية المسح. يضم قراء POQ نظرية الرأي والاتصال والسلوك السياسي وأساليب المسح، لذا يجب أن تتناول الورقة الأدبيات الصحيحة وتظهر سلالتها المنهجية. تحدد الإسهام؛ ولا تكتب مراجعة الأدبيات."
 description_zh: "把《Public Opinion Quarterly》（POQ）稿件放进文献脉络，读者横跨舆论理论、传播学、政治行为和调查方法，需要同时对接实质争论并交代方法谱系，让审稿人看到研究缺口与推进。"
 examples_zh:
   - "审稿人说我的 POQ 稿件没接上调查方法文献，帮我重新定位"
   - "怎么写 POQ 引言才能同时吸引舆论理论和调查方法两类读者？"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات لمجلة POQ لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات لمجلة POQ على مشروعي الحالي"
 ---
 
 # Literature Positioning (poq-literature-positioning)

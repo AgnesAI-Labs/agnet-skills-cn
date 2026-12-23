@@ -1,5 +1,6 @@
 ---
 name: "jom-tables-figures"
+name_ar: "الجداول والأشكال في JOM"
 description: >-
   Use when building or cleaning the exhibits for a Journal of Operations Management (JOM) empirical manuscript — correlation/descriptive tables, regression/SEM result tables, interaction plots, process/intervention figures — in APA-consistent, self-explanatory house style.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jom tables figures for this task
   - Help me apply jom tables figures to my current project
 name_zh: "《Journal of Operations Management》图表制作"
+description_ar: "استخدم هذه المهارة عند إعداد أو تنقيح المعروضات لمخطوطة تجريبية في مجلة أبحاث العمليات (Journal of Operations Management، JOM) — جداول الارتباط/الوصف، وجداول نتائج الانحدار/SEM، ومخططات التفاعل، وأشكال العملية/التدخل — بأسلوب موحّد متسق مع APA ومفسّر بذاته."
 description_zh: "制作与清理《Journal of Operations Management》（JOM）实证稿件的图表：相关与描述统计表、回归/SEM 结果表、交互效应图、过程与干预示意图，遵循 APA 风格且自解释、不堆砌。"
 examples_zh:
   - "帮我把这篇 JOM 稿件的描述统计、相关表和回归结果表整理成统一的自解释格式"
   - "我的 JOM 交互效应看不懂，帮我重画成清楚的条件效应图并写好图注"
+examples_ar:
+  - "استخدم الجداول والأشكال في JOM لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في JOM على مشروعي الحالي"
 ---
 
 # Tables & Figures for JOM (jom-tables-figures)

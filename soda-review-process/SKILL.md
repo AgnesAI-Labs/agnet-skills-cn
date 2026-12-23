@@ -1,5 +1,6 @@
 ---
 name: "soda-review-process"
+name_ar: "عملية المراجعة في SODA"
 description: >-
   Use when reasoning about how a SODA (ACM-SIAM Symposium on Discrete Algorithms) submission is evaluated — the per-edition program committee under joint ACM-SIAM sponsorship, HotCRP triage of a record-size submission pool, lightweight double-blind refereeing of full versions, the September rebuttal, and October decisions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - review
@@ -16,10 +18,14 @@ examples:
   - Use soda review process for this task
   - Help me apply soda review process to my current project
 name_zh: "SODA 审稿流程"
+description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم SODA (ACM-SIAM Symposium on Discrete Algorithms) — لجنة البرنامج لكل إصدار تحت الرعاية المشتركة لـ ACM-SIAM، وفرز HotCRP لمجموعة تقديمات بحجم قياسي، والتحكيم المزدوج الإخفاء الخفيف للنسخ الكاملة، ورد سبتمبر، وقرارات أكتوبر."
 description_zh: "理解 SODA 的评审机制：由 ACM SIGACT 与 SIAM 离散数学活动组联合赞助、每届重组的程序委员会、HotCRP 对创纪录投稿量的分诊、对完整版的轻量双盲审稿、九月作者答复与十月决定。"
 examples_zh:
   - "帮我理解 SODA 的审稿流程和程序委员会怎么分配稿件"
   - "SODA 的轻量双盲规则具体指什么，帮我按评审流程准备"
+examples_ar:
+  - "استخدم عملية المراجعة في SODA لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في SODA على مشروعي الحالي"
 ---
 
 # SODA Review Process

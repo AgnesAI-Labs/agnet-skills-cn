@@ -1,5 +1,6 @@
 ---
 name: "aistats-workflow"
+name_ar: "سير عمل AISTATS"
 description: >-
   Use when planning an AISTATS project timeline from venue fit through abstract submission, full-paper upload, supplementary material, review release, author-reviewer discussion, decision, camera-ready, PMLR publication, registration, presentation, and artifact release, with backward-planning offsets for theory-plus-experiments papers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use aistats workflow for this task
   - Help me apply aistats workflow to my current project
 name_zh: "AISTATS 项目流程"
+description_ar: "يُستخدم عند تخطيط الجدول الزمني لمشروع AISTATS من ملاءمة المحفل مرورًا بتقديم الملخص، ورفع الورقة الكاملة، والمواد التكميلية، وإصدار المراجعات، ونقاش المؤلف–المحكم، والقرار، والنسخة النهائية، والنشر في PMLR، والتسجيل، والعرض، وإصدار المخرجات، مع إزاحات تخطيط عكسي لأوراق النظرية+التجارب."
 description_zh: "规划 AISTATS 从选方向到投稿、补充材料、评审公开、作者讨论、决定、最终版、PMLR 发表、注册报告和制品发布的时间线，并为理论加实验论文倒推各节点截止时间。"
 examples_zh:
   - "帮我倒排一个 AISTATS 投稿时间表，从摘要提交到 camera-ready 都要安排"
   - "AISTATS 投稿失败了想改投，整个时间线和各截止点怎么排？"
+examples_ar:
+  - "استخدم سير عمل AISTATS لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Workflow

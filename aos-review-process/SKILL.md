@@ -1,5 +1,6 @@
 ---
 name: "aos-review-process"
+name_ar: "عملية مراجعة AOS"
 description: >-
   Use when you need to understand how Accounting, Organizations and Society (AOS) evaluates a manuscript — triage by the joint Editors-in-Chief, double-anonymized review by interdisciplinary referees, the meaning of each decision type, and how to read the editor's letter. Explains the process; it does not draft the revision response (aos-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - review
@@ -16,10 +18,14 @@ examples:
   - Use aos review process for this task
   - Help me apply aos review process to my current project
 name_zh: "《Accounting, Organizations and Society》审稿流程"
+description_ar: "يُستخدم عندما تحتاج إلى فهم كيفية تقييم Accounting, Organizations and Society (AOS) للمخطوطة — الفرز من قبل المحررين التنفيذيين المشتركين، والمراجعة مزدوجة إخفاء الهوية من محكمين متعددي التخصصات، ومعنى كل نوع قرار، وكيفية قراءة خطاب المحرر. يشرح العملية؛ ولا يصوغ رد المراجعة (aos-rebuttal)."
 description_zh: "说明《Accounting, Organizations and Society》如何评审稿件：三位主编联合初筛并按学术传统分工、跨学科双匿名外审、各类决定的含义以及如何读懂编辑信，帮助投稿前后校准预期或判断被拒稿后是否改写重投。"
 examples_zh:
   - "投 AOS 之前想搞清楚它的主编初筛和双匿名审稿是怎么运作的"
   - "收到 AOS 拒稿信，从编辑的措辞看还有没有修改后重投的可能？"
+examples_ar:
+  - "استخدم عملية مراجعة AOS لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة AOS على مشروعي الحالي"
 ---
 
 # Review Process (aos-review-process)

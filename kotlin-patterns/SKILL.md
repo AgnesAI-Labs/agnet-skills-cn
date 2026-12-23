@@ -1,17 +1,23 @@
 ---
 name: kotlin-patterns
+name_ar: "أنماط Kotlin"
 name_zh: "Kotlin 惯用模式"
+description_ar: "أنماط Kotlin الأصيلة وأفضل الممارسات والاتفاقيات لبناء تطبيقات Kotlin متينة وفعّالة وقابلة للصيانة باستخدام coroutines وأمان null ومُنشئات DSL."
 description: Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with coroutines, null safety, and DSL builders.
 description_zh: "Kotlin 惯用模式与最佳实践：协程、空安全、DSL 构建器等，面向健壮高效可维护的应用。写新 Kotlin 代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Use coroutines properly in this service"
   - "Apply idiomatic Kotlin to this class"
 examples_zh:
   - "在这个服务里正确使用协程"
   - "把这个类改写成惯用 Kotlin 风格"
+examples_ar:
+  - "استخدم coroutines بشكل صحيح في هذه الخدمة"
+  - "طبّق أسلوب Kotlin الأصيل على هذا الصنف"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

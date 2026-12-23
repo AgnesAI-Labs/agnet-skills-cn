@@ -1,5 +1,6 @@
 ---
 name: "annual-review-of-astronomy-and-astrophysics"
+name_ar: "Annual Review of Astronomy and Astrophysics"
 description: >-
   Use when targeting Annual Review of Astronomy and Astrophysics (ARA&A) or deciding whether a review proposal fits this invited, comprehensive, very-high-impact venue. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - annual
   - review
@@ -17,10 +19,14 @@ examples:
   - Use annual review of astronomy and astrophysics for this task
   - Help me apply annual review of astronomy and astrophysics to my current project
 name_zh: "《Annual Review of Astronomy and Astrophysics》匹配"
+description_ar: "يُستخدم عند استهداف Annual Review of Astronomy and Astrophysics (ARA&A) أو تحديد ما إذا كان مقترح مراجعة يناسب هذا المنبر المدعو والشامل وعالي التأثير جدًا. يضم معايير الملاءمة للمجلة والتأطير ومعيار الأدلة والأسلوب الداخلي وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "综述提案是否适合投只发邀稿的 Annual Review of Astronomy and Astrophysics (ARA&A)？该刊不发表原创研究，技能涵盖期刊匹配、框架、证据门槛、体例、官方投稿复核及桌拒经验。"
 examples_zh:
   - "我想写一篇星系形成领域的综述，ARA&A 接受主动提案吗、门槛是什么"
   - "帮我判断这个天文学综述选题够不够 ARA&A 的综合性权威定位"
+examples_ar:
+  - "استخدم Annual Review of Astronomy and Astrophysics لهذه المهمة"
+  - "ساعدني في تطبيق Annual Review of Astronomy and Astrophysics على مشروعي الحالي"
 ---
 
 # Annual Review of Astronomy and Astrophysics (annual-review-of-astronomy-and-astrophysics)

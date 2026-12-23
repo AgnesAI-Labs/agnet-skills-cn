@@ -1,5 +1,6 @@
 ---
 name: "jmis-theory-development"
+name_ar: "بناء النظرية — JMIS"
 description: >-
   Use when building the theoretical engine of a Journal of Management Information Systems (JMIS) manuscript — an IT-business-value logic, a platform/network-effects mechanism, an economic model of IS, or a technology-specific behavioral theory. Adapts the form of "theory" to JMIS's management-and-economics-of-IS identity; it does not run the analysis (jmis-data-analysis) or frame the contribution (jmis-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jmis theory development for this task
   - Help me apply jmis theory development to my current project
 name_zh: "《Journal of Management Information Systems》理论构建"
+description_ar: "استخدمها عند بناء المحرك النظري لمخطوطة Journal of Management Information Systems (JMIS) — منطق قيمة الأعمال لتقنية المعلومات، أو آلية المنصة/تأثيرات الشبكة، أو نموذج اقتصادي لنظم المعلومات، أو نظرية سلوكية خاصة بالتقنية. تكيّف شكل «النظرية» مع هوية JMIS في إدارة واقتصاد نظم المعلومات؛ ولا تجري التحليل (jmis-data-analysis) ولا تؤطّر المساهمة (jmis-contribution-framing)."
 description_zh: "搭建《Journal of Management Information Systems》（JMIS）稿件的理论引擎：IT 商业价值逻辑、平台与网络效应机制、信息系统经济模型或技术情境下的行为理论，按“管理与信息系统经济学”的定位调整理论形态，而不是照搬参照学科。"
 examples_zh:
   - "帮我用网络效应机制为这篇平台治理论文搭建 JMIS 认可的理论框架"
   - "审稿人说我的理论贡献不清楚，怎么推导出信息系统领域可检验的命题？"
+examples_ar:
+  - "استخدم بناء النظرية — JMIS لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية — JMIS على مشروعي الحالي"
 ---
 
 # Theory Development (jmis-theory-development)

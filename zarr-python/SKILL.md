@@ -1,5 +1,6 @@
 ---
 name: zarr-python
+name_ar: "المصفوفات العلمية بـ Zarr-Python"
 description: >-
   Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including
   codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. Use for
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - zarr
   - python
@@ -18,11 +20,15 @@ examples:
   - Use zarr python for this task
   - Help me apply zarr python to my current project
 name_zh: "Zarr 分块数组存储"
+description_ar: "يخزّن ويستعلم عن المصفوفات العلمية متعددة الأبعاد والمقسّمة إلى أجزاء (chunked) بـ Zarr-Python 3، بما في ذلك الترميزات (codecs) والتقسيم الهرمي (sharding) وتخزين S3/GCS والتكامل مع NumPy/Dask/Xarray. يُستخدم لتخطيط المصفوفات، والإدخال/الإخراج المحدود، وترحيل الصيغ، أو الحفاظ على البيانات الوصفية العلمية."
 description_zh: >-
   使用 Zarr-Python 3 存储和查询分块 N 维科学数组，涵盖编解码器、分片、S3/GCS 对象存储以及与 NumPy、Dask、Xarray 的互操作，适合数组布局设计、受限 I/O、格式迁移和科学元数据保留。
 examples_zh:
   - "用 Zarr-Python 创建一个分块三维数组，写入数据后从 S3 按切片读取"
   - "把现有的 NetCDF 数据集迁移成 Zarr 格式，保留属性和编解码器配置"
+examples_ar:
+  - "استخدم المصفوفات العلمية بـ Zarr-Python لهذه المهمة"
+  - "ساعدني في تطبيق المصفوفات العلمية بـ Zarr-Python على مشروعي الحالي"
 ---
 
 # Zarr Python

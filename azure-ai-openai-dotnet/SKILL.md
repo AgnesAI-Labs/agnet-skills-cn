@@ -1,17 +1,23 @@
 ---
 name: azure-ai-openai-dotnet
+name_ar: "Azure OpenAI SDK (.NET)"
 name_zh: "Azure OpenAI .NET"
+description_ar: "Azure OpenAI SDK لـ .NET. مكتبة عميل لخدمات Azure OpenAI وOpenAI. تُستخدم لإكمالات الدردشة والتضمينات وتوليد الصور ونسخ الصوت والمساعدين. التشغيلات: «Azure OpenAI» و«AzureOpenAIClient» و«ChatClient» و«chat completions .NET» و«GPT-4» و«embeddings» و«DALL-E» و«Whisper» و«OpenAI .NET»."
 description: "Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat completions, embeddings, image generation, audio transcription, and assistants. Triggers: \"Azure OpenAI\", \"AzureOpenAIClient\", \"ChatClient\", \"chat completions .NET\", \"GPT-4\", \"embeddings\", \"DALL-E\", \"Whisper\", \"OpenAI .NET\"."
 description_zh: "Azure OpenAI .NET 客户端库：对话补全、嵌入、图像生成、音频转写与 assistants，支持 GPT-4o、DALL-E、Whisper 等模型。在 .NET 中调用 Azure OpenAI 时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Call chat completions from .NET"
   - "Generate embeddings for our documents"
 examples_zh:
   - "在 .NET 里调用对话补全接口"
   - "给我们的文档生成向量嵌入"
+examples_ar:
+  - "استدعِ إكمالات الدردشة من .NET"
+  - "ولّد تضمينات لمستنداتنا"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "implementing-privileged-access-management-with-cyberark"
+name_ar: "إدارة الوصول المميز مع CyberArk"
 description: >-
   Deploy CyberArk Privileged Access Management to discover, vault, rotate, and monitor privileged credentials across enterprise infrastructure, covering vault architecture, session isolation, credential rotation policies, and integration with NIST 800-53 access control requirements. Use when standing up CyberArk PAM, vaulting privileged credentials, or designing credential rotation policies.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - privileged
   - access
@@ -17,10 +19,14 @@ examples:
   - Use implementing privileged access management with cyberark for this task
   - Help me apply implementing privileged access management with cyberark to my current project
 name_zh: "CyberArk 特权访问管理"
+description_ar: "ينشر CyberArk Privileged Access Management لاكتشاف بيانات الاعتماد المميزة وخزنها وتدويرها ومراقبتها عبر البنية التحتية للمؤسسة، ويغطي بنية الخزنة، وعزل الجلسات، وسياسات تدوير بيانات الاعتماد، والتكامل مع متطلبات التحكم في الوصول NIST 800-53. يُستخدم عند إنشاء CyberArk PAM، أو خزن بيانات الاعتماد المميزة، أو تصميم سياسات تدوير بيانات الاعتماد."
 description_zh: "部署 CyberArk PAM 发现、保管、轮换和监控企业基础设施中的特权凭据，涵盖保险库架构、会话隔离、凭据轮换策略以及与 NIST 800-53 访问控制要求的对齐。"
 examples_zh:
   - "部署 CyberArk 保险库纳管所有 Windows 域管理员和服务账号，并配置 30 天自动轮换"
   - "设计 CyberArk 会话隔离方案，让运维访问生产服务器时全程录屏审计"
+examples_ar:
+  - "استخدم إدارة الوصول المميز مع CyberArk لهذه المهمة"
+  - "ساعدني في تطبيق إدارة الوصول المميز مع CyberArk على مشروعي الحالي"
 ---
 # Implementing Privileged Access Management with CyberArk
 

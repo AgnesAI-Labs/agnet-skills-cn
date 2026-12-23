@@ -1,5 +1,6 @@
 ---
 name: "cre-rebuttal"
+name_ar: "الرد في CRE"
 description: >-
   Use when responding to reviewer reports for a 《中国农村经济》 R&R. Produces the point-by-point response letter and aligned manuscript edits. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use cre rebuttal for this task
   - Help me apply cre rebuttal to my current project
 name_zh: "《中国农村经济》审稿回复"
+description_ar: "استخدمه عند الرد على تقارير المراجعين لمراجعة وإعادة تقديم في 《中国农村经济》. ينتج خطاب الرد نقطة بنقطة وتعديلات مخطوطة متوافقة. هذه المهارة تخدم 《中国农村经济》(China Rural Economy, CRE)."
 description_zh: "针对《中国农村经济》的 R&R 通知写逐条回复信并同步修订正文，坚持先改正文再写回复，逐条标明修订位置，让主编和 1–3 位匿名审稿人方便核对。"
 examples_zh:
   - "收到《中国农村经济》的 R&R，帮我写逐条回复信"
   - "帮我按审稿人意见先列修订清单，再起草《中国农村经济》回复信"
+examples_ar:
+  - "استخدم الرد في CRE لهذه المهمة"
+  - "ساعدني في تطبيق الرد في CRE على مشروعي الحالي"
 ---
 
 # 修改回复（cre-rebuttal）

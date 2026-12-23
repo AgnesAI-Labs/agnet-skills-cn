@@ -1,5 +1,6 @@
 ---
 name: differentiation-schemes
+name_ar: "مخططات الاشتقاق العددي"
 description: >-
   Select and apply numerical differentiation schemes for PDE and ODE
   discretization — generate finite-difference stencils at arbitrary order and
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - differentiation
   - schemes
@@ -23,11 +25,15 @@ examples:
   - Use differentiation schemes for this task
   - Help me apply differentiation schemes to my current project
 name_zh: "数值微分格式选择"
+description_ar: "اختر وطبّق مخططات الاشتقاق العددي لتقطيع PDE وODE — ولّد قوالب فروق منتهية بأي رتبة ودقة، واختر بين الطرق المركزية والباتجاه الأعلى والمدمجة (Pade) والطيفية، وعالج قوالب الحدود، وقدّر سلوك خطأ القطع. استخدمها عند تقطيع المشتقات المكانية، أو اختيار مخطط للمسائل التي يهيمن عليها الانتقال أو الانتشار، أو بناء قوالب مخصصة لمؤثرات غير قياسية، أو مقارنة خصائص التشتت والتخميد للمخططات المرشحة، حتى لو قال المستخدم فقط «how do I approximate this derivative» أو «my solution is too diffusive»."
 description_zh: >-
   为 PDE 和 ODE 离散化选择和生成数值微分格式，包括任意阶精度有限差分模板、中心/迎风/紧致/谱方法比较、边界模板处理以及截断误差阶估计。
 examples_zh:
   - "扩散方程要离散二阶导数，帮我选一个合适的差分格式并生成模板。"
   - "我的对流方程数值解太耗散了，帮我比较几种格式的色散和耗散特性。"
+examples_ar:
+  - "استخدم مخططات الاشتقاق العددي لهذه المهمة"
+  - "ساعدني في تطبيق مخططات الاشتقاق العددي على مشروعي الحالي"
 ---
 
 # Differentiation Schemes

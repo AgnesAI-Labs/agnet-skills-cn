@@ -1,5 +1,6 @@
 ---
 name: "ci-argument-and-intervention"
+name_ar: "حجة وتدخل CI"
 description: >-
   Use to forge the central argument of a Critical Inquiry (CI) essay into a genuine intervention. CI rewards a bold claim that reorients a conversation in criticism and theory, with stakes that cross disciplines — not a competent reading, a survey, or a method demonstration. Sharpens the thesis and its stakes; it does not fabricate evidence or theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - argument
@@ -16,10 +18,14 @@ examples:
   - Use ci argument and intervention for this task
   - Help me apply ci argument and intervention to my current project
 name_zh: "《Critical Inquiry》论点与介入"
+description_ar: "تُستخدم لصياغة الحجة المركزية لمقال في Critical Inquiry (CI) إلى تدخل حقيقي. يكافئ CI ادعاءً جريئًا يعيد توجيه محادثة في النقد والنظرية، برهانات تعبر التخصصات — لا قراءة كفؤة أو مسحًا أو عرض منهج. يشحذ الأطروحة ورهاناتها؛ ولا يختلق أدلة أو نظرية."
 description_zh: "帮助为 Critical Inquiry 随笔锻造真正的中心论点与理论介入：该刊奖励能重定向批评与理论讨论、跨越学科边界的激进主张，而不是合格的细读、综述或方法演示；只打磨论点及其意义，不编造证据或理论。"
 examples_zh:
   - "帮我提炼这篇 Critical Inquiry 随笔的中心论点，让它构成真正的理论介入"
   - "审稿人说我的读法合格但缺乏介入性，怎么把主张和意义讲清楚？"
+examples_ar:
+  - "استخدم حجة وتدخل CI لهذه المهمة"
+  - "ساعدني في تطبيق حجة وتدخل CI على مشروعي الحالي"
 ---
 
 # Argument & Intervention (ci-argument-and-intervention)

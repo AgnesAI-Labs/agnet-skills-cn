@@ -1,5 +1,6 @@
 ---
 name: "jar-review-process"
+name_ar: "عملية المراجعة لـ JAR"
 description: >-
   Use when setting expectations for how Journal of Accounting Research (JAR) review and decisions work, or when reading a JAR decision letter — the Senior-Editor-panel structure, double-anonymized review, the desk-screen and tiered-fee gate, and the distinctive Ray Ball Conference and Registered Reports tracks. Explains the process; it does not draft the R&R response (jar-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jar review process for this task
   - Help me apply jar review process to my current project
 name_zh: "《Journal of Accounting Research》审稿流程"
+description_ar: "يُستخدم عند وضع توقعات لكيفية عمل مراجعة وقرارات Journal of Accounting Research (JAR)، أو عند قراءة خطاب قرار JAR — هيكل لجنة المحررين الكبار، والمراجعة المزدوجة إخفاء الهوية، وبوابة الفحص المكتبي والرسوم المتدرجة، ومسارات مؤتمر Ray Ball Conference والتقارير المسجلة المميزة. يشرح العملية؛ ولا يصوغ رد R&R (jar-rebuttal)."
 description_zh: "说明《Journal of Accounting Research》（JAR）的评审与决策机制：高级编辑小组结构、双盲评审、初筛与分档投稿费门槛，以及 Ray Ball 会议和注册报告等特色通道。"
 examples_zh:
   - "投 JAR 之前，帮我讲清楚高级编辑小组和双盲评审怎么运作"
   - "收到 JAR 决定信，帮我判断是常规修改还是可以考虑注册报告通道"
+examples_ar:
+  - "استخدم عملية المراجعة لـ JAR لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة لـ JAR على مشروعي الحالي"
 ---
 
 # Understanding the JAR Review Process (jar-review-process)

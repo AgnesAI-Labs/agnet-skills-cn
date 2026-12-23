@@ -1,17 +1,23 @@
 ---
 name: web-design-reviewer
+name_ar: "مراجع تصميم الويب"
 name_zh: "网页设计巡检"
+description_ar: "تتيح هذه المهارة الفحص البصري للمواقع التي تعمل محليًا أو عن بُعد لتحديد مشكلات التصميم وإصلاحها. تُستدعى عند طلبات مثل \"راجع تصميم الموقع\"، \"افحص واجهة المستخدم\"، \"أصلح التخطيط\"، \"ابحث عن مشكلات التصميم\". تكتشف مشكلات التصميم المتجاوب وإمكانية الوصول والاتساق البصري وكسر التخطيط، ثم تنفّذ الإصلاحات على مستوى الكود المصدري."
 description: "This skill enables visual inspection of websites running locally or remotely to identify and fix design issues. Triggers on requests like \"review website design\", \"check the UI\", \"fix the layout\", \"find design problems\". Detects issues with responsive design, accessibility, visual consistency, and layout breakage, then performs fixes at the source code level."
 description_zh: "对本地或远程网站做视觉巡检并修复设计问题：响应式、无障碍、视觉一致性与布局破坏，定位后在源码层面修复。被要求看 UI、修布局、找设计问题时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Review our site design and fix issues"
   - "Why does the layout break on mobile?"
 examples_zh:
   - "巡检一下我们的站点设计并修掉问题"
   - "移动端布局怎么乱了？"
+examples_ar:
+  - "راجع تصميم موقعنا وأصلح المشكلات"
+  - "لماذا ينكسر التخطيط على الهاتف المحمول؟"
 author: GitHub
 version: 1.0.0
 tags:

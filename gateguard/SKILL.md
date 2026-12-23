@@ -1,17 +1,23 @@
 ---
 name: gateguard
+name_ar: "حوكمة الوصول GateGuard"
 name_zh: "前置事实门禁"
+description_ar: "أنماط التحكم في الوصول والتصاريح لواجهات API والوكلاء ونقاط نهاية LLM."
 description: API、エージェント、およびLLMエンドポイントのアクセス制御と認可パターン。
 description_zh: "API、智能体与 LLM 端点的访问控制与授权模式；作为 PreToolUse 钩子强制代理在编辑前先调查——不问自我评估式的你确定吗，而要求拿出具体事实。需要给代理加事实门槛时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add a pre-action gate to my agent"
   - "Force investigation before edits"
 examples_zh:
   - "给我的代理加一个动手前的事实门禁"
   - "改代码前强制先调查清楚"
+examples_ar:
+  - "أضف بوابة قبل الإجراء إلى وكيلي"
+  - "فرض التحقيق قبل التعديلات"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

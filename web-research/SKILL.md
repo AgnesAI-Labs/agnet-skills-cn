@@ -1,5 +1,6 @@
 ---
 name: web-research
+name_ar: "البحث على الويب"
 description: >-
   Deep web research with Brave Search API. Find sources, extract content, and
   compile comprehensive reports. Use when a user asks to research a topic on the
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - research
   - web-search
@@ -22,11 +24,15 @@ examples:
   - Use web research for this task
   - Help me apply web research to my current project
 name_zh: "网页深度研究"
+description_ar: "بحث عميق على الويب باستخدام Brave Search API. اعثر على المصادر، واستخرج المحتوى، وجمّع تقارير شاملة. يُستخدم عندما يطلب المستخدم البحث عن موضوع على الويب، أو إيجاد معلومات عبر الإنترنت، أو تجميع تقرير بحثي، أو البحث في الإنترنت عن مصادر، أو التعمّق في موضوع، أو جمع مصادر ويب لتقرير، أو التحقيق في موضوع بشكل شامل باستخدام مصادر متعددة عبر الإنترنت."
 description_zh: >-
   借助 Brave Search API 进行深度网络调研，规划检索问题、抓取并提取网页内容、交叉核对多个来源，最终整理出带引用和知识缺口的结构化研究报告。
 examples_zh:
   - "帮我调研 2026 年主流向量数据库的优缺点，输出一份带来源引用的报告"
   - "对这个行业做一次深度调研，把互相矛盾的数据和来源都列出来"
+examples_ar:
+  - "استخدم البحث على الويب لهذه المهمة"
+  - "ساعدني في تطبيق البحث على الويب على مشروعي الحالي"
 ---
 
 # Web Research

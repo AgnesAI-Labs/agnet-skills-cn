@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-notifications-python"
+name_ar: "إشعارات الحساب — Python SDK"
 description: >-
   Configure notification channels and settings for account alerts and events. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account notifications python for this task
   - Help me apply telnyx account notifications python to my current project
 name_zh: "Telnyx 账户通知设置（Python）"
+description_ar: "هيّئ قنوات الإشعارات وإعداداتها لتنبيهات الحساب وأحداثه. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "使用 Telnyx Python SDK 维护账户通知渠道与提醒设置，让余额、用量等事件触发通知。"
 examples_zh:
   - "用 Python SDK 创建 Telnyx 账户通知渠道并设置接收事件"
   - "用 Python 更新账户的余额不足提醒"
+examples_ar:
+  - "استخدم إشعارات الحساب — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق إشعارات الحساب — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

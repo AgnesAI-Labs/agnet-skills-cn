@@ -1,5 +1,6 @@
 ---
 name: github-actions
+name_ar: "أتمتة CI/CD عبر GitHub Actions"
 description: >-
   GitHub Actions runs CI/CD pipelines defined as YAML workflows inside a GitHub
   repository. Use when someone asks to "set up CI", "add a GitHub Actions
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - github-actions
   - cicd
@@ -23,11 +25,15 @@ examples:
   - Use github actions for this task
   - Help me apply github actions to my current project
 name_zh: "GitHub Actions CI/CD"
+description_ar: "تشغّل GitHub Actions خطوط أنابيب CI/CD معرّفة كسير عمل YAML داخل مستودع GitHub. يُستخدم عندما يطلب أحد «إعداد CI»، «إضافة سير عمل GitHub Actions»، «تشغيل الاختبارات في كل طلب سحب»، «تخزين التبعيات مؤقتًا»، «بناء مصفوفة»، «النشر من Actions»، «دفع صورة Docker إلى ghcr.io» أو «إعادة استخدام سير عمل»، أو يحتاج إلى شرح المشغّلات والأسرار والبيئات والقطع الأثرية والأذونات."
 description_zh: >-
   在 GitHub 仓库中编写和配置 YAML 工作流实现 CI/CD，涵盖触发条件、依赖缓存、矩阵构建、密钥与环境、制品、权限以及推送到 GitHub Container Registry。
 examples_zh:
   - "给仓库加一个 CI 工作流，每次 PR 跑 lint 和测试，main 分支自动部署。"
   - "把测试结果以评论形式发到 PR 上，并缓存依赖加快构建。"
+examples_ar:
+  - "استخدم أتمتة CI/CD عبر GitHub Actions لهذه المهمة"
+  - "ساعدني في تطبيق أتمتة CI/CD عبر GitHub Actions على مشروعي الحالي"
 ---
 
 # GitHub Actions

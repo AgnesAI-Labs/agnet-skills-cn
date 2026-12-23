@@ -1,5 +1,6 @@
 ---
 name: "sensys-supplementary"
+name_ar: "ملاحق SenSys"
 description: >-
   Use when deciding what goes in a SenSys paper's body versus its unlimited references and appendices versus HotCRP fields — keeping the double-column body carrying the argument, moving full protocols, extra plots, and derivations to the appendix, blinding anonymous artifact links, and keeping the Response to Reviewers out of the body.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use sensys supplementary for this task
   - Help me apply sensys supplementary to my current project
 name_zh: "SenSys 补充材料"
+description_ar: "يُستخدم عند تحديد ما يوضع في متن ورقة SenSys مقابل مراجعها غير المحدودة وملاحقها مقابل حقول HotCRP — إبقاء المتن مزدوج الأعمدة يحمل الحجة، ونقل البروتوكولات الكاملة والمخططات الإضافية والاشتقاقات إلى الملحق، وإخفاء روابط النماذج المجهولة، وإبقاء الرد على المراجعين خارج المتن."
 description_zh: "划分 SenSys 论文正文、不限页数参考文献与附录、HotCRP 字段的各自内容，把完整协议、额外图表和推导移入附录，保持匿名产物链接，并把审稿回复排除在正文之外。"
 examples_zh:
   - "我的 SenSys 论文协议和图放正文还是附录？帮我划分"
   - "检查 SenSys 补充材料里的匿名产物链接会不会泄露身份"
+examples_ar:
+  - "استخدم ملاحق SenSys لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق SenSys على مشروعي الحالي"
 ---
 
 # SenSys Supplementary Material

@@ -1,5 +1,6 @@
 ---
 name: "isca-author-response"
+name_ar: "ردّ المؤلفين في ISCA"
 description: >-
   Use when ISCA reviews arrive and the rebuttal-plus-revision window opens — triaging objections by what a three-week window can actually fix, deciding between textual rebuttal and a revised PDF with new experiments, structuring responses that arm a champion at the PC meeting, and avoiding window-burning mistakes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - author
@@ -16,10 +18,14 @@ examples:
   - Use isca author response for this task
   - Help me apply isca author response to my current project
 name_zh: "ISCA 审稿回复"
+description_ar: "يُستخدم عند وصول مراجعات ISCA وفتح نافذة الردّ والمراجعة — فرز الاعتراضات بحسب ما يمكن لنافذة مدتها ثلاثة أسابيع إصلاحه فعلاً، والاختيار بين ردّ نصي ونسخة PDF منقّحة بتجارب جديدة، وهيكلة ردود تمنح أحد المؤيدين حجة في اجتماع لجنة البرنامج، وتجنّب الأخطاء التي تستهلك النافذة."
 description_zh: "在 ISCA 反驳与修改合一的三周窗口内组织应对：先按三周内能真正解决的问题给审稿意见分诊，决定做纯文字反驳还是带新实验的修订版，写出能在程序委员会会议上帮论文争取支持者的回复，并避开浪费窗口的错误。"
 examples_zh:
   - "ISCA 给了三周反驳加修改时间，帮我把审稿意见按值不值得补实验分个优先级"
   - "反驳窗口期间我该只写信还是改论文？帮我把回复结构写成能争取 PC 支持者的样子"
+examples_ar:
+  - "استخدم ردّ المؤلفين في ISCA لهذه المهمة"
+  - "ساعدني في تطبيق ردّ المؤلفين في ISCA على مشروعي الحالي"
 ---
 
 # ISCA Author Response

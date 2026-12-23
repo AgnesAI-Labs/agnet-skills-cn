@@ -1,5 +1,6 @@
 ---
 name: "sigmod-reproducibility"
+name_ar: "قابلية تكرار SIGMOD"
 description: >-
   Use when hardening the reproducibility story of a SIGMOD submission, covering PACMMOD's expectation that code, data, scripts, and notebooks be shared, experiment provenance from config to figure, dataset and workload disclosure, variance reporting for systems numbers, and alignment with later ARI badging.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use sigmod reproducibility for this task
   - Help me apply sigmod reproducibility to my current project
 name_zh: "ACM SIGMOD 可复现性"
+description_ar: "يُستخدم عند تقوية قصة قابلية التكرار لمساهمة SIGMOD، ويغطي توقع PACMMOD مشاركة الكود والبيانات والسكربتات ودفاتر الملاحظات، ومصدر التجارب من الإعداد إلى الشكل، والإفصاح عن مجموعة البيانات وحمل العمل، والإبلاغ عن التباين لأرقام الأنظمة، والتوافق مع شارات ARI لاحقًا."
 description_zh: "夯实 SIGMOD 投稿的可复现叙事，满足 PACMMOD 对代码、数据、脚本与笔记本共享的期待，追踪从配置到图表的实验来源，披露数据集与负载、系统结果方差，并衔接后续 ARI 徽章。"
 examples_zh:
   - "SIGMOD 论文的代码数据怎么共享才符合 PACMMOD 期待？"
   - "帮我整理从配置到图表的实验来源和系统结果方差"
+examples_ar:
+  - "استخدم قابلية تكرار SIGMOD لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Reproducibility

@@ -1,5 +1,6 @@
 ---
 name: "ier-theory-model"
+name_ar: "النموذج النظري لـ IER"
 description: >-
   Use when the model is the contribution for an International Economic Review (IER) manuscript and its assumptions, results, or comparative statics are not yet tight. Stress-tests load-bearing assumptions, generality, and the proof to IER's theory/structural bar; it does not write the proofs.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use ier theory model for this task
   - Help me apply ier theory model to my current project
 name_zh: "《International Economic Review》理论模型"
+description_ar: "استخدمه عندما يكون النموذج هو المساهمة في مخطوطة International Economic Review (IER) وافتراضاته أو نتائجه أو مقارناته الساكنة ليست محكمة بعد. يختبر بصرامة الافتراضات الحاملة والعمومية والإثبات مقابل معيار النظرية/البنية في IER؛ ولا يكتب الإثباتات."
 description_zh: "当模型本身是 International Economic Review 稿件贡献时，检验核心假设、一般性、均衡存在唯一性和比较静态符号，按 IER 偏理论、重结构的标准判断结果是否稳健，不代写证明。"
 examples_zh:
   - "审稿人怀疑我的均衡结果依赖函数形式，帮我把 IER 模型的假设和比较静态检查一遍"
   - "我的模型数值上成立但说不清哪个假设在起作用，该怎么梳理？"
+examples_ar:
+  - "استخدم النموذج النظري لـ IER لهذه المهمة"
+  - "ساعدني في تطبيق النموذج النظري لـ IER على مشروعي الحالي"
 ---
 
 # Theory and Model Craft (ier-theory-model)

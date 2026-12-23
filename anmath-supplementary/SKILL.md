@@ -1,5 +1,6 @@
 ---
 name: "anmath-supplementary"
+name_ar: "ملاحق Annals of Mathematics"
 description: >-
   Use when deciding what belongs in appendices versus the main text of a pure-mathematics manuscript for Annals of Mathematics — technical/auxiliary results, long computations, and machine-assisted computation. Math journals generally have no science-style "supplemental material"; everything essential stays in the main text.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use anmath supplementary for this task
   - Help me apply anmath supplementary to my current project
 name_zh: "《Annals of Mathematics》附录与辅助结果"
+description_ar: "يُستخدم عند تحديد ما ينتمي إلى الملاحق مقابل المتن الرئيسي لمخطوطة رياضيات بحتة لمجلة Annals of Mathematics — النتائج التقنية/المساعدة والحسابات الطويلة والحسابات بمساعدة الآلة. عادةً لا تحتوي مجلات الرياضيات على «مواد تكميلية» بأسلوب العلوم؛ وكل ما هو أساسي يبقى في المتن الرئيسي."
 description_zh: "决定 Annals of Mathematics 稿件中哪些内容放附录、哪些留正文：技术性与辅助结果、冗长计算和机器辅助计算；纯数学期刊通常没有科学论文式补充材料，必要内容都应留在正文。"
 examples_zh:
   - "这个很长的自包含计算该放附录还是正文，帮我按 Annals of Mathematics 的惯例判断"
   - "我的证明依赖机器计算，帮我规划附录里要记录哪些计算细节和代码"
+examples_ar:
+  - "استخدم ملاحق Annals of Mathematics لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Appendices and Auxiliary Results (anmath-supplementary)

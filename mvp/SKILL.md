@@ -1,5 +1,6 @@
 ---
 name: mvp
+name_ar: "MVP"
 description: >-
   Plans a minimum viable product: states what the first release must teach,
   picks the cheapest form that can teach it (hand-delivered service, assembled
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - mvp
   - startup
@@ -25,11 +27,15 @@ examples:
   - Use mvp for this task
   - Help me apply mvp to my current project
 name_zh: "最小可行产品规划"
+description_ar: "يخطّط منتجًا أدنى قابلًا للتطبيق: يذكر ما يجب أن يعلّمه أول إصدار، ويختار أرخص شكل يمكن أن يعلّمه (خدمة مُسلّمة يدويًا، أدوات مجمّعة، أو مسار كودي واحد)، ويزن السعة بأيام شخص، ويرتّب النطاق حسب الجهد إلى must وshould وcould وnot-this-time، ويعرّف المقياس وخط النجاح اللذين يحددان ما يحدث بعد الإطلاق. استخدمه عندما يقول شخص «ما الذي يجب أن يدخل v1» أو «ساعدني في تحديد نطاق MVP» أو «قلّص قائمة الميزات» أو «لدينا أسبوعان للإطلاق» أو «خطّط الإصدار الأول» أو يستمر في إضافة ميزات قبل أول إطلاق."
 description_zh: >-
   规划最小可行产品：明确首个版本要验证的假设，选择成本最低的发布形式，按人日预算容量，把范围按投入划分为必做、应做、可做和暂不做，并定义上线后的衡量指标与通过线。
 examples_zh:
   - "我们只有两周时间上线，帮我规划第一版 MVP 的范围和预算"
   - "帮我把这份功能清单砍成 must、should、could 和暂不做，并定好上线后的验收指标"
+examples_ar:
+  - "استخدم MVP لهذه المهمة"
+  - "ساعدني في تطبيق MVP على مشروعي الحالي"
 ---
 
 # MVP: Scope and Ship the First Version

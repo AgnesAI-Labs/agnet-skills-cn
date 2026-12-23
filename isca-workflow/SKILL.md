@@ -1,5 +1,6 @@
 ---
 name: "isca-workflow"
+name_ar: "سير عمل ISCA"
 description: >-
   Use when planning a full ISCA campaign on a calendar — working back from the expected mid-November abstract and paper deadlines to freeze simulation evidence in time, staffing the winter two-round review wait, preparing for the February-March rebuttal and revision window, and branching to camera-ready, artifacts, and the June conference.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use isca workflow for this task
   - Help me apply isca workflow to my current project
 name_zh: "ISCA 项目流程"
+description_ar: "يُستخدم عند تخطيط حملة ISCA كاملة على التقويم — العمل رجوعاً من مواعيد الملخص والورقة المتوقعة في منتصف نوفمبر لتثبيت أدلة المحاكاة في الوقت المحدد، وتوفير الكوادر لانتظار المراجعة الشتوية على جولتين، والاستعداد لنافذة الردّ والمراجعة في فبراير-مارس، والتفرع إلى النسخة النهائية والمنتجات ومؤتمر يونيو."
 description_zh: "按年度周期规划完整的 ISCA 投稿计划：从预计 11 月中旬摘要和全文截止倒推何时冻结仿真证据，安排冬季两轮审稿等待期的人员分工，准备 2 至 3 月的反驳修改窗口，并分流到最终版、产物评审和 6 月会议。"
 examples_zh:
   - "以 ISCA 为目标帮我倒排从冻结仿真到开会前的完整项目时间线"
   - "ISCA 十一月截稿，帮我把冬季审稿等待期和二月反驳窗口的任务分给组员"
+examples_ar:
+  - "استخدم سير عمل ISCA لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ISCA على مشروعي الحالي"
 ---
 
 # ISCA Workflow

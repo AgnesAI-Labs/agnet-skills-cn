@@ -1,5 +1,6 @@
 ---
 name: "performing-android-app-static-analysis-with-mobsf"
+name_ar: "تحليل تطبيقات Android الساكن بـ MobSF"
 description: >-
   'Performs automated static analysis of Android applications using Mobile Security Framework (MobSF) to identify hardcoded secrets, insecure permissions, vulnerable components, weak cryptography, and code-level security flaws without executing the application. Use when assessing Android APK/AAB files for security vulnerabilities before deployment, during penetration testing, or as part of CI/CD security gates. Activates for requests involving Android static analysis, MobSF scanning, APK security assessment, or mobile application code review. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - android
   - app
@@ -18,10 +20,14 @@ examples:
   - Use performing android app static analysis with mobsf for this task
   - Help me apply performing android app static analysis with mobsf to my current project
 name_zh: "MobSF Android 应用静态分析"
+description_ar: "ينفّذ تحليلًا ساكنًا آليًا لتطبيقات Android باستخدام Mobile Security Framework (MobSF) لتحديد الأسرار المضمّنة والصلاحيات غير الآمنة والمكوّنات الضعيفة والتشفير الضعيف وعيوب الأمان في الشيفرة دون تشغيل التطبيق. استخدمه عند تقييم ملفات Android APK/AAB لثغرات الأمان قبل النشر، أو أثناء اختبار الاختراق، أو كجزء من بوابات الأمان في CI/CD. يُفعَّل للطلبات المتعلقة بالتحليل الساكن لـ Android، أو فحص MobSF، أو تقييم أمان APK، أو مراجعة شيفرة تطبيقات الجوال."
 description_zh: "用 Mobile Security Framework（MobSF）对 Android APK/AAB 做自动化静态分析，在不运行应用的情况下发现硬编码密钥、不安全权限、可导出组件、弱加密和代码层安全缺陷，可集成进 CI/CD 安全门禁。"
 examples_zh:
   - "用 MobSF 扫一下这个 Android APK，看看有没有硬编码密钥和危险权限"
   - "把 MobSF 静态扫描接入 Android 构建流水线，发现高危项就阻止发布"
+examples_ar:
+  - "استخدم تحليل تطبيقات Android الساكن بـ MobSF لهذه المهمة"
+  - "ساعدني في تطبيق تحليل تطبيقات Android الساكن بـ MobSF على مشروعي الحالي"
 ---
 # Performing Android App Static Analysis with MobSF
 

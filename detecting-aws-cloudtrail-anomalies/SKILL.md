@@ -1,5 +1,6 @@
 ---
 name: "detecting-aws-cloudtrail-anomalies"
+name_ar: "كشف شذوذ AWS CloudTrail"
 description: >-
   Detect unusual API call patterns in AWS CloudTrail logs using boto3, statistical baselining, and behavioral analysis to identify credential compromise, privilege escalation, and unauthorized resource access.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - cloudtrail
@@ -16,10 +18,14 @@ examples:
   - Use detecting aws cloudtrail anomalies for this task
   - Help me apply detecting aws cloudtrail anomalies to my current project
 name_zh: "AWS CloudTrail 异常检测"
+description_ar: "اكتشف أنماط استدعاء API غير المعتادة في سجلات AWS CloudTrail باستخدام boto3 وخطوط الأساس الإحصائية والتحليل السلوكي لتحديد اختراق بيانات الاعتماد وتصعيد الامتيازات والوصول غير المصرح به إلى الموارد."
 description_zh: "使用 boto3 查询 AWS CloudTrail 日志，通过统计基线和行为分析识别异常 API 调用模式，发现凭证泄露、权限提升和未授权资源访问。"
 examples_zh:
   - "用 boto3 拉取最近的 CloudTrail 事件，建立调用基线并找出异常的 API 调用"
   - "帮我查 CloudTrail 里有没有新出现的 event source 或异常地域的 API 调用"
+examples_ar:
+  - "استخدم كشف شذوذ AWS CloudTrail لهذه المهمة"
+  - "ساعدني في تطبيق كشف شذوذ AWS CloudTrail على مشروعي الحالي"
 ---
 # Detecting AWS CloudTrail Anomalies
 

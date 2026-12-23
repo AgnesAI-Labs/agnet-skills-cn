@@ -1,5 +1,6 @@
 ---
 name: sequelize
+name_ar: "Sequelize"
 description: >-
   Sequelize is a promise-based ORM for Node.js supporting PostgreSQL, MySQL,
   MariaDB, SQLite, and MS SQL. Use when a user asks to define Sequelize models,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - sequelize
   - orm
@@ -22,11 +24,15 @@ examples:
   - Use sequelize for this task
   - Help me apply sequelize to my current project
 name_zh: "Sequelize ORM 开发"
+description_ar: "Sequelize هي مكتبة ORM قائمة على الوعود لـ Node.js تدعم PostgreSQL وMySQL وMariaDB وSQLite وMS SQL. استخدمها عندما يطلب المستخدم تعريف نماذج Sequelize، أو كتابة استعلامات مع الارتباطات والتحميل المسبق، أو إنشاء الترحيلات أو تشغيلها عبر sequelize-cli، أو استخدام المعاملات، أو ضبط تجميع الاتصالات في خلفية Node.js أو TypeScript."
 description_zh: >-
   Sequelize 是 Node.js 的 Promise 风格 ORM，支持 PostgreSQL、MySQL、MariaDB、SQLite 和 MSSQL，适用于定义模型、关联查询与预加载、用 sequelize-cli 执行迁移、事务处理和连接池调优。
 examples_zh:
   - "用 Sequelize 定义用户和文章模型，查询最新 10 个用户及其已发布文章"
   - "写一个 sequelize-cli 迁移，安全地给表新增一列"
+examples_ar:
+  - "استخدم Sequelize لهذه المهمة"
+  - "ساعدني في تطبيق Sequelize على مشروعي الحالي"
 ---
 
 # Sequelize — Node.js SQL ORM

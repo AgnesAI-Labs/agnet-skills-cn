@@ -1,5 +1,6 @@
 ---
 name: adaptyv
+name_ar: "Adaptyv Bio"
 description: >-
   Uses the Adaptyv Bio Foundry API and Python SDK to design protein
   characterization experiments, estimate costs, submit sequences, monitor
@@ -13,17 +14,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - adaptyv
 examples:
   - Use adaptyv for this task
   - Help me apply adaptyv to my current project
 name_zh: "Adaptyv 蛋白实验平台"
+description_ar: "يستخدم API وSDK Python لـ Adaptyv Bio Foundry لتصميم تجارب توصيف البروتين، وتقدير التكاليف، وتقديم التسلسلات، ومراقبة تقدم المختبر، واسترجاع النتائج. ينطبق على Adaptyv Foundry وكتالوج أهدافه، وفحوص الربط والمقايسات الألفة، والاستقرار الحراري، والتعبير، والتألق، وتقسيم الحواتم (epitope binning)، وسير عمل نشاط الإنزيم، بما في ذلك الشيفرة التي تستخدم adaptyv أو FoundryClient."
 description_zh: >-
   通过 Adaptyv Bio Foundry 的 API 和 Python SDK 设计蛋白质表征实验，估算费用、提交序列、跟踪实验室进度并取回结果，支持结合筛选、亲和力、热稳定性、表达、荧光、表位分组和酶活等工作流。
 examples_zh:
   - "把这批候选蛋白序列提交到 Adaptyv 做结合筛选，先帮我估算费用"
   - "查询之前在 Adaptyv 提交的亲和力实验进度，并取回全部结果"
+examples_ar:
+  - "استخدم Adaptyv Bio لهذه المهمة"
+  - "ساعدني في تطبيق Adaptyv Bio على مشروعي الحالي"
 ---
 
 # Adaptyv Bio Foundry API

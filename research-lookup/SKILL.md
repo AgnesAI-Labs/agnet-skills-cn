@@ -1,5 +1,6 @@
 ---
 name: research-lookup
+name_ar: "البحث عن الأدلة البحثية"
 description: >-
   Compiles current scholarly evidence for a scientific manuscript or research
   brief when the user explicitly asks to gather literature, references,
@@ -13,6 +14,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - research
   - lookup
@@ -20,11 +22,15 @@ examples:
   - Use research lookup for this task
   - Help me apply research lookup to my current project
 name_zh: "学术文献检索"
+description_ar: "يجمع الأدلة العلمية الحالية لمخطوطة علمية أو موجز بحثي عندما يطلب المستخدم صراحةً جمع الأدبيات أو المراجع أو الأدلة الخلفية أو النتائج المتنافسة أو حزمة بحثية للمخطوطة. يستخدم Parallel Search افتراضيًا، وParallel Extract لاسترجاع المصادر، وParallel Research للعمل العميق/الشامل صراحةً، وParallel Chat الاختياري الصريح، وPerplexity اختياريًا فقط عندما يُطلب أو يُسمح به كبديل عند الفشل."
 description_zh: >-
   为科学论文或研究简报系统检索当前学术证据，默认通过 Parallel Search 与 Extract 整理约 60 篇经核验的参考文献，并支持深度研究、批量模式和可选的 Perplexity 回退。
 examples_zh:
   - "帮我为这篇综述论文收集并核验 60 篇相关参考文献"
   - "围绕这个研究主题整理一份带来源证据的文献包"
+examples_ar:
+  - "استخدم البحث عن الأدلة البحثية لهذه المهمة"
+  - "ساعدني في تطبيق البحث عن الأدلة البحثية على مشروعي الحالي"
 ---
 
 # Research Lookup

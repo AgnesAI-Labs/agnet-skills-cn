@@ -1,5 +1,6 @@
 ---
 name: "aistats-artifact-evaluation"
+name_ar: "تقييم مخرجات AISTATS"
 description: >-
   Use when packaging AISTATS code, data, proofs, simulation scripts, notebooks, random seeds, and logs as anonymous supplementary evidence or public post-acceptance artifacts, even when there is no separate artifact badge. Covers what statistically minded AISTATS reviewers inspect first and how to make Monte Carlo studies turnkey.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use aistats artifact evaluation for this task
   - Help me apply aistats artifact evaluation to my current project
 name_zh: "AISTATS 研究制品评估"
+description_ar: "يُستخدم عند تغليف شيفرة AISTATS وبياناتها وبراهينها وسكربتات المحاكاة ودفاتر notebooks والبذور العشوائية والسجلات كأدلة تكميلية مجهولة الهوية أو مخرجات عامة بعد القبول، حتى دون شارة مخرجات منفصلة. يغطي ما يفحصه محكّمو AISTATS ذوو الخلفية الإحصائية أولًا وكيفية جعل دراسات مونت كارلو جاهزة للتشغيل."
 description_zh: "为 AISTATS 投稿打包匿名研究制品：代码、数据、证明细节、仿真脚本、notebook、随机种子与日志，即使没有独立制品评审徽章，也让统计学取向的审稿人容易检查并让蒙特卡洛研究可一键复跑。"
 examples_zh:
   - "帮我把 AISTATS 的模拟脚本和随机种子整理成匿名可复跑的补充材料"
   - "没有 artifact badge，但审稿人想看代码，怎么匿名打包并避免泄露仓库归属？"
+examples_ar:
+  - "استخدم تقييم مخرجات AISTATS لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Artifact Evaluation

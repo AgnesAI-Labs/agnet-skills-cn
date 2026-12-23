@@ -1,5 +1,6 @@
 ---
 name: "telnyx-storage-go"
+name_ar: "التخزين — Go SDK"
 description: >-
   Manage cloud storage buckets and objects using the S3-compatible Telnyx Storage API. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - storage
@@ -16,10 +18,14 @@ examples:
   - Use telnyx storage go for this task
   - Help me apply telnyx storage go to my current project
 name_zh: "Telnyx 对象存储（Go）"
+description_ar: "أدِر دلاء التخزين السحابي وكائناته باستخدام واجهة Telnyx Storage API المتوافقة مع S3. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "基于 Telnyx Go SDK，操作兼容 S3 的 Telnyx Storage API，创建和管理云存储桶（bucket）与对象（object），附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 创建 Telnyx 对象存储桶并上传一个文件对象"
   - "用 Go SDK，列出存储桶里的对象并生成下载链接"
+examples_ar:
+  - "استخدم التخزين — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق التخزين — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

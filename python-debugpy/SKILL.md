@@ -1,17 +1,23 @@
 ---
 name: python-debugpy
+name_ar: "تنقيح Python باستخدام debugpy"
 name_zh: "Python 调试"
+description_ar: "نقّح Python باستخدام pdb وbreakpoint() وفحص ما بعد الانهيار والربط عن بُعد بـ debugpy."
 description: Debug Python with pdb, breakpoint(), post-mortem inspection, and debugpy remote attach.
 description_zh: "用 pdb、breakpoint()、事后检查与 debugpy 远程 attach 调试 Python：隐藏变量、状态混乱、失败测试、子进程与无头环境；原则是选能到达坏帧的最小调试器。要交互式调试 Python 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Debug why this state mutates unexpectedly"
   - "Attach debugpy to the remote service"
 examples_zh:
   - "查一下这个状态为什么被意外改动"
   - "给远程服务挂一个 debugpy"
+examples_ar:
+  - "نقّح سبب تغيّر هذه الحالة بشكل غير متوقع"
+  - "اربط debugpy بالخدمة البعيدة"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "journal-of-monetary-economics"
+name_ar: "دليل التقديم إلى مجلة الاقتصاد النقدي (JME)"
 description: >-
   Use when targeting Journal of Monetary Economics (JME) or deciding whether a macro / monetary manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - monetary
@@ -16,10 +18,14 @@ examples:
   - Use journal of monetary economics for this task
   - Help me apply journal of monetary economics to my current project
 name_zh: "《Journal of Monetary Economics》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الاقتصاد النقدي (JME) أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد الكلي أو النقدي تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断宏观经济与货币政策稿件是否适合 Journal of Monetary Economics，注重商业周期、货币财政政策、通胀与增长的定量理论结合数据，帮助检验模型是否真正回应宏观问题并完成体例与投稿前复核。"
 examples_zh:
   - "这篇货币政策 DSGE 稿适合投 Journal of Monetary Economics 吗？"
   - "投 JME 前检查模型是否认真面对数据"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة الاقتصاد النقدي (JME) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة الاقتصاد النقدي (JME) على مشروعي الحالي"
 ---
 
 # Journal of Monetary Economics (journal-of-monetary-economics)

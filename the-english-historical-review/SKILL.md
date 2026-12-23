@@ -1,5 +1,6 @@
 ---
 name: "the-english-historical-review"
+name_ar: "مجلة The English Historical Review (EHR)"
 description: >-
   Use when targeting The English Historical Review (EHR) or deciding whether a British, European, or world history manuscript fits this venue. Encodes the journal's fit, its archival and empirical-rigor bar, primary-source and historiographical expectations, Chicago house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - english
   - historical
@@ -16,10 +18,14 @@ examples:
   - Use the english historical review for this task
   - Help me apply the english historical review to my current project
 name_zh: "《The English Historical Review》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The English Historical Review (EHR) أو تحديد ما إذا كانت مخطوطة في التاريخ البريطاني أو الأوروبي أو العالمي تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار الصرامة الأرشيفية والتجريبية وتوقعات المصادر الأولية والكتابة التاريخية وأسلوب Chicago ومعايير التحكيم المزدوج وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断英国、欧洲或世界史稿件是否适合投牛津大学出版社的《The English Historical Review》（EHR）：该刊强调档案与实证严谨性，考察一手史料基础、史学史对话、芝加哥体例与双盲规范以及宽时段覆盖，并指出投稿前容易被拒的环节。"
 examples_zh:
   - "这篇研究近代早期英国地方社会的论文适合投 English Historical Review 吗"
   - "按 EHR 的档案严谨性要求帮我检查史料基础和史学史定位"
+examples_ar:
+  - "استخدم مجلة The English Historical Review (EHR) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The English Historical Review (EHR) على مشروعي الحالي"
 ---
 
 # The English Historical Review (the-english-historical-review)

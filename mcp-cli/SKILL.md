@@ -1,17 +1,23 @@
 ---
 name: mcp-cli
+name_ar: "سطر أوامر MCP"
 name_zh: "MCP 命令行访问"
+description_ar: "واجهة لخوادم MCP (بروتوكول سياق النموذج) عبر CLI. استخدمه عندما تحتاج إلى التفاعل مع أدوات أو واجهات API أو مصادر بيانات خارجية عبر خوادم MCP، أو سرد خوادم/أدوات MCP المتاحة، أو استدعاء أدوات MCP من سطر الأوامر."
 description: Interface for MCP (Model Context Protocol) servers via CLI. Use when you need to interact with external tools, APIs, or data sources through MCP servers, list available MCP servers/tools, or call MCP tools from command line.
 description_zh: "从命令行访问 MCP 服务器：列出可用的 MCP 服务器与工具、调用 MCP 工具，与 GitHub、文件系统、数据库和 API 等外部系统交互。需要用 CLI 操作 MCP 时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "List the available MCP servers"
   - "Call this MCP tool from the shell"
 examples_zh:
   - "列一下可用的 MCP 服务器"
   - "在命令行里调用这个 MCP 工具"
+examples_ar:
+  - "اسرد خوادم MCP المتاحة"
+  - "استدعِ أداة MCP هذه من الصدفة"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,17 +1,23 @@
 ---
 name: msstore-cli
+name_ar: "Microsoft Store CLI"
 name_zh: "Microsoft Store CLI"
+description_ar: "Microsoft Store Developer CLI (msstore) لنشر تطبيقات Windows إلى Microsoft Store. استخدمه عند طلب تهيئة بيانات اعتماد المتجر، أو سرد تطبيقات المتجر، أو فحص حالة التقديم، أو نشر التقديمات، أو إدارة flights الحزم، أو إعداد CI/CD لنشر المتجر، أو التكامل مع Partner Center. يدعم تطبيقات Windows App SDK/WinUI وUWP و.NET MAUI وFlutter وElectron وReact Native وPWA."
 description: Microsoft Store Developer CLI (msstore) for publishing Windows applications to the Microsoft Store. Use when asked to configure Store credentials, list Store apps, check submission status, publish submissions, manage package flights, set up CI/CD for Store publishing, or integrate with Partner Center. Supports Windows App SDK/WinUI, UWP, .NET MAUI, Flutter, Electron, React Native, and PWA applications.
 description_zh: "用 Microsoft Store Developer CLI（msstore）发布 Windows 应用：配置商店凭据、查询提交状态、管理 package flight、搭建商店发布 CI/CD 并对接 Partner Center，支持 WinUI、MAUI、Flutter、Electron 等技术栈。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Publish our app to the Microsoft Store"
   - "Check the submission status via CLI"
 examples_zh:
   - "把我们的应用发布到 Microsoft Store"
   - "用命令行查一下提交状态"
+examples_ar:
+  - "انشر تطبيقنا إلى Microsoft Store"
+  - "افحص حالة التقديم عبر CLI"
 author: GitHub
 version: 1.0.0
 tags:

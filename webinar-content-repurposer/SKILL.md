@@ -1,5 +1,6 @@
 ---
 name: webinar-content-repurposer
+name_ar: "إعادة توظيف محتوى الندوات"
 description: >-
   Transform webinar recordings into multiple content assets including blog post
   series, social media snippets, infographic ideas, email sequences, and sales
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - webinar
   - content
@@ -20,11 +22,15 @@ examples:
   - Use webinar content repurposer for this task
   - Help me apply webinar content repurposer to my current project
 name_zh: "网络研讨会内容复用"
+description_ar: "يحوّل تسجيلات الندوات إلى أصول محتوى متعددة تشمل سلاسل منشورات المدونة، ومقتطفات وسائل التواصل، وأفكار الرسوم المعلوماتية، وسلاسل البريد الإلكتروني، وصفحات بيع من صفحة واحدة. يستخرج اللحظات والاقتباسات والرؤى الأساسية لتحقيق أقصى عائد من المحتوى. يُستخدم عندما يحتاج المستخدمون إلى إعادة توظيف الندوات أو محتوى الفيديو أو العروض المباشرة إلى مواد تسويقية متعددة القنوات."
 description_zh: >-
   将网络研讨会录像转化为博客系列、社交媒体片段、信息图创意、邮件序列和销售单页等多种内容资产，提炼关键时刻、金句与洞察。
 examples_zh:
   - "把这期网络研讨会的逐字稿拆成博客系列和几条社媒短帖"
   - "从研讨会录像里提炼 10 句金句和一份邮件序列大纲"
+examples_ar:
+  - "استخدم إعادة توظيف محتوى الندوات لهذه المهمة"
+  - "ساعدني في تطبيق إعادة توظيف محتوى الندوات على مشروعي الحالي"
 ---
 
 # Webinar Content Repurposer

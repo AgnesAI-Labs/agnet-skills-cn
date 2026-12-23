@@ -1,5 +1,6 @@
 ---
 name: "ecj-replication-package"
+name_ar: "حزمة تكرار EJ"
 description: >-
   Use when assembling the data and code replication package for a The Economic Journal (EJ) manuscript to the RES / EJ Data Editor standard (DCAS-endorsed, Zenodo deposit, reproducibility check before final acceptance). Builds the package and README; it does not run the analysis itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use ecj replication package for this task
   - Help me apply ecj replication package to my current project
 name_zh: "《The Economic Journal》复现包"
+description_ar: "استخدمها عند تجميع حزمة بيانات وكود التكرار لمخطوطة The Economic Journal (EJ) وفق معيار RES / EJ Data Editor (معتمد من DCAS، وإيداع Zenodo، وفحص قابلية التكرار قبل القبول النهائي). تبني الحزمة وREADME؛ ولا تشغّل التحليل نفسه."
 description_zh: "按 RES 与 EJ 数据编辑的标准为 The Economic Journal 稿件整理数据和代码复现包：DCAS 认可、Zenodo 存档、终审前的可复现性检查，并编写 README 及受限数据的豁免申请说明。"
 examples_zh:
   - "帮我按 EJ 数据编辑的要求把这篇论文的数据和代码整理成 Zenodo 复现包并写好 README"
   - "我的数据有版权限制不能公开，在 The Economic Journal 复现包政策下该怎么申请豁免并记录访问方式？"
+examples_ar:
+  - "استخدم حزمة تكرار EJ لهذه المهمة"
+  - "ساعدني في تطبيق حزمة تكرار EJ على مشروعي الحالي"
 ---
 
 # Replication Package (ecj-replication-package)

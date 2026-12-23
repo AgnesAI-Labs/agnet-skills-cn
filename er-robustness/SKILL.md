@@ -1,5 +1,6 @@
 ---
 name: "er-robustness"
+name_ar: "متانة ER"
 description: >-
   Use when building or writing the robustness-check section of an Economic-Research manuscript — organizes checks by the identification threat each one answers, not as an undifferentiated pile.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - er
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use er robustness for this task
   - Help me apply er robustness to my current project
 name_zh: "《经济研究》稳健性检验"
+description_ar: "استخدمها عند بناء أو كتابة قسم فحوص المتانة لمخطوطة Economic Research — تنظم الفحوص حسب تهديد التحديد الذي يجيب عليه كل فحص، لا ككومة غير متمايزة."
 description_zh: "按识别威胁而非检验类型组织《经济研究》稿件的稳健性检验：针对遗漏变量、测量误差、样本选择等分别配置替换度量、Oster 边界、安慰剂、高维固定效应等检验，并区分稳健性、机制与异质性，结论统一为核心结论不变。"
 examples_zh:
   - "帮我给《经济研究》论文补稳健性，针对审稿人担心的遗漏变量和样本选择设计检验"
   - "我堆了一堆稳健性表但没回应主要威胁，帮我按识别威胁重新组织并加上 Oster 边界"
+examples_ar:
+  - "استخدم متانة ER لهذه المهمة"
+  - "ساعدني في تطبيق متانة ER على مشروعي الحالي"
 ---
 
 # 稳健性检验体系（er-robustness）

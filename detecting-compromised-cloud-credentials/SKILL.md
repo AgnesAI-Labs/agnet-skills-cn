@@ -1,5 +1,6 @@
 ---
 name: "detecting-compromised-cloud-credentials"
+name_ar: "كشف اختراق بيانات الاعتماد السحابية"
 description: >-
   'Detect compromised cloud credentials across AWS, Azure, and GCP by analyzing anomalous API activity, impossible-travel patterns, and credential-stuffing indicators using GuardDuty, Microsoft Defender for Identity, and Google SCC Event Threat Detection. Use when investigating alerts about cloud API activity from unfamiliar locations, responding to an exposed-credential notification, or scoping a credential compromise. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - compromised
   - cloud
@@ -16,10 +18,14 @@ examples:
   - Use detecting compromised cloud credentials for this task
   - Help me apply detecting compromised cloud credentials to my current project
 name_zh: "云凭据泄露检测"
+description_ar: "اكتشف بيانات اعتماد سحابية مخترقة عبر AWS وAzure وGCP بتحليل نشاط API الشاذ وأنماط السفر المستحيل ومؤشرات حشو بيانات الاعتماد باستخدام GuardDuty وMicrosoft Defender for Identity وGoogle SCC Event Threat Detection. استخدمها عند التحقيق في تنبيهات حول نشاط API سحابي من مواقع غير مألوفة، أو الاستجابة لإشعار بتعرّض بيانات اعتماد، أو تحديد نطاق اختراق بيانات الاعتماد."
 description_zh: "结合 GuardDuty、Microsoft Defender for Identity 和 Google SCC 事件威胁检测，通过异常 API 行为、不可能旅行和撞库指标识别 AWS、Azure、GCP 上被泄露的云凭据，适用于排查异地 API 调用告警或划定泄露范围。"
 examples_zh:
   - "收到一条云端凭据可能泄露的告警，帮我分析异常 API 调用范围"
   - "检查 GuardDuty 和 Defender 里是否有从陌生地点使用云凭据的记录"
+examples_ar:
+  - "استخدم كشف اختراق بيانات الاعتماد السحابية لهذه المهمة"
+  - "ساعدني في تطبيق كشف اختراق بيانات الاعتماد السحابية على مشروعي الحالي"
 ---
 
 # Detecting Compromised Cloud Credentials

@@ -1,17 +1,23 @@
 ---
 name: conversion-tracking
+name_ar: "تتبع التحويلات"
 name_zh: "转化追踪"
+description_ar: "عندما يريد المستخدم إعداد أو تدقيق أو إصلاح تتبع التحويلات إلى Google Ads وMeta وGA4 وLinkedIn وTikTok، أو يسأل لماذا التحويلات مفقودة أو مضاعفة: GTM، والبكسلات، وCAPI، وEnhanced Conversions، والاستيرادات دون اتصال. فعّله عند النجاح المؤكد، لا عند النقر على الإرسال؛ وتحقق من وصول تحويل تجريبي؛ وشخّص قبل التغيير؛ واعرض المسارات المجانية وافصح عن أدوات الشركاء. لخطط التتبع، انظر analytics. للإسناد، انظر attribution. للمزايدة، انظر ads."
 description: "When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: GTM, pixels, CAPI, Enhanced Conversions, offline imports. Fire on confirmed success, not the submit click; verify a test conversion arrives; diagnose before changing; offer free paths and disclose partner tools. For tracking plans, see analytics. For attribution, see attribution. For bidding, see ads."
 description_zh: "搭建、审计或修复 Google Ads、Meta、GA4、LinkedIn、TikTok 的转化追踪：GTM、像素、CAPI、增强转化与离线导入；转化在确认成功时上报而非点击时，先诊断再改动。追踪丢了或翻倍时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Why are our Meta conversions doubling?"
   - "Set up CAPI on our site properly"
 examples_zh:
   - "我们 Meta 的转化数怎么翻倍了？"
   - "帮我们正确接上 CAPI"
+examples_ar:
+  - "لماذا تتضاعف تحويلات Meta لدينا؟"
+  - "أعدّ CAPI على موقعنا بشكل صحيح"
 author: Corey Haines
 version: 1.0.6
 tags:

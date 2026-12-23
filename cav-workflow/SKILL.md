@@ -1,5 +1,6 @@
 ---
 name: "cav-workflow"
+name_ar: "سير عمل CAV"
 description: >-
   Use when planning a CAV (Computer Aided Verification) project timeline from venue and category selection through submission, the two-stage review with early reject and rebuttal, artifact evaluation by the AEC, and the LNCS open-access camera-ready, with backward-planning offsets for a verification-tool paper and honest handling of the single-annual-deadline cycle.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use cav workflow for this task
   - Help me apply cav workflow to my current project
 name_zh: "CAV 投稿流程"
+description_ar: "تُستخدم عند تخطيط الجدول الزمني لمشروع CAV (Computer Aided Verification) من اختيار الجهة والفئة حتى الإرسال، والمراجعة ذات المرحلتين مع الرفض المبكر والرد، وتقييم المخرجات من AEC، ونسخة LNCS المفتوحة الوصول النهائية، مع إزاحات تخطيط عكسي لورقة أداة تحقق والتعامل الصادق مع دورة الموعد السنوي الواحد."
 description_zh: "为 CAV 项目做从选刊选类、投稿、两阶段评审与 early reject/审稿回复、AEC artifact 评估到 LNCS 开放获取终版的时间线规划，为验证工具论文给出倒排节点并如实考虑一年一次的截止周期。"
 examples_zh:
   - "帮我从 CAV 的 AoE 截止日期倒排整个投稿和 artifact 评估时间线"
   - "CAV 一年只有一次截止，验证工具论文的完整流程节点有哪些？"
+examples_ar:
+  - "استخدم سير عمل CAV لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل CAV على مشروعي الحالي"
 ---
 
 # CAV Workflow

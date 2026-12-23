@@ -1,5 +1,6 @@
 ---
 name: "telnyx-storage-javascript"
+name_ar: "التخزين — JavaScript SDK"
 description: >-
   Manage cloud storage buckets and objects using the S3-compatible Telnyx Storage API. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - storage
@@ -16,10 +18,14 @@ examples:
   - Use telnyx storage javascript for this task
   - Help me apply telnyx storage javascript to my current project
 name_zh: "Telnyx 对象存储（JavaScript）"
+description_ar: "أدِر دلاء التخزين السحابي وكائناته باستخدام واجهة Telnyx Storage API المتوافقة مع S3. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "使用 Telnyx JavaScript SDK 操作兼容 S3 的 Telnyx Storage API，创建和管理云存储桶（bucket）与对象（object），含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
   - "用 JavaScript SDK 创建 Telnyx 对象存储桶并上传一个文件对象"
   - "用 JavaScript SDK，列出存储桶里的对象并生成下载链接"
+examples_ar:
+  - "استخدم التخزين — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق التخزين — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,5 +1,6 @@
 ---
 name: "rfs-internet-appendix"
+name_ar: "الملحق الإلكتروني لـ RFS"
 description: >-
   Use when deciding what belongs in the journal-hosted Internet Appendix vs. the main paper for a The Review of Financial Studies (RFS) manuscript, and how to structure it. Organizes supplementary material; does NOT generate the robustness content itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - internet
@@ -16,10 +18,14 @@ examples:
   - Use rfs internet appendix for this task
   - Help me apply rfs internet appendix to my current project
 name_zh: "《The Review of Financial Studies》网络附录"
+description_ar: "استخدمه عند تقرير ما ينتمي إلى الملحق الإلكتروني (Internet Appendix) المستضاف من الدورية مقابل الورقة الرئيسية في مخطوطة لمجلة The Review of Financial Studies (RFS)، وكيفية تنظيمه. ينظم المواد التكميلية؛ ولا يولّد محتوى المتانة نفسه."
 description_zh: "规划《The Review of Financial Studies》（RFS）期刊托管的 Internet Appendix：判断哪些辅助表、证明、数据构建细节和额外稳健性该放附录而非正文，并搭好附录结构。"
 examples_zh:
   - "帮我决定 RFS 稿子里哪些稳健性表该放进 Internet Appendix"
   - "RFS 的 Internet Appendix 该怎么组织章节和索引？"
+examples_ar:
+  - "استخدم الملحق الإلكتروني لـ RFS لهذه المهمة"
+  - "ساعدني في تطبيق الملحق الإلكتروني لـ RFS على مشروعي الحالي"
 ---
 
 # Internet Appendix (rfs-internet-appendix)

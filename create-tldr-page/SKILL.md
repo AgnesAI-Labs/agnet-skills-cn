@@ -1,17 +1,23 @@
 ---
 name: create-tldr-page
+name_ar: "إنشاء صفحة tldr"
 name_zh: "tldr 页面制作"
+description_ar: "أنشئ صفحة tldr من عناوين URL للتوثيق وأمثلة الأوامر، ويتطلب كلاهما URL واسم أمر."
 description: Create a tldr page from documentation URLs and command examples, requiring both URL and command name.
 description_zh: "从文档 URL 和命令示例生成符合 tldr-pages 标准的 tldr 页面，把冗长文档转成示例驱动的简明命令参考。需要同时提供文档 URL 与命令名。想给命令做速查页时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a tldr page for this command"
   - "Summarize these docs as a tldr page"
 examples_zh:
   - "给这个命令做一页 tldr"
   - "把这份文档浓缩成 tldr 页面"
+examples_ar:
+  - "أنشئ صفحة tldr لهذا الأمر"
+  - "لخّص هذه الوثائق كصفحة tldr"
 author: GitHub
 version: 1.0.0
 tags:

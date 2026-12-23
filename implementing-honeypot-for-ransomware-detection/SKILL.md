@@ -1,5 +1,6 @@
 ---
 name: "implementing-honeypot-for-ransomware-detection"
+name_ar: "تنفيذ honeypot لكشف برامج الفدية"
 description: >-
   'Deploys canary files, honeypot shares, and decoy systems to detect ransomware activity at the earliest possible stage. Configures canary tokens embedded in strategic file locations that trigger alerts when ransomware attempts encryption, uses honeypot network shares that mimic high-value targets, and deploys Thinkst Canary appliances for comprehensive deception-based detection. Activates for requests involving ransomware honeypots, canary files, deception technology for ransomware, or early ransomware alerting. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - honeypot
   - ransomware
@@ -16,10 +18,14 @@ examples:
   - Use implementing honeypot for ransomware detection for this task
   - Help me apply implementing honeypot for ransomware detection to my current project
 name_zh: "勒索软件蜜罐检测"
+description_ar: "ينشر ملفات canary ومشاركات honeypot وأنظمة إغراء لكشف نشاط برامج الفدية في أبكر مرحلة ممكنة. يهيئ رموز canary مضمّنة في مواقع ملفات استراتيجية تطلق تنبيهات عند محاولة برامج الفدية التشفير، ويستخدم مشاركات شبكية honeypot تحاكي الأهداف عالية القيمة، وينشر أجهزة Thinkst Canary للكشف الشامل القائم على الخداع. يتنشط للطلبات المتعلقة بـ honeypots برامج الفدية أو ملفات canary أو تقنية الخداع لبرامج الفدية أو الإنذار المبكر ببرامج الفدية."
 description_zh: "通过部署诱饵文件、蜜罐共享和诱饵系统，在勒索软件尝试加密或横向移动的最早阶段发出告警，包含 Canary 令牌、模拟高价值目标的蜜罐共享以及 Thinkst Canary 硬件设备。"
 examples_zh:
   - "在文件服务器上布一批诱饵文件，勒索软件一加密就立刻告警"
   - "设计一个蜜罐共享目录来发现内网横向移动和加密前的数据暂存"
+examples_ar:
+  - "استخدم تنفيذ honeypot لكشف برامج الفدية لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ honeypot لكشف برامج الفدية على مشروعي الحالي"
 ---
 # Implementing Honeypot for Ransomware Detection
 

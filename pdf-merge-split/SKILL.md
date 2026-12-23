@@ -1,5 +1,6 @@
 ---
 name: pdf-merge-split
+name_ar: "دمج وتقسيم PDF"
 description: >-
   Combine multiple PDFs into one or split a PDF into separate files. Use when a
   user asks to merge PDFs, combine PDF files, join documents together, split a
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - pdf
   - merge
@@ -21,11 +23,15 @@ examples:
   - Use pdf merge split for this task
   - Help me apply pdf merge split to my current project
 name_zh: "PDF 合并拆分"
+description_ar: "ادمج عدة ملفات PDF في ملف واحد أو قسّم PDF إلى ملفات منفصلة. استخدمه عندما يطلب المستخدم دمج ملفات PDF، أو الجمع بينها، أو ضم المستندات، أو تقسيم PDF إلى صفحات، أو استخراج صفحات منه، أو فصله إلى أجزاء. يدعم تحديد نطاقات الصفحات والترتيب المخصص."
 description_zh: >-
   按指定顺序合并多个 PDF、按页码拆分、提取指定页面，并可为每个合并文件添加书签，同时处理加密输入。适用于把多份报告合成一份、按章节拆分或抽取特定页面。
 examples_zh:
   - "把这三份季度报告按顺序合并成一个 PDF"
   - "把这个 200 页的 PDF 按章节拆分成多个文件"
+examples_ar:
+  - "استخدم دمج وتقسيم PDF لهذه المهمة"
+  - "ساعدني في تطبيق دمج وتقسيم PDF على مشروعي الحالي"
 ---
 
 # PDF Merge & Split

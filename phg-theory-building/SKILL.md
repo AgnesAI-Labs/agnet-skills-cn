@@ -1,5 +1,6 @@
 ---
 name: "phg-theory-building"
+name_ar: "بناء النظرية في PiHG"
 description: >-
   Use when building the conceptual apparatus that organizes a Progress in Human Geography (PiHG) review essay — the load-bearing concept that carries the argument and re-orders a literature. Sharpens the concept; it does not gather sources or run analyses (PiHG publishes no empirical work).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use phg theory building for this task
   - Help me apply phg theory building to my current project
 name_zh: "《Progress in Human Geography》理论构建"
+description_ar: "استخدمه عند بناء الجهاز المفاهيمي الذي ينظّم مقال مراجعة في Progress in Human Geography (PiHG) — المفهوم الحامل الذي يحمل الحجة ويعيد ترتيب الأدبيات. يشحذ المفهوم؛ ولا يجمع المصادر أو يشغّل تحليلات (PiHG لا تنشر أعمالًا تجريبية)."
 description_zh: "为《Progress in Human Geography》（PiHG）综述构建统摄全文的承重概念：打磨那个让分散文献被重新读成一个论证的核心概念，它决定什么被纳入、来源如何关联、学界该换什么视角。"
 examples_zh:
   - "帮我把 Progress in Human Geography 综述里的核心概念打磨成能重新组织文献的理论工具"
   - "我的 PiHG 综述缺少一个贯穿全文的组织概念，帮我想清楚并构建它"
+examples_ar:
+  - "استخدم بناء النظرية في PiHG لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية في PiHG على مشروعي الحالي"
 ---
 
 # Theory Building (phg-theory-building)

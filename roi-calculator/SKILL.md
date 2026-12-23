@@ -1,5 +1,6 @@
 ---
 name: roi-calculator
+name_ar: "حاسبة العائد على الاستثمار"
 description: >-
   Calculate comprehensive ROI for AI implementation projects. Takes current
   costs, manual process time, team size, and hourly rates. Generates detailed
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - roi
   - calculator
@@ -19,11 +21,15 @@ examples:
   - Use roi calculator for this task
   - Help me apply roi calculator to my current project
 name_zh: "AI 投资回报计算"
+description_ar: "احسب العائد الشامل على الاستثمار (ROI) لمشاريع تنفيذ الذكاء الاصطناعي. يأخذ التكاليف الحالية، وزمن العملية اليدوية، وحجم الفريق، والأجور بالساعة. يولّد ملف roi-analysis.md مفصلًا يتضمن ملخصًا تنفيذيًا، وجداول التكلفة-المنفعة، وتحليل الحساسية، والجدول الزمني لنقطة التعادل، وسيناريوهات المقارنة. استخدمه عند تقييم استثمارات الذكاء الاصطناعي، أو بناء حالات عمل، أو تبرير الإنفاق على الأتمتة."
 description_zh: >-
   根据当前成本、人工流程耗时、团队规模和时薪计算 AI 实施项目的 ROI，生成包含执行摘要、成本收益表、敏感性分析、回本周期和对比方案的 roi-analysis.md。
 examples_zh:
   - "帮我算一下客服自动化项目投入 50 万能不能回本"
   - "根据这些成本和工时数据生成一份 AI 投资回报分析报告"
+examples_ar:
+  - "استخدم حاسبة العائد على الاستثمار لهذه المهمة"
+  - "ساعدني في تطبيق حاسبة العائد على الاستثمار على مشروعي الحالي"
 ---
 
 # AI Implementation ROI Calculator

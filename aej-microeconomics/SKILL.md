@@ -1,5 +1,6 @@
 ---
 name: "aej-microeconomics"
+name_ar: "AEJ: Microeconomics"
 description: >-
   Use when targeting American Economic Journal: Microeconomics or deciding whether a microeconomic theory manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aej
   - microeconomics
@@ -15,10 +17,14 @@ examples:
   - Use aej microeconomics for this task
   - Help me apply aej microeconomics to my current project
 name_zh: "《American Economic Journal: Microeconomics》期刊匹配"
+description_ar: "يُستخدم عند استهداف American Economic Journal: Microeconomics أو تقرير مدى ملاءمة مخطوطة نظرية اقتصادية جزئية لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断微观经济理论稿件是否适合 American Economic Journal: Microeconomics：涵盖微观理论、博弈论、机制与市场设计及理论产业组织，要求定理正确、结论一般且有经济意义，定位低于顶级综合刊但同样严谨。"
 examples_zh:
   - "这篇拍卖机制设计论文适合投 AEJ Micro 吗？"
   - "AEJ Micro 对理论的一般性和贡献范围有什么要求？"
+examples_ar:
+  - "استخدم AEJ: Microeconomics لهذه المهمة"
+  - "ساعدني في تطبيق AEJ: Microeconomics على مشروعي الحالي"
 ---
 
 # American Economic Journal: Microeconomics (aej-microeconomics)

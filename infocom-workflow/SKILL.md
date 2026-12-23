@@ -1,5 +1,6 @@
 ---
 name: "infocom-workflow"
+name_ar: "سير عمل IEEE INFOCOM"
 description: >-
   Use when planning an IEEE INFOCOM project timeline from venue fit through the two-step EDAS abstract-then-paper registration, the early-reject checkpoint, the December notification, the IEEE Xplore camera-ready with PDF eXpress and eCF, and presentation, with backward-planning offsets for a networking paper and honest handling of the single-summer deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use infocom workflow for this task
   - Help me apply infocom workflow to my current project
 name_zh: "INFOCOM 项目流程"
+description_ar: "يُستخدم عند تخطيط جدول زمني لمشروع IEEE INFOCOM من ملاءمة القاعة مرورًا بتسجيل EDAS ذي الخطوتين (الملخص ثم البحث)، ونقطة الرفض المبكر، وإشعار ديسمبر، والنسخة النهائية على IEEE Xplore مع PDF eXpress وeCF، والعرض التقديمي، مع إزاحات التخطيط العكسي لبحث شبكات وتعامل صادق مع الموعد النهائي الصيفي الوحيد."
 description_zh: "规划 IEEE INFOCOM 投稿时间线：从选刊适配到 EDAS 摘要与全文两步注册、early-reject 检查点、十二月通知、含 PDF eXpress 和 eCF 的 IEEE Xplore 最终版及会议报告，并为只有一个夏季截稿周期倒排计划。"
 examples_zh:
   - "距离 INFOCOM 七月摘要截稿还有四个月，帮我倒排实验和写作时间线"
   - "INFOCOM 一年只有一次机会，帮我列出从投稿到 camera-ready 的关键节点"
+examples_ar:
+  - "استخدم سير عمل IEEE INFOCOM لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Workflow

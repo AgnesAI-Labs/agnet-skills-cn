@@ -1,17 +1,23 @@
 ---
 name: agent-skill-stack
+name_ar: "حزمة مهارات الوكيل"
 name_zh: "技能栈编排"
+description_ar: "يعثر على أصغر مجموعة متوافقة من مهارات وكلاء الذكاء الاصطناعي ويقيّمها ويجمّعها لهدف نهاية إلى نهاية باللغة الطبيعية. يُستخدم عندما يريد المستخدم مهارات لسير عمل متعدد الخطوات، أو يسأل أي المهارات تناسب مشروعًا، أو يحتاج إلى تدقيق المهارات المثبتة أو فحص التعارضات، أو لديه استرجاع منخفض للمهارات، أو يريد مساعدات غير مباشرة مثل humanizers أو فحوص الامتثال، أو يريد حزمة مهارات خاصة بالمشروع بتثبيت مضبوط. يبحث في المهارات المحلية والسجلات وGitHub وOpenCLI؛ ويقارن التبنّي والملاءمة المُتحقَّق منها والسلامة والتداخل. لا يُستخدم لتحديد مهارة واحدة معروفة أو شائعة؛ استخدم سير عمل find-skills العام."
 description: Find, evaluate, and assemble the smallest compatible set of AI Agent Skills for an end-to-end natural-language goal. Use when a user wants Skills for a multi-step workflow, asks which Skills fit a project, needs an installed-Skill audit or conflict check, has low Skill recall, wants indirect helpers such as humanizers or compliance checks, or wants a project-specific Skill Stack with controlled installation. Search local Skills, registries, GitHub, and OpenCLI; compare adoption, verified fit, safety, and overlap. Do not use for locating one known or common Skill; use the generic find-skills workflow.
 description_zh: "为端到端的自然语言目标查找、评估并组装最小可用的智能体技能组合，覆盖本地技能、注册表、GitHub 与 OpenCLI 的检索、适配度对比与冲突检查。需要为多步工作流挑选一组技能时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Assemble a skill stack for my research workflow"
   - "Audit my installed skills for conflicts"
 examples_zh:
   - "为我的调研工作流搭一套技能栈"
   - "审计一下我已安装的技能有没有冲突"
+examples_ar:
+  - "جمّع حزمة مهارات لسير عمل بحثي"
+  - "دقّق مهاراتي المثبتة بحثًا عن تعارضات"
 author: GitHub
 version: 1.0.0
 tags:

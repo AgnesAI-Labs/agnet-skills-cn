@@ -1,5 +1,6 @@
 ---
 name: "implementing-cloud-trail-log-analysis"
+name_ar: "تنفيذ تحليل سجلات CloudTrail"
 description: >-
   'Implementing AWS CloudTrail log analysis for security monitoring, threat detection, and forensic investigation using Athena, CloudWatch Logs Insights, and SIEM integration to identify unauthorized access, privilege escalation, and suspicious API activity. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - trail
@@ -17,10 +19,14 @@ examples:
   - Use implementing cloud trail log analysis for this task
   - Help me apply implementing cloud trail log analysis to my current project
 name_zh: "AWS CloudTrail 日志分析"
+description_ar: "ينفّذ تحليل سجلات AWS CloudTrail للمراقبة الأمنية وكشف التهديدات والتحقيق الجنائي باستخدام Athena وCloudWatch Logs Insights وتكامل SIEM لتحديد الوصول غير المصرح به وتصعيد الأذونات ونشاط API المشبوه."
 description_zh: "用 Athena、CloudWatch Logs Insights 和 SIEM 集成分析 AWS CloudTrail 日志，识别未授权访问、权限提升和可疑 API 调用，服务于安全监控、威胁检测和事件取证。"
 examples_zh:
   - "帮我写 Athena 查询，从 CloudTrail 里找出可能提权的 IAM 操作"
   - "用 CloudWatch Logs Insights 追踪这次安全事件中攻击者在 AWS 里做了哪些 API 调用"
+examples_ar:
+  - "استخدم تنفيذ تحليل سجلات CloudTrail لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ تحليل سجلات CloudTrail على مشروعي الحالي"
 ---
 
 # Implementing CloudTrail Log Analysis

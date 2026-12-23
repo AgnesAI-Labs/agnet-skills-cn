@@ -1,5 +1,6 @@
 ---
 name: "academy-of-management-review"
+name_ar: "Academy of Management Review"
 description: >-
   Use when targeting Academy of Management Review (AMR) or deciding whether a management / organizational research manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - academy
   - management
@@ -16,10 +18,14 @@ examples:
   - Use academy of management review for this task
   - Help me apply academy of management review to my current project
 name_zh: "《Academy of Management Review》匹配"
+description_ar: "يُستخدم عند استهداف Academy of Management Review (AMR) أو تقرير مدى ملاءمة مخطوطة بحث إداري/تنظيمي لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断概念性管理论文是否适合投 Academy of Management Review（AMR）：AMR 是管理学会的纯理论旗舰，发表构建、扩展或重新定向管理理论的论文；技能覆盖理论贡献定位、论证与命题标准、体例要求、官方投稿复核及桌拒常见原因。"
 examples_zh:
   - "我提出新理论框架的管理学概念论文适不适合投 AMR？"
   - "帮我判断这篇论文的贡献是适合 AMR 的理论构建还是 AMJ 的实证研究"
+examples_ar:
+  - "استخدم Academy of Management Review لهذه المهمة"
+  - "ساعدني في تطبيق Academy of Management Review على مشروعي الحالي"
 ---
 
 # Academy of Management Review (academy-of-management-review)

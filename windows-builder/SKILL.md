@@ -1,5 +1,6 @@
 ---
 name: windows-builder
+name_ar: "بناء صور Windows"
 description: >-
   Build Windows images with Packer using WinRM communicator and PowerShell
   provisioners. Use when creating Windows AMIs, Azure images, or VMware
@@ -10,6 +11,7 @@ license: MPL-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - windows
   - builder
@@ -17,11 +19,15 @@ examples:
   - Use windows builder for this task
   - Help me apply windows builder to my current project
 name_zh: "Windows 镜像构建"
+description_ar: "يبني صور Windows باستخدام Packer مع موصل WinRM ومزوّدات PowerShell. يُستخدم عند إنشاء صور AMI لنظام Windows، أو صور Azure، أو قوالب VMware."
 description_zh: >-
   使用 Packer 配合 WinRM 通信器和 PowerShell provisioner 构建 Windows 镜像，适用于制作 Windows AMI、Azure 镜像或 VMware 模板。
 examples_zh:
   - "用 Packer 写一个 Windows Server AMI 构建模板并安装软件"
   - "构建 Azure Windows 镜像时 WinRM 连接超时，帮我排查配置"
+examples_ar:
+  - "استخدم بناء صور Windows لهذه المهمة"
+  - "ساعدني في تطبيق بناء صور Windows على مشروعي الحالي"
 ---
 
 # Windows Builder

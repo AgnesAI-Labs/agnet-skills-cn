@@ -1,5 +1,6 @@
 ---
 name: "wber-rebuttal"
+name_ar: "الرد على المراجعين في WBER"
 description: >-
   Use when a The World Bank Economic Review (WBER) decision letter has arrived (R&R or reject-with-encouragement) and you need the response-letter strategy — triaging editor vs. referee asks, sequencing new analysis, and writing point-by-point replies for the identification and policy referee archetypes. Plans the revision; it does not run the new analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use wber rebuttal for this task
   - Help me apply wber rebuttal to my current project
 name_zh: "《The World Bank Economic Review》审稿回复"
+description_ar: "يُستخدم عند وصول خطاب قرار من The World Bank Economic Review (WBER) (مراجعة وإعادة تقديم أو رفض مع تشجيع) وتحتاج إلى استراتيجية خطاب الرد — فرز طلبات المحرر مقابل المحكّمين، وترتيب التحليل الجديد، وكتابة ردود نقطة بنقطة لأنماط محكّمي التعريف والسياسات. يخطّط للمراجعة؛ ولا يجري التحليل الجديد."
 description_zh: "收到 WBER 决定信（R&R 或 reject-with-encouragement）后制定回复信策略：区分编辑与审稿人的要求哪些是硬性的，安排新分析的先后顺序，并针对识别型与政策型两类审稿人逐一撰写点对点回复；只规划修订，不代跑新分析。"
 examples_zh:
   - "WBER 给了 R&R，两个审稿人一个要补识别检验一个要政策解读，怎么排优先级？"
   - "帮我起草 WBER 的逐条回复信，把编辑意见和审稿人意见分开处理"
+examples_ar:
+  - "استخدم الرد على المراجعين في WBER لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المراجعين في WBER على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (wber-rebuttal)

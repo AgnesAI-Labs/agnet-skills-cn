@@ -1,5 +1,6 @@
 ---
 name: grype
+name_ar: "Grype"
 description: >-
   Grype is an open-source vulnerability scanner from Anchore that finds known
   CVEs in container images, directories and SBOMs. Use it to scan images in
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - vulnerability-scanning
   - container-security
@@ -21,11 +23,15 @@ examples:
   - Use grype for this task
   - Help me apply grype to my current project
 name_zh: "Grype 漏洞扫描"
+description_ar: "Grype ماسح ثغرات مفتوح المصدر من Anchore يجد ثغرات CVE المعروفة في صور الحاويات والأدلة وSBOMs. استخدمه لمسح الصور في CI/CD، أو إفشال البناء حسب الخطورة، أو فرز الإيجابيات الكاذبة وكبتها، أو رفع SARIF إلى فحص كود GitHub، أو مسح SBOMs المولدة بـ Syft."
 description_zh: >-
   Grype 是 Anchore 开源的漏洞扫描器，用于在容器镜像、目录和 SBOM 中检测已知 CVE，支持在 CI/CD 中按严重级别拦截构建、治理误报以及上传 SARIF 到 GitHub 代码扫描。
 examples_zh:
   - "用 Grype 扫描刚构建的 Node.js 镜像，高危漏洞直接让 CI 失败"
   - "把 Syft 生成的 SBOM 交给 Grype 扫描并导出 JSON 报告"
+examples_ar:
+  - "استخدم Grype لهذه المهمة"
+  - "ساعدني في تطبيق Grype على مشروعي الحالي"
 ---
 
 # Grype — Container Vulnerability Scanner

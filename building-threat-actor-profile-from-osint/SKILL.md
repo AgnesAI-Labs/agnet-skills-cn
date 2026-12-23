@@ -1,5 +1,6 @@
 ---
 name: "building-threat-actor-profile-from-osint"
+name_ar: "ملف فاعل التهديد من OSINT"
 description: >-
   Build threat actor profiles by collecting OSINT from vendor reports, paste sites, dark web forums, social media, and code repos, correlating indicators, mapping adversary infrastructure with tools like Maltego and SpiderFoot, and producing structured dossiers of motivations, capabilities, infrastructure, and TTPs. Use when performing attribution or building an adversary dossier from open-source intelligence.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - actor
@@ -17,10 +19,14 @@ examples:
   - Use building threat actor profile from osint for this task
   - Help me apply building threat actor profile from osint to my current project
 name_zh: "OSINT 威胁行为体画像"
+description_ar: "بناء ملفات تعريف لفاعلي التهديد بجمع OSINT من تقارير البائعين ومواقع اللصق ومنتديات الويب المظلم ووسائل التواصل الاجتماعي ومستودعات الكود، وربط المؤشرات، وربط بنية الخصم بأدوات مثل Maltego وSpiderFoot، وإنتاج ملفات منظمة للدوافع والقدرات والبنية وTTPs. تُستخدم عند إجراء الإسناد أو بناء ملف للخصم من الاستخبارات مفتوحة المصدر."
 description_zh: "从厂商报告、粘贴站、暗网论坛、社交媒体和代码仓库收集 OSINT，关联失陷指标，借助 Maltego、SpiderFoot 绘制攻击者基础设施，输出包含动机、能力、基础设施和 TTP 威胁档案。"
 examples_zh:
   - "根据公开报告和暗网论坛信息，帮某个勒索团伙整理一份威胁行为体档案"
   - "用 Maltego 和 SpiderFoot 把攻击者的域名、IP、证书关联成基础设施图并写进画像"
+examples_ar:
+  - "استخدم ملف فاعل التهديد من OSINT لهذه المهمة"
+  - "ساعدني في تطبيق ملف فاعل التهديد من OSINT على مشروعي الحالي"
 ---
 # Building Threat Actor Profile from OSINT
 

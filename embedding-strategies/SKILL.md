@@ -1,5 +1,6 @@
 ---
 name: embedding-strategies
+name_ar: "استراتيجيات التضمين"
 description: >-
   Select and optimize embedding models for semantic search and RAG applications.
   Use when choosing embedding models, implementing chunking strategies, or
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - embedding
   - strategies
@@ -17,11 +19,15 @@ examples:
   - Use embedding strategies for this task
   - Help me apply embedding strategies to my current project
 name_zh: "向量嵌入策略"
+description_ar: "اختر نماذج التضمين وحسّنها للبحث الدلالي وتطبيقات RAG. استخدمها عند اختيار نماذج التضمين، أو تنفيذ استراتيجيات التقطيع، أو تحسين جودة التضمين لمجالات محددة."
 description_zh: >-
   为语义搜索和 RAG 应用选择与优化嵌入模型，涵盖分块策略、维度压缩、多语言内容处理以及不同领域模型的对比。
 examples_zh:
   - "帮我给 RAG 项目选一个合适的嵌入模型，并设计文档分块策略"
   - "代码搜索场景用哪个 embedding 模型效果更好，维度怎么压缩"
+examples_ar:
+  - "استخدم استراتيجيات التضمين لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجيات التضمين على مشروعي الحالي"
 ---
 
 # Embedding Strategies

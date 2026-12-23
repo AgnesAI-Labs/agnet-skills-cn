@@ -1,5 +1,6 @@
 ---
 name: mdr-745-specialist
+name_ar: "أخصائي MDR 2017/745"
 description: >-
   Use for EU MDR 2017/745 work: device classification under Annex VIII,
   technical file gaps (Annex II/III), clinical evaluation, PMS and PSUR cadence,
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - mdr
   - '745'
@@ -18,11 +20,15 @@ examples:
   - Use mdr 745 specialist for this task
   - Help me apply mdr 745 specialist to my current project
 name_zh: "欧盟 MDR 合规"
+description_ar: "استخدمه لعمل EU MDR 2017/745: تصنيف الأجهزة بموجب الملحق VIII، وفجوات الملف الفني (الملحق II/III)، والتقييم السريري، وإيقاع PMS وPSUR، والتحضير للهيئة المبلّغة. يفحص الملف عبر mdr_gap_analyzer.py."
 description_zh: >-
   面向欧盟医疗器械法规 MDR 2017/745 的合规支持，涵盖器械分类、技术文档差距分析、临床评价、上市后监督与公告机构审核准备。
 examples_zh:
   - "按 MDR 附录 VIII 判断这款软件医疗器械的分类"
   - "用 mdr_gap_analyzer.py 检查我们的技术文档还缺哪些内容"
+examples_ar:
+  - "استخدم أخصائي MDR 2017/745 لهذه المهمة"
+  - "ساعدني في تطبيق أخصائي MDR 2017/745 على مشروعي الحالي"
 ---
 
 # MDR 2017/745 Specialist

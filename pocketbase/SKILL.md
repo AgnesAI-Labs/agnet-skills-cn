@@ -1,5 +1,6 @@
 ---
 name: pocketbase
+name_ar: "PocketBase"
 description: >-
   Assists with building backends using PocketBase, a single-binary backend with
   embedded SQLite, real-time subscriptions, file storage, and authentication.
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - pocketbase
   - backend
@@ -22,11 +24,15 @@ examples:
   - Use pocketbase for this task
   - Help me apply pocketbase to my current project
 name_zh: "PocketBase 后端开发"
+description_ar: "يساعد في بناء الخدمات الخلفية باستخدام PocketBase، خدمة خلفية أحادية الملف التنفيذي مع SQLite مدمجة واشتراكات فورية وتخزين ملفات ومصادقة. يُستخدم عند إنشاء نماذج أولية أو نماذج APIs أولية أو ضبط المجموعات وقواعد API أو كتابة pb_hooks أو إعداد تدفقات المصادقة. كلمات التشغيل: pocketbase، backend، sqlite، real-time، single binary، collections، pb."
 description_zh: >-
   基于单二进制后端 PocketBase 构建应用后端，内置 SQLite 数据库、实时订阅、文件存储和认证，支持配置集合与 API 规则、编写 pb_hooks 服务端 JavaScript 以及搭建认证流程。
 examples_zh:
   - "用 PocketBase 给这个 MVP 建一个带用户注册登录和 posts 集合的后端"
   - "在 PocketBase 里配置集合权限，让登录用户只能读写自己的记录"
+examples_ar:
+  - "استخدم PocketBase لهذه المهمة"
+  - "ساعدني في تطبيق PocketBase على مشروعي الحالي"
 ---
 
 # PocketBase

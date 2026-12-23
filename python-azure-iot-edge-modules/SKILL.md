@@ -1,17 +1,23 @@
 ---
 name: python-azure-iot-edge-modules
+name_ar: "وحدات Python في Azure IoT Edge"
 name_zh: "IoT Edge Python 模块"
+description_ar: "ابنِ وحدات Python في Azure IoT Edge وشغّلها مع مراسلة قوية، وبيانات نشر (manifests)، وقابلية للمراقبة، وفحوص جاهزية الإنتاج."
 description: Build and operate Python Azure IoT Edge modules with robust messaging, deployment manifests, observability, and production readiness checks.
 description_zh: "构建和运维 Python 版 Azure IoT Edge 模块：可靠消息、部署清单、可观测性与生产就绪检查，覆盖遥测处理、本地推理、协议转换与边云集成。做 IoT Edge 模块时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a telemetry module for IoT Edge"
   - "Add local inference to the edge module"
 examples_zh:
   - "写一个遥测处理的 IoT Edge 模块"
   - "给边缘模块加上本地推理"
+examples_ar:
+  - "ابنِ وحدة قياس عن بُعد لـ IoT Edge"
+  - "أضف الاستدلال المحلي إلى وحدة الحافة"
 author: GitHub
 version: 1.0.0
 tags:

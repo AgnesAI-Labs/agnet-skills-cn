@@ -1,17 +1,23 @@
 ---
 name: ab-testing
+name_ar: "اختبار A/B"
 name_zh: "A/B 测试"
+description_ar: "يُستخدم عندما يريد المستخدم تخطيط اختبارات A/B أو تشغيلها أو قراءة نتائجها، أو يطلب حكمًا عليها: هل النتيجة حقيقية، وهل يمكننا الإيقاف، وأي نسخة فازت، وهل يستحق هذا الاختبار أصلًا: حجم العينة، والمدة، والدلالة، والفرضيات، وقوائم الانتظار التجريبية. لإعداد التتبع راجع analytics. لإصلاحات التحويل على مستوى الصفحة راجع cro."
 description: "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversion fixes, see cro."
 description_zh: "规划、执行和解读 A/B 测试，并对实验结果做判断：结果是否显著、该不该停、哪个版本获胜、样本量和时长怎么定。在做转化实验或增长实验时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Should I stop this A/B test?"
   - "Which variant won the experiment?"
 examples_zh:
   - "帮我判断这次 A/B 测试要不要停"
   - "这次实验哪个版本获胜了？"
+examples_ar:
+  - "هل ينبغي إيقاف اختبار A/B هذا؟"
+  - "أي نسخة فازت في التجربة؟"
 author: Corey Haines
 version: 2.0.7
 tags:

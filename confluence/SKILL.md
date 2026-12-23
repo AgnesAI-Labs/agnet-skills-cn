@@ -1,5 +1,6 @@
 ---
 name: confluence
+name_ar: "Confluence"
 description: >-
   Manage documentation and knowledge bases in Confluence Cloud through its REST
   APIs. Use when a user asks to create Confluence spaces or pages, build a page
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - confluence
   - atlassian
@@ -23,11 +25,15 @@ examples:
   - Use confluence for this task
   - Help me apply confluence to my current project
 name_zh: "Confluence API 管理"
+description_ar: "أدر الوثائق وقواعد المعرفة في Confluence Cloud عبر REST APIs الخاصة بها. استخدمه عندما يطلب مستخدم إنشاء مساحات أو صفحات Confluence، أو بناء شجرة صفحات، أو تحديث صفحة، أو البحث بـ CQL، أو إضافة تسميات، أو رفع مرفقات، أو تقييد من يمكنه عرض أو تحرير صفحة، أو تضمين مشكلات Jira، أو أتمتة الوثائق من السكربتات. يغطي REST API v2 ونقاط نهاية v1 المتبقية ونصوص الصفحات بصيغة storage."
 description_zh: >-
   通过 REST API 管理 Confluence Cloud 的文档和知识库，创建空间与页面、构建页面树、用 CQL 搜索、管理标签、附件、权限并嵌入 Jira 问题。
 examples_zh:
   - "用 Confluence API 给工程团队建一个带页面树的知识库"
   - "帮我写脚本把每周状态报告自动更新到 Confluence 页面"
+examples_ar:
+  - "استخدم Confluence لهذه المهمة"
+  - "ساعدني في تطبيق Confluence على مشروعي الحالي"
 ---
 
 # Confluence

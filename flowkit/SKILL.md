@@ -1,5 +1,6 @@
 ---
 name: flowkit
+name_ar: "تحليل التدفق الخلوي بـ FlowKit"
 description: >-
   Analyzes flow cytometry data with FlowKit, including spillover compensation,
   logicle and biexponential transforms, hierarchical gating, GatingML
@@ -13,17 +14,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - flowkit
 examples:
   - Use flowkit for this task
   - Help me apply flowkit to my current project
 name_zh: "FlowKit 流式细胞分析"
+description_ar: "يحلل بيانات التدفق الخلوي باستخدام FlowKit، بما في ذلك تعويض التداخل وتحويلات logicle وbiexponential والتقييم الهرمي واستراتيجيات GatingML ومساحات عمل FlowJo 10 المدعومة. يُستخدم لأعداد البوابات القابلة للإعادة ونسب المجموعات وملخصات التألق المقسمة بالبوابات أو لإعادة إنتاج تحليل FlowJo في Python. لفحص بيانات FCS الوصفية أو إصلاح صيغة الملفات فقط، استخدم FlowIO."
 description_zh: >-
   用 FlowKit 分析流式细胞数据，支持溢出补偿、logicle 与双指数变换、层级门控、GatingML 策略和受支持的 FlowJo 10 工作区，适合可复现的门控计数和群体比例计算。
 examples_zh:
   - "帮我在 Python 里复现这个 FlowJo 工作区的门控分析"
   - "对这批 FCS 样本做溢出补偿和门控，算出各群体占比"
+examples_ar:
+  - "استخدم تحليل التدفق الخلوي بـ FlowKit لهذه المهمة"
+  - "ساعدني في تطبيق تحليل التدفق الخلوي بـ FlowKit على مشروعي الحالي"
 ---
 
 # FlowKit

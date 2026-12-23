@@ -1,5 +1,6 @@
 ---
 name: preference-optimization
+name_ar: "تحسين التفضيلات"
 description: >-
   Align a fine-tuned model with preference data using DPO, ORPO, KTO, or SimPO.
   Use when preference pairs or thumbs-up/down feedback exist, when choosing
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - preference
   - optimization
@@ -18,11 +20,15 @@ examples:
   - Use preference optimization for this task
   - Help me apply preference optimization to my current project
 name_zh: "偏好优化对齐"
+description_ar: "محاذاة نموذج مضبوط مسبقًا مع بيانات التفضيلات باستخدام DPO أو ORPO أو KTO أو SimPO. يُستخدم عند توفر أزواج التفضيلات أو ملاحظات الإعجاب/عدم الإعجاب، أو عند الاختيار بين طرق تحسين التفضيلات، أو عندما يحتاج تشغيل DPO إلى معاملات فائقة أو تنقيح أخطاء."
 description_zh: >-
   用 DPO、ORPO、KTO、SimPO 等方法基于偏好数据对齐微调后的模型，帮助在成对偏好或点赞点踩反馈之间选择方法，并为 DPO 训练提供超参数配置与调试建议。
 examples_zh:
   - "我有一批点赞点踩反馈，应该选 DPO 还是 KTO 来对齐模型？"
   - "帮我给这个 DPO 训练配一套学习率和 beta 超参数"
+examples_ar:
+  - "استخدم تحسين التفضيلات لهذه المهمة"
+  - "ساعدني في تطبيق تحسين التفضيلات على مشروعي الحالي"
 ---
 
 # Preference Optimization

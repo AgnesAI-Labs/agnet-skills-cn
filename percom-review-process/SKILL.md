@@ -1,5 +1,6 @@
 ---
 name: "percom-review-process"
+name_ar: "عملية مراجعة PerCom"
 description: >-
   Use when reasoning about how an IEEE PerCom research submission is evaluated, covering double-blind review, the three-TPC-member model, the early-rejection stage, the single-round bounded rebuttal gated by a "weak accept," the accept/reject decision, and how PerCom's process differs from ACM UbiComp/IMWUT's journal revise cycle.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - review
@@ -16,10 +18,14 @@ examples:
   - Use percom review process for this task
   - Help me apply percom review process to my current project
 name_zh: "IEEE PerCom 审稿流程"
+description_ar: "استخدمه عند تحليل كيفية تقييم إرسال بحثي لـ IEEE PerCom، مع تغطية المراجعة مزدوجة التعمية، ونموذج أعضاء TPC الثلاثة، ومرحلة الرفض المبكر، والرد المحدود للجولة الواحدة المشروط بـ «weak accept»، وقرار القبول/الرفض، وكيف تختلف عملية PerCom عن دورة المراجعة الدورية في ACM UbiComp/IMWUT."
 description_zh: "解释 IEEE PerCom 研究论文的评审机制：双盲评审、三位 TPC 成员的审稿模式、早期拒稿关、由“弱接收”触发的单轮限定审稿回复和最终决定，并对比 ACM UbiComp/IMWUT 的期刊修回制度。"
 examples_zh:
   - "帮我理解 PerCom 从投稿到录用的评审流程和早期拒稿是怎么回事"
   - "PerCom 和 IMWUT 的审稿制度有什么不同，我的论文更适合哪个"
+examples_ar:
+  - "استخدم عملية مراجعة PerCom لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة PerCom على مشروعي الحالي"
 ---
 
 # PerCom Review Process

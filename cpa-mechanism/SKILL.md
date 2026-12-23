@@ -1,5 +1,6 @@
 ---
 name: "cpa-mechanism"
+name_ar: "تحليل الآلية في CPA"
 description: >-
   Use when designing or writing the governance / policy-process mechanism analysis for a 《中国行政管理》 manuscript. Identifies how an effect is produced (implementation, attention allocation, central-local, incentives / accountability) via quantitative mediation or qualitative process evidence. 本技能服务于《中国行政管理》(Chinese Public Administration, CPA)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - mechanism
@@ -15,10 +17,14 @@ examples:
   - Use cpa mechanism for this task
   - Help me apply cpa mechanism to my current project
 name_zh: "《中国行政管理》机制分析"
+description_ar: "استخدمه عند تصميم أو كتابة تحليل آلية الحوكمة / عملية السياسة لمخطوطة في 《中国行政管理》. يحدد كيف ينتج تأثير ما (التنفيذ، وتخصيص الانتباه، والمركز-المحلي، والحوافز/المساءلة) عبر وساطة كمية أو أدلة عملية نوعية. هذه المهارة تخدم 《中国行政管理》(Chinese Public Administration, CPA)."
 description_zh: "为《中国行政管理》稿件设计或撰写治理与政策过程机制分析，把效应落到政策执行、注意力分配、央地关系、激励问责、资源能力等公共管理机制，并用 Bootstrap 中介或定性过程证据呈现。"
 examples_zh:
   - "审稿人问数字化考核为什么会加重基层负担，帮我设计机制分析"
   - "帮我把《中国行政管理》稿件的机制部分从口头说明改成有过程证据的论证"
+examples_ar:
+  - "استخدم تحليل الآلية في CPA لهذه المهمة"
+  - "ساعدني في تطبيق تحليل الآلية في CPA على مشروعي الحالي"
 ---
 
 # 治理 / 政策过程机制（cpa-mechanism）

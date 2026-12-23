@@ -1,5 +1,6 @@
 ---
 name: "detecting-dll-sideloading-attacks"
+name_ar: "كشف هجمات تحميل DLL الجانبي"
 description: >-
   Detect DLL side-loading and search-order hijacking (MITRE T1574) where adversaries plant malicious DLLs for legitimate signed applications to load, by analyzing Sysmon Event ID 7 DLL-load events, checking signatures/hashes against known-good versions, and flagging path anomalies with EDR tools like CrowdStrike, MDE, or SentinelOne. Use when investigating EDR alerts on unsigned DLLs, hunting for APT persistence via trojanized applications, or triaging incidents involving DLL hijacking.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dll
   - sideloading
@@ -16,10 +18,14 @@ examples:
   - Use detecting dll sideloading attacks for this task
   - Help me apply detecting dll sideloading attacks to my current project
 name_zh: "DLL 侧加载攻击检测"
+description_ar: "اكتشف تحميل DLL الجانبي واختطاف ترتيب البحث (MITRE T1574) حيث يزرع الخصوم DLLs خبيثة لتُحمّل بتطبيقات موقّعة شرعية، بتحليل أحداث تحميل DLL في Sysmon Event ID 7، وفحص التوقيعات/التجزئات مقابل إصدارات معروفة جيدة، والإشارة إلى شذوذ المسارات بأدوات EDR مثل CrowdStrike أو MDE أو SentinelOne. استخدمها عند التحقيق في تنبيهات EDR حول DLLs غير موقّعة، أو البحث عن استمرار APT عبر تطبيقات مُحصّنة أحصنة، أو فرز حوادث اختطاف DLL."
 description_zh: "针对攻击者植入恶意 DLL 让合法签名程序加载的 DLL 侧加载与搜索顺序劫持（MITRE T1574），分析 Sysmon 事件 ID 7 的 DLL 加载事件，比对签名和哈希，并结合 CrowdStrike、MDE 或 SentinelOne 标记路径异常。"
 examples_zh:
   - "分析这份 Sysmon 事件 ID 7 日志，找出被合法程序加载的无签名 DLL"
   - "排查 EDR 告警里有没有应用目录下出现被篡改的 DLL"
+examples_ar:
+  - "استخدم كشف هجمات تحميل DLL الجانبي لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات تحميل DLL الجانبي على مشروعي الحالي"
 ---
 
 # Detecting DLL Sideloading Attacks

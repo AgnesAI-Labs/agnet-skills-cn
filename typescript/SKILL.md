@@ -1,5 +1,6 @@
 ---
 name: typescript
+name_ar: "لغة TypeScript"
 description: >-
   Sets up and repairs TypeScript projects: picks tsconfig.json settings for a
   Node.js service, an npm library or a bundled web app, runs type-checking in
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - typescript
   - tsconfig
@@ -26,11 +28,15 @@ examples:
   - Use typescript for this task
   - Help me apply typescript to my current project
 name_zh: "TypeScript 项目配置"
+description_ar: "يهيّئ مشاريع TypeScript ويصلحها: يختار إعدادات tsconfig.json لخدمة Node.js أو مكتبة npm أو تطبيق ويب محزوم، ويشغّل فحص الأنواع في CI، ويستبدل `any` والتحويلات غير الآمنة بأنواع يمكن للمترجم التحقق منها. يُستخدم عندما يطلب المستخدم «إعداد TypeScript» أو «إصلاح tsconfig» أو «إصلاح خطأ TypeScript» أو «الترقية إلى TypeScript 6 أو 7» أو «ترحيل JavaScript إلى TypeScript» أو «نشر الأنواع لحزمة» أو «تشغيل ملفات .ts في Node» أو «جعل هذا آمن الأنواع». يغطي الإعدادات الافتراضية المتغيرة في TypeScript 6.0 و7.0 وmodule وmoduleResolution والوضع الصارم ومراجع المشروع ومخرجات التعريف والتضييق وsatisfies وأخطاء المترجم الشائعة."
 description_zh: >-
   配置和修复 TypeScript 项目，包括为 Node.js 服务、npm 库或打包 Web 应用选择 tsconfig 设置、在 CI 中做类型检查、用可验证的类型替换 any 与不安全断言，并涵盖 TypeScript 6.0 与 7.0 的默认值变化。
 examples_zh:
   - "帮我给这个 Node.js 服务配一份严格的 tsconfig.json 并加上 CI 类型检查"
   - "项目从 TypeScript 5.9 升级到 7.0 后编译报了一堆错，帮我修一下"
+examples_ar:
+  - "استخدم لغة TypeScript لهذه المهمة"
+  - "ساعدني في تطبيق لغة TypeScript على مشروعي الحالي"
 ---
 
 # TypeScript — Configure, Type-Check and Migrate

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-10dlc-java"
+name_ar: "تسجيل 10DLC — Java SDK"
 description: >-
   10DLC brand and campaign registration for US A2P messaging compliance. Assign phone numbers to campaigns.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - 10dlc
@@ -16,10 +18,14 @@ examples:
   - Use telnyx 10dlc java for this task
   - Help me apply telnyx 10dlc java to my current project
 name_zh: "Telnyx 10DLC 品牌活动注册（Java）"
+description_ar: "تسجيل العلامات والحملات في 10DLC للامتثال لرسائل A2P في الولايات المتحدة. عيّن أرقام الهاتف للحملات."
 description_zh: "借助 Telnyx Java SDK 管理美国 A2P 10DLC 合规：创建品牌、提交活动注册、查询审核状态，并给活动分配短信号码。"
 examples_zh:
   - "用 Java SDK 给新公司提交 10DLC 品牌和活动注册"
   - "在 Java 服务里把短信号码分配到已批准的 10DLC 活动"
+examples_ar:
+  - "استخدم تسجيل 10DLC — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق تسجيل 10DLC — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

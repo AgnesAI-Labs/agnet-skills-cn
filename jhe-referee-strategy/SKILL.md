@@ -1,5 +1,6 @@
 ---
 name: "jhe-referee-strategy"
+name_ar: "استراتيجية المحكمين — JHE"
 description: >-
   Use when pre-morteming a Journal of Health Economics (JHE) manuscript against the objections its health-economist referees raise before submission. Anticipates and disarms likely pushback; it does not draft the response letter after a decision (jhe-rebuttal) or run the submission preflight.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use jhe referee strategy for this task
   - Help me apply jhe referee strategy to my current project
 name_zh: "《Journal of Health Economics》审稿人策略"
+description_ar: "استخدمها عند التشريح المسبق لمخطوطة Journal of Health Economics (JHE) مقابل اعتراضات محكمي اقتصاديات الصحة قبل التقديم. تتوقع ونزع فتيل الاعتراضات المحتملة؛ ولا تصوغ خطاب الرد بعد قرار (jhe-rebuttal) ولا تجري فحص التقديم."
 description_zh: "在投稿前以健康经济学审稿人的视角给《Journal of Health Economics》（JHE）稿件做预演：预判样本选择、同期政策、过度宣称等攻击点，并决定哪些放正文、哪些放附录来提前化解。"
 examples_zh:
   - "投稿前帮我找找 JHE 审稿人会抓住的选择偏误和同期政策问题"
   - "哪些检验应该放进正文提前堵住审稿人的嘴，哪些放附录？"
+examples_ar:
+  - "استخدم استراتيجية المحكمين — JHE لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين — JHE على مشروعي الحالي"
 ---
 
 # Referee Strategy (jhe-referee-strategy)

@@ -1,17 +1,23 @@
 ---
 name: markstream-install
+name_ar: "تثبيت Markstream"
 name_zh: "Markstream 流式渲染接入"
+description_ar: "ثبّت وهيئ عارضات Markdown المتدفقة Markstream لتطبيقات Vue وReact وSvelte وAngular وNuxt وVue 2. استخدمه لاختيار الحزمة، والحد الأدنى من تبعيات الأقران، وترتيب CSS، وحدود SSR، ووضع البث، وإعداد العارض."
 description: Install and configure Markstream streaming Markdown renderers for Vue, React, Svelte, Angular, Nuxt, and Vue 2 applications. Use for package selection, minimal peer dependencies, CSS order, SSR boundaries, streaming mode, and renderer setup.
 description_zh: "为 Vue、React、Svelte、Angular、Nuxt 与 Vue 2 应用安装配置 Markstream 流式 Markdown 渲染器：选包、最小 peer 依赖、CSS 顺序、SSR 边界与渲染器设置，不放松安全默认值。接入流式 markdown 渲染时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Add Markstream to our Vue app"
   - "Fix the SSR boundary for streaming markdown"
 examples_zh:
   - "给我们的 Vue 应用接上 Markstream"
   - "处理一下流式 markdown 的 SSR 边界"
+examples_ar:
+  - "أضف Markstream إلى تطبيق Vue لدينا"
+  - "أصلح حد SSR للـ Markdown المتدفق"
 author: GitHub
 version: 1.0.0
 tags:

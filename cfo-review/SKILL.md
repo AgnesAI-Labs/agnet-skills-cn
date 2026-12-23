@@ -1,5 +1,6 @@
 ---
 name: cfo-review
+name_ar: "مراجعة CFO"
 description: >-
   Challenge a plan that spends real money: hiring wave, raise, channel budget.
   Use whenever asked or /c-level-agents:cfo-review.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cfo
   - review
@@ -16,11 +18,15 @@ examples:
   - Use cfo review for this task
   - Help me apply cfo review to my current project
 name_zh: "CFO 支出评审"
+description_ar: "تحدَّ خطة تنفق مالًا حقيقيًا: موجة توظيف، أو جمع تمويل، أو ميزانية قناة. تُستخدم كلما طُلب ذلك أو عند /c-level-agents:cfo-review."
 description_zh: >-
   用 CFO 的审慎视角质疑大额支出计划，如招聘扩张、融资或渠道预算，从现金跑道、单位经济、稀释和熊市情景生存等六方面评估。
 examples_zh:
   - "我们打算明年扩招 20 人，帮我用 CFO 视角审一下这笔支出"
   - "准备签一份三年期的云服务合同，先做一次 CFO 评审"
+examples_ar:
+  - "استخدم مراجعة CFO لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة CFO على مشروعي الحالي"
 ---
 
 # /c-level-agents:cfo-review — CFO Forcing Questions

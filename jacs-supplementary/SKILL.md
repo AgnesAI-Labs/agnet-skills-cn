@@ -1,5 +1,6 @@
 ---
 name: "jacs-supplementary"
+name_ar: "JACS: المعلومات الداعمة"
 description: >-
   Use when assembling the Supporting Information for a Journal of the American Chemical Society (JACS) manuscript — complete procedures, full compound characterization, copies of key spectra, and crystallographic CIFs/CCDC numbers. Builds and audits the SI — it does not decide which experiments to run.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use jacs supplementary for this task
   - Help me apply jacs supplementary to my current project
 name_zh: "《Journal of the American Chemical Society》补充材料"
+description_ar: "يُستخدم عند تجميع المعلومات الداعمة لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS): الإجراءات الكاملة، والتوصيف الكامل للمركبات، ونسخ الأطياف الرئيسية، وأرقام CIF/CCDC البلورية. يبني ويدقق المعلومات الداعمة، ولا يقرر التجارب التي تُجرى."
 description_zh: "为 JACS 稿件组装并审查支持信息：完整的实验步骤、全部化合物的表征数据、关键谱图复印件以及晶体学 CIF 与 CCDC 编号，让独立化学家能够复现每个结果、确认每个结构；不决定该做哪些实验。"
 examples_zh:
   - "帮我按 JACS 要求整理支持信息，包括合成步骤、表征和谱图"
   - "我的晶体结构还没存 CCDC，帮我梳理支持信息里还缺什么再投稿"
+examples_ar:
+  - "استخدم JACS: المعلومات الداعمة لهذه المهمة"
+  - "ساعدني في تطبيق JACS: المعلومات الداعمة على مشروعي الحالي"
 ---
 
 # Supporting Information (jacs-supplementary)

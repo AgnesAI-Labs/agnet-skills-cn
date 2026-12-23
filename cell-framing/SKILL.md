@@ -1,5 +1,6 @@
 ---
 name: "cell-framing"
+name_ar: "تأطير Cell"
 description: >-
   Use to lock the single narrative arc before drafting — converts a set of correct results into one Cell-shaped story that runs hypothesis → mechanism → significance, not a list of experiments.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - framing
@@ -15,10 +17,14 @@ examples:
   - Use cell framing for this task
   - Help me apply cell framing to my current project
 name_zh: "《Cell》叙事主线"
+description_ar: "تُستخدم لتثبيت قوس السرد الواحد قبل الصياغة — يحوّل مجموعة نتائج صحيحة إلى قصة واحدة على شكل Cell تسير فرضية → آلية → أهمية، لا قائمة تجارب."
 description_zh: "在起草前锁定单一叙事弧线，把一组正确但零散的结果整合成 Cell 式的故事：从假设推到机制再到广泛意义，而不是罗列一串互不相关的实验。"
 examples_zh:
   - "我的三个实验结果像三个小课题，帮我拧成一条 Cell 式故事线"
   - "同事问这篇论文到底讲什么，帮我理顺假设到机制再到意义的叙事"
+examples_ar:
+  - "استخدم تأطير Cell لهذه المهمة"
+  - "ساعدني في تطبيق تأطير Cell على مشروعي الحالي"
 ---
 
 # Single-Narrative Framing (cell-framing)

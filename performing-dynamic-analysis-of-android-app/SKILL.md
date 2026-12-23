@@ -1,5 +1,6 @@
 ---
 name: "performing-dynamic-analysis-of-android-app"
+name_ar: "تحليل تطبيقات Android الديناميكي"
 description: >-
   'Performs runtime dynamic analysis of Android applications using Frida, Objection, and Android Debug Bridge to observe application behavior during execution, intercept function calls, modify runtime values, and identify vulnerabilities that static analysis misses. Use when testing Android apps for runtime security flaws, hooking sensitive methods, bypassing client-side protections, or analyzing obfuscated applications. Activates for requests involving Android dynamic analysis, runtime hooking, Frida Android instrumentation, or live app behavior analysis. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dynamic
   - analysis
@@ -17,10 +19,14 @@ examples:
   - Use performing dynamic analysis of android app for this task
   - Help me apply performing dynamic analysis of android app to my current project
 name_zh: "Android 应用动态分析"
+description_ar: "ينفّذ تحليلًا ديناميكيًا وقت التشغيل لتطبيقات Android باستخدام Frida وObjection وAndroid Debug Bridge لمراقبة سلوك التطبيق أثناء التشغيل، واعتراض استدعاءات الدوال، وتعديل قيم وقت التشغيل، وتحديد الثغرات التي يفوتها التحليل الساكن. استخدمه عند اختبار تطبيقات Android لعيوب أمان وقت التشغيل، أو ربط الدوال الحساسة، أو تجاوز الحمايات من جانب العميل، أو تحليل التطبيقات المشوّشة. يُفعَّل للطلبات المتعلقة بالتحليل الديناميكي لـ Android، أو الربط وقت التشغيل، أو أدوات Frida لـ Android، أو تحليل سلوك التطبيق الحيّ."
 description_zh: "使用 Frida、Objection 和 ADB 在真机或模拟器上对 Android 应用做运行时分析，拦截函数调用、修改运行值，检测静态分析看不到的运行时安全缺陷，可用于绕过 root 检测、反调试与加固防护。"
 examples_zh:
   - "用 Frida hook 这个加固 APK 的登录函数，看它实际传了什么参数"
   - "检测这个 Android 应用的 root 检测和反调试实现是怎么做的"
+examples_ar:
+  - "استخدم تحليل تطبيقات Android الديناميكي لهذه المهمة"
+  - "ساعدني في تطبيق تحليل تطبيقات Android الديناميكي على مشروعي الحالي"
 ---
 # Performing Dynamic Analysis of Android App
 

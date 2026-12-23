@@ -1,5 +1,6 @@
 ---
 name: "icse-topic-selection"
+name_ar: "اختيار موضوع ICSE"
 description: >-
   Use when deciding whether a software-engineering project belongs in the ICSE research track or should be routed to FSE, ASE, ISSTA, MSR, ICSME, EMSE/TSE/TOSEM, or an ICSE co-located track such as NIER, SEIP, SEIS, or Demonstrations, based on contribution type, evidence maturity, and audience.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use icse topic selection for this task
   - Help me apply icse topic selection to my current project
 name_zh: "ICSE 选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان مشروع هندسة برمجيات ينتمي إلى مسار أبحاث ICSE أو ينبغي توجيهه إلى FSE أو ASE أو ISSTA أو MSR أو ICSME أو EMSE/TSE/TOSEM أو مسار مُقام مع ICSE مثل NIER أو SEIP أو SEIS أو Demonstrations، بحسب نوع المساهمة ونضج الأدلة والجمهور."
 description_zh: "判断软件工程研究项目是否适合投 ICSE 研究主轨，还是应改投 FSE、ASE、ISSTA、MSR、ICSME、EMSE/TSE/TOSEM 或 ICSE 同期 NIER、SEIP、SEIS、Demos 等轨道，依据贡献类型、证据成熟度和受众来定位。"
 examples_zh:
   - "帮我判断这个软件工程课题适合投 ICSE 还是改投 FSE 或 ASE"
   - "这篇论文的贡献到底够不够 ICSE 研究主轨，要不要转到 NIER？"
+examples_ar:
+  - "استخدم اختيار موضوع ICSE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ICSE على مشروعي الحالي"
 ---
 
 # ICSE Topic Selection

@@ -1,17 +1,23 @@
 ---
 name: azure-ai-document-intelligence-ts
+name_ar: "Azure AI Document Intelligence (TS)"
 name_zh: "Azure 文档智能 TypeScript"
+description_ar: "يستخرج النص والجداول والبيانات المنظمة من المستندات باستخدام Azure Document Intelligence (@azure-rest/ai-document-intelligence). يُستخدم عند معالجة الفواتير والإيصالات والهويات والنماذج أو بناء نماذج مستندات مخصصة."
 description: "Extract text, tables, and structured data from documents using Azure Document Intelligence (@azure-rest/ai-document-intelligence). Use when processing invoices, receipts, IDs, forms, or building custom document models."
 description_zh: "用 Azure Document Intelligence TypeScript REST SDK 从文档抽取文本、表格和结构化数据，适合发票、收据、证件、表单处理。在 Node/TS 中做文档解析时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Parse this invoice into structured JSON"
   - "Extract tables from this PDF in TypeScript"
 examples_zh:
   - "把这张发票解析成结构化 JSON"
   - "用 TypeScript 从这个 PDF 抽表格"
+examples_ar:
+  - "حلّل هذه الفاتورة إلى JSON منظم"
+  - "استخرج الجداول من ملف PDF هذا في TypeScript"
 author: Microsoft
 version: 1.0.0
 tags:

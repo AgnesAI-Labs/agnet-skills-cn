@@ -1,5 +1,6 @@
 ---
 name: sst
+name_ar: "SST"
 description: >-
   Builds and deploys full-stack applications on AWS with SST (v3 and later,
   built on Pulumi), defining Lambda functions, API Gateway routes, DynamoDB
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - sst
   - serverless
@@ -24,11 +26,15 @@ examples:
   - Use sst for this task
   - Help me apply sst to my current project
 name_zh: "SST 无服务器部署"
+description_ar: "يبني وينشر تطبيقات متكاملة على AWS باستخدام SST (v3 وما بعده، مبني على Pulumi)، مع تعريف دوال Lambda ومسارات API Gateway وجداول DynamoDB ودلاء S3 ومواقع Next.js أو Remix أو Astro في sst.config.ts. استخدمه عندما يريد المستخدم نشر تطبيق بلا خادم على AWS، أو تشغيل sst dev، أو ربط الموارد بالدوال، أو إدارة الأسرار، أو إعداد مراحل معاينة لكل طلب دمج. كلمات التفعيل: sst، serverless stack، sst dev، sst deploy، aws lambda، sst ion، resource linking."
 description_zh: >-
   使用基于 Pulumi 的 SST v3 在自有 AWS 账户上构建和部署全栈应用，在 sst.config.ts 中声明 Lambda 函数、API Gateway 路由、DynamoDB 表、S3 桶以及 Next.js、Remix 或 Astro 站点。
 examples_zh:
   - "用 SST 在 AWS 上部署一个 Notes API，包含 API Gateway 和 DynamoDB"
   - "给这个 Next.js 项目配置 SST，每个 PR 自动生成预览环境"
+examples_ar:
+  - "استخدم SST لهذه المهمة"
+  - "ساعدني في تطبيق SST على مشروعي الحالي"
 ---
 
 # SST

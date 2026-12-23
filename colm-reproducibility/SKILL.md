@@ -1,5 +1,6 @@
 ---
 name: "colm-reproducibility"
+name_ar: "قابلية تكرار COLM"
 description: >-
   Use when hardening a COLM paper's reproducibility story — pinning open-weight checkpoints and tokenizers, handling API-model drift and deprecation honestly, versioning evaluation harnesses and prompts, disclosing compute, and writing availability statements that distinguish what is releasable from what is not.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use colm reproducibility for this task
   - Help me apply colm reproducibility to my current project
 name_zh: "COLM 可复现性"
+description_ar: "استخدمه عند تقوية قصة قابلية التكرار في ورقة COLM — تثبيت نقاط فحص الأوزان المفتوحة والـ tokenizers، والتعامل بصدق مع انحراف نماذج API وإيقافها، وإصدار نسخ لأدوات التقييم والمطالبات، والإفصاح عن الحوسبة، وكتابة بيانات توافر تميز ما يمكن إصداره مما لا يمكن."
 description_zh: "加固 COLM 论文的可复现性：锁定开源权重与分词器、诚实处理 API 模型漂移和下架、给评估框架和提示词做版本管理、披露算力，并写清哪些结果可释放、哪些不可释放的可用性声明。"
 examples_zh:
   - "帮我梳理 COLM 论文的开源和 API 实验分别属于哪一层复现性，并写可用性声明"
   - "帮我固定开源模型版本、解码参数和评估框架版本，补全 COLM 的复现材料"
+examples_ar:
+  - "استخدم قابلية تكرار COLM لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار COLM على مشروعي الحالي"
 ---
 
 # COLM Reproducibility

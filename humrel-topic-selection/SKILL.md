@@ -1,5 +1,6 @@
 ---
 name: "humrel-topic-selection"
+name_ar: "اختيار موضوع Human Relations"
 description: >-
   Use when deciding whether a question belongs in Human Relations (HR) and how to frame it for the journal's interdisciplinary work-and-society audience. Tests fit and sharpens the question; it does not develop the theory or invent evidence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use humrel topic selection for this task
   - Help me apply humrel topic selection to my current project
 name_zh: "《Human Relations》选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان سؤال ينتمي إلى Human Relations (HR) وكيفية تأطيره لجمهور المجلة متعدد التخصصات في العمل والمجتمع. يختبر الملاءمة ويشحذ السؤال؛ ولا يطور النظرية ولا يختلق الأدلة."
 description_zh: "判断一个工作场所或组织现象是否属于 Human Relations 的问题，并面向该刊跨学科的工作与社会读者框定研究问题，避免只是追热点（如 AI 与工作、平台劳动、混合办公）而缺少社会理论意义；不发展理论或编造证据。"
 examples_zh:
   - "我研究平台骑手的工作时间安排，这个题目是 Human Relations 该投的吗？"
   - "AI 在职场里的应用这个热点怎么收窄成 Human Relations 愿意发的研究问题？"
+examples_ar:
+  - "استخدم اختيار موضوع Human Relations لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع Human Relations على مشروعي الحالي"
 ---
 
 # Topic Selection (humrel-topic-selection)

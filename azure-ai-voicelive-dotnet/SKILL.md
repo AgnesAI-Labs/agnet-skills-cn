@@ -1,17 +1,23 @@
 ---
 name: azure-ai-voicelive-dotnet
+name_ar: "Azure AI Voice Live (.NET)"
 name_zh: "Azure 实时语音 .NET"
+description_ar: "Azure AI Voice Live SDK لـ .NET. يبني تطبيقات AI صوتية فورية باتصال WebSocket ثنائي الاتجاه. يُستخدم للمساعدات الصوتية وAI المحادثي وتحويل الكلام إلى كلام الفوري والمحادثات المدعومة صوتيًا. التشغيلات: «voice live» و«real-time voice» و«VoiceLiveClient» و«VoiceLiveSession» و«voice assistant .NET» و«bidirectional audio» و«speech-to-speech»."
 description: "Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket communication. Use for voice assistants, conversational AI, real-time speech-to-speech, and voice-enabled chatbots. Triggers: \"voice live\", \"real-time voice\", \"VoiceLiveClient\", \"VoiceLiveSession\", \"voice assistant .NET\", \"bidirectional audio\", \"speech-to-speech\"."
 description_zh: "Azure AI Voice Live .NET SDK：基于双向 WebSocket 构建实时语音 AI 应用，适合语音助手、会话 AI、实时语音互译和语音聊天机器人。在 .NET 中做实时语音交互时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a real-time voice assistant in .NET"
   - "Stream bidirectional audio with VoiceLiveSession"
 examples_zh:
   - "在 .NET 里做一个实时语音助手"
   - "用 VoiceLiveSession 做双向音频流"
+examples_ar:
+  - "ابنِ مساعدًا صوتيًا فوريًا في .NET"
+  - "ابث صوتًا ثنائي الاتجاه بـ VoiceLiveSession"
 author: Microsoft
 version: 1.0.0
 tags:

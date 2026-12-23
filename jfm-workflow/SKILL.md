@@ -1,5 +1,6 @@
 ---
 name: "jfm-workflow"
+name_ar: "سير العمل — JFM"
 description: >-
   Use when deciding which jfm-* sub-skill to invoke next, or when sequencing work on a Journal of Financial Markets (JFM) manuscript from topic selection through rebuttal. Routes — it does not replace — the specialized microstructure-focused skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jfm workflow for this task
   - Help me apply jfm workflow to my current project
 name_zh: "《Journal of Financial Markets》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jfm-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب العمل على مخطوطة Journal of Financial Markets (JFM) من اختيار الموضوع حتى الرد على المحكمين. توجّه — ولا تحل محل — المهارات المتخصصة المركزة على البنية الدقيقة."
 description_zh: "面向《Journal of Financial Markets》（JFM）稿件的路由器：从选题、实证设计、识别、稳健性到写作、投稿和审稿回复，按当前阶段指向应当调用的 jfm-* 子技能。"
 examples_zh:
   - "目标 JFM，我该按什么顺序推进选题、设计和写作？"
   - "JFM 稿子的稳健性做完了，下一步该用哪个技能？"
+examples_ar:
+  - "استخدم سير العمل — JFM لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JFM على مشروعي الحالي"
 ---
 
 # JFM Workflow Router (jfm-workflow)

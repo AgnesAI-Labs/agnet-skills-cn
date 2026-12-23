@@ -1,5 +1,6 @@
 ---
 name: board-deck-builder
+name_ar: "باني عروض مجلس الإدارة"
 description: >-
   Use when building a board deck, investor update or QBR from all C-suite
   perspectives. Structures the narrative and how to deliver bad news.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - board
   - deck
@@ -17,11 +19,15 @@ examples:
   - Use board deck builder for this task
   - Help me apply board deck builder to my current project
 name_zh: "董事会汇报材料构建"
+description_ar: "تُستخدم عند بناء عرض لمجلس الإدارة أو تحديث للمستثمرين أو QBR من جميع منظورات C-suite. يهيكل السرد وكيفية إيصال الأخبار السيئة."
 description_zh: >-
   从 CEO、CFO、COO 等高管视角构建董事会汇报材料、投资人更新和季度经营回顾，组织叙事结构并给出坏消息的呈现方式。
 examples_zh:
   - "我们是 A 轮公司，帮我搭一份季度董事会汇报的框架和每页要点"
   - "这次营收没达标，帮我设计董事会材料里如实说明问题的叙述方式"
+examples_ar:
+  - "استخدم باني عروض مجلس الإدارة لهذه المهمة"
+  - "ساعدني في تطبيق باني عروض مجلس الإدارة على مشروعي الحالي"
 ---
 
 # Board Deck Builder

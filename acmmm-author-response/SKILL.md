@@ -1,5 +1,6 @@
 ---
 name: "acmmm-author-response"
+name_ar: "استجابة المؤلف ACM MM"
 description: >-
   Use when drafting the ACM MM (ACM Multimedia) rebuttal — turning multiple anonymous reviews into one focused, anonymous response that fixes factual errors first, adds small confirmatory cross-modal results, concedes calibratedly, and stays inside policy (anonymous, no new external links), written for the area chair who decides.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - author
@@ -16,10 +18,14 @@ examples:
   - Use acmmm author response for this task
   - Help me apply acmmm author response to my current project
 name_zh: "ACM MM 审稿回复"
+description_ar: "يُستخدم عند صياغة رد ACM MM (ACM Multimedia) — تحويل مراجعات مجهولة متعددة إلى رد مجهول واحد مركّز يصلح الأخطاء الوقائعية أولًا، ويضيف نتائج تأكيدية صغيرة متعددة الوسائط، ويتنازل بمقدار محسوب، ويبقى ضمن السياسة (مجهول الهوية، بلا روابط خارجية جديدة)، مكتوب لرئيس المجال الذي يقرر."
 description_zh: "用于起草 ACM Multimedia 的匿名反驳信，把多位审稿人的意见归并为聚焦回应：优先纠正事实错误，补充小型跨模态验证结果，有分寸地让步，并遵守不加外部链接等政策，面向最终决策的领域主席写作。"
 examples_zh:
   - "帮我整理 ACM MM 三位审稿人的意见，写一份给领域主席的反驳信"
   - "审稿人说没做融合消融，但正文其实有，我该怎么在 rebuttal 里回应？"
+examples_ar:
+  - "استخدم استجابة المؤلف ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق استجابة المؤلف ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Author Response

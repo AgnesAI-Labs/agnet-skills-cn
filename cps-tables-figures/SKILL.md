@@ -1,5 +1,6 @@
 ---
 name: "cps-tables-figures"
+name_ar: "جداول وأشكال CPS"
 description: >-
   Use when designing tables and figures for a Comparative Political Studies (CPS) manuscript so each exhibit is self-contained, comparative-legible, and SAGE-ready. Improves the exhibits; it does not run the analysis or set the data policy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use cps tables figures for this task
   - Help me apply cps tables figures to my current project
 name_zh: "《Comparative Political Studies》图表制作"
+description_ar: "استخدمه عند تصميم الجداول والأشكال لمخطوطة Comparative Political Studies (CPS) بحيث يكون كل معروض مكتفياً بذاته ومقروءاً مقارناً وجاهزاً لـ SAGE. يحسّن المعروضات؛ ولا يشغّل التحليل أو يضع سياسة البيانات."
 description_zh: "为 CPS 稿件设计自变量、易读且符合 SAGE 体例的表格与图，使每个图表能独立承载跨案例或跨时间论证，并善用参考文献与图表不计入字数上限的空间。"
 examples_zh:
   - "帮我重画 CPS 论文的跨国趋势图，让图和标题能独立讲清结论"
   - "审稿人说我的表读不懂，按 CPS 和 SAGE 的图表规范改一版"
+examples_ar:
+  - "استخدم جداول وأشكال CPS لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال CPS على مشروعي الحالي"
 ---
 
 # Tables & Figures (cps-tables-figures)

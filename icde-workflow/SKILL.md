@@ -1,5 +1,6 @@
 ---
 name: "icde-workflow"
+name_ar: "سير عمل ICDE"
 description: >-
   Use when planning an IEEE ICDE project timeline around the two-round-per-edition calendar, choosing between the June and November research deadlines, checking whether the edition offers a revise-and-resubmit window (ICDE 2027 does not), and backward-planning a data-engineering systems paper from CMT submission through review, camera-ready, and IEEE Xplore publication.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use icde workflow for this task
   - Help me apply icde workflow to my current project
 name_zh: "ICDE 项目流程"
+description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع IEEE ICDE حول تقويم الجولتين لكل طبعة، والاختيار بين مواعيد البحوث في يونيو ونوفمبر، والتحقق مما إذا كانت الطبعة توفر نافذة مراجعة وإعادة تقديم (ICDE 2027 لا يوفرها)، والتخطيط العكسي لورقة أنظمة هندسة بيانات من تقديم CMT عبر المراجعة والنسخة النهائية والنشر على IEEE Xplore."
 description_zh: "围绕 IEEE ICDE 每届两轮的日历规划项目：在六月与十一月的研究论文截止间选择轮次，确认该届是否有修改重投窗口（ICDE 2027 没有），并从 CMT 投稿倒推评审、最终版到 IEEE Xplore 出版的全程安排。"
 examples_zh:
   - "帮我以十一月那轮为目标倒排 ICDE 的投稿和实验计划"
   - "ICDE 2027 有没有修改重投机会？没有的话我的进度该怎么排"
+examples_ar:
+  - "استخدم سير عمل ICDE لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ICDE على مشروعي الحالي"
 ---
 
 # ICDE Workflow

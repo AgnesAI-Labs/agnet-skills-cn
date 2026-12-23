@@ -1,5 +1,6 @@
 ---
 name: "studies-of-international-finance"
+name_ar: "دراسات التمويل الدولي"
 description: >-
   Use when targeting 《国际金融研究》(Studies of International Finance — 中国银行股份有限公司与中国国际金融学会主办、1985 年创刊的国际金融月刊) or deciding whether a Chinese finance manuscript fits this top-tier venue. Encodes the journal's global-finance fit, framing, abstract/keyword house style, official chinaifs.org.cn submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - studies
   - international
@@ -16,10 +18,14 @@ examples:
   - Use studies of international finance for this task
   - Help me apply studies of international finance to my current project
 name_zh: "《国际金融研究》期刊匹配"
+description_ar: "استخدمه عند استهداف 《国际金融研究》(Studies of International Finance — مجلة شهرية للتمويل الدولي تصدرها شركة بنك الصين المحدودة والجمعية الصينية للتمويل الدولي، تأسست 1985) أو تقرير ما إذا كانت مخطوطة صينية في التمويل تناسب هذا المنفذ من الدرجة الأولى. يرمّز ملاءمة المجلة للتمويل العالمي وتأطيرها وأسلوب الملخص/الكلمات المفتاحية وإعادة الفحص الرسمي للتقديم عبر chinaifs.org.cn وقواعد الرفض المكتبي."
 description_zh: "衡量中文金融稿件是否适合投《国际金融研究》：强调汇率、跨境资本流动、国际货币体系、全球银行监管与人民币国际化等全球金融视角，评估选题的国际金融属性和识别策略，并给出拒稿风险与改投建议。"
 examples_zh:
   - "这篇人民币国际化相关的实证论文适合投《国际金融研究》吗"
   - "我的稿子偏国内公司金融，按《国际金融研究》的定位该怎么调整选题"
+examples_ar:
+  - "استخدم دراسات التمويل الدولي لهذه المهمة"
+  - "ساعدني في تطبيق دراسات التمويل الدولي على مشروعي الحالي"
 ---
 
 # 《国际金融研究》投稿（studies-of-international-finance）

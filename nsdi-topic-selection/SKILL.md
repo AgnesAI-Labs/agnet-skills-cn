@@ -1,5 +1,6 @@
 ---
 name: "nsdi-topic-selection"
+name_ar: "اختيار موضوع NSDI"
 description: >-
   Use when judging whether a project belongs at NSDI, picking among its research, operational-systems, and frontiers tracks, or re-routing to SIGCOMM, OSDI, SOSP, FAST, or SIGMETRICS — testing the networking-stack contribution, the CFP's out-of-scope lines, and which of the two yearly deadlines to aim at.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use nsdi topic selection for this task
   - Help me apply nsdi topic selection to my current project
 name_zh: "NSDI 选题定位"
+description_ar: "استخدمه عند الحكم على ما إذا كان مشروع ينتمي إلى NSDI، أو الاختيار بين مساراته البحثية ومسار أنظمة التشغيل ومسار الحدود، أو إعادة التوجيه إلى SIGCOMM أو OSDI أو SOSP أو FAST أو SIGMETRICS — اختبار المساهمة في مكدس الشبكات، وسطور خارج النطاق في دعوة الأوراق، وأي الموعدين السنويين تستهدف."
 description_zh: "项目该不该投 NSDI：在 research、operational-systems 与 frontiers 间选择，或改投 SIGCOMM、OSDI、SOSP、FAST、SIGMETRICS。技能对照 CFP 的排除项（无网络系统设计贡献、硬件架构与物理层、感知定位）测试协议栈贡献，并帮选全年两个截止日之一。"
 examples_zh:
   - "我这个分布式应用只用了网络，算不算 NSDI 范围内的贡献？"
   - "帮我判断该投 NSDI 的哪个 track，还是更适合 SIGCOMM 或 SIGMETRICS"
+examples_ar:
+  - "استخدم اختيار موضوع NSDI لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع NSDI على مشروعي الحالي"
 ---
 
 # NSDI Topic Selection

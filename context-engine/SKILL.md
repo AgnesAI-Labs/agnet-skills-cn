@@ -1,5 +1,6 @@
 ---
 name: context-engine
+name_ar: "محرك السياق"
 description: >-
   Use when starting a C-suite advisor session, when company context is missing
   or older than 90 days, or before company data goes to an external service.
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - context
   - engine
@@ -18,11 +20,15 @@ examples:
   - Use context engine for this task
   - Help me apply context engine to my current project
 name_zh: "公司上下文引擎"
+description_ar: "استخدمه عند بدء جلسة مستشار تنفيذي، أو عندما يكون سياق الشركة مفقوداً أو أقدم من 90 يوماً، أو قبل إرسال بيانات الشركة إلى خدمة خارجية. يحمّل ويثري ~/.claude/company-context.md ويطبّق قواعد إخفاء الهوية."
 description_zh: >-
   高管顾问会话的记忆层，负责加载并补全 ~/.claude/company-context.md，检查上下文是否缺失或过期，并在调用外部服务前执行匿名化规则。
 examples_zh:
   - "开始高管顾问会话前，先加载我的公司上下文"
   - "这份公司资料要发给外部服务，先帮我做匿名化处理"
+examples_ar:
+  - "استخدم محرك السياق لهذه المهمة"
+  - "ساعدني في تطبيق محرك السياق على مشروعي الحالي"
 ---
 
 # Company Context Engine

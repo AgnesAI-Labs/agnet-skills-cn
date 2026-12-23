@@ -1,17 +1,23 @@
 ---
 name: aws-cost-optimize
+name_ar: "تحسين تكاليف AWS"
 name_zh: "AWS 成本优化"
+description_ar: "يحلل موارد AWS المستخدمة في التطبيق (ملفات IaC و/أو الموارد في حساب/منطقة هدف) ويحسّن التكاليف - مع إنشاء مشكلات GitHub للتحسينات المحددة."
 description: Analyze AWS resources used in the app (IaC files and/or resources in a target account/region) and optimize costs - creating GitHub issues for identified optimizations.
 description_zh: "分析应用使用的 AWS 资源（IaC 文件或目标账户/区域的资源），生成成本优化建议并为每项优化创建 GitHub issue 和一个 EPIC 协调实施。需要降低 AWS 账单时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find cost optimizations for our AWS resources"
   - "Create GitHub issues for the IaC cost wins"
 examples_zh:
   - "找找我们的 AWS 资源有哪些省钱点"
   - "把这些 IaC 成本优化建到 GitHub issue 里"
+examples_ar:
+  - "ابحث عن تحسينات التكلفة لموارد AWS لدينا"
+  - "أنشئ مشكلات GitHub لمكاسب تكلفة IaC"
 author: GitHub
 version: 1.0.0
 tags:

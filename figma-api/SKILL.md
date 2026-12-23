@@ -1,5 +1,6 @@
 ---
 name: figma-api
+name_ar: "واجهة Figma API"
 description: >-
   The Figma REST API returns design files as JSON and renders nodes to images.
   Use it to read files, export icons and images, list published components,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - figma
   - api
@@ -24,11 +26,15 @@ examples:
   - Use figma api for this task
   - Help me apply figma api to my current project
 name_zh: "Figma REST API 集成"
+description_ar: "تُرجع Figma REST API ملفات التصميم بصيغة JSON وتعرض العقد كصور. استخدمها لقراءة الملفات، وتصدير الأيقونات والصور، وسرد المكونات المنشورة، واستخراج أنماط الألوان والنصوص كرموز تصميم، وتلقي Webhooks عند تغير الملفات. استخدم عندما يطلب المستخدم أتمتة تسليم التصميم، أو مزامنة أنماط Figma مع الشيفرة، أو تصدير الأصول من Figma في نص أو مهمة CI، أو دمج Figma مع خط بناء. كلمات التشغيل: figma api، figma token، figma export، design tokens، figma webhook."
 description_zh: >-
   通过 Figma REST API 读取设计文件 JSON、将节点渲染为图片、列出已发布组件和样式、提取颜色与文字样式作为设计 token，并通过 webhook 监听文件变更，适合自动化设计交接和构建流水线集成。
 examples_zh:
   - "用 Figma API 把这个文件里的颜色和文字样式导出成设计 token"
   - "写个脚本从 Figma 导出所有图标为 SVG，放进构建流程里"
+examples_ar:
+  - "استخدم واجهة Figma API لهذه المهمة"
+  - "ساعدني في تطبيق واجهة Figma API على مشروعي الحالي"
 ---
 
 # Figma API

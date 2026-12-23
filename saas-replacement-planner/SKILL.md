@@ -1,5 +1,6 @@
 ---
 name: saas-replacement-planner
+name_ar: "مخطط استبدال SaaS"
 description: >-
   Evaluates which SaaS tools can be replaced with AI agents. Takes a list of
   current SaaS subscriptions with costs, assesses replacement feasibility,
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - saas
   - replacement
@@ -20,11 +22,15 @@ examples:
   - Use saas replacement planner for this task
   - Help me apply saas replacement planner to my current project
 name_zh: "SaaS 替代评估规划"
+description_ar: "يقيّم أدوات SaaS التي يمكن استبدالها بوكلاء AI. يأخذ قائمة اشتراكات SaaS الحالية مع التكاليف، ويقيّم جدوى الاستبدال، ويقدّر اقتصاديات البناء مقابل الشراء، ويحدد بدائل Claude+MCP، ويولّد خطة استبدال شاملة بمصفوفة أولويات وتحليل ROI وجدول تنفيذ وتقييم مخاطر."
 description_zh: >-
   评估哪些 SaaS 工具可以用 AI 智能体替代，结合订阅成本分析替换可行性、自建与采购的经济性，并生成含优先级矩阵、ROI 分析和实施时间线的替换计划。
 examples_zh:
   - "盘点我们现在的 SaaS 订阅，评估哪些能用 Claude 加 MCP 替代"
   - "帮我出一份从 SaaS 工具迁移到 AI 智能体的成本收益计划"
+examples_ar:
+  - "استخدم مخطط استبدال SaaS لهذه المهمة"
+  - "ساعدني في تطبيق مخطط استبدال SaaS على مشروعي الحالي"
 ---
 
 # SaaS Replacement Planner

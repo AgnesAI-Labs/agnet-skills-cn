@@ -1,5 +1,6 @@
 ---
 name: "nature-food"
+name_ar: "Nature Food"
 description: >-
   Use when targeting Nature Food or deciding whether a food-systems manuscript fits this venue. Encodes the journal's fit, the food-systems-significance and transdisciplinary bar, evidence and reproducibility expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - food
@@ -15,10 +17,14 @@ examples:
   - Use nature food for this task
   - Help me apply nature food to my current project
 name_zh: "《Nature Food》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Food أو تقرير ما إذا كانت مخطوطة أنظمة غذائية تناسب هذه المنصة. يشفّر ملاءمة المجلة، ومعيار أهمية الأنظمة الغذائية والتعددية التخصصية، وتوقعات الأدلة وقابلية التكرار، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "食品系统稿件能否投 Nature Food：要求结果超越单一作物、工艺或地区，对食品生产与消费的可持续和健康意义给出系统层面启示，并核对跨学科证据、可复现性与体例。"
 examples_zh:
   - "我的作物产量论文投 Nature Food 够不够系统意义？"
   - "按 Nature Food 的标准评估这篇食品供应链研究的证据和数据透明度"
+examples_ar:
+  - "استخدم Nature Food لهذه المهمة"
+  - "ساعدني في تطبيق Nature Food على مشروعي الحالي"
 ---
 
 # Nature Food (nature-food)

@@ -1,5 +1,6 @@
 ---
 name: "additive-manufacturing"
+name_ar: "التصنيع الإضافي"
 description: >-
   Use when targeting the journal Additive Manufacturing or deciding whether an AM-science manuscript fits this venue. Encodes the journal's fit, the process–structure–property and qualification bar, AM-specific experimental rigor, the AM-vs-metallurgy and AM-vs-subtractive routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - additive
   - manufacturing
@@ -15,10 +17,14 @@ examples:
   - Use additive manufacturing for this task
   - Help me apply additive manufacturing to my current project
 name_zh: "《Additive Manufacturing》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة Additive Manufacturing أو تقرير مدى ملاءمة مخطوطة علم التصنيع الإضافي (AM) لهذا المحفل. يضبط ملاءمة المجلة، وعتبة العملية–البنية–الخاصية والتأهيل، والصرامة التجريبية الخاصة بـ AM، والتوجيه بين AM والميتالورجيا وبين AM والتصنيع بالطرح، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断增材制造科学稿件是否适合 Additive Manufacturing 期刊：关注新工艺与工艺物理、工艺—组织—性能关系、AM 专用材料、面向增材的设计、原位监测与认证，并区分于冶金或精密加工类期刊。"
 examples_zh:
   - "我这篇打印参数优化的稿子适合 Additive Manufacturing 还是冶金期刊？"
   - "Additive Manufacturing 看重哪些 AM 特有的实验严谨性？"
+examples_ar:
+  - "استخدم التصنيع الإضافي لهذه المهمة"
+  - "ساعدني في تطبيق التصنيع الإضافي على مشروعي الحالي"
 ---
 
 # Additive Manufacturing (additive-manufacturing)

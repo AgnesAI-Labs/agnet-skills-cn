@@ -1,5 +1,6 @@
 ---
 name: "crim-topic-selection"
+name_ar: "اختيار موضوع Criminology"
 description: >-
   Use when deciding whether a project fits Criminology (ASC / Wiley) and whether to target a full Article or a Research Note. Criminology is the discipline's interdisciplinary flagship, so the test is a general criminological contribution about the etiology, patterning, or control of crime — not a dataset-specific correlation. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use crim topic selection for this task
   - Help me apply crim topic selection to my current project
 name_zh: "《Criminology》选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع يناسب Criminology ‏(ASC / Wiley) وما إذا كان يستهدف مقالاً كاملاً أم Research Note. Criminology هي المجلة الرائدة متعددة التخصصات في المجال، لذا الاختبار هو مساهمة جريمة عامة حول أسباب الجريمة أو أنماطها أو ضبطها — لا ارتباطاً خاصاً بمجموعة بيانات. يساعد في تأطير السؤال؛ ولا يجمع بيانات."
 description_zh: "判断项目是否契合 ASC/Wiley 旗舰刊 Criminology 以及该投 Article 还是 Research Note，标准是对犯罪成因、模式或控制的普遍犯罪学贡献而非某数据集内的相关关系。"
 examples_zh:
   - "我这个犯罪学选题够不够 Criminology 的旗舰刊标准？"
   - "帮我判断这篇论文该投 Article 还是 Research Note"
+examples_ar:
+  - "استخدم اختيار موضوع Criminology لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع Criminology على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (crim-topic-selection)

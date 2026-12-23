@@ -1,5 +1,6 @@
 ---
 name: "pods-topic-selection"
+name_ar: "اختيار موضوع PODS"
 description: >-
   Use when deciding whether a data-management project belongs at ACM PODS (the database-theory symposium) or should be routed to SIGMOD/VLDB/ICDE (systems), ICDT (its sister theory venue), LICS/ICALP/STOC (pure theory), or a journal (TODS/LMCS/JACM), by contribution shape, the result-swap test, and the PODS-vs-ICDT community fit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use pods topic selection for this task
   - Help me apply pods topic selection to my current project
 name_zh: "PODS 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع إدارة بيانات ينتمي إلى ACM PODS (ملتقى نظرية قواعد البيانات) أو يجب توجيهه إلى SIGMOD/VLDB/ICDE (أنظمة)، أو ICDT (ملتقى النظرية الشقيق)، أو LICS/ICALP/STOC (نظرية بحتة)، أو مجلة (TODS/LMCS/JACM)، وذلك بشكل المساهمة واختبار تبديل النتائج ومدى ملاءمة مجتمع PODS مقابل ICDT."
 description_zh: "判断数据管理项目该投 ACM PODS 数据库理论研讨会，还是转向 SIGMOD/VLDB/ICDE 系统会议、ICDT、LICS/ICALP/STOC 理论会议或 TODS/LMCS/JACM 期刊，依据贡献形态、换结果测试以及 PODS 与 ICDT 的社群差异。"
 examples_zh:
   - "我这篇查询复杂度论文该投 PODS 还是 ICDT？"
   - "这个数据管理项目偏系统实现，投 PODS 合适吗还是改投 VLDB？"
+examples_ar:
+  - "استخدم اختيار موضوع PODS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع PODS على مشروعي الحالي"
 ---
 
 # PODS Topic Selection

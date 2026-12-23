@@ -1,5 +1,6 @@
 ---
 name: consciousness-council
+name_ar: "مجلس الوعي"
 description: >-
   Structures a multi-perspective council exercise for decisions, research
   trade-offs, and creative challenges. Simulates thinking archetypes, separates
@@ -13,6 +14,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - consciousness
   - council
@@ -20,11 +22,15 @@ examples:
   - Use consciousness council for this task
   - Help me apply consciousness council to my current project
 name_zh: "多视角思维议会"
+description_ar: "ينظم تمرين مجلس متعدد المنظورات للقرارات ومقايضات البحث والتحديات الإبداعية. يحاكي أنماط تفكير نمطية، ويفصل الأدلة عن الافتراضات والقيم، ويجمع توصية مشروطة. استخدمه عندما يطلب المستخدم مجلساً أو لجنة أو تحليل محامي الشيطان أو «مجلس العقل» أو مقارنة متعمدة لمنظورات حول خيار صعب."
 description_zh: >-
   组织多视角议会式推演，模拟不同思维原型对决策、研究取舍或创意难题展开辩论，区分事实、假设与价值判断并给出有条件的建议。
 examples_zh:
   - "针对这个研究方案，帮我组织一次多视角议会，看看各方会怎么论证"
   - "这个艰难的选择我想听听不同角度的意见，包括唱反调的一方"
+examples_ar:
+  - "استخدم مجلس الوعي لهذه المهمة"
+  - "ساعدني في تطبيق مجلس الوعي على مشروعي الحالي"
 ---
 
 # Consciousness Council

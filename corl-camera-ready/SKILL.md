@@ -1,5 +1,6 @@
 ---
 name: "corl-camera-ready"
+name_ar: "نسخة CoRL النهائية"
 description: >-
   Use when converting an accepted CoRL paper into its final form — the 9-page camera-ready main text with the extra page for review feedback, the final-mode corl LaTeX template, appendix merged into one PDF, de-anonymization, external hosting for videos because PMLR accepts none, and the October deadline into the PMLR volume.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use corl camera ready for this task
   - Help me apply corl camera ready to my current project
 name_zh: "CoRL 最终版准备"
+description_ar: "استخدمه عند تحويل ورقة CoRL المقبولة إلى شكلها النهائي — متن النسخة النهائية من 9 صفحات مع الصفحة الإضافية لتغذية المراجعة الراجعة، و قالب corl LaTeX بوضع نهائي، ودمج الملحق في PDF واحد، وإلغاء الإخفاء، والاستضافة الخارجية للفيديوهات لأن PMLR لا يقبل أي منها، وموعد أكتوبر في مجلد PMLR."
 description_zh: "把录用的 CoRL 论文转为最终版：含为回应评审意见增加的 9 页正文、corl 最终模式 LaTeX 模板、合并为单个 PDF 的附录、去匿名化、因 PMLR 不收视频而将视频外链托管，并在 10 月截止前进入 PMLR 卷。"
 examples_zh:
   - "CoRL 论文录用了，帮我按 9 页正文和最终模板整理 camera-ready"
   - "帮我检查 CoRL camera-ready 的去匿名化和视频外链托管"
+examples_ar:
+  - "استخدم نسخة CoRL النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة CoRL النهائية على مشروعي الحالي"
 ---
 
 # CoRL Camera-Ready

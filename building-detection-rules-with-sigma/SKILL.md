@@ -1,5 +1,6 @@
 ---
 name: "building-detection-rules-with-sigma"
+name_ar: "قواعد الكشف بـ Sigma"
 description: >-
   'Builds vendor-agnostic detection rules using the Sigma rule format for threat detection across SIEM platforms including Splunk, Elastic, and Microsoft Sentinel. Use when creating portable detection logic from threat intelligence, mapping rules to MITRE ATT&CK techniques, or converting community Sigma rules into platform-specific queries using sigmac or pySigma backends. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - detection
   - rules
@@ -16,10 +18,14 @@ examples:
   - Use building detection rules with sigma for this task
   - Help me apply building detection rules with sigma to my current project
 name_zh: "Sigma 通用检测规则编写"
+description_ar: "يبني قواعد كشف محايدة البائع بصيغة Sigma لكشف التهديدات عبر منصات SIEM بما فيها Splunk وElastic وMicrosoft Sentinel. تُستخدم عند إنشاء منطق كشف قابل للنقل من استخبارات التهديد، أو ربط القواعد بتقنيات MITRE ATT&CK، أو تحويل قواعد Sigma المجتمعية إلى استعلامات خاصة بالمنصة باستخدام خلفيات sigmac أو pySigma."
 description_zh: "使用 Sigma 规则格式编写与厂商无关的检测规则，可移植到 Splunk、Elastic、Microsoft Sentinel 等 SIEM；支持从威胁情报提炼检测逻辑、映射 MITRE ATT&CK 技术，并用 sigmac 或 pySigma 后端把社区规则转换成平台查询。"
 examples_zh:
   - "把这条针对 lsass 转储的检测思路写成 Sigma 规则并转成 Splunk 查询"
   - "用 pySigma 把这份 Sigma 规则转成 Elastic 和 Sentinel 的查询语句"
+examples_ar:
+  - "استخدم قواعد الكشف بـ Sigma لهذه المهمة"
+  - "ساعدني في تطبيق قواعد الكشف بـ Sigma على مشروعي الحالي"
 ---
 # Building Detection Rules with Sigma
 

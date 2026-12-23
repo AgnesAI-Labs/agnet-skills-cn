@@ -1,5 +1,6 @@
 ---
 name: "ajs-writing-style"
+name_ar: "أسلوب الكتابة AJS"
 description: >-
   Use when shaping the prose, structure, and citations of an American Journal of Sociology (AJS) manuscript to AJS's own author-date house style (NOT the ASA Style Guide). AJS rewards theoretically ambitious, generalist-legible writing and has specific notes/references conventions. Polishes the writing; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ajs writing style for this task
   - Help me apply ajs writing style to my current project
 name_zh: "《American Journal of Sociology》写作规范"
+description_ar: "يُستخدم عند تشكيل نثر وبنية واستشهادات مخطوطة American Journal of Sociology (AJS) وفق أسلوب AJS الداخلي (مؤلف-سنة) (وليس دليل أسلوب ASA). تكافئ AJS الكتابة النظرية الطموحة المقروءة بعمومية ولديها أعراف محددة للحواشي/المراجع. يصقل الكتابة؛ ولا يختلق المحتوى."
 description_zh: "按 AJS 自家的作者—年份体例（注意不是 ASA Style Guide）打磨正文、结构与引用，帮助写出理论上有雄心且能让普通社会学读者读懂的文字，并符合 AJS 独特的注释和参考文献惯例。"
 examples_zh:
   - "帮我检查这篇 AJS 稿件的引用用的是不是 AJS 自家体例而不是 ASA 格式"
   - "导言太晦涩，帮我改成 AJS 风格的理论雄心表达并统一注释格式"
+examples_ar:
+  - "استخدم أسلوب الكتابة AJS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AJS على مشروعي الحالي"
 ---
 
 # Writing & House Style (ajs-writing-style)

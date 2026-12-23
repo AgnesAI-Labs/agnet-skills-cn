@@ -1,5 +1,6 @@
 ---
 name: "bjps-transparency-and-data"
+name_ar: "شفافية البيانات لـ BJPS"
 description: >-
   Use when preparing the replication / transparency materials for a British Journal of Political Science (BJPS) manuscript. BJPS is a DA-RT signatory and requires authors to deposit replication data and code in the BJPolS Dataverse (Harvard Dataverse) at acceptance, with restricted-access exemptions. Covers quantitative and qualitative transparency. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - transparency
@@ -16,10 +18,14 @@ examples:
   - Use bjps transparency and data for this task
   - Help me apply bjps transparency and data to my current project
 name_zh: "《British Journal of Political Science》数据透明与共享"
+description_ar: "تُستخدم عند إعداد مواد التكرار/الشفافية لمخطوطة British Journal of Political Science (BJPS). BJPS موقّعة على DA-RT وتتطلب من المؤلفين إيداع بيانات الكود والتكرار في BJPolS Dataverse (Harvard Dataverse) عند القبول، مع إعفاءات للوصول المقيّد. تغطي الشفافية الكمية والنوعية. تجهز الحزمة؛ ولا تعفي من المتطلبات."
 description_zh: "按 DA-RT 声明准备 British Journal of Political Science 稿件的复制与透明材料，说明录用时须向哈佛 Dataverse 的 BJPolS Dataverse 提交数据代码及受限访问豁免，覆盖定量与定性材料。"
 examples_zh:
   - "BJPS 要求的 replication data 包应该怎么准备？"
   - "我的定性访谈数据涉及隐私，BJPS 的 DA-RT 透明要求怎么处理？"
+examples_ar:
+  - "استخدم شفافية البيانات لـ BJPS لهذه المهمة"
+  - "ساعدني في تطبيق شفافية البيانات لـ BJPS على مشروعي الحالي"
 ---
 
 # Transparency & Replication Data (bjps-transparency-and-data)

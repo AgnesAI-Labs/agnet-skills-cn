@@ -1,5 +1,6 @@
 ---
 name: "rss-writing-style"
+name_ar: "أسلوب كتابة أوراق RSS"
 description: >-
   Use when revising an RSS (Robotics: Science and Systems) draft to meet the science-first bar — a falsifiable claim about robotics up front, evidence sized to claim scope, honest failure reporting, concision under an 8-page ceiling that rewards brevity, and prose that pre-answers reviewers because a rebuttal may never come.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - style
@@ -15,10 +17,14 @@ examples:
   - Use rss writing style for this task
   - Help me apply rss writing style to my current project
 name_zh: "RSS 写作风格"
+description_ar: "يُستخدم عند تنقيح مسودة RSS (Robotics: Science and Systems) للوصول إلى معيار العلم أولاً — ادعاء قابل للتكذيب حول الروبوتات في المقدمة، وأدلة مناسبة لحجم الادعاء، وتقرير صادق عن الإخفاقات، وإيجاز تحت سقف 8 صفحات يكافئ الإيجاز، ونثر يجيب المراجعين مسبقاً لأن الرد قد لا يأتي أبداً."
 description_zh: "按 RSS（Robotics: Science and Systems）的科学优先标准修改稿件：第一页亮出可证伪的机器人学主张、证据范围与主张匹配、如实报告失败、在 8 页上限内简洁行文，并预先回应审稿人。"
 examples_zh:
   - "帮我按 RSS 风格改第一页，现在主张模糊也不可证伪"
   - "RSS 稿子 8 页上限装不下，帮我压缩并把失败结果如实写进去"
+examples_ar:
+  - "استخدم أسلوب كتابة أوراق RSS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة أوراق RSS على مشروعي الحالي"
 ---
 
 # RSS Writing Style

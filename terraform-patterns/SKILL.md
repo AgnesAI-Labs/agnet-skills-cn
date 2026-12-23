@@ -1,5 +1,6 @@
 ---
 name: terraform-patterns
+name_ar: "أنماط Terraform"
 description: >-
   Use for any Terraform module, state backend, provider setup or IaC security
   review, before editing .tf files. Analyzes modules with tf_module_analyzer.py
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - terraform
   - patterns
@@ -17,11 +19,15 @@ examples:
   - Use terraform patterns for this task
   - Help me apply terraform patterns to my current project
 name_zh: "Terraform 模式与安全审查"
+description_ar: "استخدمه لأي وحدة Terraform أو خلفية حالة أو إعداد مزوّد أو مراجعة أمن IaC، قبل تعديل ملفات .tf. يحلّل الوحدات عبر tf_module_analyzer.py ويفحص سوء التهيئة عبر tf_security_scanner.py."
 description_zh: >-
   面向模块设计、远程状态后端、Provider 配置和 IaC 安全审查的 Terraform 工作流，使用脚本分析模块结构并扫描错误配置，输出可执行的评审和加固建议。
 examples_zh:
   - "帮我审查这份 Terraform 代码，看看模块结构和状态后端有没有问题"
   - "给这个 Terraform 项目做一次安全审计，找出配置风险"
+examples_ar:
+  - "استخدم أنماط Terraform لهذه المهمة"
+  - "ساعدني في تطبيق أنماط Terraform على مشروعي الحالي"
 ---
 
 # Terraform Patterns

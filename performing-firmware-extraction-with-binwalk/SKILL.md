@@ -1,5 +1,6 @@
 ---
 name: "performing-firmware-extraction-with-binwalk"
+name_ar: "استخراج البرامج الثابتة بـ binwalk"
 description: >-
   'Performs firmware image extraction and analysis using binwalk to identify embedded filesystems, compressed archives, bootloaders, kernel images, and cryptographic material. Covers entropy analysis for detecting encrypted or compressed regions, recursive extraction of nested archives, SquashFS/CramFS/JFFS2 filesystem mounting, and string analysis for credential and configuration discovery. Activates for requests involving firmware reverse engineering, IoT device analysis, embedded system security assessment, or router/camera firmware extraction. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - firmware
   - extraction
@@ -16,10 +18,14 @@ examples:
   - Use performing firmware extraction with binwalk for this task
   - Help me apply performing firmware extraction with binwalk to my current project
 name_zh: "Binwalk 固件提取分析"
+description_ar: "ينفّذ استخراج صور البرامج الثابتة وتحليلها باستخدام binwalk لتحديد أنظمة الملفات المدمجة والأرشيفات المضغوطة ومحمّلات الإقلاع وصور النواة والمواد التشفيرية. يغطي تحليل الإنتروبيا لاكتشاف المناطق المشفرة أو المضغوطة، والاستخراج التكراري للأرشيفات المتداخلة، وتركيب أنظمة ملفات SquashFS/CramFS/JFFS2، وتحليل السلاسل لاكتشاف بيانات الاعتماد والإعدادات. يُفعَّل للطلبات المتعلقة بهندسة البرامج الثابتة العكسية، أو تحليل أجهزة IoT، أو تقييم أمان الأنظمة المدمجة، أو استخراج برامج ثابتة للموجّهات/الكاميرات."
 description_zh: "使用 binwalk 识别固件镜像中内嵌的文件系统、压缩包、引导程序、内核与密钥材料，涵盖熵值分析、递归提取、SquashFS/CramFS/JFFS2 挂载以及字符串中的凭据与配置发现，适用于路由器和物联网设备逆向。"
 examples_zh:
   - "把路由器固件用 binwalk 提取并挂载里面的 SquashFS 文件系统"
   - "分析这个摄像头固件镜像的熵值分布，看有没有加密区域和硬编码凭据"
+examples_ar:
+  - "استخدم استخراج البرامج الثابتة بـ binwalk لهذه المهمة"
+  - "ساعدني في تطبيق استخراج البرامج الثابتة بـ binwalk على مشروعي الحالي"
 ---
 
 # Performing Firmware Extraction with Binwalk

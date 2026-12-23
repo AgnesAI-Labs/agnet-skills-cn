@@ -1,5 +1,6 @@
 ---
 name: "joint-international-conference-on-computational-linguistics-language-resources-and-evaluation"
+name_ar: "LREC-COLING"
 description: >-
   Use when targeting Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for language resources.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joint
   - international
@@ -21,10 +23,14 @@ examples:
   - Use joint international conference on computational linguistics language resources and evaluation for this task
   - Help me apply joint international conference on computational linguistics language resources and evaluation to my current project
 name_zh: "LREC-COLING 会议匹配"
+description_ar: "استخدمها عند استهداف Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING) أو تقرير ما إذا كانت مخطوطة علوم حاسبات تناسب هذا المنفذ. ترمز إلى ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض المكتبي لموارد اللغة."
 description_zh: "判断语言资源、语料标注、评估与语言基础设施类计算机科学稿件是否适合投 LREC-COLING，并梳理会议契合度、证据门槛、投稿周期核查、反驳姿态和直接拒稿风险；不替代当年 CFP 与作者指南。"
 examples_zh:
   - "我建了一个带标注指南和许可说明的语料库，帮我评估适不适合投 LREC-COLING"
   - "这篇语言资源评估论文该投 LREC-COLING 还是 ACL，帮我做会议匹配和定位调整"
+examples_ar:
+  - "استخدم LREC-COLING لهذه المهمة"
+  - "ساعدني في تطبيق LREC-COLING على مشروعي الحالي"
 ---
 
 # Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING)

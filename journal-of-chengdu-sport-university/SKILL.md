@@ -1,5 +1,6 @@
 ---
 name: "journal-of-chengdu-sport-university"
+name_ar: "مجلة جامعة تشنغدو للرياضة"
 description: >-
   Use when targeting 《成都体育学院学报》(Journal of Chengdu Sport University) — a CSSCI comprehensive sport-science journal hosted by Chengdu Sport University, distinctively strong in sport history, ethnic traditional sport, martial arts, traditional health-preservation (养生) and sport culture, alongside general sport science. Best for historically/culturally grounded sport studies and ethnic-traditional-sport scholarship; route lab-based exercise science to the exercise-science-leaning venues and applied competitive work to 《中国体育科技》.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - chengdu
@@ -17,10 +19,14 @@ examples:
   - Use journal of chengdu sport university for this task
   - Help me apply journal of chengdu sport university to my current project
 name_zh: "《成都体育学院学报》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى مجلة جامعة تشنغدو للرياضة (《成都体育学院学报》，Journal of Chengdu Sport University) — مجلة CSSCI شاملة لعلوم الرياضة تصدرها جامعة تشنغدو للرياضة، وتتميز بقوة في تاريخ الرياضة والرياضة التقليدية العرقية والفنون القتالية والحفاظ التقليدي على الصحة (养生) والثقافة الرياضية إلى جانب علوم الرياضة العامة. الأنسب للدراسات الرياضية المؤصّلة تاريخياً/ثقافياً ودراسات الرياضة التقليدية العرقية؛ وجّه علوم التمارين المخبرية إلى المنصات المائلة لعلوم التمارين والأعمال التنافسية التطبيقية إلى 《中国体育科技》."
 description_zh: "以体育史、民族传统体育、武术与养生、体育文化见长的 CSSCI 综合体育学报《成都体育学院学报》，尤其适合有史料或田野支撑的体育史与文化研究；该技能评估稿件同该刊的契合度，也提示实验室运动科学和偏应用竞技稿件更适合其他体育期刊。"
 examples_zh:
   - "我的体育史和民族传统体育论文适合投《成都体育学院学报》吗？帮我判断契合度"
   - "帮我把这篇武术文化研究按《成都体育学院学报》的史学与文化特色调整论证结构"
+examples_ar:
+  - "استخدم مجلة جامعة تشنغدو للرياضة لهذه المهمة"
+  - "ساعدني في تطبيق مجلة جامعة تشنغدو للرياضة على مشروعي الحالي"
 ---
 
 # 《成都体育学院学报》投稿（journal-of-chengdu-sport-university）

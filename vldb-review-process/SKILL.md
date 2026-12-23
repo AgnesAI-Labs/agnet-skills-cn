@@ -1,5 +1,6 @@
 ---
 name: "vldb-review-process"
+name_ar: "عملية مراجعة PVLDB"
 description: >-
   Use when reasoning about how PVLDB reviewing actually works, covering the rolling monthly pipeline, the roughly six-week review turnaround, the accept/revise/reject outcome space, the one-shot revision's odds, single-blind dynamics, the volume review board, and how a VLDB decision differs from batch-deadline venues.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - review
@@ -16,10 +18,14 @@ examples:
   - Use vldb review process for this task
   - Help me apply vldb review process to my current project
 name_zh: "VLDB 审稿流程"
+description_ar: "يُستخدم عند تحليل كيفية عمل مراجعة PVLDB فعليًا، ويغطي خط السير الشهري المتجدد، ومدة المراجعة التي تبلغ نحو ستة أسابيع، وفضاء النتائج المتمثل في القبول/المراجعة/الرفض، وفرص المراجعة لمرة واحدة، وديناميكيات التحكيم أحادي التعمية، ومجلس مراجعة المجلد، وكيف يختلف قرار VLDB عن المؤتمرات ذات المواعيد الدفعية."
 description_zh: "理解 PVLDB 审稿运作：滚动月结的投稿流程、约六周审稿周期、accept/revise/reject 三种结果、一次性修订的通过概率、单盲机制、卷审稿委员会，以及 VLDB 决策与批量截稿会议的区别。"
 examples_zh:
   - "PVLDB 滚动投稿后大概多久出结果，accept/revise/reject 各意味着什么？"
   - "VLDB 的单盲审稿和一次性修订是怎么回事，对作者有什么影响？"
+examples_ar:
+  - "استخدم عملية مراجعة PVLDB لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Review Process

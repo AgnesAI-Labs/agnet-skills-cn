@@ -1,17 +1,23 @@
 ---
 name: vscode-ext-localization
+name_ar: "توطين إضافات VS Code"
 name_zh: "VS Code 扩展本地化"
+description_ar: "إرشادات للتوطين الصحيح لإضافات VS Code، وفق إرشادات تطوير إضافات VS Code ومكتباتها وأفضل ممارساتها."
 description: Guidelines for proper localization of VS Code extensions, following VS Code extension development guidelines, libraries and good practices
 description_zh: "VS Code 扩展的本地化规范指南：覆盖扩展各面的多语言支持。要把扩展做成多语言时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Localize our extension into Japanese"
   - "Set up the localization pipeline"
 examples_zh:
   - "把我们的扩展本地化成日语"
   - "搭好本地化的流水线"
+examples_ar:
+  - "وطّن الإضافة الخاصة بنا إلى اليابانية"
+  - "أعدّ خط أنابيب التوطين"
 author: GitHub
 version: 1.0.0
 tags:

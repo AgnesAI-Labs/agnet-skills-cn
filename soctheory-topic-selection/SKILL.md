@@ -1,5 +1,6 @@
 ---
 name: "soctheory-topic-selection"
+name_ar: "اختيار موضوع Sociological Theory"
 description: >-
   Use when deciding whether an idea is a genuine theoretical problem and a fit for Sociological Theory (ST) rather than an empirical study or a review essay. Screens the problem and venue fit; it does NOT build the theory (soctheory-theory-construction) or position it in a tradition (soctheory-literature-positioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use soctheory topic selection for this task
   - Help me apply soctheory topic selection to my current project
 name_zh: "《Sociological Theory》选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كانت الفكرة مشكلة نظرية حقيقية وتناسب Sociological Theory (ST) لا دراسة تجريبية أو مقالة مراجعة. يفحص المشكلة وملاءمة المنفذ؛ ولا يبني النظرية (soctheory-theory-construction) أو يحدّد موقعها في تقليد (soctheory-literature-positioning)."
 description_zh: "筛查一个想法是否是真正的理论问题、适合投《Sociological Theory》而非实证研究或综述文章：筛查问题的理论性和期刊契合度，并检验它能否一句话说清做了什么理论工作。"
 examples_zh:
   - "帮我判断这个想法够不够理论、该投 ST 还是实证期刊"
   - "我的选题觉得有趣但说不清理论贡献，按 ST 的选题标准检验一下"
+examples_ar:
+  - "استخدم اختيار موضوع Sociological Theory لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع Sociological Theory على مشروعي الحالي"
 ---
 
 # Topic Selection: Is There a Real Theoretical Problem? (soctheory-topic-selection)

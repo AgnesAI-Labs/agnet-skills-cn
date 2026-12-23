@@ -1,5 +1,6 @@
 ---
 name: "hri-supplementary"
+name_ar: "المواد التكميلية لـ HRI"
 description: >-
   Use when planning the supplementary materials for an ACM/IEEE HRI full paper — above all the video figure that shows the embodied interaction, plus study instruments, extended results, and appendices — deciding what a reviewer must see to judge the interaction versus what belongs outside the 8-page body, all anonymized for double-blind review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use hri supplementary for this task
   - Help me apply hri supplementary to my current project
 name_zh: "ACM/IEEE HRI 补充材料"
+description_ar: "استخدمه عند تخطيط المواد التكميلية لورقة كاملة في ACM/IEEE HRI — قبل كل شيء شكل الفيديو الذي يظهر التفاعل المجسّد، إضافة إلى أدوات الدراسة والنتائج الموسعة والملاحق — وتحديد ما يجب أن يراه المراجع للحكم على التفاعل مقابل ما يقع خارج متن 8 صفحات، مع تعمية كل شيء للمراجعة مزدوجة التعمية."
 description_zh: "规划 ACM/IEEE HRI 全论文的补充材料：以展示具身交互的视频图为首要，再配实验工具、扩展结果和附录，区分审稿人判断交互所必需的内容与应放在 8 页正文之外的内容，全部按双盲要求匿名。"
 examples_zh:
   - "HRI 投稿要准备补充视频，帮我规划视频内容和哪些材料放正文、哪些放附录"
   - "我的 HRI 论文 8 页放不下实验工具和扩展结果，帮我设计补充材料结构并检查匿名"
+examples_ar:
+  - "استخدم المواد التكميلية لـ HRI لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية لـ HRI على مشروعي الحالي"
 ---
 
 # HRI Supplementary Materials

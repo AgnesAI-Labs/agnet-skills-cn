@@ -1,5 +1,6 @@
 ---
 name: "aaai-conference-on-artificial-intelligence"
+name_ar: "مؤتمر AAAI للذكاء الاصطناعي"
 description: >-
   Use when targeting AAAI Conference on Artificial Intelligence (AAAI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - conference
@@ -17,10 +19,14 @@ examples:
   - Use aaai conference on artificial intelligence for this task
   - Help me apply aaai conference on artificial intelligence to my current project
 name_zh: "AAAI 会议匹配"
+description_ar: "يُستخدم عند استهداف مؤتمر AAAI Conference on Artificial Intelligence (AAAI) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للحدث الرائد في الذكاء الاصطناعي/التعلم الآلي."
 description_zh: "评估一篇 AI/ML 论文是否适合投 AAAI Conference on Artificial Intelligence，并从会议定位、证据标准、投稿周期检查、审稿回复策略和桌拒风险说明如何把稿件改写成该会议偏好的广泛 AI 叙事。"
 examples_zh:
   - "这篇论文投 AAAI 主会合适吗，还是更适合 NeurIPS 或 IJCAI？"
   - "帮我把这篇期刊风格的稿件改写成符合 AAAI 会议评审口味的叙事"
+examples_ar:
+  - "استخدم مؤتمر AAAI للذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر AAAI للذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AAAI Conference on Artificial Intelligence (AAAI)

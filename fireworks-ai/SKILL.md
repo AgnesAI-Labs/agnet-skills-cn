@@ -1,5 +1,6 @@
 ---
 name: fireworks-ai
+name_ar: "نماذج Fireworks AI"
 description: >-
   Fireworks AI runs open-weight LLMs (Kimi, GLM, DeepSeek, Qwen, gpt-oss and
   others) through an OpenAI-compatible serverless API and dedicated deployments.
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - inference
@@ -22,11 +24,15 @@ examples:
   - Use fireworks ai for this task
   - Help me apply fireworks ai to my current project
 name_zh: "Fireworks AI 推理集成"
+description_ar: "تشغّل Fireworks AI نماذج لغوية كبيرة مفتوحة الأوزان (Kimi وGLM وDeepSeek وQwen وgpt-oss وغيرها) عبر API دون خادم متوافق مع OpenAI ونشرات مخصصة. يُستخدم عند دمج استدلال Fireworks أو المحادثة التدفقية أو استدعاء الأدوات أو الناتج المنظم بمخطط JSON أو تخزين الموجهات مؤقتًا أو الاستدلال بالدفعات أو الضبط الدقيق لنموذج بـ firectl وتقديم النتيجة."
 description_zh: >-
   通过 Fireworks AI 的 OpenAI 兼容接口调用 Kimi、GLM、DeepSeek、Qwen 等开源权重模型，支持流式对话、工具调用、JSON Schema 结构化输出、提示缓存、批量推理，以及用 firectl 微调并部署模型。
 examples_zh:
   - "帮我把应用里的聊天接口接到 Fireworks AI 上，要支持流式输出"
   - "用 Fireworks 的 firectl 微调一个分类模型并部署成专用实例"
+examples_ar:
+  - "استخدم نماذج Fireworks AI لهذه المهمة"
+  - "ساعدني في تطبيق نماذج Fireworks AI على مشروعي الحالي"
 ---
 
 # Fireworks AI — Fast Open-Source Model Inference

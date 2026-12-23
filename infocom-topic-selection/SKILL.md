@@ -1,5 +1,6 @@
 ---
 name: "infocom-topic-selection"
+name_ar: "اختيار موضوع IEEE INFOCOM"
 description: >-
   Use when deciding whether a networking project belongs at IEEE INFOCOM or should be routed to SIGCOMM, NSDI, MobiCom, ICNP, or an IEEE/ACM networking journal (ToN, JSAC), distinguishing INFOCOM by its breadth, its analytical/optimization tradition alongside systems, and the modeling-vs-building axis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use infocom topic selection for this task
   - Help me apply infocom topic selection to my current project
 name_zh: "INFOCOM 选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان مشروع شبكات ينتمي إلى IEEE INFOCOM أو ينبغي توجيهه إلى SIGCOMM أو NSDI أو MobiCom أو ICNP أو دورية شبكات IEEE/ACM (ToN، JSAC)، مع تمييز INFOCOM باتساعه وتقاليده التحليلية/التحسينية إلى جانب الأنظمة وعلى محور النمذجة مقابل البناء."
 description_zh: "判断一项网络研究该投 IEEE INFOCOM，还是转投 SIGCOMM、NSDI、MobiCom、ICNP 或 ToN/JSAC：根据 INFOCOM 的广度、解析与优化传统以及建模与系统构建的取向做出投稿路径判断。"
 examples_zh:
   - "我的队列调度优化论文适合投 INFOCOM 还是 SIGCOMM？"
   - "帮我判断这个网络测量项目在 INFOCOM、NSDI 和 MobiCom 之间该选哪个"
+examples_ar:
+  - "استخدم اختيار موضوع IEEE INFOCOM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Topic Selection

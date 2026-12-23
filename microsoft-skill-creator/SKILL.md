@@ -1,17 +1,23 @@
 ---
 name: microsoft-skill-creator
+name_ar: "منشئ مهارات Microsoft"
 name_zh: "微软技能制作"
+description_ar: "أنشئ مهارات وكلاء لتقنيات Microsoft باستخدام أدوات Learn MCP. استخدمه عندما يريد المستخدمون إنشاء مهارة تعلّم الوكلاء أي تقنية أو مكتبة أو إطار أو خدمة Microsoft (Azure، .NET، M365، VS Code، Bicep، إلخ). يستكشف المواضيع بعمق ثم يولّد مهارة هجينة تخزّن المعرفة الأساسية محليًا مع تمكين الاستكشاف الأعمق الديناميكي."
 description: Create agent skills for Microsoft technologies using Learn MCP tools. Use when users want to create a skill that teaches agents about any Microsoft technology, library, framework, or service (Azure, .NET, M365, VS Code, Bicep, etc.). Investigates topics deeply, then generates a hybrid skill storing essential knowledge locally while enabling dynamic deeper investigation.
 description_zh: "用 Learn MCP 工具为 Microsoft 技术制作智能体技能：深入调研主题后生成混合型技能——核心知识本地保存，深挖细节走动态 Learn 查询。想给智能体造一个讲微软技术的技能时使用。"
 category: education
 category_name: "Education & Research"
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 examples:
   - "Create a skill that teaches Bicep"
   - "Build an agent skill for .NET best practices"
 examples_zh:
   - "做一个教 Bicep 的技能"
   - "给智能体做一个讲 .NET 最佳实践的技能"
+examples_ar:
+  - "أنشئ مهارة تعلّم Bicep"
+  - "ابنِ مهارة وكيل لأفضل ممارسات .NET"
 author: GitHub
 version: 1.0.0
 tags:

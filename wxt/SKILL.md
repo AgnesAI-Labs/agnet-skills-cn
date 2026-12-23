@@ -1,5 +1,6 @@
 ---
 name: wxt
+name_ar: "إطار WXT"
 description: >-
   WXT is a Vite-based framework that builds browser extensions for Chrome,
   Firefox, Safari, and Edge from one codebase. Use when someone asks to "build a
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - browser-extension
   - chrome
@@ -23,11 +25,15 @@ examples:
   - Use wxt for this task
   - Help me apply wxt to my current project
 name_zh: "WXT 浏览器扩展开发"
+description_ar: "WXT إطار عمل مبني على Vite يبني إضافات المتصفح لـ Chrome وFirefox وSafari وEdge من قاعدة شيفرة واحدة. يُستخدم عندما يطلب أحد «بناء إضافة متصفح»، «إضافة Chrome بـ React»، «إطار WXT»، «إضافة عابرة للمتصفحات»، «إضافة manifest v3»، «بناء إضافة Firefox»، أو «إضافة متصفح بـ TypeScript». يغطي نصوص المحتوى وعمال الخلفية ونوافذ popup/options والتخزين والمراسلة والنشر."
 description_zh: >-
   使用基于 Vite 的 WXT 框架从同一套代码构建 Chrome、Firefox、Safari 和 Edge 浏览器扩展，涵盖内容脚本、后台服务、弹窗页面、存储、消息通信和发布。
 examples_zh:
   - "用 WXT 和 React 写一个跨 Chrome 与 Firefox 的标签页管理扩展"
   - "给 WXT 扩展添加内容脚本和后台 service worker 的消息通信"
+examples_ar:
+  - "استخدم إطار WXT لهذه المهمة"
+  - "ساعدني في تطبيق إطار WXT على مشروعي الحالي"
 ---
 
 # WXT

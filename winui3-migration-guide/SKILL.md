@@ -1,17 +1,23 @@
 ---
 name: winui3-migration-guide
+name_ar: "دليل الترحيل إلى WinUI 3"
 name_zh: "WinUI 3 迁移"
+description_ar: "مرجع لترحيل UWP إلى WinUI 3. يربط واجهات API القديمة لـ UWP بمكافئاتها الصحيحة في Windows App SDK مع مقتطفات شيفرة قبل/بعد. يغطي تغييرات النطاقات (namespaces)، والخيوط (CoreDispatcher إلى DispatcherQueue)، وإدارة النوافذ (CoreWindow إلى AppWindow)، والحوارات، والمنتقيات، والمشاركة، والطباعة، والمهام الخلفية، وأكثر أخطاء توليد الشيفرة شيوعًا في Copilot."
 description: UWP-to-WinUI 3 migration reference. Maps legacy UWP APIs to correct Windows App SDK equivalents with before/after code snippets. Covers namespace changes, threading (CoreDispatcher to DispatcherQueue), windowing (CoreWindow to AppWindow), dialogs, pickers, sharing, printing, background tasks, and the most common Copilot code generation mistakes.
 description_zh: "UWP 到 WinUI 3 的迁移参考：把旧 UWP API 映射到 Windows App SDK 等价物并附前后代码，覆盖命名空间、线程（CoreDispatcher→DispatcherQueue）、窗口、对话框、选择器与后台任务，并指出 Copilot 生成代码的常见错误。迁移或校验 UWP 代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Migrate this UWP app to WinUI 3"
   - "Fix the CoreDispatcher usage for WinUI 3"
 examples_zh:
   - "把这个 UWP 应用迁到 WinUI 3"
   - "把 CoreDispatcher 的用法改成 WinUI 3 的"
+examples_ar:
+  - "رحّل تطبيق UWP هذا إلى WinUI 3"
+  - "أصلح استخدام CoreDispatcher من أجل WinUI 3"
 author: GitHub
 version: 1.0.0
 tags:

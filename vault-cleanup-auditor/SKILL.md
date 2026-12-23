@@ -1,5 +1,6 @@
 ---
 name: vault-cleanup-auditor
+name_ar: "مدقق تنظيف خزانة Obsidian"
 description: >-
   Audit your Obsidian vault in Claude Code — finds stale drafts, empty folders,
   duplicate filenames, and incomplete files. Saves a dated report.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - vault
   - cleanup
@@ -17,11 +19,15 @@ examples:
   - Use vault cleanup auditor for this task
   - Help me apply vault cleanup auditor to my current project
 name_zh: "Obsidian 笔记库清理审计"
+description_ar: "دقّق خزانة Obsidian الخاصة بك في Claude Code — يعثر على المسودات القديمة والمجلدات الفارغة وأسماء الملفات المكررة والملفات غير المكتملة. يحفظ تقريرًا مؤرخًا."
 description_zh: >-
   在 Claude Code 中审计 Obsidian 笔记库，找出超过 30 天未发布的陈旧草稿、空文件夹、重复文件名和无标题的不完整文件，并生成按优先级排序的日期报告。
 examples_zh:
   - "帮我给这个 Obsidian 笔记库做一次全面体检，生成今天的审计报告"
   - "看看笔记库里有哪些超过一个月没更新的草稿和空文件夹，并给出清理计划"
+examples_ar:
+  - "استخدم مدقق تنظيف خزانة Obsidian لهذه المهمة"
+  - "ساعدني في تطبيق مدقق تنظيف خزانة Obsidian على مشروعي الحالي"
 ---
 
 # Vault Cleanup Auditor

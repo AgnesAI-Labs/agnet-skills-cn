@@ -1,5 +1,6 @@
 ---
 name: lead-qualification
+name_ar: "تأهيل العملاء المحتملين"
 description: >-
   Score and qualify sales leads based on criteria and fit. Use when a user asks
   to qualify leads, score prospects, prioritize sales leads, evaluate lead
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - sales
   - leads
@@ -21,11 +23,15 @@ examples:
   - Use lead qualification for this task
   - Help me apply lead qualification to my current project
 name_zh: "销售线索评估"
+description_ar: "قيّم العملاء المحتملين في المبيعات وأهّلهم وفق المعايير والملاءمة. استخدم هذه المهارة عندما يطلب المستخدم تأهيل العملاء المحتملين أو تقييم المرشحين أو ترتيب أولوياتهم أو تقييم جودتهم أو تصنيفهم حسب الملاءمة أو تقييم مسار المبيعات أو تحديد من يُتابَع أولًا. تدعم أطر BANT وMEDDIC وأطر التقييم المخصصة."
 description_zh: >-
   按 BANT、MEDDIC、公司匹配度和互动信号等标准为销售线索打分、分级和排序，输出带评分、推荐理由和下一步建议的线索列表，用于优先跟进高价值商机。
 examples_zh:
   - "把这批官网表单进来的线索按 BANT 标准打分并排出优先级"
   - "按我们的理想客户画像给这份 CRM 线索列表评估质量，标出最该先联系的"
+examples_ar:
+  - "استخدم تأهيل العملاء المحتملين لهذه المهمة"
+  - "ساعدني في تطبيق تأهيل العملاء المحتملين على مشروعي الحالي"
 ---
 
 # Lead Qualification

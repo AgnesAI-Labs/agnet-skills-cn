@@ -1,5 +1,6 @@
 ---
 name: git-advanced-workflows
+name_ar: "سير عمل Git المتقدم"
 description: >-
   Master advanced Git workflows including rebasing, cherry-picking, bisect,
   worktrees, and reflog to maintain clean history and recover from any
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - git
   - advanced
@@ -19,11 +21,15 @@ examples:
   - Use git advanced workflows for this task
   - Help me apply git advanced workflows to my current project
 name_zh: "Git 高阶工作流"
+description_ar: "إتقان سير عمل Git المتقدمة بما في ذلك rebasing وcherry-picking وbisect وworktrees وreflog للحفاظ على سجل نظيف والتعافي من أي موقف. يُستخدم عند إدارة سجلات Git المعقدة، أو التعاون على فروع الميزات، أو استكشاف مشكلات المستودع."
 description_zh: >-
   掌握交互式 rebase、cherry-pick、bisect、worktree 和 reflog 等高级 Git 技巧，用于清理提交历史、跨分支移植提交、定位引入缺陷的提交、并行开发以及找回丢失的提交。
 examples_zh:
   - "把这个分支上杂乱的提交用交互式 rebase 整理成干净的 PR。"
   - "有个功能在某个提交后开始报错，用 git bisect 定位是哪次提交引入的。"
+examples_ar:
+  - "استخدم سير عمل Git المتقدم لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Git المتقدم على مشروعي الحالي"
 ---
 
 # Git Advanced Workflows

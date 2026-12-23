@@ -1,5 +1,6 @@
 ---
 name: spec-driven-workflow
+name_ar: "سير عمل المواصفات"
 description: >-
   Use when a feature should be specified before coding (acceptance criteria,
   spec-first, tests from specs). Writes the spec with spec_generator.py, checks
@@ -10,6 +11,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - spec
   - driven
@@ -18,11 +20,15 @@ examples:
   - Use spec driven workflow for this task
   - Help me apply spec driven workflow to my current project
 name_zh: "规格先行工作流"
+description_ar: "استخدمه عندما ينبغي تحديد مواصفة ميزة قبل البرمجة (معايير القبول، المواصفة أولًا، الاختبارات من المواصفات). يكتب المواصفة عبر spec_generator.py، ويتحقق منها عبر spec_validator.py، ويستخرج الاختبارات عبر test_extractor.py."
 description_zh: >-
   强制执行先写规格再编码的六阶段工作流，用 spec_generator.py 生成规格、spec_validator.py 校验，并从验收标准提取测试，保证代码可追溯到需求。
 examples_zh:
   - "这个功能先写规格再实现，帮我生成规格并校验一下"
   - "从这份规格里提取验收测试，并检查需求是否都有覆盖"
+examples_ar:
+  - "استخدم سير عمل المواصفات لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل المواصفات على مشروعي الحالي"
 ---
 
 # Spec-Driven Workflow — POWERFUL

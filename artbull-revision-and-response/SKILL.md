@@ -1,5 +1,6 @@
 ---
 name: "artbull-revision-and-response"
+name_ar: "المراجعة والرد في Art Bulletin"
 description: >-
   Use when revising an Art Bulletin manuscript after a decision and writing the response to referees — converting double-blind reviewers without diluting the art-historical contribution, while keeping anonymity and the image/permissions plan on track. Structures the response; it does not fabricate new evidence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - artbull
   - revision
@@ -16,10 +18,14 @@ examples:
   - Use artbull revision and response for this task
   - Help me apply artbull revision and response to my current project
 name_zh: "《The Art Bulletin》修订与审稿回复"
+description_ar: "يُستخدم عند مراجعة مخطوطة Art Bulletin بعد قرار وكتابة الرد على المحكمين — لكسب المحكمين مزدوجي التعمية دون تمييع المساهمة التاريخية للفن، مع الحفاظ على إخفاء الهوية وخطة الصور/الأذونات. يهيكل الرد؛ ولا يختلق أدلة جديدة."
 description_zh: "在《The Art Bulletin》收到决定后修订稿件并撰写给审稿人的回复：在不削弱艺术史贡献的前提下争取每位审稿人，同时维持双盲匿名并让新增图版的图像与版权计划跟上。"
 examples_zh:
   - "艺术通报给了 R&R，两位审稿人对图像证据意见不一，帮我写逐条回复并规划修订"
   - "修订稿新增了几张图，怎么在保持双盲的同时更新图版和版权许可计划？"
+examples_ar:
+  - "استخدم المراجعة والرد في Art Bulletin لهذه المهمة"
+  - "ساعدني في تطبيق المراجعة والرد في Art Bulletin على مشروعي الحالي"
 ---
 
 # Revision & Response (artbull-revision-and-response)

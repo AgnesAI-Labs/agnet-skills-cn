@@ -1,5 +1,6 @@
 ---
 name: "crim-theory-building"
+name_ar: "بناء نظرية Criminology"
 description: >-
   Use when building the theoretical argument of a Criminology (ASC / Wiley) manuscript into a field-level contribution. Criminology rewards an explicit mechanism, scope conditions, and observable implications over a bare crime correlation, whether the work tests, extends, or adjudicates a criminological theory. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use crim theory building for this task
   - Help me apply crim theory building to my current project
 name_zh: "《Criminology》理论构建"
+description_ar: "استخدمه عند بناء الحجة النظرية لمخطوطة Criminology ‏(ASC / Wiley) كمساهمة على مستوى المجال. تكافئ Criminology آلية صريحة وشروط نطاق وآثاراً قابلة للملاحظة على ارتباط جريمة مجرد، سواء أكان العمل يختبر نظرية جريمة أو يوسعها أو يحسمها. ينظم الحجة؛ ولا يشغّل التحليلات."
 description_zh: "把 Criminology 稿件的实证发现提升为领域级理论贡献：给出明确机制、适用边界和可观察含义，适用于检验、扩展或裁决犯罪学理论以及回应没有理论、只是发现的审稿评价。"
 examples_zh:
   - "审稿人说我的论文是无理论的纯发现，帮我构建机制和可观察含义"
   - "帮我判断这篇实证应该检验、扩展还是裁决现有的犯罪学理论"
+examples_ar:
+  - "استخدم بناء نظرية Criminology لهذه المهمة"
+  - "ساعدني في تطبيق بناء نظرية Criminology على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (crim-theory-building)

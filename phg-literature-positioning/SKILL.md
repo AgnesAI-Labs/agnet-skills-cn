@@ -1,5 +1,6 @@
 ---
 name: "phg-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في PiHG"
 description: >-
   Use when mapping and entering a large, contested literature for a Progress in Human Geography (PiHG) review essay — defining the corpus, its camps and debates, and where your intervention sits. Positions the essay in the field; it does not build the synthetic argument (see phg-argument-synthesis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use phg literature positioning for this task
   - Help me apply phg literature positioning to my current project
 name_zh: "《Progress in Human Geography》文献定位"
+description_ar: "استخدمه عند رسم أدبيات كبيرة متنازع عليها ودخولها لمقال مراجعة في Progress in Human Geography (PiHG) — تعريف المدونة ومعسكراتها ونقاشاتها وأين يقع تدخلك. يحدد موقع المقال في المجال؛ ولا يبني الحجة التركيبية (راجع phg-argument-synthesis)."
 description_zh: "为《Progress in Human Geography》（PiHG）综述划定并进入一个庞大而有争议的文献领域：界定综述语料、阵营与争论，明确自己的介入位置，让文章读起来权威、公正且及时。"
 examples_zh:
   - "帮我界定 Progress in Human Geography 综述的文献范围、主要阵营和我的切入点"
   - "审稿人可能会挑我漏掉的文献，帮我梳理这个领域的关键争论并定位我的综述"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في PiHG لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في PiHG على مشروعي الحالي"
 ---
 
 # Literature Positioning (phg-literature-positioning)

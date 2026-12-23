@@ -1,5 +1,6 @@
 ---
 name: webauthn
+name_ar: "مصادقة WebAuthn"
 description: >-
   WebAuthn lets users sign in with passkeys (Face ID, Touch ID, Windows Hello,
   security keys) instead of passwords, using public-key credentials checked by
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - webauthn
   - passkeys
@@ -23,11 +25,15 @@ examples:
   - Use webauthn for this task
   - Help me apply webauthn to my current project
 name_zh: "WebAuthn 通行密钥认证"
+description_ar: "يتيح WebAuthn للمستخدمين تسجيل الدخول بمفاتيح المرور (passkeys) مثل Face ID وTouch ID وWindows Hello والمفاتيح الأمنية بدلًا من كلمات المرور، باستخدام بيانات اعتماد المفتاح العام التي يتحقق منها خادمك. يُستخدم عند إضافة تسجيل الدخول بمفاتيح المرور أو البيومترية، أو تنفيذ مصادقة FIDO2، أو استبدال نماذج كلمات المرور، أو التحقق من بيانات الاعتماد باستخدام مكتبة SimpleWebAuthn لـ Node.js أو py_webauthn لـ Python أو WebAuthn4J لـ Java."
 description_zh: >-
   通过通行密钥、Face ID、Touch ID、Windows Hello 或安全密钥替代密码登录，由服务端校验公钥凭证。适合接入 FIDO2、替换密码表单，可用 SimpleWebAuthn、py_webauthn 或 WebAuthn4J 实现。
 examples_zh:
   - "在登录页的密码框旁边加上 Face ID 通行密钥登录"
   - "用 SimpleWebAuthn 实现服务端的注册和登录凭证校验"
+examples_ar:
+  - "استخدم مصادقة WebAuthn لهذه المهمة"
+  - "ساعدني في تطبيق مصادقة WebAuthn على مشروعي الحالي"
 ---
 
 # WebAuthn / Passkeys

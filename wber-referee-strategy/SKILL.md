@@ -1,5 +1,6 @@
 ---
 name: "wber-referee-strategy"
+name_ar: "استراتيجية المحكّمين في WBER"
 description: >-
   Use when anticipating referee and editor objections before submitting to The World Bank Economic Review (WBER) — pre-empting the predictable development-economics pushbacks (external validity, identification, data quality, policy relevance) and writing the cover letter. Plans defenses; it does not run new analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use wber referee strategy for this task
   - Help me apply wber referee strategy to my current project
 name_zh: "《The World Bank Economic Review》审稿人策略"
+description_ar: "يُستخدم عند توقّع اعتراضات المحكّمين والمحرر قبل التقديم إلى The World Bank Economic Review (WBER) — واستباق الدفعات المتوقّعة في اقتصاديات التنمية (الصلاحية الخارجية، التعريف، جودة البيانات، الصلة بالسياسات) وكتابة خطاب التغطية. يخطّط للدفاعات؛ ولا يجري تحليلًا جديدًا."
 description_zh: "在投 WBER 之前预判审稿人和编辑的反对意见：提前化解发展经济学常见的质疑（外部效度、识别、数据质量、政策相关性），并帮助撰写投稿信和向编辑框定贡献；只规划防御论证，不运行新分析。"
 examples_zh:
   - "投 WBER 前帮我列出审稿人最可能挑的外部效度和数据质量问题"
   - "帮我写给 WBER 编辑的 cover letter，把政策相关性和识别策略讲到位"
+examples_ar:
+  - "استخدم استراتيجية المحكّمين في WBER لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكّمين في WBER على مشروعي الحالي"
 ---
 
 # Referee Strategy (wber-referee-strategy)

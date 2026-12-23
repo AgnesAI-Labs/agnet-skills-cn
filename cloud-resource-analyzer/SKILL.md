@@ -1,5 +1,6 @@
 ---
 name: cloud-resource-analyzer
+name_ar: "محلل موارد السحابة"
 description: >-
   Finds orphaned, idle, and underutilized cloud resources across AWS, GCP, or
   Azure accounts. Use when someone needs to audit cloud spending, find unused
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - cost-optimization
@@ -22,11 +24,15 @@ examples:
   - Use cloud resource analyzer for this task
   - Help me apply cloud resource analyzer to my current project
 name_zh: "云资源闲置分析"
+description_ar: "يعثر على موارد السحابة اليتيمة والخاملة وقليلة الاستغلال عبر حسابات AWS أو GCP أو Azure. تُستخدم عندما يحتاج شخص إلى تدقيق إنفاق السحابة، أو العثور على أحجام EBS غير المستخدمة، أو لقطات قديمة، أو IPs غير مرتبطة، أو موازنات حمل خاملة، أو نُسخ RDS مفرطة الحجم. كلمات التفعيل: cloud waste، orphaned resources، unused volumes، cloud audit، infrastructure cleanup، cloud bill analysis."
 description_zh: >-
   扫描 AWS、GCP 或 Azure 账号，找出孤立、闲置或配置过大的资源，如未挂载 EBS 卷、过期快照、未绑定 IP、空闲负载均衡和过大 RDS 实例，并生成清理报告和删除脚本。
 examples_zh:
   - "扫描我们的 AWS 账号，找出没挂载的 EBS 卷和过期快照，估算能省多少"
   - "审计 GCP 上闲置的负载均衡和未绑定 IP，生成安全的清理脚本"
+examples_ar:
+  - "استخدم محلل موارد السحابة لهذه المهمة"
+  - "ساعدني في تطبيق محلل موارد السحابة على مشروعي الحالي"
 ---
 
 # Cloud Resource Analyzer

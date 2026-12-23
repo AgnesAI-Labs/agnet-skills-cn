@@ -1,5 +1,6 @@
 ---
 name: "sci-cover-letter"
+name_ar: "خطاب التغطية لمجلة Science"
 description: >-
   Use when writing the editor-facing cover letter for Science (AAAS) — a tight, significance-forward pitch, not a summary, that lets the editor decide within two minutes whether the paper clears the broad-interest bar and should go out for external review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use sci cover letter for this task
   - Help me apply sci cover letter to my current project
 name_zh: "《Science》投稿信"
+description_ar: "يُستخدم عند كتابة خطاب التغطية الموجه إلى المحرر لمجلة Science (AAAS): عرض مكثف يبرز الأهمية لا ملخص، يتيح للمحرر أن يقرر خلال دقيقتين ما إذا كانت الورقة تتجاوز معيار الاهتمام الواسع وتستحق الإرسال للمراجعة الخارجية."
 description_zh: "撰写 Science（AAAS）给编辑看的投稿信：不是论文摘要，而是两分钟内讲清广泛科学意义的说服性陈述，帮助稿件通过编辑初筛进入外审。"
 examples_zh:
   - "帮我写一封 Science 投稿信，突出这项工作的广泛意义"
   - "编辑两分钟内要判断值不值得送审，帮我改一封有说服力的投稿信"
+examples_ar:
+  - "استخدم خطاب التغطية لمجلة Science لهذه المهمة"
+  - "ساعدني في تطبيق خطاب التغطية لمجلة Science على مشروعي الحالي"
 ---
 
 # Cover Letter & Editor Pitch (sci-cover-letter)

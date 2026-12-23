@@ -1,5 +1,6 @@
 ---
 name: brand-voice-extractor
+name_ar: "مستخرج صوت العلامة"
 description: >-
   Extract or build a distinct brand voice profile that AI agents can use to
   produce on-brand content every time. Two modes: Extract (analyze content
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - brand
   - voice
@@ -21,11 +23,15 @@ examples:
   - Use brand voice extractor for this task
   - Help me apply brand voice extractor to my current project
 name_zh: "品牌语态提炼"
+description_ar: "يستخرج أو يبني ملف تعريف مميز لصوت العلامة يمكن لوكلاء AI استخدامه لإنتاج محتوى متسق مع العلامة في كل مرة. وضعان: Extract (تحليل محتوى تفخر به) أو Build (بناء صوت من الصفر). ينتج ملف صوت كاملًا بسمات الشخصية وطيف النبرة ودليل المفردات وأنماط الإيقاع وعبارات مثال. استخدمه قبل أي مهارة إنشاء محتوى لمخرجات متسقة تشبه البشر."
 description_zh: >-
   提炼或从零构建 AI 可用的品牌语态档案，包含个性特征、语气光谱、词汇指南、节奏模式和示例短语，支持从已有内容中提取或全新构建两种模式，供后续内容创作保持一致风格。
 examples_zh:
   - "从我写得最满意的几篇文章里提取我们的品牌语态档案"
   - "我们还没有固定风格，帮我从零构建一套适合科技公司的品牌语态"
+examples_ar:
+  - "استخدم مستخرج صوت العلامة لهذه المهمة"
+  - "ساعدني في تطبيق مستخرج صوت العلامة على مشروعي الحالي"
 ---
 
 # Brand Voice Extractor

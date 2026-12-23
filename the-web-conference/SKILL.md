@@ -1,5 +1,6 @@
 ---
 name: "the-web-conference"
+name_ar: "مؤتمر The Web Conference (WWW)"
 description: >-
   Use when targeting The Web Conference (WWW) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for web and AI.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - web
   - conference
@@ -15,10 +17,14 @@ examples:
   - Use the web conference for this task
   - Help me apply the web conference to my current project
 name_zh: "WWW 会议匹配"
+description_ar: "يُستخدم عند استهداف مؤتمر The Web Conference (WWW) أو تحديد ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذه الوجهة. يشفّر ملاءمة المؤتمر وتأطير العمل ومعيار الأدلة وفحوص دورة التقديم وموقف الرد (rebuttal) ومخاطر الرفض الإداري (desk-reject) في مجالي الويب والذكاء الاصطناعي."
 description_zh: "判断计算机论文是否适合投 The Web Conference（WWW），聚焦 Web 系统、Web 挖掘、社交平台、搜索推荐、Web 经济与负责任的 Web AI。会权衡贡献是否依赖开放网络数据、用户行为或平台结构，并检查投稿周期、审稿回复姿态与桌拒风险。"
 examples_zh:
   - "我这篇利用社交平台行为数据的推荐论文适合投 WWW 吗？"
   - "按 The Web Conference 的标准看看我的论文贡献是否够 Web 规模"
+examples_ar:
+  - "استخدم مؤتمر The Web Conference (WWW) لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر The Web Conference (WWW) على مشروعي الحالي"
 ---
 
 # The Web Conference (WWW)

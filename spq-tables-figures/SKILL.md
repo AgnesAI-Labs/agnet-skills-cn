@@ -1,5 +1,6 @@
 ---
 name: "spq-tables-figures"
+name_ar: "جداول وأشكال SPQ"
 description: >-
   Use when building tables and figures for a Social Psychology Quarterly (SPQ) manuscript so exhibits are self-contained, accessible, and formatted to the ASA Style Guide. SPQ exhibits must communicate the structure–individual link clearly to a mixed sociology/psychology readership and fit within the word budget. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use spq tables figures for this task
   - Help me apply spq tables figures to my current project
 name_zh: "《Social Psychology Quarterly》图表制作"
+description_ar: "استخدمه عند بناء الجداول والأشكال لمخطوطة في Social Psychology Quarterly (SPQ) بحيث تكون المعروضات مكتفية ذاتيًا ومتاحة ومُنسّقة وفق دليل أسلوب ASA. يجب أن توصل معروضات SPQ رابط البنية–الفرد بوضوح لجمهور مختلط من علماء الاجتماع والنفس وأن تناسب ميزانية الكلمات. يصمّم المعروضات؛ ولا ينفّذ التحليل."
 description_zh: "制作 SPQ 论文的表格和图形：按 ASA 格式规范，让展品脱离正文也能读懂、面向社会学与心理学混合读者清楚呈现结构与个体的联系，并控制展品占用篇幅。"
 examples_zh:
   - "帮我按 ASA 格式重做 SPQ 论文的描述统计表"
   - "我的 SPQ 图表对心理学审稿人不够直观，帮我改成能清楚展示结构与个体联系的图"
+examples_ar:
+  - "استخدم جداول وأشكال SPQ لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال SPQ على مشروعي الحالي"
 ---
 
 # Tables & Figures (spq-tables-figures)

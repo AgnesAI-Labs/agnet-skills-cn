@@ -1,5 +1,6 @@
 ---
 name: "global-change-biology"
+name_ar: "مجلة Global Change Biology"
 description: >-
   Use when targeting Global Change Biology or deciding whether a biology/ecology manuscript fits this venue. Encodes the journal's fit, the global-change-driver framing and biological-evidence bar, scale and mechanism expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - global
   - change
@@ -16,10 +18,14 @@ examples:
   - Use global change biology for this task
   - Help me apply global change biology to my current project
 name_zh: "《Global Change Biology》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف في Global Change Biology أو عند تقرير ما إذا كانت مخطوطة في الأحياء/علم البيئة تناسب هذه الجهة. يضمّن ملاءمة المجلة وتأطير محرك التغيّر العالمي ومعيار الأدلة البيولوجية وتوقعات المقياس والآلية وأسلوبها الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "判断生物学或生态学稿件是否适合投《Global Change Biology》：该刊要求有明确的全球变化驱动因子（气候变暖、CO2 升高、降水变化、氮沉降、土地利用变化）并与分子到生态系统尺度的机制证据结合，梳理选题契合度、改写框架、写作体例和初审拒稿风险。"
 examples_zh:
   - "我这篇研究氮沉降对森林土壤微生物影响的稿子，投 Global Change Biology 够不够匹配？"
   - "编辑觉得我的稿子缺少全球变化驱动框架，帮我按 GCB 的定位改写引言和摘要"
+examples_ar:
+  - "استخدم مجلة Global Change Biology لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Global Change Biology على مشروعي الحالي"
 ---
 
 # Global Change Biology (global-change-biology)

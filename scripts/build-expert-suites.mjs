@@ -4,12 +4,14 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import zlib from "node:zlib";
+import { stripSkillFrontmatterFields } from "./strip-skill-frontmatter.mjs";
 
 /**
  * 专家套件打包脚本。
  *
  * 入口是 suites/<suite-id>/suite.json：只写组合声明，技能正文仍留在仓库根目录，
- * 构建时按声明把技能目录收进包内 skills/ 下，不复制、不改写技能内容。
+ * 构建时按声明把技能目录收进包内 skills/ 下，不复制、不改写源技能内容；
+ * 仅包内 SKILL.md 副本会剥离旧客户端不支持的阿语顶层 frontmatter 字段。
  *
  * 输出 dist/expert-suites/<id>-<version>.zip，并打印 sha256。
  *
@@ -41,7 +43,10 @@ const FIXED_DOS_DATE = (0 << 9) | (1 << 5) | 1;
 const FIXED_DOS_TIME = 0;
 const FIXED_FILE_MODE = 0o100644;
 
+const SKIPPED_NAMES = new Set([".DS_Store", "Thumbs.db"]);
+
 const REQUIRED_STRING_FIELDS = ["id", "name", "name_zh", "description", "description_zh", "version", "category"];
+const ARABIC_FIELD_LIMITS = { name_ar: 80, description_ar: 1200 };
 
 const problems = [];
 const warnings = [];
@@ -210,6 +215,7 @@ function collectSkillFiles(suiteId, skill) {
     );
 
     for (const child of children) {
+      if (SKIPPED_NAMES.has(child.name)) continue;
       const abs = path.join(absDir, child.name);
       const rel = relDir ? `${relDir}/${child.name}` : child.name;
 
@@ -227,7 +233,13 @@ function collectSkillFiles(suiteId, skill) {
       }
 
       const st = fs.statSync(abs);
-      entries.push({ name: `${prefix}/${rel}`, absPath: abs, size: st.size, skill: skill.name });
+      entries.push({
+        name: `${prefix}/${rel}`,
+        absPath: abs,
+        size: st.size,
+        skill: skill.name,
+        isSkillDocument: rel === "SKILL.md",
+      });
     }
   };
 
@@ -245,6 +257,8 @@ function buildPluginManifest(suite, mcpServers) {
     displayNameZh: suite.name_zh,
     description: suite.description,
     descriptionZh: suite.description_zh,
+    ...(suite.name_ar ? { name_ar: suite.name_ar } : {}),
+    ...(suite.description_ar ? { description_ar: suite.description_ar } : {}),
     category: suite.category,
     tags: suite.tags,
   };
@@ -432,6 +446,18 @@ function readSuiteDeclaration(declaration) {
     ok = false;
   }
 
+  for (const [field, limit] of Object.entries(ARABIC_FIELD_LIMITS)) {
+    const value = raw[field];
+    if (value === undefined) continue;
+    if (typeof value !== "string" || !value.trim()) {
+      record(suiteId, `"${field}" must be a non-empty string when present`);
+      ok = false;
+    } else if ([...value.trim()].length > limit) {
+      record(suiteId, `"${field}" exceeds ${limit} code points`);
+      ok = false;
+    }
+  }
+
   const tags = validateStringList(suiteId, "tags", raw.tags);
   if (!tags || tags.length === 0) {
     record(suiteId, '"tags" must not be empty');
@@ -456,6 +482,9 @@ function readSuiteDeclaration(declaration) {
     name_zh: raw.name_zh.trim(),
     description: raw.description.trim(),
     description_zh: raw.description_zh.trim(),
+    name_ar: typeof raw.name_ar === "string" && raw.name_ar.trim() ? raw.name_ar.trim() : undefined,
+    description_ar:
+      typeof raw.description_ar === "string" && raw.description_ar.trim() ? raw.description_ar.trim() : undefined,
     category: raw.category.trim(),
     tags,
     skills,
@@ -491,11 +520,15 @@ function buildSuite(suite, servers) {
     return null;
   }
 
-  const files = [{ name: "plugin.json", data: pluginJson, size: pluginJson.length }, { name: "NOTICE", data: notice, size: notice.length }, ...skillFiles.map((f) => ({
-    name: f.name,
-    data: fs.readFileSync(f.absPath),
-    size: f.size,
-  }))];
+  const files = [{ name: "plugin.json", data: pluginJson, size: pluginJson.length }, { name: "NOTICE", data: notice, size: notice.length }, ...skillFiles.map((f) => {
+    const source = fs.readFileSync(f.absPath);
+    const data = f.isSkillDocument ? stripSkillFrontmatterFields(source) : source;
+    return {
+      name: f.name,
+      data,
+      size: data.length,
+    };
+  })];
 
   files.sort((a, b) => compareNames(a.name, b.name));
 
@@ -513,13 +546,23 @@ function selfCheck(pkg) {
 
   const seen = new Set();
   for (const file of files) {
+    const parts = file.name.split("/");
+    if (
+      !file.name ||
+      file.name.startsWith("/") ||
+      /[\\:\u0000-\u001f]/.test(file.name) ||
+      parts.some((part) => !part || part === "." || part === ".." || /[. ]$/.test(part))
+    ) {
+      record(suite.id, `unsafe entry path: ${JSON.stringify(file.name)}`);
+      ok = false;
+    }
     if (seen.has(file.name)) {
       record(suite.id, `duplicate entry path: ${file.name}`);
       ok = false;
     }
     seen.add(file.name);
 
-    if (file.name.split("/").length > MAX_PATH_DEPTH) {
+    if (parts.length > MAX_PATH_DEPTH) {
       record(suite.id, `path deeper than ${MAX_PATH_DEPTH} segments: ${file.name}`);
       ok = false;
     }
@@ -593,11 +636,22 @@ function main() {
 
   const servers = readServers();
   const packed = [];
+  const suiteIdDirs = new Map();
 
   // 先全部校验与打包，确认没有问题再落盘：任一失败时不留下半成品
   for (const declaration of declarations) {
     const suite = readSuiteDeclaration(declaration);
     if (!suite) continue;
+
+    const firstDir = suiteIdDirs.get(suite.id);
+    if (firstDir !== undefined) {
+      record(
+        suite.id,
+        `duplicate suite id declared by suites/${firstDir}/suite.json and suites/${declaration.dirName}/suite.json`
+      );
+      continue;
+    }
+    suiteIdDirs.set(suite.id, declaration.dirName);
 
     const pkg = buildSuite(suite, servers);
     if (!pkg) continue;

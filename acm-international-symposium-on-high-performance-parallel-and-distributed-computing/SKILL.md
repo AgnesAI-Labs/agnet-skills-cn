@@ -1,5 +1,6 @@
 ---
 name: "acm-international-symposium-on-high-performance-parallel-and-distributed-computing"
+name_ar: "مؤتمر HPDC للحوسبة المتوازية"
 description: >-
   Use when targeting ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for parallel/distributed computing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - international
@@ -21,10 +23,14 @@ examples:
   - Use acm international symposium on high performance parallel and distributed computing for this task
   - Help me apply acm international symposium on high performance parallel and distributed computing to my current project
 name_zh: "ACM HPDC 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للحوسبة المتوازية/الموزعة عالية الأداء."
 description_zh: "并行与分布式计算、云与 HPC 系统、调度、工作流及数据密集型计算论文的 ACM HPDC 选会评估：强调真实分布式环境下的性能证据，并给出定位框架、投稿周期检查、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇分布式调度系统论文适合投 HPDC 吗？"
   - "帮我按 HPDC 的要求补强这篇 HPC 工作流论文的扩展性和性能实验"
+examples_ar:
+  - "استخدم مؤتمر HPDC للحوسبة المتوازية لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر HPDC للحوسبة المتوازية على مشروعي الحالي"
 ---
 
 # ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC)

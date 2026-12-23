@@ -1,5 +1,6 @@
 ---
 name: "jmsc-proofs"
+name_ar: "البراهين — 管理科学学报"
 description: >-
   Use when stating and proving propositions / theorems for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — ensuring each result has a precise statement, a complete proof (in appendix), and that the logical chain has no gaps. A model without proven properties is rejected here. Use after jmsc-model-building.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - proofs
@@ -15,10 +17,14 @@ examples:
   - Use jmsc proofs for this task
   - Help me apply jmsc proofs to my current project
 name_zh: "《管理科学学报》命题证明"
+description_ar: "استخدمها عند عرض وإثبات الاقتراحات/المبرهنات لمخطوطة 《管理科学学报》 (Journal of Management Sciences in China) — بضمان أن لكل نتيجة صياغة دقيقة وبرهانًا كاملًا (في الملحق)، وأن السلسلة المنطقية بلا فجوات. النموذج بلا خصائص مبرهنة يُرفض هنا. استخدمها بعد jmsc-model-building."
 description_zh: "陈述并证明《管理科学学报》稿件中的命题与定理：每个结果要有精确陈述、完整证明（放附录）和没有跳跃的逻辑链；该刊不接受有模型却证明不出性质的稿件。"
 examples_zh:
   - "我的模型有结论但没写成命题，帮我整理成可证伪的命题并补全证明"
   - "审稿人说我的证明有跳步还漏了边界情形，帮我逐条补全"
+examples_ar:
+  - "استخدم البراهين — 管理科学学报 لهذه المهمة"
+  - "ساعدني في تطبيق البراهين — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 命题与证明（jmsc-proofs）

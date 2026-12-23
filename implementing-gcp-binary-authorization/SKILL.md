@@ -1,5 +1,6 @@
 ---
 name: "implementing-gcp-binary-authorization"
+name_ar: "تنفيذ GCP Binary Authorization"
 description: >-
   Implements GCP Binary Authorization end to end, including creating KMS-backed attestors, Container Analysis notes, deploy-time policies, and signing image attestations, so that only trusted, verified images deploy to GKE and Cloud Run. Use when enforcing container supply-chain integrity or deploy-time attestation checks on GCP.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - gcp
   - binary
@@ -16,10 +18,14 @@ examples:
   - Use implementing gcp binary authorization for this task
   - Help me apply implementing gcp binary authorization to my current project
 name_zh: "GCP 二进制授权"
+description_ar: "ينفّذ GCP Binary Authorization من البداية إلى النهاية، بما يشمل إنشاء attestors المدعومة بـ KMS وملاحظات Container Analysis وسياسات وقت النشر وتوقيع توثيقات الصور، بحيث تُنشر فقط الصور الموثوقة والمتحقق منها في GKE وCloud Run. استخدمه عند فرض سلامة سلسلة توريد الحاويات أو فحوص التوثيق وقت النشر على GCP."
 description_zh: "端到端落地 GCP Binary Authorization：创建基于 KMS 的证明者和 Container Analysis 备注，配置部署时策略并为镜像签名证明，确保只有经过验证的可信镜像能部署到 GKE 和 Cloud Run。"
 examples_zh:
   - "在 GCP 上建 KMS 证明者和 Binary Authorization 策略，只允许签过名的镜像部署到 GKE"
   - "我们的 Cloud Run 部署被 Binary Authorization 拒绝了，帮我排查策略和证明怎么配"
+examples_ar:
+  - "استخدم تنفيذ GCP Binary Authorization لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ GCP Binary Authorization على مشروعي الحالي"
 ---
 
 # Implementing GCP Binary Authorization

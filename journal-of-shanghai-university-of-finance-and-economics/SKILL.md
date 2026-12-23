@@ -1,5 +1,6 @@
 ---
 name: "journal-of-shanghai-university-of-finance-and-economics"
+name_ar: "دليل التقديم إلى مجلة جامعة شنغهاي للتمويل والاقتصاد"
 description: >-
   Use when targeting 《上海财经大学学报（哲学社会科学版）》(Journal of Shanghai University of Finance and Economics — 上海财经大学主办的双月刊, 财经类为主、经管文法兼容, 双向匿名审稿, 不收审稿费/版面费, 期刊社 qks.sufe.edu.cn) or deciding whether a Chinese social-science/econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - shanghai
@@ -18,10 +20,14 @@ examples:
   - Use journal of shanghai university of finance and economics for this task
   - Help me apply journal of shanghai university of finance and economics to my current project
 name_zh: "《上海财经大学学报（哲学社会科学版）》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《上海财经大学学报（哲学社会科学版）》 (Journal of Shanghai University of Finance and Economics — مجلة تصدر كل شهرين عن جامعة شنغهاي للتمويل والاقتصاد، تهتم أساسًا بالتمويل والاقتصاد وتجمع الاقتصاد والإدارة والعلوم الإنسانية والقانون، تحكيم مزدوج مجهول الهوية، لا تفرض رسوم تحكيم أو نشر، موقعها qks.sufe.edu.cn) أو عند تحديد ما إذا كانت مخطوطة صينية في العلوم الاجتماعية/الاقتصاد/الإدارة تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断经济、管理、法学与文史哲交叉稿件是否适合《上海财经大学学报（哲学社会科学版）》，区别于上财主办的《财经研究》，并说明其双向匿名审稿、不收审稿费和版面费、个人信息独立成页等投稿前核对事项。"
 examples_zh:
   - "这篇法经济学视角的反垄断稿适合投《上海财经大学学报》吗？"
   - "帮我确认这篇稿子投《财经研究》还是《上海财经大学学报》"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة جامعة شنغهاي للتمويل والاقتصاد لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة جامعة شنغهاي للتمويل والاقتصاد على مشروعي الحالي"
 ---
 
 # 《上海财经大学学报（哲学社会科学版）》投稿（journal-of-shanghai-university-of-finance-and-economics）

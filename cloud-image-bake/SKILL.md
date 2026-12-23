@@ -1,17 +1,23 @@
 ---
 name: cloud-image-bake
+name_ar: "خَبز صور السحابة"
 name_zh: "云工作镜像烘焙"
+description_ar: "خَبز واختيار وإثبات وسحب صورة Cloud Worker بأمان باستخدام crabbox وتهيئات من سطر واحد."
 description: Bake, select, prove, and safely retire a Cloud Worker image with crabbox and config one-liners.
 description_zh: "用 crabbox 和配置一行命令烘焙、选择、验证并安全退役 Cloud Worker 镜像，凭据全程走 SecretRef。需要管理 Cloud Worker 镜像时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Bake a new Cloud Worker image"
   - "Safely retire the old worker image"
 examples_zh:
   - "烘焙一个新的 Cloud Worker 镜像"
   - "安全下线旧的 worker 镜像"
+examples_ar:
+  - "اخبز صورة Cloud Worker جديدة"
+  - "أسحب صورة العامل القديمة بأمان"
 author: OpenClaw
 version: 1.0.0
 tags:

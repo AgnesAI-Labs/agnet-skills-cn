@@ -1,5 +1,6 @@
 ---
 name: "iros-related-work"
+name_ar: "الأعمال ذات الصلة في IROS"
 description: >-
   Use when positioning an IROS submission against robotics-systems literature across ICRA, IROS, RSS, CoRL, RA-L, and T-RO, covering the lanes embodied-systems reviewers check, concurrent arXiv work, prior-version overlap, IEEE Xplore archival status, and keeping self-citations anonymous under the double-anonymous cycle.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - related
@@ -16,10 +18,14 @@ examples:
   - Use iros related work for this task
   - Help me apply iros related work to my current project
 name_zh: "IROS 相关工作"
+description_ar: "استخدم عند تحديد موقع تقديم IROS تجاه أدبيات أنظمة الروبوتات عبر ICRA وIROS وRSS وCoRL وRA-L وT-RO، بما يغطي المسارات التي يفحصها مراجعو الأنظمة المتجسدة، والأعمال المتزامنة على arXiv، وتداخل النسخ السابقة، وحالة الأرشفة على IEEE Xplore، والحفاظ على إخفاء الاقتباسات الذاتية في دورة التعمية المزدوجة."
 description_zh: "把 IROS 投稿放进机器人系统文献中定位，覆盖 ICRA、IROS、RSS、CoRL、RA-L 和 T-RO 等场所，核对具身系统审稿人关注的定位维度、并发 arXiv 工作、旧版本重叠和 IEEE Xplore 归档状态，并在双盲周期内保持自引匿名。"
 examples_zh:
   - "帮我写 IROS 论文的相关工作，说清楚和最近的机器人系统工作差在哪里"
   - "这篇和同一个实验室的旧会议版本有重叠，双盲下该怎么在相关工作里处理？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في IROS لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في IROS على مشروعي الحالي"
 ---
 
 # IROS Related Work

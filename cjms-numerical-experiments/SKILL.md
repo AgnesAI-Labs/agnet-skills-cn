@@ -1,5 +1,6 @@
 ---
 name: "cjms-numerical-experiments"
+name_ar: "التجارب العددية في CJMS"
 description: >-
   Use when designing the numerical experiments and 算例 of a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — grounded parameter calibration, an experiment matrix, sensitivity analysis, and mechanism-level reading of results. For simulation and case computation; real-data method validation belongs to cjms-empirical-validation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - numerical
@@ -16,10 +18,14 @@ examples:
   - Use cjms numerical experiments for this task
   - Help me apply cjms numerical experiments to my current project
 name_zh: "《中国管理科学》数值实验"
+description_ar: "تُستخدم عند تصميم التجارب العددية و算例 لمخطوطة 《中国管理科学》(Chinese Journal of Management Science) — معايرة معاملات مؤسسة، ومصفوفة تجارب، وتحليل حساسية، وقراءة النتائج على مستوى الآلية. للمحاكاة وحساب الحالات؛ أما التحقق من المنهج على بيانات حقيقية فينتمي إلى cjms-empirical-validation."
 description_zh: "为《中国管理科学》稿件设计数值实验与算例：参数标定须来自真实场景、已发表文献或制度事实，构建覆盖有效性、敏感性、边界和情境还原的实验矩阵，报告随机种子和重复次数，并从现象写到机制与管理含义。"
 examples_zh:
   - "审稿人说我的数值实验单薄，帮我设计覆盖敏感性、边界和情境还原的实验矩阵"
   - "帮我给模型参数找合法的标定来源，并重写算例分析的现象—机制—含义三段"
+examples_ar:
+  - "استخدم التجارب العددية في CJMS لهذه المهمة"
+  - "ساعدني في تطبيق التجارب العددية في CJMS على مشروعي الحالي"
 ---
 
 # 数值实验与算例分析（cjms-numerical-experiments）

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-verify-curl"
+name_ar: "التحقق — REST API (curl)"
 description: >-
   Look up phone number information (carrier, type, caller name) and verify users via SMS/voice OTP. Use for phone verification and data enrichment. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - verify
@@ -16,10 +18,14 @@ examples:
   - Use telnyx verify curl for this task
   - Help me apply telnyx verify curl to my current project
 name_zh: "Telnyx 号码查询与验证（cURL）"
+description_ar: "ابحث عن معلومات رقم الهاتف (المشغّل، والنوع، واسم المتصل) وتحقق من المستخدمين عبر OTP بـ SMS/الصوت. استخدمه للتحقق من الهاتف وإثراء البيانات. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx Verify REST 接口查询号码信息（运营商、号码类型、主叫姓名），并通过短信或语音一次性验证码核验用户，适用于号码校验与数据补全。"
 examples_zh:
   - "用 curl 查一下这个号码的运营商和主叫姓名"
   - "用 curl 调 Telnyx Verify 发短信验证码并校验用户输入"
+examples_ar:
+  - "استخدم التحقق — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق التحقق — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

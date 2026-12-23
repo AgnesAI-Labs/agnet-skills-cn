@@ -1,5 +1,6 @@
 ---
 name: "ieee-transactions-on-automatic-control"
+name_ar: "مجلة TAC"
 description: >-
   Use when targeting IEEE Transactions on Automatic Control (TAC) or deciding whether a systems-and-control manuscript fits this venue. Encodes the journal's fit, the theory-first contribution bar, proof and assumption rigor, paper-vs-technical-note framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -17,10 +19,14 @@ examples:
   - Use ieee transactions on automatic control for this task
   - Help me apply ieee transactions on automatic control to my current project
 name_zh: "《IEEE Transactions on Automatic Control》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Automatic Control (TAC) أو عند تحديد ما إذا كانت مخطوطة في الأنظمة والتحكم تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار المساهمة النظرية أولًا، وصرامة الإثبات والافتراضات، وتأطير الورقة مقابل الملاحظة التقنية، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "评估系统与控制论文是否契合 IEEE 自动控制汇刊（TAC），强调可证明的一般性理论结果、证明与假设严谨性，并帮助区分长文与 Technical Note 的定位及直接拒稿风险。"
 examples_zh:
   - "我的非线性系统稳定性论文适合投 IEEE TAC 吗？"
   - "按 TAC 的标准看看这篇控制论文够不够理论性，该投 regular paper 还是 technical note"
+examples_ar:
+  - "استخدم مجلة TAC لهذه المهمة"
+  - "ساعدني في تطبيق مجلة TAC على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Automatic Control (ieee-transactions-on-automatic-control)

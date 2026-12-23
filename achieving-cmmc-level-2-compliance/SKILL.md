@@ -1,5 +1,6 @@
 ---
 name: "achieving-cmmc-level-2-compliance"
+name_ar: "الامتثال لمستوى CMMC 2"
 description: >-
   Prepare a defense-contractor environment for CMMC Level 2 certification: scope CUI and FCI, implement the 110 NIST SP 800-171 Rev 2 security requirements across 14 families, compute the SPRS score with the DoD Assessment Methodology, manage a compliant POA&M, and ready the organization for a C3PAO assessment. Use when an organization handles Controlled Unclassified Information (CUI) under a DoD contract, when a contract carries DFARS clause 252.204-7012/7019/7020/7021, when preparing for or responding to a CMMC assessment, when computing or improving an SPRS score, when building a System Security Plan or POA&M for 800-171, or when scoping which systems are in the CUI boundary. Keywords: CMMC, CMMC Level 2, NIST 800-171, SP 800-171 Rev 2, CUI, FCI, SPRS, DFARS 7012, C3PAO, POA&M, System Security Plan, DoD Assessment Methodology, 110 controls, defense industrial base, DIB, FedRAMP equivalency.
 author: "andrewibrah"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - achieving
   - cmmc
@@ -17,10 +19,14 @@ examples:
   - Use achieving cmmc level 2 compliance for this task
   - Help me apply achieving cmmc level 2 compliance to my current project
 name_zh: "CMMC Level 2 合规准备"
+description_ar: "يهيّئ بيئة متعاقد دفاع لشهادة CMMC Level 2: تحديد نطاق CUI وFCI، وتنفيذ متطلبات الأمان الـ110 في NIST SP 800-171 Rev 2 عبر 14 عائلة، وحساب درجة SPRS بمنهجية تقييم DoD، وإدارة POA&M متوافق، وتجهيز المؤسسة لتقييم C3PAO. يُستخدم عندما تتعامل مؤسسة مع المعلومات غير المصنفة الخاضعة للرقابة (CUI) بموجب عقد DoD، أو عندما يتضمن العقد بند DFARS ‏252.204-7012/7019/7020/7021، أو عند التحضير لتقييم CMMC أو الرد عليه، أو عند حساب أو تحسين درجة SPRS، أو عند بناء خطة أمن النظام أو POA&M لـ800-171، أو عند تحديد النطاق للمنظومات الواقعة داخل حدود CUI. الكلمات المفتاحية: CMMC، CMMC Level 2، NIST 800-171، SP 800-171 Rev 2، CUI، FCI، SPRS، DFARS 7012، C3PAO، POA&M، System Security Plan، DoD Assessment Methodology، 110 controls، defense industrial base، DIB، FedRAMP equivalency."
 description_zh: "为国防承包商环境准备 CMMC Level 2 认证：划定 CUI 与 FCI 边界，在 14 个域内落实 NIST SP 800-171 Rev 2 的 110 项安全要求，按 DoD 评估方法计算 SPRS 分数，维护合规 POA&M 和系统安全计划（SSP），并迎接 C3PAO 第三方评估。"
 examples_zh:
   - "我们要过 CMMC Level 2，帮我把 CUI 边界划出来并逐项对照 NIST 800-171 的 110 条要求"
   - "按 DoD Assessment Methodology 算一下我们当前的 SPRS 分数，并生成一份 POA&M 草稿"
+examples_ar:
+  - "استخدم الامتثال لمستوى CMMC 2 لهذه المهمة"
+  - "ساعدني في تطبيق الامتثال لمستوى CMMC 2 على مشروعي الحالي"
 ---
 
 # Achieving CMMC Level 2 Compliance

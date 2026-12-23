@@ -1,5 +1,6 @@
 ---
 name: "acmmm-experiments"
+name_ar: "تجارب ACM MM"
 description: >-
   Use when designing or auditing the experiments of an ACM MM (ACM Multimedia) paper — matched baselines per modality, ablations that isolate the cross-modal fusion, user studies or QoE measurement where the claim is subjective, dataset and media licensing, and honest compute reporting, so evidence supports a multimedia claim.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use acmmm experiments for this task
   - Help me apply acmmm experiments to my current project
 name_zh: "ACM MM 实验设计"
+description_ar: "يُستخدم عند تصميم أو تدقيق تجارب ورقة ACM MM (ACM Multimedia) — خطوط أساس متطابقة لكل نمط وسائط، واستئصال يعزل دمج الأنماط المتعددة، ودراسات مستخدمين أو قياس QoE عندما يكون الادعاء ذاتيًا، وترخيص مجموعات البيانات والوسائط، والإبلاغ الصادق عن الحوسبة، لتدعم الأدلة ادعاءً في الوسائط المتعددة."
 description_zh: "设计或审查 ACM MM 论文的实验：按模态配平基线、用消融隔离跨模态融合的增益、主观结论补用户研究或 QoE 测量、处理数据集与媒体授权，并如实报告算力开销，让证据撑得起多媒体主张。"
 examples_zh:
   - "审稿人说我的跨模态增益说不清，实验该怎么补消融？"
   - "ACM MM 论文的主观评价需要做用户研究吗，怎么设计？"
+examples_ar:
+  - "استخدم تجارب ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Experiments

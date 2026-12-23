@@ -1,5 +1,6 @@
 ---
 name: "nature-climate-change"
+name_ar: "Nature Climate Change"
 description: >-
   Use when targeting Nature Climate Change or deciding whether a climate science manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - climate
@@ -16,10 +18,14 @@ examples:
   - Use nature climate change for this task
   - Help me apply nature climate change to my current project
 name_zh: "《Nature Climate Change》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Climate Change أو تقرير ما إذا كانت مخطوطة علوم مناخ تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "气候变化稿件投 Nature Climate Change 对口吗？该刊有意打通自然科学与社会科学，覆盖气候物理、影响、减缓、适应和政策，要求方法严谨且意义在这些读者之间可读。"
 examples_zh:
   - "我研究农户适应行为的论文适合投 Nature Climate Change 吗？"
   - "这篇气候模型预估论文的意义够不够跨学科读者看懂，按该刊标准评估"
+examples_ar:
+  - "استخدم Nature Climate Change لهذه المهمة"
+  - "ساعدني في تطبيق Nature Climate Change على مشروعي الحالي"
 ---
 
 # Nature Climate Change (nature-climate-change)

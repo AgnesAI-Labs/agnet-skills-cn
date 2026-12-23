@@ -1,17 +1,23 @@
 ---
 name: expo-overview
+name_ar: "نظرة عامة على Expo"
 name_zh: "Expo 任务路由"
+description_ar: "نقطة دخول لمهام Expo وEAS. تُحمَّل أولًا عندما يذكر الطلب Expo أو EAS أو Expo Go أو حزمة expo-* أو عندما يحتوي المشروع على اعتماد expo. يحدد الهدف ويطبق قواعد SDK والإعداد المشتركة ويختار المهارة المناسبة. يشمل المهام المحددة بالكامل؛ ويستثني مشاريع React Native بلا إشارات Expo أو EAS."
 description: "Entry point for Expo and EAS tasks. Load first when the request mentions Expo, EAS, Expo Go, or an expo-* package, or the project has an expo dependency. Identify the goal, apply shared SDK and setup rules, and select the relevant skill. Includes fully specified tasks; excludes React Native projects without Expo or EAS signals."
 description_zh: "Expo 与 EAS 任务的总入口：请求涉及 Expo、EAS、Expo Go 或 expo-* 包时先加载本技能，识别目标、套用共享规则并选择对应技能。不要凭项目文件猜测技能。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "I need to do an Expo task, where do I start?"
   - "Which skill covers EAS updates?"
 examples_zh:
   - "我要做个 Expo 相关的事，从哪开始？"
   - "EAS 更新该用哪个技能？"
+examples_ar:
+  - "أحتاج إلى إنجاز مهمة Expo، من أين أبدأ؟"
+  - "أي مهارة تغطي تحديثات EAS؟"
 author: Expo
 version: 1.0.0
 tags:

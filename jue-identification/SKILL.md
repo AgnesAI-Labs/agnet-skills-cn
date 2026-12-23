@@ -1,5 +1,6 @@
 ---
 name: "jue-identification"
+name_ar: "التحديد السببي في JUE"
 description: >-
   Use when the spatial identification argument is the bottleneck for a Journal of Urban Economics (JUE) manuscript — boundary discontinuity, shift-share/Bartik, historical or geographic IV, place-based DiD, or mobility experiment. Stress-tests the spatial design against sorting, spillovers, and spatial-autocorrelation confounds before exhibits are finalized.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jue identification for this task
   - Help me apply jue identification to my current project
 name_zh: "《Journal of Urban Economics》空间识别"
+description_ar: "استخدم هذه المهارة عندما تكون حجة التحديد المكاني عنق الزجاجة لمخطوطة مجلة الاقتصاد الحضري (JUE) — عدم الاتصال عند الحدود، وshift-share/Bartik، وIV التاريخي أو الجغرافي، وDiD القائم على المكان، أو تجربة التنقل. تختبر التصميم المكاني مقابل التشويشات الناتجة عن الفرز، والآثار المتداخلة، والارتباط الذاتي المكاني قبل وضع اللمسات الأخيرة على العروض."
 description_zh: "当空间识别成为《Journal of Urban Economics》（JUE）稿件瓶颈时，压力测试边界断点、shift-share 或 Bartik、历史或地理工具变量、地方政策 DiD 和迁移实验等设计，排查排序、溢出与空间自相关干扰。"
 examples_zh:
   - "我的 JUE 稿子用边界断点设计，审稿人质疑混杂因素不连续，帮我检查"
   - "帮我评估 shift-share 工具的份额外生性并补空间自相关稳健标准误"
+examples_ar:
+  - "استخدم التحديد السببي في JUE لهذه المهمة"
+  - "ساعدني في تطبيق التحديد السببي في JUE على مشروعي الحالي"
 ---
 
 # Spatial Identification (jue-identification)

@@ -1,17 +1,23 @@
 ---
 name: ad-campaign-analyzer
+name_ar: "محلل حملات الإعلانات"
 name_zh: "广告投放分析"
+description_ar: "استخدم هذه المهارة عندما يشارك المستخدم بيانات أداء حملة إعلانية ويسأل عمّا ينبغي قطعه أو توسيعه أو اختباره. تُفعّل مع مطالبات مثل «analyze my ad campaigns» أو «where am I wasting ad spend» أو «reallocate my ad budget» أو «which ads are actually working» أو «ROAS analysis». لا تُفعّل لتخطيط الحملات أو توليد المحتوى الإبداعي دون بيانات أداء."
 description: "Use this skill when the user shares ad campaign performance data and asks what to cut, scale, or test. Trigger for prompts like \"analyze my ad campaigns\", \"where am I wasting ad spend\", \"reallocate my ad budget\", \"which ads are actually working\", or \"ROAS analysis\". Do not trigger for campaign planning or creative generation without performance data."
 description_zh: "根据广告投放绩效数据诊断问题、识别优胜素材并给出砍掉、放大或测试的具体决策。当用户提供投放数据并询问该砍哪些、预算怎么重新分配、ROAS 如何时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Analyze my ad campaigns and tell me what to cut"
   - "Where am I wasting ad spend?"
 examples_zh:
   - "分析我的广告投放数据，看看该砍掉哪些"
   - "我的广告预算浪费在哪里？"
+examples_ar:
+  - "حلّل حملاتي الإعلانية وأخبرني بما يجب قطعه"
+  - "أين أهدر إنفاقي الإعلاني؟"
 author: GooseWorks
 version: 1.0
 tags:

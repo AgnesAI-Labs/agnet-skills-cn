@@ -1,5 +1,6 @@
 ---
 name: "ier-writing-style"
+name_ar: "أسلوب كتابة IER"
 description: >-
   Use when an International Economic Review (IER) manuscript's prose, intro, or abstract does not land for a rigor-leaning, broad economics audience. Sharpens the model-to-evidence narrative and the intro; it is a late-stage polish, not a content fix.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ier writing style for this task
   - Help me apply ier writing style to my current project
 name_zh: "《International Economic Review》写作风格"
+description_ar: "استخدمه عندما لا يصل نثر مخطوطة International Economic Review (IER) أو مقدمتها أو ملخصها إلى جمهور اقتصادي واسع يميل إلى الصرامة. يشحذ سرد النموذج-إلى-الأدلة والمقدمة؛ إنه تلميع متأخر لا إصلاح محتوى."
 description_zh: "当 International Economic Review 稿件的行文、引言或摘要无法打动偏严谨的广义经济学读者时，打磨从模型到证据的叙述和引言，属于后期润色而非内容修改。"
 examples_zh:
   - "帮我把 IER 引言改到第二页结束就能看出新意和一般性"
   - "我的摘要只写了主题没写结果和贡献，按 IER 的风格重写一版"
+examples_ar:
+  - "استخدم أسلوب كتابة IER لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة IER على مشروعي الحالي"
 ---
 
 # Writing Style (ier-writing-style)

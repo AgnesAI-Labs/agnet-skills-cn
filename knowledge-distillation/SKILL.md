@@ -1,5 +1,6 @@
 ---
 name: knowledge-distillation
+name_ar: "تقطير المعرفة للنماذج"
 description: >-
   Compress large language models using knowledge distillation from teacher to
   student models. Use when deploying smaller models with retained performance,
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emerging techniques
   - knowledge distillation
@@ -23,11 +25,15 @@ examples:
   - Use knowledge distillation for this task
   - Help me apply knowledge distillation to my current project
 name_zh: "大模型知识蒸馏"
+description_ar: "اضغط النماذج اللغوية الكبيرة باستخدام تقطير المعرفة من نماذج المعلّم إلى نماذج الطالب. استخدمه عند نشر نماذج أصغر مع الحفاظ على الأداء، أو نقل قدرات GPT-4 إلى النماذج مفتوحة المصدر، أو خفض تكاليف الاستدلال. يغطي تحجيم درجة الحرارة (temperature)، والأهداف اللينة، وreverse KLD، وتقطير logits، واستراتيجيات تدريب MiniLLM."
 description_zh: >-
   用教师模型到学生模型的知识蒸馏压缩大语言模型，涵盖温度缩放、软目标、反向 KL、logit 蒸馏与 MiniLLM 策略，用于小模型部署降本和能力迁移。
 examples_zh:
   - "用 GPT-4 的输出蒸馏一个开源小模型，保留领域问答能力"
   - "帮我实现 MiniLLM 的反向 KL 蒸馏训练脚本，把 70B 压到 7B"
+examples_ar:
+  - "استخدم تقطير المعرفة للنماذج لهذه المهمة"
+  - "ساعدني في تطبيق تقطير المعرفة للنماذج على مشروعي الحالي"
 ---
 
 # Knowledge Distillation: Compressing LLMs

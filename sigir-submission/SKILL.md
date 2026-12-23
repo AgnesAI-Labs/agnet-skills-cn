@@ -1,5 +1,6 @@
 ---
 name: "sigir-submission"
+name_ar: "تقديم SIGIR"
 description: >-
   Use when auditing a SIGIR full or short paper before the deadline — the 9-page full-paper budget (short-paper budget per the current call) with appendices counted inside, ACM sigconf anonymization, per-track OpenReview/EasyChair venues, the author-as-reviewer duty, the OpenReview profile and author-list freeze, cross-track double-submission bans, AI-use disclosure, and desk-reject triage for the ACM SIGIR conference.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use sigir submission for this task
   - Help me apply sigir submission to my current project
 name_zh: "ACM SIGIR 投稿检查"
+description_ar: "يُستخدم عند تدقيق ورقة SIGIR كاملة أو قصيرة قبل الموعد النهائي — ميزانية 9 صفحات للورقة الكاملة (وميزانية الورقة القصيرة وفق الإعلان الحالي) مع احتساب الملاحق داخلها، وإخفاء الهوية بصيغة ACM sigconf، ومنصات OpenReview/EasyChair لكل مسار، وواجب المؤلف كمراجع، وتجميد ملف OpenReview وقائمة المؤلفين، وحظر التقديم المزدوج عبر المسارات، والإفصاح عن استخدام الذكاء الاصطناعي، وفرز الرفض المكتبي لمؤتمر ACM SIGIR."
 description_zh: "审核 SIGIR 全文或短文截稿前的准备，核对含附录的9页全文篇幅、ACM sigconf 匿名、各轨道提交平台、作者兼审稿义务、OpenReview 资料与作者名单冻结、跨轨道重复投稿禁令及 AI 使用披露。"
 examples_zh:
   - "提交前帮我检查 SIGIR 全文的9页篇幅和匿名格式"
   - "核对 SIGIR 各轨道截稿、作者名单冻结和 AI 使用披露"
+examples_ar:
+  - "استخدم تقديم SIGIR لهذه المهمة"
+  - "ساعدني في تطبيق تقديم SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Submission

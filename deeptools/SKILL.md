@@ -1,5 +1,6 @@
 ---
 name: deeptools
+name_ar: "deepTools لتحليل NGS"
 description: >-
   NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA,
   fingerprints), heatmaps/profiles (TSS, peaks), for ChIP-seq, RNA-seq, ATAC-seq
@@ -10,17 +11,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - deeptools
 examples:
   - Use deeptools for this task
   - Help me apply deeptools to my current project
 name_zh: "deepTools 测序分析"
+description_ar: "مجموعة أدوات لتحليل NGS. تحويل BAM إلى bigWig، وضبط الجودة (الارتباط، وPCA، والبصمات)، والخرائط الحرارية/الملفات التعريفية (TSS، والقمم)، لتصوّر ChIP-seq وRNA-seq وATAC-seq."
 description_zh: >-
   面向高通量测序数据的分析工具集，支持 BAM 转 bigWig、相关性/PCA/指纹等质控分析，以及 TSS 和峰区域的热图与分布曲线，常用于 ChIP-seq、RNA-seq、ATAC-seq 可视化和归一化。
 examples_zh:
   - "帮我把这批 ChIP-seq 的 BAM 文件转成归一化 bigWig 并做相关性质控。"
   - "用 deepTools 在 TSS 附近画一组样本的热图，比较处理组和对照组。"
+examples_ar:
+  - "استخدم deepTools لتحليل NGS لهذه المهمة"
+  - "ساعدني في تطبيق deepTools لتحليل NGS على مشروعي الحالي"
 ---
 
 # deepTools: NGS Data Analysis Toolkit

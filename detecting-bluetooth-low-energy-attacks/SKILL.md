@@ -1,5 +1,6 @@
 ---
 name: "detecting-bluetooth-low-energy-attacks"
+name_ar: "كشف هجمات Bluetooth Low Energy"
 description: >-
   'Detects and analyzes Bluetooth Low Energy (BLE) security attacks including sniffing, replay attacks, GATT enumeration abuse, and Man-in-the-Middle interception. Uses Ubertooth One and nRF52840 sniffers for packet capture, the bleak Python library for GATT service enumeration, and crackle for BLE encryption cracking. Use when assessing IoT device BLE security, monitoring for BLE-based attacks on wireless infrastructure, or performing authorized BLE penetration testing. Activates for requests involving BLE security assessment, Ubertooth sniffing, GATT enumeration, or BLE replay detection. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - bluetooth
   - low
@@ -17,10 +19,14 @@ examples:
   - Use detecting bluetooth low energy attacks for this task
   - Help me apply detecting bluetooth low energy attacks to my current project
 name_zh: "低功耗蓝牙攻击检测"
+description_ar: "يكشف ويحلّل هجمات أمان Bluetooth Low Energy (BLE)، بما فيها التنصّت، وهجمات إعادة التشغيل، وإساءة تعداد GATT، واعتراض رجل في المنتصف. يستخدم Ubertooth One ومستشعرات nRF52840 لالتقاط الحزم، ومكتبة bleak بلغة Python لتعداد خدمات GATT، وcrackle لاختراق تشفير BLE. استخدمها عند تقييم أمان BLE لأجهزة IoT، أو مراقبة الهجمات القائمة على BLE على البنية اللاسلكية، أو إجراء اختبار اختراق BLE مصرح به. يتفعّل للطلبات المتعلقة بتقييم أمان BLE، أو تنصّت Ubertooth، أو تعداد GATT، أو كشف إعادة تشغيل BLE."
 description_zh: "针对嗅探、重放攻击、GATT 枚举滥用和中间人拦截等 BLE 攻击进行分析，使用 Ubertooth One、nRF52840 抓包、bleak 枚举 GATT 服务、crackle 破解 BLE 加密，适用于物联网设备安全评估和授权渗透测试。"
 examples_zh:
   - "用 Ubertooth 抓包分析周边 BLE 设备是否存在重放攻击"
   - "枚举这个智能手环的 GATT 服务并检查配对加密强度"
+examples_ar:
+  - "استخدم كشف هجمات Bluetooth Low Energy لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات Bluetooth Low Energy على مشروعي الحالي"
 ---
 # Detecting Bluetooth Low Energy Attacks
 

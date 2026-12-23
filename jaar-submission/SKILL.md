@@ -1,5 +1,6 @@
 ---
 name: "jaar-submission"
+name_ar: "JAAR: التقديم"
 description: >-
   Use when running the final pre-submission preflight for the Journal of the American Academy of Religion (JAAR) via ScholarOne / Manuscript Central — anonymized main document plus separate title page, the broad-significance framing, length and abstract limits, in-text citation style, and house conventions. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jaar submission for this task
   - Help me apply jaar submission to my current project
 name_zh: "《Journal of the American Academy of Religion》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمجلة الجمعية الأمريكية لأكاديمية الدين (JAAR) عبر ScholarOne / Manuscript Central: مستند رئيسي مجهول الهوية وصفحة عنوان منفصلة، وتأطير الأهمية الواسعة، وحدود الطول والملخص، ونمط الاستشهاد داخل النص، وأعراف المجلة. فحوص نهائية، ولا يصوغ المحتوى."
 description_zh: "在经 ScholarOne/Manuscript Central 投 JAAR 前做最后预检：匿名正文与单独标题页、广泛意义的首段框定、篇幅与摘要限制、正文内引文格式和刊物惯例；最常被退回的两个问题是只谈子领域和匿名不彻底。"
 examples_zh:
   - "明天就要交 JAAR 了，帮我检查正文匿名和标题页是否分开、格式是否合规"
   - "帮我对照 JAAR 的投稿清单检查一下摘要、篇幅和正文引文格式"
+examples_ar:
+  - "استخدم JAAR: التقديم لهذه المهمة"
+  - "ساعدني في تطبيق JAAR: التقديم على مشروعي الحالي"
 ---
 
 # Submission Preflight (jaar-submission)

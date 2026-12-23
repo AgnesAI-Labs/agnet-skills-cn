@@ -1,5 +1,6 @@
 ---
 name: "etp-rebuttal"
+name_ar: "الرد على المراجعين في ETP"
 description: >-
   Use when drafting the response to an Entrepreneurship Theory and Practice (ETP) R&R — building a point-by-point response letter that honors the developmental, double-anonymized review and re-secures the theory-and-practice contribution.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use etp rebuttal for this task
   - Help me apply etp rebuttal to my current project
 name_zh: "《Entrepreneurship Theory and Practice》审稿回复"
+description_ar: "استخدمه عند صياغة الرد على قرار R&R في Entrepreneurship Theory and Practice (ETP) — بناء رسالة رد نقطة بنقطة تحترم المراجعة التطويرية مزدوجة التعمية وتعيد تأمين المساهمة النظرية والعملية."
 description_zh: "撰写 ETP 的 R&R 逐条回复信，在发展与双匿名评审文化下回应审稿人分歧，重新巩固论文的理论与实践双重贡献，并让编辑和审稿人都容易核验修改内容。"
 examples_zh:
   - "收到 ETP 的大修，两位审稿人意见冲突，回复信怎么处理？"
   - "审稿人质疑实践贡献不够，回复和修改稿该怎么呼应？"
+examples_ar:
+  - "استخدم الرد على المراجعين في ETP لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المراجعين في ETP على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (etp-rebuttal)

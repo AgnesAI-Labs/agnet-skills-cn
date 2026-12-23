@@ -1,17 +1,23 @@
 ---
 name: reviewing-oracle-to-postgres-migration
+name_ar: "مراجعة الترحيل من Oracle إلى PostgreSQL"
 name_zh: "Oracle 迁移风险评审"
+description_ar: "تحديد مخاطر الترحيل من Oracle إلى PostgreSQL عبر مقارنة الشيفرة بالاختلافات السلوكية المعروفة (السلاسل الفارغة، وrefcursors، وتحويل الأنواع، والفرز/الترتيب، ومخاطر مخطط UNION ALL، ومتطلبات تحديث العرض المادي، والطوابع الزمنية، والمعاملات المتزامنة، وغيرها). استخدمه عند التخطيط لترحيل قاعدة البيانات، أو مراجعة مخرجات الترحيل، أو التحقق من أن اختبارات التكامل تغطي الفروق بين Oracle وPostgreSQL."
 description: Identifies Oracle-to-PostgreSQL migration risks by cross-referencing code against known behavioral differences (empty strings, refcursors, type coercion, sorting/collations, UNION ALL planner risks, materialized-view refresh requirements, timestamps, concurrent transactions, etc.). Use when planning a database migration, reviewing migration artifacts, or validating that integration tests cover Oracle/PostgreSQL differences.
 description_zh: "通过对照已知的 Oracle/PostgreSQL 行为差异（空字符串、refcursor、类型强转、排序规则、UNION ALL 计划风险、物化视图刷新、时间戳与并发事务等）识别迁移风险，并验证集成测试覆盖了这些差异。规划或复核迁移时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Review our migration for behavioral risks"
   - "Do the tests cover the Oracle differences?"
 examples_zh:
   - "评审一下这次迁移的行为差异风险"
   - "测试覆盖到 Oracle 的差异了吗？"
+examples_ar:
+  - "راجع ترحيلنا بحثًا عن مخاطر سلوكية"
+  - "هل تغطي الاختبارات الفروق المتعلقة بـ Oracle؟"
 author: GitHub
 version: 1.0.0
 tags:

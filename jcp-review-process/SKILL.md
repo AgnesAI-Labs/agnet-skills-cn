@@ -1,5 +1,6 @@
 ---
 name: "jcp-review-process"
+name_ar: "عملية المراجعة — JCP"
 description: >-
   Use when calibrating expectations for the Journal of Consumer Psychology (JCP) review cycle — desk-screen odds, the area-editor/reviewer model, what "process is thin" really means, R&R norms, and the new-studies expectation. Sets expectations and revision strategy; the response letter itself is jcp-rebuttal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jcp review process for this task
   - Help me apply jcp review process to my current project
 name_zh: "《Journal of Consumer Psychology》审稿流程"
+description_ar: "استخدمها عند معايرة التوقعات لدورة المراجعة في Journal of Consumer Psychology (JCP) — احتمالات الفحص المكتبي، ونموذج محرر المجال/المحكمين، ومعنى «العملية رقيقة» حقًا، وأعراف R&R، وتوقع الدراسات الجديدة. تضبط التوقعات واستراتيجية المراجعة؛ وخطاب الرد نفسه هو jcp-rebuttal."
 description_zh: "校准对 Journal of Consumer Psychology 审稿周期的预期：桌拒概率、领域编辑与审稿人模式、过程证据太薄到底意味着什么、返修惯例以及补做新研究的期待。"
 examples_zh:
   - "帮我看这封 JCP 决定信，编辑说 process is thin，是要我补实验还是委婉拒稿？"
   - "投 Journal of Consumer Psychology 之前想了解桌拒率和返修通常要不要加新研究"
+examples_ar:
+  - "استخدم عملية المراجعة — JCP لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JCP على مشروعي الحالي"
 ---
 
 # Review Process (jcp-review-process)

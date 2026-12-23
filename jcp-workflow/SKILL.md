@@ -1,5 +1,6 @@
 ---
 name: "jcp-workflow"
+name_ar: "سير العمل — JCP"
 description: >-
   Use when deciding which jcp-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Consumer Psychology (JCP) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jcp workflow for this task
   - Help me apply jcp workflow to my current project
 name_zh: "《Journal of Consumer Psychology》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jcp-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Consumer Psychology (JCP). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "决定下一步调用哪个 jcp 子技能，或为 Journal of Consumer Psychology 稿件把选题到审稿回复的工作按顺序排好；只承担路由，不替代各专项技能。"
 examples_zh:
   - "我这篇 JCP 稿件三个实验做完了，接下来按流程该做分析和图表吗？"
   - "帮我按 Journal of Consumer Psychology 的要求排一下从选题到返修的技能顺序"
+examples_ar:
+  - "استخدم سير العمل — JCP لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JCP على مشروعي الحالي"
 ---
 
 # JCP Workflow Router (jcp-workflow)

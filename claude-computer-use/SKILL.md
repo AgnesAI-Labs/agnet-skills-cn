@@ -1,5 +1,6 @@
 ---
 name: claude-computer-use
+name_ar: "Claude Computer Use"
 description: >-
   Claude computer use is an Anthropic API tool that lets Claude see a desktop
   through screenshots and operate it with mouse and keyboard. Use when
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - computer-use
   - claude
@@ -22,11 +24,15 @@ examples:
   - Use claude computer use for this task
   - Help me apply claude computer use to my current project
 name_zh: "Claude 计算机操作"
+description_ar: "Claude computer use أداة في Anthropic API تسمح لـ Claude برؤية سطح المكتب عبر لقطات الشاشة وتشغيله بالفأرة ولوحة المفاتيح. تُستخدم عند أتمتة سير عمل GUI، أو أتمتة المتصفح بدون محددات CSS، أو اختبار تطبيقات سطح المكتب، أو أي مهمة تتطلب رؤية واجهة رسومية والتفاعل معها."
 description_zh: >-
   Anthropic Claude API 的 computer use 工具，通过截图观察桌面并用鼠标键盘操作，适合无 CSS 选择器的浏览器自动化、旧版 GUI 应用测试等图形界面任务。
 examples_zh:
   - "用 computer use 自动填写这个没有 API 的老旧网页表单"
   - "帮我写个脚本让 Claude 操作桌面软件，把里面的数据导出来"
+examples_ar:
+  - "استخدم Claude Computer Use لهذه المهمة"
+  - "ساعدني في تطبيق Claude Computer Use على مشروعي الحالي"
 ---
 
 # Claude Computer Use

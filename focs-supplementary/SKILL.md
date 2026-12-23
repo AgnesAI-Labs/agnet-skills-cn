@@ -1,5 +1,6 @@
 ---
 name: "focs-supplementary"
+name_ar: "ملحقات FOCS"
 description: >-
   Use when architecting everything after page ten of a FOCS (IEEE Symposium on Foundations of Computer Science) submission — a venue with no separate supplement channel where the paper itself continues past the guaranteed-read window — covering body organization, proof placement, and navigation for the discretionary reader.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use focs supplementary for this task
   - Help me apply focs supplementary to my current project
 name_zh: "FOCS 补充材料"
+description_ar: "استخدمه عند تصميم كل ما يأتي بعد الصفحة العاشرة من تقديم FOCS (ندوة IEEE لأساسيات علوم الحاسوب) — وهي جهة لا تملك قناة ملحق منفصلة حيث تستمر الورقة نفسها بعد نافذة القراءة المضمونة — ويغطي تنظيم المتن، وموضع البراهين، والتوجيه للقارئ الاختياري."
 description_zh: "规划 FOCS 投稿中第十页之后的正文组织：该会没有单独补充材料通道，稿件本身就是完整版，需兼顾只读前十页的委员与通读全文的指定专家，安排好证明位置与导航。"
 examples_zh:
   - "FOCS 没有附录上传，第十页之后的证明该怎么组织才能方便审稿人读？"
   - "帮我把 FOCS 论文的长证明挪到后半部分并加上阅读导航"
+examples_ar:
+  - "استخدم ملحقات FOCS لهذه المهمة"
+  - "ساعدني في تطبيق ملحقات FOCS على مشروعي الحالي"
 ---
 
 # FOCS Supplementary

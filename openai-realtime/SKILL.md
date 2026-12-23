@@ -1,5 +1,6 @@
 ---
 name: openai-realtime
+name_ar: "OpenAI Realtime"
 description: >-
   Build voice agents with the OpenAI Realtime API, a speech-to-speech interface
   that takes audio in and streams spoken answers back over WebRTC, WebSocket or
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - openai
   - realtime
@@ -23,11 +25,15 @@ examples:
   - Use openai realtime for this task
   - Help me apply openai realtime to my current project
 name_zh: "OpenAI Realtime 实时语音"
+description_ar: "ابنِ وكلاء صوتيين باستخدام OpenAI Realtime API، وهي واجهة تحويل الكلام إلى كلام تأخذ الصوت وتبثّ الإجابات المنطوقة عبر WebRTC أو WebSocket أو SIP. استخدمه عندما يطلب المستخدم بناء مساعد صوتي، أو بث صوت الميكروفون إلى gpt-realtime-2.1، أو التعامل مع المقاطعات واستدعاءات الدوال في محادثة بأسلوب الهاتف، أو الرد على مكالمات SIP، أو إصدار مفاتيح متصفح مؤقتة، أو الترحيل من النسخة التجريبية المحذوفة (gpt-4o-realtime-preview، ترويسة OpenAI-Beta)."
 description_zh: >-
   使用 OpenAI Realtime API 构建语音智能体，通过 WebRTC、WebSocket 或 SIP 收发音频，支持打断、工具调用、轮次检测和临时密钥。
 examples_zh:
   - "帮我用 Realtime API 做一个语音助手，能打断并调用查天气工具。"
   - "接入 SIP，让 Realtime 语音智能体自动接听客服电话。"
+examples_ar:
+  - "استخدم OpenAI Realtime لهذه المهمة"
+  - "ساعدني في تطبيق OpenAI Realtime على مشروعي الحالي"
 ---
 
 # OpenAI Realtime API — Voice-Native AI Conversations

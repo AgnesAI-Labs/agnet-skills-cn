@@ -1,5 +1,6 @@
 ---
 name: "tacas-related-work"
+name_ar: "الأعمال ذات الصلة في TACAS"
 description: >-
   Use when positioning a TACAS (ETAPS) submission against the verification literature across TACAS, CAV, VMCAI, FMCAD, SPIN, and journals (STTT, FMSD), writing delta-first contrast against the nearest tools and algorithms, crediting the benchmarks and solvers you build on, keeping self-citations anonymous for double-blind research papers, and handling competition-tool and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - related
@@ -16,10 +18,14 @@ examples:
   - Use tacas related work for this task
   - Help me apply tacas related work to my current project
 name_zh: "TACAS 相关工作"
+description_ar: "استخدمه عند تحديد موقع تقديم TACAS (ETAPS) مقابل أدبيات التحقق عبر TACAS وCAV وVMCAI وFMCAD وSPIN والمجلات (STTT وFMSD)، وكتابة تباين يبدأ بالفرق مقابل أقرب الأدوات والخوارزميات، وإعطاء الفضل للمعايير والحلّالات التي تبني عليها، والإبقاء على الاستشهادات الذاتية مجهولة لأوراق البحث مزدوجة الإخفاء، والتعامل مع التداخل مع أدوات المسابقات والإصدارات السابقة."
 description_zh: "把 TACAS（ETAPS）投稿放进验证文献脉络：覆盖 TACAS、CAV、VMCAI、FMCAD、SPIN 及 STTT、FMSD 等期刊，突出与最近工具和算法的差异，正确引用所依赖的基准与求解器，并处理双盲自引、竞赛工具和旧版本重叠。"
 examples_zh:
   - "帮我写 TACAS 论文的相关工作，重点对比最接近的工具并说明差异"
   - "这篇 TACAS 投稿和之前竞赛工具、旧会议版本有重叠，怎么在相关工作和匿名上处理"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في TACAS لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في TACAS على مشروعي الحالي"
 ---
 
 # TACAS Related Work

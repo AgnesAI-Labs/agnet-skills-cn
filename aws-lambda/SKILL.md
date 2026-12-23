@@ -1,5 +1,6 @@
 ---
 name: aws-lambda
+name_ar: "AWS Lambda"
 description: >-
   AWS Lambda runs your code on demand without servers, scaling from zero to
   thousands of concurrent executions and billing per invocation. Use this skill
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - serverless
   - aws
@@ -23,11 +25,15 @@ examples:
   - Use aws lambda for this task
   - Help me apply aws lambda to my current project
 name_zh: "AWS Lambda 无服务器"
+description_ar: "يشغّل AWS Lambda كودك عند الطلب بلا خوادم، ويتوسع من صفر إلى آلاف التنفيذات المتزامنة ويحاسبك لكل استدعاء. استخدم هذه المهارة لبناء دوال Lambda في Node.js أو Python خلف مشغلات API Gateway أو S3 أو SQS أو DynamoDB، أو تعريفها بـ AWS SAM، أو نشرها واختبارها محليًا، أو عند السؤال عن «دالة serverless» أو «معالج Lambda» أو «قالب SAM» أو «cold start» أو «إهمال وقت تشغيل Lambda»."
 description_zh: >-
   用 Node.js 或 Python 编写和部署 AWS Lambda 函数，接入 API Gateway、S3、SQS、DynamoDB 等触发器，使用 AWS SAM 定义基础设施并在本地测试。
 examples_zh:
   - "用 SAM 写一个处理图片上传并生成缩略图的 Lambda"
   - "帮我排查这个 Lambda 函数的冷启动时间为什么这么长"
+examples_ar:
+  - "استخدم AWS Lambda لهذه المهمة"
+  - "ساعدني في تطبيق AWS Lambda على مشروعي الحالي"
 ---
 
 # AWS Lambda — Serverless Functions

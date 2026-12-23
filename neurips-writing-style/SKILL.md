@@ -1,5 +1,6 @@
 ---
 name: "neurips-writing-style"
+name_ar: "أسلوب كتابة NeurIPS"
 description: >-
   Use when rewriting a machine-learning paper for NeurIPS-style contribution framing, calibrated claims, contribution-type alignment, limitations, broader-impact prose, and language that pre-fills the mandatory NeurIPS Paper Checklist, for either the main track or the Datasets & Benchmarks track.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - style
@@ -15,10 +17,14 @@ examples:
   - Use neurips writing style for this task
   - Help me apply neurips writing style to my current project
 name_zh: "NeurIPS 写作规范"
+description_ar: "استخدمه عند إعادة كتابة ورقة تعلّم آلة لتأطير مساهمة بأسلوب NeurIPS، وادعاءات معايرة، ومواءمة نوع المساهمة، والحدود، ونثر الأثر الأوسع، ولغة تعبّئ مسبقًا Paper Checklist الإلزامية في NeurIPS، للمسار الرئيسي أو مسار Datasets & Benchmarks."
 description_zh: "按 NeurIPS 的偏好重写机器学习论文：突出单一明确的贡献框架、校准论断强度、对齐贡献类型、如实报告局限与广泛影响，并让表述预先回应必填的 Paper Checklist。适用于主会与 Datasets & Benchmarks 轨道，也便于跨子领域的审稿人读懂技术贡献。"
 examples_zh:
   - "帮我把这篇 ML 论文的引言改成 NeurIPS 喜欢的贡献导向写法"
   - "审稿人说我的结论说过头了，按 NeurIPS 风格怎么改成可证伪的表述？"
+examples_ar:
+  - "استخدم أسلوب كتابة NeurIPS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Writing Style

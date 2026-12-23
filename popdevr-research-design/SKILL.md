@@ -1,5 +1,6 @@
 ---
 name: "popdevr-research-design"
+name_ar: "تصميم البحث لمجلة PDR"
 description: >-
   Use when defending the research design of a Population and Development Review (PDR, Wiley / Population Council) manuscript — choosing among demographic methods (life tables, decomposition, event-history, age-period-cohort, projections) and, where the question is causal, defending identification, with the population-and-development linkage made explicit. PDR judges each method on its own terms and asks what it shows about development. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popdevr
   - research
@@ -16,10 +18,14 @@ examples:
   - Use popdevr research design for this task
   - Help me apply popdevr research design to my current project
 name_zh: "《Population and Development Review》研究设计"
+description_ar: "استخدمها عند الدفاع عن تصميم البحث لمخطوطة في Population and Development Review (PDR، Wiley / Population Council) — الاختيار بين الأساليب الديموغرافية (جداول الحياة، التحليل بالتفكيك، تاريخ الأحداث، العمر-الفترة-الجيل، التوقعات) وفي المسائل السببية الدفاع عن التعريف السببي، مع إبراز الصلة بين السكان والتنمية. تحكم PDR على كل أسلوب وفق منطقه الخاص وتسأل عمّا يظهره عن التنمية. تقوّي التصميم؛ ولا تكتب الكود."
 description_zh: "为《Population and Development Review》（PDR）稿件辩护研究设计：在生命表、分解、事件史、年龄—时期—队列和预测等人口学方法中做选择，因果问题则论证识别策略，并明确人口变化与发展之间的联系。"
 examples_zh:
   - "我的 PDR 稿件该用年龄—时期—队列方法还是事件史，帮我论证设计选择"
   - "审稿人质疑识别策略，帮我按 PDR 标准补强因果识别论证"
+examples_ar:
+  - "استخدم تصميم البحث لمجلة PDR لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث لمجلة PDR على مشروعي الحالي"
 ---
 
 # Research Design (popdevr-research-design)

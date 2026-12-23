@@ -1,5 +1,7 @@
 ---
 name: gh-address-comments
+description_ar: "يساعد في معالجة تعليقات المراجعة/القضايا على طلب السحب المفتوح في GitHub للفرع الحالي باستخدام gh CLI؛ يتحقق من مصادقة gh أولًا ويطلب من المستخدم المصادقة إن لم يكن مسجّل الدخول."
+name_ar: "معالجة تعليقات GitHub"
 description: >-
   Help address review/issue comments on the open GitHub PR for the current
   branch using gh CLI; verify gh auth first and prompt the user to authenticate
@@ -8,10 +10,15 @@ description_zh: 处理 Pull Request 上的 review 评论
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 处理一下这个 PR 上的评审意见
   - 把这条 PR 的评论逐条回复并修改
   - 看看这个 PR 还有哪些评论没处理
+examples_ar:
+  - "عالج تعليقات المراجعة على طلب السحب هذا"
+  - "رُدّ على كل تعليق في طلب السحب هذا وأغلقه"
+  - "اعرض التعليقات التي ما زالت مفتوحة"
 examples:
   - Address the review comments on this PR
   - Reply to and resolve each comment on this PR

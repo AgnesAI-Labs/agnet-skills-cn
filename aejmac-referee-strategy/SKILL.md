@@ -1,5 +1,6 @@
 ---
 name: "aejmac-referee-strategy"
+name_ar: "استراتيجية المحكمين AEJ: Macro"
 description: >-
   Use when anticipating the objections referees and coeditors will raise on an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript, and calibrating desk-reject and revision odds, before submission. Pre-empts pushback and plans the review; it does not draft the post-decision response letter (use aejmac-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use aejmac referee strategy for this task
   - Help me apply aejmac referee strategy to my current project
 name_zh: "《American Economic Journal: Macroeconomics》审稿人策略"
+description_ar: "يُستخدم عند توقع الاعتراضات التي سيثيرها المحكمون والمحررون المشاركون على مخطوطة American Economic Journal: Macroeconomics (AEJ: Macro)، ومعايرة احتمالات الرفض السريع والمراجعة، قبل التقديم. يستبق الدفع المضاد ويخطط للمراجعة؛ ولا يصوغ خطاب الرد بعد القرار (استخدم aejmac-rebuttal)."
 description_zh: "在投稿前预判 AEJ: Macro 审稿人和副主编会提出的质疑，评估桌拒与修改概率，并决定哪些稳健性检查现在就做、哪些留作储备，同时了解该刊的编辑流程与匿名评审试验。"
 examples_zh:
   - "投稿 AEJ Macro 前，帮我找找审稿人和副主编可能攻击的漏洞"
   - "我的宏观论文桌拒风险高吗，哪些检查该提前放进稿子里？"
+examples_ar:
+  - "استخدم استراتيجية المحكمين AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين AEJ: Macro على مشروعي الحالي"
 ---
 
 # Referee Strategy (aejmac-referee-strategy)

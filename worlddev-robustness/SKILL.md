@@ -1,5 +1,6 @@
 ---
 name: "worlddev-robustness"
+name_ar: "المتانة في World Development"
 description: >-
   Use when results may be sensitive — to specification, sample, measurement, or inference for quantitative work, or to interpretation and triangulation for qualitative work — in a World Development (WD) manuscript. Organizes checks by threat; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use worlddev robustness for this task
   - Help me apply worlddev robustness to my current project
 name_zh: "《World Development》稳健性检验"
+description_ar: "يُستخدم عندما قد تكون النتائج حساسة — للمواصفة أو العينة أو القياس أو الاستدلال في العمل الكمي، أو للتفسير والتثليث في العمل النوعي — في مخطوطة World Development (WD). ينظم الفحوص حسب التهديد؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "按威胁而非按表格组织《World Development》稿件的稳健性与可信度检验：计量结果对设定、样本、测量或推断的敏感性，或质性结论对反例与三角验证的处理，逐项回应审稿人质疑。"
 examples_zh:
   - "帮我按审稿人可能质疑的威胁重排世界发展的稳健性检验，而不是堆一堆附录表"
   - "我的质性结论只靠几段访谈引文，怎么补反例和三角验证"
+examples_ar:
+  - "استخدم المتانة في World Development لهذه المهمة"
+  - "ساعدني في تطبيق المتانة في World Development على مشروعي الحالي"
 ---
 
 # Robustness & Trustworthiness (worlddev-robustness)

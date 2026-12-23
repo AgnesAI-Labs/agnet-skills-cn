@@ -1,17 +1,23 @@
 ---
 name: gdpr-compliant
+name_ar: "هندسة متوافقة مع GDPR"
 name_zh: "GDPR 合规工程"
+description_ar: "تطبيق ممارسات هندسية متوافقة مع GDPR في قاعدة الشيفرة. استخدم هذه المهارة كلما صممت واجهات API أو كتبت نماذج بيانات أو بنيت تدفقات مصادقة أو نفذت التسجيل أو تعاملت مع بيانات المستخدمين أو كتبت مهام احتفاظ/حذف أو صممت بنية سحابية أو راجعت طلبات السحب لامتثال الخصوصية. تُفعّل لأي مهمة تتضمن بيانات شخصية أو حسابات مستخدمين أو ملفات تعريف ارتباط أو تحليلات أو بريدًا إلكترونيًا أو سجلات تدقيق أو تشفيرًا أو إخفاء هوية بالأسماء المستعارة أو إخفاء هوية كاملًا أو تصدير بيانات أو استجابة للاختراق أو خطوط أنابيب CI/CD تعالج بيانات حقيقية، أو أي سؤال مصوغ كـ«هل هذا متوافق مع GDPR؟». مستوحاة من إرشادات CNIL للمطورين والمواد 5 و25 و32 و33 و35 من GDPR."
 description: "Apply GDPR-compliant engineering practices across your codebase. Use this skill whenever you are designing APIs, writing data models, building authentication flows, implementing logging, handling user data, writing retention/deletion jobs, designing cloud infrastructure, or reviewing pull requests for privacy compliance. Trigger this skill for any task involving personal data, user accounts, cookies, analytics, emails, audit logs, encryption, pseudonymization, anonymization, data exports, breach response, CI/CD pipelines that process real data, or any question framed as \"is this GDPR-compliant?\". Inspired by CNIL developer guidance and GDPR Articles 5, 25, 32, 33, 35."
 description_zh: "把 GDPR 合规工程实践落到代码：API 设计、数据建模、认证流、日志、留存删除任务、云基建与 PR 隐私审查，覆盖 Cookie、分析、审计日志、加密、假名化、数据导出与泄露响应（基于 CNIL 指引与 GDPR 第 5/25/32/33/35 条）。涉及个人数据时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Is this analytics event GDPR-compliant?"
   - "Design a data deletion job"
 examples_zh:
   - "这个埋点符合 GDPR 吗？"
   - "设计一个用户数据删除任务"
+examples_ar:
+  - "هل حدث التحليلات هذا متوافق مع GDPR؟"
+  - "صمم مهمة حذف بيانات"
 author: GitHub
 version: 1.0.0
 tags:

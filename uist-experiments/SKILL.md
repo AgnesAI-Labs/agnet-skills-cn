@@ -1,5 +1,6 @@
 ---
 name: "uist-experiments"
+name_ar: "تجارب UIST"
 description: >-
   Use when designing or auditing the evaluation of a UIST paper — choosing among technical benchmarks, controlled comparisons, usability walkthroughs, expert sessions, and demonstration applications, matching evaluation shape to the systems claim, and avoiding the ritual study that proves nothing the paper asserts.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use uist experiments for this task
   - Help me apply uist experiments to my current project
 name_zh: "ACM UIST 实验设计"
+description_ar: "يُستخدم عند تصميم تقييم ورقة UIST أو تدقيقه — الاختيار بين المعايير التقنية والمقارنات المضبوطة وجولات الاستخدام وجلسات الخبراء وتطبيقات العرض التوضيحي، وملاءمة شكل التقييم لادعاء النظام، وتجنب الدراسة الطقسية التي لا تثبت شيئاً مما تدّعيه الورقة."
 description_zh: "为 UIST 论文选择与系统主张相匹配的评估方式：技术基准、受控对比、可用性走查、专家访谈或演示应用各有适用场景。技能会检查评估是否真正测了论文的主张，避免与贡献脱节的仪式性用户研究。"
 examples_zh:
   - "我的 UIST 论文是工具包，该做用户研究还是技术基准测试？"
   - "审稿人说我的 UIST 实验只是凑数的 SUS 问卷，帮我重新设计匹配系统主张的评估"
+examples_ar:
+  - "استخدم تجارب UIST لهذه المهمة"
+  - "ساعدني في تطبيق تجارب UIST على مشروعي الحالي"
 ---
 
 # UIST Experiments

@@ -1,5 +1,6 @@
 ---
 name: "relaying-ntlm-for-adcs-esc8"
+name_ar: "ترحيل NTLM إلى AD CS (ESC8)"
 description: >-
   Uses Impacket's ntlmrelayx.py with a coercion tool (PetitPotam, Coercer, printerbug) to relay NTLM authentication from a coerced domain controller into the AD CS HTTP web-enrollment endpoint (ESC8), obtaining a DC certificate usable via Certipy for PKINIT/DCSync. Use during internal AD penetration tests or purple-team exercises when AD CS Web Enrollment lacks Extended Protection for Authentication.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - relaying
   - ntlm
@@ -17,10 +19,14 @@ examples:
   - Use relaying ntlm for adcs esc8 for this task
   - Help me apply relaying ntlm for adcs esc8 to my current project
 name_zh: "AD CS ESC8 NTLM 中继攻击"
+description_ar: "يستخدم ntlmrelayx.py من Impacket مع أداة إكراه (PetitPotam أو Coercer أو printerbug) لترحيل مصادقة NTLM من وحدة تحكم مجال مُكرَهة إلى نقطة نهاية التسجيل عبر الويب HTTP في AD CS (ESC8)، للحصول على شهادة DC يمكن استخدامها عبر Certipy في PKINIT/DCSync. يُستخدم خلال اختبارات اختراق AD الداخلية أو تمارين الفريق البنفسجي عندما يفتقر تسجيل AD CS عبر الويب إلى الحماية الموسعة للمصادقة."
 description_zh: "在域内渗透测试中结合 PetitPotam、Coercer 或 printerbug 强制域控认证，用 Impacket 的 ntlmrelayx.py 将 NTLM 认证中继到 AD CS HTTP 注册端点（ESC8），再用 Certipy 申请证书做 PKINIT 或 DCSync。"
 examples_zh:
   - "域里 AD CS 的 /certsrv/ 没开 EPA，帮我用 PetitPotam 加 ntlmrelayx 做 ESC8 中继"
   - "拿到机器证书后怎么用 Certipy 走 PKINIT 拿域控权限"
+examples_ar:
+  - "استخدم ترحيل NTLM إلى AD CS (ESC8) لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل NTLM إلى AD CS (ESC8) على مشروعي الحالي"
 ---
 # Relaying NTLM for ADCS ESC8
 

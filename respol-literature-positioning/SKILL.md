@@ -1,5 +1,6 @@
 ---
 name: "respol-literature-positioning"
+name_ar: "الموقع في الأدبيات (Research Policy)"
 description: >-
   Use when staking the contribution against the innovation-studies literature for a Research Policy (RP) manuscript — anchoring in the RP/SPRU canon and showing a genuine gap rather than an incremental replication. Positions the paper; it does not build the mechanism (respol-theory-development) or write the closing claim (respol-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use respol literature positioning for this task
   - Help me apply respol literature positioning to my current project
 name_zh: "《Research Policy》文献定位"
+description_ar: "يُستخدم عند تثبيت الإسهام مقابل أدبيات دراسات الابتكار لمخطوطة في Research Policy (RP) — الترسيخ في الشريعة RP/SPRU وإظهار فجوة حقيقية لا تكرارًا تراكميًا. يحدد موقع الورقة؛ لا يبني الآلية (respol-theory-development) ولا يكتب الادعاء الختامي (respol-contribution-framing)."
 description_zh: "帮 Research Policy（RP）稿件在创新研究文献中站稳位置：扎根 RP 与 SPRU 传统（Freeman、Nelson & Winter、Pavitt、Dosi、Cohen & Levinthal、Lundvall、Malerba 等），说明真正的知识缺口而非增量重复。适合被指“增量贡献”或“引文几乎全是经济学、管理学”时使用。"
 examples_zh:
   - "审稿人说我的贡献太增量，帮我把 Research Policy 稿子放进 SPRU 创新研究传统重新定位"
   - "我的参考文献几乎全是经济学和管理学刊，怎么补上创新研究脉络？"
+examples_ar:
+  - "استخدم الموقع في الأدبيات (Research Policy) لهذه المهمة"
+  - "ساعدني في تطبيق الموقع في الأدبيات (Research Policy) على مشروعي الحالي"
 ---
 
 # Literature Positioning (respol-literature-positioning)

@@ -1,5 +1,6 @@
 ---
 name: blender-motion-capture
+name_ar: "التقاط الحركة في Blender"
 description: >-
   Automate motion capture and tracking workflows in Blender with Python. Use
   when the user wants to import BVH or FBX mocap data, retarget motion to
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - blender
   - motion-capture
@@ -21,11 +23,15 @@ examples:
   - Use blender motion capture for this task
   - Help me apply blender motion capture to my current project
 name_zh: "Blender 动作捕捉处理"
+description_ar: "أتمتة سير عمل التقاط الحركة والتتبع في Blender بـ Python. تُستخدم عندما يريد المستخدم استيراد بيانات mocap من نوع BVH أو FBX، أو إعادة استهداف الحركة إلى الهياكل العظمية، أو تتبع حركة الكاميرا أو الكائن من الفيديو، أو حل حركة الكاميرا، أو تنظيف بيانات التقاط الحركة، أو برمجة أي خط أنابيب تتبع في Blender."
 description_zh: >-
   用 Python 自动化 Blender 动作捕捉与跟踪流程，包括导入 BVH/FBX 动作数据、动作重定向到骨骼、清理动画、视频运动跟踪和摄像机反求。
 examples_zh:
   - "把一批 BVH 动作捕捉文件批量导入 Blender 并重定向到角色骨骼"
   - "根据这段视频跟踪摄像机运动并反求 3D 相机路径"
+examples_ar:
+  - "استخدم التقاط الحركة في Blender لهذه المهمة"
+  - "ساعدني في تطبيق التقاط الحركة في Blender على مشروعي الحالي"
 ---
 
 # Blender Motion Capture

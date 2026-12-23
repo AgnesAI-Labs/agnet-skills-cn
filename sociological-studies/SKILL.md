@@ -1,5 +1,6 @@
 ---
 name: "sociological-studies"
+name_ar: "الدراسات السوسيولوجية"
 description: >-
   Use when targeting 《社会学研究》(Sociological Studies) — the CASS flagship sociology journal. Apply to social stratification, family, networks, urban/rural, work, and institutions, supporting both quantitative survey analysis (CGSS/CFPS/CLDS) and qualitative ethnography. Emphasizes dialogue with sociological theory over econometric policy evaluation; reframes economics-style papers toward a sociological problematic.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sociological
   - studies
@@ -15,10 +17,14 @@ examples:
   - Use sociological studies for this task
   - Help me apply sociological studies to my current project
 name_zh: "《社会学研究》投稿定位"
+description_ar: "استخدمه عند استهداف مجلة 《社会学研究》(Sociological Studies) — المجلة الرائدة في علم الاجتماع لدى CASS. طبّقه على التراتب الاجتماعي والأسرة والشبكات والحضري/الريفي والعمل والمؤسسات، ويدعم تحليل المسح الكمي (CGSS/CFPS/CLDS) والإثنوغرافيا النوعية. يؤكد الحوار مع النظرية السوسيولوجية بدلًا من تقييم السياسات الاقتصادية القياسية؛ ويعيد تأطير الأوراق ذات الأسلوب الاقتصادي نحو إشكالية سوسيولوجية."
 description_zh: "评估稿件是否适合投国内社会学第一刊《社会学研究》并给改写方向：覆盖社会分层、家庭、网络、城乡、劳动与治理等主题，定量用 CGSS/CFPS/CLDS 等调查、定性用田野或访谈，但核心必须是社会学问题意识和理论对话，而非经济学式政策评估。"
 examples_zh:
   - "帮我判断这篇 CFPS 实证稿适不适合投《社会学研究》"
   - "我的稿子像经济学政策评估，怎么按《社会学研究》改成社会学问题"
+examples_ar:
+  - "استخدم الدراسات السوسيولوجية لهذه المهمة"
+  - "ساعدني في تطبيق الدراسات السوسيولوجية على مشروعي الحالي"
 ---
 
 # 《社会学研究》投稿（sociological-studies）

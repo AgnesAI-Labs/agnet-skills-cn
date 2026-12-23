@@ -1,5 +1,6 @@
 ---
 name: game-universe-studio
+name_ar: "استوديو عالم الألعاب"
 description: >-
   Use when building a browser game prototype (Canvas, WebGL, Three.js, PixiJS,
   Babylon) and its character turnaround sheet, sprite set, procedural Web Audio
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - game
   - universe
@@ -19,11 +21,15 @@ examples:
   - Use game universe studio for this task
   - Help me apply game universe studio to my current project
 name_zh: "浏览器游戏原型与素材规划"
+description_ar: "يُستخدم عند بناء نموذج أولي للعبة متصفح (Canvas أو WebGL أو Three.js أو PixiJS أو Babylon) مع ورقة دوران الشخصيات ومجموعة الجسيمات ومؤثرات صوتية إجرائية عبر Web Audio أو بطاقة عرض. يتحقق من بيان أصول اللعبة باستخدام game_manifest_validator.py قبل الإصدار."
 description_zh: >-
   规划小型浏览器游戏的原型与素材清单，包括角色三视图、精灵动画、程序化 Web Audio 音效和展示卡，并用校验脚本检查资源清单。
 examples_zh:
   - "我要做一个 Canvas 小游戏，先帮我写素材清单 JSON 并生成角色三视图的绘制提示"
   - "用 Three.js 做原型前，检查一下我的角色和音效清单有没有冲突"
+examples_ar:
+  - "استخدم استوديو عالم الألعاب لهذه المهمة"
+  - "ساعدني في تطبيق استوديو عالم الألعاب على مشروعي الحالي"
 ---
 
 # Game Universe Studio

@@ -1,5 +1,6 @@
 ---
 name: chromajs
+name_ar: "chroma.js"
 description: >-
   Manipulate colors with chroma.js — convert between color spaces (RGB, HSL,
   LAB, LCH), generate palettes and scales, mix and blend colors, check contrast
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - color
   - palette
@@ -22,11 +24,15 @@ examples:
   - Use chromajs for this task
   - Help me apply chromajs to my current project
 name_zh: "chroma.js 颜色工具"
+description_ar: "معالجة الألوان بـ chroma.js — التحويل بين فضاءات الألوان (RGB، HSL، LAB، LCH)، وتوليد لوحات ومقاييس، وخلط ومزج الألوان، وفحص نسب التباين، وبناء أنظمة ألوان متاحة. تُستخدم في المهام التي تتضمن إنشاء لوحات ألوان، أو السمات، أو فحوصات إمكانية الوصول، أو مقاييس ألوان تصوّر البيانات."
 description_zh: >-
   用 chroma.js 在不同颜色空间之间转换、生成调色板和色阶、混合颜色并检查 WCAG 对比度，适合主题配色和无障碍设计。
 examples_zh:
   - "用 chroma.js 生成一套从浅到深的品牌色阶"
   - "检查这个灰色文字在白底上的对比度是否达到 AA 标准，并给出改进色值"
+examples_ar:
+  - "استخدم chroma.js لهذه المهمة"
+  - "ساعدني في تطبيق chroma.js على مشروعي الحالي"
 ---
 
 # chroma.js

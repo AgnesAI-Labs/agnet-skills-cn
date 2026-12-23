@@ -1,5 +1,6 @@
 ---
 name: gcp-alloydb
+name_ar: "AlloyDB لـ PostgreSQL على Google Cloud"
 description: |-
   Provision and manage AlloyDB for PostgreSQL clusters and instances on Google
   Cloud — a managed, PostgreSQL-compatible database with disaggregated
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - gcp
   - alloydb
@@ -22,11 +24,15 @@ examples:
   - Use gcp alloydb for this task
   - Help me apply gcp alloydb to my current project
 name_zh: "AlloyDB 集群管理"
+description_ar: "توفير وإدارة عناقيد ومثيلات AlloyDB for PostgreSQL على Google Cloud — قاعدة بيانات مُدارة متوافقة مع PostgreSQL بمعمارية فصل الحوسبة عن التخزين، ومحرك عمودي، وAlloyDB AI للبحث الشعاعي والاستعلامات باللغة الطبيعية. يُستخدم للعناقيد عالية التوافر ومجموعات القراءة ومصادقة IAM لقواعد البيانات ونشر AlloyDB المُدار عبر Terraform."
 description_zh: >-
   在 Google Cloud 上部署和管理兼容 PostgreSQL 的 AlloyDB 集群与实例，支持高可用、只读池、跨区域灾备、IAM 数据库认证和 AlloyDB AI 向量检索。
 examples_zh:
   - "帮我给生产环境建一个 AlloyDB 高可用集群并加一个只读池"
   - "给现有 PostgreSQL 应用加上 AlloyDB AI 的向量语义搜索"
+examples_ar:
+  - "استخدم AlloyDB لـ PostgreSQL على Google Cloud لهذه المهمة"
+  - "ساعدني في تطبيق AlloyDB لـ PostgreSQL على Google Cloud على مشروعي الحالي"
 ---
 
 # GCP AlloyDB

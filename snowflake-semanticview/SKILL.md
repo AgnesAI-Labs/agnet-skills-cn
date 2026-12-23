@@ -1,17 +1,23 @@
 ---
 name: snowflake-semanticview
+name_ar: "العروض الدلالية في Snowflake"
 name_zh: "Snowflake 语义视图"
+description_ar: "أنشئ العروض الدلالية في Snowflake وعدّلها وتحقق منها باستخدام Snowflake CLI (snow). استخدمه عند الطلب لبناء أو استكشاف أخطاء العروض الدلالية/تعريفات الطبقة الدلالية باستخدام CREATE/ALTER SEMANTIC VIEW، أو للتحقق من DDL العرض الدلالي مقابل Snowflake عبر CLI، أو لإرشاد تثبيت Snowflake CLI وإعداد الاتصال."
 description: Create, alter, and validate Snowflake semantic views using Snowflake CLI (snow). Use when asked to build or troubleshoot semantic views/semantic layer definitions with CREATE/ALTER SEMANTIC VIEW, to validate semantic-view DDL against Snowflake via CLI, or to guide Snowflake CLI installation and connection setup.
 description_zh: "用 Snowflake CLI（snow）创建、修改与校验语义视图：编写语义层 DDL、经 CLI 对 Snowflake 校验语义视图定义，并引导 CLI 安装与连接配置。建语义视图时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a semantic view for our sales data"
   - "Validate this semantic view DDL against Snowflake"
 examples_zh:
   - "为我们的销售数据建一个语义视图"
   - "把这份语义视图 DDL 在 Snowflake 上校验一下"
+examples_ar:
+  - "أنشئ عرضًا دلاليًا لبيانات مبيعاتنا"
+  - "تحقّق من DDL هذا العرض الدلالي مقابل Snowflake"
 author: GitHub
 version: 1.0.0
 tags:

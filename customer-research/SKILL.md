@@ -1,17 +1,23 @@
 ---
 name: customer-research
+name_ar: "أبحاث العملاء"
 name_zh: "客户调研"
+description_ar: "عندما يريد المستخدم تشغيل أو تجميع أبحاث العملاء، أو يسأل عما تعنيه حقاً اقتباسات العملاء أو المراجعات أو التغذية الراجعة، وما الآمن استنتاجه، وما الذي يجب سؤاله بعد ذلك: المقابلات، والمسوحات، وصوت العميل، والشخصيات، وJTBD، والتعدين من Reddit والمراجعات. للكتابة من البحث، انظر copywriting. للتصرف بناءً عليه في الصفحات، انظر cro."
 description: "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For copy from research, see copywriting. For acting on it in pages, see cro."
 description_zh: "执行或综合客户调研：访谈、问卷、客户之声、画像、JTBD，以及挖掘 Reddit 和评论；回答客户引语和反馈的真实含义、哪些结论可靠、下一步该问什么。想基于事实而非假设做产品决策时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Synthesize these customer interviews"
   - "What do these reviews really tell us?"
 examples_zh:
   - "把这些客户访谈整理出结论"
   - "这些评论真正在反馈什么？"
+examples_ar:
+  - "جمّع مقابلات العملاء هذه"
+  - "ماذا تخبرنا هذه المراجعات حقاً؟"
 author: Corey Haines
 version: 2.0.9
 tags:

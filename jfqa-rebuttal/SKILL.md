@@ -1,5 +1,6 @@
 ---
 name: "jfqa-rebuttal"
+name_ar: "الرد على المحكمين — JFQA"
 description: >-
   Use when planning the strategy and structure for a Journal of Financial and Quantitative Analysis (JFQA) revise-and-resubmit response — point-by-point replies to double-anonymous referees and the handling Managing Editor, new robustness/identification evidence, and code-archive readiness.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jfqa rebuttal for this task
   - Help me apply jfqa rebuttal to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》审稿回复"
+description_ar: "استخدمها عند تخطيط استراتيجية وبنية رد مراجعة وإعادة تقديم في Journal of Financial and Quantitative Analysis (JFQA) — ردود نقطة بنقطة للمحكمين مزدوجي التعمية والمحرر الإداري المسؤول، وأدلة متانة/تحديد جديدة، وجاهزية أرشيف الكود."
 description_zh: "规划《Journal of Financial and Quantitative Analysis》（JFQA）修回的回复策略：向双盲审稿人和责任编辑逐条答复、补充稳健性与识别证据，并提前确保代码存档就绪。"
 examples_zh:
   - "收到 JFQA 的 R&R，帮我起草给责任编辑的说明信和逐条回复"
   - "审稿人要求补识别证据并提前准备代码存档，回复信里怎么安排？"
+examples_ar:
+  - "استخدم الرد على المحكمين — JFQA لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Rebuttal (jfqa-rebuttal)

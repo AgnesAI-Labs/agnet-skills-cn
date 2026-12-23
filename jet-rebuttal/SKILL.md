@@ -1,5 +1,6 @@
 ---
 name: "jet-rebuttal"
+name_ar: "الرد على المحكمين — JET"
 description: >-
   Use when building the response letter for a Journal of Economic Theory (JET) revise-and-resubmit — address each single-anonymized referee's correctness, generality, and exposition points, supply corrected or strengthened proofs or counterexamples, and show exactly where the .tex was changed. For R&Rs; it does not invent referee taste.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jet rebuttal for this task
   - Help me apply jet rebuttal to my current project
 name_zh: "《Journal of Economic Theory》审稿回复"
+description_ar: "استخدمها عند بناء خطاب الرد لمراجعة وإعادة تقديم في Journal of Economic Theory (JET) — عالج نقاط الصحة والعمومية والعرض عند كل محكم أحادي التعمية، وقدّم براهين مصححة أو مقوّاة أو أمثلة مضادة، وأظهر بدقة أين تغيّر ملف .tex. لمراجعات R&R؛ ولا تختلق ذوق المحكم."
 description_zh: "《Journal of Economic Theory》的修改重投回复信写作：逐条回应单盲审稿人对正确性、一般性和表述的意见，补交修正或加强的证明、反例，并标明 tex 源文件的修改位置。"
 examples_zh:
   - "JET 给了 R&R，审稿人指出证明有漏洞，帮我起草回复并组织补证"
   - "帮我按严重程度给 JET 审稿意见排序，先处理正确性问题"
+examples_ar:
+  - "استخدم الرد على المحكمين — JET لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JET على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jet-rebuttal)

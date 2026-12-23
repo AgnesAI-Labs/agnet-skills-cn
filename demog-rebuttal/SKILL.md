@@ -1,5 +1,6 @@
 ---
 name: "demog-rebuttal"
+name_ar: "الرد على مراجعة الديموغرافيا"
 description: >-
   Use when writing the response to a Demography (PAA / Duke University Press) revise-and-resubmit. Demography review is double-blind and synthesized by a topic-area Deputy Editor, so the response must convert every expert reviewer on demographic substance (rates, identification, methods) without alienating the editor. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use demog rebuttal for this task
   - Help me apply demog rebuttal to my current project
 name_zh: "《Demography》审稿回复"
+description_ar: "استخدمها عند كتابة الرد على طلب مراجعة وإعادة تقديم في Demography (PAA / Duke University Press). مراجعة Demography مزدوجة التعمية ويصوغها نائب محرر عن مجال الموضوع، لذا يجب أن يحوّل الرد كل مراجع خبير في الجوهر الديموغرافي (المعدلات، والتحديد، والأساليب) دون تنفير المحرر. يهيكل خطاب الرد ولا يختلق نتائج جديدة."
 description_zh: "撰写《Demography》修回（R&R）的回复信：该刊双盲评审并由分领域副主编汇总意见，回复信要在率构造、识别、方法等人口学实质问题上说服每位审稿人，同时让编辑确信修订方向一致、分歧已妥善调和，不编造新结果。"
 examples_zh:
   - "Demography 给了 R&R，两位审稿人在 APC 约束上意见相反，帮我写回复信协调"
   - "帮我根据副主编的综合意见规划 Demography 修回并起草逐条答复"
+examples_ar:
+  - "استخدم الرد على مراجعة الديموغرافيا لهذه المهمة"
+  - "ساعدني في تطبيق الرد على مراجعة الديموغرافيا على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (demog-rebuttal)

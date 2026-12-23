@@ -1,5 +1,6 @@
 ---
 name: golang
+name_ar: "لغة Go"
 description: >-
   Go is Google's open-source programming language whose toolchain compiles
   programs into single static binaries and ships with built-in modules, testing,
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - go
   - golang
@@ -25,11 +27,15 @@ examples:
   - Use golang for this task
   - Help me apply golang to my current project
 name_zh: "Go 语言开发"
+description_ar: "Go لغة برمجة مفتوحة المصدر من Google، تُجمّع سلسلة أدواتها البرامج في ملفات ثنائية ثابتة واحدة، وتتضمن وحدات مدمجة واختبارًا واختبارًا عصبيًا (fuzzing) وكشف حالات التعارض والترجمة المتقاطعة. استخدمه عندما يطلب المستخدم إعداد مشروع Go، أو إضافة تبعيات Go أو ترقيتها، أو تشغيل go test أو go vet أو المعايير (benchmarks)، أو إصلاح حالة تعارض بيانات، أو كتابة كود Go عام، أو العمل عبر عدة وحدات باستخدام go.work، أو بناء ملفات ثنائية للإصدار لأنظمة Linux وmacOS وWindows. عبارات: «init a go module» و«go mod tidy» و«cross-compile my Go CLI» و«why is my go test cached» و«build a static Go binary for Docker»."
 description_zh: >-
   Go 是 Google 的开源编程语言，工具链支持单文件静态二进制构建、模块依赖管理、测试、模糊测试、竞态检测、泛型、多模块工作区和跨平台交叉编译。
 examples_zh:
   - "初始化一个 Go 模块，添加依赖并跑一遍 go test 和竞态检测。"
   - "给这个 Go CLI 交叉编译出 Linux、macOS 和 Windows 的发布二进制。"
+examples_ar:
+  - "استخدم لغة Go لهذه المهمة"
+  - "ساعدني في تطبيق لغة Go على مشروعي الحالي"
 ---
 
 # Go — Toolchain for Modules, Tests and Static Binaries

@@ -1,5 +1,6 @@
 ---
 name: "performing-ip-reputation-analysis-with-shodan"
+name_ar: "تحليل سمعة IP بـ Shodan"
 description: >-
   Analyze IP address reputation using the Shodan API to identify open ports, running services, known vulnerabilities, and hosting context for threat intelligence enrichment and incident triage.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ip
   - reputation
@@ -17,10 +19,14 @@ examples:
   - Use performing ip reputation analysis with shodan for this task
   - Help me apply performing ip reputation analysis with shodan to my current project
 name_zh: "Shodan IP 信誉分析"
+description_ar: "حلّل سمعة عنوان IP باستخدام Shodan API لتحديد المنافذ المفتوحة والخدمات العاملة والثغرات المعروفة وسياق الاستضافة لإثراء استخبارات التهديد وفرز الحوادث."
 description_zh: "使用 Shodan API 和 InternetDB 免费接口分析 IP 的开放端口、运行服务、已知漏洞与托管归属，为告警分诊和威胁情报富化提供 IP 信誉与威胁等级判断。"
 examples_zh:
   - "这条告警的源 IP 用 Shodan 查一下开放端口和已知漏洞，判断是否恶意外联"
   - "把这份 IP 列表批量跑 Shodan，输出托管服务和风险等级"
+examples_ar:
+  - "استخدم تحليل سمعة IP بـ Shodan لهذه المهمة"
+  - "ساعدني في تطبيق تحليل سمعة IP بـ Shodan على مشروعي الحالي"
 ---
 # Performing IP Reputation Analysis with Shodan
 

@@ -1,5 +1,6 @@
 ---
 name: "npj-computational-materials"
+name_ar: "npj Computational Materials"
 description: >-
   Use when targeting npj Computational Materials (npj Comput. Mater.) or deciding whether a computational or data-driven materials manuscript fits this open-access Springer Nature venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - npj
   - computational
@@ -16,10 +18,14 @@ examples:
   - Use npj computational materials for this task
   - Help me apply npj computational materials to my current project
 name_zh: "《npj Computational Materials》期刊匹配"
+description_ar: "استخدمه عند استهداف npj Computational Materials (npj Comput. Mater.) أو تقرير ما إذا كانت مخطوطة مواد حسابية أو قائمة على البيانات تناسب هذه المنصة مفتوحة الوصول من Springer Nature. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "计算或数据驱动的材料科学稿件投开放获取期刊 npj Computational Materials 是否合适？该刊关注带来可推广结论、预测能力或材料发现的计算，涵盖第一性原理、分子动力学、多尺度模拟、机器学习与高通量筛选；技能检查方法严谨性、可复现性、FAIR 数据实践和初筛风险。"
 examples_zh:
   - "这篇机器学习筛选材料的论文适不适合投 npj Computational Materials？"
   - "按 npj Computational Materials 的标准，我的计算方法和数据共享够不够扎实？"
+examples_ar:
+  - "استخدم npj Computational Materials لهذه المهمة"
+  - "ساعدني في تطبيق npj Computational Materials على مشروعي الحالي"
 ---
 
 # npj Computational Materials (npj-computational-materials)

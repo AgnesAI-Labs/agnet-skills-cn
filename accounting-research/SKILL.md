@@ -1,5 +1,6 @@
 ---
 name: "accounting-research"
+name_ar: "بحوث المحاسبة"
 description: >-
   Use when targeting 《会计研究》(Accounting Research) — the top accounting journal of the Accounting Society of China. Apply to financial accounting, auditing, management accounting, disclosure/governance, and tax papers, emphasizing archival capital-market identification, accurate institutional/standard-setting detail, and contribution to accounting theory and practice. Distinguishes accounting framings from generic corporate finance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - accounting
   - research
@@ -15,10 +17,14 @@ examples:
   - Use accounting research for this task
   - Help me apply accounting research to my current project
 name_zh: "《会计研究》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة Accounting Research — أعلى مجلة محاسبية في جمعية المحاسبة الصينية. تُطبَّق على أوراق المحاسبة المالية والتدقيق والمحاسبة الإدارية والإفصاح/الحوكمة والضرائب، مع التركيز على التحديد الأرشيفي لأسواق رأس المال، والدقة في تفاصيل المؤسسات/وضع المعايير، والإسهام في نظرية المحاسبة وممارستها. يميّز التأطير المحاسبي عن تمويل الشركات العام."
 description_zh: "判断会计稿件是否适合投中国会计学会主办的《会计研究》：覆盖财务会计、审计、管理会计、信息披露与公司治理、税收，强调资本市场档案式实证的识别策略、会计准则与制度细节和实务相关性，并说明与《金融研究》等刊物的落点差异及体例要求。"
 examples_zh:
   - "我的论文讲盈余质量和审计费用，投《会计研究》合适还是《金融研究》？"
   - "帮我按《会计研究》的偏好补强会计准则细节和档案式实证的识别设计"
+examples_ar:
+  - "استخدم بحوث المحاسبة لهذه المهمة"
+  - "ساعدني في تطبيق بحوث المحاسبة على مشروعي الحالي"
 ---
 
 # 《会计研究》投稿（accounting-research）

@@ -1,5 +1,6 @@
 ---
 name: "ppopp-camera-ready"
+name_ar: "النسخة النهائية لمؤتمر PPoPP"
 description: >-
   Use when preparing a PPoPP camera-ready, covering systematic de-anonymization, ACM rights/eRights and CCS concepts metadata, restoring the named hardware and acknowledgements, permanentizing the artifact DOI and any earned badges, and passing ACM production checks for the two-column acmart sigplan proceedings.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use ppopp camera ready for this task
   - Help me apply ppopp camera ready to my current project
 name_zh: "PPoPP 最终版准备"
+description_ar: "يُستخدم عند إعداد النسخة النهائية (camera-ready) لمؤتمر PPoPP، ويغطي إزالة الصفة المجهولة بشكل منهجي، وبيانات حقوق ACM/eRights ومفاهيم CCS، واستعادة الأجهزة المسمّاة والشكر، وتثبيت DOI المصنوع وأي شارات مُكتسبة، واجتياز فحوصات إنتاج ACM لصيغة acmart sigplan ذات العمودين."
 description_zh: "准备 PPoPP 录用论文最终版：系统去匿名、填写 ACM 版权与 CCS 元数据、恢复硬件名称和致谢、为产物申请 DOI 与徽章永久化，并通过双栏 acmart sigplan 的 ACM 生产检查。"
 examples_zh:
   - "PPoPP 录用了，帮我做 camera-ready 的去匿名和 ACM 元数据检查"
   - "PPoPP 最终版要把产物 DOI 和徽章写进去，具体该放哪里？"
+examples_ar:
+  - "استخدم النسخة النهائية لمؤتمر PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لمؤتمر PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Camera-Ready

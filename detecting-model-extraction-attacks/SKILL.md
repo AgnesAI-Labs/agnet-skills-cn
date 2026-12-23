@@ -1,5 +1,6 @@
 ---
 name: "detecting-model-extraction-attacks"
+name_ar: "كشف هجمات استخراج النماذج"
 description: >-
   Detect MITRE ATLAS AML.T0024 attacks (model stealing, inversion, membership inference) performed via inference-API abuse, by monitoring per-principal query volume/distribution, rate-limiting and perturbing outputs, and red-teaming your model's extractability. Use for a public or partner inference API needing cloning/inversion/membership-inference detection, or a pre-deployment red-team exercise to measure extraction risk.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - model
   - extraction
@@ -16,10 +18,14 @@ examples:
   - Use detecting model extraction attacks for this task
   - Help me apply detecting model extraction attacks to my current project
 name_zh: "模型提取攻击检测"
+description_ar: "اكتشف هجمات MITRE ATLAS AML.T0024 (سرقة النماذج، والعكس، واستدلال العضوية) المنفّذة عبر إساءة استخدام API الاستدلال، بمراقبة حجم/توزيع الاستعلامات لكل أصل، وتحديد المعدل وتشويش المخرجات، وإجراء اختبار أحمر لقابلية استخراج نموذجك. استخدمها لواجهة API استدلال عامة أو شريكة تحتاج إلى كشف الاستنساخ/العكس/استدلال العضوية، أو تمرين فريق أحمر قبل النشر لقياس مخاطر الاستخراج."
 description_zh: "针对 MITRE ATLAS AML.T0024 的模型窃取、模型反演和成员推断攻击，监控按调用方的查询量与分布，采取限速和输出扰动，并红队评估推理 API 的可提取性。"
 examples_zh:
   - "分析这个推理 API 的调用日志，看有没有账号在批量查询做模型窃取"
   - "上线前对我们的模型做一次提取风险红队演练，评估反演和成员推断风险"
+examples_ar:
+  - "استخدم كشف هجمات استخراج النماذج لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات استخراج النماذج على مشروعي الحالي"
 ---
 # Detecting Model Extraction Attacks
 

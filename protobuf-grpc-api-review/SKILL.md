@@ -1,17 +1,23 @@
 ---
 name: protobuf-grpc-api-review
+name_ar: "مراجعة API لـ Protobuf وgRPC"
 name_zh: "Protobuf/gRPC 评审"
+description_ar: "مراجعة تغييرات Protocol Buffer (.proto) وواجهة gRPC API من حيث توافق الشبكة وJSON، وتطور المخطط الآمن، ومخاطر الإطلاق التدريجي، وجودة عقد RPC. يُستخدم عند مراجعة فروقات proto، أو إضافة أو تغيير الرسائل والخدمات، أو التخطيط للترحيل، أو تشخيص أعطال الإصدارات المختلفة."
 description: Review Protocol Buffer (.proto) and gRPC API changes for wire and JSON compatibility, safe schema evolution, rollout hazards, and RPC contract quality. Use when reviewing proto diffs, adding or changing messages and services, planning migrations, or diagnosing cross-version failures.
 description_zh: "把 .proto 与 gRPC 变更当作长期契约评审：线上格式与 JSON 兼容性、安全的 schema 演进、发布风险与 RPC 契约质量，区分格式允许与混合版本部署能容忍的差异。评审 proto diff 或规划迁移时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Is this field change backward compatible?"
   - "Review the new RPC for contract quality"
 examples_zh:
   - "这个字段改动向后兼容吗？"
   - "评审一下新 RPC 的契约质量"
+examples_ar:
+  - "هل هذا التغيير في الحقل متوافق عكسياً؟"
+  - "راجع RPC الجديد لجودة العقد"
 author: GitHub
 version: 1.0.0
 tags:

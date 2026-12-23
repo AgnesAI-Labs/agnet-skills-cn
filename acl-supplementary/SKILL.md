@@ -1,5 +1,6 @@
 ---
 name: "acl-supplementary"
+name_ar: "المواد التكميلية ACL"
 description: >-
   Use when organizing appendices and supplementary material for an ACL paper under ACL Rolling Review, covering the mandatory Limitations and optional ethics sections, appendices after references, anonymized software and data archives, the no-cloud-links rule, and deciding what must stay in the 8-page or 4-page body.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use acl supplementary for this task
   - Help me apply acl supplementary to my current project
 name_zh: "ACL 补充材料"
+description_ar: "يُستخدم عند تنظيم الملاحق والمواد التكميلية لورقة ACL ضمن ACL Rolling Review، ويغطي قسم القيود الإلزامي وقسم الأخلاقيات الاختياري، والملاحق بعد المراجع، وأرشيفات البرمجيات والبيانات المجهولة، وقاعدة حظر روابط السحابة، وتحديد ما يجب أن يبقى في متن 8 صفحات أو 4 صفحات."
 description_zh: "规划 ACL 论文的正文、附录与补充归档：必需的 Limitations 与可选伦理章节、参考文献之后的附录、匿名的软件和数据归档、禁止云盘链接，并判断哪些决定性内容必须放进 8 页或 4 页正文，因为审稿人并无义务查看附录。"
 examples_zh:
   - "这篇 ACL 论文的附录里放了关键实验，审稿人会不会不看？该怎么挪回正文？"
   - "ARR 投稿的补充材料能放 GitHub 链接吗，匿名归档该怎么组织？"
+examples_ar:
+  - "استخدم المواد التكميلية ACL لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية ACL على مشروعي الحالي"
 ---
 
 # ACL Supplementary

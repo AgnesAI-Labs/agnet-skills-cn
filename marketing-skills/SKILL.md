@@ -1,5 +1,6 @@
 ---
 name: marketing-skills
+name_ar: "مهارات التسويق"
 description: >-
   Use when looking for which of the 44 marketing skills fits a task. Lists them
   by pod and routes to one; does no marketing work itself.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - marketing
   - router
@@ -18,11 +20,15 @@ examples:
   - Use marketing skills for this task
   - Help me apply marketing skills to my current project
 name_zh: "营销技能索引"
+description_ar: "استخدمه عند البحث عن أي من مهارات التسويق الـ44 تناسب مهمة ما. يسردها حسب المجموعة ويوجّه إلى واحدة؛ ولا ينفذ عملًا تسويقيًا بنفسه."
 description_zh: >-
   营销插件中的索引技能，按分组列出 44 个营销专业技能并路由到最合适的一个，本身不执行营销工作。
 examples_zh:
   - "我想做 SEO 相关的营销，该用哪个技能"
   - "列出营销插件里和转化率优化有关的技能"
+examples_ar:
+  - "استخدم مهارات التسويق لهذه المهمة"
+  - "ساعدني في تطبيق مهارات التسويق على مشروعي الحالي"
 ---
 
 # Marketing Skills — Directory + Router

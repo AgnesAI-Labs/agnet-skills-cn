@@ -1,5 +1,6 @@
 ---
 name: "cjms-rebuttal"
+name_ar: "رد CJMS"
 description: >-
   Use when responding to referee reports from 《中国管理科学》 (Chinese Journal of Management Science) — classifying comments, planning supplementary experiments or derivations, and drafting the point-by-point 修改说明. Works after the manuscript has actually been revised; it never fabricates changes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use cjms rebuttal for this task
   - Help me apply cjms rebuttal to my current project
 name_zh: "《中国管理科学》审稿回复"
+description_ar: "تُستخدم عند الرد على تقارير محكّمي 《中国管理科学》(Chinese Journal of Management Science) — تصنيف التعليقات، وتخطيط تجارب أو اشتقاقات إضافية، وصياغة 修改说明 نقطة بنقطة. يعمل بعد مراجعة المخطوطة فعليًا؛ ولا يختلق تغييرات أبدًا."
 description_zh: "帮作者回复《中国管理科学》外审意见：先改稿再写逐条修改说明，按方法质疑、检验不足、假设挑战、定位质疑、体例问题和越界要求分类应对，处理两位专家意见冲突，并精确标注修改位置。"
 examples_zh:
   - "收到中国管理科学两位外审意见且互相冲突，帮我制定修改方案和逐条答复"
   - "帮我把修改说明重写成原文—回复—定位的逐条格式，并补上新增实验的位置"
+examples_ar:
+  - "استخدم رد CJMS لهذه المهمة"
+  - "ساعدني في تطبيق رد CJMS على مشروعي الحالي"
 ---
 
 # 外审意见回复（cjms-rebuttal）

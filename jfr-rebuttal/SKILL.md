@@ -1,5 +1,6 @@
 ---
 name: "jfr-rebuttal"
+name_ar: "الرد على المحكمين — 金融研究"
 description: >-
   Use to draft the response letter for a 《金融研究》 (Journal of Financial Research) revise-and-resubmit — organizing point-by-point replies to reviewers, prioritizing identification and financial-mechanism concerns, and recording exactly where the manuscript changed. Run only after the manuscript itself has been revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jfr rebuttal for this task
   - Help me apply jfr rebuttal to my current project
 name_zh: "《金融研究》审稿回复"
+description_ar: "استخدمها لصياغة خطاب الرد على مراجعة وإعادة تقديم في 《金融研究》 (Journal of Financial Research) — بتنظيم ردود نقطة بنقطة للمراجعين، وإعطاء الأولوية لمخاوف التحديد والآلية المالية، وتسجيل مواضع تغيّر المخطوطة بدقة. شغّلها فقط بعد مراجعة المخطوطة نفسها."
 description_zh: "起草《金融研究》修回的回复信：按识别、金融机制、制度准确性、稳健性、政策含义的优先级逐条答复外审意见，并标明正文改动位置。务必先改正文，再写回复。"
 examples_zh:
   - "收到《金融研究》外审意见，帮我按识别和机制两条主线起草逐条回复"
   - "审稿人说机制没落到金融渠道，回复信里该补哪些结果并指向哪页？"
+examples_ar:
+  - "استخدم الرد على المحكمين — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — 金融研究 على مشروعي الحالي"
 ---
 
 # 外审回复 / R&R（jfr-rebuttal）

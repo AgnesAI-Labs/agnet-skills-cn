@@ -1,5 +1,6 @@
 ---
 name: "investigating-insider-threat-indicators"
+name_ar: "التحقيق في مؤشرات التهديدات الداخلية"
 description: >-
   'Investigates insider threat indicators including data exfiltration attempts, unauthorized access patterns, policy violations, and pre-departure behaviors using SIEM analytics, DLP alerts, and HR data correlation. Use when SOC teams receive insider threat referrals from HR, detect anomalous data movement by employees, or need to build investigation timelines for potential insider threats. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - insider
   - threat
@@ -16,10 +18,14 @@ examples:
   - Use investigating insider threat indicators for this task
   - Help me apply investigating insider threat indicators to my current project
 name_zh: "内部威胁指标调查"
+description_ar: "يحقق في مؤشرات التهديد الداخلي بما في ذلك محاولات تسريب البيانات وأنماط الوصول غير المصرح به وانتهاكات السياسات والسلوكيات قبل المغادرة، باستخدام تحليلات SIEM وتنبيهات DLP وربط بيانات الموارد البشرية. استخدمه عندما تتلقى فرق SOC إحالات تهديد داخلي من الموارد البشرية، أو تكتشف حركة بيانات غير معتادة من الموظفين، أو تحتاج إلى بناء خطوط زمنية للتحقيق في تهديدات داخلية محتملة."
 description_zh: "结合 SIEM 分析、DLP 告警和 HR 数据调查内部威胁迹象，包括批量数据外传、异常访问、离职前行为和政策违规，为潜在内部威胁建立完整调查时间线，需在 HR、法务和隐私授权下开展。"
 examples_zh:
   - "有员工提出离职后出现大量文件下载，帮我结合 DLP 和 SIEM 日志做内部威胁调查"
   - "HR 转来一名员工的异常访问情况，帮我按流程建立内部威胁调查时间线"
+examples_ar:
+  - "استخدم التحقيق في مؤشرات التهديدات الداخلية لهذه المهمة"
+  - "ساعدني في تطبيق التحقيق في مؤشرات التهديدات الداخلية على مشروعي الحالي"
 ---
 # Investigating Insider Threat Indicators
 

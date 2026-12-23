@@ -1,5 +1,6 @@
 ---
 name: "emnlp-workflow"
+name_ar: "سير عمل EMNLP"
 description: >-
   Use when planning an EMNLP project calendar end to end — choosing the ACL Rolling Review cycle that feeds the conference, backward-planning experiments and annotation to the ARR deadline, scheduling the author response window, deciding commit versus revise-and-resubmit, and mapping camera-ready and Budapest presentation logistics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use emnlp workflow for this task
   - Help me apply emnlp workflow to my current project
 name_zh: "EMNLP 投稿流程"
+description_ar: "استخدمها عند تخطيط تقويم مشروع EMNLP من البداية إلى النهاية — اختيار دورة ACL Rolling Review التي تغذّي المؤتمر، والتخطيط العكسي للتجارب والتعليق إلى موعد ARR، وجدولة نافذة رد المؤلف، وتقرير الالتزام مقابل المراجعة وإعادة التقديم، ورسم لوجستيات النسخة النهائية والعرض في بودابست."
 description_zh: "端到端规划 EMNLP 项目日历：选择对接会议的 ACL Rolling Review 轮次、倒排实验和标注到 ARR 截稿、安排作者回复窗口、决定 commitment 还是 revise-and-resubmit，并对应最终版与布达佩斯报告安排。"
 examples_zh:
   - "帮我按 EMNLP 2026 的 ARR 截稿和 commitment 日期倒排实验时间表"
   - "这轮 ARR 没赶上，EMNLP 还能从上一轮 commit 吗？帮我排一下流程"
+examples_ar:
+  - "استخدم سير عمل EMNLP لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Workflow

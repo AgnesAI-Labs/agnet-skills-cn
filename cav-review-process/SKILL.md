@@ -1,5 +1,6 @@
 ---
 name: "cav-review-process"
+name_ar: "عملية مراجعة CAV"
 description: >-
   Use when reasoning about how a CAV (Computer Aided Verification) submission is evaluated, covering the two-stage reviewing process (two reviews then an early-reject filter, then two more reviews with a rebuttal), the per-category anonymity split (only Regular Papers double-blind in CAV 2027), the accept/reject outcome, the artifact evaluation that is mandatory for Tool Papers and optional for other categories, and how CAV differs from TACAS and FMCAD.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - review
@@ -16,10 +18,14 @@ examples:
   - Use cav review process for this task
   - Help me apply cav review process to my current project
 name_zh: "CAV 审稿流程"
+description_ar: "تُستخدم عند التفكير في كيفية تقييم إرسال CAV (Computer Aided Verification)، بما يغطي عملية المراجعة ذات المرحلتين (مراجعتان ثم فلتر رفض مبكر، ثم مراجعتان مع رد)، وتقسيم التعمية حسب الفئة (Regular Papers فقط مزدوجة التعمية في CAV 2027)، ونتيجة القبول/الرفض، وتقييم المخرجات الإلزامي لأوراق الأدوات والاختياري للفئات الأخرى، وكيف تختلف CAV عن TACAS وFMCAD."
 description_zh: "解释 CAV 两阶段评审流程（先两审再早拒过滤、再两审加 rebuttal）、2027 年仅 Regular Paper 双盲的分类匿名规则、录用结果、Tool Paper 强制 artifact 评估以及其他类别可选评估，并对比 TACAS 与 FMCAD。"
 examples_zh:
   - "CAV 的两阶段审稿和 early reject 是怎么运作的？"
   - "CAV 2027 哪些类别双盲，artifact 评估对 Tool Paper 有何强制要求？"
+examples_ar:
+  - "استخدم عملية مراجعة CAV لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة CAV على مشروعي الحالي"
 ---
 
 # CAV Review Process

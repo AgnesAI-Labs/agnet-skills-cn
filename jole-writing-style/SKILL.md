@@ -1,5 +1,6 @@
 ---
 name: "jole-writing-style"
+name_ar: "أسلوب الكتابة — JOLE"
 description: >-
   Use when polishing prose, the 100-word abstract, and the introduction for a Journal of Labor Economics (JOLE) manuscript — Chicago author-date references, the 20,000-word economy, and a general labor-economics audience. Polishes exposition; it does not change results or design.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jole writing style for this task
   - Help me apply jole writing style to my current project
 name_zh: "《Journal of Labor Economics》写作规范"
+description_ar: "استخدمها عند صقل النص والملخص المكوّن من 100 كلمة والمقدمة لمخطوطة Journal of Labor Economics (JOLE) — مراجع Chicago بالمؤلف-التاريخ، واقتصاد 20,000 كلمة، وجمهور عام في اقتصاديات العمل. تصقل العرض؛ ولا تغيّر النتائج أو التصميم."
 description_zh: "打磨《Journal of Labor Economics》（JOLE）稿件的摘要（100 词以内）、引言和正文：面向一般劳动经济学读者，遵守 Chicago 作者—年份引用与 20,000 词篇幅经济，让劳动问题和主要发现尽早出现。"
 examples_zh:
   - "帮我把 JOLE 摘要压到 100 词以内并直接说出主要发现"
   - "这篇劳动经济学论文的引言太绕，按 JOLE 的风格改成先讲劳动问题和结果再展开"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JOLE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JOLE على مشروعي الحالي"
 ---
 
 # Writing Style (jole-writing-style)

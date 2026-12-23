@@ -1,5 +1,6 @@
 ---
 name: "jcp-writing-style"
+name_ar: "أسلوب الكتابة — JCP"
 description: >-
   Use when writing or revising the prose of a Journal of Consumer Psychology (JCP) manuscript — the process-led intro, the abstract, the theory build, and the APA-style voice — so the mechanism, not the effect, is the story. Polishes the writing; it does not change the design or analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jcp writing style for this task
   - Help me apply jcp writing style to my current project
 name_zh: "《Journal of Consumer Psychology》写作规范"
+description_ar: "استخدمها عند كتابة أو مراجعة نص مخطوطة Journal of Consumer Psychology (JCP) — المقدمة المبنية على العملية، والملخص، وبناء النظرية، والصوت بأسلوب APA — بحيث تكون القصة هي الآلية لا التأثير. تصقل الكتابة؛ ولا تغيّر التصميم أو التحليل."
 description_zh: "撰写或修改 Journal of Consumer Psychology 稿件的行文：以过程为主线的引言、摘要、理论论证和 APA 风格的语体，让故事的主角是心理机制而不是效应本身。"
 examples_zh:
   - "帮我按 Journal of Consumer Psychology 的风格重写引言，让它先讲心理过程而不是先报效应"
   - "这篇 JCP 论文摘要只写了 X 影响 Y，帮我改成点明机制的写法"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JCP لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JCP على مشروعي الحالي"
 ---
 
 # Writing Style (jcp-writing-style)

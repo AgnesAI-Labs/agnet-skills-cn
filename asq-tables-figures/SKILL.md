@@ -1,5 +1,6 @@
 ---
 name: "asq-tables-figures"
+name_ar: "جداول وأشكال ASQ"
 description: >-
   Use when building and refining exhibits for an Administrative Science Quarterly (ASQ) manuscript — qualitative data structures and data-to-theory tables, process models, and quantitative tables. Designs exhibits; it does not run the analysis behind them.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use asq tables figures for this task
   - Help me apply asq tables figures to my current project
 name_zh: "《Administrative Science Quarterly》图表制作"
+description_ar: "يُستخدم عند بناء وتحسين المعروضات لمخطوطة Administrative Science Quarterly (ASQ) — هياكل البيانات النوعية وجداول البيانات-إلى-النظرية ونماذج العمليات والجداول الكمية. يصمم المعروضات؛ ولا يجري التحليل وراءها."
 description_zh: "设计并打磨 Administrative Science Quarterly 稿件的图表与附录，包括定性数据结构和数据到理论对照表、过程模型图，以及定量结果表的精简呈现。"
 examples_zh:
   - "帮我给 ASQ 定性论文画一张数据结构和数据到理论对照表"
   - "ASQ 定量表格太满，怎样精简才能突出核心结果？"
+examples_ar:
+  - "استخدم جداول وأشكال ASQ لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال ASQ على مشروعي الحالي"
 ---
 
 # Tables & Figures (asq-tables-figures)

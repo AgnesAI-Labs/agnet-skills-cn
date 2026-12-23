@@ -1,5 +1,6 @@
 ---
 name: segment
+name_ar: "Segment"
 description: >-
   Segment is a customer data platform (CDP) that collects events from your
   website, apps and servers once and routes them to analytics, marketing and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - analytics
   - segment
@@ -23,11 +25,15 @@ examples:
   - Use segment for this task
   - Help me apply segment to my current project
 name_zh: "Segment 客户数据平台"
+description_ar: "Segment هي منصة بيانات العملاء (CDP) تجمع الأحداث من موقعك وتطبيقاتك وخوادمك مرة واحدة وتوجّهها إلى وجهات التحليلات والتسويق والمستودع. يُستخدم عندما يطلب أحد «تتبّع أحداث المستخدم عبر الأدوات» أو «إعداد Segment» أو «إرسال الأحداث إلى Mixpanel أو Amplitude أو BigQuery» أو «توحيد التحليلات»، أو يحتاج استدعاءات identify وtrack وpage وgroup وalias في JavaScript أو Node.js أو React."
 description_zh: >-
   用 Segment 客户数据平台统一采集网站、应用和服务端的用户事件，再路由到 Mixpanel、Amplitude、BigQuery 等目标，支持 identify、track、page、group 和 alias 调用。
 examples_zh:
   - "帮我在 React 应用里接入 Segment，追踪注册和下单事件并同步到 Amplitude"
   - "用 Segment 替换项目里的多个分析 SDK，统一发送用户行为事件"
+examples_ar:
+  - "استخدم Segment لهذه المهمة"
+  - "ساعدني في تطبيق Segment على مشروعي الحالي"
 ---
 
 # Segment

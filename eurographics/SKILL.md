@@ -1,5 +1,6 @@
 ---
 name: "eurographics"
+name_ar: "مؤتمر Eurographics"
 description: >-
   Use when targeting Eurographics Annual Conference (Eurographics) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer graphics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eurographics
 examples:
   - Use eurographics for this task
   - Help me apply eurographics to my current project
 name_zh: "Eurographics 会议匹配"
+description_ar: "استخدمه عند استهداف المؤتمر السنوي Eurographics أو تقرير ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، ووضعية الرد، ومخاطر الرفض المكتبي في الرسوميات الحاسوبية."
 description_zh: "面向计算机图形学论文的 Eurographics 年会适配评估：覆盖渲染、几何处理、可视化、模拟与交互方向，从会议契合度、贡献立意、证据标准、投稿周期、审稿回复准备到初筛拒稿风险逐项检查。"
 examples_zh:
   - "这篇渲染方向的论文适合投 Eurographics 吗？"
   - "帮我把稿件按 Eurographics 的评审偏好重新定位"
+examples_ar:
+  - "استخدم مؤتمر Eurographics لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر Eurographics على مشروعي الحالي"
 ---
 
 # Eurographics Annual Conference (Eurographics)

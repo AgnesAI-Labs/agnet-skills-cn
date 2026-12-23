@@ -1,5 +1,6 @@
 ---
 name: "jama-study-design"
+name_ar: "JAMA: تصميم الدراسة"
 description: >-
   Use when locking the study design and internal-validity safeguards for a JAMA clinical manuscript (RCT, cohort, diagnostic, or systematic review). Strengthens design choices; it does NOT pick the reporting checklist or run the statistics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - study
@@ -16,10 +18,14 @@ examples:
   - Use jama study design for this task
   - Help me apply jama study design to my current project
 name_zh: "《JAMA》研究设计"
+description_ar: "يُستخدم عند تثبيت تصميم الدراسة وضمانات الصلاحية الداخلية لمخطوطة JAMA السريرية (RCT، جماعي، تشخيصي، أو مراجعة منهجية). يقوّي خيارات التصميم؛ ولا يختار قائمة فحص الإبلاغ أو يجري الإحصاءات."
 description_zh: "为 JAMA 临床稿件锁定研究设计及内部效度保障（随机试验、队列、诊断研究或系统综述），强化设计选择、偏差与混杂控制及缺失数据处理；不负责选择报告清单或跑统计。"
 examples_zh:
   - "帮我决定这篇 JAMA 临床研究用队列还是病例对照，并说明怎么控制混杂"
   - "审稿人会问是意向性治疗还是符合方案分析，帮我完善 JAMA 研究设计"
+examples_ar:
+  - "استخدم JAMA: تصميم الدراسة لهذه المهمة"
+  - "ساعدني في تطبيق JAMA: تصميم الدراسة على مشروعي الحالي"
 ---
 
 # Study Design & Internal Validity (jama-study-design)

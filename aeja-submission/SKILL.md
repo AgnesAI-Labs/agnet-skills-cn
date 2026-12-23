@@ -1,5 +1,6 @@
 ---
 name: "aeja-submission"
+name_ar: "تقديم AEJ: Applied"
 description: >-
   Use when running the final pre-submission preflight for an American Economic Journal: Applied Economics (AEJ: Applied) manuscript via the AEA ScholarOne system — author-anonymized manuscript and title page, JEL codes, submission and publication fees, format, disclosures, and AEA data-policy readiness. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use aeja submission for this task
   - Help me apply aeja submission to my current project
 name_zh: "《American Economic Journal: Applied Economics》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم مخطوطة American Economic Journal: Applied Economics (AEJ: Applied) عبر نظام AEA ScholarOne — مخطوطة وصفحة عنوان بمؤلفين مجهولين، ورموز JEL، ورسوم التقديم والنشر، والصيغة، والإفصاحات، وجاهزية سياسة البيانات في AEA. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 AEA ScholarOne 系统提交 AEJ: Applied 稿件前的最终预检：作者匿名稿与标题页、JEL 代码、投稿与发表费用、格式、披露声明以及 AEA 数据政策准备情况。"
 examples_zh:
   - "明天要提交 AEJ Applied 了，帮我检查匿名稿、标题页和 JEL 代码"
   - "AEA 投稿系统要交哪些文件、费用和声明？"
+examples_ar:
+  - "استخدم تقديم AEJ: Applied لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AEJ: Applied على مشروعي الحالي"
 ---
 
 # Submission Preflight (aeja-submission)

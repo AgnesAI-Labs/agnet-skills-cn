@@ -1,5 +1,6 @@
 ---
 name: ora
+name_ar: "Ora"
 description: >-
   Add terminal spinners with Ora. Use when showing loading indicators in CLI
   tools, displaying progress during async operations, or building polished
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - ora
   - cli
@@ -20,11 +22,15 @@ examples:
   - Use ora for this task
   - Help me apply ora to my current project
 name_zh: "Ora 终端加载动画"
+description_ar: "أضف مؤشرات دوران للطرفية باستخدام Ora. استخدمه عند عرض مؤشرات التحميل في أدوات CLI، أو إظهار التقدم أثناء العمليات غير المتزامنة، أو بناء واجهات سطر أوامر مصقولة مع تغذية راجعة للحالة."
 description_zh: >-
   使用 Ora 为命令行工具添加优雅的终端加载动画，在异步操作期间显示进度并用成功或失败状态收尾，支持多步骤任务、Promise 封装和静默模式。
 examples_zh:
   - "复制构建产物时加个 Ora 加载动画，别把日志弄乱"
   - "给这个 CLI 的异步请求加 spinner，完成后显示成功提示"
+examples_ar:
+  - "استخدم Ora لهذه المهمة"
+  - "ساعدني في تطبيق Ora على مشروعي الحالي"
 ---
 
 # Ora

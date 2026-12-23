@@ -1,5 +1,6 @@
 ---
 name: security-pen-testing
+name_ar: "اختبار اختراق الأمان"
 description: >-
   Authorized penetration testing of an app or API: vulnerability scans, OWASP
   Top 10 checks, dependency audits and a pentest report. Use whenever the user
@@ -11,6 +12,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - security
   - pen
@@ -19,11 +21,15 @@ examples:
   - Use security pen testing for this task
   - Help me apply security pen testing to my current project
 name_zh: "安全渗透测试"
+description_ar: "اختبار اختراق مصرح به لتطبيق أو API: فحوصات الثغرات، وفحوصات OWASP Top 10، وتدقيق التبعيات، وتقرير اختبار اختراق. يُستخدم كلما سأل المستخدم ما إذا كان تطبيقه آمنًا أو قابلًا للاختراق، أو طلب فحصًا أمنيًا أو تقرير اختبار اختراق."
 description_zh: >-
   面向已授权目标的渗透测试流程，覆盖 OWASP Top 10 系统审计、静态分析、依赖与密钥扫描、API 与 Web 漏洞测试，并生成渗透测试报告。
 examples_zh:
   - "在已获得授权的前提下，对我的测试环境 API 做一轮漏洞扫描并出报告"
   - "帮我检查这个登录接口是否存在认证绕过和限流缺失问题"
+examples_ar:
+  - "استخدم اختبار اختراق الأمان لهذه المهمة"
+  - "ساعدني في تطبيق اختبار اختراق الأمان على مشروعي الحالي"
 ---
 
 # Security Penetration Testing

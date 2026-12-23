@@ -1,5 +1,6 @@
 ---
 name: business-finance-fundamentals
+name_ar: "أساسيات تمويل الأعمال"
 description: >-
   Understand essential business finance — profit margins, unit economics, cash
   flow, LTV/CAC, and the 4 methods to increase revenue. Use when: analyzing
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - finance
   - unit-economics
@@ -21,11 +23,15 @@ examples:
   - Use business finance fundamentals for this task
   - Help me apply business finance fundamentals to my current project
 name_zh: "企业财务基础知识"
+description_ar: "فهم تمويل الأعمال الأساسي — هوامش الربح، واقتصاديات الوحدة، والتدفق النقدي، وLTV/CAC، والطرق الأربع لزيادة الإيرادات. تُستخدم عند: تحليل ربحية الأعمال، أو اتخاذ قرارات التسعير، أو تقييم اقتصاديات وحدة SaaS، أو التخطيط المالي."
 description_zh: >-
   讲解企业财务的核心概念：利润率、单位经济模型、现金流、LTV/CAC 和增加收入的四种方法，适用于分析盈利能力、制定定价策略和评估 SaaS 单位经济模型。
 examples_zh:
   - "帮我算一下这个 SaaS 产品的 LTV/CAC 和回收期，看看健康度如何"
   - "如果涨价 15%，用单位经济模型分析一下对收入和流失的影响"
+examples_ar:
+  - "استخدم أساسيات تمويل الأعمال لهذه المهمة"
+  - "ساعدني في تطبيق أساسيات تمويل الأعمال على مشروعي الحالي"
 ---
 
 # Business Finance Fundamentals

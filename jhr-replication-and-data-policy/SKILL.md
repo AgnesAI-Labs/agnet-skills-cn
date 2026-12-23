@@ -1,5 +1,6 @@
 ---
 name: "jhr-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات — JHR"
 description: >-
   Use when preparing Journal of Human Resources data and replication materials: archive plan footnote, public repository deposit, CC0 license, Data Availability Statement, read-me file, waiver requests, RCT pre-analysis-plan statements, and code package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use jhr replication and data policy for this task
   - Help me apply jhr replication and data policy to my current project
 name_zh: "《Journal of Human Resources》复现与数据政策"
+description_ar: "استخدمها عند إعداد البيانات ومواد التكرار في Journal of Human Resources: حاشية خطة الأرشيف، والإيداع في مستودع عام، وترخيص CC0، وبيان توفر البيانات، وملف read-me، وطلبات الإعفاء، وبيانات خطة التحليل المسبق لـ RCT، وحزمة الكود."
 description_zh: "准备《Journal of Human Resources》（JHR）的数据与复现材料：存档计划脚注、公共存储库上传、CC0 许可、数据可用性声明、read-me、豁免申请、RCT 预分析计划说明和代码包。"
 examples_zh:
   - "论文要被 JHR 录用了，帮我准备存档计划脚注、Data Availability Statement 和 read-me"
   - "我的数据是受限的行政数据，怎么向 JHR 申请豁免并说明复现路径？"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات — JHR لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات — JHR على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jhr-replication-and-data-policy)

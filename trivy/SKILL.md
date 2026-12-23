@@ -1,5 +1,6 @@
 ---
 name: trivy
+name_ar: "Trivy لفحص الثغرات"
 description: >-
   Trivy is an open-source scanner from Aqua Security that finds vulnerabilities,
   exposed secrets, misconfigurations and license problems in container images,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - trivy
   - vulnerability
@@ -23,11 +25,15 @@ examples:
   - Use trivy for this task
   - Help me apply trivy to my current project
 name_zh: "Trivy 安全扫描"
+description_ar: "Trivy ماسح مفتوح المصدر من Aqua Security يجد الثغرات والأسرار المكشوفة وسوء التهيئة ومشكلات التراخيص في صور الحاويات وأنظمة الملفات ومستودعات git وملفات IaC. يُستخدم عندما يطلب المستخدم فحص صورة Docker بحثًا عن CVEs، أو تدقيق مستودع بحثًا عن أسرار مسرّبة، أو التحقق من تعريفات Terraform أو Kubernetes بحثًا عن سوء تهيئة، أو توليد SBOM، أو إضافة فحص أمان إلى CI."
 description_zh: >-
   Trivy 是 Aqua Security 的开源扫描器，用于发现容器镜像、文件系统、Git 仓库和 IaC 文件中的漏洞、泄露密钥、错误配置和许可证问题，支持生成 SBOM 并接入 CI 做安全门禁。
 examples_zh:
   - "用 Trivy 扫描这个 Docker 镜像里的高危 CVE，并生成 SBOM"
   - "检查仓库里有没有硬编码密钥，顺便审计一下 Terraform 配置的错误配置"
+examples_ar:
+  - "استخدم Trivy لفحص الثغرات لهذه المهمة"
+  - "ساعدني في تطبيق Trivy لفحص الثغرات على مشروعي الحالي"
 ---
 
 # Trivy

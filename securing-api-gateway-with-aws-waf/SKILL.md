@@ -1,5 +1,6 @@
 ---
 name: "securing-api-gateway-with-aws-waf"
+name_ar: "تأمين بوابة API باستخدام AWS WAF"
 description: >-
   'Secures AWS API Gateway endpoints with AWS WAF by configuring managed rule groups for OWASP Top 10 protection, custom rate-limiting rules, bot control, IP reputation filtering, and WAF metric monitoring. Use when deploying API Gateway endpoints that need protection against common web attacks, or when implementing rate limiting and throttling to prevent API abuse and DDoS. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - gateway
@@ -17,10 +19,14 @@ examples:
   - Use securing api gateway with aws waf for this task
   - Help me apply securing api gateway with aws waf to my current project
 name_zh: "AWS WAF 保护 API Gateway"
+description_ar: "يؤمّن نقاط نهاية AWS API Gateway باستخدام AWS WAF عبر إعداد مجموعات قواعد مُدارة للحماية من OWASP Top 10 وقواعد مخصصة لتحديد المعدل وتحكم البوتات وتصفية سمعة IP ومراقبة مقاييس WAF. يُستخدم عند نشر نقاط نهاية API Gateway تحتاج إلى حماية من هجمات الويب الشائعة أو عند تنفيذ تحديد المعدل والخنق لمنع إساءة استخدام API وDDoS."
 description_zh: "用 AWS WAF 保护 API Gateway 端点，配置 OWASP Top 10 托管规则组、自定义限流规则、Bot Control、IP 信誉过滤和 WAF 指标监控，防范常见 Web 攻击和 API 滥用。"
 examples_zh:
   - "给我的 API Gateway 加上 AWS WAF 托管规则和限流，防止接口被刷"
   - "帮我配置 WAF 速率限制规则，并开启 CloudWatch 日志监控命中情况"
+examples_ar:
+  - "استخدم تأمين بوابة API باستخدام AWS WAF لهذه المهمة"
+  - "ساعدني في تطبيق تأمين بوابة API باستخدام AWS WAF على مشروعي الحالي"
 ---
 
 # Securing API Gateway with AWS WAF

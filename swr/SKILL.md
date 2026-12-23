@@ -1,5 +1,6 @@
 ---
 name: swr
+name_ar: "SWR"
 description: >-
   Fetch, cache, and revalidate data in React with SWR — stale-while-revalidate
   data fetching library by Vercel. Use when someone asks to "fetch data in
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - data-fetching
   - swr
@@ -23,11 +25,15 @@ examples:
   - Use swr for this task
   - Help me apply swr to my current project
 name_zh: "SWR 数据请求"
+description_ar: "اجلب البيانات وخزّنها مؤقتًا وأعد التحقق منها في React باستخدام SWR — مكتبة جلب بيانات stale-while-revalidate من Vercel. استخدمه عندما يطلب أحد \"جلب البيانات في React\" أو \"SWR\" أو \"hook لجلب البيانات\" أو \"تخزين استدعاءات API مؤقتًا\" أو \"stale-while-revalidate\" أو \"تحديث البيانات تلقائيًا\" أو \"جلب بيانات React دون Redux\". يغطي جلب البيانات والتخزين المؤقت وإعادة التحقق والتحوير والترقيم والتحديثات المتفائلة."
 description_zh: >-
   使用 Vercel 的 React 数据请求库 SWR 实现缓存、后台重新验证、轮询、分页、无限加载和乐观更新，并处理焦点重验证与错误重试。
 examples_zh:
   - "用 SWR 写一个自动刷新的仪表板数据请求 hook"
   - "用 SWR 实现待办事项的乐观更新，删除后立即从列表消失"
+examples_ar:
+  - "استخدم SWR لهذه المهمة"
+  - "ساعدني في تطبيق SWR على مشروعي الحالي"
 ---
 
 # SWR

@@ -1,5 +1,6 @@
 ---
 name: "expecon-referee-strategy"
+name_ar: "استراتيجية المحكمين في ExpEcon"
 description: >-
   Use when anticipating the experimentalist referee's objections for an Experimental Economics (ExpEcon) manuscript before submission. Pre-empts the standard pushbacks; it does not draft the response letter (see expecon-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use expecon referee strategy for this task
   - Help me apply expecon referee strategy to my current project
 name_zh: "《Experimental Economics》审稿人策略"
+description_ar: "يُستخدم عند توقع اعتراضات المحكّم التجريبي على مخطوطة Experimental Economics (ExpEcon) قبل التقديم. يسبق الدفعات النقدية المعتادة؛ ولا يصوغ خطاب الرد (راجع expecon-rebuttal)."
 description_zh: "投稿前预判实验经济学审稿人的标准质疑，识别程序边界、检验功效、混淆因素等薄弱环节，决定哪些现在补做、哪些留到回复信里辩护。"
 examples_zh:
   - "投稿前帮我模拟实验经济学审稿人会怎么攻击我的设计"
   - "我的实验功效偏弱，现在补做还是留到回复信里解释？"
+examples_ar:
+  - "استخدم استراتيجية المحكمين في ExpEcon لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين في ExpEcon على مشروعي الحالي"
 ---
 
 # Referee Strategy (expecon-referee-strategy)

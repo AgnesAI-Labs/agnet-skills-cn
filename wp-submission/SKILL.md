@@ -1,5 +1,6 @@
 ---
 name: "wp-submission"
+name_ar: "تقديم World Politics"
 description: >-
   Use when running the final pre-submission preflight for World Politics via ScholarOne — article-type selection, triple-blind anonymization, the 12,500-word limit (including notes and references), the 150-word abstract, double-spacing, the 15-page online-supplement cap, house-style formatting, the APSA human-subjects affirmation, and prior-publication rules. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use wp submission for this task
   - Help me apply wp submission to my current project
 name_zh: "《World Politics》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم إلى World Politics عبر ScholarOne — اختيار نوع المقال، وإخفاء الهوية ثلاثي التعمية، وحد 12,500 كلمة (بما في ذلك الحواشي والمراجع)، وملخص من 150 كلمة، والتباعد المزدوج، وحد 15 صفحة للملحق الإلكتروني، والتنسيق وفق أسلوب الدار، وتأكيد APSA لموضوعات البحث البشرية، وقواعد النشر المسبق. فحوصات نهائية؛ ولا يكتب المحتوى."
 description_zh: "在 ScholarOne 提交《World Politics》前的最终核查：文章类型选择、三盲匿名、含注释与参考文献 12,500 词上限、150 词摘要、双倍行距、15 页在线补充材料上限、体例与 APSA 伦理声明。"
 examples_zh:
   - "明天要交 World Politics 的 ScholarOne 稿件，帮我检查匿名化、12500 词上限和 150 词摘要"
   - "在线补充材料超过 15 页了，帮我核对世界政治投稿的格式清单"
+examples_ar:
+  - "استخدم تقديم World Politics لهذه المهمة"
+  - "ساعدني في تطبيق تقديم World Politics على مشروعي الحالي"
 ---
 
 # Submission Preflight (wp-submission)

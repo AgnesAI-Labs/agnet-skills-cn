@@ -1,5 +1,6 @@
 ---
 name: "iclr-author-response"
+name_ar: "رد المؤلف على ICLR"
 description: >-
   Use when drafting ICLR OpenReview author discussion replies, revision notes, public comments, restricted comments, and responses to reviewer or AC concerns during the discussion period. Use when reviews land and you must decide what to answer publicly versus privately, how to log a discussion-period revision, or how to move a borderline score before the AC writes the meta-review for the permanent record.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - author
@@ -16,10 +18,14 @@ examples:
   - Use iclr author response for this task
   - Help me apply iclr author response to my current project
 name_zh: "ICLR 审稿回复"
+description_ar: "استخدمه عند صياغة ردود نقاش المؤلف على OpenReview في ICLR، وملاحظات المراجعة، والتعليقات العامة، والتعليقات المقيّدة، والردود على مخاوف المراجعين أو AC خلال فترة النقاش. استخدمه عندما تصل المراجعات وتحتاج إلى تحديد ما تجيب عنه علنًا مقابل خصوصًا، وكيف تسجل مراجعة في فترة النقاش، أو كيف تحرك درجة حدية قبل أن يكتب AC المراجعة الفوقية للسجل الدائم."
 description_zh: "撰写 ICLR 在 OpenReview 上的作者讨论回复、修订说明、公开评论与受限评论：在讨论期决定哪些问题公开回答、哪些私下回复，记录修订内容，并在领域主席写元评审前扭转边缘评分。"
 examples_zh:
   - "ICLR 审稿人给了 4 分，讨论期我该公开回复还是给 AC 发私密评论？"
   - "ICLR 讨论期允许上传修订版，修订说明该怎么写才能让审稿人快速看到改动"
+examples_ar:
+  - "استخدم رد المؤلف على ICLR لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف على ICLR على مشروعي الحالي"
 ---
 
 # ICLR Author Response

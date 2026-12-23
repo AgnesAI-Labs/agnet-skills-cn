@@ -1,5 +1,6 @@
 ---
 name: "ecai-author-response"
+name_ar: "رد مؤلف ECAI"
 description: >-
   Use when writing the ECAI author response (rebuttal) — the single, short, double-blind reply during the response window (IJCAI-ECAI 2026: 7-10 April 2026) that must correct factual misreadings and supply asked-for evidence within a strict length limit, knowing there is no second round and the area chair decides.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - author
@@ -16,10 +18,14 @@ examples:
   - Use ecai author response for this task
   - Help me apply ecai author response to my current project
 name_zh: "ECAI 审稿回复"
+description_ar: "استخدمها عند كتابة رد مؤلف ECAI (الاعتراض) — الرد الواحد القصير مزدوج التعمية خلال نافذة الرد (IJCAI-ECAI 2026: 7-10 أبريل 2026) الذي يجب أن يصحح الأخطاء الواقعية في القراءة ويقدّم الأدلة المطلوبة ضمن حد طول صارم، مع العلم أنه لا توجد جولة ثانية وأن رئيس المجال يقرر."
 description_zh: "撰写 ECAI 唯一的双盲作者答复（rebuttal）：在 7–10 天的严格篇幅限制内纠正审稿人的事实误读、补充其要求的证据，并让领域主席有理由支持论文，因为之后没有修改轮次。"
 examples_zh:
   - "ECAI 的审稿意见回来了，帮我写一份一页以内的 author response 回应关键质疑"
   - "审稿人误读了我的实验设置，ECAI rebuttal 里该怎么纠正并补上缺失的那个数字？"
+examples_ar:
+  - "استخدم رد مؤلف ECAI لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلف ECAI على مشروعي الحالي"
 ---
 
 # ECAI Author Response

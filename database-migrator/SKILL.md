@@ -1,5 +1,6 @@
 ---
 name: database-migrator
+name_ar: "مرحّل قواعد البيانات"
 description: >-
   Migrates databases between providers (Postgres, MySQL, Supabase, PlanetScale,
   MongoDB). Reads source schema, generates migration scripts, handles data type
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - database
   - migrator
@@ -19,11 +21,15 @@ examples:
   - Use database migrator for this task
   - Help me apply database migrator to my current project
 name_zh: "跨数据库迁移"
+description_ar: "يرحّل قواعد البيانات بين المزودين (Postgres، MySQL، Supabase، PlanetScale، MongoDB). يقرأ مخطط المصدر، ويولّد سكربتات ترحيل، ويتعامل مع تعيين أنواع البيانات والمفاتيح الأجنبية والفهارس والمحفزات والإجراءات المخزنة. يتحقق من الترحيل بأعداد الصفوف والمجاميع الاختبارية. يولّد migration-plan.md بدليل تنفيذ خطوة بخطوة وإجراءات تراجع وتعطل مقدّر."
 description_zh: >-
   在 Postgres、MySQL、Supabase、PlanetScale、MongoDB 等数据库提供商之间迁移 schema、数据和逻辑，处理类型映射、外键顺序、序列、触发器与存储过程转换，并用行数和校验和验证，生成迁移计划与回滚步骤。
 examples_zh:
   - "帮我把 Supabase 上的数据库迁移到自建 Postgres，生成迁移脚本和校验方案"
   - "把 MongoDB 的集合结构迁移到 MySQL，处理好外键顺序和类型映射"
+examples_ar:
+  - "استخدم مرحّل قواعد البيانات لهذه المهمة"
+  - "ساعدني في تطبيق مرحّل قواعد البيانات على مشروعي الحالي"
 ---
 
 # Database Migrator

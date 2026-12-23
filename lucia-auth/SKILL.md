@@ -1,5 +1,6 @@
 ---
 name: lucia-auth
+name_ar: "مصادقة Lucia"
 description: >-
   Lucia was a TypeScript library for database-backed session authentication. Its
   npm package was deprecated in March 2025 and the project now ships one
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - authentication
   - sessions
@@ -26,11 +28,15 @@ examples:
   - Use lucia auth for this task
   - Help me apply lucia auth to my current project
 name_zh: "Lucia 会话认证迁移"
+description_ar: "كانت Lucia مكتبة TypeScript لمصادقة الجلسات المدعومة بقواعد البيانات. أُهملت حزمة npm الخاصة بها في مارس 2025، وأصبح المشروع الآن يوفر ملف مرجعيًا واحدًا لكتابة كود الجلسات بنفسك. استخدمه عندما يستورد مشروع `lucia` أو `@lucia-auth/adapter-*`، أو عندما تطبع npm تحذير إهمال lucia، أو عندما يطلب أحد «إضافة مصادقة Lucia» أو «الترحيل من Lucia v3» أو «تنفيذ جلسات مثل Lucia» أو «استبدال Arctic». يغطي الحالة الحالية للمشروع، ووحدة جلسات مكتوبة يدويًا (إنشاء، تحقق، إبطال، ملفات تعريف الارتباط، CSRF)، وتجزئة كلمات المرور، وبديلًا يُبقي جلسات Lucia v3 الحالية صالحة."
 description_zh: >-
   处理已弃用的 Lucia TypeScript 会话认证库，说明当前状态，手写会话模块实现创建、校验、失效、Cookie 和 CSRF，或迁移到替代方案。
 examples_zh:
   - "项目里还在用 lucia 包，帮我写一个会话认证模块替换它"
   - "从 Lucia v3 迁移出去，同时保证现有用户不被强制登出"
+examples_ar:
+  - "استخدم مصادقة Lucia لهذه المهمة"
+  - "ساعدني في تطبيق مصادقة Lucia على مشروعي الحالي"
 ---
 
 # Lucia Auth — Session Authentication Without the Library

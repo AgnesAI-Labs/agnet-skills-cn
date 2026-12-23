@@ -1,5 +1,6 @@
 ---
 name: "joc-topic-selection"
+name_ar: "اختيار الموضوع — JoC"
 description: >-
   Use when deciding whether a communication project fits the Journal of Communication (JoC) and which format (original article vs. JoC Forum) to target. JoC is the field's generalist flagship, so the test is general significance across communication research, not platform novelty alone. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use joc topic selection for this task
   - Help me apply joc topic selection to my current project
 name_zh: "《Journal of Communication》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان مشروع اتصال يناسب Journal of Communication (JoC) وأي تنسيق (مقال أصلي مقابل JoC Forum) تستهدفه. JoC هي العلم العام الرائد في المجال، لذا الاختبار هو الأهمية العامة عبر بحوث الاتصال لا جِدّة المنصة وحدها. تساعد على تأطير السؤال؛ ولا تجمع البيانات."
 description_zh: "判断一个传播学项目是否适合国际传播学会的旗舰刊《Journal of Communication》（JoC），以及该投原创文章还是 JoC Forum；该刊看重跨传播学研究的普遍意义，而不是单平台的新奇性。"
 examples_zh:
   - "我研究的是某个短视频平台的用户行为，够不够 JoC 的普遍传播学意义？"
   - "帮我判断这篇传播学稿件该投 JoC 的原创研究还是 JoC Forum"
+examples_ar:
+  - "استخدم اختيار الموضوع — JoC لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JoC على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (joc-topic-selection)

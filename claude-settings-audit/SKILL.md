@@ -1,17 +1,23 @@
 ---
 name: claude-settings-audit
+name_ar: "تدقيق إعدادات Claude"
 name_zh: "Claude 配置审计"
+description_ar: "تحليل مستودع لتوليد صلاحيات settings.json الموصى بها لـ Claude Code. تُستخدم عند إعداد مشروع جديد، أو تدقيق الإعدادات الحالية، أو تحديد أوامر bash للقراءة فقط التي يُسمح بها. يكتشف حزمة التقنيات وأدوات البناء وبنية monorepo."
 description: Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determining which read-only bash commands to allow. Detects tech stack, build tools, and monorepo structure.
 description_zh: "分析仓库并生成推荐的 Claude Code settings.json 只读权限清单：检测技术栈、构建工具与 monorepo 结构。新项目配置或审计现有权限时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Generate recommended Claude Code permissions"
   - "Audit our settings.json for this repo"
 examples_zh:
   - "生成这个仓库的 Claude 权限配置建议"
   - "审计一下我们的 settings.json"
+examples_ar:
+  - "ولّد صلاحيات Claude Code الموصى بها"
+  - "دقّق settings.json لمستودعنا"
 author: Sentry
 version: 1.0.0
 tags:

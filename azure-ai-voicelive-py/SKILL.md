@@ -1,17 +1,23 @@
 ---
 name: azure-ai-voicelive-py
+name_ar: "Azure AI Voice Live (Python)"
 name_zh: "Azure 实时语音 Python"
+description_ar: "يبني تطبيقات AI صوتية فورية باستخدام Azure AI Voice Live SDK (azure-ai-voicelive). استخدم هذه المهارة عند إنشاء تطبيقات Python تحتاج إلى اتصال صوتي ثنائي الاتجاه فوري مع Azure AI، بما في ذلك المساعدات الصوتية وروبوتات المحادثة المدعومة صوتيًا والترجمة الفورية من كلام إلى كلام والأفاتار المدفوع بالصوت أو أي بث صوتي عبر WebSocket مع نماذج AI. يدعم Server VAD (اكتشاف نشاط الصوت) والمحادثة القائمة على الأدوار واستدعاء الدوال وأدوات MCP وتكامل الأفاتار والنسخ."
 description: Build real-time voice AI applications using Azure AI Voice Live SDK (azure-ai-voicelive). Use this skill when creating Python applications that need real-time bidirectional audio communication with Azure AI, including voice assistants, voice-enabled chatbots, real-time speech-to-speech translation, voice-driven avatars, or any WebSocket-based audio streaming with AI models. Supports Server VAD (Voice Activity Detection), turn-based conversation, function calling, MCP tools, avatar integration, and transcription.
 description_zh: "用 Azure AI Voice Live Python SDK 构建实时语音 AI 应用：基于 WebSocket 的双向音频流，支持服务端 VAD、轮次对话、函数调用、MCP 工具、虚拟形象与转写。在 Python 中做实时语音助手时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a voice-driven assistant in Python"
   - "Enable Server VAD for the voice session"
 examples_zh:
   - "用 Python 做一个语音驱动的助手"
   - "给语音会话开启服务端 VAD"
+examples_ar:
+  - "ابنِ مساعدًا مدفوعًا بالصوت في Python"
+  - "فعّل Server VAD لجلسة الصوت"
 author: Microsoft
 version: 1.0.0
 tags:

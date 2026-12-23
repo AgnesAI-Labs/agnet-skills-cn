@@ -1,5 +1,6 @@
 ---
 name: dependency-upgrade
+name_ar: "ترقية التبعيات"
 description: >-
   Manage major dependency version upgrades with compatibility analysis, staged
   rollout, and comprehensive testing. Use when upgrading framework versions,
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - dependency
   - upgrade
@@ -17,11 +19,15 @@ examples:
   - Use dependency upgrade for this task
   - Help me apply dependency upgrade to my current project
 name_zh: "主版本依赖升级"
+description_ar: "أدر ترقيات إصدارات التبعيات الرئيسية مع تحليل التوافق والإطلاق التدريجي والاختبار الشامل. استخدمها عند ترقية إصدارات الأطر أو تحديث التبعيات الرئيسية أو إدارة التغييرات الكاسرة في المكتبات."
 description_zh: >-
   管理依赖的主版本升级，包括兼容性分析、分阶段灰度升级和全面测试，适合升级框架大版本、处理库的破坏性变更或解决依赖冲突时使用。
 examples_zh:
   - "帮我把这个项目从 React 18 升级到 19，先分析兼容性再分阶段改。"
   - "这个库的主版本升级有破坏性变更，帮我制定验证和回滚方案。"
+examples_ar:
+  - "استخدم ترقية التبعيات لهذه المهمة"
+  - "ساعدني في تطبيق ترقية التبعيات على مشروعي الحالي"
 ---
 
 # Dependency Upgrade

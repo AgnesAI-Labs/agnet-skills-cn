@@ -1,5 +1,6 @@
 ---
 name: report-generator
+name_ar: "مولّد التقارير"
 description: >-
   Generate professional reports with charts, tables, visualizations, and
   structured narratives. Covers data-driven PDF/HTML reports, weekly status
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - reports
   - visualization
@@ -22,11 +24,15 @@ examples:
   - Use report generator for this task
   - Help me apply report generator to my current project
 name_zh: "专业报告生成"
+description_ar: "توليد تقارير احترافية مع مخططات وجداول وتصورات وسرد منظّم. يغطي تقارير PDF/HTML المستندة إلى البيانات، وتقارير الحالة الأسبوعية، والملخصات التنفيذية، وتحديثات الفرق الدورية. يُستخدم عندما يطلب المستخدم إنشاء تقرير، أو توليد تقرير بيانات، أو بناء تقرير لوحة معلومات، أو كتابة تقرير أسبوعي، أو إنشاء تحديث حالة، أو إنتاج تقرير تقدم الفريق."
 description_zh: >-
   生成带图表、表格、可视化和结构化叙述的专业报告，支持从 CSV 或数据库生成 HTML/PDF 数据报告，以及 Markdown 格式的周报、团队进度和执行摘要。
 examples_zh:
   - "根据这份销售数据生成一份带图表的 HTML 周报"
   - "把这周的工程进展整理成包含风险和下周计划的团队报告"
+examples_ar:
+  - "استخدم مولّد التقارير لهذه المهمة"
+  - "ساعدني في تطبيق مولّد التقارير على مشروعي الحالي"
 ---
 
 # Report Generator

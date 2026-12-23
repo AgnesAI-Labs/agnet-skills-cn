@@ -1,5 +1,6 @@
 ---
 name: "international-joint-conference-on-artificial-intelligence"
+name_ar: "المؤتمر الدولي المشترك للذكاء الاصطناعي"
 description: >-
   Use when targeting International Joint Conference on Artificial Intelligence (IJCAI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - joint
@@ -18,10 +20,14 @@ examples:
   - Use international joint conference on artificial intelligence for this task
   - Help me apply international joint conference on artificial intelligence to my current project
 name_zh: "IJCAI 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي المشترك للذكاء الاصطناعي (IJCAI) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للحدث الرائد في الذكاء الاصطناعي/تعلم الآلة."
 description_zh: "判断学习、推理、规划、知识、智能体与应用方向的 AI 论文是否适合投 IJCAI：看重简洁表述下的广泛思想框架与跨领域相关性，并提示投稿周期、rebuttal 空间及直接拒稿风险。"
 examples_zh:
   - "我的 AI 规划与知识结合论文适合投 IJCAI 吗？"
   - "帮我按 IJCAI 的评审偏好评估这篇智能体工作的跨领域相关性"
+examples_ar:
+  - "استخدم المؤتمر الدولي المشترك للذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي المشترك للذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # International Joint Conference on Artificial Intelligence (IJCAI)

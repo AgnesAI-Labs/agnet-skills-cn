@@ -1,5 +1,6 @@
 ---
 name: "ecj-literature-positioning"
+name_ar: "تحديد موقع أدبيات EJ"
 description: >-
   Use when writing or repairing the introduction and related-work framing for a The Economic Journal (EJ) manuscript — situating the contribution for a broad economics readership with author-date citations. Frames positioning and the intro arc; it does not run the empirics or build the model.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use ecj literature positioning for this task
   - Help me apply ecj literature positioning to my current project
 name_zh: "《The Economic Journal》文献定位"
+description_ar: "استخدمها عند كتابة أو إصلاح المقدمة وتأطير العمل ذي الصلة لمخطوطة The Economic Journal (EJ) — وضع الإسهام في سياق قرّاء اقتصاد واسعين باستشهادات مؤلف-تاريخ. تؤطّر الموقع وقوس المقدمة؛ ولا تجري التجارب أو تبني النموذج."
 description_zh: "为 The Economic Journal 稿件撰写或修复引言与文献综述：面向广泛经济学读者用作者-年份引用清楚定位贡献，梳理引言叙事弧线，让非本领域读者也能看出论文对话的是哪一支文献。"
 examples_zh:
   - "我的 EJ 论文引言像文献清单，帮我重写成能说清经济学贡献和定位的叙事"
   - "这篇稿子投 The Economic Journal，帮我检查引言和文献综述对广泛读者的可读性"
+examples_ar:
+  - "استخدم تحديد موقع أدبيات EJ لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع أدبيات EJ على مشروعي الحالي"
 ---
 
 # Literature Positioning & Introduction (ecj-literature-positioning)

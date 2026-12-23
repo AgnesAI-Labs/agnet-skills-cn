@@ -1,5 +1,6 @@
 ---
 name: "ajps-writing-style"
+name_ar: "أسلوب الكتابة AJPS"
 description: >-
   Use when drafting or polishing an American Journal of Political Science (AJPS) manuscript so it fits the word caps (Articles <= 10,000 words; Research Notes and Correspondence <= 4,000; abstract <= 150 words), follows the APSA Style Manual or Chicago 18th edition, and stays fully anonymized for double-blind review. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ajps writing style for this task
   - Help me apply ajps writing style to my current project
 name_zh: "《American Journal of Political Science》写作规范"
+description_ar: "يُستخدم عند صياغة أو صقل مخطوطة American Journal of Political Science (AJPS) لتتناسب مع حدود الكلمات (Articles ≤ 10,000 كلمة؛ Research Notes وCorrespondence ≤ 4,000؛ ملخص ≤ 150 كلمة)، وتتبع دليل أسلوب APSA أو شيكاغو الإصدار 18، وتبقى مجهولة الهوية بالكامل للمراجعة المزدوجة الإخفاء. يشدّ النثر والصيغة؛ ولا يختلق المحتوى."
 description_zh: "按 AJPS 字数上限（Article 不超过 1 万词、Research Note 与 Correspondence 不超过 4000 词、摘要不超过 150 词）、APSA 或 Chicago 第 18 版格式以及双盲匿名要求，打磨论文导言、贡献表述与行文。"
 examples_zh:
   - "我的 AJPS 稿件超了 1500 词，帮我删减但保留核心论证"
   - "帮我按 AJPS 的匿名化要求检查全文引用和致谢有没有暴露身份"
+examples_ar:
+  - "استخدم أسلوب الكتابة AJPS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AJPS على مشروعي الحالي"
 ---
 
 # Writing Style (ajps-writing-style)

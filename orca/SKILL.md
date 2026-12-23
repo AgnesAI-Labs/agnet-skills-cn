@@ -1,5 +1,6 @@
 ---
 name: orca
+name_ar: "Orca"
 description: >-
   Orca is an open-source desktop app that runs several coding agents (Claude
   Code, Codex, OpenCode and any other terminal agent) side by side, each in its
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - orca
   - git-worktree
@@ -24,11 +26,15 @@ examples:
   - Use orca for this task
   - Help me apply orca to my current project
 name_zh: "Orca 多智能体工作台"
+description_ar: "Orca تطبيق سطح مكتب مفتوح المصدر يشغّل عدة وكلاء برمجة (Claude Code وCodex وOpenCode وأي وكيل طرفي آخر) جنبًا إلى جنب، كل منهم في شجرة عمل git خاصة به، مع CLI واحد لأتمتته. استخدمه عندما يريد المستخدم التنافس بين الوكلاء على المهمة نفسها، أو تسليم العمل لوكيل آخر في شجرة عمل جديدة، أو قراءة طرفيات الوكلاء وتوجيهها، أو يقول «orca worktree» أو «تشغيل claude وcodex بالتوازي» أو «orca-ide» أو «إنشاء وكيل في شجرة عمل» أو «مقارنة مخرجات الوكلاء»."
 description_zh: >-
   Orca 是开源桌面应用，让 Claude Code、Codex、OpenCode 等终端编码智能体各自在独立 git worktree 中并行运行，并通过 CLI 脚本化管理 worktree、终端、diff 和智能体状态。
 examples_zh:
   - "用 Orca 让 Claude Code 和 Codex 在同一个 bug 上各跑一个 worktree，比较结果"
   - "帮我在新 worktree 里启动一个智能体处理这个旁支任务"
+examples_ar:
+  - "استخدم Orca لهذه المهمة"
+  - "ساعدني في تطبيق Orca على مشروعي الحالي"
 ---
 
 # Orca — run coding agents side by side in separate git worktrees

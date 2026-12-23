@@ -1,5 +1,6 @@
 ---
 name: "apsr-rebuttal"
+name_ar: "الرد على المحكمين في APSR"
 description: >-
   Use when writing the response to an American Political Science Review (APSR) revise-and-resubmit. APSR reserves R&R for papers close to publishable, and decisions weigh strong support from all or nearly all reviewers, so the response must convert each reviewer without alienating the editor. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use apsr rebuttal for this task
   - Help me apply apsr rebuttal to my current project
 name_zh: "《American Political Science Review》审稿回复"
+description_ar: "يُستخدم عند كتابة الرد على قرار مراجعة وإعادة تقديم في American Political Science Review (APSR). تحتفظ APSR بـ R&R للأوراق القريبة من النشر، وتعتمد القرارات على دعم قوي من جميع المحكمين أو معظمهم تقريبًا، لذا يجب أن يحوّل الرد كل محكم دون تنفير المحرر. يهيكل خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "针对《American Political Science Review》的修回（R&R）决定起草回复信：APSR 的修回取决于编辑裁量且需几乎所有审稿人支持，因此要逐条引用并回应每位审稿人、把编辑信当评分标准、化解审稿人之间的分歧。"
 examples_zh:
   - "APSR 给了 R&R，两位审稿人要求互相矛盾，帮我写能同时说服他们的逐条回复"
   - "收到 APSR 的 R&R，编辑信里最看重哪几点，回复信和给编辑的说明怎么组织？"
+examples_ar:
+  - "استخدم الرد على المحكمين في APSR لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين في APSR على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (apsr-rebuttal)

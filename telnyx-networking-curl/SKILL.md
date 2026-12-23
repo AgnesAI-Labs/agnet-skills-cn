@@ -1,5 +1,6 @@
 ---
 name: "telnyx-networking-curl"
+name_ar: "الشبكات — REST API (curl)"
 description: >-
   Configure private networks, WireGuard VPN gateways, internet gateways, and virtual cross connects. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - networking
@@ -16,10 +18,14 @@ examples:
   - Use telnyx networking curl for this task
   - Help me apply telnyx networking curl to my current project
 name_zh: "Telnyx 网络与 WireGuard 网关（cURL）"
+description_ar: "هيّئ الشبكات الخاصة، وبوابات WireGuard VPN، وبوابات الإنترنت، والتوصيلات المتقاطعة الافتراضية. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 cURL 调用 Telnyx REST API 配置私有网络、WireGuard VPN 网关、互联网网关和虚拟交叉连接（virtual cross connect），以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
   - "用 cURL 调用 REST API 创建一个私有网络并添加 WireGuard VPN 网关"
   - "用 cURL 调 REST API，配置到云厂商的虚拟交叉连接并检查私有网络网关状态"
+examples_ar:
+  - "استخدم الشبكات — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق الشبكات — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

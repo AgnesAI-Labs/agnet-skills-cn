@@ -1,5 +1,6 @@
 ---
 name: dependency-updater
+name_ar: "تحديث التبعيات"
 description: >-
   Audit project dependencies for outdated packages, security vulnerabilities,
   and breaking changes. Use when someone asks to "check for outdated packages",
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dependencies
   - npm
@@ -23,11 +25,15 @@ examples:
   - Use dependency updater for this task
   - Help me apply dependency updater to my current project
 name_zh: "依赖审计与升级"
+description_ar: "دقّق تبعيات المشروع بحثًا عن حزم قديمة وثغرات أمنية وتغييرات كاسرة. استخدمها عندما يطلب شخص «check for outdated packages» أو «audit dependencies» أو «find vulnerable dependencies» أو «plan dependency upgrades» أو «detect breaking changes» أو «update npm packages safely». تحلّل package.json وملفات القفل، وتقارن سجلات التغيير، وتنتج خطط ترقية مرتّبة."
 description_zh: >-
   审计项目依赖中的过期包、安全漏洞和破坏性变更，分析 package.json、lock 文件、requirements.txt 或 go.mod，交叉核对更新日志并生成按风险排序的升级计划。
 examples_zh:
   - "帮我检查这个项目的 npm 依赖有没有过期包和高危漏洞。"
   - "整理一份依赖升级计划，标出哪些主版本升级有破坏性变更。"
+examples_ar:
+  - "استخدم تحديث التبعيات لهذه المهمة"
+  - "ساعدني في تطبيق تحديث التبعيات على مشروعي الحالي"
 ---
 
 # Dependency Updater

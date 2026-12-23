@@ -1,5 +1,6 @@
 ---
 name: moneyprinterturbo
+name_ar: "MoneyPrinterTurbo"
 description: >-
   MoneyPrinterTurbo turns a topic or keyword into a finished short video: it
   writes the script, picks stock footage, adds a voiceover, subtitles and
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - video-generation
   - short-video
@@ -24,11 +26,15 @@ examples:
   - Use moneyprinterturbo for this task
   - Help me apply moneyprinterturbo to my current project
 name_zh: "MoneyPrinterTurbo 短视频生成"
+description_ar: "يحوّل MoneyPrinterTurbo موضوعًا أو كلمة مفتاحية إلى فيديو قصير مكتمل: يكتب النص، ويختار لقطات مخزنة، ويضيف تعليقًا صوتيًا وترجمات وموسيقى خلفية، ويصيّر مقطعًا بدقة HD. استخدمه عند الطلب مثل «أنشئ فيديو قصيرًا من موضوع» أو «اصنع YouTube Shorts أو TikTok بلا وجه» أو «أنتج فيديوهات دفعة من قائمة مواضيع» أو «شغّل MoneyPrinterTurbo» أو «استدعِ API لإنشاء فيديو». يغطي تثبيت pip وDocker وconfig.toml وmpt CLI مع بيانات دفعية وREST API."
 description_zh: >-
   根据主题或关键词自动生成短视频，自动撰写脚本、挑选素材、合成配音字幕和背景音乐并渲染高清成片，支持 pip 和 Docker 安装、CLI 批量模式与 REST API。
 examples_zh:
   - "用 MoneyPrinterTurbo 按这个主题生成一条竖屏 9:16 的 YouTube Shorts"
   - "把这周的十个选题写成批量清单，先出脚本再批量渲染短视频"
+examples_ar:
+  - "استخدم MoneyPrinterTurbo لهذه المهمة"
+  - "ساعدني في تطبيق MoneyPrinterTurbo على مشروعي الحالي"
 ---
 
 # MoneyPrinterTurbo — topic in, finished short video out

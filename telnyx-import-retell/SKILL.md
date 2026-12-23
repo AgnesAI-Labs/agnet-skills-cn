@@ -1,5 +1,6 @@
 ---
 name: "telnyx-import-retell"
+name_ar: "استيراد وكلاء Retell"
 description: >-
   Import Retell AI agents into Telnyx — both single-prompt and multi-prompt configurations. Preserves instructions, voice settings, tools, and call analysis. Supports all SDK languages.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - import
@@ -16,10 +18,14 @@ examples:
   - Use telnyx import retell for this task
   - Help me apply telnyx import retell to my current project
 name_zh: "Telnyx 导入 Retell 智能体"
+description_ar: "استورد وكلاء Retell AI إلى Telnyx — بإعدادات المطالبة الواحدة والمطالبات المتعددة. يحافظ على التعليمات وإعدادات الصوت والأدوات وتحليل المكالمات. يدعم جميع لغات SDK."
 description_zh: "将 Retell AI 智能体导入 Telnyx，单提示词和多提示词配置都支持，保留指令、语音设置、工具与通话分析，提供多种 SDK 语言的导入步骤。"
 examples_zh:
   - "把 Retell 上的单提示词智能体迁移到 Telnyx"
   - "用 Telnyx API 导入我的 Retell 多提示词配置并验证"
+examples_ar:
+  - "استخدم استيراد وكلاء Retell لهذه المهمة"
+  - "ساعدني في تطبيق استيراد وكلاء Retell على مشروعي الحالي"
 ---
 
 # Import Retell Agents into Telnyx

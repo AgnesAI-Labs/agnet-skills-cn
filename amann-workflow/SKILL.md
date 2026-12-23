@@ -1,5 +1,6 @@
 ---
 name: "amann-workflow"
+name_ar: "سير عمل Annals"
 description: >-
   Use when deciding which amann-* sub-skill to invoke next, or when sequencing a comprehensive review article from topic selection through revision for an Academy of Management Annals (Annals) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use amann workflow for this task
   - Help me apply amann workflow to my current project
 name_zh: "《Academy of Management Annals》投稿流程"
+description_ar: "يُستخدم عند تقرير أي مهارة فرعية amann-* تستدعيها تاليًا، أو عند تسلسل مقالة مراجعة شاملة من اختيار الموضوع حتى المراجعة لتقديم إلى Academy of Management Annals (Annals). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "管理学会年鉴综述写作的总路由，指导从选题、提案、文献综合、框架搭建到修改的 amann-* 子技能调用顺序，不乱替具体技能。"
 examples_zh:
   - "我要写一篇投 Annals 的整合性综述，从选题到最后修改该怎么排步骤"
   - "Annals 综述卡在证据整理阶段，下一步该切到哪个子技能"
+examples_ar:
+  - "استخدم سير عمل Annals لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Annals على مشروعي الحالي"
 ---
 
 # Annals Workflow Router (amann-workflow)

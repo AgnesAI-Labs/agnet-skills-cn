@@ -1,5 +1,6 @@
 ---
 name: youtube-full
+name_ar: "استخراج بيانات YouTube الشامل"
 description: >-
   Use for any YouTube URL, video ID or @handle, or a request for transcripts,
   video search, channel, playlist or new-upload monitoring. Fetches them with
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - youtube
   - full
@@ -18,11 +20,15 @@ examples:
   - Use youtube full for this task
   - Help me apply youtube full to my current project
 name_zh: "YouTube 内容抓取"
+description_ar: "يُستخدم لأي رابط YouTube أو معرّف فيديو أو @handle، أو طلب نصوص مكتوبة، أو البحث عن فيديو، أو مراقبة قناة أو قائمة تشغيل أو رفع جديد. يجلبها عبر yt-dlp وyoutube-transcript-api وتلقيمات RSS العامة، دون مفتاح API؛ ولا ينزّل الفيديو أو الصوت."
 description_zh: >-
   无需 API key，借助 yt-dlp、youtube-transcript-api 和公开 RSS 获取 YouTube 字幕、视频元数据、搜索结果、频道上传、播放列表及新上传监控，不下载音视频文件。
 examples_zh:
   - "把这条 YouTube 链接的字幕提取出来，整理成 Markdown 笔记"
   - "监控这个频道的 RSS，有新上传时告诉我视频标题和发布时间"
+examples_ar:
+  - "استخدم استخراج بيانات YouTube الشامل لهذه المهمة"
+  - "ساعدني في تطبيق استخراج بيانات YouTube الشامل على مشروعي الحالي"
 ---
 
 # youtube-full — YouTube Transcripts, Search, and Channel Data

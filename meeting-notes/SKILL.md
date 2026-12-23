@@ -5,10 +5,17 @@ description_zh: 整理会议纪要，提取决议与行动项
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+description_ar: "حوّل تسجيل الاجتماع إلى محضر، واستخرج القرارات وبنود العمل."
+name_ar: "محضر الاجتماعات"
+category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 把这段会议录音整理成纪要
   - 提取这次会议的决议和待办
   - 帮我写一份会议纪要
+examples_ar:
+  - "حوّل تسجيل هذا الاجتماع إلى محضر"
+  - "استخرج قرارات هذا الاجتماع وبنود العمل"
+  - "اكتب محضر هذا الاجتماع"
 examples:
   - Turn this meeting recording into notes
   - Extract decisions and action items

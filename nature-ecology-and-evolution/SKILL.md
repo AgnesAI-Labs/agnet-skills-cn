@@ -1,5 +1,6 @@
 ---
 name: "nature-ecology-and-evolution"
+name_ar: "Nature Ecology & Evolution"
 description: >-
   Use when targeting Nature Ecology & Evolution (Nat Ecol Evol) or deciding whether an ecology or evolutionary biology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - ecology
@@ -16,10 +18,14 @@ examples:
   - Use nature ecology and evolution for this task
   - Help me apply nature ecology and evolution to my current project
 name_zh: "《Nature Ecology & Evolution》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Ecology & Evolution (Nat Ecol Evol) أو تقرير ما إذا كانت مخطوطة بيئة أو أحياء تطورية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "生态学或进化生物学稿件能否投 Nature Ecology & Evolution：强调重塑领域认识的观念突破而非增量实证，要求结论在焦点系统或类群之外同样有意义，并核对证据与初筛风险。"
 examples_zh:
   - "我这篇系统发育研究投 Nature Ecology & Evolution 够不够概念突破？"
   - "按该刊要求检查生态学论文的意义阐述和证据强度"
+examples_ar:
+  - "استخدم Nature Ecology & Evolution لهذه المهمة"
+  - "ساعدني في تطبيق Nature Ecology & Evolution على مشروعي الحالي"
 ---
 
 # Nature Ecology & Evolution (nature-ecology-and-evolution)

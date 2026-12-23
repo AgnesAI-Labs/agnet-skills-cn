@@ -1,5 +1,6 @@
 ---
 name: "jse-tju-writing-tables-figures"
+name_ar: "الكتابة والجداول والأشكال في JSE-TJU"
 description: >-
   Use when drafting or formatting the title, bilingual abstracts and keywords, equations, symbols, figures, tables, references, funding and author information, appendix, proofs, and overall structure for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), while separating current official requirements from writing advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -17,10 +19,14 @@ examples:
   - Use jse tju writing tables figures for this task
   - Help me apply jse tju writing tables figures to my current project
 name_zh: "《系统工程学报》写作与图表"
+description_ar: "استخدم هذه المهارة عند صياغة أو تنسيق العنوان، والملخصات والكلمات المفتاحية الثنائية اللغة، والمعادلات، والرموز، والأشكال، والجداول، والمراجع، ومعلومات التمويل والمؤلف، والملحق، والبراهين، والبنية العامة لمجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، مع فصل المتطلبات الرسمية الحالية عن نصائح الكتابة."
 description_zh: "按《系统工程学报》体例整理题名、中英文摘要与关键词、公式符号、图表、参考文献、基金与作者信息、附录和证明，并区分官网现行要求与写作建议。"
 examples_zh:
   - "帮我把《系统工程学报》稿件的中英文摘要、关键词和公式体例统一"
   - "投稿前帮我检查图表格式、参考文献和附录是否符合本刊模板"
+examples_ar:
+  - "استخدم الكتابة والجداول والأشكال في JSE-TJU لهذه المهمة"
+  - "ساعدني في تطبيق الكتابة والجداول والأشكال في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》写作、图表与公式（jse-tju-writing-tables-figures）

@@ -1,17 +1,23 @@
 ---
 name: wiki-architect
+name_ar: "مهندس الويكي"
 name_zh: "Wiki 架构规划"
+description_ar: "يحلل مستودعات الشيفرة ويولّد هياكل توثيق هرمية مع أدلة الإعداد والتأهيل. يُستخدم عندما يريد المستخدم إنشاء ويكي، أو توليد توثيق، أو رسم خريطة هيكل قاعدة شيفرة، أو فهم بنية مشروع على مستوى عالٍ."
 description: "Analyzes code repositories and generates hierarchical documentation structures with onboarding guides. Use when the user wants to create a wiki, generate documentation, map a codebase structure, or understand a project's architecture at a high level."
 description_zh: "分析代码仓库生成层级化文档结构与入门指南：wiki 目录、代码库结构映射与高层架构理解。要给项目建 wiki 或梳理文档结构时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Create a wiki structure for this repo"
   - "Map the architecture into docs"
 examples_zh:
   - "给这个仓库规划一套 wiki 结构"
   - "把架构梳理进文档"
+examples_ar:
+  - "أنشئ هيكل ويكي لهذا المستودع"
+  - "ارسم خريطة البنية في التوثيق"
 author: Microsoft
 version: 1.0.0
 tags:

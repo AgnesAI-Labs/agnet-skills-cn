@@ -1,5 +1,6 @@
 ---
 name: "performing-packet-injection-attack"
+name_ar: "حقن الحزم"
 description: >-
   'Crafts and injects custom network packets using Scapy, hping3, and Nemesis during authorized security assessments to test firewall rules, IDS detection, protocol handling, and network stack resilience against malformed and spoofed traffic. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - packet
   - injection
@@ -16,10 +18,14 @@ examples:
   - Use performing packet injection attack for this task
   - Help me apply performing packet injection attack to my current project
 name_zh: "数据包注入攻击测试"
+description_ar: "يصيغ ويحقن حزم شبكة مخصصة باستخدام Scapy وhping3 وNemesis أثناء تقييمات أمنية مصرّح بها لاختبار قواعد جدار الحماية واكتشاف IDS ومعالجة البروتوكولات ومرونة مكدس الشبكة ضد الحركة المشوّهة والمنتحلة."
 description_zh: "在授权安全评估中使用 Scapy、hping3 和 Nemesis 构造并注入自定义网络数据包，测试防火墙规则、IDS 检测、协议解析和网络栈对畸形及伪造流量的容错能力。"
 examples_zh:
   - "用 Scapy 构造带特定标志位和伪造源地址的包，测试我们的防火墙规则和反欺骗控制"
   - "注入一批畸形分片包，看看 IDS 能不能检测到并评估协议栈健壮性"
+examples_ar:
+  - "استخدم حقن الحزم لهذه المهمة"
+  - "ساعدني في تطبيق حقن الحزم على مشروعي الحالي"
 ---
 # Performing Packet Injection Attack
 

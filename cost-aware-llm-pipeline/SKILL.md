@@ -1,17 +1,23 @@
 ---
 name: cost-aware-llm-pipeline
+name_ar: "خط أنابيب LLM واعٍ بالتكلفة"
 name_zh: "LLM 成本优化管道"
+description_ar: "أنماط تحسين تكلفة استخدام LLM API — توجيه النماذج حسب تعقيد المهمة، وتتبع الميزانية، ومنطق إعادة المحاولة، والتخزين المؤقت للمطالبات."
 description: LLM APIの使用量のコスト最適化パターン — タスクの複雑さによるモデルルーティング、予算追跡、リトライロジック、プロンプトキャッシング。
 description_zh: "LLM API 用量的成本优化模式：按任务复杂度做模型路由、预算追踪、重试逻辑与提示词缓存，组成可控成本不降质量的管道。构建调用 LLM API 的应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Route simple tasks to cheaper models"
   - "Add prompt caching to our pipeline"
 examples_zh:
   - "把简单任务路由到便宜模型"
   - "给我们的管道加提示词缓存"
+examples_ar:
+  - "وجّه المهام البسيطة إلى نماذج أرخص"
+  - "أضف التخزين المؤقت للمطالبات إلى خط أنابيبنا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

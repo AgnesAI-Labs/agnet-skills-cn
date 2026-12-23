@@ -1,5 +1,6 @@
 ---
 name: "poq-data-analysis"
+name_ar: "تحليل البيانات لمجلة POQ"
 description: >-
   Use when executing and reporting the analysis for a Public Opinion Quarterly (POQ) manuscript so it survives expert, double-blind review — design-based inference that respects survey weights, strata, and clusters, honest uncertainty, robustness, and reproducibility. POQ verifies that code reproduces every table and figure. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - data
@@ -16,10 +18,14 @@ examples:
   - Use poq data analysis for this task
   - Help me apply poq data analysis to my current project
 name_zh: "《Public Opinion Quarterly》数据分析"
+description_ar: "استخدمها عند تنفيذ والإبلاغ عن التحليل لمخطوطة Public Opinion Quarterly (POQ) بحيث تصمد أمام مراجعة خبيرة مزدوجة التعمية — استدلال قائم على التصميم يحترم أوزان المسح والطبقات والعناقيد، وعدم يقين صادق، ومتانة، وقابلية تكرار. تتحقق POQ من أن الكود يعيد إنتاج كل جدول وشكل. توجّه معايير التحليل؛ ولا تختلق النتائج."
 description_zh: "《Public Opinion Quarterly》（POQ）稿件的分析执行与报告：采用尊重抽样权重、分层和聚类的基于设计推断，诚实报告不确定性、稳健性与可复现性，并保证代码能精确复现每张表和图。"
 examples_zh:
   - "帮我按 POQ 要求检查回归的标准误有没有考虑抽样权重和聚类"
   - "POQ 要求代码精确复现所有图表，帮我整理分析代码和结果对照"
+examples_ar:
+  - "استخدم تحليل البيانات لمجلة POQ لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات لمجلة POQ على مشروعي الحالي"
 ---
 
 # Data Analysis (poq-data-analysis)

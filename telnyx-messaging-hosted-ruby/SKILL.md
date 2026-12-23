@@ -1,5 +1,6 @@
 ---
 name: "telnyx-messaging-hosted-ruby"
+name_ar: "المراسلة المستضافة — Ruby SDK"
 description: >-
   Set up hosted SMS numbers, toll-free verification, and RCS messaging. Use when migrating numbers or enabling rich messaging features. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -17,10 +19,14 @@ examples:
   - Use telnyx messaging hosted ruby for this task
   - Help me apply telnyx messaging hosted ruby to my current project
 name_zh: "Telnyx 托管短信与 RCS 消息（Ruby）"
+description_ar: "أعدّ أرقام SMS المستضافة، والتحقق من الأرقام المجانية، ومراسلة RCS. استخدمه عند ترحيل الأرقام أو تفعيل ميزات المراسلة الغنية. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Telnyx Ruby SDK 示例，配置托管短信（hosted SMS）号码、免费号码验证（toll-free verification）和 RCS 富消息，适用于号码迁移或开通富媒体消息，说明 API Key 读取与错误处理方式。"
 examples_zh:
   - "用 Ruby SDK，帮我把现有托管短信号码迁到 Telnyx 并提交免费号码验证"
   - "用 Ruby SDK 开通 RCS 富消息并查看托管短信号码配置"
+examples_ar:
+  - "استخدم المراسلة المستضافة — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق المراسلة المستضافة — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

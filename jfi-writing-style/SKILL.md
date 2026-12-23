@@ -1,5 +1,6 @@
 ---
 name: "jfi-writing-style"
+name_ar: "أسلوب الكتابة — JFI"
 description: >-
   Use when revising a Journal of Financial Intermediation (JFI) manuscript for the journal's house conventions — numbered sections, author–date Elsevier referencing, a concise stand-alone abstract, specialist intermediation vocabulary, and prose that explains the mechanism before the specifications. It edits for style; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jfi writing style for this task
   - Help me apply jfi writing style to my current project
 name_zh: "《Journal of Financial Intermediation》写作规范"
+description_ar: "استخدمها عند مراجعة مخطوطة Journal of Financial Intermediation (JFI) وفق اصطلاحات المجلة — أقسام مرقمة، ومراجع Elsevier بالمؤلف-التاريخ، وملخص موجز مستقل، ومفردات وساطة تخصصية، ونص يشرح الآلية قبل المواصفات. تحرر للأسلوب؛ ولا تختلق المحتوى."
 description_zh: "按《Journal of Financial Intermediation》（JFI）的馆内惯例修改稿件：编号章节、Elsevier 著者-年份引用、简洁的独立摘要、中介领域的专业词汇，并先讲清机制再写模型设定。"
 examples_zh:
   - "帮我把 JFI 稿件改成编号章节并统一成 Elsevier 的作者-年份引用格式"
   - "我的摘要写得像方法说明，怎么改成像样的独立摘要？"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JFI لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JFI على مشروعي الحالي"
 ---
 
 # Writing Style (jfi-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-verify-go"
+name_ar: "التحقق — Go SDK"
 description: >-
   Look up phone number information (carrier, type, caller name) and verify users via SMS/voice OTP. Use for phone verification and data enrichment. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - verify
@@ -16,10 +18,14 @@ examples:
   - Use telnyx verify go for this task
   - Help me apply telnyx verify go to my current project
 name_zh: "Telnyx 号码查询与验证（Go）"
+description_ar: "ابحث عن معلومات رقم الهاتف (المشغّل، والنوع، واسم المتصل) وتحقق من المستخدمين عبر OTP بـ SMS/الصوت. استخدمه للتحقق من الهاتف وإثراء البيانات. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "在 Go 服务里通过 SDK 查询电话号码的运营商、类型和主叫姓名，或发起短信/语音 OTP 验证流程，实现注册核验与号码数据补全。"
 examples_zh:
   - "Go 里调用 Telnyx 查号码类型和运营商"
   - "用 Go SDK 发短信 OTP 并核验用户提交的验证码"
+examples_ar:
+  - "استخدم التحقق — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق التحقق — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

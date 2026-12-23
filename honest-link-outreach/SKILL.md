@@ -1,5 +1,6 @@
 ---
 name: honest-link-outreach
+name_ar: "التواصل الصادق للروابط"
 description: >-
   Generate a vetted backlink outreach batch (`seo/outreach-batch-YYYY-MM-DD.md`)
   with a SEND/CUT prospect table, ranking target URLs, and structurally varied
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - honest
   - link
@@ -21,11 +23,15 @@ examples:
   - Use honest link outreach for this task
   - Help me apply honest link outreach to my current project
 name_zh: "外链拓展邮件"
+description_ar: "أنشئ دفعة تواصل مدققة للروابط الخلفية (`seo/outreach-batch-YYYY-MM-DD.md`) بجدول عملاء محتملين SEND/CUT وترتيب عناوين URL المستهدفة ومسودات بريد نصي متنوعة هيكليًا للشركاء والعملاء ومؤلفي المدونات المتخصصة. استخدمه عند كتابة رسائل بناء الروابط، أو طلب روابط خلفية من شركاء التكامل أو العملاء، أو الترويج لقوائم أو أدلة مصنفة، أو تدقيق قائمة تواصل بحثًا عن عملاء محتملين ضعفاء."
 description_zh: >-
   生成经过筛选的外链拓展批次（seo/outreach-batch-日期.md），包含 SEND/CUT 名单、目标排名页 URL 和结构多样的纯文本邮件草稿，用于向合作伙伴、客户和垂类博主争取外链。
 examples_zh:
   - "帮我为这个 SEO 项目起草一批发给集成合作伙伴的外链拓展邮件"
   - "审查这份外链名单，去掉流量太低的页面并写三封不同结构的邮件"
+examples_ar:
+  - "استخدم التواصل الصادق للروابط لهذه المهمة"
+  - "ساعدني في تطبيق التواصل الصادق للروابط على مشروعي الحالي"
 ---
 
 # Honest link outreach

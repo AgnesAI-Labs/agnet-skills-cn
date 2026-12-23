@@ -1,5 +1,6 @@
 ---
 name: "ijcai-author-response"
+name_ar: "رد المؤلف على IJCAI"
 description: >-
   Use when drafting IJCAI or IJCAI-ECAI author responses under the official one-page template, concise-response guidance, no-new-results constraints, code-link restrictions, factual-error triage, pressing-question triage, and confidential unethical-review channel.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - author
@@ -16,10 +18,14 @@ examples:
   - Use ijcai author response for this task
   - Help me apply ijcai author response to my current project
 name_zh: "IJCAI 审稿回复"
+description_ar: "استخدمه عند صياغة ردود مؤلف IJCAI أو IJCAI-ECAI ضمن القالب الرسمي المكون من صفحة واحدة، وإرشادات الرد المكثف، وقيود عدم وجود نتائج جديدة، وقيود روابط الكود، وفرز الأخطاء الواقعية، وفرز الأسئلة الملحة، والقناة السرية للمراجعة غير الأخلاقية."
 description_zh: "按 IJCAI 或 IJCAI-ECAI 官方一页模板起草作者回复：保持简洁、不报新结果、遵守代码链接限制，对事实错误和关键问题分诊，并通过保密渠道反映不端评审意见。"
 examples_zh:
   - "收到 IJCAI 评审意见，帮我把要回答的关键问题挑出来写成一页回复"
   - "审稿人明显没看懂我的方法，作者回复里该怎么纠错又不超一页？"
+examples_ar:
+  - "استخدم رد المؤلف على IJCAI لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف على IJCAI على مشروعي الحالي"
 ---
 
 # IJCAI Author Response

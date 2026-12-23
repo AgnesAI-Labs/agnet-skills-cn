@@ -1,5 +1,6 @@
 ---
 name: "benchmarking-kubernetes-with-kube-bench"
+name_ar: "قياس Kubernetes باستخدام kube-bench"
 description: >-
   Installs and runs the kube-bench tool against a Kubernetes cluster as a Job, DaemonSet, or standalone binary, selecting the correct benchmark version and targets (control plane, etcd, kubelet, worker nodes) and emitting JSON or JUnit output for pipelines. Use when setting kube-bench up for the first time, choosing which benchmark version and node targets to run, wiring it into CI, or troubleshooting skipped or misdetected checks. Keywords: kube-bench, DaemonSet, --benchmark, --targets, JSON output, JUnit, CI integration. Do not use for interpreting the findings or producing an audit report - use performing-kubernetes-cis-benchmark-with-kube-bench.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - benchmarking
   - kubernetes
@@ -17,10 +19,14 @@ examples:
   - Use benchmarking kubernetes with kube bench for this task
   - Help me apply benchmarking kubernetes with kube bench to my current project
 name_zh: "kube-bench Kubernetes 合规检测"
+description_ar: "يثبّت أداة kube-bench ويشغّلها على مجموعة Kubernetes كـ Job أو DaemonSet أو ملف تنفيذي مستقل، مع اختيار إصدار القياس الصحيح والأهداف (control plane، etcd، kubelet، عُقد العمال) وإخراج JSON أو JUnit لخطوط الأنابيب. تُستخدم عند إعداد kube-bench لأول مرة، أو اختيار إصدار القياس وأهداف العُقد، أو دمجه في CI، أو استكشاف فحوصات متخطاة أو خاطئة الكشف. الكلمات المفتاحية: kube-bench، DaemonSet، --benchmark، --targets، JSON output، JUnit، CI integration. لا تُستخدم لتفسير النتائج أو إنتاج تقرير تدقيق — استخدم performing-kubernetes-cis-benchmark-with-kube-bench."
 description_zh: "以 Job、DaemonSet 或独立二进制方式安装运行 kube-bench 对照 CIS Kubernetes Benchmark 检查集群，选择正确的基准版本和目标（控制面、etcd、kubelet、工作节点），输出 JSON 或 JUnit 结果接入流水线并排查被跳过或误判的检查项。"
 examples_zh:
   - "把 kube-bench 以 DaemonSet 部署到集群，对控制面和 kubelet 跑 CIS 检查并导出 JSON"
   - "kube-bench 里 etcd 相关检查全被跳过了，帮我排查基准版本和 targets 配置"
+examples_ar:
+  - "استخدم قياس Kubernetes باستخدام kube-bench لهذه المهمة"
+  - "ساعدني في تطبيق قياس Kubernetes باستخدام kube-bench على مشروعي الحالي"
 ---
 # Benchmarking Kubernetes with kube-bench
 

@@ -1,5 +1,6 @@
 ---
 name: "jcf-rebuttal"
+name_ar: "الرد على المحكمين — JCF"
 description: >-
   Use when preparing a revise-and-resubmit response for the Journal of Corporate Finance (JCF) — a point-by-point reply to two-or-more single-anonymized reviewers and the handling editor, reconciling divergent demands without over-claiming. It structures the response letter and revision plan; it does not run new analysis on its own.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jcf rebuttal for this task
   - Help me apply jcf rebuttal to my current project
 name_zh: "《Journal of Corporate Finance》审稿回复"
+description_ar: "استخدمها عند إعداد رد على مراجعة وإعادة تقديم لـ Journal of Corporate Finance (JCF) — رد نقطة بنقطة لمراجعين اثنين أو أكثر أحاديي التعمية والمحرر المسؤول، مع التوفيق بين المطالب المتباينة دون مبالغة في الادعاء. تنظم خطاب الرد وخطة المراجعة؛ ولا تجري تحليلًا جديدًا بمفردها."
 description_zh: "针对 Journal of Corporate Finance 的返修，起草发给至少两位单匿名审稿人和责任编辑的逐条回复信与修回计划，协调彼此冲突的修改要求，避免过度承诺或夸大结论。"
 examples_zh:
   - "JCF 的返修意见里两个审稿人要求完全不同的检验，帮我起草回复信并列出修回计划"
   - "收到 Journal of Corporate Finance 的小修，逐条回复该怎么写才不显得在应付？"
+examples_ar:
+  - "استخدم الرد على المحكمين — JCF لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JCF على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jcf-rebuttal)

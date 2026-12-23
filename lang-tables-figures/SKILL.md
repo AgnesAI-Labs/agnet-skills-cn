@@ -1,5 +1,6 @@
 ---
 name: "lang-tables-figures"
+name_ar: "الجداول والأشكال في مجلة Language"
 description: >-
   Use when preparing the exhibits of a Language (LSA) manuscript — numbered examples, Leipzig-convention interlinear glosses, IPA transcription, tableaux/trees, and quantitative tables and figures. Language has specific conventions for linguistic examples that reviewers and typesetters enforce. Prepares exhibits; it does not generate data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use lang tables figures for this task
   - Help me apply lang tables figures to my current project
 name_zh: "《Language》图表制作"
+description_ar: "استخدم هذه المهارة عند إعداد معروضات مخطوطة في مجلة Language التابعة لجمعية LSA — الأمثلة المرقّمة، والشرح بين السطور وفق اصطلاح Leipzig، والنسخ الصوتي IPA، واللوحات/الأشجار، والجداول والأشكال الكمية. لدى Language اصطلاحات خاصة بالأمثلة اللغوية يفرضها المحكّمون والمنسّقون. تجهّز المعروضات؛ ولا تولّد البيانات."
 description_zh: "按《Language》的体例准备语言学展示项，包括编号例句、莱比锡惯例的逐语素标注、IPA 转写、句法树与优选论候选表、数量表格和图形，帮助稿件顺利通过双盲评审与排版。"
 examples_zh:
   - "帮我按 Language 风格排版例句的莱比锡标注和 IPA 转写"
   - "我的音系论文有表格式候选集和数量图，帮我检查格式符合体例吗"
+examples_ar:
+  - "استخدم الجداول والأشكال في مجلة Language لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في مجلة Language على مشروعي الحالي"
 ---
 
 # Examples, Tables & Figures (lang-tables-figures)

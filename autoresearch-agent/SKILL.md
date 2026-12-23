@@ -1,5 +1,6 @@
 ---
 name: autoresearch-agent
+name_ar: "وكيل البحث الآلي"
 description: >-
   Make a file measurably better by trial: faster code, smaller bundle, higher
   pass rate or prompt score. Use whenever the user wants something optimized
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - autoresearch
   - agent
@@ -18,11 +20,15 @@ examples:
   - Use autoresearch agent for this task
   - Help me apply autoresearch agent to my current project
 name_zh: "指标驱动自动调优"
+description_ar: "يجعل ملفًا أفضل بشكل قابل للقياس عبر المحاولة: كود أسرع أو حزمة أصغر أو معدل نجاح أعلى أو درجة مطالبة أعلى. يُستخدم كلما أراد المستخدم تحسين شيء مقابل مقياس، قبل الضبط اليدوي؛ يكرر التعديلات ويبقي المكاسب ويعيد الخسائر. يحتاج إلى أمر تقييم."
 description_zh: >-
   受 Karpathy autoresearch 启发的自主实验循环，围绕评估指标反复修改文件、保留改进并回退失败，用于优化代码速度、包体积、通过率或提示词得分。
 examples_zh:
   - "帮我不断调整这个模块，把打包体积降到 200KB 以下"
   - "有个测试通过率可以继续提升，帮我跑实验循环优化到 95%"
+examples_ar:
+  - "استخدم وكيل البحث الآلي لهذه المهمة"
+  - "ساعدني في تطبيق وكيل البحث الآلي على مشروعي الحالي"
 ---
 
 # Autoresearch Agent

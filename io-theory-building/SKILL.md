@@ -1,5 +1,6 @@
 ---
 name: "io-theory-building"
+name_ar: "بناء النظرية لمجلة IO"
 description: >-
   Use when building the theoretical argument of an International Organization (IO) manuscript into a generalizable theory of international politics — whether rationalist/formal (bargaining, signaling, delegation, cooperation), constructivist/ideational, or empirical with explicit international mechanisms. IO rewards a portable IR theory over a bare finding. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - io
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use io theory building for this task
   - Help me apply io theory building to my current project
 name_zh: "《International Organization》理论构建"
+description_ar: "استخدم عند تحويل الحجة النظرية لمخطوطة International Organization (IO) إلى نظرية قابلة للتعميم في السياسة الدولية — سواء أكانت عقلانية/شكلية (المساومة، الإشارة، التفويض، التعاون) أو بنائية/فكرية أو تجريبية بآليات دولية صريحة. تكافئ IO النظرية IR القابلة للنقل بدل نتيجة مجردة. ينظم الحجة؛ ولا يشغّل التحليلات."
 description_zh: "把 International Organization 稿件的论证提升为可推广的国际政治理论：无论是理性主义或形式模型（讨价还价、信号、授权、合作）、建构主义或观念路径，还是带明确国际机制的实证研究，都需要显式机制、范围条件和可观测含义。"
 examples_zh:
   - "我的实证结果很强，但 IO 审稿人说是 ad hoc，帮我提炼可推广的国际关系理论"
   - "帮我把这篇关于国际合作的论文写成带范围和机制的形式理论论证"
+examples_ar:
+  - "استخدم بناء النظرية لمجلة IO لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية لمجلة IO على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (io-theory-building)

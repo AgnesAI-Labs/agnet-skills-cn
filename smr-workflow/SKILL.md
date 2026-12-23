@@ -1,5 +1,6 @@
 ---
 name: "smr-workflow"
+name_ar: "سير عمل SMR"
 description: >-
   Use when sequencing a Sociological Methods & Research (SMR) manuscript from method-contribution fit through derivation and properties, Monte Carlo simulation, real-data empirical illustration, released software, ScholarOne submission, double-anonymized review, and rebuttal. Routes to the right SMR skill; does not itself draft sections.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use smr workflow for this task
   - Help me apply smr workflow to my current project
 name_zh: "《Sociological Methods & Research》项目流程"
+description_ar: "استخدمه عند ترتيب مخطوطة Sociological Methods & Research (SMR) من ملاءمة المساهمة المنهجية عبر الاشتقاق والخصائص، والمحاكاة المونت كارلو، والتوضيح التجريبي بالبيانات الحقيقية، والبرمجيات المنشورة، والتقديم عبر ScholarOne، والمراجعة مزدوجة إخفاء الهوية، والرد. يوجّه إلى مهارة SMR المناسبة؛ ولا يصوغ الأقسام بنفسه."
 description_zh: "串起 SMR 稿件从方法贡献匹配、推导与性质、蒙特卡洛模拟、实证示例、软件发布到 ScholarOne 投稿、双匿名评审和回复的全流程，根据当前阶段路由到对应 smr-* 技能。"
 examples_zh:
   - "我要投 SMR，帮我排一下从选题到回复的完整流程"
   - "SMR 稿件现在卡在模拟这一步，接下来该用哪个子技能"
+examples_ar:
+  - "استخدم سير عمل SMR لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل SMR على مشروعي الحالي"
 ---
 
 # SMR Workflow

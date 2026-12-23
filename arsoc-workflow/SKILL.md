@@ -1,5 +1,6 @@
 ---
 name: "arsoc-workflow"
+name_ar: "سير عمل ARSoc"
 description: >-
   Use when deciding which arsoc-* sub-skill to invoke next, or when sequencing an invited review article from topic through revision for an Annual Review of Sociology (ARSoc) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use arsoc workflow for this task
   - Help me apply arsoc workflow to my current project
 name_zh: "《Annual Review of Sociology》投稿流程"
+description_ar: "يُستخدم عند تحديد أي مهارة فرعية arsoc-* تستدعيها تاليًا، أو عند ترتيب مقال مراجعة مدعو من الموضوع حتى المراجعة لمخطوطة Annual Review of Sociology (ARSoc). يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "《Annual Review of Sociology》约稿综述的项目流程路由，按阶段（选题、争取约稿、读文献、搭框架、全面平衡、写作、交付、修订）指引该调用哪个 arsoc-* 子技能。"
 examples_zh:
   - "刚开始准备社会学年度评论的综述，整个流程该从哪个技能开始？"
   - "社会学年度评论综述写到一半不确定下一步用哪个技能，帮我导航一下"
+examples_ar:
+  - "استخدم سير عمل ARSoc لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ARSoc على مشروعي الحالي"
 ---
 
 # ARSoc Workflow Router (arsoc-workflow)

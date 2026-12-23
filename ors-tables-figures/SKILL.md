@@ -1,5 +1,6 @@
 ---
 name: "ors-tables-figures"
+name_ar: "جداول وأشكال ORS"
 description: >-
   Use when building the exhibits for an Operations Research (OR) manuscript — theorem/assumption layout, comparison tables against prior work, computational-results tables, and convergence/scaling plots in INFORMS house style. Lays out exhibits; it does not generate the numbers (ors-data-analysis) or prove the results (ors-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use ors tables figures for this task
   - Help me apply ors tables figures to my current project
 name_zh: "《Operations Research》图表制作"
+description_ar: "استخدمه عند بناء المعروضات لمخطوطة Operations Research (OR) — ترتيب المبرهنات/الافتراضات، وجداول المقارنة مع الأعمال السابقة، وجداول النتائج الحاسوبية، ومخططات التقارب/التوسع بأسلوب INFORMS. يرتّب المعروضات؛ ولا يولّد الأرقام (ors-data-analysis) ولا يبرهن النتائج (ors-methods)."
 description_zh: "为《Operations Research》稿件排布定理/假设编号、与前人工作的对比表、计算结果表和收敛或规模扩展图，遵循 INFORMS 版式，让读者不必翻正文就能读懂结果。"
 examples_zh:
   - "帮我把 Operations Research 稿件里的定理、假设和计算表整理成规范的展示"
   - "给我做一张方法对比表，并把收敛性实验的结果图表按 INFORMS 风格排好"
+examples_ar:
+  - "استخدم جداول وأشكال ORS لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال ORS على مشروعي الحالي"
 ---
 
 # Tables, Figures & Exhibits (ors-tables-figures)

@@ -1,5 +1,6 @@
 ---
 name: postmortem
+name_ar: "تشريح الفشل"
 description: >-
   Use after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys
   with a change register.
@@ -9,17 +10,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - postmortem
 examples:
   - Use postmortem for this task
   - Help me apply postmortem to my current project
 name_zh: "业务失败无指责复盘"
+description_ar: "استخدمها بعد إطلاق فاشل أو ربع سنوي فائت أو تعيين سيئ. تجري تحليل «الخمسة لماذا» بلا لوم مع سجل تغييرات."
 description_zh: >-
   在发布失败、未达成季度目标或招聘失误后进行无指责复盘，通过规范的 5 Whys 区分根因与促成因素，回顾被忽视的预警信号，并建立变更登记表和验证日期。
 examples_zh:
   - "这次新品发布效果很差，帮我做一次无指责复盘，找出根因"
   - "这个季度业绩没达标，帮我梳理当时忽略的预警信号和改进清单"
+examples_ar:
+  - "استخدم تشريح الفشل لهذه المهمة"
+  - "ساعدني في تطبيق تشريح الفشل على مشروعي الحالي"
 ---
 
 # /executive-mentor:postmortem — Honest Analysis of What Went Wrong

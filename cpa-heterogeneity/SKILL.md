@@ -1,5 +1,6 @@
 ---
 name: "cpa-heterogeneity"
+name_ar: "تحليل التباين في CPA"
 description: >-
   Use when designing or writing heterogeneity / conditionality analysis for a 《中国行政管理》(Chinese Public Administration, CPA) manuscript — variation across regions, administrative levels, and governance contexts. 当主结果只笼统适用、只切了一个维度、或审稿人要求差异化分析时使用。Enforces theory-guided cuts and significance-of-difference discipline for this Chinese-Public-Administration-Society journal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - heterogeneity
@@ -15,10 +17,14 @@ examples:
   - Use cpa heterogeneity for this task
   - Help me apply cpa heterogeneity to my current project
 name_zh: "《中国行政管理》异质性分析"
+description_ar: "استخدمه عند تصميم أو كتابة تحليل التباين/الشرطية لمخطوطة في 《中国行政管理》(Chinese Public Administration, CPA) — الاختلاف عبر المناطق والمستويات الإدارية وسياقات الحوكمة. استخدمه عندما تنطبق النتيجة الرئيسية فقط بشكل عام، أو تُقطع بُعداً واحداً فقط، أو يطلب المراجعون تحليلاً تفاضلياً. يفرض القطوع الموجهة نظرياً وانضباط أهمية الفرق لهذه المجلة التابعة للجمعية الصينية للإدارة العامة."
 description_zh: "为《中国行政管理》稿件设计或撰写异质性与条件性分析，按行政层级、地区治理情境、政府间结构、部门属性、政策时间窗等维度做理论引导的切分，并遵守组间差异显著性的检验纪律。"
 examples_zh:
   - "审稿人要求补异质性分析，按《中国行政管理》期待该切哪些维度？"
   - "帮我设计省、市、县三级差异化分析并检验组间系数差异"
+examples_ar:
+  - "استخدم تحليل التباين في CPA لهذه المهمة"
+  - "ساعدني في تطبيق تحليل التباين في CPA على مشروعي الحالي"
 ---
 
 # 异质性与条件性（cpa-heterogeneity）

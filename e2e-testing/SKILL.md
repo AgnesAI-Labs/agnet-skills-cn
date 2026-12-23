@@ -1,17 +1,23 @@
 ---
 name: e2e-testing
+name_ar: "اختبار E2E"
 name_zh: "E2E 测试模式"
+description_ar: "أنماط اختبار Playwright E2E، ونمط Page Object، والتهيئة، وتكامل CI/CD، وإدارة الآثار، واستراتيجيات الاختبارات المتذبذبة. استخدمها عند كتابة اختبارات Playwright، أو هيكلة كائنات الصفحات، أو إصلاح تشغيلات E2E المتذبذبة في CI."
 description: Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies. Use when writing Playwright tests, structuring page objects, or fixing flaky E2E runs in CI.
 description_zh: "Playwright 端到端测试模式：Page Object 模型、配置、CI/CD 集成、产物管理与抖动测试策略。写 Playwright 测试或修 CI 上的抖动跑挂时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Structure our Playwright page objects"
   - "Fix the flaky E2E run in CI"
 examples_zh:
   - "规范我们的 Playwright Page Object 结构"
   - "修一下 CI 里抖动的 E2E 用例"
+examples_ar:
+  - "هيكل كائنات صفحات Playwright لدينا"
+  - "أصلح تشغيل E2E المتذبذب في CI"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

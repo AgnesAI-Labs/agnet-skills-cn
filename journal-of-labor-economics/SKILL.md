@@ -1,5 +1,6 @@
 ---
 name: "journal-of-labor-economics"
+name_ar: "دليل التقديم إلى مجلة اقتصاديات العمل (JOLE)"
 description: >-
   Use when targeting Journal of Labor Economics (JOLE) or deciding whether a labor-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - labor
@@ -16,10 +18,14 @@ examples:
   - Use journal of labor economics for this task
   - Help me apply journal of labor economics to my current project
 name_zh: "《Journal of Labor Economics》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة اقتصاديات العمل (JOLE) أو عند تحديد ما إذا كانت مخطوطة في اقتصاديات العمل تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断劳动经济学稿件能否匹配 Journal of Labor Economics 对工资、就业、人力资本与教育到工作过渡等议题的要求，强调真实劳动问题配微观数据与可信识别，帮助提炼机制贡献并检查文风和投稿前事项。"
 examples_zh:
   - "这篇最低工资与就业的实证稿能投 Journal of Labor Economics 吗？"
   - "按 JOLE 的标准检查微观数据识别和劳动机制贡献"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة اقتصاديات العمل (JOLE) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة اقتصاديات العمل (JOLE) على مشروعي الحالي"
 ---
 
 # Journal of Labor Economics (journal-of-labor-economics)

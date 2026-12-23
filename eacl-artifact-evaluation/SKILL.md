@@ -1,5 +1,6 @@
 ---
 name: "eacl-artifact-evaluation"
+name_ar: "تقييم آثار EACL"
 description: >-
   Use when packaging code, data, prompts, model outputs, and annotation materials for an EACL submission, first as an anonymized ACL Rolling Review supplement aligned with the Responsible NLP checklist, then as a public post-acceptance ACL Anthology release, with attention to licensing, dataset documentation, and reproduction instructions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use eacl artifact evaluation for this task
   - Help me apply eacl artifact evaluation to my current project
 name_zh: "EACL 产物评估"
+description_ar: "استخدمها عند تجهيز الكود والبيانات والمطالبات ومخرجات النماذج ومواد التعليق لتقديم EACL، أولًا كملحق ACL Rolling Review مجهول الهوية متوافق مع قائمة Responsible NLP، ثم كإصدار عام في ACL Anthology بعد القبول، مع الانتباه إلى الترخيص وتوثيق مجموعات البيانات وتعليمات إعادة الإنتاج."
 description_zh: "为 EACL 稿件打包代码、数据、提示词和标注材料：先制作符合 Responsible NLP 清单的匿名 ARR 补充包，录用后再整理成 ACL Anthology 公开发布，涵盖许可、数据集文档和复现说明。"
 examples_zh:
   - "帮我把这篇 EACL 投稿的代码和模型输出整理成匿名的 ARR 补充材料包"
   - "论文被 EACL 接收了，教我怎么把数据集和代码整理成符合 ACL Anthology 要求的公开产物"
+examples_ar:
+  - "استخدم تقييم آثار EACL لهذه المهمة"
+  - "ساعدني في تطبيق تقييم آثار EACL على مشروعي الحالي"
 ---
 
 # EACL Artifact Evaluation

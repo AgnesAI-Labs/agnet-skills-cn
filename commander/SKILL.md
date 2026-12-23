@@ -1,5 +1,6 @@
 ---
 name: commander
+name_ar: "Commander.js"
 description: >-
   Build CLI tools with Commander.js. Use when creating command-line
   applications, parsing arguments, implementing subcommands, or building
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - commander
   - cli
@@ -20,11 +22,15 @@ examples:
   - Use commander for this task
   - Help me apply commander to my current project
 name_zh: "Commander.js CLI 开发"
+description_ar: "ابنِ أدوات CLI باستخدام Commander.js. استخدمه عند إنشاء تطبيقات سطر الأوامر، أو تحليل الوسائط، أو تنفيذ أوامر فرعية، أو بناء أدوات للمطورين بعلمات وخيارات."
 description_zh: >-
   用 Commander.js 构建命令行工具，解析参数和选项、定义子命令、生成 --help 与 --version 输出，并在用法错误时返回非零退出码。
 examples_zh:
   - "帮我用 Commander.js 写一个带子命令和 --env 选项的 CLI 工具"
   - "怎么在 Commander 里把 --output 选项设置成必填？"
+examples_ar:
+  - "استخدم Commander.js لهذه المهمة"
+  - "ساعدني في تطبيق Commander.js على مشروعي الحالي"
 ---
 
 # Commander.js

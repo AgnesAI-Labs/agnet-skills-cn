@@ -1,5 +1,6 @@
 ---
 name: "joc-open-science-and-transparency"
+name_ar: "العلم المفتوح والشفافية — JoC"
 description: >-
   Use when preparing the open-science and transparency materials for a Journal of Communication (JoC) manuscript. JoC requires a Data Availability Statement and supports Open Science Badges for open data, open materials, and preregistration. Covers quantitative, computational, and qualitative transparency and the restricted-data path. Prepares the materials; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - open
@@ -17,10 +19,14 @@ examples:
   - Use joc open science and transparency for this task
   - Help me apply joc open science and transparency to my current project
 name_zh: "《Journal of Communication》开放科学透明"
+description_ar: "استخدمها عند إعداد مواد العلم المفتوح والشفافية لمخطوطة Journal of Communication (JoC). تتطلب JoC بيان توفر البيانات وتدعم شارات العلم المفتوح للبيانات المفتوحة والمواد المفتوحة والتسجيل المسبق. تغطي الشفافية الكمية والحسابية والنوعية ومسار البيانات المقيّدة. تجهّز المواد؛ ولا تعفي من المتطلبات."
 description_zh: "准备《Journal of Communication》（JoC）的开放科学材料：该刊每篇文章都要求数据可用性声明，并提供开放数据、开放材料和预注册的开放科学徽章，涵盖定量、计算与定性透明度及受限数据路径。"
 examples_zh:
   - "投 JoC 要写数据可用性声明，帮我按该刊要求起草并整理开放材料"
   - "我想申请 JoC 的开放数据徽章，需要准备哪些材料和预注册说明？"
+examples_ar:
+  - "استخدم العلم المفتوح والشفافية — JoC لهذه المهمة"
+  - "ساعدني في تطبيق العلم المفتوح والشفافية — JoC على مشروعي الحالي"
 ---
 
 # Open Science & Transparency (joc-open-science-and-transparency)

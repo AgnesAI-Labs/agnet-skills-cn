@@ -1,5 +1,6 @@
 ---
 name: triage-issue
+name_ar: "تصنيف البلاغات إلى قضايا"
 description: >-
   Investigates a reported bug and turns it into a tracker issue that someone
   else can pick up: checks for duplicates, reproduces the problem, traces it to
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - bug-triage
   - github-issues
@@ -25,11 +27,15 @@ examples:
   - Use triage issue for this task
   - Help me apply triage issue to my current project
 name_zh: "缺陷分诊建单"
+description_ar: "يحقق في خطأ مبلَّغ ويحوّله إلى قضية في متتبع يمكن لشخص آخر التقاطها: يتحقق من التكرارات، ويعيد إنتاج المشكلة، ويتتبعها إلى سببها في الشيفرة، ويقيّم الخطورة، ويكتب خطة إصلاح تبدأ بالاختبار. يُستخدم عندما يقول أحدهم «صنّف هذا الخطأ» أو «ابحث في هذا الخطأ وسجّل قضية» أو «لماذا يفشل هذا، اكتب تقريرًا» أو «يبلّغ المستخدمون أن...» أو يلصق تتبع مكدس أو مهمة CI فاشلة ويريد قضية بدلًا من إصلاح فوري. يسجّل على GitHub باستخدام gh CLI، أو يكتب نص القضية إلى ملف لأي متتبع آخر."
 description_zh: >-
   调查报告的缺陷并整理成他人可直接跟进的 issue，包括查重、复现问题、在代码中追踪根因、评估严重程度以及编写测试先行的修复计划，可通过 gh CLI 提交到 GitHub 或输出到文件。
 examples_zh:
   - "用户反馈登录时偶发 500，帮我排查根因并整理成一个 GitHub issue"
   - "这段 CI 失败的堆栈信息帮我分诊，评估严重级别并给出测试先行的修复方案"
+examples_ar:
+  - "استخدم تصنيف البلاغات إلى قضايا لهذه المهمة"
+  - "ساعدني في تطبيق تصنيف البلاغات إلى قضايا على مشروعي الحالي"
 ---
 
 # Triage Issue

@@ -1,5 +1,6 @@
 ---
 name: "the-lancet-digital-health"
+name_ar: "مجلة The Lancet Digital Health (Lancet Digit. Health)"
 description: >-
   Use when targeting The Lancet Digital Health (Lancet Digit. Health) or deciding whether a digital-health, clinical-AI, or health-informatics manuscript fits this open-access clinical venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - digital
@@ -16,10 +18,14 @@ examples:
   - Use the lancet digital health for this task
   - Help me apply the lancet digital health to my current project
 name_zh: "《The Lancet Digital Health》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Lancet Digital Health (Lancet Digit. Health) أو تحديد ما إذا كانت مخطوطة في الصحة الرقمية أو الذكاء الاصطناعي السريري أو المعلوماتية الصحية تناسب هذه الوجهة السريرية المفتوحة الوصول. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "评估数字健康、临床 AI 或健康信息学稿件是否适合投开放获取期刊《The Lancet Digital Health》：强调算法或数字干预在临床有意义终点上得到验证，评估临床严谨性、方法证据、期刊体例与直接拒稿风险。"
 examples_zh:
   - "这篇临床 AI 诊断模型论文适合投 The Lancet Digital Health 吗"
   - "按《柳叶刀数字健康》的临床终点要求帮我评估这项数字干预研究"
+examples_ar:
+  - "استخدم مجلة The Lancet Digital Health (Lancet Digit. Health) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Lancet Digital Health (Lancet Digit. Health) على مشروعي الحالي"
 ---
 
 # The Lancet Digital Health (the-lancet-digital-health)

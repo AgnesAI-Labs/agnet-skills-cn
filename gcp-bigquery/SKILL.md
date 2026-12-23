@@ -1,5 +1,6 @@
 ---
 name: gcp-bigquery
+name_ar: "BigQuery على Google Cloud"
 description: |-
   Analyze massive datasets with Google BigQuery. Run SQL queries on petabytes of
   data, load and stream data in real-time, create materialized views, and use
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - gcp
   - bigquery
@@ -20,11 +22,15 @@ examples:
   - Use gcp bigquery for this task
   - Help me apply gcp bigquery to my current project
 name_zh: "BigQuery 数据仓库分析"
+description_ar: "تحليل مجموعات البيانات الضخمة باستخدام Google BigQuery. تشغيل استعلامات SQL على petabytes من البيانات، وتحميل البيانات وبثها في الوقت الفعلي، وإنشاء العروض المادية (materialized views)، واستخدام BigQuery ML لنماذج التعلم الآلي مباشرةً داخل SQL."
 description_zh: >-
   使用 Google BigQuery 对海量数据运行 SQL 查询，支持数据加载与实时流式写入、物化视图、BigQuery ML 以及 SQL 中的 Gemini 函数。
 examples_zh:
   - "建一张按日期分区的埋点事件表，并写一个聚合查询给看板用"
   - "用 BigQuery ML 在 SQL 里训练一个预测用户流失的模型"
+examples_ar:
+  - "استخدم BigQuery على Google Cloud لهذه المهمة"
+  - "ساعدني في تطبيق BigQuery على Google Cloud على مشروعي الحالي"
 ---
 
 # GCP BigQuery

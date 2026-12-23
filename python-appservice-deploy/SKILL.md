@@ -1,17 +1,23 @@
 ---
 name: python-appservice-deploy
+name_ar: "نشر Python على Azure App Service"
 name_zh: "Python 部署 App Service"
+description_ar: "انشر كود Python (Flask/Django/FastAPI) على Azure App Service Linux. متى: «Flask App Service»، «Django App Service»، «FastAPI App Service»، «deploy Python to App Service». لا تستخدمه لـ: Container Apps، أو Functions، أو غير Python، أو Terraform/Bicep/IaC، أو البنية التحتية الكاملة — استخدم azure-prepare."
 description: "Deploy Python (Flask/Django/FastAPI) code to Azure App Service Linux. WHEN: \"Flask App Service\", \"Django App Service\", \"FastAPI App Service\", \"deploy Python to App Service\". DO NOT USE FOR: Container Apps, Functions, non-Python, Terraform/Bicep/IaC, full infra — use azure-prepare."
 description_zh: "把 Python（Flask/Django/FastAPI）代码部署到 Azure App Service Linux（P0v3、Python 3.14）：必要时创建资源组、计划与 Web 应用；VNet、Key Vault、数据库或 IaC 走 azure-prepare。要部署 Python 应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Deploy this FastAPI app to App Service"
   - "Set up the Linux plan for Django"
 examples_zh:
   - "把 FastAPI 应用部署到 App Service"
   - "给 Django 配好 Linux 计划"
+examples_ar:
+  - "انشر تطبيق FastAPI هذا على App Service"
+  - "جهّز خطة Linux لتطبيق Django"
 author: Microsoft
 version: 1.1.3
 tags:

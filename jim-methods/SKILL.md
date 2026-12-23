@@ -1,5 +1,6 @@
 ---
 name: "jim-methods"
+name_ar: "المنهجية — JIM"
 description: >-
   Use when designing a multi-country or cross-cultural study for a Journal of International Marketing (JIM) manuscript — country selection, sampling and translation equivalence, measurement-invariance planning, cross-cultural experiments, and export/entry-mode secondary data. It designs; jim-data-analysis estimates and reports.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use jim methods for this task
   - Help me apply jim methods to my current project
 name_zh: "《Journal of International Marketing》研究设计"
+description_ar: "استخدمها عند تصميم دراسة متعددة البلدان أو عبر الثقافات لمخطوطة Journal of International Marketing (JIM) — اختيار البلدان، وتكافؤ المعاينة والترجمة، والتخطيط لثبات القياس، والتجارب عبر الثقافات، وبيانات التصدير/نمط الدخول الثانوية. تصمم؛ وjim-data-analysis تقدّر وتقرر."
 description_zh: "设计 JIM 的多国或跨文化研究：国家选择的理论依据、抽样与翻译等值、测量不变性规划、跨文化实验，以及出口或市场进入模式的二手数据设计。"
 examples_zh:
   - "帮我为这篇 JIM 研究挑两三个国家，并说明为什么这样选能检验文化维度"
   - "我们的量表要从英文翻成三种语言，帮我设计翻译等值和跨文化实验方案"
+examples_ar:
+  - "استخدم المنهجية — JIM لهذه المهمة"
+  - "ساعدني في تطبيق المنهجية — JIM على مشروعي الحالي"
 ---
 
 # Multi-Country Research Design (jim-methods)

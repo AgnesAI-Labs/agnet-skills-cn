@@ -1,5 +1,6 @@
 ---
 name: "orgsci-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في OrgSci"
 description: >-
   Use when positioning an Organization Science manuscript in the literature — identifying the organization-theory conversation it joins, problematizing rather than gap-spotting, and integrating across the disciplines (organization theory, strategy, sociology, economics, psychology) the journal draws on.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use orgsci literature positioning for this task
   - Help me apply orgsci literature positioning to my current project
 name_zh: "《Organization Science》文献定位"
+description_ar: "استخدمه عند تحديد موقع مخطوطة Organization Science في الأدبيات — تحديد حوار نظرية التنظيم الذي تنضم إليه، وطرح المشكلة بدلاً من رصد الفجوات، والتكامل عبر التخصصات (نظرية التنظيم، والاستراتيجية، وعلم الاجتماع، والاقتصاد، وعلم النفس) التي تستند إليها الدورية."
 description_zh: "把 Organization Science 稿件放进组织理论研究脉络：从“填补空白”转向问题化，挑战现有文献的隐含假设并说明研究如何修正它，同时整合组织理论、战略、社会学、经济学与心理学等跨学科对话。适合引言被指“没人研究过 X”或审稿人说定位不准时重构文献部分。"
 examples_zh:
   - "我的引言只是在填补空白，帮我按 Organization Science 的标准做问题化定位"
   - "审稿人说我漏掉了同一构念的宏观文献，怎么在文献定位里整合起来？"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في OrgSci لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في OrgSci على مشروعي الحالي"
 ---
 
 # Literature Positioning (orgsci-literature-positioning)

@@ -1,5 +1,6 @@
 ---
 name: "duke-mathematical-journal"
+name_ar: "Duke Mathematical Journal"
 description: >-
   Use when targeting Duke Mathematical Journal (Duke Math. J.) or deciding whether a pure mathematics manuscript fits this top-tier broad-scope Duke University Press venue. Encodes the journal's fit, framing, proof standard, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - duke
   - mathematical
@@ -16,10 +18,14 @@ examples:
   - Use duke mathematical journal for this task
   - Help me apply duke mathematical journal to my current project
 name_zh: "《Duke Mathematical Journal》期刊匹配"
+description_ar: "استخدمها عند استهداف Duke Mathematical Journal (Duke Math. J.) أو تقرير ما إذا كانت مخطوطة رياضيات بحتة تناسب هذه المنصة الرائدة واسعة النطاق من Duke University Press. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار البرهان، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估纯数学稿件是否达到 Duke Mathematical Journal 这一顶尖综合数学期刊的门槛，包括选题重要性与深度、证明标准、Duke University Press 的稿件规范，以及投稿前需核对的事项和被拒风险。"
 examples_zh:
   - "这篇代数几何论文的深度和贡献够不够投 Duke Mathematical Journal？"
   - "帮我按 Duke Mathematical Journal 的标准检查稿件的引言、证明表述和参考文献格式"
+examples_ar:
+  - "استخدم Duke Mathematical Journal لهذه المهمة"
+  - "ساعدني في تطبيق Duke Mathematical Journal على مشروعي الحالي"
 ---
 
 # Duke Mathematical Journal (duke-mathematical-journal)

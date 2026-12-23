@@ -1,5 +1,6 @@
 ---
 name: next-safe-action
+name_ar: "next-safe-action"
 description: >-
   next-safe-action is a library for type-safe Next.js Server Actions with schema
   validation, middleware and typed errors. Use it when a user asks to validate
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - next-safe-action
   - server-actions
@@ -22,11 +24,15 @@ examples:
   - Use next safe action for this task
   - Help me apply next safe action to my current project
 name_zh: "next-safe-action 服务端动作"
+description_ar: "next-safe-action مكتبة لإجراءات خادم Next.js آمنة الأنواع مع تحقق من المخطط وبرمجيات وسيطة وأخطاء منوّعة. استخدمه عندما يطلب المستخدم التحقق من مدخلات إجراء الخادم بـ Zod، أو معالجة الأخطاء في إجراءات الخادم، أو إضافة برمجية وسيطة للمصادقة إلى الإجراءات، أو استدعاء الإجراءات من مكونات العميل بخطافات، أو بناء تعديلات آمنة الأنواع في Next.js App Router."
 description_zh: >-
   为 Next.js Server Actions 提供类型安全的封装，可挂接 Zod 输入校验、中间件和类型化错误，返回 data、validationErrors 或 serverError，并支持客户端组件用 hook 调用。
 examples_zh:
   - "用 next-safe-action 和 Zod 定义一个带登录校验的归档动作"
   - "Next.js 生产环境里 server action 报 serverError，帮我排查 next-safe-action 的配置"
+examples_ar:
+  - "استخدم next-safe-action لهذه المهمة"
+  - "ساعدني في تطبيق next-safe-action على مشروعي الحالي"
 ---
 
 # next-safe-action

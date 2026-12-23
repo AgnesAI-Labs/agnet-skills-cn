@@ -1,5 +1,6 @@
 ---
 name: threejs
+name_ar: "Three.js للرسم ثلاثي الأبعاد"
 description: >-
   Three.js is a JavaScript library for building interactive 3D graphics in the
   browser with WebGL and WebGPU. Use it for 3D product configurators, data
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - 3d
@@ -22,11 +24,15 @@ examples:
   - Use threejs for this task
   - Help me apply threejs to my current project
 name_zh: "Three.js 3D 图形"
+description_ar: "Three.js مكتبة JavaScript لبناء رسومات ثلاثية الأبعاد تفاعلية في المتصفح باستخدام WebGL وWebGPU. استخدمها لمنشئات المنتجات ثلاثية الأبعاد، والتصورات البيانية، والألعاب، والمواقع الإبداعية: المشاهد والكاميرات والإضاءة وتحميل نماذج glTF وتحسين الأداء وReact Three Fiber. كلمات التفعيل: threejs، three.js، 3d، webgl، webgpu، react three fiber، r3f، glb، gltf."
 description_zh: >-
   Three.js 是用于在浏览器中创建交互式 3D 图形的 JavaScript 库，支持 WebGL 和 WebGPU；本技能涵盖场景、相机、光照、glTF 模型加载、性能调优以及 React Three Fiber 的用法，适用于 3D 产品配置器、数据可视化和创意网站。
 examples_zh:
   - "用 Three.js 搭一个 3D 产品配置器，可以切换材质和颜色"
   - "在浏览器里做一个可旋转的 3D 地球数据可视化，并把帧率优化到 60"
+examples_ar:
+  - "استخدم Three.js للرسم ثلاثي الأبعاد لهذه المهمة"
+  - "ساعدني في تطبيق Three.js للرسم ثلاثي الأبعاد على مشروعي الحالي"
 ---
 
 # Three.js

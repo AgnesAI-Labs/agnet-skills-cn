@@ -1,17 +1,23 @@
 ---
 name: foundry-hosted-agent-copilotkit
+name_ar: "وكلاء Foundry مع CopilotKit"
 name_zh: "Foundry 托管智能体前端"
+description_ar: "ابنِ وطوّر تطبيقات ويب وكيلية تجمع بين واجهة CopilotKit الأمامية لـ React ووكيل Microsoft Agent Framework يعمل كوكيل مستضاف من Microsoft Foundry، متصل عبر بروتوكول AG-UI. يغطي اختيار طريقة الربط، واستخدام أوليات Foundry الأصلية بدل السباكة اليدوية، وأدوات الوكلاء، وموافقات الإنسان في الحلقة، والواجهة التوليدية والحالة المشتركة، والتشغيل المحلي ونشر azd، وتصحيح تدفق الأحداث، والترقيات الآمنة."
 description: Build and evolve agentic web apps that pair a CopilotKit React frontend with a Microsoft Agent Framework agent running as a Microsoft Foundry hosted agent, connected over the AG-UI protocol. Covers choosing the wiring, using Foundry-native primitives instead of hand-rolled plumbing, agent tools, human-in-the-loop approvals, generative UI and shared state, local run and azd deploy, debugging the event stream, and safe upgrades.
 description_zh: "构建 CopilotKit React 前端 + Microsoft Foundry 托管智能体（AG-UI 协议）的智能体 Web 应用：接线方式、Foundry 原生原语、智能体工具、人工审批、生成式 UI 与共享状态、本地运行与 azd 部署。搭这类前后端时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Wire CopilotKit to our Foundry agent"
   - "Add human-in-the-loop approvals"
 examples_zh:
   - "把 CopilotKit 接上我们的 Foundry 智能体"
   - "加上人工审批环节"
+examples_ar:
+  - "اربط CopilotKit بوكيل Foundry الخاص بنا"
+  - "أضف موافقات الإنسان في الحلقة"
 author: GitHub
 version: 1.0.0
 tags:

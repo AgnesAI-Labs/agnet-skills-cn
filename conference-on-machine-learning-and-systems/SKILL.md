@@ -1,5 +1,6 @@
 ---
 name: "conference-on-machine-learning-and-systems"
+name_ar: "مؤتمر تعلم الآلة والأنظمة (MLSys)"
 description: >-
   Use when targeting Conference on Machine Learning and Systems (MLSys) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for ML systems.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conference
   - machine
@@ -17,10 +19,14 @@ examples:
   - Use conference on machine learning and systems for this task
   - Help me apply conference on machine learning and systems to my current project
 name_zh: "MLSys 会议匹配"
+description_ar: "استخدمه عند استهداف Conference on Machine Learning and Systems (MLSys) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لأنظمة تعلم الآلة."
 description_zh: "判断机器学习系统、训练/推理基础设施、编译器、数据系统或硬件感知 ML 论文是否适合投 MLSys，要求系统贡献切实改变 ML 能力、成本、可靠性或部署规模；覆盖会议契合、证据标准、投稿检查与桌拒风险。"
 examples_zh:
   - "我这套分布式训练编译器优化适合投 MLSys 吗？"
   - "帮我按 MLSys 的系统贡献标准改写论文的动机与评测"
+examples_ar:
+  - "استخدم مؤتمر تعلم الآلة والأنظمة (MLSys) لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر تعلم الآلة والأنظمة (MLSys) على مشروعي الحالي"
 ---
 
 # Conference on Machine Learning and Systems (MLSys)

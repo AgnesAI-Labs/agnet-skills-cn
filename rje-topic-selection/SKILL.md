@@ -1,5 +1,6 @@
 ---
 name: "rje-topic-selection"
+name_ar: "اختيار موضوع RJE"
 description: >-
   Use to test whether a research question fits The RAND Journal of Economics (RJE) — the flagship industrial-organization journal with a deliberately narrow applied-microeconomics scope (regulated industries, antitrust/competition, market structure, firm strategy, the economics of organizations). Screens fit before you invest in a full draft.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use rje topic selection for this task
   - Help me apply rje topic selection to my current project
 name_zh: "《The RAND Journal of Economics》选题定位"
+description_ar: "استخدمه لاختبار ما إذا كان سؤال بحثي يناسب The RAND Journal of Economics (RJE) — الدورية الرائدة في التنظيم الصناعي ذات النطاق الاقتصادي التطبيقي الضيق عمدًا (الصناعات المنظمة، ومكافحة الاحتكار/المنافسة، وهيكل السوق، واستراتيجية الشركة، واقتصاديات المنظمات). يفرز الملاءمة قبل الاستثمار في مسودة كاملة."
 description_zh: "检验研究问题是否符合《The RAND Journal of Economics》（RJE）刻意收窄的应用微观范围：受管制行业、反垄断与竞争、市场结构、企业战略与组织经济学，在投入完整写作前筛查契合度。"
 examples_zh:
   - "我这个应用微观题目适不适合投 RJE？"
   - "这篇偏宏观的稿子还能投 RAND Journal of Economics 吗，帮我做范围检查"
+examples_ar:
+  - "استخدم اختيار موضوع RJE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع RJE على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (rje-topic-selection)

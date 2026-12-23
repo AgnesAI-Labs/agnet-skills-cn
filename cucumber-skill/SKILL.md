@@ -1,5 +1,6 @@
 ---
 name: cucumber-skill
+name_ar: "اختبارات Cucumber"
 description: >-
   Generates Cucumber BDD tests with Gherkin feature files and step definitions
   in Java, JavaScript, or Ruby. Use when user mentions "Cucumber", "Gherkin",
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cucumber
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use cucumber skill for this task
   - Help me apply cucumber skill to my current project
 name_zh: "Cucumber 多语言 BDD 测试"
+description_ar: "يولّد اختبارات Cucumber BDD بملفات ميزات Gherkin وتعريفات خطوات بلغة Java أو JavaScript أو Ruby. استخدمه عندما يذكر المستخدم \"Cucumber\" أو \"Gherkin\" أو \"Feature/Scenario\" أو \"Given/When/Then\" أو \"BDD\". التشغيل عند: \"Cucumber\"، \"Gherkin\"، \"BDD\"، \"Feature file\"، \"Given/When/Then\"، \"step definitions\"."
 description_zh: >-
   按 Gherkin 语法生成 Cucumber BDD 测试的 feature 文件与步骤定义，支持 Java、JavaScript 和 Ruby，并可在 TestMu AI 云端执行。
 examples_zh:
   - "用 Java 给用户登录场景写一份 Gherkin feature 文件和对应的步骤定义"
   - "帮我给购物车结算的 Cucumber 测试加上标签，并在 TestMu AI 云端跑起来"
+examples_ar:
+  - "استخدم اختبارات Cucumber لهذه المهمة"
+  - "ساعدني في تطبيق اختبارات Cucumber على مشروعي الحالي"
 ---
 
 # Cucumber BDD Skill

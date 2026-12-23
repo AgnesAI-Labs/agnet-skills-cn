@@ -1,5 +1,6 @@
 ---
 name: "ectheory-replication-and-data-policy"
+name_ar: "سياسة تكرار بيانات Econometric Theory"
 description: >-
   Use to handle reproducibility and the supplementary-material file for an Econometric Theory (ET) paper — ET runs no journal data archive (theory journal), but papers with simulations or empirical applications supply a URL to a replication website or public repository that the editorial board may make a condition of publication; overflow proofs and derivations go in reviewed online Supplementary Material.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use ectheory replication and data policy for this task
   - Help me apply ectheory replication and data policy to my current project
 name_zh: "《Econometric Theory》数据政策"
+description_ar: "استخدمها للتعامل مع قابلية التكرار وملف المواد التكميلية لورقة Econometric Theory (ET) — ET لا تدير أرشيف بيانات للمجلة (مجلة نظرية)، لكن الأوراق التي تتضمن محاكيات أو تطبيقات تجريبية تقدّم عنوان URL لموقع تكرار أو مستودع عام قد تجعله هيئة التحرير شرطًا للنشر؛ البراهين والاشتقاقات المتجاوزة توضع في مواد تكميلية إلكترونية مُراجَعة."
 description_zh: "处理 Econometric Theory 论文的可复现性与补充材料：该刊没有数据存档但要求提供复现网址或公共仓库、编辑部可将其作为发表条件，溢出 50 页的证明和推导则放进经审稿的在线补充材料。"
 examples_zh:
   - "我的 Econometric Theory 论文证明太长超过 50 页了，帮我规划哪些推导放在线补充材料"
   - "ET 要求提供复现网址，帮我整理蒙特卡洛代码和补充材料文件以符合它的发表条件"
+examples_ar:
+  - "استخدم سياسة تكرار بيانات Econometric Theory لهذه المهمة"
+  - "ساعدني في تطبيق سياسة تكرار بيانات Econometric Theory على مشروعي الحالي"
 ---
 
 # Reproducibility & Supplementary Material (ectheory-replication-and-data-policy)

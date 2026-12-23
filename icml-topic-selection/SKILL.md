@@ -1,5 +1,6 @@
 ---
 name: "icml-topic-selection"
+name_ar: "اختيار موضوع ICML"
 description: >-
   Use when deciding whether a manuscript fits ICML, choosing the main research track versus the ICML Position Papers track or another venue (NeurIPS, ICLR, AISTATS, UAI, COLT, MLSys, TMLR, JMLR), or rerouting an ML paper based on its contribution type, strength of evidence, theory-versus-empirical balance, and interest to the broad ICML machine-learning community. Use before committing effort to an ICML submission.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use icml topic selection for this task
   - Help me apply icml topic selection to my current project
 name_zh: "ICML 选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كانت المخطوطة تناسب ICML، أو الاختيار بين مسار الأبحاث الرئيسي ومسار ICML Position Papers أو منصة أخرى (NeurIPS وICLR وAISTATS وUAI وCOLT وMLSys وTMLR وJMLR)، أو إعادة توجيه ورقة تعلم آلة بحسب نوع مساهمتها وقوة أدلتها وتوازن النظرية مقابل التجربة واهتمام مجتمع ICML الواسع بتعلم الآلة. استخدمه قبل الالتزام بجهد تقديم ICML."
 description_zh: "在投入 ICML 投稿前判断稿件是否匹配：区分主研究赛道与 Position Papers 赛道，决定改投 NeurIPS、ICLR、AISTATS、UAI、COLT、MLSys、TMLR、JMLR，还是依据贡献类型、证据强度和理论实证比重留下。"
 examples_zh:
   - "我这是一篇立场文章，ICML 的 Position Papers 赛道还是主赛道更合适？"
   - "我的 ML 论文理论和实验都一般，该投 ICML 还是改投 ICLR 或 AISTATS？"
+examples_ar:
+  - "استخدم اختيار موضوع ICML لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ICML على مشروعي الحالي"
 ---
 
 # ICML Topic Selection

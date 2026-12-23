@@ -1,5 +1,6 @@
 ---
 name: "configuring-suricata-for-network-monitoring"
+name_ar: "تهيئة Suricata لمراقبة الشبكة"
 description: >-
   'Deploys and configures Suricata IDS/IPS with Emerging Threats rulesets, EVE JSON logging, and custom rules for high-throughput, protocol-aware traffic inspection (HTTP, TLS, DNS, SMB) and SIEM integration. Use when running Suricata in IDS or inline IPS mode to detect or block malicious traffic, or when combining signature-based and protocol anomaly detection with file extraction. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - suricata
   - network
@@ -15,10 +17,14 @@ examples:
   - Use configuring suricata for network monitoring for this task
   - Help me apply configuring suricata for network monitoring to my current project
 name_zh: "Suricata 网络监控配置"
+description_ar: "ينشر ويكوّن Suricata IDS/IPS مع مجموعات قواعد Emerging Threats وتسجيل EVE JSON وقواعد مخصصة لفحص حركة عالي الإنتاجية واعٍ بالبروتوكولات (HTTP، TLS، DNS، SMB) ودمج SIEM. استخدمه عند تشغيل Suricata بوضع IDS أو IPS مضمّن لاكتشاف أو حجب حركة خبيثة، أو عند الجمع بين الكشف القائم على التوقيعات وكشف شذوذ البروتوكول مع استخراج الملفات."
 description_zh: "部署并配置 Suricata IDS/IPS，使用 Emerging Threats 规则集、EVE JSON 日志和自定义规则，对 HTTP、TLS、DNS、SMB 等协议做高吞吐检测与文件提取，并接入 SIEM。"
 examples_zh:
   - "帮我在 10G 链路上部署 Suricata，用 ET Open 规则并输出 EVE JSON 到 Elasticsearch"
   - "把 Suricata 切到 inline IPS 模式，并加几条自定义规则拦截恶意 DNS 和 SMB 流量"
+examples_ar:
+  - "استخدم تهيئة Suricata لمراقبة الشبكة لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة Suricata لمراقبة الشبكة على مشروعي الحالي"
 ---
 # Configuring Suricata for Network Monitoring
 

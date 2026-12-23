@@ -1,5 +1,6 @@
 ---
 name: "implementing-network-intrusion-prevention-with-suricata"
+name_ar: "منع اختراق الشبكة باستخدام Suricata"
 description: >-
   Deploys and configures Suricata as an inline network intrusion prevention system, covering IPS mode setup (NFQueue), custom rule writing, Emerging Threats ruleset management, performance tuning, and logging integration. Use when deploying real-time inline traffic inspection to actively block malicious traffic, or when tuning Suricata rules and performance for production IDS/IPS deployment.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - network
   - intrusion
@@ -17,10 +19,14 @@ examples:
   - Use implementing network intrusion prevention with suricata for this task
   - Help me apply implementing network intrusion prevention with suricata to my current project
 name_zh: "Suricata 入侵防御"
+description_ar: "ينشر ويضبط Suricata كنظام منع اختراق شبكي مضمّن، ويغطي إعداد وضع IPS (NFQueue)، وكتابة قواعد مخصصة، وإدارة مجموعة قواعد Emerging Threats، وضبط الأداء، وتكامل السجلات. يُستخدم عند نشر فحص حركة المرور المضمّن الفوري لحظر الحركة الخبيثة فعليًا، أو عند ضبط قواعد Suricata وأدائها لنشر IDS/IPS إنتاجي."
 description_zh: "将 Suricata 部署为串联的入侵防御系统（IPS），涵盖 NFQueue 模式配置、自定义规则编写、Emerging Threats 规则集管理、性能调优和日志集成，用于实时阻断恶意流量。"
 examples_zh:
   - "把 Suricata 配成 NFQueue 串联 IPS 模式，先只告警观察一星期再加阻断"
   - "写一条 Suricata 规则检测可疑的 DNS 隧道流量，并调优性能减少丢包"
+examples_ar:
+  - "استخدم منع اختراق الشبكة باستخدام Suricata لهذه المهمة"
+  - "ساعدني في تطبيق منع اختراق الشبكة باستخدام Suricata على مشروعي الحالي"
 ---
 
 # Implementing Network Intrusion Prevention with Suricata

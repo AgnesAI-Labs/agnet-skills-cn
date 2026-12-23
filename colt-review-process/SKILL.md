@@ -1,5 +1,6 @@
 ---
 name: "colt-review-process"
+name_ar: "عملية مراجعة COLT"
 description: >-
   Use when reasoning about COLT (Conference on Learning Theory) peer review — the double-anonymous-with-informed-area-chair model, correctness-first evaluation by expert theorists, the rebuttal stage before decisions, single-track acceptance stakes, and how PMLR publication and the community's proof culture shape outcomes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - review
@@ -16,10 +18,14 @@ examples:
   - Use colt review process for this task
   - Help me apply colt review process to my current project
 name_zh: "COLT 审稿流程"
+description_ar: "استخدمه عند التفكير في مراجعة الأقران في COLT (Conference on Learning Theory) — نموذج التعمية المزدوجة مع قائد جلسة مُطّلع، والتقييم الذي تسبقه الصحة من قبل منظّرين خبراء، ومرحلة الرد قبل القرارات، ومخاطر القبول في مسار واحد، وكيف تشكل نشر PMLR وثقافة البرهان في المجتمع النتائج."
 description_zh: "解析 COLT 审稿机制：双匿名但领域主席知情并可在审稿回复期披露身份的模式、专家理论学者以正确性为先的评审、决定前的审稿回复阶段、单 track 接受率和 PMLR 出版与证明文化。"
 examples_zh:
   - "帮我按 COLT 2027 的时间线和领域主席规则规划 rebuttal 准备"
   - "帮我理解 COLT 审稿为什么正确性优先，以及单 track 下接受的难度"
+examples_ar:
+  - "استخدم عملية مراجعة COLT لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة COLT على مشروعي الحالي"
 ---
 
 # COLT Review Process

@@ -1,17 +1,23 @@
 ---
 name: sql-object-impact-analysis
+name_ar: "تحليل تأثير كائنات SQL"
 name_zh: "SQL 对象影响分析"
+description_ar: "قبل تعديل جدول أو عمود أو إجراء مخزّن أو عرض أو مشغّل في قاعدة شيفرة قديمة، تتبّع كل موضع يشير إليه — عبر كائنات SQL الأخرى (الإجراءات والعروض والمشغّلات) وشيفرة التطبيقات (C# أو Angular/TypeScript أو JS أو أي لغة في المستودع) — وأنتج تقرير نطاق تأثير منظّمًا لتعرف ما سينكسر قبل التغيير. استخدمه عندما يسأل المستخدم \"ما الذي يستخدم هذا العمود/الجدول/الإجراء\" أو \"هل من الآمن تغيير X\" أو \"ما الذي يعتمد على هذا\" أو \"أثر إعادة تسمية/حذف X\"، أو قبل أي تعديل على المخطط/الإجراء في قاعدة شيفرة غير مألوفة أو قديمة. ليس لتحليل تعرّض الخصوصية/PII (انظر data-breach-blast-radius) أو ضبط أداء الاستعلام (انظر sql-optimization)."
 description: "Before modifying a table, column, stored procedure, view, or trigger in a legacy codebase, trace every place that references it — across other SQL objects (procs, views, triggers) AND application code (C#, Angular/TypeScript, JS, or any language in the repo) — and produce a structured blast-radius report so you know what breaks before you change it. Use when the user asks 'what uses this column/table/procedure', 'is it safe to change X', 'what depends on this', 'impact of renaming/dropping X', or before any schema/proc modification in an unfamiliar or legacy codebase. Not for privacy/PII exposure analysis (see data-breach-blast-radius) or query performance tuning (see sql-optimization)."
 description_zh: "改遗留库中的表/列/存储过程/视图/触发器之前做依赖追踪：跨 SQL 对象与应用代码（C#、TS 等）找出所有引用，产出结构化的影响半径报告，先知道会弄坏什么再动手。改 schema 或 proc 前使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "What breaks if we rename this column?"
   - "Trace everything that uses this procedure"
 examples_zh:
   - "改这个列名会弄坏什么？"
   - "把引用这个存储过程的地方都找出来"
+examples_ar:
+  - "ما الذي سينكسر إذا أعدنا تسمية هذا العمود؟"
+  - "تتبّع كل ما يستخدم هذا الإجراء"
 author: GitHub
 version: 1.0.0
 tags:

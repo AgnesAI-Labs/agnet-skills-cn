@@ -1,5 +1,6 @@
 ---
 name: "ci-scholarly-positioning"
+name_ar: "التموضع العلمي في CI"
 description: >-
   Use to situate a Critical Inquiry (CI) essay within the conversations it enters across the arts and humanities. CI is interdisciplinary, so positioning means naming the critical and theoretical debates the essay joins — across literature, art, film, philosophy, politics, history — and the precise place where it intervenes, not a discipline-internal literature review. Frames the stakes; it does not write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - scholarly
@@ -16,10 +18,14 @@ examples:
   - Use ci scholarly positioning for this task
   - Help me apply ci scholarly positioning to my current project
 name_zh: "《Critical Inquiry》学术定位"
+description_ar: "تُستخدم لوضع مقال Critical Inquiry (CI) داخل المحادثات التي يدخلها عبر الفنون والعلوم الإنسانية. CI متعددة التخصصات، لذا التموضع يعني تسمية الجدالات النقدية والنظرية التي ينضم إليها المقال — عبر الأدب والفن والفيلم والفلسفة والسياسة والتاريخ — والمكان الدقيق الذي يتدخل فيه، لا مراجعة أدبيات داخل تخصص واحد. يؤطّر الرهانات؛ ولا يكتب النثر."
 description_zh: "把 Critical Inquiry 随笔放进它要进入的跨学科对话：CI 横跨文学、艺术、电影、哲学、政治与历史，定位要指名所参与的批评与理论争论及精确介入位置，而不是学科内部的文献综述。"
 examples_zh:
   - "帮我给这篇 Critical Inquiry 随笔做学术定位，讲清它介入的是哪场理论争论"
   - "审稿人说我没交代对话对象，该怎么说明在艺术与人文学科中的位置？"
+examples_ar:
+  - "استخدم التموضع العلمي في CI لهذه المهمة"
+  - "ساعدني في تطبيق التموضع العلمي في CI على مشروعي الحالي"
 ---
 
 # Scholarly Positioning (ci-scholarly-positioning)

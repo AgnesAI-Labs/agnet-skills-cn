@@ -1,17 +1,23 @@
 ---
 name: intent-drift
+name_ar: "انحراف النية"
 name_zh: "意图漂移检查"
+description_ar: "استخدمه عندما يسأل المستخدم ما إذا كان العمل الحالي لا يزال مطابقًا للطلب الأصلي، أو عندما يكون الوكيل قد أجرى عدة تعديلات ويوشك على الاستمرار. يقارن فرق شجرة العمل (working-tree diff) بالطلب المعلن ويُدرج التغييرات الخارجة عن النطاق قبل إجراء مزيد من التعديلات."
 description: Use when the user asks whether current work still matches the original request, or when an agent has made several edits and is about to continue. Compares the working-tree diff against the stated request and lists out-of-scope changes before more edits are made.
 description_zh: "检查当前工作是否还贴合原始请求：把工作区 diff 与陈述的需求对比，在继续改动前列出越界变更，输出具体的 diff 评审而非打分。代理连续改了几轮之后、或用户问还在正轨上吗时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Are we still on track with the request?"
   - "Check for intent drift before continuing"
 examples_zh:
   - "我们现在还贴合需求吗？"
   - "继续改之前先查一下有没有跑偏"
+examples_ar:
+  - "هل ما زلنا على المسار الصحيح مع الطلب؟"
+  - "تحقق من انحراف النية قبل المتابعة"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jeg-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JEG"
 description: >-
   Use when positioning a manuscript within the economic-growth literature for the Journal of Economic Growth (JEG) — placing it across the theory and empirics divide that defines this specialist Springer Nature outlet. Builds the related-work spine and the marginal-step argument.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jeg literature positioning for this task
   - Help me apply jeg literature positioning to my current project
 name_zh: "《Journal of Economic Growth》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة في أدبيات النمو الاقتصادي لـ Journal of Economic Growth (JEG) — بوضعها عبر الفجوة بين النظرية والتجريبيات التي تحدد هذا المنفذ المتخصص من Springer Nature. تبني عمود الأعمال ذات الصلة وحجة الخطوة الحدية."
 description_zh: "在经济增长文献的两条轴上定位《Journal of Economic Growth》稿件：具体增长流派（新古典、内生、统一增长、人力资本、制度等）与方法路径（形式理论、经验、校准），说明边际推进。"
 examples_zh:
   - "我的引言列了一堆文献但没说清站在哪条增长流派上，帮我改写"
   - "帮我找出 JEG 审稿人会觉得最接近的三条文献并写清区别"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JEG لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JEG على مشروعي الحالي"
 ---
 
 # Literature Positioning (jeg-literature-positioning)

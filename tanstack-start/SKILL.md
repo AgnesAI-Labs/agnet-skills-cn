@@ -1,5 +1,6 @@
 ---
 name: tanstack-start
+name_ar: "TanStack Start"
 description: >-
   Build full-stack React apps with TanStack Start. Use when a user asks to
   create a full-stack React application with type-safe server functions, set up
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - tanstack
   - react
@@ -22,11 +24,15 @@ examples:
   - Use tanstack start for this task
   - Help me apply tanstack start to my current project
 name_zh: "TanStack Start 全栈"
+description_ar: "ابنِ تطبيقات React متكاملة مع TanStack Start. استخدمه عندما يطلب المستخدم إنشاء تطبيق React متكامل بدوال خادم آمنة الأنواع، أو إعداد توجيه قائم على الملفات بأوضاع SSR/SSG/SPA، أو بناء واجهات API بوسيط وتحقق، أو تنفيذ جلب بيانات من الخادم بـ TanStack Router، أو النشر إلى Cloudflare/Netlify/Vercel/Node."
 description_zh: >-
   使用 TanStack Start 构建全栈 React 应用，涵盖类型安全的 server function、文件路由与 loader、中间件、HTTP 服务路由、SSR、SSG、SPA 渲染模式及多云部署。
 examples_zh:
   - "用 TanStack Start 建一个带受保护创建操作的全栈博客"
   - "写一个 TanStack Start server function 并加上输入校验中间件"
+examples_ar:
+  - "استخدم TanStack Start لهذه المهمة"
+  - "ساعدني في تطبيق TanStack Start على مشروعي الحالي"
 ---
 
 # TanStack Start

@@ -1,5 +1,6 @@
 ---
 name: "commres-review-process"
+name_ar: "عملية مراجعة أبحاث الاتصال"
 description: >-
   Use to understand how Communication Research (CR) evaluates a manuscript — double-anonymized review, editorial screening for quantitative/theory fit, external review, and the requirement that two independent positive reviews back a Revise or Accept decision. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - review
@@ -16,10 +18,14 @@ examples:
   - Use commres review process for this task
   - Help me apply commres review process to my current project
 name_zh: "《Communication Research》审稿流程"
+description_ar: "استخدمه لفهم كيفية تقييم Communication Research (CR) للمخطوطة — المراجعة المزدوجة التعمية، والفرز التحريري للملاءمة الكمية/النظرية، والمراجعة الخارجية، وشرط أن تدعم مراجعتان مستقلتان إيجابيتان قرار المراجعة أو القبول. يضع التوقعات ويشكل الورقة لتصمد أمام المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 Communication Research 的评审机制：双匿名评审、编辑对量化取向和理论契合度的初筛、外审，以及需要两位独立审稿人的正面意见才能给出修回或接受决定，帮助投稿前压测和解读决定信。"
 examples_zh:
   - "帮我按 Communication Research 的双盲和量化理论契合标准做投稿前自查"
   - "收到 Communication Research 的决定信，帮我理解两位审稿人和编辑的权重"
+examples_ar:
+  - "استخدم عملية مراجعة أبحاث الاتصال لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # Review Process (commres-review-process)

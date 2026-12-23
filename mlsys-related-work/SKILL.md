@@ -1,5 +1,6 @@
 ---
 name: "mlsys-related-work"
+name_ar: "العمل ذو الصلة في MLSys"
 description: >-
   Use when positioning an MLSys submission against the fast-moving ML-systems literature scattered across OSDI, SOSP, NSDI, ASPLOS, and ML venues, handling arXiv-first and open-source-first prior work, comparing against production systems that have no paper, and writing the delta statement two reviewer cultures will both accept.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - related
@@ -16,10 +18,14 @@ examples:
   - Use mlsys related work for this task
   - Help me apply mlsys related work to my current project
 name_zh: "MLSys 相关工作"
+description_ar: "استخدمه عند تحديد موقع تقديم MLSys مقابل أدبيات أنظمة ML سريعة التغير الموزعة على OSDI وSOSP وNSDI وASPLOS ومنصات ML، والتعامل مع الأعمال السابقة التي تسبق arXiv أو مفتوحة المصدر، والمقارنة مع أنظمة إنتاجية بلا ورقة، وكتابة بيان الفارق الذي تقبله ثقافتا مراجعين."
 description_zh: "帮助 MLSys 稿件在快速演进的机器学习系统文献中定位：覆盖 OSDI、SOSP、NSDI、ASPLOS 与 ML 会议的分散文献，处理先上 arXiv 或先开源的工作，对比没有论文的量产系统，并写出两类审稿人文化都认可的差异声明。"
 examples_zh:
   - "组里说我们的系统没有创新点，帮我按 MLSys 的要求梳理相关工作并写清 delta"
   - "帮我找出这个方向在 OSDI、SOSP 和 MLSys 上的近邻系统，补全 related work"
+examples_ar:
+  - "استخدم العمل ذو الصلة في MLSys لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في MLSys على مشروعي الحالي"
 ---
 
 # MLSys Related Work

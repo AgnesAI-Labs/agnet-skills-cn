@@ -1,5 +1,6 @@
 ---
 name: portkey
+name_ar: "بوابة Portkey للذكاء الاصطناعي"
 description: >-
   Portkey is an AI gateway that sits between an app and LLM providers, adding
   fallbacks, load balancing, retries, caching, guardrails and request
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - gateway
@@ -22,11 +24,15 @@ examples:
   - Use portkey for this task
   - Help me apply portkey to my current project
 name_zh: "Portkey AI 网关"
+description_ar: "Portkey بوابة ذكاء اصطناعي تقع بين التطبيق ومزوّدي LLM، وتضيف بدائل احتياطية وموازنة أحمال وإعادات محاولة وتخزينًا مؤقتًا وحواجز حماية ومراقبة للطلبات خلف واجهة API واحدة متوافقة مع OpenAI. استخدمها حين يُطلب «إضافة بدائل بين OpenAI وAnthropic»، «تخزين ردود LLM مؤقتًا»، «موازنة أحمال مزوّدي LLM»، «تسجيل تكاليف LLM وزمن الاستجابة» أو «إعداد Portkey»."
 description_zh: >-
   Portkey 是位于应用与大语言模型供应商之间的 AI 网关，用统一的 OpenAI 兼容接口提供故障回退、负载均衡、重试、缓存、护栏和请求可观测性，支持 40 多家供应商的 250 多个模型。
 examples_zh:
   - "帮我用 Portkey 在 OpenAI 和 Anthropic 之间配置故障回退，避免单点故障"
   - "在 Portkey 里开启响应缓存并记录每次调用的大语言模型成本和延迟"
+examples_ar:
+  - "استخدم بوابة Portkey للذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق بوابة Portkey للذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # Portkey — AI Gateway for Production LLM Apps

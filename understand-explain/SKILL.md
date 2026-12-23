@@ -1,5 +1,6 @@
 ---
 name: understand-explain
+name_ar: "شرح الشيفرة (Understand-Anything)"
 description: >-
   Explains one file, function, class, table or folder of a codebase in depth,
   starting from the knowledge graph built by the Understand-Anything plugin and
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - code-explanation
   - knowledge-graph
@@ -24,11 +26,15 @@ examples:
   - Use understand explain for this task
   - Help me apply understand explain to my current project
 name_zh: "代码深度讲解"
+description_ar: "يشرح ملفاً أو دالة أو صنفاً أو جدولاً أو مجلداً في قاعدة الشيفرة بعمق، انطلاقاً من رسم المعرفة الذي تبنيه إضافة Understand-Anything ومؤكداً كل عبارة في المصدر. يُستخدم عندما يقول أحدهم «اشرح هذا الملف» أو «كيف تعمل هذه الدالة» أو «خذني في وحدة المجدول» أو «ما الغرض من هذا الصنف ومن يستخدمه» أو «شغّل /understand-explain src/services/scheduler.ts» أو «ورثت هذه الشيفرة فماذا تفعل»، أو يحتاج غوصاً مكتوباً في جزء محدد من المشروع."
 description_zh: >-
   基于 Understand-Anything 知识图谱对单个文件、函数、类、数据表或目录做深入讲解，结合图谱上下文和源码逐行确认，说明其用途、调用方和修改影响。
 examples_zh:
   - "详细讲讲 src/services/scheduler.ts 里的 bookSlot 函数是做什么的"
   - "这个订单表在系统里被哪些功能用到，帮我写份讲解"
+examples_ar:
+  - "استخدم شرح الشيفرة (Understand-Anything) لهذه المهمة"
+  - "ساعدني في تطبيق شرح الشيفرة (Understand-Anything) على مشروعي الحالي"
 ---
 
 # /understand-explain: Deep Dive on a File or Function with Understand-Anything

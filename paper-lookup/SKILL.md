@@ -1,5 +1,6 @@
 ---
 name: paper-lookup
+name_ar: "بحث الأوراق العلمية"
 description: >-
   Searches 18 scholarly APIs for papers, preprints, citations, open-access full
   text, repository records, and journal OA status, and returns results with
@@ -18,6 +19,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - paper
   - lookup
@@ -25,11 +27,15 @@ examples:
   - Use paper lookup for this task
   - Help me apply paper lookup to my current project
 name_zh: "学术论文跨库检索"
+description_ar: "يبحث في 18 واجهة API علمية عن الأوراق والمسودات والاستشهادات والنصوص الكاملة المفتوحة وسجلات المستودعات وحالة الوصول المفتوح للدوريات، ويعيد النتائج بأصل قابل للتكرار. يغطي PubMed وPMC وEurope PMC وbioRxiv وmedRxiv وarXiv وOpenAlex وCrossref وSemantic Scholar وCORE وUnpaywall وOpenCitations وPubTator3 وZenodo وFigshare وROR وBioStudies وDOAJ. استخدمه عند البحث عن أوراق أو استشهادات أو البحث بـ DOI/PMID/arXiv أو الملخصات أو النص الكامل أو ملفات PDF المفتوحة أو المسودات أو رسوم الاستشهاد أو منشورات المؤلفين أو تعليقات الكيانات الطبية الحيوية أو السجلات المودعة (Zenodo، Figshare، BioStudies) أو معرّفات ROR للمؤسسات أو أي استعلام أدبيات علمية. يُفعَّل عند ذكر أي قاعدة بيانات مدعومة أو طلبات مثل «ابحث عن أوراق حول X» أو «ابحث عن DOI هذا» أو «من يستشهد بهذه الورقة» أو «أحضر لي PDF»."
 description_zh: >-
   跨 18 个学术 API 检索论文、预印本、引用关系、开放获取全文和机构记录，覆盖 PubMed、arXiv、OpenAlex、Crossref、Semantic Scholar、Unpaywall、Zenodo 等，并返回可复现的检索来源。
 examples_zh:
   - "帮我检索近三年关于蛋白质结构预测的论文，附上 DOI 和摘要"
   - "查一下这篇论文被哪些文献引用，并找一下它的开放获取 PDF"
+examples_ar:
+  - "استخدم بحث الأوراق العلمية لهذه المهمة"
+  - "ساعدني في تطبيق بحث الأوراق العلمية على مشروعي الحالي"
 ---
 
 # Paper Lookup

@@ -1,5 +1,6 @@
 ---
 name: "hunting-saas-sso-token-abuse"
+name_ar: "صيد إساءة استخدام رموز SSO"
 description: >-
   Hunts for stolen-session and OAuth/PRT token replay (T1550.001) by correlating Microsoft Entra ID SigninLogs SessionId/UniqueTokenIdentifier fields and Okta System Log sso/session events to spot impossible travel, refresh-token reuse, and token use from anomalous ASNs. Use when hunting MFA-bypass via stolen cookies/tokens, investigating impossible-travel alerts, or scoping SaaS lateral movement after phishing.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - saas
   - sso
@@ -17,10 +19,14 @@ examples:
   - Use hunting saas sso token abuse for this task
   - Help me apply hunting saas sso token abuse to my current project
 name_zh: "SaaS SSO 令牌滥用狩猎"
+description_ar: "يصطاد إعادة استخدام الجلسات المسروقة ورموز OAuth/PRT (T1550.001) بربط حقول SessionId/UniqueTokenIdentifier في Microsoft Entra ID SigninLogs وأحداث sso/session في Okta System Log لاكتشاف السفر المستحيل وإعادة استخدام رمز التحديث واستخدام الرموز من ASNs شاذة. استخدمه عند صيد تجاوز MFA عبر ملفات تعريف ارتباط/رموز مسروقة، أو التحقيق في تنبيهات السفر المستحيل، أو تحديد نطاق الحركة الجانبية في SaaS بعد التصيد."
 description_zh: "关联 Microsoft Entra ID SigninLogs 的 SessionId/UniqueTokenIdentifier 与 Okta System Log 的 sso/session 事件，狩猎窃取会话与 OAuth/PRT 令牌重放（T1550.001），识别不可能旅行、刷新令牌复用和异常 ASN 的令牌使用。"
 examples_zh:
   - "关联 Entra ID 登录日志和 Okta 系统日志，找同一 SessionId 在不同国家复用的情况"
   - "排查 MFA 绕过事件，看看有没有被盗 cookie 或 PRT 令牌从异常 ASN 重放登录"
+examples_ar:
+  - "استخدم صيد إساءة استخدام رموز SSO لهذه المهمة"
+  - "ساعدني في تطبيق صيد إساءة استخدام رموز SSO على مشروعي الحالي"
 ---
 # Hunting SaaS SSO Token Abuse
 

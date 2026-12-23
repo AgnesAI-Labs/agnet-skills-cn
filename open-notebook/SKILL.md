@@ -1,5 +1,6 @@
 ---
 name: open-notebook
+name_ar: "Open Notebook"
 description: >-
   Organizes research with the self-hosted Open Notebook alternative to
   NotebookLM. Supports source ingestion (PDFs, web pages, audio, video, and
@@ -13,6 +14,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - open
   - notebook
@@ -20,11 +22,15 @@ examples:
   - Use open notebook for this task
   - Help me apply open notebook to my current project
 name_zh: "Open Notebook 科研笔记本"
+description_ar: "ينظّم البحث باستخدام بديل Open Notebook ذاتي الاستضافة لـ NotebookLM. يدعم إدخال المصادر (ملفات PDF وصفحات الويب والصوت والفيديو ومستندات Office)، ومحادثة المستندات مع الاستشهادات، والبحث النصي والمتجهي، والملاحظات، والتحويلات المخصصة، والبودكاست متعدد المتحدثين. استخدمه عند أتمتة Open Notebook عبر REST API أو ضبط مزودي AI المحليين أو السحابيين، بما في ذلك OpenAI وAnthropic وGoogle وOllama وGroq وMistral."
 description_zh: >-
   管理自托管的 Open Notebook 研究平台，支持导入 PDF、网页、音视频和 Office 文档，提供带引用的文档问答、文本与向量搜索、笔记、转换和播客生成。
 examples_zh:
   - "帮我把这几篇 PDF 论文和网页导入 Open Notebook，做成一个研究笔记本。"
   - "配置 Open Notebook 使用本地 Ollama 模型，并生成一期双人播客。"
+examples_ar:
+  - "استخدم Open Notebook لهذه المهمة"
+  - "ساعدني في تطبيق Open Notebook على مشروعي الحالي"
 ---
 
 # Open Notebook

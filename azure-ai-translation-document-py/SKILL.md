@@ -1,6 +1,8 @@
 ---
 name: azure-ai-translation-document-py
+name_ar: "Azure AI Document Translation (Python)"
 name_zh: "Azure 文档翻译 Python"
+description_ar: "Azure AI Document Translation SDK لترجمة المستندات دفعيًا مع الحفاظ على التنسيق. يُستخدم لترجمة Word وPDF وExcel وPowerPoint وتنسيقات مستندات أخرى على نطاق واسع. التشغيلات: «document translation» و«batch translation» و«translate documents» و«DocumentTranslationClient»."
 description: |-
   Azure AI Document Translation SDK for batch translation of documents with format preservation. Use for translating Word, PDF, Excel, PowerPoint, and other document formats at scale.
   Triggers: "document translation", "batch translation", "translate documents", "DocumentTranslationClient".
@@ -8,12 +10,16 @@ description_zh: "Azure AI 文档翻译 Python SDK：批量翻译文档并保留�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Batch translate these Word documents to Spanish"
   - "Translate this PDF while keeping the layout"
 examples_zh:
   - "把这批 Word 文档批量翻译成西班牙语"
   - "翻译这个 PDF 并保留排版"
+examples_ar:
+  - "ترجم مستندات Word هذه دفعيًا إلى الإسبانية"
+  - "ترجم ملف PDF هذا مع الحفاظ على التخطيط"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: commercial-skills
+name_ar: "مهارات الأعمال التجارية"
 description: >-
   Use when a commercial request needs routing (pricing, deal review, discounts,
   partners, channels, policy, RFPs, forecasts): 'review this deal', 'should we
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - commercial
   - pricing
@@ -21,11 +23,15 @@ examples:
   - Use commercial skills for this task
   - Help me apply commercial skills to my current project
 name_zh: "商业技能路由"
+description_ar: "استخدمه عندما يحتاج طلب تجاري إلى توجيه (التسعير، مراجعة الصفقة، الخصومات، الشركاء، القنوات، السياسة، RFPs، التوقعات): «راجع هذه الصفقة»، «هل نمنح خصماً». يعرض مهارات الأعمال التجارية ويوجّه إلى واحدة منها."
 description_zh: >-
   商业类请求的分发入口，根据定价、交易评审、折扣、合作伙伴、渠道、政策和 RFP 等信号，将请求路由到对应的商业子技能并返回摘要。
 examples_zh:
   - "帮我看看这个客户要的折扣该不该批"
   - "我要 review 一个企业客户的报价方案，应该走哪个商业技能？"
+examples_ar:
+  - "استخدم مهارات الأعمال التجارية لهذه المهمة"
+  - "ساعدني في تطبيق مهارات الأعمال التجارية على مشروعي الحالي"
 ---
 
 # Commercial — Domain Orchestrator

@@ -1,5 +1,6 @@
 ---
 name: "ecai-reproducibility"
+name_ar: "قابلية تكرار ECAI"
 description: >-
   Use when building the reproducibility story for an ECAI paper — a complete proof appendix for theory/KR work, a seeded and cached package for empirical/ML work, provenance pinning for datasets and models, and an anonymized supplement that satisfies double-blind review inside ECAI's tight 7-page body with no separate artifact track.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use ecai reproducibility for this task
   - Help me apply ecai reproducibility to my current project
 name_zh: "ECAI 可复现性"
+description_ar: "استخدمها عند بناء قصة قابلية التكرار لورقة ECAI — ملحق برهان كامل للعمل النظري/KR، وحزمة مبذورة ومخزّنة مؤقتًا للعمل التجريبي/ML، وتثبيت أصل البيانات والنماذج، وملحق مجهول الهوية يلبي المراجعة المزدوجة التعمية داخل متن ECAI الضيق من 7 صفحات دون مسار آثار منفصل."
 description_zh: "构建 ECAI 论文的可复现性材料：理论/KR 工作给出完整证明附录，实证或机器学习工作提供带随机种子和缓存的代码包，固定数据集与模型来源，并用匿名补充材料在 7 页正文和双盲审稿约束下说清可信度。"
 examples_zh:
   - "帮我把这篇 ECAI 机器学习论文的代码整理成带随机种子、匿名且可复现的补充材料"
   - "ECAI 的审稿人会怎么判断我的证明和结果是否可信？帮我准备对应的复现材料"
+examples_ar:
+  - "استخدم قابلية تكرار ECAI لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار ECAI على مشروعي الحالي"
 ---
 
 # ECAI Reproducibility

@@ -1,5 +1,6 @@
 ---
 name: gc-review
+name_ar: "مراجعة المستندات القانونية"
 description: >-
   Use for /c-level-agents:gc-review, or to challenge a term sheet, customer MSA,
   IP assignment or regulatory exposure before signing.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - gc
   - review
@@ -16,11 +18,15 @@ examples:
   - Use gc review for this task
   - Help me apply gc review to my current project
 name_zh: "法务合同风险审查"
+description_ar: "يُستخدم لأمر /c-level-agents:gc-review، أو لمساءلة ورقة الشروط أو اتفاقية خدمات العملاء (MSA) أو نقل الملكية الفكرية أو المخاطر التنظيمية قبل التوقيع."
 description_zh: >-
   以总法律顾问视角，在签署条款清单、客户主服务协议、知识产权转让或涉及监管风险的承诺前，提出六项关键审查问题并列出需外部律师处理的事项。
 examples_zh:
   - "这份客户 MSA 签之前帮我审一下知识产权归属、责任限制和数据处理条款"
   - "要签一份股权激励和 IP 转让协议，帮我列出需要重点问律师的问题"
+examples_ar:
+  - "استخدم مراجعة المستندات القانونية لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة المستندات القانونية على مشروعي الحالي"
 ---
 
 # /c-level-agents:gc-review — General Counsel Forcing Questions

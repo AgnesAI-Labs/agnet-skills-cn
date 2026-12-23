@@ -1,5 +1,6 @@
 ---
 name: "aeri-replication-package"
+name_ar: "حزمة التكرار AER: Insights"
 description: >-
   Use when assembling the data and code deposit for an American Economic Review: Insights (AER: Insights) short-format manuscript to pass the AEA Data and Code Availability Policy and the AEA Data Editor's pre-publication reproducibility check. Builds the package and README; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use aeri replication package for this task
   - Help me apply aeri replication package to my current project
 name_zh: "《American Economic Review: Insights》复现包"
+description_ar: "يُستخدم عند تجميع إيداع البيانات والشيفرة لمخطوطة American Economic Review: Insights (AER: Insights) قصيرة الصيغة لاجتياز سياسة توفر البيانات والشيفرة في AEA وفحص قابلية التكرار قبل النشر لمحرر البيانات في AEA. يبني الحزمة وREADME؛ ولا ينفّذ التحليل."
 description_zh: "构建《American Economic Review: Insights》（AER: Insights）短稿的复现包，满足 AEA 数据与代码可用政策并通过 AEA 数据编辑的出版前复现核查；补充附录中的结果同样在范围内，需提供数据、代码与说明。"
 examples_zh:
   - "帮我把 AER Insights 短稿的代码和数据整理成能通过 AEA 数据编辑核查的复现包"
   - "补充附录里的结果也要复现，复现包该怎么组织？"
+examples_ar:
+  - "استخدم حزمة التكرار AER: Insights لهذه المهمة"
+  - "ساعدني في تطبيق حزمة التكرار AER: Insights على مشروعي الحالي"
 ---
 
 # Replication Package — AEA Data Editor Ready (aeri-replication-package)

@@ -1,5 +1,6 @@
 ---
 name: "jfr-tables-figures"
+name_ar: "الجداول والأشكال — 金融研究"
 description: >-
   Use to finalize the main tables and figures of a 《金融研究》 (Journal of Financial Research) manuscript to journal house style — trimming over-wide regression tables, standardizing significance/standard-error notes, and ensuring continuous numbering of tables, figures, equations, and footnotes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jfr tables figures for this task
   - Help me apply jfr tables figures to my current project
 name_zh: "《金融研究》图表规范"
+description_ar: "استخدمها لإنهاء الجداول والأشكال الرئيسية لمخطوطة 《金融研究》 (Journal of Financial Research) وفق أسلوب المجلة — تقليم جداول الانحدار العريضة جدًا، وتوحيد ملاحظات الدلالة/الخطأ المعياري، وضمان الترقيم المتصل للجداول والأشكال والمعادلات والحواشي."
 description_zh: "按《金融研究》体例收尾主表与主图：精简过宽的回归表、规范标准误与显著性注释、统一表、图、公式和脚注的连续编号，并把次要结果移到稳健性部分或附录。"
 examples_zh:
   - "我的主回归表列太多了，帮我按《金融研究》风格精简并规范表注"
   - "帮我检查稿子的标题、表格、图和脚注编号是否分别连续"
+examples_ar:
+  - "استخدم الجداول والأشكال — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — 金融研究 على مشروعي الحالي"
 ---
 
 # 表格与图（jfr-tables-figures）

@@ -1,5 +1,6 @@
 ---
 name: fzf
+name_ar: "الباحث الضبابي fzf"
 description: >-
   fzf is a command-line fuzzy finder that filters any list of lines, such as
   files, git branches, processes or command history, as you type and prints the
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - fzf
   - fuzzy-finder
@@ -25,11 +27,15 @@ examples:
   - Use fzf for this task
   - Help me apply fzf to my current project
 name_zh: "fzf 模糊查找"
+description_ar: "fzf أداة بحث ضبابي لسطر الأوامر تصفي أي قائمة أسطر، مثل الملفات أو فروع git أو العمليات أو سجل الأوامر، أثناء الكتابة وتطبع الاختيار. يُستخدم عندما يطلب المستخدم «اختيار ملف ببحث ضبابي» أو «إضافة سجل ضبابي إلى Ctrl-R» أو «معاينة الملفات أثناء البحث» أو «اختيار فرع git تفاعليًا» أو «إعداد اختصارات لوحة مفاتيح fzf»، أو عندما يحتاج سكربت إلى مطابقة ضبابية غير تفاعلية عبر `fzf --filter`. يغطي التثبيت وتكامل الصدفة وFZF_DEFAULT_COMMAND وFZF_DEFAULT_OPTS ونوافذ المعاينة واختصارات لوحة المفاتيح وأعلام البرمجة النصية."
 description_zh: >-
   命令行模糊查找工具，可边输入边过滤文件、git 分支、进程或命令历史并输出选中项，也能用 --filter 在脚本里做非交互式匹配。
 examples_zh:
   - "帮我在 zsh 里配置 Ctrl-R 模糊搜索历史命令，并加上文件预览"
   - "写个脚本用 fzf --filter 从日志列表里筛出匹配的关键字"
+examples_ar:
+  - "استخدم الباحث الضبابي fzf لهذه المهمة"
+  - "ساعدني في تطبيق الباحث الضبابي fzf على مشروعي الحالي"
 ---
 
 # fzf — fuzzy finder for any list in the terminal

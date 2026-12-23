@@ -1,5 +1,6 @@
 ---
 name: zenml
+name_ar: "خطوط أنابيب التعلم الآلي في ZenML"
 description: >-
   ZenML is an open-source Python framework for writing machine learning
   pipelines as typed steps whose inputs and outputs are versioned automatically,
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - zenml
   - mlops
@@ -25,11 +27,15 @@ examples:
   - Use zenml for this task
   - Help me apply zenml to my current project
 name_zh: "ZenML 机器学习流水线"
+description_ar: "ZenML إطار عمل مفتوح المصدر بلغة Python لكتابة خطوط أنابيب التعلم الآلي كخطوات مُنمّطة تُدار مدخلاتها ومخرجاتها تلقائيًا بالإصدارات، ولتشغيل الشيفرة نفسها محليًا أو على Kubernetes وAirflow وSageMaker وغيرها من الخلفيات. يُستخدم عندما يطلب المستخدم «بناء خط أنابيب تعلم آلي»، «تتبع تشغيلات تدريب النماذج والقطع الفنية»، «جعل نص التدريب قابلاً لإعادة الإنتاج»، «إصدار مجموعات البيانات والنماذج»، أو «تشغيل خط أنابيب على بنية أخرى». يغطي @step و@pipeline، وzenml init، والحزم، وإعدادات التشغيل، والقطع الفنية، ومستوى تحكم النموذج (Model control plane)، وCLI."
 description_zh: >-
   ZenML 是开源 Python 框架，用带类型标注的 step 编写机器学习流水线，自动对输入输出做版本管理，并可在本地或 Kubernetes、Airflow、SageMaker 等后端运行同一份代码。适用于构建 ML 流水线、追踪训练产物与模型、提升实验可复现性。
 examples_zh:
   - "把我的流失预测训练脚本改写成 ZenML 的 step 和 pipeline，并记录每次运行的产物"
   - "用 ZenML 把同一套训练流水线从本地切换到远程 stack 上运行"
+examples_ar:
+  - "استخدم خطوط أنابيب التعلم الآلي في ZenML لهذه المهمة"
+  - "ساعدني في تطبيق خطوط أنابيب التعلم الآلي في ZenML على مشروعي الحالي"
 ---
 
 # ZenML — ML pipelines with automatic artifact and model versioning

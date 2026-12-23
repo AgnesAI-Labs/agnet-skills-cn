@@ -1,5 +1,6 @@
 ---
 name: "the-plant-cell"
+name_ar: "مجلة The Plant Cell"
 description: >-
   Use when targeting The Plant Cell or deciding whether a plant biology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - plant
   - cell
@@ -15,10 +17,14 @@ examples:
   - Use the plant cell for this task
   - Help me apply the plant cell to my current project
 name_zh: "《The Plant Cell》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Plant Cell أو تحديد ما إذا كانت مخطوطة في بيولوجيا النبات تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "评估植物生物学稿件与《The Plant Cell》的匹配度。作为 ASPB 旗舰刊，它看重植物生长、发育、胁迫响应、代谢与基因表达等方向的机制性发现，技能会核对机制证据、定位框定、体例要求并提示桌拒风险。"
 examples_zh:
   - "我的植物基因表达调控稿子适不适合投 The Plant Cell？"
   - "对照 The Plant Cell 的要求检查我的机制证据和投稿格式"
+examples_ar:
+  - "استخدم مجلة The Plant Cell لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Plant Cell على مشروعي الحالي"
 ---
 
 # The Plant Cell (the-plant-cell)

@@ -1,5 +1,6 @@
 ---
 name: "ecai-related-work"
+name_ar: "العمل ذو الصلة في ECAI"
 description: >-
   Use when writing the ECAI related-work section — covering the relevant general-AI lanes (symbolic, learning, multi-agent, application) for a broad reviewer pool, writing delta-first positioning, keeping self-citations double-blind, and doing it within a tight reference budget (1 page standalone / 2 pages in IJCAI-ECAI 2026).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - related
@@ -16,10 +18,14 @@ examples:
   - Use ecai related work for this task
   - Help me apply ecai related work to my current project
 name_zh: "ECAI 相关工作"
+description_ar: "استخدمها عند كتابة قسم العمل ذي الصلة في ECAI — تغطية مسارات الذكاء الاصطناعي العام ذات الصلة (الرمزي، والتعلم، والوكلاء المتعددين، والتطبيقات) لمجموعة مراجعين واسعة، وكتابة تحديد موقع يبدأ بالفارق، وإبقاء الاستشهادات الذاتية مزدوجة التعمية، وفعل ذلك ضمن ميزانية مراجع ضيقة (صفحة واحدة مستقلة / صفحتان في IJCAI-ECAI 2026)."
 description_zh: "撰写 ECAI 论文的相关工作：覆盖符号推理、机器学习、多智能体与应用等广谱 AI 方向以应对多元审稿人，采用差异优先的定位方式、保持自引双盲，并在 1 页或 2 页的紧凑参考文献预算内完成。"
 examples_zh:
   - "帮我重写这篇 ECAI 论文的 related work，既要覆盖规划和 ML 两条线又要控制在 1 页内"
   - "ECAI 审稿人可能来自 KR 和 ML 两个方向，我的相关工作该补哪些文献并怎么对比定位？"
+examples_ar:
+  - "استخدم العمل ذو الصلة في ECAI لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في ECAI على مشروعي الحالي"
 ---
 
 # ECAI Related Work

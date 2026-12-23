@@ -1,5 +1,6 @@
 ---
 name: "jeem-identification"
+name_ar: "التحديد — JEEM"
 description: >-
   Use when the identification argument is the bottleneck for a Journal of Environmental Economics and Management (JEEM) manuscript — an environmental-policy causal design, a climate/weather IV, or a revealed- or stated-preference valuation. Stress-tests the data-to-welfare mapping before exhibits are finalized; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jeem identification for this task
   - Help me apply jeem identification to my current project
 name_zh: "《Journal of Environmental Economics and Management》识别策略"
+description_ar: "استخدمها عندما تكون حجة التحديد هي العقبة لمخطوطة Journal of Environmental Economics and Management (JEEM) — تصميم سببي لسياسة بيئية، أو أداة مناخية/جوية (IV)، أو تقييم بالتفضيلات المكشوفة أو المعلنة. تختبر ربط البيانات بالرفاهية قبل إنهاء العروض؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "检验 JEEM 稿件的识别论证是否同时做到因果或偏好可信且参数与福利相关（边际损害、支付意愿、成本转嫁或减排成本），重点应对空间排序、监测站点选择、天气内生性和陈述偏好偏差等环经特有威胁。"
 examples_zh:
   - "我的排污权交易研究用交错 DID，帮我按 JEEM 标准检查识别策略"
   - "陈述偏好调查里的支付意愿可能受假想偏差影响，怎么设计识别与检验"
+examples_ar:
+  - "استخدم التحديد — JEEM لهذه المهمة"
+  - "ساعدني في تطبيق التحديد — JEEM على مشروعي الحالي"
 ---
 
 # Identification Strategy (jeem-identification)

@@ -1,5 +1,6 @@
 ---
 name: taxhacker
+name_ar: "TaxHacker"
 description: >-
   Self-hosted AI accounting tool that analyzes receipts, invoices, and bank
   transactions using LLMs. Use when: automating personal/business bookkeeping,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - accounting
   - tax
@@ -21,11 +23,15 @@ examples:
   - Use taxhacker for this task
   - Help me apply taxhacker to my current project
 name_zh: "TaxHacker 智能记账"
+description_ar: "أداة محاسبة بالذكاء الاصطناعي مستضافة ذاتيًا تحلّل الإيصالات والفواتير ومعاملات البنك باستخدام LLMs. استخدمه عند: أتمتة المحاسبة الشخصية/التجارية، أو تصنيف المصروفات بالذكاء الاصطناعي، أو إعداد المستندات الضريبية، أو بناء أدوات مالية مستضافة ذاتيًا."
 description_zh: >-
   自托管 AI 记账工具 TaxHacker，用大语言模型识别收据、发票和银行流水并自动分类，支持多币种汇率和历史税务报表导出。
 examples_zh:
   - "用 Docker 部署 TaxHacker 并配置 OpenAI 作为 AI 提供方"
   - "上传这一季度的发票和银行流水，生成可交给会计的报表"
+examples_ar:
+  - "استخدم TaxHacker لهذه المهمة"
+  - "ساعدني في تطبيق TaxHacker على مشروعي الحالي"
 ---
 
 # TaxHacker

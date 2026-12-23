@@ -1,5 +1,6 @@
 ---
 name: airflow-dag-patterns
+name_ar: "أنماط DAG في Airflow"
 description: >-
   Build production Apache Airflow DAGs with best practices for operators,
   sensors, testing, and deployment. Use when creating data pipelines,
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - airflow
   - dag
@@ -18,11 +20,15 @@ examples:
   - Use airflow dag patterns for this task
   - Help me apply airflow dag patterns to my current project
 name_zh: "Airflow DAG 最佳实践"
+description_ar: "يبني مخططات DAG إنتاجية في Apache Airflow بأفضل الممارسات للمشغّلات (operators) والمستشعرات (sensors) والاختبار والنشر. يُستخدم عند إنشاء خطوط أنابيب بيانات، أو تنسيق سير العمل، أو جدولة مهام دفعية."
 description_zh: >-
   提供生产级 Apache Airflow DAG 的编写模式与最佳实践，涵盖 TaskFlow API、操作符与传感器、依赖设计、本地测试、超时和幂等性等要点，适用于搭建数据管道与批处理调度。
 examples_zh:
   - "帮我按最佳实践设计一个从 S3 抽取订单数据到数仓的 Airflow DAG"
   - "检查这个 Airflow DAG 有没有用 depends_on_past 或硬编码日期之类的问题"
+examples_ar:
+  - "استخدم أنماط DAG في Airflow لهذه المهمة"
+  - "ساعدني في تطبيق أنماط DAG في Airflow على مشروعي الحالي"
 ---
 
 # Apache Airflow DAG Patterns

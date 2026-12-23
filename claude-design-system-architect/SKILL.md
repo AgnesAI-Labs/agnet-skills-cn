@@ -1,5 +1,6 @@
 ---
 name: claude-design-system-architect
+name_ar: "مهندس نظام التصميم Claude"
 description: >-
   Generate a complete, premium design system from a brand brief or an existing
   site — color tokens, type scale, spacing/radius/elevation, motion language,
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - claude
   - design
@@ -22,11 +24,15 @@ examples:
   - Use claude design system architect for this task
   - Help me apply claude design system architect to my current project
 name_zh: "设计系统架构师"
+description_ar: "توليد نظام تصميم كامل وفاخر من موجز علامة تجارية أو موقع قائم — رموز ألوان، ومقياس خطوط، وتباعد/استدارة/ارتفاع، ولغة حركة، ومواصفات مكوّنات — مُصدَّرًا كتهيئة Tailwind ومتغيرات CSS ووثيقة استخدام. مبني ليبدو تحريريًا ومصنوعًا بشريًا لا مولّدًا من قالب. تُستخدم عند بدء منتج/موقع جديد، أو توحيد واجهة غير متسقة، أو تقنين علامة في رموز قابلة لإعادة الاستخدام."
 description_zh: >-
   根据品牌简报或现有网站生成完整设计系统，包括颜色 token、字号阶梯、间距与圆角、动效语言和组件规范，并导出为 Tailwind 配置、CSS 变量和使用文档。
 examples_zh:
   - "根据我们的品牌简报搭一套设计系统，输出 Tailwind 配置和 CSS 变量"
   - "把现在风格不统一的 UI 梳理成可复用的设计 token"
+examples_ar:
+  - "استخدم مهندس نظام التصميم Claude لهذه المهمة"
+  - "ساعدني في تطبيق مهندس نظام التصميم Claude على مشروعي الحالي"
 ---
 
 # Claude Design System Architect

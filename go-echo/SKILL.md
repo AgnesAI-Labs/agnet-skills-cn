@@ -1,5 +1,6 @@
 ---
 name: go-echo
+name_ar: "إطار Echo لـ Go"
 description: >-
   Echo is a minimalist, high-performance Go web framework for REST APIs, with a
   fast router, route groups, middleware, request binding and validation, and
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - go
   - web-framework
@@ -22,11 +24,15 @@ examples:
   - Use go echo for this task
   - Help me apply go echo to my current project
 name_zh: "Go Echo Web 框架"
+description_ar: "Echo إطار عمل ويب بسيط وعالي الأداء للغة Go لبناء واجهات REST API، مع موجّه سريع ومجموعات مسارات وبرمجيات وسيطة وربط الطلبات والتحقق منها ومعالجة مركزية للأخطاء. استخدمه عند طلب بناء API بلغة Go باستخدام Echo، أو إضافة مصادقة JWT أو CORS أو تحديد معدل الطلبات أو تسجيل الطلبات إلى تطبيق Echo، أو ربط JSON والتحقق منه، أو ترحيل كود Echo v4 إلى v5."
 description_zh: >-
   Echo 是轻量高性能的 Go Web 框架，提供路由、路由组、中间件、请求绑定校验和集中错误处理，涵盖 JWT 认证、CORS、限流以及 v4 到 v5 的迁移。
 examples_zh:
   - "用 Echo v5 写一个分页用户列表接口，绑定并校验 JSON 请求体。"
   - "给 /api/v1 下的路由加 JWT 认证中间件，/health 保持公开。"
+examples_ar:
+  - "استخدم إطار Echo لـ Go لهذه المهمة"
+  - "ساعدني في تطبيق إطار Echo لـ Go على مشروعي الحالي"
 ---
 
 # Echo — High-Performance Go Web Framework

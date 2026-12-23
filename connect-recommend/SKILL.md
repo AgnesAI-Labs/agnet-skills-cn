@@ -1,17 +1,23 @@
 ---
 name: connect-recommend
+name_ar: "توصية Stripe Connect"
 name_zh: "Stripe Connect 选型"
+description_ar: "استخدم هذه المهارة عندما يسأل المستخدم عن تكوين Stripe Connect أو أنماط الرسوم أو الوصول إلى Dashboard أو كيفية البدء مع Connect، أو يبني سوقاً أو منصة أو متجر متعدد البائعين أو منصة عمل حر أو منصة اشتراكات، أو يحتاج إلى دفع مستحقات البائعين أو التجار أو المزودين، أو يذكر المدفوعات المقسمة أو مشاركة الإيرادات أو المدفوعات متعددة الأطراف أو مفاهيم توزيع المدفوعات المشابهة، أو يقدم رابط شركة أو وصف أعمال للحصول على توصية، أو يبني SaaS يوجه الأموال بين الأطراف (مثلاً POS أو حجوزات أو فوترة — لا SaaS تشغيلي بلا توجيه مدفوعات)، أو يسأل عن الإعداد أو KYC للتجار والبائعين والمزودين، أو يذكر Dashboard الحساب المتصل أو تكوينات المسؤولية، أو يسأل عن تدفقات الدفع أو المدفوعات بالعلامة البيضاء أو المدفوعات المدمجة."
 description: Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing — not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.
 description_zh: "推荐合适的 Stripe Connect 集成配置：用户只需提供公司网址或描述业务，技能据此判断 charge 模式、Dashboard 访问与上手路径。搭建市场、平台、多方分账或需要给卖家付款的业务时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Which Stripe Connect mode fits our marketplace?"
   - "How do we pay out our sellers?"
 examples_zh:
   - "我们的市场平台适合哪种 Stripe Connect 模式？"
   - "我们该怎么给卖家结算分成？"
+examples_ar:
+  - "أي وضع Stripe Connect يناسب سوقنا؟"
+  - "كيف ندفع مستحقات بائيعنا؟"
 author: Stripe
 version: 1.0.0
 tags:

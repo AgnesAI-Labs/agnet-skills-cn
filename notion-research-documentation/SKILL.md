@@ -8,10 +8,17 @@ description_zh: 把调研结果汇总成简报
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+description_ar: "ابحث عبر Notion ولخّص النتائج في وثائق منظّمة؛ يُستخدم عند جمع المعلومات من مصادر Notion متعددة لإنتاج موجزات أو مقارنات أو تقارير مع استشهادات."
+name_ar: "توثيق الأبحاث في Notion"
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 把这次调研整理成一份简报
   - 把这些资料汇总成 Notion 文档
   - 整理一份研究摘要
+examples_ar:
+  - "حوّل هذا البحث إلى موجز"
+  - "اجمع هذه المواد في مستند Notion"
+  - "اكتب ملخصًا بحثيًا"
 examples:
   - Turn this research into a brief
   - Compile these materials into a Notion doc

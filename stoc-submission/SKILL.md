@@ -1,5 +1,6 @@
 ---
 name: "stoc-submission"
+name_ar: "تقديم ورقة إلى STOC"
 description: >-
   Use when auditing a STOC (ACM Symposium on Theory of Computing) submission for HotCRP readiness — the abstract + table-of-contents + first-12-pages reading rule, single-column 11-point format, double-blind hygiene, the SIGACT prior/simultaneous-publication policy, and deadline-week sequencing before the November cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use stoc submission for this task
   - Help me apply stoc submission to my current project
 name_zh: "STOC 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم STOC (ACM Symposium on Theory of Computing) لجهوزية HotCRP — قاعدة قراءة الملخص + جدول المحتويات + أول 12 صفحة، وصيغة 11 نقطة بعمود واحد، ونظافة الإخفاء المزدوج، وسياسة SIGACT للنشر السابق/المتزامن، وترتيب أسبوع الموعد قبل قاطع نوفمبر."
 description_zh: "在上传 STOC（ACM 计算理论研讨会）HotCRP 前审计投稿：摘要加目录加前 12 页的阅读规则、单栏 11 磅格式、双盲清理、SIGACT 关于先发表与同时投稿的政策，以及 11 月截止周的时间安排。"
 examples_zh:
   - "准备提交 STOC 了，帮我按 HotCRP 要求和前 12 页阅读规则做投稿检查"
   - "STOC 的双盲匿名和 SIGACT 同时投稿政策我有没有踩雷，帮我审一遍"
+examples_ar:
+  - "استخدم تقديم ورقة إلى STOC لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ورقة إلى STOC على مشروعي الحالي"
 ---
 
 # STOC Submission

@@ -1,5 +1,6 @@
 ---
 name: "conbio-submission"
+name_ar: "تقديم Conservation Biology"
 description: >-
   Use when running the final pre-submission preflight for Conservation Biology via Wiley's ScholarOne Manuscript Central — article-type selection, double-blind preparation, word/abstract caps, Style Guide formatting, data-availability statement, and declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use conbio submission for this task
   - Help me apply conbio submission to my current project
 name_zh: "《Conservation Biology》投稿检查"
+description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ Conservation Biology عبر ScholarOne Manuscript Central من Wiley — اختيار نوع المقال، والتحضير للتعمية المزدوجة، وحدود الكلمات/الملخص، والتنسيق وفق دليل الأسلوب، وبيان توافر البيانات، والإقرارات. فحوصات أخيرة؛ ولا يصوغ المحتوى."
 description_zh: "通过 Wiley 的 ScholarOne Manuscript Central 向《Conservation Biology》投稿前的最终预检，核对文章类型、双盲匿名、字数与摘要上限、Style Guide 格式、数据可用性声明和各项声明。"
 examples_zh:
   - "明天要投 Conservation Biology，帮我做一遍投稿前预检"
   - "帮我检查 ScholarOne 上传的稿件有没有泄露作者信息"
+examples_ar:
+  - "استخدم تقديم Conservation Biology لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Conservation Biology على مشروعي الحالي"
 ---
 
 # Submission Preflight (conbio-submission)

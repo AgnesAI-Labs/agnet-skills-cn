@@ -1,5 +1,6 @@
 ---
 name: "implementing-email-sandboxing-with-proofpoint"
+name_ar: "تنفيذ عزل البريد باستخدام Proofpoint"
 description: >-
   Email sandboxing detonates suspicious attachments and URLs in isolated environments to detect zero-day malware and evasive phishing payloads. Proofpoint Targeted Attack Protection (TAP) is an industry
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - email
   - sandboxing
@@ -16,10 +18,14 @@ examples:
   - Use implementing email sandboxing with proofpoint for this task
   - Help me apply implementing email sandboxing with proofpoint to my current project
 name_zh: "Proofpoint 邮件沙箱"
+description_ar: "تفحص صناديق البريد المعزولة المرفقات وعناوين URL المشبوهة في بيئات معزولة للكشف عن البرمجيات الخبيثة ذات الثغرات اليومية وحمولات التصيد المراوغة. تعد Proofpoint Targeted Attack Protection (TAP) حلاً رائداً في القطاع."
 description_zh: "利用 Proofpoint Targeted Attack Protection（TAP）在隔离环境中引爆可疑附件和 URL，通过多阶段沙箱分析检测零日恶意软件和规避式钓鱼载荷，并给出威胁评分与投递处置建议。"
 examples_zh:
   - "配置 Proofpoint TAP 对可疑附件做沙箱引爆，并说明误报时怎么放行"
   - "分析这封绕过网关的邮件，看 Proofpoint 沙箱为什么没拦下它的附件"
+examples_ar:
+  - "استخدم تنفيذ عزل البريد باستخدام Proofpoint لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ عزل البريد باستخدام Proofpoint على مشروعي الحالي"
 ---
 # Implementing Email Sandboxing with Proofpoint
 

@@ -1,5 +1,6 @@
 ---
 name: "en-agrienv-journal-workflow"
+name_ar: "سير عمل مجلات الزراعة والبيئة"
 description: >-
   Use when deciding which English agriculture / environment / earth-science journal skill to invoke next, comparing fit across the 30-journal agriculture-and-environment roadmap, or routing a manuscript before venue-specific re-framing. Routes by sub-field (agronomy / plant / soil / food / environment / earth / climate), contribution type, and evidence shape (field trial / lab assay / observational survey / model / dataset).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - en
   - agrienv
@@ -17,10 +19,14 @@ examples:
   - Use en agrienv journal workflow for this task
   - Help me apply en agrienv journal workflow to my current project
 name_zh: "英文农业与环境期刊工作流"
+description_ar: "استخدمها عند تقرير أي مهارة مجلة إنجليزية في الزراعة/البيئة/علوم الأرض تستدعيها تاليًا، أو مقارنة الملاءمة عبر خريطة الـ 30 مجلة للزراعة والبيئة، أو توجيه مخطوطة قبل إعادة التأطير الخاص بالمنصة. توجّه حسب المجال الفرعي (الزراعة / النبات / التربة / الغذاء / البيئة / الأرض / المناخ)، ونوع الإسهام، وشكل الدليل (تجربة حقلية / فحص مختبري / مسح رصدي / نموذج / مجموعة بيانات)."
 description_zh: "农业与环境方向英文期刊的投稿路由：覆盖 30 本农业与环境期刊路线图，先按子领域（农学、植物、土壤、食品、环境、地球、气候）、贡献类型和证据形态（田间试验、实验室分析、观测调查、模型、数据集）分类，再转入对应单刊技能。"
 examples_zh:
   - "我这篇土壤重金属的田间试验论文，该从农业与环境期刊里挑哪本投？"
   - "帮我按子领域和证据形态，在 30 本英文农业环境期刊里找最匹配的几本"
+examples_ar:
+  - "استخدم سير عمل مجلات الزراعة والبيئة لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل مجلات الزراعة والبيئة على مشروعي الحالي"
 ---
 
 # Agriculture & environment journal workflow (en-agrienv-journal-workflow)

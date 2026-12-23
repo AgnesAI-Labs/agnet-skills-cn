@@ -1,17 +1,23 @@
 ---
 name: quarkus-tdd
+name_ar: "التطوير الموجه بالاختبار في Quarkus"
 name_zh: "Quarkus TDD"
+description_ar: "التطوير الموجّه بالاختبار لـ Quarkus 3.x LTS باستخدام JUnit 5 وMockito وREST Assured واختبارات Camel وJaCoCo. يُستخدم عند إضافة ميزات أو إصلاح أخطاء أو إعادة هيكلة الخدمات الموجهة بالأحداث."
 description: Desarrollo guiado por pruebas para Quarkus 3.x LTS usando JUnit 5, Mockito, REST Assured, pruebas Camel y JaCoCo. Usar al agregar funcionalidades, corregir bugs o refactorizar servicios orientados a eventos.
 description_zh: "Quarkus 3.x LTS 的测试驱动开发：JUnit 5、Mockito、REST Assured、Camel 测试与 JaCoCo，单测+集成 80% 以上覆盖率，适配事件驱动架构。加功能或修 bug 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write the test first for this endpoint"
   - "Raise coverage to 80% with JaCoCo"
 examples_zh:
   - "先写测试再实现这个接口"
   - "用 JaCoCo 把覆盖率提到 80%"
+examples_ar:
+  - "اكتب الاختبار أولًا لنقطة النهاية هذه"
+  - "ارفع التغطية إلى 80% باستخدام JaCoCo"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

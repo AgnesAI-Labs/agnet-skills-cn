@@ -1,5 +1,6 @@
 ---
 name: "detecting-dependency-confusion"
+name_ar: "كشف ارتباك التبعيات"
 description: >-
   Detect and prevent dependency confusion (public-over-private package name resolution) in npm, PyPI, and Maven by enumerating claimable internal package names with tools like `confused` and OWASP `dep-scan`, then enforcing source restrictions via `.npmrc`, `pip.conf`/`pyproject.toml`, and Maven `settings.xml`. Use when onboarding a repo to a supply-chain security program, auditing lockfiles/manifests for confusable dependencies, or after an incident that may have leaked internal package names.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dependency
   - confusion
@@ -15,10 +17,14 @@ examples:
   - Use detecting dependency confusion for this task
   - Help me apply detecting dependency confusion to my current project
 name_zh: "依赖混淆攻击检测"
+description_ar: "اكتشف ومنع ارتباك التبعيات (تحليل اسم حزمة عام فوق خاص) في npm وPyPI وMaven عبر تعداد أسماء الحزم الداخلية القابلة للمطالبة بأدوات مثل confused وOWASP dep-scan، ثم فرض قيود المصادر عبر .npmrc وpip.conf/pyproject.toml وMaven settings.xml. استخدمها عند إدراج مستودع في برنامج أمان سلسلة التوريد، أو تدقيق ملفات القفل/التعريف لتبعيات قابلة للالتباس، أو بعد حادث قد يكون سرّب أسماء حزم داخلية."
 description_zh: "针对 npm、PyPI 和 Maven 的依赖混淆（公有源覆盖私有包名）问题，用 confused 和 OWASP dep-scan 枚举可被抢注的内部包名，并通过 .npmrc、pip.conf/pyproject.toml 和 Maven settings.xml 限制包源。"
 examples_zh:
   - "检查我们内部 npm 包名有没有在公共仓库被抢注的风险"
   - "帮这个仓库配置 .npmrc 和 pip.conf，限制只从私有源拉取依赖"
+examples_ar:
+  - "استخدم كشف ارتباك التبعيات لهذه المهمة"
+  - "ساعدني في تطبيق كشف ارتباك التبعيات على مشروعي الحالي"
 ---
 # Detecting Dependency Confusion
 

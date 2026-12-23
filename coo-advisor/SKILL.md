@@ -1,5 +1,6 @@
 ---
 name: coo-advisor
+name_ar: "مستشار العمليات"
 description: >-
   Use for operations leadership: process design, OKR execution, operating
   cadence, bottlenecks or scaling playbooks. Tracks OKRs with okr_tracker.py and
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - coo
   - advisor
@@ -17,11 +19,15 @@ examples:
   - Use coo advisor for this task
   - Help me apply coo advisor to my current project
 name_zh: "COO 运营顾问"
+description_ar: "استخدمه لقيادة العمليات: تصميم العملية، وتنفيذ OKR، وإيقاع التشغيل، وحل الاختناقات أو كتب التشغيل للتوسع. يتتبع OKRs باستخدام okr_tracker.py ويحلل الكفاءة باستخدام ops_efficiency_analyzer.py."
 description_zh: >-
   面向运营负责人的决策支持，覆盖流程设计、OKR 执行与运营节奏、瓶颈诊断和规模化打法，并附带 OKR 跟踪与运营效率分析脚本。
 examples_zh:
   - "帮我把公司年度目标拆解成季度 OKR 并制定每周运营节奏"
   - "分析我们团队目前的流程瓶颈，给出可落地的改进方案"
+examples_ar:
+  - "استخدم مستشار العمليات لهذه المهمة"
+  - "ساعدني في تطبيق مستشار العمليات على مشروعي الحالي"
 ---
 
 # COO Advisor

@@ -1,5 +1,6 @@
 ---
 name: "devpsych-study-design"
+name_ar: "تصميم دراسة علم النفس التنموي"
 description: >-
   Use when designing studies for a Developmental Psychology (APA) manuscript so they can actually support a developmental-change claim. Covers age-appropriate experimental and longitudinal designs, age vs. cohort confounds, attrition, measurement invariance across ages, sample-size justification, and ethics with minors and vulnerable populations. Strengthens the design and pre-analysis plan; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - study
@@ -16,10 +18,14 @@ examples:
   - Use devpsych study design for this task
   - Help me apply devpsych study design to my current project
 name_zh: "《Developmental Psychology》研究设计"
+description_ar: "استخدمها عند تصميم دراسات لمخطوطة في Developmental Psychology (APA) بحيث تدعم فعلًا ادعاء التغير التنموي. تغطي التصاميم التجريبية والطولية الملائمة للعمر، والخلط بين العمر والفوج، والتسرب، وثبات القياس عبر الأعمار، وتبرير حجم العينة، والأخلاقيات مع القاصرين والفئات الضعيفة. تعزّز التصميم وخطة ما قبل التحليل ولا تكتب الكود."
 description_zh: "在数据收集前为《Developmental Psychology》设计能支撑发展变化主张的研究：选择适龄的实验或纵向设计，处理年龄与队列混淆、流失、跨年龄测量不变性和未成年人伦理，论证样本量并准备预分析计划。"
 examples_zh:
   - "我要设计一项从儿童到青少年的追踪研究，帮我检查年龄队列混淆和流失风险"
   - "帮我为 Developmental Psychology 稿件写预注册和分析计划，论证测量不变性和样本量"
+examples_ar:
+  - "استخدم تصميم دراسة علم النفس التنموي لهذه المهمة"
+  - "ساعدني في تطبيق تصميم دراسة علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Study Design (devpsych-study-design)

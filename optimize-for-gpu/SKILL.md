@@ -1,5 +1,6 @@
 ---
 name: optimize-for-gpu
+name_ar: "تحسين الأداء لـ GPU"
 description: >-
   GPU-accelerates scientific Python on NVIDIA hardware and verifies that the
   result is correct and faster. Use for CUDA/GPU optimization; CPU-bound NumPy,
@@ -15,6 +16,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - optimize
   - for
@@ -23,11 +25,15 @@ examples:
   - Use optimize for gpu for this task
   - Help me apply optimize for gpu to my current project
 name_zh: "GPU 科学计算加速"
+description_ar: "يسرّع Python العلمي على عتاد NVIDIA عبر GPU ويتحقق من صحة النتيجة وسرعتها. استخدمه لتحسين CUDA/GPU؛ أو أحمال عمل NumPy وSciPy وpandas وscikit-learn وNetworkX وscikit-image وvector-search ومعالجة الصور والرسوم البيانية والمحاكاة وI/O الملفات المرتبطة بـ CPU؛ أو أسئلة CuPy وcuDF وcuML وcuGraph وcuVS وcuCIM وKvikIO وWarp وNewton وNumba-CUDA وRAFT؛ وعنق الزجاجة في التوصيف ونقل الذاكرة والنوى وGPU المتعددة. استخدمه أيضًا عندما تكون شيفرة Python الكبيرة المتوازية للبيانات بطيئة ويكون تسريع GPU خيارًا معقولاً، حتى لو لم يذكر المستخدم CUDA."
 description_zh: >-
   面向 NVIDIA GPU 加速科学计算 Python 代码，使用 CuPy、RAPIDS、Numba-CUDA 等工具优化 NumPy、pandas、scikit-learn 等负载，并通过基准测试验证结果正确且确实更快。
 examples_zh:
   - "这段 NumPy 向量检索代码太慢，帮我评估并改写成 CuPy GPU 版本"
   - "帮我分析这个 pandas 数据处理流程的 GPU 加速瓶颈并做基准测试"
+examples_ar:
+  - "استخدم تحسين الأداء لـ GPU لهذه المهمة"
+  - "ساعدني في تطبيق تحسين الأداء لـ GPU على مشروعي الحالي"
 ---
 
 # GPU Optimization for Python with NVIDIA

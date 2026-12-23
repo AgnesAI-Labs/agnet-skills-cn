@@ -1,5 +1,6 @@
 ---
 name: competitive-teardown
+name_ar: "تفكيك المنافسين"
 description: >-
   Deep competitor teardown: pricing, reviews, hiring, SEO, UX, scored across 12
   dimensions with SWOT and positioning maps. Use whenever the user asks how they
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - competitive
   - teardown
@@ -17,11 +19,15 @@ examples:
   - Use competitive teardown for this task
   - Help me apply competitive teardown to my current project
 name_zh: "深度竞品拆解"
+description_ar: "تفكيك عميق للمنافس: التسعير، والمراجعات، والتوظيف، وSEO، وتجربة المستخدم، مُقيّمة عبر 12 بُعداً مع SWOT وخرائط التموضع. استخدمه كلما سأل المستخدم كيف يقارن بمنافس أو كيف يستجيب لخطوة منافس."
 description_zh: >-
   从定价、用户评价、招聘、SEO 和用户体验等 12 个维度深度拆解竞品，输出评分、SWOT 和定位图，用于对比分析或应对竞品动作。
 examples_zh:
   - "帮我深度拆解竞品 X，重点看定价和 App Store 用户评价"
   - "竞争对手刚发布新功能，帮我分析该怎么应对"
+examples_ar:
+  - "استخدم تفكيك المنافسين لهذه المهمة"
+  - "ساعدني في تطبيق تفكيك المنافسين على مشروعي الحالي"
 ---
 
 # Competitive Teardown

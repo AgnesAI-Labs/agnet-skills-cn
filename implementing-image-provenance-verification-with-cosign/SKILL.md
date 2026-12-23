@@ -1,5 +1,6 @@
 ---
 name: "implementing-image-provenance-verification-with-cosign"
+name_ar: "التحقق من مصدر الصور باستخدام Cosign"
 description: >-
   Signs and verifies container image provenance with Sigstore Cosign, covering key-based and keyless OIDC signing (Fulcio, Rekor transparency log), SLSA attestations, and enforcing signature verification through Kubernetes admission control. Use when signing images for supply chain security, setting up keyless OIDC signing, attaching attestations, or enforcing a verified-images-only policy at admission. Keywords: Cosign, Sigstore, Fulcio, Rekor, keyless, attestation, cosign verify, admission policy. Do not use for in-toto layout-based pipeline attestation - use implementing-supply-chain-security-with-in-toto.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - image
   - provenance
@@ -17,10 +19,14 @@ examples:
   - Use implementing image provenance verification with cosign for this task
   - Help me apply implementing image provenance verification with cosign to my current project
 name_zh: "Cosign 镜像来源验证"
+description_ar: "توقيع والتحقق من مصدر صور الحاويات باستخدام Sigstore Cosign، مع تغطية التوقيع القائم على المفتاح والتوقيع عديم المفتاح عبر OIDC (Fulcio، سجل الشفافية Rekor)، وشهادات SLSA، وفرض التحقق من التوقيع عبر التحكم في قبول Kubernetes. يُستخدم عند توقيع الصور لأمن سلسلة التوريد، أو إعداد التوقيع عديم المفتاح عبر OIDC، أو إرفاق الشهادات، أو فرض سياسة الصور المتحقق منها فقط عند القبول. كلمات مفتاحية: Cosign، Sigstore، Fulcio، Rekor، عديم المفتاح، شهادة، cosign verify، سياسة القبول. لا يُستخدم لشهادات خطوط الأنابيب القائمة على تخطيط in-toto — استخدم implementing-supply-chain-security-with-in-toto."
 description_zh: "使用 Sigstore Cosign 为容器镜像签名并验签，覆盖基于密钥和基于 OIDC 的无密钥签名（Fulcio、Rekor 透明日志）、SLSA 证明附件，以及在 Kubernetes 准入控制中强制只允许已验签镜像。"
 examples_zh:
   - "用 Cosign 无密钥模式给镜像签名并把签名记录到 Rekor，然后在集群准入时验签"
   - "给 CI 产出的镜像附加 SLSA 证明，并用 Kyverno 策略只允许验证通过的镜像部署"
+examples_ar:
+  - "استخدم التحقق من مصدر الصور باستخدام Cosign لهذه المهمة"
+  - "ساعدني في تطبيق التحقق من مصدر الصور باستخدام Cosign على مشروعي الحالي"
 ---
 
 # Implementing Image Provenance Verification with Cosign

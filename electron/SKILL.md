@@ -1,5 +1,6 @@
 ---
 name: electron
+name_ar: "Electron"
 description: >-
   Assists with building cross-platform desktop applications using Electron. Use
   when architecting main/renderer process communication, configuring secure
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - electron
   - desktop
@@ -22,11 +24,15 @@ examples:
   - Use electron for this task
   - Help me apply electron to my current project
 name_zh: "Electron 桌面应用"
+description_ar: "يساعد في بناء تطبيقات سطح مكتب عابرة للمنصات باستخدام Electron. استخدمها عند تصميم اتصال العمليات main/renderer، أو تهيئة سياقات آمنة، أو تنفيذ التحديثات التلقائية، أو حزم التطبيقات لـ Windows وmacOS وLinux. كلمات التفعيل: electron، desktop app، browserwindow، ipc، auto-update، electron-builder."
 description_zh: >-
   使用 Electron 构建跨平台桌面应用，涵盖主进程与渲染进程通信、安全上下文、预加载脚本、自动更新以及 Windows、macOS、Linux 打包。
 examples_zh:
   - "帮我搭一个 Electron 应用，用 contextBridge 安全暴露文件选择接口"
   - "给 Electron 应用加上分阶段发布的自动更新功能"
+examples_ar:
+  - "استخدم Electron لهذه المهمة"
+  - "ساعدني في تطبيق Electron على مشروعي الحالي"
 ---
 
 # Electron

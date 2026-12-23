@@ -10,10 +10,17 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+description_ar: "استخدم beads (bd) لتتبّع المهام بشكل دائم في مشاريع البرمجة. متتبّع مشكلات مدعوم بـ Git مصمّم لوكلاء الذكاء الاصطناعي، مع رسوم التبعيات والمهام الهرمية والتنسيق بين عدة وكلاء."
+name_ar: "إدارة مهام تطوير الذكاء الاصطناعي"
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 用 beads 记录这个项目的任务依赖
   - 帮我把这些待办建成任务图
   - 看看当前有哪些任务还没完成
+examples_ar:
+  - "تتبّع مهام هذا المشروع باستخدام beads"
+  - "ابنِ رسمًا بيانيًا للتبعيات من قائمة المهام هذه"
+  - "أظهر لي المهام التي لا تزال مفتوحة"
 examples:
   - Track this project's tasks with beads
   - Build a dependency graph from these todos

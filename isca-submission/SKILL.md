@@ -1,5 +1,6 @@
 ---
 name: "isca-submission"
+name_ar: "تقديم ورقة إلى ISCA"
 description: >-
   Use when running the final pre-deadline audit of an ISCA submission — the two-step abstract-then-paper gate a week apart, the 11-page text limit with unlimited references, the template check, the double-blind sweep including PDF metadata and anonymized artifact links, and HotCRP form completion before AoE.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use isca submission for this task
   - Help me apply isca submission to my current project
 name_zh: "ISCA 投稿检查"
+description_ar: "يُستخدم عند إجراء التدقيق النهائي قبل الموعد لتقديم ISCA — بوابة الملخص ثم الورقة على خطوتين بفارق أسبوع، وحد الـ11 صفحة للنص مع مراجع غير محدودة، وفحص القالب، ومسح التعمية المزدوجة بما في ذلك بيانات PDF وروابط المنتجات المجهولة، وإكمال نموذج HotCRP قبل AoE."
 description_zh: "在截止前对 ISCA 投稿做最终核查：相隔一周的摘要与全文两步提交、11 页正文加不限页数参考文献的篇幅规则、模板检查、含 PDF 元数据和匿名产物链接在内的双盲清理，以及 AoE 前填完 HotCRP 表单。"
 examples_zh:
   - "ISCA 摘要明天截止，帮我把 HotCRP 需要填的信息和全文格式检查一遍"
   - "帮我扫一下 ISCA 投稿 PDF，看是否还有作者名、致谢或元数据泄露"
+examples_ar:
+  - "استخدم تقديم ورقة إلى ISCA لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ورقة إلى ISCA على مشروعي الحالي"
 ---
 
 # ISCA Submission

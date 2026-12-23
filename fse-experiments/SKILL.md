@@ -1,5 +1,6 @@
 ---
 name: "fse-experiments"
+name_ar: "تجارب ESEC/FSE"
 description: >-
   Use when designing or auditing ESEC/FSE empirical evaluations, covering real subject systems, fair baselines, SE-standard statistics and effect sizes, qualitative and mixed-methods rigor, contamination-aware LLM ablations, provenance for mining studies, and matching evidence to the shape of each software-engineering claim.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use fse experiments for this task
   - Help me apply fse experiments to my current project
 name_zh: "ACM FSE 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق التقييمات التجريبية في ESEC/FSE، ويغطي أنظمة الموضوع الحقيقية، وخطوط الأساس العادلة، وإحصاءات هندسة البرمجيات المعيارية وأحجام التأثير، ودقة الأساليب النوعية والمختلطة، وتجارب الاستئصال على LLM مع الوعي بالتلوث، ومصدر البيانات لدراسات التعدين، ومواءمة الأدلة مع شكل كل ادعاء هندسي برمجي."
 description_zh: "设计或审计 ESEC/FSE 的实证评估，要求证据与主张形态相称：真实项目系统、公平基线、软件工程统计与效应量、定性与混合方法严谨性、防数据污染的 LLM 消融，以及挖掘研究的可追溯性。"
 examples_zh:
   - "帮我审查这篇 FSE 投稿的实验，基线和统计是否达到软件工程实证标准？"
   - "我的 LLM 代码生成实验可能有训练集污染，FSE 审稿人会怎么挑？"
+examples_ar:
+  - "استخدم تجارب ESEC/FSE لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Experiments

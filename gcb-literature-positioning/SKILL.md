@@ -1,5 +1,6 @@
 ---
 name: "gcb-literature-positioning"
+name_ar: "التموضع الأدبي لمجلة GCB"
 description: >-
   Use when positioning a Global Change Biology (GCB) manuscript in the literature so it reads as a global-change advance, not a local report. GCB readers span ecology, biogeochemistry, and Earth-system science, so the paper must engage the cross-system literatures it speaks to. Structures positioning; it does not fabricate citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use gcb literature positioning for this task
   - Help me apply gcb literature positioning to my current project
 name_zh: "《Global Change Biology》文献定位"
+description_ar: "يُستخدم عند تموضع مخطوطة Global Change Biology (GCB) في الأدبيات بحيث تُقرأ كتقدم في التغير العالمي لا كتقرير محلي. يقرأ جمهور GCB في علم البيئة والكيمياء الجيولوجية الحيوية وعلوم نظام الأرض، لذا يجب أن تتفاعل الورقة مع الأدبيات المتعددة الأنظمة التي تخاطبها. يبني التموضع؛ ولا يختلق المراجع."
 description_zh: "把 Global Change Biology 稿件放进跨生态、生物地球化学与地球系统科学的文献中，论证其全球变化进展而非局地报告，覆盖驱动与响应两侧的研究并提出研究缺口。"
 examples_zh:
   - "帮我把这篇 GCB 稿件的引言定位到全球变化文献而不是只谈本地生态系统"
   - "审稿人说我的研究只是局地观测，怎么在文献定位里突出全球变化意义？"
+examples_ar:
+  - "استخدم التموضع الأدبي لمجلة GCB لهذه المهمة"
+  - "ساعدني في تطبيق التموضع الأدبي لمجلة GCB على مشروعي الحالي"
 ---
 
 # Literature Positioning (gcb-literature-positioning)

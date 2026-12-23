@@ -1,5 +1,6 @@
 ---
 name: "telnyx-webrtc-client-ios"
+name_ar: "عميل WebRTC — iOS"
 description: >-
   Build VoIP calling apps on iOS using Telnyx WebRTC SDK. Covers authentication, making/receiving calls, CallKit integration, PushKit/APNS push notifications, call quality metrics, and AI Agent integration. Use when implementing real-time voice communication on iOS.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -17,10 +19,14 @@ examples:
   - Use telnyx webrtc client ios for this task
   - Help me apply telnyx webrtc client ios to my current project
 name_zh: "Telnyx WebRTC iOS 客户端"
+description_ar: "ابنِ تطبيقات اتصال VoIP على iOS باستخدام Telnyx WebRTC SDK. يغطي المصادقة، وإجراء/استقبال المكالمات، وتكامل CallKit، وإشعارات PushKit/APNS، ومقاييس جودة المكالمة، وتكامل AI Agent. استخدمه عند تنفيذ تواصل صوتي فوري على iOS."
 description_zh: "用 Telnyx WebRTC iOS SDK 开发实时语音通话应用，包含认证登录、呼叫收发、CallKit 与 PushKit/APNS 推送集成、质量指标采集及 AI Agent 对接。"
 examples_zh:
   - "在 iOS 上用 Telnyx WebRTC SDK 实现来电 CallKit 集成"
   - "帮我配置 iOS 的 PushKit 推送和通话质量上报"
+examples_ar:
+  - "استخدم عميل WebRTC — iOS لهذه المهمة"
+  - "ساعدني في تطبيق عميل WebRTC — iOS على مشروعي الحالي"
 ---
 
 # Telnyx WebRTC - iOS SDK

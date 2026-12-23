@@ -1,17 +1,23 @@
 ---
 name: gtm-operating-cadence
+name_ar: "إيقاع التشغيل"
 name_zh: "公司运营节奏"
+description_ar: "صمم إيقاعات الاجتماعات وإعداد تقارير المقاييس والتخطيط الفصلي وسرعة القرار للشركات المتوسعة. استخدمه عندما تكون القرارات بطيئة، أو التخطيط معطلًا، أو الشركة تنمو لكن التوافق يزداد سوءًا، أو اجتماعات القيادة تستهلك كل الوقت دون إنتاج قرارات."
 description: Design meeting rhythms, metric reporting, quarterly planning, and decision-making velocity for scaling companies. Use when decisions are slow, planning is broken, the company is growing but alignment is worse, or leadership meetings consume all time without producing decisions.
 description_zh: "为规模化公司设计会议节奏、指标汇报、季度规划与决策速度：30 人的会议结构到 100 人就会失效，典型病症是人多会多决策少。决策变慢、开会无效时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Redesign our leadership meeting rhythm"
   - "Decisions are too slow as we scale"
 examples_zh:
   - "重新设计一下管理层的会议节奏"
   - "公司变大后决策越来越慢"
+examples_ar:
+  - "أعد تصميم إيقاع اجتماعات القيادة لدينا"
+  - "القرارات بطيئة جدًا مع توسعنا"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

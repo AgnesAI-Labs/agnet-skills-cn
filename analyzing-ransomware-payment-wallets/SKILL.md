@@ -1,5 +1,6 @@
 ---
 name: "analyzing-ransomware-payment-wallets"
+name_ar: "تتبع محافظ دفع برامج الفدية"
 description: >-
   'Traces ransomware cryptocurrency payment flows using blockchain analysis tools such as Chainalysis Reactor, WalletExplorer, and blockchain.com APIs, identifying wallet clusters and tracking fund movement through mixers and exchanges to support law enforcement attribution. Use when tracing ransomware bitcoin payments, performing cryptocurrency wallet forensics, or gathering blockchain threat intelligence on extortion payments. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - payment
@@ -16,10 +18,14 @@ examples:
   - Use analyzing ransomware payment wallets for this task
   - Help me apply analyzing ransomware payment wallets to my current project
 name_zh: "勒索赎金钱包追踪分析"
+description_ar: "يتتبع تدفقات الدفع بالعملات المشفرة لبرامج الفدية باستخدام أدوات تحليل البلوكشين مثل Chainalysis Reactor وWalletExplorer وواجهات blockchain.com، لتحديد مجموعات المحافظ وتتبع حركة الأموال عبر الخلاطات والبورصات لدعم الإسناد من قبل إنفاذ القانون. يُستخدم عند تتبع مدفوعات بيتكوين لبرامج الفدية أو إجراء التحليل الجنائي لمحافظ العملات المشفرة أو جمع استخبارات البلوكشين عن مدفوعات الابتزاز."
 description_zh: "借助 Chainalysis Reactor、WalletExplorer、blockchain.com API 等区块链分析工具追踪勒索软件加密货币支付流向，识别钱包聚类，跟踪资金经过混币器和交易所的路径，为执法归因提供支持。"
 examples_zh:
   - "勒索信里的比特币地址，帮我追踪资金流向和它属于哪个钱包聚类"
   - "分析这个钱包地址经过混币器和交易所的转账路径"
+examples_ar:
+  - "استخدم تتبع محافظ دفع برامج الفدية لهذه المهمة"
+  - "ساعدني في تطبيق تتبع محافظ دفع برامج الفدية على مشروعي الحالي"
 ---
 
 # Analyzing Ransomware Payment Wallets

@@ -1,17 +1,23 @@
 ---
 name: az-cost-optimize
+name_ar: "تحسين تكاليف Azure"
 name_zh: "Azure 成本优化"
+description_ar: "يحلل موارد Azure المستخدمة في التطبيق (ملفات IaC و/أو الموارد في rg هدف) ويحسّن التكاليف - مع إنشاء مشكلات GitHub للتحسينات المحددة."
 description: Analyze Azure resources used in the app (IaC files and/or resources in a target rg) and optimize costs - creating GitHub issues for identified optimizations.
 description_zh: "分析应用使用的 Azure 资源（IaC 文件或目标资源组），生成成本优化建议并为每项优化创建 GitHub issue 和一个 EPIC 协调实施。需要降低 Azure 账单时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find cost optimizations in our resource group"
   - "Create GitHub issues for Azure cost wins"
 examples_zh:
   - "找找我们资源组里有哪些省钱点"
   - "把这些 Azure 成本优化建到 GitHub issue 里"
+examples_ar:
+  - "ابحث عن تحسينات التكلفة في مجموعة الموارد لدينا"
+  - "أنشئ مشكلات GitHub لمكاسب تكلفة Azure"
 author: GitHub
 version: 1.0.0
 tags:

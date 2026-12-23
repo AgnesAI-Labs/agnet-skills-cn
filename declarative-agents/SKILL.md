@@ -1,17 +1,23 @@
 ---
 name: declarative-agents
+name_ar: "الوكلاء التصريحيون لـ Microsoft 365"
 name_zh: "声明式智能体套件"
+description_ar: "مجموعة تطوير كاملة لوكلاء Microsoft 365 Copilot التصريحيين تضم ثلاث مسارات عمل شاملة (أساسي ومتقدم وتحقق) ودعم TypeSpec وتكامل Microsoft 365 Agents Toolkit."
 description: Complete development kit for Microsoft 365 Copilot declarative agents with three comprehensive workflows (basic, advanced, validation), TypeSpec support, and Microsoft 365 Agents Toolkit integration
 description_zh: "Microsoft 365 Copilot 声明式智能体完整开发套件：基础、进阶、校验三条工作流，支持 TypeSpec 与 M365 Agents Toolkit 集成（v1.5 schema）。开发声明式智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Scaffold a declarative agent with TypeSpec"
   - "Validate my agent manifest"
 examples_zh:
   - "用 TypeSpec 搭一个声明式智能体"
   - "校验一下我的智能体清单"
+examples_ar:
+  - "أنشئ هيكل وكيل تصريحي باستخدام TypeSpec"
+  - "تحقق من ملف تعريف الوكيل الخاص بي"
 author: GitHub
 version: 1.0.0
 tags:

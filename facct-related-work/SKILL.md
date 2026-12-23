@@ -1,5 +1,6 @@
 ---
 name: "facct-related-work"
+name_ar: "العمل ذو الصلة في ACM FAccT"
 description: >-
   Use when positioning an ACM FAccT submission across its many disciplinary lanes — algorithmic fairness/ML, HCI, law and policy, STS and critical theory, and prior FAccT/FAT* proceedings — writing delta-first contrast that a mixed reviewer pool will accept, citing borrowed constructs to their real origin, keeping self-citations mutually anonymous, and declaring overlap with workshops, preprints, and prior versions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - related
@@ -16,10 +18,14 @@ examples:
   - Use facct related work for this task
   - Help me apply facct related work to my current project
 name_zh: "FAccT 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم ACM FAccT عبر مساراته التخصصية المتعددة — العدالة الخوارزمية/التعلم الآلي، والتفاعل بين الإنسان والحاسوب، والقانون والسياسة، وSTS والنظرية النقدية، ووقائع FAccT/FAT* السابقة — وكتابة تباين يبدأ بالفارق يقبله مجمع مراجعين مختلط، واستشهاد بالبنى المقتبسة من أصلها الحقيقي، والحفاظ على إخفاء الهوية المتبادل للاستشهادات الذاتية، والإفصاح عن التداخل مع ورش العمل والمسودات السابقة والإصدارات السابقة."
 description_zh: "把 FAccT 投稿放进算法公平、人机交互、法律政策、STS 与批判理论等跨学科脉络：用差异先行的写法与混合评审池对话，正确引用借用概念的原始出处，双盲处理自引并声明与 workshop、预印本的版本重叠。"
 examples_zh:
   - "FAccT 审稿人来自法学和 STS，我的相关工作该怎么补齐这些文献？"
   - "帮我按差异先行的写法重写 FAccT 论文的相关工作"
+examples_ar:
+  - "استخدم العمل ذو الصلة في ACM FAccT لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في ACM FAccT على مشروعي الحالي"
 ---
 
 # FAccT Related Work

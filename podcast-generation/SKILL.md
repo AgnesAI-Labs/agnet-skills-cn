@@ -1,17 +1,23 @@
 ---
 name: podcast-generation
+name_ar: "توليد البودكاست"
 name_zh: "AI 播客生成"
+description_ar: "توليد روايات صوتية بأسلوب البودكاست بالذكاء الاصطناعي باستخدام نموذج Azure OpenAI's GPT Realtime Mini عبر WebSocket. يُستخدم عند بناء ميزات تحويل النص إلى كلام، أو توليد روايات صوتية، أو إنشاء بودكاست من المحتوى، أو التكامل مع Azure OpenAI Realtime API لإخراج صوتي حقيقي. يغطي تنفيذاً متكامل الحزمة من واجهة React الأمامية إلى خلفية Python FastAPI مع بث WebSocket."
 description: "Generate AI-powered podcast-style audio narratives using Azure OpenAI's GPT Realtime Mini model via WebSocket. Use when building text-to-speech features, audio narrative generation, podcast creation from content, or integrating with Azure OpenAI Realtime API for real audio output. Covers full-stack implementation from React frontend to Python FastAPI backend with WebSocket streaming."
 description_zh: "用 Azure OpenAI GPT Realtime Mini 经 WebSocket 生成播客式语音叙事：从内容到真实音频输出，覆盖 React 前端到 Python FastAPI 后端的全栈实现与流式。要做语音叙事或播客功能时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Turn this article into a podcast audio"
   - "Add realtime TTS streaming to our app"
 examples_zh:
   - "把这篇文章变成播客音频"
   - "给我们的应用加上实时语音流式输出"
+examples_ar:
+  - "حوّل هذا المقال إلى صوت بودكاست"
+  - "أضف بث TTS فوري إلى تطبيقنا"
 author: Microsoft
 version: 1.0.0
 tags:

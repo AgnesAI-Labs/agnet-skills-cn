@@ -1,17 +1,23 @@
 ---
 name: on-device-delegate
+name_ar: "التفويض إلى الجهاز"
 name_zh: "端侧任务委派"
+description_ar: "يوفّر سياق النماذج السحابية بإحالة مهمة فرعية واحدة محدودة النطاق وكثيفة القراءة (أكثر من نحو 25 كيلوبايت من النصوص، أو ملفات كثيرة لا تستطيع أي أمر واحد الإجابة عنها) إلى عامل التشغيل المحلي في إضافة البرمجة المحلية، والذي يعمل على نموذج MAI Code 1.1 Flash المحلي. استخدمه لفرز السجلات والاختبارات، أو تلخيص ملفات كثيرة، أو استخراج الحقائق من مدخلات كبيرة. عندما يسمي المستخدم هذه المهارة، استدعِ أداة المهارة في الاستجابة نفسها التي تتضمن أول استدعاء أداة آخر، وليس كخطوة منفصلة."
 description: "Saves cloud-model context by briefing one bounded, read-heavy sub-task (more than about 25 KB of prose, or many files that no single command can answer) to the local-coding plugin's on-device worker, which runs on the local MAI Code 1.1 Flash model. Use for log and test triage, summarizing many files, or extracting facts from large inputs. When the user names this skill, call the skill tool in the same response as your first other tool call, never as a separate step."
 description_zh: "把读量大的子任务（超 25KB 的文字或大量文件）委派给本地编码插件的端侧 worker（MAI Code 1.1 Flash）：日志与测试分诊、多文件摘要、大输入取事实，省下云端模型上下文；主会话只读一次结果。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Delegate this log triage to the on-device worker"
   - "Summarize these 50 files locally first"
 examples_zh:
   - "把这份日志的分诊交给端侧模型"
   - "先在本地把这 50 个文件摘要一下"
+examples_ar:
+  - "فوّض هذا الفرز للسجل إلى العامل على الجهاز"
+  - "لخّص هذه الملفات الخمسين محليًا أولاً"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: nocodb
+name_ar: "NocoDB"
 description: >-
   NocoDB is an open-source Airtable alternative that turns a database into a
   spreadsheet-style app with grid, kanban, gallery, calendar and form views,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - database
   - spreadsheet
@@ -22,11 +24,15 @@ examples:
   - Use nocodb for this task
   - Help me apply nocodb to my current project
 name_zh: "NocoDB 数据库表格化"
+description_ar: "NocoDB بديل مفتوح المصدر لـ Airtable يحوّل قاعدة بيانات إلى تطبيق بأسلوب الجداول بعروض شبكة وكانبان ومعرض وتقويم ونماذج وwebhooks وREST API. استخدمه عندما يطلب المستخدم استضافة NocoDB ذاتيًا بـ Docker، أو ربطه بـ PostgreSQL أو MySQL، أو بناء نماذج وعروض، أو استدعاء NocoDB API برمز، أو إعداد webhooks."
 description_zh: >-
   开源 Airtable 替代品，把 PostgreSQL、MySQL 等数据库变成带网格、看板、画廊、日历和表单视图的表格应用，并提供 REST API 和 Webhook，可 Docker 自托管。
 examples_zh:
   - "用 Docker 自托管 NocoDB 并连接我们现有的 Postgres 订单库"
   - "在 NocoDB 里做一个公开表单收集工单，提交后通过 Webhook 推送到 Slack"
+examples_ar:
+  - "استخدم NocoDB لهذه المهمة"
+  - "ساعدني في تطبيق NocoDB على مشروعي الحالي"
 ---
 
 # NocoDB — Open-Source Airtable Alternative

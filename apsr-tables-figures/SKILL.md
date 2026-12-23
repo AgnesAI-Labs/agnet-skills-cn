@@ -1,5 +1,6 @@
 ---
 name: "apsr-tables-figures"
+name_ar: "جداول وأشكال APSR"
 description: >-
   Use when building tables and figures for an American Political Science Review (APSR) manuscript so exhibits are self-contained, accessible, and count toward the word budget correctly. APSR word counts include tables, figures, and printed footnotes, so exhibits must earn their space. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use apsr tables figures for this task
   - Help me apply apsr tables figures to my current project
 name_zh: "《American Political Science Review》图表制作"
+description_ar: "يُستخدم عند بناء الجداول والأشكال لمخطوطة American Political Science Review (APSR) بحيث تكون المعروضات مكتفية بذاتها وسهلة الوصول وتحسب ضمن ميزانية الكلمات بشكل صحيح. تشمل عدّ الكلمات في APSR الجداول والأشكال والحواشي المطبوعة، لذا يجب أن تستحق المعروضات مساحتها. يصمم المعروضات؛ ولا يجري التحليل."
 description_zh: "为《American Political Science Review》稿件设计表格与图，要求每张图表自包含、可读并计入字数预算（APSR 字数包含正文图表和脚注），也帮助判断哪些结果应移入在线附录而不挤占正文。"
 examples_zh:
   - "APSR 字数超了，帮我决定哪些表格移到在线附录、正文主表怎么精简"
   - "APSR 主结果图怎么画才能不看正文也能读懂并说明估计量和样本？"
+examples_ar:
+  - "استخدم جداول وأشكال APSR لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال APSR على مشروعي الحالي"
 ---
 
 # Tables & Figures (apsr-tables-figures)

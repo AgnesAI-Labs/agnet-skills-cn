@@ -1,5 +1,6 @@
 ---
 name: social-evidence-research
+name_ar: "أبحاث الأدلة الاجتماعية"
 description: >-
   Research public discussion on social platforms and keep every report claim
   tied to the source material that supports it. Use when researching or
@@ -14,6 +15,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - social
   - evidence
@@ -22,11 +24,15 @@ examples:
   - Use social evidence research for this task
   - Help me apply social evidence research to my current project
 name_zh: "社媒实证调研"
+description_ar: "ابحث في النقاش العام على المنصات الاجتماعية، واربط كل ادعاء في التقرير بالمادة المصدرية التي تدعمه. استخدمه عند البحث في كيفية مناقشة منتج أو حدث أو موضوع عبر المنصات الاجتماعية أو صادرات اجتماعية مقدّمة، أو مقارنتها، أو تحويل نتائج البحث إلى تقرير موثّق، أو تدقيق تقرير بحث اجتماعي بحثًا عن أدلة استكشافية فقط، أو إعادات نشر مزدوجة العدّ، أو تعليقات منسوبة خطأً، أو ادعاءات تتجاوز العينة، أو فجوات وصول مخفية."
 description_zh: >-
   调研社交平台上的公开讨论，将报告中的每条结论对应到实际检视过的原始材料，记录独立信源数量与无法访问的缺口，也可审计已有社媒调研报告。
 examples_zh:
   - "调研一下大家最近在 X 和 Reddit 上怎么讨论这个新模型，每条结论都要有出处"
   - "帮我审计这份社媒调研报告，看看有没有超出样本或重复计数的说法"
+examples_ar:
+  - "استخدم أبحاث الأدلة الاجتماعية لهذه المهمة"
+  - "ساعدني في تطبيق أبحاث الأدلة الاجتماعية على مشروعي الحالي"
 ---
 
 # Social Evidence Research

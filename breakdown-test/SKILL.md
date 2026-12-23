@@ -1,17 +1,23 @@
 ---
 name: breakdown-test
+name_ar: "تفكيك الاختبارات"
 name_zh: "测试规划拆解"
+description_ar: "موجز تخطيط الاختبار وضمان الجودة الذي يولّد استراتيجيات اختبار شاملة وتفكيك مهام وخطط تحقق جودة لمشاريع GitHub."
 description: Test Planning and Quality Assurance prompt that generates comprehensive test strategies, task breakdowns, and quality validation plans for GitHub projects.
 description_zh: "生成完整的测试策略、任务分解与质量验证计划，基于 ISTQB 框架与 ISO 25010 质量标准。拿到特性物料后需要测试规划时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Create a test strategy for this feature"
   - "Break down QA tasks for this epic"
 examples_zh:
   - "给这个特性做一份测试策略"
   - "把这个 Epic 的测试任务拆解出来"
+examples_ar:
+  - "أنشئ استراتيجية اختبار لهذه الميزة"
+  - "قسّم مهام QA لهذا الـ epic"
 author: GitHub
 version: 1.0.0
 tags:

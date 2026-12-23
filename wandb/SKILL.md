@@ -1,5 +1,6 @@
 ---
 name: wandb
+name_ar: "منصة Weights & Biases (wandb)"
 description: >-
   Weights & Biases platform for ML experiment tracking, hyperparameter
   optimization,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - experiment-tracking
   - hyperparameter-tuning
@@ -23,11 +25,15 @@ examples:
   - Use wandb for this task
   - Help me apply wandb to my current project
 name_zh: "W&B 实验追踪"
+description_ar: "منصّة Weights & Biases لتتبّع تجارب تعلّم الآلة، وتحسين المعاملات الفائقة، وإدارة المنتجات المرافقة. سجّل المقاييس، وصوّر دورات التدريب، وشغّل مسوحات ضبط المعاملات الفائقة، وأصدر إصدارات لمجموعات البيانات والنماذج."
 description_zh: >-
   使用 Weights & Biases 平台跟踪机器学习实验，记录训练配置、指标、系统资源和媒体文件，比较不同运行，进行超参数搜索，并对数据集和模型做版本管理。
 examples_zh:
   - "给现有的 PyTorch 训练脚本接入 wandb，记录 loss 和系统资源指标"
   - "帮我配置一个超参数 sweep，自动搜索学习率和 batch size 的最优组合"
+examples_ar:
+  - "استخدم منصة Weights & Biases (wandb) لهذه المهمة"
+  - "ساعدني في تطبيق منصة Weights & Biases (wandb) على مشروعي الحالي"
 ---
 
 # Weights & Biases (W&B)

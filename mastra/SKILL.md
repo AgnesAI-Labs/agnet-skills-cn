@@ -1,5 +1,6 @@
 ---
 name: mastra
+name_ar: "Mastra"
 description: >-
   Mastra is a TypeScript framework for building AI agents, tools, workflows,
   memory and RAG pipelines, with a local Studio for testing. Use when building
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - mastra
   - ai-agents
@@ -22,11 +24,15 @@ examples:
   - Use mastra for this task
   - Help me apply mastra to my current project
 name_zh: "Mastra 智能体框架"
+description_ar: "Mastra إطار عمل TypeScript لبناء وكلاء الذكاء الاصطناعي والأدوات وسير العمل والذاكرة وخطوط RAG، مع استوديو محلي للاختبار. استخدمه عند بناء وكيل بـ TypeScript، أو إضافة أدوات، أو سير عمل متعدد الخطوات بفروع، أو ذاكرة محادثة أو استرجاع لتطبيق Node.js، أو عندما يذكر المستخدم Mastra أو @mastra/core أو createWorkflow أو mastra dev."
 description_zh: >-
   用 TypeScript 框架 Mastra 构建 AI 智能体、工具、带分支的多步工作流、对话记忆和 RAG 管道，并通过本地 Studio 测试调试。
 examples_zh:
   - "用 Mastra 在 Node.js 里搭一个带工具的客服智能体"
   - "给工作流加一个条件分支，再用 mastra dev 本地测试"
+examples_ar:
+  - "استخدم Mastra لهذه المهمة"
+  - "ساعدني في تطبيق Mastra على مشروعي الحالي"
 ---
 
 # Mastra

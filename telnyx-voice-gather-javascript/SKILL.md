@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-gather-javascript"
+name_ar: "جمع المدخلات الصوتية — JavaScript SDK"
 description: >-
   Collect DTMF input and speech from callers using standard gather or AI-powered gather. Build interactive voice menus and AI voice assistants. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice gather javascript for this task
   - Help me apply telnyx voice gather javascript to my current project
 name_zh: "Telnyx 语音采集（JavaScript）"
+description_ar: "اجمع مدخلات DTMF والكلام من المتصلين باستخدام gather القياسي أو المدعوم بالذكاء الاصطناعي. ابنِ قوائم صوتية تفاعلية ومساعدين صوتيين بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "JavaScript 中接入 Telnyx 语音采集能力，通过标准或 AI 版 gather 获取 DTMF 与语音内容，实现语音菜单和对话式语音助手。"
 examples_zh:
   - "用 JavaScript 做一个收集 DTMF 的语音菜单"
   - "Node.js 里怎么用 AI gather 收集语音回答"
+examples_ar:
+  - "استخدم جمع المدخلات الصوتية — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق جمع المدخلات الصوتية — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

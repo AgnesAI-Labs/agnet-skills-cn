@@ -1,5 +1,6 @@
 ---
 name: "ndss-supplementary"
+name_ar: "المواد التكميلية في NDSS"
 description: >-
   Use when dividing an NDSS paper between the 13-page body, the Ethics Considerations section, references, and appendices — deciding what reviewers must see in-body, what the page-limit exclusions really buy, and how the camera-ready gains a 2-page artifact appendix.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use ndss supplementary for this task
   - Help me apply ndss supplementary to my current project
 name_zh: "NDSS 补充材料"
+description_ar: "استخدمه عند تقسيم ورقة NDSS بين متن 13 صفحة وقسم Ethics Considerations والمراجع والملاحق — تحديد ما يجب أن يراه المراجعون في المتن، وما تشتريه استثناءات حد الصفحات فعلاً، وكيف تكسب النسخة النهائية ملحق قطعة أثرية من صفحتين."
 description_zh: "划分 NDSS 论文中 13 页正文、伦理考量章节、参考文献与附录的内容归属：决定什么必须写在正文让审稿人看到、哪些章节不计页数，以及最终版如何增加两页产物附录。"
 examples_zh:
   - "NDSS 的伦理考量和附录都不计页数，披露时间线该放正文还是伦理章节？"
   - "帮我按 NDSS 的页数规则拆分正文、附录和两页产物附录"
+examples_ar:
+  - "استخدم المواد التكميلية في NDSS لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية في NDSS على مشروعي الحالي"
 ---
 
 # NDSS Supplementary Material

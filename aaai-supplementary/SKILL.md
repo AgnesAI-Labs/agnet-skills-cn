@@ -1,5 +1,6 @@
 ---
 name: "aaai-supplementary"
+name_ar: "المواد التكميلية AAAI"
 description: >-
   Use when organizing AAAI supplementary material, including the technical appendix, multimedia appendix, and code/data ZIPs, while respecting that AAAI supplements are due with the paper, treated as immutable after submission, must stay double-blind, and should never hide main-paper-critical evidence from reviewers who skim the appendix.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use aaai supplementary for this task
   - Help me apply aaai supplementary to my current project
 name_zh: "AAAI 补充材料"
+description_ar: "يُستخدم عند تنظيم المواد التكميلية لـ AAAI، بما في ذلك الملحق التقني، والملحق متعدد الوسائط، وملفات ZIP للشيفرة/البيانات، مع مراعاة أن ملاحق AAAI تُقدَّم مع الورقة، وتُعامل كغير قابلة للتعديل بعد التقديم، ويجب أن تبقى مزدوجة المجهولية، ولا ينبغي أن تخفي أبدًا الأدلة الحيوية للورقة الرئيسية عن المحكمين الذين يتصفحون الملحق."
 description_zh: "帮助规划 AAAI 补充材料的组织：哪些内容放正文、技术附录、多媒体附录和代码/数据 ZIP，并确保补充材料与论文同时提交、提交后不可修改、保持双盲匿名且不会把关键证据藏在附录里。"
 examples_zh:
   - "帮我决定这些消融实验和证明该放 AAAI 正文还是技术附录"
   - "AAAI 补充材料提交后不能改，提交前要怎么检查匿名和文件完整性？"
+examples_ar:
+  - "استخدم المواد التكميلية AAAI لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية AAAI على مشروعي الحالي"
 ---
 
 # AAAI Supplementary

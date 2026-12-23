@@ -1,5 +1,6 @@
 ---
 name: "performing-lateral-movement-with-wmiexec"
+name_ar: "الحركة الجانبية بـ WMI"
 description: >-
   Perform lateral movement across Windows networks using WMI-based remote execution techniques including Impacket wmiexec.py, CrackMapExec, and native WMI commands for stealthy post-exploitation during red team engagements.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - lateral
   - movement
@@ -16,10 +18,14 @@ examples:
   - Use performing lateral movement with wmiexec for this task
   - Help me apply performing lateral movement with wmiexec to my current project
 name_zh: "WMIExec 横向移动"
+description_ar: "نفّذ حركة جانبية عبر شبكات Windows باستخدام تقنيات التنفيذ البعيد القائمة على WMI بما فيها Impacket wmiexec.py وCrackMapExec وأوامر WMI الأصلية لاستغلال لاحق متخفٍ خلال مهام الفريق الأحمر."
 description_zh: "在授权红队行动中使用 Impacket wmiexec.py、CrackMapExec 和原生 WMI 命令通过 Windows 管理规范远程执行命令，实现不留明显服务痕迹的隐蔽横向移动。"
 examples_zh:
   - "用 Impacket wmiexec.py 在域内主机之间做横向移动并执行命令"
   - "用 CrackMapExec 通过 WMI 批量在目标主机上执行命令并收集输出"
+examples_ar:
+  - "استخدم الحركة الجانبية بـ WMI لهذه المهمة"
+  - "ساعدني في تطبيق الحركة الجانبية بـ WMI على مشروعي الحالي"
 ---
 # Performing Lateral Movement with WMIExec
 

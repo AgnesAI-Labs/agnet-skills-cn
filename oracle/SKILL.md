@@ -1,17 +1,23 @@
 ---
 name: oracle
+name_ar: "Oracle"
 name_zh: "第二模型咨询"
+description_ar: "مراجعة/تصحيح/إعادة هيكلة/تصميم بمراجعة نموذج ثانٍ عبر Oracle CLI مع ملفات مختارة، وفحوص رموز للتنفيذ الجاف، ومحرك API أو متصفح."
 description: Oracle CLI second-model review/debug/refactor/design with selected files, dry-run token checks, API or browser engine.
 description_zh: "用 Oracle CLI 做第二模型的一次性评审/调试/重构/设计：打包提示词与选定文件发给强模型（默认 gpt-5.5-pro），输出仅作参考，须对照代码与测试验证。想要第二个意见时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Ask Oracle to review this refactor"
   - "Get a second opinion on this design"
 examples_zh:
   - "让第二模型评审一下这次重构"
   - "给这个设计要一个第二意见"
+examples_ar:
+  - "اطلب من Oracle مراجعة إعادة الهيكلة هذه"
+  - "احصل على رأي ثانٍ في هذا التصميم"
 author: OpenClaw
 version: 1.0.0
 tags:

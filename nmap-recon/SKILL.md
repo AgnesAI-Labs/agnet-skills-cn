@@ -1,5 +1,6 @@
 ---
 name: nmap-recon
+name_ar: "استطلاع Nmap"
 description: >-
   Nmap is the standard open-source network scanner for finding live hosts, open
   ports, service versions and operating systems. Use this skill when a user asks
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - nmap
   - reconnaissance
@@ -22,11 +24,15 @@ examples:
   - Use nmap recon for this task
   - Help me apply nmap recon to my current project
 name_zh: "Nmap 网络探测"
+description_ar: "Nmap الماسح الشبكي المعياري مفتوح المصدر لإيجاد المضيفات الحية والمنافذ المفتوحة وإصدارات الخدمات وأنظمة التشغيل. استخدم هذه المهارة عندما يطلب المستخدم فحص شبكة أو مضيف مصرّح باختباره، أو اكتشاف المضيفات، أو إيجاد المنافذ المفتوحة، أو عد إصدارات الخدمات، أو تشغيل نصوص NSE، أو حفظ النتائج بصيغة XML، أو إجراء استطلاع أولي لاختبار اختراق."
 description_zh: >-
   开源网络扫描器，用于发现存活主机、开放端口、服务版本和操作系统，支持 NSE 脚本检查和 XML 等格式输出，适合在获授权范围内做渗透测试前期侦察。
 examples_zh:
   - "用 Nmap 扫描我负责的实验室网段，列出存活主机和开放端口并存成 XML"
   - "帮我检查自己这台电脑对外开放了哪些端口和服务"
+examples_ar:
+  - "استخدم استطلاع Nmap لهذه المهمة"
+  - "ساعدني في تطبيق استطلاع Nmap على مشروعي الحالي"
 ---
 
 # Nmap Reconnaissance

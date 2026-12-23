@@ -1,5 +1,6 @@
 ---
 name: dataforseo-serp
+name_ar: "بيانات SERP من DataForSEO"
 description: >-
   Pulls live Google SERPs, keyword volume and CPC, AI Overview references, and
   LLM answer citations from DataForSEO (MCP or REST v3) and ships
@@ -14,6 +15,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - dataforseo
   - serp
@@ -21,11 +23,15 @@ examples:
   - Use dataforseo serp for this task
   - Help me apply dataforseo serp to my current project
 name_zh: "DataForSEO SERP 分析"
+description_ar: "يسحب SERPs الحية من Google، وحجم الكلمات المفتاحية وCPC، ومراجع AI Overview، واستشهادات إجابات LLM من DataForSEO ‏(MCP أو REST v3) ويُخرج keyword-clusters.json، وخريطة محتوى، ومواصفات بناء أدوات مع مسار مسخّر، وإجراءات فجوات الاستشهاد، وأقفال نية لكل صفحة. استخدمه عندما يطلب المستخدم تجميع الكلمات المفتاحية، أو فحص ما يتصدر، أو تجنب أكل المحتوى، أو اختيار أداة مجانية لبنائها، أو معرفة من يستشهد به AI Overviews أو ChatGPT، أو تقرير صيغة الصفحة قبل كتابتها."
 description_zh: >-
   通过 DataForSEO（MCP 或 REST v3）拉取实时 Google SERP、关键词搜索量、CPC、AI Overview 引用和 LLM 回答引文，产出关键词聚类、内容地图、免费工具选型、引文缺口和页面意图锁定方案。
 examples_zh:
   - "用 DataForSEO 把这批关键词按 SERP 重合度聚类，避免内容互相蚕食"
   - "查一下这些查询词在 AI Overview 和 ChatGPT 里都引用了哪些网站"
+examples_ar:
+  - "استخدم بيانات SERP من DataForSEO لهذه المهمة"
+  - "ساعدني في تطبيق بيانات SERP من DataForSEO على مشروعي الحالي"
 ---
 
 # DataForSEO SERP Workflows

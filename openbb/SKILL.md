@@ -1,5 +1,6 @@
 ---
 name: openbb
+name_ar: "OpenBB"
 description: >-
   OpenBB Platform is an open-source Python library, REST API and MCP server that
   gives one interface to financial data: stocks, ETFs, crypto, forex, macro
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - finance
   - market-data
@@ -22,11 +24,15 @@ examples:
   - Use openbb for this task
   - Help me apply openbb to my current project
 name_zh: "OpenBB 金融数据"
+description_ar: "OpenBB Platform مكتبة Python مفتوحة المصدر وREST API وخادم MCP يوفر واجهة واحدة للبيانات المالية: الأسهم وصناديق ETF والعملات المشفرة والفوركس والاقتصاد الكلي وإيداعات SEC. استخدمه عند بناء أدوات التحليل المالي، أو تزويد وكلاء AI ببيانات السوق، أو إنشاء خطوط بحث كمي، أو الوصول إلى APIs مجانية للبيانات المالية من Python."
 description_zh: >-
   OpenBB Platform 是开源金融数据平台，提供统一的 Python 库、REST API 和 MCP 服务器接口，覆盖股票、ETF、加密货币、外汇、宏观经济和 SEC 文件。
 examples_zh:
   - "用 OpenBB 拉取这只股票的最新快照和基本面数据，供 AI 智能体使用。"
   - "不申请付费 key 的情况下，用 OpenBB 对比美国通胀和利率数据。"
+examples_ar:
+  - "استخدم OpenBB لهذه المهمة"
+  - "ساعدني في تطبيق OpenBB على مشروعي الحالي"
 ---
 
 # OpenBB

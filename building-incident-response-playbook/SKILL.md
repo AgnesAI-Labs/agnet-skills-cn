@@ -1,5 +1,6 @@
 ---
 name: "building-incident-response-playbook"
+name_ar: "دليل الاستجابة للحوادث"
 description: >-
   Designs and documents structured incident response playbooks with step-by-step procedures per incident type, decision trees, escalation criteria, RACI matrices, and SOAR platform integration, aligned to NIST SP 800-61r3 and SANS PICERL. Use when creating or maturing an IR program, documenting response runbooks for a new incident type, or designing SOAR playbooks.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - incident
   - response
@@ -16,10 +18,14 @@ examples:
   - Use building incident response playbook for this task
   - Help me apply building incident response playbook to my current project
 name_zh: "事件响应剧本设计"
+description_ar: "يصمم ويوثّق أدلة استجابة منظمة للحوادث بإجراءات خطوة بخطوة لكل نوع حادث، وأشجار قرار، ومعايير تصعيد، ومصفوفات RACI، وتكامل مع منصات SOAR، متوافقة مع NIST SP 800-61r3 وSANS PICERL. تُستخدم عند إنشاء برنامج IR أو تطويره، أو توثيق كتب تشغيل الاستجابة لنوع حادث جديد، أو تصميم أدلة SOAR."
 description_zh: "依据 NIST SP 800-61r3 和 SANS PICERL 设计结构化的事件响应剧本，包含分类型处置步骤、决策树、升级标准、RACI 矩阵，并可与 Cortex XSOAR、Splunk SOAR 等 SOAR 平台集成。"
 examples_zh:
   - "帮我给勒索软件事件写一份完整的应急响应剧本，包含决策树和升级条件"
   - "按 NIST 800-61r3 评估现有事件响应剧本的缺口，并补上 RACI 分工"
+examples_ar:
+  - "استخدم دليل الاستجابة للحوادث لهذه المهمة"
+  - "ساعدني في تطبيق دليل الاستجابة للحوادث على مشروعي الحالي"
 ---
 
 # Building Incident Response Playbooks

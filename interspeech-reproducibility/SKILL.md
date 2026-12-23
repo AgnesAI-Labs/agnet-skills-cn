@@ -1,5 +1,6 @@
 ---
 name: "interspeech-reproducibility"
+name_ar: "قابلية إعادة إنتاج INTERSPEECH"
 description: >-
   Use when hardening the reproducibility of an INTERSPEECH paper — pinning corpus versions and official splits, publishing text-normalization and scoring rules that WER/EER silently depend on, documenting MOS listening-test protocols, reporting seeds and variance within 4 pages, and making toolkit recipes rerunnable.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use interspeech reproducibility for this task
   - Help me apply interspeech reproducibility to my current project
 name_zh: "INTERSPEECH 可复现性"
+description_ar: "استخدمه عند تقوية قابلية إعادة إنتاج ورقة INTERSPEECH — تثبيت إصدارات المدونات والتقسيمات الرسمية، ونشر قواعد تطبيع النص والتحكيم التي تعتمد عليها WER/EER ضمنيًا، وتوثيق بروتوكولات اختبار الاستماع MOS، والإبلاغ عن البذور والتباين ضمن 4 صفحات، وجعل وصفات الأدوات قابلة لإعادة التشغيل."
 description_zh: "在四页篇幅内加固 INTERSPEECH 论文的可复现性：固定语料版本和官方划分，公开文本归一化与评分规则，记录 MOS 听测协议，报告随机种子和方差，让工具包配方可以重新运行。"
 examples_zh:
   - "两个实验室用同一模型 WER 差一个点，帮我检查 INTERSPEECH 论文的文本归一化和评分脚本"
   - "INTERSPEECH 只有四页，MOS 听测协议和随机种子该怎么报告？"
+examples_ar:
+  - "استخدم قابلية إعادة إنتاج INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة إنتاج INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Reproducibility

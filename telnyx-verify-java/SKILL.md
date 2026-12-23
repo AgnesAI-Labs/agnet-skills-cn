@@ -1,5 +1,6 @@
 ---
 name: "telnyx-verify-java"
+name_ar: "التحقق — Java SDK"
 description: >-
   Look up phone number information (carrier, type, caller name) and verify users via SMS/voice OTP. Use for phone verification and data enrichment. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - verify
@@ -16,10 +18,14 @@ examples:
   - Use telnyx verify java for this task
   - Help me apply telnyx verify java to my current project
 name_zh: "Telnyx 号码查询与验证（Java）"
+description_ar: "ابحث عن معلومات رقم الهاتف (المشغّل، والنوع، واسم المتصل) وتحقق من المستخدمين عبر OTP بـ SMS/الصوت. استخدمه للتحقق من الهاتف وإثراء البيانات. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Java 版 Telnyx Verify 集成：调用号码信息查询接口获取运营商与主叫名称，配合短信/语音一次性密码完成用户身份验证。"
 examples_zh:
   - "Java 服务怎么查电话号码的主叫名称和线路类型"
   - "用 Java SDK 接入 Telnyx Verify 做语音验证码校验"
+examples_ar:
+  - "استخدم التحقق — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق التحقق — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

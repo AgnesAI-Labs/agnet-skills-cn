@@ -1,5 +1,6 @@
 ---
 name: cobrapy
+name_ar: "COBRApy"
 description: >-
   Performs constraint-based metabolic modeling with COBRApy, including FBA,
   pFBA, FVA, gene knockouts, flux sampling, growth media, production envelopes,
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cobrapy
 examples:
   - Use cobrapy for this task
   - Help me apply cobrapy to my current project
 name_zh: "COBRApy 代谢建模"
+description_ar: "تنفيذ النمذجة الأيضية القائمة على القيود بـ COBRApy، بما فيها FBA وpFBA وFVA وإسقاطات الجينات وأخذ عينات التدفق ووسائط النمو وأغلفة الإنتاج وملء الفجوات والتحقق من نماذج SBML لبيولوجيا الأنظمة وهندسة الأيض."
 description_zh: >-
   用 COBRApy 做基于约束的代谢网络建模，支持 FBA、pFBA、FVA、基因敲除、通量采样、培养基设计、生产包络、gap filling 和 SBML 模型校验。
 examples_zh:
   - "加载这个 SBML 代谢模型，跑 FBA 和 pFBA 比较最优通量"
   - "做一次单基因敲除筛选，找出影响目标产物通量的基因"
+examples_ar:
+  - "استخدم COBRApy لهذه المهمة"
+  - "ساعدني في تطبيق COBRApy على مشروعي الحالي"
 ---
 
 # COBRApy - Constraint-Based Reconstruction and Analysis

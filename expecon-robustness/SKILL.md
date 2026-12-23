@@ -1,5 +1,6 @@
 ---
 name: "expecon-robustness"
+name_ar: "متانة ExpEcon"
 description: >-
   Use when an Experimental Economics (ExpEcon) result may be a power artifact, multiple-comparisons artifact, or sensitive to the inference unit, exclusions, or design choices. Hardens the statistical case; it does not design the experiment or draft prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use expecon robustness for this task
   - Help me apply expecon robustness to my current project
 name_zh: "《Experimental Economics》稳健性检验"
+description_ar: "يُستخدم عندما قد تكون نتيجة Experimental Economics (ExpEcon) أثرًا للقوة الإحصائية، أو للمقارنات المتعددة، أو حساسة لوحدة الاستدلال أو الاستثناءات أو خيارات التصميم. يقوّي الحجة الإحصائية؛ ولا يصمم التجربة ولا يصوغ النثر."
 description_zh: "排除 ExpEcon 结果中的功效不足、多重比较、推断单位不当、样本排除规则或设计选择带来的伪影，强化统计论证（不负责设计实验或撰写正文）。"
 examples_zh:
   - "我跑了多个处理和多个结果变量，多重比较校正该怎么做？"
   - "改变排除规则结果就变了，审稿人会怎么质疑，该怎么检验稳健性？"
+examples_ar:
+  - "استخدم متانة ExpEcon لهذه المهمة"
+  - "ساعدني في تطبيق متانة ExpEcon على مشروعي الحالي"
 ---
 
 # Robustness & Inference (expecon-robustness)

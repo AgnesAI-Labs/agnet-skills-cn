@@ -1,5 +1,6 @@
 ---
 name: "china-sport-science"
+name_ar: "علوم الرياضة الصينية (体育科学)"
 description: >-
   Use when targeting 《体育科学》(China Sport Science) — the China Sport Science Society flagship and top CSSCI sport-science journal (体育学). Apply to sport & exercise science spanning 运动人体科学 (生理/生化/生物力学/运动医学/体质健康), 体育人文社会学 (体育社会学/管理/经济/政策/史哲), 运动训练与竞技体育, 学校体育, 民族传统体育. Supports both natural-science experiments/interventions and social-science survey/qualitative/policy work; demands a real sport-science problem and discipline-appropriate rigor, not generic econometrics or pedagogy borrowed from other fields.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - china
   - sport
@@ -16,10 +18,14 @@ examples:
   - Use china sport science for this task
   - Help me apply china sport science to my current project
 name_zh: "《体育科学》期刊定位"
+description_ar: "تُستخدم عند استهداف 《体育科学》(China Sport Science) — المنبر الرائد للجمعية الصينية لعلوم الرياضة وأعلى مجلة CSSCI في علوم الرياضة (体育学). تُستخدم لعلوم الرياضة والتمرين الممتدة عبر 运动人体科学 (فسيولوجيا/كيمياء حيوية/ميكانيكا حيوية/طب رياضي/صحة لياقة)، 体育人文社会学 (علم اجتماع الرياضة/الإدارة/الاقتصاد/السياسة/التاريخ والفلسفة)، 运动训练 والرياضة التنافسية، 学校体育، 民族传统体育. تدعم التجارب/التدخلات العلمية الطبيعية والعمل الاجتماعي الاستقصائي/النوعي/السياسات؛ وتطالب بمشكلة رياضية حقيقية وصرامة مناسبة للتخصص، لا اقتصادًا قياسيًا عامًا أو تربويًا مستعارًا من حقول أخرى."
 description_zh: "判断体育与运动科学稿件是否适合《体育科学》：该刊是中国体育科学学会主办、国内体育学第一刊，横跨运动人体科学、体育人文社会学、运动训练与竞技体育、学校体育和民族传统体育，要求真实的体育科学问题与学科相称的严谨性。"
 examples_zh:
   - "这篇运动生理干预研究够不够《体育科学》的学术分量？"
   - "帮我判断该把稿子投《体育科学》还是偏应用的《中国体育科技》"
+examples_ar:
+  - "استخدم علوم الرياضة الصينية (体育科学) لهذه المهمة"
+  - "ساعدني في تطبيق علوم الرياضة الصينية (体育科学) على مشروعي الحالي"
 ---
 
 # 《体育科学》投稿（china-sport-science）

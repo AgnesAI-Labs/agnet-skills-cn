@@ -1,5 +1,6 @@
 ---
 name: "interspeech-writing-style"
+name_ar: "أسلوب كتابة INTERSPEECH"
 description: >-
   Use when writing or compressing an INTERSPEECH paper into its 4 content pages — the abstract-and-index-terms opening, task-first framing for a mixed science/engineering readership, table and figure economy, protocol one-liners that preserve rigor under compression, and the cuts that shrink pages without shrinking claims.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - style
@@ -15,10 +17,14 @@ examples:
   - Use interspeech writing style for this task
   - Help me apply interspeech writing style to my current project
 name_zh: "INTERSPEECH 写作风格"
+description_ar: "استخدم عند كتابة ورقة INTERSPEECH أو ضغطها لتسع صفحات محتوى أربعًا — افتتاحية الملخص ومصطلحات الفهرس، وتأطير المهمة أولًا لجمهور مختلط من العلم والهندسة، واقتصاد الجداول والأشكال، والجمل المختصرة للبروتوكول التي تحفظ الصرامة رغم الضغط، والاقتطاعات التي تصغّر الصفحات دون تصغير الادعاءات."
 description_zh: "把 INTERSPEECH 论文压缩进四页正文：写好摘要与 index terms，面向科学与工程混合读者以任务为先，节制使用图表，用一句话交代协议以保住严谨性，并在不削弱声明的条件下删减页面。"
 examples_zh:
   - "帮我把 INTERSPEECH 论文压进四页，同时保留实验协议和关键数字"
   - "INTERSPEECH 的摘要和 index terms 怎么写才能让审稿人一眼抓住任务和贡献？"
+examples_ar:
+  - "استخدم أسلوب كتابة INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Writing Style

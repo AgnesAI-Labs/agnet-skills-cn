@@ -1,5 +1,6 @@
 ---
 name: "aos-submission"
+name_ar: "تقديم AOS"
 description: >-
   Use when running the final pre-submission preflight for an Accounting, Organizations and Society (AOS) manuscript — Editorial Manager files (anonymized manuscript, separate title page, declarations), Elsevier policies (competing interests, AI, ethics), and open-access decisions. Checks readiness to submit; it does not handle the post-decision response (aos-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use aos submission for this task
   - Help me apply aos submission to my current project
 name_zh: "《Accounting, Organizations and Society》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمخطوطة Accounting, Organizations and Society (AOS) — ملفات Editorial Manager (المخطوطة مجهولة الهوية وصفحة العنوان المنفصلة والإقرارات)، وسياسات Elsevier (المصالح المتضاربة والذكاء الاصطناعي والأخلاقيات)، وقرارات الوصول المفتوح. يتحقق من جاهزية التقديم؛ ولا يتولى الرد بعد القرار (aos-rebuttal)."
 description_zh: "在通过 Editorial Manager 向《Accounting, Organizations and Society》提交前做最终检查：匿名稿件、单独标题页、声明文件，以及 Elsevier 的利益冲突、AI 使用与伦理政策和开放获取选择，确认材料是否齐备合规。"
 examples_zh:
   - "这周要投 AOS，帮我按 Editorial Manager 的要求核对匿名稿件和标题页材料"
   - "AOS 的竞争利益声明、AI 使用声明和开放获取选项该怎么选？"
+examples_ar:
+  - "استخدم تقديم AOS لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AOS على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (aos-submission)

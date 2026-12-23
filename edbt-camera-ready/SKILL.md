@@ -1,5 +1,6 @@
 ---
 name: "edbt-camera-ready"
+name_ar: "النسخة النهائية لـ EDBT"
 description: >-
   Use when preparing an accepted EDBT paper for its OpenProceedings camera-ready, covering the host/OpenProceedings LaTeX template, the CC-BY-NC-ND open-access license and copyright form, ISBN/volume metadata, integrating reviewer-required changes without scope creep, permanentizing artifact links, and the presentation obligation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use edbt camera ready for this task
   - Help me apply edbt camera ready to my current project
 name_zh: "EDBT 最终版准备"
+description_ar: "استخدمها عند إعداد ورقة EDBT مقبولة لنسختها النهائية في OpenProceedings، بما يغطي قالب LaTeX الخاص بالجهة/OpenProceedings، وترخيص الوصول المفتوح CC-BY-NC-ND ونموذج حقوق النشر، وبيانات ISBN/المجلد، ودمج التغييرات المطلوبة من المراجعين دون توسّع النطاق، وتثبيت روابط الآثار، والتزام العرض."
 description_zh: "为录用的 EDBT 论文准备 OpenProceedings 最终版：使用主办方/OpenProceedings 的 LaTeX 模板、CC-BY-NC-ND 许可与版权表单、ISBN/卷号元数据，整合审稿要求的改动并把 artifact 链接永久化。"
 examples_zh:
   - "我的 EDBT 论文录用了，帮我核对 OpenProceedings 的模板和 CC-BY-NC-ND 版权表单"
   - "EDBT 最终版要把审稿人要求的改动合进去又不能扩大范围，帮我列一份修改清单"
+examples_ar:
+  - "استخدم النسخة النهائية لـ EDBT لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ EDBT على مشروعي الحالي"
 ---
 
 # EDBT Camera Ready

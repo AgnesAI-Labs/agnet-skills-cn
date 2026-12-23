@@ -1,5 +1,6 @@
 ---
 name: "cc-statistics"
+name_ar: "إحصاءات Cancer Cell"
 description: >-
   Use when defining n, choosing statistical tests, correcting for multiple comparisons, and reporting error bars for a Cancer Cell (Cell Press) manuscript. Focuses on biological statistics and avoiding pseudo-replication; it does not design experiments or build figures.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - statistics
@@ -15,10 +17,14 @@ examples:
   - Use cc statistics for this task
   - Help me apply cc statistics to my current project
 name_zh: "《Cancer Cell》统计规范"
+description_ar: "تُستخدم عند تحديد n، واختيار الاختبارات الإحصائية، وتصحيح المقارنات المتعددة، وإبلاغ أشرطة الخطأ لمخطوطة Cancer Cell (Cell Press). يركّز على الإحصاءات البيولوجية وتجنب التكرار الزائف؛ ولا يصمم التجارب أو يبني الرسوم."
 description_zh: "为 Cancer Cell 稿件界定 n 的定义、选择统计检验、校正多重比较并规范误差棒报告，重点防范伪重复等生物统计问题。"
 examples_zh:
   - "Cancer Cell 审稿人质疑我的 n 有伪重复，帮我检查统计设计"
   - "多组比较多重比较校正和误差棒怎么报告才符合 Cell Press 要求？"
+examples_ar:
+  - "استخدم إحصاءات Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق إحصاءات Cancer Cell على مشروعي الحالي"
 ---
 
 # Biological Statistics (cc-statistics)

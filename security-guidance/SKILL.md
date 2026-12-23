@@ -1,5 +1,6 @@
 ---
 name: security-guidance
+name_ar: "إرشادات الأمان"
 description: >-
   Use when installing or tuning the PreToolUse security hook that warns before
   Claude writes command injection, XSS, SQL injection, unsafe deserialization,
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - security
   - guidance
@@ -18,11 +20,15 @@ examples:
   - Use security guidance for this task
   - Help me apply security guidance to my current project
 name_zh: "安全编码提醒"
+description_ar: "يُستخدم عند تثبيت أو ضبط خطاف PreToolUse الأمني الذي يحذّر قبل أن يكتب Claude حقن الأوامر أو XSS أو حقن SQL أو إزالة تسلسل غير آمنة أو eval أو حقن GitHub Actions. يحذّر مرة واحدة لكل ملف وقاعدة؛ ENABLE_SECURITY_REMINDER=0 يعطّله."
 description_zh: >-
   提供 PreToolUse 安全钩子，在 Claude 写入命令注入、XSS、SQL 注入、不安全反序列化、eval 或 GitHub Actions 注入等危险模式前发出警告并拦截。
 examples_zh:
   - "帮我安装并配置这个安全钩子，让 Claude 写代码时自动拦截常见注入风险"
   - "我想调整钩子规则列表，让它额外拦截硬编码的数据库连接字符串"
+examples_ar:
+  - "استخدم إرشادات الأمان لهذه المهمة"
+  - "ساعدني في تطبيق إرشادات الأمان على مشروعي الحالي"
 ---
 
 # Security Guidance Hook

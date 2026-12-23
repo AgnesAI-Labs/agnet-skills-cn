@@ -1,5 +1,6 @@
 ---
 name: "ors-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في ORS"
 description: >-
   Use when placing an Operations Research (OR) manuscript against the OR/MS literature — separating your model, results, and algorithmic guarantees from the closest prior work so the novelty is unambiguous. Positions the contribution; it does not formulate the model (ors-theory-development) or write the contribution statement (ors-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use ors literature positioning for this task
   - Help me apply ors literature positioning to my current project
 name_zh: "《Operations Research》文献定位"
+description_ar: "استخدمه عند وضع مخطوطة Operations Research (OR) مقابل أدبيات OR/MS — فصل نموذجك ونتائجك وضماناتك الخوارزمية عن أقرب الأعمال السابقة ليكون الابتكار بلا لبس. يحدد موقع المساهمة؛ ولا يصوغ النموذج (ors-theory-development) ولا يكتب بيان المساهمة (ors-contribution-framing)."
 description_zh: "把《Operations Research》稿件精准放进 OR/MS 文献版图：逐项区分模型假设、结果强度和算法保证与最近前人工作的差异，让方法学新颖性一眼可见，而不是泛泛说“存在空白”。"
 examples_zh:
   - "审稿人肯定会问我和那篇最接近的论文有什么不同，帮我梳理模型与算法层面的差异"
   - "把优化、随机和机器学习几条线里最相关的 prior work 归类，指出我的定理严格改进了什么"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في ORS لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في ORS على مشروعي الحالي"
 ---
 
 # Literature Positioning (ors-literature-positioning)

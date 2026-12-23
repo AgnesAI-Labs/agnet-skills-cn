@@ -1,5 +1,6 @@
 ---
 name: "rof-tables-figures"
+name_ar: "جداول وأشكال RoF"
 description: >-
   Use when designing Review of Finance tables and figures under the 60-page total cap, including empirical-finance exhibits, theory figures, robustness tables, data-description tables, and replication-friendly notes.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use rof tables figures for this task
   - Help me apply rof tables figures to my current project
 name_zh: "《Review of Finance》图表制作"
+description_ar: "استخدمه عند تصميم جداول وأشكال Review of Finance ضمن السقف الإجمالي 60 صفحة، بما في ذلك معروضات التمويل التجريبي، وأشكال النظرية، وجداول المتانة، وجداول وصف البيانات، والملاحظات الملائمة للتكرار."
 description_zh: "在 60 页总篇幅上限内设计《Review of Finance》（RoF）的图表：实证金融主表、理论图、稳健性表和样本描述表，要求面板自解释、注释完整并兼顾复现友好。"
 examples_zh:
   - "RoF 稿件快到 60 页了，帮我精简并重排图表"
   - "帮我给 RoF 的实证主表加上完整的标准误和注释，让它不看正文也能读懂"
+examples_ar:
+  - "استخدم جداول وأشكال RoF لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال RoF على مشروعي الحالي"
 ---
 
 # Review of Finance Tables And Figures

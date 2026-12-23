@@ -1,5 +1,6 @@
 ---
 name: team-communication-protocols
+name_ar: "بروتوكولات تواصل الفريق"
 description: >-
   Structured messaging protocols for agent team communication including message
   type selection, plan approval, shutdown procedures, and anti-patterns to
@@ -15,6 +16,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - team
   - communication
@@ -23,11 +25,15 @@ examples:
   - Use team communication protocols for this task
   - Help me apply team communication protocols to my current project
 name_zh: "智能体团队通信协议"
+description_ar: "بروتوكولات مراسلة منظّمة لتواصل فريق الوكلاء تشمل اختيار نوع الرسالة، والموافقة على الخطة، وإجراءات الإغلاق، والأنماط المضادة التي يجب تجنّبها. استخدم هذه المهارة عند وضع معايير تواصل لفريق مُنشأ حديثًا، أو عند تقرير إرسال رسالة مباشرة أم بث، أو عندما يحتاج قائد الفريق إلى مراجعة خطة منفّذ والموافقة عليها قبل بدء العمل، أو عند تنسيق إغلاق لطيف للفريق بعد اكتمال كل المهام، أو عند تشخيص سبب عدم تنسيق أعضاء الفريق بشكل صحيح عند نقاط التكامل."
 description_zh: >-
   定义智能体团队之间的消息协议，包括直接消息与广播的选择、计划审批流程、优雅关闭流程以及需要避免的通信反模式。
 examples_zh:
   - "给这个新建的智能体团队定一套消息发送和计划审批规范"
   - "所有任务完成后怎么优雅地关闭团队成员，写出关闭流程"
+examples_ar:
+  - "استخدم بروتوكولات تواصل الفريق لهذه المهمة"
+  - "ساعدني في تطبيق بروتوكولات تواصل الفريق على مشروعي الحالي"
 ---
 
 # Team Communication Protocols

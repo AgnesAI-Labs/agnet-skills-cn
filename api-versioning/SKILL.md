@@ -1,5 +1,6 @@
 ---
 name: api-versioning
+name_ar: "إصدارات API"
 description: >-
   Version REST and GraphQL APIs. Use when a user asks to version an API, handle
   breaking changes, implement API deprecation, manage multiple API versions, or
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - api
   - versioning
@@ -20,11 +22,15 @@ examples:
   - Use api versioning for this task
   - Help me apply api versioning to my current project
 name_zh: "API 版本控制"
+description_ar: "يضع إصدارات لـ REST وGraphQL APIs. يُستخدم عندما يطلب المستخدم إصدار API أو التعامل مع التغييرات غير المتوافقة أو تنفيذ إهمال API أو إدارة إصدارات API متعددة أو تصميم استراتيجية تطور API."
 description_zh: >-
   讲解 REST 与 GraphQL API 的版本控制方法，包括 URL 路径版本、向后兼容变更、废弃响应头和变更日志，以及 GraphQL 的 @deprecated 演进策略。
 examples_zh:
   - "我想给接口加分页但不想影响老客户端，帮我设计一个向后兼容的方案"
   - "帮我写一份 API 版本变更日志，列出哪些改动需要升级大版本"
+examples_ar:
+  - "استخدم إصدارات API لهذه المهمة"
+  - "ساعدني في تطبيق إصدارات API على مشروعي الحالي"
 ---
 
 # API Versioning

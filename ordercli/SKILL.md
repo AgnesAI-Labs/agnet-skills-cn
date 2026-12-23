@@ -1,17 +1,23 @@
 ---
 name: ordercli
+name_ar: "OrderCLI"
 name_zh: "外卖订单查询"
+description_ar: "CLI مخصص لـ Foodora لفحص الطلبات السابقة وحالة الطلب النشط (Deliveroo قيد العمل)."
 description: Foodora-only CLI for checking past orders and active order status (Deliveroo WIP).
 description_zh: "ordercli CLI 查询外卖历史订单与进行中订单状态（目前仅 Foodora，Deliveroo 开发中）。想查外卖订单时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Check my past Foodora orders"
   - "Where is my active order?"
 examples_zh:
   - "看看我过去的外卖订单"
   - "我这单外卖到哪了？"
+examples_ar:
+  - "تحقّق من طلبات Foodora السابقة"
+  - "أين طلبي النشط؟"
 author: OpenClaw
 version: 1.0.0
 tags:

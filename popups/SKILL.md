@@ -1,17 +1,23 @@
 ---
 name: popups
+name_ar: "النوافذ المنبثقة"
 name_zh: "弹窗优化"
+description_ar: "حين يريد المستخدم إنشاء نوافذ منبثقة أو مشروطة أو شرائح منزلقة أو أشرطة ثابتة أو لافتات أو تحسينها، أو يسأل إن كانت ستفيد أو تزعج ومتى تُعرض: نية الخروج، تجميع البريد، مشغلات التمرير والوقت، الإعلانات. للنماذج والصفحات خارج النوافذ المنبثقة، راجع cro."
 description: "When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to show it: exit intent, email capture, scroll and time triggers, announcements. For forms and pages outside popups, see cro."
 description_zh: "创建或改进弹窗、模态、滑入条、置顶条与横幅：退出意图、邮箱捕获、滚动与时间触发、公告栏，并回答该不该弹、何时弹才不惹人烦。做弹窗转化时使用；弹窗之外的表单走 cro。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Design an exit-intent email popup"
   - "Will this popup annoy users?"
 examples_zh:
   - "设计一个退出意图的订阅弹窗"
   - "这个弹窗会不会太烦人？"
+examples_ar:
+  - "صمّم نافذة منبثقة بريد بنية الخروج"
+  - "هل ستزعج هذه النافذة المنبثقة المستخدمين؟"
 author: Corey Haines
 version: 2.0.4
 tags:

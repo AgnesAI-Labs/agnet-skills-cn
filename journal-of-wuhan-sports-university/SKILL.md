@@ -1,5 +1,6 @@
 ---
 name: "journal-of-wuhan-sports-university"
+name_ar: "مجلة جامعة ووهان للرياضة"
 description: >-
   Use when targeting 《武汉体育学院学报》(Journal of Wuhan Sports University) — a CSSCI comprehensive sport-science journal hosted by Wuhan Sports University, covering sports training & competitive sport, exercise science, and sport humanities & social science with a solid all-round profile. Best for well-evidenced studies across sub-fields without a narrowly specialist home; route history/ethnic-traditional-sport to 成都, strongly theory-led social science to 上海/南京, and applied competitive work to 《中国体育科技》.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - wuhan
@@ -17,10 +19,14 @@ examples:
   - Use journal of wuhan sports university for this task
   - Help me apply journal of wuhan sports university to my current project
 name_zh: "《武汉体育学院学报》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《武汉体育学院学报》(مجلة جامعة ووهان للرياضة) — مجلة رياضية شاملة ضمن CSSCI تصدرها جامعة ووهان للرياضة، وتغطي التدريب الرياضي والرياضة التنافسية وعلوم التمرين والعلوم الإنسانية والاجتماعية الرياضية بملف شامل راسخ. الأفضل للدراسات المدعومة بأدلة جيدة عبر المجالات الفرعية دون موطن متخصص ضيق؛ وجّه التاريخ/الرياضة العرقية التقليدية إلى تشنغدو، والعلوم الاجتماعية ذات الطابع النظري القوي إلى شنغهاي/نانجينغ، والعمل التنافسي التطبيقي إلى 《中国体育科技》."
 description_zh: "评估体育学各子学科稿件是否适合《武汉体育学院学报》，该刊口径宽、训练、人体科学、人文社科与学校体育较均衡，适合方法规范、分量中上的稿件，并提示理论社科、民族传统体育和竞技应用稿件的改投去向。"
 examples_zh:
   - "这篇青少年体质监测的稿子适合投《武汉体育学院学报》吗？"
   - "按《武汉体育学院学报》要求检查研究设计的完整性"
+examples_ar:
+  - "استخدم مجلة جامعة ووهان للرياضة لهذه المهمة"
+  - "ساعدني في تطبيق مجلة جامعة ووهان للرياضة على مشروعي الحالي"
 ---
 
 # 《武汉体育学院学报》投稿（journal-of-wuhan-sports-university）

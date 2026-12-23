@@ -1,5 +1,6 @@
 ---
 name: "ijoc-writing-style"
+name_ar: "أسلوب كتابة IJOC"
 description: >-
   Use when the prose, abstract, or introduction of an INFORMS Journal on Computing (IJOC) manuscript buries the computational advance or misreads the house voice. Makes the method land for an OR-meets-CS readership; it does not change the underlying results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ijoc writing style for this task
   - Help me apply ijoc writing style to my current project
 name_zh: "《INFORMS Journal on Computing》写作风格"
+description_ar: "استخدمه عندما يدفن نثر مخطوطة INFORMS Journal on Computing (IJOC) أو ملخصها أو مقدمتها التقدم الحسابي أو يسيء قراءة صوت المجلة. يجعل المنهج يصل لقراء OR وCS؛ ولا يغيّر النتائج الأساسية."
 description_zh: "检查并改写《INFORMS Journal on Computing》（IJOC）稿件的摘要、引言和方法叙述，让计算推进对运筹学与计算机交叉读者清晰可见，避免应用报告腔或纯 CS 会议腔，并在 25 页限制内收紧结构。"
 examples_zh:
   - "我的 IJOC 摘要写得像应用案例总结，没讲清算法贡献，帮我重写"
   - "这篇稿子超过 IJOC 的 25 页限制，帮我压篇幅并调整引言的推进节奏"
+examples_ar:
+  - "استخدم أسلوب كتابة IJOC لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة IJOC على مشروعي الحالي"
 ---
 
 # Writing Style (ijoc-writing-style)

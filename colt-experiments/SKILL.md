@@ -1,5 +1,6 @@
 ---
 name: "colt-experiments"
+name_ar: "تجارب COLT"
 description: >-
   Use when deciding whether a COLT (Conference on Learning Theory) paper needs numerical content at all — COLT has no experiments requirement — and, when numerics genuinely help, designing small illustrative simulations that visualize a proved bound, a separation, or a phase transition without diluting the theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use colt experiments for this task
   - Help me apply colt experiments to my current project
 name_zh: "COLT 实验设计"
+description_ar: "استخدمه عند تقرير ما إذا كانت ورقة COLT (Conference on Learning Theory) تحتاج محتوى عددياً أصلاً — لا يشترط COLT تجارب — وعندما تفيد الحسابات العددية فعلاً، بتصميم محاكاة توضيحية صغيرة تُظهر حداً مُبرهناً أو فصلاً أو انتقال طور دون تخفيف النظرية."
 description_zh: "判断 COLT 论文是否需要数值内容：该会议没有实验要求，多数论文不含实验；当数值确有帮助时，设计小型示意性仿真来可视化已证明的界、分离结果或相变，而不稀释理论贡献。"
 examples_zh:
   - "COLT 论文要不要加实验？帮我判断这个学习理论结果是否需要数值示意"
   - "帮我设计一个小规模仿真，直观展示定理里的相变又不抢理论主线"
+examples_ar:
+  - "استخدم تجارب COLT لهذه المهمة"
+  - "ساعدني في تطبيق تجارب COLT على مشروعي الحالي"
 ---
 
 # COLT Experiments

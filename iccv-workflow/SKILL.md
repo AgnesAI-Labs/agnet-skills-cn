@@ -1,5 +1,6 @@
 ---
 name: "iccv-workflow"
+name_ar: "سير عمل ICCV"
 description: >-
   Use when project-managing an ICCV campaign across the odd-year cycle, covering the autumn fork between CVPR and ICCV, the early-March registration and single submission deadline, May rebuttal week, late-June decisions, the October conference with international travel and visa lead times, and the ECCV/CVPR fallback ladder if the paper misses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use iccv workflow for this task
   - Help me apply iccv workflow to my current project
 name_zh: "ICCV 项目流程"
+description_ar: "استخدمه عند إدارة حملة ICCV عبر الدورة الفردية كل سنتين، ويغطي التفريع الخريفي بين CVPR وICCV، وموعد التسجيل والتقديم الواحد في أوائل مارس، وأسبوع رد مايو، وقرارات أواخر يونيو، ومؤتمر أكتوبر مع السفر الدولي ومهلات التأشيرة، وسلّم الاحتياط ECCV/CVPR إن فاتت الورقة."
 description_zh: "管理横跨奇数年 ICCV 周期的项目进度：秋季在 CVPR 与 ICCV 之间做路线分叉，三月初注册与单次投稿截止、五月审稿回复周、六月底出结果、十月国际会议含签证规划，以及赶不上时的 ECCV/CVPR 备选梯队。"
 examples_zh:
   - "帮我把 ICCV 从前一年秋天到十月的会议全程排一个项目时间表"
   - "如果 ICCV 没中，接下来 ECCV 和 CVPR 的时间线怎么衔接"
+examples_ar:
+  - "استخدم سير عمل ICCV لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ICCV على مشروعي الحالي"
 ---
 
 # ICCV Workflow

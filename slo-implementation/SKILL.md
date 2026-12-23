@@ -1,5 +1,6 @@
 ---
 name: slo-implementation
+name_ar: "تنفيذ SLO"
 description: >-
   Define and implement Service Level Indicators (SLIs) and Service Level
   Objectives (SLOs) with error budgets and alerting. Use when establishing
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - slo
   - implementation
@@ -18,11 +20,15 @@ examples:
   - Use slo implementation for this task
   - Help me apply slo implementation to my current project
 name_zh: "SLO 可靠性目标实践"
+description_ar: "عرّف ونفّذ مؤشرات مستوى الخدمة (SLI) وأهداف مستوى الخدمة (SLO) مع ميزانيات الخطأ والتنبيهات. استخدمه عند وضع أهداف الموثوقية، أو تطبيق ممارسات SRE، أو قياس أداء الخدمة."
 description_zh: >-
   定义并落地 SLI、SLO 与错误预算，配套 Prometheus 记录规则和 SLO 告警，用于制定可靠性目标、实施 SRE 实践以及衡量服务性能。
 examples_zh:
   - "帮我把订单服务的可用性目标拆成 SLI 和 SLO，并算出错误预算"
   - "给核心支付接口写一套基于 Prometheus 的 SLO 告警规则"
+examples_ar:
+  - "استخدم تنفيذ SLO لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ SLO على مشروعي الحالي"
 ---
 
 # SLO Implementation

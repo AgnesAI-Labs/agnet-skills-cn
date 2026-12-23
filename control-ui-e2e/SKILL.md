@@ -1,17 +1,23 @@
 ---
 name: control-ui-e2e
+name_ar: "اختبار Control UI الشامل"
 name_zh: "Control UI 端到端"
+description_ar: "اختبارات متصفح واجهة التحكم، والمراجعات المرئية والتسجيلات، وتدقيقات أداء التفاعل، وأدلة Run Inspector."
 description: Control UI browser tests, visual reviews and recordings, interaction performance audits, and Run Inspector evidence.
 description_zh: "Control UI 的浏览器测试、视觉走查与录制、交互性能审计以及 Run Inspector 证据收集：路由、启动、Gateway 握手与完整用户流走现有 E2E 通道。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Run E2E tests for the Control UI"
   - "Audit interaction performance on the panel"
 examples_zh:
   - "给 Control UI 跑端到端测试"
   - "审计一下面板的交互性能"
+examples_ar:
+  - "شغّل اختبارات E2E لواجهة التحكم"
+  - "دقّق أداء التفاعل على اللوحة"
 author: OpenClaw
 version: 1.0.0
 tags:

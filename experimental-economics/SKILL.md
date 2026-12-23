@@ -1,5 +1,6 @@
 ---
 name: "experimental-economics"
+name_ar: "الاقتصاد التجريبي"
 description: >-
   Use when targeting Experimental Economics or deciding whether a lab- or field-experiment manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - experimental
   - economics
@@ -15,10 +17,14 @@ examples:
   - Use experimental economics for this task
   - Help me apply experimental economics to my current project
 name_zh: "《Experimental Economics》期刊匹配"
+description_ar: "يُستخدم عند استهداف Experimental Economics أو تقييم مدى ملاءمة مخطوطة تجربة مخبرية أو ميدانية لهذا الملتقى. يضم ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، والأسلوب البيتي، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断实验室或田野实验稿件是否适合投 ESA 官方期刊 Experimental Economics，评估实验设计、激励相容、可复现性等证据标准、期刊体例及桌拒风险。"
 examples_zh:
   - "我这篇田野实验论文适合投 Experimental Economics 吗？"
   - "Experimental Economics 的编辑初审最看重实验设计的哪些方面？"
+examples_ar:
+  - "استخدم الاقتصاد التجريبي لهذه المهمة"
+  - "ساعدني في تطبيق الاقتصاد التجريبي على مشروعي الحالي"
 ---
 
 # Experimental Economics (experimental-economics)

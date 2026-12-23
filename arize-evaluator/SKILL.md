@@ -1,17 +1,23 @@
 ---
 name: arize-evaluator
+name_ar: "مقيّمات Arize"
 name_zh: "Arize 评估器"
+description_ar: "يتعامل مع تدفقات تقييم LLM-as-judge على Arize بما في ذلك إنشاء/تحديث المقيّمات وتشغيل التقييمات على المجالات أو التجارب وإدارة المهام وعمليات trigger-run ورسم خرائط الأعمدة والمراقبة المستمرة. يُستخدم عندما يذكر المستخدم إنشاء مقيّم أو حكم LLM أو الهلوسة أو الأمانة أو الصحة أو الصلة أو تشغيل التقييم أو تقييم المجالات أو تقييم التجربة أو trigger-run أو رسم خرائط الأعمدة أو المراقبة المستمرة أو تحسين مطالبة المقيّم."
 description: Handles LLM-as-judge evaluation workflows on Arize including creating/updating evaluators, running evaluations on spans or experiments, managing tasks, trigger-run operations, column mapping, and continuous monitoring. Use when the user mentions create evaluator, LLM judge, hallucination, faithfulness, correctness, relevance, run eval, score spans, score experiment, trigger-run, column mapping, continuous monitoring, or improve evaluator prompt.
 description_zh: "在 Arize 上处理 LLM 评审式评估流程：创建和更新评估器、对 span 或实验跑评估、任务与触发运行管理、列映射和持续监控。需要构建幻觉、忠实度、正确性等评估器时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Create a hallucination evaluator for our spans"
   - "Run an eval on the latest experiment"
 examples_zh:
   - "给我们建一个幻觉检测评估器"
   - "对最新的实验跑一次评估"
+examples_ar:
+  - "أنشئ مقيّمًا للهلوسة لمجالاتنا"
+  - "شغّل تقييمًا على أحدث تجربة"
 author: arize
 version: 1.0
 tags:

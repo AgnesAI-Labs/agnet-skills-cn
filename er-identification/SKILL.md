@@ -1,5 +1,6 @@
 ---
 name: "er-identification"
+name_ar: "تحديد ER"
 description: >-
   Use when the empirical identification strategy is the bottleneck for an Economic-Research manuscript — quasi-experimental designs (DID, IV, RDD, DML, event study). Stress-tests the design against modern (2019-2024) estimators and reporting standards before drafting tables.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - er
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use er identification for this task
   - Help me apply er identification to my current project
 name_zh: "《经济研究》因果识别策略"
+description_ar: "استخدمها عندما تكون استراتيجية التحديد التجريبي عنق الزجاجة لمخطوطة Economic Research — تصاميم شبه تجريبية (DID، IV، RDD، DML، دراسة حدث). تختبر التصميم مقابل المقدّرات الحديثة (2019-2024) ومعايير الإبلاغ قبل صياغة الجداول."
 description_zh: "当实证识别是《经济研究》稿件瓶颈时，用 2019–2024 年的现代估计量与报告规范压力测试 DID、IV、RDD、DML 和事件研究设计，例如交叠 DID 的 Goodman-Bacon 分解与 Callaway-Sant'Anna 等异质性稳健估计量。"
 examples_zh:
   - "我的《经济研究》论文用了交叠 DID 但只跑了 TWFE，帮我按现代估计量补全识别策略"
   - "审稿人质疑工具变量排他性，帮我按《经济研究》标准完善 IV 论证和第一阶段报告"
+examples_ar:
+  - "استخدم تحديد ER لهذه المهمة"
+  - "ساعدني في تطبيق تحديد ER على مشروعي الحالي"
 ---
 
 # 因果识别策略（er-identification）

@@ -1,5 +1,6 @@
 ---
 name: cowork-invoice-chaser
+name_ar: "مطارد الفواتير"
 description: >-
   Point Cowork at your invoices and payments records -- builds an AR aging
   report, drafts escalating follow-up emails matched to each invoice's age and
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - invoice
@@ -19,11 +21,15 @@ examples:
   - Use cowork invoice chaser for this task
   - Help me apply cowork invoice chaser to my current project
 name_zh: "应收账款催收"
+description_ar: "وجّه Cowork إلى فواتيرك وسجلات مدفوعاتك — يبني تقرير أعمار الذمم المدينة، ويصوغ رسائل متابعة تصاعدية مطابقة لعمر كل فاتورة وعلاقة العميل، ويعمل كمهمة أسبوعية مجدولة حتى لا يفوت شيء ما بعد 30 يوماً دون ملاحظة."
 description_zh: >-
   根据发票和付款记录生成应收账款账龄报告，按发票账龄和客户关系起草逐级升级的催款邮件，可作为每周定时任务运行，避免逾期超过 30 天被遗漏。
 examples_zh:
   - "根据这些发票和银行流水生成一份应收账款账龄表，列出谁还没付款"
   - "给逾期 30 天以上的客户起草不同语气的催款邮件，已付款的不要发"
+examples_ar:
+  - "استخدم مطارد الفواتير لهذه المهمة"
+  - "ساعدني في تطبيق مطارد الفواتير على مشروعي الحالي"
 ---
 
 # Cowork Invoice Chaser

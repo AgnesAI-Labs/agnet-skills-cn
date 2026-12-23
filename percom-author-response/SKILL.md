@@ -1,5 +1,6 @@
 ---
 name: "percom-author-response"
+name_ar: "رد مؤلف PerCom"
 description: >-
   Use when drafting an IEEE PerCom rebuttal after being invited following the initial reviews, covering the bounded single-round reply that answers explicit reviewer questions, corrects misreadings, points to evidence already in the paper without promising new experiments, and preserves double-blindness.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - author
@@ -16,10 +18,14 @@ examples:
   - Use percom author response for this task
   - Help me apply percom author response to my current project
 name_zh: "IEEE PerCom 作者答复"
+description_ar: "استخدمه عند صياغة رد IEEE PerCom بعد الدعوة عقب المراجعات الأولية، مع تغطية الرد المحدود للجولة الواحدة الذي يجيب عن أسئلة المراجعين الصريحة، ويصحح سوء الفهم، ويشير إلى أدلة موجودة في الورقة دون الوعد بتجارب جديدة، ويحافظ على التعمية المزدوجة."
 description_zh: "为 IEEE PerCom 初审后受邀提交的审稿回复写单轮限定回复：逐条回答审稿人明确提出的问题、纠正误读并指向论文已有证据，不承诺新实验，同时保持双盲。"
 examples_zh:
   - "PerCom 邀请我写 rebuttal，帮我逐条回复审稿人问题并控制在规定篇幅"
   - "帮我检查 PerCom 的 rebuttal 草稿有没有泄露作者信息或承诺做新实验"
+examples_ar:
+  - "استخدم رد مؤلف PerCom لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلف PerCom على مشروعي الحالي"
 ---
 
 # PerCom Author Response

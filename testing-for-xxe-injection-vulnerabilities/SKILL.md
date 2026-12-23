@@ -1,5 +1,6 @@
 ---
 name: "testing-for-xxe-injection-vulnerabilities"
+name_ar: "اختبار ثغرات حقن XXE"
 description: >-
   Discovering and exploiting XML External Entity injection vulnerabilities to read server files, perform SSRF, and exfiltrate data during authorized penetration tests.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - xxe
   - injection
@@ -16,10 +18,14 @@ examples:
   - Use testing for xxe injection vulnerabilities for this task
   - Help me apply testing for xxe injection vulnerabilities to my current project
 name_zh: "XXE 注入漏洞测试"
+description_ar: "اكتشاف واستغلال ثغرات حقن الكيانات الخارجية في XML لقراءة ملفات الخادم وتنفيذ SSRF وتسريب البيانات أثناء اختبارات الاختراق المصرح بها."
 description_zh: "在授权渗透测试中发现并利用 XML 外部实体（XXE）注入漏洞，通过读取服务器文件、发起 SSRF 和带外数据外带验证风险，覆盖 SOAP 接口及 DOCX、XLSX、SVG 等文件上传场景。"
 examples_zh:
   - "用 XXEinjector 测试这个 XML 接口能不能通过 XXE 读取 /etc/passwd"
   - "帮我检查这个支持 SVG 和 DOCX 上传的功能有没有盲打 XXE"
+examples_ar:
+  - "استخدم اختبار ثغرات حقن XXE لهذه المهمة"
+  - "ساعدني في تطبيق اختبار ثغرات حقن XXE على مشروعي الحالي"
 ---
 
 # Testing for XXE Injection Vulnerabilities

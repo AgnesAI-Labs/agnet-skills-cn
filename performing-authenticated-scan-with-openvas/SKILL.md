@@ -1,5 +1,6 @@
 ---
 name: "performing-authenticated-scan-with-openvas"
+name_ar: "فحص مصادَق باستخدام OpenVAS"
 description: >-
   Configure and execute authenticated (credentialed) vulnerability scans using OpenVAS/Greenbone Vulnerability Management (GVM) with SSH, SMB, or ESXi credentials to detect local vulnerabilities, missing patches, and misconfigurations on target hosts. Use when a host-level scan needs to log into systems for deep inspection, since authenticated scans typically surface 10-50x more findings than unauthenticated scans.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - authenticated
   - scan
@@ -16,10 +18,14 @@ examples:
   - Use performing authenticated scan with openvas for this task
   - Help me apply performing authenticated scan with openvas to my current project
 name_zh: "OpenVAS 认证扫描"
+description_ar: "اضبط ونفّذ فحوص ثغرات مصادَق عليها (ببيانات اعتماد) باستخدام OpenVAS/Greenbone Vulnerability Management (GVM) ببيانات SSH أو SMB أو ESXi لاكتشاف الثغرات المحلية والتصحيحات المفقودة والإعدادات الخاطئة على المضيفين المستهدفين. استخدمه عندما يحتاج الفحص على مستوى المضيف إلى تسجيل الدخول للأنظمة للفحص العميق، لأن الفحوص المصادقة تُظهر عادةً نتائج أكثر بـ 10-50 مرة من الفحوص غير المصادقة."
 description_zh: "用 OpenVAS/Greenbone Vulnerability Management 配置并执行认证（凭据）漏洞扫描，通过 SSH、SMB 或 ESXi 凭据登录目标主机，深度检测本地漏洞、缺失补丁和错误配置，发现量通常比非认证扫描多 10-50 倍。"
 examples_zh:
   - "用 OpenVAS 对这几台 Linux 服务器配 SSH 凭据做认证漏洞扫描"
   - "GVM 里怎么配置 SMB 凭据并跑一次 Windows 主机的认证扫描"
+examples_ar:
+  - "استخدم فحص مصادَق باستخدام OpenVAS لهذه المهمة"
+  - "ساعدني في تطبيق فحص مصادَق باستخدام OpenVAS على مشروعي الحالي"
 ---
 
 # Performing Authenticated Scan with OpenVAS

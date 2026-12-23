@@ -1,5 +1,6 @@
 ---
 name: datamol
+name_ar: "datamol"
 description: >-
   Pythonic wrapper around RDKit with simplified interface and sensible defaults.
   Preferred for standard drug discovery including SMILES parsing,
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - datamol
 examples:
   - Use datamol for this task
   - Help me apply datamol to my current project
 name_zh: "Datamol 分子处理"
+description_ar: "غلاف Pythonic حول RDKit بواجهة مبسطة وإعدادات افتراضية معقولة. مفضل لاكتشاف الأدوية القياسي بما في ذلك تحليل SMILES والتوحيد والواصفات والبصمات والتجميع والمطابقات ثلاثية الأبعاد والمعالجة المتوازية. يعيد كائنات rdkit.Chem.Mol الأصلية. للتحكم المتقدم أو المعاملات المخصصة، استخدم rdkit مباشرة."
 description_zh: >-
   Datamol 是 RDKit 的 Pythonic 封装，提供简洁接口和合理默认值，适合 SMILES 解析、标准化、描述符、指纹、聚类、3D 构象生成和并行处理，返回原生 rdkit.Chem.Mol 对象。
 examples_zh:
   - "用 Datamol 解析这批 SMILES，做标准化并计算分子指纹和描述符"
   - "对这组分子生成 3D 构象并做聚类，输出相似性分组"
+examples_ar:
+  - "استخدم datamol لهذه المهمة"
+  - "ساعدني في تطبيق datamol على مشروعي الحالي"
 ---
 
 # Datamol Cheminformatics Skill

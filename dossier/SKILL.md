@@ -1,5 +1,6 @@
 ---
 name: dossier
+name_ar: "ملف العناية الواجبة"
 description: >-
   Use for diligence or meeting prep on a specific company, person or
   organization ('prep me for a meeting with X', 'due diligence on Y'). Tests the
@@ -11,17 +12,22 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - dossier
 examples:
   - Use dossier for this task
   - Help me apply dossier to my current project
 name_zh: "人物与公司尽调"
+description_ar: "استخدمها للعناية الواجبة أو التحضير لاجتماع حول شركة أو شخص أو مؤسسة محددة («prep me for a meeting with X»، «due diligence on Y»). تختبر فرضية المستخدم المعلنة بأدلة متوازنة (disconfirming_evidence_balance.py) وتكتب ملف .docx."
 description_zh: >-
   为特定公司、人物或机构做尽职调查与会议准备，围绕用户提出的假设收集正反证据，并生成 .docx 格式的调研档案。
 examples_zh:
   - "我周二要见这家公司的 CEO，假设他们在把 AI 预算集中到自研平台，帮我验证并准备三个话题"
   - "帮我调查这个投资人背景，重点关注过往投资和公开争议"
+examples_ar:
+  - "استخدم ملف العناية الواجبة لهذه المهمة"
+  - "ساعدني في تطبيق ملف العناية الواجبة على مشروعي الحالي"
 ---
 
 # Dossier — Decision-Grade Entity Research

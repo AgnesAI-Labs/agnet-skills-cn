@@ -1,5 +1,6 @@
 ---
 name: gleam
+name_ar: "لغة Gleam"
 description: >-
   Gleam is a statically typed functional language that compiles to Erlang (BEAM)
   or JavaScript. Use when creating Gleam projects, writing custom types and
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - gleam
   - erlang
@@ -22,11 +24,15 @@ examples:
   - Use gleam for this task
   - Help me apply gleam to my current project
 name_zh: "Gleam 函数式语言"
+description_ar: "Gleam لغة برمجة وظيفية ثابتة الأنواع تُصرَّف إلى Erlang (BEAM) أو JavaScript. يُستخدم عند إنشاء مشاريع Gleam، أو كتابة أنواع مخصصة ومطابقة الأنماط، أو بناء خوادم ويب باستخدام Wisp وMist، أو تشغيل ممثلي OTP، أو إضافة تبعيات بـ gleam add. يغطي Gleam 1.x وواجهات API الحالية للحزم."
 description_zh: >-
   Gleam 是静态类型函数式语言，可编译到 Erlang BEAM 或 JavaScript，涵盖自定义类型、模式匹配、JSON 编解码、基于 Wisp 和 Mist 的 Web 服务以及 OTP Actor。
 examples_zh:
   - "用 Gleam 写一个 JSON 接口，并用自定义类型替换字符串状态。"
   - "在 Gleam 项目里用 Wisp 和 Mist 起一个 Web 服务，把状态放进 OTP actor。"
+examples_ar:
+  - "استخدم لغة Gleam لهذه المهمة"
+  - "ساعدني في تطبيق لغة Gleam على مشروعي الحالي"
 ---
 
 # Gleam — Type-Safe Language for the BEAM

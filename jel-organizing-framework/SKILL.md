@@ -1,5 +1,6 @@
 ---
 name: "jel-organizing-framework"
+name_ar: "إطار التنظيم — JEL"
 description: >-
   Use when imposing an analytical structure or taxonomy on a literature for a Journal of Economic Literature (JEL) survey — the "spine" that turns a reading list into an argument about the field. Designs the framework; it does not gather the literature (jel-literature-synthesis) or judge balance (jel-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - organizing
@@ -16,10 +18,14 @@ examples:
   - Use jel organizing framework for this task
   - Help me apply jel organizing framework to my current project
 name_zh: "《Journal of Economic Literature》组织框架"
+description_ar: "استخدمها عند فرض بنية تحليلية أو تصنيف على أدبيات لمسح Journal of Economic Literature (JEL) — «العمود الفقري» الذي يحوّل قائمة قراءة إلى حجة عن المجال. تصمم الإطار؛ ولا تجمع الأدبيات (jel-literature-synthesis) ولا تحكم على التوازن (jel-comprehensiveness-and-balance)."
 description_zh: "《Journal of Economic Literature》综述成败在于能否提出一个组织框架这个「脊柱」，把文献清单变成关于该领域的论证，避免写成逐篇摘要式的注释书目。"
 examples_zh:
   - "我的 JEL 综述草稿读起来像论文清单，帮我设计一套组织框架"
   - "帮我给这个综述选一个统一的分类体系并说明为什么合适"
+examples_ar:
+  - "استخدم إطار التنظيم — JEL لهذه المهمة"
+  - "ساعدني في تطبيق إطار التنظيم — JEL على مشروعي الحالي"
 ---
 
 # Organizing Framework — the Survey's Spine (jel-organizing-framework)

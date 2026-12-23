@@ -1,5 +1,6 @@
 ---
 name: "restud-robustness"
+name_ar: "REStud — المتانة"
 description: >-
   Use when the main results of a The Review of Economic Studies (REStud) manuscript exist but referee-anticipating checks — robustness, heterogeneity, mechanism, placebo, alternative specifications — are missing or fragile. Hardens the result against demanding referees; does not redesign identification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use restud robustness for this task
   - Help me apply restud robustness to my current project
 name_zh: "《The Review of Economic Studies》稳健性检验"
+description_ar: "يُستخدم عندما تكون النتائج الرئيسية لمخطوطة في The Review of Economic Studies (REStud) موجودة لكن الفحوص الاستباقية لاعتراضات المحكمين — المتانة، وعدم التجانس، والآلية، والعلاج الوهمي، والمواصفات البديلة — غائبة أو هشة. يحصّن النتيجة أمام المحكمين الصارمين؛ ولا يعيد تصميم التحديد."
 description_zh: "补齐《The Review of Economic Studies》（REStud）稿件的稳健性、异质性、机制、安慰剂和替代设定检验：在审稿人发难之前找出脆弱环节并据此加固或诚实披露，使结论不依赖单一设定。不重新设计识别策略。"
 examples_zh:
   - "帮我把 REStud 稿子的安慰剂、异质性和机制检验补齐，堵住审稿人的嘴"
   - "我的主结果只靠一个设定，按 REStud 标准还要补哪些替代规格？"
+examples_ar:
+  - "استخدم REStud — المتانة لهذه المهمة"
+  - "ساعدني في تطبيق REStud — المتانة على مشروعي الحالي"
 ---
 
 # REStud Robustness (restud-robustness)

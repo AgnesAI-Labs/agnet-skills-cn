@@ -1,5 +1,6 @@
 ---
 name: "qje-writing-style"
+name_ar: "أسلوب الكتابة في QJE"
 description: >-
   Use when polishing prose, abstract, and introduction for a Quarterly Journal of Economics (QJE) manuscript so the big idea lands fast for a general-interest reader. Reflects QJE's house style — long, ambitious, narrative-driven empirical papers. Polishes exposition; it does not change results or design.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - style
@@ -15,10 +17,14 @@ examples:
   - Use qje writing style for this task
   - Help me apply qje writing style to my current project
 name_zh: "《Quarterly Journal of Economics》写作规范"
+description_ar: "استخدمها عند صقل النثر والملخص والمقدمة لمخطوطة في Quarterly Journal of Economics (QJE) بحيث تصل الفكرة الكبيرة بسرعة للقارئ العام. تعكس أسلوب دار QJE — أوراق تجريبية طويلة وطموحة وقائمة على السرد. تصقل العرض؛ ولا تغيّر النتائج أو التصميم."
 description_zh: "润色《Quarterly Journal of Economics》（QJE）稿件的文字、摘要和引言，让核心大想法在开头两页就能被非专业读者抓住；贴合该刊篇幅较长、叙事驱动的实证论文风格，并遵守体例规范。只优化表达，不改变结果和研究设计。"
 examples_zh:
   - "帮我重写 QJE 摘要和引言，让大想法在前两页就抓住读者"
   - "我的 QJE 稿子叙事太散，帮我改得更像该刊那种长篇叙事型实证论文"
+examples_ar:
+  - "استخدم أسلوب الكتابة في QJE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في QJE على مشروعي الحالي"
 ---
 
 # Writing Style (qje-writing-style)

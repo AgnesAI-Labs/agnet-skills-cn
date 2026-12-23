@@ -1,5 +1,6 @@
 ---
 name: architectural-dimensions
+name_ar: "الأبعاد المعمارية"
 description: >-
   Reference for architectural dimensions, proportions, and building codes for
   AI-generated 3D/2D models. Use when: generating floor plans, creating 3D
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - architecture
   - dimensions
@@ -21,11 +23,15 @@ examples:
   - Use architectural dimensions for this task
   - Help me apply architectural dimensions to my current project
 name_zh: "建筑尺寸与比例参考"
+description_ar: "مرجع للأبعاد المعمارية والنسب وأكواد البناء لنماذج 3D/2D المولّدة بالذكاء الاصطناعي. يُستخدم عند: توليد مخططات الطوابق، وإنشاء مبانٍ ثلاثية الأبعاد، والتحقق من التصاميم المعمارية، وضمان نسب صحيحة بمقياس الإنسان في النماذج."
 description_zh: >-
   为 AI 生成或校验 2D/3D 建筑模型提供建筑尺寸、比例和规范参考，包括层高、墙厚、门窗、楼梯、房间面积及人体尺度标准。
 examples_zh:
   - "检查一下这个住宅平面图的层高、门宽和楼梯尺寸是否符合规范"
   - "我要生成一栋两层住宅的 3D 模型，给我一份默认的建筑尺寸参数"
+examples_ar:
+  - "استخدم الأبعاد المعمارية لهذه المهمة"
+  - "ساعدني في تطبيق الأبعاد المعمارية على مشروعي الحالي"
 ---
 
 # Architectural Dimensions Reference

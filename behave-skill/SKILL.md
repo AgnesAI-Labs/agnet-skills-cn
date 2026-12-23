@@ -1,5 +1,6 @@
 ---
 name: behave-skill
+name_ar: "اختبارات Behave BDD لـ Python"
 description: >-
   Generates Behave BDD tests for Python with Gherkin feature files and step
   implementations. Use when user mentions "Behave", "Python BDD", "Python
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - behave
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use behave skill for this task
   - Help me apply behave skill to my current project
 name_zh: "Behave BDD 测试"
+description_ar: "يولّد اختبارات Behave BDD لـ Python مع ملفات ميزات Gherkin وتنفيذات الخطوات. تُستخدم عندما يذكر المستخدم «Behave» أو «Python BDD» أو «Python Gherkin». المحفزات: «Behave»، «Python BDD»، «behave test»، «Python feature file»."
 description_zh: >-
   为 Python 项目生成 Behave BDD 测试，包括 Gherkin 特性文件、步骤定义和环境钩子，适合用行为驱动方式测试 Python 应用。
 examples_zh:
   - "用 Behave 给用户注册流程写特性文件和步骤定义"
   - "帮我配置 Behave 把测试报告输出为 JSON 格式"
+examples_ar:
+  - "استخدم اختبارات Behave BDD لـ Python لهذه المهمة"
+  - "ساعدني في تطبيق اختبارات Behave BDD لـ Python على مشروعي الحالي"
 ---
 
 # Behave BDD Skill

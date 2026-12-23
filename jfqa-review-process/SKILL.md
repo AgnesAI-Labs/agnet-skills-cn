@@ -1,5 +1,6 @@
 ---
 name: "jfqa-review-process"
+name_ar: "عملية المراجعة — JFQA"
 description: >-
   Use when explaining how the Journal of Financial and Quantitative Analysis (JFQA) review process works — double-anonymous peer review, the seven-Managing-Editor structure, the $350 fee with $275 refund if not sent to a reviewer, and the under-9-percent acceptance reality. Use to set expectations for what happens after you submit and how decisions are made.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jfqa review process for this task
   - Help me apply jfqa review process to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》审稿流程"
+description_ar: "استخدمها عند شرح آلية عملية المراجعة في Journal of Financial and Quantitative Analysis (JFQA) — مراجعة أقران مزدوجة التعمية، وبنية المحررين الإداريين السبعة، ورسم $350 مع استرداد $275 إن لم يُرسل إلى محكم، وواقع نسبة القبول تحت 9 بالمئة. استخدمها لضبط التوقعات حول ما يحدث بعد التقديم وكيف تُتخذ القرارات."
 description_zh: "说明《Journal of Financial and Quantitative Analysis》（JFQA）的审稿机制：双盲评审、七位责任编辑共同负责、350 美元投稿费（未送审退 275 美元），以及近年不到 9% 的录用率，帮助预期投稿后的结果。"
 examples_zh:
   - "投 JFQA 后会经历怎样的审稿流程，多久有结果？"
   - "JFQA 的 350 美元投稿费能退吗？帮我看一遍它的评审和决定方式"
+examples_ar:
+  - "استخدم عملية المراجعة — JFQA لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Review Process (jfqa-review-process)

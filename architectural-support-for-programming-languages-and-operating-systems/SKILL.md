@@ -1,5 +1,6 @@
 ---
 name: "architectural-support-for-programming-languages-and-operating-systems"
+name_ar: "مؤتمر ASPLOS"
 description: >-
   Use when targeting ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for architecture/systems/PL.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - architectural
   - support
@@ -19,10 +21,14 @@ examples:
   - Use architectural support for programming languages and operating systems for this task
   - Help me apply architectural support for programming languages and operating systems to my current project
 name_zh: "ASPLOS 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) أو تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المنبر. يضم ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم ونهج الرد ومخاطر الرفض المكتبي للعمارة/الأنظمة/اللغات البرمجية."
 description_zh: "判断体系结构、操作系统、编程语言与跨层系统研究是否适合投 ACM ASPLOS：强调体系结构、系统与语言/运行时证据互相支撑的跨层论文，并覆盖选会增加、贡献框架、证据门槛、投稿周期核对、审稿回复策略和初审拒稿风险。"
 examples_zh:
   - "我这篇同时改了内核和编译器的论文，投 ASPLOS 还是 PLDI 更合适？"
   - "帮我看这篇体系结构稿子有没有跨层的硬件加软件证据，够不够 ASPLOS 的门槛"
+examples_ar:
+  - "استخدم مؤتمر ASPLOS لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر ASPLOS على مشروعي الحالي"
 ---
 
 # ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)

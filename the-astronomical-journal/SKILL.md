@@ -1,5 +1,6 @@
 ---
 name: "the-astronomical-journal"
+name_ar: "مجلة The Astronomical Journal (AJ)"
 description: >-
   Use when targeting The Astronomical Journal (AJ) or deciding whether an observational astronomy manuscript fits this AAS/IOP venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - astronomical
   - journal
@@ -15,10 +17,14 @@ examples:
   - Use the astronomical journal for this task
   - Help me apply the astronomical journal to my current project
 name_zh: "《The Astronomical Journal》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Astronomical Journal (AJ) أو تحديد ما إذا كانت مخطوطة فلك رصدي تناسب وجهة AAS/IOP هذه. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断观测天文学稿件是否适合投由 AAS 与 IOP 出版的天文学杂志（AJ）：该刊偏重观测与数据驱动的巡天、星表、仪器和观测技术，评估方法与证据门槛、期刊风格并做投稿前核对，同时预判初筛阶段的拒稿情形。"
 examples_zh:
   - "这篇基于巡天数据编制星表的论文适合投 The Astronomical Journal 吗"
   - "按 AJ 的观测数据导向帮我评估稿件的贡献和格式要求"
+examples_ar:
+  - "استخدم مجلة The Astronomical Journal (AJ) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Astronomical Journal (AJ) على مشروعي الحالي"
 ---
 
 # The Astronomical Journal (the-astronomical-journal)

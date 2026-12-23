@@ -1,5 +1,6 @@
 ---
 name: react-native-design
+name_ar: "تصميم واجهات React Native"
 description: >-
   Master React Native styling, navigation, and Reanimated animations for
   cross-platform mobile development. Use when building React Native apps,
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - react
   - native
@@ -18,11 +20,15 @@ examples:
   - Use react native design for this task
   - Help me apply react native design to my current project
 name_zh: "React Native 界面与动画"
+description_ar: "أتقن تنسيق React Native والتنقل ورسوم Reanimated المتحركة لتطوير الجوال متعدد المنصات. استخدمها عند بناء تطبيقات React Native، أو تنفيذ أنماط التنقل، أو إنشاء رسوم متحركة عالية الأداء."
 description_zh: >-
   React Native 样式、导航和 Reanimated 3 动画实践，涵盖 StyleSheet 与 styled-components 布局、响应式适配、iOS 和 Android 平台差异以及手势交互。
 examples_zh:
   - "帮我用 Reanimated 3 做一个可拖拽的手势卡片动画"
   - "这个页面在 iPhone SE 和 iPad 上布局错乱，帮我调整响应式样式"
+examples_ar:
+  - "استخدم تصميم واجهات React Native لهذه المهمة"
+  - "ساعدني في تطبيق تصميم واجهات React Native على مشروعي الحالي"
 ---
 
 # React Native Design

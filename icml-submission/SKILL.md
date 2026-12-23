@@ -1,5 +1,6 @@
 ---
 name: "icml-submission"
+name_ar: "تقديم ICML"
 description: >-
   Use when auditing an ICML main-track submission for OpenReview, LaTeX formatting, 8-page body, anonymity, supplementary material, impact statement, dual submission, concurrent ICML submissions, reciprocal reviewing, and LLM/prompt-injection policy compliance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use icml submission for this task
   - Help me apply icml submission to my current project
 name_zh: "ICML 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم المسار الرئيسي في ICML لجاهزية OpenReview، وتنسيق LaTeX، ومتن 8 صفحات، والتعمية، والمواد التكميلية، وبيان التأثير، والتقديم المزدوج، والتقديمات المتزامنة في ICML، والمراجعة التبادلية، والامتثال لسياسة LLM/حقن المطالبات."
 description_zh: "ICML 主赛道投稿的最终审查覆盖 OpenReview、LaTeX 格式、8 页正文、匿名、补充材料、影响声明、一稿多投、同期 ICML 投稿、互惠审稿和大模型与提示注入政策合规。"
 examples_zh:
   - "帮我检查 ICML 主赛道投稿的 8 页正文、影响声明和匿名是否符合要求"
   - "ICML 投稿前我要核对互惠审稿、同期投稿声明和 LLM 政策，帮我列清单"
+examples_ar:
+  - "استخدم تقديم ICML لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ICML على مشروعي الحالي"
 ---
 
 # ICML Submission

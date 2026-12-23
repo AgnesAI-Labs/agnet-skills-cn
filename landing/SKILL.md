@@ -1,5 +1,6 @@
 ---
 name: landing
+name_ar: "صفحة هبوط فاخرة"
 description: >-
   Use when asked for a premium single-file HTML landing page with 3D CSS, GSAP
   scroll effects and parallax. Locks positioning in a short intake, validates
@@ -11,17 +12,22 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - landing
 examples:
   - Use landing for this task
   - Help me apply landing to my current project
 name_zh: "3D 动效落地页"
+description_ar: "استخدم هذه المهارة عند طلب صفحة هبوط HTML فاخرة بملف واحد مع CSS ثلاثي الأبعاد وتأثيرات تمرير GSAP وparallax. تثبّت التموضع في استقبال قصير، وتتحقق من لوحة الألوان عبر brand_palette_validator.py ومن الناتج عبر html_validator.py."
 description_zh: >-
   生成单文件 HTML 落地页，内联 CSS 与 JS，使用 3D CSS、GSAP 滚动动效和视差效果，打造有高级视觉体验的动画页面。
 examples_zh:
   - "做一个单文件 HTML 落地页，带 GSAP 滚动视差和 3D 卡片动效"
   - "给这个产品生成一个高级感的深色风格 HTML 落地页，所有样式内联"
+examples_ar:
+  - "استخدم صفحة هبوط فاخرة لهذه المهمة"
+  - "ساعدني في تطبيق صفحة هبوط فاخرة على مشروعي الحالي"
 ---
 
 # Landing — Premium HTML Landing Page Generator

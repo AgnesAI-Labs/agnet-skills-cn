@@ -1,5 +1,6 @@
 ---
 name: "neurips-review-process"
+name_ar: "عملية مراجعة NeurIPS"
 description: >-
   Use when explaining or diagnosing the NeurIPS main-track review process, including OpenReview, reviewer and AC roles, contribution-type review, ethics flags, reciprocal reviewing, discussion, and LLM-review policy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - review
@@ -16,10 +18,14 @@ examples:
   - Use neurips review process for this task
   - Help me apply neurips review process to my current project
 name_zh: "NeurIPS 审稿流程"
+description_ar: "استخدمه عند شرح أو تشخيص عملية مراجعة المسار الرئيسي في NeurIPS، بما يشمل OpenReview، وأدوار المراجعين وAC، ومراجعة نوع المساهمة، وعلامات الأخلاقيات، والمراجعة المتبادلة، والنقاش، وسياسة مراجعة LLM."
 description_zh: "解释并诊断 NeurIPS 主会的审稿机制：OpenReview 双盲评审、审稿人与领域主席的分工、按贡献类型评审、伦理标记、互惠审稿义务以及 LLM 写审稿的政策。适合投稿前预判审稿人关注点，或收到决定信后理解决定背后的依据。"
 examples_zh:
   - "NeurIPS 的审稿人和 AC 在评审时最看重什么？"
   - "收到 NeurIPS 的分区决定，帮我分析审稿人的关注点和拒稿理由"
+examples_ar:
+  - "استخدم عملية مراجعة NeurIPS لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Review Process

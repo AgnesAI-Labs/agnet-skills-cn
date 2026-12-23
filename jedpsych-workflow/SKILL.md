@@ -1,5 +1,6 @@
 ---
 name: "jedpsych-workflow"
+name_ar: "سير العمل — JEP"
 description: >-
   Use when starting or navigating any Journal of Educational Psychology manuscript and you are unsure which sub-skill applies. Use when choosing among manuscript types (primary empirical study, multi-study package, exceptionally important meta-analysis) or returning with a decision letter. Routes by lifecycle stage and flags the journal's masked review, 12,000-word format, APA 7th style, and Transparency and Openness requirements. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jedpsych workflow for this task
   - Help me apply jedpsych workflow to my current project
 name_zh: "《Journal of Educational Psychology》项目流程"
+description_ar: "استخدمها عند بدء أو تصفح أي مخطوطة Journal of Educational Psychology وعندما لا تدرك أي مهارة فرعية تنطبق. استخدمها عند الاختيار بين أنواع المخطوطات (دراسة تجريبية أولية، أو حزمة متعددة الدراسات، أو تحليل بعدي مهم استثنائيًا) أو عند العودة بخطاب قرار. توجّه حسب مرحلة دورة الحياة وتنبّه إلى المراجعة المخفية، وتنسيق 12,000 كلمة، وأسلوب APA الإصدار السابع، ومتطلبات الشفافية والانفتاح. توزّع المهام؛ ولا تصوغ المحتوى."
 description_zh: "《Journal of Educational Psychology》投稿的总入口，按稿件生命周期（单研究、多研究组合、元分析）把任务路由到对应的子技能，并提前提示匿名评审、1.2 万字篇幅、APA 第 7 版与透明开放要求。"
 examples_zh:
   - "我准备投教育心理学杂志，该从哪一步开始、用哪些技能"
   - "刚收到教育心理学杂志的决定信，接下来该走哪个流程"
+examples_ar:
+  - "استخدم سير العمل — JEP لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JEP على مشروعي الحالي"
 ---
 
 # Journal of Educational Psychology Workflow Router (jedpsych-workflow)

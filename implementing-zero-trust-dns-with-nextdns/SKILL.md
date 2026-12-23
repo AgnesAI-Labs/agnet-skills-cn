@@ -1,5 +1,6 @@
 ---
 name: "implementing-zero-trust-dns-with-nextdns"
+name_ar: "DNS الثقة الصفرية باستخدام NextDNS"
 description: >-
   Configure NextDNS as an encrypted (DoH/DoT) zero trust DNS resolver that blocks malicious, phishing, and cryptojacking domains via real-time threat intelligence, detects DNS rebinding and CNAME cloaking, and enforces organizational DNS policy across endpoints. Use when deploying DNS-layer threat blocking and acceptable-use enforcement, or when extending zero trust controls (including Windows 11 Zero Trust DNS) to the DNS resolution path.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - trust
@@ -17,10 +19,14 @@ examples:
   - Use implementing zero trust dns with nextdns for this task
   - Help me apply implementing zero trust dns with nextdns to my current project
 name_zh: "NextDNS 零信任 DNS 解析"
+description_ar: "يهيّئ NextDNS كمُحلّل DNS مشفّر (DoH/DoT) بثقة صفرية يحجب النطاقات الخبيثة والتصيد ومواقع تعدين العملات عبر استخبارات التهديدات الفورية، ويكتشف إعادة ربط DNS وإخفاء CNAME، ويفرض سياسة DNS للتنظيم على نقاط النهاية. يُستخدم عند نشر الحجب على مستوى DNS وفرض الاستخدام المقبول، أو توسيع ضوابط الثقة الصفرية (بما فيها Windows 11 Zero Trust DNS) إلى مسار تحليل DNS."
 description_zh: "把 NextDNS 配置为 DoH/DoT 加密的零信任 DNS 解析器，利用实时威胁情报拦截恶意、钓鱼和挖矿域名，检测 DNS 重绑定与 CNAME 隐藏，并在终端统一执行组织 DNS 策略，可结合 Windows 11 零信任 DNS。"
 examples_zh:
   - "把公司终端的 DNS 切到 NextDNS 的 DoH 并启用钓鱼和挖矿域名拦截"
   - "用 NextDNS 做 DNS 层零信任策略，加上 Windows 11 零信任 DNS 限制解析服务器"
+examples_ar:
+  - "استخدم DNS الثقة الصفرية باستخدام NextDNS لهذه المهمة"
+  - "ساعدني في تطبيق DNS الثقة الصفرية باستخدام NextDNS على مشروعي الحالي"
 ---
 
 # Implementing Zero Trust DNS with NextDNS

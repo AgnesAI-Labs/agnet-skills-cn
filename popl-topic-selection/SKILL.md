@@ -1,5 +1,6 @@
 ---
 name: "popl-topic-selection"
+name_ar: "اختيار موضوع POPL"
 description: >-
   Use when deciding whether a project is POPL-shaped — a principle about programming languages carried by definitions and theorems — or better aimed at PLDI's implementation bar, OOPSLA's breadth, ICFP's paradigm focus, or LICS, CAV, CPP, ESOP, and journal outlets, judged by what the decisive evidence is.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use popl topic selection for this task
   - Help me apply popl topic selection to my current project
 name_zh: "POPL 选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان المشروع على شكل POPL — مبدأ في لغات البرمجة تحمله التعريفات والمبرهنات — أو أفضل توجيهًا إلى معيار التنفيذ لدى PLDI، أو اتساع OOPSLA، أو تركيز ICFP على الأنماط، أو LICS وCAV وCPP وESOP والمجلات، بحسب ماهية الدليل الحاسم."
 description_zh: "判断项目是否属于 POPL 形态，即由定义和定理支撑的编程语言一般原理，还是更适合 PLDI 的实现门槛、OOPSLA 的广度、ICFP 的范式重心，或 LICS、CAV、CPP、ESOP 和期刊，按决定性证据来选会。"
 examples_zh:
   - "我这个类型系统论文适合投 POPL 还是 OOPSLA？"
   - "我的项目偏编译器实现，帮我判断够不够 POPL 的原理型贡献"
+examples_ar:
+  - "استخدم اختيار موضوع POPL لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع POPL على مشروعي الحالي"
 ---
 
 # POPL Topic Selection

@@ -1,5 +1,6 @@
 ---
 name: "performing-web-application-scanning-with-nikto"
+name_ar: "فحص تطبيقات الويب بـ Nikto"
 description: >-
   Runs Nikto, an open-source web server and web application scanner, to test over 7,000 potentially dangerous files/programs, check for outdated versions across 1,250+ servers, and identify XSS, SQL injection, misconfigurations, default credentials, and vulnerable CGI scripts. Use when performing web application vulnerability scanning, security assessments, scheduled security testing, or validating web server security controls.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - web
   - application
@@ -16,10 +18,14 @@ examples:
   - Use performing web application scanning with nikto for this task
   - Help me apply performing web application scanning with nikto to my current project
 name_zh: "Nikto Web 应用扫描"
+description_ar: "يشغّل Nikto، ماسح خوادم وتطبيقات ويب مفتوح المصدر، لاختبار أكثر من 7,000 ملف/برنامج خطير محتمل، وفحص الإصدارات القديمة عبر أكثر من 1,250 خادمًا، وتحديد XSS وحقن SQL والإعدادات الخاطئة وبيانات الاعتماد الافتراضية وسكربتات CGI الضعيفة. استخدمه عند إجراء فحص ثغرات تطبيقات الويب، أو التقييمات الأمنية، أو الاختبار الأمني المجدول، أو التحقق من ضوابط أمان خادم الويب."
 description_zh: "运行开源扫描器 Nikto 检测 Web 服务器和应用的 7000 多种危险文件、过时服务器版本、默认凭据、错误配置以及 XSS、SQL 注入和存在漏洞的 CGI 脚本。"
 examples_zh:
   - "用 Nikto 扫一下这个网站，看看有没有危险文件和过时的服务器版本"
   - "定期安全扫描中加上 Nikto，检查这台 Web 服务器的默认凭据和 CGI 漏洞"
+examples_ar:
+  - "استخدم فحص تطبيقات الويب بـ Nikto لهذه المهمة"
+  - "ساعدني في تطبيق فحص تطبيقات الويب بـ Nikto على مشروعي الحالي"
 ---
 # Performing Web Application Scanning with Nikto
 

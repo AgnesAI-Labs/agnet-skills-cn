@@ -1,5 +1,6 @@
 ---
 name: "cell-citation"
+name_ar: "استشهادات Cell"
 description: >-
   Use to convert references to Cell Press author–date style — in-text "(Smith et al., 2021)", an alphabetical reference list by first author with full author lists, journal names spelled out. This is the OPPOSITE of Science's numbered-by-appearance style.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - citation
@@ -15,10 +17,14 @@ examples:
   - Use cell citation for this task
   - Help me apply cell citation to my current project
 name_zh: "《Cell》参考文献格式"
+description_ar: "تُستخدم لتحويل المراجع إلى أسلوب المؤلف-التاريخ في Cell Press — داخل النص «(Smith et al., 2021)»، وقائمة مراجع أبجدية حسب المؤلف الأول مع قوائم المؤلفين الكاملة وأسماء المجلات مكتوبة بالكامل. هذا عكس أسلوب Science المرقّم حسب الظهور."
 description_zh: "把参考文献转换成 Cell Press 的作者-年份体例：正文用 (Smith et al., 2021)，文后按第一作者字母排序并列出完整作者名单、期刊名拼全，注意它与 Science 按出现顺序编号的体例正好相反。"
 examples_zh:
   - "帮我把这篇 Cell 稿子的参考文献从编号制改成作者-年份制"
   - "文献列表里用了 et al. 截断作者，按 Cell 要求该怎么补全？"
+examples_ar:
+  - "استخدم استشهادات Cell لهذه المهمة"
+  - "ساعدني في تطبيق استشهادات Cell على مشروعي الحالي"
 ---
 
 # Reference Style (cell-citation)

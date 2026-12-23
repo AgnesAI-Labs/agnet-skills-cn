@@ -1,5 +1,6 @@
 ---
 name: "hrm-data-analysis"
+name_ar: "تحليل بيانات HRM"
 description: >-
   Use when estimation and analysis are the bottleneck for a Human Resource Management (Wiley "HRM") manuscript — fitting HLM/SEM, testing mediation and cross-level moderation, defending aggregation, and qualitative coding rigor. Runs and validates the analysis; it does not design the study (hrm-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - data
@@ -16,10 +18,14 @@ examples:
   - Use hrm data analysis for this task
   - Help me apply hrm data analysis to my current project
 name_zh: "《Human Resource Management》数据分析"
+description_ar: "استخدمه عندما يكون التقدير والتحليل عنق الزجاجة لمخطوطة في Human Resource Management (Wiley «HRM») — ملاءمة HLM/SEM، واختبار الوساطة والاعتدال العابر للمستويات، والدفاع عن التجميع، وصرامة الترميز النوعي. يشغّل التحليل ويتحقق منه؛ ولا يصمم الدراسة (hrm-methods)."
 description_zh: "解决 Human Resource Management 稿件估计与分析瓶颈：拟合 HLM/SEM、检验中介与跨层调节、论证聚合合理性，以及定性编码的规范流程；运行并验证分析，不负责研究设计。"
 examples_zh:
   - "我的 HRM 数据是员工嵌套在部门里，帮我选对多层模型并检验跨层调节"
   - "审稿人质疑我把个体数据聚合成团队 HR 系统的依据，帮我准备聚合论证和稳健性检验"
+examples_ar:
+  - "استخدم تحليل بيانات HRM لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات HRM على مشروعي الحالي"
 ---
 
 # Data Analysis (hrm-data-analysis)

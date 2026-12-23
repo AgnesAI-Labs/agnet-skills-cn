@@ -1,5 +1,6 @@
 ---
 name: "securing-github-actions-workflows"
+name_ar: "تأمين سير عمل GitHub Actions"
 description: >-
   'Hardens GitHub Actions workflows against supply chain attacks, credential theft, and privilege escalation: pinning actions to SHA digests, minimizing GITHUB_TOKEN permissions, protecting secrets, preventing script injection in workflow expressions, and requiring reviewers for workflow changes. Use when hardening GitHub Actions workflows that handle secrets, deploy to production, or run with elevated permissions. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - github
   - actions
@@ -16,10 +18,14 @@ examples:
   - Use securing github actions workflows for this task
   - Help me apply securing github actions workflows to my current project
 name_zh: "GitHub Actions 工作流加固"
+description_ar: "يقوي سير عمل GitHub Actions ضد هجمات سلسلة التوريد وسرقة بيانات الاعتماد وتصعيد الصلاحيات: تثبيت الإجراءات على ملخصات SHA، وتقليل أذونات GITHUB_TOKEN، وحماية الأسرار، ومنع حقن النصوص البرمجية في تعبيرات سير العمل، وطلب المراجعين لتغييرات سير العمل. يُستخدم عند تقوية سير عمل GitHub Actions الذي يتعامل مع الأسرار أو ينشر إلى الإنتاج أو يعمل بأذونات مرتفعة."
 description_zh: "防范 GitHub Actions 工作流的供应链攻击、凭据窃取与权限提升：把 action 固定到 SHA、收紧 GITHUB_TOKEN 权限、保护 secrets、阻止表达式脚本注入，并要求工作流变更经过审批。"
 examples_zh:
   - "帮我检查这些 workflow 文件，把第三方 action 都固定到 SHA 并最小化 token 权限"
   - "我们的 workflow 里用了 PR 标题做变量，怎么防止脚本注入"
+examples_ar:
+  - "استخدم تأمين سير عمل GitHub Actions لهذه المهمة"
+  - "ساعدني في تطبيق تأمين سير عمل GitHub Actions على مشروعي الحالي"
 ---
 
 # Securing GitHub Actions Workflows

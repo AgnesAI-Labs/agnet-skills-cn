@@ -1,5 +1,6 @@
 ---
 name: "eccv-supplementary"
+name_ar: "ملحق ECCV"
 description: >-
   Use when assembling ECCV supplementary material under its own deadline one week after the paper (March 12 in 2026) — deciding what belongs in the extra week's upload, video and qualitative-result packaging, anonymity scrubbing of archives, and keeping the 14-page LNCS body self-contained.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use eccv supplementary for this task
   - Help me apply eccv supplementary to my current project
 name_zh: "ECCV 补充材料"
+description_ar: "استخدمها عند تجميع مواد ECCV التكميلية تحت موعدها الخاص بعد أسبوع من الورقة (12 مارس في 2026) — تقرير ما ينتمي إلى رفع الأسبوع الإضافي، وتجهيز الفيديو والنتائج النوعية، وتنظيف إخفاء الهوية للأرشيفات، وإبقاء متن LNCS من 14 صفحة مكتفيًا ذاتيًا."
 description_zh: "组织 ECCV 补充材料：利用论文截稿后多出的一周提交视频和定性结果、匿名清理代码压缩包，并保持 14 页 LNCS 正文自洽，明确补充材料只能支撑而不能新增论文主张。"
 examples_zh:
   - "ECCV 论文截稿后还有一周可以交补充材料，帮我规划该放哪些视频和定性结果"
   - "帮我把 ECCV 补充材料压缩包里的作者信息和路径清理干净，确保匿名"
+examples_ar:
+  - "استخدم ملحق ECCV لهذه المهمة"
+  - "ساعدني في تطبيق ملحق ECCV على مشروعي الحالي"
 ---
 
 # ECCV Supplementary

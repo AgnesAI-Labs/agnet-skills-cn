@@ -1,5 +1,6 @@
 ---
 name: percy-migration-skill
+name_ar: "الترحيل من Percy"
 description: >-
   Migrate visual regression testing from BrowserStack Percy (web, Percy on
   Automate, App Percy, Storybook, static snapshots, uploads) to TestMu AI
@@ -15,6 +16,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - percy
   - migration
@@ -23,11 +25,15 @@ examples:
   - Use percy migration skill for this task
   - Help me apply percy migration skill to my current project
 name_zh: "Percy 迁移到 SmartUI"
+description_ar: "رحّل اختبار الانحدار البصري من BrowserStack Percy (الويب، وPercy on Automate، وApp Percy، وStorybook، واللقطات الثابتة، والملفات المرفوعة) إلى TestMu AI SmartUI بأي لغة أو إطار: Playwright وCypress وSelenium (JS، Python، Java، C#، Ruby) وPuppeteer وWebdriverIO وTestCafe وCapybara وAppium وStorybook. استخدمه متى أراد المستخدم الانتقال من Percy إلى SmartUI أو LambdaTest، أو ذكر @percy/cli أو percy exec أو percySnapshot أو percyScreenshot أو PERCY_TOKEN أو .percy.yml أو App Percy أو خطوط أساس Percy، أو طلب نظير SmartUI لأمر أو خيار أو استدعاء SDK في Percy."
 description_zh: >-
   PentAGI 是自托管的自主 AI 渗透测试平台，多智能体在隔离 Docker 容器中运行 nmap、sqlmap 等安全工具并生成漏洞报告。适用于自动化安全测试、部署 AI 驱动的漏洞扫描平台或通过 API 触发授权渗透流程。
 examples_zh:
   - "把我们的 Cypress 项目从 Percy 迁移到 SmartUI"
   - "percy exec 在 SmartUI 里对应什么命令？"
+examples_ar:
+  - "استخدم الترحيل من Percy لهذه المهمة"
+  - "ساعدني في تطبيق الترحيل من Percy على مشروعي الحالي"
 ---
 
 # Percy to TestMu AI SmartUI migration

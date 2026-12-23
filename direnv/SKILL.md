@@ -1,5 +1,6 @@
 ---
 name: direnv
+name_ar: "direnv"
 description: >-
   direnv loads and unloads environment variables automatically when you enter
   and leave a directory, using a per-project .envrc file. Use when a user asks
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - direnv
   - environment
@@ -22,11 +24,15 @@ examples:
   - Use direnv for this task
   - Help me apply direnv to my current project
 name_zh: "direnv 环境变量管理"
+description_ar: "يحمّل direnv متغيرات البيئة ويزيلها تلقائيًا عند دخول مجلد والخروج منه، باستخدام ملف .envrc لكل مشروع. استخدمها عندما يطلب المستخدم إدارة متغيرات البيئة لكل مشروع، أو تبديل الإعدادات تلقائيًا، أو تجنّب تحميل ملفات .env يدويًا، أو إعداد .envrc، أو استخدام dotenv مع direnv، أو اختيار إصدار Python أو Node لكل مجلد."
 description_zh: >-
   direnv 在进入和离开目录时自动加载或卸载环境变量，通过项目内的 .envrc 文件切换配置、管理各项目工具链版本并共享分层配置。
 examples_zh:
   - "帮我配置 direnv，让这个项目进入目录时自动加载 .envrc 里的环境变量。"
   - "我想让不同仓库自动切换到各自的 Python 版本，用 direnv 怎么实现？"
+examples_ar:
+  - "استخدم direnv لهذه المهمة"
+  - "ساعدني في تطبيق direnv على مشروعي الحالي"
 ---
 
 # direnv

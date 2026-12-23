@@ -1,5 +1,6 @@
 ---
 name: "amann-editor-strategy"
+name_ar: "استراتيجية المحرر Annals"
 description: >-
   Use when working with the Associate Editor and Editor of an Academy of Management Annals (Annals) review — scope alignment after a proposal is invited, what review-article referees evaluate, and revision expectations. Plans the interaction; it does not run the portal preflight (amann-submission) or draft the response letter (amann-revision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - editor
@@ -16,10 +18,14 @@ examples:
   - Use amann editor strategy for this task
   - Help me apply amann editor strategy to my current project
 name_zh: "《Academy of Management Annals》编辑策略"
+description_ar: "يُستخدم عند التعامل مع المحرر المساعد ومحرر مراجعة Academy of Management Annals (Annals) — مواءمة النطاق بعد دعوة المقترح، وما يقيّمه محكمو مقالة المراجعة، وتوقعات المراجعة. يخطط للتفاعل؛ ولا ينفّذ الفحص النهائي للبوابة (amann-submission) أو يصوغ خطاب الرد (amann-revision)."
 description_zh: "处理与管理学会年鉴（Academy of Management Annals）副主编和编辑的沟通：提案获邀后如何对齐综述范围、审稿人对综述文章真正考察什么，以及修改深度的预期，帮助规划与编辑的互动。"
 examples_zh:
   - "Annals 编辑邀请我提交完整综述，这句话是不是要我把范围缩小再对齐"
   - "综述类文章审稿人一般会揪什么，帮我提前准备应对编辑和审稿人"
+examples_ar:
+  - "استخدم استراتيجية المحرر Annals لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحرر Annals على مشروعي الحالي"
 ---
 
 # Editor & Referee Strategy for a Review (amann-editor-strategy)

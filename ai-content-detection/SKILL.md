@@ -1,5 +1,6 @@
 ---
 name: ai-content-detection
+name_ar: "كشف المحتوى المولّد بالذكاء الاصطناعي"
 description: >-
   Detect AI-generated text using rule-based analysis, LLM-as-judge scoring, and
   optional external APIs. Use when: auditing content for AI authorship, academic
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - ai-detection
   - content-moderation
@@ -20,11 +22,15 @@ examples:
   - Use ai content detection for this task
   - Help me apply ai content detection to my current project
 name_zh: "AI 生成内容检测"
+description_ar: "يكشف النص المولّد بالذكاء الاصطناعي باستخدام تحليل قائم على القواعد، وتنقيط LLM-as-judge، وAPIs خارجية اختيارية. يُستخدم عند: تدقيق المحتوى بحثًا عن تأليف بالذكاء الاصطناعي، وفحوص النزاهة الأكاديمية، والمراجعة التحريرية، وتدقيقات محتوى SEO."
 description_zh: >-
   结合规则分析、统计信号、大语言模型评审以及可选的 GPTZero、Originality.ai 外部接口，判断文本是否由 AI 生成，适用于内容审核、学术诚信检查和编辑审稿。
 examples_zh:
   - "帮我检查这篇博客文章是不是 AI 写的，给出语言规律和统计特征上的依据"
   - "对这批投稿做学术诚信筛查，标出 AI 生成嫌疑较高的段落"
+examples_ar:
+  - "استخدم كشف المحتوى المولّد بالذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق كشف المحتوى المولّد بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Content Detection

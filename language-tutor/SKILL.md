@@ -1,6 +1,8 @@
 ---
 name: language-tutor
+name_ar: "مدرّس اللغة"
 name_zh: 外语对话陪练
+description_ar: "تدرّب على محادثات اللغات الأجنبية في سيناريوهات متنوعة مثل السفر والعمل والامتحانات بناءً على مستواك اللغوي وأهداف تعلّمك. يدعم التقييم الأولي للكفاءة اللغوية وتصحيح المفردات والقواعد وتحسين التعبير والمراجعة المستهدفة، ما يجعل تعلّم اللغات الأجنبية أقرب إلى التواصل اليومي والتطبيق الواقعي."
 description: >-
   Practice foreign language conversations in various scenarios such as travel, workplace,
   and exams based on your language proficiency and learning goals. It supports preliminary
@@ -12,8 +14,11 @@ description_zh: >-
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 examples_zh:
   - 教我用英语请同事改截止日期。
+examples_ar:
+  - "علّمني كيف أطلب من زميل باللغة الإنجليزية تأجيل موعد نهائي."
 examples:
   - Teach me how to ask a colleague in English to move a deadline.
 license: MIT

@@ -1,5 +1,6 @@
 ---
 name: "jep-workflow"
+name_ar: "سير العمل — JEP"
 description: >-
   Use when deciding which jep-* sub-skill to invoke next, or when sequencing work on an accessible synthesis article from topic idea through editor revision for a Journal of Economic Perspectives (JEP) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jep workflow for this task
   - Help me apply jep workflow to my current project
 name_zh: "《Journal of Economic Perspectives》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jep-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب العمل على مقالة تركيب متاحة من فكرة الموضوع حتى مراجعة المحرر لتقديم إلى Journal of Economic Perspectives (JEP). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《Journal of Economic Perspectives》通俗综述文章的路由器，从选题构思、提案、写作到编辑修改，判断当前阶段应调用哪个 jep 子技能，并说明 JEP 与 JEL 等姊妹刊的区别。"
 examples_zh:
   - "我第一次给 JEP 写文章，帮我规划从选题到修改的步骤"
   - "JEP 稿件卡在结构和证据呈现上，接下来该用哪个技能"
+examples_ar:
+  - "استخدم سير العمل — JEP لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JEP على مشروعي الحالي"
 ---
 
 # JEP Workflow Router (jep-workflow)

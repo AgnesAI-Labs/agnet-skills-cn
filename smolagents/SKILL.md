@@ -1,5 +1,6 @@
 ---
 name: smolagents
+name_ar: "وكلاء smolagents"
 description: >-
   smolagents is Hugging Face's small Python library for building AI agents that
   solve a task by writing and running Python code that calls your tools. Use
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - huggingface
   - agents
@@ -24,11 +26,15 @@ examples:
   - Use smolagents for this task
   - Help me apply smolagents to my current project
 name_zh: "smolagents 智能体框架"
+description_ar: "smolagents مكتبة Python صغيرة من Hugging Face لبناء وكلاء ذكاء اصطناعي يحلّون المهام بكتابة وتشغيل شيفرة Python تستدعي أدواتك. استخدمه عندما يطلب المستخدم بناء وكيل بـ smolagents، أو إنشاء CodeAgent أو ToolCallingAgent، أو كتابة أداة بالمزخرف @tool، أو ربط وكيل بخادم MCP أو بأداة Hub، أو إعداد وكيل مدير مع وكلاء فرعيين، أو تبديل النموذج الذي يعمل خلف الوكيل (Hugging Face Inference Providers أو OpenAI أو Anthropic أو Ollama)، أو تشغيل الشيفرة التي يولّدها الوكيل في صندوق رمل Docker أو E2B."
 description_zh: >-
   Hugging Face 的轻量 Python 智能体库，让模型通过编写并执行调用工具的 Python 代码来完成任务，支持 CodeAgent、ToolCallingAgent、MCP 工具、多级管理智能体和沙箱运行。
 examples_zh:
   - "用 smolagents 写一个能分析 CSV 的 CodeAgent，用 pandas 做统计"
   - "给 smolagents 接一个 MCP 服务器上的搜索工具，并放到 Docker 沙箱里运行"
+examples_ar:
+  - "استخدم وكلاء smolagents لهذه المهمة"
+  - "ساعدني في تطبيق وكلاء smolagents على مشروعي الحالي"
 ---
 
 # smolagents — Hugging Face Lightweight Agent Framework

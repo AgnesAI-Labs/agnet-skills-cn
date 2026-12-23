@@ -1,5 +1,6 @@
 ---
 name: ar-resume
+name_ar: "ar-resume"
 description: >-
   Use for /ar-resume, or to continue a paused autoresearch experiment from its
   branch and results history.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - ar
   - resume
@@ -16,11 +18,15 @@ examples:
   - Use ar resume for this task
   - Help me apply ar resume to my current project
 name_zh: "恢复自动研究实验"
+description_ar: "يُستخدم للأمر /ar-resume، أو لاستئناف تجربة بحث آلي متوقفة من فرعها وسجل نتائجها."
 description_zh: >-
   通过 /ar-resume 从分支和结果历史中恢复已暂停或中断的自动研究实验，读取全部历史并汇总当前状态，再选择继续循环或单轮执行。
 examples_zh:
   - "上次自动研究实验中断了，帮我恢复并看看现在的进度"
   - "列出所有自动研究实验的状态，我要继续跑昨天暂停的那个"
+examples_ar:
+  - "استخدم ar-resume لهذه المهمة"
+  - "ساعدني في تطبيق ar-resume على مشروعي الحالي"
 ---
 
 # /ar-resume — Resume Experiment

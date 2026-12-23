@@ -1,5 +1,6 @@
 ---
 name: "building-ransomware-playbook-with-cisa-framework"
+name_ar: "دليل الفدية بإطار CISA"
 description: >-
   Builds a structured ransomware incident response playbook aligned with the CISA StopRansomware Guide and NIST Cybersecurity Framework, covering preparation, detection, containment, eradication, recovery, and post-incident phases with actionable checklists. Use when creating or updating a ransomware playbook, running a CISA-aligned readiness assessment, or validating response steps during a tabletop exercise.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - playbook
@@ -17,10 +19,14 @@ examples:
   - Use building ransomware playbook with cisa framework for this task
   - Help me apply building ransomware playbook with cisa framework to my current project
 name_zh: "CISA 勒索软件应对剧本"
+description_ar: "يبني دليل استجابة منظمًا لحوادث الفدية متوافقًا مع CISA StopRansomware Guide وإطار NIST للأمن السيبراني، ويغطي مراحل التحضير والكشف والاحتواء والاستئصال والاستعادة وما بعد الحادث بقوائم تحقق قابلة للتنفيذ. تُستخدم عند إنشاء أو تحديث دليل الفدية، أو إجراء تقييم جاهزية متوافق مع CISA، أو التحقق من خطوات الاستجابة أثناء تمرين طاولة."
 description_zh: "依据 CISA StopRansomware 指南和 NIST 网络安全框架构建勒索软件事件响应剧本，按准备、检测、遏制、根除、恢复和事后阶段给出可执行检查清单，并可用于桌面演练和就绪度评估。"
 examples_zh:
   - "按 CISA StopRansomware 指南帮我写一份勒索软件响应剧本和检查清单"
   - "用 CISA 框架给公司做一次勒索软件就绪度评估，找出缺失的响应步骤"
+examples_ar:
+  - "استخدم دليل الفدية بإطار CISA لهذه المهمة"
+  - "ساعدني في تطبيق دليل الفدية بإطار CISA على مشروعي الحالي"
 ---
 
 # Building Ransomware Playbook with CISA Framework

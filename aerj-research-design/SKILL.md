@@ -1,5 +1,6 @@
 ---
 name: "aerj-research-design"
+name_ar: "تصميم البحث AERJ"
 description: >-
   Use when defending the research design of an American Educational Research Journal (AERJ) manuscript — quantitative (multilevel, IRT, quasi-experimental, RCT), qualitative (case study, ethnography, interview), or mixed methods. AERJ judges each tradition on its own terms against the AERA reporting standards. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - research
@@ -16,10 +18,14 @@ examples:
   - Use aerj research design for this task
   - Help me apply aerj research design to my current project
 name_zh: "《American Educational Research Journal》研究设计"
+description_ar: "يُستخدم عند الدفاع عن تصميم البحث لمخطوطة American Educational Research Journal (AERJ) — كمي (متعدد المستويات، IRT، شبه تجريبي، RCT)، أو نوعي (دراسة حالة، إثنوغرافيا، مقابلة)، أو مناهج مختلطة. تحكم AERJ على كل تقليد بمقاييسه الخاصة وفق معايير الإبلاغ في AERA. يقوّي التصميم؛ ولا يكتب الشيفرة."
 description_zh: "为《American Educational Research Journal》（AERJ）的定量（多层、IRT、准实验、RCT）、质性（个案、民族志、访谈）或混合方法研究辩护设计，按各方法论传统与 AERA 报告标准检验抽样、测量、因果主张和可信度。"
 examples_zh:
   - "审稿人质疑我的准实验因果推断，按 AERJ 标准该怎么回应？"
   - "质性研究里怎样说明个案选择和可信度才符合 AERJ 的评审口味？"
+examples_ar:
+  - "استخدم تصميم البحث AERJ لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث AERJ على مشروعي الحالي"
 ---
 
 # Research Design (aerj-research-design)

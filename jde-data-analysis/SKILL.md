@@ -1,5 +1,6 @@
 ---
 name: "jde-data-analysis"
+name_ar: "تحليل البيانات — JDE"
 description: >-
   Use when estimation, heterogeneity, attrition, measurement, or inference choices need to meet Journal of Development Economics (JDE) empirical norms — clustered field data, survey measurement error, and treatment-effect heterogeneity in low- and middle-income settings. Covers the analysis itself, not the identifying design.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jde data analysis for this task
   - Help me apply jde data analysis to my current project
 name_zh: "《Journal of Development Economics》数据分析"
+description_ar: "استخدمها عندما يلزم أن تلبي خيارات التقدير وعدم التجانس والتسرب والقياس والاستدلال المعايير التجريبية لـ Journal of Development Economics (JDE) — بيانات ميدانية مجمّعة، وأخطاء القياس في المسوح، وعدم تجانس أثر المعالجة في بيئات الدخل المنخفض والمتوسط. تغطي التحليل نفسه، لا تصميم التحديد."
 description_zh: "让估计、异质性、样本流失、测量与推断符合 Journal of Development Economics 的实证规范：聚类田野数据、调查测量误差，以及中低收入情境下的处理效应异质性分析。"
 examples_zh:
   - "我的田野调查数据有严重样本流失和测量误差，按 JDE 的标准该怎么处理并报告？"
   - "Journal of Development Economics 要求怎么呈现不同子群的处理效应异质性？帮我整理这一节"
+examples_ar:
+  - "استخدم تحليل البيانات — JDE لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JDE على مشروعي الحالي"
 ---
 
 # Data Analysis (jde-data-analysis)

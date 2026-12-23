@@ -1,5 +1,6 @@
 ---
 name: fictiv
+name_ar: "التصنيع عند الطلب عبر Fictiv"
 description: >-
   Operates Fictiv (app.fictiv.com), the on-demand manufacturing platform, end to
   end in the user's browser. Covers uploading CAD parts, configuring process,
@@ -19,17 +20,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fictiv
 examples:
   - Use fictiv for this task
   - Help me apply fictiv to my current project
 name_zh: "Fictiv 在线制造下单"
+description_ar: "يشغّل Fictiv (app.fictiv.com)، منصة التصنيع عند الطلب، من البداية للنهاية في متصفح المستخدم. يغطي رفع أجزاء CAD، وتهيئة العملية والمادة والتشطيب والسنّ والتفاوتات والفحوصات، والحصول على عروض أسعار فورية أو يدوية، وقراءة ملاحظات DFM وإصلاحها، واختيار مهلة التسليم والمنطقة، وإتمام الشراء والدفع (بطاقة أو PO)، وتتبع الطلبات، وإعادة الطلب، واستكشاف المشكلات. ينطبق عندما يذكر المستخدم Fictiv، أو يريد جزءاً مشغلاً بـ CNC أو مطبوعاً ثلاثي الأبعاد أو مشكلاً من الصفائح المعدنية أو مصبوباً باليوريثان أو بالحقن أو بالضغط أو بالقالب، أو يطلب \"get a quote\" أو \"order parts\" لملف STEP/SLDPRT/STL، أو يريد التحقق من عرض أسعار Fictiv أو حالة طلب، أو يواجه مشكلة في رفع Fictiv أو تحذير DFM أو السعر أو الدفع. ينطبق أيضاً عندما يريد المستخدم تصنيع أجزاء مخصصة ويملك حساب Fictiv، حتى لو لم يُذكر Fictiv."
 description_zh: >-
   在浏览器中端到端操作 Fictiv 按需制造平台：上传 CAD 零件，配置工艺、材料、表面处理、螺纹、公差和检验要求，获取即时或人工报价，处理 DFM 反馈，选择交期和地区，下单支付并跟踪订单与返单。
 examples_zh:
   - "帮我把这个 STEP 文件上传到 Fictiv 报个 CNC 加工的价"
   - "查一下我在 Fictiv 上那个订单的交期状态，顺便看看 DFM 警告怎么改"
+examples_ar:
+  - "استخدم التصنيع عند الطلب عبر Fictiv لهذه المهمة"
+  - "ساعدني في تطبيق التصنيع عند الطلب عبر Fictiv على مشروعي الحالي"
 ---
 
 # Fictiv: quote, order and troubleshoot custom parts

@@ -1,5 +1,6 @@
 ---
 name: understand-onboard
+name_ar: "التأهيل إلى المستودع (Understand-Anything)"
 description: >-
   Writes an onboarding guide for someone joining a codebase, built from the
   knowledge graph of the Understand-Anything plugin and checked against the
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - onboarding
   - developer-documentation
@@ -25,11 +27,15 @@ examples:
   - Use understand onboard for this task
   - Help me apply understand onboard to my current project
 name_zh: "新人代码库上手指南"
+description_ar: "يكتب دليل تأهيل لمن ينضم إلى قاعدة الشيفرة، مبني على رسم المعرفة لإضافة Understand-Anything ومُتحقَّق منه مقابل المستودع: كيفية تشغيل المشروع، وخريطة طبقاته، ومسار قراءة، والملفات التي يعتمد عليها كل شيء والخطرة منها. يُستخدم عندما يقول أحدهم «اكتب دليل تأهيل لهذا المستودع» أو «مطور جديد يبدأ الاثنين» أو «شغّل /understand-onboard» أو «ساعدني على استيعاب هذا المشروع» أو «وثّق المعمارية للموظفين الجدد»، أو يريد إنشاء أو تحديث docs/UA_ONBOARDING.md."
 description_zh: >-
   根据 Understand-Anything 知识图谱并核对仓库实际内容，为新加入的开发者编写上手指南，包含项目运行方式、架构分层地图、推荐阅读顺序、核心依赖文件和风险文件。
 examples_zh:
   - "给下周入职的后端新人写一份这个仓库的上手文档"
   - "帮我整理这个项目的架构地图和推荐阅读路径，输出到 docs/UA_ONBOARDING.md"
+examples_ar:
+  - "استخدم التأهيل إلى المستودع (Understand-Anything) لهذه المهمة"
+  - "ساعدني في تطبيق التأهيل إلى المستودع (Understand-Anything) على مشروعي الحالي"
 ---
 
 # /understand-onboard: Onboarding Guide from an Understand-Anything Graph

@@ -1,5 +1,6 @@
 ---
 name: "ieee-international-symposium-on-high-performance-computer-architecture"
+name_ar: "ندوة HPCA"
 description: >-
   Use when targeting IEEE International Symposium on High-Performance Computer Architecture (HPCA) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer architecture.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -20,10 +22,14 @@ examples:
   - Use ieee international symposium on high performance computer architecture for this task
   - Help me apply ieee international symposium on high performance computer architecture to my current project
 name_zh: "HPCA 投稿适配"
+description_ar: "استخدمه عند الاستهداف لندوة IEEE International Symposium on High-Performance Computer Architecture (HPCA) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لمعمارية الحاسوب."
 description_zh: "评估计算机体系结构论文与 IEEE 高性能计算机体系结构国际研讨会（HPCA）的匹配度，关注高性能架构、加速器、存储系统和数据中心硬件，强调性能、能效和经过验证的设计权衡。"
 examples_zh:
   - "我的数据中心内存架构论文适合投 HPCA 吗？"
   - "按 HPCA 的要求检查我的性能与能效实验"
+examples_ar:
+  - "استخدم ندوة HPCA لهذه المهمة"
+  - "ساعدني في تطبيق ندوة HPCA على مشروعي الحالي"
 ---
 
 # IEEE International Symposium on High-Performance Computer Architecture (HPCA)

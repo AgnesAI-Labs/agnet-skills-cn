@@ -1,5 +1,6 @@
 ---
 name: langchain-architecture
+name_ar: "بنية LangChain"
 description: >-
   Design LLM applications using LangChain 1.x and LangGraph for agents, memory,
   and tool integration. Use when building LangChain applications, implementing
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - langchain
   - architecture
@@ -17,11 +19,15 @@ examples:
   - Use langchain architecture for this task
   - Help me apply langchain architecture to my current project
 name_zh: "LangChain 架构设计"
+description_ar: "صمّم تطبيقات LLM باستخدام LangChain 1.x وLangGraph للوكلاء والذاكرة وتكامل الأدوات. استخدم هذه المهارة عند بناء تطبيقات LangChain أو تنفيذ وكلاء ذكاء اصطناعي أو إنشاء سير عمل LLM معقد."
 description_zh: >-
   使用 LangChain 1.x 和 LangGraph 设计大语言模型应用，涵盖智能体、状态管理、记忆系统、工具集成、文档处理与回调追踪，适合构建多步骤 LLM 工作流。
 examples_zh:
   - "用 LangGraph 设计一个带状态和记忆的多步骤研究智能体架构"
   - "帮我规划一个 LangChain 1.x 应用的包结构，包含工具调用和文档处理管线"
+examples_ar:
+  - "استخدم بنية LangChain لهذه المهمة"
+  - "ساعدني في تطبيق بنية LangChain على مشروعي الحالي"
 ---
 
 # LangChain & LangGraph Architecture

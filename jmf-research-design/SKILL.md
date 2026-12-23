@@ -1,5 +1,6 @@
 ---
 name: "jmf-research-design"
+name_ar: "تصميم البحث — JMF"
 description: >-
   Use when defending the research design of a Journal of Marriage and Family (JMF) manuscript — longitudinal and life-course designs, dyadic and family-level analysis, family-demographic methods, experiments, and qualitative/multi-method designs. JMF judges each tradition on its own terms and is alert to selection. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - research
@@ -16,10 +18,14 @@ examples:
   - Use jmf research design for this task
   - Help me apply jmf research design to my current project
 name_zh: "《Journal of Marriage and Family》研究设计"
+description_ar: "استخدمها عند الدفاع عن تصميم البحث لمخطوطة Journal of Marriage and Family (JMF) — التصاميم الطولية ومسارات الحياة، والتحليل الثنائي وعلى مستوى الأسرة، والطرق الديموغرافية الأسرية، والتجارب، والتصاميم النوعية/متعددة الطرق. تحكم JMF على كل تقليد بمصطلحاته وتنبّه إلى الاختيار. تقوّي التصميم؛ ولا تكتب الكود."
 description_zh: "在数据收集前排查《Journal of Marriage and Family》（JMF）稿件的设计问题，按定量、定性与混合方法分别给出标准：纵向与生命历程设计、夫妻二元与家庭层面分析、家庭人口学方法、实验及多方法设计，并特别处理分析单元、选择偏差与关系数据的非独立性。"
 examples_zh:
   - "我的数据是夫妻配对样本，JMF 研究设计部分该怎么说明分析单元和处理非独立"
   - "审稿人质疑我的横断面设计推不出因果，帮我补强研究设计论证"
+examples_ar:
+  - "استخدم تصميم البحث — JMF لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث — JMF على مشروعي الحالي"
 ---
 
 # Research Design (jmf-research-design)

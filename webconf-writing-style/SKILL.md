@@ -1,5 +1,6 @@
 ---
 name: "webconf-writing-style"
+name_ar: "أسلوب الكتابة لمؤتمر WWW"
 description: >-
   Use when drafting or revising a Web Conference (WWW) paper's prose — building the web-native framing that answers "why is this a WWW paper" on page one, writing for a mixed computing/social-science/economics readership, compressing into 8 self-contained pages, and handling scale numbers and platform names with precision.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - style
@@ -15,10 +17,14 @@ examples:
   - Use webconf writing style for this task
   - Help me apply webconf writing style to my current project
 name_zh: "WWW 写作风格"
+description_ar: "يُستخدم عند صياغة أو تنقيح نثر ورقة لمؤتمر الويب (WWW) — بناء التأطير الأصيل للويب الذي يجيب عن \"لماذا هذه ورقة WWW\" في الصفحة الأولى، والكتابة لجمهور مختلط من الحوسبة والعلوم الاجتماعية والاقتصاد، والضغط في 8 صفحات مكتفية بذاتها، والتعامل مع أرقام الحجم وأسماء المنصات بدقة."
 description_zh: "起草或修改 WWW 论文行文：第一页就立住 Web 原生机制来回答为何投 WWW，面向计算、社科、经济混合读者，压缩成 8 页自洽正文，并精确处理规模数字和平台名称。"
 examples_zh:
   - "帮我改 WWW 论文第一页，让审稿人一眼看出为什么这是篇 Web 论文"
   - "8 页正文要同时写清规模和机制，帮我把这段平台数据描述改得更精确"
+examples_ar:
+  - "استخدم أسلوب الكتابة لمؤتمر WWW لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة لمؤتمر WWW على مشروعي الحالي"
 ---
 
 # Web Conference Writing Style

@@ -1,16 +1,23 @@
 ---
 name: api-and-interface-design
+name_ar: "تصميم API والواجهات"
 name_zh: 接口与契约设计
+description_ar: "يوجّه تصميم API والواجهات المستقر. يُستخدم عند تصميم APIs أو حدود الوحدات أو أي واجهة عامة. يُستخدم عند إنشاء نقاط نهاية REST أو GraphQL أو تعريف عقود الأنواع بين الوحدات أو إنشاء حدود بين الواجهة الأمامية والخلفية."
 description: Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.
 description_zh: >-
   设计不容易被用错的接口：请求响应结构、错误处理、类型契约、模块边界怎么划。适合新增 API、定义公共接口、重构模块，或者要在前后端之间定边界的时候。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我设计这组接口
   - 这两个模块的边界该怎么划
   - 把这个 API 的返回结构定下来
+examples_ar:
+  - "صمّم نقاط النهاية هذه"
+  - "أين يجب أن تكون الحدود بين هذه الوحدات؟"
+  - "حدّد عقد الاستجابة لـ API هذا"
 examples:
   - Design these endpoints
   - Where should the boundary between these modules go?

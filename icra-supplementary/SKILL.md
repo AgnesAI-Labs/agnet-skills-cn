@@ -1,5 +1,6 @@
 ---
 name: "icra-supplementary"
+name_ar: "مواد ICRA التكميلية"
 description: >-
   Use when planning ICRA supplementary material, which in this venue means primarily the video attachment — 180 seconds, 20 MB, submitted in fixed PaperPlaza windows — plus external code links; covers storyboarding, showing failures, anonymization of footage, and what may never live only outside the 6+2-page PDF.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use icra supplementary for this task
   - Help me apply icra supplementary to my current project
 name_zh: "ICRA 补充材料"
+description_ar: "استخدمه عند تخطيط مواد ICRA التكميلية، التي تعني في هذه المنصة أساسًا مرفق الفيديو — 180 ثانية، 20 MB، يُقدَّم في نوافذ PaperPlaza ثابتة — إضافة إلى روابط الكود الخارجية؛ ويغطي رسم القصة، وإظهار الفشل، وتعمية اللقطات، وما لا يجوز أن يوجد فقط خارج PDF ذي 6+2 صفحة."
 description_zh: "规划 ICRA 的补充材料，这里主要指视频附件：180 秒、20 MB、在固定 PaperPlaza 窗口提交，以及外部代码链接；涵盖分镜脚本、展示失败案例、视频素材匿名化，以及哪些内容绝不能只放在 6+2 页 PDF 之外。"
 examples_zh:
   - "帮我把 ICRA 的视频附件做成 180 秒以内的脚本，既要展示成功也要展示失败案例"
   - "ICRA 没有附录上传，我的关键实验数据该放正文还是放外部代码链接"
+examples_ar:
+  - "استخدم مواد ICRA التكميلية لهذه المهمة"
+  - "ساعدني في تطبيق مواد ICRA التكميلية على مشروعي الحالي"
 ---
 
 # ICRA Supplementary

@@ -1,5 +1,6 @@
 ---
 name: "arecon-topic-selection"
+name_ar: "اختيار موضوع ARE"
 description: >-
   Use when judging whether a literature is an Annual Review of Economics (ARE)-scale review topic — mature, important, and genuinely in need of an authoritative, accessible synthesis — and framing the review's animating question. Decides fit; it does not gather the literature (arecon-literature-synthesis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use arecon topic selection for this task
   - Help me apply arecon topic selection to my current project
 name_zh: "《Annual Review of Economics》选题定位"
+description_ar: "يُستخدم عند الحكم على ما إذا كانت أدبيات ما موضوع مراجعة بمقياس Annual Review of Economics (ARE) — ناضجة ومهمة وتحتاج فعلًا إلى توليف موثوق وسهل الوصول — وتأطير السؤال المحرّك للمراجعة. يقرر الملاءمة؛ ولا يجمع الأدبيات (arecon-literature-synthesis)."
 description_zh: "判断一个经济学文献是否达到《Annual Review of Economics》综述选题的尺度：成熟、重要且确实需要权威而通俗的综合，并提炼综述的核心问题，同时与 JEL、JEP、手册章节等同类出版物区分。"
 examples_zh:
   - "这个快速发展的经济学新领域够不够格写成《经济学年度评论》的综述？"
   - "我有两个候选综述题目，帮我判断哪个更适合投经济学年度评论而不是 JEL"
+examples_ar:
+  - "استخدم اختيار موضوع ARE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ARE على مشروعي الحالي"
 ---
 
 # Topic Selection for an ARE Review (arecon-topic-selection)

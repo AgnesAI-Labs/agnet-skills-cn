@@ -1,5 +1,6 @@
 ---
 name: zed
+name_ar: "محرر Zed"
 description: >-
   Zed is a fast, GPU-accelerated code editor written in Rust, with built-in AI
   agent and edit predictions, real-time collaboration, Vim mode and WebAssembly
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - editor
   - ide
@@ -23,11 +25,15 @@ examples:
   - Use zed for this task
   - Help me apply zed to my current project
 name_zh: "Zed 编辑器配置"
+description_ar: "Zed محرر شيفرة سريع مسرّع بـ GPU مكتوب بلغة Rust، مع وكيل ذكاء اصطناعي مدمج وتوقعات تحرير، وتعاون فوري، ووضع Vim، وإضافات WebAssembly. يُستخدم عندما يريد المستخدم تثبيت Zed أو تكوينه، أو تعديل settings.json أو keymap.json، أو تعيين المنسّقات لكل لغة، أو ربط مزوّد ذكاء اصطناعي مثل Anthropic أو Ollama، أو مشاركة مشروع مع الزملاء، أو كتابة إضافة Zed."
 description_zh: >-
   Zed 是用 Rust 编写的 GPU 加速代码编辑器，内置 AI Agent、编辑预测、实时协作、Vim 模式和 WebAssembly 扩展。适用于安装与配置 Zed、编辑 settings.json 与 keymap.json、配置格式化器和 AI 提供商或编写扩展。
 examples_zh:
   - "帮我配置 Zed，让 TypeScript 项目用 Prettier 格式化并开启 Vim 键位"
   - "在 Zed 里接入本地 Ollama 模型作为 Agent，并关闭敏感文件的自动补全"
+examples_ar:
+  - "استخدم محرر Zed لهذه المهمة"
+  - "ساعدني في تطبيق محرر Zed على مشروعي الحالي"
 ---
 
 # Zed — High-Performance Code Editor

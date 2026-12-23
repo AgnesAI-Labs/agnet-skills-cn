@@ -1,5 +1,6 @@
 ---
 name: qutip
+name_ar: "QuTiP"
 description: >-
   Simulate and audit closed and open quantum-system models with QuTiP 5,
   including deterministic, trajectory, steady-state, spectral, and phase-space
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qutip
 examples:
   - Use qutip for this task
   - Help me apply qutip to my current project
 name_zh: "QuTiP 量子动力学"
+description_ar: "حاكِم وافحص نماذج الأنظمة الكمومية المغلقة والمفتوحة باستخدام QuTiP 5، بما في ذلك سير العمل الحتمي والمساري والحالة المستقرة والطيفي وفضاء الطور. استخدمها لأعمال ديناميكا الكم المحلية حيث يجب أن تكون الافتراضات الفيزيائية والأبعاد والتقارب العددي صريحة."
 description_zh: >-
   使用 QuTiP 5 模拟和分析封闭与开放量子系统，涵盖确定性求解、量子轨迹、稳态、谱分析和相空间方法，强调物理假设、维度与数值收敛的明确性。
 examples_zh:
   - "用 QuTiP 建模一个二能级原子的 Lindblad 耗散过程并求解稳态"
   - "比较这个开放量子系统在确定性求解器和蒙特卡洛轨迹下的结果"
+examples_ar:
+  - "استخدم QuTiP لهذه المهمة"
+  - "ساعدني في تطبيق QuTiP على مشروعي الحالي"
 ---
 
 # QuTiP 5

@@ -1,5 +1,6 @@
 ---
 name: "asplos-related-work"
+name_ar: "الأعمال ذات الصلة في ASPLOS"
 description: >-
   Use when positioning an ASPLOS submission against three communities' literatures at once — covering the architecture, OS/systems, and PL/compiler lanes plus accelerator and prior-ASPLOS lines, handling own-work and arXiv material under the 2027 double-blind rules, and meeting the full-name/DOI citation format.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - related
@@ -16,10 +18,14 @@ examples:
   - Use asplos related work for this task
   - Help me apply asplos related work to my current project
 name_zh: "ASPLOS 相关工作"
+description_ar: "يُستخدم عند تموضع تقديم ASPLOS مقابل أدبيات ثلاثة مجتمعات في آن واحد — تغطية مسارات العمارة وأنظمة التشغيل/الأنظمة ولغات البرمجة/المترجمات إضافة إلى خطوط المسرّعات وASPLOS السابقة، والتعامل مع العمل الذاتي ومواد arXiv تحت قواعد التعمية المزدوجة لعام 2027، وتلبية صيغة الاستشهاد بالاسم الكامل/DOI."
 description_zh: "把 ASPLOS 投稿同时定位到体系结构、操作系统与系统、编程语言与编译器、加速器和往届 ASPLOS 等多条文献线上，处理自己工作与 arXiv 材料在 2027 双盲规则下的引用，并遵守全名与 DOI 引注格式。"
 examples_zh:
   - "帮我按体系结构、OS 和编译三条线重写 ASPLOS 相关工作，确保每条线都覆盖到位"
   - "ASPLOS 双盲下我该怎么引用自己的前期工作和 arXiv 版本？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في ASPLOS لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Related Work

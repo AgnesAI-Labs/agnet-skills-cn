@@ -1,5 +1,6 @@
 ---
 name: "soda-camera-ready"
+name_ar: "النسخة النهائية لـ SODA"
 description: >-
   Use when converting a SODA (ACM-SIAM Symposium on Discrete Algorithms) acceptance into a correct SIAM proceedings entry — following the October final-version instructions, condensing the no-limit submission into the proceedings version, restoring author identity, syncing the arXiv full version, and planning the January talk.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use soda camera ready for this task
   - Help me apply soda camera ready to my current project
 name_zh: "SODA 最终版准备"
+description_ar: "استخدمه عند تحويل قبول في SODA (ACM-SIAM Symposium on Discrete Algorithms) إلى مدخلة صحيحة في وقائع SIAM — اتباع تعليمات النسخة النهائية في أكتوبر، وضغط التقديم بلا حدّ في نسخة الوقائع، واستعادة هوية المؤلف، ومزامنة نسخة arXiv الكاملة، وتخطيط حديث يناير."
 description_zh: "将 SODA 录用论文转为 SIAM 正式会议论文：按十月终稿说明把无页数限制的投稿压缩为会议版，恢复作者身份、同步 arXiv 完整版本，并规划一月的会议报告。"
 examples_zh:
   - "SODA 录用了，帮我按 SIAM 终稿要求压缩版本并恢复作者信息"
   - "帮我核对 SODA camera-ready 的 arXiv 同步和会议报告安排"
+examples_ar:
+  - "استخدم النسخة النهائية لـ SODA لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ SODA على مشروعي الحالي"
 ---
 
 # SODA Camera-Ready

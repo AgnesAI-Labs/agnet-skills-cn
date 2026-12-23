@@ -1,5 +1,6 @@
 ---
 name: product-skills
+name_ar: "مهارات المنتج"
 description: >-
   Use when a product request needs routing across the product-team skills
   (prioritization, OKRs, UX research, experiments, discovery, roadmaps), or to
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - product
   - product-management
@@ -22,11 +24,15 @@ examples:
   - Use product skills for this task
   - Help me apply product skills to my current project
 name_zh: "产品技能路由与探索循环"
+description_ar: "يُستخدم عندما يحتاج طلب منتج إلى توجيه عبر مهارات فريق المنتج (تحديد الأولويات، OKRs، أبحاث UX، التجارب، الاكتشاف، خرائط الطريق)، أو لتشغيل حلقة الاكتشاف المستمر. يوجّه بـ product_goal_router.py ويضع البوابات بـ discovery_cadence_tracker.py وost_linter.py."
 description_zh: >-
   产品领域编排器，把产品需求路由到优先级、OKR、UX 研究、实验、探索、路线图等 16 个产品团队技能之一，并用脚本检查持续探索循环的节奏和机会解决方案树结构。
 examples_zh:
   - "我提了一个产品需求，帮我判断该交给产品团队里哪个技能处理"
   - "帮我检查本周的持续探索循环是否达标，并修复机会解决方案树的问题"
+examples_ar:
+  - "استخدم مهارات المنتج لهذه المهمة"
+  - "ساعدني في تطبيق مهارات المنتج على مشروعي الحالي"
 ---
 
 # Product Team — Domain Orchestrator & Discovery Loop

@@ -1,5 +1,6 @@
 ---
 name: "pom-tables-figures"
+name_ar: "جداول وأشكال POM"
 description: >-
   Use when designing the exhibits for a Production and Operations Management (POM) manuscript — result tables, comparative-statics and sensitivity plots, model schematics, empirical tables, simulation plots — and deciding what stays in the 32-page main paper vs. the online e-companion. Designs exhibits; it does not run the analysis (pom-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use pom tables figures for this task
   - Help me apply pom tables figures to my current project
 name_zh: "《Production and Operations Management》图表制作"
+description_ar: "يُستخدم عند تصميم المعروضات لمخطوطة Production and Operations Management (POM) — جداول النتائج، ومخططات الإحصاء المقارن والحساسية، والمخططات النموذجية، والجداول التجريبية، ومخططات المحاكاة — وتحديد ما يبقى في الورقة الرئيسية ذات 32 صفحة مقابل الملحق الإلكتروني. يصمم المعروضات؛ ولا يجري التحليل (pom-data-analysis)."
 description_zh: "《Production and Operations Management》（POM）稿件的图表设计：结果表、比较静态与敏感性图、模型示意图、实证表和仿真图，并决定哪些留在 32 页正文、哪些移到在线 e-companion。只设计图表，不执行分析。"
 examples_zh:
   - "帮我把 POM 稿件的敏感性分析图整理得更自明，并决定放正文还是 e-companion"
   - "我的 POM 实证表太乱，按 32 页预算重排并精简到核心结果"
+examples_ar:
+  - "استخدم جداول وأشكال POM لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال POM على مشروعي الحالي"
 ---
 
 # Tables & Figures (pom-tables-figures)

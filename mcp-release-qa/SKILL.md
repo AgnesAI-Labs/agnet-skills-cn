@@ -1,17 +1,23 @@
 ---
 name: mcp-release-qa
+name_ar: "ضمان جودة إصدار MCP"
 name_zh: "MCP 发布 QA"
+description_ar: "تحقق من خادم MCP قبل الإصدار عبر ممارسة جلسة بروتوكول حقيقية، ومقارنة قدرات وقت التشغيل بالمصدر والتوثيق، واختبار مسارات الفشل، وتسجيل أدلة قابلة للتكرار. استخدمه عند شحن أو مراجعة خادم MCP أو أداة أو مورد أو موجّه أو كتالوج أو مسار تثبيت."
 description: Verify an MCP server before release by exercising a real protocol session, comparing runtime capabilities with source and documentation, testing failure paths, and recording reproducible evidence. Use when shipping or reviewing an MCP server, tool, resource, prompt, catalog, or install path.
 description_zh: "发布前用真实协议会话验证 MCP 服务器：比对运行时能力与源码/文档、测试失败路径、记录可复现证据；schema 审查和过单测不等于运行时证据。发 MCP 服务器前做 QA 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "QA this MCP server before release"
   - "Prove the tool actually works over the protocol"
 examples_zh:
   - "发布前给这个 MCP 服务器做 QA"
   - "用真实会话证明工具真的可用"
+examples_ar:
+  - "اختبر خادم MCP هذا في ضمان الجودة قبل الإصدار"
+  - "أثبت أن الأداة تعمل فعلاً عبر البروتوكول"
 author: GitHub
 version: 1.0.0
 tags:

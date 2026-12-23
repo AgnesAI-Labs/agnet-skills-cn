@@ -1,5 +1,6 @@
 ---
 name: "jmr-methods"
+name_ar: "المنهجية — JMR"
 description: >-
   Use when matching the research design to the claim for a Journal of Marketing Research (JMR) manuscript — experimental design (lab and field), causal identification (IV/DiD/RDD/matching), or structural/analytical estimation. Adapts to JMR's dominant genres and to its journal-level rigor and replication expectations. It designs; jmr-data-analysis executes and reports.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use jmr methods for this task
   - Help me apply jmr methods to my current project
 name_zh: "《Journal of Marketing Research》方法设计"
+description_ar: "استخدمها عند مطابقة تصميم البحث للادعاء لمخطوطة Journal of Marketing Research (JMR) — تصميم تجريبي (مختبري وميداني)، أو تحديد سببي (IV/DiD/RDD/matching)، أو تقدير بنيوي/تحليلي. تتكيف مع الأنواع السائدة في JMR وتوقعات الصرامة والتكرار على مستوى المجلة. تصمم؛ وjmr-data-analysis تنفّذ وتقرر."
 description_zh: "匹配《Journal of Marketing Research》（JMR）稿件的研究设计与主张：实验室与田野实验设计、工具变量/双重差分/断点回归/匹配等因果识别，或结构模型与解析估计，并适应 JMR 主流体裁和严格的复现预期。"
 examples_zh:
   - "我的营销实验设计是实验室的，JMR 审稿人会质疑外部效度吗？怎么补田野实验"
   - "这篇 JMR 论文要用因果识别，帮我比较 DiD、RDD 和匹配哪个更贴合数据"
+examples_ar:
+  - "استخدم المنهجية — JMR لهذه المهمة"
+  - "ساعدني في تطبيق المنهجية — JMR على مشروعي الحالي"
 ---
 
 # Research Design & Identification (jmr-methods)

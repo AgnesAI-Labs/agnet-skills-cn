@@ -1,5 +1,6 @@
 ---
 name: "sosp-workflow"
+name_ar: "سير عمل SOSP"
 description: >-
   Use when planning a SOSP campaign across the annual cycle — back-scheduling from the spring abstract and paper deadlines, running the summer response and July notification, stacking the August camera-ready with artifact evaluation, and retargeting rejections across the SOSP/OSDI/EuroSys circuit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use sosp workflow for this task
   - Help me apply sosp workflow to my current project
 name_zh: "ACM SOSP 项目流程"
+description_ar: "استخدمه عند تخطيط حملة SOSP عبر الدورة السنوية — الجدولة العكسية من موعدي الملخص والورقة في الربيع، وتشغيل رد الصيف وإشعار يوليو، وتكديس النسخة النهائية في أغسطس مع تقييم المخرجات، وإعادة توجيه الرفض عبر حلقة SOSP/OSDI/EuroSys."
 description_zh: "规划 SOSP 年度周期：从春季摘要与论文截止倒推，安排夏季作者答复与七月通知、八月最终版与产物评审的衔接，并把被拒稿件重新路由到 SOSP、OSDI、EuroSys 等年度会议时间表。"
 examples_zh:
   - "帮我按 SOSP 的年度日程倒排论文计划和 camera-ready"
   - "SOSP 被拒了，帮我结合 OSDI 和 EuroSys 的截止时间规划再投"
+examples_ar:
+  - "استخدم سير عمل SOSP لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل SOSP على مشروعي الحالي"
 ---
 
 # SOSP Workflow

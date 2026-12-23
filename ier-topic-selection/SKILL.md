@@ -1,5 +1,6 @@
 ---
 name: "ier-topic-selection"
+name_ar: "اختيار موضوع IER"
 description: >-
   Use when deciding whether a question is broad and rigorous enough for an International Economic Review (IER) manuscript, and which branch (theory / structural-macro / econometric method / applied micro) frames it. Tests fit and scope; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ier topic selection for this task
   - Help me apply ier topic selection to my current project
 name_zh: "《International Economic Review》选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان سؤال واسعًا وصارمًا بما يكفي لمخطوطة International Economic Review (IER)، وأي فرع (نظرية / كلي بنيوي / منهج econometric / جزئي تطبيقي) يؤطره. يختبر الملاءمة والنطاق؛ ولا يختلق أدلة أو استشهادات."
 description_zh: "判断研究问题是否足够宽泛严谨、适合投 International Economic Review，并在理论、结构宏观、计量方法或应用微观四种框架中选择定位，只做适配与范围判断，不编造证据。"
 examples_zh:
   - "我的应用微观估计结果适合投 IER 还是领域期刊？"
   - "这个带干净结论的模型适合 IER 吗，该按哪个分支来定位？"
+examples_ar:
+  - "استخدم اختيار موضوع IER لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع IER على مشروعي الحالي"
 ---
 
 # Topic Selection (ier-topic-selection)

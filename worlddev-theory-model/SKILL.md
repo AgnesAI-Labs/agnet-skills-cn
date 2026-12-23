@@ -1,5 +1,6 @@
 ---
 name: "worlddev-theory-model"
+name_ar: "النظرية والنموذج في World Development"
 description: >-
   Use when the conceptual or analytical framework is the bottleneck for a World Development (WD) manuscript — development theory that organizes the evidence, not necessarily a formal model. Makes the framework do real analytical work; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use worlddev theory model for this task
   - Help me apply worlddev theory model to my current project
 name_zh: "《World Development》理论框架"
+description_ar: "يُستخدم عندما يكون الإطار المفاهيمي أو التحليلي هو عنق الزجاجة لمخطوطة World Development (WD) — نظرية تنمية تنظّم الأدلة، وليست بالضرورة نموذجًا رسميًا. يجعل الإطار يؤدي عملًا تحليليًا حقيقيًا؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "搭建真正起分析作用的概念或分析框架来撑起《World Development》稿件：不一定是形式模型，而是来自发展研究的机制化解释，说明变量为何重要、各部分如何联结，而非装饰性引用。"
 examples_zh:
   - "审稿人说世界发展这篇只有实证没有一个成立的分析框架，帮我搭概念框架"
   - "我硬塞了一个形式模型，但感觉对世界发展的读者没必要，帮我想想怎么用发展理论组织机制"
+examples_ar:
+  - "استخدم النظرية والنموذج في World Development لهذه المهمة"
+  - "ساعدني في تطبيق النظرية والنموذج في World Development على مشروعي الحالي"
 ---
 
 # Conceptual & Analytical Framework (worlddev-theory-model)

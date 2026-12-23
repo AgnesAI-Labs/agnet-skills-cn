@@ -1,5 +1,6 @@
 ---
 name: "implementing-semgrep-for-custom-sast-rules"
+name_ar: "قواعد SAST مخصصة باستخدام Semgrep"
 description: >-
   Write custom Semgrep SAST rules in YAML to detect application-specific vulnerabilities, enforce coding standards, and integrate into CI/CD pipelines.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - semgrep
   - custom
@@ -17,10 +19,14 @@ examples:
   - Use implementing semgrep for custom sast rules for this task
   - Help me apply implementing semgrep for custom sast rules to my current project
 name_zh: "Semgrep 自定义 SAST 规则"
+description_ar: "اكتب قواعد Semgrep SAST مخصصة بصيغة YAML لكشف الثغرات الخاصة بالتطبيق، وفرض معايير التكويد، والتكامل مع خطوط أنابيب CI/CD."
 description_zh: "用 YAML 编写 Semgrep 自定义静态分析规则，检测应用特有的安全漏洞、统一编码规范，并把规则接入 CI/CD 流水线，支持 Python、JavaScript、Go、Java、C 等多种语言。"
 examples_zh:
   - "写一条 Semgrep 规则检测代码里直接拼接 SQL 的写法"
   - "帮我给项目定制几条 Semgrep 规则，并在 CI 里对 PR 做增量扫描"
+examples_ar:
+  - "استخدم قواعد SAST مخصصة باستخدام Semgrep لهذه المهمة"
+  - "ساعدني في تطبيق قواعد SAST مخصصة باستخدام Semgrep على مشروعي الحالي"
 ---
 
 # Implementing Semgrep for Custom SAST Rules

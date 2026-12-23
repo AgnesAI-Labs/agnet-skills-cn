@@ -1,5 +1,6 @@
 ---
 name: "icde-writing-style"
+name_ar: "أسلوب كتابة ICDE"
 description: >-
   Use when revising an IEEE ICDE paper for the first-page data-engineering contract, a reconstructable mechanism description, the running-example device, performance claims scoped to the workloads actually run, single-blind first-person phrasing, and 12-page IEEE two-column compression that survives a builder-heavy program committee.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - style
@@ -15,10 +17,14 @@ examples:
   - Use icde writing style for this task
   - Help me apply icde writing style to my current project
 name_zh: "ICDE 写作规范"
+description_ar: "استخدمه عند مراجعة ورقة IEEE ICDE للعقد الصفحة الأولى لهندسة البيانات، ووصف آليات قابل لإعادة البناء، وأداة المثال الجاري، وادعاءات الأداء محصورة بأحمال العمل التي شُغّلت فعلًا، وصياغة المتكلم الأحادية التعمية، وضغط IEEE ذي العمودين في 12 صفحة الذي يصمد أمام لجنة برنامج كثيفة البنّائين."
 description_zh: "按 IEEE ICDE 的写作要求修改论文：首页交代数据工程契约，把机理写到可复现的程度，使用贯穿全文的示例，把性能声明限定在实际测过的工作负载上，用单盲允许的第一人称措辞，并在 IEEE 双栏 12 页内让偏重系统实现的审稿委员会信服。"
 examples_zh:
   - "帮我把 ICDE 论文的引言改成第一页就说清瓶颈、机理和实测证据"
   - "ICDE 正文只有 12 页，我的相关工作和实验该怎么压缩"
+examples_ar:
+  - "استخدم أسلوب كتابة ICDE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ICDE على مشروعي الحالي"
 ---
 
 # ICDE Writing Style

@@ -1,5 +1,6 @@
 ---
 name: "reviews-of-modern-physics"
+name_ar: "مراجعات الفيزياء الحديثة"
 description: >-
   Use when targeting Reviews of Modern Physics (RMP) or deciding whether a physics review manuscript fits this largely invited, authoritative synthesis venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reviews
   - modern
@@ -16,10 +18,14 @@ examples:
   - Use reviews of modern physics for this task
   - Help me apply reviews of modern physics to my current project
 name_zh: "《Reviews of Modern Physics》期刊匹配"
+description_ar: "استخدمه عند الاستهداف في Reviews of Modern Physics (RMP) أو عند تقرير ما إذا كانت مخطوطة مراجعة فيزيائية تناسب هذه الدورية المرجعية التي تُعد مراجعاتها المدعوّة في الغالب. يحدد ملاءمة الدورية للتأطير، ومعيار المنهج والأدلة، وأسلوب التحرير، وإعادة الفحص الرسمي للتقديم، وتقديرات الرفض المكتبي."
 description_zh: "判断物理学综述稿件是否契合《Reviews of Modern Physics》（RMP，APS 旗舰综述刊）：该刊以邀稿的权威 Colloquia 和 Reviews 为主，梳理成熟子领域与新兴范式，不接受原创研究。"
 examples_zh:
   - "这篇凝聚态物理综述有没有可能投 Reviews of Modern Physics？"
   - "帮我判断这份物理综述提案是否符合 RMP 的邀稿和体例要求"
+examples_ar:
+  - "استخدم مراجعات الفيزياء الحديثة لهذه المهمة"
+  - "ساعدني في تطبيق مراجعات الفيزياء الحديثة على مشروعي الحالي"
 ---
 
 # Reviews of Modern Physics (reviews-of-modern-physics)

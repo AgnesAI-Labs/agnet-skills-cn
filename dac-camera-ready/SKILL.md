@@ -1,5 +1,6 @@
 ---
 name: "dac-camera-ready"
+name_ar: "نسخة DAC النهائية"
 description: >-
   Use when preparing the final ACM/IEEE Design Automation Conference (DAC) Research-Manuscript camera-ready after acceptance, covering de-anonymization, restoring author/affiliation/acknowledgement/funding blocks, the IEEE copyright form, the end-of-March proceedings deadline, the registration and poster conditions for publication in IEEE Xplore and the ACM Digital Library, metadata checks, and the still-fixed 6+1 page budget.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use dac camera ready for this task
   - Help me apply dac camera ready to my current project
 name_zh: "DAC 最终版准备"
+description_ar: "استخدمه عند تجهيز النسخة النهائية لمخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC) بعد القبول، ويغطي إلغاء الإخفاء، واستعادة كتل المؤلف/الانتماء/الشكر/التمويل، ونموذج حقوق IEEE، وموعد وقائع نهاية مارس، وشروط التسجيل والملصق للنشر في IEEE Xplore وACM Digital Library، وفحوصات البيانات الوصفية، وميزانية الصفحات الثابتة 6+1."
 description_zh: "制作 DAC Research Manuscript 的归档终稿：DAC 2027 版权归 IEEE，需填 IEEE 版权表（勿沿用 2026 ACM 版权块），去匿名并恢复作者、单位、致谢与基金信息，3 月 31 日前提交 proceedings 稿件，并满足 IEEE Xplore 与 ACM 数字图书馆收录所需的 4 月注册和海报展示条件，遵守 6+1 页预算。"
 examples_zh:
   - "DAC 录用了，帮我核对 IEEE 版权表、去匿名化和 3 月 31 日终稿截止"
   - "DAC 2027 的 camera-ready 要注册全价 Speaker Registration 才能进 IEEE Xplore 吗？"
+examples_ar:
+  - "استخدم نسخة DAC النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة DAC النهائية على مشروعي الحالي"
 ---
 
 # DAC Camera-Ready

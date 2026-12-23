@@ -1,5 +1,6 @@
 ---
 name: code-server
+name_ar: "خادم VS Code"
 description: >-
   code-server runs VS Code on a remote machine and serves it to any web browser,
   so you can code from a laptop, tablet or thin client while the files, terminal
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - code-server
   - vscode
@@ -25,11 +27,15 @@ examples:
   - Use code server for this task
   - Help me apply code server to my current project
 name_zh: "code-server 远程 VS Code"
+description_ar: "يشغّل code-server محرر VS Code على جهاز بعيد ويقدمه لأي متصفح ويب، لتكتب الكود من حاسوب محمول أو جهاز لوحي أو عميل رفيع مع بقاء الملفات والطرفية والحوسبة على الخادم. استخدم هذه المهارة لتثبيت code-server من أرشيف إصدار أو حزمة، وتهيئة ~/.config/code-server/config.yaml بمصادقة كلمة المرور، وإبقائه على localhost خلف نفق SSH أو وكيل عكسي TLS، وتثبيت الإضافات من Open VSX وتشغيله كخدمة. عبارات التشغيل: \"VS Code في المتصفح\"، \"خادم تطوير بعيد\"، \"تثبيت code-server\"، \"البرمجة من iPad\"."
 description_zh: >-
   code-server 把 VS Code 打包成 Web 服务跑在远程服务器上，通过浏览器即可获得完整编辑器、终端和扩展，本技能覆盖安装、密码认证配置、SSH 隧道或 TLS 反代和扩展安装。
 examples_zh:
   - "在远程 Linux 服务器上安装 code-server，并配置成只允许通过 SSH 隧道访问"
   - "帮我用 HTTPS 在 iPad 浏览器里访问服务器上的 code-server"
+examples_ar:
+  - "استخدم خادم VS Code لهذه المهمة"
+  - "ساعدني في تطبيق خادم VS Code على مشروعي الحالي"
 ---
 
 # code-server — VS Code in the browser on your own server

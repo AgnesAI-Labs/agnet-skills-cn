@@ -1,5 +1,6 @@
 ---
 name: "telnyx-porting-out-go"
+name_ar: "ترحيل الأرقام إلى الخارج — Go SDK"
 description: >-
   Manage port-out requests when numbers are being ported away from Telnyx. List, view, and update port-out status. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - porting
@@ -17,10 +19,14 @@ examples:
   - Use telnyx porting out go for this task
   - Help me apply telnyx porting out go to my current project
 name_zh: "Telnyx 号码携出（Go）"
+description_ar: "أدِر طلبات الترحيل الصادر عند نقل الأرقام بعيدًا عن Telnyx. اعرض وحدّث حالة الترحيل الصادر. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "基于 Telnyx Go SDK，列出、查看并更新号码携出（port-out）请求的状态，适用于号码正在被转往其他运营商时，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 查一下有哪些号码正在从 Telnyx 携出"
   - "用 Go SDK，查看携出请求详情并更新它的状态"
+examples_ar:
+  - "استخدم ترحيل الأرقام إلى الخارج — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل الأرقام إلى الخارج — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

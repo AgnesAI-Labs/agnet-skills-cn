@@ -1,5 +1,6 @@
 ---
 name: "sci-workflow"
+name_ar: "سير عمل Science"
 description: >-
   Use when deciding which sci-* sub-skill to invoke next, or when sequencing a manuscript from significance test through reviewer rebuttal for Science (AAAS). Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use sci workflow for this task
   - Help me apply sci workflow to my current project
 name_zh: "《Science》项目流程"
+description_ar: "يُستخدم عند تحديد المهارة الفرعية sci-* التي يجب استدعاؤها تاليًا، أو عند تسلسل مخطوطة من اختبار الأهمية عبر الرد على المراجعين لمجلة Science (AAAS). يوجه إلى المهارات المتخصصة ولا يحل محلها."
 description_zh: "为 Science（AAAS）稿件做阶段路由：从意义检验、贡献框定、正文与图表、数据统计到审稿回复，判断当前该用哪个 sci-* 子技能。"
 examples_zh:
   - "我准备投 Science，现在到哪一步了，接下来该做什么？"
   - "Science 一轮意见回来，帮我判断该用哪些子技能处理"
+examples_ar:
+  - "استخدم سير عمل Science لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Science على مشروعي الحالي"
 ---
 
 # Science Workflow Router (sci-workflow)

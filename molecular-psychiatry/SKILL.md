@@ -1,5 +1,6 @@
 ---
 name: "molecular-psychiatry"
+name_ar: "الطب النفسي الجزيئي"
 description: >-
   Use when targeting Molecular Psychiatry (Mol Psychiatry) or deciding whether a biological psychiatry or translational neuroscience manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - molecular
   - psychiatry
@@ -15,10 +17,14 @@ examples:
   - Use molecular psychiatry for this task
   - Help me apply molecular psychiatry to my current project
 name_zh: "《Molecular Psychiatry》期刊匹配"
+description_ar: "استخدمه عند استهداف Molecular Psychiatry (Mol Psychiatry) أو تقرير ما إذا كانت مخطوطة طب نفسي أحيائي أو علوم أعصاب تحويلية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "判断生物精神病学或转化神经科学稿件是否适合 Springer Nature 的 Molecular Psychiatry：该刊聚焦精神疾病的分子、遗传、细胞与环路机制及其与临床现象的联系，要求既有机制深度又有清晰的转化或临床意义，技能覆盖定位、框架、证据门槛与直接拒稿风险。"
 examples_zh:
   - "这篇研究抑郁症小鼠环路机制的稿子投 Molecular Psychiatry 合适吗？"
   - "帮我按 Molecular Psychiatry 的要求补强这篇精神疾病遗传学论文的临床相关性论证"
+examples_ar:
+  - "استخدم الطب النفسي الجزيئي لهذه المهمة"
+  - "ساعدني في تطبيق الطب النفسي الجزيئي على مشروعي الحالي"
 ---
 
 # Molecular Psychiatry (molecular-psychiatry)

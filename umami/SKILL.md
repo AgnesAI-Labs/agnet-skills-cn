@@ -1,5 +1,6 @@
 ---
 name: umami
+name_ar: "تحليلات Umami"
 description: >-
   Umami is an open-source, cookie-free web analytics platform: a Google
   Analytics alternative that is self-hosted with Docker and PostgreSQL or used
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - analytics
   - umami
@@ -24,11 +26,15 @@ examples:
   - Use umami for this task
   - Help me apply umami to my current project
 name_zh: "Umami 网站分析"
+description_ar: "Umami منصة تحليلات ويب مفتوحة المصدر بلا ملفات تعريف ارتباط: بديل Google Analytics يُستضاف ذاتياً مع Docker وPostgreSQL أو يُستخدم عبر Umami Cloud. يُستخدم عندما يطلب أحدهم «تتبّع تحليلات الموقع» أو «Umami» أو «تحليلات صديقة للخصوصية» أو «تحليلات مستضافة ذاتياً» أو «تحليلات GDPR» أو «استبدال Google Analytics» أو «تتبّع زيارات الموقع بلا ملفات تعريف ارتباط». يغطي الاستضافة الذاتية وسكربت التتبع وخياراته والأحداث المخصّصة وتحديد الجلسات ومفاتيح API وواجهة الإحصاءات."
 description_zh: >-
   Umami 是开源、无 Cookie 的网站分析平台，可自托管或使用 Umami Cloud，支持页面访问与自定义事件统计、会话识别和统计 API，适合注重隐私且不想弹 Cookie 提示的场景。
 examples_zh:
   - "帮我把 Umami 部署到 Docker，并给官网加上统计脚本"
   - "用 Umami 的 API 拉取上周的访问量和自定义事件数据做周报"
+examples_ar:
+  - "استخدم تحليلات Umami لهذه المهمة"
+  - "ساعدني في تطبيق تحليلات Umami على مشروعي الحالي"
 ---
 
 # Umami

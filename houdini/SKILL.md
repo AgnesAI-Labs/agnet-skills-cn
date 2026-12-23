@@ -1,5 +1,6 @@
 ---
 name: houdini
+name_ar: "Houdini"
 description: >-
   SideFX Houdini is a node-based 3D application for procedural modeling,
   simulation, visual effects and USD scene assembly, scripted with VEX and
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - procedural
   - vfx
@@ -25,11 +27,15 @@ examples:
   - Use houdini for this task
   - Help me apply houdini to my current project
 name_zh: "SideFX Houdini 程序化"
+description_ar: "SideFX Houdini تطبيق ثلاثي الأبعاد قائم على العقد للنمذجة الإجرائية والمحاكاة والمؤثرات البصرية وتجميع مشاهد USD، ويُبرمج بـ VEX وPython (وحدة hou). استخدمه عندما يطلب المستخدم «كتابة VEX wrangle» أو «برمجة Houdini بـ Python» أو «تشغيل hython من سطر الأوامر» أو «عرض ملف USD بـ husk» أو «إعداد محاكاة pyro أو FLIP أو Vellum أو RBD» أو «معالجة الأصول دفعة واحدة بـ PDG» أو «بناء أصل رقمي في Houdini (HDA)». يغطي Houdini 22: أنواع الشبكات ومقاطع VEX وبرمجة hou وأدوات سطر الأوامر وSolaris وKarma وPDG/TOPs وHDAs وإصدارات الترخيص."
 description_zh: >-
   SideFX Houdini 是基于节点的 3D 软件，用于程序化建模、模拟、视效和 USD 场景组装，可通过 VEX 和 Python 的 hou 模块编写脚本，覆盖 Houdini 22 的网络类型、PDG 与数字资产。
 examples_zh:
   - "帮我写一段 VEX 代码给 wrangle 节点做点属性计算"
   - "用 hython 批量渲染这些 USD 文件并配置 Solaris 场景"
+examples_ar:
+  - "استخدم Houdini لهذه المهمة"
+  - "ساعدني في تطبيق Houdini على مشروعي الحالي"
 ---
 
 # SideFX Houdini — Procedural 3D & VFX

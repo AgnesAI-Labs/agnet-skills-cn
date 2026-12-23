@@ -1,17 +1,23 @@
 ---
 name: agent-framework-azure-ai-py
+name_ar: "Agent Framework لـ Azure AI (Python)"
 name_zh: "Azure 智能体框架开发"
+description_ar: "يبني وكلاء Azure AI Foundry باستخدام SDK Python لـ Microsoft Agent Framework (agent-framework-azure-ai). يُستخدم عند إنشاء وكلاء دائمين بـ AzureAIAgentsProvider، أو استخدام أدوات مستضافة (مفسّر شيفرة، بحث في الملفات، بحث ويب)، أو دمج خوادم MCP، أو إدارة خيوط المحادثة، أو تنفيذ استجابات بثية. يغطي أدوات الدوال، والمخرجات المنظمة، والوكلاء متعددي الأدوات."
 description: Build Azure AI Foundry agents using the Microsoft Agent Framework Python SDK (agent-framework-azure-ai). Use when creating persistent agents with AzureAIAgentsProvider, using hosted tools (code interpreter, file search, web search), integrating MCP servers, managing conversation threads, or implementing streaming responses. Covers function tools, structured outputs, and multi-tool agents.
 description_zh: "用 Microsoft Agent Framework Python SDK 构建 Azure AI Foundry 智能体，涵盖持久化智能体、托管工具（代码解释器、文件搜索、联网搜索）、MCP 集成、会话线程管理与流式响应。开发 Azure 上的 Python 智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a persistent agent on Azure AI Foundry with Python"
   - "Add hosted code interpreter to my Azure agent"
 examples_zh:
   - "用 Python 在 Azure AI Foundry 上建一个持久智能体"
   - "给我的 Azure 智能体加上代码解释器工具"
+examples_ar:
+  - "ابنِ وكيلًا دائمًا على Azure AI Foundry بـ Python"
+  - "أضف مفسّر الشيفرة المستضاف إلى وكيلي في Azure"
 author: Microsoft
 version: 1.0.0
 tags:

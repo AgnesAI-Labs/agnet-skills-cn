@@ -1,5 +1,6 @@
 ---
 name: ngrok
+name_ar: "ngrok"
 description: >-
   Exposes local services to the internet through ngrok tunnels with a public
   URL. Use it to share a development server, test webhooks locally, demo an app
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - tunneling
   - webhooks
@@ -21,11 +23,15 @@ examples:
   - Use ngrok for this task
   - Help me apply ngrok to my current project
 name_zh: "ngrok 内网穿透"
+description_ar: "يعرض الخدمات المحلية على الإنترنت عبر أنفاق ngrok بعنوان URL عام. استخدمه لمشاركة خادم تطوير، أو اختبار webhooks محليًا، أو عرض تطبيق على عميل، أو فحص وإعادة تشغيل الطلبات الواردة، أو وضع عنوان URL عام مؤقت على أي منفذ محلي."
 description_zh: >-
   通过 ngrok 隧道把本地端口暴露为公网 URL，支持分享开发服务器、本地调试 Webhook、请求检查与重放，以及用 Traffic Policy 配置鉴权和限流。
 examples_zh:
   - "用 ngrok 把本地的 3000 端口暴露出去，让我给客户演示"
   - "用 ngrok 接收 Stripe 的 Webhook 到本地并查看请求内容"
+examples_ar:
+  - "استخدم ngrok لهذه المهمة"
+  - "ساعدني في تطبيق ngrok على مشروعي الحالي"
 ---
 
 # ngrok

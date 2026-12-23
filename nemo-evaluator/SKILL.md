@@ -1,5 +1,6 @@
 ---
 name: nemo-evaluator-sdk
+name_ar: "NeMo Evaluator"
 description: >-
   Evaluates LLMs across 100+ benchmarks from 18+ harnesses (MMLU, HumanEval,
   GSM8K, safety, VLM) with multi-backend execution. Use when needing scalable
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - evaluation
   - nemo
@@ -23,11 +25,15 @@ examples:
   - Use nemo evaluator sdk for this task
   - Help me apply nemo evaluator sdk to my current project
 name_zh: "NeMo Evaluator 评测"
+description_ar: "يقيّم LLMs عبر 100+ معيارًا من 18+ منصة (MMLU، HumanEval، GSM8K، الأمان، VLM) بتنفيذ متعدد الخلفيات. استخدمه عند الحاجة إلى تقييم قابل للتوسع على Docker محلي أو Slurm HPC أو منصات سحابية. منصة NVIDIA على مستوى المؤسسات بمعمارية حاويات أولاً لقياس أداء قابل للتكرار."
 description_zh: >-
   基于容器化架构的大模型评测 SDK，可在 100 多个基准和 18 个以上评测框架上运行 MMLU、HumanEval、GSM8K 及安全与多模态评测，支持本地 Docker、Slurm HPC 和云端多后端执行。
 examples_zh:
   - "用 NeMo Evaluator 在 vLLM 部署的模型上跑一遍 MMLU 和 GSM8K"
   - "帮我在 Slurm 集群上配置 NeMo Evaluator 做大规模模型评测"
+examples_ar:
+  - "استخدم NeMo Evaluator لهذه المهمة"
+  - "ساعدني في تطبيق NeMo Evaluator على مشروعي الحالي"
 ---
 
 # NeMo Evaluator SDK - Enterprise LLM Benchmarking

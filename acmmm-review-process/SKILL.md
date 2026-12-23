@@ -1,5 +1,6 @@
 ---
 name: "acmmm-review-process"
+name_ar: "عملية مراجعة ACM MM"
 description: >-
   Use when reasoning about the ACM MM (ACM Multimedia) review pipeline — thematic-area routing to reviewers and area chairs, the OpenReview double-blind process and its single-blind track exceptions, the optional anonymous rebuttal, the meta-review and decision, and the oral/poster and award tiers, and where an author actually has leverage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - review
@@ -16,10 +18,14 @@ examples:
   - Use acmmm review process for this task
   - Help me apply acmmm review process to my current project
 name_zh: "ACM MM 审稿流程"
+description_ar: "يُستخدم عند التفكير في خط أنابيب مراجعة ACM MM (ACM Multimedia) — توجيه المجالات الموضوعية إلى المحكمين ورؤساء المجالات، وعملية OpenReview مزدوجة الإخفاء واستثناءات مساراتها أحادية الإخفاء، والرد المجهول الاختياري، والمراجعة الشاملة والقرار، وفئات العرض الشفهي/الملصقي والجوائز، وأين يملك المؤلف فعلًا نفوذًا."
 description_zh: "梳理 ACM MM 的评审流程：主题领域分配审稿人和领域主席、OpenReview 双盲流程及单盲赛道例外、可选匿名反驳、meta-review 与决定层级和口头/海报及奖项档次，帮作者看清真正能施力的环节。"
 examples_zh:
   - "ACM MM 的主题领域选错了会影响审稿人分配吗？"
   - "帮我理一下 ACM MM 从投稿到 meta-review 的整个流程和决策节点"
+examples_ar:
+  - "استخدم عملية مراجعة ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Review Process

@@ -1,5 +1,6 @@
 ---
 name: "ijoc-workflow"
+name_ar: "سير عمل IJOC"
 description: >-
   Use when deciding which ijoc-* sub-skill to invoke next, or when sequencing a manuscript from idea through rebuttal for an INFORMS Journal on Computing (IJOC) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use ijoc workflow for this task
   - Help me apply ijoc workflow to my current project
 name_zh: "《INFORMS Journal on Computing》项目流程"
+description_ar: "استخدمه عند تحديد أي مهارة فرعية ijoc-* تستدعيها تاليًا، أو عند ترتيب مخطوطة من الفكرة إلى الرد لتقديم INFORMS Journal on Computing (IJOC). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "面向 INFORMS Journal on Computing（IJOC）稿件的工作流路由，根据所处阶段指出下一步该用哪个 ijoc-* 子技能，覆盖从选题到审稿回复的全过程，不替代专门技能。"
 examples_zh:
   - "我的 IJOC 稿子实验跑完了，接下来该用哪个 ijoc 子技能？"
   - "帮我理一下 IJOC 投稿从选题到 rebuttal 各阶段对应的子技能"
+examples_ar:
+  - "استخدم سير عمل IJOC لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل IJOC على مشروعي الحالي"
 ---
 
 # IJOC Workflow Router (ijoc-workflow)

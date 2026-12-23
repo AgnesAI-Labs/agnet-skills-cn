@@ -1,5 +1,6 @@
 ---
 name: pymc
+name_ar: "PyMC"
 description: >-
   Builds and checks Bayesian models with PyMC, including hierarchical models,
   NUTS MCMC, variational inference, mutable-data predictions, posterior
@@ -11,17 +12,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pymc
 examples:
   - Use pymc for this task
   - Help me apply pymc to my current project
 name_zh: "PyMC 贝叶斯建模"
+description_ar: "يبني ويتحقق من النماذج البايزية باستخدام PyMC، بما يشمل النماذج الهرمية، وNUTS MCMC، والاستدلال التغايري، والتنبؤات بالبيانات القابلة للتغيير، وفحوص التنبؤ الخلفي، والتشخيصات، ومقارنة النماذج PSIS-LOO. استخدمه للنمذجة الاحتمالية والاستدلال على عدم اليقين في PyMC."
 description_zh: >-
   使用 PyMC 构建和检验贝叶斯模型，涵盖层次模型、NUTS MCMC 采样、变分推断、后验预测检查、诊断以及 PSIS-LOO 模型比较。
 examples_zh:
   - "用 PyMC 构建一个分层贝叶斯模型，跑 NUTS 采样并做后验预测检查"
   - "帮我用 PSIS-LOO 比较这两个 PyMC 模型的拟合效果"
+examples_ar:
+  - "استخدم PyMC لهذه المهمة"
+  - "ساعدني في تطبيق PyMC على مشروعي الحالي"
 ---
 
 # PyMC Bayesian Modeling

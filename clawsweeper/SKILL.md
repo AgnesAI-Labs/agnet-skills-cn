@@ -1,17 +1,23 @@
 ---
 name: clawsweeper
+name_ar: "ClawSweeper"
 name_zh: "ClawSweeper 巡检"
+description_ar: "افحص تقارير ClawSweeper، واطلب المراجعات، وشخّص صحة قائمة الانتظار أو التوزيع، وحدد الأوامر المتقاعدة."
 description: Inspect ClawSweeper reports, request reviews, diagnose queue or dispatch health, and identify retired commands.
 description_zh: "查看 ClawSweeper 报告、申请评审、诊断队列与派发健康状况，并识别已退役的命令。ClawSweeper 负责跨 OpenClaw 仓库巡检 issue 和 PR。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Show the latest ClawSweeper report"
   - "Why is the review queue stuck?"
 examples_zh:
   - "看最新的 ClawSweeper 巡检报告"
   - "为什么评审队列卡住了？"
+examples_ar:
+  - "اعرض أحدث تقرير ClawSweeper"
+  - "لماذا علقت قائمة انتظار المراجعة؟"
 author: OpenClaw
 version: 1.0.0
 tags:

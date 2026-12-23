@@ -1,5 +1,6 @@
 ---
 name: "implementing-network-access-control"
+name_ar: "تطبيق التحكم في الوصول إلى الشبكة"
 description: >-
   'Implements 802.1X port-based network access control using RADIUS authentication, PacketFence NAC, and switch configuration to enforce identity-based access policies, posture assessment, and automatic VLAN assignment for authorized devices. Use when enforcing zero-trust access at the network edge, quarantining non-compliant endpoints, meeting PCI-DSS/HIPAA/SOC 2 access requirements, or onboarding BYOD devices with automated provisioning. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - network
   - access
@@ -16,10 +18,14 @@ examples:
   - Use implementing network access control for this task
   - Help me apply implementing network access control to my current project
 name_zh: "802.1X 网络准入控制"
+description_ar: "ينفذ التحكم في الوصول إلى الشبكة القائم على المنفذ 802.1X باستخدام مصادقة RADIUS وPacketFence NAC وإعداد المحولات لفرض سياسات وصول قائمة على الهوية وتقييم الوضع وتعيين VLAN تلقائيًا للأجهزة المصرح لها. يُستخدم عند فرض وصول الثقة الصفرية على حافة الشبكة، أو عزل نقاط النهاية غير الممتثلة، أو تلبية متطلبات PCI-DSS/HIPAA/SOC 2، أو إدخال أجهزة BYOD مع توفير آلي."
 description_zh: "基于 802.1X 端口认证、RADIUS 和 PacketFence 实现网络准入控制，配合交换机配置强制执行基于身份的访问策略、终端态势评估和自动 VLAN 分配，可用于隔离不合规终端。"
 examples_zh:
   - "用 PacketFence 搭一套 802.1X 准入，把未装补丁的终端自动划到隔离 VLAN"
   - "写一份 Cisco 交换机 802.1X 配置，对接 RADIUS 并给访客分配独立 VLAN"
+examples_ar:
+  - "استخدم تطبيق التحكم في الوصول إلى الشبكة لهذه المهمة"
+  - "ساعدني في تطبيق تطبيق التحكم في الوصول إلى الشبكة على مشروعي الحالي"
 ---
 # Implementing Network Access Control
 

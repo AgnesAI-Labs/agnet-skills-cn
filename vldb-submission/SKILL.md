@@ -1,5 +1,6 @@
 ---
 name: "vldb-submission"
+name_ar: "تقديم الأوراق إلى PVLDB"
 description: >-
   Use when auditing a PVLDB submission before a monthly deadline, covering the mandatory abstract on the 25th, the CMT window, the 1st-of-month 5:00 PM Pacific cutoff, category and page-budget choice, single-blind cover-page requirements, the per-month and per-year author caps, and desk-reject hazards specific to VLDB.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use vldb submission for this task
   - Help me apply vldb submission to my current project
 name_zh: "VLDB 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم إلى PVLDB قبل موعد شهري، ويغطي الملخص الإلزامي في اليوم الخامس والعشرين، ونافذة CMT، والموعد النهائي في الساعة 5:00 مساءً بتوقيت المحيط الهادئ في اليوم الأول من الشهر، واختيار الفئة وميزانية الصفحات، ومتطلبات صفحة الغلاف في التحكيم أحادي التعمية، وحدود المؤلفين الشهرية والسنوية، ومخاطر الرفض الإداري الخاصة بـ VLDB."
 description_zh: "在 PVLDB 月度截稿前审计投稿：每月 25 日的强制摘要、CMT 投稿窗口、月初太平洋时间下午 5 点的截稿、类别和页数预算选择、单盲封面页要求、每月与每年作者数量上限，以及 VLDB 特有的桌拒风险。"
 examples_zh:
   - "PVLDB 截稿前帮我核对 25 日摘要、CMT 窗口和太平洋时间截止点"
   - "VLDB 对作者每年和每月的投稿数量有什么限制，该怎么选类别和页数？"
+examples_ar:
+  - "استخدم تقديم الأوراق إلى PVLDB لهذه المهمة"
+  - "ساعدني في تطبيق تقديم الأوراق إلى PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Submission

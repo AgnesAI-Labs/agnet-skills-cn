@@ -1,5 +1,6 @@
 ---
 name: executive-mentor
+name_ar: "الموجّه التنفيذي"
 description: >-
   Use when a founder or executive needs a plan stress-tested, a dreaded decision
   made, a hard board meeting prepared or an honest post-mortem. Adversarial
@@ -11,6 +12,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - executive
   - mentor
@@ -18,11 +20,15 @@ examples:
   - Use executive mentor for this task
   - Help me apply executive mentor to my current project
 name_zh: "高管决策导师"
+description_ar: "يُستخدم عندما يحتاج مؤسس أو مدير تنفيذي إلى اختبار خطة تحت الضغط، أو اتخاذ قرار محفوف بالمخاطر، أو التحضير لاجتماع مجلس إدارة صعب، أو تشريح ما بعد الحدث بصدق. شريك تفكير خصمي؛ يقيّم الخيارات عبر decision_matrix_scorer.py ويرسم خريطة أصحاب المصلحة عبر stakeholder_mapper.py."
 description_zh: >-
   作为创始人和高管的对抗式思考伙伴，对计划做压力测试、辅助艰难决策、准备董事会汇报，并给出诚实的事后复盘和决策评分。
 examples_zh:
   - "帮我压力测试这个融资后的扩张计划，找出最致命的假设"
   - "下周要开董事会，帮我准备议程里最难回答的几个问题"
+examples_ar:
+  - "استخدم الموجّه التنفيذي لهذه المهمة"
+  - "ساعدني في تطبيق الموجّه التنفيذي على مشروعي الحالي"
 ---
 
 # Executive Mentor

@@ -1,5 +1,6 @@
 ---
 name: tinacms
+name_ar: "TinaCMS لإدارة المحتوى"
 description: >-
   TinaCMS is an open-source headless CMS that keeps content as Markdown, MDX or
   JSON files in your Git repository and gives editors a visual editing
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - cms
   - headless-cms
@@ -22,11 +24,15 @@ examples:
   - Use tinacms for this task
   - Help me apply tinacms to my current project
 name_zh: "TinaCMS 内容管理"
+description_ar: "TinaCMS نظام إدارة محتوى بلا رأس (headless) مفتوح المصدر يحتفظ بالمحتوى كملفات Markdown أو MDX أو JSON في مستودع Git الخاص بك ويمنح المحررين واجهة تحرير مرئية. يُستخدم عند الحاجة إلى إعداد TinaCMS في موقع Next.js، أو تعريف المجموعات والحقول في tina/config.ts، أو الاستعلام عن المحتوى بعميل GraphQL المُولَّد، أو إضافة تحرير مرئي حي لمدونة أو صفحات تسويقية."
 description_zh: >-
   TinaCMS 是开源无头 CMS，把内容以 Markdown、MDX 或 JSON 存放在 Git 仓库中并提供可视化编辑界面；技能涵盖在 Next.js 项目中配置 tina/config.ts、定义集合与字段、用生成的 GraphQL 客户端查询内容以及实时可视化编辑。
 examples_zh:
   - "给现有的 Next.js 博客接入 TinaCMS，并配置文章集合和字段"
   - "在 TinaCMS 里用 GraphQL 客户端只查询首页需要的教程列表"
+examples_ar:
+  - "استخدم TinaCMS لإدارة المحتوى لهذه المهمة"
+  - "ساعدني في تطبيق TinaCMS لإدارة المحتوى على مشروعي الحالي"
 ---
 
 # TinaCMS

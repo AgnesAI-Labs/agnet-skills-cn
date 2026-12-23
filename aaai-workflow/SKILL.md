@@ -1,5 +1,6 @@
 ---
 name: "aaai-workflow"
+name_ar: "سير عمل AAAI"
 description: >-
   Use when planning an AAAI project timeline from topic selection through abstract, OpenReview submission, two-phase review, rebuttal, decision, camera-ready, registration, presentation, and public artifact release.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use aaai workflow for this task
   - Help me apply aaai workflow to my current project
 name_zh: "AAAI 投稿流程"
+description_ar: "يُستخدم عند تخطيط الجدول الزمني لمشروع AAAI من اختيار الموضوع مرورًا بالملخص، وتقديم OpenReview، والمراجعة ذات المرحلتين، والرد، والقرار، والنسخة النهائية، والتسجيل، والعرض، وإصدار المخرجات للعموم."
 description_zh: "规划从选题到最终公开产物的 AAAI 投稿全流程时间线：选题与 track 选择、摘要和 OpenReview 提交、两阶段评审、审稿回复、决定、camera-ready、注册与线下报告。适合当作 AAAI 项目的进度管理指南。"
 examples_zh:
   - "帮我按 AAAI 的截止日期倒排一份从选题到 camera-ready 的时间表"
   - "AAAI 要求至少一位作者现场注册报告，工作流里该怎么安排？"
+examples_ar:
+  - "استخدم سير عمل AAAI لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل AAAI على مشروعي الحالي"
 ---
 
 # AAAI Workflow

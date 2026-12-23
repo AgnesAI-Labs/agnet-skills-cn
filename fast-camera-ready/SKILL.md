@@ -1,5 +1,6 @@
 ---
 name: "fast-camera-ready"
+name_ar: "النسخة النهائية لـ FAST"
 description: >-
   Use when preparing an accepted USENIX FAST paper for its open-access camera-ready, covering de-anonymization, the USENIX two-column template and the larger camera-ready page allowance, integrating shepherd- or revision-required changes without scope creep, permanentizing trace and code availability, adding the artifact appendix and USENIX badges, and meeting the final-files deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use fast camera ready for this task
   - Help me apply fast camera ready to my current project
 name_zh: "FAST 最终版准备"
+description_ar: "استخدم عند تجهيز ورقة USENIX FAST مقبولة لنسختها النهائية مفتوحة الوصول، ويغطي إزالة إخفاء الهوية، وقالب USENIX ذا العمودين ومساحة الصفحات الأكبر للنسخة النهائية، ودمج التغييرات المطلوبة من الراعي أو المراجعة دون تضخيم النطاق، وتثبيت توفر الآثار والشيفرة نهائياً، وإضافة ملحق الدليل وشارات USENIX، والالتزام بموعد الملفات النهائية."
 description_zh: "准备 FAST 录用论文的开放获取最终版：解除匿名、套用 USENIX 双栏模板与更宽松的页数、整合 shepherd 或修改轮要求的改动、固定 trace 与代码的永久可用性、附产物附录与 USENIX 徽章并赶上最终文件截止。"
 examples_zh:
   - "FAST 录用了，camera-ready 要改哪些格式和声明？"
   - "FAST 最终版怎么把 artifact 徽章和附录加进去？"
+examples_ar:
+  - "استخدم النسخة النهائية لـ FAST لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ FAST على مشروعي الحالي"
 ---
 
 # FAST Camera Ready

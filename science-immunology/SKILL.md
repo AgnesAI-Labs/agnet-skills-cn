@@ -1,5 +1,6 @@
 ---
 name: "science-immunology"
+name_ar: "Science Immunology"
 description: >-
   Use when targeting Science Immunology (Sci Immunol) or deciding whether an immunology manuscript fits this AAAS specialist venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - science
   - immunology
@@ -15,10 +17,14 @@ examples:
   - Use science immunology for this task
   - Help me apply science immunology to my current project
 name_zh: "《Science Immunology》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة Science Immunology (Sci Immunol) أو تقرير ما إذا كانت مخطوطة في علم المناعة تناسب هذه المنصة المتخصصة التابعة لـ AAAS. يرمّز ملاءمة الدورية والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "判断免疫学稿件是否适合 AAAS 旗下的 Science Immunology：关注机理清晰且具广泛相关性和转化潜力的免疫学研究，尤其看重基础免疫机制与人类疾病的衔接。"
 examples_zh:
   - "这篇免疫机制论文适不适合投 Science Immunology？"
   - "帮我对照 Science Immunology 的偏好评估稿件并分析直接拒稿风险"
+examples_ar:
+  - "استخدم Science Immunology لهذه المهمة"
+  - "ساعدني في تطبيق Science Immunology على مشروعي الحالي"
 ---
 
 # Science Immunology (science-immunology)

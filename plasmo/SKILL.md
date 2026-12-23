@@ -1,5 +1,6 @@
 ---
 name: plasmo
+name_ar: "Plasmo"
 description: >-
   Plasmo is a framework for building browser extensions with React and
   TypeScript: it generates the Manifest V3 file from your code, bundles popups,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - chrome-extension
   - browser
@@ -23,11 +25,15 @@ examples:
   - Use plasmo for this task
   - Help me apply plasmo to my current project
 name_zh: "Plasmo 浏览器扩展开发"
+description_ar: "Plasmo إطار لبناء إضافات المتصفح باستخدام React وTypeScript: يولّد ملف Manifest V3 من شيفرتك، ويحزم النوافذ المنبثقة وسكربتات المحتوى وعمال الخلفية وصفحات الخيارات، ويمنحك إعادة تحميل فوري. استخدمه عندما يطلب المستخدم «بناء إضافة Chrome» أو «إنشاء إضافة متصفح بـ React» أو «إضافة واجهة سكربت محتوى» أو «استخدام تخزين أو مراسلة Plasmo» أو «حزم إضافة لمتجر Chrome Web Store أو Firefox»."
 description_zh: >-
   Plasmo 是用 React 和 TypeScript 开发浏览器扩展的框架，按文件名约定自动生成 Manifest V3、打包弹窗、内容脚本、后台 worker 和选项页，并支持热重载。适用于开发 Chrome/Firefox 扩展及接入其存储和消息通信。
 examples_zh:
   - "用 Plasmo 做一个点击图标高亮网页关键词的 Chrome 扩展"
   - "给这个 Plasmo 扩展加上右键菜单保存选中文本的功能"
+examples_ar:
+  - "استخدم Plasmo لهذه المهمة"
+  - "ساعدني في تطبيق Plasmo على مشروعي الحالي"
 ---
 
 # Plasmo

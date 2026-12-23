@@ -1,5 +1,6 @@
 ---
 name: "wp-literature-positioning"
+name_ar: "تحديد موقع الأدبيات لـ World Politics"
 description: >-
   Use when positioning a World Politics manuscript against the comparative-politics and international-relations literatures so it reads as a contribution that travels across cases. World Politics expects engagement with both theoretical and substantive literatures; the move is to locate the paper in a live cross-case debate, not a single-country conversation. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use wp literature positioning for this task
   - Help me apply wp literature positioning to my current project
 name_zh: "《World Politics》文献定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة World Politics مقابل أدبيات السياسة المقارنة والعلاقات الدولية بحيث تُقرأ كمساهمة تنتقل عبر الحالات. تتوقع World Politics التفاعل مع الأدبيات النظرية والموضوعية معًا؛ والخطوة هي وضع الورقة في جدل نشط عبر الحالات، لا حوارًا لبلد واحد. يثبّت المساهمة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把《World Politics》稿件放进比较政治或国际关系的跨案例争论中，同时对话理论与实质文献，让贡献对研究其他国家或地区的学者也可见，而不是单国对话。"
 examples_zh:
   - "审稿人说世界政治这篇只跟单国文献对话，帮我把它放进跨案例的比较政治争论里"
   - "帮我写世界政治投稿引言里的贡献段，区分于最接近的比较政治研究"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات لـ World Politics لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات لـ World Politics على مشروعي الحالي"
 ---
 
 # Literature Positioning (wp-literature-positioning)

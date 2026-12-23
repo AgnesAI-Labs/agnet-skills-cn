@@ -1,5 +1,6 @@
 ---
 name: "neurips-related-work"
+name_ar: "العمل ذو الصلة في NeurIPS"
 description: >-
   Use when positioning a NeurIPS submission against current-cycle ML literature, contemporaneous work, preprints, neighboring conferences, and the exact technical delta from prior methods.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - related
@@ -16,10 +18,14 @@ examples:
   - Use neurips related work for this task
   - Help me apply neurips related work to my current project
 name_zh: "NeurIPS 相关工作"
+description_ar: "استخدمه عند تحديد موقع تقديم NeurIPS مقابل أدبيات ML للدورة الحالية، والأعمال المتزامنة، وما قبل الطباعة، والمؤتمرات المجاورة، والفارق التقني الدقيق عن الطرق السابقة."
 description_zh: "把 NeurIPS 投稿放进当前机器学习的文献脉络中，对比同期工作、预印本、邻近会议（ICML、ICLR、AAAI、CVPR、ACL 等）与已有方法的技术差异。提供逐篇写清技术增量的模板，帮助判断新颖性风险、处理同期工作和自引用，避免用过时比较被审稿人扣分。"
 examples_zh:
   - "帮我重写 NeurIPS 论文的相关工作，说明和最近 ICML/ICLR 论文的区别"
   - "审稿人说我的方法只是已有工作的增量，相关工作部分该怎么回应？"
+examples_ar:
+  - "استخدم العمل ذو الصلة في NeurIPS لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Related Work

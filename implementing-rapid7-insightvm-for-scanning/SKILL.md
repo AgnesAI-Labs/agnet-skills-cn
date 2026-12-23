@@ -1,5 +1,6 @@
 ---
 name: "implementing-rapid7-insightvm-for-scanning"
+name_ar: "الفحص باستخدام Rapid7 InsightVM"
 description: >-
   Deploy and configure Rapid7 InsightVM Security Console and Scan Engines, including scan templates, credentialed scanning, and Insight Agent integration, for authenticated and unauthenticated vulnerability scanning across enterprise environments. Use when standing up InsightVM infrastructure, configuring credentialed vulnerability scans, or integrating continuous asset assessment via the Insight Agent.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - rapid7
   - insightvm
@@ -15,10 +17,14 @@ examples:
   - Use implementing rapid7 insightvm for scanning for this task
   - Help me apply implementing rapid7 insightvm for scanning to my current project
 name_zh: "Rapid7 InsightVM 漏洞扫描"
+description_ar: "ينشر ويضبط Rapid7 InsightVM Security Console وScan Engines، بما في ذلك قوالب الفحص والفحص ببيانات اعتماد وتكامل Insight Agent، للفحص المعتمد وغير المعتمد للثغرات عبر البيئات المؤسسية. يُستخدم عند إنشاء بنية InsightVM التحتية، أو ضبط فحوص الثغرات ببيانات اعتماد، أو دمج تقييم الأصول المستمر عبر Insight Agent."
 description_zh: "搭建 Rapid7 InsightVM Security Console 和 Scan Engine，涵盖扫描模板、凭据扫描和 Insight Agent 集成，实现认证与非认证的资产漏洞扫描。"
 examples_zh:
   - "部署 Rapid7 InsightVM 并配置带凭据的 Windows 扫描模板，输出完整的漏洞清单"
   - "给无法做凭据扫描的 DMZ 网段配置非认证扫描，并在终端上部署 Insight Agent"
+examples_ar:
+  - "استخدم الفحص باستخدام Rapid7 InsightVM لهذه المهمة"
+  - "ساعدني في تطبيق الفحص باستخدام Rapid7 InsightVM على مشروعي الحالي"
 ---
 # Implementing Rapid7 InsightVM for Scanning
 

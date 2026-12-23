@@ -1,5 +1,6 @@
 ---
 name: "jaar-workflow"
+name_ar: "JAAR: سير العمل"
 description: >-
   Use as the entry point for any Journal of the American Academy of Religion (JAAR) manuscript. Routes to the right JAAR sub-skill by lifecycle stage, and enforces the journal's gatekeeping demand up front — the article must speak to a question of broad and fundamental interest to the study of religion, not just a subfield. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jaar workflow for this task
   - Help me apply jaar workflow to my current project
 name_zh: "《Journal of the American Academy of Religion》投稿流程"
+description_ar: "يُستخدم كنقطة دخول لأي مخطوطة في مجلة الجمعية الأمريكية لأكاديمية الدين (JAAR). يوجّه إلى المهارة الفرعية الصحيحة وفق مرحلة دورة الحياة، ويفرض متطلب المجلة الأساسي مسبقًا: يجب أن يتناول المقال سؤالًا ذا اهتمام واسع وأساسي لدراسة الدين، لا مجرد مجال فرعي. يوزّع المهام، ولا يصوغ المحتوى."
 description_zh: "JAAR 投稿的总入口：按稿件生命周期把作者路由到对应的 JAAR 子技能，并在一开始就落实编辑部的把关要求，即文章必须回应宗教研究中具有广泛而根本意义的问题、超出子专门领域；只做分流，不撰写内容。"
 examples_zh:
   - "我刚有一篇宗教学论文，想投 JAAR，该从哪个技能开始准备？"
   - "帮我按 JAAR 的流程看看现在这篇稿子处在哪一步、下一步该做什么"
+examples_ar:
+  - "استخدم JAAR: سير العمل لهذه المهمة"
+  - "ساعدني في تطبيق JAAR: سير العمل على مشروعي الحالي"
 ---
 
 # JAAR Workflow Router (jaar-workflow)

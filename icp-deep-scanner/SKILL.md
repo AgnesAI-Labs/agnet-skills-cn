@@ -1,5 +1,6 @@
 ---
 name: icp-deep-scanner
+name_ar: "ماسح ICP العميق"
 description: >-
   Deep-scan any tools you connect (CRM, email, support, reviews, analytics,
   billing, database) to produce a data-grounded Ideal Customer Profile and a
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - icp
   - deep
@@ -21,11 +23,15 @@ examples:
   - Use icp deep scanner for this task
   - Help me apply icp deep scanner to my current project
 name_zh: "ICP 客户画像深度扫描"
+description_ar: "يفحص بعمق أي أدوات تتصل بها (CRM والبريد والدعم والمراجعات والتحليلات والفواتير وقاعدة البيانات) لإنتاج ملف عميل مثالي (ICP) مستند إلى البيانات ومكتبة شخصيات قابلة لإعادة الاستخدام. للقراءة فقط افتراضيًا. استخدمه عندما تحتاج إلى تعريف ICP أو تحديثه، أو بناء شخصيات مشترين من بيانات حقيقية بدل التخمين، أو توليد مدخلات الشخصية التي تستهلكها مهارتا customer-panel-of-experts وprospect-panel-simulator."
 description_zh: >-
   深度扫描已连接的 CRM、邮件、客服、评价、分析、账单等工具，基于真实数据反推出理想客户画像 ICP 和可复用的买家角色库，默认只读，可衔接客户专家小组等下游技能。
 examples_zh:
   - "基于我们的 CRM 和赢单数据，重新梳理一份有证据支撑的 ICP"
   - "从客服工单和评价里提取买家的真实用语，帮我建立买家角色库"
+examples_ar:
+  - "استخدم ماسح ICP العميق لهذه المهمة"
+  - "ساعدني في تطبيق ماسح ICP العميق على مشروعي الحالي"
 ---
 
 # ICP Deep Scanner

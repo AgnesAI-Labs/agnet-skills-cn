@@ -1,5 +1,6 @@
 ---
 name: "itcs-reproducibility"
+name_ar: "قابلية التحقق الرياضي في ITCS"
 description: >-
   Use to make an ITCS paper's mathematics independently checkable — complete proofs of every central claim, self-contained definitions, pinned dependencies on prior results, and a matching full version on arXiv/ECCC/ePrint — the pure-theory analogue of a reproducibility package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use itcs reproducibility for this task
   - Help me apply itcs reproducibility to my current project
 name_zh: "ITCS 可复现性"
+description_ar: "يُستخدم لجعل رياضيات ورقة ITCS قابلة للفحص بشكل مستقل — براهين كاملة لكل ادعاء محوري، وتعريفات مكتفية بذاتها، وتبعيات مثبّتة على نتائج سابقة، ونسخة كاملة مطابقة على arXiv/ECCC/ePrint — وهو النظير النظري البحت لحزمة قابلية التكرار."
 description_zh: "让 ITCS 论文的数学结论可以被独立核查：为每个核心主张提供完整证明、定义自足、明确依赖的已发表结果版本，并在 arXiv、ECCC 或 ePrint 放置与投稿一致的完整版，相当于纯理论会议的可复现性包。"
 examples_zh:
   - "帮我检查 ITCS 论文里的核心定理证明是不是自足、有没有引用未给版本的结果"
   - "我的证明有部分放在 arXiv 完整版里，ITCS 投稿该怎么安排正文和完整版？"
+examples_ar:
+  - "استخدم قابلية التحقق الرياضي في ITCS لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التحقق الرياضي في ITCS على مشروعي الحالي"
 ---
 
 # ITCS Reproducibility

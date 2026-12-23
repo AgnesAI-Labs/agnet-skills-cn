@@ -1,5 +1,6 @@
 ---
 name: mermaid
+name_ar: "Mermaid"
 description: >-
   Mermaid turns short text definitions into diagrams (flowcharts, sequence, ER,
   class, state, Gantt, C4 and architecture diagrams) that render in Markdown on
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - diagrams
   - markdown
@@ -22,11 +24,15 @@ examples:
   - Use mermaid for this task
   - Help me apply mermaid to my current project
 name_zh: "Mermaid 图表绘制"
+description_ar: "يحوّل Mermaid تعريفات نصية قصيرة إلى مخططات (مخططات انسياب، تسلسل، ER، أصناف، حالات، Gantt، C4، ومخططات معمارية) تُعرض في Markdown على GitHub وGitLab ومواقع التوثيق. استخدمه عندما يطلب المستخدم «ارسم مخططًا انسيابيًا» أو «أنشئ مخطط تسلسل» أو «أنشئ مخطط ER من مخططي» أو «ضمّن مخططًا في README» أو «صدّر مخططًا إلى SVG أو PNG»."
 description_zh: >-
   用 Mermaid 文本语法绘制流程图、时序图、ER 图、状态图、甘特图和架构图，可嵌入 Markdown 并在 GitHub、GitLab 等平台渲染。
 examples_zh:
   - "用 Mermaid 画一张订单支付流程的时序图放进 README"
   - "根据这份数据库表结构生成 ER 图并导出为 SVG"
+examples_ar:
+  - "استخدم Mermaid لهذه المهمة"
+  - "ساعدني في تطبيق Mermaid على مشروعي الحالي"
 ---
 
 # Mermaid — Diagrams as Code in Markdown

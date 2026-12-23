@@ -1,5 +1,6 @@
 ---
 name: "performing-web-cache-poisoning-attack"
+name_ar: "هجوم تسميم ذاكرة التخزين المؤقت"
 description: >-
   Exploiting web cache mechanisms to serve malicious content to other users by poisoning cached responses through unkeyed headers and parameters during authorized security tests.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - web
   - cache
@@ -17,10 +19,14 @@ examples:
   - Use performing web cache poisoning attack for this task
   - Help me apply performing web cache poisoning attack to my current project
 name_zh: "Web 缓存投毒攻击测试"
+description_ar: "استغلال آليات التخزين المؤقت للويب لتقديم محتوى خبيث لمستخدمين آخرين بتسميم الاستجابات المخزّنة عبر ترويسات ومعاملات غير مفتاحية أثناء اختبارات أمنية مصرّح بها."
 description_zh: "在授权安全测试中利用未纳入缓存键的请求头和参数投毒缓存响应，使其他用户拿到被篡改的内容，用于评估 CDN 或反向代理缓存机制的配置缺陷；测试时先用缓存破坏参数隔离请求。"
 examples_zh:
   - "帮我看看这个 CDN 有没有把 X-Forwarded-Host 这类未键控头反射进缓存"
   - "用 Burp 的 Param Miner 找一下未键控的请求头，测试缓存投毒漏洞"
+examples_ar:
+  - "استخدم هجوم تسميم ذاكرة التخزين المؤقت لهذه المهمة"
+  - "ساعدني في تطبيق هجوم تسميم ذاكرة التخزين المؤقت على مشروعي الحالي"
 ---
 
 # Performing Web Cache Poisoning Attack

@@ -1,5 +1,6 @@
 ---
 name: "acm-sigir-conference-on-research-and-development-in-information-retrieval"
+name_ar: "ACM SIGIR"
 description: >-
   Use when targeting ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for information retrieval flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigir
@@ -20,10 +22,14 @@ examples:
   - Use acm sigir conference on research and development in information retrieval for this task
   - Help me apply acm sigir conference on research and development in information retrieval to my current project
 name_zh: "ACM SIGIR 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لاسترجاع المعلومات (الحدث الرائد)."
 description_zh: "面向信息检索旗舰会议 ACM SIGIR，评估搜索、排序、推荐、评测、对话式检索与 RAG 等稿件是否对口，强调强排序基线、测试集与测量效度，并覆盖会议定位、投稿周期检查与桌拒风险提示。"
 examples_zh:
   - "这篇神经排序论文投 SIGIR 的匹配度怎么样？"
   - "SIGIR 审稿看重哪些基线，帮我在投稿前自查一遍"
+examples_ar:
+  - "استخدم ACM SIGIR لهذه المهمة"
+  - "ساعدني في تطبيق ACM SIGIR على مشروعي الحالي"
 ---
 
 # ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)

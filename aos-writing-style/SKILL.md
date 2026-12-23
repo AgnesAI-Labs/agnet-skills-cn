@@ -1,5 +1,6 @@
 ---
 name: "aos-writing-style"
+name_ar: "أسلوب كتابة AOS"
 description: >-
   Use when polishing the prose of an Accounting, Organizations and Society (AOS) manuscript — sustained argumentative writing that carries theory and evidence together, a self-contained abstract, disciplined length despite the absence of a hard cap, and full anonymization for double-anonymized review. Polishes prose; it does not run the submission preflight (aos-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - style
@@ -15,10 +17,14 @@ examples:
   - Use aos writing style for this task
   - Help me apply aos writing style to my current project
 name_zh: "《Accounting, Organizations and Society》写作规范"
+description_ar: "يُستخدم عند صقل نثر مخطوطة Accounting, Organizations and Society (AOS) — كتابة حجاجية مستمرة تحمل النظرية والأدلة معًا، وملخص مستقل بذاته، وطول منضبط رغم غياب حد صارم، وإخفاء هوية كامل للمراجعة مزدوجة إخفاء الهوية. يصقل النثر؛ ولا يجري الفحص النهائي قبل التقديم (aos-submission)."
 description_zh: "打磨《Accounting, Organizations and Society》稿件的行文，要求论证持续推进、理论与证据交织，摘要自成一体，在没有硬性字数上限的情况下保持篇幅克制，并完成双匿名审稿所需的彻底匿名化。"
 examples_zh:
   - "帮我把 AOS 的初稿从描述性写法改成有持续论证的写法，摘要也重写一下"
   - "AOS 双匿名审稿前，帮我把正文里会暴露作者身份的地方清理掉"
+examples_ar:
+  - "استخدم أسلوب كتابة AOS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة AOS على مشروعي الحالي"
 ---
 
 # Writing Style (aos-writing-style)

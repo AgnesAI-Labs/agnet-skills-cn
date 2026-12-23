@@ -1,5 +1,6 @@
 ---
 name: "restud-identification"
+name_ar: "REStud — استراتيجية التحديد"
 description: >-
   Use when selecting, implementing, or stress-testing the causal identification strategy for an empirical The Review of Economic Studies (REStud) manuscript — DID (incl. staggered), IV (incl. weak-IV-robust inference), RDD, synthetic control, shift-share, or RCT. Apply before writing results; for theory papers route to restud-theory-model.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use restud identification for this task
   - Help me apply restud identification to my current project
 name_zh: "《The Review of Economic Studies》识别策略"
+description_ar: "يُستخدم عند اختيار أو تنفيذ أو اختبار الضغط لاستراتيجية التحديد السببي لمخطوطة تجريبية في The Review of Economic Studies (REStud) — DID (بما في ذلك المتدرج)، IV (بما في ذلك الاستدلال القوي أمام IV الضعيف)، RDD، التحكم التوليفي، shift-share، أو RCT. يُطبَّق قبل كتابة النتائج؛ أما أوراق النظرية فتُوجَّه إلى restud-theory-model."
 description_zh: "为《The Review of Economic Studies》（REStud）实证稿件选择、实施或压力测试因果识别策略：覆盖 DID（含交错处理）、IV（含弱工具稳健推断）、RDD、合成控制、份额移动设计和 RCT，并对照该刊理论与实证并重的标准。适合在写结果前使用，理论论文改用 restud-theory-model。"
 examples_zh:
   - "帮我检查这篇 REStud 稿件用的交错 DID 和弱工具变量推断是否过关"
   - "审稿人说我的 RDD 带宽选择太随意，按 REStud 标准该怎么补？"
+examples_ar:
+  - "استخدم REStud — استراتيجية التحديد لهذه المهمة"
+  - "ساعدني في تطبيق REStud — استراتيجية التحديد على مشروعي الحالي"
 ---
 
 # REStud Identification (restud-identification)

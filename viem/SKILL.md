@@ -1,5 +1,6 @@
 ---
 name: viem
+name_ar: "مكتبة Viem لـ Ethereum"
 description: >-
   Reads blockchain data, sends transactions and calls smart contracts from
   TypeScript with Viem, the type-safe Ethereum library that wagmi is built on.
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ethereum
   - typescript
@@ -22,11 +24,15 @@ examples:
   - Use viem for this task
   - Help me apply viem to my current project
 name_zh: "Viem 以太坊库"
+description_ar: "يقرأ بيانات البلوكشين ويرسل المعاملات ويستدعي العقود الذكية من TypeScript باستخدام Viem، مكتبة Ethereum الآمنة نوعيًا التي بُني عليها wagmi. يُستخدم عندما يطلب مستخدم قراءة رصيد أو بيانات رمز ERC-20، أو استدعاء عقد أو محاكاته بـ ABI، أو إرسال ETH أو الرموز، أو مراقبة أحداث العقد أو الاستعلام عنها، أو تحليل أسماء ENS، أو قراءة دفعات عبر multicall، أو استبدال ethers.js بـ viem."
 description_zh: >-
   在 TypeScript 中用类型安全的 Viem 库读取区块链数据、发送交易和调用智能合约，支持 ABI 类型推断、ENS 解析、事件监听、multicall 批量读取以及从 ethers.js 迁移。
 examples_zh:
   - "用 Viem 查一下这个钱包地址的 USDC 余额，顺便读下合约的 decimals"
   - "在 Sepolia 上用 Viem 发送一笔 ERC-20 转账，发送前先模拟校验"
+examples_ar:
+  - "استخدم مكتبة Viem لـ Ethereum لهذه المهمة"
+  - "ساعدني في تطبيق مكتبة Viem لـ Ethereum على مشروعي الحالي"
 ---
 
 # Viem — Type-Safe Ethereum Interactions for TypeScript

@@ -1,5 +1,6 @@
 ---
 name: "respol-theory-development"
+name_ar: "تطوير النظرية (Research Policy)"
 description: >-
   Use when the conceptual argument is the bottleneck for a Research Policy (RP) manuscript — building an innovation-studies mechanism or framework that an interdisciplinary readership will accept as a contribution. Builds the theory; it does not run the analysis (respol-data-analysis) or write the final contribution paragraph (respol-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use respol theory development for this task
   - Help me apply respol theory development to my current project
 name_zh: "《Research Policy》理论构建"
+description_ar: "يُستخدم عندما تكون الحجة المفاهيمية عنق الزجاجة لمخطوطة في Research Policy (RP) — بناء آلية أو إطار في دراسات الابتكار يقبله جمهور متعدد التخصصات كإسهام. يبني النظرية؛ لا يشغّل التحليل (respol-data-analysis) ولا يكتب فقرة الإسهام النهائية (respol-contribution-framing)."
 description_zh: "为 Research Policy（RP）稿件构建跨学科读者认可的创新研究机制或框架：可以走经济学路径（激励、专属性、协调失灵）、管理组织路径（能力、搜索、重组、研发治理）或演化与 STS 路径（选择、路径依赖、社会技术体制）。只构建理论，不执行分析。"
 examples_zh:
   - "审稿人说我的 Research Policy 稿件只有实证没有理论贡献，帮我补创新机制框架"
   - "这篇案例研究数据很丰富，帮我把结论提炼成可检验的构念和命题"
+examples_ar:
+  - "استخدم تطوير النظرية (Research Policy) لهذه المهمة"
+  - "ساعدني في تطبيق تطوير النظرية (Research Policy) على مشروعي الحالي"
 ---
 
 # Theory Development (respol-theory-development)

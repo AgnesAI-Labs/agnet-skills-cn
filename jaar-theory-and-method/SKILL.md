@@ -1,5 +1,6 @@
 ---
 name: "jaar-theory-and-method"
+name_ar: "JAAR: النظرية والمنهج"
 description: >-
   Use when articulating the theory and method of a Journal of the American Academy of Religion (JAAR) article. JAAR prizes method-conscious, reflexive, non-confessional scholarship and explicitly publishes studies of the methodologies by which religion is explored. Sharpens the theoretical/methodological frame; it does not gather sources.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jaar theory and method for this task
   - Help me apply jaar theory and method to my current project
 name_zh: "《Journal of the American Academy of Religion》理论与方法"
+description_ar: "يُستخدم عند بلورة نظرية ومنهج مقال في مجلة الجمعية الأمريكية لأكاديمية الدين (JAAR). تقدّر JAAR البحث الواعي بالمنهج والتأملي وغير الطائفي، وتنشر صراحة دراسات المنهجيات التي يُستكشف بها الدين. يصقل الإطار النظري/المنهجي، ولا يجمع المصادر."
 description_zh: "阐明 JAAR 论文的理论与方法：该刊看重有方法自觉、反思性和非宗派立场的宗教研究，并专门发表关于宗教研究方法的文章；本技能让理论框架和方法成为论证的承重部分，不负责收集史料。"
 examples_zh:
   - "JAAR 审稿人说方法交代不清，帮我写清楚我的理论框架和反思性立场"
   - "这篇关于仪式研究的论文该用哪种方法论框架，帮我把方法部分补完整"
+examples_ar:
+  - "استخدم JAAR: النظرية والمنهج لهذه المهمة"
+  - "ساعدني في تطبيق JAAR: النظرية والمنهج على مشروعي الحالي"
 ---
 
 # Theory & Method (jaar-theory-and-method)

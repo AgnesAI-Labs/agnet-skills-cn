@@ -1,17 +1,23 @@
 ---
 name: github-actions-hardening
+name_ar: "تقوية GitHub Actions"
 name_zh: "Actions 安全加固"
+description_ar: "مراجع تقوية أمنية لملفات سير عمل GitHub Actions (.github/workflows/*.yml). يحلّل نموذج تهديد Actions الذي تفوته مطابقات الأنماط ومدقّقات الشيفرة العامة — حقن السكربتات عبر مدخلات غير موثوقة، والمشغّلات ذات الامتيازات التي تشغّل شيفرة الفروع، ومراجع الإجراءات القابلة للتغيير، والرموز المفرطة النطاق. استخدم هذه المهارة عند الطلب مراجعة سير عمل GitHub Actions أو تدقيقه أو تقويته أو تأمينه، أو عند كتابة سير عمل جديد، أو لأي طلب مثل «هل هذا السير عمل آمن؟»، «راجع CI لدي للمشكلات الأمنية»، «لماذا pull_request_target خطير هنا؟»، «ثبّت إجراءاتي»، أو «قيّد أذونات GITHUB_TOKEN». يغطي حقن السكربتات عبر استيفاء ${{ }}، وتصعيد الامتيازات في pull_request_target / workflow_run، وتثبيت إجراءات الطرف الثالث بـ SHA، وأذونات أقل امتياز، وحقن GITHUB_ENV/GITHUB_OUTPUT، وتعريض الأسرار، وOIDC بدلًا من بيانات الاعتماد طويلة الأمد، وتعريض المشغّلات ذاتية الاستضافة في المستودعات العامة."
 description: "Security hardening reviewer for GitHub Actions workflow files (.github/workflows/*.yml). Reasons about the Actions threat model that pattern matchers and general code linters miss — untrusted-input script injection, privileged triggers running fork code, mutable action references, and over-scoped tokens. Use this skill when asked to review, audit, harden, or secure a GitHub Actions workflow, when writing a new workflow, or for any request like \"is this workflow safe?\", \"review my CI for security issues\", \"why is pull_request_target dangerous here?\", \"pin my actions\", or \"lock down GITHUB_TOKEN permissions\". Covers script injection via ${{ }} interpolation, pull_request_target / workflow_run privilege escalation, SHA-pinning of third-party actions, least-privilege permissions, GITHUB_ENV/GITHUB_OUTPUT injection, secret exposure, OIDC over long-lived credentials, and self-hosted runner exposure on public repositories."
 description_zh: "GitHub Actions 工作流的安全加固评审：针对 Actions 特有威胁模型——不可信输入脚本注入、特权触发器跑 fork 代码、可变 action 引用与过度授权的 token。审查或加固 workflow 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Is this workflow safe for fork PRs?"
   - "Pin our actions and limit GITHUB_TOKEN"
 examples_zh:
   - "这条 workflow 处理 fork PR 安全吗？"
   - "把 action 版本钉死并收紧 GITHUB_TOKEN"
+examples_ar:
+  - "هل سير العمل هذا آمن لطلبات سحب الفروع؟"
+  - "ثبّت إجراءاتنا وقيّد GITHUB_TOKEN"
 author: GitHub
 version: 1.0.0
 tags:

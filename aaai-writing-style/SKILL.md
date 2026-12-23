@@ -1,5 +1,6 @@
 ---
 name: "aaai-writing-style"
+name_ar: "أسلوب الكتابة AAAI"
 description: >-
   Use when revising an AAAI manuscript for broad-AI-audience fit, a first-page contribution statement legible to non-specialist Phase-1 reviewers, two-column readability, concise novelty claims, reproducibility-checklist alignment, hedged limitations and ethics, and policy-aware framing of AI-system and capability claims.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - style
@@ -15,10 +17,14 @@ examples:
   - Use aaai writing style for this task
   - Help me apply aaai writing style to my current project
 name_zh: "AAAI 写作规范"
+description_ar: "يُستخدم عند مراجعة مخطوطة AAAI لتناسب جمهور الذكاء الاصطناعي الواسع، وبيان المساهمة في الصفحة الأولى الواضح لمحكمي المرحلة الأولى غير المتخصصين، وقابلية القراءة بعمودين، وادعاءات الأصالة الموجزة، ومواءمة قائمة فحص قابلية التكرار، والقيود والأخلاقيات بصيغة متحفظة، وتأطير واعٍ بالسياسات لادعاءات أنظمة الذكاء الاصطناعي وقدراته."
 description_zh: "按 AAAI 面向广泛 AI 审稿人的口味修改论文写作：第一页清楚写出问题、贡献与证据，适配双栏排版，精简新颖性表述，与可复现性清单保持一致，并谨慎陈述局限、伦理和 AI 能力主张。"
 examples_zh:
   - "帮我重写 AAAI 论文首页，让非本领域的审稿人一分钟内看懂贡献"
   - "这篇稿子里有「接近人类水平」的说法，按 AAAI 风格该怎么改得更审慎？"
+examples_ar:
+  - "استخدم أسلوب الكتابة AAAI لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AAAI على مشروعي الحالي"
 ---
 
 # AAAI Writing Style

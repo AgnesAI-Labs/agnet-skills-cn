@@ -1,5 +1,6 @@
 ---
 name: recsys-pipeline-architect
+name_ar: "مهندس خط أنابيب التوصية"
 description: >-
   Design composable recommendation, ranking, and feed pipelines using the
   six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - recsys
   - pipeline
@@ -21,11 +23,15 @@ examples:
   - Use recsys pipeline architect for this task
   - Help me apply recsys pipeline architect to my current project
 name_zh: "推荐管线架构"
+description_ar: "صمم خطوط أنابيب توصية وترتيب وخلاصات قابلة للتركيب باستخدام إطار المراحل الست Source→Hydrator→Filter→Scorer→Selector→SideEffect الذي شاعته خوارزمية X For You مفتوحة المصدر من xAI. استخدمه عند بناء أي نظام يختار «أفضل K عنصر لـ (مستخدم، سياق)» — خلاصات المحتوى، وترتيب البحث، وإعادة ترتيب RAG، وتحديد أولويات المهام، وفرز الإشعارات، واختيار الإعلانات."
 description_zh: >-
   用 Source 到 SideEffect 的六阶段框架设计可组合的推荐、排序和 feed 管线，适用于内容流、搜索排序、RAG 重排、任务优先级和通知筛选等选出 top K 的场景。
 examples_zh:
   - "帮我用六阶段框架设计一个内容推荐 feed 管线，选出用户最感兴趣的前 K 条"
   - "我们的搜索排序结果怎么接进这套推荐管线，Scorer 阶段该怎么设计"
+examples_ar:
+  - "استخدم مهندس خط أنابيب التوصية لهذه المهمة"
+  - "ساعدني في تطبيق مهندس خط أنابيب التوصية على مشروعي الحالي"
 ---
 
 # Recsys Pipeline Architect

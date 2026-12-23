@@ -1,5 +1,6 @@
 ---
 name: "popl-reproducibility"
+name_ar: "قابلية التكرار في POPL"
 description: >-
   Use when making a POPL paper's results independently checkable — deciding which theorems to mechanize versus hand-prove, maintaining a paper-to-proof correspondence table from day one, keeping on-paper proofs auditable with explicit assumption tracking, and making any accompanying prototype's numbers regenerable.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use popl reproducibility for this task
   - Help me apply popl reproducibility to my current project
 name_zh: "POPL 可复现性"
+description_ar: "استخدمها لجعل نتائج ورقة POPL قابلة للتحقق المستقل — تقرير أي المبرهنات تُحوسب وأيها تُبرهن يدويًا، والاحتفاظ بجدول تطابق الورقة-البرهان من اليوم الأول، وإبقاء البراهين الورقية قابلة للتدقيق مع تتبع صريح للافتراضات، وجعل أرقام أي نموذج أولي مصاحب قابلة لإعادة التوليد."
 description_zh: "让 POPL 论文的结论可被独立复核：决定哪些定理做机械化证明、哪些手证，从第一天就维护论文到证明的对应表，保持纸面证明可审计并显式跟踪假设，让附带原型的数字可重新生成。"
 examples_zh:
   - "POPL 论文里哪些定理该形式化、哪些适合手证？帮我做判断和对应表"
   - "帮我建立论文定理和 Coq 证明文件的对应表并检查假设是否写全"
+examples_ar:
+  - "استخدم قابلية التكرار في POPL لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار في POPL على مشروعي الحالي"
 ---
 
 # POPL Reproducibility

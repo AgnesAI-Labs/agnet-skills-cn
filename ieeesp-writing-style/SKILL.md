@@ -1,5 +1,6 @@
 ---
 name: "ieeesp-writing-style"
+name_ar: "أسلوب كتابة IEEE S&P"
 description: >-
   Use when writing or revising an IEEE S&P (Oakland) paper's prose, including the threat-model-first structure, calibrating security claims to evaluated boundaries, the first-round survival test for introductions, SoK voice, and fitting the argument into 13 compsoc pages.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ieeesp writing style for this task
   - Help me apply ieeesp writing style to my current project
 name_zh: "IEEE S&P 写作风格"
+description_ar: "استخدمه عند كتابة أو مراجعة نثر ورقة IEEE S&P (Oakland)، بما في ذلك بنية نموذج التهديد أولًا، ومعايرة ادعاءات الأمان للحدود المُقيَّمة، واختبار نجاة الجولة الأولى للمقدمات، وصوت SoK، ووضع الحجة في 13 صفحة compsoc."
 description_zh: "按 IEEE S&P（Oakland）的口味改写论文：采用威胁模型先行的结构、把安全论断限定在已评估边界内、确保前两页通过首轮无审稿回复的生存测试、拿捏 SoK 的语调并控制在 13 页 compsoc 篇幅。"
 examples_zh:
   - "帮我把 IEEE S&P 论文前两页改到能单独撑过首轮评审"
   - "我的摘要把攻击效果说得太满，帮我按 S&P 的尺度收敛一下论断"
+examples_ar:
+  - "استخدم أسلوب كتابة IEEE S&P لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Writing Style

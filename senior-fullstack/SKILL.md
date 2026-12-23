@@ -1,5 +1,6 @@
 ---
 name: senior-fullstack
+name_ar: "مطور Fullstack الأول"
 description: >-
   Start a fullstack project or audit a codebase: pick a stack (Next.js, FastAPI,
   MERN, Django), scaffold it and score code quality. Use whenever the user asks
@@ -11,6 +12,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - senior
   - fullstack
@@ -18,11 +20,15 @@ examples:
   - Use senior fullstack for this task
   - Help me apply senior fullstack to my current project
 name_zh: "资深全栈工程师"
+description_ar: "بدء مشروع fullstack أو تدقيق قاعدة كود: اختيار حزمة التقنيات (Next.js، FastAPI، MERN، Django)، وهيكلتها، وتقييم جودة الكود. يُستخدم كلما سأل المستخدم عن الحزمة التي يجب استخدامها، أو أراد إعداد تطبيق ويب جديد، أو سأل عن جودة قاعدة كوده أو مدى فوضاه."
 description_zh: >-
   启动全栈项目或审计现有代码库，帮助选择 Next.js、FastAPI、MERN、Django 等技术栈，生成项目脚手架并评估代码质量。
 examples_zh:
   - "我想做一个团队任务管理应用，帮我选个技术栈并生成项目脚手架"
   - "帮我全面检查这个现有代码库的结构和代码质量，列出需要改进的地方"
+examples_ar:
+  - "استخدم مطور Fullstack الأول لهذه المهمة"
+  - "ساعدني في تطبيق مطور Fullstack الأول على مشروعي الحالي"
 ---
 
 # Senior Fullstack

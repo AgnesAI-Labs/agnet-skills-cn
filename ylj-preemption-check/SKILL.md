@@ -1,5 +1,6 @@
 ---
 name: "ylj-preemption-check"
+name_ar: "فحص السبق البحثي في YLJ"
 description: >-
   Use when verifying that a The Yale Law Journal (YLJ) claim is genuinely novel and not preempted by prior scholarship. It runs the systematic SSRN/Westlaw/HeinOnline search and writes the "what's new" paragraph; it does not draft the thesis (use ylj-thesis-and-contribution).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - preemption
@@ -16,10 +18,14 @@ examples:
   - Use ylj preemption check for this task
   - Help me apply ylj preemption check to my current project
 name_zh: "《The Yale Law Journal》在先文献检索"
+description_ar: "يُستخدم عند التحقق من أن ادعاءً في The Yale Law Journal (YLJ) أصيل فعلًا وغير مسبوق بأبحاث سابقة. يشغّل البحث المنهجي في SSRN/Westlaw/HeinOnline ويكتب فقرة «ما الجديد»؛ ولا يصوغ الأطروحة (استخدم ylj-thesis-and-contribution)."
 description_zh: "通过 SSRN、Westlaw、HeinOnline 等四个数据库系统检索，确认《The Yale Law Journal》论点未被在先发表成果抢先，并据此写出引言的贡献说明，区分与最接近文献的差异。"
 examples_zh:
   - "帮我在 SSRN 和 HeinOnline 系统检索一下，看我的耶鲁法律杂志论点有没有人抢先写过"
   - "有人说这个观点已经有人提过，帮我区分它和那篇接近的论文并写出新意段"
+examples_ar:
+  - "استخدم فحص السبق البحثي في YLJ لهذه المهمة"
+  - "ساعدني في تطبيق فحص السبق البحثي في YLJ على مشروعي الحالي"
 ---
 
 # Preemption Check (ylj-preemption-check)

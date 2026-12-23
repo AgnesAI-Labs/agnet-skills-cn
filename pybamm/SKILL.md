@@ -1,5 +1,6 @@
 ---
 name: pybamm
+name_ar: "PyBaMM"
 description: >-
   Simulates lithium-ion battery charge, discharge and rest experiments with
   PyBaMM, records parameter-set provenance, checks mesh and solver sensitivity,
@@ -12,17 +13,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pybamm
 examples:
   - Use pybamm for this task
   - Help me apply pybamm to my current project
 name_zh: "PyBaMM 电池仿真"
+description_ar: "يحاكي تجارب شحن بطاريات الليثيوم-أيون وتفريغها وراحتها باستخدام PyBaMM، ويسجل مصدر مجموعة المعلمات، ويفحص حساسية الشبكة والحلّال، ويقارن منحنيات الجهد المتوقعة ببيانات التدوير المقاسة. استخدمه لنمذجة البطاريات الكهروكيميائية SPM أو DFN، وبروتوكولات معدل C، وحدود الجهد، ودراسات المعلمات، والتحقق العددي من محاكاة البطاريات."
 description_zh: >-
   使用 PyBaMM 模拟锂离子电池的充放电与静置实验，记录参数集来源，检查网格与求解器敏感性，并将 SPM 或 DFN 模型预测的电压曲线与实测循环数据对比。
 examples_zh:
   - "用 PyBaMM 跑一个 Chen2020 参数集的 0.5C 充放电循环仿真，并检查网格敏感性"
   - "把 SPM 模型预测的电压曲线和我实测的循环数据做对比"
+examples_ar:
+  - "استخدم PyBaMM لهذه المهمة"
+  - "ساعدني في تطبيق PyBaMM على مشروعي الحالي"
 ---
 
 # PyBaMM battery experiments

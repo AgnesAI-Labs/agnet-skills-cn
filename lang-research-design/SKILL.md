@@ -1,5 +1,6 @@
 ---
 name: "lang-research-design"
+name_ar: "تصميم البحث في مجلة Language"
 description: >-
   Use when defending the empirical design of a Language (LSA) manuscript on the terms of its subfield — elicitation and fieldwork, corpus construction, phonetic measurement, experiment, or the diachronic/typological sample. Language judges each kind of evidence by its own standards, and the design must support the theoretical claim. Defends the design; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - research
@@ -16,10 +18,14 @@ examples:
   - Use lang research design for this task
   - Help me apply lang research design to my current project
 name_zh: "《Language》研究设计"
+description_ar: "استخدم هذه المهارة عند الدفاع عن التصميم التجريبي لمخطوطة في مجلة Language التابعة لجمعية LSA وفق معايير مجالها الفرعي — الاستنطاق والعمل الميداني، أو بناء المدونة، أو القياس الصوتي، أو التجربة، أو العينة التزامنية/النمطية. تحكم Language على كل نوع من الأدلة بمعاييره الخاصة، ويجب أن يدعم التصميم الادعاء النظري. يدافع عن التصميم؛ ولا يشغّل التحليل."
 description_zh: "用相应子领域的标准论证《Language》稿件的实证设计，覆盖田野诱导调查、语料构建、语音测量、实验，或历时与类型学样本，确保设计能支持理论主张；只论证设计，不执行分析。"
 examples_zh:
   - "帮我按 Language 的标准说明我的田野诱导调查样本和证据效力"
   - "审稿人质疑我的语料覆盖面，帮我补强研究设计论证"
+examples_ar:
+  - "استخدم تصميم البحث في مجلة Language لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث في مجلة Language على مشروعي الحالي"
 ---
 
 # Research Design (lang-research-design)

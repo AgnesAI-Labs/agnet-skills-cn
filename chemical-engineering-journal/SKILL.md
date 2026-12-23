@@ -1,5 +1,6 @@
 ---
 name: "chemical-engineering-journal"
+name_ar: "مجلة Chemical Engineering Journal"
 description: >-
   Use when targeting Chemical Engineering Journal or deciding whether an applied chemical-engineering / functional-materials manuscript fits this venue. Encodes the journal's fit, the applied-advance-with-mechanism bar, performance and benchmarking rigor, house style, the applied-vs-fundamentals routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chemical
   - engineering
@@ -16,10 +18,14 @@ examples:
   - Use chemical engineering journal for this task
   - Help me apply chemical engineering journal to my current project
 name_zh: "《Chemical Engineering Journal》期刊定位"
+description_ar: "تُستخدم عند استهداف Chemical Engineering Journal أو تحديد ما إذا كانت مخطوطة هندسة كيميائية تطبيقية / مواد وظيفية تناسب هذه الجهة. ترمّز ملاءمة المجلة ومعيار التقدم التطبيقي مع الآلية وصرامة الأداء والمقارنة المعيارية وأسلوب الدار وتوجيه التطبيقي مقابل الأساسي وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断应用化学工程或功能材料稿件是否适合 Chemical Engineering Journal：该刊体量大、偏应用与功能材料，强调应用进展加机理、性能与基准测试的严谨性，并区分应用与基础研究的投稿路线。"
 examples_zh:
   - "我的功能材料吸附性能研究适合投 Chemical Engineering Journal 吗？"
   - "审稿人说要补机理和基准对比，按 CEJ 的风格该怎么加强？"
+examples_ar:
+  - "استخدم مجلة Chemical Engineering Journal لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Chemical Engineering Journal على مشروعي الحالي"
 ---
 
 # Chemical Engineering Journal (chemical-engineering-journal)

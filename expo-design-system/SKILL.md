@@ -1,17 +1,23 @@
 ---
 name: expo-design-system
+name_ar: "نظام التصميم في Expo"
 name_zh: "Expo 设计体系"
+description_ar: "إنشاء أو توسيع سمة تطبيق Expo ورموز التصميم وأعراف المكوّنات القابلة لإعادة الاستخدام. يُستخدم للتنسيق غير المتسق أو الشاشات العامة أو المولدة بالذكاء الاصطناعي أو مكتبات المكوّنات أو تدقيق الألوان والمسافات والخطوط المضمّنة. يعمل مع أنظمة NativeWind وTamagui وRestyle وUnistyles الموجودة. لتنسيق المنصة وعناصر التحكم الأصلية استخدم expo-native-ui؛ لتخطيطات مجلد التطبيق الجديدة استخدم expo-project-structure."
 description: "Create or extend an Expo app's theme, design tokens, and reusable component conventions. Use for inconsistent styling, generic or AI-generated screens, component libraries, or audits of hardcoded colors, spacing, and fonts. Works with existing NativeWind, Tamagui, Restyle, and Unistyles systems. For platform styling and native controls, use expo-native-ui; for new app folder layouts, use expo-project-structure."
 description_zh: "创建或扩展 Expo 应用的主题、设计令牌与可复用组件约定：让每个屏幕从同一视觉源头取值，兼容 NativeWind、Tamagui、Restyle、Unistyles。样式不统一或要审计硬编码颜色时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Set up design tokens for our Expo app"
   - "Audit the hardcoded colors in these screens"
 examples_zh:
   - "给我们的 Expo 应用配设计令牌"
   - "审计一下这些页面里的硬编码颜色"
+examples_ar:
+  - "أعدّ رموز التصميم لتطبيق Expo لدينا"
+  - "دقّق الألوان المضمّنة في هذه الشاشات"
 author: Expo
 version: 1.0.0
 tags:

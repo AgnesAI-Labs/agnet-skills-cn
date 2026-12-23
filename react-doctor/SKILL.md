@@ -1,5 +1,6 @@
 ---
 name: react-doctor
+name_ar: "React Doctor"
 description: >-
   React Doctor scans a React codebase with deterministic rules and reports bugs,
   effect and state mistakes, performance problems, accessibility errors,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - react
   - linting
@@ -24,11 +26,15 @@ examples:
   - Use react doctor for this task
   - Help me apply react doctor to my current project
 name_zh: "React Doctor 代码扫描"
+description_ar: "React Doctor يفحص قاعدة شيفرة React بقواعد حتمية ويبلّغ عن الأخطاء، وأخطاء التأثيرات والحالة، ومشكلات الأداء، وأخطاء إمكانية الوصول، ومشكلات الأمان، ونقاط الصيانة الساخنة. استخدمها عندما يطلب المستخدم تدقيق مشروع React أو Next.js أو Vite أو Expo أو React Native، أو فحص ما كتبه وكيل ذكاء اصطناعي للأخطاء في React، أو تمرير طلبات الدمج عبر مشكلات React، أو يقول «تشغيل react-doctor»، أو «فحص تطبيق React الخاص بي»، أو «لماذا اشتغلت هذه القاعدة»، أو «إصلاح مشكلات useEffect»."
 description_zh: >-
   React Doctor 使用确定性规则扫描 React 代码库，报告 bug、effect 与状态错误、性能问题、无障碍错误、安全问题和可维护性隐患，可用于 PR 门禁。
 examples_zh:
   - "帮我扫一下这个 React 项目，看看有哪些 useEffect 和状态管理问题"
   - "把 react-doctor 接进 CI，只在新增改动上检查并阻断阻塞性问题"
+examples_ar:
+  - "استخدم React Doctor لهذه المهمة"
+  - "ساعدني في تطبيق React Doctor على مشروعي الحالي"
 ---
 
 # React Doctor — deterministic health check for React code

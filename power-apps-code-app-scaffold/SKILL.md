@@ -1,17 +1,23 @@
 ---
 name: power-apps-code-app-scaffold
+name_ar: "هيكلة تطبيق Power Apps Code App"
 name_zh: "Power Apps Code App"
+description_ar: "هيكل مشروع Power Apps Code App كاملًا مع إعداد PAC CLI وتكامل SDK وتكوين الموصلات"
 description: Scaffold a complete Power Apps Code App project with PAC CLI setup, SDK integration, and connector configuration
 description_zh: "脚手架完整的 Power Apps Code App 项目：PAC CLI 配置、SDK 集成与连接器配置，遵循微软最佳实践与当前预览约定。要新建 Code App 项目时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Scaffold a new Power Apps Code App"
   - "Configure the connectors for this app"
 examples_zh:
   - "搭一个新的 Power Apps Code App 项目"
   - "给这个应用配好连接器"
+examples_ar:
+  - "هيكل تطبيق Power Apps Code App جديد"
+  - "كوّن الموصلات لهذا التطبيق"
 author: GitHub
 version: 1.0.0
 tags:

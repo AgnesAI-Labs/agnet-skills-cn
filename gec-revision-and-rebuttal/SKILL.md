@@ -1,5 +1,6 @@
 ---
 name: "gec-revision-and-rebuttal"
+name_ar: "تنقيح GEC والرد على المراجعين"
 description: >-
   Use when writing the response to a Global Environmental Change (GEC) revise decision. GEC reviewers are interdisciplinary and often disagree across disciplines, so the response must convert each reviewer on their own terms without alienating the handling editor. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - revision
@@ -16,10 +18,14 @@ examples:
   - Use gec revision and rebuttal for this task
   - Help me apply gec revision and rebuttal to my current project
 name_zh: "《Global Environmental Change》审稿回复"
+description_ar: "يُستخدم عند كتابة الرد على قرار التنقيح في Global Environmental Change (GEC). مراجعو GEC متعددو التخصصات وكثيرًا ما يختلفون بين التخصصات، لذا يجب أن يحوّل الرد كل مراجع بشروطه الخاصة دون إبعاد المحرر المسؤول. ينظّم خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "针对 Global Environmental Change 的修改决定撰写回复信和修订，协调不同学科审稿人互相冲突的要求，在各自标准下逐条说服同时保住人类与社会维度贡献。"
 examples_zh:
   - "GEC 两位审稿人一个要更多数据一个要更多理论，回复信怎么协调？"
   - "帮我起草 Global Environmental Change 的逐条审稿回复并规划修改顺序"
+examples_ar:
+  - "استخدم تنقيح GEC والرد على المراجعين لهذه المهمة"
+  - "ساعدني في تطبيق تنقيح GEC والرد على المراجعين على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (gec-revision-and-rebuttal)

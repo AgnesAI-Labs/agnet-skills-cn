@@ -1,5 +1,6 @@
 ---
 name: jaeger
+name_ar: "Jaeger"
 description: >-
   Collects, stores and visualizes distributed traces with Jaeger v2 so you can
   follow a request across microservices and find latency bottlenecks. Use when a
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - jaeger
   - tracing
@@ -22,11 +24,15 @@ examples:
   - Use jaeger for this task
   - Help me apply jaeger to my current project
 name_zh: "Jaeger 分布式追踪"
+description_ar: "يجمع ويخزن ويعرض التتبع الموزع باستخدام Jaeger v2 لتتبع طلب عبر الخدمات المصغرة والعثور على اختناقات زمن الاستجابة. يُستخدم عندما يحتاج المستخدم إلى نشر Jaeger أو إرسال تتبعات OpenTelemetry إليه أو اختيار خلفية تخزين مثل Elasticsearch أو OpenSearch أو ضبط أخذ العينات أو الاستعلام عن التتبعات عبر API."
 description_zh: >-
   使用 Jaeger v2 收集、存储和可视化分布式追踪数据，支持 OpenTelemetry 接入、Elasticsearch 或 OpenSearch 存储、采样配置和 API 查询，帮助定位微服务延迟瓶颈。
 examples_zh:
   - "帮我部署 Jaeger v2 并接入 OpenTelemetry 追踪"
   - "用 Jaeger 查询最近慢的结账请求，找出延迟瓶颈"
+examples_ar:
+  - "استخدم Jaeger لهذه المهمة"
+  - "ساعدني في تطبيق Jaeger على مشروعي الحالي"
 ---
 
 # Jaeger

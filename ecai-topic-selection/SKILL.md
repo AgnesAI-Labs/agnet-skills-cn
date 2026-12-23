@@ -1,5 +1,6 @@
 ---
 name: "ecai-topic-selection"
+name_ar: "اختيار موضوع ECAI"
 description: >-
   Use before writing to decide whether a project belongs at ECAI versus IJCAI, AAAI, AAMAS, KR, or a pure-ML venue, and whether it should go to the ECAI main track or the co-located PAIS applications track — using contribution shape, the model-swap test, the European/general-AI fit, and the calendar (including the joint IJCAI-ECAI 2026 cycle).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ecai topic selection for this task
   - Help me apply ecai topic selection to my current project
 name_zh: "ECAI 选题定位"
+description_ar: "استخدمها قبل الكتابة لتقرير ما إذا كان المشروع ينتمي إلى ECAI مقابل IJCAI أو AAAI أو AAMAS أو KR أو منصة ML بحتة، وما إذا كان ينبغي أن يذهب إلى المسار الرئيسي لـ ECAI أو مسار تطبيقات PAIS المصاحب — باستخدام شكل الإسهام، واختبار تبديل النموذج، وملاءمة الذكاء الاصطناعي الأوروبي/العام، والتقويم (بما في ذلك دورة IJCAI-ECAI 2026 المشتركة)."
 description_zh: "在动笔前判断项目该投 ECAI 还是 IJCAI、AAAI、AAMAS、KR 或纯机器学习会议，以及应走 ECAI 主会还是同期 PAIS 应用 track，依据贡献形态、模型替换测试、欧洲与通用 AI 适配度和会议日程综合评估。"
 examples_zh:
   - "我的多智能体规划工作属于 ECAI 主会场还是 PAIS 应用 track 更合适？"
   - "帮我判断这篇强化学习应用论文该投 ECAI、AAAI 还是 AAMAS，并说明理由"
+examples_ar:
+  - "استخدم اختيار موضوع ECAI لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ECAI على مشروعي الحالي"
 ---
 
 # ECAI Topic Selection

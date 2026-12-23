@@ -1,5 +1,6 @@
 ---
 name: twitter-x-marketing
+name_ar: "تسويق Twitter/X"
 description: >-
   Create, optimize, and automate content for Twitter/X including tweets,
   threads, polls, and API automation with the X API v2. Use when someone asks to
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - twitter
   - x
@@ -23,11 +25,15 @@ examples:
   - Use twitter x marketing for this task
   - Help me apply twitter x marketing to my current project
 name_zh: "X 平台内容营销"
+description_ar: "أنشئ محتوى Twitter/X وحسّنه وأتمته، بما يشمل التغريدات والسلاسل واستطلاعات الرأي وأتمتة API عبر X API v2. يُستخدم عندما يطلب المستخدم «كتابة تغريدة» أو «إنشاء سلسلة على Twitter» أو «النمو على X» أو «دمج Twitter API» أو «أتمتة التغريد» أو «تحليلات Twitter» أو «روبوت Twitter» أو «استراتيجية محتوى X». يغطي التنسيق الخاص بالمنصة والنشر ورفع الوسائط عبر X API v2 وإنشاء السلاسل والمقاييس وتكتيكات النمو."
 description_zh: >-
   面向 Twitter/X 平台的内容创作与运营，包括推文和长串推文撰写、投票、媒体上传以及基于 X API v2 的发布、指标读取和增长策略。
 examples_zh:
   - "帮我写一条关于开发者效率的 Twitter 长串推文，控制在 6 条以内"
   - "用 X API v2 把 CSV 里的排期推文批量发布出去"
+examples_ar:
+  - "استخدم تسويق Twitter/X لهذه المهمة"
+  - "ساعدني في تطبيق تسويق Twitter/X على مشروعي الحالي"
 ---
 
 # Twitter/X Marketing

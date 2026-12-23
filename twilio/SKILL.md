@@ -1,5 +1,6 @@
 ---
 name: twilio
+name_ar: "منصة Twilio للاتصالات"
 description: >-
   Add SMS, voice calls, and WhatsApp messaging with Twilio. Use when a user asks
   to send SMS messages, make phone calls programmatically, add two-factor
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - twilio
   - sms
@@ -23,11 +25,15 @@ examples:
   - Use twilio for this task
   - Help me apply twilio to my current project
 name_zh: "Twilio 通信集成"
+description_ar: "أضف الرسائل النصية SMS والمكالمات الصوتية ورسائل WhatsApp باستخدام Twilio. يُستخدم عندما يطلب المستخدم إرسال رسائل SMS أو إجراء مكالمات هاتفية برمجياً أو إضافة مصادقة ثنائية عبر SMS أو إرسال رسائل WhatsApp أو بناء نظام IVR أو إعداد التحقق من رقم الهاتف أو استقبال SMS الواردة أو بناء ميزات اتصال داخل تطبيق. يغطي SMS وMMS وWhatsApp وواجهة Verify API (المصادقة الثنائية) والمكالمات الصوتية وwebhooks."
 description_zh: >-
   集成 Twilio 云通信平台，涵盖短信与彩信、WhatsApp 消息、语音通话、Verify 短信双因素验证以及通过 Webhook 接收来信，适用于在应用中构建通知、号码验证和 IVR 等通信功能。
 examples_zh:
   - "帮我给下单用户发送带物流单号的短信通知，并处理发货状态回调"
   - "在我们的注册流程里加上手机号验证码校验，用 Twilio Verify 实现"
+examples_ar:
+  - "استخدم منصة Twilio للاتصالات لهذه المهمة"
+  - "ساعدني في تطبيق منصة Twilio للاتصالات على مشروعي الحالي"
 ---
 
 # Twilio

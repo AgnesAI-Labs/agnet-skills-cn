@@ -1,5 +1,6 @@
 ---
 name: "governance-studies"
+name_ar: "مجلة Governance Studies"
 description: >-
   Use when targeting 《治理研究》(Governance Studies — 中共浙江省委党校/浙江行政学院主办, 2018 年由《中共浙江省委党校学报》更名, 不收版面费/审稿费) or deciding whether a Chinese governance/public-policy manuscript fits this journal. Encodes the journal's fit, framing, abstract house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - governance
   - studies
@@ -15,10 +17,14 @@ examples:
   - Use governance studies for this task
   - Help me apply governance studies to my current project
 name_zh: "《治理研究》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة 《治理研究》(Governance Studies — تصدرها مدرسة الحزب الشيوعي الصيني للجنة مقاطعة تشجيانغ / أكاديمية تشجيانغ للإدارة، تغير اسمها عام 2018 من 《中共浙江省委党校学报》，ولا تتقاضى رسوم نشر/مراجعة) أو عند تحديد ما إذا كانت مخطوطة صينية في الحوكمة/السياسة العامة تناسب هذه المجلة. يرمّز ملاءمة المجلة وتأطيرها وأسلوب الملخص المعتمد وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "判断中文治理与公共政策稿件是否适合投《治理研究》（中共浙江省委党校主办，不收版面费与审稿费）：涵盖国家治理、基层治理、数字治理与公共政策等选题偏好，摘要体例、约 1 万字以上篇幅和初审拒稿提示，并附官方投稿核对要点。"
 examples_zh:
   - "我这篇基层数字治理的论文适不适合投《治理研究》，选题和写法要往哪个方向靠？"
   - "帮我按《治理研究》的摘要和结构要求检查这篇公共政策稿件"
+examples_ar:
+  - "استخدم مجلة Governance Studies لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Governance Studies على مشروعي الحالي"
 ---
 
 # 《治理研究》投稿（governance-studies）

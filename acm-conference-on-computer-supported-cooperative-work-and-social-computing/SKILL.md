@@ -1,5 +1,6 @@
 ---
 name: "acm-conference-on-computer-supported-cooperative-work-and-social-computing"
+name_ar: "مؤتمر CSCW للحوسبة التعاونية"
 description: >-
   Use when targeting ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for social computing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - conference
@@ -21,10 +23,14 @@ examples:
   - Use acm conference on computer supported cooperative work and social computing for this task
   - Help me apply acm conference on computer supported cooperative work and social computing to my current project
 name_zh: "ACM CSCW 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للحوسبة الاجتماعية."
 description_zh: "面向协同系统、社交计算和群组工作的 CSCW 投稿评估：结合 ACM CSCW 偏重真实协作情境与社会技术分析的取向，判断论文是否适合，并说明贡献框架、证据标准、投稿周期、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇关于远程团队协作工具的质性研究适合投 CSCW 吗？"
   - "帮我按 CSCW 的期望补强这篇社会计算论文的理论框架和方法说明"
+examples_ar:
+  - "استخدم مؤتمر CSCW للحوسبة التعاونية لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر CSCW للحوسبة التعاونية على مشروعي الحالي"
 ---
 
 # ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)

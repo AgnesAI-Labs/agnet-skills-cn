@@ -1,5 +1,6 @@
 ---
 name: "implementing-anti-ransomware-group-policy"
+name_ar: "سياسات المجموعة ضد الفدية"
 description: >-
   'Configures Windows Group Policy Objects to block ransomware execution and lateral spread, covering AppLocker rules, Software Restriction Policies, Controlled Folder Access, attack surface reduction rules, and network protection settings. Use when hardening Windows endpoints against ransomware via GPO, configuring AppLocker or Controlled Folder Access, or building endpoint protection policies through Group Policy.'
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - anti
   - ransomware
@@ -17,10 +19,14 @@ examples:
   - Use implementing anti ransomware group policy for this task
   - Help me apply implementing anti ransomware group policy to my current project
 name_zh: "防勒索软件组策略加固"
+description_ar: "يضبط كائنات سياسة المجموعة في Windows لمنع تنفيذ برامج الفدية وانتشارها الجانبي، ويغطي قواعد AppLocker وسياسات تقييد البرامج والوصول المراقب للمجلدات وقواعد تقليل سطح الهجوم وإعدادات حماية الشبكة. استخدمه عند تقوية نقاط نهاية Windows ضد الفدية عبر GPO، أو ضبط AppLocker أو Controlled Folder Access، أو بناء سياسات حماية نقاط النهاية عبر Group Policy."
 description_zh: "配置 Windows 组策略对象（GPO）以阻止勒索软件执行与横向扩散，覆盖 AppLocker 规则、软件限制策略、受控文件夹访问、攻击面减少（ASR）规则和网络保护设置。"
 examples_zh:
   - "用 GPO 配置 AppLocker 和受控文件夹访问，阻止用户目录下的可执行文件运行并保护共享盘"
   - "给域环境部署 ASR 规则和网络保护策略，封掉勒索软件常用的 RDP、SMB、WMI 传播路径"
+examples_ar:
+  - "استخدم سياسات المجموعة ضد الفدية لهذه المهمة"
+  - "ساعدني في تطبيق سياسات المجموعة ضد الفدية على مشروعي الحالي"
 ---
 
 # Implementing Anti-Ransomware Group Policy

@@ -1,5 +1,6 @@
 ---
 name: "performing-endpoint-forensics-investigation"
+name_ar: "تحقيق الأدلة الجنائية للطرفية"
 description: >-
   'Performs digital forensics investigation on compromised endpoints including memory acquisition, disk imaging, artifact analysis, and timeline reconstruction. Use when investigating security incidents, collecting evidence for legal proceedings, or analyzing endpoint compromise scope. Activates for requests involving endpoint forensics, memory analysis, disk forensics, or incident investigation. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - endpoint
   - forensics
@@ -16,10 +18,14 @@ examples:
   - Use performing endpoint forensics investigation for this task
   - Help me apply performing endpoint forensics investigation to my current project
 name_zh: "终端取证调查"
+description_ar: "ينفّذ تحقيقًا جنائيًا رقميًا على الأجهزة الطرفية المخترقة بما فيه اقتناء الذاكرة وتصوير القرص وتحليل الآثار وإعادة بناء الخط الزمني. استخدمه عند التحقيق في حوادث أمنية، أو جمع الأدلة لإجراءات قانونية، أو تحليل نطاق اختراق الطرفية. يُفعَّل للطلبات المتعلقة بالأدلة الجنائية للطرفية، أو تحليل الذاكرة، أو الأدلة الجنائية للقرص، أو التحقيق في الحوادث."
 description_zh: "对受感染终端开展内存采集、磁盘镜像、痕迹分析和时间线重建，使用 Volatility 3、KAPE、Autopsy、Zimmerman 工具提取 prefetch、shimcache 等制品，用于事件调查、法务取证与影响面评估。"
 examples_zh:
   - "这台被入侵的终端需要做完整取证，帮我采集内存和磁盘镜像并重建攻击时间线"
   - "用 KAPE 收集终端的执行痕迹，分析攻击者横向移动的路径"
+examples_ar:
+  - "استخدم تحقيق الأدلة الجنائية للطرفية لهذه المهمة"
+  - "ساعدني في تطبيق تحقيق الأدلة الجنائية للطرفية على مشروعي الحالي"
 ---
 # Performing Endpoint Forensics Investigation
 

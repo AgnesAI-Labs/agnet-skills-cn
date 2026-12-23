@@ -1,5 +1,6 @@
 ---
 name: "restud-replication-package"
+name_ar: "REStud — حزمة التكرار"
 description: >-
   Use when assembling the data and code deposit for an accepted empirical The Review of Economic Studies (REStud) manuscript, writing the README, or auditing reproducibility before the journal's Data Editor runs the pre-publication reproducibility check. Builds a deposit-ready package; does not run the analysis. Verify the current REStud/OUP data policy on the official page.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use restud replication package for this task
   - Help me apply restud replication package to my current project
 name_zh: "《The Review of Economic Studies》复现包"
+description_ar: "يُستخدم عند تجميع إيداع البيانات والكود لمخطوطة تجريبية مقبولة في The Review of Economic Studies (REStud)، أو كتابة README، أو تدقيق قابلية التكرار قبل فحص النشر المسبق الذي يجريه محرر البيانات في المجلة. يبني حزمة جاهزة للإيداع؛ ولا يجري التحليل. تحقق من سياسة بيانات REStud/OUP الحالية على الصفحة الرسمية."
 description_zh: "为已接收的《The Review of Economic Studies》（REStud）实证论文整理数据与代码存档并编写 README，在数据编辑执行出版前可复现性检查之前自查漏洞：按 AEA 数据与代码可用性标准（DCAS）组织材料并确保代码可运行。只打包，不重跑分析。"
 examples_zh:
   - "论文有条件录用，帮我在 REStud 数据编辑做可复现性检查前把 README 和代码包整理好"
   - "REStud 按 AEA 数据标准检查，我的复现包还缺什么？"
+examples_ar:
+  - "استخدم REStud — حزمة التكرار لهذه المهمة"
+  - "ساعدني في تطبيق REStud — حزمة التكرار على مشروعي الحالي"
 ---
 
 # REStud Replication Package (restud-replication-package)

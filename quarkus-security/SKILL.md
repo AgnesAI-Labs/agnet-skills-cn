@@ -1,17 +1,23 @@
 ---
 name: quarkus-security
+name_ar: "أمان Quarkus"
 name_zh: "Quarkus 安全加固"
+description_ar: "أفضل ممارسات الأمان في Quarkus للمصادقة والتخويل، وJWT/OIDC، وRBAC، والتحقق من المدخلات، وCSRF، وإدارة الأسرار، وأمان التبعيات."
 description: Buenas prácticas de seguridad en Quarkus para autenticación, autorización, JWT/OIDC, RBAC, validación de entrada, CSRF, gestión de secretos y seguridad de dependencias.
 description_zh: "Quarkus 安全最佳实践：认证授权、JWT/OIDC、RBAC、输入校验、CSRF、密钥管理与依赖安全。给 Quarkus 应用做安全时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add OIDC authentication to this service"
   - "Review our RBAC configuration"
 examples_zh:
   - "给这个服务接上 OIDC 认证"
   - "检查一下我们的 RBAC 配置"
+examples_ar:
+  - "أضف مصادقة OIDC إلى هذه الخدمة"
+  - "راجع إعدادات RBAC لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

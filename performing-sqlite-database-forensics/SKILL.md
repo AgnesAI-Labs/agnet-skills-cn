@@ -1,5 +1,6 @@
 ---
 name: "performing-sqlite-database-forensics"
+name_ar: "الأدلة الجنائية لقواعد SQLite"
 description: >-
   Performs forensic analysis of SQLite databases by examining B-tree page structures, recovering deleted records from freelist pages and Write-Ahead Log (WAL) files, decoding encoded timestamps, and extracting evidence from browser history, messaging apps, and mobile device databases. Use when recovering deleted or unallocated data from a SQLite database during digital forensics or mobile/browser evidence analysis.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - sqlite
   - database
@@ -16,10 +18,14 @@ examples:
   - Use performing sqlite database forensics for this task
   - Help me apply performing sqlite database forensics to my current project
 name_zh: "SQLite 数据库取证"
+description_ar: "ينفّذ تحليلًا جنائيًا لقواعد بيانات SQLite بفحص بنى صفحات B-tree، واستعادة السجلات المحذوفة من صفحات freelist وملفات Write-Ahead Log (WAL)، وفك ترميز الطوابع الزمنية المشفرة، واستخراج الأدلة من سجل المتصفح وتطبيقات المراسلة وقواعد بيانات الأجهزة المحمولة. استخدمه عند استعادة بيانات محذوفة أو غير مخصصة من قاعدة SQLite أثناء الأدلة الجنائية الرقمية أو تحليل أدلة الجوال/المتصفح."
 description_zh: "解析 SQLite 的 B-tree 页结构，从 freelist 页和 WAL 文件中恢复已删除记录，解码各应用的时间戳格式，提取浏览器历史、聊天记录和移动设备数据库中的证据。"
 examples_zh:
   - "从浏览器的 History 数据库里恢复已删除的访问记录和下载痕迹"
   - "分析这个聊天应用的 SQLite 数据库，从 WAL 和 freelist 页恢复删除的聊天记录"
+examples_ar:
+  - "استخدم الأدلة الجنائية لقواعد SQLite لهذه المهمة"
+  - "ساعدني في تطبيق الأدلة الجنائية لقواعد SQLite على مشروعي الحالي"
 ---
 
 # Performing SQLite Database Forensics

@@ -1,5 +1,6 @@
 ---
 name: soc2-audit-prep
+name_ar: "التحضير لتدقيق SOC 2"
 description: >-
   Use for /compliance-os:soc2-audit-prep, or before or during a SOC 2 Type II
   observation period.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - soc2
   - audit
@@ -17,11 +19,15 @@ examples:
   - Use soc2 audit prep for this task
   - Help me apply soc2 audit prep to my current project
 name_zh: "SOC 2 审计准备"
+description_ar: "استخدمه لأجل /compliance-os:soc2-audit-prep، أو قبل فترة مراقبة SOC 2 Type II أو أثناءها."
 description_zh: >-
   在 SOC 2 Type II 观察期开始前或进行中，围绕审计范围、控制周期、变更管理证据、异常日志、样本证据和 ISO 27001 对照等六个关键问题做审计准备。
 examples_zh:
   - "我们的 SOC 2 Type II 观察期还有三个月开始，先帮我过一遍六个问题"
   - "观察期中期控制措施有变更，帮我整理变更管理证据清单"
+examples_ar:
+  - "استخدم التحضير لتدقيق SOC 2 لهذه المهمة"
+  - "ساعدني في تطبيق التحضير لتدقيق SOC 2 على مشروعي الحالي"
 ---
 
 # /compliance-os:soc2-audit-prep — SOC 2 Type II Forcing Questions

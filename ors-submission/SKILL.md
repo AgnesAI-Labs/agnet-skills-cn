@@ -1,5 +1,6 @@
 ---
 name: "ors-submission"
+name_ar: "الإرسال إلى ORS"
 description: >-
   Use when running the final pre-submission preflight for an Operations Research (OR) manuscript — INFORMS Author Portal/ScholarOne, area selection, recommending Associate Editors and reviewers, soft double-anonymous anonymization, the mandatory contribution statement, page-tier limits, and the code/data deposit plan. Checks readiness to submit; it does not handle the post-decision response (ors-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use ors submission for this task
   - Help me apply ors submission to my current project
 name_zh: "《Operations Research》投稿检查"
+description_ar: "استخدمه عند إجراء الفحص المسبق النهائي قبل الإرسال إلى Operations Research (OR) — بوابة المؤلفين في INFORMS/ScholarOne، واختيار القسم، وترشيح المحررين المشاركين والمراجعين، وإخفاء الهوية شبه المزدوج، وبيان المساهمة الإلزامي، وحدود فئات الصفحات، وخطة إيداع الشيفرة/البيانات. يفحص الجاهزية للإرسال؛ ولا يتعامل مع الرد بعد القرار (ors-rebuttal)."
 description_zh: "《Operations Research》投稿前最终检查：INFORMS Author Portal/ScholarOne 操作、领域选择、推荐副编辑与审稿人、软双盲匿名、强制贡献声明、页数档位限制以及代码数据披露计划。"
 examples_zh:
   - "这周就要投 Operations Research，帮我按投稿系统要求做一遍完整预检"
   - "检查我的 OR 稿件匿名、贡献声明、页数和代码数据披露是否都齐了"
+examples_ar:
+  - "استخدم الإرسال إلى ORS لهذه المهمة"
+  - "ساعدني في تطبيق الإرسال إلى ORS على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (ors-submission)

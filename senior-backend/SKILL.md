@@ -1,5 +1,6 @@
 ---
 name: senior-backend
+name_ar: "مهندس الخلفية الأول"
 description: >-
   Build and fix backend services: REST or GraphQL APIs, auth, microservices,
   PostgreSQL queries, migrations and load tests. Use whenever the user's API is
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - senior
   - backend
@@ -18,11 +20,15 @@ examples:
   - Use senior backend for this task
   - Help me apply senior backend to my current project
 name_zh: "资深后端工程师"
+description_ar: "يبني خدمات الخلفية ويصلحها: واجهات REST أو GraphQL، والمصادقة، والخدمات المصغرة، واستعلامات PostgreSQL، والترحيلات، واختبارات التحميل. يُستخدم كلما كانت API بطيئة أو معطلة، أو احتاجت إضافة تسجيل دخول أو مصادقة، أو تغيير مخطط، أو إنشاء نقطة نهاية أو خدمة جديدة."
 description_zh: >-
   构建和修复后端服务，覆盖 REST/GraphQL API、认证、微服务、PostgreSQL 查询优化与迁移、接口负载测试以及服务脚手架生成。
 examples_zh:
   - "帮我用 Express 搭一个带 JWT 认证和参数校验的用户服务接口"
   - "这个订单查询接口很慢，帮我分析并优化 PostgreSQL 查询和索引"
+examples_ar:
+  - "استخدم مهندس الخلفية الأول لهذه المهمة"
+  - "ساعدني في تطبيق مهندس الخلفية الأول على مشروعي الحالي"
 ---
 
 # Senior Backend Engineer

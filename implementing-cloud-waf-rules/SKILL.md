@@ -1,5 +1,6 @@
 ---
 name: "implementing-cloud-waf-rules"
+name_ar: "تنفيذ قواعد WAF السحابية"
 description: >-
   'Deploys and tunes Web Application Firewall rules on AWS WAF, Azure WAF, and Cloudflare, covering managed rule sets, custom business-logic rules, rate limiting, bot management, and false-positive reduction. Use when deploying new apps behind a cloud WAF, when pentests reveal injection/XSS flaws, when facing bot or credential-stuffing traffic, or when compliance (e.g. PCI-DSS) mandates a WAF. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - waf
@@ -16,10 +18,14 @@ examples:
   - Use implementing cloud waf rules for this task
   - Help me apply implementing cloud waf rules to my current project
 name_zh: "云 WAF 规则配置"
+description_ar: "ينشر ويضبط قواعد Web Application Firewall على AWS WAF وAzure WAF وCloudflare، بما يشمل مجموعات القواعد المُدارة وقواعد منطق الأعمال المخصصة وتحديد المعدل وإدارة البوتات وتقليل الإيجابيات الكاذبة. استخدمه عند نشر تطبيقات جديدة خلف WAF سحابي، أو عندما يكشف اختبار الاختراق عن ثغرات حقن/XSS، أو عند مواجهة حركة بوتات أو حشو بيانات اعتماد، أو عندما يفرض الامتثال (مثل PCI-DSS) استخدام WAF."
 description_zh: "在 AWS WAF、Azure WAF 和 Cloudflare 上部署并调优 Web 应用防火墙规则，涵盖托管规则集、自定义业务逻辑规则、速率限制、Bot 管理和误报压降，适合新应用上线、渗透发现注入或 XSS 后加固以及 PCI-DSS 合规场景。"
 examples_zh:
   - "给刚上线的订单 API 配一套 AWS WAF 托管规则加限速，并尽量减少误报"
   - "渗透测试报了 SQL 注入，帮我在 Cloudflare 上补一条自定义 WAF 规则"
+examples_ar:
+  - "استخدم تنفيذ قواعد WAF السحابية لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ قواعد WAF السحابية على مشروعي الحالي"
 ---
 
 # Implementing Cloud WAF Rules

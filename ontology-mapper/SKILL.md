@@ -1,5 +1,6 @@
 ---
 name: ontology-mapper
+name_ar: "مُخطّط الأنطولوجيا"
 description: >-
   Map materials science terms, crystal structures, and sample descriptions to
   standardized ontology classes and properties — resolve natural-language
@@ -18,6 +19,7 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ontology
   - mapper
@@ -25,11 +27,15 @@ examples:
   - Use ontology mapper for this task
   - Help me apply ontology mapper to my current project
 name_zh: "材料本体映射"
+description_ar: "اربط مصطلحات علوم المواد والبنى البلورية وأوصاف العينات بفئات وخصائص أنطولوجيا معيارية — حلّل المفاهيم باللغة الطبيعية إلى مدخلات أنطولوجيا بدرجات ثقة، وترجم أنواع الشبكات Bravais والمجموعات الفضائية وثوابت الشبكة إلى تعليقات متوافقة مع الأنطولوجيا، وأنتج بيانات وصفية كاملة للعينات من أوصاف مهيكلة. يدعم أي أنطولوجيا في ontology_registry.json (CMSO، ASMO، إلخ). استخدمه عند وسم مدخلات المحاكاة ببيانات وصفية متوافقة مع FAIR، أو ترجمة «BCC iron» أو «FCC copper» إلى مصطلحات أنطولوجيا رسمية، أو إعداد أوصاف عينات قابلة للقراءة آليًا، أو الربط بين مفردات المختبر ومفردات الأنطولوجيا، حتى لو قال المستخدم فقط «ما مصطلحات CMSO التي تصف مادتي» أو «وسّم هذه العينة لي»."
 description_zh: >-
   将材料科学术语、晶体结构和样品描述映射到标准本体类与属性，翻译布拉维格子、空间群和晶格常数并给出置信度，支持 CMSO、ASMO 等注册本体。
 examples_zh:
   - "帮我把 FCC copper 这个描述映射成 CMSO 的本体类与属性标注。"
   - "根据这个样品的晶格常数和空间群，生成一份机器可读的样品元数据。"
+examples_ar:
+  - "استخدم مُخطّط الأنطولوجيا لهذه المهمة"
+  - "ساعدني في تطبيق مُخطّط الأنطولوجيا على مشروعي الحالي"
 ---
 
 # Ontology Mapper

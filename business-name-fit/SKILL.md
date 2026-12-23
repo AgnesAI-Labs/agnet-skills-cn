@@ -1,5 +1,6 @@
 ---
 name: business-name-fit
+name_ar: "ملاءمة اسم العمل"
 description: >-
   Use when naming a company, brand or product, or checking whether a name works
   abroad, before committing to one. Tests a culturally rooted name for
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - business
   - name
@@ -19,11 +21,15 @@ examples:
   - Use business name fit for this task
   - Help me apply business name fit to my current project
 name_zh: "品牌命名跨文化适配"
+description_ar: "تُستخدم عند تسمية شركة أو علامة تجارية أو منتج، أو فحص ما إذا كان الاسم يعمل في الخارج، قبل الالتزام به. تختبر اسمًا متجذرًا ثقافيًا من حيث اللفظ والمعاني السيئة والثقة في كل سوق مستهدف، وتقترح بدائل."
 description_zh: >-
   为公司、品牌或产品命名，或在定名之前检查现有名称在目标市场是否合适，从发音、歧义、不良含义和信任度等角度做跨文化校验，并给出替代名称建议。
 examples_zh:
   - "我想给出口欧洲的茶饮品牌起名，帮我检查几个候选名在当地有没有不好的含义"
   - "我们已有的品牌名要在日本推广，帮我评估发音和接受度并给替代方案"
+examples_ar:
+  - "استخدم ملاءمة اسم العمل لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة اسم العمل على مشروعي الحالي"
 ---
 
 # Business Name Fit

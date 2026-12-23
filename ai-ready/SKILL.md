@@ -1,17 +1,23 @@
 ---
 name: ai-ready
+name_ar: "تهيئة المستودع للذكاء الاصطناعي"
 name_zh: "仓库 AI 就绪化"
+description_ar: "يجعل أي مستودع جاهزًا للذكاء الاصطناعي — يحلل قاعدة شيفرتك ويولّد AGENTS.md وcopilot-instructions.md وسير عمل CI وقوالب القضايا والمزيد. يستخرج أنماط مراجعة PR وينشئ ملفات مخصصة لمكدسك. استخدم هذه المهارة عندما يطلب المستخدم «make this repo ai-ready» أو «set up AI config» أو «prepare this repo for AI contributions»."
 description: "Make any repo AI-ready — analyzes your codebase and generates AGENTS.md, copilot-instructions.md, CI workflows, issue templates, and more. Mines your PR review patterns and creates files customized to your stack. USE THIS SKILL when the user asks to \"make this repo ai-ready\", \"set up AI config\", or \"prepare this repo for AI contributions\"."
 description_zh: "分析代码库并生成 AGENTS.md、copilot-instructions.md、CI 工作流、issue 模板等，让仓库做好接收 AI 贡献的准备，还会挖掘 PR 评审模式定制输出。当被要求把仓库变成 AI 友好时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Make this repo ai-ready"
   - "Set up AI config for this project"
 examples_zh:
   - "把这个仓库变成 AI 就绪"
   - "给这个项目配置 AI 协作文件"
+examples_ar:
+  - "اجعل هذا المستودع جاهزًا للذكاء الاصطناعي"
+  - "أعدّ إعدادات الذكاء الاصطناعي لهذا المشروع"
 author: GitHub
 version: 1.0.0
 tags:

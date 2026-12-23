@@ -1,5 +1,6 @@
 ---
 name: "journal-of-financial-markets"
+name_ar: "دليل التقديم إلى مجلة الأسواق المالية (JFM)"
 description: >-
   Use when targeting Journal of Financial Markets (JFM) or deciding whether a market-microstructure / trading manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - financial
@@ -16,10 +18,14 @@ examples:
   - Use journal of financial markets for this task
   - Help me apply journal of financial markets to my current project
 name_zh: "《Journal of Financial Markets》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الأسواق المالية (JFM) أو عند تحديد ما إذا كانت مخطوطة في البنية الدقيقة للأسواق أو التداول تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "针对市场微观结构与交易研究，评估稿件是否契合 Journal of Financial Markets（JFM）对流动性、价格发现、市场设计、订单流和高频动态的要求，并提供该刊的定位说明、写作风格与投稿前复核清单。"
 examples_zh:
   - "这篇订单流与价格发现的微观结构稿能投 JFM 吗？"
   - "按 Journal of Financial Markets 的要求核对引用和投稿材料"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة الأسواق المالية (JFM) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة الأسواق المالية (JFM) على مشروعي الحالي"
 ---
 
 # Journal of Financial Markets (journal-of-financial-markets)

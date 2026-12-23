@@ -1,5 +1,6 @@
 ---
 name: "icse-review-process"
+name_ar: "عملية مراجعة ICSE"
 description: >-
   Use when reasoning about how an ICSE research-track submission is evaluated, covering double-anonymous PC review, the five posted criteria, early rejection, reciprocal reviewing, the Accept / Major Revision / Reject decision model, the revision-and-final-decision timeline, and what recent ICSE acceptance statistics imply for strategy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - review
@@ -16,10 +18,14 @@ examples:
   - Use icse review process for this task
   - Help me apply icse review process to my current project
 name_zh: "ICSE 审稿流程"
+description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم مسار أبحاث ICSE، ويغطي المراجعة المزدوجة المجهولة من اللجنة، والمعايير الخمسة المنشورة، والرفض المبكر، والمراجعة التبادلية، ونموذج القرار Accept / Major Revision / Reject، والجدول الزمني للمراجعة والقرار النهائي، وما تعنيه إحصاءات قبول ICSE الحديثة للاستراتيجية."
 description_zh: "解读 ICSE 研究赛道的评审机制：双匿名程序委员会评审、五项评分标准、提前拒稿、互惠审稿、Accept/Major Revision/Reject 三类决定、修订与最终决定时间线，以及近期录用统计对投稿策略的启示。"
 examples_zh:
   - "ICSE 的 Major Revision 和拒稿有什么区别？被给 Major 之后录用概率大吗"
   - "ICSE 的审稿标准有五项，我的论文在 rigour 上怎么加强"
+examples_ar:
+  - "استخدم عملية مراجعة ICSE لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ICSE على مشروعي الحالي"
 ---
 
 # ICSE Review Process

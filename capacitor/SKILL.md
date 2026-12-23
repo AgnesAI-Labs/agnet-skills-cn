@@ -1,5 +1,6 @@
 ---
 name: capacitor
+name_ar: "Capacitor"
 description: >-
   Capacitor is a runtime that packages a web app as a native iOS and Android app
   and exposes native device APIs to JavaScript. Use when someone asks to
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - mobile
   - capacitor
@@ -23,11 +25,15 @@ examples:
   - Use capacitor for this task
   - Help me apply capacitor to my current project
 name_zh: "Capacitor 混合移动应用"
+description_ar: "Capacitor بيئة تشغيل تغلّف تطبيق ويب كتطبيق iOS وAndroid أصلي وتعرّض واجهات الجهاز الأصلية لـ JavaScript. تُستخدم عندما يطلب أحدهم «convert my website to a mobile app» أو «Capacitor» أو «web to native app» أو «access camera from JavaScript» أو «deploy web app to App Store» أو «hybrid mobile app» أو «Ionic Capacitor». تغطي الوصول إلى API الأصلية ونظام الإضافات وجسر web-to-native والنشر في متاجر التطبيقات."
 description_zh: >-
   Capacitor 可将 Web 应用打包成原生 iOS 和 Android 应用，并向 JavaScript 暴露相机、文件系统、推送、生物识别等原生 API，支持插件体系和应用商店发布，适用于把现有网页应用转成移动端。
 examples_zh:
   - "把这个 React 网站用 Capacitor 打包成 iOS 和 Android 应用"
   - "在 Capacitor 项目里接入相机插件，实现拍照上传功能"
+examples_ar:
+  - "استخدم Capacitor لهذه المهمة"
+  - "ساعدني في تطبيق Capacitor على مشروعي الحالي"
 ---
 
 # Capacitor

@@ -1,5 +1,6 @@
 ---
 name: "icde-artifact-evaluation"
+name_ar: "تقييم مواد ICDE"
 description: >-
   Use when packaging IEEE ICDE code, data, workload generators, and logs as supplemental material whose availability reviewers score, and for any post-acceptance reproducibility or badge process the edition runs. Covers what a builder-heavy committee inspects first, making a data-systems benchmark turnkey, and single-blind packaging.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use icde artifact evaluation for this task
   - Help me apply icde artifact evaluation to my current project
 name_zh: "ICDE 产物评估"
+description_ar: "استخدمه عند تعبئة كود IEEE ICDE والبيانات ومولّدات أحمال العمل والسجلات كمادة تكميلية يُقيّم المراجعون توفرها، ولأي عملية قابلية استنساخ أو شارات بعد القبول تشغّلها الطبعة. يغطي ما تفحصه لجنة كثيفة البنّائين أولًا، وجعل معيار أنظمة البيانات جاهزًا للتشغيل، والتعبئة أحادية التعمية."
 description_zh: "把 ICDE 论文的代码、数据、工作负载生成器和日志整理成补充材料，供审稿人评估其可获得性：ICDE 在评审中会考虑补充材料的可用性，Experiment、Analysis、Benchmark 论文必须提供全部产物，需要让数据系统基准开箱即用并符合单盲要求。"
 examples_zh:
   - "我的 ICDE 基准论文需要提交哪些 artifact 才能满足评审要求？"
   - "帮我把工作负载生成器和实验日志整理成审稿人能直接运行的补充包"
+examples_ar:
+  - "استخدم تقييم مواد ICDE لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد ICDE على مشروعي الحالي"
 ---
 
 # ICDE Artifact Evaluation

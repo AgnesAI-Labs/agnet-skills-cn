@@ -1,5 +1,6 @@
 ---
 name: espresso-skill
+name_ar: "أدوات اختبار Espresso لواجهة أندرويد"
 description: >-
   Generates Espresso UI tests for Android apps in Kotlin or Java. Espresso runs
   inside the app process for fast, reliable UI testing. Supports local and
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - espresso
   - skill
@@ -20,11 +22,15 @@ examples:
   - Use espresso skill for this task
   - Help me apply espresso skill to my current project
 name_zh: "Espresso Android UI 测试"
+description_ar: "يولّد اختبارات واجهة Espresso لتطبيقات Android بلغة Kotlin أو Java. تعمل Espresso داخل عملية التطبيق لاختبارات واجهة سريعة وموثوقة. يدعم الأجهزة الحقيقية المحلية والسحابية عبر TestMu AI. استخدمه عندما يذكر المستخدم «Espresso» أو «onView» أو «ViewMatchers» أو «Android UI test» أو «instrumentation test». يُفعَّل عند: «Espresso»، «onView»، «ViewMatchers»، «Android UI test»، «instrumentation»، «TestMu»."
 description_zh: >-
   为 Android 应用生成 Kotlin 或 Java 的 Espresso UI 测试，覆盖 ViewMatchers、ViewActions、异步等待及本地与 TestMu AI 云真机执行。
 examples_zh:
   - "给登录页写一个 Espresso 测试，输入账号密码后验证跳转到首页"
   - "帮我排查这个 Espresso 用例偶发失败，加个 IdlingResource 等网络请求完成"
+examples_ar:
+  - "استخدم أدوات اختبار Espresso لواجهة أندرويد لهذه المهمة"
+  - "ساعدني في تطبيق أدوات اختبار Espresso لواجهة أندرويد على مشروعي الحالي"
 ---
 
 # Espresso Automation Skill

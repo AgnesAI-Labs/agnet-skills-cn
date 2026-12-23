@@ -1,17 +1,23 @@
 ---
 name: github
+name_ar: "واجهة GitHub CLI"
 name_zh: "GitHub CLI"
+description_ar: "GitHub CLI للقضايا وطلبات السحب وسجلات CI/الفحص والتعليقات والمراجعات والإصدارات والمستودعات واستعلامات gh api."
 description: GitHub CLI for issues, PRs, CI/check logs, comments, reviews, releases, repos, and gh api queries.
 description_zh: "用 gh CLI 操作 GitHub：issue、PR、CI 日志、评论、评审、release、仓库与 gh api 查询；本地提交/分支/推送仍用 git。需要命令行操作 GitHub 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Open a PR from this branch"
   - "Show the failing CI check logs"
 examples_zh:
   - "从这个分支开一个 PR"
   - "看一下失败的 CI 日志"
+examples_ar:
+  - "افتح طلب سحب من هذا الفرع"
+  - "اعرض سجلات فحص CI الفاشلة"
 author: OpenClaw
 version: 1.0.0
 tags:

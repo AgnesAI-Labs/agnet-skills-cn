@@ -1,5 +1,6 @@
 ---
 name: shap
+name_ar: "SHAP"
 description: >-
   Explain and audit machine-learning predictions with SHAP. Use for selecting
   SHAP explainers and maskers, computing and validating feature attributions,
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - shap
 examples:
   - Use shap for this task
   - Help me apply shap to my current project
 name_zh: "SHAP 模型可解释性"
+description_ar: "شرح وتدقيق تنبؤات تعلّم الآلة باستخدام SHAP. استخدمه لاختيار مفسّرات SHAP وأقنعة التفسير، وحساب إسنادات السمات والتحقق منها، والتعامل مع تفسيرات متعددة المخرجات، وإنتاج تصوّرات SHAP محلية أو عالمية."
 description_zh: >-
   用 SHAP 解释和审计机器学习模型预测：选择解释器与 masker、计算并校验特征归因、处理多输出模型，以及生成局部和全局可视化结果。
 examples_zh:
   - "用 SHAP 解释这个 XGBoost 模型的特征重要性并画出摘要图"
   - "分析一下信贷模型对不同人群的 SHAP 归因是否公平"
+examples_ar:
+  - "استخدم SHAP لهذه المهمة"
+  - "ساعدني في تطبيق SHAP على مشروعي الحالي"
 ---
 
 # SHAP

@@ -1,5 +1,6 @@
 ---
 name: "cn-sport-journal-workflow"
+name_ar: "سير عمل مجلات الرياضة الصينية"
 description: >-
   Use when deciding which Chinese sport-science (体育学) journal skill to invoke next, comparing fit across the 12 CSSCI sport-science source journals (《体育科学》《中国体育科技》, the Beijing/Shanghai/Chengdu/Wuhan/Xi'an/Shenyang/Tianjin sport-university journals, 《体育学刊》《体育学研究》《体育与科学》), or routing a sport-science manuscript before venue-specific rewriting. Also use to redirect manuscripts that only use sport as a case back to econ/management or clinical venues.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cn
   - sport
@@ -17,10 +19,14 @@ examples:
   - Use cn sport journal workflow for this task
   - Help me apply cn sport journal workflow to my current project
 name_zh: "中文体育学期刊工作流"
+description_ar: "تُستخدم عند تقرير أي مهارة مجلة صينية لعلوم الرياضة (体育学) تستدعيها تاليًا، أو مقارنة الملاءمة عبر 12 مجلة مصدرية لعلوم الرياضة في CSSCI (《体育科学》《中国体育科技》，ومجلات جامعات بكين/شنغهاي/تشنغدو/ووهان/شيآن/شنيانغ/تيانجين، و《体育学刊》《体育学研究》《体育与科学》)، أو توجيه مخطوطة رياضية قبل إعادة الكتابة الخاصة بالجهة. تُستخدم أيضًا لإعادة توجيه المخطوطات التي تتخذ الرياضة حالة فقط إلى جهات الاقتصاد/الإدارة أو الجهات السريرية."
 description_zh: "中文体育学期刊的投稿路由：先判断稿件的子学科、自然科学或人文社科方法形态和问题层级，在 12 本 CSSCI 体育学期刊之间比较契合度，并把只是拿体育当案例的稿件转回经管或临床期刊。"
 examples_zh:
   - "我的运动生理实验论文适合投哪本中文体育学期刊？帮我做期刊匹配"
   - "这篇用体育案例研究区域经济的稿子该投体育刊还是经管刊？帮我判断"
+examples_ar:
+  - "استخدم سير عمل مجلات الرياضة الصينية لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل مجلات الرياضة الصينية على مشروعي الحالي"
 ---
 
 # 中文体育学期刊工作流（cn-sport-journal-workflow）

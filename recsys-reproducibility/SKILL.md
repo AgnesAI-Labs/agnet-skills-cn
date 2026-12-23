@@ -1,5 +1,6 @@
 ---
 name: "recsys-reproducibility"
+name_ar: "قابلية تكرار RecSys"
 description: >-
   Use when strengthening the reproducibility of an ACM RecSys paper or preparing a RecSys Reproducibility Track submission — pinning dataset versions and splits, tuning baselines under an equal budget, reporting seeds and variance, avoiding sampled-metric distortion, and structuring a reproduction study with honest divergence analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use recsys reproducibility for this task
   - Help me apply recsys reproducibility to my current project
 name_zh: "ACM RecSys 可复现性"
+description_ar: "استخدمه عند تعزيز قابلية تكرار ورقة ACM RecSys أو تحضير تقديم لمسار RecSys Reproducibility — تثبيت إصدارات مجموعات البيانات والتقسيمات، وضبط خطوط الأساس بميزانية متساوية، والإبلاغ عن البدايات العشوائية والتباين، وتجنب تشويه المقاييس المُعيّنة، وبناء دراسة إعادة إنتاج مع تحليل صادق للتباينات."
 description_zh: "提升 ACM RecSys 论文可复现性或准备其 Reproducibility Track 投稿：锁定数据集版本与划分、在等预算下调优基线、报告随机种子和方差、避免采样指标失真，并帮助按“复现、反驳或重新界定”的思路组织复现研究及诚实的分歧分析。"
 examples_zh:
   - "我想投 RecSys Reproducibility Track，帮我规划复现研究的设计和分歧分析"
   - "审稿人怀疑我的 MovieLens 结果可复现，帮我检查数据版本、划分和随机种子"
+examples_ar:
+  - "استخدم قابلية تكرار RecSys لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار RecSys على مشروعي الحالي"
 ---
 
 # RecSys Reproducibility

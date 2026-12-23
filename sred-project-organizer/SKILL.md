@@ -1,17 +1,23 @@
 ---
 name: sred-project-organizer
+name_ar: "منظّم مشاريع SRED"
 name_zh: "SRED 项目整理"
+description_ar: "خذ قائمة مشاريع ووثائقها ذات الصلة، ونظّمها بتنسيق SRED للتقديم."
 description: Take a list of projects and their related documentation, and organize them into the SRED format for submission.
 description_zh: "把过去一年的项目清单与文档整理成 SRED 提交要求的格式并附佐证，输出 Notion 文档。准备 SRED 申报时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Organize our projects into the SRED format"
   - "Prepare the evidence for the SRED submission"
 examples_zh:
   - "把我们的项目整理成 SRED 格式"
   - "为 SRED 申报准备佐证材料"
+examples_ar:
+  - "نظّم مشاريعنا بتنسيق SRED"
+  - "جهّز الأدلة لتقديم SRED"
 author: Sentry
 version: 1.0.0
 tags:

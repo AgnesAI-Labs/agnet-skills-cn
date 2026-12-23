@@ -1,5 +1,6 @@
 ---
 name: statistical-analysis
+name_ar: "التحليل الإحصائي"
 description: >-
   Guided statistical analysis for research data - test selection, assumption
   checking, effect sizes, power analysis, Bayesian alternatives, and
@@ -15,6 +16,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - statistical
   - analysis
@@ -22,11 +24,15 @@ examples:
   - Use statistical analysis for this task
   - Help me apply statistical analysis to my current project
 name_zh: "科研统计分析"
+description_ar: "تحليل إحصائي موجّه لبيانات البحث — اختيار الاختبار، وفحص الافتراضات، وأحجام الأثر، وتحليل القوة، والبدائل البايزية، والإبلاغ بصيغة APA. استخدمه كلما أراد المستخدم مقارنة مجموعات، أو اختبار فرضية، أو تحليل بيانات تجريبية أو مسحية، أو فحص الافتراضات الإحصائية، أو حساب أحجام العينات المطلوبة، أو كتابة النتائج — حتى لو لم يسمِّ اختبارًا محددًا. يغطي اختبارات t وANOVA وكاي المربع والارتباط والانحدار والمناهج اللامعلمية والبايزية. لواجهات النماذج منخفضة المستوى انظر مهارتي statsmodels وpymc."
 description_zh: >-
   面向研究数据的统计分析指导，涵盖检验方法选择、前提假设检查、效应量与功效分析、贝叶斯替代方案和 APA 格式报告，支持 t 检验、方差分析、卡方、相关与回归等方法。
 examples_zh:
   - "帮我比较两组实验数据有没有显著差异，并检查前提假设"
   - "这批问卷数据该用哪种统计检验，结果怎么写 APA 格式报告"
+examples_ar:
+  - "استخدم التحليل الإحصائي لهذه المهمة"
+  - "ساعدني في تطبيق التحليل الإحصائي على مشروعي الحالي"
 ---
 
 # Statistical Analysis

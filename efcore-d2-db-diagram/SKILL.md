@@ -1,17 +1,23 @@
 ---
 name: efcore-d2-db-diagram
+name_ar: "مخططات D2 لـ EF Core"
 name_zh: "EF Core ER 图生成"
+description_ar: "ولّد مخططات قاعدة بيانات D2 من نماذج Entity Framework Core. استخدمها لـ: مخطط قاعدة بيانات EF Core، وERD لـ Entity Framework Core، ومخطط DbContext، ومخطط علاقات كيانات C#، وتصور مخطط PostgreSQL، وتوليد ملف .d2 من كيانات EF Core، ومخطط خرائط Fluent API، ومخطط قاعدة بيانات قائم على الترحيلات، وعلاقات الجداول، والأنواع المملوكة، وجداول الوصل متعدد-إلى-متعدد، والفهارس والقيود. لا تستخدمها لـ: تنقيح وقت التشغيل، أو تنفيذ ترحيلات قاعدة البيانات، أو نشر المخطط، أو ضبط أداء SQL، أو مخططات draw.io."
 description: "Generate D2 database diagrams from Entity Framework Core models. USE FOR: EF Core database diagram, Entity Framework Core ERD, DbContext diagram, C# entity relationship diagram, PostgreSQL schema visualization, generate .d2 file from EF Core entities, Fluent API mapping diagram, migrations-based database diagram, table relationships, owned types, many-to-many join tables, indexes and constraints. DO NOT USE FOR: runtime debugging, database migration execution, schema deployment, SQL performance tuning, or draw.io diagrams."
 description_zh: "从 Entity Framework Core 模型生成 D2 数据库/ER 图：实体关系、Fluent API 映射、基于迁移的表关系、拥有类型与联表。想可视化 EF Core 数据库结构时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Generate an ERD from our DbContext"
   - "Diagram the entity relationships"
 examples_zh:
   - "根据我们的 DbContext 生成 ER 图"
   - "把实体关系画成图"
+examples_ar:
+  - "ولّد ERD من DbContext لدينا"
+  - "ارسم علاقات الكيانات"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,17 +1,23 @@
 ---
 name: labs-graduation
+name_ar: "ترقية ميزات Labs"
 name_zh: "Labs 功能毕业"
+description_ar: "أخرج ميزة من Control UI Labs، إما مفعّلة افتراضياً أو مع بقائها معطّلة افتراضياً. استخدم هذه المهارة عند طلب ترقية ميزة Labs أو تخريجها أو إطلاقها."
 description: Move a feature out of Control UI Labs, either on by default or still off by default. Use when asked to promote, graduate or ship a Labs feature.
 description_zh: "把 Control UI Labs 中的功能转正（默认开启或保持默认关闭）：先由 owner 决定是否离开 Labs、给它安个永久归宿，再移除 Labs 开关。要转正 Labs 功能时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Graduate this Labs feature"
   - "Promote the feature to default-on"
 examples_zh:
   - "把这个 Labs 功能转正"
   - "把这个功能提为默认开启"
+examples_ar:
+  - "رقِّ ميزة Labs هذه"
+  - "رقِّ الميزة لتكون مفعّلة افتراضياً"
 author: OpenClaw
 version: 1.0.0
 tags:

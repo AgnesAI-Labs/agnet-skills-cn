@@ -1,17 +1,23 @@
 ---
 name: azure-eventhub-java
+name_ar: "Azure Event Hubs (Java)"
 name_zh: "Event Hubs Java"
+description_ar: "يبني تطبيقات بث فوري باستخدام Azure Event Hubs SDK لـ Java. يُستخدم عند تنفيذ بث الأحداث أو استيعاب بيانات عالي الإنتاجية أو بناء بنى حدثية."
 description: Build real-time streaming applications with Azure Event Hubs SDK for Java. Use when implementing event streaming, high-throughput data ingestion, or building event-driven architectures.
 description_zh: "用 Azure Event Hubs Java SDK 构建实时流式应用：事件流、高吞吐数据摄入与事件驱动架构。在 Java 中做事件流处理时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Ingest telemetry into Event Hubs in Java"
   - "Consume events with a partitioned consumer"
 examples_zh:
   - "在 Java 里把遥测数据灌进 Event Hubs"
   - "用分区消费者接收事件"
+examples_ar:
+  - "استوعب القياس عن بُعد في Event Hubs في Java"
+  - "استهلك الأحداث بمستهلك مقسّم"
 author: Microsoft
 version: 1.0.0
 tags:

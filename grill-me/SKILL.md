@@ -1,5 +1,6 @@
 ---
 name: grill-me
+name_ar: "استجواب الخطة"
 description: >-
   Interview the user relentlessly about a plan or design until reaching shared
   understanding, resolving each branch of the decision tree. Use when user wants
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - grill
   - me
@@ -17,11 +19,15 @@ examples:
   - Use grill me for this task
   - Help me apply grill me to my current project
 name_zh: "方案深度拷问"
+description_ar: "يقابل المستخدم بأسئلة متواصلة حول خطة أو تصميم حتى يتحقق فهم مشترك، مع حل كل فرع من شجرة القرار. استخدمه عندما يريد المستخدم اختبار خطة بصرامة، أو أن يُستجوب حول تصميمه، أو يذكر «grill me»."
 description_zh: >-
   像面试官一样就方案或设计的每个分支逐一追问，每次只问一个问题并给出推荐答案，直到双方对方案达成一致理解。
 examples_zh:
   - "对我的这个架构方案 grill me，把每个决策分支都问透。"
   - "压力测试一下这个产品设计，逐个指出还没想清楚的地方。"
+examples_ar:
+  - "استخدم استجواب الخطة لهذه المهمة"
+  - "ساعدني في تطبيق استجواب الخطة على مشروعي الحالي"
 ---
 
 # Grill Me

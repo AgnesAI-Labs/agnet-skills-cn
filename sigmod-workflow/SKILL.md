@@ -1,5 +1,6 @@
 ---
 name: "sigmod-workflow"
+name_ar: "سير عمل SIGMOD"
 description: >-
   Use when planning a SIGMOD project calendar under the PACMMOD round system, covering round selection and hopping, backward planning from abstract and paper cutoffs, the feedback and revision windows, embargo-aware contingencies, and coordinating a systems-building team against quarterly deadlines.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use sigmod workflow for this task
   - Help me apply sigmod workflow to my current project
 name_zh: "ACM SIGMOD 项目流程"
+description_ar: "يُستخدم عند تخطيط تقويم مشروع SIGMOD في نظام جولات PACMMOD، ويغطي اختيار الجولة والتنقل بينها، والتخطيط العكسي من مواعيد الملخص والورقة، ونوافذ التغذية الراجعة والمراجعة، والخطط الاحتياطية الواعية بالحظر، وتنسيق فريق بناء الأنظمة مع المواعيد الفصلية."
 description_zh: "在 PACMMOD 轮次体系下规划 SIGMOD 项目日历，涵盖轮次选择与跳轮、从摘要和论文截止倒排、反馈与修改窗口、禁投期应急安排，并协调系统研发团队对齐季度截稿。"
 examples_zh:
   - "帮我按 PACMMOD 轮次规划 SIGMOD 项目的投稿日历"
   - "SIGMOD 从摘要截止到反馈修改和最终版怎么倒排"
+examples_ar:
+  - "استخدم سير عمل SIGMOD لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Workflow

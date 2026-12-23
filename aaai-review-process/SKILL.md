@@ -1,5 +1,6 @@
 ---
 name: "aaai-review-process"
+name_ar: "عملية مراجعة AAAI"
 description: >-
   Use when explaining or planning around AAAI's two-phase review process, Phase 1 rejection risk, Phase 2 additional reviews, AI-assisted review pilot, author feedback, SPC/AC discussion, and final decisions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - review
@@ -16,10 +18,14 @@ examples:
   - Use aaai review process for this task
   - Help me apply aaai review process to my current project
 name_zh: "AAAI 审稿流程"
+description_ar: "يُستخدم عند شرح أو التخطيط حول عملية مراجعة AAAI ذات المرحلتين، ومخاطر الرفض في المرحلة الأولى، والمراجعات الإضافية في المرحلة الثانية، وتجربة المراجعة بمساعدة الذكاء الاصطناعي، وتعليقات المؤلفين، ونقاش SPC/AC، والقرارات النهائية."
 description_zh: "解释并规划 AAAI 的两阶段评审流程：第一阶段的三位审稿人（含一份非决定性的 AI 审稿）、早期拒稿风险、第二阶段的追加评审、作者反馈窗口、SPC/AC 讨论与最终决定，并给出投稿和审稿回复策略。"
 examples_zh:
   - "AAAI 的两阶段评审到底怎么运作，第一阶段被拒的风险主要来自哪里？"
   - "我的论文进了第二阶段，新增的审稿人会看到第一阶段意见吗？"
+examples_ar:
+  - "استخدم عملية مراجعة AAAI لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة AAAI على مشروعي الحالي"
 ---
 
 # AAAI Review Process

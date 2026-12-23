@@ -1,5 +1,6 @@
 ---
 name: "ajs-research-design"
+name_ar: "تصميم البحث AJS"
 description: >-
   Use when defending the research design of an American Journal of Sociology (AJS) manuscript on its own methodological terms — quantitative, comparative-historical, ethnographic, network, or formal. AJS judges each kind of work by the standards of its tradition; the design must support the theoretical claim. Defends the design; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - research
@@ -16,10 +18,14 @@ examples:
   - Use ajs research design for this task
   - Help me apply ajs research design to my current project
 name_zh: "《American Journal of Sociology》研究设计"
+description_ar: "يُستخدم عند الدفاع عن تصميم البحث لمخطوطة American Journal of Sociology (AJS) بمقاييسه المنهجية الخاصة — كمي، أو مقارن-تاريخي، أو إثنوغرافي، أو شبكات، أو شكلي. تحكم AJS على كل نوع عمل بمعايير تقليده؛ ويجب أن يدعم التصميم الادعاء النظري. يدافع عن التصميم؛ ولا ينفّذ التحليل."
 description_zh: "按 AJS 的方法多元传统（定量、比较历史、民族志、网络或形式模型）论证研究设计，使设计符合所属范式的标准并真正支撑理论主张，经得起跨方法审稿人的质疑。"
 examples_zh:
   - "我的比较历史研究被 AJS 审稿人说设计不够严谨，帮我按历史社会学标准辩护"
   - "这篇民族志论文的研究设计怎么写才能通过 AJS 匿名评审"
+examples_ar:
+  - "استخدم تصميم البحث AJS لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث AJS على مشروعي الحالي"
 ---
 
 # Research Design (ajs-research-design)

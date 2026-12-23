@@ -1,5 +1,6 @@
 ---
 name: "telnyx-webrtc-go"
+name_ar: "WebRTC — Go SDK"
 description: >-
   Manage WebRTC credentials and mobile push notification settings. Use when building browser-based or mobile softphone applications. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -16,10 +18,14 @@ examples:
   - Use telnyx webrtc go for this task
   - Help me apply telnyx webrtc go to my current project
 name_zh: "Telnyx WebRTC 凭据管理（Go）"
+description_ar: "أدِر بيانات اعتماد WebRTC وإعدادات إشعارات الدفع للجوال. استخدمه عند بناء تطبيقات هاتف ناعم للمتصفح أو الجوال. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "Go SDK 管理 Telnyx WebRTC 凭据（创建、查看、删除）以及移动端推送通知设置，为软电话后端提供登录令牌与推送配置。"
 examples_zh:
   - "用 Go SDK 创建 WebRTC 凭据并生成登录令牌"
   - "Go 里怎么管理 Telnyx 的移动推送通知设置"
+examples_ar:
+  - "استخدم WebRTC — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق WebRTC — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

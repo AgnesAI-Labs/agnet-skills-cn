@@ -1,5 +1,6 @@
 ---
 name: template-deck-builder
+name_ar: "منشئ العروض التقديمية بالقوالب"
 description: >-
   Builds and edits PowerPoint decks bound to a company's own .pptx or .potx
   template, with a consulting-grade storyline and a rendered visual QA pass.
@@ -20,6 +21,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - template
   - deck
@@ -28,11 +30,15 @@ examples:
   - Use template deck builder for this task
   - Help me apply template deck builder to my current project
 name_zh: "企业模板 PPT 制作"
+description_ar: "يبني ويحرّر عروض PowerPoint مربوطة بقالب الشركة .pptx أو .potx الخاص، بخط سردي بمستوى الاستشارات ومرحلة تحقق بصري مُصيّر. يربط القوالب الرئيسية والتخطيطات والعناصر النائبة وألوان السمة وخطوطها؛ ويصوغ لوحة قصصية لعناوين الفعل (مبدأ الهرم، SCR) للموافقة؛ ويملأ العناصر النائبة للقالب بدلًا من رسم مربعات نص؛ ويضيف مخططات أصلية بألوان السمة، وجداول بمقاس العناصر النائبة، وملاحظات المتحدث وأسطر المصادر؛ ثم يصيّر كل شريحة إلى PNG ويتحقق من تجاوز النص، والأشكال الخارجة عن الشريحة أو المتداخلة، والخطوط والألوان خارج السمة، والعناصر النائبة الفارغة، والعناوين الضعيفة. استخدمه كلما قال المستخدم استخدم قالبنا، أو عرض الشركة، أو القالب التجاري أو المؤسسي، أو اصنع شرائح، أو ابنِ عرضًا تقديميًا، أو pptx، أو potx، أو عرضًا بأسلوب الاستشارات، أو عرضًا لمجلس الإدارة أو العميل، أو عناوين فعل، أو أصلح تنسيق عرضي، وكلما لزم تحرير عرض قائم دون كسر قوالبه الرئيسية. يكمّل مهارة pptx العامة."
 description_zh: >-
   基于公司自有 .pptx 或 .potx 模板制作和编辑 PowerPoint 演示文稿，先规划咨询级故事线与行动标题，再填入模板占位符、原生图表和表格，最后渲染成图片检查排版与主题合规。
 examples_zh:
   - "用我们公司的品牌模板做一份季度董事会汇报，先给我故事线"
   - "帮我修复这份 deck 的格式问题，文字溢出和字体颜色都不统一"
+examples_ar:
+  - "استخدم منشئ العروض التقديمية بالقوالب لهذه المهمة"
+  - "ساعدني في تطبيق منشئ العروض التقديمية بالقوالب على مشروعي الحالي"
 ---
 
 # Template Deck Builder

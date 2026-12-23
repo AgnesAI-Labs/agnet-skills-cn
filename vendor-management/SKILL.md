@@ -1,5 +1,6 @@
 ---
 name: vendor-management
+name_ar: "إدارة المورّدين"
 description: >-
   Use when scoring or auditing vendors: scorecards, SLA compliance and service
   credits, third-party risk tier or a tier-1 vendor review. Runs
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - bizops
   - vendor
@@ -21,11 +23,15 @@ examples:
   - Use vendor management for this task
   - Help me apply vendor management to my current project
 name_zh: "供应商管理"
+description_ar: "يُستخدم عند تقييم أو تدقيق المورّدين: بطاقات الأداء، والامتثال لاتفاقيات مستوى الخدمة وائتمانات الخدمة، وتصنيف مخاطر الأطراف الثالثة أو مراجعة مورّد من الفئة الأولى. يشغّل vendor_scorer.py وsla_compliance_tracker.py وvendor_risk_classifier.py."
 description_zh: >-
   面向 BizOps、IT 和供应商管理团队的持续供应商绩效评估方法，用脚本给供应商多维打分、跟踪 SLA 合规与服务水平抵扣、划分第三方风险等级，并给出保留、审查或替换建议。
 examples_zh:
   - "帮我给这 120 家 SaaS 供应商做一份季度记分卡，按 SLA 合规度排名"
   - "一级供应商最近频繁出故障，用风险评估脚本判断该续约还是替换"
+examples_ar:
+  - "استخدم إدارة المورّدين لهذه المهمة"
+  - "ساعدني في تطبيق إدارة المورّدين على مشروعي الحالي"
 ---
 
 # Vendor Management — Operational Third-Party Performance

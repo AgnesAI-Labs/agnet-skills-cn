@@ -1,17 +1,23 @@
 ---
 name: test-audit
+name_ar: "تدقيق الاختبارات"
 name_zh: "测试资产审计"
+description_ar: "كتابة الاختبارات أو تغييرها أو مراجعتها أو مسحها: رفض الأدلة المكررة أو المرتبطة بالتنفيذ، وإزالة الوصلات الإنتاجية المخصصة للاختبارات فقط."
 description: "Writing/changing/reviewing/sweeping tests: reject duplicate or implementation-coupled proof; remove test-only production seams."
 description_zh: "写、改、评审或清理测试时使用：拒绝重复或与实现耦合的证明，移除仅为测试而设的生产接缝；按归属批次清理低价值证明，不追删除数量。做测试资产审计时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Audit our tests for low-value assertions"
   - "Remove the test-only production seams"
 examples_zh:
   - "审计一下测试里的低价值断言"
   - "把仅为测试留的生产接缝去掉"
+examples_ar:
+  - "دقّق اختباراتنا بحثًا عن تأكيدات منخفضة القيمة"
+  - "أزل الوصلات الإنتاجية المخصصة للاختبارات فقط"
 author: OpenClaw
 version: 1.0.0
 tags:

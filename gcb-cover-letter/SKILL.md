@@ -1,5 +1,6 @@
 ---
 name: "gcb-cover-letter"
+name_ar: "خطاب التغطية لمجلة GCB"
 description: >-
   Use when writing the cover letter for a Global Change Biology (GCB) submission. The letter must convince the editor, in a paragraph or two, that the paper shows a mechanistic global-change advance of broad relevance that fits GCB's scope and article type. Structures the letter; it does not overstate the findings.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use gcb cover letter for this task
   - Help me apply gcb cover letter to my current project
 name_zh: "《Global Change Biology》投稿信"
+description_ar: "يُستخدم عند كتابة خطاب التغطية لتقديم إلى Global Change Biology (GCB). يجب أن يقنع الخطاب المحرر، في فقرة أو فقرتين، بأن الورقة تُظهر تقدمًا ميكانيكيًا في التغير العالمي ذا صلة واسعة ويناسب نطاق GCB ونوع المقال. يبني بنية الخطاب؛ ولا يبالغ في النتائج."
 description_zh: "为 Global Change Biology 撰写投稿信，用一两段向编辑说明论文具有广泛意义的全球变化机理进展、与 GCB 范围的契合及文章类型，帮助稿件通过高拒稿率期刊的初筛。"
 examples_zh:
   - "帮我写一封 GCB 投稿信，讲清这项全球变化机制的广泛意义"
   - "帮我修改 Global Change Biology 的 cover letter，别把结论说得过头"
+examples_ar:
+  - "استخدم خطاب التغطية لمجلة GCB لهذه المهمة"
+  - "ساعدني في تطبيق خطاب التغطية لمجلة GCB على مشروعي الحالي"
 ---
 
 # Cover Letter (gcb-cover-letter)

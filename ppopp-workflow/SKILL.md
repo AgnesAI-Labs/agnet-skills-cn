@@ -1,5 +1,6 @@
 ---
 name: "ppopp-workflow"
+name_ar: "سير عمل تقديم PPoPP"
 description: >-
   Use when planning a PPoPP submission campaign end to end, sequencing the summer paper deadline, the author-response rebuttal window, notification, the post-acceptance CGO-shared artifact-evaluation round, the camera-ready, and the presentation inside the co-located HPCA/CGO/PPoPP/CC week.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use ppopp workflow for this task
   - Help me apply ppopp workflow to my current project
 name_zh: "PPoPP 项目流程"
+description_ar: "يُستخدم عند التخطيط لحملة تقديم إلى PPoPP من البداية إلى النهاية، بترتيب موعد تقديم الصيف، ونافذة رد المؤلفين، والإشعار، وجولة تقييم المصنوعات المشتركة مع CGO بعد القبول، والنسخة النهائية، والعرض التقديمي ضمن أسبوع HPCA/CGO/PPoPP/CC المشترك."
 description_zh: "全程规划 PPoPP 投稿周期：梳理夏季截稿、作者答复期、通知、录用后与 CGO 共享的产物评估、最终版以及 HPCA/CGO/PPoPP/CC 联合周的现场报告，并提示多个日期随 CGO 联动。"
 examples_zh:
   - "帮我按 PPoPP 的截稿、rebuttal、产物评估和会议时间排一份计划"
   - "PPoPP 和 CGO 联合举办，它们的截止日期和产物评估怎么联动？"
+examples_ar:
+  - "استخدم سير عمل تقديم PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل تقديم PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Workflow

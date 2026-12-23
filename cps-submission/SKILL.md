@@ -1,5 +1,6 @@
 ---
 name: "cps-submission"
+name_ar: "تقديم CPS"
 description: >-
   Use when preparing the final Comparative Political Studies (CPS) submission package for SAGE Track (ScholarOne) — anonymization, word count, abstract, ORCID, title page, and data availability statement. Runs the submission preflight; it does not draft the manuscript.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use cps submission for this task
   - Help me apply cps submission to my current project
 name_zh: "《Comparative Political Studies》投稿检查"
+description_ar: "استخدمه عند تجهيز حزمة التقديم النهائية لـ Comparative Political Studies (CPS) إلى SAGE Track (ScholarOne) — إخفاء الهوية، وعدد الكلمات، والملخص، وORCID، وصفحة العنوان، وبيان توافر البيانات. يشغّل فحص ما قبل التقديم؛ ولا يصوغ المخطوطة."
 description_zh: "为 CPS 准备 SAGE Track (ScholarOne) 投稿包：匿名化、字数、摘要、ORCID、标题页与数据可用性声明，在点击提交前对照 SAGE 作者须知做最终预检。"
 examples_zh:
   - "帮我按 CPS 的 SAGE Track 要求检查匿名稿和标题页"
   - "明天投 CPS，帮我逐项做投稿前预检"
+examples_ar:
+  - "استخدم تقديم CPS لهذه المهمة"
+  - "ساعدني في تطبيق تقديم CPS على مشروعي الحالي"
 ---
 
 # Submission Preflight (cps-submission)

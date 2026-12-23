@@ -1,5 +1,6 @@
 ---
 name: "sigir-workflow"
+name_ar: "سير عمل SIGIR"
 description: >-
   Use when planning a SIGIR project calendar — backward-planning from the January-pattern abstract/paper deadlines to the July conference, sequencing evidence freeze, significance testing, and anonymization, coordinating multi-track decisions, and wiring the SIGIR/ECIR/CIKM/WSDM/SIGIR-AP fallback calendar into one pipeline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use sigir workflow for this task
   - Help me apply sigir workflow to my current project
 name_zh: "ACM SIGIR 项目流程"
+description_ar: "يُستخدم عند تخطيط تقويم مشروع SIGIR — التخطيط العكسي من مواعيد الملخصات والأوراق بنمط يناير إلى مؤتمر يوليو، وترتيب تجميد الأدلة واختبارات الدلالة وإخفاء الهوية، وتنسيق قرارات المسارات المتعددة، ودمج تقويم SIGIR/ECIR/CIKM/WSDM/SIGIR-AP الاحتياطي في مسار واحد."
 description_zh: "从1月摘要和论文截稿倒排 SIGIR 项目日历至7月会议，安排证据冻结、显著性检验与匿名化，协调多轨道决策，并把 ECIR、CIKM、WSDM、SIGIR-AP 备选周期纳入同一计划。"
 examples_zh:
   - "帮我从1月截稿倒排 SIGIR 投稿和证据冻结计划"
   - "SIGIR 被拒后怎么衔接 ECIR 和 WSDM 的备选截稿"
+examples_ar:
+  - "استخدم سير عمل SIGIR لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Workflow

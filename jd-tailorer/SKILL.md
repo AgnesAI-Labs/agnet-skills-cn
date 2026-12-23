@@ -1,6 +1,8 @@
 ---
 name: jd-tailorer
+name_ar: "مُخصِّص الوصف الوظيفي"
 name_zh: JD 简历定制器
+description_ar: "أولًا، حدّد بوضوح متطلبات الوظيفة ونقاط المطابقة الحقيقية والمجالات التي تحتاج إلى استكمال؛ ثم اعرض معاينة لتعديلات السيرة الذاتية. بعد التأكيد، أنشئ نسخة منفصلة خاصة بالوظيفة دون الكتابة فوق سيرتك الذاتية الرئيسية."
 description: >-
   First, clearly identify the job requirements, genuine match points, and areas that need to be
   supplemented; then show a preview of the resume adjustments. Once confirmed, create a separate
@@ -10,8 +12,11 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 分析这份 JD 与我的简历，先给我匹配点、真实缺口。
+examples_ar:
+  - "حلّل هذا الوصف الوظيفي مقابل سيرتي الذاتية واعرض لي أولًا المطابقات الحقيقية والفجوات."
 examples:
   - Analyze this JD against my resume and first show me the real matches and the gaps.
 license: MIT

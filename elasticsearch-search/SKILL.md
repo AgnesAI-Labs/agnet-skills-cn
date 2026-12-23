@@ -1,5 +1,6 @@
 ---
 name: elasticsearch-search
+name_ar: "Elasticsearch للبحث"
 description: >-
   Configure and use Elasticsearch for full-text search, custom analyzers,
   aggregations, and index management. Use when a user needs to design search
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - elasticsearch
   - search
@@ -21,11 +23,15 @@ examples:
   - Use elasticsearch search for this task
   - Help me apply elasticsearch search to my current project
 name_zh: "Elasticsearch 搜索"
+description_ar: "اضبط Elasticsearch واستخدمه للبحث النصي الكامل، والمحللات المخصصة، والتجميعات، وإدارة الفهارس. استخدمها عندما يحتاج المستخدم إلى تصميم خرائط بحث، أو كتابة استعلامات معقدة، أو بناء خطوط تجميع، أو ضبط تقييم الصلة، أو تحسين أداء الفهارس لأحمال البحث."
 description_zh: >-
   配置和使用 Elasticsearch 做全文搜索，涵盖索引映射、自定义分词器、聚合查询、相关性调优、搜索模板和索引生命周期管理。
 examples_zh:
   - "帮我给商品索引设计映射和分词器，实现按关键词搜索和价格过滤"
   - "用 Elasticsearch 聚合查询统计上周每小时错误率"
+examples_ar:
+  - "استخدم Elasticsearch للبحث لهذه المهمة"
+  - "ساعدني في تطبيق Elasticsearch للبحث على مشروعي الحالي"
 ---
 
 # Elasticsearch Search

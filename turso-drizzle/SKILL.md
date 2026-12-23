@@ -1,5 +1,6 @@
 ---
 name: turso-drizzle
+name_ar: "Turso مع Drizzle ORM"
 description: >-
   Turso is a hosted SQLite-compatible (libSQL) database and Drizzle ORM is a
   type-safe TypeScript query builder; together they give typed SQLite in
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - turso
   - drizzle
@@ -23,11 +25,15 @@ examples:
   - Use turso drizzle for this task
   - Help me apply turso drizzle to my current project
 name_zh: "Turso 与 Drizzle ORM"
+description_ar: "Turso قاعدة بيانات مُستضافة متوافقة مع SQLite (libSQL) وDrizzle ORM منشئ استعلامات TypeScript آمن النوع؛ معًا يوفّران SQLite مُنمَّطًا في الإنتاج. يُستخدم عند إعداد Turso مع Drizzle، أو تعريف مخطط Drizzle لـ SQLite، أو تشغيل ترحيلات drizzle-kit على قاعدة بيانات Turso، أو الاتصال من Cloudflare Workers أو بيئات تشغيل حافية أخرى، أو القراءة من نسخة متماثلة مدمجة."
 description_zh: >-
   Turso 是兼容 SQLite 的托管数据库（libSQL），Drizzle ORM 是类型安全的 TypeScript 查询构建器；技能涵盖定义 Drizzle SQLite schema、用 drizzle-kit 迁移 Turso 数据库、在 Cloudflare Workers 等边缘运行时连接以及读取嵌入式副本。
 examples_zh:
   - "给现有的 Hono API 接入 Turso 和 Drizzle ORM，并定义用户表 schema"
   - "用 drizzle-kit 生成迁移并应用到 Turso 数据库，再在 Worker 里查询"
+examples_ar:
+  - "استخدم Turso مع Drizzle ORM لهذه المهمة"
+  - "ساعدني في تطبيق Turso مع Drizzle ORM على مشروعي الحالي"
 ---
 
 # Turso + Drizzle ORM

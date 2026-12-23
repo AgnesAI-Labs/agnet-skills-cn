@@ -1,5 +1,6 @@
 ---
 name: css-animation-creator
+name_ar: "منشئ حركات CSS"
 description: >-
   Create professional CSS animations, transitions, micro-interactions, and
   complex motion design. Use when adding animations, hover effects, loading
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - css
   - animation
@@ -18,11 +20,15 @@ examples:
   - Use css animation creator for this task
   - Help me apply css animation creator to my current project
 name_zh: "CSS 动效设计"
+description_ar: "أنشئ حركات وانتقالات CSS احترافية وتفاعلات دقيقة وتصميم حركة معقداً. استخدمه عند إضافة حركات، أو تأثيرات تمرير، أو حالات تحميل، أو انتقالات صفحات، أو حركات تمرير، أو أي عمل تصميم حركة."
 description_zh: >-
   用 CSS、Tailwind 和 Framer Motion 制作生产级的网页动效，包括过渡、微交互、加载状态、页面转场和滚动动画，兼顾可访问性与 GPU 性能。
 examples_zh:
   - "给这个按钮加一个自然的悬停微交互和点击反馈，用 CSS transition 实现"
   - "帮我设计一个卡片列表滚动进入时的渐显动画，并确保只动画 transform 和 opacity"
+examples_ar:
+  - "استخدم منشئ حركات CSS لهذه المهمة"
+  - "ساعدني في تطبيق منشئ حركات CSS على مشروعي الحالي"
 ---
 
 # CSS Animation Creator

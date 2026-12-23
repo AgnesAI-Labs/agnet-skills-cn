@@ -1,5 +1,6 @@
 ---
 name: "arecon-workflow"
+name_ar: "سير عمل ARE"
 description: >-
   Use when deciding which arecon-* sub-skill to invoke next, or when sequencing an invited review article from topic through revision for an Annual Review of Economics (ARE) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use arecon workflow for this task
   - Help me apply arecon workflow to my current project
 name_zh: "《Annual Review of Economics》投稿流程"
+description_ar: "يُستخدم عند تحديد أي مهارة فرعية arecon-* تستدعيها تاليًا، أو عند ترتيب مقال مراجعة مدعو من الموضوع حتى المراجعة لمخطوطة Annual Review of Economics (ARE). يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "《Annual Review of Economics》约稿综述的项目流程路由：根据当前阶段（选题、邀约、读文献、搭框架、评估证据、写作、交付、修订）提示该使用哪个 arecon-* 子技能。"
 examples_zh:
   - "经济学年度评论的综述现在卡在搭框架阶段，下一步该用哪个技能？"
   - "第一次给 Annual Review of Economics 写约稿综述，整个流程该从哪一步开始？"
+examples_ar:
+  - "استخدم سير عمل ARE لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ARE على مشروعي الحالي"
 ---
 
 # ARE Workflow Router (arecon-workflow)

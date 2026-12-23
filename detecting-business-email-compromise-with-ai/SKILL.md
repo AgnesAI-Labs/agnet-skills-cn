@@ -1,5 +1,6 @@
 ---
 name: "detecting-business-email-compromise-with-ai"
+name_ar: "كشف BEC بالذكاء الاصطناعي"
 description: >-
   Deploy AI and NLP-powered detection systems to identify business email compromise attacks by analyzing writing style, behavioral patterns, and contextual anomalies that evade traditional rule-based filters.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - business
   - email
@@ -17,10 +19,14 @@ examples:
   - Use detecting business email compromise with ai for this task
   - Help me apply detecting business email compromise with ai to my current project
 name_zh: "AI 商务邮件欺诈检测"
+description_ar: "انشر أنظمة كشف مدعومة بالذكاء الاصطناعي ومعالجة اللغة الطبيعية لتحديد هجمات اختراق البريد الإلكتروني للأعمال عبر تحليل أسلوب الكتابة والأنماط السلوكية والشواذ السياقية التي تتجاوز المرشحات التقليدية القائمة على القواعد."
 description_zh: "部署基于 AI 和 NLP 的检测系统，通过分析写作风格、行为模式和上下文异常识别商务邮件欺诈，捕捉能绕过传统规则过滤器的伪造邮件。"
 examples_zh:
   - "用 NLP 模型分析这封疑似冒充 CFO 的邮件写作风格是否异常"
   - "帮我们搭一套基于 AI 的商务邮件欺诈检测流程来分析邮件行为特征"
+examples_ar:
+  - "استخدم كشف BEC بالذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق كشف BEC بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 # Detecting Business Email Compromise with AI
 

@@ -1,17 +1,23 @@
 ---
 name: knowledge-ingest
+name_ar: "استيعاب المعرفة"
 name_zh: "知识摄取"
+description_ar: "استوعب المستندات والمقالات والمحادثات أو النص المقدّم في Knowledge مع الاحتفاظ بالأصول، وادعاءات مسندة إلى مصادر، وتحديثات للكيانات، وملاحظات مصدر، وروابط متقاطعة؛ وتعلّم كذلك دروسًا دائمة من مجموعة محادثات أو نصوص أو جلسات سابقة (/learn)، بما يشمل كاتبي Learn from conversations وLearn from Memory. يوجّه الاجتماعات إلى knowledge-meeting-ingest والأفكار القصيرة إلى knowledge-capture."
 description: Ingest documents, articles, conversations, or supplied text into Knowledge with retained originals, sourced claims, entity updates, source notes, and cross-links; also learn durable lessons from a set of conversations, transcripts, or past sessions (/learn), including the Learn from conversations and Learn from Memory scribes. Routes meetings to knowledge-meeting-ingest and short thoughts to knowledge-capture.
 description_zh: "把文档、文章、对话或给定文本摄取进 Knowledge：保留原件、生成带来源的条目、实体更新、来源注记与交叉链接；也支持从会话或转写中提炼经验教训（/learn）。会议转写走专用技能，短想法走 knowledge-capture。"
 category: education
 category_name: "Education & Research"
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 examples:
   - "Ingest this article into my knowledge"
   - "Learn the lessons from these transcripts"
 examples_zh:
   - "把这篇文章摄取进我的知识库"
   - "从这几份转写里提炼经验"
+examples_ar:
+  - "استوعب هذه المقالة في معرفتي"
+  - "تعلّم الدروس من هذه النصوص"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "vis-reproducibility"
+name_ar: "قابلية التكرار في IEEE VIS"
 description: >-
   Use when strengthening IEEE VIS reproducibility and open-practices evidence, covering the open-materials statement, anonymized-but-runnable code and stimuli, preregistration of perceptual and user studies, provenance for datasets and rendering pipelines, claim-to-figure mapping, honest degrees of reproducibility, and consistency between what the TVCG paper says and what the supplemental archive contains.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use vis reproducibility for this task
   - Help me apply vis reproducibility to my current project
 name_zh: "IEEE VIS 可复现性"
+description_ar: "يُستخدم عند تعزيز قابلية تكرار IEEE VIS وأدلة الممارسات المفتوحة، ويغطي بيان المواد المفتوحة، والكود والمحفزات المجهولة الهوية لكن القابلة للتشغيل، والتسجيل المسبق للدراسات الإدراكية ودراسات المستخدمين، والأصل لمجموعات البيانات وخطوط التصيير، ومطابقة الادعاءات بالرسوم، ودرجات الصدق في قابلية التكرار، والاتساق بين ما تقوله ورقة TVCG وما يحتويه أرشيف الملحق."
 description_zh: "强化 IEEE VIS 的可复现与开放实践证据：开放材料声明、匿名但可运行的代码与刺激材料、知觉和用户研究的预注册、数据集与渲染流程的来源记录、主张到图表的映射，如实说明可复现程度，并保证 TVCG 论文与补充材料一致。"
 examples_zh:
   - "帮我检查 TVCG 论文的主张到图表映射和开放材料声明是否一致"
   - "我的 VIS 用户研究需要预注册吗，开放材料声明该怎么写？"
+examples_ar:
+  - "استخدم قابلية التكرار في IEEE VIS لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار في IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Reproducibility

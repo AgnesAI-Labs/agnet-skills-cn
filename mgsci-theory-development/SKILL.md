@@ -1,5 +1,6 @@
 ---
 name: "mgsci-theory-development"
+name_ar: "تطوير النظرية في Management Science"
 description: >-
   Use when building the theoretical core of a Management Science (INFORMS) paper — either a formal analytical model (assumptions, equilibrium, propositions/theorems, comparative statics) or empirically testable hypotheses derived from a clear mechanism. Adapts to the paper's lane; it does not run the analysis (mgsci-data-analysis) or frame the contribution (mgsci-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use mgsci theory development for this task
   - Help me apply mgsci theory development to my current project
 name_zh: "《Management Science》理论构建"
+description_ar: "استخدمه عند بناء الجوهر النظري لورقة Management Science (INFORMS) — إما نموذج تحليلي رسمي (افتراضات، توازن، اقتراحات/نظريات، إحصاءات مقارنة) أو فرضيات قابلة للاختبار تجريبيًا مشتقة من آلية واضحة. يتكيّف مع مسار الورقة؛ ولا يشغّل التحليل (mgsci-data-analysis) ولا يؤطّر المساهمة (mgsci-contribution-framing)."
 description_zh: "构建 Management Science 论文的理论核心：解析路径下给出假设、均衡、命题与比较静态，实证路径下从清晰机制推导可检验假设，并按所属学系调整，使理论真正支撑问题。"
 examples_zh:
   - "我只有直觉没有模型，帮我给 Management Science 论文搭一个理论框架"
   - "我的假设只是 X 与 Y 相关，帮我补上机制和可检验推导"
+examples_ar:
+  - "استخدم تطوير النظرية في Management Science لهذه المهمة"
+  - "ساعدني في تطبيق تطوير النظرية في Management Science على مشروعي الحالي"
 ---
 
 # Theory Development (mgsci-theory-development)

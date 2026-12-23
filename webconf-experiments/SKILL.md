@@ -1,5 +1,6 @@
 ---
 name: "webconf-experiments"
+name_ar: "تجارب WWW"
 description: >-
   Use when designing or auditing the empirical section of a Web Conference (WWW) paper — matching evidence to the claim's scale, choosing datasets with provenance and freshness, blocking temporal and popularity leakage, running honest baselines from the sibling circuit, and deciding when live-platform or user-study evidence is required.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use webconf experiments for this task
   - Help me apply webconf experiments to my current project
 name_zh: "WWW 实验设计"
+description_ar: "يُستخدم عند تصميم أو تدقيق القسم التجريبي لورقة في The Web Conference (WWW) — ومواءمة الأدلة مع حجم الادعاء، واختيار مجموعات بيانات ذات مصدر وحداثة، ومنع تسرّب الزمن والشعبية، وتشغيل خطوط أساس نزيهة من الدوائر الشقيقة، وتحديد متى يلزم دليل من منصة مباشرة أو دراسة مستخدمين."
 description_zh: "设计或审查 WWW 论文的实证部分：按论断规模匹配证据、选择有来源与时效性的数据集、阻断时序和流行度泄漏、从同圈子挑诚实基线，并判断何时需要线上平台或用户研究证据。"
 examples_zh:
   - "帮我按 WWW 的标准审查实验部分，看证据规模能不能撑住 web-scale 效率的结论"
   - "论文只用了一个平台的数据却声称普适，我需要补哪些实验或如何限定范围"
+examples_ar:
+  - "استخدم تجارب WWW لهذه المهمة"
+  - "ساعدني في تطبيق تجارب WWW على مشروعي الحالي"
 ---
 
 # Web Conference Experiments

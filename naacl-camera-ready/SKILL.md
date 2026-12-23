@@ -1,5 +1,6 @@
 ---
 name: "naacl-camera-ready"
+name_ar: "النسخة النهائية لـ NAACL"
 description: >-
   Use when converting a paper accepted to NAACL Main or Findings into its final ACL Anthology version — merging promised revisions, restoring identity and community acknowledgements, applying the extra-page allowance, fixing Anthology metadata, and planning presentation logistics for an Americas host city.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use naacl camera ready for this task
   - Help me apply naacl camera ready to my current project
 name_zh: "NAACL 最终版准备"
+description_ar: "استخدمه عند تحويل ورقة مقبولة في NAACL Main أو Findings إلى نسختها النهائية في ACL Anthology — دمج المراجعات الموعودة، واستعادة الهوية وشكر المجتمع، وتطبيق سماح الصفحات الإضافي، وإصلاح بيانات Anthology، وتخطيط لوجستيات العرض لمدينة مضيفة في الأمريكتين."
 description_zh: "把录用到 NAACL 主会或 Findings 的论文转成 ACL Anthology 最终版：合并作者答复里承诺的修改、恢复身份与社区致谢、用足额外页数、修正 Anthology 元数据，并安排美洲主办城市的报告事项。"
 examples_zh:
   - "论文被 NAACL 录用了，帮我把作者答复里承诺的修改合并进最终版"
   - "按 NAACL 2027 的 camera-ready 要求检查页数、匿名信息和 Anthology 元数据"
+examples_ar:
+  - "استخدم النسخة النهائية لـ NAACL لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ NAACL على مشروعي الحالي"
 ---
 
 # NAACL Camera Ready

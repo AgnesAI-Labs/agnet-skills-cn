@@ -1,5 +1,6 @@
 ---
 name: "implementing-mitre-attack-coverage-mapping"
+name_ar: "رسم تغطية MITRE ATT&CK"
 description: >-
   Implement MITRE ATT&CK coverage mapping to identify detection gaps, prioritize rule development, and measure SOC detection maturity against adversary techniques.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - mitre
   - attack
@@ -16,10 +18,14 @@ examples:
   - Use implementing mitre attack coverage mapping for this task
   - Help me apply implementing mitre attack coverage mapping to my current project
 name_zh: "MITRE ATT&CK 覆盖映射"
+description_ar: "تنفيذ رسم تغطية MITRE ATT&CK لتحديد فجوات الكشف، وترتيب أولويات تطوير القواعد، وقياس نضج الكشف لدى SOC مقابل تقنيات الخصوم."
 description_zh: "把现有检测规则映射到 MITRE ATT&CK 技术，找出检测盲区、安排规则开发优先级，并衡量和跟踪 SOC 的检测成熟度。"
 examples_zh:
   - "把我们 Splunk 里的检测规则映射到 MITRE ATT&CK，看看哪些战术还有盲区"
   - "根据 ATT&CK 覆盖映射结果，排一份下季度检测规则开发计划"
+examples_ar:
+  - "استخدم رسم تغطية MITRE ATT&CK لهذه المهمة"
+  - "ساعدني في تطبيق رسم تغطية MITRE ATT&CK على مشروعي الحالي"
 ---
 
 # Implementing MITRE ATT&CK Coverage Mapping

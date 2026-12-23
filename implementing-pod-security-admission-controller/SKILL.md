@@ -1,5 +1,6 @@
 ---
 name: "implementing-pod-security-admission-controller"
+name_ar: "وحدة تحكم قبول أمان Pods"
 description: >-
   Configures and operates the Kubernetes Pod Security Admission (PSA) controller that enforces Pod Security Standards: namespace enforce/audit/warn labels, cluster-wide defaults via AdmissionConfiguration, exemptions for usernames, runtime classes and namespaces, version pinning, and troubleshooting pods the controller rejected. Use when wiring PSA up on a cluster, setting cluster-wide default enforcement, exempting system namespaces, debugging why a pod was rejected or why enforcement is not firing, or reading PSA audit and warning output. Keywords: Pod Security Admission, PSA, admission controller, AdmissionConfiguration, pod-security.kubernetes.io labels, enforce audit warn, exemptions, kube-apiserver. Do not use for choosing which security profile a workload needs - use implementing-kubernetes-pod-security-standards.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - pod
   - security
@@ -17,10 +19,14 @@ examples:
   - Use implementing pod security admission controller for this task
   - Help me apply implementing pod security admission controller to my current project
 name_zh: "Pod 安全准入控制器"
+description_ar: "يضبط ويشغل وحدة تحكم Kubernetes Pod Security Admission (PSA) التي تفرض معايير أمان Pods: وسوم enforce/audit/warn على النطاقات، والإعدادات الافتراضية لكل العنقود عبر AdmissionConfiguration، والإعفاءات لأسماء المستخدمين وفئات التشغيل والنطاقات، وتثبيت الإصدارات، واستكشاف أخطاء Pods التي رفضتها وحدة التحكم. يُستخدم عند ربط PSA بعنقود، أو إعداد فرض افتراضي على مستوى العنقود، أو إعفاء نطاقات النظام، أو تشخيص سبب رفض Pod أو عدم تفعيل الفرض، أو قراءة مخرجات التدقيق والتحذير في PSA. كلمات مفتاحية: Pod Security Admission، PSA، وحدة تحكم القبول، AdmissionConfiguration، وسوم pod-security.kubernetes.io، enforce audit warn، الإعفاءات، kube-apiserver. لا يُستخدم لاختيار ملف تعريف الأمان الذي يحتاجه حمل العمل — استخدم implementing-kubernetes-pod-security-standards."
 description_zh: "配置和运维 Kubernetes 内置的 Pod Security Admission 控制器，包括命名空间 enforce/audit/warn 标签、AdmissionConfiguration 集群默认值、按用户名和运行时类豁免、版本固定，以及排查被拒的 Pod。"
 examples_zh:
   - "在 kube-apiserver 里配置 PSA 集群默认强制 Baseline，并豁免 kube-system"
   - "Pod 一直被 Pod Security Admission 拒绝，帮我查是哪个标签或字段导致的"
+examples_ar:
+  - "استخدم وحدة تحكم قبول أمان Pods لهذه المهمة"
+  - "ساعدني في تطبيق وحدة تحكم قبول أمان Pods على مشروعي الحالي"
 ---
 
 # Implementing Pod Security Admission Controller

@@ -1,5 +1,6 @@
 ---
 name: "hlr-workflow"
+name_ar: "سير عمل HLR"
 description: >-
   Use when starting or navigating any Harvard Law Review (HLR) article, essay, or book review and you need the right next sub-skill. Routes by lifecycle stage and the distinctive student-edited, multi-submit/expedite law-review process. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use hlr workflow for this task
   - Help me apply hlr workflow to my current project
 name_zh: "《Harvard Law Review》项目流程"
+description_ar: "استخدمه عند بدء أي مقال أو مقال قصير أو مراجعة كتاب في Harvard Law Review (HLR) أو التنقل فيهما والحاجة إلى المهارة الفرعية التالية المناسبة. يوجّه حسب مرحلة دورة الحياة وعملية المجلات القانونية المميزة التي يحررها الطلاب مع التقديم المتعدد/التسريع. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "哈佛法律评论投稿全流程的路由技能：按学生编辑、多刊同投与 expedite 的特殊机制，依阶段把作者导向选题、查新、论点、结构、引注、投稿或录用后编辑等对应 hlr- 子技能；只做分派，不生成内容。"
 examples_zh:
   - "我刚开始准备投 HLR，现在该先做什么、用哪个子技能？"
   - "哈佛法律评论拿到 offer 之后有哪些阶段，接下来该转到哪个技能？"
+examples_ar:
+  - "استخدم سير عمل HLR لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل HLR على مشروعي الحالي"
 ---
 
 # HLR Workflow Router (hlr-workflow)

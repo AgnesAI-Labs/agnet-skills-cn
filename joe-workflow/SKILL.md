@@ -1,5 +1,6 @@
 ---
 name: "joe-workflow"
+name_ar: "سير العمل — JoE"
 description: >-
   Use when deciding which joe-* sub-skill to invoke next, or when sequencing a Journal of Econometrics (JoE) manuscript from methodological topic selection through revision rebuttal. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use joe workflow for this task
   - Help me apply joe workflow to my current project
 name_zh: "《Journal of Econometrics》项目流程"
+description_ar: "استخدمها عند تقرير مهارة joe-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب مخطوطة Journal of Econometrics (JoE) من اختيار الموضوع المنهجي حتى الرد على المحكمين. توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《Journal of Econometrics》（JoE）投稿的阶段路由器：根据稿件当前处于选题、文献定位、写作、图表、投稿还是修回阶段，指出下一步该调用哪个 joe-* 子技能，本身不替代专项技能。"
 examples_zh:
   - "我的 Journal of Econometrics 稿件写到一半，帮我理清下一步该用哪个 joe 子技能"
   - "帮我把 JoE 投稿从选题到修回各阶段排个顺序，并标出现在该做什么"
+examples_ar:
+  - "استخدم سير العمل — JoE لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JoE على مشروعي الحالي"
 ---
 
 # Journal of Econometrics Workflow Router (joe-workflow)

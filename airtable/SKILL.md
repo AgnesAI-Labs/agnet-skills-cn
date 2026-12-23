@@ -1,5 +1,6 @@
 ---
 name: airtable
+name_ar: "Airtable"
 description: >-
   Airtable is a hosted spreadsheet-database; its Web API reads and writes
   records, table schema, attachments and webhooks over REST. Use when tasks
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - airtable
   - api
@@ -23,11 +25,15 @@ examples:
   - Use airtable for this task
   - Help me apply airtable to my current project
 name_zh: "Airtable 数据表操作"
+description_ar: "Airtable قاعدة بيانات جدولية مستضافة؛ يقرأ Web API الخاص بها ويكتب السجلات ومخطط الجداول والمرفقات والخطافات عبر REST. يُستخدم في المهام التي تتضمن قراءة بيانات Airtable أو كتابتها، أو استيراد صفوف من CSV أو نظام آخر أو إدراجها/تحديثها، أو مزامنة المصادر الخارجية مع قواعد Airtable، أو التفاعل مع تغييرات السجلات عبر الخطافات، أو ربط المستخدمين عبر Airtable OAuth، أو تصحيح استجابات 422 و429 من api.airtable.com."
 description_zh: >-
   通过 Airtable Web API 读写记录、表结构、附件和 Webhook，支持公式筛选、CSV 导入与 upsert、OAuth 授权和限流重试，适用于同步外部数据源到 Airtable 或排查 422/429 接口错误。
 examples_zh:
   - "帮我把这个 CSV 导入 Airtable 并按邮箱去重，避免重复记录"
   - "写一个脚本查询 Airtable 里所有逾期任务，处理一下 429 限流重试"
+examples_ar:
+  - "استخدم Airtable لهذه المهمة"
+  - "ساعدني في تطبيق Airtable على مشروعي الحالي"
 ---
 
 # Airtable API Integration

@@ -1,5 +1,6 @@
 ---
 name: gtars
+name_ar: "Gtars"
 description: >-
   Supports Gtars for local genomic interval models and set algebra, overlaps and
   counts, consensus and coverage, tokenization, fragment processing, and
@@ -10,17 +11,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gtars
 examples:
   - Use gtars for this task
   - Help me apply gtars to my current project
 name_zh: "Gtars 基因组区间"
+description_ar: "يدعم Gtars لنماذج الفواصل الجينومية المحلية وجبر المجموعات والتداخلات والعدّ والإجماع والتغطية والتقطيع ومعالجة الشظايا وتخطيط refget/BEDbase عبر Python وRust وCLI."
 description_zh: >-
   Gtars 提供 Rust 原生实现、Python 绑定和 CLI，用于基因组区间与参考序列的集合运算、重叠计数、共识覆盖、分词和片段处理。
 examples_zh:
   - "用 gtars 计算两个 BED 区间集合的重叠与覆盖度"
   - "用 Python 绑定把基因组区间做 tokenization 并统计片段"
+examples_ar:
+  - "استخدم Gtars لهذه المهمة"
+  - "ساعدني في تطبيق Gtars على مشروعي الحالي"
 ---
 
 # Gtars

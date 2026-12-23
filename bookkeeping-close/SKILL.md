@@ -1,5 +1,6 @@
 ---
 name: bookkeeping-close
+name_ar: "إقفال الدفاتر"
 description: >-
   Runs small and midsize business bookkeeping operations - categorizes bank and
   card transactions to a chart of accounts, reconciles a bank or card statement
@@ -18,6 +19,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - bookkeeping
   - close
@@ -25,11 +27,15 @@ examples:
   - Use bookkeeping close for this task
   - Help me apply bookkeeping close to my current project
 name_zh: "中小企业月结记账"
+description_ar: "يشغّل عمليات مسك دفاتر الشركات الصغيرة والمتوسطة — يصنّف معاملات البنك والبطاقات إلى دليل حسابات، ويطابق كشف حساب بنكي أو بطاقة مع الدفتر، ويعمل على قائمة تحقق إقفال نهاية الشهر، وينتج حزمة إقفال للمحاسب. يعمل من QuickBooks Online أو Xero أو CSV/OFX البنكي أو صادرات Mercury، ومن موصّلات Xero أو QuickBooks أو Mercury عند وجودها. استخدمها كلما قال المستخدم «reconcile» أو «bank rec» أو «categorize transactions» أو «month end close» أو «close the books» أو «books don't match the bank» أو «reconciliation is off by» أو «uncategorized expenses»، أو شارك تصدير QuickBooks أو Xero أو كشف حساب CSV بنكي، حتى دون تسمية المهمة. لا يسدّ فرقًا أبدًا؛ كل دولار غير مطابق يُشرح أو يُدرج."
 description_zh: >-
   面向中小企业完成日常记账与月末结账：把银行和信用卡交易分类到会计科目，核对银行或信用卡对账单与账簿，按结账清单检查并产出交给会计的结账包，支持 QuickBooks Online、Xero、Mercury 及 CSV/OFX 导出。
 examples_zh:
   - "帮我核对这个月的 Chase 信用卡对账单和账簿，找出差异出在哪笔交易"
   - "这些 Xero 导出的交易还没分类，按会计科目整理好并生成月末结账包"
+examples_ar:
+  - "استخدم إقفال الدفاتر لهذه المهمة"
+  - "ساعدني في تطبيق إقفال الدفاتر على مشروعي الحالي"
 ---
 
 # Bookkeeping Close

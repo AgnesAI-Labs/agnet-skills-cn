@@ -1,17 +1,23 @@
 ---
 name: power-bi-dax-optimization
+name_ar: "تحسين صيغ DAX في Power BI"
 name_zh: "Power BI DAX 优化"
+description_ar: "مطالبة شاملة لتحسين صيغ DAX في Power BI بهدف رفع أداء حسابات DAX وقابليتها للقراءة والصيانة."
 description: Comprehensive Power BI DAX formula optimization prompt for improving performance, readability, and maintainability of DAX calculations.
 description_zh: "优化 Power BI 的 DAX 公式：分析并改进性能、可读性与可维护性。报表算得慢或度量值难以维护时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Optimize this slow DAX measure"
   - "Refactor these formulas for readability"
 examples_zh:
   - "优化一下这条跑得慢的 DAX 度量值"
   - "把这批公式重构得可读一些"
+examples_ar:
+  - "حسّن هذا المقياس البطيء بلغة DAX"
+  - "أعد هيكلة هذه الصيغ لتكون أوضح قراءةً"
 author: GitHub
 version: 1.0.0
 tags:

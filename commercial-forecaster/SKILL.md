@@ -1,5 +1,6 @@
 ---
 name: commercial-forecaster
+name_ar: "متنبئ الأداء التجاري"
 description: >-
   Use when building a bookings, ARR, pipeline or NRR forecast, or a commit,
   best-case and pipeline board number. Forecasts with bookings_forecaster.py,
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - commercial
   - forecasting
@@ -22,11 +24,15 @@ examples:
   - Use commercial forecaster for this task
   - Help me apply commercial forecaster to my current project
 name_zh: "商业收入预测"
+description_ar: "استخدمه عند بناء توقع للحجوزات أو ARR أو خط الأنابيب أو NRR، أو رقم التزام أو أفضل حالة أو لوحة خط الأنابيب. يتنبأ باستخدام bookings_forecaster.py، ويسقط الأفواج باستخدام cohort_arr_projector.py، ويقيّم ثقة المراحل باستخدام funnel_confidence_scorer.py، ويُظهر كل افتراض تحويل."
 description_zh: >-
   面向销售与财务负责人的收入预测工具，生成 commit、best-case 和 pipe-only 三档 bookings 预测，按 cohort 投影 ARR，并评估各漏斗阶段的转化置信度。
 examples_zh:
   - "帮我做下季度 bookings 预测，分 commit、best-case 和 pipe-only 三档"
   - "按 cohort 投影未来 8 个季度的 ARR，看看新客户流失是否被整体 NRR 掩盖"
+examples_ar:
+  - "استخدم متنبئ الأداء التجاري لهذه المهمة"
+  - "ساعدني في تطبيق متنبئ الأداء التجاري على مشروعي الحالي"
 ---
 
 # commercial-forecaster

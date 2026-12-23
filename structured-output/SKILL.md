@@ -1,5 +1,6 @@
 ---
 name: structured-output
+name_ar: "الإخراج المهيكل"
 description: >-
   Force LLMs to return typed, validated JSON — not free-text. Use when someone
   asks to "get structured data from LLM", "parse LLM response as JSON", "make AI
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - json
@@ -24,11 +26,15 @@ examples:
   - Use structured output for this task
   - Help me apply structured output to my current project
 name_zh: "结构化输出"
+description_ar: "أجبر نماذج LLM على إعادة JSON محدّد الأنواع ومُتحقَّق منه — لا نص حر. استخدمه عندما يطلب أحد \"الحصول على بيانات مهيكلة من LLM\" أو \"تحليل استجابة LLM كـ JSON\" أو \"جعل الذكاء الاصطناعي يعيد إخراجًا محدّد الأنواع\" أو \"التحقق من إخراج LLM\" أو \"استخراج بيانات مهيكلة بالذكاء الاصطناعي\" أو \"استخدام instructor مع OpenAI\" أو \"الحصول على JSON موثوق من Claude/GPT\". يغطي مخارج OpenAI المهيكلة، وAnthropic output_config.format (مخرجات JSON)، ومكتبة Instructor، ومخططات Zod، ونماذج Pydantic، واستراتيجيات إعادة المحاولة للاستجابات المشوّهة."
 description_zh: >-
   让大语言模型返回符合指定 schema 的类型化 JSON，而不是自由文本，覆盖 OpenAI Structured Outputs、Anthropic JSON outputs、Instructor 库、Zod 与 Pydantic 校验以及格式错误时的重试策略。
 examples_zh:
   - "帮我让 Claude 把这张发票提取成固定字段的 JSON 并做校验"
   - "用 OpenAI Structured Outputs 写一个能稳定返回结构化数据的接口"
+examples_ar:
+  - "استخدم الإخراج المهيكل لهذه المهمة"
+  - "ساعدني في تطبيق الإخراج المهيكل على مشروعي الحالي"
 ---
 
 # Structured Output

@@ -1,5 +1,6 @@
 ---
 name: feedback-analysis
+name_ar: "تحليل الملاحظات"
 description: >-
   Collect, categorize, and synthesize user feedback from multiple channels into
   actionable product insights. Use when tasks involve analyzing support tickets,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - feedback
   - product
@@ -23,11 +25,15 @@ examples:
   - Use feedback analysis for this task
   - Help me apply feedback analysis to my current project
 name_zh: "用户反馈分析"
+description_ar: "اجمع ملاحظات المستخدمين من قنوات متعددة وصنّفها ولخّصها إلى رؤى منتج قابلة للتنفيذ. استخدم عندما تتضمن المهام تحليل تذاكر الدعم، أو مراجعات متاجر التطبيقات، أو ردود استطلاع NPS، أو إشارات التواصل الاجتماعي، أو مقابلات المستخدمين، أو ترتيب طلبات الميزات، أو تحليل المشاعر، أو توقع التسرّب من أنماط الملاحظات، أو بناء تقارير صوت العميل. يغطي تجميع الملاحظات متعددة القنوات وقرارات المنتج المبنية على البيانات."
 description_zh: >-
   从客服工单、应用商店评论、NPS 问卷、社交媒体和用户访谈等多渠道收集并归类用户反馈，进行情感分析与主题提取，形成按权重排序的反馈报告，支持流失归因和功能需求优先级排序。
 examples_zh:
   - "把上季度的应用商店评论和 NPS 问卷汇总一下，找出用户最集中的三个痛点"
   - "分析最近半年的客服工单，看看哪些主题和用户流失相关"
+examples_ar:
+  - "استخدم تحليل الملاحظات لهذه المهمة"
+  - "ساعدني في تطبيق تحليل الملاحظات على مشروعي الحالي"
 ---
 
 # Feedback Analysis

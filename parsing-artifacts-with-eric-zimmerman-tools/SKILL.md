@@ -1,5 +1,6 @@
 ---
 name: "parsing-artifacts-with-eric-zimmerman-tools"
+name_ar: "تحليل الآثار بأدوات Eric Zimmerman"
 description: >-
   Parse Windows forensic artifacts—$MFT/$J (MFTECmd), Prefetch (PECmd), registry hives (RECmd), shellbags, and Amcache—into normalized CSV/JSON with Eric Zimmerman's EZ Tools, then load results into Timeline Explorer for analysis. Use during DFIR/incident-response investigations, after triage collection (e.g. with KAPE), to establish program execution, file/folder access, and persistence evidence from acquired forensic images.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - parsing
   - artifacts
@@ -18,10 +20,14 @@ examples:
   - Use parsing artifacts with eric zimmerman tools for this task
   - Help me apply parsing artifacts with eric zimmerman tools to my current project
 name_zh: "Eric Zimmerman 工具解析 Windows 取证"
+description_ar: "حلّل آثار Windows الجنائية — $MFT/$J (MFTECmd)، وPrefetch (PECmd)، وخلايا السجل (RECmd)، وshellbags، وAmcache — إلى CSV/JSON موحّد بأدوات EZ Tools من Eric Zimmerman، ثم حمّل النتائج إلى Timeline Explorer للتحليل. استخدمه في تحقيقات DFIR/الاستجابة للحوادث، بعد جمع الفرز (مثل KAPE)، لإثبات تنفيذ البرامج والوصول إلى الملفات/المجلدات وأدلة الاستمرارية من صور جنائية مكتسبة."
 description_zh: "用 Eric Zimmerman 的 EZ Tools 解析 Windows 取证产物为规范化 CSV/JSON：MFTECmd 处理 $MFT/$J、PECmd 处理 Prefetch、RECmd 处理注册表、SBECmd 处理 ShellBags，再导入 Timeline Explorer 分析程序执行与持久化证据。"
 examples_zh:
   - "用 MFTECmd 和 PECmd 解析从主机采集的 $MFT 和 Prefetch 文件并导入 Timeline Explorer"
   - "用 RECmd 和 AmcacheParser 批量解析注册表 hive，查程序执行痕迹"
+examples_ar:
+  - "استخدم تحليل الآثار بأدوات Eric Zimmerman لهذه المهمة"
+  - "ساعدني في تطبيق تحليل الآثار بأدوات Eric Zimmerman على مشروعي الحالي"
 ---
 # Parsing Artifacts with Eric Zimmerman Tools
 

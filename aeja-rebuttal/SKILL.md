@@ -1,5 +1,6 @@
 ---
 name: "aeja-rebuttal"
+name_ar: "ردّ AEJ: Applied"
 description: >-
   Use when an American Economic Journal: Applied Economics (AEJ: Applied) decision letter arrives (R&R or conditional accept) and a response-to-referees letter plus a revision plan must be drafted. Plans and structures the response; it does not run the new analysis (aeja-identification / aeja-robustness) or the submission preflight.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use aeja rebuttal for this task
   - Help me apply aeja rebuttal to my current project
 name_zh: "《American Economic Journal: Applied Economics》审稿回复"
+description_ar: "يُستخدم عند وصول خطاب قرار من American Economic Journal: Applied Economics (AEJ: Applied) (R&R أو قبول مشروط) ويجب صياغة خطاب رد للمحكمين وخطة مراجعة. يخطط الرد ويهيكله؛ ولا ينفّذ التحليل الجديد (aeja-identification / aeja-robustness) أو الفحص النهائي للتقديم."
 description_zh: "收到 AEJ: Applied 的 R&R 或条件录用决定信后，起草给审稿人和编辑的回复信与修改计划：先按编辑信排出优先级，把意见分成必做、可辩和可延后，并优先回应设计可信度问题。"
 examples_zh:
   - "收到 AEJ Applied 的 R&R，帮我把三位审稿人意见分成必改和可辩两类"
   - "编辑信和审稿人意见有冲突时，回复信该以谁为准、怎么组织修改计划？"
+examples_ar:
+  - "استخدم ردّ AEJ: Applied لهذه المهمة"
+  - "ساعدني في تطبيق ردّ AEJ: Applied على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (aeja-rebuttal)

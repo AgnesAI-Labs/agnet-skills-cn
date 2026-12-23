@@ -1,5 +1,6 @@
 ---
 name: "ajps-theory-building"
+name_ar: "بناء النظرية AJPS"
 description: >-
   Use when building the theoretical argument of an American Journal of Political Science (AJPS) manuscript — whether empirical with explicit mechanisms, formal/game-theoretic, or measurement-driven. AJPS rewards testable theory tightly linked to the empirical strategy, with hypotheses stated before the results. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use ajps theory building for this task
   - Help me apply ajps theory building to my current project
 name_zh: "《American Journal of Political Science》理论构建"
+description_ar: "يُستخدم عند بناء الحجة النظرية لمخطوطة American Journal of Political Science (AJPS) — سواء كانت تجريبية بآليات صريحة، أو شكلية/نظرية ألعاب، أو مدفوعة بالقياس. تكافئ AJPS النظرية القابلة للاختبار المرتبطة بإحكام بالاستراتيجية التجريبية، مع فرضيات تُذكر قبل النتائج. يهيكل الحجة؛ ولا ينفّذ التحليلات."
 description_zh: "为 AJPS 论文打磨理论论证，把想法整理成可检验的假设、机制和范围条件；适用于实证、形式博弈或测量驱动的研究，强调假设须在结果之前提出并与实证策略紧密衔接。"
 examples_zh:
   - "审稿人说我的论文没有理论只是模型，帮我补出机制和可证伪假设"
   - "帮我按 AJPS 的要求把形式模型转成可在结果前陈述的假设"
+examples_ar:
+  - "استخدم بناء النظرية AJPS لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية AJPS على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (ajps-theory-building)

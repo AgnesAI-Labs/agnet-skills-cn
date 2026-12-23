@@ -1,5 +1,6 @@
 ---
 name: company-announcement-writer
+name_ar: "كتابة إعلانات الشركة"
 description: >-
   Executive communication style for all-hands emails. Balances transparency with
   appropriate messaging.
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - company
   - announcement
@@ -17,11 +19,15 @@ examples:
   - Use company announcement writer for this task
   - Help me apply company announcement writer to my current project
 name_zh: "全员公告撰写"
+description_ar: "أسلوب اتصال تنفيذي لرسائل البريد العامة (all-hands). يوازن الشفافية مع الرسالة المناسبة."
 description_zh: >-
   以高管沟通风格起草全员邮件和公司公告，在信息透明与恰当措辞之间取得平衡，适用于组织调整、业务进展等对内沟通。
 examples_zh:
   - "帮我写一封全员邮件，宣布下季度要调整组织架构"
   - "起草一份公司融资成功的全员公告，既要透明又不要过度承诺"
+examples_ar:
+  - "استخدم كتابة إعلانات الشركة لهذه المهمة"
+  - "ساعدني في تطبيق كتابة إعلانات الشركة على مشروعي الحالي"
 ---
 
 # Company Announcement Writer

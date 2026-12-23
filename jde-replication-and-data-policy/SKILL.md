@@ -1,5 +1,6 @@
 ---
 name: "jde-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات — JDE"
 description: >-
   Use when assembling the data and code deposit for a Journal of Development Economics (JDE) submission or accepted paper — JDE's mandatory replication policy, Mendeley Data hosting, and the fact that data/code can be requested at the review stage. Builds the package; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use jde replication and data policy for this task
   - Help me apply jde replication and data policy to my current project
 name_zh: "《Journal of Development Economics》复现包与数据政策"
+description_ar: "استخدمها عند تجميع إيداع البيانات والكود لتقديم إلى Journal of Development Economics (JDE) أو ورقة مقبولة — سياسة التكرار الإلزامية لـ JDE، والاستضافة على Mendeley Data، وإمكانية طلب البيانات/الكود في مرحلة المراجعة. تبني الحزمة؛ ولا تجري التحليل."
 description_zh: "为 Journal of Development Economics 投稿或已录用论文组装数据与代码存缴包：落实该刊强制的复现政策、Mendeley Data 托管方式，以及评审阶段就可能被索取数据和代码的准备。"
 examples_zh:
   - "按 Journal of Development Economics 的强制复现政策，帮我整理这篇田野实验论文的 Mendeley Data 存缴包"
   - "我们的政府微观数据不能公开，JDE 的数据政策允许怎么处理？"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات — JDE لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات — JDE على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jde-replication-and-data-policy)

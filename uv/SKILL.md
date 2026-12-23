@@ -1,5 +1,6 @@
 ---
 name: uv
+name_ar: "أداة uv لإدارة حزم Python"
 description: >-
   Installs Python packages, creates virtual environments, locks dependencies and
   manages Python versions with one fast command-line tool that replaces pip,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - package-manager
@@ -23,11 +25,15 @@ examples:
   - Use uv for this task
   - Help me apply uv to my current project
 name_zh: "uv Python 工具链"
+description_ar: "يثبّت حزم Python وينشئ بيئات افتراضية ويثبّت الاعتماديات ويدير إصدارات Python بأداة سطر أوامر واحدة سريعة تحل محل pip وpip-tools وpipx وpoetry وpyenv وvirtualenv. يُستخدم عندما يطلب المستخدم إعداد مشروع Python، أو إضافة اعتمادية أو ترقيتها، أو إنشاء ملف قفل، أو الترحيل من requirements.txt، أو تشغيل سكربت باعتماديات مضمّنة، أو تثبيت إصدار Python، أو تشغيل أداة عبر uvx، أو تسريع التثبيت في CI وDocker."
 description_zh: >-
   使用 uv 这个单文件命令行工具完成 Python 包安装、虚拟环境创建、依赖锁定和 Python 版本管理，可替代 pip、pip-tools、pipx、poetry、pyenv 和 virtualenv。
 examples_zh:
   - "用 uv 建一个带 lockfile 的项目，把 requirements.txt 的依赖迁过来"
   - "写一个带内联依赖的单文件脚本，用 uv run 直接跑起来"
+examples_ar:
+  - "استخدم أداة uv لإدارة حزم Python لهذه المهمة"
+  - "ساعدني في تطبيق أداة uv لإدارة حزم Python على مشروعي الحالي"
 ---
 
 # uv — Fast Python package and project manager

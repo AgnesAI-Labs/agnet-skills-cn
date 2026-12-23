@@ -1,17 +1,23 @@
 ---
 name: tmux
+name_ar: "التحكم في جلسات tmux"
 name_zh: "tmux 会话控制"
+description_ar: "التحكم في جلسات وألواح tmux لواجهات CLI التفاعلية: السرد، والتقاط الإخراج، وإرسال المفاتيح، ولصق النص، ومراقبة المطالبات."
 description: "Control tmux sessions/panes for interactive CLIs: list, capture output, send keys, paste text, monitor prompts."
 description_zh: "控制已有的交互式 tmux 会话/窗格：列出会话、捕获输出、发送按键、粘贴文本与监听提示符；一次性命令用普通 shell，新的后台任务用后台执行。要操作交互式终端会话时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send a command to the running tmux pane"
   - "Capture the output of that session"
 examples_zh:
   - "往运行中的 tmux 窗格发个命令"
   - "把那个会话的输出抓下来"
+examples_ar:
+  - "أرسل أمرًا إلى لوح tmux قيد التشغيل"
+  - "التقط إخراج تلك الجلسة"
 author: OpenClaw
 version: 1.0.0
 tags:

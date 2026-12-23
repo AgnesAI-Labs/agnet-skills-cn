@@ -1,17 +1,23 @@
 ---
 name: datanalysis-credit-risk
+name_ar: "تحليل مخاطر الائتمان"
 name_zh: "信贷风险数据清洗"
+description_ar: "خط تنظيف بيانات مخاطر الائتمان وفرز المتغيرات لنمذجة ما قبل القرض. استخدمه عند العمل مع بيانات ائتمان خام تحتاج تقييم جودة أو تحليل القيم المفقودة أو اختيار المتغيرات قبل النمذجة. يغطي تحميل البيانات وتنسيقها، وتصفية الفترات الشاذة، وحساب معدل الفقد، وإزالة المتغيرات عالية الفقد، وتصفية المتغيرات منخفضة IV، وإزالة المتغيرات عالية PSI، وإزالة الضوضاء بـ Null Importance، وإزالة المتغيرات عالية الارتباط، وتوليد تقرير التنظيف. السيناريوهات المطبقة تنظيف بيانات مخاطر الائتمان وفرز المتغيرات والمعالجة المسبقة لنمذجة ما قبل القرض."
 description: Credit risk data cleaning and variable screening pipeline for pre-loan modeling. Use when working with raw credit data that needs quality assessment,  missing value analysis, or variable selection before modeling. it covers data loading and formatting, abnormal period filtering, missing rate calculation, high-missing variable removal,low-IV variable filtering, high-PSI variable removal, Null Importance denoising, high-correlation variable removal, and cleaning report generation. Applicable scenarios arecredit risk data cleaning, variable screening, pre-loan modeling preprocessing.
 description_zh: "面向贷前建模的信贷数据清洗与变量筛选流水线：数据加载格式化、异常期过滤、缺失率计算、高缺失变量剔除、低 IV 过滤、高 PSI 剔除、Null Importance 去噪、高相关变量删除与清洗报告生成。建模前的数据预处理时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Clean this credit dataset before modeling"
   - "Screen variables for the pre-loan model"
 examples_zh:
   - "建模前清洗一下这份信贷数据"
   - "给贷前模型做变量筛选"
+examples_ar:
+  - "نظّف مجموعة بيانات الائتمان هذه قبل النمذجة"
+  - "افرز المتغيرات لنموذج ما قبل القرض"
 author: GitHub
 version: 1.0.0
 tags:

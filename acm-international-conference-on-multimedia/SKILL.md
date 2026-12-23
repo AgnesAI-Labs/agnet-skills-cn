@@ -1,5 +1,6 @@
 ---
 name: "acm-international-conference-on-multimedia"
+name_ar: "مؤتمر ACM MM للوسائط المتعددة"
 description: >-
   Use when targeting ACM International Conference on Multimedia (ACM MM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for multimedia.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - international
@@ -17,10 +19,14 @@ examples:
   - Use acm international conference on multimedia for this task
   - Help me apply acm international conference on multimedia to my current project
 name_zh: "ACM MM 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM International Conference on Multimedia (ACM MM) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للوسائط المتعددة."
 description_zh: "多媒体检索、生成、多模态学习、音视频—语言系统与媒体应用论文能否投 ACM MM？技能关注跨模态贡献与完整评估协议，并说明定位框架、证据标准、投稿周期核查、审稿回复准备和桌拒风险。"
 examples_zh:
   - "我这篇音视频多模态生成论文适合投 ACM MM 吗？"
   - "帮我按 ACM MM 的多模态评估标准补强这篇论文的实验和基线"
+examples_ar:
+  - "استخدم مؤتمر ACM MM للوسائط المتعددة لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر ACM MM للوسائط المتعددة على مشروعي الحالي"
 ---
 
 # ACM International Conference on Multimedia (ACM MM)

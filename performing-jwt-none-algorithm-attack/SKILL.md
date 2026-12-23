@@ -1,5 +1,6 @@
 ---
 name: "performing-jwt-none-algorithm-attack"
+name_ar: "هجوم JWT none"
 description: >-
   Execute and test the JWT none algorithm attack, crafting tokens with the alg header set to none using PyJWT and an intercepting proxy (Burp Suite/mitmproxy) to bypass signature verification and forge arbitrary claims. Use during authorized penetration tests or security assessments of applications that use JWT for authentication or authorization, to validate that the server rejects unsigned tokens.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - jwt
   - none
@@ -17,10 +19,14 @@ examples:
   - Use performing jwt none algorithm attack for this task
   - Help me apply performing jwt none algorithm attack to my current project
 name_zh: "JWT none 算法攻击"
+description_ar: "نفّذ واختبر هجوم خوارزمية none في JWT، بصياغة رموز تحمل ترويسة alg مضبوطة على none باستخدام PyJWT ووكيل معترض (Burp Suite/mitmproxy) لتجاوز التحقق من التوقيع وتزوير مزاعم عشوائية. استخدمه أثناء اختبار اختراق مصرّح به أو تقييمات أمنية لتطبيقات تستخدم JWT للمصادقة أو التفويض، للتحقق من رفض الخادم للرموز غير الموقّعة."
 description_zh: "构造 alg 头为 none 的 JWT 令牌，配合 PyJWT 和 Burp Suite/mitmproxy 拦截代理测试服务端是否接受未签名令牌，以伪造任意声明验证签名校验绕过风险。"
 examples_zh:
   - "用 PyJWT 生成 alg=none 的令牌，测试这个接口是否校验签名"
   - "在授权渗透中拿现有 JWT 篡改 claims 并去掉签名，看后端会不会放行"
+examples_ar:
+  - "استخدم هجوم JWT none لهذه المهمة"
+  - "ساعدني في تطبيق هجوم JWT none على مشروعي الحالي"
 ---
 
 # Performing JWT None Algorithm Attack

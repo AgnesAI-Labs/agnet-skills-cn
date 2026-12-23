@@ -1,5 +1,6 @@
 ---
 name: "nsdi-artifact-evaluation"
+name_ar: "تقييم قطع NSDI"
 description: >-
   Use when preparing an accepted NSDI paper's artifact for badge evaluation — packaging code, traces, and testbed recipes for the AEC, choosing which badges to pursue, choosing among Artifacts Available / Functional / Results Reproduced, meeting Zenodo-style permanence expectations, hitting the per-cycle artifact deadlines, and timing public release to stay eligible for the Community Award.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use nsdi artifact evaluation for this task
   - Help me apply nsdi artifact evaluation to my current project
 name_zh: "NSDI 产物评估"
+description_ar: "استخدمه عند إعداد قطعة أثرية لورقة NSDI مقبولة لتقييم الشارات — تغليف الكود والآثار ووصفات منصات الاختبار لـ AEC، واختيار الشارات التي تسعى إليها، والاختيار بين Artifacts Available / Functional / Results Reproduced، وتلبية توقعات الدوام بأسلوب Zenodo، والوفاء بمواعيد القطع الأثرية لكل دورة، وتوقيت الإصدار العام للبقاء مؤهلًا لجائزة المجتمع."
 description_zh: "已录用的 NSDI 论文如何做产物评估：打包代码、trace 与测试床配置，在 Artifacts Available、Functional、Results Reproduced 三类徽章中选定目标，满足 Zenodo 等永久存档要求，赶在每轮截止日期前提交，并配合公开时间争取 Community Award。"
 examples_zh:
   - "NSDI 论文录用了，帮我规划 artifact evaluation 该冲哪几个徽章"
   - "我要把 NSDI 的代码和 trace 放到 Zenodo 拿 Available 徽章，清单怎么写？"
+examples_ar:
+  - "استخدم تقييم قطع NSDI لهذه المهمة"
+  - "ساعدني في تطبيق تقييم قطع NSDI على مشروعي الحالي"
 ---
 
 # NSDI Artifact Evaluation

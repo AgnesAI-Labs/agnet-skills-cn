@@ -1,6 +1,8 @@
 ---
 name: azure-storage-blob-py
+name_ar: "Azure Blob Storage لـ Python"
 name_zh: "Blob 存储 Python"
+description_ar: "SDK الخاص بـ Azure Blob Storage لـ Python. تُستخدم لرفع blobs وتنزيلها وسردها وإدارة الحاويات ودورة حياة blob. المحفزات: «blob storage»، «BlobServiceClient»، «ContainerClient»، «BlobClient»، «upload blob»، «download blob»."
 description: |-
   Azure Blob Storage SDK for Python. Use for uploading, downloading, listing blobs, managing containers, and blob lifecycle.
   Triggers: "blob storage", "BlobServiceClient", "ContainerClient", "BlobClient", "upload blob", "download blob".
@@ -8,12 +10,16 @@ description_zh: "Azure Blob Storage Python SDK：上传、下载、列出 Blob�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Upload a dataframe as a blob in Python"
   - "List blobs in this container"
 examples_zh:
   - "把 DataFrame 作为 Blob 上传"
   - "列出这个容器里的 Blob"
+examples_ar:
+  - "ارفع DataFrame كـ blob في Python"
+  - "اسرد blobs في هذه الحاوية"
 author: Microsoft
 version: 1.0.0
 tags:

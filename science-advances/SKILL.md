@@ -1,5 +1,6 @@
 ---
 name: "science-advances"
+name_ar: "Science Advances"
 description: >-
   Use when targeting Science Advances (Sci Adv) or deciding whether a multidisciplinary open-access manuscript fits this AAAS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - science
   - advances
@@ -15,10 +17,14 @@ examples:
   - Use science advances for this task
   - Help me apply science advances to my current project
 name_zh: "《Science Advances》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة Science Advances (Sci Adv) أو تقرير ما إذا كانت مخطوطة متعددة التخصصات مفتوحة الوصول تناسب هذه المنصة التابعة لـ AAAS. يرمّز ملاءمة الدورية والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "判断多学科开放获取稿件是否适合 Science Advances：它比 Science 本刊范围更宽、意义门槛略低，但仍要求跨学科影响、方法严谨和清晰的社会或科学价值。"
 examples_zh:
   - "这篇跨学科论文适合投 Science Advances 吗？"
   - "帮我评估稿件和 Science Advances 的匹配度及直接拒稿风险"
+examples_ar:
+  - "استخدم Science Advances لهذه المهمة"
+  - "ساعدني في تطبيق Science Advances على مشروعي الحالي"
 ---
 
 # Science Advances (science-advances)

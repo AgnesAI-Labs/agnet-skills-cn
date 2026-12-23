@@ -1,5 +1,6 @@
 ---
 name: "pnasnexus-citation"
+name_ar: "مراجع PNAS Nexus"
 description: >-
   Use to get PNAS Nexus references right — note that PNAS Nexus accepts references in any readable style at submission (unlike flagship PNAS's strict numbered-by-appearance), so the job is internal consistency, completeness, resolvable in-text citations, and the [dataset] tag for data/software. Production follows the Council of Science Editors (CSE) parent style with US spelling; prepare a single consistent style that converts cleanly.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - citation
@@ -15,10 +17,14 @@ examples:
   - Use pnasnexus citation for this task
   - Help me apply pnasnexus citation to my current project
 name_zh: "《PNAS Nexus》引用格式"
+description_ar: "يُستخدم لضبط مراجع PNAS Nexus — لاحظ أن PNAS Nexus يقبل المراجع بأي نمط مقروء عند التقديم (بعكس PNAS الرئيسية الصارمة بترقيم حسب الظهور)، لذا المهم هو الاتساق الداخلي والاكتمال والاستشهادات النصية القابلة للحل ووسم [dataset] للبيانات/البرمجيات. تتبع الإنتاج نمط المجلس العلمي لمحرري العلوم (CSE) مع الإملاء الأمريكي؛ جهّز نمطاً واحداً متسقاً يتحول بسلاسة."
 description_zh: "整理 PNAS Nexus 的参考文献：投稿阶段接受任意可读体例，重点是内部一致、条目完整、文内引用可解析，以及数据集和软件用 [dataset] 标签；同时为后续 CSE 期刊体例转换做好准备。"
 examples_zh:
   - "PNAS Nexus 投稿对参考文献格式到底有没有硬性要求？帮我检查一致性"
   - "我的数据集只贴了网址，按 PNAS Nexus 该改成什么引用格式？"
+examples_ar:
+  - "استخدم مراجع PNAS Nexus لهذه المهمة"
+  - "ساعدني في تطبيق مراجع PNAS Nexus على مشروعي الحالي"
 ---
 
 # Reference Style (pnasnexus-citation)

@@ -1,5 +1,6 @@
 ---
 name: rest-api
+name_ar: "REST API"
 description: >-
   Design and build RESTful APIs. Use when a user asks to create a REST API,
   design API endpoints, implement CRUD operations, add authentication to an API,
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - rest
   - api
@@ -25,11 +27,15 @@ examples:
   - Use rest api for this task
   - Help me apply rest api to my current project
 name_zh: "REST API 设计"
+description_ar: "تصميم وبناء واجهات API بأسلوب REST. يُستخدم عندما يطلب المستخدم إنشاء REST API، أو تصميم نقاط نهاية API، أو تنفيذ عمليات CRUD، أو إضافة مصادقة إلى API، أو التعامل مع الترقيم والتصفية، أو إعداد إصدارات API، أو توليد وثائق OpenAPI/Swagger، أو تنفيذ تحديد المعدل، أو بناء البرمجيات الوسيطة، أو التعامل مع رفع الملفات، أو إضافة CORS، أو تنفيذ HATEOAS، أو هيكلة خلفية Express/Fastify/Koa/Flask/FastAPI. يغطي طرق HTTP، ورموز الحالة، ونمذجة الموارد، ومعالجة الأخطاء، والتحقق، وأنماط النشر الإنتاجي."
 description_zh: >-
   设计和实现生产级 RESTful API，涵盖资源建模、HTTP 方法与状态码、认证、校验、分页过滤、版本管理、OpenAPI 文档、限流以及 Express 和 FastAPI 示例。
 examples_zh:
   - "帮我给项目管理应用设计一套带分页和鉴权的 REST API"
   - "用 FastAPI 实现这些接口并自动生成 OpenAPI 文档"
+examples_ar:
+  - "استخدم REST API لهذه المهمة"
+  - "ساعدني في تطبيق REST API على مشروعي الحالي"
 ---
 
 # REST API

@@ -1,5 +1,6 @@
 ---
 name: linkedin-post-optimizer
+name_ar: "تحسين منشورات LinkedIn"
 description: >-
   Professional narrative style with line breaks, hashtag strategy, and hooks in
   first 2 lines to avoid truncation
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - linkedin
   - post
@@ -17,11 +19,15 @@ examples:
   - Use linkedin post optimizer for this task
   - Help me apply linkedin post optimizer to my current project
 name_zh: "领英帖文优化器"
+description_ar: "أسلوب سرد احترافي مع فواصل أسطر واستراتيجية وسوم (hashtags) وخطافات في أول سطرين لتجنب الاقتطاع."
 description_zh: >-
   以专业叙事风格优化 LinkedIn 帖子，包括合理分段、前两行设置吸引眼球的钩子以防折叠截断、话题标签策略，并给出可直接套用的写法和改进建议。
 examples_zh:
   - "帮我优化这条领英帖子的开头两行，别让预览被截断"
   - "给这篇产品复盘帖加上合适的话题标签和分段，让它更易读"
+examples_ar:
+  - "استخدم تحسين منشورات LinkedIn لهذه المهمة"
+  - "ساعدني في تطبيق تحسين منشورات LinkedIn على مشروعي الحالي"
 ---
 
 # Linkedin Post Optimizer

@@ -1,5 +1,6 @@
 ---
 name: "the-art-bulletin"
+name_ar: "مجلة The Art Bulletin"
 description: >-
   Use when targeting The Art Bulletin or deciding whether an art-history manuscript fits this venue. Encodes the journal's fit as the CAA generalist flagship across all periods and regions, the original-argument and close-visual-analysis bar, primary-source command, Chicago house style, image-rights expectations, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - art
   - bulletin
@@ -15,10 +17,14 @@ examples:
   - Use the art bulletin for this task
   - Help me apply the art bulletin to my current project
 name_zh: "《The Art Bulletin》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Art Bulletin أو تحديد ما إذا كانت مخطوطة تاريخ فن تناسب هذه الوجهة. يشفّر ملاءمة المجلة بصفتها منبر CAA العام عبر جميع العصور والمناطق ومعيار الحجة الأصيلة والتحليل البصري الدقيق وإتقان المصادر الأولية وأسلوب Chicago وتوقعات حقوق الصور وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断艺术史稿件是否适合投《The Art Bulletin》：作为美国学院艺术协会的综合性旗舰刊，覆盖各时期、媒介和地区，要求原创学术论点、细致的视觉分析和一手文献掌握，并核查芝加哥体例和图像版权。"
 examples_zh:
   - "这篇研究文艺复兴绘画的艺术史论文适合投 The Art Bulletin 吗"
   - "帮我按《艺术公报》的标准检查视觉分析、图像版权和芝加哥体例"
+examples_ar:
+  - "استخدم مجلة The Art Bulletin لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Art Bulletin على مشروعي الحالي"
 ---
 
 # The Art Bulletin (the-art-bulletin)

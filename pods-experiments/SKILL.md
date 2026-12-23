@@ -1,5 +1,6 @@
 ---
 name: "pods-experiments"
+name_ar: "أدلة تجارب PODS"
 description: >-
   Use when designing or auditing the analytical "evidence" of an ACM PODS paper — worst-case and average-case analyses, matching upper and lower bounds, dichotomy completeness, correct complexity assumptions, and the occasional empirical validation when a theory paper claims practicality — matching the rigor to the shape of each theoretical claim.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use pods experiments for this task
   - Help me apply pods experiments to my current project
 name_zh: "PODS 理论分析与证据"
+description_ar: "يُستخدم عند تصميم أو تدقيق «الأدلة» التحليلية لورقة ACM PODS — تحليلات أسوأ الحالات ومتوسط الحالة، ومطابقة الحدود العليا والدنيا، واكتمال الثنائية، وافتراضات التعقيد الصحيحة، والتحقق التجريبي العرضي عندما تدعي ورقة نظرية التطبيق العملي — بمطابقة الصرامة مع شكل كل ادعاء نظري."
 description_zh: "设计或审查 ACM PODS 论文的分析证据：最坏与平均情形分析、上下界匹配、二分法完备性、复杂度假设是否成立，以及理论论文声称实用性时的少量实证验证，让严谨程度匹配每类理论主张。"
 examples_zh:
   - "PODS 审稿人质疑我的最优性没有下界，帮我补一份匹配下界论证"
   - "我的复杂度结论用到的假设合理吗？按 PODS 标准检查一遍"
+examples_ar:
+  - "استخدم أدلة تجارب PODS لهذه المهمة"
+  - "ساعدني في تطبيق أدلة تجارب PODS على مشروعي الحالي"
 ---
 
 # PODS Experiments

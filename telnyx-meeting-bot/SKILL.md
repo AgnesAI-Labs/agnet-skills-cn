@@ -1,5 +1,6 @@
 ---
 name: "telnyx-meeting-bot"
+name_ar: "روبوت اجتماعات Telnyx"
 description: >-
   Use when an agent must join, observe, react in, transcribe, summarize, or follow up on a Zoom, Google Meet, Microsoft Teams, or Webex meeting with Telnyx Meeting Bot. Handles vague requests, request-specific live polling, name/phrase and semantic triggers, explicitly authorized speak/chat actions, recovery, and all implemented transcript artifact types.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - meeting
@@ -16,10 +18,14 @@ examples:
   - Use telnyx meeting bot for this task
   - Help me apply telnyx meeting bot to my current project
 name_zh: "Telnyx 会议机器人"
+description_ar: "استخدمه عندما يجب أن ينضم وكيل إلى اجتماع Zoom أو Google Meet أو Microsoft Teams أو Webex ويراقبه ويتفاعل فيه ويفرّغه ويلخّصه ويتابعه باستخدام Telnyx Meeting Bot. يتعامل مع الطلبات الغامضة، والاستطلاع الحي الخاص بكل طلب، والمحفّزات بالاسم/العبارة والدلالية، وإجراءات التحدث/الدردشة المصرّح بها صراحةً، والتعافي، وجميع أنواع مخرجات النص المفرّغ المنفّذة."
 description_zh: "让智能体加入 Zoom、Google Meet、Microsoft Teams 或 Webex 会议并观察、转写、总结和跟进：支持实时监听已定稿转写、名称/短语与语义触发、明确授权的发言或聊天操作、故障恢复以及各种转写产物。"
 examples_zh:
   - "让会议机器人加入这个 Zoom 会议并生成会后纪要"
   - "加入 Teams 会议，有人提到预算时给我发通知"
+examples_ar:
+  - "استخدم روبوت اجتماعات Telnyx لهذه المهمة"
+  - "ساعدني في تطبيق روبوت اجتماعات Telnyx على مشروعي الحالي"
 ---
 
 # Telnyx Meeting Bot

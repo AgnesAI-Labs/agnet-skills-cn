@@ -1,5 +1,6 @@
 ---
 name: founder-mode
+name_ar: "وضع المؤسس"
 description: >-
   Use for /c-level-agents:founder-mode, or any founder strategy question that
   hasn't been routed yet. Sends it to the right C-suite advisor or the
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - founder
   - mode
@@ -17,11 +19,15 @@ examples:
   - Use founder mode for this task
   - Help me apply founder mode to my current project
 name_zh: "创始人 C-level 路由"
+description_ar: "استخدمه من أجل /c-level-agents:founder-mode، أو أي سؤال استراتيجي للمؤسس لم يُوجَّه بعد. يرسله إلى المستشار المناسب من مستوى C أو إلى قاعة المجلس."
 description_zh: >-
   把创始人的战略问题自动路由到合适的 C-level 顾问角色，多角色问题则触发董事会模式，无需记住各个斜杠命令，直接用自然语言提问即可。
 examples_zh:
   - "我想讨论融资节奏的问题，但不知道该找哪个顾问，帮我转一下"
   - "同时涉及产品和财务的定价决策，帮我召集董事会讨论"
+examples_ar:
+  - "استخدم وضع المؤسس لهذه المهمة"
+  - "ساعدني في تطبيق وضع المؤسس على مشروعي الحالي"
 ---
 
 # /c-level-agents:founder-mode — The Auto-Router

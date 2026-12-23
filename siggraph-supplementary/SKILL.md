@@ -1,5 +1,6 @@
 ---
 name: "siggraph-supplementary"
+name_ar: "المواد التكميلية لـ SIGGRAPH"
 description: >-
   Use when planning the SIGGRAPH / TOG supplemental package, especially the results video that reviewers weight heavily, plus comparison galleries, additional results, code and data, and appendices, and when deciding what evidence must live in the 7-page body versus the supplemental material.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use siggraph supplementary for this task
   - Help me apply siggraph supplementary to my current project
 name_zh: "SIGGRAPH 补充材料"
+description_ar: "يُستخدم عند تخطيط حزمة مواد SIGGRAPH / TOG التكميلية، لا سيما فيديو النتائج الذي يزنّه المراجعون بشدة، إضافة إلى معارض المقارنات والنتائج الإضافية والشيفرة والبيانات والملاحق، وعند تقرير الأدلة التي يجب أن تكون في متن الـ7 صفحات مقابل المواد التكميلية."
 description_zh: "规划 SIGGRAPH / TOG 补充材料包，重点是审稿人高度重视的结果视频，以及对比图集、额外结果、代码数据和附录，并决定哪些证据必须留在7页正文中。"
 examples_zh:
   - "SIGGRAPH 补充材料里的结果视频怎么组织最有效？"
   - "哪些结果必须放7页正文、哪些可以放补充视频？"
+examples_ar:
+  - "استخدم المواد التكميلية لـ SIGGRAPH لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية لـ SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Supplementary

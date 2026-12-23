@@ -1,5 +1,6 @@
 ---
 name: "acl-experiments"
+name_ar: "تجارب ACL"
 description: >-
   Use when designing or auditing experiments for an ACL paper, covering tuned LLM baselines, multi-dataset and multilingual evaluation, statistical significance and variance, human evaluation with agreement reporting, contamination and prompt-sensitivity controls, ablations, and error-analysis expectations in NLP reviewing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use acl experiments for this task
   - Help me apply acl experiments to my current project
 name_zh: "ACL 实验设计"
+description_ar: "يُستخدم عند تصميم أو تدقيق التجارب لورقة ACL، ويغطي خطوط أساس LLM مضبوطة، والتقييم متعدد مجموعات البيانات ومتعدد اللغات، والأهمية الإحصائية والتباين، والتقييم البشري مع الإبلاغ عن الاتفاق، وضوابط التلوث وحساسية المطالبات، والاستئصال، وتوقعات تحليل الأخطاء في مراجعة NLP."
 description_zh: "为 ACL 投稿设计或审查实验：公平调优的 LLM 基线、多数据集与多语言评估、统计显著性与方差、带一致性指标的人工评估、数据污染与提示词敏感性控制、消融和错误分析，体现自然语言处理评审对可辩护测量的要求。"
 examples_zh:
   - "审稿人说我 LLM 基线没调好，帮我重做 ACL 实验的基线对比和显著性检验"
   - "帮我检查这篇 ACL 论文有没有做数据污染测试和提示词敏感性分析"
+examples_ar:
+  - "استخدم تجارب ACL لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ACL على مشروعي الحالي"
 ---
 
 # ACL Experiments

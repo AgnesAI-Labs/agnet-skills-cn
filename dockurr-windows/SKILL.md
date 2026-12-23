@@ -1,5 +1,6 @@
 ---
 name: dockurr-windows
+name_ar: "Windows داخل Docker"
 description: >-
   Runs a real Windows desktop or server inside a Docker container on a Linux
   host with KVM, using a QEMU virtual machine that installs itself and is viewed
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - windows
   - docker
@@ -24,11 +26,15 @@ examples:
   - Use dockurr windows for this task
   - Help me apply dockurr windows to my current project
 name_zh: "dockurr/windows 容器运行 Windows"
+description_ar: "يشغّل سطح مكتب أو خادم Windows حقيقيًا داخل حاوية Docker على مضيف Linux مع KVM، باستخدام جهاز افتراضي QEMU يثبّت نفسه ويُعرض في متصفح أو عبر RDP. استخدمها عندما يطلب شخص «run Windows in Docker» أو «spin up a disposable Windows 11 test machine» أو «test a Windows installer from Linux» أو «get a Windows VM with RDP» أو «dockur windows» أو «unattended Windows install with a compose file». تغطي إعداد الصورة، وقيم VERSION، والموارد، والمجلدات المشتركة، وسكربتات الإقلاع الأول، والوصول عبر RDP، والترخيص."
 description_zh: >-
   在 Linux 主机通过 Docker 与 KVM 启动 QEMU 虚拟机运行真实 Windows 桌面或服务器，支持无人值守安装、浏览器查看和 RDP 远程访问。
 examples_zh:
   - "帮我在 Docker 里起一台 Windows 11 测试机，用 RDP 连接"
   - "用 compose 文件无人值守安装 Windows Server，并配置共享文件夹"
+examples_ar:
+  - "استخدم Windows داخل Docker لهذه المهمة"
+  - "ساعدني في تطبيق Windows داخل Docker على مشروعي الحالي"
 ---
 
 # dockurr/windows — Windows in a Docker container

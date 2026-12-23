@@ -1,5 +1,6 @@
 ---
 name: sap
+name_ar: "SAP"
 description: >-
   Connect to SAP S/4HANA (OData APIs), SAP Business One (Service Layer) and
   build SAP CAP applications on SAP BTP with Node.js. Use when a user asks to
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - sap
   - erp
@@ -23,11 +25,15 @@ examples:
   - Use sap for this task
   - Help me apply sap to my current project
 name_zh: "SAP 系统集成与 CAP 开发"
+description_ar: "يتصل بـ SAP S/4HANA (واجهات OData API) وSAP Business One (Service Layer) ويبني تطبيقات SAP CAP على SAP BTP بـ Node.js. يُستخدم عندما يطلب مستخدم قراءة أو إنشاء شركاء أعمال أو طلبات بيع أو أوامر شراء في S/4HANA، أو أتمتة مستندات Business One، أو تهيئة خدمة CAP، أو مزامنة SAP مع Shopify أو نظام خارجي آخر. يغطي معالجة OAuth وCSRF، وعميل SAP Cloud SDK HTTP، وأنماط تكامل الاستقصاء والويب هوك."
 description_zh: >-
   连接 SAP S/4HANA 的 OData API 和 SAP Business One 的 Service Layer，处理 OAuth 与 CSRF 认证、读写业务伙伴和销售采购订单，并用 CAP 在 SAP BTP 上构建 Node.js 服务。
 examples_zh:
   - "帮我通过 OData API 在 S/4HANA 里创建一个采购订单"
   - "用 SAP CAP 搭一个服务把 Shopify 订单同步成 S/4HANA 销售订单"
+examples_ar:
+  - "استخدم SAP لهذه المهمة"
+  - "ساعدني في تطبيق SAP على مشروعي الحالي"
 ---
 
 # SAP

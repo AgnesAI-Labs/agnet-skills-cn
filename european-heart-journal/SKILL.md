@@ -1,5 +1,6 @@
 ---
 name: "european-heart-journal"
+name_ar: "مجلة European Heart Journal"
 description: >-
   Use when targeting European Heart Journal (EHJ) or deciding whether a cardiovascular manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - european
   - heart
@@ -16,10 +18,14 @@ examples:
   - Use european heart journal for this task
   - Help me apply european heart journal to my current project
 name_zh: "《European Heart Journal》期刊匹配"
+description_ar: "استخدمه عند استهداف مجلة European Heart Journal (EHJ) أو تقرير ما إذا كانت مخطوطة في أمراض القلب والأوعية تناسب هذه المنصة. يرمّز ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، والأسلوب الداخلي، وإعادة الفحص الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断心血管稿件是否适合投欧洲心脏病学会旗舰期刊 European Heart Journal，关注能影响 ESC 指南的临床试验、泛欧注册登记分析和大规模流行病学，并检查临床相关性与投稿格式要求。"
 examples_zh:
   - "这篇心血管注册研究投 European Heart Journal 合适吗？"
   - "EHJ 和 Circulation 怎么选，我的试验数据更匹配哪家？"
+examples_ar:
+  - "استخدم مجلة European Heart Journal لهذه المهمة"
+  - "ساعدني في تطبيق مجلة European Heart Journal على مشروعي الحالي"
 ---
 
 # European Heart Journal (european-heart-journal)

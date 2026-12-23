@@ -1,17 +1,23 @@
 ---
 name: typescript-mcp-server-generator
+name_ar: "مولّد خوادم MCP بـ TypeScript"
 name_zh: "TypeScript MCP 服务器生成"
+description_ar: "استخدم هذه المهارة عندما يريد المستخدم إنشاء خادم Model Context Protocol (MCP) جديد بـ TypeScript أو Node.js. استخدمها أيضاً لكشف شيفرة TypeScript أو API أو قاعدة بيانات لعملاء الذكاء الاصطناعي كأدوات MCP. تنشئ المهارة مشروع npm مع MCP TypeScript SDK 2.x واختبارات Vitest وإعداد العميل. لا تستخدمها لعميل MCP أو لخادم بلغة أخرى."
 description: Use this skill when the user wants to create a new Model Context Protocol (MCP) server in TypeScript or Node.js. Also use it to expose TypeScript code, an API, or a database to AI clients as MCP tools. The skill makes an npm project with the MCP TypeScript SDK 2.x, Vitest tests, and client configuration. Do not use it for an MCP client or for a server in another language.
 description_zh: "用官方 MCP TypeScript SDK 2.x 生成 TypeScript/Node.js 的 MCP 服务器项目：npm 工程、Vitest 测试与客户端配置；也用于把 TS 代码、API 或数据库暴露成 MCP 工具。要建 TS 版 MCP 服务器时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Generate a TypeScript MCP server project"
   - "Expose this API as MCP tools"
 examples_zh:
   - "生成一个 TS 版 MCP 服务器项目"
   - "把这个 API 暴露成 MCP 工具"
+examples_ar:
+  - "أنشئ مشروع خادم MCP بـ TypeScript"
+  - "اكشف هذا API كأدوات MCP"
 author: GitHub
 version: 1.0.0
 tags:

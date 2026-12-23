@@ -1,5 +1,6 @@
 ---
 name: "conducting-gdpr-compliance-assessment"
+name_ar: "تقييم الامتثال لـ GDPR"
 description: >-
   Conduct comprehensive GDPR compliance assessments by evaluating data processing activities against EU Regulation 2016/679, including Article 30 records of processing, lawful basis validation, data subject rights implementation, Data Protection Impact Assessments (DPIAs) under Article 35, breach notification procedures, international transfer safeguards (SCCs, adequacy decisions), and technical/organizational measures under Article 32. Use when processing personal data of EU residents, preparing for supervisory authority audits, implementing privacy-by-design for new systems, scoping compliance gaps for M&A due diligence, assessing third-party processors, or responding to data subject access requests at scale. Incorporates 2026 guidance from ICO, EDPB, and post-Data (Use and Access) Act 2025 UK-GDPR considerations. Do not use for implementing specific Article 32 controls — use implementing-gdpr-data-protection-controls; or for DSAR automation — use implementing-gdpr-data-subject-access-request.
 author: "dakshverma23"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - gdpr
   - compliance
@@ -16,10 +18,14 @@ examples:
   - Use conducting gdpr compliance assessment for this task
   - Help me apply conducting gdpr compliance assessment to my current project
 name_zh: "GDPR 合规评估"
+description_ar: "أجرِ تقييمات شاملة للامتثال لـ GDPR بتقييم أنشطة معالجة البيانات مقابل لائحة الاتحاد الأوروبي 2016/679، بما في ذلك سجلات المعالجة وفق المادة 30، والتحقق من الأساس القانوني، وتنفيذ حقوق أصحاب البيانات، وتقييمات أثر حماية البيانات (DPIAs) وفق المادة 35، وإجراءات الإبلاغ عن الاختراق، وضمانات النقل الدولي (SCCs، قرارات الكفاية)، والتدابير التقنية/التنظيمية وفق المادة 32. استخدمه عند معالجة البيانات الشخصية لمقيمي الاتحاد الأوروبي، أو الاستعداد لتدقيقات السلطة الإشرافية، أو تطبيق الخصوصية بالتصميم للأنظمة الجديدة، أو تحديد فجوات الامتثال للعناية الواجبة في الاندماج والاستحواذ، أو تقييم المعالجين الخارجيين، أو الرد على طلبات وصول أصحاب البيانات على نطاق واسع. يدمج إرشادات 2026 من ICO وEDPB واعتبارات UK-GDPR بعد Data (Use and Access) Act 2025. لا تستخدمه لتنفيذ ضوابط المادة 32 المحددة — استخدم implementing-gdpr-data-protection-controls؛ ولا لأتمتة DSAR — استخدم implementing-gdpr-data-subject-access-request."
 description_zh: "对照欧盟条例 2016/679 评估数据处理活动的 GDPR 合规性，覆盖第 30 条处理记录、合法性依据、数据主体权利、第 35 条数据保护影响评估、泄露通报、跨境传输保障和第 32 条技术组织措施。"
 examples_zh:
   - "按 GDPR 要求评估我们的客户数据处理流程，检查处理记录和合法性依据是否齐全"
   - "准备监管机构审计，帮我们做一次 GDPR 合规差距评估并列出整改项"
+examples_ar:
+  - "استخدم تقييم الامتثال لـ GDPR لهذه المهمة"
+  - "ساعدني في تطبيق تقييم الامتثال لـ GDPR على مشروعي الحالي"
 ---
 # Conducting GDPR Compliance Assessment
 

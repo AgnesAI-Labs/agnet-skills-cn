@@ -1,5 +1,6 @@
 ---
 name: vector
+name_ar: "Vector لخطوط بيانات المراقبة"
 description: >-
   Vector is a high-performance observability data pipeline written in Rust and
   maintained by Datadog. It collects, transforms and routes logs, metrics and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - log-pipeline
   - data-pipeline
@@ -23,11 +25,15 @@ examples:
   - Use vector for this task
   - Help me apply vector to my current project
 name_zh: "Vector 可观测数据管道"
+description_ar: "Vector خط أنابيب بيانات مراقبة عالي الأداء مكتوب بلغة Rust وتديره Datadog. يجمع السجلات والمقاييس والتتبعات من أي مصدر ويحوّلها ويوجّهها إلى أي وجهة باستخدام إعدادات TOML أو YAML ولغة VRL remap. يُستخدم لاستبدال Logstash أو Fluentd أو Filebeat، أو تصفية السجلات المزعجة وأخذ عيناتها، أو الأرشفة إلى S3، أو كتابة vector.toml وVRL وتصحيحهما واختبارات الوحدة `vector test`."
 description_zh: >-
   Vector 是用 Rust 编写、由 Datadog 维护的高性能可观测性数据管道，通过 TOML 或 YAML 配置和 VRL 语言采集、转换并路由日志、指标与链路数据，可替代 Logstash、Fluentd 或 Filebeat。
 examples_zh:
   - "写一份 vector.toml，把 Node.js 服务的日志过滤采样后归档到 S3"
   - "这段 VRL remap 转换一直报错，帮我调试并补上 vector test 单元测试"
+examples_ar:
+  - "استخدم Vector لخطوط بيانات المراقبة لهذه المهمة"
+  - "ساعدني في تطبيق Vector لخطوط بيانات المراقبة على مشروعي الحالي"
 ---
 
 # Vector — High-Performance Observability Data Pipeline

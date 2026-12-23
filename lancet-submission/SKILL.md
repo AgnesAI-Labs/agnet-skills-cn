@@ -1,5 +1,6 @@
 ---
 name: "lancet-submission"
+name_ar: "التقديم إلى The Lancet"
 description: >-
   Use as the final preflight before submitting to The Lancet — a complete checklist across importance, registration, reporting guideline + flow diagram, statistics, structured abstract, the Research in context panel, ethics/declarations/data-sharing, and required files. Bundles a checklist and a cover-letter template.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use lancet submission for this task
   - Help me apply lancet submission to my current project
 name_zh: "《The Lancet》投稿检查"
+description_ar: "استخدم هذه المهارة كفحص نهائي قبل التقديم إلى The Lancet — قائمة تحقق شاملة تغطي الأهمية والتسجيل وإرشاد الإبلاغ ومخطط السير والإحصاءات والملخص البنيوي ولوحة Research in context والأخلاقيات/الإقرارات/مشاركة البيانات والملفات المطلوبة. تتضمن قائمة تحقق وقالب خطاب تغطية."
 description_zh: "作为投《The Lancet》前的最终预检，逐项核对重要性定位、试验注册、报告规范与流程图、统计、结构化摘要、Research in context 栏目、伦理声明与数据共享以及所需文件，并附带检查清单和投稿信模板。"
 examples_zh:
   - "稿件要投柳叶刀了，帮我跑一遍最后的投稿预检清单"
   - "帮我核对所有 lancet 系列技能要求的产出是不是都齐了，并起草投稿信"
+examples_ar:
+  - "استخدم التقديم إلى The Lancet لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى The Lancet على مشروعي الحالي"
 ---
 
 # Submission Preflight (lancet-submission)

@@ -1,5 +1,6 @@
 ---
 name: "jama-reporting-standards"
+name_ar: "JAMA: معايير الإبلاغ"
 description: >-
   Use when selecting and completing the EQUATOR-network reporting checklist and flow diagram for a JAMA manuscript (CONSORT, STROBE, PRISMA, STARD, and design-specific guidelines). Maps design to checklist; it does NOT design the study or write the statistics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - reporting
@@ -16,10 +18,14 @@ examples:
   - Use jama reporting standards for this task
   - Help me apply jama reporting standards to my current project
 name_zh: "《JAMA》报告规范"
+description_ar: "يُستخدم عند اختيار واستكمال قائمة فحص الإبلاغ ومخطط التدفق لشبكة EQUATOR لمخطوطة JAMA (CONSORT، STROBE، PRISMA، STARD، والإرشادات الخاصة بالتصميم). يطابق التصميم بقائمة الفحص؛ ولا يصمم الدراسة أو يكتب الإحصاءات."
 description_zh: "根据研究设计为 JAMA 稿件选择并填写 EQUATOR 网络报告清单与流程图，覆盖 CONSORT、STROBE、PRISMA、STARD 等指南；不负责研究设计或统计。"
 examples_zh:
   - "我的 JAMA 随机试验该用 CONSORT 还是 STROBE，帮我选清单并填好"
   - "帮我按 PRISMA 准备 JAMA 系统综述的报告清单和研究筛选流程图"
+examples_ar:
+  - "استخدم JAMA: معايير الإبلاغ لهذه المهمة"
+  - "ساعدني في تطبيق JAMA: معايير الإبلاغ على مشروعي الحالي"
 ---
 
 # Reporting Standards (jama-reporting-standards)

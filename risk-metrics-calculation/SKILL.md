@@ -1,5 +1,6 @@
 ---
 name: risk-metrics-calculation
+name_ar: "حساب مقاييس المخاطر"
 description: >-
   Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and
   drawdown analysis. Use when measuring portfolio risk, implementing risk
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - risk
   - metrics
@@ -18,11 +20,15 @@ examples:
   - Use risk metrics calculation for this task
   - Help me apply risk metrics calculation to my current project
 name_zh: "投资组合风险指标"
+description_ar: "احسب مقاييس مخاطر المحافظ بما في ذلك VaR وCVaR ونسبة Sharpe ونسبة Sortino وتحليل التراجع. استخدمه عند قياس مخاطر المحفظة، أو تنفيذ حدود المخاطر، أو بناء أنظمة مراقبة المخاطر."
 description_zh: >-
   计算投资组合的风险指标，包括 VaR、CVaR、Sharpe、Sortino 和回撤分析，适用于风险限额设置、风险监控仪表盘和风险调整收益评估。
 examples_zh:
   - "帮我计算这个投资组合的 VaR、CVaR 和最大回撤"
   - "根据这份持仓数据算一下 Sharpe 和 Sortino 比率"
+examples_ar:
+  - "استخدم حساب مقاييس المخاطر لهذه المهمة"
+  - "ساعدني في تطبيق حساب مقاييس المخاطر على مشروعي الحالي"
 ---
 
 # Risk Metrics Calculation

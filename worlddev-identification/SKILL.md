@@ -1,5 +1,6 @@
 ---
 name: "worlddev-identification"
+name_ar: "تحديد الهوية في World Development"
 description: >-
   Use when the inference logic is the bottleneck for a World Development (WD) manuscript — credible causal design for quantitative work, or a transparent inferential logic for qualitative and mixed-methods work. Stress-tests the strategy to WD's pluralist bar before exhibits are finalized.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use worlddev identification for this task
   - Help me apply worlddev identification to my current project
 name_zh: "《World Development》识别策略"
+description_ar: "يُستخدم عندما يكون منطق الاستدلال هو عنق الزجاجة لمخطوطة في World Development (WD) — تصميم سببي موثوق للعمل الكمي، أو منطق استدلالي شفاف للعمل النوعي والمختلط. يختبر الاستراتيجية مقابل معيار WD التعددي قبل الإنهاء النهائي للمعروضات."
 description_zh: "压测《World Development》稿件从证据到结论的推断逻辑：无论是计量论文的因果设计，还是质性、混合方法论文的透明推断链，都按该刊多元方法论标准检验，最好在定稿图表前使用。"
 examples_zh:
   - "审稿人说我的世界发展论文只是 OLS 加控制变量，帮我压测这个因果识别策略"
   - "我做的是质性访谈研究，怎么把从证据到结论的推断链条写得更透明"
+examples_ar:
+  - "استخدم تحديد الهوية في World Development لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الهوية في World Development على مشروعي الحالي"
 ---
 
 # Identification & Inference Strategy (worlddev-identification)

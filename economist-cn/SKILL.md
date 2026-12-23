@@ -1,5 +1,6 @@
 ---
 name: "economist-cn"
+name_ar: "مجلة الاقتصادي"
 description: >-
   Use when targeting 《经济学家》(Economist — 西南财经大学/四川社科学术基金会主办的理论经济学月刊, 1989 年创刊, CSSCI) or deciding whether a Chinese econ/policy manuscript fits this venue. Encodes the journal's fit, framing, abstract house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - economist
   - cn
@@ -15,10 +17,14 @@ examples:
   - Use economist cn for this task
   - Help me apply economist cn to my current project
 name_zh: "《经济学家》投稿定位"
+description_ar: "استخدمها عند استهداف مجلة «Economist» (مجلة شهرية نظرية في الاقتصاد تديرها جامعة الجنوب الغربي للتمويل والاقتصاد ومؤسسة سيتشوان الأكاديمية للعلوم الاجتماعية، تأسست 1989، CSSCI) أو تقرير ما إذا كانت مخطوطة صينية في الاقتصاد/السياسات تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، وأسلوب الملخص، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "《经济学家》选刊与投稿定位：适合中国式现代化、宏观调控、财政金融与收入分配等理论经济学议题，核对 100–200 字摘要要求、可能的邮寄投稿方式（待核实）及拒稿风险和改投方向。"
 examples_zh:
   - "我这篇关于高质量发展的理论论文投《经济学家》合不合适？"
   - "按《经济学家》的要求检查摘要和选题定位，并确认目前是邮寄还是官网投稿"
+examples_ar:
+  - "استخدم مجلة الاقتصادي لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الاقتصادي على مشروعي الحالي"
 ---
 
 # 《经济学家》投稿（economist-cn）

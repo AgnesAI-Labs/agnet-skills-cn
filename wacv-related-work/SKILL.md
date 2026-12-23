@@ -1,5 +1,6 @@
 ---
 name: "wacv-related-work"
+name_ar: "الأعمال ذات الصلة في WACV"
 description: >-
   Use when writing or auditing a WACV related-work section, covering how to position an applications or algorithms contribution against fast-moving vision literature, sibling-venue (CVPR/ICCV/ECCV) and arXiv concurrency, application-domain literature, double-blind self-citation, and verifying that cited "WACV papers" are actually WACV papers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - related
@@ -16,10 +18,14 @@ examples:
   - Use wacv related work for this task
   - Help me apply wacv related work to my current project
 name_zh: "WACV 相关工作"
+description_ar: "يُستخدم عند كتابة أو تدقيق قسم الأعمال ذات الصلة في ورقة WACV، ويغطي كيفية تحديد موقع مساهمة في التطبيقات أو الخوارزميات مقابل أدبيات الرؤية سريعة التغيّر، والتزامن مع المؤتمرات الشقيقة (CVPR/ICCV/ECCV) وarXiv، وأدبيات مجال التطبيق، والاستشهاد الذاتي في ظل التعمية المزدوجة، والتحقق من أن \"أوراق WACV\" المستشهد بها هي فعلًا أوراق WACV."
 description_zh: "撰写或审计 WACV 相关工作：把应用或算法贡献放进快速演进的视觉文献中，覆盖 CVPR/ICCV/ECCV 同期工作和 arXiv 预印本、应用领域文献、双盲自我引用，并核实所引的 WACV 论文确实是 WACV 论文。"
 examples_zh:
   - "帮我检查 WACV 论文相关工作是否覆盖了应用领域的文献和同期 CVPR 工作"
   - "我引用的几篇标成 WACV 的论文，帮我用 dblp 核实会议来源"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في WACV لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في WACV على مشروعي الحالي"
 ---
 
 # WACV Related Work

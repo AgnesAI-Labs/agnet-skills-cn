@@ -1,17 +1,23 @@
 ---
 name: chrome-devtools
+name_ar: "Chrome DevTools"
 name_zh: "Chrome DevTools 调试"
+description_ar: "أتمتة متصفح وتصحيح أخطاء وتحليل أداء بمستوى خبير باستخدام Chrome DevTools MCP. تُستخدم للتفاعل مع صفحات الويب، والتقاط لقطات الشاشة، وتحليل مرور الشبكة، وتوصيف الأداء."
 description: Expert-level browser automation, debugging, and performance analysis using Chrome DevTools MCP. Use for interacting with web pages, capturing screenshots, analyzing network traffic, and profiling performance.
 description_zh: "基于 Chrome DevTools MCP 的专家级浏览器自动化、调试与性能分析：操作网页、截图、抓网络流量与性能剖析。需要操控和检查真实浏览器时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Profile this page's performance"
   - "Capture a screenshot after clicking the button"
 examples_zh:
   - "给这个页面做一次性能分析"
   - "点完按钮后截个图"
+examples_ar:
+  - "حلّل أداء هذه الصفحة"
+  - "التقط لقطة شاشة بعد النقر على الزر"
 author: GitHub
 version: 1.0.0
 tags:

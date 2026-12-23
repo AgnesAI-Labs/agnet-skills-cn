@@ -1,5 +1,6 @@
 ---
 name: "performing-threat-modeling-with-owasp-threat-dragon"
+name_ar: "نمذجة التهديدات بـ OWASP Threat Dragon"
 description: >-
   Uses OWASP Threat Dragon (web or desktop) to build data flow diagrams, identify threats with STRIDE, LINDDUN, CIA, DIE, or PLOT4ai methodologies via its auto-generation rule engine, and produce PDF threat model reports. Use during secure design review of an application architecture to build a formal threat model and document mitigations for GRC compliance.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - modeling
@@ -17,10 +19,14 @@ examples:
   - Use performing threat modeling with owasp threat dragon for this task
   - Help me apply performing threat modeling with owasp threat dragon to my current project
 name_zh: "OWASP Threat Dragon 威胁建模"
+description_ar: "يستخدم OWASP Threat Dragon (الويب أو سطح المكتب) لبناء مخططات تدفق البيانات، وتحديد التهديدات بمنهجيات STRIDE وLINDDUN وCIA وDIE وPLOT4ai عبر محرك قواعد التوليد التلقائي، وإنتاج تقارير نمذجة تهديد PDF. استخدمه أثناء مراجعة التصميم الآمن لبنية تطبيق لبناء نموذج تهديد رسمي وتوثيق التخفيفات لامتثال GRC."
 description_zh: "使用 OWASP Threat Dragon 绘制数据流图，借助内置规则引擎按 STRIDE、LINDDUN、CIA、DIE 或 PLOT4ai 方法自动识别威胁，并导出 PDF 威胁模型报告，用于安全设计评审和 GRC 合规文档。"
 examples_zh:
   - "帮我把这个系统的架构图在 Threat Dragon 里建成数据流图并跑 STRIDE 威胁识别"
   - "给这次安全设计评审生成一份 Threat Dragon 的 PDF 威胁模型报告"
+examples_ar:
+  - "استخدم نمذجة التهديدات بـ OWASP Threat Dragon لهذه المهمة"
+  - "ساعدني في تطبيق نمذجة التهديدات بـ OWASP Threat Dragon على مشروعي الحالي"
 ---
 
 # Performing Threat Modeling with OWASP Threat Dragon

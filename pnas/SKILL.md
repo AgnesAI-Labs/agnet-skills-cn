@@ -1,5 +1,6 @@
 ---
 name: "pnas"
+name_ar: "PNAS"
 description: >-
   Use when targeting Proceedings of the National Academy of Sciences (PNAS) or deciding whether a multidisciplinary manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnas
 examples:
   - Use pnas for this task
   - Help me apply pnas to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》期刊概况与投稿策略"
+description_ar: "استخدمه عند استهداف Proceedings of the National Academy of Sciences (PNAS) أو تقرير ما إذا كانت مخطوطة متعددة التخصصات تناسب هذه الجهة. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "评估多学科稿件是否适合投《Proceedings of the National Academy of Sciences》（PNAS）：覆盖期刊定位、贡献框定、方法与证据门槛、社内写作风格、官方投稿复核以及直接拒稿的常见判断依据。"
 examples_zh:
   - "我这篇跨学科研究够不够 PNAS 的广泛意义门槛？"
   - "投 PNAS 前帮我按官方要求过一遍投稿检查和桌拒风险"
+examples_ar:
+  - "استخدم PNAS لهذه المهمة"
+  - "ساعدني في تطبيق PNAS على مشروعي الحالي"
 ---
 
 # Proceedings of the National Academy of Sciences (pnas)

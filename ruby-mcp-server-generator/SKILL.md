@@ -1,17 +1,23 @@
 ---
 name: ruby-mcp-server-generator
+name_ar: "مولّد خادم MCP بلغة Ruby"
 name_zh: "Ruby MCP 服务器生成"
+description_ar: "يولّد مشروع خادم Model Context Protocol كامل بلغة Ruby باستخدام الحزمة الرسمية MCP Ruby SDK."
 description: Generate a complete Model Context Protocol server project in Ruby using the official MCP Ruby SDK gem.
 description_zh: "用官方 MCP Ruby SDK gem 生成完整的 Ruby MCP 服务器项目。要新建 Ruby 版 MCP 服务器时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Generate a Ruby MCP server project"
   - "Scaffold tools and resources in Ruby"
 examples_zh:
   - "生成一个 Ruby 版 MCP 服务器项目"
   - "用 Ruby 搭一套工具和资源"
+examples_ar:
+  - "توليد مشروع خادم MCP بلغة Ruby"
+  - "تهيئة الأدوات والموارد بلغة Ruby"
 author: GitHub
 version: 1.0.0
 tags:

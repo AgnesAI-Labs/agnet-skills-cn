@@ -1,5 +1,6 @@
 ---
 name: understand-diff
+name_ar: "تحليل أثر الفروق (Understand-Anything)"
 description: >-
   Works out what a branch, pull request or uncommitted change touches and who
   depends on it, using the knowledge graph built by the Understand-Anything
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - code-review
   - impact-analysis
@@ -24,11 +26,15 @@ examples:
   - Use understand diff for this task
   - Help me apply understand diff to my current project
 name_zh: "代码变更影响分析"
+description_ar: "يحسب ما تمسّه حزمة فرع أو طلب سحب أو تغيير غير مُثبَّت، ومن يعتمد عليه، باستخدام رسم المعرفة الذي تبنيه إضافة Understand-Anything، ثم يكتب ملف الطبقة التي تبرزها لوحته. يُستخدم عندما يقول أحدهم «ما الذي يؤثر فيه هذا الفرق» أو «راجع أثر طلب السحب هذا» أو «ما قد يكسره هذا التغيير» أو «أي اختبارات أشغّل لهذا الفرع» أو «شغّل /understand-diff» أو «أظهر نطاق التأثير»، أو يريد ملاحظة مخاطر على تغيير قبل المراجعة أو الدمج."
 description_zh: >-
   借助 Understand-Anything 知识图谱分析分支、PR 或未提交改动涉及哪些节点以及谁依赖它们，评估风险等级并生成仪表板高亮的差异叠加文件和影响说明。
 examples_zh:
   - "分析这个 PR 的改动会影响哪些模块，该跑哪些测试"
   - "帮我看下这个分支的改动风险，输出一份影响评估说明"
+examples_ar:
+  - "استخدم تحليل أثر الفروق (Understand-Anything) لهذه المهمة"
+  - "ساعدني في تطبيق تحليل أثر الفروق (Understand-Anything) على مشروعي الحالي"
 ---
 
 # /understand-diff: Impact of a Change with Understand-Anything

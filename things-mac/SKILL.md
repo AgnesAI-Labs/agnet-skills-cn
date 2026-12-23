@@ -1,17 +1,23 @@
 ---
 name: things-mac
+name_ar: "Things 3 على macOS"
 name_zh: "Things 待办管理"
+description_ar: "أضف أو حدّث أو اعرض أو ابحث أو افحص مهام Things 3 وصندوق الوارد واليوم والمشاريع والمناطق والوسوم على macOS."
 description: Add, update, list, search, or inspect Things 3 todos, inbox, today, projects, areas, and tags on macOS.
 description_zh: "在 macOS 上通过 things CLI 读写本地 Things 3 数据库：收件箱、今天、搜索、项目、领域与标签，经 URL scheme 增改待办。要用命令行管理 Things 待办时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Add a todo to my Things inbox"
   - "Show what's due today"
 examples_zh:
   - "往 Things 收件箱加一条待办"
   - "看看今天有哪些到期事项"
+examples_ar:
+  - "أضف مهمة إلى صندوق الوارد في Things"
+  - "أظهر ما هو مستحق اليوم"
 author: OpenClaw
 version: 1.0.0
 tags:

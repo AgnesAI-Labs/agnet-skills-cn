@@ -1,17 +1,23 @@
 ---
 name: ecc-guide
+name_ar: "دليل ECC"
 name_zh: "ECC 使用指南"
+description_ar: "يرشد إلى وكلاء ECC ومهاراته وأوامره وخطافاته وقواعده وملفات تعريف التثبيت وإعداد المشروع الحالية. يوجّه المستخدم إلى قراءة واجهات المستودع الحيّة قبل الإجابة."
 description: ECC の現在のエージェント、スキル、コマンド、フック、ルール、インストールプロファイル、およびプロジェクトオンボーディングをガイドしています。ライブリポジトリサーフェスを読んでから回答するようユーザーをガイドします。
 description_zh: "引导理解、导航、安装或选用 ECC 的智能体、技能、命令、钩子、规则与安装配置，先读实时仓库内容再回答。想了解 ECC 有什么、怎么装时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "What can ECC do for this project?"
   - "Help me pick which ECC parts to install"
 examples_zh:
   - "ECC 能给这个项目带来什么？"
   - "帮我挑一下该装 ECC 的哪些部分"
+examples_ar:
+  - "ماذا يمكن أن يفعل ECC لهذا المشروع؟"
+  - "ساعدني في اختيار أجزاء ECC التي أثبّتها"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

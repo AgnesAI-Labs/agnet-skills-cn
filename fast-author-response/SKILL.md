@@ -1,5 +1,6 @@
 ---
 name: "fast-author-response"
+name_ar: "رد مؤلفي FAST"
 description: >-
   Use when drafting USENIX FAST author responses, covering the short pre-notification rebuttal during the author-response period and — distinctively — the one-shot-revision change ledger that maps every required change (including any newly required storage experiments) to a concrete result, resubmitted at the next deadline for a terminal accept/reject.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - author
@@ -16,10 +18,14 @@ examples:
   - Use fast author response for this task
   - Help me apply fast author response to my current project
 name_zh: "FAST 作者答复"
+description_ar: "استخدم عند صياغة ردود مؤلفي USENIX FAST، ويغطي الرد المختصر قبل الإشعار خلال فترة رد المؤلف، وميزة التعديل الموحد (one-shot revision) التي تربط كل تغيير مطلوب (بما في ذلك أي تجارب تخزين جديدة مطلوبة) بنتيجة ملموسة، ويُعاد تقديمه في الموعد النهائي التالي لقرار نهائي بالقبول أو الرفض."
 description_zh: "撰写 USENIX FAST 的作者答复：包括通知前的简短审稿回复，以及收到 one-shot revision 后随修订稿提交的变更对照表，把每项必改内容（含新增存储实验）对应到具体结果并参加下一轮终审。"
 examples_zh:
   - "FAST 审稿意见回来了，rebuttal 阶段该怎么写？"
   - "FAST 给了 one-shot revision，变更对照表要怎么写？"
+examples_ar:
+  - "استخدم رد مؤلفي FAST لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلفي FAST على مشروعي الحالي"
 ---
 
 # FAST Author Response

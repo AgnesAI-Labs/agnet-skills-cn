@@ -1,17 +1,23 @@
 ---
 name: npm-trusted-publishing
+name_ar: "النشر الموثوق لـ npm"
 name_zh: "npm 可信发布"
+description_ar: "هيّئ أو أصلح النشر الموثوق لـ npm (OIDC) في GitHub Actions وأزل NPM_TOKEN. استخدمه لـ ENEEDAUTH أو E404 على PUT أو E422 repository.url أو الترحيل من رموز تجاوز 2FA قبل يناير 2027."
 description: Set up or fix npm trusted publishing (OIDC) in GitHub Actions and remove NPM_TOKEN. Use for ENEEDAUTH, E404 on PUT, E422 repository.url, or migrating off 2FA-bypass tokens before January 2027.
 description_zh: "在 GitHub Actions 中配置或修复 npm trusted publishing（OIDC）并移除 NPM_TOKEN：解决 ENEEDAUTH、PUT E404、E422 repository.url，并在 2027 年 1 月前迁移掉 2FA 绕行令牌。改 npm 发布流程时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Migrate our release to trusted publishing"
   - "Fix the E422 repository.url failure"
 examples_zh:
   - "把我们的发布流程迁到可信发布"
   - "修一下 E422 repository.url 的报错"
+examples_ar:
+  - "رحّل إصدارنا إلى النشر الموثوق"
+  - "أصلح فشل E422 repository.url"
 author: GitHub
 version: 1.0.0
 tags:

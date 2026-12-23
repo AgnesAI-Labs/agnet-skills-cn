@@ -1,17 +1,23 @@
 ---
 name: x-api
+name_ar: "واجهة X API"
 name_zh: "X API 集成"
+description_ar: "تكامل X/Twitter API لنشر التغريدات والسلاسل، وقراءة الخطوط الزمنية، والبحث، والتحليلات. يغطي أنماط مصادقة OAuth، وحدود المعدل، والنشر الأصيل للمحتوى على المنصة. يُستخدم عندما يريد المستخدم التفاعل مع X برمجيًا."
 description: X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically.
 description_zh: "X/Twitter API 的编程式集成：发推与 thread、读时间线、搜索与分析，覆盖 OAuth 认证、限流与平台原生内容发布。要用代码操作 X 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Post a thread via the X API"
   - "Fetch our mentions from the timeline"
 examples_zh:
   - "用 X API 发一个 thread"
   - "拉一下时间线里的提及"
+examples_ar:
+  - "انشر سلسلة عبر X API"
+  - "اجلب الإشارات إلينا من الخط الزمني"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

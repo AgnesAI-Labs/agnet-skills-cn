@@ -1,5 +1,6 @@
 ---
 name: scrapy
+name_ar: "Scrapy"
 description: >-
   Scrapy is the standard Python framework for crawling websites and extracting
   structured data into items, files or databases. Use it when the user asks to
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - scrapy
   - web-scraping
@@ -24,11 +26,15 @@ examples:
   - Use scrapy for this task
   - Help me apply scrapy to my current project
 name_zh: "Scrapy 爬虫框架"
+description_ar: "Scrapy هو الإطار المعياري في Python لزحف المواقع واستخراج البيانات المنظمة إلى عناصر أو ملفات أو قواعد بيانات. استخدمه عندما يطلب المستخدم «كتابة عنكبوت Scrapy» أو «الزحف إلى موقع كامل» أو «تتبع الترقيم والتصدير إلى JSON أو CSV» أو «الكشط بمحددات CSS» أو «تقييد المعدل أو احترام robots.txt» أو «تنظيف العناصر المكشوطة في خط أنابيب». يغطي هيكلة المشروع والعناكب والعناصر وخطوط الأنابيب وتصدير التغذية وإعدادات الزحف المهذب والتنقيح باستخدام scrapy shell."
 description_zh: >-
   用 Scrapy 异步爬取网站并把结构化数据导出为 JSON、CSV 或写入数据库，覆盖项目脚手架、爬虫、Item Pipeline、分页跟进、限速和 robots.txt 合规配置。
 examples_zh:
   - "用 Scrapy 写一个爬虫，抓取图书网站所有书籍的标题、价格和评分并导出 CSV"
   - "我的 Scrapy 选择器返回空结果，帮我在 scrapy shell 里调试定位问题"
+examples_ar:
+  - "استخدم Scrapy لهذه المهمة"
+  - "ساعدني في تطبيق Scrapy على مشروعي الحالي"
 ---
 
 # Scrapy — crawl sites and extract structured data in Python

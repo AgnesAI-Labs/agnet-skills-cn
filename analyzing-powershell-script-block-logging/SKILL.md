@@ -1,5 +1,6 @@
 ---
 name: "analyzing-powershell-script-block-logging"
+name_ar: "تحليل سجلات كتل أوامر PowerShell"
 description: >-
   Parse Windows PowerShell Script Block Logs (Event ID 4104) from EVTX files to detect obfuscated commands, encoded payloads, and living-off-the-land techniques. Uses python-evtx to extract and reconstruct multi-block scripts, applies entropy analysis and pattern matching for Base64-encoded commands, Invoke-Expression abuse, download cradles, and AMSI bypass attempts.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - powershell
   - script
@@ -17,10 +19,14 @@ examples:
   - Use analyzing powershell script block logging for this task
   - Help me apply analyzing powershell script block logging to my current project
 name_zh: "PowerShell 脚本块日志分析"
+description_ar: "يحلل Windows PowerShell Script Block Logs (معرّف الحدث 4104) من ملفات EVTX لاكتشاف الأوامر المشوشة والحمولات المشفرة وتقنيات living-off-the-land. يستخدم python-evtx لاستخراج النصوص متعددة الكتل وإعادة بنائها، ويطبق تحليل العشوائية ومطابقة الأنماط للأوامر المشفرة بـ Base64 وإساءة استخدام Invoke-Expression وdownload cradles ومحاولات تجاوز AMSI."
 description_zh: "用 python-evtx 解析 EVTX 中的 PowerShell 脚本块日志（事件 ID 4104），重组多段脚本，并通过信息熵和模式匹配检测 Base64 编码命令、Invoke-Expression 滥用、下载执行和 AMSI 绕过尝试。"
 examples_zh:
   - "用 python-evtx 解析这份 PowerShell 日志，把混淆的 Base64 命令还原出来"
   - "检查 4104 事件里有没有下载执行和 AMSI 绕过的脚本"
+examples_ar:
+  - "استخدم تحليل سجلات كتل أوامر PowerShell لهذه المهمة"
+  - "ساعدني في تطبيق تحليل سجلات كتل أوامر PowerShell على مشروعي الحالي"
 ---
 
 

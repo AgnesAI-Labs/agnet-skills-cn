@@ -1,5 +1,6 @@
 ---
 name: voltagent
+name_ar: "إطار VoltAgent"
 description: >-
   VoltAgent is an open-source TypeScript framework for building AI agents with
   typed tools, persistent memory, supervisor/sub-agent teams, MCP tools,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ai-agents
   - typescript
@@ -24,11 +26,15 @@ examples:
   - Use voltagent for this task
   - Help me apply voltagent to my current project
 name_zh: "VoltAgent 智能体框架"
+description_ar: "VoltAgent هو إطار عمل مفتوح المصدر بلغة TypeScript لبناء وكلاء ذكاء اصطناعي بأدوات مُنمّطة، وذاكرة دائمة، وفرق مشرف/وكلاء فرعيين، وأدوات MCP، وضوابط أمان، وسير عمل قابل للإيقاف المؤقت، يعمل عبر واجهة HTTP API محلية. يُستخدم عندما يطلب أحدهم \"بناء وكيل ذكاء اصطناعي بـ TypeScript\"، أو \"إضافة أدوات وذاكرة إلى وكيل\"، أو \"إعداد مشرف مع وكلاء فرعيين\"، أو \"إيقاف سير عمل مؤقتًا لموافقة بشرية\"، أو \"ربط وكيل بخادم MCP\"، أو يذكر VoltAgent أو @voltagent/core أو create-voltagent-app."
 description_zh: >-
   VoltAgent 是开源的 TypeScript AI 智能体框架，支持类型化工具、持久记忆、主管与子智能体协作、MCP 工具、护栏和可暂停的人工审批工作流，并通过本地 HTTP API 提供服务。
 examples_zh:
   - "用 VoltAgent 在 TypeScript 里搭一个带订单查询工具和记忆的客服智能体"
   - "配置一个退款审批工作流，遇到大额退款时暂停等待主管确认"
+examples_ar:
+  - "استخدم إطار VoltAgent لهذه المهمة"
+  - "ساعدني في تطبيق إطار VoltAgent على مشروعي الحالي"
 ---
 
 # VoltAgent — TypeScript Framework for AI Agents and Workflows

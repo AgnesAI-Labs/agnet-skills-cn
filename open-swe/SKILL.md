@@ -1,5 +1,6 @@
 ---
 name: open-swe
+name_ar: "Open SWE"
 description: >-
   Open SWE is LangChain's open-source asynchronous coding agent: a self-hosted
   service that takes tasks from a dashboard, GitHub, Slack or Linear, works in
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - swe-agent
   - coding-agent
@@ -23,11 +25,15 @@ examples:
   - Use open swe for this task
   - Help me apply open swe to my current project
 name_zh: "Open SWE 异步编码代理"
+description_ar: "Open SWE هو وكيل البرمجة غير المتزامن مفتوح المصدر من LangChain: خدمة ذاتية الاستضافة تستقبل المهام من لوحة تحكم أو GitHub أو Slack أو Linear، وتعمل في صندوق عزل، وتفتح طلبات سحب. استخدمه عندما يطلب المستخدم نشر Open SWE أو تشغيله، أو إعداد تطبيق GitHub وروبوت Slack الخاص به، أو تشغيله بـ @openswe، أو تكليفه بمراجعة طلبات السحب، أو استدعائه من CI عبر oswe CLI، أو تخصيص نموذجه وصندوق العزل والمطالبات."
 description_zh: >-
   部署 LangChain 开源异步编码代理 Open SWE，它从仪表板、GitHub、Slack 或 Linear 接收任务，在隔离沙箱中执行并提交 PR，支持 GitHub App、Slack 机器人和 oswe CLI。
 examples_zh:
   - "帮我把 Open SWE 部署起来，配上 GitHub App 和 Slack 机器人。"
   - "在 CI 里用 oswe CLI 让 Open SWE 回答一个判断性问题。"
+examples_ar:
+  - "استخدم Open SWE لهذه المهمة"
+  - "ساعدني في تطبيق Open SWE على مشروعي الحالي"
 ---
 
 # Open SWE

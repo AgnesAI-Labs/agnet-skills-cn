@@ -1,5 +1,6 @@
 ---
 name: prompt-engineering
+name_ar: "هندسة الأوامر"
 description: >-
   Prompt engineering techniques for LLMs — zero-shot, few-shot,
   chain-of-thought, ReAct, and structured prompting. Use when designing prompts
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - prompt-engineering
   - llm
@@ -21,11 +23,15 @@ examples:
   - Use prompt engineering for this task
   - Help me apply prompt engineering to my current project
 name_zh: "提示词工程技巧"
+description_ar: "تقنيات هندسة الأوامر لنماذج اللغة الكبيرة — بدون أمثلة، مع أمثلة قليلة، سلسلة التفكير، ReAct، والأوامر المنظمة. يُستخدم عند تصميم أوامر لميزات الذكاء الاصطناعي، أو تحسين جودة مخرجات النماذج، أو بناء خطوط أنابيب ذكاء اصطناعي موثوقة، أو الحصول على استجابات منظمة متسقة من النماذج اللغوية."
 description_zh: >-
   面向大语言模型的提示词工程技巧，涵盖零样本、少样本、思维链、思维树、ReAct、自洽性和结构化提示，适用于设计 AI 功能提示词和稳定获取结构化输出。
 examples_zh:
   - "帮我用 ReAct 模式写一个会调用工具的智能体系统提示词"
   - "这个提示词输出总是漂移，帮我用结构化提示词改造得更稳定"
+examples_ar:
+  - "استخدم هندسة الأوامر لهذه المهمة"
+  - "ساعدني في تطبيق هندسة الأوامر على مشروعي الحالي"
 ---
 
 # Prompt Engineering

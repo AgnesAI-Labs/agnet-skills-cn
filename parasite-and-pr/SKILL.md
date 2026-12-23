@@ -1,5 +1,6 @@
 ---
 name: parasite-and-pr
+name_ar: "النشر الخارجي والعلاقات العامة"
 description: >-
   Generate a ready-to-publish third-party syndication bundle
   (`marketing/distribution/<slug>/`) with a privacy-audited wire press release,
@@ -14,6 +15,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - parasite
   - and
@@ -22,11 +24,15 @@ examples:
   - Use parasite and pr for this task
   - Help me apply parasite and pr to my current project
 name_zh: "第三方分发与公关"
+description_ar: "ولّد حزمة نشر خارجي جاهزة للنشر (`marketing/distribution/<slug>/`) تضم بيانًا صحفيًا مدقّق الخصوصية، وتحليلًا معمّقًا قانونيًا على Dev.to/Hashnode، ومقالًا لـ LinkedIn/منصة مضيفة محسّنًا لزاحفات AI. استخدمه عند توزيع إعلانات إطلاق، أو معايير بيانات أصلية، أو مقالات «أفضل [فئة] (2026)» و«بدائل [منافس]» عبر منصات عالية الـ DR ووكالات البيانات الصحفية للفوز بترتيب Google السريع واستشهادات ChatGPT/Perplexity."
 description_zh: >-
   为产品发布、原创数据研究或竞品替代类文章生成一整套第三方分发素材，包括经隐私审查的新闻稿、Dev.to/Hashnode 深度文章和面向 AI 爬虫优化的 LinkedIn 文章。
 examples_zh:
   - "准备一套产品发布的分发素材，包含新闻稿和 Dev.to 文章"
   - "帮我写一篇竞品替代主题的第三方文章，适合被 ChatGPT 和 Perplexity 引用"
+examples_ar:
+  - "استخدم النشر الخارجي والعلاقات العامة لهذه المهمة"
+  - "ساعدني في تطبيق النشر الخارجي والعلاقات العامة على مشروعي الحالي"
 ---
 
 # Parasite SEO and press release distribution

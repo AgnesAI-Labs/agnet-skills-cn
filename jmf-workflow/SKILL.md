@@ -1,5 +1,6 @@
 ---
 name: "jmf-workflow"
+name_ar: "سير العمل — JMF"
 description: >-
   Use as the entry point for any Journal of Marriage and Family (JMF) manuscript. Routes to the right JMF sub-skill based on where you are in the lifecycle and whether the work fits a full article or a brief report. JMF is the interdisciplinary flagship of family science; the router's first job is to confirm a genuine family-science contribution. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jmf workflow for this task
   - Help me apply jmf workflow to my current project
 name_zh: "《Journal of Marriage and Family》项目流程"
+description_ar: "استخدمها كنقطة دخول لأي مخطوطة Journal of Marriage and Family (JMF). توجّه إلى مهارة JMF الفرعية الصحيحة بناءً على موقعك في دورة الحياة وما إذا كان العمل يناسب مقالًا كاملًا أو تقريرًا موجزًا. JMF هي العلم متعدد التخصصات الرائد لعلم الأسرة؛ ومهمة الموجّه الأولى تأكيد مساهمة حقيقية في علم الأسرة. توزّع المهام؛ ولا تصوغ المحتوى."
 description_zh: "刚投《Journal of Marriage and Family》（JMF）不知道下一步做什么时，从这份总入口按稿件所处阶段以及全文或简报的文章类型路由到对应的 JMF 子技能，并先确认稿件确有家庭科学贡献，再分派选题、理论、方法、写作、投稿或返修等环节。"
 examples_zh:
   - "我刚准备投 JMF，不知道现在该先做选题定位还是理论框架，帮我指个路"
   - "JMF 返修阶段该用哪个子技能？帮我按流程排一下接下来要做的事"
+examples_ar:
+  - "استخدم سير العمل — JMF لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JMF على مشروعي الحالي"
 ---
 
 # JMF Workflow Router (jmf-workflow)

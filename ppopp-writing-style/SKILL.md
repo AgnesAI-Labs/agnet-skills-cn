@@ -1,5 +1,6 @@
 ---
 name: "ppopp-writing-style"
+name_ar: "أسلوب الكتابة لمؤتمر PPoPP"
 description: >-
   Use when drafting or tightening a PPoPP paper's prose and structure, covering the two-column acmart sigplan layout, the 10-page text+figures budget, stating the concurrency-correctness and scalability claim up front, presenting speedup curves and core sweeps, and the parallel-programming conventions PPoPP reviewers expect.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ppopp writing style for this task
   - Help me apply ppopp writing style to my current project
 name_zh: "PPoPP 写作风格"
+description_ar: "يُستخدم عند صياغة نثر ورقة PPoPP وبنيتها أو تحسينهما، ويغطي تخطيط acmart sigplan ذا العمودين، وميزانية 10 صفحات للنص والرسوم، وتوضيح ادعاء الصحة في التزامن وقابلية التوسّع مسبقًا، وعرض منحنيات التسريع ومسوح النوى، وأعراف البرمجة المتوازية التي يتوقعها مراجعو PPoPP."
 description_zh: "起草或收紧 PPoPP 论文的行文与结构：按双栏 acmart sigplan 版式和正文加图表 10 页的预算组织，开头即讲清并发正确性与可扩展性主张，呈现加速比曲线和核心扫描，并遵循并行编程领域的表达惯例。"
 examples_zh:
   - "帮我按 PPoPP 风格改引言，让第一页就点明并发正确性和扩展性主张"
   - "我的 PPoPP 论文加速比图放在第 8 页，怎么调整结构让前 10 页更完整？"
+examples_ar:
+  - "استخدم أسلوب الكتابة لمؤتمر PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة لمؤتمر PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Writing Style

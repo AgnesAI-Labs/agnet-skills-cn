@@ -1,5 +1,6 @@
 ---
 name: "mind-citation-and-style"
+name_ar: "الاستشهاد والأسلوب في Mind"
 description: >-
   Use when formatting references and applying the MIND house style to a Mind article. Mind provides a MIND Stylesheet and requires accepted papers to be prepared in its house style; line numbering is required for review. Handles citation mechanics and formatting; it does not write the argument.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - citation
@@ -16,10 +18,14 @@ examples:
   - Use mind citation and style for this task
   - Help me apply mind citation and style to my current project
 name_zh: "《Mind》引用与格式规范"
+description_ar: "استخدمه عند تنسيق المراجع وتطبيق أسلوب مجلة MIND على مقال في Mind. تقدّم Mind ورقة أنماط MIND وتطلب إعداد الأوراق المقبولة بأسلوبها؛ ترقيم الأسطر مطلوب للمراجعة. يتولى آليات الاستشهاد والتنسيق؛ ولا يكتب الحجة."
 description_zh: "按 Mind 的期刊体例整理参考文献与稿件格式，使用官方 MIND Stylesheet 而非通用 Chicago 或 APA 格式，并满足评审稿的行号等排版要求；只处理引用与格式机制，不改写论证。"
 examples_zh:
   - "帮我按 Mind 的 Stylesheet 统一参考文献并加行号"
   - "我用了 APA 格式投 Mind，帮我换成 MIND 体例"
+examples_ar:
+  - "استخدم الاستشهاد والأسلوب في Mind لهذه المهمة"
+  - "ساعدني في تطبيق الاستشهاد والأسلوب في Mind على مشروعي الحالي"
 ---
 
 # Citation & MIND House Style (mind-citation-and-style)

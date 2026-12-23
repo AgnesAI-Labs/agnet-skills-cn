@@ -1,5 +1,6 @@
 ---
 name: "pnas-track"
+name_ar: "مسار إرسال PNAS"
 description: >-
   Use to choose the PNAS submission track — Direct Submission (standard, editor-assigned, peer reviewed) vs Contributed Submission (an NAS member communicates their own paper). Covers eligibility, the editor/member role, the discontinued and legacy tracks, and how to pick. Unique to PNAS.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - track
@@ -15,10 +17,14 @@ examples:
   - Use pnas track for this task
   - Help me apply pnas track to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》投稿通道选择"
+description_ar: "استخدمه لاختيار مسار إرسال PNAS — Direct Submission (قياسي، يعيّن محررًا، مراجعة أقران) مقابل Contributed Submission (عضو NAS يقدّم ورقته). يغطي الأهلية، ودور المحرر/العضو، والمسارات المتوقفة والقديمة، وكيفية الاختيار. خاص بـ PNAS."
 description_zh: "帮作者在 PNAS 的直接投稿（Direct Submission）和由 NAS 院士推荐的 Contributed 通道之间做选择：讲清两条通道的资格、编辑或推荐院士的角色、已停用的历史通道，以及哪类稿件适合哪条路。适合规划投稿处理路径时使用。"
 examples_zh:
   - "我们准备投 PNAS，该选 Direct Submission 还是找 NAS 院士走 Contributed？"
   - "PNAS 文章上写着 Contributed by 和 Edited by，这两个标注分别意味着什么？"
+examples_ar:
+  - "استخدم مسار إرسال PNAS لهذه المهمة"
+  - "ساعدني في تطبيق مسار إرسال PNAS على مشروعي الحالي"
 ---
 
 # Submission Track Selection (pnas-track)

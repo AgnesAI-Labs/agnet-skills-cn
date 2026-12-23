@@ -1,5 +1,6 @@
 ---
 name: opencv
+name_ar: "OpenCV"
 description: >-
   OpenCV is an open-source computer vision library for image processing, video
   analysis, feature detection, camera calibration and DNN inference, with
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - computer-vision
   - image-processing
@@ -22,11 +24,15 @@ examples:
   - Use opencv for this task
   - Help me apply opencv to my current project
 name_zh: "OpenCV 视觉库"
+description_ar: "OpenCV مكتبة رؤية حاسوبية مفتوحة المصدر لمعالجة الصور وتحليل الفيديو واكتشاف الميزات ومعايرة الكاميرا واستدلال DNN، مع ارتباطات Python وC++ وJavaScript. استخدمه عند طلب تغيير حجم الصور أو تمويهها أو عتبتها أو اكتشاف حوافها، أو إيجاد الكنتورات، أو قراءة الفيديو أو كتابته، أو تشغيل كاشف كائنات ONNX، أو بناء خط أنابيب OpenCV باستخدام cv2."
 description_zh: >-
   OpenCV 是开源计算机视觉库，涵盖图像处理、视频分析、特征检测、相机标定和 DNN 推理，提供 Python、C++ 和 JavaScript 绑定。
 examples_zh:
   - "用 OpenCV 批量读取这些图片，做缩放、阈值处理和轮廓检测。"
   - "帮我把 YOLOv8 导出成 ONNX，并用 OpenCV 的 DNN 模块做目标检测。"
+examples_ar:
+  - "استخدم OpenCV لهذه المهمة"
+  - "ساعدني في تطبيق OpenCV على مشروعي الحالي"
 ---
 
 # OpenCV — Computer Vision Library

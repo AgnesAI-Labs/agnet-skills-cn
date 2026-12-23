@@ -1,5 +1,6 @@
 ---
 name: "jae-writing-style"
+name_ar: "JAE: أسلوب الكتابة"
 description: >-
   Use when polishing the prose of a Journal of Accounting and Economics (JAE) manuscript — economics-paper conventions (precise, hypothesis-driven, restrained), Elsevier author-date (Harvard) referencing, numbered sections, and the mandatory Highlights/keywords/JEL packaging — so the writing matches the positive-accounting tradition.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jae writing style for this task
   - Help me apply jae writing style to my current project
 name_zh: "《Journal of Accounting and Economics》写作风格"
+description_ar: "يُستخدم عند صقل نثر مخطوطة في Journal of Accounting and Economics (JAE): أعراف الأوراق الاقتصادية (دقيق، مدفوع بالفرضيات، متحفظ)، ومرجعية Elsevier للتاريخ-المؤلف (Harvard)، وأقسام مرقمة، وتغليف Highlights/الكلمات المفتاحية/JEL الإلزامي، ليطابق الكتابة تقليد المحاسبة الإيجابية."
 description_zh: "按实证会计经济学传统润色《Journal of Accounting and Economics》（JAE）稿件，语言精确、以假设驱动且克制，采用 Elsevier 作者—年份（Harvard）引用、编号章节，并配齐 Highlights、关键词与 JEL 代码。"
 examples_zh:
   - "帮我把这篇 JAE 论文的语言改得更像经济学论文，精炼并去掉过多限定词"
   - "检查我 JAE 稿件的 Harvard 引用、Highlights 和 JEL 代码是否符合要求"
+examples_ar:
+  - "استخدم JAE: أسلوب الكتابة لهذه المهمة"
+  - "ساعدني في تطبيق JAE: أسلوب الكتابة على مشروعي الحالي"
 ---
 
 # Writing Style for JAE (jae-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: sanity
+name_ar: "Sanity"
 description: >-
   Sanity is a headless CMS that stores structured content in a hosted Content
   Lake, edited in a React-based Studio and queried with GROQ. Use when defining
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - sanity
   - cms
@@ -23,11 +25,15 @@ examples:
   - Use sanity for this task
   - Help me apply sanity to my current project
 name_zh: "Sanity 无头 CMS"
+description_ar: "Sanity نظام إدارة محتوى بلا واجهة (headless CMS) يخزن المحتوى المنظم في Content Lake مُستضاف، ويُحرر في Studio مبني على React ويُستعلم بـ GROQ. يُستخدم عند تعريف مخططات Sanity، أو كتابة استعلامات GROQ، أو ضبط Sanity Studio، أو عرض Portable Text، أو ربط Sanity بـ Next.js عبر next-sanity وDraft Mode والتحرير المرئي. كلمات مفاتيح: sanity، groq، sanity studio، portable text، content lake، sanity schema، next-sanity."
 description_zh: >-
   Sanity 是托管在 Content Lake 上的无头 CMS，用 React Studio 编辑内容、用 GROQ 查询，支持 Schema 定义、Portable Text 渲染和 next-sanity 可视化编辑。
 examples_zh:
   - "给这个博客项目定义一个 Sanity 的 post 文档类型并在 Next.js 里列出文章"
   - "写一条 GROQ 查询取出所有带图片的文章摘要"
+examples_ar:
+  - "استخدم Sanity لهذه المهمة"
+  - "ساعدني في تطبيق Sanity على مشروعي الحالي"
 ---
 
 # Sanity

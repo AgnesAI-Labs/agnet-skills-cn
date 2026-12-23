@@ -1,5 +1,6 @@
 ---
 name: "deploying-palo-alto-prisma-access-zero-trust"
+name_ar: "Palo Alto Prisma Access للثقة الصفرية"
 description: >-
   Deploys Palo Alto Networks Prisma Access for SASE-based zero trust network access, configuring GlobalProtect agents, ZTNA Connectors, security policy enforcement, and Strata Cloud Manager integration for unified management. Use when implementing enterprise-grade SASE with integrated ZTNA/SWG/CASB/FWaaS, replacing both VPN and branch firewalls with cloud-delivered security, or integrating ZTNA with an existing Palo Alto NGFW estate.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - palo
   - alto
@@ -19,10 +21,14 @@ examples:
   - Use deploying palo alto prisma access zero trust for this task
   - Help me apply deploying palo alto prisma access zero trust to my current project
 name_zh: "Palo Alto Prisma Access 零信任"
+description_ar: "ينشر Palo Alto Networks Prisma Access للوصول الشبكي الثقة الصفرية القائم على SASE، ويُهيّئ وكلاء GlobalProtect وZTNA Connectors وفرض سياسة الأمان وتكامل Strata Cloud Manager للإدارة الموحّدة. استخدمها عند تنفيذ SASE المؤسسي مع ZTNA/SWG/CASB/FWaaS متكاملة، أو استبدال VPN وجدران الفروع على السواء بأمان يُقدّم من السحابة، أو دمج ZTNA مع بنية Palo Alto NGFW الحالية."
 description_zh: "部署 Palo Alto Prisma Access 构建 SASE 零信任网络访问，配置 GlobalProtect、ZTNA Connector、安全策略与 Strata Cloud Manager 管理，整合 ZTNA、SWG、CASB 和 FWaaS。"
 examples_zh:
   - "帮我们把分支防火墙和 VPN 替换成 Prisma Access，配置 GlobalProtect 和 ZTNA Connector"
   - "在 Strata Cloud Manager 里规划 Prisma Access 的移动用户和远程网络接入及安全策略"
+examples_ar:
+  - "استخدم Palo Alto Prisma Access للثقة الصفرية لهذه المهمة"
+  - "ساعدني في تطبيق Palo Alto Prisma Access للثقة الصفرية على مشروعي الحالي"
 ---
 
 # Deploying Palo Alto Prisma Access Zero Trust

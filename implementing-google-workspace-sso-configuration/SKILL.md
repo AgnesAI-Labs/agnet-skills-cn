@@ -1,5 +1,6 @@
 ---
 name: "implementing-google-workspace-sso-configuration"
+name_ar: "تنفيذ تكوين SSO لـ Google Workspace"
 description: >-
   Configures SAML 2.0 single sign-on for Google Workspace against a third-party identity provider (Okta, Azure AD/Entra ID, ADFS), with Workspace as the Service Provider, to centralize authentication and enable immediate access revocation. Use when setting up or troubleshooting Google Workspace SSO/SAML federation or migrating from native Google passwords to an external IdP.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - google
   - workspace
@@ -17,10 +19,14 @@ examples:
   - Use implementing google workspace sso configuration for this task
   - Help me apply implementing google workspace sso configuration to my current project
 name_zh: "Google Workspace SAML SSO"
+description_ar: "يهيئ الدخول الموحد SAML 2.0 لـ Google Workspace مقابل مزوّد هوية خارجي (Okta أو Azure AD/Entra ID أو ADFS)، مع Workspace كمزوّد خدمة، لتوحيد المصادقة وتمكين إلغاء الوصول الفوري. استخدمه عند إعداد أو استكشاف أخطاء اتحاد SSO/SAML في Google Workspace أو الترحيل من كلمات مرور Google الأصلية إلى IdP خارجي."
 description_zh: "将 Google Workspace 作为服务提供方对接 Okta、Azure AD/Entra ID、ADFS 等第三方身份提供方，配置 SAML 2.0 单点登录，集中管理认证并在员工离职时立即回收访问权限。"
 examples_zh:
   - "把 Google Workspace 接到 Okta 上做 SAML 单点登录，需要哪些配置步骤？"
   - "员工从 Workspace 改走 Azure AD 登录后一直报 SAML 断言错误，帮我排查"
+examples_ar:
+  - "استخدم تنفيذ تكوين SSO لـ Google Workspace لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ تكوين SSO لـ Google Workspace على مشروعي الحالي"
 ---
 
 # Implementing Google Workspace SSO Configuration

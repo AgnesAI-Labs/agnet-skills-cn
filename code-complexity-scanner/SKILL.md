@@ -1,5 +1,6 @@
 ---
 name: code-complexity-scanner
+name_ar: "ماسح تعقيد الكود"
 description: >-
   Measures cyclomatic complexity, cognitive complexity, and function length
   across codebases to identify maintenance hotspots. Use when someone asks about
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - code-quality
   - complexity
@@ -23,11 +25,15 @@ examples:
   - Use code complexity scanner for this task
   - Help me apply code complexity scanner to my current project
 name_zh: "代码复杂度扫描"
+description_ar: "يقيس التعقيد الدوري والتعقيد المعرفي وطول الدوال عبر قواعد الكود لتحديد نقاط الصيانة الساخنة. تُستخدم عندما يسأل أحدهم عن تعقيد الكود أو تحليل طول الدوال أو مقاييس القابلية للصيانة، أو يحتاج إلى العثور على أكثر أجزاء قاعدة الكود تعقيدًا. كلمات التفعيل: complexity، cyclomatic، cognitive complexity، long functions، hotspots، maintainability index، code metrics."
 description_zh: >-
   测量代码库的圈复杂度、认知复杂度和函数长度，找出最难维护、最容易藏 bug 的热点函数和文件并输出报告。
 examples_zh:
   - "扫描这个 TypeScript 项目，列出复杂度最高的函数和文件"
   - "分析这个 Python 仓库的函数长度分布，找出需要重构的热点模块"
+examples_ar:
+  - "استخدم ماسح تعقيد الكود لهذه المهمة"
+  - "ساعدني في تطبيق ماسح تعقيد الكود على مشروعي الحالي"
 ---
 
 # Code Complexity Scanner

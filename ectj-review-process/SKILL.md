@@ -1,5 +1,6 @@
 ---
 name: "ectj-review-process"
+name_ar: "عملية مراجعة Econometrics Journal"
 description: >-
   Use when interpreting or planning around The Econometrics Journal's one-week editorial screen, editor assignment, three-month decision target, resubmission window, conformance rejection, and replication checks.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - review
@@ -16,10 +18,14 @@ examples:
   - Use ectj review process for this task
   - Help me apply ectj review process to my current project
 name_zh: "《The Econometrics Journal》审稿流程"
+description_ar: "استخدمها عند تفسير أو التخطيط حول الفحص التحريري لمدة أسبوع في The Econometrics Journal، وتعيين المحرر، وهدف القرار في ثلاثة أشهر، ونافذة إعادة التقديم، ورفض عدم المطابقة، وفحوص التكرار."
 description_zh: "解释 The Econometrics Journal 的审稿节奏并据此安排投稿：编辑部约一周初筛、分配编辑、三个月内给出决定的目标、约一个月的返修窗口、格式不合规直接退稿，以及条件录用后的复现审查。"
 examples_zh:
   - "EctJ 说一周内会被编辑初筛，我需要在这之前重点检查哪些东西"
   - "帮我按 The Econometrics Journal 三个月决定、一个月返修的时间表倒排投稿计划"
+examples_ar:
+  - "استخدم عملية مراجعة Econometrics Journal لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Review Process

@@ -1,5 +1,6 @@
 ---
 name: "arecon-editor-strategy"
+name_ar: "استراتيجية المحرر في ARE"
 description: >-
   Use when working with the Annual Review of Economics (ARE) Editorial Committee and production team — negotiating the commissioned scope, anticipating what review referees evaluate, and the author–editor relationship on an invited article. Plans the interaction; it does not run the delivery preflight (arecon-submission) or draft the response letter (arecon-revision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - editor
@@ -16,10 +18,14 @@ examples:
   - Use arecon editor strategy for this task
   - Help me apply arecon editor strategy to my current project
 name_zh: "《Annual Review of Economics》编辑沟通"
+description_ar: "يُستخدم عند التعامل مع اللجنة التحريرية وفريق الإنتاج في Annual Review of Economics (ARE) — التفاوض على النطاق المكلّف، واستباق ما يقيّمه محكمو المراجعة، والعلاقة بين المؤلف والمحرر في مقال مدعو. يخطط التفاعل؛ ولا يجري الفحص النهائي للتسليم (arecon-submission) أو يحاول كتابة خطاب الرد (arecon-revision)."
 description_zh: "处理与《Annual Review of Economics》编辑委员会及 Annual Reviews 制作团队的关系：商定约稿范围、预判综述审稿人的关注点、应对编辑要求扩写或删减，并厘清委员会评审节奏与年度卷制作周期。"
 examples_zh:
   - "经济学年度评论邀请我写综述，编辑让我调整覆盖范围，怎么回信谈范围？"
   - "Annual Reviews 的制作编辑和编辑委员会分别管什么，交稿前后该找谁沟通？"
+examples_ar:
+  - "استخدم استراتيجية المحرر في ARE لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحرر في ARE على مشروعي الحالي"
 ---
 
 # Editor & Committee Strategy (arecon-editor-strategy)

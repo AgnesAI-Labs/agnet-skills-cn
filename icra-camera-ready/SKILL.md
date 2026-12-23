@@ -1,5 +1,6 @@
 ---
 name: "icra-camera-ready"
+name_ar: "نسخة ICRA النهائية"
 description: >-
   Use when converting an accepted ICRA paper into its final form — the 8-page total limit including references, de-anonymization after double-anonymous review, PaperPlaza final upload and PDF compliance, IEEE electronic copyright transfer, final video, author registration requirements, and IEEE Xplore publication.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use icra camera ready for this task
   - Help me apply icra camera ready to my current project
 name_zh: "ICRA 最终版准备"
+description_ar: "استخدمه عند تحويل ورقة ICRA مقبولة إلى شكلها النهائي — حد 8 صفحات إجمالًا بما فيها المراجع، وإزالة التعمية بعد المراجعة المزدوجة المجهولة، والرفع النهائي على PaperPlaza وامتثال PDF، ونقل حقوق النشر الإلكترونية IEEE، والفيديو النهائي، ومتطلبات تسجيل المؤلف، والنشر على IEEE Xplore."
 description_zh: "把录用的 ICRA 论文制作成最终版：2026 届要求总计 8 页含参考文献，解除双匿名、通过 PaperPlaza 提交并符合 PDF 规范、办理 IEEE 电子版权转让、准备最终视频、完成作者注册并送交 IEEE Xplore。"
 examples_zh:
   - "ICRA 录用了，帮我把 6+2 页的投稿改成总计 8 页的最终版并解除匿名"
   - "ICRA 最终上传前的 PDF 合规、版权转移和作者注册该按什么顺序做？"
+examples_ar:
+  - "استخدم نسخة ICRA النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة ICRA النهائية على مشروعي الحالي"
 ---
 
 # ICRA Camera-Ready

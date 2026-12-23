@@ -1,5 +1,6 @@
 ---
 name: motion
+name_ar: "Motion"
 description: >-
   Motion (formerly Framer Motion) is an animation library for React that
   animates components through declarative props. Use when adding fade-ins, hover
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - animation
   - react
@@ -22,11 +24,15 @@ examples:
   - Use motion for this task
   - Help me apply motion to my current project
 name_zh: "Motion 动画库"
+description_ar: "Motion (سابقًا Framer Motion) مكتبة تحريك لـ React تحرّك المكونات عبر خصائص تصريحية. استخدمه عند إضافة ظهور تدريجي وتأثيرات تحويم ونقر وحركات خروج بـ AnimatePresence وانتقالات تخطيط وعنصر مشترك وتأثيرات مرتبطة بالتمرير أو مطلقة بالتمرير وقوائم متدرجة، أو عند الترحيل من framer-motion إلى حزمة motion."
 description_zh: >-
   React 动画库 Motion（原 Framer Motion），通过声明式属性实现淡入、悬停与点击、退出动画、布局与共享元素过渡、滚动联动和列表错峰效果，并支持从 framer-motion 迁移。
 examples_zh:
   - "给这个通知列表加上 Motion 的入场和退出动画，用 AnimatePresence"
   - "把项目里的 framer-motion 迁移到 motion 包，并加一个滚动进度条"
+examples_ar:
+  - "استخدم Motion لهذه المهمة"
+  - "ساعدني في تطبيق Motion على مشروعي الحالي"
 ---
 
 # Motion (formerly Framer Motion) — Animation for React

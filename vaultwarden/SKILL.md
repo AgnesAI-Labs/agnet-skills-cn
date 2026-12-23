@@ -1,5 +1,6 @@
 ---
 name: vaultwarden
+name_ar: "Vaultwarden لمدير كلمات المرور ذاتي الاستضافة"
 description: >-
   Deploys and hardens Vaultwarden, a lightweight self-hosted server that is
   compatible with the official Bitwarden apps and browser extensions, so a
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - vaultwarden
   - bitwarden
@@ -24,11 +26,15 @@ examples:
   - Use vaultwarden for this task
   - Help me apply vaultwarden to my current project
 name_zh: "Vaultwarden 自托管密码库"
+description_ar: "ينشر ويحصّن Vaultwarden، وهو خادم خفيف مستضاف ذاتيًا متوافق مع تطبيقات Bitwarden الرسمية وإضافات المتصفح، ليتمكن فرد أو عائلة أو فريق صغير من تشغيل مدير كلمات مرور خاص به. يُستخدم عندما يطلب المستخدم «استضافة Bitwarden ذاتيًا» أو «إعداد Vaultwarden مع Docker» أو «تجزئة ADMIN_TOKEN» أو «تعطيل التسجيل» أو «وضع Vaultwarden خلف Caddy أو nginx» أو «نسخ الخزانة احتياطيًا». يغطي الحاوية ومتغيرات البيئة ووكيل HTTPS العكسي وSMTP والنسخ الاحتياطية والتحديثات."
 description_zh: >-
   部署并加固 Vaultwarden 这个兼容官方 Bitwarden 客户端的轻量自托管服务器，涵盖 Docker 容器、管理员令牌哈希、关闭注册、HTTPS 反向代理、SMTP 邮件、备份和升级。
 examples_zh:
   - "用 Docker 部署 Vaultwarden，关闭公开注册并配置 Caddy 的 HTTPS 反向代理"
   - "帮我给 Vaultwarden 写一个每晚加密备份到对象存储的脚本"
+examples_ar:
+  - "استخدم Vaultwarden لمدير كلمات المرور ذاتي الاستضافة لهذه المهمة"
+  - "ساعدني في تطبيق Vaultwarden لمدير كلمات المرور ذاتي الاستضافة على مشروعي الحالي"
 ---
 
 # Vaultwarden — a self-hosted Bitwarden-compatible password server

@@ -1,5 +1,6 @@
 ---
 name: posthog
+name_ar: "PostHog لتحليلات المنتج"
 description: >-
   PostHog is an open-source product analytics platform: event tracking, funnels,
   retention, session replay, feature flags and experiments in one tool, on
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - posthog
   - analytics
@@ -24,11 +26,15 @@ examples:
   - Use posthog for this task
   - Help me apply posthog to my current project
 name_zh: "PostHog 产品分析"
+description_ar: "PostHog منصة تحليلات منتج مفتوحة المصدر: تتبع الأحداث والقمعات والاحتفاظ وإعادة تشغيل الجلسات وأعلام الميزات والتجارب في أداة واحدة، على PostHog Cloud أو مستضافة ذاتيًا. استخدمها حين يُطلب «إضافة تحليلات المنتج»، «تتبع الأحداث بـ PostHog»، «إعداد إعادة تشغيل الجلسات»، «إطلاق علم ميزة»، «بناء قمع»، أو «إرسال أحداث الواجهة الخلفية إلى PostHog». تغطي SDKs جافاسكربت وبايثون، وإخفاء الخصوصية، والأعلام على الخادم، والاستعلام عبر API."
 description_zh: >-
   PostHog 是开源产品分析平台，集成事件追踪、漏斗、留存、会话回放、功能开关和 A/B 实验，涵盖 JavaScript 与 Python SDK、隐私脱敏、服务端开关以及通过 API 查询数据。
 examples_zh:
   - "用 PostHog 追踪注册到创建首个项目的转化漏斗"
   - "帮我给新功能加一个服务端 feature flag，按比例灰度发布"
+examples_ar:
+  - "استخدم PostHog لتحليلات المنتج لهذه المهمة"
+  - "ساعدني في تطبيق PostHog لتحليلات المنتج على مشروعي الحالي"
 ---
 
 # PostHog

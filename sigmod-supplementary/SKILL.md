@@ -1,5 +1,6 @@
 ---
 name: "sigmod-supplementary"
+name_ar: "ملاحق SIGMOD"
 description: >-
   Use when deciding what accompanies a SIGMOD submission beyond the 12 pages, covering extended technical reports, anonymized code and data links that survive multi-round review, appendix placement relative to the unlimited reference pages, and what reviewers actually open during a PACMMOD round.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use sigmod supplementary for this task
   - Help me apply sigmod supplementary to my current project
 name_zh: "ACM SIGMOD 补充材料"
+description_ar: "يُستخدم عند تحديد ما يرافق تقديم SIGMOD بما يتجاوز 12 صفحة، ويغطي التقارير الفنية الموسعة، وروابط الكود والبيانات مجهولة الهوية التي تصمد عبر مراجعة متعددة الجولات، وموضع الملحق بالنسبة لصفحات المراجع غير المحدودة، وما يفتحه المراجعون فعليًا خلال جولة PACMMOD."
 description_zh: "决定 SIGMOD 投稿在12页之外附带什么，包括扩展技术报告、能跨多轮评审存续的匿名代码数据链接、附录相对不限参考文献页的位置，以及审稿人在 PACMMOD 轮次中实际会打开的材料。"
 examples_zh:
   - "SIGMOD 的扩展技术报告和附录该怎么放？"
   - "检查匿名代码链接能不能跨多轮评审存续"
+examples_ar:
+  - "استخدم ملاحق SIGMOD لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Supplementary

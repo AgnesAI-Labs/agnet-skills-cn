@@ -1,5 +1,6 @@
 ---
 name: "jcf-writing-style"
+name_ar: "أسلوب الكتابة — JCF"
 description: >-
   Use when drafting or polishing prose for a Journal of Corporate Finance (JCF) manuscript — the ≤250-word abstract, 1–7 keywords, author-date (Harvard) in-text citations, and the "your paper, your way" first-submission reference flexibility. It enforces JCF house conventions; it does not generate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jcf writing style for this task
   - Help me apply jcf writing style to my current project
 name_zh: "《Journal of Corporate Finance》写作规范"
+description_ar: "استخدمها عند صياغة أو صقل نص مخطوطة Journal of Corporate Finance (JCF) — ملخص من ≤250 كلمة، و1–7 كلمات مفتاحية، واستشهادات داخلية بنمط المؤلف-التاريخ (Harvard)، ومرونة مراجع التقديم الأول بنمط «your paper, your way». تفرض اصطلاحات JCF؛ ولا تولّد النتائج."
 description_zh: "按 Journal of Corporate Finance 的体例撰写或润色稿件：不超过 250 词的摘要、1–7 个关键词、作者—年份（Harvard）文内引用，以及首投时 your paper your way 的参考文献弹性。"
 examples_zh:
   - "帮我按 Journal of Corporate Finance 的格式把摘要压到 250 词以内并检查关键词数量"
   - "这篇 JCF 稿件的文内引用还是数字制，帮我统一成 Harvard 作者—年份格式"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JCF لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JCF على مشروعي الحالي"
 ---
 
 # Writing Style (jcf-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: "psychbull-literature-search-strategy"
+name_ar: "استراتيجية البحث الأدبي في Psychological Bulletin"
 description: >-
   Use when designing and documenting the systematic literature search for a Psychological Bulletin review or meta-analysis — databases, search strings, grey literature, deduplication, and a PRISMA-compliant records flow. Builds a reproducible search; it does not screen or code studies.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - literature
@@ -17,10 +19,14 @@ examples:
   - Use psychbull literature search strategy for this task
   - Help me apply psychbull literature search strategy to my current project
 name_zh: "《Psychological Bulletin》文献检索策略"
+description_ar: "يُستخدم عند تصميم وتوثيق البحث الأدبي المنهجي لمراجعة أو تحليل بعدي في Psychological Bulletin — قواعد البيانات، وسلاسل البحث، والأدبيات الرمادية، وإزالة التكرار، وتدفق سجلات متوافق مع PRISMA. يبني بحثاً قابلاً للتكرار؛ ولا يفحص الدراسات أو يرمزها."
 description_zh: "为《Psychological Bulletin》的综述或元分析设计和记录系统文献检索：确定数据库、检索式、灰色文献、去重流程，并按 PRISMA 2020（或 JARS/MARS）报告记录流转，使独立团队能重跑检索得到同一文献池。它不负责筛选与编码研究。"
 examples_zh:
   - "帮我为这篇 Psychological Bulletin 元分析设计跨数据库检索式并画 PRISMA 记录流转"
   - "审稿人质疑我的检索不系统，帮我补全灰色文献检索和去重记录"
+examples_ar:
+  - "استخدم استراتيجية البحث الأدبي في Psychological Bulletin لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية البحث الأدبي في Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Systematic Search Strategy (psychbull-literature-search-strategy)

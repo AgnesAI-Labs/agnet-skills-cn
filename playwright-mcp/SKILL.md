@@ -1,5 +1,6 @@
 ---
 name: playwright-mcp
+name_ar: "Playwright MCP"
 description: >-
   Playwright MCP is a Model Context Protocol server that lets an AI agent drive
   a real browser: it reads each page as a structured accessibility snapshot and
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - playwright
   - mcp
@@ -26,11 +28,15 @@ examples:
   - Use playwright mcp for this task
   - Help me apply playwright mcp to my current project
 name_zh: "Playwright MCP 浏览器自动化"
+description_ar: "Playwright MCP خادم Model Context Protocol يتيح لوكيل AI قيادة متصفح حقيقي: يقرأ كل صفحة كلقطة إمكانية وصول مهيكلة وينقر ويكتب ويملأ النماذج بمرجع العنصر بدلاً من تخمين البكسلات. استخدمه عندما يطلب المستخدم «دع الوكيل يستخدم متصفحًا» أو «أضف خادم Playwright MCP» أو «افتح الموقع وتحقّق منه» أو «سجّل الدخول وتنقّل في التطبيق» أو «أعد إنتاج عيب واجهة المستخدم هذا في المتصفح» أو «املأ نموذج الويب هذا» أو «أبقِ المتصفح مسجّل الدخول بين الجلسات». يغطي إعداد العميل وسير عمل اللقطة-والمرجع والقدرات الاختيارية وملفات التعريف وحالة تسجيل الدخول المحفوظة والتشغيل بلا واجهة وHTTP وDocker وحدود الأمان."
 description_zh: >-
   Playwright MCP 是让 AI 智能体直接驱动真实浏览器的 MCP 服务，通过无障碍快照和元素引用完成点击、输入与填表，无需视觉模型，涵盖客户端配置、登录态复用及 headless 与 Docker 运行。
 examples_zh:
   - "帮我把 Playwright MCP 配到 Claude Desktop 里，让智能体能操作浏览器"
   - "在本地打开登录页，输入账号密码后提交表单，并确认页面没有报错"
+examples_ar:
+  - "استخدم Playwright MCP لهذه المهمة"
+  - "ساعدني في تطبيق Playwright MCP على مشروعي الحالي"
 ---
 
 # Playwright MCP — Browser control for AI agents through accessibility snapshots

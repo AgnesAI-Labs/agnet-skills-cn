@@ -1,5 +1,6 @@
 ---
 name: seaborn
+name_ar: "Seaborn"
 description: >-
   Creates Seaborn statistical visualizations with pandas integration for
   distributions, relationships, categorical comparisons, regression displays,
@@ -13,17 +14,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - seaborn
 examples:
   - Use seaborn for this task
   - Help me apply seaborn to my current project
 name_zh: "Seaborn 统计绘图"
+description_ar: "ينشئ تصورات إحصائية باستخدام Seaborn مع تكامل pandas للتوزيعات والعلاقات والمقارنات الفئوية وعروض الانحدار ومخططات الأزواج والخرائط الحرارية. يدعم واجهات الدوال والكائنات مع تجميع وعدم يقين ومعالجة صريحة للبيانات المفقودة. الأنسب للمخططات الاستكشافية الثابتة؛ ويغطي plotly الأشكال التفاعلية وscientific-visualization أنماط النشر."
 description_zh: >-
   用 Seaborn 结合 pandas 绘制统计可视化图表，包括分布图、关系图、分类比较、回归图和热力图，支持函数式与面向对象两种接口，适合静态探索性分析。
 examples_zh:
   - "用 Seaborn 画出各产品类别的销售额分布和箱线图，并标注异常值"
   - "帮我用 seaborn 生成一张相关性热力图，并设置合适的调色板"
+examples_ar:
+  - "استخدم Seaborn لهذه المهمة"
+  - "ساعدني في تطبيق Seaborn على مشروعي الحالي"
 ---
 
 # Seaborn Statistical Visualization

@@ -1,5 +1,6 @@
 ---
 name: "aos-workflow"
+name_ar: "سير عمل AOS"
 description: >-
   Use when deciding which aos-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Accounting, Organizations and Society (AOS) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use aos workflow for this task
   - Help me apply aos workflow to my current project
 name_zh: "《Accounting, Organizations and Society》投稿流程"
+description_ar: "يُستخدم عند تحديد أي مهارة فرعية aos-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لمخطوطة Accounting, Organizations and Society (AOS). يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "《Accounting, Organizations and Society》稿件全流程的路由入口，根据当前所处阶段（选题、方法、理论、写作、投稿、审稿回复）指出下一步该用哪个 aos-* 子技能，本身不替代各专项技能。"
 examples_zh:
   - "刚开始写 AOS 稿子，不知道现在该先用选题定位还是理论构建的技能"
   - "AOS 稿子现在卡在审稿回复阶段，应该走哪个技能？"
+examples_ar:
+  - "استخدم سير عمل AOS لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل AOS على مشروعي الحالي"
 ---
 
 # Accounting, Organizations and Society Workflow (aos-workflow)

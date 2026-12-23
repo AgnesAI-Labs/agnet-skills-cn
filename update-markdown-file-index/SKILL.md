@@ -1,17 +1,23 @@
 ---
 name: update-markdown-file-index
+name_ar: "تحديث فهرس ملفات Markdown"
 name_zh: "Markdown 索引更新"
+description_ar: "حدّث قسماً من ملف Markdown بفهرس أو جدول للملفات من مجلد محدد."
 description: Update a markdown file section with an index/table of files from a specified folder.
 description_zh: "用指定文件夹的文件清单（索引/表格）更新某个 markdown 文件的对应章节：先扫描了解既有结构再更新。要维护文件目录索引时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Refresh the file index in this markdown doc"
   - "Add the new folder contents to the index"
 examples_zh:
   - "刷新这份文档里的文件索引"
   - "把新目录的内容加进索引"
+examples_ar:
+  - "جدّد فهرس الملفات في مستند Markdown هذا"
+  - "أضف محتويات المجلد الجديد إلى الفهرس"
 author: GitHub
 version: 1.0.0
 tags:

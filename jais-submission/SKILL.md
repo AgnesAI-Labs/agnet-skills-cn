@@ -1,5 +1,6 @@
 ---
 name: "jais-submission"
+name_ar: "JAIS: التقديم"
 description: >-
   Use when running the final pre-submission preflight of a Journal of the Association for Information Systems (JAIS) manuscript — ManuscriptCentral portal, double-blind anonymization, the correct manuscript category and its length budget, the required SEM correlation/covariance matrix, the cover-letter elements (2-3 Senior Editor nominations, conflicts, word count, GenAI transparency page — no reviewer suggestions), and APA-7 formatting. Verifies readiness to submit; it does not polish prose (jais-writing-style) or interpret decisions (jais-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jais submission for this task
   - Help me apply jais submission to my current project
 name_zh: "《Journal of the Association for Information Systems》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم مخطوطة في Journal of the Association for Information Systems (JAIS): بوابة ManuscriptCentral، وإخفاء الهوية المزدوج، وفئة المخطوطة الصحيحة وميزانية طولها، ومصفوفة الارتباط/التغاير SEM المطلوبة، وعناصر خطاب الإرفاق (2-3 ترشيحات لمحرر أول، التعارضات، عدد الكلمات، صفحة شفافية GenAI — بلا اقتراحات مراجعين)، وتنسيق APA-7. يتحقق من الجاهزية للتقديم، ولا يصقل النثر (jais-writing-style) أو يفسّر القرارات (jais-review-process)."
 description_zh: "完成《Journal of the Association for Information Systems》（JAIS）投前最终检查：ManuscriptCentral 门户、双盲匿名、栏目类别与篇幅上限、SEM 相关系数矩阵、投稿信要素（提名 2-3 位高级编辑、利益冲突、字数、生成式 AI 透明页且不推荐审稿人）和 APA 第 7 版格式。"
 examples_zh:
   - "这周要投 JAIS，帮我做最后检查：双盲、栏目字数、相关系数矩阵和 APA 格式"
   - "帮我起草 JAIS 投稿信，包含高级编辑提名、利益冲突和 GenAI 透明声明"
+examples_ar:
+  - "استخدم JAIS: التقديم لهذه المهمة"
+  - "ساعدني في تطبيق JAIS: التقديم على مشروعي الحالي"
 ---
 
 # Submission Preflight (jais-submission)

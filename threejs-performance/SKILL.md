@@ -1,5 +1,6 @@
 ---
 name: threejs-performance
+name_ar: "أداء Three.js"
 description: >-
   Measuring and optimizing three.js speed: render statistics, memory counters,
   fewer draw calls via merging, instancing, batching and LOD, fill rate,
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - performance
@@ -18,11 +20,15 @@ examples:
   - Use threejs performance for this task
   - Help me apply threejs performance to my current project
 name_zh: "Three.js 性能"
+description_ar: "قياس سرعة three.js وتحسينها: إحصاءات الرسم، وعدادات الذاكرة، وتقليل نداءات الرسم عبر الدمج والنسخ المتطابق والتجميع وLOD، ومعدل الملء، والظلال، وعمل المعالج في كل إطار، وتوقفات الشيدر، والحوسبة على GPU للجسيمات، على WebGL أو WebGPU مع TSL. يُستخدم عندما يكون المشهد بطيئًا أو متقطعًا أو يتجاوز الذاكرة."
 description_zh: >-
   测量和优化 three.js 渲染性能，涵盖渲染统计、内存计数、合并实例化批处理与 LOD 减少绘制调用、填充率、阴影、每帧 CPU 开销、着色器编译卡顿和 GPU 计算，支持 WebGL 与 WebGPU。
 examples_zh:
   - "我的 three.js 场景卡顿严重，帮我看看 renderer.info 找出瓶颈"
   - "帮我用实例化和 LOD 优化场景里大量重复物体的绘制调用"
+examples_ar:
+  - "استخدم أداء Three.js لهذه المهمة"
+  - "ساعدني في تطبيق أداء Three.js على مشروعي الحالي"
 ---
 
 # Three.js Performance

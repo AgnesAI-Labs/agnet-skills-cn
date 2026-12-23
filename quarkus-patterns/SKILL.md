@@ -1,17 +1,23 @@
 ---
 name: quarkus-patterns
+name_ar: "أنماط Quarkus"
 name_zh: "Quarkus 架构模式"
+description_ar: "أنماط معمارية Quarkus 3.x LTS مع Camel للمراسلة، وتصميم API RESTful، وخدمات CDI، والوصول إلى البيانات عبر Panache، والمعالجة غير المتزامنة."
 description: Patrones de arquitectura Quarkus 3.x LTS con Camel para mensajería, diseño de API RESTful, servicios CDI, acceso a datos con Panache y procesamiento asíncrono.
 description_zh: "Quarkus 3.x LTS 与 Camel 的架构模式：RESTful API 设计、CDI 服务、Panache 数据访问与异步处理，面向云原生与事件驱动服务。用 Quarkus 构建服务时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Structure this Quarkus service properly"
   - "Add a Camel route for message processing"
 examples_zh:
   - "把 Quarkus 服务的结构理顺"
   - "加一条 Camel 路由处理消息"
+examples_ar:
+  - "هيكل خدمة Quarkus هذه بشكل صحيح"
+  - "أضف مسار Camel لمعالجة الرسائل"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

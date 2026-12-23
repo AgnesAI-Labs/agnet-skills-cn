@@ -1,5 +1,6 @@
 ---
 name: helm-chart-builder
+name_ar: "باني مخططات Helm"
 description: >-
   Use for any Helm chart to create, review or harden (values.yaml, templates,
   subcharts, RBAC, pod security), before editing it. Analyzes the chart with
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - helm
   - chart
@@ -18,11 +20,15 @@ examples:
   - Use helm chart builder for this task
   - Help me apply helm chart builder to my current project
 name_zh: "Helm Chart 构建与审查"
+description_ar: "استخدمه لأي مخطط Helm لإنشائه أو مراجعته أو تقويته (values.yaml والقوالب والمخططات الفرعية وRBAC وأمان الحاويات) قبل تحريره. يحلل المخطط بـ chart_analyzer.py ويتحقق من القيم بـ values_validator.py."
 description_zh: >-
   用于创建、审查或加固 Helm Chart，覆盖 values.yaml、模板、子 Chart、RBAC 与 Pod 安全，提供 chart_analyzer.py 分析和 values_validator.py 校验，产出可维护的生产级 Chart。
 examples_zh:
   - "帮我为这个服务生成一份生产可用的 Helm Chart"
   - "审查现有 Chart 的安全配置并找出 Pod 安全问题"
+examples_ar:
+  - "استخدم باني مخططات Helm لهذه المهمة"
+  - "ساعدني في تطبيق باني مخططات Helm على مشروعي الحالي"
 ---
 
 # Helm Chart Builder

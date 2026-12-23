@@ -1,5 +1,6 @@
 ---
 name: linkedin-content
+name_ar: "محتوى LinkedIn"
 description: >-
   Write, edit or review a LinkedIn post: story, how-to, carousel, video script
   or poll. Use whenever the user wants a LinkedIn post, asks if their draft is
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - linkedin
   - content
@@ -17,11 +19,15 @@ examples:
   - Use linkedin content for this task
   - Help me apply linkedin content to my current project
 name_zh: "领英内容创作"
+description_ar: "اكتب منشور LinkedIn أو حرّره أو راجعه: قصة أو دليل عملي أو عارض شرائح (carousel) أو نص فيديو أو استطلاع. استخدمها كلما أراد المستخدم منشور LinkedIn أو سأل إن كانت مسودته جيدة أو أراد تحويل مدونة أو محاضرة إلى منشورات."
 description_zh: >-
   撰写、修改或审阅 LinkedIn 帖子，覆盖故事、教程、轮播、视频脚本和投票等格式，也能把博客或演讲内容改写成帖子，并检查格式问题和内容重复。
 examples_zh:
   - "帮我把这篇关于远程协作的博客改写成三条 LinkedIn 帖子"
   - "我写了一段领英草稿，帮我看看开头能不能留住人，并润色一下"
+examples_ar:
+  - "استخدم محتوى LinkedIn لهذه المهمة"
+  - "ساعدني في تطبيق محتوى LinkedIn على مشروعي الحالي"
 ---
 
 # LinkedIn Content — format, draft, lint

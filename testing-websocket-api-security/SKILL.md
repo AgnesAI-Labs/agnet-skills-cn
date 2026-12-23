@@ -1,5 +1,6 @@
 ---
 name: "testing-websocket-api-security"
+name_ar: "أمان API لـ WebSocket"
 description: >-
   Tests WebSocket API implementations for missing upgrade-handshake authentication, Cross-Site WebSocket Hijacking (CSWSH), message injection, insufficient input validation, message-flooding DoS, and information leakage, using Burp Suite's WebSocket interception and the wscat CLI to craft malicious payloads. Use for real-time API penetration testing or CSWSH/authorization-bypass assessments on WebSocket channels.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - websocket
   - api
@@ -16,10 +18,14 @@ examples:
   - Use testing websocket api security for this task
   - Help me apply testing websocket api security to my current project
 name_zh: "WebSocket API 安全测试"
+description_ar: "يختبر تنفيذات واجهات WebSocket بحثًا عن غياب مصادقة مصافحة الترقية (upgrade) واختطاف WebSocket عبر المواقع (CSWSH) وحقن الرسائل ونقص التحقق من الإدخال وهجمات حجب الخدمة بإغراق الرسائل وتسريب المعلومات، باستخدام اعتراض WebSocket في Burp Suite وأداة wscat CLI لصياغة حمولات ضارة. يُستخدم لاختبار اختراق واجهات API الفورية أو تقييم CSWSH/تجاوز التخويل على قنوات WebSocket."
 description_zh: "测试 WebSocket 接口的握手鉴权缺失、跨站 WebSocket 劫持（CSWSH）、消息注入、输入校验不足、消息泛洪 DoS 和信息泄露，使用 Burp Suite 拦截 WebSocket 帧并用 wscat 构造载荷。"
 examples_zh:
   - "帮我检查这个 wss 接口握手时有没有校验 token，能否被 CSWSH 劫持"
   - "用 Burp 拦截 WebSocket 消息，测试消息注入和输入校验问题"
+examples_ar:
+  - "استخدم أمان API لـ WebSocket لهذه المهمة"
+  - "ساعدني في تطبيق أمان API لـ WebSocket على مشروعي الحالي"
 ---
 # Testing WebSocket API Security
 

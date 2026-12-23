@@ -1,5 +1,6 @@
 ---
 name: "jwe-identification"
+name_ar: "استراتيجية التحديد السببي في مجلة الاقتصاد العالمي"
 description: >-
   Use when the identification strategy is the bottleneck for a 《世界经济》 (The Journal of World Economy) manuscript — external shocks (tariffs, trade agreements, exchange-rate reforms, FDI negative-list) as quasi-experiments, plus shift-share / Bartik and gravity designs. Stress-tests exogeneity and inference, including the modern shift-share critiques.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jwe identification for this task
   - Help me apply jwe identification to my current project
 name_zh: "《世界经济》识别策略"
+description_ar: "استخدمها عندما تشكّل استراتيجية التحديد السببي عنق الزجاجة في مخطوطة لمجلة الاقتصاد العالمي (《世界经济》) — الصدمات الخارجية (التعريفات، والاتفاقيات التجارية، وإصلاحات سعر الصرف، والقائمة السلبية للاستثمار الأجنبي المباشر) كتجارب شبه طبيعية، إضافة إلى تصميمات shift-share / Bartik والجاذبية. تختبر الافتراضات الخارجية والاستدلال، بما في ذلك الانتقادات الحديثة لتقنية shift-share."
 description_zh: "当识别策略成为《世界经济》稿件瓶颈时，打磨以外部或制度性冲击为准实验的设计：关税、贸易协定、汇改、外资负面清单等，以及 shift-share 或 Bartik 和引力模型，并按现代推断批评检验外生性与推断。"
 examples_zh:
   - "我的《世界经济》稿子用了 shift-share，审稿人追问份额外生性，帮我补论证和稳健标准误"
   - "帮我用关税冲击作为准实验，设计一个投《世界经济》的 DID 识别策略"
+examples_ar:
+  - "استخدم استراتيجية التحديد السببي في مجلة الاقتصاد العالمي لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد السببي في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 开放经济识别策略（jwe-identification）

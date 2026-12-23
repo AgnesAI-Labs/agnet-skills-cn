@@ -1,5 +1,6 @@
 ---
 name: "mgsci-workflow"
+name_ar: "سير عمل Management Science"
 description: >-
   Use when deciding which mgsci-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Management Science (INFORMS) manuscript. Routes — it does not replace — the specialized skills, and helps pick the right Department lane (analytical vs empirical).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use mgsci workflow for this task
   - Help me apply mgsci workflow to my current project
 name_zh: "《Management Science》项目流程"
+description_ar: "استخدمه عند تقرير أي مهارة فرعية mgsci-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع إلى الرد لمخطوطة Management Science (INFORMS). يوجّه — ولا يستبدل — المهارات المتخصصة، ويساعد في اختيار مسار القسم المناسب (تحليلي مقابل تجريبي)."
 description_zh: "Management Science 稿件从选题到审稿回复的路由器，告诉你当前阶段该调用哪个 mgsci 子技能，并帮助判断应该走解析还是实证学系路径。"
 examples_zh:
   - "我的 Management Science 稿子写到一半卡住了，该用哪个流程步骤"
   - "帮我梳理从选题到审稿回复的 Management Science 全过程"
+examples_ar:
+  - "استخدم سير عمل Management Science لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Management Science على مشروعي الحالي"
 ---
 
 # Management Science Workflow (mgsci-workflow)

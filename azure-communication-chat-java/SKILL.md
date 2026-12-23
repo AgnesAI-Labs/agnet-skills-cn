@@ -1,17 +1,23 @@
 ---
 name: azure-communication-chat-java
+name_ar: "Azure Communication Chat (Java)"
 name_zh: "Azure 聊天 Java"
+description_ar: "يبني تطبيقات دردشة فورية باستخدام Azure Communication Services Chat Java SDK. يُستخدم عند تنفيذ خيوط الدردشة والرسائل والمشاركين وإشعارات القراءة وإشعارات الكتابة أو ميزات الدردشة الفورية."
 description: Build real-time chat applications with Azure Communication Services Chat Java SDK. Use when implementing chat threads, messaging, participants, read receipts, typing notifications, or real-time chat features.
 description_zh: "用 Azure Communication Services Chat Java SDK 构建实时聊天应用：聊天线程、消息收发、成员管理、已读回执与输入状态。在 Java 中接入实时聊天时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a chat thread with participants"
   - "Add read receipts to our chat app"
 examples_zh:
   - "创建一个带成员的聊天会话"
   - "给聊天应用加已读回执"
+examples_ar:
+  - "أنشئ خيط دردشة مع المشاركين"
+  - "أضف إشعارات القراءة إلى تطبيق الدردشة لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

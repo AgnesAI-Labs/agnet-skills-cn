@@ -1,6 +1,8 @@
 ---
 name: azure-ai-translation-text-py
+name_ar: "Azure AI Text Translation (Python)"
 name_zh: "Azure 文本翻译 Python"
+description_ar: "Azure AI Text Translation SDK لترجمة النص في الوقت الحقيقي والنسخ الصوتي واكتشاف اللغة والبحث في القاموس. يُستخدم لترجمة المحتوى النصي في التطبيقات. التشغيلات: «text translation» و«translator» و«translate text» و«transliterate» و«TextTranslationClient»."
 description: |-
   Azure AI Text Translation SDK for real-time text translation, transliteration, language detection, and dictionary lookup. Use for translating text content in applications.
   Triggers: "text translation", "translator", "translate text", "transliterate", "TextTranslationClient".
@@ -8,12 +10,16 @@ description_zh: "Azure AI 文本翻译 Python SDK：实时文本翻译、音译�
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Translate this string to Japanese"
   - "Detect the language of user input"
 examples_zh:
   - "把这句话翻译成日语"
   - "检测一下用户输入是什么语种"
+examples_ar:
+  - "ترجم هذه السلسلة إلى اليابانية"
+  - "اكتشف لغة إدخال المستخدم"
 author: Microsoft
 version: 1.0.0
 tags:

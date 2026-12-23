@@ -1,5 +1,6 @@
 ---
 name: "jebo-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JEBO"
 description: >-
   Use when staking a Journal of Economic Behavior & Organization (JEBO) manuscript's contribution against the behavioral, experimental, and organizational literatures. Builds the "what we knew / what was missing / what this adds" frame and a replication/extension stance; it does not invent citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jebo literature positioning for this task
   - Help me apply jebo literature positioning to my current project
 name_zh: "《Journal of Economic Behavior & Organization》文献定位"
+description_ar: "استخدمها عند تثبيت مساهمة مخطوطة Journal of Economic Behavior & Organization (JEBO) مقابل الأدبيات السلوكية والتجريبية والتنظيمية. تبني إطار «ما كنا نعرفه / ما كان ناقصًا / ما يضيفه هذا» وموقف التكرار/التمديد؛ ولا تختلق مراجع."
 description_zh: "把 Journal of Economic Behavior & Organization 稿件放进行为、实验与组织经济学文献，搭出已知、缺口和本文增量的框架，并说明复制或拓展已有研究的立场。"
 examples_zh:
   - "帮我按 Journal of Economic Behavior & Organization 的写法把引言整理成已知、缺口和本文增量三段"
   - "我这篇论文是在复制并拓展一个经典实验，怎么在 JEBO 里诚实地定位？"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JEBO لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JEBO على مشروعي الحالي"
 ---
 
 # Literature Positioning (jebo-literature-positioning)

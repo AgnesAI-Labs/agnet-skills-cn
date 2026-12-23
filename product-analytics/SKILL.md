@@ -1,5 +1,6 @@
 ---
 name: product-analytics
+name_ar: "تحليلات المنتج"
 description: >-
   Use when defining product KPIs, building metric dashboards, running cohort or
   retention analysis, or interpreting feature adoption trends across product
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - product
   - analytics
@@ -17,11 +19,15 @@ examples:
   - Use product analytics for this task
   - Help me apply product analytics to my current project
 name_zh: "产品数据分析"
+description_ar: "يُستخدم عند تحديد مؤشرات أداء المنتج، أو بناء لوحات مقاييس، أو إجراء تحليل الأفواج أو الاحتفاظ، أو تفسير اتجاهات تبنّي الميزات عبر مراحل المنتج."
 description_zh: >-
   定义和解读产品指标，覆盖 AARRR、North Star、HEART 等指标框架，按产品阶段设计 KPI、搭建指标看板、做留存与同期群分析，并解读功能采用率和漏斗表现。
 examples_zh:
   - "帮我给这个早期产品选一套指标框架并定义上线前的核心 KPI"
   - "这份留存曲线一直很平，帮我做同期群分析看看问题出在哪"
+examples_ar:
+  - "استخدم تحليلات المنتج لهذه المهمة"
+  - "ساعدني في تطبيق تحليلات المنتج على مشروعي الحالي"
 ---
 
 # Product Analytics

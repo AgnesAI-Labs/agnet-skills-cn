@@ -1,5 +1,6 @@
 ---
 name: nuxt
+name_ar: "Nuxt"
 description: >-
   Nuxt is the full-stack Vue framework with server-side rendering, auto-imports,
   file-based routing and a Nitro server for API routes. Use it when a user asks
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - vue
   - nuxt
@@ -23,11 +25,15 @@ examples:
   - Use nuxt for this task
   - Help me apply nuxt to my current project
 name_zh: "Nuxt 全栈框架"
+description_ar: "Nuxt إطار عمل Vue كامل المكدس مع عرض من جانب الخادم واستيراد تلقائي وتوجيه قائم على الملفات وخادم Nitro لمسارات API. استخدمه عندما يطلب المستخدم بناء أو إصلاح تطبيق Nuxt، أو إعداد العرض لكل مسار (SSR، prerender، ISR، SPA)، أو جلب البيانات بـ useFetch أو useAsyncData، أو كتابة نقاط نهاية server/api، أو مشاركة الحالة بـ useState، أو تعيين SEO الصفحة، أو نشر موقع Nuxt 3 أو Nuxt 4."
 description_zh: >-
   Nuxt 是基于 Vue 的全栈框架，提供服务端渲染、自动导入、文件路由和 Nitro 服务端 API，支持按路由配置 SSR、预渲染、ISR 与 SPA。
 examples_zh:
   - "用 Nuxt 4 建一个博客站点，首页预渲染，管理后台用 SPA。"
   - "在这个 Nuxt 项目里写一个 server/api 接口，用 useFetch 拉取数据。"
+examples_ar:
+  - "استخدم Nuxt لهذه المهمة"
+  - "ساعدني في تطبيق Nuxt على مشروعي الحالي"
 ---
 
 # Nuxt

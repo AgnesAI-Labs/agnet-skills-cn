@@ -1,17 +1,23 @@
 ---
 name: performance-review-writer
+name_ar: "كاتب مراجعة الأداء"
 name_zh: "绩效自评代笔"
+description_ar: "صِغ مراجعات الأداء والتقييمات الذاتية ومراجعات الأقران والتغذية الراجعة التصاعدية بصوتك الخاص. يحلل مساهماتك ورسائلك وتاريخ اجتماعاتك عبر WorkIQ، ثم ينتج مسودات صادقة تركز على الأثر بصيغة STAR. استخدمه لـ: كتابة مراجعة أدائي، وصياغة التقييم الذاتي، ومراجعة الأقران، وتغذية 360، والمراجعة السنوية، ومراجعة منتصف العام، والتغذية الراجعة التصاعدية، وكتابة مراجعة لزميل، وتقييم الأداء."
 description: "Draft performance reviews, self-assessments, peer reviews, and upward feedback in your own voice. Analyzes your contributions, emails, and meeting history via WorkIQ, then produces honest, impact-focused drafts using the STAR format. USE FOR: write my performance review, draft self-assessment, peer review, 360 feedback, annual review, mid-year review, upward feedback, write review for colleague, performance appraisal."
 description_zh: "以你自己的口吻起草绩效自评、互评与向上反馈：经 WorkIQ 分析你的贡献、邮件与会议记录，用 STAR 结构产出诚实、聚焦影响的草稿。写绩效评审时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Draft my self-assessment for the annual review"
   - "Write peer feedback for this colleague"
 examples_zh:
   - "帮我起草年度绩效自评"
   - "给这位同事写一份互评反馈"
+examples_ar:
+  - "صِغ تقييمي الذاتي للمراجعة السنوية"
+  - "اكتب تغذية راجعة لزميلي هذا"
 author: GitHub
 version: 1.0.0
 tags:

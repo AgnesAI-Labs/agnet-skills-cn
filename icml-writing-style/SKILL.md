@@ -1,5 +1,6 @@
 ---
 name: "icml-writing-style"
+name_ar: "أسلوب كتابة ICML"
 description: >-
   Use when rewriting a machine-learning paper for ICML-style claims, 8-page clarity, soundness/originality/significance framing, impact statement, lay-summary readiness, and reviewer-updateable rebuttal posture.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - style
@@ -15,10 +17,14 @@ examples:
   - Use icml writing style for this task
   - Help me apply icml writing style to my current project
 name_zh: "ICML 写作规范"
+description_ar: "استخدمه عند إعادة كتابة ورقة تعلم آلة لادعاءات بأسلوب ICML، ووضوح 8 صفحات، وتأطير الصحة/الأصالة/الأهمية، وبيان التأثير، وجاهزية الملخص العام، وموقف الرد القابل للتحديث من المراجعين."
 description_zh: "按 ICML 风格改写机器学习论文：在紧凑的 8 页正文内说清严谨贡献，围绕 soundness、originality、significance 和 reproducibility 组织引言，写好影响声明，适配通俗摘要，并为可更新的审稿回复留出论证姿态。"
 examples_zh:
   - "帮我把 ICML 稿件引言改写成清晰定义问题、指出前人缺口并预告证据的结构"
   - "ICML 要求影响声明，帮我写一节能通过审稿人检查的影响与局限说明"
+examples_ar:
+  - "استخدم أسلوب كتابة ICML لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ICML على مشروعي الحالي"
 ---
 
 # ICML Writing Style

@@ -1,5 +1,6 @@
 ---
 name: schema-markup
+name_ar: "ترميز Schema"
 description: >-
   Use for any JSON-LD, schema.org, rich-result or structured-data request,
   before writing markup. Validates the markup with schema_validator.py against
@@ -11,6 +12,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - schema
   - markup
@@ -18,11 +20,15 @@ examples:
   - Use schema markup for this task
   - Help me apply schema markup to my current project
 name_zh: "结构化数据标记"
+description_ar: "يُستخدم لأي طلب يتعلق بـ JSON-LD أو schema.org أو النتائج الغنية أو البيانات المنظمة، قبل كتابة الترميز. يتحقق من الترميز باستخدام schema_validator.py وفق الخصائص المطلوبة من Google، ما يكشف أخطاء تفوتها الكتلة المكتوبة يدويًا."
 description_zh: >-
   处理 JSON-LD、schema.org 结构化数据和富媒体搜索结果标记，支持审计现有标记、实现新 Schema，并按 Google 必填属性校验以避免错误。
 examples_zh:
   - "给这个产品页添加 Product 类型的 JSON-LD 结构化数据"
   - "检查我网站现有的 schema 标记有没有 Google 富结果要求的错误"
+examples_ar:
+  - "استخدم ترميز Schema لهذه المهمة"
+  - "ساعدني في تطبيق ترميز Schema على مشروعي الحالي"
 ---
 
 # Schema Markup Implementation

@@ -1,5 +1,6 @@
 ---
 name: "tar-workflow"
+name_ar: "سير عمل TAR"
 description: >-
   Use when deciding which tar-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a The Accounting Review (TAR) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use tar workflow for this task
   - Help me apply tar workflow to my current project
 name_zh: "《The Accounting Review》项目流程"
+description_ar: "استخدمه عند تحديد أي مهارة فرعية tar-* يجب استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد لمخطوطة The Accounting Review (TAR). يوجّه المهارات المتخصصة ولا يحلّ محلها."
 description_zh: "《The Accounting Review》（TAR）稿件写作流程的路由器：按当前所处阶段（选题、理论构建、研究设计、数据分析、贡献凝练、文献定位、图表、写作、投稿检查到审稿回复）指出下一步该调用哪个 tar-* 子技能，不替代各专项技能。"
 examples_zh:
   - "我的 TAR 稿件数据跑完了，下一步该用哪个技能、按什么顺序推进"
   - "帮我看看这篇《会计评论》投稿走到了哪个阶段，工作流上接下来做什么"
+examples_ar:
+  - "استخدم سير عمل TAR لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل TAR على مشروعي الحالي"
 ---
 
 # The Accounting Review Workflow (tar-workflow)

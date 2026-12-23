@@ -1,5 +1,6 @@
 ---
 name: "infocom-related-work"
+name_ar: "الأعمال ذات الصلة لـ IEEE INFOCOM"
 description: >-
   Use when positioning an IEEE INFOCOM submission against the networking literature across INFOCOM, SIGCOMM, NSDI, MobiCom, ICNP, and the journals (IEEE/ACM ToN, IEEE JSAC/TMC), writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind on EDAS, and handling concurrent, preprint, and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - related
@@ -16,10 +18,14 @@ examples:
   - Use infocom related work for this task
   - Help me apply infocom related work to my current project
 name_zh: "INFOCOM 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم IEEE INFOCOM مقابل أدبيات الشبكات في INFOCOM وSIGCOMM وNSDI وMobiCom وICNP والدوريات (IEEE/ACM ToN وIEEE JSAC/TMC)، وكتابة مقارنة تبدأ بفارق المساهمة بدلًا من كتالوج استشهادات، والحفاظ على الاستشهادات الذاتية مزدوجة التعمية في EDAS، والتعامل مع التداخل مع الأعمال المتزامنة وقبل الطبع والإصدارات السابقة."
 description_zh: "把 IEEE INFOCOM 投稿放进网络文献脉络中定位：覆盖 INFOCOM、SIGCOMM、NSDI、MobiCom、ICNP 及 ToN/JSAC/TMC 等，用增量式对比而非引用清单，处理 EDAS 双盲自引和并发、预印本及早期版本的重叠。"
 examples_zh:
   - "帮我重写 INFOCOM 投稿的相关工作，用增量对比说明和 SIGCOMM 最近工作的差别"
   - "我的论文和另一篇在投工作重叠，INFOCOM 的 EDAS 自引和双投规则怎么处理？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة لـ IEEE INFOCOM لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة لـ IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Related Work

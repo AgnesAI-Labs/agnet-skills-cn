@@ -1,5 +1,6 @@
 ---
 name: postiz
+name_ar: "Postiz لجدولة المنشورات"
 description: >-
   Postiz is an open-source social media scheduler that publishes and schedules
   posts to dozens of networks (X, LinkedIn, Bluesky, Instagram, YouTube, Reddit
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - postiz
   - social-media
@@ -24,11 +26,15 @@ examples:
   - Use postiz for this task
   - Help me apply postiz to my current project
 name_zh: "Postiz 社交媒体排期"
+description_ar: "Postiz مجدول وسائل تواصل اجتماعي مفتوح المصدر ينشر ويجدول المنشورات على عشرات الشبكات (X وLinkedIn وBluesky وInstagram وYouTube وReddit وغيرها) من تقويم واحد، مع REST API عام وعميل سطر أوامر. استخدمها لاستضافة Postiz ذاتيًا بـ Docker Compose، وربط القنوات، وجدولة المنشورات من السكربتات أو وكيل. مُحفّزات: «استضافة Postiz ذاتيًا»، «جدولة منشورات اجتماعية من الطرفية»، «Postiz API»، «postiz cli»، «بديل مفتوح المصدر لـ Buffer»."
 description_zh: >-
   Postiz 是开源的社交媒体排期工具，可在统一日历中向 X、LinkedIn、Bluesky、Instagram、YouTube、Reddit 等平台发布和定时发帖，并提供 REST API 与命令行客户端，支持 Docker Compose 自托管。
 examples_zh:
   - "帮我用 Docker Compose 自托管 Postiz 并接入 Bluesky 账号"
   - "从这份表格读取一周的内容，用 Postiz API 定时发布到 X 和 LinkedIn"
+examples_ar:
+  - "استخدم Postiz لجدولة المنشورات لهذه المهمة"
+  - "ساعدني في تطبيق Postiz لجدولة المنشورات على مشروعي الحالي"
 ---
 
 # Postiz — open-source social media scheduling

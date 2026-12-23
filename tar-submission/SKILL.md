@@ -1,5 +1,6 @@
 ---
 name: "tar-submission"
+name_ar: "تقديم إلى TAR"
 description: >-
   Use when running the final pre-submission preflight for a The Accounting Review (TAR) manuscript — the Editorial Manager portal, double-blind anonymization, AI disclosure statement, ORCID and Conflict-of-Interest forms, data-authenticity files, the submission caps, and AAA/Chicago formatting. Checks readiness to submit; it does not handle the post-decision response (tar-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use tar submission for this task
   - Help me apply tar submission to my current project
 name_zh: "《The Accounting Review》投稿检查"
+description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لمخطوطة The Accounting Review (TAR) — بوابة Editorial Manager، وإخفاء الهوية المزدوج، وبيان إفصاح الذكاء الاصطناعي، ونماذج ORCID وتضارب المصالح، وملفات أصالة البيانات، وحدود التقديم، وتنسيق AAA/Chicago. يتحقق من الجاهزية للتقديم؛ ولا يتعامل مع الرد بعد القرار (tar-rebuttal)."
 description_zh: "在《The Accounting Review》（TAR）Editorial Manager 提交前做最终预检：双盲匿名化（文件与正文）、AI 使用披露声明、ORCID 与利益冲突表、数据真实性文件、每位作者投稿数量上限和 AAA 芝加哥格式要求，并提示重新核对当期限制与费用。"
 examples_zh:
   - "这周要投 TAR 了，帮我在 Editorial Manager 提交前按清单做最后一遍预检"
   - "我的 TAR 稿件里有没有泄露作者身份，AI 披露、ORCID 和 COI 表格交齐了吗"
+examples_ar:
+  - "استخدم تقديم إلى TAR لهذه المهمة"
+  - "ساعدني في تطبيق تقديم إلى TAR على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (tar-submission)

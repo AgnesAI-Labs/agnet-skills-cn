@@ -1,5 +1,6 @@
 ---
 name: "ajs-tables-figures"
+name_ar: "جداول ورسوم AJS"
 description: >-
   Use when building tables and figures for an American Journal of Sociology (AJS) manuscript to AJS house conventions — discrete consecutive numbering, appendix-table lettering, separate exhibit sections after the text, and mandatory alt text for every figure at submission. Prepares exhibits; it does not generate data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use ajs tables figures for this task
   - Help me apply ajs tables figures to my current project
 name_zh: "《American Journal of Sociology》图表制作"
+description_ar: "يُستخدم عند بناء الجداول والرسوم لمخطوطة American Journal of Sociology (AJS) وفق أعراف AJS الداخلية — الترقيم المنفصل المتسلسل، وترقيم جداول الملحق بالحروف، وأقسام معروضات منفصلة بعد المتن، والنص البديل الإلزامي لكل شكل عند التقديم. يُعدّ المعروضات؛ ولا يولّد البيانات."
 description_zh: "按 AJS 体例制作表格和图形，涵盖连续编号、附录表格字母编号、正文之后单列的图表区以及投稿时每张图必附替代文本的要求，确保图表在双盲评审和排版中干净呈现。"
 examples_zh:
   - "帮我按 AJS 的体例重排附录表和正文图表编号"
   - "AJS 要求每张图都有 alt 文本，帮我把这几张图表的替代文本一起补上"
+examples_ar:
+  - "استخدم جداول ورسوم AJS لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم AJS على مشروعي الحالي"
 ---
 
 # Tables & Figures (ajs-tables-figures)

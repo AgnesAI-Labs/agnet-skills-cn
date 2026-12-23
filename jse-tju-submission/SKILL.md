@@ -1,5 +1,6 @@
 ---
 name: "jse-tju-submission"
+name_ar: "التقديم إلى JSE-TJU"
 description: >-
   Use when running the final submission preflight for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), including the official submission domain, account registration, initial screening, manuscript files, template, originality, verified fees, copyright, revised-file upload, contact verification, and fraud prevention without inventing anonymity or review-cycle rules.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -16,10 +18,14 @@ examples:
   - Use jse tju submission for this task
   - Help me apply jse tju submission to my current project
 name_zh: "《系统工程学报》投稿预检"
+description_ar: "استخدم هذه المهارة عند إجراء فحص ما قبل التقديم النهائي إلى مجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، بما في ذلك نطاق التقديم الرسمي، وتسجيل الحساب، والفرز الأولي، وملفات المخطوطة، والقالب، والأصالة، والرسوم المُتحقَّق منها، وحقوق النشر، ورفع الملفات المراجعة، والتحقق من جهة الاتصال، ومنع الاحتيال، دون اختلاق قواعد إخفاء الهوية أو دورة المراجعة."
 description_zh: "《系统工程学报》投稿前预检：官方投稿域名与账号注册、初审、稿件文件与模板、原创性、核实费用、版权协议、修改稿上传、联系方式核对和防诈骗提醒，不凭空编造匿名或审稿周期规则。"
 examples_zh:
   - "准备投《系统工程学报》，帮我按官网要求核对投稿文件、模板和费用"
   - "投稿前帮我确认只走官网投稿入口，并检查版权协议和作者信息"
+examples_ar:
+  - "استخدم التقديم إلى JSE-TJU لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》投稿预检（jse-tju-submission）

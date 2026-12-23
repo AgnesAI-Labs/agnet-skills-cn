@@ -1,5 +1,6 @@
 ---
 name: "icse-camera-ready"
+name_ar: "نسخة ICSE النهائية"
 description: >-
   Use when converting an accepted ICSE research-track paper into its final published form, covering the extra camera-ready page, de-anonymization order, finalizing the Data Availability section with archival DOIs, ACM-template production checks, and conference-presentation obligations to verify.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use icse camera ready for this task
   - Help me apply icse camera ready to my current project
 name_zh: "ICSE 最终版准备"
+description_ar: "استخدمه عند تحويل ورقة مقبولة في مسار أبحاث ICSE إلى شكلها المنشور النهائي، ويغطي صفحة النسخة النهائية الإضافية، وترتيب إزالة التعمية، وإنهاء قسم توفر البيانات بـ DOIs أرشيفية، وفحوص إنتاج قالب ACM، والتزامات العرض في المؤتمر التي يجب التحقق منها."
 description_zh: "把录用的 ICSE 研究赛道论文转为最终发表版本：使用多出的一页最终版篇幅（11+2 页）、按顺序解除匿名、用归档 DOI 完善数据可用性章节、通过 ACM 模板生产检查，并确认会议报告义务。"
 examples_zh:
   - "ICSE 录用了，帮我把最终版扩到 11+2 页并在 Data Availability 里补上归档 DOI"
   - "ICSE camera-ready 的匿名解除和 ACM 模板检查该怎么逐项完成"
+examples_ar:
+  - "استخدم نسخة ICSE النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة ICSE النهائية على مشروعي الحالي"
 ---
 
 # ICSE Camera-Ready

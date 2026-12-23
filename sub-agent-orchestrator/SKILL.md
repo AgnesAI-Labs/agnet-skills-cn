@@ -1,5 +1,6 @@
 ---
 name: sub-agent-orchestrator
+name_ar: "منسّق الوكلاء الفرعيين"
 description: >-
   Manages parent/child agent relationships with task delegation and result
   aggregation. Supports sequential chains, parallel fans, conditional routing,
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - sub
   - agent
@@ -18,11 +20,15 @@ examples:
   - Use sub agent orchestrator for this task
   - Help me apply sub agent orchestrator to my current project
 name_zh: "子智能体工作流编排"
+description_ar: "يدير علاقات الوكلاء الآباء/الأبناء مع تفويض المهام وتجميع النتائج. يدعم السلاسل التسلسلية، والتفريعات المتوازية، والتوجيه الشرطي، ومنطق إعادة المحاولة، ومعالجة المهلات، وتعريف سير العمل المرئي عبر YAML."
 description_zh: >-
   管理父子智能体的任务委派与结果汇总，支持顺序链、并行扇出、条件路由、重试与超时处理，可用 YAML 定义包含角色、依赖和交接的异构多智能体流水线。
 examples_zh:
   - "帮我用 YAML 定义一个先调研再写作最后审核的子智能体流水线"
   - "设计一个并行调用多个子智能体并汇总结果、失败时自动重试的流程"
+examples_ar:
+  - "استخدم منسّق الوكلاء الفرعيين لهذه المهمة"
+  - "ساعدني في تطبيق منسّق الوكلاء الفرعيين على مشروعي الحالي"
 ---
 
 # Sub-Agent Orchestrator

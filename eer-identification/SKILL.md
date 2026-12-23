@@ -1,5 +1,6 @@
 ---
 name: "eer-identification"
+name_ar: "تحديد EER"
 description: >-
   Use when the empirical causal-identification argument is the bottleneck for a European Economic Review (EER) manuscript — DiD/event-study, IV, RDD, or experiment. Stress-tests the design to EER's general-interest credibility bar before exhibits are finalized; it does not build the theory model or the robustness battery.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use eer identification for this task
   - Help me apply eer identification to my current project
 name_zh: "《European Economic Review》识别策略"
+description_ar: "استخدمها عندما تكون حجة التحديد السببي التجريبي عنق الزجاجة لمخطوطة European Economic Review (EER) — DiD/دراسة الحدث، أو IV، أو RDD، أو تجربة. تختبر التصميم وفق معيار المصداقية العامة لـ EER قبل وضع المعروضات النهائية؛ ولا تبني النموذج النظري أو بطارية المتانة."
 description_zh: "当因果识别是 European Economic Review 稿件的瓶颈时，针对 DiD/事件研究、IV、RDD 或实验设计，按 EER 面向一般读者的可信度标准做压力测试，检查现代估计量与诚实推断；不构建理论模型或稳健性组合。"
 examples_zh:
   - "帮我按 EER 的标准审查这篇交叠 DID 的识别策略，看估计量会不会被挑"
   - "我的 IV 排他性约束总被质疑，帮我从 European Economic Review 审稿人角度做压力测试"
+examples_ar:
+  - "استخدم تحديد EER لهذه المهمة"
+  - "ساعدني في تطبيق تحديد EER على مشروعي الحالي"
 ---
 
 # Identification Strategy (eer-identification)

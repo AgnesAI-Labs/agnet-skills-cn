@@ -1,5 +1,6 @@
 ---
 name: "osdi-author-response"
+name_ar: "رد مؤلف OSDI"
 description: >-
   Use when handling author-side dialogue in an OSDI cycle — which since OSDI '26 (and in the OSDI '27 CFP) means no rebuttal at all: pre-empting objections inside the submission, then treating the conditional-accept shepherd exchange as the real author response, with a protocol for mandated revisions and for cycles that reinstate a response phase.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - author
@@ -16,10 +18,14 @@ examples:
   - Use osdi author response for this task
   - Help me apply osdi author response to my current project
 name_zh: "OSDI 作者答复"
+description_ar: "استخدمه عند التعامل مع الحوار من جانب المؤلف في دورة OSDI — والذي يعني منذ OSDI '26 (وفي CFP الخاص بـ OSDI '27) عدم وجود رد على المراجعين إطلاقًا: استباق الاعتراضات داخل الإرسال، ثم التعامل مع تبادل الراعي للقبول المشروط كرد المؤلف الحقيقي، مع بروتوكول للمراجعات الإلزامية وللدورات التي تعيد مرحلة الرد."
 description_zh: "处理 OSDI 作者一侧的沟通：自 OSDI '26 起该会取消 rebuttal，因此重点是在投稿内部预先化解质疑，并在有条件录用后的 shepherd 交流中做好真正的作者回应，同时给出被要求修改与恢复回应期时的预案。"
 examples_zh:
   - "OSDI 取消了 rebuttal，帮我在投稿里提前回应审稿人可能提出的质疑"
   - "我的 OSDI 论文拿到了有条件录用，帮我准备给 shepherd 的修改计划与回复"
+examples_ar:
+  - "استخدم رد مؤلف OSDI لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلف OSDI على مشروعي الحالي"
 ---
 
 # OSDI Author Response

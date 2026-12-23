@@ -1,5 +1,6 @@
 ---
 name: "usenixsec-author-response"
+name_ar: "رد المؤلفين على مراجعات USENIX Security"
 description: >-
   Use when reviews arrive from a USENIX Security Symposium cycle and the authors must respond — writing the rebuttal that survives online PC discussion, handling required ethics-content revisions flagged mid-review, and working with a shepherd after an "Accepted on Shepherd Approval" decision.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - author
@@ -16,10 +18,14 @@ examples:
   - Use usenixsec author response for this task
   - Help me apply usenixsec author response to my current project
 name_zh: "USENIX Security 审稿回复"
+description_ar: "يُستخدم عند وصول المراجعات من دورة ندوة USENIX Security ولزوم رد المؤلفين — كتابة رد دفاعي يصمد أمام نقاش لجنة البرنامج عبر الإنترنت، والتعامل مع مراجعات المحتوى الأخلاقي الإلزامية التي تُشار أثناء المراجعة، والعمل مع المشرف بعد قرار «القبول بموافقة المشرف»."
 description_zh: "处理 USENIX Security 审稿意见：撰写能经受线上 PC 讨论的反驳信，应对审稿中途被标记的伦理内容修改要求，以及在 Accepted on Shepherd Approval 决定后与 shepherd 协作完成修订。"
 examples_zh:
   - "USENIX Security 审稿人要求补充伦理内容说明，回复信该怎么写？"
   - "我拿到 Accepted on Shepherd Approval，接下来该怎么和 shepherd 沟通修订？"
+examples_ar:
+  - "استخدم رد المؤلفين على مراجعات USENIX Security لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلفين على مراجعات USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Author Response

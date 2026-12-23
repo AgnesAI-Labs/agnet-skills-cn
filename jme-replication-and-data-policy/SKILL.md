@@ -1,5 +1,6 @@
 ---
 name: "jme-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات — JME"
 description: >-
   Use when assembling the supplementary-materials / replication deposit for a Journal of Monetary Economics (JME) manuscript — depositing data, code (Dynare/MATLAB/Stata/R), and appendices on ScienceDirect / Mendeley Data per JME's supplemental-materials policy, plus the Elsevier generative-AI declaration.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use jme replication and data policy for this task
   - Help me apply jme replication and data policy to my current project
 name_zh: "《Journal of Monetary Economics》复现与数据政策"
+description_ar: "استخدمها عند تجميع إيداع المواد التكميلية/التكرار لمخطوطة Journal of Monetary Economics (JME) — إيداع البيانات والكود (Dynare/MATLAB/Stata/R) والملاحق على ScienceDirect / Mendeley Data وفق سياسة المواد التكميلية في JME، إضافة إلى إقرار Elsevier للذكاء الاصطناعي التوليدي."
 description_zh: "依照 JME 补充材料与复现政策准备 ScienceDirect/Mendeley Data 存放：数据、Dynare/MATLAB/Stata/R 代码和附录，以及 Elsevier 的生成式 AI 使用声明。"
 examples_zh:
   - "JME 论文要接收了，帮我整理要传到 ScienceDirect 的 Dynare 和 Stata 代码"
   - "帮我写 JME 的补充材料清单和 Elsevier 生成式 AI 使用声明"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات — JME لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات — JME على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jme-replication-and-data-policy)

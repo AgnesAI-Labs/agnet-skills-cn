@@ -1,17 +1,23 @@
 ---
 name: java-diagnostics
+name_ar: "تشخيص Java"
 name_zh: "JVM 运行时诊断"
+description_ar: "تشخيص وقت التشغيل لتطبيقات JVM بدءًا من الأعراض باستخدام أدوات JDK: jcmd، jstack، jmap، jstat، JFR، وسجلات GC، وasync-profiler، وتتبع الذاكرة الأصلية، وEclipse MAT. يُستخدم عندما يعاني تطبيق Java من حمل CPU مرتفع أو تسرب ذاكرة أو OutOfMemoryError أو بطء بدء أو جمود/تجويع خيوط أو فترات GC طويلة أو نمو ذاكرة أصلية أو بطء طلبات. يتضمن مستويات أذونات للاستخدام الآمن."
 description: "Symptom-first runtime diagnostics for JVM applications using JDK tools: jcmd, jstack, jmap, jstat, JFR, GC logs, async-profiler, Native Memory Tracking, and Eclipse MAT. Use when a Java app has high CPU, memory leaks or OutOfMemoryError, slow startup, deadlocks or thread starvation, long GC pauses, native memory growth, or slow requests. Includes permission tiers for safe use."
 description_zh: "从症状出发用 JDK 工具做 JVM 运行时诊断：jcmd、jstack、jmap、jstat、JFR、GC 日志、async-profiler、NMT 与 Eclipse MAT，覆盖高 CPU、内存泄漏、启动慢、死锁与长 GC 停顿，按权限分级安全使用。Java 应用性能或内存异常时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Diagnose the CPU spike on this JVM"
   - "Find the source of this memory leak"
 examples_zh:
   - "诊断一下这个 JVM 的 CPU 飙高"
   - "定位一下这个内存泄漏的来源"
+examples_ar:
+  - "شخّص ارتفاع CPU على JVM هذا"
+  - "اعثر على مصدر تسرب الذاكرة هذا"
 author: GitHub
 version: 1.0.0
 tags:

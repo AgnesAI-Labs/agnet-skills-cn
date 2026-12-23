@@ -1,17 +1,23 @@
 ---
 name: creating-oracle-to-postgres-master-migration-plan
+name_ar: "خطة ترحيل Oracle إلى Postgres"
 name_zh: "Oracle 迁移总计划"
+description_ar: "يكتشف كل المشاريع في حل .NET، ويصنّف كل مشروع لأهلية الترحيل من Oracle إلى PostgreSQL، وينتج خطة ترحيل رئيسية دائمة. استخدمه عند بدء ترحيل متعدد المشاريع من Oracle إلى PostgreSQL، أو إنشاء جرد ترحيل، أو تقييم أي مشاريع .NET تحتوي اعتماديات Oracle."
 description: Discovers all projects in a .NET solution, classifies each for Oracle-to-PostgreSQL migration eligibility, and produces a persistent master migration plan. Use when starting a multi-project Oracle-to-PostgreSQL migration, creating a migration inventory, or assessing which .NET projects contain Oracle dependencies.
 description_zh: "发现 .NET 解决方案中的所有项目，逐个判定 Oracle→PostgreSQL 迁移适用性，并产出持久的结构化迁移总计划供下游智能体解析。启动多项目 Oracle 迁移或做迁移盘点时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build the master migration plan for Oracle to Postgres"
   - "Find which projects have Oracle dependencies"
 examples_zh:
   - "为 Oracle 迁 PG 做一份总计划"
   - "查一下哪些项目依赖 Oracle"
+examples_ar:
+  - "ابنِ خطة الترحيل الرئيسية من Oracle إلى Postgres"
+  - "اعثر على المشاريع التي تحتوي اعتماديات Oracle"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "studies-in-science-of-science"
+name_ar: "دراسات علم العلم"
 description: >-
   Use when targeting 《科学学研究》(Studies in Science of Science — 中国科学学与科技政策研究会等合办的科学学权威刊, 1983 年创刊, 匿名审稿) or deciding whether a Chinese science-of-science/innovation manuscript fits this venue. Encodes the journal's fit, framing, anonymized-submission house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - studies
   - science
@@ -15,10 +17,14 @@ examples:
   - Use studies in science of science for this task
   - Help me apply studies in science of science to my current project
 name_zh: "《科学学研究》期刊匹配"
+description_ar: "استخدمه عند استهداف 《科学学研究》(Studies in Science of Science — مجلة مرجعية في علم العلم صادرة بالاشتراك عن الجمعية الصينية لعلم العلم وسياسة العلوم والتكنولوجيا وغيرها، تأسست 1983، بمراجعة مجهولة الهوية) أو تقرير ما إذا كانت مخطوطة صينية في علم العلم/الابتكار تناسب هذا المنفذ. يرمّز ملاءمة المجلة وتأطيرها وأسلوبها للتقديم المجهول وإعادة الفحص الرسمي للتقديم وقواعد الرفض المكتبي."
 description_zh: "评估科学学或创新研究稿件是否适合投《科学学研究》：围绕科学计量、知识网络、创新理论、科研评价与科研组织等方向，评估理论和方法贡献、匿名评审要求与期刊定位，并提示直接拒稿风险和改投方向。"
 examples_zh:
   - "这篇用知识网络做科研评价的稿子投《科学学研究》合不合适"
   - "按《科学学研究》的匿名投稿要求和理论贡献标准帮我改一下选题框架"
+examples_ar:
+  - "استخدم دراسات علم العلم لهذه المهمة"
+  - "ساعدني في تطبيق دراسات علم العلم على مشروعي الحالي"
 ---
 
 # 《科学学研究》投稿（studies-in-science-of-science）

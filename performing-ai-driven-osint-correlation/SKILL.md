@@ -1,5 +1,6 @@
 ---
 name: "performing-ai-driven-osint-correlation"
+name_ar: "ربط OSINT بقيادة AI"
 description: >-
   Use AI/LLM-based reasoning with Sherlock, theHarvester, and SpiderFoot to correlate OSINT findings—usernames, emails, social profiles, domain records, breach databases, and dark-web mentions—into unified, confidence-scored intelligence profiles with link analysis. Use when raw OSINT data from multiple sources needs merging into one target profile or resolving identity linkage across platforms.
 author: "juliosuas"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ai
   - driven
@@ -17,10 +19,14 @@ examples:
   - Use performing ai driven osint correlation for this task
   - Help me apply performing ai driven osint correlation to my current project
 name_zh: "AI 驱动 OSINT 关联分析"
+description_ar: "استخدم الاستدلال القائم على AI/LLM مع Sherlock وtheHarvester وSpiderFoot لربط نتائج OSINT — أسماء المستخدمين والبريد والشخصيات الاجتماعية وسجلات النطاقات وقواعد بيانات الاختراق والإشارات على الويب المظلم — في ملفات استخباراتية موحّدة مصنّفة بدرجة ثقة مع تحليل الروابط. استخدمه عندما تحتاج بيانات OSINT الخام من مصادر متعددة إلى الدمج في ملف هدف واحد أو حل ارتباط الهوية عبر المنصات."
 description_zh: "用 Sherlock、theHarvester 和 SpiderFoot 采集用户名、邮箱、社交账号、域名记录、泄露数据库和暗网提及等 OSINT 数据，再结合大模型推理将其关联成带置信度的统一情报画像和链接分析。"
 examples_zh:
   - "把 Sherlock、theHarvester 和 SpiderFoot 的结果汇总，用大模型关联出目标人物的统一画像"
   - "分析这些多个来源的 OSINT 数据，判断它们是否指向同一个身份"
+examples_ar:
+  - "استخدم ربط OSINT بقيادة AI لهذه المهمة"
+  - "ساعدني في تطبيق ربط OSINT بقيادة AI على مشروعي الحالي"
 ---
 
 # Performing AI-Driven OSINT Correlation

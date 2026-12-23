@@ -1,5 +1,6 @@
 ---
 name: "uist-related-work"
+name_ar: "الأعمال ذات الصلة في UIST"
 description: >-
   Use when positioning a UIST submission against prior art — organizing by capability delta rather than paper lists, covering the technique lineage, toolkit ancestry, and commercial systems reviewers know, citing your own work in the third person, and verifying venue attribution through the ACM DL and dblp.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - related
@@ -16,10 +18,14 @@ examples:
   - Use uist related work for this task
   - Help me apply uist related work to my current project
 name_zh: "ACM UIST 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم UIST مقابل الأعمال السابقة — التنظيم حسب فرق القدرات بدلاً من قوائم الأوراق، وتغطية سلسلة التقنيات ونسب الأدوات والأنظمة التجارية التي يعرفها المراجعون، والاستشهاد بعملك بصيغة الغائب، والتحقق من نسبة المكان عبر ACM DL وdblp."
 description_zh: "在 UIST 投稿中把相关工作写成新颖性证明而非文献清单：按能力差异组织，覆盖技术谱系、工具包渊源和审稿人熟悉的商业系统，用第三人称引用自己的工作，并通过 ACM DL 与 dblp 核实所引会议信息。"
 examples_zh:
   - "帮我按能力差异而不是论文列表重写 UIST 论文的相关工作"
   - "UIST 审稿人可能就是我引用的系统作者，帮我检查有没有误述他们的系统"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في UIST لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في UIST على مشروعي الحالي"
 ---
 
 # UIST Related Work

@@ -1,5 +1,6 @@
 ---
 name: "international-natural-language-generation-conference"
+name_ar: "المؤتمر الدولي لتوليد اللغة الطبيعية"
 description: >-
   Use when targeting International Natural Language Generation Conference (INLG) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for language generation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - natural
@@ -18,10 +20,14 @@ examples:
   - Use international natural language generation conference for this task
   - Help me apply international natural language generation conference to my current project
 name_zh: "INLG 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لتوليد اللغة الطبيعية (INLG) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لتوليد اللغة."
 description_zh: "判断自然语言生成、评估、可控生成、数据到文本、对话和 LLM 生成论文是否适合投 INLG：要求严谨的人工或自动评估与清晰的任务界定，同时梳理投稿周期、rebuttal 条件和桌拒风险。"
 examples_zh:
   - "我的数据到文本生成论文适合投 INLG 吗？"
   - "按 INLG 对生成评估的要求帮我检查这篇可控文本生成工作"
+examples_ar:
+  - "استخدم المؤتمر الدولي لتوليد اللغة الطبيعية لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي لتوليد اللغة الطبيعية على مشروعي الحالي"
 ---
 
 # International Natural Language Generation Conference (INLG)

@@ -1,5 +1,6 @@
 ---
 name: structlog-python
+name_ar: "التسجيل الهيكلي في Python"
 description: >-
   Add structured logging to Python with structlog: key-value events rendered as
   JSON in production or colored console lines in development, request-scoped
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - structlog
   - logging
@@ -24,11 +26,15 @@ examples:
   - Use structlog python for this task
   - Help me apply structlog python to my current project
 name_zh: "structlog 结构化日志"
+description_ar: "أضف تسجيلًا هيكليًا إلى Python باستخدام structlog: أحداث مفتاح-قيمة تُعرض JSON في الإنتاج أو أسطر طرفية ملوّنة في التطوير، وسياق مرتبط بالطلب عبر contextvars، وتكامل مع المكتبة القياسية بحيث تتشارك سجلات مكتبات الطرف الثالث الصيغة نفسها. استخدمه عندما يطلب المستخدم تنفيذ تسجيل هيكلي، أو إضافة معرّفات طلبات أو سياق إلى سجلات Python، أو تهيئة معالجات السجل، أو استبدال print وسلاسل تنسيق logging في خدمة FastAPI أو Flask."
 description_zh: >-
   为 Python 项目接入 structlog 结构化日志，把键值事件渲染为生产环境 JSON 或开发环境彩色控制台输出，通过 contextvars 传递请求级上下文，并让标准库 logging 的第三方日志统一格式。
 examples_zh:
   - "帮我把 FastAPI 服务的日志改成 JSON 格式并带上 request ID"
   - "有个第三方库用标准 logging 打日志，怎么让它也带上请求上下文"
+examples_ar:
+  - "استخدم التسجيل الهيكلي في Python لهذه المهمة"
+  - "ساعدني في تطبيق التسجيل الهيكلي في Python على مشروعي الحالي"
 ---
 
 # structlog

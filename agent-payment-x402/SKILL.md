@@ -1,17 +1,23 @@
 ---
 name: agent-payment-x402
+name_ar: "مدفوعات الوكلاء عبر x402"
 name_zh: "智能体支付 x402"
+description_ar: "يضيف إلى وكلاء الذكاء الاصطناعي تنفيذ مدفوعات x402 مع ميزانية لكل مهمة وضوابط إنفاق ومحافظ غير حفظية. يدعم Base عبر agentwallet-sdk، وX Layer عبر OKX Payments / بروتوكول مدفوعات وكلاء OKX، وSolana والشبكات المتعددة EVM عبر حزم x402 المتقدمة والمدفوعات القائمة على المنسّق (facilitator)."
 description: タスクごとのバジェット、支出コントロール、ノンカストディアルウォレットを備えた x402 決済実行を AI エージェントに追加します。agentwallet-sdk を通じて Base を、OKX Payments / OKX エージェント決済プロトコルを通じて X Layer を、アップストリームの x402 パッケージとファシリテーターベースの決済を通じて Solana とマルチネットワーク EVM をサポートします。
 description_zh: "为 AI 智能体添加 x402 支付执行能力，带按任务预算、支出控制与非托管钱包，支持 Base、X Layer、Solana 与多网络 EVM。让智能体为 API 调用或外部服务付费时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Let my agent pay for API calls with x402"
   - "Add per-task spending limits to agent payments"
 examples_zh:
   - "让我的智能体通过 x402 为 API 调用付费"
   - "给智能体支付加上单任务支出上限"
+examples_ar:
+  - "دع وكيلي يدفع مقابل استدعاءات API عبر x402"
+  - "أضف حدود إنفاق لكل مهمة إلى مدفوعات الوكلاء"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

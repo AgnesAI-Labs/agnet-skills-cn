@@ -1,5 +1,6 @@
 ---
 name: "fast-related-work"
+name_ar: "الأعمال ذات الصلة في FAST"
 description: >-
   Use when positioning a USENIX FAST submission against the storage-systems literature across FAST, OSDI, ATC, SOSP, EuroSys, HotStorage, MSST, and the storage journals (ACM TOS), writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind, and handling concurrent, preprint, and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - related
@@ -16,10 +18,14 @@ examples:
   - Use fast related work for this task
   - Help me apply fast related work to my current project
 name_zh: "FAST 相关工作"
+description_ar: "استخدم عند وضع تقديم USENIX FAST في سياق أدبيات أنظمة التخزين عبر FAST وOSDI وATC وSOSP وEuroSys وHotStorage وMSST ومجلات التخزين (ACM TOS)، بكتابة تباين يبدأ بالفارق بدلاً من فهرس استشهادات، والإبقاء على الاستشهادات الذاتية سرية مزدوجة، ومعالجة التداخل مع الأعمال المتزامنة وقبل الطبع والإصدارات السابقة."
 description_zh: "把 FAST 投稿定位在 FAST、OSDI、ATC、SOSP、EuroSys、HotStorage、MSST 与 ACM TOS 等存储文献版图中，写出差异先行的对比而非文献清单，双盲处理自引并说明同期、预印本与旧版本重叠。"
 examples_zh:
   - "帮我检查 FAST 论文相关工作有没有漏掉 OSDI/ATC 上的关键存储工作"
   - "FAST 相关工作的差异先行对比该怎么写？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في FAST لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في FAST على مشروعي الحالي"
 ---
 
 # FAST Related Work

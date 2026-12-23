@@ -1,17 +1,23 @@
 ---
 name: azure-resource-manager-postgresql-dotnet
+name_ar: "خادم Azure PostgreSQL المرن لـ .NET"
 name_zh: "PostgreSQL 管理 .NET"
+description_ar: "SDK الخاص بخادم Azure PostgreSQL Flexible Server لـ .NET. لإدارة قواعد البيانات في نشرات PostgreSQL Flexible Server. تُستخدم لإنشاء الخوادم وقواعد البيانات وقواعد جدار الحماية والإعدادات والنسخ الاحتياطية والتوافر العالي. المحفزات: «PostgreSQL»، «PostgreSqlFlexibleServer»، «PostgreSQL Flexible Server»، «Azure Database for PostgreSQL»، «PostgreSQL database management»، «PostgreSQL firewall»، «PostgreSQL backup»، «Postgres»."
 description: "Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: \"PostgreSQL\", \"PostgreSqlFlexibleServer\", \"PostgreSQL Flexible Server\", \"Azure Database for PostgreSQL\", \"PostgreSQL database management\", \"PostgreSQL firewall\", \"PostgreSQL backup\", \"Postgres\"."
 description_zh: "Azure PostgreSQL Flexible Server .NET 资源管理 SDK：创建服务器、数据库、防火墙规则、配置、备份与高可用。在 .NET 中管理 PostgreSQL 部署时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a PostgreSQL Flexible Server"
   - "Configure backups and high availability"
 examples_zh:
   - "创建一个 PostgreSQL Flexible Server"
   - "配置备份和高可用"
+examples_ar:
+  - "أنشئ خادم PostgreSQL Flexible Server"
+  - "كوّن النسخ الاحتياطية والتوافر العالي"
 author: Microsoft
 version: 1.0.0
 tags:

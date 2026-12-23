@@ -1,5 +1,6 @@
 ---
 name: "iclr-writing-style"
+name_ar: "أسلوب كتابة ICLR"
 description: >-
   Use when revising an ICLR manuscript for learning-representation framing, OpenReview readability, contribution clarity, limitations, ethics, and reviewer navigation. Use when the core representation insight is buried, when an abstract must read well as an OpenReview snippet, or when adding a "what to verify" path so reviewers can confirm the claim under permanent public review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - style
@@ -15,10 +17,14 @@ examples:
   - Use iclr writing style for this task
   - Help me apply iclr writing style to my current project
 name_zh: "ICLR 写作规范"
+description_ar: "استخدمه عند مراجعة مخطوطة ICLR لتأطير تمثيل التعلم، ومقروئية OpenReview، ووضوح المساهمة، والقيود، والأخلاقيات، وتوجيه المراجع. استخدمه عندما تكون رؤية التمثيل الأساسية مدفونة، أو عندما يجب أن يُقرأ الملخص جيدًا كمقتطف OpenReview، أو عند إضافة مسار «ما يجب التحقق منه» ليتمكن المراجعون من تأكيد الادعاء تحت المراجعة العامة الدائمة."
 description_zh: "按 ICLR 的表示学习叙事改写稿件：把核心表示或模型行为洞见放进第一页，明确贡献类型，让摘要适合作为 OpenReview 片段阅读，补充局限与伦理说明，并给出该验证什么的路径以便审稿人在永久公开评审下确认声明。"
 examples_zh:
   - "帮我把 ICLR 论文的核心洞见提到摘要和前两页，不要埋在实验之后"
   - "ICLR 的摘要会被当成 OpenReview 片段展示，帮我改得更直白"
+examples_ar:
+  - "استخدم أسلوب كتابة ICLR لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ICLR على مشروعي الحالي"
 ---
 
 # ICLR Writing Style

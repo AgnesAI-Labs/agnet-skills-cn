@@ -1,5 +1,6 @@
 ---
 name: "icdt-submission"
+name_ar: "تقديم ICDT"
 description: >-
   Use when auditing an ICDT (International Conference on Database Theory) regular-paper submission for Microsoft CMT readiness, covering the two-step abstract-then-paper deadline in the correct submission cycle, the lipics-v2021 15-page limit excluding references, the clearly-marked appendix read at the PC's discretion, anonymous submission since 2024, the complete-proofs / full-version expectation, and which submission problems are unfixable after the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use icdt submission for this task
   - Help me apply icdt submission to my current project
 name_zh: "ICDT 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم ورقة عادية في ICDT (International Conference on Database Theory) لجاهزية Microsoft CMT، ويغطي موعد الملخص ثم الورقة ذا الخطوتين في دورة التقديم الصحيحة، وحد lipics-v2021 ذي 15 صفحة دون المراجع، والملحق المعلّم بوضوح الذي يُقرأ حسب تقدير اللجنة، والتقديم المجهول منذ 2024، وتوقع الأدلة الكاملة / النسخة الكاملة، ومشكلات التقديم التي لا تُصلح بعد موعد AoE."
 description_zh: "为 ICDT 常规论文投稿做 Microsoft CMT 就绪审查：选对周期的摘要加全文两步截止、lipics-v2021 不含参考文献的 15 页上限、清晰标注且由 PC 酌情阅读的附录、2024 年起的匿名提交、完整证明与完整版要求，以及 AoE 截止后无法补救的问题。"
 examples_zh:
   - "帮我检查 ICDT 投稿的 15 页上限和附录标记是否符合规定"
   - "ICDT 摘要截止和全文截止相差一周，我在 CMT 上要提前准备什么"
+examples_ar:
+  - "استخدم تقديم ICDT لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ICDT على مشروعي الحالي"
 ---
 
 # ICDT Submission

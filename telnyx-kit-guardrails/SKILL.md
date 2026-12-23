@@ -1,5 +1,6 @@
 ---
 name: "telnyx-kit-guardrails"
+name_ar: "ضوابط أمان Telnyx"
 description: >-
   Security and compliance guardrails for any Telnyx build: webhook signature verification, API key handling, 10DLC compliance, spend controls, and agent-safety rules. Use BEFORE shipping anything that touches production Telnyx resources, and while reviewing generated code.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - kit
@@ -16,10 +18,14 @@ examples:
   - Use telnyx kit guardrails for this task
   - Help me apply telnyx kit guardrails to my current project
 name_zh: "Telnyx 安全合规护栏"
+description_ar: "ضوابط أمنية وامتثالية لأي بناء Telnyx: التحقق من توقيع webhook، والتعامل مع مفاتيح API، والامتثال لـ 10DLC، وضوابط الإنفاق، وقواعد سلامة الوكلاء. استخدمه قبل إطلاق أي شيء يمسّ موارد Telnyx الإنتاجية، وأثناء مراجعة الشيفرة المولّدة."
 description_zh: "面向 Telnyx 项目的安全与合规检查：webhook 签名验证、API 密钥管理、10DLC 合规、花费控制和智能体安全规则，适合在上线生产前或审查生成代码时使用。"
 examples_zh:
   - "上线前帮我检查 Telnyx webhook 的 Ed25519 签名验证有没有写对"
   - "审查这段 Telnyx 代码的 API 密钥处理和花费控制是否合规"
+examples_ar:
+  - "استخدم ضوابط أمان Telnyx لهذه المهمة"
+  - "ساعدني في تطبيق ضوابط أمان Telnyx على مشروعي الحالي"
 ---
 
 # Telnyx Guardrails

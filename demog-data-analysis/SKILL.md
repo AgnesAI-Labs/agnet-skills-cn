@@ -1,5 +1,6 @@
 ---
 name: "demog-data-analysis"
+name_ar: "تحليل بيانات الديموغرافيا"
 description: >-
   Use when executing and reporting the analysis for a Demography (PAA / Duke University Press) manuscript so it survives expert, double-blind review — correct rate construction, honest uncertainty, and demographic methods done right (life tables, decomposition, event history, age-period-cohort). Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - data
@@ -16,10 +18,14 @@ examples:
   - Use demog data analysis for this task
   - Help me apply demog data analysis to my current project
 name_zh: "《Demography》数据分析"
+description_ar: "استخدمها عند تنفيذ التحليل والإبلاغ عنه لمخطوطة Demography (PAA / Duke University Press) بما يصمد أمام المراجعة المزدوجة الخبيرة — البناء الصحيح للمعدلات، وعدم اليقين الصادق، والأساليب الديموغرافية الصحيحة (جداول الحياة، والتفكيك، وتاريخ الأحداث، والعمر-الفترة-الجيل). توجّه معايير التحليل ولا تختلق النتائج."
 description_zh: "执行和报告《Demography》 稿件的分析：正确构造率、生命表、分解、事件史、年龄-时期-队列和预测等人口学方法，如实呈现不确定性，并保证结果可由方法学家复核；该刊期待结果背后有可复现代码，分析要经得起专家双盲审查。"
 examples_zh:
   - "帮我检查这篇 Demography 稿件的率构造和分解分析，标准误和不确定性报告够不够？"
   - "审稿人要求补年龄-时期-队列分析，怎么写清楚方法和结果解读？"
+examples_ar:
+  - "استخدم تحليل بيانات الديموغرافيا لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات الديموغرافيا على مشروعي الحالي"
 ---
 
 # Data Analysis (demog-data-analysis)

@@ -1,6 +1,8 @@
 ---
 name: azure-mgmt-apicenter-py
+name_ar: "Azure API Center (Python)"
 name_zh: "API Center Python"
+description_ar: "Azure API Center Management SDK لـ Python. يُستخدم لإدارة جرد API والبيانات الوصفية والحكم عبر مؤسستك. التشغيلات: «azure-mgmt-apicenter» و«ApiCenterMgmtClient» و«API Center» و«API inventory» و«API governance»."
 description: |-
   Azure API Center Management SDK for Python. Use for managing API inventory, metadata, and governance across your organization.
   Triggers: "azure-mgmt-apicenter", "ApiCenterMgmtClient", "API Center", "API inventory", "API governance".
@@ -8,12 +10,16 @@ description_zh: "Azure API Center 管理 Python SDK：管理组织的 API 清单
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Update API metadata in Python"
   - "List governed APIs across workspaces"
 examples_zh:
   - "用 Python 更新 API 元数据"
   - "列出各工作区纳入治理的 API"
+examples_ar:
+  - "حدّث البيانات الوصفية لـ API في Python"
+  - "اعرض APIs المحكومة عبر مساحات العمل"
 author: Microsoft
 version: 1.0.0
 tags:

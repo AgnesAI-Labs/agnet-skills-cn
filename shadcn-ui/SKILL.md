@@ -1,5 +1,6 @@
 ---
 name: shadcn-ui
+name_ar: "Shadcn UI"
 description: >-
   shadcn/ui is a collection of accessible React components (built on Radix UI or
   Base UI and Tailwind CSS) that you add to your project as source code with a
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - ui
   - components
@@ -23,11 +25,15 @@ examples:
   - Use shadcn ui for this task
   - Help me apply shadcn ui to my current project
 name_zh: "shadcn/ui 组件库"
+description_ar: "shadcn/ui مجموعة من مكوّنات React سهلة الوصول (مبنية على Radix UI أو Base UI وTailwind CSS) تضيفها إلى مشروعك كشيفرة مصدر عبر CLI بدل تثبيتها كاعتمادية. استخدمه عندما يطلب المستخدم «add shadcn» أو «set up shadcn/ui» أو «add a shadcn dialog, form, data table, command palette or toast» أو «customize shadcn components» أو بناء واجهة باستخدام components/ui في Next.js أو Vite أو Remix أو Astro أو React Router."
 description_zh: >-
   shadcn/ui 是以源码形式添加到项目中的无障碍 React 组件集合，基于 Radix UI 或 Base UI 与 Tailwind CSS，通过 CLI 安装 dialog、表单、数据表格、命令面板等组件并按需定制。
 examples_zh:
   - "给这个 Next.js 项目初始化 shadcn/ui 并添加一个确认对话框"
   - "用 shadcn 的 Data Table 组件实现带排序和筛选的用户列表"
+examples_ar:
+  - "استخدم Shadcn UI لهذه المهمة"
+  - "ساعدني في تطبيق Shadcn UI على مشروعي الحالي"
 ---
 
 # shadcn/ui

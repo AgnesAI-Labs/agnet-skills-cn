@@ -1,5 +1,6 @@
 ---
 name: "cvpr-related-work"
+name_ar: "الأعمال ذات الصلة في CVPR"
 description: >-
   Use when building the related-work section and positioning for a CVPR paper, covering literature that moves at arXiv speed, concurrent-work etiquette, the CVPR/ICCV/ECCV sibling triangle, double-blind self-citation, verifying that cited "CVPR papers" are actually CVPR papers, and defining deltas against the true nearest neighbors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - related
@@ -16,10 +18,14 @@ examples:
   - Use cvpr related work for this task
   - Help me apply cvpr related work to my current project
 name_zh: "CVPR 相关工作"
+description_ar: "استخدمه عند بناء قسم الأعمال ذات الصلة والتموضع لورقة CVPR، ويغطي الأدبيات التي تتحرك بسرعة arXiv، وآداب العمل المتزامن، ومثلث CVPR/ICCV/ECCV الشقيق، والاستشهاد الذاتي المزدوج التعمية، والتحقق من أن «أوراق CVPR» المستشهد بها هي فعلاً أوراق CVPR، وتحديد الفوارق مقابل أقرب الجيران الحقيقيين."
 description_zh: "为 CVPR 论文写相关工作与定位：应对 arXiv 每周更新的速度、遵循同期工作的引用礼仪、理清 CVPR/ICCV/ECCV 三兄弟会议关系、在双盲下安全自引、核实所引“CVPR 论文”是否真为 CVPR，并针对最邻近工作说清 delta。"
 examples_zh:
   - "CVPR 审稿人说我漏了同期 arXiv 工作，相关工作该怎么补并写清区别？"
   - "帮我把 CVPR 论文的相关工作按经典脉络、当前 SOTA 和最邻近工作重组"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في CVPR لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في CVPR على مشروعي الحالي"
 ---
 
 # CVPR Related Work

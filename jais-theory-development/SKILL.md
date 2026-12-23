@@ -1,5 +1,6 @@
 ---
 name: "jais-theory-development"
+name_ar: "JAIS: تطوير النظرية"
 description: >-
   Use when building the theoretical engine of a Journal of the Association for Information Systems (JAIS) manuscript — original theory for the Theory category, a behavioral mechanism, an economic mechanism, a design theory, or a pre-theoretical framing for a novel digital phenomenon. Adapts the form of "theory" to the category and tradition; it does not run the analysis (jais-data-analysis) or frame the contribution (jais-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jais theory development for this task
   - Help me apply jais theory development to my current project
 name_zh: "《Journal of the Association for Information Systems》理论构建"
+description_ar: "يُستخدم عند بناء المحرك النظري لمخطوطة في Journal of the Association for Information Systems (JAIS): نظرية أصلية لفئة Theory، أو ميكانيزم سلوكي، أو ميكانيزم اقتصادي، أو نظرية تصميم، أو تأطير ما قبل النظري لظاهرة رقمية جديدة. يكيّف شكل «النظرية» مع الفئة والتقليد؛ ولا يجري التحليل (jais-data-analysis) أو يؤطر المساهمة (jais-contribution-framing)."
 description_zh: "为《Journal of the Association for Information Systems》（JAIS）稿件搭建理论引擎：理论栏目的原创理论、行为或经济机制、设计理论，或针对新兴数字现象的前理论框架，并按栏目与传统调整理论形态；不负责数据分析或贡献表述。"
 examples_zh:
   - "我要投 JAIS 理论栏目，帮我从数字平台现象里提炼一个新构念和理论框架"
   - "我的 JAIS 设计科学论文说不出体现什么可推广的设计知识，帮我补设计理论"
+examples_ar:
+  - "استخدم JAIS: تطوير النظرية لهذه المهمة"
+  - "ساعدني في تطبيق JAIS: تطوير النظرية على مشروعي الحالي"
 ---
 
 # Theory Development (jais-theory-development)

@@ -1,5 +1,6 @@
 ---
 name: "jmgmt-methods"
+name_ar: "المنهجية — JOM"
 description: >-
   Use when research design and measurement are the bottleneck for a Journal of Management (JOM) manuscript — matching design to the theoretical claim, construct validity, common-method bias, endogeneity, multilevel structure, and (for meta-analyses) coding/artifact corrections. Designs the study; it does not run the estimation (jmgmt-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use jmgmt methods for this task
   - Help me apply jmgmt methods to my current project
 name_zh: "《Journal of Management》方法设计"
+description_ar: "استخدمها عندما يكون تصميم البحث والقياس هما العقبة لمخطوطة Journal of Management (JOM) — بمطابقة التصميم للادعاء النظري، وصدق البناء، وتحيز الطريقة الشائعة، والداخلية، والبنية متعددة المستويات، و(للتحليلات البعدية) الترميز/تصحيحات المنتج. تصمم الدراسة؛ ولا تجري التقدير (jmgmt-data-analysis)."
 description_zh: "让《Journal of Management》（Journal of Management，JOM）稿件的研究设计与理论主张相匹配：处理构念效度、共同方法偏差、内生性、多层结构，以及元分析的编码协议和伪影校正方案，回应“设计检验不了假设”的质疑。"
 examples_zh:
   - "我的理论是因果的但数据只有单次横断面，按 JOM 标准怎么改进方法设计"
   - "做元分析投 JOM，帮我设计一份经得起审稿的编码协议和伪影校正计划"
+examples_ar:
+  - "استخدم المنهجية — JOM لهذه المهمة"
+  - "ساعدني في تطبيق المنهجية — JOM على مشروعي الحالي"
 ---
 
 # Research Design & Methods (jmgmt-methods)

@@ -1,5 +1,6 @@
 ---
 name: turso
+name_ar: "Turso لقواعد بيانات SQLite"
 description: >-
   Turso is a managed SQLite-compatible database platform (Turso Cloud) built on
   libSQL, with an HTTP/WebSocket API, embedded replicas, native vector search
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - database
   - sqlite
@@ -23,11 +25,15 @@ examples:
   - Use turso for this task
   - Help me apply turso to my current project
 name_zh: "Turso 数据库"
+description_ar: "Turso منصة قاعدة بيانات مُدارة متوافقة مع SQLite (Turso Cloud) مبنية على libSQL، مع API عبر HTTP/WebSocket، ونسخ متماثلة مدمجة، وبحث متجهي أصلي، وتفريع قواعد البيانات. استخدم هذه المهارة لربط تطبيق TypeScript باستخدام @libsql/client، أو إنشاء قواعد بيانات ورموز باستخدام turso CLI، أو تشغيل معاملات مجمّعة، أو إضافة بحث تشابه متجهي، أو استخدام Drizzle ORM، أو الحفاظ على نسخة قراءة محلية متزامنة من السحابة."
 description_zh: >-
   Turso 是构建在 libSQL 上的托管 SQLite 兼容数据库平台，提供 HTTP/WebSocket API、嵌入式副本、原生向量搜索和数据库分支；技能涵盖用 @libsql/client 连接 TypeScript 应用、创建数据库与令牌、批量事务、向量检索以及 Drizzle 集成。
 examples_zh:
   - "用 Turso 在两个账户之间做一个原子转账事务，确保不会丢钱"
   - "在 Turso 里建表存储支持文章向量，并做语义相似度搜索"
+examples_ar:
+  - "استخدم Turso لقواعد بيانات SQLite لهذه المهمة"
+  - "ساعدني في تطبيق Turso لقواعد بيانات SQLite على مشروعي الحالي"
 ---
 
 # Turso

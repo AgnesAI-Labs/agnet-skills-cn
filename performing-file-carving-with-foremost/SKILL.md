@@ -1,5 +1,6 @@
 ---
 name: "performing-file-carving-with-foremost"
+name_ar: "استخراج الملفات بـ Foremost"
 description: >-
   Recovers files from disk images and unallocated space using Foremost's header-footer signature carving, extracting evidence independent of the file system's state. Use during digital forensics investigations to carve deleted or fragmented files, such as documents, images, and archives, from raw disk images or unallocated space.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - file
   - carving
@@ -16,10 +18,14 @@ examples:
   - Use performing file carving with foremost for this task
   - Help me apply performing file carving with foremost to my current project
 name_zh: "Foremost 文件雕刻恢复"
+description_ar: "يستعيد الملفات من صور الأقراص والمساحة غير المخصصة باستخدام استخراج التواقيع بالترويسة-التذييل في Foremost، مستخرجًا الأدلة بمعزل عن حالة نظام الملفات. استخدمه في تحقيقات الأدلة الجنائية الرقمية لاستخراج الملفات المحذوفة أو المجزؤة، مثل المستندات والصور والأرشيفات، من صور القرص الخام أو المساحة غير المخصصة."
 description_zh: "利用 Foremost 基于文件头尾签名的雕刻方式，从原始磁盘镜像和未分配空间中恢复已删除或碎片化的文档、图片与压缩包，不依赖文件系统状态，适合取证中的证据提取。"
 examples_zh:
   - "这块被格式化的硬盘做了 dd 镜像，用 Foremost 把能恢复的文档和图片捞出来"
   - "从这块 raw 镜像的未分配空间里按文件类型雕刻恢复已删除文件"
+examples_ar:
+  - "استخدم استخراج الملفات بـ Foremost لهذه المهمة"
+  - "ساعدني في تطبيق استخراج الملفات بـ Foremost على مشروعي الحالي"
 ---
 
 # Performing File Carving with Foremost

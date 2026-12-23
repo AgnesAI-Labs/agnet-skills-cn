@@ -1,17 +1,23 @@
 ---
 name: azure-messaging
+name_ar: "مراسلة Azure"
 name_zh: "Azure 消息服务排障"
+description_ar: "يصحح ويحل مشكلات Azure Messaging SDKs لـ Event Hubs وService Bus. يغطي فشل الاتصال وأخطاء المصادقة ومشكلات معالجة الرسائل ومشكلات إعداد SDK. متى: خطأ Event Hub SDK، ومشكلة Service Bus SDK، وفشل اتصال المراسلة، وخطأ AMQP، ومشكلة Event Processor Host، وفقدان قفل الرسالة، وانتهاء قفل الرسالة، وتجديد القفل، ودفعة تجديد القفل، ومهلة الإرسال، وانفصال المستقبِل، وتصحيح SDK، وazure messaging SDK، ومستهلك Event Hub، ومشكلة قائمة Service Bus، وخطأ اشتراك الموضوع، وتمكين التسجيل لـ Event Hub، وتسجيل Service Bus، وeventhub python، وservicebus java، وeventhub javascript، وservicebus dotnet، ونقطة تحقق Event Hub، وعدم استقبال Event Hub للرسائل، والرسالة الميتة في Service Bus، وقفل المعالجة الدفعية، وانتهاء قفل الجلسة، ومهلة الخمول، والاتصال غير النشط، وانفصال الارتباط، وإعادة الاتصال البطيئة، وخطأ الجلسة، والأحداث المكررة، وإعادة تعيين الإزاحة، واستقبال الدفعة."
 description: "Troubleshoot and resolve issues with Azure Messaging SDKs for Event Hubs and Service Bus. Covers connection failures, authentication errors, message processing issues, and SDK configuration problems. WHEN: event hub SDK error, service bus SDK issue, messaging connection failure, AMQP error, event processor host issue, message lock lost, message lock expired, lock renewal, lock renewal batch, send timeout, receiver disconnected, SDK troubleshooting, azure messaging SDK, event hub consumer, service bus queue issue, topic subscription error, enable logging event hub, service bus logging, eventhub python, servicebus java, eventhub javascript, servicebus dotnet, event hub checkpoint, event hub not receiving messages, service bus dead letter, batch processing lock, session lock expired, idle timeout, connection inactive, link detach, slow reconnect, session error, duplicate events, offset reset, receive batch."
 description_zh: "排查 Azure Event Hubs 和 Service Bus SDK 问题：连接失败、认证错误、消息锁丢失或过期、锁续期、发送超时、接收端断连、检查点与日志配置等。消息 SDK 报错或行为异常时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Event processor keeps losing the message lock"
   - "Enable logging for the Service Bus SDK"
 examples_zh:
   - "事件处理器总是丢消息锁"
   - "给 Service Bus SDK 打开日志"
+examples_ar:
+  - "معالج الأحداث يفقد قفل الرسالة باستمرار"
+  - "فعّل التسجيل لـ Service Bus SDK"
 author: Microsoft
 version: 1.2.1
 tags:

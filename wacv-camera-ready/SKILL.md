@@ -1,5 +1,6 @@
 ---
 name: "wacv-camera-ready"
+name_ar: "النسخة النهائية لـ WACV"
 description: >-
   Use when preparing a WACV camera-ready after acceptance, covering de-anonymization, IEEE Xplore plus CVF open-access dual publication, IEEE copyright and PDF checks, the dataset and code release obligation, per-paper registration, and preparing the winter-conference talk or poster once a paper clears Round 1 or Round 2.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use wacv camera ready for this task
   - Help me apply wacv camera ready to my current project
 name_zh: "WACV 最终版准备"
+description_ar: "يُستخدم عند إعداد النسخة النهائية للورقة المقبولة في WACV، ويغطي إزالة السرية، والنشر المزدوج عبر IEEE Xplore وCVF مفتوح الوصول، وفحوص حقوق النشر لدى IEEE وملف PDF، والتزام إصدار مجموعة البيانات والكود، والتسجيل لكل ورقة، وإعداد العرض أو الملصق لمؤتمر الشتاء بعد اجتياز الورقة للجولة الأولى أو الثانية."
 description_zh: "把录用的 WACV 论文做成正式版本：解除匿名、处理 IEEE Xplore 与 CVF 开放获取的双重出版、完成 IEEE 版权和 PDF 检查、履行数据集和代码发布义务、按论文注册缴费，并在通过第一轮或第二轮后准备冬季会议报告或海报。"
 examples_zh:
   - "WACV 录用了，帮我核对 IEEE Xplore 和 CVF 双版本的最终版要求"
   - "WACV 最终版需要交注册费、数据集和代码吗，帮我列一个清单"
+examples_ar:
+  - "استخدم النسخة النهائية لـ WACV لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ WACV على مشروعي الحالي"
 ---
 
 # WACV Camera-Ready

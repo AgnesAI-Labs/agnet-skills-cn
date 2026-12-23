@@ -1,5 +1,6 @@
 ---
 name: "profiling-threat-actor-groups"
+name_ar: "تنميط مجموعات الفاعلين المهددين"
 description: >-
   'Develops comprehensive threat actor profiles for APT groups, criminal organizations, and hacktivist collectives by aggregating TTP documentation, historical campaign data, tooling fingerprints, and attribution indicators from multiple intelligence sources. Use when briefing executives on sector-specific threats, updating threat model assumptions, or prioritizing defensive controls against specific adversaries. Activates for requests involving MITRE ATT&CK Groups, Mandiant APT profiles, CrowdStrike adversary naming, or sector-specific threat briefings. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - profiling
   - threat
@@ -17,10 +19,14 @@ examples:
   - Use profiling threat actor groups for this task
   - Help me apply profiling threat actor groups to my current project
 name_zh: "威胁组织画像分析"
+description_ar: "يطوّر ملفات تعريف شاملة للفاعلين المهددين لمجموعات APT والمنظمات الإجرامية والجماعات القرصانية بجمع توثيق TTP وبيانات الحملات التاريخية وبصمات الأدوات ومؤشرات الإسناد من مصادر استخباراتية متعددة. يُستخدم عند إحاطة المديرين التنفيذيين بشأن تهديدات خاصة بالقطاع، أو تحديث افتراضات نموذج التهديد، أو ترتيب أولوية الضوابط الدفاعية ضد خصوم محددين. ينشط للطلبات المتعلقة بمجموعات MITRE ATT&CK أو ملفات Mandiant APT أو تسمية CrowdStrike للخصوم أو إحاطات تهديدات قطاعية."
 description_zh: "汇总 MITRE ATT&CK Groups、Mandiant、CrowdStrike 等来源，为 APT 组织、犯罪团伙和黑客活动组织整理 TTP、历史战役、工具指纹和归因指标，形成可用于高管简报和威胁建模的画像。"
 examples_zh:
   - "给管理层准备一份针对我们行业的 APT 组织画像简报"
   - "把 ATT&CK 里这个组织常用的 TTP 整理成画像，更新我们的威胁模型假设"
+examples_ar:
+  - "استخدم تنميط مجموعات الفاعلين المهددين لهذه المهمة"
+  - "ساعدني في تطبيق تنميط مجموعات الفاعلين المهددين على مشروعي الحالي"
 ---
 # Profiling Threat Actor Groups
 

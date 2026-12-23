@@ -1,5 +1,6 @@
 ---
 name: "iccv-camera-ready"
+name_ar: "نسخة ICCV النهائية"
 description: >-
   Use when an ICCV paper is accepted and the final version, releases, and October conference must be delivered, covering de-anonymization edits, the summer camera-ready window between June decisions and the autumn meeting, CVF open access plus IEEE Xplore publication, arXiv synchronization after the embargo lifts, and presenting at an international venue.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use iccv camera ready for this task
   - Help me apply iccv camera ready to my current project
 name_zh: "ICCV 最终版准备"
+description_ar: "استخدمه عند قبول ورقة ICCV والحاجة إلى تسليم النسخة النهائية والإصدارات ومؤتمر أكتوبر، ويغطي تعديلات إزالة التعمية، ونافذة النسخة النهائية الصيفية بين قرارات يونيو والاجتماع الخريفي، والوصول المفتوح CVF مع النشر على IEEE Xplore، ومزامنة arXiv بعد رفع الحظر، والعرض في منصة دولية."
 description_zh: "ICCV 录用后要准备最终版与公开发布：解除匿名并修改作者信息、利用六月决定到十月会议之间较长的窗口完成最终版、协调 CVF 开放获取与 IEEE Xplore 双渠道发表、禁运期后同步 arXiv，并安排国际会议报告。"
 examples_zh:
   - "ICCV 录用了，帮我把匿名稿件还原成最终版并列出需要改的地方"
   - "ICCV 的 camera-ready 截止和 arXiv 同步该按什么顺序处理？"
+examples_ar:
+  - "استخدم نسخة ICCV النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة ICCV النهائية على مشروعي الحالي"
 ---
 
 # ICCV Camera-Ready

@@ -1,5 +1,6 @@
 ---
 name: "facct-workflow"
+name_ar: "سير عمل FAccT"
 description: >-
   Use when planning an ACM FAccT project timeline from venue fit through abstract registration, OpenReview submission, the Accept/Revise/Reject decision, the combined revision-plus-rebuttal round, camera-ready, and presentation, with backward-planning offsets for an interdisciplinary responsible-AI paper and honest handling of the single annual deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use facct workflow for this task
   - Help me apply facct workflow to my current project
 name_zh: "FAccT 项目流程"
+description_ar: "استخدم عند تخطيط الجدول الزمني لمشروع ACM FAccT من ملاءمة المكان حتى تسجيل الملخص، والتقديم عبر OpenReview، وقرار القبول/التعديل/الرفض، والجولة الموحدة للتعديل والرد، والنسخة النهائية، والعرض، مع إزاحات تخطيط عكسي لورقة مسؤولية ذكاء اصطناعي متعددة التخصصات وتعامل صادق مع الموعد السنوي الواحد."
 description_zh: "规划从选会匹配、摘要注册、OpenReview 投稿、Accept/Revise/Reject 决定、修改加回复轮次到最终版与报告的全周期时间线，为跨学科负责任 AI 论文做倒排计划并应对每年一次的单截止日期。"
 examples_zh:
   - "帮我从 FAccT 摘要注册截止日倒排整个投稿时间表"
   - "FAccT 一年只有一次截止，错过 abstract 注册还能投吗？"
+examples_ar:
+  - "استخدم سير عمل FAccT لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل FAccT على مشروعي الحالي"
 ---
 
 # FAccT Workflow

@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-registry-persistence-mechanisms"
+name_ar: "صيد آليات ثبات السجل"
 description: >-
   Hunts for registry-based persistence mechanisms (MITRE T1547) in Windows environments, including Run/RunOnce keys, Winlogon Shell/Userinit modifications, Image File Execution Options (IFEO) debugger injection, and COM hijacking via CLSID overrides. Use when auditing the registry for persistence artifacts or building detections for registry-based malware autostart techniques.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - registry
   - persistence
@@ -16,10 +18,14 @@ examples:
   - Use hunting for registry persistence mechanisms for this task
   - Help me apply hunting for registry persistence mechanisms to my current project
 name_zh: "注册表持久化机制狩猎"
+description_ar: "يصطاد آليات الثبات القائمة على السجل (MITRE T1547) في بيئات Windows، بما فيها مفاتيح Run/RunOnce وتعديلات Winlogon Shell/Userinit وحقن مصحح Image File Execution Options (IFEO) واختطاف COM عبر تجاوزات CLSID. استخدمه عند تدقيق السجل بحثًا عن آثار الثبات أو بناء كشوفات لتقنيات تشغيل البرامج الخبيثة تلقائيًا عبر السجل."
 description_zh: "在 Windows 环境中狩猎基于注册表的持久化机制（MITRE T1547），包括 Run/RunOnce 键、Winlogon Shell/Userinit 篡改、Image File Execution Options（IFEO）调试器注入以及通过 CLSID 覆盖的 COM 劫持。"
 examples_zh:
   - "检查 Winlogon 的 Shell 和 Userinit 值以及 IFEO Debugger 键有没有被改过"
   - "用 Sysmon 13 事件排查 HKCU 下 Run 键和 CLSID 劫持的持久化痕迹"
+examples_ar:
+  - "استخدم صيد آليات ثبات السجل لهذه المهمة"
+  - "ساعدني في تطبيق صيد آليات ثبات السجل على مشروعي الحالي"
 ---
 
 # Hunting For Registry Persistence Mechanisms

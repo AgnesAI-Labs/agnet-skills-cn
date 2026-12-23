@@ -1,5 +1,6 @@
 ---
 name: "ipsn-reproducibility"
+name_ar: "قابلية استنساخ IPSN"
 description: >-
   Use when strengthening IPSN-lineage reproducibility for a hardware/embedded/deployment artifact, covering firmware and board files, pinned toolchains, raw traces and calibration, honest degrees of reproducibility for a physical system, anonymized-but-runnable artifacts, and consistency between the paper and the package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use ipsn reproducibility for this task
   - Help me apply ipsn reproducibility to my current project
 name_zh: "IPSN 可复现性"
+description_ar: "استخدم عند تقوية قابلية استنساخ سلالة IPSN لمخرج عتادي/مدمج/نشر، بما يغطي البرامج الثابتة وملفات اللوحات وسلاسل الأدوات المثبتة والآثار الخام والمعايرة، ودرجات الصدق من قابلية الاستنساخ لنظام مادي، والمخرجات مجهولة الهوية والقابلة للتشغيل، والاتساق بين الورقة والحزمة."
 description_zh: "为 IPSN 硬件、嵌入式与部署类产物提升可复现性：整理固件与电路板文件、固定工具链版本、保存原始轨迹和标定数据，诚实说明哪些结果只有在你的硬件上才能复现，并保证匿名包可运行且与论文数字一致。"
 examples_zh:
   - "帮我给 IPSN 的固件和测试平台整理一份可复现性清单"
   - "论文里的能耗数字和实验包对不上，帮我核对复现包与正文是否一致"
+examples_ar:
+  - "استخدم قابلية استنساخ IPSN لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ IPSN على مشروعي الحالي"
 ---
 
 # IPSN Reproducibility

@@ -1,5 +1,6 @@
 ---
 name: "aejpol-submission"
+name_ar: "تقديم AEJ: Policy"
 description: >-
   Use when running the final pre-submission preflight for AEJ: Economic Policy via the AEA ScholarOne system — author-anonymized manuscript and title page, JEL codes, submission and publication fees, format, the Data and Code Availability Statement, and disclosure. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use aejpol submission for this task
   - Help me apply aejpol submission to my current project
 name_zh: "《American Economic Journal: Economic Policy》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم AEJ: Economic Policy عبر نظام AEA ScholarOne — مخطوطة وصفحة عنوان بمؤلفين مجهولين، ورموز JEL، ورسوم التقديم والنشر، والصيغة، وبيان توفر البيانات والشيفرة، والإفصاح. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 AEA ScholarOne 向《American Economic Journal: Economic Policy》（AEJ: Economic Policy）投稿前的最终检查：匿名稿与标题页、JEL 代码、投稿与发表费、格式、数据与代码可用声明及利益披露是否齐全。"
 examples_zh:
   - "准备提交 AEJ Policy，帮我对一遍 ScholarOne 的匿名稿、JEL 和数据声明要求"
   - "AEJ Policy 投稿费是多少，提交前还缺哪些声明？"
+examples_ar:
+  - "استخدم تقديم AEJ: Policy لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AEJ: Policy على مشروعي الحالي"
 ---
 
 # Submission Preflight (aejpol-submission)

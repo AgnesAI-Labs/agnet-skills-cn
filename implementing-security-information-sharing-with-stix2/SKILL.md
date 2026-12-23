@@ -1,5 +1,6 @@
 ---
 name: "implementing-security-information-sharing-with-stix2"
+name_ar: "مشاركة المعلومات الأمنية مع STIX2"
 description: >-
   'Create, validate, and share STIX 2.1 threat intelligence objects (indicators, malware, campaigns, relationships, bundles) using the stix2 Python library, and publish them over TAXII 2.1. Use when building or exchanging structured threat intelligence, modeling relationships between threat objects, or publishing/consuming a TAXII 2.1 feed. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - security
   - information
@@ -17,10 +19,14 @@ examples:
   - Use implementing security information sharing with stix2 for this task
   - Help me apply implementing security information sharing with stix2 to my current project
 name_zh: "STIX 2.1 威胁情报共享"
+description_ar: "يُنشئ ويتحقق من ويشارك كائنات استخبارات التهديد STIX 2.1 (المؤشرات والبرمجيات الخبيثة والحملات والعلاقات والحزم) باستخدام مكتبة stix2 بلغة Python، وينشرها عبر TAXII 2.1. يُستخدم عند بناء أو تبادل استخبارات التهديد المنظمة، أو نمذجة العلاقات بين كائنات التهديد، أو نشر/استهلاك تغذية TAXII 2.1."
 description_zh: "使用 Python 的 stix2 库创建、校验和共享 STIX 2.1 威胁情报对象（指标、恶意软件、攻击活动、关系和 bundle），并通过 TAXII 2.1 发布或消费，适用于构建结构化 IOC 情报交换与情报平台对接。"
 examples_zh:
   - "用 stix2 把一批 IOC 和关联的恶意软件家族打包成 STIX 2.1 bundle"
   - "把我们的指标通过 TAXII 2.1 发布给合作方，顺便建好关系和攻击活动对象"
+examples_ar:
+  - "استخدم مشاركة المعلومات الأمنية مع STIX2 لهذه المهمة"
+  - "ساعدني في تطبيق مشاركة المعلومات الأمنية مع STIX2 على مشروعي الحالي"
 ---
 
 # Implementing Security Information Sharing with STIX 2.1

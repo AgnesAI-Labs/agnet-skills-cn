@@ -1,5 +1,6 @@
 ---
 name: pgvector
+name_ar: "pgvector"
 description: >-
   pgvector is a PostgreSQL extension that stores vector embeddings in ordinary
   tables and searches them by similarity, so no separate vector database is
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - vector
   - embeddings
@@ -23,11 +25,15 @@ examples:
   - Use pgvector for this task
   - Help me apply pgvector to my current project
 name_zh: "pgvector 向量检索"
+description_ar: "pgvector امتداد لـ PostgreSQL يخزّن تضمينات المتجهات في جداول عادية ويبحث فيها بالتشابه، فلا حاجة إلى قاعدة بيانات متجهية منفصلة. استخدمه عندما يطلب المستخدم «بحث متجهي في Postgres» أو «تخزين التضمينات» أو «pgvector» أو «بحث بالتشابه» أو «RAG مع Postgres» أو «بحث دلالي في قاعدة بيانات قائمة» أو «HNSW مقابل IVFFlat». يغطي أعمدة المتجهات والفهارس والبحث المصفّى واستخدام Node.js وDrizzle."
 description_zh: >-
   pgvector 是 PostgreSQL 的向量扩展，可在普通表中存储嵌入向量并按相似度检索，无需单独的向量数据库。涵盖向量列类型、HNSW 与 IVFFlat 索引、过滤检索以及 Node.js 和 Drizzle ORM 用法。
 examples_zh:
   - "给现有文章表加 pgvector 列做语义搜索"
   - "pgvector 的 HNSW 和 IVFFlat 索引该怎么选？"
+examples_ar:
+  - "استخدم pgvector لهذه المهمة"
+  - "ساعدني في تطبيق pgvector على مشروعي الحالي"
 ---
 
 # pgvector

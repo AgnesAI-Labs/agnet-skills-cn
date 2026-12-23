@@ -1,17 +1,23 @@
 ---
 name: react18-enzyme-to-rtl
+name_ar: "الانتقال من Enzyme إلى RTL في React 18"
 name_zh: "Enzyme 迁 RTL"
+description_ar: "يوفر أنماط الترحيل الدقيقة من Enzyme إلى React Testing Library لترقيات React 18. استخدم هذه المهارة كلما دعت الحاجة إلى إعادة كتابة اختبارات Enzyme - shallow، وmount، وwrapper.find()، وwrapper.simulate()، وwrapper.prop()، وwrapper.state()، وwrapper.instance()، واستدعاءات configure/Adapter في Enzyme، أو أي ملف اختبار يستورد من enzyme. تغطي هذه المهارة خريطة API الكاملة وتحول الفلسفة من اختبار التنفيذ إلى اختبار السلوك. اقرأ هذه المهارة دائمًا قبل إعادة كتابة اختبارات Enzyme - لا تترجم APIs الخاصة بـ Enzyme بنسبة 1:1، فذلك ينتج اختبارات RTL هشة."
 description: "Provides exact Enzyme → React Testing Library migration patterns for React 18 upgrades. Use this skill whenever Enzyme tests need to be rewritten - shallow, mount, wrapper.find(), wrapper.simulate(), wrapper.prop(), wrapper.state(), wrapper.instance(), Enzyme configure/Adapter calls, or any test file that imports from enzyme. This skill covers the full API mapping and the philosophy shift from implementation testing to behavior testing. Always read this skill before rewriting Enzyme tests - do not translate Enzyme APIs 1:1, that produces brittle RTL tests."
 description_zh: "React 18 升级中 Enzyme 到 React Testing Library 的迁移：Enzyme 无 React 18 适配器，必须重写；覆盖 shallow/mount/find/simulate/state 的完整映射与从实现测试到行为测试的理念转变，切勿 1:1 直译。重写 Enzyme 测试时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Rewrite these Enzyme tests with RTL"
   - "Migrate the shallow tests first"
 examples_zh:
   - "把这批 Enzyme 测试用 RTL 重写"
   - "先迁 shallow 那部分"
+examples_ar:
+  - "أعد كتابة اختبارات Enzyme هذه باستخدام RTL"
+  - "رحّل اختبارات shallow أولًا"
 author: GitHub
 version: 1.0.0
 tags:

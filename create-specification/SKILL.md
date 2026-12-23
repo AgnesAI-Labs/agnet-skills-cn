@@ -1,17 +1,23 @@
 ---
 name: create-specification
+name_ar: "إنشاء مواصفة"
 name_zh: "规格文件撰写"
+description_ar: "أنشئ ملف مواصفة جديداً للحل، محسّناً لاستهلاك الذكاء الاصطناعي التوليدي."
 description: Create a new specification file for the solution, optimized for Generative AI consumption.
 description_zh: "为方案创建新的规格文件，明确、无歧义、结构化地定义需求、约束与接口，优化为面向生成式 AI 阅读的形式。方案定案后写规格时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write a spec for this solution"
   - "Define the interfaces before we build"
 examples_zh:
   - "给这个方案写规格文件"
   - "动手前先把接口定义清楚"
+examples_ar:
+  - "اكتب مواصفة لهذا الحل"
+  - "عرّف الواجهات قبل أن نبني"
 author: GitHub
 version: 1.0.0
 tags:

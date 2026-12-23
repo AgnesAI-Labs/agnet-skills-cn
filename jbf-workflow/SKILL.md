@@ -1,5 +1,6 @@
 ---
 name: "jbf-workflow"
+name_ar: "سير العمل — JBF"
 description: >-
   Use when routing a Journal of Banking & Finance (JBF) manuscript to the right JBF sub-skill across the lifecycle — topic fit, literature positioning, identification, bank-panel data work, exhibits, Elsevier Editorial Manager submission, double-anonymized review, and R&R rebuttal strategy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jbf workflow for this task
   - Help me apply jbf workflow to my current project
 name_zh: "《Journal of Banking & Finance》项目流程"
+description_ar: "استخدمها عند توجيه مخطوطة Journal of Banking & Finance (JBF) إلى مهارة JBF الفرعية الصحيحة عبر دورة الحياة — ملاءمة الموضوع، وتحديد الموقع في الأدبيات، والتحديد، وعمل بيانات لوحات البنوك، والعروض، والتقديم عبر Elsevier Editorial Manager، والمراجعة مزدوجة التعمية، واستراتيجية الرد على المحكمين بعد R&R."
 description_zh: "把 Journal of Banking & Finance 投稿从选题契合、文献定位、识别设计、银行面板数据处理、图表制作、Editorial Manager 投递、双匿名评审到返修答复串成一条流程，按当前阶段指到对应的 jbf 技能。"
 examples_zh:
   - "我刚开始准备一篇投 JBF 的银行信贷论文，现在该先做哪一步？"
   - "帮我排一下这篇 Journal of Banking & Finance 稿件从投稿到返修的技能顺序"
+examples_ar:
+  - "استخدم سير العمل — JBF لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JBF على مشروعي الحالي"
 ---
 
 # JBF Workflow Router (jbf-workflow)

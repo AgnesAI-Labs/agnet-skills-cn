@@ -1,5 +1,6 @@
 ---
 name: "revacc-data-analysis"
+name_ar: "RAST — تحليل البيانات"
 description: >-
   Use when running and reporting the empirical analysis for a Review of Accounting Studies (RAST) manuscript — standard-error clustering, executing the identification, validating accounting constructs, and the robustness battery referees expect, plus the data provenance trail. Executes and reports; it does not choose the identification strategy (revacc-methods) or frame the contribution (revacc-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - data
@@ -16,10 +18,14 @@ examples:
   - Use revacc data analysis for this task
   - Help me apply revacc data analysis to my current project
 name_zh: "《Review of Accounting Studies》数据分析"
+description_ar: "يُستخدم عند إجراء وتقرير التحليل التجريبي لمخطوطة Review of Accounting Studies (RAST) — تجميع الأخطاء المعيارية، وتنفيذ التحديد، والتحقق من البنى المحاسبية، وحزمة اختبارات المتانة التي يتوقعها المحكمون، إضافة إلى أثر مصدر البيانات. ينفّذ ويقرّر؛ ولا يختار استراتيجية التحديد (revacc-methods) ولا يؤطر المساهمة (revacc-contribution-framing)."
 description_zh: "执行并汇报《Review of Accounting Studies》（RAST）稿件的实证分析：正确选择标准误聚类方式（按公司、公司—年度双向或少量聚类处理），落实识别设计，验证会计构念，完成审稿人期待的稳健性检验，并记录 Compustat、CRSP、I/B/E/S 和审计数据的来源链条。"
 examples_zh:
   - "帮我检查 RAST 会计面板回归的标准误聚类方式，该按公司还是公司—年度双向？"
   - "审稿人怀疑我的 Compustat 样本来源不透明，帮我补上数据来源链和稳健性"
+examples_ar:
+  - "استخدم RAST — تحليل البيانات لهذه المهمة"
+  - "ساعدني في تطبيق RAST — تحليل البيانات على مشروعي الحالي"
 ---
 
 # Data Analysis & Robustness (revacc-data-analysis)

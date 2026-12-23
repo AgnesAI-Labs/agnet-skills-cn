@@ -1,5 +1,6 @@
 ---
 name: "nature-reviews-earth-and-environment"
+name_ar: "Nature Reviews Earth & Environment"
 description: >-
   Use when targeting Nature Reviews Earth & Environment (Nat. Rev. Earth Environ.) or deciding whether a review-type Earth or environmental science manuscript fits this commissioned-review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - reviews
@@ -17,10 +19,14 @@ examples:
   - Use nature reviews earth and environment for this task
   - Help me apply nature reviews earth and environment to my current project
 name_zh: "《Nature Reviews Earth & Environment》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Reviews Earth & Environment (Nat. Rev. Earth Environ.) أو تقرير ما إذا كانت مخطوطة من نوع المراجعات في علوم الأرض أو البيئة تناسب منصة المراجعات المدعوّة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "地球或环境科学综述类稿件与 Nature Reviews Earth & Environment 的匹配度：该刊不发原创研究，主要刊登约稿的综述、观点和评论，要求能综合领域、评判竞争解释并指明共识与开放问题。"
 examples_zh:
   - "我的气候适应综述投 Nature Reviews Earth & Environment 合适吗？"
   - "按该刊要求评估这篇地下水资源综述的框架、图示和前瞻议程"
+examples_ar:
+  - "استخدم Nature Reviews Earth & Environment لهذه المهمة"
+  - "ساعدني في تطبيق Nature Reviews Earth & Environment على مشروعي الحالي"
 ---
 
 # Nature Reviews Earth & Environment (nature-reviews-earth-and-environment)

@@ -1,5 +1,6 @@
 ---
 name: "fast-review-process"
+name_ar: "عملية مراجعة FAST"
 description: >-
   Use when reasoning about how a USENIX FAST submission is evaluated, covering double-blind program-committee review with outside referees, the author-response (rebuttal) period, the Accept / Accept-with-shepherding / One-shot-Revision / Reject decision set, how a one-shot revision differs from a journal R&R and from OSDI/ATC handling, and where author leverage exists.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - review
@@ -16,10 +18,14 @@ examples:
   - Use fast review process for this task
   - Help me apply fast review process to my current project
 name_zh: "FAST 审稿流程"
+description_ar: "استخدم عند تحليل كيفية تقييم تقديم USENIX FAST، ويغطي مراجعة لجنة البرنامج المزدوجة الإخفاء مع محكمين خارجيين، وفترة رد المؤلف (rebuttal)، ومجموعة قرارات القبول / القبول مع الرعاية / التعديل الموحد / الرفض، وكيف يختلف التعديل الموحد عن R&R في المجلات وعن تعامل OSDI/ATC، وأين يكمن نفوذ المؤلف."
 description_zh: "理解 USENIX FAST 的评审机制：双盲程序委员会评审加外部审稿人、作者答复期、Accept / Accept-with-shepherding / One-shot Revision / Reject 四种结果，以及 one-shot revision 与期刊 R&R、OSDI/ATC 处理方式的差异。"
 examples_zh:
   - "FAST 的 one-shot revision 和期刊 R&R 有什么不同？"
   - "FAST 评审有哪几种结果，shepherd 阶段作者要做什么？"
+examples_ar:
+  - "استخدم عملية مراجعة FAST لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة FAST على مشروعي الحالي"
 ---
 
 # FAST Review Process

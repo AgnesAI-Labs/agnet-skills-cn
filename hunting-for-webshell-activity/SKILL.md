@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-webshell-activity"
+name_ar: "صيد نشاط Web Shell"
 description: >-
   Runs a hypothesis-driven threat hunt for web shell deployment (T1505.003) on internet-facing servers by analyzing file creation in web directories, suspicious child-process spawning from web server processes, and anomalous HTTP request patterns. Use when hunting for web shells after a public-facing app compromise, when EDR/SIEM alerts fire on webserver process anomalies, or during incident response on internet-facing infrastructure.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - webshell
   - activity
@@ -15,10 +17,14 @@ examples:
   - Use hunting for webshell activity for this task
   - Help me apply hunting for webshell activity to my current project
 name_zh: "WebShell 活动狩猎"
+description_ar: "يجري صيدًا مدفوعًا بالفرضيات لنشر web shell (T1505.003) على خوادم مكشوفة للإنترنت بتحليل إنشاء الملفات في أدلة الويب، وإنشاء العمليات الفرعية المشبوهة من عمليات خادم الويب، وأنماط طلبات HTTP الشاذة. استخدمه عند صيد web shells بعد اختراق تطبيق عام الواجهة، أو عندما تُطلق تنبيهات EDR/SIEM على شذوذ عمليات خادم الويب، أو أثناء الاستجابة للحوادث على بنية مكشوفة للإنترنت."
 description_zh: "针对暴露在互联网的服务器开展 WebShell 部署（T1505.003）的假设驱动狩猎，分析 Web 目录中的文件创建、Web 服务器进程衍生的可疑子进程以及异常 HTTP 请求模式。"
 examples_zh:
   - "检查 IIS 和 Nginx 的 web 目录最近新增的 aspx、php、jsp 文件，结合请求日志找 webshell"
   - "从 403 和 200 交替的 POST 请求里排查有没有 webshell 通信，并看 w3wp.exe 有没有拉起 cmd"
+examples_ar:
+  - "استخدم صيد نشاط Web Shell لهذه المهمة"
+  - "ساعدني في تطبيق صيد نشاط Web Shell على مشروعي الحالي"
 ---
 
 # Hunting For Webshell Activity

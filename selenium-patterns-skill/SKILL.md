@@ -1,5 +1,6 @@
 ---
 name: selenium-patterns-skill
+name_ar: "أنماط Selenium"
 description: >-
   Review and hardening rules for Selenium WebDriver tests: explicit waits,
   locator priority, driver lifecycle, page objects and the exceptions that cause
@@ -15,6 +16,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - selenium
   - patterns
@@ -23,11 +25,15 @@ examples:
   - Use selenium patterns skill for this task
   - Help me apply selenium patterns skill to my current project
 name_zh: "Selenium 测试规范"
+description_ar: "قواعد المراجعة والتقوية لاختبارات Selenium WebDriver: الانتظارات الصريحة، وأولوية المحددات، ودورة حياة المشغّل، وكائنات الصفحات، والاستثناءات التي تسبب معظم الأعطال. يُستخدم عند مراجعة اختبارات Selenium أو كائنات الصفحات الحالية أو إصلاحها أو تثبيتها، أو عندما يذكر المستخدم WebDriverWait أو «الانتظار الضمني» أو StaleElementReferenceException أو NoSuchElementException أو ElementClickInterceptedException أو Thread.sleep أو «أفضل ممارسات Selenium». لإنشاء مشروع Selenium جديد أو التشغيل على سحابة TestMu AI، استخدم selenium-skill."
 description_zh: >-
   审查和加固 Selenium WebDriver 测试的规则集，覆盖显式等待、定位器优先级、驱动生命周期、页面对象模式以及常见失败异常的排查。
 examples_zh:
   - "帮我审查这个 Selenium 页面对象，找出隐式等待和 Thread.sleep 的问题"
   - "这个测试经常报 StaleElementReferenceException，帮我按规范重构等待逻辑"
+examples_ar:
+  - "استخدم أنماط Selenium لهذه المهمة"
+  - "ساعدني في تطبيق أنماط Selenium على مشروعي الحالي"
 ---
 
 # Selenium patterns

@@ -1,17 +1,23 @@
 ---
 name: openclaw-performance
+name_ar: "أداء OpenClaw"
 name_zh: "OpenClaw 性能优化"
+description_ar: "أعمال الأداء في OpenClaw: تدفق بطيء أو ثقيل (زمن الاستجابة، وCPU، والذاكرة، وSQL، وRPC، والعروض)، أو كتابة أو مراجعة طلب أداء، أو إضافة ذاكرة تخزين مؤقت. أحصِ العمل، واحذف الهدر أولاً، وأضف التخزين المؤقت أخيرًا."
 description: "Performance work in OpenClaw: a slow or heavy flow (latency, CPU, memory, SQL, RPC, renders), writing or reviewing a perf PR, or adding a cache. Count the work, delete waste first, cache last."
 description_zh: "OpenClaw 的性能工作：慢或重的流程（延迟、CPU、内存、SQL、RPC、渲染）、性能 PR 的写作与评审、加缓存。原则是先数工作量、先删浪费、最后才谈缓存——缓存只是把问题藏到失效为止。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "This flow got slow, find the waste"
   - "Review my perf PR before merging"
 examples_zh:
   - "这个流程变慢了，找找哪里在浪费"
   - "合并前评审一下我的性能 PR"
+examples_ar:
+  - "صار هذا التدفق بطيئًا، ابحث عن الهدر"
+  - "راجع طلب الأداء الخاص بي قبل الدمج"
 author: OpenClaw
 version: 1.0.0
 tags:

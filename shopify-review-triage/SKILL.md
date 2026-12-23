@@ -1,17 +1,23 @@
 ---
 name: shopify-review-triage
+name_ar: "فرز مراجعات Shopify"
 name_zh: "Shopify 评价分诊"
+description_ar: "استخدم هذه المهارة عندما يريد أحد فرز مراجعات Shopify App Store العامة أو المراجعات منخفضة النجوم أو ملاحظات التجار أو ترتيب أولوياتها أو تجميعها أو تحويلها إلى موجز منتج أو دعم. يُستدعى لطلبات مثل «فرز مراجعات متجر التطبيقات» أو «ما الذي يجب إصلاحه أولًا من هذه الملاحظات» أو «تجميع مراجعات النجم الواحد» أو «كتابة موجز أسبوعي للمراجعات منخفضة النجوم»، لتطبيق Shopify واحد أو لمجموعة إضافة إلى المنافسين المراقَبين. ينتج موجزًا بمستويات P0-P3 يغطي مخاطر الحوادث والاحتكاك المتكرر والارتباك في التسعير وطلبات الميزات ودلوًا صريحًا يحتاج قراءة بشرية، حيث يحتفظ كل بند برابط مصدره العام ويبقى موسومًا بمرور أول أو مُتحقَّق بشريًا. لا تستخدمه لتذاكر الدعم أو بيانات الطلبات أو أي بيانات خاصة أخرى للتجار، ولا تستخدمه أبدًا للرد على مراجع أو التواصل معه."
 description: "Use this skill when someone wants public Shopify App Store reviews, low-star reviews, or merchant feedback triaged, prioritized, clustered, or turned into a product or support brief. Trigger for prompts like \"triage these app store reviews\", \"what should we fix first from this feedback\", \"cluster our 1-star reviews\", or \"write a weekly low-star review brief\", for a single Shopify app or a portfolio plus watched competitors. Produces a P0-P3 brief covering incident risk, repeated friction, pricing confusion, feature requests, and an explicit needs-human-read bucket, where every item keeps its public source link and stays labeled first pass or human-checked. Do not trigger for support tickets, order data, or any other private merchant data, and never use it to reply to or contact a reviewer."
 description_zh: "把公开的 Shopify App Store 评价（尤其低星）分诊、聚类并转成产品或支持简报：P0-P3 优先级、事故风险、重复摩擦、定价困惑与功能诉求，每条保留公开来源链接；不适合工单处理。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Cluster our 1-star reviews by cause"
   - "What should we fix first from reviews?"
 examples_zh:
   - "把我们的差评按原因聚类"
   - "先从评价里挑哪些问题修？"
+examples_ar:
+  - "جمّع مراجعات النجم الواحد حسب السبب"
+  - "ما الذي يجب إصلاحه أولًا من المراجعات؟"
 author: Shopify App Review Brief - independent, not affiliated with or endorsed by Shopify Inc.
 version: 1.0
 tags:

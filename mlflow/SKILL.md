@@ -1,5 +1,6 @@
 ---
 name: mlflow
+name_ar: "MLflow"
 description: >-
   Track ML experiments, manage model registry with versioning, deploy models to
   production, and reproduce experiments with MLflow - framework-agnostic ML
@@ -10,6 +11,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mlops
   - mlflow
@@ -21,11 +23,15 @@ examples:
   - Use mlflow for this task
   - Help me apply mlflow to my current project
 name_zh: "MLflow 实验追踪"
+description_ar: "تتبّع تجارب ML، وأدر سجل النماذج بإصدارات، وانشر النماذج إلى الإنتاج، وأعد إنتاج التجارب باستخدام MLflow — منصة دورة حياة ML مستقلة عن الإطار"
 description_zh: >-
   框架无关的机器学习生命周期平台，用于追踪实验参数、指标和产物，管理带版本与阶段流转的模型注册表，部署模型到生产环境并复现实验。
 examples_zh:
   - "用 MLflow 记录这组实验的超参数、指标和模型产物并对比结果"
   - "在 MLflow 模型注册表里把 v3 模型从 Staging 推进到 Production"
+examples_ar:
+  - "استخدم MLflow لهذه المهمة"
+  - "ساعدني في تطبيق MLflow على مشروعي الحالي"
 ---
 
 # MLflow: ML Lifecycle Management Platform

@@ -1,5 +1,6 @@
 ---
 name: "ahr-structure-and-exposition"
+name_ar: "البنية والعرض AHR"
 description: >-
   Use when organizing an American Historical Review (AHR) article so narrative and analysis work together within the roughly 8,000-word target (notes excluded). The AHR prizes articles that tell a story and argue a point at once. Shapes structure and flow; it does not generate the underlying argument or evidence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - structure
@@ -16,10 +18,14 @@ examples:
   - Use ahr structure and exposition for this task
   - Help me apply ahr structure and exposition to my current project
 name_zh: "《The American Historical Review》结构与行文"
+description_ar: "يُستخدم عند تنظيم مقالة American Historical Review (AHR) بحيث يعمل السرد والتحليل معًا ضمن هدف نحو 8,000 كلمة (باستثناء الحواشي). تقدّر AHR المقالات التي تروي قصة وتدافع عن نقطة في آن واحد. يشكّل البنية والتدفق؛ ولا يولّد الحجة أو الأدلة الأساسية."
 description_zh: "组织《The American Historical Review》（AHR）文章结构，让叙事与分析在约 8000 词正文（不含注释）内相互配合：安排论点位置、交替推进时序与论证、决定删减内容，避免文章读起来像两篇拼在一起的论文。"
 examples_zh:
   - "我的 AHR 稿子叙事和论证像两篇论文，怎么重新组织结构？"
   - "超过 8000 词了，帮我判断哪些背景该删、哪里该前置论点"
+examples_ar:
+  - "استخدم البنية والعرض AHR لهذه المهمة"
+  - "ساعدني في تطبيق البنية والعرض AHR على مشروعي الحالي"
 ---
 
 # Structure & Exposition (ahr-structure-and-exposition)

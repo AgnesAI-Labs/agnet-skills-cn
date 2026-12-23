@@ -1,17 +1,23 @@
 ---
 name: defi-amm-security
+name_ar: "أمان عقود AMM في DeFi"
 name_zh: "DeFi AMM 安全审计"
+description_ar: "أنماط تدقيق أمان العقود الذكية لصانع السوق الآلي (AMM) في DeFi. تغطي القروض الخاطفة، والانزلاق السعري، وهجمات الساندويتش، والتلاعب بالأسعار، وهجمات إعادة الدخول، وعمليات الأعداد الصحيحة غير الصحيحة."
 description: DeFi自動マーケットメーカー（AMM）スマートコントラクトセキュリティ監査パターン。フラッシュローン、スリッページ、サンドイッチング攻撃、価格操作、再入攻撃、不正確な整数演算をカバー。
 description_zh: "DeFi 自动做市商（AMM）智能合约的安全审计模式：闪电贷、滑点、三明治攻击、价格操纵、重入攻击与整数运算精度问题。评审 Uniswap、Curve、Balancer 类合约时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Audit this AMM contract for sandwich attacks"
   - "Check the slippage protection logic"
 examples_zh:
   - "审计这个 AMM 合约的三明治攻击风险"
   - "检查一下滑点保护逻辑"
+examples_ar:
+  - "دقّق عقد AMM هذا بحثًا عن هجمات الساندويتش"
+  - "تحقق من منطق الحماية من الانزلاق السعري"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

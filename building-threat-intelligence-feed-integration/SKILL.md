@@ -1,5 +1,6 @@
 ---
 name: "building-threat-intelligence-feed-integration"
+name_ar: "تكامل تغذيات استخبارات التهديد"
 description: >-
   'Builds automated threat intelligence feed integration pipelines connecting STIX/TAXII feeds, open-source threat intel, and commercial TI platforms into SIEM and security tools for real-time IOC matching and alerting. Use when SOC teams need to operationalize threat intelligence by automating feed ingestion, normalization, scoring, and distribution to detection systems. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - intelligence
@@ -17,10 +19,14 @@ examples:
   - Use building threat intelligence feed integration for this task
   - Help me apply building threat intelligence feed integration to my current project
 name_zh: "威胁情报源集成管道"
+description_ar: "يبني خطوط أنابيب آلية لتكامل تغذيات استخبارات التهديد تربط تغذيات STIX/TAXII واستخبارات التهديد مفتوحة المصدر ومنصات TI التجارية بـ SIEM وأدوات الأمان لمطابقة IOC والتنبيه في الوقت الفعلي. تُستخدم عندما تحتاج فرق SOC إلى تشغيل استخبارات التهديد بأتمتة استيعاب التغذيات وتوحيدها وتقييمها وتوزيعها إلى أنظمة الكشف."
 description_zh: "搭建自动化威胁情报源集成管道，将 STIX/TAXII、开源情报源和商业 TI 平台的数据摄入 SIEM 与安全工具，完成归一化、评分、去重并实现实时 IOC 匹配告警。"
 examples_zh:
   - "帮我设计一条从 AlienVault OTX、Abuse.ch 到 Splunk 的情报源接入与归一化管道"
   - "给现有的多个威胁情报源做质量评估和去重，并统一成 STIX 2.1 格式"
+examples_ar:
+  - "استخدم تكامل تغذيات استخبارات التهديد لهذه المهمة"
+  - "ساعدني في تطبيق تكامل تغذيات استخبارات التهديد على مشروعي الحالي"
 ---
 # Building Threat Intelligence Feed Integration
 

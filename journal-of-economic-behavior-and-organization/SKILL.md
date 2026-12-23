@@ -1,5 +1,6 @@
 ---
 name: "journal-of-economic-behavior-and-organization"
+name_ar: "دليل التقديم إلى مجلة السلوك الاقتصادي والتنظيم (JEBO)"
 description: >-
   Use when targeting Journal of Economic Behavior and Organization (JEBO) or deciding whether a behavioral / institutional economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - economic
@@ -17,10 +19,14 @@ examples:
   - Use journal of economic behavior and organization for this task
   - Help me apply journal of economic behavior and organization to my current project
 name_zh: "《Journal of Economic Behavior & Organization》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة السلوك الاقتصادي والتنظيم (JEBO) أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد السلوكي أو المؤسسي تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Economic Behavior & Organization》（JEBO）是行为与制度经济学交叉的宽口径多元期刊，接受有限理性、实验、演化与组织经济学等研究，方法上理论、实验、实地或实验室证据和计算演化模型皆可；该技能评估行为与制度经济学稿件是否契合其口径。"
 examples_zh:
   - "我的行为经济学实验研究适合投 JEBO 吗？帮我评估选题和方法的契合度"
   - "帮我把这篇制度经济学论文按《经济行为与组织杂志》的多元方法定位调整引言"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة السلوك الاقتصادي والتنظيم (JEBO) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة السلوك الاقتصادي والتنظيم (JEBO) على مشروعي الحالي"
 ---
 
 # Journal of Economic Behavior and Organization (journal-of-economic-behavior-and-organization)

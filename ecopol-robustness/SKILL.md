@@ -1,5 +1,6 @@
 ---
 name: "ecopol-robustness"
+name_ar: "متانة Economic Policy"
 description: >-
   Use when an Economic Policy (EP) manuscript's results may be specification-, sample-, or inference-fragile, especially ahead of the two-discussant panel. Organizes robustness by the threat a discussant will raise; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use ecopol robustness for this task
   - Help me apply ecopol robustness to my current project
 name_zh: "《Economic Policy》稳健性检验"
+description_ar: "استخدمها عندما قد تكون نتائج مخطوطة Economic Policy (EP) هشة بحسب المواصفة أو العينة أو الاستدلال، وخصوصًا قبل لجنة المناقشين الاثنين. تنظّم المتانة حسب التهديد الذي سيثيره المناقش؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "在 Economic Policy 两位讨论人评审前组织稳健性分析：按讨论人可能提出的威胁分类，检查政策效应的规格、样本、国家或时期敏感性，以及少聚类等推断脆弱性，确保政策量级可信。"
 examples_zh:
   - "我的 EP 论文政策效应在不同国家和时期的样本下会变，帮我组织一套针对性的稳健性检验"
   - "我的结果显著但政策量级置信区间很宽，按 Economic Policy 两位讨论人可能怎么追问来补检验"
+examples_ar:
+  - "استخدم متانة Economic Policy لهذه المهمة"
+  - "ساعدني في تطبيق متانة Economic Policy على مشروعي الحالي"
 ---
 
 # Robustness Strategy (ecopol-robustness)

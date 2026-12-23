@@ -1,17 +1,23 @@
 ---
 name: bigquery-pipeline-audit
+name_ar: "تدقيق خطوط أنابيب BigQuery"
 name_zh: "BigQuery 流水线审计"
+description_ar: "يدقق خطوط أنابيب Python + BigQuery لأجل سلامة التكاليف والتكرارية والجاهزية للإنتاج. يعيد تقريرًا منظمًا مع مواقع التصحيح الدقيقة."
 description: Audits Python + BigQuery pipelines for cost safety, idempotency, and production readiness. Returns a structured report with exact patch locations.
 description_zh: "审计 Python + BigQuery 流水线的成本安全、幂等性与生产就绪度，输出带精确补丁位置的结构化报告。上线前想拦住失控成本和重跑数据损坏时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Audit this BigQuery pipeline for cost safety"
   - "Make sure reruns won't corrupt our tables"
 examples_zh:
   - "审计一下这条 BigQuery 流水线的成本安全"
   - "确认重跑不会弄脏我们的表"
+examples_ar:
+  - "دقّق خط أنابيب BigQuery هذا لسلامة التكاليف"
+  - "تأكد من أن إعادة التشغيل لن تفسد جداولنا"
 author: GitHub
 version: 1.0.0
 tags:

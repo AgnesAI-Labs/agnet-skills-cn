@@ -1,17 +1,23 @@
 ---
 name: audit-integrity
+name_ar: "سلامة التدقيق"
 name_zh: "审计质量门禁"
+description_ar: "يفرض جودة الإخراج والتحقق من الأدلة وبوابات الجودة عبر عمليات التدقيق الأمني. استخدم هذه المهارة عند إجراء SAST أو SCA أو نمذجة التهديد أو مراجعات كود أمنية. استخدمها للتحقق من مواقع الكود وتتبعات التلوث لكل النتائج. استخدمها لمنع إخفاء النتائج الأمنية الصالحة. استخدمها لتقييم التقارير مقابل عتبات الجودة (درجة ≥ 8/10) قبل التسليم."
 description: Enforce output quality, evidence verification, and quality gates across security audits. Use this skill when you perform SAST, SCA, threat modeling, or security code reviews. Use this skill to verify code locations and taint traces for all findings. Use this skill to prevent the suppression of valid security findings. Use this skill to evaluate reports against quality thresholds (score ≥ 8/10) before delivery.
 description_zh: "在安全审计和代码评审中强制执行输出质量、证据核验与质量门禁：验证每个发现的位置与污点链路、防止有效发现被压制、交付前按评分阈值评估报告。执行 SAST、SCA、威胁建模或安全评审时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Verify the taint traces for these findings"
   - "Gate this security report before delivery"
 examples_zh:
   - "核验这些发现对应的污点链路"
   - "交付前给这份安全报告过一遍质量门禁"
+examples_ar:
+  - "تحقق من تتبعات التلوث لهذه النتائج"
+  - "بوّب تقرير الأمان هذا قبل التسليم"
 author: GitHub
 version: 1.1
 tags:

@@ -1,5 +1,6 @@
 ---
 name: opencode
+name_ar: "OpenCode"
 description: >-
   OpenCode is an open-source AI coding agent that runs in the terminal, reads a
   codebase, edits files and runs shell commands using any of 75+ model providers
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ai-coding-agent
   - terminal
@@ -25,11 +27,15 @@ examples:
   - Use opencode for this task
   - Help me apply opencode to my current project
 name_zh: "OpenCode 终端编码代理"
+description_ar: "OpenCode وكيل برمجة AI مفتوح المصدر يعمل في الطرفية، ويقرأ قاعدة الشيفرة، ويعدّل الملفات، ويشغّل أوامر الصدفة باستخدام أي من أكثر من 75 مزود نماذج أو نموذج محلي. استخدمه لإعداد OpenCode، أو كتابة opencode.json، أو اختيار النماذج والمزودين، أو تقييد الأذونات، أو إنشاء وكلاء وأوامر شرطة مائلة مخصصة، أو إضافة خوادم MCP، أو أتمتته بـ `opencode run` في CI. عبارات التفعيل: «install opencode» و«configure opencode.json» و«use opencode with Ollama» و«opencode run in CI» و«opencode plan mode» و«create an opencode agent» و«open-source alternative to Claude Code»."
 description_zh: >-
   OpenCode 是运行在终端的开源 AI 编码智能体，读取代码库、修改文件并执行命令，支持 75 种以上模型提供商或本地模型，可配置权限、自定义代理和 MCP。
 examples_zh:
   - "帮我在这个项目里配置 OpenCode 使用本地 Ollama 模型。"
   - "写一个 CI 任务，用 opencode run 每晚跑依赖审计。"
+examples_ar:
+  - "استخدم OpenCode لهذه المهمة"
+  - "ساعدني في تطبيق OpenCode على مشروعي الحالي"
 ---
 
 # OpenCode — Open-Source Terminal Coding Agent

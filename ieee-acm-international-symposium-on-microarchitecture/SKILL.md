@@ -1,5 +1,6 @@
 ---
 name: "ieee-acm-international-symposium-on-microarchitecture"
+name_ar: "ندوة MICRO"
 description: >-
   Use when targeting IEEE/ACM International Symposium on Microarchitecture (MICRO) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for microarchitecture flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - acm
@@ -18,10 +20,14 @@ examples:
   - Use ieee acm international symposium on microarchitecture for this task
   - Help me apply ieee acm international symposium on microarchitecture to my current project
 name_zh: "MICRO 投稿适配"
+description_ar: "استخدمه عند الاستهداف لندوة IEEE/ACM International Symposium on Microarchitecture (MICRO) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للرائدة في الهندسة الدقيقة."
 description_zh: "评估微体系结构论文是否契合 IEEE/ACM 国际微体系结构研讨会（MICRO），面向处理器、加速器、存储层次与软硬件接口，检查选题定位、方法学与基线及工作负载刻画证据、周期核查和直接拒稿风险。"
 examples_zh:
   - "我的加速器架构论文投 MICRO 还是 ISCA 更合适？"
   - "按 MICRO 的要求检查我的工作负载刻画和基线设计够不够"
+examples_ar:
+  - "استخدم ندوة MICRO لهذه المهمة"
+  - "ساعدني في تطبيق ندوة MICRO على مشروعي الحالي"
 ---
 
 # IEEE/ACM International Symposium on Microarchitecture (MICRO)

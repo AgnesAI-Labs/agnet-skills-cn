@@ -1,5 +1,6 @@
 ---
 name: expansion-revenue-finder
+name_ar: "مكتشف إيرادات التوسع"
 description: >-
   Identifies upsell and cross-sell opportunities within existing customer
   accounts. Analyzes product usage, feature gaps, team growth, industry
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - expansion
   - revenue
@@ -20,11 +22,15 @@ examples:
   - Use expansion revenue finder for this task
   - Help me apply expansion revenue finder to my current project
 name_zh: "存量客户增购挖掘"
+description_ar: "يحدد فرص البيع الإضافي والبيع المتقاطع داخل حسابات العملاء الحاليين. يحلل استخدام المنتج، وفجوات الميزات، ونمو الفريق، ومعايير الصناعة، والضغط التنافسي لإبراز حركات توسّع الإيرادات مرتّبة وفق الإمكان والجهد والاحتمال. يولّد expansion-playbook.md بفرص حساب بحساب، والعرض الموصى به، والتوقيت، والنهج."
 description_zh: >-
   分析现有客户的产品使用、功能缺口、团队增长和行业基准，识别增购与交叉销售机会并按潜力、投入和成功率排序，生成扩展销售手册。
 examples_zh:
   - "分析这批存量客户数据，找出最值得做增购和交叉销售的机会"
   - "生成一份按客户逐一列出增购建议和切入时机的扩展销售手册"
+examples_ar:
+  - "استخدم مكتشف إيرادات التوسع لهذه المهمة"
+  - "ساعدني في تطبيق مكتشف إيرادات التوسع على مشروعي الحالي"
 ---
 
 # Expansion Revenue Finder

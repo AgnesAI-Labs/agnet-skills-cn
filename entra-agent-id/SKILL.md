@@ -1,17 +1,23 @@
 ---
 name: entra-agent-id
+name_ar: "هوية وكيل Entra"
 name_zh: "Entra Agent ID"
+description_ar: "وفّر Microsoft Entra Agent Identity Blueprints وBlueprintPrincipals وهُويات الوكلاء لكل نسخة عبر Microsoft Graph، واضبط تبادل رموز OAuth 2.0 (fmi_path، OBO، عبر المستأجرين) بما في ذلك الحاوية الجانبية Microsoft Entra SDK for AgentID. استخدمها لـ: Agent Identity Blueprint، BlueprintPrincipal، agent OAuth، fmi_path token exchange، agent OBO، Workload Identity Federation for agents، polyglot agent auth، Microsoft.Identity.Web.AgentIdentities. لا تستخدمها لـ: تسجيل تطبيق Entra القياسي (استخدم entra-app-registration)، أو تأليف وكلاء Microsoft Foundry (استخدم microsoft-foundry)."
 description: "Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Microsoft Graph, and configure OAuth 2.0 token exchange (fmi_path, OBO, cross-tenant) including the Microsoft Entra SDK for AgentID sidecar. USE FOR: Agent Identity Blueprint, BlueprintPrincipal, agent OAuth, fmi_path token exchange, agent OBO, Workload Identity Federation for agents, polyglot agent auth, Microsoft.Identity.Web.AgentIdentities. DO NOT USE FOR: standard Entra app registration (use entra-app-registration), Microsoft Foundry agent authoring (use microsoft-foundry)."
 description_zh: "经 Microsoft Graph 开通 Entra Agent Identity Blueprints、BlueprintPrincipals 与实例级 Agent Identity，配置 fmi_path、OBO、跨租户等 OAuth 2.0 令牌交换及 AgentID sidecar。给 AI 智能体发放独立身份时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Provision an agent identity blueprint"
   - "Set up OBO token exchange for our agent"
 examples_zh:
   - "开通一个智能体身份蓝图"
   - "给我们的智能体配 OBO 令牌交换"
+examples_ar:
+  - "وفّر مخطط هوية وكيل"
+  - "أعدّ تبادل رموز OBO لوكيلنا"
 author: Microsoft
 version: 1.1.1
 tags:

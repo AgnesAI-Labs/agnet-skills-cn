@@ -1,17 +1,23 @@
 ---
 name: jpa-patterns
+name_ar: "أنماط JPA وHibernate"
 name_zh: "JPA 模式"
+description_ar: "أنماط JPA/Hibernate لتصميم الكيانات والعلاقات وتحسين الاستعلامات والمعاملات والتدقيق والفهرسة والترقيم وتجميع الاتصالات في Spring Boot."
 description: JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot.
 description_zh: "Spring Boot 中的 JPA/Hibernate 模式：实体设计、关系映射、查询优化、事务、审计、索引、分页与连接池。做数据建模与性能调优时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Design the entity relationships properly"
   - "Tune this slow JPA query"
 examples_zh:
   - "把实体关系设计规范"
   - "调优一下这条慢的 JPA 查询"
+examples_ar:
+  - "صمّم علاقات الكيانات بشكل صحيح"
+  - "حسّن استعلام JPA البطيء هذا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

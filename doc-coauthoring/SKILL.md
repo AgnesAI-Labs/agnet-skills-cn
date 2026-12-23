@@ -1,17 +1,23 @@
 ---
 name: doc-coauthoring
+name_ar: "التأليف المشترك للتوثيق"
 name_zh: "文档共创流程"
+description_ar: "وجّه المستخدمين عبر سير عمل منظم للتأليف المشترك للتوثيق. استخدمها عندما يريد المستخدم كتابة توثيق أو مقترحات أو مواصفات تقنية أو مستندات قرارات أو محتوى منظم مشابه. يساعد سير العمل المستخدمين على نقل السياق بكفاءة، وتنقيح المحتوى بالتكرار، والتحقق من أن المستند يخدم القراء. تفعّل عندما يذكر المستخدم كتابة مستندات أو إنشاء مقترحات أو صياغة مواصفات أو مهام توثيق مشابهة."
 description: Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.
 description_zh: "引导用户走结构化的文档共创流程：上下文收集、迭代精炼与结构化、读者测试三个阶段，适用于文档、提案、技术规格、决策文档。要写结构化文档时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Help me write this design doc"
   - "Co-author a technical proposal with me"
 examples_zh:
   - "帮我一起写这份设计文档"
   - "和我共创一份技术提案"
+examples_ar:
+  - "ساعدني في كتابة مستند التصميم هذا"
+  - "شاركني تأليف مقترح تقني"
 author: Sentry
 version: 1.0.0
 tags:

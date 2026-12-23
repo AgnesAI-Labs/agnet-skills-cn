@@ -1,5 +1,6 @@
 ---
 name: "journal-of-hepatology"
+name_ar: "دليل التقديم إلى مجلة أمراض الكبد"
 description: >-
   Use when targeting Journal of Hepatology or deciding whether a liver-disease study fits this venue. Encodes the journal's fit, the EASL clinical-and-translational evidence bar, reporting-guideline and registration requirements, Elsevier/EASL house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - hepatology
@@ -15,10 +17,14 @@ examples:
   - Use journal of hepatology for this task
   - Help me apply journal of hepatology to my current project
 name_zh: "《Journal of Hepatology》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة أمراض الكبد أو عند تحديد ما إذا كانت دراسة لأمراض الكبد تناسب هذه المجلة. تضمّن ملاءمة المجلة، ومعيار الأدلة السريرية والتحويلية لدى EASL، ومتطلبات إرشادات الإبلاغ والتسجيل، وأسلوب Elsevier/EASL، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي. أداة لملاءمة المجلة فقط، وليست نصيحة سريرية."
 description_zh: "判断肝脏疾病临床、转化与基础研究是否适合投 EASL 旗下 Journal of Hepatology，涉及病毒性、代谢性、酒精相关与自身免疫性肝病、肝硬化及肝移植等，并核对报告指南与注册要求、体例及桌拒风险。"
 examples_zh:
   - "这篇 MASH 机制研究适不适合投 Journal of Hepatology？"
   - "按 EASL 的报告规范和注册要求核对我的肝病稿件"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة أمراض الكبد لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة أمراض الكبد على مشروعي الحالي"
 ---
 
 # Journal of Hepatology (journal-of-hepatology)

@@ -1,5 +1,6 @@
 ---
 name: blitz-copy
+name_ar: "كتابة الإعلانات (Blitz Copy)"
 description: >-
   Writes high-converting landing pages, hero headlines, cold outreach emails,
   social hooks, video intros, and SERP titles using the Hook, Spike, and Payoff
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - blitz
   - copy
@@ -19,11 +21,15 @@ examples:
   - Use blitz copy for this task
   - Help me apply blitz copy to my current project
 name_zh: "高转化文案写作"
+description_ar: "يكتب صفحات هبوط عالية التحويل وعناوين hero ورسائل بريد باردة وخطافات تواصل اجتماعي ومقدمات فيديو وعناوين SERP باستخدام نظام كتابة Hook وSpike وPayoff. تُستخدم عند إعادة كتابة نصوص تسويقية مسطحة تشرح بدل أن تبيع، أو عندما يذكر المستخدم «blitz copy» أو «dopamine copywriting» أو «conversion hooks»."
 description_zh: >-
   运用 Hook、Spike、Payoff 文案体系，撰写高转化的落地页、主标题、冷启动外联邮件、社交媒体钩子和 SERP 标题，适合改写平铺直叙的营销文案。
 examples_zh:
   - "帮我把这段只讲功能的落地页文案改写得更有吸引力"
   - "写一封冷启动外联邮件，开头三句就要抓住收件人的注意力"
+examples_ar:
+  - "استخدم كتابة الإعلانات (Blitz Copy) لهذه المهمة"
+  - "ساعدني في تطبيق كتابة الإعلانات (Blitz Copy) على مشروعي الحالي"
 ---
 
 # Blitz Copy: hook, spike, payoff

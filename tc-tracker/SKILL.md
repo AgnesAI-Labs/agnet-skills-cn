@@ -1,5 +1,6 @@
 ---
 name: tc-tracker
+name_ar: "متتبّع التغييرات التقنية"
 description: >-
   Use when tracking technical changes as records, or handing work between AI
   sessions with a change record. Creates, updates and validates change records
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - tc
   - tracker
@@ -17,11 +19,15 @@ examples:
   - Use tc tracker for this task
   - Help me apply tc tracker to my current project
 name_zh: "技术变更追踪"
+description_ar: "استخدمه عند تتبع التغييرات التقنية كسجلات، أو تسليم العمل بين جلسات الذكاء الاصطناعي بسجل تغيير. ينشئ سجلات التغيير ويحدّثها ويتحقق منها عبر tc_create.py وtc_update.py وtc_validator.py."
 description_zh: >-
   用结构化 JSON 记录代码变更，通过脚本创建、更新和校验技术变更记录，包含状态机与跨 AI 会话交接格式，便于追溯和续接工作。
 examples_zh:
   - "为这次接口重构创建一条技术变更记录并写明测试情况"
   - "校验 docs/TC 目录下所有变更记录是否符合规范"
+examples_ar:
+  - "استخدم متتبّع التغييرات التقنية لهذه المهمة"
+  - "ساعدني في تطبيق متتبّع التغييرات التقنية على مشروعي الحالي"
 ---
 
 # TC Tracker

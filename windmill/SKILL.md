@@ -1,5 +1,6 @@
 ---
 name: windmill
+name_ar: "منصة Windmill"
 description: >-
   Windmill is an open-source platform for turning scripts into internal tools,
   workflows and webhooks, with auto-generated UIs, a flow editor and an app
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - windmill
   - internal-tools
@@ -22,11 +24,15 @@ examples:
   - Use windmill for this task
   - Help me apply windmill to my current project
 name_zh: "Windmill 自动化平台"
+description_ar: "Windmill منصة مفتوحة المصدر لتحويل السكربتات إلى أدوات داخلية وسير عمل وخطافات ويب، مع واجهات مستخدم مولّدة تلقائيًا ومحرر تدفق وبناء تطبيقات. يُستخدم عندما يطلب المستخدم بناء أدوات داخلية أو لوحات إدارة، أو تنسيق السكربتات ومهام cron، أو أتمتة مهام DevOps، أو استضافة بديل قائم على الشيفرة لـ Retool أو Zapier أو Airflow ذاتيًا."
 description_zh: >-
   Windmill 开源平台把 TypeScript、Python、Go、SQL 等脚本自动变成内部工具、工作流、Webhook 和带表单的界面，可自托管替代 Retool、Zapier 或 Airflow。
 examples_zh:
   - "用 Windmill 把退款处理脚本做成带表单的自助内部工具"
   - "自托管 Windmill 并配置每晚检查任务失败时发 Slack 告警"
+examples_ar:
+  - "استخدم منصة Windmill لهذه المهمة"
+  - "ساعدني في تطبيق منصة Windmill على مشروعي الحالي"
 ---
 
 # Windmill

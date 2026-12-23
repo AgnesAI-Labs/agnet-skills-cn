@@ -1,5 +1,6 @@
 ---
 name: "ecopol-replication-package"
+name_ar: "حزمة تكرار Economic Policy"
 description: >-
   Use when assembling the data, code, and verification materials for an Economic Policy (EP) manuscript so results are accessible and replicable to the journal's standard. Builds the verification-ready package; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use ecopol replication package for this task
   - Help me apply ecopol replication package to my current project
 name_zh: "《Economic Policy》复现包"
+description_ar: "استخدمها عند تجميع البيانات والكود ومواد التحقق لمخطوطة Economic Policy (EP) بحيث تكون النتائج متاحة وقابلة للتكرار وفق معيار المجلة. تبني الحزمة الجاهزة للتحقق؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "按 Economic Policy 的可获取与可复现标准整理数据、代码和验证材料：建立主脚本和清晰路径、为受限数据设计验证方案，并准备好编辑部或讨论人现场核查数字所需的材料。"
 examples_zh:
   - "帮我把这篇 EP 论文散落各处的代码和数据整理成可复现的包，写一份主脚本"
   - "我的数据受版权保护不能公开，在 Economic Policy 的复现标准下怎么做验证方案？"
+examples_ar:
+  - "استخدم حزمة تكرار Economic Policy لهذه المهمة"
+  - "ساعدني في تطبيق حزمة تكرار Economic Policy على مشروعي الحالي"
 ---
 
 # Replication Package (ecopol-replication-package)

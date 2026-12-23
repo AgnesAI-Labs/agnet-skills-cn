@@ -1,17 +1,23 @@
 ---
 name: expo-dev-client
+name_ar: "عميل تطوير Expo"
 name_zh: "Expo 开发客户端"
+description_ar: "بناء عملاء تطوير Expo وتوزيعهم محليًا أو عبر TestFlight للاختبار الداخلي. لإصدارات TestFlight الإنتاجية وإرسالها إلى المتاجر استخدم مهارة eas-app-stores."
 description: Build and distribute Expo development clients locally or via TestFlight for internal testing. For production TestFlight releases and store submission, use the eas-app-stores skill.
 description_zh: "本地构建或经 TestFlight 分发 Expo 开发客户端用于内部测试原生代码改动；正式 TestFlight 发布与商店提交走 eas-app-stores。要测自定义开发客户端时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a dev client with my native changes"
   - "Distribute the dev client via TestFlight"
 examples_zh:
   - "带上原生改动打一个开发客户端"
   - "把开发客户端分发到 TestFlight"
+examples_ar:
+  - "ابنِ عميل تطوير مع تغييراتي الأصلية"
+  - "وزّع عميل التطوير عبر TestFlight"
 author: Expo
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: tailwindcss
+name_ar: "Tailwind CSS"
 description: >-
   Tailwind CSS is a utility-first CSS framework: you style pages with small
   classes in the markup and ship only the CSS you use. Covers Tailwind v4
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - tailwindcss
   - css
@@ -24,11 +26,15 @@ examples:
   - Use tailwindcss for this task
   - Help me apply tailwindcss to my current project
 name_zh: "Tailwind CSS 样式"
+description_ar: "Tailwind CSS إطار CSS يعتمد الأدوات المساعدة أولًا: تنسّق الصفحات بأصناف صغيرة في الترميز وتشحن فقط CSS المستخدم. يغطي Tailwind v4 (تهيئة CSS أولًا عبر @theme، و@import \"tailwindcss\"، وإضافات Vite وPostCSS)، والتخطيطات المتجاوبة، والوضع الداكن، والحركات المخصصة، وإعادة تسميات v3 إلى v4. استخدمه عندما يطلب أحد \"التنسيق بـ Tailwind\" أو \"إعداد Tailwind v4\" أو \"ترقية Tailwind إلى v4\" أو \"إضافة الوضع الداكن\" أو \"إصلاح أصناف Tailwind التي توقفت عن العمل\"."
 description_zh: >-
   使用工具类优先的 CSS 框架 Tailwind CSS v4 编写页面样式，涵盖 @theme 配置、响应式布局、暗色模式、自定义动画以及 v3 到 v4 升级。
 examples_zh:
   - "在 Vite React 项目里安装配置 Tailwind v4"
   - "升级到 Tailwind v4 后部分类名失效了，帮我修复"
+examples_ar:
+  - "استخدم Tailwind CSS لهذه المهمة"
+  - "ساعدني في تطبيق Tailwind CSS على مشروعي الحالي"
 ---
 
 # Tailwind CSS — Utility-First CSS Framework

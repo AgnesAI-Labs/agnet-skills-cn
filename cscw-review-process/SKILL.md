@@ -1,5 +1,6 @@
 ---
 name: "cscw-review-process"
+name_ar: "عملية مراجعة CSCW"
 description: >-
   Use when interpreting where a CSCW paper stands in review — the PACMHCI journal model's decision vocabulary (Revise for External Review, Revise and Resubmit, Conditional Accept), same-reviewer re-review, the rolling editorial board, and what each outcome statistically implied in the last cycle.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - review
@@ -16,10 +18,14 @@ examples:
   - Use cscw review process for this task
   - Help me apply cscw review process to my current project
 name_zh: "ACM CSCW 审稿流程"
+description_ar: "استخدمه عند تفسير موقع ورقة CSCW في المراجعة — مفردات قرار نموذج مجلة PACMHCI ‏(Revise for External Review، Revise and Resubmit، Conditional Accept)، وإعادة المراجعة من المراجع نفسه، وهيئة التحرير المتجددة، وما عناه كل نتيجة إحصائياً في الدورة الماضية."
 description_zh: "解读 CSCW 稿件在评审中的位置：PACMHCI 期刊式决定词汇（Revise for External Review、Revise and Resubmit、Conditional Accept）、同一批审稿人复审、滚动编辑委员会，以及上一轮各结果的实际含义，帮助作者读懂决定信、判断等待与修订策略。"
 examples_zh:
   - "我收到 CSCW 的 Revise for External Review，这个决定在流程里意味着什么？"
   - "CSCW 滚动编辑委员会模式下稿件要等多久、复审会不会换审稿人？"
+examples_ar:
+  - "استخدم عملية مراجعة CSCW لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة CSCW على مشروعي الحالي"
 ---
 
 # CSCW Review Process

@@ -1,5 +1,6 @@
 ---
 name: "molcell-submission"
+name_ar: "تقديم Molecular Cell"
 description: >-
   Use as the final preflight before submitting to Molecular Cell — a complete checklist across mechanism, single-mechanism arc, length budget, figures, STAR Methods, data deposition, numbered references, front-matter artifacts, and required files. Bundles the checklist and cover-letter templates.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use molcell submission for this task
   - Help me apply molcell submission to my current project
 name_zh: "《Molecular Cell》投稿检查"
+description_ar: "استخدمه كفحص نهائي قبل التقديم إلى Molecular Cell — قائمة تحقق كاملة عبر الآلية، وقوس الآلية الواحدة، وميزانية الطول، والأشكال، وSTAR Methods، وإيداع البيانات، والمراجع المرقّمة، ومواد المقدمة، والملفات المطلوبة. يجمع قائمة التحقق وقوالب خطاب الغلاف."
 description_zh: "投稿 Molecular Cell 前的完整预检清单：逐项核对机制深度、单一机制叙事、正文长度预算、图表、STAR Methods、数据存档、编号引用、Highlights 与摘要图等前置材料及必需文件，并附带投稿信模板。"
 examples_zh:
   - "马上要往 Molecular Cell 的 Editorial Manager 上传了，帮我把全部前置材料逐项过一遍"
   - "帮我按 Molecular Cell 的投稿检查清单确认 revision 重新提交前没有回退"
+examples_ar:
+  - "استخدم تقديم Molecular Cell لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Molecular Cell على مشروعي الحالي"
 ---
 
 # Submission Preflight & Cover Letter (molcell-submission)

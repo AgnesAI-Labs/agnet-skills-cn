@@ -1,17 +1,23 @@
 ---
 name: openclaw-changelog-update
+name_ar: "تحديث سجل تغييرات OpenClaw"
 name_zh: "OpenClaw 更新日志"
+description_ar: "أعد توليد أقسام سجل تغييرات إصدار OpenClaw من تاريخ git قبل إصدارات beta أو stable أو extended-stable."
 description: Regenerate OpenClaw release changelog sections from git history before beta, stable, or extended-stable releases.
 description_zh: "在 beta、stable 或 extended-stable 发布前从 git 历史重新生成 OpenClaw 的 release changelog 章节，产出 GitHub release note 源文本。要重写 changelog 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Regenerate the changelog for this release"
   - "Prepare the release notes source text"
 examples_zh:
   - "为这次发布重新生成 changelog"
   - "把 release notes 的源文本准备好"
+examples_ar:
+  - "أعد توليد سجل التغييرات لهذا الإصدار"
+  - "أعدّ النص المصدري لملاحظات الإصدار"
 author: OpenClaw
 version: 1.0.0
 tags:

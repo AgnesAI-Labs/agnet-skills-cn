@@ -1,17 +1,23 @@
 ---
 name: salesforce-apex-quality
+name_ar: "جودة كود Apex في Salesforce"
 name_zh: "Apex 质量门禁"
+description_ar: "ضوابط جودة كود Apex لتطوير Salesforce. تفرض قواعد السلامة المجمعة (لا SOQL/DML في الحلقات)، ومتطلبات نموذج المشاركة، وأمان CRUD/FLS، ومنع حقن SOQL، وتغطية اختبار PNB (إيجابي / سلبي / مجمع)، وأساليب Apex الحديثة. استخدم هذه المهارة عند مراجعة أو توليد فئات Apex أو معالجات المحفزات أو مهام الدفعات أو فئات الاختبار لالتقاط مخاطر حدود governor والفجوات الأمنية ومشكلات الجودة قبل النشر."
 description: Apex code quality guardrails for Salesforce development. Enforces bulk-safety rules (no SOQL/DML in loops), sharing model requirements, CRUD/FLS security, SOQL injection prevention, PNB test coverage (Positive / Negative / Bulk), and modern Apex idioms. Use this skill when reviewing or generating Apex classes, trigger handlers, batch jobs, or test classes to catch governor limit risks, security gaps, and quality issues before deployment.
 description_zh: "Salesforce Apex 代码质量护栏：循环内 SOQL/DML 检查、共享模型、CRUD/FLS 安全、SOQL 注入防护、PNB（正/负/批量）测试覆盖与现代 Apex 写法。写或评审 Apex 时使用，提前拦截 governor limit 风险。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Review this trigger for bulk safety"
   - "Check test coverage before deploying"
 examples_zh:
   - "按批量安全规则评审这个触发器"
   - "部署前核对一下测试覆盖"
+examples_ar:
+  - "راجع هذا المحفز من حيث السلامة المجمعة"
+  - "تحقق من تغطية الاختبار قبل النشر"
 author: GitHub
 version: 1.0.0
 tags:

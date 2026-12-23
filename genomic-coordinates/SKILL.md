@@ -1,5 +1,6 @@
 ---
 name: genomic-coordinates
+name_ar: "الإحداثيات الجينومية"
 description: >-
   Converts genomic intervals between coordinate conventions, normalises and
   compares variant representations, and detects assembly or contig-naming
@@ -20,6 +21,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - genomic
   - coordinates
@@ -27,11 +29,15 @@ examples:
   - Use genomic coordinates for this task
   - Help me apply genomic coordinates to my current project
 name_zh: "基因组坐标转换与校验"
+description_ar: "يحوّل الفواصل الجينومية بين اصطلاحات الإحداثيات، ويوحّد تمثيلات المتغيرات ويقارنها، ويكتشف عدم تطابق التجميع أو تسمية contig قبل أن يفسد التحليل. يُستخدم كلما عبرت الإحداثيات حدود صيغة أو أداة أو تجميع — التحويل بين BED وGFF/GTF وVCF وSAM/BAM وWIG وPSL وgenePred وPicard interval_list أو سلاسل المناطق؛ والتوفيق بين 0-based نصف المفتوح و1-based الشامل؛ ومحاذاة الإدراجات/الحذف لليسار أو قصّها؛ وفحص ما إذا كان سجلا متغيرين يصفان التغيير نفسه؛ وتحويل المواضع الجينومية إلى مواضع نسخية أو CDS أو بروتينية؛ وتدقيق BED/GTF/VCF بحثًا عن انتهاكات الاصطلاح؛ أو تشخيص مشكلات GRCh37 مقابل hg19 مقابل GRCh38 مقابل T2T، وبادئة chr، وliftover. الكلمات المفتاحية تشمل «off by one» و«0-based» و«1-based» و«half-open» و«coordinate system» و«left-align» و«normalize variant» و«bcftools norm» و«chr prefix» و«wrong genome build» و«liftover» و«REF mismatch» و«HGVS»."
 description_zh: >-
   在不同坐标约定和格式间转换基因组区间，规范化并比较变异表示，并在 BED、GFF、VCF 等格式或 GRCh37 与 GRCh38 组装之间发现差一错误和构建不匹配。
 examples_zh:
   - "这个 BED 文件是 0-based 半开区间，帮我转成 1-based 闭区间并检查有没有差一错误"
   - "这两个 VCF 一个用 GRCh37 一个用 GRCh38，帮我确认 REF 是否一致并做 liftover"
+examples_ar:
+  - "استخدم الإحداثيات الجينومية لهذه المهمة"
+  - "ساعدني في تطبيق الإحداثيات الجينومية على مشروعي الحالي"
 ---
 
 # Genomic Coordinates

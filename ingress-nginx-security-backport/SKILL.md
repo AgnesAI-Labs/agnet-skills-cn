@@ -1,17 +1,23 @@
 ---
 name: ingress-nginx-security-backport
+name_ar: "نقل إصلاحات أمنية إلى إصدار أقدم من ingress-nginx"
 name_zh: "Ingress CVE 回移植"
+description_ar: "ينقل إصلاحات CVE محددة إلى إصدار أقدم مختار من متحكم Kubernetes ingress-nginx، ويجهّز تفرعًا مُصانًا وPR مع بناء صورة قابل للتكرار واختبارات تكامل CI وملخص ثقة قائم على الأدلة. يُستخدم أيضًا للتحقق من نقل إصلاح موجود."
 description: Backport specific CVE fixes to a selected older Kubernetes ingress-nginx controller release, preparing a maintained fork and PR with a reproducible image build, CI integration tests, and an evidence-based confidence summary. Also use to verify an existing backport.
 description_zh: "把特定 ingress-nginx CVE 修复回移植到选定的旧版本控制器：准备维护 fork 与 PR，带可复现镜像构建、CI 集成测试与基于证据的置信度摘要，也可验证已有回移植。维护旧版 ingress-nginx 时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Backport this CVE fix to our release"
   - "Verify the existing security backport"
 examples_zh:
   - "把这个 CVE 修复回移植到我们的版本"
   - "验证一下已有的安全回移植"
+examples_ar:
+  - "انقل إصلاح CVE هذا إلى إصدارنا"
+  - "تحقق من النقل الأمني الموجود"
 author: GitHub
 version: 1.0.0
 tags:

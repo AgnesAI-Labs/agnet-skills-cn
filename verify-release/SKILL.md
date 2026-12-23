@@ -1,17 +1,23 @@
 ---
 name: verify-release
+name_ar: "التحقق من الإصدار"
 name_zh: "发布验证"
+description_ar: "تحقق من إصدارات OpenClaw العادية أو الممتدة الثبات مقابل أسطح النشر الدقيقة وهويات سير العمل وأصل الحزم واختبارات الدخان لـ CLI المنشورة المتوقعة لمسار الإصدار ذلك."
 description: Verify regular or extended-stable OpenClaw releases against the exact publication surfaces, workflow identities, package provenance, and published CLI smoke tests expected for that release track.
 description_zh: "按发布轨道核对 OpenClaw 常规或 extended-stable 发布：确切的发布面、工作流身份、包来源与已发布的 CLI 冒烟测试；这是验证技能而非发布技能，改发布状态走 release-openclaw-maintainer。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Is this OpenClaw release fully live?"
   - "Verify the release smoke tests passed"
 examples_zh:
   - "这个 OpenClaw 版本真的发布完整了吗？"
   - "验证一下发布冒烟测试都过了"
+examples_ar:
+  - "هل هذا الإصدار من OpenClaw متاح بالكامل؟"
+  - "تحقق من نجاح اختبارات الدخان للإصدار"
 author: OpenClaw
 version: 1.0.0
 tags:

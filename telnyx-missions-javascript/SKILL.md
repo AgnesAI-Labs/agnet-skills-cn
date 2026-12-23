@@ -1,5 +1,6 @@
 ---
 name: "telnyx-missions-javascript"
+name_ar: "المهام — JavaScript SDK"
 description: >-
   Create and manage Telnyx Missions — automated workflows, tasks, and sub-resources for AI-driven telecom operations. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - missions
@@ -16,10 +18,14 @@ examples:
   - Use telnyx missions javascript for this task
   - Help me apply telnyx missions javascript to my current project
 name_zh: "Telnyx Missions 自动化任务（JavaScript）"
+description_ar: "أنشئ وأدِر Telnyx Missions — سير عمل آلي ومهام وموارد فرعية لعمليات الاتصالات المدفوعة بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "使用 Telnyx JavaScript SDK 创建和管理 Telnyx Missions 自动化工作流、任务及子资源，用于 AI 驱动的电信运营场景，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
   - "用 JavaScript SDK 创建一个 Telnyx Missions 自动化工作流并列出它的任务"
   - "用 JavaScript SDK，查看某个 Mission 的待执行任务并更新其子资源状态"
+examples_ar:
+  - "استخدم المهام — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق المهام — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

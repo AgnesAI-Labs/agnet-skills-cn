@@ -1,5 +1,6 @@
 ---
 name: "implementing-digital-signatures-with-ed25519"
+name_ar: "تنفيذ التوقيعات الرقمية باستخدام Ed25519"
 description: >-
   Implements digital signatures using the Ed25519 algorithm (Curve25519), covering key-pair generation, signing, signature verification, and security tradeoffs versus RSA and ECDSA. Use when adding message or artifact signing and authentication-integrity checks to a system, or when advising on Ed25519 key properties and validation criteria.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - digital
   - signatures
@@ -16,10 +18,14 @@ examples:
   - Use implementing digital signatures with ed25519 for this task
   - Help me apply implementing digital signatures with ed25519 to my current project
 name_zh: "Ed25519 数字签名"
+description_ar: "ينفّذ التوقيعات الرقمية باستخدام خوارزمية Ed25519 (Curve25519)، بما يشمل توليد أزواج المفاتيح والتوقيع والتحقق من التوقيع والمقايضات الأمنية مقابل RSA وECDSA. استخدمه عند إضافة توقيع الرسائل أو المخرجات وفحوص المصادقة-السلامة إلى نظام، أو عند تقديم المشورة بشأن خصائص مفاتيح Ed25519 ومعايير التحقق."
 description_zh: "基于 Curve25519 的 Ed25519 算法实现密钥对生成、签名与验签，说明其 64 字节签名、32 字节公钥以及相对 RSA 和 ECDSA 的安全与性能取舍，适合为消息或制品增加来源认证与完整性校验。"
 examples_zh:
   - "在 Python 里用 Ed25519 给我们的消息签名并做验签，顺便对比一下和 ECDSA 的取舍"
   - "怎么生成一对 Ed25519 密钥并安全地分发给下游服务用于验签？"
+examples_ar:
+  - "استخدم تنفيذ التوقيعات الرقمية باستخدام Ed25519 لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ التوقيعات الرقمية باستخدام Ed25519 على مشروعي الحالي"
 ---
 # Implementing Digital Signatures with Ed25519
 

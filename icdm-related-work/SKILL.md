@@ -1,5 +1,6 @@
 ---
 name: "icdm-related-work"
+name_ar: "أعمال ICDM ذات الصلة"
 description: >-
   Use when positioning an ICDM (IEEE International Conference on Data Mining) paper's related work - lineage against prior ICDM editions and IEEE data-mining neighbors, the mechanism-contrast novelty sentence, avoiding KDD/SDM/CIKM/WSDM venue misattribution, and citing your own prior work in the third person so the section stays triple-blind-safe.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - related
@@ -16,10 +18,14 @@ examples:
   - Use icdm related work for this task
   - Help me apply icdm related work to my current project
 name_zh: "ICDM 相关工作"
+description_ar: "استخدمه عند تموضع الأعمال ذات الصلة لورقة ICDM (IEEE International Conference on Data Mining) - السلالة مقابل طبعات ICDM السابقة وجيران تعدين البيانات في IEEE، وجملة الأصالة بمقارنة الآليات، وتجنب نسبة المنصة الخاطئة إلى KDD/SDM/CIKM/WSDM، والاستشهاد بعملك السابق بضمير الغائب ليبقى القسم آمنًا للتعمية الثلاثية."
 description_zh: "ICDM 论文的相关工作按机理与挖掘任务而非排行榜来组织：梳理与往届 ICDM 及 IEEE 数据挖掘邻域的血缘，写出机理对比的新颖性表述，避免把 KDD、SDM、CIKM、WSDM 的工作误归于 ICDM，并以第三人称引用来保持三盲安全。"
 examples_zh:
   - "帮我把 ICDM 的相关工作改成按机理对比的写法，并检查有没有把 KDD 论文错说成 ICDM"
   - "ICDM 研究赛道是三盲，引用我自己之前的论文该怎么措辞"
+examples_ar:
+  - "استخدم أعمال ICDM ذات الصلة لهذه المهمة"
+  - "ساعدني في تطبيق أعمال ICDM ذات الصلة على مشروعي الحالي"
 ---
 
 # ICDM Related Work

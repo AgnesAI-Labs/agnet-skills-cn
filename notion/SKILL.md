@@ -1,17 +1,23 @@
 ---
 name: notion
+name_ar: "Notion"
 name_zh: "Notion 操作"
+description_ar: "Notion CLI/API للصفحات ومحتوى Markdown ومصادر البيانات والملفات والتعليقات والبحث وWorkers واستدعاءات API الخام."
 description: Notion CLI/API for pages, Markdown content, data sources, files, comments, search, Workers, and raw API calls.
 description_zh: "通过 Notion CLI/API 操作页面、Markdown 内容、数据源、文件、评论与搜索，支持原始 API 调用；优先用官方 ntn CLI，不可用或需要原始请求时用 curl。要操作 Notion 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Create a Notion page from this outline"
   - "Search our workspace for the roadmap"
 examples_zh:
   - "按这个大纲建一个 Notion 页面"
   - "在工作区里搜一下路线图"
+examples_ar:
+  - "أنشئ صفحة Notion من هذا المخطط"
+  - "ابحث في مساحة عملنا عن خارطة الطريق"
 author: OpenClaw
 version: 1.0.0
 tags:

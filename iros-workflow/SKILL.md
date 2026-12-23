@@ -1,5 +1,6 @@
 ---
 name: "iros-workflow"
+name_ar: "سير عمل IROS"
 description: >-
   Use when planning an IROS project timeline from venue fit through the spring paper deadline, the separate video deadline, the summer review silence, the June notification, the July camera-ready, IEEE Xplore publication, registration, and presentation, with backward-planning offsets for a real-robot paper on the fall IEEE/RSJ calendar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use iros workflow for this task
   - Help me apply iros workflow to my current project
 name_zh: "IROS 项目流程"
+description_ar: "استخدم عند تخطيط الجدول الزمني لمشروع IROS من ملاءمة المنبر عبر موعد الورقة الربيعي، وموعد الفيديو المنفصل، وصمت المراجعة الصيفي، وإشعار يونيو، والنسخة النهائية في يوليو، والنشر على IEEE Xplore، والتسجيل، والعرض، مع إزاحات التخطيط العكسي لورقة روبوت حقيقي في تقويم IEEE/RSJ الخريفي."
 description_zh: "按 IEEE/RSJ 秋季日历规划 IROS 项目时间线：从会议匹配合适、春季论文截止、单独的视频截止、夏季审稿静默、6 月通知、7 月最终版、IEEE Xplore 出版到注册和现场报告，为真机论文倒排各阶段准备量。"
 examples_zh:
   - "以 IROS 为目标帮我倒排真机论文的时间表，包括视频截止和最终版"
   - "IROS 6 月才出结果、7 月就交最终版，这段时间要做哪些准备？"
+examples_ar:
+  - "استخدم سير عمل IROS لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل IROS على مشروعي الحالي"
 ---
 
 # IROS Workflow

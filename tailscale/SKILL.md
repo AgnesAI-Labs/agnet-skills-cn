@@ -1,5 +1,6 @@
 ---
 name: tailscale
+name_ar: "Tailscale"
 description: >-
   Build zero-trust networks with Tailscale — mesh VPN setup, ACLs, exit nodes,
   subnet routing, MagicDNS, Funnel, SSH, and API automation. Use when tasks
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - tailscale
   - vpn
@@ -21,11 +23,15 @@ examples:
   - Use tailscale for this task
   - Help me apply tailscale to my current project
 name_zh: "Tailscale 组网"
+description_ar: "ابنِ شبكات انعدام الثقة مع Tailscale — إعداد VPN شبكي، وACLs، وعُقد خروج، وتوجيه الأنفاق الفرعية، وMagicDNS، وFunnel، وSSH، وأتمتة API. استخدمه عندما تتضمن المهام توصيل أجهزة بعيدة، أو تأمين الخدمات الداخلية، أو استبدال شبكات VPN التقليدية، أو كشف الخدمات المحلية للإنترنت."
 description_zh: >-
   使用 Tailscale 构建零信任网状 VPN，涵盖 ACL 访问控制、子网路由、出口节点、MagicDNS、Funnel 和 SSH 及 API 自动化。
 examples_zh:
   - "把四台 API 服务器加入我们的 tailnet 并配置访问策略"
   - "用 tailscale funnel 把本地开发服务暴露成 HTTPS 地址"
+examples_ar:
+  - "استخدم Tailscale لهذه المهمة"
+  - "ساعدني في تطبيق Tailscale على مشروعي الحالي"
 ---
 
 # Tailscale

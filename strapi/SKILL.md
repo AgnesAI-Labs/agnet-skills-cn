@@ -1,5 +1,6 @@
 ---
 name: strapi
+name_ar: "Strapi"
 description: >-
   Strapi is an open-source headless CMS built on Node.js that turns content
   types you model in an admin panel into REST and GraphQL APIs, with roles, a
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - headless-cms
   - api
@@ -22,11 +24,15 @@ examples:
   - Use strapi for this task
   - Help me apply strapi to my current project
 name_zh: "Strapi 无头 CMS"
+description_ar: "Strapi نظام إدارة محتوى مفتوح المصدر بلا رأس مبني على Node.js يحوّل أنواع المحتوى التي تصمّمها في لوحة الإدارة إلى واجهات REST وGraphQL API، مع الأدوار ومكتبة الوسائط والإضافات. استخدمه عند إعداد مشروع Strapi 5، أو تصميم أنواع المحتوى، أو الاستعلام من REST API من Next.js أو واجهة أخرى، أو تخصيص المتحكمات والمسارات، أو الترحيل من Strapi 4."
 description_zh: >-
   Strapi 是基于 Node.js 的开源无头 CMS，在管理面板中建模内容类型即可生成 REST 和 GraphQL API，支持角色权限、媒体库和插件，涵盖 Strapi 5 项目搭建、内容建模、前端查询及从 4 迁移。
 examples_zh:
   - "用 Strapi 5 搭一个博客后端，并定义文章和分类内容类型"
   - "从 Strapi 4 升级到 5 后前端接口报错，帮我迁移查询逻辑"
+examples_ar:
+  - "استخدم Strapi لهذه المهمة"
+  - "ساعدني في تطبيق Strapi على مشروعي الحالي"
 ---
 
 # Strapi — Open-Source Headless CMS

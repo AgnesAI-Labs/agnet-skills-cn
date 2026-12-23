@@ -1,5 +1,6 @@
 ---
 name: "oopsla-camera-ready"
+name_ar: "نسخة OOPSLA النهائية"
 description: >-
   Use when converting an accepted OOPSLA paper into its PACMPL journal article — final acmsmall formatting within the 25-page revision cap, de-anonymization and Data-Availability Statement updates, ACM open-access and rights steps, hitting the OOPSLA1 (April) or OOPSLA2 (October) issue, and planning the SPLASH talk.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use oopsla camera ready for this task
   - Help me apply oopsla camera ready to my current project
 name_zh: "OOPSLA 最终版准备"
+description_ar: "استخدمه عند تحويل ورقة OOPSLA مقبولة إلى مقالة دورية في PACMPL — تنسيق acmsmall النهائي ضمن حد الصفحات المحدّث البالغ 25 صفحة، وإزالة الإخفاء الهوية وتحديث بيان توفر البيانات، وخطوات الوصول المفتوح والحقوق في ACM، والوصول إلى عدد OOPSLA1 (أبريل) أو OOPSLA2 (أكتوبر)، وتخطيط حديث SPLASH."
 description_zh: "OOPSLA 录用论文转为 PACMPL 期刊文章的过程：在 25 页修订上限内完成 acmsmall 排版、解除匿名并更新 Data-Availability Statement、完成 ACM 开放获取与版权步骤，赶对应 OOPSLA1（4 月）或 OOPSLA2（10 月）期次，并规划 SPLASH 现场报告。"
 examples_zh:
   - "OOPSLA 录用了，帮我检查 acmsmall 最终版格式和 PACMPL 期次截止"
   - "camera-ready 需要解匿、改 Data-Availability Statement，具体有哪些步骤？"
+examples_ar:
+  - "استخدم نسخة OOPSLA النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة OOPSLA النهائية على مشروعي الحالي"
 ---
 
 # OOPSLA Camera-Ready

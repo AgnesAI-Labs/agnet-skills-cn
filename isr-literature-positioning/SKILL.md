@@ -1,5 +1,6 @@
 ---
 name: "isr-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في ISR"
 description: >-
   Use when positioning an Information Systems Research (ISR) manuscript in the IS literature — naming the conversation(s) you join, bridging behavioral, economic, design-science, and organizational IS silos, and showing the intradisciplinary move that ISR prizes. Positions the work; it does not build the mechanism (isr-theory-development) or write the contribution statement (isr-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use isr literature positioning for this task
   - Help me apply isr literature positioning to my current project
 name_zh: "《Information Systems Research》文献定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة Information Systems Research (ISR) في أدبيات نظم المعلومات — تسمية المحادثة/المحادثات التي تنضم إليها، والجمع بين الصوامع السلوكية والاقتصادية وعلم التصميم والتنظيمية لنظم المعلومات، وإظهار الخطوة داخل الحقل التي تقدّرها ISR. يحدد الموقع؛ ولا يبني الآلية (isr-theory-development) ولا يكتب بيان المساهمة (isr-contribution-framing)."
 description_zh: "把 ISR 稿件定位到信息系统的学术对话中：指明所在文献脉络，跨越行为、经济、设计科学和组织等 IS 分支建立桥接，展示 ISR 看重的跨学科内部对话；不负责构建理论机制或撰写贡献陈述。"
 examples_zh:
   - "审稿人说我的 ISR 稿件没有真正对话 IS 文献，帮我重新梳理文献定位"
   - "我的理论来源是心理学和经济学，怎么在引言里接到 IS 的核心对话上？"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في ISR لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في ISR على مشروعي الحالي"
 ---
 
 # Literature Positioning (isr-literature-positioning)

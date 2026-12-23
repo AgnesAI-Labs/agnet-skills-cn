@@ -1,5 +1,6 @@
 ---
 name: "misq-topic-selection"
+name_ar: "اختيار موضوع MISQ"
 description: >-
   Use when shaping or stress-testing a research question for MIS Quarterly — confirming it is a genuine information-systems question, naming which of the four IS traditions (behavioral, design science, economics, organizational) it lives in, and choosing the matching manuscript category before any data are collected or any artifact is built.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use misq topic selection for this task
   - Help me apply misq topic selection to my current project
 name_zh: "《MIS Quarterly》选题定位"
+description_ar: "استخدمه عند تشكيل سؤال بحثي لـ MIS Quarterly أو اختباره ضاغطًا — تأكيد أنه سؤال حقيقي في نظم المعلومات، وتسمية أي من تقاليد نظم المعلومات الأربعة (سلوكي، علم تصميم، اقتصادي، تنظيمي) يعيش فيه، واختيار فئة المخطوطة المطابقة قبل جمع أي بيانات أو بناء أي قطعة أثرية."
 description_zh: "在收集数据或构建系统之前，检验研究问题是不是真正的信息系统问题，指出它属于行为、设计科学、信息经济学还是组织研究传统，并据此选出匹配的稿件类别（Research Article、Research Note 等）。"
 examples_zh:
   - "我这个关于平台定价的题目算不算 MISQ 眼里的 IS 问题？"
   - "帮我判断这个选题该走 MISQ 的行为学传统还是设计科学传统，投哪类稿件"
+examples_ar:
+  - "استخدم اختيار موضوع MISQ لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع MISQ على مشروعي الحالي"
 ---
 
 # Topic Selection & Genre Fit (misq-topic-selection)

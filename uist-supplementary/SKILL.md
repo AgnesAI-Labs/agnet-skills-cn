@@ -1,5 +1,6 @@
 ---
 name: "uist-supplementary"
+name_ar: "المواد التكميلية لـ UIST"
 description: >-
   Use when producing the video figure and supplementary materials for a UIST submission — treating the video figure (at most 5 minutes in 2026) as near-mandatory evidence in a demo-culture venue, scripting it around claims, meeting the 1080p/4K H.264 spec, anonymizing frames and audio, and deciding what else ships alongside the PDF.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use uist supplementary for this task
   - Help me apply uist supplementary to my current project
 name_zh: "ACM UIST 补充材料"
+description_ar: "يُستخدم عند إنتاج فيديو الشكل والمواد التكميلية لتقديم UIST — معاملة فيديو الشكل (بحد أقصى 5 دقائق في 2026) كدليل شبه إلزامي في مؤتمر ذي ثقافة عرض توضيحي، وكتابة سيناريوه بأساس الادعاءات، وتلبية مواصفات 1080p/4K H.264، وإخفاء هوية الإطارات والصوت، وتحديد ما يُنشر إلى جانب PDF."
 description_zh: "制作 UIST 投稿的视频图与补充材料：2026 年视频图最长 5 分钟，在这个重视演示的会议里几乎是必备证据；技能会帮你围绕论文主张设计脚本、满足 1080p/4K H.264 规格、匿名化画面与音频，并决定随 PDF 附带的其它内容。"
 examples_zh:
   - "帮我写 UIST 视频图的脚本，五分钟内讲清楚系统主张并满足 H.264 规格"
   - "UIST 视频图里出现了人脸和实验室设备，怎么匿名化画面和音频？"
+examples_ar:
+  - "استخدم المواد التكميلية لـ UIST لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية لـ UIST على مشروعي الحالي"
 ---
 
 # UIST Supplementary

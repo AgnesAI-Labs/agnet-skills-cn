@@ -1,5 +1,6 @@
 ---
 name: pw
+name_ar: "اختبار Playwright"
 description: >-
   Use for any Playwright or end-to-end browser testing work: writing tests,
   fixing flaky ones, migrating from Cypress or Selenium, CI setup, TestRail or
@@ -10,17 +11,22 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - pw
 examples:
   - Use pw for this task
   - Help me apply pw to my current project
 name_zh: "Playwright 测试工具集"
+description_ar: "استخدمه لأي عمل يتعلق بـ Playwright أو اختبار المتصفح من الطرف إلى الطرف: كتابة الاختبارات، وإصلاح الاختبارات غير المستقرة، والترحيل من Cypress أو Selenium، وإعداد CI، وTestRail أو BrowserStack. يوجّه إلى المهارة الفرعية /pw المطابقة وقوالبها الـ 55."
 description_zh: >-
   面向 Playwright 端到端浏览器测试的综合工具集，覆盖用例编写、不稳定测试修复、从 Cypress 或 Selenium 迁移、CI 配置以及 TestRail 和 BrowserStack 集成。
 examples_zh:
   - "帮我把现有的 Cypress 测试迁移到 Playwright，并对比迁移前后的覆盖率"
   - "这个 Playwright 用例在 CI 上老是不稳定，帮我修复并重跑整个测试集"
+examples_ar:
+  - "استخدم اختبار Playwright لهذه المهمة"
+  - "ساعدني في تطبيق اختبار Playwright على مشروعي الحالي"
 ---
 
 # Playwright Pro

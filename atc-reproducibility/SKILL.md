@@ -1,5 +1,6 @@
 ---
 name: "atc-reproducibility"
+name_ar: "قابلية إعادة الإنتاج في ATC"
 description: >-
   Use when building the reproducibility story for an ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) systems paper — pinning testbed and software environments, providing a turnkey path from the artifact to the headline numbers, and preparing an anonymized-but-runnable review package ahead of the Available/Functional/Reproduced badges.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use atc reproducibility for this task
   - Help me apply atc reproducibility to my current project
 name_zh: "ATC 可复现性"
+description_ar: "يُستخدم عند بناء قصة قابلية إعادة الإنتاج لورقة أنظمة في ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) — تثبيت منصات الاختبار وبيئات البرمجيات وتوفير مسار جاهز من المصنوع إلى الأرقام الرئيسية وتجهيز حزمة مراجعة مجهولة لكن قابلة للتشغيل قبل شارات Available/Functional/Reproduced."
 description_zh: "为 ATC 系统论文构建可复现性方案，固定测试床与软件环境、提供从 artifact 到核心数字的一键复现路径，并准备匿名的可运行评审包以争取 Available/Functional/Reproduced 徽章。"
 examples_zh:
   - "帮我整理 ATC 论文的复现包，让审稿人拿到就能跑出主结果"
   - "ATC 论文的测试环境和软件版本该怎么钉死并写进复现说明？"
+examples_ar:
+  - "استخدم قابلية إعادة الإنتاج في ATC لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة الإنتاج في ATC على مشروعي الحالي"
 ---
 
 # ATC Reproducibility

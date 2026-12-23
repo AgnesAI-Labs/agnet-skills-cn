@@ -1,17 +1,23 @@
 ---
 name: sql-optimization
+name_ar: "تحسين SQL"
 name_zh: "SQL 性能优化"
+description_ar: "مساعد عالمي لتحسين أداء SQL لضبط الاستعلامات الشامل واستراتيجيات الفهرسة وتحليل أداء قواعد البيانات عبر جميع قواعد بيانات SQL (MySQL وPostgreSQL وSQL Server وOracle). يقدّم تحليل خطة التنفيذ وتحسين الترقيم وعمليات الدفعات وإرشادات مراقبة الأداء."
 description: Universal SQL performance optimization assistant for comprehensive query tuning, indexing strategies, and database performance analysis across all SQL databases (MySQL, PostgreSQL, SQL Server, Oracle). Provides execution plan analysis, pagination optimization, batch operations, and performance monitoring guidance.
 description_zh: "跨 SQL 数据库的性能优化助手：执行计划分析、索引策略、分页优化、批量操作与性能监控，适用于 MySQL、PostgreSQL、SQL Server、Oracle 等。查询跑得慢时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Speed up this paginated query"
   - "Analyze the execution plan for this join"
 examples_zh:
   - "优化一下这条分页查询"
   - "分析一下这个 join 的执行计划"
+examples_ar:
+  - "سرّع هذا الاستعلام المرقّم"
+  - "حلّل خطة التنفيذ لهذا الربط"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "phg-critical-intervention"
+name_ar: "التدخل النقدي في PiHG"
 description: >-
   Use when making the critical move at the heart of a Progress in Human Geography (PiHG) review essay — naming what the field misses, mistakes, or takes for granted, and re-ordering the debate. Sharpens the critical turn; it does not build the synthetic spine (see phg-argument-synthesis) or frame the forward agenda (see phg-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - critical
@@ -16,10 +18,14 @@ examples:
   - Use phg critical intervention for this task
   - Help me apply phg critical intervention to my current project
 name_zh: "《Progress in Human Geography》批判介入"
+description_ar: "استخدمه عند صنع الحركة النقدية في قلب مقال مراجعة في Progress in Human Geography (PiHG) — تسمية ما يفوته المجال أو يخطئ فيه أو يعتبره مسلّمًا به، وإعادة ترتيب النقاش. يشحذ المنعطف النقدي؛ ولا يبني العمود الفقري التركيبي (راجع phg-argument-synthesis) أو يؤطر الأجندة الاستشرافية (راجع phg-contribution-framing)."
 description_zh: "在《Progress in Human Geography》（PiHG）综述中做出核心的批判性介入：指出既有文献忽视、误判或习以为常之处，围绕更好的解释重新排列争论，让综述具备该刊看重的批判锋芒。"
 examples_zh:
   - "帮我找出这个文献领域里未被审视的假设，作为 Progress in Human Geography 综述的批判切入点"
   - "我的综述很全面但没说出新东西，帮我设计能重新排列这场争论的批判介入"
+examples_ar:
+  - "استخدم التدخل النقدي في PiHG لهذه المهمة"
+  - "ساعدني في تطبيق التدخل النقدي في PiHG على مشروعي الحالي"
 ---
 
 # Critical Intervention (phg-critical-intervention)

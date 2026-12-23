@@ -1,5 +1,6 @@
 ---
 name: patent
+name_ar: "البراءات"
 description: >-
   Use for prior-art search, freedom-to-operate, patent landscape, acquisition
   diligence or litigation prior art. Picks the use case with
@@ -11,17 +12,22 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - patent
 examples:
   - Use patent for this task
   - Help me apply patent to my current project
 name_zh: "专利检索与分析"
+description_ar: "استخدمه لبحث الفن السابق أو حرية التشغيل أو مشهد البراءات أو العناية الواجبة في الاستحواذ أو الفن السابق للتقاضي. يختار حالة الاستخدام عبر sub_use_case_router.py، ويبحث في Google Patents وEspacenet وUSPTO ويكتب ملف .docx؛ ليس مشورة قانونية."
 description_zh: >-
   面向现有技术检索、自由实施（FTO）、专利全景、收购尽调和诉讼现有技术的专利分析工具，检索 Google Patents、Espacenet 和 USPTO 并生成 docx 报告。输出为检索信号，不构成法律意见。
 examples_zh:
   - "帮我做一份这个产品的 FTO 自由实施专利检索"
   - "检索这个技术方向的现有专利并生成全景分析报告"
+examples_ar:
+  - "استخدم البراءات لهذه المهمة"
+  - "ساعدني في تطبيق البراءات على مشروعي الحالي"
 ---
 
 # Patent — Prior-Art + Landscape Intelligence

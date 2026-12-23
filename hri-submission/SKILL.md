@@ -1,5 +1,6 @@
 ---
 name: "hri-submission"
+name_ar: "تقديم HRI"
 description: >-
   Use when auditing an ACM/IEEE HRI full-paper submission for PCS readiness — the mandatory abstract-then-paper two-step deadline, choosing the correct one of the five tracks, the 8-page acmart anonymous format, the double-blind sweep across PDF and video, the human-participants ethics acknowledgment, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use hri submission for this task
   - Help me apply hri submission to my current project
 name_zh: "ACM/IEEE HRI 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم ورقة كاملة في ACM/IEEE HRI لجاهزية PCS — الموعد الإلزامي ذو الخطوتين: الملخص ثم الورقة، واختيار المسار الصحيح من المسارات الخمسة، وصيغة acmart المجهولة في 8 صفحات، والمسح المزدوج التعمية عبر PDF والفيديو، وإقرار أخلاقيات المشاركين البشريين، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "按 PCS 系统要求审计 ACM/IEEE HRI 全文投稿：先摘要后全文的两段式截止、五个 track 的正确选择、8 页 acmart 匿名格式、PDF 与视频的双盲清理、人类参与者伦理声明，以及 AoE 截止前的桌拒自查。"
 examples_zh:
   - "明天要投 HRI，帮我检查 PCS 上的 track 选择、8 页格式和视频里的匿名信息"
   - "HRI 的两段式截稿快到了，帮我对全文做一遍匿名和伦理声明 preflight"
+examples_ar:
+  - "استخدم تقديم HRI لهذه المهمة"
+  - "ساعدني في تطبيق تقديم HRI على مشروعي الحالي"
 ---
 
 # HRI Submission

@@ -1,5 +1,6 @@
 ---
 name: "soda-experiments"
+name_ar: "التجارب في SODA"
 description: >-
   Use when deciding whether and how experiments belong in a SODA (ACM-SIAM Symposium on Discrete Algorithms) paper — SODA's scope includes experimental validation but theorems carry the decision, so this skill designs supporting numerics honestly and routes implementation-led work to co-located ALENEX or to SEA.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use soda experiments for this task
   - Help me apply soda experiments to my current project
 name_zh: "SODA 实验设计"
+description_ar: "استخدمه عند تقرير ما إذا كانت التجارب تنتمي إلى ورقة SODA (ACM-SIAM Symposium on Discrete Algorithms) وكيف — نطاق SODA يشمل التحقق التجريبي لكن المبرهنات هي التي تحمل القرار، لذا تصمم هذه المهارة أرقامًا مساندة بأمانة وتوجّه الأعمال القائمة على التنفيذ إلى ALENEX المنعقدة بالتوازي أو إلى SEA."
 description_zh: "厘清实验在 SODA 论文中的地位与写法：该会范围包含实验验证但定理才是决定依据，因此只做诚实支撑数值，并把以实现为主的工作引导到同址 ALENEX 或 SEA。"
 examples_zh:
   - "这篇算法论文的实验部分该放多少在 SODA 投稿里"
   - "我的结果主要靠工程实现，帮我判断该投 SODA 还是 ALENEX"
+examples_ar:
+  - "استخدم التجارب في SODA لهذه المهمة"
+  - "ساعدني في تطبيق التجارب في SODA على مشروعي الحالي"
 ---
 
 # SODA Experiments

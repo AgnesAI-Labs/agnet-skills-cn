@@ -1,17 +1,23 @@
 ---
 name: article-writing
+name_ar: "كتابة المقالات"
 name_zh: "长文写作"
+description_ar: "يكتب مقالات وأدلة ومشاركات مدونات ودروسًا وإصدارات نشرات ومحتوى طويلًا آخر بصوت مميز مستمد من أمثلة مقدمة أو إرشادات العلامة التجارية. يُستخدم عندما يريد المستخدم محتوى مكتوبًا مصقولًا أطول من فقرة، خاصة عندما يهم اتساق الصوت والبنية والمصداقية."
 description: Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.
 description_zh: "以源自示例或品牌指南的独特口吻撰写文章、指南、博客、教程和 newsletter 等长篇内容，兼顾观点、结构与可信度。需要成段落地的正式文章时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Write a launch post for our new feature"
   - "Draft a tutorial in our brand voice"
 examples_zh:
   - "为新功能写一篇发布文章"
   - "按我们的品牌口吻写一篇教程"
+examples_ar:
+  - "اكتب منشور إطلاق لميزتنا الجديدة"
+  - "اكتب مسودة دليل بصوت علامتنا التجارية"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

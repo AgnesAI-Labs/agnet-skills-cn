@@ -1,5 +1,6 @@
 ---
 name: "jpe-replication-package"
+name_ar: "حزمة التكرار في JPE"
 description: >-
   Use when assembling the data and code replication package for a Journal of Political Economy (JPE) manuscript to DCAS / JPE Data Editor standards for conditionally accepted papers, with deposit to the JPE Dataverse. Builds the package and README; it does not run the analysis itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use jpe replication package for this task
   - Help me apply jpe replication package to my current project
 name_zh: "《Journal of Political Economy》复现包"
+description_ar: "استخدم هذه المهارة عند تجميع حزمة البيانات والكود للتكرار لمخطوطة في Journal of Political Economy (JPE) وفق معايير DCAS / محرر بيانات JPE للأوراق المقبولة قبولاً مشروطاً، مع الإيداع في JPE Dataverse. تبني الحزمة وREADME؛ ولا تجري التحليل نفسه."
 description_zh: "为条件录用的 JPE 稿件按 DCAS 与 JPE 数据编辑标准整理数据与代码复现包并存入 JPE Dataverse，包含 README、受限数据豁免与访问说明，确保通过可复现性检查。"
 examples_zh:
   - "JPE 条件录用了，帮我按 DCAS 标准整理 Dataverse 复现包"
   - "我的 JPE 数据有使用限制，帮我准备数据编辑的豁免材料"
+examples_ar:
+  - "استخدم حزمة التكرار في JPE لهذه المهمة"
+  - "ساعدني في تطبيق حزمة التكرار في JPE على مشروعي الحالي"
 ---
 
 # Replication Package (jpe-replication-package)

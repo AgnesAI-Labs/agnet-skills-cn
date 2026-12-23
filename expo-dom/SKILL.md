@@ -1,17 +1,23 @@
 ---
 name: expo-dom
+name_ar: "مكوّنات DOM في Expo"
 name_zh: "Expo DOM 组件"
+description_ar: "استخدم مكوّنات Expo DOM لتشغيل كود الويب في webview على الأصلي وكما هو على الويب. ترحيل كود الويب إلى الأصلي تدريجيًا. للترحيل الشامل لتطبيق ويب كامل استخدم مهارة expo-web-to-native."
 description: Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. For the end-to-end migration of a whole web app, use the expo-web-to-native skill.
 description_zh: "用 Expo DOM 组件让 web 代码在原生的 webview 中原样运行、在 web 上按原样渲染，可复用 recharts 等纯 web 库，渐进式迁移 web 代码到原生。整站迁移走 expo-web-to-native。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Use a web-only chart library in native"
   - "Run this web component in the webview"
 examples_zh:
   - "在原生端复用这个纯 web 图表库"
   - "让这个 web 组件跑在 webview 里"
+examples_ar:
+  - "استخدم مكتبة مخططات للويب فقط في الأصلي"
+  - "شغّل مكوّن الويب هذا في webview"
 author: Expo
 version: 1.0.0
 tags:

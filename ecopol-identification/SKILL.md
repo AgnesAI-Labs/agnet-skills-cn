@@ -1,5 +1,6 @@
 ---
 name: "ecopol-identification"
+name_ar: "تحديد سياسة Economic Policy"
 description: >-
   Use when the identification argument is the bottleneck for an Economic Policy (EP) manuscript — causal identification of a policy effect, or parameter identification in a quantitative policy model. Stress-tests it to the EP bar (credible to an academic discussant, legible to a policy discussant) before exhibits are finalized.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use ecopol identification for this task
   - Help me apply ecopol identification to my current project
 name_zh: "《Economic Policy》识别策略"
+description_ar: "استخدمها عندما تكون حجة التحديد عنق الزجاجة لمخطوطة Economic Policy (EP) — التحديد السببي لتأثير سياسة، أو تحديد المعاملات في نموذج سياسة كمي. تختبرها وفق معيار EP (مقنعة لمناقش أكاديمي، مقروءة لمناقش سياسات) قبل وضع المعروضات النهائية."
 description_zh: "当 Economic Policy 稿件的瓶颈在识别论证时做压力测试：无论政策效应的因果识别还是定量政策模型的参数识别，都要同时说服学术讨论人和政策讨论人，按该刊双读者标准检查后定稿图表。"
 examples_zh:
   - "我这篇投 Economic Policy 的政策评估用的是交错 DID，帮我检查识别策略能不能说服学术讨论人"
   - "我的定量政策模型里每个参数靠什么识别不清楚，按 EP 的标准该怎么补强说明？"
+examples_ar:
+  - "استخدم تحديد سياسة Economic Policy لهذه المهمة"
+  - "ساعدني في تطبيق تحديد سياسة Economic Policy على مشروعي الحالي"
 ---
 
 # Identification Strategy (ecopol-identification)

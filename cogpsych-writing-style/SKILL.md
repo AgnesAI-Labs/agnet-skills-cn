@@ -1,5 +1,6 @@
 ---
 name: "cogpsych-writing-style"
+name_ar: "أسلوب الكتابة في علم النفس المعرفي"
 description: >-
   Use when drafting or polishing a Cognitive Psychology (Elsevier) manuscript — a long-form, integrative article that must weave multiple experiments and a formal model into one continuous theoretical argument. Tightens structure, the experiment-to-model narrative, and APA-style reporting; it does not invent content. Verify the journal's current length and format guidance on the official page.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - style
@@ -15,10 +17,14 @@ examples:
   - Use cogpsych writing style for this task
   - Help me apply cogpsych writing style to my current project
 name_zh: "《Cognitive Psychology》写作规范"
+description_ar: "استخدمه عند صياغة أو تنقيح مخطوطة Cognitive Psychology (Elsevier) — مقال طويل تكاملي يجب أن ينسج تجارب متعددة ونموذجاً رسمياً في حجة نظرية متصلة. يشدّ البنية وسرد التجربة إلى النموذج والإبلاغ بأسلوب APA؛ ولا يبتكر المحتوى. تحقق من إرشادات الطول والتنسيق الحالية للمجلة في الصفحة الرسمية."
 description_zh: "润色 Cognitive Psychology 长篇整合性论文：把多个实验和形式模型串成一条连续的理论论证，收紧结构、实验到模型的叙事和 APA 统计报告，避免长文读成实验清单。"
 examples_zh:
   - "帮我按 Cognitive Psychology 的长文要求把几个实验和模型整合成一条论证主线"
   - "帮我检查稿件的 APA 统计报告格式和实验之间的过渡逻辑"
+examples_ar:
+  - "استخدم أسلوب الكتابة في علم النفس المعرفي لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في علم النفس المعرفي على مشروعي الحالي"
 ---
 
 # Writing Style (cogpsych-writing-style)

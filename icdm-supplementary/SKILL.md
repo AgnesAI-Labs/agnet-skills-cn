@@ -1,5 +1,6 @@
 ---
 name: "icdm-supplementary"
+name_ar: "مواد ICDM التكميلية"
 description: >-
   Use when organizing supplementary and appendix material for an ICDM (IEEE International Conference on Data Mining) paper - deciding what belongs in the body, in an appendix that counts inside the single 10-page IEEE cap, or in an external anonymized repository, plus a contingency compression plan in case a cycle shortens Short-designated papers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use icdm supplementary for this task
   - Help me apply icdm supplementary to my current project
 name_zh: "ICDM 补充材料"
+description_ar: "استخدمه عند تنظيم المواد التكميلية والملحق لورقة ICDM (IEEE International Conference on Data Mining) - تحديد ما ينتمي إلى المتن أو إلى ملحق يُحسب داخل حد 10 صفحات الشامل في IEEE أو إلى مستودع خارجي مجهول، إضافة إلى خطة ضغط احتياطية في حال قصّرت دورةٌ الأوراق المصنفة Short."
 description_zh: "安排 ICDM 论文的补充与附录材料：ICDM 的附录并不算免费空间，10 页 IEEE 双栏上限包含参考文献与附录，需要决定内容留在正文、计入页数的附录，还是放入外部匿名仓库，并准备 Short 论文被缩短时的应急压缩方案。"
 examples_zh:
   - "ICDM 的附录也算在 10 页里，我的证明和额外实验该放哪"
   - "帮我把 ICDM 的补充材料整理到外部匿名仓库并说明正文该怎么引用"
+examples_ar:
+  - "استخدم مواد ICDM التكميلية لهذه المهمة"
+  - "ساعدني في تطبيق مواد ICDM التكميلية على مشروعي الحالي"
 ---
 
 # ICDM Supplementary

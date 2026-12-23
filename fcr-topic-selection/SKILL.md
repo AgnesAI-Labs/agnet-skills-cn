@@ -1,5 +1,6 @@
 ---
 name: "fcr-topic-selection"
+name_ar: "اختيار موضوع FCR"
 description: >-
   Use when deciding whether an agronomy or crop-science project fits Field Crops Research (FCR) and which article type to target. FCR's defining test is field-based agronomic significance with multi-season/-environment relevance — it rejects controlled-environment-only, single-site single-season, horticultural/woody-perennial, and corroborative/descriptive/local-only work. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use fcr topic selection for this task
   - Help me apply fcr topic selection to my current project
 name_zh: "《Field Crops Research》选题定位"
+description_ar: "استخدم عند تقرير ما إذا كان مشروع زراعة أو علم محاصيل يناسب Field Crops Research (FCR) وأي نوع مقال يستهدف. اختبار FCR الجوهري هو الأهمية الزراعية القائمة على الحقل بصلاحية متعددة المواسم/البيئات — يرفض العمل المحكم البيئة فقط، والموقع الواحد الموسم الواحد، والبستنة/الأشجار المعمّرة، والعمل التوكيدي/الوصفي/المحلي فقط. يساعد في تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "判断农学或作物科学课题是否适合投 Field Crops Research 以及应选哪种文章类型，用田间农艺意义和多季多点普适性作为核心标准，排除纯温室、单点单季、园艺木本及重复描述性工作。"
 examples_zh:
   - "我这个玉米水氮管理试验适合投 Field Crops Research 吗？"
   - "有篇综述想投 FCR，该选 Review 还是 Short Communication？"
+examples_ar:
+  - "استخدم اختيار موضوع FCR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع FCR على مشروعي الحالي"
 ---
 
 # Topic Selection & Scope Fit (fcr-topic-selection)

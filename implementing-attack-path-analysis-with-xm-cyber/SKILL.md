@@ -1,5 +1,6 @@
 ---
 name: "implementing-attack-path-analysis-with-xm-cyber"
+name_ar: "تنفيذ تحليل مسارات الهجوم باستخدام XM Cyber"
 description: >-
   Deploys XM Cyber's continuous exposure management platform to build attack graphs that chain vulnerabilities, misconfigurations, identity risks, and credential weaknesses toward critical assets, identifying the small fraction of exposures sitting on converging "choke points". Use when mapping attack paths across an environment or prioritizing remediation within a continuous threat exposure management (CTEM) program.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - attack
   - path
@@ -18,10 +20,14 @@ examples:
   - Use implementing attack path analysis with xm cyber for this task
   - Help me apply implementing attack path analysis with xm cyber to my current project
 name_zh: "XM Cyber 攻击路径分析"
+description_ar: "ينشر منصة XM Cyber لإدارة التعرض المستمر لبناء رسوم بيانية للهجمات تربط الثغرات وسوء الإعدادات ومخاطر الهوية وضعف بيانات الاعتماد وصولاً إلى الأصول الحرجة، مع تحديد الجزء الصغير من التعرضات الواقعة على «نقاط عنق الزجاجة» المتقاربة. استخدمه عند رسم مسارات الهجوم عبر البيئة أو تحديد أولويات الإصلاح ضمن برنامج إدارة التعرض للتهديدات المستمر (CTEM)."
 description_zh: "部署 XM Cyber 持续暴露管理平台构建攻击图，把漏洞、配置错误、身份风险与凭据弱点串联到关键资产，找出集中在汇聚型“瓶颈点”的少数暴露项，用于映射攻击路径并在 CTEM 中排定修复优先级。"
 examples_zh:
   - "用 XM Cyber 生成攻击图，找出能通往域控和核心数据库的 choke point 并排定修复优先级"
   - "在持续威胁暴露管理项目里，评估哪些暴露项真正位于攻击路径的汇聚节点上"
+examples_ar:
+  - "استخدم تنفيذ تحليل مسارات الهجوم باستخدام XM Cyber لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ تحليل مسارات الهجوم باستخدام XM Cyber على مشروعي الحالي"
 ---
 # Implementing Attack Path Analysis with XM Cyber
 

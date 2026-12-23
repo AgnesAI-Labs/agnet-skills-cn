@@ -1,5 +1,6 @@
 ---
 name: "pnas-figures"
+name_ar: "أشكال PNAS"
 description: >-
   Use to finalize PNAS display items — column-width sizing (~9 / 11.4 / 18 cm), minimum font sizes, show-the-data with n and defined error bars, scale bars, colorblind-safe palettes, legend structure, image integrity, and color-mode notes. Enforces figure rigor before submission.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - figures
@@ -15,10 +17,14 @@ examples:
   - Use pnas figures for this task
   - Help me apply pnas figures to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》图表制作"
+description_ar: "استخدمه لإنهاء عناصر العرض في PNAS — أحجام عرض الأعمدة (~9 / 11.4 / 18 سم)، وأصغر أحجام الخطوط، وإظهار البيانات مع n وأعمدة خطأ معرّفة، وأشرطة القياس، ولوحات ألوان آمنة لعمى الألوان، وبنية الوسيلة التوضيحية، وسلامة الصور، وملاحظات وضع الألوان. يفرض صرامة الأشكال قبل الإرسال."
 description_zh: "定稿 PNAS 的图表呈现：按约 9、11.4、18 厘米栏宽设计，保证最小字号可读，展示原始数据点和 n 及误差棒定义，提供比例尺，使用色盲友好配色，并核对图例结构与图像完整性。"
 examples_zh:
   - "帮我按 PNAS 的栏宽和字体要求检查所有图表的可读性"
   - "我的 PNAS 柱状图没画数据点和误差棒定义，帮我改成符合规范的图"
+examples_ar:
+  - "استخدم أشكال PNAS لهذه المهمة"
+  - "ساعدني في تطبيق أشكال PNAS على مشروعي الحالي"
 ---
 
 # Display Items (pnas-figures)

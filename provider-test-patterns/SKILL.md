@@ -1,5 +1,6 @@
 ---
 name: provider-test-patterns
+name_ar: "أنماط اختبار مزوّد Terraform"
 description: >-
   Terraform provider acceptance test patterns using terraform-plugin-testing
   with the Plugin Framework. Covers test structure, TestCase/TestStep fields,
@@ -17,6 +18,7 @@ license: MPL-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - provider
   - test
@@ -25,11 +27,15 @@ examples:
   - Use provider test patterns for this task
   - Help me apply provider test patterns to my current project
 name_zh: "Terraform Provider 验收测试"
+description_ar: "أنماط اختبارات قبول مزوّد Terraform باستخدام terraform-plugin-testing مع Plugin Framework. تغطي بنية الاختبار، وحقول TestCase/TestStep، وConfigStateChecks مع تطبيقات statecheck.StateCheck المخصصة، وفحوص الخطة، وCompareValue للتوكيدات عبر الخطوات، ومساعدات التكوين، واختبار الاستيراد عبر ImportStateKind، والمسّاحات، وأنماط السيناريوهات (أساسي، تحديث، اختفاء، تحقق، انحدار)، واختبار الموارد العابرة مع حزمة echoprovider. يُستخدم عند كتابة أو مراجعة أو تصحيح أخطاء اختبارات قبول المزوّد، بما في ذلك الأسئلة حول statecheck وplancheck وTestCheckFunc وCheckDestroy وExpectError والتحقق من حالة الاستيراد والموارد العابرة أو كيفية هيكلة ملفات الاختبار."
 description_zh: >-
   介绍基于 terraform-plugin-testing 和 Plugin Framework 的 Terraform provider 验收测试写法，包括 TestCase/TestStep 结构、状态与计划检查、导入测试、sweeper 清理以及临时资源测试模式。
 examples_zh:
   - "帮我给这个资源补验收测试，用 ConfigStateChecks 校验状态并加一个导入测试"
   - "provider 测试里的 ExpectError 和 CheckDestroy 该怎么写"
+examples_ar:
+  - "استخدم أنماط اختبار مزوّد Terraform لهذه المهمة"
+  - "ساعدني في تطبيق أنماط اختبار مزوّد Terraform على مشروعي الحالي"
 ---
 
 # Provider Acceptance Test Patterns

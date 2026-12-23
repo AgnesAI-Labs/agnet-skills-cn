@@ -1,5 +1,6 @@
 ---
 name: "cps-transparency-and-data"
+name_ar: "شفافية وبيانات CPS"
 description: >-
   Use when preparing the replication and transparency materials for a Comparative Political Studies (CPS) manuscript. Quantitative papers cannot be finally accepted until replication materials are deposited at the CPS Dataverse; a data availability statement is required. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - transparency
@@ -16,10 +18,14 @@ examples:
   - Use cps transparency and data for this task
   - Help me apply cps transparency and data to my current project
 name_zh: "《Comparative Political Studies》数据透明与复现"
+description_ar: "استخدمه عند تجهيز مواد التكرار والشفافية لمخطوطة Comparative Political Studies (CPS). لا يمكن قبول الأوراق الكمية نهائياً حتى تُودع مواد التكرار في CPS Dataverse؛ وبيان توافر البيانات مطلوب. يجهز الحزمة؛ ولا يعفي من المتطلبات."
 description_zh: "为 CPS 稿件准备复现与透明度材料：定量论文须把数据、代码、日志存入哈佛 Dataverse 的 CPS 专区才能获最终录用，每篇论文还要写数据可用性声明，质性证据也按 DA-RT 标准透明。"
 examples_zh:
   - "帮我为 CPS 论文整理要存进 CPS Dataverse 的复现包"
   - "CPS 要求的数据可用性声明怎么写，质性材料的透明度怎么做？"
+examples_ar:
+  - "استخدم شفافية وبيانات CPS لهذه المهمة"
+  - "ساعدني في تطبيق شفافية وبيانات CPS على مشروعي الحالي"
 ---
 
 # Transparency & Data (cps-transparency-and-data)

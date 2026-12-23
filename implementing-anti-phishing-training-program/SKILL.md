@@ -1,5 +1,6 @@
 ---
 name: "implementing-anti-phishing-training-program"
+name_ar: "برنامج التوعية ضد التصيد"
 description: >-
   Guides designing, deploying, and measuring an anti-phishing security awareness program - baseline phishing simulations, interactive training modules, just-in-time learning, and metric tracking - using platforms like KnowBe4, Proofpoint Security Awareness, or Cofense. Use when building or maturing a phishing awareness program, establishing training controls for compliance, or measuring phishing susceptibility and reporting rates over time.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - anti
   - phishing
@@ -17,10 +19,14 @@ examples:
   - Use implementing anti phishing training program for this task
   - Help me apply implementing anti phishing training program to my current project
 name_zh: "反钓鱼安全意识培训项目"
+description_ar: "يرشد إلى تصميم برنامج توعية أمنية ضد التصيد ونشره وقياسه - محاكاة تصيد أساسية ووحدات تدريب تفاعلية وتعلم في اللحظة المناسبة وتتبع المقاييس - باستخدام منصات مثل KnowBe4 أو Proofpoint Security Awareness أو Cofense. استخدمه عند بناء أو تطوير برنامج توعية بالتصيد، أو إنشاء عناصر تحكم تدريبية للامتثال، أو قياس قابلية التصيد ومعدلات الإبلاغ عبر الزمن."
 description_zh: "设计、实施并衡量反钓鱼安全意识培训项目，包括基线钓鱼模拟、互动培训模块、即时学习与指标跟踪，可使用 KnowBe4、Proofpoint Security Awareness 或 Cofense 等平台。"
 examples_zh:
   - "用 KnowBe4 设计一套季度钓鱼模拟和培训计划，并给出点击率、上报率等度量指标"
   - "制定新员工入职反钓鱼培训方案，包含模拟邮件模板和即时学习内容"
+examples_ar:
+  - "استخدم برنامج التوعية ضد التصيد لهذه المهمة"
+  - "ساعدني في تطبيق برنامج التوعية ضد التصيد على مشروعي الحالي"
 ---
 # Implementing Anti-Phishing Training Program
 

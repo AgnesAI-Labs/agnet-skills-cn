@@ -1,5 +1,6 @@
 ---
 name: "dac-reproducibility"
+name_ar: "قابلية تكرار DAC"
 description: >-
   Use when building the reproducibility story for an ACM/IEEE Design Automation Conference (DAC) Research Manuscript, covering pinned EDA benchmark suites and versions (ISPD, EPFL, ISCAS/ITC, TAU, CircuitNet), open-source flow provenance (OpenROAD, ABC, Yosys), PDK/library and tool-version disclosure, seed/variance reporting for stochastic and ML flows, and the anonymized-then-public repository path — absent a formal DAC artifact-badging track.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use dac reproducibility for this task
   - Help me apply dac reproducibility to my current project
 name_zh: "DAC 可复现性"
+description_ar: "استخدمه عند بناء قصة قابلية التكرار لمخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC)، ويغطي مجموعات معايير EDA وإصداراتها المثبتة (ISPD، EPFL، ISCAS/ITC، TAU، CircuitNet)، ومصدر تدفقات المصادر المفتوحة (OpenROAD، ABC، Yosys)، والإفصاح عن PDK/المكتبة/إصدار الأداة، والإبلاغ عن البذور/التباين للتدفقات العشوائية وML، ومسار المستودع المجهول ثم العام — في غياب مسار شارات مخرجات رسمي في DAC."
 description_zh: "建立 DAC Research Manuscript 的可复现性依据：固定 EDA 基准套件及版本、披露开源流程来源（OpenROAD、ABC、Yosys）、明确 PDK/库和工具版本，报告随机及 ML 流程的种子与方差，并规划先匿名后公开的仓库路径。DAC 无正式 artifact 徽章评审，可复现性决定 QoR 数字是否可信。"
 examples_zh:
   - "帮我为 DAC 论文补上基准套件版本、OpenROAD 流程和工具版本的披露"
   - "我的 ML 布线实验有随机性，DAC 审稿人要看种子和方差该怎么报告？"
+examples_ar:
+  - "استخدم قابلية تكرار DAC لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار DAC على مشروعي الحالي"
 ---
 
 # DAC Reproducibility

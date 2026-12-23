@@ -1,5 +1,6 @@
 ---
 name: "ppopp-experiments"
+name_ar: "تجارب أوراق PPoPP"
 description: >-
   Use when designing or auditing a PPoPP paper's evaluation, covering the twin bar of concurrency correctness and measured scalability — speedup curves, strong vs weak scaling, core/thread sweeps, NUMA and GPU effects, contention microbenchmarks plus real workloads, variance and measurement hygiene, and honest strong baselines.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use ppopp experiments for this task
   - Help me apply ppopp experiments to my current project
 name_zh: "PPoPP 实验设计"
+description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة PPoPP، ويغطي المعيارين المزدوجين لصحة التزامن وقابلية التوسّع المقيسة: منحنيات التسريع، والتوسّع القوي مقابل الضعيف، ومسوح النوى/الخيوط، وتأثيرات NUMA وGPU، وقياسات دقيقة للتنافس مع أحمال عمل حقيقية، والتباين ونظافة القياس، وخطوط أساس قوية صادقة."
 description_zh: "设计或审查 PPoPP 论文的评估，同时满足并发正确性与可测扩展性两条门槛：加速曲线、强扩展与弱扩展、核心与线程扫描、NUMA 和 GPU 影响、竞争微基准加真实负载、方差与测量规范，以及诚实的强基线。"
 examples_zh:
   - "帮我按 PPoPP 要求设计加速比曲线和核心扫描实验，并检查基线"
   - "PPoPP 审稿人质疑方差太大，帮我审查测量方法和预热设置"
+examples_ar:
+  - "استخدم تجارب أوراق PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق تجارب أوراق PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Experiments

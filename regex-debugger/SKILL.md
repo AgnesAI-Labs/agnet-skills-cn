@@ -1,5 +1,6 @@
 ---
 name: regex-debugger
+name_ar: "مصحح التعبيرات النمطية"
 description: >-
   Debug regex patterns with visual breakdowns, plain English explanations, test
   case generation, and flavor conversion. Use when user needs help with regular
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - regex
   - debugger
@@ -17,11 +19,15 @@ examples:
   - Use regex debugger for this task
   - Help me apply regex debugger to my current project
 name_zh: "正则表达式调试"
+description_ar: "صحّح أنماط التعبيرات النمطية (regex) بتفكيك مرئي وشروح بلغة بسيطة وتوليد حالات اختبار وتحويل النكهات. استخدمه عندما يحتاج المستخدم مساعدة في التعبيرات النمطية أو مطابقة الأنماط."
 description_zh: >-
   调试正则表达式，提供结构可视化拆解、通俗解释、测试用例生成以及不同语言方言之间的转换，帮助定位匹配失败的原因并给出改进建议。
 examples_zh:
   - "帮我看看这个正则为什么匹配不到带空格的中文邮箱"
   - "把这个 Python 正则转换成 JavaScript 版本并生成测试用例"
+examples_ar:
+  - "استخدم مصحح التعبيرات النمطية لهذه المهمة"
+  - "ساعدني في تطبيق مصحح التعبيرات النمطية على مشروعي الحالي"
 ---
 
 # Regex Visual Debugger

@@ -1,5 +1,6 @@
 ---
 name: "performing-post-quantum-cryptography-migration"
+name_ar: "الانتقال إلى التشفير ما بعد الكمي"
 description: >-
   'Assesses organizational readiness for post-quantum cryptography migration per NIST FIPS 203/204/205 standards. Performs cryptographic inventory scanning to identify quantum-vulnerable algorithms (RSA, ECDH, ECDSA), evaluates hybrid TLS configurations with X25519MLKEM768, and validates CRYSTALS-Kyber (ML-KEM) and CRYSTALS-Dilithium (ML-DSA) readiness. Implements crypto-agility assessment using oqs-provider for OpenSSL. Use when planning or executing the transition from classical to post-quantum cryptographic algorithms across enterprise infrastructure. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - post
   - quantum
@@ -17,10 +19,14 @@ examples:
   - Use performing post quantum cryptography migration for this task
   - Help me apply performing post quantum cryptography migration to my current project
 name_zh: "后量子密码迁移准备度评估"
+description_ar: "يقيّم جاهزية المؤسسة للانتقال إلى التشفير ما بعد الكمي وفق معايير NIST FIPS 203/204/205. ينفّذ فحص جرد تشفيري لتحديد الخوارزميات المعرّضة للكم (RSA، ECDH، ECDSA)، ويقيّم إعدادات TLS الهجينة مع X25519MLKEM768، ويتحقق من جاهزية CRYSTALS-Kyber (ML-KEM) وCRYSTALS-Dilithium (ML-DSA). ينفّذ تقييم مرونة التشفير باستخدام oqs-provider لـ OpenSSL. استخدمه عند تخطيط أو تنفيذ الانتقال من الخوارزميات التشفيرية الكلاسيكية إلى ما بعد الكمية عبر بنية المؤسسة."
 description_zh: "按 NIST FIPS 203/204/205 评估组织的后量子密码迁移准备度，盘点 RSA、ECDH、ECDSA 等量子脆弱算法，评估 X25519MLKEM768 混合 TLS、ML-KEM 与 ML-DSA 支持情况，并用 oqs-provider 做密码敏捷性测试。"
 examples_zh:
   - "盘点我们基础设施里还在用 RSA 和 ECDSA 的地方，规划向后量子密码的迁移"
   - "测试一下我们的 OpenSSL 支不支持 X25519MLKEM768 和 ML-KEM 混合 TLS"
+examples_ar:
+  - "استخدم الانتقال إلى التشفير ما بعد الكمي لهذه المهمة"
+  - "ساعدني في تطبيق الانتقال إلى التشفير ما بعد الكمي على مشروعي الحالي"
 ---
 
 # Performing Post-Quantum Cryptography Migration

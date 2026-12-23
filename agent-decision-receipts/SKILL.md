@@ -1,5 +1,6 @@
 ---
 name: agent-decision-receipts
+name_ar: "إيصالات قرارات الوكيل"
 description: >-
   Use when an autonomous agent takes a side-effecting action (deploy, delete,
   pay, grant access) that may need proving later, or for EU AI Act Art. 12
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - agent
   - decision
@@ -19,11 +21,15 @@ examples:
   - Use agent decision receipts for this task
   - Help me apply agent decision receipts to my current project
 name_zh: "Agent 决策存证"
+description_ar: "يُستخدم عندما يتخذ وكيل مستقل إجراءً ذا أثر جانبي (نشر، حذف، دفع، منح وصول) قد يحتاج إلى إثبات لاحقًا، أو لسجلات المادة 12 من قانون الذكاء الاصطناعي الأوروبي (EU AI Act). يبني إيصالًا موقّعًا مقاومًا للتلاعب باستخدام build_action_manifest.py ويتحقق منه."
 description_zh: >-
   当自主智能体执行部署、删除、付款、授权等会产生副作用的操作时，生成防篡改的签名凭证并在事后独立验证，也适用于欧盟 AI 法案第 12 条的记录留存要求。凭证记录操作者、内容和依据策略。
 examples_zh:
   - "给这次生产环境部署生成一份可事后验证的决策凭证"
   - "检查上周删除数据库的那次智能体操作凭证是否被篡改"
+examples_ar:
+  - "استخدم إيصالات قرارات الوكيل لهذه المهمة"
+  - "ساعدني في تطبيق إيصالات قرارات الوكيل على مشروعي الحالي"
 ---
 
 # Agent Decision Receipts

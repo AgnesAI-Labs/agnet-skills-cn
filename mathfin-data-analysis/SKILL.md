@@ -1,5 +1,6 @@
 ---
 name: "mathfin-data-analysis"
+name_ar: "التحليل العددي للتمويل الرياضي"
 description: >-
   Use when designing or auditing the numerical-experiments part of a Mathematical Finance (Wiley) manuscript — at this theory-first venue that means illustrative computation that SUPPORTS a proof (convergence, error bounds, qualitative behavior), never empirical data analysis. Keeps numerics rigorous, reproducible, and subordinate to the theorems.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - data
@@ -16,10 +18,14 @@ examples:
   - Use mathfin data analysis for this task
   - Help me apply mathfin data analysis to my current project
 name_zh: "《Mathematical Finance》数值实验"
+description_ar: "استخدمه عند تصميم أو تدقيق جزء التجارب العددية في مخطوطة Mathematical Finance (Wiley) — في هذه المنصة النظرية أولاً يعني ذلك حسابًا توضيحيًا يدعم برهانًا (التقارب، حدود الخطأ، السلوك النوعي)، وليس تحليل بيانات تجريبيًا أبدًا. يحافظ على صرامة الحسابات العددية وقابليتها للتكرار وخضوعها للنظريات."
 description_zh: "设计或审计数理金融稿件的数值实验部分：该刊以理论为先，数值计算只能用于支撑证明，如收敛性、误差界和定性行为，而非实证数据分析；帮助保持数值严谨、可复现并从属于定理。"
 examples_zh:
   - "帮我给这篇数理金融论文的收敛性数值实验设计设置和误差指标"
   - "审稿人说我的数值部分像实证金融，帮我改成支撑定理的展示"
+examples_ar:
+  - "استخدم التحليل العددي للتمويل الرياضي لهذه المهمة"
+  - "ساعدني في تطبيق التحليل العددي للتمويل الرياضي على مشروعي الحالي"
 ---
 
 # Numerical Experiments (mathfin-data-analysis)

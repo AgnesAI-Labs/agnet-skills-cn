@@ -1,17 +1,23 @@
 ---
 name: gtm-0-to-1-launch
+name_ar: "إطلاق منتج من الصفر"
 name_zh: "产品 0 到 1 发布"
+description_ar: "أطلق منتجات جديدة من الفكرة إلى أول العملاء. استخدمه عند إطلاق منتجات، أو العثور على المتبنين الأوائل، أو بناء كتيبات أسبوع الإطلاق، أو تشخيص توقف التبني، أو تعلّم أن التغطية الصحفية لا تساوي النمو. يتضمن التشخيص ثلاثي الطبقات ودورة التجريب لمدة أسبوعين والإطلاق الذي حقق 50K ظهور و12 تسجيلًا."
 description: Launch new products from idea to first customers. Use when launching products, finding early adopters, building launch week playbooks, diagnosing why adoption stalls, or learning that press coverage does not equal growth. Includes the three-layer diagnosis, the 2-week experiment cycle, and the launch that got 50K impressions and 12 signups.
 description_zh: "把新产品从想法带到首批客户：找早期采用者、建发布周 playbook、诊断采用停滞的原因，三层诊断法与两周实验循环。目标不是头条曝光，而是 10 个离不开你的客户。发布新产品时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Plan our launch week playbook"
   - "Why did signups stall after the press?"
 examples_zh:
   - "规划一下我们的发布周打法"
   - "报道之后注册怎么就停滞了？"
+examples_ar:
+  - "خطّط كتيب أسبوع الإطلاق لدينا"
+  - "لماذا توقف التسجيل بعد التغطية الصحفية؟"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

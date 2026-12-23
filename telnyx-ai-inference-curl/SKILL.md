@@ -1,5 +1,6 @@
 ---
 name: "telnyx-ai-inference-curl"
+name_ar: "استدلال الذكاء الاصطناعي — REST API (curl)"
 description: >-
   Access Telnyx LLM inference APIs, embeddings, and AI analytics for call insights and summaries. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -17,10 +19,14 @@ examples:
   - Use telnyx ai inference curl for this task
   - Help me apply telnyx ai inference curl to my current project
 name_zh: "Telnyx AI 推理与通话洞察（cURL）"
+description_ar: "الوصول إلى واجهات استدلال LLM من Telnyx والتضمينات وتحليلات الذكاء الاصطناعي لرؤى المكالمات وملخصاتها. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx 的 LLM 推理与嵌入接口，并访问 AI 分析能力生成通话洞察和摘要。"
 examples_zh:
   - "用 curl 调 Telnyx 的 LLM 推理接口生成一段摘要"
   - "用 curl 获取某通电话的 AI 洞察结果"
+examples_ar:
+  - "استخدم استدلال الذكاء الاصطناعي — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق استدلال الذكاء الاصطناعي — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

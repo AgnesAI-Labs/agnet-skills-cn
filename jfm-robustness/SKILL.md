@@ -1,5 +1,6 @@
 ---
 name: "jfm-robustness"
+name_ar: "المتانة — JFM"
 description: >-
   Use when results may be sensitive to liquidity-measure choice, sample filters, microstructure noise, or inference for a Journal of Financial Markets (JFM) manuscript. Builds the design-based robustness ledger; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use jfm robustness for this task
   - Help me apply jfm robustness to my current project
 name_zh: "《Journal of Financial Markets》稳健性检验"
+description_ar: "استخدمها عندما قد تكون النتائج حساسة لاختيار مقياس السيولة أو فلاتر العينة أو ضوضاء البنية الدقيقة أو الاستدلال في مخطوطة Journal of Financial Markets (JFM). تبني سجل المتانة المبني على التصميم؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "针对《Journal of Financial Markets》（JFM）结果可能随流动性指标、样本筛选、微观结构噪声或推断方式变化的问题，建立按威胁逐一对应的稳健性台账，而不是堆一墙无关的检验。"
 examples_zh:
   - "帮我做一份 JFM 的稳健性台账，每个检验对应一个具体威胁"
   - "我的面板用了普通 OLS 标准误，微观结构噪声和自相关该怎么处理？"
+examples_ar:
+  - "استخدم المتانة — JFM لهذه المهمة"
+  - "ساعدني في تطبيق المتانة — JFM على مشروعي الحالي"
 ---
 
 # Robustness Strategy (jfm-robustness)

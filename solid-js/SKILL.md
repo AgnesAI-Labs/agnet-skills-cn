@@ -1,5 +1,6 @@
 ---
 name: solid-js
+name_ar: "SolidJS"
 description: >-
   SolidJS — fine-grained reactive UI library without a virtual DOM. Use when
   building high-performance UIs, choosing a React alternative with better
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - solidjs
   - reactive
@@ -22,11 +24,15 @@ examples:
   - Use solid js for this task
   - Help me apply solid js to my current project
 name_zh: "SolidJS 响应式前端"
+description_ar: "SolidJS — مكتبة واجهات تفاعلية دقيقة الحبيبات بلا DOM افتراضي. استخدمها عند بناء واجهات عالية الأداء، أو اختيار بديل لـ React بأساسيات تفاعل أفضل، أو استخدام SolidStart لتطبيقات متكاملة مع SSR ودوال الخادم. تغطي الإشارات والتأثيرات والذاكرات والمخازن وأنماط الترحيل من React."
 description_zh: >-
   SolidJS 是无虚拟 DOM 的细粒度响应式 UI 库，将 JSX 编译为真实 DOM 操作，涵盖 signals、effects、memos、stores 以及带 SSR 的 SolidStart 全栈开发。
 examples_zh:
   - "帮我把这个 React 组件迁移成 SolidJS，改用 signals"
   - "用 SolidStart 搭一个带 SSR 和路由的全栈应用"
+examples_ar:
+  - "استخدم SolidJS لهذه المهمة"
+  - "ساعدني في تطبيق SolidJS على مشروعي الحالي"
 ---
 
 # SolidJS

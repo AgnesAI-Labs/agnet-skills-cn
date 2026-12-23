@@ -1,5 +1,6 @@
 ---
 name: mongoose
+name_ar: "Mongoose"
 description: >-
   Mongoose is an object modeling library (ODM) for MongoDB in Node.js: schemas
   declare fields, validation, and defaults, and models built from them run typed
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - mongodb
   - odm
@@ -23,11 +25,15 @@ examples:
   - Use mongoose for this task
   - Help me apply mongoose to my current project
 name_zh: "Mongoose ODM"
+description_ar: "Mongoose مكتبة نمذجة كائنات (ODM) لـ MongoDB في Node.js: تعلن المخططات الحقول والتحقق والافتراضات، والنماذج المبنية منها تشغّل استعلامات منوعة ومشغّلات وسيطة وتعبئة مراجع ومعاملات. استخدمه عندما يطلب المستخدم تعريف مخطط أو نموذج Mongoose، أو التحقق من مستندات MongoDB، أو إضافة مشغّلات pre/post، أو تعبئة المراجع، أو تشغيل معاملة، أو كتابة أنواع النماذج في TypeScript، أو ترحيل الكود إلى Mongoose 9."
 description_zh: >-
   Node.js 中用于 MongoDB 的对象建模库，通过 Schema 声明字段、校验、默认值和中间件钩子，支持带类型的查询、关联填充、事务以及 TypeScript 类型推导，并覆盖 Mongoose 9 升级改动。
 examples_zh:
   - "给这个 Node.js 项目定义 Post 模型，关联用户并查询最新五篇文章带作者名"
   - "升级到 Mongoose 9 后保存报错 next is not a function，帮我修中间件写法"
+examples_ar:
+  - "استخدم Mongoose لهذه المهمة"
+  - "ساعدني في تطبيق Mongoose على مشروعي الحالي"
 ---
 
 # Mongoose — MongoDB ODM for Node.js

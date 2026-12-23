@@ -1,5 +1,6 @@
 ---
 name: "cav-camera-ready"
+name_ar: "نسخة CAV النهائية"
 description: >-
   Use when preparing an accepted CAV (Computer Aided Verification) paper for its Springer LNCS open-access camera-ready, covering de-anonymization for Regular Papers (the double-blind category), the LNCS llncs template and Springer metadata (ORCID, author order, running heads), the copyright/open-access forms, integrating reviewer-required changes without scope creep, permanentizing artifact links, and the AEC badge handoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use cav camera ready for this task
   - Help me apply cav camera ready to my current project
 name_zh: "CAV 最终版准备"
+description_ar: "تُستخدم عند تجهيز ورقة CAV (Computer Aided Verification) المقبولة لنسخة camera-ready مفتوحة الوصول من Springer LNCS، بما يغطي إزالة التعمية عن Regular Papers (فئة التعمية المزدوجة)، وقالب LNCS llncs وبيانات Springer الوصفية (ORCID، ترتيب المؤلفين، running heads)، ونماذج حقوق النشر/الوصول المفتوح، ودمج التغييرات التي طلبها المراجعون دون توسع في النطاق، وتثبيت روابط المخرجات، وتسليم شارة AEC."
 description_zh: "准备 CAV 录用论文的 Springer LNCS 开放获取最终版，涵盖 Regular Paper 去匿名、LNCS 模板与 Springer 元数据（ORCID、作者顺序、页眉）、版权与开放获取表单、落实审稿要求、固化 artifact 链接和 AEC 徽章交接。"
 examples_zh:
   - "CAV 论文录用了，帮我按 LNCS 模板准备 camera-ready 和 Springer 元数据"
   - "CAV 终版要处理版权、开放获取表单和 artifact 徽章交接，怎么做？"
+examples_ar:
+  - "استخدم نسخة CAV النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة CAV النهائية على مشروعي الحالي"
 ---
 
 # CAV Camera Ready

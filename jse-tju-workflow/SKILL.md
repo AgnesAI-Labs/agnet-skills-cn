@@ -1,5 +1,6 @@
 ---
 name: "jse-tju-workflow"
+name_ar: "سير العمل في JSE-TJU"
 description: >-
   Use when a manuscript is being planned, drafted, revised, or prepared for submission to 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), especially when the author needs to identify the paper’s systems-engineering strand, diagnose the current lifecycle stage, and choose the next jse-tju skill without confusing this journal with Systems Engineering Theory and Practice or a purely mathematical management-science venue.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -16,10 +18,14 @@ examples:
   - Use jse tju workflow for this task
   - Help me apply jse tju workflow to my current project
 name_zh: "《系统工程学报》全流程路由"
+description_ar: "استخدم هذه المهارة عندما يجري تخطيط مخطوطة أو صياغتها أو مراجعتها أو إعدادها للتقديم إلى مجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، لا سيما عندما يحتاج المؤلف إلى تحديد الخيط الهندسي-النظمي للورقة، وتشخيص مرحلة دورة الحياة الحالية، واختيار مهارة jse-tju التالية دون الخلط بين هذه المجلة وSystems Engineering Theory and Practice أو منصة علوم إدارة رياضية محضة."
 description_zh: "《系统工程学报》投稿的流程路由：先判断稿件属于系统理论与复杂系统、优化运筹、预测、实证等哪条研究主线及当前阶段，再指向下一个 jse-tju 子技能，避免机械跑完所有技能。"
 examples_zh:
   - "刚开始写《系统工程学报》论文，帮我判断研究主线和下一步该用哪个技能"
   - "我的初稿写完了，帮我定位是哪种系统研究、该进入哪个环节"
+examples_ar:
+  - "استخدم سير العمل في JSE-TJU لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》全流程路由（jse-tju-workflow）

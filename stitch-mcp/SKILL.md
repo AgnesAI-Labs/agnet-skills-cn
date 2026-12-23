@@ -1,5 +1,6 @@
 ---
 name: stitch-mcp
+name_ar: "Stitch MCP"
 description: >-
   Connects a coding agent to Google Stitch through the stitch-mcp CLI and MCP
   proxy, so the agent can read a screen's HTML and screenshot and rebuild it in
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - stitch
   - mcp
@@ -26,11 +28,15 @@ examples:
   - Use stitch mcp for this task
   - Help me apply stitch mcp to my current project
 name_zh: "Stitch MCP 设计转代码"
+description_ar: "يربط وكيل البرمجة بـ Google Stitch عبر stitch-mcp CLI ووكيل MCP، ليتمكن الوكيل من قراءة HTML الشاشة ولقطتها وإعادة بنائها بإطار المشروع نفسه. استخدمه عندما يقول المستخدم \"نفّذ شاشة Stitch هذه\" أو \"اربط Stitch بـ Claude Code / Cursor / Codex\" أو \"أضف خادم Stitch MCP\" أو \"حوّل مشروع Stitch الخاص بي إلى موقع\" أو \"اعرض شاشات Stitch محليًا\"، أو عندما تفشل أدوات Stitch بأخطاء مصادقة أو صلاحيات. يغطي الاختيار بين مفتاح API أو OAuth، والوكيل أو HTTP المباشر، وتهيئة كل عميل، والأعلام غير التفاعلية التي يمكن للوكيل تشغيلها، ومدخلات الأدوات ومخرجاتها، وكيفية تشخيص إعداد معطّل."
 description_zh: >-
   通过 stitch-mcp 命令行和 MCP 代理把编码智能体连接到 Google Stitch，让智能体读取界面 HTML 与截图并在项目所用框架中还原实现，也支持配置认证方式、注册到 Claude Code 或 Cursor 以及本地预览和导出。
 examples_zh:
   - "把这个 Google Stitch 界面在现有的 Next.js 项目里实现出来"
   - "帮我把 Stitch MCP 服务器注册到 Claude Code，并排查认证报错"
+examples_ar:
+  - "استخدم Stitch MCP لهذه المهمة"
+  - "ساعدني في تطبيق Stitch MCP على مشروعي الحالي"
 ---
 
 # Stitch MCP

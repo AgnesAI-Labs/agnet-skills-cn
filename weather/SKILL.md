@@ -12,10 +12,17 @@ description_zh: >-
 category: lifestyle
 category_name: Life Services
 category_name_zh: 生活服务
+description_ar: "الطقس الحالي والتوقعات قصيرة المدى لمكان يذكره المستخدم، لتخطيط الملابس والسفر. يسأل عندما يكون المكان ناقصًا أو غامضًا، ويوضّح عندما لا يمكن قراءة البيانات المباشرة، ولا يختلق القراءات أبدًا. ليس لإحصاءات المناخ التاريخية أو إرسال الرحلات الجوية أو العمليات البحرية أو قرارات الطوارئ."
+name_ar: "الطقس والسفر"
+category_name_ar: "خدمات الحياة"
 examples_zh:
   - 上海今天天气怎么样，要带伞吗
   - 明天去杭州，穿什么合适
   - 这周末适合户外活动吗
+examples_ar:
+  - "ما طقس شنغهاي اليوم، وهل أحتاج مظلة؟"
+  - "ماذا أرتدي في هانغتشو غدًا؟"
+  - "هل عطلة نهاية الأسبوع هذه مناسبة للأنشطة الخارجية؟"
 examples:
   - What is the weather in Shanghai today, do I need an umbrella
   - What should I wear in Hangzhou tomorrow

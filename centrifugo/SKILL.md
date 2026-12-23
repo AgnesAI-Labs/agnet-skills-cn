@@ -1,5 +1,6 @@
 ---
 name: centrifugo
+name_ar: "Centrifugo"
 description: >-
   Centrifugo is a self-hosted real-time messaging server: your backend publishes
   over an HTTP or gRPC API and browsers or mobile apps receive messages over
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - websocket
   - realtime
@@ -22,11 +24,15 @@ examples:
   - Use centrifugo for this task
   - Help me apply centrifugo to my current project
 name_zh: "Centrifugo 实时消息服务器"
+description_ar: "Centrifugo خادم مراسلة فورية مستضاف ذاتيًا: ينشر خلفيتك عبر HTTP أو gRPC API وتستقبل المتصفحات أو تطبيقات الجوال الرسائل عبر WebSocket أو SSE أو بث HTTP. تُستخدم عندما يريد المستخدم دردشة أو إشعارات مباشرة أو حضور («who is online») أو سجل رسائل مع استعادة أو أي pub/sub عبر WebSocket دون كتابة خادم مآخذ."
 description_zh: >-
   自托管实时消息服务器，后端通过 HTTP 或 gRPC API 发布消息，客户端经 WebSocket、SSE 或 HTTP 流接收，支持聊天、在线状态、消息历史和断线恢复。
 examples_zh:
   - "帮我在本地部署 Centrifugo 并用它实现订单状态实时推送"
   - "用 Centrifugo 做一个带在线成员列表和消息历史的聊天室"
+examples_ar:
+  - "استخدم Centrifugo لهذه المهمة"
+  - "ساعدني في تطبيق Centrifugo على مشروعي الحالي"
 ---
 
 # Centrifugo — Scalable Real-Time Messaging Server

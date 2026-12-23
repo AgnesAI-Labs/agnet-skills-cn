@@ -1,5 +1,6 @@
 ---
 name: "arpsych-proposal-and-commissioning"
+name_ar: "المقترح والتكليف في ARPsych"
 description: >-
   Use when getting a topic in front of the Annual Review of Psychology (ARPsych) Editorial Committee, suggesting a topic/author, or shaping an accepted invitation into an agreed scope. Handles the commissioning relationship; it does not test topic maturity (arpsych-topic-selection) or read the literature (arpsych-literature-synthesis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - proposal
@@ -16,10 +18,14 @@ examples:
   - Use arpsych proposal and commissioning for this task
   - Help me apply arpsych proposal and commissioning to my current project
 name_zh: "《Annual Review of Psychology》选题邀约"
+description_ar: "يُستخدم عند عرض موضوع على اللجنة التحريرية في Annual Review of Psychology (ARPsych) أو اقتراح موضوع/مؤلف أو تشكيل دعوة مقبولة إلى نطاق متفق عليه. يتعامل مع علاقة التكليف؛ ولا يختبر نضج الموضوع (arpsych-topic-selection) أو يقرأ الأدبيات (arpsych-literature-synthesis)."
 description_zh: "把综述选题提交给《Annual Review of Psychology》编辑委员会、推荐选题或作者，或把已收到的约稿邀请落成明确的范围与分工；该刊采用约稿制、不接受自由投稿，需理解其邀约流程并提前确定合作阵容。"
 examples_zh:
   - "我想向心理学年度评论的编辑委员会建议一个综述选题，该怎么提案？"
   - "收到 Annual Review of Psychology 的约稿邀请，怎么跟编辑敲定范围、篇幅和交稿时间？"
+examples_ar:
+  - "استخدم المقترح والتكليف في ARPsych لهذه المهمة"
+  - "ساعدني في تطبيق المقترح والتكليف في ARPsych على مشروعي الحالي"
 ---
 
 # Proposal & Commissioning — Getting Invited (arpsych-proposal-and-commissioning)

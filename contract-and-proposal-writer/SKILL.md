@@ -1,5 +1,6 @@
 ---
 name: contract-and-proposal-writer
+name_ar: "كاتب العقود والعروض"
 description: >-
   Use when drafting a freelance contract, proposal, SOW, NDA or MSA for US, EU,
   UK or DACH jurisdictions. Writes structured Markdown with docx conversion
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - contract
   - and
@@ -19,11 +21,15 @@ examples:
   - Use contract and proposal writer for this task
   - Help me apply contract and proposal writer to my current project
 name_zh: "合同与方案撰写"
+description_ar: "استخدمه عند صياغة عقد مستقل أو عرض أو SOW أو NDA أو MSA لولايات القضاء في الولايات المتحدة أو الاتحاد الأوروبي أو المملكة المتحدة أو DACH. يكتب Markdown منظماً مع خطوات تحويل إلى docx؛ وليس مشورة قانونية."
 description_zh: >-
   针对美国、欧盟、英国和 DACH 法域起草自由职业合同、项目提案、SOW、NDA 和 MSA，输出结构化 Markdown 并附带转 DOCX 步骤，不构成法律意见。
 examples_zh:
   - "帮我起草一份面向德国客户的自由职业开发合同"
   - "写一份带交付物清单和时间线的项目 SOW"
+examples_ar:
+  - "استخدم كاتب العقود والعروض لهذه المهمة"
+  - "ساعدني في تطبيق كاتب العقود والعروض على مشروعي الحالي"
 ---
 
 # Contract & Proposal Writer

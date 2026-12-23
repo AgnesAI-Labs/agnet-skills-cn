@@ -1,5 +1,6 @@
 ---
 name: "hri-workflow"
+name_ar: "سير عمل HRI"
 description: >-
   Use to plan an ACM/IEEE HRI campaign backward from the full-paper deadline through the abstract-then-paper two-step, the rebuttal, the program-committee meeting, camera-ready, and the March conference, coordinating the parallel alt.HRI, Late-Breaking Reports, video, and Student Design deadlines.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use hri workflow for this task
   - Help me apply hri workflow to my current project
 name_zh: "ACM/IEEE HRI 项目流程"
+description_ar: "استخدمه لتخطيط حملة ACM/IEEE HRI عكسيًا من موعد الورقة الكاملة عبر خطوتي الملخص ثم الورقة، والرد، واجتماع لجنة البرنامج، والنسخة النهائية، ومؤتمر مارس، مع تنسيق مواعيد alt.HRI وLate-Breaking Reports والفيديو وتصميم الطلاب المتوازية."
 description_zh: "为 ACM/IEEE HRI 投稿做倒排规划：从全文截稿回溯摘要先行的两段式截止、审稿回复、程序委员会、最终版到三月会期，并协调 alt.HRI、Late-Breaking Reports、视频和学生设计等并行截止。"
 examples_zh:
   - "我准备投明年的 HRI，帮我倒排从摘要注册到三月开会的完整时间线"
   - "HRI 的 alt.HRI 和 Late-Breaking Reports 截稿日各是什么时候，怎么和主会投稿协调？"
+examples_ar:
+  - "استخدم سير عمل HRI لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل HRI على مشروعي الحالي"
 ---
 
 # HRI Workflow

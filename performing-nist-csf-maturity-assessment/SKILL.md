@@ -1,5 +1,6 @@
 ---
 name: "performing-nist-csf-maturity-assessment"
+name_ar: "تقييم نضج NIST CSF"
 description: >-
   Conduct a NIST Cybersecurity Framework (CSF) 2.0 maturity assessment across the six core Functions (Govern, Identify, Protect, Detect, Respond, Recover), scoring organizational posture against the four Implementation Tiers (Partial, Risk-Informed, Repeatable, Adaptive) and producing an improvement roadmap. Use when benchmarking an organization's cybersecurity program maturity or preparing a CSF-based gap analysis and remediation plan.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - nist
   - csf
@@ -17,10 +19,14 @@ examples:
   - Use performing nist csf maturity assessment for this task
   - Help me apply performing nist csf maturity assessment to my current project
 name_zh: "NIST CSF 成熟度评估"
+description_ar: "أجرِ تقييم نضج لإطار NIST Cybersecurity Framework (CSF) 2.0 عبر الوظائف الست الأساسية (الحكم، والتحديد، والحماية، والكشف، والاستجابة، والاستعادة)، مع تقييم وضع المؤسسة مقابل مستويات التنفيذ الأربعة (جزئي، ومستنير بالمخاطر، وقابل للتكرار، وتكيفي) وإنتاج خارطة طريق تحسين. استخدمه عند قياس نضج برنامج الأمن السيبراني لمؤسسة أو إعداد تحليل فجوات قائم على CSF وخطة معالجة."
 description_zh: "按 NIST 网络安全框架 2.0 的治理、识别、保护、检测、响应、恢复六个核心功能，结合四个实施层级对组织安全态势打分，输出差距分析与改进路线图。"
 examples_zh:
   - "对照 NIST CSF 2.0 对我们公司做一次成熟度评估并给出改进路线图"
   - "按 Govern、Protect、Detect 等六大功能给现有安全措施打分"
+examples_ar:
+  - "استخدم تقييم نضج NIST CSF لهذه المهمة"
+  - "ساعدني في تطبيق تقييم نضج NIST CSF على مشروعي الحالي"
 ---
 # Performing NIST CSF Maturity Assessment
 

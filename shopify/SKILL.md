@@ -1,5 +1,6 @@
 ---
 name: shopify
+name_ar: "Shopify"
 description: >-
   Build and customize Shopify stores — themes with Liquid, Storefront API,
   custom apps, and headless commerce with Hydrogen. Use when someone asks to
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - shopify
   - ecommerce
@@ -24,11 +26,15 @@ examples:
   - Use shopify for this task
   - Help me apply shopify to my current project
 name_zh: "Shopify 商店开发"
+description_ar: "بناء متاجر Shopify وتخصيصها — القوالب بـ Liquid وStorefront API والتطبيقات المخصصة والتجارة عديمة الرأس مع Hydrogen. استخدمه عندما يطلب أحد «build a Shopify store» أو «Shopify theme» أو «Liquid templates» أو «Shopify API» أو «Shopify app» أو «headless Shopify» أو «Hydrogen storefront» أو «customize Shopify» أو «Shopify product management» أو «e-commerce with Shopify». يغطي قوالب Liquid وتطوير القوالب وStorefront/Admin APIs والتطبيقات المخصصة وامتدادات الدفع وHydrogen (قائم على React وعديم الرأس)."
 description_zh: >-
   构建和定制 Shopify 商店，涵盖 Liquid 主题开发、Storefront API 与 Admin API、自定义应用、结账扩展，以及基于 Hydrogen 的 React 无头电商前端。
 examples_zh:
   - "用 Liquid 开发一个自定义 Shopify 主题的首页和产品页"
   - "用 Hydrogen 搭一个 React 无头 Shopify 店面并接入 Storefront API"
+examples_ar:
+  - "استخدم Shopify لهذه المهمة"
+  - "ساعدني في تطبيق Shopify على مشروعي الحالي"
 ---
 
 # Shopify

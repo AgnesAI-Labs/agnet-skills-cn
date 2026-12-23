@@ -1,5 +1,6 @@
 ---
 name: "implementing-network-policies-for-kubernetes"
+name_ar: "سياسات الشبكة لـ Kubernetes"
 description: >-
   Writes portable upstream Kubernetes NetworkPolicy YAML - default-deny-all, DNS egress, namespace and pod selector rules - that works on any conformant CNI such as Calico or Cilium. Use when segmentation must stay CNI-portable, introducing a default-deny posture, or restricting east-west traffic between pods and namespaces without depending on a vendor CRD. Keywords: NetworkPolicy, default deny, podSelector, namespaceSelector, ingress, egress, CNI portable. Do not use for Calico-specific resources - use implementing-kubernetes-network-policy-with-calico.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - network
   - policies
@@ -16,10 +18,14 @@ examples:
   - Use implementing network policies for kubernetes for this task
   - Help me apply implementing network policies for kubernetes to my current project
 name_zh: "Kubernetes 原生网络策略"
+description_ar: "يكتب YAML الخاص بـ NetworkPolicy القياسي والقابل للنقل في Kubernetes — رفض الكل افتراضيًا، وخروج DNS، وقواعد محددات النطاق والـ Pod — الذي يعمل مع أي CNI ممتثل مثل Calico أو Cilium. يُستخدم عندما يجب أن يبقى التقسيم قابلًا للنقل بين CNI، أو عند إدخال وضع الرفض الافتراضي، أو تقييد الحركة الشرقية-الغربية بين Pods والنطاقات دون الاعتماد على CRD خاص بمورد. كلمات مفتاحية: NetworkPolicy، الرفض الافتراضي، podSelector، namespaceSelector، ingress، egress، قابلية النقل بين CNI. لا يُستخدم للموارد الخاصة بـ Calico — استخدم implementing-kubernetes-network-policy-with-calico."
 description_zh: "编写可移植的上游 Kubernetes NetworkPolicy YAML，包含默认拒绝、放行 DNS 出站、命名空间和 Pod 选择器规则，在 Calico、Cilium 等任意合规 CNI 上都能生效。"
 examples_zh:
   - "写一套 Kubernetes NetworkPolicy，先默认拒绝所有流量，再只放行 DNS 和同命名空间访问"
   - "限制 prod 命名空间的 Pod 只能访问数据库命名空间的 5432 端口，且不依赖厂商 CRD"
+examples_ar:
+  - "استخدم سياسات الشبكة لـ Kubernetes لهذه المهمة"
+  - "ساعدني في تطبيق سياسات الشبكة لـ Kubernetes على مشروعي الحالي"
 ---
 # Implementing Network Policies for Kubernetes
 

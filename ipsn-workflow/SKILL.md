@@ -1,5 +1,6 @@
 ---
 name: "ipsn-workflow"
+name_ar: "سير عمل IPSN"
 description: >-
   Use when planning an IPSN-lineage project timeline from track/venue selection through the CPS-IoT Week deadline, double-blind submission, deployment and hardware logistics, rebuttal, the Best Research Artifact Award, and the dual ACM/IEEE camera-ready — with honest handling of the fact that IPSN merged into SenSys.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use ipsn workflow for this task
   - Help me apply ipsn workflow to my current project
 name_zh: "IPSN 项目流程"
+description_ar: "استخدم عند تخطيط الجدول الزمني لمشروع من سلالة IPSN من اختيار المسار/المنبر عبر موعد CPS-IoT Week، والتقديم المزدوج التعمية، ولوجستيات النشر والعتاد، والرد، وجائزة Best Research Artifact، والنسخة النهائية المزدوجة ACM/IEEE — مع التعامل بصدق مع حقيقة اندماج IPSN في SenSys."
 description_zh: "按 CPS-IoT Week 时间节奏规划 IPSN 脉络项目：从赛道和会议选择、双盲投稿、部署与硬件物流、反驳、最佳研究产物奖到 ACM/IEEE 双出版方最终版，并如实考虑 IPSN 已并入 SenSys 的现状来安排日程。"
 examples_zh:
   - "以 CPS-IoT Week 为节点帮我倒排 IPSN 项目的完整时间线"
   - "IPSN 已经并入 SenSys 了，帮我按 SenSys 的时间节点重排投稿和硬件部署的准备计划"
+examples_ar:
+  - "استخدم سير عمل IPSN لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل IPSN على مشروعي الحالي"
 ---
 
 # IPSN Workflow

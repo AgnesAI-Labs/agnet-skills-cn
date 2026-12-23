@@ -1,5 +1,6 @@
 ---
 name: observability-designer
+name_ar: "مصمم الملاحظة"
 description: >-
   Use when adding metrics, logs and traces to a service, fixing noisy alerts or
   designing dashboards. Designs SLIs with slo_designer.py, tunes alerts with
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - observability
   - designer
@@ -17,11 +19,15 @@ examples:
   - Use observability designer for this task
   - Help me apply observability designer to my current project
 name_zh: "可观测性方案设计"
+description_ar: "استخدمه عند إضافة المقاييس والسجلات والآثار إلى خدمة، أو إصلاح التنبيهات المزعجة، أو تصميم لوحات معلومات. يصمم SLIs بـ slo_designer.py، ويضبط التنبيهات بـ alert_optimizer.py، ويولّد لوحات المعلومات بـ dashboard_generator.py."
 description_zh: >-
   为生产服务设计可观测性方案，生成指标、日志和追踪的仪表板，优化告警噪音，并搭建 SLI 与 SLO 框架。
 examples_zh:
   - "帮我给这个订单服务设计一套 Grafana 仪表板和告警规则。"
   - "我们的告警太吵了，帮我优化一下哪些告警该保留、阈值怎么设。"
+examples_ar:
+  - "استخدم مصمم الملاحظة لهذه المهمة"
+  - "ساعدني في تطبيق مصمم الملاحظة على مشروعي الحالي"
 ---
 
 # Observability Designer (POWERFUL)

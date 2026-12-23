@@ -1,17 +1,23 @@
 ---
 name: ecc-conventions
+name_ar: "اصطلاحات ECC"
 name_zh: "ECC 开发约定"
+description_ar: "اصطلاحات وأنماط تطوير ECC. مشروع JavaScript مع conventional commits."
 description: Development conventions and patterns for ECC. JavaScript project with conventional commits.
 description_zh: "ECC 的开发约定与模式：JavaScript 项目、Conventional Commits 提交规范与代码组织。在 ECC 仓库里开发时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Follow ECC conventions in this change"
   - "Write a conventional commit for this fix"
 examples_zh:
   - "按 ECC 约定做这次改动"
   - "给这个修复写一条规范提交"
+examples_ar:
+  - "اتبع اصطلاحات ECC في هذا التغيير"
+  - "اكتب conventional commit لهذا الإصلاح"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

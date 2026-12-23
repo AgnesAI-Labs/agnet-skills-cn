@@ -1,5 +1,6 @@
 ---
 name: "bjps-topic-selection"
+name_ar: "اختيار موضوع BJPS"
 description: >-
   Use when deciding whether a political-science project fits the British Journal of Political Science (BJPS) and which of its three formats to target. BJPS is a broad, internationally-oriented general journal, so the test is wide interest across subfields and beyond one national case, not subfield novelty alone. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use bjps topic selection for this task
   - Help me apply bjps topic selection to my current project
 name_zh: "《British Journal of Political Science》选题定位"
+description_ar: "تُستخدم عند تقرير ما إذا كان مشروع علوم سياسية يناسب British Journal of Political Science (BJPS) وأيًّا من تنسيقاته الثلاثة يستهدف. BJPS مجلة عامة واسعة ذات توجه دولي، لذا المعيار هو الاهتمام الواسع عبر الحقول الفرعية وخارج حالة وطنية واحدة، لا مجرد الجدة في الحقل الفرعي. يساعد في تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "判断政治学项目是否适合 British Journal of Political Science 及其三种稿件格式，核心标准是跨子领域、超越单一国家案例的广泛兴趣而非子领域新颖性。"
 examples_zh:
   - "我的政治学选题投 BJPS 够不够 wide interest？"
   - "帮我判断这篇稿子该按 Research Article 还是 Letter 投 BJPS"
+examples_ar:
+  - "استخدم اختيار موضوع BJPS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع BJPS على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (bjps-topic-selection)

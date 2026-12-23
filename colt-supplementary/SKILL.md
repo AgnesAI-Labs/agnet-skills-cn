@@ -1,5 +1,6 @@
 ---
 name: "colt-supplementary"
+name_ar: "ملاحق COLT"
 description: >-
   Use when structuring the appendix of a COLT (Conference on Learning Theory) submission — the unlimited-length proof appendix inside the single PDF — covering body/appendix splitting for a 12-page limit, theorem restatement discipline, lemma ordering, notation tables, and what referees expect to find where.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use colt supplementary for this task
   - Help me apply colt supplementary to my current project
 name_zh: "COLT 补充材料"
+description_ar: "استخدمه عند هيكلة ملحق تقديم COLT (Conference on Learning Theory) — ملحق البرهان غير المحدود الطول داخل PDF واحد — ويغطي تقسيم المتن/الملحق لحد 12 صفحة، وانتظام إعادة صياغة المبرهنات، وترتيب اللممات، وجداول الترميز، وما يتوقع المحكمون إيجاده وأين."
 description_zh: "组织 COLT 投稿的附录：主文 12 页 PMLR 限制，附录与参考文献页数不限且放在同一 PDF 中；指导正文与附录的内容划分、定理重述、引理排序、记号表，以及审稿人在哪里期待看到什么。"
 examples_zh:
   - "COLT 论文的证明细节怎么放附录？帮我设计正文与 12 页之外的附录结构"
   - "帮我按 COLT 习惯整理附录里的定理重述、引理顺序和记号表"
+examples_ar:
+  - "استخدم ملاحق COLT لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق COLT على مشروعي الحالي"
 ---
 
 # COLT Supplementary

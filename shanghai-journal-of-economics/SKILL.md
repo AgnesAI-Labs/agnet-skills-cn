@@ -1,5 +1,6 @@
 ---
 name: "shanghai-journal-of-economics"
+name_ar: "دورية شنغهاي لبحوث الاقتصاد"
 description: >-
   Use when targeting 《上海经济研究》(Shanghai Journal of Economics — 上海社会科学院经济研究所主办的经济学月刊, 1982 年创刊, CSSCI) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - shanghai
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use shanghai journal of economics for this task
   - Help me apply shanghai journal of economics to my current project
 name_zh: "《上海经济研究》选题定位"
+description_ar: "يُستخدم عند استهداف دورية شنغهاي لبحوث الاقتصاد (Shanghai Journal of Economics — مجلة شهرية في الاقتصاد تصدرها أكاديمية شنغهاي للعلوم الاجتماعية للاقتصاد، تأسست عام 1982، ومصنّفة CSSCI) أو عند تقرير ما إذا كانت مخطوطة اقتصادية صينية تناسب هذا المنفذ. يشفّر ملاءمة المجلة والتأطير والأسلوب الداخلي للملخص والكلمات المفتاحية وإعادة الفحص الرسمي للإرسال واستدلالات الرفض المكتبي."
 description_zh: "面向上海社会科学院经济研究所主办、1982年创刊的 CSSCI 月刊《上海经济研究》，评估长三角与城市经济、开放经济、产业升级和数字经济稿件，并提醒摘要100-300字、关键词3-8个及投稿邮箱。"
 examples_zh:
   - "我们写的是长三角产业升级，投《上海经济研究》怎么搭框架？"
   - "按《上海经济研究》的体例检查摘要、关键词和投稿邮箱"
+examples_ar:
+  - "استخدم دورية شنغهاي لبحوث الاقتصاد لهذه المهمة"
+  - "ساعدني في تطبيق دورية شنغهاي لبحوث الاقتصاد على مشروعي الحالي"
 ---
 
 # 《上海经济研究》投稿（shanghai-journal-of-economics）

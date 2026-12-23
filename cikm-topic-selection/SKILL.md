@@ -1,5 +1,6 @@
 ---
 name: "cikm-topic-selection"
+name_ar: "اختيار موضوع CIKM"
 description: >-
   Use when deciding whether a project fits CIKM, the tri-community ACM venue spanning information retrieval, data mining, and knowledge management/databases, when weighing CIKM against SIGIR, KDD, WSDM, TheWebConf, SIGMOD/VLDB, or ISWC, and when choosing among CIKM's five tracks before writing begins.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use cikm topic selection for this task
   - Help me apply cikm topic selection to my current project
 name_zh: "CIKM 选题定位"
+description_ar: "تُستخدم عند تقرير ما إذا كان مشروع يناسب CIKM، الجهة ACM ثلاثية المجتمعات الممتدة عبر استرجاع المعلومات وتنقيب البيانات وإدارة المعرفة/قواعد البيانات، وعند الموازنة بين CIKM وSIGIR وKDD وWSDM وTheWebConf وSIGMOD/VLDB وISWC، وعند الاختيار بين مسارات CIKM الخمسة قبل بدء الكتابة."
 description_zh: "判断项目是否适合 CIKM 这个横跨信息检索、数据挖掘与知识管理/数据库的三社区会议，比较 CIKM 与 SIGIR、KDD、WSDM、TheWebConf、SIGMOD/VLDB、ISWC 的差异，并在动笔前选择五条 track 之一。"
 examples_zh:
   - "我的工作同时涉及知识图谱和检索，帮我比较投 CIKM 还是 SIGIR、ISWC 更合适"
   - "帮我判断这个项目适合 CIKM 的哪个 track，以及它的三社区交叉是不是优势"
+examples_ar:
+  - "استخدم اختيار موضوع CIKM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع CIKM على مشروعي الحالي"
 ---
 
 # CIKM Topic Selection

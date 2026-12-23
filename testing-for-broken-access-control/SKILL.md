@@ -1,5 +1,6 @@
 ---
 name: "testing-for-broken-access-control"
+name_ar: "اختبار انكسار التحكم في الوصول"
 description: >-
   Systematically tests web applications and APIs for broken access control (OWASP A01:2021), including privilege escalation, missing function-level checks, insecure direct object references, and multi-tenant data leakage, using Burp Suite with the Authorize extension. Use during authorized penetration tests or RBAC/multi-tenant authorization audits.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - broken
   - access
@@ -16,10 +18,14 @@ examples:
   - Use testing for broken access control for this task
   - Help me apply testing for broken access control to my current project
 name_zh: "访问控制失效测试"
+description_ar: "يختبر بشكل منهجي تطبيقات الويب وواجهات API بحثًا عن انكسار التحكم في الوصول (OWASP A01:2021)، بما في ذلك تصعيد الامتيازات وغياب فحوص مستوى الوظائف ومراجع الكائنات المباشرة غير الآمنة (IDOR) وتسريب بيانات المستأجرين المتعددين، باستخدام Burp Suite مع إضافة Authorize. يُستخدم أثناء اختبارات الاختراق المصرح بها أو تدقيق تخويل RBAC/المستأجرين المتعددين."
 description_zh: "按 OWASP A01:2021 系统测试 Web 应用和 API 的访问控制缺陷，包括越权提权、缺少功能级检查、不安全的直接对象引用和多租户数据泄露，配合 Burp Suite 的 Authorize 扩展进行验证。"
 examples_zh:
   - "帮我在多租户应用里测试不同角色能否越权访问管理接口"
   - "用 Burp 的 Authorize 插件对比不同账号权限，找出缺少校验的接口"
+examples_ar:
+  - "استخدم اختبار انكسار التحكم في الوصول لهذه المهمة"
+  - "ساعدني في تطبيق اختبار انكسار التحكم في الوصول على مشروعي الحالي"
 ---
 
 # Testing for Broken Access Control

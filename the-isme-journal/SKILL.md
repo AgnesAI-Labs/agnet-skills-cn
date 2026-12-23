@@ -1,5 +1,6 @@
 ---
 name: "the-isme-journal"
+name_ar: "مجلة The ISME Journal (ISME J)"
 description: >-
   Use when targeting The ISME Journal (ISME J) or deciding whether a microbial-ecology manuscript fits this flagship community-and-function venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isme
   - journal
@@ -15,10 +17,14 @@ examples:
   - Use the isme journal for this task
   - Help me apply the isme journal to my current project
 name_zh: "《The ISME Journal》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The ISME Journal (ISME J) أو تحديد ما إذا كانت مخطوطة في بيئة الميكروبات تناسب هذه الوجهة الرائدة في المجتمع والوظيفة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断微生物生态学稿件是否适合投国际微生物生态学会旗舰刊 The ISME Journal：强调群落结构与功能机制、演化及其与环境互作，覆盖土壤、海洋等生境，评估机制贡献、证据门槛与投稿要点。"
 examples_zh:
   - "这篇研究土壤微生物群落演化的论文适合投 The ISME Journal 吗"
   - "按 ISME J 对群落功能和机制的要求帮我评估这篇稿件的贡献"
+examples_ar:
+  - "استخدم مجلة The ISME Journal (ISME J) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The ISME Journal (ISME J) على مشروعي الحالي"
 ---
 
 # The ISME Journal (the-isme-journal)

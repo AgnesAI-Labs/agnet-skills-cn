@@ -1,5 +1,6 @@
 ---
 name: cpo-review
+name_ar: "مراجعة CPO"
 description: >-
   Challenge a roadmap, PMF claim or feature kill. Use whenever asked or
   /c-level-agents:cpo-review.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cpo
   - review
@@ -16,11 +18,15 @@ examples:
   - Use cpo review for this task
   - Help me apply cpo review to my current project
 name_zh: "CPO 产品评审"
+description_ar: "تحدَّ خارطة طريق أو ادعاء PMF أو قرار إيقاف ميزة. استخدمه كلما طُلب ذلك أو لـ /c-level-agents:cpo-review."
 description_zh: >-
   以 CPO 视角用六个问题挑战路线图、PMF 主张或砍功能决策，从 JTBD、北极星指标、PMF 信号、RICE 评分、机会成本和终止标准逐项审视。
 examples_zh:
   - "我们准备下季度在路线图里加五个新功能，帮我用 CPO 视角挑战一下值不值得做"
   - "我们的留存一直上不去，帮我评审一下现在的 PMF 说法站不站得住脚"
+examples_ar:
+  - "استخدم مراجعة CPO لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة CPO على مشروعي الحالي"
 ---
 
 # /c-level-agents:cpo-review — CPO Forcing Questions

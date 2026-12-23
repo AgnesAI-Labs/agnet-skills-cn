@@ -1,17 +1,23 @@
 ---
 name: laravel-tdd
+name_ar: "اختبار Laravel بتوجيه الاختبارات"
 name_zh: "Laravel TDD"
+description_ar: "تطوير موجّه بالاختبارات لـ Laravel باستخدام PHPUnit وPest والمصانع واختبارات قواعد البيانات والمحاكيات وأهداف التغطية."
 description: Desarrollo guiado por pruebas para Laravel con PHPUnit y Pest, factories, pruebas de base de datos, fakes y objetivos de cobertura.
 description_zh: "Laravel 的测试驱动开发：PHPUnit 与 Pest、factory、数据库测试、fake 与 80% 以上覆盖率目标（单测+功能测试）。写新的 Laravel 功能或接口时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write the test first for this endpoint"
   - "Set up factories and coverage targets"
 examples_zh:
   - "先写测试再实现这个接口"
   - "配好 factory 和覆盖率目标"
+examples_ar:
+  - "اكتب الاختبار أولاً لنقطة النهاية هذه"
+  - "أعدّ المصانع وأهداف التغطية"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

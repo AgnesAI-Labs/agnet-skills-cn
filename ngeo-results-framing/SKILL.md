@@ -1,5 +1,6 @@
 ---
 name: "ngeo-results-framing"
+name_ar: "تأطير نتائج Nature Geoscience"
 description: >-
   Use when a Nature Geoscience result is correct but its headline advance and cross-disciplinary significance are not yet sharp. Structures the one-advance narrative and the "Here we show" abstract; does not run analysis or design figures.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - results
@@ -16,10 +18,14 @@ examples:
   - Use ngeo results framing for this task
   - Help me apply ngeo results framing to my current project
 name_zh: "《Nature Geoscience》结果框定"
+description_ar: "استخدمه عندما تكون نتيجة Nature Geoscience صحيحة لكن تقدمها الرئيسي وأهميتها عبر التخصصات ليست حادة بعد. يبني سرد التقدم الواحد وملخص «Here we show»؛ ولا يشغّل التحليل أو يصمم الأشكال."
 description_zh: "当 Nature Geoscience 的结果正确但核心推进和跨学科意义还不够清晰时，帮助确立“一个主推进”的叙事，并写出以“Here we show”开头的摘要。技能会把次要发现降为佐证或移入补充材料，避免开篇写成按时间记录的科考或模型运行报告。"
 examples_zh:
   - "我的 Nature Geoscience 稿件发现很多但主线不清，帮我定一个核心推进"
   - "帮我按 Nature Geoscience 的写法重写摘要，把带来地球系统新认识的那句话放前面"
+examples_ar:
+  - "استخدم تأطير نتائج Nature Geoscience لهذه المهمة"
+  - "ساعدني في تطبيق تأطير نتائج Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Results Framing (ngeo-results-framing)

@@ -1,5 +1,6 @@
 ---
 name: replicate
+name_ar: "Replicate"
 description: >-
   Run machine learning models in the cloud via API. Access thousands of
   open-source models
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - ml-api
   - model-hosting
@@ -24,11 +26,15 @@ examples:
   - Use replicate for this task
   - Help me apply replicate to my current project
 name_zh: "Replicate 模型调用"
+description_ar: "تشغيل نماذج التعلم الآلي في السحابة عبر API. الوصول إلى آلاف النماذج مفتوحة المصدر لتوليد الصور واللغة والصوت والفيديو. ضبط النماذج بدقة على بيانات مخصصة ونشر النماذج المخصصة بصيغة تغليف Cog."
 description_zh: >-
   通过统一 HTTP API 在云端运行数千个开源和商用机器学习模型，覆盖图像、视频、音频与语言模型，支持 FLUX 微调、Webhook 通知和用 Cog 部署自定义模型。
 examples_zh:
   - "用 Replicate 生成一批商品图并保存到本地"
   - "帮我微调一个 FLUX 模型并用 Webhook 接收推理完成通知"
+examples_ar:
+  - "استخدم Replicate لهذه المهمة"
+  - "ساعدني في تطبيق Replicate على مشروعي الحالي"
 ---
 
 # Replicate

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-media-python"
+name_ar: "وسائط الصوت — Python SDK"
 description: >-
   Play audio files, use text-to-speech, and record calls. Use when building IVR systems, playing announcements, or recording conversations. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice media python for this task
   - Help me apply telnyx voice media python to my current project
 name_zh: "Telnyx 语音媒体播放（Python）"
+description_ar: "شغّل ملفات صوتية، واستخدم تحويل النص إلى كلام، وسجّل المكالمات. استخدمه عند بناء أنظمة IVR أو تشغيل إعلانات أو تسجيل المحادثات. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 操作 Telnyx 语音媒体资源，实现在通话中播放音频、TTS 播报和录音，常用于 IVR 流程与对话录音留存。"
 examples_zh:
   - "用 Python SDK 在通话里播放音频并开始录音"
   - "Python 里怎么用 TTS 给来电者播报提示音"
+examples_ar:
+  - "استخدم وسائط الصوت — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق وسائط الصوت — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

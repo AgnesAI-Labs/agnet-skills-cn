@@ -1,5 +1,6 @@
 ---
 name: "percom-camera-ready"
+name_ar: "نسخة PerCom النهائية"
 description: >-
   Use when preparing an accepted IEEE PerCom paper for its IEEE Xplore camera-ready, covering de-anonymization, the IEEEtran compsocconf template and page budget, IEEE Xplore metadata (PDF eXpress, eCopyright, ORCID, index terms), integrating reviewer-required changes without scope creep, permanentizing the dataset links, and IEEE production checks.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use percom camera ready for this task
   - Help me apply percom camera ready to my current project
 name_zh: "IEEE PerCom 最终版准备"
+description_ar: "استخدمه عند تجهيز ورقة IEEE PerCom مقبولة لنسخة IEEE Xplore camera-ready، مع تغطية إزالة الإخفاء الهوية، وقالب IEEEtran compsocconf وميزانية الصفحات، وبيانات IEEE Xplore الوصفية (PDF eXpress وeCopyright وORCID والمصطلحات الفهرسية)، ودمج التغييرات المطلوبة من المراجعين دون تضخم النطاق، وتثبيت روابط مجموعة البيانات، وفحوص إنتاج IEEE."
 description_zh: "准备 IEEE PerCom 录用论文的 IEEE Xplore 最终版：去除匿名、套用 IEEEtran compsocconf 模板并核对页数，完成 PDF eXpress、eCopyright、ORCID 与索引词等元数据，在不扩范围的前提下落实审稿修改并固化数据集链接。"
 examples_zh:
   - "我的 PerCom 论文录用了，帮我检查 camera-ready 的模板、页数和 Xplore 元数据"
   - "帮我整理 PerCom 最终版要交的 PDF eXpress、版权表和数据集链接"
+examples_ar:
+  - "استخدم نسخة PerCom النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة PerCom النهائية على مشروعي الحالي"
 ---
 
 # PerCom Camera Ready

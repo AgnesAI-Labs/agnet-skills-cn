@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-javascript"
+name_ar: "الحساب — JavaScript SDK"
 description: >-
   Manage account balance, payments, invoices, webhooks, and view audit logs and detail records. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -16,10 +18,14 @@ examples:
   - Use telnyx account javascript for this task
   - Help me apply telnyx account javascript to my current project
 name_zh: "Telnyx 账户账单与审计（JavaScript）"
+description_ar: "أدِر رصيد الحساب والمدفوعات والفواتير وwebhooks، واعرض سجلات التدقيق وسجلات التفاصيل. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "在 Node.js 中用 Telnyx SDK 管理账户余额、付款、发票与 webhook，并查询审计日志和明细记录。"
 examples_zh:
   - "用 JS SDK 给 Telnyx 账户充值并查看发票状态"
   - "查一下当前账户有哪些 webhook 配置"
+examples_ar:
+  - "استخدم الحساب — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق الحساب — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,5 +1,6 @@
 ---
 name: ethers-js
+name_ar: "ethers.js للتعامل مع إيثريوم"
 description: >-
   ethers.js is a JavaScript/TypeScript library for reading Ethereum and EVM
   chains, signing and sending transactions, and calling smart contracts. Use
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ethers
   - ethereum
@@ -21,11 +23,15 @@ examples:
   - Use ethers js for this task
   - Help me apply ethers js to my current project
 name_zh: "ethers.js 以太坊开发"
+description_ar: "ethers.js مكتبة JavaScript/TypeScript لقراءة سلاسل Ethereum وEVM، وتوقيع وإرسال المعاملات، واستدعاء العقود الذكية. استخدمها عندما يطلب المستخدم الاتصال بـ Ethereum، أو قراءة بيانات البلوكشين، أو إرسال المعاملات، أو التفاعل مع العقود الذكية، أو بناء واجهة تطبيق لامركزي dApp."
 description_zh: >-
   使用 ethers.js 读取以太坊及 EVM 链数据、签名发送交易、调用智能合约，或构建 dApp 前端。
 examples_zh:
   - "用 ethers.js v6 查一下这个钱包地址的 ETH 和 USDC 余额"
   - "监听某合约的 USDC 转入事件，收到转账时打印出来"
+examples_ar:
+  - "استخدم ethers.js للتعامل مع إيثريوم لهذه المهمة"
+  - "ساعدني في تطبيق ethers.js للتعامل مع إيثريوم على مشروعي الحالي"
 ---
 
 # ethers.js

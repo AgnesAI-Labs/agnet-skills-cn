@@ -1,5 +1,6 @@
 ---
 name: job-description
+name_ar: "وصف الوظيفة"
 description: >-
   Create compelling job postings with requirements, responsibilities, and
   qualifications. Use when a user asks to write a job description, create a job
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - hiring
   - job-posting
@@ -21,11 +23,15 @@ examples:
   - Use job description for this task
   - Help me apply job description to my current project
 name_zh: "职位描述撰写"
+description_ar: "أنشئ إعلانات وظائف جذابة بالمتطلبات والمسؤوليات والمؤهلات. استخدمها عندما يطلب المستخدم كتابة وصف وظيفة، أو إنشاء إعلان وظيفة، أو صياغة قائمة وظائف، أو بناء مواصفات دور، أو تحديد متطلبات وظيفة، أو تأليف إعلان توظيف لمنصب."
 description_zh: >-
   撰写清晰有吸引力的职位描述，包含岗位职责、任职要求和公司介绍，并针对招聘搜索和包容性语言进行优化。
 examples_zh:
   - "帮我写一份高级后端工程师的职位描述"
   - "把这个岗位的职责和要求整理成一份招聘启事"
+examples_ar:
+  - "استخدم وصف الوظيفة لهذه المهمة"
+  - "ساعدني في تطبيق وصف الوظيفة على مشروعي الحالي"
 ---
 
 # Job Description

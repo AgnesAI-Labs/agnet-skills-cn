@@ -1,5 +1,6 @@
 ---
 name: "configuring-windows-event-logging-for-detection"
+name_ar: "تهيئة سجلات أحداث Windows للكشف"
 description: >-
   'Configures Windows Event Logging with advanced audit policies to generate high-fidelity security events for threat detection and forensic investigation. Use when enabling audit policies for logon events, process creation, privilege use, and object access to feed SIEM detection rules. Activates for requests involving Windows audit policy, event log configuration, security logging, or detection-oriented logging. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - event
@@ -17,10 +19,14 @@ examples:
   - Use configuring windows event logging for detection for this task
   - Help me apply configuring windows event logging for detection to my current project
 name_zh: "Windows 事件日志检测配置"
+description_ar: "يكوّن Windows Event Logging بسياسات تدقيق متقدمة لتوليد أحداث أمنية عالية الدقة لكشف التهديدات والتحقيق الجنائي. استخدمه عند تمكين سياسات تدقيق لأحداث تسجيل الدخول وإنشاء العمليات واستخدام الصلاحيات والوصول إلى الكائنات لتغذية قواعد كشف SIEM. يُفعّل للطلبات المتعلقة بسياسة تدقيق Windows أو تكوين سجل الأحداث أو التسجيل الأمني أو التسجيل الموجه للكشف."
 description_zh: "通过高级审计策略配置 Windows 事件日志，为威胁检测和取证生成高保真安全事件，启用登录、进程创建（含命令行 4688）、特权使用和对象访问审计并转发到 SIEM。"
 examples_zh:
   - "帮我配置 Windows 高级审计策略，开启 4688 命令行记录并转发到 SIEM"
   - "给域控和服务器开启登录与特权使用审计，确保事件日志容量和转发正常"
+examples_ar:
+  - "استخدم تهيئة سجلات أحداث Windows للكشف لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة سجلات أحداث Windows للكشف على مشروعي الحالي"
 ---
 # Configuring Windows Event Logging for Detection
 

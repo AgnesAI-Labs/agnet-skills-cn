@@ -1,5 +1,6 @@
 ---
 name: "cancer-cell"
+name_ar: "مجلة Cancer Cell"
 description: >-
   Use when targeting Cancer Cell or deciding whether a cancer-biology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cancer
   - cell
@@ -15,10 +17,14 @@ examples:
   - Use cancer cell for this task
   - Help me apply cancer cell to my current project
 name_zh: "《Cancer Cell》期刊匹配"
+description_ar: "تُستخدم عند استهداف Cancer Cell أو تحديد ما إذا كانت مخطوطة بيولوجيا السرطان تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "评估肿瘤生物学稿件是否契合 Cell Press 旗舰刊 Cancer Cell，要求机制研究（肿瘤起始、进展、耐药、免疫微环境）兼具明确转化或临床意义，并提供贡献框架、证据门槛和拒稿判断。"
 examples_zh:
   - "我这个肿瘤耐药机制研究投 Cancer Cell 够格吗？"
   - "帮我按 Cancer Cell 的机制加转化定位重新梳理论文卖点"
+examples_ar:
+  - "استخدم مجلة Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Cancer Cell على مشروعي الحالي"
 ---
 
 # Cancer Cell (cancer-cell)

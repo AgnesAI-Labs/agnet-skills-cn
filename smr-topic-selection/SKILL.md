@@ -1,5 +1,6 @@
 ---
 name: "smr-topic-selection"
+name_ar: "اختيار موضوع SMR"
 description: >-
   Use when deciding whether a project clears the Sociological Methods & Research (SMR) bar — a genuine methodological contribution (develop, evaluate, or critically assess a method), not an application dressed as method. Screens fit and scope; does not derive properties or design simulations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use smr topic selection for this task
   - Help me apply smr topic selection to my current project
 name_zh: "《Sociological Methods & Research》选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان المشروع يستوفي معيار Sociological Methods & Research (SMR) — مساهمة منهجية حقيقية (تطوير أو تقييم أو مراجعة نقدية لمنهج)، لا تطبيقًا متزيّنًا بثوب المنهج. يفحص الملاءمة والنطاق؛ ولا يشتق الخصائص أو يصمّم المحاكاة."
 description_zh: "筛查项目能否达到 SMR 门槛：必须是真正的方法论贡献（开发、评估或批判性检视某种方法），而非披着方法外衣的应用研究；先筛查范围契合度，不涉及性质推导或模拟设计。"
 examples_zh:
   - "我这篇更像方法应用，帮我判断能不能过 SMR 的选题门槛"
   - "帮我按 SMR 的三种贡献模式评估这个方法的选题是否成立"
+examples_ar:
+  - "استخدم اختيار موضوع SMR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع SMR على مشروعي الحالي"
 ---
 
 # SMR Topic Selection

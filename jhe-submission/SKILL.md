@@ -1,5 +1,6 @@
 ---
 name: "jhe-submission"
+name_ar: "التقديم — JHE"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Health Economics (JHE) manuscript via Elsevier Editorial Manager — single-anonymized review, keywords, declarations, data-availability statement, and the no-length-limit/short-paper allowance. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jhe submission for this task
   - Help me apply jhe submission to my current project
 name_zh: "《Journal of Health Economics》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Health Economics (JHE) عبر Elsevier Editorial Manager — المراجعة أحادية التعمية، والكلمات المفتاحية، والإقرارات، وبيان توفر البيانات، والسماح بلا حد للطول/بالورقة القصيرة. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Elsevier Editorial Manager 向《Journal of Health Economics》（JHE）提交前的最后预检：单匿名评审、关键词、各项声明、数据可用性声明，以及不设篇幅限制和短文的安排。"
 examples_zh:
   - "明天投 JHE，帮我核对 Editorial Manager 需要的声明和数据可用性说明"
   - "JHE 是单盲评审，我现在的匿名处理是不是过度了？帮我检查"
+examples_ar:
+  - "استخدم التقديم — JHE لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JHE على مشروعي الحالي"
 ---
 
 # Submission Preflight (jhe-submission)

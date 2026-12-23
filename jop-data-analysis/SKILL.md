@@ -1,5 +1,6 @@
 ---
 name: "jop-data-analysis"
+name_ar: "تحليل البيانات في JOP"
 description: >-
   Use for analysis-stage decisions on a The Journal of Politics (JOP) manuscript — uncertainty, robustness, and reporting norms — written so the work is reproducible from line one. JOP makes acceptance contingent on replicability and a JOP replication analyst re-runs the code, so every reported number must come from a script. Guides analysis; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jop data analysis for this task
   - Help me apply jop data analysis to my current project
 name_zh: "《The Journal of Politics》数据分析"
+description_ar: "استخدم هذه المهارة لقرارات مرحلة التحليل لمخطوطة في مجلة السياسة (The Journal of Politics، JOP) — عدم اليقين، والمتانة، وأعراف الإبلاغ — مصاغة بحيث يكون العمل قابلاً للتكرار من السطر الأول. جعل قبول JOP مشروطاً بقابلية التكرار، ويعيد محلل التكرار في JOP تشغيل الكود، لذا يجب أن يأتي كل رقم مُبلَغ عنه من سكربت. توجّه التحليل ولا تختلق النتائج."
 description_zh: "指导《The Journal of Politics》（JOP）稿件的分析阶段：处理不确定性、稳健性和报告规范，并让每个报告数字都由脚本生成，因为 JOP 的复现分析员会在有条件录用时重跑代码。"
 examples_zh:
   - "帮我把 JOP 论文的分析做成每个数字都能由脚本重新生成，准备复现检查"
   - "JOP 审稿人要求补稳健性和不确定性报告，帮我整理分析结果和表注"
+examples_ar:
+  - "استخدم تحليل البيانات في JOP لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في JOP على مشروعي الحالي"
 ---
 
 # Data Analysis (jop-data-analysis)

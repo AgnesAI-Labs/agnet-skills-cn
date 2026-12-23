@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-conferencing-java"
+name_ar: "المكالمات الجماعية — Java SDK"
 description: >-
   Create and manage conference calls, queues, and multi-party sessions. Use when building call centers or conferencing applications. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice conferencing java for this task
   - Help me apply telnyx voice conferencing java to my current project
 name_zh: "Telnyx 电话会议（Java）"
+description_ar: "أنشئ وأدِر مكالمات المؤتمرات والطوابير والجلسات متعددة الأطراف. استخدمه عند بناء مراكز اتصال أو تطبيقات مؤتمرات. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Java 服务接入 Telnyx 会议资源，支持电话会议创建、成员加入与移出、队列管理以及多方会话控制，用于客服中心或会议系统。"
 examples_zh:
   - "Java 里怎么用 SDK 创建电话会议"
   - "用 Java SDK 管理呼叫队列和会议成员"
+examples_ar:
+  - "استخدم المكالمات الجماعية — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق المكالمات الجماعية — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,5 +1,6 @@
 ---
 name: tiledbvcf
+name_ar: "TileDB-VCF للبيانات الجينومية"
 description: >-
   Stores and retrieves genomic variant calls with TileDB-VCF. Use for indexed
   single-sample VCF/BCF ingestion, incremental cohorts, region and sample
@@ -11,17 +12,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - tiledbvcf
 examples:
   - Use tiledbvcf for this task
   - Help me apply tiledbvcf to my current project
 name_zh: "TileDB-VCF 变异存储"
+description_ar: "يخزّن ويسترجع نداءات المتغيرات الجينومية باستخدام TileDB-VCF. يُستخدم لاستيعاب ملفات VCF/BCF المفهرسة لعينة واحدة، والأفواج التزايدية، والاستعلامات حسب المنطقة والعينة، ونتائج البث، وإحصاءات الأليل، ومراقبة الجودة، وتصدير VCF/BCF محليًا أو عبر TileDB Cloud."
 description_zh: >-
   使用 TileDB-VCF 存储和查询基因组变异数据，支持单样本 VCF/BCF 索引导入、增量样本队列、按区域和样本查询、流式结果、等位基因统计与质控，并可导出 VCF/BCF 或在 TileDB Cloud 上运行。
 examples_zh:
   - "用 TileDB-VCF 建一个队列库，把新样本 VCF 增量导入并按染色体区间查询"
   - "从 TileDB-VCF 导出某个队列的子集为 VCF 并做质控统计"
+examples_ar:
+  - "استخدم TileDB-VCF للبيانات الجينومية لهذه المهمة"
+  - "ساعدني في تطبيق TileDB-VCF للبيانات الجينومية على مشروعي الحالي"
 ---
 
 # TileDB-VCF

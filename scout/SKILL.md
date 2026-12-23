@@ -1,5 +1,6 @@
 ---
 name: scout
+name_ar: "المستكشف"
 description: >-
   Analyzes current conversation context to recommend the best skills and
   subagents for the task at hand. Use proactively when unsure which tool, skill,
@@ -10,17 +11,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - scout
 examples:
   - Use scout for this task
   - Help me apply scout to my current project
 name_zh: "技能导航 Scout"
+description_ar: "يحلل سياق المحادثة الحالي ليوصي بأفضل المهارات والوكلاء الفرعيين للمهمة المطروحة. يُستخدم استباقيًا عند عدم اليقين بشأن الأداة أو المهارة أو الوكيل المناسب."
 description_zh: >-
   分析当前对话上下文，为手头任务推荐最合适的技能和子智能体，并说明推荐理由和组合使用方式，适合不确定该调用哪个工具时使用。
 examples_zh:
   - "我现在要做前端代码审查，应该用哪个技能或子智能体比较合适"
   - "帮我看看当前任务适合哪些技能组合，并给出执行步骤"
+examples_ar:
+  - "استخدم المستكشف لهذه المهمة"
+  - "ساعدني في تطبيق المستكشف على مشروعي الحالي"
 ---
 
 # Scout Agent

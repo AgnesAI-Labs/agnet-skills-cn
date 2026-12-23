@@ -1,5 +1,6 @@
 ---
 name: "corl-artifact-evaluation"
+name_ar: "تقييم مخرجات CoRL"
 description: >-
   Use when packaging the artifacts of a CoRL paper — code, training configs, demonstration datasets, policy checkpoints, simulation environments, and benchmark definitions — as anonymous review-time evidence and as durable public releases after acceptance, in a venue with no formal artifact-badging track.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use corl artifact evaluation for this task
   - Help me apply corl artifact evaluation to my current project
 name_zh: "CoRL 产物评估"
+description_ar: "استخدمه عند تجهيز مخرجات ورقة CoRL — الكود، وإعدادات التدريب، ومجموعات بيانات العرض التوضيحي، ونقاط فحص السياسات، وبيئات المحاكاة، وتعريفات المعايير — كأدلة وقت المراجعة المجهولة وكإصدارات عامة دائمة بعد القبول، في منصة بلا مسار رسمي لشارات المخرجات."
 description_zh: "把 CoRL 论文的代码、训练配置、示教数据集、策略 checkpoint、仿真环境和基准定义打包成匿名评审期证据以及录用后的公开发布，并说明该会议并无正式的 artifact 徽章评审赛道。"
 examples_zh:
   - "帮我把 CoRL 论文的训练代码和数据整理成匿名补充材料"
   - "CoRL 没有 artifact 徽章，我该怎么准备录用后的公开代码发布？"
+examples_ar:
+  - "استخدم تقييم مخرجات CoRL لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات CoRL على مشروعي الحالي"
 ---
 
 # CoRL Artifact Evaluation

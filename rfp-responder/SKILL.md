@@ -1,5 +1,6 @@
 ---
 name: rfp-responder
+name_ar: "المجيب على طلبات العروض"
 description: >-
   Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives. Parses
   mandatory vs weighted requirements with rfp_parser.py, drafts proof-point
@@ -11,6 +12,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - commercial
   - rfp
@@ -22,11 +24,15 @@ examples:
   - Use rfp responder for this task
   - Help me apply rfp responder to my current project
 name_zh: "RFP 投标应答"
+description_ar: "استخدمه عند وصول طلب عرض أسعار (RFP) أو طلب معلومات (RFI) أو طلب تسعير (RFQ) أو استبيان أمني أو خاص بالبائعين. يحلل المتطلبات الإلزامية والمرجّحة عبر rfp_parser.py، ويصوغ إجابات تعتمد على نقاط إثبات عبر response_drafter.py، ويقدّر احتمال الفوز عبر winrate_predictor.py."
 description_zh: >-
   处理 RFP、RFI、RFQ 和安全问卷，解析强制性与加权需求，基于案例和资质起草有证据的应答，并估算中标概率辅助投标决策。
 examples_zh:
   - "解析这份 RFP，列出所有强制要求和评分标准"
   - "根据我们的案例资质起草应答并估算这个项目的胜率"
+examples_ar:
+  - "استخدم المجيب على طلبات العروض لهذه المهمة"
+  - "ساعدني في تطبيق المجيب على طلبات العروض على مشروعي الحالي"
 ---
 
 # rfp-responder

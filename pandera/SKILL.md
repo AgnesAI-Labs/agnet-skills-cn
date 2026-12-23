@@ -1,5 +1,6 @@
 ---
 name: pandera
+name_ar: "Pandera"
 description: >-
   Pandera is a Python library for validating DataFrames (pandas, Polars,
   PySpark, Dask and others) against declarative schemas with column types,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - data-validation
   - pandas
@@ -22,11 +24,15 @@ examples:
   - Use pandera for this task
   - Help me apply pandera to my current project
 name_zh: "Pandera 数据校验"
+description_ar: "Pandera مكتبة Python للتحقق من DataFrames (pandas وPolars وPySpark وDask وغيرها) وفق مخططات تصريحية بأنواع الأعمدة والقيود والفحوص المخصصة. استخدم هذه المهارة عند طلب التحقق من DataFrame، أو تعريف عقد بيانات، أو إضافة فحوص جودة البيانات إلى خط أنابيب أو مجموعة pytest، أو الإبلاغ عن الصفوف الفاشلة في التحقق."
 description_zh: >-
   Pandera 用声明式模式校验 pandas、Polars、PySpark、Dask 等 DataFrame，定义列类型、约束和自定义检查，可集成到数据管道和 pytest 中报告失败行。
 examples_zh:
   - "用 Pandera 校验 orders.csv，列出所有不合格的行而不是只报第一条"
   - "给 Polars 用户表写一份数据契约，并在 CI 里做校验"
+examples_ar:
+  - "استخدم Pandera لهذه المهمة"
+  - "ساعدني في تطبيق Pandera على مشروعي الحالي"
 ---
 
 # Pandera — Data Validation for DataFrames

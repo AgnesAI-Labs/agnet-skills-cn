@@ -1,5 +1,6 @@
 ---
 name: "est-writing-style"
+name_ar: "أسلوب كتابة ES&T"
 description: >-
   Use when drafting or polishing the prose of an Environmental Science & Technology (ES&T) manuscript so it reads for a multidisciplinary audience in ACS style and fits the article-type word limit. ES&T values clear environmental significance stated early, ACS citation style, and tight prose. It guides writing and structure; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - est
   - style
@@ -15,10 +17,14 @@ examples:
   - Use est writing style for this task
   - Help me apply est writing style to my current project
 name_zh: "《Environmental Science & Technology》写作规范"
+description_ar: "استخدمه عند صياغة أو تنقيح نثر مخطوطة Environmental Science & Technology (ES&T) بحيث تُقرأ لجمهور متعدد التخصصات بأسلوب ACS وتناسب حد كلمات نوع المقال. تقدّر ES&T الأهمية البيئية الواضحة المذكورة مبكرًا، وأسلوب استشهاد ACS، والنثر المكثف. يوجّه الكتابة والبنية؛ ولا يبتكر المحتوى."
 description_zh: "按 ACS 风格打磨 ES&T 稿件文字与结构，让多学科读者快速抓住环境意义，并在文章类型规定的字数内保持表达紧凑：包括摘要、引言、结论的写作和精简到字数上限。"
 examples_zh:
   - "帮我把这段 ES&T 引言改得更简洁并突出环境意义"
   - "ES&T 研究论文超字数了，怎么在不丢信息的情况下降下来？"
+examples_ar:
+  - "استخدم أسلوب كتابة ES&T لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ES&T على مشروعي الحالي"
 ---
 
 # Writing Style (est-writing-style)

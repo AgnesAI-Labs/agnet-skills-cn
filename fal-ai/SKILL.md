@@ -1,5 +1,6 @@
 ---
 name: fal-ai
+name_ar: "نماذج AI عبر fal.ai"
 description: >-
   Run hosted image, video and audio AI models through the fal.ai API with the
   JavaScript or Python client. Use when generating images with Flux or LoRA,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - fal-ai
   - image-generation
@@ -21,11 +23,15 @@ examples:
   - Use fal ai for this task
   - Help me apply fal ai to my current project
 name_zh: "fal.ai 模型推理"
+description_ar: "شغّل نماذج ذكاء اصطناعي مستضافة للصور والفيديو والصوت عبر fal.ai API بعميل JavaScript أو Python. استخدم عند توليد الصور باستخدام Flux أو LoRA، أو تحريك الصور إلى فيديو، أو تفريغ الصوت باستخدام Whisper، أو تشغيل الاستدلال عبر قائمة انتظار مع Webhooks، أو بناء ميزات وسائط بالذكاء الاصطناعي."
 description_zh: >-
   通过 fal.ai API 调用托管的图像、视频和音频生成模型，涵盖 Flux 出图、LoRA、图生视频、Whisper 转写以及队列和 Webhook 回调。
 examples_zh:
   - "用 fal.ai 的 Flux 模型为商品目录批量生成白底产品图"
   - "提交一个播客音频转写任务，用 Webhook 在后台接收结果"
+examples_ar:
+  - "استخدم نماذج AI عبر fal.ai لهذه المهمة"
+  - "ساعدني في تطبيق نماذج AI عبر fal.ai على مشروعي الحالي"
 ---
 
 # fal.ai

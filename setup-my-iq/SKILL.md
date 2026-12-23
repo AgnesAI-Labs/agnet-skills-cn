@@ -1,6 +1,8 @@
 ---
 name: setup-my-iq
+name_ar: "إعداد محفظة السياق الشخصي"
 name_zh: "个人语境档案"
+description_ar: "إنشاء أو إعداد أو تحديث محفظة السياق الشخصي: ملفات Markdown منظمة تصف من أنت وكيف تعمل وفرقك وإعداد الأدوات/ADO. يشغّل سير عمل المقابلة للإعداد الأولي والتعديلات الموجّهة للتحديثات. فعّله عندما يطلب المستخدم إعداد سياقه أو إنشاء/تحديث محفظة سياقه أو «إنشاء IQ الخاص بي» أو «إعداد IQ الخاص بي» أو تعديل ملفه الشخصي أو إضافة/إزالة صاحب مصلحة أو تحديث إعداد ADO أو تغيير معلومات الفريق أو تحديث الأعمدة أو إعداد أي تهيئة لإضافة. فعّله أيضًا عندما يذكر المستخدم تغييرًا في السياق عرضًا (مثل «تغيّر مديري» أو «أضفنا شخصًا إلى الفريق») لاقتراح تحديث ملف السياق. لا تفعّله للأسئلة للقراءة فقط مثل «من في فريقي؟» أو «ما إعداد ADO الخاص بي؟»؛ فتُجاب مباشرة من ملفات السياق المذكورة في التعليمات المخصصة المحمّلة دون الحاجة إلى مهارة."
 description: |-
   Create, set up, or update the personal context portfolio: structured markdown files describing
   who you are, how you work, your teams, and your tool/ADO configuration. Runs the interview
@@ -20,12 +22,16 @@ description_zh: "创建、设置或更新个人语境档案：一组结构化 ma
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Set up my context portfolio"
   - "Update my team info in the profile"
 examples_zh:
   - "建一下我的个人语境档案"
   - "更新档案里的团队信息"
+examples_ar:
+  - "إعداد محفظة السياق الخاصة بي"
+  - "تحديث معلومات فريقي في الملف الشخصي"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "en-journal-workflow"
+name_ar: "سير عمل المجلات الاقتصادية والإدارية"
 description: >-
   Use when deciding which English economics / finance / management / accounting / marketing / operations / information-systems journal skill to invoke next, comparing fit across the 100-journal English roadmap, or routing a manuscript before venue-specific re-framing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - en
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use en journal workflow for this task
   - Help me apply en journal workflow to my current project
 name_zh: "英文经管期刊工作流"
+description_ar: "استخدمها عند تقرير أي مهارة مجلة إنجليزية في الاقتصاد/المالية/الإدارة/المحاسبة/التسويق/العمليات/نظم المعلومات تستدعيها تاليًا، أو مقارنة الملاءمة عبر خريطة الـ 100 مجلة إنجليزية، أو توجيه مخطوطة قبل إعادة التأطير الخاص بالمنصة."
 description_zh: "英文经济学、金融、管理、会计、市场营销、运营与信息系统期刊的投稿路由：基于 100 本英文经管期刊路线图，按学科、贡献类型、方法形态和读者对象分类，再进入对应的单刊技能做契合度判断与重定位。"
 examples_zh:
   - "我的公司金融实证论文该投哪本英文期刊？帮我在 100 本经管期刊里路由"
   - "这篇信息系统论文不确定投 MISQ 还是管理学期刊，帮我按工作流比较一下"
+examples_ar:
+  - "استخدم سير عمل المجلات الاقتصادية والإدارية لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل المجلات الاقتصادية والإدارية على مشروعي الحالي"
 ---
 
 # English econ / business journal workflow (en-journal-workflow)

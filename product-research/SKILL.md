@@ -1,5 +1,6 @@
 ---
 name: product-research
+name_ar: "أبحاث المنتج"
 description: >-
   Use when planning or synthesizing user research: choosing the method, deciding
   how many participants, or turning coded notes into insights. Runs
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - research-ops
   - product-research
@@ -22,11 +24,15 @@ examples:
   - Use product research for this task
   - Help me apply product research to my current project
 name_zh: "产品用户研究"
+description_ar: "يُستخدم عند تخطيط بحوث المستخدمين أو توليفها: اختيار الطريقة، أو تحديد عدد المشاركين، أو تحويل الملاحظات المرموزة إلى رؤى. يشغّل study_designer.py وsaturation_planner.py وinsight_synthesizer.py، الذي يرفض الرؤى ذات المصدر الواحد."
 description_zh: >-
   规划和综合用户研究，包括按研究目标选择方法、估算样本量与饱和度，并把编码后的访谈笔记提炼为跨参与者复现的可靠洞察，拒绝单条引语式结论。
 examples_zh:
   - "我要验证一个新功能的需求，帮我选研究方法并定好访谈样本量"
   - "把这些编码后的访谈笔记综合成有依据的用户洞察"
+examples_ar:
+  - "استخدم أبحاث المنتج لهذه المهمة"
+  - "ساعدني في تطبيق أبحاث المنتج على مشروعي الحالي"
 ---
 
 # product-research

@@ -8,10 +8,17 @@ description_zh: 把对话整理成知识库条目
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+description_ar: "سجّل المحادثات والقرارات في صفحات Notion منظّمة؛ يُستخدم عند تحويل المحادثات/الملاحظات إلى مدخلات ويكي أو أدلة إرشادية أو قرارات أو أسئلة شائعة مع روابط مناسبة."
+name_ar: "التقاط المعرفة في Notion"
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 把这段对话整理成知识库条目
   - 把这次讨论存进 Notion
   - 整理一份方便检索的笔记
+examples_ar:
+  - "حوّل هذه المحادثة إلى مدخل قاعدة معرفة"
+  - "احفظ هذه المناقشة في Notion"
+  - "أنشئ ملاحظة قابلة للبحث"
 examples:
   - Turn this conversation into a knowledge base entry
   - Save this discussion to Notion

@@ -1,5 +1,6 @@
 ---
 name: "arsoc-comprehensiveness-and-balance"
+name_ar: "الشمول والتوازن في ARSoc"
 description: >-
   Use when calibrating completeness vs. selectivity and ensuring fairness across theoretical schools, methods, authors, and debates in an Annual Review of Sociology (ARSoc) review — including not over-promoting the author's own work. Audits coverage and even-handedness; it does not design the framework (arsoc-organizing-framework) or write prose (arsoc-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - comprehensiveness
@@ -16,10 +18,14 @@ examples:
   - Use arsoc comprehensiveness and balance for this task
   - Help me apply arsoc comprehensiveness and balance to my current project
 name_zh: "《Annual Review of Sociology》全面性与平衡"
+description_ar: "يُستخدم عند معايرة الاكتمال مقابل الانتقائية وضمان الإنصاف عبر المدارس النظرية والمناهج والمؤلفين والنقاشات في مراجعة Annual Review of Sociology (ARSoc) — بما في ذلك عدم المبالغة في الترويج لعمل المؤلف نفسه. يدقق التغطية والإنصاف؛ ولا يصمم الإطار (arsoc-organizing-framework) أو يكتب النثر (arsoc-writing-style)."
 description_zh: "校准《Annual Review of Sociology》综述覆盖的全面性与强调的选择性：对基础性、重要和增量文献分层处理，确保不同理论学派、方法、作者和争论都被公平对待，也不过度抬高作者自己的研究。"
 examples_zh:
   - "社会学年度评论的综述里定性和定量文献比例失衡，帮我调整覆盖和重点"
   - "这个领域有几个对立学派，怎么检查我的社会学综述没有偏向某一派？"
+examples_ar:
+  - "استخدم الشمول والتوازن في ARSoc لهذه المهمة"
+  - "ساعدني في تطبيق الشمول والتوازن في ARSoc على مشروعي الحالي"
 ---
 
 # Comprehensiveness & Balance (arsoc-comprehensiveness-and-balance)

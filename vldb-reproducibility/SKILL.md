@@ -1,5 +1,6 @@
 ---
 name: "vldb-reproducibility"
+name_ar: "قابلية الاستنساخ في PVLDB"
 description: >-
   Use when engineering reproducibility into a VLDB paper before submission, covering hardware and configuration disclosure, dataset and workload provenance, run-to-run variance in systems measurements, competitor-version pinning, figure-to-raw-data traceability, and the disclosure floor PVLDB reviewers apply to performance claims.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use vldb reproducibility for this task
   - Help me apply vldb reproducibility to my current project
 name_zh: "VLDB 可复现性"
+description_ar: "يُستخدم عند هندسة قابلية الاستنساخ في ورقة VLDB قبل التقديم، ويغطي الإفصاح عن العتاد والإعدادات، ومصدر مجموعة البيانات وحمل العمل، والتباين بين دورات التشغيل في قياسات الأنظمة، وتثبيت إصدارات المنافسين، وقابلية تتبّع الأشكال إلى البيانات الخام، والحد الأدنى للإفصاح الذي يطبّقه مراجعو PVLDB على ادعاءات الأداء."
 description_zh: "在实验运行阶段就把可复现性做进 VLDB 论文：硬件与配置披露、数据和负载来源、系统测量的运行间方差、竞争系统版本固定、图表到原始数据的可追溯性，以及 PVLDB 审稿人对性能主张的基本披露要求。"
 examples_zh:
   - "帮我检查 VLDB 性能图表的硬件配置、数据集来源和原始数据可追溯性"
   - "PVLDB 审稿人要求性能主张可复现，论文里至少要披露哪些配置和方差？"
+examples_ar:
+  - "استخدم قابلية الاستنساخ في PVLDB لهذه المهمة"
+  - "ساعدني في تطبيق قابلية الاستنساخ في PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Reproducibility

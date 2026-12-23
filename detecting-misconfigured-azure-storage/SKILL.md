@@ -1,5 +1,6 @@
 ---
 name: "detecting-misconfigured-azure-storage"
+name_ar: "كشف سوء تهيئة Azure Storage"
 description: >-
   Audit Azure Storage accounts for public blob containers, missing encryption, overly permissive SAS tokens, disabled logging, and network access violations using Azure CLI, PowerShell, and Microsoft Defender for Storage. Use for storage security audits across subscriptions, responding to Defender for Storage anonymous-access alerts, verifying compliance controls, or setting security baselines when onboarding a subscription.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - misconfigured
   - azure
@@ -16,10 +18,14 @@ examples:
   - Use detecting misconfigured azure storage for this task
   - Help me apply detecting misconfigured azure storage to my current project
 name_zh: "Azure 存储错误配置审计"
+description_ar: "دقّق حسابات Azure Storage بحثًا عن حاويات blob عامة، وتشفير مفقود، ورموز SAS مفرطة السماح، وتسجيل معطّل، وانتهاكات الوصول الشبكي باستخدام Azure CLI وPowerShell وMicrosoft Defender for Storage. استخدمها لتدقيق أمان التخزين عبر الاشتراكات، أو الاستجابة لتنبيهات الوصول المجهول في Defender for Storage، أو التحقق من ضوابط الامتثال، أو تعيين خطوط أساس أمان عند إدراج اشتراك."
 description_zh: "使用 Azure CLI、PowerShell 和 Microsoft Defender for Storage，审计存储账户的公开 Blob 容器、加密缺失、过于宽松的 SAS 令牌、日志未开启和网络访问违规，适合跨订阅存储安全审计与合规基线核查。"
 examples_zh:
   - "用 Azure CLI 检查所有存储账户有没有公开 Blob 容器或禁用日志"
   - "收到 Defender for Storage 匿名访问告警，帮我判断这个存储账户哪里配置错了"
+examples_ar:
+  - "استخدم كشف سوء تهيئة Azure Storage لهذه المهمة"
+  - "ساعدني في تطبيق كشف سوء تهيئة Azure Storage على مشروعي الحالي"
 ---
 
 # Detecting Misconfigured Azure Storage

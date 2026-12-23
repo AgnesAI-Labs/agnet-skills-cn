@@ -1,5 +1,6 @@
 ---
 name: "international-conference-on-computer-aided-verification"
+name_ar: "المؤتمر الدولي للتحقق بمساعدة الحاسوب"
 description: >-
   Use when targeting International Conference on Computer Aided Verification (CAV) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for formal verification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -18,10 +20,14 @@ examples:
   - Use international conference on computer aided verification for this task
   - Help me apply international conference on computer aided verification to my current project
 name_zh: "CAV 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للتحقق بمساعدة الحاسوب (CAV) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للتحقق الشكلي."
 description_zh: "判断验证、模型检验、SMT、定理证明、程序合成与形式化方法工具论文是否适合投 CAV：看重形式化正确性与工具或基准证据，并给出投稿周期检查、审稿回复准备和直接拒稿风险。"
 examples_zh:
   - "我的模型检验工具论文适合投 CAV 吗？"
   - "帮我按 CAV 的标准评估这篇程序合成工作的工具证据"
+examples_ar:
+  - "استخدم المؤتمر الدولي للتحقق بمساعدة الحاسوب لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي للتحقق بمساعدة الحاسوب على مشروعي الحالي"
 ---
 
 # International Conference on Computer Aided Verification (CAV)

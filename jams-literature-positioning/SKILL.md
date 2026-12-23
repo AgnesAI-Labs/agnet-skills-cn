@@ -1,5 +1,6 @@
 ---
 name: "jams-literature-positioning"
+name_ar: "تحديد الموقع الأدبي لـ JAMS"
 description: >-
   Use when staking a Journal of the Academy of Marketing Science (JAMS) manuscript's contribution against the marketing literature — locating it in the right stream, defending against "incremental / new-context," and citing the substantive canon the editor and reviewers expect. Positions the contribution; it does not state it in one sentence (jams-contribution-framing) or build the theory (jams-theory-development).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jams literature positioning for this task
   - Help me apply jams literature positioning to my current project
 name_zh: "《Journal of the Academy of Marketing Science》文献定位"
+description_ar: "يُستخدم عند تموضع مساهمة مخطوطة Journal of the Academy of Marketing Science (JAMS) مقابل الأدبيات التسويقية — تحديد التيار المناسب، والدفاع ضد «التدريجي/السياق الجديد»، والاستشهاد بالمتن الجوهري الذي يتوقعه المحرر والمراجعون. يموضع المساهمة؛ ولا يعبّر عنها في جملة واحدة (jams-contribution-framing) ولا يبني النظرية (jams-theory-development)."
 description_zh: "将《Journal of the Academy of Marketing Science》（JAMS）稿件放到营销学文献的合适脉络中，定位贡献、回应增量或新情境质疑，并引用领域编辑和审稿人期待的实质经典文献。"
 examples_zh:
   - "审稿人可能觉得我的 JAMS 论文是已知发现在新场景，帮我加强文献定位"
   - "帮我梳理这篇 JAMS 稿件该接的营销学文献脉络，并补上关键经典引用"
+examples_ar:
+  - "استخدم تحديد الموقع الأدبي لـ JAMS لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع الأدبي لـ JAMS على مشروعي الحالي"
 ---
 
 # Literature Positioning (jams-literature-positioning)

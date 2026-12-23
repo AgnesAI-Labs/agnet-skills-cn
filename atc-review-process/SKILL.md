@@ -1,5 +1,6 @@
 ---
 name: "atc-review-process"
+name_ar: "عملية مراجعة ATC"
 description: >-
   Use when reasoning about how an ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) submission is evaluated — the two-round model whose first round reads the first two pages, the six round-one rejection criteria, the 72-hour author response, double-blind reviewing, conditional acceptance with shepherding, oral-vs-poster presentation, and how ATC differs from OSDI/SOSP/NSDI and from ATC 2026.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - review
@@ -16,10 +18,14 @@ examples:
   - Use atc review process for this task
   - Help me apply atc review process to my current project
 name_zh: "ATC 审稿流程"
+description_ar: "يُستخدم عند التفكير في كيفية تقييم تقديم ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) — نموذج الجولتين الذي يقرأ في أولاهما الصفحتين الأولىين، ومعايير الرفض الستة للجولة الأولى، ورد المؤلفين خلال 72 ساعة، والمراجعة مزدوجة التعمية، والقبول المشروط مع الرعاية، وعرض شفهي مقابل ملصق، وكيف يختلف ATC عن OSDI/SOSP/NSDI وعن ATC 2026."
 description_zh: "解释 ATC 的两轮评审模型、首轮只读前两页的规则、首轮六类拒稿标准、72 小时作者答复、双盲、带 shepherd 的有条件录用与口头/海报展示，并说明它与 OSDI/SOSP/NSDI 的差异。"
 examples_zh:
   - "ATC 的首轮只看前两页是什么意思，评审流程怎么走？"
   - "ATC 的有条件录用和 shepherd 机制是什么，我该怎么准备？"
+examples_ar:
+  - "استخدم عملية مراجعة ATC لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ATC على مشروعي الحالي"
 ---
 
 # ATC Review Process

@@ -1,5 +1,6 @@
 ---
 name: "nature-communications"
+name_ar: "Nature Communications"
 description: >-
   Use when targeting Nature Communications (Nat Commun) or deciding whether a multidisciplinary open-access manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - communications
@@ -15,10 +17,14 @@ examples:
   - Use nature communications for this task
   - Help me apply nature communications to my current project
 name_zh: "《Nature Communications》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Communications (Nat Commun) أو تقرير ما إذا كانت مخطوطة متعددة التخصصات مفتوحة الوصول تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "多学科开放获取稿件是否适合 Nature Communications：该刊定位在 Nature、Science 与专业学会期刊之间，接受扎实完整且对相关学科广泛社区有意义的进展，并说明透明同行评议选项与体例。"
 examples_zh:
   - "我的基因组学论文冲不了 Nature，投 Nature Communications 合适吗？"
   - "按 Nature Communications 的标准评估这篇论文的完整性、广度和格式"
+examples_ar:
+  - "استخدم Nature Communications لهذه المهمة"
+  - "ساعدني في تطبيق Nature Communications على مشروعي الحالي"
 ---
 
 # Nature Communications (nature-communications)

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-porting-in-curl"
+name_ar: "ترحيل الأرقام إلى الداخل — REST API (curl)"
 description: >-
   Port phone numbers into Telnyx. Check portability, create port orders, upload LOA documents, and track porting status. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - porting
@@ -16,10 +18,14 @@ examples:
   - Use telnyx porting in curl for this task
   - Help me apply telnyx porting in curl to my current project
 name_zh: "Telnyx 号码携入（cURL）"
+description_ar: "رحّل أرقام الهاتف إلى Telnyx. تحقّق من قابلية الترحيل، وأنشئ أوامر الترحيل، وارفع مستندات LOA، وتتبّع حالة الترحيل. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 cURL 调用 Telnyx REST API 检查号码可携转性、创建携入订单、上传授权书（LOA）等文件并跟踪号码携入状态，以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
   - "用 cURL 调用 REST API 检查这个号码能不能携入 Telnyx 并创建携入订单"
   - "用 cURL 调 REST API，上传号码携入的 LOA 文件并跟踪携转进度"
+examples_ar:
+  - "استخدم ترحيل الأرقام إلى الداخل — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل الأرقام إلى الداخل — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

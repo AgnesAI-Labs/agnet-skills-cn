@@ -1,5 +1,6 @@
 ---
 name: challenge
+name_ar: "التحدي"
 description: >-
   Pre-mortem a plan: assume it failed in 12 months and work back to the
   assumptions, dependencies and execution risks. Use whenever the user will
@@ -10,17 +11,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - challenge
 examples:
   - Use challenge for this task
   - Help me apply challenge to my current project
 name_zh: "方案事前验尸"
+description_ar: "تحليل ما قبل الوفاة لخطة: افترض فشلها خلال 12 شهرًا وارجع إلى الافتراضات والتبعيات ومخاطر التنفيذ. تُستخدم كلما كان المستخدم سيلتزم بموارد جدية أو بدت الملاحظات إيجابية أكثر من اللازم."
 description_zh: >-
   用事前验尸法审视计划，假设 12 个月后计划已经失败，倒推核心假设、依赖链和执行风险，适合重大资源投入前使用。
 examples_zh:
   - "帮我给这份产品路线图做一次事前验尸，找出最可能失败的假设"
   - "团队对这个上市计划一致叫好，帮我挑挑毛病和隐藏依赖"
+examples_ar:
+  - "استخدم التحدي لهذه المهمة"
+  - "ساعدني في تطبيق التحدي على مشروعي الحالي"
 ---
 
 # /executive-mentor:challenge — Pre-Mortem Plan Analysis

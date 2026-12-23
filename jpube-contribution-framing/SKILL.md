@@ -1,5 +1,6 @@
 ---
 name: "jpube-contribution-framing"
+name_ar: "صياغة المساهمة في JPubE"
 description: >-
   Use when the contribution of a Journal of Public Economics (JPubE) manuscript needs sharpening — what the paper teaches about the economic role of government, why it matters for policy, and how it advances public-finance theory or evidence. Frames the contribution; it does not survey the literature (use jpube-literature-positioning) or run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jpube contribution framing for this task
   - Help me apply jpube contribution framing to my current project
 name_zh: "《Journal of Public Economics》贡献凝练"
+description_ar: "استخدم هذه المهارة عندما تحتاج مساهمة مخطوطة مجلة الاقتصاد العام (JPubE) إلى صقل — ما الذي تعلّمه الورقة عن الدور الاقتصادي للحكومة، ولماذا يهم للسياسة، وكيف تدفع نظرية المالية العامة أو أدلتها قدماً. تؤطر المساهمة؛ ولا تستعرض الأدبيات (استخدم jpube-literature-positioning) ولا تجري التحليل."
 description_zh: "提炼《Journal of Public Economics》（JPubE）稿件的贡献：说清论文揭示了政府经济角色的什么新认识、对政策为何重要，以及如何推进公共财政理论或证据。只做贡献框定，不代替文献检索或数据分析。"
 examples_zh:
   - "我的 JPubE 稿子有干净的估计，但看不出政策含义，帮我提炼一句话贡献"
   - "审稿人问这篇文章对政府政策的新认识是什么，帮我重写引言贡献段"
+examples_ar:
+  - "استخدم صياغة المساهمة في JPubE لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة في JPubE على مشروعي الحالي"
 ---
 
 # Contribution Framing (jpube-contribution-framing)

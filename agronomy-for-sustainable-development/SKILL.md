@@ -1,5 +1,6 @@
 ---
 name: "agronomy-for-sustainable-development"
+name_ar: "Agronomy for Sustainable Development"
 description: >-
   Use when targeting Agronomy for Sustainable Development or deciding whether an agronomy / farming-systems manuscript fits this venue. Encodes the journal's fit, the explicit-and-evidenced sustainability-contribution bar, evidence and data-reporting expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - agronomy
   - sustainable
@@ -16,10 +18,14 @@ examples:
   - Use agronomy for sustainable development for this task
   - Help me apply agronomy for sustainable development to my current project
 name_zh: "《Agronomy for Sustainable Development》期刊匹配"
+description_ar: "يُستخدم عند استهداف Agronomy for Sustainable Development أو تقرير مدى ملاءمة مخطوطة زراعة / نظم مزرعية لهذا المحفل. يضبط ملاءمة المجلة، وعتبة الإسهام الصريح والمدعوم بالأدلة في الاستدامة، وتوقعات الأدلة والإبلاغ عن البيانات، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "核实农学或农业系统稿件是否契合 Springer 的《Agronomy for Sustainable Development》：要求明确且有事证的环境、经济或社会可持续性贡献，涵盖田间研究、综述和荟萃分析，而非把可持续当装饰。"
 examples_zh:
   - "我的免耕试验投 Agronomy for Sustainable Development 够不够格？"
   - "怎么把这篇只报告产量的田间研究改写为有明确可持续性证据的稿件？"
+examples_ar:
+  - "استخدم Agronomy for Sustainable Development لهذه المهمة"
+  - "ساعدني في تطبيق Agronomy for Sustainable Development على مشروعي الحالي"
 ---
 
 # Agronomy for Sustainable Development (agronomy-for-sustainable-development)

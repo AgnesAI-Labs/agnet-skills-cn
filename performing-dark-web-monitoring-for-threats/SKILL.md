@@ -1,5 +1,6 @@
 ---
 name: "performing-dark-web-monitoring-for-threats"
+name_ar: "مراقبة الويب المظلم للتهديدات"
 description: >-
   Dark web monitoring involves systematically scanning Tor hidden services, underground forums, paste sites, and dark web marketplaces to identify threats targeting an organization, including leaked cre
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dark
   - web
@@ -16,10 +18,14 @@ examples:
   - Use performing dark web monitoring for threats for this task
   - Help me apply performing dark web monitoring for threats to my current project
 name_zh: "暗网威胁监控"
+description_ar: "تتضمن مراقبة الويب المظلم فحص خدمات Tor المخفية والمنتديات السرية ومواقع اللصق وأسواق الويب المظلم منهجيًا لتحديد التهديدات التي تستهدف مؤسسة، بما فيها بيانات الاعتماد المسربة."
 description_zh: "系统扫描 Tor 隐藏服务、地下论坛、paste 站点和暗网交易市场，发现针对本组织的泄露凭据、数据泄露、攻击者讨论与漏洞利用工具的动向，并搭建基于 Tor 采集工具与关键词告警的监控流程。"
 examples_zh:
   - "帮我搭一套监控暗网论坛和 paste 站点里泄露凭据的告警流程"
   - "分析这批暗网采集结果，看有没有针对我们公司的品牌提及或凭据泄露"
+examples_ar:
+  - "استخدم مراقبة الويب المظلم للتهديدات لهذه المهمة"
+  - "ساعدني في تطبيق مراقبة الويب المظلم للتهديدات على مشروعي الحالي"
 ---
 # Performing Dark Web Monitoring for Threats
 

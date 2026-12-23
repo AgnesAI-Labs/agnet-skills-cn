@@ -1,5 +1,6 @@
 ---
 name: "ngeo-workflow"
+name_ar: "سير عمل Nature Geoscience"
 description: >-
   Use when deciding which ngeo-* sub-skill to invoke next, or when sequencing manuscript work from scope-fit through revision for a Nature Geoscience (Nat. Geosci.) manuscript. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use ngeo workflow for this task
   - Help me apply ngeo workflow to my current project
 name_zh: "《Nature Geoscience》项目流程"
+description_ar: "استخدمه عند تقرير أي مهارة ngeo-* فرعية تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من ملاءمة النطاق إلى المراجعة لمخطوطة Nature Geoscience (Nat. Geosci.). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "Nature Geoscience 稿件各阶段的路由器：根据当前进度判断下一步该用哪个 ngeo 子技能，并给出从选刊范围匹配到审稿回复的整体顺序。技能在稿件写到一半、想改投更合适的期刊，或不确定该先处理结果框定还是方法时提供流程指引。"
 examples_zh:
   - "我的 Nature Geoscience 稿子刚完成分析，整个流程下一步该做什么？"
   - "帮我排一下投 Nature Geoscience 从范围匹配到返修的完整步骤"
+examples_ar:
+  - "استخدم سير عمل Nature Geoscience لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Workflow (ngeo-workflow)

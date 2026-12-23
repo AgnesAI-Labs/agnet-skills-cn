@@ -1,17 +1,23 @@
 ---
 name: azure-deployment-preflight
+name_ar: "فحص نشر Azure المسبق"
 name_zh: "Azure 部署预检"
+description_ar: "يجري تحققًا شاملًا قبل النشر لنشرات Bicep إلى Azure، بما في ذلك التحقق من صحة صيغة القالب وتحليل what-if وفحوصات الأذونات. استخدم هذه المهارة قبل أي نشر إلى Azure لمعاينة التغييرات وتحديد مشكلات محتملة وضمان نجاح النشر. يُفعَّل عندما يذكر المستخدمون النشر إلى Azure أو التحقق من ملفات Bicep أو فحص أذونات النشر أو معاينة تغييرات البنية التحتية أو تشغيل what-if أو التحضير لـ azd provision."
 description: Performs comprehensive preflight validation of Bicep deployments to Azure, including template syntax validation, what-if analysis, and permission checks. Use this skill before any deployment to Azure to preview changes, identify potential issues, and ensure the deployment will succeed. Activate when users mention deploying to Azure, validating Bicep files, checking deployment permissions, previewing infrastructure changes, running what-if, or preparing for azd provision.
 description_zh: "对 Bicep 部署做全面预检：模板语法校验、what-if 变更预览与权限检查，兼容 az 和 azd 两种流程。任何 Azure 部署执行前使用，提前发现会导致失败的问题。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Validate this Bicep file before deploying"
   - "Run a what-if preview of the deployment"
 examples_zh:
   - "部署前校验一下这个 Bicep 文件"
   - "用 what-if 预览这次部署的变更"
+examples_ar:
+  - "تحقق من ملف Bicep هذا قبل النشر"
+  - "شغّل معاينة what-if للنشر"
 author: GitHub
 version: 1.0.0
 tags:

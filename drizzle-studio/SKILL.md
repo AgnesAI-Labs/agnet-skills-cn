@@ -1,5 +1,6 @@
 ---
 name: drizzle-studio
+name_ar: "Drizzle Studio"
 description: >-
   Explore and manage databases with Drizzle Studio. Use when a user asks to
   browse database contents visually, inspect tables and data, run ad-hoc
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - drizzle
   - database
@@ -22,11 +24,15 @@ examples:
   - Use drizzle studio for this task
   - Help me apply drizzle studio to my current project
 name_zh: "Drizzle Studio 数据库浏览"
+description_ar: "استكشف قواعد البيانات وأدرها باستخدام Drizzle Studio. استخدمها عندما يطلب المستخدم تصفّح محتويات قاعدة البيانات بصريًا، أو فحص الجداول والبيانات، أو تشغيل استعلامات مخصصة، أو إدارة سجلات قاعدة البيانات عبر واجهة رسومية، أو تنقيح مشكلات قواعد البيانات، أو استخدام بديل خفيف لـ pgAdmin أو DBeaver. تغطي الإعداد مع Drizzle ORM، والاستخدام المستقل، وتصفّح البيانات، والتصفية، والتحرير المضمّن."
 description_zh: >-
   在浏览器中可视化浏览和管理数据库，查看表结构与数据、筛选、内联编辑记录、运行 SQL 查询，是 pgAdmin 或 DBeaver 的轻量替代。
 examples_zh:
   - "启动 Drizzle Studio 看一下本地 SQLite 数据库里的表和数据"
   - "在生产数据库里查一下这个用户为什么没显示订单"
+examples_ar:
+  - "استخدم Drizzle Studio لهذه المهمة"
+  - "ساعدني في تطبيق Drizzle Studio على مشروعي الحالي"
 ---
 
 # Drizzle Studio

@@ -1,5 +1,6 @@
 ---
 name: mysql
+name_ar: "MySQL"
 description: >-
   MySQL is an open-source relational database server. Use when you need to
   install MySQL,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - mysql
   - sql
@@ -24,11 +26,15 @@ examples:
   - Use mysql for this task
   - Help me apply mysql to my current project
 name_zh: "MySQL 数据库管理"
+description_ar: "MySQL خادم قواعد بيانات علائقية مفتوح المصدر. استخدمه عندما تحتاج إلى تثبيت MySQL، أو تصميم الجداول، أو إضافة الفهارس، أو كتابة الاستعلامات، أو إعداد التكرار، أو أخذ النسخ الاحتياطية، أو الاتصال من Node.js (mysql2) أو Python (mysql-connector-python)."
 description_zh: >-
   MySQL 开源关系数据库的安装与使用指南，涵盖 CLI 基础、模式设计与索引策略、Node.js 和 Python 客户端、主从复制、备份维护以及 LTS 版本选择。
 examples_zh:
   - "帮我在 Ubuntu 上安装 MySQL 9.7 LTS，并建一个带索引的订单表"
   - "用 Node.js 的 mysql2 连接 MySQL，配置主从复制并做定时备份"
+examples_ar:
+  - "استخدم MySQL لهذه المهمة"
+  - "ساعدني في تطبيق MySQL على مشروعي الحالي"
 ---
 
 # MySQL

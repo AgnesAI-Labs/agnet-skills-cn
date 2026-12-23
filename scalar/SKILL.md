@@ -1,5 +1,6 @@
 ---
 name: scalar
+name_ar: "Scalar"
 description: >-
   Scalar renders an OpenAPI document as interactive API documentation with a
   built-in request client, and ships a CLI to validate, lint, bundle, mock and
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - openapi
   - api-documentation
@@ -22,11 +24,15 @@ examples:
   - Use scalar for this task
   - Help me apply scalar to my current project
 name_zh: "Scalar API 文档"
+description_ar: "يعرض Scalar مستند OpenAPI كتوثيق API تفاعلي مع عميل طلبات مدمج، ويوفر CLI للتحقق من المواصفات وفحصها وحزمها ومحاكاتها ومعاينتها. يُستخدم عند طلب «إضافة توثيق API إلى تطبيق Express/Fastify/Hono»، أو «استبدال Swagger UI»، أو «معاينة openapi.yaml الخاص بي»، أو «فحص ملف OpenAPI»، أو «محاكاة API من مواصفة»، أو «خدمة صفحة مرجعية من مواصفة»."
 description_zh: >-
   Scalar 将 OpenAPI 文档渲染为可交互的 API 文档页面并内置请求客户端，同时提供 CLI 校验、lint、打包、mock 和本地预览，可挂载到 Express、Fastify、Hono 等框架。
 examples_zh:
   - "给这个 Express 服务加上 Scalar 交互式 API 文档页面"
   - "用 Scalar CLI 校验 openapi.yaml 并 mock 这个接口给前端联调"
+examples_ar:
+  - "استخدم Scalar لهذه المهمة"
+  - "ساعدني في تطبيق Scalar على مشروعي الحالي"
 ---
 
 # Scalar — Interactive API reference and OpenAPI CLI

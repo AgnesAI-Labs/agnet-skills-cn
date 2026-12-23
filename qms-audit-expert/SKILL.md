@@ -1,5 +1,6 @@
 ---
 name: qms-audit-expert
+name_ar: "خبير تدقيق QMS"
 description: >-
   Use for ISO 13485 internal audits: planning the program, running an audit,
   classifying findings or preparing for an external audit. Optimizes the
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - qms
   - audit
@@ -18,11 +20,15 @@ examples:
   - Use qms audit expert for this task
   - Help me apply qms audit expert to my current project
 name_zh: "ISO 13485 内部审核"
+description_ar: "استخدمها للتدقيقات الداخلية لـ ISO 13485: تخطيط البرنامج وتنفيذ التدقيق وتصنيف النتائج أو التحضير لتدقيق خارجي. تحسّن الجدول بـ audit_schedule_optimizer.py."
 description_zh: >-
   面向医疗器械 ISO 13485 质量管理体系的内部审核方法，涵盖年度审核计划、按风险确定审核频次、按条款确定范围、审核执行与证据收集、不符合项分级和外部审核准备。
 examples_zh:
   - "帮我制定明年的 ISO 13485 内部审核计划，按风险等级安排频次"
   - "按 8.5 条款列出这次内审的提问清单和不合格项分级标准"
+examples_ar:
+  - "استخدم خبير تدقيق QMS لهذه المهمة"
+  - "ساعدني في تطبيق خبير تدقيق QMS على مشروعي الحالي"
 ---
 
 # QMS Audit Expert

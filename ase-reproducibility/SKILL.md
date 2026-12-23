@@ -1,5 +1,6 @@
 ---
 name: "ase-reproducibility"
+name_ar: "قابلية إعادة الإنتاج في ASE"
 description: >-
   Use when building the open-science and reproducibility story for an ASE (IEEE/ACM Automated Software Engineering) submission, covering the mandatory Data Availability Statement, anonymized-but-runnable tools, tool and subject-system provenance pinning, cached LLM outputs, and staging for the ACM Available/Reusable artifact badges.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use ase reproducibility for this task
   - Help me apply ase reproducibility to my current project
 name_zh: "ASE 可复现性"
+description_ar: "يُستخدم عند بناء قصة العلوم المفتوحة وقابلية إعادة الإنتاج لتقديم ASE (IEEE/ACM Automated Software Engineering)، بما يغطي بيان Data Availability الإلزامي والأدوات المجهولة لكن القابلة للتشغيل وتثبيت أصل الأدوات وأنظمة الهدف ومخرجات LLM المخزنة مؤقتًا وتجهيز شارات ACM Available/Reusable للمصنوعات."
 description_zh: "为 ASE 投稿构建开放科学与可复现性材料：正文必填的数据可用性声明、匿名但可运行的工具、工具与被试系统的版本锁定、缓存的 LLM 输出，并为 ACM Available/Reusable 产物徽章提前铺路。"
 examples_zh:
   - "ASE 投稿要求数据可用性声明，帮我写清楚工具、数据集和匿名链接该怎么填"
   - "我的 ASE 工具用了 LLM，怎么保存缓存输出和版本信息让审稿人能复现？"
+examples_ar:
+  - "استخدم قابلية إعادة الإنتاج في ASE لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة الإنتاج في ASE على مشروعي الحالي"
 ---
 
 # ASE Reproducibility

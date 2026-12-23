@@ -1,5 +1,6 @@
 ---
 name: "aeja-writing-style"
+name_ar: "أسلوب الكتابة AEJ: Applied"
 description: >-
   Use when revising the prose, abstract, and introduction of an American Economic Journal: Applied Economics (AEJ: Applied) manuscript so the design and headline estimate land in the first paragraph in AEA house style. Polishes exposition; it does not change the result (aeja-identification / aeja-robustness) or the exhibits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - style
@@ -15,10 +17,14 @@ examples:
   - Use aeja writing style for this task
   - Help me apply aeja writing style to my current project
 name_zh: "《American Economic Journal: Applied Economics》写作规范"
+description_ar: "يُستخدم عند مراجعة نثر وملخص ومقدمة مخطوطة American Economic Journal: Applied Economics (AEJ: Applied) بحيث يظهر التصميم والتقدير الرئيسي في الفقرة الأولى بأسلوب AEA الداخلي. يصقل العرض؛ ولا يغيّر النتيجة (aeja-identification / aeja-robustness) أو المعروضات."
 description_zh: "按 AEA 文风修订 AEJ: Applied 稿件的行文、摘要和引言：让研究设计和核心估计出现在第一段，按问题—识别难点—设计—估计—机制—启示的弧线组织，使非领域专家也能迅速抓住问题与答案。"
 examples_zh:
   - "帮我重写 AEJ Applied 的引言，第一段就要点出问题和核心估计"
   - "我的摘要没写核心数值和不确定性，该怎么改？"
+examples_ar:
+  - "استخدم أسلوب الكتابة AEJ: Applied لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AEJ: Applied على مشروعي الحالي"
 ---
 
 # Writing Style (aeja-writing-style)

@@ -1,17 +1,23 @@
 ---
 name: freecad-scripts
+name_ar: "سكربتات FreeCAD"
 name_zh: "FreeCAD 脚本"
+description_ar: "مهارة خبيرة لكتابة سكربتات ومقاطع وماكينات أتمتة FreeCAD بلغة Python. استخدمه عند طلب إنشاء نماذج FreeCAD، أو كائنات بارامترية، أو سكربتات Part/Mesh/Sketcher، أو أدوات ورشة عمل، أو نوافذ حوار PySide، أو معالجة مشهد Coin3D، أو أي مهمة باستخدام FreeCAD Python API. يغطي أساسيات سكربتات FreeCAD، وإنشاء الهندسة، وكائنات FeaturePython، وأدوات الواجهة، وتطوير المقاطع."
 description: Expert skill for writing FreeCAD Python scripts, macros, and automation. Use when asked to create FreeCAD models, parametric objects, Part/Mesh/Sketcher scripts, workbench tools, GUI dialogs with PySide, Coin3D scenegraph manipulation, or any FreeCAD Python API task. Covers FreeCAD scripting basics, geometry creation, FeaturePython objects, interface tools, and macro development.
 description_zh: "FreeCAD 的 Python 脚本、宏与自动化：参数化对象、Part/Mesh/Sketcher 脚本、工作台工具、PySide GUI 对话框与场景图操作。写 FreeCAD 自动化脚本时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Write a script to model this parametric part"
   - "Automate batch exports with a macro"
 examples_zh:
   - "写个脚本生成这个参数化零件"
   - "用宏批量导出模型"
+examples_ar:
+  - "اكتب سكربتًا لنمذجة هذا الجزء البارامتري"
+  - "أتمت التصدير الدفعي باستخدام مقطع"
 author: GitHub
 version: 1.0.0
 tags:

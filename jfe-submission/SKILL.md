@@ -1,5 +1,6 @@
 ---
 name: "jfe-submission"
+name_ar: "التقديم — JFE"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Financial Economics (JFE) manuscript — formatting, anonymity, references, exhibits, code/data deposit, the editorial system, and the submission fee. Checks submission readiness; it does not revise the science.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jfe submission for this task
   - Help me apply jfe submission to my current project
 name_zh: "《Journal of Financial Economics》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Financial Economics (JFE) — التنسيق، وإخفاء الهوية، والمراجع، والعروض، وإيداع الكود/البيانات، والنظام التحريري، ورسم التقديم. تفحص جاهزية التقديم؛ ولا تراجع العلم."
 description_zh: "向《Journal of Financial Economics》（JFE）提交前的最终预检：排版、匿名、参考文献、图表、代码与数据存放、Editorial Manager 系统以及 850 美元投稿费等逐项核对。"
 examples_zh:
   - "这周要投 JFE，帮我按 Editorial Manager 的要求检查匿名稿和附件文件"
   - "JFE 的投稿费和代码存放要求是什么？帮我核一遍投稿前清单"
+examples_ar:
+  - "استخدم التقديم — JFE لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JFE على مشروعي الحالي"
 ---
 
 # Submission Preflight (jfe-submission)

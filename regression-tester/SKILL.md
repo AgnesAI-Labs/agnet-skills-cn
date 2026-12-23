@@ -1,5 +1,6 @@
 ---
 name: regression-tester
+name_ar: "مختبر الانحدار"
 description: >-
   Generate and run regression tests after code refactoring to verify behavior is
   preserved. Use when someone has refactored code and needs to confirm nothing
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - regression-testing
   - refactoring
@@ -22,11 +24,15 @@ examples:
   - Use regression tester for this task
   - Help me apply regression tester to my current project
 name_zh: "重构回归测试"
+description_ar: "توليد اختبارات الانحدار وتشغيلها بعد إعادة هيكلة الكود للتحقق من الحفاظ على السلوك. يُستخدم عندما يعيد شخص هيكلة الكود ويحتاج إلى التأكد من عدم كسر أي شيء — خصوصًا عندما تكون تغطية الاختبارات الحالية غير كافية. كلمات الإطلاق: اختبار الانحدار، التحقق من إعادة الهيكلة، الحفاظ على السلوك، اختبار قبل/بعد، هل كسرت شيئًا، شبكة أمان إعادة الهيكلة، اختبار اللقطة."
 description_zh: >-
   在代码重构后分析变更范围、识别公共接口和行为契约并生成针对性回归测试，对照新旧实现验证行为保持一致，弥补现有测试覆盖的不足。
 examples_zh:
   - "我刚重构了支付模块，帮我生成回归测试确认行为没变"
   - "提取服务层之后原有测试不够用，补一套新旧对比回归测试"
+examples_ar:
+  - "استخدم مختبر الانحدار لهذه المهمة"
+  - "ساعدني في تطبيق مختبر الانحدار على مشروعي الحالي"
 ---
 
 # Regression Tester

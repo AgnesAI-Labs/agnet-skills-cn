@@ -1,5 +1,6 @@
 ---
 name: azure-image-builder
+name_ar: "Azure Image Builder"
 description: >-
   Build Azure managed images and Azure Compute Gallery images with Packer. Use
   when creating custom images for Azure VMs.
@@ -9,6 +10,7 @@ license: MPL-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - azure
   - image
@@ -17,11 +19,15 @@ examples:
   - Use azure image builder for this task
   - Help me apply azure image builder to my current project
 name_zh: "Azure 镜像构建"
+description_ar: "يبني صور Azure المُدارة وصور Azure Compute Gallery باستخدام Packer. يُستخدم عند إنشاء صور مخصصة لأجهزة Azure VM."
 description_zh: >-
   使用 Packer 的 azure-arm builder 构建 Azure 托管镜像和 Azure Compute Gallery 镜像，可配置服务主体或托管标识认证，用于自定义 Azure 虚拟机镜像。
 examples_zh:
   - "用 Packer 写一个构建 Azure 托管镜像的模板"
   - "帮我把自定义镜像同时发布到 Azure Compute Gallery"
+examples_ar:
+  - "استخدم Azure Image Builder لهذه المهمة"
+  - "ساعدني في تطبيق Azure Image Builder على مشروعي الحالي"
 ---
 
 # Azure Image Builder

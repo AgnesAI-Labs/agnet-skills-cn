@@ -1,5 +1,6 @@
 ---
 name: "testing-for-open-redirect-vulnerabilities"
+name_ar: "اختبار ثغرات إعادة التوجيه المفتوح"
 description: >-
   Identifies and exploits open redirect vulnerabilities by analyzing URL redirection parameters (next, url, redirect, return, goto), applying bypass techniques, and chaining findings into phishing or token-theft exploits, using Burp Suite/OWASP ZAP and Burp Collaborator. Use when testing login/logout flows, OAuth redirect_uri handling, or SSO redirect validation.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - open
   - redirect
@@ -16,10 +18,14 @@ examples:
   - Use testing for open redirect vulnerabilities for this task
   - Help me apply testing for open redirect vulnerabilities to my current project
 name_zh: "开放重定向漏洞测试"
+description_ar: "يحدد ويستغل ثغرات إعادة التوجيه المفتوح عبر تحليل معاملات إعادة توجيه URL (next وurl وredirect وreturn وgoto) وتطبيق تقنيات التجاوز وسلسلة النتائج في هجمات تصيد احتيالي أو سرقة رموز، باستخدام Burp Suite/OWASP ZAP وBurp Collaborator. يُستخدم عند اختبار تدفقات تسجيل الدخول/الخروج أو معالجة redirect_uri في OAuth أو التحقق من إعادة توجيه SSO."
 description_zh: "识别并利用开放重定向漏洞：分析 next、url、redirect、return、goto 等 URL 参数，尝试各种绕过技巧，并用 Burp Collaborator 验证，可串联钓鱼或令牌窃取利用链。"
 examples_zh:
   - "检查登录后的跳转参数有没有开放重定向漏洞"
   - "测试这个 OAuth 接口的 redirect_uri 校验，看能不能跳转到外部域名"
+examples_ar:
+  - "استخدم اختبار ثغرات إعادة التوجيه المفتوح لهذه المهمة"
+  - "ساعدني في تطبيق اختبار ثغرات إعادة التوجيه المفتوح على مشروعي الحالي"
 ---
 
 # Testing for Open Redirect Vulnerabilities

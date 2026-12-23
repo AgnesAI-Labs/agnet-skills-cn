@@ -1,17 +1,23 @@
 ---
 name: wiki-llms-txt
+name_ar: "ملفات llms.txt للويكي"
 name_zh: "wiki 生成 llms.txt"
+description_ar: "يولّد ملفي llms.txt وllms-full.txt لتوثيق مشروع ملائم لنماذج اللغة وفق مواصفة llms.txt. يُستخدم عندما يريد المستخدم إنشاء ملخصات قابلة للقراءة لنماذج اللغة، أو ملفات llms.txt، أو جعل الويكي متاحًا لنماذج اللغة."
 description: Generates llms.txt and llms-full.txt files for LLM-friendly project documentation following the llms.txt specification. Use when the user wants to create LLM-readable summaries, llms.txt files, or make their wiki accessible to language models.
 description_zh: "按 llms.txt 规范生成 llms.txt 与 llms-full.txt，让 wiki 文档对 LLM 友好可读。要让语言模型读懂项目文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate llms.txt for our wiki"
   - "Make the docs LLM-readable"
 examples_zh:
   - "给我们的 wiki 生成 llms.txt"
   - "让文档对大模型友好"
+examples_ar:
+  - "ولّد llms.txt للويكي الخاص بنا"
+  - "اجعل التوثيق قابلًا للقراءة لنماذج اللغة"
 author: Microsoft
 version: 1.0.0
 tags:

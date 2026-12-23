@@ -1,6 +1,8 @@
 ---
 name: azure-storage-queue-py
+name_ar: "Azure Queue Storage لـ Python"
 name_zh: "队列存储 Python"
+description_ar: "SDK الخاص بـ Azure Queue Storage لـ Python. تُستخدم لوضع الرسائل في قوائم انتظار بشكل موثوق وتوزيع المهام والمعالجة غير المتزامنة. المحفزات: «queue storage»، «QueueServiceClient»، «QueueClient»، «message queue»، «dequeue»."
 description: |-
   Azure Queue Storage SDK for Python. Use for reliable message queuing, task distribution, and asynchronous processing.
   Triggers: "queue storage", "QueueServiceClient", "QueueClient", "message queue", "dequeue".
@@ -8,12 +10,16 @@ description_zh: "Azure Queue Storage Python SDK：可靠的消息排队、任务
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Queue background jobs in Python"
   - "Dequeue and process messages"
 examples_zh:
   - "把后台任务丢进队列"
   - "取出并处理队列消息"
+examples_ar:
+  - "ضع مهام الخلفية في قائمة الانتظار في Python"
+  - "أخرج الرسائل من قائمة الانتظار وعالجها"
 author: Microsoft
 version: 1.0.0
 tags:

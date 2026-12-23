@@ -1,17 +1,23 @@
 ---
 name: copywriting
+name_ar: "كتابة النصوص التسويقية"
 name_zh: "转化文案撰写"
+description_ar: "عندما يريد المستخدم كتابة أو إعادة كتابة نص صفحة (الرئيسية، الهبوط، التسعير، الميزات)، أو يسأل عن العنوان أو الوعد أو الرسالة التي يجب أن يقود بها. يشخّص المدخل أولاً (موجز فارغ، أو صوت حقيقي، أو تعديل نقطي) ويغيّر فقط ما تتطلبه الحالة. يجب أن تكون الادعاءات قابلة للدعم؛ والادعاء المرفوض يسمي الدليل الذي قد يفتحه. لا علامات ذكاء اصطناعي مثل «ليس X، بل Y» أو «لا X، لا Y، لا Z». للتحرير، انظر copy-editing. للرسائل، انظر emails. للعرض، انظر offers."
 description: "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names the evidence that would unlock it. No AI tells like 'it's not X, it's Y' or 'no X, no Y, no Z'. For editing, see copy-editing. For emails, see emails. For the offer, see offers."
 description_zh: "撰写或重写页面文案（首页、落地页、定价、功能页），并回答该用哪个标题、承诺或主打信息。先诊断输入再只改该改的，宣称必须有据可依，并杜绝 AI 腔。写营销文案时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Rewrite our homepage copy"
   - "Which headline should lead the pricing page?"
 examples_zh:
   - "重写一下我们首页的文案"
   - "定价页该用哪个主打标题？"
+examples_ar:
+  - "أعد كتابة نص صفحتنا الرئيسية"
+  - "أي عنوان يجب أن يقود صفحة التسعير؟"
 author: Corey Haines
 version: 2.3.6
 tags:

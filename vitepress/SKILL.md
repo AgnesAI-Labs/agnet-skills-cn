@@ -1,5 +1,6 @@
 ---
 name: vitepress
+name_ar: "توثيق VitePress"
 description: >-
   Builds documentation sites with VitePress, the Vite-powered static site
   generator. Use when a user asks to create docs, configure VitePress themes,
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - documentation
   - static-site
@@ -20,11 +22,15 @@ examples:
   - Use vitepress for this task
   - Help me apply vitepress to my current project
 name_zh: "VitePress 文档站"
+description_ar: "يبني مواقع التوثيق باستخدام VitePress، مولّد المواقع الثابتة المدعوم بـ Vite. يُستخدم عندما يطلب المستخدم إنشاء توثيق أو تهيئة سمات VitePress أو إضافة صفحات مخصصة أو النشر إلى GitHub Pages أو التوسيع بمكوّنات Vue."
 description_zh: >-
   使用基于 Vite 的静态站点生成器 VitePress 搭建文档网站，支持默认主题定制、自定义页面、Markdown 扩展、在 Markdown 中嵌入 Vue 组件并部署到 GitHub Pages。
 examples_zh:
   - "用 VitePress 给这个 SDK 搭一个文档站，配置侧边栏导航并部署到 GitHub Pages"
   - "在 VitePress 文档里加一个自定义容器和可交互的 Vue 组件示例"
+examples_ar:
+  - "استخدم توثيق VitePress لهذه المهمة"
+  - "ساعدني في تطبيق توثيق VitePress على مشروعي الحالي"
 ---
 
 # VitePress — Vite-Powered Documentation Site

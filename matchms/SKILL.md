@@ -1,5 +1,6 @@
 ---
 name: matchms
+name_ar: "matchms"
 description: >-
   Processes, cleans, compares, and searches tandem mass spectra with matchms.
   Use for MS/MS file I/O, metadata harmonization, peak filtering, spectral
@@ -12,17 +13,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - matchms
 examples:
   - Use matchms for this task
   - Help me apply matchms to my current project
 name_zh: "matchms 质谱分析"
+description_ar: "يعالج وينظف ويقارن ويبحث أطياف الكتلة التandemية باستخدام matchms. استخدمه لإدخال/إخراج ملفات MS/MS، وتوحيد البيانات الوصفية، وتصفية القمم، وتشابه الأطياف، ومطابقة المكتبات، ومصفوفات الدرجات، وشبكات التشابه الجزيئي. استخدم pyopenms بدلاً منه للكشف عن ميزات LC-MS أو خطوط البروتيوميات."
 description_zh: >-
   基于 matchms 处理、清洗和检索串联质谱数据，支持 MS/MS 文件读写、元数据统一、峰过滤、谱图相似度计算、谱库匹配与分子相似性网络。
 examples_zh:
   - "用 matchms 清洗这批 MGF 谱图并按余弦相似度匹配参考谱库"
   - "帮我构建 200 张谱图的相似度矩阵并提取每个查询的最佳匹配"
+examples_ar:
+  - "استخدم matchms لهذه المهمة"
+  - "ساعدني في تطبيق matchms على مشروعي الحالي"
 ---
 
 # Matchms

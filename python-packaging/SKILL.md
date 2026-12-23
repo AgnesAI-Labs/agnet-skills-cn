@@ -1,5 +1,6 @@
 ---
 name: python-packaging
+name_ar: "حزم Python"
 description: >-
   Create distributable Python packages with proper project structure,
   setup.py/pyproject.toml, and publishing to PyPI. Use when packaging Python
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - packaging
@@ -17,11 +19,15 @@ examples:
   - Use python packaging for this task
   - Help me apply python packaging to my current project
 name_zh: "Python 打包发布"
+description_ar: "أنشئ حزم Python قابلة للتوزيع بهيكل مشروع صحيح وsetup.py/pyproject.toml والنشر إلى PyPI. استخدمها عند حزم مكتبات Python أو إنشاء أدوات CLI أو توزيع شيفرة Python."
 description_zh: >-
   使用 pyproject.toml 等现代工具创建和分发 Python 包，涵盖 src 与扁平目录布局、构建后端、wheel 与源码分发、命令行入口以及发布到 PyPI。
 examples_zh:
   - "帮我用 pyproject.toml 把这个库打包并发布到 PyPI"
   - "给这个 Python 项目配置 src 目录布局和命令行入口，生成 wheel 包"
+examples_ar:
+  - "استخدم حزم Python لهذه المهمة"
+  - "ساعدني في تطبيق حزم Python على مشروعي الحالي"
 ---
 
 # Python Packaging

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-texml-curl"
+name_ar: "TeXML — REST API (curl)"
 description: >-
   Build voice applications using TeXML markup language (TwiML-compatible). Manage applications, calls, conferences, recordings, queues, and streams. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - texml
@@ -16,10 +18,14 @@ examples:
   - Use telnyx texml curl for this task
   - Help me apply telnyx texml curl to my current project
 name_zh: "Telnyx TeXML 语音应用（cURL）"
+description_ar: "ابنِ تطبيقات صوتية بلغة ترميز TeXML (المتوافقة مع TwiML). أدِر التطبيقات والمكالمات والمؤتمرات والتسجيلات والطوابير والتدفقات. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "通过 REST API 构建 TwiML 兼容的 TeXML 语音应用，管理语音应用、通话、会议、录音、队列与音频流，适合需要直接构造 HTTP 请求的集成。"
 examples_zh:
   - "用 curl 创建一个 TeXML 语音应用并配置来电回调地址"
   - "给我一段用 TeXML 控制会议和录音的 curl 示例"
+examples_ar:
+  - "استخدم TeXML — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق TeXML — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

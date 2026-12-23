@@ -1,5 +1,6 @@
 ---
 name: grpo-rl-training
+name_ar: "تدريب GRPO/RL"
 description: >-
   Expert guidance for GRPO/RL fine-tuning with TRL for reasoning and
   task-specific model training
@@ -9,6 +10,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - post-training
   - reinforcement learning
@@ -20,11 +22,15 @@ examples:
   - Use grpo rl training for this task
   - Help me apply grpo rl training to my current project
 name_zh: "GRPO 强化学习微调"
+description_ar: "إرشاد خبير للضبط الدقيق بـ GRPO/RL باستخدام TRL لتدريب نماذج الاستدلال والمهام المحددة."
 description_zh: >-
   基于 TRL 库使用 GRPO 强化学习微调语言模型，通过自定义奖励函数约束输出格式、提升推理能力并完成数学、代码等可验证任务，同时给出训练配置与常见坑。
 examples_zh:
   - "用 TRL 跑 GRPO 微调，让模型按指定 JSON 格式输出并提升数学推理。"
   - "我的 GRPO 训练奖励一直不涨，检查一下奖励函数设计和训练配置。"
+examples_ar:
+  - "استخدم تدريب GRPO/RL لهذه المهمة"
+  - "ساعدني في تطبيق تدريب GRPO/RL على مشروعي الحالي"
 ---
 
 # GRPO/RL Training with TRL

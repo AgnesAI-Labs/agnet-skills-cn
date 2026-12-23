@@ -1,5 +1,6 @@
 ---
 name: hermes-agent
+name_ar: "Hermes Agent"
 description: >-
   Hermes Agent is Nous Research's open-source self-improving AI agent: a
   terminal and messaging-gateway agent that saves memories, writes and patches
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - agents
   - self-improving
@@ -24,11 +26,15 @@ examples:
   - Use hermes agent for this task
   - Help me apply hermes agent to my current project
 name_zh: "Hermes Agent 智能体"
+description_ar: "Hermes Agent وكيل ذكاء اصطناعي مفتوح المصدر ذاتي التحسين من Nous Research: وكيل طرفية وبوابة مراسلة يحفظ الذكريات ويكتب مهاراته ويعدّلها من التجربة ويبحث في جلساته السابقة. استخدمه عندما يطلب المستخدم تثبيت Hermes Agent أو ضبطه، أو اختيار مزوّد النموذج، أو فحص ما يتعلمه أو تقييده (الذاكرة والمهارات والمراجعة الخلفية والمنسق)، أو تضمينه في Python، أو بناء وكيل ذكاء اصطناعي ذاتي التحسين أو مساعد متكيف يتحسن مع الاستخدام."
 description_zh: >-
   Hermes Agent 是 Nous Research 开源的自我改进 AI 智能体，可在终端和消息网关中运行，能保存记忆、从经验中编写和修补技能并检索历史会话，也可嵌入 Python 使用。
 examples_zh:
   - "帮我安装 Hermes Agent 并选择模型提供商"
   - "查看 Hermes Agent 最近学到了哪些记忆和技能，哪些需要审核"
+examples_ar:
+  - "استخدم Hermes Agent لهذه المهمة"
+  - "ساعدني في تطبيق Hermes Agent على مشروعي الحالي"
 ---
 
 # Hermes Agent — Self-Improving AI Agents

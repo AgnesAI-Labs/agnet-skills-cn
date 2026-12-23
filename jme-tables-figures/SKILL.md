@@ -1,5 +1,6 @@
 ---
 name: "jme-tables-figures"
+name_ar: "الجداول والأشكال — JME"
 description: >-
   Use when designing the main-text exhibits of a Journal of Monetary Economics (JME) manuscript under the strict 40-page / no-more-than-10-tables-and-figures-combined cap — impulse-response plots, FEVDs, moment tables — and deciding what to push to the online supplementary appendix.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jme tables figures for this task
   - Help me apply jme tables figures to my current project
 name_zh: "《Journal of Monetary Economics》图表制作"
+description_ar: "استخدمها عند تصميم عروض المتن الرئيسي لمخطوطة Journal of Monetary Economics (JME) ضمن السقف الصارم 40 صفحة / ما لا يزيد على 10 جداول وأشكال مجتمعة — رسوم استجابة الصدمات، وFEVDs، وجداول اللحظات — وتقرير ما يُدفع إلى الملحق التكميلي الإلكتروني."
 description_zh: "在 JME 严格的 40 页且图表合计不超过 10 个的限制下设计正文图表：脉冲响应图、方差分解、矩表，并决定哪些推到在线补充附录。"
 examples_zh:
   - "我的 JME 正文图表超 10 个了，帮我决定哪些留正文哪些移在线附录"
   - "帮我重画脉冲响应图，补上置信带、变量标注和冲击说明"
+examples_ar:
+  - "استخدم الجداول والأشكال — JME لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JME على مشروعي الحالي"
 ---
 
 # Tables & Figures (jme-tables-figures)

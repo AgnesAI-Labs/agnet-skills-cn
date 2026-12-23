@@ -1,5 +1,6 @@
 ---
 name: "jpsp-writing-style"
+name_ar: "أسلوب الكتابة في JPSP"
 description: >-
   Use when drafting or polishing the prose of a Journal of Personality and Social Psychology (JPSP) manuscript — long-format APA 7th writing that fits the section's capped introduction and discussion, plus a ≤250-word abstract. Guides style and structure; it does not ghost-write the paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jpsp writing style for this task
   - Help me apply jpsp writing style to my current project
 name_zh: "《Journal of Personality and Social Psychology》写作规范"
+description_ar: "استخدم هذه المهارة عند صياغة أو تحسين نثر مخطوطة مجلة الشخصية وعلم النفس الاجتماعي (JPSP) — كتابة مطولة بأسلوب APA 7th تتلاءم مع مقدمة القسم المحدودة ومناقشته، إضافة إلى ملخص لا يتجاوز 250 كلمة. توجّه الأسلوب والبنية؛ ولا تكتب الورقة نيابة عن المؤلف."
 description_zh: "按 APA 第七版长格式打磨 JPSP 稿件：在栏目规定的引言与讨论字数上限内紧凑展开理论和多研究叙事，并写好不超过 250 词的摘要。指导写作与结构，不代笔整篇论文。"
 examples_zh:
   - "JPSP 的 ASC 引言讨论上限 3500 词，帮我压缩这段并保留理论主线"
   - "帮我把摘要改到 250 词以内，符合 APA 7 的风格"
+examples_ar:
+  - "استخدم أسلوب الكتابة في JPSP لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في JPSP على مشروعي الحالي"
 ---
 
 # Writing Style — Long-Format APA 7th (jpsp-writing-style)

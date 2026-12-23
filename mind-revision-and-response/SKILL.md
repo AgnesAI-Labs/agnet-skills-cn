@@ -1,5 +1,6 @@
 ---
 name: "mind-revision-and-response"
+name_ar: "المراجعة والرد في Mind"
 description: >-
   Use when responding to a Mind decision — a revise-and-resubmit, a reject-with-encouragement, or referee reports to address before resubmitting. The response must answer expert philosophical objections without weakening the thesis, while keeping the manuscript prepared for triple-anonymous review. Structures the revision and the response letter; it does not fabricate new arguments.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - revision
@@ -16,10 +18,14 @@ examples:
   - Use mind revision and response for this task
   - Help me apply mind revision and response to my current project
 name_zh: "《Mind》修改与回复"
+description_ar: "استخدمه عند الرد على قرار Mind — مراجعة وإعادة تقديم، أو رفض مع تشجيع، أو تقارير محكّمين يجب معالجتها قبل إعادة التقديم. يجب أن يجيب الرد على اعتراضات فلسفية خبيرة دون إضعاف الأطروحة، مع إبقاء المخطوطة جاهزة لمراجعة ثلاثية التعمية. يبني هيكل المراجعة وخطاب الرد؛ ولا يختلق حججًا جديدة."
 description_zh: "回应 Mind 的修改再投、鼓励性拒稿或审稿意见，在不削弱原论点的前提下，对专家哲学质疑逐条选择反驳、让步限定或坚持到底，同时保持符合三重匿名要求的稿件。"
 examples_zh:
   - "Mind 给了鼓励重投，帮我写针对每条哲学质疑的回复信"
   - "审稿人说我该让步但我怕削弱论点，帮我规划修改和回应策略"
+examples_ar:
+  - "استخدم المراجعة والرد في Mind لهذه المهمة"
+  - "ساعدني في تطبيق المراجعة والرد في Mind على مشروعي الحالي"
 ---
 
 # Revision & Response (mind-revision-and-response)

@@ -1,5 +1,6 @@
 ---
 name: long-context
+name_ar: "السياق الطويل"
 description: >-
   Extend context windows of transformer models using RoPE, YaRN, ALiBi, and
   position interpolation techniques. Use when processing long documents
@@ -13,6 +14,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emerging techniques
   - long context
@@ -24,11 +26,15 @@ examples:
   - Use long context for this task
   - Help me apply long context to my current project
 name_zh: "长上下文扩展"
+description_ar: "وسّع نوافذ السياق لنماذج المحوّلات باستخدام RoPE وYaRN وALiBi وتقنيات استيفاء المواضع. استخدمه عند معالجة مستندات طويلة (32k-128k+ رمزًا) أو تمديد النماذج المدربة مسبقًا لما يتجاوز حدود السياق الأصلية أو تنفيذ ترميزات موضعية فعالة. يغطي التضمينات الدورانية وانحيازات الانتباه وطرق الاستيفاء واستراتيجيات الاستقراء لنماذج LLMs."
 description_zh: >-
   用 RoPE、YaRN、ALiBi 和位置插值等技术扩展 Transformer 模型的上下文窗口，处理 32k 至 128k 以上的长文档或微调预训练模型。
 examples_zh:
   - "怎么用 YaRN 把 Llama 的上下文窗口从 4k 扩到 64k"
   - "对比一下 RoPE 和 ALiBi 在长序列上的实现差异"
+examples_ar:
+  - "استخدم السياق الطويل لهذه المهمة"
+  - "ساعدني في تطبيق السياق الطويل على مشروعي الحالي"
 ---
 
 # Long Context: Extending Transformer Context Windows

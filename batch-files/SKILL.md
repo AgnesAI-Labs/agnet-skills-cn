@@ -1,17 +1,23 @@
 ---
 name: batch-files
+name_ar: "ملفات الدفعات (Batch)"
 name_zh: "Windows 批处理脚本"
+description_ar: "مهارة متقدمة لملفات الدفعات في Windows (.bat/.cmd) لكتابة سكربتات CMD وتصحيحها وصيانتها. تُستخدم عند طلب «create a batch file» أو «write a .bat script» أو «automate a Windows task» أو «CMD scripting» أو «batch automation» أو «scheduled task script» أو «Windows shell script»، أو عند العمل مع ملفات .bat/.cmd في مساحة العمل. تغطي صيغة cmd.exe ومتغيرات البيئة والتحكم في التدفق ومعالجة النصوص ومعالجة الأخطاء والتكامل مع أدوات النظام."
 description: "Expert-level Windows batch file (.bat/.cmd) skill for writing, debugging, and maintaining CMD scripts. Use when asked to \"create a batch file\", \"write a .bat script\", \"automate a Windows task\", \"CMD scripting\", \"batch automation\", \"scheduled task script\", \"Windows shell script\", or when working with .bat/.cmd files in the workspace. Covers cmd.exe syntax, environment variables, control flow, string processing, error handling, and integration with system tools."
 description_zh: "Windows 批处理文件（.bat/.cmd）的编写、调试与维护：cmd.exe 语法、环境变量、控制流、字符串处理、错误处理与系统集成，适用于自动化任务与计划任务脚本。需要写 CMD 脚本时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Write a .bat script to back up this folder"
   - "Automate this Windows task with a batch file"
 examples_zh:
   - "写一个备份这个目录的 .bat 脚本"
   - "用批处理脚本自动执行这个 Windows 任务"
+examples_ar:
+  - "اكتب سكربت .bat لنسخ هذا المجلد احتياطيًا"
+  - "أتمِت هذه المهمة في Windows باستخدام ملف دفعات"
 author: GitHub
 version: 1.0.0
 tags:

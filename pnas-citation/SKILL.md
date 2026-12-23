@@ -1,5 +1,6 @@
 ---
 name: "pnas-citation"
+name_ar: "الاستشهاد في PNAS"
 description: >-
   Use to convert references to PNAS's numbered citation style — cited in order of appearance, a numbered reference list, full author lists, abbreviated journal titles. Provides formats for article/book/chapter/dataset/preprint and an author-date → PNAS conversion table. Late-stage style pass.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - citation
@@ -15,10 +17,14 @@ examples:
   - Use pnas citation for this task
   - Help me apply pnas citation to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》引用格式"
+description_ar: "استخدمه لتحويل المراجع إلى نمط الاستشهاد الرقمي في PNAS — الاستشهاد بترتيب الظهور، وقائمة مراجع مرقّمة، وقوائم المؤلفين الكاملة، وعناوين الدوريات المختصرة. يوفّر صيغًا لمقالة/كتاب/فصل/مجموعة بيانات/مسودة، وجدول تحويل من المؤلف-التاريخ إلى PNAS. مرور أسلوبي متأخر المرحلة."
 description_zh: "把参考文献转换成 PNAS 的数字编号引用格式：按正文出现顺序编号、单一编号文献列表、完整作者列表、期刊名缩写，并提供文章/书/章节/数据集/预印本的格式及作者—年份到 PNAS 的转换。"
 examples_zh:
   - "帮我把这篇论文的 APA 引用全部改成 PNAS 的数字编号格式"
   - "检查我的 PNAS 参考文献是否按出现顺序编号并列出全部作者"
+examples_ar:
+  - "استخدم الاستشهاد في PNAS لهذه المهمة"
+  - "ساعدني في تطبيق الاستشهاد في PNAS على مشروعي الحالي"
 ---
 
 # Reference Style (pnas-citation)

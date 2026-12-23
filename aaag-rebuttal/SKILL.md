@@ -1,5 +1,6 @@
 ---
 name: "aaag-rebuttal"
+name_ar: "ردّ المحكمين AAAG"
 description: >-
   Use when responding to an Annals of the American Association of Geographers decision letter (major/minor revision) — building a point-by-point response to the subject editor and 1-3 referees across the journal's four areas. Structures the response and revisions; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use aaag rebuttal for this task
   - Help me apply aaag rebuttal to my current project
 name_zh: "《Annals of the American Association of Geographers》审稿回复"
+description_ar: "يُستخدم عند الرد على خطاب قرار من Annals of the American Association of Geographers (مراجعة كبرى/صغرى) — بناء رد نقطة بنقطة للمحرر المسؤول و1-3 محكّمين عبر المجالات الأربعة للمجلة. ينظّم الرد والمراجعات؛ ولا يختلق النتائج."
 description_zh: "针对《Annals of the American Association of Geographers》的大修或小修决定信，起草给学科编辑和 1–3 位审稿人的逐条回复与修改说明。强调引用原话、编号回应、展示修订文本位置，并在不编造结果的前提下谨慎说明不同意之处。"
 examples_zh:
   - "收到 Annals 的大修决定，帮我把三位审稿人的意见逐条整理成回复信"
   - "两位审稿人一个偏定量一个偏定性的意见互相冲突，回复信该怎么协调？"
+examples_ar:
+  - "استخدم ردّ المحكمين AAAG لهذه المهمة"
+  - "ساعدني في تطبيق ردّ المحكمين AAAG على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (aaag-rebuttal)

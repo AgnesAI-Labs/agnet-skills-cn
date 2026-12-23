@@ -1,5 +1,6 @@
 ---
 name: "configuring-host-based-intrusion-detection"
+name_ar: "تهيئة كشف التسلل القائم على المضيف"
 description: >-
   'Configures host-based intrusion detection systems (HIDS) to monitor endpoint file integrity, system calls, and configuration changes for security violations. Use when deploying OSSEC, Wazuh, or AIDE for endpoint monitoring, building file integrity monitoring (FIM) policies, or meeting compliance requirements for change detection. Activates for requests involving HIDS configuration, file integrity monitoring, OSSEC/Wazuh deployment, or host-based detection. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - host
   - based
@@ -17,10 +19,14 @@ examples:
   - Use configuring host based intrusion detection for this task
   - Help me apply configuring host based intrusion detection to my current project
 name_zh: "主机入侵检测配置"
+description_ar: "يكوّن أنظمة كشف التسلل القائمة على المضيف (HIDS) لمراقبة سلامة ملفات نقاط النهاية واستدعاءات النظام وتغييرات الإعداد بحثاً عن انتهاكات أمنية. استخدمه عند نشر OSSEC أو Wazuh أو AIDE لمراقبة نقاط النهاية، أو بناء سياسات مراقبة سلامة الملفات (FIM)، أو تلبية متطلبات الامتثال لكشف التغييرات. يُفعّل للطلبات المتعلقة بتكوين HIDS، أو مراقبة سلامة الملفات، أو نشر OSSEC/Wazuh، أو الكشف القائم على المضيف."
 description_zh: "配置基于主机的入侵检测系统（HIDS），使用 OSSEC、Wazuh 或 AIDE 监控端点文件完整性、系统调用和配置变更，建设 FIM 策略并满足 PCI DSS 11.5、NIST SI-7 等合规要求。"
 examples_zh:
   - "帮我部署 Wazuh 代理并配置文件完整性监控，覆盖关键系统目录和配置文件"
   - "用 OSSEC 或 AIDE 搭建主机入侵检测，并设置监控规则来满足 PCI DSS 11.5"
+examples_ar:
+  - "استخدم تهيئة كشف التسلل القائم على المضيف لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة كشف التسلل القائم على المضيف على مشروعي الحالي"
 ---
 # Configuring Host-Based Intrusion Detection
 

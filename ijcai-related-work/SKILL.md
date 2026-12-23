@@ -1,5 +1,6 @@
 ---
 name: "ijcai-related-work"
+name_ar: "أعمال IJCAI ذات الصلة"
 description: >-
   Use when positioning an IJCAI or IJCAI-ECAI submission against archival AI literature, arXiv preprints, workshop papers, prior rejected versions, dual-submission rules, shortened prior versions, and resubmission-information requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - related
@@ -16,10 +18,14 @@ examples:
   - Use ijcai related work for this task
   - Help me apply ijcai related work to my current project
 name_zh: "IJCAI 相关工作"
+description_ar: "استخدمه عند تموضع تقديم IJCAI أو IJCAI-ECAI مقابل أدبيات الذكاء الاصطناعي الأرشيفية ومسودات arXiv وأوراق الورش والإصدارات المرفوضة السابقة وقواعد التقديم المزدوج والإصدارات السابقة المختصرة ومتطلبات معلومات إعادة التقديم."
 description_zh: "为 IJCAI、IJCAI-ECAI 稿件审定新意、先前工作和投稿资格：区分非档案型 workshop 与正式发表版本、遵守双投和重投披露要求，并处理被拒版本与缩短版先前工作的说明。"
 examples_zh:
   - "帮我梳理 IJCAI 稿件和 arXiv 预印本的关系，以及重投需要披露什么"
   - "我的论文去年被别的主会拒了，投 IJCAI 需要提交被拒版本和评审意见吗？"
+examples_ar:
+  - "استخدم أعمال IJCAI ذات الصلة لهذه المهمة"
+  - "ساعدني في تطبيق أعمال IJCAI ذات الصلة على مشروعي الحالي"
 ---
 
 # IJCAI Related Work

@@ -1,5 +1,6 @@
 ---
 name: "jama"
+name_ar: "JAMA"
 description: >-
   Use when targeting JAMA (Journal of the American Medical Association) or deciding whether a clinical medicine manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
 examples:
   - Use jama for this task
   - Help me apply jama to my current project
 name_zh: "《JAMA》期刊匹配"
+description_ar: "يُستخدم عند استهداف JAMA (Journal of the American Medical Association) أو تقرير ما إذا كانت مخطوطة طب سريري تناسب هذه المنصة. يرمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب المجلة وإعادة التحقق الرسمي من التقديم واستدلالات الرفض المكتبي."
 description_zh: "评估临床医学稿件是否适合投向《JAMA》，涵盖期刊定位、研究框架、方法与证据门槛、JAMA 版式规范、官网投稿复核以及桌拒判断。"
 examples_zh:
   - "帮我判断这篇临床研究够不够格投 JAMA，还是更适合专科期刊"
   - "对照 JAMA 的定位和证据门槛，帮我把稿件的框架和投稿方向调对"
+examples_ar:
+  - "استخدم JAMA لهذه المهمة"
+  - "ساعدني في تطبيق JAMA على مشروعي الحالي"
 ---
 
 # JAMA (jama)

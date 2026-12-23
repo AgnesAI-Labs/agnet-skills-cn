@@ -1,5 +1,6 @@
 ---
 name: "naacl-experiments"
+name_ar: "تجارب NAACL"
 description: >-
   Use when designing or auditing the experimental program of a NAACL submission — matching evidence to language-coverage claims, keeping cross-lingual comparisons budget-fair, testing on natively authored rather than translated data where the claim requires it, and reporting variance that survives reviewer probing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use naacl experiments for this task
   - Help me apply naacl experiments to my current project
 name_zh: "NAACL 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق البرنامج التجريبي لتقديم NAACL — مطابقة الأدلة لادعاءات تغطية اللغة، والحفاظ على عدالة الميزانية في المقارنات عبر اللغات، والاختبار على بيانات مؤلّفة أصلًا لا مترجمة حيثما يتطلب الادعاء ذلك، والإبلاغ عن تباين يصمد أمام فحص المراجعين."
 description_zh: "设计或审查投 NAACL 论文的实验方案：让证据匹配语言覆盖声明，保证跨语言比较的预算公平，在声明需要时使用母语者写成的数据而非翻译数据，并报告经得起审稿人追问的方差与误差分析。"
 examples_zh:
   - "我想声称方法适用于美洲多种语言，NAACL 实验最少要覆盖哪些语系？"
   - "审稿人质疑我的跨语言比较预算不公平，实验部分该怎么重新设计？"
+examples_ar:
+  - "استخدم تجارب NAACL لهذه المهمة"
+  - "ساعدني في تطبيق تجارب NAACL على مشروعي الحالي"
 ---
 
 # NAACL Experiments

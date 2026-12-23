@@ -1,5 +1,6 @@
 ---
 name: usfiscaldata
+name_ar: "بيانات المالية الأمريكية (US Fiscal Data)"
 description: >-
   Queries the U.S. Treasury Fiscal Data REST API for federal financial data. No
   API key required. Use for national debt (Debt to the Penny), Daily Treasury
@@ -12,17 +13,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - usfiscaldata
 examples:
   - Use usfiscaldata for this task
   - Help me apply usfiscaldata to my current project
 name_zh: "美国财政部数据查询"
+description_ar: "يستعلم واجهة REST API الخاصة ببيانات الخزانة الأمريكية (U.S. Treasury Fiscal Data) للحصول على البيانات المالية الفيدرالية. لا يتطلب مفتاح API. يُستخدم للدين الوطني (Debt to the Penny)، وبيانات الخزانة اليومية، وبيانات الخزانة الشهرية، ومزادات الأوراق المالية الخزانوية، وأسعار الفائدة، وأسعار الصرف الأجنبية، وسندات التوفير، أو إحصاءات إيرادات ونفقات الحكومة الأمريكية."
 description_zh: >-
   通过美国财政部 Fiscal Data 开放 REST API 查询联邦财务数据，无需密钥，涵盖国债、每日与每月财政报表、国债拍卖、利率与汇率、储蓄债券及政府收支统计。
 examples_zh:
   - "查一下最新的美国国债总额和最近一个月的每日财政报表"
   - "拉取最近几次 10 年期国债拍卖的结果，用 pandas 整理成表格"
+examples_ar:
+  - "استخدم بيانات المالية الأمريكية (US Fiscal Data) لهذه المهمة"
+  - "ساعدني في تطبيق بيانات المالية الأمريكية (US Fiscal Data) على مشروعي الحالي"
 ---
 
 # U.S. Treasury Fiscal Data API

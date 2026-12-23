@@ -1,5 +1,6 @@
 ---
 name: "jru-workflow"
+name_ar: "سير العمل في JRU"
 description: >-
   Use when deciding which jru-* sub-skill to invoke next, or when sequencing manuscript work from question through rebuttal for a Journal of Risk and Uncertainty (JRU) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jru workflow for this task
   - Help me apply jru workflow to my current project
 name_zh: "《Journal of Risk and Uncertainty》项目流程"
+description_ar: "استخدم هذه المهارة عند تحديد أي مهارة فرعية jru-* تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من السؤال حتى الرد على المحكّمين لتقديم إلى مجلة المخاطر وعدم اليقين (JRU). توجه المهام — ولا تحل محل — المهارات المتخصصة."
 description_zh: "判断《Journal of Risk and Uncertainty》（JRU）稿件当前阶段应使用哪个 jru-* 子技能，并给出从选题、理论模型到投稿和审稿回复的顺序。只做路由，不替代各个专门技能。"
 examples_zh:
   - "JRU 稿子模型写完了，下一步该用哪个子技能"
   - "帮我排一下投 JRU 从选题到回复信的完整流程"
+examples_ar:
+  - "استخدم سير العمل في JRU لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل في JRU على مشروعي الحالي"
 ---
 
 # JRU Workflow Router (jru-workflow)

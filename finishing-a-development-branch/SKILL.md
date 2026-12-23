@@ -1,6 +1,8 @@
 ---
 name: finishing-a-development-branch
+name_ar: "إنهاء فرع التطوير"
 name_zh: 收尾开发分支
+description_ar: "يُستخدم بعد اكتمال التنفيذ ونجاح جميع الاختبارات، عندما تحتاج إلى تقرير كيفية دمج العمل."
 description: >-
   Use when implementation is complete, all tests pass, and you need to decide
   how to integrate the work
@@ -9,10 +11,15 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 这个功能做完了，怎么合进主干
   - 帮我收尾一下这个分支
   - 这个分支该直接合并还是开 PR
+examples_ar:
+  - "كيف أدمج هذا الفرع؟"
+  - "هيّئ هذا الفرع للإغلاق"
+  - "اكتملت هذه الميزة، ما التالي؟"
 examples:
   - How do I land this branch?
   - Wrap up this branch for me

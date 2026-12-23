@@ -1,5 +1,6 @@
 ---
 name: "cell-figures"
+name_ar: "رسوم Cell"
 description: >-
   Use to finalize Cell Press display items — column-width sizing, minimum fonts, RGB, show-the-data with defined error bars/n/replicate type, scale bars, colorblind-safe palettes, multi-panel discipline, stand-alone legends, and image integrity.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - figures
@@ -15,10 +17,14 @@ examples:
   - Use cell figures for this task
   - Help me apply cell figures to my current project
 name_zh: "《Cell》图表规范"
+description_ar: "تُستخدم لإنهاء عناصر العرض في Cell Press — تحجيم بعرض العمود، وأصغر الخطوط، وRGB، وإظهار البيانات بأشرطة خطأ/n/نوع التكرار محددة، وأشرطة المقياس، ولوحات آمنة لعمى الألوان، وانضباط اللوحات المتعددة، وتسميات مستقلة، وسلامة الصور."
 description_zh: "按 Cell Press 要求定稿图表：栏宽尺寸、最小字号、RGB 模式、带误差棒与 n 值和重复类型的展示数据点、比例尺、色盲友好配色、多面板排版、独立图注以及图像完整性核查。"
 examples_zh:
   - "帮我把 Cell 的图 2 改成色盲友好配色并补上 n 和误差棒定义"
   - "免疫印迹图被裁过，Cell 的图像完整性要求该怎么标注？"
+examples_ar:
+  - "استخدم رسوم Cell لهذه المهمة"
+  - "ساعدني في تطبيق رسوم Cell على مشروعي الحالي"
 ---
 
 # Display Items (cell-figures)

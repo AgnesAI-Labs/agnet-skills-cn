@@ -1,5 +1,6 @@
 ---
 name: "nature-human-behaviour"
+name_ar: "Nature Human Behaviour"
 description: >-
   Use when targeting Nature Human Behaviour (Nat Hum Behav) or deciding whether a human behavioural science manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, preregistration culture, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - human
@@ -16,10 +18,14 @@ examples:
   - Use nature human behaviour for this task
   - Help me apply nature human behaviour to my current project
 name_zh: "《Nature Human Behaviour》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Human Behaviour (Nat Hum Behav) أو تقرير ما إذا كانت مخطوطة علوم سلوكية بشرية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وثقافة التسجيل المسبق، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "人类行为科学稿件是否适合投 Nature Human Behaviour：覆盖心理学、认知神经科学、经济学、社会学、政治学与人类学，强调预注册、注册报告和大样本设计等开放科学实践，并要求结论跨学科可读。"
 examples_zh:
   - "我的行为经济学实验没做预注册，投 Nature Human Behaviour 影响大吗？"
   - "按该刊的开放科学要求评估这篇心理学研究的匹配度"
+examples_ar:
+  - "استخدم Nature Human Behaviour لهذه المهمة"
+  - "ساعدني في تطبيق Nature Human Behaviour على مشروعي الحالي"
 ---
 
 # Nature Human Behaviour (nature-human-behaviour)

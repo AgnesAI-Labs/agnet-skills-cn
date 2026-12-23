@@ -1,17 +1,23 @@
 ---
 name: mcp-create-declarative-agent
+name_ar: "إنشاء وكيل تصريحي لـ MCP"
 name_zh: "MCP 声明式智能体"
+description_ar: "مهارة محوّلة من mcp-create-declarative-agent.prompt.md"
 description: Skill converted from mcp-create-declarative-agent.prompt.md
 description_zh: "通过集成 MCP 服务器（含认证、工具选择与配置）为 Microsoft 365 Copilot 创建声明式智能体。要做一个接 MCP 的声明式智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a declarative agent backed by MCP"
   - "Configure tool selection for our agent"
 examples_zh:
   - "做一个以 MCP 为后端的声明式智能体"
   - "给我们的智能体配置工具选择"
+examples_ar:
+  - "أنشئ وكيلًا تصريحيًا مدعومًا بـ MCP"
+  - "هيّئ اختيار الأدوات لوكيلنا"
 author: GitHub
 version: 1.0.0
 tags:

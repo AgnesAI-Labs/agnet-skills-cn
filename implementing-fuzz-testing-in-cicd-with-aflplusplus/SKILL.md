@@ -1,5 +1,6 @@
 ---
 name: "implementing-fuzz-testing-in-cicd-with-aflplusplus"
+name_ar: "تنفيذ الاختبار العشوائي في CI/CD باستخدام AFL++"
 description: >-
   Integrates AFL++ coverage-guided fuzzing into CI/CD pipelines, covering harness construction, AFL++/AddressSanitizer/CmpLog instrumentation builds, and persistent-mode fuzzing to discover memory-corruption and input-handling vulnerabilities in C/C++ code. Use when adding automated fuzz testing to a build pipeline or hunting for memory-safety bugs in native/compiled applications.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - fuzz
   - cicd
@@ -16,10 +18,14 @@ examples:
   - Use implementing fuzz testing in cicd with aflplusplus for this task
   - Help me apply implementing fuzz testing in cicd with aflplusplus to my current project
 name_zh: "AFL++ 模糊测试集成"
+description_ar: "يدمج الاختبار العشوائي الموجه بالتغطية AFL++ في مسارات CI/CD، بما يشمل بناء أداة الاختبار وبناء التجهيزات بـ AFL++/AddressSanitizer/CmpLog والاختبار العشوائي في الوضع المستمر لاكتشاف ثغرات إفساد الذاكرة ومعالجة المدخلات في شيفرة C/C++. استخدمه عند إضافة اختبار عشوائي آلي إلى مسار البناء أو البحث عن أخطاء أمن الذاكرة في التطبيقات الأصلية/المترجمة."
 description_zh: "把 AFL++ 覆盖率引导模糊测试接入 CI/CD，编写测试 harness、构建带 AddressSanitizer 和 CmpLog 插桩的目标并启用持久模式，用于发现 C/C++ 程序中的内存破坏和输入处理漏洞。"
 examples_zh:
   - "给我们的 C 解析库写一个 AFL++ harness，并在 CI 里每天跑一轮模糊测试"
   - "用 AddressSanitizer 和 CmpLog 重新编译目标，改成 AFL++ 持久模式提高效率"
+examples_ar:
+  - "استخدم تنفيذ الاختبار العشوائي في CI/CD باستخدام AFL++ لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ الاختبار العشوائي في CI/CD باستخدام AFL++ على مشروعي الحالي"
 ---
 
 # Implementing Fuzz Testing in CI/CD with AFL++

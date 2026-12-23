@@ -1,5 +1,6 @@
 ---
 name: "worlddev-rebuttal"
+name_ar: "الردّ في World Development"
 description: >-
   Use when responding to a World Development (WD) decision letter — major/minor revision or reject-and-resubmit — under double-anonymized, multidisciplinary review. Builds the response-letter strategy; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use worlddev rebuttal for this task
   - Help me apply worlddev rebuttal to my current project
 name_zh: "《World Development》审稿回复"
+description_ar: "يُستخدم عند الرد على خطاب قرار World Development (WD) — مراجعة كبيرة أو طفيفة أو رفض وإعادة تقديم — في مراجعة مزدوجة إخفاء الهوية ومتعددة التخصصات. يبني استراتيجية خطاب الرد؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "收到《World Development》大修、小修或拒后重投决定信后制定回复信策略，处理双盲多学科审稿中方法学家与情境派的冲突要求、编辑信作为约束契约的地位，并判断重投还是改投兄弟刊。"
 examples_zh:
   - "收到 World Development 的大修决定信，两个审稿人要求相反，帮我规划回复信"
   - "编辑信和审稿意见冲突时该听谁的？帮我把这次拒后重投的回复策略写出来"
+examples_ar:
+  - "استخدم الردّ في World Development لهذه المهمة"
+  - "ساعدني في تطبيق الردّ في World Development على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (worlddev-rebuttal)

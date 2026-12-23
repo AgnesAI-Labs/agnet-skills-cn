@@ -1,5 +1,6 @@
 ---
 name: "detecting-attacks-on-scada-systems"
+name_ar: "كشف الهجمات على أنظمة SCADA"
 description: >-
   'This skill covers detecting cyber attacks targeting Supervisory Control and Data Acquisition (SCADA) systems including man-in-the-middle attacks on industrial protocols, unauthorized command injection into PLCs, HMI compromise, historian data manipulation, and denial-of-service against control system communications. It leverages OT-specific intrusion detection systems, industrial protocol anomaly detection, and process data analytics to identify attacks that traditional IT security tools miss. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - attacks
   - scada
@@ -16,10 +18,14 @@ examples:
   - Use detecting attacks on scada systems for this task
   - Help me apply detecting attacks on scada systems to my current project
 name_zh: "SCADA 系统攻击检测"
+description_ar: "تغطي هذه المهارة كشف الهجمات الإلكترونية التي تستهدف أنظمة التحكم الإشرافي والحصول على البيانات (SCADA)، بما في ذلك هجمات رجل في المنتصف على البروتوكولات الصناعية، وحقن الأوامر غير المصرح به في PLCs، واختراق HMI، والتلاعب ببيانات المؤرخ، وحجب الخدمة عن اتصالات نظام التحكم. تستفيد من أنظمة كشف التسلل الخاصة بـ OT، وكشف الشذوذ في البروتوكولات الصناعية، وتحليلات بيانات العملية لتحديد الهجمات التي تفوتها أدوات أمان IT التقليدية."
 description_zh: "检测针对 SCADA 系统的网络攻击，包括工业协议中间人、对 PLC 的未授权指令注入、HMI 失陷、历史数据篡改和拒绝服务，依托 OT 入侵检测、工控协议异常分析和过程数据分析。"
 examples_zh:
   - "帮我给 SCADA 环境搭一套检测规则，识别 Modbus 指令注入和工业协议中间人"
   - "OT 监控平台报了 Dragos 告警，帮我分析是不是针对 PLC 的攻击并关联过程数据"
+examples_ar:
+  - "استخدم كشف الهجمات على أنظمة SCADA لهذه المهمة"
+  - "ساعدني في تطبيق كشف الهجمات على أنظمة SCADA على مشروعي الحالي"
 ---
 
 # Detecting Attacks on SCADA Systems

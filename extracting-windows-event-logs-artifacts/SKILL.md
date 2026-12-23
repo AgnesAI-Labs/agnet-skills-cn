@@ -1,5 +1,6 @@
 ---
 name: "extracting-windows-event-logs-artifacts"
+name_ar: "استخراج آثار سجلات أحداث Windows"
 description: >-
   Extract, parse, and analyze Windows Event Logs (EVTX) using Chainsaw, Hayabusa, and EvtxECmd to detect lateral movement, persistence, and privilege escalation.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - event
@@ -17,10 +19,14 @@ examples:
   - Use extracting windows event logs artifacts for this task
   - Help me apply extracting windows event logs artifacts to my current project
 name_zh: "Windows 事件日志取证分析"
+description_ar: "استخراج سجلات أحداث Windows ‏(EVTX) وتحليلها باستخدام Chainsaw وHayabusa وEvtxECmd لكشف الحركة الجانبية والاستمرارية وتصعيد الامتيازات."
 description_zh: "使用 Chainsaw、Hayabusa 和 EvtxECmd 提取、解析并分析 Windows 事件日志（EVTX），结合 Sigma 规则检测横向移动、持久化与权限提升行为。"
 examples_zh:
   - "用 Hayabusa 跑一遍导出的 EVTX，重点看 4624 type 3 和 4698 事件"
   - "用 EvtxECmd 把安全日志转成 CSV，建立事件时间线排查横向移动"
+examples_ar:
+  - "استخدم استخراج آثار سجلات أحداث Windows لهذه المهمة"
+  - "ساعدني في تطبيق استخراج آثار سجلات أحداث Windows على مشروعي الحالي"
 ---
 
 # Extracting Windows Event Logs Artifacts

@@ -1,5 +1,6 @@
 ---
 name: "asplos-supplementary"
+name_ar: "الملحق التكميلي في ASPLOS"
 description: >-
   Use when deciding what goes into an ASPLOS submission's appendices versus the 11 self-contained pages — applying the rule that reviewers are neither required nor encouraged to read supplemental material, using anonymized supplements for unciteable own work, and staging content for the revision and artifact phases.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use asplos supplementary for this task
   - Help me apply asplos supplementary to my current project
 name_zh: "ASPLOS 补充材料"
+description_ar: "يُستخدم عند تحديد ما يوضع في ملاحق تقديم ASPLOS مقابل الصفحات الإحدى عشرة المكتفية بذاتها — تطبيق قاعدة أن المحكمين ليسوا ملزمين ولا مشجّعين على قراءة المواد التكميلية، واستخدام ملاحق مجهولة للعمل الذاتي غير القابل للاستشهاد، وتجهيز المحتوى لمرحلتي المراجعة والمصنوع."
 description_zh: "决定 ASPLOS 投稿中哪些内容留在必须自洽的 11 页正文、哪些放进无页数限制的附录和补充材料：审稿人不被要求也不被鼓励阅读正文之外的内容，并可用匿名补充材料处理不可引用的自己工作，为修订和产物阶段铺路。"
 examples_zh:
   - "ASPLOS 正文 11 页放不下，帮我判断哪些内容能移到附录而不影响录用"
   - "我的 ASPLOS 附录里引用了匿名化的自己工作，这样处理可以吗？"
+examples_ar:
+  - "استخدم الملحق التكميلي في ASPLOS لهذه المهمة"
+  - "ساعدني في تطبيق الملحق التكميلي في ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Supplementary Material

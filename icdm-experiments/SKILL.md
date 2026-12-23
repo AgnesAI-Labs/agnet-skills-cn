@@ -1,5 +1,6 @@
 ---
 name: "icdm-experiments"
+name_ar: "تجارب ICDM"
 description: >-
   Use when designing or auditing the empirical evaluation for an ICDM (IEEE International Conference on Data Mining) paper - mining-task definition, strong and fairly-tuned baselines, ablations that isolate the named mechanism, scalability curves that test scale claims, and discovery-validity checks that separate real findings from evaluation artifacts.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use icdm experiments for this task
   - Help me apply icdm experiments to my current project
 name_zh: "ICDM 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق التقييم التجريبي لورقة ICDM (IEEE International Conference on Data Mining) - تعريف مهمة التعدين، وخطوط أساس قوية ومضبوطة بإنصاف، واستئصالات تعزل الآلية المسمّاة، ومنحنيات قابلية التوسع التي تختبر ادعاءات المقياس، وفحوص صحة الاكتشاف التي تفصل النتائج الحقيقية عن آثار التقييم."
 description_zh: "设计和审查 ICDM 论文的实证评估：先操作化定义挖掘任务，使用充分调优的强基线、隔离所述机理的消融、检验规模声明的可扩展性曲线，以及区分真实发现与评估假象的发现有效性检查，全部塞进 10 页。"
 examples_zh:
   - "审稿人说我只会打榜，帮我给 ICDM 论文补一个能证明发现有效性的实验设计"
   - "ICDM 只有 10 页含附录，我的基线和消融实验该怎么安排"
+examples_ar:
+  - "استخدم تجارب ICDM لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ICDM على مشروعي الحالي"
 ---
 
 # ICDM Experiments

@@ -1,5 +1,6 @@
 ---
 name: email-template-builder
+name_ar: "باني قوالب البريد"
 description: >-
   Use when adding or reworking transactional email (React Email templates,
   Resend, Postmark, SendGrid or SES, preview, i18n, dark mode, deliverability).
@@ -10,6 +11,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - email
   - template
@@ -18,11 +20,15 @@ examples:
   - Use email template builder for this task
   - Help me apply email template builder to my current project
 name_zh: "事务邮件模板构建"
+description_ar: "استخدمها عند إضافة أو إعادة صياغة بريد معاملاتي (قوالب React Email، أو Resend، أو Postmark، أو SendGrid، أو SES، والمعاينة، وi18n، والوضع الداكن، وقابلية التسليم). تبني نظام القوالب وتكامل المزوّد من البداية إلى النهاية."
 description_zh: >-
   端到端搭建事务邮件系统，使用 React Email 或 MJML 编写模板，接入 Resend、Postmark、SendGrid 或 SES，支持预览、国际化、暗色模式和送达率优化。
 examples_zh:
   - "用 React Email 写欢迎、验证和账单邮件模板，并接入 Resend 发送"
   - "帮我给现有邮件模板加上多语言支持和本地预览服务器"
+examples_ar:
+  - "استخدم باني قوالب البريد لهذه المهمة"
+  - "ساعدني في تطبيق باني قوالب البريد على مشروعي الحالي"
 ---
 
 # Email Template Builder

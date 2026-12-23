@@ -1,5 +1,6 @@
 ---
 name: competitor-intel-agent
+name_ar: "وكيل استخبارات المنافسين"
 description: >-
   Monitors competitor websites, pricing, content changes, hiring patterns, and
   product updates. Generates intelligence reports with strategic implications
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - competitor
   - intel
@@ -18,11 +20,15 @@ examples:
   - Use competitor intel agent for this task
   - Help me apply competitor intel agent to my current project
 name_zh: "竞品情报监测"
+description_ar: "يراقب مواقع المنافسين والتسعير وتغييرات المحتوى وأنماط التوظيف وتحديثات المنتجات. يولّد تقارير استخباراتية بآثار استراتيجية وتحليل اتجاهات. يخزّن السجل للتتبع الطولي."
 description_zh: >-
   持续监控竞品网站、定价、内容更新、招聘动向和产品动态，生成带战略解读与趋势分析的情报报告，并保存历史记录用于长期跟踪。
 examples_zh:
   - "帮我设置竞品监测，每周检查它们的定价页和招聘信息有什么变化"
   - "对比这次抓取的竞品快照和上个月的，有哪些重要变化？"
+examples_ar:
+  - "استخدم وكيل استخبارات المنافسين لهذه المهمة"
+  - "ساعدني في تطبيق وكيل استخبارات المنافسين على مشروعي الحالي"
 ---
 
 # Competitor Intelligence Agent

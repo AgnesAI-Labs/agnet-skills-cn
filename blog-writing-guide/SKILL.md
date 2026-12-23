@@ -1,6 +1,8 @@
 ---
 name: blog-writing-guide
+name_ar: "دليل كتابة المدونات"
 name_zh: 技术博客写作
+description_ar: "كتابة منشورات المدونة ومراجعتها وتحسينها لمدونة Sentry الهندسية وفق معايير الكتابة الخاصة بـ Sentry وصوتها ومستوى جودتها. استخدم هذه المهارة كلما طلب أحدهم كتابة منشور مدونة أو صياغة مقال تقني أو مراجعة محتوى مدونة أو تحسين مسودة أو كتابة إعلان منتج أو إعداد تحليل هندسي معمّق أو إنتاج أي محتوى مكتوب مخصص لمدونة Sentry أو لجمهور المطورين. تُفعّل أيضًا عندما يذكر المستخدم «blog post» أو «blog draft» أو «write-up» أو «announcement post» أو «engineering post» أو «deep dive» أو «postmortem»، أو يطلب المساعدة في الكتابة التقنية لـ Sentry. حتى إن قال المستخدم فقط «help me write about [feature/topic]» — إذا بدا أنه قد يتحول إلى منشور في مدونة Sentry، استخدم هذه المهارة."
 description: >-
   Write, review, and improve blog posts for the Sentry engineering blog
   following Sentry's specific writing standards, voice, and quality bar. Use
@@ -18,10 +20,15 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 帮我写一篇关于这个功能的博客
   - 看看我这篇技术文章
   - 写一篇工程深潜
+examples_ar:
+  - "اكتب مسودة منشور مدونة عن هذه الميزة"
+  - "راجع مقالي التقني"
+  - "اكتب تحليلًا هندسيًا معمّقًا"
 examples:
   - Draft a blog post about this feature
   - Review my technical article

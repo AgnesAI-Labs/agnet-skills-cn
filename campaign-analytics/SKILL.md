@@ -1,5 +1,6 @@
 ---
 name: campaign-analytics
+name_ar: "تحليلات الحملات"
 description: >-
   Analyze campaign performance on the user's numbers: ROAS, CPA, ROI,
   multi-touch attribution and funnel drop-off. Use whenever the user asks which
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - campaign
   - analytics
@@ -18,11 +20,15 @@ examples:
   - Use campaign analytics for this task
   - Help me apply campaign analytics to my current project
 name_zh: "营销活动归因分析"
+description_ar: "تحليل أداء الحملات على أرقام المستخدم: ROAS وCPA وROI والإسناد متعدد اللمسات وتسرب القمع. تُستخدم كلما سأل المستخدم عن القناة أو الإعلان الفعّال، أو أين يُهدر الإنفاق، أو لماذا انخفضت التحويلات، أو شارك نتائج حملة للمراجعة."
 description_zh: >-
   基于用户提供的投放数据计算 ROAS、CPA、ROI，做多触点归因和漏斗转化流失分析，找出有效渠道、浪费的预算和转化下降的原因，内置三个 Python 分析脚本。
 examples_zh:
   - "这是上个月各渠道的投放数据，帮我算 ROAS 和 CPA，看看哪个渠道在烧钱"
   - "转化率突然下降，帮我做漏斗分析找出流失最多的环节"
+examples_ar:
+  - "استخدم تحليلات الحملات لهذه المهمة"
+  - "ساعدني في تطبيق تحليلات الحملات على مشروعي الحالي"
 ---
 
 # Campaign Analytics

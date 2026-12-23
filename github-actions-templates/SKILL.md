@@ -1,5 +1,6 @@
 ---
 name: github-actions-templates
+name_ar: "قوالب GitHub Actions"
 description: >-
   Create production-ready GitHub Actions workflows for automated testing,
   building, and deploying applications. Use when setting up CI/CD with GitHub
@@ -11,6 +12,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - github
   - actions
@@ -19,11 +21,15 @@ examples:
   - Use github actions templates for this task
   - Help me apply github actions templates to my current project
 name_zh: "GitHub Actions 模板"
+description_ar: "أنشئ سير عمل GitHub Actions جاهزة للإنتاج للاختبار الآلي والبناء والنشر. يُستخدم عند إعداد CI/CD بـ GitHub Actions، أو أتمتة سير عمل التطوير، أو إنشاء قوالب سير عمل قابلة لإعادة الاستخدام."
 description_zh: >-
   提供可直接用于生产的 GitHub Actions 工作流模板，覆盖自动化测试、构建并推送 Docker 镜像、部署到 Kubernetes、矩阵构建、安全扫描和审批门禁。
 examples_zh:
   - "写一个在每次 PR 时运行测试的 GitHub Actions 工作流模板。"
   - "给这个项目配一个构建 Docker 镜像并推送到镜像仓库的 workflow。"
+examples_ar:
+  - "استخدم قوالب GitHub Actions لهذه المهمة"
+  - "ساعدني في تطبيق قوالب GitHub Actions على مشروعي الحالي"
 ---
 
 # GitHub Actions Templates

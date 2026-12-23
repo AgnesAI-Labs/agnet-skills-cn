@@ -1,17 +1,23 @@
 ---
 name: image
+name_ar: "الصور التسويقية"
 name_zh: "营销图片生产"
+description_ar: "استخدمه عندما يريد المستخدم إنشاء صور تسويقية أو توليدها أو تحريرها أو تحسينها، أو يسأل عن أي نهج يتبع (توليد أو تصميم أو تصوير): صور بطل للمدونات، ورسوم اجتماعية، وعروض منتج، ولافتات، وصور OG. لصور الإعلانات، انظر ad-creative. للفيديو، انظر video."
 description: "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see video."
 description_zh: "创建、生成、编辑或优化营销图片：博客主视觉、社媒图、产品 mockup、横幅与 OG 图，并判断该走生成、设计还是实拍路线。做营销视觉素材时使用；广告素材走 ad-creative。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Create a hero image for this blog post"
   - "Which approach for our OG image?"
 examples_zh:
   - "给这篇博客做一张主视觉"
   - "我们的 OG 图该走哪条路线？"
+examples_ar:
+  - "أنشئ صورة بطل لهذا المنشور"
+  - "أي نهج لصورة OG لدينا؟"
 author: Corey Haines
 version: 2.0.8
 tags:

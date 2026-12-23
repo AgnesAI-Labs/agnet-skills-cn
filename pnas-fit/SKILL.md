@@ -1,5 +1,6 @@
 ---
 name: "pnas-fit"
+name_ar: "ملاءمة PNAS"
 description: >-
   Use before any writing begins to stress-test whether a result clears PNAS's bar — high quality and broad significance to a general scientific readership — and to make the realistic call between PNAS, Science/Nature, and a specialist field journal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - fit
@@ -15,10 +17,14 @@ examples:
   - Use pnas fit for this task
   - Help me apply pnas fit to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》期刊匹配"
+description_ar: "استخدمه قبل بدء أي كتابة لاختبار ضاغط لما إذا كانت النتيجة تتجاوز معيار PNAS — جودة عالية وأهمية واسعة لجمهور علمي عام — ولإجراء الحكم الواقعي بين PNAS وScience/Nature ودورية تخصصية."
 description_zh: "在动笔前判断研究结果能否达到 PNAS 的门槛：高质量且对广泛科学读者有重要意义，并帮助在 PNAS、Science/Nature 与专业领域期刊之间做出务实的投稿选择。"
 examples_zh:
   - "我的研究够不够投 PNAS，帮我做一次期刊匹配评估"
   - "帮我比较这项工作是投 PNAS、Science 还是专业领域期刊更合适"
+examples_ar:
+  - "استخدم ملاءمة PNAS لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة PNAS على مشروعي الحالي"
 ---
 
 # Scope & Significance Fit (pnas-fit)

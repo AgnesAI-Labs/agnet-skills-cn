@@ -1,17 +1,23 @@
 ---
 name: quality-playbook
+name_ar: "دليل الجودة الشامل"
 name_zh: "质量审计手册"
+description_ar: "نفّذ تدقيق هندسة جودة كاملاً على أي قاعدة شيفرة. يستمد متطلبات سلوكية من الشيفرة، ويولّد اختبارات وظيفية متتبعة للمواصفات، ويجري مراجعة شيفرة بثلاث مراحل مع اختبارات انحدار، وينفّذ تدقيق مواصفات متعدد النماذج (Council of Three)، ويُنتج تقرير أخطاء موحّداً برقعات متحقق منها بـ TDD. يجد 35% من العيوب الحقيقية التي لا تستطيع مراجعة الشيفرة الهيكلية وحدها التقاطها. يعمل مع أي لغة. يُشغّل عند «quality playbook» أو «spec audit» أو «Council of Three» أو «fitness-to-purpose» أو «coverage theater»."
 description: "Run a complete quality engineering audit on any codebase. Derives behavioral requirements from the code, generates spec-traced functional tests, runs a three-pass code review with regression tests, executes a multi-model spec audit (Council of Three), and produces a consolidated bug report with TDD-verified patches. Finds the 35% of real defects that structural code review alone cannot catch. Works with any language. Trigger on 'quality playbook', 'spec audit', 'Council of Three', 'fitness-to-purpose', or 'coverage theater'."
 description_zh: "对任意代码库做完整质量工程审计：从代码反推行为需求、生成带 spec 追踪的功能测试、三轮代码评审加回归测试、三模型规格审计，产出合并的 bug 报告与 TDD 验证的补丁；能找到结构性评审漏掉的约 35% 真实缺陷。要深挖质量问题时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Run the quality playbook on this repo"
   - "Do a spec audit with the Council of Three"
 examples_zh:
   - "对这个仓库跑一遍质量审计手册"
   - "用三模型评议会做一次规格审计"
+examples_ar:
+  - "نفّذ دليل الجودة على هذا المستودع"
+  - "أجرِ تدقيق مواصفات مع Council of Three"
 author: Andrew Stellman
 version: 1.5.6
 tags:

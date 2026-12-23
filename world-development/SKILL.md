@@ -1,5 +1,6 @@
 ---
 name: "world-development"
+name_ar: "مجلة World Development"
 description: >-
   Use when targeting World Development or deciding whether a development-studies manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - world
   - development
@@ -15,10 +17,14 @@ examples:
   - Use world development for this task
   - Help me apply world development to my current project
 name_zh: "《World Development》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف لمجلة World Development أو عند تحديد ما إذا كانت مخطوطة دراسات تنمية تناسب هذا المنفذ. يرمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "判断发展研究稿件是否适合 Elsevier 的多学科期刊《World Development》，按其涵盖贫困、制度、健康、环境、治理等全球南方议题的定位检查框架、方法证据与直接拒稿风险。"
 examples_zh:
   - "帮我判断这个农村治理研究是投 World Development 还是 Journal of Development Studies"
   - "World Development 是多学科期刊，帮我看看引言能不能打动非经济学审稿人"
+examples_ar:
+  - "استخدم مجلة World Development لهذه المهمة"
+  - "ساعدني في تطبيق مجلة World Development على مشروعي الحالي"
 ---
 
 # World Development (world-development)

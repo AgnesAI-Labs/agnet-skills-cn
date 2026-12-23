@@ -1,5 +1,6 @@
 ---
 name: "edbt-experiments"
+name_ar: "تجارب EDBT"
 description: >-
   Use when designing or auditing EDBT empirical evaluations for database-systems work, covering real workloads and datasets, fair and tuned baselines, honest measurement across realistic scales, reproducible harnesses, and the higher bar of the Experiments & Analysis paper where the measurement itself is the contribution.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use edbt experiments for this task
   - Help me apply edbt experiments to my current project
 name_zh: "EDBT 实验设计"
+description_ar: "استخدمها عند تصميم أو تدقيق التقييمات التجريبية لـ EDBT لأعمال أنظمة قواعد البيانات، بما يغطي أحمالًا ومجموعات بيانات حقيقية، وخطوط أساس عادلة ومنسّقة، وقياسًا صادقًا عبر أحجام واقعية، وأطر تجربة قابلة للتكرار، والمعيار الأعلى لورقة Experiments & Analysis حيث القياس نفسه هو الإسهام."
 description_zh: "设计或审查 EDBT 数据库系统论文的实证评估：使用真实负载和数据集、公平调优的基线、在现实规模下诚实测量、可复现的实验框架，并达到 Experiments & Analysis 稿件以测量本身为贡献的更高标准。"
 examples_zh:
   - "帮我审查 EDBT 投稿的实验部分，看基线和负载是否经得起数据库审稿人质疑"
   - "准备投 EDBT 的 Experiments & Analysis，这个测量实验的规模和基线够不够"
+examples_ar:
+  - "استخدم تجارب EDBT لهذه المهمة"
+  - "ساعدني في تطبيق تجارب EDBT على مشروعي الحالي"
 ---
 
 # EDBT Experiments

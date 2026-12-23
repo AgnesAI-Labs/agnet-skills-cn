@@ -1,5 +1,6 @@
 ---
 name: "ors-contribution-framing"
+name_ar: "تأطير مساهمة ORS"
 description: >-
   Use when articulating the contribution of an Operations Research (OR) manuscript — especially the mandatory cover-letter contribution statement (since 1 June 2023, fewer than 500 words) and the discussion's significance claims. Frames why the work matters to OR; it does not position against specific prior papers (ors-literature-positioning) or run experiments (ors-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use ors contribution framing for this task
   - Help me apply ors contribution framing to my current project
 name_zh: "《Operations Research》贡献凝练"
+description_ar: "استخدمه عند صياغة مساهمة مخطوطة Operations Research (OR) — خصوصًا بيان المساهمة الإلزامي في خطاب التغطية (منذ 1 يونيو 2023، أقل من 500 كلمة) ومزاعم الأهمية في المناقشة. يؤطر لماذا يهم العمل مجال OR؛ ولا يحدد الموضع مقابل أوراق سابقة محددة (ors-literature-positioning) ولا يشغّل التجارب (ors-data-analysis)."
 description_zh: "为《Operations Research》稿件凝练贡献：写好自 2023 年 6 月起强制要求的 500 词以内投稿信贡献声明，并在引言与讨论中讲清工作对运筹学界的意义，回应“增量式贡献”的质疑。"
 examples_zh:
   - "帮我写 Operations Research 要求的 500 词投稿信贡献声明"
   - "审稿人说贡献是增量式的，帮我在讨论部分重新讲清对 OR 社区的意义"
+examples_ar:
+  - "استخدم تأطير مساهمة ORS لهذه المهمة"
+  - "ساعدني في تطبيق تأطير مساهمة ORS على مشروعي الحالي"
 ---
 
 # Contribution Framing (ors-contribution-framing)

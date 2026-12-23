@@ -1,5 +1,6 @@
 ---
 name: "brookings-papers-on-economic-activity"
+name_ar: "Brookings Papers on Economic Activity"
 description: >-
   Use when targeting Brookings Papers on Economic Activity (BPEA) or deciding whether a macro-policy manuscript fits this venue. Encodes the journal's fit, framing, evidence bar, house style, the conference/solicited route, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - brookings
   - papers
@@ -17,10 +19,14 @@ examples:
   - Use brookings papers on economic activity for this task
   - Help me apply brookings papers on economic activity to my current project
 name_zh: "《Brookings Papers on Economic Activity》期刊匹配"
+description_ar: "تُستخدم عند استهداف Brookings Papers on Economic Activity (BPEA) أو تحديد ما إذا كانت مخطوطة سياسة كلية تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار الأدلة وأسلوب الدار ومسار المؤتمر/الطلب وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断宏观政策稿件是否适合 Brookings Papers on Economic Activity，这一 Brookings 会议导向的实时宏观经济与政策期刊强调会议报告、讨论人评论和影响当前政策辩论的定位。"
 examples_zh:
   - "我这篇财政政策论文适合投 BPEA 吗？"
   - "BPEA 是会议形式，帮我准备适合讨论人评议的选题框架"
+examples_ar:
+  - "استخدم Brookings Papers on Economic Activity لهذه المهمة"
+  - "ساعدني في تطبيق Brookings Papers on Economic Activity على مشروعي الحالي"
 ---
 
 # Brookings Papers on Economic Activity (brookings-papers-on-economic-activity)

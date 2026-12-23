@@ -1,5 +1,6 @@
 ---
 name: htmx
+name_ar: "htmx"
 description: >-
   htmx gives you access to AJAX, CSS transitions, WebSockets, and Server-Sent
   Events
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - html
   - hypermedia
@@ -24,11 +26,15 @@ examples:
   - Use htmx for this task
   - Help me apply htmx to my current project
 name_zh: "htmx 超媒体"
+description_ar: "يمنحك htmx وصولًا إلى AJAX وانتقالات CSS وWebSockets وأحداث الخادم المرسلة مباشرة في HTML باستخدام السمات. يتيح واجهات ويب ديناميكية دون كتابة JavaScript عبر السماح لأي عنصر بإصدار طلبات HTTP وتبديل المحتوى في DOM."
 description_zh: >-
   htmx 通过 hx-get、hx-post、hx-swap 等 HTML 属性让任意元素发起 HTTP 请求并替换页面片段，服务端返回 HTML 而非 JSON，适合无需前端框架的局部更新、搜索联想和实时流。
 examples_zh:
   - "用 htmx 在 Django 页面里实现输入即搜索的局部更新"
   - "给列表页加上 htmx 无限滚动和轮询刷新"
+examples_ar:
+  - "استخدم htmx لهذه المهمة"
+  - "ساعدني في تطبيق htmx على مشروعي الحالي"
 ---
 
 # htmx

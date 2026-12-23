@@ -1,5 +1,6 @@
 ---
 name: "ectj-writing-style"
+name_ar: "أسلوب كتابة Econometrics Journal"
 description: >-
   Use when revising a The Econometrics Journal (EctJ) manuscript for compact RES/OUP style covering the 150-word summary, the roughly 20-page printed-paper discipline, theorem readability, one-page simulation summaries, applied-value clarity, and template-conformant prose that survives the desk screen.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ectj writing style for this task
   - Help me apply ectj writing style to my current project
 name_zh: "《The Econometrics Journal》写作规范"
+description_ar: "استخدمها عند مراجعة مخطوطة The Econometrics Journal (EctJ) لأسلوب RES/OUP المدمج بما يغطي ملخص 150 كلمة، وانضباط الورقة المطبوعة من نحو 20 صفحة، ووضوح النظرية، وملخصات المحاكاة من صفحة واحدة، ووضوح القيمة التطبيقية، ونثرًا متوافقًا مع القالب يصمد أمام الفحص المكتبي."
 description_zh: "按 RES/OUP 的紧凑风格修改 The Econometrics Journal 稿件：150 词 summary、约 20 页印刷篇幅纪律、定理表达清晰、一页内模拟总结、应用价值明确，且行文符合模板以通过编辑部初筛。"
 examples_zh:
   - "帮我把 EctJ 稿件的 summary 压到 150 词，并把模拟部分缩到一页内"
   - "我的 The Econometrics Journal 论文铺得太开，帮我按 20 页印刷上限做删减"
+examples_ar:
+  - "استخدم أسلوب كتابة Econometrics Journal لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Writing Style

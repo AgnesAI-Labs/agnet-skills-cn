@@ -1,5 +1,6 @@
 ---
 name: "jue-submission"
+name_ar: "التقديم إلى JUE"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Urban Economics (JUE) manuscript via Elsevier Editorial Manager — submission fee, single-anonymized review, format, the JUE: Insights short-paper track, and the cover-letter confidential-data exemption. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jue submission for this task
   - Help me apply jue submission to my current project
 name_zh: "《Journal of Urban Economics》投稿检查"
+description_ar: "استخدم هذه المهارة عند إجراء فحص ما قبل التقديم النهائي إلى مجلة الاقتصاد الحضري (JUE) عبر Elsevier Editorial Manager — رسوم التقديم، والمراجعة أحادية التعمية، والتنسيق، ومسار المقالات القصيرة JUE: Insights، وإعفاء البيانات السرية في خطاب التغطية. فحوصات نهائية؛ ولا تكتب المحتوى."
 description_zh: "经 Elsevier Editorial Manager 投递《Journal of Urban Economics》（JUE）前的终检：投稿费、单匿名评审、格式、JUE: Insights 短文赛道，以及保密数据在投稿时申请豁免的说明。只做最后检查，不撰写内容。"
 examples_zh:
   - "明天要投 JUE，帮我把投稿费、格式和保密数据豁免申请核对一下"
   - "我的论文投 JUE 正刊还是 JUE: Insights 短文更合适"
+examples_ar:
+  - "استخدم التقديم إلى JUE لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى JUE على مشروعي الحالي"
 ---
 
 # Submission Preflight (jue-submission)

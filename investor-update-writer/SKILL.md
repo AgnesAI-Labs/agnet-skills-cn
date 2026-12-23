@@ -1,5 +1,6 @@
 ---
 name: investor-update-writer
+name_ar: "كاتب تحديثات المستثمرين"
 description: >-
   Generates monthly/quarterly investor updates. Takes KPIs, milestones,
   challenges, financials. Writes professional investor-update.md with
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - investor
   - update
@@ -20,11 +22,15 @@ examples:
   - Use investor update writer for this task
   - Help me apply investor update writer to my current project
 name_zh: "投资人更新撰写"
+description_ar: "ينشئ تحديثات شهرية/ربع سنوية للمستثمرين. يأخذ مؤشرات الأداء الرئيسية والمعالم والتحديات والبيانات المالية. يكتب ملف investor-update.md احترافيًا يتضمن أبرز النقاط ولوحة المؤشرات وتحديثات المنتج وأخبار الفريق والملخص المالي والمعالم القادمة والطلبات. عدة نبرات من المرحلة الأولية غير الرسمية إلى الجولة B الرسمية. استخدمه عندما يحتاج المؤسسون إلى إبلاغ المستثمرين بالتقدم."
 description_zh: >-
   根据 KPI、里程碑、挑战和财务数据生成月度或季度投资人更新，涵盖亮点、指标面板、产品进展、团队动态与后续需求。
 examples_zh:
   - "根据这些 KPI 帮我写一份给天使投资人的季度更新"
   - "整理本月营收和烧钱率，生成投资人月报"
+examples_ar:
+  - "استخدم كاتب تحديثات المستثمرين لهذه المهمة"
+  - "ساعدني في تطبيق كاتب تحديثات المستثمرين على مشروعي الحالي"
 ---
 
 # Investor Update Writer

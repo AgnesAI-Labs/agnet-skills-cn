@@ -1,5 +1,6 @@
 ---
 name: "jie-writing-style"
+name_ar: "أسلوب الكتابة — JIE"
 description: >-
   Use to align prose, abstract, and structure with Journal of International Economics (JIE) house norms — the 150-word factual abstract, 1-7 keywords, balancing theory and empirics, and writing for an audience split between international trade and international macro/finance. Shapes style; it does not generate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jie writing style for this task
   - Help me apply jie writing style to my current project
 name_zh: "《Journal of International Economics》写作规范"
+description_ar: "استخدمها لمواءمة النص والملخص والبنية مع أعراف Journal of International Economics (JIE) — الملخص الواقعي من 150 كلمة، و1-7 كلمات مفتاحية، وموازنة النظرية والتجريبيات، والكتابة لجمهور منقسم بين التجارة الدولية والاقتصاد الكلي/التمويل الدولي. تشكّل الأسلوب؛ ولا تولّد النتائج."
 description_zh: "依据 JIE 期刊惯例调整摘要、行文与结构：150 词事实性摘要、1–7 个关键词、理论与实证的平衡，以及面向国际贸易与国际宏观金融两类读者的表述方式。"
 examples_zh:
   - "帮我把 JIE 摘要压到 150 词，并写明核心结果而不是引用文献"
   - "我的论文读起来像纯理论文章，帮我调整成兼顾 JIE 贸易和宏观两类读者的写法"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JIE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JIE على مشروعي الحالي"
 ---
 
 # Writing Style (jie-writing-style)

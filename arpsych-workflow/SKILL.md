@@ -1,5 +1,6 @@
 ---
 name: "arpsych-workflow"
+name_ar: "سير عمل ARPsych"
 description: >-
   Use when deciding which arpsych-* sub-skill to invoke next, or when sequencing an invited review article from topic through revision for an Annual Review of Psychology (ARPsych) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use arpsych workflow for this task
   - Help me apply arpsych workflow to my current project
 name_zh: "《Annual Review of Psychology》投稿流程"
+description_ar: "يُستخدم عند تحديد أي مهارة فرعية arpsych-* تستدعيها تاليًا، أو عند ترتيب مقال مراجعة مدعو من الموضوع حتى المراجعة لمخطوطة Annual Review of Psychology (ARPsych). يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "《Annual Review of Psychology》约稿综述的项目流程路由，按当前阶段（选到可综述的题目、争取约稿、读文献、搭框架、平衡覆盖、写作、交付、修订）把用户导向对应的 arpsych-* 子技能。"
 examples_zh:
   - "刚准备写心理学年度评论的约稿综述，接下来该用什么技能？"
   - "心理学年度评论综述在修订阶段收到编辑信，应该走哪个流程？"
+examples_ar:
+  - "استخدم سير عمل ARPsych لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ARPsych على مشروعي الحالي"
 ---
 
 # ARPsych Workflow Router (arpsych-workflow)

@@ -1,5 +1,6 @@
 ---
 name: "apsr-topic-selection"
+name_ar: "اختيار موضوع APSR"
 description: >-
   Use when deciding whether a political-science project fits the American Political Science Review (APSR) and which of its five tracks to target. APSR is the discipline's generalist flagship, so the test is general significance across subfields, not subfield novelty alone. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use apsr topic selection for this task
   - Help me apply apsr topic selection to my current project
 name_zh: "《American Political Science Review》选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع علوم سياسية يناسب American Political Science Review (APSR) وأي مساراتها الخمسة يستهدف. APSR هي المنصة العامة الرائدة للتخصص، لذا الاختبار هو الأهمية العامة عبر التخصصات الفرعية، لا الجِدة الفرعية وحدها. يساعد في تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "判断政治学选题是否适合《American Political Science Review》这一学科综合性旗舰刊，并选择五类投稿轨道（常规论文、研究笔记、复现与重审、综述、注册报告）；核心标准是跨子领域的普遍重要性而非子领域内新颖。"
 examples_zh:
   - "我这个美国政治子领域的题目够不够 APSR 对全学科都重要的标准？"
   - "帮我在 APSR 常规论文和研究笔记之间选一个，并判断该走哪条轨道"
+examples_ar:
+  - "استخدم اختيار موضوع APSR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع APSR على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (apsr-topic-selection)

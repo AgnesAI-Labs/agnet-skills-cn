@@ -1,5 +1,6 @@
 ---
 name: "implementing-sigstore-for-software-signing"
+name_ar: "تنفيذ توقيع البرمجيات باستخدام Sigstore"
 description: >-
   'Implements Sigstore-based software signing and verification using Cosign keyless signing, Rekor transparency log verification, and Fulcio certificate authority integration to establish cryptographic provenance for container images, binaries, and software artifacts, including OIDC-based identity binding and CI/CD pipeline integration. Use when setting up keyless container/artifact signing, verifying signatures against the Rekor transparency log, or deploying Sigstore in a supply-chain security workflow. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - sigstore
   - software
@@ -16,10 +18,14 @@ examples:
   - Use implementing sigstore for software signing for this task
   - Help me apply implementing sigstore for software signing to my current project
 name_zh: "Sigstore 无密钥软件签名"
+description_ar: "ينفّذ توقيع البرمجيات والتحقق منها استنادًا إلى Sigstore عبر التوقيع بلا مفاتيح من Cosign، والتحقق من سجل الشفافية Rekor، وتكامل سلطة الشهادات Fulcio لإنشاء أصالة تشفيرية لصور الحاويات والملفات الثنائية ومنتجات البرمجيات، بما يشمل ربط الهوية عبر OIDC والتكامل مع خطوط أنابيب CI/CD. يُستخدم عند إعداد توقيع الحاويات/المنتجات بلا مفاتيح، أو التحقق من التوقيعات عبر سجل Rekor، أو نشر Sigstore في سير عمل أمن سلسلة التوريد."
 description_zh: "基于 Cosign 无密钥签名、Rekor 透明日志和 Fulcio 证书颁发机构为容器镜像、二进制和构建产物建立密码学溯源，涵盖 OIDC 身份绑定、CI/CD 集成以及按 Rekor 日志校验签名。"
 examples_zh:
   - "用 Cosign 无密钥签名我们的容器镜像，并在部署前验证 Rekor 里的签名记录"
   - "把 Sigstore 签名校验接入 GitHub Actions 和 K8s 准入控制器"
+examples_ar:
+  - "استخدم تنفيذ توقيع البرمجيات باستخدام Sigstore لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ توقيع البرمجيات باستخدام Sigstore على مشروعي الحالي"
 ---
 # Implementing Sigstore for Software Signing
 

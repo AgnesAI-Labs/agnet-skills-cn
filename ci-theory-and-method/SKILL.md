@@ -1,5 +1,6 @@
 ---
 name: "ci-theory-and-method"
+name_ar: "النظرية والمنهج في CI"
 description: >-
   Use to choose and deploy the theoretical framework and critical method of a Critical Inquiry (CI) essay so theory does real analytic work on objects. CI is a leading theory journal across the humanities; this skill helps select a lens (hermeneutic, deconstructive, psychoanalytic, materialist, postcolonial, media-theoretical, etc.), use concepts precisely, and avoid jargon-as-decoration. It guides theoretical craft; it does not invent sources.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use ci theory and method for this task
   - Help me apply ci theory and method to my current project
 name_zh: "《Critical Inquiry》理论与方法"
+description_ar: "تُستخدم لاختيار ونشر الإطار النظري والمنهج النقدي لمقال Critical Inquiry (CI) بحيث تقوم النظرية بعمل تحليلي حقيقي على الموضوعات. CI مجلة نظرية رائدة عبر العلوم الإنسانية؛ تساعد هذه المهارة على اختيار عدسة (تأويلية، تفكيكية، تحليلية نفسية، مادية، ما بعد استعمارية، نظرية إعلامية، إلخ)، واستخدام المفاهيم بدقة، وتجنب المصطلحات كزينة. توجّه الحرفة النظرية؛ ولا تخترع مصادر."
 description_zh: "为 Critical Inquiry 随笔选择并运用理论框架与批评方法，让理论真正在分析对象上发挥作用：从诠释学、解构、精神分析、唯物主义、后殖民、媒介理论等视角中选合适工具，精确使用概念，避免堆砌术语。"
 examples_zh:
   - "这篇 Critical Inquiry 随笔该用哪种批评理论作为框架，怎么避免术语装饰？"
   - "帮我用后殖民理论对选定的文本做实质分析而不是贴标签"
+examples_ar:
+  - "استخدم النظرية والمنهج في CI لهذه المهمة"
+  - "ساعدني في تطبيق النظرية والمنهج في CI على مشروعي الحالي"
 ---
 
 # Theory & Method (ci-theory-and-method)

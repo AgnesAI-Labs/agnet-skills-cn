@@ -1,5 +1,6 @@
 ---
 name: pymoo
+name_ar: "pymoo"
 description: >-
   Solves and validates single-, multi-, and many-objective optimization with
   pymoo, including NSGA-II, NSGA-III, MOEA/D, constraints, Pareto
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pymoo
 examples:
   - Use pymoo for this task
   - Help me apply pymoo to my current project
 name_zh: "pymoo 多目标优化"
+description_ar: "يحل مسائل التحسين أحادي الهدف ومتعدد الأهداف وعديد الأهداف ويتحقق منها باستخدام pymoo، بما يشمل NSGA-II وNSGA-III وMOEA/D، والقيود، وتقريبات باريتو، والاتجاهات المرجعية، ومعايير ZDT/DTLZ للمشكلات الهندسية والبحثية."
 description_zh: >-
   使用 pymoo 求解单目标、多目标和超多目标优化问题，涵盖 NSGA-II/III、MOEA/D、约束处理、Pareto 前沿近似、参考方向及 ZDT/DTLZ 基准测试。
 examples_zh:
   - "用 pymoo 的 NSGA-II 求解这个带约束的双目标优化问题"
   - "帮我选一个适合 4 个以上目标的 pymoo 算法并画出 Pareto 前沿"
+examples_ar:
+  - "استخدم pymoo لهذه المهمة"
+  - "ساعدني في تطبيق pymoo على مشروعي الحالي"
 ---
 
 # Pymoo - Multi-Objective Optimization in Python

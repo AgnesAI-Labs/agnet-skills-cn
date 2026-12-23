@@ -1,5 +1,6 @@
 ---
 name: lm-studio-subagents
+name_ar: "وكلاء فرعيون عبر LM Studio"
 description: >-
   Offload tasks to local LLMs via LM Studio. Use when a user asks to run local
   models with LM Studio, save API costs by using local LLMs, create subagents
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - lm-studio
   - local-llm
@@ -22,11 +24,15 @@ examples:
   - Use lm studio subagents for this task
   - Help me apply lm studio subagents to my current project
 name_zh: "LM Studio 本地模型子代理"
+description_ar: "فوّض المهام إلى نماذج LLM محلية عبر LM Studio. استخدمه عندما يطلب المستخدم تشغيل نماذج محلية بـ LM Studio أو توفير تكاليف API بالنماذج المحلية أو إنشاء وكلاء فرعيين بنماذج محلية أو تفويض التلخيص أو التصنيف إلى نموذج محلي أو استخدام API الخاصة بـ LM Studio للمعالجة الدفعية. يغطي الاستدلال المحلي وتفويض المهام وتحسين التكلفة."
 description_zh: >-
   通过 LM Studio 把摘要、分类、数据提取等任务交给本地大语言模型处理，节省 API 成本并保护隐私，支持创建专用子代理和批量处理。
 examples_zh:
   - "用 LM Studio 本地模型把这 500 条客服工单批量总结一下"
   - "把邮件分类交给本地模型，帮我配一个专用子代理"
+examples_ar:
+  - "استخدم وكلاء فرعيون عبر LM Studio لهذه المهمة"
+  - "ساعدني في تطبيق وكلاء فرعيون عبر LM Studio على مشروعي الحالي"
 ---
 
 # LM Studio Subagents

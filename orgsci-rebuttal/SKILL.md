@@ -1,5 +1,6 @@
 ---
 name: "orgsci-rebuttal"
+name_ar: "رد المراجعة في OrgSci"
 description: >-
   Use after an Organization Science R&R to plan the revision and draft the point-by-point response letter, following the journal's codified author-response norms — verbatim italic quoting of each comment, no duplicated responses across reviewers, and a non-combative, non-effusive tone, while prioritizing the autonomous senior editor's concerns.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use orgsci rebuttal for this task
   - Help me apply orgsci rebuttal to my current project
 name_zh: "《Organization Science》审稿回复"
+description_ar: "استخدمه بعد R&R من Organization Science لتخطيط المراجعة وصياغة خطاب الرد نقطة بنقطة، وفق أعراف الدورية المدوّنة للردود — الاقتباس الحرفي المائل لكل تعليق، وعدم تكرار الردود بين المراجعين، ونبرة غير مواجهة وغير مفرطة الحماس، مع إعطاء الأولوية لمخاوف المحرر الأقدم المستقل."
 description_zh: "拿到 Organization Science 的修改重投后，按该刊成文的作者回复规范规划修改并撰写逐点回复信：逐字斜体引用每条意见、不跨审稿人重复回答、语气平和不过度谦卑，并优先回应拥有独立决定权的高级编辑关切。"
 examples_zh:
   - "收到 Organization Science 的 R&R，帮我按它的格式规范起草逐点回复信"
   - "审稿人和高级编辑意见冲突，Organization Science 回复信里该先处理谁？"
+examples_ar:
+  - "استخدم رد المراجعة في OrgSci لهذه المهمة"
+  - "ساعدني في تطبيق رد المراجعة في OrgSci على مشروعي الحالي"
 ---
 
 # R&R Revision & Response Letter (orgsci-rebuttal)

@@ -1,17 +1,23 @@
 ---
 name: connect-required-verification-information
+name_ar: "متطلبات التحقق في Connect"
 name_zh: "Connect 验证材料"
+description_ar: "استخدم هذه المهارة عندما يسأل المستخدم ما المعلومات التي يجب أن يقدمها حساب Stripe Connect متصل للتحقق أو الإعداد أو KYC أو متطلبات الحساب؛ أو عندما يحتاج إلى مقارنة المتطلبات بين إعدادات الحسابات المتصلة؛ أو عندما يسأل عن حقول التحقق أو المستندات أو تفاصيل الأعمال المطلوبة لدولة منصة معينة أو دولة حساب أو نوع أعمال أو dashboard أو اتفاقية خدمة أو قدرة معينة."
 description: Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.
 description_zh: "查询 Stripe Connect 关联账户在不同国家、业务类型、Dashboard、服务协议与能力下验证/KYC 所需的字段、文档与业务信息。准备商家入驻材料或对比不同账户配置要求时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "What does a connected account need for KYC in the US?"
   - "Compare verification requirements by platform country"
 examples_zh:
   - "美国的关联账户 KYC 要交哪些材料？"
   - "对比一下不同平台国家的验证要求"
+examples_ar:
+  - "ماذا يحتاج الحساب المتصل لـ KYC في الولايات المتحدة؟"
+  - "قارن متطلبات التحقق حسب دولة المنصة"
 author: Stripe
 version: 1.0.0
 tags:

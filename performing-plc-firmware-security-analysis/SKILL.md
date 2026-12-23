@@ -1,5 +1,6 @@
 ---
 name: "performing-plc-firmware-security-analysis"
+name_ar: "تحليل أمان برامج PLC الثابتة"
 description: >-
   'This skill covers analyzing Programmable Logic Controller (PLC) firmware for security vulnerabilities including hardcoded credentials, insecure update mechanisms, backdoor functions, memory corruption flaws, and undocumented debug interfaces. It addresses firmware extraction from common PLC platforms (Siemens S7, Allen-Bradley, Schneider Modicon), static analysis of firmware images, dynamic analysis in emulated environments, and comparison against known-good baselines to detect tampering. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - plc
   - firmware
@@ -17,10 +19,14 @@ examples:
   - Use performing plc firmware security analysis for this task
   - Help me apply performing plc firmware security analysis to my current project
 name_zh: "PLC 固件安全分析"
+description_ar: "تغطي هذه المهارة تحليل البرامج الثابتة لوحدات التحكم المنطقي القابلة للبرمجة (PLC) بحثًا عن ثغرات أمنية تشمل بيانات الاعتماد المضمّنة وآليات التحديث غير الآمنة ووظائف الأبواب الخلفية وعيوب تلف الذاكرة وواجهات التصحيح غير الموثقة. تتناول استخراج البرامج الثابتة من منصات PLC الشائعة (Siemens S7، Allen-Bradley، Schneider Modicon)، والتحليل الساكن لصور البرامج الثابتة، والتحليل الديناميكي في بيئات محاكاة، والمقارنة مع خطوط أساس سليمة معروفة لاكتشاف التلاعب."
 description_zh: "分析西门子 S7、Allen-Bradley、施耐德 Modicon 等 PLC 固件中的硬编码凭据、不安全升级机制、后门函数、内存破坏和未文档化调试接口，包含固件提取、静态与仿真动态分析及基线比对。"
 examples_zh:
   - "提取这台 Siemens S7 PLC 的固件，分析有没有硬编码凭据和未文档化调试接口"
   - "把这个 PLC 固件与已知良好基线比对，检查是否被篡改"
+examples_ar:
+  - "استخدم تحليل أمان برامج PLC الثابتة لهذه المهمة"
+  - "ساعدني في تطبيق تحليل أمان برامج PLC الثابتة على مشروعي الحالي"
 ---
 
 # Performing PLC Firmware Security Analysis

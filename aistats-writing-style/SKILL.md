@@ -1,5 +1,6 @@
 ---
 name: "aistats-writing-style"
+name_ar: "أسلوب الكتابة AISTATS"
 description: >-
   Use when revising an AISTATS paper for concise AI-statistics framing, theorem-and-experiment clarity, 8-page two-column compression, double-blind wording, reproducibility clarity, statistically careful claims, and assumption-labeling discipline that survives statistician reviewers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - style
@@ -15,10 +17,14 @@ examples:
   - Use aistats writing style for this task
   - Help me apply aistats writing style to my current project
 name_zh: "AISTATS 写作规范"
+description_ar: "يُستخدم عند مراجعة ورقة AISTATS لتأطير إحصائي-ذكاء اصطناعي موجز، ووضوح المبرهنة والتجربة، وضغط 8 صفحات بعمودين، وصياغة مزدوجة الإخفاء، ووضوح قابلية التكرار، وادعاءات حذرة إحصائيًا، وانضباط تسمية الافتراضات الذي يصمد أمام المحكمين الإحصائيين."
 description_zh: "按 AISTATS 风格修订论文：用简洁的 AI 统计框架、清楚的定理与实验陈述、8 页双栏篇幅、双盲措辞、可复现细节和严谨的统计表述，并显式标注分布、渐近与优化假设。"
 examples_zh:
   - "帮我把 AISTATS 论文的引言改成第一页就讲清问题、方法和贡献"
   - "审稿人觉得假设藏得太深，怎么在正文里显式标注统计假设并保持双盲措辞？"
+examples_ar:
+  - "استخدم أسلوب الكتابة AISTATS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Writing Style

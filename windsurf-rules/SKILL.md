@@ -1,5 +1,6 @@
 ---
 name: windsurf-rules
+name_ar: "قواعد Windsurf"
 description: >-
   Windsurf rules are Markdown files that tell the Cascade AI agent in the
   Windsurf IDE (now branded Devin Desktop) how to work in a project: stack, code
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - windsurf
   - ai-coding
@@ -22,11 +24,15 @@ examples:
   - Use windsurf rules for this task
   - Help me apply windsurf rules to my current project
 name_zh: "Windsurf 规则配置"
+description_ar: "قواعد Windsurf هي ملفات Markdown تخبر وكيل Cascade الذكي في Windsurf IDE (الآن بعلامة Devin Desktop) كيف يعمل في المشروع: الحزمة، وأسلوب الشيفرة، والبنية، والأشياء التي يجب تجنبها. تُستخدم عندما يطلب المستخدم إعداد .windsurfrules أو .windsurf/rules، أو كتابة قواعد عامة أو خاصة بمساحة العمل لـ Windsurf، أو تخصيص قاعدة لملفات معينة، أو مشاركة معايير الترميز مع فريق، أو ضبط سلوك Cascade."
 description_zh: >-
   编写 Windsurf IDE 中 Cascade 智能体的 Markdown 规则文件，约定项目技术栈、代码风格、架构和禁区，支持全局与工作区规则、文件范围限定和激活模式。
 examples_zh:
   - "给这个 FastAPI 项目写一份工作区级 Windsurf 规则"
   - "把旧的 .windsurfrules 拆成按文件范围激活的 .windsurf/rules 文件"
+examples_ar:
+  - "استخدم قواعد Windsurf لهذه المهمة"
+  - "ساعدني في تطبيق قواعد Windsurf على مشروعي الحالي"
 ---
 
 # Windsurf Rules

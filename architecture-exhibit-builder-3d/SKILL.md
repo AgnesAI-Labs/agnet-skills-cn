@@ -1,11 +1,14 @@
 ---
 name: architecture-exhibit-builder-3d
+name_ar: "بناء معرض معماري ثلاثي الأبعاد"
 name_zh: 3D 建筑数字展品生成
+description_ar: "يولّد معارض معمارية ثلاثية الأبعاد تفاعلية عالية الجودة من اسم مبنى أو جملة واحدة. يبحث أولًا في المراجع المعمارية على نطاق واسع، ثم يعيد بناء الخارج والداخل المدعوم بالأدلة؛ ويتضمن عرضًا طبيعيًا تلقائيًا واستكشافًا يدويًا كاملًا متعدد الزوايا مع تركيز الكاميرا والتكبير وسرد التفاصيل. تتبع الفصول والتفكيك خصائص المبنى نفسها دون قوالب ثابتة."
 description: Generate high-quality, interactive 3D architecture exhibits from a building name or a single sentence. Research architectural references broadly first, then reconstruct the exterior and evidence-supported interior; includes natural automatic presentation and full manual multi-angle exploration with camera focus, zoom, and detail narration. Chapters and disassembly follow the building's own characteristics without fixed templates.
 description_zh: 从建筑名称或一句话生成高质量、可交互的 3D 建筑展示作品。先广泛研究建筑资料，再按证据还原外观与内部；默认具备自然的自动展示和完整的手动多角度探索，镜头可聚焦、放大和讲解建筑细节。章节和拆解方式按建筑特点决定，不套固定模板。
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 author: agnes
 version: "0.4.1"
 tags:
@@ -23,6 +26,10 @@ examples_zh:
   - "做一个罗马万神庙的 3D 建筑数字展品"
   - "做一个新加坡樟宜机场的沉浸式 3D 展示，重点表现玻璃穹顶和雨漩涡"
   - "先生成应县木塔的 HTML 原型，我看完再决定是否转插件"
+examples_ar:
+  - "ابنِ معرضًا رقميًا ثلاثي الأبعاد للبانثيون الروماني"
+  - "أنشئ عرضًا ثلاثي الأبعاد غامرًا لمطار سنغافورة شانغي"
+  - "أنشئ أولًا نموذج HTML لمعبد فوجونغ الخشبي ثم ابنِ الإضافة بعد المراجعة"
 ---
 
 # 3D 建筑生成 Skill

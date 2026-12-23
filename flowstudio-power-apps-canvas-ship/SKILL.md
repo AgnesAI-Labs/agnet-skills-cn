@@ -1,17 +1,23 @@
 ---
 name: flowstudio-power-apps-canvas-ship
+name_ar: "نشر تطبيقات Power Apps"
 name_zh: "Power Apps 画布发布"
+description_ar: "دفع تغييرات تطبيقات Power Apps اللوحية ونشرها عبر FlowStudio MCP وتجاوز المشكلات: عمليات الدفع المرفوضة، والتطبيقات التي تستدعي تدفقات، والمسودات التالفة، وحفظ Power Apps Studio فوق عملك. حمّل هذه المهارة عند الطلب لـ: دفع أو نشر تغييرات تطبيق اللوحة، التعافي من دفع مرفوض لأن التطبيق انتقل، إصلاح دفع يفشل بسبب تدفق محذوف، رصد مسودة تالفة أو استعادة إصدار جيد، أو العمل بجانب جلسة Power Apps Studio مفتوحة. يتطلب اشتراك FlowStudio MCP؛ انظر https://mcp.flowstudio.app"
 description: "Push and publish Power Apps canvas app changes through FlowStudio MCP, and get out of trouble: refused pushes, apps that call flows, damaged drafts and Power Apps Studio saving over your work. Load this skill when asked to: push or publish canvas app changes, recover from a push refused because the app moved, fix a push that fails on a deleted flow, spot a damaged draft or restore a good version, or work alongside an open Power Apps Studio session. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
 description_zh: "通过 FlowStudio MCP 推送和发布画布应用变更并处理故障：被拒绝的推送、调用流的应用、损坏的草稿、Power Apps Studio 覆盖保存等。发布变更或恢复损坏草稿时使用。需要订阅。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Publish my canvas app changes"
   - "The push was refused because the app moved"
 examples_zh:
   - "发布我改的画布应用"
   - "推送被拒了，说应用被移动过"
+examples_ar:
+  - "انشر تغييرات تطبيق اللوحة"
+  - "رُفض الدفع لأن التطبيق انتقل"
 author: GitHub
 version: 1.0.0
 tags:

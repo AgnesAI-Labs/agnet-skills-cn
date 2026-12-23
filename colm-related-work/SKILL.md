@@ -1,5 +1,6 @@
 ---
 name: "colm-related-work"
+name_ar: "الأعمال ذات الصلة في COLM"
 description: >-
   Use when positioning a COLM paper inside the fastest-moving literature in ML — triaging arXiv-heavy citations, handling concurrent work fairly, citing model and dataset artifacts correctly, distinguishing COLM's three-edition archive from adjacent venues' archives, and keeping self-citation double-blind safe.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - related
@@ -16,10 +18,14 @@ examples:
   - Use colm related work for this task
   - Help me apply colm related work to my current project
 name_zh: "COLM 相关工作"
+description_ar: "استخدمه عند تحديد موقع ورقة COLM داخل أسرع أدبيات تعلم الآلة حركة — فرز الاستشهادات المكثفة في arXiv، والتعامل بعدالة مع الأعمال المتزامنة، والاستشهاد الصحيح بمخرجات النماذج ومجموعات البيانات، والتمييز بين أرشيف COLM ذي الطبعات الثلاث وأرشيفات المنصات المجاورة، والحفاظ على سلامة الاستشهاد الذاتي في المراجعة المزدوجة التعمية."
 description_zh: "帮 COLM 论文在变化最快的语言模型领域定位：整理以 arXiv 为主的引用线索、公平对待并行工作、正确引用模型和数据集制品、区分 COLM 三届档案与邻近会议档案，并保持自引双盲安全。"
 examples_zh:
   - "帮我按 COLM 要求重写相关工作，把 arXiv 预印本和并行工作按时间线说清楚"
   - "帮我检查 COLM related work 里有没有暴露身份的自引和错误的模型引用"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في COLM لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في COLM على مشروعي الحالي"
 ---
 
 # COLM Related Work

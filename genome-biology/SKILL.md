@@ -1,5 +1,6 @@
 ---
 name: "genome-biology"
+name_ar: "مجلة Genome Biology"
 description: >-
   Use when targeting Genome Biology or deciding whether a genomics or computational biology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - genome
   - biology
@@ -15,10 +17,14 @@ examples:
   - Use genome biology for this task
   - Help me apply genome biology to my current project
 name_zh: "《Genome Biology》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف في Genome Biology أو عند تقرير ما إذا كانت مخطوطة في الجينوميات أو البيولوجيا الحسابية تناسب هذه الجهة. يضمّن ملاءمة المجلة وتأطيرها ومعيار الطريقة والأدلة وأسلوبها الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "Genome Biology 选刊判断：评估基因组学或计算生物学稿件是否适合 BioMed Central 的这本开源期刊，该刊看重大规模基因组或表观组数据结合新计算工具、统计框架或生物学洞见，并面向软件和基准研究友好。"
 examples_zh:
   - "我的单细胞表观组分析工具论文适合投 Genome Biology 吗？"
   - "对照 Genome Biology 的偏好检查这篇基因组学论文的工具创新和基准评测"
+examples_ar:
+  - "استخدم مجلة Genome Biology لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Genome Biology على مشروعي الحالي"
 ---
 
 # Genome Biology (genome-biology)

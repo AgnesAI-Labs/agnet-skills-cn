@@ -1,5 +1,6 @@
 ---
 name: "analyzing-cobaltstrike-malleable-c2-profiles"
+name_ar: "تحليل ملفات Cobalt Strike C2 القابلة للتشكيل"
 description: >-
   Parse and analyze Cobalt Strike Malleable C2 profiles with dissect.cobaltstrike (profiles and beacon-payload configs) and pyMalleableC2 (AST parsing) to extract HTTP/DNS transforms, URIs, headers, sleep/jitter, and injection behavior, then generate network detection signatures. Use when reverse-engineering a captured malleable profile or building detections against Cobalt Strike Beacon traffic.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cobaltstrike
   - malleable
@@ -17,10 +19,14 @@ examples:
   - Use analyzing cobaltstrike malleable c2 profiles for this task
   - Help me apply analyzing cobaltstrike malleable c2 profiles to my current project
 name_zh: "Malleable C2 配置文件分析"
+description_ar: "يحلل ملفات Cobalt Strike Malleable C2 باستخدام dissect.cobaltstrike (الملفات الشخصية وتهيئات حمولة beacon) وpyMalleableC2 (تحليل AST) لاستخراج تحويلات HTTP/DNS، والـURIs، والترويسات، وsleep/jitter، وسلوك الحقن، ثم يولّد توقيعات كشف الشبكة. يُستخدم عند الهندسة العكسية لملف شخصي مُلتقط أو بناء كشوف ضد حركة Cobalt Strike Beacon."
 description_zh: "用 dissect.cobaltstrike 和 pyMalleableC2 解析 Cobalt Strike Malleable C2 配置文件及 Beacon 配置，提取 HTTP/DNS 转换规则、URI、请求头、睡眠与抖动设置和进程注入行为，并据此生成网络检测签名。"
 examples_zh:
   - "拿到一个 Malleable C2 profile，帮我提取 URI 模式和 HTTP 头用于写检测规则"
   - "用 pyMalleableC2 解析这个 profile 的注入行为和 sleep/jitter 设置"
+examples_ar:
+  - "استخدم تحليل ملفات Cobalt Strike C2 القابلة للتشكيل لهذه المهمة"
+  - "ساعدني في تطبيق تحليل ملفات Cobalt Strike C2 القابلة للتشكيل على مشروعي الحالي"
 ---
 # Analyzing CobaltStrike Malleable C2 Profiles
 

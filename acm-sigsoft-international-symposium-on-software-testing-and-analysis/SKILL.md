@@ -1,5 +1,6 @@
 ---
 name: "acm-sigsoft-international-symposium-on-software-testing-and-analysis"
+name_ar: "مؤتمر ISSTA"
 description: >-
   Use when targeting ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for software testing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigsoft
@@ -19,10 +21,14 @@ examples:
   - Use acm sigsoft international symposium on software testing and analysis for this task
   - Help me apply acm sigsoft international symposium on software testing and analysis to my current project
 name_zh: "ACM SIGSOFT ISSTA 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لاختبار البرمجيات."
 description_zh: "面向软件测试与分析领域的 ACM SIGSOFT ISSTA，判断测试、分析、模糊测试、验证、调试与程序修复等稿件是否契合，强调清晰的故障模型和强基准或真实项目证据，并给出投稿与回复策略。"
 examples_zh:
   - "我的模糊测试论文适合投 ISSTA 吗？"
   - "按 ISSTA 的标准帮我看下这篇修复论文的证据够不够"
+examples_ar:
+  - "استخدم مؤتمر ISSTA لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر ISSTA على مشروعي الحالي"
 ---
 
 # ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)

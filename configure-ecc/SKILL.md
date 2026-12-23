@@ -1,17 +1,23 @@
 ---
 name: configure-ecc
+name_ar: "تهيئة ECC"
 name_zh: "ECC 配置向导"
+description_ar: "يرشد خلال تثبيت ECC وتحديثه وإعادة تكوينه داخل Claude Code وCodex وKimi، مع احترام الإضافات والنطاقات وميزات الخطافات التي يوفرها كل إطار فعلياً."
 description: Claude Code、Codex、Kimi 内で ECC のインストール、更新、再設定を案内し、各ハーネスが実際に備えるプラグイン、スコープ、フック機能を守ります。
 description_zh: "在 Claude Code、Codex、Kimi 内运行 ECC 的安装、更新与重配置向导：先盘点再收集对应选项、预览后确认一次、非交互式应用并验证，遵守各 harness 实际具备的能力边界。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up ECC in this harness"
   - "Reconfigure ECC for Codex"
 examples_zh:
   - "在当前环境里装 ECC"
   - "给 Codex 重配一遍 ECC"
+examples_ar:
+  - "أعدّ ECC في هذا الإطار"
+  - "أعد تكوين ECC لـ Codex"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jfqa-submission"
+name_ar: "التقديم — JFQA"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Financial and Quantitative Analysis (JFQA) via Editorial Manager — text-searchable single PDF, 8.5x11 / 1-inch / 12-pt Times New Roman double-spaced formatting, double-anonymous anonymization, the 100-word abstract cap, the $350 fee, prior-rejection disclosure to avoid the one-year ban, and code-sharing exception timing. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jfqa submission for this task
   - Help me apply jfqa submission to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Financial and Quantitative Analysis (JFQA) عبر Editorial Manager — PDF واحد قابل للبحث النصي، وتنسيق 8.5x11 / 1 إنش / 12 نقطة Times New Roman بتباعد مزدوج، وإخفاء الهوية المزدوج، وسقف الملخص 100 كلمة، ورسم $350، والإفصاح عن الرفض السابق لتجنب الحظر سنة واحدة، وتوقيت استثناء مشاركة الكود. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Manager 向《Journal of Financial and Quantitative Analysis》（JFQA）提交前的预检：可检索文字的单 PDF、8.5×11 英寸一英寸边距 12 磅 Times New Roman 双倍行距、双盲匿名、100 词摘要上限、350 美元费用，以及避免因未披露旧拒稿被禁一年。"
 examples_zh:
   - "明天投 JFQA，帮我核对双盲匿名的稿件和格式尺寸是否合规"
   - "这篇之前被 JFQA 拒过，重新投稿时怎么披露才不会触发一年禁令？"
+examples_ar:
+  - "استخدم التقديم — JFQA لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Submission Preflight (jfqa-submission)

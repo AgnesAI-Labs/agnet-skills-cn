@@ -1,5 +1,6 @@
 ---
 name: "nous"
+name_ar: "Noûs"
 description: >-
   Use when targeting Noûs or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit as one of the big-three generalist venues, the argument-rigor and originality bar, dialectical-engagement expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nous
 examples:
   - Use nous for this task
   - Help me apply nous to my current project
 name_zh: "《Noûs》期刊匹配"
+description_ar: "استخدمه عند استهداف Noûs أو تقرير ما إذا كانت مخطوطة فلسفة تحليلية تناسب هذه المنصة. يشفّر ملاءمة المجلة كأحد الثلاثة الكبار للمنصات العامة، ومعيار صرامة الحجة والأصالة، وتوقعات التفاعل الجدلي، وأسلوب المجلة وأعراف التعمية المزدوجة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "分析哲学稿件投 Noûs 的适配评估：作为与《The Philosophical Review》《The Journal of Philosophy》并列的三大综合刊，它覆盖形而上学、认识论、心灵哲学、语言哲学、逻辑与价值论，要求论证严谨、原创并正面回应最强竞争观点。技能检查期刊契合、写作规范、双向匿名与桌拒风险。"
 examples_zh:
   - "我这篇认识论论文够得上 Noûs 的论证和原创性门槛吗？"
   - "按 Noûs 的标准看看我的论证有没有正面回应最强的反对意见"
+examples_ar:
+  - "استخدم Noûs لهذه المهمة"
+  - "ساعدني في تطبيق Noûs على مشروعي الحالي"
 ---
 
 # Noûs (nous)

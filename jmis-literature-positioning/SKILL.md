@@ -1,5 +1,6 @@
 ---
 name: "jmis-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JMIS"
 description: >-
   Use when staking a Journal of Management Information Systems (JMIS) manuscript's contribution against the IS literature and the basket siblings — showing it advances an IS-management/economics conversation rather than only a reference discipline. Positions the work; it does not build the mechanism (jmis-theory-development) or write the contribution statement (jmis-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jmis literature positioning for this task
   - Help me apply jmis literature positioning to my current project
 name_zh: "《Journal of Management Information Systems》文献定位"
+description_ar: "استخدمها عند تثبيت مساهمة مخطوطة Journal of Management Information Systems (JMIS) مقابل أدبيات نظم المعلومات والأخوات في السلة — بإظهار أنها تدفع حوار إدارة/اقتصاد نظم المعلومات لا مجرد تخصص مرجعي. تحدد موقع العمل؛ ولا تبني الآلية (jmis-theory-development) ولا تكتب بيان المساهمة (jmis-contribution-framing)."
 description_zh: "确立《Journal of Management Information Systems》（JMIS）稿件在信息系统领域及其“篮子”姊妹刊（MISQ、ISR、JAIS、Management Science）中的文献脉络，说明它推进的是信息系统管理或经济学对话，而非仅某个参照学科的应用。"
 examples_zh:
   - "审稿人说我的论文只像经济学文章套了个 IS 场景，帮我重新定位到 JMIS 的对话"
   - "帮我梳理 JMIS、MISQ 和 ISR 的已发表文献，找出这篇文章的缺口"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JMIS لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JMIS على مشروعي الحالي"
 ---
 
 # Literature Positioning (jmis-literature-positioning)

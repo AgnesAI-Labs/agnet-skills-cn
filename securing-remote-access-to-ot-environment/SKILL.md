@@ -1,5 +1,6 @@
 ---
 name: "securing-remote-access-to-ot-environment"
+name_ar: "تأمين الوصول عن بُعد إلى بيئة OT"
 description: >-
   'Designs and configures secure remote access to OT/ICS environments for operators, engineers, and vendors: jump server architecture, multi-factor authentication, session recording, privileged access management, vendor access controls, and IEC 62443 / NERC CIP-005 compliance. Use when designing OT remote access architecture or configuring a jump server with privileged access management. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - remote
   - access
@@ -17,10 +19,14 @@ examples:
   - Use securing remote access to ot environment for this task
   - Help me apply securing remote access to ot environment to my current project
 name_zh: "OT 环境远程访问安全设计"
+description_ar: "يصمم ويهيّئ وصولًا آمنًا عن بُعد إلى بيئات OT/ICS للمشغلين والمهندسين والموردين: بنية خادم العبور، والمصادقة متعددة العوامل، وتسجيل الجلسات، وإدارة الوصول المميز، وضوابط وصول الموردين، والامتثال لـ IEC 62443 / NERC CIP-005. يُستخدم عند تصميم بنية الوصول عن بُعد إلى OT أو تهيئة خادم عبور مع إدارة الوصول المميز."
 description_zh: "为操作员、工程师和厂商设计 OT/ICS 环境的远程访问方案：跳板机架构、多因素认证、会话录制、特权访问管理、厂商访问控制，并满足 IEC 62443 与 NERC CIP-005 要求。"
 examples_zh:
   - "给我们的 OT 网络设计一套带 MFA 和会话录制的跳板机远程访问架构"
   - "厂商要远程维护 PLC，怎么按 CIP-005-7 要求配置远程访问和会话审计"
+examples_ar:
+  - "استخدم تأمين الوصول عن بُعد إلى بيئة OT لهذه المهمة"
+  - "ساعدني في تطبيق تأمين الوصول عن بُعد إلى بيئة OT على مشروعي الحالي"
 ---
 
 # Securing Remote Access to OT Environment

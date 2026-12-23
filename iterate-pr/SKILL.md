@@ -1,17 +1,23 @@
 ---
 name: iterate-pr
+name_ar: "تكرار مراجعة PR"
 name_zh: "PR 迭代闭环"
+description_ar: "كرّر العمل على PR حتى تنجح فحوص CI القابلة للتنفيذ وتُعالج ملاحظات المراجعة عالية/متوسطة الأهمية. يُستخدم لفشل CI في PR، أو ملاحظات المراجعة، أو حلقات العلامات الخضراء؛ لا تنتظر موافقة بشرية أو حالة مسودة أو بوابات الدمج."
 description: Iterate on a PR until actionable CI passes and high/medium review feedback is addressed. Use for PR CI failures, review feedback, or green-check loops; do not wait for human approval, draft status, or merge gates.
 description_zh: "迭代一个 PR 直到可行动的 CI 全绿且高/中优先级评审意见处理完毕：修 CI 失败与评审反馈，到人工审批、草稿就绪或合并门禁处停下并汇报。需要 gh 认证与 uv。PR 迭代闭环时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Get this PR's CI green"
   - "Address the review feedback and re-push"
 examples_zh:
   - "把这个 PR 的 CI 弄绿"
   - "处理完评审意见再推一版"
+examples_ar:
+  - "اجعل CI لهذا الـ PR أخضر"
+  - "عالج ملاحظات المراجعة وأعد الدفع"
 author: Sentry
 version: 1.0.0
 tags:

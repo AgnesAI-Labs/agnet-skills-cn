@@ -1,5 +1,6 @@
 ---
 name: provider-docs
+name_ar: "توثيق مزوّد Terraform"
 description: >-
   Create, update, and review Terraform provider documentation for Terraform
   Registry using HashiCorp-recommended patterns, tfplugindocs templates, and
@@ -13,6 +14,7 @@ license: MPL-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - provider
   - docs
@@ -20,11 +22,15 @@ examples:
   - Use provider docs for this task
   - Help me apply provider docs to my current project
 name_zh: "Terraform Provider 文档生成"
+description_ar: "إنشاء توثيق مزوّد Terraform لـ Terraform Registry وتحديثه ومراجعته باستخدام الأنماط الموصى بها من HashiCorp، وقوالب tfplugindocs، وأوصاف المخططات. يُستخدم عند إضافة أو تغيير تكوين المزوّد، أو الموارد، أو مصادر البيانات، أو الموارد العابرة، أو موارد القوائم، أو الدوال، أو الإجراءات، أو الأدلة؛ وعند التحقق من التوثيق المولّد؛ وعند استكشاف مشكلات توثيق Registry المفقود أو غير الصحيح."
 description_zh: >-
   为 Terraform Registry 创建、更新和审查 provider 文档，遵循 HashiCorp 推荐模式，使用 tfplugindocs 模板和 schema 描述，覆盖资源、数据源、函数、Action 和指南等文档。
 examples_zh:
   - "帮我给新加的 resource 补充 schema 描述并生成 Terraform Registry 文档"
   - "检查这个 provider 的 tfplugindocs 模板，修复 Registry 上缺失或错误的文档"
+examples_ar:
+  - "استخدم توثيق مزوّد Terraform لهذه المهمة"
+  - "ساعدني في تطبيق توثيق مزوّد Terraform على مشروعي الحالي"
 ---
 
 # Terraform Provider Docs

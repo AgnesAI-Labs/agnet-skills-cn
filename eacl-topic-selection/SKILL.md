@@ -1,5 +1,6 @@
 ---
 name: "eacl-topic-selection"
+name_ar: "اختيار موضوع EACL"
 description: >-
   Use when deciding whether a project is EACL-shaped or better routed to ACL, EMNLP, NAACL, AACL, TACL, Computational Linguistics, LREC-COLING, COLM, or an ML venue, covering the long-versus-short choice, the accept-Findings calculus, and how EACL's single ARR cycle and irregular cadence affect the routing decision.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use eacl topic selection for this task
   - Help me apply eacl topic selection to my current project
 name_zh: "EACL 选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان المشروع مناسبًا لـ EACL أو أفضل توجيهه إلى ACL أو EMNLP أو NAACL أو AACL أو TACL أو Computational Linguistics أو LREC-COLING أو COLM أو منصة ML، بما يغطي خيار الطويل مقابل القصير، وحساب قبول Findings، وكيف تؤثر دورة ARR الواحدة وإيقاع EACL غير المنتظم في قرار التوجيه."
 description_zh: "判断一个 NLP 项目是否适合投 EACL，还是应改投 ACL、EMNLP、NAACL、TACL、LREC-COLING 等会议或期刊：涵盖长篇与短文取舍、进入 Findings 的收益计算，以及 EACL 单轮 ARR 周期对投稿决策的影响。"
 examples_zh:
   - "我这个多语言低资源 NLP 项目该投 EACL 还是 EMNLP，长文还是短文更合适？"
   - "结合 EACL 只有一轮 ARR 的日程，帮我判断这篇论文投 EACL 的风险和备选会议"
+examples_ar:
+  - "استخدم اختيار موضوع EACL لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع EACL على مشروعي الحالي"
 ---
 
 # EACL Topic Selection

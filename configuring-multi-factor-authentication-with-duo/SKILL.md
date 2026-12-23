@@ -1,5 +1,6 @@
 ---
 name: "configuring-multi-factor-authentication-with-duo"
+name_ar: "تهيئة MFA عبر Cisco Duo"
 description: >-
   Deploys Cisco Duo multi-factor authentication across enterprise applications, VPN, RDP, and SSH access points, covering Duo Authentication Proxy setup, adaptive authentication policies, device trust assessment, and phishing-resistant WebAuthn/FIDO2 deployment aligned with NIST 800-63B AAL2/AAL3. Use when adding or hardening MFA for remote access, VPN, or privileged logins with Duo.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - multi
   - factor
@@ -17,10 +19,14 @@ examples:
   - Use configuring multi factor authentication with duo for this task
   - Help me apply configuring multi factor authentication with duo to my current project
 name_zh: "Duo 多因素认证配置"
+description_ar: "ينشر Cisco Duo للمصادقة متعددة العوامل عبر تطبيقات المؤسسة وVPN وRDP ونقاط وصول SSH، ويغطي إعداد Duo Authentication Proxy وسياسات المصادقة التكيفية وتقييم ثقة الجهاز ونشر WebAuthn/FIDO2 المقاوم للتصيد المتوافق مع NIST 800-63B AAL2/AAL3. استخدمه عند إضافة أو تحصين MFA للوصول عن بعد أو VPN أو تسجيلات الدخول المميزة مع Duo."
 description_zh: "在企业应用、VPN、RDP 和 SSH 接入点部署 Cisco Duo 多因素认证，包括 Duo Authentication Proxy、自适应认证策略、设备信任评估，以及符合 NIST 800-63B AAL2/AAL3 的抗钓鱼 WebAuthn/FIDO2。"
 examples_zh:
   - "帮我给 VPN、RDP 和 SSH 接入统一配上 Cisco Duo 多因素认证"
   - "把 Duo 的策略改成基于用户、设备和网络上下文的，并启用抗钓鱼的 WebAuthn"
+examples_ar:
+  - "استخدم تهيئة MFA عبر Cisco Duo لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة MFA عبر Cisco Duo على مشروعي الحالي"
 ---
 # Configuring Multi-Factor Authentication with Duo
 

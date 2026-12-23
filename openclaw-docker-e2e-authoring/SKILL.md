@@ -1,17 +1,23 @@
 ---
 name: openclaw-docker-e2e-authoring
+name_ar: "تأليف اختبارات Docker E2E في OpenClaw"
 name_zh: "Docker E2E 通道编写"
+description_ar: "ألّف مسارات OpenClaw لاختبارات Docker E2E ومسارات Docker للمزودين المباشرين."
 description: Author OpenClaw Docker E2E and live provider Docker lanes.
 description_zh: "编写 OpenClaw 的 Docker E2E、发布路径 Docker 测试与真实供应商 Docker 验证通道：先选对通道再动手。要加或改 Docker E2E 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add a Docker E2E lane for this flow"
   - "Author the live-provider Docker proof"
 examples_zh:
   - "给这个流程加一条 Docker E2E 通道"
   - "写一个真实供应商的 Docker 验证"
+examples_ar:
+  - "أضف مسار Docker E2E لهذا التدفق"
+  - "ألّف إثبات Docker للمزود المباشر"
 author: OpenClaw
 version: 1.0.0
 tags:

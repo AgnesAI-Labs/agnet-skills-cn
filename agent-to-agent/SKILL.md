@@ -1,5 +1,6 @@
 ---
 name: agent-to-agent
+name_ar: "التواصل وكيل-إلى-وكيل"
 description: >-
   Agent-to-Agent (A2A) communication protocol. Connect two or more Claude agents
   that pass messages, share context, delegate tasks, and collaborate. Implements
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - agent
   - to
@@ -17,11 +19,15 @@ examples:
   - Use agent to agent for this task
   - Help me apply agent to agent to my current project
 name_zh: "Claude 智能体间通信"
+description_ar: "بروتوكول تواصل Agent-to-Agent (A2A). يربط وكيلَي Claude أو أكثر لتبادل الرسائل ومشاركة السياق وتفويض المهام والتعاون. ينفّذ تسليمات منظمة، وذاكرة مشتركة، ومحادثات متعددة الوكلاء."
 description_zh: >-
   为多个 Claude 智能体建立点对点通信协议，通过共享上下文文件实现消息传递、上下文共享、任务委派和结构化交接，支持请求响应、流水线、扇出扇入和主管模式。
 examples_zh:
   - "让研究智能体把查到的资料通过共享上下文交给写作智能体继续处理"
   - "搭一个两个 Claude 智能体的流水线，第一个分析代码，第二个写修复方案"
+examples_ar:
+  - "استخدم التواصل وكيل-إلى-وكيل لهذه المهمة"
+  - "ساعدني في تطبيق التواصل وكيل-إلى-وكيل على مشروعي الحالي"
 ---
 
 # Agent-to-Agent (A2A) Communication Protocol

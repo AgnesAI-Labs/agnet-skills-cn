@@ -1,5 +1,6 @@
 ---
 name: "jama-ethics-registration"
+name_ar: "JAMA: الأخلاقيات والتسجيل"
 description: >-
   Use when verifying trial registration, IRB/ethics approval, informed consent, ICMJE authorship and conflict-of-interest disclosures, and the data-sharing statement for a JAMA manuscript. Confirms compliance; it does NOT design the study or write the abstract.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - ethics
@@ -16,10 +18,14 @@ examples:
   - Use jama ethics registration for this task
   - Help me apply jama ethics registration to my current project
 name_zh: "《JAMA》伦理与注册"
+description_ar: "يُستخدم عند التحقق من تسجيل التجارب، وموافقة IRB/الأخلاقيات، والموافقة المستنيرة، وتأليف ICMJE وإفصاحات تضارب المصالح، وبيان مشاركة البيانات لمخطوطة JAMA. يؤكد الامتثال؛ ولا يصمم الدراسة أو يكتب الملخص."
 description_zh: "核查 JAMA 稿件的临床试验前瞻注册、IRB/伦理批准、知情同意、ICMJE 作者贡献与利益冲突披露以及数据共享声明是否齐备合规；不负责设计研究或撰写摘要。"
 examples_zh:
   - "帮我核对这篇 JAMA 临床试验的注册时间、IRB 批件和知情同意表述是否合规"
   - "我的 JAMA 稿件缺数据共享声明和作者贡献，帮我按要求补全"
+examples_ar:
+  - "استخدم JAMA: الأخلاقيات والتسجيل لهذه المهمة"
+  - "ساعدني في تطبيق JAMA: الأخلاقيات والتسجيل على مشروعي الحالي"
 ---
 
 # Ethics, Registration & Disclosures (jama-ethics-registration)

@@ -1,5 +1,6 @@
 ---
 name: handoff
+name_ar: "تسليم المهام"
 description: >-
   Compact the current conversation into a handoff document for another agent to
   pick up, referencing existing artifacts (PRDs, plans, ADRs, issues, commits,
@@ -13,17 +14,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - handoff
 examples:
   - Use handoff for this task
   - Help me apply handoff to my current project
 name_zh: "会话交接文档"
+description_ar: "يضغط المحادثة الحالية في مستند تسليم لوكيل آخر ليتابع، مع الإشارة إلى النتائج الموجودة (PRDs والخطط وADRs والمشكلات والـ commits والـ diffs) بالمسار أو URL بدل تكرارها. استخدمه كلما أراد المستخدم التسليم لوكيل جديد، أو أنهى الجلسة في منتصف المهمة، أو طلب مستند تسليم أو ملخصًا للحالة والقرارات والخطوات التالية للجلسة التالية، أو بدأ جلسة جديدة تتابع عملًا سابقًا."
 description_zh: >-
   将当前对话压缩成一份交接文档供下一个智能体接手，已有 PRD、计划、ADR、issue、提交和差异等产物只按路径或 URL 引用而不重复。
 examples_zh:
   - "把当前进度整理成交接文档，方便新会话接着做"
   - "我要结束这次会话了，帮我总结状态、决策和下一步"
+examples_ar:
+  - "استخدم تسليم المهام لهذه المهمة"
+  - "ساعدني في تطبيق تسليم المهام على مشروعي الحالي"
 ---
 
 # Handoff

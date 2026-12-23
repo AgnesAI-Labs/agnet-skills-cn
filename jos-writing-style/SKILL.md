@@ -1,5 +1,6 @@
 ---
 name: "jos-writing-style"
+name_ar: "أسلوب الكتابة في JOS"
 description: >-
   当你要按《软件学报》(Journal of Software, JOS) 的中文科技写作规范撰写或打磨稿件时使用。覆盖中英文题目、结构化中文摘要与 English Abstract、关键词、中图分类号、引言首页弧线（问题→不足→贡献→证据→意义）、术语一致性、图表与公式规范、以及参考文献 GB/T 7714 著录细则，帮助你把稿件写成《软件学报》(Journal of Software) 审稿人一眼认可的软件学科中文论文，而不是英文论文的生硬直译。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jos
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jos writing style for this task
   - Help me apply jos writing style to my current project
 name_zh: "《软件学报》写作规范"
+description_ar: "استخدم هذه المهارة عند كتابة أو صقل مخطوطة وفق قواعد الكتابة التقنية الصينية لمجلة البرمجيات (Journal of Software، JOS). تغطي العنوان بالصينية والإنجليزية، والملخص الهيكلي الصيني والملخص الإنجليزي (English Abstract)، والكلمات المفتاحية، وتصنيف المكتبة الصينية، وقوس الصفحة الأولى للمقدمة (مشكلة←نقص←مساهمة←دليل←أهمية)، واتساق المصطلحات، وقواعد الجداول والصيغ، وتفاصيل توثيق المراجع GB/T 7714؛ لكتابة ورقة صينية يقبلها محكّمو JOS لا ترجمة حرفية ركيكة لورقة إنجليزية."
 description_zh: "按《软件学报》中文科技写作规范撰写或打磨稿件：覆盖中英文题目、结构化中文摘要和 English Abstract、关键词、中图分类号、引言首页弧线、术语一致性、图表公式和 GB/T 7714 著录，写出软件学科中文论文而非英文直译。"
 examples_zh:
   - "帮我把这篇翻译腔的《软件学报》稿件改成规范的中文科技写作，重写引言首页弧线"
   - "按《软件学报》要求检查我的摘要、关键词、图表编号和 GB/T 7714 参考文献"
+examples_ar:
+  - "استخدم أسلوب الكتابة في JOS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في JOS على مشروعي الحالي"
 ---
 
 # 《软件学报》中文科技写作规范 (Journal of Software Writing Style)

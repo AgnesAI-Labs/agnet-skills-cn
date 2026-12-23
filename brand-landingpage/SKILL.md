@@ -1,5 +1,6 @@
 ---
 name: brand-landingpage
+name_ar: "صفحة هبوط للعلامة"
 description: >-
   Brand-first landing page designer — runs a brand-identity interview (colors,
   typography, shape language), then generates and iterates on a polished landing
@@ -14,6 +15,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - brand
   - landingpage
@@ -21,11 +23,15 @@ examples:
   - Use brand landingpage for this task
   - Help me apply brand landingpage to my current project
 name_zh: "品牌落地页设计"
+description_ar: "مصمّم صفحات هبوط يبدأ بالعلامة — يجري مقابلة هوية علامة (الألوان، الخطوط، لغة الأشكال)، ثم يولّد صفحة هبوط مصقولة ويتابع تحسينها عبر Stitch بـ HTML جاهز للنشر. تُستخدم عندما يطلب المستخدم إنشاء أو تصميم أو بناء صفحة هبوط أو صفحة رئيسية أو صفحة تسويقية وليس لديه اتجاه بصري راسخ. تخطَّها إذا كانت لديه موك أب تصميم، أو يحتاج لوحة تحكم أو واجهة تطبيق، أو يعمل على مستوى المكوّنات، أو يبني تطبيقًا متعدد الصفحات، أو يعيد تنسيق مشروع برموز تصميم معروفة — استخدم frontend-design بدلًا من ذلك."
 description_zh: >-
   先通过品牌访谈明确配色、字体和形状语言等视觉方向，再借助 Stitch 生成并迭代产品落地页或营销页，最终交付可直接部署的 HTML，适用于尚无既定视觉方向的单页落地页设计。
 examples_zh:
   - "我的 SaaS 产品还没有视觉方向，帮我做品牌访谈并设计一个落地页"
   - "基于刚才定的品牌色和字体，用 Stitch 做一版落地页并迭代到能直接部署"
+examples_ar:
+  - "استخدم صفحة هبوط للعلامة لهذه المهمة"
+  - "ساعدني في تطبيق صفحة هبوط للعلامة على مشروعي الحالي"
 ---
 
 # Brand Landing Page Designer

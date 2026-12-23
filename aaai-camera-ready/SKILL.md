@@ -1,5 +1,6 @@
 ---
 name: "aaai-camera-ready"
+name_ar: "النسخة النهائية AAAI"
 description: >-
   Use when preparing an accepted AAAI paper for camera-ready source submission to AAAI Press, including proceedings page limits, two-column template compliance, copyright transfer, purchased extra technical pages, deanonymization, registration, oral or poster presentation, and final public artifact release.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use aaai camera ready for this task
   - Help me apply aaai camera ready to my current project
 name_zh: "AAAI 最终版准备"
+description_ar: "يُستخدم عند إعداد ورقة AAAI المقبولة لتقديم مصدر النسخة النهائية إلى AAAI Press، ويشمل حدود صفحات الوقائع، والالتزام بقالب العمودين، وتحويل حقوق النشر، والصفحات التقنية الإضافية المشتراة، وإزالة إخفاء الهوية، والتسجيل، والعرض الشفهي أو الملصقي، وإصدار المخرجات النهائية للعموم."
 description_zh: "帮助已录用的 AAAI 论文准备最终版源文件：会议论文集页数与双栏模板合规、版权转让、购买额外技术页、去除匿名、作者注册与口头/海报报告，以及最终公开产物发布。"
 examples_zh:
   - "我的 AAAI 论文录用了，帮我检查 camera-ready 的 LaTeX 源文件和页数是否符合要求"
   - "AAAI 最终版要不要把致谢和作者信息补回来，版权转让流程怎么走？"
+examples_ar:
+  - "استخدم النسخة النهائية AAAI لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية AAAI على مشروعي الحالي"
 ---
 
 # AAAI Camera Ready

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-notifications-java"
+name_ar: "إشعارات الحساب — Java SDK"
 description: >-
   Configure notification channels and settings for account alerts and events. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account notifications java for this task
   - Help me apply telnyx account notifications java to my current project
 name_zh: "Telnyx 账户通知设置（Java）"
+description_ar: "هيّئ قنوات الإشعارات وإعداداتها لتنبيهات الحساب وأحداثه. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "通过 Telnyx Java SDK 管理账户通知设置：创建或更新通知渠道，为账单、用量等账户事件配置提醒。"
 examples_zh:
   - "用 Java SDK 配置 Telnyx 账户事件通知"
   - "用 Java 更新现有通知渠道的接收地址"
+examples_ar:
+  - "استخدم إشعارات الحساب — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق إشعارات الحساب — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

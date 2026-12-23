@@ -1,5 +1,6 @@
 ---
 name: "recovering-from-ransomware-attack"
+name_ar: "التعافي من هجوم برامج الفدية"
 description: >-
   'Executes structured ransomware incident recovery following NIST/CISA frameworks: environment isolation, forensic evidence preservation, clean infrastructure rebuild, prioritized restoration from verified backups, credential reset, and Active Directory/database recovery in dependency order. Use when recovering from a ransomware attack, performing post-encryption restoration, or executing disaster recovery after ransomware encryption. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - recovering
   - ransomware
@@ -16,10 +18,14 @@ examples:
   - Use recovering from ransomware attack for this task
   - Help me apply recovering from ransomware attack to my current project
 name_zh: "勒索软件攻击恢复"
+description_ar: "ينفذ استعادة منظمة من حوادث برامج الفدية وفق أطر NIST/CISA: عزل البيئة، والحفاظ على الأدلة الجنائية، وإعادة بناء بنية تحتية نظيفة، والاستعادة ذات الأولوية من نسخ احتياطية موثقة، وإعادة تعيين بيانات الاعتماد، واستعادة Active Directory وقواعد البيانات بترتيب التبعيات. استخدمه عند التعافي من هجوم برامج الفدية، أو تنفيذ استعادة ما بعد التشفير، أو تنفيذ التعافي من الكوارث بعد تشفير برامج الفدية."
 description_zh: "按 NIST 和 CISA 框架执行勒索软件事件恢复：隔离环境、保全取证证据、重建干净基础设施、按优先级从已验证备份恢复、重置凭据，并按依赖顺序恢复 Active Directory 与数据库。"
 examples_zh:
   - "公司刚遭了勒索软件，隔离和取证做完后，帮我按 NIST 流程制定恢复步骤"
   - "我们要做一次勒索恢复演练，从备份恢复 Active Directory 和文件服务器的顺序该怎么排"
+examples_ar:
+  - "استخدم التعافي من هجوم برامج الفدية لهذه المهمة"
+  - "ساعدني في تطبيق التعافي من هجوم برامج الفدية على مشروعي الحالي"
 ---
 # Recovering from Ransomware Attack
 

@@ -1,5 +1,6 @@
 ---
 name: "jue-robustness"
+name_ar: "المتانة في JUE"
 description: >-
   Use when a Journal of Urban Economics (JUE) manuscript's headline spatial estimate must be shown to survive specification, spatial-scale, sorting, spillover, and inference choices before submission or in an R&R. Builds the spatially-aware robustness suite a JUE referee expects; it does not establish the identification (jue-identification) or format the maps (jue-tables-figures).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use jue robustness for this task
   - Help me apply jue robustness to my current project
 name_zh: "《Journal of Urban Economics》稳健性检验"
+description_ar: "استخدم هذه المهارة عندما يجب إظهار أن التقدير المكاني الرئيسي لمخطوطة مجلة الاقتصاد الحضري (JUE) يصمد أمام خيارات المواصفات والمقياس المكاني والفرز والآثار المتداخلة والاستدلال، قبل التقديم أو في مراجعة وإعادة تقديم. تبني حزمة المتانة الواعية بالمكان التي يتوقعها محكّم JUE؛ ولا تثبت التحديد (jue-identification) ولا تنسّق الخرائط (jue-tables-figures)."
 description_zh: "在投稿或返修前证明《Journal of Urban Economics》（JUE）的核心空间估计经得起规格、空间尺度、排序、溢出和推断选择的检验，设计包括带宽、缓冲区、边界定义与 MAUP 的稳健性组合。不负责建立识别或做地图。"
 examples_zh:
   - "JUE 审稿人问结果对空间尺度和缓冲区是否稳健，帮我设计全套空间稳健性检验"
   - "帮我排除空间排序和可变面元问题导致的伪结果"
+examples_ar:
+  - "استخدم المتانة في JUE لهذه المهمة"
+  - "ساعدني في تطبيق المتانة في JUE على مشروعي الحالي"
 ---
 
 # Spatial Robustness Suite (jue-robustness)

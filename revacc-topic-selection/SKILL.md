@@ -1,5 +1,6 @@
 ---
 name: "revacc-topic-selection"
+name_ar: "RAST — اختيار الموضوع"
 description: >-
   Use when scoping or pressure-testing the research question for a Review of Accounting Studies (RAST) manuscript — confirming it is a contribution-driven financial-accounting question that fits RAST's archival/analytical/experimental lanes. Locks the question; it does not build the model (revacc-theory-development) or design identification (revacc-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use revacc topic selection for this task
   - Help me apply revacc topic selection to my current project
 name_zh: "《Review of Accounting Studies》选题定位"
+description_ar: "يُستخدم عند تحديد نطاق السؤال البحثي أو اختبار الضغط عليه لمخطوطة Review of Accounting Studies (RAST) — تأكيد أنه سؤال محاسبة مالية مدفوع بالمساهمة ويلائم مسارات RAST الأرشيفية/التحليلية/التجريبية. يثبّت السؤال؛ ولا يبني النموذج (revacc-theory-development) ولا يصمم التحديد (revacc-methods)."
 description_zh: "评估研究问题是否构成《Review of Accounting Studies》（RAST）看重的、以贡献为驱动的财务会计问题，并确认它适合该刊的档案实证、分析建模或实验研究路径；同时对照 TAR、JAR、JAE、CAR 判断选刊，识别该刊容易直接拒稿的选题。"
 examples_zh:
   - "我这篇用 Compustat 做的稿子像纯金融论文，适不适合投 RAST？"
   - "帮我在 RAST 与 TAR、JAR、JAE 之间比较，看这个会计选题最该投哪里"
+examples_ar:
+  - "استخدم RAST — اختيار الموضوع لهذه المهمة"
+  - "ساعدني في تطبيق RAST — اختيار الموضوع على مشروعي الحالي"
 ---
 
 # Topic Selection (revacc-topic-selection)

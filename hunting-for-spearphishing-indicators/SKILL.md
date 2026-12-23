@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-spearphishing-indicators"
+name_ar: "صيد مؤشرات التصيد الموجه"
 description: >-
   Hunt for spearphishing campaign indicators across email logs, endpoint telemetry, and network data to detect targeted email attacks.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - spearphishing
   - indicators
@@ -15,10 +17,14 @@ examples:
   - Use hunting for spearphishing indicators for this task
   - Help me apply hunting for spearphishing indicators to my current project
 name_zh: "鱼叉式钓鱼指标狩猎"
+description_ar: "اصطد مؤشرات حملة التصيد الموجه عبر سجلات البريد وتتبع نقاط النهاية وبيانات الشبكة لاكتشاف هجمات البريد الموجّهة."
 description_zh: "结合邮件日志、终端遥测与网络数据搜索鱼叉式钓鱼活动迹象，如异常发件人、恶意附件、可疑链接点击及后续进程行为，用于定向邮件的检测与排查。"
 examples_zh:
   - "检查邮件网关日志里同一发件域名向多个部门投递相似主题带附件邮件的记录"
   - "从员工点击可疑链接后的终端遥测里追踪是否拉起了恶意子进程"
+examples_ar:
+  - "استخدم صيد مؤشرات التصيد الموجه لهذه المهمة"
+  - "ساعدني في تطبيق صيد مؤشرات التصيد الموجه على مشروعي الحالي"
 ---
 
 # Hunting For Spearphishing Indicators

@@ -1,17 +1,23 @@
 ---
 name: comment-code-generate-a-tutorial
+name_ar: "تحويل الكود إلى درس تعليمي"
 name_zh: "脚本转教程"
+description_ar: "حوّل سكربت Python هذا إلى مشروع مصقول وصديق للمبتدئين عبر إعادة هيكلة الكود وإضافة تعليقات تعليمية واضحة وتوليد درس تعليمي كامل بصيغة Markdown."
 description: Transform this Python script into a polished, beginner-friendly project by refactoring the code, adding clear instructional comments, and generating a complete markdown tutorial.
 description_zh: "把 Python 脚本打磨成新手友好的项目：按最佳实践重构代码、添加教学注释并生成完整的 markdown 教程。想把脚手架脚本变成教学材料时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Turn this script into a beginner tutorial"
   - "Add teaching comments to my Python code"
 examples_zh:
   - "把这个脚本转成新手教程"
   - "给我的 Python 代码加教学注释"
+examples_ar:
+  - "حوّل هذا السكربت إلى درس للمبتدئين"
+  - "أضف تعليقات تعليمية إلى كود Python الخاص بي"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "icdt-workflow"
+name_ar: "سير عمل ICDT"
 description: >-
   Use when planning an ICDT (International Conference on Database Theory) campaign end to end, running the two-submission-cycle calendar backward from a chosen cycle deadline through abstract registration, the first-cycle revision round, LIPIcs camera-ready, and presentation at the co-located EDBT/ICDT event.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use icdt workflow for this task
   - Help me apply icdt workflow to my current project
 name_zh: "ICDT 项目流程"
+description_ar: "استخدمه عند تخطيط حملة ICDT (International Conference on Database Theory) من البداية إلى النهاية، بتشغيل تقويم دورتي التقديم عكسيًا من موعد دورة مختارة عبر تسجيل الملخص وجولة مراجعة الدورة الأولى ونسخة LIPIcs النهائية والعرض في حدث EDBT/ICDT المُقام معه."
 description_zh: "端到端规划 ICDT 投稿：每年两个投稿周期，从选定周期的摘要注册、首轮修改轮次、LIPIcs 最终版到同期 EDBT/ICDT 会议报告全程倒排，第一步是先选周期并评估首轮修改选项的价值。"
 examples_zh:
   - "帮我按 ICDT 的周期日历倒排摘要、投稿、修订和 LIPIcs 最终版的时间"
   - "ICDT 首轮的 revision 选项对我有什么好处？我该选哪个周期"
+examples_ar:
+  - "استخدم سير عمل ICDT لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ICDT على مشروعي الحالي"
 ---
 
 # ICDT Workflow

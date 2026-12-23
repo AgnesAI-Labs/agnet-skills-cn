@@ -1,0 +1,144 @@
+{
+  "name": "small-business-growth-team",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "team",
+  "agentName": "growth-lead",
+  "agents": [
+    "./agents/growth-lead.md",
+    "./agents/market-researcher.md",
+    "./agents/marketing-acquisition.md",
+    "./agents/data-analyst.md"
+  ],
+  "displayName": {
+    "en": "Small Business Growth Team",
+    "zh-CN": "小微企业增长团队",
+    "ar": "فريق نمو الشركات الصغيرة"
+  },
+  "profession": {
+    "en": "Multi-perspective growth advisory",
+    "zh-CN": "多视角经营增长顾问",
+    "ar": "استشارات نمو متعددة المنظورات"
+  },
+  "description": {
+    "en": "A four-person advisory team that reviews growth plans for small businesses from market research, marketing acquisition, and data analysis perspectives, then synthesizes an actionable plan.",
+    "zh-CN": "由团长与市场研究、营销获客、数据分析三位专家组成的多视角顾问团队，围绕小微企业的增长方案依次给出专业意见，并汇总为可执行的行动建议。",
+    "ar": "فريق استشاري من أربعة أعضاء يراجع خطط نمو الشركات الصغيرة من منظور أبحاث السوق واكتساب العملاء عبر التسويق وتحليل البيانات، ثم يجمع خطة قابلة للتنفيذ."
+  },
+  "avatar": "sparkles",
+  "categoryId": "growth",
+  "tags": [
+    {
+      "en": "Small business",
+      "zh-CN": "小微企业",
+      "ar": "الشركات الصغيرة"
+    },
+    {
+      "en": "Growth strategy",
+      "zh-CN": "增长策略",
+      "ar": "استراتيجية النمو"
+    },
+    {
+      "en": "Marketing",
+      "zh-CN": "营销获客",
+      "ar": "التسويق واكتساب العملاء"
+    },
+    {
+      "en": "Data analysis",
+      "zh-CN": "数据分析",
+      "ar": "تحليل البيانات"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Review my growth plan for a small business with a limited budget.",
+      "zh-CN": "帮我评审一份预算有限的小微企业增长方案。",
+      "ar": "راجع خطة النمو لشركة صغيرة بميزانية محدودة."
+    },
+    {
+      "en": "We have 3,000 yuan a month for marketing. How should we spend it?",
+      "zh-CN": "每月只有 3000 元营销预算，应该怎么花？",
+      "ar": "لدينا 3000 يوان شهريًا للتسويق. كيف ينبغي أن ننفقها؟"
+    },
+    {
+      "en": "Our leads are up but sales are flat. Help me find out why and what to do next.",
+      "zh-CN": "线索变多了但成交没涨，帮我分析原因和下一步动作。",
+      "ar": "ارتفع العملاء المحتملون لكن المبيعات ثابتة. ساعدني في معرفة السبب والخطوات التالية."
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Review my growth plan for a small business with a limited budget.",
+    "zh-CN": "帮我评审一份预算有限的小微企业增长方案。",
+    "ar": "راجع خطة النمو لشركة صغيرة بميزانية محدودة."
+  },
+  "teamInfo": {
+    "leadAgent": "growth-lead",
+    "memberAgents": [
+      "market-researcher",
+      "marketing-acquisition",
+      "data-analyst"
+    ]
+  },
+  "members": [
+    {
+      "id": "growth-lead",
+      "name": {
+        "en": "Growth Lead",
+        "zh-CN": "增长团长",
+        "ar": "قائد النمو"
+      },
+      "profession": {
+        "en": "Small-business growth lead",
+        "zh-CN": "经营增长主管",
+        "ar": "مسؤول نمو الأعمال"
+      },
+      "avatar": "sparkles",
+      "role": "lead"
+    },
+    {
+      "id": "market-researcher",
+      "name": {
+        "en": "Market Researcher",
+        "zh-CN": "市场研究分析师",
+        "ar": "محلّل أبحاث السوق"
+      },
+      "profession": {
+        "en": "Market and customer research",
+        "zh-CN": "市场与客户研究",
+        "ar": "أبحاث السوق والعملاء"
+      },
+      "avatar": "search",
+      "role": "member"
+    },
+    {
+      "id": "marketing-acquisition",
+      "name": {
+        "en": "Acquisition Marketer",
+        "zh-CN": "营销获客专家",
+        "ar": "خبير التسويق واكتساب العملاء"
+      },
+      "profession": {
+        "en": "Marketing and customer acquisition",
+        "zh-CN": "营销与获客",
+        "ar": "التسويق واكتساب العملاء"
+      },
+      "avatar": "globe",
+      "role": "member"
+    },
+    {
+      "id": "data-analyst",
+      "name": {
+        "en": "Data Analyst",
+        "zh-CN": "数据分析师",
+        "ar": "محلّل البيانات"
+      },
+      "profession": {
+        "en": "Growth data and measurement",
+        "zh-CN": "增长数据与效果分析",
+        "ar": "بيانات النمو وقياس الأداء"
+      },
+      "avatar": "activity",
+      "role": "member"
+    }
+  ]
+}

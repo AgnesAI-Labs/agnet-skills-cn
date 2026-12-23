@@ -1,5 +1,6 @@
 ---
 name: "acr-topic-selection"
+name_ar: "اختيار الموضوع ACR"
 description: >-
   Use when framing or sharpening a topic for 《会计研究》 (Accounting Research) — turning a generic "X affects Y" empirical idea into an accounting contribution anchored in China's institutional setting, accounting theory, and standard-setting / practice relevance. Use before literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use acr topic selection for this task
   - Help me apply acr topic selection to my current project
 name_zh: "《会计研究》选题定位"
+description_ar: "يُستخدم عند تأطير أو شحذ موضوع لمجلة Accounting Research — تحويل فكرة تجريبية عامة «X يؤثر في Y» إلى إسهام محاسبي مرسّى في السياق المؤسسي الصيني، ونظرية المحاسبة، ووضع المعايير/أهمية الممارسة. يُستخدم قبل مراجعة الأدبيات."
 description_zh: "把泛泛的「X 影响 Y」实证想法打磨成《会计研究》意义上的会计学贡献：从新准则与新现象、修正既有会计认识、打通信息生产链条和中国制度特征四类来源选题，避免蹭热点却落点不在会计。"
 examples_zh:
   - "我有个数字化转型的数据集，怎么把它改成有会计学贡献的选题？"
   - "ESG 这个热点题怎么落到《会计研究》对口的信息披露问题上？"
+examples_ar:
+  - "استخدم اختيار الموضوع ACR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع ACR على مشروعي الحالي"
 ---
 
 # 选题与会计学贡献（acr-topic-selection）

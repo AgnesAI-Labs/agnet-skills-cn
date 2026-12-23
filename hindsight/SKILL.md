@@ -1,5 +1,6 @@
 ---
 name: hindsight
+name_ar: "Hindsight"
 description: >-
   Hindsight is a self-hosted agent memory server: an agent stores facts with
   retain, searches them with recall, and asks for reasoned answers over them
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - agent-memory
   - hindsight
@@ -23,11 +25,15 @@ examples:
   - Use hindsight for this task
   - Help me apply hindsight to my current project
 name_zh: "Hindsight 智能体记忆服务"
+description_ar: "Hindsight خادم ذاكرة وكلاء مستضاف ذاتيًا: يخزّن الوكيل الحقائق بـ retain، ويبحث عنها بـ recall، ويطلب إجابات مستدلة عنها بـ reflect، لكل بنك ذاكرة معزول. استخدمه عندما يجب أن يتذكر وكيل أو روبوت محادثة المستخدمين والمشاريع عبر الجلسات، أو عند طلب «إعداد Hindsight» أو «الاحتفاظ بالذكريات واسترجاعها» أو «إضافة بنوك ذاكرة لكل مستخدم» أو «تشغيل خادم ذاكرة لوكيلي» أو «ربط عميل MCP بذاكرة Hindsight»."
 description_zh: >-
   Hindsight 是自托管的智能体记忆服务器，按隔离的记忆库提供 retain 存储、recall 检索和 reflect 推理回答，让智能体或聊天机器人跨会话记住用户与项目。
 examples_zh:
   - "用 Docker 启动 Hindsight 服务并为每个用户建独立记忆库"
   - "把 MCP 客户端连到 Hindsight，实现跨会话记忆"
+examples_ar:
+  - "استخدم Hindsight لهذه المهمة"
+  - "ساعدني في تطبيق Hindsight على مشروعي الحالي"
 ---
 
 # Hindsight — Memory Server for Agents That Learn

@@ -1,5 +1,6 @@
 ---
 name: crm-data-cleanup
+name_ar: "تنظيف بيانات CRM"
 description: >-
   Cleans up CRM data from HubSpot, Salesforce, Pipedrive, Zoho, Close, Attio, or
   any CRM CSV export. Finds duplicate contacts and companies with fuzzy matching
@@ -18,6 +19,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - crm
   - data
@@ -26,11 +28,15 @@ examples:
   - Use crm data cleanup for this task
   - Help me apply crm data cleanup to my current project
 name_zh: "CRM 数据清洗"
+description_ar: "ينظف بيانات CRM من HubSpot أو Salesforce أو Pipedrive أو Zoho أو Close أو Attio أو أي تصدير CSV لـ CRM. يجد جهات الاتصال والشركات المكررة بمطابقة ضبابية (لا مجرد البريد الإلكتروني المطابق)، ويوحّد البريد الإلكتروني والهواتف إلى E.164 والأسماء والنطاقات والولايات والبلدان، ويرفع علامة على السجلات القديمة وغير الصالحة والدورية والاختبارية، ويجد الروابط المكسورة بين جهات الاتصال والشركات، وينتج خطة دمج قابلة للمراجعة وملفات جاهزة للاستيراد دون لمس CRM الحي. استخدم هذه المهارة كلما يريد المستخدم إزالة التكرار أو إيجاد أو دمج جهات اتصال مكررة، أو دمج شركات أو حسابات، أو تنظيف CRM، أو تجهيز ترحيل أو إعادة استيراد CRM، أو قال إن تصدير CRM فوضى. استخدمه أيضاً عندما يذكرون عرضاً واحداً فقط، مثل «نفس الشخص موجود هنا ثلاث مرات»، «نصف عملائنا المحتملين مهملون»، أو «سجلات شركتنا لا تتطابق»."
 description_zh: >-
   清洗 HubSpot、Salesforce、Pipedrive 等 CRM 导出的 CSV 数据，用模糊匹配找出重复联系人和公司，规范化邮箱、电话、名称与域名，标记失效或测试记录，并生成可审核的合并方案和可导入文件，不改动线上 CRM。
 examples_zh:
   - "这是我们的 Salesforce 导出，帮我找出重复联系人和公司并给出合并方案"
   - "清洗这份 CRM 导出里的电话、邮箱和公司名格式，标出无效和测试记录"
+examples_ar:
+  - "استخدم تنظيف بيانات CRM لهذه المهمة"
+  - "ساعدني في تطبيق تنظيف بيانات CRM على مشروعي الحالي"
 ---
 
 # CRM Data Cleanup

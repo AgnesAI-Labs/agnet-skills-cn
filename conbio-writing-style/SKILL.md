@@ -1,5 +1,6 @@
 ---
 name: "conbio-writing-style"
+name_ar: "أسلوب كتابة Conservation Biology"
 description: >-
   Use when drafting or polishing a Conservation Biology manuscript so it reads accessibly for a broad conservation audience, follows the journal Style Guide, and fits the per-type word caps (e.g., Contributed Papers ~6,000–7,000; abstract <= 300 words). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - style
@@ -15,10 +17,14 @@ examples:
   - Use conbio writing style for this task
   - Help me apply conbio writing style to my current project
 name_zh: "《Conservation Biology》写作规范"
+description_ar: "استخدمه عند صياغة أو تنقيح مخطوطة Conservation Biology بحيث تُقرأ بيسر لجمهور حفظ واسع، وتتبع دليل أسلوب المجلة، وتناسب حدود الكلمات لكل نوع (مثلاً Contributed Papers نحو 6,000–7,000؛ الملخص <= 300 كلمة). يشدّ النثر والتنسيق؛ ولا يبتكر المحتوى."
 description_zh: "按《Conservation Biology》体例打磨稿件，使行文面向广泛的保护科学实践者且易读，遵守 Style Guide 和各文章类型字数上限（如 Contributed Paper 约 6000–7000 词、摘要不超过 300 词），适合压缩超字数稿件和撰写摘要。"
 examples_zh:
   - "我的引言太学术了，帮我改成 Conservation Biology 读者能读懂的写法"
   - "帮我把正文压到 Conservation Biology Contributed Paper 的字数上限并写好 300 词摘要"
+examples_ar:
+  - "استخدم أسلوب كتابة Conservation Biology لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة Conservation Biology على مشروعي الحالي"
 ---
 
 # Writing Style (conbio-writing-style)

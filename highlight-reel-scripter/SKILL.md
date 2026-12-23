@@ -1,5 +1,6 @@
 ---
 name: highlight-reel-scripter
+name_ar: "كاتب لقطات الفيديو المميزة"
 description: >-
   Create shot lists for highlight videos. Timestamp key plays, music cue
   suggestions, pacing. Platform-specific cuts for TikTok, YouTube.
@@ -9,6 +10,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - highlight
   - reel
@@ -17,11 +19,15 @@ examples:
   - Use highlight reel scripter for this task
   - Help me apply highlight reel scripter to my current project
 name_zh: "精彩集锦脚本策划"
+description_ar: "أنشئ قوائم لقطات لفيديوهات الإبراز. طوابع زمنية للعب الأساسي واقتراحات لإشارات الموسيقى والإيقاع. لقطات مخصصة لكل منصة لـ TikTok وYouTube."
 description_zh: >-
   为体育精彩集锦视频制作分镜清单，标出关键时刻时间点，给出音乐提示和节奏建议，并按 TikTok、YouTube 等平台生成不同剪辑版本。
 examples_zh:
   - "根据这场足球比赛帮我写一份 90 秒集锦的分镜时间表"
   - "把这段篮球集锦改成适合 TikTok 的 30 秒版本"
+examples_ar:
+  - "استخدم كاتب لقطات الفيديو المميزة لهذه المهمة"
+  - "ساعدني في تطبيق كاتب لقطات الفيديو المميزة على مشروعي الحالي"
 ---
 
 # Highlight Reel Scripter

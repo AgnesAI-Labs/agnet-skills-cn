@@ -1,5 +1,6 @@
 ---
 name: "jm-review-process"
+name_ar: "عملية المراجعة — JM"
 description: >-
   Use when understanding how Journal of Marketing (JM) review and decisions work — the double-anonymized process, the Coeditor structure, the substantive-and-relevance evaluation bar, and how to read a decision letter. Explains the process and reads the letter; it does not draft the response (jm-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jm review process for this task
   - Help me apply jm review process to my current project
 name_zh: "《Journal of Marketing》审稿流程"
+description_ar: "استخدمها لفهم آلية المراجعة والقرارات في Journal of Marketing (JM) — العملية مزدوجة التعمية، وبنية المحرر المشارك، ومعيار تقييم الجوهر والملاءمة، وكيفية قراءة خطاب القرار. تشرح العملية وتقرأ الخطاب؛ ولا تصوغ الرد (jm-rebuttal)."
 description_zh: "拆解 JM 的双盲评审、联席编辑结构、实质性与相关性评价标准以及决定信含义，帮助了解审稿进程并正确解读编辑决定。"
 examples_zh:
   - "帮我解读这封 JM 决定信，看哪些意见是实质性的、下一步该盼什么"
   - "投 JM 前想了解双盲评审和联席编辑怎么决策，以及条件接收意味着什么"
+examples_ar:
+  - "استخدم عملية المراجعة — JM لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JM على مشروعي الحالي"
 ---
 
 # Review Process (jm-review-process)

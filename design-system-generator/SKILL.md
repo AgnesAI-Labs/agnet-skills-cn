@@ -1,5 +1,6 @@
 ---
 name: design-system-generator
+name_ar: "مولّد نظام التصميم"
 description: >-
   Create design systems with tokens, components, and documentation. Use when
   building design systems, creating component libraries, or establishing design
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - design
   - system
@@ -18,11 +20,15 @@ examples:
   - Use design system generator for this task
   - Help me apply design system generator to my current project
 name_zh: "设计系统生成器"
+description_ar: "أنشئ أنظمة تصميم برموز ومكوّنات وتوثيق. استخدمها عند بناء أنظمة التصميم، أو إنشاء مكتبات مكوّنات، أو تأسيس رموز التصميم."
 description_zh: >-
   生成以 design token 驱动的设计系统，包括颜色、字体、间距、阴影等 token 文件、基础组件实现、构建配置和配套文档。
 examples_zh:
   - "帮我为新项目搭一套设计系统，先生成 token 和 Button、Input、Card 组件。"
   - "根据我们的品牌色生成 tokens 目录和对应的 Tailwind 配置。"
+examples_ar:
+  - "استخدم مولّد نظام التصميم لهذه المهمة"
+  - "ساعدني في تطبيق مولّد نظام التصميم على مشروعي الحالي"
 ---
 
 # Design System Generator

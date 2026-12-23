@@ -1,5 +1,6 @@
 ---
 name: cowork-vendor-comparison
+name_ar: "مقارنة الموردين"
 description: >-
   Drop a folder of vendor quotes, proposals, and SOWs on Cowork -- normalizes
   them into one comparison matrix, computes true total cost of ownership,
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - vendor
@@ -19,11 +21,15 @@ examples:
   - Use cowork vendor comparison for this task
   - Help me apply cowork vendor comparison to my current project
 name_zh: "供应商报价对比"
+description_ar: "ألقِ مجلداً من عروض الموردين ومقترحاتهم وعقود SOW على Cowork — يوحّدها في مصفوفة مقارنة واحدة، ويحسب التكلفة الإجمالية الحقيقية للملكية، ويكشف الشروط التي دفنها كل مورد، ويزودك بنقاط نفوذ للتفاوض وأسئلة فحص المراجع."
 description_zh: >-
   把多份供应商报价、方案和 SOW 整理成统一对比矩阵，计算全周期总拥有成本，挖出各家藏在条款里的条件，并给出谈判筹码和客户背调问题。
 examples_zh:
   - "帮我对比这三家供应商的报价，换算成三年总拥有成本并标出隐藏条款"
   - "整理这份供应商方案对比表，列出各家在 SLA 和退出条款上的差异和谈判要点"
+examples_ar:
+  - "استخدم مقارنة الموردين لهذه المهمة"
+  - "ساعدني في تطبيق مقارنة الموردين على مشروعي الحالي"
 ---
 
 # Cowork Vendor Comparison

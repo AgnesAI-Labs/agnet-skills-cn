@@ -1,17 +1,23 @@
 ---
 name: discord-e2e
+name_ar: "اختبار Discord E2E"
 name_zh: "Discord 端到端验证"
+description_ar: "اختبر Discord باستخدام روبوتات QA مستأجرة من Convex: تحقق من بيانات الاعتماد دون Gateway، أو اختبر الرسائل المملوكة، أو أثبت ردود OpenClaw والملفات والمواضيع والتفاعلات والبث والكتابة. ميّز أدلة API وGateway عن تفاعلات المستخدم اليدوية."
 description: "Test Discord with Convex-leased QA bots: check credentials without a Gateway, exercise owned messages, or prove OpenClaw replies, files, threads, reactions, streaming, and typing. Distinguish API and Gateway evidence from manual user interactions."
 description_zh: "用 Convex 租借的 QA 机器人测试 Discord：无需 Gateway 校验凭据、演练自有消息、验证 OpenClaw 的回复、文件、线程、表情、流式与输入状态，并区分 API/Gateway 证据与人工操作证据。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Prove OpenClaw replies work on Discord"
   - "Check the bot's credentials without a Gateway"
 examples_zh:
   - "验证一下 OpenClaw 在 Discord 的回复能力"
   - "不经过 Gateway 校验机器人凭据"
+examples_ar:
+  - "أثبت أن ردود OpenClaw تعمل على Discord"
+  - "تحقق من بيانات اعتماد الروبوت دون Gateway"
 author: OpenClaw
 version: 1.0.0
 tags:

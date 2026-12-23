@@ -1,5 +1,6 @@
 ---
 name: "newms-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في NM&S"
 description: >-
   Use when situating a New Media & Society (NM&S) manuscript in the right interdisciplinary conversation and naming the specific gap or rival account it advances. Builds the positioning; it does not build the theory or design.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use newms literature positioning for this task
   - Help me apply newms literature positioning to my current project
 name_zh: "《New Media & Society》文献定位"
+description_ar: "استخدمه عند وضع مخطوطة New Media & Society (NM&S) في المحادثة متعددة التخصصات الصحيحة وتسمية الفجوة المحددة أو الحساب المنافس الذي تدفعه. يبني تحديد الموقع؛ ولا يبني النظرية أو التصميم."
 description_zh: "把《New Media & Society》稿件放进合适的跨学科对话，明确指出它推进的空白或对立的解释。该刊论文常处在平台劳动、监控与数据化等多个领域的交汇处，技能帮助梳理两条以上文献的编织点、追溯概念来源，并回应“漏掉整个领域”类审稿意见。"
 examples_zh:
   - "我的算法管理研究该同时对话平台劳动和数据监控两条文献吗？"
   - "审稿人说我没引用关键文献，帮我重新定位 NM&S 论文的文献对话"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في NM&S لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في NM&S على مشروعي الحالي"
 ---
 
 # Literature Positioning (newms-literature-positioning)

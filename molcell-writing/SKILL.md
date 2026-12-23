@@ -1,5 +1,6 @@
 ---
 name: "molcell-writing"
+name_ar: "كتابة Molecular Cell"
 description: >-
   Use to structure a Molecular Cell Article and hold its length — Summary, Introduction, Results, Discussion, STAR Methods, figure legends, references — with the ~7,000-word main-text and ~7-display-item budgets, and Results subheadings that carry the single-mechanism argument.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - molcell
 examples:
   - Use molcell writing for this task
   - Help me apply molcell writing to my current project
 name_zh: "《Molecular Cell》正文写作"
+description_ar: "استخدمه لبناء مقال Molecular Cell والالتزام بطوله — Summary والمقدمة والنتائج والمناقشة وSTAR Methods وتسميات الأشكال والمراجع — مع ميزانية ~7,000 كلمة للنص الرئيسي و~7 عناصر عرض، وعناوين فرعية للنتائج تحمل حجة الآلية الواحدة."
 description_zh: "组织 Molecular Cell 论文正文并控制篇幅：按 Summary、Introduction、Results、Discussion、STAR Methods、图注、参考文献的顺序写作，守住约 7000 词正文和约 7 个展示项的预算，让 Results 小标题推进单一机制论证。"
 examples_zh:
   - "帮我按 Molecular Cell 的 Results 小标题写法重组我的结果部分，让每条小标题都在推进机制"
   - "这篇文章正文超了 Molecular Cell 的 7000 词，帮我把 Discussion 和 Results 精简到预算内"
+examples_ar:
+  - "استخدم كتابة Molecular Cell لهذه المهمة"
+  - "ساعدني في تطبيق كتابة Molecular Cell على مشروعي الحالي"
 ---
 
 # Main-Text Writing & Structure (molcell-writing)

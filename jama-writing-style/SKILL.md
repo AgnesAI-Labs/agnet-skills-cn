@@ -1,5 +1,6 @@
 ---
 name: "jama-writing-style"
+name_ar: "أسلوب الكتابة لـ JAMA"
 description: >-
   Use when tightening prose and removing spin from a JAMA manuscript to match the journal's clinical house style and the AMA Manual of Style. Polishes language and framing; it does NOT change the analysis or the reported numbers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jama writing style for this task
   - Help me apply jama writing style to my current project
 name_zh: "《JAMA》写作风格"
+description_ar: "يُستخدم عند صقل النثر وإزالة التلميع الدعائي من مخطوطة JAMA لتتوافق مع الأسلوب المنزلي السريري للمجلة ودليل AMA للأسلوب. يصقل اللغة والتأطير؛ ولا يغيّر التحليل أو الأرقام المبلّغ عنها."
 description_zh: "按 JAMA 临床写作风格和 AMA 写作手册收紧 JAMA 稿件文字、去除夸大表述，让语言适合普通临床读者，观察性结果避免使用因果动词；不改动分析或数字。"
 examples_zh:
   - "帮我把这篇 JAMA 稿件的结论改掉夸大说法，别把观察性结果写成因果"
   - "帮我按 AMA 写作手册润色 JAMA 正文，精简术语让普通临床医生也能读懂"
+examples_ar:
+  - "استخدم أسلوب الكتابة لـ JAMA لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة لـ JAMA على مشروعي الحالي"
 ---
 
 # Writing Style & House Style (jama-writing-style)

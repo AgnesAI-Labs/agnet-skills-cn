@@ -1,5 +1,6 @@
 ---
 name: "gcb-submission"
+name_ar: "التقديم لمجلة GCB"
 description: >-
   Use when running the final pre-submission preflight for Global Change Biology (GCB) via ScholarOne / Manuscript Central — article-type selection, word/abstract caps, graphical abstract, data availability statement, and required files. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use gcb submission for this task
   - Help me apply gcb submission to my current project
 name_zh: "《Global Change Biology》投稿检查"
+description_ar: "يُستخدم عند إجراء فحص ما قبل التقديم النهائي لـ Global Change Biology (GCB) عبر ScholarOne / Manuscript Central — اختيار نوع المقال، وحدود الكلمات/الملخص، والملخص الرسومي، وبيان توافر البيانات، والملفات المطلوبة. فحوصات نهائية؛ ولا يصيغ المحتوى."
 description_zh: "Global Change Biology 经 ScholarOne 提交前的最终检查，覆盖文章类型、字数与摘要上限、图形摘要、数据可用性声明和必需文件，帮助消除因范围表述或材料缺失导致的编辑拒稿。"
 examples_zh:
   - "明天要投 GCB，帮我按 ScholarOne 要求检查图形摘要和文件清单"
   - "检查我的 Global Change Biology 稿件字数和摘要是否超限"
+examples_ar:
+  - "استخدم التقديم لمجلة GCB لهذه المهمة"
+  - "ساعدني في تطبيق التقديم لمجلة GCB على مشروعي الحالي"
 ---
 
 # Submission Preflight (gcb-submission)

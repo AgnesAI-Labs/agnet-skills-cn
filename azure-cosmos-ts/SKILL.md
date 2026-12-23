@@ -1,17 +1,23 @@
 ---
 name: azure-cosmos-ts
+name_ar: "Azure Cosmos DB (TS)"
 name_zh: "Cosmos DB TypeScript"
+description_ar: "Azure Cosmos DB JavaScript/TypeScript SDK (@azure/cosmos) لعمليات مستوى البيانات. يُستخدم لعمليات CRUD على المستندات والاستعلامات والعمليات الجماعية وإدارة الحاويات. التشغيلات: «Cosmos DB» و«@azure/cosmos» و«CosmosClient» و«document CRUD» و«NoSQL queries» و«bulk operations» و«partition key» و«container.items»."
 description: "Azure Cosmos DB JavaScript/TypeScript SDK (@azure/cosmos) for data plane operations. Use for CRUD operations on documents, queries, bulk operations, and container management. Triggers: \"Cosmos DB\", \"@azure/cosmos\", \"CosmosClient\", \"document CRUD\", \"NoSQL queries\", \"bulk operations\", \"partition key\", \"container.items\"."
 description_zh: "Azure Cosmos DB JavaScript/TypeScript SDK（@azure/cosmos）数据面操作：文档增删改查、查询、批量操作与容器管理。在 Node/TS 中读写 Cosmos DB 时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Bulk upsert documents in TypeScript"
   - "Query items across partitions"
 examples_zh:
   - "在 TypeScript 里批量 upsert 文档"
   - "跨分区查询一下数据"
+examples_ar:
+  - "حدّث المستندات جماعيًا في TypeScript"
+  - "استعلم العناصر عبر الأقسام"
 author: Microsoft
 version: 1.0.0
 tags:

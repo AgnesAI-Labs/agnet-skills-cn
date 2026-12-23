@@ -1,17 +1,23 @@
 ---
 name: install-atk
+name_ar: "تثبيت M365 Agents Toolkit"
 name_zh: "ATK 安装"
+description_ar: "ثبّت أو حدّث أداة سطر الأوامر M365 Agents Toolkit (ATK) وإضافة VS Code. محفزات: «تثبيت atk»، «تحديث atk»، «تثبيت agents toolkit»، «تحديث agents toolkit»، «تثبيت الأداة»، «إعداد atk»، «الحصول على atk»، «تثبيت atk cli»، «تثبيت إضافة atk»، «تثبيت atk vsix»، «تحديث إضافة VS Code»، «تثبيت أحدث atk»، «ترقية atk»"
 description: "Install or update the M365 Agents Toolkit (ATK) CLI and VS Code extension. Triggers: \"install atk\", \"update atk\", \"install agents toolkit\", \"update agents toolkit\", \"install the toolkit\", \"setup atk\", \"get atk\", \"install atk cli\", \"install atk extension\", \"install atk vsix\", \"update the vs code extension\", \"install latest atk\", \"upgrade atk\""
 description_zh: "安装或更新 M365 Agents Toolkit（ATK）CLI 与 VS Code 扩展。提到 install atk、装 Agents Toolkit、升级 atk 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Install the Agents Toolkit CLI"
   - "Update the ATK VS Code extension"
 examples_zh:
   - "装一下 Agents Toolkit 的 CLI"
   - "更新 ATK 的 VS Code 扩展"
+examples_ar:
+  - "ثبّت أداة Agents Toolkit CLI"
+  - "حدّث إضافة ATK لـ VS Code"
 author: Microsoft
 version: 1.0.0
 tags:

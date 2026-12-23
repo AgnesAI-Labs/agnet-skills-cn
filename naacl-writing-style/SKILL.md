@@ -1,5 +1,6 @@
 ---
 name: "naacl-writing-style"
+name_ar: "أسلوب كتابة NAACL"
 description: >-
   Use when revising the prose of a NAACL submission — scoping every claim to the languages and varieties actually tested, presenting non-English examples with glosses that carry the argument, writing a Limitations section that anticipates reviewers, and cutting to the ARR content-page budget without losing the linguistic substance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - style
@@ -15,10 +17,14 @@ examples:
   - Use naacl writing style for this task
   - Help me apply naacl writing style to my current project
 name_zh: "NAACL 写作规范"
+description_ar: "استخدمه عند مراجعة نثر تقديم NAACL — تحديد نطاق كل ادعاء للغات والأصناف المختبرة فعلاً، وتقديم الأمثلة غير الإنجليزية بشرح يحمل الحجة، وكتابة قسم Limitations يستبق المراجعين، والاقتطاع إلى ميزانية صفحات محتوى ARR دون فقدان الجوهر اللغوي."
 description_zh: "修订投 NAACL 论文的行文：把每项结论限定到实际测试的语言和变体，为非英语例句配能支撑论证的注释，写出预判审稿人质疑的 Limitations 章节，并在 ARR 正文页预算内保留语言学实质。"
 examples_zh:
   - "审稿人总说我结论过度泛化，按 NAACL 的写作规范帮我逐句限定语言范围"
   - "帮我把非英语例句改成带注释的写法，同时控制在 ARR 正文页数内"
+examples_ar:
+  - "استخدم أسلوب كتابة NAACL لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة NAACL على مشروعي الحالي"
 ---
 
 # NAACL Writing Style

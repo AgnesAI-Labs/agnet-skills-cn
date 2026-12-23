@@ -1,5 +1,6 @@
 ---
 name: responsive-layout-builder
+name_ar: "بناء التخطيطات المتجاوبة"
 description: >-
   Build responsive layouts with CSS Grid, Flexbox, and container queries. Use
   when creating responsive designs, fixing layout issues, or building
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - responsive
   - layout
@@ -18,11 +20,15 @@ examples:
   - Use responsive layout builder for this task
   - Help me apply responsive layout builder to my current project
 name_zh: "响应式布局实现"
+description_ar: "بناء تخطيطات متجاوبة باستخدام CSS Grid وFlexbox واستعلامات الحاوية. يُستخدم عند إنشاء تصاميم متجاوبة، أو إصلاح مشكلات التخطيط، أو بناء تخطيطات تبدأ من الجوال."
 description_zh: >-
   使用 CSS Grid、Flexbox 和容器查询搭建响应式布局，提供圣杯布局、卡片网格、侧边栏、吸顶导航等常见模式及多视口测试清单。
 examples_zh:
   - "用 CSS Grid 给我写一个响应式的圣杯布局页面"
   - "帮我修一下这个三栏布局在 768px 下的错位问题"
+examples_ar:
+  - "استخدم بناء التخطيطات المتجاوبة لهذه المهمة"
+  - "ساعدني في تطبيق بناء التخطيطات المتجاوبة على مشروعي الحالي"
 ---
 
 # Responsive Layout Builder

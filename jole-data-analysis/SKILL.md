@@ -1,5 +1,6 @@
 ---
 name: "jole-data-analysis"
+name_ar: "تحليل البيانات — JOLE"
 description: >-
   Use when executing the empirical analysis for a Journal of Labor Economics (JOLE) manuscript — labor sample construction (CPS/ACS/registers), wage decompositions, standard errors, and robustness to labor norms, with replicability built in from the start. Operational guidance; pairs with jole-identification-strategy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jole data analysis for this task
   - Help me apply jole data analysis to my current project
 name_zh: "《Journal of Labor Economics》数据分析"
+description_ar: "استخدمها عند تنفيذ التحليل التجريبي لمخطوطة Journal of Labor Economics (JOLE) — بناء عينة العمل (CPS/ACS/السجلات)، وتفكيكات الأجور، والأخطاء المعيارية، والمتانة وفق أعراف العمل، مع بناء قابلية التكرار من البداية. إرشاد تشغيلي؛ تقترن بـ jole-identification-strategy."
 description_zh: "执行《Journal of Labor Economics》（JOLE）稿件的实证分析：从 CPS/ACS/IPUMS、行政或登记数据构建劳动样本，处理 Oaxaca/RIF 工资分解、AKM 企业—工人模型、标准误与加权，并把可复现性内建到分析流程。"
 examples_zh:
   - "我用 CPS 数据做工资差距分解，帮我按 JOLE 规范处理样本构建、加权和标准误"
   - "帮我把 AKM 企业—工人模型的分析脚本整理成能存进 JOLE Dataverse 的可复现流程"
+examples_ar:
+  - "استخدم تحليل البيانات — JOLE لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JOLE على مشروعي الحالي"
 ---
 
 # Data Analysis (jole-data-analysis)

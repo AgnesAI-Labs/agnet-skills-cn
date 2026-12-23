@@ -1,5 +1,6 @@
 ---
 name: hypothesis
+name_ar: "Hypothesis"
 description: >-
   Hypothesis is a Python library for property-based testing: a test states a
   rule that must hold for all inputs, and Hypothesis generates hundreds of
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - property-based-testing
   - python
@@ -24,11 +26,15 @@ examples:
   - Use hypothesis for this task
   - Help me apply hypothesis to my current project
 name_zh: "Hypothesis 属性测试"
+description_ar: "Hypothesis مكتبة Python للاختبار القائم على الخصائص: يذكر الاختبار قاعدة يجب أن تصح لكل المدخلات، ويولّد Hypothesis مئات المدخلات بما فيها الحالات الحدية، ثم يبلّغ عن أبسط مدخل يكسر القاعدة. استخدمه عندما يطلب المستخدم كتابة اختبارات قائمة على الخصائص، أو تشويه دالة Python، أو العثور على حالات حدية، أو اختبار رحلة ذهاب وعودة مثل الترميز وفك الترميز، أو كتابة اختبارات ذات حالة، أو إعادة إنتاج مثال Hypothesis فاشل، أو ضبط إعدادات Hypothesis وملفاتها التعريفية لـ pytest وCI."
 description_zh: >-
   Hypothesis 是 Python 的属性测试库，通过策略自动生成数百个输入（含边界情况）并收缩出最小反例，支持 pytest 集成、有状态测试和设置配置，适合纯函数、解析器和序列化等场景。
 examples_zh:
   - "用 Hypothesis 给这个分期金额拆分函数写属性测试，找出舍入问题"
   - "帮我给编码和解码的往返逻辑写一个属性测试，并保证失败用例可复现"
+examples_ar:
+  - "استخدم Hypothesis لهذه المهمة"
+  - "ساعدني في تطبيق Hypothesis على مشروعي الحالي"
 ---
 
 # Hypothesis — Property-based testing for Python

@@ -1,5 +1,6 @@
 ---
 name: "jfr-identification"
+name_ar: "التحديد — 金融研究"
 description: >-
   Use when the identification strategy is the bottleneck for a 《金融研究》 (Journal of Financial Research) manuscript — policy shocks (MPA / 资管新规 / LPR / 注册制), high-frequency monetary-policy surprises, DID, IV, RDD — stress-testing the design before drafting tables.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jfr identification for this task
   - Help me apply jfr identification to my current project
 name_zh: "《金融研究》识别策略"
+description_ar: "استخدمها عندما تكون استراتيجية التحديد هي العقبة لمخطوطة 《金融研究》 (Journal of Financial Research) — صدمات السياسة (MPA / 资管新规 / LPR / 注册制)، ومفاجآت السياسة النقدية عالية التردد، وDID، وIV، وRDD — باختبار التصميم قبل صياغة الجداول."
 description_zh: "当《金融研究》稿件的因果识别成为瓶颈时，围绕 MPA、资管新规、LPR、注册制等政策冲击、高频货币政策意外、DID、工具变量和断点回归做设计压力测试，并给出该刊偏好的识别优先级。"
 examples_zh:
   - "我的实证只有 OLS 加控制变量，怎么用资管新规做 DID 把因果讲明白？"
   - "审稿人质疑我的 DID 平行趋势和异质性处理，帮我重做识别设计"
+examples_ar:
+  - "استخدم التحديد — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق التحديد — 金融研究 على مشروعي الحالي"
 ---
 
 # 因果识别策略（jfr-identification）

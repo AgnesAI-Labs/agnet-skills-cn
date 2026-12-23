@@ -1,17 +1,23 @@
 ---
 name: microsoft-agent-framework
+name_ar: "إطار وكلاء Microsoft"
 name_zh: "Agent Framework 开发"
+description_ar: "أنشئ أو حدّث أو أعد هيكلة أو اشرح أو راجع حلول Microsoft Agent Framework باستخدام الإرشادات المشتركة مع مراجع خاصة باللغات لـ .NET وPython."
 description: Create, update, refactor, explain, or review Microsoft Agent Framework solutions using shared guidance plus language-specific references for .NET and Python.
 description_zh: "创建、更新、重构、解释或评审基于 Microsoft Agent Framework（Semantic Kernel 与 AutoGen 的统一继任者）的方案，含 .NET 与 Python 的语言专属参考。用该框架构建智能体或工作流时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Refactor our agent to Microsoft Agent Framework"
   - "Build a workflow with the framework"
 examples_zh:
   - "把我们的智能体重构到 Agent Framework"
   - "用这个框架搭一个工作流"
+examples_ar:
+  - "أعد هيكلة وكيلنا إلى Microsoft Agent Framework"
+  - "ابنِ سير عمل بالإطار"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jpube-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في JPubE"
 description: >-
   Use when positioning a Journal of Public Economics (JPubE) manuscript against the public-finance literature — locating the contribution relative to the tax, social-insurance, public-expenditure, and optimal-policy frontier without writing a standalone survey. Positions the paper; it does not frame the core contribution (use jpube-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jpube literature positioning for this task
   - Help me apply jpube literature positioning to my current project
 name_zh: "《Journal of Public Economics》文献定位"
+description_ar: "استخدم هذه المهارة عند تحديد موقع مخطوطة مجلة الاقتصاد العام (JPubE) في أدبيات المالية العامة — تحديد المساهمة نسبةً إلى الحدود المعرفية في الضرائب والتأمين الاجتماعي والنفقات العامة والسياسة المثلى من دون كتابة استعراض مستقل. تحدد موقع الورقة؛ ولا تؤطر المساهمة الجوهرية (استخدم jpube-contribution-framing)."
 description_zh: "把 JPubE 稿件放进公共财政文献版图：税收、社会保险、公共支出与最优政策前沿，明确本文相对这些文献的边际贡献，而不是写成泛泛综述。负责定位，不负责框定核心贡献。"
 examples_zh:
   - "我的稿子相关文献写得像综述，帮我重新定位到最优税收这条线"
   - "审稿人说遗漏了最优税制连接，帮我整理应该对话的几篇关键文献"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في JPubE لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في JPubE على مشروعي الحالي"
 ---
 
 # Literature Positioning (jpube-literature-positioning)

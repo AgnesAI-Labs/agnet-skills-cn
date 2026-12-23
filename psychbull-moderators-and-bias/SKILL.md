@@ -1,5 +1,6 @@
 ---
 name: "psychbull-moderators-and-bias"
+name_ar: "المعدّلات والتحيز في Psychological Bulletin"
 description: >-
   Use when explaining heterogeneity and probing robustness in a Psychological Bulletin meta-analysis — moderator/subgroup analysis, meta-regression, and publication-bias diagnostics (funnel, Egger, trim-and-fill, PET-PEESE, p-curve, selection models) plus sensitivity analyses. Extends the core model; estimation lives in psychbull-meta-analysis-methods.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - moderators
@@ -16,10 +18,14 @@ examples:
   - Use psychbull moderators and bias for this task
   - Help me apply psychbull moderators and bias to my current project
 name_zh: "《Psychological Bulletin》调节与发表偏倚"
+description_ar: "يُستخدم عند تفسير عدم التجانس واختبار المتانة في تحليل بعدي لـ Psychological Bulletin — تحليل المعدّلات/المجموعات الفرعية، والتراجع البعدي، وتشخيصات تحيز النشر (القمع، Egger، trim-and-fill، PET-PEESE، p-curve، نماذج الاختيار) بالإضافة إلى تحليلات الحساسية. يوسّع النموذج الأساسي؛ والتقدير في psychbull-meta-analysis-methods."
 description_zh: "解释《Psychological Bulletin》元分析中的异质性并检验稳健性：调节变量与亚组分析、元回归，以及漏斗图、Egger 检验、trim-and-fill、PET-PEESE、p 曲线和选择模型等发表偏倚诊断与敏感性分析。它扩展核心模型，基础估计由元分析方法技能负责。"
 examples_zh:
   - "帮我测试预定的调节变量是不是异质性的来源，并做元回归"
   - "审稿人要求补发表偏倚诊断，帮我对这篇元分析做 Egger 检验、trim-and-fill 和 p 曲线"
+examples_ar:
+  - "استخدم المعدّلات والتحيز في Psychological Bulletin لهذه المهمة"
+  - "ساعدني في تطبيق المعدّلات والتحيز في Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Moderators & Publication Bias (psychbull-moderators-and-bias)

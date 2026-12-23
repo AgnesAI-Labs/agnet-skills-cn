@@ -1,5 +1,6 @@
 ---
 name: "jle-rebuttal"
+name_ar: "الرد على المحكمين — JLE"
 description: >-
   Use when a The Journal of Law and Economics (JLE) decision letter arrives (R&R or conditional accept) and a response-to-referees letter plus a revision plan must be drafted. Plans and structures the response; it does not run the new analysis (jle-identification / jle-robustness) or the submission preflight (jle-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jle rebuttal for this task
   - Help me apply jle rebuttal to my current project
 name_zh: "《The Journal of Law and Economics》审稿回复"
+description_ar: "استخدمها عند وصول خطاب قرار من The Journal of Law and Economics (JLE) (R&R أو قبول مشروط) ويجب صياغة خطاب رد على المحكمين وخطة مراجعة. تخطط وتنظم الرد؛ ولا تجري التحليل الجديد (jle-identification / jle-robustness) ولا فحص التقديم (jle-submission)."
 description_zh: "JLE 的 R&R 或条件接收决定信到达后，起草审稿人回复信与修改计划：把意见分成必做、可辩和暂缓，并制定重返审稿的策略。"
 examples_zh:
   - "JLE 给了 R&R，帮我给审稿意见分类并起草回复信和修改计划"
   - "审稿人之间对核心结论意见相反，帮我设计 JLE 回复策略"
+examples_ar:
+  - "استخدم الرد على المحكمين — JLE لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JLE على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (jle-rebuttal)

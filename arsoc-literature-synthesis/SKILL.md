@@ -1,5 +1,6 @@
 ---
 name: "arsoc-literature-synthesis"
+name_ar: "توليف الأدبيات في ARSoc"
 description: >-
   Use when systematically gathering, reading, and synthesizing a large body of sociological research for an Annual Review of Sociology (ARSoc) review — coverage discipline and avoiding citation gaps across theoretical traditions. Builds the evidence corpus and synthesis notes; it does not impose the analytical spine (arsoc-organizing-framework) or write prose (arsoc-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use arsoc literature synthesis for this task
   - Help me apply arsoc literature synthesis to my current project
 name_zh: "《Annual Review of Sociology》文献综述"
+description_ar: "يُستخدم عند جمع وقراءة وتوليف مجموعة كبيرة من الأبحاث السوسيولوجية منهجيًا لمراجعة Annual Review of Sociology (ARSoc) — انضباط التغطية وتجنب فجوات الاستشهاد عبر التقاليد النظرية. يبني مدونة الأدلة وملاحظات التوليف؛ ولا يفرض العمود الفقري التحليلي (arsoc-organizing-framework) أو يكتب النثر (arsoc-writing-style)."
 description_zh: "为《Annual Review of Sociology》综述系统搜集、阅读和综合大量社会学研究，覆盖不同理论传统和方法（定量、定性、计算与理论），用滚雪球等策略避免遗漏重要贡献和整条文献线。"
 examples_zh:
   - "社会学年度评论的综述怕漏掉定性研究传统，帮我设计系统检索来补全覆盖"
   - "帮我把这个社会学领域的文献整理成可比较的综合笔记，标出覆盖缺口"
+examples_ar:
+  - "استخدم توليف الأدبيات في ARSoc لهذه المهمة"
+  - "ساعدني في تطبيق توليف الأدبيات في ARSoc على مشروعي الحالي"
 ---
 
 # Literature Synthesis (arsoc-literature-synthesis)

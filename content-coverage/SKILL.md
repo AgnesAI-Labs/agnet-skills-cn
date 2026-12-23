@@ -1,5 +1,6 @@
 ---
 name: content-coverage
+name_ar: "تغطية المحتوى"
 description: >-
   Plan and write blog posts that cover missing AI search prompts from live MCP
   data. Use when the user wants content for ChatGPT gaps, citation listicles,
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - content
   - coverage
@@ -19,11 +21,15 @@ examples:
   - Use content coverage for this task
   - Help me apply content coverage to my current project
 name_zh: "AI 搜索内容补全"
+description_ar: "خطّط واكتب منشورات مدونة تغطي مطالبات بحث AI المفقودة من بيانات MCP الحية. استخدمه عندما يريد المستخدم محتوى لفجوات ChatGPT أو قوائم الاستشهادات أو مصادر المنافسين أو حملة محتوى من AI SEO Tracker. فعّله عند «اكتب منشورات للمطالبات المفقودة»، «تغطية المحتوى»، «ماذا يجب أن ننشر»، أو اجلب https://aiseotracker.com/content-coverage/SKILL.md."
 description_zh: >-
   结合 AI SEO Tracker 的 MCP 数据，找出 AI 搜索中尚未被覆盖的提问，规划并撰写博客文章补齐内容缺口，发布后再复查效果。
 examples_zh:
   - "帮我看下 AI 搜索里有哪些问题我们还没内容覆盖，列个写作计划"
   - "根据 AI SEO Tracker 的缺口数据，写两篇补全文章"
+examples_ar:
+  - "استخدم تغطية المحتوى لهذه المهمة"
+  - "ساعدني في تطبيق تغطية المحتوى على مشروعي الحالي"
 ---
 
 # AI SEO content coverage

@@ -1,5 +1,6 @@
 ---
 name: "eursr-theory-building"
+name_ar: "بناء نظرية ESR"
 description: >-
   Use when building the theoretical argument of a European Sociological Review (ESR) manuscript into a portable mechanism with testable hypotheses — typically a macro–micro (institution → individual outcome) account suited to comparative or longitudinal quantitative work. ESR rewards a mechanism that travels over a coefficient bound to one country or wave. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use eursr theory building for this task
   - Help me apply eursr theory building to my current project
 name_zh: "《European Sociological Review》理论构建"
+description_ar: "يُستخدم عند بناء الحجة النظرية لمخطوطة European Sociological Review (ESR) كآلية قابلة للانتقال مع فرضيات قابلة للاختبار — عادةً تفسير كلي–جزئي (مؤسسة ← نتيجة فردية) يناسب العمل الكمي المقارن أو الطولي. تكافئ ESR الآلية التي تنتقل بدلًا من معامل مرتبط ببلد أو موجة واحدة. يبني الحجة؛ ولا يشغّل التحليلات."
 description_zh: "把 ESR 稿件的理论论证打磨成可迁移的机制与可检验假设，通常采用宏观—微观（制度到个体结果）框架，避免机制只绑定单一国家或单波数据。"
 examples_zh:
   - "我的模型结果不错但理论机制很薄，帮我建成宏观—微观论证"
   - "怎么把这份欧洲多国数据里的发现提炼成可检验的假说？"
+examples_ar:
+  - "استخدم بناء نظرية ESR لهذه المهمة"
+  - "ساعدني في تطبيق بناء نظرية ESR على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (eursr-theory-building)

@@ -1,5 +1,6 @@
 ---
 name: "jfr-institutional-background"
+name_ar: "الخلفية المؤسسية — 金融研究"
 description: >-
   Use to write or stress-test the institutional-background section of a 《金融研究》 (Journal of Financial Research) manuscript — stating China's financial-system detail accurately (regulatory rules, market segmentation, ownership), since wrong regulatory caliber or market structure is a common desk-reject trigger.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - institutional
@@ -16,10 +18,14 @@ examples:
   - Use jfr institutional background for this task
   - Help me apply jfr institutional background to my current project
 name_zh: "《金融研究》制度背景"
+description_ar: "استخدمها لكتابة أو اختبار قسم الخلفية المؤسسية لمخطوطة 《金融研究》 (Journal of Financial Research) — بذكر تفاصيل النظام المالي الصيني بدقة (القواعد التنظيمية، وتقسيم السوق، والملكية)، لأن الخطأ في المعيار التنظيمي أو بنية السوق سبب شائع للرفض المكتبي."
 description_zh: "写准并检验《金融研究》稿件的制度背景：区分监管主体、规则时点与约束边界，讲清银行间与交易所等市场分割以及所有制和银行类型，因为制度口径写错是该刊常见的直接拒稿原因。"
 examples_zh:
   - "帮我检查制度背景部分对 MPA 考核和银行分类的表述有没有硬伤"
   - "这篇稿子的市场分割写得太笼统，怎么补准制度细节来支撑外生性？"
+examples_ar:
+  - "استخدم الخلفية المؤسسية — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق الخلفية المؤسسية — 金融研究 على مشروعي الحالي"
 ---
 
 # 制度背景（jfr-institutional-background）

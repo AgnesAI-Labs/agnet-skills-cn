@@ -1,5 +1,6 @@
 ---
 name: "percom-topic-selection"
+name_ar: "اختيار موضوع PerCom"
 description: >-
   Use when deciding whether a pervasive-computing project belongs at IEEE PerCom or should be routed to ACM UbiComp/IMWUT, MobiCom, MobiSys, SenSys, or IPSN, and when distinguishing PerCom's human-centric ubicomp focus from networked-sensor-systems venues by contribution shape, the human-centricity test, and the IEEE-conference vs. IMWUT-journal model.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use percom topic selection for this task
   - Help me apply percom topic selection to my current project
 name_zh: "IEEE PerCom 选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان مشروع حوسبة شاملة ينتمي إلى IEEE PerCom أم يجب توجيهه إلى ACM UbiComp/IMWUT أو MobiCom أو MobiSys أو SenSys أو IPSN، وعند تمييز تركيز PerCom على الحوسبة الشاملة المتمحورة حول الإنسان عن جهات أنظمة أجهزة الاستشعار الشبكية بحسب شكل المساهمة، واختبار التمحور حول الإنسان، ونموذج مؤتمر IEEE مقابل دورية IMWUT."
 description_zh: "判断普适计算项目该投 IEEE PerCom 还是 UbiComp/IMWUT、MobiCom、MobiSys、SenSys 或 IPSN：按贡献形态和以人为中心的程度区分 PerCom 与网络化传感系统会议，并比较 IEEE 会议与 IMWUT 期刊模式。"
 examples_zh:
   - "我的可穿戴活动识别项目适合投 PerCom 吗，还是应该去 UbiComp/IMWUT"
   - "帮我看这个低功耗网络协议的工作适不适合 PerCom"
+examples_ar:
+  - "استخدم اختيار موضوع PerCom لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع PerCom على مشروعي الحالي"
 ---
 
 # PerCom Topic Selection

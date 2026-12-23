@@ -1,5 +1,6 @@
 ---
 name: "telnyx-ai-inference-go"
+name_ar: "استدلال الذكاء الاصطناعي — Go SDK"
 description: >-
   Access Telnyx LLM inference APIs, embeddings, and AI analytics for call insights and summaries. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -17,10 +19,14 @@ examples:
   - Use telnyx ai inference go for this task
   - Help me apply telnyx ai inference go to my current project
 name_zh: "Telnyx AI 推理与通话洞察（Go）"
+description_ar: "الوصول إلى واجهات استدلال LLM من Telnyx والتضمينات وتحليلات الذكاء الاصطناعي لرؤى المكالمات وملخصاتها. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "在 Go 项目中用 Telnyx Go SDK 调用 LLM 推理和 embeddings 接口，同时获取通话洞察与摘要分析。"
 examples_zh:
   - "用 Go SDK 调 Telnyx 嵌入接口做文本向量化"
   - "用 Go 拉取某通电话的摘要分析结果"
+examples_ar:
+  - "استخدم استدلال الذكاء الاصطناعي — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق استدلال الذكاء الاصطناعي — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

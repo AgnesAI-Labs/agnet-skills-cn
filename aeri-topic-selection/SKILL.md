@@ -1,5 +1,6 @@
 ---
 name: "aeri-topic-selection"
+name_ar: "اختيار الموضوع AER: Insights"
 description: >-
   Use when deciding whether a project is the ONE crisp, important, well-identified insight that an American Economic Review: Insights (AER: Insights) short-format manuscript requires, rather than a multi-result paper for AER or a field paper for the AEJ family. Tests single-insight fit; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use aeri topic selection for this task
   - Help me apply aeri topic selection to my current project
 name_zh: "《American Economic Review: Insights》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان المشروع هو الفكرة الوحيدة المحددة والحاسمة والمُعرَّفة جيدًا التي تتطلبها مخطوطة American Economic Review: Insights (AER: Insights) قصيرة الصيغة، لا ورقة متعددة النتائج لـ AER أو ورقة تخصصية لعائلة AEJ. يختبر ملاءمة الفكرة الواحدة؛ ولا ينفّذ التحليل."
 description_zh: "检验项目是否够得上《American Economic Review: Insights》（AER: Insights）的单一洞见门槛：能否用一句含单个核心对象的话概括贡献、是否具有 AER 级别的重要性且适合短稿，而不是多结果长文或领域期刊论文。"
 examples_zh:
   - "我这篇有两个次要结果，是不是更适合投 AER 而不是 AER Insights？"
   - "用一句话讲不清贡献，帮我检验它够不够 AER Insights 的单一洞见要求"
+examples_ar:
+  - "استخدم اختيار الموضوع AER: Insights لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع AER: Insights على مشروعي الحالي"
 ---
 
 # Topic Selection — Single-Insight Fit (aeri-topic-selection)

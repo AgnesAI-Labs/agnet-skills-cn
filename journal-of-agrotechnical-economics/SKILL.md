@@ -1,5 +1,6 @@
 ---
 name: "journal-of-agrotechnical-economics"
+name_ar: "مجلة الاقتصاد التقني الزراعي"
 description: >-
   Use when targeting 《农业技术经济》(Journal of Agrotechnical Economics — 中国农业技术经济研究会与中国农业科学院农业经济与发展研究所主办、农业农村部主管的农业技术经济月刊, 1982 年创刊, CN11-1883/S, 双向匿名, iaecn.cn 投稿) or deciding whether a Chinese 农业技术/效率 manuscript fits this venue. Encodes the journal's fit, framing, fee/review policy, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - agrotechnical
@@ -16,10 +18,14 @@ examples:
   - Use journal of agrotechnical economics for this task
   - Help me apply journal of agrotechnical economics to my current project
 name_zh: "《农业技术经济》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى مجلة الاقتصاد التقني الزراعي (《农业技术经济》，Journal of Agrotechnical Economics — مجلة شهرية للاقتصاد التقني الزراعي تصدرها الجمعية الصينية للاقتصاد التقني الزراعي ومعهد اقتصاد وتطوير الزراعة في الأكاديمية الصينية لعلوم الزراعة، وتشرف عليها وزارة الزراعة والقرى، تأسست عام 1982، CN11-1883/S، مراجعة مزدوجة مجهولة، تقديم عبر iaecn.cn) أو تقرير مدى ملاءمة مخطوطة صينية في التقنية/الكفاءة الزراعية لهذه المنصة. ترمّز ملاءمة المجلة والتأطير وسياسة الرسوم/المراجعة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《农业技术经济》（中国农业技术经济研究会与中国农科院农经所主办、农业农村部主管的月刊）偏重技术经济与效率方法；该技能帮助判断农业技术或效率类中文稿件是否对口并按本刊定位重写问题意识与框架，同时提示双向匿名审稿、与《农业经济问题》共用 iaecn.cn 投稿平台等关键事实。"
 examples_zh:
   - "我的农业技术效率测度论文适合投《农业技术经济》还是《农业经济问题》？帮我比较"
   - "帮我把这篇农业技术采纳研究改写成《农业技术经济》更看重的技术经济问题框架"
+examples_ar:
+  - "استخدم مجلة الاقتصاد التقني الزراعي لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الاقتصاد التقني الزراعي على مشروعي الحالي"
 ---
 
 # 《农业技术经济》投稿（journal-of-agrotechnical-economics）
