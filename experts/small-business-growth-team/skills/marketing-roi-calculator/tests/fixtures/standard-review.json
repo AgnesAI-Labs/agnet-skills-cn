@@ -1,0 +1,35 @@
+{
+  "mode": "review",
+  "currency": "CNY",
+  "channels": [
+    {
+      "name": "搜索广告A",
+      "activity_type": "paid_ads",
+      "attribution_window": "7天点击",
+      "media_spend": 10000,
+      "creative_cost": 2000,
+      "impressions": 200000,
+      "clicks": 4000,
+      "orders": 110,
+      "duplicate_orders": 5,
+      "refunded_orders": 5,
+      "attributed_revenue": 55000,
+      "duplicate_revenue": 2500,
+      "refunded_revenue": 2500,
+      "contribution_margin_rate": 0.4
+    },
+    {
+      "name": "老客召回邮件批次1",
+      "activity_type": "email_sms",
+      "attribution_window": "7天点击",
+      "execution_cost": 1200,
+      "sent": 10000,
+      "delivered": 9500,
+      "opens": 2280,
+      "clicks": 456,
+      "orders": 38,
+      "attributed_revenue": 19000,
+      "contribution_margin_rate": 0.5
+    }
+  ]
+}

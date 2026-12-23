@@ -1,0 +1,13 @@
+{
+  "mode": "subscription",
+  "marketing_opt_in_verified": true,
+  "gross_margin_rate": 0.8,
+  "new_signups": 200,
+  "activated_signups": 110,
+  "due_for_renewal_logos": 100,
+  "renewed_logos": 88,
+  "starting_arr": 100000,
+  "churned_arr": 10000,
+  "contraction_arr": 5000,
+  "expansion_arr": 20000
+}
